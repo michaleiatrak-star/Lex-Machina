@@ -1,0 +1,36 @@
+# mod-N-karne — adapter do kanonika
+
+**Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. 2026/1466 [OD 2026-11-21: 2026/1466] — art. 42, 84).
+**Akt:** KPK — t.j. Dz.U. 2026 poz. 490 (zm. po t.j., w mocy: 2026/421 od 2026-04-14 i 2026/760 od 2026-06-12 — art. 21h, 74, 213, 332, 336; 2026/638 od 2026-05-28 — art. 25; 2026/882 od 2026-07-16 — art. 607k–607zb; 2026/901 od 2026-07-21 — art. 87).
+**Akt:** KKS — t.j. Dz.U. 2025 poz. 633 (zm. po t.j., w mocy: 2026/347 od 2026-03-18 — art. 80cb–80cc; 2026/421 od 2026-04-14 — art. 113; 2026/901 od 2026-07-21 — art. 1, 87, 122; 2026/846 od 2026-10-01 — art. 16b, 80f, 133, 137, 138, 140).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: zagrożenia karą i terminy porównane z t.j.).
+
+## Status
+Ten plik jest adapterem. Prawo karne ogólne (KK, KPK) zostało
+scentralizowane w DR-03, który jest właściwym domem dla spraw karnych.
+
+## Kanonik
+```
+view dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-KPK-framework-karne.md
+```
+
+## Akty prawne obsługiwane przez kanonik
+- Kodeks karny (KK) — Dz.U. 2026 poz. 1342 ze zm.
+- Kodeks postępowania karnego (KPK) — Dz.U. 2026 poz. 490 ze zm.
+
+## Dla zakresu DR-06 (podatki/KAS/AML)
+Przestępstwa i wykroczenia skarbowe (KKS):
+```
+view dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KKS-karny-skarbowy-i-AML.md
+```
+Pranie pieniędzy i AML:
+```
+view dr-06-podatki-finanse-publiczne-aml/modules/mod-ustawa-AML-instytucje-obowiazkowe.md
+```
+
+## Źródła
+- ISAP/ELI dla prawa centralnego.
+- EUR-Lex dla prawa UE.
+
+## Audyt
+Jeżeli brak potwierdzenia online: `REQUIRES_SOURCE_VERIFICATION`.

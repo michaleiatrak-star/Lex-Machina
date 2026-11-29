@@ -1,0 +1,59 @@
+# DR-04 — Lokalna Mapa Aktów Prawnych
+
+## Prawo pracy, ZUS, świadczenia społeczne
+
+Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł**. Historia audytów, dawne numery, zamknięte flagi i przyszłe przepisy niewchodzące jeszcze w życie pozostają poza warstwą runtime.
+
+| Akt / zakres | Bieżąca podstawa | Moduł / routing | Status runtime |
+|---|---|---|---|
+| Kodeks pracy — indeks całego aktu; rozwiązanie umowy o pracę: wypowiedzenie, zwolnienie dyscyplinarne (rozwiązanie bez wypowiedzenia), odwołanie do sądu pracy | Dz.U. 2026 poz. 1245 t.j. ze zm. | `mod-KP-current-state-COV.md` + `mod-KP-prawo-pracy` | 🟢 B+/COV; fresh gate |
+| KP — praca zdalna | jw. | `mod-KP-praca-zdalna` | ✅ aktywny |
+| KP — czas pracy | jw. | `mod-KP-dzial-VI-czas-pracy` | 🟢 B+/COV |
+| KP — urlopy pracownicze | jw. | `mod-KP-dzial-VII-urlopy-pracownicze` | 🟢 B+/COV |
+| KP — rodzicielstwo | jw. | `mod-KP-dzial-VIII-rodzicielstwo` | ✅ aktywny |
+| KP — odpowiedzialność materialna / przedawnienie | jw. | `mod-KP-dzial-V-XIV-odpowiedzialnosc-materialna-przedawnienie` | ✅ aktywny |
+| KP — wynagrodzenie / świadczenia / jawność wynagrodzeń | jw. + właściwe prawo UE i przepisy implementujące obowiązujące na dzień sprawy | `mod-KP-dzial-III-wynagrodzenie-swiadczenia-jawnosc` | ✅ aktywny; temporal gate |
+| KP — nadużycie prawa / limity umów / wypowiedzenie zmieniające / kary porządkowe | jw. | `mod-KP-naduzycia-pracodawcy-limity-kary-degradacja` | ✅ aktywny |
+| Mobbing / dyskryminacja | aktualne brzmienie KP na dzień zdarzenia | `mod-KP-mobbing-dyskryminacja` | ✅ aktywny; temporal gate |
+| Konflikt interesów / nepotyzm w zatrudnieniu | KP + przepisy sektorowe właściwe dla danego pracodawcy | `mod-KP-konflikt-interesow-rodzina-nepotyzm` | ✅ aktywny; routing przekrojowy |
+| Reforma stażu pracy | przepisy KP obowiązujące na dzień ustalania stażu | `mod-reforma-stazu-pracy-2025-2026` | ✅ aktywny; temporal gate |
+| Ustawa o Państwowej Inspekcji Pracy | Dz.U. 2024 poz. 1712 t.j. ze zm. | `mod-ustawa-PIP-inspekcja-pracy` | ✅ aktywny |
+| Obchodzenie prawa pracy / mechanizmy kontrolne PIP | KP + ustawa o PIP + akty szczególne | `mod-obchodzenie-prawa-pracy-reforma-PIP-2026` | ✅ aktywny; fresh gate |
+| Klasyfikacja naruszeń BHP / prawa pracy | KP + ustawa o PIP + właściwe przepisy branżowe | `mod-klasyfikacja-naruszen-bhp-prawa-pracy` | ✅ aktywny; routing przekrojowy |
+| Wypadki przy pracy / choroby zawodowe | Dz.U. 2025 poz. 1644 t.j. ze zm. + przepisy wykonawcze | `mod-wypadek-przy-pracy-choroba-zawodowa` | ✅ aktywny |
+| Rozporządzenie RM w sprawie chorób zawodowych (wykaz) | Dz.U. 2026 poz. 1297 t.j. ✅ [VER] RZĄD 1 2026-10-09 (ELI; poprzedni t.j. 2022/1836 — wygaśnięcie aktu) | `mod-wypadek-przy-pracy-choroba-zawodowa` | ✅ aktywny |
+| Ustawa o zakładowym funduszu świadczeń socjalnych | Dz.U. 2024 poz. 288 t.j. ze zm. | `mod-ustawa-ZFSS` | ✅ aktywny |
+| Ustawa o minimalnym wynagrodzeniu za pracę | Dz.U. 2024 poz. 1773 t.j. ze zm. + aktualne rozporządzenie płacowe | `mod-ustawa-minimalne-wynagrodzenie` | ✅ aktywny; fresh gate kwot |
+| Ustawa o zatrudnianiu pracowników tymczasowych | Dz.U. 2025 poz. 236 t.j. ze zm. | `mod-ustawa-praca-tymczasowa` | ✅ aktywny |
+| Ustawa o zwolnieniach grupowych — current-state | **Dz.U. 2026 poz. 1195 t.j.** ✅ [VER] RZĄD 1 2026-09-10r (poprzednio 2025 poz. 570 — wygaśnięcie aktu) t.j. ze zm. | `mod-zwolnienia-grupowe-current-state-COV.md` + `mod-ustawa-zwolnienia-grupowe` | 🟢 B+/COV; fresh gate |
+| Ustawa o układach zbiorowych pracy i porozumieniach zbiorowych + routing związkowy | Dz.U. 2025 poz. 1661 ze zm. + właściwe ustawy związkowe | `mod-ustawa-zwiazki-zawodowe-spory-zbiorowe` | ✅ aktywny |
+| Ustawa o związkach zawodowych; ustawa o informowaniu pracowników i przeprowadzaniu z nimi konsultacji | ZZ t.j. Dz.U. 2026 poz. 549 t.j.; informowanie pracowników Dz.U. 2006 poz. 550 ze zm. (bez t.j.); ✅ obie zm. Dz.U. 2026 poz. 1340 w mocy od 30.10.2026 (ZZ art. 32 ust. 9¹, art. 32¹; 2006/550 art. 5 ust. 1, art. 13) ✅ [VER] RZĄD 1 2026-10-17 | `mod-ustawa-zwiazki-zawodowe-spory-zbiorowe` | ✅ aktywny; temporal gate 30.10.2026 |
+| Karta Nauczyciela — aspekty pracownicze | Dz.U. 2026 poz. 515 t.j. ze zm. | `mod-ustawa-karta-nauczyciela-pracownicze` | ✅ aktywny; fresh gate |
+| Ustawa o rynku pracy i służbach zatrudnienia | Dz.U. 2025 poz. 620 ze zm. (m.in. 2026/507 art. 11 — CEIDG, w życie 14.10.2026) | `mod-ustawa-rynek-pracy-zatrudnienie` | ✅ aktywny |
+| Ustawa o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych / PFRON | Dz.U. 2026 poz. 884 t.j. ze zm. | `mod-ustawa-rehabilitacja-PFRON` | ✅ aktywny; ✅ VER 2026-09-01 RZĄD 1 (ELI DU/2026/884: obwieszczenie 19.06.2026, ogł. 1.07.2026, obowiązujący; DU/2025/913 — status wygaśnięcie aktu) |
+| Ustawa o systemie ubezpieczeń społecznych (SUS) — current-state | Dz.U. 2026 poz. 1474 t.j. (ELI 2026-11-11); ⏳ 2025/1413 od 1.11.2026; ⏳ 2026/734 art. 36 ust. 13a–13b od 6.12.2026; ⏳ 2026/507 art. 5 (art. 36b ust. 2, art. 43 ust. 5aa — zgłoszenia przez CEIDG, spółka cywilna) od 1.11.2028 | `mod-SUS-current-state-COV.md` + `mod-SUS-ZUS-ubezpieczenia-spoleczne` + rodzina modułów SUS | 🟢 B+/COV; fresh gate |
+| SUS — podstawa wymiaru składek / rozporządzenie składkowe | aktualne brzmienie SUS + właściwego rozporządzenia składkowego | `mod-ROZP-SKLADKOWE-podstawa-wymiaru` | ✅ aktywny; fresh gate kwot, wyłączeń i limitów |
+| SUS — pozostałe rozdziały | jw. | `mod-SUS-uzupelnienie-pokrycia-2026` | 🟡 B |
+| SUS — podleganie ubezpieczeniom | jw. | `mod-SUS-dzial-2-podleganie-ubezpieczeniom` | ✅ aktywny |
+| Ubezpieczenie społeczne rolników (KRUS) | Dz.U. 2025 poz. 1770 t.j. ze zm. | `mod-KRUS-rolnicze-ubezpieczenia` | ✅ aktywny |
+| Ustawa o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa — current-state | Dz.U. 2026 poz. 854 t.j. ze zm. | `mod-ustawa-zasilkowa-current-state-COV.md` + `mod-ustawa-zasilkowa-choroba-macierzynstwo` | 🟢 B+/COV; fresh/temporal gate; ⏳ art. 17 ust. 1d–1e i art. 9 ust. 4 (zm. Dz.U. 2026 poz. 26) wchodzą **1.01.2027** — w t.j. oznaczone przypisem (F-193) |
+| Ustawa o emeryturach i rentach z FUS | Dz.U. 2025 poz. 1749 t.j. ze zm. | rodzina modułów FUS | 🟢/🟡 aktywny; fresh gate |
+| FUS — renta rodzinna / zasiłek pogrzebowy / waloryzacja | jw. | `mod-FUS-zasilek-pogrzebowy-renta-rodzinna-waloryzacja` | ✅ aktywny |
+| FUS — pozostałe działy | jw. | `mod-FUS-uzupelnienie-pokrycia-2026` | 🟡 B |
+| Dodatek pielęgnacyjny / świadczenie rehabilitacyjne / świadczenia pokrewne | FUS + ustawa zasiłkowa + ustawa o świadczeniach rodzinnych | `mod-dodatek-pielegnacyjny-swiadczenie-rehabilitacyjne-wyrownawcze` | ✅ aktywny; fresh gate |
+| Emerytury pomostowe | Dz.U. 2024 poz. 1696 t.j. ze zm. | `mod-emerytury-pomostowe` | ✅ aktywny; fresh gate |
+| Ustawa o świadczeniach rodzinnych + „Za życiem” / programy wsparcia | Dz.U. 2026 poz. 1240 t.j. ze zm. + właściwe akty/programy | `mod-ustawa-swiadczenia-rodzinne` | ✅ aktywny; fresh gate |
+| Ustawa o świadczeniu wspierającym / WZON | Dz.U. 2026 poz. 873 t.j. (akt pierwotny: Dz.U. 2023 poz. 1429) | `mod-ustawa-swiadczenie-wspierajace-WZON` | ✅ aktywny |
+| Ustawa „Aktywny Rodzic” | Dz.U. 2026 poz. 532 t.j. (akt pierwotny: Dz.U. 2024 poz. 858) | `mod-ustawa-aktywny-rodzic` | ✅ aktywny |
+| Ustawa o pomocy społecznej | Dz.U. 2026 poz. 639 t.j. ze zm. | `mod-ustawa-pomoc-spoleczna` | ✅ aktywny; fresh gate kwot |
+| Ustawa o ochronie konkurencji i konsumentów — routing pracowniczo-konsumencki | Dz.U. 2025 poz. 1714 t.j. ze zm. | `mod-ustawa-ochrona-konkurencji-konsumentow-UOKiK` | ✅ aktywny / cross-domain |
+| Umowa RP–Ukraina o zabezpieczeniu społecznym (Kijów 18.05.2012) + porozumienie administracyjne | Dz.U. 2013 poz. 1373 (w mocy od 1.01.2014) ✅ [VER] RZĄD 1 2026-10-04i; porozumienie administracyjne Dz.U. 2013 poz. 1375; oświadczenie rządowe Dz.U. 2013 poz. 1374; ustawa ratyfikacyjna Dz.U. 2012 poz. 1378 | `mod-umowa-PL-UA-zabezpieczenie-spoleczne` | ✅ NOWY 2026-10-04i (F-231); treść Umowy odczytana ze skanu ELI, porozumienie administracyjne nieodczytane — fresh gate |
+| Umowa RP–Japonia o zabezpieczeniu społecznym (Tokio 15.04.2026) | ustawa ratyfikacyjna **Dz.U. 2026 poz. 1326** (ogł. 13.10.2026, w mocy 28.10.2026) ✅ [VER: ELI DU/2026/1326 text.pdf, RZĄD 1, 2026-10-20]; tekst Umowy — druk sejmowy nr 2810 (X kadencja) ✅ [VER: druk sejmowy nr 2810, tekst Umowy, RZĄD 1, 2026-10-20]; ⛔ Umowa nieogłoszona w Dz.U. i nieobowiązująca — wchodzi w życie 1. dnia 3. miesiąca po otrzymaniu późniejszej noty (art. 31) | `mod-umowa-PL-Japonia-zabezpieczenie-spoleczne` | ✅ NOWY 2026-10-20; temporal gate — przed zastosowaniem sprawdź w ELI ogłoszenie Umowy i oświadczenie rządowe |
+| KPA — sprawy administracyjne świadczeń | Dz.U. 2025 poz. 1691 t.j. ze zm. | DR-05 `mod-KPA-current-state-COV.md` + `mod-KPA-postepowanie-administracyjne` | 🔗 routing DR-05 |
+
+## Reguły runtime
+
+- każdy fizyczny moduł DR-04 pozostaje jawnie rejestrowany w tej mapie zgodnie z `check_rejestracja_modulow.py`;
+- stan temporalny KP i innych ustaw ustala się na dzień zdarzenia; nieobowiązujące brzmienie nie może być aktywowane w runtime;
+- kwoty świadczeń, płace minimalne, składki, limity, okresy i terminy wymagają fresh gate do ELI/ISAP i właściwych obwieszczeń/rozporządzeń;
+- `COV` oznacza udokumentowaną strukturę i routing, nie `FULL` artykuł-po-artykule.

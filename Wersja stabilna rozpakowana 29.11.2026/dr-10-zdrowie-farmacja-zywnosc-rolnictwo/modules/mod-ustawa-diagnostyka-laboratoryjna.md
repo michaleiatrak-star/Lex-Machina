@@ -1,0 +1,33 @@
+# Modul - Diagnostyka laboratoryjna
+
+**Akt:** UML (ustawa o medycynie laboratoryjnej) — t.j. Dz.U. 2025 poz. 1295.
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
+
+## Akt prawny
+**Ustawa z 15.09.2022 r. o medycynie laboratoryjnej** — t.j. Dz.U. 2025 poz. 1295 (pierwotnie Dz.U. 2022 poz. 2280).
+⛔ Ustawa z 27.07.2001 r. o diagnostyce laboratoryjnej — UCHYLONA (status ELI: „uchylony”); jej ostatni t.j. to Dz.U. 2022 poz. 2162 (ELI: „Inf. o tekście jednolitym” aktu DU/2001/1083). Powołanie jej jako podstawy po uchyleniu to błąd podstawy prawnej. Rozstrzyga to wcześniejszą niespójność 2022/2162 vs 2023/1517.
+✅ [VER: ELI DU/2001/1083, DU/2025/1295, RZĄD 1, 2026-11-14]
+
+**Weryfikacja w ELI (RZĄD 1) przed kazdy cytowaniem - zmiana prawa w toku!**
+```
+web_search: "ustawa medycyna laboratoryjna diagnostyka 2022 2025 isap tekst jednolity"
+```
+
+## Zakres
+Reguluje wykonywanie zawodu diagnosty laboratoryjnego i specjalisty w dziedzinie
+medycyny laboratoryjnej. Zasady dzialania laboratoriow diagnostycznych.
+
+## Diagnostyka laboratoryjna - kluczowe pojecia
+```
+Diagnosta laboratoryjny:  Osoba z tytul magistra analityki medycznej/biologii
+Zaswiadczenie KDL:        Krajowa Izba Diagnostow Laboratoryjnych
+Laboratorium diagnostyczne: Musi spelniasrodkami standardy akredytacji
+                             (PCA lub ISO 15189)
+Badania POCT:              Point of Care Testing - poza laboratoriami szpitalnymi
+```
+
+## Weryfikacja online
+```
+web_search: "ustawa medycyna laboratoryjna Dz.U. 2022 poz. 2162 isap"
+web_search: "diagnosta laboratoryjny KIDL akredytacja 2025"
+```

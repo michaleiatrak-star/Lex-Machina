@@ -1,0 +1,179 @@
+# Prawo o adwokaturze — moduł bieżący
+
+**Akt:** USP (Prawo o ustroju sądów powszechnych) — t.j. Dz.U. 2024 poz. 334 (zm. po t.j.: 2024/1907 od 2025-01-01 — art. 49; 2025/526 od 2025-05-07 — art. 77; 2025/820 od 2025-07-25 — art. 16; 2025/1609 od 2025-12-09 — art. 1, 2, 22a; 2025/1172 od 2026-03-01 — art. 20, 53e, 157b; 2025/1178 od 2026-03-01 — art. 41, 53e; 2026/370 od 2026-04-03 — art. 147, 149, 155, 155a, 155ca, 155cb, 155d, 155e; 2026/26 [OD 2027-01-01: 2026/26] — art. 70, 94, 94b, 94d; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 94).
+**Akt:** PrProk (Prawo o prokuraturze) — t.j. Dz.U. 2026 poz. 810 (zm. po t.j.: 2026/1281 od 2026-10-31 — art. 11; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 115).
+**Akt:** PrAdw (Prawo o adwokaturze) — t.j. Dz.U. 2024 poz. 1564 (zm. po t.j.: 2025/1172 od 2026-03-01 — art. 4, 37d; 2026/370 od 2026-04-03 — art. 66, 78a; 2026/846 od 2026-10-01 — art. 6).
+**Akt:** URP (ustawa o radcach prawnych) — t.j. Dz.U. 2024 poz. 499 (zm. po t.j.: 2025/1172 od 2026-03-01 — art. 6, 2211; 2026/370 od 2026-04-03 — art. 25, 362; 2026/731 od 2026-06-18 — art. 1, 5a, 5b, 5c, 5d, 8, 8a, 12, 12a, 22, 28, 35, 37, 45, 52, 52a, 60, 60a, 62, 64; 2026/846 od 2026-10-01 — art. 3).
+**Akt:** UPZ (ustawa o świadczeniu przez prawników zagranicznych pomocy prawnej w RP) — t.j. Dz.U. 2020 poz. 823.
+**Akt:** KPC (Kodeks postępowania cywilnego) — t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473 od 2026-07-08 — art. 460, 461, 465, 476, 631, 632, 3982, 4771b, 4771c, 4771d, 4777a, 7555, 7556; 2026/830 od 2026-07-08 — art. 4; 2026/1003 od 2026-10-28 — zakres: tekst nowelizacji w ELI; 2026/1046 od 2026-11-05 — art. 1, 2, 47, 94, 461, 477; 2026/1296 od 2026-11-06 — art. 17).
+**Akt:** KPK (Kodeks postępowania karnego) — t.j. Dz.U. 2026 poz. 490 (zm. po t.j.: 2026/421 od 2026-04-14 — art. 21h, 74, 213, 332, 336; 2026/638 od 2026-05-28 — art. 25; 2026/760 od 2026-06-12 — art. 21h, 74, 213, 332; 2026/882 od 2026-07-16 — art. 607k, 607m, 607t, 607y, 607ya, 607zb; 2026/901 od 2026-07-21 — art. 87).
+**Akt:** PPSA (Prawo o postępowaniu przed sądami administracyjnymi) — t.j. Dz.U. 2026 poz. 143 (zm. po t.j.: 2026/846 od 2026-06-26 — art. 53, 264).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
+
+**Stan weryfikacji:** 2026-10-19 (ELI)  
+**Tekst jednolity bazowy:** Dz.U. 2024 poz. 1564  
+**Nowelizacja w mocy:** Dz.U. 2026 poz. 1290 — obowiązuje od **17.10.2026** (art. 1 pkt 16, 41, 42 — od **1.01.2027**); t.j. 2024/1564 jej nie obejmuje — patrz sekcja 8a.  
+**Źródła kanoniczne:** ELI/ISAP + Naczelna Rada Adwokacka dla aktów korporacyjnych.
+
+## 1. Bramka źródłowa
+
+- ELI: `https://eli.gov.pl/eli/DU/2024/1564/ogl`
+- aktualny Kodeks Etyki Adwokackiej: oficjalny dział regulaminów NRA, tekst jednolity ogłoszony uchwałą nr 174/2026 Prezydium NRA z 23.06.2026.
+
+Dz.U. 2024 poz. 1564 jest obowiązującym tekstem jednolitym, ale ELI wskazuje akty zmieniające po tym tekście. Przed cytowaniem artykułu użyj aktualnego tekstu ujednoliconego/kodyfikowanego i sprawdź datę wejścia każdej późniejszej zmiany.
+
+## 2. Mapa ustawy
+
+| Dział / zakres | Materia | Status modułu |
+|---|---|---|
+| I | zadania adwokatury, wykonywanie zawodu, tajemnica, formy wykonywania | 🟢 B+ |
+| II | organy adwokatury / samorząd | 🟢/🟡 B+ |
+| III–IV | izby adwokackie i organy samorządu | 🟡 B |
+| V | wpis na listę adwokatów / wykonywanie zawodu | 🟢/🟡 B+ |
+| VI–VII | aplikacja i egzamin adwokacki | 🟡 B |
+| VIII | odpowiedzialność dyscyplinarna | 🟢 B+ |
+| końcowe / przejściowe | przepisy techniczne i przejściowe | 🟡 B |
+
+## 3. Wykonywanie zawodu i tajemnica
+
+Art. 4 określa świadczenie pomocy prawnej jako rdzeń wykonywania zawodu. Przy każdej analizie rozdziel:
+- formę wykonywania zawodu;
+- umocowanie procesowe;
+- niezależność zawodową;
+- tajemnicę adwokacką z ustawy;
+- szczególne tajemnice procesowe z KPK/KPC;
+- reguły etyczne NRA.
+
+**Nie używaj skrótu „tajemnica jest zawsze absolutna”.** Zakres tajemnicy ustawowej i procesowe zakazy dowodowe są odrębnymi reżimami. Przy sprawie karnej dołącz aktualny KPK, w szczególności przepisy o zakazach przesłuchania obrońcy/adwokata.
+
+## 4. Wpis, aplikacja, egzamin
+
+Przed odpowiedzią ustal:
+1. czy chodzi o wpis, odmowę wpisu, skreślenie, zawieszenie czy aplikację;
+2. który organ samorządu wydał uchwałę;
+3. aktualny termin i tryb środka zaskarżenia z ustawy;
+4. czy stan prawny zmienił się między zdarzeniem a rozstrzygnięciem;
+5. czy sprawa ma element uznania kwalifikacji zagranicznych.
+
+Nie podawaj terminu „z pamięci”. Odczytaj aktualną jednostkę ustawy w tej samej turze.
+
+## 5. Odpowiedzialność dyscyplinarna
+
+Ustawa tworzy własny reżim odpowiedzialności dyscyplinarnej adwokatów i aplikantów. W sprawie dyscyplinarnej ustal kolejno:
+- czyn i datę czynu;
+- obowiązującą w tej dacie normę ustawową i etyczną;
+- właściwego rzecznika i sąd dyscyplinarny;
+- dopuszczalny środek odwoławczy;
+- ewentualną kasację do Sądu Najwyższego na podstawie aktualnej ustawy;
+- reguły odpowiedniego stosowania przepisów proceduralnych.
+
+Nie opisuj postępowania jako „trzech instancji”. Kasacja do SN jest nadzwyczajnym środkiem kontroli, a nie zwykłą trzecią instancją.
+
+## 6. Etyka zawodowa — źródło NRA
+
+Aktualny rejestr NRA wskazuje **Zbiór Zasad Etyki Adwokackiej i Godności Zawodu** w tekście jednolitym ogłoszonym uchwałą nr 174/2026 Prezydium NRA z 23.06.2026.
+
+Przy problemie etycznym pobierz aktualny dokument bezpośrednio z NRA i ustal konkretną normę dotyczącą m.in.:
+- niezależności;
+- tajemnicy;
+- konfliktu interesów;
+- relacji z klientem;
+- informacji o wykonywaniu zawodu;
+- stosunku do sądu, organów i innych prawników;
+- wykorzystywania narzędzi technologicznych/AI, jeżeli wynika z aktualnego tekstu lub uchwał NRA.
+
+Nie odtwarzaj zakazu reklamy ani zasad AI ze źródeł prasowych.
+
+## 7. OC, opłaty i pomoc z urzędu
+
+Kwoty i stawki nie są treścią stałą modułu. Korzystaj z aktualnych rozporządzeń Ministra Sprawiedliwości. ELI posiada m.in. obowiązujące teksty jednolite rozporządzeń o opłatach i kosztach pomocy z urzędu z 2026 r.
+
+## 8. Zmiana przyszła — 1.10.2026
+
+Ustawa z 29.05.2026 r., Dz.U. 2026 poz. 846, zmienia m.in. Prawo o adwokaturze w obszarze relacji tajemnicy do obowiązków raportowych. Zasadnicza data wejścia tej ustawy to **1.10.2026**.
+
+**Od 17.10.2026 obowiązuje brzmienie nadane przez Dz.U. 2026 poz. 1290 (poza art. 1 pkt 16, 41, 42 — od 1.01.2027).** Tekst jednolity 2024/1564 go nie zawiera: brzmienie zmienionej jednostki czytaj z ustawy zmieniającej (ELI text.pdf), przy zdarzeniu sprzed 17.10.2026 — z t.j.
+
+## 8a. Nowelizacja Dz.U. 2026 poz. 1290 — w życie 17.10.2026
+
+Ustawa z 4.09.2026 r. o zmianie ustawy – Prawo o adwokaturze oraz ustawy o świadczeniu przez prawników zagranicznych pomocy prawnej w RP, ogłoszona 2.10.2026. Art. 7 ustawy zmieniającej: wejście w życie po 14 dniach od ogłoszenia (**17.10.2026**), z wyjątkiem art. 1 pkt 16, 41 i 42 (art. 37a ust. 2, art. 75a, art. 75e — zastępca adwokata, komisje kwalifikacyjne) — **1.01.2027**. ✅ [VER] RZĄD 1 2026-10-09: `https://eli.gov.pl/eli/DU/2026/1290/ogl` (text.pdf).
+
+**HARD GATE daty:** zdarzenie do 16.10.2026 → brzmienie dotychczasowe; od 17.10.2026 → brzmienie nowe; komisje kwalifikacyjne i zastępca z art. 37a ust. 2 → od 1.01.2027.
+
+### Ochrona adwokata — art. 7
+
+| Okres | Przepis | Brzmienie |
+|---|---|---|
+| do 16.10.2026 | art. 7 ust. 1 (t.j. 2024/1564) | „Adwokat podczas i w związku z wykonywaniem obowiązków zawodowych korzysta z ochrony prawnej podobnie jak sędzia i prokurator.” |
+| od 17.10.2026 | art. 7 ust. 3 (ust. 1 i 2 uchylone) | „Adwokat podczas wykonywania czynności zawodowych lub w związku z ich wykonywaniem korzysta z ochrony przysługującej funkcjonariuszowi publicznemu na zasadach określonych w ustawie z dnia 6 czerwca 1997 r. – Kodeks karny” |
+
+- Ustawa nie zmienia Kodeksu karnego (ELI: akty zmienione — wyłącznie DU/1982/124 i DU/2002/1069), w tym art. 115 § 13 KK: adwokat **korzysta z ochrony** funkcjonariusza publicznego, nie staje się funkcjonariuszem publicznym (nie dotyczą go np. przepisy o przestępstwach popełnianych *przez* funkcjonariusza).
+- Kwalifikacja czynu przeciwko adwokatowi (znieważenie, naruszenie nietykalności, czynna napaść, zmuszanie): `dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-art222-226-ochrona-funkcjonariusza.md` + kwalifikator karnomaterialny. Warunek: czyn **podczas wykonywania czynności zawodowych lub w związku z ich wykonywaniem**; poza tym — zwykłe przepisy (np. art. 212–217 KK, tryb prywatnoskargowy).
+- Ta sama konstrukcja dla radcy prawnego od 18.06.2026: art. 12 ust. 1 ustawy o radcach prawnych (Dz.U. 2026 poz. 731) → `mod-ustawa-radcowie-prawni.md`.
+- Strój urzędowy: dotychczasowy art. 7 ust. 2 → art. 1 ust. 1b–1c (toga z żabotem i wypustką w kolorze ciemnej zieleni; rozporządzenie MS). Dotychczasowe rozporządzenie zachowuje moc do nowego, nie dłużej niż 6 miesięcy (art. 6 ustawy zmieniającej).
+
+### Pozostałe zmiany (od 17.10.2026)
+
+- **art. 1 ust. 1a–1c** — godło adwokatury (wzór: załącznik do ustawy), strój urzędowy.
+- **art. 1a** — źródła finansowania samorządu adwokackiego.
+- **art. 3 ust. 1 pkt 7–13, ust. 3** — nowe zadania samorządu; uprawnienia organizacji pozarządowej (art. 8 KPC), organizacji społecznej (art. 90 KPK) i (art. 9 PPSA).
+- **art. 4 ust. 1** — zawód adwokata: pomoc prawna, w szczególności porady, opinie, projekty aktów prawnych (także normatywnych), pełnomocnictwo i obrona przed sądami, trybunałami i innymi organami władzy publicznej lub podmiotami działającymi w ich imieniu, dokumenty prawne i ich projekty (umowy, regulaminy, statuty).
+- **art. 4c, 4ca** — postępowanie w sprawie niezdolności do wykonywania zawodu; przetwarzanie danych o zdrowiu.
+- **art. 10 ust. 2, art. 12 ust. 3–10** — dokumentowanie czynności organów w postaci elektronicznej; zasady podejmowania uchwał.
+- **art. 49, 49a** — listy prowadzone przez ORA; **Krajowy Rejestr Adwokatów i Aplikantów Adwokackich** prowadzony przez NRA, jawny, dostępny przez stronę internetową.
+- **art. 77 ust. 3, 5, 6** — aplikant radcowski może zastępować adwokata na takich samych zasadach jak aplikant adwokacki; zakres podpisywania pism przez aplikanta (bez apelacji i pism do SN, NSA, TK, TS).
+- **dział VIIIa, art. 95o–95q** — przepisy karne: nieuprawnione posługiwanie się tytułem „adwokat”, oznaczeniem „kancelaria adwokacka”/„kancelaria adwokatów”, godłem lub strojem urzędowym (art. 95o) oraz nieuprawnione gromadzenie i publiczne udostępnianie danych z list (art. 95p) — grzywna od 5000 do 200 000 zł albo ograniczenie wolności albo obie kary łącznie; tryb KPK (art. 95q).
+- **art. 85** — uchylony; zmiany w postępowaniu dyscyplinarnym (art. 91, 91a, 93, 93a–93c, 95a–95ła).
+
+### Przepisy przejściowe (art. 3–6 ustawy zmieniającej)
+
+- postępowania dyscyplinarne wszczęte i niezakończone przed 17.10.2026 — przepisy dotychczasowe, z wyjątkiem art. 95j w nowym brzmieniu;
+- postępowania z art. 4c i art. 85 oraz o wpis na listy wszczęte przed 17.10.2026 — przepisy dotychczasowe;
+- kasacja od orzeczeń prawomocnych przed 17.10.2026 — art. 91a i 91d w brzmieniu dotychczasowym;
+- posiedzenia organów adwokatury i organów izb adwokackich zwołane przed 17.10.2026 i niezakończone przed tym dniem, wraz z uchwałami podejmowanymi na nich — przepisy dotychczasowe (art. 4 ust. 5);
+- sprawy z art. 10 ust. 5 ustawy o prawnikach zagranicznych wszczęte i niezakończone na podstawie art. 85 Prawa o adwokaturze przed 17.10.2026 — przepisy dotychczasowe (art. 5);
+- regulaminy organów adwokatury — dostosowanie w ciągu 6 miesięcy (art. 3);
+- przepisy wykonawcze wydane na podstawie art. 7 ust. 2 — moc do wydania rozporządzenia z art. 1 ust. 1c, nie dłużej niż 6 miesięcy (art. 6).
+
+✅ [VER] RZĄD 1 2026-10-19: ELI DU/2026/1290 text.pdf (art. 2–7).
+
+### Prawnicy zagraniczni — art. 2 ustawy zmieniającej (od 17.10.2026)
+
+Ustawa z 5.07.2002 r. o świadczeniu przez prawników zagranicznych pomocy prawnej w RP — t.j. Dz.U. 2020 poz. 823 (ELI: jedyny akt zmieniający po t.j. to Dz.U. 2026 poz. 1290). Nowe brzmienie art. 10 ust. 5:
+
+> „5. W przypadkach, o których mowa w art. 66 ust. 1 ustawy z dnia 6 lipca 1982 r. o radcach prawnych, dziekan rady okręgowej izby radców prawnych, który udzielił ostrzeżenia, doręcza organowi, o którym mowa w ust. 3, odpis zawiadomienia o udzieleniu ostrzeżenia oraz odpis odwołania, jeżeli zostało wniesione.”
+
+Sprawy wszczęte na podstawie art. 85 Prawa o adwokaturze przed 17.10.2026 — przepisy dotychczasowe (art. 5). Art. 85 Prawa o adwokaturze uchylony (art. 1 ustawy zmieniającej).
+
+### Akt wykonawczy uchylony
+
+Rozporządzenie MS z 8.09.2016 r. w sprawie minimalnej funkcjonalności oraz warunków organizacyjno-technicznych funkcjonowania systemu teleinformatycznego, w którym NRA prowadzi listę adwokatów, aplikantów adwokackich oraz prawników zagranicznych (Dz.U. 2016 poz. 1430) — ELI: status „uznany za uchylony” od 17.10.2026, uchylenie wynikające z Dz.U. 2026 poz. 1290. Od tego dnia jawny Krajowy Rejestr Adwokatów i Aplikantów Adwokackich (art. 49a). ✅ [VER] RZĄD 1 2026-10-19 (ELI DU/2016/1430).
+
+## 9. Routing
+
+- procedura cywilna → DR-02;
+- obrona i postępowanie karne → DR-03;
+- sądownictwo / dyscyplinarne zawodu → DR-12;
+- czyn przeciwko adwokatowi przy czynnościach zawodowych (znieważenie, naruszenie nietykalności, napaść) → DR-03 `mod-KK-art222-226-ochrona-funkcjonariusza`;
+- AML / MDR → DR-06 i DR-15 według problemu;
+- prawo UE / kwalifikacje transgraniczne → DR-14.
+
+## 10. Quality gate
+
+- [ ] aktualny tekst ustawy sprawdzony w ELI/ISAP;
+- [ ] późniejsze akty zmieniające po Dz.U. 2024 poz. 1564 sprawdzone (2025/1172, 2026/370, 846, 1290);
+- [ ] dla prawnika zagranicznego: t.j. Dz.U. 2020 poz. 823 + art. 2 i 5 Dz.U. 2026 poz. 1290;
+- [ ] data wejścia zmiany została porównana z datą zdarzenia;
+- [ ] etyka pochodzi z oficjalnego NRA;
+- [ ] zwykły środek odwoławczy odróżniono od kasacji do SN;
+- [ ] tajemnicę ustawową odróżniono od procesowych zakazów dowodowych;
+- [ ] stawki i OC pobrano ze świeżego aktu wykonawczego;
+- [ ] dla zdarzeń od 17.10.2026 zastosowano brzmienie z Dz.U. 2026 poz. 1290 (art. 7 ust. 3, art. 4 ust. 1, art. 95o–95q), dla komisji kwalifikacyjnych — od 1.01.2027.
+
+## 11. Źródła urzędowe
+
+- ELI — Prawo o adwokaturze, Dz.U. 2024 poz. 1564: `https://eli.gov.pl/eli/DU/2024/1564/ogl`
+- NRA — regulaminy / wykonywanie zawodu, etyka i doskonalenie zawodowe: oficjalna strona `adwokatura.pl`.
+- ELI — ustawa z 29.05.2026 r., Dz.U. 2026 poz. 846: `https://eli.gov.pl/eli/DU/2026/846/ogl`.
+- ELI — ustawa z 4.09.2026 r., Dz.U. 2026 poz. 1290: `https://eli.gov.pl/eli/DU/2026/1290/ogl`.
+- ELI — ustawa o świadczeniu przez prawników zagranicznych pomocy prawnej w RP, t.j. Dz.U. 2020 poz. 823: `https://eli.gov.pl/eli/DU/2020/823/ogl`.

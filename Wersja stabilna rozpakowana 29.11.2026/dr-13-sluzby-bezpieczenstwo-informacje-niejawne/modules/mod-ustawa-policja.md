@@ -1,0 +1,223 @@
+# mod-BX-policja-procedury-wewnetrzne.md — Policja — procedury wewnętrzne, czynności służbowe i kontrola
+
+**Akt:** USPB (ustawa o środkach przymusu bezpośredniego i broni palnej) — t.j. Dz.U. 2026 poz. 244 (zm. po t.j.: 2026/737 od 2026-06-23 — art. 3; 2026/815 od 2026-07-04 — art. 4, 11, 12, 23, 33a, 33b, 33c, 47).
+**Akt:** UABW (ustawa o ABW oraz AW) — t.j. Dz.U. 2026 poz. 937 (zm. po t.j.: 2026/1003 od 2026-10-28 — art. 7; 2026/1281 od 2026-10-31 — art. 27; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 136b, 136e).
+**Akt:** UCBA (ustawa o Centralnym Biurze Antykorupcyjnym) — t.j. Dz.U. 2025 poz. 712 (zm. po t.j.: 2025/718 od 2026-01-01 — art. 100, 101, 101a; 2026/1281 od 2026-10-31 — art. 17; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 102b, 102e).
+**Akt:** USKW (ustawa o SKW oraz SWW) — t.j. Dz.U. 2026 poz. 157 (zm. po t.j.: 2026/1281 od 2026-10-31 — art. 31).
+**Akt:** UPol (ustawa o Policji) — t.j. Dz.U. 2025 poz. 636 (zm. po t.j.: 2025/1366 od 2025-07-01 — art. 28a, 88, 88a, 88b, 89, 90, 93; 2025/718 od 2026-01-01 — art. 119, 120; 2026/421 od 2026-04-14 — art. 3, 14b, 14c, 21h, 21k, 21l; 2026/646 od 2026-06-01 — art. 36k; 2026/760 od 2026-06-12 — art. 20, 21h, 21i, 21j, 21k, 21l, 21m, 21n, 21nb, 145j; 2026/821 od 2026-06-23 — art. 34, 34a; 2026/815 od 2026-07-04 — art. 16, 18c; 2026/1004 od 2026-08-27 — art. 15g, 15h; 2026/864 od 2026-10-01 — art. 1, 4, 7, 22b, 22c, 22d, 25, 28a, 71a, 72, 94, 106, 145kc, 145ke; 2026/1281 od 2026-10-31 — art. 19; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 121b, 121e; 2026/187 [OD 2028-05-19: 2026/187] — art. 25, 35a).
+**Akt:** USOP (ustawa o Służbie Ochrony Państwa) — t.j. Dz.U. 2025 poz. 34 (zm. po t.j.: 2025/179 od 2025-02-27 — art. 37; 2024/1871 od 2025-03-19 — art. 112, 174, 193; 2025/1366 od 2025-07-01 — art. 89, 152, 152a, 152b, 172, 172b, 178, 178a, 178c, 178d, 178g, 179, 182, 183, 184, 184a, 185, 186; 2025/1823 od 2025-07-01 — art. 1, 178g, 187a; 2025/718 od 2026-01-01 — art. 189; 2026/646 od 2026-06-01 — art. 98; 2026/821 od 2026-06-23 — art. 81, 119, 120, 157, 157a; 2026/815 od 2026-07-04 — art. 37, 39; 2026/1281 od 2026-10-31 — art. 42, 46, 49, 49a, 50, 53, 54; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 194, 198).
+**Akt:** UOIN (ustawa o ochronie informacji niejawnych) — t.j. Dz.U. 2025 poz. 1209.
+**Akt:** UPSP (ustawa o Państwowej Straży Pożarnej) — t.j. Dz.U. 2026 poz. 1473.
+**Akt:** KPA (Kodeks postępowania administracyjnego) — t.j. Dz.U. 2025 poz. 1691.
+**Akt:** KPK (Kodeks postępowania karnego) — t.j. Dz.U. 2026 poz. 490 (zm. po t.j.: 2026/421 od 2026-04-14 — art. 21h, 74, 213, 332, 336; 2026/638 od 2026-05-28 — art. 25; 2026/760 od 2026-06-12 — art. 21h, 74, 213, 332; 2026/882 od 2026-07-16 — art. 607k, 607m, 607t, 607y, 607ya, 607zb; 2026/901 od 2026-07-21 — art. 87).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
+
+Status: moduł prawa polskiego klasy wzorcowej. Stan metodyczny: 2026-05-28. Źródła prawa muszą być każdorazowo weryfikowane w ELI (RZĄD 1) / Dzienniku Ustaw; LEX/Legalis dopuszczalne pomocniczo przy braku praktycznego dostępu do aktu albo dla komentarza.
+
+## 1. Akty i źródła do weryfikacji
+- Ustawa o Policji
+- akty wykonawcze MSWiA dotyczące służby, dyscyplinarki, dokumentacji i użycia środków przymusu
+- ustawa o środkach przymusu bezpośredniego i broni palnej
+- KPK/KW/KPA w zakresie czynności i skarg
+
+Nie cytuj literalnego brzmienia przepisu bez aktualnego sprawdzenia źródła. Przed użyciem artykułu ustal:
+
+- akt i Dz.U.,
+- status obowiązywania,
+- wersję temporalną na dzień zdarzenia,
+- wersję na dzień sporządzania pisma,
+- przepisy przejściowe,
+- właściwy organ i tryb zaskarżenia.
+
+- ⚡ **Kontrola operacyjna od 31.10.2026** — Policja: art. 19 (zmiany: art. 1 ustawy 2026/1281): sąd i prokurator mogą żądać informacji w toku i zakończyć kontrolę z urzędu, sąd uzasadnia postanowienia, materiały niszczy się w 3 miesiące; kontrola zarządzona przed 31.10.2026 → art. 11 ustawy 2026/1281. Szczegóły: `mod-ustawa-sluzby-operacyjne-retencja-danych`. ✅ [VER: ELI DU/2026/1281, RZĄD 1, 2026-11-04]
+
+## 2. Zakres spraw
+- legitymowanie
+- zatrzymanie
+- przeszukanie
+- notatki urzędowe
+- skargi na funkcjonariuszy
+- postępowania dyscyplinarne
+- użycie środków przymusu
+- odpowiedzialność odszkodowawcza Skarbu Państwa
+
+## 3. Intake
+Ustal obowiązkowo:
+
+1. kto jest stroną / uczestnikiem / funkcjonariuszem / organem,
+2. jaki akt, czynność albo zaniechanie jest kwestionowane,
+3. data czynności, doręczenia, powzięcia wiadomości i termin do reakcji,
+4. organ pierwszej instancji i organ odwoławczy,
+5. czy sprawa jest administracyjna, cywilna, karna, dyscyplinarna, służbowa albo mieszana,
+6. czy istnieje dokument urzędowy: decyzja, postanowienie, zarządzenie, protokół, notatka, polecenie, uchwała,
+7. czy zachodzi ryzyko prekluzji, przedawnienia, bezczynności albo bezskuteczności środka.
+
+## 4. Mapa proceduralna
+Stosuj ścieżkę:
+
+`zdarzenie/czynność → kwalifikacja prawna → właściwość organu → środek zwykły → środek nadzwyczajny → kontrola sądowa → wykonanie rozstrzygnięcia → odpowiedzialność odszkodowawcza/dyscyplinarna`
+
+W sprawach publicznoprawnych zawsze rozważ równolegle:
+
+- środek w toku sprawy,
+- skargę na bezczynność/przewlekłość,
+- wniosek o wstrzymanie wykonania,
+- zabezpieczenie dowodów,
+- odpowiedzialność funkcjonariusza/organu,
+- dostęp do akt i informacji publicznej,
+- ochronę danych osobowych i informacji niejawnych.
+
+## 5. Warunki skuteczności
+Sprawdź:
+
+- termin,
+- właściwość organu/sądu,
+- legitymację,
+- interes prawny albo faktyczny,
+- podpis,
+- pełnomocnictwo,
+- opłatę,
+- odpisy,
+- załączniki,
+- dowód doręczenia,
+- wskazanie żądania,
+- wskazanie zarzutów,
+- relację dowód → fakt → norma.
+
+## 6. Matryca dowodowa
+Dla każdego faktu zbuduj tabelę:
+
+| Fakt | Dowód | Źródło | Siła | Luka | Ryzyko |
+|---|---|---|---|---|---|
+
+Typowe dowody:
+
+- decyzje, postanowienia, protokoły, notatki, zarządzenia,
+- korespondencja z organem,
+- nagrania, zdjęcia, logi, metadane,
+- zeznania świadków,
+- dokumentacja medyczna/techniczna/księgowa,
+- opinie biegłych,
+- akty prawa miejscowego,
+- wydruki z BIP, rejestrów, systemów publicznych.
+
+## 7. Zarzuty typowe
+Rozważ co najmniej:
+
+- naruszenie właściwości,
+- naruszenie prawa do udziału w sprawie,
+- brak podstawy prawnej,
+- błędna wykładnia przepisu,
+- dowolna ocena dowodów,
+- brak uzasadnienia,
+- nieproporcjonalność,
+- nierówne traktowanie,
+- naruszenie zaufania do organu,
+- naruszenie terminów,
+- brak rozpoznania istoty sprawy,
+- pominięcie dowodu,
+- wadliwe pouczenie.
+
+## 8. Kontrargumenty organu / strony przeciwnej
+Przewiduj:
+
+- formalny brak legitymacji,
+- spóźnienie środka,
+- brak interesu prawnego,
+- domniemanie prawidłowości dokumentu urzędowego,
+- uznaniowość organu,
+- tajemnicę ustawowo chronioną,
+- bezpieczeństwo publiczne,
+- brak szkody albo związku przyczynowego,
+- nieadekwatność środka.
+
+## 9. Strategia
+Priorytety:
+
+1. zabezpiecz termin i dowód doręczenia,
+2. uzyskaj akta i pełną podstawę rozstrzygnięcia,
+3. oddziel zarzuty formalne od materialnych,
+4. wskaż fakty decydujące, nie wszystkie fakty,
+5. buduj żądanie główne i ewentualne,
+6. przygotuj wariant: organ → sąd administracyjny/cywilny/karny/dyscyplinarny,
+7. oceń, czy korzystniejsze jest uchylenie, zmiana, stwierdzenie nieważności, wznowienie, odszkodowanie lub skarga.
+
+## 10. Orzecznictwo
+Nie wpisuj fikcyjnych sygnatur. Szukaj tylko realnych orzeczeń w:
+
+- SN / NSA / TK,
+- CBOSA,
+- Portalu Orzeczeń Sądów Powszechnych,
+- orzeczeniach sądów dyscyplinarnych, jeżeli publicznie dostępne,
+- LEX/Legalis pomocniczo.
+
+Każde orzeczenie oceniaj według: aktualność, hierarchia sądu, analogiczność stanu faktycznego, linia dominująca/odmienna.
+
+## 11. Ryzyka
+Oceń:
+
+- ryzyko zwrotu/odrzucenia,
+- ryzyko spóźnienia,
+- ryzyko braku legitymacji,
+- ryzyko niewykazania faktu,
+- ryzyko niedopuszczalności dowodu,
+- ryzyko uznania organu,
+- ryzyko kosztowe,
+- ryzyko retorsji służbowej/dyscyplinarnej,
+- ryzyko równoległych postępowań.
+
+## 12. Quality gate
+Przed odpowiedzią lub pismem zastosuj:
+
+- `prawo-polskie-v2/krajowe/shared/POLISH-LAW-FINAL-COMPLETENESS-GATE.md`,
+- `shared/ISAP-AUDIT-PROTOCOL.md`,
+- `shared/TEMPORAL-LAW-CHECK.md`,
+- `shared/LEGAL-QUALITY-GATE.md`,
+- `shared/RISK-ASSESSMENT.md`, jeżeli istnieje,
+- `prawo-polskie-v2/krajowe/shared/FORMAL-CHECK.md`, jeżeli powstaje pismo.
+
+---
+
+## KLUCZOWE AKTY — ZWERYFIKOWANE 2026-08-14 (F-57)
+
+```
+Ustawa o Policji:
+  Dz.U. 2025 poz. 636 t.j. (obwieszczenie Marszałka Sejmu z 10.04.2025)
+  — poprzedni t.j. Dz.U. 2024 poz. 1589 NIEAKTUALNY, zastąpiony przez t.j. 2025.636
+  → nowelizacje uwzględnione w tekście jednolitym 2025.636 m.in.:
+    Dz.U. poz. 1248/2024 (zagrożenie bezpieczeństwa państwa), poz. 1562/2024
+    (oddziały o profilu mundurowym), poz. 1688/2024, poz. 1717/2024, poz. 1871/2024,
+    poz. 179/2025 (Prawo lotnicze)
+  → Dz.U. 2025 poz. 1366 — ⚡ zakwaterowanie funkcjonariuszy (zm. Policji, SG, PSP,
+    ABW, AW, SKW, SWW, SOP jednocześnie) — NOWELIZACJA PO t.j. 2025.636, weryfikuj
+    czy uwzględniona w kolejnym t.j.
+  ⏳ Po t.j.: Dz.U. 2025 poz. 718, 1366; 2026 poz. 187, 421, 646, 760, 815 (od 4.07.2026 —
+    art. 3: nowe brzmienie art. 16 ust. 1 [ŚPB: „art. 12 ust. 1 pkt 1–13 i 17–23"] i art. 18c
+    ust. 1 [urządzenia uniemożliwiające telekomunikację, m.in. po wprowadzeniu trzeciego lub
+    czwartego stopnia alarmowego]), 821, 864, 1004, 1123, 1281
+  ✅ VER: isap.sejm.gov.pl, api.sejm.gov.pl 2026-08-14 (F-57)
+
+Ustawa o środkach przymusu bezpośredniego i broni palnej:
+  Dz.U. 2026 poz. 244 t.j. (obwieszczenie Marszałka Sejmu z 20.02.2026)
+  — poprzednie t.j. Dz.U. 2023 poz. 202 i Dz.U. 2025 poz. 555 NIEAKTUALNE,
+    zastąpione przez t.j. 2026.244
+  ✅ VER: isap.sejm.gov.pl, inforlex.pl (Dz.U. 2026 poz. 244) 2026-08-14 (F-57)
+  ⏳ Po t.j.: Dz.U. 2026 poz. 737, 815 (od 4.07.2026 — art. 15: zm. art. 4 pkt 8 lit. b
+    i pkt 9, dodane art. 11 pkt 16–17 i art. 12 ust. 1 pkt 22–23 [bezzałogowe obiekty
+    pływające i lądowe], nowe brzmienie art. 23, art. 33a ust. 3, dodane art. 33b–33c,
+    art. 47 pkt 8)
+  ⚠️ weryfikuj dalsze zm. w ELI (RZĄD 1) przed każdym powołaniem
+
+Odpowiedzialność odszkodowawcza Skarbu Państwa za działania Policji:
+  → Art. 417 KC (delikt władzy publicznej)
+  → Art. 15e ustawy o Policji — odszkodowanie za bezprawne zatrzymanie
+  → Właściwy: sąd cywilny (nie WSA)
+  → Przedawnienie: 3 lata od dowiedzenia się o szkodzie (art. 4421 KC — weryfikuj)
+
+Skargi na funkcjonariuszy Policji:
+  □ Skarga do przełożonego (art. 227 KPA + przepisy wewn.)
+  □ Skarga do prokuratury (zawiadomienie o przestępstwie)
+  □ Pozew cywilny o odszkodowanie (SO lub SR wg WPS)
+  □ Skarga do RPO
+  □ Skarga do Sejmowej Komisji ds. Służb Specjalnych (dla ABW/AW/CBA)
+```

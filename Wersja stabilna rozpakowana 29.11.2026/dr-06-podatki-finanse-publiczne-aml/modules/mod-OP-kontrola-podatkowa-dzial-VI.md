@@ -1,0 +1,162 @@
+# Moduł — Kontrola podatkowa (Dział VI Ordynacji podatkowej)
+
+**Akt:** OP — t.j. Dz.U. 2026 poz. 622 (zm. po t.j.: 2026/1154 od 2026-09-16 — art. 299; 2026/825 od 2026-09-24 — art. 14i, 14j; 2026/846 od 2026-10-01 — art. 11j, 12, 14b, 17, 17a, 18c, 21, 23v, 52, 59, 60, 62, 62b, 63, 67a, 67d, 74, 75, 76b, 77; 2026/875 [OD 2027-01-01: 2026/875] — art. 67a; 2026/1098 [OD 2027-01-01: 2026/1098] — art. 3b, 297, 298, 299, 299c, 306; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 119zg).
+**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 [OD 2026-11-18: 2026/1446] — art. 1, 2, 33, 33a, 33b, 34, 41, 52, 138i; 2026/1270 [OD 2027-01-01: 2026/1270] — art. 2, 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41, 42, 43, 45, 83, 86, 88).
+**Akt:** UKAS (ustawa o Krajowej Administracji Skarbowej) — t.j. Dz.U. 2026 poz. 1492.
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
+
+v1.0.0 (dodany 2026-08-12, na żądanie użytkownika — kontynuacja
+badania pokrycia DR-06, dotąd CAŁKOWICIE nieobecny temat, mimo że
+to NAJCZĘSTSZY typ kontroli, Z jakim styka SIĘ większość firm —
+ODRĘBNY od już opisanej kontroli celno-skarbowej w
+mod-KAS-kontrola-celno-skarbowa.md)
+
+## Akt prawny
+Ordynacja podatkowa, Dział VI (art. 281-292) — aktualny t.j.
+Dz.U. 2026 poz. 622 ✅ VER: zgodny z mod-OP-ordynacja-podatkowa.md
+
+---
+
+## 1. ⭐⭐⭐ RÓŻNICE WZGLĘDEM KONTROLI CELNO-SKARBOWEJ — TABELA
+PORÓWNAWCZA
+
+```
+| Cecha | KONTROLA PODATKOWA | Kontrola celno-skarbowa |
+|---|---|---|
+| Organ | Naczelnik URZĘDU skarbowego | Naczelnik urzędu CELNO-skarbowego |
+| Właściwość MIEJSCOWA | LOKALNA (wg siedziby firmy) | CAŁE terytorium KRAJU |
+| Zawiadomienie WCZEŚNIEJSZE | WYMAGANE (formularz ZAW-K) | BRAK wymogu |
+| Wszczęcie | PO 7 dniach, PRZED 30 dniem OD doręczenia zawiadomienia | Z CHWILĄ doręczenia UPOWAŻNIENIA |
+| SPRZECIW przedsiębiorcy | ⭐⭐⭐ MOŻLIWY (3 dni ROBOCZE) | BRAK tego mechanizmu |
+| Cel (W ZAŁOŻENIU) | STANDARDOWA weryfikacja | WYKRYWANIE poważnych uchybień (karuzele VAT) |
+| Zakończenie | PROTOKÓŁ kontroli | WYNIK kontroli |
+
+⭐ PODMIOT kontrolowany: kontrola PODATKOWA MOŻE być przeprowadzana
+  U KAŻDEGO przedsiębiorcy — POWÓD wszczęcia NIE MUSI być
+  PODYKTOWANY podejrzeniem NIEPRAWIDŁOWOŚCI — MOŻE to być
+  RUTYNOWE działanie — ZAWSZE rozpoczyna SIĘ Z URZĘDU (NIE na
+  wniosek INNEGO podmiotu)
+```
+
+---
+
+## 2. ⭐⭐⭐ WSZCZĘCIE — ZAWIADOMIENIE I TERMINY
+
+```
+⭐⭐ FORMULARZ: ZAW-K — organ MUSI uprzedzić PODATNIKA Z CO NAJMNIEJ
+  **7-DNIOWYM** wyprzedzeniem
+
+⭐⭐⭐ OKNO CZASOWE: kontrola MOŻE rozpocząć SIĘ NIE WCZEŚNIEJ niż PO
+  **7 DNIACH** i NIE PÓŹNIEJ niż PRZED upływem **30 DNI** OD dnia
+  doręczenia ZAWIADOMIENIA o zamiarze JEJ wszczęcia — PO upływie
+  tego OKNA — KONIECZNE ponowne DORĘCZENIE zawiadomienia
+
+⭐ ROZSZERZONA treść ZAWIADOMIENIA (OD 13.07.2025, Pierwszy Pakiet
+  Deregulacyjny — patrz sekcja 4): MUSI zawierać RÓWNIEŻ WSTĘPNĄ
+  listę DOKUMENTÓW i informacji OCZEKIWANYCH przez organ W toku
+  kontroli — NIE TYLKO podstawowe informacje O samej kontroli
+
+⭐ FORMALNOŚCI PRZY ROZPOCZĘCIU: kontrolujący ZOBOWIĄZANY jest DO
+  okazania LEGITYMACJI służbowej ORAZ doręczenia UPOWAŻNIENIA do
+  przeprowadzenia KONTROLI (wydawanego m.in. PRZEZ naczelnika US,
+  wójta, burmistrza, prezydenta MIASTA, szefa KAS — ZALEŻNIE od
+  RODZAJU podatku)
+
+⭐ MIEJSCE prowadzenia CZYNNOŚCI: siedziba KONTROLOWANEGO, miejsce
+  przechowywania DOKUMENTACJI, miejsca PROWADZENIA działalności —
+  MOŻLIWE RÓWNIEŻ W siedzibie ORGANU podatkowego, ALE TYLKO za
+  ZGODĄ podatnika (⚠️ RÓŻNICA względem kontroli celno-skarbowej,
+  gdzie TAKA zgoda NIE jest wymagana)
+
+⭐ WYJĄTEK — kontrola BEZ uprzedniego zawiadomienia: MOŻLIWA W
+  określonych, WĄSKICH przypadkach (⚠️ szczegółowy katalog NIE
+  zbadany W tej transzy — PUNKT startowy DO dalszego badania)
+```
+
+---
+
+## 3. ⭐⭐⭐ SPRZECIW PRZEDSIĘBIORCY — NAJWAŻNIEJSZE NARZĘDZIE OBRONNE
+
+```
+⭐⭐⭐ TO KLUCZOWA, GENUINE RÓŻNICA względem kontroli celno-skarbowej —
+  TEGO mechanizmu TAM NIE MA
+
+⭐⭐ TERMIN: przedsiębiorca MOŻE wnieść SPRZECIW DO naczelnika urzędu
+  SKARBOWEGO W ciągu **3 DNI ROBOCZYCH** OD dnia WSZCZĘCIA kontroli
+
+⭐ WYMOGI FORMALNE: sprzeciw MUSI zawierać STOSOWNE uzasadnienie —
+  PRZEDSIĘBIORCA MUSI RÓWNIEŻ ZAWIADOMIĆ NA PIŚMIE kontrolujących O
+  fakcie ZŁOŻENIA sprzeciwu
+
+⭐⭐⭐ SKUTEK: wniesienie SPRZECIWU POWODUJE WSTRZYMANIE czynności
+  kontrolnych ORAZ WSTRZYMANIE biegu CZASU trwania kontroli — ⭐ TO
+  BARDZO SILNE narzędzie — praktycznie ZATRZYMUJE kontrolę DO czasu
+  ROZSTRZYGNIĘCIA sprzeciwu
+
+⚠️ PODSTAWA HISTORYCZNA/kontekst przepisu: cytowana W źródłach
+  podstawa TO "art. 84c ustawy O swobodzie działalności gospodarczej"
+  — ⚠️ TA ustawa ZOSTAŁA zastąpiona PRZEZ Prawo przedsiębiorców (od
+  2018) — SPRAWDŹ AKTUALNY odpowiednik przepisu W obecnie
+  obowiązującej ustawie PRZED cytowaniem W konkretnej sprawie
+```
+
+---
+
+## 4. ⭐⭐⭐ ⚡ ŚWIEŻE REFORMY 2025-2026 — PIERWSZY PAKIET
+DEREGULACYJNY (BRZOSKI)
+
+```
+⭐⭐ OD 13.07.2025 R.: rozszerzenie treści ZAWIADOMIENIA (patrz
+  sekcja 2 wyżej) — WIĘKSZA transparentność, przedsiębiorca WIE Z
+  WYPRZEDZENIEM, JAKICH dokumentów będzie WYMAGAŁ organ
+
+⭐⭐⭐ OD 4.11.2025 R. — DWA istotne MECHANIZMY (nowelizacja
+  Ordynacji podatkowej, Dz.U. 2025 poz. 1417 i 1414):
+  1) ⭐⭐⭐ OGRANICZENIE naliczania ODSETEK za ZWŁOKĘ: JEŻELI kontrola
+     PODATKOWA LUB celno-skarbowa TRWA dłużej niż **6 MIESIĘCY** —
+     ODSETKI NIE SĄ naliczane ZA okres PO przekroczeniu tego
+     terminu (Z uwzględnieniem USTAWOWYCH wyłączeń) — ⭐ ISTOTNA
+     OCHRONA podatnika PRZED przewlekłością POSTĘPOWANIA
+     kontrolnego — DOTYCZY OBU typów kontroli
+  2) ZASADA rozstrzygania NIEDAJĄCYCH się usunąć WĄTPLIWOŚCI co DO
+     stanu FAKTYCZNEGO na KORZYŚĆ podatnika — ZASTOSOWANIE W
+     postępowaniach WSZCZYNANYCH z URZĘDU — OGRANICZONA licznymi
+     WYJĄTKAMI (m.in. interes PUBLICZNY, obowiązek DOWODOWY strony)
+     — ⚠️ NIE jest to ZASADA bezwzględna, WYMAGA oceny W
+     konkretnych OKOLICZNOŚCIACH
+
+⭐ OD 1.01.2026 R.: kontrole OPARTE NA analizie RYZYKA — ⭐ MODEL
+  kontroli EWOLUUJE W kierunku BARDZIEJ selektywnego, opartego NA
+  analizie DANYCH — organy WYKORZYSTUJĄ narzędzia ANALITYCZNE do
+  TYPOWANIA przedsiębiorców DO kontroli, ZAMIAST losowego/
+  równomiernego DOBORU
+```
+
+---
+
+## 5. KONTROLA U KONTRAHENTÓW (art. 274c OP)
+
+```
+⭐ ORGAN MOŻE, W TRAKCIE kontroli podatkowej U DANEGO podatnika,
+  weryfikować DOKUMENTY RÓWNIEŻ u JEGO KONTRAHENTÓW (art. 274c
+  Ordynacji podatkowej) — STANDARDOWA praktyka, SZCZEGÓLNIE przy
+  kontrolach VAT i weryfikacji ŁAŃCUCHÓW transakcji (⭐ powiązanie
+  Z mechanizmem "karuzeli VAT"/"znikających podatników" — patrz
+  mod-VAT-podatek-od-towarow-i-uslug.md)
+```
+
+---
+
+## Połącz z
+- DR-06/mod-KAS-kontrola-celno-skarbowa (KONTROLA celno-skarbowa —
+  odrębny, POWAŻNIEJSZY tryb, TA SAMA rodzina proceduralna)
+- DR-06/mod-OP-ordynacja-podatkowa (ogólne zasady OP, W TYM
+  nadpłata — sekcja 4a)
+- DR-06/mod-VAT-podatek-od-towarow-i-uslug (mechanizm KARUZELI VAT,
+  powiązany Z kontrolą U kontrahentów)
+
+## Weryfikacja online
+```
+web_search: "kontrola podatkowa Dział VI Ordynacja podatkowa isap 2026"
+web_search: "Pierwszy Pakiet Deregulacyjny kontrola podatkowa zmiany 2026"
+```
