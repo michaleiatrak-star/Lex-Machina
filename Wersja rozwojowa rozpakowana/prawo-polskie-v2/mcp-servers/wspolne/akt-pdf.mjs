@@ -1,9 +1,9 @@
 // WYGENEROWANE z aplikacji Lex Machina (app/lex-runtime/src: pdf-text-extractor.ts, core-law-index.ts,
-// core-law-footnotes.ts, source-anchor.ts; commit cf4ac82a) — nie edytować ręcznie.
+// core-law-footnotes.ts, source-anchor.ts; commit 9b7543c9) — nie edytować ręcznie.
 // Ten sam odczyt PDF t.j. co RAG aplikacji (wiersze z geometrii, przypisy, brzmienie obowiązujące).
 // Regeneracja: w aplikacji `npm run build:akt-pdf` (app/lex-runtime/scripts/akt-pdf.entry.ts).
 
-// src/pdf-text-extractor.ts
+// app/lex-runtime/src/pdf-text-extractor.ts
 var DEFAULT_PDF_MAX_BYTES = 16 * 1024 * 1024;
 var GLUE_GAP_EM = 0.12;
 var SMALL_LINE_MARK = "\u2063";
@@ -69,7 +69,7 @@ function joinLineItems(items, markSmall = false) {
   return out;
 }
 
-// src/warsaw-date.ts
+// app/lex-runtime/src/warsaw-date.ts
 var WARSAW_DATE = new Intl.DateTimeFormat("sv-SE", {
   timeZone: "Europe/Warsaw",
   year: "numeric",
@@ -77,7 +77,7 @@ var WARSAW_DATE = new Intl.DateTimeFormat("sv-SE", {
   day: "2-digit"
 });
 
-// src/legal-act-abbreviations.ts
+// app/lex-runtime/src/legal-act-abbreviations.ts
 var DOTTED = [
   ["k.p.c.", "KPC"],
   ["k.p.k.", "KPK"],
@@ -153,15 +153,15 @@ var STATUTE_TITLE_PATTERNS = STATUTE_TITLES.map(([dotted, title]) => [
   `${title} (${dotted})`
 ]);
 
-// src/verification-ledger.ts
+// app/lex-runtime/src/verification-ledger.ts
 var FRESHNESS_MAX_AGE_MS = 7 * 24 * 60 * 60 * 1e3;
 
-// src/core-law-search.ts
+// app/lex-runtime/src/core-law-search.ts
 var STOPWORDS = new Set(
   "a aby albo ale bez by byc byl byla bylo czy dla do gdy gdzie i ich ile im jak jaka jakie jaki jest jestem jego jej juz ktora ktore ktory kto lub ma mam mi moge moze mozna na nad nie niz o od oraz po pod przez przy sa sie so ta tak tego tej to tu ty w we wiec z za ze zeby zgodnie art ust pkt lit par paragraf ustawa ustawy kodeks kodeksu prosze czym jesli jezeli co mnie moj moja moje".split(" ")
 );
 
-// src/core-law-footnotes.ts
+// app/lex-runtime/src/core-law-footnotes.ts
 var NOTE_START = /^(\d{1,3})\)\s+(?=\p{Lu})/u;
 var NOTE_START_SMALL = /^(\d{1,3}) ?\)\s+(?=\p{Lu})/u;
 var NOTE_VOCABULARY = /^(?:W brzmieniu|W tym brzmieniu|Zdani[ae]|Wyraz|Dodan|Uchylon|Skreślon|Ze zmian|Przez art|Zmian[ay] tekstu|Niniejsz|Oznaczenie|Utracił|Utracił[ay]|Z dniem|Stosownie|Na podstawie|Część wspólna|Wyrok|Uznan|Tracą|Obowiązuje|Wejdzie|Wchodzi|Uchylony|Uchylona|Uchylone|Utrac|Nowe brzmienie|Obecnie|Treść|Zgodnie z|Ustawa|Art\. \d)/u;
@@ -390,7 +390,7 @@ function hasPendingWording(markedText, footnotes, today) {
   return wording.unresolved || wording.pending.length > 0;
 }
 
-// src/source-anchor.ts
+// app/lex-runtime/src/source-anchor.ts
 var TO_SUPERSCRIPT = ["\u2070", "\xB9", "\xB2", "\xB3", "\u2074", "\u2075", "\u2076", "\u2077", "\u2078", "\u2079"];
 function articleHeadingPattern() {
   return /(?:^|\n)\s*(?:Art\.\s*(?<num>\d+[a-z]{0,4})(?:\s*\[\s*(?<sup>\d+)\s*(?<supIn>[a-z]{0,4})\s*\]\s*(?<supAfter>[a-z]{0,4})|\s+(?<supSpaced>\d{1,3})(?<supSpacedLetters>[a-z]{0,4})(?=\s+\.))?\s*\.|Artykuł\s+(?<treaty>\d+[a-z]{0,4})\.?|Art\.\s*(?<from>\d+)\s*[–—-]\s*(?<to>\d+)\s*\.)(?=\s)/gu;
@@ -418,7 +418,7 @@ function normalizeArticleId(raw) {
   return `${marked[1]}${[...digits].map((digit) => TO_SUPERSCRIPT[Number(digit)]).join("")}${letters}`;
 }
 
-// src/eli/eli-countries.ts
+// app/lex-runtime/src/eli/eli-countries.ts
 var pad = (value) => String(value ?? "").padStart(2, "0");
 var parts = (...values) => values.filter((value) => value !== void 0 && value !== "").map((value) => encodeURIComponent(String(value))).join("/");
 var REGISTER = (country) => `https://eur-lex.europa.eu/eli-register/${country}.html`;
@@ -832,11 +832,11 @@ var ELI_COUNTRIES = [
   }
 ];
 
-// src/eli-catalog.ts
+// app/lex-runtime/src/eli-catalog.ts
 var CATALOG_REFRESH_MS = 24 * 60 * 60 * 1e3;
 var AMENDMENTS_RECHECK_MS = 7 * 24 * 60 * 60 * 1e3;
 
-// src/core-law-index.ts
+// app/lex-runtime/src/core-law-index.ts
 var CHECK_AFTER_MS = 24 * 60 * 60 * 1e3;
 var FULL_CHECK_AFTER_MS = 7 * CHECK_AFTER_MS;
 var CHANGES_FRESH_MS = 2 * CHECK_AFTER_MS;
@@ -848,6 +848,7 @@ var PDF_TIMEOUT_MS = 10 * 6e4;
 var USE_CHECK_AFTER_MS = 15 * 60 * 1e3;
 var USE_CHECK_RETRY_AFTER_MS = 5 * 60 * 1e3;
 function joinLineBreakHyphens(text) {
+  text = text.replace(new RegExp(`(\\p{L}+)-[ \\t]*\\n(${SMALL_LINE_MARK}?)[ \\t]*-[ \\t]*(\\p{Ll}+)`, "gu"), "$1-$2$3").replace(/(\p{L}{3,})- (?!(?:i|oraz|lub|albo|czy|a|bądź|ani)(?!\p{L}))(\p{Ll}{3,})/gu, "$1-$2");
   const pattern = new RegExp(`(\\p{L}+)-[ \\t]*\\n(${SMALL_LINE_MARK}?)(\\p{Ll}+)`, "gu");
   const words = new Set((text.match(/\p{L}+(?:-\p{L}+)*/gu) ?? []).map((word) => word.toLocaleLowerCase("pl")));
   return text.replace(pattern, (_whole, first, mark, second) => {

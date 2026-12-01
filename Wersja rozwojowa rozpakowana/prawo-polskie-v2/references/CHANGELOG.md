@@ -1,5 +1,6 @@
 # CHANGELOG — prawo-polskie-v2
 
+- 6.123 (2026-12-01): Tekst aktów: łącznik powtórzony na początku wiersza (wodno-/-błotnych) i łącznik rozdzielony w wierszu (wodno- błotnych) sklejane w złożenie; test 47 zapytań, przypadek E03
 - 6.122 (2026-12-01): Windows: ścieżki z / (relpath), odczyt i zapis plików w UTF-8, pdftotext na zamkniętym pliku tymczasowym z -enc UTF-8, ścieżki macOS/Linux posix w wyborze przeglądarki, test KIO bez wyjątku przy awarii źródła; audyt: aliasy DU/2026/1519 i DU/2023/1075 (ELI), T15 tylko wiersze tabel, T31 bez wzmianek w nawiasie i z nazwami złożonymi (zgłoszenie 2026-12)
 - 6.121 (2026-12-01): Konektory: isap_tekst na_dzien sprzed aktualnego t.j. wybiera t.j. obowiązujący wtedy; isap_lookup aktu zmieniającego podaje akty zmieniane; cbosa_sprawdz_sygnature podaje prawomocność i ostrzega o niesprawdzonym uchyleniu wyroku WSA przez NSA (raport 29.11.2026)
 - 6.120 (2026-12-01): Konektory po teście 01.11.2026: SAOS cytator NSA/WSA = OUT_OF_SCOPE, TSUE bez [object Object], CBOSA: awaria = ERROR, brak trafień rozpoznany, odstęp między żądaniami i limit dzienny; ISAP: łącznik złożeń na granicy wiersza (wodno-błotnych); monitoring Sejmu: tempo, szczegóły tylko zmienionych procesów, ustawy zbiorcze z opisu
