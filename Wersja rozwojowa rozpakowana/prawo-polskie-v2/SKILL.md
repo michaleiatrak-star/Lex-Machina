@@ -1,6 +1,6 @@
 ---
 name: prawo-polskie-v2
-version: "6.123"
+version: "6.125"
 type: domain-router
 status: production
 compatibility: "live_web_lookup, cross_skill_file_read"
@@ -10,7 +10,9 @@ dependencies:
     - shared
   # 2026-09-27e: jawna zależność (każdy skill systemu korzysta z `shared`); pole czytane przy imporcie z marketplace
 changelog: |
-  Wersja bieżąca: 6.123 (2026-12-01): Tekst aktów: łącznik powtórzony na początku wiersza (wodno-/-błotnych) i łącznik rozdzielony w wierszu (wodno- błotnych) sklejane w złożenie; test 47 zapytań, przypadek E03
+  Wersja bieżąca: 6.125 (2026-12-01): Mapa Dz.U.: nowe t.j. FUS 2026/1533 i ustawy o stanie wojennym 2026/1543 (ELI), poprzednie t.j. oznaczone jako zastąpione
+  6.124 (2026-12-01): Nowe teksty jednolite z ELI: ustawa o emeryturach i rentach z FUS Dz.U. 2026 poz. 1533 (stan prawny 27.10.2026, obejmuje 2026/26 i 2026/425; przepisy 2026/26 od 1.01.2027 jako brzmienie przyszłe) i ustawa o stanie wojennym Dz.U. 2026 poz. 1543 (stan prawny 16.11.2026, obejmuje 2026/252)
+  6.123 (2026-12-01): Tekst aktów: łącznik powtórzony na początku wiersza (wodno-/-błotnych) i łącznik rozdzielony w wierszu (wodno- błotnych) sklejane w złożenie; test 47 zapytań, przypadek E03
   6.122 (2026-12-01): Windows: ścieżki z / (relpath), odczyt i zapis plików w UTF-8, pdftotext na zamkniętym pliku tymczasowym z -enc UTF-8, ścieżki macOS/Linux posix w wyborze przeglądarki, test KIO bez wyjątku przy awarii źródła; audyt: aliasy DU/2026/1519 i DU/2023/1075 (ELI), T15 tylko wiersze tabel, T31 bez wzmianek w nawiasie i z nazwami złożonymi (zgłoszenie 2026-12)
   6.121 (2026-12-01): Konektory: isap_tekst na_dzien sprzed aktualnego t.j. wybiera t.j. obowiązujący wtedy; isap_lookup aktu zmieniającego podaje akty zmieniane; cbosa_sprawdz_sygnature podaje prawomocność i ostrzega o niesprawdzonym uchyleniu wyroku WSA przez NSA (raport 29.11.2026)
   6.120 (2026-12-01): Konektory po teście 01.11.2026: SAOS cytator NSA/WSA = OUT_OF_SCOPE, TSUE bez [object Object], CBOSA: awaria = ERROR, brak trafień rozpoznany, odstęp między żądaniami i limit dzienny; ISAP: łącznik złożeń na granicy wiersza (wodno-błotnych); monitoring Sejmu: tempo, szczegóły tylko zmienionych procesów, ustawy zbiorcze z opisu
@@ -22,8 +24,6 @@ changelog: |
   6.114 (2026-11-14): Mapy aktów w jednej konwencji t.j.: MAPA-AKTOW DR-01…15 uzupełnione o 105 aktów z nagłówków modułów (sekcja RAG bez wpływu na routing), sufiks t.j. w tabelach routingu, LEGAL-REGISTRY: 247 tekstów jednolitych systemu; scripts/mapy_tj.py w dziennym workflow ELI
   6.113 (2026-11-14): DR-15: wskazania z kwalifikatorem (AML, UNRF, KSC, UODO, podmioty zbiorowe, sygnaliści, ustawa antykorupcyjna, KN 2026/515)
   6.112 (2026-11-14): DR-13: wskazania z kwalifikatorem (UPol, ABW/AW, CBA, SKW, SG, ŻW, UOIN, UOO, PSP 2026/1473); UOIN art. 21–23, 29, 35–38 tryby; usunięty nieistniejący akt Dz.U. 2020/2001
-  6.111 (2026-11-14): DR-12: wskazania z kwalifikatorem (USP, PrProk 2026/810, PrAdw, URP, PrNot, komornicy 2026/881, UKSC, kuratorzy 2026/200, regulatorzy)
-  6.110 (2026-11-14): DR-11: wskazania z kwalifikatorem (UODO, KSC 2026/20, PKE 2024/1221, PrAut, PWP, UZNK 2026/85); MiCA — brak krajowej ustawy wykonawczej w ELI, organ oznaczony jako niezweryfikowany
 ---
 
 > **Universal runtime:** przed wykonaniem zastosuj kanoniczny `shared/UNIVERSAL-RUNTIME-ADAPTER.md` z osobnego skilla `shared`. Lokalna sekcja adaptera poniżej jedynie go doprecyzowuje.

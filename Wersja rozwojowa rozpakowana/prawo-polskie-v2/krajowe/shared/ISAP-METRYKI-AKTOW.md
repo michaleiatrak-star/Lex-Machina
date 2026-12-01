@@ -123,7 +123,7 @@
 | Akt / grupa | Stan kontrolny w systemie |
 |---|---|
 | ustawa o systemie ubezpieczeń społecznych | t.j. Dz.U. 2026 poz. 1474 (obwieszczenie 9.10.2026; ELI 2026-11-11; poprzedni t.j. 2026 poz. 199); w t.j. zmiany z datą przyszłą: 2025/1413 od 1.11.2026, 2026/734 od 6.12.2026, 2026/26 od 1.01.2027, 2026/507 od 1.11.2028; sprawdzać późniejsze zmiany |
-| ustawa o emeryturach i rentach z FUS | ISAP wskazuje tekst jednolity Dz.U. 2025 poz. 1749 oraz zmiany 2026; sprawdzać późniejsze zmiany |
+| ustawa o emeryturach i rentach z FUS | t.j. Dz.U. 2026 poz. 1533 (stan prawny 27.10.2026; obejmuje zmiany 2026/26 i 2026/425); sprawdzać późniejsze zmiany |
 | ustawa rehabilitacyjna | tekst jednolity Dz.U. 2026 poz. 884 (✅ VER 2026-09-01 RZĄD 1 (ELI DU/2026/884: obwieszczenie 19.06.2026, ogł. 1.07.2026, obowiązujący; DU/2025/913 — status wygaśnięcie aktu)); poprzedni t.j. 2025 poz. 913 — wygasł; sprawdzać późniejsze zmiany |
 | Prawo o ustroju sądów powszechnych | ISAP wskazuje tekst jednolity Dz.U. 2024 poz. 334 oraz późniejsze zmiany 2025/2026; używać tekstu ujednoliconego ISAP na dzień kontroli |
 | Prawo o adwokaturze | ISAP wskazuje tekst jednolity Dz.U. 2024 poz. 1564 oraz akty wykonawcze i zmiany; kontrolować aktualny tekst ujednolicony |

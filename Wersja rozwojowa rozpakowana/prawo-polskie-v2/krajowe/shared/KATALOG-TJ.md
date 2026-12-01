@@ -15,7 +15,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | Dekret Polskiego Komitetu Wyzwolenia Narodowego — o wymiarze kary dla faszystowsko-hitlerowskich zbrodniarzy winnych zabójstw i znęcania się nad ludnością cywilną i jeńcami oraz dla zdrajców Narodu Polskiego | Dz.U. 1946 poz. 377 t.j.; zm. po t.j.: 1947/390 od 1947-11-05, 1948/124 od 1948-04-10, 1949/238 od 1949-07-01 | DR-10 | podstawa prawna: o tymczasowym trybie wydawania dekretów z mocą ustawy |
 | Dekret — o rejestracji i umarzaniu niektórych dokumentów na okaziciela emitowanych przed dniem 1 września 1939 r | Dz.U. 1948 poz. 190 t.j. | DR-10 | podstawa prawna: o trybie wydawania dekretów z mocą ustawy |
 | Dekret — o uwłaszczeniu i o uregulowaniu innych spraw, związanych z reformą rolną i osadnictwem rolnym | Dz.U. 1959 poz. 78 t.j.; zm. po t.j.: 1961/161 od 1961-07-21, 1971/250 od 1971-11-04, 1990/198 od 1990-05-27, 1998/668 od 1999-01-01 | DR-10 | tytuł (heurystyka) |
-| FUS — o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych | Dz.U. 2025 poz. 1749 t.j.; zm. po t.j.: 2025/1159 od 2026-01-01, 2026/425 od 2026-04-14, 2026/26 [OD 2027-01-01: 2026/26] | DR-04 | nagłówek modułu |
+| FUS — o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych | Dz.U. 2026 poz. 1533 t.j. (stan prawny 27.10.2026, ELI 2026-12-01); w t.j. brzmienie przyszłe: 2026/26 [OD 2027-01-01: 2026/26] | DR-04 | nagłówek modułu |
 | KC — Kodeks cywilny | Dz.U. 2026 poz. 795 t.j.; zm. po t.j.: 2026/507 [OD 2028-11-01: 2026/507] | DR-02, DR-07, DR-09, DR-10, DR-11, DR-12 | nagłówek modułu |
 | KK — Kodeks karny | Dz.U. 2026 poz. 1342 t.j.; zm. po t.j.: 2026/1466 [OD 2026-11-21: 2026/1466] | DR-01, DR-02, DR-03, DR-09, DR-11, DR-13, DR-15 | nagłówek modułu |
 | KKS — Kodeks karny skarbowy | Dz.U. 2025 poz. 633 t.j.; zm. po t.j.: 2026/347 od 2026-03-18, 2026/421 od 2026-04-14, 2026/901 od 2026-07-21, 2026/846 od 2026-10-01 | DR-03, DR-06 | nagłówek modułu |
@@ -2635,7 +2635,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | USUDE — o świadczeniu usług drogą elektroniczną | Dz.U. 2024 poz. 1513 t.j.; zm. po t.j.: 2026/1296 od 2026-11-06 | DR-11 | nagłówek modułu |
 | USW — o samorządzie województwa | Dz.U. 2026 poz. 720 t.j. | DR-08 | nagłówek modułu |
 | USW — o stanie wyjątkowym | Dz.U. 2017 poz. 1928 t.j. | DR-01 | nagłówek modułu |
-| USWoj — o stanie wojennym oraz o kompetencjach Naczelnego Dowódcy Sił Zbrojnych i zasadach jego podległości konstytucyjnym organom Rzeczypospolitej Polskiej | Dz.U. 2025 poz. 504 t.j.; zm. po t.j.: 2026/252 od 2026-04-03 | DR-01 | nagłówek modułu |
+| USWoj — o stanie wojennym oraz o kompetencjach Naczelnego Dowódcy Sił Zbrojnych i zasadach jego podległości konstytucyjnym organom Rzeczypospolitej Polskiej | Dz.U. 2026 poz. 1543 t.j. (stan prawny 16.11.2026, ELI 2026-12-01) | DR-01 | nagłówek modułu |
 | USygn — o ochronie sygnalistów | Dz.U. 2024 poz. 928 (akt pierwotny, bez t.j.) | DR-05, DR-15 | nagłówek modułu |
 | USZAI — o samorządach zawodowych architektów oraz inżynierów budownictwa | Dz.U. 2025 poz. 1783 t.j.; zm. po t.j.: 2026/1161 od 2026-10-02 | DR-09 | nagłówek modułu |
 | UTD — o transporcie drogowym | Dz.U. 2025 poz. 1490 t.j.; zm. po t.j.: 2025/1843 od 2026-01-01, 2025/1676 od 2026-03-03, 2025/1795 od 2026-03-18, 2026/982 od 2026-08-06, 2026/875 [OD 2027-01-01: 2026/875] | DR-09 | nagłówek modułu |

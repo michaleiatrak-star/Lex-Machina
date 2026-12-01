@@ -55,7 +55,7 @@ Mapa pokazuje wyłącznie bieżący stan pokrycia używany przez system. Histori
 
 ## Ustawa o emeryturach i rentach z FUS
 
-**Baza operacyjna:** Dz.U. 2025 poz. 1749 t.j.; fresh gate przed cytowaniem jednostki.
+**Baza operacyjna:** Dz.U. 2026 poz. 1533 t.j.; fresh gate przed cytowaniem jednostki.
 
 | Zakres | Status bieżący | Dowód pokrycia |
 |---|---|---|

@@ -1,7 +1,7 @@
 0053d557b3770071af8e0a415eaae342e885a09269f638ea5f38bd38e4bf087b  ./JURYSDYKCJA.md
 f1cdf3365cc65a0884824ee41adb40058b6541d2073a03b2d7b6978e1d62d5f9  ./PORTABILITY-MANIFEST.md
-ab0d73f1338b584052f118485a4f6afbf01bbfe52d01c67188171e454e957b1c  ./ROUTING-MAP.md
-f74d475751cd4d721d4c7a83bad144c3df1f7c79d3ef273572412cefe27d1805  ./SKILL.md
+5e64331efc1b2b937fa33aefb8e220155c11905d63aa0ed148a611ea25ce0364  ./ROUTING-MAP.md
+a7c7b3d0e860eb4f5a70b3dcd08b5a6383079480578da688a62dad101bb993b6  ./SKILL.md
 9534a6fc6d1ced5da09bf3de3cd8763e08a0cbe70a3b41813ce56de9f74c9015  ./agents/openai.yaml
 51a6923974188748638a424aa59b42b6afad2d910f910a1d43bb13ee10f3ce26  ./assets/icon.svg
 c07fe8367fe79ca5c5e2b5338523373f221a16a7a6f88eea95cda4bd7a825653  ./krajowe/analiza-sadowa-v6/references/koszty-terminy.md
@@ -45,8 +45,8 @@ dd6c027949d9c5cac13694bb7e7860ebdf844fcc3d25265fd907237e0e906855  ./krajowe/shar
 1bfe93669d93f94b3ae9c6294895e2c6bf18971ceeb378a1256550e850d7e179  ./krajowe/shared/FORMAT-CYTOWANIA.md
 1966e68e4895505292146c9b361691dc20c3c1dd3612ae4e845e50cc271f56a3  ./krajowe/shared/HIERARCHIA-ZRODEL.md
 aaaa96d66b0d54c0287fd899c482f3930167a5a0dfe4d7f863947b9e8148843a  ./krajowe/shared/INTERPRETACJE-URZEDOWE.md
-7eec811d2276b04d611b89f74f5bcc43a431fb185d321ee71f379c815e3c4f91  ./krajowe/shared/ISAP-METRYKI-AKTOW.md
-405ffd9c316c9c0a0820581f52566d8d66837f4d4cbed9426af01d5ab50aba90  ./krajowe/shared/KATALOG-TJ.md
+2238a2b00505561953977da085869f1911a7f775f38e221f19b3ec3338182415  ./krajowe/shared/ISAP-METRYKI-AKTOW.md
+fdb883bd39237ce2ac0416f994f4276d732254dadad93f674bb257adff6e8e0b  ./krajowe/shared/KATALOG-TJ.md
 df82047619819ad2c7a552f4206ee63d4d75f536b9feabdf47ffe695f9dcaaae  ./krajowe/shared/KONFLIKT-DZIEDZIN.md
 05e1907ce1474a3a785e31752b5f734bbd2a99102ec59242ffe2d711e54c4b1e  ./krajowe/shared/LEGAL-REGISTRY.md
 31af9a7506e9edd134a3d6e1697b8a07a14deae4171afe36596d079b4949d506  ./krajowe/shared/MOD-IDENTYFIKACJA-STRONY-UMOWY.md
@@ -106,7 +106,7 @@ f1162baa6b9dc3fc6611484c9709ce596f3731b90ef225f9e8dcedb7dd87c605  ./krajowe/shar
 5d4d4e90706ca39ff83ac6dba58edd56c24cfc2aee8103d40a868c288fad6df8  ./krajowe/shared/orka-bas-leksykon/czesc-06-priorytety-P1.md
 0df60641cdd8bd5482ac8274d63fecc6082bb63c223ecf716e4e60ee02e59357  ./krajowe/shared/orka-bas-leksykon/czesc-07-priorytety-P2-bas-v18.md
 f86d87ff0e95d7da3f4f26f95e58570bdd7c3fca85e5afce39d521095a8c2932  ./krajowe/shared/orka-bas-leksykon/czesc-08-praktyka-prawnicza.md
-4d777e95a26cda2f3c8974aafd0d418337e088a128899f2d26e5b8507b6b0a38  ./krajowe/shared/terminy.md
+6898621803655ed0fb3345861dac567857c1eb5b6bee51bd09113f4bf081b178  ./krajowe/shared/terminy.md
 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986  ./mcp-servers/LICENSE
 1f7210efaf360e363240a550681c0638fd314c1f9ff2ebbe963b748249baea19  ./mcp-servers/README.md
 4112eef912f14c80d199c437eede13e3d03f9e27b05f9696a586e0831a333ea4  ./mcp-servers/cbosa-example/cbosa-mcp-server.js
@@ -194,5 +194,5 @@ f516617dbeb8440625f4253f69a16d82523f778d35cfd8a4f3f867088f92fd3e  ./mcp-servers/
 37db3fcf1fd27379de4b60519712293c7456b62dadf3a55deffb25cc45b44921  ./mcp-servers/wspolne/sesja-przegladarki.mjs
 dd57ad59b047ce6e68151a423de62c7f51a995ef146374808a2db819e709ce5a  ./mcp-servers/wspolne/test_siec.mjs
 7e3d6c1b6276af819972fc937925e31858f9cc928adbdc891b23dfa3ea622061  ./mcp-servers/zbuduj_pakiet.py
-dd59b7735db28a8815355870ba7a5e1069c1db79b4466c001af2cb9f9e168f6c  ./references/CHANGELOG.md
+d19b044c081d3900f714a2d6ae47db9970e6e10bbdcdb7fd78ca54c038b2f992  ./references/CHANGELOG.md
 68b8052c1361e3a07733ee1fd2ad97e9169620b287e603c50b217ba4ffb57c48  ./references/HISTORIA-ZMIAN-PLIKOW.md

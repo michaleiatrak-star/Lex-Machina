@@ -68,7 +68,7 @@ ręcznie — nie ma testu, który by tego pilnował.
 | **3 tygodnie** ⚠️ | Apelacja cywilna, gdy **przedłużono termin** do sporządzenia uzasadnienia; sąd zawiadamia o tym stronę, a przy błędnym pouczeniu apelację uważa się za wniesioną w terminie | **art. 369 § 1¹ KPC** |
 | **14 dni** | Apelacja karna | art. 445 §1 KPK |
 | **14 dni** | **Odwołanie od decyzji** administracyjnej — od doręczenia, a gdy decyzję ogłoszono ustnie — od ogłoszenia; ⚠️ przepisy szczególne mogą przewidywać inne terminy (§ 3) | **art. 129 § 2 KPA** |
-| **14 dni** | Sprzeciw od orzeczenia lekarza orzecznika ZUS do komisji lekarskiej — od **doręczenia** orzeczenia; wnoszony za pośrednictwem jednostki ZUS; po terminie komisja nie rozpatruje (przywrócenie — ust. 2c) | art. 14 ust. 2a–2c ustawy FUS (t.j. `Dz.U. 2025 poz. 1749`, ✅ RZĄD 1 2026-09-16f) — ⏳ **do 31.12.2026**; od **1.01.2027** art. 14 ust. 2a–6 FUS uchylone, sprzeciw — **art. 85f ustawy o systemie ubezpieczeń społecznych** (14 dni; ustawa `Dz.U. 2026 poz. 26`, art. 43 pkt 3 — ✅ RZĄD 1 2026-09-17o; korekta: odczyt 16f pominął KROK 2C) |
+| **14 dni** | Sprzeciw od orzeczenia lekarza orzecznika ZUS do komisji lekarskiej — od **doręczenia** orzeczenia; wnoszony za pośrednictwem jednostki ZUS; po terminie komisja nie rozpatruje (przywrócenie — ust. 2c) | art. 14 ust. 2a–2c ustawy FUS (t.j. `Dz.U. 2026 poz. 1533`, ✅ RZĄD 1 2026-09-16f) — ⏳ **do 31.12.2026**; od **1.01.2027** art. 14 ust. 2a–6 FUS uchylone, sprzeciw — **art. 85f ustawy o systemie ubezpieczeń społecznych** (14 dni; ustawa `Dz.U. 2026 poz. 26`, art. 43 pkt 3 — ✅ RZĄD 1 2026-09-17o; korekta: odczyt 16f pominął KROK 2C) |
 | **14 dni** | Odstąpienie od umowy (internet/poza lokalem) | art. 27 ustawy PK |
 | **⚠ 21 dni** | Odwołanie od wypowiedzenia (§ 1); żądanie przywrócenia / odszkodowania po rozwiązaniu bez wypowiedzenia **lub wygaśnięciu** (§ 2); nawiązanie umowy — od doręczenia odmowy (§ 3) | **art. 264 § 1–3 KP** (korekta 2026-09-16f: dyscyplinarka to § 2, nie § 1) |
 | **30 dni** | **Skarga do WSA** na rozstrzygnięcie — od doręczenia skarżącemu | **art. 53 § 1 PPSA** |
@@ -798,7 +798,7 @@ odwołania (art. 457 ust. 1 pkt 2).
 
 ✅ [VER] RZĄD 1 2026-09-17o — ustawa o zwolnieniach grupowych t.j. `Dz.U. 2026 poz. 1195`; ustawa
 o ochronie sygnalistów `Dz.U. 2024 poz. 928`; ustawa o zatrudnianiu pracowników tymczasowych t.j.
-`Dz.U. 2025 poz. 236`; FUS t.j. `2025/1749` + ustawa `2026/26` (etapami); KPC `2026/468`; KSCU `2025/1228`.
+`Dz.U. 2025 poz. 236`; FUS t.j. `2026/1533` (obejmuje 2026/26; część przepisów od 1.01.2027); KPC `2026/468`; KSCU `2025/1228`.
 
 | Termin | Czynność | Podstawa |
 |---|---|---|
