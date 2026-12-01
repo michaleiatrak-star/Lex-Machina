@@ -244,7 +244,9 @@ export function normalizujTsue(bindings, zapytanie) {
       url_zrodlowy: `https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:${c}` });
   }
   const lista = [...po.values()].sort((a, b) => String(b.data_publikacji_lub_wyroku).localeCompare(String(a.data_publikacji_lub_wyroku)));
-  if (!lista.length) return { status: "NOT_FOUND", ...baza, uwaga: `Brak orzeczeń TSUE dla: ${zapytanie}.` };
+  // Zapytanie to obiekt parametrów: w komunikacie jego wartości, nie „[object Object]” (test konektorów 01.11.2026).
+  const opis = typeof zapytanie === "object" && zapytanie ? ["sygnatura", "ecli", "celex", "fraza"].map((k) => zapytanie[k]).filter(Boolean).join(", ") || "podane kryteria" : String(zapytanie);
+  if (!lista.length) return { status: "NOT_FOUND", ...baza, uwaga: `Brak orzeczeń TSUE dla: ${opis}.` };
   if (zapytanie.tryb === "fraza") return { status: lista.length > 1 ? "AMBIGUOUS" : "FOUND", ...baza, liczba_trafien: lista.length, kandydaci: lista.map((k) => ({ ...k, rola: "KANDYDAT" })) };
   const glowny = lista.find((k) => k.celex.charAt(6) === "J") ?? lista[0];
   return { status: "FOUND", ...baza, result: glowny, powiazane: lista.filter((k) => k !== glowny),

@@ -90,9 +90,15 @@ export function extractDocIds(html) {
   }
   return out;
 }
+// Strona bez trafień nie ma licznika „Znaleziono N orzeczeń”, tylko komunikat o braku wyników: to
+// zero trafień, nie zmiana strony (test konektorów 01.11.2026: „II OSK 2629/31”, „II SA/Kr 1234/03”
+// dawały „możliwy drift HTML”). Strona wyszukiwarki rozpoznawana po formularzu kryteriów.
+const NO_HITS_RE = /Nie\s+znaleziono\s+(?:żadnych\s+)?orzecze[ńn]|Brak\s+orzecze[ńn]\s+spełniających|Nie\s+znaleziono\s+dokument[óo]w|Liczba\s+znalezionych\s+orzecze[ńn]:\s*0\b/i;
 export function extractTotal(html) {
-  const m = unescapeHtml(html).match(TOTAL_RE);
-  return m ? Number(m[1]) : null;
+  const text = unescapeHtml(html);
+  const m = text.match(TOTAL_RE);
+  if (m) return Number(m[1]);
+  return NO_HITS_RE.test(text) ? 0 : null;
 }
 export function normalizeCaseNumber(s) {
   return unescapeHtml(s ?? "").replace(/\u00a0/g, " ").trim().toUpperCase()
@@ -276,6 +282,23 @@ export async function zPonowieniem(proba, { przerwa = 1500, prob = 3, budzet = p
   }
 }
 
+// Odstęp między KAŻDYM żądaniem HTTP do CBOSA w tym procesie, także ponowieniem i stroną wyników
+// (test konektorów 01.11.2026: 17 wywołań narzędzi dało ok. 100 połączeń przez ponowienia), oraz
+// dzienny limit liczony przed wysłaniem. LEX_CBOSA_ODSTEP_MS / LEX_CBOSA_LIMIT_DZIENNY zmieniają wartości.
+let ostatnieZadanie = 0;
+let dzienLicznika = "";
+let zadanDzis = 0;
+async function odczekajNaCbosa() {
+  const dzien = new Date().toISOString().slice(0, 10);
+  if (dzien !== dzienLicznika) { dzienLicznika = dzien; zadanDzis = 0; }
+  const limit = Number(process.env.LEX_CBOSA_LIMIT_DZIENNY ?? 2000);
+  if (zadanDzis >= limit) throw new Error(`CBOSA: dzienny limit ${limit} żądań wyczerpany (ochrona źródła) — spróbuj jutro`);
+  const odstep = Number(process.env.LEX_CBOSA_ODSTEP_MS ?? 1500);
+  const czekaj = ostatnieZadanie + odstep - Date.now();
+  ostatnieZadanie = Math.max(Date.now(), ostatnieZadanie + odstep);
+  zadanDzis += 1;
+  if (czekaj > 0) await new Promise((r) => setTimeout(r, czekaj));
+}
 class Sesja {
   constructor() { this.cookies = new Map(); }
   zadanie(url, init = {}) { return zPonowieniem(() => this.jednoZadanie(url, init)); }
@@ -285,6 +308,7 @@ class Sesja {
       if (u.protocol !== "https:" || u.hostname !== HOST) throw new Error(`Odmowa: host spoza CBOSA (${u.host})`);
       const headers = { "User-Agent": process.env.LEX_CBOSA_USER_AGENT || "lex-machina-cbosa/1.0", Accept: "text/html,application/xhtml+xml,*/*;q=0.8", "Accept-Language": "pl-PL,pl;q=0.9", ...(init.headers ?? {}) };
       if (this.cookies.size) headers.Cookie = [...this.cookies].map(([k, v]) => `${k}=${v}`).join("; ");
+      await odczekajNaCbosa();
       const r = await fetch(url, { ...init, headers, redirect: "manual", signal: sygnal(40000), lexPowtarzalne: true }); // wyszukiwarka i odczyt niczego nie zmieniają
       for (const c of r.headers.getSetCookie?.() ?? []) { const [kv] = c.split(";"); const i = kv.indexOf("="); if (i > 0) this.cookies.set(kv.slice(0, i).trim(), kv.slice(i + 1).trim()); }
       if (r.status >= 300 && r.status < 400 && r.headers.get("location")) {
@@ -382,7 +406,10 @@ server.registerTool("cbosa_pobierz", {
       uwaga: d.brak_metadanych ? `Karta bez pól: ${d.brak_metadanych.join(", ")} (inny układ karty) — treść odczytana. ${SNAP}` : SNAP });
   } catch (e) {
     // Dokument odczytany, ale niekompletny/zmieniony układ (fail-closed parsera) = OUT_OF_SCOPE; awaria kanału = ERROR.
-    if (/HTTP|sieci|Połączenie|TLS|DNS|limicie czasu|Niekompletny transport|Niekompletny HTML|fetch failed/i.test(String(e?.message ?? e))) return tekst({ ...blad(e), snapshot: "🟨" });
+    // Także zerwane gniazdo undici (UND_ERR_SOCKET, „other side closed”) w przyczynie błędu: test
+    // konektorów 01.11.2026 dostał tu OUT_OF_SCOPE dla 24D0465448 przy awarii sieci.
+    const opis = `${String(e?.message ?? e)} ${e?.cause?.code ?? ""} ${e?.cause?.message ?? ""}`;
+    if (/HTTP|sieci|Połączenie|TLS|DNS|limicie czasu|Niekompletny transport|Niekompletny HTML|fetch failed|UND_ERR|socket|other side closed|terminated|ECONN|ETIMEDOUT|ENOTFOUND|EAI_AGAIN/i.test(opis)) return tekst({ ...blad(e), snapshot: "🟨" });
     return tekst({ status: "OUT_OF_SCOPE", query_type: "orzeczenie", source: "cbosa", powod: String(e?.message ?? e), retrieved_at: new Date().toISOString() });
   }
 });

@@ -112,6 +112,11 @@ export function sadIRok(syg) {
   m = t.match(new RegExp(`^[IVX]+\\s+(?:${REPERT_SN})\\s+\\d+\\/(\\d{2,4})$`)); if (m) return { courtType: "SUPREME", rok: rok(m[1]) };
   return null;
 }
+/** Sygnatura sądu administracyjnego (NSA, WSA): „II OSK 123/20”, „I OPS 5/17”, „II SA/Wa 1/25”. */
+export function sygnaturaAdministracyjna(syg) {
+  const t = String(syg ?? "").trim().replace(/\s+/g, " ");
+  return /^[IVX]+\s+(?:OSK|FSK|GSK|OPS|FPS|GPS|OZ|FZ|GZ|OW|SA|SAB|SO|SAF)\b/i.test(t) || /^[IVX]+\s+SA[B]?\/[A-Za-zżźćńółęąś]{2,3}\s+\d+\/\d{2,4}$/i.test(t);
+}
 export function pozaZasiegiem(syg, courtType, dataOd) {
   const r = sadIRok(syg) ?? (courtType ? { courtType, rok: dataOd ? Number(String(dataOd).slice(0, 4)) : null } : null);
   const z = r && ZASIEG[r.courtType];
@@ -478,6 +483,13 @@ server.registerTool("saos_cytator", {
     dataOd: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional().describe("tylko orzeczenia od tej daty"),
   },
 }, async ({ sygnatura, dataOd }) => {
+  // Sygnatura NSA/WSA: SAOS ich nie obejmuje, więc status OUT_OF_SCOPE, nie NOT_FOUND (model czyta
+  // najpierw status; test konektorów 01.11.2026: II OPS 6/19, I OPS 5/17).
+  if (sygnaturaAdministracyjna(sygnatura)) {
+    return { content: [{ type: "text", text: JSON.stringify({ status: "OUT_OF_SCOPE", query_type: "cytowania", source: "saos", snapshot: "🟨",
+      powod: `SAOS nie obejmuje NSA ani WSA, więc nie zna cytowań ${sygnatura}. Źródło właściwe: CBOSA (orzeczenia.nsa.gov.pl). Brak wyniku tutaj NIE oznacza braku cytowań.`,
+      retrieved_at: new Date().toISOString() }, null, 2) }] };
+  }
   try {
     const { items, total } = await kandydaciCytujacy(sygnatura, dataOd);
     const norm = (x) => String(x).replace(/\s+/g, " ").replace(/\s*\/\s*/g, "/").trim().toUpperCase();

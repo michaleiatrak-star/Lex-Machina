@@ -6,7 +6,6 @@
 **Modułowy system skilli prawniczych AI dla prawa polskiego, z twardymi bramkami antyhalucynacyjnymi**
 
 [![License: GPL v3](https://img.shields.io/badge/License-GPL%20v3-blue.svg)](LICENSE)
-[![Stable](https://img.shields.io/badge/stable%20%2F%20stabilna-29.11.2026-2A6F50.svg)](#versioning)
 [![Development](https://img.shields.io/badge/development%20%2F%20rozwojowa-active-orange.svg)](#versioning)
 [![Skills](https://img.shields.io/badge/skills%20%2F%20skille-32-8A2BE2.svg)](#skill-catalogue)
 [![Platform](https://img.shields.io/badge/platform-Claude%20%C2%B7%20ChatGPT%20%C2%B7%20Codex%20%C2%B7%20Grok-D97757.svg)](#llm-compatibility)
@@ -83,7 +82,7 @@ provision or judgment passes the gates, and the result carries a visible verific
 **Where the gates live:** host-neutral gates and modules are in `shared/`. Everything specific
 to Polish law (HARDGATE, SYGNATURY, source hierarchy, consolidated-text catalogue, change
 register) is in the Polish-law package `prawo-polskie-v2/krajowe/`. Skills reach it through
-`JUR:` keys listed in [`prawo-polskie-v2/JURYSDYKCJA.md`](Wersja%20stabilna%20rozpakowana%2029.11.2026/prawo-polskie-v2/JURYSDYKCJA.md).
+`JUR:` keys listed in [`prawo-polskie-v2/JURYSDYKCJA.md`](Wersja%20rozwojowa%20rozpakowana/prawo-polskie-v2/JURYSDYKCJA.md).
 For common-law and Nordic jurisdictions there are separate method files
 (`shared/RODZINA-PRAWA-COMMON-LAW.md`, `shared/RODZINA-PRAWA-NORDYCKIE.md`).
 
@@ -91,7 +90,7 @@ For common-law and Nordic jurisdictions there are separate method files
 
 ### LLM compatibility
 
-Both the stable (29.11.2026) and the development versions are host-neutral. The same skills
+The skills (one version, development) are host-neutral. The same skills
 run on Claude, on OpenAI-compatible hosts (ChatGPT, Codex, API, Atlas) and on Grok,
 without rewriting the methodology or the gates. The whole set has been tested on Claude
 and ChatGPT. Skills are plain Markdown read under one shared adapter, so operation names
@@ -99,7 +98,7 @@ from one runtime are treated as semantics, not as a requirement for a vendor's A
 
 | Element | Location | Role |
 |---|---|---|
-| Runtime adapter | [`shared/UNIVERSAL-RUNTIME-ADAPTER.md`](Wersja%20stabilna%20rozpakowana%2029.11.2026/shared/UNIVERSAL-RUNTIME-ADAPTER.md) | One execution contract: maps host-dependent operations (`view`, `web_search`, `web_fetch`, `create_file`, `show_widget`) to native host functions or equivalents |
+| Runtime adapter | [`shared/UNIVERSAL-RUNTIME-ADAPTER.md`](Wersja%20rozwojowa%20rozpakowana/shared/UNIVERSAL-RUNTIME-ADAPTER.md) | One execution contract: maps host-dependent operations (`view`, `web_search`, `web_fetch`, `create_file`, `show_widget`) to native host functions or equivalents |
 | OpenAI manifest | `<skill>/agents/openai.yaml` | registers the skill for OpenAI hosts (`products: chatgpt, codex, api, atlas`), `allow_implicit_invocation`; present in all 32 skills |
 | Integrity manifest | `<skill>/PORTABILITY-MANIFEST.md`, `CHECKSUMS.sha256` | file list with SHA-256, proof that moving between hosts loses nothing |
 | `compatibility:` field | `SKILL.md` frontmatter | host operations the skill needs (or their adapter equivalents) |
@@ -123,8 +122,6 @@ Lex-Machina/
 ├── skills-release.json                       signed skills release (automatic app updates)
 ├── scripts/                                  release, repack and archive-check scripts
 ├── benchmark/                                results on case banks (by date)
-├── WERSJA STABILNA 29.11.2026/               packed skills (.zip), stable
-├── Wersja stabilna rozpakowana 29.11.2026/   skill sources, stable
 ├── WERSJA ROZWOJOWA/                         packed skills (.zip), development
 └── Wersja rozwojowa rozpakowana/             skill sources, development (current changes land here)
     ├── shared/                               host-neutral gates, MOD-* modules, runtime adapter, tools/
@@ -136,8 +133,7 @@ Lex-Machina/
     └── audyt-systemu-v4/                     governance: AUDIT-JOURNAL, Dz.U. maps, METODYKA-MODULY-DR
 ```
 
-The stable directory has the same structure, without the plugin-channel files
-(`.claude-plugin/`, `.mcp.json`). Each skill is a folder with `SKILL.md` at its root; you
+Each skill is a folder with `SKILL.md` at its root; you
 always upload the **whole folder**.
 
 <a id="skill-catalogue"></a>
@@ -201,7 +197,7 @@ What to read to know the system's state:
 |---|---|---|
 | Open flags | [`references/WARN-OTWARTE.md`](Wersja%20rozwojowa%20rozpakowana/audyt-systemu-v4/references/WARN-OTWARTE.md) | everything still to do, in one place; read this instead of the whole journal |
 | Coverage reports | [`references/raporty-pokrycia-2026-08-13/`](Wersja%20rozwojowa%20rozpakowana/audyt-systemu-v4/references/raporty-pokrycia-2026-08-13/) | coverage per code (full / partial / trace) and priorities, as of 13.08.2026 |
-| Consolidated texts | [`krajowe/shared/KATALOG-TJ.md`](Wersja%20stabilna%20rozpakowana%2029.11.2026/prawo-polskie-v2/krajowe/shared/KATALOG-TJ.md) | all 2,664 consolidated texts in force, by DR domain |
+| Consolidated texts | [`krajowe/shared/KATALOG-TJ.md`](Wersja%20rozwojowa%20rozpakowana/prawo-polskie-v2/krajowe/shared/KATALOG-TJ.md) | all 2,664 consolidated texts in force, by DR domain |
 | Dz.U. map | `references/mapa_dzu_*.md` (latest: 2026-10-04) | the date of the legal-state snapshot |
 
 The audit journal (over 1,150 sessions) is a forensic trail for auditors and AI Act art. 12,
@@ -262,20 +258,20 @@ auditor, never an attachment to a pleading.
 ### Sources and portals
 
 Every search goes to a catalogued source base with an assigned reliability tier
-([`HIERARCHIA-ZRODEL.md`](Wersja%20stabilna%20rozpakowana%2029.11.2026/prawo-polskie-v2/krajowe/shared/HIERARCHIA-ZRODEL.md),
-[`PORTALE-BRANZOWE-RZAD-2B.md`](Wersja%20stabilna%20rozpakowana%2029.11.2026/prawo-polskie-v2/krajowe/shared/PORTALE-BRANZOWE-RZAD-2B.md);
+([`HIERARCHIA-ZRODEL.md`](Wersja%20rozwojowa%20rozpakowana/prawo-polskie-v2/krajowe/shared/HIERARCHIA-ZRODEL.md),
+[`PORTALE-BRANZOWE-RZAD-2B.md`](Wersja%20rozwojowa%20rozpakowana/prawo-polskie-v2/krajowe/shared/PORTALE-BRANZOWE-RZAD-2B.md);
 the router loads both through `JUR:hierarchia-zrodel` and `JUR:portale-branzowe`).
 
 | Tier | Sources | Use |
 |---|---|---|
 | 1 | isap.sejm.gov.pl + api.sejm.gov.pl/eli, sejm.gov.pl, eur-lex.europa.eu, dzienniki.gov.pl, UOKiK, PARP, UODO, public information bulletins | the only source of a provision's wording |
-| 2A | sn.pl, orzeczenia.ms.gov.pl, CBOSA (NSA and 16 WSA), trybunal.gov.pl, KIO, SAOS, CURIA, ECHR, disciplinary court portals, official interpretations ([`INTERPRETACJE-URZEDOWE.md`](Wersja%20stabilna%20rozpakowana%2029.11.2026/prawo-polskie-v2/krajowe/shared/INTERPRETACJE-URZEDOWE.md)) | official case law and interpretations |
+| 2A | sn.pl, orzeczenia.ms.gov.pl, CBOSA (NSA and 16 WSA), trybunal.gov.pl, KIO, SAOS, CURIA, ECHR, disciplinary court portals, official interpretations ([`INTERPRETACJE-URZEDOWE.md`](Wersja%20rozwojowa%20rozpakowana/prawo-polskie-v2/krajowe/shared/INTERPRETACJE-URZEDOWE.md)) | official case law and interpretations |
 | 2B | recognised legal and sector portals per DR domain; LEX and Legalis with a licence | commentary and context, always marked as auxiliary |
 | 3 | law firm websites, blogs, NGOs | a lead only; must be cross-checked with tier 1/2A |
 
 MCP connectors (deterministic access, level A): `lex-isap`, `lex-saos`, `lex-cbosa`,
 `lex-eurlex`, `lex-eureka`, `lex-krs`, `lex-wl`, `lex-nbp`, `lex-sudop`, `lex-uodo`. The servers
-are in [`prawo-polskie-v2/mcp-servers/`](Wersja%20stabilna%20rozpakowana%2029.11.2026/prawo-polskie-v2/mcp-servers/)
+are in [`prawo-polskie-v2/mcp-servers/`](Wersja%20rozwojowa%20rozpakowana/prawo-polskie-v2/mcp-servers/)
 (`dist/lex-mcp.mjs`, dependencies bundled, no `npx` and no npm download at start).
 
 | Host | Configuration |
@@ -304,7 +300,7 @@ git clone https://github.com/michaleiatrak-star/Lex-Machina.git
 ```
 
 Skills are in the version directory (unpacked, or as individual `.zip` files in
-`WERSJA STABILNA 29.11.2026/`).
+`WERSJA ROZWOJOWA/`).
 </details>
 
 <details>
@@ -339,8 +335,7 @@ Minimal install: `shared/` + `prawo-polskie-v2/` + `prawny-router-v3/` +
 
 `#<TAG>` pins the catalogue to a skills release; without it you install the current `main`.
 Dependencies (`shared`, DR-01-DR-16, execution skills) install with the router. The
-`dependencies` field needs a current Claude Code CLI (verified on 2.1.296). The stable
-version has no plugin manifests; install it by copying the skill folders.
+`dependencies` field needs a current Claude Code CLI (verified on 2.1.296).
 </details>
 
 <details>
@@ -398,7 +393,6 @@ structured report; final validation is not skipped.
 
    | Version | Directory |
    |---|---|
-   | stable (recommended) | `Wersja stabilna rozpakowana 29.11.2026/` |
    | development | `Wersja rozwojowa rozpakowana/` |
 
 3. Grok installs the skills itself (starting with `shared/`, then the router and DR skills).
@@ -430,27 +424,9 @@ in automatic sessions too.
 
 | Channel | Location | Purpose |
 |---|---|---|
-| **Stable** | `WERSJA STABILNA 29.11.2026/` + `Wersja stabilna rozpakowana 29.11.2026/` | daily work; Claude, OpenAI hosts and Grok |
-| **Development** | `WERSJA ROZWOJOWA/` + `Wersja rozwojowa rozpakowana/` + marketplace | new mechanisms before promotion; every change on `main` is also published as a signed skills release, from which the Lex Machina app updates itself |
+| **Development** | `WERSJA ROZWOJOWA/` + `Wersja rozwojowa rozpakowana/` + marketplace | the only version (the stable one was withdrawn on 01.12.2026); every change on `main` is also published as a signed skills release, from which the Lex Machina app updates itself |
 
-> **Stable release 29.11.2026.** Promotion of the whole development version (32 skills,
-> state of 29.11.2026). At release the stable and development channels have identical skill
-> content; the ZIPs match the unpacked directories byte for byte
-> (`scripts/verify_development_archives.py`). Key versions: `prawny-router-v3` 3.81,
-> `prawo-polskie-v2` 6.119, `shared` 3.99.68, `audyt-systemu-v4` 6.272,
-> `analizator-umow-v1` 1.56, `pisma-procesowe-v3` 5.58, `przesluchanie-swiadkow-v2-min90` 3.34,
-> `analiza-sadowa-v6` 6.20, `dr-02` 3.131, `dr-12` 4.41.
->
-> Changes since 07.10.2026:
-> - Polish law moved into the `prawo-polskie-v2/krajowe/` package (95 modules, 100 `JUR:` keys).
-> - DR modules rewritten as pointers with a qualifier read from ELI (`METODYKA-MODULY-DR`, steps W-1…W-7); catalogue of 2,664 consolidated texts; change register over time; checks against repealed provisions and later amendments; daily ELI workflow.
-> - LEGAL GAUNTLET v3 (E1-E7).
-> - Contract analysis: CAL-GATE as a graph of clause relations, risks in the other side's document, commercial-legal-pl v0.8 scope, AI Act dates after Regulation (EU) 2026/1744.
-> - Witnesses: testimony inventory across all transcripts, rules for challenging a witness, civil vs criminal procedure.
-> - Appeals in practice in DR-02/03/04/05; pleadings during a case (form, scope, style).
-> - A missing document no longer blocks a pleading, a court analysis or an evidence analysis (BRAK-DOK, fast pipeline mode).
-> - Common-law and Nordic method files; disciplinary court portals as tier 2A.
-> - MCP servers moved to `prawo-polskie-v2/mcp-servers/` (`claude_desktop_config.json` paths fixed).
+> **Stable version withdrawn (01.12.2026).** The development version is the only one; its last promotion (29.11.2026) had identical content.
 
 Every change is recorded in the [audit journal](Wersja%20rozwojowa%20rozpakowana/audyt-systemu-v4/references/AUDIT-JOURNAL.md)
 (one `## AUDYT-YYYY-MM-DD` section per session). The current to-do list is in
@@ -533,13 +509,13 @@ powołanie przepisu lub orzeczenia przechodzi przez bramki, a wynik ma widoczny 
 **Gdzie są bramki:** bramki i moduły host-neutralne są w `shared/`. Wszystko, co dotyczy
 wyłącznie prawa polskiego (HARDGATE, SYGNATURY, hierarchia źródeł, katalog t.j., rejestr
 zmian), jest w pakiecie prawa polskiego `prawo-polskie-v2/krajowe/`. Skille sięgają do niego
-przez klucze `JUR:` z [`prawo-polskie-v2/JURYSDYKCJA.md`](Wersja%20stabilna%20rozpakowana%2029.11.2026/prawo-polskie-v2/JURYSDYKCJA.md).
+przez klucze `JUR:` z [`prawo-polskie-v2/JURYSDYKCJA.md`](Wersja%20rozwojowa%20rozpakowana/prawo-polskie-v2/JURYSDYKCJA.md).
 Dla jurysdykcji common law i nordyckich są osobne pliki metody
 (`shared/RODZINA-PRAWA-COMMON-LAW.md`, `shared/RODZINA-PRAWA-NORDYCKIE.md`).
 
 ### Kompatybilność LLM
 
-Obie wersje, stabilna (29.11.2026) i rozwojowa, są host-neutralne. Ten sam zestaw działa na
+Skille (jedna wersja, rozwojowa) są host-neutralne. Ten sam zestaw działa na
 Claude, na hostach zgodnych z OpenAI (ChatGPT, Codex, API, Atlas) i na Grok, bez
 przepisywania metodologii i bramek. Cały zestaw przetestowano na Claude i ChatGPT. Skille to
 zwykły Markdown czytany pod wspólnym adapterem, więc nazwy operacji z jednego runtime są
@@ -547,7 +523,7 @@ traktowane jako semantyka, nie jako wymóg API konkretnego dostawcy.
 
 | Element | Lokalizacja | Rola |
 |---|---|---|
-| Adapter runtime | [`shared/UNIVERSAL-RUNTIME-ADAPTER.md`](Wersja%20stabilna%20rozpakowana%2029.11.2026/shared/UNIVERSAL-RUNTIME-ADAPTER.md) | jeden kontrakt wykonawczy: mapuje operacje zależne od hosta (`view`, `web_search`, `web_fetch`, `create_file`, `show_widget`) na natywne funkcje hosta lub ich odpowiedniki |
+| Adapter runtime | [`shared/UNIVERSAL-RUNTIME-ADAPTER.md`](Wersja%20rozwojowa%20rozpakowana/shared/UNIVERSAL-RUNTIME-ADAPTER.md) | jeden kontrakt wykonawczy: mapuje operacje zależne od hosta (`view`, `web_search`, `web_fetch`, `create_file`, `show_widget`) na natywne funkcje hosta lub ich odpowiedniki |
 | Manifest OpenAI | `<skill>/agents/openai.yaml` | rejestracja skilla na hostach OpenAI (`products: chatgpt, codex, api, atlas`), `allow_implicit_invocation`; obecny we wszystkich 32 skillach |
 | Manifest integralności | `<skill>/PORTABILITY-MANIFEST.md`, `CHECKSUMS.sha256` | lista plików z SHA-256, dowód bezstratnego przeniesienia między hostami |
 | Pole `compatibility:` | frontmatter `SKILL.md` | wymagane operacje hosta (lub ich odpowiedniki wg adaptera) |
@@ -571,8 +547,6 @@ Lex-Machina/
 ├── skills-release.json                       podpisane wydanie skilli (automatyczne aktualizacje aplikacji)
 ├── scripts/                                  skrypty wydania, przepakowania i kontroli archiwów
 ├── benchmark/                                wyniki testów na bankach kazusów (per data)
-├── WERSJA STABILNA 29.11.2026/               skille spakowane (.zip), wersja stabilna
-├── Wersja stabilna rozpakowana 29.11.2026/   źródła skilli, wersja stabilna
 ├── WERSJA ROZWOJOWA/                         skille spakowane (.zip), wersja rozwojowa
 └── Wersja rozwojowa rozpakowana/             źródła skilli, wersja rozwojowa (tu trafiają bieżące zmiany)
     ├── shared/                               bramki host-neutralne, moduły MOD-*, adapter runtime, tools/
@@ -584,8 +558,7 @@ Lex-Machina/
     └── audyt-systemu-v4/                     governance: AUDIT-JOURNAL, mapy Dz.U., METODYKA-MODULY-DR
 ```
 
-Katalog wersji stabilnej ma tę samą strukturę, bez plików kanału wtyczek (`.claude-plugin/`,
-`.mcp.json`). Każdy skill to folder z `SKILL.md` w korzeniu; wgrywa się **cały folder**.
+Każdy skill to folder z `SKILL.md` w korzeniu; wgrywa się **cały folder**.
 
 ### Katalog skilli
 
@@ -646,7 +619,7 @@ Co czytać, aby poznać stan systemu:
 |---|---|---|
 | Otwarte flagi | [`references/WARN-OTWARTE.md`](Wersja%20rozwojowa%20rozpakowana/audyt-systemu-v4/references/WARN-OTWARTE.md) | wszystko, co jeszcze do zrobienia, w jednym miejscu; czytaj to zamiast całego dziennika |
 | Raporty pokrycia | [`references/raporty-pokrycia-2026-08-13/`](Wersja%20rozwojowa%20rozpakowana/audyt-systemu-v4/references/raporty-pokrycia-2026-08-13/) | pokrycie per kodeks (pełne / częściowe / śladowe) i priorytety, stan na 13.08.2026 |
-| Teksty jednolite | [`krajowe/shared/KATALOG-TJ.md`](Wersja%20stabilna%20rozpakowana%2029.11.2026/prawo-polskie-v2/krajowe/shared/KATALOG-TJ.md) | wszystkie 2 664 obowiązujące t.j., z przypisaniem do dziedzin DR |
+| Teksty jednolite | [`krajowe/shared/KATALOG-TJ.md`](Wersja%20rozwojowa%20rozpakowana/prawo-polskie-v2/krajowe/shared/KATALOG-TJ.md) | wszystkie 2 664 obowiązujące t.j., z przypisaniem do dziedzin DR |
 | Mapa Dz.U. | `references/mapa_dzu_*.md` (najnowsza: 2026-10-04) | data „zdjęcia" stanu prawnego |
 
 Dziennik audytów (ponad 1 150 sesji) to ślad forensyczny dla audytora i pod AI Act art. 12,
@@ -706,20 +679,20 @@ nigdy załącznik do pisma.
 ### Baza źródeł i portali
 
 Każde wyszukiwanie trafia do skatalogowanej bazy źródeł o przypisanym rzędzie wiarygodności
-([`HIERARCHIA-ZRODEL.md`](Wersja%20stabilna%20rozpakowana%2029.11.2026/prawo-polskie-v2/krajowe/shared/HIERARCHIA-ZRODEL.md),
-[`PORTALE-BRANZOWE-RZAD-2B.md`](Wersja%20stabilna%20rozpakowana%2029.11.2026/prawo-polskie-v2/krajowe/shared/PORTALE-BRANZOWE-RZAD-2B.md);
+([`HIERARCHIA-ZRODEL.md`](Wersja%20rozwojowa%20rozpakowana/prawo-polskie-v2/krajowe/shared/HIERARCHIA-ZRODEL.md),
+[`PORTALE-BRANZOWE-RZAD-2B.md`](Wersja%20rozwojowa%20rozpakowana/prawo-polskie-v2/krajowe/shared/PORTALE-BRANZOWE-RZAD-2B.md);
 router ładuje oba przez `JUR:hierarchia-zrodel` i `JUR:portale-branzowe`).
 
 | Rząd | Źródła | Zastosowanie |
 |---|---|---|
 | 1 | isap.sejm.gov.pl + api.sejm.gov.pl/eli, sejm.gov.pl, eur-lex.europa.eu, dzienniki.gov.pl, UOKiK, PARP, UODO, BIP organów | wyłączne źródło brzmienia przepisu |
-| 2A | sn.pl, orzeczenia.ms.gov.pl, CBOSA (NSA i 16 WSA), trybunal.gov.pl, KIO, SAOS, TSUE, ETPC, portale sądów dyscyplinarnych, interpretacje urzędowe ([`INTERPRETACJE-URZEDOWE.md`](Wersja%20stabilna%20rozpakowana%2029.11.2026/prawo-polskie-v2/krajowe/shared/INTERPRETACJE-URZEDOWE.md)) | oficjalne orzecznictwo i interpretacje |
+| 2A | sn.pl, orzeczenia.ms.gov.pl, CBOSA (NSA i 16 WSA), trybunal.gov.pl, KIO, SAOS, TSUE, ETPC, portale sądów dyscyplinarnych, interpretacje urzędowe ([`INTERPRETACJE-URZEDOWE.md`](Wersja%20rozwojowa%20rozpakowana/prawo-polskie-v2/krajowe/shared/INTERPRETACJE-URZEDOWE.md)) | oficjalne orzecznictwo i interpretacje |
 | 2B | uznane portale prawnicze i branżowe per dziedzina DR; LEX i Legalis przy licencji | komentarz i kontekst, zawsze ze znacznikiem źródła pomocniczego |
 | 3 | strony kancelarii, blogi, NGO | wyłącznie trop; obowiązkowe skrzyżowanie z Rzędem 1/2A |
 
 Konektory MCP (dostęp deterministyczny, poziom A): `lex-isap`, `lex-saos`, `lex-cbosa`,
 `lex-eurlex`, `lex-eureka`, `lex-krs`, `lex-wl`, `lex-nbp`, `lex-sudop`, `lex-uodo`. Serwery są
-w [`prawo-polskie-v2/mcp-servers/`](Wersja%20stabilna%20rozpakowana%2029.11.2026/prawo-polskie-v2/mcp-servers/)
+w [`prawo-polskie-v2/mcp-servers/`](Wersja%20rozwojowa%20rozpakowana/prawo-polskie-v2/mcp-servers/)
 (`dist/lex-mcp.mjs`, zależności wbudowane, bez `npx` i bez pobierania z npm przy starcie).
 
 | Host | Konfiguracja |
@@ -745,7 +718,7 @@ git clone https://github.com/michaleiatrak-star/Lex-Machina.git
 ```
 
 Skille są w katalogu wersji (rozpakowanym lub jako pojedyncze `.zip` w
-`WERSJA STABILNA 29.11.2026/`).
+`WERSJA ROZWOJOWA/`).
 </details>
 
 <details>
@@ -780,8 +753,7 @@ Minimalna instalacja: `shared/` + `prawo-polskie-v2/` + `prawny-router-v3/` +
 
 `#<TAG>` przypina katalog do wydania skilli; bez niego instalujesz bieżący `main`. Zależności
 (`shared`, DR-01–DR-16, skille wykonawcze) instalują się razem z routerem. Pole `dependencies`
-wymaga aktualnego Claude Code CLI (zweryfikowano na 2.1.296). Wersja stabilna nie ma
-manifestów wtyczek; instaluje się ją, kopiując foldery skilli.
+wymaga aktualnego Claude Code CLI (zweryfikowano na 2.1.296).
 </details>
 
 <details>
@@ -840,7 +812,6 @@ walidacja końcowa nie jest pomijana.
 
    | Wersja | Katalog |
    |---|---|
-   | stabilna (zalecana) | `Wersja stabilna rozpakowana 29.11.2026/` |
    | rozwojowa | `Wersja rozwojowa rozpakowana/` |
 
 3. Grok sam instaluje skille (od `shared/`, potem router i skille DR).
@@ -871,27 +842,9 @@ w `AUDIT-JOURNAL.md` (FAZA 7). Wszystkie bramki obowiązują także w sesjach au
 
 | Kanał | Lokalizacja | Przeznaczenie |
 |---|---|---|
-| **Stabilna** | `WERSJA STABILNA 29.11.2026/` + `Wersja stabilna rozpakowana 29.11.2026/` | codzienna praca; Claude, hosty OpenAI i Grok |
-| **Rozwojowa** | `WERSJA ROZWOJOWA/` + `Wersja rozwojowa rozpakowana/` + marketplace | nowe mechanizmy przed promocją; każda zmiana w `main` jest też publikowana jako podpisane wydanie skilli, z którego aktualizuje się aplikacja Lex Machina |
+| **Rozwojowa** | `WERSJA ROZWOJOWA/` + `Wersja rozwojowa rozpakowana/` + marketplace | jedyna wersja (stabilna wycofana 01.12.2026); każda zmiana w `main` jest też publikowana jako podpisane wydanie skilli, z którego aktualizuje się aplikacja Lex Machina |
 
-> **Wydanie stabilne 29.11.2026.** Promocja całej wersji rozwojowej (32 skille, stan
-> z 29.11.2026). W chwili wydania kanały stabilny i rozwojowy mają identyczną treść skilli;
-> ZIP-y odpowiadają katalogom rozpakowanym bajt w bajt
-> (`scripts/verify_development_archives.py`). Kluczowe wersje: `prawny-router-v3` 3.81,
-> `prawo-polskie-v2` 6.119, `shared` 3.99.68, `audyt-systemu-v4` 6.272,
-> `analizator-umow-v1` 1.56, `pisma-procesowe-v3` 5.58, `przesluchanie-swiadkow-v2-min90` 3.34,
-> `analiza-sadowa-v6` 6.20, `dr-02` 3.131, `dr-12` 4.41.
->
-> Zmiany od 07.10.2026:
-> - Prawo polskie przeniesione do pakietu `prawo-polskie-v2/krajowe/` (95 modułów, 100 kluczy `JUR:`).
-> - Moduły DR jako wskazania z kwalifikatorem czytanym z ELI (`METODYKA-MODULY-DR`, kroki W-1…W-7); katalog 2 664 tekstów jednolitych; rejestr zmian w czasie; kontrola przepisów uchylonych i nowelizacji po t.j.; codzienny workflow t.j. z ELI.
-> - LEGAL GAUNTLET v3 (E1–E7).
-> - Analiza umów: CAL-GATE jako graf relacji postanowień, ryzyka w cudzym dokumencie, zakres commercial-legal-pl v0.8, terminy AI Act po rozporządzeniu (UE) 2026/1744.
-> - Świadkowie: inwentarz zeznań ze wszystkich protokołów, reguły podważania świadka, rozróżnienie procesu cywilnego i karnego.
-> - Środki odwoławcze w praktyce w DR-02/03/04/05; pisma w toku sprawy (forma, zakres, styl kancelaryjny).
-> - Brak dokumentu nie blokuje pisma, analizy sądowej ani analizy dowodów (BRAK-DOK, tryb pipeline-szybki).
-> - Pliki metody dla common law i prawa nordyckiego; portale sądów dyscyplinarnych jako Rząd 2A.
-> - Serwery MCP w `prawo-polskie-v2/mcp-servers/` (poprawione ścieżki w `claude_desktop_config.json`).
+> **Wersja stabilna wycofana (01.12.2026).** Wersja rozwojowa jest jedyną; ostatnia promocja (29.11.2026) miała identyczną treść.
 
 Każda zmiana jest odnotowana w [dzienniku audytów](Wersja%20rozwojowa%20rozpakowana/audyt-systemu-v4/references/AUDIT-JOURNAL.md)
 (jedna sekcja `## AUDYT-YYYY-MM-DD` na sesję). Bieżący zakres „do zrobienia" jest
