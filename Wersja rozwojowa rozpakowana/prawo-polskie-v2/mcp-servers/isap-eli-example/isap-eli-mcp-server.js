@@ -176,6 +176,29 @@ async function aktualnyTekstJednolity(eli) {
   return null;
 }
 
+/** Ostatni t.j. ogłoszony w Dz.U. najpóźniej w `dzien` (brzmienie historyczne: raport 29.11.2026, art. 17 uoop na 2015 r.). */
+export function wybierzTjNaDzien(kandydaci, dzien) {
+  return kandydaci.filter((k) => k.ogloszono && k.ogloszono <= dzien)
+    .sort((a, b) => (a.ogloszono < b.ogloszono ? 1 : -1))[0] ?? null;
+}
+
+async function tekstJednolityNaDzien(eli, dzien) {
+  // Wpisy /references niosą już daty ogłoszenia: bez zapytania o każdy t.j. (budżet wywołania 50 s).
+  const ref = await eliGet(`${eli}/references`);
+  const kandydaci = (ref?.["Inf. o tekście jednolitym"] ?? []).map((x) => x.act).filter(Boolean)
+    .map((a) => ({ ...pozycja(a), ogloszono: a.promulgation ?? a.announcementDate ?? null }));
+  return wybierzTjNaDzien(kandydaci, dzien);
+}
+
+/** Wpisy „Akty zmienione” z /references → lista do wyniku (raport 29.11.2026: Dz.U. 2026 poz. 875). */
+export function aktyZmienione(wpisy) {
+  return wpisy.filter((w) => w?.act).map((w) => ({
+    eli: w.act.ELI ?? `${w.act.publisher ?? "DU"}/${w.act.year}/${w.act.pos}`,
+    tytul: w.act.title ?? null,
+    wejscie_zmiany_w_zycie: w.date ?? null,
+  })).sort((a, b) => String(a.wejscie_zmiany_w_zycie).localeCompare(String(b.wejscie_zmiany_w_zycie)) || a.eli.localeCompare(b.eli));
+}
+
 async function pobierzZEli(query) {
   // ⛔ POPRAWKA 2026-09-27g: poprzednio `${ELI_BASE_URL}/DU/search?title=…` → HTTP 404.
   const dane = await eliGet(`search?publisher=DU&title=${encodeURIComponent(query)}&limit=500`);
@@ -204,6 +227,15 @@ server.registerTool(
         const st = d ? mapujStatusEli(d.status, d.title) : null;
         const tj = st === "tekst_jednolity_nieaktualny" && d.status !== "wygaśnięcie aktu" ? await aktualnyTekstJednolity(eli) : null;
         wynik = normalizujOdpowiedzELI(d ? [d] : [], eli, tj);
+        // Akt zmieniający (sam numer Dz.U. z pisma organu): lista aktów, które zmienia, z datą wejścia zmiany w życie.
+        if (d && wynik.status === "FOUND" && NOWELIZACJA.test(d.title ?? "")) {
+          const zmienione = await eliGet(`${eli}/references`).then((r) => r?.["Akty zmienione"] ?? []).catch(() => []);
+          if (zmienione.length) {
+            wynik.result.zmienia = aktyZmienione(zmienione);
+            wynik.uwaga = `${wynik.uwaga ? wynik.uwaga + " " : ""}Akt zmieniający: zmienia ${zmienione.length} akt(ów) (pole zmienia). ` +
+              "Brzmienie zmienionego przepisu: isap_tekst z ELI aktu zmienianego (i na_dzien od daty wejścia zmiany w życie).";
+          }
+        }
       } else {
         const pozycje = await pobierzZEli(query);
         // Akt bazowy z t.j.: aktualny t.j. z /references (pewniejszy niż tytuł obwieszczenia w wynikach).
@@ -406,10 +438,12 @@ export function artykulObowiazujacy(dok, numer, dzis = dzisWarszawa()) {
   return wynik;
 }
 
-async function zmianyPoTj(eliBazowy, tj) {
+async function zmianyPoTj(eliBazowy, tj, doDnia = null) {
   const ref = await eliGet(`${eliBazowy}/references`);
   const rokTj = Number(tj.eli.split("/")[1]);
-  const kandydaci = (ref?.["Akty zmieniające"] ?? []).map((x) => x.act).filter((a) => a && a.year >= rokTj - 1);
+  // Przy brzmieniu historycznym tylko nowelizacje z lat do dnia z pytania (inaczej 15 najnowszych wypiera właściwe).
+  const doRoku = doDnia ? Number(doDnia.slice(0, 4)) : Infinity;
+  const kandydaci = (ref?.["Akty zmieniające"] ?? []).map((x) => x.act).filter((a) => a && a.year >= rokTj - 1 && a.year <= doRoku);
   const po = [];
   for (const a of kandydaci.slice(0, 15)) {
     const d = await eliGet(`${a.publisher ?? "DU"}/${a.year}/${a.pos}`);
@@ -430,7 +464,7 @@ server.registerTool("isap_tekst", {
     offset: z.number().int().min(0).optional(),
     wersja: z.enum(["aktualna", "ogloszona"]).optional().describe("domyślnie aktualna (t.j.)"),
     na_dzien: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional()
-      .describe("RRRR-MM-DD: brzmienie artykułu na ten dzień (wymaga `artykul`; nie wcześniej niż stan prawny t.j.)"),
+      .describe("RRRR-MM-DD: brzmienie artykułu na ten dzień (wymaga `artykul`); data sprzed aktualnego t.j. = t.j. obowiązujący wtedy (brzmienie_historyczne)"),
   },
 }, async ({ eli, artykul, szukaj, offset, wersja, na_dzien }) => {
   const baza = { query_type: "tekst_aktu", source: "sejm-eli" };
@@ -446,7 +480,14 @@ server.registerTool("isap_tekst", {
       if (!tj) return tekstOdp({ status: "OUT_OF_SCOPE", ...baza, powod: "Nie ustalono aktualnego t.j. (brak obowiązującego obwieszczenia w /references)." });
       zrodlo = tj; wersjaTekstu = "tekst_jednolity";
     }
-    const czysty = wybierzTekstCzysty(zrodlo.eli, meta);
+    // Brzmienie na dzień sprzed aktualnego t.j.: t.j. obowiązujący w tym dniu (ogłoszony najpóźniej wtedy).
+    let historyczny = false;
+    if (na_dzien && artykul && !jestObwieszczeniemTj && wersja !== "ogloszona" &&
+        (!zrodlo.data_publikacji_lub_wyroku || zrodlo.data_publikacji_lub_wyroku > na_dzien)) {
+      const dawny = await tekstJednolityNaDzien(eli, na_dzien);
+      if (dawny && dawny.eli !== zrodlo.eli) { zrodlo = dawny; tj = dawny; wersjaTekstu = "tekst_jednolity"; historyczny = true; }
+    }
+    const czysty = historyczny ? null : wybierzTekstCzysty(zrodlo.eli, meta);
     const pdf = await tekstPdf(zrodlo.eli, czysty?.url ?? null);
     const urlPdf = czysty?.url ?? `${ELI_BASE_URL}/${zrodlo.eli}/text.pdf`;
     if (pdf.liczba_stron && pdf.strony_bez_tekstu.length === pdf.liczba_stron) {
@@ -476,8 +517,14 @@ server.registerTool("isap_tekst", {
     }
     if (obw.nie_obejmuje) result.tj_nie_obejmuje = obw.nie_obejmuje.slice(0, 4000);
     if (tj && !jestObwieszczeniemTj) {
-      result.zmiany_po_tj = await zmianyPoTj(eli, tj);
-      if (result.zmiany_po_tj.length) uw.push(`⚠️ ${result.zmiany_po_tj.length} akt(y) zmieniające ogłoszone po t.j. — brzmienie może być nieaktualne.`);
+      result.zmiany_po_tj = await zmianyPoTj(eli, tj, historyczny ? na_dzien : null);
+      // Historycznie liczą się tylko zmiany, które weszły w życie najpóźniej w dniu z pytania.
+      if (historyczny) result.zmiany_po_tj = result.zmiany_po_tj.filter((z) => (z.wejscie_w_zycie ?? z.ogloszono) <= na_dzien);
+      if (result.zmiany_po_tj.length) uw.push(`⚠️ ${result.zmiany_po_tj.length} akt(y) zmieniające ${historyczny ? `w życie między t.j. a ${na_dzien}` : "ogłoszone po t.j."} — brzmienie może być nieaktualne.`);
+    }
+    if (historyczny) {
+      result.brzmienie_historyczne = true;
+      uw.push(`⚠️ Brzmienie HISTORYCZNE z t.j. ${zrodlo.identyfikator} (ogłoszony ${zrodlo.data_publikacji_lub_wyroku}), obowiązującego na ${na_dzien}; nie jest to brzmienie aktualne.`);
     }
     if (artykul) {
       const dzien = na_dzien ?? dzisWarszawa();
