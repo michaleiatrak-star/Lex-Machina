@@ -36,11 +36,11 @@ def main() -> int:
         with tempfile.TemporaryDirectory() as t:
             s = Path(t) / "x"; (s / "__pycache__").mkdir(parents=True)
             for i in range(3):
-                (s / f"{i}.md").write_text("x")
-            (s / "__pycache__" / "a.pyc").write_text("x")
+                (s / f"{i}.md").write_text("x", encoding="utf-8")
+            (s / "__pycache__" / "a.pyc").write_text("x", encoding="utf-8")
             (s / ".claude-plugin").mkdir()
-            (s / ".claude-plugin" / "plugin.json").write_text("{}")
-            (s / ".mcp.json").write_text("{}")
+            (s / ".claude-plugin" / "plugin.json").write_text("{}", encoding="utf-8")
+            (s / ".mcp.json").write_text("{}", encoding="utf-8")
             ok = policz(s) == 3
         print(f"SELFTEST: {'OK' if ok else 'FAIL'} (pomija __pycache__ i pliki kanału pluginów)"); return 0 if ok else 1
     root = Path(a.repo_root or Path(__file__).resolve().parents[2])

@@ -57,9 +57,11 @@ def wiersze(root):
             nazwa = re.sub(r"[*`⛔⭐✅⚡]", "", c[0]).strip()
             if not WZ_NAZWA.match(nazwa):
                 continue
-            nr = set(WZ_NR.findall(c[1]))
+            # Numer w nawiasie to wzmianka o akcie pomocniczym, nie numer aktu wiersza
+            # („(obecny t.j. Kodeks karny: Dz.U. 2026 poz. 1342)” w wierszu POŚ; zgł. 2026-12).
+            nr = {m.groups() for m in WZ_NR.finditer(c[1]) if c[1][:m.start()].count("(") <= c[1][:m.start()].count(")")}
             if len(nr) == 1:
-                yield os.path.relpath(f, root), i, nazwa, nr.pop()
+                yield os.path.relpath(f, root).replace(os.sep, "/"), i, nazwa, nr.pop()
 
 
 def tytul_eli(nr):
@@ -69,11 +71,14 @@ def tytul_eli(nr):
 
 
 def ocen(nazwa, tytul):
+    # „Ustawa o timeshare + zastaw rejestrowy”: wiersz złożony, numer może dotyczyć
+    # każdej z części — zgodna jest choć jedna (zgł. 2026-12: „+ KLASTER aktów” rozmywał nazwę).
     nm = re.sub(r"\(.*?\)|—.*|–.*| - .*", "", nazwa)
-    rdz = [w[:6] for w in re.findall(r"[a-ząćęłńóśźż]{5,}", _n(nm)) if w not in STOP]
-    if not rdz:
-        return True
-    return sum(r in _n(tytul) for r in rdz) / len(rdz) >= 0.5
+    czesci = [c for c in nm.split(" + ") if c.strip()] or [nm]
+    def zgodna(cz):
+        rdz = [w[:6] for w in re.findall(r"[a-ząćęłńóśźż]{5,}", _n(cz)) if w not in STOP]
+        return not rdz or sum(r in _n(tytul) for r in rdz) / len(rdz) >= 0.5
+    return any(zgodna(cz) for cz in czesci)
 
 
 def selftest():

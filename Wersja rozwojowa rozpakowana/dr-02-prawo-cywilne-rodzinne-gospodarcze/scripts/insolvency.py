@@ -67,7 +67,7 @@ def route(law, article):
 
 
 def source_manifest():
-    manifest = json.loads((DATA/'sources.json').read_text())
+    manifest = json.loads((DATA/'sources.json').read_text(encoding="utf-8"))
     for entry in manifest['sources']:
         for name, expected in entry['files'].items():
             path = DATA/'sources'/name
@@ -103,7 +103,7 @@ def commentary_status(article, modules):
         return 'NIE_DOTYCZY_'+article['source_status']
     # The marker belongs to the module's head (everything before its first "## " section): a fixed
     # 600-character window broke when the **Akt:** header lines were added above it.
-    if modules and all(A_MARKER in (ROOT/'modules'/m).read_text().split('\n## ', 1)[0] for m in modules):
+    if modules and all(A_MARKER in (ROOT/'modules'/m).read_text(encoding="utf-8").split('\n## ', 1)[0] for m in modules):
         return 'KOMENTARZ_A_COV_ART'
     return 'PROCEDURA_TEMATYCZNA_I_ODCZYT_JEDNOSTKI'
 
@@ -141,20 +141,20 @@ def build():
         target = ROOT/'references'/law
         coverage = {'verified_source_on':meta['verified_on'], 'scope':'Wszystkie jawne nagłówki, pełny tekst i procedury; źródło odrębne od wykładni.',
                     'full_commentary':False, 'articles':rows, 'excluded_sections':meta['excluded_from_article_index']}
-        (target/'coverage.json').write_text(json.dumps(coverage,ensure_ascii=False,indent=2)+'\n')
-        with (target/'coverage.csv').open('w',newline='') as f:
+        (target/'coverage.json').write_text(json.dumps(coverage,ensure_ascii=False,indent=2)+'\n', encoding="utf-8")
+        with (target/'coverage.csv').open('w',newline='', encoding="utf-8") as f:
             w=csv.writer(f,lineterminator='\n');w.writerow(['artykul','strona_pdf','status_zrodla','moduly','status_komentarza'])
             for a in rows:w.writerow([a['id'],a['page'],a['source_status'],'; '.join(a['procedure_modules']),a['commentary_status']])
         lines=['# '+title+' — struktura źródła','','| Jednostka | Tytuł | Pierwszy–ostatni nagłówek | Liczba |','|---|---|---|---|']
         for h in headings:
             span=h['articles'][0]+' – '+h['articles'][-1] if h['articles'] else 'brak indywidualnych nagłówków (zobacz PDF)'
             lines.append('| '+h['heading']+' | '+h['title'].replace('|','/')+' | '+span+' | '+str(len(h['articles']))+' |')
-        (target/'struktura.md').write_text('\n'.join(lines)+'\n')
+        (target/'struktura.md').write_text('\n'.join(lines)+'\n', encoding="utf-8")
         counts[law]={'headings':len(rows),'routed':len(rows),'unrouted':0,
                      'statuses':{state:sum(a['source_status']==state for a in rows) for state in sorted({a['source_status'] for a in rows})}}
-    (DATA/'katalog.md').write_text('\n'.join(catalog)+'\n')
+    (DATA/'katalog.md').write_text('\n'.join(catalog)+'\n', encoding="utf-8")
     summary={'laws':counts,'full_commentary':False,'coverage_kind':'PELNY_TEKST_I_ROUTING_PROCEDUR','supplemental_acts':len(source_manifest()['sources'])}
-    (DATA/'coverage-summary.json').write_text(json.dumps(summary,ensure_ascii=False,indent=2)+'\n')
+    (DATA/'coverage-summary.json').write_text(json.dumps(summary,ensure_ascii=False,indent=2)+'\n', encoding="utf-8")
     return summary
 
 
@@ -163,7 +163,7 @@ def coverage_check():
     for law in LAWS:
         with corpus(law) as reader:
             meta, articles, raw=reader.load()
-        coverage=json.loads((ROOT/'references'/law/'coverage.json').read_text())
+        coverage=json.loads((ROOT/'references'/law/'coverage.json').read_text(encoding="utf-8"))
         if [a['id'] for a in articles]!=[a['id'] for a in coverage['articles']]:
             raise ValueError('Pokrycie nie odpowiada pełnemu indeksowi '+law)
         for a,c in zip(articles,coverage['articles']):

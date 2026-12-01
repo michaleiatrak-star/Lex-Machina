@@ -123,7 +123,7 @@ def pliki_katalogu(katalog):
         for n in names:
             if n.startswith(".") or n in EXCLUDE_NAMES or n.endswith(EXCLUDE_SUFFIX):
                 continue
-            out.append(os.path.relpath(os.path.join(base, n), katalog))
+            out.append(os.path.relpath(os.path.join(base, n), katalog).replace(os.sep, "/"))
     return sorted(out)
 
 

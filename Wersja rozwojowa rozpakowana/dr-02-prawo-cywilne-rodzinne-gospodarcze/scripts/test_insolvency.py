@@ -106,7 +106,7 @@ class CorpusTest(unittest.TestCase):
 
     def test_commentary_status_matches_module_class(self):
         for law in ['prup','prrestr']:
-            cov=json.loads((insolvency.ROOT/'references'/law/'coverage.json').read_text())
+            cov=json.loads((insolvency.ROOT/'references'/law/'coverage.json').read_text(encoding="utf-8"))
             self.assertFalse(cov['full_commentary'])
             for a in cov['articles']:
                 with self.subTest(law=law,article=a['id']):
@@ -127,7 +127,7 @@ class CorpusTest(unittest.TestCase):
 
     def test_online_prrestr_fails_on_new_or_repealing_act(self):
         with insolvency.corpus('prrestr'):
-            meta,_,_=prup.load();pdf=(prup.SOURCE/'prrestr.pdf').read_bytes();refs=json.loads((prup.SOURCE/'references.json').read_text())
+            meta,_,_=prup.load();pdf=(prup.SOURCE/'prrestr.pdf').read_bytes();refs=json.loads((prup.SOURCE/'references.json').read_text(encoding="utf-8"))
             for key in ['Akty zmieniające','Akty uchylające','Orzeczenie TK']:
                 changed={**refs,key:refs.get(key,[])+[{'act':{'ELI':'DU/2099/1'}}]}
                 with self.subTest(key=key),patch.object(prup,'download',side_effect=[pdf,json.dumps(changed).encode()]):
@@ -146,7 +146,7 @@ class CorpusTest(unittest.TestCase):
     def test_auxiliary_tamper_rejected(self):
         with tempfile.TemporaryDirectory() as d:
             data=Path(d);(data/'sources').mkdir();(data/'sources/a.pdf').write_bytes(b'changed')
-            (data/'sources.json').write_text(json.dumps({'sources':[{'files':{'a.pdf':'incorrect'}}]}))
+            (data/'sources.json').write_text(json.dumps({'sources':[{'files':{'a.pdf':'incorrect'}}]}), encoding="utf-8")
             with patch.object(insolvency,'DATA',data),self.assertRaisesRegex(ValueError,'integralność'):insolvency.source_manifest()
 
     def test_command_works_outside_skill_directory(self):

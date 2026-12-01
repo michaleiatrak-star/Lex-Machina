@@ -89,15 +89,15 @@ def uruchom_self_test():
         mapa_dir = os.path.join(tmp, "references")
         os.makedirs(mapa_dir)
         # symulacja dwóch plików mapa_dzu, najnowsza data powinna wygrać
-        open(os.path.join(mapa_dir, "mapa_dzu_2026-07-02.md"), "w").close()
-        open(os.path.join(mapa_dir, "mapa_dzu_2026-07-04.md"), "w").close()
+        open(os.path.join(mapa_dir, "mapa_dzu_2026-07-02.md"), "w", encoding="utf-8").close()
+        open(os.path.join(mapa_dir, "mapa_dzu_2026-07-04.md"), "w", encoding="utf-8").close()
 
         # 1. pierwsze uruchomienie — powinno utworzyć plik z datą 2026-07-04
         wynik1 = bootstrap(state_file, mapa_dir, None)
         test1_ok = (wynik1 == "2026-07-04") and os.path.exists(state_file)
 
         # 2. drugie uruchomienie — powinno być idempotentne (bez zmiany)
-        with open(state_file, "w") as f:
+        with open(state_file, "w", encoding="utf-8") as f:
             f.write("2026-07-04")  # wartość referencyjna
         wynik2 = bootstrap(state_file, mapa_dir, None)
         test2_ok = (wynik2 == "2026-07-04")

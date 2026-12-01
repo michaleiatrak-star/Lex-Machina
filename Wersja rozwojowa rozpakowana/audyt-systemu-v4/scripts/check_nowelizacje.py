@@ -123,13 +123,18 @@ def amendment_text(eli: str, cache: Path) -> str:
     out = cache / (eli.replace("/", "-") + ".txt")
     if out.is_file() and out.stat().st_size:
         return out.read_text(encoding="utf-8")
+    import os
     import subprocess
     with urllib.request.urlopen(f"{API}/{eli}/text.pdf", timeout=180) as resp:
         data = resp.read()
-    with tempfile.NamedTemporaryFile(suffix=".pdf") as pdf:
+    # Windows: an open NamedTemporaryFile is locked for pdftotext; xpdf defaults to Latin1 (zgł. 2026-12).
+    with tempfile.NamedTemporaryFile(suffix=".pdf", delete=False) as pdf:
         pdf.write(data)
-        pdf.flush()
-        text = subprocess.run(["pdftotext", pdf.name, "-"], check=True, capture_output=True, text=True).stdout
+    try:
+        text = subprocess.run(["pdftotext", "-enc", "UTF-8", pdf.name, "-"], check=True,
+                              capture_output=True, text=True, encoding="utf-8").stdout
+    finally:
+        os.unlink(pdf.name)
     out.write_text(text, encoding="utf-8")
     return text
 

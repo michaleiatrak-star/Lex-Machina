@@ -55,8 +55,8 @@ def parse_articles(text):
 
 
 def build():
-    metadata = json.loads((DATA/'metadata.json').read_text())
-    raw = (SOURCE/(STEM+'.txt')).read_text()
+    metadata = json.loads((DATA/'metadata.json').read_text(encoding="utf-8"))
+    raw = (SOURCE/(STEM+'.txt')).read_text(encoding="utf-8")
     if sha((SOURCE/(STEM+'.pdf')).read_bytes()) != metadata['pdf_sha256']:
         raise ValueError('PDF niezgodny z metryką; wymagany nowy audyt źródła')
     if sha((SOURCE/(STEM+'.txt')).read_bytes()) != metadata['text_sha256']:
@@ -66,13 +66,13 @@ def build():
     if len(articles) != expected:
         raise ValueError(f'Zmieniona struktura: {len(articles)} zamiast {expected}; sprawdź PDF')
     data = {'source_sha256': metadata['text_sha256'], 'articles': articles}
-    (DATA/'index.json').write_text(json.dumps(data, ensure_ascii=False, indent=2)+'\n')
+    (DATA/'index.json').write_text(json.dumps(data, ensure_ascii=False, indent=2)+'\n', encoding="utf-8")
     return data
 
 
 def load():
-    metadata = json.loads((DATA/'metadata.json').read_text())
-    data = json.loads((DATA/'index.json').read_text())
+    metadata = json.loads((DATA/'metadata.json').read_text(encoding="utf-8"))
+    data = json.loads((DATA/'index.json').read_text(encoding="utf-8"))
     text_bytes = (SOURCE/(STEM+'.txt')).read_bytes()
     if sha(text_bytes) != data['source_sha256'] or sha(text_bytes) != metadata['text_sha256']:
         raise ValueError('Naruszona integralność ekstrakcji; odczyt zablokowany')
@@ -107,7 +107,7 @@ def download(url):
 def verify(metadata):
     pdf = download(metadata['pdf_url'])
     current = json.loads(download(metadata['references_url']))
-    baseline = json.loads((SOURCE/'references.json').read_text())
+    baseline = json.loads((SOURCE/'references.json').read_text(encoding="utf-8"))
     if sha(pdf) != metadata['pdf_sha256'] or relations(current) != relations(baseline):
         raise ValueError('ZMIANA_ZRODLA: tekst lub relacje ELI zmienione; wymagane odświeżenie i audyt')
     from datetime import datetime, timezone
