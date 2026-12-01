@@ -154,7 +154,7 @@ def selftest():
     with tempfile.TemporaryDirectory() as d:
         for s in ("dr-09-x", "audyt-systemu-v4"):
             os.makedirs(f"{d}/{s}/modules")
-            open(f"{d}/{s}/SKILL.md", "w").write("---\nname: x\n---\n")
+            open(f"{d}/{s}/SKILL.md", "w", encoding="utf-8").write("---\nname: x\n---\n")
         m = f"{d}/dr-09-x/modules/a.md"
         open(m, "w", encoding="utf-8").write("Tekst jednolity: Dz.U. 2024 poz. 1112\n")
         J = ["## AUDYT-2026-09-10l — test", "", "| Było | Jest | Skill |", "|---|---|---|",

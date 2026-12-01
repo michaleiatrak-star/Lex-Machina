@@ -79,7 +79,7 @@ def zbierz(katalog):
                 continue
             sciezka = os.path.join(root, nazwa)
             n = policz_linie(sciezka)
-            rel = os.path.relpath(sciezka, katalog)
+            rel = os.path.relpath(sciezka, katalog).replace(os.sep, "/")
             if nazwa in WYKLUCZONE_NAZWY or nazwa.startswith(WYKLUCZONE_PREFIKSY):
                 if n > PROG_WARN:
                     pominiete.append((n, rel))

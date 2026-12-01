@@ -1,5 +1,6 @@
 # CHANGELOG — dr-02-prawo-cywilne-rodzinne-gospodarcze
 
+- 3.132 (2026-12-01): Windows: ścieżki z / (relpath), odczyt i zapis plików w UTF-8, pdftotext na zamkniętym pliku tymczasowym z -enc UTF-8, ścieżki macOS/Linux posix w wyborze przeglądarki, test KIO bez wyjątku przy awarii źródła; audyt: aliasy DU/2026/1519 i DU/2023/1075 (ELI), T15 tylko wiersze tabel, T31 bez wzmianek w nawiasie i z nazwami złożonymi (zgłoszenie 2026-12)
 - 3.131 (2026-11-19): Środki odwoławcze w praktyce (sekcja dodana 2026-11-19): wybór środka, wymogi treści i praktyka zarzutów ze wskazanych źródeł (P1–P10, URL), przepisy z t.j. ELI 2026-11-19; orzeczenia ze źródeł wtórnych [ORZ-DO-WERYFIKACJI]; korekty tez sprzed t.j.
 - 3.130 (2026-11-19): automatyczna aktualizacja numerów t.j. z ELI 2026-11-19: o Krajowym Rejestrze Sądowym 2025/869 → 2026/1505 (sam numer t.j.; treść przepisów nie porównywana)
 - 3.129 (2026-11-15): DR-02: testy prawa upadłościowego (okno znacznika poziomu A); odesłania do KATALOG-TJ w DR; mapy_tj zachowuje katalog w przebiegu dziennym; check_procedowane zarejestrowany

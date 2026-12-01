@@ -82,7 +82,7 @@ def skill_files(root):
         for n in names:
             if n.startswith(".") or n.endswith(EXCLUDE_SUFFIX) or n == CHECKSUM_FILE:
                 continue
-            out.append(os.path.relpath(os.path.join(base, n), root))
+            out.append(os.path.relpath(os.path.join(base, n), root).replace(os.sep, "/"))
     return sorted(out)
 
 
@@ -175,11 +175,11 @@ def selftest():
         a, b = os.path.join(t, "a.md"), os.path.join(t, "b.md")
         repo = '---\nname: x\nlista:\n  - p   # komentarz\n---\nKORPUS\n'
         host = '---\nname: x\nlista:\n- p\n---\nKORPUS\n'
-        open(a, "w").write(host); open(b, "w").write(repo)
+        open(a, "w", encoding="utf-8").write(host); open(b, "w", encoding="utf-8").write(repo)
         r1 = porownaj_skill_md(a, b)
-        open(a, "w").write(host.replace("KORPUS", "INNY"))
+        open(a, "w", encoding="utf-8").write(host.replace("KORPUS", "INNY"))
         r2 = porownaj_skill_md(a, b)
-        open(a, "w").write(host.replace("- p", "- q"))
+        open(a, "w", encoding="utf-8").write(host.replace("- p", "- q"))
         r3 = porownaj_skill_md(a, b)
     for opis, war in [("forma hosta, ta sama treść → OK", r1[0]),
                       ("inny korpus → ⛔", not r2[0]),

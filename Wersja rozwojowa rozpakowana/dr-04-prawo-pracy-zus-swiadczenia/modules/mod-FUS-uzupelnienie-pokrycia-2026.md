@@ -8,16 +8,16 @@ source_policy: "RZĄD 1 only"
 
 # Emerytury i renty z FUS — uzupełnienie pokrycia
 
-**Akt:** FUS (ustawa o emeryturach i rentach z FUS) — t.j. Dz.U. 2025 poz. 1749 (zm. 2025/718 i 2025/1159 od 2026-01-01 — m.in. art. 80, 94, 115–118a, 129–130, 138, 144; 2026/425 od 2026-04-14 — art. 50e; 2026/26 [OD 2027-01-01: 2026/26] — art. 5, 5a, 13, 14, 50c, 50d, 119, 126, 134, część przepisów od 2026-04-13).
+**Akt:** FUS (ustawa o emeryturach i rentach z FUS) — t.j. Dz.U. 2026 poz. 1533 (stan prawny 27.10.2026; obejmuje zm. 2025/718, 2025/1159 (m.in. art. 80, 94, 115–118a, 129–130, 138, 144), 2026/425 (art. 50e) i 2026/26; przepisy 2026/26 od 2027-01-01 t.j. drukuje jako brzmienie przyszłe [OD 2027-01-01: 2026/26] — art. 5, 5a, 13, 14, 50c, 50d, 119, 126, 134, część przepisów od 2026-04-13).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
 
 ## 1. Źródło
 
 Ustawa z 17.12.1998 r. o emeryturach i rentach z FUS.
-Aktualny tekst jednolity: **Dz.U. 2025 poz. 1749**; ELI wskazuje późniejsze
-zmiany. Przed wyliczeniem świadczenia odczytaj wersję temporalną.
+Aktualny tekst jednolity: **Dz.U. 2026 poz. 1533** (stan prawny 27.10.2026); przepisy
+Dz.U. 2026 poz. 26 wchodzące 1.01.2027 t.j. drukuje jako brzmienie przyszłe. Przed wyliczeniem świadczenia odczytaj wersję temporalną.
 
-- https://eli.gov.pl/eli/DU/2025/1749/ogl
+- https://eli.gov.pl/eli/DU/2026/1533/ogl
 
 ## 2. Zakres art. 1–4
 

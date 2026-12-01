@@ -93,18 +93,18 @@ class PrUpTest(unittest.TestCase):
     def test_source_tamper_blocks(self):
         with tempfile.TemporaryDirectory() as directory:
             data=Path(directory);sources=data/'sources';sources.mkdir()
-            (data/'metadata.json').write_text(json.dumps(self.meta))
+            (data/'metadata.json').write_text(json.dumps(self.meta), encoding="utf-8")
             (data/'index.json').write_bytes((prup.DATA/'index.json').read_bytes())
-            (sources/'prup.txt').write_text(self.raw+'Zmiana')
+            (sources/'prup.txt').write_text(self.raw+'Zmiana', encoding="utf-8")
             with patch.object(prup,'DATA',data),patch.object(prup,'SOURCE',sources):
                 with self.assertRaisesRegex(ValueError,'integralność'):prup.load()
 
     def test_index_tamper_blocks(self):
         with tempfile.TemporaryDirectory() as directory:
             data=Path(directory);sources=data/'sources';sources.mkdir()
-            (data/'metadata.json').write_text(json.dumps(self.meta))
-            idx=json.loads((prup.DATA/'index.json').read_text());idx['articles'][1]['start']+=5
-            (data/'index.json').write_text(json.dumps(idx))
+            (data/'metadata.json').write_text(json.dumps(self.meta), encoding="utf-8")
+            idx=json.loads((prup.DATA/'index.json').read_text(encoding="utf-8"));idx['articles'][1]['start']+=5
+            (data/'index.json').write_text(json.dumps(idx), encoding="utf-8")
             (sources/'prup.txt').write_bytes((prup.SOURCE/'prup.txt').read_bytes())
             with patch.object(prup,'DATA',data),patch.object(prup,'SOURCE',sources):
                 with self.assertRaisesRegex(ValueError,'Indeks'):prup.load()
@@ -115,7 +115,7 @@ class PrUpTest(unittest.TestCase):
             self.assertEqual(prup.verify(self.meta)['result'],'ZGODNOSC_SNAPSHOTU_Z_ELI')
 
     def test_online_change_date_only_passes(self):
-        pdf=(prup.SOURCE/'prup.pdf').read_bytes();refs=json.loads((prup.SOURCE/'references.json').read_text())
+        pdf=(prup.SOURCE/'prup.pdf').read_bytes();refs=json.loads((prup.SOURCE/'references.json').read_text(encoding="utf-8"))
         touched=[0]
         def bump(value):
             if isinstance(value,dict):
@@ -128,14 +128,14 @@ class PrUpTest(unittest.TestCase):
             self.assertEqual(prup.verify(self.meta)['result'],'ZGODNOSC_SNAPSHOTU_Z_ELI')
 
     def test_online_related_act_status_change_blocks(self):
-        pdf=(prup.SOURCE/'prup.pdf').read_bytes();refs=json.loads((prup.SOURCE/'references.json').read_text())
+        pdf=(prup.SOURCE/'prup.pdf').read_bytes();refs=json.loads((prup.SOURCE/'references.json').read_text(encoding="utf-8"))
         item=next(i for k in ('Akty zmieniające','Akty zmienione','Odesłania') for i in refs.get(k,[]) if 'status' in i.get('act',{}))
         item['act']['status']='zmieniony status';item['act']['changeDate']='2099-01-01 00:00'
         with patch.object(prup,'download',side_effect=[pdf,json.dumps(refs).encode()]):
             with self.assertRaisesRegex(ValueError,'ZMIANA_ZRODLA'):prup.verify(self.meta)
 
     def test_online_new_amendment_blocks(self):
-        pdf=(prup.SOURCE/'prup.pdf').read_bytes();refs=json.loads((prup.SOURCE/'references.json').read_text())
+        pdf=(prup.SOURCE/'prup.pdf').read_bytes();refs=json.loads((prup.SOURCE/'references.json').read_text(encoding="utf-8"))
         refs['Akty zmieniające'].append({'act':{'ELI':'test/new'},'date':'2099-01-01'})
         with patch.object(prup,'download',side_effect=[pdf,json.dumps(refs).encode()]):
             with self.assertRaisesRegex(ValueError,'ZMIANA_ZRODLA'):prup.verify(self.meta)
@@ -156,7 +156,7 @@ class PrUpTest(unittest.TestCase):
         self.assertIn('240',[x['id'] for x in json.loads(out)['hits']])
 
     def test_coverage_matches_index_without_full_claim(self):
-        coverage=json.loads((prup.DATA/'coverage.json').read_text())
+        coverage=json.loads((prup.DATA/'coverage.json').read_text(encoding="utf-8"))
         self.assertFalse(coverage['full_commentary'])
         self.assertEqual([a['id'] for a in coverage['articles']],[a['id'] for a in self.articles])
         for a in coverage['articles']:

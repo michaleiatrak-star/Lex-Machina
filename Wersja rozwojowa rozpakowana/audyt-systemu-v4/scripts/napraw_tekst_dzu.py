@@ -119,12 +119,12 @@ def pdf_na_tekst(sciezka):
     """
     if not shutil.which("pdftotext"):
         sys.exit("BŁĄD: brak pdftotext (zainstaluj poppler-utils).")
-    wy = subprocess.run(["pdftotext", "-layout", sciezka, "-"], capture_output=True, timeout=300)
+    wy = subprocess.run(["pdftotext", "-enc", "UTF-8", "-layout", sciezka, "-"], capture_output=True, timeout=300)
     if wy.returncode != 0:
         sys.exit("BŁĄD pdftotext: kod {}".format(wy.returncode))
     tekst = wy.stdout.decode("utf-8", errors="replace")
     if zepsute_mac_ce(tekst):
-        bez = subprocess.run(["pdftotext", sciezka, "-"], capture_output=True, timeout=300)
+        bez = subprocess.run(["pdftotext", "-enc", "UTF-8", sciezka, "-"], capture_output=True, timeout=300)
         if bez.returncode == 0:
             tekst = bez.stdout.decode("utf-8", errors="replace")
     return tekst

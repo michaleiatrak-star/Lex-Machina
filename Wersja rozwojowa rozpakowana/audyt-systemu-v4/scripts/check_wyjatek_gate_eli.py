@@ -451,13 +451,13 @@ def pdf_to_text(url):
         with open(src, "wb") as fh:
             fh.write(blob)
         try:
-            out = subprocess.run(["pdftotext", "-layout", src, "-"],
+            out = subprocess.run(["pdftotext", "-enc", "UTF-8", "-layout", src, "-"],
                                  capture_output=True, timeout=300)
             if out.returncode != 0:
                 return None, "pdftotext kod {}".format(out.returncode)
             tekst = out.stdout.decode("utf-8", errors="replace")
             if zepsute_mac_ce(tekst):
-                bez_layout = subprocess.run(["pdftotext", src, "-"],
+                bez_layout = subprocess.run(["pdftotext", "-enc", "UTF-8", src, "-"],
                                             capture_output=True, timeout=300)
                 if bez_layout.returncode == 0:
                     tekst = bez_layout.stdout.decode("utf-8", errors="replace")

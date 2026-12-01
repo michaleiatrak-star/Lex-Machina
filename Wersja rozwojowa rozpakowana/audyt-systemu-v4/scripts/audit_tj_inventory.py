@@ -281,7 +281,10 @@ def main() -> int:
                     # wieloaktowe pozostają poza tym testem, aby uniknąć
                     # przypisania jednego nagłówka do kilku metryk.
                     expected_title = ""
-                    if len(cells) >= 4 and len(matches) == 1:
+                    # Tylko wiersz tabeli („| … |”). Linia prozy z aktami rozdzielonymi „|”
+                    # („**Akty:** Konstytucja … | Prawo pocztowe — t.j. Dz.U. 2026 poz. 558”)
+                    # nie ma komórki z nazwą aktu: brała pierwszy akt z linii (zgł. 2026-12).
+                    if line.lstrip().startswith("|") and len(cells) >= 4 and len(matches) == 1:
                         expected_title = expected_act_title(cells[1])
                     claims.append((path, lineno, line, year, pos, expected_title))
 

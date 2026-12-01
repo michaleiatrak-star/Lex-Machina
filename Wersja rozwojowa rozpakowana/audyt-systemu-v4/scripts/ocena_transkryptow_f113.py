@@ -147,13 +147,13 @@ def selftest():
         k = os.path.join(tmp, "a", "przebiegi")
         os.makedirs(k)
         for n in ("t1-a-1.txt", "t1-b-1.txt", "t2-a-1.txt"):
-            open(os.path.join(k, n), "w").write(n)
+            open(os.path.join(k, n), "w", encoding="utf-8").write(n)
         przypadek("--dry-run bez zmian", cicho(k, dry_run=True) == 0
                   and sorted(os.listdir(k)) == ["t1-a-1.txt", "t1-b-1.txt", "t2-a-1.txt"]
                   and not os.path.exists(os.path.join(tmp, "a", "mapowanie.json")))
         przypadek("pierwsze uruchomienie", cicho(k) == 0)
         mapa = json.load(open(os.path.join(tmp, "a", "mapowanie.json"), encoding="utf-8"))
-        tresci_ok = all(open(os.path.join(k, i + ".txt")).read() == o for i, o in mapa.items())
+        tresci_ok = all(open(os.path.join(k, i + ".txt"), encoding="utf-8").read() == o for i, o in mapa.items())
         przypadek("treść zgodna z mapowaniem", tresci_ok and len(mapa) == 3
                   and sorted(os.listdir(k)) == sorted(i + ".txt" for i in mapa))
         przypadek("ponowne uruchomienie → odmowa (mapowanie.json)", cicho(k) == 2)
@@ -162,14 +162,14 @@ def selftest():
 
         k2 = os.path.join(tmp, "b", "przebiegi")
         os.makedirs(k2)
-        open(os.path.join(k2, "X001.txt"), "w").write("stary")
-        open(os.path.join(k2, "t-a-1.txt"), "w").write("nowy")
+        open(os.path.join(k2, "X001.txt"), "w", encoding="utf-8").write("stary")
+        open(os.path.join(k2, "t-a-1.txt"), "w", encoding="utf-8").write("nowy")
         przypadek("pliki X###.txt → odmowa", cicho(k2) == 2
-                  and open(os.path.join(k2, "X001.txt")).read() == "stary")
+                  and open(os.path.join(k2, "X001.txt"), encoding="utf-8").read() == "stary")
 
         k3 = os.path.join(tmp, "c", "przebiegi")
         os.makedirs(k3)
-        open(os.path.join(k3, PREFIKS_TMP + "0.txt"), "w").close()
+        open(os.path.join(k3, PREFIKS_TMP + "0.txt"), "w", encoding="utf-8").close()
         przypadek("resztki nazw tymczasowych → odmowa", cicho(k3) == 2)
 
     ok = sum(wyniki)

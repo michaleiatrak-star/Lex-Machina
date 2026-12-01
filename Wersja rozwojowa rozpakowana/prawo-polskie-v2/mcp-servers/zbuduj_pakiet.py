@@ -52,7 +52,7 @@ def zbuduj(wyjscie: Path):
                         f"--metafile={meta}", f"--outfile={out}"], cwd=stage, check=True)
         wyjscie.mkdir(parents=True, exist_ok=True)
         (wyjscie / "lex-mcp.mjs").write_bytes(NAGLOWEK.encode() + out.read_bytes())
-        pakiety = sorted({m.group(1) for p in json.loads(meta.read_text())["inputs"]
+        pakiety = sorted({m.group(1) for p in json.loads(meta.read_text(encoding="utf-8"))["inputs"]
                           if (m := re.search(r"node_modules/((?:@[^/]+/)?[^/]+)", p))})
         linie = ["NOTY LICENCYJNE KOMPONENTÓW WBUDOWANYCH W lex-mcp.mjs",
                  "Wygenerowane z metapliku esbuild przez zbuduj_pakiet.py. Kod własny Lex Machina: licencja repozytorium.", ""]

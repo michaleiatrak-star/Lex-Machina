@@ -26,16 +26,17 @@ export function kandydaciPrzegladarki(platform = process.platform, env = process
       ...katalogi.map((k) => path.win32.join(k, "Google", "Chrome", "Application", "chrome.exe")),
     ];
   }
+  // Ścieżki macOS/Linux zawsze z "/" i ":" (test na hoście Windows, zgł. 2026-12).
   if (platform === "darwin") {
-    const aplikacje = ["/Applications", path.join(env.HOME || os.homedir(), "Applications")];
+    const aplikacje = ["/Applications", path.posix.join(env.HOME || os.homedir(), "Applications")];
     return aplikacje.flatMap((k) => [
-      path.join(k, "Google Chrome.app", "Contents", "MacOS", "Google Chrome"),
-      path.join(k, "Microsoft Edge.app", "Contents", "MacOS", "Microsoft Edge"),
-      path.join(k, "Chromium.app", "Contents", "MacOS", "Chromium"),
+      path.posix.join(k, "Google Chrome.app", "Contents", "MacOS", "Google Chrome"),
+      path.posix.join(k, "Microsoft Edge.app", "Contents", "MacOS", "Microsoft Edge"),
+      path.posix.join(k, "Chromium.app", "Contents", "MacOS", "Chromium"),
     ]);
   }
   const nazwy = ["google-chrome", "google-chrome-stable", "microsoft-edge", "microsoft-edge-stable", "chromium", "chromium-browser"];
-  return (env.PATH || "").split(path.delimiter).filter(Boolean).flatMap((k) => nazwy.map((n) => path.join(k, n)));
+  return (env.PATH || "").split(path.posix.delimiter).filter(Boolean).flatMap((k) => nazwy.map((n) => path.posix.join(k, n)));
 }
 
 export function znajdzPrzegladarke(env = process.env, platform = process.platform, istnieje = fs.existsSync) {

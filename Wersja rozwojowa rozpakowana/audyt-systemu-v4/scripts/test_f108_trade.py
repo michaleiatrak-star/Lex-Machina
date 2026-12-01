@@ -69,15 +69,15 @@ def main():
     root = Path(args.repo_root)
     skills = {}
     for p in root.glob('*/SKILL.md'):
-        match = re.search(r'^name: *[\"\']?([^\"\'\n]+)', p.read_text(), re.M)
+        match = re.search(r'^name: *[\"\']?([^\"\'\n]+)', p.read_text(encoding="utf-8"), re.M)
         if match:
             skills[match.group(1).strip()] = p.parent
     dr = skills['dr-02-prawo-cywilne-rodzinne-gospodarcze']
     audit = skills['audyt-systemu-v4']
     shared = skills['shared']
     pp = skills['prawo-polskie-v2']
-    content = (dr / 'modules' / (MODULE + '.md')).read_text()
-    inventory = (audit / 'references/F-108-lista-MS-egzamin-2026.md').read_text()
+    content = (dr / 'modules' / (MODULE + '.md')).read_text(encoding="utf-8")
+    inventory = (audit / 'references/F-108-lista-MS-egzamin-2026.md').read_text(encoding="utf-8")
     checks = []
     def check(label, ok):
         checks.append(bool(ok))
@@ -96,7 +96,7 @@ def main():
     for label, path in [('SKILL', dr/'SKILL.md'), ('mapa aktów', dr/'MAPA-AKTOW.md'),
                         ('mapa pokrycia', dr/'MAPA-POKRYCIA.md'), ('routing', pp/'ROUTING-MAP.md'),
                         ('RATE-COMPLETENESS', shared/'RATE-COMPLETENESS.md')]:
-        check('rejestracja: '+label, MODULE in path.read_text())
+        check('rejestracja: '+label, MODULE in path.read_text(encoding="utf-8"))
     check('historia nieudawana', 'Nie potwierdzono jednak pełnego rejestru zmian' in content)
     check('13 sekcji wykonawczych', len(re.findall(r'^## \d+\.', content, re.M)) == 13)
     check('limit modułu', len(content.splitlines()) <= 1000)

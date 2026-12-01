@@ -127,10 +127,10 @@ def selftest():
         os.makedirs(os.path.join(src, "sub"))
         obcy = os.path.join(tmp, "obcy")
         os.makedirs(obcy)
-        open(os.path.join(obcy, "wazny.txt"), "w").close()
+        open(os.path.join(obcy, "wazny.txt"), "w", encoding="utf-8").close()
         poprzedni = os.path.join(tmp, "poprzedni")
         os.makedirs(poprzedni)
-        open(os.path.join(poprzedni, ZNACZNIK), "w").close()
+        open(os.path.join(poprzedni, ZNACZNIK), "w", encoding="utf-8").close()
         link = os.path.join(tmp, "link-do-src")
         os.symlink(src, link)
 
@@ -327,7 +327,7 @@ def main():
                 if not nazwa.endswith(".md"):
                     continue
                 sciezka = os.path.join(korzen, nazwa)
-                rel = os.path.relpath(sciezka, out)
+                rel = os.path.relpath(sciezka, out).replace(os.sep, "/")
                 if any(pom in rel or rel.endswith(pom) for pom in pomijane):
                     continue
                 if rel in dopuszczone:

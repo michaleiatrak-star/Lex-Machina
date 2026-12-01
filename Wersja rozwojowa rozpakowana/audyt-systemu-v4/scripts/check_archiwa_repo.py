@@ -88,7 +88,7 @@ def _selftest() -> int:
     try:
         drzewo, arch = tmp / "drzewo", tmp / "arch"; arch.mkdir()
         (drzewo / "skill-a" / "references").mkdir(parents=True)
-        (drzewo / "skill-a" / "SKILL.md").write_text("A\n"); (drzewo / "skill-a" / "references" / "x.md").write_text("x\n")
+        (drzewo / "skill-a" / "SKILL.md").write_text("A\n", encoding="utf-8"); (drzewo / "skill-a" / "references" / "x.md").write_text("x\n", encoding="utf-8")
         def pakuj():
             with zipfile.ZipFile(arch / "skill-a.zip", "w") as zf:
                 for n in ["SKILL.md", "references/x.md"]:
@@ -96,13 +96,13 @@ def _selftest() -> int:
         pakuj()
         przypadki = []
         przypadki.append(("zgodne", sprawdz(drzewo, arch)[0] == []))
-        (drzewo / "skill-a" / "skill-a").mkdir(); (drzewo / "skill-a" / "skill-a" / "SKILL.md").write_text("A\n")
+        (drzewo / "skill-a" / "skill-a").mkdir(); (drzewo / "skill-a" / "skill-a" / "SKILL.md").write_text("A\n", encoding="utf-8")
         b = sprawdz(drzewo, arch)[0]
         przypadki.append(("zagnieżdżony duplikat → FAIL", any(x.startswith("D:") for x in b) and any("extra" in x for x in b)))
         shutil.rmtree(drzewo / "skill-a" / "skill-a")
-        (drzewo / "skill-a" / "references" / "x.md").write_text("zmienione\n")
+        (drzewo / "skill-a" / "references" / "x.md").write_text("zmienione\n", encoding="utf-8")
         przypadki.append(("różna treść → FAIL", any(x.startswith("C:") for x in sprawdz(drzewo, arch)[0])))
-        (drzewo / "skill-a" / "references" / "x.md").write_text("x\n")
+        (drzewo / "skill-a" / "references" / "x.md").write_text("x\n", encoding="utf-8")
         (drzewo / "skill-b").mkdir()
         b, o, _ = sprawdz(drzewo, arch)
         przypadki.append(("skill bez paczki → WARN, nie FAIL", b == [] and any(x.startswith("E:") for x in o)))

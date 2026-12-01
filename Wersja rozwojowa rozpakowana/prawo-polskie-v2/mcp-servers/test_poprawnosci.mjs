@@ -348,6 +348,7 @@ await przypadek("ETPCz: skarga 43447/19 — link do treści i odczyt z kontrolą
 await przypadek("KIO: KIO 82/18 — sygnatura i data z narzędzia występują w treści orzeczenia u źródła", async (ok) => {
   const w = await narzedzie("kio", "kio_sprawdz_sygnature", { sygnatura: "KIO 82/18" });
   ok(w.status === "FOUND", `status ${w.status} ${w.detail ?? ""}`);
+  if (w.status !== "FOUND") return; // awaria źródła = FAIL z przyczyną, nie wyjątek przy odczycie pól
   const t = norm(await pobierz(`https://orzeczenia.uzp.gov.pl/Home/ContentHtml/${w.result.id_kio}?Kind=KIO`, { headers: { "User-Agent": "Mozilla/5.0" } }, "text"));
   ok(t.includes("kio 82/18"), "sygnatura nie występuje w treści źródła");
   const MIES = ["stycznia","lutego","marca","kwietnia","maja","czerwca","lipca","sierpnia","września","października","listopada","grudnia"];
@@ -356,8 +357,11 @@ await przypadek("KIO: KIO 82/18 — sygnatura i data z narzędzia występują w 
 });
 await przypadek("KIO: kontrola sądowa KIO 44/12 — wyrok sądu naprawdę dotyczy tej sprawy i ją zmienia (treść wyroku)", async (ok) => {
   const w = await narzedzie("kio", "kio_kontrola_sadowa", { sygnatura: "KIO 44/12" });
-  ok(w.status === "FOUND", `status ${w.status}`);
+  ok(w.status === "FOUND", `status ${w.status} ${w.detail ?? ""}`);
   const o = (w.orzeczenia_sadu ?? [])[0];
+  ok(Boolean(o), "brak orzeczenia sądu w wyniku");
+  if (w.status !== "FOUND" || !o) return; // awaria źródła = FAIL z przyczyną, nie wyjątek
+
   const t = norm(await pobierz(`https://orzeczenia.uzp.gov.pl/Home/ContentHtml/${o.id_kio}?Kind=SO`, { headers: { "User-Agent": "Mozilla/5.0" } }, "text"));
   ok(/kio 44\/12/.test(t), "sygnatura KIO nie występuje w treści wyroku sądu");
   ok(/zmienia/.test(t), "treść wyroku sądu nie zawiera rozstrzygnięcia „zmienia”");
