@@ -28,6 +28,11 @@ PAIR_RE = re.compile(
     r"(?:\s*r\.)?\s*(?:poz\.?|nr)\s*(?P<pos>\d+)", re.I
 )
 TJ_RE = re.compile(r"(?:\bt\.?\s*j\.?\b|tekst(?:u|em)?\s+jednolit)", re.I)
+# W tabeli mapy aktów „Dz.U. RRRR poz. N ze zm.” bez dopisku t.j. też wskazuje aktualny tekst
+# aktu (zgł. Windows 2026-12, pkt 7: „| Ustawa o produktach biobójczych | Dz.U. 2021 poz. 24 ze zm. |”
+# nie był sprawdzany, a nieaktualny numer zostawał w ROUTING-MAP).
+ZE_ZM_RE = re.compile(r"\bze\s+zm\.?", re.I)
+MAP_FILES = {"ROUTING-MAP.md", "MAPA-AKTOW.md"}
 HIST_RE = re.compile(
     r"(?:poprzedni|poprzednio|archiwaln|historyczn|zastąpion|zastepion|"
     r"\bbyło\b|\bbylo\b)", re.I
@@ -254,7 +259,8 @@ def main() -> int:
         for lineno, line in enumerate(lines, 1):
             cells = line.split("|")
             citation = cells[2] if len(cells) >= 4 else line
-            if not TJ_RE.search(citation):
+            in_map = path.name in MAP_FILES and line.lstrip().startswith("|")
+            if not TJ_RE.search(citation) and not (in_map and ZE_ZM_RE.search(citation)):
                 continue
             matches = list(PAIR_RE.finditer(citation))
             for index, match in enumerate(matches):
@@ -272,6 +278,9 @@ def main() -> int:
                             and not re.search(r"\bpo\s+(?:t\.?\s*j\.?|tekst\w*\s+jednolit\w*)[\s:*]*$",
                                               before, re.I))
                 suffixed = re.match(r"^[\s*(),;:-]*(?:t\.?\s*j\.?|tekst\s+jednolity)", after, re.I)
+                ze_zm = bool(not (prefixed or suffixed) and in_map
+                             and re.match(r"^[\s*(),;:-]*ze\s+zm\.?", after, re.I))
+                suffixed = suffixed or ze_zm
                 if not (prefixed or suffixed) or HIST_RE.search(history):
                     continue
                 year, pos = int(match.group("year")), int(match.group("pos"))
@@ -286,7 +295,7 @@ def main() -> int:
                     # nie ma komórki z nazwą aktu: brała pierwszy akt z linii (zgł. 2026-12).
                     if line.lstrip().startswith("|") and len(cells) >= 4 and len(matches) == 1:
                         expected_title = expected_act_title(cells[1])
-                    claims.append((path, lineno, line, year, pos, expected_title))
+                    claims.append((path, lineno, line, year, pos, expected_title, ze_zm))
 
     years = list(range(args.year_from, args.year_to + 1))
     metadata: dict[int, dict[int, dict]] = {}
@@ -319,9 +328,10 @@ def main() -> int:
     blok_claims = defaultdict(set)   # F-148(b): sąsiedztwo, nie tylko wiersz
     pokryte_sasiedztwem = 0
     pierwotne_opisane = 0
+    pierwotne_ze_zm = 0
     aliasy = wczytaj_aliasy(args.root)
     aliasy_uzyte = 0     # F-148(b): numery jawnie opisane jako akt pierwotny
-    for path, lineno, _line, year, pos, _expected_title in claims:
+    for path, lineno, _line, year, pos, _expected_title, _ze_zm in claims:
         item = metadata[year].get(pos)
         key = canonical_title(item.get("title", "")) if item else ""
         if key:
@@ -346,7 +356,7 @@ def main() -> int:
             # na sąsiedztwie jest tańszy niż stały szum, który uczy ignorować test.
             blok_claims[(path, key)].add((year, pos, lineno))
 
-    for path, lineno, line, year, pos, expected_title in claims:
+    for path, lineno, line, year, pos, expected_title, ze_zm in claims:
         item = metadata[year].get(pos)
         rel = path.relative_to(args.root)
         if item is None:
@@ -354,6 +364,19 @@ def main() -> int:
             continue
         title = item.get("title", "")
         key = canonical_title(title)
+        if not key and ze_zm:
+            # „Dz.U. … ze zm.” w mapie: akt pierwotny z nowelizacjami jest poprawny, dopóki
+            # nie ogłoszono jego tekstu jednolitego; wtedy numer t.j. powinien zastąpić pierwotny.
+            base = re.sub(r"^(?:ustawa|rozporzadzenie)\s+", "", fold(title))
+            ogloszone = sorted(tj_by_title.get(base, []))
+            if ogloszone:
+                y, p, title_new = ogloszone[-1]
+                problems.append(("NEWER_TJ", year, pos, rel, lineno,
+                                 f"akt ma t.j.: Dz.U. {y} poz. {p} — {title_new}", line))
+                newer_fixes.append((path, rel, lineno, year, pos, y, p, title_new))
+            else:
+                pierwotne_ze_zm += 1
+            continue
         if not key:
             # F-148(b), przypadek 1 — 2026-09-10c.
             # Numer JAWNIE opisany w tym samym wierszu jako akt pierwotny/bazowy
@@ -409,9 +432,10 @@ def main() -> int:
 
     print(f"FILES={len(set(path for path, *_ in claims))}")
     print(f"CLAIMS={len(claims)}")
-    print(f"UNIQUE_CLAIMS={len({(year, pos) for *_, year, pos, _expected in claims})}")
+    print(f"UNIQUE_CLAIMS={len({(year, pos) for *_, year, pos, _expected, _ze_zm in claims})}")
     print(f"VALID_TJ_CLAIMS={valid}")
     print(f"ALIASY_NAZW={aliasy_uzyte}   # F-148(a): nazwa robocza rozstrzygnięta w references/ALIASY-NAZW-AKTOW.md")
+    print(f"AKT_PIERWOTNY_ZE_ZM={pierwotne_ze_zm}   # „ze zm.” w mapie: akt bez ogłoszonego t.j.")
     print(f"AKT_PIERWOTNY_OPISANY={pierwotne_opisane}   # F-148(b): numer opisany w wierszu jako akt pierwotny obok t.j.")
     print(f"POKRYTE_SASIEDZTWEM={pokryte_sasiedztwem}   # F-148(b): nowszy t.j. tego samego aktu powołany w promieniu {OKNO_SASIEDZTWA} wierszy")
     print(f"PROBLEMS={len(problems)}")

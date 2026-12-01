@@ -1,5 +1,6 @@
 # CHANGELOG — audyt-systemu-v4
 
+- 6.276 (2026-12-01): audit_tj_inventory: wiersze map „Dz.U. … ze zm.” bez dopisku t.j. sprawdzane (akt bez t.j. poprawny, ogłoszony t.j. zgłaszany jako NEWER_TJ); zgł. Windows 2026-12 pkt 7
 - 6.275 (2026-12-01): Mapa Dz.U.: nowe t.j. FUS 2026/1533 i ustawy o stanie wojennym 2026/1543 (ELI), poprzednie t.j. oznaczone jako zastąpione
 - 6.274 (2026-12-01): Windows: ścieżki z / (relpath), odczyt i zapis plików w UTF-8, pdftotext na zamkniętym pliku tymczasowym z -enc UTF-8, ścieżki macOS/Linux posix w wyborze przeglądarki, test KIO bez wyjątku przy awarii źródła; audyt: aliasy DU/2026/1519 i DU/2023/1075 (ELI), T15 tylko wiersze tabel, T31 bez wzmianek w nawiasie i z nazwami złożonymi (zgłoszenie 2026-12)
 - 6.273 (2026-12-01): Konektory po teście 01.11.2026: SAOS cytator NSA/WSA = OUT_OF_SCOPE, TSUE bez [object Object], CBOSA: awaria = ERROR, brak trafień rozpoznany, odstęp między żądaniami i limit dzienny; ISAP: łącznik złożeń na granicy wiersza (wodno-błotnych); monitoring Sejmu: tempo, szczegóły tylko zmienionych procesów, ustawy zbiorcze z opisu

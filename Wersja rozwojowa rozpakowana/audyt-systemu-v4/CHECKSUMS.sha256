@@ -1,6 +1,6 @@
 f1306e7d29cbbac14d14f7a3c096c646d340ab41c8bae37f1250c6c3916e5978  ./PORTABILITY-MANIFEST.md
 2cf33abe59a4fc8cfb7ca289790b86a818eaf6c885379d4ef2fa5c63d749ac3b  ./README.md
-7189b8e219b65b6ba95b65b4cc76840df15a58f5455e84382b455d41d10213df  ./SKILL.md
+a76818600cd0009a284f5d1266f02d15ca2ae2421879594c5104bc51d376bf35  ./SKILL.md
 6ab72bd687f07b8de1615a237b2c3813b4375c88775ae09e9c16136a424cb68b  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
 4e1fb6c25693e16536b9397c060ecfb476328c75513dd15b7b77732009c02e52  ./modules/MOD-DESCRIPTION.md
@@ -10,7 +10,7 @@ f06c3969a5625a2560967736e6ff8646e822d6af40573c4a77910816f281cf7d  ./modules/MOD-
 1e9a008f510d7c111cf383cc8d189de424c03d1b319d7261dbf05001aeabd803  ./modules/MOD-WSTAWKI.md
 2551c6572cef8d5d825456d0bd3b2af7a9b500101dfb00f6d29f1834f84f93df  ./references/ALIASY-NAZW-AKTOW.md
 8a69f6dd59b87d0c7f03073108b7d14db9cf6d98eb6367ff8488534f0a614fba  ./references/AUDIT-JOURNAL.md
-eaed78620cf8701a7ae910cb9419709d825acd5fb112e9cd756b6e4cdad0e1af  ./references/CHANGELOG.md
+922021743b62d940de8e86fdfcf98208b1f95fcf88c29b9b88daa0dccfe5b009  ./references/CHANGELOG.md
 2c8734225cfd75c6c1c021f014a63f64806b58e35d5dce11d878b9b0c3f97f8e  ./references/CHECKLIST-DEDUP.md
 07e3147e3888c7e81ff3f7ca82de4434653787ce1ff03f5be03f05736c86fcf0  ./references/COWORK-HARMONOGRAM-NATYWNY.md
 1f88191f1bdb4d3170f23c48f9874b499f750e94ad13d6cd14c2f234a7ead034  ./references/F-108-lista-MS-egzamin-2026.md
@@ -51,7 +51,7 @@ db33c3e885beb20fdc33296dd08bdbcdb722f78c9a77455ac09ee55c338a4df5  ./references/r
 1964f5482b6bf80d6f5abe0da61fc4076d4151431b54e035560b7ec1fd79235b  ./scripts/README.md
 f7f68e7ddd930fe6752c4f30a86d942b4f3526002145ed3468eef1c161933ee5  ./scripts/_lex_common.py
 d0f6f0559b46c41958494a7a1327c9c15b6a54f0f33b8d80fd9b5b0a9e3fc580  ./scripts/audit_amendment_scope.py
-00e9d9acc324f7e3878b4e20af0fe94481bf3ab9c766a33fdb165c0a55d43e5b  ./scripts/audit_tj_inventory.py
+ffb632e4ee892b67485be2fb5f2af7d1587be33b3870b5f753c4eefd62f89eee  ./scripts/audit_tj_inventory.py
 bfeb98d0ba53505ee064c88efaa826621c7cb706cc3c7125fa305597c157e4ac  ./scripts/bootstrap_last_sync_date.py
 6e4a6ecd94fd988c0ba7b2b0e7ae2f325daa0b94337c2c975411377270e751c8  ./scripts/build_ramie_kontrolne.py
 ffb97d05cdba8ba94b18c6e183eb7aa9bb280a0a9e60bf75b945af2104fa68c4  ./scripts/build_ramie_kontrolne_f113.py
