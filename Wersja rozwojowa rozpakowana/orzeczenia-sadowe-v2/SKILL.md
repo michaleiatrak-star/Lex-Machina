@@ -1,6 +1,6 @@
 ---
 name: orzeczenia-sadowe-v2
-version: "2.34"
+version: "2.35"
 type: executive-analiza
 status: production
 compatibility: "live_web_lookup, file_read, cross_skill_file_read, optional_code_execution, optional_document_and_interactive_ui"
@@ -1151,6 +1151,7 @@ Kat. 6A zawsze powołuj jako pierwsze w piśmie — przed Kat. 1, 3A, 5.
 2. Czy doszło do nowelizacji po datach orzeczeń?
 3. Czy SN nie zajął odmiennego stanowiska w uchwale składu 7 / całej Izby / pełnego składu?
 4. Czy dostępna jest uchwała Kat. 6A dotycząca tej materii? (sprawdź na sn.pl → Izba=Uchwaly)
+5. Czy przepisy, które orzeczenie stosowało albo wykładało, mają dziś (albo w dniu zdarzenia sprawy) tę samą treść normatywną? Procedura, kryterium i źródła: `references/AKTUALNOSC-ORZECZEN.md` (w aplikacji narzędzie `check_case_law_currency`). Zmiana treści normy przy kwestii rozstrzygniętej = orzeczenie nie wyraża obecnego stanu prawnego.
 
 ---
 
