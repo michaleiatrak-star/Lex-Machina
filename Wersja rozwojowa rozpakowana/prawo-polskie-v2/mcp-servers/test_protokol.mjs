@@ -9,10 +9,10 @@ import { dirname, join } from "node:path";
 
 const TU = dirname(fileURLToPath(import.meta.url));
 const SERWERY = [
-  ["cbosa-example", "cbosa-mcp-server.js", ["cbosa_pobierz", "cbosa_sprawdz_sygnature", "cbosa_szukaj"]],
+  ["cbosa-example", "cbosa-mcp-server.js", ["cbosa_diagnoza", "cbosa_pobierz", "cbosa_sprawdz_sygnature", "cbosa_szukaj"]],
   ["ceidg-example", "ceidg-mcp-server.js", ["ceidg_szukaj_firmy"]],
   ["eureka-example", "eureka-mcp-server.js", ["eureka_pobierz", "eureka_sprawdz_sygnature", "eureka_szukaj"]],
-  ["eurlex-example", "eurlex-mcp-server.js", ["eurlex_lookup", "eurlex_tsue"]],
+  ["eurlex-example", "eurlex-mcp-server.js", ["eurlex_lookup", "eurlex_tekst", "eurlex_tsue"]],
   ["isap-eli-example", "isap-eli-mcp-server.js", ["isap_lookup", "isap_tekst"]],
   ["kio-example", "kio-mcp-server.js", ["kio_kontrola_sadowa", "kio_pobierz", "kio_sprawdz_sygnature", "kio_szukaj"]],
   ["krs-example", "krs-mcp-server.js", ["krs_lookup", "krs_reprezentacja", "krs_szukaj"]],

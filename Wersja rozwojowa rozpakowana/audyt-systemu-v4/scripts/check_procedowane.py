@@ -26,12 +26,16 @@ import os
 import re
 import sys
 import time
+import urllib.error
 import urllib.request
 
 API = "https://api.sejm.gov.pl/sejm"
 ELI = "https://api.sejm.gov.pl/eli/acts"
 SHARED = ("prawo-polskie-v2", "krajowe", "shared")
 START, KONIEC = "<!-- procedowane:start -->", "<!-- procedowane:koniec -->"
+
+
+_LAST_REQUEST = 0.0
 
 
 def get(url, cache_dir=None, ttl=12 * 3600):
@@ -42,11 +46,22 @@ def get(url, cache_dir=None, ttl=12 * 3600):
         if os.path.exists(path) and time.time() - os.path.getmtime(path) < ttl:
             with open(path, encoding="utf-8") as fh:
                 return json.load(fh)
+    # Tempo wobec API Sejmu (raport porównawczy 29.11.2026): co najmniej 1 s między zapytaniami bez
+    # cache; 403/429 kończy przebieg bez ponowień (źródło odmawia, ponawianie tylko pogarsza).
+    global _LAST_REQUEST
     for attempt in range(3):
+        wait = _LAST_REQUEST + 1.0 - time.time()
+        if wait > 0:
+            time.sleep(wait)
+        _LAST_REQUEST = time.time()
         try:
             with urllib.request.urlopen(url, timeout=120) as resp:
                 data = json.loads(resp.read().decode("utf-8"))
             break
+        except urllib.error.HTTPError as error:
+            if error.code in (403, 429) or attempt == 2:
+                raise
+            time.sleep(2 * (attempt + 1))
         except Exception:
             if attempt == 2:
                 raise
@@ -169,20 +184,33 @@ def main():
 
     current = {}
     rows = []
+    saved = (state.get("procesy") or {}) if state.get("kadencja") == term else {}
     for p in bills:
         num = str(p.get("number"))
-        detail = get(f"{API}/term{term}/processes/{num}", args.cache, ttl=(3 * 3600 if not p.get("ELI") else 30 * 86400))
-        date, stage = last_stage(detail)
-        eli = detail.get("ELI") or p.get("ELI")
-        status = "OGŁOSZONA" if eli else ("UCHWALONA" if detail.get("passed") or p.get("passed") else "W TOKU")
+        old = saved.get(num) or {}
+        # Szczegóły tylko procesów zmienionych od zapisanego stanu (changeDate z listy): zwykle kilka
+        # zapytań zamiast setek (raport 29.11.2026).
+        if old.get("changeDate") and old.get("changeDate") == p.get("changeDate") and "opis_akty" in old:
+            date, stage, eli, status = old.get("data", ""), old.get("etap", ""), old.get("eli"), old.get("status", "W TOKU")
+            description = old.get("opis", "")
+        else:
+            detail = get(f"{API}/term{term}/processes/{num}", args.cache, ttl=(3 * 3600 if not p.get("ELI") else 30 * 86400))
+            date, stage = last_stage(detail)
+            eli = detail.get("ELI") or p.get("ELI")
+            status = "OGŁOSZONA" if eli else ("UCHWALONA" if detail.get("passed") or p.get("passed") else "W TOKU")
+            description = " ".join(x for x in (detail.get("description"), detail.get("titleFinal")) if x)
         found = amended_acts(p.get("title", ""), acts)
-        current[num] = {"etap": stage, "data": date, "status": status, "eli": eli}
-        rows.append({"num": num, "title": p.get("title", ""), "found": found, "date": date, "stage": stage, "status": status, "eli": eli,
+        # Ustawa zbiorcza („o zmianie niektórych ustaw”): zmieniane akty z opisu procesu, oznaczone
+        # do sprawdzenia, bo tytuł ich nie wymienia (np. Dz.U. 2026 poz. 875).
+        from_description = [a for a in amended_acts(description, acts) if a not in found] if description else []
+        current[num] = {"etap": stage, "data": date, "status": status, "eli": eli, "changeDate": p.get("changeDate"), "opis": description[:2000], "opis_akty": len(from_description)}
+        rows.append({"num": num, "title": p.get("title", ""), "found": found + from_description, "collective": bool(from_description), "date": date, "stage": stage, "status": status, "eli": eli,
                      "url": f"https://www.sejm.gov.pl/Sejm{term}.nsf/PrzebiegProc.xsp?nr={num}"})
 
     def acts_cell(r):
         if r["found"]:
-            return "; ".join(f"{(a['abbr'] + ' — ') if a['abbr'] else ''}{a['name']} (t.j. Dz.U. {a['tj'].replace('/', ' poz. ')})" for a in r["found"])
+            listed = "; ".join(f"{(a['abbr'] + ' — ') if a['abbr'] else ''}{a['name']} (t.j. Dz.U. {a['tj'].replace('/', ' poz. ')})" for a in r["found"])
+            return listed + (" — ze zbiorczego, sprawdzić" if r.get("collective") else "")
         return "do przeglądu: wykaz zmienianych ustaw w treści druku" if "zmianie" in norm(r["title"]) else "nowa ustawa — przypisz dziedzinę"
 
     def where_cell(r):
