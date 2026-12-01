@@ -138,3 +138,17 @@ import { dataIso } from "./isap-eli-mcp-server.js";
   assert.strictEqual(w.tekst_jednolity_aktualny?.eli, "DU/2025/1490");
   assert.strictEqual(w.kandydaci.at(-1).eli, "DU/2025/100", "nowelizacja na końcu");
   console.log("OK: „ustawa o transporcie drogowym” → akt bazowy DU/2001/1371 i t.j. DU/2025/1490, nowelizacje na końcu"); }
+
+{ const { wybierzTjNaDzien } = await import("./isap-eli-mcp-server.js");
+  const k = [{ eli: "DU/2013/627", ogloszono: "2013-05-29" }, { eli: "DU/2015/1651", ogloszono: "2015-10-12" },
+    { eli: "DU/2026/1", ogloszono: "2026-01-02" }];
+  assert.strictEqual(wybierzTjNaDzien(k, "2015-06-01").eli, "DU/2013/627", "t.j. ogłoszony najpóźniej w dniu z pytania");
+  assert.strictEqual(wybierzTjNaDzien(k, "2015-10-12").eli, "DU/2015/1651");
+  assert.strictEqual(wybierzTjNaDzien(k, "2010-01-01"), null, "przed pierwszym t.j.: brak (tekst ogłoszony)");
+  console.log("OK: wybór t.j. obowiązującego na dzień"); }
+
+{ const { aktyZmienione } = await import("./isap-eli-mcp-server.js");
+  const w = aktyZmienione([{ act: { ELI: "DU/2024/1572", title: "o dochodach JST" }, date: "2027-01-01" },
+    { act: { publisher: "DU", year: 2001, pos: 1227, title: "o udostępnianiu informacji" }, date: "2026-07-01" }, { date: "2027-01-01" }]);
+  assert.deepStrictEqual(w.map((x) => [x.eli, x.wejscie_zmiany_w_zycie]), [["DU/2001/1227", "2026-07-01"], ["DU/2024/1572", "2027-01-01"]]);
+  console.log("OK: akt zmieniający → lista aktów zmienianych z datą wejścia zmiany"); }

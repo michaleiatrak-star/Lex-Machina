@@ -1,6 +1,6 @@
 ---
 name: prawo-polskie-v2
-version: "6.120"
+version: "6.121"
 type: domain-router
 status: production
 compatibility: "live_web_lookup, cross_skill_file_read"
@@ -10,7 +10,8 @@ dependencies:
     - shared
   # 2026-09-27e: jawna zależność (każdy skill systemu korzysta z `shared`); pole czytane przy imporcie z marketplace
 changelog: |
-  Wersja bieżąca: 6.120 (2026-12-01): Konektory po teście 01.11.2026: SAOS cytator NSA/WSA = OUT_OF_SCOPE, TSUE bez [object Object], CBOSA: awaria = ERROR, brak trafień rozpoznany, odstęp między żądaniami i limit dzienny; ISAP: łącznik złożeń na granicy wiersza (wodno-błotnych); monitoring Sejmu: tempo, szczegóły tylko zmienionych procesów, ustawy zbiorcze z opisu
+  Wersja bieżąca: 6.121 (2026-12-01): Konektory: isap_tekst na_dzien sprzed aktualnego t.j. wybiera t.j. obowiązujący wtedy; isap_lookup aktu zmieniającego podaje akty zmieniane; cbosa_sprawdz_sygnature podaje prawomocność i ostrzega o niesprawdzonym uchyleniu wyroku WSA przez NSA (raport 29.11.2026)
+  6.120 (2026-12-01): Konektory po teście 01.11.2026: SAOS cytator NSA/WSA = OUT_OF_SCOPE, TSUE bez [object Object], CBOSA: awaria = ERROR, brak trafień rozpoznany, odstęp między żądaniami i limit dzienny; ISAP: łącznik złożeń na granicy wiersza (wodno-błotnych); monitoring Sejmu: tempo, szczegóły tylko zmienionych procesów, ustawy zbiorcze z opisu
   6.119 (2026-11-27): commercial-legal-pl v0.8 (Apache 2.0, opracowanie własne): monitoring pracowników z AI (J21.7b), AI Act od strony dostawcy (AI.4.5), DPA (RO.4b), NDA K-8, nowe pola eksploatacji, doręczenia, rozpiska terminów; AI Act art. 113 po rozp. (UE) 2026/1744 — systemy WR zał. III od 02.12.2027, zał. I od 02.08.2028 (EUR-Lex 02024R1689-20260727); świadek KPC/KPK — poprawione art. 271 i 261 KPC, 168a KPK, tabela różnic (ELI: KPC 2026/468, KPK 2026/490, KPW 2026/1336, KPA 2025/1691)
   6.118 (2026-11-19): automatyczna aktualizacja numerów t.j. z ELI 2026-11-19: Ministra Sprawiedliwości w sprawie zakładania i prowadzenia ksiąg wieczystych w  2024/1583 → 2026/1512; o Krajowym Rejestrze Sądowym 2025/869 → 2026/1505; o Państwowym Instytucie Medycznym Ministerstwa Spraw Wewnętrznych i Administracj 2025/447 → 2026/1511; o Służbie Więziennej 2025/1750 → 2026/1504; o finansowym wsparciu rodzin i innych osób w nabywaniu własnego mieszkania 2021/403 → 2023/1296; o narodowym zasobie archiwalnym i archiwach 2020/164 → 2026/1519; o produktach biobójczych 2021/24 → 2026/1502 (sam numer t.j.; treść przepisów nie porównywana)
   6.117 (2026-11-15): DR-02: testy prawa upadłościowego (okno znacznika poziomu A); odesłania do KATALOG-TJ w DR; mapy_tj zachowuje katalog w przebiegu dziennym; check_procedowane zarejestrowany
@@ -23,7 +24,6 @@ changelog: |
   6.110 (2026-11-14): DR-11: wskazania z kwalifikatorem (UODO, KSC 2026/20, PKE 2024/1221, PrAut, PWP, UZNK 2026/85); MiCA — brak krajowej ustawy wykonawczej w ELI, organ oznaczony jako niezweryfikowany
   6.109 (2026-11-14): DR-10: wskazania z kwalifikatorem (PrFarm, URef, UDL, UPP, UOZP, SIOZ 2026/1304, weterynaria, żywność); PrFarm art. 99 ust. 3–3d (1%, 4 apteki, 3000 mieszk. i 500 m); medycyna laboratoryjna
   6.108 (2026-11-14): DR-09: wskazania z kwalifikatorem (PrBud, POŚ 2026/1453, UOP, PrLow, PrWod, PrEn, OZE, transport); PrBud art. 29 altana/basen; UOP art. 83f progi i zgłoszenie
-  6.107 (2026-11-14): DR-08: wskazania z kwalifikatorem; dochody JST — model ustawy z 1.10.2024 (art. 8: udziały od dochodów), t.j. 2026/1252; UDP art. 13b ust. 4–5 i 13f z płacą min. 2026/2027; W-4 2024/1907
 ---
 
 > **Universal runtime:** przed wykonaniem zastosuj kanoniczny `shared/UNIVERSAL-RUNTIME-ADAPTER.md` z osobnego skilla `shared`. Lokalna sekcja adaptera poniżej jedynie go doprecyzowuje.

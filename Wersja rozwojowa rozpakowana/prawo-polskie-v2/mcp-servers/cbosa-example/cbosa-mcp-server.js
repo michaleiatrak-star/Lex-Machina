@@ -257,14 +257,22 @@ export function naSchemat(v) {
   const baza = { query_type: "orzeczenie", source: "cbosa", snapshot: "🟨", awans: false, retrieved_at: new Date().toISOString() };
   const poz = (d) => ({ identyfikator: d.case_number, sad: d.court, data_wyroku: d.judgment_date,
     url_zrodlowy: d.url, doc_id: d.doc_id, uzasadnienie_dostepne: d.reasoning_available,
+    // Prawomocność z karty (jak cbosa_pobierz): model poprzestający na sprawdzeniu też ją widzi (raport 29.11.2026).
+    ...(d.finality ? { prawomocnosc: `${d.finality} (wg CBOSA)` } : {}),
     sentencja: d.operative_part?.slice(0, 1500) ?? null, rola: "KANDYDAT" });
   if (v.status === "OUT_OF_SCOPE") return { status: "OUT_OF_SCOPE", ...baza, powod: v.powod,
     uwaga: "Wynik CBOSA niepotwierdzony (fail-closed). Nie wolno z niego wnioskować o istnieniu ani braku orzeczenia." };
   if (v.status === "NOT_FOUND") return { status: "OUT_OF_SCOPE", ...baza, powod: "Brak dokładnego trafienia w CBOSA.",
     odrzucone_post_checkiem: v.rejected ?? [], uwaga: "Brak dokładnego trafienia w CBOSA ≠ brak orzeczenia (NSA/WSA: OUT_OF_SCOPE). " + SNAP };
   if (v.status === "AMBIGUOUS") return { status: "AMBIGUOUS", ...baza, kandydaci: v.matches.map(poz), uwaga: SNAP };
-  return { status: "FOUND", ...baza, result: poz(v.matches[0]), confidence: "snapshot",
-    odrzucone_post_checkiem: v.rejected, uwaga: SNAP };
+  const d = v.matches[0];
+  // Wyrok WSA mógł zostać uchylony przez NSA; konektor tego nie ustala (raport 29.11.2026: IV SA/Wa 2145/22).
+  const wsa = /\bSAB?\//.test(d.case_number ?? "") && !/orzeczenie\s+prawomocne/i.test(d.finality ?? "");
+  return { status: "FOUND", ...baza, result: poz(d), confidence: "snapshot",
+    odrzucone_post_checkiem: v.rejected,
+    ...(wsa ? { ostrzezenie: "Wyrok WSA bez potwierdzonej prawomocności: konektor nie sprawdził, czy NSA go nie uchylił. " +
+      "Przed cytowaniem jako aktualnego poglądu ustal w CBOSA orzeczenie NSA w tej sprawie (skarga kasacyjna, sygnatura OSK/FSK/GSK) i jego wynik." } : {}),
+    uwaga: SNAP };
 }
 
 // ── HTTP: sesja z cookies, przekierowania ręcznie (host przypięty), kontrola transferu ───────

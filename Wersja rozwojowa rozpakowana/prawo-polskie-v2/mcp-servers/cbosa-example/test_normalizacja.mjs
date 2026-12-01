@@ -84,3 +84,14 @@ console.log(`OK: ${n} przypadków zgodnych z parserem referencyjnym (Python) + p
   await assert.rejects(zPonowieniem(async () => { n++; throw new Error("UND_ERR_SOCKET"); }, { przerwa: 5, budzet: () => 100 }));
   assert.strictEqual(n, 1);
   console.log("OK: ponowienie po zerwanym połączeniu (w budżecie), bez ponawiania błędów HTTP"); }
+
+{ const { naSchemat } = await import("./cbosa-mcp-server.js");
+  const d = (case_number, finality) => ({ case_number, court: "WSA", judgment_date: "2023-05-12", url: "u", doc_id: "X", reasoning_available: true, operative_part: "s", finality });
+  const wsa = naSchemat({ status: "FOUND", matches: [d("IV SA/Wa 2145/22", null)], rejected: [] });
+  assert.match(wsa.ostrzezenie, /NSA go nie uchylił/);
+  const praw = naSchemat({ status: "FOUND", matches: [d("II SAB/Po 178/26", "orzeczenie nieprawomocne")], rejected: [] });
+  assert.strictEqual(praw.result.prawomocnosc, "orzeczenie nieprawomocne (wg CBOSA)");
+  assert.ok(praw.ostrzezenie, "nieprawomocny WSA: ostrzeżenie zostaje");
+  assert.ok(!naSchemat({ status: "FOUND", matches: [d("IV SA/Wa 787/13", "orzeczenie prawomocne")], rejected: [] }).ostrzezenie, "prawomocny: bez ostrzeżenia");
+  assert.ok(!naSchemat({ status: "FOUND", matches: [d("III OSK 2652/23", null)], rejected: [] }).ostrzezenie, "NSA: bez ostrzeżenia");
+  console.log("OK: sprawdz_sygnature — prawomocność i ostrzeżenie dla WSA"); }
