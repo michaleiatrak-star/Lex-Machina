@@ -18,7 +18,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | KC — zachowek / dział / rozrządzenia | `mod-KC-spadki-zachowek-dzial-rozrzadzenia` | ✅ aktywny |
 | KC — długi spadkowe / umowy / transgraniczne | `mod-KC-spadki-dlugi-umowy-transgraniczne` | ✅ aktywny; fresh gate UE |
 | KC — ubezpieczenia | `mod-KC-ubezpieczenia` | ✅ aktywny |
-| KC — kredyty frankowe / abuzywność | `mod-KC-kredyty-frankowe` | ✅ aktywny; fresh gate |
+| KC — kredyty frankowe (we frankach szwajcarskich, CHF, indeksowane i denominowane) / abuzywność | `mod-KC-kredyty-frankowe` | ✅ aktywny; fresh gate |
 | Rzeczy znalezione / zasiedzenie | `mod-rzeczy-znalezione-zasiedzenie` | ✅ aktywny |
 | Odpowiedzialność za zwierzę / droga rowerowa | `mod-pies-droga-rowerowa-odpowiedzialnosc.md` | ✅ aktywny; fresh gate |
 | KP art. 94³ — mobbing / dyskryminacja (routing przekrojowy) | `mod-KP-art943-mobbing-dyskryminacja` | ✅ aktywny; fresh gate |

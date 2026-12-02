@@ -50,7 +50,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | Doradztwo podatkowe | Dz.U. 2026 poz. 1274 t.j. ze zm. | `mod-ustawa-doradcy-podatkowi-zawod` | ✅ aktywny; fresh gate |
 | PKPiR / ewidencje uproszczone | właściwe akty wykonawcze obowiązujące od 2026 r. | `mod-PKPiR-ewidencje-uproszczone` | ✅ aktywny; fresh gate |
 | JPK / księgi elektroniczne / e-sprawozdania | właściwe ustawy i akty wykonawcze | `mod-JPK-ksiegi-elektroniczne-e-sprawozdania` | ✅ aktywny; temporal gate |
-| Kasy rejestrujące | właściwe akty wykonawcze MF | `mod-kasy-rejestrujace-fiskalizacja` | ✅ aktywny; fresh gate |
+| Kasy rejestrujące (kasy fiskalne, kasy online, fiskalizacja sprzedaży) | właściwe akty wykonawcze MF | `mod-kasy-rejestrujace-fiskalizacja` | ✅ aktywny; fresh gate |
 | Rachunkowość budżetowa JSFP | Dz.U. 2026 poz. 909 t.j. | `mod-rachunkowosc-budzetowa-JSFP` | ✅ aktywny |
 | PKWiU / PKOB / CN | aktualne klasyfikacje statystyczne i okresy przejściowe | `mod-PKWiU-klasyfikacje-statystyczne` | ✅ aktywny; temporal gate |
 | Podatki sektorowe | akty właściwe dla podatku bankowego, gier, tonażowego, opłaty cukrowej i sprzedaży detalicznej; podatek od nadzwyczajnych zysków ze zbycia paliw ciekłych — Dz.U. 2026 poz. 1287 (w mocy 1.11.2026) | `mod-podatki-sektorowe-bankowy-gry-tonazowy-cukrowy-detaliczny` | ✅ aktywny; fresh gate |
