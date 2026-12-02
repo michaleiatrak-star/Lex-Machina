@@ -1,6 +1,6 @@
 ---
 name: dr-08-samorzad-terytorialny-prawo-lokalne
-version: "3.31"
+version: "3.32"
 description: "Samorząd terytorialny i prawo lokalne: gmina, powiat, województwo, uchwały, akty prawa miejscowego, nadzór, kompetencje JST i lokalne planowanie."
 dependencies:
   requires:
@@ -78,7 +78,7 @@ Przy sprawach z tej dziedziny rozważ doładowanie (`view`) definicji:
 - BAS-107 Droga wewnętrzna (definicja negatywna — mandat zasadniczo niedopuszczalny)
 
 <!-- lex:wykonuje-aplikacja: REJESTR-MODULOW -->
-## Moduły (21 łącznie — ✓ 21 OK, ☐ 0 STUB)
+## Moduły (22 łącznie — ✓ 22 OK, ☐ 0 STUB)
 
   [✓] OK    mod-wojewoda-administracja-rzadowa-current-state-COV
 
@@ -126,6 +126,8 @@ MODUŁY DZIEDZINOWE (prawo materialne):
                brak zaskarżalności wezwania do WSA — tylko zarzuty UPEA art.33;
                stawki % płacy min.; karta parkingowa; parking prywatny; zaskarżenie uchwały)
               (scalony: zabytki + rewitalizacja + cmentarze)
+  [✓] NOWY  mod-przepisy-wprowadzajace-DR08
+              (przepisy wprowadzające (DR-08): przepisy intertemporalne i przejściowe ustaw wprowadzających, z pominięciem przepisów zmieniających)
 ```
 
 ## Jak wywołać

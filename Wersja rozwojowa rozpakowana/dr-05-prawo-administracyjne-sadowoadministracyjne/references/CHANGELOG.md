@@ -1,5 +1,6 @@
 # CHANGELOG — dr-05-prawo-administracyjne-sadowoadministracyjne
 
+- 3.47 (2026-12-02): Akty spoza map, plan P1: 36 przepisów wprowadzających (przepisy intertemporalne) w modułach zbiorczych DR-01..DR-13
 - 3.46 (2026-12-02): Akty spoza map, plan P1: 27 ustaw z ELI — moduły, MAPA-AKTOW, MAPA-POKRYCIA, ROUTING-MAP, mapa_dzu, KATALOG-TJ
 - 3.45 (2026-11-19): Środki odwoławcze w praktyce (sekcja dodana 2026-11-19): wybór środka, wymogi treści i praktyka zarzutów ze wskazanych źródeł (P1–P10, URL), przepisy z t.j. ELI 2026-11-19; orzeczenia ze źródeł wtórnych [ORZ-DO-WERYFIKACJI]; korekty tez sprzed t.j.
 - 3.44 (2026-11-15): DR-02: testy prawa upadłościowego (okno znacznika poziomu A); odesłania do KATALOG-TJ w DR; mapy_tj zachowuje katalog w przebiegu dziennym; check_procedowane zarejestrowany

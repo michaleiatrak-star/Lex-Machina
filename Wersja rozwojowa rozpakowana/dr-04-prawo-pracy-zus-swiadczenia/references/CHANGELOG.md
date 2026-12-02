@@ -1,5 +1,6 @@
 # CHANGELOG — dr-04-prawo-pracy-zus-swiadczenia
 
+- 3.69 (2026-12-02): Akty spoza map, plan P1: 36 przepisów wprowadzających (przepisy intertemporalne) w modułach zbiorczych DR-01..DR-13
 - 3.68 (2026-12-02): Akty spoza map, plan P1: 27 ustaw z ELI — moduły, MAPA-AKTOW, MAPA-POKRYCIA, ROUTING-MAP, mapa_dzu, KATALOG-TJ
 - 3.67 (2026-12-01): Mapa Dz.U.: nowe t.j. FUS 2026/1533 i ustawy o stanie wojennym 2026/1543 (ELI), poprzednie t.j. oznaczone jako zastąpione
 - 3.66 (2026-12-01): Nowe teksty jednolite z ELI: ustawa o emeryturach i rentach z FUS Dz.U. 2026 poz. 1533 (stan prawny 27.10.2026, obejmuje 2026/26 i 2026/425; przepisy 2026/26 od 1.01.2027 jako brzmienie przyszłe) i ustawa o stanie wojennym Dz.U. 2026 poz. 1543 (stan prawny 16.11.2026, obejmuje 2026/252)

@@ -48,6 +48,12 @@ Mapa zawiera wyłącznie bieżący stan pokrycia używany przez system. Historia
 | compliance SWZ/OPZ | 🟢; moduły opisu przedmiotu i wykonania umowy |
 | certyfikacja wykonawców | 🟢/🟡; fresh gate dla aktualnego reżimu |
 
+## Akty spoza map — uzupełnienie 2026-12
+
+| Zakres | Status bieżący | Główny moduł |
+|---|---|---|
+| Przepisy wprowadzające ustawę - Prawo zamówień publicznych | B (przepisy własne ustaw wprowadzających) | `mod-przepisy-wprowadzajace-DR07.md` |
+
 ## Aktywne luki
 
 1. Formalności wyboru, część postępowań podprogowych, organy i ADR są operacyjnie pokryte, ale nie mają statusu `FULL`.

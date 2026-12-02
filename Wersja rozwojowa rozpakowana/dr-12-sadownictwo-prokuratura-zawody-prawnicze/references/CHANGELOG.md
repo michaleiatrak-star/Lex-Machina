@@ -1,5 +1,6 @@
 # CHANGELOG — dr-12-sadownictwo-prokuratura-zawody-prawnicze
 
+- 4.43 (2026-12-02): Akty spoza map, plan P1: 36 przepisów wprowadzających (przepisy intertemporalne) w modułach zbiorczych DR-01..DR-13
 - 4.42 (2026-12-02): Akty spoza map, plan P1: 27 ustaw z ELI — moduły, MAPA-AKTOW, MAPA-POKRYCIA, ROUTING-MAP, mapa_dzu, KATALOG-TJ
 - 4.41 (2026-11-15): DR-12: ustawa zawodowa przed KPK (art. 93 ust. 4 PoA), termin odwołania od odmowy wszczęcia (art. 91 ust. 2, 88a ust. 4 PoA), dokumenty spoza akt, SN SDI z rejestru WSD (ELI 2026-11-15)
 - 4.40 (2026-11-15): DR-12: sądownictwo dyscyplinarne samorządu psychologów (Dz.U. 2026 poz. 187, ELI 2026-11-15); podbij_wersje: pełna lista plików w CHECKSUMS

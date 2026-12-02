@@ -11,7 +11,7 @@ source_policy: "RZĄD 1 only"
 **Akt:** ustawa o asystencji osobistej osób z niepełnosprawnościami — Dz.U. 2026 poz. 1556 (akt pierwotny, bez t.j.; w życie 10.12.2026, z wyjątkami z art. 133; bez zmian, ELI 2026-12-02).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z tekstem ELI DU/2026/1556 (2026-12-02).
 
-⏳ **Wejście w życie etapami (art. 133):** całość po 14 dniach od ogłoszenia (10.12.2026); system do przyznawania prawa (art. 6 ust. 1 pkt 1, art. 8 ust. 2–5) po 12 miesiącach; system obsługi realizacji (art. 6 ust. 1 pkt 2, art. 7 ust. 2–7) po 14 miesiącach; realizator — powiat (art. 59–68) i art. 99 — od pierwszego dnia miesiąca po upływie 5 miesięcy od ogłoszenia. Przed udzieleniem informacji o możliwości złożenia wniosku sprawdź przepisy przejściowe (rozdział 16, art. 119 i nast.).
+**Wejście w życie etapami (art. 133):** całość po 14 dniach od ogłoszenia (10.12.2026); system do przyznawania prawa (art. 6 ust. 1 pkt 1, art. 8 ust. 2–5) po 12 miesiącach; system obsługi realizacji (art. 6 ust. 1 pkt 2, art. 7 ust. 2–7) po 14 miesiącach; realizator — powiat (art. 59–68) i art. 99 — od pierwszego dnia miesiąca po upływie 5 miesięcy od ogłoszenia. Przed udzieleniem informacji o możliwości złożenia wniosku sprawdź przepisy przejściowe (rozdział 16, art. 119 i nast.).
 
 ## 1. Kto (art. 3)
 

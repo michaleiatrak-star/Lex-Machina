@@ -48,6 +48,13 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | Krajowa Sieć Kardiologiczna, Karta e-KOK | Dz.U. 2025 poz. 779 (akt pierwotny, w życie 2.07.2025; e-KOK obowiązkowa od 1.01.2028) ✅ [VER] ELI 2026-12-02 | `mod-ustawa-Krajowa-Siec-Kardiologiczna` | 🟢 B; fresh gate (system KSK, obwieszczenie) |
 | Nazwy pochodzenia, oznaczenia geograficzne, GTS, lista produktów tradycyjnych | Dz.U. 2023 poz. 588 (akt pierwotny, w życie 28.04.2023) ✅ [VER] ELI 2026-12-02 | `mod-ustawa-nazwy-pochodzenia-oznaczenia-geograficzne` | 🟢 B |
 | Produkty kosmetyczne | Dz.U. 2018 poz. 2227 (akt pierwotny, bez zmian) ✅ [VER] ELI 2026-12-02 | `mod-ustawa-produkty-kosmetyczne` | 🟢 B |
+| Przepisy wprowadzające ustawę - Prawo o szkolnictwie wyższym i nauce | Dz.U. 2018 poz. 1669 (akt pierwotny; przepisy intertemporalne) ✅ [VER] ELI 2026-12-02 | `mod-przepisy-wprowadzajace-DR10` | B; intertemporalne |
+| Przepisy wprowadzające ustawę o Krajowym Ośrodku Wsparcia Rolnictwa | Dz.U. 2017 poz. 624 (akt pierwotny; przepisy intertemporalne) ✅ [VER] ELI 2026-12-02 | `mod-przepisy-wprowadzajace-DR10` | B; intertemporalne |
+| Przepisy wprowadzające ustawę - Prawo oświatowe | Dz.U. 2017 poz. 60 (akt pierwotny; przepisy intertemporalne) ✅ [VER] ELI 2026-12-02 | `mod-przepisy-wprowadzajace-DR10` | B; intertemporalne |
+| Przepisy wprowadzające ustawy reformujące system nauki | Dz.U. 2010 poz. 620 (akt pierwotny; przepisy intertemporalne) ✅ [VER] ELI 2026-12-02 | `mod-przepisy-wprowadzajace-DR10` | B; intertemporalne |
+| Przepisy wprowadzające ustawę o prawach pacjenta i Rzeczniku Praw Pacjenta, ustawę o akredytacji w ochronie zdrowia oraz ustawę o konsultantach w ochronie zdrowia | Dz.U. 2009 poz. 641 (akt pierwotny; przepisy intertemporalne) ✅ [VER] ELI 2026-12-02 | `mod-przepisy-wprowadzajace-DR10` | B; intertemporalne |
+| Przepisy wprowadzające ustawę - Prawo farmaceutyczne, ustawę o wyrobach medycznych oraz ustawę o Urzędzie Rejestracji Produktów Leczniczych, Wyrobów Medycznych i Produktów Biobójczych | Dz.U. 2001 poz. 1382 (akt pierwotny; przepisy intertemporalne) ✅ [VER] ELI 2026-12-02 | `mod-przepisy-wprowadzajace-DR10` | B; intertemporalne |
+| Przepisy wprowadzające reformę ustroju szkolnego | Dz.U. 1999 poz. 96 (akt pierwotny; przepisy intertemporalne) ✅ [VER] ELI 2026-12-02 | `mod-przepisy-wprowadzajace-DR10` | B; intertemporalne |
 
 
 ## Reguły runtime

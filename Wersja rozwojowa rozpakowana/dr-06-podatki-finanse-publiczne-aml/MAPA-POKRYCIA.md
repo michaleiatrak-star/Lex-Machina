@@ -60,6 +60,7 @@ KKS jest kanonicznie analizowany w DR-03 jako prawo karne skarbowe. DR-06 należ
 | Osobiste konta inwestycyjne (OKI) i podatek od wartości aktywów | 🟢 B (cała ustawa) | `mod-ustawa-OKI-osobiste-konta-inwestycyjne.md` |
 | System Informacji Finansowej (SInF) — centralny rejestr rachunków | 🟢 B (cała ustawa) | `mod-ustawa-System-Informacji-Finansowej-SInF.md` |
 | Opodatkowanie wyrównawcze grup (Filar II: IIR, QDMTT, UTPR) | 🟢 B/COV (mapa działów) | `mod-ustawa-podatek-wyrownawczy-Filar-2.md` |
+| Przepisy wprowadzające ustawę o Krajowej Administracji Skarbowej | B (przepisy własne ustaw wprowadzających) | `mod-przepisy-wprowadzajace-DR06.md` |
 
 ## Aktywne luki
 

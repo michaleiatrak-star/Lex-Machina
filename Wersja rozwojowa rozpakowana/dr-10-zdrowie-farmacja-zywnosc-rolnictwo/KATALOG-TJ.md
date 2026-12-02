@@ -2,7 +2,7 @@
 
 <!-- mapy_tj:start -->
 
-## Obowiązujące teksty jednolite — DR-10 (563)
+## Obowiązujące teksty jednolite — DR-10 (570)
 
 Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite z ELI przypisane do tej dziedziny (nagłówki **Akt:** modułów oraz katalog ELI), w konwencji modułów. Indeks core-law (RAG) czyta ten plik; routing modułów — tylko MAPA-AKTOW. Brzmienie przepisu zawsze z ELI.
 
@@ -83,6 +83,13 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | O środkach ochrony roślin | Dz.U. 2026 poz. 624 t.j. | — | tytuł (heurystyka) |
 | PrFarm — Prawo farmaceutyczne | Dz.U. 2026 poz. 612 t.j.; zm. po t.j.: 2026/791 od 2026-07-01, 2026/1004 od 2026-08-27, 2026/1079 od 2026-09-10 | mod-GIF-GIS-nadzor-farmaceutyczny-sanitarny, mod-PrFarm-prawo-farmaceutyczne, mod-PrFarm-refundacja-nadzor-sankcje, mod-PrFarm-szczegolowy, mod-REACH-CLP-chemikalia, mod-rzecznik-praw-pacjenta-RPP, mod-ustawa-aptekarz-zawod, mod-ustawa-bezpieczenstwo-zywnosci, mod-ustawa-lekarz-weterynarii-zawod, mod-ustawa-system-informacji-ochrona-zdrowia-SIOZ, mod-ustawa-zawody-prawnicze-pokrewne, mod-wyroby-medyczne | nagłówek modułu |
 | PrOsw — Prawo oświatowe | Dz.U. 2026 poz. 820 t.j.; zm. po t.j.: 2026/982 od 2026-08-06, 2026/904 od 2026-09-01, 2026/1036 od 2026-09-01, 2026/1123 [OD 2028-01-01: 2026/1123] | mod-prawa-ucznia, mod-ustawa-edukacja-specjalna-dostepnosc, mod-ustawa-oswiata-szkolnictwo-wyzsze | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające reformę ustroju szkolnego | Dz.U. 1999 poz. 96 (akt pierwotny, bez t.j.) | mod-przepisy-wprowadzajace-DR10 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające ustawy reformujące system nauki | Dz.U. 2010 poz. 620 (akt pierwotny, bez t.j.) | mod-przepisy-wprowadzajace-DR10 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające ustawę - Prawo farmaceutyczne, ustawę o wyrobach medycznych oraz ustawę o Urzędzie Rejestracji Produktów Leczniczych, Wyrobów Medycznych i Produktów Biobójczych | Dz.U. 2001 poz. 1382 (akt pierwotny, bez t.j.) | mod-przepisy-wprowadzajace-DR10 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające ustawę - Prawo o szkolnictwie wyższym i nauce | Dz.U. 2018 poz. 1669 (akt pierwotny, bez t.j.) | mod-przepisy-wprowadzajace-DR10 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające ustawę - Prawo oświatowe | Dz.U. 2017 poz. 60 (akt pierwotny, bez t.j.) | mod-przepisy-wprowadzajace-DR10 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające ustawę o Krajowym Ośrodku Wsparcia Rolnictwa | Dz.U. 2017 poz. 624 (akt pierwotny, bez t.j.) | mod-przepisy-wprowadzajace-DR10 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające ustawę o prawach pacjenta i Rzeczniku Praw Pacjenta, ustawę o akredytacji w ochronie zdrowia oraz ustawę o konsultantach w ochronie zdrowia | Dz.U. 2009 poz. 641 (akt pierwotny, bez t.j.) | mod-przepisy-wprowadzajace-DR10 | nagłówek modułu |
 | PSWN — Prawo o szkolnictwie wyższym i nauce | Dz.U. 2026 poz. 1362 t.j. | mod-prawa-ucznia, mod-ustawa-edukacja-specjalna-dostepnosc, mod-ustawa-oswiata-szkolnictwo-wyzsze, mod-ustawa-psycholog-zawod, mod-ustawa-nauczyciele-uczelnie | nagłówek modułu |
 | Rozporządzenie Ministra Administracji i Cyfryzacji — w sprawie wzorów informacji przekazywanych przez wójta (burmistrza, prezydenta miasta) i wojewodę, trybu zwrotu części wydatków gmin wykonanych w ramach funduszu sołeckiego oraz wzoru wniosku o ten zwrot | Dz.U. 2023 poz. 453 t.j. | — | tytuł (heurystyka) |
 | Rozporządzenie Ministra Edukacji i Nauki — w sprawie dziedzin nauki i dyscyplin naukowych oraz dyscyplin artystycznych | Dz.U. 2025 poz. 211 t.j. | — | podstawa prawna: PSWN |

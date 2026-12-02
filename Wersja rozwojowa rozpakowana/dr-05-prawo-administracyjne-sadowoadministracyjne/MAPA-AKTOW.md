@@ -39,6 +39,8 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt → moduł**. Histo
 |---|---|---|---|
 | Eurodac — udział RP (rozporządzenie 2024/1358) | Dz.U. 2026 poz. 760 (akt pierwotny, w życie 12.06.2026) ✅ [VER] ELI 2026-12-02 | `mod-ustawy-Eurodac-EES-systemy-UE-granica` | 🟢 B |
 | System Wjazdu/Wyjazdu (EES) — udział RP | Dz.U. 2024 poz. 1688 (akt pierwotny, w życie z dniem z decyzji KE; zm. 2025/1794 art. 9) ✅ [VER] ELI 2026-12-02 | `mod-ustawy-Eurodac-EES-systemy-UE-granica` | 🟢 B; fresh gate (data uruchomienia) |
+| Przepisy wprowadzające ustawę - Prawo o ustroju sądów administracyjnych i ustawę - Prawo o postępowaniu przed sądami administracyjnymi | Dz.U. 2002 poz. 1271 (akt pierwotny; przepisy intertemporalne) ✅ [VER] ELI 2026-12-02 | `mod-przepisy-wprowadzajace-DR05` | B; intertemporalne |
+| Przepisy wprowadzające ustawy reformujące funkcjonowanie gospodarki i administracji publicznej | Dz.U. 1996 poz. 497 (akt pierwotny; przepisy intertemporalne) ✅ [VER] ELI 2026-12-02 | `mod-przepisy-wprowadzajace-DR05` | B; intertemporalne |
 
 
 ## Reguły runtime

@@ -2,7 +2,7 @@
 
 <!-- mapy_tj:start -->
 
-## Obowiązujące teksty jednolite — DR-01 (79)
+## Obowiązujące teksty jednolite — DR-01 (82)
 
 Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite z ELI przypisane do tej dziedziny (nagłówki **Akt:** modułów oraz katalog ELI), w konwencji modułów. Indeks core-law (RAG) czyta ten plik; routing modułów — tylko MAPA-AKTOW. Brzmienie przepisu zawsze z ELI.
 
@@ -16,6 +16,9 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | O Rzeczniku Praw Dziecka | Dz.U. 2023 poz. 292 t.j. | — | tytuł (heurystyka) |
 | O Rzeczniku Praw Obywatelskich | Dz.U. 2024 poz. 1264 t.j. | — | tytuł (heurystyka) |
 | O Trybunale Stanu | Dz.U. 2022 poz. 762 t.j.; zm. po t.j.: 2024/95 od 2024-01-26 | — | tytuł (heurystyka) |
+| Przepisy — Przepisy wprowadzające ustawę - Kodeks wyborczy | Dz.U. 2011 poz. 113 (akt pierwotny, bez t.j.) | mod-przepisy-wprowadzajace-DR01 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające ustawę o orderach i odznaczeniach, uchylające przepisy o tytułach honorowych oraz zmieniające niektóre ustawy | Dz.U. 1992 poz. 451 (akt pierwotny, bez t.j.) | mod-przepisy-wprowadzajace-DR01 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające ustawę o organizacji i trybie postępowania przed Trybunałem Konstytucyjnym oraz ustawę o statusie sędziów Trybunału Konstytucyjnego | Dz.U. 2016 poz. 2074 (akt pierwotny, bez t.j.) | mod-przepisy-wprowadzajace-DR01 | nagłówek modułu |
 | PUSA — Prawo o ustroju sądów administracyjnych | Dz.U. 2024 poz. 1267 t.j. | mod-PUSA-current-state-COV | nagłówek modułu |
 | PUSP — Prawo o ustroju sądów powszechnych | Dz.U. 2024 poz. 334 t.j.; zm. po t.j.: 2024/1907 od 2025-01-01, 2025/526 od 2025-05-07, 2025/820 od 2025-07-25, 2025/1609 od 2025-12-09, 2025/1172 od 2026-03-01, 2025/1178 od 2026-03-01, 2026/370 od 2026-04-03, 2026/26 [OD 2027-01-01: 2026/26], 2026/1123 [OD 2028-01-01: 2026/1123] | mod-USP-ustroj-sadow-powszechnych, mod-KPC-arbitraz-mediacja-ADR, mod-KSCU-koszty-sadowe-i-pomoc-prawna, mod-PrProkuratura-organy-ochrony-prawa, mod-ustawa-adwokatura, mod-ustawa-odpowiedzialnosc-dyscyplinarna-zawodow, mod-ustawa-rzecznicy-patentowi-zawod, mod-ustawa-sedziowie-referendarze-kuratorzy, mod-wlasciwosc-miejscowa-sadow-powszechnych | nagłówek modułu |
 | Rozporządzenie Krajowej Rady Radiofonii i Telewizji — w sprawie czasu oraz ramowego podziału czasu przeznaczonego na rozpowszechnianie nieodpłatnie audycji wyborczych, trybu postępowania dotyczącego podziału czasu, zakresu rejestracji oraz sposobu przygotowania i emisji audycji wyborczych w programach publicznej radiofonii i telewizji | Dz.U. 2019 poz. 632 t.j.; zm. po t.j.: 2023/1911 od 2023-09-18 | — | podstawa prawna: Kodeks wyborczy |

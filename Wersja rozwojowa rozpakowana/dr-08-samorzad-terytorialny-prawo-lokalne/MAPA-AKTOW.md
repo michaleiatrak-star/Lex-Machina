@@ -74,3 +74,10 @@ Przed podaniem konkretnego artykułu, terminu, kwoty, kompetencji albo skutku pr
 ⛔ Akt prawa miejscowego (uchwała rady gminy, MPZP, taryfa) NIE ma numeru Dz.U.
 i nie ma go w tej mapie z założenia. Ścieżka odczytu: `prawo-polskie-v2/krajowe/shared/PRAWO-HARDGATE.md`
 → ŚCIEŻKA B-L, publikator `dziennikiurzedowe.gov.pl`.
+
+### Akty spoza map — uzupełnienie (plan P1, ELI 2026-12-02)
+
+| Akt / zakres | Bieżąca podstawa | Moduł / routing | Status runtime |
+|---|---|---|---|
+| Przepisy wprowadzające ustawy reformujące administrację publiczną | Dz.U. 1998 poz. 872 (akt pierwotny; przepisy intertemporalne) ✅ [VER] ELI 2026-12-02 | `mod-przepisy-wprowadzajace-DR08` | B; intertemporalne |
+| Przepisy wprowadzające ustawę o samorządzie terytorialnym i ustawę o pracownikach samorządowych | Dz.U. 1990 poz. 191 (akt pierwotny; przepisy intertemporalne) ✅ [VER] ELI 2026-12-02 | `mod-przepisy-wprowadzajace-DR08` | B; intertemporalne |

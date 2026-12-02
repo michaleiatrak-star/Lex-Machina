@@ -60,6 +60,7 @@ Mapa pokazuje wyłącznie bieżący stan pokrycia używany przez system. Histori
 | Zakres | Status bieżący | Główny moduł |
 |---|---|---|
 | Lekarz sądowy — usprawiedliwienie niestawiennictwa z powodu choroby | 🟢 FULL (art. 1–29) | `mod-ustawa-lekarz-sadowy.md` |
+| Przepisy wprowadzające ustawę - Prawo o prokuraturze | B (przepisy własne ustaw wprowadzających) | `mod-przepisy-wprowadzajace-DR12.md` |
 
 ## Aktywne luki
 

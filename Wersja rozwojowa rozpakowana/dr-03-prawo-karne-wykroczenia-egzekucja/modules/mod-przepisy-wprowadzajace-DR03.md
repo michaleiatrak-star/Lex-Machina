@@ -1,0 +1,47 @@
+---
+module: przepisy-wprowadzajace-DR03
+version: "1.0"
+verified_on: "2026-12-02"
+coverage: "B — przepisy własne 5 ustaw wprowadzających kodeksy karne"
+source_policy: "RZĄD 1 only"
+---
+
+# Przepisy wprowadzające — kodeksy karne, wykroczenia, karne skarbowe
+
+**Akt:** Przepisy wprowadzające Kodeks karny — Dz.U. 1997 poz. 554 (akt pierwotny, bez t.j.; 27 zmian; ELI 2026-12-02).
+**Akt:** Przepisy wprowadzające Kodeks postępowania karnego — Dz.U. 1997 poz. 556 (akt pierwotny, bez t.j.; ELI 2026-12-02).
+**Akt:** Przepisy wprowadzające Kodeks karny skarbowy — Dz.U. 1999 poz. 931 (akt pierwotny, bez t.j.; ELI 2026-12-02).
+**Akt:** Przepisy wprowadzające Kodeks wykroczeń — Dz.U. 1971 poz. 115 (akt pierwotny, bez t.j.; 21 zmian; ELI 2026-12-02).
+**Akt:** Przepisy wprowadzające Kodeks postępowania w sprawach o wykroczenia — Dz.U. 2001 poz. 1149 (akt pierwotny, bez t.j.; ELI 2026-12-02).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Odczyt z tekstów ELI (tekst pierwotny); po licznych zmianach potwierdź brzmienie przed powołaniem.
+
+## 1. Przepisy wprowadzające KK (1997) — przepisy nadal stosowane
+
+| Przepis | Treść | Kwalifikator |
+|---|---|---|
+| art. 8 | oddanie innej osoby w stan niewolnictwa albo handel niewolnikami — pozbawienie wolności na czas nie krótszy od lat 3 | samodzielny typ czynu zabronionego poza KK: kwalifikacja „art. 8 ustawy — Przepisy wprowadzające Kodeks karny”; zbieg z przepisami KK o handlu ludźmi — ustal przepis w t.j. KK w brzmieniu na dzień czynu |
+| art. 9 | bieg przedawnienia umyślnych przestępstw przeciwko życiu, zdrowiu, wolności lub wymiarowi sprawiedliwości, zagrożonych karą powyżej 3 lat, popełnionych przez funkcjonariuszy publicznych w latach 1944–1989 w związku z funkcją — od 1.01.1990; bez art. 4 § 1 KK | przestępstwa funkcjonariuszy z lat 1944–1989 |
+| art. 11 | grzywny z ustaw szczególnych wymierza się według zasad KK | ustawy pozakodeksowe |
+| art. 12 | odesłania do uchylonego KK z 1969 r. = przepisy KK z 1997 r. | wykładnia odesłań |
+| art. 13–14 | kara śmierci w utrzymanych przepisach i niewykonanych wyrokach → dożywotnie pozbawienie wolności | historyczne |
+| art. 15 | do czynów sprzed wejścia w życie KK przepisy KK o przedawnieniu i zatarciu skazania, chyba że przedawnienie już upłynęło | intertemporalne |
+| art. 17 | tryb ścigania (prywatny, wnioskowy) dla czynów sprzed wejścia w życie KK | intertemporalne |
+
+Wejście w życie KK z 1997 r. — art. 1 (tekst pierwotny ELI: 1.01.1998; data była zmieniana — ustal w aktach zmieniających); utrzymane w mocy ustawy szczególne — art. 4–5.
+
+## 2. Przepisy wprowadzające KPK (1997)
+
+KPK do spraw wszczętych wcześniej, chyba że przepisy szczególne stanowią inaczej (art. 6); właściwość sądu przy zmianie (art. 7); sprawy z rozpoczętą rozprawą główną (art. 8); skuteczność dawnych czynności (art. 9); w razie wątpliwości — KPK (art. 10); odesłania (art. 4).
+
+## 3. Przepisy wprowadzające KKS (1999)
+
+Uchylenie ustawy karnej skarbowej z 1971 r. (art. 2); przedawnienie i zatarcie według KKS, chyba że termin z art. 44 i 51 KKS już upłynął (art. 5); sprawy w toku (art. 6–10); wykonanie orzeczeń (art. 12–13); odesłania (art. 14); w razie wątpliwości — KKS (art. 15).
+
+## 4. Przepisy wprowadzające KW (1971) i KPW (2001)
+
+- KW: kara pozbawienia wolności za wykroczenie w ustawach → areszt (art. IX); kary dodatkowe według KW (art. XI); odesłania do prawa o wykroczeniach z 1932 r. (art. XII); czyn zmieniony z występku na wykroczenie (art. XIII); KW nie dotyczy wykroczeń skarbowych (art. XV).
+- KPW: sprawy kolegiów do spraw wykroczeń i w toku (art. 6–9), skuteczność dawnych czynności (art. 10), przepisy wykonawcze (art. 12), w razie wątpliwości — KPW (art. 13).
+
+## 5. Powiązania
+
+KK, KPK, KKS, KW, KPW — moduły current-state DR-03; reguła lex mitior — art. 4 KK (wyłączona w art. 9 przepisów wprowadzających).

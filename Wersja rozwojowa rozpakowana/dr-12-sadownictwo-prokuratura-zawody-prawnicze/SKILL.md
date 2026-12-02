@@ -1,6 +1,6 @@
 ---
 name: dr-12-sadownictwo-prokuratura-zawody-prawnicze
-version: "4.42"
+version: "4.43"
 description: "Sądownictwo, prokuratura i zawody prawnicze: ustrój sądów, prokuratura, adwokaci, radcowie, notariusze, komornicy, koszty i odpowiedzialność zawodowa."
 dependencies:
   requires:
@@ -261,7 +261,7 @@ Przy sprawach z tej dziedziny rozważ doładowanie (`view`) definicji:
   obligatoryjny vs fakultatywny, kryteria ETPCz art. 6 §3 lit. c)
 
 <!-- lex:wykonuje-aplikacja: REJESTR-MODULOW -->
-## Moduły (15 łącznie — ✓ 15 OK, ☐ 0 STUB)
+## Moduły (16 łącznie — ✓ 16 OK, ☐ 0 STUB)
 
 ```
 SĄDOWNICTWO I PROCEDURA:
@@ -343,6 +343,8 @@ ZAWODY PRAWNICZE — USTAWY KORPORACYJNE:
                postępowania karnego; pełny intake/mapa proceduralna/quality gate)
   [✓] NOWY  mod-ustawa-lekarz-sadowy
               (lekarz sądowy Dz.U. 2007 poz. 849: zaświadczenie o niezdolności do stawiennictwa (art. 214¹ KPC), wykaz prezesa sądu okręgowego, rejestr, wynagrodzenie)
+  [✓] NOWY  mod-przepisy-wprowadzajace-DR12
+              (przepisy wprowadzające (DR-12): przepisy intertemporalne i przejściowe ustaw wprowadzających, z pominięciem przepisów zmieniających)
 ```
 
 ## Jak wywołać

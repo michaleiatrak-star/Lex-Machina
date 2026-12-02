@@ -1,6 +1,6 @@
 ---
 name: dr-11-cyfrowe-cyber-ai-dane-ip
-version: "3.43"
+version: "3.44"
 description: "Prawo cyfrowe, cyber, AI, dane i IP: RODO, KSC/NIS2, AI Act, usługi cyfrowe, prywatność, cyberbezpieczeństwo, prawo autorskie i własność intelektualna."
 dependencies:
   requires:
@@ -89,7 +89,7 @@ Przy sprawach z tej dziedziny rozważ doładowanie (`view`) definicji:
 
 Ta dziedzina nie ma dedykowanego pliku w `prawo-polskie-v2/krajowe/shared/definicje/`. Cyfrowe, cyberbezpieczeństwo, AI, dane, IP — definicje RODO (art. 4), AI Act i KSC/NIS2 są obszerne i sektorowe; pokryte wprost w modułach mod-RODO-GDPR-2016-679, mod-AI-Act, mod-KSC-NIS2 (każdy z własną sekcją definicji ustawowych). Żaden plik prawo-polskie-v2/krajowe/shared/definicje/ nie obejmuje tej dziedziny bez duplikacji treści modułowej.
 <!-- lex:wykonuje-aplikacja: REJESTR-MODULOW -->
-## Moduły (23 łącznie — ✓ 22 OK, ☐ 1 STUB [certyfikacja])
+## Moduły (24 łącznie — ✓ 23 OK, ☐ 1 STUB [certyfikacja])
 
 ```
 DANE OSOBOWE:
@@ -179,6 +179,8 @@ USŁUGI CYFROWE I ELEKTRONICZNE:
               (otwarte dane i re-use: Dz.U. 2023 poz. 1524 t.j.)
   [✓] NOWY  mod-ustawa-zarzadzanie-danymi-DGA
               (zarządzanie danymi Dz.U. 2026 poz. 548 (rozporządzenie 2022/868): punkt informacyjny, GUS, Prezes UODO, kary do 2 000 000 zł)
+  [✓] NOWY  mod-przepisy-wprowadzajace-DR11
+              (przepisy wprowadzające (DR-11): przepisy intertemporalne i przejściowe ustaw wprowadzających, z pominięciem przepisów zmieniających)
 ```
 
 ---

@@ -88,6 +88,7 @@ Mapa pokazuje wyłącznie bieżący stan pokrycia używany przez system. Histori
 | Osoby starsze, koordynacja opieki długoterminowej, bon senioralny | 🟢 B (cała ustawa) | `mod-ustawa-osoby-starsze-opieka-dlugoterminowa-bon-senioralny.md` |
 | Kasy zapomogowo-pożyczkowe (KZP) | 🟢 B (cała ustawa) | `mod-ustawa-kasy-zapomogowo-pozyczkowe.md` |
 | Sądy pracy i ubezpieczeń społecznych — ustawa z 1985 r. (historyczna) | 🟢 FULL (mapa art. 1–20) | `mod-ustawa-sady-pracy-1985-historyczna.md` |
+| Przepisy wprowadzające Kodeks pracy | B (przepisy własne ustaw wprowadzających) | `mod-przepisy-wprowadzajace-DR04.md` |
 
 ## Aktywne luki
 

@@ -1,8 +1,8 @@
-ff073cec8f4ed6478240cbbee50109f22c9570a21d6888b979977c6590f9e197  ./KATALOG-TJ.md
-d3daede399cec409eb22f289484507d6f906c68d350d4161f7aa4f3c76d0b833  ./MAPA-AKTOW.md
-4fae4e972fe2d3fb4e0465a78fa0c434ce847e7d32ac6c45441c94d9e38c83be  ./MAPA-POKRYCIA.md
+b93c946371b2efe42802ec6ad8e533bc53a4cbd1893a668216594ce211ae2d40  ./KATALOG-TJ.md
+af66d83b8291fc78f502164d7762179b98ee70733a9f705c78f6f210a00968b1  ./MAPA-AKTOW.md
+f8f4c4cd2692e6ee3919ea21e0ef21380cdfd7a6d8fa84666414acf427c09ad5  ./MAPA-POKRYCIA.md
 b98cd207fee28b302956c1019e3235e74c558cdb35e87764a20020e630672fdb  ./PORTABILITY-MANIFEST.md
-8498d96e6a8c568c9197120ee9ad2fcccbcc2108bca3c3fa8e360033b0a66f2e  ./SKILL.md
+5dc2484638583dca0911516d76e629a87b0cd4e2a050e2bd3619357135466750  ./SKILL.md
 a26e0ecdd82d926b5fbc5fdb70950895a2b41c69d18c97724274c1394341fae4  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
 072bf011b1f64184d23ef53ea2dcf635a7e6faf984cf05645c5f75facb7df7bd  ./modules/mod-GDDKiA-specustawa-drogowa-ZRID.md
@@ -30,6 +30,7 @@ b6932c9c490cecbc8b1880ab4d5882c5545e0f9486e906358617546f64f96d5a  ./modules/mod-
 0c5be5522b9e6f1ebe1eac22d7338b2ba057f52fab426a25e4143f04112cdb6a  ./modules/mod-lowiectwo-klusownictwo.md
 f1437e17bb0f3e03207180edc6252a07edc6fee6ec5ed1853f7a310902dd600a  ./modules/mod-ochrona-zabytkow-obiekty-uzytecznosci-publicznej.md
 c23da12c408e01b191aae56cf4ef5a593967a7b36c3245dcf2ca9626335da7ef  ./modules/mod-prawo-geologiczne-gornicze.md
+5687ceb2b8ef8e59060263fb910f538e2b66789b9d6ddc74c5f986d83a4dba1b  ./modules/mod-przepisy-wprowadzajace-DR09.md
 826e162f04b7e0960d1263d84df765c20b1a4078c0cfaa575d26a06643a59dab  ./modules/mod-srodowisko-wycinka-odpady-niebezpieczne-rekultywacja.md
 e0dc9246cc2665b90b16affff06dce0d99ea565edfed022584b0c762e7c96af3  ./modules/mod-system-kaucyjny-opakowania.md
 d2608b251563f5ac474e0826492a2c0e710da445a5f662cb6a4ebdf5dbd85719  ./modules/mod-szkody-lowieckie-szacowanie-odszkodowanie.md
@@ -40,13 +41,13 @@ f1f1d0f4940b0db545c5cb085a176e5894d6613f71de579b6249fcd9f391c23d  ./modules/mod-
 57b447e3c2e5283476d1343a35a2e1d4b96544df137b3ec0685a80180090c3c0  ./modules/mod-ustawa-charakterystyka-energetyczna.md
 0ce07b4425d1e54cc14a252fa1588c0d7f21cb6c372362de28bd49f0d863eccf  ./modules/mod-ustawa-dzialalnosc-kosmiczna.md
 1204c1dbf3519ee7b92c6a2316dc9ffa5a0746560df728f9f1dcb553d0cb5565  ./modules/mod-ustawa-lesna-lowiecka-ochrona-przyrody.md
-ead1a50e7412bd5c88661f871ffed8fa5a6660f76fab2cf98022332ca6231d00  ./modules/mod-ustawa-obszary-morskie-administracja-morska.md
+55ca6909fc032ad59697df52856d4752ab0bb03bb8a4e7e05a14bf7e07110269  ./modules/mod-ustawa-obszary-morskie-administracja-morska.md
 d83cc4d211700ca7aee2c5df41021b50192905aaec3b60daad2798c274b25eaa  ./modules/mod-ustawa-odpadach-gospodarka-komunalna.md
 4aae2fe1ac06572ab3b9d83d1b3bd366f3519fc035271e670c9952beed421298  ./modules/mod-ustawa-planowanie-przestrzenne.md
 49407083bc3ac3eb3f58c02d252fd48d2c91844f993b508785a86751135d27da  ./modules/mod-ustawa-prawo-gazowe.md
 76ddcd9a1fedcf33641a7c2d1a89c414cac204bde4793dd06ed9801ce6977925  ./modules/mod-ustawa-transport-drogowy-kolejowy-lotniczy-morski.md
 83d2832bb58564d0a5fa2818895e76eb30749c713b70a258228842679e55192d  ./modules/mod-ustawa-wielkoobszarowe-tereny-zdegradowane.md
-bad1124b66089c83c68be465ab25cbef57676f39b009a93a1a85804faec7d7bf  ./modules/mod-ustawa-wsparcie-energochlonnych-2027.md
+56e9258ea5762f51076db49d014fe773f1c4489620bec6856ea64d3672bc2718  ./modules/mod-ustawa-wsparcie-energochlonnych-2027.md
 f33b0048134744724cbdec3ef8c5e9f5457a475c24fe7238078b844d1be25892  ./modules/mod-ustawy-homologacja-pojazdy-silniki.md
 882c735577b58bcea7420a4e1da1eb616ab691bb0d96ba797cea199e981af301  ./modules/ochrona-zabytkow/czesc-01-zabytki-dostepnosc.md
 8483b7c7eeb315227507dce935c712c3033da2aea60cff064cdf93f4899d3a8e  ./modules/ochrona-zabytkow/czesc-02-kategorie-apteka-zaklady.md
@@ -54,5 +55,5 @@ e51f29961558964120f4d5a3e4a0fbdc612782beae471f11f6328943abaf8d99  ./modules/ochr
 50539e56f2cdcf5d3243b342015876b95ac8174a492f4ec76fabdaa3a3dcddc3  ./modules/ochrona-zabytkow/czesc-04-dps-linie-napowietrzne.md
 8b50e2623629ef82f5a1e58e5f52a838a748508f8ea7bdecee196d1b8fbdd4c4  ./modules/ochrona-zabytkow/czesc-05-plac-zabaw-mikrokawalerki.md
 28f0e06e2a5e03f81126d73fa4c6d5cdf525cb2aa5a630c96e4081b6e0d2110d  ./modules/ochrona-zabytkow/czesc-06-parking-przeksztalcenie-cross.md
-79578beb8f2fd2c37d25b22c56c95dc4d12a6bf10a325830839aa90c784f9d00  ./references/CHANGELOG.md
+e1aa57ee5e3f8c1947e165a9820bdaeb36c0a126e1efebe8c06bc551d941c297  ./references/CHANGELOG.md
 abe6aa1f0c7be329d8f30b4e26b575581c1ed0421413f61d72d7af313e414223  ./references/HISTORIA-ZMIAN-PLIKOW.md

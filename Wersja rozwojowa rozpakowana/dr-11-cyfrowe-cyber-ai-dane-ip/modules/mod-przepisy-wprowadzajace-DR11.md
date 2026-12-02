@@ -1,0 +1,34 @@
+---
+module: przepisy-wprowadzajace-DR11
+version: "1.0"
+verified_on: "2026-12-02"
+coverage: "B — przepisy własne ustawy wprowadzającej Prawo komunikacji elektronicznej (art. 68–124)"
+source_policy: "RZĄD 1 only"
+---
+
+# Przepisy wprowadzające Prawo komunikacji elektronicznej (2024)
+
+**Akt:** Przepisy wprowadzające ustawę — Prawo komunikacji elektronicznej — Dz.U. 2024 poz. 1222 (akt pierwotny, bez t.j.; 1 zmiana; ELI 2026-12-02).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Odczyt z tekstu ELI (tekst pierwotny).
+
+## Kiedy sięgać
+
+Umowy, reklamacje, postępowania, rezerwacje częstotliwości, numeracja albo pozwolenia radiowe sprzed wejścia w życie PKE (art. 1: po 3 miesiącach od ogłoszenia, z wyjątkami).
+
+## Reguły
+
+| Kwestia | Reguła | Przepis |
+|---|---|---|
+| Uchylenie | Prawo telekomunikacyjne z 16.07.2004 | art. 68 |
+| Opłata telekomunikacyjna, urządzenia radiowe | reguły przejściowe (urządzenia radiowe do 31.12.2035) | art. 69–71 |
+| Umowy o usługi telekomunikacyjne zawarte wcześniej | stosuje się PKE z wyłączeniami (m.in. art. 285–290, 293 PKE) | art. 80 |
+| Reklamacje | do zdarzeń sprzed wejścia w życie — przepisy dotychczasowe | art. 85 |
+| Przeniesienie numeru, wykaz połączeń | — | art. 82–83 |
+| Rejestry, analizy rynku, postępowania UKE | — | art. 75–79, 97–99, 107–109 |
+| Częstotliwości i numeracja | plany, rezerwacje, przetargi, przydziały | art. 86–90 |
+| Pozwolenia radiowe, świadectwa operatora | — | art. 91–95 |
+| Zgody na marketing (spam, urządzenia końcowe) | zebrane według przepisów dotychczasowych zachowują ważność pod warunkami z przepisu | art. 100 |
+
+## Powiązania
+
+Telekomunikacja i UKE — `mod-PrTelekom-poczta-UKE`; cyberbezpieczeństwo — `mod-KSC-NIS2-cyberbezpieczenstwo-telekom`.

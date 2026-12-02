@@ -1,6 +1,6 @@
 ---
 name: dr-09-budownictwo-srodowisko-energia-transport
-version: "3.69"
+version: "3.71"
 description: "Budownictwo, środowisko, energia i transport: prawo budowlane, planowanie, odpady, ochrona środowiska, energetyka, drogi i regulacje transportowe."
 dependencies:
   requires:
@@ -88,7 +88,7 @@ Przy sprawach z tej dziedziny rozważ doładowanie (`view`) definicji:
 - BAS-W14 ⚠️ Reforma upol 2025 — nowe definicje budynek/budowla (dot. też DR-06)
 
 <!-- lex:wykonuje-aplikacja: REJESTR-MODULOW -->
-## Moduły (43 łącznie — ✓ 43 OK, ☐ 0 STUB)
+## Moduły (44 łącznie — ✓ 44 OK, ☐ 0 STUB)
 
 ```
 BUDOWNICTWO:
@@ -534,6 +534,8 @@ TRANSPORT:
               (wielkoobszarowe tereny zdegradowane Dz.U. 2023 poz. 1719: 5 terenów z załącznika, decyzja starosty o poprawie stanu środowiska, wywłaszczenie, koszty i zwrot)
   [✓] NOWY  mod-ustawy-homologacja-pojazdy-silniki
               (homologacja pojazdów Dz.U. 2023 poz. 919 i silników maszyn mobilnych Dz.U. 2020 poz. 1339: Dyrektor TDT, indywidualne dopuszczenie, akcje serwisowe, nadzór rynku)
+  [✓] NOWY  mod-przepisy-wprowadzajace-DR09
+              (przepisy wprowadzające (DR-09): przepisy intertemporalne i przejściowe ustaw wprowadzających, z pominięciem przepisów zmieniających)
 ```
 
 ---

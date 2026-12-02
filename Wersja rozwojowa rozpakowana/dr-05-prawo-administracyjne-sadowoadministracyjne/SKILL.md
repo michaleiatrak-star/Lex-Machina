@@ -1,6 +1,6 @@
 ---
 name: dr-05-prawo-administracyjne-sadowoadministracyjne
-version: "3.46"
+version: "3.47"
 description: "Prawo administracyjne i sądowoadministracyjne: KPA, PPSA, decyzje, bezczynność, WSA/NSA, egzekucja administracyjna, cudzoziemcy i postępowania urzędowe."
 dependencies:
   requires:
@@ -90,7 +90,7 @@ Przy sprawach z tej dziedziny rozważ doładowanie (`view`) definicji:
 - BAS-W29 Pełnomocnik z urzędu — prawo do sądu (art. 117 KPC)
 
 <!-- lex:wykonuje-aplikacja: REJESTR-MODULOW -->
-## Moduły (24 łącznie — ✓ 24 OK, ☐ 0 STUB)
+## Moduły (25 łącznie — ✓ 25 OK, ☐ 0 STUB)
 
   [✓] OK    mod-KPA-current-state-COV
 
@@ -256,6 +256,8 @@ KOMPLETNOŚĆ — wszystkie tematy potwierdzone obecne po podziale.
                umorzenie postępowania [161])
   [✓] NOWY  mod-ustawy-Eurodac-EES-systemy-UE-granica
               (systemy UE na granicy: Eurodac Dz.U. 2026 poz. 760 i EES Dz.U. 2024 poz. 1688 — organy, dostęp, pobieranie biometrii, prawa osoby)
+  [✓] NOWY  mod-przepisy-wprowadzajace-DR05
+              (przepisy wprowadzające (DR-05): przepisy intertemporalne i przejściowe ustaw wprowadzających, z pominięciem przepisów zmieniających)
 ```
 
 ## KPA i PPSA — teraz kanonicznie w DR-05

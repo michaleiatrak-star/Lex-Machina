@@ -69,6 +69,7 @@ Mapa zawiera tylko aktualny stan pokrycia wykorzystywany przez system. Historia 
 | Zakres | Status bieżący | Główny moduł |
 |---|---|---|
 | Eurodac — udział RP (rozporządzenie 2024/1358) | 🟢 B (Eurodac i EES) | `mod-ustawy-Eurodac-EES-systemy-UE-granica.md` |
+| Przepisy wprowadzające ustawę - Prawo o ustroju sądów administracyjnych i ustawę - Prawo o postępowaniu przed sądami administracyjnymi | B (przepisy własne ustaw wprowadzających) | `mod-przepisy-wprowadzajace-DR05.md` |
 
 ## Aktywne luki
 

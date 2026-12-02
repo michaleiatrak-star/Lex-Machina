@@ -2,7 +2,7 @@
 
 <!-- mapy_tj:start -->
 
-## Obowiązujące teksty jednolite — DR-12 (135)
+## Obowiązujące teksty jednolite — DR-12 (136)
 
 Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite z ELI przypisane do tej dziedziny (nagłówki **Akt:** modułów oraz katalog ELI), w konwencji modułów. Indeks core-law (RAG) czyta ten plik; routing modułów — tylko MAPA-AKTOW. Brzmienie przepisu zawsze z ELI.
 
@@ -24,6 +24,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | PrEn — Prawo energetyczne | Dz.U. 2026 poz. 43 t.j.; zm. po t.j.: 2026/516 od 2026-04-30, 2026/607 od 2026-05-21, 2026/900 od 2026-07-21, 2026/1348 od 2026-10-17, 2026/1347 [OD 2026-12-01: 2026/1347] | mod-PrBud-prawo-budowlane, mod-PrEnergetyczne-URE-OZE, mod-PrGeodezyjne-kartografia-wywlaszczenia, mod-ustawa-obszary-morskie-administracja-morska, mod-ustawa-prawo-gazowe, mod-ustawa-transport-drogowy-kolejowy-lotniczy-morski, mod-ustawa-regulatorzy-UOKiK-URE-UKE-KNF | nagłówek modułu |
 | PrNot — Prawo o notariacie | Dz.U. 2026 poz. 614 t.j.; zm. po t.j.: 2026/1099 [OD 2026-11-19: 2026/1099] | mod-PrNotariat-notariat-rejestry, mod-KPC-arbitraz-mediacja-ADR, mod-ustawa-komornicy-sadowi-zawod, mod-ustawa-notariat, mod-ustawa-odpowiedzialnosc-dyscyplinarna-zawodow | nagłówek modułu |
 | PrProk — Prawo o prokuraturze | Dz.U. 2026 poz. 810 t.j.; zm. po t.j.: 2026/1281 od 2026-10-31, 2026/1123 [OD 2028-01-01: 2026/1123] | mod-KPC-arbitraz-mediacja-ADR, mod-PrProkuratura-organy-ochrony-prawa, mod-ustawa-adwokatura, mod-wlasciwosc-miejscowa-sadow-powszechnych | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające ustawę - Prawo o prokuraturze | Dz.U. 2016 poz. 178 (akt pierwotny, bez t.j.) | mod-przepisy-wprowadzajace-DR12 | nagłówek modułu |
 | PUSP — Prawo o ustroju sądów powszechnych | Dz.U. 2024 poz. 334 t.j.; zm. po t.j.: 2024/1907 od 2025-01-01, 2025/526 od 2025-05-07, 2025/820 od 2025-07-25, 2025/1609 od 2025-12-09, 2025/1172 od 2026-03-01, 2025/1178 od 2026-03-01, 2026/370 od 2026-04-03, 2026/26 [OD 2027-01-01: 2026/26], 2026/1123 [OD 2028-01-01: 2026/1123] | mod-USP-ustroj-sadow-powszechnych, mod-KPC-arbitraz-mediacja-ADR, mod-KSCU-koszty-sadowe-i-pomoc-prawna, mod-PrProkuratura-organy-ochrony-prawa, mod-ustawa-adwokatura, mod-ustawa-odpowiedzialnosc-dyscyplinarna-zawodow, mod-ustawa-rzecznicy-patentowi-zawod, mod-ustawa-sedziowie-referendarze-kuratorzy, mod-wlasciwosc-miejscowa-sadow-powszechnych | nagłówek modułu |
 | Rozporządzenie Ministra Aktywów Państwowych — w sprawie szczegółowego wykazu paliw ciekłych, których wytwarzanie, magazynowanie lub przeładunek, przesyłanie lub dystrybucja, obrót, w tym obrót z zagranicą, wymaga koncesji oraz których przywóz wymaga wpisu do rejestru podmiotów przywożących | Dz.U. 2025 poz. 1334 t.j.; zm. po t.j.: 2025/1876 od 2026-01-01 | — | podstawa prawna: PrEn |
 | Rozporządzenie Ministra Cyfryzacji — w sprawie wzoru legitymacji służbowej pracownika Urzędu Komunikacji Elektronicznej | Dz.U. 2026 poz. 1038 t.j. | — | podstawa prawna: PKE |

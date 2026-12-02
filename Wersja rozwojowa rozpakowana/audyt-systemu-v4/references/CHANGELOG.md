@@ -1,5 +1,6 @@
 # CHANGELOG — audyt-systemu-v4
 
+- 6.278 (2026-12-02): Akty spoza map, plan P1: 36 przepisów wprowadzających (przepisy intertemporalne) w modułach zbiorczych DR-01..DR-13
 - 6.277 (2026-12-02): Akty spoza map, plan P1: 27 ustaw z ELI — moduły, MAPA-AKTOW, MAPA-POKRYCIA, ROUTING-MAP, mapa_dzu, KATALOG-TJ
 - 6.276 (2026-12-01): audit_tj_inventory: wiersze map „Dz.U. … ze zm.” bez dopisku t.j. sprawdzane (akt bez t.j. poprawny, ogłoszony t.j. zgłaszany jako NEWER_TJ); zgł. Windows 2026-12 pkt 7
 - 6.275 (2026-12-01): Mapa Dz.U.: nowe t.j. FUS 2026/1533 i ustawy o stanie wojennym 2026/1543 (ELI), poprzednie t.j. oznaczone jako zastąpione

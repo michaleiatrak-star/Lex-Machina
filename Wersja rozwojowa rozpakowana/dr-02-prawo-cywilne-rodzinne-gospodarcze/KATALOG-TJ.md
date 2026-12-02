@@ -2,7 +2,7 @@
 
 <!-- mapy_tj:start -->
 
-## Obowiązujące teksty jednolite — DR-02 (284)
+## Obowiązujące teksty jednolite — DR-02 (291)
 
 Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite z ELI przypisane do tej dziedziny (nagłówki **Akt:** modułów oraz katalog ELI), w konwencji modułów. Indeks core-law (RAG) czyta ten plik; routing modułów — tylko MAPA-AKTOW. Brzmienie przepisu zawsze z ELI.
 
@@ -87,6 +87,13 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | PrStow — Prawo o stowarzyszeniach | Dz.U. 2020 poz. 2261 t.j.; zm. po t.j.: 2026/316 od 2026-03-27, 2026/346 [OD 2028-09-30: 2026/346] | mod-ustawa-fundacje-stowarzyszenia | nagłówek modułu |
 | PrUp — Prawo upadłościowe | Dz.U. 2026 poz. 913 t.j.; zm. po t.j.: 2026/1206 [OD 2027-01-11: 2026/1206] | mod-PrUp-PrRestr-uzupelnienie-pokrycia-2026, mod-PrUpad-konsument-workflow, mod-PrUpad-likwidacja-miedzynarodowe-szczegolne, mod-PrUpad-organy-procedura, mod-PrUpad-podzial-335-360, mod-PrUpad-postepowania-odrebne-426-491-38, mod-PrUpad-skutki-masa-bezskutecznosc, mod-PrUpad-syndyk-likwidacja, mod-PrUpad-uklad-likwidacja-zakonczenie, mod-PrUpad-upadlosc-restrukturyzacja, mod-PrUpad-wierzytelnosci-235-266, mod-PrUpad-wniosek-ogloszenie, mod-PrUpad-zakonczenie-zakaz-karne, mod-PrUpad-zrodla-i-wersje, mod-ustawa-doradca-restrukturyzacyjny-zawod | nagłówek modułu |
 | PrWeksl — Prawo wekslowe | Dz.U. 2022 poz. 282 t.j. | mod-prawo-wekslowe-czekowe, mod-wekslowe-kontrola-przedsiebiorcy-koncesje | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające kodeks cywilny | Dz.U. 1964 poz. 94 (akt pierwotny, bez t.j.) | mod-przepisy-wprowadzajace-DR02 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające Kodeks postępowania cywilnego | Dz.U. 1964 poz. 297 (akt pierwotny, bez t.j.) | mod-przepisy-wprowadzajace-DR02 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające kodeks rodzinny i opiekuńczy | Dz.U. 1964 poz. 60 (akt pierwotny, bez t.j.) | mod-przepisy-wprowadzajace-DR02 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające ustawę - Prawo przedsiębiorców oraz inne ustawy dotyczące działalności gospodarczej | Dz.U. 2018 poz. 650 (akt pierwotny, bez t.j.) | mod-przepisy-wprowadzajace-DR02 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające ustawę o działalności pożytku publicznego i o wolontariacie | Dz.U. 2003 poz. 874 (akt pierwotny, bez t.j.) | mod-przepisy-wprowadzajace-DR02 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające ustawę o Krajowym Rejestrze Sądowym | Dz.U. 1997 poz. 770 (akt pierwotny, bez t.j.) | mod-przepisy-wprowadzajace-DR02 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające ustawę o zasadach zarządzania mieniem państwowym | Dz.U. 2016 poz. 2260 (akt pierwotny, bez t.j.) | mod-przepisy-wprowadzajace-DR02 | nagłówek modułu |
 | Rozporządzenie Krajowej Rady Radiofonii i Telewizji — Rozporządzenie Krajowej Rady Radiofonii i Telewizji z dnia 29 kwietnia w sprawie trybu postępowania związanego z nieodpłatnym informowaniem w programach jednostek publicznej radiofonii i telewizji o prowadzonej przez organizacje pożytku publicznego nieodpłatnej działalności pożytku publicznego | Dz.U. 2026 poz. 1044 t.j. | — | podstawa prawna: URTV |
 | Rozporządzenie Krajowej Rady Radiofonii i Telewizji — w sprawie metod technicznych ustalania zasięgu programu na obszarze objętym rozpowszechnianiem programu w sposób rozsiewczy naziemny | Dz.U. 2026 poz. 1104 t.j. | — | podstawa prawna: URTV |
 | Rozporządzenie Krajowej Rady Radiofonii i Telewizji — w sprawie sposobu prowadzenia dokumentacji oraz sposobu sporządzania sprawozdań z realizacji misji publicznej składanych przez jednostki publicznej radiofonii i telewizji | Dz.U. 2026 poz. 1101 t.j. | — | podstawa prawna: URTV |

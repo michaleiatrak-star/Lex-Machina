@@ -1,6 +1,6 @@
 ---
 name: dr-07-zamowienia-publiczne-fundusze-ue
-version: "3.26"
+version: "3.27"
 description: "Zamówienia publiczne i fundusze UE: PZP, postępowania zakupowe, KIO, środki ochrony prawnej, finansowanie UE i powiązane zagadnienia realizacyjne."
 dependencies:
   requires:
@@ -76,7 +76,7 @@ Przy sprawach z tej dziedziny rozważ doładowanie (`view`) definicji:
 
 Ta dziedzina nie ma dedykowanego pliku w `prawo-polskie-v2/krajowe/shared/definicje/`. Zamówienia publiczne, fundusze UE, pomoc publiczna — pojęcia (wykonawca, zamawiający, oferta, rażąco niska cena, kryteria oceny ofert) mają definicje ustawowe wprost w PZP (art. 7) i nie wymagają osobnego pliku w prawo-polskie-v2/krajowe/shared/definicje/. Żaden plik tematyczny nie obejmuje dziedziny PZP.
 <!-- lex:wykonuje-aplikacja: REJESTR-MODULOW -->
-## Moduły (20 łącznie — ✓ 20 OK, ☐ 0 STUB)
+## Moduły (21 łącznie — ✓ 21 OK, ☐ 0 STUB)
 
 ```
   [✓] OK    mod-PZP-dzial-IV-szczegolne-instrumenty
@@ -159,6 +159,8 @@ ustawy), sam rdzeń klasycznego przetargu generujący najwięcej sporów.
   [✓] OK    mod-ustawa-Prokuratorii-Generalnej
   [✓] OK    mod-ustawa-PZP-certyfikacja-wykonawcow
               (certyfikacja od 12.07.2026 — nowa ustawa Dz.U. 2025 poz. 1235)
+  [✓] NOWY  mod-przepisy-wprowadzajace-DR07
+              (przepisy wprowadzające (DR-07): przepisy intertemporalne i przejściowe ustaw wprowadzających, z pominięciem przepisów zmieniających)
 ```
 
 ## Jak wywołać

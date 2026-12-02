@@ -37,6 +37,12 @@ Mapa pokazuje tylko bieżące pokrycie używane przez system. Rejestracja aktu n
 | cmentarze i chowanie zmarłych | `mod-ustawa-zabytki-rewitalizacja` | 🟡 B+ |
 | drogi publiczne / strefy płatnego parkowania | `mod-UDP-strefy-platnego-parkowania` | 🟡 |
 
+## Akty spoza map — uzupełnienie 2026-12
+
+| Zakres | Status bieżący | Główny moduł |
+|---|---|---|
+| Przepisy wprowadzające ustawy reformujące administrację publiczną | B (przepisy własne ustaw wprowadzających) | `mod-przepisy-wprowadzajace-DR08.md` |
+
 ## Aktywne luki
 
 1. Samorząd gminny, powiatowy i województwa mają bieżące B+/COV; nie oznacza to statusu `FULL` całych ustaw.

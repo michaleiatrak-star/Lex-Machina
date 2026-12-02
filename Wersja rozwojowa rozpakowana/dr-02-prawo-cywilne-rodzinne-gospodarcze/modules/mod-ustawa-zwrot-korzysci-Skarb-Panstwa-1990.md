@@ -11,7 +11,7 @@ source_policy: "RZĄD 1 only"
 **Akt:** ustawa o zwrocie korzyści uzyskanych niesłusznie kosztem Skarbu Państwa lub innych państwowych osób prawnych — Dz.U. 1990 poz. 255 (akt pierwotny, bez t.j.; w życie 23.07.1990; status ELI: obowiązujący; zmiany do 2006 r.: 1991/331, 1993/67, 1993/647, 2001/24, 2005/1398, 2006/708; ELI 2026-12-02).
 **Moduł wskazuje przepis i jego funkcję, nie zastępuje brzmienia.** Tekst odczytany z ELI DU/1990/255 (HTML aktu pierwotnego); brzmienie po zmianach potwierdź w aktach zmieniających.
 
-⛔ **Termin z art. 2 upłynął:** żądania można było wnieść w ciągu roku od wejścia ustawy w życie (do 23.07.1991). Ustawa ma dziś znaczenie historyczne (ocena dawnych rozliczeń, ciąg prawny tytułów własności z okresu 1987–1990), nie jest podstawą nowego powództwa.
+**Uwaga:** **Termin z art. 2 upłynął:** żądania można było wnieść w ciągu roku od wejścia ustawy w życie (do 23.07.1991). Ustawa ma dziś znaczenie historyczne (ocena dawnych rozliczeń, ciąg prawny tytułów własności z okresu 1987–1990), nie jest podstawą nowego powództwa.
 
 ## Treść
 
