@@ -194,6 +194,14 @@
     {
       "name": "wl_sprawdz_rachunek",
       "description": "Biała lista VAT: czy rachunek jest przypisany do NIP (z requestId)"
+    },
+    {
+      "name": "umowy_szukaj",
+      "description": "Centralny Rejestr Umów JSFP: wyszukiwanie umów jednostek publicznych"
+    },
+    {
+      "name": "umowy_pobierz",
+      "description": "Centralny Rejestr Umów JSFP: umowa po identyfikatorze (strony, wartość, aneksy)"
     }
   ],
   "user_config": {

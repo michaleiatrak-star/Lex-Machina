@@ -77,6 +77,7 @@ GRUPY = [
         ("eureka", "EUREKA — interpretacje podatkowe"),
         ("sudop", "SUDOP — pomoc publiczna / de minimis"),
         ("uodo", "UODO — decyzje Prezesa UODO"),
+        ("umowy", "Centralny Rejestr Umów JSFP — umowy jednostek publicznych (od 1.07.2026)"),
     ]),
 ]
 SERWERY = [n for _, g in GRUPY for n, _ in g]
@@ -250,7 +251,7 @@ def zbuduj_mcpb(wyjscie, wybrane=None, klucz=None):
     pelny = set(wybrane) == set(SERWERY)
     man["server"]["mcp_config"]["args"][1] = "wszystkie" if pelny else ",".join(wybrane)
     pref = {"isap": "isap_", "eurlex": "eurlex_", "saos": "saos_", "cbosa": "cbosa_", "sn": "sn_", "sp": "sp_", "tk": "tk_", "kio": "kio_", "etpcz": "etpcz_", "krs": "krs_", "wl": "wl_",
-            "ceidg": "ceidg_", "nbp": "nbp_", "eureka": "eureka_", "sudop": "sudop_", "uodo": "uodo_"}
+            "ceidg": "ceidg_", "nbp": "nbp_", "eureka": "eureka_", "sudop": "sudop_", "uodo": "uodo_", "umowy": "umowy_"}
     man["tools"] = [t for t in man["tools"] if any(t["name"].startswith(pref[n]) for n in wybrane)]
     if "ceidg" not in wybrane:
         man["user_config"].pop("ceidg_klucz", None)

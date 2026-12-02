@@ -1,5 +1,6 @@
 # CHANGELOG — prawo-polskie-v2
 
+- 6.129 (2026-12-02): Konektory: Centralny Rejestr Umów JSFP (umowy_szukaj, umowy_pobierz; kontrakt API za jamarpl21/prawo-pl-eli; JURYSDYKCJA konektory-serwery + umowy); EUR-Lex: pobieranie z Cellar przez HTTPS (także przekierowania 303), Accept z text/html dla starszych aktów, najnowsza konsolidacja z datą nie późniejszą niż dziś (pomiar CRR 2026-12-02); README NBP i SUDOP scalone z mcp-servers/README.md (limit plików).
 - 6.128 (2026-12-02): UMFW: nowy t.j. Dz.U. 2026 poz. 1557 (obejmuje 2025/1535 i 2026/516; ELI 2026-12-02)
 - 6.127 (2026-12-02): Akty spoza map, plan P1: 36 przepisów wprowadzających (przepisy intertemporalne) w modułach zbiorczych DR-01..DR-13
 - 6.126 (2026-12-02): Akty spoza map, plan P1: 27 ustaw z ELI — moduły, MAPA-AKTOW, MAPA-POKRYCIA, ROUTING-MAP, mapa_dzu, KATALOG-TJ

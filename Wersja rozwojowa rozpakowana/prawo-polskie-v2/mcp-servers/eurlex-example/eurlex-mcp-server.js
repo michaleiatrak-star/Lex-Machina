@@ -44,7 +44,7 @@ import { sygnal, owinSerwer, budzetWyczerpany, opisBleduSieci } from "../wspolne
 //    Pełny TEKST aktu: Cellar REST (Accept: application/xhtml+xml + Accept-Language: pol),
 //    nie ten konektor — F-135: strona EUR-Lex ucina długie akty.
 const CELLAR_SPARQL_URL = "https://publications.europa.eu/webapi/rdf/sparql";
-const CELLAR_TEXT_URL = "http://publications.europa.eu/resource/celex/";
+const CELLAR_TEXT_URL = "https://publications.europa.eu/resource/celex/";
 const CELEX_RE = /^[0-9CE][0-9]{4}[A-Z]{1,2}[0-9A-Z()_.\-]{1,20}$/;
 
 const server = owinSerwer(globalThis.__LEX_MCP_WSPOLNY ?? new McpServer({ name: "eurlex-connector", version: "1.1.0" }));
@@ -151,8 +151,11 @@ export async function zapytajSparql(query, ms = 40000) {
 export async function najnowszaKonsolidacja(celex) {
   if (!CELEX_RE.test(celex) || !/^3/.test(celex)) return null;
   const rows = await zapytajSparql(`PREFIX cdm: <http://publications.europa.eu/ontology/cdm#> PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
-SELECT ?cx WHERE { ?w cdm:resource_legal_id_celex "${celex}"^^xsd:string . ?c cdm:act_consolidated_consolidates_resource_legal ?w ; cdm:resource_legal_id_celex ?cx . } ORDER BY DESC(?cx) LIMIT 1`);
-  const cx = rows[0]?.cx?.value;
+SELECT ?cx WHERE { ?w cdm:resource_legal_id_celex "${celex}"^^xsd:string . ?c cdm:act_consolidated_consolidates_resource_legal ?w ; cdm:resource_legal_id_celex ?cx . } ORDER BY DESC(?cx) LIMIT 50`);
+  // Wersje z PRZYSZŁĄ datą „stan na” (CRR 02013R0575-20270101) stoją na liście obok obowiązującej:
+  // bierzemy najnowszą z datą <= dziś (jamarpl21/prawo-pl-eli, eurlex api.md).
+  const dzis = new Date().toISOString().slice(0, 10).replace(/-/g, "");
+  const cx = rows.map((r) => r.cx?.value).find((v) => { const d = /-(\d{8})$/.exec(v ?? "")?.[1]; return d && d <= dzis; });
   const m = /-(\d{4})(\d{2})(\d{2})$/.exec(cx ?? "");
   return cx ? { celex: cx, data: m ? `${m[1]}-${m[2]}-${m[3]}` : null, tekst_url_cellar: `${CELLAR_TEXT_URL}${cx}` } : null;
 }
@@ -341,7 +344,15 @@ async function pobierzTekstCellar(celex) {
   let ostatni;
   for (let proba = 1; proba <= 3; proba++) {
     try {
-      const r = await fetch(url, { headers: { Accept: "application/xhtml+xml", "Accept-Language": "pol" }, redirect: "follow", signal: sygnal(60000) });
+      // Cellar odpowiada 303 z „Location: http://…” także na https — każdy skok podnosimy do HTTPS.
+      // Starsze akty (31995L0046) mają tylko manifestację html: samo xhtml daje 404.
+      let r, adres = url;
+      for (let skok = 0; skok < 6; skok++) {
+        r = await fetch(adres.replace(/^http:\/\//, "https://"), { headers: { Accept: "application/xhtml+xml, text/html;q=0.9", "Accept-Language": "pol" }, redirect: "manual", signal: sygnal(60000) });
+        const loc = r.headers.get("location");
+        if (r.status < 300 || r.status >= 400 || !loc) break;
+        adres = new URL(loc, adres).toString();
+      }
       if (r.status >= 500 && proba < 3) { ostatni = new Error(`Cellar HTTP ${r.status} (${(await r.text()).slice(0, 120)})`); await new Promise((ok) => setTimeout(ok, 1500 * proba)); continue; }
       if (!r.ok) throw Object.assign(new Error(`Cellar HTTP ${r.status}`), { http: r.status });
       return { url, html: await r.text() };
