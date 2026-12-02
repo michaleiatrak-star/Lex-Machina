@@ -2616,7 +2616,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | UKZN — o Krajowym Zasobie Nieruchomości | Dz.U. 2026 poz. 1299 t.j. | DR-09 | nagłówek modułu |
 | UL — o lasach | Dz.U. 2026 poz. 663 t.j. | DR-09 | nagłówek modułu |
 | ULicDR — o licencji doradcy restrukturyzacyjnego | Dz.U. 2022 poz. 1007 t.j. | DR-02 | nagłówek modułu |
-| UMFW — o promowaniu wytwarzania energii elektrycznej w morskich farmach wiatrowych | Dz.U. 2025 poz. 498 t.j.; zm. po t.j.: 2025/1535 od 2025-11-27, 2026/516 od 2026-04-30 | DR-09 | nagłówek modułu |
+| UMFW — o promowaniu wytwarzania energii elektrycznej w morskich farmach wiatrowych | Dz.U. 2026 poz. 1557 t.j. | DR-09 | nagłówek modułu |
 | UML — o medycynie laboratoryjnej | Dz.U. 2025 poz. 1295 t.j. | DR-10 | nagłówek modułu |
 | UMPS — o wykonywaniu mandatu posła i senatora | Dz.U. 2026 poz. 1282 t.j. | DR-01 | nagłówek modułu |
 | UNDFP — o odpowiedzialności za naruszenie dyscypliny finansów publicznych | Dz.U. 2025 poz. 1484 t.j. | DR-07 | nagłówek modułu |

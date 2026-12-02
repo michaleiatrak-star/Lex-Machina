@@ -13,7 +13,7 @@
 **Akt:** PrLot (Prawo lotnicze) — t.j. Dz.U. 2026 poz. 1407.
 **Akt:** KM (Kodeks morski) — t.j. Dz.U. 2023 poz. 1309 (zm. po t.j.: 2026/1004 od 2026-08-27 — art. 37, 37a).
 **Akt:** UOM (ustawa o obszarach morskich RP i administracji morskiej) — t.j. Dz.U. 2026 poz. 1305.
-**Akt:** UMFW (ustawa o promowaniu wytwarzania energii elektrycznej w morskich farmach wiatrowych) — t.j. Dz.U. 2025 poz. 498 (zm. po t.j.: 2025/1535 od 2025-11-27 — art. 3, 3a, 4, 5, 6, 6a, 9, 10, 11, 15, 18, 20, 24, 26, 27, 29, 30, 31, 31a, 32; 2026/516 od 2026-04-30 — art. 6a, 52, 107).
+**Akt:** UMFW (ustawa o promowaniu wytwarzania energii elektrycznej w morskich farmach wiatrowych) — t.j. Dz.U. 2026 poz. 1557 (obwieszczenie z 3.11.2026; obejmuje zmiany 2025/1535 i 2026/516; bez zmian po t.j., ELI 2026-12-02).
 **Akt:** KC (Kodeks cywilny) — t.j. Dz.U. 2026 poz. 795.
 **Akt:** KPA (Kodeks postępowania administracyjnego) — t.j. Dz.U. 2025 poz. 1691.
 **Akt:** KK (Kodeks karny) — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j.: 2026/1466 [OD 2026-11-21: 2026/1466] — art. 42, 84).
@@ -22,7 +22,7 @@
 > ⛔ Moduł obejmuje **ustawę z 21.03.1991** (UOM) — status prawny obszarów morskich, pozwolenia lokalizacyjne
 > (sztuczne wyspy, konstrukcje, MFW, kable/rurociągi), badania, morskie planowanie przestrzenne, organy
 > administracji morskiej i sankcje. **Nie** obejmuje: ustawy o promowaniu wytwarzania energii elektrycznej
-> w morskich farmach wiatrowych (Dz.U. 2025 poz. 498 ze zm. — aukcje, CfD, koncesje), ustawy o bezpieczeństwie
+> w morskich farmach wiatrowych (t.j. Dz.U. 2026 poz. 1557 — aukcje, CfD, koncesje), ustawy o bezpieczeństwie
 > morskim, Kodeksu morskiego, ustawy o portach i przystaniach morskich, Prawa wodnego.
 
 ## ⛔ ŹRÓDŁO I STATUS WERYFIKACJI
