@@ -1,0 +1,603 @@
+{
+ "_opis": "Dane kalkulatorów shared/tools/kalkulatory.py. Każda pozycja ma źródło urzędowe. Aktualizacja: python3 kalkulatory.py --aktualizuj-dane (NBP, ELI). Sprawdzono 2026-12-02.",
+ "stopa_referencyjna_nbp": {
+  "zrodlo": "NBP, archiwum podstawowych stóp procentowych: https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml (pozycja id=ref, obowiazuje_od), pobrane 2026-12-02",
+  "zmiany": [
+   {
+    "od": "2014-10-09",
+    "stopa": 2.0
+   },
+   {
+    "od": "2015-03-05",
+    "stopa": 1.5
+   },
+   {
+    "od": "2020-03-18",
+    "stopa": 1.0
+   },
+   {
+    "od": "2020-04-09",
+    "stopa": 0.5
+   },
+   {
+    "od": "2020-05-29",
+    "stopa": 0.1
+   },
+   {
+    "od": "2021-10-07",
+    "stopa": 0.5
+   },
+   {
+    "od": "2021-11-04",
+    "stopa": 1.25
+   },
+   {
+    "od": "2021-12-09",
+    "stopa": 1.75
+   },
+   {
+    "od": "2022-01-05",
+    "stopa": 2.25
+   },
+   {
+    "od": "2022-02-09",
+    "stopa": 2.75
+   },
+   {
+    "od": "2022-03-09",
+    "stopa": 3.5
+   },
+   {
+    "od": "2022-04-07",
+    "stopa": 4.5
+   },
+   {
+    "od": "2022-05-06",
+    "stopa": 5.25
+   },
+   {
+    "od": "2022-06-09",
+    "stopa": 6.0
+   },
+   {
+    "od": "2022-07-08",
+    "stopa": 6.5
+   },
+   {
+    "od": "2022-09-08",
+    "stopa": 6.75
+   },
+   {
+    "od": "2023-09-07",
+    "stopa": 6.0
+   },
+   {
+    "od": "2023-10-05",
+    "stopa": 5.75
+   },
+   {
+    "od": "2025-05-08",
+    "stopa": 5.25
+   },
+   {
+    "od": "2025-07-03",
+    "stopa": 5.0
+   },
+   {
+    "od": "2025-09-04",
+    "stopa": 4.75
+   },
+   {
+    "od": "2025-10-09",
+    "stopa": 4.5
+   },
+   {
+    "od": "2025-11-06",
+    "stopa": 4.25
+   },
+   {
+    "od": "2025-12-04",
+    "stopa": 4.0
+   },
+   {
+    "od": "2026-03-05",
+    "stopa": 3.75
+   }
+  ]
+ },
+ "marze": {
+  "ustawowe": {
+   "pp": 3.5,
+   "podstawa": "art. 359 § 2 KC (t.j. Dz.U. 2026 poz. 795)",
+   "od": "2016-01-01"
+  },
+  "za_opoznienie": {
+   "pp": 5.5,
+   "podstawa": "art. 481 § 2 KC (t.j. Dz.U. 2026 poz. 795)",
+   "od": "2016-01-01"
+  },
+  "maksymalne": {
+   "mnoznik": 2,
+   "wzgledem": "ustawowe",
+   "podstawa": "art. 359 § 2[1] KC"
+  },
+  "maksymalne_za_opoznienie": {
+   "mnoznik": 2,
+   "wzgledem": "za_opoznienie",
+   "podstawa": "art. 481 § 2[1] KC"
+  }
+ },
+ "obwieszczenia_ms": {
+  "zrodlo": "Obwieszczenia Ministra Sprawiedliwości w Monitorze Polskim (deklaratoryjne, art. 359 § 4 KC); zgodność ze stopą NBP + marża sprawdzona 2026-12-02 dla wszystkich pozycji",
+  "pozycje": [
+   {
+    "mp": "MP/2016/47",
+    "rodzaj": "opoznienie",
+    "od": "2016-01-01",
+    "stopa": 7.0
+   },
+   {
+    "mp": "MP/2016/46",
+    "rodzaj": "ustawowe",
+    "od": "2016-01-01",
+    "stopa": 5.0
+   },
+   {
+    "mp": "MP/2020/627",
+    "rodzaj": "opoznienie",
+    "od": "2020-05-29",
+    "stopa": 5.6
+   },
+   {
+    "mp": "MP/2020/626",
+    "rodzaj": "ustawowe",
+    "od": "2020-05-29",
+    "stopa": 3.6
+   },
+   {
+    "mp": "MP/2021/953",
+    "rodzaj": "opoznienie",
+    "od": "2021-10-07",
+    "stopa": 6.0
+   },
+   {
+    "mp": "MP/2021/952",
+    "rodzaj": "ustawowe",
+    "od": "2021-10-07",
+    "stopa": 4.0
+   },
+   {
+    "mp": "MP/2021/1097",
+    "rodzaj": "opoznienie",
+    "od": "2021-11-04",
+    "stopa": 6.75
+   },
+   {
+    "mp": "MP/2021/1096",
+    "rodzaj": "ustawowe",
+    "od": "2021-11-04",
+    "stopa": 4.75
+   },
+   {
+    "mp": "MP/2021/1202",
+    "rodzaj": "opoznienie",
+    "od": "2021-12-09",
+    "stopa": 7.25
+   },
+   {
+    "mp": "MP/2021/1201",
+    "rodzaj": "ustawowe",
+    "od": "2021-12-09",
+    "stopa": 5.25
+   },
+   {
+    "mp": "MP/2022/110",
+    "rodzaj": "ustawowe",
+    "od": "2022-01-05",
+    "stopa": 5.75
+   },
+   {
+    "mp": "MP/2022/109",
+    "rodzaj": "opoznienie",
+    "od": "2022-01-05",
+    "stopa": 7.75
+   },
+   {
+    "mp": "MP/2022/286",
+    "rodzaj": "ustawowe",
+    "od": "2022-02-09",
+    "stopa": 6.25
+   },
+   {
+    "mp": "MP/2022/285",
+    "rodzaj": "opoznienie",
+    "od": "2022-02-09",
+    "stopa": 8.25
+   },
+   {
+    "mp": "MP/2022/375",
+    "rodzaj": "opoznienie",
+    "od": "2022-03-09",
+    "stopa": 9.0
+   },
+   {
+    "mp": "MP/2022/374",
+    "rodzaj": "ustawowe",
+    "od": "2022-03-09",
+    "stopa": 7.0
+   },
+   {
+    "mp": "MP/2022/483",
+    "rodzaj": "ustawowe",
+    "od": "2022-04-07",
+    "stopa": 8.0
+   },
+   {
+    "mp": "MP/2022/482",
+    "rodzaj": "opoznienie",
+    "od": "2022-04-07",
+    "stopa": 10.0
+   },
+   {
+    "mp": "MP/2022/587",
+    "rodzaj": "ustawowe",
+    "od": "2022-05-06",
+    "stopa": 8.75
+   },
+   {
+    "mp": "MP/2022/586",
+    "rodzaj": "opoznienie",
+    "od": "2022-05-06",
+    "stopa": 10.75
+   },
+   {
+    "mp": "MP/2022/674",
+    "rodzaj": "ustawowe",
+    "od": "2022-06-09",
+    "stopa": 9.5
+   },
+   {
+    "mp": "MP/2022/673",
+    "rodzaj": "opoznienie",
+    "od": "2022-06-09",
+    "stopa": 11.5
+   },
+   {
+    "mp": "MP/2022/711",
+    "rodzaj": "ustawowe",
+    "od": "2022-07-08",
+    "stopa": 10.0
+   },
+   {
+    "mp": "MP/2022/710",
+    "rodzaj": "opoznienie",
+    "od": "2022-07-08",
+    "stopa": 12.0
+   },
+   {
+    "mp": "MP/2022/942",
+    "rodzaj": "ustawowe",
+    "od": "2022-09-08",
+    "stopa": 10.25
+   },
+   {
+    "mp": "MP/2023/1061",
+    "rodzaj": "opoznienie",
+    "od": "2023-09-07",
+    "stopa": 11.5
+   },
+   {
+    "mp": "MP/2023/1060",
+    "rodzaj": "ustawowe",
+    "od": "2023-09-07",
+    "stopa": 9.5
+   },
+   {
+    "mp": "MP/2023/1123",
+    "rodzaj": "opoznienie",
+    "od": "2023-10-05",
+    "stopa": 11.25
+   },
+   {
+    "mp": "MP/2023/1122",
+    "rodzaj": "ustawowe",
+    "od": "2023-10-05",
+    "stopa": 9.25
+   },
+   {
+    "mp": "MP/2025/540",
+    "rodzaj": "opoznienie",
+    "od": "2025-05-08",
+    "stopa": 10.75
+   },
+   {
+    "mp": "MP/2025/539",
+    "rodzaj": "ustawowe",
+    "od": "2025-05-08",
+    "stopa": 8.75
+   },
+   {
+    "mp": "MP/2025/685",
+    "rodzaj": "opoznienie",
+    "od": "2025-07-03",
+    "stopa": 10.5
+   },
+   {
+    "mp": "MP/2025/684",
+    "rodzaj": "ustawowe",
+    "od": "2025-07-03",
+    "stopa": 8.5
+   },
+   {
+    "mp": "MP/2025/1015",
+    "rodzaj": "opoznienie",
+    "od": "2025-09-04",
+    "stopa": 10.25
+   },
+   {
+    "mp": "MP/2025/1014",
+    "rodzaj": "ustawowe",
+    "od": "2025-09-04",
+    "stopa": 8.25
+   },
+   {
+    "mp": "MP/2025/1136",
+    "rodzaj": "opoznienie",
+    "od": "2025-10-09",
+    "stopa": 10.0
+   },
+   {
+    "mp": "MP/2025/1135",
+    "rodzaj": "ustawowe",
+    "od": "2025-10-09",
+    "stopa": 8.0
+   },
+   {
+    "mp": "MP/2025/1192",
+    "rodzaj": "opoznienie",
+    "od": "2025-11-06",
+    "stopa": 9.75
+   },
+   {
+    "mp": "MP/2025/1191",
+    "rodzaj": "ustawowe",
+    "od": "2025-11-06",
+    "stopa": 7.75
+   },
+   {
+    "mp": "MP/2025/1296",
+    "rodzaj": "ustawowe",
+    "od": "2025-12-04",
+    "stopa": 7.5
+   },
+   {
+    "mp": "MP/2025/1308",
+    "rodzaj": "opoznienie",
+    "od": "2025-12-04",
+    "stopa": 9.5
+   },
+   {
+    "mp": "MP/2026/368",
+    "rodzaj": "ustawowe",
+    "od": "2026-03-05",
+    "stopa": 7.25
+   },
+   {
+    "mp": "MP/2026/367",
+    "rodzaj": "opoznienie",
+    "od": "2026-03-05",
+    "stopa": 9.25
+   },
+   {
+    "mp": "MP/2022/943",
+    "rodzaj": "opoznienie",
+    "od": "2022-09-08",
+    "stopa": 12.25
+   }
+  ]
+ },
+ "handlowe": {
+  "podstawa": "art. 4 pkt 3 ustawy o przeciwdziałaniu nadmiernym opóźnieniom w transakcjach handlowych (t.j. Dz.U. 2023 poz. 1790); wysokość na półrocze ogłaszana w M.P. (art. 11c)",
+  "polrocza": [
+   {
+    "od": "2016-01-01",
+    "stopa": 9.5,
+    "stopa_podmiot_leczniczy": null,
+    "mp": "MP/2016/43"
+   },
+   {
+    "od": "2016-07-01",
+    "stopa": 9.5,
+    "stopa_podmiot_leczniczy": null,
+    "mp": "MP/2016/601"
+   },
+   {
+    "od": "2017-01-01",
+    "stopa": 9.5,
+    "stopa_podmiot_leczniczy": null,
+    "mp": "MP/2017/10"
+   },
+   {
+    "od": "2017-07-01",
+    "stopa": 9.5,
+    "stopa_podmiot_leczniczy": null,
+    "mp": "MP/2017/686"
+   },
+   {
+    "od": "2018-01-01",
+    "stopa": 9.5,
+    "stopa_podmiot_leczniczy": null,
+    "mp": "MP/2018/139"
+   },
+   {
+    "od": "2018-07-01",
+    "stopa": 9.5,
+    "stopa_podmiot_leczniczy": null,
+    "mp": "MP/2018/671"
+   },
+   {
+    "od": "2019-01-01",
+    "stopa": 9.5,
+    "stopa_podmiot_leczniczy": null,
+    "mp": "MP/2019/42"
+   },
+   {
+    "od": "2019-07-01",
+    "stopa": 9.5,
+    "stopa_podmiot_leczniczy": null,
+    "mp": "MP/2019/671"
+   },
+   {
+    "od": "2020-01-01",
+    "stopa": 11.5,
+    "stopa_podmiot_leczniczy": 9.5,
+    "mp": "MP/2020/2"
+   },
+   {
+    "od": "2020-07-01",
+    "stopa": 10.1,
+    "stopa_podmiot_leczniczy": 8.1,
+    "mp": "MP/2020/610"
+   },
+   {
+    "od": "2021-01-01",
+    "stopa": 10.1,
+    "stopa_podmiot_leczniczy": 8.1,
+    "mp": "MP/2020/1212"
+   },
+   {
+    "od": "2021-07-01",
+    "stopa": 10.1,
+    "stopa_podmiot_leczniczy": 8.1,
+    "mp": "MP/2021/591"
+   },
+   {
+    "od": "2022-01-01",
+    "stopa": 11.75,
+    "stopa_podmiot_leczniczy": 9.75,
+    "mp": "MP/2022/8"
+   },
+   {
+    "od": "2022-07-01",
+    "stopa": 16.0,
+    "stopa_podmiot_leczniczy": 14.0,
+    "mp": "MP/2022/636"
+   },
+   {
+    "od": "2023-01-01",
+    "stopa": 16.75,
+    "stopa_podmiot_leczniczy": 14.75,
+    "mp": "MP/2022/1263"
+   },
+   {
+    "od": "2023-07-01",
+    "stopa": 16.75,
+    "stopa_podmiot_leczniczy": 14.75,
+    "mp": "MP/2023/626"
+   },
+   {
+    "od": "2024-01-01",
+    "stopa": 15.75,
+    "stopa_podmiot_leczniczy": 13.75,
+    "mp": "MP/2023/1465"
+   },
+   {
+    "od": "2024-07-01",
+    "stopa": 15.75,
+    "stopa_podmiot_leczniczy": 13.75,
+    "mp": "MP/2024/546"
+   },
+   {
+    "od": "2025-01-01",
+    "stopa": 15.75,
+    "stopa_podmiot_leczniczy": 13.75,
+    "mp": "MP/2024/1106"
+   },
+   {
+    "od": "2025-07-01",
+    "stopa": 15.25,
+    "stopa_podmiot_leczniczy": 13.25,
+    "mp": "MP/2025/602"
+   },
+   {
+    "od": "2026-01-01",
+    "stopa": 14.0,
+    "stopa_podmiot_leczniczy": 12.0,
+    "mp": "MP/2025/1257"
+   },
+   {
+    "od": "2026-07-01",
+    "stopa": 13.75,
+    "stopa_podmiot_leczniczy": 11.75,
+    "mp": "MP/2026/642"
+   }
+  ]
+ },
+ "dni_wolne": {
+  "podstawa": "art. 1 ustawy z dnia 18 stycznia 1951 r. o dniach wolnych od pracy (t.j. Dz.U. 2025 poz. 296)",
+  "historia": [
+   {
+    "swieto": "6 stycznia (Trzech Króli)",
+    "od": "2011-01-01",
+    "akt": "Dz.U. 2010 nr 224 poz. 1459 (ELI DU/2010/1459)"
+   },
+   {
+    "swieto": "24 grudnia (Wigilia)",
+    "od": "2025-02-01",
+    "akt": "Dz.U. 2024 poz. 1965 (ELI DU/2024/1965)"
+   },
+   {
+    "swieto": "3 maja; zniesienie 22 lipca",
+    "od": "1990-04-28",
+    "akt": "Dz.U. 1990 nr 28 poz. 159 i 160"
+   }
+  ],
+  "art_1a": "Art. 1a (Dz.U. 2020 poz. 695): w stanie zagrożenia epidemicznego lub epidemii dodatkowy dzień wolny może ustalić Prezes Rady Ministrów w rozporządzeniu; taki dzień podaje się w parametrze dni_wolne_dodatkowe",
+  "obslugiwane_od": "1990-04-28"
+ },
+ "oplata_sadowa": {
+  "podstawa": "art. 13 ust. 1 i 2, art. 18, art. 19 ustawy o kosztach sądowych w sprawach cywilnych (t.j. Dz.U. 2025 poz. 1228)",
+  "progi": [
+   [
+    500,
+    30
+   ],
+   [
+    1500,
+    100
+   ],
+   [
+    4000,
+    200
+   ],
+   [
+    7500,
+    400
+   ],
+   [
+    10000,
+    500
+   ],
+   [
+    15000,
+    750
+   ],
+   [
+    20000,
+    1000
+   ]
+  ],
+  "stosunkowa_procent": 5,
+  "maksimum": [
+   {
+    "do_pism_wniesionych_przed": "2025-09-23",
+    "kwota": 200000
+   },
+   {
+    "od": "2025-09-23",
+    "kwota": 100000,
+    "akt": "Dz.U. 2025 poz. 1157 (art. 1 pkt 1; art. 2: pisma wniesione wcześniej po staremu)"
+   }
+  ]
+ }
+}

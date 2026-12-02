@@ -3,6 +3,8 @@
 Plik wczytywany **wyłącznie gdy sprawa wymaga obliczeń.**
 Zawiera: kalkulator terminów, zachowku, nadgodzin, emerytury.
 
+⛔ Terminy, odsetki, wynagrodzenie, alimenty, opłata sądowa, przedawnienie i zachowek liczy `shared/tools/kalkulatory.py` (opis: `shared/MOD-KALKULATORY.md`): przesuwa koniec terminu z soboty i dnia wolnego według stanu na dany rok (6.01 od 2011, Wigilia od 2025, art. 1a), stopy odsetek bierze z obwieszczeń w M.P. Poniższe karty to ściąga podstaw prawnych; daty i kwoty podawaj z wyniku narzędzia, nie z ręcznego dodawania dni.
+
 ---
 
 ## KALKULATOR TERMINÓW
