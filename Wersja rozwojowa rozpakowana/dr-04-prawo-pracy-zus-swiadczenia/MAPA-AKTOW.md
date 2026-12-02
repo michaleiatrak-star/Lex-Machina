@@ -51,6 +51,17 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | Umowa RP–Japonia o zabezpieczeniu społecznym (Tokio 15.04.2026) | ustawa ratyfikacyjna **Dz.U. 2026 poz. 1326** (ogł. 13.10.2026, w mocy 28.10.2026) ✅ [VER: ELI DU/2026/1326 text.pdf, RZĄD 1, 2026-10-20]; tekst Umowy — druk sejmowy nr 2810 (X kadencja) ✅ [VER: druk sejmowy nr 2810, tekst Umowy, RZĄD 1, 2026-10-20]; ⛔ Umowa nieogłoszona w Dz.U. i nieobowiązująca — wchodzi w życie 1. dnia 3. miesiąca po otrzymaniu późniejszej noty (art. 31) | `mod-umowa-PL-Japonia-zabezpieczenie-spoleczne` | ✅ NOWY 2026-10-20; temporal gate — przed zastosowaniem sprawdź w ELI ogłoszenie Umowy i oświadczenie rządowe |
 | KPA — sprawy administracyjne świadczeń | Dz.U. 2025 poz. 1691 t.j. ze zm. | DR-05 `mod-KPA-current-state-COV.md` + `mod-KPA-postepowanie-administracyjne` | 🔗 routing DR-05 |
 
+### Akty spoza map — uzupełnienie (plan P1, ELI 2026-12-02)
+
+| Akt / zakres | Bieżąca podstawa | Moduł / routing | Status runtime |
+|---|---|---|---|
+| Uczestnictwo pracowników w spółce po transgranicznym przekształceniu, połączeniu lub podziale | Dz.U. 2023 poz. 1784 (akt pierwotny, w życie 15.09.2023) ✅ [VER] ELI 2026-12-02 | `mod-ustawa-uczestnictwo-pracownikow-spolka-transgraniczna` | 🟢 B; fresh gate |
+| Asystencja osobista osób z niepełnosprawnościami | Dz.U. 2026 poz. 1556 (akt pierwotny, w życie 10.12.2026, etapy z art. 133) ✅ [VER] ELI 2026-12-02 | `mod-ustawa-asystencja-osobista` | 🟢 B; fresh gate (etapy wejścia w życie) |
+| Osoby starsze, koordynacja opieki długoterminowej, bon senioralny | Dz.U. 2026 poz. 986 (akt pierwotny, w życie 7.08.2026); program: Dz.U. 2026 poz. 1277 ✅ [VER] ELI 2026-12-02 | `mod-ustawa-osoby-starsze-opieka-dlugoterminowa-bon-senioralny` | 🟢 B; fresh gate (kryterium dochodowe — M.P.) |
+| Kasy zapomogowo-pożyczkowe (KZP) | Dz.U. 2021 poz. 1666 (akt pierwotny, bez zmian) ✅ [VER] ELI 2026-12-02 | `mod-ustawa-kasy-zapomogowo-pozyczkowe` | 🟢 B |
+| Sądy pracy i ubezpieczeń społecznych — ustawa z 1985 r. (historyczna) | Dz.U. 1985 poz. 85 (akt pierwotny; 8 nowelizacji do 2003 r.) ✅ [VER] ELI 2026-12-02 | `mod-ustawa-sady-pracy-1985-historyczna` | 🟡 historyczna; wykładnia odesłań |
+
+
 ## Reguły runtime
 
 - każdy fizyczny moduł DR-04 pozostaje jawnie rejestrowany w tej mapie zgodnie z `check_rejestracja_modulow.py`;

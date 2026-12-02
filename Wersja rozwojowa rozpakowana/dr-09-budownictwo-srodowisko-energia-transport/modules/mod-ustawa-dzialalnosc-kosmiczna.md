@@ -1,0 +1,49 @@
+---
+module: ustawa-dzialalnosc-kosmiczna
+version: "1.0"
+verified_on: "2026-12-02"
+coverage: "B — cała ustawa (rozdziały 1–10)"
+source_policy: "RZĄD 1 only"
+---
+
+# Działalność kosmiczna
+
+**Akt:** ustawa o działalności kosmicznej — Dz.U. 2026 poz. 465 (akt pierwotny, bez t.j.; w życie 18.04.2026; bez zmian, ELI 2026-12-02).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z tekstem ELI DU/2026/465 (2026-12-02).
+
+## 1. Zakres
+
+- Działalność kosmiczna: wyniesienie lub próba wyniesienia, eksploatacja, kontrolowanie i usuwanie (w tym deorbitacja) obiektu kosmicznego (art. 8 ust. 1); poza zakresem — krótkofalarstwo (służba radiokomunikacyjna amatorska, ust. 2).
+- Zasady wykonywania: bez zagrożenia dla bezpieczeństwa i obronności, minimum ryzyka dla życia, zdrowia i mienia, zrównoważone wykorzystanie przestrzeni kosmicznej (art. 9).
+- Nie stosuje się do obiektów wyniesionych przed wejściem w życie (art. 70); wpis istniejących do Rejestru z urzędu w 6 miesięcy (art. 71).
+
+## 2. Zezwolenie (rozdział 2)
+
+- Podmioty uprawnione (art. 10); organ: Prezes Polskiej Agencji Kosmicznej, decyzja na czas określony (art. 11); wniosek (art. 12); opinie m.in. MON (art. 14); termin rozpatrzenia 6 miesięcy (art. 16); treść zezwolenia (art. 17).
+- Odmowa (art. 18), zmiany (art. 19), cofnięcie (art. 20–21), przeniesienie na inny podmiot, także zagraniczny (art. 22–24).
+- Opłata od wniosku — 150% przeciętnego wynagrodzenia (art. 25–26).
+
+## 3. Odpowiedzialność cywilna i ubezpieczenie
+
+| Szkoda | Zasada | Przepis |
+|---|---|---|
+| Ogólnie | operator i podmiot działający bez zezwolenia; solidarnie z podmiotem współpracującym | art. 27 |
+| Na powierzchni Ziemi i statkowi powietrznemu w locie | niezależnie od winy, także przy sile wyższej; nie można wyłączyć ani ograniczyć | art. 28 |
+| W innym miejscu / inne szkody | zasady ogólne | art. 29 |
+| Ubezpieczenie OC operatora | obowiązkowe, poza ustawą o ubezpieczeniach obowiązkowych | art. 31 i nast. |
+
+## 4. Kontrola, rejestr, zdarzenia, śmieci kosmiczne
+
+- Kontrola — Prezes Agencji (rozdział 5, art. 35 i nast.).
+- Krajowy Rejestr Obiektów Kosmicznych prowadzony przez Prezesa Agencji (art. 44 i nast.); informacja dla Sekretarza Generalnego ONZ (art. 68).
+- Komisja do spraw badania nieprzewidzianych zdarzeń (rozdział 7, art. 52 i nast.).
+- Znalezienie rzeczy podejrzanej o bycie śmieciem kosmicznym — rozdział 8.
+
+## 5. Sankcje
+
+- Działalność bez zezwolenia — kara pieniężna do 500-krotności przeciętnego wynagrodzenia (art. 61); naruszenia operatora (art. 62); nakłada Prezes Agencji (art. 63); odpowiednio dział IVa KPA (art. 64); wyłączenia dla jednostek z art. 65.
+- Utrudnianie pracy Komisji — przepis karny (art. 66).
+
+## 6. Powiązania
+
+Prawo lotnicze i telekomunikacja (częstotliwości) — moduły DR-09/DR-11; obronność — DR-13; prawo międzynarodowe przestrzeni kosmicznej — DR-14.

@@ -102,6 +102,18 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | Cudzoziemcy — routing gospodarczy/cywilny | Dz.U. 2025 poz. 1079 t.j. ze zm. | `mod-ustawa-cudzoziemcy` | 🔗 routing DR-05 |
 | Ustawa frankowa 2026 — procedura | Dz.U. 2026 poz. 985 | `mod-ustawa-frankowa-2026-procedura.md` | ✅ aktywny; fresh gate |
 
+### Akty spoza map — uzupełnienie (plan P1, ELI 2026-12-02)
+
+| Akt / zakres | Bieżąca podstawa | Moduł / routing | Status runtime |
+|---|---|---|---|
+| Anty-SLAPP — ochrona uczestników debaty publicznej w postępowaniu cywilnym | Dz.U. 2026 poz. 830 (akt pierwotny, w życie 8.07.2026) ✅ [VER] ELI 2026-12-02 | `mod-ustawa-anty-SLAPP-debata-publiczna` | 🟢 B; fresh gate |
+| Ogólne bezpieczeństwo produktów (GPSR) — nadzór, kontrola IH, kary | Dz.U. 2025 poz. 1826 (akt pierwotny, w życie 3.01.2026; uchyliła ustawę z 2003 r.) ✅ [VER] ELI 2026-12-02 | `mod-ustawa-ogolne-bezpieczenstwo-produktow` | 🟢 B; fresh gate |
+| Renta z UFG po wyczerpaniu sumy gwarancyjnej (umowy OC sprzed 2006 r.) | Dz.U. 2019 poz. 1631 (akt pierwotny, bez zmian) ✅ [VER] ELI 2026-12-02 | `mod-ustawa-renta-UFG-wyczerpanie-sumy-gwarancyjnej` | 🟢 FULL |
+| Zwrot korzyści uzyskanych niesłusznie kosztem Skarbu Państwa (1990) — historyczna | Dz.U. 1990 poz. 255 (akt pierwotny; termin z art. 2 upłynął 23.07.1991) ✅ [VER] ELI 2026-12-02 | `mod-ustawa-zwrot-korzysci-Skarb-Panstwa-1990` | 🟡 historyczna; brak nowych roszczeń |
+| Podmioty obsługujące kredyty i nabywcy kredytów (NPL) | Dz.U. 2025 poz. 146 (akt pierwotny, w życie 19.02.2025) ✅ [VER] ELI 2026-12-02 | `mod-ustawa-podmioty-obslugujace-kredyty-nabywcy` | 🟢 B; fresh gate |
+| OIPE / PEPP — ogólnoeuropejski indywidualny produkt emerytalny | Dz.U. 2023 poz. 1843 (akt pierwotny); zm. 2026/1206 [OD 2027-01-11: 2026/1206] (art. 39 — art. 9) ✅ [VER] ELI 2026-12-02 | `mod-ustawa-OIPE-PEPP` | 🟢 B; fresh gate |
+
+
 ## Reguły runtime
 
 - każdy fizyczny moduł DR-02 pozostaje jawnie rejestrowany w tej mapie zgodnie z `check_rejestracja_modulow.py`;

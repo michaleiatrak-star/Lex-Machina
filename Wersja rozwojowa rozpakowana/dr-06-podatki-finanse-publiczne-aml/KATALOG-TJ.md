@@ -2,7 +2,7 @@
 
 <!-- mapy_tj:start -->
 
-## Obowiązujące teksty jednolite — DR-06 (242)
+## Obowiązujące teksty jednolite — DR-06 (245)
 
 Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite z ELI przypisane do tej dziedziny (nagłówki **Akt:** modułów oraz katalog ELI), w konwencji modułów. Indeks core-law (RAG) czyta ten plik; routing modułów — tylko MAPA-AKTOW. Brzmienie przepisu zawsze z ELI.
 
@@ -64,6 +64,8 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | PPSA — Prawo o postępowaniu przed sądami administracyjnymi | Dz.U. 2026 poz. 143 t.j.; zm. po t.j.: 2025/1882 od 2026-03-01, 2026/846 od 2026-06-26, 2023/1860 [OD 2029-10-01: 2023/1860] | mod-KPA-current-state-COV, mod-KPA-decyzja-i-odwolanie, mod-KPA-mechanizmy-w-toku-sprawy, mod-KPA-postepowanie-administracyjne, mod-KPA-tryby-nadzwyczajne-i-strategia, mod-PPSA-orzeczenia-sadowe-rozdzial-10, mod-PPSA-posiedzenia-sadowe-rozdzial-7, mod-PPSA-terminy-kasacja-prawo-pomocy, mod-PPSA-uzupelnienie-pokrycia-2026, mod-UDIP-dostep-informacji-publicznej, mod-UPEA-egzekucja-administracyjna, mod-ustawa-RPD, mod-ustawa-SKO, mod-ustawa-cudzoziemcy, mod-ustawa-dostepnosc-niepelnosprawni, mod-ustawa-petycje, mod-ustawa-skargi-przewleklosc-dostep-sadu, mod-ustawa-wojewoda-administracja-rzadowa, mod-KAS-kontrola-celno-skarbowa, mod-JST-ustroj-samorzad-gminny-powiatowy-wojewodztwa, mod-kontrola-administracji-inspekcje, mod-skargi-na-prawo-miejscowe-WSA-NSA, mod-ustawa-samorzad-wojewodztwa, mod-UODO-postepowanie-ochrona-danych, mod-KSCU-koszty-sadowe-i-pomoc-prawna, mod-PrProkuratura-organy-ochrony-prawa, mod-ustawa-adwokatura, mod-ustawa-odpowiedzialnosc-dyscyplinarna-zawodow, mod-ustawa-radcowie-prawni, mod-ustawa-regulatorzy-UOKiK-URE-UKE-KNF, mod-ustawa-rzecznicy-patentowi-zawod | nagłówek modułu |
 | Prawo bankowe | Dz.U. 2026 poz. 38 t.j.; zm. po t.j.: 2026/331 od 2026-03-28, 2026/340 od 2026-03-31, 2026/1206 od 2026-09-29, 2026/846 od 2026-10-01, 2026/176 [OD 2027-02-18: 2026/176], 2026/644 [OD 2030-01-10: 2026/644] | — | tytuł (heurystyka) |
 | Prawo celne | Dz.U. 2024 poz. 1373 t.j. | — | tytuł (heurystyka) |
+| Rozporządzenie Ministra Finansów i Gospodarki — w sprawie szczegółowego zakresu danych zawartych w informacji o opodatkowaniu wyrównawczym | Dz.U. 2026 poz. 571 (akt pierwotny, bez t.j.) | mod-ustawa-podatek-wyrownawczy-Filar-2 | nagłówek modułu |
+| Rozporządzenie Ministra Finansów i Gospodarki — w sprawie szczegółowego zakresu danych zawartych w informacji o prowadzeniu OKI | Dz.U. 2026 poz. 1569 (akt pierwotny, bez t.j.) | mod-ustawa-OKI-osobiste-konta-inwestycyjne | nagłówek modułu |
 | Rozporządzenie Ministra Finansów — w sprawie cen transferowych w zakresie podatku dochodowego od osób fizycznych | Dz.U. 2023 poz. 1349 t.j. | — | podstawa prawna: PIT |
 | Rozporządzenie Ministra Finansów — w sprawie cen transferowych w zakresie podatku dochodowego od osób prawnych | Dz.U. 2023 poz. 1129 t.j. | — | podstawa prawna: CIT |
 | Rozporządzenie Ministra Finansów — w sprawie danych zawartych w powiadomieniu o zamiarze skorzystania ze zwolnienia w państwie członkowskim innym niż Rzeczpospolita Polska oraz informacji kwartalnej | Dz.U. 2026 poz. 1222 t.j. | — | podstawa prawna: VAT |
@@ -73,6 +75,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | Rozporządzenie Ministra Finansów — w sprawie dokumentacji cen transferowych w zakresie podatku dochodowego od osób prawnych | Dz.U. 2023 poz. 1783 t.j. | — | podstawa prawna: CIT |
 | Rozporządzenie Ministra Finansów — w sprawie dokumentacji prowadzonej przez podmioty prowadzące działalność w zakresie gier hazardowych | Dz.U. 2020 poz. 273 t.j. | — | tytuł (heurystyka) |
 | Rozporządzenie Ministra Finansów — w sprawie egzaminów na maklera papierów wartościowych i doradcę inwestycyjnego oraz sprawdzianu umiejętności | Dz.U. 2023 poz. 196 t.j. | — | podstawa prawna: o obrocie instrumentami finansowymi |
+| Rozporządzenie Ministra Finansów — w sprawie elektronicznej wymiany danych z Systemu Informacji Finansowej | Dz.U. 2023 poz. 2774 (akt pierwotny, bez t.j.) | mod-ustawa-System-Informacji-Finansowej-SInF | nagłówek modułu |
 | Rozporządzenie Ministra Finansów — w sprawie grup podatników lub rodzajów czynności, w odniesieniu do których możliwe jest używanie kas rejestrujących mających postać oprogramowania | Dz.U. 2023 poz. 2268 t.j.; zm. po t.j.: 2025/1345 od 2026-04-01 | — | podstawa prawna: VAT |
 | Rozporządzenie Ministra Finansów — w sprawie informacji o cenach transferowych w zakresie podatku dochodowego od osób fizycznych | Dz.U. 2025 poz. 454 t.j.; zm. po t.j.: 2025/1743 od 2025-12-11 | — | podstawa prawna: PIT |
 | Rozporządzenie Ministra Finansów — w sprawie informacji o cenach transferowych w zakresie podatku dochodowego od osób prawnych | Dz.U. 2025 poz. 459 t.j.; zm. po t.j.: 2025/1744 od 2025-12-11 | — | podstawa prawna: CIT |

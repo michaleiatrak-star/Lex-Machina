@@ -1,6 +1,6 @@
 ---
 name: dr-09-budownictwo-srodowisko-energia-transport
-version: "3.68"
+version: "3.69"
 description: "Budownictwo, środowisko, energia i transport: prawo budowlane, planowanie, odpady, ochrona środowiska, energetyka, drogi i regulacje transportowe."
 dependencies:
   requires:
@@ -88,7 +88,7 @@ Przy sprawach z tej dziedziny rozważ doładowanie (`view`) definicji:
 - BAS-W14 ⚠️ Reforma upol 2025 — nowe definicje budynek/budowla (dot. też DR-06)
 
 <!-- lex:wykonuje-aplikacja: REJESTR-MODULOW -->
-## Moduły (39 łącznie — ✓ 39 OK, ☐ 0 STUB)
+## Moduły (43 łącznie — ✓ 43 OK, ☐ 0 STUB)
 
 ```
 BUDOWNICTWO:
@@ -526,6 +526,14 @@ TRANSPORT:
               (obszary morskie, pozwolenia na sztuczne wyspy/MFW i kable, plan zagospodarowania obszarów morskich, administracja morska, kary do 1 000 000 SDR; t.j. Dz.U. 2026 poz. 1305)
   [✓] NOWY  mod-umowa-przewozu-CMR-konwencje-przewozowe
               (umowa przewozu i odpowiedzialność przewoźnika: KC art. 774–793, Prawo przewozowe t.j. Dz.U. 2024 poz. 1262, CMR Dz.U. 1962 poz. 238 z Protokołami 1978 i e-CMR 2008, Konwencja montrealska Dz.U. 2007 poz. 235, system warszawski, COTIF/CIM, konwencja o konosamentach; ELI 2026-11-09)
+  [✓] NOWY  mod-ustawa-wsparcie-energochlonnych-2027
+              (wsparcie energochłonnych Dz.U. 2026 poz. 1584 od 1.01.2027: dopłata do 50% ceny RK, warunki z art. 7, po decyzji KE; art. 38ae CIT)
+  [✓] NOWY  mod-ustawa-dzialalnosc-kosmiczna
+              (działalność kosmiczna Dz.U. 2026 poz. 465: zezwolenie Prezesa POLSA, odpowiedzialność na zasadzie ryzyka, obowiązkowe OC, rejestr obiektów)
+  [✓] NOWY  mod-ustawa-wielkoobszarowe-tereny-zdegradowane
+              (wielkoobszarowe tereny zdegradowane Dz.U. 2023 poz. 1719: 5 terenów z załącznika, decyzja starosty o poprawie stanu środowiska, wywłaszczenie, koszty i zwrot)
+  [✓] NOWY  mod-ustawy-homologacja-pojazdy-silniki
+              (homologacja pojazdów Dz.U. 2023 poz. 919 i silników maszyn mobilnych Dz.U. 2020 poz. 1339: Dyrektor TDT, indywidualne dopuszczenie, akcje serwisowe, nadzór rynku)
 ```
 
 ---

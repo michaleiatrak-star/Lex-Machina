@@ -36,6 +36,12 @@ Mapa pokazuje wyłącznie bieżący stan pokrycia używany przez system. Histori
 | usługi drogą elektroniczną | `mod-ustawa-uslugi-elektroniczne` | 🟡 |
 | krajowy system certyfikacji cyberbezpieczeństwa | `mod-ustawa-certyfikacja-cyberbezpieczenstwa` | 🟡 |
 
+## Akty spoza map — uzupełnienie 2026-12
+
+| Zakres | Status bieżący | Główny moduł |
+|---|---|---|
+| Zarządzanie danymi (DGA): ponowne wykorzystywanie danych chronionych, pośrednictwo i altruizm danych | 🟢 B (cała ustawa) | `mod-ustawa-zarzadzanie-danymi-DGA.md` |
+
 ## Aktywne luki
 
 1. Prawo autorskie ma bieżące B+/COV dla głównych rozdziałów, ale nie status `FULL` artykuł-po-artykule.

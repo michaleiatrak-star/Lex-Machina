@@ -1,0 +1,40 @@
+---
+module: ustawy-Eurodac-EES-systemy-UE-granica
+version: "1.0"
+verified_on: "2026-12-02"
+coverage: "B — obie ustawy (organy, dostęp, obowiązki cudzoziemca, prawa osoby, odpowiedzialność)"
+source_policy: "RZĄD 1 only"
+---
+
+# Systemy UE na granicy: Eurodac i System Wjazdu/Wyjazdu (EES)
+
+**Akt:** ustawa o udziale Rzeczypospolitej Polskiej w systemie Eurodac — Dz.U. 2026 poz. 760 (akt pierwotny, bez t.j.; w życie 12.06.2026, art. 19 i art. 28 ust. 6–7 dzień po ogłoszeniu; bez zmian, ELI 2026-12-02).
+**Akt:** ustawa o udziale Rzeczypospolitej Polskiej w Systemie Wjazdu/Wyjazdu — Dz.U. 2024 poz. 1688 (akt pierwotny, bez t.j.; w życie z dniem określonym w decyzji Komisji Europejskiej z art. 66 ust. 1 rozporządzenia 2017/2226; zm. 2025/1794 od 2025-12-18 (art. 9); ELI 2026-12-02).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z tekstami ELI DU/2026/760 i DU/2024/1688 (2026-12-02). Datę uruchomienia EES potwierdź w decyzji Komisji (Dz.Urz. UE) — ELI nie podaje daty wejścia w życie.
+
+## 1. Eurodac (rozporządzenie 2024/1358) — Dz.U. 2026 poz. 760
+
+| Kwestia | Reguła | Przepis |
+|---|---|---|
+| Organ techniczny | Komendant Główny Policji — COT Eurodac | art. 3 |
+| Wpisy (dostęp bezpośredni) | Policja, Straż Graniczna, Szef UdSC; wgląd SG w sprawach ETIAS | art. 4 |
+| Porównania dla porządku publicznego | Policja, SG, CBA, ABW, AW, ŻW, SOP, KAS, SKW — przez wniosek | art. 5–7 |
+| Pobieranie danych biometrycznych | SG, a w części przypadków Policja albo Szef UdSC — według kategorii osób z art. 15–26 rozporządzenia 2024/1358 | art. 9–15 |
+| Obowiązek osoby | umożliwić pobranie danych; tryb przy odmowie | art. 18 |
+| Obywatelstwo / ochrona | po nabyciu obywatelstwa polskiego Szef UdSC usuwa dane (art. 30 rozporządzenia); czynności Szefa UdSC po nadaniu statusu uchodźcy lub ochrony uzupełniającej | art. 20–21 |
+| Prawa osoby | dostęp, sprostowanie, usunięcie, ograniczenie — wniosek do organu, który pobrał dane; dane z innego państwa — do dowolnego organu uprawnionego | art. 26 |
+| Nadzór | Prezes UODO | art. 27 |
+| Odszkodowanie | od organu, który naruszył przepisy; odpowiednio rozdział 10 ustawy o ochronie danych osobowych | art. 31 |
+| Przejściowo | do wdrożenia rozpoznawania twarzy porównania na danych daktyloskopijnych | art. 39 |
+
+## 2. EES (rozporządzenie 2017/2226) — Dz.U. 2024 poz. 1688
+
+- Dostęp bezpośredni do KSI EES (m.in. wykaz osób przekraczających dozwolony pobyt): Straż Graniczna, wojewoda, Szef UdSC, minister spraw zagranicznych, konsul i inne organy według celów (art. 3); dostęp pośredni dla porządku publicznego (art. 4).
+- Komendant Główny SG: Krajowa Jednostka ds. EES z centralnym punktem dostępu (art. 5) i Centralny Organ Techniczny KSI EES (art. 6–8).
+- Nadzór MSWiA nad KSI EES (art. 11–14); kontrola i nadzór Prezesa UODO (art. 15–16, 18); upoważnienia użytkowników po szkoleniu (art. 17).
+- Zmiany: ustawa o cudzoziemcach (m.in. art. 89a — przedłużenie wizy, art. 248a — karta pobytu), o wjeździe obywateli UE, o ochronie cudzoziemców, o SIS/VIS, o Policji i SG (art. 19–24).
+
+## 3. Praktyka
+
+- Odmowa wjazdu, zobowiązanie do powrotu, przekroczenie okresu pobytu — rejestr EES jest dowodem dat wjazdu i wyjazdu; spór o dane — wniosek o sprostowanie (EES: rozporządzenie 2017/2226 i ustawa o ochronie danych; Eurodac: art. 26).
+- Sprawy cudzoziemców — `mod-ustawa-cudzoziemcy` (DR-05); ochrona międzynarodowa; służby — DR-13.

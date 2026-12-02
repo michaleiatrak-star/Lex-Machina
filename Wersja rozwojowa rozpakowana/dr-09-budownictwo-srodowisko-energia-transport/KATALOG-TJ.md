@@ -2,7 +2,7 @@
 
 <!-- mapy_tj:start -->
 
-## Obowiązujące teksty jednolite — DR-09 (483)
+## Obowiązujące teksty jednolite — DR-09 (488)
 
 Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite z ELI przypisane do tej dziedziny (nagłówki **Akt:** modułów oraz katalog ELI), w konwencji modułów. Indeks core-law (RAG) czyta ten plik; routing modułów — tylko MAPA-AKTOW. Brzmienie przepisu zawsze z ELI.
 
@@ -23,6 +23,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | O dodatkach mieszkaniowych | Dz.U. 2023 poz. 1335 t.j. | — | tytuł (heurystyka) |
 | O dopłatach do oprocentowania kredytów mieszkaniowych o stałej stopie procentowej | Dz.U. 2025 poz. 1224 t.j.; zm. po t.j.: 2026/635 od 2026-05-27 | — | tytuł (heurystyka) |
 | O drogowych spółkach specjalnego przeznaczenia | Dz.U. 2021 poz. 1469 t.j.; zm. po t.j.: 2026/176 [OD 2027-02-18: 2026/176] | — | tytuł (heurystyka) |
+| O działalności kosmicznej | Dz.U. 2026 poz. 465 (akt pierwotny, bez t.j.) | mod-ustawa-dzialalnosc-kosmiczna | nagłówek modułu |
 | O efektywności energetycznej | Dz.U. 2025 poz. 711 t.j. | — | tytuł (heurystyka) |
 | O ekwiwalencie pieniężnym z tytułu prawa do bezpłatnego węgla dla osób uprawnionych z przedsiębiorstw robót górniczych | Dz.U. 2024 poz. 1376 t.j. | — | tytuł (heurystyka) |
 | O elektronicznym fakturowaniu w zamówieniach publicznych, koncesjach na roboty budowlane lub usługi oraz partnerstwie publiczno-prywatnym | Dz.U. 2026 poz. 276 t.j. | — | tytuł (heurystyka) |
@@ -68,6 +69,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | O rybołówstwie morskim | Dz.U. 2025 poz. 590 t.j. | — | tytuł (heurystyka) |
 | O sprzedaży państwowych nieruchomości rolnych oraz uporządkowaniu niektórych spraw, związanych z przeprowadzeniem reformy rolnej i osadnictwa rolnego | Dz.U. 1989 poz. 348 t.j.; zm. po t.j.: 1990/198 od 1990-05-27, 1991/464 od 1992-01-01 | — | tytuł (heurystyka) |
 | O stopniach górniczych, honorowych szpadach górniczych i mundurach górniczych | Dz.U. 2024 poz. 1049 t.j. | — | tytuł (heurystyka) |
+| O systemach homologacji typu UE i nadzoru rynku silników spalinowych przeznaczonych do maszyn mobilnych nieporuszających się po drogach | Dz.U. 2020 poz. 1339 (akt pierwotny, bez t.j.) | mod-ustawy-homologacja-pojazdy-silniki | nagłówek modułu |
 | O systemie handlu uprawnieniami do emisji gazów cieplarnianych | Dz.U. 2026 poz. 1421 t.j. | — | tytuł (heurystyka) |
 | O systemie monitorowania drogowego i kolejowego przewozu towarów oraz obrotu paliwami opałowymi | Dz.U. 2024 poz. 1218 t.j.; zm. po t.j.: 2024/1544 od 2024-11-01 | — | tytuł (heurystyka) |
 | O systemie monitorowania i kontrolowania jakości paliw | Dz.U. 2025 poz. 1529 t.j. | — | tytuł (heurystyka) |
@@ -85,8 +87,10 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | O ustanowieniu programu wieloletniego "Program ochrony brzegów morskich" | Dz.U. 2016 poz. 678 t.j. | — | tytuł (heurystyka) |
 | O utworzeniu Zachodniopomorskiego Uniwersytetu Technologicznego w Szczecinie | Dz.U. 2019 poz. 882 t.j. | — | tytuł (heurystyka) |
 | O ułatwieniach w przygotowaniu i realizacji inwestycji w zakresie biogazowni rolniczych, a także ich funkcjonowaniu | Dz.U. 2026 poz. 52 t.j.; zm. po t.j.: 2026/781 od 2026-06-30 | — | tytuł (heurystyka) |
+| O wielkoobszarowych terenach zdegradowanych | Dz.U. 2023 poz. 1719 (akt pierwotny, bez t.j.) | mod-ustawa-wielkoobszarowe-tereny-zdegradowane | nagłówek modułu |
 | O wsparciu finansowym armatorów śródlądowych, Funduszu Żeglugi Śródlądowej i Funduszu Rezerwowym | Dz.U. 2021 poz. 503 t.j.; zm. po t.j.: 2026/635 od 2026-05-27 | — | tytuł (heurystyka) |
 | O wsparciu kredytobiorców, którzy zaciągnęli kredyt mieszkaniowy i znajdują się w trudnej sytuacji finansowej | Dz.U. 2024 poz. 1385 t.j.; zm. po t.j.: 2026/635 od 2026-05-27, 2026/1206 [OD 2027-01-11: 2026/1206] | — | tytuł (heurystyka) |
+| O wsparciu przedsiębiorców sektorów energochłonnych z tytułu ponoszenia kosztów energii elektrycznej | Dz.U. 2026 poz. 1584 (akt pierwotny, bez t.j.) | mod-ustawa-wsparcie-energochlonnych-2027 | nagłówek modułu |
 | O wspieraniu zrównoważonego rozwoju sektora rybackiego z udziałem Europejskiego Funduszu Morskiego i Rybackiego | Dz.U. 2020 poz. 2140 t.j. | — | tytuł (heurystyka) |
 | O wstrzymaniu sprzedaży nieruchomości Zasobu Własności Rolnej Skarbu Państwa oraz o zmianie niektórych ustaw | Dz.U. 2025 poz. 559 t.j.; zm. po t.j.: 2026/317 od 2026-04-30 | — | tytuł (heurystyka) |
 | O wyposażeniu morskim | Dz.U. 2025 poz. 572 t.j. | — | tytuł (heurystyka) |
@@ -172,6 +176,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | Rozporządzenie Ministra Infrastruktury — w sprawie certyfikacji działalności w lotnictwie cywilnym | Dz.U. 2023 poz. 874 t.j.; zm. po t.j.: 2025/1710 od 2025-12-20 | — | podstawa prawna: PrLot |
 | Rozporządzenie Ministra Infrastruktury — w sprawie czasowego wycofania pojazdów z ruchu | Dz.U. 2023 poz. 87 t.j. | — | podstawa prawna: Prawo o ruchu drogowym |
 | Rozporządzenie Ministra Infrastruktury — w sprawie egzaminów państwowych na licencje, świadectwa kwalifikacji oraz uprawnienia do nich wpisywane | Dz.U. 2021 poz. 1678 t.j. | — | podstawa prawna: PrLot |
+| Rozporządzenie Ministra Infrastruktury — w sprawie homologacji typu pojazdów | Dz.U. 2023 poz. 1651 (akt pierwotny, bez t.j.) | mod-ustawy-homologacja-pojazdy-silniki | nagłówek modułu |
 | Rozporządzenie Ministra Infrastruktury — w sprawie klasyfikacji statków powietrznych | Dz.U. 2025 poz. 1137 t.j. | — | podstawa prawna: PrLot |
 | Rozporządzenie Ministra Infrastruktury — w sprawie Komitetu Zarządzania Przestrzenią Powietrzną oraz ustalenia zakresu jego działania | Dz.U. 2014 poz. 1173 t.j. | — | podstawa prawna: PrLot |
 | Rozporządzenie Ministra Infrastruktury — w sprawie kontroli prawidłowości uiszczenia opłaty elektronicznej wykonywanej przez Głównego Inspektora Transportu Drogowego | Dz.U. 2023 poz. 220 t.j. | — | podstawa prawna: UDP |

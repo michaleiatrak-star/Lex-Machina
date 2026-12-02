@@ -64,6 +64,12 @@ Mapa zawiera tylko aktualny stan pokrycia wykorzystywany przez system. Historia 
 | ustawa o cudzoziemcach — tor administracyjny | 🟢/🟡; kanonicznie DR-05, `mod-ustawa-cudzoziemcy.md` |
 | perspektywa prywatno-pracownicza | routing pomocniczy do DR-02 |
 
+## Akty spoza map — uzupełnienie 2026-12
+
+| Zakres | Status bieżący | Główny moduł |
+|---|---|---|
+| Eurodac — udział RP (rozporządzenie 2024/1358) | 🟢 B (Eurodac i EES) | `mod-ustawy-Eurodac-EES-systemy-UE-granica.md` |
+
 ## Aktywne luki
 
 1. KPA ma bieżący status B+/COV dla całej struktury, ale nie status `FULL` artykuł-po-artykule.

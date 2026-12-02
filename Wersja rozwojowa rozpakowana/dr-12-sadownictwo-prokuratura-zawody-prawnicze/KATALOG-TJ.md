@@ -2,7 +2,7 @@
 
 <!-- mapy_tj:start -->
 
-## Obowiązujące teksty jednolite — DR-12 (134)
+## Obowiązujące teksty jednolite — DR-12 (135)
 
 Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite z ELI przypisane do tej dziedziny (nagłówki **Akt:** modułów oraz katalog ELI), w konwencji modułów. Indeks core-law (RAG) czyta ten plik; routing modułów — tylko MAPA-AKTOW. Brzmienie przepisu zawsze z ELI.
 
@@ -132,6 +132,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | Rozporządzenie Ministra Sprawiedliwości — w sprawie zespołu do przygotowania zadań na egzamin komorniczy | Dz.U. 2023 poz. 2697 t.j. | — | podstawa prawna: UKS |
 | Rozporządzenie Ministra Sprawiedliwości — w sprawie zespołu do przygotowania zadań na egzamin notarialny | Dz.U. 2023 poz. 1709 t.j. | — | podstawa prawna: PrNot |
 | Rozporządzenie Ministra Sprawiedliwości — w sprawie zespołu do przygotowania zadań na egzamin radcowski | Dz.U. 2023 poz. 1708 t.j. | — | podstawa prawna: URP |
+| Rozporządzenie Ministra Sprawiedliwości — zmieniające rozporządzenie w sprawie wynagrodzenia przysługującego lekarzowi sądowemu i trybu finansowania tego wynagrodzenia oraz zwrotu kosztów dojazdu, a także wzoru zestawienia wystawionych zaświadczeń | Dz.U. 2025 poz. 1865 (akt pierwotny, bez t.j.) | mod-ustawa-lekarz-sadowy | nagłówek modułu |
 | Rozporządzenie Prezydenta Rzeczypospolitej Polskiej — w sprawie ustalenia wykazu stanowisk sędziów sądów wojskowych oraz sędziów Departamentu Sądów Wojskowych Ministerstwa Sprawiedliwości, równorzędnych ze stanowiskami sędziów sądów powszechnych oraz stanowiskami sędziów delegowanych do pełnienia czynności administracyjnych w Ministerstwie Sprawiedliwości | Dz.U. 2020 poz. 1844 t.j. | — | podstawa prawna: Prawo o ustroju sądów wojskowych |
 | Rozporządzenie Rady Ministrów — w sprawie wynagrodzenia zasadniczego prokuratorów oraz wysokości dodatków funkcyjnych przysługujących prokuratorom | Dz.U. 2023 poz. 1656 t.j. | — | podstawa prawna: PrProk |
 | Rozporządzenie Rady Ministrów — w sprawie wynagrodzeń kuratorów zawodowych i aplikantów kuratorskich | Dz.U. 2026 poz. 1193 t.j. | — | podstawa prawna: UKur |

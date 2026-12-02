@@ -1,6 +1,6 @@
 ---
 name: dr-06-podatki-finanse-publiczne-aml
-version: "3.99.22"
+version: "3.99.23"
 description: "Podatki, finanse publiczne i AML: Ordynacja podatkowa, PIT, CIT, VAT, akcyza, cło, KAS, finanse publiczne i obowiązki przeciwdziałania praniu pieniędzy."
 dependencies:
   requires:
@@ -107,7 +107,7 @@ Przy sprawach z tej dziedziny rozważ doładowanie (`view`) definicji:
   przed powołaniem wskaż pozycję Dz.U. z odczytu treści
 
 <!-- lex:wykonuje-aplikacja: REJESTR-MODULOW -->
-## Moduły (47 łącznie — ✓ 47 OK, ☐ 0 STUB)
+## Moduły (50 łącznie — ✓ 50 OK, ☐ 0 STUB)
 
 **NAPRAWA 2026-08-14:** dodano `mod-OP-dzial-IV-rozdzial-11-dowody.md`
 — zamyka rdzeń F-70: dowody w postępowaniu podatkowym (180-200),
@@ -731,6 +731,12 @@ przez cross-reference, bez duplikacji treści).
                zaufania publicznego — samorząd KIDP; krąg uprawnionych
                szerszy niż tylko doradcy podatkowi — adwokaci/radcowie/
                biegli rewidenci w określonym zakresie)
+  [✓] NOWY  mod-ustawa-OKI-osobiste-konta-inwestycyjne
+              (OKI Dz.U. 2026 poz. 1098 od 1.01.2027: podatek od wartości aktywów (2027: 0,85%), zwolnienia 25 000 / 100 000 zł, zeznanie 15.03–31.05)
+  [✓] NOWY  mod-ustawa-System-Informacji-Finansowej-SInF
+              (SInF Dz.U. 2023 poz. 180: Szef KAS, rejestr rachunków i skrytek, przekaz przez STIR w 3 dni, dostęp GIIF i organów z art. 19, kary do 1 500 000 zł)
+  [✓] NOWY  mod-ustawa-podatek-wyrownawczy-Filar-2
+              (podatek wyrównawczy Dz.U. 2024 poz. 1685: grupy od 750 mln euro, stawka minimalna 15%, informacja 15 mies., zeznanie 18 mies.)
 ```
 
 ## Jak wywołać

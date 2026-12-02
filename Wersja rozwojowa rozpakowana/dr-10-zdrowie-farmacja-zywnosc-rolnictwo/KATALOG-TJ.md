@@ -2,7 +2,7 @@
 
 <!-- mapy_tj:start -->
 
-## Obowiązujące teksty jednolite — DR-10 (560)
+## Obowiązujące teksty jednolite — DR-10 (563)
 
 Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite z ELI przypisane do tej dziedziny (nagłówki **Akt:** modułów oraz katalog ELI), w konwencji modułów. Indeks core-law (RAG) czyta ten plik; routing modułów — tylko MAPA-AKTOW. Brzmienie przepisu zawsze z ELI.
 
@@ -325,6 +325,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi — w sprawie wzoru znaku graficznego zawierającego informację "Produkt polski" | Dz.U. 2023 poz. 2750 t.j. | — | podstawa prawna: UJHAR |
 | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi — w sprawie wzorów formularzy służących do sporządzania kwartalnych i rocznych informacji o liczbie uzyskanych tusz wołowych i wieprzowych w poszczególnych klasach jakości | Dz.U. 2020 poz. 49 t.j. | — | podstawa prawna: UJHAR |
 | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi — w sprawie wzorów środków identyfikacji dla bydła, owiec i kóz, świń, jeleniowatych, wielbłądowatych i koniowatych oraz szczegółowej specyfikacji technicznej tych środków | Dz.U. 2025 poz. 26 t.j. | — | podstawa prawna: o systemie identyfikacji i rejestracji zwierząt |
+| Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi — w sprawie wzorów świadectw jakości | Dz.U. 2023 poz. 1479 (akt pierwotny, bez t.j.) | mod-ustawa-nazwy-pochodzenia-oznaczenia-geograficzne | nagłówek modułu |
 | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi — w sprawie zakresu sprawozdań dotyczących realizacji Programu Rozwoju Obszarów Wiejskich na lata 2007-2013 oraz trybu i terminów przekazywania tych sprawozdań | Dz.U. 2014 poz. 427 t.j. | — | tytuł (heurystyka) |
 | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi — w sprawie zastosowań małoobszarowych środka ochrony roślin | Dz.U. 2025 poz. 1441 t.j. | — | podstawa prawna: o środkach ochrony roślin |
 | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi — w sprawie zawartości substancji niepożądanych w paszach | Dz.U. 2025 poz. 1016 t.j. | — | podstawa prawna: o paszach |
@@ -370,6 +371,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | Rozporządzenie Ministra Zdrowia — w sprawie leków, które mogą być traktowane jako surowce farmaceutyczne przy sporządzaniu leków recepturowych | Dz.U. 2025 poz. 388 t.j. | — | podstawa prawna: URef |
 | Rozporządzenie Ministra Zdrowia — w sprawie listy czynników alarmowych, rejestrów zakażeń szpitalnych i czynników alarmowych oraz raportów o bieżącej sytuacji epidemiologicznej szpitala | Dz.U. 2024 poz. 335 t.j. | — | podstawa prawna: UZChZ |
 | Rozporządzenie Ministra Zdrowia — w sprawie medycznych czynności ratunkowych i świadczeń zdrowotnych innych niż medyczne czynności ratunkowe, które mogą być udzielane przez ratownika medycznego | Dz.U. 2025 poz. 576 t.j. | — | podstawa prawna: o zawodzie ratownika medycznego oraz samorządzie ratowników |
+| Rozporządzenie Ministra Zdrowia — w sprawie metod oznaczeń próbek niezbędnych do kontroli bezpieczeństwa produktów kosmetycznych | Dz.U. 2020 poz. 931 (akt pierwotny, bez t.j.) | mod-ustawa-produkty-kosmetyczne | nagłówek modułu |
 | Rozporządzenie Ministra Zdrowia — w sprawie metody zapobiegania COVID-19 | Dz.U. 2023 poz. 2072 t.j. | — | podstawa prawna: UZChZ |
 | Rozporządzenie Ministra Zdrowia — w sprawie nadania statutu Agencji Oceny Technologii Medycznych i Taryfikacji | Dz.U. 2018 poz. 1400 t.j.; zm. po t.j.: 2026/303 od 2026-03-25 | — | podstawa prawna: USOZ |
 | Rozporządzenie Ministra Zdrowia — w sprawie nadania statutu Głównemu Inspektoratowi Farmaceutycznemu | Dz.U. 2023 poz. 1812 t.j. | — | podstawa prawna: PrFarm |
@@ -460,6 +462,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | Rozporządzenie Ministra Zdrowia — w sprawie warunków wynagradzania za pracę pracowników podmiotów leczniczych działających w formie jednostki budżetowej | Dz.U. 2026 poz. 1170 t.j. | — | podstawa prawna: UDL |
 | Rozporządzenie Ministra Zdrowia — w sprawie warunków występowania o sporządzenie dokumentu elektronicznego potwierdzającego prawo do świadczeń opieki zdrowotnej | Dz.U. 2021 poz. 1996 t.j. | — | podstawa prawna: USOZ |
 | Rozporządzenie Ministra Zdrowia — w sprawie warunków zdrowotnych wykonywania prac podwodnych | Dz.U. 2022 poz. 2174 t.j. | — | tytuł (heurystyka) |
+| Rozporządzenie Ministra Zdrowia — w sprawie wskaźników jakości opieki kardiologicznej | Dz.U. 2026 poz. 134 (akt pierwotny, bez t.j.) | mod-ustawa-Krajowa-Siec-Kardiologiczna | nagłówek modułu |
 | Rozporządzenie Ministra Zdrowia — w sprawie współdziałania między organami Państwowej Inspekcji Sanitarnej, Inspekcji Weterynaryjnej oraz Inspekcji Ochrony Środowiska w zakresie zwalczania zakażeń i chorób zakaźnych, które mogą być przenoszone ze zwierząt na ludzi lub z ludzi na zwierzęta | Dz.U. 2026 poz. 1014 t.j. | — | podstawa prawna: UZChZ |
 | Rozporządzenie Ministra Zdrowia — w sprawie wykazu granicznych stacji sanitarno-epidemiologicznych | Dz.U. 2026 poz. 171 t.j. | — | podstawa prawna: UPIS |
 | Rozporządzenie Ministra Zdrowia — w sprawie wykazu laboratoriów referencyjnych | Dz.U. 2021 poz. 145 t.j. | — | podstawa prawna: UBZZ |

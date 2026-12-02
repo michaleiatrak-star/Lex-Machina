@@ -43,6 +43,14 @@ Mapa pokazuje wyłącznie bieżący stan pokrycia używany przez system. Histori
 | psycholog / samorząd psychologów | moduł zawodów medycznych / psychologicznych | 🟡; wymaga kontroli temporalnej nowej ustawy 2026 |
 | ochrona zwierząt / hodowla | `mod-ustawa-hodowla-zdrowie-zwierzat` | 🟢/🟡 B+ |
 
+## Akty spoza map — uzupełnienie 2026-12
+
+| Zakres | Status bieżący | Główny moduł |
+|---|---|---|
+| Krajowa Sieć Kardiologiczna, Karta e-KOK | 🟢 B (cała ustawa) | `mod-ustawa-Krajowa-Siec-Kardiologiczna.md` |
+| Nazwy pochodzenia, oznaczenia geograficzne, GTS, lista produktów tradycyjnych | 🟢 B (cała ustawa) | `mod-ustawa-nazwy-pochodzenia-oznaczenia-geograficzne.md` |
+| Produkty kosmetyczne | 🟢 B (cała ustawa) | `mod-ustawa-produkty-kosmetyczne.md` |
+
 ## Aktywne luki
 
 1. Większość aktów DR-10 ma routing i realną treść, ale brak pełnego audytu rozdziałowego całych ustaw.

@@ -54,6 +54,17 @@ Mapa pokazuje wyłącznie bieżący stan pokrycia używany przez system. Histori
 | opóźnienia w transakcjach handlowych | 🟢 B+ / COV | `mod-transakcje-handlowe-opoznienia.md` |
 | Prawo przedsiębiorców — Dz.U. 2026 poz. 1484 t.j. | 🟢 B+ / COV | `mod-Prawo-przedsiebiorcow-current-state-COV.md` |
 
+## Akty spoza map — uzupełnienie 2026-12
+
+| Zakres | Status bieżący | Główny moduł |
+|---|---|---|
+| Anty-SLAPP — ochrona uczestników debaty publicznej w postępowaniu cywilnym | 🟢 B (cała ustawa) | `mod-ustawa-anty-SLAPP-debata-publiczna.md` |
+| Ogólne bezpieczeństwo produktów (GPSR) — nadzór, kontrola IH, kary | 🟢 B (struktura całej ustawy) | `mod-ustawa-ogolne-bezpieczenstwo-produktow.md` |
+| Renta z UFG po wyczerpaniu sumy gwarancyjnej (umowy OC sprzed 2006 r.) | 🟢 FULL (art. 1–8) | `mod-ustawa-renta-UFG-wyczerpanie-sumy-gwarancyjnej.md` |
+| Zwrot korzyści uzyskanych niesłusznie kosztem Skarbu Państwa (1990) — historyczna | 🟢 FULL (art. 1–4) | `mod-ustawa-zwrot-korzysci-Skarb-Panstwa-1990.md` |
+| Podmioty obsługujące kredyty i nabywcy kredytów (NPL) | 🟢 B (struktura całej ustawy) | `mod-ustawa-podmioty-obslugujace-kredyty-nabywcy.md` |
+| OIPE / PEPP — ogólnoeuropejski indywidualny produkt emerytalny | 🟢 B (art. 1–27) | `mod-ustawa-OIPE-PEPP.md` |
+
 ## Aktywne luki
 
 1. F-108 w DR-02 ma aktualne COV dla wszystkich przypisanych aktów.

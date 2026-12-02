@@ -53,6 +53,14 @@ KKS jest kanonicznie analizowany w DR-03 jako prawo karne skarbowe. DR-06 należ
 
 **Baza KKS:** Dz.U. 2025 poz. 633 t.j., z kontrolą późniejszych zmian w ELI. Moduł DR-03 ma bieżący status B+/COV i obejmuje Tytuły I–III, intertemporalność oraz odesłania do KPK/KKW.
 
+## Akty spoza map — uzupełnienie 2026-12
+
+| Zakres | Status bieżący | Główny moduł |
+|---|---|---|
+| Osobiste konta inwestycyjne (OKI) i podatek od wartości aktywów | 🟢 B (cała ustawa) | `mod-ustawa-OKI-osobiste-konta-inwestycyjne.md` |
+| System Informacji Finansowej (SInF) — centralny rejestr rachunków | 🟢 B (cała ustawa) | `mod-ustawa-System-Informacji-Finansowej-SInF.md` |
+| Opodatkowanie wyrównawcze grup (Filar II: IIR, QDMTT, UTPR) | 🟢 B/COV (mapa działów) | `mod-ustawa-podatek-wyrownawczy-Filar-2.md` |
+
 ## Aktywne luki
 
 1. Ordynacja podatkowa ma pełne pokrycie operacyjne głównych działów, ale część zakresów pozostaje B/B+ zamiast `FULL`.

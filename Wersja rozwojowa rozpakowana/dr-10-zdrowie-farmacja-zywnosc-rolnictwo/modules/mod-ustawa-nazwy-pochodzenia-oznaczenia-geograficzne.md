@@ -1,0 +1,41 @@
+---
+module: ustawa-nazwy-pochodzenia-oznaczenia-geograficzne
+version: "1.0"
+verified_on: "2026-12-02"
+coverage: "B — cała ustawa (rozdziały 1–14)"
+source_policy: "RZĄD 1 only"
+---
+
+# Nazwy pochodzenia, oznaczenia geograficzne, gwarantowane tradycyjne specjalności, lista produktów tradycyjnych
+
+**Akt:** ustawa o rejestracji i ochronie nazw pochodzenia, oznaczeń geograficznych oraz gwarantowanych tradycyjnych specjalności produktów rolnych i środków spożywczych, win lub napojów spirytusowych oraz o produktach tradycyjnych — Dz.U. 2023 poz. 588 (akt pierwotny, bez t.j.; w życie 28.04.2023; bez zmian, ELI 2026-12-02; akt wykonawczy Dz.U. 2023 poz. 1479).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z tekstem ELI DU/2023/588 (2026-12-02).
+
+Uchyliła ustawę z 17.12.2004 r. o rejestracji i ochronie nazw i oznaczeń produktów rolnych i środków spożywczych oraz o produktach tradycyjnych i ustawę z 12.05.2011 r. o oznaczeniach geograficznych win (art. 81).
+
+## 1. Organy
+
+- Minister właściwy do spraw rynków rolnych wykonuje obowiązki państwa członkowskiego z rozporządzeń 1151/2012, 1308/2013, 2019/787 i innych (art. 3); postępowania — KPA z wyjątkami (art. 4).
+- Rada do Spraw Oznaczeń Geograficznych i Gwarantowanych Tradycyjnych Specjalności — opinie (art. 5, 11–12; utworzenie art. 70).
+
+## 2. Rejestracja i sprzeciw
+
+- Wniosek do ministra; ocena, publikacja, krajowy sprzeciw, opinia Rady, decyzja i przekazanie do Komisji Europejskiej (art. 6–12); zmiany specyfikacji (art. 20–24); sprzeciw wobec wniosków innych państw (rozdział 4).
+- Tymczasowa ochrona krajowa nazwy do decyzji UE (art. 25–29); spory cywilne o nazwę objętą tymczasową ochroną — postępowanie w sprawach własności intelektualnej (art. 30).
+
+## 3. Kontrola zgodności ze specyfikacją
+
+- Na wniosek producenta: upoważniona jednostka certyfikująca albo wojewódzki inspektor (art. 31, 34); certyfikat zgodności albo świadectwo (art. 35); nadzór Głównego Inspektora (art. 32); wycofanie upoważnienia (art. 33); kontrola obrotu (art. 38); wina (art. 39).
+- Grupy producentów — wykaz ministra (art. 40–41); opłaty (art. 42); ochrona międzynarodowa na podstawie rozporządzenia 2019/1753 (art. 43); regulacja podaży (art. 44–45).
+
+## 4. Lista produktów tradycyjnych (rozdział 11)
+
+Wniosek przez marszałka województwa, ocena i wpis przez ministra, zmiana opisu, skreślenie decyzją (art. 46–53).
+
+## 5. Kary pieniężne (rozdział 12)
+
+- Dla jednostek certyfikujących (art. 54), producentów (art. 55) oraz za używanie nazwy zarejestrowanej niezgodnie ze specyfikacją albo z naruszeniem zakresu ochrony (art. 56); nakłada Główny Inspektor (art. 57); odpowiednio dział IVa KPA (art. 59).
+
+## 6. Powiązania
+
+Prawo własności przemysłowej (zmiana art. 60) — DR-11; jakość handlowa i bezpieczeństwo żywności — moduły DR-10; napoje spirytusowe — DR-10/DR-06 (akcyza).

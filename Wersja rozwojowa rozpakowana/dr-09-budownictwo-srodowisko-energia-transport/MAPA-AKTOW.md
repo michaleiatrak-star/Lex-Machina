@@ -65,6 +65,17 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 > podstawy prawnej, nie nieścisłością nazewniczą. Obie mają odrębne t.j.
 > (2024/900 i 2025/6) i odrębne akty bazowe (2005/1459 i 2018/1716).
 
+### Akty spoza map — uzupełnienie (plan P1, ELI 2026-12-02)
+
+| Akt / zakres | Bieżąca podstawa | Moduł / routing | Status runtime |
+|---|---|---|---|
+| Wsparcie przedsiębiorców energochłonnych (koszty energii) i podwyższony CIT art. 38ae | Dz.U. 2026 poz. 1584 (akt pierwotny, w życie 1.01.2027; wsparcie po decyzji KE) ✅ [VER] ELI 2026-12-02 | `mod-ustawa-wsparcie-energochlonnych-2027` | 🟢 B; fresh gate (decyzja KE, program, nabór) |
+| Działalność kosmiczna — zezwolenia, odpowiedzialność, rejestr | Dz.U. 2026 poz. 465 (akt pierwotny, w życie 18.04.2026) ✅ [VER] ELI 2026-12-02 | `mod-ustawa-dzialalnosc-kosmiczna` | 🟢 B |
+| Wielkoobszarowe tereny zdegradowane (Zachem, Organika-Azot, Tarnowskie Góry, Boruta, Wistom) | Dz.U. 2023 poz. 1719 (akt pierwotny, bez zmian) ✅ [VER] ELI 2026-12-02 | `mod-ustawa-wielkoobszarowe-tereny-zdegradowane` | 🟢 FULL |
+| Homologacja pojazdów i ich wyposażenia, indywidualne dopuszczenie | Dz.U. 2023 poz. 919 (akt pierwotny, w życie 1.07.2023) ✅ [VER] ELI 2026-12-02 | `mod-ustawy-homologacja-pojazdy-silniki` | 🟢 B |
+| Homologacja typu UE i nadzór rynku silników maszyn mobilnych nieporuszających się po drogach | Dz.U. 2020 poz. 1339 (akt pierwotny, bez zmian) ✅ [VER] ELI 2026-12-02 | `mod-ustawy-homologacja-pojazdy-silniki` | 🟢 B |
+
+
 ## Reguły runtime
 
 - każdy fizyczny moduł DR-09 pozostaje jawnie rejestrowany w tej mapie zgodnie z `check_rejestracja_modulow.py`;
