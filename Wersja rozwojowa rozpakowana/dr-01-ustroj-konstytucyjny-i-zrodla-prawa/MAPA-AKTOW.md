@@ -28,3 +28,11 @@ Mapa runtime pokazuje wyłącznie bieżący stan akt → moduł. Historia napraw
 - Dla ustaw ustrojowych i proceduralnych przed konkretnym powołaniem wykonaj fresh gate do ELI/ISAP.
 - Stan temporalny każdej jednostki ustala się na dzień sprawy; przed powołaniem wykonaj fresh gate.
 - `B+/COV` nie oznacza `FULL`.
+
+### Akty spoza map — uzupełnienie (plan P1, ELI 2026-12-02)
+
+| Akt / zakres | Bieżąca podstawa | Moduł / routing | Status runtime |
+|---|---|---|---|
+| Przepisy wprowadzające ustawę o organizacji i trybie postępowania przed Trybunałem Konstytucyjnym oraz ustawę o statusie sędziów Trybunału Konstytucyjnego | Dz.U. 2016 poz. 2074 (akt pierwotny; przepisy intertemporalne) ✅ [VER] ELI 2026-12-02 | `mod-przepisy-wprowadzajace-DR01` | B; intertemporalne |
+| Przepisy wprowadzające ustawę - Kodeks wyborczy | Dz.U. 2011 poz. 113 (akt pierwotny; przepisy intertemporalne) ✅ [VER] ELI 2026-12-02 | `mod-przepisy-wprowadzajace-DR01` | B; intertemporalne |
+| Przepisy wprowadzające ustawę o orderach i odznaczeniach, uchylające przepisy o tytułach honorowych oraz zmieniające niektóre ustawy | Dz.U. 1992 poz. 451 (akt pierwotny; przepisy intertemporalne) ✅ [VER] ELI 2026-12-02 | `mod-przepisy-wprowadzajace-DR01` | B; intertemporalne |

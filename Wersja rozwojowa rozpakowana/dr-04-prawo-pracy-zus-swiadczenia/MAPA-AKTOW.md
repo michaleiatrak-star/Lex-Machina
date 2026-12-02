@@ -60,6 +60,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | Osoby starsze, koordynacja opieki długoterminowej, bon senioralny | Dz.U. 2026 poz. 986 (akt pierwotny, w życie 7.08.2026); program: Dz.U. 2026 poz. 1277 ✅ [VER] ELI 2026-12-02 | `mod-ustawa-osoby-starsze-opieka-dlugoterminowa-bon-senioralny` | 🟢 B; fresh gate (kryterium dochodowe — M.P.) |
 | Kasy zapomogowo-pożyczkowe (KZP) | Dz.U. 2021 poz. 1666 (akt pierwotny, bez zmian) ✅ [VER] ELI 2026-12-02 | `mod-ustawa-kasy-zapomogowo-pozyczkowe` | 🟢 B |
 | Sądy pracy i ubezpieczeń społecznych — ustawa z 1985 r. (historyczna) | Dz.U. 1985 poz. 85 (akt pierwotny; 8 nowelizacji do 2003 r.) ✅ [VER] ELI 2026-12-02 | `mod-ustawa-sady-pracy-1985-historyczna` | 🟡 historyczna; wykładnia odesłań |
+| Przepisy wprowadzające Kodeks pracy | Dz.U. 1974 poz. 142 (akt pierwotny; przepisy intertemporalne) ✅ [VER] ELI 2026-12-02 | `mod-przepisy-wprowadzajace-DR04` | B; intertemporalne |
 
 
 ## Reguły runtime

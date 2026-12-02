@@ -2,7 +2,7 @@
 
 <!-- mapy_tj:start -->
 
-## Obowiązujące teksty jednolite — DR-07 (127)
+## Obowiązujące teksty jednolite — DR-07 (128)
 
 Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite z ELI przypisane do tej dziedziny (nagłówki **Akt:** modułów oraz katalog ELI), w konwencji modułów. Indeks core-law (RAG) czyta ten plik; routing modułów — tylko MAPA-AKTOW. Brzmienie przepisu zawsze z ELI.
 
@@ -19,6 +19,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | O zasadach realizacji programów w zakresie polityki spójności finansowanych w perspektywie finansowej 2014-2020 | Dz.U. 2020 poz. 818 t.j. | — | tytuł (heurystyka) |
 | PPP — o partnerstwie publiczno-prywatnym | Dz.U. 2023 poz. 1637 t.j.; zm. po t.j.: 2026/426 od 2026-04-14 | mod-ustawa-PPP-i-koncesja | nagłówek modułu |
 | PrNot — Prawo o notariacie | Dz.U. 2026 poz. 614 t.j.; zm. po t.j.: 2026/1099 [OD 2026-11-19: 2026/1099] | mod-PrNotariat-notariat-rejestry, mod-KPC-arbitraz-mediacja-ADR, mod-ustawa-komornicy-sadowi-zawod, mod-ustawa-notariat, mod-ustawa-odpowiedzialnosc-dyscyplinarna-zawodow | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające ustawę - Prawo zamówień publicznych | Dz.U. 2019 poz. 2020 (akt pierwotny, bez t.j.) | mod-przepisy-wprowadzajace-DR07 | nagłówek modułu |
 | PZP — Prawo zamówień publicznych | Dz.U. 2026 poz. 793 t.j.; zm. po t.j.: 2026/1347 [OD 2026-12-01: 2026/1347] | mod-PZP-dzial-I-podstawy-wylaczenia-szacowanie, mod-PZP-dzial-II-kwalifikacja-kryteria-uniewaznienie, mod-PZP-dzial-IV-szczegolne-instrumenty, mod-PZP-dzial-V-VI-sektorowe-obronne-infrastruktura-krytyczna, mod-PZP-dzial-XI-XII-kontrola-kary-UZP, mod-PZP-fundusze-UE-podwojny-rezim, mod-PZP-opis-przedmiotu-zakaz-znakow-towarowych, mod-PZP-otwarcie-badanie-ofert-przebieg-KIO, mod-PZP-uzupelnienie-pokrycia-2026, mod-PZP-wykonanie-umowy-compliance, mod-PZP-zamowienia-publiczne-KIO, mod-ustawa-PPP-i-koncesja, mod-ustawa-PZP-certyfikacja-wykonawcow, mod-ustawa-RIO-regionalne-izby, mod-ustawa-arbitraz-mediacja, mod-ustawa-dyscyplina-finansow-publicznych, mod-ustawa-fundusze-UE-pomoc-publiczna, mod-ISO-37001-antykorupcja, mod-ISO-37301-compliance-management, mod-PZP-zamowienia-obronne-bezpieczenstwa, mod-ustawa-sygnalisci | nagłówek modułu |
 | Rozporządzenie Ministra Aktywów Państwowych — w sprawie udzielania pomocy na inwestycje wspierające robotyzację i cyfryzację w przedsiębiorstwach w ramach Krajowego Planu Odbudowy i Zwiększania Odporności | Dz.U. 2025 poz. 628 t.j. | — | podstawa prawna: o zasadach prowadzenia polityki rozwoju |
 | Rozporządzenie Ministra Cyfryzacji — w sprawie udzielania pomocy publicznej i pomocy de minimis na cyfrową dostępność i ponowne wykorzystanie informacji w ramach programu Fundusze Europejskie na Rozwój Cyfrowy 2021-2027 | Dz.U. 2025 poz. 1495 t.j. | — | podstawa prawna: UZRFE |

@@ -2,7 +2,7 @@
 
 <!-- mapy_tj:start -->
 
-## Obowiązujące teksty jednolite — DR-06 (245)
+## Obowiązujące teksty jednolite — DR-06 (248)
 
 Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite z ELI przypisane do tej dziedziny (nagłówki **Akt:** modułów oraz katalog ELI), w konwencji modułów. Indeks core-law (RAG) czyta ten plik; routing modułów — tylko MAPA-AKTOW. Brzmienie przepisu zawsze z ELI.
 
@@ -64,6 +64,9 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | PPSA — Prawo o postępowaniu przed sądami administracyjnymi | Dz.U. 2026 poz. 143 t.j.; zm. po t.j.: 2025/1882 od 2026-03-01, 2026/846 od 2026-06-26, 2023/1860 [OD 2029-10-01: 2023/1860] | mod-KPA-current-state-COV, mod-KPA-decyzja-i-odwolanie, mod-KPA-mechanizmy-w-toku-sprawy, mod-KPA-postepowanie-administracyjne, mod-KPA-tryby-nadzwyczajne-i-strategia, mod-PPSA-orzeczenia-sadowe-rozdzial-10, mod-PPSA-posiedzenia-sadowe-rozdzial-7, mod-PPSA-terminy-kasacja-prawo-pomocy, mod-PPSA-uzupelnienie-pokrycia-2026, mod-UDIP-dostep-informacji-publicznej, mod-UPEA-egzekucja-administracyjna, mod-ustawa-RPD, mod-ustawa-SKO, mod-ustawa-cudzoziemcy, mod-ustawa-dostepnosc-niepelnosprawni, mod-ustawa-petycje, mod-ustawa-skargi-przewleklosc-dostep-sadu, mod-ustawa-wojewoda-administracja-rzadowa, mod-KAS-kontrola-celno-skarbowa, mod-JST-ustroj-samorzad-gminny-powiatowy-wojewodztwa, mod-kontrola-administracji-inspekcje, mod-skargi-na-prawo-miejscowe-WSA-NSA, mod-ustawa-samorzad-wojewodztwa, mod-UODO-postepowanie-ochrona-danych, mod-KSCU-koszty-sadowe-i-pomoc-prawna, mod-PrProkuratura-organy-ochrony-prawa, mod-ustawa-adwokatura, mod-ustawa-odpowiedzialnosc-dyscyplinarna-zawodow, mod-ustawa-radcowie-prawni, mod-ustawa-regulatorzy-UOKiK-URE-UKE-KNF, mod-ustawa-rzecznicy-patentowi-zawod | nagłówek modułu |
 | Prawo bankowe | Dz.U. 2026 poz. 38 t.j.; zm. po t.j.: 2026/331 od 2026-03-28, 2026/340 od 2026-03-31, 2026/1206 od 2026-09-29, 2026/846 od 2026-10-01, 2026/176 [OD 2027-02-18: 2026/176], 2026/644 [OD 2030-01-10: 2026/644] | — | tytuł (heurystyka) |
 | Prawo celne | Dz.U. 2024 poz. 1373 t.j. | — | tytuł (heurystyka) |
+| Przepisy — Przepisy wprowadzające ustawę - Prawo celne | Dz.U. 2004 poz. 623 (akt pierwotny, bez t.j.) | mod-przepisy-wprowadzajace-DR06 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające ustawę o finansach publicznych | Dz.U. 2009 poz. 1241 (akt pierwotny, bez t.j.) | mod-przepisy-wprowadzajace-DR06 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające ustawę o Krajowej Administracji Skarbowej | Dz.U. 2016 poz. 1948 (akt pierwotny, bez t.j.) | mod-przepisy-wprowadzajace-DR06 | nagłówek modułu |
 | Rozporządzenie Ministra Finansów i Gospodarki — w sprawie szczegółowego zakresu danych zawartych w informacji o opodatkowaniu wyrównawczym | Dz.U. 2026 poz. 571 (akt pierwotny, bez t.j.) | mod-ustawa-podatek-wyrownawczy-Filar-2 | nagłówek modułu |
 | Rozporządzenie Ministra Finansów i Gospodarki — w sprawie szczegółowego zakresu danych zawartych w informacji o prowadzeniu OKI | Dz.U. 2026 poz. 1569 (akt pierwotny, bez t.j.) | mod-ustawa-OKI-osobiste-konta-inwestycyjne | nagłówek modułu |
 | Rozporządzenie Ministra Finansów — w sprawie cen transferowych w zakresie podatku dochodowego od osób fizycznych | Dz.U. 2023 poz. 1349 t.j. | — | podstawa prawna: PIT |

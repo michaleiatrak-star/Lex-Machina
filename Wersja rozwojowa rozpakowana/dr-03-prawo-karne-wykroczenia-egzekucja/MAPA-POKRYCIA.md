@@ -75,6 +75,12 @@ Mapa zawiera wyłącznie bieżący stan pokrycia. Historia zmian i wcześniejsze
 |---|---|
 | opłaty w sprawach karnych | 🟢 B+ / COV |
 
+## Akty spoza map — uzupełnienie 2026-12
+
+| Zakres | Status bieżący | Główny moduł |
+|---|---|---|
+| Przepisy wprowadzające Kodeks postępowania w sprawach o wykroczenia | B (przepisy własne ustaw wprowadzających) | `mod-przepisy-wprowadzajace-DR03.md` |
+
 ## Aktywne luki
 
 1. Wszystkie akty F-108 przypisane do DR-03 mają B+/COV; KW ma pełny indeks rozdziałów I–XIX oraz fizyczny moduł dla wcześniej brakujących art. 65–69.

@@ -1,8 +1,8 @@
-6c99a080607b71cfe7df2d40154b99c0164e4dae655da6082d437bcf5261f04b  ./KATALOG-TJ.md
-becd58707518a250c2a22002858bd24e103b9c05bf384b15c4d386c6f2b3e2f6  ./MAPA-AKTOW.md
-df90749f7ba4a3b162c670fb50dcc853f53e979ea56a7e0d7270963c92337761  ./MAPA-POKRYCIA.md
+c9099c6db1d0360b633e6e39b91437e3d92f5a6487c09617fccbaeea98b3aea2  ./KATALOG-TJ.md
+5803da25eddfa8efc6a87d6e35cd38f702749014d31ad418a98b1903de9e7399  ./MAPA-AKTOW.md
+687e3e36469ed053dad761ac32adaaf36eec02dfa06025f7fa1c1e7077d4bf94  ./MAPA-POKRYCIA.md
 5bb12ce059b79b514a3d11ba63efd201748c8e3a064a8f97bf576eace6a83782  ./PORTABILITY-MANIFEST.md
-95a26b7f559c35f8fb4ae014d91d98d208582212cac8b8dd0b26a35e65ffeeff  ./SKILL.md
+871067d99e9fb4a031cb8305f39e3481f428c7419118ba87436aaebb953e973c  ./SKILL.md
 5681f9c71bd5ec9f182f0618b4a75d9711a50f1d57cb6788f5a98b5b4603e99b  ./agents/openai.yaml
 d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6  ./assets/icon.svg
 c5d740e421d81e6a37f3c7d2994012a320a9278abd0072419e1b0a2fa27e8817  ./modules/mod-JST-ustroj-samorzad-gminny-powiatowy-wojewodztwa.md
@@ -15,6 +15,7 @@ a4fcb82cca2231de8ecfcd4f9a71f31051baa7037b30568b0971cc00be3da34f  ./modules/mod-
 6a646d11f5568b7db40bb770be5afd182168928b942421db60fe58dc804c376b  ./modules/mod-lokalne-podatki-oplaty-taryfy.md
 75daeae3fab364db9ed891c5797fe80eb1e4e25679aca55d2c02e1ab84a9b16d  ./modules/mod-nadzor-wojewody-RIO-legalnosc-uchwal.md
 d61ec64b103588fcfad0c4c675766cfc96cdc2079b17171ee680dbdd1d9fc347  ./modules/mod-procedury-JST-statuty-regulaminy.md
+66af8168786118646e64abe31d0d5d249c90f12af5987204db161c3d2859c951  ./modules/mod-przepisy-wprowadzajace-DR08.md
 a1a93bbf2b88c5f4ea3deb5c6e359468ed32e50305b0e45c2222f627a487fe2e  ./modules/mod-skargi-na-prawo-miejscowe-WSA-NSA.md
 89449438eee808c77d12fe822dfb01493162251be31a64bf16405a68abe0b579  ./modules/mod-ustawa-dochody-JST.md
 d0a74fd2c1bbe3bf8b9028a19b4fe915c9af0dd889ced7b90959ca2248549d6a  ./modules/mod-ustawa-komunalne-wod-kan-transport-czystosc.md
@@ -26,4 +27,4 @@ cab49b2a7cadd4754f59f07ce7d6553653f1ea2848623d4daf56e01eea891633  ./modules/mod-
 e2438b7e265786bcfc7b77b24e68725beb3a5167159d43a236bb722104168176  ./modules/mod-ustawa-zarzadzanie-kryzysowe.md
 6016b5c1da22ab4bf0dcd2e5c967e988f402350a54bfd66bbc5e2895fc5e16b3  ./modules/mod-wojewoda-administracja-rzadowa-current-state-COV.md
 f1b63a85239328fd442bcd6911751df8aa1572cfb0322f02cba6c4a19aab2dfe  ./modules/mod-zwiazki-metropolitalne.md
-9b48ae9868fdaa4833c3e08c63ff6281c09993c3d51126b022326c7f4c8253a0  ./references/CHANGELOG.md
+9b5d624162e7608f4bf632e7cfc2c5bf5e57b3349beab54d597bbaf7700ffef5  ./references/CHANGELOG.md

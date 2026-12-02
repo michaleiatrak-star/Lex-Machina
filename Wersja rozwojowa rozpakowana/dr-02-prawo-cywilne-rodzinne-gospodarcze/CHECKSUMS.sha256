@@ -1,8 +1,8 @@
-93636fb924c128790573cada81c047f2f2164e4a35a6166587f1d744672707db  ./KATALOG-TJ.md
-228f98da8b6501d5ca3ae9f78e0ae8c78f238721f178a91c8548cb20fdcc536e  ./MAPA-AKTOW.md
-eefeefabfb2e26a1dbd1380a749cfa31539d2c9fdfdb5ce9893f5eb505866c91  ./MAPA-POKRYCIA.md
+04bf2a2f063d5b7152fac3bd93ecbb16ccf3cdd66f1e5d981d182c6f5ad80b53  ./KATALOG-TJ.md
+274c313cfc809d8ec571a7601a9067b4bcc184b9adaf804747fe5d4c93a08785  ./MAPA-AKTOW.md
+c5d5adcfa2677b8007688d350b1e1c42e9de599ddbfaa6270b63a74f55509891  ./MAPA-POKRYCIA.md
 cd7bd68c282c1dd8fc5b99072282ebc1b74eddbaf3985b53ebb69ec554af1413  ./PORTABILITY-MANIFEST.md
-92cdea10369324b10429fe6b927d10ea86e8df954149b6952771b9702ec3e301  ./SKILL.md
+0b5037084fcf634e2c883f252a83de3f13ffa4390174b1bbf28b6b955cf8b46c  ./SKILL.md
 069bc49db133821e80d2750404468587e1e29b9982151c0e333c89f68c55a153  ./agents/openai.yaml
 d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6  ./assets/icon.svg
 cc593297b031c62abf297375b063f57f1021c7b9d69c8fe22018c60d55414566  ./modules/kc-zobowiazania/czesc-01-przedawnienie-kara-umowna-wady-wzbogacenie-odsetki.md
@@ -81,6 +81,7 @@ f95cc9100c39af9c39d38205b0a941041da6ecb38270fe316393d0252902c1fa  ./modules/mod-
 c1f04942873f9af0c2c479707840ba1a84d8c90854b7de73d4aa2b61207e8fc5  ./modules/mod-prawo-przedsiebiorcow.md
 20c8e7c5177c0172915c939983e80e7487f9c9e230be5a0f50b8d2f2390403d0  ./modules/mod-prawo-spoldzielcze.md
 5e7f3d3d3b49f2d5b0b9b6e4fa19f76a0a67d3a61e0a9267061ba009fdbcb3ec  ./modules/mod-prawo-wekslowe-czekowe.md
+7e8bc4fa6742c83ceffff2b997c573f54169109c9ffc5cf9d585788ca1c8ba52  ./modules/mod-przepisy-wprowadzajace-DR02.md
 74de2e863829b6387d5876b9911fc1feaef95f381c364ac7ed098272fdaee144  ./modules/mod-reklama-wobec-nieletnich.md
 8f2fabd7d0ec1f2fc825e05710331022955a5afd02500982c6228a83eff63f90  ./modules/mod-rzeczy-znalezione-zasiedzenie.md
 690740831daf787dcb38d31793496110d743c728726b945ec1ccba498dba8e71  ./modules/mod-sklad-sadu-liczba-sedziow.md
@@ -111,9 +112,9 @@ a6c690ccdeb2d1224a4169abae9d724a8b1ab7a33107f151791adac383aaef3a  ./modules/mod-
 b29cb43577bb9f9041e8873c92b96c12c5b3146f74b48b92044d686e7f079995  ./modules/mod-ustawa-timeshare-zastaw-rejestrowy.md
 69616470caa63a5a4ad31a96b4ea1bda8f3265c05ee6114f157668234e0a666a  ./modules/mod-ustawa-ubezpieczenia-obowiazkowe-UFG-PBUK.md
 8e37c15cf15c480bf8a20b5aa8f745be6ee02c0b90f6a2d11310b84e34386692  ./modules/mod-ustawa-zastaw-rejestrowy.md
-7766a66739e077dd8789bceea2165320c97dcecce311f2ad3e2dfd43fb619f55  ./modules/mod-ustawa-zwrot-korzysci-Skarb-Panstwa-1990.md
+dab65ce075cb36988d5027bc24652f9acdff53cf662177207d993acc89612b60  ./modules/mod-ustawa-zwrot-korzysci-Skarb-Panstwa-1990.md
 8cea8adf63670a0de3612f63495d97695a6c93ddf665e8250cddea9b65ac5daf  ./modules/mod-wekslowe-kontrola-przedsiebiorcy-koncesje.md
-7d80c0391ce3d90e3c6377231df4637f9b4460c727f0055514d3982d0c1e6540  ./references/CHANGELOG.md
+dd7ce51a5a6e9fa7de1f4e4085d6bb22f74b7b93b71b9b7eaf6706d0522708d4  ./references/CHANGELOG.md
 4d51963f97e602ce7096f71b128555e98a58e34f91ce0b97b0f8cc4f04c31824  ./references/HISTORIA-ZMIAN-PLIKOW.md
 75f689351857edca8c4ab78f188cc885b289b14e26f549431869548fcbd21c46  ./references/REJESTR-ZRODEL.json
 df54acfa82cfd439fe06603cd0c54dba3494c9337c0a016f9f3d961dde35cd59  ./references/insolvency/coverage-summary.json

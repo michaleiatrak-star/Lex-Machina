@@ -1,8 +1,8 @@
-5112464ceed5978b37b9bc68207dfeebe44051db74549b42ebd52a3bbceff4e7  ./KATALOG-TJ.md
-2222ad95a5af8ec882e9ef84d40d9426a542bcae354e2682e135e2b5295feb3f  ./MAPA-AKTOW.md
-07b354fe610f54e76c37859ede687a027bf45e3551994233b45b67939a2a5211  ./MAPA-POKRYCIA.md
+286b0429c7cdf1a9726ad921f134c234a8894698a96a85ef4d861b0d48ba5e66  ./KATALOG-TJ.md
+57fc0d02f68cff7fe2b400844ce9c0faeeae5c070a2e4f0b18e75bd9c39c29da  ./MAPA-AKTOW.md
+45e6b02208be6e21ef104eb7300b235a42772566bad58bc37b9920ec19c51479  ./MAPA-POKRYCIA.md
 1f31019a1365f4cda2e6f4849e64b29cd2e793be0f09a763518d451db6a7a2b5  ./PORTABILITY-MANIFEST.md
-8e0f351166f31f3b3b5a06260e47df3a67b4c48c03a516f0a3e3171cbe067484  ./SKILL.md
+f438b58949d5a701a8a20063c8ee64323732c3d721edeca3d5b3f52ee0617873  ./SKILL.md
 d233400387309c7a87d8e09858b5dc021fd6eac8faf77bf09dc6e4c1432c35ca  ./agents/openai.yaml
 0cdb7990dea3ad89ead04743eeac2dc58c119fb0b8b4a01499a21237f155bc1a  ./assets/icon.svg
 55f46498f36c41c114278eff66341d4a49c707452af550674e386195bb58b873  ./modules/mod-PZP-dzial-I-podstawy-wylaczenia-szacowanie.md
@@ -17,6 +17,7 @@ f8a051f56efe7bbf47f5001e4977eb904de14c78ea606d5f5472dc27ff748a42  ./modules/mod-
 fb3afce1d22add8e51f3f6c9ebb8a1b94cca5b85b34ad44429a13c71060eb197  ./modules/mod-PZP-wykonanie-umowy-compliance.md
 362b638bc25b51b08b604e98b1ab10f3a6a7e58c8fa85c934068cea9bf05b8f0  ./modules/mod-PZP-zamowienia-publiczne-KIO.md
 a1c1226772eff51a6c10fa36ecece1bca5aa6460ba4428e064e80d4431c2e85a  ./modules/mod-PrNotariat-notariat-rejestry.md
+358e688e849b648171b7bbd4178d8ea1cd9a1b5a3bc8443d477d2e423de950ec  ./modules/mod-przepisy-wprowadzajace-DR07.md
 e73b5990493f8a876ea301a4e972c10a4a14111c884a8c53d86952cd98431f05  ./modules/mod-ustawa-NIK.md
 f67300ddc9aca0cfccd64b896bab63c8e32f3cad2d27917064145b350b0c469c  ./modules/mod-ustawa-PPP-i-koncesja.md
 6cec98edbad18ee4d7aff192583cdd11e223990ec398377d415c73d464f521e5  ./modules/mod-ustawa-PZP-certyfikacja-wykonawcow.md
@@ -25,5 +26,5 @@ f67300ddc9aca0cfccd64b896bab63c8e32f3cad2d27917064145b350b0c469c  ./modules/mod-
 ce3b2809064bb504442511703d57d957562d6bec2d78fb91c7b355e426398ee3  ./modules/mod-ustawa-arbitraz-mediacja.md
 fae2706ee03c4adc03d7a735a421f31d3921c1b3c02dbe9f896eadec1e316813  ./modules/mod-ustawa-dyscyplina-finansow-publicznych.md
 9bf785ccad53790942af19d06a6729e840dad79a768bb0e7b6d36a64795cf17f  ./modules/mod-ustawa-fundusze-UE-pomoc-publiczna.md
-6efcfbce54621cd7218c12f57869b92efae0fd192dfe559cebc3e1b4d9888c87  ./references/CHANGELOG.md
+e0f0d015afc8be4c26a5943692dfbd872fcd0b5f213b634d325c4ada17950ce0  ./references/CHANGELOG.md
 4925736ce9856044215d5b0986eda1a9e0d15a01926bb7fabcbdbadab36a6b59  ./references/HISTORIA-ZMIAN-PLIKOW.md

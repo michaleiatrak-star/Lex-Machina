@@ -1,6 +1,6 @@
 ---
 name: dr-13-sluzby-bezpieczenstwo-informacje-niejawne
-version: "3.28"
+version: "3.29"
 description: "Służby, bezpieczeństwo i informacje niejawne: Policja, ABW/AW i inne służby, obrona, ochrona informacji niejawnych oraz publicznoprawne ramy bezpieczeństwa."
 dependencies:
   requires:
@@ -78,7 +78,7 @@ Przy sprawach z tej dziedziny rozważ doładowanie (`view`) definicji:
 
 Ta dziedzina nie ma dedykowanego pliku w `prawo-polskie-v2/krajowe/shared/definicje/`. Służby, bezpieczeństwo, informacje niejawne — pojęcia (informacja niejawna, klauzula, dostęp) zdefiniowane wprost w ustawie o ochronie informacji niejawnych i pokryte w mod-ustawa-informacje-niejawne. Żaden plik prawo-polskie-v2/krajowe/shared/definicje/ nie obejmuje tej dziedziny.
 <!-- lex:wykonuje-aplikacja: REJESTR-MODULOW -->
-## Moduły (12 łącznie — ✓ 12 OK, ☐ 0 STUB)
+## Moduły (13 łącznie — ✓ 13 OK, ☐ 0 STUB)
 
 **NAPRAWA 2026-08-13:** dodano `mod-ustawa-SKW-SWW.md` — zamyka F-59:
 SKW i SWW (wojskowe służby specjalne) nie miały dedykowanego pokrycia,
@@ -177,6 +177,8 @@ OCHRONA PRZECIWPOŻAROWA:
                WARN-29 zamknięty 2026-07-07 — trzy akty, jeden moduł domenowy;
                dyscyplinarka PSP rozdz. 11, status stowarzyszeniowy OSP,
                obowiązki właściciela obiektu w zakresie ppoż.)
+  [✓] NOWY  mod-przepisy-wprowadzajace-DR13
+              (przepisy wprowadzające (DR-13): przepisy intertemporalne i przejściowe ustaw wprowadzających, z pominięciem przepisów zmieniających)
 ```
 
 ---

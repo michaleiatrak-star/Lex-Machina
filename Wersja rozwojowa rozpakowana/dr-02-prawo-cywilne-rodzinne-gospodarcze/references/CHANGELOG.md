@@ -1,5 +1,6 @@
 # CHANGELOG — dr-02-prawo-cywilne-rodzinne-gospodarcze
 
+- 3.134 (2026-12-02): Akty spoza map, plan P1: 36 przepisów wprowadzających (przepisy intertemporalne) w modułach zbiorczych DR-01..DR-13
 - 3.133 (2026-12-02): Akty spoza map, plan P1: 27 ustaw z ELI — moduły, MAPA-AKTOW, MAPA-POKRYCIA, ROUTING-MAP, mapa_dzu, KATALOG-TJ
 - 3.132 (2026-12-01): Windows: ścieżki z / (relpath), odczyt i zapis plików w UTF-8, pdftotext na zamkniętym pliku tymczasowym z -enc UTF-8, ścieżki macOS/Linux posix w wyborze przeglądarki, test KIO bez wyjątku przy awarii źródła; audyt: aliasy DU/2026/1519 i DU/2023/1075 (ELI), T15 tylko wiersze tabel, T31 bez wzmianek w nawiasie i z nazwami złożonymi (zgłoszenie 2026-12)
 - 3.131 (2026-11-19): Środki odwoławcze w praktyce (sekcja dodana 2026-11-19): wybór środka, wymogi treści i praktyka zarzutów ze wskazanych źródeł (P1–P10, URL), przepisy z t.j. ELI 2026-11-19; orzeczenia ze źródeł wtórnych [ORZ-DO-WERYFIKACJI]; korekty tez sprzed t.j.

@@ -1,0 +1,67 @@
+---
+module: przepisy-wprowadzajace-DR02
+version: "1.0"
+verified_on: "2026-12-02"
+coverage: "B — przepisy własne (intertemporalne i przejściowe) 7 ustaw wprowadzających; przepisy zmieniające pominięte"
+source_policy: "RZĄD 1 only"
+---
+
+# Przepisy wprowadzające — prawo cywilne, rodzinne i gospodarcze
+
+**Akt:** Przepisy wprowadzające kodeks cywilny — Dz.U. 1964 poz. 94 (akt pierwotny, bez t.j.; 9 zmian; ELI 2026-12-02).
+**Akt:** Przepisy wprowadzające Kodeks postępowania cywilnego — Dz.U. 1964 poz. 297 (akt pierwotny, bez t.j.; 5 zmian; ELI 2026-12-02).
+**Akt:** Przepisy wprowadzające kodeks rodzinny i opiekuńczy — Dz.U. 1964 poz. 60 (akt pierwotny, bez t.j.; 1 zmiana; ELI 2026-12-02).
+**Akt:** Przepisy wprowadzające ustawę o Krajowym Rejestrze Sądowym — Dz.U. 1997 poz. 770 (akt pierwotny, bez t.j.; ELI 2026-12-02).
+**Akt:** Przepisy wprowadzające ustawę — Prawo przedsiębiorców oraz inne ustawy dotyczące działalności gospodarczej — Dz.U. 2018 poz. 650 (akt pierwotny; ELI 2026-12-02).
+**Akt:** Przepisy wprowadzające ustawę o zasadach zarządzania mieniem państwowym — Dz.U. 2016 poz. 2260 (akt pierwotny, bez t.j.; ELI 2026-12-02).
+**Akt:** Przepisy wprowadzające ustawę o działalności pożytku publicznego i o wolontariacie — Dz.U. 2003 poz. 874 (akt pierwotny, bez t.j.; ELI 2026-12-02).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Odczyt z tekstów ELI (tekst pierwotny). Ustawy były nowelizowane — przed powołaniem sprawdź brzmienie w aktach zmieniających (ELI: „Akty zmieniające”).
+
+## Kiedy sięgać
+
+Zdarzenie, stosunek prawny, postępowanie albo wpis sprzed wejścia w życie kodeksu lub ustawy głównej. Przepisy zmieniające inne ustawy (większość artykułów ustaw z 1997, 2003, 2016, 2018) działają już w tekstach jednolitych tamtych ustaw — tu tylko przepisy własne.
+
+## 1. Przepisy wprowadzające KC (1964) — intertemporalne
+
+| Kwestia | Reguła | Przepis |
+|---|---|---|
+| Zasada | do stosunków sprzed 1.01.1965 prawo dotychczasowe, chyba że dalsze przepisy stanowią inaczej | art. XXVI |
+| Zdolność | od 1.01.1965 według KC; ważność czynności sprzed 1965 osób bez pełnej zdolności — przepisy dotychczasowe | art. XXVII |
+| Uznanie za zmarłego (wojna) | terminy szczególne | art. XXVIII–XXXIV |
+| Przedawnienie roszczeń nieprzedawnionych 1.01.1965 | przepisy KC, z regułami biegu | art. XXXV–XXXVI |
+| Prawa rzeczowe | pozostają w mocy; treść według KC | art. XXXVII–XL |
+| Zasiedzenie rozpoczęte przed 1965 | od 1.01.1965 przepisy KC | art. XLI–XLIV |
+| Zastaw, dożywocie, posiadanie | według KC od 1.01.1965 | art. XLV–XLVIII |
+| Zobowiązania sprzed 1965 | KC do skutków zdarzeń po 1.01.1965 niezwiązanych z istotą stosunku (m.in. przejście praw, odnowienie, potrącenie); wskazane umowy ciągłe — KC | art. XLIX–L |
+| Spadki | prawo z chwili śmierci spadkodawcy; testament, jego odwołanie i zrzeczenie się dziedziczenia — zdolność, forma i wady oświadczenia według prawa z chwili złożenia oświadczenia; zbycie spadku — prawo z chwili umowy; dział spadku — KC | art. LI–LIII |
+| Gospodarstwa rolne w spadkach | reguły szczególne (m.in. data 5.07.1963) | art. LV–LXIII |
+| Wątpliwość | KC | art. LXIV |
+| Odesłania i pojęcie „ustawy” | odesłania do uchylonych przepisów — do KC; „ustawa” = każdy obowiązujący przepis | art. XI, XVI |
+
+## 2. Przepisy wprowadzające KPC (1964)
+
+Postępowania wszczęte przed 1.01.1965 — od tej chwili według KPC (art. XV); sprawy po orzeczeniu I instancji (art. XVI); sprawy spadkowe z gospodarstwem rolnym (art. XX); odesłania do uchylonych przepisów (art. X); „ustawa” = każdy obowiązujący przepis (art. XI).
+
+## 3. Przepisy wprowadzające KRO (1964)
+
+KRO do stosunków sprzed 1965, chyba że ustawa stanowi inaczej (art. V); zawarcie i ważność małżeństwa — prawo z chwili zawarcia (art. VI); ustanie małżeństwa przed 1965 (art. VII); ustroje majątkowe (art. VIII–IX); sprawy o pochodzenie w toku (art. X); przysposobienie dawne (art. XII–XIII).
+
+## 4. Przepisy wprowadzające ustawę o KRS (1997)
+
+Wejście w życie KRS 1.01.2001 (art. 1); sprawy ewidencyjne i rejestrowe w toku (art. 2–6); obowiązek przerejestrowania podmiotów z ewidencji i dawnych rejestrów — wniosek do 31.12.2003 i skutki uchybienia (art. 7–10). Pytanie o skutki braku przerejestrowania spółki lub stowarzyszenia — tu.
+
+## 5. Przepisy wprowadzające Prawo przedsiębiorców (2018)
+
+Uchylenie ustawy z 1982 r. o drobnej wytwórczości zagranicznych osób, ustawy o swobodzie działalności gospodarczej i ustawy o świadczeniu usług na terytorium RP (art. 191–193); postępowania i kontrole w toku (art. 196, 200, 205–206); zawieszenia (art. 197); koncesje i zezwolenia sprzed zmiany (art. 198); CEIDG (art. 202–209); Rzecznik MŚP (art. 210); oddziały i przedstawicielstwa przedsiębiorców zagranicznych (art. 211–214); przepisy wykonawcze (art. 215 i nast.).
+
+## 6. Przepisy wprowadzające ustawę o mieniu państwowym (2016)
+
+Likwidacja urzędu ministra Skarbu Państwa i przejęcie spraw (art. 96–104); umowy i prywatyzacja (art. 105–110); uprawnieni pracownicy (art. 112); ewidencja majątku SP (art. 114); odesłania w statutach do ministra Skarbu Państwa (art. 115); Rada do spraw spółek z udziałem SP (art. 132); uchylenie ustawy z 1996 r. o wykonywaniu uprawnień SP (art. 133).
+
+## 7. Przepisy wprowadzające ustawę o pożytku publicznym (2003)
+
+Wpis organizacji pożytku publicznego (art. 22), dawne umowy (art. 23).
+
+## 8. Powiązania
+
+KC — `mod-KC-current-state-COV`; KPC — `mod-KPC-current-state-COV`; Prawo przedsiębiorców — `mod-prawo-przedsiebiorcow`; fundacje i stowarzyszenia — `mod-ustawa-fundacje-stowarzyszenia`.

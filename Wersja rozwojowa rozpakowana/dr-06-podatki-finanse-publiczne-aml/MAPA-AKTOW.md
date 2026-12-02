@@ -63,6 +63,9 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | Osobiste konta inwestycyjne (OKI) i podatek od wartości aktywów | Dz.U. 2026 poz. 1098 (akt pierwotny, w życie 1.01.2027); rozporządzenia Dz.U. 2026 poz. 1569, 1578 ✅ [VER] ELI 2026-12-02 | `mod-ustawa-OKI-osobiste-konta-inwestycyjne` | 🟢 B; fresh gate (stawka z M.P.) |
 | System Informacji Finansowej (SInF) — centralny rejestr rachunków | Dz.U. 2023 poz. 180 (akt pierwotny); zm. 2026/1206 [OD 2027-01-11: 2026/1206] (art. 37) ✅ [VER] ELI 2026-12-02 | `mod-ustawa-System-Informacji-Finansowej-SInF` | 🟢 B |
 | Opodatkowanie wyrównawcze grup (Filar II: IIR, QDMTT, UTPR) | Dz.U. 2024 poz. 1685 (akt pierwotny, w życie 1.01.2025; zm. 2026/347 art. 4) ✅ [VER] ELI 2026-12-02 | `mod-ustawa-podatek-wyrownawczy-Filar-2` | 🟢 B/COV; rachunek z przepisu |
+| Przepisy wprowadzające ustawę o Krajowej Administracji Skarbowej | Dz.U. 2016 poz. 1948 (akt pierwotny; przepisy intertemporalne) ✅ [VER] ELI 2026-12-02 | `mod-przepisy-wprowadzajace-DR06` | B; intertemporalne |
+| Przepisy wprowadzające ustawę o finansach publicznych | Dz.U. 2009 poz. 1241 (akt pierwotny; przepisy intertemporalne) ✅ [VER] ELI 2026-12-02 | `mod-przepisy-wprowadzajace-DR06` | B; intertemporalne |
+| Przepisy wprowadzające ustawę - Prawo celne | Dz.U. 2004 poz. 623 (akt pierwotny; przepisy intertemporalne) ✅ [VER] ELI 2026-12-02 | `mod-przepisy-wprowadzajace-DR06` | B; intertemporalne |
 
 
 ## Reguły runtime

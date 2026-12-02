@@ -2,7 +2,7 @@
 
 <!-- mapy_tj:start -->
 
-## Obowiązujące teksty jednolite — DR-05 (454)
+## Obowiązujące teksty jednolite — DR-05 (456)
 
 Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite z ELI przypisane do tej dziedziny (nagłówki **Akt:** modułów oraz katalog ELI), w konwencji modułów. Indeks core-law (RAG) czyta ten plik; routing modułów — tylko MAPA-AKTOW. Brzmienie przepisu zawsze z ELI.
 
@@ -288,6 +288,8 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | Prawo o miarach | Dz.U. 2022 poz. 2063 t.j. | — | brak trafienia — domyślnie DR-05, do przypisania |
 | Prawo o zgromadzeniach | Dz.U. 2022 poz. 1389 t.j. | — | brak trafienia — domyślnie DR-05, do przypisania |
 | Prawo probiercze | Dz.U. 2023 poz. 536 t.j. | — | brak trafienia — domyślnie DR-05, do przypisania |
+| Przepisy — Przepisy wprowadzające ustawy reformujące funkcjonowanie gospodarki i administracji publicznej | Dz.U. 1996 poz. 497 (akt pierwotny, bez t.j.) | mod-przepisy-wprowadzajace-DR05 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające ustawę - Prawo o ustroju sądów administracyjnych i ustawę - Prawo o postępowaniu przed sądami administracyjnymi | Dz.U. 2002 poz. 1271 (akt pierwotny, bez t.j.) | mod-przepisy-wprowadzajace-DR05 | nagłówek modułu |
 | Rozporządzenie Ministra - Szefa Urzędu Rady Ministrów — w sprawie nadania osobowości prawnej Drukarni Księży Werbistów | Dz.U. 2015 poz. 1683 t.j. | — | podstawa prawna: o stosunku Państwa do Kościoła Katolickiego w Rzeczypospolit |
 | Rozporządzenie Ministra - Szefa Urzędu Rady Ministrów — w sprawie nadania osobowości prawnej Federacji Bibliotek Kościelnych - Fides z siedzibą w Warszawie | Dz.U. 2022 poz. 802 t.j. | — | podstawa prawna: o stosunku Państwa do Kościoła Katolickiego w Rzeczypospolit |
 | Rozporządzenie Ministra - Szefa Urzędu Rady Ministrów — w sprawie nadania osobowości prawnej Katolickiemu Stowarzyszeniu Młodzieży w Warszawie | Dz.U. 2019 poz. 479 t.j. | — | podstawa prawna: o stosunku Państwa do Kościoła Katolickiego w Rzeczypospolit |

@@ -2,7 +2,7 @@
 
 <!-- mapy_tj:start -->
 
-## Obowiązujące teksty jednolite — DR-08 (90)
+## Obowiązujące teksty jednolite — DR-08 (92)
 
 Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite z ELI przypisane do tej dziedziny (nagłówki **Akt:** modułów oraz katalog ELI), w konwencji modułów. Indeks core-law (RAG) czyta ten plik; routing modułów — tylko MAPA-AKTOW. Brzmienie przepisu zawsze z ELI.
 
@@ -24,6 +24,8 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | O zawodzie ratownika medycznego oraz samorządzie ratowników medycznych | Dz.U. 2026 poz. 1422 t.j. | — | tytuł (heurystyka) |
 | Obwieszczenie Ministra Klimatu i Środowiska — w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Klimatu i Środowiska w sprawie wzorów wniosków o wypłatę wyrównania i wzoru wniosku o rozliczenie wyrównań | Dz.U. 2025 poz. 1163 t.j. | — | podstawa prawna: UOAN |
 | PPSA — Prawo o postępowaniu przed sądami administracyjnymi | Dz.U. 2026 poz. 143 t.j.; zm. po t.j.: 2025/1882 od 2026-03-01, 2026/846 od 2026-06-26, 2023/1860 [OD 2029-10-01: 2023/1860] | mod-KPA-current-state-COV, mod-KPA-decyzja-i-odwolanie, mod-KPA-mechanizmy-w-toku-sprawy, mod-KPA-postepowanie-administracyjne, mod-KPA-tryby-nadzwyczajne-i-strategia, mod-PPSA-orzeczenia-sadowe-rozdzial-10, mod-PPSA-posiedzenia-sadowe-rozdzial-7, mod-PPSA-terminy-kasacja-prawo-pomocy, mod-PPSA-uzupelnienie-pokrycia-2026, mod-UDIP-dostep-informacji-publicznej, mod-UPEA-egzekucja-administracyjna, mod-ustawa-RPD, mod-ustawa-SKO, mod-ustawa-cudzoziemcy, mod-ustawa-dostepnosc-niepelnosprawni, mod-ustawa-petycje, mod-ustawa-skargi-przewleklosc-dostep-sadu, mod-ustawa-wojewoda-administracja-rzadowa, mod-KAS-kontrola-celno-skarbowa, mod-JST-ustroj-samorzad-gminny-powiatowy-wojewodztwa, mod-kontrola-administracji-inspekcje, mod-skargi-na-prawo-miejscowe-WSA-NSA, mod-ustawa-samorzad-wojewodztwa, mod-UODO-postepowanie-ochrona-danych, mod-KSCU-koszty-sadowe-i-pomoc-prawna, mod-PrProkuratura-organy-ochrony-prawa, mod-ustawa-adwokatura, mod-ustawa-odpowiedzialnosc-dyscyplinarna-zawodow, mod-ustawa-radcowie-prawni, mod-ustawa-regulatorzy-UOKiK-URE-UKE-KNF, mod-ustawa-rzecznicy-patentowi-zawod | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające ustawy reformujące administrację publiczną | Dz.U. 1998 poz. 872 (akt pierwotny, bez t.j.) | mod-przepisy-wprowadzajace-DR08 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające ustawę o samorządzie terytorialnym i ustawę o pracownikach samorządowych | Dz.U. 1990 poz. 191 (akt pierwotny, bez t.j.) | mod-przepisy-wprowadzajace-DR08 | nagłówek modułu |
 | Rozporządzenie Ministra Administracji i Cyfryzacji — w sprawie wzorów informacji przekazywanych przez wójta (burmistrza, prezydenta miasta) i wojewodę, trybu zwrotu części wydatków gmin wykonanych w ramach funduszu sołeckiego oraz wzoru wniosku o ten zwrot | Dz.U. 2023 poz. 453 t.j. | — | tytuł (heurystyka) |
 | Rozporządzenie Ministra Budownictwa — w sprawie sposobu realizacji obowiązków dostawców ścieków przemysłowych oraz warunków wprowadzania ścieków do urządzeń kanalizacyjnych | Dz.U. 2016 poz. 1757 t.j. | — | podstawa prawna: UZZW |
 | Rozporządzenie Ministra Finansów — w sprawie deklaracji na podatek od środków transportowych składanych za pomocą środków komunikacji elektronicznej | Dz.U. 2017 poz. 1353 t.j.; zm. po t.j.: 2025/1387 od 2025-10-16 | — | podstawa prawna: o podatkach i opłatach lokalnych |

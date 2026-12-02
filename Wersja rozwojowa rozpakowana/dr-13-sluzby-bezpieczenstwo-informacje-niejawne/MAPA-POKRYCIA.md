@@ -29,6 +29,12 @@ Mapa pokazuje wyłącznie bieżący stan pokrycia używany przez system. Histori
 | OSP | `mod-ustawa-PSP-OSP-ochrona-przeciwpozarowa` | 🟢/🟡 B+ |
 | broń i amunicja — pozwolenia / cofnięcie / strzelnice | `mod-BronAmunU-pozwolenia-cofniecie-strzelnice` | 🟡 |
 
+## Akty spoza map — uzupełnienie 2026-12
+
+| Zakres | Status bieżący | Główny moduł |
+|---|---|---|
+| Przepisy wprowadzające ustawę o Straży Marszałkowskiej | B (przepisy własne ustaw wprowadzających) | `mod-przepisy-wprowadzajace-DR13.md` |
+
 ## Aktywne luki
 
 1. Większość ustaw służb ma realny moduł, ale nie pełny audyt rozdziałowy całego aktu.

@@ -112,6 +112,13 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | Zwrot korzyści uzyskanych niesłusznie kosztem Skarbu Państwa (1990) — historyczna | Dz.U. 1990 poz. 255 (akt pierwotny; termin z art. 2 upłynął 23.07.1991) ✅ [VER] ELI 2026-12-02 | `mod-ustawa-zwrot-korzysci-Skarb-Panstwa-1990` | 🟡 historyczna; brak nowych roszczeń |
 | Podmioty obsługujące kredyty i nabywcy kredytów (NPL) | Dz.U. 2025 poz. 146 (akt pierwotny, w życie 19.02.2025) ✅ [VER] ELI 2026-12-02 | `mod-ustawa-podmioty-obslugujace-kredyty-nabywcy` | 🟢 B; fresh gate |
 | OIPE / PEPP — ogólnoeuropejski indywidualny produkt emerytalny | Dz.U. 2023 poz. 1843 (akt pierwotny); zm. 2026/1206 [OD 2027-01-11: 2026/1206] (art. 39 — art. 9) ✅ [VER] ELI 2026-12-02 | `mod-ustawa-OIPE-PEPP` | 🟢 B; fresh gate |
+| Przepisy wprowadzające ustawę - Prawo przedsiębiorców oraz inne ustawy dotyczące działalności gospodarczej | Dz.U. 2018 poz. 650 (akt pierwotny; przepisy intertemporalne) ✅ [VER] ELI 2026-12-02 | `mod-przepisy-wprowadzajace-DR02` | B; intertemporalne |
+| Przepisy wprowadzające ustawę o zasadach zarządzania mieniem państwowym | Dz.U. 2016 poz. 2260 (akt pierwotny; przepisy intertemporalne) ✅ [VER] ELI 2026-12-02 | `mod-przepisy-wprowadzajace-DR02` | B; intertemporalne |
+| Przepisy wprowadzające ustawę o działalności pożytku publicznego i o wolontariacie | Dz.U. 2003 poz. 874 (akt pierwotny; przepisy intertemporalne) ✅ [VER] ELI 2026-12-02 | `mod-przepisy-wprowadzajace-DR02` | B; intertemporalne |
+| Przepisy wprowadzające ustawę o Krajowym Rejestrze Sądowym | Dz.U. 1997 poz. 770 (akt pierwotny; przepisy intertemporalne) ✅ [VER] ELI 2026-12-02 | `mod-przepisy-wprowadzajace-DR02` | B; intertemporalne |
+| Przepisy wprowadzające Kodeks postępowania cywilnego | Dz.U. 1964 poz. 297 (akt pierwotny; przepisy intertemporalne) ✅ [VER] ELI 2026-12-02 | `mod-przepisy-wprowadzajace-DR02` | B; intertemporalne |
+| Przepisy wprowadzające kodeks cywilny | Dz.U. 1964 poz. 94 (akt pierwotny; przepisy intertemporalne) ✅ [VER] ELI 2026-12-02 | `mod-przepisy-wprowadzajace-DR02` | B; intertemporalne |
+| Przepisy wprowadzające kodeks rodzinny i opiekuńczy | Dz.U. 1964 poz. 60 (akt pierwotny; przepisy intertemporalne) ✅ [VER] ELI 2026-12-02 | `mod-przepisy-wprowadzajace-DR02` | B; intertemporalne |
 
 
 ## Reguły runtime

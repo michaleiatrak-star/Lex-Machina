@@ -50,6 +50,7 @@ Mapa pokazuje wyłącznie bieżący stan pokrycia używany przez system. Histori
 | Krajowa Sieć Kardiologiczna, Karta e-KOK | 🟢 B (cała ustawa) | `mod-ustawa-Krajowa-Siec-Kardiologiczna.md` |
 | Nazwy pochodzenia, oznaczenia geograficzne, GTS, lista produktów tradycyjnych | 🟢 B (cała ustawa) | `mod-ustawa-nazwy-pochodzenia-oznaczenia-geograficzne.md` |
 | Produkty kosmetyczne | 🟢 B (cała ustawa) | `mod-ustawa-produkty-kosmetyczne.md` |
+| Przepisy wprowadzające ustawę - Prawo o szkolnictwie wyższym i nauce | B (przepisy własne ustaw wprowadzających) | `mod-przepisy-wprowadzajace-DR10.md` |
 
 ## Aktywne luki
 

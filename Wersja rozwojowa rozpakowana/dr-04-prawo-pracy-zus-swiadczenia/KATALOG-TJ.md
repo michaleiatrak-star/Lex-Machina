@@ -2,7 +2,7 @@
 
 <!-- mapy_tj:start -->
 
-## Obowiązujące teksty jednolite — DR-04 (163)
+## Obowiązujące teksty jednolite — DR-04 (164)
 
 Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite z ELI przypisane do tej dziedziny (nagłówki **Akt:** modułów oraz katalog ELI), w konwencji modułów. Indeks core-law (RAG) czyta ten plik; routing modułów — tylko MAPA-AKTOW. Brzmienie przepisu zawsze z ELI.
 
@@ -58,6 +58,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | O świadczeniu pieniężnym i uprawnieniach przysługującym cywilnym niewidomym ofiarom działań wojennych | Dz.U. 2021 poz. 1820 t.j.; zm. po t.j.: 2026/26 [OD 2027-01-01: 2026/26] | — | tytuł (heurystyka) |
 | O świadczeniu pieniężnym przysługującym osobom zesłanym lub deportowanym przez władze Związku Socjalistycznych Republik Radzieckich | Dz.U. 2021 poz. 2029 t.j. | — | tytuł (heurystyka) |
 | O świadczeniu pieniężnym z tytułu pełnienia funkcji sołtysa | Dz.U. 2024 poz. 1650 t.j. | — | tytuł (heurystyka) |
+| Przepisy — Przepisy wprowadzające Kodeks pracy | Dz.U. 1974 poz. 142 (akt pierwotny, bez t.j.) | mod-przepisy-wprowadzajace-DR04 | nagłówek modułu |
 | Rozporządzenie Ministra Edukacji Narodowej — w sprawie regulaminu pracy komisji do oceny wniosków o wpis na listę podmiotów uprawnionych do pełnienia funkcji zewnętrznego zapewniania jakości, wzoru umowy z podmiotem, któremu powierzono funkcję zewnętrznego zapewniania jakości, oraz sposobu ustalania wysokości wynagrodzenia z tytułu tej umowy | Dz.U. 2024 poz. 333 t.j. | — | tytuł (heurystyka) |
 | Rozporządzenie Ministra Energii — w sprawie bezpieczeństwa i higieny pracy przy urządzeniach energetycznych | Dz.U. 2021 poz. 1210 t.j. | — | podstawa prawna: KP |
 | Rozporządzenie Ministra Gospodarki i Pracy — w sprawie szkolenia w dziedzinie bezpieczeństwa i higieny pracy | Dz.U. 2024 poz. 1327 t.j.; zm. po t.j.: 2025/1640 od 2025-12-12 | — | podstawa prawna: KP |

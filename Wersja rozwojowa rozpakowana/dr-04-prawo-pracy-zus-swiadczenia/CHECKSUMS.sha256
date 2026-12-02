@@ -1,8 +1,8 @@
-8472991155f2d3b1c5d9c147d0acde9af6856097ae57b2014bba6c7da820c9f5  ./KATALOG-TJ.md
-285985323b12358725222580b1ea4d8973bc8d55eab9a79a9c4c403c16000984  ./MAPA-AKTOW.md
-430c9a2a560a79be8c36657e0c56eddaa66dfb8491f513058d673a2a8cab5e70  ./MAPA-POKRYCIA.md
+f8e85e9ea8cb9be205481cd038b0895665160c51f76877fe766c2f35bffbd348  ./KATALOG-TJ.md
+a7acdbb05395e4da42ed8efea492e71fb45fb6172c7aab28c449d70794c3f2bb  ./MAPA-AKTOW.md
+84fbdd6dfdb3ad551151d32894512f714a9bac83704cc5785ed005145dedf73a  ./MAPA-POKRYCIA.md
 a986dcd31efdd096cf4b443546167244d8a775903ead547b5efd34c80f594660  ./PORTABILITY-MANIFEST.md
-64ef5a7571fdc30e08abc21d0dacde9e9696ea9fea7a10eda79f12523dfb589b  ./SKILL.md
+eeaa625035cd1e5a549e1efdad3dd00114f8f3dcbba94fffe2d70cbe09d2748a  ./SKILL.md
 47051ab8dbef53d8b88099b73b2ef0aa23b5d25890379654938526598bbafd37  ./agents/openai.yaml
 9be88f8dd4c5e658961515c71389eafd45142ffa68bcae58e8dcff57d178ed91  ./assets/icon.svg
 bc4e45bbdf184569156359b5fe75a5b081f18afc71669cf73754cce22b9b49dd  ./modules/mod-FUS-uzupelnienie-pokrycia-2026.md
@@ -28,13 +28,14 @@ bb4ebd495cad17c7b72a102d1a431aa8933a52516aba99beef6e4bff8b47cbbf  ./modules/mod-
 6618100752d9757d7a10f174f6279f7663369b5a75bcd159080cb2d848ad22ff  ./modules/mod-emerytury-pomostowe.md
 b7482ece94341fbd33c055b5692ba831f6dedcec4694a61db06084275f10e784  ./modules/mod-klasyfikacja-naruszen-bhp-prawa-pracy.md
 fd918190355226b9f6aa5cd089de559187bdfd3f77df5e8a68441f9f9ea19843  ./modules/mod-obchodzenie-prawa-pracy-reforma-PIP-2026.md
+251648c5fe77ef7377ce9a8e8d019750de2f1952ca996f68c8260dfd0dde9d6a  ./modules/mod-przepisy-wprowadzajace-DR04.md
 d17128a08f48aea62611539d84647ea02d17464758008d12d74e427c1d8b5c5e  ./modules/mod-reforma-stazu-pracy-2025-2026.md
 54de2b0cdee2df8b136cca25dd4fe017fea534999d6e13b0588d9412651d5721  ./modules/mod-umowa-PL-Japonia-zabezpieczenie-spoleczne.md
 6b916d9f1de04b1e3ea69e4204ad79ba2b7285f6bf6e32f75c3825dee2ca49d5  ./modules/mod-umowa-PL-UA-zabezpieczenie-spoleczne.md
 7a963b9a9c2aae0b107d02af4b3e11da0571576103451be26379d2e032063189  ./modules/mod-ustawa-PIP-inspekcja-pracy.md
 7c82e76a016d27a67c23e79a5601a368253e2aa45dc2f151d1b891f75757703b  ./modules/mod-ustawa-ZFSS.md
 59b479b4ef76ffa553f38c2d1b3d58464d6ba184147312800dfda79d1f2d221f  ./modules/mod-ustawa-aktywny-rodzic.md
-6ce9cc9882c5b7ce2ee644cef7e81fe55dadc5fd72a8e97b7e5ab7efdd839855  ./modules/mod-ustawa-asystencja-osobista.md
+be8d8127e102a77bcaa5e7caa7150a52baff612f13971cfa1c57cafee646343b  ./modules/mod-ustawa-asystencja-osobista.md
 999d6b4f3004594891968423f25befaa0f5556cb78a17890209cc9416a2f7973  ./modules/mod-ustawa-karta-nauczyciela-pracownicze.md
 3dc71b0fc849ee109cf5ae1a44d70b0beb96cd9da45a0d67ab381bfce53039c8  ./modules/mod-ustawa-kasy-zapomogowo-pozyczkowe.md
 935603f425de1786fc0e595cc08f36b6473e047bed96c60c031714e6d9f26ef1  ./modules/mod-ustawa-minimalne-wynagrodzenie.md
@@ -44,7 +45,7 @@ d17128a08f48aea62611539d84647ea02d17464758008d12d74e427c1d8b5c5e  ./modules/mod-
 ec12735be0f2c34cefe421e5e0d0548c18c623e8fb09232aa58d3edb856872f9  ./modules/mod-ustawa-praca-tymczasowa.md
 e8d16514b9f0f0d91fa75d1456103d853bdcedfc69aa593b9251383dcaafe32f  ./modules/mod-ustawa-rehabilitacja-PFRON.md
 fd5a64fdf24c2439d80f5986c1807a6d6e5cfd00c8c73bd6c085bac23ed26c46  ./modules/mod-ustawa-rynek-pracy-zatrudnienie.md
-69dbef35e8987d3593e080d609580f0e125bcd94f25bb50dfe78ad1ecfc8d6f2  ./modules/mod-ustawa-sady-pracy-1985-historyczna.md
+83d91741c374b4f9eae61d51ece265162d5d1b9426eeb3a721b90d62aec1abe5  ./modules/mod-ustawa-sady-pracy-1985-historyczna.md
 19fda3e12fd62c8e2cefd1f419687c102cdfd401d1aa642dcef94104714b59ab  ./modules/mod-ustawa-swiadczenia-rodzinne.md
 153781df9315cbb91a15046242e756b839bb16ff843b9cdbacdbad6d80936623  ./modules/mod-ustawa-swiadczenie-wspierajace-WZON.md
 1782c51c633b34199cfa72d0fddba6db84878d3c0bc6f54b45ae2b47b52b9250  ./modules/mod-ustawa-uczestnictwo-pracownikow-spolka-transgraniczna.md
@@ -54,5 +55,5 @@ f63c691e27aa528a60df64324da136e4d991e9ac85fc2f4c368db3e88e835d0b  ./modules/mod-
 c0b5f21afce5774f1e7981dd74ec8de9e45a92c1043b0dfa040b23cdf82e231e  ./modules/mod-ustawa-zwolnienia-grupowe.md
 ead0f55a7c8b3ead3fe2ee67e7b453a5e8d16e4adf7c9657b1ba6eb6a516ae70  ./modules/mod-wypadek-przy-pracy-choroba-zawodowa.md
 15f481d30d7dc6fe6ef0e6065af013617b371dd45d807685cf1f37d29e5b72fa  ./modules/mod-zwolnienia-grupowe-current-state-COV.md
-a1471bb6c091f85617a320aadfef52a31d49a1dbd04f74122c101aeca81f015d  ./references/CHANGELOG.md
+12a2d953b78af800e75da799ee058a643c29a982a03dc311d757efacb3d31f1c  ./references/CHANGELOG.md
 524575362b60f3d2eeb1b219131da9540142ca27bf15bcd7e46e31618e6ccc06  ./references/HISTORIA-ZMIAN-PLIKOW.md

@@ -23,6 +23,12 @@ Mapa pokazuje wyłącznie bieżący stan pokrycia używany przez system. Histori
 | partie polityczne — Dz.U. 2023 poz. 1215 | `mod-partie-polityczne-current-state-COV.md` | 🟢 B+ / COV |
 | skarga na przewlekłość — Dz.U. 2023 poz. 1725 | `mod-przewleklosc-current-state-COV.md` | 🟢 B+ / COV |
 
+## Akty spoza map — uzupełnienie 2026-12
+
+| Zakres | Status bieżący | Główny moduł |
+|---|---|---|
+| Przepisy wprowadzające ustawę o organizacji i trybie postępowania przed Trybunałem Konstytucyjnym oraz ustawę o statusie sędziów Trybunału Konstytucyjnego | B (przepisy własne ustaw wprowadzających) | `mod-przepisy-wprowadzajace-DR01.md` |
+
 ## Aktywne luki
 
 1. Wszystkie główne pozycje tej mapy mają obecnie co najmniej B+/COV.

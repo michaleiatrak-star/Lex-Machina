@@ -56,3 +56,4 @@ Kodeksy etyki są aktami korporacyjnymi właściwych samorządów, a nie aktami 
 | Akt / zakres | Bieżąca podstawa | Moduł / routing | Status runtime |
 |---|---|---|---|
 | Lekarz sądowy — usprawiedliwienie niestawiennictwa z powodu choroby | Dz.U. 2007 poz. 849 (akt pierwotny; zm. 2008/293, 2011/622) ✅ [VER] ELI 2026-12-02 | `mod-ustawa-lekarz-sadowy` | 🟢 FULL; art. 5 po zmianie 2011 — sprawdź |
+| Przepisy wprowadzające ustawę - Prawo o prokuraturze | Dz.U. 2016 poz. 178 (akt pierwotny; przepisy intertemporalne) ✅ [VER] ELI 2026-12-02 | `mod-przepisy-wprowadzajace-DR12` | B; intertemporalne |

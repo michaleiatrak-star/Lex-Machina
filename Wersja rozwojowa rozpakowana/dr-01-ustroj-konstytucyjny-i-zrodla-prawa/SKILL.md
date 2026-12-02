@@ -1,6 +1,6 @@
 ---
 name: dr-01-ustroj-konstytucyjny-i-zrodla-prawa
-version: "3.28"
+version: "3.29"
 description: "Prawo konstytucyjne i ustrojowe: Konstytucja, organy państwa, TK, źródła prawa, legislacja i skarga konstytucyjna; analiza z aktualną weryfikacją źródeł."
 dependencies:
   requires:
@@ -81,7 +81,7 @@ ugruntowane definicje doktrynalne, kazuistyka TK). Pomocniczo:
 - BAS-W31 Właściwość sądu — zasady ogólne (gdy sprawa dotyczy podziału władz/sądów)
 
 <!-- lex:wykonuje-aplikacja: REJESTR-MODULOW -->
-## Moduły (15 łącznie — ✓ 15 OK, ☐ 0 STUB)
+## Moduły (16 łącznie — ✓ 16 OK, ☐ 0 STUB)
 
   [✓] OK    mod-KRS-current-state-COV
   [✓] OK    mod-PUSA-current-state-COV
@@ -116,6 +116,8 @@ ugruntowane definicje doktrynalne, kazuistyka TK). Pomocniczo:
             kontrowersja COVID-19, graf zależności między reżimami. Wywołuj
             dla klęsk żywiołowych/katastrof/epidemii — komplementarny z
             mod-specustawy (katalog specustaw doraźnych pozostaje tam).
+  [✓] NOWY  mod-przepisy-wprowadzajace-DR01
+              (przepisy wprowadzające (DR-01): przepisy intertemporalne i przejściowe ustaw wprowadzających, z pominięciem przepisów zmieniających)
 ```
 
 ## Jak wywołać

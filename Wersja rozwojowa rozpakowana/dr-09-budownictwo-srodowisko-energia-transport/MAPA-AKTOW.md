@@ -74,6 +74,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | Wielkoobszarowe tereny zdegradowane (Zachem, Organika-Azot, Tarnowskie Góry, Boruta, Wistom) | Dz.U. 2023 poz. 1719 (akt pierwotny, bez zmian) ✅ [VER] ELI 2026-12-02 | `mod-ustawa-wielkoobszarowe-tereny-zdegradowane` | 🟢 FULL |
 | Homologacja pojazdów i ich wyposażenia, indywidualne dopuszczenie | Dz.U. 2023 poz. 919 (akt pierwotny, w życie 1.07.2023) ✅ [VER] ELI 2026-12-02 | `mod-ustawy-homologacja-pojazdy-silniki` | 🟢 B |
 | Homologacja typu UE i nadzór rynku silników maszyn mobilnych nieporuszających się po drogach | Dz.U. 2020 poz. 1339 (akt pierwotny, bez zmian) ✅ [VER] ELI 2026-12-02 | `mod-ustawy-homologacja-pojazdy-silniki` | 🟢 B |
+| Przepisy wprowadzające ustawę - Kodeks morski | Dz.U. 2001 poz. 1546 (akt pierwotny; przepisy intertemporalne) ✅ [VER] ELI 2026-12-02 | `mod-przepisy-wprowadzajace-DR09` | B; intertemporalne |
 
 
 ## Reguły runtime

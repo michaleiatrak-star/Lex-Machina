@@ -1,0 +1,46 @@
+---
+module: przepisy-wprowadzajace-DR10
+version: "1.0"
+verified_on: "2026-12-02"
+coverage: "B — przepisy własne 7 ustaw wprowadzających (szkolnictwo wyższe i nauka, oświata, KOWR, prawa pacjenta, prawo farmaceutyczne)"
+source_policy: "RZĄD 1 only"
+---
+
+# Przepisy wprowadzające — edukacja, nauka, rolnictwo, zdrowie
+
+**Akt:** Przepisy wprowadzające ustawę — Prawo o szkolnictwie wyższym i nauce — Dz.U. 2018 poz. 1669 (akt pierwotny, bez t.j.; 13 zmian; ELI 2026-12-02).
+**Akt:** Przepisy wprowadzające ustawę — Prawo oświatowe — Dz.U. 2017 poz. 60 (akt pierwotny, bez t.j.; 6 zmian; ELI 2026-12-02).
+**Akt:** Przepisy wprowadzające ustawy reformujące system nauki — Dz.U. 2010 poz. 620 (akt pierwotny, bez t.j.; ELI 2026-12-02).
+**Akt:** Przepisy wprowadzające reformę ustroju szkolnego — Dz.U. 1999 poz. 96 (akt pierwotny, bez t.j.; 6 zmian; ELI 2026-12-02).
+**Akt:** Przepisy wprowadzające ustawę o Krajowym Ośrodku Wsparcia Rolnictwa — Dz.U. 2017 poz. 624 (akt pierwotny, bez t.j.; ELI 2026-12-02).
+**Akt:** Przepisy wprowadzające ustawę o prawach pacjenta i Rzeczniku Praw Pacjenta, ustawę o akredytacji w ochronie zdrowia oraz ustawę o konsultantach w ochronie zdrowia — Dz.U. 2009 poz. 641 (akt pierwotny, bez t.j.; ELI 2026-12-02).
+**Akt:** Przepisy wprowadzające ustawę — Prawo farmaceutyczne, ustawę o wyrobach medycznych oraz ustawę o Urzędzie Rejestracji Produktów Leczniczych, Wyrobów Medycznych i Produktów Biobójczych — Dz.U. 2001 poz. 1382 (akt pierwotny, bez t.j.; 8 zmian; ELI 2026-12-02).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Odczyt z tekstów ELI (tekst pierwotny); po zmianach potwierdź brzmienie przed powołaniem.
+
+## 1. Szkolnictwo wyższe i nauka (2018)
+
+- PSWN w życie 1.10.2018, z wyjątkami (art. 1–2).
+- Przewody doktorskie, habilitacje i postępowania o tytuł profesora wszczęte przed 1.10.2018 — na zasadach dotychczasowych; nadanie po 30.04.2019 — w dziedzinach i dyscyplinach z nowej klasyfikacji (art. 179). Praktyka: spory o terminy zamknięcia starych przewodów — czytaj art. 179 w całości.
+- Kredyty i pożyczki studenckie, Fundusz (art. 169–173); stypendia, urlopy, programy (art. 181–187 i nast.).
+
+## 2. Prawo oświatowe (2016) i reforma ustroju szkolnego (1999)
+
+- 2016: ośmioletnia szkoła podstawowa od 1.09.2017, wygaszanie gimnazjów, przekształcenia szkół i rekrutacja (art. 116–135 i nast.).
+- 1999: sześcioletnia szkoła podstawowa i gimnazja od 1.09.1999, sieć gimnazjów, obwody, kwalifikacje nauczycieli (art. 1–12) — historyczne.
+
+## 3. Reforma nauki (2010)
+
+Wejście w życie ustaw o zasadach finansowania nauki, NCBR, NCN, instytutach badawczych i PAN; uchylenie ustaw dotychczasowych (art. 1–9); finansowanie zadań przyznanych wcześniej (art. 34–35); organy NCBR (art. 39–43).
+
+## 4. KOWR (2017)
+
+Zniesienie Agencji Rynku Rolnego i Agencji Nieruchomości Rolnych z 31.08.2017; KOWR z 1.09.2017 wstępuje w ich prawa i obowiązki (art. 45–46); postępowania w toku i dawne decyzje (art. 47–48, 53); odesłania do ANR i ARR = KOWR (art. 55–56). Praktyka: następstwo procesowe i umowne ANR/ARR (dzierżawy, sprzedaż nieruchomości z Zasobu WRSP).
+
+## 5. Prawa pacjenta (2009) i prawo farmaceutyczne (2001)
+
+- 2009: Biuro Rzecznika Praw Pacjenta w miejsce Biura przy Ministrze Zdrowia (art. 12); dokumentacja medyczna sporządzona wcześniej (art. 13); akredytacje i konsultanci (art. 14–16).
+- 2001: Prawo farmaceutyczne w życie 1.01.2002, z wyjątkami (art. 1); dawne świadectwa rejestracji i zezwolenia (art. 14–17); sklepy zielarsko-drogeryjne (art. 18); postępowania w toku (art. 19–20); odesłania do „środków farmaceutycznych” i „leków” (art. 26).
+
+## 6. Powiązania
+
+Moduły DR-10 (szkolnictwo, oświata, prawa pacjenta, prawo farmaceutyczne, rolnictwo); grunty rolne — DR-02/DR-10.

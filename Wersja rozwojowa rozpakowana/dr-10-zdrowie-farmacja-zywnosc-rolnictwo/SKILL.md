@@ -1,6 +1,6 @@
 ---
 name: dr-10-zdrowie-farmacja-zywnosc-rolnictwo
-version: "3.66"
+version: "3.67"
 description: "Zdrowie, farmacja, żywność i rolnictwo: działalność lecznicza, prawa pacjenta, produkty lecznicze, żywność, weterynaria i regulacje sektora rolnego."
 dependencies:
   requires:
@@ -78,7 +78,7 @@ Przy sprawach z tej dziedziny rozważ doładowanie (`view`) definicji:
 
 Ta dziedzina nie ma dedykowanego pliku w `prawo-polskie-v2/krajowe/shared/definicje/`. Zdrowie, farmacja, żywność, rolnictwo — pojęcia dziedzinowe (świadczenie zdrowotne, podmiot leczniczy, produkt leczniczy) zdefiniowane wprost w aktach sektorowych (ustawa o działalności leczniczej, Prawo farmaceutyczne) i pokryte w modułach DR-10. Żaden plik prawo-polskie-v2/krajowe/shared/definicje/ nie obejmuje tej dziedziny.
 <!-- lex:wykonuje-aplikacja: REJESTR-MODULOW -->
-## Moduły (35 łącznie — ✓ 35 OK, ☐ 0 STUB)
+## Moduły (36 łącznie — ✓ 36 OK, ☐ 0 STUB)
 
 **NAPRAWA 2026-08-13 (F-45, częściowa):** dodano formalne wpisy `[✓]`
 dla dwóch modułów niżej — istniały fizycznie od 2026-08-12 (podział
@@ -230,6 +230,8 @@ EDUKACJA I SPORT:
               (nazwy pochodzenia i oznaczenia geograficzne Dz.U. 2023 poz. 588: rejestracja przez ministra rolnictwa, tymczasowa ochrona krajowa, kontrola zgodności, lista produktów tradycyjnych, kary)
   [✓] NOWY  mod-ustawa-produkty-kosmetyczne
               (produkty kosmetyczne Dz.U. 2018 poz. 2227 (rozporządzenie 1223/2009): oznakowanie po polsku, wykaz zakładów, ciężkie działania niepożądane, nadzór PIS/IH, kary)
+  [✓] NOWY  mod-przepisy-wprowadzajace-DR10
+              (przepisy wprowadzające (DR-10): przepisy intertemporalne i przejściowe ustaw wprowadzających, z pominięciem przepisów zmieniających)
 ```
 
 ---

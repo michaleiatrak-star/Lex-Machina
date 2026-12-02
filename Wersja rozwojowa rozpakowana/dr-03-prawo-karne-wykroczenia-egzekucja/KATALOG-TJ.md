@@ -2,7 +2,7 @@
 
 <!-- mapy_tj:start -->
 
-## Obowiązujące teksty jednolite — DR-03 (56)
+## Obowiązujące teksty jednolite — DR-03 (61)
 
 Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite z ELI przypisane do tej dziedziny (nagłówki **Akt:** modułów oraz katalog ELI), w konwencji modułów. Indeks core-law (RAG) czyta ten plik; routing modułów — tylko MAPA-AKTOW. Brzmienie przepisu zawsze z ELI.
 
@@ -19,6 +19,11 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | O opłatach w sprawach karnych | Dz.U. 2023 poz. 123 t.j. | — | tytuł (heurystyka) |
 | O wspieraniu i resocjalizacji nieletnich | Dz.U. 2026 poz. 163 t.j. | — | tytuł (heurystyka) |
 | O wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi | Dz.U. 2023 poz. 2151 t.j.; zm. po t.j.: 2026/875 [OD 2027-01-01: 2026/875] | mod-przymusowe-leczenie-odwykowe, mod-CIT-podatek-dochodowy-prawne, mod-VAT-import-towarow-i-zwolnienia-importowe, mod-VAT-klasyfikacja-produktow-baza-niejednoznacznosci, mod-alkohol-tyton-regulacja-sprzedazy, mod-clo-podroznych-limity-towary-zabronione, mod-podatki-sektorowe-bankowy-gry-tonazowy-cukrowy-detaliczny, mod-ustawa-akcyzowa-i-clo-UCC, mod-ustawa-doradcy-podatkowi-zawod | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające Kodeks karny | Dz.U. 1997 poz. 554 (akt pierwotny, bez t.j.) | mod-przepisy-wprowadzajace-DR03 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające Kodeks karny skarbowy | Dz.U. 1999 poz. 931 (akt pierwotny, bez t.j.) | mod-przepisy-wprowadzajace-DR03 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające Kodeks postępowania karnego | Dz.U. 1997 poz. 556 (akt pierwotny, bez t.j.) | mod-przepisy-wprowadzajace-DR03 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające Kodeks postępowania w sprawach o wykroczenia | Dz.U. 2001 poz. 1149 (akt pierwotny, bez t.j.) | mod-przepisy-wprowadzajace-DR03 | nagłówek modułu |
+| Przepisy — przepisy wprowadzające Kodeks wykroczeń | Dz.U. 1971 poz. 115 (akt pierwotny, bez t.j.) | mod-przepisy-wprowadzajace-DR03 | nagłówek modułu |
 | RozpFS — w sprawie Funduszu Pomocy Pokrzywdzonym oraz Pomocy Postpenitencjarnej - Funduszu Sprawiedliwości | Dz.U. 2025 poz. 1298 t.j. | mod-ustawa-fundusz-pomocy-pokrzywdzonym | nagłówek modułu |
 | Rozporządzenie Ministra Edukacji Narodowej — w sprawie zakresu i form prowadzenia w szkołach i placówkach systemu oświaty działalności wychowawczej, edukacyjnej, informacyjnej i profilaktycznej w celu przeciwdziałania narkomanii | Dz.U. 2020 poz. 1449 t.j. | — | podstawa prawna: UPN |
 | Rozporządzenie Ministra Sportu i Turystyki — w sprawie przekazywania środków z Funduszu Zajęć Sportowych dla Uczniów | Dz.U. 2025 poz. 283 t.j. | — | podstawa prawna: o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi |

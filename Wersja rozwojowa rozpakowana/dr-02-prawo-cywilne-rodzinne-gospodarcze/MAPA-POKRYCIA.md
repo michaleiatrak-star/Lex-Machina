@@ -64,6 +64,7 @@ Mapa pokazuje wyłącznie bieżący stan pokrycia używany przez system. Histori
 | Zwrot korzyści uzyskanych niesłusznie kosztem Skarbu Państwa (1990) — historyczna | 🟢 FULL (art. 1–4) | `mod-ustawa-zwrot-korzysci-Skarb-Panstwa-1990.md` |
 | Podmioty obsługujące kredyty i nabywcy kredytów (NPL) | 🟢 B (struktura całej ustawy) | `mod-ustawa-podmioty-obslugujace-kredyty-nabywcy.md` |
 | OIPE / PEPP — ogólnoeuropejski indywidualny produkt emerytalny | 🟢 B (art. 1–27) | `mod-ustawa-OIPE-PEPP.md` |
+| Przepisy wprowadzające ustawę - Prawo przedsiębiorców oraz inne ustawy dotyczące działalności gospodarczej | B (przepisy własne ustaw wprowadzających) | `mod-przepisy-wprowadzajace-DR02.md` |
 
 ## Aktywne luki
 

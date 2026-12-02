@@ -2,7 +2,7 @@
 
 <!-- mapy_tj:start -->
 
-## Teksty jednolite (2691)
+## Teksty jednolite (2727)
 
 Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite z ELI w systemie, w konwencji modułów, z dziedzinami DR. Źródło dziedziny: nagłówek modułu (pewne), podstawa prawna aktu wykonawczego (dziedzina ustawy), tytuł (heurystyka) albo „brak trafienia — do przypisania”.
 
@@ -678,6 +678,42 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | PrUp — Prawo upadłościowe | Dz.U. 2026 poz. 913 t.j.; zm. po t.j.: 2026/1206 [OD 2027-01-11: 2026/1206] | DR-02 | nagłówek modułu |
 | PrWeksl — Prawo wekslowe | Dz.U. 2022 poz. 282 t.j. | DR-02 | nagłówek modułu |
 | PrWod — Prawo wodne | Dz.U. 2026 poz. 1335 t.j.; zm. po t.j.: 2026/1358 od 2026-11-03 | DR-09 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające kodeks cywilny | Dz.U. 1964 poz. 94 (akt pierwotny, bez t.j.) | DR-02 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające Kodeks karny | Dz.U. 1997 poz. 554 (akt pierwotny, bez t.j.) | DR-03 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające Kodeks karny skarbowy | Dz.U. 1999 poz. 931 (akt pierwotny, bez t.j.) | DR-03 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające Kodeks postępowania cywilnego | Dz.U. 1964 poz. 297 (akt pierwotny, bez t.j.) | DR-02 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające Kodeks postępowania karnego | Dz.U. 1997 poz. 556 (akt pierwotny, bez t.j.) | DR-03 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające Kodeks postępowania w sprawach o wykroczenia | Dz.U. 2001 poz. 1149 (akt pierwotny, bez t.j.) | DR-03 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające Kodeks pracy | Dz.U. 1974 poz. 142 (akt pierwotny, bez t.j.) | DR-04 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające kodeks rodzinny i opiekuńczy | Dz.U. 1964 poz. 60 (akt pierwotny, bez t.j.) | DR-02 | nagłówek modułu |
+| Przepisy — przepisy wprowadzające Kodeks wykroczeń | Dz.U. 1971 poz. 115 (akt pierwotny, bez t.j.) | DR-03 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające reformę ustroju szkolnego | Dz.U. 1999 poz. 96 (akt pierwotny, bez t.j.) | DR-10 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające ustawy reformujące administrację publiczną | Dz.U. 1998 poz. 872 (akt pierwotny, bez t.j.) | DR-08 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające ustawy reformujące funkcjonowanie gospodarki i administracji publicznej | Dz.U. 1996 poz. 497 (akt pierwotny, bez t.j.) | DR-05 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające ustawy reformujące system nauki | Dz.U. 2010 poz. 620 (akt pierwotny, bez t.j.) | DR-10 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające ustawę - Kodeks morski | Dz.U. 2001 poz. 1546 (akt pierwotny, bez t.j.) | DR-09 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające ustawę - Kodeks wyborczy | Dz.U. 2011 poz. 113 (akt pierwotny, bez t.j.) | DR-01 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające ustawę - Prawo celne | Dz.U. 2004 poz. 623 (akt pierwotny, bez t.j.) | DR-06 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające ustawę - Prawo farmaceutyczne, ustawę o wyrobach medycznych oraz ustawę o Urzędzie Rejestracji Produktów Leczniczych, Wyrobów Medycznych i Produktów Biobójczych | Dz.U. 2001 poz. 1382 (akt pierwotny, bez t.j.) | DR-10 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające ustawę - Prawo komunikacji elektronicznej | Dz.U. 2024 poz. 1222 (akt pierwotny, bez t.j.) | DR-11 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające ustawę - Prawo o prokuraturze | Dz.U. 2016 poz. 178 (akt pierwotny, bez t.j.) | DR-12 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające ustawę - Prawo o szkolnictwie wyższym i nauce | Dz.U. 2018 poz. 1669 (akt pierwotny, bez t.j.) | DR-10 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające ustawę - Prawo o ustroju sądów administracyjnych i ustawę - Prawo o postępowaniu przed sądami administracyjnymi | Dz.U. 2002 poz. 1271 (akt pierwotny, bez t.j.) | DR-05 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające ustawę - Prawo oświatowe | Dz.U. 2017 poz. 60 (akt pierwotny, bez t.j.) | DR-10 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające ustawę - Prawo przedsiębiorców oraz inne ustawy dotyczące działalności gospodarczej | Dz.U. 2018 poz. 650 (akt pierwotny, bez t.j.) | DR-02 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające ustawę - Prawo zamówień publicznych | Dz.U. 2019 poz. 2020 (akt pierwotny, bez t.j.) | DR-07 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające ustawę o działalności pożytku publicznego i o wolontariacie | Dz.U. 2003 poz. 874 (akt pierwotny, bez t.j.) | DR-02 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające ustawę o finansach publicznych | Dz.U. 2009 poz. 1241 (akt pierwotny, bez t.j.) | DR-06 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające ustawę o Krajowej Administracji Skarbowej | Dz.U. 2016 poz. 1948 (akt pierwotny, bez t.j.) | DR-06 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające ustawę o Krajowym Ośrodku Wsparcia Rolnictwa | Dz.U. 2017 poz. 624 (akt pierwotny, bez t.j.) | DR-10 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające ustawę o Krajowym Rejestrze Sądowym | Dz.U. 1997 poz. 770 (akt pierwotny, bez t.j.) | DR-02 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające ustawę o orderach i odznaczeniach, uchylające przepisy o tytułach honorowych oraz zmieniające niektóre ustawy | Dz.U. 1992 poz. 451 (akt pierwotny, bez t.j.) | DR-01 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające ustawę o organizacji i trybie postępowania przed Trybunałem Konstytucyjnym oraz ustawę o statusie sędziów Trybunału Konstytucyjnego | Dz.U. 2016 poz. 2074 (akt pierwotny, bez t.j.) | DR-01 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające ustawę o prawach pacjenta i Rzeczniku Praw Pacjenta, ustawę o akredytacji w ochronie zdrowia oraz ustawę o konsultantach w ochronie zdrowia | Dz.U. 2009 poz. 641 (akt pierwotny, bez t.j.) | DR-10 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające ustawę o samorządzie terytorialnym i ustawę o pracownikach samorządowych | Dz.U. 1990 poz. 191 (akt pierwotny, bez t.j.) | DR-08 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające ustawę o Straży Marszałkowskiej | Dz.U. 2018 poz. 730 (akt pierwotny, bez t.j.) | DR-13 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające ustawę o Służbie Kontrwywiadu Wojskowego oraz Służbie Wywiadu Wojskowego | Dz.U. 2006 poz. 711 (akt pierwotny, bez t.j.) | DR-13 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające ustawę o zasadach zarządzania mieniem państwowym | Dz.U. 2016 poz. 2260 (akt pierwotny, bez t.j.) | DR-02 | nagłówek modułu |
 | PSWN — Prawo o szkolnictwie wyższym i nauce | Dz.U. 2026 poz. 1362 t.j. | DR-10, DR-15 | nagłówek modułu |
 | PUSA — Prawo o ustroju sądów administracyjnych | Dz.U. 2024 poz. 1267 t.j. | DR-01 | nagłówek modułu |
 | PUSP — Prawo o ustroju sądów powszechnych | Dz.U. 2024 poz. 334 t.j.; zm. po t.j.: 2024/1907 od 2025-01-01, 2025/526 od 2025-05-07, 2025/820 od 2025-07-25, 2025/1609 od 2025-12-09, 2025/1172 od 2026-03-01, 2025/1178 od 2026-03-01, 2026/370 od 2026-04-03, 2026/26 [OD 2027-01-01: 2026/26], 2026/1123 [OD 2028-01-01: 2026/1123] | DR-01, DR-12 | nagłówek modułu |

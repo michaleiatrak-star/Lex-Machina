@@ -34,6 +34,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | Akt / zakres | Bieżąca podstawa | Moduł / routing | Status runtime |
 |---|---|---|---|
 | Zarządzanie danymi (DGA): ponowne wykorzystywanie danych chronionych, pośrednictwo i altruizm danych | Dz.U. 2026 poz. 548 (akt pierwotny, w życie 23.07.2026) ✅ [VER] ELI 2026-12-02 | `mod-ustawa-zarzadzanie-danymi-DGA` | 🟢 B |
+| Przepisy wprowadzające ustawę - Prawo komunikacji elektronicznej | Dz.U. 2024 poz. 1222 (akt pierwotny; przepisy intertemporalne) ✅ [VER] ELI 2026-12-02 | `mod-przepisy-wprowadzajace-DR11` | B; intertemporalne |
 
 
 ## Reguły runtime

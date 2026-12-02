@@ -2,7 +2,7 @@
 
 <!-- mapy_tj:start -->
 
-## Obowiązujące teksty jednolite — DR-09 (488)
+## Obowiązujące teksty jednolite — DR-09 (489)
 
 Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite z ELI przypisane do tej dziedziny (nagłówki **Akt:** modułów oraz katalog ELI), w konwencji modułów. Indeks core-law (RAG) czyta ten plik; routing modułów — tylko MAPA-AKTOW. Brzmienie przepisu zawsze z ELI.
 
@@ -117,6 +117,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | PrLow — Prawo łowieckie | Dz.U. 2025 poz. 539 t.j.; zm. po t.j.: 2025/1795 od 2026-03-18 | mod-POS-prawo-ochrony-srodowiska, mod-UE-PPWR-EUDR-rozporzadzenia-srodowiskowe, mod-formy-ochrony-przyrody-obszary-chronione, mod-lowieckie-PZL-kola-nadzor-ministra, mod-lowieckie-dzialalnosc-gospodarcza-turystyka-obrot, mod-lowieckie-obwody-dzierzawa-odszkodowania, mod-lowieckie-odpowiedzialnosc-dyscyplinarna-PZL, mod-lowieckie-przepisy-ogolne-organy-administracji, mod-lowieckie-przepisy-przejsciowe-koncowe-derogacja, mod-lowieckie-straz-lowiecka-PSL-uprawnienia, mod-lowieckie-wykonywanie-polowania-uprawnienia, mod-lowieckie-zasady-gospodarki-lowieckiej-plany, mod-lowiectwo-klusownictwo, mod-srodowisko-wycinka-odpady-niebezpieczne-rekultywacja, mod-szkody-lowieckie-szacowanie-odszkodowanie, mod-ustawa-lesna-lowiecka-ochrona-przyrody | nagłówek modułu |
 | PrPrzew — Prawo przewozowe | Dz.U. 2024 poz. 1262 t.j.; zm. po t.j.: 2026/912 od 2026-07-31 | mod-umowa-przewozu-CMR-konwencje-przewozowe | nagłówek modułu |
 | PrWod — Prawo wodne | Dz.U. 2026 poz. 1335 t.j.; zm. po t.j.: 2026/1358 od 2026-11-03 | mod-POS-prawo-ochrony-srodowiska-szczegoly, mod-POS-prawo-ochrony-srodowiska, mod-PrBud-patodeweloperka-uzytkowanie-male-obiekty-ograniczenia, mod-PrWodne-gospodarka-sciekowa, mod-formy-ochrony-przyrody-obszary-chronione, mod-ustawa-obszary-morskie-administracja-morska | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające ustawę - Kodeks morski | Dz.U. 2001 poz. 1546 (akt pierwotny, bez t.j.) | mod-przepisy-wprowadzajace-DR09 | nagłówek modułu |
 | Rozporządzenie Ministra Aktywów Państwowych — w sprawie dopłat do redukcji zdolności produkcyjnych przedsiębiorstw górniczych | Dz.U. 2023 poz. 1128 t.j. | — | tytuł (heurystyka) |
 | Rozporządzenie Ministra Aktywów Państwowych — w sprawie ilości paliwa stałego dostępnej dla jednego gospodarstwa domowego w ramach zakupu preferencyjnego | Dz.U. 2023 poz. 2478 t.j. | — | podstawa prawna: o zakupie preferencyjnym paliwa stałego dla gospodarstw domo |
 | Rozporządzenie Ministra Aktywów Państwowych — w sprawie szczegółowego wykazu paliw ciekłych, których wytwarzanie, magazynowanie lub przeładunek, przesyłanie lub dystrybucja, obrót, w tym obrót z zagranicą, wymaga koncesji oraz których przywóz wymaga wpisu do rejestru podmiotów przywożących | Dz.U. 2025 poz. 1334 t.j.; zm. po t.j.: 2025/1876 od 2026-01-01 | — | podstawa prawna: PrEn |

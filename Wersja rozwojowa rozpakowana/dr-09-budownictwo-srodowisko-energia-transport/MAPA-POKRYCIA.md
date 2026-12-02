@@ -77,6 +77,7 @@ dyrektywy 94/62/WE — **niesprawdzony**.
 | Działalność kosmiczna — zezwolenia, odpowiedzialność, rejestr | 🟢 B (cała ustawa) | `mod-ustawa-dzialalnosc-kosmiczna.md` |
 | Wielkoobszarowe tereny zdegradowane (Zachem, Organika-Azot, Tarnowskie Góry, Boruta, Wistom) | 🟢 FULL (art. 1–27 i załącznik) | `mod-ustawa-wielkoobszarowe-tereny-zdegradowane.md` |
 | Homologacja pojazdów i ich wyposażenia, indywidualne dopuszczenie | 🟢 B (obie ustawy homologacyjne) | `mod-ustawy-homologacja-pojazdy-silniki.md` |
+| Przepisy wprowadzające ustawę - Kodeks morski | B (przepisy własne ustaw wprowadzających) | `mod-przepisy-wprowadzajace-DR09.md` |
 
 ## Aktywne luki
 

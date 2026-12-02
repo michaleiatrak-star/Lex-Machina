@@ -26,6 +26,14 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | Ustawa o ochotniczych strażach pożarnych | Dz.U. 2025 poz. 244 t.j. ze zm. | `mod-ustawa-PSP-OSP-ochrona-przeciwpozarowa` | ✅ aktywny |
 | Ustawa o broni i amunicji | Dz.U. 2024 poz. 485 t.j. ze zm. | `mod-BronAmunU-pozwolenia-cofniecie-strzelnice` | ✅ aktywny; temporal/fresh gate |
 
+### Akty spoza map — uzupełnienie (plan P1, ELI 2026-12-02)
+
+| Akt / zakres | Bieżąca podstawa | Moduł / routing | Status runtime |
+|---|---|---|---|
+| Przepisy wprowadzające ustawę o Straży Marszałkowskiej | Dz.U. 2018 poz. 730 (akt pierwotny; przepisy intertemporalne) ✅ [VER] ELI 2026-12-02 | `mod-przepisy-wprowadzajace-DR13` | B; intertemporalne |
+| Przepisy wprowadzające ustawę o Służbie Kontrwywiadu Wojskowego oraz Służbie Wywiadu Wojskowego | Dz.U. 2006 poz. 711 (akt pierwotny; przepisy intertemporalne) ✅ [VER] ELI 2026-12-02 | `mod-przepisy-wprowadzajace-DR13` | B; intertemporalne |
+
+
 ## Reguły runtime
 
 - każdy fizyczny moduł DR-13 pozostaje jawnie rejestrowany w tej mapie zgodnie z `check_rejestracja_modulow.py`;

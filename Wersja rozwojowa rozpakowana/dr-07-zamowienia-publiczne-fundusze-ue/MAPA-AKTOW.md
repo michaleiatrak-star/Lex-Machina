@@ -33,3 +33,9 @@ Mapa runtime pokazuje wyłącznie bieżący stan aktu → moduł. Historia korek
 - `MAPA-AKTOW.md` nie przechowuje historii napraw ani dat sesji audytowych.
 - `B+/COV` nie oznacza `FULL`.
 - Przed powołaniem konkretnego przepisu, progu, terminu albo wersji dokumentu programowego wykonaj fresh gate do właściwego źródła urzędowego.
+
+### Akty spoza map — uzupełnienie (plan P1, ELI 2026-12-02)
+
+| Akt / zakres | Bieżąca podstawa | Moduł / routing | Status runtime |
+|---|---|---|---|
+| Przepisy wprowadzające ustawę - Prawo zamówień publicznych | Dz.U. 2019 poz. 2020 (akt pierwotny; przepisy intertemporalne) ✅ [VER] ELI 2026-12-02 | `mod-przepisy-wprowadzajace-DR07` | B; intertemporalne |
