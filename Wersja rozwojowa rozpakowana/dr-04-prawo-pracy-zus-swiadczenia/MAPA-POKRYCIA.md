@@ -79,6 +79,16 @@ Mapa pokazuje wyłącznie bieżący stan pokrycia używany przez system. Histori
 | handel w niedziele | 🟢/🟡; bieżąca metryka w MAPA-AKTOW |
 | „Za życiem” i świadczenia szczególne | 🟢/🟡; bieżące metryki w MAPA-AKTOW |
 
+## Akty spoza map — uzupełnienie 2026-12
+
+| Zakres | Status bieżący | Główny moduł |
+|---|---|---|
+| Uczestnictwo pracowników w spółce po transgranicznym przekształceniu, połączeniu lub podziale | 🟢 B (cała ustawa) | `mod-ustawa-uczestnictwo-pracownikow-spolka-transgraniczna.md` |
+| Asystencja osobista osób z niepełnosprawnościami | 🟢 B (struktura całej ustawy) | `mod-ustawa-asystencja-osobista.md` |
+| Osoby starsze, koordynacja opieki długoterminowej, bon senioralny | 🟢 B (cała ustawa) | `mod-ustawa-osoby-starsze-opieka-dlugoterminowa-bon-senioralny.md` |
+| Kasy zapomogowo-pożyczkowe (KZP) | 🟢 B (cała ustawa) | `mod-ustawa-kasy-zapomogowo-pozyczkowe.md` |
+| Sądy pracy i ubezpieczeń społecznych — ustawa z 1985 r. (historyczna) | 🟢 FULL (mapa art. 1–20) | `mod-ustawa-sady-pracy-1985-historyczna.md` |
+
 ## Aktywne luki
 
 1. Kodeks pracy ma bieżący status B+/COV dla całej struktury, ale nie status `FULL` artykuł-po-artykule.

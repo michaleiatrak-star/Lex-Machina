@@ -2,7 +2,7 @@
 
 <!-- mapy_tj:start -->
 
-## Obowiązujące teksty jednolite — DR-15 (61)
+## Obowiązujące teksty jednolite — DR-15 (62)
 
 Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite z ELI przypisane do tej dziedziny (nagłówki **Akt:** modułów oraz katalog ELI), w konwencji modułów. Indeks core-law (RAG) czyta ten plik; routing modułów — tylko MAPA-AKTOW. Brzmienie przepisu zawsze z ELI.
 
@@ -17,6 +17,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | O krajowym systemie ekozarządzania i audytu (EMAS) | Dz.U. 2022 poz. 2013 t.j. | — | tytuł (heurystyka) |
 | O nadzorze nad rynkiem finansowym | Dz.U. 2026 poz. 935 t.j.; zm. po t.j.: 2026/1206 od 2026-09-29, 2026/1003 od 2026-10-28, 2026/1098 [OD 2027-01-01: 2026/1098] | mod-prawo-bankowe-KNF-BFG, mod-ustawa-regulatorzy-UOKiK-URE-UKE-KNF, mod-AML-nadzor-finansowy-instytucje, mod-DORA-compliance-sektor-finansowy, mod-ISO-27001-bezpieczenstwo-informacji, mod-ISO-37301-compliance-management, mod-ustawa-sygnalisci | nagłówek modułu |
 | O normalizacji | Dz.U. 2015 poz. 1483 t.j. | — | tytuł (heurystyka) |
+| O zapewnianiu spełniania wymagań dostępności niektórych produktów i usług przez podmioty gospodarcze | Dz.U. 2024 poz. 731 (akt pierwotny, bez t.j.) | mod-ustawa-dostepnosc-produktow-uslug-EAA | nagłówek modułu |
 | PSWN — Prawo o szkolnictwie wyższym i nauce | Dz.U. 2026 poz. 1362 t.j. | mod-prawa-ucznia, mod-ustawa-edukacja-specjalna-dostepnosc, mod-ustawa-oswiata-szkolnictwo-wyzsze, mod-ustawa-psycholog-zawod, mod-ustawa-nauczyciele-uczelnie | nagłówek modułu |
 | PZP — Prawo zamówień publicznych | Dz.U. 2026 poz. 793 t.j.; zm. po t.j.: 2026/1347 [OD 2026-12-01: 2026/1347] | mod-PZP-dzial-I-podstawy-wylaczenia-szacowanie, mod-PZP-dzial-II-kwalifikacja-kryteria-uniewaznienie, mod-PZP-dzial-IV-szczegolne-instrumenty, mod-PZP-dzial-V-VI-sektorowe-obronne-infrastruktura-krytyczna, mod-PZP-dzial-XI-XII-kontrola-kary-UZP, mod-PZP-fundusze-UE-podwojny-rezim, mod-PZP-opis-przedmiotu-zakaz-znakow-towarowych, mod-PZP-otwarcie-badanie-ofert-przebieg-KIO, mod-PZP-uzupelnienie-pokrycia-2026, mod-PZP-wykonanie-umowy-compliance, mod-PZP-zamowienia-publiczne-KIO, mod-ustawa-PPP-i-koncesja, mod-ustawa-PZP-certyfikacja-wykonawcow, mod-ustawa-RIO-regionalne-izby, mod-ustawa-arbitraz-mediacja, mod-ustawa-dyscyplina-finansow-publicznych, mod-ustawa-fundusze-UE-pomoc-publiczna, mod-ISO-37001-antykorupcja, mod-ISO-37301-compliance-management, mod-PZP-zamowienia-obronne-bezpieczenstwa, mod-ustawa-sygnalisci | nagłówek modułu |
 | Rozporządzenie Ministra Edukacji i Nauki — w sprawie dziedzin nauki i dyscyplin naukowych oraz dyscyplin artystycznych | Dz.U. 2025 poz. 211 t.j. | — | podstawa prawna: PSWN |

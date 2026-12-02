@@ -24,6 +24,12 @@ Mapa pokazuje wyłącznie bieżący stan pokrycia używany przez system. Histori
 | ISO 37301 — compliance management | `mod-ISO-37301-compliance-management` | 🟡 |
 | ograniczenia działalności osób pełniących funkcje publiczne | `mod-ustawa-antykorupcyjna-1997-ograniczenia` | 🟡 |
 
+## Akty spoza map — uzupełnienie 2026-12
+
+| Zakres | Status bieżący | Główny moduł |
+|---|---|---|
+| Dostępność produktów i usług (EAA) — obowiązki podmiotów gospodarczych, nadzór rynku | 🟢 B (struktura całej ustawy) | `mod-ustawa-dostepnosc-produktow-uslug-EAA.md` |
+
 ## Aktywne luki
 
 1. Norm ISO nie są aktami prawa; ich aktualną wersję i zakres licencyjny należy sprawdzać w oficjalnym źródle normalizacyjnym, a wymagania prawne osobno w właściwym DR.

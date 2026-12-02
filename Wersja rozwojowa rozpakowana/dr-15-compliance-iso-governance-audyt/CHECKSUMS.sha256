@@ -1,8 +1,8 @@
-d324fc481a89d2c500b7effbf51de1c6b176f69ce4d7291155976380864ee651  ./KATALOG-TJ.md
-7ca12435ad189c9e252ec7694f8db1012c819045635a4bcee1be87dc9483d04b  ./MAPA-AKTOW.md
-b4e4809b80101c3a6620b5fb829a0d24161a36f0c103c93a5d2e0eafce963db9  ./MAPA-POKRYCIA.md
+b9a7d784e6f530850b6e9c47574c2e02a958a3c4f4874926674a8f17d6603eb5  ./KATALOG-TJ.md
+b3cc8c5ff2b8b4466f52385ff782eeffa29f447da20dd47b7d8e02f3e5cd44cb  ./MAPA-AKTOW.md
+95f14c1525e87df46e74336bef9c072d7bcab6f3402ce19fac9afa63a168f60f  ./MAPA-POKRYCIA.md
 c1cccf7db6d09928c5aff063b7fc990028daab838a0ccdc59172a89cf87697ae  ./PORTABILITY-MANIFEST.md
-fc3c7983477355604396148ee80a7bc8c6616d4a83cfeecfba24460a5d118045  ./SKILL.md
+42a112fc7c907665115d520efb79b04b4c161392b3f1acd960f68728553390bd  ./SKILL.md
 dadfd03f05260f342babd23ca2b3d81f948c1568f131cd5e8a8637cfeb7bab5c  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
 70fb0668e54e01e2ce1797c3d56a7909059f901a92c5eac718741093e2824440  ./modules/mod-AML-nadzor-finansowy-instytucje.md
@@ -13,6 +13,7 @@ ddb53b55e371c6c6d6356ba12c6bfa42e322cac71517aa9b7fb52f0dc89ab928  ./modules/mod-
 7de17371f5ce820592c9452ccd87675f1fc49b96bdb021be080394890594b5b1  ./modules/mod-ISO-42001-AI-management.md
 a0423a3664dba81cd171ed30ab1e4e2e19b18946de5333c547a8185803569b33  ./modules/mod-PZP-zamowienia-obronne-bezpieczenstwa.md
 9fe6aff220b5d9dd34fabe54e75f17a2404222ffc908cb2c5e51f31184c92e64  ./modules/mod-ustawa-antykorupcyjna-1997-ograniczenia.md
+9ca3323f8a714870dfed929fb08a130f333cccc83d063eb0d265f3be017fe595  ./modules/mod-ustawa-dostepnosc-produktow-uslug-EAA.md
 2437b993007f071382facce11ba15861e5e20cb86f92522d4b8b28d3d2c864a6  ./modules/mod-ustawa-nauczyciele-uczelnie.md
 2f6e0c5213177ebeabe23cb29dbd50d5cc462e9e53c86ebf80785472629a3e7a  ./modules/mod-ustawa-sygnalisci.md
-7d8699f9424dfd0f90d5fa27f1e4de4b05ee23195715cf51db7985ef5b935a03  ./references/CHANGELOG.md
+c9296b422dce1a1a691c5f7c70afc604e2650347c15d92bd18e57f328a235fad  ./references/CHANGELOG.md

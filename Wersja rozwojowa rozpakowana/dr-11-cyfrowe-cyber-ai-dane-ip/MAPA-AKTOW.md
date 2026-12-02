@@ -29,6 +29,13 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | Świadczenie usług drogą elektroniczną | Dz.U. 2024 poz. 1513 t.j. ze zm.; ⚡ **2026/1296** (implementacja DSA, w mocy 6.11.2026): uchylony rozdz. 3 (art. 12–15), koordynator — Prezes UKE, organy, skarga, sąd okręgowy, kary do 6% obrotu ✅ [VER] RZĄD 1 2026-10-20 (ELI DU/2026/1296 text.pdf) | `mod-ustawa-uslugi-elektroniczne` | ✅ aktywny; fresh gate |
 | Krajowy system certyfikacji cyberbezpieczeństwa | Dz.U. 2025 poz. 1017 ze zm. | `mod-ustawa-certyfikacja-cyberbezpieczenstwa` | ✅ aktywny |
 
+### Akty spoza map — uzupełnienie (plan P1, ELI 2026-12-02)
+
+| Akt / zakres | Bieżąca podstawa | Moduł / routing | Status runtime |
+|---|---|---|---|
+| Zarządzanie danymi (DGA): ponowne wykorzystywanie danych chronionych, pośrednictwo i altruizm danych | Dz.U. 2026 poz. 548 (akt pierwotny, w życie 23.07.2026) ✅ [VER] ELI 2026-12-02 | `mod-ustawa-zarzadzanie-danymi-DGA` | 🟢 B |
+
+
 ## Reguły runtime
 
 - każdy fizyczny moduł DR-11 pozostaje jawnie rejestrowany w tej mapie zgodnie z `check_rejestracja_modulow.py`;

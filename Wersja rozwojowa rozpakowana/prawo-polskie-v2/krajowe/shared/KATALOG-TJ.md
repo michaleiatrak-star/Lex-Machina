@@ -2,7 +2,7 @@
 
 <!-- mapy_tj:start -->
 
-## Teksty jednolite (2664)
+## Teksty jednolite (2691)
 
 Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite z ELI w systemie, w konwencji modułów, z dziedzinami DR. Źródło dziedziny: nagłówek modułu (pewne), podstawa prawna aktu wykonawczego (dziedzina ustawy), tytuł (heurystyka) albo „brak trafienia — do przypisania”.
 
@@ -44,6 +44,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | O Akademii Kopernikańskiej | Dz.U. 2024 poz. 463 t.j. | DR-05 | brak trafienia — domyślnie DR-05, do przypisania |
 | O aktywizacji przemysłu okrętowego i przemysłów komplementarnych | Dz.U. 2021 poz. 1704 t.j. | DR-05 | brak trafienia — domyślnie DR-05, do przypisania |
 | O aplikacji mObywatel | Dz.U. 2026 poz. 1232 t.j. | DR-05 | brak trafienia — domyślnie DR-05, do przypisania |
+| O asystencji osobistej osób z niepełnosprawnościami | Dz.U. 2026 poz. 1556 (akt pierwotny, bez t.j.) | DR-04 | nagłówek modułu |
 | O autostradach płatnych oraz o Krajowym Funduszu Drogowym | Dz.U. 2026 poz. 218 t.j.; zm. po t.j.: 2026/635 od 2026-05-27 | DR-09 | tytuł (heurystyka) |
 | O badaniach klinicznych produktów leczniczych stosowanych u ludzi | Dz.U. 2026 poz. 2 t.j. | DR-10 | tytuł (heurystyka) |
 | O Bankowym Funduszu Gwarancyjnym, systemie gwarantowania depozytów oraz przymusowej restrukturyzacji | Dz.U. 2026 poz. 620 t.j.; zm. po t.j.: 2026/1206 od 2026-09-29, 2026/644 [OD 2030-01-10: 2026/644] | DR-06 | nagłówek modułu |
@@ -92,6 +93,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | O dystrybucji ubezpieczeń | Dz.U. 2026 poz. 12 t.j.; zm. po t.j.: 2026/644 [OD 2030-01-10: 2026/644] | DR-10 | tytuł (heurystyka) |
 | O działach administracji rządowej | Dz.U. 2026 poz. 1226 t.j. | DR-05 | brak trafienia — domyślnie DR-05, do przypisania |
 | O działaczach opozycji antykomunistycznej oraz osobach represjonowanych z powodów politycznych | Dz.U. 2026 poz. 1053 t.j. | DR-05 | brak trafienia — domyślnie DR-05, do przypisania |
+| O działalności kosmicznej | Dz.U. 2026 poz. 465 (akt pierwotny, bez t.j.) | DR-09 | nagłówek modułu |
 | O działalności lobbingowej w procesie stanowienia prawa | Dz.U. 2026 poz. 936 t.j. | DR-05 | brak trafienia — domyślnie DR-05, do przypisania |
 | O działalności pożytku publicznego i o wolontariacie | Dz.U. 2025 poz. 1338 t.j.; zm. po t.j.: 2026/1040 od 2026-09-01 | DR-05 | brak trafienia — domyślnie DR-05, do przypisania |
 | O działalności ubezpieczeniowej i reasekuracyjnej | Dz.U. 2025 poz. 1526 t.j.; zm. po t.j.: 2026/846 od 2026-10-01, 2026/176 [OD 2027-02-18: 2026/176], 2026/644 [OD 2030-01-10: 2026/644] | DR-05 | brak trafienia — domyślnie DR-05, do przypisania |
@@ -164,6 +166,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | O języku polskim | Dz.U. 2026 poz. 81 t.j.; zm. po t.j.: 2026/676 [OD 2027-01-01: 2026/676] | DR-05 | brak trafienia — domyślnie DR-05, do przypisania |
 | O Karcie Dużej Rodziny | Dz.U. 2024 poz. 1512 t.j. | DR-05 | brak trafienia — domyślnie DR-05, do przypisania |
 | O Karcie Polaka | Dz.U. 2026 poz. 76 t.j. | DR-05 | brak trafienia — domyślnie DR-05, do przypisania |
+| O kasach zapomogowo-pożyczkowych | Dz.U. 2021 poz. 1666 (akt pierwotny, bez t.j.) | DR-04 | nagłówek modułu |
 | O kierujących pojazdami | Dz.U. 2025 poz. 1226 t.j.; zm. po t.j.: 2025/1676 od 2026-03-03, 2026/180 od 2026-05-18, 2025/1872 od 2026-06-30, 2026/982 od 2026-08-06, 2026/1466 [OD 2026-11-21: 2026/1466], 2026/187 [OD 2028-05-19: 2026/187] | DR-09 | tytuł (heurystyka) |
 | O kinematografii | Dz.U. 2023 poz. 130 t.j. | DR-05 | brak trafienia — domyślnie DR-05, do przypisania |
 | O kolejnym dodatkowym rocznym świadczeniu pieniężnym dla emerytów i rencistów | Dz.U. 2025 poz. 183 t.j. | DR-04, DR-09 | tytuł (heurystyka) |
@@ -202,6 +205,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | O muzeach | Dz.U. 2022 poz. 385 t.j. | DR-05 | brak trafienia — domyślnie DR-05, do przypisania |
 | O nabywaniu nieruchomości przez cudzoziemców | Dz.U. 2017 poz. 2278 t.j.; zm. po t.j.: 2026/1099 [OD 2026-11-19: 2026/1099] | DR-09, DR-13 | tytuł (heurystyka) |
 | O nadzorze makroostrożnościowym nad systemem finansowym i zarządzaniu kryzysowym w systemie finansowym | Dz.U. 2025 poz. 819 t.j.; zm. po t.j.: 2026/1206 od 2026-09-29, 2026/644 [OD 2030-01-10: 2026/644] | DR-13 | tytuł (heurystyka) |
+| O nadzorze nad ogólnym bezpieczeństwem produktów | Dz.U. 2025 poz. 1826 (akt pierwotny, bez t.j.) | DR-02 | nagłówek modułu |
 | O nadzorze nad rynkiem finansowym | Dz.U. 2026 poz. 935 t.j.; zm. po t.j.: 2026/1206 od 2026-09-29, 2026/1003 od 2026-10-28, 2026/1098 [OD 2027-01-01: 2026/1098] | DR-06, DR-12, DR-15 | nagłówek modułu |
 | O nadzorze nad rynkiem kapitałowym | Dz.U. 2024 poz. 1161 t.j.; zm. po t.j.: 2024/1222 od 2024-11-10, 2025/146 od 2025-02-19, 2025/1069 od 2025-08-07, 2026/340 od 2026-03-31, 2026/1206 od 2026-09-29, 2026/644 [OD 2030-01-10: 2026/644] | DR-06 | tytuł (heurystyka) |
 | O nadzorze ubezpieczeniowym i emerytalnym | Dz.U. 2025 poz. 1591 t.j. | DR-05 | brak trafienia — domyślnie DR-05, do przypisania |
@@ -249,6 +253,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | O odwróconym kredycie hipotecznym | Dz.U. 2025 poz. 573 t.j.; zm. po t.j.: 2026/1206 [OD 2027-01-11: 2026/1206] | DR-02 | tytuł (heurystyka) |
 | O odznakach i mundurach | Dz.U. 2023 poz. 76 t.j. | DR-05 | brak trafienia — domyślnie DR-05, do przypisania |
 | O ograniczeniu handlu w niedziele i święta oraz w niektóre inne dni | Dz.U. 2025 poz. 301 t.j. | DR-05 | brak trafienia — domyślnie DR-05, do przypisania |
+| O ogólnoeuropejskim indywidualnym produkcie emerytalnym | Dz.U. 2023 poz. 1843 (akt pierwotny, bez t.j.) | DR-02 | nagłówek modułu |
 | O Ogólnopolskiej Sieci Edukacyjnej | Dz.U. 2024 poz. 1768 t.j. | DR-05 | brak trafienia — domyślnie DR-05, do przypisania |
 | O opiece nad dziećmi w wieku do lat 3 | Dz.U. 2025 poz. 798 t.j.; zm. po t.j.: 2026/1123 [OD 2028-01-01: 2026/1123] | DR-05 | brak trafienia — domyślnie DR-05, do przypisania |
 | O opiniodawczych zespołach sądowych specjalistów | Dz.U. 2018 poz. 708 t.j.; zm. po t.j.: 2026/187 [OD 2028-05-19: 2026/187] | DR-05 | brak trafienia — domyślnie DR-05, do przypisania |
@@ -283,6 +288,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | O podatku od wydobycia niektórych kopalin | Dz.U. 2026 poz. 454 t.j. | DR-06 | tytuł (heurystyka) |
 | O podatku rolnym | Dz.U. 2025 poz. 1344 t.j.; zm. po t.j.: 2026/875 [OD 2027-01-01: 2026/875] | DR-06, DR-10 | tytuł (heurystyka) |
 | O podatku tonażowym | Dz.U. 2021 poz. 985 t.j.; zm. po t.j.: 2026/1079 od 2026-09-10 | DR-06 | tytuł (heurystyka) |
+| O podmiotach obsługujących kredyty i nabywcach kredytów | Dz.U. 2025 poz. 146 (akt pierwotny, bez t.j.) | DR-02 | nagłówek modułu |
 | O podstawowej opiece zdrowotnej | Dz.U. 2025 poz. 515 t.j.; zm. po t.j.: 2026/791 od 2026-07-01 | DR-10 | tytuł (heurystyka) |
 | O Polskiej Agencji Kosmicznej | Dz.U. 2020 poz. 1957 t.j.; zm. po t.j.: 2026/465 od 2026-04-18 | DR-05 | brak trafienia — domyślnie DR-05, do przypisania |
 | O Polskiej Agencji Prasowej | Dz.U. 2019 poz. 1595 t.j. | DR-11 | tytuł (heurystyka) |
@@ -364,6 +370,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | O rolnictwie ekologicznym i produkcji ekologicznej | Dz.U. 2023 poz. 1235 t.j. | DR-10 | tytuł (heurystyka) |
 | O rolniczych badaniach rynkowych | Dz.U. 2015 poz. 1160 t.j.; zm. po t.j.: 2026/1154 od 2026-09-16 | DR-10 | tytuł (heurystyka) |
 | O rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej | Dz.U. 2026 poz. 823 t.j.; zm. po t.j.: 2026/1098 [OD 2027-01-01: 2026/1098], 2026/1206 [OD 2027-01-11: 2026/1206] | DR-05 | brak trafienia — domyślnie DR-05, do przypisania |
+| O rozpoznawaniu przez sądy spraw z zakresu prawa pracy i ubezpieczeń społecznych | Dz.U. 1985 poz. 85 (akt pierwotny, bez t.j.) | DR-04 | nagłówek modułu |
 | O rozstrzyganiu sporów dotyczących podwójnego opodatkowania oraz zawieraniu uprzednich porozumień cenowych | Dz.U. 2023 poz. 948 t.j. | DR-06 | tytuł (heurystyka) |
 | O rozwiązywaniu sporów zbiorowych | Dz.U. 2026 poz. 437 t.j. | DR-05 | brak trafienia — domyślnie DR-05, do przypisania |
 | O rozwoju lokalnym z udziałem lokalnej społeczności | Dz.U. 2025 poz. 182 t.j. | DR-05 | brak trafienia — domyślnie DR-05, do przypisania |
@@ -410,6 +417,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | O strażach gminnych | Dz.U. 2021 poz. 1763 t.j. | DR-08 | tytuł (heurystyka) |
 | O Straży Marszałkowskiej | Dz.U. 2025 poz. 607 t.j.; zm. po t.j.: 2025/718 od 2026-01-01, 2026/1123 [OD 2028-01-01: 2026/1123] | DR-13 | tytuł (heurystyka) |
 | O substancjach zubożających warstwę ozonową oraz o niektórych fluorowanych gazach cieplarnianych | Dz.U. 2020 poz. 2065 t.j.; zm. po t.j.: 2025/1863 od 2026-01-13 | DR-05 | brak trafienia — domyślnie DR-05, do przypisania |
+| O systemach homologacji typu UE i nadzoru rynku silników spalinowych przeznaczonych do maszyn mobilnych nieporuszających się po drogach | Dz.U. 2020 poz. 1339 (akt pierwotny, bez t.j.) | DR-09 | nagłówek modułu |
 | O systemach oceny zgodności i nadzoru rynku | Dz.U. 2025 poz. 568 t.j. | DR-05 | brak trafienia — domyślnie DR-05, do przypisania |
 | O systemie handlu uprawnieniami do emisji gazów cieplarnianych | Dz.U. 2026 poz. 1421 t.j. | DR-09 | tytuł (heurystyka) |
 | O systemie identyfikacji i rejestracji zwierząt | Dz.U. 2026 poz. 591 t.j. | DR-10 | tytuł (heurystyka) |
@@ -439,6 +447,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | O szczególnych rozwiązaniach związanych z wystąpieniem afrykańskiego pomoru świń na terytorium Rzeczypospolitej Polskiej | Dz.U. 2021 poz. 1573 t.j. | DR-05 | brak trafienia — domyślnie DR-05, do przypisania |
 | O szczególnych rozwiązaniach związanych z zapobieganiem, przeciwdziałaniem i zwalczaniem COVID-19, innych chorób zakaźnych oraz wywołanych nimi sytuacji kryzysowych | Dz.U. 2025 poz. 764 t.j.; zm. po t.j.: 2025/1806 od 2026-01-01, 2026/39 od 2026-01-28, 2026/635 od 2026-05-27, 2026/989 od 2026-08-07, 2026/1123 [OD 2028-01-01: 2026/1123] | DR-05 | brak trafienia — domyślnie DR-05, do przypisania |
 | O szczególnych uprawnieniach ministra właściwego do spraw aktywów państwowych oraz ich wykonywaniu w niektórych spółkach kapitałowych lub grupach kapitałowych prowadzących działalność w sektorach energii elektrycznej, ropy naftowej oraz paliw gazowych | Dz.U. 2025 poz. 470 t.j.; zm. po t.j.: 2026/815 od 2026-07-04 | DR-06, DR-09 | tytuł (heurystyka) |
+| O szczególnych uprawnieniach osób poszkodowanych w przypadku wyczerpania sumy gwarancyjnej ustalonej na podstawie przepisów obowiązujących przed dniem 1 stycznia 2006 r | Dz.U. 2019 poz. 1631 (akt pierwotny, bez t.j.) | DR-02 | nagłówek modułu |
 | O szczególnych zasadach odbudowy, remontów, przebudowy i rozbiórek obiektów budowlanych zniszczonych lub uszkodzonych w wyniku działania żywiołu | Dz.U. 2025 poz. 1094 t.j. | DR-09 | tytuł (heurystyka) |
 | O szczególnych zasadach przygotowania do realizacji inwestycji w zakresie budowli przeciwpowodziowych | Dz.U. 2026 poz. 104 t.j.; zm. po t.j.: 2026/436 od 2026-05-01 | DR-09 | tytuł (heurystyka) |
 | O szczególnych zasadach przygotowania i realizacji inwestycji w zakresie lotnisk użytku publicznego | Dz.U. 2024 poz. 1464 t.j. | DR-05 | brak trafienia — domyślnie DR-05, do przypisania |
@@ -448,6 +457,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | O szczególnych zasadach wykonywania niektórych zadań dotyczących informatyzacji w zakresie działów administracji rządowej budżet i finanse publiczne | Dz.U. 2025 poz. 1642 t.j. | DR-06, DR-11 | tytuł (heurystyka) |
 | O szczególnych zasadach wynagradzania osób realizujących zadania z zakresu cyberbezpieczeństwa | Dz.U. 2026 poz. 1363 t.j. | DR-11 | tytuł (heurystyka) |
 | O szczególnych zasadach, warunkach i trybie mianowania na wyższe stopnie wojskowe żołnierzy uczestniczących w walkach o wolność i niepodległość Polski podczas II wojny światowej i w okresie powojennym | Dz.U. 2026 poz. 563 t.j. | DR-10, DR-13 | tytuł (heurystyka) |
+| O szczególnych środkach ochrony w postępowaniu cywilnym osób uczestniczących w debacie publicznej | Dz.U. 2026 poz. 830 (akt pierwotny, bez t.j.) | DR-02 | nagłówek modułu |
 | O szczególnym wsparciu podmiotów poszkodowanych w związku z sytuacją ekologiczną na rzece Odrze | Dz.U. 2023 poz. 1392 t.j. | DR-05 | brak trafienia — domyślnie DR-05, do przypisania |
 | O służbie cywilnej | Dz.U. 2026 poz. 590 t.j. | DR-02 | tytuł (heurystyka) |
 | O służbie funkcjonariuszy Służby Kontrwywiadu Wojskowego oraz Służby Wywiadu Wojskowego | Dz.U. 2025 poz. 694 t.j.; zm. po t.j.: 2025/1366 od 2025-07-01, 2025/718 od 2026-01-01, 2026/1123 [OD 2028-01-01: 2026/1123] | DR-13 | tytuł (heurystyka) |
@@ -460,8 +470,11 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | O ubezpieczeniach gwarantowanych przez Skarb Państwa | Dz.U. 2026 poz. 146 t.j. | DR-05 | brak trafienia — domyślnie DR-05, do przypisania |
 | O ubezpieczeniach upraw rolnych i zwierząt gospodarskich | Dz.U. 2025 poz. 251 t.j.; zm. po t.j.: 2026/965 od 2026-08-04 | DR-10 | tytuł (heurystyka) |
 | O ubezpieczeniu społecznym rolników | Dz.U. 2025 poz. 1770 t.j. | DR-10 | tytuł (heurystyka) |
+| O uczestnictwie pracowników w spółce powstałej w wyniku transgranicznego przekształcenia, połączenia lub podziału spółek | Dz.U. 2023 poz. 1784 (akt pierwotny, bez t.j.) | DR-04 | nagłówek modułu |
 | O udostępnianiu informacji gospodarczych i wymianie danych gospodarczych | Dz.U. 2025 poz. 85 t.j.; zm. po t.j.: 2026/176 [OD 2027-02-18: 2026/176] | DR-02 | tytuł (heurystyka) |
+| O udziale Rzeczypospolitej Polskiej w systemie Eurodac | Dz.U. 2026 poz. 760 (akt pierwotny, bez t.j.) | DR-05 | nagłówek modułu |
 | O udziale Rzeczypospolitej Polskiej w Systemie Informacyjnym Schengen oraz Wizowym Systemie Informacyjnym | Dz.U. 2026 poz. 1061 t.j. | DR-05 | brak trafienia — domyślnie DR-05, do przypisania |
+| O udziale Rzeczypospolitej Polskiej w Systemie Wjazdu/Wyjazdu | Dz.U. 2024 poz. 1688 (akt pierwotny, bez t.j.) | DR-05 | nagłówek modułu |
 | O udziale zagranicznych funkcjonariuszy lub pracowników we wspólnych operacjach lub wspólnych działaniach ratowniczych na terytorium Rzeczypospolitej Polskiej | Dz.U. 2018 poz. 1802 t.j. | DR-05 | brak trafienia — domyślnie DR-05, do przypisania |
 | O udzielaniu przez Skarb Państwa wsparcia instytucjom finansowym | Dz.U. 2023 poz. 776 t.j. | DR-05 | brak trafienia — domyślnie DR-05, do przypisania |
 | O ujawnianiu informacji o dokumentach organów bezpieczeństwa państwa z lat 1944-1990 oraz treści tych dokumentów | Dz.U. 2025 poz. 1519 t.j. | DR-13 | tytuł (heurystyka) |
@@ -504,12 +517,14 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | O wdrożeniu naziemnej telewizji cyfrowej | Dz.U. 2024 poz. 1772 t.j. | DR-05 | brak trafienia — domyślnie DR-05, do przypisania |
 | O wdrożeniu niektórych przepisów Unii Europejskiej w zakresie równego traktowania | Dz.U. 2026 poz. 1196 t.j. | DR-14 | tytuł (heurystyka) |
 | O weteranach działań poza granicami państwa | Dz.U. 2026 poz. 111 t.j. | DR-04 | tytuł (heurystyka) |
+| O wielkoobszarowych terenach zdegradowanych | Dz.U. 2023 poz. 1719 (akt pierwotny, bez t.j.) | DR-09 | nagłówek modułu |
 | O wjeździe na terytorium Rzeczypospolitej Polskiej, pobycie oraz wyjeździe z tego terytorium obywateli państw członkowskich Unii Europejskiej i członków ich rodzin | Dz.U. 2026 poz. 1065 t.j. | DR-14 | tytuł (heurystyka) |
 | O wpłatach z zysku przez jednoosobowe spółki Skarbu Państwa | Dz.U. 2025 poz. 1458 t.j. | DR-02 | tytuł (heurystyka) |
 | O wsparciu finansowym armatorów śródlądowych, Funduszu Żeglugi Śródlądowej i Funduszu Rezerwowym | Dz.U. 2021 poz. 503 t.j.; zm. po t.j.: 2026/635 od 2026-05-27 | DR-09 | tytuł (heurystyka) |
 | O wsparciu gospodarstw domowych w ponoszeniu kosztów związanych ze zmianą standardu nadawania naziemnej telewizji cyfrowej | Dz.U. 2022 poz. 1399 t.j. | DR-05 | brak trafienia — domyślnie DR-05, do przypisania |
 | O wsparciu kobiet w ciąży i rodzin "Za życiem" | Dz.U. 2024 poz. 1829 t.j. | DR-05 | brak trafienia — domyślnie DR-05, do przypisania |
 | O wsparciu kredytobiorców, którzy zaciągnęli kredyt mieszkaniowy i znajdują się w trudnej sytuacji finansowej | Dz.U. 2024 poz. 1385 t.j.; zm. po t.j.: 2026/635 od 2026-05-27, 2026/1206 [OD 2027-01-11: 2026/1206] | DR-06, DR-09 | tytuł (heurystyka) |
+| O wsparciu przedsiębiorców sektorów energochłonnych z tytułu ponoszenia kosztów energii elektrycznej | Dz.U. 2026 poz. 1584 (akt pierwotny, bez t.j.) | DR-09 | nagłówek modułu |
 | O wsparciu przygotowania III Igrzysk Europejskich w 2023 roku | Dz.U. 2024 poz. 75 t.j. | DR-05 | brak trafienia — domyślnie DR-05, do przypisania |
 | O wsparciu rozwoju kompetencji cyfrowych nauczycieli | Dz.U. 2024 poz. 1771 t.j. | DR-05 | brak trafienia — domyślnie DR-05, do przypisania |
 | O wspieraniu działalności naukowej z Funduszu Polskiej Nauki | Dz.U. 2024 poz. 1554 t.j.; zm. po t.j.: 2026/635 od 2026-05-27 | DR-05 | tytuł (heurystyka) |
@@ -563,7 +578,9 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | O zaopatrzeniu inwalidów wojennych i wojskowych oraz ich rodzin | Dz.U. 2025 poz. 195 t.j.; zm. po t.j.: 2026/26 [OD 2027-01-01: 2026/26] | DR-13 | tytuł (heurystyka) |
 | O zaopatrzeniu z tytułu wypadków lub chorób zawodowych powstałych w szczególnych okolicznościach | Dz.U. 2025 poz. 1565 t.j.; zm. po t.j.: 2026/26 [OD 2027-01-01: 2026/26] | DR-05 | brak trafienia — domyślnie DR-05, do przypisania |
 | O zapasach ropy naftowej, produktów naftowych i gazu ziemnego oraz zasadach postępowania w sytuacjach zagrożenia bezpieczeństwa paliwowego państwa i zakłóceń na rynku naftowym | Dz.U. 2026 poz. 599 t.j.; zm. po t.j.: 2026/900 od 2026-07-21 | DR-09 | tytuł (heurystyka) |
+| O zapewnianiu spełniania wymagań dostępności niektórych produktów i usług przez podmioty gospodarcze | Dz.U. 2024 poz. 731 (akt pierwotny, bez t.j.) | DR-15 | nagłówek modułu |
 | O zapobieganiu zanieczyszczaniu morza przez statki | Dz.U. 2024 poz. 1786 t.j. | DR-05 | brak trafienia — domyślnie DR-05, do przypisania |
+| O zarządzaniu danymi | Dz.U. 2026 poz. 548 (akt pierwotny, bez t.j.) | DR-11 | nagłówek modułu |
 | O zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej i innych ułatwieniach związanych z sukcesją przedsiębiorstw | Dz.U. 2021 poz. 170 t.j.; zm. po t.j.: 2026/507 [OD 2028-11-01: 2026/507] | DR-05 | brak trafienia — domyślnie DR-05, do przypisania |
 | O zasadach ewidencji i identyfikacji podatników i płatników | Dz.U. 2026 poz. 151 t.j.; zm. po t.j.: 2026/1098 [OD 2027-01-01: 2026/1098], 2026/1270 [OD 2027-01-01: 2026/1270], 2026/507 [OD 2028-11-01: 2026/507] | DR-06 | tytuł (heurystyka) |
 | O zasadach kształtowania wynagrodzeń osób kierujących niektórymi spółkami | Dz.U. 2020 poz. 1907 t.j. | DR-02, DR-04 | tytuł (heurystyka) |
@@ -598,6 +615,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | O zwalczaniu dopingu w sporcie | Dz.U. 2022 poz. 1258 t.j. | DR-05 | brak trafienia — domyślnie DR-05, do przypisania |
 | O zwalczaniu nadużyć w komunikacji elektronicznej | Dz.U. 2024 poz. 1803 t.j.; zm. po t.j.: 2026/252 od 2026-04-03, 2026/1206 [OD 2027-01-11: 2026/1206] | DR-11 | tytuł (heurystyka) |
 | O związkach zawodowych rolników indywidualnych | Dz.U. 2024 poz. 908 t.j. | DR-04, DR-10 | tytuł (heurystyka) |
+| O zwrocie korzyści uzyskanych niesłusznie kosztem Skarbu Państwa lub innych państwowych osób prawnych | Dz.U. 1990 poz. 255 (akt pierwotny, bez t.j.) | DR-02 | nagłówek modułu |
 | O zwrocie majątku utraconego przez związki zawodowe i organizacje społeczne w wyniku wprowadzenia stanu wojennego | Dz.U. 1996 poz. 661 t.j.; zm. po t.j.: 1997/518 od 1997-08-08, 1998/1113 od 1998-12-30, 2002/1271 od 2004-01-01, 2009/1316 od 2009-10-21 | DR-04 | tytuł (heurystyka) |
 | O zwrocie podatku akcyzowego zawartego w cenie oleju napędowego wykorzystywanego do produkcji rolnej | Dz.U. 2026 poz. 546 t.j. | DR-06 | tytuł (heurystyka) |
 | O środkach nadzwyczajnych mających na celu ograniczenie wysokości cen energii elektrycznej oraz wsparciu niektórych odbiorców w latach 2023-2025 | Dz.U. 2024 poz. 1622 t.j.; zm. po t.j.: 2024/1831 od 2024-12-12, 2025/290 od 2025-03-18, 2025/1302 od 2025-09-30, 2026/32 od 2026-01-14, 2026/1348 od 2026-10-17 | DR-09 | tytuł (heurystyka) |
@@ -767,6 +785,8 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | Rozporządzenie Ministra Energii — w sprawie szczegółowego zakresu i sposobu sporządzania audytu efektywności energetycznej oraz metod obliczania oszczędności energii | Dz.U. 2026 poz. 1236 t.j. | DR-09 | podstawa prawna: o efektywności energetycznej |
 | Rozporządzenie Ministra Energii — w sprawie udzielania pomocy publicznej na projekty inwestycyjne służące poprawie efektywności energetycznej w ramach Programu Operacyjnego Infrastruktura i Środowisko 2014-2020 | Dz.U. 2021 poz. 1813 t.j. | DR-07 | podstawa prawna: o zasadach realizacji programów w zakresie polityki spójnośc |
 | Rozporządzenie Ministra Energii — w sprawie udzielania pomocy publicznej na projekty inwestycyjne w zakresie budowy lub przebudowy jednostek wytwarzających energię z odnawialnych źródeł energii w ramach Programu Operacyjnego Infrastruktura i Środowisko 2014-2020 | Dz.U. 2022 poz. 959 t.j. | DR-07 | podstawa prawna: o zasadach realizacji programów w zakresie polityki spójnośc |
+| Rozporządzenie Ministra Finansów i Gospodarki — w sprawie szczegółowego zakresu danych zawartych w informacji o opodatkowaniu wyrównawczym | Dz.U. 2026 poz. 571 (akt pierwotny, bez t.j.) | DR-06 | nagłówek modułu |
+| Rozporządzenie Ministra Finansów i Gospodarki — w sprawie szczegółowego zakresu danych zawartych w informacji o prowadzeniu OKI | Dz.U. 2026 poz. 1569 (akt pierwotny, bez t.j.) | DR-06 | nagłówek modułu |
 | Rozporządzenie Ministra Finansów — w sprawie audytu wewnętrznego oraz informacji o pracy i wynikach tego audytu | Dz.U. 2018 poz. 506 t.j. | DR-07 | podstawa prawna: UFP |
 | Rozporządzenie Ministra Finansów — w sprawie cen transferowych w zakresie podatku dochodowego od osób fizycznych | Dz.U. 2023 poz. 1349 t.j. | DR-06 | podstawa prawna: PIT |
 | Rozporządzenie Ministra Finansów — w sprawie cen transferowych w zakresie podatku dochodowego od osób prawnych | Dz.U. 2023 poz. 1129 t.j. | DR-06 | podstawa prawna: CIT |
@@ -781,6 +801,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | Rozporządzenie Ministra Finansów — w sprawie egzaminu dla osób ubiegających się o wykonywanie czynności agencyjnych, czynności dystrybucyjnych zakładu ubezpieczeń oraz czynności dystrybucyjnych zakładu reasekuracji | Dz.U. 2024 poz. 1268 t.j. | DR-10 | podstawa prawna: o dystrybucji ubezpieczeń |
 | Rozporządzenie Ministra Finansów — w sprawie egzaminu i świadectwa zawodowego | Dz.U. 2013 poz. 175 t.j. | DR-05 | brak trafienia — domyślnie DR-05, do przypisania |
 | Rozporządzenie Ministra Finansów — w sprawie egzaminów na maklera papierów wartościowych i doradcę inwestycyjnego oraz sprawdzianu umiejętności | Dz.U. 2023 poz. 196 t.j. | DR-06 | podstawa prawna: o obrocie instrumentami finansowymi |
+| Rozporządzenie Ministra Finansów — w sprawie elektronicznej wymiany danych z Systemu Informacji Finansowej | Dz.U. 2023 poz. 2774 (akt pierwotny, bez t.j.) | DR-06 | nagłówek modułu |
 | Rozporządzenie Ministra Finansów — w sprawie emitowania obligacji skarbowych oferowanych na rynkach zagranicznych | Dz.U. 2016 poz. 1884 t.j. | DR-07 | podstawa prawna: UFP |
 | Rozporządzenie Ministra Finansów — w sprawie formy oraz sposobu sporządzenia przez zakłady ubezpieczeń i zakłady reasekuracji danych i informacji do celów nadzoru | Dz.U. 2020 poz. 1003 t.j. | DR-05 | brak trafienia — domyślnie DR-05, do przypisania |
 | Rozporządzenie Ministra Finansów — w sprawie grup podatników lub rodzajów czynności, w odniesieniu do których możliwe jest używanie kas rejestrujących mających postać oprogramowania | Dz.U. 2023 poz. 2268 t.j.; zm. po t.j.: 2025/1345 od 2026-04-01 | DR-06 | podstawa prawna: VAT |
@@ -1043,6 +1064,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | Rozporządzenie Ministra Infrastruktury — w sprawie certyfikacji działalności w lotnictwie cywilnym | Dz.U. 2023 poz. 874 t.j.; zm. po t.j.: 2025/1710 od 2025-12-20 | DR-02, DR-09 | podstawa prawna: PrLot |
 | Rozporządzenie Ministra Infrastruktury — w sprawie czasowego wycofania pojazdów z ruchu | Dz.U. 2023 poz. 87 t.j. | DR-09 | podstawa prawna: Prawo o ruchu drogowym |
 | Rozporządzenie Ministra Infrastruktury — w sprawie egzaminów państwowych na licencje, świadectwa kwalifikacji oraz uprawnienia do nich wpisywane | Dz.U. 2021 poz. 1678 t.j. | DR-02, DR-09 | podstawa prawna: PrLot |
+| Rozporządzenie Ministra Infrastruktury — w sprawie homologacji typu pojazdów | Dz.U. 2023 poz. 1651 (akt pierwotny, bez t.j.) | DR-09 | nagłówek modułu |
 | Rozporządzenie Ministra Infrastruktury — w sprawie klasyfikacji statków powietrznych | Dz.U. 2025 poz. 1137 t.j. | DR-02, DR-09 | podstawa prawna: PrLot |
 | Rozporządzenie Ministra Infrastruktury — w sprawie Komitetu Zarządzania Przestrzenią Powietrzną oraz ustalenia zakresu jego działania | Dz.U. 2014 poz. 1173 t.j. | DR-02, DR-09 | podstawa prawna: PrLot |
 | Rozporządzenie Ministra Infrastruktury — w sprawie kontroli prawidłowości uiszczenia opłaty elektronicznej wykonywanej przez Głównego Inspektora Transportu Drogowego | Dz.U. 2023 poz. 220 t.j. | DR-08, DR-09 | podstawa prawna: UDP |
@@ -1505,6 +1527,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi — w sprawie wzoru znaku graficznego zawierającego informację "Produkt polski" | Dz.U. 2023 poz. 2750 t.j. | DR-10 | podstawa prawna: UJHAR |
 | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi — w sprawie wzorów formularzy służących do sporządzania kwartalnych i rocznych informacji o liczbie uzyskanych tusz wołowych i wieprzowych w poszczególnych klasach jakości | Dz.U. 2020 poz. 49 t.j. | DR-10 | podstawa prawna: UJHAR |
 | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi — w sprawie wzorów środków identyfikacji dla bydła, owiec i kóz, świń, jeleniowatych, wielbłądowatych i koniowatych oraz szczegółowej specyfikacji technicznej tych środków | Dz.U. 2025 poz. 26 t.j. | DR-10 | podstawa prawna: o systemie identyfikacji i rejestracji zwierząt |
+| Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi — w sprawie wzorów świadectw jakości | Dz.U. 2023 poz. 1479 (akt pierwotny, bez t.j.) | DR-10 | nagłówek modułu |
 | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi — w sprawie zakresu sprawozdań dotyczących realizacji Programu Rozwoju Obszarów Wiejskich na lata 2007-2013 oraz trybu i terminów przekazywania tych sprawozdań | Dz.U. 2014 poz. 427 t.j. | DR-10 | tytuł (heurystyka) |
 | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi — w sprawie zastosowań małoobszarowych środka ochrony roślin | Dz.U. 2025 poz. 1441 t.j. | DR-10 | podstawa prawna: o środkach ochrony roślin |
 | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi — w sprawie zawartości substancji niepożądanych w paszach | Dz.U. 2025 poz. 1016 t.j. | DR-10 | podstawa prawna: o paszach |
@@ -1942,6 +1965,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | Rozporządzenie Ministra Sprawiedliwości — w sprawie zespołu do przygotowania zadań na egzamin notarialny | Dz.U. 2023 poz. 1709 t.j. | DR-07, DR-12 | podstawa prawna: PrNot |
 | Rozporządzenie Ministra Sprawiedliwości — w sprawie zespołu do przygotowania zadań na egzamin radcowski | Dz.U. 2023 poz. 1708 t.j. | DR-12 | podstawa prawna: URP |
 | Rozporządzenie Ministra Sprawiedliwości — w sprawie ławników izb morskich | Dz.U. 2015 poz. 1711 t.j. | DR-09 | podstawa prawna: o izbach morskich |
+| Rozporządzenie Ministra Sprawiedliwości — zmieniające rozporządzenie w sprawie wynagrodzenia przysługującego lekarzowi sądowemu i trybu finansowania tego wynagrodzenia oraz zwrotu kosztów dojazdu, a także wzoru zestawienia wystawionych zaświadczeń | Dz.U. 2025 poz. 1865 (akt pierwotny, bez t.j.) | DR-12 | nagłówek modułu |
 | Rozporządzenie Ministra Transportu i Budownictwa — w sprawie szczegółowych wymagań w stosunku do stacji przeprowadzających badania techniczne pojazdów | Dz.U. 2026 poz. 494 t.j. | DR-09 | podstawa prawna: Prawo o ruchu drogowym |
 | Rozporządzenie Ministra Transportu i Gospodarki Morskiej — w sprawie utworzenia urzędów morskich, określenia ich siedzib oraz terytorialnego zakresu działania dyrektorów urzędów morskich | Dz.U. 2021 poz. 1339 t.j.; zm. po t.j.: 2026/977 od 2026-08-01 | DR-09 | podstawa prawna: UOM |
 | Rozporządzenie Ministra Transportu — w sprawie okresowych ograniczeń oraz zakazu ruchu niektórych rodzajów pojazdów na drogach | Dz.U. 2023 poz. 2423 t.j.; zm. po t.j.: 2026/1110 od 2026-08-21 | DR-09 | podstawa prawna: Prawo o ruchu drogowym |
@@ -2018,6 +2042,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | Rozporządzenie Ministra Zdrowia — w sprawie leków, które mogą być traktowane jako surowce farmaceutyczne przy sporządzaniu leków recepturowych | Dz.U. 2025 poz. 388 t.j. | DR-10 | podstawa prawna: URef |
 | Rozporządzenie Ministra Zdrowia — w sprawie listy czynników alarmowych, rejestrów zakażeń szpitalnych i czynników alarmowych oraz raportów o bieżącej sytuacji epidemiologicznej szpitala | Dz.U. 2024 poz. 335 t.j. | DR-10 | podstawa prawna: UZChZ |
 | Rozporządzenie Ministra Zdrowia — w sprawie medycznych czynności ratunkowych i świadczeń zdrowotnych innych niż medyczne czynności ratunkowe, które mogą być udzielane przez ratownika medycznego | Dz.U. 2025 poz. 576 t.j. | DR-08, DR-10 | podstawa prawna: o zawodzie ratownika medycznego oraz samorządzie ratowników |
+| Rozporządzenie Ministra Zdrowia — w sprawie metod oznaczeń próbek niezbędnych do kontroli bezpieczeństwa produktów kosmetycznych | Dz.U. 2020 poz. 931 (akt pierwotny, bez t.j.) | DR-10 | nagłówek modułu |
 | Rozporządzenie Ministra Zdrowia — w sprawie metody zapobiegania COVID-19 | Dz.U. 2023 poz. 2072 t.j. | DR-10 | podstawa prawna: UZChZ |
 | Rozporządzenie Ministra Zdrowia — w sprawie nadania statutu Agencji Oceny Technologii Medycznych i Taryfikacji | Dz.U. 2018 poz. 1400 t.j.; zm. po t.j.: 2026/303 od 2026-03-25 | DR-10 | podstawa prawna: USOZ |
 | Rozporządzenie Ministra Zdrowia — w sprawie nadania statutu Głównemu Inspektoratowi Farmaceutycznemu | Dz.U. 2023 poz. 1812 t.j. | DR-10 | podstawa prawna: PrFarm |
@@ -2120,6 +2145,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | Rozporządzenie Ministra Zdrowia — w sprawie warunków wynagradzania za pracę pracowników podmiotów leczniczych działających w formie jednostki budżetowej | Dz.U. 2026 poz. 1170 t.j. | DR-10 | podstawa prawna: UDL |
 | Rozporządzenie Ministra Zdrowia — w sprawie warunków występowania o sporządzenie dokumentu elektronicznego potwierdzającego prawo do świadczeń opieki zdrowotnej | Dz.U. 2021 poz. 1996 t.j. | DR-10 | podstawa prawna: USOZ |
 | Rozporządzenie Ministra Zdrowia — w sprawie warunków zdrowotnych wykonywania prac podwodnych | Dz.U. 2022 poz. 2174 t.j. | DR-10 | tytuł (heurystyka) |
+| Rozporządzenie Ministra Zdrowia — w sprawie wskaźników jakości opieki kardiologicznej | Dz.U. 2026 poz. 134 (akt pierwotny, bez t.j.) | DR-10 | nagłówek modułu |
 | Rozporządzenie Ministra Zdrowia — w sprawie współdziałania między organami Państwowej Inspekcji Sanitarnej, Inspekcji Weterynaryjnej oraz Inspekcji Ochrony Środowiska w zakresie zwalczania zakażeń i chorób zakaźnych, które mogą być przenoszone ze zwierząt na ludzi lub z ludzi na zwierzęta | Dz.U. 2026 poz. 1014 t.j. | DR-10 | podstawa prawna: UZChZ |
 | Rozporządzenie Ministra Zdrowia — w sprawie wydawania zezwoleń na obrót hurtowy środkami odurzającymi, substancjami psychotropowymi lub prekursorami kategorii 1 | Dz.U. 2021 poz. 566 t.j. | DR-03 | podstawa prawna: UPN |
 | Rozporządzenie Ministra Zdrowia — w sprawie wykazu granicznych stacji sanitarno-epidemiologicznych | Dz.U. 2026 poz. 171 t.j. | DR-10 | podstawa prawna: UPIS |
@@ -2388,6 +2414,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | Rozporządzenie Rady Ministrów — w sprawie pomocy publicznej udzielanej przedsiębiorcom działającym na podstawie zezwolenia na prowadzenie działalności gospodarczej na terenach specjalnych stref ekonomicznych | Dz.U. 2019 poz. 121 t.j. | DR-02, DR-07 | tytuł (heurystyka) |
 | Rozporządzenie Rady Ministrów — w sprawie pomorskiej specjalnej strefy ekonomicznej | Dz.U. 2018 poz. 527 t.j. | DR-09 | tytuł (heurystyka) |
 | Rozporządzenie Rady Ministrów — w sprawie postępowania w zakresie formularzy mandatu karnego, mandatów karnych generowanych przy wykorzystaniu systemu teleinformatycznego, grzywien nakładanych w drodze mandatu karnego oraz podmiotów nabywających odpłatnie formularze mandatu karnego | Dz.U. 2021 poz. 1349 t.j. | DR-03 | podstawa prawna: KPW |
+| Rozporządzenie Rady Ministrów — w sprawie Programu Bonu Senioralnego na lata 2026-2028 | Dz.U. 2026 poz. 1277 (akt pierwotny, bez t.j.) | DR-04 | nagłówek modułu |
 | Rozporządzenie Rady Ministrów — w sprawie przekazywania i rozliczania wpływów z podatku dochodowego na rachunek Funduszu Strefowego | Dz.U. 2016 poz. 763 t.j. | DR-06 | tytuł (heurystyka) |
 | Rozporządzenie Rady Ministrów — w sprawie przygotowania zawodowego młodocianych i ich wynagradzania | Dz.U. 2018 poz. 2010 t.j.; zm. po t.j.: 2019/1636 od 2019-09-01, 2023/1348 od 2023-09-01, 2024/322 od 2024-03-07 | DR-02, DR-04 | podstawa prawna: KP |
 | Rozporządzenie Rady Ministrów — w sprawie realizacji przez Agencję Rynku Rolnego zadań związanych z ustanowieniem nadzwyczajnych środków wspierania rynku wieprzowiny | Dz.U. 2019 poz. 101 t.j. | DR-10 | podstawa prawna: o organizacji niektórych rynków rolnych |

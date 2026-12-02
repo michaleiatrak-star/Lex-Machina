@@ -33,6 +33,14 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt → moduł**. Histo
 | Ustawa o zapewnianiu dostępności osobom ze szczególnymi potrzebami | Dz.U. 2024 poz. 1411 t.j. | `mod-ustawa-dostepnosc-niepelnosprawni` | ✅ aktywny |
 | Ustawa o ochronie sygnalistów | Dz.U. 2024 poz. 928 ze zm. | `mod-ustawa-sygnalisci` | ✅ aktywny |
 
+### Akty spoza map — uzupełnienie (plan P1, ELI 2026-12-02)
+
+| Akt / zakres | Bieżąca podstawa | Moduł / routing | Status runtime |
+|---|---|---|---|
+| Eurodac — udział RP (rozporządzenie 2024/1358) | Dz.U. 2026 poz. 760 (akt pierwotny, w życie 12.06.2026) ✅ [VER] ELI 2026-12-02 | `mod-ustawy-Eurodac-EES-systemy-UE-granica` | 🟢 B |
+| System Wjazdu/Wyjazdu (EES) — udział RP | Dz.U. 2024 poz. 1688 (akt pierwotny, w życie z dniem z decyzji KE; zm. 2025/1794 art. 9) ✅ [VER] ELI 2026-12-02 | `mod-ustawy-Eurodac-EES-systemy-UE-granica` | 🟢 B; fresh gate (data uruchomienia) |
+
+
 ## Reguły runtime
 
 - mapa nie przechowuje informacji typu `NAPRAWIONE`, `ZAMKNIĘTE`, `NOWY`, dawnych numerów ani opisów sesji audytowych;

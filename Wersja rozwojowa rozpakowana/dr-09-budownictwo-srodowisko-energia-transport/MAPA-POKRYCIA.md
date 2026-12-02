@@ -69,6 +69,15 @@ dyrektywy 94/62/WE — **niesprawdzony**.
 | transport / Prawo lotnicze | 🟢/🟡; bieżące metryki w MAPA-AKTOW |
 | zabytki / inwestycje | routing krzyżowy DR-08/DR-09 według problemu |
 
+## Akty spoza map — uzupełnienie 2026-12
+
+| Zakres | Status bieżący | Główny moduł |
+|---|---|---|
+| Wsparcie przedsiębiorców energochłonnych (koszty energii) i podwyższony CIT art. 38ae | 🟢 B (cała ustawa) | `mod-ustawa-wsparcie-energochlonnych-2027.md` |
+| Działalność kosmiczna — zezwolenia, odpowiedzialność, rejestr | 🟢 B (cała ustawa) | `mod-ustawa-dzialalnosc-kosmiczna.md` |
+| Wielkoobszarowe tereny zdegradowane (Zachem, Organika-Azot, Tarnowskie Góry, Boruta, Wistom) | 🟢 FULL (art. 1–27 i załącznik) | `mod-ustawa-wielkoobszarowe-tereny-zdegradowane.md` |
+| Homologacja pojazdów i ich wyposażenia, indywidualne dopuszczenie | 🟢 B (obie ustawy homologacyjne) | `mod-ustawy-homologacja-pojazdy-silniki.md` |
+
 ## Aktywne luki
 
 1. Prawo budowlane: uczestnicy procesu, zakończenie budowy i przepisy karne wymagają dalszego pogłębienia.

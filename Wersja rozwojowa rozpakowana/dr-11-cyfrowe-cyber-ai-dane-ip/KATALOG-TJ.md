@@ -2,7 +2,7 @@
 
 <!-- mapy_tj:start -->
 
-## Obowiązujące teksty jednolite — DR-11 (60)
+## Obowiązujące teksty jednolite — DR-11 (61)
 
 Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite z ELI przypisane do tej dziedziny (nagłówki **Akt:** modułów oraz katalog ELI), w konwencji modułów. Indeks core-law (RAG) czyta ten plik; routing modułów — tylko MAPA-AKTOW. Brzmienie przepisu zawsze z ELI.
 
@@ -20,6 +20,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | O szczególnych zasadach wykonywania niektórych zadań dotyczących informatyzacji w zakresie działów administracji rządowej budżet i finanse publiczne | Dz.U. 2025 poz. 1642 t.j. | — | tytuł (heurystyka) |
 | O szczególnych zasadach wynagradzania osób realizujących zadania z zakresu cyberbezpieczeństwa | Dz.U. 2026 poz. 1363 t.j. | — | tytuł (heurystyka) |
 | O wspieraniu rozwoju usług i sieci telekomunikacyjnych | Dz.U. 2026 poz. 562 t.j.; zm. po t.j.: 2026/815 od 2026-07-04 | — | tytuł (heurystyka) |
+| O zarządzaniu danymi | Dz.U. 2026 poz. 548 (akt pierwotny, bez t.j.) | mod-ustawa-zarzadzanie-danymi-DGA | nagłówek modułu |
 | O zużytym sprzęcie elektrycznym i elektronicznym | Dz.U. 2024 poz. 573 t.j.; zm. po t.j.: 2026/176 [OD 2027-02-18: 2026/176] | — | tytuł (heurystyka) |
 | O zwalczaniu nadużyć w komunikacji elektronicznej | Dz.U. 2024 poz. 1803 t.j.; zm. po t.j.: 2026/252 od 2026-04-03, 2026/1206 [OD 2027-01-11: 2026/1206] | — | tytuł (heurystyka) |
 | PKE — Prawo komunikacji elektronicznej | Dz.U. 2024 poz. 1221 (akt pierwotny, bez t.j.) | mod-DORA-eIDAS-cyfrowe-finanse, mod-KSC-NIS2-cyberbezpieczenstwo-telekom, mod-PrTelekom-poczta-UKE, mod-ustawa-uslugi-elektroniczne, mod-ustawa-regulatorzy-UOKiK-URE-UKE-KNF | nagłówek modułu |

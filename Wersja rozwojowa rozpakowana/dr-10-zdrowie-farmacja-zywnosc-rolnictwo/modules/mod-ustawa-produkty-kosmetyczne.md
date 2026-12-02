@@ -1,0 +1,38 @@
+---
+module: ustawa-produkty-kosmetyczne
+version: "1.0"
+verified_on: "2026-12-02"
+coverage: "B — cała ustawa (rozdziały 1–7)"
+source_policy: "RZĄD 1 only"
+---
+
+# Produkty kosmetyczne
+
+**Akt:** ustawa o produktach kosmetycznych — Dz.U. 2018 poz. 2227 (akt pierwotny, bez t.j.; w życie 1.01.2019; bez zmian, ELI 2026-12-02; akty wykonawcze m.in. Dz.U. 2019 poz. 350, 417, 435; Dz.U. 2020 poz. 931).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z tekstem ELI DU/2018/2227 (2026-12-02).
+
+Stosuje rozporządzenie (WE) nr 1223/2009 — tam są obowiązki materialne (osoba odpowiedzialna, ocena bezpieczeństwa, dokumentacja, notyfikacja, oznakowanie, zakaz testów na zwierzętach). Ustawa określa organy, obowiązki krajowe i kary.
+
+## 1. Obowiązki krajowe (rozdział 2)
+
+- Dokumentacja produktu dostępna dla organów (art. 3).
+- Oznakowanie w języku polskim; produkty nieopakowane lub pakowane w miejscu sprzedaży — informacje na pojemniku lub opakowaniu ekspozycyjnym (art. 4).
+- Obrót tylko do upływu daty minimalnej trwałości (art. 5).
+- Wykaz zakładów wytwarzających — prowadzi państwowy powiatowy inspektor sanitarny; wytwórca składa wniosek o wpis (art. 6–7).
+
+## 2. Ciężkie działania niepożądane (rozdział 3)
+
+System informowania; zgłoszenie do ośrodka administrującego; obowiązki osoby odpowiedzialnej i dystrybutora przy zgłoszeniu konsumenta; informacja dla GIS (art. 8–13).
+
+## 3. Nadzór (rozdział 4)
+
+Państwowa Inspekcja Sanitarna i Inspekcja Handlowa (art. 14); właściwość według przepisów rozporządzenia 1223/2009 (art. 15–24); zakres czynności nadzoru (art. 25).
+
+## 4. Kary pieniężne (rozdział 5)
+
+- Katalog naruszeń: dobra praktyka produkcji — do 50 000 zł (art. 26), ocena bezpieczeństwa (art. 27), dokumentacja (art. 29–30), notyfikacja (art. 32), substancje zakazane i ograniczone (art. 33), testy na zwierzętach (art. 34–35), oznakowanie (art. 36), oświadczenia (art. 37), ciężkie działania niepożądane (art. 39), data minimalnej trwałości (art. 41), wpis do wykazu zakładów (art. 43) i inne. Wysokość pozostałych kar — z przepisu.
+- Organ: państwowy powiatowy inspektor sanitarny albo, dla art. 28, 36, 37, 41, 44, również wojewódzki inspektor Inspekcji Handlowej (art. 46).
+
+## 5. Powiązania
+
+Ogólne bezpieczeństwo produktów — `mod-ustawa-ogolne-bezpieczenstwo-produktow` (DR-02, uzupełniająco); reklama i nieuczciwe praktyki — DR-02; produkty lecznicze i wyroby medyczne — moduły DR-10 (granica kwalifikacji produktu).

@@ -17,6 +17,13 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / norma → moduł*
 | ISO 37301 — compliance management systems | aktualna wersja normy ISO | `mod-ISO-37301-compliance-management` | ✅ aktywny; norma fresh gate |
 | DORA — compliance sektora finansowego | rozporządzenie (UE) 2022/2554 | `mod-DORA-compliance-sektor-finansowy` | ✅ aktywny; EUR-Lex fresh gate |
 
+### Akty spoza map — uzupełnienie (plan P1, ELI 2026-12-02)
+
+| Akt / zakres | Bieżąca podstawa | Moduł / routing | Status runtime |
+|---|---|---|---|
+| Dostępność produktów i usług (EAA) — obowiązki podmiotów gospodarczych, nadzór rynku | Dz.U. 2024 poz. 731 (akt pierwotny, w życie 28.06.2025) ✅ [VER] ELI 2026-12-02 | `mod-ustawa-dostepnosc-produktow-uslug-EAA` | 🟢 B; okres przejściowy do 28.06.2030 |
+
+
 ## Reguły runtime
 
 - każdy fizyczny moduł DR-15 pozostaje jawnie rejestrowany w tej mapie zgodnie z `check_rejestracja_modulow.py`;

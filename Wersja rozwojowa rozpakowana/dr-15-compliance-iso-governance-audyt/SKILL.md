@@ -1,6 +1,6 @@
 ---
 name: dr-15-compliance-iso-governance-audyt
-version: "3.27"
+version: "3.28"
 description: "Compliance, governance i audyt: systemy zgodności, sygnaliści, AML instytucjonalny, zarządzanie ryzykiem, kontrole, ISO i audyt organizacyjno-prawny."
 dependencies:
   requires:
@@ -87,7 +87,7 @@ Przy sprawach z tej dziedziny rozważ doładowanie (`view`) definicji:
   Beneficjentów Rzeczywistych (CRBR), ustawa AML art. 2 ust. 2 pkt 1)
   — kluczowe dla due diligence AML i compliance KYC
 <!-- lex:wykonuje-aplikacja: REJESTR-MODULOW -->
-## Moduły (10 łącznie — ✓ 10 OK, ☐ 0 STUB)
+## Moduły (11 łącznie — ✓ 11 OK, ☐ 0 STUB)
 
 ```
 PRAWO KRAJOWE — COMPLIANCE I NADZÓR:
@@ -158,6 +158,8 @@ NORMY ISO — ZARZĄDZANIE I CERTYFIKACJA:
                systemy wysokiego ryzyka — obowiązki dostawcy art. 16, deployera art. 26;
                GPAI od 08.2025; kary: do 35 mln EUR lub 7% obrotu rocznego;
                organ krajowy ds. AI: Polska — wyznaczenie w toku [WERYFIKUJ])
+  [✓] NOWY  mod-ustawa-dostepnosc-produktow-uslug-EAA
+              (dostępność produktów i usług Dz.U. 2024 poz. 731 od 28.06.2025: zakres art. 3, wyłączenie mikroprzedsiębiorców, skarga konsumenta, organy nadzoru, PFRON, przejściowe do 2030)
 ```
 
 ---

@@ -1,0 +1,39 @@
+---
+module: ustawa-lekarz-sadowy
+version: "1.0"
+verified_on: "2026-12-02"
+coverage: "FULL — art. 1–29 (tekst pierwotny) + zmiany 2008/293, 2011/622"
+source_policy: "RZĄD 1 only"
+---
+
+# Lekarz sądowy — usprawiedliwienie niestawiennictwa z powodu choroby
+
+**Akt:** ustawa o lekarzu sądowym — Dz.U. 2007 poz. 849 (akt pierwotny, bez t.j.; w życie 1.02.2008; zm. 2008/293 (art. 28a — epizodyczny, do 31.12.2008) i 2011/622 od 2011-07-01; ELI 2026-12-02). Akty wykonawcze w ELI: Dz.U. 2008 poz. 85 i 86, Dz.U. 2012 poz. 1317, Dz.U. 2025 poz. 1865 (zmiana rozporządzenia MS w sprawie wynagrodzenia lekarza sądowego).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Tekst z ELI DU/2007/849 (pierwotny); zmianę z 2011/622 sprawdź w akcie zmieniającym przed cytowaniem art. 5.
+
+## 1. Kiedy potrzebne zaświadczenie lekarza sądowego
+
+- Usprawiedliwienie niestawiennictwa z powodu choroby na wezwanie lub zawiadomienie sądu albo organu prowadzącego postępowanie karne (art. 1 ust. 2).
+- Postępowanie cywilne: art. 214¹ § 1 KPC — wymaga zaświadczenia lekarza sądowego od stron, przedstawicieli, pełnomocników, świadków i innych uczestników; § 2 — nie dotyczy osób pozbawionych wolności (brzmienie potwierdzone w t.j. KPC Dz.U. 2026 poz. 468).
+- Postępowanie karne i wykonawcze — zmiany KPK (art. 24) i KKW (art. 25, art. 115a KKW dla osób pozbawionych wolności); stan obecny sprawdź w t.j. KPK/KKW.
+
+## 2. Lekarz sądowy
+
+- Lekarz, z którym prezes sądu okręgowego zawarł umowę; wystawia zaświadczenia o zdolności albo niezdolności do stawienia się na obszarze sądu okręgowego (art. 2); liczba lekarzy (art. 3); sądy wojskowe (art. 4).
+- Warunki (art. 5 w tekście pierwotnym): prawo wykonywania zawodu, pełna zdolność do czynności prawnych, niekaralność, nieposzlakowana opinia, rekomendacja okręgowej rady lekarskiej, specjalizacja — po zmianie z 2011 r. potwierdź brzmienie.
+- Wykaz lekarzy sądowych prowadzi prezes sądu okręgowego; informacja o miejscach i godzinach przyjęć (art. 7–8).
+
+## 3. Zaświadczenie
+
+- Po osobistym zbadaniu i zapoznaniu się z dokumentacją medyczną (art. 11); w miejscach i godzinach z umowy (art. 12); po okazaniu wezwania lub zawiadomienia (art. 13); obowiązek przedstawienia dokumentacji przez uczestnika (art. 14).
+- Rejestr zaświadczeń; udostępnienie prezesowi sądu, sądowi, prokuratorowi (art. 15–16); czynności sprawdzające organu przy wątpliwościach (art. 10, 17).
+- Wynagrodzenie za każde zaświadczenie (art. 18); wstrzymanie wypłaty (art. 19); brak wynagrodzenia za zaświadczenie poświadczające nieprawdę (art. 20).
+
+## 4. Praktyka
+
+- Zwykłe zwolnienie lekarskie (L4) nie zastępuje zaświadczenia lekarza sądowego tam, gdzie przepis go wymaga (art. 214¹ KPC); sąd ocenia usprawiedliwienie.
+- Zaświadczenie poświadczające nieprawdę: brak wynagrodzenia (art. 20); odpowiedzialność karną oceniaj według KK (DR-03).
+
+## 5. Powiązania
+
+KPC — `mod-KPC-current-state-COV` (DR-02); KPK — DR-03; ustrój sądów — moduły DR-12.

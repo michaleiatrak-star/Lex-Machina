@@ -50,3 +50,9 @@ Kodeksy etyki są aktami korporacyjnymi właściwych samorządów, a nie aktami 
 2. `MAPA-POKRYCIA.md` wskazuje bieżącą głębokość pokrycia.
 3. Każda konkretna jednostka prawa wymaga fresh gate do ELI/ISAP.
 4. Kodeks etyki i soft law wymagają fresh gate do oficjalnego źródła właściwego organu.
+
+### Akty spoza map — uzupełnienie (plan P1, ELI 2026-12-02)
+
+| Akt / zakres | Bieżąca podstawa | Moduł / routing | Status runtime |
+|---|---|---|---|
+| Lekarz sądowy — usprawiedliwienie niestawiennictwa z powodu choroby | Dz.U. 2007 poz. 849 (akt pierwotny; zm. 2008/293, 2011/622) ✅ [VER] ELI 2026-12-02 | `mod-ustawa-lekarz-sadowy` | 🟢 FULL; art. 5 po zmianie 2011 — sprawdź |

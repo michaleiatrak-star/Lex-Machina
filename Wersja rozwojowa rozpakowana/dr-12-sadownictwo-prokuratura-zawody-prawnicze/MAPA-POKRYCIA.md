@@ -55,6 +55,12 @@ Mapa pokazuje wyłącznie bieżący stan pokrycia używany przez system. Histori
 | inżynier budownictwa | PIIB | 🟢/🟡 B+ |
 | psycholog | właściwy stan ustawowy + źródła samorządowe/środowiskowe | ⚠️ kontrola temporalna |
 
+## Akty spoza map — uzupełnienie 2026-12
+
+| Zakres | Status bieżący | Główny moduł |
+|---|---|---|
+| Lekarz sądowy — usprawiedliwienie niestawiennictwa z powodu choroby | 🟢 FULL (art. 1–29) | `mod-ustawa-lekarz-sadowy.md` |
+
 ## Aktywne luki
 
 1. PUSP, Prawo o prokuraturze, KSCU, Prawo o adwokaturze i ustawa o radcach prawnych mają bieżące B+/COV, ale nie status `FULL` artykuł-po-artykule.

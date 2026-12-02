@@ -1,6 +1,6 @@
 ---
 name: shared
-version: "3.99.68"   # ⛔ CUDZYSŁÓW OBOWIĄZKOWY: niecytowane `3.17` YAML parsuje
+version: "3.99.69"   # ⛔ CUDZYSŁÓW OBOWIĄZKOWY: niecytowane `3.17` YAML parsuje
                   # jako float 3.17, a 3.17 < 3.9 — porządek wersji odwraca się
                   # dla każdego narzędzia porównującego liczbowo. Wykryte
                   # testem T12 (check_wersje_changelog.py), 2026-08-20z.
@@ -49,7 +49,8 @@ limitations:
 required_modules: []
   # nie ma zastosowania — shared jest wczytywany, nie wczytuje sam siebie
 changelog: |
-  Wersja bieżąca: 3.99.68 (2026-11-20): F-241: pismo w toku sprawy (MOD-PISMO-W-TOKU: forma art. 205³ § 5 / 235¹ k.p.c., zakres = teza dowodowa, styl kancelaryjny i papier firmowy z numeracją stron, czysty tekst); MOD-ATAK-NA-SWIADKA 1.3.0 (SW-A1b, SW-A10, SW-CYT, SW-ZRODLA, SW-W4); PR-A6/PR-B6
+  Wersja bieżąca: 3.99.69 (2026-12-02): Kalkulatory w shared: terminy z dniami wolnymi, odsetki ze stopami z M.P./NBP, wynagrodzenie, alimenty, opłata, przedawnienie, zachowek
+  3.99.68 (2026-11-20): F-241: pismo w toku sprawy (MOD-PISMO-W-TOKU: forma art. 205³ § 5 / 235¹ k.p.c., zakres = teza dowodowa, styl kancelaryjny i papier firmowy z numeracją stron, czysty tekst); MOD-ATAK-NA-SWIADKA 1.3.0 (SW-A1b, SW-A10, SW-CYT, SW-ZRODLA, SW-W4); PR-A6/PR-B6
   3.99.67 (2026-11-19): F-240: podważenie świadka — SW-DETECT-HARD, inwentarz zeznań ze wszystkich protokołów (tools/inwentarz_zeznan.py), SW-P6/SW-A9 niepamięć wobec wiedzy, checkpoint SW-INW, PEER-APPLY PA-1–PA-5, kroki W1-SW-INW i W3-PEER-APPLY
   3.99.66 (2026-11-13): HIERARCHIA-ZRODEL-MIEDZYNARODOWE §2–§3: stan 2026-11-13 — treść aktu UE przez Cellar (eurlex_tekst), eur-lex.europa.eu w kanale kodu 202/0 B; tabela kanałów zaktualizowana.
   3.99.65 (2026-11-11): MOD-SLOWNIK-STATUSOW 1.0.0 (wspólny słownik statusów faktów, prawa i orzeczeń; TRANSITIONAL_UNRESOLVED; zakres IN_SCOPE / OUT_OF_SCOPE przy kilku sprawach w teczce; rekord teza → źródło → akapit; status pliku DRAFT_UNVERIFIED / DRAFT_REVIEWABLE / READY_FOR_HUMAN_REVIEW). tools/zgodnosc_pliku.py: FILE CHECK pliku końcowego wobec projektu (kwoty, daty, rachunek, załączniki; exit 4), export_gate.py --projekt, HYBRID-VALIDATION F3.0, TEMPORAL-LAW-CHECK: NIEUSTALONE = TRANSITIONAL_UNRESOLVED.
@@ -62,7 +63,6 @@ changelog: |
   3.99.58 (2026-11-09): RODZINA-PRAWA-COMMON-LAW 1.1 — każda reguła oparta na źródle odczytanym w sesji (UKSC, US Supreme Court, CPR, FRCP, legislation.gov.uk, Konstytucja Irlandii, OSCOLA); spis źródeł §Ź.
   3.99.57 (2026-11-08): RODZINA-PRAWA-COMMON-LAW 1.0 — metoda dla common law i systemów mieszanych (CL-1…CL-7), wywoływana przez UP-5 routera.
   3.99.56 (2026-10-27, AUDYT-2026-10-27b): MCP-INTEGRACJA — kontrakt isap_tekst (na_dzien, partial, jeszcze_nie_obowiazuje, indeks z literą); agents/weryfikator-isap jw.
-  3.99.47 (2026-10-22, AUDYT-2026-10-22): JUR:terminy-procesowe — art. 45 §1 KW re-ver na t.j. Dz.U. 2026 poz. 1372.
 ---
 
 > **Universal runtime:** przed wykonaniem zastosuj kanoniczny `shared/UNIVERSAL-RUNTIME-ADAPTER.md` z osobnego skilla `shared`. Lokalna sekcja adaptera poniżej jedynie go doprecyzowuje.
@@ -152,6 +152,7 @@ Wszystkie pliki są kanoniczne — nie istnieją stuby ani kopie w innych lokali
 | `tools/extract_api_verification_log.py` | Buduje `sesja.json` (log zdarzeń weryfikacji) z surowej konwersacji API; wejście dla `walidator_cytowan.py`. ✅ Przywrócony 2026-09-26d (F-206), `--self-test` PASS (2/2 zdarzenia poprawnie wydobyte) |
 | `tools/export_gate.py` | Łączy `extract_api_verification_log.py` + `walidator_cytowan.py` w jedną bramkę eksportu (exit 1 = zablokuj eksport). ✅ Przywrócony 2026-09-26d (F-206), `--self-test` PASS. 3.99.65: `--projekt` dołącza FILE CHECK (exit 4) |
 | `tools/inwentarz_zeznan.py` | Inwentarz wypowiedzi świadka ze wszystkich protokołów (SW-P2), pary niepamięć–wiedza (SW-A9) i zaprzeczeń, z `--pismo` status UŻYTE/POMINIĘTE; kod 3 = para nieobecna w piśmie (F-240). Testy: `tools/test_inwentarz_zeznan.py` |
+| `tools/kalkulatory.py` + `tools/dane_kalkulatory.json` | Silnik `MOD-KALKULATORY.md` (stdlib): terminy z historią dni wolnych od 1990 (6.01 od 2011, Wigilia od 2025, art. 1a), odsetki z rejestru stóp (NBP od 2014, obwieszczenia MS i MF w M.P. od 2016), zaliczanie wpłat art. 451 KC, wynagrodzenie art. 85 KP, alimenty, opłata UKSC (próg 100 000 zł od 23.09.2025), przedawnienie, zachowek; statusy OK/OUT_OF_SCOPE/INVALID_INPUT. Testy: `tools/test_kalkulatory.py` (unittest, offline, T48) |
 | `tools/zgodnosc_pliku.py` | FILE CHECK (G99, T33): plik końcowy .docx/.md wobec zatwierdzonego projektu — kwoty, daty, rachunek „A + B = C”, spis załączników, numeracja i odwołania „zał. nr N” (P1–P8); exit 4 = FILE CHECK FAIL. Testy: `tools/test_zgodnosc_pliku.py` (unittest, offline). Dodane 3.99.65 |
 | `tools/append_event.py` + `tools/hash_chain_verify.py` + `tools/router_event_parser.py` | Log audytowy hash-chain: zapis zdarzenia, weryfikacja integralności łańcucha, parsowanie znaczników. Referencyjne dla developera portalu (`shared/AUDIT-TRAIL-SPEC.md`). ✅ Przywrócone 2026-09-26d (F-206) — dodatkowo znalezione jako NIEOBECNE poza zakresem pierwotnego opisu F-206 w `WARN-OTWARTE.md` (ten sam commit usuwający, ta sama data). Zweryfikowane end-to-end: `append_event.py` zapisał 3-wpisowy łańcuch, `hash_chain_verify.py` potwierdził integralność, a po ręcznym spreparowaniu naruszenia (zmiana `payload` we wpisie seq=2) poprawnie wykrył pierwszy niezgodny wpis |
 | `ORKA-BAS-001-125.json` | Dane maszynowe leksykonu ORKA (125 rekordów `id/haslo/modul/definicja`; 41 bez odpowiednika w `orka-bas-leksykon/*.md`) — wskazany z `ORKA-BAS-LEKSYKON.md` (2026-10-04b, F-225) |
@@ -237,6 +238,7 @@ Nie wczytuj wszystkich naraz — tylko te potrzebne dla danego kroku.
 | `MOD-INTRO.md` | Executive summary pisma (str. 1) — 2–5 zdań, max 150 słów, killer argument na str. 1 |
 | `MOD-KONCENTRACJA.md` | Metryka długości pisma per typ — limity orientacyjne, algorytm K1–K4, reguły skracania |
 | `MOD-DLUGIE-PISMO.md` | Pismo ponad jedną odpowiedź: części według planu (DP-1–DP-5), ciąg dalszy i zmiany sekcji w potoku W2–W3, umowa z części po AU-HYBRID/AU-STRIP |
+| `MOD-KALKULATORY.md` | Obliczenia kodem, nie modelem: terminy z dniami wolnymi (KC/KPC/KP/KPA/PPSA/KPK), odsetki (ustawowe, za opóźnienie, maksymalne, handlowe) ze stopami z M.P./NBP, należności okresowe (wynagrodzenie, alimenty), podział alimentów, opłata sądowa, przedawnienie, zachowek; poza danymi OUT_OF_SCOPE |
 | `MOD-WIDGET-IO.md` | ⭐ Obligatoryjny pasek Import/Export dla widgetów analitycznych — matryca per skill, wzorzec HTML/CSS/JS, reguły IO-1–IO-8 |
 | `MOD-KARTA-DOWODU.md` | ⛔ Karta dowodowa i graf faktów — pisma-procesowe-v3 W1.2c-PRE (po SD-SKAN, przed macierzą MT1); MOD-METODY-BADAWCZE (analizator-dowodow-v3 nie ma bloku B2 — deklaracja usunięta 2026-10-09) |
 | Przeniesione z `shared/` 2026-10-09 (jedyny konsument) | `pisma-procesowe-v3/modules/`: MOD-AUDIT-BUNDLE, MOD-DOKTRYNA, MOD-ELIMINACJA-TEZ, MOD-BUDOWA-ARGUMENTU, MOD-KOSZT-ODPOWIEDZI, MOD-MIKROPODSUMOWANIA, MOD-SKUTEK-PROCESOWY, MOD-STRESS-TEST; `prawny-router-v3/references/`: KANCELARIA-WORKFLOW, SOCIAL-SECURITY-LAW-STANDARD, DISCIPLINARY-PROCEEDINGS-STANDARD, JUDICIARY-LEGAL-STANDARD; `orzeczenia-sadowe-v2/references/`: ORZECZENIA-OUTPUT-SCHEMA; `analizator-umow-v1/scripts/`: kontrakt_rachunek.py + test (T39) |
