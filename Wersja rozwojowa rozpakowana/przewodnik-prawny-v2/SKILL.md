@@ -1,6 +1,6 @@
 ---
 name: przewodnik-prawny-v2
-version: "2.12"
+version: "2.13"
 type: ux-guide
 status: production
 description: "Przewodnik prawny i fallback routera: pomaga zidentyfikować problem, właściwą ścieżkę postępowania, potrzebne dokumenty i kolejny specjalistyczny skill."
@@ -10,7 +10,8 @@ dependencies:
   # 2026-09-27e: jawna zależność (każdy skill systemu korzysta z `shared`); pole czytane przy imporcie z marketplace
 compatibility: "live_web_lookup, file_read, cross_skill_file_read, optional_document_and_interactive_ui"
 changelog: |
-  Wersja bieżąca: 2.12 (2026-10-10b, AUDYT-2026-10-10b): Katalog wyjściowy hosta zamiast stałej ścieżki /mnt/user-data.
+  Wersja bieżąca: 2.13 (2026-12-03): Zgł. #168 (błędy merytoryczne 2.0.0, 41 pozycji) zweryfikowane w ELI/EUR-Lex i poprawione: Pzp (art. 140/144, 209/301, 189/297, brak art. 131a — art. 7 pkt 36, art. 108/109, 226 pkt 19, 458, 222, 163, 552, ust. zamiast §, 613, 620-621, 462/464, 449-453, prekluzja KIO od 13.03.2026), fundusze UE (kasacja 14 dni art. 74 UZRFE, de minimis rolnictwo 50 000 EUR 1408/2013), PPP/koncesja t.j., skarga na uchwałę JST bez wezwania (art. 53 § 2a, 54 § 1 PPSA, art. 94 USG), konsul/MSZ art. 52 § 3 zd. 2, UDIP odwołanie, e-Doręczenia art. 155, RODO zawsze SO, KPC próg 100 000 zł, zarzuty miesiąc, ZUS miesiąc, opłata od apelacji, klauzula 50 zł, ryczałt, BIG, interpretacja 30 dni, odsetki maksymalne, NIK art. 62, KSC 2026/20+252 (24 h/72 h/miesiąc); EUR-Lex: tekst pierwotny przy 404 konsolidacji
+  2.12 (2026-10-10b, AUDYT-2026-10-10b): Katalog wyjściowy hosta zamiast stałej ścieżki /mnt/user-data.
   Pełna historia: references/CHANGELOG.md (ZASADA 15).
 ---
 
@@ -602,12 +603,12 @@ Zostało Ci: [X] dni.
 
 TERMINY (weryfikuj online przed podaniem):
 - Sprzeciw od nakazu zapłaty: 14 dni od doręczenia
-- Zarzuty od nakazu (postęp. nakazowe): 7 dni
+- Zarzuty od nakazu (postęp. nakazowe): miesiąc od doręczenia (w Polsce i w UE), 3 miesiące poza UE — art. 480^2 § 2 pkt 3–4 KPC
 - Wniosek o uzasadnienie wyroku: 7 dni od ogłoszenia
 - Apelacja: 14 dni od doręczenia uzasadnienia
 - Odwołanie sąd pracy: 21 dni
 - Zażalenie: 7 dni od doręczenia postanowienia
-- Odwołanie ZUS: 30 dni
+- Odwołanie ZUS: miesiąc od doręczenia decyzji (art. 477^9 § 1 KPC)
 - Odwołanie administracyjne (KPA): 14 dni
 ```
 
@@ -696,7 +697,7 @@ Wygenerować dokument? Kontynuować analizę? Kolejne pytanie?"
 
 **Kiedy odesłać do prawnika (powiedz wyraźnie):**
 ```
-□ WPS > 75 000 zł + brak pełnomocnika
+□ WPS > 100 000 zł (sąd okręgowy, art. 17 pkt 4 KPC) + brak pełnomocnika
 □ Grozi areszt / pozbawienie wolności
 □ Strona przeciwna ma pełnomocnika
 □ ≤2 dni do terminu zawitego

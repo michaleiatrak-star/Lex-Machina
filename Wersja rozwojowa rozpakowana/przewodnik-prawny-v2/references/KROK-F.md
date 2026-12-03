@@ -102,7 +102,7 @@ Dla każdej sygnatury:
 
 ```
 □ TERMIN: oblicz od daty doręczenia → "[data]. Zostało [X] dni."
-□ SĄD: Rejonowy (do 75 000 zł) / Okręgowy (powyżej) + właściwość miejscowa
+□ SĄD: Rejonowy (do 100 000 zł) / Okręgowy (powyżej; art. 17 pkt 4 KPC; ochrona danych osobowych zawsze SO — pkt 4^5) + właściwość miejscowa
 □ OPŁATA: art. KSCU → "[kwota] zł — przelew na rachunek sądu"
 □ DANE STRON: kompletne (imię, nazwisko/firma, adres, PESEL/NIP)
 □ PODPIS: miejsce na podpis w piśmie

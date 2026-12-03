@@ -20,7 +20,7 @@ na iso.org lub PKN (pkn.pl). Powiązane akty prawne (KSC, RODO) weryfikuj w ELI 
   [VER: iso.org/standard/75106.html — certyfikowalna]
 - ISO 31000:2018 — Risk management. Guidelines
   [VER: iso.org/standard/65694.html — niecertyfikowalna, wytyczne]
-- Ustawa o krajowym systemie cyberbezpieczeństwa (KSC) — Dz.U. 2024 poz. 1226 ze zm.
+- Ustawa o krajowym systemie cyberbezpieczeństwa (KSC) — t.j. Dz.U. 2026 poz. 20, zm. Dz.U. 2026 poz. 252 (implementacja NIS2: podmioty kluczowe i ważne; ELI 2026-12-03; „2024 poz. 1226” nieaktualne — zgł. #168)
   [WYMAGA WERYFIKACJI RZĄD 1 — wdrożenie NIS2 w toku; sprawdź aktualny stan]
 - Rozporządzenie RODO — Rozp. (UE) 2016/679
   [VER: eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:32016R0679]
@@ -37,7 +37,7 @@ Dla norm ISO: sprawdź wersję — ISO 27001:2013 jest wycofana, obowiązuje ISO
 - Budowanie i wdrażanie ISMS (Information Security Management System) wg ISO 27001:2022
 - Certyfikacja ISO 27001 — przygotowanie, audyt, nadzory, recertyfikacja
 - Gap analysis: ISO 27001:2013 → ISO 27001:2022 (zmiana struktury Aneksu A)
-- Zgodność z KSC — Operatorzy Usług Kluczowych (OUK) i Dostawcy Usług Cyfrowych (DUC)
+- Zgodność z KSC — podmioty kluczowe i podmioty ważne (po nowelizacji 2026/252; dawne kategorie OUK/DUC nie obowiązują)
 - Zgłaszanie incydentów bezpieczeństwa do CSIRT: GOV / MON / NASK
 - Plany ciągłości działania (BCP) i odtwarzania po awarii (DRP) — ISO 22301
 - Analiza wpływu na działalność (BIA — Business Impact Analysis)
@@ -50,7 +50,7 @@ Dla norm ISO: sprawdź wersję — ISO 27001:2013 jest wycofana, obowiązuje ISO
 
 1. Jaki jest cel: certyfikacja ISO 27001 / gap analysis 2013→2022 / incydent bezpieczeństwa
    / zgodność KSC / BCP/DRP / spór z dostawcą IT / postępowanie UODO?
-2. Czy organizacja jest OUK lub DUC w rozumieniu KSC? Jaki sektor?
+2. Czy organizacja jest podmiotem kluczowym lub ważnym w rozumieniu KSC? Jaki sektor?
 3. Czy organizacja jest certyfikowana ISO 27001:2013 — kiedy wygasa certyfikat; termin migracji na 2022?
 4. Czy doszło do incydentu bezpieczeństwa — kiedy, charakter, dane osobowe dotknięte?
 5. Czy incydent zgłoszono do CSIRT (GOV/MON/NASK) i UODO — w jakim terminie?
@@ -122,16 +122,19 @@ Certyfikacja ISO 22301: przez jednostki akredytowane przy PCA
 
 ## 6. Mapa proceduralna
 
-### Ścieżka — incydent bezpieczeństwa informacji (OUK/KSC)
+### Ścieżka — incydent bezpieczeństwa informacji (KSC, podmiot kluczowy / ważny)
 ```
 Wykrycie incydentu → Klasyfikacja (czy incydent istotny wg KSC?) →
-→ [jeśli istotny] Zgłoszenie do właściwego CSIRT (art. 11a KSC):
-    CSIRT GOV: organy administracji rządowej, operatorzy infrastruktury krytycznej
-    CSIRT MON: podmioty sektora obronnego
-    CSIRT NASK: pozostałe podmioty
-    Termin: [WYMAGA WERYFIKACJI RZĄD 1 — sprawdź aktualny art. KSC]
+→ [incydent poważny] art. 11 ust. 1 KSC w brzmieniu nowelizacji Dz.U. 2026 poz. 252
+  (ELI 2026-12-03), do właściwego CSIRT sektorowego:
+    pkt 4  — WCZESNE OSTRZEŻENIE: niezwłocznie, najpóźniej w 24 h od wykrycia
+    pkt 4a — ZGŁOSZENIE incydentu poważnego: niezwłocznie, najpóźniej w 72 h od wykrycia
+    pkt 4b — sprawozdanie okresowe na wniosek CSIRT sektorowego
+    pkt 4c — SPRAWOZDANIE KOŃCOWE: w terminie miesiąca od zgłoszenia z pkt 4a
+    ust. 1a — dostawca usług zaufania: zgłoszenie w 24 h od wykrycia
+  (dawne „art. 11a” i „termin do weryfikacji” — usunięte, zgł. #168; szczegóły:
+  dr-11 mod-KSC-NIS2-cyberbezpieczenstwo-telekom)
 → Obsługa incydentu (containment, eradication, recovery) →
-→ Raport końcowy do CSIRT →
 → [jeśli dane osobowe] Równoległa notyfikacja do UODO (art. 33 RODO: 72h)
 ```
 
@@ -159,7 +162,7 @@ Mapowanie starych domen (14) na nowe kategorie (4) →
 ## 7. Warunki skuteczności
 
 Sprawdź:
-- czy organizacja jest objęta KSC (OUK/DUC) — wpływa na obligatoryjność ISMS,
+- czy organizacja jest objęta KSC (podmiot kluczowy / ważny) — wpływa na obligatoryjność ISMS,
 - datę wygaśnięcia certyfikatu ISO 27001:2013 (termin migracji na 2022),
 - czy incydent bezpieczeństwa dotknął dane osobowe (równoległy obowiązek RODO),
 - właściwy CSIRT dla danego podmiotu (GOV / MON / NASK),
@@ -190,7 +193,7 @@ Sprawdź:
 
 Priorytety:
 
-1. Ustal, czy organizacja jest OUK/DUC wg KSC — to określa obowiązkowy zakres,
+1. Ustal, czy organizacja jest podmiotem kluczowym / ważnym wg KSC — to określa obowiązkowy zakres,
 2. Przy incydencie — odtwórz chronologię: wykrycie → klasyfikacja → zgłoszenie CSIRT,
 3. Sprawdź nakładanie RODO (72h do UODO) przy incydentach obejmujących dane osobowe,
 4. Przy certyfikacji 2013 — pilnuj terminu migracji na ISO 27001:2022,
@@ -207,7 +210,7 @@ Priorytety:
 | Naruszenie RODO niezgłoszone w 72h | Kara UODO do 20 mln EUR lub 4% obrotu | Procedura równoległego zgłoszenia RODO |
 | ISMS nie obejmuje dostawców chmurowych | Luki w zakresie; ryzyko przerzucone bez podstawy | Umowy z klauzulami bezpieczeństwa + audyt cloud |
 | Brak BCP/DRP dla procesów krytycznych | Brak odporności na incydent | BIA + BCP + testy co rok |
-| NIS2/KSC w trakcie implementacji | Zmiana obowiązków dla OUK/DUC | Śledzić postęp prac legislacyjnych ISAP |
+| NIS2 wdrożona nowelizacją KSC Dz.U. 2026 poz. 252 | Obowiązki podmiotów kluczowych i ważnych (rejestracja, zarządzanie ryzykiem, zgłaszanie incydentów 24 h / 72 h / miesiąc) | Brzmienie w ELI (t.j. 2026/20 + 2026/252) |
 
 ## 12. Quality gate
 
@@ -223,7 +226,7 @@ Przed odpowiedzią lub dokumentem stosuj:
 ```
 web_search: "ISO 27001 2022 wymagania certyfikacja Polska PCA 2025"
 web_search: "ISO 27001 2013 wycofanie migracja 2022 termin IAF 2025"
-web_search: "ustawa KSC cyberbezpieczeństwo OUK DUC Dz.U. 2024 poz. 1226 isap"
+isap_lookup / isap_tekst: KSC DU/2018/1560 (t.j. Dz.U. 2026 poz. 20 + zm. 2026/252)
 web_search: "KSC NIS2 implementacja Polska nowelizacja 2025 2026"
 web_search: "incydent bezpieczeństwa zgłoszenie CSIRT GOV NASK MON termin"
 web_search: "ISO 22301 2019 certyfikacja ciągłość działania BCP DRP Polska"

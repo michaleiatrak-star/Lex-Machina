@@ -31,9 +31,9 @@ KONTROLA UPRZEDNIA — przeprowadzana PRZED zawarciem umowy, ZAREZERWOWANA
   dla WĄSKIEGO katalogu zamówień:
   □ Zamówienia/umowy ramowe WSPÓŁFINANSOWANE ze środków UE, o wartości:
     - roboty budowlane: ≥ równowartość 20 000 000 EUR
-    - dostawy/usługi: ≥ równowartość [⚠️ dokładna kwota niepotwierdzona
-      w tej sesji — zweryfikuj na ISAP, orientacyjnie niższa niż próg
-      dla robót budowlanych]
+    - dostawy/usługi: ≥ równowartość 10 000 000 EUR (art. 613 ust. 2 pkt 2)
+  □ Zamówienia w częściach: części o wartości ≥ 1 000 000 EUR (art. 613 ust. 3)
+  (ELI t.j. 2026/793, 2026-12-03; zgł. #168)
 ```
 
 ### 2. Zakres kontroli — CZEGO Prezes UZP NIE bada
@@ -107,11 +107,15 @@ właściwych dla danego organu kontrolnego — rozstrzyga przepis odrębny
 ### 6. Wysokość kar — zależna od wartości zamówienia
 
 ```
-Kara pieniężna nakładana przez Prezesa UZP: od 3 000 zł do nawet
-150 000 zł — wysokość ZALEŻNA od WARTOŚCI ZAMÓWIENIA, którego dotyczy
-stwierdzone naruszenie (⚠️ dokładna skala/tabela progów niepotwierdzona
-w pełni w tej sesji — zweryfikuj na ISAP art. 618-622 przed wyliczeniem
-konkretnej kary).
+Kara pieniężna (art. 619) ma STAŁE kwoty zależne od wartości zamówienia
+(art. 620 ust. 2):
+  - poniżej progów unijnych — 3 000 zł
+  - od progów unijnych do < 10 mln EUR (dostawy/usługi) / 20 mln EUR (roboty) — 30 000 zł
+  - ≥ 10 mln EUR (dostawy/usługi) / 20 mln EUR (roboty) — 150 000 zł
+Nakłada ją Prezes UZP decyzją administracyjną; nie nakłada, gdy za to samo
+naruszenie Izba lub sąd nałożyły karę finansową; decyzji nie nadaje się
+rygoru natychmiastowej wykonalności (art. 621 ust. 1–3).
+(ELI t.j. 2026/793, 2026-12-03; zgł. #168)
 ```
 
 ⚠️ **Rozróżnij od kar z reformy PIP/KP (art. 281-283 KP)** — to CAŁKOWICIE

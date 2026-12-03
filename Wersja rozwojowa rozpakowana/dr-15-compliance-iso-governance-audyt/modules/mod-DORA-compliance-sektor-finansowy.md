@@ -16,7 +16,7 @@ Powiązane akty krajowe weryfikuj w ELI (RZĄD 1).
   Stosowane od: 17.01.2025 — brak okresu przejściowego
 - Rozporządzenia delegowane KE (RTS) — Dz.Urz. UE L 2024 i 2025
   [VER: eba.europa.eu, esma.europa.eu, eiopa.europa.eu — aktualne RTS/ITS]
-- Ustawa o krajowym systemie cyberbezpieczeństwa (KSC) — Dz.U. 2024 poz. 1226 ze zm.
+- Ustawa o krajowym systemie cyberbezpieczeństwa (KSC) — t.j. Dz.U. 2026 poz. 20, zm. Dz.U. 2026 poz. 252 (implementacja NIS2: podmioty kluczowe i ważne; ELI 2026-12-03; „2024 poz. 1226” nieaktualne — zgł. #168)
   [WYMAGA WERYFIKACJI RZĄD 1: isap.sejm.gov.pl — nakładanie DORA/NIS2/KSC]
 - Ustawa o nadzorze nad rynkiem finansowym — Dz.U. 2024 poz. 724 ze zm.
   [WYMAGA WERYFIKACJI RZĄD 1]
@@ -226,5 +226,5 @@ web_search: "DORA RTS standardy techniczne EBA ESMA EIOPA 2024 2025 obowiązują
 web_search: "DORA incydent ICT raportowanie KNF terminy klasyfikacja 2025"
 web_search: "DORA art. 30 klauzule umowy dostawcy ICT wymagania"
 web_search: "DORA NIS2 nakładanie Polska implementacja KSC 2025"
-web_search: "ustawa KSC cyberbezpieczeństwo Dz.U. 2024 poz. 1226 isap aktualny"
+isap_lookup / isap_tekst: KSC DU/2018/1560 (t.j. Dz.U. 2026 poz. 20 + zm. 2026/252)
 ```

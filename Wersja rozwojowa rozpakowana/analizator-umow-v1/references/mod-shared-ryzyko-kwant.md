@@ -250,7 +250,10 @@ ODSETKI USTAWOWE (weryfikuj ZAWSZE aktualne stawki w NBP/ISAP):
   Podstawa: KC art. 359 — weryfikuj: ELI (RZĄD 1)
   Stawka ustawowa = stopa referencyjna NBP + 3,5 pp
   Stawka ustawowa za opóźnienie = stopa referencyjna NBP + 5,5 pp
-  Stawka maksymalna = dwukrotność odsetek ustawowych za opóźnienie
+  Odsetki maksymalne — DWA odrębne limity (KC t.j. Dz.U. 2026 poz. 795, ELI 2026-12-03):
+    • kapitałowe z czynności prawnej: 2 × odsetki ustawowe (art. 359 § 2^1)
+    • za opóźnienie: 2 × odsetki ustawowe za opóźnienie (art. 481 § 2^1)
+  (wcześniej jedna stawka „2× za opóźnienie” — zgł. #168)
   
   ⚠ STAWKA NBP ZMIENIA SIĘ — zawsze sprawdzaj aktualne dane:
   web_search "stopa referencyjna NBP [bieżący miesiąc rok]"

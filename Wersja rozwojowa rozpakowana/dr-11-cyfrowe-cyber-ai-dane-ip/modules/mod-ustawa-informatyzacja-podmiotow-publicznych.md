@@ -6,7 +6,8 @@
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
 
 ## Akt prawny / źródło
-- Ustawa o informatyzacji działalności podmiotów realizujących zadania publiczne — **Dz.U. 2025 poz. 1703 (obecny t.j. Dz.U. 2026 poz. 1241) t.j. ze zm.**; obwieszczenie z 7.11.2025, stan t.j. 28.10.2025. ✅ RZĄD 1 ELI, VER 2026-08-28.
+- Ustawa o informatyzacji działalności podmiotów realizujących zadania publiczne — **t.j. Dz.U. 2026 poz. 1241** (obwieszczenie Marszałka Sejmu z 1.09.2026; poprzedni t.j. 2025/1703). ✅ ELI 2026-12-03 (zgł. #168: wcześniej opis t.j. 2025/1703 przy numerze 2026/1241).
+- **Krajowe Ramy Interoperacyjności (KRI):** rozporządzenie RM z 21.05.2024 r. w sprawie KRI, minimalnych wymagań dla rejestrów publicznych i wymiany informacji w postaci elektronicznej oraz minimalnych wymagań dla systemów teleinformatycznych — **Dz.U. 2024 poz. 773** (ELI: obowiązujący).
 - **KSeF nie jest odrębną ustawą.** Reżim Krajowego Systemu e-Faktur jest częścią ustawy o VAT. System utworzyła ustawa z 29.10.2021 r. o zmianie ustawy o VAT oraz niektórych innych ustaw — **Dz.U. 2021 poz. 2076**, art. 4. ⛔ Poprzedni wpis „ustawa o KSeF — Dz.U. 2021 poz. 1237” był błędny i został usunięty.
 - Aktualny harmonogram obowiązkowego KSeF weryfikuj w ustawie o VAT oraz na oficjalnym portalu MF/KSeF; terminy operacyjne poniżej zweryfikowano 2026-08-28.
 
@@ -15,8 +16,16 @@
 ## Zakres — informatyzacja
 Obowiązki podmiotów publicznych: elektroniczna obsługa spraw (ePUAP/mObywatel),
 dostęp przez Internet do informacji publicznej, standardy interoperacyjności.
-Portal e-Doręczeń: Ustawa o doręczeniach elektronicznych (Dz.U. 2020 poz. 2320 ze zm.)
-obowiązuje od 10.12.2023 dla podmiotów publicznych.
+e-Doręczenia: ustawa o doręczeniach elektronicznych (t.j. Dz.U. 2026 poz. 3) —
+terminy dla podmiotów publicznych są zróżnicowane (art. 155, ELI 2026-12-03):
+  - ust. 1–6 (organy administracji rządowej, inne organy władzy publicznej, ZUS/KRUS,
+    NFZ, agencje, uczelnie, JST i ich związki) — od dnia z komunikatu ministra (ust. 10;
+    nie wcześniej niż 30.03.2024 i nie później niż 1.01.2025 — ust. 11); JST:
+    usługa hybrydowa od 1.10.2029 (ust. 6)
+  - ust. 5a (ABW, AW, SKW, SWW, CBA, resort obrony) — od 31.12.2026
+  - ust. 7 (sądy i trybunały, komornicy, prokuratura, organy ścigania, SW) — od 1.10.2029
+  - ust. 9 (pozostałe podmioty publiczne) — od 1.01.2025
+(Poprawione — zgł. #168: wcześniej „obowiązkowe od 10.12.2023 dla podmiotów publicznych”.)
 
 ## Zakres — KSeF
 Krajowy System e-Faktur: obowiązkowe faktury ustrukturyzowane dla podatników VAT.
@@ -38,7 +47,7 @@ do 31.12.2026 → podatnik, którego miesięczna sprzedaż udokumentowana
 
 ## Zasady absolutne
 ```
-e-Doręczenia publiczne:  Obowiązkowe dla podmiotów publ. od 10.12.2023
+e-Doręczenia publiczne:  wg art. 155 UDE — terminy różne dla grup podmiotów (patrz wyżej)
 e-Doręczenia prywatne:  Stopniowe wdrożenie dla biznesu — weryfikuj harmonogram
 KSeF obowiązek:         ✅ RZĄD 1/MF VER 2026-08-28 — 1.02.2026 duzi + odbiór;
                         1.04.2026 pozostali; do 31.12.2026 okres przejściowy

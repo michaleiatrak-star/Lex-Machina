@@ -7,7 +7,8 @@
 **Rola w systemie:** odpowiedź na pytania użytkownika o "przetargi
 organizowane przez korporacje" (= zamawiający sektorowi, często duże
 spółki/przedsiębiorstwa publiczne) oraz "przetargi dotyczące
-infrastruktury krytycznej" (mechanizm art. 131a PZP). Naprawia też
+infrastruktury krytycznej" (w Pzp 2019 — definicja zamówienia w dziedzinach
+obronności i bezpieczeństwa, art. 7 pkt 36, i dział VI). Naprawia też
 MARTWY ODNOŚNIK znaleziony w audycie — `mod-PZP-zamowienia-publiczne-
 KIO.md` przekierowywał "Zamówienia obronne i bezpieczeństwa → DR-13",
 ale DR-13 NIE MA takiego modułu. Ten plik zamyka lukę bezpośrednio w DR-07.
@@ -118,77 +119,46 @@ i możliwości ochrony informacji niejawnych).
 próg co dla zamawiających sektorowych — te dwie kategorie są traktowane
 łącznie w tabelach progowych.
 
-### 6. ⭐⭐ INFRASTRUKTURA KRYTYCZNA — ART. 131a PZP (bezpośrednia odpowiedź na pytanie użytkownika)
+### 6. ⭐⭐ „INFRASTRUKTURA KRYTYCZNA” A PZP 2019 — art. 7 pkt 36 i dział VI
 
-**To jest KONKRETNY, nazwany mechanizm prawny odpowiadający wprost na
-pytanie o "przetargi dotyczące infrastruktury krytycznej".**
+⛔ **Poprawione 2026-12-03 (zgł. #168, ELI t.j. 2026/793):** wcześniejsza treść tej
+sekcji opierała się na „art. 131a ust. 1a PZP”. Taki przepis NIE istnieje w Pzp
+z 2019 r. (był w uchylonej ustawie z 2004 r.), a t.j. 2026/793 nie zawiera frazy
+„infrastruktury krytycznej”. Nie powołuj art. 131a ani „niejawnego wykazu RCB”
+jako przesłanki wyboru reżimu Pzp.
 
-**Kontekst:** po nowelizacji PZP wprowadzono do rozdziału 4a "Zamówienia
-w dziedzinie obronności i bezpieczeństwa" przepis **art. 131a ust. 1a**,
-który wywołał duże zaniepokojenie wśród zamawiających SEKTOROWYCH,
-zwłaszcza z branży energetycznej, paliwowej i transportowej.
-
-**Treść mechanizmu:**
+**Co rozstrzyga dziś o reżimie działu VI (art. 395–430):** definicja zamówienia
+w dziedzinach obronności i bezpieczeństwa (art. 7 pkt 36) — zamówienie
+zamawiającego publicznego lub sektorowego, którego przedmiotem są:
 ```
-Art. 131a ust. 1a PZP wskazuje na KONIECZNOŚĆ STOSOWANIA REŻIMU ZAMÓWIEŃ
-W DZIEDZINIE OBRONNOŚCI I BEZPIECZEŃSTWA (surowszego niż zwykły reżim
-sektorowy) DO ZAMÓWIEŃ DOTYCZĄCYCH INFRASTRUKTURY KRYTYCZNEJ — ALE
-TYLKO gdy ŁĄCZNIE spełnione są DWIE przesłanki:
-  1. Zamówienie DOTYCZY infrastruktury krytycznej, ORAZ
-  2. Zamówienie SPEŁNIA przesłanki stosowania przepisów z dziedziny
-     obronności i bezpieczeństwa w rozumieniu WŁAŚCIWEJ DYREKTYWY UE
-     (nie każde zamówienie dot. infrastruktury krytycznej automatycznie
-     spełnia tę drugą przesłankę)
+a) dostawy sprzętu wojskowego (z częściami, komponentami, oprogramowaniem),
+b) dostawy newralgicznego sprzętu (j.w.),
+c) roboty budowlane, dostawy i usługi związane z zabezpieczeniem obiektów
+   podmiotów realizujących zamówienia w dziedzinach obronności i
+   bezpieczeństwa lub ze sprzętem z lit. a i b (cały cykl życia),
+d) roboty budowlane i usługi wyłącznie do celów wojskowych, newralgiczne
+   roboty budowlane lub newralgiczne usługi.
 ```
+Samo to, że zamówienie dotyczy obiektu infrastruktury krytycznej (w rozumieniu
+ustawy o zarządzaniu kryzysowym), NIE przenosi go do działu VI — decyduje, czy
+przedmiot mieści się w art. 7 pkt 36. Treść pojęć „sprzęt wojskowy”, „newralgiczny
+sprzęt/roboty/usługi” — definicje art. 7 (odczytaj w ELI, `isap_tekst`).
 
-**⭐ KLUCZOWY MECHANIZM PRAKTYCZNY — NIEJAWNY WYKAZ RCB:** to, czy dane
-zamówienie dotyczy infrastruktury krytycznej w rozumieniu tego przepisu,
-zamawiający MUSI ocenić SAMODZIELNIE na podstawie **NIEJAWNEGO WYKAZU
-sporządzanego przez DYREKTORA RZĄDOWEGO CENTRUM BEZPIECZEŃSTWA (RCB)**.
-To oznacza praktyczną trudność: zamawiający (np. spółka energetyczna)
-musi wiedzieć, czy jego infrastruktura figuruje na wykazie, którego SAM
-NIE MOŻE w pełni zweryfikować publicznie (wykaz niejawny) — co rodzi
-realne ryzyko interpretacyjne i konieczność współpracy z odpowiednimi
-służbami/RCB przy ocenie własnego statusu.
-
-**Znaczenie praktyczne dla dużych zamawiających sektorowych** (branża
-wydobywcza, energetyczna, paliwowa) organizujących przetargi warte
-znaczne kwoty (setki tysięcy EUR i więcej): przed rozpoczęciem
-postępowania MUSZĄ ustalić, czy przedmiot zamówienia wiąże się z
-infrastrukturą krytyczną w rozumieniu wykazu RCB — jeśli TAK, i
-jednocześnie spełnione są kryteria dyrektywy obronnej/bezpieczeństwa —
-zastosowanie ma SUROWSZY reżim Działu VI (z jego specyficznymi
-wymogami dot. bezpieczeństwa informacji, kwalifikacji wykonawców,
-możliwości ograniczenia jawności), NIE zwykły reżim sektorowy z Działu V.
-
-### 7. Checklist — który reżim zastosować (Dział V vs Dział VI + infrastruktura krytyczna)
+### 7. Checklist — który reżim zastosować (Dział V vs Dział VI)
 
 ```
-START: Czy zamawiający prowadzi jeden z 7 rodzajów działalności
-       sektorowej (Część A, sekcja 1)?
-  NIE → Dział II/III (zamówienia klasyczne) — patrz `mod-PZP-dzial-I-
-        podstawy-wylaczenia-szacowanie.md` i `mod-PZP-zamowienia-
-        publiczne-KIO.md`
+START: Czy zamawiający prowadzi działalność sektorową (Część A, sekcja 1)?
+  NIE → zamówienia klasyczne (dział II/III) — `mod-PZP-dzial-I-podstawy-
+        wylaczenia-szacowanie.md`, `mod-PZP-zamowienia-publiczne-KIO.md`
   TAK → KROK 2
 
-KROK 2: Czy przedmiot zamówienia dotyczy sprzętu wojskowego/newralgicznego
-        LUB robót/usług bezpośrednio z nim związanych?
-  TAK → Dział VI wprost (obronność/bezpieczeństwo)
-  NIE → KROK 3
-
-KROK 3: Czy przedmiot zamówienia DOTYCZY INFRASTRUKTURY KRYTYCZNEJ
-        (sprawdź wykaz RCB — może wymagać zapytania do właściwych służb,
-        skoro wykaz jest niejawny)?
-  NIE → Dział V (zwykły reżim sektorowy, Część A)
-  TAK → KROK 4
-
-KROK 4: Czy JEDNOCZEŚNIE spełnione są przesłanki stosowania przepisów
-        z dziedziny obronności/bezpieczeństwa w rozumieniu dyrektywy UE?
-  NIE → nadal Dział V (samo dotyczenie infrastruktury krytycznej NIE
-        WYSTARCZA — potrzebne ŁĄCZNE spełnienie obu przesłanek art. 131a
-        ust. 1a)
-  TAK → Dział VI (art. 131a ust. 1a) — surowszy reżim, mimo że zamawiający
-        jest "tylko" sektorowy (np. spółka energetyczna), nie wojskowy
+KROK 2: Czy przedmiot mieści się w art. 7 pkt 36 lit. a–d (sprzęt wojskowy
+        lub newralgiczny, zabezpieczenie obiektów podmiotów obronnych,
+        roboty/usługi do celów wojskowych, newralgiczne roboty/usługi)?
+  TAK → dział VI (art. 395–430), także dla zamawiającego sektorowego;
+        sprawdź wyłączenia (art. 12–13) i progi dla tych zamówień
+  NIE → dział V (zwykły reżim sektorowy, Część A) — powiązanie z
+        infrastrukturą krytyczną samo w sobie tego nie zmienia
 ```
 
 ---
@@ -200,10 +170,8 @@ KROK 4: Czy JEDNOCZEŚNIE spełnione są przesłanki stosowania przepisów
   przekierowania do nieistniejącego modułu DR-13.
 - **`mod-PZP-dzial-I-podstawy-wylaczenia-szacowanie.md`** — progi ogólne,
   do porównania z wyższymi progami sektorowymi/obronnymi.
-- **DR-13 (Służby, Bezpieczeństwo)** — właściwe miejsce dla PROCEDURY
-  uzyskiwania informacji z niejawnego wykazu RCB / współpracy ze służbami
-  przy ocenie statusu infrastruktury krytycznej — jeśli DR-13 rozwinie
-  taki moduł w przyszłości, odesłanie powinno być DWUKIERUNKOWE.
+- **DR-13 (Służby, Bezpieczeństwo)** — ochrona infrastruktury krytycznej
+  (zarządzanie kryzysowe) jako odrębna od reżimu Pzp warstwa.
 - **`dr-01-ustroj-konstytucyjny-i-zrodla-prawa/modules/mod-stany-nadzwyczajne-sytuacje-kryzysowe.md`** — ogólne
   ramy ochrony infrastruktury krytycznej (ustawa o zarządzaniu
   kryzysowym) — ten moduł dostarcza WYŁĄCZNIE aspekt zamówieniowy.
@@ -216,12 +184,11 @@ KROK 4: Czy JEDNOCZEŚNIE spełnione są przesłanki stosowania przepisów
 ## 9. LITERATURA I ŹRÓDŁA (zweryfikowane online 2026-07-18)
 
 - Tekst jednolity PZP — ISAP/lexlege.pl (Dział V art. 362-394, Dział VI
-  art. 395-430, art. 131a).
+  art. 395-430; definicja art. 7 pkt 36). Art. 131a — tylko w uchylonej ustawie z 2004 r.
 - portalzp.pl, zamowienia.org.pl — praktyczne omówienia zamawiających
   sektorowych, 7 rodzajów działalności, progi unijne.
 - ekomentarzpzp.uzp.gov.pl — komentarz UZP do art. 2 (progi wg rodzaju
   zamawiającego).
-- lsw.com.pl (kancelaria LSW) — analiza praktyczna art. 131a ust. 1a
-  PZP i niepokoju zamawiających sektorowych z branży energetycznej/
-  paliwowej/transportowej po nowelizacji; mechanizm niejawnego wykazu RCB.
+- (usunięto 2026-12-03: analiza „art. 131a ust. 1a” — przepis ustawy z 2004 r.,
+  nieobecny w Pzp 2019; zgł. #168)
 - apexnet.com.pl — klasyfikacja zamówień klasyczne/sektorowe/obronne.

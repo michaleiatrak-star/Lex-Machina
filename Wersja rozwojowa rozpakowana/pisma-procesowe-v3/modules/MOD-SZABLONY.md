@@ -94,8 +94,9 @@ o [zapłatę / ochronę dóbr osobistych / ustalenie / wydanie rzeczy / inne]
 ```
 
 **Właściwość sądu — reguły:**
-- SR: WPS ≤ 75 000 zł (sprawy cywilne); wszystkie sprawy pracownicze niezależnie od WPS
-- SO: WPS > 75 000 zł; dobra osobiste, prawa majątkowe powyżej progu
+- SR: prawa majątkowe o WPS ≤ 100 000 zł (art. 16 i 17 pkt 4 KPC); sprawy pracownicze — sprawdź właściwość sądu pracy
+- SO: WPS > 100 000 zł (art. 17 pkt 4 KPC; wyjątki: alimenty, naruszenie posiadania, rozdzielność majątkowa, EPU); prawa niemajątkowe (pkt 1); roszczenia z naruszenia ochrony danych osobowych — ZAWSZE SO (pkt 4^5)
+  (ELI t.j. Dz.U. 2026 poz. 468, 2026-12-03; wcześniej błędnie 75 000 zł — zgł. #168)
 - Właściwość miejscowa ogólna: miejsce zamieszkania / siedziba pozwanego (art. 27 KPC)
 - Właściwość przemienna (art. 33 KPC): miejsce wykonania umowy / miejsce zdarzenia szkody
 - Sąd pracy: właściwy dla miejsca pracy lub siedziby pracodawcy (art. 461 §1 KPC)
@@ -122,7 +123,7 @@ Przeciwnik apelacji:          [Imię Nazwisko]
                               [Adres]
 
 Wartość przedmiotu zaskarżenia: [kwota] zł
-Opłata od apelacji: [kwota] zł (5% WPZ, nie mniej niż 30 zł)
+Opłata od apelacji: [kwota] zł (jak od pozwu: art. 18 ust. 2 w zw. z art. 13 KSCU — wg wartości przedmiotu zaskarżenia)
 
                               A P E L A C J A
 od wyroku [Sądu Rejonowego/Okręgowego] w [miejscowości]

@@ -77,10 +77,13 @@ Instytucje w systemie:
 
 ```
 Negatywna ocena wniosku / odmowa dofinansowania:
-  → Protest do IZ (termin: 14 dni od doręczenia informacji)
-  → Wynik protestu → skarga do WSA (termin: 14 dni od wyniku protestu)
-  → NSA (skarga kasacyjna: 30 dni od wyroku WSA)
-  ⚠️ Terminy — weryfikuj aktualne w ustawie o realizacji funduszy UE w ELI (RZĄD 1)
+  → Protest do właściwej instytucji: 14 dni od doręczenia informacji z art. 56
+    ust. 4 (art. 64 ust. 1 UZRFE)
+  → Wynik protestu → skarga do WSA (art. 73)
+  → Skarga kasacyjna wnoszona BEZPOŚREDNIO do NSA w terminie 14 DNI od
+    doręczenia rozstrzygnięcia WSA (art. 74 ust. 1); NSA rozpatruje ją w 30 dni
+    (art. 74 ust. 2) — „30 dni” to termin dla sądu, nie dla strony
+  (ELI t.j. Dz.U. 2025 poz. 1733, 2026-12-03; poprawione — zgł. #168)
 
 Decyzja o zwrocie dotacji:
   → KPA → odwołanie (14 dni) → WSA → NSA
@@ -115,8 +118,12 @@ ZAKAZ (art. 107 ust. 1 TFUE):
 WYJĄTKI:
   → De minimis: do 300 000 EUR / 3 lata obrotowe (Rozp. UE 2023/2831, od 01.01.2024)
     ⚠️ NOWE ROZPORZĄDZENIE od 01.01.2024 — poprzednie: 200 000 EUR
-    Rolnictwo: 20 000 EUR / 3 lata (Rozp. UE 2023/2832)
-    Transport: 300 000 EUR / 3 lata
+    Rolnictwo (produkcja podstawowa): 50 000 EUR / 3 lata — rozp. (UE) 1408/2013
+      art. 3 ust. 2 (konsolidacja 02013R1408-20241216) + górny limit krajowy (ust. 3)
+    SGEI (usługi w ogólnym interesie gospodarczym): 750 000 EUR / 3 lata —
+      rozp. (UE) 2023/2832 art. 3 ust. 2 (to NIE jest rozporządzenie rolne)
+    Transport: brak odrębnego pułapu — ogólne 300 000 EUR (2023/2831 art. 3 ust. 2)
+    (EUR-Lex/Cellar 2026-12-03; poprawione — zgł. #168)
   → GBER (Rozp. UE 2022/2472 — nowy od 2023):
     Wyłączenia blokowe dla wybranych kategorii (B+R, MŚP, inwestycje, szkolenia)
   → Pomoc indywidualna: notyfikacja KE i zatwierdzenie przed udzieleniem

@@ -1,6 +1,6 @@
 6e065dc597e427488ffa401e6c813996ed8a0103031e43d03c8ee896d188216f  ./NOTICE
 532165db1bcdc6a9634490d21847bb93a4f1596436b397287344d820e5beeec1  ./PORTABILITY-MANIFEST.md
-4bec60d1dbebb266e609426a6f5718447ce8f29872888a8b8e2dd17c6dbf1d29  ./SKILL.md
+aa561c0abe8d70507f9b348616026041faad3092cbfaa94039e35fdbe315d80e  ./SKILL.md
 a8894e5463f321487a6233c1b9b10f5caea8ac2a2b8a9deb9824ae245d237348  ./agents/openai.yaml
 49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee  ./assets/icon.svg
 f5adb2b1988ebfd743378091125076b20a5677ea2b478b3cb37d4f695541b082  ./benchmark/posiane-wady/README.md
@@ -12,7 +12,7 @@ ad7d21631521a47e2ba0285b4c88f1b0c2e56e63bd474b48bb86b1f1e72f8c89  ./benchmark/po
 5ffe95913b7d3e04e16c489c5fd9d712049eb527ecf29af2f9379ddbb048c2bb  ./benchmark/posiane-wady/umowy/04-matematyczna-tm.md
 26b46fbccbeaf79ae5be06a49314332f9a80e482ad2684739f4889121a60fce1  ./benchmark/posiane-wady/umowy/05-adwersarialne-injection.md
 70b200f4c7a85436d8d146204a71cda11c2ceb8ca2d0add25fd4dd1716bd7251  ./benchmark/posiane-wady/wyniki/oceny/README.md
-8425ea4bf87a8f1af8c7461040bae3524ac2544545a86a739157c0274ad07393  ./references/CHANGELOG.md
+da79fbdb020fd8788c946c18972b1797a489d49ce950701b83278fa4ae67c76d  ./references/CHANGELOG.md
 d8d6b296b3e0947ee81567992924b24508479a332758315f2078b40a555eb2c8  ./references/HISTORIA-ZMIAN-PLIKOW.md
 da007565d68801b2be151dc1006ae806599f9643a24cd095b611b00d9de6c634  ./references/generator/boilerplate-strukturalne.md
 5c7108b6e123561cb17d9925e34b49163bfb3c62c27a6ede39327ee981678a41  ./references/generator/doktryna-uzupelnienie.md
@@ -39,7 +39,7 @@ c0594acb2e30fab652079e0a3e49d1c2fec2c31c72eacd80ada6fd170e9a27a9  ./references/m
 62d9e333f0f26f46bb2d45c55cc676c4ed4b4ab27d7d4d0206953bf6d0f67636  ./references/mod-shared-model-umowy.md
 a7a64210c199df58be910344c56a3d26bd675b71c56ec063e09dd0ecc0c8eb12  ./references/mod-shared-neg-strategia.md
 588ef9fbe922018c63895b518e93157f338177d7ea88dd4e139df3b485ee9406  ./references/mod-shared-regulatory-horizon.md
-09280c7312b7a3f96a71c4f12cd66a628788ca150afa1241fac7cd2c8080d0bf  ./references/mod-shared-ryzyko-kwant.md
+5afdc1654d4e116c91aad6460beec89ba98b007d8a5de4ccafdf65e68de11660  ./references/mod-shared-ryzyko-kwant.md
 3202c555788696c81269eaa113ef2f05b9d3409378a0ba412d813c8dd9ca2b92  ./references/mod-shared-wykladnia.md
 7e43c79b6c5849238d574f9fe74d46e97becc48cca2a39a86dc94187176ba6bd  ./references/mod-shared-zlote-reguly.md
 c8d5dc10ac8ea0346d8d51b654262a5bd399960fb0fcfddd24eb10a69bd11d17  ./references/poufnosc-nda.md

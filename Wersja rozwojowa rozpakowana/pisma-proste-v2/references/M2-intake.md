@@ -11,7 +11,7 @@ Na podstawie opisu użytkownika ustal typ pisma według tabeli:
 | Słowa kluczowe | Typ pisma | Schemat | Termin zawity |
 |---|---|---|---|
 | „nakaz zapłaty", „sprzeciw", „EPU", „e-sąd" | Sprzeciw od nakazu | SPA | **14 dni** |
-| „nakaz zapłaty", „zarzuty", „postępowanie nakazowe" | Zarzuty od nakazu | SPB | **7 dni** |
+| „nakaz zapłaty", „zarzuty", „postępowanie nakazowe" | Zarzuty od nakazu | SPB | **miesiąc** (PL i UE; 3 miesiące poza UE — art. 480^2 § 2 pkt 3–4 KPC) |
 | „klauzula wykonalności", „tytuł wykonawczy" | Wniosek o klauzulę | SPC | brak |
 | „komornik", „egzekucja", „wszczęcie egzekucji" | Wniosek o egzekucję | SPD | brak |
 | „wezwanie do zapłaty", „wezwanie przedsądowe", „dług" | Wezwanie przedsądowe | SPE | brak |

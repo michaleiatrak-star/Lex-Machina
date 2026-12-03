@@ -38,28 +38,33 @@ Rozdział 5 — Ocena ofert (223-226)
 ### 2. OTWARCIE OFERT (art. 222)
 
 ```
-⭐⭐⭐ ART. 222 §1 — otwarcie ofert następuje NIEZWŁOCZNIE po upływie
+⭐⭐⭐ ART. 222 ust. 1 — otwarcie ofert następuje NIEZWŁOCZNIE po upływie
   terminu składania ofert, NIE PÓŹNIEJ niż następnego dnia po tym
   terminie (⭐⭐ termin instrukcyjny sztywny — praktyczna granica
   czasowa dla zamawiającego)
 
-⭐⭐⭐ ART. 222 §5 — zamawiający, NIEZWŁOCZNIE PO otwarciu ofert,
-  UDOSTĘPNIA na stronie internetowej postępowania informacje o: NAZWACH
-  (imionach i nazwiskach) oraz SIEDZIBACH (miejscach prowadzenia
-  działalności/zamieszkania) wykonawców, których oferty ZOSTAŁY OTWARTE
-  (⭐⭐⭐ obowiązek transparentności — punkt wyjścia dla weryfikacji przez
-  konkurencyjnych wykonawców, kto w ogóle złożył ofertę)
+⭐⭐ ART. 222 ust. 4 — NAJPÓŹNIEJ PRZED otwarciem ofert zamawiający udostępnia
+  na stronie internetowej postępowania kwotę, jaką zamierza przeznaczyć na
+  sfinansowanie zamówienia.
 
-⭐⭐ WYJĄTEK — oferty PODLEGAJĄCE NEGOCJACJOM: informacje udostępnia się
-  NIEZWŁOCZNIE PO otwarciu ofert OSTATECZNYCH albo UNIEWAŻNIENIU
-  postępowania (⭐ odroczenie jawności do etapu finalnego, żeby nie
-  ujawniać przedwcześnie treści ofert podlegających negocjacjom)
+⭐⭐⭐ ART. 222 ust. 5 — NIEZWŁOCZNIE PO otwarciu ofert zamawiający udostępnia
+  na stronie internetowej postępowania informacje o: (pkt 1) nazwach albo
+  imionach i nazwiskach oraz siedzibach / miejscach prowadzonej działalności
+  albo zamieszkania wykonawców, których oferty otwarto; (pkt 2) CENACH LUB
+  KOSZTACH zawartych w ofertach.
+
+⭐⭐ ART. 222 ust. 6 — przy ofertach podlegających negocjacjom odroczone jest
+  TYLKO udostępnienie informacji z ust. 5 pkt 2 (ceny/koszty) — do otwarcia
+  ofert ostatecznych albo unieważnienia postępowania. Nazwy i siedziby
+  wykonawców (ust. 5 pkt 1) udostępnia się niezwłocznie po otwarciu.
+  (Poprawione 2026-12-03, zgł. #168: wcześniej wyjątek obejmował wszystkie
+  informacje; brzmienie z ELI t.j. 2026/793.)
 ```
 
 ### 3. BADANIE I OCENA OFERT (art. 223)
 
 ```
-⭐⭐⭐ ART. 223 §1 — w toku badania i oceny ofert zamawiający MOŻE
+⭐⭐⭐ ART. 223 ust. 1 — w toku badania i oceny ofert zamawiający MOŻE
   żądać od wykonawców WYJAŚNIEŃ dotyczących: treści złożonych ofert,
   przedmiotowych środków dowodowych, LUB innych składanych dokumentów/
   oświadczeń. ⭐⭐⭐ ZAKAZ BEZWZGLĘDNY: NIEDOPUSZCZALNE jest prowadzenie
@@ -84,7 +89,7 @@ Rozdział 5 — Ocena ofert (223-226)
 istniejącej treści w `mod-PZP-zamowienia-publiczne-KIO.md` sekcja 7
 
 ```
-⭐⭐ ART. 226 §1 — katalog przesłanek odrzucenia (⭐ zamknięty, przykłady
+⭐⭐ ART. 226 ust. 1 — katalog przesłanek odrzucenia (⭐ zamknięty, przykłady
   istotne uzupełniające już opisane w module bazowym):
   pkt 1 — oferta złożona PO TERMINIE składania ofert
   pkt 2 lit. a-c — oferta złożona przez wykonawcę PODLEGAJĄCEGO
@@ -102,11 +107,13 @@ istniejącej treści w `mod-PZP-zamowienia-publiczne-KIO.md` sekcja 7
     istotny interes bezpieczeństwa państwa, którego nie można inaczej
     zagwarantować
 
-⭐ ODESŁANIE (art. 163 dla trybów z negocjacjami): do badania i oceny
-  ofert WSTĘPNYCH stosuje się ODPOWIEDNIO art. 218, 219, 221-225, 226
-  §1 pkt 1-11 i 15-17, 227-251 oraz 253 — z modyfikacją: zamawiający
-  odrzuca ofertę wstępną NIESPEŁNIAJĄCĄ minimalnych wymagań OPZ/
-  realizacji zamówienia
+⭐ ODESŁANIE (art. 163 dla trybów z negocjacjami):
+  ust. 1 — oferty wstępne bez negocjacji (wybór na ich podstawie): art. 218,
+    219, 221–225, 226 ust. 1 pkt 1–11, 15–17 i 19, 227–251 oraz 253;
+  ust. 2 — oferty wstępne i kolejne oferty podlegające negocjacjom: art. 218,
+    219, 221, 222 ust. 1–3, 5 i 6, 223 oraz 226 ust. 1 pkt 1–7, 9, 15–17 i 19;
+  w obu przypadkach odrzuca się ofertę niespełniającą minimalnych wymagań
+  opisu przedmiotu lub realizacji zamówienia (ELI t.j. 2026/793; zgł. #168)
 ```
 
 ---
@@ -130,16 +137,16 @@ Oddział 12 — Zakaz zawarcia umowy (577 i dalej)
 ### 6. DOWODY — PREKLUZJA I ZASADY (art. 535-541)
 
 ```
-⚡ ZMIANA OD **13.03.2026** — art. 535 §1-3 (RZĄD 1 ELI, Dz.U. 2026 poz. 793):
-  §1 — dowody co do zasady przedstawia się wraz z odwołaniem, odpowiedzią
+⚡ ZMIANA OD **13.03.2026** — art. 535 ust. 1-3 (RZĄD 1 ELI, Dz.U. 2026 poz. 793):
+  ust. 1 — dowody co do zasady przedstawia się wraz z odwołaniem, odpowiedzią
   na odwołanie, przystąpieniem albo innym pismem wniesionym najpóźniej
   w dniu poprzedzającym wyznaczoną rozprawę/posiedzenie; spóźnienie powoduje
   utratę prawa powołania dowodu.
-  §2 — wyjątek od prekluzji: dowód można przedstawić do zamknięcia rozprawy,
+  ust. 2 — wyjątek od prekluzji: dowód można przedstawić do zamknięcia rozprawy,
   jeżeli wcześniejsze pozyskanie nie było możliwe albo potrzeba jego powołania
   powstała w toku postępowania. Przy rozprawie zdalnej stosuje się odpowiednio
   art. 508 ust. 4 zd. 2.
-  §3 — nie trzeba ponownie dołączać dokumentów już znajdujących się w aktach.
+  ust. 3 — nie trzeba ponownie dołączać dokumentów już znajdujących się w aktach.
 
 ⭐⭐⭐ ART. 536 — skład orzekający MOŻE ZOBOWIĄZAĆ strony ORAZ
   uczestników postępowania odwoławczego do przedstawienia DOKUMENTÓW
@@ -149,18 +156,18 @@ Oddział 12 — Zakaz zawarcia umowy (577 i dalej)
 
 ⭐⭐ ART. 539 — DOWÓD Z OPINII BIEGŁEGO: może być przeprowadzony na
   wniosek [strony/uczestnika — katalog uprawnionych NIE w pełni
-  zbadany]. WYŁĄCZENIE BIEGŁEGO (§7) — z tych samych przyczyn co
+  zbadany]. WYŁĄCZENIE BIEGŁEGO (ust. 7) — z tych samych przyczyn co
   wyłączenie członka składu orzekającego (odesłanie do przesłanek
   analogicznych do art. 491 — okoliczności faktyczne/prawne budzące
   uzasadnione wątpliwości co do bezstronności) — o wyłączeniu
   rozstrzyga skład orzekający PO WYSŁUCHANIU strony/uczestnika i
   biegłego, CHYBA że groziłoby to NADMIERNĄ ZWŁOKĄ. Opinia UZUPEŁNIAJĄCA
   MOŻE mieć formę USTNĄ — utrwala się ją wtedy w protokole rozprawy.
-  §8 — Izba MOŻE zażądać opinii podmiotu z art. 7 ustawy Prawo o
+  ust. 8 — Izba MOŻE zażądać opinii podmiotu z art. 7 ustawy Prawo o
   szkolnictwie wyższym i nauce (⭐ jednostka naukowa jako alternatywne
   źródło opinii specjalistycznej)
 
-⭐⭐⭐ ART. 541 (PO nowelizacji 12.06.2026) — Izba ODMAWIA
+⭐⭐⭐ ART. 541 (PO nowelizacji, od 13.03.2026: art. 28 i art. 48 pkt 2 ustawy Dz.U. 2025 poz. 769) — Izba ODMAWIA
   przeprowadzenia wnioskowanego dowodu, GDY: (a) fakty będące jego
   przedmiotem zostały JUŻ stwierdzone innymi dowodami, (b) dowód
   powołano JEDYNIE dla zwłoki, LUB (c) ⭐ NOWA przesłanka po
@@ -168,7 +175,7 @@ Oddział 12 — Zakaz zawarcia umowy (577 i dalej)
   powoływania dowodów w toku postępowania (⭐⭐⭐ bezpośrednie powiązanie
   z prekluzją z art. 535 — mechanizm sankcyjny za jej naruszenie)
 
-⭐ ROZPRAWA ZDALNA — art. 535 §2 NIE ustanawia zakazu ani katalogu wyjątków
+⭐ ROZPRAWA ZDALNA — art. 535 ust. 2 NIE ustanawia zakazu ani katalogu wyjątków
   od rozprawy zdalnej. Reguluje wyłącznie możliwość późniejszego powołania
   dowodów oraz sposób ich przedstawiania z odesłaniem do art. 508 ust. 4 zd. 2.
   Dokumentów już znajdujących się w aktach nie trzeba ponownie załączać.
@@ -177,7 +184,7 @@ Oddział 12 — Zakaz zawarcia umowy (577 i dalej)
 ### 7. ROZPRAWA — PRZEBIEG I ODROCZENIE (Oddział 8, art. 548-551)
 
 ```
-⭐⭐⭐ ART. 550 §1 — skład orzekający MOŻE ODROCZYĆ rozprawę W CELU
+⭐⭐⭐ ART. 550 ust. 1 — skład orzekający MOŻE ODROCZYĆ rozprawę W CELU
   przeprowadzenia dowodu, którego NIE MOŻNA było przeprowadzić w
   wyznaczonym terminie, ALBO z INNYCH ważnych przyczyn — wyznacza,
   w UZGODNIENIU z Prezesem Izby, nowy termin (z uwzględnieniem
@@ -212,12 +219,13 @@ Oddział 12 — Zakaz zawarcia umowy (577 i dalej)
       że dalsze postępowanie stało się zbędne/niedopuszczalne z innej
       przyczyny)
 
-⭐⭐⭐ ART. 552 §1 — orzekanie wg STANU z DNIA WYROKOWANIA: jeżeli
-  między dniem wniesienia odwołania a dniem wyrokowania ZMIENIŁY SIĘ
-  postanowienia specyfikacji będące przedmiotem odwołania, Izba NIE
-  ORZEKA co do postanowień NIEISTNIEJĄCYCH/historycznych — NIE MOGĄ
-  one już mieć istotnego wpływu na wynik postępowania (orzecznictwo:
-  KIO 452/20, aktualne na gruncie art. 552 ust. 1)
+⭐⭐⭐ ART. 552 ust. 1 (brzmienie): „Wydając wyrok, Izba bierze za podstawę stan
+  rzeczy ustalony w toku postępowania odwoławczego.” (ust. 2: wyrok wydaje
+  wyłącznie skład, przed którym toczyło się postępowanie.)
+  TEZA ORZECZNICZA (nie brzmienie ustawy): gdy po wniesieniu odwołania zmieniły
+  się postanowienia SWZ będące jego przedmiotem, Izba nie orzeka co do
+  postanowień już nieistniejących — nie mogą mieć istotnego wpływu na wynik
+  postępowania (KIO 452/20).
 
 ⭐⭐ ART. 554 — KATALOG dopuszczalnych orzeczeń KIO wg stanu
   faktycznego (⭐ podstawa uwzględnienia: stwierdzenie NARUSZENIA
@@ -282,7 +290,7 @@ praktyczna z orzecznictwa, nie z jednego konkretnego przepisu)
 ---
 
 ## ⚠️ POZOSTAJE DO POGŁĘBIENIA (jawnie oznaczone, poza zakresem tej naprawy)
-- ✅ **Art. 535 §1-3 — RZĄD 1 ELI 2026-08-28:** dowody co do zasady przedstawia się z odwołaniem, odpowiedzią, przystąpieniem albo innym pismem wniesionym najpóźniej w dniu poprzedzającym wyznaczoną rozprawę/posiedzenie, pod rygorem utraty prawa ich powołania; późniejsze dowody są dopuszczalne, gdy wcześniejsze pozyskanie nie było możliwe albo potrzeba wynikła w toku postępowania. §3 zwalnia z ponownego dołączania dokumentów już znajdujących się w aktach.
+- ✅ **Art. 535 ust. 1–3 — RZĄD 1 ELI 2026-08-28:** dowody co do zasady przedstawia się z odwołaniem, odpowiedzią, przystąpieniem albo innym pismem wniesionym najpóźniej w dniu poprzedzającym wyznaczoną rozprawę/posiedzenie, pod rygorem utraty prawa ich powołania; późniejsze dowody są dopuszczalne, gdy wcześniejsze pozyskanie nie było możliwe albo potrzeba wynikła w toku postępowania. ust. 3 zwalnia z ponownego dołączania dokumentów już znajdujących się w aktach.
 - ✅ **Art. 568a — RZĄD 1 ELI 2026-08-28:** po obaleniu w prawomocnym postępowaniu domniemania wynikającego z certyfikatu wykonawcy Prezes KIO przekazuje właściwemu podmiotowi certyfikującemu informację w terminie do 3 dni roboczych od wydania prawomocnego orzeczenia.
 - Pozostałe art. 558-568 mają charakter uzupełniający względem rdzenia modułu; przed użyciem konkretnej jednostki stosuj fresh hard gate ELI.
 - Protokół, koszty i zakaz zawarcia umowy pozostają poza zakresem tego modułu; ich numery artykułów należy brać z aktualnego spisu ustawy, bez przenoszenia orientacyjnej numeracji z tej noty.

@@ -54,6 +54,14 @@ wyboru wykonawcy (rozeznanie rynku, upublicznienie zapytania ofertowego,
 minimalne terminy na składanie ofert) — analogiczny w celu, ale NIE
 identyczny proceduralnie z PZP.
 
+**Próg stosowania zasady konkurencyjności:** wg zgłoszenia #168 — zamówienia
+o wartości > 80 000 zł netto (Wytyczne dotyczące kwalifikowalności wydatków
+na lata 2021–2027 w brzmieniu z 25.03.2025, sekcja 3.2.1; wcześniej 50 000 zł);
+poniżej progu — zasady z umowy o dofinansowanie / regulaminu wyboru projektów.
+⚠️ [DO WERYFIKACJI] Wytyczne nie są aktem w ELI; sprawdź brzmienie i datę
+stosowania w aktualnej wersji Wytycznych (funduszeeuropejskie.gov.pl) przed
+powołaniem kwoty (2026-12-03: strona dokumentu niedostępna z narzędzia).
+
 **Praktyczna pułapka:** beneficjent, który POPRAWNIE ustalił, że PZP go
 nie obowiązuje (wartość poniżej progu), może MIMO TO popełnić
 NIEPRAWIDŁOWOŚĆ, jeśli zignoruje ODRĘBNY obowiązek z Wytycznych — te

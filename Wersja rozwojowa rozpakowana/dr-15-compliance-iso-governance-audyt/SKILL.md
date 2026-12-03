@@ -1,6 +1,6 @@
 ---
 name: dr-15-compliance-iso-governance-audyt
-version: "3.28"
+version: "3.29"
 description: "Compliance, governance i audyt: systemy zgodności, sygnaliści, AML instytucjonalny, zarządzanie ryzykiem, kontrole, ISO i audyt organizacyjno-prawny."
 dependencies:
   requires:
@@ -149,8 +149,9 @@ NORMY ISO — ZARZĄDZANIE I CERTYFIKACJA:
               (ISO/IEC 27001:2022 — Information security management systems;
                ISO 22301:2019 — ciągłość działania (BCP/DRP/BIA);
                ISO 31000:2018 — zarządzanie ryzykiem (niecertyfikowalny);
-               powiązana: ustawa KSC — Dz.U. 2024 poz. 1226 ze zm.;
-               KSC art. 8: OUK obowiązani do systemu zarządzania bezp. informacji)
+               powiązana: ustawa KSC — t.j. Dz.U. 2026 poz. 20 + zm. 2026/252
+               [NIS2: podmioty kluczowe i ważne; zgłoszenia 24 h / 72 h /
+               miesiąc — art. 11 ust. 1 pkt 4–4c]; poprawione 2026-12-03, zgł. #168)
 
   [✓] OK    mod-ISO-42001-AI-management
               (ISO/IEC 42001:2023 — Artificial intelligence. Management system;

@@ -6,7 +6,7 @@
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
 
 **Status:** moduł klasy kancelaryjnej — poziom DR-03
-**Źródło weryfikacji:** PPP — Dz.U. 2023 poz. 1688 ze zm. | Koncesja — Dz.U. 2023 poz. 140 ze zm. (zm.: Dz.U. 2025 poz. 1165)
+**Źródło weryfikacji:** PPP — t.j. Dz.U. 2023 poz. 1637 ze zm. | Koncesja — t.j. Dz.U. 2025 poz. 1688 (ELI 2026-12-03; „PPP 2023 poz. 1688” to ustawa o planowaniu przestrzennym, a koncesja 2023 poz. 140 to wygasły t.j. — poprawione, zgł. #168)
 **Data weryfikacji online:** 2026-06-05
 **Zasada:** Każde brzmienie przepisu przed powołaniem → isap.sejm.gov.pl
 
@@ -18,7 +18,7 @@
 
 **Koncesja:** umowa między koncesjodawcą a koncesjonariuszem; wykonanie usług/robót w zamian za prawo do eksploatacji (ryzyko operacyjne po stronie prywatnej). Finansowanie poza bilansem podmiotu publicznego.
 
-**Akty:** PPP — Dz.U. 2023 poz. 1688 | Koncesja — Dz.U. 2023 poz. 140 ze zm. (zm. Dz.U. 2025 poz. 1165)
+**Akty:** PPP — t.j. Dz.U. 2023 poz. 1637 | Koncesja — t.j. Dz.U. 2025 poz. 1688
 
 ---
 

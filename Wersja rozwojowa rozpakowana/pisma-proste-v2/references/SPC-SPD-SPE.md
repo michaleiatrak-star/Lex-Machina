@@ -26,8 +26,15 @@ i chce uzyskać klauzulę wykonalności, aby przekazać sprawę komornikowi.*
   CZP 5/09: sąd bada WYŁĄCZNIE formalną treść dokumentów wykazujących
   przejście uprawnień, BEZ merytorycznej kontroli materialnoprawnej
   zasadności tego przejścia)
-- **art. 71 pkt 1 KSCU** — opłata 6 zł (tytuł z sądu)
-- **art. 71 pkt 2 KSCU** — opłata 50 zł (akt notarialny z klauzulą wykonalności)
+- **art. 71 KSCU** — opłata stała **50 zł** m.in. od wniosku o nadanie klauzuli wykonalności:
+  pkt 1 — tytułowi egzekucyjnemu INNEMU niż orzeczenie sądu, ugoda sądowa, nakaz zapłaty
+  albo ugoda przed mediatorem zatwierdzona przez sąd (np. akt notarialny);
+  pkt 2 — przeciwko małżonkowi dłużnika; pkt 3 — przeciwko / na rzecz następcy prawnego;
+  pkt 4 — przeciwko wspólnikowi odpowiadającemu całym majątkiem.
+  Klauzula do orzeczenia sądu, ugody sądowej, nakazu zapłaty — art. 71 jej NIE obejmuje;
+  opłatę (jeśli należna) ustal w KSCU w ELI przed wpisaniem kwoty.
+  (ELI t.j. Dz.U. 2025 poz. 1228, 2026-12-03; wcześniej „pkt 1 — 6 zł (tytuł z sądu)”,
+  „pkt 2 — akt notarialny” — zgł. #168)
 
 > ⚠ Weryfikuj przepisy na ELI (RZĄD 1).
 
@@ -75,7 +82,7 @@ w dniu [data]. W celu wszczęcia postępowania egzekucyjnego niezbędne
 jest uzyskanie tytułu wykonawczego poprzez nadanie klauzuli wykonalności
 (art. 776 KPC).
 
-Opłata sądowa w kwocie [6 zł / 50 zł] uiszczona — dowód w załączniku.
+Opłata sądowa w kwocie [50 zł — art. 71 KSCU / inna wg KSCU] uiszczona — dowód w załączniku.
 
 Załączniki:
 1. Oryginał / odpis [tytułu egzekucyjnego].

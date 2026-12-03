@@ -60,11 +60,12 @@ generalnym
 ⭐⭐⭐ ODRĘBNOŚĆ trybu WZGLĘDEM skargi na DECYZJĘ (art. 53 §1) —
   KLUCZOWE różnice PROCEDURALNE:
   → BRAK wymogu "wyczerpania TOKU instancji" W klasycznym sensie —
-    dla aktów Z pkt 5-6 WŁAŚCIWY jest ZAZWYCZAJ tryb wezwania DO
-    usunięcia naruszenia PRAWA (jeśli USTAWA nie przewiduje innego
-    środka ZASKARŻENIA — art. 52 §3-4 PPSA, ⭐ termin 14 DNI od
-    dowiedzenia SIĘ o akcie, ANALOGICZNY konstrukcyjnie DO
-    odwołania, ale TO NIE jest odwołanie ADMINISTRACYJNE)
+    dla aktów z pkt 5–6 NIE MA już wezwania do usunięcia naruszenia
+    prawa (art. 52 § 4 PPSA i art. 101 ust. 3 USG uchylone). Gdy ustawa
+    nie przewiduje środków zaskarżenia i nie stanowi inaczej, skargę
+    na takie akty można wnieść W KAŻDYM CZASIE (art. 53 § 2a PPSA),
+    za pośrednictwem organu (art. 54 § 1). (Poprawione 2026-12-03,
+    zgł. #168: wcześniej „wezwanie” i „termin 14 dni”.)
   → LEGITYMACJA do wniesienia SKARGI na akt Z pkt 5-6: KAŻDY, czyj
     interes PRAWNY lub uprawnienie ZOSTAŁY naruszone aktem (⭐
     SZERSZY krąg niż "strona" W rozumieniu art. 28 KPA — akt PRAWA
@@ -113,8 +114,7 @@ generalnym
     akt NADZORU nad JST (pkt 7) — RÓŻNE skutki uwzględnienia
     (147 vs 148 PPSA)
   □ Czy USTAWA przewiduje ODRĘBNY środek zaskarżenia — jeśli NIE,
-    sprawdź wymóg WEZWANIA do usunięcia naruszenia PRAWA (art. 52
-    §3-4 PPSA) I termin 14 dni
+    skarga w każdym czasie (art. 53 § 2a PPSA), bez wezwania
   □ Dla aktu PRAWA miejscowego — pamiętaj o art. 152 §2: WYROK nie
     eliminuje skutków NATYCHMIAST, dopiero PO uprawomocnieniu
 

@@ -443,9 +443,21 @@ server.registerTool("eurlex_tekst", {
       ({ konsolidacja, pola: polaKonsolidacji } = await stanKonsolidacji(celex));
       if (konsolidacja) cel = konsolidacja.celex;
     }
-    const { url, html } = await pobierzTekstCellar(cel);
+    // Cellar bywa bez polskiego tekstu najnowszej konsolidacji (404; 2023/2831, 2026-12-03): tekst
+    // pierwotny z Dz.Urz. UE z ostrzeżeniem zamiast błędu całego wywołania.
+    let bezKonsolidacji = null;
+    const { url, html } = await pobierzTekstCellar(cel).catch(async (e) => {
+      if (cel === celex || !/404/.test(String(e?.message ?? e))) throw e;
+      bezKonsolidacji = cel;
+      cel = celex;
+      return pobierzTekstCellar(celex);
+    });
     const wynik = { status: "FOUND", ...baza, celex: cel, akt: celex, wersja: cel === celex ? "tekst wskazany" : `konsolidacja ${konsolidacja.data}`, url_zrodlowy: url, retrieved_at: new Date().toISOString(),
       uwaga: "Tekst skonsolidowany UE to dokument dokumentacyjny; moc prawną ma wersja z Dz.Urz. UE.", ...polaKonsolidacji };
+    if (bezKonsolidacji) {
+      wynik.wersja = `tekst pierwotny (Cellar nie ma tekstu konsolidacji ${bezKonsolidacji})`;
+      wynik.uwaga += ` ⚠️ Tekst skonsolidowany ${bezKonsolidacji} niedostępny w Cellar (HTTP 404) — podano tekst pierwotny z Dz.Urz. UE; późniejsze zmiany (pole zmiany_po_konsolidacji i akty zmieniające) czytaj osobno.`;
+    }
     if (polaKonsolidacji.konsolidacja_sprawdzenie === "niedostepne") {
       wynik.wersja = "tekst pierwotny (konsolidacji nie sprawdzono)";
       wynik.uwaga += " ⚠️ To tekst pierwotny z Dz.Urz. UE, bez późniejszych zmian — może nie być aktualnym brzmieniem.";

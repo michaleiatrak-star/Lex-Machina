@@ -48,7 +48,7 @@ Rozdz. 4 (zamówienia na usługi społeczne, 359-361).
   udzielenia na jej podstawie zamówień realizacyjnych, ani
   zobowiązania wykonawców do podpisania umów realizacyjnych.
 
-⭐⭐⭐ ART. 311 §1 — TRYB ZAWARCIA umowy ramowej ZALEŻY od wartości
+⭐⭐⭐ ART. 311 ust. 1 — TRYB ZAWARCIA umowy ramowej ZALEŻY od wartości
   zamówienia klasycznego:
   → wartość RÓWNA lub PRZEKRACZAJĄCA progi unijne: przetarg
     nieograniczony, przetarg ograniczony, negocjacje z ogłoszeniem,
@@ -57,10 +57,10 @@ Rozdz. 4 (zamówienia na usługi społeczne, 359-361).
     partnerstwo innowacyjne (Dział III, Rozdz. 4, Oddz. 2 — art.
     297-299)
 
-⭐⭐ ART. 311 §3 — OKRES OBOWIĄZYWANIA: umowę ramową zawiera się na
+⭐⭐ ART. 311 ust. 3 — OKRES OBOWIĄZYWANIA: umowę ramową zawiera się na
   okres NIE DŁUŻSZY niż 4 LATA — ⭐ ustawodawca NIE dopuszcza umowy
-  ramowej na czas NIEOZNACZONY (wynika też pośrednio z art. 311 §2
-  w zw. z art. 434 §1). WYJĄTEK: ze względu na przedmiot zamówienia
+  ramowej na czas NIEOZNACZONY (wynika też pośrednio z art. 311 ust. 2
+  w zw. z art. 434 ust. 1). WYJĄTEK: ze względu na przedmiot zamówienia
   i szczególny interes zamawiającego umowa MOŻE być zawarta na okres
   DŁUŻSZY (w dziedzinach obronności/bezpieczeństwa nawet powyżej 7
   lat, gdy uzasadniają to nadzwyczajne okoliczności — np. oczekiwany
@@ -74,18 +74,18 @@ Rozdz. 4 (zamówienia na usługi społeczne, 359-361).
   poszczególnych zamówień realizacyjnych.
 
 ⭐⭐⭐ ART. 313 — DWA WARIANTY przy umowie z JEDNYM wykonawcą:
-  §1: gdy umowa ramowa zawiera WSZYSTKIE warunki wykonania dostaw/
+  ust. 1: gdy umowa ramowa zawiera WSZYSTKIE warunki wykonania dostaw/
     usług/robót budowlanych nią objętych — zamawiający udziela
     zamówienia BEZ przeprowadzania odrębnego postępowania (⭐ pełna
     "konsumpcja" umowy ramowej)
-  §2: gdy NIE WSZYSTKIE warunki określono — zamawiający MOŻE
+  ust. 2: gdy NIE WSZYSTKIE warunki określono — zamawiający MOŻE
     pisemnie WEZWAĆ wykonawcę do UZUPEŁNIENIA oferty (⭐ mechanizm
     dopełniający, gdy umowa ramowa pozostawiła pewne parametry
     otwarte)
 
 ⭐⭐ ART. 315 — umowa ramowa zawarta z WIĘKSZĄ liczbą wykonawców, gdy
   wszystkie oferty złożono w postaci KATALOGÓW ELEKTRONICZNYCH (art.
-  93 §2 — wykaz zamawianych produktów/robót/usług w formacie
+  93 ust. 2 — wykaz zamawianych produktów/robót/usług w formacie
   nadającym się do zautomatyzowanego przetwarzania): zamawiający MOŻE
   postanowić, że udzielanie zamówień wykonawczych odbywa się NA
   PODSTAWIE tych katalogów, z możliwością zaproszenia wykonawców do
@@ -117,13 +117,13 @@ Rozdz. 4 (zamówienia na usługi społeczne, 359-361).
   wysoce specjalistycznych zamówień realizowalnych przez wąski krąg
   wykonawców.
 
-⭐⭐ ART. 316 §1 — zamawiający MOŻE ustanowić DSZ, GDY jego wartość
+⭐⭐ ART. 316 ust. 1 — zamawiający MOŻE ustanowić DSZ, GDY jego wartość
   osiąga PROGI UNIJNE (⭐ DSZ jest instrumentem zarezerwowanym dla
   zamówień powyżej progów — inaczej niż tryb podstawowy).
 
-⭐ ART. 316 §2 — MOŻLIWOŚĆ PODZIAŁU na osobne KATEGORIE ŚWIADCZEŃ (⭐
+⭐ ART. 316 ust. 2 — MOŻLIWOŚĆ PODZIAŁU na osobne KATEGORIE ŚWIADCZEŃ (⭐
   cel: zwiększenie udziału MŚP w DSZ o dużej skali — analogicznie do
-  podziału zamówienia na części i ofert częściowych z art. 91 §1).
+  podziału zamówienia na części i ofert częściowych z art. 91 ust. 1).
   Kategorie definiuje się wg cech zamówień udzielanych w danej
   kategorii — np. dopuszczalna wielkość późniejszych zamówień lub
   obszar geograficzny realizacji.
@@ -146,7 +146,7 @@ Rozdz. 4 (zamówienia na usługi społeczne, 359-361).
 ## 3. ⭐⭐⭐ KONKURS (Rozdział 3, art. 325-358)
 
 ```
-⭐⭐⭐ ISTOTA (art. 7 pkt 8 + art. 325 §1): konkurs to PRZYRZECZENIE
+⭐⭐⭐ ISTOTA (art. 7 pkt 8 + art. 325 ust. 1): konkurs to PRZYRZECZENIE
   PUBLICZNE, w którym zamawiający przez PUBLICZNE OGŁOSZENIE
   przyrzeka NAGRODĘ za wykonanie i PRZENIESIENIE PRAWA do pracy
   konkursowej wybranej przez SĄD KONKURSOWY. ⭐⭐ Cel: wybór pracy
@@ -154,14 +154,14 @@ Rozdz. 4 (zamówienia na usługi społeczne, 359-361).
   "twórczość" rozumiana wg ustawy o prawie autorskim: indywidualność
   i oryginalność dzieła).
 
-⭐⭐ ART. 325 §1 — PRZYKŁADOWE (katalog OTWARTY — "w szczególności")
+⭐⭐ ART. 325 ust. 1 — PRZYKŁADOWE (katalog OTWARTY — "w szczególności")
   dziedziny konkursu: planowanie przestrzenne, projektowanie
   urbanistyczne, projektowanie architektoniczne, projektowanie
   architektoniczno-budowlane, przetwarzanie danych, ⭐ projektowanie
   z zakresu informatyki, ⭐ zamierzenie innowacyjne (⭐ dwie ostatnie
   dziedziny — NOWOŚĆ względem poprzedniej ustawy PZP z 2004 r.).
 
-⭐⭐⭐ ART. 325 §2 — OBOWIĄZEK PRZEPROWADZENIA KONKURSU: jeżeli
+⭐⭐⭐ ART. 325 ust. 2 — OBOWIĄZEK PRZEPROWADZENIA KONKURSU: jeżeli
   zamawiający zamierza udzielić zamówienia na usługi PROJEKTOWANIA
   ARCHITEKTONICZNEGO lub PROJEKTOWANIA ARCHITEKTONICZNO-BUDOWLANEGO
   — zamówienie MUSI być poprzedzone konkursem (⭐⭐ jedyny obowiązkowy
@@ -229,7 +229,7 @@ Rozdz. 4 (zamówienia na usługi społeczne, 359-361).
 
 ⭐⭐ ART. 360 — dla zamówień z art. 359 pkt 1 (powyżej 750 000 EUR)
   zamawiający MOŻE NIE STOSOWAĆ przepisów dotyczących m.in.:
-  → obowiązku składania jednolitego dokumentu (JEDZ, art. 125 §1)
+  → obowiązku składania jednolitego dokumentu (JEDZ, art. 125 ust. 1)
   → minimalnych terminów składania wniosków/ofert
   → obowiązku żądania dokumentów jako podmiotowego środka dowodowego
   → przesłanek wyboru trybu negocjacji z ogłoszeniem lub dialogu
@@ -244,13 +244,13 @@ Rozdz. 4 (zamówienia na usługi społeczne, 359-361).
    sobie; nie kreuje wzajemnego zobowiązania stron.
 2. Zawarcie umowy ramowej na czas nieoznaczony lub przekraczający 4
    lata bez wykazania szczególnego interesu zamawiającego/specyfiki
-   przedmiotu — narusza art. 311 §3.
+   przedmiotu — narusza art. 311 ust. 3.
 3. Mylenie progu 750 000 EUR (usługi społeczne, art. 359) z progami
    unijnymi standardowymi (znacznie niższymi, patrz moduł KIO) — to
    odrębny, wyższy próg właściwy WYŁĄCZNIE dla tej kategorii usług.
 4. Pominięcie obowiązkowego konkursu przy projektowaniu
    architektonicznym/architektoniczno-budowlanym powyżej progów
-   unijnych (art. 325 §2) — jedyny przypadek, gdy konkurs jest
+   unijnych (art. 325 ust. 2) — jedyny przypadek, gdy konkurs jest
    obligatoryjny, nie fakultatywny.
 5. Zastosowanie DSZ do zamówień specjalistycznych, niestandardowych
    — instrument przeznaczony wyłącznie do usług/dostaw/robót OGÓLNIE
@@ -262,9 +262,9 @@ Rozdz. 4 (zamówienia na usługi społeczne, 359-361).
   udzielania zamówień klasycznych (przetarg nieograniczony/
   ograniczony, negocjacje, dialog konkurencyjny, partnerstwo
   innowacyjne, tryb podstawowy) stosowane ODPOWIEDNIO przy zawieraniu
-  umowy ramowej (art. 311 §1).
+  umowy ramowej (art. 311 ust. 1).
 - `mod-PZP-wykonanie-umowy-compliance.md` — Dział VII, do którego
-  odsyła art. 311 §2 (umowa ramowa podlega w całości regulacji tego
+  odsyła art. 311 ust. 2 (umowa ramowa podlega w całości regulacji tego
   działu).
 - `mod-PZP-dzial-V-VI-sektorowe-obronne-infrastruktura-krytyczna.md`
   — analogiczna konstrukcja umowy ramowej w zamówieniach sektorowych

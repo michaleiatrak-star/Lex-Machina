@@ -20,8 +20,10 @@ z zapowiedzią natychmiastowego skierowania do sądu i egzekucji komorniczej.*
 - **art. 10 ust. 1 ustawy z 8.03.2013 r. o przeciwdziałaniu nadmiernym opóźnieniom
   w transakcjach handlowych** (Dz.U. 2023 poz. 1790 t.j.) — ryczałt windykacyjny:
   - 40 EUR — gdy należność ≤ 5 000 zł
-  - 70 EUR — gdy należność > 5 000 zł i ≤ 50 000 zł
-  - 100 EUR — gdy należność > 50 000 zł
+  - 70 EUR — gdy należność > 5 000 zł i < 50 000 zł
+  - 100 EUR — gdy należność ≥ 50 000 zł
+  (art. 10 ust. 1 pkt 1–3, ELI t.j. Dz.U. 2023 poz. 1790, 2026-12-03; równowartość wg
+  średniego kursu NBP z ostatniego dnia roboczego miesiąca poprzedzającego wymagalność — ust. 1a)
 - **art. 14–15 ustawy o udostępnianiu informacji gospodarczych** (BIG/KRD) —
   wpis do biura informacji gospodarczej
 - **art. 187 §1 pkt 3 KPC** — wymóg informacji o próbie polubownego zakończenia sporu
@@ -133,8 +135,12 @@ Załączniki:
   III CZP 6/19 — weryfikuj na sn.pl).
 
 **BIG / KRD:**
-- Wpis możliwy gdy: wierzytelność ≥ 200 zł (konsument) / ≥ 500 zł (B2B),
-  termin wymagalności ≥ 30 dni temu, wysłano wezwanie listem poleconym.
+- Konsument (art. 14 ust. 1 u.u.i.g., t.j. Dz.U. 2025 poz. 85): łącznie ≥ 200 zł,
+  wymagalne od ≥ 30 dni, upłynął CO NAJMNIEJ MIESIĄC od wysłania listem poleconym
+  (albo doręczenia do rąk własnych / na adres do doręczeń elektronicznych) wezwania
+  do zapłaty z ostrzeżeniem o zamiarze przekazania danych do biura (z firmą i
+  adresem biura), nie upłynęło 6 lat od wymagalności. B2B — warunki art. 15
+  (kwotę i terminy sprawdź w ELI). (Dodano warunek miesiąca — zgł. #168.)
 - W ostatecznym wezwaniu wystarczy sama zapowiedź — faktyczny wpis następuje
   po bezskutecznym upływie terminu.
 - RODO: nie wymaga zgody dłużnika — podstawa: uzasadniony interes prawny.

@@ -1,6 +1,6 @@
 ---
 name: pisma-proste-v2
-version: "2.35"
+version: "2.36"
 type: executive-pisma
 status: production
 description: "Proste pisma prawne i urzędowe: wezwania, wnioski, odpowiedzi i krótsze dokumenty; kompletność danych, aktualna weryfikacja prawa i walidacja przed wygenerowaniem pliku."
@@ -263,7 +263,7 @@ Jeśli użytkownik nie podał wszystkich danych — zapytaj o brakujące
 | Czynność | Termin | Skutek uchybienia |
 |----------|--------|-------------------|
 | Sprzeciw od nakazu (zwykły/EPU) | 14 dni od doręczenia | Nakaz prawomocny |
-| Zarzuty od nakazu nakazowego | 7 dni od doręczenia | Nakaz prawomocny |
+| Zarzuty od nakazu nakazowego | miesiąc od doręczenia (PL i UE); 3 miesiące poza UE (art. 480^2 § 2 pkt 3–4 KPC) | Nakaz prawomocny |
 | Zażalenie | 7 dni od doręczenia postanow. | Postanowienie prawomocne |
 | Wniosek o uzasadnienie | 7 dni od ogłoszenia | Utrata prawa do apelacji |
 | Apelacja cywilna | 14 dni od doręczenia uzasad. | Wyrok prawomocny |

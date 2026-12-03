@@ -1,6 +1,6 @@
 ---
 name: dr-07-zamowienia-publiczne-fundusze-ue
-version: "3.27"
+version: "3.28"
 description: "Zamówienia publiczne i fundusze UE: PZP, postępowania zakupowe, KIO, środki ochrony prawnej, finansowanie UE i powiązane zagadnienia realizacyjne."
 dependencies:
   requires:
@@ -110,8 +110,8 @@ ustawy), sam rdzeń klasycznego przetargu generujący najwięcej sporów.
                zmiany treści oferty], uzupełnienie przesłanek odrzucenia
                [art. 226]; szczegółowy przebieg rozprawy przed KIO —
                dowody [art. 536/539/541, ⚡ PREKLUZJA DOWODOWA od
-               12.06.2026, nowelizacja deregulacyjna art. 28 ustawy
-               21.05.2025], odroczenie i otwarcie rozprawy na nowo
+               13.03.2026, art. 28 i art. 48 pkt 2 ustawy z 21.05.2025,
+               Dz.U. 2025 poz. 769], odroczenie i otwarcie rozprawy na nowo
                [art. 550-551], rodzaje orzeczeń wyrok/postanowienie
                [art. 552-555, zakaz orzekania ponad zarzuty — kluczowe
                dla redakcji odwołania]. ⚠️ [NIEWERYFIKOWANE RZĄD 1]
@@ -125,8 +125,9 @@ ustawy), sam rdzeń klasycznego przetargu generujący najwięcej sporów.
   [✓] OK    mod-PZP-dzial-V-VI-sektorowe-obronne-infrastruktura-krytyczna
               (dodany 2026-07-18: 7 sektorów działalności, "przedsiębiorstwa
                publiczne" = korporacje pod dominującym wpływem publicznym,
-               mechanizm art. 131a ust. 1a — infrastruktura krytyczna +
-               niejawny wykaz RCB → surowszy reżim obronny)
+               dział VI wg definicji art. 7 pkt 36 [obronność i
+               bezpieczeństwo]; „art. 131a” nie istnieje w Pzp 2019 —
+               poprawione 2026-12-03, zgł. #168)
   [✓] OK    mod-PZP-dzial-XI-XII-kontrola-kary-UZP
               (dodany 2026-07-18: kontrola doraźna/uprzednia Prezesa UZP
                [odrębna od NIK/RIO — bada TYLKO zgodność z PZP, nie

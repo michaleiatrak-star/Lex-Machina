@@ -104,7 +104,8 @@ faktycznym LUB zdarzeniu przyszłym).*
 □ Czy uiszczono opłatę 40 zł (wielokrotność przy kilku pytaniach)
 □ Czy klient rozumie RÓŻNICĘ między interpretacją indywidualną (jego
   własna sprawa) a WIS/opinią zabezpieczającą (inne tryby, inne opłaty)
-□ Przy ZASKARŻENIU — pamiętaj o TERMINIE 14 DNI (nie 30!) do WSA
+□ Przy ZASKARŻENIU — skarga do WSA w 30 DNI od doręczenia interpretacji (art. 53 § 1
+  PPSA, ELI t.j. Dz.U. 2026 poz. 143; poprawione 2026-12-03 — zgł. #168)
 
 ---
 

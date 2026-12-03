@@ -88,8 +88,17 @@ Orzecznictwo KIO — zasada neutralności opisu: weryfikuj na orzeczenia.uzp.gov
 OBOWIĄZKI WYKONAWCY:
   □ Wskazanie podwykonawców w ofercie (jeśli znani)
   □ Zgłoszenie podwykonawcy do zamawiającego przed przystąpieniem do prac
-  → Zamawiający może sprzeciwić się jeśli zachodzą przesłanki wykluczenia
-     wobec podwykonawcy (art. 464 PZP) — termin na sprzeciw: 14 dni
+  → Podstawy wykluczenia wobec podwykonawcy: zamawiający może je badać, jeżeli
+     przewidział to w dokumentach zamówienia; gdy zachodzą — żąda zastąpienia
+     podwykonawcy w wyznaczonym terminie (art. 462 ust. 3, 5–6)
+  → Roboty budowlane: projekt umowy o podwykonawstwo i kopia zawartej umowy
+     (7 dni od zawarcia) przedkładane zamawiającemu; zastrzeżenia / sprzeciw
+     zamawiający zgłasza na piśmie pod rygorem nieważności W TERMINIE
+     OKREŚLONYM W UMOWIE (art. 464 ust. 3 i 6 w zw. z art. 437 ust. 1 pkt 2);
+     brak zastrzeżeń / sprzeciwu w terminie = akceptacja (ust. 4 i 7)
+  → Termin zapłaty podwykonawcy w umowie o podwykonawstwo: najwyżej 30 dni od
+     doręczenia faktury lub rachunku (art. 464 ust. 2)
+  (Poprawione 2026-12-03, zgł. #168: wcześniej „sprzeciw 14 dni (art. 464)”.)
 
 BEZPOŚREDNIA ZAPŁATA ZAMAWIAJĄCEGO NA RZECZ PODWYKONAWCY (art. 465 PZP):
   → Gdy wykonawca nie zapłacił podwykonawcy za roboty budowlane
@@ -111,23 +120,30 @@ UDOSTĘPNIENIE ZASOBÓW przez podmioty trzecie (art. 118–123 PZP):
 ## 3. ZABEZPIECZENIE NALEŻYTEGO WYKONANIA (art. 449–453 PZP)
 
 ```
-OBOWIĄZEK ZAMAWIAJĄCEGO: wymaganie zabezpieczenia przy zamówieniach
-  ≥ progów UE dla robót budowlanych (mogą wymagać poniżej)
+CZY ZABEZPIECZENIE JEST WYMAGANE: art. 449–453 nie wiążą go z progami UE
+  (dawny zapis „obowiązek ≥ progów UE” błędny — zgł. #168). Zabezpieczenie
+  wnosi się przed zawarciem umowy, chyba że ustawa stanowi inaczej lub
+  zamawiający określi inny termin w dokumentach zamówienia (art. 449 ust. 3).
 
-WYSOKOŚĆ (art. 450 PZP — weryfikuj w ELI (RZĄD 1)):
-  → Od 5% do 10% ceny brutto z oferty
+WYSOKOŚĆ (art. 452): do 5% ceny całkowitej z oferty albo maksymalnej wartości
+  nominalnej zobowiązania (ust. 2); do 10%, gdy uzasadnia to przedmiot lub
+  ryzyko, co zamawiający opisał w SWZ / dokumentach zamówienia (ust. 3).
+  Umowa > 1 rok: za zgodą zamawiającego tworzenie z potrąceń, przy zawarciu
+  min. 30% kwoty, pełna kwota do połowy okresu umowy (ust. 4–7).
 
-FORMY ZABEZPIECZENIA:
-  □ Pieniądz (na rachunek zamawiającego)
-  □ Poręczenia bankowe lub ubezpieczeniowe (gwarancje)
-  □ Gwarancje bankowe lub ubezpieczeniowe
-  □ Poręczenia spółdzielczej kasy oszczędnościowo-kredytowej
-  □ Weksle z poręczeniem (tylko do 20% kwoty przy wartości < progu robót)
-  □ Cesja wierzytelności (za zgodą zamawiającego, < 50% kwoty)
+FORMY (art. 450): według wyboru wykonawcy (ust. 1) — pieniądz; poręczenia
+  bankowe lub SKOK; gwarancje bankowe; gwarancje ubezpieczeniowe; poręczenia
+  podmiotów z art. 6b ust. 5 pkt 2 ustawy o PARP. Za zgodą zamawiającego
+  (ust. 2) — weksle z poręczeniem wekslowym banku lub SKOK; zastaw na
+  papierach wartościowych SP lub JST; zastaw rejestrowy. (Brak w ustawie
+  „cesji wierzytelności” i limitu „weksli do 20%” — usunięte, zgł. #168.)
 
-ZWROT ZABEZPIECZENIA:
-  → 70% w ciągu 30 dni od odbioru końcowego
-  → 30% w ciągu 15 dni po upływie okresu gwarancji jakości / rękojmi
+ZWROT (art. 453): w 30 dni od wykonania zamówienia i uznania go za należycie
+  wykonane (ust. 1); na roszczenia z rękojmi lub gwarancji można pozostawić
+  do 30% zabezpieczenia, zwracane najpóźniej w 15. dniu po upływie okresu
+  rękojmi lub gwarancji (ust. 2–3); częściowy zwrot, jeśli przewidziano to w
+  dokumentach zamówienia (ust. 4).
+(ELI t.j. 2026/793, 2026-12-03)
 
 GWARANCJA JAKOŚCI (różna od zabezpieczenia!):
   → Część oferty — wykonawca określa warunki gwarancji

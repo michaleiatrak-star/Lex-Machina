@@ -2,7 +2,7 @@ eb1cb8b891fb643a298a8336f9c6ff4abe211231fd8ce430a13f312af3bb271d  ./KATALOG-TJ.m
 6ccb841cb28745a5dd47112f5128d5e3b96d215447360beef2970259f56c9583  ./MAPA-AKTOW.md
 972cf2ef83a28f9fccc6dbf8f4fdc3db7dad01c33d28683e56eea61586a39332  ./MAPA-POKRYCIA.md
 6c3d025cebaf55649c653846e434164faad4a8ed618f3489bcc72a53f0447ddc  ./PORTABILITY-MANIFEST.md
-03e90a93476d07cc344974fb3262ac4040ff73a16916dec822f4739d8fec3cad  ./SKILL.md
+f9ae5ad9279d09cf8ce2322861b53b94c6d52257eb0884e53f1d14822f0c91bd  ./SKILL.md
 d27a6bc6669c2682e6f6b034bae8e340e317cacdd03d8bb5411ab000182eebd0  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
 8c57424eca2cb19a09e14734df3d18375e9b369fbe9201fcdb5f68a468801167  ./modules/mod-AI-Act-framework.md
@@ -19,14 +19,14 @@ ae13e2b48a5e7fb34777ee9b607688e9919a2fc645c959ba5f01f1e33df6947e  ./modules/mod-
 cb568bebad1844f0b34cb9b48697b2568845dde9e9a9b27ed2688a9170ed14b5  ./modules/mod-RODO-DSAR-zadania-osob.md
 0a41f0c8c5c4bd2725c5ed2d0a1b89017005c26896a75a39b63fe860b5ad2b79  ./modules/mod-RODO-GDPR-2016-679.md
 c34dae3f2e632df1efe2ff976ffbd8e9dcf41671a5b4131605d42ddccfd32209  ./modules/mod-RODO-RCP-DPA-rejestr-powierzenie.md
-7e26cf9276493de0e3d77610d95edf8cdb7b3d6d121eb1c1c453de93e9fcc3cc  ./modules/mod-RODO-szczegolowy.md
+5842f640eb078cb7f3d60807c652dea1fdb2bf695ecf3da19e131734e4cd4206  ./modules/mod-RODO-szczegolowy.md
 5991a334075b585e3d5bc3237ef70ecb08a968f68ba6c449c6e24289cfc6eb5a  ./modules/mod-UODO-postepowanie-ochrona-danych.md
 18cc740a2744f3fa8146a46e40c8dfc861595ec8449b48e163f686725899fc65  ./modules/mod-przepisy-wprowadzajace-DR11.md
 c5d7e996c3e93d3896fc870e18fd92ad2edb0772a0f75552f8d7cf2bef2866c8  ./modules/mod-ustawa-certyfikacja-cyberbezpieczenstwa.md
-4505092c53892643a17406794f9cc98ff9f4b86325681e9e4b3002af9cde7e26  ./modules/mod-ustawa-informatyzacja-podmiotow-publicznych.md
+3676e53a8eb551bcf1b352b73e52ff60e25e2766594f59192ea61641565ea1e7  ./modules/mod-ustawa-informatyzacja-podmiotow-publicznych.md
 8e5c7963ffa607fd27ab62334c20ce2dee897a51150bd5fecba8f4f8b53469ca  ./modules/mod-ustawa-otwarte-dane.md
 03dd6b7fa3500c7236470929e1791f16d13b8bb22d2c09ed3f2ab87e3b48e3da  ./modules/mod-ustawa-podpis-elektroniczny.md
 c0f8db09fee3c862b9bda3541ebb5fa4d71ab753647978c056895bc6e13be5ff  ./modules/mod-ustawa-prawo-wlasnosci-przemyslowej.md
 57d84e78bbe28a2eecbb292d3749abe595c7219b340e5d545f1f9696338d988c  ./modules/mod-ustawa-uslugi-elektroniczne.md
 5feab0174470d3a63d3d8ad916d13ffc094e458ffe89a5e5ad92e489b2b9645c  ./modules/mod-ustawa-zarzadzanie-danymi-DGA.md
-eb5af9a6b7ae9e62594bde9646e116858f46aab61ca201674519b8add8e966b8  ./references/CHANGELOG.md
+fbb4b6750313bd621ec94e22593178d25967beb963ee719923364cdac31c768f  ./references/CHANGELOG.md

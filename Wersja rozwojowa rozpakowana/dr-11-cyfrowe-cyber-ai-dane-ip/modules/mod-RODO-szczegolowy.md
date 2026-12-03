@@ -43,7 +43,9 @@ A. SKARGA DO PREZESA UODO
    WSA → NSA (kasacja)
 
 B. POZEW CYWILNY O ODSZKODOWANIE (art. 82 RODO)
-   ↓ SR: do 100 000 zł / SO: powyżej 100 000 zł (art. 17 pkt 4 KPC — zm. od 01.07.2023)
+   ↓ ZAWSZE sąd okręgowy, bez względu na wartość (art. 17 pkt 4^5 KPC: roszczenia z naruszenia praw
+     z przepisów o ochronie danych osobowych); w zakresie nieuregulowanym RODO — KC (art. 92 u.o.d.o.)
+     (ELI 2026-12-03; wcześniej „SR do 100 000 zł” — zgł. #168)
    Niezależny od postępowania A — można prowadzić równolegle
    Ciężar dowodu: na administratorze (art. 82 ust. 3 RODO — egzoneracja)
 

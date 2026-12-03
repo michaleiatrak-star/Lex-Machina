@@ -169,22 +169,14 @@ TRYBY PODSTAWOWE:
     (poprzedni zapis „poniżej 15 dni w sytuacjach nadzwyczajnych" — błędny;
     ✅ RZĄD 1 2026-09-16j). NAJCZĘŚCIEJ stosowany tryb w Polsce — najkrótszy
     czas trwania postępowania spośród trybów wieloetapowych.
-  Przetarg ograniczony (art. 150 PZP)      — zaproszeni po kwalifikacji wstępnej
-    ⭐ ROZWINIĘTE 2026-07-18: DWUETAPOWY. ETAP 1 — wszyscy zainteresowani
-    składają WNIOSKI O DOPUSZCZENIE do udziału (termin min. 30 DNI od
-    przekazania ogłoszenia); zamawiający weryfikuje spełnienie warunków
-    udziału, MOŻE ograniczyć liczbę zapraszanych wykonawców do
-    złożenia oferty. ETAP 2 — TYLKO zaproszeni (ci, którzy pozytywnie
-    przeszli weryfikację) składają OFERTY; SWZ na etapie 1 NIE zawiera
-    jeszcze elementów dot. samych ofert (termin związania, sposób
-    składania, termin otwarcia). Data wszczęcia = dzień przekazania
-    ogłoszenia do UPUE. Stosowany RZADZIEJ niż przetarg nieograniczony —
-    głównie przy DUŻYCH, ZŁOŻONYCH kontraktach, gdzie zamawiającemu
-    zależy na kontroli liczby/jakości wykonawców dopuszczonych do
-    złożenia oferty. ⚠️ ROZBIEŻNOŚĆ NUMERACJI w źródłach tej sesji —
-    część materiałów wskazuje art. 150, inne art. 140 dla przetargu
-    ograniczonego — ZWERYFIKUJ dokładny numer na ISAP przed cytowaniem
-    w piśmie, nie polegaj na żadnym z tych dwóch bez potwierdzenia.
+  Przetarg ograniczony (art. 140 PZP; tryb art. 140–151) — zaproszeni po kwalifikacji
+    DWUETAPOWY. ETAP 1 — wszyscy zainteresowani składają WNIOSKI O DOPUSZCZENIE;
+    termin min. 30 dni od przekazania ogłoszenia UPUE (art. 144 ust. 1), przy
+    należycie uzasadnionej pilnej potrzebie min. 15 dni (ust. 2). Zamawiający
+    weryfikuje warunki udziału i może ograniczyć liczbę zapraszanych. ETAP 2 —
+    oferty składają WYŁĄCZNIE zaproszeni (art. 140). Stosowany przy dużych,
+    złożonych kontraktach. (Poprawione 2026-12-03, zgł. #168: wcześniej
+    „art. 150” i nota o rozbieżności 150/140 — w ELI t.j. 2026/793 art. 140.)
   Tryb podstawowy (art. 275–296 PZP)       — poniżej progów UE; 3 warianty:
     Wariant I  (art. 275 pkt 1): bez negocjacji
     Wariant II (art. 275 pkt 2): negocjacje przed wyborem (fakultatywne)
@@ -192,19 +184,22 @@ TRYBY PODSTAWOWE:
 
 TRYBY NEGOCJACYJNE:
   Negocjacje z ogłoszeniem (art. 152)
-  Negocjacje bez ogłoszenia (art. 214 ust. 1 pkt 4–5) — wyjątkowe przesłanki
+  Negocjacje bez ogłoszenia (art. 209 ust. 1; poniżej progów UE art. 301) — zamknięty
+    katalog przesłanek (m.in. brak wniosków/ofert w przetargu, pilna potrzeba
+    niezawiniona przez zamawiającego)
   Zamówienie z wolnej ręki (art. 214) — katalog ZAMKNIĘTY; weryfikuj przesłanki!
 
 UPROSZCZONE / SZCZEGÓLNE:
-  Partnerstwo innowacyjne (art. 297)
+  Partnerstwo innowacyjne (art. 189; poniżej progów UE odesłanie w art. 297)
   Dynamiczny system zakupów (DSZ) / umowy ramowe
   Zamówienia in-house (art. 214 ust. 1 pkt 11–14) — własna jednostka
   Zamówienia sektorowe (dział V PZP) — patrz `mod-PZP-dzial-V-VI-
     sektorowe-obronne-infrastruktura-krytyczna.md` (dodany 2026-07-18)
-  Zamówienia obronne i bezpieczeństwa (dział VI PZP), w tym mechanizm
-    infrastruktury krytycznej (art. 131a ust. 1a) → TEN SAM moduł jak
-    wyżej (⚠️ POPRAWIONE 2026-07-18 — poprzednie odesłanie "→ DR-13"
-    było MARTWYM ODNOŚNIKIEM, DR-13 nie ma odpowiedniego modułu)
+  Zamówienia w dziedzinach obronności i bezpieczeństwa (dział VI PZP,
+    art. 395–430) → TEN SAM moduł jak wyżej. ⛔ „art. 131a ust. 1a”
+    (infrastruktura krytyczna) NIE istnieje w Pzp 2019 — był w uchylonej
+    ustawie z 2004 r.; t.j. 2026/793 nie zawiera też frazy „infrastruktury
+    krytycznej” (zgł. #168, ELI 2026-12-03)
 ```
 
 ---
@@ -214,20 +209,37 @@ UPROSZCZONE / SZCZEGÓLNE:
 ### Podstawy wykluczenia — kwalifikator
 
 ```
-OBLIGATORYJNE (art. 108 PZP) — zamawiający nie może odstąpić:
-  → Skazanie za przestępstwa z listy: korupcja, pranie pieniędzy, terroryzm,
-    handel ludźmi, przestępstwa przeciwko wolności seksualnej (katalog w art. 108 §1 pkt 1)
-  → Karalność za przestępstwo podatkowe (art. 108 §1 pkt 2)
-  → Naruszenia obowiązków środowiskowych / społecznych / pracowniczych (potwierdzone)
-  → Konflikty interesów (art. 108 §1 pkt 5)
-  → Porozumienia cenowe / zmowy przetargowe
+OBLIGATORYJNE (art. 108 ust. 1 PZP, pkt 1–6) — zamawiający nie może odstąpić:
+  → pkt 1: skazanie osoby fizycznej za przestępstwa z katalogu lit. a–h (m.in.
+    zorganizowana grupa, handel ludźmi, korupcja art. 228–230a KK, terroryzm,
+    pranie pieniędzy art. 299 KK, przestępstwa gospodarcze art. 296–307 KK,
+    oszustwo art. 286 KK, przeciwko dokumentom art. 270–277d KK, PRZESTĘPSTWO
+    SKARBOWE — lit. g)
+  → pkt 2: takie skazanie członka organu, wspólnika, komplementariusza, prokurenta
+  → pkt 3: prawomocny wyrok / ostateczna decyzja o zaleganiu z podatkami lub
+    składkami (chyba że zapłacono lub zawarto wiążące porozumienie przed terminem)
+  → pkt 4: prawomocny zakaz ubiegania się o zamówienia
+  → pkt 5: porozumienie zakłócające konkurencję (m.in. odrębne oferty grupy
+    kapitałowej bez wykazania niezależności)
+  → pkt 6: zakłócenie konkurencji przez wcześniejsze zaangażowanie (art. 85 ust. 1)
+  → ust. 2: zamówienia ≥ 20 mln EUR (roboty) / 10 mln EUR (dostawy, usługi) —
+    brak możliwości ustalenia beneficjenta rzeczywistego
 
-FAKULTATYWNE (art. 109 PZP) — zamawiający MUSI wskazać w SWZ:
-  → Naruszenie obowiązków podatkowych
-  → Rażące błędy zawodowe
-  → Rozwiązanie umowy z zamówieniem z winy wykonawcy
-  → Wprowadzenie zamawiającego w błąd
-  ⚠️ Gdy brak wskazania w SWZ — przesłanka NIE działa
+FAKULTATYWNE (art. 109 ust. 1 PZP, pkt 1–10) — zamawiający MOŻE wykluczyć:
+  → pkt 1 naruszenie obowiązków podatkowych/składkowych (poza art. 108 ust. 1 pkt 3)
+  → pkt 2–3 naruszenia w dziedzinie ochrony środowiska, prawa socjalnego, prawa pracy
+  → pkt 4 likwidacja, upadłość, układ, zawieszenie działalności
+  → pkt 5 poważne zawinione naruszenie obowiązków zawodowych
+  → pkt 6 KONFLIKT INTERESÓW (art. 56 ust. 2) niedający się wyeliminować inaczej
+  → pkt 7 nienależyte wykonanie wcześniejszej umowy (wypowiedzenie, odszkodowanie…)
+  → pkt 8 i 10 wprowadzenie w błąd (umyślne / niedbałe), pkt 9 bezprawny wpływ
+  → ust. 2: podstawy wskazuje się W OGŁOSZENIU O ZAMÓWIENIU LUB DOKUMENTACH
+    ZAMÓWIENIA (nie tylko SWZ); niewskazana podstawa nie działa
+  → ust. 3: w pkt 1–5 i 7 można nie wykluczać, gdy wykluczenie byłoby
+    oczywiście nieproporcjonalne
+  (Poprawione 2026-12-03, zgł. #168: dawne „art. 108 §”, „przestępstwo
+  podatkowe pkt 2”, „konflikt interesów pkt 5”, naruszenia środowiskowe jako
+  obligatoryjne — w ELI t.j. 2026/793 jak wyżej.)
 
 SELF-CLEANING (art. 110 PZP):
   Wykonawca mimo przesłanki wykluczenia może wykazać rzetelność przez:
@@ -255,7 +267,8 @@ NAJCZĘSTSZE PRZESŁANKI:
     państwa (zmiana redakcyjna z "urządzenia informatyczne/oprogramowanie" na
     pojęcia ICT wg rozp. UE 2019/881); pkt 19 (NOWY) — oferta obejmuje produkt
     ICT, którego typ określono w decyzji o uznaniu dostawcy za dostawcę
-    wysokiego ryzyka. ⚠️ Stosuje się RÓWNIEŻ do postępowań wszczętych i
+    wysokiego ryzyka (art. 67b ust. 15 KSC), lub usługę ICT albo proces ICT
+    określone w tej decyzji. ⚠️ Stosuje się RÓWNIEŻ do postępowań wszczętych i
     niezakończonych przed 3.04.2026 (brak przepisu przejściowego dla pkt 19)
 
 RAŻĄCO NISKA CENA — PROCEDURA (art. 224–225 PZP):
@@ -327,7 +340,10 @@ DOPUSZCZALNE ZMIANY (art. 455 PZP) — katalog zamknięty:
     → COVID, konflikt zbrojny, gwałtowny wzrost cen materiałów, klęska żywiołowa
   □ Zmiana nieistotna (test: czy zmiana wpłynęłaby na krąg oferentów lub wynik przetargu)
 
-NIEWAŻNOŚĆ Z MOCY PRAWA (art. 457 PZP): zmiana poza zakresem art. 455 PZP
+UNIEWAŻNIENIE ZMIANY (art. 458 PZP): zmiana dokonana z naruszeniem art. 454
+  i 455 podlega unieważnieniu; stosuje się postanowienie umowne w brzmieniu
+  sprzed zmiany. (art. 457 dotyczy unieważnienia samej umowy; nie jest to
+  „nieważność z mocy prawa” — poprawione 2026-12-03, zgł. #168)
 ```
 
 ---
@@ -469,7 +485,7 @@ REKOMENDACJA: □ Odwołanie do KIO  □ Pytanie do zamawiającego (art. 135)
 
 ## ŹRÓDŁA ONLINE
 
-- PZP: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20241320
+- PZP: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000793 (t.j. Dz.U. 2026 poz. 793)
 - Progi UE: https://uzp.gov.pl/aktualnosci/progi-unijne
 - KIO (wyroki, wyszukiwarka): https://orzeczenia.uzp.gov.pl (kio.gov.pl NIE
   hostuje wyszukiwarki od korekty 2026-07-05d — przekierowuje na uzp.gov.pl/kio)

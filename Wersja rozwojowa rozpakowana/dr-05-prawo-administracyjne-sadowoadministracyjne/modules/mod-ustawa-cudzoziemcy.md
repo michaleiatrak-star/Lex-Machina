@@ -207,7 +207,9 @@ Wyjątek od prawa pracy: dotyczy WYŁĄCZNIE tranzytu (pkt 14) i tranzytu lotnic
 ```
 Okres: do 1 roku; przedłużalna jednokrotnie (art. 82 u.c.)
 Wydaje: konsul / MSZ; w wyjątkowych przypadkach Szef USC
-Odwołanie od odmowy: bezpośrednio do WSA (art. 52 §4 PPSA — brak etapu odwoławczego)
+Odmowa wizy przez konsula: wniosek o ponowne rozpatrzenie sprawy przez konsula,
+  dopiero potem skarga do WSA — art. 52 § 3 zd. 2 PPSA wyłącza dla konsula i MSZ
+  skargę bez wniosku o ponowne rozpatrzenie (poprawione 2026-12-03, zgł. #168)
 
 CELE wizy krajowej D (art. 60 ust. 1) z adnotacją w polu "uwagi":
   pkt 1   — turystyczny
@@ -603,15 +605,22 @@ web_search: "ustawa o udzielaniu cudzoziemcom ochrony na terytorium RP tekst jed
 
 ---
 
-## ANEKS B — WYJĄTEK: DECYZJE KONSULA / MSZ → WSA BEZ ETAPU ODWOŁAWCZEGO
+## ANEKS B — DECYZJE KONSULA / MSZ: NAJPIERW WNIOSEK O PONOWNE ROZPATRZENIE
 
 ```
-Art. 52 §4 PPSA (Dz.U. 2026 poz. 143) — weryfikuj aktualne brzmienie w ELI (RZĄD 1):
-  Decyzje wydane przez konsula lub ministra właściwego ds. zagranicznych
-  → Skargę do WSA można wnieść BEZ uprzedniego wyczerpania trybu odwoławczego
-  (tryb odwoławczy jest niedostępny lub bezcelowy przy aktach organów RP za granicą)
-  
-Przykłady: odmowa wizy przez konsula, decyzja dotycząca dokumentów za granicą
+Art. 52 § 3 PPSA (Dz.U. 2026 poz. 143, ELI 2026-12-03):
+  zd. 1 — gdy stronie przysługuje wniosek o ponowne rozpatrzenie sprawy, może ona
+          wnieść skargę bez skorzystania z tego wniosku;
+  zd. 2 — TO PRAWO NIE PRZYSŁUGUJE, gdy decyzję lub postanowienie wydał minister
+          właściwy do spraw zagranicznych w sprawach z ustawy o cudzoziemcach
+          albo konsul.
+  → Odmowa wizy przez konsula / decyzja MSZ: najpierw wniosek o ponowne
+    rozpatrzenie sprawy, potem skarga do WSA.
+  → Art. 52 § 4 PPSA jest UCHYLONY — nie powołuj go.
+  (Poprawione 2026-12-03, zgł. #168: wcześniej odwrotnie — „skarga bez trybu
+  odwoławczego”.)
+  Skargę na decyzję MSZ / wniesioną przez konsula minister przekazuje sądowi
+  w 60 dni (art. 54 § 2 PPSA).
 ```
 
 ---
