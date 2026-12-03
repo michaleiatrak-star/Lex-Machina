@@ -42,12 +42,23 @@ export const pozostalyBudzet = () => (als.getStore()?.koniec ?? Infinity) - Date
 /** Czy budżet bieżącego wywołania został wyczerpany (dla narzędzi zbierających wiele odpowiedzi). */
 export const budzetWyczerpany = () => Boolean(als.getStore()?.wyczerpany);
 
+// Narzędzia, które zmieniają stan na komputerze użytkownika (zapis sesji, okno przeglądarki).
+// Pozostałe tylko czytają źródła publiczne: adnotacje MCP pozwalają hostowi (Claude Desktop/Code)
+// rozpoznać je jako odczyt bez skutków ubocznych (wzorzec mcp-saos/mcp-nsa, porównanie 2026-12-03).
+const ZMIENIA_STAN = new Set(["sn_sesja_ustaw", "sn_captcha_auto"]);
+export function adnotacje(nazwa, meta = {}) {
+  if (meta.annotations) return meta;
+  const zmienia = ZMIENIA_STAN.has(nazwa);
+  return { ...meta, annotations: { title: meta.title, readOnlyHint: !zmienia, destructiveHint: false,
+    idempotentHint: !zmienia, openWorldHint: true } };
+}
+
 /** Owija server.registerTool raz na serwer: każdy handler biegnie we własnym budżecie. */
 export function owinSerwer(server) {
   if (server.__lexBudzet) return server;
   const oryg = server.registerTool.bind(server);
   server.registerTool = (nazwa, meta, handler) =>
-    oryg(nazwa, meta, (...a) => als.run({ koniec: Date.now() + BUDZET_MS, wyczerpany: false }, () => handler(...a)));
+    oryg(nazwa, adnotacje(nazwa, meta), (...a) => als.run({ koniec: Date.now() + BUDZET_MS, wyczerpany: false }, () => handler(...a)));
   server.__lexBudzet = true;
   return server;
 }
@@ -133,6 +144,23 @@ function jsonZPrzyczyna(r, host) {
 }
 
 const czekaj = (ms) => new Promise((ok) => setTimeout(ok, ms));
+
+// ── HTTP 429 / 503 (2026-12-03, porównanie z numikel/law-scrapper-mcp i mcp-saos) ──
+// ⛔ PO CO: przeciążone źródło (limit zapytań, krótka przerwa) odpowiada 429 albo 503, często
+//    z Retry-After. Dotąd taka odpowiedź od razu kończyła wywołanie błędem „HTTP 429/503”, choć
+//    po kilku sekundach źródło odpowiada. Retry-After ma dwie formy (RFC 9110): liczba sekund albo
+//    data HTTP. Czekamy najwyżej 30 s i tylko, gdy po odczekaniu zostaje budżet wywołania.
+const SUFIT_RETRY_AFTER_MS = 30000;
+/** Czas oczekiwania z nagłówka Retry-After w ms (sekundy albo data HTTP) albo null. */
+export function retryAfterMs(wartosc, teraz = Date.now()) {
+  const v = String(wartosc ?? "").trim();
+  if (!v) return null;
+  if (/^\d+$/.test(v)) return Math.min(Number(v) * 1000, SUFIT_RETRY_AFTER_MS);
+  const czas = Date.parse(v);
+  if (Number.isNaN(czas)) return null;
+  return Math.min(Math.max(0, czas - teraz), SUFIT_RETRY_AFTER_MS);
+}
+
 if (typeof globalThis.fetch === "function" && !globalThis.fetch.__lexSiec) {
   const oryg = globalThis.fetch;
   const fetchLex = async (input, init) => {
@@ -141,7 +169,18 @@ if (typeof globalThis.fetch === "function" && !globalThis.fetch.__lexSiec) {
     try { host = new URL(String(input?.url ?? input)).hostname; } catch { /* adres sprawdza fetch */ }
     for (let proba = 0; ; proba++) {
       try {
-        return jsonZPrzyczyna(await oryg(input, init), host);
+        const r = await oryg(input, init);
+        if ((r.status === 429 || r.status === 503) && proba < 2 &&
+          (metoda === "GET" || metoda === "HEAD" || init?.lexPowtarzalne === true)) {
+          const odczekaj = retryAfterMs(r.headers.get("retry-after")) ?? 1000 * (proba + 1);
+          const zostalo = (als.getStore()?.koniec ?? Infinity) - Date.now();
+          if (zostalo > odczekaj + 5000) {
+            await r.body?.cancel().catch(() => {});
+            await czekaj(odczekaj);
+            continue;
+          }
+        }
+        return jsonZPrzyczyna(r, host);
       } catch (e) {
         if (e?.name === "AbortError" || init?.signal?.aborted) throw e;
         const kod = kodSieci(e);

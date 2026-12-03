@@ -322,7 +322,7 @@ class Sesja {
       if (r.status >= 300 && r.status < 400 && r.headers.get("location")) {
         url = new URL(r.headers.get("location"), url).href; init = { method: "GET" }; continue;
       }
-      if (!r.ok) throw new Error(`CBOSA HTTP ${r.status}`);
+      if (!r.ok) throw Object.assign(new Error(`CBOSA HTTP ${r.status}`), { status: r.status });
       let buf;
       try { buf = Buffer.from(await r.arrayBuffer()); }
       catch (e) { throw new Error(opisBleduSieci(e, HOST), { cause: e }); }
@@ -362,6 +362,10 @@ const blad = (e, sygnatura) => ({ status: "ERROR", query_type: "orzeczenie", sou
   kanal_zastepczy: `CBOSA niedostępna — awaria kanału, nie wynik. Trop zastępczy (F-183a): web_search site:orzeczenia.nsa.gov.pl${sygnatura ? ` "${sygnatura}"` : ""}; wynik wyszukiwarki to trop, nie weryfikacja. Diagnoza: cbosa_diagnoza.`,
   retrieved_at: new Date().toISOString() });
 const tekst = (w) => ({ content: [{ type: "text", text: JSON.stringify(w, null, 2) }] });
+// Strona bez licznika wyników i bez komunikatu o braku trafień (blokada bez znaczników ochrony, przerwa,
+// zmiana układu) to awaria kanału, nie zero trafień (mcp-nsa 1.4.0: obca strona 200 ≠ „Brak wyników”).
+const stronaNierozpoznana = (sygnatura) => ({ ...blad(new Error("CBOSA zwróciła stronę bez licznika wyników i bez komunikatu " +
+  "o braku orzeczeń (blokada, przerwa techniczna albo zmiana układu strony) — to nie jest brak trafień."), sygnatura), snapshot: "🟨" });
 const server = owinSerwer(globalThis.__LEX_MCP_WSPOLNY ?? new McpServer({ name: "cbosa-connector", version: "1.0.0" }));
 
 server.registerTool("cbosa_sprawdz_sygnature", {
@@ -373,6 +377,7 @@ server.registerTool("cbosa_sprawdz_sygnature", {
   try {
     const s = new Sesja();
     const pierwsza = await szukaj(s, { sygnatura: sygnatura.trim() });
+    if (extractTotal(pierwsza) === null) return tekst(stronaNierozpoznana(sygnatura));
     const v = await weryfikujSygnature(pierwsza, sygnatura,
       (p) => s.zadanie(`${BASE}/cbo/find?p=${p}`), (id) => s.zadanie(`${BASE}/doc/${id}`));
     return tekst(naSchemat(v));
@@ -391,7 +396,7 @@ server.registerTool("cbosa_szukaj", {
     const s = new Sesja();
     let html = await szukaj(s, { wszystkieSlowa: fraza, odDaty: odDaty ?? "", doDaty: doDaty ?? "" });
     const total = extractTotal(html);
-    if (total === null) return tekst({ status: "OUT_OF_SCOPE", query_type: "orzeczenie", source: "cbosa", powod: "Nie rozpoznano licznika wyników — możliwy drift HTML." });
+    if (total === null) return tekst(stronaNierozpoznana());
     if ((strona ?? 1) > 1) html = await s.zadanie(`${BASE}/cbo/find?p=${strona}`);
     const ids = extractDocIds(html);
     return tekst({ status: total === 0 ? "OUT_OF_SCOPE" : "AMBIGUOUS",
@@ -416,6 +421,13 @@ server.registerTool("cbosa_pobierz", {
     // Dokument odczytany, ale niekompletny/zmieniony układ (fail-closed parsera) = OUT_OF_SCOPE; awaria kanału = ERROR.
     // Także zerwane gniazdo undici (UND_ERR_SOCKET, „other side closed”) w przyczynie błędu: test
     // konektorów 01.11.2026 dostał tu OUT_OF_SCOPE dla 24D0465448 przy awarii sieci.
+    // Nieistniejący doc_id: CBOSA odpowiada 410 albo 404 (mcp-nsa 1.4.0, zmierzone na żywo) — to brak
+    // dokumentu o tym identyfikatorze, nie awaria kanału (NSA/WSA: brak trafień = OUT_OF_SCOPE).
+    if (e?.status === 404 || e?.status === 410) {
+      return tekst({ status: "OUT_OF_SCOPE", query_type: "orzeczenie", source: "cbosa", snapshot: "🟨",
+        powod: `CBOSA nie ma dokumentu ${doc_id.toUpperCase()} (HTTP ${e.status}). Sprawdź doc_id z wyników cbosa_szukaj albo szukaj po sygnaturze.`,
+        retrieved_at: new Date().toISOString() });
+    }
     const opis = `${String(e?.message ?? e)} ${e?.cause?.code ?? ""} ${e?.cause?.message ?? ""}`;
     if (/HTTP|sieci|Połączenie|TLS|DNS|limicie czasu|Niekompletny transport|Niekompletny HTML|fetch failed|UND_ERR|socket|other side closed|terminated|ECONN|ETIMEDOUT|ENOTFOUND|EAI_AGAIN/i.test(opis)) return tekst({ ...blad(e), snapshot: "🟨" });
     return tekst({ status: "OUT_OF_SCOPE", query_type: "orzeczenie", source: "cbosa", powod: String(e?.message ?? e), retrieved_at: new Date().toISOString() });

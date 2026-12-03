@@ -245,16 +245,24 @@ async function pobierzStrone(qs) {
   for (let proba = 1; proba <= PROBY; proba++) {
     try {
       const resp = await fetch(url, { signal: sygnal(TIMEOUT_MS) });
-      if (!resp.ok) throw new Error(`SAOS API zwróciło HTTP ${resp.status}`);
+      if (!resp.ok) {
+        // 4xx (429 ponawia warstwa wspólna z Retry-After) nie zmieni się przy ponowieniu.
+        throw Object.assign(new Error(`SAOS API zwróciło HTTP ${resp.status}`), { bezPonowienia: resp.status >= 400 && resp.status < 500 });
+      }
       // 27p: zmierzone — w czasie „Przerwy technicznej” SAOS zwraca HTTP 200 ze stroną HTML.
+      // Przerwa trwa godziny (mcp-saos 1.3.0: upstream_maintenance, retryable=false): bez ponawiania w pętli.
       const typ = resp.headers.get("content-type") ?? "";
       if (!typ.includes("json")) {
         const t = (await resp.text()).slice(0, 2000);
-        throw new Error(/Przerwa techniczna/i.test(t) ? "SAOS: przerwa techniczna (HTML zamiast JSON)" : `SAOS zwrócił ${typ || "brak typu"} zamiast JSON`);
+        if (/Przerwa techniczna|maintenance/i.test(t)) {
+          throw Object.assign(new Error("SAOS: przerwa techniczna (HTML zamiast JSON) — trwa zwykle godziny; to nie jest brak orzeczeń"), { bezPonowienia: true });
+        }
+        throw new Error(`SAOS zwrócił ${typ || "brak typu"} zamiast JSON`);
       }
       return await resp.json();
     } catch (e) {
       ostatni = e;
+      if (e?.bezPonowienia) throw new Error(`${e.message} (V-SYG-0)`);
     }
   }
   throw new Error(`${ostatni?.message ?? ostatni} (po ${PROBY} próbach, V-SYG-0)`);
@@ -313,9 +321,16 @@ server.registerTool(
 // 27t: zmierzone na żywo — patrz POPRAWKA 27t niżej.
 // ⛔ 27t: `\w` w JS obejmuje TYLKO litery ASCII — „odstąpi\w*” nie dopasowywało „odstąpił”, „podziela\w*” —
 //    „podzielając” itd. Wszystkie końcówki fleksyjne: \p{L} (każda litera, flaga u).
+// 2026-12-03 (porównanie z matematicsolutions/mcp-saos: 17 fraz zmierzonych na żywym SAOS): brakowało czasu
+//    teraźniejszego („odstępuje”), rzeczownika („odstąpienie od dotychczasowej linii”), „traci moc uchwała”
+//    i „odmiennie niż w uchwale/wyroku”; zaprzeczenie („nie ma podstaw, aby odstąpić”, „Nie jest to pogląd
+//    odosobniony”) dawało fałszywy sygnał odstąpienia — to aprobata (ZAPRZECZENIE niżej).
 const WZORCE_ODSTAPIENIA = [
-  [/odst[ąa]pi\p{L}*\s+od\s+(?:tego\s+|powyższego\s+)?(?:pogl[ąa]d|stanowisk|zapatrywa|lini)/iu, "odstąpienie od poglądu"],
-  [/nie\s+podziela\p{L}*\s+(?:tego\s+|powyższego\s+|wyra[żz]onego\s+)?(?:pogl[ąa]d|stanowisk|zapatrywa)/iu, "niepodzielenie poglądu"],
+  [/odst(?:[ąa]pi|[ęe]pu|[ąa]pien)\p{L}*\s+od\s+(?:tego\s+|powyższego\s+|dotychczasow\p{L}*\s+)?(?:pogl[ąa]d|stanowisk|zapatrywa|lini)/iu, "odstąpienie od poglądu"],
+  // „stanowiska organu rentowego / strony / powoda…” to stanowisko uczestnika, nie pogląd orzeczenia.
+  [/nie\s+podziela\p{L}*\s+(?:tego\s+|powyższego\s+|wyra[żz]onego\s+)?(?:pogl[ąa]d|stanowisk(?!\p{L}*\s+(?:organu|strony|stron|powod|pozwan|skar[żz][ąa]c|wnioskodawc|uczestnik|apeluj|oskar[żz]|prokurator|obro[ńn]c|pe[łl]nomocnik))|zapatrywa)/iu, "niepodzielenie poglądu"],
+  [/traci\s+moc\s+uchwa[łl]/iu, "utrata mocy uchwały"],
+  [/odmiennie\s+ni[żz]\s+w\s+(?:uchwal|wyrok|postanowieni|orzeczeni)/iu, "rozbieżność orzecznicza"],
   [/(?:utraci[łl]\p{L}*|traci)\s+(?:na\s+)?aktualno/iu, "utrata aktualności"],
   [/zdezaktualizowa/iu, "zdezaktualizowanie"],
   [/nie\s+zas[łl]ugu\p{L}*\s+na\s+aprobat/iu, "brak aprobaty"],
@@ -327,8 +342,10 @@ const WZORCE_ODSTAPIENIA = [
 ];
 const WZORCE_KONTEKSTU = [
   [/uchwa[łl]\p{L}*\s+(?:sk[łl]adu\s+siedmiu|pe[łl]nego\s+sk[łl]adu|ca[łl]ej\s+izby|po[łl][ąa]czonych\s+izb)/iu, "uchwała poszerzonego składu"],
-  [/zagadnieni\p{L}*\s+prawn\p{L}*\s+(?:przedstawion|budz[ąa]c|wymagaj[ąa]c)/iu, "przedstawione zagadnienie prawne"],
+  [/zagadnieni\p{L}*\s+prawn\p{L}*\s+(?:przedstawion|budz[ąa]c|wymagaj[ąa]c|do\s+rozstrzygni)/iu, "przedstawione zagadnienie prawne"],
 ];
+// Zaprzeczenie tuż przed frazą odstąpienia: aprobata poglądu, nie odstąpienie od niego.
+const ZAPRZECZENIE = /(?:\bnie\s+(?:ma|by[łl]o|widzi|znajduje|zachodz\p{L}*|sposób|spos[óo]b|mo[żz]na|nale[żz]y|ma\s+potrzeby)\b[^.;]{0,50}|\bbrak\s+(?:jest\s+)?(?:podstaw|powod[óo]w|przes[łl]anek|racji)[^.;]{0,40}|\bnie\s+jest\s+(?:to\s+)?|\bnie\s+)$/iu;
 
 export function regexSygnatury(syg) {
   const esc = String(syg).trim().replace(/[.*+?^${}()|[\]\\]/g, "\\$&").replace(/\s*\\?\/\s*/g, "\\s*/\\s*").replace(/\s+/g, "\\s+");
@@ -384,7 +401,9 @@ export function skanujCytowanie(tekst, syg, okno = 700) {
         //      „nie podziela stanowiska tego Sądu [rejonowego]” w innym zdaniu, 411 zn. dalej).
         if (!toSamoZdanie(t.slice(Math.min(najbl.do, fOd), Math.max(najbl.od, fDo)))) continue;
         let typ = typBazowy, etk = et;
-        if (typBazowy === "odstapienie" && najbl.do <= fOd) {
+        if (typBazowy === "odstapienie" && !/^nie\s/iu.test(m[0]) && ZAPRZECZENIE.test(t.slice(Math.max(0, fOd - 90), fOd))) {
+          typ = "aprobata"; etk = `zaprzeczone: ${et} (sąd podtrzymuje pogląd)`;
+        } else if (typBazowy === "odstapienie" && najbl.do <= fOd) {
           const pom = t.slice(najbl.do, fOd);
           if (pom.length <= 250 && !/[.;]\s+\p{Lu}/u.test(pom) && /(S[ąa]d\s+Najwy[żz]sz\p{L}*|SN|Trybuna[łl]\p{L}*|Izba|S[ąa]d)\s*(?:\S+\s+){0,3}$/u.test(pom)) {
             typ = "kontekst"; etk = `cytowane orzeczenie samo odstąpiło od innego poglądu (${et})`;

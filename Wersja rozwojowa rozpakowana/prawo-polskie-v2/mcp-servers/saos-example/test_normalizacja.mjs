@@ -120,3 +120,23 @@ import { toSamoZdanie } from "./saos-mcp-server.js";
 { const w = normalizujOdpowiedzSAOS(fx("COMMON"), { sygnatura: "II PK 291/09", kompletne: false });
   assert.strictEqual(w.status, "ERROR");
   console.log("OK: #90 niepełne stronicowanie bez trafienia → ERROR, nie NOT_FOUND"); }
+
+// 2026-12-03: frazy zmierzone na żywym SAOS przez matematicsolutions/mcp-saos (docs/CITE-CHECK.md, MIT) —
+// czas teraźniejszy, rzeczownik, „traci moc uchwała”, „odmiennie niż w…”, a zaprzeczenie = aprobata.
+{
+  const syg = "III CZP 11/20";
+  const typy = (zdanie) => skanujCytowanie(`Uzasadnienie. ${zdanie} (wyrok Sądu Najwyższego z dnia 1 lutego 2020 r., ${syg}). Dalej.`, syg).sygnaly.map((x) => x.typ);
+  const przypadki = [
+    ["Sąd odstępuje od poglądu wyrażonego w uzasadnieniu wyroku częściowego", ["odstapienie"]],
+    ["uzasadniają odstąpienie od dotychczasowej linii orzeczniczej", ["odstapienie"]],
+    ["z chwilą podjęcia niniejszej uchwały traci moc uchwała nr", ["odstapienie"]],
+    ["Sąd Najwyższy uznał, odmiennie niż w uchwale z dnia 15 listopada 2001 r.", ["odstapienie"]],
+    ["nie ma podstaw, aby odstąpić od poglądu wyrażonego przez", ["aprobata"]],
+    ["Nie jest to pogląd odosobniony .", ["aprobata"]],
+    ["Sąd nie podziela stanowiska organu rentowego", []],
+    ["nie podziela poglądu zaprezentowanego w wyroku Sądu Najwyższego", ["odstapienie"]],
+    ["może przedstawić zagadnienie prawne do rozstrzygnięcia składowi siedmiu sędziów", ["kontekst"]],
+  ];
+  for (const [zdanie, oczekiwane] of przypadki) assert.deepStrictEqual(typy(zdanie), oczekiwane, zdanie);
+  console.log("OK: cytator — 9 fraz z pomiaru mcp-saos (odstąpienie, aprobata przy zaprzeczeniu, stanowisko strony)");
+}

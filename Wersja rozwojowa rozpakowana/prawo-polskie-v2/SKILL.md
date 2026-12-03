@@ -1,6 +1,6 @@
 ---
 name: prawo-polskie-v2
-version: "6.129"
+version: "6.130"
 type: domain-router
 status: production
 compatibility: "live_web_lookup, cross_skill_file_read"
@@ -10,7 +10,8 @@ dependencies:
     - shared
   # 2026-09-27e: jawna zależność (każdy skill systemu korzysta z `shared`); pole czytane przy imporcie z marketplace
 changelog: |
-  Wersja bieżąca: 6.129 (2026-12-02): Konektory: Centralny Rejestr Umów JSFP (umowy_szukaj, umowy_pobierz; kontrakt API za jamarpl21/prawo-pl-eli; JURYSDYKCJA konektory-serwery + umowy); EUR-Lex: pobieranie z Cellar przez HTTPS (także przekierowania 303), Accept z text/html dla starszych aktów, najnowsza konsolidacja z datą nie późniejszą niż dziś (pomiar CRR 2026-12-02); README NBP i SUDOP scalone z mcp-servers/README.md (limit plików).
+  Wersja bieżąca: 6.130 (2026-12-03): Konektory po porównaniu z GitHub (numikel/law-scrapper-mcp, matematicsolutions mcp-isap/saos/nsa/kio, cyanheads/eur-lex-mcp-server): HTTP 429/503 ponawiane po Retry-After; adnotacje MCP tylko-odczyt; ELI: nie-PDF = jawny błąd, bez ponowień 4xx, MP gdy DU puste, nieudane sprawdzenie t.j. oznaczone, zmiany po t.j. z /references bez limitu 15 i bez 15 kolejnych zapytań, próba 8 s; CBOSA: doc_id 404/410 = OUT_OF_SCOPE, strona bez licznika = ERROR; SAOS: przerwa techniczna bez ponowień, cytator: odstępuje/odstąpienie/traci moc/odmiennie niż, zaprzeczenie = aprobata, stanowisko strony bez sygnału; EUR-Lex: akt uchylający, zmiany przyjęte lub wchodzące w życie po konsolidacji, nieudane sprawdzenie konsolidacji oznaczone
+  6.129 (2026-12-02): Konektory: Centralny Rejestr Umów JSFP (umowy_szukaj, umowy_pobierz; kontrakt API za jamarpl21/prawo-pl-eli; JURYSDYKCJA konektory-serwery + umowy); EUR-Lex: pobieranie z Cellar przez HTTPS (także przekierowania 303), Accept z text/html dla starszych aktów, najnowsza konsolidacja z datą nie późniejszą niż dziś (pomiar CRR 2026-12-02); README NBP i SUDOP scalone z mcp-servers/README.md (limit plików).
   6.128 (2026-12-02): UMFW: nowy t.j. Dz.U. 2026 poz. 1557 (obejmuje 2025/1535 i 2026/516; ELI 2026-12-02)
   6.127 (2026-12-02): Akty spoza map, plan P1: 36 przepisów wprowadzających (przepisy intertemporalne) w modułach zbiorczych DR-01..DR-13
   6.126 (2026-12-02): Akty spoza map, plan P1: 27 ustaw z ELI — moduły, MAPA-AKTOW, MAPA-POKRYCIA, ROUTING-MAP, mapa_dzu, KATALOG-TJ
@@ -23,7 +24,6 @@ changelog: |
   6.119 (2026-11-27): commercial-legal-pl v0.8 (Apache 2.0, opracowanie własne): monitoring pracowników z AI (J21.7b), AI Act od strony dostawcy (AI.4.5), DPA (RO.4b), NDA K-8, nowe pola eksploatacji, doręczenia, rozpiska terminów; AI Act art. 113 po rozp. (UE) 2026/1744 — systemy WR zał. III od 02.12.2027, zał. I od 02.08.2028 (EUR-Lex 02024R1689-20260727); świadek KPC/KPK — poprawione art. 271 i 261 KPC, 168a KPK, tabela różnic (ELI: KPC 2026/468, KPK 2026/490, KPW 2026/1336, KPA 2025/1691)
   6.118 (2026-11-19): automatyczna aktualizacja numerów t.j. z ELI 2026-11-19: Ministra Sprawiedliwości w sprawie zakładania i prowadzenia ksiąg wieczystych w  2024/1583 → 2026/1512; o Krajowym Rejestrze Sądowym 2025/869 → 2026/1505; o Państwowym Instytucie Medycznym Ministerstwa Spraw Wewnętrznych i Administracj 2025/447 → 2026/1511; o Służbie Więziennej 2025/1750 → 2026/1504; o finansowym wsparciu rodzin i innych osób w nabywaniu własnego mieszkania 2021/403 → 2023/1296; o narodowym zasobie archiwalnym i archiwach 2020/164 → 2026/1519; o produktach biobójczych 2021/24 → 2026/1502 (sam numer t.j.; treść przepisów nie porównywana)
   6.117 (2026-11-15): DR-02: testy prawa upadłościowego (okno znacznika poziomu A); odesłania do KATALOG-TJ w DR; mapy_tj zachowuje katalog w przebiegu dziennym; check_procedowane zarejestrowany
-  6.116 (2026-11-15): Pełny katalog obowiązujących t.j. (2 664 akty z ELI) w KATALOG-TJ dziedzin i prawo-polskie-v2: dziedzina z nagłówka modułu, podstawy prawnej aktu wykonawczego albo tytułu; monitoring projektów ustaw (PROJEKTY-W-TOKU), lista zmian od ostatniej aktualizacji systemu (ZMIANY-OD-AKTUALIZACJI, STAN-AKTUALIZACJI.json)
 ---
 
 > **Universal runtime:** przed wykonaniem zastosuj kanoniczny `shared/UNIVERSAL-RUNTIME-ADAPTER.md` z osobnego skilla `shared`. Lokalna sekcja adaptera poniżej jedynie go doprecyzowuje.

@@ -160,6 +160,61 @@ SELECT ?cx WHERE { ?w cdm:resource_legal_id_celex "${celex}"^^xsd:string . ?c cd
   return cx ? { celex: cx, data: m ? `${m[1]}-${m[2]}-${m[3]}` : null, tekst_url_cellar: `${CELLAR_TEXT_URL}${cx}` } : null;
 }
 
+// ── Akt uchylający i zmiany po konsolidacji (2026-12-03, porównanie z cyanheads/eur-lex-mcp-server) ──
+// Predykaty CDM w kierunku naturalnym: ?uchylajacy cdm:resource_legal_repeals_resource_legal ?akt
+// (i _implicitly_repeals_), ?zmieniajacy cdm:resource_legal_amends_resource_legal ?akt. Zmierzone
+// 2026-12-03: 31995L0046 ← 32016R0679 (wprost); 32013R0575 ← 32025R1496, 32025R1215, 32026R1221.
+/** Akty uchylające akt `celex`: [{ celex, sposob: "wprost" | "dorozumiane" }]. */
+export async function aktyUchylajace(celex) {
+  if (!CELEX_RE.test(celex)) return [];
+  const rows = await zapytajSparql(`PREFIX cdm: <http://publications.europa.eu/ontology/cdm#> PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT DISTINCT ?cx ?typ WHERE { ?w cdm:resource_legal_id_celex "${celex}"^^xsd:string .
+{ ?r cdm:resource_legal_repeals_resource_legal ?w . BIND("wprost" AS ?typ) } UNION
+{ ?r cdm:resource_legal_implicitly_repeals_resource_legal ?w . BIND("dorozumiane" AS ?typ) }
+?r cdm:resource_legal_id_celex ?cx . } LIMIT 20`);
+  return rows.map((r) => ({ celex: r.cx?.value, sposob: r.typ?.value })).filter((x) => x.celex);
+}
+
+/** Akty zmieniające `celex` przyjęte albo wchodzące w życie po `dataIso` (RRRR-MM-DD):
+ * [{ celex, data, wejscie_w_zycie }]. Zmierzone 2026-12-03: CRR, konsolidacja 2026-06-26, a 32026R1221
+ * (przyjęte 2026-06-04) wchodzi w życie 2027-01-01 — przyjęte przed konsolidacją, a jej nieobjęte. */
+export async function zmianyPoDacie(celex, dataIso) {
+  if (!CELEX_RE.test(celex) || !/^\d{4}-\d{2}-\d{2}$/.test(dataIso ?? "")) return [];
+  const rows = await zapytajSparql(`PREFIX cdm: <http://publications.europa.eu/ontology/cdm#> PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT ?cx (STR(?d) AS ?data) (MAX(STR(?f)) AS ?wejscie) WHERE { ?w cdm:resource_legal_id_celex "${celex}"^^xsd:string .
+?a cdm:resource_legal_amends_resource_legal ?w ; cdm:resource_legal_id_celex ?cx ; cdm:work_date_document ?d .
+OPTIONAL { ?a cdm:resource_legal_date_entry-into-force ?f . } }
+GROUP BY ?cx ?d HAVING (STR(?d) > "${dataIso}" || MAX(STR(?f)) > "${dataIso}") ORDER BY ?d LIMIT 50`);
+  return rows.map((r) => ({ celex: r.cx?.value, data: r.data?.value?.slice(0, 10) ?? null,
+    wejscie_w_zycie: r.wejscie?.value?.slice(0, 10) || null })).filter((x) => x.celex);
+}
+
+/** Pola o konsolidacji do wyniku: najnowsza, czy ją sprawdzono, zmiany ogłoszone po jej dacie. */
+export async function stanKonsolidacji(celex) {
+  let konsolidacja;
+  try { konsolidacja = await najnowszaKonsolidacja(celex); }
+  catch (e) {
+    return { konsolidacja: null, pola: { konsolidacja_najnowsza: null, konsolidacja_sprawdzenie: "niedostepne",
+      uwaga_konsolidacja: `Nie udało się sprawdzić konsolidacji w Cellar (${String(e?.message ?? e)}) — brak konsolidacji w wyniku NIE znaczy, że jej nie ma.` } };
+  }
+  const pola = { konsolidacja_najnowsza: konsolidacja, konsolidacja_sprawdzenie: "ok" };
+  if (konsolidacja?.data) {
+    try {
+      const zmiany = await zmianyPoDacie(celex, konsolidacja.data);
+      pola.zmiany_po_konsolidacji = zmiany;
+      if (zmiany.length) {
+        pola.uwaga_konsolidacja = `⚠️ ${zmiany.length} akt(ów) zmieniających przyjętych albo wchodzących w życie po konsolidacji z ${konsolidacja.data} ` +
+          `(${zmiany.map((z) => `${z.celex}${z.wejscie_w_zycie ? `, w życie ${z.wejscie_w_zycie}` : ""}`).join("; ")}) — tekst skonsolidowany ich nie obejmuje; ` +
+          "brzmienie na dzień sprawy ustal z aktów zmieniających (eurlex_tekst z ich CELEX).";
+      }
+    } catch (e) {
+      pola.zmiany_po_konsolidacji = null;
+      pola.uwaga_konsolidacja = `Nie sprawdzono zmian po konsolidacji z ${konsolidacja.data} (${String(e?.message ?? e)}).`;
+    }
+  }
+  return { konsolidacja, pola };
+}
+
 async function pobierzZCellar(celex) {
   const body = new URLSearchParams({ query: budujZapytanieSparql(celex) });
   let ostatni;
@@ -196,8 +251,17 @@ server.registerTool(
     try {
       wynik = normalizujOdpowiedzEURLEX(await pobierzZCellar(celex), celex);
       if (wynik.status === "FOUND") {
-        try { wynik.result.konsolidacja_najnowsza = await najnowszaKonsolidacja(celex); }
-        catch { wynik.result.konsolidacja_najnowsza = null; }
+        Object.assign(wynik.result, (await stanKonsolidacji(celex)).pola);
+        if (wynik.result.status_obowiazywania === "uchylony") {
+          try {
+            const przez = await aktyUchylajace(celex);
+            wynik.result.uchylony_przez = przez;
+            if (przez.length) wynik.uwaga += ` Uchylony przez: ${przez.map((x) => `${x.celex}${x.sposob === "dorozumiane" ? " (dorozumianie)" : ""}`).join(", ")} — sprawdź, czy ten akt reguluje sprawę.`;
+          } catch (e) {
+            wynik.result.uchylony_przez = null;
+            wynik.uwaga += ` Nie ustalono aktu uchylającego (${String(e?.message ?? e)}).`;
+          }
+        }
       }
     } catch (err) {
       wynik = { status: "ERROR", query_type: "akt_prawny_ue", source: "eur-lex",
@@ -373,14 +437,19 @@ server.registerTool("eurlex_tekst", {
 }, async ({ celex, artykul, wersja, offset }) => {
   const baza = { query_type: "tekst_aktu_ue", source: "cellar" };
   try {
-    let cel = celex, konsolidacja = null;
+    let cel = celex, konsolidacja = null, polaKonsolidacji = {};
     if ((wersja ?? "najnowsza") === "najnowsza" && /^3/.test(celex)) {
-      try { konsolidacja = await najnowszaKonsolidacja(celex); } catch { konsolidacja = null; }
+      // Nieudane ustalenie konsolidacji nie może po cichu dać tekstu pierwotnego jako „najnowszego”.
+      ({ konsolidacja, pola: polaKonsolidacji } = await stanKonsolidacji(celex));
       if (konsolidacja) cel = konsolidacja.celex;
     }
     const { url, html } = await pobierzTekstCellar(cel);
     const wynik = { status: "FOUND", ...baza, celex: cel, akt: celex, wersja: cel === celex ? "tekst wskazany" : `konsolidacja ${konsolidacja.data}`, url_zrodlowy: url, retrieved_at: new Date().toISOString(),
-      uwaga: "Tekst skonsolidowany UE to dokument dokumentacyjny; moc prawną ma wersja z Dz.Urz. UE." };
+      uwaga: "Tekst skonsolidowany UE to dokument dokumentacyjny; moc prawną ma wersja z Dz.Urz. UE.", ...polaKonsolidacji };
+    if (polaKonsolidacji.konsolidacja_sprawdzenie === "niedostepne") {
+      wynik.wersja = "tekst pierwotny (konsolidacji nie sprawdzono)";
+      wynik.uwaga += " ⚠️ To tekst pierwotny z Dz.Urz. UE, bez późniejszych zmian — może nie być aktualnym brzmieniem.";
+    }
     if (artykul) {
       const t = artykulUe(html, artykul);
       if (!t) return { content: [{ type: "text", text: JSON.stringify({ status: "NOT_FOUND", ...baza, celex: cel, artykul, uwaga: `Brak artykułu ${artykul} w tym tekście.`, artykuly: artykulyUe(html).slice(0, 200) }, null, 2) }] };

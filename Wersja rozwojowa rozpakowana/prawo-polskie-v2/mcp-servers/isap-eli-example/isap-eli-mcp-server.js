@@ -151,29 +151,49 @@ export function normalizujOdpowiedzELI(rawItems, queryLabel, aktualnyTj = null) 
   return w;
 }
 
+// Limit jednej próby 8 s (dawniej 20 s): ELI odpowiada zwykle w 0,2–0,8 s, ale potrafi zawiesić zapytanie
+// na 15 s i odpowiedzieć 503 (pomiar 2026-12-03: 3 takie zawieszenia w jednym isap_tekst = 47 s z 50 s
+// budżetu). Krótsza próba = szybsze ponowienie (wzorzec numikel/law-scrapper-mcp: ponowienia w budżecie czasu).
+const ELI_PROBA_MS = Math.max(2000, Number(process.env.LEX_ELI_PROBA_MS) || 8000);
 async function eliGet(sciezka) {
   let ostatni;
   for (let proba = 1; proba <= 3; proba++) {
     try {
-      const resp = await fetch(`${ELI_BASE_URL}/${sciezka}`, { signal: sygnal(20000) });
-      if (resp.status === 404) return null;
-      if (!resp.ok) throw new Error(`Sejm ELI API zwróciło HTTP ${resp.status}`);
+      const resp = await fetch(`${ELI_BASE_URL}/${sciezka}`, { signal: sygnal(ELI_PROBA_MS) });
+      if (resp.status === 404 || resp.status === 410) return null;
+      if (!resp.ok) {
+        // 4xx (poza 429, który ponawia warstwa wspólna) nie zmieni się przy ponowieniu: od razu błąd.
+        const e = new Error(`Sejm ELI API zwróciło HTTP ${resp.status}`);
+        if (resp.status >= 400 && resp.status < 500) { e.bezPonowienia = true; throw e; }
+        throw e;
+      }
       return await resp.json();
-    } catch (e) { ostatni = e; }
+    } catch (e) { ostatni = e; if (e?.bezPonowienia || /LAW_SOURCE_VERIFICATION_REQUIRED|ochrona przed botami|budżet czasu/i.test(String(e?.message ?? ""))) break; }
   }
   throw ostatni;
 }
 
+// /references aktu w jednym wywołaniu czytane bywa dwa razy (aktualny t.j., zmiany po t.j.): pamięć 10 min.
+// Pomiar 2026-12-03: isap_tekst art. 118 KC = 47,5 s przy budżecie 50 s (ok. 25 kolejnych zapytań po ~750 ms).
+const pamiecReferencji = new Map();
+async function referencje(eli) {
+  const hit = pamiecReferencji.get(eli);
+  if (hit && Date.now() - hit.czas < 600_000) return hit.dane;
+  const dane = await eliGet(`${eli}/references`);
+  pamiecReferencji.set(eli, { dane, czas: Date.now() });
+  if (pamiecReferencji.size > 50) pamiecReferencji.delete(pamiecReferencji.keys().next().value);
+  return dane;
+}
+
 /** Aktualny t.j.: /references → „Inf. o tekście jednolitym” → od najnowszego pierwszy „obowiązujący”. */
 async function aktualnyTekstJednolity(eli) {
-  const ref = await eliGet(`${eli}/references`);
+  const ref = await referencje(eli);
   const wpisy = (ref?.["Inf. o tekście jednolitym"] ?? []).map((x) => x.act).filter(Boolean)
     .sort((a, b) => b.year - a.year || b.pos - a.pos);
-  for (const act of wpisy.slice(0, 5)) {
-    const d = await eliGet(`${act.publisher ?? "DU"}/${act.year}/${act.pos}`);
-    if (d?.status === "obowiązujący") return pozycja(d);
-  }
-  return null;
+  // Pięć najnowszych równolegle, wybór w kolejności od najnowszego (jak wcześniej po kolei).
+  const meta = await Promise.all(wpisy.slice(0, 5).map((act) => eliGet(`${act.publisher ?? "DU"}/${act.year}/${act.pos}`)));
+  const d = meta.find((m) => m?.status === "obowiązujący");
+  return d ? pozycja(d) : null;
 }
 
 /** Ostatni t.j. ogłoszony w Dz.U. najpóźniej w `dzien` (brzmienie historyczne: raport 29.11.2026, art. 17 uoop na 2015 r.). */
@@ -184,7 +204,7 @@ export function wybierzTjNaDzien(kandydaci, dzien) {
 
 async function tekstJednolityNaDzien(eli, dzien) {
   // Wpisy /references niosą już daty ogłoszenia: bez zapytania o każdy t.j. (budżet wywołania 50 s).
-  const ref = await eliGet(`${eli}/references`);
+  const ref = await referencje(eli);
   const kandydaci = (ref?.["Inf. o tekście jednolitym"] ?? []).map((x) => x.act).filter(Boolean)
     .map((a) => ({ ...pozycja(a), ogloszono: a.promulgation ?? a.announcementDate ?? null }));
   return wybierzTjNaDzien(kandydaci, dzien);
@@ -202,7 +222,12 @@ export function aktyZmienione(wpisy) {
 async function pobierzZEli(query) {
   // ⛔ POPRAWKA 2026-09-27g: poprzednio `${ELI_BASE_URL}/DU/search?title=…` → HTTP 404.
   const dane = await eliGet(`search?publisher=DU&title=${encodeURIComponent(query)}&limit=500`);
-  return dane?.items ?? [];
+  if (dane && !Array.isArray(dane.items)) throw new Error("Sejm ELI: odpowiedź wyszukiwania w nieznanym układzie (brak items) — to nie jest brak wyników.");
+  if (dane?.items?.length) return dane.items;
+  // Uchwały, zarządzenia i obwieszczenia organów bywają tylko w Monitorze Polskim (porównanie 2026-12-03:
+  // numikel/law-scrapper-mcp i mcp-isap szukają w DU i MP; tu dotąd wyłącznie DU = fałszywe NOT_FOUND).
+  const mp = await eliGet(`search?publisher=MP&title=${encodeURIComponent(query)}&limit=500`);
+  return mp?.items ?? [];
 }
 
 server.registerTool(
@@ -229,7 +254,7 @@ server.registerTool(
         wynik = normalizujOdpowiedzELI(d ? [d] : [], eli, tj);
         // Akt zmieniający (sam numer Dz.U. z pisma organu): lista aktów, które zmienia, z datą wejścia zmiany w życie.
         if (d && wynik.status === "FOUND" && NOWELIZACJA.test(d.title ?? "")) {
-          const zmienione = await eliGet(`${eli}/references`).then((r) => r?.["Akty zmienione"] ?? []).catch(() => []);
+          const zmienione = await referencje(eli).then((r) => r?.["Akty zmienione"] ?? []).catch(() => []);
           if (zmienione.length) {
             wynik.result.zmienia = aktyZmienione(zmienione);
             wynik.uwaga = `${wynik.uwaga ? wynik.uwaga + " " : ""}Akt zmieniający: zmienia ${zmienione.length} akt(ów) (pole zmienia). ` +
@@ -240,10 +265,17 @@ server.registerTool(
         const pozycje = await pobierzZEli(query);
         // Akt bazowy z t.j.: aktualny t.j. z /references (pewniejszy niż tytuł obwieszczenia w wynikach).
         const bazowy = pozycje.length > 1 ? uporzadkujKandydatow(pozycje, query)[0] : null;
+        let tjNiesprawdzony = false;
         const tj = bazowy && rangaKandydata(bazowy, query) === 0 && mapujStatusEli(bazowy.status, bazowy.title) === "tekst_jednolity_nieaktualny"
-          ? await aktualnyTekstJednolity(bazowy.ELI ?? `${bazowy.publisher ?? "DU"}/${bazowy.year}/${bazowy.pos}`).catch(() => null)
+          ? await aktualnyTekstJednolity(bazowy.ELI ?? `${bazowy.publisher ?? "DU"}/${bazowy.year}/${bazowy.pos}`).catch(() => { tjNiesprawdzony = true; return null; })
           : null;
         wynik = normalizujOdpowiedzELI(pozycje, query, tj);
+        // Nieudane sprawdzenie aktualnego t.j. nie może wyglądać jak „brak t.j.” (wzorzec mcp-isap 1.4.0).
+        if (tjNiesprawdzony) {
+          wynik.tj_sprawdzenie = "niedostepne";
+          wynik.uwaga = `${wynik.uwaga ? wynik.uwaga + " " : ""}⚠️ Nie udało się sprawdzić aktualnego tekstu jednolitego (błąd ELI /references) — ` +
+            "brak t.j. w wyniku NIE znaczy, że go nie ma; ponów isap_lookup z eli aktu bazowego.";
+        }
       }
     } catch (err) {
       wynik = { status: "ERROR", query_type: "akt_prawny", source: "sejm-eli", detail: String(err?.message ?? err), retrieved_at: new Date().toISOString() };
@@ -394,7 +426,15 @@ async function tekstPdf(eli, url = null) {
   if (pamiecTekstu.has(eli)) return pamiecTekstu.get(eli);
   const resp = await fetch(url ?? `${ELI_BASE_URL}/${eli}/text.pdf`, { signal: sygnal(90000) });
   if (!resp.ok) throw new Error(`PDF ${eli}: HTTP ${resp.status}`);
-  const t = await tekstZPdf(new Uint8Array(await resp.arrayBuffer()));
+  const bajty = new Uint8Array(await resp.arrayBuffer());
+  // Zapora albo strona błędu z HTTP 200 zamiast PDF (numikel/law-scrapper-mcp 2.1.0: „No /Root object”):
+  // jawny komunikat zamiast błędu parsera PDF, a strona błędu nigdy nie trafia do treści aktu.
+  if (!bajty.length) throw new Error(`PDF ${eli}: pusta odpowiedź (0 B) — brak tekstu w ELI, nie brak przepisu.`);
+  if (new TextDecoder().decode(bajty.subarray(0, 1024)).indexOf("%PDF") === -1) {
+    const typ = resp.headers.get("content-type") ?? "brak typu";
+    throw new Error(`PDF ${eli}: ELI zwróciło ${typ} zamiast PDF (${bajty.length} B; zapora, przerwa techniczna albo zmiana API) — to nie jest treść aktu.`);
+  }
+  const t = await tekstZPdf(bajty);
   pamiecTekstu.set(eli, t);
   return t;
 }
@@ -439,18 +479,20 @@ export function artykulObowiazujacy(dok, numer, dzis = dzisWarszawa()) {
 }
 
 async function zmianyPoTj(eliBazowy, tj, doDnia = null) {
-  const ref = await eliGet(`${eliBazowy}/references`);
+  const ref = await referencje(eliBazowy);
   const rokTj = Number(tj.eli.split("/")[1]);
-  // Przy brzmieniu historycznym tylko nowelizacje z lat do dnia z pytania (inaczej 15 najnowszych wypiera właściwe).
+  // Przy brzmieniu historycznym tylko nowelizacje z lat do dnia z pytania.
   const doRoku = doDnia ? Number(doDnia.slice(0, 4)) : Infinity;
-  const kandydaci = (ref?.["Akty zmieniające"] ?? []).map((x) => x.act).filter((a) => a && a.year >= rokTj - 1 && a.year <= doRoku);
-  const po = [];
-  for (const a of kandydaci.slice(0, 15)) {
-    const d = await eliGet(`${a.publisher ?? "DU"}/${a.year}/${a.pos}`);
-    const ogl = d?.promulgation ?? d?.announcementDate;
-    if (ogl && tj.data_publikacji_lub_wyroku && ogl > tj.data_publikacji_lub_wyroku) po.push({ eli: d.ELI ?? `${a.publisher}/${a.year}/${a.pos}`, tytul: d.title, ogloszono: ogl, wejscie_w_zycie: d.entryIntoForce ?? null });
-  }
-  return po;
+  // Wpisy /references niosą tytuł i datę ogłoszenia: wybór bez zapytania o każdy akt (dawniej do 15 kolejnych
+  // zapytań i ucięcie listy do 15 kandydatów — przy wielu nowelizacjach z tych lat właściwa mogła wypaść).
+  const ogloszenie = (a) => a.promulgation ?? a.announcementDate ?? null;
+  const po = (ref?.["Akty zmieniające"] ?? []).map((x) => x.act)
+    .filter((a) => a && a.year >= rokTj - 1 && a.year <= doRoku && ogloszenie(a) && tj.data_publikacji_lub_wyroku && ogloszenie(a) > tj.data_publikacji_lub_wyroku);
+  // Data wejścia w życie jest tylko w metadanych aktu: równolegle i tylko dla aktów ogłoszonych po t.j.
+  const meta = await Promise.all(po.slice(0, 40).map((a) => eliGet(`${a.publisher ?? "DU"}/${a.year}/${a.pos}`).catch(() => null)));
+  return po.slice(0, 40).map((a, i) => ({ eli: a.ELI ?? `${a.publisher ?? "DU"}/${a.year}/${a.pos}`, tytul: a.title ?? meta[i]?.title ?? null,
+    ogloszono: ogloszenie(a), wejscie_w_zycie: meta[i]?.entryIntoForce ?? null }))
+    .sort((x, y) => String(x.ogloszono).localeCompare(String(y.ogloszono)) || x.eli.localeCompare(y.eli));
 }
 
 server.registerTool("isap_tekst", {
