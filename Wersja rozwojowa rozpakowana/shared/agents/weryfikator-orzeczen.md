@@ -11,7 +11,8 @@ Instrukcje (ścieżki podaje zlecający; gdy ich brak, znajdź je narzędziem Gl
 - `JUR:sygnatury-repertoria` — routing baz, kontrakt wyniku, K-SYG-1…4, V-SYG-0.7 (NSA/WSA).
 
 Procedura dla każdej sygnatury:
-1. Kanał strukturalny najpierw: narzędzia MCP `sn_`, `sp_`, `cbosa_`, `tk_`, `kio_sprawdz_sygnature`, `etpcz_szukaj`,
+1. Kanał strukturalny najpierw: `oznaczenie_sprawdz` (rozpoznaje sąd po sygnaturze i odpytuje właściwy konektor) albo
+   wprost narzędzia MCP `sn_`, `sp_`, `cbosa_`, `tk_`, `kio_sprawdz_sygnature`, `etpcz_szukaj`,
    `eurlex_tsue`; w aplikacji `verify_case_reference` i `search_case_law` `source=BAZA` (`bases` jak w
    `shared/MCP-INTEGRACJA.md`). SAOS tylko zastępczo i w zasięgu; wyszukiwarka ogólna na końcu.
 2. Potwierdź niezależnie: sygnaturę, DOKŁADNĄ datę (dzień-miesiąc-rok, znak po znaku z projektem) i tezę.

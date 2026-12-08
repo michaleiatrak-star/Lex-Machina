@@ -1,6 +1,6 @@
 ---
 name: prawo-polskie-v2
-version: "6.146"
+version: "6.147"
 type: domain-router
 status: production
 compatibility: "live_web_lookup, cross_skill_file_read"
@@ -10,7 +10,8 @@ dependencies:
     - shared
   # 2026-09-27e: jawna zależność (każdy skill systemu korzysta z `shared`); pole czytane przy imporcie z marketplace
 changelog: |
-  Wersja bieżąca: 6.146 (2026-12-08): konektory sp, tk, kio, etpcz, umowy, ceidg w pluginie; zrodla tylko w aplikacji (search_case_law BAZA, court_for_address, read_national_legislation) przypisane do skilli
+  Wersja bieżąca: 6.147 (2026-12-08): lex-oznaczenie: oznaczenie_sprawdz, jedno wejscie dla oznaczen (wzor Leksio lookup_citation) i powiazane dokumenty
+  6.146 (2026-12-08): konektory sp, tk, kio, etpcz, umowy, ceidg w pluginie; zrodla tylko w aplikacji (search_case_law BAZA, court_for_address, read_national_legislation) przypisane do skilli
   6.145 (2026-12-08): isap_tekst: reguly_zastosowania (przepisy przejsciowe nowel zawezone do jednostki), okres_obowiazywania od-do, odeslania w akcie, artykuly (do 8 naraz), jednostka dodana nowela (brzmienie_z_noweli)
   6.144 (2026-12-08): isap_tekst: nowele po t.j. czytane per punkt i litera (wyjatki przepisu koncowego), zmiana a jednostka, tekst nadany i zmiany obowiazujace; termin per nowela w budzecie, limit 15
   6.143 (2026-12-08): saos_przepis: orzeczenia powolujace przepis sprawdzone w pelnym tekscie (wzor Leksio get_provision_materials); wybor fragmentow sn/cbosa w dokumentacji
@@ -23,7 +24,6 @@ changelog: |
   6.136 (2026-12-08): isap_tekst: indeks górny jak w druku t.j. („§ 1[1].”, „Art. 479[45].”), bez spacji z odczytu wierszy PDF (odpowiednik legal-cite-pl #16 pkt 2)
   6.135 (2026-12-08): isap_tekst: wierność brzmienia t.j. (przypisy „Wejdzie w życie”, łączniki złożeń, pisownia „nie” 2026; zgł. #176)
   6.134 (2026-12-08): isap_tekst: pamięć metryk aktów ELI 10 min (do ~45 zapytań na przepis); seria 40 przepisów KC 39 s → 8 s, wyniki identyczne
-  6.133 (2026-12-08): Zgł. #172 pkt 3/4/6/7/8/11: nagłówek „Stan prawny na dzień” w modułach DR (T45 D); WT 2002→2026 tabela odpowiedników (DU/2026/1579); konektory lex-dzu (dzienniki wojewódzkie) i lex-bzp (BZP); moduły BHP-oświetlenie-monitory (t.j. 2003/1650, 2025/58, 2026/927) i termomodernizacja-CEEB (t.j. 2026/920); lista domen w README (ELI 2026-12-08)
 ---
 
 > **Universal runtime:** przed wykonaniem zastosuj kanoniczny `shared/UNIVERSAL-RUNTIME-ADAPTER.md` z osobnego skilla `shared`. Lokalna sekcja adaptera poniżej jedynie go doprecyzowuje.

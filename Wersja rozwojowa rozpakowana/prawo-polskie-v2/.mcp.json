@@ -132,6 +132,13 @@
         "${CLAUDE_PLUGIN_ROOT}/mcp-servers/dist/lex-mcp.mjs",
         "ceidg"
       ]
+    },
+    "lex-oznaczenie": {
+      "command": "node",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/mcp-servers/dist/lex-mcp.mjs",
+        "oznaczenie"
+      ]
     }
   }
 }

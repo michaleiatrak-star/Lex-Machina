@@ -57,8 +57,12 @@ export function adnotacje(nazwa, meta = {}) {
 export function owinSerwer(server) {
   if (server.__lexBudzet) return server;
   const oryg = server.registerTool.bind(server);
-  server.registerTool = (nazwa, meta, handler) =>
-    oryg(nazwa, adnotacje(nazwa, meta), (...a) => als.run({ koniec: Date.now() + BUDZET_MS, wyczerpany: false }, () => handler(...a)));
+  server.registerTool = (nazwa, meta, handler) => {
+    // Rejestr procedur narzędzi (2026-12-08): rozdzielnik oznaczeń (lex-oznaczenie) wywołuje narzędzie
+    // innego konektora w tym samym procesie, w swoim budżecie.
+    (globalThis.__LEX_MCP_HANDLERY ??= new Map()).set(nazwa, handler);
+    return oryg(nazwa, adnotacje(nazwa, meta), (...a) => als.run({ koniec: Date.now() + BUDZET_MS, wyczerpany: false }, () => handler(...a)));
+  };
   server.__lexBudzet = true;
   return server;
 }
