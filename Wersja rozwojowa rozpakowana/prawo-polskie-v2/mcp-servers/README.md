@@ -59,12 +59,14 @@ Pole `endpoint` w wyniku `sn_captcha_auto` pokazuje, która ścieżka odpowiedzi
 
 ## Źródła blokujące zapytania automatyczne — mechanizmy i znane błędy (porównanie 2026-12-03)
 
+Okno weryfikacji i plik `LEX_BROWSER_SESSIONS_FILE` daje tylko aplikacja Lex Machina. W Claude desktop i Claude Code ich nie ma: komunikat blokady mówi to wprost, a ELI działa przez `eli.gov.pl` (#180).
+
 | Źródło | Objaw | U nas | Inne konektory (GitHub) |
 |---|---|---|---|
 | sn.pl (Imperva/Incapsula) | 403 + strona weryfikacji, ciasteczka `incap_ses` już na stronie blokady | okno przeglądarki użytkownika (`sn_captcha_auto`), sesja z UA; sukces = JSON z snproxy, nie ciasteczka; w aplikacji raz pobrany tekst SN jest weryfikowany z kopii bez sn.pl | brak obsługi blokady (matematicsolutions: `forbidden`, przegląd człowieka) |
 | orzeczenia.nsa.gov.pl (CBOSA) | blokada IP / 503, zrywanie połączeń seriami, obca strona 200 bez licznika | odstęp 1,5 s, limit dzienny, ponowienie zerwanych, `cbosa_diagnoza`; strona bez licznika = ERROR, doc_id 404/410 = OUT_OF_SCOPE | mcp-nsa: te same kody; wydanie wstrzymane przy blokadzie IP |
 | orzeczenia.ms.gov.pl (SP) | 503, strona z kodem z obrazka zamiast pustej listy | strona z kodem ≠ pusty rok; sesja z okna aplikacji (`LEX_BROWSER_SESSIONS_FILE`) | Orzeczenia-MS: tylko przez SAOS (portal pomijany) |
-| api.sejm.gov.pl (ELI, F5) | „The requested URL was rejected” z HTTP 200 zamiast JSON/PDF | strona zapory = `LAW_SOURCE_VERIFICATION_REQUIRED`; nie-PDF = jawny błąd, nigdy treść aktu | numikel 2.1.0: zła nagłówka `Accept` wywoływała zaporę (u nas nie występuje) |
+| api.sejm.gov.pl (ELI, F5) | „The requested URL was rejected” z HTTP 200 zamiast JSON/PDF | to samo zapytanie do `eli.gov.pl/api/acts` (ten sam JSON i pliki), w wyniku pole `zrodlo_zastepcze`; oba odmawiają = jawny błąd, nigdy treść aktu (#180) | numikel 2.1.0: zła nagłówka `Accept` wywoływała zaporę (u nas nie występuje) |
 | saos.org.pl | „Przerwa techniczna” HTML z 200 (godziny) | ERROR bez ponawiania w pętli | mcp-saos: `upstream_maintenance`, retryable=false |
 
 Znane błędy pomiaru w sandboksie Claude (nie u użytkownika): `fetch` w Node przez proxy sandboksa dostaje 503 po 15 s w ok. 40% zapytań do ELI (curl nie) — test `test_poprawnosci.mjs` ISAP przekracza wtedy budżet; SN/SP/CBOSA z sandboksa zawsze zablokowane.
