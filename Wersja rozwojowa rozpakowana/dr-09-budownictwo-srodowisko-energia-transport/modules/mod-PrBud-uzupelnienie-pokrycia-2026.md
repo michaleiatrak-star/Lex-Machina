@@ -155,10 +155,13 @@ najdłużej 84 miesiące od wejścia w życie ustawy o zapewnianiu dostępności
 szczególnymi potrzebami, t.j. Dz.U. 2024 poz. 1411 — brzmienie nadane
 ustawą 2024/1081; wejście w życie ustawy: 20.09.2019) — tj. do
 **19.09.2026**. ELI: rozp. 2002/690
-„uznany za uchylony” (NOT_IN_FORCE). 🟨 Nowe rozporządzenie WT dla
-budynków — w ELI BRAK publikacji na dzień 2026-10-04 (wyszukiwanie
-tytułów 2025–2026; potwierdzenie zbieżne: muratordom.pl 28.09.2026,
-Rząd 3) — sprawdzaj przy każdej sprawie (F-224).
+„uznany za uchylony” (NOT_IN_FORCE). Nowe WT: rozp. MFiG z 20.11.2026, **Dz.U. 2026 poz. 1579**
+(ogł. 30.11.2026, w mocy od 1.12.2026; § 358 ust. 2 i 4 od 31.12.2026,
+§ 358 ust. 3 od 31.12.2029 – § 395) [VER: ELI DU/2026/1579, 2026-12-08].
+Sprawy wszczęte przed 1.12.2026 (§ 394): WT 2002 w brzmieniu z 20.09.2026,
+chyba że inwestor wnioskuje o nowe WT. Okna czasowe:
+do 19.09.2026 – WT 2002; 20.09–30.11.2026 – tylko art. 102a–102c PrBud;
+od 1.12.2026 – WT 2026 (z § 394).
 
 Reżim przejściowy (18 miesięcy od 20.09.2026, tj. do 19.03.2028 —
 ⚠️ koniec okresu obliczony, weryfikuj wg reguł obliczania terminów):
@@ -180,7 +183,7 @@ Reżim przejściowy (18 miesięcy od 20.09.2026, tj. do 19.03.2028 —
 
 INTAKE: □ data wniosku/zgłoszenia (przed/po 20.09.2026) □ czy złożono
 oświadczenie z art. 102a ust. 1 □ jakie WT przyjęto w projekcie
-□ czy nowe rozporządzenie WT zostało już ogłoszone (ELI, świeżo).
+□ czy sprawa wszczęta przed 1.12.2026 (§ 394 WT 2026, Dz.U. 2026 poz. 1579).
 
 ## 10. Quality gate
 
@@ -194,4 +197,4 @@ oświadczenie z art. 102a ust. 1 □ jakie WT przyjęto w projekcie
 - [ ] zastosowano zmiany Dz.U. 2026 poz. 1161 (art. 12 ust. 7b, art. 96
       ust. 6, art. 99 ust. 1a — od 2.10.2026; art. 3 — sprawy w toku);
 - [ ] przy projekcie/budowie po 19.09.2026 ustalono podstawę WT: art. 102a–
-      102c (oświadczenie inwestora) albo nowe rozporządzenie — świeżo w ELI.
+      102c (oświadczenie inwestora), § 394 albo WT 2026 (Dz.U. 2026 poz. 1579).

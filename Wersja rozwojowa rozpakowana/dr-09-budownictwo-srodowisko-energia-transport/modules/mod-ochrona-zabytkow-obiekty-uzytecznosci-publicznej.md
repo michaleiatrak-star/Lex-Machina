@@ -10,7 +10,7 @@ v2.0.0 — struktura indeksatora, treść bez zmian merytorycznych
 > z 12.04.2002 ws. warunków technicznych budynków (Dz.U. 2002 nr 75 poz. 690),
 > na którym opierają się części 1, 3, 5 i 6, utraciło moc z upływem 19.09.2026
 > (art. 66 ustawy o zapewnianiu dostępności, t.j. Dz.U. 2024 poz. 1411 — 84 mies.). Nowe
-> rozp. — brak w ELI na 2026-10-04 (F-224). Dawne WT stosowalne przejściowo
+> WT: Dz.U. 2026 poz. 1579 (od 1.12.2026; sprawy sprzed – § 394: WT 2002 w brzmieniu z 20.09.2026, chyba że inwestor wnioskuje o nowe). Dawne WT stosowalne przejściowo
 > (18 mies., oświadczenie inwestora) — art. 102a–102c PrBud dodane ustawą
 > Dz.U. 2026 poz. 1161 → `mod-PrBud-uzupelnienie-pokrycia-2026` § 9a.
 

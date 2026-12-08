@@ -105,8 +105,7 @@ Organ WNOSI sprzeciw, jeżeli zmiana:
 > Rozporządzenie MI z 12.04.2002 w sprawie warunków technicznych, jakim powinny odpowiadać
 > budynki i ich usytuowanie (Dz.U. 2002 nr 75 poz. 690; t.j. 2022 poz. 1225 ze zm., w tym
 > zmiana z 27.10.2023 opisana niżej) **utraciło moc z upływem 19.09.2026** (art. 66 ustawy
-> o zapewnianiu dostępności — 84 miesiące). 🟨 Nowe rozporządzenie WT: brak publikacji w ELI
-> na 2026-10-04 (F-224). Do decyzji/zgłoszeń od 20.09.2026 dawne WT (z parametrami opisanymi
+> o zapewnianiu dostępności — 84 miesiące). nowe WT: Dz.U. 2026 poz. 1579 (w mocy od 1.12.2026; sprawy sprzed 1.12.2026 – § 394: WT 2002 w brzmieniu z 20.09.2026, chyba że inwestor wnioskuje o nowe) [VER: ELI DU/2026/1579, 2026-12-08]. Do decyzji/zgłoszeń od 20.09.2026 dawne WT (z parametrami opisanymi
 > w tej części) stosuje się WYŁĄCZNIE w reżimie przejściowym art. 102a–102c PrBud (Dz.U. 2026
 > poz. 1161 — 18 miesięcy od 20.09.2026, po oświadczeniu inwestora) →
 > `mod-PrBud-uzupelnienie-pokrycia-2026` § 9a. Parametry niżej opisują dawne WT — NIE
@@ -325,7 +324,7 @@ teren może być OSZP nawet jeśli plan tego wprost nie precyzuje.
   czynnego (25%/20%)?
 □ WT PO 19.09.2026: które WT stosuje projekt — dawne (art. 102a–102c
   PrBud, oświadczenie inwestora, 18 mies.) czy nowe rozporządzenie
-  (sprawdź świeżo w ELI, czy zostało ogłoszone — F-224)?
+  (Dz.U. 2026 poz. 1579, od 1.12.2026; § 394 dla spraw wcześniejszych)?
 □ MAŁE OBIEKTY: czy zwolnienie z pozwolenia obejmuje TAKŻE zwolnienie
   z projektu/kierownika budowy (zwykle NIE) — sprawdź pełny katalog
   art. 29-30

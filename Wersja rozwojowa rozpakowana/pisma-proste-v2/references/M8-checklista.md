@@ -15,7 +15,9 @@ view shared/QUALITY-CHECK.md
 - Czy typ pisma jest właściwy dla `pisma-proste-v2`?
 - Czy pismo ma jedno żądanie i jedną dominującą podstawę?
 - Czy wskazano sąd / organ / adresata?
-- Czy wskazano strony i adresy?
+- Czy wskazano strony z rolami procesowymi, adresami i identyfikatorami?
+- Czy pismo pełnomocnika ma dokument umocowania, odpisy i dane wymagane od pełnomocnika?
+- Czy każdy wiersz macierzy elementów pisma z `JUR:wymogi-formalne-pism` ma wartość albo ⬛?
 - Czy podano sygnaturę, jeżeli sprawa już się toczy?
 - Czy żądanie jest jednoznaczne?
 - Czy uzasadnienie zawiera tylko fakty podane przez użytkownika albo pola `⬛ [UZUPEŁNIJ]`?

@@ -1,52 +1,72 @@
-# Modul - Pracownicy samorzadowi
+# Moduł - Pracownicy samorządowi
 
 **Akt:** USG (ustawa o samorządzie gminnym) — t.j. Dz.U. 2026 poz. 662 (zm. po t.j.: 2026/912 od 2026-07-31 — art. 10b; 2026/1273 [OD 2027-03-30: 2026/1273] — art. 1, 36, 37, 37d, 37e).
 **Akt:** UPS (ustawa o pracownikach samorządowych) — t.j. Dz.U. 2024 poz. 1135.
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
 
 ## Akt prawny
-**Ustawa z 21.11.2008 r. o pracownikach samorzadowych**
-- Tekst jednolity: **Dz.U. 2024 poz. 1135** (t.j. - AKTUALNY!)
-  VER: isap.sejm.gov.pl [2026-05-31]
-  UWAGA: Dz.U. 2026 poz. 246 - rozp. RM zmienilo stawki wynagrodzen od 01.01.2026
+**Ustawa z 21.11.2008 r. o pracownikach samorządowych** (ELI DU/2008/1458)
+- Tekst jednolity: **Dz.U. 2024 poz. 1135** (obwieszczenie z 23.07.2024; ELI 2026-12-08: obowiązuje, brak zmian po t.j.).
+- Wynagrodzenia: rozp. RM z 25.10.2021 w sprawie wynagradzania pracowników samorządowych (Dz.U. 2021 poz. 1960),
+  zm. rozp. RM z 25.02.2026 (Dz.U. 2026 poz. 246; zmiana w mocy od 17.03.2026 wg ELI; okres stosowania stawek sprawdź w przepisach końcowych).
 
-**Weryfikacja w ELI (RZĄD 1) i rozp. RM przed kazdy cytowaniem kwot!**
+**Brzmienie przepisów i kwoty zawsze z ELI (RZĄD 1), nie z tego modułu.**
 
-## Zakres
-Dotyczy: urzenicy JST, kierownicy jednostek organizacyjnych JST, pracownicy mianowani
-w urzedach (sekretarze, skarbnicy), pracownicy szeregowi.
+## Zakres (art. 2 UPS)
+Pracownicy samorządowi zatrudnieni w: urzędach marszałkowskich, starostwach, urzędach gmin i jednostkach pomocniczych,
+gminnych/powiatowych/wojewódzkich jednostkach organizacyjnych (jednostki budżetowe, samorządowe zakłady budżetowe),
+biurach związków JST i jednostek administracyjnych JST.
 
-## Podstawy zatrudnienia
+**Poza ustawą:** pracownicy spółek komunalnych (np. sp. z o.o. gminy) – spółka nie jest jednostką z art. 2 UPS;
+stosunek pracy wyłącznie wg Kodeksu pracy (ew. ustawa kominowa / o zasadach kształtowania wynagrodzeń dla zarządu).
+Członkowie zarządu gminnej osoby prawnej składają jednak oświadczenia majątkowe (art. 24h ust. 1 USG).
+
+## Podstawy zatrudnienia (art. 4 ust. 1 UPS)
 ```
-Wybor:         Wlodarze (wojt, burmistrz, prezydent, starosta, marszalek, czlonkowie zarzdow)
-Powolanie:     Zastepcy wlodarzow, skarbnicy
-Mianowanie:   Brak - ustawa nie przewiduje mianowania (roznica vs SCS!)
-Umowa o prace: Powszechna podstawa dla pozostalych
+Wybór:          wójt (burmistrz, prezydent miasta); marszałek, wicemarszałek, członkowie zarządu województwa;
+                starosta, wicestarosta, członkowie zarządu powiatu; zarząd związku JST; zarząd dzielnicy m.st. Warszawy
+                (członkowie zarządów – jeżeli statut tak stanowi)
+Powołanie:      zastępca wójta (burmistrza, prezydenta miasta), skarbnik gminy, powiatu, województwa
+Umowa o pracę:  pozostali pracownicy samorządowi, w tym sekretarz gminy/powiatu
+Mianowanie:     brak nowych mianowań. Mianowania z ustawy z 1990 r. przekształciły się z mocy prawa
+                w umowy o pracę na czas nieokreślony z dniem 1.01.2012 (art. 54 ust. 1 UPS)
+Osoba wyznaczona przez PRM / komisarz rządowy: powołanie na czas pełnienia funkcji (art. 4 ust. 3–4 UPS)
+```
+Stanowiska (art. 4 ust. 2): urzędnicze (w tym kierownicze urzędnicze), pomocnicze i obsługi.
+
+## Obowiązki pracownika samorządowego
+```
+art. 24 ust. 1 UPS   dbałość o wykonywanie zadań publicznych i o środki publiczne (interes publiczny i obywateli)
+art. 24 ust. 2 UPS   katalog: Konstytucja i prawo; zadania sumiennie, sprawnie, bezstronnie; informacja i udostępnianie
+                     dokumentów; tajemnica ustawowo chroniona; uprzejmość; godne zachowanie; podnoszenie kwalifikacji
+art. 25 UPS          wykonywanie poleceń przełożonego; polecenie niezgodne z prawem/pomyłka -> informacja na piśmie,
+                     wykonanie po pisemnym potwierdzeniu (z zawiadomieniem kierownika); odmowa, gdy prowadziłoby
+                     do przestępstwa, wykroczenia lub niepowetowanych strat
+art. 30 UPS          zakaz zajęć sprzecznych/związanych z obowiązkami (stanowiska urzędnicze); naruszenie ->
+                     rozwiązanie bez wypowiedzenia (art. 52 § 2 i 3 KP) lub odwołanie
+art. 43 UPS          w sprawach nieuregulowanych – Kodeks pracy; spory – sądy pracy
 ```
 
-## Obowiazki pracownika samorzadowego
+## Oświadczenia majątkowe (gmina: art. 24h USG; powiat: art. 25c USP; województwo: art. 27c USW)
+Art. 24h ust. 1 USG – obowiązani:
 ```
-Sumienne wykonywanie polecen przelozonch (chyba ze naruszenie prawa)
-Zachowanie tajemnicy
-Dbalosc o mienie publiczne
-Nielaczenosc stanowisk (art. 30 - zakaz konfliktow interesow)
-Oswiadczenia majatkowe - wlodaarze, skarbnnicy, sekretarze (art. 24h-24j USG)
+radny; wójt; zastępca wójta; sekretarz gminy; skarbnik gminy; kierownik jednostki organizacyjnej gminy;
+osoba zarządzająca i członek organu zarządzającego gminną osobą prawną;
+osoba wydająca decyzje administracyjne w imieniu wójta
 ```
-
-## Wynagrodzenie - WERYFIKUJ AKTUALNE STAWKI!
-```
-Rozp. RM w sprawie wynagradzania pracownikow samorzadowych
-- Tabela kategorii zaszeregowania + widely stawek
-- Najnowsze: Dz.U. 2026 poz. 246 (od 01.01.2026)
-web_search: "wynagrodzenia pracownicy samorzadowi 2025 2026 rozporzadzenie RM"
-```
+Komu składa (ust. 3): radny – przewodniczącemu rady; wójt i przewodniczący rady – wojewodzie; pozostali – wójtowi.
+Terminy (ust. 4–5): pierwsze – 30 dni od ślubowania / powołania / zatrudnienia; kolejne – do 30 kwietnia (stan na 31.12);
+radny i wójt także 2 miesiące przed końcem kadencji; pozostali także w dniu odwołania lub rozwiązania umowy.
+USG: t.j. Dz.U. 2026 poz. 662; zmiany po t.j.: Dz.U. 2026 poz. 912 (od 31.07.2026), poz. 1273 (od 30.03.2027) – sprawdź w ELI.
+Powiat: art. 25c USP (t.j. Dz.U. 2025 poz. 1684) – m.in. członek zarządu, sekretarz, skarbnik, kierownik jednostki powiatu,
+osoba wydająca decyzje w imieniu starosty. Województwo: art. 27c USW (t.j. Dz.U. 2026 poz. 720) – analogicznie, w imieniu
+marszałka. Brzmienie z ELI (ELI 2026-12-08), nie przenoś listy z USG.
 
 ## Weryfikacja online
 ```
-web_search: "ustawa pracownicy samorzadowi Dz.U. 2024 poz. 1135 isap"
-web_search: "wynagrodzenie pracownik samorzadowy 2026 tabela stawki"
+ELI: api.sejm.gov.pl/eli/acts/DU/2008/1458 (UPS), DU/1990/95 (USG), DU/1998/578 (USP), DU/1998/576 (USW),
+     DU/2021/1960 (wynagrodzenia)
 ```
-
 
 ---
 
@@ -68,4 +88,4 @@ web_search: "wynagrodzenie pracownik samorzadowy 2026 tabela stawki"
 9. Strategia; 10. Rekomendacja; 11. Kontrola ISAP/temporalności.
 
 **Status:** moduł klasy kancelaryjnej — poziom DR-03
-**Data weryfikacji online:** 2026-06-05
+**Data weryfikacji online:** 2026-12-08 (art. 2, 4, 24, 25, 30, 43, 54 UPS; art. 24h USG, art. 25c USP, art. 27c USW – ELI)

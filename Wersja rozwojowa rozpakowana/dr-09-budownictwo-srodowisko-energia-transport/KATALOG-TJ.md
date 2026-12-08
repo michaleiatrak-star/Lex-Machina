@@ -2,7 +2,7 @@
 
 <!-- mapy_tj:start -->
 
-## Obowiązujące teksty jednolite — DR-09 (489)
+## Obowiązujące teksty jednolite — DR-09 (490)
 
 Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite z ELI przypisane do tej dziedziny (nagłówki **Akt:** modułów oraz katalog ELI), w konwencji modułów. Indeks core-law (RAG) czyta ten plik; routing modułów — tylko MAPA-AKTOW. Brzmienie przepisu zawsze z ELI.
 
@@ -127,6 +127,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | Rozporządzenie Ministra Energii — w sprawie rejestru systemu zapasów interwencyjnych | Dz.U. 2022 poz. 2407 t.j. | — | podstawa prawna: o zapasach ropy naftowej, produktów naftowych i gazu ziemneg |
 | Rozporządzenie Ministra Energii — w sprawie rodzajów programów i projektów przeznaczonych do realizacji w ramach Krajowego systemu zielonych inwestycji | Dz.U. 2022 poz. 164 t.j. | — | podstawa prawna: o systemie zarządzania emisjami gazów cieplarnianych i innyc |
 | Rozporządzenie Ministra Energii — w sprawie szczegółowego zakresu i sposobu sporządzania audytu efektywności energetycznej oraz metod obliczania oszczędności energii | Dz.U. 2026 poz. 1236 t.j. | — | podstawa prawna: o efektywności energetycznej |
+| Rozporządzenie Ministra Finansów i Gospodarki — w sprawie warunków technicznych, jakim powinny odpowiadać budynki i ich usytuowanie, oraz warunków technicznych użytkowania budynków mieszkalnych | Dz.U. 2026 poz. 1579 (akt pierwotny, bez t.j.; w mocy od 2026-12-01) | mod-PrBud-prawo-budowlane, mod-ustawa-PSP-OSP-ochrona-przeciwpozarowa | nagłówek modułu |
 | Rozporządzenie Ministra Finansów — w sprawie sposobu dokumentowania przeprowadzonej kontroli przewozu towarów oraz wzorów dokumentów | Dz.U. 2023 poz. 431 t.j. | — | podstawa prawna: o systemie monitorowania drogowego i kolejowego przewozu tow |
 | Rozporządzenie Ministra Finansów — w sprawie towarów, których przewóz jest objęty systemem monitorowania drogowego i kolejowego przewozu towarów oraz obrotu paliwami opałowymi | Dz.U. 2024 poz. 1157 t.j.; zm. po t.j.: 2025/1704 od 2025-12-19, 2025/1244 od 2026-03-17, 2026/813 od 2026-06-20, 2026/1325 od 2026-10-28, 2026/589 od 2026-10-31 | — | podstawa prawna: o systemie monitorowania drogowego i kolejowego przewozu tow |
 | Rozporządzenie Ministra Finansów — w sprawie wyznaczenia instytutu badawczego do dokonywania analizy danych dotyczących przewozu towarów gromadzonych w rejestrze zgłoszeń oraz zakresu danych podlegających tej analizie | Dz.U. 2026 poz. 23 t.j. | — | podstawa prawna: o systemie monitorowania drogowego i kolejowego przewozu tow |

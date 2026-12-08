@@ -4,6 +4,7 @@
 **Akt:** UCBA (ustawa o Centralnym Biurze Antykorupcyjnym) — t.j. Dz.U. 2025 poz. 712 (zm. po t.j.: 2025/718 od 2026-01-01 — art. 100, 101, 101a; 2026/1281 od 2026-10-31 — art. 17).
 **Akt:** UPSP (ustawa o Państwowej Straży Pożarnej) — t.j. Dz.U. 2026 poz. 1473.
 **Akt:** UOPpoz (ustawa o ochronie przeciwpożarowej) — t.j. Dz.U. 2025 poz. 188.
+**Akt:** WT 2026 (warunki techniczne budynków, w tym bezpieczeństwo pożarowe) — Dz.U. 2026 poz. 1579 (akt pierwotny; w mocy od 2026-12-01; kategorie ZL: § 220; strefy pożarowe: § 238; fotowoltaika: § 303–310; magazyny energii BESS: § 311–319; sprawy sprzed 2026-12-01: § 394). Brzmienie z ELI; szczegóły i przepisy przejściowe → DR-09 mod-PrBud-prawo-budowlane.
 **Akt:** UOSP (ustawa o ochotniczych strażach pożarnych) — t.j. Dz.U. 2025 poz. 244 (zm. po t.j.: 2025/900 od 2026-04-08 — art. 1, 10, 29; 2026/426 od 2026-04-14 — art. 56; 2026/180 od 2026-05-18 — art. 11; 2026/1159 od 2026-09-16 — art. 1, 2, 2a, 3, 7, 124o, 124z).
 **Akt:** UZK (ustawa o zarządzaniu kryzysowym) — t.j. Dz.U. 2026 poz. 574 (zm. po t.j.: 2026/1206 [OD 2027-01-11: 2026/1206] — zakres: tekst nowelizacji w ELI).
 **Akt:** UOLOC (ustawa o ochronie ludności i obronie cywilnej) — akt pierwotny, bez t.j.: Dz.U. 2024 poz. 1907.

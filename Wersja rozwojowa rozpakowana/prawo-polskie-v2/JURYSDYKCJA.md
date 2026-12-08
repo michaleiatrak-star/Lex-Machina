@@ -91,6 +91,7 @@ Wygenerowana z `audyt-systemu-v4/scripts/mapa_jurysdykcji.py` (klasa MODUŁ PL) 
 | `JUR:pisma-proste-sph-inne` | `prawo-polskie-v2/krajowe/pisma-proste-v2/references/SPH-inne.md` | akty i przepisy, wymogi pism; E3: przenieść do pakietu PL (dziś w skillu wykonawczym) |
 | `JUR:pisma-proste-spl-skarga-komornik` | `prawo-polskie-v2/krajowe/pisma-proste-v2/references/SPL-skarga-komornik.md` | zawody, akty i przepisy; E3: przenieść do pakietu PL (dziś w skillu wykonawczym) |
 | `JUR:pisma-proste-spa-sprzeciw` | `prawo-polskie-v2/krajowe/pisma-proste-v2/references/SPA-sprzeciw.md` | wymogi pism, akty i przepisy; E3: przenieść do pakietu PL (dziś w skillu wykonawczym) |
+| `JUR:pisma-proste-spp-zgloszenie-pelnomocnika` | `prawo-polskie-v2/krajowe/pisma-proste-v2/references/SPP-zgloszenie-pelnomocnika.md` | wymogi pism, akty i przepisy; pakiet PL |
 | `JUR:router-pokrycie-dziedzinowe` | `prawny-router-v3/references/pokrycie-dziedzinowe.md` | typy umów, organy; pakiet PL (dziś shared/router) |
 | `JUR:pisma-proste-m6-oplaty` | `prawo-polskie-v2/krajowe/pisma-proste-v2/references/M6-oplaty.md` | opłaty, akty i przepisy; E3: przenieść do pakietu PL (dziś w skillu wykonawczym) |
 | `JUR:prawo-hardgate-blokada` | `prawo-polskie-v2/krajowe/shared/PRAWO-HARDGATE-BLOKADA.md` | źródła i bazy, akty i przepisy; pakiet PL (dziś shared/router) |
@@ -124,6 +125,7 @@ Wygenerowana z `audyt-systemu-v4/scripts/mapa_jurysdykcji.py` (klasa MODUŁ PL) 
 | `JUR:stalking-nekanie` | `prawo-polskie-v2/krajowe/shared/STALKING-NEKANIE.md` | wymogi pism, akty i przepisy; pakiet PL (dziś shared/router) |
 | `JUR:umowy-j21-rodo-archiwizacja-regulaminy` | `prawo-polskie-v2/krajowe/analizator-umow-v1/references/mod-J21-rodo-archiwizacja-regulaminy.md` | akty i przepisy, organy; E3: przenieść do pakietu PL (dziś w skillu wykonawczym) |
 | `JUR:umowy-j4-finansowanie` | `prawo-polskie-v2/krajowe/analizator-umow-v1/references/mod-J4-finansowanie.md` | źródła i bazy, akty i przepisy; E3: przenieść do pakietu PL (dziś w skillu wykonawczym) |
+| `JUR:umowy-j9a-kod-ai` | `prawo-polskie-v2/krajowe/analizator-umow-v1/references/mod-J9a-kod-ai-prawa-autorskie.md` | akty i przepisy, orzecznictwo UE; pakiet PL |
 | `JUR:format-cytowania` | `prawo-polskie-v2/krajowe/shared/FORMAT-CYTOWANIA.md` | akty i przepisy, źródła i bazy; pakiet PL (dziś shared/router) |
 | `JUR:oplaty-cywilne-rodzinne-pracownicze` | `prawo-polskie-v2/krajowe/shared/oplaty/01-KSCU-cywilne-rodzinne-pracownicze.md` | waluta, akty i przepisy; pakiet PL (dziś shared/router) |
 | `JUR:oplaty-zwolnienia-zwrot-alimenty` | `prawo-polskie-v2/krajowe/shared/oplaty/02-zwolnienia-zwrot-alimenty.md` | akty i przepisy, opłaty; pakiet PL (dziś shared/router) |

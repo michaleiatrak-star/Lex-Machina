@@ -5,6 +5,8 @@
 **Akt:** KC (Kodeks cywilny) — t.j. Dz.U. 2026 poz. 795.
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
 
+**Kod tworzony z udziałem AI** (autorstwo, test wkładu twórczego, klauzule, dowody): `JUR:umowy-j9a-kod-ai` (prawo-polskie-v2/krajowe/analizator-umow-v1/references/mod-J9a-kod-ai-prawa-autorskie.md).
+
 **Hasła spraw:** naruszenie praw autorskich, skopiowanie zdjęć, plagiat, licencja, utwór, autorskie prawa majątkowe, kopiowanie treści
 
 **Stan operacyjny:** 2026-08-28  

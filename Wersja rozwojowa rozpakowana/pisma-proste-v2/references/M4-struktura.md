@@ -9,13 +9,16 @@
 ```
 [Miejscowość], dnia [DD miesiąc RRRR] r.
 
-[Imię i nazwisko / Nazwa firmy Wnioskodawcy]
-[Adres]
-[PESEL: XXXXXXXXXXX / NIP: XXX-XXX-XX-XX]
-
                         [Nazwa Sądu / Organu]
-                        [Wydział (jeśli znany)]
+                        [Wydział]
                         [Adres sądu]
+
+[Rola]: [Imię i nazwisko / Nazwa]          np. Powód / Pozwany / Wnioskodawca / Uczestnik / Dłużnik
+        [Adres]
+        [PESEL / NIP / KRS]
+        reprezentowany przez: [pełnomocnik, nr wpisu, adres]   (gdy działa pełnomocnik)
+[Rola]: [Imię i nazwisko / Nazwa]          każda strona osobno, z rolą procesową z akt
+        [Adres]
 
 Sygn. akt: [sygnatura] / (dla nowego postępowania: —)
 
@@ -39,8 +42,10 @@ Załączniki:
 ## ZASADY FORMATOWANIA
 
 ### Nagłówek
-- Dane **wnioskodawcy** — lewy górny róg.
-- Dane **sądu/organu** — prawy górny róg lub wyśrodkowane (zależy od zwyczaju sądu).
+- Pismo do sądu: elementy obowiązkowe i układ graficzny wg macierzy z `JUR:wymogi-formalne-pism`.
+- Dane **sądu/organu** z wydziałem — po prawej, dokładnie jak w piśmie sądu.
+- **Blok stron** pod sądem: każda strona z rolą procesową (wytłuszczona), adresem i identyfikatorem; pełnomocnik pod stroną, którą reprezentuje.
+- Pismo przedsądowe (wezwanie, reklamacja): nadawca w lewym górnym rogu, adresat po prawej.
 - Sygnatura akt pod nagłówkiem, wyśrodkowana lub po lewej.
 - Tytuł pisma — **WERSALIKAMI**, wyśrodkowany, pogrubiony.
 
@@ -92,6 +97,7 @@ Uzasadnienie proporcjonalne do pisma:
 | Wgląd do akt SPH | WNIOSEK O WGLĄD DO AKT SPRAWY |
 | Doręczenie przez komornika SPH | WNIOSEK O DORĘCZENIE PISMA ZA POŚREDNICTWEM KOMORNIKA |
 | Sprzeciw od ref. SPH | SPRZECIW OD ORZECZENIA REFERENDARZA SĄDOWEGO |
+| Pełnomocnik SPP | ZGŁOSZENIE SIĘ PEŁNOMOCNIKA |
 
 ---
 

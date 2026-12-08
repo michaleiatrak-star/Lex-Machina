@@ -41,6 +41,36 @@ Sprawdź przed oddaniem pisma:
 - termin i sposób jego liczenia,
 - wymogi szczególne dla danego pisma.
 
+## 2a. KPC – macierz art. 126 (każde pismo procesowe, także krótkie)
+
+Brzmienie: KPC t.j. Dz.U. 2026 poz. 468, art. 126 i art. 89 § 1 [VER: ELI DU/1964/296, 2026-12-08; zmiana Dz.U. 2026
+poz. 1608 od 3.01.2027 nie dotyczy art. 89 ani 126]. Przed oddaniem pisma każdy wiersz ma wartość albo `⬛ [UZUPEŁNIJ]`.
+
+| Element | Podstawa | Kiedy |
+|---|---|---|
+| Sąd i wydział, do którego pismo jest skierowane | art. 126 § 1 pkt 1 | zawsze |
+| Strony z rolą procesową (powód/pozwany, wnioskodawca/uczestnik), ich przedstawiciele ustawowi i pełnomocnicy | § 1 pkt 2 | zawsze |
+| Rodzaj pisma (tytuł) | § 1 pkt 3 | zawsze |
+| Osnowa wniosku lub oświadczenia | § 1 pkt 4 | zawsze |
+| Fakty i dowód na każdy fakt | § 1 pkt 5 | gdy konieczne do rozstrzygnięcia |
+| Podpis strony / przedstawiciela / pełnomocnika | § 1 pkt 6; e-pismo: § 5 | zawsze |
+| Wymienienie załączników i ich dołączenie | § 1 pkt 7, § 1¹ | zawsze |
+| Przedmiot sporu; miejsce zamieszkania/siedziba i adresy stron; adresy przedstawicieli i pełnomocników; PESEL/NIP lub KRS powoda | § 2 pkt 1, 1¹, 2, 3 | pierwsze pismo w sprawie |
+| Sygnatura akt | § 2¹ | dalsze pisma |
+| Pełnomocnictwo albo uwierzytelniony odpis; przy e-piśmie elektroniczne; numer wpisu pełnomocnika na listę (adwokat, radca, rzecznik patentowy) | § 3; art. 89 § 1 | pierwsze pismo pełnomocnika |
+| Odpis pełnomocnictwa dla strony przeciwnej | art. 89 § 1 | pierwsza czynność pełnomocnika |
+| Dowód uiszczenia opłaty skarbowej od pełnomocnictwa | `JUR:oplaty-komornicze-skarbowe-notarialne` | gdy pełnomocnictwo podlega opłacie |
+
+**Zgłoszenie pełnomocnika i pierwsze pismo strony pozwanej / uczestnika:** brzmienie nie zawęża „pierwszego pisma
+w sprawie” do pisma wszczynającego, więc postępuj zachowawczo: podaj wszystkie elementy § 2 dotyczące reprezentowanej
+strony i jej pełnomocnika, oprócz sygnatury (§ 2¹). Brak elementu = ryzyko wezwania do uzupełnienia (art. 130 – sprawdź w ELI).
+
+**Układ graficzny (zwyczaj sądów):** miejscowość i data – prawy górny róg; sąd z wydziałem i adresem – po prawej;
+pod nim blok stron: rola procesowa wytłuszczona („Powód:”, „Pozwany:”), pod każdą stroną adres i identyfikator,
+pod reprezentowaną stroną „reprezentowany przez:” z pełnomocnikiem i adresem kancelarii; wartość przedmiotu sporu,
+gdy dotyczy; „Sygn. akt” wytłuszczona; tytuł wersalikami, wyśrodkowany. Nie myl stron: rolę bierz z akt
+(pozew, wezwanie, zarządzenie), nie z opisu użytkownika.
+
 ## 3. Minimalna mapa podstaw formalnych
 
 | Tryb | Podstawowe przepisy do sprawdzenia |
