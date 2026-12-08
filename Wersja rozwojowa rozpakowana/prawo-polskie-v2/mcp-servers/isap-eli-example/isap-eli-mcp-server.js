@@ -155,7 +155,23 @@ export function normalizujOdpowiedzELI(rawItems, queryLabel, aktualnyTj = null) 
 // na 15 s i odpowiedzieć 503 (pomiar 2026-12-03: 3 takie zawieszenia w jednym isap_tekst = 47 s z 50 s
 // budżetu). Krótsza próba = szybsze ponowienie (wzorzec numikel/law-scrapper-mcp: ponowienia w budżecie czasu).
 const ELI_PROBA_MS = Math.max(2000, Number(process.env.LEX_ELI_PROBA_MS) || 8000);
+// Metryka aktu (DU|MP/rok/poz) jest w jednym isap_tekst czytana do ~45 razy (5 kandydatów t.j., do 40 aktów
+// zmieniających, akt bazowy), a w serii przepisów z tego samego aktu za każdym razem od nowa. Pamięć 10 min
+// (jak /references): ta sama obietnica dla równoległych zapytań, błąd nie zostaje w pamięci.
+const pamiecMetryki = new Map();
 async function eliGet(sciezka) {
+  if (/^(DU|MP)\/\d{4}\/\d+$/.test(sciezka)) {
+    const hit = pamiecMetryki.get(sciezka);
+    if (hit && Date.now() - hit.czas < 600_000) return hit.dane;
+    const dane = eliGetSiec(sciezka);
+    pamiecMetryki.set(sciezka, { dane, czas: Date.now() });
+    dane.catch(() => { if (pamiecMetryki.get(sciezka)?.dane === dane) pamiecMetryki.delete(sciezka); });
+    if (pamiecMetryki.size > 500) pamiecMetryki.delete(pamiecMetryki.keys().next().value);
+    return dane;
+  }
+  return eliGetSiec(sciezka);
+}
+async function eliGetSiec(sciezka) {
   let ostatni;
   for (let proba = 1; proba <= 3; proba++) {
     try {
