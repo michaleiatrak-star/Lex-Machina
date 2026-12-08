@@ -1,6 +1,6 @@
 ---
 name: prawo-polskie-v2
-version: "6.139"
+version: "6.140"
 type: domain-router
 status: production
 compatibility: "live_web_lookup, cross_skill_file_read"
@@ -10,7 +10,8 @@ dependencies:
     - shared
   # 2026-09-27e: jawna zależność (każdy skill systemu korzysta z `shared`); pole czytane przy imporcie z marketplace
 changelog: |
-  Wersja bieżąca: 6.139 (2026-12-08): #180: zrodlo_zastepcze przy eli.gov.pl, komunikat blokady bez obietnicy okna poza aplikacja, na_dzien: nowele ogloszone do dnia (data calej ustawy tylko oznaczona), AMBIGUOUS zamiast falszywego NOT_FOUND
+  Wersja bieżąca: 6.140 (2026-12-08): isap_tekst: brzmienie i wejscie w zycie przepisu z ogloszonej noweli po t.j. (przepis koncowy z wyjatkami), wzor Leksio; jawne 'zadna nowela nie zmienia art.'
+  6.139 (2026-12-08): #180: zrodlo_zastepcze przy eli.gov.pl, komunikat blokady bez obietnicy okna poza aplikacja, na_dzien: nowele ogloszone do dnia (data calej ustawy tylko oznaczona), AMBIGUOUS zamiast falszywego NOT_FOUND
   6.138 (2026-12-08): ELI: zapasowy host eli.gov.pl/api przy odmowie zapory api.sejm.gov.pl (isap_lookup, isap_tekst, eli_art_extract.py)
   6.137 (2026-12-08): J9a kod tworzony z AI jako osobny moduł pakietu PL (test wkładu w 3 krokach, klauzule § A–H z wariantami, tabela negocjacyjna, status źródeł) i słownik pojęć umownych JUR:umowy-slownik-pojec (14 haseł) — adaptacja commercial-legal-pl (Apache 2.0); IC.3 art. 385⁵ KC wg brzmienia z ELI (przesłanki, CEIDG, § 1¹ oświadczenie; bez „triggera mikroprzedsiębiorcy”); triage i generator wpięte (Leksio/ELI, EUR-Lex, SN, EUREKA 2026-12-08)
   6.136 (2026-12-08): isap_tekst: indeks górny jak w druku t.j. („§ 1[1].”, „Art. 479[45].”), bez spacji z odczytu wierszy PDF (odpowiednik legal-cite-pl #16 pkt 2)
@@ -23,7 +24,6 @@ changelog: |
   6.129 (2026-12-02): Konektory: Centralny Rejestr Umów JSFP (umowy_szukaj, umowy_pobierz; kontrakt API za jamarpl21/prawo-pl-eli; JURYSDYKCJA konektory-serwery + umowy); EUR-Lex: pobieranie z Cellar przez HTTPS (także przekierowania 303), Accept z text/html dla starszych aktów, najnowsza konsolidacja z datą nie późniejszą niż dziś (pomiar CRR 2026-12-02); README NBP i SUDOP scalone z mcp-servers/README.md (limit plików).
   6.128 (2026-12-02): UMFW: nowy t.j. Dz.U. 2026 poz. 1557 (obejmuje 2025/1535 i 2026/516; ELI 2026-12-02)
   6.127 (2026-12-02): Akty spoza map, plan P1: 36 przepisów wprowadzających (przepisy intertemporalne) w modułach zbiorczych DR-01..DR-13
-  6.126 (2026-12-02): Akty spoza map, plan P1: 27 ustaw z ELI — moduły, MAPA-AKTOW, MAPA-POKRYCIA, ROUTING-MAP, mapa_dzu, KATALOG-TJ
 ---
 
 > **Universal runtime:** przed wykonaniem zastosuj kanoniczny `shared/UNIVERSAL-RUNTIME-ADAPTER.md` z osobnego skilla `shared`. Lokalna sekcja adaptera poniżej jedynie go doprecyzowuje.

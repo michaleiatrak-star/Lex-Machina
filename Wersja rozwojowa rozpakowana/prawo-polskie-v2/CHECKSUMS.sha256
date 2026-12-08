@@ -1,7 +1,7 @@
 402911049ba5f6ae1f1f27fa4a1f5af0fef70752cb02527ebdce251d0d4ef813  ./JURYSDYKCJA.md
 f1cdf3365cc65a0884824ee41adb40058b6541d2073a03b2d7b6978e1d62d5f9  ./PORTABILITY-MANIFEST.md
 0b589a5fe692d0974d7ee62b1f31dcd875642f6cae25c482a5cb07d53a6ff109  ./ROUTING-MAP.md
-b67b94423c5b26ac34a8f553dbbdbc5becbd26d69d408096b461583e50f4a475  ./SKILL.md
+6f9e9cddb44c2466778fe2f9273d181723a71c8ea61ad56663c8c5a2fcd12c19  ./SKILL.md
 9534a6fc6d1ced5da09bf3de3cd8763e08a0cbe70a3b41813ce56de9f74c9015  ./agents/openai.yaml
 51a6923974188748638a424aa59b42b6afad2d910f910a1d43bb13ee10f3ce26  ./assets/icon.svg
 c07fe8367fe79ca5c5e2b5338523373f221a16a7a6f88eea95cda4bd7a825653  ./krajowe/analiza-sadowa-v6/references/koszty-terminy.md
@@ -121,7 +121,7 @@ c2c61b340f90522e08100a71e4ac5d74a46c8a5bf708730e0802ff7fcaf25393  ./mcp-servers/
 55dbd937ab8ed74d02b95ac874a4a79cf6f7551485302f7fad85617634585a1a  ./mcp-servers/ceidg-example/fixtures/firmy_nip_aktywny.json
 74b6c9bda725bbfbc3926510d234bb5cbfde501267ec28bd7d804c4a00823dab  ./mcp-servers/ceidg-example/test_normalizacja.mjs
 ad8df07cc7234d88ebdfd7eefa0a2ea8acf405c492683d783078c2fbe7cd1ad2  ./mcp-servers/dist/NOTICE-THIRD-PARTY.txt
-97c00a26129966c10d20aa540257358f12141a68a71f4cb5fd224ac4e23919a8  ./mcp-servers/dist/lex-mcp.mjs
+6977ccc49e550e8f0700a220e20994ce9e6c0e2c20fd6e3646f9f530bbdb2581  ./mcp-servers/dist/lex-mcp.mjs
 8e9dd563a6e5463c303006e00e79d5d80905e7e138864be9bf7068dab2847645  ./mcp-servers/dzu-example/dzu-mcp-server.js
 a7b14f3c4ecb0e77ce4f8760e58363029a8168dc38a311611cc7def15817c7ec  ./mcp-servers/dzu-example/test_normalizacja.mjs
 cdc5ee84a2eb1094bcf586e200394d306b70661202cee472eee1fe0fe9624edf  ./mcp-servers/etpcz-example/etpcz-mcp-server.js
@@ -139,8 +139,8 @@ d9a5d9004263de7cfc02782632595e62c81cf53e8dd38e9818f03e343fd49d52  ./mcp-servers/
 e074db24903d721936849d4dfa88f6e7a507e2a74410245750fcd1d2aa2c771f  ./mcp-servers/instaluj_serwery_mcp.py
 f609dfd6116d77ff33be99218d2e1cfec498b72b3a15f1908b60c5ec7cfd18d9  ./mcp-servers/isap-eli-example/README.md
 4f8162b883a271b812a8cf6df76269325668c971b628e83e29d522d01d474bbf  ./mcp-servers/isap-eli-example/fixtures.json
-7deb1a0691062d882b0f223320b436c0c60bdddd1d50fb7ebb46e9cabd95f130  ./mcp-servers/isap-eli-example/isap-eli-mcp-server.js
-02db6f0465ca0fe53f172eb1c36e483cf66bd78c2bcf00f1353cad96007e793b  ./mcp-servers/isap-eli-example/test_normalizacja.mjs
+f454e1e0248fd9f8ac7b315ac3d62f8e21afa0248838ceb134b5cd4e602fc49f  ./mcp-servers/isap-eli-example/isap-eli-mcp-server.js
+490cb2d9d30a59c7a19002f886d45da7b3e0048f3423e521150f917609efa595  ./mcp-servers/isap-eli-example/test_normalizacja.mjs
 9debc648200f3819ee1f4853c903eadfe7db2e020a0355a2244517b9303e30f6  ./mcp-servers/kio-example/README.md
 9aeee7dfba7ddef5aabd7039fb7043fc27ff94149afcef632bb35b69eb18b42b  ./mcp-servers/kio-example/fixtures/uzp.json
 0f9bd865314177ea3d850954c6e6f4e0b3e7325f80adc8264b81c07ff1992608  ./mcp-servers/kio-example/kio-mcp-server.js
@@ -190,5 +190,5 @@ c9d70ace6be81d7e00a58148b35313866abd1fa8c6f560b67bbb15d9702987ab  ./mcp-servers/
 d549d87b0e5b34f6b9aa47ada14ce186bf3c255b54618ab890c3b5fa6f728182  ./mcp-servers/wspolne/sesja-przegladarki.mjs
 654bc0d3a41a20f855d7dbc9f78b163b9aa68ef0e8f9fb8cb54f717d288f9f64  ./mcp-servers/wspolne/test_siec.mjs
 7e3d6c1b6276af819972fc937925e31858f9cc928adbdc891b23dfa3ea622061  ./mcp-servers/zbuduj_pakiet.py
-3e8861d212cec6f9670c3a4db1c21f6a67446d60c0ec929b34a5a37e8ec6a92b  ./references/CHANGELOG.md
+38861a5a44bc104c0fb39fef0b7e2d9d32824689f4538fa51b67d8b6484f5215  ./references/CHANGELOG.md
 68b8052c1361e3a07733ee1fd2ad97e9169620b287e603c50b217ba4ffb57c48  ./references/HISTORIA-ZMIAN-PLIKOW.md

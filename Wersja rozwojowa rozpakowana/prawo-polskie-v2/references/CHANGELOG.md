@@ -1,5 +1,6 @@
 # CHANGELOG — prawo-polskie-v2
 
+- 6.140 (2026-12-08): isap_tekst: brzmienie i wejscie w zycie przepisu z ogloszonej noweli po t.j. (przepis koncowy z wyjatkami), wzor Leksio; jawne 'zadna nowela nie zmienia art.'
 - 6.139 (2026-12-08): #180: zrodlo_zastepcze przy eli.gov.pl, komunikat blokady bez obietnicy okna poza aplikacja, na_dzien: nowele ogloszone do dnia (data calej ustawy tylko oznaczona), AMBIGUOUS zamiast falszywego NOT_FOUND
 - 6.138 (2026-12-08): ELI: zapasowy host eli.gov.pl/api przy odmowie zapory api.sejm.gov.pl (isap_lookup, isap_tekst, eli_art_extract.py)
 - 6.137 (2026-12-08): J9a kod tworzony z AI jako osobny moduł pakietu PL (test wkładu w 3 krokach, klauzule § A–H z wariantami, tabela negocjacyjna, status źródeł) i słownik pojęć umownych JUR:umowy-slownik-pojec (14 haseł) — adaptacja commercial-legal-pl (Apache 2.0); IC.3 art. 385⁵ KC wg brzmienia z ELI (przesłanki, CEIDG, § 1¹ oświadczenie; bez „triggera mikroprzedsiębiorcy”); triage i generator wpięte (Leksio/ELI, EUR-Lex, SN, EUREKA 2026-12-08)

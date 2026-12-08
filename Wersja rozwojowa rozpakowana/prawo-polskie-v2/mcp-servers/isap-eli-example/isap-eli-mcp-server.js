@@ -522,6 +522,83 @@ export async function tekstZPdf(dane) {
     strony_bez_tekstu: bezTekstu, liczba_stron: surowe.length };
 }
 
+// ── Brzmienie i wejście w życie pojedynczego przepisu z ogłoszonej nowelizacji (wzór: Leksio
+// get_act_wording, porównanie 2026-12-08; zgł. #180 pkt 5). Metryka ELI podaje datę CAŁEJ ustawy;
+// przepis końcowy noweli bywa wyjątkowy: Dz.U. 2019 poz. 870 art. 5 „Ustawa wchodzi w życie z dniem
+// 1 stycznia 2020 r., z wyjątkiem art. 2, który wchodzi w życie po upływie 14 dni od dnia ogłoszenia”
+// → art. 306a KK od 2019-05-25. Liczymy tylko formuły jednoznaczne; reszta = „do_sprawdzenia” z cytatem.
+const dzienISO = (d) => d.toISOString().slice(0, 10);
+function plusDni(iso, n) { const d = new Date(`${iso}T00:00:00Z`); d.setUTCDate(d.getUTCDate() + n); return dzienISO(d); }
+function plusMiesiecy(iso, n) {
+  const [r, m, d] = iso.split("-").map(Number);
+  const cel = new Date(Date.UTC(r, m - 1 + n, 1));
+  const ost = new Date(Date.UTC(cel.getUTCFullYear(), cel.getUTCMonth() + 1, 0)).getUTCDate();
+  cel.setUTCDate(Math.min(d, ost));
+  return dzienISO(cel);
+}
+/** Data wejścia z formuły („po upływie 14 dni od dnia ogłoszenia”, „z dniem 1 stycznia 2020 r.”) albo null. */
+export function dataZFormuly(formula, ogloszono) {
+  const f = String(formula).replace(/\s+/g, " ");
+  let m;
+  if ((m = f.match(/z dniem (\d{1,2} [a-ząćęłńóśźż]+ \d{4})/i)) && dataIso(m[1])) return dataIso(m[1]);
+  if (!ogloszono) return null;
+  if (/z dniem następującym po dniu ogłoszenia/i.test(f)) return plusDni(ogloszono, 1);
+  if (/z dniem ogłoszenia/i.test(f)) return ogloszono;
+  if ((m = f.match(/po upływie (\d+) dni od dnia ogłoszenia/i))) return plusDni(ogloszono, Number(m[1]) + 1);
+  if ((m = f.match(/po upływie (\d+|jednego|dwóch|trzech|sześciu) (miesiąca|miesięcy) od dnia ogłoszenia/i))) {
+    const n = { jednego: 1, dwóch: 2, trzech: 3, sześciu: 6 }[m[1]] ?? Number(m[1]);
+    return plusDni(plusMiesiecy(ogloszono, n), 1);
+  }
+  return null;
+}
+/** Rdzeń tytułu aktu zmienianego do rozpoznania go w noweli: „Kodeks karny”, „o podatku od towarów i usług”. */
+export function rdzenTytulu(tytul) {
+  return String(tytul ?? "").replace(/^\s*(?:Ustawa|Rozporządzenie[^-–]*?)\s+z dnia\s+\d{1,2}\s+\p{L}+\s+\d{4}\s*r\.\s*[-–]?\s*/u, "")
+    .replace(/[.\s]+$/u, "").replace(/\s+/g, " ").trim();
+}
+const bezOdstepow = (x) => String(x).toLocaleLowerCase("pl").replace(/[\s­–-]+/g, "");
+/**
+ * Z tekstu ogłoszonej noweli: który jej artykuł zmienia art. `numer` aktu o tytule `tytul`, kiedy ten
+ * artykuł noweli wchodzi w życie i (gdy przytoczony w całości) jakie brzmienie nadaje. null = nowela
+ * tego artykułu tego aktu nie zmienia. Nagłówki noweli = kolejne „Art. 1.”, „Art. 2.” …, więc artykuły
+ * przytoczone w cudzysłowie nie są brane za artykuły noweli.
+ */
+export function zmianaArtykuluZNoweli(tekst, numer, ogloszono, tytul = "") {
+  const t = String(tekst ?? "").replace(/\r/g, "");
+  const n = String(numer).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  const naglowki = [];
+  for (const h of t.matchAll(/(?:^|\n)[ \t]*Art\.\s*(\d+)\.\s/g)) {
+    if (Number(h[1]) === naglowki.length + 1) naglowki.push({ nr: h[1], od: h.index });
+  }
+  const rdzen = bezOdstepow(rdzenTytulu(tytul));
+  let artNoweli = null, cialo = "";
+  for (const [i, h] of naglowki.entries()) {
+    const c = t.slice(h.od, naglowki[i + 1]?.od ?? t.length);
+    if (!new RegExp(`art\\.\\s*${n}(?![0-9a-z])`, "i").test(c)) continue;
+    if (rdzen && !bezOdstepow(c.slice(0, 600)).includes(rdzen)) continue;
+    artNoweli = h.nr; cialo = c; break;
+  }
+  if (!artNoweli) return null;
+  const pelne = new RegExp(`„\\s*Art\\.\\s*${n}\\.\\s([\\s\\S]*?)”\\s*(?:;|\\.|,|\\n|$)`, "i").exec(cialo);
+  const brzmienie = pelne ? `Art. ${numer}. ${pelne[1].replace(/\s+/g, " ").trim()}` : null;
+  // Przepis końcowy: ostatnie zdanie „… wchodzi w życie …” w noweli.
+  const klauzule = [...t.matchAll(/(?:Ustawa|Rozporządzenie) wchodzi w życie[\s\S]*?(?=\n\s*(?:Art\.\s*\d|Prezydent|Marszałek|Prezes Rady|Minister|$))/g)];
+  const klauzula = klauzule.length ? klauzule[klauzule.length - 1][0].replace(/\s+/g, " ").trim() : null;
+  let data = null;
+  let pewnosc = "do_sprawdzenia";
+  if (klauzula) {
+    const [ogolna, ...wyjatki] = klauzula.split(/,?\s*z wyjątkiem\s*/i);
+    const pozycje = wyjatki.join(" ").split(/;\s*|\s(?=\d+\)\s)/).filter(Boolean);
+    const wymienia = (p) => new RegExp(`art\\.\\s*${artNoweli}(?![0-9a-z])`, "i").test(p);
+    const dotyczy = pozycje.filter(wymienia);
+    const zakresowe = dotyczy.some((p) => new RegExp(`art\\.\\s*${artNoweli}\\s+(?:pkt|ust|lit|w zakresie)`, "i").test(p));
+    if (dotyczy.length === 1 && !zakresowe) data = dataZFormuly(dotyczy[0], ogloszono);
+    else if (!dotyczy.length) data = dataZFormuly(ogolna, ogloszono);
+    if (data && brzmienie) pewnosc = "wyliczona";
+  }
+  return { artykul_noweli: artNoweli, wejscie_w_zycie: data, pewnosc, przepis_koncowy: klauzula ? klauzula.slice(0, 600) : null, brzmienie_nadane: brzmienie };
+}
+
 async function tekstPdf(eli, url = null) {
   if (pamiecTekstu.has(eli)) return pamiecTekstu.get(eli);
   const resp = await eliFetch(url ?? `${ELI_BASE_URL}/${eli}/text.pdf`, 90000);
@@ -598,6 +675,30 @@ async function zmianyPoTj(eliBazowy, tj, doDnia = null) {
   return po.slice(0, 40).map((a, i) => ({ eli: a.ELI ?? `${a.publisher ?? "DU"}/${a.year}/${a.pos}`, tytul: a.title ?? meta[i]?.title ?? null,
     ogloszono: ogloszenie(a), wejscie_w_zycie: meta[i]?.entryIntoForce ?? null }))
     .sort((x, y) => String(x.ogloszono).localeCompare(String(y.ogloszono)) || x.eli.localeCompare(y.eli));
+}
+
+// Nowele ogłoszone po t.j. (do dnia z pytania) czytane wprost: czy zmieniają artykuł, od kiedy i jak.
+const NOWELE_MAX = 6;
+async function artykulWNowelach(zmiany, artykul, tytul) {
+  const lista = (zmiany ?? []).slice(0, NOWELE_MAX);
+  const trafienia = await Promise.all(lista.map(async (z) => {
+    try {
+      const t = await tekstPdf(z.eli);
+      const w = zmianaArtykuluZNoweli(t.tekst, artykul, z.ogloszono, tytul);
+      return w ? { eli: z.eli, ogloszono: z.ogloszono, ...w } : null;
+    } catch (e) { return { eli: z.eli, ogloszono: z.ogloszono, blad: String(e?.message ?? e).slice(0, 160) }; }
+  }));
+  return { trafienia: trafienia.filter(Boolean), sprawdzone: lista.length, wszystkie: (zmiany ?? []).length };
+}
+/** Najpóźniejsza zmiana artykułu obowiązująca w dniu `dzien`, gdy da się ją ustalić bez zgadywania. */
+export function brzmienieZNowel(trafienia, dzien) {
+  const bledy = trafienia.filter((x) => x.blad);
+  const niepewne = trafienia.filter((x) => !x.blad && (x.pewnosc !== "wyliczona" || !x.wejscie_w_zycie));
+  const obowiazujace = trafienia.filter((x) => x.pewnosc === "wyliczona" && x.wejscie_w_zycie <= dzien)
+    .sort((a, b) => a.wejscie_w_zycie.localeCompare(b.wejscie_w_zycie));
+  const przyszle = trafienia.filter((x) => x.pewnosc === "wyliczona" && x.wejscie_w_zycie > dzien);
+  const ostatnia = obowiazujace[obowiazujace.length - 1] ?? null;
+  return { ostatnia: bledy.length || niepewne.length ? null : ostatnia, obowiazujace, przyszle, niepewne, bledy };
 }
 
 registerTool("isap_tekst", {
@@ -693,14 +794,42 @@ registerTool("isap_tekst", {
         result.na_dzien = na_dzien;
       }
       const art = artykulObowiazujacy(obw, normalizujNumerArt(artykul), dzien);
+      // Wzór Leksio (brzmienie na dzień dla jednostki): nowele po t.j. czytane wprost z tekstu ogłoszonego.
+      const nowele = result.zmiany_po_tj?.length ? await artykulWNowelach(result.zmiany_po_tj, artykul, meta.title) : null;
+      const zNowel = nowele ? brzmienieZNowel(nowele.trafienia, dzien) : null;
+      if (nowele?.trafienia.length) result.zmiany_artykulu = nowele.trafienia;
+      if (zNowel?.ostatnia?.brzmienie_nadane && (!art || art.tresc)) {
+        const z = zNowel.ostatnia;
+        result.artykul = normalizujNumerArt(artykul);
+        if (art?.tresc) result.brzmienie_w_tj = art.tresc;
+        result.tresc = z.brzmienie_nadane;
+        result.wersja_tekstu = "nowela_ogloszona";
+        result.zrodlo_brzmienia = { eli: z.eli, artykul_noweli: z.artykul_noweli, ogloszono: z.ogloszono, wejscie_w_zycie: z.wejscie_w_zycie, przepis_koncowy: z.przepis_koncowy };
+        uw.push(`⚠️ Brzmienie z ogłoszonej noweli ${z.eli} (art. ${z.artykul_noweli}), w życie ${z.wejscie_w_zycie} wg jej przepisu końcowego — nie z t.j. ${zrodlo.identyfikator}.`);
+        if (zNowel.przyszle.length) uw.push(`⚠️ Późniejsze zmiany tego artykułu wchodzą po ${dzien}: ${zNowel.przyszle.map((x) => `${x.eli} od ${x.wejscie_w_zycie}`).join(", ")}.`);
+        uw.push("Tekst urzędowy integralny — nie parafrazuj; indeksy górne w zapisie Art. N[k].");
+        return tekstOdp({ status: "FOUND", ...baza, result, uwaga: uw.join(" "), retrieved_at: new Date().toISOString(), confidence: pewnosc });
+      }
+      const wszystkieSprawdzone = nowele && nowele.sprawdzone === nowele.wszystkie && !zNowel.bledy.length;
       if (!art) return tekstOdp(pewnosc === "partial"
         ? { status: "OUT_OF_SCOPE", ...baza, result, powod: `Brak „Art. ${normalizujNumerArt(artykul)}.” w odczytanym tekście, ale strony ${pdf.strony_bez_tekstu.join(", ")} nie mają warstwy tekstowej — sprawdź PDF.` }
-        : result.zmiany_po_tj?.length
+        : zNowel?.przyszle.length && !zNowel.obowiazujace.length && !zNowel.niepewne.length
+          ? { status: "OUT_OF_SCOPE", ...baza, result: { ...result, jeszcze_nie_obowiazuje: true, wchodzi_w_zycie: zNowel.przyszle[0].wejscie_w_zycie },
+              powod: `Art. ${normalizujNumerArt(artykul)} dodaje ${zNowel.przyszle[0].eli} (art. ${zNowel.przyszle[0].artykul_noweli}) z dniem ${zNowel.przyszle[0].wejscie_w_zycie}: na ${dzien} jeszcze nie obowiązuje.` }
+        : result.zmiany_po_tj?.length && !(wszystkieSprawdzone && !nowele.trafienia.length)
           // Artykuł mógł dodać akt zmieniający spoza t.j.: brak w t.j. nie jest dowodem braku przepisu.
           ? { status: "AMBIGUOUS", ...baza, result, uwaga: `Brak „Art. ${normalizujNumerArt(artykul)}.” w ${zrodlo.identyfikator}, ale po tym t.j. ` +
-              `ogłoszono akty zmieniające (${result.zmiany_po_tj.map((z) => z.eli).join(", ")}): przepis mógł zostać dodany. ` +
-              "Sprawdź je (isap_tekst z ich eli, `szukaj`) i przepis o wejściu w życie." }
-          : { status: "NOT_FOUND", ...baza, result, uwaga: `Brak „Art. ${normalizujNumerArt(artykul)}.” w tekście ${zrodlo.identyfikator}.` });
+              `ogłoszono akty zmieniające (${result.zmiany_po_tj.map((z) => z.eli).join(", ")}) i nie ustalono bez zgadywania, czy go dodały ` +
+              `(sprawdzone ${nowele?.sprawdzone ?? 0} z ${result.zmiany_po_tj.length}; zmiany_artykulu). Sprawdź je (isap_tekst z ich eli, \`szukaj\`).` }
+          : { status: "NOT_FOUND", ...baza, result, uwaga: `Brak „Art. ${normalizujNumerArt(artykul)}.” w tekście ${zrodlo.identyfikator}` +
+              (nowele ? ` ani w ${nowele.sprawdzone} aktach zmieniających ogłoszonych po nim.` : ".") });
+      if (wszystkieSprawdzone && !nowele.trafienia.length) {
+        // Każda nowela po t.j. przeczytana i żadna nie wymienia artykułu tego aktu: ogólne ostrzeżenie zbędne.
+        for (let i = uw.length - 1; i >= 0; i--) if (/akt\(y\) zmieniające/.test(uw[i])) uw.splice(i, 1);
+        uw.push(`Sprawdzono ${nowele.sprawdzone} akt(y) zmieniające ogłoszone po t.j. (${result.zmiany_po_tj.map((z) => z.eli).join(", ")}): żaden nie zmienia art. ${normalizujNumerArt(artykul)}.`);
+      }
+      if (zNowel && (zNowel.niepewne.length || zNowel.bledy.length || zNowel.obowiazujace.length))
+        uw.push(`⚠️ Artykuł zmieniany w nowelach po t.j. (zmiany_artykulu); nie ustalono bez zgadywania brzmienia na ${dzien} — sprawdź je.`);
       result.artykul = normalizujNumerArt(artykul); result.tresc = art.tresc;
       // Artykuł dodany z datą późniejszą (KPK art. 100a od 1.10.2029): cała treść w brzmieniach przyszłych.
       if (!art.tresc && art.brzmienia_przyszle?.length) {
