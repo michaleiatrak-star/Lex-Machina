@@ -1,6 +1,6 @@
 ---
 name: prawo-polskie-v2
-version: "6.134"
+version: "6.135"
 type: domain-router
 status: production
 compatibility: "live_web_lookup, cross_skill_file_read"
@@ -10,7 +10,8 @@ dependencies:
     - shared
   # 2026-09-27e: jawna zależność (każdy skill systemu korzysta z `shared`); pole czytane przy imporcie z marketplace
 changelog: |
-  Wersja bieżąca: 6.134 (2026-12-08): isap_tekst: pamięć metryk aktów ELI 10 min (do ~45 zapytań na przepis); seria 40 przepisów KC 39 s → 8 s, wyniki identyczne
+  Wersja bieżąca: 6.135 (2026-12-08): isap_tekst: wierność brzmienia t.j. (przypisy „Wejdzie w życie”, łączniki złożeń, pisownia „nie” 2026; zgł. #176)
+  6.134 (2026-12-08): isap_tekst: pamięć metryk aktów ELI 10 min (do ~45 zapytań na przepis); seria 40 przepisów KC 39 s → 8 s, wyniki identyczne
   6.133 (2026-12-08): Zgł. #172 pkt 3/4/6/7/8/11: nagłówek „Stan prawny na dzień” w modułach DR (T45 D); WT 2002→2026 tabela odpowiedników (DU/2026/1579); konektory lex-dzu (dzienniki wojewódzkie) i lex-bzp (BZP); moduły BHP-oświetlenie-monitory (t.j. 2003/1650, 2025/58, 2026/927) i termomodernizacja-CEEB (t.j. 2026/920); lista domen w README (ELI 2026-12-08)
   6.132 (2026-12-08): Zgł. #169-#171: DR-08 pracownicy samorządowi (art. 2, 4, 24, 25, 30, 43, 54 UPS; art. 24h USG, 25c USP, 27c USW; rozp. 2026/246 od 17.03.2026); WT 2026 Dz.U. 2026 poz. 1579 (§ 394-395, nowa numeracja) w DR-09, DR-13, ROUTING-MAP, KATALOG-TJ; art. 126 KPC: macierz FORMAL-CHECK § 2a, SPP zgłoszenie pełnomocnika, blok stron w M4; J9a kod tworzony z AI (ELI/EUR-Lex 2026-12-08)
   6.131 (2026-12-03): Zgł. #168 (błędy merytoryczne 2.0.0, 41 pozycji) zweryfikowane w ELI/EUR-Lex i poprawione: Pzp (art. 140/144, 209/301, 189/297, brak art. 131a — art. 7 pkt 36, art. 108/109, 226 pkt 19, 458, 222, 163, 552, ust. zamiast §, 613, 620-621, 462/464, 449-453, prekluzja KIO od 13.03.2026), fundusze UE (kasacja 14 dni art. 74 UZRFE, de minimis rolnictwo 50 000 EUR 1408/2013), PPP/koncesja t.j., skarga na uchwałę JST bez wezwania (art. 53 § 2a, 54 § 1 PPSA, art. 94 USG), konsul/MSZ art. 52 § 3 zd. 2, UDIP odwołanie, e-Doręczenia art. 155, RODO zawsze SO, KPC próg 100 000 zł, zarzuty miesiąc, ZUS miesiąc, opłata od apelacji, klauzula 50 zł, ryczałt, BIG, interpretacja 30 dni, odsetki maksymalne, NIK art. 62, KSC 2026/20+252 (24 h/72 h/miesiąc); EUR-Lex: tekst pierwotny przy 404 konsolidacji
@@ -23,7 +24,6 @@ changelog: |
   6.124 (2026-12-01): Nowe teksty jednolite z ELI: ustawa o emeryturach i rentach z FUS Dz.U. 2026 poz. 1533 (stan prawny 27.10.2026, obejmuje 2026/26 i 2026/425; przepisy 2026/26 od 1.01.2027 jako brzmienie przyszłe) i ustawa o stanie wojennym Dz.U. 2026 poz. 1543 (stan prawny 16.11.2026, obejmuje 2026/252)
   6.123 (2026-12-01): Tekst aktów: łącznik powtórzony na początku wiersza (wodno-/-błotnych) i łącznik rozdzielony w wierszu (wodno- błotnych) sklejane w złożenie; test 47 zapytań, przypadek E03
   6.122 (2026-12-01): Windows: ścieżki z / (relpath), odczyt i zapis plików w UTF-8, pdftotext na zamkniętym pliku tymczasowym z -enc UTF-8, ścieżki macOS/Linux posix w wyborze przeglądarki, test KIO bez wyjątku przy awarii źródła; audyt: aliasy DU/2026/1519 i DU/2023/1075 (ELI), T15 tylko wiersze tabel, T31 bez wzmianek w nawiasie i z nazwami złożonymi (zgłoszenie 2026-12)
-  6.121 (2026-12-01): Konektory: isap_tekst na_dzien sprzed aktualnego t.j. wybiera t.j. obowiązujący wtedy; isap_lookup aktu zmieniającego podaje akty zmieniane; cbosa_sprawdz_sygnature podaje prawomocność i ostrzega o niesprawdzonym uchyleniu wyroku WSA przez NSA (raport 29.11.2026)
 ---
 
 > **Universal runtime:** przed wykonaniem zastosuj kanoniczny `shared/UNIVERSAL-RUNTIME-ADAPTER.md` z osobnego skilla `shared`. Lokalna sekcja adaptera poniżej jedynie go doprecyzowuje.
