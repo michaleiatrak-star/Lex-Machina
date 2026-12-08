@@ -43,7 +43,7 @@ import { fileURLToPath } from "node:url";
 import { createHash } from "node:crypto";
 import { sygnal, owinSerwer, budzetWyczerpany } from "../wspolne/budzet.mjs";
 import {
-  articleFootnotes, articleWording, extractPageFootnotes, joinLineItems, normalizeArticleId,
+  articleFootnotes, articleWording, documentBodySize, documentWords, extractPageFootnotes, joinLineItems, normalizeArticleId,
   repairDzuPdfEncoding, splitArticles, stripPdfPageHeaders, stripTrailingHeadings,
 } from "../wspolne/akt-pdf.mjs";
 
@@ -435,16 +435,21 @@ export async function tekstZPdf(dane) {
   const pdfjs = await import("pdfjs-dist/legacy/build/pdf.mjs");
   if (!globalThis.pdfjsWorker) globalThis.pdfjsWorker = await import("pdfjs-dist/legacy/build/pdf.worker.mjs");
   const doc = await pdfjs.getDocument({ data: dane, isEvalSupported: false, disableFontFace: true, verbosity: 0 }).promise;
-  const surowe = [];
-  for (let i = 1; i <= doc.numPages; i++) {
-    const elementy = (await (await doc.getPage(i)).getTextContent()).items;
-    surowe.push(joinLineItems(elementy, true).replace(/[ \t]+/g, " ").replace(/ *\n */g, "\n").trim());
-  }
+  // Czcionka treści z całego dokumentu: strona, na której przypis jest dłuższy od treści (KP t.j.
+  // 2026/1245 s. 5), nie bierze przypisu za treść (wspolne/akt-pdf.mjs: documentBodySize).
+  const elementyStron = [];
+  for (let i = 1; i <= doc.numPages; i++) elementyStron.push((await (await doc.getPage(i)).getTextContent()).items);
+  const trescDokumentu = documentBodySize(elementyStron);
+  const surowe = elementyStron.map((elementy) =>
+    joinLineItems(elementy, true, trescDokumentu).replace(/[ \t]+/g, " ").replace(/ *\n */g, "\n").trim());
   // Strona bez warstwy tekstowej (skan bez OCR, zgł. #86) dostaje znacznik zamiast cichej luki.
   // Próg: mniej niż 3 litery — DU/1998/875 zwracał 1 znak na cały dokument.
   const bezTekstu = surowe.flatMap((t, i) => (stronaBezTekstu(t) ? [i + 1] : []));
-  const strony = naprawMacCEDokument(surowe)
-    .map((t, i) => (!stronaBezTekstu(t) ? stripPdfPageHeaders(repairDzuPdfEncoding(t.replace(PAGINA_2000_2009, ""))).trim()
+  const naprawione = naprawMacCEDokument(surowe).map((t) => repairDzuPdfEncoding(t.replace(PAGINA_2000_2009, "")));
+  // Słownik całego dokumentu rozstrzyga przeniesienia złożeń („cywilno-/prawnych”, u.r.p. art. 36²).
+  const slowa = documentWords(naprawione);
+  const strony = naprawione
+    .map((t, i) => (!stronaBezTekstu(t) ? stripPdfPageHeaders(t, slowa).trim()
       : `[strona ${i + 1}: brak warstwy tekstowej]`));
   const { pages, footnotes } = extractPageFootnotes(strony);
   return { tekst: pages.filter(Boolean).join("\n"), strony: pages, przypisy: footnotes, sha256,

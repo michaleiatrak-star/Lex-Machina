@@ -1,23 +1,33 @@
 // WYGENEROWANE z aplikacji Lex Machina (app/lex-runtime/src: pdf-text-extractor.ts, core-law-index.ts,
-// core-law-footnotes.ts, source-anchor.ts; commit 9b7543c9) — nie edytować ręcznie.
+// core-law-footnotes.ts, source-anchor.ts; commit bc5aac5) — nie edytować ręcznie.
 // Ten sam odczyt PDF t.j. co RAG aplikacji (wiersze z geometrii, przypisy, brzmienie obowiązujące).
 // Regeneracja: w aplikacji `npm run build:akt-pdf` (app/lex-runtime/scripts/akt-pdf.entry.ts).
 
-// app/lex-runtime/src/pdf-text-extractor.ts
+// src/pdf-text-extractor.ts
 var DEFAULT_PDF_MAX_BYTES = 16 * 1024 * 1024;
 var GLUE_GAP_EM = 0.12;
 var SMALL_LINE_MARK = "\u2063";
 var SMALL_LINE_RATIO = 0.93;
-function joinLineItems(items, markSmall = false) {
+function sizeWeights(items, into = /* @__PURE__ */ new Map()) {
+  for (const raw of items) {
+    const item = raw;
+    if (typeof item.str !== "string" || !Array.isArray(item.transform)) continue;
+    const size = Math.round(Math.hypot(item.transform[2] ?? 0, item.transform[3] ?? 0) * 10) / 10;
+    into.set(size, (into.get(size) ?? 0) + item.str.trim().length);
+  }
+  return into;
+}
+var heaviest = (weight) => [...weight.entries()].sort((a, b) => b[1] - a[1])[0]?.[0] ?? 0;
+function documentBodySize(pages) {
+  const weight = /* @__PURE__ */ new Map();
+  for (const items of pages) sizeWeights(items, weight);
+  return heaviest(weight);
+}
+var DOCUMENT_BODY_MIN_CHARS = 40;
+function joinLineItems(items, markSmall = false, documentBody = 0) {
   if (markSmall) {
-    const weight = /* @__PURE__ */ new Map();
-    for (const raw of items) {
-      const item = raw;
-      if (typeof item.str !== "string" || !Array.isArray(item.transform)) continue;
-      const size = Math.round(Math.hypot(item.transform[2] ?? 0, item.transform[3] ?? 0) * 10) / 10;
-      weight.set(size, (weight.get(size) ?? 0) + item.str.trim().length);
-    }
-    const body = [...weight.entries()].sort((a, b) => b[1] - a[1])[0]?.[0] ?? 0;
+    const weight = sizeWeights(items);
+    const body = documentBody > 0 && (weight.get(documentBody) ?? 0) >= DOCUMENT_BODY_MIN_CHARS ? documentBody : heaviest(weight);
     const lines = [0];
     for (const raw of items) {
       const item = raw;
@@ -69,7 +79,7 @@ function joinLineItems(items, markSmall = false) {
   return out;
 }
 
-// app/lex-runtime/src/warsaw-date.ts
+// src/warsaw-date.ts
 var WARSAW_DATE = new Intl.DateTimeFormat("sv-SE", {
   timeZone: "Europe/Warsaw",
   year: "numeric",
@@ -77,7 +87,7 @@ var WARSAW_DATE = new Intl.DateTimeFormat("sv-SE", {
   day: "2-digit"
 });
 
-// app/lex-runtime/src/legal-act-abbreviations.ts
+// src/legal-act-abbreviations.ts
 var DOTTED = [
   ["k.p.c.", "KPC"],
   ["k.p.k.", "KPK"],
@@ -146,6 +156,7 @@ var STATUTE_TITLES = [
   ["u.p.k.", "ustawy o prawach konsumenta"],
   ["u.g.n.", "ustawy o gospodarce nieruchomo\u015Bciami"],
   ["u.s.g.", "ustawy o samorz\u0105dzie gminnym"],
+  ["u.o.p.l.", "ustawy o ochronie praw lokator\xF3w"],
   ["u.o.l.", "ustawy o ochronie praw lokator\xF3w"]
 ];
 var STATUTE_TITLE_PATTERNS = STATUTE_TITLES.map(([dotted, title]) => [
@@ -153,15 +164,15 @@ var STATUTE_TITLE_PATTERNS = STATUTE_TITLES.map(([dotted, title]) => [
   `${title} (${dotted})`
 ]);
 
-// app/lex-runtime/src/verification-ledger.ts
+// src/verification-ledger.ts
 var FRESHNESS_MAX_AGE_MS = 7 * 24 * 60 * 60 * 1e3;
 
-// app/lex-runtime/src/core-law-search.ts
+// src/core-law-search.ts
 var STOPWORDS = new Set(
   "a aby albo ale bez by byc byl byla bylo czy dla do gdy gdzie i ich ile im jak jaka jakie jaki jest jestem jego jej juz ktora ktore ktory kto lub ma mam mi moge moze mozna na nad nie niz o od oraz po pod przez przy sa sie so ta tak tego tej to tu ty w we wiec z za ze zeby zgodnie art ust pkt lit par paragraf ustawa ustawy kodeks kodeksu prosze czym jesli jezeli co mnie moj moja moje".split(" ")
 );
 
-// app/lex-runtime/src/core-law-footnotes.ts
+// src/core-law-footnotes.ts
 var NOTE_START = /^(\d{1,3})\)\s+(?=\p{Lu})/u;
 var NOTE_START_SMALL = /^(\d{1,3}) ?\)\s+(?=\p{Lu})/u;
 var NOTE_VOCABULARY = /^(?:W brzmieniu|W tym brzmieniu|Zdani[ae]|Wyraz|Dodan|Uchylon|Skreślon|Ze zmian|Przez art|Zmian[ay] tekstu|Niniejsz|Oznaczenie|Utracił|Utracił[ay]|Z dniem|Stosownie|Na podstawie|Część wspólna|Wyrok|Uznan|Tracą|Obowiązuje|Wejdzie|Wchodzi|Uchylony|Uchylona|Uchylone|Utrac|Nowe brzmienie|Obecnie|Treść|Zgodnie z|Ustawa|Art\. \d)/u;
@@ -177,6 +188,11 @@ function extractPageFootnotes(pageTexts) {
     const block = lines.slice(start).map((line) => line.replaceAll(SMALL_LINE_MARK, "").trim()).filter(Boolean);
     const numbered = block.some((line) => NOTE_START_SMALL.test(line));
     if (!block.length || !numbered && open === null) return page.replaceAll(SMALL_LINE_MARK, "");
+    if (open === null && block.length * 2 > lines.filter((line) => line.trim()).length) {
+      const first = block.map((line) => NOTE_START_SMALL.exec(line)?.[1]).find((number) => number !== void 0);
+      const above = lines.slice(0, start).join("\n").replaceAll(SMALL_LINE_MARK, "");
+      if (first === void 0 || !new RegExp(`(?<![\\p{L}\\d])${first} ?\\)`, "u").test(above)) return page.replaceAll(SMALL_LINE_MARK, "");
+    }
     let current = NOTE_START_SMALL.test(block[0]) ? null : open;
     for (const line of block) {
       const number = NOTE_START_SMALL.exec(line)?.[1];
@@ -273,15 +289,17 @@ var MONTHS = {
   grudnia: 12
 };
 function futureDate(note) {
-  const match = /wejd(?:zie|ą) w życie z dniem (\d{1,2}) (\p{L}+) (\d{4}) r\./u.exec(note);
+  const match = /[Ww]ejd(?:zie|ą) w życie z dniem (\d{1,2}) (\p{L}+) (\d{4}) r\./u.exec(note);
   const month = match ? MONTHS[match[2].toLocaleLowerCase("pl")] : void 0;
   if (!match || !month) return null;
   return `${match[3]}-${String(month).padStart(2, "0")}-${match[1].padStart(2, "0")}`;
 }
+var ACT_ENTRY_CLAUSE = /któr[aey] (?:weszł[ay]|wchodzi|wchodzą|wejdzie|wejdą) w życie z dniem \d{1,2} \p{L}+ \d{4} r\./gu;
 function noteDate(note, footnotes, depth = 0) {
   const act = depth > 0 ? /któr[aey] (?:weszł[ay]|wchodzi|wchodzą|wejdzie|wejdą) w życie z dniem (\d{1,2} \p{L}+ \d{4} r\.)/u.exec(note)?.[1] : void 0;
   if (act) return futureDate(`wejdzie w \u017Cycie z dniem ${act}`);
-  const direct = futureDate(note) ?? futureDate(note.replace(/weszł[ay] w życie/u, "wejdzie w \u017Cycie"));
+  const own = depth === 0 ? futureDate(note.replace(ACT_ENTRY_CLAUSE, "")) : null;
+  const direct = own ?? futureDate(note) ?? futureDate(note.replace(/weszł[ay] w życie/u, "wejdzie w \u017Cycie"));
   if (direct || depth >= 3) return direct;
   const next = /o której mowa w odnośniku (\d{1,3})/u.exec(note)?.[1];
   return next && footnotes[next] !== void 0 ? noteDate(footnotes[next], footnotes, depth + 1) : null;
@@ -342,7 +360,8 @@ function articleWording(markedText, footnotes, today) {
     if (until) {
       const next = units.slice(index + 1).find((other) => other.level <= unit.level);
       const from = noteDate(footnotes[until] ?? "", footnotes);
-      if (!from || !next || next.note !== until) {
+      const pairs = next !== void 0 && (next.note === until || [...(lines[next.start] ?? "").matchAll(NOTE_MARKER)].some((match) => match[1] === until));
+      if (!from || !next || !pairs) {
         unresolved = true;
         return;
       }
@@ -352,7 +371,7 @@ function articleWording(markedText, footnotes, today) {
       void keep;
       return;
     }
-    if (/^Dodan[yaei]\b/u.test(note)) {
+    if (/^(?:Dodan[yaei]\b|Wejd(?:zie|ą) w życie)/u.test(note)) {
       const from = noteDate(note, footnotes);
       if (from && today < from) {
         for (let line = unit.start; line < unit.end; line += 1) drop.add(line);
@@ -390,7 +409,7 @@ function hasPendingWording(markedText, footnotes, today) {
   return wording.unresolved || wording.pending.length > 0;
 }
 
-// app/lex-runtime/src/source-anchor.ts
+// src/source-anchor.ts
 var TO_SUPERSCRIPT = ["\u2070", "\xB9", "\xB2", "\xB3", "\u2074", "\u2075", "\u2076", "\u2077", "\u2078", "\u2079"];
 function articleHeadingPattern() {
   return /(?:^|\n)\s*(?:Art\.\s*(?<num>\d+[a-z]{0,4})(?:\s*\[\s*(?<sup>\d+)\s*(?<supIn>[a-z]{0,4})\s*\]\s*(?<supAfter>[a-z]{0,4})|\s+(?<supSpaced>\d{1,3})(?<supSpacedLetters>[a-z]{0,4})(?=\s+\.))?\s*\.|Artykuł\s+(?<treaty>\d+[a-z]{0,4})\.?|Art\.\s*(?<from>\d+)\s*[–—-]\s*(?<to>\d+)\s*\.)(?=\s)/gu;
@@ -418,7 +437,7 @@ function normalizeArticleId(raw) {
   return `${marked[1]}${[...digits].map((digit) => TO_SUPERSCRIPT[Number(digit)]).join("")}${letters}`;
 }
 
-// app/lex-runtime/src/eli/eli-countries.ts
+// src/eli/eli-countries.ts
 var pad = (value) => String(value ?? "").padStart(2, "0");
 var parts = (...values) => values.filter((value) => value !== void 0 && value !== "").map((value) => encodeURIComponent(String(value))).join("/");
 var REGISTER = (country) => `https://eur-lex.europa.eu/eli-register/${country}.html`;
@@ -832,11 +851,11 @@ var ELI_COUNTRIES = [
   }
 ];
 
-// app/lex-runtime/src/eli-catalog.ts
+// src/eli-catalog.ts
 var CATALOG_REFRESH_MS = 24 * 60 * 60 * 1e3;
 var AMENDMENTS_RECHECK_MS = 7 * 24 * 60 * 60 * 1e3;
 
-// app/lex-runtime/src/core-law-index.ts
+// src/core-law-index.ts
 var CHECK_AFTER_MS = 24 * 60 * 60 * 1e3;
 var FULL_CHECK_AFTER_MS = 7 * CHECK_AFTER_MS;
 var CHANGES_FRESH_MS = 2 * CHECK_AFTER_MS;
@@ -847,24 +866,34 @@ var CORE_LAW_PDF_LIMITS = { maxBytes: 128 * 1024 * 1024, maxPages: 5e3, maxTextC
 var PDF_TIMEOUT_MS = 10 * 6e4;
 var USE_CHECK_AFTER_MS = 15 * 60 * 1e3;
 var USE_CHECK_RETRY_AFTER_MS = 5 * 60 * 1e3;
-function joinLineBreakHyphens(text) {
+function joinLineBreakHyphens(text, documentWords2) {
   text = text.replace(new RegExp(`(\\p{L}+)-[ \\t]*\\n(${SMALL_LINE_MARK}?)[ \\t]*-[ \\t]*(\\p{Ll}+)`, "gu"), "$1-$2$3").replace(/(\p{L}{3,})- (?!(?:i|oraz|lub|albo|czy|a|bądź|ani)(?!\p{L}))(\p{Ll}{3,})/gu, "$1-$2");
   const pattern = new RegExp(`(\\p{L}+)-[ \\t]*\\n(${SMALL_LINE_MARK}?)(\\p{Ll}+)`, "gu");
-  const words = new Set((text.match(/\p{L}+(?:-\p{L}+)*/gu) ?? []).map((word) => word.toLocaleLowerCase("pl")));
+  const words = /* @__PURE__ */ new Set([...wordsOf(text), ...documentWords2 ?? []]);
   return text.replace(pattern, (_whole, first, mark, second) => {
     const joined = `${first}${second}`.toLocaleLowerCase("pl");
     const compound = `${first}-${second}`.toLocaleLowerCase("pl");
-    const keepHyphen = words.has(compound) || !words.has(joined) && /o$/iu.test(first) && first.length >= 4 && /(?:ych|ego|emu|ymi|ym|ej|ą|y|a|e|i)$/u.test(second) && COMPOUND_FIRST.test(first);
+    const solidElsewhere = () => {
+      const stem = `${first}${second.slice(0, 4)}`.toLocaleLowerCase("pl");
+      for (const word of words) if (word.startsWith(stem)) return true;
+      return false;
+    };
+    const keepHyphen = words.has(compound) || !words.has(joined) && /o$/iu.test(first) && first.length >= 4 && /(?:ych|ego|emu|ymi|ym|ej|ą|y|a|e|i)$/u.test(second) && COMPOUND_FIRST.test(first) && !solidElsewhere();
     return `${first}${keepHyphen ? "-" : ""}${mark}${second}`;
   });
 }
 var COMPOUND_FIRST = /(?:wodno|społeczno|gospodarczo|prawno|naukowo|techniczno|organizacyjno|finansowo|administracyjno|ekonomiczno|kulturowo|przyrodniczo|krajobrazowo|rolno|leśno|medyczno|polsko|biało|czerwono|północno|południowo|wschodnio|zachodnio|środkowo|wojskowo|cywilno|karno|dydaktyczno|badawczo|informacyjno|edukacyjno|sanitarno|epidemiologiczno|budowlano|kanalizacyjno|wodociągowo|ciepłowniczo|energetyczno|górniczo|turystyczno|rekreacyjno|sportowo|mieszkaniowo|usługowo|handlowo|przemysłowo|produkcyjno|magazynowo|transportowo|komunikacyjno|drogowo|kolejowo|lotniczo|morsko|rzeczno|śródlądowo|morsko)$/iu;
-function stripPdfPageHeaders(text) {
+function wordsOf(text) {
+  return (text.match(/\p{L}+(?:-\p{L}+)*/gu) ?? []).map((word) => word.toLocaleLowerCase("pl"));
+}
+function documentWords(pageTexts) {
+  const words = /* @__PURE__ */ new Set();
+  for (const page of pageTexts) for (const word of wordsOf(page)) words.add(word);
+  return words;
+}
+function stripPdfPageHeaders(text, words) {
   const plain = (line) => line.replaceAll(SMALL_LINE_MARK, "");
-  return text.split("\n").filter((line) => !/^\s*©?\s*Kancelaria Sejmu\s+s\.\s*\d+\s*\/\s*\d+\s*$/iu.test(plain(line))).filter((line) => !/^\s*\d{4}-\d{2}-\d{2}\s*$/u.test(plain(line))).filter((line) => !/^\s*Dziennik Ustaw(?:\s+Nr\s*\d+)?\s*[–—-]\s*\d+\s*[–—-]\s*Poz\.\s*\d+(?:\s+www\.rcl\.gov\.pl)?\s*$/iu.test(plain(line))).filter((line) => !/^\s*www\.rcl\.gov\.pl\s*$/iu.test(plain(line))).filter((line) => !/^\s*Dziennik Ustaw(?:\s+Nr\s*\d+)?\s*[–—-]\s*\d+\s*[–—-]?\s*$/iu.test(plain(line))).filter((line) => !/^\s*Poz\.\s*\d+\s*$/iu.test(plain(line))).join("\n").replace(/[\s\S]*/u, joinLineBreakHyphens).replace(
-    /(?<!\p{L})([Nn]ie)(później|wcześniej|dłużej|dłuższ\p{L}*|krócej|krótsz\p{L}*|wyżej|wyższ\p{L}*|niżej|niższ\p{L}*|większ\p{L}*|mniejsz\p{L}*|więcej|rzadziej|częściej|dawniej|dalej|bliżej|prędzej)(?!\p{L})/gu,
-    "$1 $2"
-  ).replace(/(?<!\p{L})([Nn]ie)(mniej)(?=\s+niż(?!\p{L}))/gu, "$1 $2");
+  return text.split("\n").filter((line) => !/^\s*©?\s*Kancelaria Sejmu\s+s\.\s*\d+\s*\/\s*\d+\s*$/iu.test(plain(line))).filter((line) => !/^\s*\d{4}-\d{2}-\d{2}\s*$/u.test(plain(line))).filter((line) => !/^\s*Dziennik Ustaw(?:\s+Nr\s*\d+)?\s*[–—-]\s*\d+\s*[–—-]\s*Poz\.\s*\d+(?:\s+www\.rcl\.gov\.pl)?\s*$/iu.test(plain(line))).filter((line) => !/^\s*www\.rcl\.gov\.pl\s*$/iu.test(plain(line))).filter((line) => !/^\s*Dziennik Ustaw(?:\s+Nr\s*\d+)?\s*[–—-]\s*\d+\s*[–—-]?\s*$/iu.test(plain(line))).filter((line) => !/^\s*Poz\.\s*\d+\s*$/iu.test(plain(line))).join("\n").replace(/[\s\S]*/u, (whole) => joinLineBreakHyphens(whole, words));
 }
 var DZU_FONT_MAP = {
   "\xE0": "\u0105",
@@ -953,6 +982,8 @@ export {
   articleFootnotes,
   articleWording,
   checkArticleExtraction,
+  documentBodySize,
+  documentWords,
   extractPageFootnotes,
   hasPendingWording,
   joinLineItems,
