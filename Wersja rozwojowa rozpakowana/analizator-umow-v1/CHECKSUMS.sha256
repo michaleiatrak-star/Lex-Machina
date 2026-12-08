@@ -1,6 +1,6 @@
 bcce727d66ed7a4b4925f6846448a3ac0189a2517bb82f7a0e676dbd9ed652e5  ./NOTICE
 532165db1bcdc6a9634490d21847bb93a4f1596436b397287344d820e5beeec1  ./PORTABILITY-MANIFEST.md
-7b20093181ae17a5ce6177a6551dad0a75607bac458919ba8a301c7b55f70c52  ./SKILL.md
+4a0efb386a4c03b61a6bb852d4d07475f2935382e01703cef1b5626952d8a4c8  ./SKILL.md
 a8894e5463f321487a6233c1b9b10f5caea8ac2a2b8a9deb9824ae245d237348  ./agents/openai.yaml
 49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee  ./assets/icon.svg
 f5adb2b1988ebfd743378091125076b20a5677ea2b478b3cb37d4f695541b082  ./benchmark/posiane-wady/README.md
@@ -12,7 +12,7 @@ ad7d21631521a47e2ba0285b4c88f1b0c2e56e63bd474b48bb86b1f1e72f8c89  ./benchmark/po
 5ffe95913b7d3e04e16c489c5fd9d712049eb527ecf29af2f9379ddbb048c2bb  ./benchmark/posiane-wady/umowy/04-matematyczna-tm.md
 26b46fbccbeaf79ae5be06a49314332f9a80e482ad2684739f4889121a60fce1  ./benchmark/posiane-wady/umowy/05-adwersarialne-injection.md
 70b200f4c7a85436d8d146204a71cda11c2ceb8ca2d0add25fd4dd1716bd7251  ./benchmark/posiane-wady/wyniki/oceny/README.md
-28efe5c3110a200729129c7550a22d6a69586812641bbad8c24610728c3f5f49  ./references/CHANGELOG.md
+62581e35e9b2faad6702ed32d8e5ab6d29f9a09bf27a1b9d076304e6fea23372  ./references/CHANGELOG.md
 d8d6b296b3e0947ee81567992924b24508479a332758315f2078b40a555eb2c8  ./references/HISTORIA-ZMIAN-PLIKOW.md
 da007565d68801b2be151dc1006ae806599f9643a24cd095b611b00d9de6c634  ./references/generator/boilerplate-strukturalne.md
 5c7108b6e123561cb17d9925e34b49163bfb3c62c27a6ede39327ee981678a41  ./references/generator/doktryna-uzupelnienie.md
@@ -43,7 +43,7 @@ a7a64210c199df58be910344c56a3d26bd675b71c56ec063e09dd0ecc0c8eb12  ./references/m
 3202c555788696c81269eaa113ef2f05b9d3409378a0ba412d813c8dd9ca2b92  ./references/mod-shared-wykladnia.md
 7e43c79b6c5849238d574f9fe74d46e97becc48cca2a39a86dc94187176ba6bd  ./references/mod-shared-zlote-reguly.md
 c8d5dc10ac8ea0346d8d51b654262a5bd399960fb0fcfddd24eb10a69bd11d17  ./references/poufnosc-nda.md
-38c6be5220f9a7a151f058dffbd8a332ac462ffc0308f1a0189e0cd34f10b3ae  ./references/szukaj_klauzul_uokik.py
+5aead1423038a6c4ed039a7291afa64b95d43a24bdce60460cc257e3cc6ed841  ./references/szukaj_klauzul_uokik.py
 54125ae275d00c06b66f23e0acfe7c9b89cd6db70bb166864789e1f9f877f997  ./scripts/kontrakt_rachunek.py
 0a5a01654d4bbe3449c37f8e0540751c319ff210d95ccc4bd3cda246bf7ad802  ./scripts/test_kontrakt_rachunek.py
 1b9b78c9da2c1cc9e4d1662f41bf11708f1f0bb064076b93a3cf93fa5d872c6d  ./workflows/generator-dokumentow-hr-rodo.md

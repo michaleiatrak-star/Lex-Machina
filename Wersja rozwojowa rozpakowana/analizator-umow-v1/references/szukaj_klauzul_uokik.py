@@ -21,16 +21,18 @@ Zgodnie z Zasadą 1-2 w analizator-umow-v1/SKILL.md.
 
 ## STATUS UCZCIWY
 
-⚠️ Adres CSV poniżej (`https://rejestr.uokik.gov.pl/csv-archive/...`) pochodzi
-z okresu SPRZED zmiany na wersję zanonimizowaną (źródło: projekt OSS
-zmilonas/klauzule-niedozwolone-uokik) — NIE zweryfikowano, czy dokładnie ten
-sam adres i format CSV obowiązuje w wersji zanonimizowanej po 18.04.2026.
-Środowisko, w którym to napisano, nie ma dostępu sieciowego do domen .gov.pl.
-Encoding pliku (windows-1250) i separator (średnik) oparte na tym samym
-źródle — do potwierdzenia przez developera przy pierwszym pobraniu.
+Adres CSV ZWERYFIKOWANY 2026-12-08 pobraniem pliku (ten sam adres cytuje SIP
+Leksio jako źródło kart klauzul): 7463 wpisy (Nr 1-7786), windows-1250,
+średnik, 10 kolumn: Nr; Data wydania wyroku; Sygnatura; Nazwa i siedziba sądu,
+który wydał wyrok; ... POWÓD; ... POZWANI; Postanowienie wzorca umowy uznane
+za niedozwolone; Data dokonania wpisu; Uwagi (wszelkie wpisy dodatkowe); Branża.
+Strony zanonimizowane. Pobieranie: zwykłe zapytanie przechodziło; strony HTML
+rejestru bywają za weryfikacją JS ("Proszę czekać…") — wtedy plik pobierz
+w przeglądarce i podaj --plik.
 
-Logika parsowania i przeszukiwania (poniżej) przetestowana na syntetycznym
-pliku CSV w tym samym formacie — patrz sekcja testowa.
+Kolumna "Uwagi" zawiera wynik apelacji/kasacji (np. "Sąd Apelacyjny ... zmienia
+zaskarżony wyrok"): wpis z niepustymi Uwagami ZAWSZE sprawdź, zanim powołasz
+postanowienie jako analogię — mogło zostać zmienione lub oddalone.
 
 Użycie:
     # pobranie (wymaga dostępu do rejestr.uokik.gov.pl):
@@ -89,8 +91,9 @@ def szukaj(wpisy: list[dict], fraza: str) -> list[dict]:
     wyniki = []
     for wpis in wpisy:
         tresc_pola = None
-        for pole in mozliwe_pola_tresci:
-            if pole in wpis:
+        # Eksport UOKiK: "Postanowienie wzorca umowy uznane za niedozwolone" (sprawdzone 2026-12-08).
+        for pole in wpis:
+            if pole and any(pole.strip().startswith(p) for p in mozliwe_pola_tresci):
                 tresc_pola = wpis[pole]
                 break
         if tresc_pola is None:
@@ -133,13 +136,33 @@ def main():
 
     print(f"Wczytano {len(wpisy)} wpisów, znaleziono {len(wyniki)} pasujących do frazy {args.fraza!r}.\n")
     for w in wyniki[:20]:
-        print(f"— {w}")
+        print(opisz_wpis(w))
     if len(wyniki) > 20:
         print(f"... i {len(wyniki) - 20} więcej (obcięto do 20 w podglądzie)")
 
     print("\n⚠️ Przypomnienie: to wpisy ANALOGICZNE/informacyjne (rejestr utracił "
           "charakter ustawowy 18.04.2026), NIE samodzielna podstawa prawna. "
           "Powołaj się na art. 385¹ KC + analogię, zgodnie z Zasadą 2 w SKILL.md.")
+
+
+def pole(wpis: dict, poczatek: str) -> str:
+    """Wartość kolumny, której nazwa zaczyna się od `poczatek` (nazwy w eksporcie są długie)."""
+    for klucz, wartosc in wpis.items():
+        if klucz and klucz.strip().startswith(poczatek):
+            return (wartosc or "").strip()
+    return ""
+
+
+def opisz_wpis(wpis: dict) -> str:
+    """Wpis do podglądu: numer, sygnatura, daty, branża, treść; ostrzeżenie przy Uwagach."""
+    tresc = " ".join(pole(wpis, "Postanowienie").split())
+    linia = (f"— nr {pole(wpis, 'Nr') or pole(wpis, 'Id')}, {pole(wpis, 'Sygnatura')}, "
+             f"wyrok {pole(wpis, 'Data wydania')}, wpis {pole(wpis, 'Data dokonania')}, "
+             f"{pole(wpis, 'Branża')}: {tresc[:400]}{'…' if len(tresc) > 400 else ''}")
+    uwagi = " ".join(pole(wpis, "Uwagi").split())
+    if uwagi:
+        linia += f"\n  UWAGA - UWAGI REJESTRU (II instancja/kasacja — sprawdź, czy postanowienie się ostało): {uwagi[:400]}"
+    return linia
 
 
 def uruchom_self_test():
@@ -182,7 +205,24 @@ def uruchom_self_test():
         print(f"Wyszukiwanie 'sąd właściwy' -> {len(wyniki_sad)} (oczekiwano 1): {'OK' if ok3 else 'BŁĄD'}")
         print(f"Wyszukiwanie frazy nieobecnej -> {len(wyniki_brak)} (oczekiwano 0): {'OK' if ok4 else 'BŁĄD'}")
 
-        if ok1 and ok2 and ok3 and ok4:
+        # Nagłówki prawdziwego eksportu (2026-12-08): treść w długiej kolumnie, fraza z nazwy sądu
+        # nie może trafić; Uwagi dają ostrzeżenie.
+        naglowki = ["Nr", "Data wydania wyroku", "Sygnatura", "Nazwa i siedziba sądu, który wydał wyrok",
+                    "Postanowienie wzorca umowy uznane za niedozwolone", "Data dokonania wpisu",
+                    "Uwagi (wszelkie wpisy dodatkowe)", "Branża"]
+        sciezka2 = os.path.join(tmp, "eksport.csv")
+        with open(sciezka2, "w", encoding="windows-1250", newline="") as f:
+            w = csv.writer(f, delimiter=";")
+            w.writerow(naglowki)
+            w.writerow(["5950", "2012-06-22", "XVII AmC 5417/11", "Sąd Okręgowy w Warszawie",
+                        "Opłata manipulacyjna nie podlega zwrotowi", "2015-01-20",
+                        "Sąd Apelacyjny w Warszawie zmienia zaskarżony wyrok", "TURYSTYKA"])
+        eksport = wczytaj_wpisy(sciezka2)
+        ok5 = len(szukaj(eksport, "opłata manipulacyjna")) == 1 and len(szukaj(eksport, "Sąd Okręgowy")) == 0
+        ok6 = "UWAGI REJESTRU" in opisz_wpis(eksport[0]) and "nr 5950" in opisz_wpis(eksport[0])
+        print(f"Eksport UOKiK: treść z kolumny postanowienia, ostrzeżenie przy Uwagach: {'OK' if ok5 and ok6 else 'BŁĄD'}")
+
+        if ok1 and ok2 and ok3 and ok4 and ok5 and ok6:
             print("\nSELF-TEST OK: parsowanie CSV (windows-1250, średnik) i wyszukiwanie "
                   "działają poprawnie na syntetycznych danych w konwencji rejestru UOKiK.")
             sys.exit(0)
