@@ -146,6 +146,35 @@ class TestAktualnosc(unittest.TestCase):
         self.assertEqual(p["aktualnosc"], "ORYGINAL")
 
 
+class TestZapasowyHost(unittest.TestCase):
+    """Odmowa F5 api.sejm.gov.pl (zmierzona 2026-12-08: HTML 200 zamiast JSON) -> eli.gov.pl/api."""
+    F5 = b"<html><head><title>Request Rejected</title></head><body>The requested URL was rejected. Please consult with your administrator.</body></html>"
+
+    def test_odmowa_json_przechodzi_na_zapasowy(self):
+        import eli_art_extract as m
+        wolane = []
+        def jeden(url, accept):
+            wolane.append(url)
+            return (self.F5, "text/html") if url.startswith(m.API) else (b'{"ELI":"DU/1964/93"}', "application/json")
+        self.assertEqual(m._get(m.API + "/DU/1964/93", "application/json", _jeden=jeden), b'{"ELI":"DU/1964/93"}')
+        self.assertEqual(wolane, [m.API + "/DU/1964/93", m.API_ZAPASOWE + "/DU/1964/93"])
+
+    def test_dane_glownego_bez_zapasowego(self):
+        import eli_art_extract as m
+        wolane = []
+        def jeden(url, accept):
+            wolane.append(url)
+            return b"<html><body><section id='part_1'>Art. 1.</section></body></html>", "text/html"
+        m._get(m.API + "/DU/2024/1984/text.html", "text/html", _jeden=jeden)
+        self.assertEqual(len(wolane), 1)
+
+    def test_oba_odmawiaja_to_blad(self):
+        import urllib.error
+        import eli_art_extract as m
+        with self.assertRaises(urllib.error.URLError):
+            m._get(m.API + "/DU/1964/93", "application/json", _jeden=lambda u, a: (self.F5, "text/html"))
+
+
 @unittest.skipUnless(os.environ.get("LEX_LIVE") == "1", "tryb live: LEX_LIVE=1")
 class TestLive(unittest.TestCase):
     def test_kp_art_22_par_1(self):

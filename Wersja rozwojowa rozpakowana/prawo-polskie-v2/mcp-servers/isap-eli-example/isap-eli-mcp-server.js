@@ -48,6 +48,54 @@ import {
 } from "../wspolne/akt-pdf.mjs";
 
 const ELI_BASE_URL = "https://api.sejm.gov.pl/eli/acts"; // ✅ zweryfikowane wobec żywego API 2026-09-27g
+// Drugi urzędowy host tego samego API (portal ELI, eli.gov.pl/api): ten sam JSON i te same pliki,
+// sprawdzone 2026-12-08 (metryka, /references, /search, text.pdf, text/U/<plik>). Używany, gdy
+// api.sejm.gov.pl odpowiada odmową zapory (F5 „Request Rejected”), stroną ochrony albo 5xx.
+// Zwykłe zapytanie z tym samym User-Agentem: to nie jest obejście zapory, tylko drugi publikator.
+export const ELI_ZAPASOWY_URL = "https://eli.gov.pl/api/acts";
+const ELI_HOSTY = [ELI_BASE_URL, ELI_ZAPASOWY_URL];
+let eliZapasowyDo = 0; // po odmowie głównego hosta przez 10 min pytamy od razu zapasowy
+
+/** Ta sama ścieżka na zapasowym hoście ELI albo null dla adresu spoza API ELI. */
+export function eliNaZapasowym(url) {
+  return String(url).startsWith(`${ELI_BASE_URL}/`) ? ELI_ZAPASOWY_URL + String(url).slice(ELI_BASE_URL.length) : null;
+}
+
+/** Czy odpowiedź głównego hosta jest odmową (a nie danymi ani brakiem aktu). */
+export function eliOdmowa(resp, json) {
+  if (!resp) return true;
+  if (resp.status === 403 || resp.status === 429 || resp.status >= 500) return true;
+  if (!resp.ok) return false;
+  const typ = resp.headers?.get?.("content-type") ?? "";
+  return json ? !/json/i.test(typ) : /text\/html/i.test(typ);
+}
+
+/** fetch po API ELI: najpierw główny host, przy odmowie zapory zapasowy (eli.gov.pl/api).
+ * `ms` = limit czasu każdej próby osobno (wspólny sygnał zerwałby też próbę zapasową). */
+export async function eliFetch(url, ms, { json = false, fetchFn = (u, o) => fetch(u, o), teraz = Date.now } = {}) {
+  const zapasowy = eliNaZapasowym(url);
+  if (!zapasowy) return fetchFn(url, { signal: sygnal(ms) });
+  const kolejnosc = teraz() < eliZapasowyDo ? [zapasowy, url] : [url, zapasowy];
+  let blad, ostatnia = null;
+  for (const u of kolejnosc) {
+    let resp = null;
+    try {
+      resp = await fetchFn(u, { signal: sygnal(ms) });
+    } catch (e) {
+      if (/budżet czasu/i.test(String(e?.message ?? ""))) throw e;
+      blad = e;
+    }
+    if (resp && !eliOdmowa(resp, json)) {
+      if (u === zapasowy) eliZapasowyDo = teraz() + 600_000;
+      else if (kolejnosc[0] === zapasowy) eliZapasowyDo = 0; // główny znowu odpowiada
+      return resp;
+    }
+    ostatnia = resp ?? ostatnia;
+  }
+  if (ostatnia) return ostatnia;
+  throw blad;
+}
+export function _resetEliZapasowy() { eliZapasowyDo = 0; }
 
 const server = owinSerwer(globalThis.__LEX_MCP_WSPOLNY ?? new McpServer({
   name: "isap-eli-connector",
@@ -175,7 +223,7 @@ async function eliGetSiec(sciezka) {
   let ostatni;
   for (let proba = 1; proba <= 3; proba++) {
     try {
-      const resp = await fetch(`${ELI_BASE_URL}/${sciezka}`, { signal: sygnal(ELI_PROBA_MS) });
+      const resp = await eliFetch(`${ELI_BASE_URL}/${sciezka}`, ELI_PROBA_MS, { json: true });
       if (resp.status === 404 || resp.status === 410) return null;
       if (!resp.ok) {
         // 4xx (poza 429, który ponawia warstwa wspólna) nie zmieni się przy ponowieniu: od razu błąd.
@@ -458,7 +506,7 @@ export async function tekstZPdf(dane) {
 
 async function tekstPdf(eli, url = null) {
   if (pamiecTekstu.has(eli)) return pamiecTekstu.get(eli);
-  const resp = await fetch(url ?? `${ELI_BASE_URL}/${eli}/text.pdf`, { signal: sygnal(90000) });
+  const resp = await eliFetch(url ?? `${ELI_BASE_URL}/${eli}/text.pdf`, 90000);
   if (!resp.ok) throw new Error(`PDF ${eli}: HTTP ${resp.status}`);
   const bajty = new Uint8Array(await resp.arrayBuffer());
   // Zapora albo strona błędu z HTTP 200 zamiast PDF (numikel/law-scrapper-mcp 2.1.0: „No /Root object”):
