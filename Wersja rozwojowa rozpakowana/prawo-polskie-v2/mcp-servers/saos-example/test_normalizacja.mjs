@@ -140,3 +140,27 @@ import { toSamoZdanie } from "./saos-mcp-server.js";
   for (const [zdanie, oczekiwane] of przypadki) assert.deepStrictEqual(typy(zdanie), oczekiwane, zdanie);
   console.log("OK: cytator — 9 fraz z pomiaru mcp-saos (odstąpienie, aprobata przy zaprzeczeniu, stanowisko strony)");
 }
+
+// saos_przepis (wzór Leksio get_provision_materials): kod aktu, przepis, dopasowanie w treści.
+{ const { kodAktu, parsujPrzepis, dopasujPrzepis } = await import("./saos-mcp-server.js");
+  const assert = (await import("node:assert/strict")).default;
+  assert.equal(kodAktu("Dz.U. 1997 nr 88 poz. 553"), "1997/553");
+  assert.equal(kodAktu("Dz. U. z 1964 r. Nr 16, poz. 93"), "1964/93");
+  assert.equal(kodAktu("DU/1997/553"), "1997/553");
+  assert.equal(kodAktu("1997/553"), "1997/553");
+  assert.equal(kodAktu("kodeks karny"), null);
+  assert.deepEqual(parsujPrzepis("art. 190a § 1"), { artykul: "190a", jednostki: [["§", "1"]] });
+  assert.deepEqual(parsujPrzepis("16 ust. 1 pkt 11"), { artykul: "16", jednostki: [["ust", "1"], ["pkt", "11"]] });
+  const t = "Sąd zważył, że art. 190 k.k. nie ma zastosowania. Oskarżony wypełnił znamiona art. 190a  §  1 k.k., uporczywie nękając.";
+  assert.equal(dopasujPrzepis(t, parsujPrzepis("190a § 1")).trafienie, "pelne");
+  assert.equal(dopasujPrzepis(t, parsujPrzepis("190a § 2")).trafienie, "sam_artykul");
+  assert.equal(dopasujPrzepis("art. 190a k.k.", parsujPrzepis("190")).trafienie, "brak");
+  assert.equal(dopasujPrzepis("art. 190 a k.k.", parsujPrzepis("190a")).trafienie, "pelne");
+  assert.equal(dopasujPrzepis("art. 190a § 2 k.k. i na podstawie art. 17 § 1 pkt 3 k.p.k.", parsujPrzepis("190a § 1")).trafienie, "sam_artykul");
+  assert.equal(dopasujPrzepis("art. 190a§1 kk", parsujPrzepis("190a § 1")).trafienie, "pelne");
+  assert.equal(dopasujPrzepis("art. 16 ust. 1 pkt 11 ustawy", parsujPrzepis("16 ust. 1 pkt 11")).trafienie, "pelne");
+  assert.equal(dopasujPrzepis("art. 16 ust. 1 pkt 1 ustawy", parsujPrzepis("16 ust. 1 pkt 11")).trafienie, "sam_artykul");
+  const h = '<a title="Kodeks karny (art. 190 a;art. 190 a § 2)">art. 190a § 2 k.k.</a>';
+  const w = dopasujPrzepis(h, parsujPrzepis("190a § 2"));
+  assert.ok(w.trafienie === "pelne" && !w.fragment.includes("<") && !w.fragment.includes("title"));
+  console.log("OK: saos_przepis — kod aktu, przepis z jednostkami, dopasowanie w treści"); }

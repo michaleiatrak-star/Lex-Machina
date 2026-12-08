@@ -1,5 +1,6 @@
 # CHANGELOG — orzeczenia-sadowe-v2
 
+- 2.36 (2026-12-08): saos_przepis: orzeczenia powolujace przepis sprawdzone w pelnym tekscie (wzor Leksio get_provision_materials); wybor fragmentow sn/cbosa w dokumentacji
 - 2.35 (2026-12-01): Faza 3: aktualność orzeczenia wobec zmian prawa (references/AKTUALNOSC-ORZECZEN.md: kryterium TK P 7/98 i IV CSK 120/13 sprawdzone w SAOS, procedura brzmienia na dzień orzeczenia i dzień odniesienia)
 - 2.34 (2026-11-14): Bazy urzędów i sądów dyscyplinarnych w orzeczenia-sadowe-v2; KAS na t.j. 2026/1492 (poprawki art. 63, 77, 82-83 UKAS); DR-02: Prawo przedsiębiorców, zastaw rejestrowy (2025/1792 i 2026/1073 jeszcze nie obowiązują)
 - 2.33 (2026-11-06): migracja prawa polskiego E3: moduły prawa krajowego tego skilla i shared przeniesione do prawo-polskie-v2/krajowe/; odwołania jako klucze `JUR:` (manifest jurysdykcji prawo-polskie-v2/JURYSDYKCJA.md)
