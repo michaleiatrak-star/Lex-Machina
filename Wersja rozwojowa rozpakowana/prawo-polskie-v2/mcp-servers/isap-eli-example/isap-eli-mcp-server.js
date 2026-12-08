@@ -230,6 +230,18 @@ async function pobierzZEli(query) {
   return mp?.items ?? [];
 }
 
+// Powołanie publikatora w `query` ("Dz.U. 2024 poz. 100", "Dz. U. z 2024 r. poz. 100", "Dz.U. 2002 Nr 75 poz. 690",
+// "M.P. 2024 poz. 5", "DU/2024/100") → ELI. Porównanie z jurisatlas/pl-legal-mcp (2026-12-08): tam taki napis szedł
+// do wyszukiwania pełnotekstowego i dawał fałszywe „zweryfikowano”; tu odczyt deterministyczny po ELI.
+export function eliZCytatu(q) {
+  const t = String(q ?? "").trim();
+  let m = t.match(/^(DU|MP)\/(\d{4})\/(\d{1,5})$/i);
+  if (m) return `${m[1].toUpperCase()}/${m[2]}/${Number(m[3])}`;
+  m = t.match(/^(?:(Dz\.?\s*U\.?)|(M\.?\s*P\.?))\s*(?:z\s*)?(\d{4})\s*(?:r\.?)?\s*,?\s*(?:Nr\s*\d+\s*,?\s*)?poz\.?\s*(\d{1,5})\.?$/i);
+  if (!m) return null;
+  return `${m[1] ? "DU" : "MP"}/${m[3]}/${Number(m[4])}`;
+}
+
 server.registerTool(
   "isap_lookup",
   {
@@ -240,13 +252,14 @@ server.registerTool(
       "status ELI; przy pozycji pierwotnej wskazuje AKTUALNY tekst jednolity. FOUND/NOT_FOUND/AMBIGUOUS/ERROR.",
     inputSchema: {
       eli: z.string().regex(/^(DU|MP)\/\d{4}\/\d{1,5}$/).optional().describe("Identyfikator ELI, np. DU/1964/93"),
-      query: z.string().min(3).optional().describe("Tytuł lub fraza, np. 'Kodeks cywilny'"),
+      query: z.string().min(3).optional().describe("Tytuł lub fraza, np. 'Kodeks cywilny', albo powołanie 'Dz.U. 2024 poz. 100' (odczyt po ELI)"),
     },
   },
   async ({ eli, query }) => {
     let wynik;
     try {
       if (!eli && !query) throw new Error("Podaj `eli` albo `query`.");
+      if (!eli && eliZCytatu(query)) eli = eliZCytatu(query);
       if (eli) {
         const d = await eliGet(eli);
         const st = d ? mapujStatusEli(d.status, d.title) : null;

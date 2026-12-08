@@ -33,6 +33,12 @@ const kc = fx("eli_DU_1964_93"), tj = fx("eli_DU_2026_795"), tjStary = fx("eli_D
 
 { assert.strictEqual(normalizujOdpowiedzELI([]).status, "NOT_FOUND");
   console.log("OK: brak pozycji → NOT_FOUND z zastrzeżeniem"); }
+import { eliZCytatu } from "./isap-eli-mcp-server.js";
+{ const m = { "Dz.U. 2024 poz. 100": "DU/2024/100", "Dz. U. z 2024 r. poz. 100": "DU/2024/100", "Dz.U.2026 poz.1579": "DU/2026/1579",
+    "Dz.U. 2002 Nr 75 poz. 690": "DU/2002/690", "M.P. 2024 poz. 5": "MP/2024/5", "du/2024/0100": "DU/2024/100",
+    "Kodeks cywilny": null, "I CSK 123/23": null, "Dz.U. 2024": null };
+  for (const [k, v] of Object.entries(m)) assert.strictEqual(eliZCytatu(k), v, k);
+  console.log("OK: powołanie Dz.U./M.P. w query → ELI (deterministycznie), tytuł i sygnatura → null"); }
 console.log("\nWSZYSTKIE TESTY JEDNOSTKOWE (bez sieci) PRZESZŁY");
 
 // ── isap_tekst: wycinek PRAWDZIWEGO tekstu PDF t.j. KC (DU 2026 poz. 795, pdfjs, 2026-09-28) ─────
