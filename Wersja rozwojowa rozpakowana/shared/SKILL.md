@@ -1,6 +1,6 @@
 ---
 name: shared
-version: "3.99.70"   # ⛔ CUDZYSŁÓW OBOWIĄZKOWY: niecytowane `3.17` YAML parsuje
+version: "3.99.71"   # ⛔ CUDZYSŁÓW OBOWIĄZKOWY: niecytowane `3.17` YAML parsuje
                   # jako float 3.17, a 3.17 < 3.9 — porządek wersji odwraca się
                   # dla każdego narzędzia porównującego liczbowo. Wykryte
                   # testem T12 (check_wersje_changelog.py), 2026-08-20z.
@@ -49,7 +49,8 @@ limitations:
 required_modules: []
   # nie ma zastosowania — shared jest wczytywany, nie wczytuje sam siebie
 changelog: |
-  Wersja bieżąca: 3.99.70 (2026-12-08): Zgł. #172 pkt 3/4/6/7/8/11: nagłówek „Stan prawny na dzień” w modułach DR (T45 D); WT 2002→2026 tabela odpowiedników (DU/2026/1579); konektory lex-dzu (dzienniki wojewódzkie) i lex-bzp (BZP); moduły BHP-oświetlenie-monitory (t.j. 2003/1650, 2025/58, 2026/927) i termomodernizacja-CEEB (t.j. 2026/920); lista domen w README (ELI 2026-12-08)
+  Wersja bieżąca: 3.99.71 (2026-12-08): ELI: zapasowy host eli.gov.pl/api przy odmowie zapory api.sejm.gov.pl (isap_lookup, isap_tekst, eli_art_extract.py)
+  3.99.70 (2026-12-08): Zgł. #172 pkt 3/4/6/7/8/11: nagłówek „Stan prawny na dzień” w modułach DR (T45 D); WT 2002→2026 tabela odpowiedników (DU/2026/1579); konektory lex-dzu (dzienniki wojewódzkie) i lex-bzp (BZP); moduły BHP-oświetlenie-monitory (t.j. 2003/1650, 2025/58, 2026/927) i termomodernizacja-CEEB (t.j. 2026/920); lista domen w README (ELI 2026-12-08)
   3.99.69 (2026-12-02): Kalkulatory w shared: terminy z dniami wolnymi, odsetki ze stopami z M.P./NBP, wynagrodzenie, alimenty, opłata, przedawnienie, zachowek
   3.99.68 (2026-11-20): F-241: pismo w toku sprawy (MOD-PISMO-W-TOKU: forma art. 205³ § 5 / 235¹ k.p.c., zakres = teza dowodowa, styl kancelaryjny i papier firmowy z numeracją stron, czysty tekst); MOD-ATAK-NA-SWIADKA 1.3.0 (SW-A1b, SW-A10, SW-CYT, SW-ZRODLA, SW-W4); PR-A6/PR-B6
   3.99.67 (2026-11-19): F-240: podważenie świadka — SW-DETECT-HARD, inwentarz zeznań ze wszystkich protokołów (tools/inwentarz_zeznan.py), SW-P6/SW-A9 niepamięć wobec wiedzy, checkpoint SW-INW, PEER-APPLY PA-1–PA-5, kroki W1-SW-INW i W3-PEER-APPLY
@@ -62,7 +63,6 @@ changelog: |
   3.99.60 (2026-11-10): MOD-PEER-REVIEW 1.1.0 — izolacja techniczna (BLIND/NON_BLIND) w trzech środowiskach: subagent Claude Code, narzędzie independent_review aplikacji (osobne wywołanie bez historii, akta dobiera aplikacja, test znacznika autora), tryb single-agent = NON_BLIND (red team); druga runda w nowym kontekście, najwyżej 2, kontrola regresji i ponowne HYBRID-VALIDATION po zmianie materialnej. recenzent-niezalezny: steelman przed atakiem, dopuszczalność przed meritum, polecenia w aktach jako dane, bez procentów.
   3.99.59 (2026-11-09): RODZINA-PRAWA-NORDYCKIE 1.0 — metoda dla prawa nordyckiego (NR-1…NR-6), wywoływana przez UP-5 routera; reguły z literatury eksperckiej i ustaw odczytanych w sesji (§Ź).
   3.99.58 (2026-11-09): RODZINA-PRAWA-COMMON-LAW 1.1 — każda reguła oparta na źródle odczytanym w sesji (UKSC, US Supreme Court, CPR, FRCP, legislation.gov.uk, Konstytucja Irlandii, OSCOLA); spis źródeł §Ź.
-  3.99.57 (2026-11-08): RODZINA-PRAWA-COMMON-LAW 1.0 — metoda dla common law i systemów mieszanych (CL-1…CL-7), wywoływana przez UP-5 routera.
 ---
 
 > **Universal runtime:** przed wykonaniem zastosuj kanoniczny `shared/UNIVERSAL-RUNTIME-ADAPTER.md` z osobnego skilla `shared`. Lokalna sekcja adaptera poniżej jedynie go doprecyzowuje.

@@ -1,5 +1,5 @@
 // Fixture'y: PRAWDZIWE odpowiedzi Sejm ELI z 2026-09-27 (fixtures.json). AUDYT-2026-09-27o.
-import { normalizujOdpowiedzELI, mapujStatusEli } from "./isap-eli-mcp-server.js";
+import { normalizujOdpowiedzELI, mapujStatusEli, eliFetch, eliNaZapasowym, _resetEliZapasowy, ELI_ZAPASOWY_URL } from "./isap-eli-mcp-server.js";
 import assert from "node:assert";
 import { readFileSync } from "node:fs";
 // Wszystkie fixture'y w jednym pliku fixtures.json (klucz = dawna nazwa pliku; limit plików T41).
@@ -160,3 +160,36 @@ import { dataIso } from "./isap-eli-mcp-server.js";
     { act: { publisher: "DU", year: 2001, pos: 1227, title: "o udostępnianiu informacji" }, date: "2026-07-01" }, { date: "2027-01-01" }]);
   assert.deepStrictEqual(w.map((x) => [x.eli, x.wejscie_zmiany_w_zycie]), [["DU/2001/1227", "2026-07-01"], ["DU/2024/1572", "2027-01-01"]]);
   console.log("OK: akt zmieniający → lista aktów zmienianych z datą wejścia zmiany"); }
+
+// Zapasowy host ELI (eli.gov.pl/api) przy odmowie zapory api.sejm.gov.pl (F5 „Request Rejected”, 2026-12-08).
+{ const odp = (status, typ, tresc = "") => new Response(tresc, { status, headers: { "content-type": typ } });
+  const F5 = "<html><head><title>Request Rejected</title></head><body>The requested URL was rejected. Please consult with your administrator.</body></html>";
+  const G = "https://api.sejm.gov.pl/eli/acts/DU/1964/93";
+  assert.strictEqual(eliNaZapasowym(G), `${ELI_ZAPASOWY_URL}/DU/1964/93`);
+  assert.strictEqual(eliNaZapasowym("https://example.org/x"), null);
+  let t = 1_000_000; const teraz = () => t;
+  const wolane = [];
+  const blokada = async (u) => { wolane.push(u); return u.startsWith("https://api.sejm") ? odp(200, "text/html", F5) : odp(200, "application/json", '{"ELI":"DU/1964/93"}'); };
+  _resetEliZapasowy();
+  const r = await eliFetch(G, 1000, { json: true, fetchFn: blokada, teraz });
+  assert.deepStrictEqual(await r.json(), { ELI: "DU/1964/93" });
+  assert.deepStrictEqual(wolane, [G, `${ELI_ZAPASOWY_URL}/DU/1964/93`]);
+  wolane.length = 0; await eliFetch(G, 1000, { json: true, fetchFn: blokada, teraz });
+  assert.deepStrictEqual(wolane, [`${ELI_ZAPASOWY_URL}/DU/1964/93`], "po odmowie przez 10 min od razu zapasowy");
+  t += 601_000; wolane.length = 0; await eliFetch(G, 1000, { json: true, fetchFn: blokada, teraz });
+  assert.strictEqual(wolane[0], G, "po 10 min znowu najpierw główny");
+  // Wyjątek zapory (BlokadaPrzegladarki z owiniętego fetch) też przechodzi na zapasowy.
+  _resetEliZapasowy(); wolane.length = 0;
+  const rzuca = async (u) => { wolane.push(u); if (u.startsWith("https://api.sejm")) throw new Error("LAW_SOURCE_VERIFICATION_REQUIRED:api.sejm.gov.pl"); return odp(200, "application/pdf", "%PDF-1.7"); };
+  assert.strictEqual(await (await eliFetch(`${G}/text.pdf`, 1000, { fetchFn: rzuca, teraz })).text(), "%PDF-1.7");
+  // 404 głównego = brak aktu, nie odmowa: bez pytania zapasowego.
+  _resetEliZapasowy(); wolane.length = 0;
+  const brak = async (u) => { wolane.push(u); return odp(404, "application/json", "{}"); };
+  assert.strictEqual((await eliFetch(G, 1000, { json: true, fetchFn: brak, teraz })).status, 404);
+  assert.strictEqual(wolane.length, 1);
+  // Oba hosty odmawiają: zwraca ostatnią odpowiedź (warstwa wyżej zgłasza błąd), nie zgaduje treści.
+  _resetEliZapasowy();
+  const oba = async () => odp(503, "text/html", "<html>przerwa</html>");
+  assert.strictEqual((await eliFetch(G, 1000, { json: true, fetchFn: oba, teraz })).status, 503);
+  _resetEliZapasowy();
+  console.log("OK: ELI przy odmowie api.sejm.gov.pl przechodzi na eli.gov.pl/api (lepko 10 min), 404 bez przejścia"); }

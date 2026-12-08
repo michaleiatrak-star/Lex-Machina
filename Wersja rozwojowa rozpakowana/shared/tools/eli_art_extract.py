@@ -234,10 +234,41 @@ def wyciagnij(html: str, cytat: str) -> dict:
 
 
 # --------------------------------------------------------------- transport
-def _get(url: str, accept: str) -> bytes:
+# Drugi urzędowy host tego samego API (eli.gov.pl/api): ten sam JSON i pliki, sprawdzone 2026-12-08.
+# Pytany, gdy api.sejm.gov.pl odpowiada odmową zapory F5 („Request Rejected”), 403/429/5xx albo
+# stroną HTML zamiast JSON. Ten sam User-Agent: drugi publikator, nie obejście zapory.
+API_ZAPASOWE = "https://eli.gov.pl/api/acts"
+_ODMOWA = re.compile(rb"Request Rejected|The requested URL was rejected|TSPD_101")
+
+
+def _odmowa(dane: bytes, typ: str, accept: str) -> bool:
+    if "json" in accept and "json" not in typ.lower():
+        return True
+    return bool(_ODMOWA.search(dane[:30_000])) and len(dane) < 60_000
+
+
+def _get_jeden(url: str, accept: str) -> tuple[bytes, str]:
     req = urllib.request.Request(url, headers={"User-Agent": _UA, "Accept": accept})
     with urllib.request.urlopen(req, timeout=40) as r:
-        return r.read()
+        return r.read(), r.headers.get("Content-Type", "")
+
+
+def _get(url: str, accept: str, _jeden=_get_jeden) -> bytes:
+    zapasowy = API_ZAPASOWE + url[len(API):] if url.startswith(API + "/") else None
+    try:
+        dane, typ = _jeden(url, accept)
+        if zapasowy is None or not _odmowa(dane, typ, accept):
+            return dane
+    except urllib.error.HTTPError as e:
+        if zapasowy is None or not (e.code in (403, 429) or e.code >= 500):
+            raise
+    except urllib.error.URLError:
+        if zapasowy is None:
+            raise
+    dane, typ = _jeden(zapasowy, accept)
+    if _odmowa(dane, typ, accept):
+        raise urllib.error.URLError(f"ELI: oba hosty (api.sejm.gov.pl, eli.gov.pl) odpowiadają odmową dla {url[len(API):]}")
+    return dane
 
 
 def _klucz(eli: str) -> tuple[int, int]:
