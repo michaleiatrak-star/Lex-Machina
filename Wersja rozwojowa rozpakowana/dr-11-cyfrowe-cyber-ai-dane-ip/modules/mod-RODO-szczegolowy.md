@@ -6,6 +6,7 @@
 **Akt:** PrPras (Prawo prasowe) — t.j. Dz.U. 2018 poz. 1914.
 **Akt:** KP (Kodeks pracy) — t.j. Dz.U. 2026 poz. 1245.
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
+**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 ## ZASADY ABSOLUTNE — SPRAWDŹ JAKO PIERWSZE
 ```

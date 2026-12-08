@@ -11,6 +11,7 @@ source_policy: "RZĄD 1 only"
 **Akt:** Przepisy wprowadzające ustawę o Służbie Kontrwywiadu Wojskowego oraz Służbie Wywiadu Wojskowego oraz ustawę o służbie funkcjonariuszy Służby Kontrwywiadu Wojskowego oraz Służby Wywiadu Wojskowego — Dz.U. 2006 poz. 711 (akt pierwotny, bez t.j.; 4 zmiany; ELI 2026-12-02).
 **Akt:** Przepisy wprowadzające ustawę o Straży Marszałkowskiej — Dz.U. 2018 poz. 730 (akt pierwotny, bez t.j.; 4 zmiany; ELI 2026-12-02).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Odczyt z tekstów ELI (tekst pierwotny); po zmianach potwierdź brzmienie.
+**Stan prawny na dzień:** 2026-12-02 (weryfikacja w ELI (verified_on); zmiany późniejsze sprawdź w ELI).
 
 ## 1. SKW i SWW, likwidacja WSI (2006)
 

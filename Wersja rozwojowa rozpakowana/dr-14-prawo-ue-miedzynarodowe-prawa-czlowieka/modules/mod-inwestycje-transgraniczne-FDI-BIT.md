@@ -5,6 +5,7 @@
 **Akt:** UKI (ustawa o kontroli niektórych inwestycji) — t.j. Dz.U. 2026 poz. 47 (zm. po t.j.: 2026/815 od 2026-07-04 — art. 12d).
 **Akt:** UOKiK (ustawa o ochronie konkurencji i konsumentów) — t.j. Dz.U. 2025 poz. 1714 (zm. po t.j.: 2026/1296 od 2026-11-06 — art. 29, 31).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
+**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Status:** moduł NOWY — utworzony 2026-07-15 (temat wcześniej całkowicie
 nieobecny w systemie — potwierdzone grep-em przed utworzeniem: 0 wyników na

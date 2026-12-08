@@ -10,6 +10,7 @@ source_policy: "RZĄD 1 only"
 
 **Akt:** ustawa o produktach kosmetycznych — Dz.U. 2018 poz. 2227 (akt pierwotny, bez t.j.; w życie 1.01.2019; bez zmian, ELI 2026-12-02; akty wykonawcze m.in. Dz.U. 2019 poz. 350, 417, 435; Dz.U. 2020 poz. 931).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z tekstem ELI DU/2018/2227 (2026-12-02).
+**Stan prawny na dzień:** 2026-12-02 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 Stosuje rozporządzenie (WE) nr 1223/2009 — tam są obowiązki materialne (osoba odpowiedzialna, ocena bezpieczeństwa, dokumentacja, notyfikacja, oznakowanie, zakaz testów na zwierzętach). Ustawa określa organy, obowiązki krajowe i kary.
 

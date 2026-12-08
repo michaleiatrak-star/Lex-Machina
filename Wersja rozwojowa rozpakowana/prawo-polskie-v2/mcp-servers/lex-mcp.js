@@ -25,6 +25,8 @@ const SERWERY = {
   uodo: () => import("./uodo-example/uodo-mcp-server.js"),
   wl: () => import("./wl-example/wl-mcp-server.js"),
   umowy: () => import("./rejestr-umow-example/rejestr-umow-mcp-server.js"),
+  dzu: () => import("./dzu-example/dzu-mcp-server.js"),
+  bzp: () => import("./bzp-example/bzp-mcp-server.js"),
 };
 // Od 2026-09-29b (AUDYT-2026-09-29b): argument może być LISTĄ po przecinku („isap,krs,ceidg”) —
 // rozszerzenie MCPB i instalator uruchamiają wtedy tylko serwery wybrane przez użytkownika w FAZIE 0E.

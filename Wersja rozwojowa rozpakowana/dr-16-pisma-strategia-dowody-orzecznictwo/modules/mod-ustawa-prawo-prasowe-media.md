@@ -1,5 +1,7 @@
 # mod-DB-prawo-prasowe-media-publiczne.md — Prawo prasowe, media, sprostowania i publikacje
 
+**Stan prawny na dzień:** 2026-05-28 (stan metodyczny modułu; zmiany późniejsze sprawdź w ELI).
+
 **Hasła spraw:** sprostowanie prasowe, sprostowanie artykułu, nieprawdziwy artykuł, gazeta, portal internetowy, redakcja, dziennikarz, autoryzacja wywiadu, publikacja nieprawdy, odpowiedź na artykuł.
 
 Status: moduł prawa polskiego klasy wzorcowej. Stan metodyczny: 2026-05-28. Źródła prawa muszą być każdorazowo weryfikowane w ELI (RZĄD 1) / Dzienniku Ustaw; LEX/Legalis dopuszczalne pomocniczo przy braku praktycznego dostępu do aktu albo dla komentarza.

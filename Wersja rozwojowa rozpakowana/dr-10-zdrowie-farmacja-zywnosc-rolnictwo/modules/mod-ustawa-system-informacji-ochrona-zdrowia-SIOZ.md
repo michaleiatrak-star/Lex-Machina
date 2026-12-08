@@ -12,6 +12,7 @@
 **Akt:** UZChZ (ustawa o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi) — t.j. Dz.U. 2025 poz. 1675 (zm. po t.j.: 2026/92 od 2026-02-12 — zakres: tekst nowelizacji w ELI; 2026/791 od 2026-07-01 — art. 21d; 2026/26 [OD 2027-01-01: 2026/26] — art. 47).
 **Akt:** o działalności leczniczej — t.j. Dz.U. 2026 poz. 156 (zm. po t.j.: 2026/972 od 2026-08-05 — art. 27a).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
+**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 > ⛔ Moduł opisuje **wyłącznie** ustawę z 28.04.2011 r. o systemie informacji w ochronie zdrowia
 > (SIM, IKP, EDM, rejestry medyczne, dostęp do danych). **Nie** opisuje: prawa do dokumentacji

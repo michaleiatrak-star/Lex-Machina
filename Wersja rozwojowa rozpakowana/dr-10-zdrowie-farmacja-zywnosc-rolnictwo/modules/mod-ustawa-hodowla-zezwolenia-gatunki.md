@@ -6,6 +6,7 @@
 **Akt:** UOZw (ustawa o ochronie zwierząt) — t.j. Dz.U. 2026 poz. 1485.
 **Akt:** KC (Kodeks cywilny) — t.j. Dz.U. 2026 poz. 795.
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
+**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 > WYDZIELONY 2026-08-12 z mod-ustawa-bezpieczenstwo-zywnosci.md, w ramach
 > realizacji NOTA-4 (audyt-systemu-v4/references/CHECKLIST-DEDUP.md — moduł >400

@@ -4,6 +4,7 @@
 **Akt:** UOLOC (ustawa o ochronie ludności i obronie cywilnej) — akt pierwotny, bez t.j.: Dz.U. 2024 poz. 1907.
 **Akt:** KPA (Kodeks postępowania administracyjnego) — t.j. Dz.U. 2025 poz. 1691.
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
+**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Standard jakości:** stosuj `prawo-polskie-v2/krajowe/shared/MODULE-STANDARD-POLISH-LAW.md` oraz `prawo-polskie-v2/krajowe/shared/POLISH-LAW-COMPLETENESS-MATRIX.md`.
 Status modułu: produkcyjny `.md skill`, stan kontrolny 2026-05-28. Źródła prawa: wyłącznie ISAP dla aktów krajowych oraz oficjalne źródła UE dla prawa UE.

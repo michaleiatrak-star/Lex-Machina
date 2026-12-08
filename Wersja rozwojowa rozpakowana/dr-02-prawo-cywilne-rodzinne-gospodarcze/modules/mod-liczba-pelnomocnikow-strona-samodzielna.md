@@ -4,6 +4,7 @@
 **Inne akty:** KPK — t.j. Dz.U. 2026 poz. 490 (zm. w mocy: 2026/421 — art. 213, 332, 336; 2026/638 — art. 25 § 1 pkt 2; 2026/760 — art. 213; 2026/882 — art. 607k, 607m, 607t, 607y; 2026/901 — art. 87 § 4–5, zażalenie na odmowę dopuszczenia pełnomocnika, w brzmieniu od 2026-07-21; art. 77 bez zmian) | Prawo o adwokaturze (PrAdw) — t.j. Dz.U. 2024 poz. 1564 (zm. 2025/1172; 2026/370; 2026/846; **2026/1290 od 17.10.2026 — art. 77 ust. 3, 5, 6**, część przepisów od 1.01.2027) | ustawa o radcach prawnych (URP) — t.j. Dz.U. 2024 poz. 499 (zm. 2025/1172; 2026/370; **2026/731 od 18.06.2026 — art. 35¹ ust. 5**; 2026/846). Przepisy o aplikantach czytaj w brzmieniu po tych nowelizacjach — t.j. ich nie zawiera.
 **Brzmienie:** przed powołaniem pobierz z ELI (RZĄD 1): `isap_tekst` albo `https://api.sejm.gov.pl/eli/acts/DU/2026/468/text.pdf` (KPK `.../DU/2026/490/...`, PrAdw `.../DU/2024/1564/...`, URP `.../DU/2024/499/...`) kanałem hosta; zmiany po t.j. — ELI, „Nowelizacje po tekście jednolitym”.
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-13.
+**Stan prawny na dzień:** 2026-11-13 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 Powiązane: skład sądu `mod-sklad-sadu-liczba-sedziow`; koszty i pełnomocnik z urzędu — `pisma-procesowe-v3`.
 

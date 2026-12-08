@@ -10,6 +10,7 @@ source_policy: "RZĄD 1 only"
 
 **Akt:** ustawa o lekarzu sądowym — Dz.U. 2007 poz. 849 (akt pierwotny, bez t.j.; w życie 1.02.2008; zm. 2008/293 (art. 28a — epizodyczny, do 31.12.2008) i 2011/622 od 2011-07-01; ELI 2026-12-02). Akty wykonawcze w ELI: Dz.U. 2008 poz. 85 i 86, Dz.U. 2012 poz. 1317, Dz.U. 2025 poz. 1865 (zmiana rozporządzenia MS w sprawie wynagrodzenia lekarza sądowego).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Tekst z ELI DU/2007/849 (pierwotny); zmianę z 2011/622 sprawdź w akcie zmieniającym przed cytowaniem art. 5.
+**Stan prawny na dzień:** 2026-12-02 (weryfikacja w ELI (verified_on); zmiany późniejsze sprawdź w ELI).
 
 ## 1. Kiedy potrzebne zaświadczenie lekarza sądowego
 

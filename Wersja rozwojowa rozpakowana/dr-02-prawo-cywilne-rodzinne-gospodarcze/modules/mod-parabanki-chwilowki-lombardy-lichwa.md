@@ -4,6 +4,7 @@
 **Akt:** PożLomb (ustawa o konsumenckiej pożyczce lombardowej) — t.j. Dz.U. 2024 poz. 1111 (zm. 2026/875 [OD 2027-01-01: 2026/875] — art. 37 ust. 2, 38 ust. 2 pkt 5a, 39).
 **Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. 2026/1466 [OD 2026-11-21: 2026/1466] — nie dotyczy art. 304).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1; poprawka: pułap pozaodsetkowych kosztów 45% (art. 36a ust. 2 ukk), nie 100%; art. 304 § 2–3 KK — od 3 miesięcy do 5 lat potwierdzone).
+**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 v1.0.0 (dodany 2026-08-05, na żądanie użytkownika)
 
 Zweryfikowano ponownie 2026-08-28 (ZASADA 14): KNF + RZĄD 1 ELI. **Ustawa o konsumenckiej pożyczce lombardowej NIE jest projektem: obowiązuje, t.j. Dz.U. 2024 poz. 1111.** Wcześniejszy status projektowy był błędny/przestarzały. Pomocniczo użyto także źródeł branżowych:

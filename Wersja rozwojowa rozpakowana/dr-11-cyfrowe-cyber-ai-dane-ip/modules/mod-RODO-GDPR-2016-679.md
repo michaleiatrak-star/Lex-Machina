@@ -4,6 +4,7 @@
 **Akt:** PrAut (ustawa o prawie autorskim i prawach pokrewnych) — t.j. Dz.U. 2025 poz. 24 (zm. po t.j.: 2026/1296 od 2026-11-06 — art. 22; 2026/1477 od 2026-11-10 — art. 5, 35, 127).
 **Akt:** KP (Kodeks pracy) — t.j. Dz.U. 2026 poz. 1245.
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
+**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Zakres:** RODO (GDPR), UODO, naruszenia przetwarzania, skargi do UODO, prawo do bycia zapomnianym,
 zgody marketingowe, monitoring pracowników, administrator vs. podmiot przetwarzający.

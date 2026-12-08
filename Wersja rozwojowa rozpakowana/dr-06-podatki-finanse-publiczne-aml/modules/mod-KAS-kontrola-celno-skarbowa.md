@@ -5,6 +5,7 @@
 **Akt:** OP — t.j. Dz.U. 2026 poz. 622 (zm. po t.j.: 2025/1235 od 2026-07-12 — art. 306h; 2026/1154 od 2026-09-16 — art. 299; 2026/825 od 2026-09-24 — art. 14i–14j; 2026/846 od 2026-10-01 — m.in. art. 81b § 2a, 86a–86o, 293–299k (tajemnica skarbowa); 2026/875 [OD 2027-01-01: 2026/875] — art. 67a; 2026/1098 [OD 2027-01-01: 2026/1098] — art. 3b, 297–299c, 306; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 119zg; z przepisów powołanych w module zmieniony tylko art. 81b — § 2a, nie § 1).
 **Akt:** PPSA — t.j. Dz.U. 2026 poz. 143 (zm. 2026/846 od 2026-06-26 — art. 53 § 1 (odesłanie do art. 3 § 2 pkt 4b), art. 264 § 2; termin skargi 30 dni bez zmian).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1; poprawki: art. 63 ust. 2 — zawiadomienie pisemne, nie postanowienie; art. 77 — zgoda i zatwierdzenie prokuratora, nie sądu; art. 82 ust. 3 i art. 83 — skutki korekty; Op art. 291 § 1 i art. 81b — zastrzeżenia, nie korekta).
+**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 ---
 

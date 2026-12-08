@@ -2,6 +2,7 @@
 
 **Akt:** UWL (ustawa o własności lokali) — t.j. Dz.U. 2026 poz. 232 (po t.j. bez zmian, ELI 2026-11-14).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1).
+**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Stan operacyjny:** 2026-08-28  
 **Źródło kanoniczne dla tego modułu:** ELI — ustawa z 24.06.1994 r. o własności lokali, Dz.U. 2026 poz. 232 t.j., status obowiązujący.

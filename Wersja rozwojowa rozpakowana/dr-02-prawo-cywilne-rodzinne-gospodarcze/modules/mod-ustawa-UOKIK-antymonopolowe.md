@@ -2,6 +2,7 @@
 
 **Akt:** UOKiK (ustawa o ochronie konkurencji i konsumentów) — t.j. Dz.U. 2025 poz. 1714 (zm. 2026/1296 od 2026-11-06 — art. 29, 31).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1).
+**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Stan operacyjny:** 2026-08-28  
 **Źródło kanoniczne:** ELI — ustawa z 16.02.2007 r. o ochronie konkurencji i konsumentów, Dz.U. 2025 poz. 1714 t.j., status obowiązujący.

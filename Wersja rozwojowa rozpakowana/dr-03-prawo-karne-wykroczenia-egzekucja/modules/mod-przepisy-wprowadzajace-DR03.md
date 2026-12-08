@@ -14,6 +14,7 @@ source_policy: "RZĄD 1 only"
 **Akt:** Przepisy wprowadzające Kodeks wykroczeń — Dz.U. 1971 poz. 115 (akt pierwotny, bez t.j.; 21 zmian; ELI 2026-12-02).
 **Akt:** Przepisy wprowadzające Kodeks postępowania w sprawach o wykroczenia — Dz.U. 2001 poz. 1149 (akt pierwotny, bez t.j.; ELI 2026-12-02).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Odczyt z tekstów ELI (tekst pierwotny); po licznych zmianach potwierdź brzmienie przed powołaniem.
+**Stan prawny na dzień:** 2026-12-02 (weryfikacja w ELI (verified_on); zmiany późniejsze sprawdź w ELI).
 
 ## 1. Przepisy wprowadzające KK (1997) — przepisy nadal stosowane
 

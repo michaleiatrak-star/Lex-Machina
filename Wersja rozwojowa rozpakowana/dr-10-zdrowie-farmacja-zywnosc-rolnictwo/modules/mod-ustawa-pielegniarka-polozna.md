@@ -5,6 +5,7 @@
 **Akt:** USPP (ustawa o samorządzie pielęgniarek i położnych) — t.j. Dz.U. 2025 poz. 1760.
 **Akt:** o działalności leczniczej — t.j. Dz.U. 2026 poz. 156 (zm. po t.j.: 2026/972 od 2026-08-05 — art. 27a).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
+**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 ## Akt prawny
 **Ustawa z 15.07.2011 r. o zawodach pielegniarki i poloznej**

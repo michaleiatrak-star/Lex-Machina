@@ -1,5 +1,6 @@
 # CHANGELOG — Biblioteka shared
 
+- 3.99.70 (2026-12-08): Zgł. #172 pkt 3/4/6/7/8/11: nagłówek „Stan prawny na dzień” w modułach DR (T45 D); WT 2002→2026 tabela odpowiedników (DU/2026/1579); konektory lex-dzu (dzienniki wojewódzkie) i lex-bzp (BZP); moduły BHP-oświetlenie-monitory (t.j. 2003/1650, 2025/58, 2026/927) i termomodernizacja-CEEB (t.j. 2026/920); lista domen w README (ELI 2026-12-08)
 - 3.99.69 (2026-12-02): Kalkulatory w shared: terminy z dniami wolnymi, odsetki ze stopami z M.P./NBP, wynagrodzenie, alimenty, opłata, przedawnienie, zachowek
 - 3.99.68 (2026-11-20): F-241: pismo w toku sprawy (MOD-PISMO-W-TOKU: forma art. 205³ § 5 / 235¹ k.p.c., zakres = teza dowodowa, styl kancelaryjny i papier firmowy z numeracją stron, czysty tekst); MOD-ATAK-NA-SWIADKA 1.3.0 (SW-A1b, SW-A10, SW-CYT, SW-ZRODLA, SW-W4); PR-A6/PR-B6
 - 3.99.67 (2026-11-19): F-240: podważenie świadka — SW-DETECT-HARD, inwentarz zeznań ze wszystkich protokołów (tools/inwentarz_zeznan.py), SW-P6/SW-A9 niepamięć wobec wiedzy, checkpoint SW-INW, PEER-APPLY PA-1–PA-5, kroki W1-SW-INW i W3-PEER-APPLY

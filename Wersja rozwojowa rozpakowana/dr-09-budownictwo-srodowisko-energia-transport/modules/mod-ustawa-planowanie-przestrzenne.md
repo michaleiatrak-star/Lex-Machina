@@ -4,6 +4,7 @@
 **Ustawa z 27.03.2003 r. o planowaniu i zagospodarowaniu przestrzennym**
 **Akt:** UPZP (ustawa o planowaniu i zagospodarowaniu przestrzennym) — t.j. Dz.U. 2026 poz. 538 (zm. po t.j., w mocy: 2026/781 od 2026-07-01 — m.in. art. 2, 8g–8h, 15, 17, 20, 37ea–37k, 52–54, 62–64b; 2026/912 od 2026-07-31 — art. 8e ust. 2 pkt 4, 17 pkt 6 lit. a tiret trzecie, 38b ust. 2 pkt 2 lit. e (związek metropolitalny pomorski); 2026/864 od 2026-10-01 — art. 53).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1; poprawki: wykaz zmian po t.j. podawał zmiany sprzed t.j. 2026/538; decyzja WZ wygasa po 5 latach od uprawomocnienia — art. 64c).
+**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
   ✅ VER: isap.sejm.gov.pl [2026-06-05] — zawsze weryfikuj aktualny stan w ELI (RZĄD 1)
   REFORMA 2023: Ustawa z 07.07.2023 o zmianie u.p.z.p. — gruntowna reforma narzędzi
 

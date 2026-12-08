@@ -2,7 +2,7 @@
 
 <!-- mapy_tj:start -->
 
-## Teksty jednolite (2727)
+## Teksty jednolite (2728)
 
 Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite z ELI w systemie, w konwencji modułów, z dziedzinami DR. Źródło dziedziny: nagłówek modułu (pewne), podstawa prawna aktu wykonawczego (dziedzina ustawy), tytuł (heurystyka) albo „brak trafienia — do przypisania”.
 
@@ -15,7 +15,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | Dekret Polskiego Komitetu Wyzwolenia Narodowego — o wymiarze kary dla faszystowsko-hitlerowskich zbrodniarzy winnych zabójstw i znęcania się nad ludnością cywilną i jeńcami oraz dla zdrajców Narodu Polskiego | Dz.U. 1946 poz. 377 t.j.; zm. po t.j.: 1947/390 od 1947-11-05, 1948/124 od 1948-04-10, 1949/238 od 1949-07-01 | DR-10 | podstawa prawna: o tymczasowym trybie wydawania dekretów z mocą ustawy |
 | Dekret — o rejestracji i umarzaniu niektórych dokumentów na okaziciela emitowanych przed dniem 1 września 1939 r | Dz.U. 1948 poz. 190 t.j. | DR-10 | podstawa prawna: o trybie wydawania dekretów z mocą ustawy |
 | Dekret — o uwłaszczeniu i o uregulowaniu innych spraw, związanych z reformą rolną i osadnictwem rolnym | Dz.U. 1959 poz. 78 t.j.; zm. po t.j.: 1961/161 od 1961-07-21, 1971/250 od 1971-11-04, 1990/198 od 1990-05-27, 1998/668 od 1999-01-01 | DR-10 | tytuł (heurystyka) |
-| FUS — o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych | Dz.U. 2026 poz. 1533 t.j. (stan prawny 27.10.2026, ELI 2026-12-01); w t.j. brzmienie przyszłe: 2026/26 [OD 2027-01-01: 2026/26] | DR-04 | nagłówek modułu |
+| FUS — o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych | Dz.U. 2026 poz. 1533 t.j. | DR-04 | nagłówek modułu |
 | KC — Kodeks cywilny | Dz.U. 2026 poz. 795 t.j.; zm. po t.j.: 2026/507 [OD 2028-11-01: 2026/507] | DR-02, DR-07, DR-09, DR-10, DR-11, DR-12 | nagłówek modułu |
 | KK — Kodeks karny | Dz.U. 2026 poz. 1342 t.j.; zm. po t.j.: 2026/1466 [OD 2026-11-21: 2026/1466] | DR-01, DR-02, DR-03, DR-09, DR-11, DR-13, DR-15 | nagłówek modułu |
 | KKS — Kodeks karny skarbowy | Dz.U. 2025 poz. 633 t.j.; zm. po t.j.: 2026/347 od 2026-03-18, 2026/421 od 2026-04-14, 2026/901 od 2026-07-21, 2026/846 od 2026-10-01 | DR-03, DR-06 | nagłówek modułu |
@@ -536,7 +536,6 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | O wspieraniu rozwoju obszarów wiejskich z udziałem środków Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich w ramach Programu Rozwoju Obszarów Wiejskich na lata 2014-2020 | Dz.U. 2023 poz. 2298 t.j.; zm. po t.j.: 2026/680 od 2026-06-09 | DR-05 | brak trafienia — domyślnie DR-05, do przypisania |
 | O wspieraniu rozwoju obszarów wiejskich ze środków pochodzących z Sekcji Gwarancji Europejskiego Funduszu Orientacji i Gwarancji Rolnej | Dz.U. 2023 poz. 922 t.j. | DR-05 | brak trafienia — domyślnie DR-05, do przypisania |
 | O wspieraniu rozwoju usług i sieci telekomunikacyjnych | Dz.U. 2026 poz. 562 t.j.; zm. po t.j.: 2026/815 od 2026-07-04 | DR-11 | tytuł (heurystyka) |
-| O wspieraniu termomodernizacji i remontów oraz o centralnej ewidencji emisyjności budynków | Dz.U. 2026 poz. 920 t.j. | DR-05 | brak trafienia — domyślnie DR-05, do przypisania |
 | O wspieraniu zrównoważonego rozwoju sektora rybackiego z udziałem Europejskiego Funduszu Morskiego i Rybackiego | Dz.U. 2020 poz. 2140 t.j. | DR-09, DR-10 | tytuł (heurystyka) |
 | O wspieraniu zrównoważonego rozwoju sektora rybackiego z udziałem Europejskiego Funduszu Rybackiego | Dz.U. 2021 poz. 664 t.j. | DR-10 | tytuł (heurystyka) |
 | O współpracy Rady Ministrów z Prezydentem Rzeczypospolitej Polskiej oraz Sejmem i Senatem w sprawach związanych z członkostwem Rzeczypospolitej Polskiej w Unii Europejskiej | Dz.U. 2024 poz. 1379 t.j. | DR-04, DR-14 | tytuł (heurystyka) |
@@ -823,7 +822,6 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | Rozporządzenie Ministra Energii — w sprawie udzielania pomocy publicznej na projekty inwestycyjne w zakresie budowy lub przebudowy jednostek wytwarzających energię z odnawialnych źródeł energii w ramach Programu Operacyjnego Infrastruktura i Środowisko 2014-2020 | Dz.U. 2022 poz. 959 t.j. | DR-07 | podstawa prawna: o zasadach realizacji programów w zakresie polityki spójnośc |
 | Rozporządzenie Ministra Finansów i Gospodarki — w sprawie szczegółowego zakresu danych zawartych w informacji o opodatkowaniu wyrównawczym | Dz.U. 2026 poz. 571 (akt pierwotny, bez t.j.) | DR-06 | nagłówek modułu |
 | Rozporządzenie Ministra Finansów i Gospodarki — w sprawie szczegółowego zakresu danych zawartych w informacji o prowadzeniu OKI | Dz.U. 2026 poz. 1569 (akt pierwotny, bez t.j.) | DR-06 | nagłówek modułu |
-| Rozporządzenie Ministra Finansów i Gospodarki — w sprawie warunków technicznych, jakim powinny odpowiadać budynki i ich usytuowanie, oraz warunków technicznych użytkowania budynków mieszkalnych | Dz.U. 2026 poz. 1579 (akt pierwotny, bez t.j.; w mocy od 2026-12-01) | DR-09, DR-13 | nagłówek modułu |
 | Rozporządzenie Ministra Finansów — w sprawie audytu wewnętrznego oraz informacji o pracy i wynikach tego audytu | Dz.U. 2018 poz. 506 t.j. | DR-07 | podstawa prawna: UFP |
 | Rozporządzenie Ministra Finansów — w sprawie cen transferowych w zakresie podatku dochodowego od osób fizycznych | Dz.U. 2023 poz. 1349 t.j. | DR-06 | podstawa prawna: PIT |
 | Rozporządzenie Ministra Finansów — w sprawie cen transferowych w zakresie podatku dochodowego od osób prawnych | Dz.U. 2023 poz. 1129 t.j. | DR-06 | podstawa prawna: CIT |
@@ -1356,8 +1354,6 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | Rozporządzenie Ministra Polityki Społecznej — w sprawie określenia zakresu danych zawartych w dokumencie płatniczym przekazywanym przez zarządzającego do Zakładu Ubezpieczeń Społecznych | Dz.U. 2013 poz. 261 t.j. | DR-04, DR-06 | tytuł (heurystyka) |
 | Rozporządzenie Ministra Polityki Społecznej — w sprawie przyznawania nagród specjalnych w zakresie pomocy społecznej | Dz.U. 2024 poz. 1038 t.j. | DR-04 | podstawa prawna: UPS |
 | Rozporządzenie Ministra Polityki Społecznej — w sprawie specjalistycznych usług opiekuńczych | Dz.U. 2024 poz. 816 t.j. | DR-04 | podstawa prawna: UPS |
-| Rozporządzenie Ministra Pracy i Polityki Socjalnej — w sprawie bezpieczeństwa i higieny pracy na stanowiskach wyposażonych w monitory ekranowe | Dz.U. 2025 poz. 58 t.j. | DR-02, DR-04 | podstawa prawna: KP |
-| Rozporządzenie Ministra Pracy i Polityki Socjalnej — w sprawie ogólnych przepisów bezpieczeństwa i higieny pracy | Dz.U. 2003 poz. 1650 t.j.; zm. po t.j.: 2007/330 od 2007-06-20, 2008/690 od 2008-07-09, 2011/1034 od 2011-09-06, 2021/2088 od 2021-11-20, 2026/927 [OD 2027-01-11: 2026/927] | DR-02, DR-04 | podstawa prawna: KP |
 | Rozporządzenie Ministra Pracy i Polityki Socjalnej — w sprawie sposobu usprawiedliwiania nieobecności w pracy oraz udzielania pracownikom zwolnień od pracy | Dz.U. 2014 poz. 1632 t.j. | DR-02, DR-04 | podstawa prawna: KP |
 | Rozporządzenie Ministra Pracy i Polityki Socjalnej — w sprawie sposobu ustalania wynagrodzenia w okresie niewykonywania pracy oraz wynagrodzenia stanowiącego podstawę obliczania odszkodowań, odpraw, dodatków wyrównawczych do wynagrodzenia oraz innych należności przewidzianych w Kodeksie pracy | Dz.U. 2017 poz. 927 t.j. | DR-02, DR-04 | podstawa prawna: KP |
 | Rozporządzenie Ministra Pracy i Polityki Socjalnej — w sprawie szczegółowych zasad i trybu powoływania oraz odwoływania członków Rady Nadzorczej Państwowego Funduszu Rehabilitacji Osób Niepełnosprawnych, a także szczegółowych zasad działania Rady Nadzorczej i szkolenia jej członków oraz wysokości ich wynagrodzenia za udział w posiedzeniach Rady | Dz.U. 2023 poz. 525 t.j. | DR-04 | podstawa prawna: URehab |
@@ -2560,6 +2556,8 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | Rozporządzenie Rady Ministrów — w sprawie łódzkiej specjalnej strefy ekonomicznej | Dz.U. 2019 poz. 328 t.j. | DR-05 | brak trafienia — domyślnie DR-05, do przypisania |
 | Rozporządzenie Rady Ministrów — w sprawie środków publicznych niezaliczanych do środków, o których mowa w art. 5 ust. 3 pkt 5c i 6 ustawy o finansach publicznych | Dz.U. 2025 poz. 1184 t.j.; zm. po t.j.: 2026/19 od 2026-01-10 | DR-07 | podstawa prawna: UFP |
 | Rozporządzenie Rady Ministrów — w sprawie świadczeń socjalnych funkcjonariuszy Służby Celno-Skarbowej i członków ich rodzin | Dz.U. 2019 poz. 2313 t.j. | DR-06 | podstawa prawna: UKAS |
+| Rozporządzenie — w sprawie bezpieczeństwa i higieny pracy na stanowiskach wyposażonych w monitory ekranowe | Dz.U. 2025 poz. 58 t.j. | DR-04 | nagłówek modułu |
+| Rozporządzenie — w sprawie ogólnych przepisów bezpieczeństwa i higieny pracy | Dz.U. 2003 poz. 1650 t.j. | DR-04 | nagłówek modułu |
 | RzeczZnal — o rzeczach znalezionych | Dz.U. 2023 poz. 501 t.j. | DR-02 | nagłówek modułu |
 | SUS — o systemie ubezpieczeń społecznych | Dz.U. 2026 poz. 1474 t.j. | DR-04 | nagłówek modułu |
 | Timeshare — o timeshare | Dz.U. 2011 poz. 1370 (akt pierwotny, bez t.j.) | DR-02 | nagłówek modułu |
@@ -2655,7 +2653,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | UPOZP — o postępowaniu wobec osób z zaburzeniami psychicznymi stwarzających zagrożenie życia, zdrowia lub wolności seksualnej innych osób | Dz.U. 2022 poz. 1689 t.j. | DR-13 | nagłówek modułu |
 | UPP — o partiach politycznych | Dz.U. 2023 poz. 1215 t.j. | DR-01 | nagłówek modułu |
 | UPP — o prawach pacjenta i Rzeczniku Praw Pacjenta | Dz.U. 2024 poz. 581 t.j.; zm. po t.j.: 2026/791 od 2026-07-01, 2026/26 [OD 2027-01-01: 2026/26] | DR-10 | nagłówek modułu |
-| UPPC — o warunkach dopuszczalności powierzania pracy cudzoziemcom na terytorium Rzeczypospolitej Polskiej | Dz.U. 2025 poz. 621 (akt pierwotny, bez t.j.) | DR-05 | nagłówek modułu |
+| UPPC — o warunkach dopuszczalności powierzania pracy cudzoziemcom na terytorium Rzeczypospolitej Polskiej | Dz.U. 2026 poz. 1603 t.j. | DR-05 | nagłówek modułu |
 | UPPZ — o produktach pochodzenia zwierzęcego | Dz.U. 2026 poz. 981 t.j. | DR-10 | nagłówek modułu |
 | UPrzew — o skardze na naruszenie prawa strony do rozpoznania sprawy w postępowaniu przygotowawczym prowadzonym lub nadzorowanym przez prokuratora i postępowaniu sądowym bez nieuzasadnionej zwłoki | Dz.U. 2023 poz. 1725 t.j. | DR-01 | nagłówek modułu |
 | UPS — o pomocy społecznej | Dz.U. 2026 poz. 639 t.j.; zm. po t.j.: 2026/974 od 2026-08-05, 2026/986 od 2026-08-07 | DR-04 | nagłówek modułu |
@@ -2695,11 +2693,12 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | Ustawa z dnia 11 marca 2004 r. o wymaganiach weterynaryjnych przy przemieszczaniu w celach niehandlowych zwierząt domowych towarzyszących podróżnym i zwierząt cyrkowych oraz o stosowaniu substancji o działaniu hormonalnym, tyreostatycznym i beta--agonistycznym | Dz.U. 2023 poz. 1075 t.j.; zm. po t.j.: 2025/1795 od 2026-03-18 | DR-10 | tytuł (heurystyka) |
 | Ustawa — o kontroli w administracji rządowej | Dz.U. 2026 poz. 158 t.j. | DR-05, DR-08 | nagłówek modułu |
 | Ustawa — o petycjach | Dz.U. 2018 poz. 870 t.j. | DR-05 | nagłówek modułu |
+| Ustawa — o wspieraniu termomodernizacji i remontów oraz o centralnej ewidencji emisyjności budynków | Dz.U. 2026 poz. 920 t.j. | DR-09 | nagłówek modułu |
 | USTK — o statusie sędziów Trybunału Konstytucyjnego | Dz.U. 2018 poz. 1422 t.j.; zm. po t.j.: 2026/26 [OD 2027-01-01: 2026/26] | DR-01 | nagłówek modułu |
 | USUDE — o świadczeniu usług drogą elektroniczną | Dz.U. 2024 poz. 1513 t.j.; zm. po t.j.: 2026/1296 od 2026-11-06 | DR-11 | nagłówek modułu |
 | USW — o samorządzie województwa | Dz.U. 2026 poz. 720 t.j. | DR-08 | nagłówek modułu |
 | USW — o stanie wyjątkowym | Dz.U. 2017 poz. 1928 t.j. | DR-01 | nagłówek modułu |
-| USWoj — o stanie wojennym oraz o kompetencjach Naczelnego Dowódcy Sił Zbrojnych i zasadach jego podległości konstytucyjnym organom Rzeczypospolitej Polskiej | Dz.U. 2026 poz. 1543 t.j. (stan prawny 16.11.2026, ELI 2026-12-01) | DR-01 | nagłówek modułu |
+| USWoj — o stanie wojennym oraz o kompetencjach Naczelnego Dowódcy Sił Zbrojnych i zasadach jego podległości konstytucyjnym organom Rzeczypospolitej Polskiej | Dz.U. 2026 poz. 1543 t.j. | DR-01 | nagłówek modułu |
 | USygn — o ochronie sygnalistów | Dz.U. 2024 poz. 928 (akt pierwotny, bez t.j.) | DR-05, DR-15 | nagłówek modułu |
 | USZAI — o samorządach zawodowych architektów oraz inżynierów budownictwa | Dz.U. 2025 poz. 1783 t.j.; zm. po t.j.: 2026/1161 od 2026-10-02 | DR-09 | nagłówek modułu |
 | UTD — o transporcie drogowym | Dz.U. 2025 poz. 1490 t.j.; zm. po t.j.: 2025/1843 od 2026-01-01, 2025/1676 od 2026-03-03, 2025/1795 od 2026-03-18, 2026/982 od 2026-08-06, 2026/875 [OD 2027-01-01: 2026/875] | DR-09 | nagłówek modułu |
@@ -2733,6 +2732,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | UZZW — o zbiorowym zaopatrzeniu w wodę i zbiorowym odprowadzaniu ścieków | Dz.U. 2024 poz. 757 t.j.; zm. po t.j.: 2026/605 od 2026-05-21 | DR-08 | nagłówek modułu |
 | UZZw — o zdrowiu zwierząt | Dz.U. 2025 poz. 1795 (akt pierwotny, bez t.j.) | DR-09, DR-10 | nagłówek modułu |
 | VAT — o podatku od towarów i usług | Dz.U. 2026 poz. 1263 t.j.; zm. po t.j.: 2026/1446 [OD 2026-11-18: 2026/1446], 2026/1270 [OD 2027-01-01: 2026/1270] | DR-06 | nagłówek modułu |
+| WT — w sprawie warunków technicznych, jakim powinny odpowiadać budynki i ich usytuowanie, oraz warunków technicznych użytkowania budynków mieszkalnych | Dz.U. 2026 poz. 1579 (akt pierwotny, bez t.j.) | DR-09, DR-13 | nagłówek modułu |
 | ZastawRej — o zastawie rejestrowym i rejestrze zastawów | Dz.U. 2018 poz. 2017 t.j.; zm. po t.j.: 2026/1073 [OD 2027-05-11: 2026/1073], 2025/1792 [OD 2027-06-17: 2025/1792] | DR-02 | nagłówek modułu |
 | ZRID — o szczególnych zasadach przygotowania i realizacji inwestycji w zakresie dróg publicznych | Dz.U. 2024 poz. 311 t.j. | DR-09 | nagłówek modułu |
 | ZTP — w sprawie "Zasad techniki prawodawczej" | Dz.U. 2026 poz. 300 t.j. | DR-01 | nagłówek modułu |

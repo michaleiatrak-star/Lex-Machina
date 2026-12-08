@@ -10,6 +10,7 @@ source_policy: "RZĄD 1 only"
 
 **Akt:** ustawa o kasach zapomogowo-pożyczkowych — Dz.U. 2021 poz. 1666 (akt pierwotny, bez t.j.; w życie 11.10.2021; bez zmian, ELI 2026-12-02).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z tekstem ELI DU/2021/1666 (2026-12-02).
+**Stan prawny na dzień:** 2026-12-02 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 ## 1. Istota
 

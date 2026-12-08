@@ -8,6 +8,7 @@
 **Akt:** KP (Kodeks pracy) — t.j. Dz.U. 2026 poz. 1245.
 **Akt:** KK (Kodeks karny) — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j.: 2026/1466 [OD 2026-11-21: 2026/1466] — art. 42, 84).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
+**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Zakres modułu:** PRACODAWCA / organizacja — wdrożenie kanału zgłoszeń, obowiązki compliance, integracja z CMS (ISO 37301) i AML, RODO w rejestrze zgłoszeń, audyt procedury.
 **Wersja kanoniczna dla perspektywy procesowej sygnalisty:** `dr-05` → `mod-ustawa-sygnalisci.md`

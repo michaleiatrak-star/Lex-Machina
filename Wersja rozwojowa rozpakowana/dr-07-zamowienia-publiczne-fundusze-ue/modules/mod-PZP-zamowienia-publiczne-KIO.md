@@ -7,6 +7,7 @@
 **Akt:** KPC (Kodeks postępowania cywilnego) — t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473 od 2026-07-08 — art. 460, 461, 465, 476, 631, 632, 3982, 4771b, 4771c, 4771d, 4777a, 7555, 7556; 2026/830 od 2026-07-08 — art. 4; 2026/1003 od 2026-10-28 — zakres: tekst nowelizacji w ELI; 2026/1046 od 2026-11-05 — art. 1, 2, 47, 94, 461, 477; 2026/1296 od 2026-11-06 — art. 17).
 **Akt:** KC (Kodeks cywilny) — t.j. Dz.U. 2026 poz. 795.
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
+**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Status:** moduł klasy kancelaryjnej — poziom DR-03
 **Źródło weryfikacji:** PZP — Dz.U. 2026 poz. 793 t.j. (obwieszczenie Marszałka Sejmu z 27.05.2026, publ. 16.06.2026) | Progi UE 2026–2027: M.P. 2025 poz. 1247 / UZP | Wpisy KIO: Dz.U. 2020 poz. 2437, § 2; art. 517–519 PZP — re-ver 2026-08-28
@@ -27,6 +28,10 @@
 | **Nowe przesłanki odrzucenia oferty ICT (art. 226 ust. 1 pkt 17/19)** | **OBOWIĄZUJE od 03.04.2026** — dotyczy też postępowań w toku | Dz.U. 2026 poz. 252 (zm. ustawy o KSC) |
 
 ---
+
+> **Konektor `lex-bzp`** (pakiet prawo-polskie-v2, 2026-12-08): `bzp_szukaj` — ogłoszenia BZP z platformy e-Zamówienia (od 2021;
+> o zamówieniu, o wyniku, o zamiarze zawarcia umowy, o zmianie i wykonaniu umowy, konkursy, plany). Fakt i data publikacji ogłoszenia
+> (bieg terminów z art. 515 Pzp) — z ogłoszenia (`url_zrodlowy`), nie z karty wyniku. Ogłoszenia unijne (TED) poza konektorem.
 
 ## 1. CORE
 

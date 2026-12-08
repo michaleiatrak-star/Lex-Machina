@@ -6,6 +6,7 @@
 **Akt:** PrCzek (Prawo czekowe) — t.j. Dz.U. 2016 poz. 462 (po t.j. bez zmian).
 **Brzmienie:** przed powołaniem pobierz z ELI (RZĄD 1): `https://api.sejm.gov.pl/eli/acts/DU/2022/282/text.html`, `https://api.sejm.gov.pl/eli/acts/DU/2016/462/text.html`; zmiany po t.j. — ELI, „Akty zmieniające” aktów DU/1936/282 i DU/1936/283.
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14.
+**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 ## 1. Rozdzielenie reżimów
 

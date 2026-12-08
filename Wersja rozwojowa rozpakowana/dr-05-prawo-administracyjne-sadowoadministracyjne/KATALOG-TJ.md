@@ -2,7 +2,7 @@
 
 <!-- mapy_tj:start -->
 
-## Obowiązujące teksty jednolite — DR-05 (456)
+## Obowiązujące teksty jednolite — DR-05 (455)
 
 Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite z ELI przypisane do tej dziedziny (nagłówki **Akt:** modułów oraz katalog ELI), w konwencji modułów. Indeks core-law (RAG) czyta ten plik; routing modułów — tylko MAPA-AKTOW. Brzmienie przepisu zawsze z ELI.
 
@@ -249,7 +249,6 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | O wspieraniu rozwoju obszarów wiejskich z udziałem środków Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich w ramach Programu Rozwoju Obszarów Wiejskich na lata 2007-2013 | Dz.U. 2023 poz. 1105 t.j. | — | brak trafienia — domyślnie DR-05, do przypisania |
 | O wspieraniu rozwoju obszarów wiejskich z udziałem środków Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich w ramach Programu Rozwoju Obszarów Wiejskich na lata 2014-2020 | Dz.U. 2023 poz. 2298 t.j.; zm. po t.j.: 2026/680 od 2026-06-09 | — | brak trafienia — domyślnie DR-05, do przypisania |
 | O wspieraniu rozwoju obszarów wiejskich ze środków pochodzących z Sekcji Gwarancji Europejskiego Funduszu Orientacji i Gwarancji Rolnej | Dz.U. 2023 poz. 922 t.j. | — | brak trafienia — domyślnie DR-05, do przypisania |
-| O wspieraniu termomodernizacji i remontów oraz o centralnej ewidencji emisyjności budynków | Dz.U. 2026 poz. 920 t.j. | — | brak trafienia — domyślnie DR-05, do przypisania |
 | O wykonywaniu prac podwodnych | Dz.U. 2021 poz. 612 t.j. | — | brak trafienia — domyślnie DR-05, do przypisania |
 | O wynagradzaniu osób kierujących niektórymi podmiotami prawnymi | Dz.U. 2019 poz. 2136 t.j. | — | brak trafienia — domyślnie DR-05, do przypisania |
 | O wyrobach winiarskich | Dz.U. 2026 poz. 844 t.j. | — | brak trafienia — domyślnie DR-05, do przypisania |
@@ -460,7 +459,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | UDIP — o dostępie do informacji publicznej | Dz.U. 2022 poz. 902 t.j.; zm. po t.j.: 2025/1844 od 2026-07-01 | mod-UDIP-dostep-informacji-publicznej, mod-JST-ustroj-samorzad-gminny-powiatowy-wojewodztwa, mod-UDP-strefy-platnego-parkowania, mod-akty-porzadkowe-bezpieczenstwo-lokalne, mod-dzienniki-urzedowe-BIP-publikacja, mod-kontrola-administracji-inspekcje, mod-lokalne-dane-publiczne-RODO-BIP, mod-procedury-JST-statuty-regulaminy, mod-zwiazki-metropolitalne | nagłówek modułu |
 | UDost — o zapewnianiu dostępności osobom ze szczególnymi potrzebami | Dz.U. 2024 poz. 1411 t.j.; zm. po t.j.: 2024/731 od 2025-06-28 | mod-ustawa-dostepnosc-niepelnosprawni, mod-PrBud-patodeweloperka-uzytkowanie-male-obiekty-ograniczenia, mod-PrBud-prawo-budowlane, mod-PrBud-uzupelnienie-pokrycia-2026, mod-ochrona-zabytkow-obiekty-uzytecznosci-publicznej, mod-ustawa-edukacja-specjalna-dostepnosc | nagłówek modułu |
 | UPEA — o postępowaniu egzekucyjnym w administracji | Dz.U. 2026 poz. 1311 t.j. | mod-UPEA-egzekucja-administracyjna, mod-ustawa-dostepnosc-niepelnosprawni, mod-UDP-strefy-platnego-parkowania | nagłówek modułu |
-| UPPC — o warunkach dopuszczalności powierzania pracy cudzoziemcom na terytorium Rzeczypospolitej Polskiej | Dz.U. 2025 poz. 621 (akt pierwotny, bez t.j.) | mod-ustawa-cudzoziemcy-zatrudnianie | nagłówek modułu |
+| UPPC — o warunkach dopuszczalności powierzania pracy cudzoziemcom na terytorium Rzeczypospolitej Polskiej | Dz.U. 2026 poz. 1603 t.j. | mod-ustawa-cudzoziemcy-zatrudnianie | nagłówek modułu |
 | Ustawa — o kontroli w administracji rządowej | Dz.U. 2026 poz. 158 t.j. | mod-ustawa-kontrola-administracji, mod-kontrola-administracji-inspekcje, mod-wojewoda-administracja-rzadowa-current-state-COV | nagłówek modułu |
 | Ustawa — o petycjach | Dz.U. 2018 poz. 870 t.j. | mod-ustawa-petycje | nagłówek modułu |
 | USygn — o ochronie sygnalistów | Dz.U. 2024 poz. 928 (akt pierwotny, bez t.j.) | mod-ustawa-sygnalisci, mod-ISO-37001-antykorupcja, mod-ISO-37301-compliance-management, mod-ustawa-antykorupcyjna-1997-ograniczenia | nagłówek modułu |

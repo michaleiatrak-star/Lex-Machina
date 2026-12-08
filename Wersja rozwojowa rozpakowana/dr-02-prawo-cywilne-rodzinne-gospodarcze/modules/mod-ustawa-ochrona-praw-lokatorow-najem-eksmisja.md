@@ -3,6 +3,7 @@
 **Stan operacyjny:** 2026-08-28  
 **Akt:** OchrLok (ustawa o ochronie praw lokatorów) — t.j. Dz.U. 2023 poz. 725 (po t.j. bez zmian, ELI 2026-11-14).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1).
+**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 **Powiązania:** aktualny KC i KPC, a dla zasobu gminnego również DR-08.
 
 ## Zakres ustawy

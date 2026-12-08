@@ -2,6 +2,7 @@
 
 **Akt:** UWRPZ (ustawa o wspieraniu rodziny i systemie pieczy zastępczej) — t.j. Dz.U. 2026 poz. 980 (stan 2026-07-15; zm. 2026/187 [OD 2028-05-19: 2026/187] — art. 26, 98 (psycholog)).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1; art. 61 ust. 1–2 — limit 8 osób w RDD potwierdzony; art. 85 ust. 1 — kwota bazowa 4 100 zł, waloryzowana kwota oznaczona jako niezweryfikowana).
+**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Wersja:** 1.0 | **Dodano:** 2026-07-19
 **Rola w systemie:** odpowiedź na pytanie użytkownika o "opiekę

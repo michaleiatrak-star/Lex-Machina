@@ -10,6 +10,7 @@ source_policy: "RZĄD 1 only"
 
 **Akt:** ustawa o Krajowej Sieci Kardiologicznej — Dz.U. 2025 poz. 779 (akt pierwotny, bez t.j.; w życie 2.07.2025, część przepisów później — art. 58; bez zmian, ELI 2026-12-02). Akty wykonawcze m.in. Dz.U. 2025 poz. 942, 943, 1139, 1389; Dz.U. 2026 poz. 134, 398.
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z tekstem ELI DU/2025/779 (2026-12-02).
+**Stan prawny na dzień:** 2026-12-02 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 ## 1. Struktura
 

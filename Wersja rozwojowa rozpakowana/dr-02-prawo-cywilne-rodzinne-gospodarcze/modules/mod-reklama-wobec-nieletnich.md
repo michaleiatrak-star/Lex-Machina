@@ -4,6 +4,7 @@
 **Akt:** UNPR (ustawa o przeciwdziałaniu nieuczciwym praktykom rynkowym) — t.j. Dz.U. 2023 poz. 845 (zm. 2026/1353 [OD 2027-09-27: 2026/1353] — art. 2, 5, 6, 7).
 **Akt:** UOKiK — t.j. Dz.U. 2025 poz. 1714 (zm. 2026/1296 od 2026-11-06 — art. 29, 31).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1; kara do 10% obrotu — art. 106 ust. 1 pkt 4 UOKiK potwierdzone).
+**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Wersja:** 1.0 | **Dodano:** 2026-07-18
 **Rola w systemie:** odpowiedź na pytanie użytkownika o "reklamę

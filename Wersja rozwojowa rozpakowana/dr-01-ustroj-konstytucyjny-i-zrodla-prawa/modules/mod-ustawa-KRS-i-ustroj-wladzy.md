@@ -6,6 +6,7 @@
 **Akt:** UMPS (ustawa o wykonywaniu mandatu posła i senatora) — t.j. Dz.U. 2026 poz. 1282.
 **Akt:** Konstytucja RP — Dz.U. 1997 nr 78 poz. 483 (art. 144–162, 173–187).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1; poprawki: art. 157 ust. 1 = odpowiedzialność solidarna, ust. 2 = indywidualna (były zamienione); art. 158–159 — większość ustawowej liczby posłów, wnioski 46 i 69 posłów, 7 dni; art. 160 — zwykła większość przy kworum, nie bezwzględna; t.j. ustawy o mandacie 2026/1282 zamiast 2018/1799).
+**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 **Data weryfikacji online:** 2026-06-05
 
 ⚠️⚡⚡ FLAGA F-15 (otwarta 2026-08-07, istotna aktualizacja 2026-08-14) —

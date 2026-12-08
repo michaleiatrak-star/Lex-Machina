@@ -2,6 +2,7 @@
 
 **Akt:** UCEB (ustawa o charakterystyce energetycznej budynków) — t.j. Dz.U. 2024 poz. 101.
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
+**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 ## Akt prawny / źródło
 - Ustawa o charakterystyce energetycznej budynków — t.j. **Dz.U. 2024 poz. 101** ze zm. — ✅ [VER] RZĄD 1 2026-09-16d
@@ -20,6 +21,8 @@ Certyfikat energetyczny: obowiązkowy przy sprzedaży lub najmie budynku/lokalu
 EPBD recast (2024): Dyrektywa zobowiązuje do stopniowego wygaszenia budynków klasy F i G
 do 2030/2033. Nowe budynki od 2028 (publiczne) i 2030 — NZEB (Nearly Zero Energy Building).
 Polska musi wdrożyć do 2026 r.
+
+Powiązane: premie termomodernizacyjne i deklaracje CEEB — `mod-ustawa-termomodernizacja-CEEB`; izolacyjność cieplna i oszczędność energii w WT 2026 (dz. X, § 356–357; energia słoneczna § 358) — `mod-PrBud-uzupelnienie-pokrycia-2026` § 9b.
 
 ## Zasady absolutne
 ```

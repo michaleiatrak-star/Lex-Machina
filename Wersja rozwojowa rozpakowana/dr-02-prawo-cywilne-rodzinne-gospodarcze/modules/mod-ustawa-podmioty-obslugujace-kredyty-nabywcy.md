@@ -10,6 +10,7 @@ source_policy: "RZĄD 1 only"
 
 **Akt:** ustawa o podmiotach obsługujących kredyty i nabywcach kredytów — Dz.U. 2025 poz. 146 (akt pierwotny, bez t.j.; w życie 19.02.2025, art. 65, 67, 75 dzień po ogłoszeniu, art. 61 pkt 2 i 68 po 2 miesiącach; po ogłoszeniu bez zmian, ELI 2026-12-02).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z tekstem ELI DU/2025/146 (2026-12-02).
+**Stan prawny na dzień:** 2026-12-02 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 ## 1. Zakres
 

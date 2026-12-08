@@ -5,6 +5,7 @@
 **Akt:** KSH — t.j. Dz.U. 2024 poz. 18 (zm. 2024/96; 2026/176 [OD 2027-02-18: 2026/176] — S.A./PSA/S.K.A., nie art. 22–124; **2026/187 art. 138 [OD 2028-05-19: 2026/187] — art. 88**; 2026/644 [OD 2030-01-10: 2026/644] — art. 402⁷, 421¹; 2026/1440 [OD 2026-12-03: 2026/1440] — art. 238, 243, 300⁹⁵, nie art. 22–124).
 **Brzmienie:** przed powołaniem pobierz z ELI (RZĄD 1): `isap_tekst` albo `https://api.sejm.gov.pl/eli/acts/DU/2024/18/text.pdf`; zmiany po t.j. — ELI, „Akty zmieniające” aktu DU/2000/1037.
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-13.
+**Stan prawny na dzień:** 2026-11-13 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Pułapka numeracji:** grupa spółek to art. 21¹–21¹⁶ (Tytuł I, Dział IV); rada nadzorcza sp. z o.o. to art. 213–222. W tekstach bez indeksów górnych „21³” i „213” wyglądają tak samo — rozstrzyga identyfikator jednostki w ELI (`arti_21_3` ≠ `arti_213`).
 

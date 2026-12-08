@@ -10,6 +10,7 @@ source_policy: "RZĄD 1 only"
 
 **Akt:** ustawa o wsparciu przedsiębiorców sektorów energochłonnych z tytułu ponoszenia kosztów energii elektrycznej — Dz.U. 2026 poz. 1584 (akt pierwotny, bez t.j.; w życie 1.01.2027 (art. 31); bez zmian, ELI 2026-12-02).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z tekstem ELI DU/2026/1584 (2026-12-02).
+**Stan prawny na dzień:** 2026-12-02 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Uwaga:** **Warunki uruchomienia:** wsparcie nie jest udzielane do ogłoszenia pozytywnej decyzji Komisji Europejskiej o zgodności pomocy z rynkiem wewnętrznym (art. 27); przepisy o wsparciu stosuje się pod warunkiem wejścia w życie 1.01.2027 art. 38ae ustawy o CIT (art. 30). Program RM — w 3 miesiące od wejścia w życie (art. 28). Przed odpowiedzią sprawdź decyzję KE, program i ogłoszenie naboru.
 

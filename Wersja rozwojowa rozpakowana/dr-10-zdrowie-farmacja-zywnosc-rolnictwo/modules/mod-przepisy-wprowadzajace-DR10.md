@@ -16,6 +16,7 @@ source_policy: "RZĄD 1 only"
 **Akt:** Przepisy wprowadzające ustawę o prawach pacjenta i Rzeczniku Praw Pacjenta, ustawę o akredytacji w ochronie zdrowia oraz ustawę o konsultantach w ochronie zdrowia — Dz.U. 2009 poz. 641 (akt pierwotny, bez t.j.; ELI 2026-12-02).
 **Akt:** Przepisy wprowadzające ustawę — Prawo farmaceutyczne, ustawę o wyrobach medycznych oraz ustawę o Urzędzie Rejestracji Produktów Leczniczych, Wyrobów Medycznych i Produktów Biobójczych — Dz.U. 2001 poz. 1382 (akt pierwotny, bez t.j.; 8 zmian; ELI 2026-12-02).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Odczyt z tekstów ELI (tekst pierwotny); po zmianach potwierdź brzmienie przed powołaniem.
+**Stan prawny na dzień:** 2026-12-02 (weryfikacja w ELI (verified_on); zmiany późniejsze sprawdź w ELI).
 
 ## 1. Szkolnictwo wyższe i nauka (2018)
 

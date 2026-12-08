@@ -3,6 +3,7 @@
 **Akt:** UPOL (ustawa o podatkach i opłatach lokalnych) — t.j. Dz.U. 2025 poz. 707 (zm. po t.j.: 2026/1354 [OD 2027-01-01: 2026/1354] — art. 1a, 17, 19, 20, 20a).
 **Akt:** UDJST (ustawa o dochodach jednostek samorządu terytorialnego z 1.10.2024) — t.j. Dz.U. 2026 poz. 1252.
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
+**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 ## Akt prawny / źródło
 - Ustawa z 1.10.2024 o dochodach jednostek samorządu terytorialnego — t.j. Dz.U. 2026 poz. 1252 (udjst). Weszła 1.01.2025 i uchyliła ustawę z 13.11.2003 (art. 120); jej t.j. Dz.U. 2024 poz. 356 nie jest podstawą dla lat od 2025 — tylko dla rozliczeń za okresy wcześniejsze.

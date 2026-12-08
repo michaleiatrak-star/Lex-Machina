@@ -10,6 +10,7 @@ source_policy: "RZĄD 1 only"
 
 **Akt:** Przepisy wprowadzające ustawę — Prawo komunikacji elektronicznej — Dz.U. 2024 poz. 1222 (akt pierwotny, bez t.j.; 1 zmiana; ELI 2026-12-02).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Odczyt z tekstu ELI (tekst pierwotny).
+**Stan prawny na dzień:** 2026-12-02 (weryfikacja w ELI (verified_on); zmiany późniejsze sprawdź w ELI).
 
 ## Kiedy sięgać
 

@@ -1,6 +1,6 @@
 ---
 name: dr-04-prawo-pracy-zus-swiadczenia
-version: "3.69"
+version: "3.70"
 description: "Prawo pracy, ZUS i świadczenia: KP, zatrudnienie, rozwiązanie stosunku pracy, ubezpieczenia społeczne, emerytury, renty, KRUS, PFRON i pomoc społeczna."
 dependencies:
   requires:
@@ -100,7 +100,7 @@ Przy sprawach z tej dziedziny rozważ doładowanie (`view`) definicji:
   prawo-polskie-v2/krajowe/shared/mod-niewidomy-prawa-prawne.md, prawo-polskie-v2/krajowe/shared/mod-prawa-obywatelskie-srodki-karne.md)
 
 <!-- lex:wykonuje-aplikacja: REJESTR-MODULOW -->
-## Moduły (50 łącznie — ✓ 50 OK, ☐ 0 STUB; 1 przeniesiony do DR-05)
+## Moduły (51 łącznie — ✓ 51 OK, ☐ 0 STUB; 1 przeniesiony do DR-05)
 
   [✓] OK    mod-KP-current-state-COV
   [✓] OK    mod-SUS-current-state-COV
@@ -153,6 +153,8 @@ AUDIT-JOURNAL.md`.
                zależnie od charakteru i wagi. Domyka lukę po odkryciu,
                że prawo pracy/BHP NIE jest w katalogu ustawy o
                sygnalistach — patrz dr-15-compliance-iso-governance-audyt/modules/mod-ustawa-sygnalisci.md)
+  [✓] NOWY  mod-BHP-ogolne-oswietlenie-monitory
+              (oświetlenie § 25–28a, temperatura § 30a od 2027-01-11, monitory ekranowe)
   [✓] NOWY  mod-umowa-PL-UA-zabezpieczenie-spoleczne
               (dodany 2026-10-04i, domyka F-231: umowa dwustronna RP–Ukraina
                o zabezpieczeniu społecznym, Dz.U. 2013 poz. 1373 — zakres

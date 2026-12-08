@@ -4,6 +4,7 @@
 **Inne akty:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. 2026/1466 [OD 2026-11-21: 2026/1466] — nie dotyczy art. 109–111, 206) | Prawo prywatne międzynarodowe (PPM) — t.j. Dz.U. 2023 poz. 503 | Prawo o aktach stanu cywilnego (PASC) — t.j. Dz.U. 2026 poz. 393 | Konstytucja RP — Dz.U. 1997 nr 78 poz. 483.
 **Brzmienie:** przed powołaniem pobierz z ELI (RZĄD 1): `isap_tekst` albo `https://api.sejm.gov.pl/eli/acts/DU/2026/236/text.pdf` (KK `.../DU/2026/1342/...`, PPM `.../DU/2023/503/...`, PASC `.../DU/2026/393/...`) kanałem hosta; zmiany po t.j. — ELI, „Akty zmieniające”.
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-13.
+**Stan prawny na dzień:** 2026-11-13 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 Powiązane: rozwód, alimenty, władza rodzicielska — `mod-KRO-rodzinne`; przysposobienie — `mod-KRO-przysposobienie-adopcja-miedzynarodowa`; kwalifikacja karna — DR-03.
 

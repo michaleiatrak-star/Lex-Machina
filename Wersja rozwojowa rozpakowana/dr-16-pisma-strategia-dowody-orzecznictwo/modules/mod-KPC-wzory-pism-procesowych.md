@@ -1,5 +1,7 @@
 # Moduł — Wzory pism procesowych i formalne wymogi KPC
 
+**Stan prawny na dzień:** 2026-12-08 (najpóźniejsza weryfikacja ELI/VER w nagłówku; zmiany późniejsze sprawdź w ELI).
+
 ## Akt prawny / źródło
 - Kodeks postępowania cywilnego — Dz.U. 2026 poz. 468 (t.j.)
   ✅ [VER: isap.sejm.gov.pl, 2026-05-31]

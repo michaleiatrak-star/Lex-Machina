@@ -22,7 +22,7 @@ nigdy z komponentem innego kraju.
 | `dziedziny` | `prawo-polskie-v2/ROUTING-MAP.md` | skille dziedzinowe (dr-*) tej jurysdykcji |
 | `prefiks-dziedzin` | `dr` | prefiks skilli dziedzinowych (`dr-02-…`); inny kraj: dwuliterowy kod (`de-02-…`) |
 | `konektory` | `prawo-polskie-v2/mcp-servers` | serwery MCP (pakiet `dist/lex-mcp.mjs`, instalator) |
-| `konektory-serwery` | `isap, eurlex, saos, cbosa, sn, sp, tk, kio, etpcz, krs, wl, ceidg, nbp, eureka, sudop, uodo, umowy` | konektory widoczne przy tej jurysdykcji |
+| `konektory-serwery` | `isap, eurlex, saos, cbosa, sn, sp, tk, kio, etpcz, krs, wl, ceidg, nbp, eureka, sudop, uodo, umowy, dzu, bzp` | konektory widoczne przy tej jurysdykcji |
 | `weryfikacja-przepisow` | `pl-eli` | teksty aktów i stan prawny (Sejm ELI, kopia ELI) |
 | `hierarchia-zrodel` | `JUR:hierarchia-zrodel` | rzędy źródeł (moduł klucza) |
 | `orzecznictwo` | `pl-sady` | SN, sądy powszechne, NSA/WSA, TK, KIO; repertoria sygnatur |

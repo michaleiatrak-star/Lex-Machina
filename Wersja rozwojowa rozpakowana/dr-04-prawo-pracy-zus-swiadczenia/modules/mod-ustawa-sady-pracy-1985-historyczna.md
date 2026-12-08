@@ -10,6 +10,7 @@ source_policy: "RZĄD 1 only"
 
 **Akt:** ustawa o rozpoznawaniu przez sądy spraw z zakresu prawa pracy i ubezpieczeń społecznych — Dz.U. 1985 poz. 85 (akt pierwotny, bez t.j.; w życie 1.07.1985; status ELI: obowiązujący; zm.: 1985/137, 1986/202, 1994/36, 1994/214, 1996/110, 1998/1118, 2001/1070, 2003/760; ELI 2026-12-02).
 **Moduł wskazuje przepis i jego funkcję, nie zastępuje brzmienia.** Tekst odczytany z ELI DU/1985/85 (tekst pierwotny); stan przepisów po ośmiu nowelizacjach ustal w aktach zmieniających przed powołaniem.
+**Stan prawny na dzień:** 2026-12-02 (weryfikacja w ELI (verified_on); zmiany późniejsze sprawdź w ELI).
 
 **Uwaga:** **Nie jest podstawą bieżącego postępowania.** Ustawa przeniosła spory pracownicze z komisji rozjemczych do sądów pracy i sądów ubezpieczeń społecznych. Dziś właściwość i postępowanie wynikają z KPC (postępowanie odrębne w sprawach z zakresu prawa pracy i ubezpieczeń społecznych), Prawa o ustroju sądów powszechnych i działu XII KP. Moduł służy do wykładni historycznej i odesłań w dawnych przepisach.
 

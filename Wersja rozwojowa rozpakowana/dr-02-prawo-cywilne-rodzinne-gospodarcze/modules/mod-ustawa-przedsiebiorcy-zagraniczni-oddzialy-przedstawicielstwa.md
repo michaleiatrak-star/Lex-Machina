@@ -2,6 +2,7 @@
 
 **Akt:** UPZagr (ustawa o zasadach uczestnictwa przedsiębiorców zagranicznych w obrocie gospodarczym) — t.j. Dz.U. 2026 poz. 1313 (stan 2026-09-22; obejmuje 2026/507 — art. 4 ust. 9 od 2026-11-01; po t.j. bez zmian).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1).
+**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 > ⛔ Ustawa z 6.03.2018 (dalej: **u.p.z.**) — „konstytucja dostępu" osób zagranicznych do działalności gospodarczej w PL.
 > Moduł obejmuje: kto i w jakiej formie może działać (rozdz. 2), oddział (rozdz. 4), przedstawicielstwo (rozdz. 5),

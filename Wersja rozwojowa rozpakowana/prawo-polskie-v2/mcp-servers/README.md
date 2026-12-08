@@ -8,7 +8,7 @@ uruchamia serwer z pliku na dysku, nie z archiwum.
 | Gdzie | Jak |
 |---|---|
 | **Claude Desktop — zalecane** | rozszerzenie `lex-machina.mcpb`: Ustawienia → Rozszerzenia → zainstaluj z pliku. Node.js jest wbudowany w Desktop — nie instalujesz nic więcej. Budowa: `python zbuduj_pakiet.py --mcpb` → `dist/lex-machina.mcpb` (poza repozytorium: artefakt wydania) |
-| Claude Code + plugin `prawo-polskie-v2` | nic — `../.mcp.json` startuje 8 serwerów `lex-*` z `${CLAUDE_PLUGIN_ROOT}` |
+| Claude Code + plugin `prawo-polskie-v2` | nic — `../.mcp.json` startuje 13 serwerów `lex-*` z `${CLAUDE_PLUGIN_ROOT}` |
 | Claude Desktop bez rozszerzenia / Claude Code bez pluginu / sieć z proxy HTTPS | `python instaluj_serwery_mcp.py [--scal-desktop]` (przepisuje `NODE_EXTRA_CA_CERTS`/proxy, których `.mcp.json` pluginu nie przekaże) |
 | claude.ai w przeglądarce | nie dotyczy — serwery stdio tam nie działają; potrzebny serwer pod HTTPS (F-8) |
 
@@ -29,7 +29,7 @@ uruchamia serwer z pliku na dysku, nie z archiwum.
 | `wspolne/budzet.mjs` | wspólny budżet czasu wywołania narzędzia (domyślnie 50 s, `LEX_BUDZET_MS`) — zawieszone źródło daje ERROR serwera zamiast `-32001 Request timed out` klienta (60 s); HTTP 429/503 ponawiane po `Retry-After` (sekundy albo data HTTP, najwyżej 30 s, w budżecie); adnotacje MCP `readOnlyHint` (zapis sesji SN: nie) |
 | `test_na_zywo.mjs` | test TREŚCI na żywym API (29 przypadków; `LEX_POMIN="SAOS|CBOSA"` pomija niedostępne kanały); wymaga `npm ci` w tym katalogu |
 
-Serwery: `isap`, `saos`, `sn`, `kio` (orzeczenia KIO i sądów zamówień — wyszukiwarka UZP), `krs`, `nbp`, `eurlex`, `eureka`, `sudop`, `cbosa`, `uodo`, `wl` (biała lista VAT), `ceidg` (tylko z `CEIDG_API_KEY`).
+Serwery: `isap`, `saos`, `sn`, `kio` (orzeczenia KIO i sądów zamówień — wyszukiwarka UZP), `krs`, `nbp`, `eurlex`, `eureka`, `sudop`, `cbosa`, `uodo`, `wl` (biała lista VAT), `ceidg` (tylko z `CEIDG_API_KEY`), `umowy` (Centralny Rejestr Umów JSFP), `dzu` (dzienniki urzędowe 16 województw: `dzu_szukaj`, `dzu_akt` — prawo miejscowe, powiązania z rejestru dziennika, treść z PDF; hosty jak w aplikacji, `VOIVODESHIP_JOURNALS`), `bzp` (`bzp_szukaj` — ogłoszenia BZP z e-Zamówień od 2021; API filtruje przedmiot, CPV, zamawiającego i województwo, ignoruje NIP i numer strony, zwraca najwyżej 100 ogłoszeń — kolejne okna przez przesunięcie daty).
 
 ⚠️ `cbosa`: port 1:1 parsera `orzeczenia-sadowe-v2/tools/cbosa_parser.py` (równoważność:
 `cbosa-example/test_normalizacja.mjs`, 25 przypadków generowanych z Pythona + paginacja). Warstwa

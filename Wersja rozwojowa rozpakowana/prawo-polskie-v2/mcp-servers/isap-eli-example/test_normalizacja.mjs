@@ -1,8 +1,10 @@
-// Fixture'y: PRAWDZIWE odpowiedzi Sejm ELI z 2026-09-27 (fixtures/). AUDYT-2026-09-27o.
+// Fixture'y: PRAWDZIWE odpowiedzi Sejm ELI z 2026-09-27 (fixtures.json). AUDYT-2026-09-27o.
 import { normalizujOdpowiedzELI, mapujStatusEli } from "./isap-eli-mcp-server.js";
 import assert from "node:assert";
 import { readFileSync } from "node:fs";
-const fx = (n) => JSON.parse(readFileSync(new URL(`./fixtures/${n}.json`, import.meta.url)));
+// Wszystkie fixture'y w jednym pliku fixtures.json (klucz = dawna nazwa pliku; limit plików T41).
+const FX = JSON.parse(readFileSync(new URL("./fixtures.json", import.meta.url), "utf8"));
+const fx = (n) => structuredClone(FX[n]);
 const kc = fx("eli_DU_1964_93"), tj = fx("eli_DU_2026_795"), tjStary = fx("eli_DU_2025_1071");
 
 { assert.match(tj.title, /jednolitego tekstu ustawy\s*[–-]\s*Kodeks cywilny/, "fixture t.j. dotyczy KC");
@@ -44,7 +46,7 @@ console.log("\nWSZYSTKIE TESTY JEDNOSTKOWE (bez sieci) PRZESZŁY");
 // ── isap_tekst: wycinek PRAWDZIWEGO tekstu PDF t.j. KC (DU 2026 poz. 795, pdfjs, 2026-09-28) ─────
 import { podzielObwieszczenie, artykulObowiazujacy, normalizujNumerArt } from "./isap-eli-mcp-server.js";
 const wytnijArtykul = (z, n) => artykulObowiazujacy({ zalacznik: z, przypisy: {} }, n)?.tresc ?? null;
-{ const t = readFileSync(new URL("./fixtures/tj_kc_2026_795_wycinek.txt", import.meta.url), "utf8");
+{ const t = FX["tj_kc_2026_795_wycinek.txt"];
   const o = podzielObwieszczenie(t);
   assert.strictEqual(o.stan_prawny_na, "19 maja 2026");
   assert.match(o.nie_obejmuje, /^2\. Podany w załączniku/); assert.match(o.nie_obejmuje, /Dz\. U\. poz\. 1172/);

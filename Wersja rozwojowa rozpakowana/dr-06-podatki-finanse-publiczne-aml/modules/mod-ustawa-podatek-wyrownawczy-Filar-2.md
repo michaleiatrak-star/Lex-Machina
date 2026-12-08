@@ -10,6 +10,7 @@ source_policy: "RZĄD 1 only"
 
 **Akt:** ustawa o opodatkowaniu wyrównawczym jednostek składowych grup międzynarodowych i krajowych — Dz.U. 2024 poz. 1685 (akt pierwotny, bez t.j.; w życie 1.01.2025, część przepisów dzień po ogłoszeniu; zm. 2026/347 od 2026-03-18 (art. 4); ELI 2026-12-02). Akty wykonawcze m.in. Dz.U. 2026 poz. 571 oraz obwieszczenia w M.P. 2025/128, 2025/1010, 2026/605.
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z tekstem ELI DU/2024/1685 (2026-12-02). Ustawa liczy ponad 150 artykułów technicznych — przy rachunku ETR, kwalifikowanego dochodu i podatków czytaj przepis wprost.
+**Stan prawny na dzień:** 2026-12-02 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 ## 1. Trzy podatki (art. 1)
 

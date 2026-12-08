@@ -10,6 +10,7 @@ source_policy: "RZĄD 1 only"
 
 **Akt:** ustawa o szczególnych środkach ochrony w postępowaniu cywilnym osób uczestniczących w debacie publicznej — Dz.U. 2026 poz. 830 (akt pierwotny, bez t.j.; w życie 8.07.2026; po ogłoszeniu bez zmian, ELI 2026-12-02).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z tekstem ELI DU/2026/830 (2026-12-02).
+**Stan prawny na dzień:** 2026-12-02 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 ## 1. Źródło i zakres
 

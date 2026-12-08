@@ -4,6 +4,7 @@
 **Akt:** UOpłSkarb (ustawa o opłacie skarbowej) — t.j. Dz.U. 2026 poz. 1395.
 **Akt:** UKAS (ustawa o Krajowej Administracji Skarbowej) — t.j. Dz.U. 2026 poz. 1492.
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
+**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Status:** moduł dziedzinowy — dodany 2026-09-16 (O-11(d): ustawa była w `dr-06` powoływana
 tylko ubocznie; stawki kanoniczne i wyłączenia przedmiotowe — `prawo-polskie-v2/krajowe/shared/oplaty/07-…` sekcja 6c).
