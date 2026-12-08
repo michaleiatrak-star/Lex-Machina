@@ -4,6 +4,7 @@
 **Akt:** UInf (ustawa o informatyzacji działalności podmiotów realizujących zadania publiczne) — t.j. Dz.U. 2026 poz. 1241.
 **Akt:** UDC (ustawa o dostępności cyfrowej stron internetowych i aplikacji mobilnych podmiotów publicznych) — t.j. Dz.U. 2023 poz. 1440.
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
+**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 ## Akt prawny / źródło
 - Ustawa o informatyzacji działalności podmiotów realizujących zadania publiczne — **t.j. Dz.U. 2026 poz. 1241** (obwieszczenie Marszałka Sejmu z 1.09.2026; poprzedni t.j. 2025/1703). ✅ ELI 2026-12-03 (zgł. #168: wcześniej opis t.j. 2025/1703 przy numerze 2026/1241).

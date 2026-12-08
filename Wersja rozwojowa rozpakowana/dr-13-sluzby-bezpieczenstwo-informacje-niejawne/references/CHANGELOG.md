@@ -1,5 +1,7 @@
 # CHANGELOG — dr-13-sluzby-bezpieczenstwo-informacje-niejawne
 
+- 3.31 (2026-12-08): Zgł. #172 pkt 3/4/6/7/8/11: nagłówek „Stan prawny na dzień” w modułach DR (T45 D); WT 2002→2026 tabela odpowiedników (DU/2026/1579); konektory lex-dzu (dzienniki wojewódzkie) i lex-bzp (BZP); moduły BHP-oświetlenie-monitory (t.j. 2003/1650, 2025/58, 2026/927) i termomodernizacja-CEEB (t.j. 2026/920); lista domen w README (ELI 2026-12-08)
+- 3.30 (2026-12-08): Zgł. #169-#171: DR-08 pracownicy samorządowi (art. 2, 4, 24, 25, 30, 43, 54 UPS; art. 24h USG, 25c USP, 27c USW; rozp. 2026/246 od 17.03.2026); WT 2026 Dz.U. 2026 poz. 1579 (§ 394-395, nowa numeracja) w DR-09, DR-13, ROUTING-MAP, KATALOG-TJ; art. 126 KPC: macierz FORMAL-CHECK § 2a, SPP zgłoszenie pełnomocnika, blok stron w M4; J9a kod tworzony z AI (ELI/EUR-Lex 2026-12-08)
 - 3.29 (2026-12-02): Akty spoza map, plan P1: 36 przepisów wprowadzających (przepisy intertemporalne) w modułach zbiorczych DR-01..DR-13
 - 3.28 (2026-11-15): DR-02: testy prawa upadłościowego (okno znacznika poziomu A); odesłania do KATALOG-TJ w DR; mapy_tj zachowuje katalog w przebiegu dziennym; check_procedowane zarejestrowany
 - 3.27 (2026-11-15): Pełny katalog obowiązujących t.j. (2 664 akty z ELI) w KATALOG-TJ dziedzin i prawo-polskie-v2: dziedzina z nagłówka modułu, podstawy prawnej aktu wykonawczego albo tytułu; monitoring projektów ustaw (PROJEKTY-W-TOKU), lista zmian od ostatniej aktualizacji systemu (ZMIANY-OD-AKTUALIZACJI, STAN-AKTUALIZACJI.json)

@@ -1,5 +1,7 @@
 # Kalkulatory Procesowe — Prawo Polskie v2
 
+**Stan prawny na dzień:** nieustalony w module — ustal w ELI przed powołaniem.
+
 Plik wczytywany **wyłącznie gdy sprawa wymaga obliczeń.**
 Zawiera: kalkulator terminów, zachowku, nadgodzin, emerytury.
 

@@ -148,6 +148,8 @@
 □ Każdy ⚠️On z listy W2.3 ma wpis ✅ lub ⛔ w raporcie W3?
 □ MOD-FAKTY przeszedł bez ⛔ FIKCJA i bez ⛔ BRAK ŹRÓDŁA (gdy dostarczono materiały)?
 □ HYBRID-VALIDATION Block Zero zamknięty (wynik ✅)?
+□ WYMOGI FORMALNE: macierz elementów pisma z `JUR:wymogi-formalne-pism` – sąd z wydziałem, strony z rolami
+  i adresami, elementy pierwszego pisma, sygnatura, umocowanie pełnomocnika? Brak = nie generuję .docx.
 □ FORMAL-VALIDATOR (checklists) — uruchomiony jako uzupełnienie HYBRID w W3.5?
 □ BLOK J MOD-WALIDACJA — twierdzenia o statusie aktów przeszły przez FSL/LSL?
 □ LEGAL-QUALITY-GATE (W3.6a Krok 2) — wynik PASS lub PASS-WITH-WARNING (nie FAIL)?

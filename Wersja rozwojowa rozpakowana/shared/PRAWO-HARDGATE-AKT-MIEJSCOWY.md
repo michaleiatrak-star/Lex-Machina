@@ -19,6 +19,10 @@ tekstu jednolitego w rozumieniu obwieszczenia Marszałka Sejmu i nie mają
 jednolitego wzorca adresu serwisu wojewódzkiego.
 
 ```
+B-L0: z konektorem `lex-dzu` (pakiet prawo-polskie-v2): `dzu_szukaj` (województwo + fraza z tytułu,
+      rocznik pobierany w całości) → `dzu_akt` (data aktu i data ogłoszenia, powiązania z rejestru
+      dziennika = B-L4, `fragment`/`tekst` z urzędowego PDF = B-L3). Hosty 16 dzienników jak na
+      liście portalu z B-L1 (RCL, 2026-12-08). Wynik ERROR albo „NIEPEŁNE” ≠ brak aktu → B-L1 ręcznie.
 B-L1: portal zbiorczy https://dziennikiurzedowe.gov.pl → wybierz województwo
       ⛔ NIE buduj adresu z szablonu — formy są różne (`edziennik.…`,
          `e-dziennik.…`, wejście przez gov.pl). Weź link z portalu.

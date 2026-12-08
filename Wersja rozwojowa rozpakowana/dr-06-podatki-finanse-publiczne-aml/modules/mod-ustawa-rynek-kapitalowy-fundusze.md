@@ -4,6 +4,7 @@
 **Akt:** AML (ustawa o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu) — t.j. Dz.U. 2025 poz. 644 (zm. po t.j.: 2025/1669 od 2026-06-30 — art. 72; 2026/875 [OD 2027-01-01: 2026/875] — art. 129f, 129h; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 2, 89).
 **Akt:** UKAS (ustawa o Krajowej Administracji Skarbowej) — t.j. Dz.U. 2026 poz. 1492.
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
+**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Status:** moduł klasy kancelaryjnej — poziom DR-03
 **Źródło weryfikacji:** Fundusze inwestycyjne — **Dz.U. 2026 poz. 60 t.j.** ✅ [VER] RZĄD 1 2026-09-10l (⛔ KROK 2C: 2 nowelizacje po tekście jednolitym; poprzednio 2024/1034 — wygaśnięcie aktu) | Obrót instrumentami — **Dz.U. 2024 poz. 722 t.j.** ✅ [VER] RZĄD 1 2026-09-10l (⛔ KROK 2C: **11** nowelizacji po tekście jednolitym; poprzednio 2023/646 — wygaśnięcie aktu) | Oferta publiczna — Dz.U. 2025 poz. 592 t.j. ze zm. | Obligacje — **Dz.U. 2025 poz. 1667 t.j.** — RZĄD 1 ELI VER 2026-08-28 (zastępuje Dz.U. 2024 poz. 708 i dawny błędny wpis 2022.2218)

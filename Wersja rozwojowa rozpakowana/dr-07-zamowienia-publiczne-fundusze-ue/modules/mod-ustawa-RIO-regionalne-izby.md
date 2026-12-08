@@ -5,6 +5,7 @@
 **Akt:** UDJST (ustawa o dochodach jednostek samorządu terytorialnego) — t.j. Dz.U. 2026 poz. 1252.
 **Akt:** UNDFP (ustawa o odpowiedzialności za naruszenie dyscypliny finansów publicznych) — t.j. Dz.U. 2025 poz. 1484.
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
+**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 ## Akt prawny / źródło
 - Ustawa o regionalnych izbach obrachunkowych — Dz.U. 2025 poz. 7 (t.j., obwieszczenie

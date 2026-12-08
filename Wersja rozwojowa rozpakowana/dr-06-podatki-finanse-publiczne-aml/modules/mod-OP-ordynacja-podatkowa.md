@@ -10,6 +10,7 @@
 **Akt:** UKAS (ustawa o Krajowej Administracji Skarbowej) — t.j. Dz.U. 2026 poz. 1492.
 **Akt:** Kodeks karny skarbowy — t.j. Dz.U. 2025 poz. 633 (zm. po t.j.: 2026/347 od 2026-03-18 — art. 80cb, 80cc; 2026/421 od 2026-04-14 — art. 113; 2026/901 od 2026-07-21 — art. 1, 87, 122).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
+**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Status:** moduł klasy kancelaryjnej — poziom DR-03
 **Źródło weryfikacji:** Op — **Dz.U. 2026 poz. 622** (t.j. kwiecień 2026) ze zm. Dz.U. 2026 poz. 846 (MDR — patrz sekcja 6a, w życie 1.10.2026) | KKS — Dz.U. 2025 poz. 633 t.j. | PPSA — Dz.U. 2026 poz. 143

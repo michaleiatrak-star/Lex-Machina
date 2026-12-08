@@ -1,5 +1,7 @@
 # mod-DX — Obywatelstwo, paszporty, USC, ewidencja ludności i dokumenty publiczne
 
+**Stan prawny na dzień:** nieustalony w module — ustal w ELI przed powołaniem.
+
 **Hasła spraw:** wymeldowanie, zameldowanie, meldunek, wymeldować byłego partnera, paszport, dowód osobisty, PESEL, obywatelstwo polskie, akt urodzenia z zagranicy, transkrypcja.
 
 ## Status modułu

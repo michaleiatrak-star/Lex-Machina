@@ -76,6 +76,20 @@
         "${CLAUDE_PLUGIN_ROOT}/mcp-servers/dist/lex-mcp.mjs",
         "sn"
       ]
+    },
+    "lex-dzu": {
+      "command": "node",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/mcp-servers/dist/lex-mcp.mjs",
+        "dzu"
+      ]
+    },
+    "lex-bzp": {
+      "command": "node",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/mcp-servers/dist/lex-mcp.mjs",
+        "bzp"
+      ]
     }
   }
 }

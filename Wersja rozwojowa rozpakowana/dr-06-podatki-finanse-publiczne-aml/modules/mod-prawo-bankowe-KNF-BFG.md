@@ -6,6 +6,7 @@
 **Akt:** o Bankowym Funduszu Gwarancyjnym, systemie gwarantowania depozytów oraz przymusowej restru — t.j. Dz.U. 2026 poz. 620 (zm. po t.j.: 2026/1206 od 2026-09-29 — art. 2, 98, 99a; 2026/644 [OD 2030-01-10: 2026/644] — art. 2, 99a, 99b, 109, 113, 154a, 154b, 339).
 **Akt:** o nadzorze nad rynkiem finansowym — t.j. Dz.U. 2026 poz. 935 (zm. po t.j.: 2026/1206 od 2026-09-29 — art. 2, 6b, 8, 9, 9a, 10, 12, 14, 14a, 15, 15a, 17ca, 17g, 19c, 20; 2026/1003 od 2026-10-28 — art. 17g, 17h; 2026/1098 [OD 2027-01-01: 2026/1098] — art. 1, 6, 6b).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
+**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Status:** moduł klasy kancelaryjnej — poziom DR-03
 **Źródło weryfikacji:** Prawo bankowe — **Dz.U. 2026 poz. 38 t.j.** (nowelizacje 2025: poz. 1170, 1191) ✅ VER: 2026-06-05 | KNF — Dz.U. 2026 poz. 935 t.j. | BFG — Dz.U. 2026 poz. 620 t.j.

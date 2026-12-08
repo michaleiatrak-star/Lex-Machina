@@ -357,6 +357,16 @@ Prawo PL: router→v3 pierwszy, ELI każdy przepis, HYBRID-VAL przed .docx. Karn
 Domain allowlist: Claude AI -> **Settings** -> **Capabilities** -> **Additional allowed
 domains** -> set `All Domains`. Without it Claude may block direct access to the official
 sources used by HARD GATE.
+
+Without `All Domains`, allow at least these domains (sources of the `lex-*` connectors and the HARD GATE; as of 2026-12-08):
+
+| Group | Domains |
+|---|---|
+| Legislation | `api.sejm.gov.pl`, `isap.sejm.gov.pl`, `eli.gov.pl`, `dziennikiurzedowe.gov.pl` |
+| Voivodeship journals (local law) | `edzienniki.duw.pl`, `edzienniki.bydgoszcz.uw.gov.pl`, `edziennik.lublin.uw.gov.pl`, `dzienniki.luw.pl`, `dziennik.lodzkie.eu`, `edziennik.malopolska.uw.gov.pl`, `edziennik.mazowieckie.pl`, `duwo.opole.uw.gov.pl`, `edziennik.rzeszow.uw.gov.pl`, `edziennik.bialystok.uw.gov.pl`, `edziennik.gdansk.uw.gov.pl`, `dzienniki.slask.eu`, `edziennik.kielce.uw.gov.pl`, `edzienniki.olsztyn.uw.gov.pl`, `edziennik.poznan.uw.gov.pl`, `e-dziennik.szczecin.uw.gov.pl` |
+| Case law and rulings | `www.saos.org.pl`, `orzeczenia.nsa.gov.pl`, `www.sn.pl`, `orzeczenia.ms.gov.pl`, `ipo.trybunal.gov.pl`, `otkzu.trybunal.gov.pl`, `orzeczenia.uzp.gov.pl`, `orzeczenia.uodo.gov.pl`, `etpcz.ms.gov.pl`, `eureka.mf.gov.pl` |
+| Registers and procurement | `api-krs.ms.gov.pl`, `wyszukiwarka-krs.ms.gov.pl`, `wl-api.mf.gov.pl`, `dane.biznes.gov.pl`, `api.nbp.pl`, `api-sudop.uokik.gov.pl`, `rejestrumow.gov.pl`, `ezamowienia.gov.pl` |
+| EU law | `eur-lex.europa.eu`, `publications.europa.eu` |
 </details>
 
 <details>
@@ -775,6 +785,16 @@ Prawo PL: router→v3 pierwszy, ELI każdy przepis, HYBRID-VAL przed .docx. Karn
 Allowlista domen: Claude AI -> **Settings** -> **Capabilities** -> **Additional allowed
 domains** -> ustaw `All Domains`. Bez tego Claude może blokować bezpośredni dostęp do źródeł
 urzędowych używanych przez HARD GATE.
+
+Bez `All Domains` dopuść co najmniej te domeny (źródła konektorów `lex-*` i HARD GATE; stan 2026-12-08):
+
+| Grupa | Domeny |
+|---|---|
+| Legislacja | `api.sejm.gov.pl`, `isap.sejm.gov.pl`, `eli.gov.pl`, `dziennikiurzedowe.gov.pl` |
+| Dzienniki wojewódzkie (prawo miejscowe) | `edzienniki.duw.pl`, `edzienniki.bydgoszcz.uw.gov.pl`, `edziennik.lublin.uw.gov.pl`, `dzienniki.luw.pl`, `dziennik.lodzkie.eu`, `edziennik.malopolska.uw.gov.pl`, `edziennik.mazowieckie.pl`, `duwo.opole.uw.gov.pl`, `edziennik.rzeszow.uw.gov.pl`, `edziennik.bialystok.uw.gov.pl`, `edziennik.gdansk.uw.gov.pl`, `dzienniki.slask.eu`, `edziennik.kielce.uw.gov.pl`, `edzienniki.olsztyn.uw.gov.pl`, `edziennik.poznan.uw.gov.pl`, `e-dziennik.szczecin.uw.gov.pl` |
+| Orzecznictwo i interpretacje | `www.saos.org.pl`, `orzeczenia.nsa.gov.pl`, `www.sn.pl`, `orzeczenia.ms.gov.pl`, `ipo.trybunal.gov.pl`, `otkzu.trybunal.gov.pl`, `orzeczenia.uzp.gov.pl`, `orzeczenia.uodo.gov.pl`, `etpcz.ms.gov.pl`, `eureka.mf.gov.pl` |
+| Rejestry i zamówienia | `api-krs.ms.gov.pl`, `wyszukiwarka-krs.ms.gov.pl`, `wl-api.mf.gov.pl`, `dane.biznes.gov.pl`, `api.nbp.pl`, `api-sudop.uokik.gov.pl`, `rejestrumow.gov.pl`, `ezamowienia.gov.pl` |
+| Prawo UE | `eur-lex.europa.eu`, `publications.europa.eu` |
 </details>
 
 <details>

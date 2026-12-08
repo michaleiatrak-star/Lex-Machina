@@ -2,7 +2,7 @@
 
 <!-- mapy_tj:start -->
 
-## Obowiązujące teksty jednolite — DR-02 (291)
+## Obowiązujące teksty jednolite — DR-02 (289)
 
 Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite z ELI przypisane do tej dziedziny (nagłówki **Akt:** modułów oraz katalog ELI), w konwencji modułów. Indeks core-law (RAG) czyta ten plik; routing modułów — tylko MAPA-AKTOW. Brzmienie przepisu zawsze z ELI.
 
@@ -152,8 +152,6 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego — w sprawie bezpieczeństwa i higieny pracy przy organizacji i realizacji widowisk | Dz.U. 2016 poz. 1814 t.j. | — | podstawa prawna: KP |
 | Rozporządzenie Ministra Obrony Narodowej — w sprawie organizacji oraz działania Komisji Badania Wypadków Lotniczych Lotnictwa Państwowego | Dz.U. 2026 poz. 1141 t.j. | — | podstawa prawna: PrLot |
 | Rozporządzenie Ministra Obrony Narodowej — w sprawie pozbawiania cech użytkowych broni palnej innej niż strzelecka broń palna i wyrobów o przeznaczeniu wojskowym lub policyjnym | Dz.U. 2024 poz. 439 t.j. | — | podstawa prawna: o wykonywaniu działalności gospodarczej w zakresie wytwarzan |
-| Rozporządzenie Ministra Pracy i Polityki Socjalnej — w sprawie bezpieczeństwa i higieny pracy na stanowiskach wyposażonych w monitory ekranowe | Dz.U. 2025 poz. 58 t.j. | — | podstawa prawna: KP |
-| Rozporządzenie Ministra Pracy i Polityki Socjalnej — w sprawie ogólnych przepisów bezpieczeństwa i higieny pracy | Dz.U. 2003 poz. 1650 t.j.; zm. po t.j.: 2007/330 od 2007-06-20, 2008/690 od 2008-07-09, 2011/1034 od 2011-09-06, 2021/2088 od 2021-11-20, 2026/927 [OD 2027-01-11: 2026/927] | — | podstawa prawna: KP |
 | Rozporządzenie Ministra Pracy i Polityki Socjalnej — w sprawie sposobu usprawiedliwiania nieobecności w pracy oraz udzielania pracownikom zwolnień od pracy | Dz.U. 2014 poz. 1632 t.j. | — | podstawa prawna: KP |
 | Rozporządzenie Ministra Pracy i Polityki Socjalnej — w sprawie sposobu ustalania wynagrodzenia w okresie niewykonywania pracy oraz wynagrodzenia stanowiącego podstawę obliczania odszkodowań, odpraw, dodatków wyrównawczych do wynagrodzenia oraz innych należności przewidzianych w Kodeksie pracy | Dz.U. 2017 poz. 927 t.j. | — | podstawa prawna: KP |
 | Rozporządzenie Ministra Pracy i Polityki Społecznej — w sprawie bezpieczeństwa i higieny pracy przy pracach związanych z ekspozycją na promieniowanie optyczne | Dz.U. 2013 poz. 1619 t.j. | — | podstawa prawna: KP |

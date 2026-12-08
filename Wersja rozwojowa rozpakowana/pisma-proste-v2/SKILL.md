@@ -1,6 +1,6 @@
 ---
 name: pisma-proste-v2
-version: "2.36"
+version: "2.37"
 type: executive-pisma
 status: production
 description: "Proste pisma prawne i urzędowe: wezwania, wnioski, odpowiedzi i krótsze dokumenty; kompletność danych, aktualna weryfikacja prawa i walidacja przed wygenerowaniem pliku."
@@ -138,6 +138,7 @@ Nie cytuj przepisów ani orzeczeń z pamięci bez weryfikacji online.
 | **SPO-R — Rękojmia** | `references/SPO-reklamacja.md` | Rękojmia (art. 556–568 KC; przy towarze kupionym przez konsumenta — niezgodność z umową, art. 43a u.p.k.) — kod SPO-R, ten sam plik co SPO |
 | **SPO-N — Niezgodność z umową** | `references/SPO-reklamacja.md` | Niezgodność towaru z umową, Obniżenie ceny, Wymiana towaru, Naprawa towaru (art. 43b–43f u.p.k.) — kod SPO-N, ten sam plik co SPO |
 | **SPR — Odstąpienie od umowy** | `references/SPR-odstapienie.md` | Odstąpienie od umowy, Odstąp od umowy, Odstępuję od umowy, Zerwij umowę (art. 27–38 u.p.k.; art. 491, 492, 494, 395, 635, 636, 644, 656 KC) — z powodu wady towaru → SPO; wypowiedzenie umowy ciągłej → SPN |
+| **SPP — Zgłoszenie pełnomocnika** | `JUR:pisma-proste-spp-zgloszenie-pelnomocnika` | Zgłoszenie się pełnomocnika, zawiadomienie o udzieleniu pełnomocnictwa, pierwsze pismo pełnomocnika w toczącej się sprawie; obowiązkowa bramka SPP-GATE przed plikiem |
 
 ---
 
@@ -407,6 +408,8 @@ CHECKLISTA FINALNA (pisma proste)
 □ ŻĄDANIE           Jedno? Jasne? W trybie „wnoszę o" / „żądam"?
 □ ODPIS             Czy wymagany odpis dla strony przeciwnej?
 □ TYTUŁ PISMA       Spójny z treścią? WIELKIE LITERY?
+□ WYMOGI FORMALNE  Macierz elementów pisma z `JUR:wymogi-formalne-pism`: sąd+wydział, strony z rolami,
+                    elementy pierwszego pisma, sygnatura, umocowanie pełnomocnika — każdy wiersz wypełniony?
 □ PODPIS            Miejsce na podpis lub dane pełnomocnika?
 □ ZAŁĄCZNIKI        Wymienione i numerowane?
 □ M-FAKTY           Weryfikacja faktyczna wykonana? Raport wyświetlony?

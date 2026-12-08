@@ -7,6 +7,7 @@
 **Akt:** UZRFE (ustawa o zasadach realizacji zadań finansowanych ze środków europejskich 2021–2027) — t.j. Dz.U. 2025 poz. 1733.
 **Akt:** UPSPP (ustawa o postępowaniu w sprawach dotyczących pomocy publicznej) — t.j. Dz.U. 2026 poz. 500.
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
+**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Status:** moduł klasy kancelaryjnej — poziom DR-03
 **Źródło weryfikacji:** Ustawa wdrożeniowa 2021-2027 (zasady realizacji zadań finansowanych

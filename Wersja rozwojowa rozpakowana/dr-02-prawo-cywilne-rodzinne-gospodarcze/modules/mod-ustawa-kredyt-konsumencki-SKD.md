@@ -4,6 +4,7 @@
 **Inne akty:** KC — t.j. Dz.U. 2026 poz. 795 | KPC — t.j. Dz.U. 2026 poz. 468 (zm. 2026/473, 830, 1003, 1046 — w mocy, nie dotyczą art. 17 pkt 4 i art. 189; 2026/1296 — art. 17 pkt 4⁶, w brzmieniu od 2026-11-06: nowa kategoria spraw SO, pkt 4 bez zmian).
 **Brzmienie:** przed powołaniem pobierz z ELI (RZĄD 1): `isap_tekst` albo `https://api.sejm.gov.pl/eli/acts/DU/2025/1362/text.pdf` kanałem hosta; zmiany po t.j. — ELI, „Akty zmieniające” (akt bazowy DU/2011/715).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-13.
+**Stan prawny na dzień:** 2026-11-13 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 Temat dynamiczny: linia TSUE/SN zmienia się w tygodniach. Orzeczenia w tym module to snapshot — przed powołaniem sprawdź w sn.pl / curia.europa.eu / orzeczenia.ms.gov.pl.
 

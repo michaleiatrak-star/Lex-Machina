@@ -4,6 +4,7 @@
 **Akt:** KPC — t.j. Dz.U. 2026 poz. 468 (zm. po t.j., w mocy: 2026/473, 2026/830, 2026/1003, 2026/1046, 2026/1296 — art. 47 § 2 pkt 1 lit. d dodany 2026/1046 od 2026-11-05; pozostałe nie dotyczą art. 47, 367¹, 398¹⁰).
 **Akt:** KPK — t.j. Dz.U. 2026 poz. 490 (zm. po t.j., w mocy: 2026/421 od 2026-04-14 i 2026/760 od 2026-06-12 — art. 21h, 74, 213, 332, 336; 2026/638 od 2026-05-28 — art. 25; 2026/882 od 2026-07-16 — art. 607k–607zb; 2026/901 od 2026-07-21 — art. 87; nie dotyczą art. 28–30).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1; poprawki: art. 29 § 2 KPK zamiast art. 30 § 2; art. 47 § 4 KPC — zarządzenie prezesa; art. 367¹ § 1 pkt 1–3 KPC — trzy odrębne kategorie; reguła posiedzenia niejawnego z art. 367¹ § 2 dotyczy apelacji).
+**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 v1.0.0 (dodany 2026-08-07, na żądanie użytkownika)
 
 Zweryfikowano 2026-08-07 (ZASADA 14): Rząd 2B — arslege.pl/lexlege.pl

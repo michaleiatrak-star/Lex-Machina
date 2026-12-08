@@ -7,6 +7,7 @@
 **Akt:** UOIN (ustawa o ochronie informacji niejawnych) — t.j. Dz.U. 2025 poz. 1209.
 **Akt:** UDA (ustawa o działaniach antyterrorystycznych) — t.j. Dz.U. 2025 poz. 194 (zm. po t.j.: 2026/815 od 2026-07-04 — art. 2, 4, 5, 12, 15, 16, 17).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
+**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 Status: moduł prawa polskiego klasy wzorcowej. Stan metodyczny: 2026-05-28. Źródła prawa muszą być każdorazowo weryfikowane w ELI (RZĄD 1) / Dzienniku Ustaw; LEX/Legalis dopuszczalne pomocniczo przy braku praktycznego dostępu do aktu albo dla komentarza.
 

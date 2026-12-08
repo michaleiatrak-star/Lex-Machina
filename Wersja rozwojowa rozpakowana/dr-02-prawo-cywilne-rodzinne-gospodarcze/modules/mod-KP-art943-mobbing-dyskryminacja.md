@@ -4,6 +4,7 @@
 **Akt:** KPC — t.j. Dz.U. 2026 poz. 468 (zm. po t.j., w mocy: 2026/473, 2026/830 od 2026-07-08; 2026/1003 od 2026-10-28; 2026/1046 od 2026-11-05 — art. 47 § 2 pkt 1 lit. d, 461 § 1¹, 477⁶ᵃ; 2026/1296 od 2026-11-06).
 **Akt:** KSCU (ustawa o kosztach sądowych w sprawach cywilnych) — t.j. Dz.U. 2025 poz. 1228 (zm. 2026/473 od 2026-07-08 — art. 35 ust. 2, 36a, 96 ust. 1 pkt 8; 2026/1003 od 2026-10-28 — art. 3, 32; 2026/346 [OD 2028-09-30: 2026/346] — art. 52, 53, 55; art. 35 ust. 1 i 96 ust. 1 pkt 4 bez zmian).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1; ⛔ moduł opierał się na brzmieniu art. 94³ sprzed 2026-11-05: „uporczywe i długotrwałe”, pięć łącznych przesłanek, zadośćuczynienie tylko przy rozstroju zdrowia, odszkodowanie przy rozwiązaniu umowy — zastąpione brzmieniem nadanym przez 2026/1046; przejściowe: art. 3 noweli — nowe przepisy także do nękania rozpoczętego przed 2026-11-05 i trwającego po tej dacie; art. 5 — postępowania wszczęte wcześniej: KPC w dotychczasowym brzmieniu).
+**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 **Data weryfikacji online:** 2026-06-05
 **ZASADA:** Każde brzmienie przepisu przed powołaniem → isap.sejm.gov.pl
 **Uwaga:** Mobbing jest uregulowany w KP — ale jako roszczenie majątkowe trafia do DR-02 (prawo cywilne). Prawo pracy → DR-04.

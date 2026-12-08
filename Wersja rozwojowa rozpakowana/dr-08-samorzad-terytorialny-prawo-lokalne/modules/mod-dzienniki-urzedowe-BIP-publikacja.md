@@ -4,6 +4,7 @@
 **Akt:** UOAN (ustawa o ogłaszaniu aktów normatywnych) — t.j. Dz.U. 2019 poz. 1461 (zm. po t.j.: 2026/912 od 2026-07-31 — art. 13).
 **Akt:** UDIP (ustawa o dostępie do informacji publicznej) — t.j. Dz.U. 2022 poz. 902 (zm. po t.j.: 2025/1844 od 2026-07-01 — art. 10).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
+**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Status:** moduł klasy kancelaryjnej — poziom DR-03
 **Źródło weryfikacji:** Ustawa o ogłaszaniu aktów normatywnych — weryfikuj aktualny t.j. w ELI (RZĄD 1)
@@ -37,6 +38,9 @@ WYŁĄCZNIE w BIP (akty wewnętrzne, nieobowiązujące powszechnie):
   □ Protokoły sesji, sprawozdania, informacje
 
 Portal: https://dziennikiurzedowe.gov.pl — portal wszystkich dzienników urzędowych woj.
+Konektor `lex-dzu` (pakiet prawo-polskie-v2, 2026-12-08): `dzu_szukaj` + `dzu_akt` — wyszukiwanie w roczniku dziennika,
+data aktu i data ogłoszenia, powiązania (uchylenia, sprostowania, rozstrzygnięcia nadzorcze), treść z urzędowego PDF.
+Ścieżka: `shared/PRAWO-HARDGATE-AKT-MIEJSCOWY.md` B-L0. ERROR / „NIEPEŁNE” ≠ brak aktu.
 ⚡ KOREKTA 2026-09-01g (F-154): do 2026-09-01 moduł podawał adres
 `dzienniki.gov.pl`. Portalem prowadzonym przez RCL jest
 `dziennikiurzedowe.gov.pl` (dawniej `dziennikiurzedowe.rcl.gov.pl`).

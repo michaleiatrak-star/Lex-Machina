@@ -1,5 +1,7 @@
 # mod-DO — Sądy — administracja sądowa, sekretariaty, Portal Informacyjny, doręczenia i dostęp do akt
 
+**Stan prawny na dzień:** nieustalony w module — ustal w ELI przed powołaniem.
+
 ## Status modułu
 
 Moduł prawa polskiego klasy eksperckiej. Stosować analogicznie do modułów prawa pracy i prawa karnego: intake → akty prawne → procedura → dowody → strategia → ryzyka → orzecznictwo → checklisty → workflow.

@@ -1,5 +1,7 @@
 # CHANGELOG — audyt-systemu-v4
 
+- 6.280 (2026-12-08): Zgł. #172 pkt 3/4/6/7/8/11: nagłówek „Stan prawny na dzień” w modułach DR (T45 D); WT 2002→2026 tabela odpowiedników (DU/2026/1579); konektory lex-dzu (dzienniki wojewódzkie) i lex-bzp (BZP); moduły BHP-oświetlenie-monitory (t.j. 2003/1650, 2025/58, 2026/927) i termomodernizacja-CEEB (t.j. 2026/920); lista domen w README (ELI 2026-12-08)
+- 6.279 (2026-12-08): mapa Dz.U.: rozp. WT 2026 Dz.U. 2026 poz. 1579 (ELI 2026-12-08)
 - 6.278 (2026-12-02): Akty spoza map, plan P1: 36 przepisów wprowadzających (przepisy intertemporalne) w modułach zbiorczych DR-01..DR-13
 - 6.277 (2026-12-02): Akty spoza map, plan P1: 27 ustaw z ELI — moduły, MAPA-AKTOW, MAPA-POKRYCIA, ROUTING-MAP, mapa_dzu, KATALOG-TJ
 - 6.276 (2026-12-01): audit_tj_inventory: wiersze map „Dz.U. … ze zm.” bez dopisku t.j. sprawdzane (akt bez t.j. poprawny, ogłoszony t.j. zgłaszany jako NEWER_TJ); zgł. Windows 2026-12 pkt 7

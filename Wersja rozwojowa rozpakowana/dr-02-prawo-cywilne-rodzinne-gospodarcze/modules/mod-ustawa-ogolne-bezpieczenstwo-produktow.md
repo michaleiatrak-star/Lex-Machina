@@ -10,6 +10,7 @@ source_policy: "RZĄD 1 only"
 
 **Akt:** ustawa o nadzorze nad ogólnym bezpieczeństwem produktów — Dz.U. 2025 poz. 1826 (akt pierwotny, bez t.j.; w życie 3.01.2026; po ogłoszeniu bez zmian, ELI 2026-12-02).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z tekstem ELI DU/2025/1826 (2026-12-02).
+**Stan prawny na dzień:** 2026-12-02 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 ## 1. Źródło i zakres
 

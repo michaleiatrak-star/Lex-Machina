@@ -1,6 +1,6 @@
 ---
 name: analizator-umow-v1
-version: "1.57"
+version: "1.58"
 type: executive-umowy
 status: production
 description: "Analiza, redakcja, negocjacje i generowanie umów oraz dokumentów korporacyjnych, HR i RODO: ryzyka klauzul, B2B/B2C, praca, najem, IT/SaaS, IP, founders, finansowanie i PZP."
@@ -217,6 +217,7 @@ ST-INIT: zainicjuj podzbiór REJESTRU właściwy dla wykrytego trybu:
 | Zamówienia publiczne / PZP / FIDIC | **J7** | `view JUR:umowy-j7-pzp` |
 | Umowa konsumencka B2C (sprzedaż, OWU, treść cyfrowa, reklamacja, odstąpienie) | **J8** | `view JUR:umowy-j8-b2c` |
 | Własność intelektualna: przeniesienie praw autorskich, licencje, IP (art. 41–68 PrAut), utwory nie-software (grafika, tekst, foto, muzyka, projekt) | **J9** | `view references/mod-J9-ip-prawa-autorskie.md` |
+| Kod tworzony z udziałem AI (GenAI, asystent kodu): autorstwo, test wkładu twórczego, klauzule zamawiającego i wykonawcy, dowody (commity, zapisy rozmów z modelem, ADR) | **J9a** | `view JUR:umowy-j9a-kod-ai` |
 | Ubezpieczenia: OWU/polisy majątkowe i życiowe poza B2C (mienie firmy, OC, D&O, cargo, UFK/IBIP, grupowe) | **J10** | `view JUR:umowy-j10-ubezpieczenia` |
 | Founders' agreement, umowa spółki/statut (akt założycielski), umowa spółki cywilnej, regulamin zarządu/RN/rady dyrektorów/walnego | **J20** | `view JUR:umowy-fa-founders-dokumenty-zalozycielskie` |
 | RODO: polityka prywatności, klauzule informacyjne, RCP/RCO, PBI, upoważnienia, IOD, naruszenia, archiwizacja/retencja, regulamin pracy/wynagradzania/ZFŚS/monitoringu | **J21** | `view JUR:umowy-j21-rodo-archiwizacja-regulaminy` |

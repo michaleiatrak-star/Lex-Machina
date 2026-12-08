@@ -2,6 +2,7 @@
 
 **Akt:** UKWH (ustawa o księgach wieczystych i hipotece) — t.j. Dz.U. 2026 poz. 1066 (zm. 2025/1669 [OD 2027-04-02: 2025/1669] — art. 36⁴ ust. 8 pkt 25; 2025/1792 [OD 2027-06-17: 2025/1792] — art. 26 ust. 4; nie dotyczą art. 3, 5–9).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1).
+**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Stan operacyjny:** 2026-08-28  
 **Źródło kanoniczne:** ELI — ustawa z 6.07.1982 r. o księgach wieczystych i hipotece, Dz.U. 2026 poz. 1066 t.j.  

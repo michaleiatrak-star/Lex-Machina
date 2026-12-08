@@ -4,6 +4,7 @@
 **Akt:** USG — t.j. Dz.U. 2026 poz. 662 (zm. 2026/912 od 2026-07-31 — art. 10b ust. 1; 2026/1273 [OD 2027-03-30: 2026/1273] — art. 36, 37, 37d, 37e; nie dotyczy art. 90–102).
 **Akt:** USP — t.j. Dz.U. 2025 poz. 1684 (zm. 2026/252 od 2026-04-03 — art. 6a, 6b; 2026/912 od 2026-07-31 — art. 6b ust. 1 (związek metropolitalny pomorski)).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1; poprawka: skarga na uchwałę kolegium RIO do WSA, nie do NSA — art. 98 ust. 1 USG, art. 13 PPSA).
+**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 **Inne akty (nagłówek dawny):** USG — Dz.U. 2026 poz. 662 t.j. | USP — Dz.U. 2025 poz. 1684 t.j. | USW — Dz.U. 2026 poz. 720 t.j. | Ustawa o Wojewodzie — Dz.U. 2025 poz. 428 t.j. | Ustawa o RIO — Dz.U. 2025 poz. 7 t.j. | ✅ ELI 2026-08-25
 **Data weryfikacji online:** 2026-06-05
 **Zasada:** Każde brzmienie przepisu przed powołaniem → isap.sejm.gov.pl

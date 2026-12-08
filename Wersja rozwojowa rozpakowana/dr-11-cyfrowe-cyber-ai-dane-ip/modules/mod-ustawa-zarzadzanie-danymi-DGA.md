@@ -10,6 +10,7 @@ source_policy: "RZĄD 1 only"
 
 **Akt:** ustawa o zarządzaniu danymi — Dz.U. 2026 poz. 548 (akt pierwotny, bez t.j.; w życie 23.07.2026; bez zmian, ELI 2026-12-02).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z tekstem ELI DU/2026/548 (2026-12-02).
+**Stan prawny na dzień:** 2026-12-02 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 Stosuje rozporządzenie (UE) 2022/868 (DGA). Nie myl z ustawą o otwartych danych i ponownym wykorzystywaniu informacji sektora publicznego — DGA dotyczy danych chronionych (tajemnice, dane osobowe, prawa własności intelektualnej) w posiadaniu sektora publicznego, usług pośrednictwa danych i altruizmu danych.
 

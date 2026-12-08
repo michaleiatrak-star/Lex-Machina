@@ -85,7 +85,7 @@ prawo.pl — dosłowny tekst rozporządzenia).
   niepełnosprawnych (sekcja 2) i wymogów apteki (sekcja 4)
   ⛔ [2026-10-04] Rozp. WT z 12.04.2002 NIE OBOWIĄZUJE od 20.09.2026
   (art. 66 ustawy o dostępności, 84 mies.; ELI DU/2002/690 NOT_IN_FORCE);
-  nowe rozp. — brak w ELI na 2026-10-04 (F-224); dawne WT tylko w trybie
+  nowe WT: Dz.U. 2026 poz. 1579 (w mocy od 1.12.2026; sprawy sprzed 1.12.2026 – § 394: WT 2002 w brzmieniu z 20.09.2026, chyba że inwestor wnioskuje o nowe) [VER: ELI DU/2026/1579, 2026-12-08]; dawne WT tylko w trybie
   art. 102a–102c PrBud (Dz.U. 2026 poz. 1161, 18 mies., oświadczenie
   inwestora) → `mod-PrBud-uzupelnienie-pokrycia-2026` § 9a. Numery §
   niżej dotyczą rozp. z 2002 r.

@@ -10,6 +10,7 @@ source_policy: "RZĄD 1 only"
 
 **Akt:** USN (ustawa o Sądzie Najwyższym) — t.j. Dz.U. 2024 poz. 622 (zm. 2026/26 [OD 2027-01-01: 2026/26] — art. 38, 51; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 51; urlopy i uprawnienia rodzicielskie sędziów).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1).
+**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 ## Źródło
 

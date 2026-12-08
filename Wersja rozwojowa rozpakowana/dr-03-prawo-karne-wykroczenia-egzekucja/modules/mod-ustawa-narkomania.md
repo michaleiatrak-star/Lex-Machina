@@ -4,6 +4,7 @@
 **Akt:** KPK — t.j. Dz.U. 2026 poz. 490 (zm. po t.j., w mocy: 2026/421 od 2026-04-14 i 2026/760 od 2026-06-12 — art. 21h, 74, 213, 332, 336; 2026/638 od 2026-05-28 — art. 25; 2026/882 od 2026-07-16 — art. 607k–607zb; 2026/901 od 2026-07-21 — art. 87).
 **Akt:** UPN (ustawa o przeciwdziałaniu narkomanii) — t.j. Dz.U. 2023 poz. 1939 (zm. 2026/1004 od 2026-08-27 — m.in. art. 1–4, 17, 24–24b, 28–28g, 37, 40a, 42–45, 47c, 47f, 52b, 57, 65, 70a).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: zagrożenia karą i terminy porównane z t.j.).
+**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 ## Akt prawny
 **Ustawa z 29.07.2005 r. o przeciwdziałaniu narkomanii**

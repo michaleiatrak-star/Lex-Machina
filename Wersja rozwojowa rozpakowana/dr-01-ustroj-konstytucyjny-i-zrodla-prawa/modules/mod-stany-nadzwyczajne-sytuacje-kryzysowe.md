@@ -8,6 +8,7 @@
 **Akt:** USWoj (ustawa o stanie wojennym) — t.j. Dz.U. 2026 poz. 1543 (stan prawny 16.11.2026; obejmuje zm. 2026/252 — art. 12a (cyberbezpieczeństwo)).
 **Akt:** UZK (ustawa o zarządzaniu kryzysowym) — t.j. Dz.U. 2026 poz. 574 (zm. 2026/815 od 2026-07-04 — m.in. art. 3, uchylone art. 5–6d, nowe rozdziały (odporność podmiotów krytycznych); 2026/1206 [OD 2027-01-11: 2026/1206] — załącznik, sektor bankowy).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1; art. 228–232 Konstytucji odczytane z tekstu ogłoszonego).
+**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 **Wersja:** 1.0 | **Dodano:** 2026-07-17
 **Rola w systemie:** czwarty moduł w rodzinie DR-01 poświęconej prawu
 międzyczasowemu/kolizyjnemu, obok `mod-ZTP-przepisy-przejsciowe-doktryna.md`

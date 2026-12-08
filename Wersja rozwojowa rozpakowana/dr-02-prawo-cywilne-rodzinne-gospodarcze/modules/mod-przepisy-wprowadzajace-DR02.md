@@ -16,6 +16,7 @@ source_policy: "RZĄD 1 only"
 **Akt:** Przepisy wprowadzające ustawę o zasadach zarządzania mieniem państwowym — Dz.U. 2016 poz. 2260 (akt pierwotny, bez t.j.; ELI 2026-12-02).
 **Akt:** Przepisy wprowadzające ustawę o działalności pożytku publicznego i o wolontariacie — Dz.U. 2003 poz. 874 (akt pierwotny, bez t.j.; ELI 2026-12-02).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Odczyt z tekstów ELI (tekst pierwotny). Ustawy były nowelizowane — przed powołaniem sprawdź brzmienie w aktach zmieniających (ELI: „Akty zmieniające”).
+**Stan prawny na dzień:** 2026-12-02 (weryfikacja w ELI (verified_on); zmiany późniejsze sprawdź w ELI).
 
 ## Kiedy sięgać
 

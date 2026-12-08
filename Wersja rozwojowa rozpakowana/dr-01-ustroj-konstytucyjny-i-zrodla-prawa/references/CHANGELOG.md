@@ -1,5 +1,6 @@
 # CHANGELOG — dr-01-ustroj-konstytucyjny-i-zrodla-prawa
 
+- 3.30 (2026-12-08): Zgł. #172 pkt 3/4/6/7/8/11: nagłówek „Stan prawny na dzień” w modułach DR (T45 D); WT 2002→2026 tabela odpowiedników (DU/2026/1579); konektory lex-dzu (dzienniki wojewódzkie) i lex-bzp (BZP); moduły BHP-oświetlenie-monitory (t.j. 2003/1650, 2025/58, 2026/927) i termomodernizacja-CEEB (t.j. 2026/920); lista domen w README (ELI 2026-12-08)
 - 3.29 (2026-12-02): Akty spoza map, plan P1: 36 przepisów wprowadzających (przepisy intertemporalne) w modułach zbiorczych DR-01..DR-13
 - 3.28 (2026-12-01): Mapa Dz.U.: nowe t.j. FUS 2026/1533 i ustawy o stanie wojennym 2026/1543 (ELI), poprzednie t.j. oznaczone jako zastąpione
 - 3.27 (2026-12-01): Nowe teksty jednolite z ELI: ustawa o emeryturach i rentach z FUS Dz.U. 2026 poz. 1533 (stan prawny 27.10.2026, obejmuje 2026/26 i 2026/425; przepisy 2026/26 od 1.01.2027 jako brzmienie przyszłe) i ustawa o stanie wojennym Dz.U. 2026 poz. 1543 (stan prawny 16.11.2026, obejmuje 2026/252)

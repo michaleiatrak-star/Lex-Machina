@@ -1,5 +1,7 @@
 # mod-KPC-prawomocnosc-granice-apelacji
 
+**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+
 **Wersja:** 1.0.0 | **Dodano:** 2026-08-14 (NAPRAWA — F-65: raport
 zewnętrzny KPC wskazał prawomocność orzeczeń [art. 365-366] i granice
 apelacji [art. 378, 382-386] jako krytyczne luki — bez podstawy

@@ -1,5 +1,7 @@
 # mod-BI — Kontroler kompletności prawa polskiego
 
+**Stan prawny na dzień:** nieustalony w module — ustal w ELI przed powołaniem.
+
 **Status:** moduł nadrzędny dla `prawo-polskie-v2`.
 
 ## Cel

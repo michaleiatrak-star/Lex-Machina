@@ -7,6 +7,7 @@
 **Akt:** UInic (ustawa o wykonywaniu inicjatywy ustawodawczej przez obywateli) — t.j. Dz.U. 2018 poz. 2120.
 **Akt:** Konstytucja RP — Dz.U. 1997 nr 78 poz. 483 (art. 11, 13, 118, 125, 235).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1; poprawki: projekt obywatelski nie przepada z końcem kadencji — art. 4 ust. 3 UInic; próg ważności referendum odwołującego organ — 3/5 udziału, nie 3/5 głosów „za” (art. 55 ust. 2 URefLok); referendum zatwierdzające zmianę Konstytucji — wniosek podmiotów z art. 235 ust. 1, zarządza Marszałek Sejmu).
+**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 **Zasada:** Każde brzmienie przepisu przed powołaniem → isap.sejm.gov.pl
 
 ---

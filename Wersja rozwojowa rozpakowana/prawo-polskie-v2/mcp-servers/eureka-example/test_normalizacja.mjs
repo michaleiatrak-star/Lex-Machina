@@ -1,8 +1,10 @@
-// Fixture'y: PRAWDZIWE odpowiedzi EUREKA z 2026-09-27 (fixtures/). Treść dokumentów ucięta do 6000 zn.
+// Fixture'y: PRAWDZIWE odpowiedzi EUREKA z 2026-09-27 (fixtures.json). Treść dokumentów ucięta do 6000 zn.
 import { normalizujSygnature, normalizujWyszukiwanie, normalizujDokument, mapujStatus } from "./eureka-mcp-server.js";
 import assert from "node:assert";
 import { readFileSync } from "node:fs";
-const fx = (n) => JSON.parse(readFileSync(new URL(`./fixtures/${n}.json`, import.meta.url)));
+// Wszystkie fixture'y w jednym pliku fixtures.json (klucz = dawna nazwa pliku; limit plików T41).
+const FX = JSON.parse(readFileSync(new URL("./fixtures.json", import.meta.url), "utf8"));
+const fx = (n) => structuredClone(FX[n]);
 const SYG = "0112-KDIL1-1.4012.678.2026.1.WK";
 
 { const w = normalizujSygnature(fx("syg_pelna"), SYG);

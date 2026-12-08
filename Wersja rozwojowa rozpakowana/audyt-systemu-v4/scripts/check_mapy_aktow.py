@@ -16,7 +16,9 @@ Kontrole (dla każdego `dr-*/MAPA-AKTOW.md`; dla `prawo-polskie-v2/ROUTING-MAP.m
   B. POKRYCIE — każdy plik `modules/*.md` danego DR występuje w kolumnie „Moduł” tabeli mapy.
   C. ROZWIĄZYWALNOŚĆ — każdy `mod-…` w kolumnie „Moduł” istnieje w `modules/` tego DR albo
      w innym skillu (odesłanie międzydziedzinowe — raportowane informacyjnie, nie FAIL).
-Offline, deterministyczny. Kod wyjścia 1 przy błędzie A, B lub C.
+  D. STAN PRAWNY — każdy plik `modules/*.md` ma w pierwszych 40 wierszach
+     `**Stan prawny na dzień:** RRRR-MM-DD` albo jawne „nieustalony” (zgł. #172 pkt 3).
+Offline, deterministyczny. Kod wyjścia 1 przy błędzie A, B, C lub D.
 """
 import argparse, glob, os, re, sys
 
@@ -57,6 +59,8 @@ def tables(path):
 
 MOD = re.compile(r'mod-[A-Za-z0-9_][A-Za-z0-9_-]*[A-Za-z0-9_]')
 
+STAN = re.compile(r'^\*\*Stan prawny na dzień:\*\* (\d{4}-\d{2}-\d{2}|nieustalony)', re.M)
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--repo-root', default=os.environ.get('LEX_MACHINA_ROOT') or os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..')))
@@ -93,6 +97,10 @@ def main():
             miss = [m for m in have if m not in in_col]
             msgs += [f'  ⛔ B: moduł bez wiersza w kolumnie „Moduł”: {m}' for m in miss]
             e += len(miss)
+            for m in have:
+                head = '\n'.join(open(os.path.join(root, skill, 'modules', m + '.md'), encoding='utf-8').read().split('\n')[:40])
+                if not STAN.search(head):
+                    msgs.append(f'  ⛔ D: moduł bez „**Stan prawny na dzień:**” w nagłówku: {m}'); e += 1
             cross = []
             for m, n in sorted(in_col.items()):
                 if m in have: continue

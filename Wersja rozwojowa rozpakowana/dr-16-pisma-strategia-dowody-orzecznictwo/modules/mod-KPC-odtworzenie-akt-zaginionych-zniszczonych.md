@@ -1,6 +1,7 @@
 # mod-KPC-odtworzenie-akt-zaginionych-zniszczonych
 
 **Wersja:** 1.0 | **Dodano:** 2026-07-18
+**Stan prawny na dzień:** 2026-07-18 (data dodania modułu; brak późniejszej weryfikacji; zmiany późniejsze sprawdź w ELI).
 **Rola w systemie:** odpowiedź na pytanie użytkownika o "odtwarzanie
 dokumentów" — dotąd całkowita luka mimo istnienia odrębnej Księgi KPC
 poświęconej wyłącznie tej procedurze.

@@ -7,6 +7,7 @@
 **Akt:** KPA (Kodeks postępowania administracyjnego) — t.j. Dz.U. 2025 poz. 1691.
 **Akt:** KK (Kodeks karny) — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j.: 2026/1466 [OD 2026-11-21: 2026/1466] — art. 42, 84).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
+**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 Status: moduł prawa polskiego klasy wzorcowej. Stan metodyczny: 2026-05-28. Źródła prawa muszą być każdorazowo weryfikowane w ELI (RZĄD 1) / Dzienniku Ustaw; LEX/Legalis dopuszczalne pomocniczo przy braku praktycznego dostępu do aktu albo dla komentarza.
 
@@ -102,8 +103,8 @@ BUDOWA SZAMBA (zbiornika bezodpływowego) — WYMOGI FORMALNE:
     miasta na prawach powiatu) — art. 29 ust. 1 pkt 3 w zw. z art. 30
     ust. 1 PrBud
   → ODLEGŁOŚCI (rozporządzenie ws. warunków technicznych budynków —
-    ⛔ rozp. z 12.04.2002 nie obowiązuje od 20.09.2026; nowe — brak
-    w ELI na 2026-10-04 (F-224); przejściowo art. 102a–102b PrBud,
+    ⛔ rozp. z 12.04.2002 nie obowiązuje od 20.09.2026; nowe WT – Dz.U. 2026 poz. 1579
+    (od 1.12.2026; sprawy sprzed – § 394); przejściowo art. 102a–102b PrBud,
     Dz.U. 2026 poz. 1161 → `mod-PrBud-uzupelnienie-pokrycia-2026` § 9a):
     min. **5 M** od okien/drzwi zewnętrznych budynków przeznaczonych
     na pobyt ludzi; min. **2 M** od granicy działki sąsiedniej

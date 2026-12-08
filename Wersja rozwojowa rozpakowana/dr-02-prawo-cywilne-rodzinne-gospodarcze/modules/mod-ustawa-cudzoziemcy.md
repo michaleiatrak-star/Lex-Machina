@@ -2,6 +2,7 @@
 
 **Akt:** UCudz (ustawa o cudzoziemcach) — t.j. Dz.U. 2025 poz. 1079 (zm. 2025/1794 od 2026-01-01 — m.in. art. 2, 3, 7, 13, 24, 58–58b, 64a, 99, 104–105, 144–144a; 2026/203 od 2026-03-05 — m.in. art. 25–25a, 60, 77c–77d, 87–87a, 113b–113c, 120b–120c, 207a–207b, 223–223a, 299, 334, 449–451).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1; poprawka: pobyt stały — przesłanki z art. 195 ust. 1, brak ogólnej ścieżki „5 lat pobytu”).
+**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Zakres modułu (DR-02):** Uprawnienia do pracy cudzoziemców, typy zezwoleń, kary dla pracodawcy, ścieżka odwoławcza od decyzji UW → SZUSC → WSA. Koncentracja na relacji pracodawca–cudzoziemiec i legalizacji zatrudnienia.
 **Wersja kanoniczna (pełna) — prawo administracyjne, wydalenie, procedura, pełna taksonomia tytułów pobytowych:** `dr-05` → `mod-ustawa-cudzoziemcy.md`

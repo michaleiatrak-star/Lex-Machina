@@ -4,6 +4,7 @@
 **Akt:** UTK (ustawa o organizacji i trybie postępowania przed TK) — t.j. Dz.U. 2019 poz. 2393 (po t.j. bez zmian, ELI 2026-11-14).
 **Akt:** USTK (ustawa o statusie sędziów TK) — t.j. Dz.U. 2018 poz. 1422 (zm. 2026/26 [OD 2027-01-01: 2026/26] — art. 32; nie dotyczy skargi konstytucyjnej).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1).
+**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 ## Zakres
 

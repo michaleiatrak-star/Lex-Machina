@@ -1,5 +1,7 @@
 # Moduł — Wzory pism procesowych i formalne wymogi KPC
 
+**Stan prawny na dzień:** 2026-12-08 (najpóźniejsza weryfikacja ELI/VER w nagłówku; zmiany późniejsze sprawdź w ELI).
+
 ## Akt prawny / źródło
 - Kodeks postępowania cywilnego — Dz.U. 2026 poz. 468 (t.j.)
   ✅ [VER: isap.sejm.gov.pl, 2026-05-31]
@@ -9,14 +11,16 @@
 
 ## Zakres — wymogi formalne pisma procesowego (art. 126 KPC)
 
-Każde pismo procesowe musi zawierać:
-1. Oznaczenie sądu, do którego jest skierowane (wydziału, sygnatury jeśli sprawa w toku)
-2. Imię i nazwisko / firma stron, ich przedstawicieli ustawowych i pełnomocników
-3. Oznaczenie rodzaju pisma (pozew, wniosek, odpowiedź na pozew, apelacja...)
-4. Osnowę wniosku lub oświadczenia (żądanie)
-5. W pierwszym piśmie: oznaczenie miejsca zamieszkania / siedziby, NIP/PESEL (przedsiębiorca)
-6. Podpis strony lub jej przedstawiciela / pełnomocnika
-7. Wymienienie załączników
+Kwalifikatory wg t.j. Dz.U. 2026 poz. 468 [VER: ELI DU/1964/296, 2026-12-08]; pełna macierz i układ graficzny:
+`JUR:wymogi-formalne-pism` (FORMAL-CHECK § 2a).
+- § 1: sąd; strony, przedstawiciele ustawowi i pełnomocnicy; rodzaj pisma; osnowa wniosku/oświadczenia;
+  fakty i dowód na każdy fakt (gdy konieczne); podpis; wymienienie załączników (§ 1¹ – dołączenie).
+- § 2 (pierwsze pismo w sprawie): przedmiot sporu; miejsce zamieszkania/siedziba i adresy stron (pkt 1)
+  oraz przedstawicieli i pełnomocników (pkt 1¹); PESEL/NIP powoda – osoby fizycznej (pkt 2); KRS / inny rejestr / NIP
+  powoda niebędącego osobą fizyczną (pkt 3).
+- § 2¹ (dalsze pisma): sygnatura akt.
+- § 3: pełnomocnik, który wcześniej nie złożył pełnomocnictwa – pełnomocnictwo lub uwierzytelniony odpis
+  (e-pismo: elektroniczne) i numer wpisu na listę (adwokat, radca prawny, rzecznik patentowy); art. 89 § 1 – odpis dla strony przeciwnej.
 
 ## Wzory pism (dotyczy pisma-procesowe-v3 i pisma-proste-v2)
 

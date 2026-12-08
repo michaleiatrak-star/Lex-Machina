@@ -1,8 +1,10 @@
-// Fixture'y: PRAWDZIWE odpowiedzi Sejm ELI z 2026-09-27 (fixtures/). AUDYT-2026-09-27o.
+// Fixture'y: PRAWDZIWE odpowiedzi Sejm ELI z 2026-09-27 (fixtures.json). AUDYT-2026-09-27o.
 import { normalizujOdpowiedzELI, mapujStatusEli } from "./isap-eli-mcp-server.js";
 import assert from "node:assert";
 import { readFileSync } from "node:fs";
-const fx = (n) => JSON.parse(readFileSync(new URL(`./fixtures/${n}.json`, import.meta.url)));
+// Wszystkie fixture'y w jednym pliku fixtures.json (klucz = dawna nazwa pliku; limit plików T41).
+const FX = JSON.parse(readFileSync(new URL("./fixtures.json", import.meta.url), "utf8"));
+const fx = (n) => structuredClone(FX[n]);
 const kc = fx("eli_DU_1964_93"), tj = fx("eli_DU_2026_795"), tjStary = fx("eli_DU_2025_1071");
 
 { assert.match(tj.title, /jednolitego tekstu ustawy\s*[–-]\s*Kodeks cywilny/, "fixture t.j. dotyczy KC");
@@ -33,12 +35,18 @@ const kc = fx("eli_DU_1964_93"), tj = fx("eli_DU_2026_795"), tjStary = fx("eli_D
 
 { assert.strictEqual(normalizujOdpowiedzELI([]).status, "NOT_FOUND");
   console.log("OK: brak pozycji → NOT_FOUND z zastrzeżeniem"); }
+import { eliZCytatu } from "./isap-eli-mcp-server.js";
+{ const m = { "Dz.U. 2024 poz. 100": "DU/2024/100", "Dz. U. z 2024 r. poz. 100": "DU/2024/100", "Dz.U.2026 poz.1579": "DU/2026/1579",
+    "Dz.U. 2002 Nr 75 poz. 690": "DU/2002/690", "M.P. 2024 poz. 5": "MP/2024/5", "du/2024/0100": "DU/2024/100",
+    "Kodeks cywilny": null, "I CSK 123/23": null, "Dz.U. 2024": null };
+  for (const [k, v] of Object.entries(m)) assert.strictEqual(eliZCytatu(k), v, k);
+  console.log("OK: powołanie Dz.U./M.P. w query → ELI (deterministycznie), tytuł i sygnatura → null"); }
 console.log("\nWSZYSTKIE TESTY JEDNOSTKOWE (bez sieci) PRZESZŁY");
 
 // ── isap_tekst: wycinek PRAWDZIWEGO tekstu PDF t.j. KC (DU 2026 poz. 795, pdfjs, 2026-09-28) ─────
 import { podzielObwieszczenie, artykulObowiazujacy, normalizujNumerArt } from "./isap-eli-mcp-server.js";
 const wytnijArtykul = (z, n) => artykulObowiazujacy({ zalacznik: z, przypisy: {} }, n)?.tresc ?? null;
-{ const t = readFileSync(new URL("./fixtures/tj_kc_2026_795_wycinek.txt", import.meta.url), "utf8");
+{ const t = FX["tj_kc_2026_795_wycinek.txt"];
   const o = podzielObwieszczenie(t);
   assert.strictEqual(o.stan_prawny_na, "19 maja 2026");
   assert.match(o.nie_obejmuje, /^2\. Podany w załączniku/); assert.match(o.nie_obejmuje, /Dz\. U\. poz\. 1172/);

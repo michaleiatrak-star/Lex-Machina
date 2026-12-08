@@ -6,6 +6,7 @@
 **Akt:** OfPubl (ustawa o ofercie publicznej) — t.j. Dz.U. 2025 poz. 592 (zm. 2026/644 — art. 4; 2026/1034 — art. 68, rozdz. 4aa, art. 96e; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 6a; 2026/1074 [OD 2027-02-11: 2026/1074] — art. 93–93c; 2026/176 [OD 2027-02-18: 2026/176] — art. 91).
 **Brzmienie:** przed powołaniem pobierz z ELI (RZĄD 1): KSH `https://api.sejm.gov.pl/eli/acts/DU/2024/18/text.html`; OfPubl `https://api.sejm.gov.pl/eli/acts/DU/2025/592/text.pdf` (t.j. tylko w PDF); zmiany po t.j. — ELI, „Akty zmieniające” aktów DU/2000/1037 i DU/2005/1539.
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14. Część strategiczna (sekcje 2–3, 5) to praktyka i doktryna, nie normy — nie powołuj jej jako przepisu.
+**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Pułapka czasu (2026/176, od 2027-02-18):** art. 337 § 2 i art. 351 § 1 KSH tracą odniesienie do akcji **imiennych** (po zmianie: ograniczenie rozporządzania dotyczy akcji oznaczonych w statucie liczbą i odrębnym oznaczeniem z art. 55 u.o.i.f.; nie dotyczy akcji na rynku regulowanym ani w ASO); art. 352 zd. 2 — uprzywilejowanie wygasa tylko przy zbyciu wbrew zastrzeżonym warunkom. Do 2027-02-17 — brzmienie z t.j.
 

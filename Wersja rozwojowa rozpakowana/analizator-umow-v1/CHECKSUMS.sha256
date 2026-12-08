@@ -1,6 +1,6 @@
 6e065dc597e427488ffa401e6c813996ed8a0103031e43d03c8ee896d188216f  ./NOTICE
 532165db1bcdc6a9634490d21847bb93a4f1596436b397287344d820e5beeec1  ./PORTABILITY-MANIFEST.md
-aa561c0abe8d70507f9b348616026041faad3092cbfaa94039e35fdbe315d80e  ./SKILL.md
+33867e7aa5d3ce7c95e3fbab8544e27a17346e81849ae409f07252a427206c51  ./SKILL.md
 a8894e5463f321487a6233c1b9b10f5caea8ac2a2b8a9deb9824ae245d237348  ./agents/openai.yaml
 49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee  ./assets/icon.svg
 f5adb2b1988ebfd743378091125076b20a5677ea2b478b3cb37d4f695541b082  ./benchmark/posiane-wady/README.md
@@ -12,7 +12,7 @@ ad7d21631521a47e2ba0285b4c88f1b0c2e56e63bd474b48bb86b1f1e72f8c89  ./benchmark/po
 5ffe95913b7d3e04e16c489c5fd9d712049eb527ecf29af2f9379ddbb048c2bb  ./benchmark/posiane-wady/umowy/04-matematyczna-tm.md
 26b46fbccbeaf79ae5be06a49314332f9a80e482ad2684739f4889121a60fce1  ./benchmark/posiane-wady/umowy/05-adwersarialne-injection.md
 70b200f4c7a85436d8d146204a71cda11c2ceb8ca2d0add25fd4dd1716bd7251  ./benchmark/posiane-wady/wyniki/oceny/README.md
-da79fbdb020fd8788c946c18972b1797a489d49ce950701b83278fa4ae67c76d  ./references/CHANGELOG.md
+c181ab4cb955c4129fc745e3135c0175ccdd418b6ba53de1979c872ba38c9e6b  ./references/CHANGELOG.md
 d8d6b296b3e0947ee81567992924b24508479a332758315f2078b40a555eb2c8  ./references/HISTORIA-ZMIAN-PLIKOW.md
 da007565d68801b2be151dc1006ae806599f9643a24cd095b611b00d9de6c634  ./references/generator/boilerplate-strukturalne.md
 5c7108b6e123561cb17d9925e34b49163bfb3c62c27a6ede39327ee981678a41  ./references/generator/doktryna-uzupelnienie.md

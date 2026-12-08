@@ -11,6 +11,7 @@ source_policy: "RZĄD 1 only"
 **Akt:** Przepisy wprowadzające ustawę o samorządzie terytorialnym i ustawę o pracownikach samorządowych — Dz.U. 1990 poz. 191 (akt pierwotny, bez t.j.; 14 zmian; ELI 2026-12-02).
 **Akt:** Przepisy wprowadzające ustawy reformujące administrację publiczną — Dz.U. 1998 poz. 872 (akt pierwotny, bez t.j.; 15 zmian; ELI 2026-12-02).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Odczyt z tekstów ELI (tekst pierwotny); po kilkunastu zmianach potwierdź brzmienie przed powołaniem — szczególnie art. 5–20 ustawy z 1990 r.
+**Stan prawny na dzień:** 2026-12-02 (weryfikacja w ELI (verified_on); zmiany późniejsze sprawdź w ELI).
 
 ## 1. Ustawa z 1990 r. — komunalizacja (nadal stosowana)
 

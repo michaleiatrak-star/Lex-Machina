@@ -5,6 +5,7 @@
 **Akt:** UFund (ustawa o fundacjach) — t.j. Dz.U. 2023 poz. 166 (zm. 2026/316 od 2026-03-27 — art. 5 ust. 1b uchylony).
 **Akt:** PrStow (Prawo o stowarzyszeniach) — t.j. Dz.U. 2020 poz. 2261 (zm. 2026/316 od 2026-03-27 — art. 10 ust. 1e uchylony; 2026/346 [OD 2028-09-30: 2026/346] — art. 9, 9a, 12 (rejestracja); do tej daty stosuj brzmienie dotychczasowe).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1).
+**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 ## 1. Kwalifikator: fundacja czy stowarzyszenie
 

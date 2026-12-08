@@ -10,6 +10,7 @@ source_policy: "RZĄD 1 only"
 
 **Akt:** ustawa o osobach starszych i koordynacji opieki długoterminowej — Dz.U. 2026 poz. 986 (akt pierwotny, bez t.j.; w życie 7.08.2026, art. 34 pkt 3 po 6 miesiącach od wejścia w życie; bez zmian, ELI 2026-12-02). Akt wykonawczy: rozporządzenie RM z 29.09.2026 w sprawie Programu Bonu Senioralnego na lata 2026–2028 — Dz.U. 2026 poz. 1277.
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z tekstem ELI DU/2026/986 (2026-12-02).
+**Stan prawny na dzień:** 2026-12-02 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 Uchyliła ustawę z 11.09.2015 r. o osobach starszych (art. 49). Organ do spraw polityki senioralnej: minister właściwy do spraw zabezpieczenia społecznego albo Pełnomocnik Rządu do spraw Polityki Senioralnej, jeżeli ustanowiony (art. 3).
 

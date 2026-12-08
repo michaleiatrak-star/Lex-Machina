@@ -10,6 +10,7 @@ source_policy: "RZĄD 1 only"
 
 **Akt:** ustawa o osobistych kontach inwestycyjnych — Dz.U. 2026 poz. 1098 (akt pierwotny, bez t.j.; w życie 1.01.2027 (art. 46); bez zmian, ELI 2026-12-02). Akty wykonawcze: rozporządzenia MFiG — Dz.U. 2026 poz. 1569 (informacja o prowadzeniu OKI) i poz. 1578 (zeznanie o średniej wartości aktywów OKI).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z tekstem ELI DU/2026/1098 (2026-12-02).
+**Stan prawny na dzień:** 2026-12-02 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 Ustawa wchodzi w życie 1.01.2027 — do tego dnia OKI nie istnieje; pytania o 2026 r. rozstrzygaj według dotychczasowych przepisów PIT.
 

@@ -2,6 +2,7 @@
 
 **Akt:** UDew (ustawa o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz DFG) — t.j. Dz.U. 2026 poz. 880 (zm. 2026/1077 od 2026-11-11 — art. 19b ust. 1, 2a–2b).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1; poprawka: 14 dni na stanowisko dewelopera — art. 41 ust. 4, skutek milczenia — ust. 5).
+**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 **Data weryfikacji online:** 2026-06-05
 **ZASADA:** Każde brzmienie przepisu przed powołaniem → isap.sejm.gov.pl
 

@@ -161,8 +161,8 @@ użytkownika — analogiczne zbadanie mechanizmu obejścia)
 
 ```
 ⛔ KOREKTA 2026-10-04 (stan RZĄD 1): zapowiadane na wrzesień 2026 r.
-NOWE rozporządzenie WT budynków NIE zostało ogłoszone (brak w ELI na
-2026-10-04 — F-224), a dotychczasowe rozp. z 12.04.2002 utraciło moc
+nowe WT ogłoszono dopiero 30.11.2026 (Dz.U. 2026 poz. 1579, w mocy
+od 1.12.2026; aktualizacja 2026-12-08), a dotychczasowe rozp. z 12.04.2002 utraciło moc
 z upływem 19.09.2026 (art. 66 ustawy o zapewnianiu dostępności, t.j.
 Dz.U. 2024 poz. 1411 — 84 mies.; ELI DU/2002/690 NOT_IN_FORCE).
 Ustawa Dz.U. 2026 poz. 1161 dodała okres przejściowy: przez 18 mies.

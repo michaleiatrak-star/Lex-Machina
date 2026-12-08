@@ -12,6 +12,7 @@ source_policy: "RZĄD 1 only"
 **Akt:** Przepisy wprowadzające ustawę o organizacji i trybie postępowania przed Trybunałem Konstytucyjnym oraz ustawę o statusie sędziów Trybunału Konstytucyjnego — Dz.U. 2016 poz. 2074 (akt pierwotny, bez t.j.; ELI 2026-12-02).
 **Akt:** Przepisy wprowadzające ustawę o orderach i odznaczeniach — Dz.U. 1992 poz. 451 (akt pierwotny; status ELI: akt jednorazowy; ELI 2026-12-02).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Odczyt z tekstów ELI (tekst pierwotny); zmiany sprawdź w aktach zmieniających.
+**Stan prawny na dzień:** 2026-12-02 (weryfikacja w ELI (verified_on); zmiany późniejsze sprawdź w ELI).
 
 ## 1. Kodeks wyborczy (2011)
 

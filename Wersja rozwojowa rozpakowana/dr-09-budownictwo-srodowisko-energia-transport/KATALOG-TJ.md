@@ -2,7 +2,7 @@
 
 <!-- mapy_tj:start -->
 
-## Obowiązujące teksty jednolite — DR-09 (489)
+## Obowiązujące teksty jednolite — DR-09 (491)
 
 Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite z ELI przypisane do tej dziedziny (nagłówki **Akt:** modułów oraz katalog ELI), w konwencji modułów. Indeks core-law (RAG) czyta ten plik; routing modułów — tylko MAPA-AKTOW. Brzmienie przepisu zawsze z ELI.
 
@@ -491,11 +491,13 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | UOZ — o ochronie zabytków i opiece nad zabytkami | Dz.U. 2024 poz. 1292 t.j.; zm. po t.j.: 2025/1168 od 2026-02-26, 2026/483 od 2026-04-16, 2025/1673 od 2026-06-03, 2024/1907 [OD 2027-01-01: 2024/1907], 2026/875 [OD 2027-01-01: 2026/875] | mod-ustawa-zabytki-rewitalizacja, mod-formy-ochrony-przyrody-obszary-chronione, mod-ochrona-zabytkow-obiekty-uzytecznosci-publicznej, mod-srodowisko-wycinka-odpady-niebezpieczne-rekultywacja | nagłówek modułu |
 | UOZE — o odnawialnych źródłach energii | Dz.U. 2026 poz. 68 t.j.; zm. po t.j.: 2026/516 od 2026-04-30, 2026/900 od 2026-07-21, 2026/912 od 2026-07-31, 2026/1347 [OD 2026-12-01: 2026/1347] | mod-PrBud-prawo-budowlane, mod-PrEnergetyczne-URE-OZE, mod-ustawa-obszary-morskie-administracja-morska, mod-ustawa-prawo-gazowe | nagłówek modułu |
 | UPZP — o planowaniu i zagospodarowaniu przestrzennym | Dz.U. 2026 poz. 538 t.j.; zm. po t.j.: 2026/781 od 2026-07-01, 2026/912 od 2026-07-31, 2026/864 od 2026-10-01 | mod-JST-ustroj-samorzad-gminny-powiatowy-wojewodztwa, mod-MPZP-WZ-planowanie-przestrzenne, mod-ustawa-zabytki-rewitalizacja, mod-POS-prawo-ochrony-srodowiska-szczegoly, mod-PrBud-patodeweloperka-uzytkowanie-male-obiekty-ograniczenia, mod-PrBud-prawo-budowlane, mod-PrGeodezyjne-kartografia-wywlaszczenia, mod-formy-ochrony-przyrody-obszary-chronione, mod-ustawa-Krajowy-Zasob-Nieruchomosci, mod-ustawa-OOS-oceny-srodowiskowe, mod-ustawa-architekci-inzynierowie-budownictwa-zawod, mod-ustawa-obszary-morskie-administracja-morska, mod-ustawa-planowanie-przestrzenne | nagłówek modułu |
+| Ustawa — o wspieraniu termomodernizacji i remontów oraz o centralnej ewidencji emisyjności budynków | Dz.U. 2026 poz. 920 t.j. | mod-ustawa-termomodernizacja-CEEB | nagłówek modułu |
 | USZAI — o samorządach zawodowych architektów oraz inżynierów budownictwa | Dz.U. 2025 poz. 1783 t.j.; zm. po t.j.: 2026/1161 od 2026-10-02 | mod-PrBud-uzupelnienie-pokrycia-2026, mod-ustawa-architekci-inzynierowie-budownictwa-zawod | nagłówek modułu |
 | UTD — o transporcie drogowym | Dz.U. 2025 poz. 1490 t.j.; zm. po t.j.: 2025/1843 od 2026-01-01, 2025/1676 od 2026-03-03, 2025/1795 od 2026-03-18, 2026/982 od 2026-08-06, 2026/875 [OD 2027-01-01: 2026/875] | mod-ustawa-transport-drogowy-kolejowy-lotniczy-morski | nagłówek modułu |
 | UTK — o transporcie kolejowym | Dz.U. 2026 poz. 1324 t.j. | mod-srodowisko-wycinka-odpady-niebezpieczne-rekultywacja, mod-ustawa-transport-drogowy-kolejowy-lotniczy-morski | nagłówek modułu |
 | UZSS — o zapobieganiu szkodom w środowisku i ich naprawie | Dz.U. 2020 poz. 2187 t.j. | mod-POS-prawo-ochrony-srodowiska-szczegoly, mod-POS-prawo-ochrony-srodowiska, mod-inspekcja-ochrony-srodowiska-GIOS-WIOS, mod-srodowisko-wycinka-odpady-niebezpieczne-rekultywacja | nagłówek modułu |
 | UZZw — o zdrowiu zwierząt | Dz.U. 2025 poz. 1795 (akt pierwotny, bez t.j.) | mod-lowieckie-PZL-kola-nadzor-ministra, mod-lowieckie-wykonywanie-polowania-uprawnienia, mod-lowieckie-zasady-gospodarki-lowieckiej-plany, mod-lowiectwo-klusownictwo, mod-GIF-GIS-nadzor-farmaceutyczny-sanitarny, mod-ustawa-bezpieczenstwo-zywnosci, mod-ustawa-hodowla-zdrowie-zwierzat, mod-ustawa-hodowla-zezwolenia-gatunki, mod-ustawa-inspekcja-weterynaryjna | nagłówek modułu |
+| WT — w sprawie warunków technicznych, jakim powinny odpowiadać budynki i ich usytuowanie, oraz warunków technicznych użytkowania budynków mieszkalnych | Dz.U. 2026 poz. 1579 (akt pierwotny, bez t.j.) | mod-PrBud-prawo-budowlane, mod-ustawa-PSP-OSP-ochrona-przeciwpozarowa | nagłówek modułu |
 | ZRID — o szczególnych zasadach przygotowania i realizacji inwestycji w zakresie dróg publicznych | Dz.U. 2024 poz. 311 t.j. | mod-GDDKiA-specustawa-drogowa-ZRID, mod-PrGeodezyjne-kartografia-wywlaszczenia, mod-formy-ochrony-przyrody-obszary-chronione, mod-ustawa-transport-drogowy-kolejowy-lotniczy-morski | nagłówek modułu |
 
 <!-- mapy_tj:koniec -->

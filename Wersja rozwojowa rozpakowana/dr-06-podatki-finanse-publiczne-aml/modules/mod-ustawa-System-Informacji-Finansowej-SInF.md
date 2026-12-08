@@ -10,6 +10,7 @@ source_policy: "RZĄD 1 only"
 
 **Akt:** ustawa o Systemie Informacji Finansowej — Dz.U. 2023 poz. 180 (akt pierwotny, bez t.j.; w życie 10.02.2023; zm. 2026/1206 [OD 2027-01-11: 2026/1206] — art. 37: art. 3 pkt 2 lit. a, oddział z państwa trzeciego; ELI 2026-12-02). Akt wykonawczy: Dz.U. 2023 poz. 2774.
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z tekstem ELI DU/2023/180 i DU/2026/1206 (2026-12-02).
+**Stan prawny na dzień:** 2026-12-02 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 ## 1. Cel i organ
 

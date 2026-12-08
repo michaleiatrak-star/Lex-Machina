@@ -10,6 +10,7 @@ source_policy: "RZĄD 1 only"
 
 **Akt:** ustawa o ogólnoeuropejskim indywidualnym produkcie emerytalnym — Dz.U. 2023 poz. 1843 (akt pierwotny, bez t.j.; w życie 26.09.2023; zm. po ogłoszeniu: 2026/1206 [OD 2027-01-11: 2026/1206] — art. 39 nadaje nowe brzmienie art. 9; ELI 2026-12-02).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z tekstem ELI DU/2023/1843 i DU/2026/1206 (2026-12-02).
+**Stan prawny na dzień:** 2026-12-02 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 ## 1. Źródło i zakres
 

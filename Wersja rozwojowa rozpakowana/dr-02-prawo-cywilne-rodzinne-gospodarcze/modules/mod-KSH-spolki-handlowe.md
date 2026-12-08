@@ -4,6 +4,7 @@
 **Inne akty:** KC (spółka cywilna, prokura) — t.j. Dz.U. 2026 poz. 795 | PrUp — t.j. Dz.U. 2026 poz. 913 (zm. 2026/1206 [OD 2027-01-11: 2026/1206] — tylko art. 452, 456; art. 11 i 21 bez zmian).
 **Brzmienie:** przed powołaniem pobierz z ELI (RZĄD 1): `isap_tekst` albo `https://api.sejm.gov.pl/eli/acts/DU/2024/18/text.pdf`; zmiany po t.j. — ELI, „Akty zmieniające”.
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-13.
+**Stan prawny na dzień:** 2026-11-13 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 Powiązane moduły: organy sp. z o.o. `mod-KSH-organy-spolki-zoo`; spółki osobowe i RN `mod-KSH-spolki-osobowe-rada-nadzorcza`; obrona przed przejęciem `mod-KSH-wrogie-przejecie-obrona-bialy-rycerz`; uzupełnienia `mod-KSH-uzupelnienie-pokrycia-2026`.
 

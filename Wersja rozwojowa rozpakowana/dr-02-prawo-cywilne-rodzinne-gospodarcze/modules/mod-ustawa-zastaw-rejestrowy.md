@@ -2,6 +2,7 @@
 
 **Akt:** ZastawRej (ustawa o zastawie rejestrowym i rejestrze zastawów) — t.j. Dz.U. 2018 poz. 2017 (zm. 2026/1073 [OD 2027-05-11: 2026/1073] — art. 3 ust. 2 pkt 2, 18a, 19 ust. 1, 36, 37 ust. 1a, 39 ust. 2b–2c, 40 ust. 1 pkt 2, 41, 41a, 42, 43; 2025/1792 [OD 2027-06-17: 2025/1792] — art. 40 ust. 4). Obie zmiany jeszcze nie obowiązują — do ich wejścia stosuj brzmienie t.j. 2018/2017.
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1; poprawka: zmiana 2025/1792 była opisana jako już uwzględniona w tekście obowiązującym).
+**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 ## Zakres i struktura
 

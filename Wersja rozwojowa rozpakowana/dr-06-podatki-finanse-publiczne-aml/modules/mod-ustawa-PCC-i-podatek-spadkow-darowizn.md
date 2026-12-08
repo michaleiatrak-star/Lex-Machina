@@ -6,6 +6,7 @@
 **Akt:** PCC (ustawa o podatku od czynności cywilnoprawnych) — t.j. Dz.U. 2026 poz. 191 (zm. po t.j.: 2026/1354 od 2026-11-03 — art. 9 pkt 6; art. 3 noweli wszedł po 14 dniach od ogłoszenia 19.10.2026 wg art. 11, metadane ELI podają 2027-01-01 dla całej ustawy; pozostałe przepisy ustawy 1354 — u.p.o.l., PIT art. 14 [OD 2027-01-01: 2026/1354]).
 **Akt:** o podatku od spadków i darowizn — t.j. Dz.U. 2026 poz. 478 (zm. po t.j.: 2026/775 od 2026-06-16 — zakres: tekst nowelizacji w ELI).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
+**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Status:** moduł klasy kancelaryjnej — poziom DR-03
 **Źródło weryfikacji:** PCC — Dz.U. 2026 poz. 191 t.j. ✅ VER: 2026-06-05; ⚡ zm. Dz.U. 2026 poz. 1354 art. 3 (od 2026-11-03) (art. 9 pkt 6: próg 1000 → 3000 zł od 3.11.2026) ✅ [VER: ELI DU/2026/1354 text.pdf, RZĄD 1, 2026-10-20] | Podatek SD — Dz.U. 2026 poz. 478 t.j. (⚠️ POPRAWIONE 2026-08-11: poprzednio "2024 poz. 1837 ze zm." — TEN numer był PRZESTARZAŁY, obwieszczenie z 27.03.2026 skonsolidowało poprzedni t.j. + nowelizacje z Dz.U. 2025 poz. 769, 1064, 1854 w JEDEN, nowy tekst jednolity — potwierdzone bezpośrednio ISAP) ✅ VER: 2026-08-11

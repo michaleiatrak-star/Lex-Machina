@@ -12,6 +12,7 @@ source_policy: "RZĄD 1 only"
 **Akt:** Przepisy wprowadzające ustawę o finansach publicznych — Dz.U. 2009 poz. 1241 (akt pierwotny, bez t.j.; 14 zmian; ELI 2026-12-02).
 **Akt:** Przepisy wprowadzające ustawę — Prawo celne — Dz.U. 2004 poz. 623 (akt pierwotny, bez t.j.; ELI 2026-12-02).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Odczyt z tekstów ELI (tekst pierwotny); po zmianach potwierdź brzmienie.
+**Stan prawny na dzień:** 2026-12-02 (weryfikacja w ELI (verified_on); zmiany późniejsze sprawdź w ELI).
 
 ## 1. KAS (2016) — reforma od 1.03.2017
 

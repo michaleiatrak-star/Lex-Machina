@@ -2,7 +2,7 @@
 
 <!-- mapy_tj:start -->
 
-## Obowiązujące teksty jednolite — DR-13 (341)
+## Obowiązujące teksty jednolite — DR-13 (342)
 
 Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite z ELI przypisane do tej dziedziny (nagłówki **Akt:** modułów oraz katalog ELI), w konwencji modułów. Indeks core-law (RAG) czyta ten plik; routing modułów — tylko MAPA-AKTOW. Brzmienie przepisu zawsze z ELI.
 
@@ -349,5 +349,6 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | USPB — o środkach przymusu bezpośredniego i broni palnej | Dz.U. 2026 poz. 244 t.j.; zm. po t.j.: 2026/737 od 2026-06-23, 2026/815 od 2026-07-04 | mod-BronAmunU-pozwolenia-cofniecie-strzelnice, mod-ustawa-policja | nagłówek modułu |
 | UZK — o zarządzaniu kryzysowym | Dz.U. 2026 poz. 574 t.j.; zm. po t.j.: 2026/815 od 2026-07-04, 2026/1206 [OD 2027-01-11: 2026/1206] | mod-stany-nadzwyczajne-sytuacje-kryzysowe, mod-akty-porzadkowe-bezpieczenstwo-lokalne, mod-lokalne-dane-publiczne-RODO-BIP, mod-ustawa-zarzadzanie-kryzysowe, mod-ustawa-PSP-OSP-ochrona-przeciwpozarowa, mod-ustawa-obrona-ojczyzny-mobilizacja, mod-ustawa-zarzadzanie-kryzysowe-obrona-cywilna | nagłówek modułu |
 | UZW — o Żandarmerii Wojskowej i wojskowych organach porządkowych | Dz.U. 2026 poz. 159 t.j.; zm. po t.j.: 2026/815 od 2026-07-04, 2026/1281 od 2026-10-31 | mod-BronAmunU-pozwolenia-cofniecie-strzelnice, mod-ustawa-sluzby-operacyjne-retencja-danych, mod-ustawa-zandarmeria-wojskowa | nagłówek modułu |
+| WT — w sprawie warunków technicznych, jakim powinny odpowiadać budynki i ich usytuowanie, oraz warunków technicznych użytkowania budynków mieszkalnych | Dz.U. 2026 poz. 1579 (akt pierwotny, bez t.j.) | mod-PrBud-prawo-budowlane, mod-ustawa-PSP-OSP-ochrona-przeciwpozarowa | nagłówek modułu |
 
 <!-- mapy_tj:koniec -->

@@ -2,6 +2,7 @@
 
 **Akt:** URehab (ustawa o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych) — t.j. Dz.U. 2026 poz. 884 (zm. 2026/26 [OD 2027-01-01: 2026/26] — art. 5; 2026/1102 [OD 2029-01-01: 2026/1102] — art. 47a–47b).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
+**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Status:** moduł klasy kancelaryjnej — poziom DR-03
 
