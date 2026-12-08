@@ -234,6 +234,45 @@ Prezydent Rzeczypospolitej Polskiej: A. Duda`;
   assert.strictEqual(brzmienieZNowel([{ eli: "DU/2019/870", ...kk }, { eli: "X", blad: "HTTP 503" }], "2019-06-01").ostatnia, null, "nieprzeczytana nowela = bez wniosku");
   console.log("OK: wejście w życie przepisu z przepisu końcowego noweli (wyjątki, terminy), brzmienie nadane, akt zmieniany po tytule"); }
 
+// Punkt/litera noweli z osobnym terminem i zakres jednostki (wzór: Dz.U. 2026 poz. 1585, Leksio 2026-12-08).
+{ const { zmianaArtykuluZNoweli, wyjatkiPrzepisuKoncowego, zmianaDotyczyJednostki } = await import("./isap-eli-mcp-server.js");
+  const N = `Art. 1. W ustawie z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych wprowadza się zmiany:
+1) w art. 16 ust. 1 otrzymuje brzmienie: „1. Inny akt.”;
+Art. 2. W ustawie z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych wprowadza się następujące zmiany:
+4) w art. 15 ust. 1 otrzymuje brzmienie:
+„1. Kosztami są koszty, z zastrzeżeniem art. 16.”;
+5) w art. 16:
+a) w ust. 1 w pkt 4 lit. b i c otrzymują brzmienie:
+„b) 150 000 zł – jeżeli emisja,
+c) 100 000 zł – w przypadku innego;”,
+b) po ust. 1c dodaje się ust. 1d i 1e w brzmieniu:
+„1d. Przepis.
+1e. Inny.”;
+6) w art. 16a ust. 2 otrzymuje brzmienie: „2. X.”;
+Art. 3. Ustawa wchodzi w życie z dniem 1 stycznia 2027 r., z wyjątkiem art. 1 pkt 3 lit. a tiret drugie i pkt 5, 10, 15 i 16, art. 2 pkt 5 lit. a i pkt 11 w zakresie dodawanego art. 24ca ust. 14 pkt 5 lit. f, art. 4 ust. 1 pkt 1 i 2, które wchodzą w życie z dniem ogłoszenia.
+Prezydent Rzeczypospolitej Polskiej: K. Nawrocki`;
+  const cit = zmianaArtykuluZNoweli(N, "16", "2026-11-30", "Ustawa z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych");
+  assert.strictEqual(cit.artykul_noweli, "2");
+  assert.deepStrictEqual(cit.zmiany.map((z) => [z.pkt, z.lit, z.wejscie_w_zycie]), [["5", "a", "2026-11-30"], ["5", "b", "2027-01-01"]], "każda litera z własnym terminem; cytat i art. 16a pominięte");
+  assert.strictEqual(cit.wejscie_w_zycie, null, "dwie daty: artykuł bez jednej daty");
+  assert.strictEqual(cit.zmiany[0].tekst, "„b) 150 000 zł – jeżeli emisja,\nc) 100 000 zł – w przypadku innego;”,", "tekst nadany przez literę a");
+  assert.strictEqual(cit.zmiany[1].tekst, "„1d. Przepis.\n1e. Inny.”;");
+  const w = wyjatkiPrzepisuKoncowego(cit.przepis_koncowy, "2026-11-30");
+  assert.deepStrictEqual(w.filter((x) => x.art === "2").map((x) => [x.pkt, x.lit, x.czesciowy]), [["5", "a", false], ["11", null, true]]);
+  assert.ok(w.find((x) => x.art === "1" && x.pkt === "3").czesciowy, "tiret = część punktu");
+  assert.deepStrictEqual(w.filter((x) => x.art === "1" && !x.czesciowy).map((x) => x.pkt), ["5", "10", "15", "16"]);
+  assert.ok(w.find((x) => x.art === "4").czesciowy, "wyjątek na poziomie ustępu: bez wyliczania");
+  const s = (u) => cit.zmiany.map((z) => zmianaDotyczyJednostki(z.opis, "16", u));
+  assert.deepStrictEqual(s([["ust", "1"], ["pkt", "11"]]), [false, false]);
+  assert.deepStrictEqual(s([["ust", "1"], ["pkt", "4"], ["lit", "b"]]), [true, false]);
+  assert.deepStrictEqual(s([["ust", "1"], ["pkt", "4"], ["lit", "a"]]), [false, false]);
+  assert.deepStrictEqual(s([["ust", "1e"]]), [false, true]);
+  assert.deepStrictEqual(s([["ust", "1"]]), [true, false], "zmiana wewnątrz ust. 1 dotyczy ust. 1");
+  assert.strictEqual(zmianaDotyczyJednostki("w art. 16 ust. 1 pkt 2–4 otrzymują brzmienie", "16", [["ust", "1"], ["pkt", "3"]]), true);
+  assert.strictEqual(zmianaDotyczyJednostki("w art. 16 ust. 1 pkt 2–4 otrzymują brzmienie", "16", [["ust", "1"], ["pkt", "5"]]), false);
+  assert.strictEqual(zmianaDotyczyJednostki("w art. 16 w ust. 1 wyrazy „art. 15” zastępuje się", "16", [["ust", "2"]]), false);
+  console.log("OK: nowela per punkt/litera (wyjątki przepisu końcowego, tiret, w zakresie), zmiana a jednostka"); }
+
 // Jednostka poniżej artykułu (wzór Leksio unitPath, 2026-12-08).
 { const { parsujPowolanie, jednostkaZArtykulu } = await import("./isap-eli-mcp-server.js");
   assert.deepStrictEqual(parsujPowolanie("art. 16 ust. 1 pkt 11 lit. a"), { artykul: "16", sciezka: [["ust", "1"], ["pkt", "11"], ["lit", "a"]] });

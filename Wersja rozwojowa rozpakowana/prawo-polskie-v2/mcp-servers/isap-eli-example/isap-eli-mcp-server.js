@@ -41,7 +41,7 @@ import { z } from "zod";
 import { realpathSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { createHash } from "node:crypto";
-import { sygnal, owinSerwer, budzetWyczerpany } from "../wspolne/budzet.mjs";
+import { sygnal, owinSerwer, budzetWyczerpany, pozostalyBudzet } from "../wspolne/budzet.mjs";
 import {
   articleFootnotes, articleWording, documentBodySize, documentWords, extractPageFootnotes, joinLineItems, normalizeArticleId,
   repairDzuPdfEncoding, splitArticles, stripPdfPageHeaders, stripTrailingHeadings,
@@ -584,19 +584,124 @@ export function zmianaArtykuluZNoweli(tekst, numer, ogloszono, tytul = "") {
   // Przepis końcowy: ostatnie zdanie „… wchodzi w życie …” w noweli.
   const klauzule = [...t.matchAll(/(?:Ustawa|Rozporządzenie) wchodzi w życie[\s\S]*?(?=\n\s*(?:Art\.\s*\d|Prezydent|Marszałek|Prezes Rady|Minister|$))/g)];
   const klauzula = klauzule.length ? klauzule[klauzule.length - 1][0].replace(/\s+/g, " ").trim() : null;
-  let data = null;
-  let pewnosc = "do_sprawdzenia";
-  if (klauzula) {
-    const [ogolna, ...wyjatki] = klauzula.split(/,?\s*z wyjątkiem\s*/i);
-    const pozycje = wyjatki.join(" ").split(/;\s*|\s(?=\d+\)\s)/).filter(Boolean);
-    const wymienia = (p) => new RegExp(`art\\.\\s*${artNoweli}(?![0-9a-z])`, "i").test(p);
-    const dotyczy = pozycje.filter(wymienia);
-    const zakresowe = dotyczy.some((p) => new RegExp(`art\\.\\s*${artNoweli}\\s+(?:pkt|ust|lit|w zakresie)`, "i").test(p));
-    if (dotyczy.length === 1 && !zakresowe) data = dataZFormuly(dotyczy[0], ogloszono);
-    else if (!dotyczy.length) data = dataZFormuly(ogolna, ogloszono);
-    if (data && brzmienie) pewnosc = "wyliczona";
+  // Każdy punkt (litera) noweli zmieniający artykuł osobno: przepis końcowy bywa wyjątkowy dla części
+  // punktów (Dz.U. 2026 poz. 1585 art. 6: „z wyjątkiem … art. 2 pkt 5 lit. a …, które wchodzą w życie z dniem
+  // ogłoszenia” → art. 16 CIT ust. 1 pkt 4 od 2026-11-30, ust. 1d i 1e od 2027-01-01; tak samo Leksio).
+  const ogolna = klauzula ? klauzula.split(/,?\s*z wyjątkiem\s*/i)[0] : null;
+  const dataOgolna = ogolna ? dataZFormuly(ogolna, ogloszono) : null;
+  const wyjatki = klauzula ? wyjatkiPrzepisuKoncowego(klauzula, ogloszono).filter((w) => w.art === artNoweli) : [];
+  const zmiany = zmianyWArtykuleNoweli(cialo, numer).map((z) => {
+    const pas = wyjatki.filter((w) => w.pkt === null || z.pkt === null || (w.pkt === z.pkt && (w.lit === null || z.lit === null || w.lit === z.lit)));
+    let data = null;
+    if (!klauzula) data = null;
+    else if (!pas.length) data = dataOgolna;
+    else if (pas.length === 1 && !pas[0].czesciowy && (pas[0].pkt === null || (z.pkt !== null && (pas[0].lit === null || pas[0].lit === z.lit)))) data = pas[0].data;
+    return { ...z, wejscie_w_zycie: data, pewnosc: data ? "wyliczona" : "do_sprawdzenia" };
+  });
+  const daty = [...new Set(zmiany.map((z) => z.wejscie_w_zycie))];
+  const data = daty.length === 1 ? daty[0] : null;
+  const pewnosc = data && brzmienie ? "wyliczona" : "do_sprawdzenia";
+  return { artykul_noweli: artNoweli, wejscie_w_zycie: data, pewnosc, przepis_koncowy: klauzula ? klauzula.slice(0, 600) : null, brzmienie_nadane: brzmienie, zmiany };
+}
+
+const reN = (x) => String(x).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+/** Lista numerów „5, 10, 15 i 16”, „b i c”, „2–4” → ["5","10","15","16"]; null przy zakresie nieliczbowym. */
+function listaNumerow(t) {
+  const wynik = [];
+  for (const x of String(t).split(/\s*(?:,|\bi\b|\boraz\b)\s*/).filter(Boolean)) {
+    const z = /^(\d+)\s*[–-]\s*(\d+)$/.exec(x);
+    if (z) { for (let i = Number(z[1]); i <= Number(z[2]); i++) wynik.push(String(i)); continue; }
+    if (/[–-]/.test(x)) return null;
+    wynik.push(x);
   }
-  return { artykul_noweli: artNoweli, wejscie_w_zycie: data, pewnosc, przepis_koncowy: klauzula ? klauzula.slice(0, 600) : null, brzmienie_nadane: brzmienie };
+  return wynik;
+}
+const LISTA = "([0-9a-z]+(?:\\s*[–-]\\s*\\d+)?(?:\\s*(?:,|\\bi\\b|\\boraz\\b)\\s*(?!§|ust|pkt|lit|art|tiret)[0-9a-z]+(?:\\s*[–-]\\s*\\d+)?)*)";
+/** Wyjątki przepisu końcowego: [{ art, pkt, lit, czesciowy, data }] (pkt/lit null = cały artykuł/punkt noweli;
+ * czesciowy = „w zakresie …”, „tiret …”, ustęp — wtedy bez wyliczania daty). */
+export function wyjatkiPrzepisuKoncowego(klauzula, ogloszono) {
+  const tekst = String(klauzula ?? "").replace(/\s+/g, " ").split(/,?\s*z wyjątkiem\s*/i).slice(1).join(", ");
+  if (!tekst) return [];
+  const wynik = [];
+  let poprz = 0;
+  for (const m of tekst.matchAll(/\b(?:któr[yae]|co)\s+wchodz\p{L}*\s+w\s+życie\s+/giu)) {
+    const po = m.index + m[0].length;
+    const k = tekst.slice(po).search(/;|,\s*(?:a\s+|oraz\s+)?art\.\s*\d|\.\s*$/);
+    const formula = tekst.slice(po, k < 0 ? undefined : po + k);
+    const data = dataZFormuly(formula, ogloszono);
+    const zakres = tekst.slice(poprz, m.index).replace(/w zakresie[^,;]*/giu, " ~CZ~ ").replace(/tiret\s+\p{L}+/giu, " ~CZ~ ");
+    poprz = k < 0 ? tekst.length : po + k;
+    for (const seg of zakres.split(/(?=\bart\.\s*\d)/)) {
+      const ma = /^art\.\s*(\d+[a-z]*)/.exec(seg.trim());
+      if (!ma) continue;
+      const reszta = seg.trim().slice(ma[0].length);
+      if (/\bust\.|§/.test(reszta)) { wynik.push({ art: ma[1], pkt: null, lit: null, czesciowy: true, data }); continue; }
+      let ost = [], byl = false;
+      for (const x of reszta.matchAll(new RegExp(`(pkt|lit\\.)\\s*${LISTA}|~CZ~`, "g"))) {
+        byl = true;
+        if (x[0] === "~CZ~") { ost.forEach((o) => { o.czesciowy = true; }); continue; }
+        const nr = listaNumerow(x[2]);
+        if (!nr) { wynik.push({ art: ma[1], pkt: null, lit: null, czesciowy: true, data }); ost = []; continue; }
+        if (x[1] === "pkt") { ost = nr.map((p) => ({ art: ma[1], pkt: p, lit: null, czesciowy: false, data })); wynik.push(...ost); continue; }
+        if (ost.length !== 1) { ost.forEach((o) => { o.czesciowy = true; }); continue; }
+        wynik.splice(wynik.indexOf(ost[0]), 1);
+        ost = nr.map((l) => ({ ...ost[0], lit: l }));
+        wynik.push(...ost);
+      }
+      if (!byl) wynik.push({ art: ma[1], pkt: null, lit: null, czesciowy: false, data });
+    }
+  }
+  return wynik;
+}
+/** Punkty (litery) artykułu noweli zmieniające art. `numer`: [{ pkt, lit, opis }]; tekst w cudzysłowie
+ * (brzmienie nadawane) pomijany. Artykuł noweli bez punktów: jeden wpis z pkt null. */
+export function zmianyWArtykuleNoweli(cialo, numer) {
+  const n = reN(numer);
+  const doArt = new RegExp(`^(?:w\\s+)?art\\.\\s*${n}(?![0-9a-z])`, "i");
+  const wynik = [];
+  let glebokosc = 0, pkt = null, pktOpis = "", trafiony = false, punkty = false;
+  for (const w of String(cialo).split("\n")) {
+    const l = w.trim();
+    let m;
+    // Tekst nadawany przez zmianę (w cudzysłowie) dopisywany do ostatniego wpisu.
+    const cytat = glebokosc > 0 || l.startsWith("„");
+    if (cytat && trafiony && wynik.length && wynik.at(-1).pkt === pkt) wynik.at(-1).tekst = `${wynik.at(-1).tekst ?? ""}${l}\n`;
+    else if (glebokosc <= 0 && trafiony && wynik.length && !/^(?:\d+[a-z]*|[a-z]{1,2})\)\s/.test(l) && /„/.test(l))
+      wynik.at(-1).tekst = `${wynik.at(-1).tekst ?? ""}${l.slice(l.indexOf("„"))}\n`;
+    if (glebokosc <= 0) {
+      if ((m = /^(\d+[a-z]*)\)\s+(.*)$/.exec(l))) {
+        punkty = true; pkt = m[1]; pktOpis = m[2].split("„")[0].trim(); trafiony = doArt.test(m[2]);
+        if (trafiony) wynik.push({ pkt, lit: null, opis: pktOpis });
+        if (trafiony && m[2].includes("„")) wynik.at(-1).tekst = `${m[2].slice(m[2].indexOf("„"))}\n`;
+      } else if (trafiony && (m = /^([a-z]{1,2})\)\s+(.*)$/.exec(l))) {
+        if (wynik.at(-1)?.pkt === pkt && wynik.at(-1).lit === null) wynik.pop();
+        wynik.push({ pkt, lit: m[1], opis: `${pktOpis} ${m[2].split("„")[0].trim()}`, ...(m[2].includes("„") ? { tekst: `${m[2].slice(m[2].indexOf("„"))}\n` } : {}) });
+      }
+    }
+    glebokosc = Math.max(0, glebokosc + (l.match(/„/g) ?? []).length - (l.match(/”/g) ?? []).length);
+  }
+  if (!wynik.length && !punkty) {
+    const i = String(cialo).search(new RegExp(`(?:w\\s+)?art\\.\\s*${n}(?![0-9a-z])`, "i"));
+    if (i >= 0) wynik.push({ pkt: null, lit: null, opis: String(cialo).slice(i, i + 200).split("„")[0].replace(/\s+/g, " ").trim() });
+  }
+  return wynik.map((z) => ({ ...z, opis: z.opis.slice(0, 200), ...(z.tekst ? { tekst: z.tekst.trim().slice(0, 4000) } : {}) }));
+}
+/** Czy zmiana („w art. 16 w ust. 1 w pkt 4 lit. b i c otrzymują brzmienie”) dotyczy jednostki `sciezka`
+ * ([["ust","1"],["pkt","11"]]): true / false / null (nie da się ustalić). */
+export function zmianaDotyczyJednostki(opis, numer, sciezka) {
+  if (!sciezka?.length) return true;
+  let t = String(opis ?? "").split("„")[0].replace(new RegExp(`^(?:w\\s+)?art\\.\\s*${reN(numer)}(?![0-9a-z])\\s*:?`, "i"), " ");
+  if (/\bart\.\s*\d/i.test(t)) return null;
+  t = t.replace(/\bpo\s+(?:§|ust\.|pkt|lit\.)\s*[0-9a-z]+/gi, " ");
+  const poziomy = {};
+  for (const x of t.matchAll(new RegExp(`(§|ust\\.|pkt|lit\\.)\\s*${LISTA}`, "g"))) {
+    const typ = x[1] === "§" ? "par" : x[1].replace(".", "");
+    const nr = listaNumerow(x[2]);
+    if (!nr) return null;
+    (poziomy[typ] ??= []).push(...nr);
+  }
+  for (const [typ, nr] of sciezka) if (poziomy[typ] && !poziomy[typ].includes(nr)) return false;
+  return true;
 }
 
 async function tekstPdf(eli, url = null) {
@@ -757,18 +862,36 @@ function zawezDoJednostki(result, sciezka, baza) {
 const nazwaSciezki = (sciezka) => sciezka.map(([t, n]) => POZIOMY.find((p) => p.typ === t).nazwa(n)).join(" ");
 
 // Nowele ogłoszone po t.j. (do dnia z pytania) czytane wprost: czy zmieniają artykuł, od kiedy i jak.
-const NOWELE_MAX = 6;
-async function artykulWNowelach(zmiany, artykul, tytul) {
+// Pomiar 2026-12-08 (CIT, 11 nowel po t.j.): PDF 0,4–5 s, parsowanie do 0,8 s, ale pojedyncza nowela do 17 s;
+// dawniej Promise.all czekał na najwolniejszą i przekraczał budżet 50 s. Teraz każda ma termin w ramach
+// pozostałego budżetu, a nieodczytana w nim jest jawnie oznaczona (blad), nie pomijana.
+const NOWELE_MAX = 15;
+const NOWELE_ZAPAS_MS = 8000;
+async function artykulWNowelach(zmiany, artykul, tytul, sciezka = []) {
   const lista = (zmiany ?? []).slice(0, NOWELE_MAX);
+  const termin = Math.max(0, pozostalyBudzet() - NOWELE_ZAPAS_MS);
+  let zegar;
+  const limit = new Promise((r) => { zegar = setTimeout(() => r(null), Math.min(termin, 2 ** 31 - 1)); zegar.unref?.(); });
   const trafienia = await Promise.all(lista.map(async (z) => {
     try {
-      const t = await tekstPdf(z.eli);
+      const t = await Promise.race([tekstPdf(z.eli), limit]);
+      if (!t) return { eli: z.eli, ogloszono: z.ogloszono, blad: `nie odczytano w budżecie czasu (${Math.round(termin / 1000)} s) — sprawdź isap_tekst z eli ${z.eli}` };
       const w = zmianaArtykuluZNoweli(t.tekst, artykul, z.ogloszono, tytul);
-      return w ? { eli: z.eli, ogloszono: z.ogloszono, ...w } : null;
+      if (!w) return null;
+      if (sciezka.length) {
+        for (const x of w.zmiany) x.dotyczy_jednostki = zmianaDotyczyJednostki(x.opis, artykul, sciezka);
+        w.dotyczy_jednostki = w.zmiany.some((x) => x.dotyczy_jednostki === true) ? true
+          : w.zmiany.length && w.zmiany.every((x) => x.dotyczy_jednostki === false) ? false : null;
+      }
+      return { eli: z.eli, ogloszono: z.ogloszono, ...w };
     } catch (e) { return { eli: z.eli, ogloszono: z.ogloszono, blad: String(e?.message ?? e).slice(0, 160) }; }
   }));
+  clearTimeout(zegar);
   return { trafienia: trafienia.filter(Boolean), sprawdzone: lista.length, wszystkie: (zmiany ?? []).length };
 }
+/** „DU/2026/1585 art. 2 pkt 5 lit. a od 2026-11-30 (w ust. 1 w pkt 4 lit. b i c otrzymują brzmienie)” — okresy zmian artykułu. */
+const opisZmian = (trafienia) => trafienia.filter((x) => !x.blad).flatMap((x) => (x.zmiany?.length ? x.zmiany : [{}]).map((z) =>
+  `${x.eli} art. ${x.artykul_noweli}${z.pkt ? ` pkt ${z.pkt}` : ""}${z.lit ? ` lit. ${z.lit}` : ""} ${z.wejscie_w_zycie ?? x.wejscie_w_zycie ? `od ${z.wejscie_w_zycie ?? x.wejscie_w_zycie}` : "(data do sprawdzenia)"}${z.opis ? ` (${z.opis.replace(/:$/, "")})` : ""}`)).join("; ");
 /** Najpóźniejsza zmiana artykułu obowiązująca w dniu `dzien`, gdy da się ją ustalić bez zgadywania. */
 export function brzmienieZNowel(trafienia, dzien) {
   const bledy = trafienia.filter((x) => x.blad);
@@ -877,9 +1000,22 @@ registerTool("isap_tekst", {
       }
       const art = artykulObowiazujacy(obw, normalizujNumerArt(artykul), dzien);
       // Wzór Leksio (brzmienie na dzień dla jednostki): nowele po t.j. czytane wprost z tekstu ogłoszonego.
-      const nowele = result.zmiany_po_tj?.length ? await artykulWNowelach(result.zmiany_po_tj, artykul, meta.title) : null;
-      const zNowel = nowele ? brzmienieZNowel(nowele.trafienia, dzien) : null;
+      const nowele = result.zmiany_po_tj?.length ? await artykulWNowelach(result.zmiany_po_tj, artykul, meta.title, sciezka) : null;
+      // Przy jednostce liczą się tylko nowele, które ją zmieniają (albo nie da się wykluczyć, że zmieniają).
+      const wJednostce = nowele ? nowele.trafienia.filter((x) => x.dotyczy_jednostki !== false) : [];
+      const pozaJednostka = nowele ? nowele.trafienia.filter((x) => x.dotyczy_jednostki === false) : [];
+      const zNowel = nowele ? brzmienieZNowel(wJednostce, dzien) : null;
       if (nowele?.trafienia.length) result.zmiany_artykulu = nowele.trafienia;
+      if (nowele && nowele.sprawdzone < nowele.wszystkie) uw.push(`⚠️ Przeczytano ${nowele.sprawdzone} z ${nowele.wszystkie} aktów zmieniających po t.j. (limit ${NOWELE_MAX}); pozostałe sprawdź (isap_tekst z ich eli).`);
+      if (nowele?.trafienia.some((x) => !x.blad)) uw.push(`Zmiany art. ${normalizujNumerArt(artykul)} w nowelach po t.j.: ${opisZmian(nowele.trafienia)}.`);
+      // Zmiana jednostki (części artykułu) już obowiązująca: tekst z t.j. jest nieaktualny — jawnie, z tekstem nadanym.
+      const wZyciu = sciezka.length ? wJednostce.flatMap((x) => (x.zmiany ?? []).filter((q) => q.dotyczy_jednostki === true && q.wejscie_w_zycie && q.wejscie_w_zycie <= dzien)
+        .map((q) => ({ eli: x.eli, artykul_noweli: x.artykul_noweli, pkt: q.pkt, lit: q.lit, opis: q.opis, wejscie_w_zycie: q.wejscie_w_zycie, tekst_nadany: q.tekst ?? null }))) : [];
+      if (wZyciu.length) {
+        result.zmiany_obowiazujace = wZyciu; pewnosc = "partial";
+        uw.push(`⛔ ${wZyciu.map((q) => `${q.eli} art. ${q.artykul_noweli}${q.pkt ? ` pkt ${q.pkt}` : ""}${q.lit ? ` lit. ${q.lit}` : ""} (od ${q.wejscie_w_zycie})`).join(", ")} zmienia ${nazwaSciezki(sciezka)} i obowiązuje na ${dzien}: \`tresc\` z t.j. jest w tym zakresie NIEAKTUALNA — brzmienie: zmiany_obowiazujace[].tekst_nadany (z noweli ogłoszonej).`);
+      }
+      if (pozaJednostka.length) uw.push(`Zmiany w ${pozaJednostka.map((x) => x.eli).join(", ")} nie dotyczą ${nazwaSciezki(sciezka)} (inne jednostki art. ${normalizujNumerArt(artykul)}).`);
       if (zNowel?.ostatnia?.brzmienie_nadane && (!art || art.tresc)) {
         const z = zNowel.ostatnia;
         result.artykul = normalizujNumerArt(artykul);
@@ -906,13 +1042,18 @@ registerTool("isap_tekst", {
               `(sprawdzone ${nowele?.sprawdzone ?? 0} z ${result.zmiany_po_tj.length}; zmiany_artykulu). Sprawdź je (isap_tekst z ich eli, \`szukaj\`).` }
           : { status: "NOT_FOUND", ...baza, result, uwaga: `Brak „Art. ${normalizujNumerArt(artykul)}.” w tekście ${zrodlo.identyfikator}` +
               (nowele ? ` ani w ${nowele.sprawdzone} aktach zmieniających ogłoszonych po nim.` : ".") });
+      if (wszystkieSprawdzone && nowele.trafienia.length && !wJednostce.length) {
+        for (let i = uw.length - 1; i >= 0; i--) if (/akt\(y\) zmieniające/.test(uw[i])) uw.splice(i, 1);
+        uw.push(`Sprawdzono ${nowele.sprawdzone} akt(y) zmieniające ogłoszone po t.j.: żaden nie zmienia ${nazwaSciezki(sciezka)} art. ${normalizujNumerArt(artykul)}.`);
+      }
       if (wszystkieSprawdzone && !nowele.trafienia.length) {
         // Każda nowela po t.j. przeczytana i żadna nie wymienia artykułu tego aktu: ogólne ostrzeżenie zbędne.
         for (let i = uw.length - 1; i >= 0; i--) if (/akt\(y\) zmieniające/.test(uw[i])) uw.splice(i, 1);
         uw.push(`Sprawdzono ${nowele.sprawdzone} akt(y) zmieniające ogłoszone po t.j. (${result.zmiany_po_tj.map((z) => z.eli).join(", ")}): żaden nie zmienia art. ${normalizujNumerArt(artykul)}.`);
       }
-      if (zNowel && (zNowel.niepewne.length || zNowel.bledy.length || zNowel.obowiazujace.length))
-        uw.push(`⚠️ Artykuł zmieniany w nowelach po t.j. (zmiany_artykulu); nie ustalono bez zgadywania brzmienia na ${dzien} — sprawdź je.`);
+      if (zNowel?.bledy.length) uw.push(`⚠️ Nie odczytano ${zNowel.bledy.length} akt(ów) zmieniających (${zNowel.bledy.map((x) => x.eli).join(", ")}; zmiany_artykulu[].blad): bez wniosku, czy zmieniają ${sciezka.length ? nazwaSciezki(sciezka) + " " : ""}art. ${normalizujNumerArt(artykul)} — sprawdź je.`);
+      if (zNowel && (zNowel.niepewne.length || zNowel.obowiazujace.length) && !wZyciu.length)
+        uw.push(`⚠️ ${sciezka.length ? "Jednostka zmieniana" : "Artykuł zmieniany"} w nowelach po t.j. (zmiany_artykulu); brzmienie na ${dzien} różni się od t.j., gdy zmiana weszła w życie do tego dnia — sprawdź je.`);
       result.artykul = normalizujNumerArt(artykul); result.tresc = art.tresc;
       // Artykuł dodany z datą późniejszą (KPK art. 100a od 1.10.2029): cała treść w brzmieniach przyszłych.
       if (!art.tresc && art.brzmienia_przyszle?.length) {
