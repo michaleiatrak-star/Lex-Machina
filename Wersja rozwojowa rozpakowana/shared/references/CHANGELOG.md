@@ -1,5 +1,6 @@
 # CHANGELOG — Biblioteka shared
 
+- 3.99.72 (2026-12-08): saos_przepis: orzeczenia powolujace przepis sprawdzone w pelnym tekscie (wzor Leksio get_provision_materials); wybor fragmentow sn/cbosa w dokumentacji
 - 3.99.71 (2026-12-08): ELI: zapasowy host eli.gov.pl/api przy odmowie zapory api.sejm.gov.pl (isap_lookup, isap_tekst, eli_art_extract.py)
 - 3.99.70 (2026-12-08): Zgł. #172 pkt 3/4/6/7/8/11: nagłówek „Stan prawny na dzień” w modułach DR (T45 D); WT 2002→2026 tabela odpowiedników (DU/2026/1579); konektory lex-dzu (dzienniki wojewódzkie) i lex-bzp (BZP); moduły BHP-oświetlenie-monitory (t.j. 2003/1650, 2025/58, 2026/927) i termomodernizacja-CEEB (t.j. 2026/920); lista domen w README (ELI 2026-12-08)
 - 3.99.69 (2026-12-02): Kalkulatory w shared: terminy z dniami wolnymi, odsetki ze stopami z M.P./NBP, wynagrodzenie, alimenty, opłata, przedawnienie, zachowek

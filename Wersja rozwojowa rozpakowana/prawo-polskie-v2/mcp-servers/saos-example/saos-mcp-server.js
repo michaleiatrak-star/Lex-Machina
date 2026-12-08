@@ -547,6 +547,108 @@ server.registerTool("saos_cytator", {
   }
 });
 
+// ── saos_przepis (wzór Leksio get_provision_materials): orzeczenia powołujące przepis ──────────────
+// Zmierzone 08.12.2026 (art. 190a KK): pole referencedRegulation SAOS = 13 trafień (wypełnione dla nielicznych
+// orzeczeń), fraza all="art. 190a" = 1196, z lawJournalEntryCode=1997/553 = 1177; pełny tekst 15/15 próbnych
+// zawiera przepis. SAOS przypisuje powołania t.j. do publikacji PIERWOTNEJ (2024/17 itd. = 0 trafień).
+/** „Dz.U. 1997 nr 88 poz. 553”, „DU/1997/553”, „1997/553” → "1997/553"; null gdy nie da się odczytać. */
+export function kodAktu(akt) {
+  const t = String(akt ?? "");
+  const rok = /\b(19[1-9]\d|20\d{2})\b/.exec(t)?.[1];
+  const poz = /poz\.?\s*(\d{1,5})/i.exec(t)?.[1] ?? /(?:^|\/)(?:DU\/)?(?:19|20)\d{2}\/(\d{1,5})\s*$/i.exec(t.trim())?.[1];
+  return rok && poz ? `${rok}/${Number(poz)}` : null;
+}
+
+/** „190a § 1 pkt 2” → { artykul: "190a", jednostki: [["§","1"],["pkt","2"]] }. */
+export function parsujPrzepis(przepis) {
+  const t = String(przepis ?? "").replace(/^\s*art\.?\s*/i, "").trim();
+  const m = /^(\d+[a-z]{0,3})\b\s*(.*)$/iu.exec(t);
+  if (!m) return null;
+  const jednostki = [...m[2].matchAll(/(§|ust\.?|pkt|lit\.?)\s*(\d+[a-z]{0,3}|[a-z]{1,2})(?![\p{L}\d])/giu)]
+    .map(([, j, n]) => [j.replace(/\.$/, "").toLowerCase(), n.toLowerCase()]);
+  return { artykul: m[1].toLowerCase(), jednostki };
+}
+
+const esc = (x) => x.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+/** Pierwsze miejsce w tekście, gdzie przepis jest powołany (z jednostkami w oknie 60 znaków). */
+export function dopasujPrzepis(tekst, { artykul, jednostki = [] }, okno = 250) {
+  // textContent SAOS to HTML: przepis bywa w atrybucie linku (title="… art. 190 a § 2") — tylko tekst widoczny.
+  const t = String(tekst ?? "").replace(/<[^>]*>/g, " ").replace(/&nbsp;/g, " ").replace(/&quot;/g, '"').replace(/&amp;/g, "&")
+    .replace(/\s+/g, " ");
+  const [, nr, lit] = /^(\d+)([a-z]*)$/.exec(artykul) ?? [null, artykul, ""];
+  const reArt = new RegExp(`art\\.?\\s*${esc(nr)}\\s*${esc(lit)}(?![\\p{L}\\d])`, "giu");
+  const reJednostek = new RegExp("^" + jednostki.map(([j, n]) =>
+    `\\s*${j === "§" ? "§" : esc(j) + "\\.?"}\\s*${esc(n)}(?![\\p{L}\\d])`).join(""), "iu");
+  let pierwsze = null;
+  for (const m of t.matchAll(reArt)) {
+    pierwsze ??= m.index;
+    // Jednostki zaraz po numerze artykułu i w kolejności („art. 190a § 2 k.k. i art. 17 § 1” to NIE § 1).
+    const ogon = t.slice(m.index + m[0].length, m.index + m[0].length + 60);
+    const pelne = reJednostek.test(ogon);
+    if (pelne) return { trafienie: "pelne", fragment: t.slice(Math.max(0, m.index - okno), m.index + okno) };
+  }
+  if (pierwsze === null) return { trafienie: "brak", fragment: null };
+  return { trafienie: "sam_artykul", fragment: t.slice(Math.max(0, pierwsze - okno), pierwsze + okno) };
+}
+
+server.registerTool("saos_przepis", {
+  title: "SAOS — orzeczenia powołujące przepis (art. N aktu)",
+  description: "Orzeczenia SP/SN/TK/KIO z SAOS powołujące przepis: fraza 'art. N' zawężona do aktu po pozycji Dz.U. PUBLIKACJI PIERWOTNEJ " +
+    "(KK = 1997/553, KC = 1964/93; SAOS tak zapisuje też powołania t.j.). Najnowsze najpierw; dla pierwszych kandydatów pełny tekst " +
+    "sprawdzany, czy przepis (z §/ust./pkt) naprawdę w nim jest, z fragmentem. BEZ NSA/WSA (CBOSA). Kandydaci, nie teza.",
+  inputSchema: {
+    akt: z.string().min(6).max(80).describe("Publikacja pierwotna: 'Dz.U. 1997 nr 88 poz. 553', 'DU/1997/553' albo '1997/553'"),
+    przepis: z.string().min(1).max(60).describe("np. '190a', '190a § 1', '16 ust. 1 pkt 11'"),
+    courtType: z.enum(["COMMON", "SUPREME", "CONSTITUTIONAL_TRIBUNAL", "NATIONAL_APPEAL_CHAMBER"]).optional(),
+    dataOd: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional(),
+    dataDo: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional(),
+    pageSize: z.number().int().min(1).max(50).optional().describe("Kandydaci (domyślnie 20)"),
+    sprawdz: z.number().int().min(0).max(20).optional().describe("Ile pełnych tekstów sprawdzić (domyślnie 10)"),
+  },
+}, async ({ akt, przepis, courtType, dataOd, dataDo, pageSize = 20, sprawdz = 10 }) => {
+  const odp = (o) => ({ content: [{ type: "text", text: JSON.stringify({ query_type: "orzeczenia_przepisu", source: "saos", ...o, retrieved_at: new Date().toISOString() }, null, 2) }] });
+  const kod = kodAktu(akt), p = parsujPrzepis(przepis);
+  if (!kod || !p) return odp({ status: "ERROR", detail: !kod ? `Nie odczytano roku i pozycji Dz.U. z '${akt}'.` : `Nie odczytano numeru artykułu z '${przepis}'.` });
+  const qs = new URLSearchParams({ all: `"art. ${p.artykul}"`, lawJournalEntryCode: kod, pageSize: String(pageSize),
+    sortingField: "JUDGMENT_DATE", sortingDirection: "DESC" });
+  if (courtType) qs.set("courtType", courtType);
+  if (dataOd) qs.set("judgmentDateFrom", dataOd);
+  if (dataDo) qs.set("judgmentDateTo", dataDo);
+  try {
+    const d = await pobierzStrone(qs);
+    const items = d.items ?? [], total = d.info?.totalResults ?? items.length;
+    if (!items.length) {
+      return odp({ status: "OUT_OF_SCOPE", snapshot: "🟨", liczba_trafien: 0, akt_kod: kod,
+        powod: `SAOS nie ma orzeczeń z 'art. ${p.artykul}' powiązanych z aktem ${kod}. Sprawdź, czy ${kod} to publikacja PIERWOTNA (nie t.j.). ` +
+          "Brak trafień nie znaczy, że przepisu nikt nie stosował: SAOS ma SN do 2016, TK do 2015, KIO do 2018, bez NSA/WSA (CBOSA)." });
+    }
+    const wyniki = new Map();
+    const doSprawdzenia = items.slice(0, sprawdz);
+    for (let i = 0; i < doSprawdzenia.length && !budzetWyczerpany(); i += 5) {
+      await Promise.all(doSprawdzenia.slice(i, i + 5).map(async (it) => {
+        const t = await pelnaTresc(it.id);
+        wyniki.set(it.id, t == null ? { trafienie: "nie_pobrano" } : dopasujPrzepis(t, p));
+      }));
+    }
+    const kandydaci = items.map((it) => {
+      const w = wyniki.get(it.id);
+      return { sygnatura: czysc(it.courtCases?.[0]?.caseNumber), data: it.judgmentDate, sad: nazwaSadu(it), rodzaj: it.judgmentType,
+        id_saos: it.id, url_zrodlowy: `https://www.saos.org.pl/judgments/${it.id}`,
+        przepis_w_tresci: w ? w.trafienie : "niesprawdzone", ...(w?.fragment ? { fragment: w.fragment } : {}) };
+    });
+    const pelne = kandydaci.filter((k) => k.przepis_w_tresci === "pelne").length;
+    return odp({ status: pelne ? "FOUND" : "AMBIGUOUS", snapshot: "🟨", liczba_trafien: total, akt_kod: kod,
+      przepis: `art. ${p.artykul}${p.jednostki.map(([j, n]) => ` ${j}${j === "§" ? "" : "."} ${n}`).join("")}`,
+      sprawdzono_pelnych: wyniki.size, potwierdzonych: pelne, kandydaci,
+      uwaga: "Kandydaci z frazy w treści, od najnowszych. przepis_w_tresci: pelne = przepis z jednostkami w tekście; sam_artykul = artykuł bez " +
+        "wskazanej jednostki; brak = fraza tylko w metadanych; niesprawdzone = pełnego tekstu nie czytano. Powołanie nie mówi, jak sąd przepis " +
+        "wyłożył: przeczytaj fragment i orzeczenie. Zasięg SAOS: SP bieżąco, SN do 2016, TK do 2015, KIO do 2018; NSA/WSA = CBOSA." +
+        (total > items.length ? ` Pokazano ${items.length} z ${total}; zawęź datami albo courtType.` : "") });
+  } catch (e) {
+    return odp({ status: "ERROR", detail: String(e?.message ?? e) });
+  }
+});
+
 // ⛔ POPRAWKA 2026-09-27m: `import.meta.url === \`file://${process.argv[1]}\`` był fałszywy na Windows
 //    (ukośniki, litera dysku) i dla każdej ścieżki ze spacją (URL koduje %20) — serwer się wczytywał,
 //    ale NIE otwierał transportu, więc host nie widział narzędzi. Porównanie po normalizacji ścieżek.
