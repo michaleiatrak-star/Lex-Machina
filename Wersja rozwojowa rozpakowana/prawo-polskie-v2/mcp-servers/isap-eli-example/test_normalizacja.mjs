@@ -193,3 +193,13 @@ import { dataIso } from "./isap-eli-mcp-server.js";
   assert.strictEqual((await eliFetch(G, 1000, { json: true, fetchFn: oba, teraz })).status, 503);
   _resetEliZapasowy();
   console.log("OK: ELI przy odmowie api.sejm.gov.pl przechodzi na eli.gov.pl/api (lepko 10 min), 404 bez przejścia"); }
+
+// Zgł. #180: jawne pole zrodlo_zastepcze; bez okna weryfikacji komunikat go nie obiecuje.
+{ const { oznaczZastepcze } = await import("./isap-eli-mcp-server.js");
+  const { BlokadaPrzegladarki } = await import("../wspolne/sesja-przegladarki.mjs");
+  assert.strictEqual(oznaczZastepcze({ status: "FOUND" }, true).zrodlo_zastepcze.host, "eli.gov.pl/api");
+  assert.strictEqual(oznaczZastepcze({ status: "FOUND" }, false).zrodlo_zastepcze, undefined);
+  assert.match(new BlokadaPrzegladarki("api.sejm.gov.pl", 200, false).message, /nie obsługuje okna weryfikacji/);
+  assert.doesNotMatch(new BlokadaPrzegladarki("api.sejm.gov.pl", 200, false).message, /Aplikacja otworzy okno/);
+  assert.match(new BlokadaPrzegladarki("api.sejm.gov.pl", 200, true).message, /Aplikacja otworzy okno/);
+  console.log("OK: zrodlo_zastepcze w wyniku; komunikat blokady bez obietnicy okna poza aplikacją"); }

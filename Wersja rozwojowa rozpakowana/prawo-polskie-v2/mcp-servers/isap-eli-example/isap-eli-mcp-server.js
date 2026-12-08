@@ -55,6 +55,7 @@ const ELI_BASE_URL = "https://api.sejm.gov.pl/eli/acts"; // ✅ zweryfikowane wo
 export const ELI_ZAPASOWY_URL = "https://eli.gov.pl/api/acts";
 const ELI_HOSTY = [ELI_BASE_URL, ELI_ZAPASOWY_URL];
 let eliZapasowyDo = 0; // po odmowie głównego hosta przez 10 min pytamy od razu zapasowy
+let eliZapasowyLicznik = 0; // odpowiedzi z zapasowego hosta (do pola zrodlo_zastepcze, zgł. #180)
 
 /** Ta sama ścieżka na zapasowym hoście ELI albo null dla adresu spoza API ELI. */
 export function eliNaZapasowym(url) {
@@ -86,7 +87,7 @@ export async function eliFetch(url, ms, { json = false, fetchFn = (u, o) => fetc
       blad = e;
     }
     if (resp && !eliOdmowa(resp, json)) {
-      if (u === zapasowy) eliZapasowyDo = teraz() + 600_000;
+      if (u === zapasowy) { eliZapasowyDo = teraz() + 600_000; eliZapasowyLicznik++; }
       else if (kolejnosc[0] === zapasowy) eliZapasowyDo = 0; // główny znowu odpowiada
       return resp;
     }
@@ -101,6 +102,23 @@ const server = owinSerwer(globalThis.__LEX_MCP_WSPOLNY ?? new McpServer({
   name: "isap-eli-connector",
   version: "1.0.0",
 }));
+
+// Zgł. #180: odpowiedź oparta (choćby częściowo) na eli.gov.pl niesie jawne pole zrodlo_zastepcze.
+export function oznaczZastepcze(wynik, uzyto) {
+  if (!uzyto || !wynik || typeof wynik !== "object") return wynik;
+  return { ...wynik, zrodlo_zastepcze: { host: "eli.gov.pl/api", powod: "api.sejm.gov.pl odmówił (zapora F5, 403/429/5xx albo HTML zamiast JSON)",
+    uwaga: "Ten sam urzędowy zbiór ELI i te same identyfikatory; url_zrodlowy pozostaje adresem kanonicznym api.sejm.gov.pl." } };
+}
+const rejestrujIsap = server.registerTool.bind(server);
+const registerTool = (nazwa, meta, handler) => rejestrujIsap(nazwa, meta, async (...a) => {
+  const przed = eliZapasowyLicznik;
+  const odp = await handler(...a);
+  if (eliZapasowyLicznik === przed) return odp;
+  try {
+    const tekst = odp?.content?.[0]?.text;
+    return { ...odp, content: [{ type: "text", text: JSON.stringify(oznaczZastepcze(JSON.parse(tekst), true), null, 2) }, ...odp.content.slice(1)] };
+  } catch { return odp; }
+});
 
 // ⛔ POPRAWKA 2026-09-27o (AUDYT-2026-09-27o) — zmierzone na żywym ELI:
 //  (1) status ELI przepuszczany bez mapowania poza schemat 4 wartości: „akt posiada tekst jednolity”
@@ -306,7 +324,7 @@ export function eliZCytatu(q) {
   return `${m[1] ? "DU" : "MP"}/${m[3]}/${Number(m[4])}`;
 }
 
-server.registerTool(
+registerTool(
   "isap_lookup",
   {
     title: "Akt prawny w Sejm ELI (Dz.U.) — po identyfikatorze albo tytule, ze statusem",
@@ -582,7 +600,7 @@ async function zmianyPoTj(eliBazowy, tj, doDnia = null) {
     .sort((x, y) => String(x.ogloszono).localeCompare(String(y.ogloszono)) || x.eli.localeCompare(y.eli));
 }
 
-server.registerTool("isap_tekst", {
+registerTool("isap_tekst", {
   title: "Treść aktu (obowiązujące brzmienie) — artykuł, wyszukiwanie, strona",
   description: "Treść z PDF AKTUALNEGO tekstu jednolitego (automatyczne przejście z pozycji pierwotnej). `artykul` = cały " +
     "artykuł (np. '118', '385^1'); `szukaj` = fragmenty; bez nich strona 20 000 znaków od `offset`. Zwraca też, czego " +
@@ -648,9 +666,16 @@ server.registerTool("isap_tekst", {
     if (tj && !jestObwieszczeniemTj) {
       result.zmiany_po_tj = await zmianyPoTj(eli, tj, historyczny ? na_dzien : null);
       // Historycznie liczą się tylko zmiany, które weszły w życie najpóźniej w dniu z pytania.
-      if (historyczny) result.zmiany_po_tj = result.zmiany_po_tj.filter((z) => (z.wejscie_w_zycie ?? z.ogloszono) <= na_dzien);
+      // Zgł. #180 pkt 5: entryIntoForce w metryce ELI to data CAŁEJ ustawy; przepis mógł wejść wcześniej (Dz.U. 2019
+      // poz. 870: ustawa 2020-01-01, ogłoszona 2019-05-10). Liczy się więc ogłoszenie do dnia z pytania, a późniejsza
+      // data całej ustawy jest tylko oznaczona — dawniej taka nowela wypadała i artykuł dostawał fałszywe NOT_FOUND.
+      if (historyczny) result.zmiany_po_tj = result.zmiany_po_tj.filter((z) => z.ogloszono <= na_dzien)
+        .map((z) => (z.wejscie_w_zycie && z.wejscie_w_zycie > na_dzien ? { ...z, wejscie_calej_ustawy_po_dniu: true } : z));
       if (result.zmiany_po_tj.length) uw.push(`⚠️ ${result.zmiany_po_tj.length} akt(y) zmieniające ${historyczny ? `w życie między t.j. a ${na_dzien}` : "ogłoszone po t.j."} — brzmienie może być nieaktualne.`);
     }
+    if (na_dzien) uw.push("⚠️ Daty wejścia w życie z metryki ELI dotyczą CAŁEGO aktu zmieniającego; przepis z odroczonym " +
+      "lub wyjątkowym terminem (np. Dz.U. 2019 poz. 870: art. 306a KK od 25.05.2019, ustawa od 1.01.2020) sprawdź w przepisie " +
+      "o wejściu w życie tej ustawy (isap_tekst z jej eli i `szukaj`: 'wchodzi w życie').");
     if (historyczny) {
       result.brzmienie_historyczne = true;
       uw.push(`⚠️ Brzmienie HISTORYCZNE z t.j. ${zrodlo.identyfikator} (ogłoszony ${zrodlo.data_publikacji_lub_wyroku}), obowiązującego na ${na_dzien}; nie jest to brzmienie aktualne.`);
@@ -670,7 +695,12 @@ server.registerTool("isap_tekst", {
       const art = artykulObowiazujacy(obw, normalizujNumerArt(artykul), dzien);
       if (!art) return tekstOdp(pewnosc === "partial"
         ? { status: "OUT_OF_SCOPE", ...baza, result, powod: `Brak „Art. ${normalizujNumerArt(artykul)}.” w odczytanym tekście, ale strony ${pdf.strony_bez_tekstu.join(", ")} nie mają warstwy tekstowej — sprawdź PDF.` }
-        : { status: "NOT_FOUND", ...baza, result, uwaga: `Brak „Art. ${normalizujNumerArt(artykul)}.” w tekście ${zrodlo.identyfikator}.` });
+        : result.zmiany_po_tj?.length
+          // Artykuł mógł dodać akt zmieniający spoza t.j.: brak w t.j. nie jest dowodem braku przepisu.
+          ? { status: "AMBIGUOUS", ...baza, result, uwaga: `Brak „Art. ${normalizujNumerArt(artykul)}.” w ${zrodlo.identyfikator}, ale po tym t.j. ` +
+              `ogłoszono akty zmieniające (${result.zmiany_po_tj.map((z) => z.eli).join(", ")}): przepis mógł zostać dodany. ` +
+              "Sprawdź je (isap_tekst z ich eli, `szukaj`) i przepis o wejściu w życie." }
+          : { status: "NOT_FOUND", ...baza, result, uwaga: `Brak „Art. ${normalizujNumerArt(artykul)}.” w tekście ${zrodlo.identyfikator}.` });
       result.artykul = normalizujNumerArt(artykul); result.tresc = art.tresc;
       // Artykuł dodany z datą późniejszą (KPK art. 100a od 1.10.2029): cała treść w brzmieniach przyszłych.
       if (!art.tresc && art.brzmienia_przyszle?.length) {
