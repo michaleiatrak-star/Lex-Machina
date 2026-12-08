@@ -22,8 +22,13 @@ const POMIJANE = /(^|\.)sn\.pl$/iu;
 const CIASTKO = /^[A-Za-z0-9_.\-]{1,128}=[^;\r\n]{0,4096}$/;
 
 export class BlokadaPrzegladarki extends Error {
-  constructor(host, status) {
-    super(`${OZNACZENIE}:${host} — źródło odpowiada stroną weryfikacji przeglądarki (HTTP ${status}), nie danymi. Aplikacja otworzy okno tego źródła; po weryfikacji zapytanie zostanie ponowione. To nie jest brak danych w źródle.`);
+  constructor(host, status, maOkno = true) {
+    // Zgł. #180: bez LEX_BROWSER_SESSIONS_FILE (Claude desktop, Claude Code) nikt nie otworzy okna — nie obiecujemy go.
+    super(`${OZNACZENIE}:${host} — źródło odpowiada stroną weryfikacji przeglądarki (HTTP ${status}), nie danymi. ` +
+      (maOkno ? "Aplikacja otworzy okno tego źródła; po weryfikacji zapytanie zostanie ponowione."
+        : "Ten host (np. Claude desktop, Claude Code) nie obsługuje okna weryfikacji: sesji przeglądarki nie da się tu przekazać, " +
+          "a odmowa F5 („The requested URL was rejected”) to blokada adresu lub klienta, nie zadanie do rozwiązania. Użyj źródła zastępczego narzędzia albo spróbuj później.") +
+      " To nie jest brak danych w źródle.");
     this.name = "BlokadaPrzegladarki";
     this.host = host;
   }
@@ -84,7 +89,7 @@ export function zainstalujSesjePrzegladarki(env = process.env) {
     const typ = odpowiedz.headers.get("content-type") ?? "";
     if ([401, 403, 429, 503].includes(odpowiedz.status) || (/text\/html/iu.test(typ) && odpowiedz.ok)) {
       const tekst = await odpowiedz.clone().text().catch(() => "");
-      if (jestStronaOchrony(odpowiedz.status, typ, tekst)) throw new BlokadaPrzegladarki(host, odpowiedz.status);
+      if (jestStronaOchrony(odpowiedz.status, typ, tekst)) throw new BlokadaPrzegladarki(host, odpowiedz.status, Boolean(env.LEX_BROWSER_SESSIONS_FILE));
     }
     return odpowiedz;
   };

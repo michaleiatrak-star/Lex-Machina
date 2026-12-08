@@ -193,3 +193,43 @@ import { dataIso } from "./isap-eli-mcp-server.js";
   assert.strictEqual((await eliFetch(G, 1000, { json: true, fetchFn: oba, teraz })).status, 503);
   _resetEliZapasowy();
   console.log("OK: ELI przy odmowie api.sejm.gov.pl przechodzi na eli.gov.pl/api (lepko 10 min), 404 bez przejścia"); }
+
+// Zgł. #180: jawne pole zrodlo_zastepcze; bez okna weryfikacji komunikat go nie obiecuje.
+{ const { oznaczZastepcze } = await import("./isap-eli-mcp-server.js");
+  const { BlokadaPrzegladarki } = await import("../wspolne/sesja-przegladarki.mjs");
+  assert.strictEqual(oznaczZastepcze({ status: "FOUND" }, true).zrodlo_zastepcze.host, "eli.gov.pl/api");
+  assert.strictEqual(oznaczZastepcze({ status: "FOUND" }, false).zrodlo_zastepcze, undefined);
+  assert.match(new BlokadaPrzegladarki("api.sejm.gov.pl", 200, false).message, /nie obsługuje okna weryfikacji/);
+  assert.doesNotMatch(new BlokadaPrzegladarki("api.sejm.gov.pl", 200, false).message, /Aplikacja otworzy okno/);
+  assert.match(new BlokadaPrzegladarki("api.sejm.gov.pl", 200, true).message, /Aplikacja otworzy okno/);
+  console.log("OK: zrodlo_zastepcze w wyniku; komunikat blokady bez obietnicy okna poza aplikacją"); }
+
+// Brzmienie i wejście w życie pojedynczego przepisu z ogłoszonej noweli (wzór Leksio, 2026-12-08).
+{ const { dataZFormuly, zmianaArtykuluZNoweli, brzmienieZNowel, rdzenTytulu } = await import("./isap-eli-mcp-server.js");
+  assert.strictEqual(dataZFormuly("po upływie 14 dni od dnia ogłoszenia", "2019-05-10"), "2019-05-25");
+  assert.strictEqual(dataZFormuly("z dniem 1 stycznia 2020 r.", "2019-05-10"), "2020-01-01");
+  assert.strictEqual(dataZFormuly("z dniem następującym po dniu ogłoszenia", "2026-02-28"), "2026-03-01");
+  assert.strictEqual(dataZFormuly("po upływie 3 miesięcy od dnia ogłoszenia", "2025-11-30"), "2026-03-01");
+  assert.strictEqual(dataZFormuly("w terminie określonym w odrębnej ustawie", "2026-01-01"), null);
+  assert.strictEqual(rdzenTytulu("Ustawa z dnia 6 czerwca 1997 r. - Kodeks karny."), "Kodeks karny");
+  const NOWELA = `Art. 1. W ustawie z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym wprowadza się zmiany:
+1) w art. 306a ust. 1 otrzymuje brzmienie: „1. Inna ustawa.”;
+Art. 2. W ustawie z dnia 6 czerwca 1997 r. – Kodeks karny po art. 306 dodaje się art. 306a w brzmieniu:
+„Art. 306a. § 1. Kto zmienia wskazanie drogomierza, podlega karze.
+§ 2. Tej samej karze podlega, kto zleca.”.
+Art. 3. Ustawa wchodzi w życie z dniem 1 stycznia 2020 r., z wyjątkiem art. 2, który wchodzi w życie po upływie 14 dni od dnia ogłoszenia.
+Prezydent Rzeczypospolitej Polskiej: A. Duda`;
+  const kk = zmianaArtykuluZNoweli(NOWELA, "306a", "2019-05-10", "Ustawa z dnia 6 czerwca 1997 r. - Kodeks karny.");
+  assert.deepStrictEqual([kk.artykul_noweli, kk.wejscie_w_zycie, kk.pewnosc], ["2", "2019-05-25", "wyliczona"]);
+  assert.match(kk.brzmienie_nadane, /^Art\. 306a\. § 1\. Kto zmienia wskazanie drogomierza, podlega karze\. § 2\./);
+  const prd = zmianaArtykuluZNoweli(NOWELA, "306a", "2019-05-10", "Ustawa z dnia 20 czerwca 1997 r. - Prawo o ruchu drogowym");
+  assert.deepStrictEqual([prd.artykul_noweli, prd.wejscie_w_zycie, prd.pewnosc, prd.brzmienie_nadane], ["1", "2020-01-01", "do_sprawdzenia", null],
+    "zmiana ustępu bez pełnego brzmienia artykułu: data tak, brzmienie nie");
+  assert.strictEqual(zmianaArtykuluZNoweli(NOWELA, "190a", "2019-05-10", "Kodeks karny"), null);
+  const zakres = NOWELA.replace("z wyjątkiem art. 2,", "z wyjątkiem art. 2 pkt 1,");
+  assert.strictEqual(zmianaArtykuluZNoweli(zakres, "306a", "2019-05-10", "Kodeks karny").wejscie_w_zycie, null, "wyjątek tylko dla części artykułu noweli: bez zgadywania");
+  const b = brzmienieZNowel([{ eli: "DU/2019/870", ...kk }], "2019-06-01");
+  assert.strictEqual(b.ostatnia.eli, "DU/2019/870");
+  assert.strictEqual(brzmienieZNowel([{ eli: "DU/2019/870", ...kk }], "2019-05-20").ostatnia, null);
+  assert.strictEqual(brzmienieZNowel([{ eli: "DU/2019/870", ...kk }, { eli: "X", blad: "HTTP 503" }], "2019-06-01").ostatnia, null, "nieprzeczytana nowela = bez wniosku");
+  console.log("OK: wejście w życie przepisu z przepisu końcowego noweli (wyjątki, terminy), brzmienie nadane, akt zmieniany po tytule"); }
