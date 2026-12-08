@@ -489,6 +489,10 @@ function artykulyDokumentu(dok) {
   return dok.podzial;
 }
 
+/** Indeks górny tak, jak drukuje go t.j. („§ 1[1].”, „Art. 479[45].”): bez spacji, które odczyt
+ * wierszy z geometrii PDF wstawia między elementami tekstu („§ 1 [ 1 ] .”; legal-cite-pl #16 pkt 2). */
+export const zwartyIndeks = (t) => String(t ?? "").replace(/\s*\[\s*(\d+[a-z]{0,4})\s*\](\s+\.(?=\s|$))?/gu, (m, n, kropka) => `[${n}]${kropka ? "." : ""}`);
+
 /** Cały artykuł w brzmieniu obowiązującym w dniu `dzis`, rozstrzygniętym z odnośników
  * („Obowiązuje do wejścia w życie zmiany…”, „Dodany … wejdzie w życie z dniem …”). null = brak. */
 export function artykulObowiazujacy(dok, numer, dzis = dzisWarszawa()) {
@@ -508,7 +512,8 @@ export function artykulObowiazujacy(dok, numer, dzis = dzisWarszawa()) {
     else wynik.tresc = brzmienie.text;
     if (brzmienie.pending.length) wynik.brzmienia_przyszle = brzmienie.pending;
   }
-  wynik.tresc = wynik.tresc.trim();
+  wynik.tresc = zwartyIndeks(wynik.tresc.trim());
+  if (wynik.brzmienia_przyszle) wynik.brzmienia_przyszle = wynik.brzmienia_przyszle.map((b) => (typeof b?.text === "string" ? { ...b, text: zwartyIndeks(b.text) } : b));
   return wynik;
 }
 
@@ -635,7 +640,7 @@ server.registerTool("isap_tekst", {
       if (/^Art\.\s*\S+\.\s*\(uchylony\)/.test(art.tresc)) uw.push("⛔ Artykuł uchylony.");
     } else if (szukaj) {
       const fr = []; let i = -1; const low = obw.zalacznik.toLowerCase(), q = szukaj.toLowerCase();
-      while (fr.length < 5 && (i = low.indexOf(q, i + 1)) >= 0) fr.push({ pozycja: i, fragment: obw.zalacznik.slice(Math.max(0, i - 400), i + 400) });
+      while (fr.length < 5 && (i = low.indexOf(q, i + 1)) >= 0) fr.push({ pozycja: i, fragment: zwartyIndeks(obw.zalacznik.slice(Math.max(0, i - 400), i + 400)) });
       if (!fr.length) return tekstOdp(pewnosc === "partial"
         ? { status: "OUT_OF_SCOPE", ...baza, result, powod: `Fraza „${szukaj}” nie występuje w odczytanym tekście, ale strony ${pdf.strony_bez_tekstu.join(", ")} nie mają warstwy tekstowej — sprawdź PDF.` }
         : { status: "NOT_FOUND", ...baza, result, uwaga: `Fraza „${szukaj}” nie występuje w tekście.` });
