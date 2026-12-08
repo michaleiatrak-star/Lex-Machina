@@ -233,3 +233,18 @@ Prezydent Rzeczypospolitej Polskiej: A. Duda`;
   assert.strictEqual(brzmienieZNowel([{ eli: "DU/2019/870", ...kk }], "2019-05-20").ostatnia, null);
   assert.strictEqual(brzmienieZNowel([{ eli: "DU/2019/870", ...kk }, { eli: "X", blad: "HTTP 503" }], "2019-06-01").ostatnia, null, "nieprzeczytana nowela = bez wniosku");
   console.log("OK: wejście w życie przepisu z przepisu końcowego noweli (wyjątki, terminy), brzmienie nadane, akt zmieniany po tytule"); }
+
+// Jednostka poniżej artykułu (wzór Leksio unitPath, 2026-12-08).
+{ const { parsujPowolanie, jednostkaZArtykulu } = await import("./isap-eli-mcp-server.js");
+  assert.deepStrictEqual(parsujPowolanie("art. 16 ust. 1 pkt 11 lit. a"), { artykul: "16", sciezka: [["ust", "1"], ["pkt", "11"], ["lit", "a"]] });
+  assert.deepStrictEqual(parsujPowolanie("148 § 2 pkt 1"), { artykul: "148", sciezka: [["par", "2"], ["pkt", "1"]] });
+  assert.deepStrictEqual(parsujPowolanie("385^1"), { artykul: "385^1", sciezka: [] });
+  const ART = "Art. 16. 1. Nie uważa się za koszty:\n1) wydatków na:\na) nabycie gruntów,\nb) nabycie środków trwałych\n– wydatki te są jednak kosztem przy zbyciu;\n2) (uchylony)\n11) odsetek od kredytów, w części\nponad limit;\n2. Przepis ust. 1 pkt 11 stosuje się odpowiednio.\n3. Koszty, o których mowa w ust. 1, obejmują\n2018 r. wydatki.";
+  const p11 = jednostkaZArtykulu(ART, [["ust", "1"], ["pkt", "11"]]);
+  assert.strictEqual(p11.tresc, "11) odsetek od kredytów, w części\nponad limit;");
+  assert.deepStrictEqual(p11.kontekst, ["1. Nie uważa się za koszty:"]);
+  assert.strictEqual(jednostkaZArtykulu(ART, [["ust", "1"], ["pkt", "1"], ["lit", "b"]]).tresc, "b) nabycie środków trwałych", "część wspólna nie należy do litery");
+  assert.match(jednostkaZArtykulu(ART, [["ust", "1"], ["pkt", "1"]]).tresc, /– wydatki te są jednak kosztem przy zbyciu;$/);
+  assert.match(jednostkaZArtykulu(ART, [["ust", "3"]]).tresc, /2018 r\. wydatki\.$/, "zawinięty wiersz z liczbą nie jest ustępem");
+  assert.strictEqual(jednostkaZArtykulu(ART, [["ust", "4"]]), null);
+  console.log("OK: ustęp/punkt/litera z kontekstem rodziców; część wspólna przy punkcie; zawinięcia nie tworzą jednostek"); }

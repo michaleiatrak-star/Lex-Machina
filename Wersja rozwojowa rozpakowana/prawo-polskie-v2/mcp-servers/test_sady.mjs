@@ -500,3 +500,6 @@
   assert.deepStrictEqual(f.przycisk, { nazwa: "advancedSearchFormSubmit", wartosc: "Szukaj" });
   console.log("OK: formularz wyszukiwarki (pole numeru skargi i frazy) i strona wyników; prawdziwy formularz etpcz.ms.gov.pl");
 }
+
+// ═══ wspólny wybór fragmentów orzeczenia (sn_pobierz, cbosa_pobierz) ═══
+await import("./wspolne/test_wybor.mjs");
