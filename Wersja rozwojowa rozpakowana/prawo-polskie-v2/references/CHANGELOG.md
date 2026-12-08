@@ -1,5 +1,6 @@
 # CHANGELOG — prawo-polskie-v2
 
+- 6.142 (2026-12-08): sn_pobierz, cbosa_pobierz: sekcja, akapity i frazy z sasiednimi akapitami (wzor Leksio read_document_text)
 - 6.141 (2026-12-08): isap_tekst: ustep/punkt/litera (np. 16 ust. 1 pkt 11) z kontekstem rodzicow, wzor Leksio unitPath
 - 6.140 (2026-12-08): isap_tekst: brzmienie i wejscie w zycie przepisu z ogloszonej noweli po t.j. (przepis koncowy z wyjatkami), wzor Leksio; jawne 'zadna nowela nie zmienia art.'
 - 6.139 (2026-12-08): #180: zrodlo_zastepcze przy eli.gov.pl, komunikat blokady bez obietnicy okna poza aplikacja, na_dzien: nowele ogloszone do dnia (data calej ustawy tylko oznaczona), AMBIGUOUS zamiast falszywego NOT_FOUND
