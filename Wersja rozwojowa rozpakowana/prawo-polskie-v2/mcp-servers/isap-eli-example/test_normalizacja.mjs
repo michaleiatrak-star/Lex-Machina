@@ -273,6 +273,45 @@ Prezydent Rzeczypospolitej Polskiej: K. Nawrocki`;
   assert.strictEqual(zmianaDotyczyJednostki("w art. 16 w ust. 1 wyrazy „art. 15” zastępuje się", "16", [["ust", "2"]]), false);
   console.log("OK: nowela per punkt/litera (wyjątki przepisu końcowego, tiret, w zakresie), zmiana a jednostka"); }
 
+// Reguły zastosowania (przepisy przejściowe noweli), jednostka dodana nowelą, odesłania (wzór Leksio, 2026-12-08).
+{ const { regulyZastosowania, jednostkaZNowel, zmianaArtykuluZNoweli, zmianaDotyczyJednostki, odeslania } = await import("./isap-eli-mcp-server.js");
+  const N = `Art. 1. W ustawie z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych wprowadza się zmiany:
+1) w art. 23 ust. 1 pkt 4 otrzymuje brzmienie: „4) X;”;
+Art. 2. W ustawie z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych wprowadza się następujące zmiany:
+5) w art. 16:
+a) w ust. 1 w pkt 4 lit. b i c otrzymują brzmienie:
+„b) 150 000 zł,
+c) 100 000 zł;”,
+b) po ust. 1c dodaje się ust. 1d i 1e w brzmieniu:
+„1d. Przepisy ust. 1 pkt 13e stosuje się odpowiednio.
+1e. Inny.”;
+Art. 3. 1. Przepisy ustaw zmienianych w art. 1, w brzmieniu nadanym niniejszą ustawą, stosuje się do dochodów uzyskanych od dnia 1 stycznia 2027 r., z wyjątkiem:
+1) art. 23 ust. 1 pkt 4 ustawy zmienianej w art. 1, który stosuje się od dnia 1 stycznia 2026 r.
+2. Przepisy ustawy zmienianej w art. 2, w brzmieniu nadanym niniejszą ustawą, stosuje się do dochodów (przychodów)
+uzyskanych w roku podatkowym rozpoczynającym się po dniu 31 grudnia 2026 r., z wyjątkiem:
+1) art. 11g ust. 1 pkt 1 ustawy zmienianej w art. 2, który stosuje się do transakcji;
+2) art. 16 ust. 1 pkt 4 lit. b i c ustawy zmienianej w art. 2, w brzmieniu nadanym niniejszą ustawą, które stosuje się do
+dochodów (przychodów) uzyskanych od dnia 1 stycznia 2026 r.
+Art. 4. W przypadku podatnika, który przed dniem wejścia w życie niniejszej ustawy wybrał ryczałt na podstawie art. 28j ust. 5 ustawy zmienianej w art. 2, warunek uznaje się za spełniony.
+Art. 5. Ustawa wchodzi w życie z dniem 1 stycznia 2027 r., z wyjątkiem art. 2 pkt 5 lit. a, który wchodzi w życie z dniem ogłoszenia.
+Prezydent Rzeczypospolitej Polskiej: K. Nawrocki`;
+  const r16 = regulyZastosowania(N, "2", "16");
+  assert.deepStrictEqual(r16.map((r) => [r.artykul, r.ust, r.pkt, r.zakres]), [["3", "2", null, "ustawa"], ["3", "2", "2", "przepis"]], "art. 3 ust. 1 dotyczy art. 1 noweli (PIT) — pominięty");
+  assert.strictEqual(r16[1].opis, "art. 16 ust. 1 pkt 4 lit. b i c");
+  assert.match(r16[1].tekst, /od dnia 1 stycznia 2026 r\.$/);
+  assert.strictEqual(zmianaDotyczyJednostki(r16[1].opis, "16", [["ust", "1"], ["pkt", "11"]]), false);
+  assert.deepStrictEqual(regulyZastosowania(N, "2", "28j").map((r) => [r.artykul, r.zakres, r.opis]), [["3", "ustawa", null], ["4", "przepis", "art. 28j ust. 5"]]);
+  assert.deepStrictEqual(regulyZastosowania(N, "1", "16").map((r) => [r.artykul, r.ust, r.zakres]), [["3", "1", "ustawa"]], "art. 16 PIT niewymieniony: tylko reguła ogólna (wołana, gdy nowela zmienia artykuł)");
+  const w = zmianaArtykuluZNoweli(N, "16", "2026-11-30", "o podatku dochodowym od osób prawnych");
+  for (const q of w.zmiany) q.dotyczy_jednostki = zmianaDotyczyJednostki(q.opis, "16", [["ust", "1d"]]);
+  const d = jednostkaZNowel([{ eli: "DU/2026/1585", ...w }], [["ust", "1d"]]);
+  assert.deepStrictEqual([d.eli, d.pkt, d.lit, d.wejscie_w_zycie, d.tresc], ["DU/2026/1585", "5", "b", "2027-01-01", "1d. Przepisy ust. 1 pkt 13e stosuje się odpowiednio."]);
+  const obw = { zalacznik: "Art. 16. 1. Nie uważa się:\n1) wydatków, o których mowa w art. 16g ust. 13 oraz w art. 2 pkt 12 ustawy z dnia 11 stycznia 2018 r., art. 16a – 16m i wydatków, o których mowa w ust. 2;\n2. Inny przepis drugi; dalsze.\nArt. 16g. 1. Wartość początkowa.\n13. Jeżeli środki trwałe uległy ulepszeniu, wartość zwiększa się. Zdanie drugie.\n", przypisy: {} };
+  const o = odeslania("1) wydatków, o których mowa w art. 16g ust. 13 oraz w art. 2 pkt 12 ustawy z dnia 11 stycznia 2018 r., art. 16a – 16m i wydatków, o których mowa w ust. 2;", obw, "16", [["ust", "1"], ["pkt", "1"]], "2026-12-08");
+  assert.deepStrictEqual(o.lista.map((x) => [x.przepis, x.status, x.fragment]), [["art. 16g ust. 13", "znaleziono", "13. Jeżeli środki trwałe uległy ulepszeniu, wartość zwiększa się."], ["art. 16 ust. 2", "znaleziono", "2. Inny przepis drugi; dalsze."]], "inny akt pominięty, odesłanie względne rozwiązane");
+  assert.deepStrictEqual(o.pominiete, ["art. 16a – 16m"]);
+  console.log("OK: reguły zastosowania noweli dla artykułu/jednostki, jednostka dodana nowelą, odesłania w akcie"); }
+
 // Jednostka poniżej artykułu (wzór Leksio unitPath, 2026-12-08).
 { const { parsujPowolanie, jednostkaZArtykulu } = await import("./isap-eli-mcp-server.js");
   assert.deepStrictEqual(parsujPowolanie("art. 16 ust. 1 pkt 11 lit. a"), { artykul: "16", sciezka: [["ust", "1"], ["pkt", "11"], ["lit", "a"]] });

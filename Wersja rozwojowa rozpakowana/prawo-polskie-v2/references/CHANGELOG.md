@@ -1,5 +1,6 @@
 # CHANGELOG — prawo-polskie-v2
 
+- 6.145 (2026-12-08): isap_tekst: reguly_zastosowania (przepisy przejsciowe nowel zawezone do jednostki), okres_obowiazywania od-do, odeslania w akcie, artykuly (do 8 naraz), jednostka dodana nowela (brzmienie_z_noweli)
 - 6.144 (2026-12-08): isap_tekst: nowele po t.j. czytane per punkt i litera (wyjatki przepisu koncowego), zmiana a jednostka, tekst nadany i zmiany obowiazujace; termin per nowela w budzecie, limit 15
 - 6.143 (2026-12-08): saos_przepis: orzeczenia powolujace przepis sprawdzone w pelnym tekscie (wzor Leksio get_provision_materials); wybor fragmentow sn/cbosa w dokumentacji
 - 6.142 (2026-12-08): sn_pobierz, cbosa_pobierz: sekcja, akapity i frazy z sasiednimi akapitami (wzor Leksio read_document_text)
