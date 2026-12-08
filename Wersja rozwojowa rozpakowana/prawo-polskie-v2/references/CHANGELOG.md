@@ -1,5 +1,6 @@
 # CHANGELOG — prawo-polskie-v2
 
+- 6.144 (2026-12-08): isap_tekst: nowele po t.j. czytane per punkt i litera (wyjatki przepisu koncowego), zmiana a jednostka, tekst nadany i zmiany obowiazujace; termin per nowela w budzecie, limit 15
 - 6.143 (2026-12-08): saos_przepis: orzeczenia powolujace przepis sprawdzone w pelnym tekscie (wzor Leksio get_provision_materials); wybor fragmentow sn/cbosa w dokumentacji
 - 6.142 (2026-12-08): sn_pobierz, cbosa_pobierz: sekcja, akapity i frazy z sasiednimi akapitami (wzor Leksio read_document_text)
 - 6.141 (2026-12-08): isap_tekst: ustep/punkt/litera (np. 16 ust. 1 pkt 11) z kontekstem rodzicow, wzor Leksio unitPath
