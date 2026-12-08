@@ -1,11 +1,11 @@
-# Moduł — Termomodernizacja, premie BGK i centralna ewidencja emisyjności budynków (CEEB)
+# Moduł — Termomodernizacja budynków: premie BGK i deklaracje źródeł ciepła (CEEB)
 
 **Akt:** Ustawa o wspieraniu termomodernizacji i remontów oraz o centralnej ewidencji emisyjności budynków — Dz.U. 2026 poz. 920 t.j.; zm. po t.j.: 2026/1605 od 2028-01-01
 **Stan prawny na dzień:** 2026-12-08 (ELI DU/2008/1459, t.j. DU/2026/920).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-08 (art. 3, 4, 5, 10, 27a, 27g).
 
 ## Zakres
-Premie z Funduszu Termomodernizacji i Remontów (BGK) oraz obowiązki deklaracyjne CEEB. Świadectwa charakterystyki energetycznej: `mod-ustawa-charakterystyka-energetyczna` (UCEB). Wymagania techniczne izolacyjności (WT, dział X): `mod-PrBud-uzupelnienie-pokrycia-2026` (§ 9a).
+Premie BGK na termomodernizację (termomodernizacyjna, kompensacyjna) oraz deklaracje źródeł ciepła i spalania paliw (CEEB). Świadectwa charakterystyki energetycznej: `mod-ustawa-charakterystyka-energetyczna` (UCEB). Wymagania techniczne izolacyjności (WT, dział X): `mod-PrBud-uzupelnienie-pokrycia-2026` (§ 9a).
 
 ## Kwalifikatory (t.j. 2026/920)
 | Przepis | Funkcja | Uwaga |
