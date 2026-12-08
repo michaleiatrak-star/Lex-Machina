@@ -52,19 +52,29 @@ do cytowania z pamięci.**
 wyłączyć (art. 558 § 1 KC) — to nie jest naruszenie ius cogens w tej relacji.
 Wobec konsumenta — nie można. Nie myl obu reżimów.
 
-## IC.3 TRIGGER MIKROPRZEDSIĘBIORCY (art. 385⁵ KC)
+## IC.3 PRZEDSIĘBIORCA — OSOBA FIZYCZNA (art. 385⁵ KC)
 
-Od 2021 r. część ochrony konsumenckiej (klauzule niedozwolone, art. 385¹–385³
-KC) rozciąga się na **osobę fizyczną prowadzącą jednoosobową działalność
-gospodarczą**, gdy umowa jest bezpośrednio związana z tą działalnością, ale
-**nie ma dla niej charakteru zawodowego** (art. 385⁵ KC — zweryfikuj numer
-i treść przed cytowaniem).
+Art. 385⁵ § 1 KC [VER: ELI DU/1964/93 przez Leksio SIP, brzmienie od 2026-05-19, odczyt 2026-12-08]:
+art. 385¹–385³ KC (niedozwolone postanowienia) stosuje się do **osoby fizycznej** zawierającej umowę
+**bezpośrednio związaną z jej działalnością gospodarczą**, gdy **z treści tej umowy wynika**, że nie ma ona
+dla niej **charakteru zawodowego**, wynikającego w szczególności z przedmiotu działalności udostępnionego
+w CEIDG. Przesłanki łącznie:
 
-**Kiedy podnieść:** jedna ze stron B2B to jednoosobowa firma, a przedmiot
-umowy leży poza jej zwykłą specjalizacją (np. software house sprzedający
-usługę IT jednoosobowej kancelarii adwokackiej — dla kancelarii to nie jest
-umowa "zawodowa"). Wtedy uruchom **dodatkowo** skan pod kątem klauzul
-abuzywnych z `JUR:umowy-shared-abusive-clauses`, mimo że formalnie to umowa B2B.
+1. strona jest osobą fizyczną prowadzącą działalność (także wspólnik spółki cywilnej działający jako przedsiębiorca) —
+   **status mikroprzedsiębiorcy nie jest przesłanką**, liczba zatrudnionych i obroty nie mają znaczenia;
+2. umowa jest bezpośrednio związana z jej działalnością gospodarczą;
+3. brak charakteru zawodowego ma **wynikać z treści umowy** — punkt odniesienia: przedmiot działalności w CEIDG
+   (sprawdź wpis, nie zakładaj).
+
+§ 1¹: gdy z treści umowy nie wynika, czy ma ona charakter zawodowy, osoba ta najpóźniej przy zawarciu może
+złożyć **oświadczenie**, że umowa ma albo nie ma dla niej charakteru zawodowego; druga strona nie może
+uzależnić zawarcia umowy od złożenia oświadczenia. W audycie sprawdź, czy takie oświadczenie jest w umowie
+lub załączniku i czy nie zostało wymuszone (warunek zawarcia = flaga).
+
+**Kiedy podnieść:** np. software house sprzedaje usługę IT jednoosobowej kancelarii adwokackiej, a z umowy
+i CEIDG wynika, że IT nie jest przedmiotem działalności kancelarii. Wtedy uruchom **dodatkowo** skan klauzul
+abuzywnych z `JUR:umowy-shared-abusive-clauses`, mimo że formalnie to umowa B2B. Zakres: tylko art. 385¹–385³ KC
+(nie cała ochrona konsumencka).
 
 ## IC.4 TEST KLAUZULI GRANICZNEJ — efekt kumulatywny
 
@@ -79,7 +89,7 @@ z zasadami współżycia).
 2. **Sposób wprowadzenia** — wzorzec narzucony (adhezyjny) czy indywidualnie
    negocjowany? Klauzule nienegocjowane oceniaj surowiej.
 3. **Asymetria stron** — czy klauzula rażąco faworyzuje jedną stronę bez
-   uzasadnienia gospodarczego? Uwzględnij trigger mikroprzedsiębiorcy (IC.3).
+   uzasadnienia gospodarczego? Uwzględnij przesłanki art. 385⁵ KC (IC.3).
 4. **Praktyka rynkowa** — czy odbiega od standardu rynkowego dla tego typu
    umowy w tej branży?
 5. **Efekt kumulatywny** — krok, którego nie daje ocena pojedynczej klauzuli:
@@ -100,7 +110,7 @@ mieści się w granicach dopuszczalności".
 1. PRZED oceną per-kategoria (Moduł B) — przebiegnij katalog IC.2.
    Trafienie → 🔴 od razu, bo to nieważność, nie "ryzyko do rozważenia"
    (POZIOM 1 hierarchii z mod-core-checklist.md C.2).
-2. Sprawdź trigger mikroprzedsiębiorcy (IC.3) — jeśli aktywny, dołącz skan
+2. Sprawdź przesłanki art. 385⁵ KC (IC.3) — jeśli spełnione, dołącz skan
    abuzywności z JUR:umowy-shared-abusive-clauses, mimo formalnie B2B.
 3. Klauzule graniczne → test pięciopunktowy IC.4, z naciskiem na krok 5.
 4. Werdykt: klauzula nieważna z mocy prawa ZAWSZE przesuwa ocenę triage do

@@ -59,6 +59,9 @@ gdy już wiadomo, że trzeba.
 - przeniesienie praw autorskich „do wszystkich utworów" bez pól eksploatacji
   — klauzula nieskuteczna bez konkretu (art. 41 ust. 2 PrAut), klient może o
   tym nie wiedzieć,
+- kod lub inne rezultaty tworzone z użyciem narzędzi AI, a umowa przenosi prawa „do Rezultatu”
+  bez testu wkładu twórczego, zasad dokumentowania, wykazu narzędzi AI i obsługi roszczeń osób
+  trzecich — routing `JUR:umowy-j9a-kod-ai` (J9a),
 - forum sporów obce (sąd zagraniczny, arbitraż w innej jurysdykcji) — wymaga
   konsensusu klienta,
 - klauzula audytu/inspekcji po stronie kontrahenta — sprawdź zakres,
@@ -159,6 +162,7 @@ nie zastępuje tego — jest pierwszym filtrem.
 - `workflows/ocena-drugiej-strony.md` — po triage 🟡/🔴 w negocjacji wysokostawkowej.
 - SKILL.md, sekcja „ZASADY FUNDAMENTALNE" i FAZA 0 — hard gate i skalowanie
   wg wartości, które triage uzupełnia, nie zastępuje.
+- `JUR:umowy-j9a-kod-ai` — kod tworzony z użyciem AI (test wkładu, § A–H); `JUR:umowy-slownik-pojec` — definicje.
 - `mod-shared-fallback-library.md` — do porównania klauzul napotkanych podczas
   skanu z wariantami A/B/C/D.
 

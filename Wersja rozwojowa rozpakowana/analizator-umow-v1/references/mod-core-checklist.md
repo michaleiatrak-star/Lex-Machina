@@ -169,8 +169,8 @@ KROK 6: Oznacz kategorię negocjacyjną: M / S / N / T (→ Moduł NEG)
 ## MODUŁ C — OCENA ZGODNOŚCI Z PRAWEM
 
 > Przed KROK 1 — jeśli umowa jest B2B (nie konsumencka), przebiegnij bramkę
-> `view references/mod-shared-ius-cogens.md` (IC.2 katalog + IC.3 trigger
-> mikroprzedsiębiorcy + IC.4 test kumulatywny). Dla umów B2C — analogicznie
+> `view references/mod-shared-ius-cogens.md` (IC.2 katalog + IC.3 przesłanki
+> art. 385⁵ KC + IC.4 test kumulatywny). Dla umów B2C — analogicznie
 > `JUR:umowy-shared-abusive-clauses`. Trafienie w katalogu IC.2 = 🔴 automatycznie,
 > nie czekaj na resztę Modułu C.
 

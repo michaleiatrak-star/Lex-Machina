@@ -40,7 +40,7 @@ modułu źródłowego + standardowego szkieletu:
 
 ```
 1. Oznaczenie stron / preambuła
-2. Definicje (jeśli >3 pojęcia wymagają precyzji)
+2. Definicje (jeśli >3 pojęcia wymagają precyzji) — brzmienia z `JUR:umowy-slownik-pojec`; brak hasła → zaproponuj brzmienie do akceptacji
 3. Przedmiot umowy
 4. Essentialia specyficzne dla typu (patrz moduł z KROKU 1)
 5. Wynagrodzenie / rozliczenia
