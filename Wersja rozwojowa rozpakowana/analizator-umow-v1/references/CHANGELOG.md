@@ -1,5 +1,6 @@
 # CHANGELOG — Analizator Umów v1
 
+- 1.62 (2026-12-08): konektory zus, knf, uokik we wtyczce (wzor aplikacji): interpretacje ZUS z BIP (skan jako obrazy stron), KNF/UKNF w pelnym zakresie dat, rejestr klauzul UOKiK z eksportu CSV; przypisanie do dr-02/04/06/15 i analizator-umow-v1
 - 1.61 (2026-12-08): konektory sp, tk, kio, etpcz, umowy, ceidg w pluginie; zrodla tylko w aplikacji (search_case_law BAZA, court_for_address, read_national_legislation) przypisane do skilli
 - 1.60 (2026-12-08): szukaj_klauzul_uokik.py: adres CSV rejestru zweryfikowany 2026-12-08 (7463 wpisy, windows-1250, srednik); tresc z kolumny 'Postanowienie wzorca umowy...', ostrzezenie przy kolumnie Uwagi (wynik apelacji/kasacji)
 - 1.59 (2026-12-08): J9a kod tworzony z AI jako osobny moduł pakietu PL (test wkładu w 3 krokach, klauzule § A–H z wariantami, tabela negocjacyjna, status źródeł) i słownik pojęć umownych JUR:umowy-slownik-pojec (14 haseł) — adaptacja commercial-legal-pl (Apache 2.0); IC.3 art. 385⁵ KC wg brzmienia z ELI (przesłanki, CEIDG, § 1¹ oświadczenie; bez „triggera mikroprzedsiębiorcy”); triage i generator wpięte (Leksio/ELI, EUR-Lex, SN, EUREKA 2026-12-08)

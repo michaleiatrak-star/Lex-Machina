@@ -1,6 +1,6 @@
 ---
 name: dr-04-prawo-pracy-zus-swiadczenia
-version: "3.71"
+version: "3.72"
 description: "Prawo pracy, ZUS i świadczenia: KP, zatrudnienie, rozwiązanie stosunku pracy, ubezpieczenia społeczne, emerytury, renty, KRUS, PFRON i pomoc społeczna."
 dependencies:
   requires:
@@ -35,7 +35,7 @@ Ta sekcja zmienia wyłącznie wykonanie operacji technicznych. Merytoryka dziedz
 3. **NIGDY** nie podawaj artykułu, terminu, kary ani sygnatury wyłącznie z pamięci modelu.
 
 **Źródła tej dziedziny** (dopasowanie nazw i statusy: `shared/MCP-INTEGRACJA.md`):
-- konektory Lex Machina: `sp_*`, `sn_*`, `saos_*`;
+- konektory Lex Machina: `sp_*`, `sn_*`, `saos_*`, `zus_szukaj`/`zus_pobierz` (interpretacje ZUS z BIP; decyzja-skan jako obrazy stron);
 - tylko w aplikacji: `search_case_law` `source=BAZA`, `bases=[ZUS, SP, SN]` (ZUS = pisemne interpretacje składkowe).
 
 

@@ -1,5 +1,6 @@
 # CHANGELOG — dr-02-prawo-cywilne-rodzinne-gospodarcze
 
+- 3.138 (2026-12-08): konektory zus, knf, uokik we wtyczce (wzor aplikacji): interpretacje ZUS z BIP (skan jako obrazy stron), KNF/UKNF w pelnym zakresie dat, rejestr klauzul UOKiK z eksportu CSV; przypisanie do dr-02/04/06/15 i analizator-umow-v1
 - 3.137 (2026-12-08): konektory sp, tk, kio, etpcz, umowy, ceidg w pluginie; zrodla tylko w aplikacji (search_case_law BAZA, court_for_address, read_national_legislation) przypisane do skilli
 - 3.136 (2026-12-08): Zgł. #172 pkt 3/4/6/7/8/11: nagłówek „Stan prawny na dzień” w modułach DR (T45 D); WT 2002→2026 tabela odpowiedników (DU/2026/1579); konektory lex-dzu (dzienniki wojewódzkie) i lex-bzp (BZP); moduły BHP-oświetlenie-monitory (t.j. 2003/1650, 2025/58, 2026/927) i termomodernizacja-CEEB (t.j. 2026/920); lista domen w README (ELI 2026-12-08)
 - 3.135 (2026-12-02): MAPA-AKTOW: etykiety wierszy kredytów frankowych (CHF, we frankach) i kas rejestrujących (kasy fiskalne, online) — dobór modułu w aplikacji

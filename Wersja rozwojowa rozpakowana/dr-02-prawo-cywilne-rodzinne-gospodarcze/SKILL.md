@@ -1,6 +1,6 @@
 ---
 name: dr-02-prawo-cywilne-rodzinne-gospodarcze
-version: "3.137"
+version: "3.138"
 description: "Prawo cywilne, rodzinne i gospodarcze: KC, KPC, spadki, rodzina, spółki, upadłość, restrukturyzacja, windykacja i odpowiedzialność kontraktowa/deliktowa."
 dependencies:
   requires:
@@ -35,7 +35,7 @@ Ta sekcja zmienia wyłącznie wykonanie operacji technicznych. Merytoryka dziedz
 3. **NIGDY** nie podawaj artykułu, terminu, kary ani sygnatury wyłącznie z pamięci modelu.
 
 **Źródła tej dziedziny** (dopasowanie nazw i statusy: `shared/MCP-INTEGRACJA.md`):
-- konektory Lex Machina: `sp_*` (sądy powszechne), `sn_*`, `krs_*`, `ceidg_szukaj_firmy`, `wl_*`;
+- konektory Lex Machina: `sp_*` (sądy powszechne), `sn_*`, `krs_*`, `ceidg_szukaj_firmy`, `wl_*`, `uokik_klauzule` (rejestr klauzul niedozwolonych);
 - tylko w aplikacji: `search_case_law` `source=BAZA`, `bases=[SP, SN, UOKIK, RF]`; sąd właściwy: `court_for_address`.
 
 > Procedura szczegółowa (warstwa strukturalna SAOS/MCP, kontrakt sygnatur,

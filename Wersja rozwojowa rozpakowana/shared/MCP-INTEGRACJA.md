@@ -115,6 +115,9 @@ narzędzia. **Rozpoznawaj narzędzie, gdy nazwa KOŃCZY SIĘ nazwą z tabeli** (
 | `umowy_szukaj`, `umowy_pobierz` | Centralny Rejestr Umów JSFP (od 1.07.2026): strony, przedmiot, wartość, aneksy | finanse publiczne, zamówienia (`dr-06`, `dr-07`, `dr-08`) | wartość bez waluty i netto/brutto; strony po NIP/REGON |
 | `dzu_szukaj`, `dzu_akt` | dzienniki urzędowe województw: uchwały, zarządzenia, data ogłoszenia | prawo miejscowe (`dr-08`) | vacatio legis od ogłoszenia; status aktu z metryki |
 | `bzp_szukaj` | ogłoszenia BZP (e-Zamówienia, od 2021) | zamówienia (`dr-07`) | ogłoszenie ≠ umowa; umowę sprawdzaj w `umowy_*` |
+| `zus_szukaj`, `zus_pobierz` | pisemne interpretacje ZUS z BIP: sygnatura (dokładna), kategoria, daty, fraza w krótkim opisie; decyzja-skan jako obrazy stron | składki i podleganie (`dr-04`) | interpretacja wiąże organ wobec wnioskodawcy (art. 35 Prawa przedsiębiorców), nie jest orzeczeniem; fraza nie przeszukuje treści decyzji → pełny tekst: aplikacja `BAZA` `bases=[ZUS]` albo Leksio |
+| `knf_szukaj`, `knf_pobierz` | stanowiska, komunikaty, wytyczne KNF/UKNF, wykazy kar; treść artykułu i PDF | rynek finansowy (`dr-06`, `dr-15`, `analizator-umow-v1`) | praktyka nadzorcza, nie źródło prawa; wyszukiwarka w pełnym zakresie dat (domyślny zakres strony KNF to ostatni rok) |
+| `uokik_klauzule` | rejestr klauzul niedozwolonych (eksport CSV, cały rejestr): numer, sygnatura, fraza, branża, uwagi | klauzule konsumenckie (`dr-02`, `dr-15`, `analizator-umow-v1`) | czytaj `uwagi` (zmiana w II instancji/kasacji); strony zanonimizowane; decyzje Prezesa UOKiK tylko w aplikacji albo Leksio (zapora serwisu) |
 
 Konektory obce (`mcp-isap`, `mcp-nsa`, `legal-cite-pl`, …) — dopasowanie po zdolności jak wyżej;
 nazwy z tabeli mają pierwszeństwo, bo ich zachowanie jest zmierzone (`test_na_zywo.mjs`, walidator
@@ -195,8 +198,9 @@ powszechnie obowiązujące; orzeczenia sądów dyscyplinarnych wiążą w sprawi
 
 Rodzaje źródeł w aplikacji (mapa runtime `SOURCES_BY_KIND`): SN → `sn`; sądy powszechne → `sp`, potem SAOS;
 NSA/WSA → `cbosa` (snapshot 🟨 bez awansu, brak trafień = OUT_OF_SCOPE); TK → `tk`; KIO → `kio`; TSUE → `eurlex`;
-ETPCz → `etpcz`; interpretacje KIS → `eureka`; ZUS → `search_case_law` `BAZA` + `bases=[ZUS]`, potem domena zus.pl;
-UOKiK, KNF, RF, URE, UKE, KRRiT, RPO, RIO → najpierw `BAZA` z właściwym `bases`, potem dokument z domeny organu
+ETPCz → `etpcz`; interpretacje KIS → `eureka`; ZUS → `search_case_law` `BAZA` + `bases=[ZUS]` (we wtyczce: `zus_*`);
+KNF → `BAZA` `bases=[KNF]` (we wtyczce: `knf_*`); UOKiK → `BAZA` `bases=[UOKIK]` (we wtyczce: `uokik_klauzule`, bez decyzji);
+RF, URE, UKE, KRRiT, RPO, RIO → najpierw `BAZA` z właściwym `bases`, potem dokument z domeny organu
 (`fetch_auxiliary_legal_source`); PIP i organy spoza listy → tylko domena organu.
 
 ## KROK 2 — Zapytanie do MCP zamiast/przed web_search

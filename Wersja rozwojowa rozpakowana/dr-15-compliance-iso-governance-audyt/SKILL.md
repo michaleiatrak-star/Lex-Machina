@@ -1,6 +1,6 @@
 ---
 name: dr-15-compliance-iso-governance-audyt
-version: "3.31"
+version: "3.32"
 description: "Compliance, governance i audyt: systemy zgodności, sygnaliści, AML instytucjonalny, zarządzanie ryzykiem, kontrole, ISO i audyt organizacyjno-prawny."
 dependencies:
   requires:
@@ -37,7 +37,7 @@ Ta sekcja zmienia wyłącznie wykonanie operacji technicznych. Merytoryka dziedz
 5. **NIGDY** nie podawaj artykułu, klauzuli normy, kary ani terminu wyłącznie z pamięci modelu.
 
 **Źródła tej dziedziny** (dopasowanie nazw i statusy: `shared/MCP-INTEGRACJA.md`):
-- konektory Lex Machina: `krs_*`, `wl_*`, `uodo_*`;
+- konektory Lex Machina: `krs_*`, `wl_*`, `uodo_*`, `knf_*`, `uokik_klauzule`;
 - tylko w aplikacji: `search_case_law` `source=BAZA`, `bases=[KNF, UOKIK, RF, UODO]`; dokument z domeny organu: `fetch_auxiliary_legal_source`.
 
 **Obszar compliance był intensywnie legislowany w 2024–2026:**

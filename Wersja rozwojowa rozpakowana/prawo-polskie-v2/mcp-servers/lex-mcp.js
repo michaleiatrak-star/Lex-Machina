@@ -27,6 +27,10 @@ const SERWERY = {
   umowy: () => import("./rejestr-umow-example/rejestr-umow-mcp-server.js"),
   dzu: () => import("./dzu-example/dzu-mcp-server.js"),
   bzp: () => import("./bzp-example/bzp-mcp-server.js"),
+  // ZUS, KNF, UOKiK: jeden plik (organy-example), wybór konektora przez uruchom().
+  zus: () => import("./organy-example/organy-mcp-server.js").then((m) => m.uruchom(["zus"])),
+  knf: () => import("./organy-example/organy-mcp-server.js").then((m) => m.uruchom(["knf"])),
+  uokik: () => import("./organy-example/organy-mcp-server.js").then((m) => m.uruchom(["uokik"])),
   oznaczenie: () => import("./oznaczenie-example/oznaczenie-mcp-server.js"),
 };
 // Od 2026-09-29b (AUDYT-2026-09-29b): argument może być LISTĄ po przecinku („isap,krs,ceidg”) —

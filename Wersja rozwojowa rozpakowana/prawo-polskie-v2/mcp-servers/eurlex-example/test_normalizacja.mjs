@@ -1,8 +1,9 @@
-// ⛔ 2026-09-27j: fixture'y to PRAWDZIWE odpowiedzi Cellar SPARQL z 2026-09-27 (fixtures/).
+// ⛔ 2026-09-27j: fixture'y to PRAWDZIWE odpowiedzi Cellar SPARQL z 2026-09-27 (fixtures.json).
 import { normalizujOdpowiedzEURLEX, budujZapytanieSparql, artykulUe, artykulyUe } from "./eurlex-mcp-server.js";
 import assert from "node:assert";
 import { readFileSync } from "node:fs";
-const fx = (c) => JSON.parse(readFileSync(new URL(`./fixtures/cellar_${c}.json`, import.meta.url)));
+const FX = JSON.parse(readFileSync(new URL("./fixtures.json", import.meta.url))); // 2026-12-08: dawne fixtures/cellar_*.json w jednym pliku (limit plików skilla)
+const fx = (c) => FX[c];
 
 { const w = normalizujOdpowiedzEURLEX(fx("32016R0679"), "32016R0679");
   assert.strictEqual(w.status, "FOUND");
@@ -70,7 +71,7 @@ console.log("\nWSZYSTKIE TESTY JEDNOSTKOWE (bez sieci) PRZESZŁY");
 
 // ── eurlex_tsue: PRAWDZIWE odpowiedzi Cellar SPARQL (2026-09-28) ─────────────────────────────────
 import { normalizujTsue, sygnaturaNaCelex, celexNaSygnature, zapytanieTsue } from "./eurlex-mcp-server.js";
-{ const T = JSON.parse(readFileSync(new URL("./fixtures/cellar_tsue.json", import.meta.url)));
+{ const T = FX.tsue;
   assert.deepStrictEqual(sygnaturaNaCelex("C-131/12").slice(0, 3), ["62012CJ0131", "62012CO0131", "62012CC0131"]);
   assert.deepStrictEqual(sygnaturaNaCelex("T-604/18"), ["62018TJ0604", "62018TO0604"]);
   assert.strictEqual(sygnaturaNaCelex("131/85")[0], "61985CJ0131");

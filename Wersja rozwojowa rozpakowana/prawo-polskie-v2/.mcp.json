@@ -133,6 +133,27 @@
         "ceidg"
       ]
     },
+    "lex-zus": {
+      "command": "node",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/mcp-servers/dist/lex-mcp.mjs",
+        "zus"
+      ]
+    },
+    "lex-knf": {
+      "command": "node",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/mcp-servers/dist/lex-mcp.mjs",
+        "knf"
+      ]
+    },
+    "lex-uokik": {
+      "command": "node",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/mcp-servers/dist/lex-mcp.mjs",
+        "uokik"
+      ]
+    },
     "lex-oznaczenie": {
       "command": "node",
       "args": [

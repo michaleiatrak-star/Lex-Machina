@@ -22,7 +22,8 @@ const SERW = { isap: ["isap-eli-example", "isap-eli-mcp-server.js"], krs: ["krs-
   ceidg: ["ceidg-example", "ceidg-mcp-server.js"], cbosa: ["cbosa-example", "cbosa-mcp-server.js"], kio: ["kio-example", "kio-mcp-server.js"],
   sn: ["sn-example", "sn-mcp-server.js"], sp: ["sp-example", "sp-mcp-server.js"], tk: ["tk-example", "tk-mcp-server.js"],
   etpcz: ["etpcz-example", "etpcz-mcp-server.js"], umowy: ["rejestr-umow-example", "rejestr-umow-mcp-server.js"],
-  dzu: ["dzu-example", "dzu-mcp-server.js"], bzp: ["bzp-example", "bzp-mcp-server.js"] };  // 6.202: etpcz dopisany — przypadek 10d wywracał się przed wywołaniem
+  dzu: ["dzu-example", "dzu-mcp-server.js"], bzp: ["bzp-example", "bzp-mcp-server.js"],
+  zus: ["organy-example", "organy-mcp-server.js"], knf: ["organy-example", "organy-mcp-server.js"], uokik: ["organy-example", "organy-mcp-server.js"] };  // 6.202: etpcz dopisany — przypadek 10d wywracał się przed wywołaniem
 
 async function narzedzie(s, nazwa, args) {
   const [kat, plik] = SERW[s];

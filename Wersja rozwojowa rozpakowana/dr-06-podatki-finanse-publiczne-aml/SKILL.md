@@ -1,6 +1,6 @@
 ---
 name: dr-06-podatki-finanse-publiczne-aml
-version: "3.99.28"
+version: "3.99.29"
 description: "Podatki, finanse publiczne i AML: Ordynacja podatkowa, PIT, CIT, VAT, akcyza, cło, KAS, finanse publiczne i obowiązki przeciwdziałania praniu pieniędzy."
 dependencies:
   requires:
@@ -36,7 +36,7 @@ Ta sekcja zmienia wyłącznie wykonanie operacji technicznych. Merytoryka dziedz
 4. **NIGDY** nie podawaj artykułu, stawki, progu, kwoty, terminu, sankcji, interpretacji ani tezy orzeczenia wyłącznie z pamięci modelu.
 
 **Źródła tej dziedziny** (dopasowanie nazw i statusy: `shared/MCP-INTEGRACJA.md`):
-- konektory Lex Machina: `eureka_*`, `cbosa_*`, `wl_*`, `nbp_kurs_waluty`, `umowy_*`;
+- konektory Lex Machina: `eureka_*`, `cbosa_*`, `wl_*`, `nbp_kurs_waluty`, `umowy_*`, `knf_*` (stanowiska KNF/UKNF);
 - tylko w aplikacji: `search_case_law` `source=BAZA`, `bases=[EUREKA, CBOSA, KNF, RIO]`; interpretacja KIS: `verify_interpretation`.
 
 **Prawo podatkowe, stawki, progi, formularze, obowiązki raportowe, KSeF/JPK oraz praktyka interpretacyjna MF/KIS zmieniają się wielokrotnie w ciągu roku.**
