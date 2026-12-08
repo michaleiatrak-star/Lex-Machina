@@ -2,7 +2,7 @@ e8a3ae9101d250908fe165990d69b27c490f0e6fbe8c3089bfb1a4d2b691df2e  ./KATALOG-TJ.m
 0c0e45fae33e53266caf20110c4bca0e952d5068fab668a7a10f7a933422d41a  ./MAPA-AKTOW.md
 f8f4c4cd2692e6ee3919ea21e0ef21380cdfd7a6d8fa84666414acf427c09ad5  ./MAPA-POKRYCIA.md
 b98cd207fee28b302956c1019e3235e74c558cdb35e87764a20020e630672fdb  ./PORTABILITY-MANIFEST.md
-3c6ba08d92a2b5821dea4f736b97e7d010e8405d7f264e90c7300e1a8e842003  ./SKILL.md
+0943cb01fba4d49efcc5051b768f7323806d6dfc207caedb984661281122c42c  ./SKILL.md
 a26e0ecdd82d926b5fbc5fdb70950895a2b41c69d18c97724274c1394341fae4  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
 de6bdd3ef37d8c08c5e8523d2a472b0d350193533e03a0c2d6e98f3c65305383  ./modules/mod-GDDKiA-specustawa-drogowa-ZRID.md
@@ -56,5 +56,5 @@ e8d3871b8aa9e781826e98fcf55ed7c3c8af3515c094f71bc911a689056311d3  ./modules/ochr
 50539e56f2cdcf5d3243b342015876b95ac8174a492f4ec76fabdaa3a3dcddc3  ./modules/ochrona-zabytkow/czesc-04-dps-linie-napowietrzne.md
 7f8d0dc505780dd1c4c9d715b7bf0c5c6d5226d9bad2dd5ebffdf171194ad027  ./modules/ochrona-zabytkow/czesc-05-plac-zabaw-mikrokawalerki.md
 d61e6a7e211041717436431964ef434086c65d8641dcb5b5b2f7613e200279cd  ./modules/ochrona-zabytkow/czesc-06-parking-przeksztalcenie-cross.md
-fc0c9af24377798dd04c7fdf58d43522b5a3f3a52bbd6b932589d7a08b347757  ./references/CHANGELOG.md
+b1006da74eab6adc9730e06561335a723570c0d12f1125a1accc88a4f546b7ce  ./references/CHANGELOG.md
 abe6aa1f0c7be329d8f30b4e26b575581c1ed0421413f61d72d7af313e414223  ./references/HISTORIA-ZMIAN-PLIKOW.md

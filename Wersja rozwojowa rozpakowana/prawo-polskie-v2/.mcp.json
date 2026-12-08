@@ -90,6 +90,48 @@
         "${CLAUDE_PLUGIN_ROOT}/mcp-servers/dist/lex-mcp.mjs",
         "bzp"
       ]
+    },
+    "lex-sp": {
+      "command": "node",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/mcp-servers/dist/lex-mcp.mjs",
+        "sp"
+      ]
+    },
+    "lex-tk": {
+      "command": "node",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/mcp-servers/dist/lex-mcp.mjs",
+        "tk"
+      ]
+    },
+    "lex-kio": {
+      "command": "node",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/mcp-servers/dist/lex-mcp.mjs",
+        "kio"
+      ]
+    },
+    "lex-etpcz": {
+      "command": "node",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/mcp-servers/dist/lex-mcp.mjs",
+        "etpcz"
+      ]
+    },
+    "lex-umowy": {
+      "command": "node",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/mcp-servers/dist/lex-mcp.mjs",
+        "umowy"
+      ]
+    },
+    "lex-ceidg": {
+      "command": "node",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/mcp-servers/dist/lex-mcp.mjs",
+        "ceidg"
+      ]
     }
   }
 }

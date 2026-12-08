@@ -1,6 +1,6 @@
 ---
 name: dr-16-pisma-strategia-dowody-orzecznictwo
-version: "3.19"
+version: "3.20"
 description: "Pisma, strategia, dowody i orzecznictwo: routing narzędzi procesowych, analiza dowodowa, research orzeczeń, kalkulatory i wsparcie budowy strategii sprawy."
 dependencies:
   requires:
@@ -34,6 +34,10 @@ Ta sekcja zmienia wyłącznie wykonanie operacji technicznych. Merytoryka dziedz
 2. Zweryfikuj orzeczenie w `orzeczenia.ms.gov.pl` / `nsa.gov.pl` / `sn.pl`
 3. Przy TSUE/ETPC — weryfikuj w `curia.europa.eu` / `hudoc.echr.coe.int`
 4. **NIGDY** nie podawaj artykułu, terminu procesowego ani sygnatury wyłącznie z pamięci modelu.
+
+**Źródła tej dziedziny** (dopasowanie nazw i statusy: `shared/MCP-INTEGRACJA.md`):
+- konektory Lex Machina: `sn_*`, `sp_*`, `cbosa_*`, `tk_*`, `kio_*`, `etpcz_*`, `eurlex_tsue`, `saos_*`;
+- tylko w aplikacji: `search_case_law` `source=BAZA`, bez `bases` (wszystkie bazy); lokalna baza: `search_case_law_library`, `read_case_law_text`.
 
 **Obszar procesowy był nowelizowany w 2024–2026:**
 - KPC — tekst jednolity Dz.U. 2026 poz. 468 — weryfikuj aktualność przed każdym użyciem.

@@ -1,6 +1,6 @@
 ---
 name: dr-12-sadownictwo-prokuratura-zawody-prawnicze
-version: "4.44"
+version: "4.45"
 description: "Sądownictwo, prokuratura i zawody prawnicze: ustrój sądów, prokuratura, adwokaci, radcowie, notariusze, komornicy, koszty i odpowiedzialność zawodowa."
 dependencies:
   requires:
@@ -40,6 +40,10 @@ PRZED każdym powołaniem:
 
 Naruszenie HARD GATE = błąd kwalifikowany. Nie ma wyjątków.
 ```
+
+**Źródła tej dziedziny** (dopasowanie nazw i statusy: `shared/MCP-INTEGRACJA.md`):
+- konektory Lex Machina: `sp_*`, `sn_*`;
+- tylko w aplikacji: `search_case_law` `source=BAZA`, `bases=[WSD, OSD, NIL, SN]`; sąd właściwy: `court_for_address`.
 
 
 > ⛔ **SELF-CHECK ANTY-FASADA — obowiązkowy przed wysłaniem odpowiedzi/pisma**

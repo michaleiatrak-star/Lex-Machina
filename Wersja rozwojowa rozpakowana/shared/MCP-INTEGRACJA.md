@@ -104,6 +104,16 @@ narzędzia. **Rozpoznawaj narzędzie, gdy nazwa KOŃCZY SIĘ nazwą z tabeli** (
 | `wl_sprawdz_rachunek` | czy rachunek jest przypisany do NIP na dzień | weryfikacja rachunku przed płatnością | TAK → FOUND, NIE → NOT_FOUND; requestId do akt; NIP/NRB walidowane lokalnie (mod 11 / mod 97) |
 | `sudop_szukaj_pomocy` / `sudop_odbierz_wynik` | pomoc publiczna / de minimis | analiza pomocy | ERROR/`PENDING` ≠ brak pomocy |
 | `ceidg_szukaj_firmy` | JDG w CEIDG (wymaga klucza) | PODMIOT-GATE | bez klucza ERROR = kanał niedostępny |
+| `sn_sprawdz_sygnature`, `sn_szukaj`, `sn_pobierz` (`sekcja`, `akapity`, `szukaj`) | orzeczenia SN z sn.pl: karta orzeczenia, research, treść | `JUR:weryfikacja-orzeczen-kanon` KROK 0 (SN) | FOUND = karta sn.pl; blokada ochrony (captcha) → ERROR, nie NOT_FOUND (`sn_sesja_status`) |
+| `sp_sprawdz_sygnature` (`sygnatura`, `sad`: miasto.so / miasto.sr / miasto.sa) | sądy powszechne w Portalu Orzeczeń (urzędowym), stały link | KROK 0 dla SR/SO/SA (przed SAOS) | FOUND = orzeczenie urzędowe; sygnatura powtarza się w różnych sądach → podaj `sad`; awaria portalu → SAOS z linkiem urzędowym |
+| `sp_szukaj`, `sp_pobierz` | research SR/SO/SA po treści, treść orzeczenia | research | KANDYDAT |
+| `tk_sprawdz_sygnature`, `tk_pobierz` | orzeczenie TK (K, P, SK, U, Kp) z IPO i OTK ZU, bez SAOS | weryfikacja orzeczeń TK (`dr-01`) | FOUND + `tk_pobierz` → treść; brak trafienia → OUT_OF_SCOPE z linkami urzędowymi, nie „nie istnieje” |
+| `kio_szukaj`, `kio_sprawdz_sygnature`, `kio_pobierz` | orzeczenia KIO i sądów zamówień (wyszukiwarka UZP): metryka, przepisy Pzp, treść | weryfikacja i research KIO (`dr-07`) | materiał orzeczniczy R2A, nie źródło prawa; Pzp przez ELI |
+| `kio_kontrola_sadowa` | czy wyrok KIO był zaskarżony i jak rozstrzygnął sąd zamówień (SO, SA, SN) | aktualność orzeczenia KIO | brak trafienia nie dowodzi braku skargi ani prawomocności |
+| `etpcz_szukaj`, `etpcz_pobierz` | orzeczenia ETPCz w bazie MS (tłumaczenia PL, numer skargi) | prawa człowieka (`dr-14`) | KANDYDAT; wersja wiążąca: HUDOC (EN/FR) |
+| `umowy_szukaj`, `umowy_pobierz` | Centralny Rejestr Umów JSFP (od 1.07.2026): strony, przedmiot, wartość, aneksy | finanse publiczne, zamówienia (`dr-06`, `dr-07`, `dr-08`) | wartość bez waluty i netto/brutto; strony po NIP/REGON |
+| `dzu_szukaj`, `dzu_akt` | dzienniki urzędowe województw: uchwały, zarządzenia, data ogłoszenia | prawo miejscowe (`dr-08`) | vacatio legis od ogłoszenia; status aktu z metryki |
+| `bzp_szukaj` | ogłoszenia BZP (e-Zamówienia, od 2021) | zamówienia (`dr-07`) | ogłoszenie ≠ umowa; umowę sprawdzaj w `umowy_*` |
 
 Konektory obce (`mcp-isap`, `mcp-nsa`, `legal-cite-pl`, …) — dopasowanie po zdolności jak wyżej;
 nazwy z tabeli mają pierwszeństwo, bo ich zachowanie jest zmierzone (`test_na_zywo.mjs`, walidator
@@ -135,6 +145,58 @@ rozpoznania tego konkretnego serwera.
 Nie proponuj instalacji tych connectorów przez `suggest_connectors` przy każdej sprawie —
 to infrastruktura developerska, konfigurowana raz przy wdrożeniu portalu, nie wybór
 użytkownika końcowego per rozmowa.
+
+## Narzędzia i źródła aplikacji Lex Machina (2026-12-08)
+
+W aplikacji narzędzia mają nazwy bez prefiksu `mcp__` (wywołuje je runtime aplikacji, a nie host MCP).
+Poza aplikacją ich nie ma: wtedy użyj konektora z tabeli wyżej albo HARD GATE. Nie zgaduj nazw:
+wypisz dostępne narzędzia i dopasuj je według tej tabeli.
+
+| Narzędzie aplikacji | Do czego | Skille |
+|---|---|---|
+| `verify_legal_reference` | przepis na dzień zdarzenia (ELI, nowele po t.j.) | wszystkie DR, `analizator-przepisow-v2`, pisma |
+| `verify_case_reference`, `verify_case_quote`, `verify_case_proposition` | sygnatura, cytat i teza orzeczenia u źródła | `orzeczenia-sadowe-v2`, `pisma-procesowe-v3`, `weryfikator-orzeczen` |
+| `search_case_law` (`source`: `SN`, `SAOS`, `CBOSA`, `BAZA`) | research orzeczeń; `BAZA` = pobrane w całości bazy urzędowe (tabela niżej), trafienia z kartą urzędową, treść przez `read_case_law_text` | `orzeczenia-sadowe-v2`, `dr-16` i skille z tabeli niżej |
+| `search_case_law_library`, `read_case_law_text` | lokalna baza orzeczeń użytkownika (paczki, kopie z okna sn.pl) | `orzeczenia-sadowe-v2`, `analiza-sadowa-v6` |
+| `check_case_law_currency` | czy przepisy stosowane w orzeczeniu mają dziś tę samą treść | `orzeczenia-sadowe-v2` (`references/AKTUALNOSC-ORZECZEN.md`) |
+| `verify_interpretation` | interpretacja indywidualna KIS (EUREKA): istnienie i aktualność | `dr-06` |
+| `court_for_address` | sąd właściwy miejscowo dla adresu z akt (bez ujawniania adresu) | `dr-12`, `pisma-proste-v2`, `pisma-procesowe-v3` |
+| `read_national_legislation` | prawo innego państwa (ELI krajowe) | `dr-14`, `prawny-router-v3` (jurysdykcja ≠ PL) |
+| `list_federated_legal_sources`, `search_federated_legal_sources`, `get_federated_legal_document`, `call_federated_legal_source`, `federated_legal_coverage` | konektory aplikacji (te same serwery co w tabeli wyżej: isap, sn, sp, tk, kio, etpcz, cbosa, eureka, uodo, krs, wl, ceidg, nbp, sudop, umowy) i stan ich pokrycia | wszystkie; `federated_legal_coverage` przy pustym wyniku |
+| `fetch_auxiliary_legal_source`, `assess_legal_source` | dokument z domeny organu (UOKiK, KNF, PIP, URE, UKE, RPO, MF, ZUS) jako źródło pomocnicze | `dr-15`, `dr-04`, `dr-06`, `dr-10`, `dr-11` |
+| `search_case_files`, `read_case_file`, `list_case_files` | akta sprawy w aplikacji | `analiza-sadowa-v6`, `analizator-dowodow-v3`, `chronologia-sprawy-v1` |
+| `search_core_law`, `read_core_law_article`, `list_core_law_acts` | lokalny korpus podstawowych kodeksów (bez sieci) | wszystkie; brzmienie potwierdź `verify_legal_reference` |
+| `independent_review` | niezależna recenzja projektu pisma | `pisma-procesowe-v3` (W3.7) |
+
+**`search_case_law` `source=BAZA`, parametr `bases`** — źródła, które ma tylko aplikacja (poza nią: domena organu
+przez `web_fetch`, z oznaczeniem weryfikacji promptowej). Dla decyzji organów `BAZA` to jedyna droga w aplikacji.
+
+| `bases` | Zawartość | Skille |
+|---|---|---|
+| `SP` | Portal Orzeczeń sądów powszechnych | `orzeczenia-sadowe-v2`, `dr-02`, `dr-03`, `dr-04` |
+| `CBOSA`, `SN`, `TK`, `KIO` | NSA/WSA (🟨 bez awansu), SN, TK, KIO | `orzeczenia-sadowe-v2`, `dr-05`, `dr-01` (TK), `dr-07` (KIO) |
+| `EUREKA` | interpretacje podatkowe KIS | `dr-06` |
+| `ZUS` | pisemne interpretacje ZUS (składki) | `dr-04` |
+| `UODO` | decyzje Prezesa UODO | `dr-11` |
+| `UOKIK` | rejestr klauzul niedozwolonych, decyzje Prezesa UOKiK | `dr-02`, `analizator-umow-v1`, `dr-15` |
+| `KNF` | listy kar i stanowiska KNF/UKNF | `dr-15`, `dr-06` |
+| `RF` | stanowiska Rzecznika Finansowego | `dr-02`, `dr-15` |
+| `URE` | decyzje i stanowiska Prezesa URE | `dr-09` |
+| `UKE`, `KRRIT` | decyzje i stanowiska UKE, KRRiT | `dr-11` |
+| `RPO` | wystąpienia i stanowiska RPO | `dr-01`, `dr-14` |
+| `RIO` | uchwały regionalnych izb obrachunkowych i ich krajowej rady | `dr-08`, `dr-06` |
+| `DZU` | prawo miejscowe i rozstrzygnięcia nadzorcze z 16 dzienników urzędowych | `dr-08` |
+| `WSD`, `OSD`, `NIL` | sądy dyscyplinarne adwokatury, radców prawnych, izb lekarskich | `dr-12`, `dr-10` (NIL) |
+| `SEJM` | druki sejmowe (projekt, uzasadnienie) | `analizator-przepisow-v2`, `dr-01` |
+
+Status: decyzje i stanowiska organów (UOKiK, KNF, RF, URE, UKE, KRRiT, RPO, RIO) to stanowisko organu, nie prawo
+powszechnie obowiązujące; orzeczenia sądów dyscyplinarnych wiążą w sprawie, nie ogólnie.
+
+Rodzaje źródeł w aplikacji (mapa runtime `SOURCES_BY_KIND`): SN → `sn`; sądy powszechne → `sp`, potem SAOS;
+NSA/WSA → `cbosa` (snapshot 🟨 bez awansu, brak trafień = OUT_OF_SCOPE); TK → `tk`; KIO → `kio`; TSUE → `eurlex`;
+ETPCz → `etpcz`; interpretacje KIS → `eureka`; ZUS → `search_case_law` `BAZA` + `bases=[ZUS]`, potem domena zus.pl;
+UOKiK, KNF, RF, URE, UKE, KRRiT, RPO, RIO → najpierw `BAZA` z właściwym `bases`, potem dokument z domeny organu
+(`fetch_auxiliary_legal_source`); PIP i organy spoza listy → tylko domena organu.
 
 ## KROK 2 — Zapytanie do MCP zamiast/przed web_search
 

@@ -2,7 +2,7 @@
 dc70dda49827f4746663302dd1eaa55dc5c0262e52313b160535168b4bd82849  ./MAPA-AKTOW.md
 84fbdd6dfdb3ad551151d32894512f714a9bac83704cc5785ed005145dedf73a  ./MAPA-POKRYCIA.md
 a986dcd31efdd096cf4b443546167244d8a775903ead547b5efd34c80f594660  ./PORTABILITY-MANIFEST.md
-60f856bc294046196d414c16a1240b76b262c6d98b99f7fb1a579dcc5799712d  ./SKILL.md
+ecf75cdb17b820a73d6dd361c02ba0ddbc13a86430d662faf280979062bfebe6  ./SKILL.md
 47051ab8dbef53d8b88099b73b2ef0aa23b5d25890379654938526598bbafd37  ./agents/openai.yaml
 9be88f8dd4c5e658961515c71389eafd45142ffa68bcae58e8dcff57d178ed91  ./assets/icon.svg
 376416c869ebce4e05dc391b962e0c92019e9e615f11c78f3837cc57a24ca0a4  ./modules/mod-BHP-ogolne-oswietlenie-monitory.md
@@ -56,5 +56,5 @@ c762a78330195a928cec0ff80ca854f43ff881cf58141cee4b78ac5ff2e4cb5d  ./modules/mod-
 972e47cdac377274d6acb7c0aa1b395b26abd944f4c12f203488c1763d326f2b  ./modules/mod-ustawa-zwolnienia-grupowe.md
 69b8fc42ce657e0b8640326b404327e5a9597b6d16fff003cbce1a1ba40dabe3  ./modules/mod-wypadek-przy-pracy-choroba-zawodowa.md
 2d1f3d6d9085c7098ebbd70bcbb80b6341e2748d45c08cbbe91fe6e91674b98d  ./modules/mod-zwolnienia-grupowe-current-state-COV.md
-4d0bc31363fc39b0d95a5ccf44fe3f9e4249776603880c3a680f444289eeb86a  ./references/CHANGELOG.md
+cde569e8c5c6da38259cf801406244a8b0f32e4843a9ce59c6abe1f55573ffab  ./references/CHANGELOG.md
 524575362b60f3d2eeb1b219131da9540142ca27bf15bcd7e46e31618e6ccc06  ./references/HISTORIA-ZMIAN-PLIKOW.md

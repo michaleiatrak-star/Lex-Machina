@@ -1,6 +1,6 @@
 ---
 name: dr-11-cyfrowe-cyber-ai-dane-ip
-version: "3.47"
+version: "3.48"
 description: "Prawo cyfrowe, cyber, AI, dane i IP: RODO, KSC/NIS2, AI Act, usługi cyfrowe, prywatność, cyberbezpieczeństwo, prawo autorskie i własność intelektualna."
 dependencies:
   requires:
@@ -33,6 +33,10 @@ Ta sekcja zmienia wyłącznie wykonanie operacji technicznych. Merytoryka dziedz
 1. Zweryfikuj brzmienie i Dz.U. w `ELI (RZĄD 1)` (akty krajowe)
 2. Zweryfikuj rozporządzenia i dyrektywy UE w `eur-lex.europa.eu`
 3. **NIGDY** nie podawaj artykułu, daty wejścia w życie, etapu stosowania ani sygnatury wyłącznie z pamięci modelu.
+
+**Źródła tej dziedziny** (dopasowanie nazw i statusy: `shared/MCP-INTEGRACJA.md`):
+- konektory Lex Machina: `uodo_*`, `eurlex_*`;
+- tylko w aplikacji: `search_case_law` `source=BAZA`, `bases=[UODO, UKE, KRRIT]`.
 
 **Prawo cyfrowe UE zmienia się dynamicznie — etapy stosowania AI Act, CRA, DORA są kroczące.**
 

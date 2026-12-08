@@ -1,6 +1,6 @@
 ---
 name: analizator-przepisow-v2
-version: "2.14"
+version: "2.15"
 type: executive-analiza
 status: production
 compatibility: "live_web_lookup, file_read, optional_interactive_ui"
@@ -189,6 +189,9 @@ Paleta: --primary #1B3A6B, --accent #C8960C, --bg #F8F7F4, --success #16a34a, --
 ```
 
 ### Odczyt przez MCP `isap_tekst` (gdy host go ma) — pola wyniku decydują
+
+W aplikacji: brzmienie na dzień `verify_legal_reference`; projekt i uzasadnienie ustawy `search_case_law`
+`source=BAZA` `bases=[SEJM]` (druki sejmowe); prawo miejscowe `bases=[DZU]` albo konektor `dzu_*`.
 
 Kontrakt: `view shared/MCP-INTEGRACJA.md` (wiersz `isap_tekst`). Skrót reguł, które ten moduł stosuje:
 
