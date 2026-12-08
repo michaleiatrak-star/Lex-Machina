@@ -104,6 +104,8 @@ Czy jest jednoznaczne z perspektywy strony podpisującej (nie tylko autora)?
 Terminy zdefiniowane, ale nieużywane („zombie") → kandydaci do usunięcia.
 Terminy używane z Wielkiej Litery, ale niezdefiniowane → brak w § Definicje,
 uzupełnić.
+Pojęcie z hasłem w `JUR:umowy-slownik-pojec` → sprawdź „Pułapki” hasła (zasady 3–4 słownika);
+sama różnica brzmienia nie jest uchybieniem.
 
 ### Krok 2.4 — spójność kwotowa, datowa, terminologiczna
 

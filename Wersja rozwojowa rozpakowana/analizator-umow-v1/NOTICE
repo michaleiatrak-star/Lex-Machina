@@ -33,3 +33,11 @@ doręczenia trzyczłonowe, rozpiska terminów) — opracowanie własne, bez prze
 brzmienia klauzul źródła; przepisy odczytane z ELI i EUR-Lex. Pliki z nagłówkiem
 „Atrybucja (Apache 2.0)” w sekcjach dodanych 2026-11-27 (także w
 prawo-polskie-v2/krajowe/analizator-umow-v1/references/).
+
+Od 2026-12-08: moduł J9a (kod tworzony z udziałem AI) i słownik pojęć umownych w pakiecie PL
+(prawo-polskie-v2/krajowe/analizator-umow-v1/references/mod-J9a-kod-ai.md i slownik-pojec.md)
+adaptują na zasadzie Apache 2.0 `references/baza-klauzul/24-kod-z-ai.md`,
+`references/baza-wiedzy/15-ochrona-utworu-test.md` i `references/slownik-pojec.md` z commercial-legal-pl
+(test wkładu, klauzule § A–H, tabela negocjacyjna, układ i część brzmień haseł). Zmiany: weryfikacja
+przepisów (ELI, EUR-Lex) i orzeczeń (SN, EUR-Lex, EUREKA; CBOSA jako snapshot) z datą, tezy SN odczytane
+z uzasadnień, oznaczenie statusu źródeł obcych, odesłania do modułów Lex Machina, bez odniesień do kancelarii.

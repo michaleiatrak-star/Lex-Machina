@@ -125,7 +125,8 @@ Wygenerowana z `audyt-systemu-v4/scripts/mapa_jurysdykcji.py` (klasa MODUŁ PL) 
 | `JUR:stalking-nekanie` | `prawo-polskie-v2/krajowe/shared/STALKING-NEKANIE.md` | wymogi pism, akty i przepisy; pakiet PL (dziś shared/router) |
 | `JUR:umowy-j21-rodo-archiwizacja-regulaminy` | `prawo-polskie-v2/krajowe/analizator-umow-v1/references/mod-J21-rodo-archiwizacja-regulaminy.md` | akty i przepisy, organy; E3: przenieść do pakietu PL (dziś w skillu wykonawczym) |
 | `JUR:umowy-j4-finansowanie` | `prawo-polskie-v2/krajowe/analizator-umow-v1/references/mod-J4-finansowanie.md` | źródła i bazy, akty i przepisy; E3: przenieść do pakietu PL (dziś w skillu wykonawczym) |
-| `JUR:umowy-j9a-kod-ai` | `prawo-polskie-v2/krajowe/analizator-umow-v1/references/b2b-podwykonawcze.md` | akty i przepisy, orzecznictwo UE; pakiet PL (sekcja J9a na końcu pliku) |
+| `JUR:umowy-j9a-kod-ai` | `prawo-polskie-v2/krajowe/analizator-umow-v1/references/mod-J9a-kod-ai.md` | akty i przepisy, orzecznictwo UE; pakiet PL |
+| `JUR:umowy-slownik-pojec` | `prawo-polskie-v2/krajowe/analizator-umow-v1/references/slownik-pojec.md` | typy umów, akty i przepisy; pakiet PL |
 | `JUR:format-cytowania` | `prawo-polskie-v2/krajowe/shared/FORMAT-CYTOWANIA.md` | akty i przepisy, źródła i bazy; pakiet PL (dziś shared/router) |
 | `JUR:oplaty-cywilne-rodzinne-pracownicze` | `prawo-polskie-v2/krajowe/shared/oplaty/01-KSCU-cywilne-rodzinne-pracownicze.md` | waluta, akty i przepisy; pakiet PL (dziś shared/router) |
 | `JUR:oplaty-zwolnienia-zwrot-alimenty` | `prawo-polskie-v2/krajowe/shared/oplaty/02-zwolnienia-zwrot-alimenty.md` | akty i przepisy, opłaty; pakiet PL (dziś shared/router) |
