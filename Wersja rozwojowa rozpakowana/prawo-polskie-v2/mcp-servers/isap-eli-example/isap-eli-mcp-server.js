@@ -677,6 +677,85 @@ async function zmianyPoTj(eliBazowy, tj, doDnia = null) {
     .sort((x, y) => String(x.ogloszono).localeCompare(String(y.ogloszono)) || x.eli.localeCompare(y.eli));
 }
 
+// ── Jednostka poniżej artykułu (wzór Leksio get_act_wording unitPath, 2026-12-08): „16 ust. 1 pkt 11”,
+// „148 § 2 pkt 1”. Drzewo z wierszy tekstu artykułu: § / ustęp „N.” / punkt „N)” / litera „a)”. Numer
+// jednostki musi rosnąć w obrębie rodzica, więc zawinięty wiersz zaczynający się liczbą nie tworzy jednostki.
+const POZIOMY = [
+  { typ: "par", re: /^§\s*(\d+[a-z]*)\.\s*/u, nazwa: (n) => `§ ${n}` },
+  { typ: "ust", re: /^(\d+[a-z]*)\.\s+(?=[A-ZĄĆĘŁŃÓŚŹŻ(„])/u, nazwa: (n) => `ust. ${n}` },
+  { typ: "pkt", re: /^(\d+[a-z]*)\)\s*/u, nazwa: (n) => `pkt ${n}` },
+  { typ: "lit", re: /^([a-z]{1,2})\)\s*/u, nazwa: (n) => `lit. ${n}` },
+];
+const kluczNumeru = (n) => { const m = /^(\d*)([a-z]*)$/.exec(n) ?? []; return [m[1] ? Number(m[1]) : 0, m[2] ?? ""]; };
+const poNumerze = (a, b) => { const [x, y] = [kluczNumeru(a), kluczNumeru(b)]; return x[0] !== y[0] ? x[0] - y[0] : x[1].localeCompare(y[1]); };
+/** „art. 16 ust. 1 pkt 11 lit. a” → { artykul: "16", sciezka: [["ust","1"],["pkt","11"],["lit","a"]] }. */
+export function parsujPowolanie(tekst) {
+  let t = String(tekst ?? "").trim().replace(/^art\.?\s*/i, "");
+  const m = /^(\S+?)(?=\s|§|$)/u.exec(t);
+  const artykul = m ? m[1] : t;
+  t = t.slice(artykul.length);
+  const sciezka = [];
+  for (const x of t.matchAll(/(§|ust\.?|pkt|lit\.?)\s*(\d+[a-z]*|[a-z]{1,2})/giu)) {
+    const typ = x[1].startsWith("§") ? "par" : x[1].toLowerCase().replace(".", "");
+    sciezka.push([typ, x[2]]);
+  }
+  return { artykul, sciezka };
+}
+function drzewoArtykulu(tresc) {
+  const korzen = { typ: "art", nr: null, wiersze: [], dzieci: [], koniec: [] };
+  const stos = [korzen];
+  const wiersze = String(tresc ?? "").split("\n");
+  wiersze[0] = wiersze[0].replace(/^Art\.\s*\S+?\.\s*/u, "");
+  for (const w of wiersze) {
+    const linia = w.trim();
+    let wezel = null;
+    for (const [poz, p] of POZIOMY.entries()) {
+      const m = p.re.exec(linia);
+      if (!m) continue;
+      // Rodzic: najbliższy na stosie o poziomie wyższym; rodzeństwo musi mieć większy numer.
+      let i = stos.length - 1;
+      while (i > 0 && POZIOMY.findIndex((x) => x.typ === stos[i].typ) >= poz) i--;
+      const rodzic = stos[i];
+      const ostatni = rodzic.dzieci.filter((d) => d.typ === p.typ).at(-1);
+      if (ostatni && poNumerze(m[1], ostatni.nr) <= 0) continue;
+      if (!ostatni && rodzic.dzieci.length && rodzic.dzieci[0].typ !== p.typ) continue;
+      wezel = { typ: p.typ, nr: m[1], wiersze: [linia], dzieci: [], koniec: [] };
+      rodzic.dzieci.push(wezel);
+      stos.length = i + 1;
+      stos.push(wezel);
+      break;
+    }
+    if (wezel) continue;
+    // Część wspólna po wyliczeniu („– wydatki te …”) należy do jednostki nadrzędnej nad wyliczeniem.
+    if (/^[–—-]\s/u.test(linia) && stos.length > 2) { stos.pop(); stos[stos.length - 1].koniec.push(linia); continue; }
+    const biezacy = stos[stos.length - 1];
+    (biezacy.koniec.length ? biezacy.koniec : biezacy.dzieci.length ? biezacy.koniec : biezacy.wiersze).push(linia);
+  }
+  return korzen;
+}
+const tekstWezla = (w) => [w.wiersze.join("\n"), ...w.dzieci.map(tekstWezla), w.koniec.join("\n")].filter(Boolean).join("\n");
+/** Tekst jednostki z dziećmi i wstępy rodziców jako kontekst; null, gdy jednostki nie ma. */
+export function jednostkaZArtykulu(tresc, sciezka) {
+  let wezel = drzewoArtykulu(tresc);
+  const kontekst = [];
+  for (const [typ, nr] of sciezka) {
+    const nast = wezel.dzieci.find((d) => d.typ === typ && d.nr === nr);
+    if (!nast) return null;
+    if (wezel.wiersze.length) kontekst.push(wezel.wiersze.join(" "));
+    wezel = nast;
+  }
+  return { tresc: tekstWezla(wezel), kontekst: kontekst.filter(Boolean) };
+}
+function zawezDoJednostki(result, sciezka, baza) {
+  const j = jednostkaZArtykulu(result.tresc, sciezka);
+  const nazwa = `art. ${result.artykul} ${nazwaSciezki(sciezka)}`;
+  if (!j) return { status: "NOT_FOUND", ...baza, result: { ...result, tresc: undefined, tresc_artykulu: result.tresc },
+    uwaga: `Art. ${result.artykul} jest, ale nie ma w nim jednostki „${nazwaSciezki(sciezka)}” (tresc_artykulu: cały artykuł).` };
+  result.jednostka = nazwa; result.kontekst = j.kontekst; result.tresc = j.tresc;
+  return null;
+}
+const nazwaSciezki = (sciezka) => sciezka.map(([t, n]) => POZIOMY.find((p) => p.typ === t).nazwa(n)).join(" ");
+
 // Nowele ogłoszone po t.j. (do dnia z pytania) czytane wprost: czy zmieniają artykuł, od kiedy i jak.
 const NOWELE_MAX = 6;
 async function artykulWNowelach(zmiany, artykul, tytul) {
@@ -703,18 +782,21 @@ export function brzmienieZNowel(trafienia, dzien) {
 
 registerTool("isap_tekst", {
   title: "Treść aktu (obowiązujące brzmienie) — artykuł, wyszukiwanie, strona",
-  description: "Treść z PDF AKTUALNEGO tekstu jednolitego (automatyczne przejście z pozycji pierwotnej). `artykul` = cały " +
+  description: "Treść z PDF AKTUALNEGO tekstu jednolitego (automatyczne przejście z pozycji pierwotnej). `artykul` = artykuł albo jednostka ('16 ust. 1 pkt 11': tylko ona, z kontekstem rodziców); cały " +
     "artykuł (np. '118', '385^1'); `szukaj` = fragmenty; bez nich strona 20 000 znaków od `offset`. Zwraca też, czego " +
     "t.j. nie obejmuje (pkt 2 obwieszczenia) i akty zmieniające ogłoszone po t.j.",
   inputSchema: {
     eli: z.string().regex(/^(DU|MP)\/\d{4}\/\d{1,5}$/).describe("ELI aktu bazowego albo obwieszczenia t.j., np. DU/1964/93"),
-    artykul: z.string().max(12).optional(), szukaj: z.string().min(3).max(120).optional(),
+    artykul: z.string().max(40).optional().describe("Artykuł albo jednostka: '118', '385^1', '16 ust. 1 pkt 11', '148 § 2 pkt 1'"), szukaj: z.string().min(3).max(120).optional(),
     offset: z.number().int().min(0).optional(),
     wersja: z.enum(["aktualna", "ogloszona"]).optional().describe("domyślnie aktualna (t.j.)"),
     na_dzien: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional()
       .describe("RRRR-MM-DD: brzmienie artykułu na ten dzień (wymaga `artykul`); data sprzed aktualnego t.j. = t.j. obowiązujący wtedy (brzmienie_historyczne)"),
   },
 }, async ({ eli, artykul, szukaj, offset, wersja, na_dzien }) => {
+  const powolanie = artykul ? parsujPowolanie(artykul) : null;
+  if (powolanie) artykul = powolanie.artykul;
+  const sciezka = powolanie?.sciezka ?? [];
   const baza = { query_type: "tekst_aktu", source: "sejm-eli" };
   try {
     const meta = await eliGet(eli);
@@ -807,6 +889,7 @@ registerTool("isap_tekst", {
         result.zrodlo_brzmienia = { eli: z.eli, artykul_noweli: z.artykul_noweli, ogloszono: z.ogloszono, wejscie_w_zycie: z.wejscie_w_zycie, przepis_koncowy: z.przepis_koncowy };
         uw.push(`⚠️ Brzmienie z ogłoszonej noweli ${z.eli} (art. ${z.artykul_noweli}), w życie ${z.wejscie_w_zycie} wg jej przepisu końcowego — nie z t.j. ${zrodlo.identyfikator}.`);
         if (zNowel.przyszle.length) uw.push(`⚠️ Późniejsze zmiany tego artykułu wchodzą po ${dzien}: ${zNowel.przyszle.map((x) => `${x.eli} od ${x.wejscie_w_zycie}`).join(", ")}.`);
+        if (sciezka.length) { const brak = zawezDoJednostki(result, sciezka, baza); if (brak) return tekstOdp(brak); }
         uw.push("Tekst urzędowy integralny — nie parafrazuj; indeksy górne w zapisie Art. N[k].");
         return tekstOdp({ status: "FOUND", ...baza, result, uwaga: uw.join(" "), retrieved_at: new Date().toISOString(), confidence: pewnosc });
       }
@@ -856,6 +939,7 @@ registerTool("isap_tekst", {
       const o = offset ?? 0; result.tresc = obw.zalacznik.slice(o, o + 20000);
       result.tresc_offset = o; result.tresc_dlugosc = obw.zalacznik.length;
     }
+    if (artykul && sciezka.length) { const brak = zawezDoJednostki(result, sciezka, baza); if (brak) return tekstOdp(brak); }
     uw.push("Tekst urzędowy integralny — nie parafrazuj; indeksy górne w zapisie Art. N[k].");
     return tekstOdp({ status: "FOUND", ...baza, result, uwaga: uw.join(" "), retrieved_at: new Date().toISOString(), confidence: pewnosc });
   } catch (err) {
