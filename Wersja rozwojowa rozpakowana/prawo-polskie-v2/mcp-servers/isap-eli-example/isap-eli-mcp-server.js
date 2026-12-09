@@ -955,6 +955,42 @@ async function artykulWNowelach(zmiany, artykul, tytul, sciezka = []) {
   clearTimeout(zegar);
   return { trafienia: trafienia.filter(Boolean), sprawdzone: lista.length, wszystkie: (zmiany ?? []).length };
 }
+// ── Historia zmian artykułu (wzór Leksio get_act_wording includeHistory, 2026-12-09): akty zmieniające ten
+// artykuł (jednostkę) z datami wejścia w życie, od najnowszych; z nich okresy kolejnych brzmień.
+const HISTORIA_MAX = 8;
+/** Okresy brzmień z dat wejścia w życie zmian (rosnąco): [{ od, do_wylacznie, eli }]. */
+export function okresyHistorii(zmiany) {
+  const daty = zmiany.filter((z) => z.wejscie_w_zycie).sort((a, b) => a.wejscie_w_zycie.localeCompare(b.wejscie_w_zycie) || a.eli.localeCompare(b.eli));
+  return daty.map((z, i) => ({ od: z.wejscie_w_zycie, do_wylacznie: daty.slice(i + 1).find((n) => n.wejscie_w_zycie > z.wejscie_w_zycie)?.wejscie_w_zycie ?? null, eli: z.eli }));
+}
+async function historiaArtykulu(eliBazowy, artykul, tytul, sciezka, strona = 1) {
+  const ref = await referencje(eliBazowy);
+  const ogloszenie = (a) => a.promulgation ?? a.announcementDate ?? null;
+  const wszystkie = (ref?.["Akty zmieniające"] ?? []).map((x) => x.act).filter((a) => a && ogloszenie(a))
+    .sort((a, b) => String(ogloszenie(b)).localeCompare(String(ogloszenie(a))));
+  const lista = wszystkie.slice((strona - 1) * HISTORIA_MAX, strona * HISTORIA_MAX);
+  const meta = await Promise.all(lista.map((a) => eliGet(`${a.publisher ?? "DU"}/${a.year}/${a.pos}`).catch(() => null)));
+  const kandydaci = lista.map((a, i) => ({ eli: a.ELI ?? `${a.publisher ?? "DU"}/${a.year}/${a.pos}`, ogloszono: ogloszenie(a), wejscie_w_zycie: meta[i]?.entryIntoForce ?? null }));
+  const { trafienia, sprawdzone } = await artykulWNowelach(kandydaci, artykul, tytul, sciezka);
+  const bledy = trafienia.filter((x) => x.blad).map((x) => ({ eli: x.eli, blad: x.blad }));
+  // Każda zmiana (punkt, litera noweli) osobno: z własną datą wejścia w życie; zmiany innych jednostek poza historią.
+  const zmiany = trafienia.filter((x) => !x.blad && x.dotyczy_jednostki !== false).flatMap((x) => {
+    const wlasne = (x.zmiany?.length ? x.zmiany : [{}]).filter((q) => q.dotyczy_jednostki !== false);
+    return wlasne.map((q) => ({
+      eli: x.eli, ogloszono: x.ogloszono, wejscie_w_zycie: q.wejscie_w_zycie ?? x.wejscie_w_zycie ?? null,
+      pewnosc: q.wejscie_w_zycie || x.pewnosc === "wyliczona" ? "wyliczona" : "do_sprawdzenia",
+      przepis_noweli: `art. ${x.artykul_noweli}${q.pkt ? ` pkt ${q.pkt}` : ""}${q.lit ? ` lit. ${q.lit}` : ""}`,
+      opis: q.opis ? q.opis.replace(/:$/u, "").slice(0, 300) : null,
+      ...(x.reguly_zastosowania?.length ? { reguly_zastosowania: x.reguly_zastosowania.length } : {}) }));
+  }).sort((a, b) => String(a.wejscie_w_zycie ?? a.ogloszono).localeCompare(String(b.wejscie_w_zycie ?? b.ogloszono)));
+  const dalej = strona * HISTORIA_MAX < wszystkie.length;
+  return { zmiany, okresy: okresyHistorii(zmiany), strona, sprawdzone, aktow_zmieniajacych: wszystkie.length, ...(dalej ? { dalej_strona: strona + 1 } : {}),
+    ...(bledy.length ? { bledy } : {}),
+    uwaga: `Historia z aktów zmieniających ${(strona - 1) * HISTORIA_MAX + 1}–${(strona - 1) * HISTORIA_MAX + sprawdzone} z ${wszystkie.length} (od najnowszych)${dalej ? `; starsze: historia_strona ${strona + 1}` : ""}: ` +
+      "okresy to daty wejścia w życie zmian tego przepisu; brzmienie z danego okresu czytaj isap_tekst z na_dzien. " +
+      "Data „do_sprawdzenia” (pewnosc) = przepis końcowy noweli różnicuje daty; sprawdź go." };
+}
+
 /** „DU/2026/1585 art. 2 pkt 5 lit. a od 2026-11-30 (w ust. 1 w pkt 4 lit. b i c otrzymują brzmienie)” — okresy zmian artykułu. */
 const opisZmian = (trafienia) => trafienia.filter((x) => !x.blad).flatMap((x) => (x.zmiany?.length ? x.zmiany : [{}]).map((z) =>
   `${x.eli} art. ${x.artykul_noweli}${z.pkt ? ` pkt ${z.pkt}` : ""}${z.lit ? ` lit. ${z.lit}` : ""} ${z.wejscie_w_zycie ?? x.wejscie_w_zycie ? `od ${z.wejscie_w_zycie ?? x.wejscie_w_zycie}` : "(data do sprawdzenia)"}${z.opis ? ` (${z.opis.replace(/:$/, "")})` : ""}`)).join("; ");
@@ -1056,6 +1092,9 @@ registerTool("isap_tekst", {
     wersja: z.enum(["aktualna", "ogloszona"]).optional().describe("domyślnie aktualna (t.j.)"),
     na_dzien: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional()
       .describe("RRRR-MM-DD: brzmienie artykułu na ten dzień (wymaga `artykul`); data sprzed aktualnego t.j. = t.j. obowiązujący wtedy (brzmienie_historyczne)"),
+    historia: z.boolean().optional()
+      .describe("Historia zmian artykułu (jednostki): akty zmieniające z datami wejścia w życie i okresy kolejnych brzmień (po 8 nowel od najnowszych)"),
+    historia_strona: z.number().int().min(1).max(100).optional().describe("Kolejna ósemka starszych nowel (dalej_strona z wyniku)"),
     artykuly: z.array(z.string().min(1).max(40)).min(1).max(8).optional()
       .describe("Zamiast `artykul`: do 8 przepisów jednego aktu naraz (np. ['16 ust. 1 pkt 4', '16g ust. 13', '15 ust. 1']); każdy z własnym statusem"),
   },
@@ -1084,7 +1123,7 @@ async function tekstWielu({ artykuly, artykul, szukaj, offset, ...reszta }) {
     uwaga: "Status partii to zbiorczy stan odpowiedzi; rozstrzyga status, uwaga i confidence każdego przepisu." });
 }
 
-async function tekstAktu({ eli, artykul, szukaj, offset, wersja, na_dzien }) {
+async function tekstAktu({ eli, artykul, szukaj, offset, wersja, na_dzien, historia, historia_strona }) {
   const powolanie = artykul ? parsujPowolanie(artykul) : null;
   if (powolanie) artykul = powolanie.artykul;
   const sciezka = powolanie?.sciezka ?? [];
@@ -1265,6 +1304,13 @@ async function tekstAktu({ eli, artykul, szukaj, offset, wersja, na_dzien }) {
       if (ods.lista.length) {
         result.odeslania = ods.lista;
         uw.push(`Odesłania do przepisów tego aktu: treść (pierwsze zdanie, z tego samego t.j.) w odeslania${ods.pominiete.length ? `; pominięte zakresy: ${ods.pominiete.join(", ")}` : ""} — pełny tekst przez isap_tekst.`);
+      }
+    }
+    if ((historia || historia_strona) && artykul) {
+      if (pozostalyBudzet() < NOWELE_ZAPAS_MS + 4000) uw.push("⚠️ Historii zmian nie odczytano w budżecie czasu wywołania — wywołaj isap_tekst z historia: true osobno.");
+      else {
+        result.historia = await historiaArtykulu(eli, result.artykul ?? artykul, meta.title, sciezka, historia_strona ?? 1);
+        if (result.historia.bledy?.length) pewnosc = "partial";
       }
     }
     uw.push("Tekst urzędowy integralny — nie parafrazuj; indeksy górne w zapisie Art. N[k].");
