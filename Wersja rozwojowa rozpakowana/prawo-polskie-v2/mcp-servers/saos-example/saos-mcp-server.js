@@ -45,6 +45,7 @@ import { z } from "zod";
 import { realpathSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { sygnal, owinSerwer, budzetWyczerpany } from "../wspolne/budzet.mjs";
+import { schematWyboru, zastosujWybor, sekcjeOrzeczenia, oddzielZdanieOdrebne, sekcjeZRolami, zakresRozstrzygniecia, UWAGA_WYBORU } from "../wspolne/wybor-tekstu.mjs";
 
 // ⭐ USTALENIE 2026-09-27h: SAOS zawiera także orzeczenia KIO — courtType=NATIONAL_APPEAL_CHAMBER
 //    zwraca 22 168 orzeczeń (sygnatury typu "KIO/UZP 2/07"). ⛔ KOREKTA 2026-10-02: wniosek „osobny konektor
@@ -145,6 +146,32 @@ export function tozsamaSygnatura(pytana, item) {
  * Normalizuje surową odpowiedź SAOS do schematu z shared/SCHEMAT-ODPOWIEDZI-MCP.md.
  * Czysta funkcja — testowalna bez sieci. Każdy wynik to KANDYDAT (Zasada 5).
  */
+// ── Wyrok i osobne uzasadnienie (wzór Leksio get_related_documents; 2026-12-09). Sądy powszechne publikują
+// uzasadnienie jako osobny dokument SAOS (judgmentType REASONS) z tą samą sygnaturą. Zmierzone: „I C 571/25”
+// SR Mrągowo — SENTENCE 556560 + REASONS 556561 (ten sam wydział); data uzasadnienia ≠ data wyroku (bywa
+// rok różnicy: IV Ka 389/25), więc klucz to sąd + wydział + sygnatura, nie data. „II K 116/26” w SR Toruń
+// i SO Olsztyn to dwie różne sprawy: inny sąd = inna grupa.
+const kluczSprawy = (item) => [item?.division?.court?.id ?? item?.courtType ?? "", item?.division?.id ?? "",
+  ...sygnaturyTrafienia(item).map(normalizujSygnature).sort()].join("|");
+
+/** Elementy SAOS → grupy { glowny, uzasadnienia: [REASONS] }; REASONS łączy się tylko z jedynym wyrokiem grupy. */
+export function grupujWyrokZUzasadnieniem(items) {
+  const grupy = new Map();
+  for (const it of items) {
+    const k = kluczSprawy(it);
+    if (!grupy.has(k)) grupy.set(k, []);
+    grupy.get(k).push(it);
+  }
+  const wynik = [];
+  for (const czlonkowie of grupy.values()) {
+    const glowne = czlonkowie.filter((i) => i.judgmentType !== "REASONS"), uz = czlonkowie.filter((i) => i.judgmentType === "REASONS");
+    if (glowne.length === 1) wynik.push({ glowny: glowne[0], uzasadnienia: uz });
+    else if (glowne.length === 0 && uz.length) wynik.push({ glowny: uz.at(-1), uzasadnienia: [], tylkoUzasadnienie: true, inne: uz.slice(0, -1) });
+    else czlonkowie.forEach((i) => wynik.push({ glowny: i, uzasadnienia: [] })); // kilka wyroków jednej sygnatury: bez łączenia
+  }
+  return wynik;
+}
+
 export function normalizujOdpowiedzSAOS(rawItems, kontekst = {}) {
   if (kontekst.courtType === "ADMINISTRATIVE") {
     return {
@@ -183,9 +210,13 @@ export function normalizujOdpowiedzSAOS(rawItems, kontekst = {}) {
     rawItems = zgodne;
   }
 
-  const zmapowane = rawItems.map((item) => {
+  const zmapowane = grupujWyrokZUzasadnieniem(rawItems).map(({ glowny: item, uzasadnienia, tylkoUzasadnienie }) => {
     const sygn = (item.courtCases ?? []).map((c) => c.caseNumber).filter(Boolean);
+    const dok = (i) => ({ id: i.id ?? null, data: i.judgmentDate ?? null, url_zrodlowy: i.id ? `https://www.saos.org.pl/judgments/${i.id}` : i.href ?? null });
     return {
+      ...(item.id ? { id: item.id } : {}),
+      ...(uzasadnienia.length ? { uzasadnienie_osobne: uzasadnienia.map(dok) } : {}),
+      ...(tylkoUzasadnienie ? { uwaga_rodzaj: "REASONS = samo uzasadnienie; wyrok tej sprawy nie trafił do wyników SAOS (sentencja bywa na początku uzasadnienia)." } : {}),
       identyfikator: sygn.length ? sygn.join("; ") : null,
       sad: nazwaSadu(item),
       typ_sadu: item.courtType ?? null,
@@ -312,6 +343,98 @@ server.registerTool(
     return { content: [{ type: "text", text: JSON.stringify(wynik, null, 2) }] };
   }
 );
+
+// ── saos_pobierz: treść orzeczenia z osobnym uzasadnieniem (REASONS) w jednym odczycie (2026-12-09) ──────────
+/** HTML textContent SAOS → tekst z akapitami (wiersz = akapit). */
+export function tekstSaos(html) {
+  // Złamania wierszy źródła HTML są w środku akapitów: akapit wyznaczają tylko znaczniki.
+  return String(html ?? "").replace(/\s+/gu, " ")
+    .replace(/<\s*(?:br\b[^>]*|\/(?:p|div|li|tr|h[1-6]|table)\s*)>/giu, "\n")
+    .replace(/<!--[\s\S]*?-->/gu, "").replace(/<[^>]+>/gu, " ")
+    .replace(/&nbsp;|&#160;/gu, " ").replace(/&amp;/gu, "&").replace(/&lt;/gu, "<").replace(/&gt;/gu, ">").replace(/&quot;/gu, '"')
+    .replace(/&#(\d+);/gu, (_, n) => String.fromCodePoint(Number(n)))
+    .split("\n").map((w) => w.replace(/\s+/gu, " ").trim()).filter(Boolean).join("\n");
+}
+
+async function orzeczenieSaos(id) {
+  let ostatni;
+  for (let p = 1; p <= PROBY; p++) {
+    try {
+      const r = await fetch(`https://www.saos.org.pl/api/judgments/${id}`, { signal: sygnal(TIMEOUT_MS) });
+      if (r.status === 404) return null;
+      if (!r.ok || !(r.headers.get("content-type") ?? "").includes("json")) throw new Error(`SAOS HTTP ${r.status}`);
+      return (await r.json()).data ?? null;
+    } catch (e) { ostatni = e; }
+  }
+  throw new Error(`${ostatni?.message ?? ostatni} (po ${PROBY} próbach)`);
+}
+
+/**
+ * Sekcje z wyroku i osobnego uzasadnienia: sentencja z dokumentu wyroku, uzasadnienie z dokumentu REASONS
+ * (od nagłówka „Uzasadnienie”, gdy dokument REASONS powtarza wyrok). Bez REASONS — podział jednego tekstu.
+ */
+export function sekcjeSaos(tekstWyroku, tekstUzasadnienia) {
+  if (!tekstUzasadnienia) return sekcjeOrzeczenia(tekstWyroku);
+  const zWyroku = tekstWyroku ? sekcjeOrzeczenia(tekstWyroku) : null;
+  const zUz = sekcjeOrzeczenia(tekstUzasadnienia);
+  const sentencja = zWyroku?.sentencja ?? zUz.sentencja ?? null;
+  return { sentencja, ...oddzielZdanieOdrebne(zUz.uzasadnienie ?? tekstUzasadnienia) };
+}
+
+server.registerTool("saos_pobierz", {
+  title: "SAOS — treść orzeczenia po id, z osobnym uzasadnieniem",
+  description: "Treść orzeczenia SAOS po id (z saos_search). Sądy powszechne publikują uzasadnienie jako osobny dokument (REASONS): " +
+    "narzędzie łączy wyrok i jego uzasadnienie (ten sam sąd, wydział i sygnatura) w jeden odczyt i podaje oba dokumenty. " +
+    "Wybór: sekcja (sentencja, uzasadnienie, wlasne_rozwazania, relacja_innej_instancji, argumenty_stron, bez_granicy), akapity '12-20', szukaj. " +
+    "SAOS = KANDYDAT do weryfikacji Tier 1.",
+  inputSchema: { id: z.number().int().positive().describe("id orzeczenia SAOS, np. 556560"), ...schematWyboru(z) },
+}, async ({ id, ...wyb }) => {
+  const baza = { query_type: "orzeczenie", source: "saos" };
+  const odp = (w) => ({ content: [{ type: "text", text: JSON.stringify(w, null, 2) }] });
+  try {
+    const d = await orzeczenieSaos(id);
+    if (!d) return odp({ status: "NOT_FOUND", ...baza, id, uwaga: "SAOS nie ma dokumentu o tym id." });
+    const sygnatura = d.courtCases?.[0]?.caseNumber ?? null;
+    let grupa = null;
+    if (sygnatura && d.courtType === "COMMON") {
+      const { items } = await pobierzZSaos({ sygnatura });
+      grupa = grupujWyrokZUzasadnieniem(items).find((g) => [g.glowny, ...g.uzasadnienia].some((i) => i.id === id)) ?? null;
+    }
+    const tekst = tekstSaos(d.textContent);
+    let tekstWyroku = tekst, tekstUz = null, wyrok = d, uzasadnienie = null;
+    if (d.judgmentType === "REASONS") {
+      tekstUz = tekst; uzasadnienie = d;
+      const g = grupa && !grupa.tylkoUzasadnienie ? grupa.glowny : null;
+      wyrok = g ?? null;
+      tekstWyroku = g ? tekstSaos((await orzeczenieSaos(g.id))?.textContent) : null;
+    } else if (grupa?.uzasadnienia.length) {
+      uzasadnienie = grupa.uzasadnienia.at(-1);
+      tekstUz = tekstSaos((await orzeczenieSaos(uzasadnienie.id))?.textContent);
+    }
+    const sad = nazwaSadu(d);
+    const sekcje = sekcjeZRolami(sekcjeSaos(tekstWyroku, tekstUz), sad);
+    const zakres_rozstrzygniecia = zakresRozstrzygniecia(sekcje.sentencja, sekcje.uzasadnienie, sad);
+    const calosc = [sekcje.sentencja, sekcje.uzasadnienie, sekcje.zdanie_odrebne].filter(Boolean).join("\n");
+    const dok = (i, rola) => i && { id: i.id, rodzaj: i.judgmentType, rola, data: i.judgmentDate ?? null, url_zrodlowy: `https://www.saos.org.pl/judgments/${i.id}` };
+    const meta = { identyfikator: sygnatura, sad, wydzial: d.division?.name ?? null, data_wyroku: wyrok?.judgmentDate ?? null,
+      dokumenty: [dok(wyrok, "wyrok"), dok(uzasadnienie, "uzasadnienie (osobny dokument SAOS)")].filter(Boolean), rola: "KANDYDAT" };
+    const uwagi = [];
+    if (d.judgmentType === "REASONS" && !wyrok) uwagi.push("Wyrok tej sprawy nie występuje w SAOS osobno: sentencję czytaj z początku uzasadnienia albo z portalu sądu.");
+    if (d.judgmentType !== "REASONS" && d.courtType === "COMMON" && !uzasadnienie && !sekcje.uzasadnienie) uwagi.push("SAOS nie ma uzasadnienia tej sprawy (mogło nie zostać sporządzone albo opublikowane).");
+    uwagi.push("SAOS to źródło pomocnicze (KANDYDAT): treść potwierdź w portalu orzeczeń sądu.");
+    const w = zastosujWybor(calosc, sekcje, wyb);
+    if (w?.brak_sekcji) return odp({ status: "NOT_FOUND", ...baza, result: meta, uwaga: `Brak sekcji ${w.sekcja} w tym orzeczeniu. ${uwagi.join(" ")}` });
+    if (w) return odp({ status: "FOUND", ...baza, confidence: "candidate-only", result: { ...meta, sekcja: w.sekcja, ...(w.wybor ?? { tresc: w.tekst }), zakres_rozstrzygniecia },
+      uwaga: `${w.wybor ? UWAGA_WYBORU + " " : ""}${uwagi.join(" ")}` });
+    const MAX = 15000, uz = sekcje.uzasadnienie;
+    return odp({ status: "FOUND", ...baza, confidence: "candidate-only", result: { ...meta, sentencja: sekcje.sentencja?.slice(0, 8000) ?? null,
+      uzasadnienie: uz?.slice(0, MAX) ?? null, ...(uz && uz.length > MAX ? { uzasadnienie_uciete: true, dlugosc_uzasadnienia: uz.length } : {}),
+      ...(sekcje.zdanie_odrebne ? { zdanie_odrebne: sekcje.zdanie_odrebne.slice(0, 8000) } : {}), zakres_rozstrzygniecia },
+      uwaga: `${uz && uz.length > MAX ? "Uzasadnienie ucięte: czytaj dalej przez akapity albo szukaj. " : ""}${uwagi.join(" ")}` });
+  } catch (e) {
+    return odp({ status: "ERROR", ...baza, id, detail: String(e?.message ?? e), uwaga: "Awaria SAOS to nie dowód braku orzeczenia; ponów później." });
+  }
+});
 
 // ── saos_cytator (AUDYT-2026-09-27q; luka F-212 wobec mcp-saos `saos_cite_check`) ────────────────
 // Mechanika jak u konkurencji (pełnotekstowe wyszukanie późniejszych orzeczeń zawierających sygnaturę + skan

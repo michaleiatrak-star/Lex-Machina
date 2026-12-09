@@ -27,6 +27,7 @@ import { z } from "zod";
 import { realpathSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { sygnal, owinSerwer, budzetWyczerpany, opisBleduSieci } from "../wspolne/budzet.mjs";
+import { WYBOR_MAX, zakresyAkapitow, normalizuj } from "../wspolne/wybor-tekstu.mjs";
 
 // ⛔ POPRAWKA 2026-09-27j (AUDYT-2026-09-27j) — diagnoza z 27h była BŁĘDNA.
 //    27h: „SPARQL zwraca 406 przy Accept: application/json”. Zmierzone 27j: SPARQL zwraca
@@ -381,6 +382,113 @@ export function czytelny(html) {
     .replace(/&nbsp;|&#160;/gu, " ").replace(/&amp;/gu, "&").replace(/&lt;/gu, "<").replace(/&gt;/gu, ">").replace(/&quot;/gu, '"')
     .normalize("NFKC").replace(/[ \t\f\v]+/gu, " ").replace(/ *\n */gu, "\n").replace(/\n{2,}/gu, "\n").trim();
 }
+// ── Orzeczenia TSUE i opinie RG po numerowanych punktach (wzór Leksio read_document_text paragraphs; 2026-12-09).
+// Cellar oznacza punkt kotwicą <p class="count" id="pointN">. Numery są urzędowe: wybór „48-60” daje punkty 48–60
+// wyroku, nie wiersze. Bez kotwic nie zgadujemy numeracji: punkty_lacznie = 0 i ostrzeżenie.
+export const ORZECZENIE_UE_RE = /^6\d{4}[A-Z]{2}\d{4}/u;
+const PUNKT_RE = /<p\b[^>]*\bid="point(\d+)"[^>]*>[\s\S]*?<\/p>/giu;
+const NAGLOWEK_RE = /<p\b[^>]*class="title-grseq-\d+"[^>]*>([\s\S]*?)<\/p>/giu;
+const RZYMSKI_NAGLOWEK = /^(?:[IVXLC]+|[A-Z]|\d+)\s*[–-]\s+\S/u;
+
+/** Kawałek po kotwicy punktu (wnętrze tabeli punktu) → { tresc, naglowki }: tekst poza tabelą to nagłówek sekcji. */
+function rozdzielKawalek(kawalek) {
+  let glebokosc = 1, od = 0, tresc = "";
+  const poza = [];
+  for (const t of kawalek.matchAll(/<\/?table\b[^>]*>/giu)) {
+    const zamkniecie = t[0][1] === "/";
+    if (glebokosc === 0 && !zamkniecie) { poza.push(kawalek.slice(od, t.index)); od = t.index; }
+    glebokosc += zamkniecie ? -1 : 1;
+    if (glebokosc === 0) { tresc += kawalek.slice(od, t.index + t[0].length); od = t.index + t[0].length; }
+  }
+  if (glebokosc === 0) poza.push(kawalek.slice(od)); else tresc += kawalek.slice(od);
+  const naglowki = poza.flatMap((h) => [...h.matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/giu)].map((m) => tekstPunktu(m[1]))).filter(Boolean);
+  return { tresc, naglowki };
+}
+const SENTENCJA_RE = /(?:orzeka|postanawia)\s*,?\s*co\s+następuje\s*:?/iu;
+const tekstPunktu = (html) => czytelny(String(html)
+  .replace(/<span\b[^>]*class="note"[^>]*>\s*<a\b[^>]*>\s*([^<]*?)\s*<\/a>\s*<\/span>/giu, "[przyp. $1]"))
+  .replace(/\s*\n\s*/gu, " ").trim();
+
+/** Wyrok/postanowienie/opinia z Cellar → { naglowek, punkty: [{nr, tekst}], naglowki: [{przed_punktem, tekst}], sentencja, przypisy }. */
+export function punktyOrzeczeniaUe(html) {
+  let tresc = String(html);
+  const iPrzypisy = tresc.search(/<hr\b[^>]*class="note"/iu);
+  const przypisy = iPrzypisy >= 0 ? tekstPunktu(tresc.slice(iPrzypisy)) : null;
+  if (iPrzypisy >= 0) tresc = tresc.slice(0, iPrzypisy);
+  const iPodpisy = tresc.search(/<div\b[^>]*class="signaturecase"/iu);
+  if (iPodpisy >= 0) tresc = tresc.slice(0, iPodpisy);
+  const kotwice = [...tresc.matchAll(PUNKT_RE)];
+  if (!kotwice.length) return { naglowek: tekstPunktu(tresc).slice(0, 3000), punkty: [], naglowki: [], sentencja: null, przypisy };
+  const punkty = [], naglowki = [];
+  let sentencja = null;
+  kotwice.forEach((k, i) => {
+    let kawalek = tresc.slice(k.index + k[0].length, kotwice[i + 1]?.index ?? tresc.length);
+    if (i === kotwice.length - 1) {
+      // Akapit z formułą „orzeka, co następuje” zaczyna sentencję; jego <p> otwiera granicę.
+      const m = SENTENCJA_RE.exec(kawalek);
+      if (m) {
+        // Sąd UE: „Z powyższych względów SĄD (…)” w osobnym akapicie przed „orzeka, co następuje”.
+        const wstep = kawalek.lastIndexOf("Z powyższych względów", m.index);
+        const p = kawalek.lastIndexOf("<p", wstep >= 0 && m.index - wstep < 600 ? wstep : m.index);
+        sentencja = czytelny(kawalek.slice(p >= 0 ? p : m.index)) || null;
+        kawalek = kawalek.slice(0, p >= 0 ? p : m.index);
+      }
+    }
+    const nr = Number(k[1]), r = rozdzielKawalek(kawalek);
+    for (const tekst of r.naglowki) naglowki.push({ przed_punktem: nr + 1, tekst });
+    punkty.push({ nr, tekst: tekstPunktu(r.tresc) });
+  });
+  // Ostatni nagłówek przed pierwszym punktem tytułuje jego sekcję; wcześniejsze należą do metryki (naglowek).
+  const przed = tresc.slice(0, kotwice[0].index);
+  const pierwszy = [...przed.matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/giu)].map((m) => ({ m, t: tekstPunktu(m[1]) })).at(-1);
+  if (pierwszy && (/title-grseq/.test(pierwszy.m[0]) || RZYMSKI_NAGLOWEK.test(pierwszy.t))) naglowki.unshift({ przed_punktem: Number(kotwice[0][1]), tekst: pierwszy.t });
+  return { naglowek: czytelny(przed).slice(0, 3000), punkty, naglowki: naglowki.filter((n) => n.tekst), sentencja, przypisy };
+}
+
+/** Wybór punktów: { punkty: "48-60,84", szukaj, tryb, otoczenie } po numerach urzędowych. */
+export function wybierzPunkty(punkty, { punkty: zakres, szukaj = [], tryb = "exact", otoczenie = 1, max = WYBOR_MAX } = {}) {
+  const numery = punkty.map((p) => p.nr), poNr = new Map(punkty.map((p, i) => [p.nr, i]));
+  const wybrane = new Set();
+  let blad = null, brakujace = [];
+  if (zakres) {
+    const nr = zakresyAkapitow(zakres, Math.max(0, ...numery));
+    if (!nr) blad = `Błędny zapis punktów: ${zakres} (np. 48-60,84)`;
+    else for (const n of nr) (poNr.has(n) ? wybrane.add(poNr.get(n)) : brakujace.push(n));
+  }
+  const frazy = szukaj.map((fraza) => {
+    const idx = [];
+    let dopasowanie = null;
+    punkty.forEach((p, i) => { if (p.tekst.toLowerCase().includes(fraza.toLowerCase())) idx.push(i); });
+    if (idx.length) dopasowanie = "exact";
+    else if (tryb === "normalized") {
+      const f = normalizuj(fraza);
+      punkty.forEach((p, i) => { if (normalizuj(p.tekst).includes(f)) idx.push(i); });
+      if (idx.length) dopasowanie = "normalized";
+    }
+    for (const i of idx) for (let k = i - otoczenie; k <= i + otoczenie; k++) if (k >= 0 && k < punkty.length) wybrane.add(k);
+    return { fraza, punkty: idx.map((i) => punkty[i].nr), dopasowanie };
+  });
+  const wyjatki = [];
+  let dlugosc = 0, ma_wiecej = false;
+  for (const i of [...wybrane].sort((a, b) => a - b)) {
+    const p = punkty[i];
+    if (dlugosc + p.tekst.length > max) { ma_wiecej = true; break; }
+    dlugosc += p.tekst.length;
+    const ost = wyjatki.at(-1), linia = `${p.nr}. ${p.tekst}`;
+    // Ciągłość według numerów urzędowych: brak punktu pośrodku to luka, nie sąsiedztwo.
+    if (ost && ost.do === p.nr - 1) { ost.do = p.nr; ost.tekst += "\n" + linia; }
+    else wyjatki.push({ od: p.nr, do: p.nr, luka_przed: p.nr > numery[0] && (!ost || ost.do < p.nr - 1), tekst: linia });
+  }
+  // Punkty są numerowane od 1 bez przerw; luka w numeracji oznacza niepełny tekst źródła.
+  const luki_numeracji = numery.filter((n, i) => i > 0 && n !== numery[i - 1] + 1);
+  return { punktow_lacznie: punkty.length, ostatni_punkt: numery.at(-1) ?? null, ...(blad ? { blad } : {}), ...(brakujace.length ? { brak_punktow: brakujace.slice(0, 50) } : {}),
+    ...(luki_numeracji.length ? { numeracja_z_lukami: true } : {}), ...(szukaj.length ? { frazy } : {}), wyjatki, ma_wiecej };
+}
+
+export const UWAGA_TSUE = "Wybór punktów nie jest streszczeniem: nie łącz cytatu przez lukę (luka_przed), sprawdź frazy bez trafień, ma_wiecej i sentencję. " +
+  "Punkty o pytaniach prejudycjalnych, stanie faktycznym i argumentach stron lub rządów nie są stanowiskiem TSUE; stanowisko Trybunału to jego rozważania i sentencja. " +
+  "Opinia rzecznika generalnego nie wiąże i nie jest orzeczeniem.";
+
 export function artykulUe(html, artykul) {
   const nr = String(artykul).toLowerCase().replace(/^art\.?\s*/u, "").match(/^\d+[a-z]*/u)?.[0];
   if (!nr) return null;
@@ -427,14 +535,20 @@ async function pobierzTekstCellar(celex) {
 server.registerTool("eurlex_tekst", {
   title: "Treść aktu UE z Cellar — cały tekst porcjami albo jeden artykuł",
   description: "Brzmienie aktu UE po CELEX (także konsolidacji 0…-RRRRMMDD) z Cellar REST. Z `artykul` (np. \"10\") — tekst artykułu; " +
-    "bez — porcja tekstu (offset) i lista artykułów. Domyślnie najnowsza konsolidacja, gdy istnieje (pole wersja). FOUND/NOT_FOUND/ERROR.",
+    "bez — porcja tekstu (offset) i lista artykułów. Domyślnie najnowsza konsolidacja, gdy istnieje (pole wersja). " +
+    "Orzeczenie lub opinia TSUE (CELEX 6…, np. 62012CJ0131 z eurlex_tsue): spis sekcji z numerami punktów, sentencja, a z `punkty` (\"48-60,84-92\") " +
+    "albo `szukaj` — wybrane punkty urzędowej numeracji z lukami (luka_przed). FOUND/NOT_FOUND/ERROR.",
   inputSchema: {
     celex: z.string().regex(CELEX_RE).describe("CELEX aktu, np. 32006R0561, albo konsolidacji 02006R0561-20241231"),
     artykul: z.string().max(20).optional().describe("Numer artykułu, np. \"10\" albo \"6a\""),
     wersja: z.enum(["najnowsza", "pierwotna"]).optional().describe("najnowsza (domyślnie) = ostatnia konsolidacja; pierwotna = tekst z Dz.Urz."),
     offset: z.number().int().min(0).optional(),
+    punkty: z.string().max(200).optional().describe("Tylko orzeczenia/opinie TSUE (CELEX 6…): numery punktów, np. '48-60,84-92'"),
+    szukaj: z.array(z.string().min(2).max(200)).max(8).optional().describe("Tylko orzeczenia/opinie TSUE: dosłowne frazy; zwraca punkty z trafieniem i sąsiednie"),
+    tryb: z.enum(["exact", "normalized"]).optional().describe("normalized pomija odstępy, cudzysłowy, łączniki i interpunkcję"),
+    otoczenie: z.number().int().min(0).max(5).optional().describe("Sąsiednie punkty przy trafieniu (domyślnie 1)"),
   },
-}, async ({ celex, artykul, wersja, offset }) => {
+}, async ({ celex, artykul, wersja, offset, punkty, szukaj, tryb, otoczenie }) => {
   const baza = { query_type: "tekst_aktu_ue", source: "cellar" };
   try {
     let cel = celex, konsolidacja = null, polaKonsolidacji = {};
@@ -462,7 +576,23 @@ server.registerTool("eurlex_tekst", {
       wynik.wersja = "tekst pierwotny (konsolidacji nie sprawdzono)";
       wynik.uwaga += " ⚠️ To tekst pierwotny z Dz.Urz. UE, bez późniejszych zmian — może nie być aktualnym brzmieniem.";
     }
-    if (artykul) {
+    if (ORZECZENIE_UE_RE.test(cel)) {
+      const o = punktyOrzeczeniaUe(html);
+      const typ = cel.slice(5, 7);
+      Object.assign(wynik, { rodzaj: { CC: "opinia rzecznika generalnego", CP: "stanowisko rzecznika generalnego", CV: "opinia Trybunału" }[typ] ?? (/O$/.test(typ) ? "postanowienie" : "wyrok"),
+        punktow_lacznie: o.punkty.length, ostatni_punkt: o.punkty.at(-1)?.nr ?? null, spis: o.naglowki.slice(0, 120),
+        sentencja: o.sentencja ? o.sentencja.slice(0, 8000) : null });
+      wynik.uwaga = UWAGA_TSUE;
+      if (!o.punkty.length) wynik.ostrzezenie = "Tekst w Cellar nie ma oznaczonych punktów: nie podawaj numerów punktów z domysłu; czytaj porcjami (offset).";
+      if (artykul) wynik.ostrzezenie = [wynik.ostrzezenie, "Parametr artykul dotyczy aktów, nie orzeczeń: pominięty."].filter(Boolean).join(" ");
+      if (o.punkty.length && (punkty || szukaj?.length)) {
+        wynik.wybor = wybierzPunkty(o.punkty, { punkty, szukaj: szukaj ?? [], tryb, otoczenie });
+        if (wynik.wybor.blad) return { content: [{ type: "text", text: JSON.stringify({ status: "ERROR", ...baza, celex: cel, retryable: false, detail: wynik.wybor.blad }, null, 2) }] };
+      } else {
+        const caly = czytelny(html), od = Math.min(offset ?? 0, caly.length);
+        Object.assign(wynik, { offset: od, nastepny_offset: od + 15000 < caly.length ? od + 15000 : null, dlugosc: caly.length, tekst: caly.slice(od, od + 15000) });
+      }
+    } else if (artykul) {
       const t = artykulUe(html, artykul);
       if (!t) return { content: [{ type: "text", text: JSON.stringify({ status: "NOT_FOUND", ...baza, celex: cel, artykul, uwaga: `Brak artykułu ${artykul} w tym tekście.`, artykuly: artykulyUe(html).slice(0, 200) }, null, 2) }] };
       wynik.artykul = artykul; wynik.tekst = t.slice(0, 15000); if (t.length > 15000) wynik.uwaga += " Artykuł ucięty do 15 000 znaków.";

@@ -164,3 +164,20 @@ import { toSamoZdanie } from "./saos-mcp-server.js";
   const w = dopasujPrzepis(h, parsujPrzepis("190a § 2"));
   assert.ok(w.trafienie === "pelne" && !w.fragment.includes("<") && !w.fragment.includes("title"));
   console.log("OK: saos_przepis — kod aktu, przepis z jednostkami, dopasowanie w treści"); }
+
+{ // 2026-12-09: wyrok + osobne uzasadnienie (REASONS) — kształt z żywego SAOS („I C 571/25”, „II K 116/26”).
+  const { grupujWyrokZUzasadnieniem, normalizujOdpowiedzSAOS, sekcjeSaos, tekstSaos } = await import("./saos-mcp-server.js");
+  const wyd = (sad, w) => ({ id: w, name: "I Wydział Cywilny", court: { id: sad, name: `Sąd ${sad}` } });
+  const it = (id, typ, syg, sad, w, data) => ({ id, judgmentType: typ, courtType: "COMMON", courtCases: [{ caseNumber: syg }], division: wyd(sad, w), judgmentDate: data, textContent: "x" });
+  const para = [it(556560, "SENTENCE", "I C 571/25", 46, 270, "2026-11-04"), it(556561, "REASONS", "I C 571/25", 46, 270, "2026-11-27")];
+  const w = normalizujOdpowiedzSAOS(para, { sygnatura: "I C 571/25", kompletne: true });
+  assert.strictEqual(w.status, "FOUND", "wyrok + jego uzasadnienie to jedna sprawa, nie AMBIGUOUS");
+  assert.strictEqual(w.result.id, 556560); assert.deepStrictEqual(w.result.uzasadnienie_osobne.map((u) => u.id), [556561]);
+  const dwaSady = [it(547511, "REASONS", "II K 116/26", 7, 1, "2026-03-31"), it(556648, "REASONS", "II K 116/26", 42, 244, "2026-12-01")];
+  assert.strictEqual(normalizujOdpowiedzSAOS(dwaSady, { sygnatura: "II K 116/26", kompletne: true }).status, "AMBIGUOUS", "inny sąd = inna sprawa");
+  const dwaWyroki = grupujWyrokZUzasadnieniem([it(1, "SENTENCE", "I C 1/25", 46, 270), it(2, "DECISION", "I C 1/25", 46, 270), it(3, "REASONS", "I C 1/25", 46, 270)]);
+  assert.strictEqual(dwaWyroki.length, 3, "dwa orzeczenia jednej sygnatury: uzasadnienia nie przypisujemy");
+  assert.strictEqual(tekstSaos("<p>Powód wniósł\n   o zasądzenie</p><p>Sąd zważył</p>"), "Powód wniósł o zasądzenie\nSąd zważył");
+  const s = sekcjeSaos("Sygn. akt I C 571/25\nWYROK\nzasądza 100 zł", "Sygn. akt I C 571/25\nUZASADNIENIE\nPowód wniósł o zapłatę.\nSąd zważył, co następuje.");
+  assert.match(s.sentencja, /zasądza 100 zł/); assert.match(s.uzasadnienie, /^UZASADNIENIE\nPowód/); assert.ok(!s.uzasadnienie.includes("Sygn. akt"));
+  console.log("OK: SAOS — wyrok z osobnym uzasadnieniem w jednej grupie, różne sądy osobno, sekcje z dwóch dokumentów"); }

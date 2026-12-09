@@ -333,3 +333,22 @@ Prezydent Rzeczypospolitej Polskiej: K. Nawrocki`;
     [{ od: "2022-05-01", do_wylacznie: "2024-01-01", eli: "DU/2022/1" }, { od: "2024-01-01", do_wylacznie: null, eli: "DU/2024/2" }], "zmiana bez daty poza okresami");
   assert.deepStrictEqual(okresyHistorii([{ eli: "A", wejscie_w_zycie: "2025-01-01" }, { eli: "B", wejscie_w_zycie: "2025-01-01" }]).map((o) => o.do_wylacznie), [null, null], "dwie nowele tego samego dnia");
   console.log("OK: okresy historii zmian artykułu"); }
+
+{ // 2026-12-09: spis aktu i klucze jednostek (wzór Leksio get_document_outline). Układ wierszy jak w t.j. KC i KK.
+  const { spisAktu, kluczeJednostek } = await import("./isap-eli-mcp-server.js");
+  const kc = ["KSIĘGA PIERWSZA", "CZĘŚĆ OGÓLNA", "TYTUŁ I", "Przepisy wstępne", "Art. 1. Kodeks niniejszy reguluje.", "Art. 2. (uchylony)",
+    "TYTUŁ II", "Osoby", "DZIAŁ I", "Osoby fizyczne", "Rozdział I", "Zdolność prawna i zdolność", "do czynności prawnych",
+    "Art. 8. § 1. Każdy człowiek.", "Art. 43 [1] . Przedsiębiorcą jest.", "Art. 5. cytat w odnośniku, nie artykuł",
+    "TYTUŁ IV (zawierający art. 397 – 404 – uchylony)", "KSIĘGA DRUGA", "WŁASNOŚĆ I INNE PRAWA RZECZOWE", "Art. 126. (uchylony)"].join("\n");
+  const s = spisAktu(kc);
+  assert.deepStrictEqual(s.naglowki.map((h) => [h.oznaczenie, h.tytul, h.od_art ?? null, h.do_art ?? null]), [
+    ["KSIĘGA PIERWSZA", "CZĘŚĆ OGÓLNA", "1", "43^1"], ["TYTUŁ I", "Przepisy wstępne", "1", "2"], ["TYTUŁ II", "Osoby", "8", "43^1"],
+    ["DZIAŁ I", "Osoby fizyczne", "8", "43^1"], ["Rozdział I", "Zdolność prawna i zdolność do czynności prawnych", "8", "43^1"],
+    ["TYTUŁ IV", "(zawierający art. 397 – 404 – uchylony)", null, null], ["KSIĘGA DRUGA", "WŁASNOŚĆ I INNE PRAWA RZECZOWE", "126", "126"]]);
+  assert.strictEqual(s.artykulow, 5, "niższy numer dalej w tekście nie jest artykułem");
+  const kk = spisAktu("CZĘŚĆ OGÓLNA\nRozdział I\nZasady odpowiedzialności karnej\nArt. 1. § 1. Odpowiedzialności karnej podlega.\nRozdział 5 stosuje się odpowiednio.\nArt. 2. Tekst.");
+  assert.deepStrictEqual(kk.naglowki.map((h) => [h.oznaczenie, h.tytul]), [["CZĘŚĆ OGÓLNA", null], ["Rozdział I", "Zasady odpowiedzialności karnej"]], "zdanie od „Rozdział 5 stosuje” to nie nagłówek");
+  const art = "Art. 16. 1. Nie uważa się za koszty:\n1) wydatków na:\na) nabycie gruntów,\nb) nabycie środków;\n2) (uchylony)\n2. Przepis ust. 1 stosuje się.";
+  assert.deepStrictEqual(kluczeJednostek(art, "16").map((j) => j.klucz), ["16 ust. 1", "16 ust. 1 pkt 1", "16 ust. 1 pkt 1 lit. a", "16 ust. 1 pkt 1 lit. b", "16 ust. 1 pkt 2", "16 ust. 2"]);
+  assert.deepStrictEqual(kluczeJednostek(art, "16", [["ust", "1"], ["pkt", "1"]]).map((j) => j.klucz), ["16 ust. 1 pkt 1 lit. a", "16 ust. 1 pkt 1 lit. b"]);
+  console.log("OK: spis aktu — tytuł księgi, zakresy artykułów z indeksem górnym, uchylony tytuł, klucze jednostek"); }
