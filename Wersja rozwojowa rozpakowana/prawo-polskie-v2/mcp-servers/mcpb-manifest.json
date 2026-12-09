@@ -218,6 +218,30 @@
     {
       "name": "bzp_szukaj",
       "description": "BZP (e-Zamówienia): ogłoszenia o zamówieniach krajowych"
+    },
+    {
+      "name": "zus_szukaj",
+      "description": "ZUS: pisemne interpretacje z BIP ZUS (sygnatura, kategoria, daty, opis zagadnienia)"
+    },
+    {
+      "name": "zus_pobierz",
+      "description": "ZUS: decyzja albo wniosek; skan jako obrazy stron"
+    },
+    {
+      "name": "knf_szukaj",
+      "description": "KNF/UKNF: stanowiska, komunikaty, wytyczne, wykazy kar (pełny zakres dat)"
+    },
+    {
+      "name": "knf_pobierz",
+      "description": "KNF/UKNF: treść artykułu albo PDF"
+    },
+    {
+      "name": "uokik_klauzule",
+      "description": "UOKiK: rejestr klauzul niedozwolonych z uwagami o zmianie w II instancji"
+    },
+    {
+      "name": "oznaczenie_sprawdz",
+      "description": "Jedno wejście dla oznaczenia: sygnatura, przepis ze skrótem aktu, publikator, ELI, interpretacja KIS, TSUE, KRS/NIP"
     }
   ],
   "user_config": {

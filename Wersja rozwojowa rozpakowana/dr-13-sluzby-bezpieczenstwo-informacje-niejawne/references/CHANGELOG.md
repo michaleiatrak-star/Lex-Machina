@@ -1,5 +1,6 @@
 # CHANGELOG — dr-13-sluzby-bezpieczenstwo-informacje-niejawne
 
+- 3.32 (2026-12-08): konektory sp, tk, kio, etpcz, umowy, ceidg w pluginie; zrodla tylko w aplikacji (search_case_law BAZA, court_for_address, read_national_legislation) przypisane do skilli
 - 3.31 (2026-12-08): Zgł. #172 pkt 3/4/6/7/8/11: nagłówek „Stan prawny na dzień” w modułach DR (T45 D); WT 2002→2026 tabela odpowiedników (DU/2026/1579); konektory lex-dzu (dzienniki wojewódzkie) i lex-bzp (BZP); moduły BHP-oświetlenie-monitory (t.j. 2003/1650, 2025/58, 2026/927) i termomodernizacja-CEEB (t.j. 2026/920); lista domen w README (ELI 2026-12-08)
 - 3.30 (2026-12-08): Zgł. #169-#171: DR-08 pracownicy samorządowi (art. 2, 4, 24, 25, 30, 43, 54 UPS; art. 24h USG, 25c USP, 27c USW; rozp. 2026/246 od 17.03.2026); WT 2026 Dz.U. 2026 poz. 1579 (§ 394-395, nowa numeracja) w DR-09, DR-13, ROUTING-MAP, KATALOG-TJ; art. 126 KPC: macierz FORMAL-CHECK § 2a, SPP zgłoszenie pełnomocnika, blok stron w M4; J9a kod tworzony z AI (ELI/EUR-Lex 2026-12-08)
 - 3.29 (2026-12-02): Akty spoza map, plan P1: 36 przepisów wprowadzających (przepisy intertemporalne) w modułach zbiorczych DR-01..DR-13

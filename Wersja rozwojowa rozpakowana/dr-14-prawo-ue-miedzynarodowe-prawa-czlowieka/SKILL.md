@@ -1,6 +1,6 @@
 ---
 name: dr-14-prawo-ue-miedzynarodowe-prawa-czlowieka
-version: "3.24"
+version: "3.25"
 description: "Prawo UE, międzynarodowe i prawa człowieka: prawo pierwotne i wtórne UE, TSUE, EKPC/ETPC, traktaty, kolizje jurysdykcji i standardy praw człowieka."
 dependencies:
   requires:
@@ -35,6 +35,10 @@ Ta sekcja zmienia wyłącznie wykonanie operacji technicznych. Merytoryka dziedz
 3. Zweryfikuj orzeczenia ETPC w `hudoc.echr.coe.int`
 4. Zweryfikuj orzeczenia TSUE w `curia.europa.eu`
 5. **NIGDY** nie podawaj artykułu, terminu, etapu stosowania ani sygnatury wyłącznie z pamięci modelu.
+
+**Źródła tej dziedziny** (dopasowanie nazw i statusy: `shared/MCP-INTEGRACJA.md`):
+- konektory Lex Machina: `eurlex_tsue`, `eurlex_lookup`, `etpcz_szukaj`, `etpcz_pobierz`;
+- tylko w aplikacji: `search_case_law` `source=BAZA`, `bases=[RPO]`; prawo innego państwa: `read_national_legislation`.
 
 **Kluczowe daty bezwzględnie weryfikować online:**
 - EKPC: termin skargi do ETPC = **4 miesiące** (od 01.02.2022; poprzednio 6 miesięcy)

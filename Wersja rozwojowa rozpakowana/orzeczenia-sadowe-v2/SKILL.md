@@ -1,6 +1,6 @@
 ---
 name: orzeczenia-sadowe-v2
-version: "2.36"
+version: "2.37"
 type: executive-analiza
 status: production
 compatibility: "live_web_lookup, file_read, cross_skill_file_read, optional_code_execution, optional_document_and_interactive_ui"
@@ -112,6 +112,11 @@ Przed każdym web_search/web_fetch poniżej: sprawdź KROK 1 z
 orzecznictwa (np. SAOS/CBOSA) jest podłączony i dostępny w tej rozmowie, użyj
 go najpierw (KROK 2 tamtego pliku); w przeciwnym razie przejdź od razu do
 web_search/web_fetch poniżej, bez zmian względem dotychczasowej procedury.
+Konektory według sądu: SN `sn_*`, sądy powszechne `sp_*` (Portal Orzeczeń, przed SAOS), NSA/WSA `cbosa_*`
+(snapshot 🟨 bez awansu, brak trafień = OUT_OF_SCOPE), TK `tk_*`, KIO `kio_*` (zaskarżenie: `kio_kontrola_sadowa`),
+ETPCz `etpcz_*`, TSUE `eurlex_tsue`. W aplikacji dodatkowo `search_case_law` `source=BAZA` (z `bases`: SP, SN,
+CBOSA, TK, KIO, UODO, EUREKA, ZUS, UOKIK, KNF, RF, URE, UKE, KRRIT, RPO, RIO, DZU, WSD, OSD, NIL, SEJM) oraz
+lokalna baza `search_case_law_library` / `read_case_law_text`; tabela: `shared/MCP-INTEGRACJA.md`.
 Każde powołanie sygnatury, daty lub sądu = osobny web_search/web_fetch w tej odpowiedzi
 (lub odpowiadające zapytanie MCP, jeśli tryb MCP-FIRST aktywny).
 Zakaz nie wygasa po żadnej liczbie wiadomości. Nawet gdy model "jest pewny" — weryfikacja obowiązkowa.

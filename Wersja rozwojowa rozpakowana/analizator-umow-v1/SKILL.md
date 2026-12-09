@@ -1,6 +1,6 @@
 ---
 name: analizator-umow-v1
-version: "1.60"
+version: "1.62"
 type: executive-umowy
 status: production
 description: "Analiza, redakcja, negocjacje i generowanie umów oraz dokumentów korporacyjnych, HR i RODO: ryzyka klauzul, B2B/B2C, praca, najem, IT/SaaS, IP, founders, finansowanie i PZP."
@@ -82,10 +82,14 @@ Ta sekcja zmienia wyłącznie sposób wykonania operacji technicznych. Nie zmien
 OBOWIĄZKOWA WERYFIKACJA ONLINE przed każdą odpowiedzią:
 
   Prawo PL       → isap.sejm.gov.pl → tekst jednolity → aktualny artykuł
-  Klauzule UOKiK → rejestr.uokik.gov.pl → numer wpisu (zakaz cytowania numeru z pamięci)
+  Klauzule UOKiK → uokik_klauzule (cały rejestr z eksportu CSV, pole uwagi) → numer wpisu
+                   (zakaz cytowania numeru z pamięci); źródło: rejestr.uokik.gov.pl
                    lokalne przeszukanie archiwum: references/szukaj_klauzul_uokik.py
                    (wynik = analogia/wskazówka, nie podstawa; status adresu CSV — w nagłówku skryptu)
   Decyzje UOKiK  → uokik.gov.pl (decyzje administracyjne od 17.04.2016)
+  W aplikacji    → search_case_law source=BAZA bases=[UOKIK] (rejestr klauzul i decyzje; karta urzędowa),
+                   stanowiska Rzecznika Finansowego bases=[RF], KNF bases=[KNF]
+  KNF/UKNF       → knf_szukaj / knf_pobierz (stanowiska, komunikaty, wytyczne)
   RODO/UE        → eur-lex.europa.eu → GDPR 2016/679, dyrektywy
   Orzecznictwo   → sn.pl · orzeczenia.ms.gov.pl · saos.org.pl (zakaz cytowania sygnatur z pamięci)
   Rejestr KW     → ekw.ms.gov.pl

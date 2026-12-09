@@ -2,7 +2,7 @@
 10e825037579557a02afaf32c04260ac38a0fa322c4616c2a998e32705481d5e  ./MAPA-AKTOW.md
 3f9cf7cd239729f3105feb60e002df6239a889656d7d1752de5d6ff60bd14d63  ./MAPA-POKRYCIA.md
 93c70aa27ded8dd55a23051bde455f08453fa3d966b2b0d6bfde845a27df6de1  ./PORTABILITY-MANIFEST.md
-70f5ffde660c2e1643212af6f635aa29fae6f4419dc194ca882d8e8f233581e8  ./SKILL.md
+7aa6a3d66799bdf89629e71f6c4d6967fa5f2fc45eb32b122f1294dbc48945ef  ./SKILL.md
 ee2f304c7b47b9ae45e7c4a708348f6be9a5d29f60faa1b3f15124ea502375ea  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
 1f33fa2cef757c5aae64a53a2b793727e41e63597e7595a7f4f3e8b2343062db  ./modules/mod-GIF-GIS-nadzor-farmaceutyczny-sanitarny.md
@@ -41,5 +41,5 @@ c8812e8e5e1d573dd921c5d92eab3a13014f72718c9631b2d604e21243ff60d6  ./modules/mod-
 af1849a44945e18db60732e0273542eee2eddd10a8b80d6420133f3ee319b080  ./modules/mod-ustawa-zawody-prawnicze-pokrewne.md
 d8d457437b2e5cc3ac2cf69dd968f6603486b4f9d9d53dbb30ea26cc48cd0dda  ./modules/mod-ustawa-zdrowie-psychiczne.md
 4d59f41bee6402598285edd6c739e6bc8741a149c9195a8ff89cc195e6e1a631  ./modules/mod-wyroby-medyczne.md
-395c2a1d2a35ff13efb9667eb98a9f3f093c2342a201fedb28912e12c178d7a4  ./references/CHANGELOG.md
+aceb1e5a3b9af1a7264d0daecb17af4d2dc03b8470d51eb84a87a4fe8e2dfe4c  ./references/CHANGELOG.md
 855248345d0da0b0116e7414a8819b5e9c8ce4113495cb3b8388e40ac593d670  ./references/HISTORIA-ZMIAN-PLIKOW.md

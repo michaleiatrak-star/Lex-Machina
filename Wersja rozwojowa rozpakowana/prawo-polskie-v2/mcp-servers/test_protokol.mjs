@@ -25,6 +25,7 @@ const SERWERY = [
   ["etpcz-example", "etpcz-mcp-server.js", ["etpcz_pobierz", "etpcz_szukaj"]],
   ["uodo-example", "uodo-mcp-server.js", ["uodo_pobierz", "uodo_sprawdz_sygnature", "uodo_szukaj"]],
   ["wl-example", "wl-mcp-server.js", ["wl_sprawdz_nip", "wl_sprawdz_rachunek"]],
+  ["organy-example", "organy-mcp-server.js", ["knf_pobierz", "knf_szukaj", "uokik_klauzule", "zus_pobierz", "zus_szukaj"]],
 ];
 const wybrane = process.argv.slice(2);
 let bledy = 0;

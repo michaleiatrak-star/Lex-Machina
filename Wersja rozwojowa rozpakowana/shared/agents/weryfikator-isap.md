@@ -24,6 +24,10 @@ Procedura dla każdego powołania:
    `confidence: partial` / `nierozstrzygniete` → oba brzmienia z odnośnikami, status `⚠️ ROZBIEŻNOŚĆ`;
    `jeszcze_nie_obowiazuje` → jednostka nie obowiązywała w dacie zdarzenia; OUT_OF_SCOPE przy `na_dzien` → t.j.
    obowiązujący w tej dacie; numer z literą w indeksie (`131^1a`) nigdy nie zastępuj numerem bazowym (`131`).
+   Kilka powołań jednego aktu: jedno wywołanie z `artykuly` (do 8), status każdego osobno. `reguly_zastosowania`
+   (przepisy przejściowe nowel) rozstrzygają, do jakich zdarzeń stosuje się brzmienie — wpisz je do uwag;
+   `okres_obowiazywania` (od / do_wylacznie, `pewny`) przenieś do kolumny brzmienia; `zmiany_obowiazujace` → treść
+   z t.j. nieaktualna, cytuj `tekst_nadany`; `odeslania` → treść przepisów, do których odsyła jednostka.
 3. Porównaj z datą zdarzenia: które brzmienie obowiązywało; zgłoś ogłoszone zmiany z vacatio legis i przepisy
    przejściowe, także gdy nikt o nie nie pytał.
 4. Przedmiot aktu zgodny z tezą powołania (KROK 2B), nie tylko numer.

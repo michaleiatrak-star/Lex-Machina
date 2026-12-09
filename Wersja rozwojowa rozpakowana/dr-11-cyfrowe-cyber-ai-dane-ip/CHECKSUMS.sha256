@@ -2,7 +2,7 @@ eb1cb8b891fb643a298a8336f9c6ff4abe211231fd8ce430a13f312af3bb271d  ./KATALOG-TJ.m
 6ccb841cb28745a5dd47112f5128d5e3b96d215447360beef2970259f56c9583  ./MAPA-AKTOW.md
 972cf2ef83a28f9fccc6dbf8f4fdc3db7dad01c33d28683e56eea61586a39332  ./MAPA-POKRYCIA.md
 6c3d025cebaf55649c653846e434164faad4a8ed618f3489bcc72a53f0447ddc  ./PORTABILITY-MANIFEST.md
-b95d401c3da8560390369df363b3d5ee8b4e67582e00291c548f4abbcfb531ae  ./SKILL.md
+52401af4ae922c10b4a18665bed86f3505b2d2a97c3c2a400ee5ac4b8db2e6bb  ./SKILL.md
 d27a6bc6669c2682e6f6b034bae8e340e317cacdd03d8bb5411ab000182eebd0  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
 07f4fc4c69b9a177932d159cdd8192c03fab2686c205c7e825ec0d18a8f6caa8  ./modules/mod-AI-Act-framework.md
@@ -29,4 +29,4 @@ f4c541c467013f1914a2105f12ffecaf7d12d3e46d4490ee51d9275de230af66  ./modules/mod-
 e3669c5c939db128b21f48c596f2c73ae951671c7f18267ff46b1ce232fe0320  ./modules/mod-ustawa-prawo-wlasnosci-przemyslowej.md
 4f2688efa9bad23ccea938438d71f3a505b4f2d1b64469aba5b85d30c4df8de2  ./modules/mod-ustawa-uslugi-elektroniczne.md
 33e6408c2baf45e981b19d5846f958770852160e881f42042a98f788ba33b221  ./modules/mod-ustawa-zarzadzanie-danymi-DGA.md
-e4b78c9478681aa162937269460732134d3ef891fc56a317025f6f1311af09e1  ./references/CHANGELOG.md
+24d84221db37242acdad6d12e6d3108c84c7af1cfe8fa93260f0bdffdeb949cd  ./references/CHANGELOG.md

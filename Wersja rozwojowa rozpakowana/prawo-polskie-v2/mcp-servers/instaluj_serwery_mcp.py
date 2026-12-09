@@ -83,6 +83,14 @@ GRUPY = [
         ("dzu", "Dzienniki urzędowe 16 województw — prawo miejscowe, rozstrzygnięcia nadzorcze"),
         ("bzp", "BZP (e-Zamówienia) — ogłoszenia o zamówieniach krajowych od 2021"),
     ]),
+    ("Organy: ZUS, KNF, UOKiK", [
+        ("zus", "ZUS — pisemne interpretacje (BIP ZUS); decyzje-skany jako obrazy stron"),
+        ("knf", "KNF/UKNF — stanowiska, komunikaty, wytyczne, wykazy kar"),
+        ("uokik", "UOKiK — rejestr klauzul niedozwolonych (eksport CSV)"),
+    ]),
+    ("Wspólne wejście", [
+        ("oznaczenie", "Oznaczenie — sygnatura, przepis, publikator, ELI, interpretacja, KRS/NIP do właściwego źródła"),
+    ]),
 ]
 SERWERY = [n for _, g in GRUPY for n, _ in g]
 NUMER = {str(i): n for i, n in enumerate(SERWERY, 1)}
@@ -255,7 +263,7 @@ def zbuduj_mcpb(wyjscie, wybrane=None, klucz=None):
     pelny = set(wybrane) == set(SERWERY)
     man["server"]["mcp_config"]["args"][1] = "wszystkie" if pelny else ",".join(wybrane)
     pref = {"isap": "isap_", "eurlex": "eurlex_", "saos": "saos_", "cbosa": "cbosa_", "sn": "sn_", "sp": "sp_", "tk": "tk_", "kio": "kio_", "etpcz": "etpcz_", "krs": "krs_", "wl": "wl_",
-            "ceidg": "ceidg_", "nbp": "nbp_", "eureka": "eureka_", "sudop": "sudop_", "uodo": "uodo_", "umowy": "umowy_", "dzu": "dzu_", "bzp": "bzp_"}
+            "ceidg": "ceidg_", "nbp": "nbp_", "eureka": "eureka_", "sudop": "sudop_", "uodo": "uodo_", "umowy": "umowy_", "dzu": "dzu_", "bzp": "bzp_", "oznaczenie": "oznaczenie_", "zus": "zus_", "knf": "knf_", "uokik": "uokik_"}
     man["tools"] = [t for t in man["tools"] if any(t["name"].startswith(pref[n]) for n in wybrane)]
     if "ceidg" not in wybrane:
         man["user_config"].pop("ceidg_klucz", None)

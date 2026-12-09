@@ -16,8 +16,9 @@ import { readFileSync } from "node:fs";
 export const OZNACZENIE = "LAW_SOURCE_VERIFICATION_REQUIRED";
 
 // Strona samej ochrony, nie źródła: znaczniki dostawców. Zwykła strona z reCAPTCHA w formularzu nie jest blokadą.
+// „One moment, please...” / „Proszę czekać…”: wyzwanie JS rejestru UOKiK (jak isUokikRegisterCheck w aplikacji; 2026-12-08).
 const STRONA_OCHRONY =
-  /<title>Just a moment\.\.\.<\/title>|cf-chl-|\/cdn-cgi\/challenge-platform\/|Attention Required! \| Cloudflare|captcha-delivery\.com|geo\.captcha|_Incapsula_Resource|incident_id|Request unsuccessful\. Incapsula|TSPD_101|The requested URL was rejected\. Please consult with your administrator|Weryfikacja przeglądarki|weryfikacja przegladarki/iu;
+  /<title>Just a moment\.\.\.<\/title>|cf-chl-|\/cdn-cgi\/challenge-platform\/|Attention Required! \| Cloudflare|captcha-delivery\.com|geo\.captcha|_Incapsula_Resource|incident_id|Request unsuccessful\. Incapsula|TSPD_101|<title>\s*(?:One moment, please\.\.\.|Proszę czekać…)\s*<\/title>|The requested URL was rejected\. Please consult with your administrator|Weryfikacja przeglądarki|weryfikacja przegladarki/iu;
 const POMIJANE = /(^|\.)sn\.pl$/iu;
 const CIASTKO = /^[A-Za-z0-9_.\-]{1,128}=[^;\r\n]{0,4096}$/;
 

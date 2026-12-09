@@ -2,7 +2,7 @@
 c2417ff2cfd897d41b42b8dbadb052ab8486c7d911b51c7ed2ce8156fe36aefc  ./MAPA-AKTOW.md
 e58d4e23ee2edc96c787ad7a77b0346350b0275efab17da3513fbeceb7c75f01  ./MAPA-POKRYCIA.md
 c3c0e8ed344a6c2b92568f11ca27beb5578fe25b56904efede551fb4ca05cd06  ./PORTABILITY-MANIFEST.md
-ddcea8e0ef3a15dc062c75fac6bab7e9dd118c0a3a1d62be83566b68eec6a00a  ./SKILL.md
+7eaa300c85309e233b7561a60664fb6d7c75359218f914fbee6f2c041af99b16  ./SKILL.md
 9422acfeb4a236fb0929cb502f7748b182c9c3e8290c93223fe29bafef1e1abb  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
 cea504cf7dc8e0b183612a5aa2caab9b8eabb13345c9697e513309003d8546e8  ./modules/mod-KRS-current-state-COV.md
@@ -21,5 +21,5 @@ a1dd2c346daddb701007e2e39b51229281193c17103470143aad9cf311a98274  ./modules/mod-
 ab6995e567e5c88826509a64a047c387ea6fd40d1e766bc72551eb23c7416055  ./modules/mod-ustawa-KRS-i-ustroj-wladzy.md
 73ca5f0ae704f68e6fd4c848cb9aeab2adb845197a55e1964eef3a6b0f6ac34a  ./modules/mod-ustawa-SN-sad-najwyzszy.md
 853fddee77b76cbecef8e89e614461e4f0155c0ad2f2f643e68dcc4638b735f1  ./modules/mod-ustawa-partie-polityczne-referendum.md
-09e9220f8c3d04146d9242ad411087b0e585269501dd325e9aa887a5b065452b  ./references/CHANGELOG.md
+59c3b686aa9ce6d4f74899ee51aad5804709334bc594cce4e3052899529a86e0  ./references/CHANGELOG.md
 83d66e067e25f3c75047ddefba576d0c4b8dfc273374e504015796e0fede41f6  ./references/HISTORIA-ZMIAN-PLIKOW.md
