@@ -32,6 +32,10 @@
   },
   "tools": [
     {
+      "name": "isap_diagnoza",
+      "description": "ELI: diagnoza obu hostów (api.sejm.gov.pl, eli.gov.pl) — DNS, TLS, HTTP i rozpoznanie odmowy zapory F5"
+    },
+    {
       "name": "isap_lookup",
       "description": "ISAP/ELI: akty w Dz.U. i M.P. po tytule"
     },

@@ -352,3 +352,16 @@ Prezydent Rzeczypospolitej Polskiej: K. Nawrocki`;
   assert.deepStrictEqual(kluczeJednostek(art, "16").map((j) => j.klucz), ["16 ust. 1", "16 ust. 1 pkt 1", "16 ust. 1 pkt 1 lit. a", "16 ust. 1 pkt 1 lit. b", "16 ust. 1 pkt 2", "16 ust. 2"]);
   assert.deepStrictEqual(kluczeJednostek(art, "16", [["ust", "1"], ["pkt", "1"]]).map((j) => j.klucz), ["16 ust. 1 pkt 1 lit. a", "16 ust. 1 pkt 1 lit. b"]);
   console.log("OK: spis aktu — tytuł księgi, zakresy artykułów z indeksem górnym, uchylony tytuł, klucze jednostek"); }
+
+{ const { rodzajOdpowiedziEli, wniosekDiagnozyEli } = await import("./isap-eli-mcp-server.js");
+  assert.strictEqual(rodzajOdpowiedziEli(200, "application/json", "{}"), "DANE");
+  assert.strictEqual(rodzajOdpowiedziEli(200, "text/html", "<html><title>Request Rejected</title>The requested URL was rejected. Your support ID is: 123</html>"), "ODMOWA_F5", "F5 z HTTP 200 (zgł. #180)");
+  assert.strictEqual(rodzajOdpowiedziEli(404, "application/json", "{}"), "BRAK_AKTU");
+  assert.strictEqual(rodzajOdpowiedziEli(503, "text/html", "<html>Service Unavailable</html>"), "BLAD_SERWERA");
+  const dane = { dns: { ok: true }, tls_443: { ok: true }, http: { rodzaj: "DANE" } };
+  const f5 = { dns: { ok: true }, tls_443: { ok: true }, http: { rodzaj: "ODMOWA_F5" } };
+  assert.match(wniosekDiagnozyEli(f5, dane), /eli\.gov\.pl zwraca dane.*zrodlo_zastepcze.*twarde odrzucenie/su);
+  assert.match(wniosekDiagnozyEli(dane, dane), /kanał działa/u);
+  assert.match(wniosekDiagnozyEli(f5, f5), /Oba hosty odmawiają/u);
+  assert.match(wniosekDiagnozyEli({ dns: { ok: false } }, { dns: { ok: false } }), /DNS/u);
+  console.log("OK: isap_diagnoza — rozpoznanie odmowy F5 i wniosek z obu hostów (zgł. #180 pkt 3)"); }

@@ -41,6 +41,9 @@ import { z } from "zod";
 import { realpathSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { createHash } from "node:crypto";
+import dnsP from "node:dns/promises";
+import net from "node:net";
+import tls from "node:tls";
 import { sygnal, owinSerwer, budzetWyczerpany, pozostalyBudzet } from "../wspolne/budzet.mjs";
 import {
   articleFootnotes, articleWording, documentBodySize, documentWords, extractPageFootnotes, joinLineItems, normalizeArticleId,
@@ -1390,6 +1393,69 @@ async function tekstAktu({ eli, artykul, szukaj, offset, wersja, na_dzien, histo
   }
 }
 const tekstOdp = (w) => ({ content: [{ type: "text", text: JSON.stringify(w, null, 2) }] });
+
+// ── isap_diagnoza (zgł. #180 pkt 3): oba hosty ELI etap po etapie i rodzaj odpowiedzi ──
+/** Rodzaj odpowiedzi API ELI: dane, odmowa zapory F5, inna strona ochrony, brak aktu, błąd. */
+export function rodzajOdpowiedziEli(status, typ, tresc) {
+  if (status >= 200 && status < 300 && /json/i.test(typ ?? "")) return "DANE";
+  if (/The requested URL was rejected|Request Rejected|support ID/i.test(tresc ?? "")) return "ODMOWA_F5";
+  if (/captcha|challenge|cf-|just a moment|verify you are human|bot protection/i.test(tresc ?? "")) return "STRONA_OCHRONY";
+  if (status === 404) return "BRAK_AKTU";
+  if (status === 403 || status === 429) return "ODMOWA_HTTP";
+  if (status >= 500) return "BLAD_SERWERA";
+  return /html/i.test(typ ?? "") ? "HTML_ZAMIAST_DANYCH" : "INNE";
+}
+
+const zLimitem = (p, ms) => Promise.race([p, new Promise((_, nie) => setTimeout(() => nie(Object.assign(new Error("limit czasu"), { code: "ETIMEDOUT" })), ms))]);
+
+async function etapyHosta(baza, eli, fetchFn = (u, o) => fetch(u, o)) {
+  const host = new URL(baza).hostname;
+  const wynik = { host };
+  try { wynik.dns = { ok: true, adresy: (await zLimitem(dnsP.lookup(host, { all: true }), 8000)).map((a) => a.address) }; }
+  catch (e) { wynik.dns = { ok: false, kod: e.code ?? String(e.message) }; return wynik; }
+  wynik.tls_443 = await new Promise((ok) => {
+    const s = tls.connect({ host, port: 443, servername: host, timeout: 10000 }, () => {
+      const r = { ok: true, protokol: s.getProtocol(), ip: s.remoteAddress, certyfikat_waznosc_do: s.getPeerCertificate()?.valid_to ?? null };
+      s.destroy(); ok(r);
+    });
+    s.on("timeout", () => { s.destroy(); ok({ ok: false, kod: "ETIMEDOUT" }); });
+    s.on("error", (e) => ok({ ok: false, kod: e.code ?? e.message }));
+  });
+  const url = `${baza}/${eli}`;
+  try {
+    const r = await fetchFn(url, { signal: sygnal(20000) });
+    const typ = r.headers?.get?.("content-type") ?? "";
+    const tresc = await r.text();
+    wynik.http = { status: r.status, typ, rodzaj: rodzajOdpowiedziEli(r.status, typ, tresc), url };
+  } catch (e) {
+    wynik.http = { rodzaj: "BLAD_POLACZENIA", kod: e?.cause?.code ?? e?.code ?? null, detail: String(e?.message ?? e), url };
+  }
+  return wynik;
+}
+
+/** Wniosek z obu hostów: kto odmawia i czy narzędzia ELI mają drogę do danych. */
+export function wniosekDiagnozyEli(glowny, zapasowy) {
+  const g = glowny?.http?.rodzaj, z = zapasowy?.http?.rodzaj;
+  if (g === "DANE" && z === "DANE") return "Oba hosty ELI zwracają dane: kanał działa, błąd dotyczył konkretnego zapytania; ponów.";
+  if (g !== "DANE" && z === "DANE") return `api.sejm.gov.pl: ${g ?? "brak odpowiedzi"}; eli.gov.pl zwraca dane — isap_lookup i isap_tekst czytają z eli.gov.pl (pole zrodlo_zastepcze). ${g === "ODMOWA_F5" ? "Odmowa F5 to twarde odrzucenie żądania (blokada adresu IP lub odcisku klienta), nie zadanie do rozwiązania w oknie przeglądarki." : ""}`.trim();
+  if (g === "DANE") return `api.sejm.gov.pl zwraca dane; eli.gov.pl: ${z ?? "brak odpowiedzi"} — kanał główny działa.`;
+  if (!glowny?.dns?.ok && !zapasowy?.dns?.ok) return "Żaden host ELI nie rozwiązuje się w DNS: brak sieci albo DNS po stronie użytkownika.";
+  if (!glowny?.tls_443?.ok && !zapasowy?.tls_443?.ok) return "Oba hosty ELI nieosiągalne na 443: zapora sieci użytkownika, proxy albo brak internetu.";
+  return `Oba hosty odmawiają danych (api.sejm.gov.pl: ${g}, eli.gov.pl: ${z}) — awaria źródła lub blokada adresu IP po stronie publikatora; narzędzia zwrócą jawny błąd, nigdy treść aktu z pamięci.`;
+}
+
+registerTool("isap_diagnoza", {
+  title: "ELI — diagnoza połączenia (api.sejm.gov.pl i eli.gov.pl)",
+  description: "Gdy isap_lookup lub isap_tekst zwracają ERROR albo LAW_SOURCE_VERIFICATION_REQUIRED: sprawdza oba urzędowe hosty ELI (DNS, TLS 443, HTTP z rozpoznaniem odmowy zapory F5) i mówi, czy to blokada IP/odcisku klienta, awaria źródła, czy sieci użytkownika.",
+  inputSchema: { eli: z.string().regex(/^[A-Z]{2}\/\d{4}\/\d+$/).default("DU/1964/93").describe("Akt testowy (domyślnie KC, DU/1964/93)") },
+}, async ({ eli = "DU/1964/93" } = {}) => {
+  try {
+    const [glowny, zapasowy] = await Promise.all([etapyHosta(ELI_BASE_URL, eli), etapyHosta(ELI_ZAPASOWY_URL, eli)]);
+    return { content: [{ type: "text", text: JSON.stringify({ status: "OK", query_type: "diagnoza", source: "sejm-eli", czas: new Date().toISOString(), glowny, zapasowy, wniosek: wniosekDiagnozyEli(glowny, zapasowy) }, null, 2) }] };
+  } catch (e) {
+    return { content: [{ type: "text", text: JSON.stringify({ status: "ERROR", query_type: "diagnoza", source: "sejm-eli", detail: String(e?.message ?? e) }, null, 2) }] };
+  }
+});
 
 // ⛔ POPRAWKA 2026-09-27m: `import.meta.url === \`file://${process.argv[1]}\`` był fałszywy na Windows
 //    (ukośniki, litera dysku) i dla każdej ścieżki ze spacją (URL koduje %20) — serwer się wczytywał,
