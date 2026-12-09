@@ -1,6 +1,6 @@
 ---
 name: dr-14-prawo-ue-miedzynarodowe-prawa-czlowieka
-version: "3.25"
+version: "3.26"
 description: "Prawo UE, międzynarodowe i prawa człowieka: prawo pierwotne i wtórne UE, TSUE, EKPC/ETPC, traktaty, kolizje jurysdykcji i standardy praw człowieka."
 dependencies:
   requires:
@@ -37,7 +37,7 @@ Ta sekcja zmienia wyłącznie wykonanie operacji technicznych. Merytoryka dziedz
 5. **NIGDY** nie podawaj artykułu, terminu, etapu stosowania ani sygnatury wyłącznie z pamięci modelu.
 
 **Źródła tej dziedziny** (dopasowanie nazw i statusy: `shared/MCP-INTEGRACJA.md`):
-- konektory Lex Machina: `eurlex_tsue`, `eurlex_lookup`, `etpcz_szukaj`, `etpcz_pobierz`;
+- konektory Lex Machina: `eurlex_tsue`, `eurlex_lookup`, `eurlex_tekst` (akt; wyrok TSUE po punktach), `etpcz_szukaj`, `etpcz_pobierz`;
 - tylko w aplikacji: `search_case_law` `source=BAZA`, `bases=[RPO]`; prawo innego państwa: `read_national_legislation`.
 
 **Kluczowe daty bezwzględnie weryfikować online:**

@@ -1,5 +1,5 @@
 // ⛔ 2026-09-27j: fixture'y to PRAWDZIWE odpowiedzi Cellar SPARQL z 2026-09-27 (fixtures.json).
-import { normalizujOdpowiedzEURLEX, budujZapytanieSparql, artykulUe, artykulyUe } from "./eurlex-mcp-server.js";
+import { normalizujOdpowiedzEURLEX, budujZapytanieSparql, artykulUe, artykulyUe, punktyOrzeczeniaUe, wybierzPunkty, ORZECZENIE_UE_RE } from "./eurlex-mcp-server.js";
 import assert from "node:assert";
 import { readFileSync } from "node:fs";
 const FX = JSON.parse(readFileSync(new URL("./fixtures.json", import.meta.url))); // 2026-12-08: dawne fixtures/cellar_*.json w jednym pliku (limit plików skilla)
@@ -90,3 +90,21 @@ import { normalizujTsue, sygnaturaNaCelex, celexNaSygnature, zapytanieTsue } fro
   assert.throws(() => zapytanieTsue({ ecli: 'x" } DROP' }), /Niepoprawny ECLI/);
   console.log("OK: TSUE — sygnatura↔CELEX, wyrok + opinia RG, sprawa polska, NOT_FOUND, fraza bez duplikatów, ECLI typowany");
   console.log("\nWSZYSTKIE TESTY eurlex_tsue PRZESZŁY"); }
+
+{ // 2026-12-09: wyrok TSUE po urzędowych punktach. Fixture: prawdziwy tekst Cellar C-131/12, punkty 1-3 i 99-100.
+  const o = punktyOrzeczeniaUe(fx("tsue_tekst_62012CJ0131"));
+  assert.deepStrictEqual(o.punkty.map((p) => p.nr), [1, 2, 3, 99, 100]);
+  assert.match(o.punkty[0].tekst, /^Niniejszy wniosek o wydanie orzeczenia w trybie prejudycjalnym/);
+  assert.match(o.naglowek, /wydaje następujący\nWyrok$/);
+  assert.ok(o.naglowki.some((n) => n.przed_punktem === 100 && n.tekst === "W przedmiocie kosztów"));
+  assert.match(o.sentencja, /^Z powyższych względów Trybunał \(wielka izba\) orzeka, co następuje:/);
+  assert.ok(!o.punkty.at(-1).tekst.includes("orzeka, co następuje"), "sentencja poza punktem 100");
+  assert.ok(!o.punkty.at(-1).tekst.includes("Podpisy") && !o.punkty.at(-1).tekst.includes("Język postępowania"), "bez podpisów i przypisów");
+  const w = wybierzPunkty(o.punkty, { punkty: "2-3,50,99", szukaj: ["koszt"], otoczenie: 0 });
+  assert.deepStrictEqual(w.wyjatki.map((x) => [x.od, x.do, x.luka_przed]), [[2, 3, true], [99, 100, true]]);
+  assert.deepStrictEqual(w.brak_punktow, [50]); assert.strictEqual(w.numeracja_z_lukami, true);
+  assert.deepStrictEqual(w.frazy[0].punkty, [100]);
+  assert.match(wybierzPunkty(o.punkty, { punkty: "x" }).blad, /Błędny zapis punktów/);
+  assert.strictEqual(punktyOrzeczeniaUe("<p>Bez numeracji</p>").punkty.length, 0);
+  assert.ok(ORZECZENIE_UE_RE.test("62012CJ0131") && !ORZECZENIE_UE_RE.test("32016R0679"));
+  console.log("OK: TSUE punkty — numeracja urzędowa, luki, nagłówki sekcji, sentencja osobno, bez przypisów"); }

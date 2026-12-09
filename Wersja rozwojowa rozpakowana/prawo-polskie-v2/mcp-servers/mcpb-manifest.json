@@ -176,6 +176,10 @@
       "description": "SAOS: późniejsze cytowania i sygnały odstąpienia (pełne treści, kierunek, to samo zdanie)"
     },
     {
+      "name": "saos_pobierz",
+      "description": "SAOS: treść orzeczenia po id z osobnym uzasadnieniem (REASONS) w jednym odczycie; sekcje i wybór akapitów"
+    },
+    {
       "name": "saos_przepis",
       "description": "SAOS: orzeczenia powołujące przepis (art. N aktu, z §/ust./pkt), sprawdzone w pełnym tekście"
     },

@@ -921,6 +921,65 @@ function zawezDoJednostki(result, sciezka, baza) {
 }
 const nazwaSciezki = (sciezka) => sciezka.map(([t, n]) => POZIOMY.find((p) => p.typ === t).nazwa(n)).join(" ");
 
+// ── Spis aktu i klucze jednostek (wzór Leksio get_document_outline; 2026-12-09) ─────────────────────────────
+// Klucz jednostki to wartość, którą wprost przyjmuje `artykul` („16 ust. 1 pkt 4”, „479^45”), więc spis prowadzi
+// do odczytu bez zgadywania numeracji. Nagłówki z t.j.: KSIĘGA/CZĘŚĆ/TYTUŁ/DZIAŁ/Rozdział/Oddział w osobnym wierszu.
+const POZIOMY_AKTU = ["KSIĘGA", "CZĘŚĆ", "TYTUŁ", "DZIAŁ", "ROZDZIAŁ", "ODDZIAŁ"];
+const NUMER_NAGLOWKA = "[IVXLCDM]+[a-z]*|\\d+[a-z]*|PIERWSZA|DRUGA|TRZECIA|CZWARTA|PIĄTA|SZÓSTA|SIÓDMA|ÓSMA|DZIEWIĄTA|DZIESIĄTA|OGÓLNA|SZCZEGÓLNA|WOJSKOWA|SZCZEGÓŁOWA";
+const NAGLOWEK_AKTU = new RegExp(`^(KSIĘGA|CZĘŚĆ|TYTUŁ|DZIAŁ|Rozdział|ROZDZIAŁ|Oddział|ODDZIAŁ)\\s+(${NUMER_NAGLOWKA})(?:\\s+([A-ZĄĆĘŁŃÓŚŹŻ(„].*))?$`, "u");
+const ARTYKUL_WIERSZ = /^Art\.\s*(\d+)([a-z]*)(?:\s*\[\s*(\d+[a-z]*)\s*\])?\s*\./u;
+
+/** Tekst t.j. → { naglowki: [{poziom, oznaczenie, tytul, od_art, do_art}], artykulow, pierwszy, ostatni }. */
+export function spisAktu(tekst) {
+  const naglowki = [], artykuly = [];
+  let ostatniNr = -1, czekaNaTytul = null;
+  for (const w of String(tekst ?? "").split("\n").map((x) => x.trim())) {
+    const a = ARTYKUL_WIERSZ.exec(w);
+    if (a) {
+      // Numeracja artykułów nie maleje; niższy numer dalej w tekście (cytat, odnośnik) to nie nowy artykuł.
+      if (Number(a[1]) >= ostatniNr) { ostatniNr = Number(a[1]); artykuly.push(`${a[1]}${a[2]}${a[3] ? `^${a[3]}` : ""}`); }
+      czekaNaTytul = null;
+      continue;
+    }
+    const n = NAGLOWEK_AKTU.exec(w);
+    // „KSIĘGA PIERWSZA” + „CZĘŚĆ OGÓLNA” w następnym wierszu (KC): to tytuł księgi, nie osobna część.
+    const tytulKsiegi = n && czekaNaTytul?.poziom === 0 && n[1] === "CZĘŚĆ" && !/^[IVXLCDM\d]/u.test(n[2]);
+    if (n && !tytulKsiegi) {
+      const nowy = { poziom: POZIOMY_AKTU.indexOf(n[1].toUpperCase()), oznaczenie: `${n[1]} ${n[2]}`, tytul: n[3] ?? "", start: artykuly.length };
+      naglowki.push(nowy);
+      czekaNaTytul = n[3] ? null : nowy;
+    } else if (czekaNaTytul && w) {
+      czekaNaTytul.tytul = `${czekaNaTytul.tytul} ${w}`.trim();
+      if (czekaNaTytul.tytul.length > 150) czekaNaTytul = null;
+    }
+  }
+  return {
+    naglowki: naglowki.map((h, i) => {
+      const nast = naglowki.slice(i + 1).find((x) => x.poziom <= h.poziom);
+      const koniec = (nast ? nast.start : artykuly.length) - 1;
+      return { poziom: POZIOMY_AKTU[h.poziom].toLowerCase(), oznaczenie: h.oznaczenie, tytul: h.tytul.replace(/\s+\d+\s*\)$/u, "").trim() || null,
+        ...(koniec >= h.start ? { od_art: artykuly[h.start], do_art: artykuly[koniec] } : { bez_artykulow: true }) };
+    }),
+    artykulow: artykuly.length, pierwszy: artykuly[0] ?? null, ostatni: artykuly.at(-1) ?? null,
+  };
+}
+
+/** Klucze jednostek artykułu (§/ust./pkt/lit.) z początkiem tekstu: każdy klucz przyjmuje `artykul`. */
+export function kluczeJednostek(tresc, artykul, prefiks = []) {
+  const wynik = [];
+  const odwiedz = (wezel, sciezka) => {
+    for (const d of wezel.dzieci) {
+      const s = [...sciezka, [d.typ, d.nr]];
+      if (wynik.length < 400) wynik.push({ klucz: `${artykul} ${nazwaSciezki(s)}`, poczatek: d.wiersze.join(" ").replace(/\s+/gu, " ").slice(0, 120) });
+      odwiedz(d, s);
+    }
+  };
+  let wezel = drzewoArtykulu(tresc);
+  for (const [typ, nr] of prefiks) { wezel = wezel.dzieci.find((d) => d.typ === typ && d.nr === nr); if (!wezel) return []; }
+  odwiedz(wezel, prefiks);
+  return wynik;
+}
+
 // Nowele ogłoszone po t.j. (do dnia z pytania) czytane wprost: czy zmieniają artykuł, od kiedy i jak.
 // Pomiar 2026-12-08 (CIT, 11 nowel po t.j.): PDF 0,4–5 s, parsowanie do 0,8 s, ale pojedyncza nowela do 17 s;
 // dawniej Promise.all czekał na najwolniejszą i przekraczał budżet 50 s. Teraz każda ma termin w ramach
@@ -1097,6 +1156,8 @@ registerTool("isap_tekst", {
     historia_strona: z.number().int().min(1).max(100).optional().describe("Kolejna ósemka starszych nowel (dalej_strona z wyniku)"),
     artykuly: z.array(z.string().min(1).max(40)).min(1).max(8).optional()
       .describe("Zamiast `artykul`: do 8 przepisów jednego aktu naraz (np. ['16 ust. 1 pkt 4', '16g ust. 13', '15 ust. 1']); każdy z własnym statusem"),
+    spis: z.boolean().optional()
+      .describe("Spis aktu: działy/rozdziały z zakresem artykułów (od_art, do_art); z `artykul` — klucze jednostek artykułu (§/ust./pkt/lit.) do odczytu"),
   },
 }, async (args) => (args.artykuly?.length ? tekstWielu(args) : tekstAktu(args)));
 
@@ -1123,7 +1184,7 @@ async function tekstWielu({ artykuly, artykul, szukaj, offset, ...reszta }) {
     uwaga: "Status partii to zbiorczy stan odpowiedzi; rozstrzyga status, uwaga i confidence każdego przepisu." });
 }
 
-async function tekstAktu({ eli, artykul, szukaj, offset, wersja, na_dzien, historia, historia_strona }) {
+async function tekstAktu({ eli, artykul, szukaj, offset, wersja, na_dzien, historia, historia_strona, spis }) {
   const powolanie = artykul ? parsujPowolanie(artykul) : null;
   if (powolanie) artykul = powolanie.artykul;
   const sciezka = powolanie?.sciezka ?? [];
@@ -1293,11 +1354,20 @@ async function tekstAktu({ eli, artykul, szukaj, offset, wersja, na_dzien, histo
         ? { status: "OUT_OF_SCOPE", ...baza, result, powod: `Fraza „${szukaj}” nie występuje w odczytanym tekście, ale strony ${pdf.strony_bez_tekstu.join(", ")} nie mają warstwy tekstowej — sprawdź PDF.` }
         : { status: "NOT_FOUND", ...baza, result, uwaga: `Fraza „${szukaj}” nie występuje w tekście.` });
       result.fragmenty = fr;
+    } else if (spis) {
+      result.spis = spisAktu(obw.zalacznik);
+      uw.push(`Spis z odczytanego t.j.: ${result.spis.naglowki.length} jednostek systematyzacyjnych, ${result.spis.artykulow} artykułów. ` +
+        "od_art/do_art to klucze dla `artykul`; spis z PDF jest pomocniczy — przy wątpliwości (np. artykuł poza zakresem) sprawdź treść.");
+      if (!result.spis.artykulow) pewnosc = "partial";
     } else {
       const o = offset ?? 0; result.tresc = obw.zalacznik.slice(o, o + 20000);
       result.tresc_offset = o; result.tresc_dlugosc = obw.zalacznik.length;
     }
     if (artykul && sciezka.length) { const brak = zawezDoJednostki(result, sciezka, baza); if (brak) return tekstOdp(brakJednostki(brak, noweleCtx, sciezka)); }
+    if (spis && artykul && result.tresc) {
+      result.jednostki = kluczeJednostek(result.tresc, result.artykul ?? normalizujNumerArt(artykul), sciezka);
+      if (result.jednostki.length >= 400) uw.push("Lista jednostek ucięta do 400 kluczy: zawęź `artykul` do ustępu.");
+    }
     if (artykul && result.tresc) {
       const ods = odeslania(result.tresc, obw, result.artykul, sciezka, na_dzien ?? dzisWarszawa());
       if (ods.pominiete.length) result.odeslania_pominiete = ods.pominiete;
