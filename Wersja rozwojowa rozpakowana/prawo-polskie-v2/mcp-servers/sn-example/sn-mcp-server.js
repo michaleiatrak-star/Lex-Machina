@@ -22,7 +22,7 @@ import { z } from "zod";
 import { readFileSync, realpathSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { sygnal, owinSerwer } from "../wspolne/budzet.mjs";
-import { schematWyboru, zastosujWybor, sekcjeOrzeczenia, UWAGA_WYBORU } from "../wspolne/wybor-tekstu.mjs";
+import { schematWyboru, zastosujWybor, sekcjeOrzeczenia, sekcjeZRolami, zakresRozstrzygniecia, UWAGA_WYBORU } from "../wspolne/wybor-tekstu.mjs";
 import {
   autoWlaczone,
   rozwiazAutomatycznie,
@@ -441,7 +441,8 @@ server.registerTool("sn_szukaj", {
 server.registerTool("sn_pobierz", {
   title: "Pobierz orzeczenie Sądu Najwyższego (po karcie)",
   description: "Pełny tekst orzeczenia SN po karcie (link …?orzeczenie=ID albo samo ID); porcjami po 20 000 znaków (offset). " +
-    "Wybór: sekcja (sentencja/uzasadnienie/zdanie_odrebne), akapity '12-20', szukaj [frazy] z sąsiednimi akapitami. " +
+    "Wybór: sekcja (sentencja/uzasadnienie/zdanie_odrebne albo uzasadnienie według autora: wlasne_rozwazania, relacja_innej_instancji, argumenty_stron, bez_granicy), " +
+    "akapity '12-20', szukaj [frazy] z sąsiednimi akapitami. Wynik ma zakres_rozstrzygniecia (sentencja i jawne granice rozpoznania). " +
     "Link blob: albo stary PDF /sites/orzecznictwo/ nie jest źródłem — narzędzie poprosi o sygnaturę lub kartę.",
   inputSchema: {
     karta: z.string().min(6).max(300).describe("https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=ID albo ID"),
@@ -465,7 +466,9 @@ server.registerTool("sn_pobierz", {
     if (!raw) return odp({ status: "NOT_FOUND", ...baza, id_karty: id, url_karty: urlKarty(id), uwaga: `sn.pl nie zwrócił tekstu dla karty ${id}.` });
     const calosc = tekst(Buffer.from(raw.replace(/\s+/g, ""), "base64").toString("utf8"));
     const sygnatura = /Sygn\.?\s*akt:?\s*([IVXL]{1,5}\s+[A-Z]{2,6}\s+\d{1,6}\/\d{2,4})/u.exec(calosc)?.[1] ?? null;
-    const w = zastosujWybor(calosc, sekcjeOrzeczenia(calosc), wyb);
+    const sekcje = sekcjeZRolami(sekcjeOrzeczenia(calosc), "Sąd Najwyższy");
+    const zakres_rozstrzygniecia = zakresRozstrzygniecia(sekcje.sentencja, sekcje.uzasadnienie, "Sąd Najwyższy");
+    const w = zastosujWybor(calosc, sekcje, wyb);
     if (w?.brak_sekcji) {
       return odp({ status: "NOT_FOUND", ...baza, id_karty: id, url_karty: urlKarty(id),
         sygnatura: sygnatura ? normalizujSygnature(sygnatura) : null,
@@ -474,7 +477,7 @@ server.registerTool("sn_pobierz", {
     if (w?.wybor) {
       return odp({ status: "FOUND", ...baza, confidence: "deterministic",
         result: { sygnatura: sygnatura ? normalizujSygnature(sygnatura) : null, id_karty: id, url_karty: urlKarty(id),
-          url_zrodlowy: urlKarty(id), sekcja: w.sekcja, ...w.wybor },
+          url_zrodlowy: urlKarty(id), sekcja: w.sekcja, ...w.wybor, zakres_rozstrzygniecia },
         uwaga: `${UWAGA_WYBORU} ${NOTA}`, retrieved_at: new Date().toISOString() });
     }
     const zrodlo = w?.tekst ?? calosc;
@@ -485,6 +488,7 @@ server.registerTool("sn_pobierz", {
         id_karty: id, url_karty: urlKarty(id), url_zrodlowy: urlKarty(id),
         ...(w ? { sekcja: w.sekcja } : {}),
         tresc: czesc, tresc_offset: offset, tresc_dlugosc: zrodlo.length, tresc_kompletna: offset + czesc.length >= zrodlo.length,
+        ...(offset === 0 ? { zakres_rozstrzygniecia } : {}),
       },
       uwaga: NOTA, retrieved_at: new Date().toISOString() });
   } catch (e) { return odp(blad(e)); }

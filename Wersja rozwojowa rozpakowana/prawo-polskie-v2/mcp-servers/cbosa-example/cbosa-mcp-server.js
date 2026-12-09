@@ -28,7 +28,7 @@ import { z } from "zod";
 import { realpathSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { sygnal, owinSerwer, budzetWyczerpany, pozostalyBudzet, opisBleduSieci, przyczynaSieci } from "../wspolne/budzet.mjs";
-import { schematWyboru, zastosujWybor, oddzielZdanieOdrebne, UWAGA_WYBORU } from "../wspolne/wybor-tekstu.mjs";
+import { schematWyboru, zastosujWybor, oddzielZdanieOdrebne, sekcjeZRolami, zakresRozstrzygniecia, UWAGA_WYBORU } from "../wspolne/wybor-tekstu.mjs";
 import { promises as dnsP } from "node:dns";
 import net from "node:net";
 import tls from "node:tls";
@@ -409,12 +409,14 @@ server.registerTool("cbosa_szukaj", {
 server.registerTool("cbosa_pobierz", {
   title: "CBOSA — dokument po doc_id (fail-closed)",
   description: "Sygnatura, sąd, data, sentencja, uzasadnienie. Niekompletny dokument = ERROR/OUT_OF_SCOPE. " +
-    "Wybór: sekcja (sentencja/uzasadnienie), akapity '12-20', szukaj [frazy] z sąsiednimi akapitami.",
+    "Wybór: sekcja (sentencja/uzasadnienie albo uzasadnienie według autora: wlasne_rozwazania, relacja_innej_instancji, argumenty_stron, bez_granicy), " +
+    "akapity '12-20', szukaj [frazy] z sąsiednimi akapitami. Wynik ma zakres_rozstrzygniecia (sentencja i jawne granice rozpoznania).",
   inputSchema: { doc_id: z.string().regex(DOC_ID_RE).describe("10 znaków, np. 099620132A"), ...schematWyboru(z) },
 }, async ({ doc_id, ...wyb }) => {
   try {
     const d = parsujDokument(await new Sesja().zadanie(`${BASE}/doc/${doc_id.toUpperCase()}`), doc_id);
-    const sekcje = { sentencja: d.operative_part, ...oddzielZdanieOdrebne(d.reasoning) };
+    const sekcje = sekcjeZRolami({ sentencja: d.operative_part, ...oddzielZdanieOdrebne(d.reasoning) }, d.court);
+    const zakres_rozstrzygniecia = zakresRozstrzygniecia(d.operative_part, sekcje.uzasadnienie, d.court);
     const calosc = [d.operative_part, d.reasoning].filter(Boolean).join("\n");
     const w = zastosujWybor(calosc, sekcje, wyb);
     const meta = { identyfikator: d.case_number, sad: d.court, data_wyroku: d.judgment_date, url_zrodlowy: d.url,
@@ -426,13 +428,13 @@ server.registerTool("cbosa_pobierz", {
     }
     if (w) {
       return tekst({ status: "FOUND", query_type: "orzeczenie", source: "cbosa", snapshot: "🟨", awans: false, confidence: "snapshot",
-        result: { ...meta, sekcja: w.sekcja, ...(w.wybor ?? { tresc: w.tekst }) },
+        result: { ...meta, sekcja: w.sekcja, ...(w.wybor ?? { tresc: w.tekst }), zakres_rozstrzygniecia },
         uwaga: `${w.wybor ? UWAGA_WYBORU + " " : ""}${SNAP}` });
     }
     return tekst({ status: "FOUND", query_type: "orzeczenie", source: "cbosa", snapshot: "🟨", awans: false, confidence: "snapshot",
       result: { identyfikator: d.case_number, sad: d.court, data_wyroku: d.judgment_date, url_zrodlowy: d.url,
         ...(d.finality ? { prawomocnosc: `${d.finality} (wg CBOSA)` } : {}),
-        sentencja: d.operative_part, uzasadnienie: d.reasoning, uzasadnienie_dostepne: d.reasoning_available },
+        sentencja: d.operative_part, uzasadnienie: d.reasoning, uzasadnienie_dostepne: d.reasoning_available, zakres_rozstrzygniecia },
       uwaga: d.brak_metadanych ? `Karta bez pól: ${d.brak_metadanych.join(", ")} (inny układ karty) — treść odczytana. ${SNAP}` : SNAP });
   } catch (e) {
     // Dokument odczytany, ale niekompletny/zmieniony układ (fail-closed parsera) = OUT_OF_SCOPE; awaria kanału = ERROR.

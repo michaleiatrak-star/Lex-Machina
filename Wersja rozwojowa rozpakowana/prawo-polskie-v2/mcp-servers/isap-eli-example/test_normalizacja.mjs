@@ -326,3 +326,10 @@ Prezydent Rzeczypospolitej Polskiej: K. Nawrocki`;
   assert.match(jednostkaZArtykulu(ART, [["ust", "3"]]).tresc, /2018 r\. wydatki\.$/, "zawinięty wiersz z liczbą nie jest ustępem");
   assert.strictEqual(jednostkaZArtykulu(ART, [["ust", "4"]]), null);
   console.log("OK: ustęp/punkt/litera z kontekstem rodziców; część wspólna przy punkcie; zawinięcia nie tworzą jednostek"); }
+
+// Historia zmian artykułu: okresy z dat wejścia w życie (wzór Leksio includeHistory, 2026-12-09).
+{ const { okresyHistorii } = await import("./isap-eli-mcp-server.js");
+  assert.deepStrictEqual(okresyHistorii([{ eli: "DU/2024/2", wejscie_w_zycie: "2024-01-01" }, { eli: "DU/2022/1", wejscie_w_zycie: "2022-05-01" }, { eli: "DU/2026/3", wejscie_w_zycie: null }]),
+    [{ od: "2022-05-01", do_wylacznie: "2024-01-01", eli: "DU/2022/1" }, { od: "2024-01-01", do_wylacznie: null, eli: "DU/2024/2" }], "zmiana bez daty poza okresami");
+  assert.deepStrictEqual(okresyHistorii([{ eli: "A", wejscie_w_zycie: "2025-01-01" }, { eli: "B", wejscie_w_zycie: "2025-01-01" }]).map((o) => o.do_wylacznie), [null, null], "dwie nowele tego samego dnia");
+  console.log("OK: okresy historii zmian artykułu"); }
