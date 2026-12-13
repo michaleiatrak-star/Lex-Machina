@@ -344,19 +344,23 @@ HARMONOGRAM DOSTĘPU (etapowe):
   2025: ≥ 78 pkt
   2026: ≥ 70 pkt
 
-KWOTY od 01.03.2025 r. (renta socjalna = 1 878,91 zł):
-  70–74 pkt (40% renty)  →  752 zł/mies.
-  75–79 pkt (60% renty)  → 1 127 zł/mies.
-  80–84 pkt (80% renty)  → 1 503 zł/mies.
-  85–89 pkt (120% renty) → 2 255 zł/mies.
-  90–94 pkt (180% renty) → 3 382 zł/mies.
-  95–100 pkt (220% renty)→ 4 134 zł/mies.
+KWOTY od 01.03.2026 r. (renta socjalna = 1 978,49 zł; kwotę bazową sprawdź w komunikacie ZUS):
+  70–74 pkt (40% renty)  →  792 zł/mies.
+  75–79 pkt (60% renty)  → 1 188 zł/mies.
+  80–84 pkt (80% renty)  → 1 583 zł/mies.
+  85–89 pkt (120% renty) → 2 375 zł/mies.
+  90–94 pkt (180% renty) → 3 562 zł/mies.
+  95–100 pkt (220% renty)→ 4 353 zł/mies.
+  Zaokrąglenie do pełnych złotych W GÓRĘ — art. 4 ust. 2 ustawy o świadczeniu wspierającym
+  (t.j. Dz.U. 2026 poz. 873).
 
 Organ przyznający: ZUS (wniosek WYŁĄCZNIE elektronicznie — PUE ZUS)
 Organ ustalający punkty: WZON (Wojewódzki Zespół ds. Orzekania o NP)
   → wniosek do WZON: papierowy lub elektroniczny + kwestionariusz samooceny
   → decyzja WZON: do 3 miesięcy; ważna na okres orzeczenia, max 7 lat
-  → odwołanie od decyzji WZON: do WSA (nie do sądu powszechnego!)
+  → odwołanie od decyzji WZON: do sądu pracy i ubezpieczeń społecznych, NIE do WSA
+    (art. 6c ust. 8 ustawy o rehabilitacji, t.j. Dz.U. 2026 poz. 884); wnosi się do WZON
+    w terminie miesiąca od doręczenia (art. 477^9 § 1 KPC)
 
 web_search: "świadczenie wspierające kwoty 2025 2026 aktualne tabela"
 ```
