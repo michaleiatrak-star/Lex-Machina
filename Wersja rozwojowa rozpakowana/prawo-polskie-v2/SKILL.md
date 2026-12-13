@@ -1,6 +1,6 @@
 ---
 name: prawo-polskie-v2
-version: "6.151"
+version: "6.152"
 type: domain-router
 status: production
 compatibility: "live_web_lookup, cross_skill_file_read"
@@ -10,7 +10,8 @@ dependencies:
     - shared
   # 2026-09-27e: jawna zależność (każdy skill systemu korzysta z `shared`); pole czytane przy imporcie z marketplace
 changelog: |
-  Wersja bieżąca: 6.151 (2026-12-09): isap_diagnoza: oba hosty ELI (api.sejm.gov.pl, eli.gov.pl) - DNS, TLS, HTTP i rozpoznanie odmowy zapory F5; wniosek: blokada IP/odcisku klienta, awaria zrodla albo siec uzytkownika (#180 pkt 3)
+  Wersja bieżąca: 6.152 (2026-12-13): świadczenie wspierające: odwołanie od decyzji WZON do sądu pracy i ubezpieczeń społecznych (art. 6c ust. 8 u.r.z.s., art. 477^9 KPC), nie SKO/WSA; kwoty zaokrąglane w górę (art. 4 ust. 2 u.ś.w.: 40% = 792 zł) (ELI 2026-12-13)
+  6.151 (2026-12-09): isap_diagnoza: oba hosty ELI (api.sejm.gov.pl, eli.gov.pl) - DNS, TLS, HTTP i rozpoznanie odmowy zapory F5; wniosek: blokada IP/odcisku klienta, awaria zrodla albo siec uzytkownika (#180 pkt 3)
   6.150 (2026-12-09): eurlex_tekst: wyrok TSUE po urzedowych punktach i sentencja; saos_pobierz: wyrok z osobnym uzasadnieniem; isap_tekst spis: dzialy z zakresem artykulow i klucze jednostek (wzor Leksio)
   6.149 (2026-12-09): sn_pobierz, cbosa_pobierz: uzasadnienie wedlug autora (wlasne_rozwazania, relacja_innej_instancji, argumenty_stron, bez_granicy) i zakres_rozstrzygniecia; isap_tekst historia zmian przepisu z okresami (wzor Leksio)
   6.148 (2026-12-08): konektory zus, knf, uokik we wtyczce (wzor aplikacji): interpretacje ZUS z BIP (skan jako obrazy stron), KNF/UKNF w pelnym zakresie dat, rejestr klauzul UOKiK z eksportu CSV; przypisanie do dr-02/04/06/15 i analizator-umow-v1
@@ -23,7 +24,6 @@ changelog: |
   6.141 (2026-12-08): isap_tekst: ustep/punkt/litera (np. 16 ust. 1 pkt 11) z kontekstem rodzicow, wzor Leksio unitPath
   6.140 (2026-12-08): isap_tekst: brzmienie i wejscie w zycie przepisu z ogloszonej noweli po t.j. (przepis koncowy z wyjatkami), wzor Leksio; jawne 'zadna nowela nie zmienia art.'
   6.139 (2026-12-08): #180: zrodlo_zastepcze przy eli.gov.pl, komunikat blokady bez obietnicy okna poza aplikacja, na_dzien: nowele ogloszone do dnia (data calej ustawy tylko oznaczona), AMBIGUOUS zamiast falszywego NOT_FOUND
-  6.138 (2026-12-08): ELI: zapasowy host eli.gov.pl/api przy odmowie zapory api.sejm.gov.pl (isap_lookup, isap_tekst, eli_art_extract.py)
 ---
 
 > **Universal runtime:** przed wykonaniem zastosuj kanoniczny `shared/UNIVERSAL-RUNTIME-ADAPTER.md` z osobnego skilla `shared`. Lokalna sekcja adaptera poniżej jedynie go doprecyzowuje.

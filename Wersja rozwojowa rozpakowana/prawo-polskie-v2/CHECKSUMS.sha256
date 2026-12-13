@@ -1,7 +1,7 @@
 402911049ba5f6ae1f1f27fa4a1f5af0fef70752cb02527ebdce251d0d4ef813  ./JURYSDYKCJA.md
 f1cdf3365cc65a0884824ee41adb40058b6541d2073a03b2d7b6978e1d62d5f9  ./PORTABILITY-MANIFEST.md
 0b589a5fe692d0974d7ee62b1f31dcd875642f6cae25c482a5cb07d53a6ff109  ./ROUTING-MAP.md
-af377b7ffd7f15e2f50e541e1570a4106597026577fc33ccfc178e067fd8f5f5  ./SKILL.md
+49c5b3e7a89a5846c918cee0601ed3103a8779dc0de7f049c07c1cc4a65a27cf  ./SKILL.md
 9534a6fc6d1ced5da09bf3de3cd8763e08a0cbe70a3b41813ce56de9f74c9015  ./agents/openai.yaml
 51a6923974188748638a424aa59b42b6afad2d910f910a1d43bb13ee10f3ce26  ./assets/icon.svg
 c07fe8367fe79ca5c5e2b5338523373f221a16a7a6f88eea95cda4bd7a825653  ./krajowe/analiza-sadowa-v6/references/koszty-terminy.md
@@ -89,8 +89,8 @@ d4cd5b5fe00812618849b3cd858b2e8aa455951bdef56e15fb42d49db97b07c6  ./krajowe/shar
 60449f1bcadc7ea795133e70cb6ead6773ff7f2cdf2a5f71fa536d2098029f22  ./krajowe/shared/definicje/DEF-PODMIOTY-WLASNOSC.md
 4c2a6bcf14cee21906d72ec9918bd7d75d92bf2fbf1b9b432bc64f2ad099d951  ./krajowe/shared/definicje/DEF-PRACA.md
 a9655cdbada4657e2d363aa69da361a9ba318acca82d87cfda4e7954be46b2b7  ./krajowe/shared/definicje/DEF-PROCEDURA.md
-957ef1c69b1f912d20fbf9a93790fcaeb1465d7bd78994168e9be611a544b25a  ./krajowe/shared/mod-niepelnosprawnosc-intelektualna-gluchota.md
-4e1c0567a958c53d684abf3dda63256f94d553b612f8fc7c079ff56a1bcad863  ./krajowe/shared/mod-niewidomy-prawa-prawne.md
+bfcd29ae5a20d47930a1e2dd79e6d7ffea4e84eda5096cc4b1d3f3ce4077ac8b  ./krajowe/shared/mod-niepelnosprawnosc-intelektualna-gluchota.md
+e9e6d93165b7dd65d0a94fd5963fa38425fbdee6b7967367d7c2642c87b1e324  ./krajowe/shared/mod-niewidomy-prawa-prawne.md
 b17df9e7292035902beb6b41647f62a4d62f72b3c07238234090ed470ebd7fc4  ./krajowe/shared/mod-osoba-niewidoma-prawa-sad.md
 7bccd543758d4ea1a01cfceecf878a4f692a33ff57062098f62cac5ca8b2d4f7  ./krajowe/shared/mod-prawa-obywatelskie-srodki-karne.md
 86cac69c708b001d82ff2af76d8f4d42575e3b376c08d4652acdde31627df018  ./krajowe/shared/oplaty/01-KSCU-cywilne-rodzinne-pracownicze.md
@@ -192,5 +192,5 @@ fd4f72fb54f4b3d6570485da18b042031a768e1253951062c4c92da6768da3a7  ./mcp-servers/
 fef217b023ac5a1dc69aa8ef2a92aae46fd18748c9c3c313ce14a80d1c8a8992  ./mcp-servers/wspolne/test_wybor.mjs
 169e6c16447a1a26ba05987ce900b9fe196663ad608188b37ec22615d74de020  ./mcp-servers/wspolne/wybor-tekstu.mjs
 7e3d6c1b6276af819972fc937925e31858f9cc928adbdc891b23dfa3ea622061  ./mcp-servers/zbuduj_pakiet.py
-1cf356ee5599e25ab324207b61a5e973af1021cd3eaab710278e58cc89b92ff4  ./references/CHANGELOG.md
+f9ba6cd6116a56576f323b1bc79a25b67e2d44421b9f4f5d87f2cb1df8c469f7  ./references/CHANGELOG.md
 68b8052c1361e3a07733ee1fd2ad97e9169620b287e603c50b217ba4ffb57c48  ./references/HISTORIA-ZMIAN-PLIKOW.md

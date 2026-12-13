@@ -3,6 +3,7 @@
 **Akt:** SUS (ustawa o systemie ubezpieczeń społecznych) — t.j. Dz.U. 2026 poz. 1474 (stan 2026-10-04; zm. 2025/1413 od 2026-11-01 — art. 45, 50; 2026/507 [OD 2028-11-01: 2026/507] — art. 36b, 43).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Korekta 2026-12-13:** droga odwołania od decyzji WZON (sąd pracy i ubezpieczeń społecznych, nie SKO/WSA) i kwoty zaokrąglone w górę — sprawdzone w t.j. z ELI: Dz.U. 2026 poz. 873 (art. 4 ust. 2, art. 30), poz. 884 (art. 6c ust. 8), poz. 468 (art. 477^9 KPC).
 
 **Status:** moduł klasy kancelaryjnej — poziom DR-03
 **Źródło weryfikacji:** Ustawa o świadczeniu wspierającym — Dz.U. 2023 poz. 1429 | Ustawa o rehabilitacji — Dz.U. 2026 poz. 884 t.j. ze zm.
@@ -52,7 +53,7 @@ OD 01.01.2026: świadczenie wspierające przysługuje WSZYSTKIM z decyzją WZON
 □ Jakie inne świadczenia pobiera? → sprawdź możliwość łączenia
 □ Czy opiekun pobierał świadczenie pielęgnacyjne / spec. zasiłek? → wyjątek etapowy
 □ Czy decyzja WZON jest w toku odwołania? → wstrzymanie świadczenia
-□ Aktualny stan sprawy: WZON / ZUS / odwołanie do WZON / SKO / WSA?
+□ Aktualny stan sprawy: WZON / ZUS / odwołanie do sądu pracy i ubezpieczeń społecznych (od decyzji WZON albo ZUS)?
 ```
 
 ---
@@ -67,7 +68,9 @@ ETAP 1 — Ustalenie poziomu potrzeby wsparcia (organ: WZON):
      + kwestionariusz samooceny + dokumentacja medyczna
   2. WZON przeprowadza ocenę funkcjonalną (25 najwyższych wyników z 32 czynności)
   3. Decyzja WZON ustalająca poziom potrzeby wsparcia w skali 70–100 pkt
-  4. Odwołanie od decyzji WZON → SKO → WSA (tryb KPA/PPSA)
+  4. Odwołanie od decyzji WZON → sąd pracy i ubezpieczeń społecznych (art. 6c ust. 8 ustawy
+     o rehabilitacji); wnosi się do WZON w terminie miesiąca od doręczenia (art. 477^9 § 1 KPC).
+     NIE SKO ani WSA: decyzja WZON nie podlega kontroli sądów administracyjnych.
 
 ETAP 2 — Przyznanie świadczenia (organ: ZUS):
   1. Wniosek do ZUS (PUE ZUS) na podstawie ostatecznej decyzji WZON
@@ -107,11 +110,18 @@ Poziom potrzeby wsparcia = suma 25 NAJWYŻSZYCH iloczynów spośród 32 czynnoś
 □ Czy ocena odzwierciedla realne ograniczenia funkcjonalne?
 □ Czy dokumentacja medyczna była kompletna przy ocenie?
 
-ODWOŁANIE:
-  → Do WZON w terminie 14 dni od doręczenia decyzji (weryfikuj tryb w ustawie)
-  → Następnie: SKO → WSA → NSA (tryb KPA/PPSA)
-  ⚠️ Spory o punktację narastają w 2026 — weryfikuj aktualną linię WSA:
-  web_search: "WZON punkty odwołanie WSA 2025 2026 orzecznictwo"
+ODWOŁANIE (od decyzji WZON ustalającej poziom potrzeby wsparcia):
+  → Do sądu pracy i ubezpieczeń społecznych — art. 6c ust. 8 ustawy o rehabilitacji
+    (t.j. Dz.U. 2026 poz. 884)
+  → Wnosi się na piśmie do WZON (albo do protokołu) w terminie MIESIĄCA od doręczenia
+    — art. 477^9 § 1 KPC (t.j. Dz.U. 2026 poz. 468); WZON w 30 dni przekazuje akta
+    do sądu albo sam zmienia decyzję, gdy uzna odwołanie za słuszne (art. 477^9 § 2 KPC)
+  → Stroną w sądzie jest WZON (art. 477^11 § 1 KPC); sąd orzeka co do istoty (art. 477^14 § 2 KPC)
+  ⚠️ NIE SKO → WSA: to nie jest droga sądowoadministracyjna
+  ⚠️ Punktacji WZON nie podważysz w odwołaniu od decyzji ZUS: sąd jej nie kontroluje,
+    a odwołanie oparte wyłącznie na zarzutach do decyzji WZON odrzuca
+    (art. 30 ust. 3 i 4 ustawy o świadczeniu wspierającym)
+  web_search: "WZON poziom potrzeby wsparcia odwołanie sąd pracy orzecznictwo 2026"
 ```
 
 ---
@@ -130,17 +140,22 @@ ale nie miał jeszcze nowej kwoty, bo VER poprzedzała 1.03.2026)**
 
 | Punkty WZON | Procent renty socjalnej | Kwota (od 1.03.2026, przeliczona) |
 |---|---|---|
-| 70–74 pkt | 40% | ok. 791 zł/mies. |
-| 75–79 pkt | 60% | ok. 1 187 zł/mies. |
-| 80–84 pkt | 80% | ok. 1 583 zł/mies. |
-| 85–89 pkt | 120% | ok. 2 374 zł/mies. |
-| 90–94 pkt | 180% | ok. 3 561 zł/mies. |
-| 95–100 pkt | 220% | ok. 4 353 zł/mies. |
+| 70–74 pkt | 40% | 792 zł/mies. |
+| 75–79 pkt | 60% | 1 188 zł/mies. |
+| 80–84 pkt | 80% | 1 583 zł/mies. |
+| 85–89 pkt | 120% | 2 375 zł/mies. |
+| 90–94 pkt | 180% | 3 562 zł/mies. |
+| 95–100 pkt | 220% | 4 353 zł/mies. |
+
+**Zaokrąglenie:** kwotę zaokrągla się do pełnych złotych W GÓRĘ — art. 4 ust. 2 ustawy
+o świadczeniu wspierającym (t.j. Dz.U. 2026 poz. 873). Np. 40% × 1 978,49 = 791,40 → 792 zł
+(nie 791 zł). Za niepełny miesiąc: do 10 groszy w górę (art. 26 ust. 6).
+Renta socjalna = 100% najniższej renty z tytułu całkowitej niezdolności do pracy
+(art. 6 ust. 1 ustawy o rencie socjalnej); kwoty bazowej 1 978,49 zł nie ma w ELI
+(ogłasza ją komunikat waloryzacyjny), więc przed powołaniem sprawdź ją w komunikacie ZUS.
 
 ⚠️ Renta socjalna podlega COROCZNEJ waloryzacji od 1 marca — po
 1.03.2027 sprawdź ponownie aktualną kwotę bazową przed przeliczeniem.
-
-> ⚠️ Po waloryzacji 01.03.2026 kwoty wzrosną — weryfikuj aktualne przez web_search.
 
 ---
 
@@ -217,7 +232,7 @@ Złożenie po 3 miesiącach:
 1. Przed złożeniem wniosku do WZON — kompletna dokumentacja medyczna wszystkich schorzeń, w tym współistniejących.
 2. Kwestionariusz samooceny — opisuj REALNE trudności w każdej czynności, nie idealne możliwości.
 3. Po decyzji WZON — złóż wniosek do ZUS w ciągu 3 miesięcy (kluczowy termin na wyrównanie).
-4. Przy zaniżonej punktacji — sprawdź tabelę w decyzji: czy uwzględniono wszystkie 25 najwyższych wyników? Odwołaj się do WZON.
+4. Przy zaniżonej punktacji — sprawdź tabelę w decyzji: czy uwzględniono wszystkie 25 najwyższych wyników? Odwołanie do sądu pracy i ubezpieczeń społecznych, składane w WZON w terminie miesiąca.
 5. 1 punkt różnicy może oznaczać skok progu = kilkaset zł więcej miesięcznie — warto odwoływać.
 
 ### Ryzyka
@@ -225,7 +240,7 @@ Złożenie po 3 miesiącach:
 | Ryzyko | Opis | Działanie zaradcze |
 |---|---|---|
 | Upływ 3 miesięcy bez wniosku do ZUS | Utrata wyrównania wstecznego | Złóż wniosek do ZUS natychmiast po decyzji WZON |
-| Zaniżona punktacja | Niższe świadczenie przez 7 lat | Odwołanie do WZON + kompletna dokumentacja |
+| Zaniżona punktacja | Niższe świadczenie przez 7 lat | Odwołanie do sądu pracy (przez WZON, 1 miesiąc) + kompletna dokumentacja |
 | Pominięte schorzenia | Zaniżony wynik | Uzupełnij dokumentację przed wnioskiem |
 | Zmiana przepisów | Progi punktowe / kwoty / czas świadczenia w trakcie zmian | Weryfikuj aktualny stan ustawy w ELI (RZĄD 1) |
 
@@ -234,7 +249,7 @@ Złożenie po 3 miesiącach:
 ## 11. ORZECZNICTWO
 
 ```
-web_search: "WZON odwołanie punkty świadczenie wspierające WSA 2025 2026"
+web_search: "WZON odwołanie punkty świadczenie wspierające sąd okręgowy ubezpieczeń 2025 2026"
 web_search: "świadczenie wspierające ZUS decyzja odmowna odwołanie SO 2025 2026"
 web_search: "ustawa świadczenie wspierające Dz.U. 2023 poz. 1429 isap.sejm.gov.pl"
 ```
@@ -264,7 +279,7 @@ web_search: "ustawa świadczenie wspierające Dz.U. 2023 poz. 1429 isap.sejm.gov
 |---|---|
 | Orzeczenie o stopniu niepełnosprawności | `mod-ustawa-rehabilitacja-PFRON` |
 | Odwołanie od decyzji ZUS | `mod-SUS-ZUS-ubezpieczenia-spoleczne` |
-| Odwołanie od decyzji WZON → WSA | `mod-KPA-postepowanie-administracyjne` |
+| Odwołanie od decyzji WZON → sąd pracy i ubezpieczeń społecznych | `mod-SUS-ZUS-ubezpieczenia-spoleczne` (tryb art. 477^8 i n. KPC) |
 | Stare 500+ (świadczenie uzupełniające) | `mod-ustawa-rehabilitacja-PFRON` → Aneks |
 | Pomoc społeczna (DPS, usługi opiekuńcze) | `mod-ustawa-pomoc-spoleczna` |
 | Pismo: odwołanie od WZON / ZUS | `pisma-procesowe-v3` |
@@ -274,6 +289,6 @@ web_search: "ustawa świadczenie wspierające Dz.U. 2023 poz. 1429 isap.sejm.gov
 ## ŹRÓDŁA ONLINE
 
 - Ustawa o świadczeniu wspierającym: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20230001429
-- Ustawa o rehabilitacji (art. 4b — ocena potrzeby wsparcia): https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20240000044
+- Ustawa o rehabilitacji (art. 4b — ocena potrzeby wsparcia): https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000884
 - ZUS (wniosek PUE ZUS): https://www.zus.pl
 - Aktualne kwoty: web_search: "świadczenie wspierające kwoty 2026 tabela"
