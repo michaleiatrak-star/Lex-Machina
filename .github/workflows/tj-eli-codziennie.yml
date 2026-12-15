@@ -186,7 +186,22 @@ jobs:
           git push --force origin "$BRANCH"
           if gh pr view "$BRANCH" --json state -q .state 2>/dev/null | grep -q OPEN; then
             gh pr edit "$BRANCH" --title "Teksty jednolite z ELI ($DZIEN)" --body-file "$RUNNER_TEMP/opis.md"
-          else
-            gh pr create --base main --head "$BRANCH" \
-              --title "Teksty jednolite z ELI ($DZIEN)" --body-file "$RUNNER_TEMP/opis.md"
+          elif ! gh pr create --base main --head "$BRANCH" \
+              --title "Teksty jednolite z ELI ($DZIEN)" --body-file "$RUNNER_TEMP/opis.md" 2> "$RUNNER_TEMP/pr-blad.txt"; then
+            cat "$RUNNER_TEMP/pr-blad.txt" >&2
+            # Ustawienie repo "Allow GitHub Actions to create and approve pull requests" wyłączone:
+            # gałąź jest wypchnięta, PR zakłada człowiek z linku w zgłoszeniu; akcja nie kończy się błędem.
+            grep -q "not permitted to create or approve pull requests" "$RUNNER_TEMP/pr-blad.txt" || exit 1
+            URL="${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/compare/main...${BRANCH}?expand=1"
+            TYT="Teksty jednolite z ELI: gałąź ${BRANCH} do scalenia"
+            { echo "Akcja nie może założyć PR (Settings > Actions > General > Workflow permissions > Allow GitHub Actions to create and approve pull requests)."
+              echo; echo "Załóż PR ręcznie: $URL"; echo; cat "$RUNNER_TEMP/opis.md"; } > "$RUNNER_TEMP/zgl-pr.md"
+            NR=$(gh issue list --state open --search "\"$TYT\" in:title" --json number -q '.[0].number' 2>/dev/null || true)
+            if [ -n "$NR" ]; then
+              gh issue edit "$NR" --body-file "$RUNNER_TEMP/zgl-pr.md"
+            else
+              gh issue create --title "$TYT" --body-file "$RUNNER_TEMP/zgl-pr.md"
+            fi
+            echo "::warning::PR nie utworzony (brak uprawnienia Actions); gałąź ${BRANCH} wypchnięta, link w zgłoszeniu."
+            echo "Załóż PR ręcznie: $URL" >> "$GITHUB_STEP_SUMMARY"
           fi

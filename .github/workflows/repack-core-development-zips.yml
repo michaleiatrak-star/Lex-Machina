@@ -64,7 +64,15 @@ jobs:
               return result
 
           def verify_skill(skill_dir: Path) -> list[Path]:
-              files = sorted(p for p in skill_dir.rglob("*") if p.is_file())
+              # Jak scripts/repack_development_archives.py: pliki kanału wtyczki w katalogu z kropką
+              # (.claude-plugin/, .mcp.json) i __pycache__ są poza manifestem i poza ZIP-em.
+              files = sorted(
+                  p for p in skill_dir.rglob("*")
+                  if p.is_file()
+                  and not p.relative_to(skill_dir).parts[0].startswith(".")
+                  and "__pycache__" not in p.parts
+                  and p.suffix != ".pyc"
+              )
               payload = [
                   p for p in files
                   if p.relative_to(skill_dir).as_posix() != "CHECKSUMS.sha256"
