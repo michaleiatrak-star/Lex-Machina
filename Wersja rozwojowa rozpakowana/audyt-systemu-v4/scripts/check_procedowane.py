@@ -48,8 +48,10 @@ def get(url, cache_dir=None, ttl=12 * 3600):
                 return json.load(fh)
     # Tempo wobec API Sejmu (raport porównawczy 29.11.2026): co najmniej 1 s między zapytaniami bez
     # cache; 403/429 kończy przebieg bez ponowień (źródło odmawia, ponawianie tylko pogarsza).
+    # 5xx i błędy sieci (np. 502 Proxy Error z 15.12.2026) są zwykle chwilowe: 5 prób z rosnącą przerwą.
     global _LAST_REQUEST
-    for attempt in range(3):
+    delays = (5, 15, 30, 60)
+    for attempt in range(len(delays) + 1):
         wait = _LAST_REQUEST + 1.0 - time.time()
         if wait > 0:
             time.sleep(wait)
@@ -59,13 +61,13 @@ def get(url, cache_dir=None, ttl=12 * 3600):
                 data = json.loads(resp.read().decode("utf-8"))
             break
         except urllib.error.HTTPError as error:
-            if error.code in (403, 429) or attempt == 2:
+            if error.code in (403, 429) or error.code < 500 or attempt == len(delays):
                 raise
-            time.sleep(2 * (attempt + 1))
+            time.sleep(delays[attempt])
         except Exception:
-            if attempt == 2:
+            if attempt == len(delays):
                 raise
-            time.sleep(2 * (attempt + 1))
+            time.sleep(delays[attempt])
     if path:
         with open(path, "w", encoding="utf-8") as fh:
             json.dump(data, fh, ensure_ascii=False)
@@ -184,6 +186,7 @@ def main():
 
     current = {}
     rows = []
+    missing = []
     saved = (state.get("procesy") or {}) if state.get("kadencja") == term else {}
     for p in bills:
         num = str(p.get("number"))
@@ -194,16 +197,29 @@ def main():
             date, stage, eli, status = old.get("data", ""), old.get("etap", ""), old.get("eli"), old.get("status", "W TOKU")
             description = old.get("opis", "")
         else:
-            detail = get(f"{API}/term{term}/processes/{num}", args.cache, ttl=(3 * 3600 if not p.get("ELI") else 30 * 86400))
-            date, stage = last_stage(detail)
-            eli = detail.get("ELI") or p.get("ELI")
-            status = "OGŁOSZONA" if eli else ("UCHWALONA" if detail.get("passed") or p.get("passed") else "W TOKU")
-            description = " ".join(x for x in (detail.get("description"), detail.get("titleFinal")) if x)
+            try:
+                detail = get(f"{API}/term{term}/processes/{num}", args.cache, ttl=(3 * 3600 if not p.get("ELI") else 30 * 86400))
+            except Exception as error:
+                # Jeden niedostępny proces nie zatrzymuje przebiegu: zostaje poprzedni stan lub dane z listy,
+                # bez changeDate, więc następny przebieg pobierze szczegóły ponownie.
+                print(f"BRAK_SZCZEGOLOW\tdruk {num}\t{error}", file=sys.stderr)
+                missing.append(num)
+                detail = None
+            if detail is None:
+                eli = p.get("ELI") or old.get("eli")
+                date, stage = old.get("data", ""), old.get("etap", "")
+                status = "OGŁOSZONA" if eli else ("UCHWALONA" if p.get("passed") else old.get("status", "W TOKU"))
+                description = old.get("opis", "")
+            else:
+                date, stage = last_stage(detail)
+                eli = detail.get("ELI") or p.get("ELI")
+                status = "OGŁOSZONA" if eli else ("UCHWALONA" if detail.get("passed") or p.get("passed") else "W TOKU")
+                description = " ".join(x for x in (detail.get("description"), detail.get("titleFinal")) if x)
         found = amended_acts(p.get("title", ""), acts)
         # Ustawa zbiorcza („o zmianie niektórych ustaw”): zmieniane akty z opisu procesu, oznaczone
         # do sprawdzenia, bo tytuł ich nie wymienia (np. Dz.U. 2026 poz. 875).
         from_description = [a for a in amended_acts(description, acts) if a not in found] if description else []
-        current[num] = {"etap": stage, "data": date, "status": status, "eli": eli, "changeDate": p.get("changeDate"), "opis": description[:2000], "opis_akty": len(from_description)}
+        current[num] = {"etap": stage, "data": date, "status": status, "eli": eli, "changeDate": None if num in missing else p.get("changeDate"), "opis": description[:2000], "opis_akty": len(from_description)}
         rows.append({"num": num, "title": p.get("title", ""), "found": found + from_description, "collective": bool(from_description), "date": date, "stage": stage, "status": status, "eli": eli,
                      "url": f"https://www.sejm.gov.pl/Sejm{term}.nsf/PrzebiegProc.xsp?nr={num}"})
 
@@ -286,7 +302,7 @@ def main():
 
     print(f"KADENCJA={term} PROJEKTY={len(bills)} W_TOKU={sum(1 for r in rows if r['status'] == 'W TOKU')} "
           f"UCHWALONE={sum(1 for r in rows if r['status'] == 'UCHWALONA')} BEZ_AKTU={sum(1 for r in open_rows if not r['found'])} "
-          f"ZDARZENIA_PROJEKTY={len(events)} ZDARZENIA_DZU={len(dzu)} OD={since}")
+          f"ZDARZENIA_PROJEKTY={len(events)} ZDARZENIA_DZU={len(dzu)} OD={since} BRAK_SZCZEGOLOW={len(missing)}")
     if args.zapisz and not args.zatwierdz:
         for name, body in (("PROJEKTY-W-TOKU.md", projekty), ("ZMIANY-OD-AKTUALIZACJI.md", zmiany)):
             with open(os.path.join(shared, name), "w", encoding="utf-8") as fh:
