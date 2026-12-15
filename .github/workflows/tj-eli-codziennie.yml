@@ -41,8 +41,12 @@ jobs:
         with:
           node-version: "22"
 
+      # pdftotext (poppler-utils): check_nowelizacje.py czyta treść nowelizacji z PDF
+      # (bez niego BRAK_W4 „odczyt nieudany”, przebieg 2026-12-14).
       - name: Zależności testów
-        run: python3 -m pip install --disable-pip-version-check pyyaml python-docx
+        run: |
+          sudo apt-get install -y -qq poppler-utils >/dev/null
+          python3 -m pip install --disable-pip-version-check pyyaml python-docx
 
       - name: Aktualizacja t.j. z ELI
         shell: bash
@@ -86,15 +90,45 @@ jobs:
           if [ "$KOD" = "0" ] && ! grep -q '^| 20' "$RUNNER_TEMP/monitoring.md" && [ -z "$NR" ]; then
             exit 0
           fi
+          # Treść zgłoszenia ma limit 65 536 znaków: dłuższy raport (2026-12-14: 1380 znalezisk)
+          # kończył krok błędem „Body is too long”. Pełny raport jest artefaktem przebiegu.
+          python3 - "$RUNNER_TEMP/monitoring.md" "$RUNNER_TEMP/monitoring-zgloszenie.md" "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" <<'PY'
+          import sys
+          zrodlo, cel, przebieg = sys.argv[1:4]
+          tekst = open(zrodlo, encoding="utf-8").read()
+          LIMIT = 60000
+          if len(tekst) > LIMIT:
+              tekst = tekst[:LIMIT].rsplit("\n", 1)[0] + f"\n\n… raport skrócony ({len(tekst)} znaków); pełny: artefakt monitoring-dr w {przebieg}\n"
+          open(cel, "w", encoding="utf-8").write(tekst)
+          PY
           if [ -n "$NR" ]; then
-            gh issue edit "$NR" --body-file "$RUNNER_TEMP/monitoring.md"
+            gh issue edit "$NR" --body-file "$RUNNER_TEMP/monitoring-zgloszenie.md"
             # Alarm tylko dla zmian, które weszły w życie i czekają na wdrożenie (W-6).
             if grep -qE '^(ZMIANA_WESZLA|WESZLA_PO_PRZEGLADZIE)' "$RUNNER_TEMP/monitoring.txt"; then
               gh issue comment "$NR" --body "$(date -u +%F): zmiany weszły w życie — wdrożyć jako brzmienie obowiązujące (METODYKA-MODULY-DR W-6). $(grep -E '^(ZMIANA_WESZLA|WESZLA_PO_PRZEGLADZIE)' "$RUNNER_TEMP/monitoring.txt" | head -20)"
             fi
           else
-            gh issue create --title "$TYTUL" --body-file "$RUNNER_TEMP/monitoring.md"
+            gh issue create --title "$TYTUL" --body-file "$RUNNER_TEMP/monitoring-zgloszenie.md"
           fi
+
+      - name: Pełny raport monitoringu
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: monitoring-dr
+          path: |
+            ${{ runner.temp }}/monitoring.md
+            ${{ runner.temp }}/monitoring.txt
+          if-no-files-found: ignore
+
+      # mapy_tj.py i check_procedowane.py --zapisz zmieniają pliki skilli po przepakowaniu
+      # w aktualizuj_tj.py: paczki ZIP rozjeżdżały się z drzewem (T34 FAIL, przebieg 2026-12-14).
+      - name: Przepakowanie paczek po wszystkich zapisach
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 scripts/repack_development_archives.py --repo-root . > "$RUNNER_TEMP/repack.json"
+          tail -3 "$RUNNER_TEMP/repack.json"
 
       # Zmiana t.j. albo rejestru zmian w czasie (wiersze wchodzące w życie znikają) -> PR.
       - name: Zmiany do PR
@@ -108,6 +142,9 @@ jobs:
         id: regresja
         shell: bash
         run: |
+          # Bez set +e (powłoka kroku ma -e) FAIL regresji kończył krok przed zapisem kodu
+          # i bez PR; wynik FAIL ma trafić do opisu PR.
+          set +e
           set -uo pipefail
           python3 "Wersja rozwojowa rozpakowana/audyt-systemu-v4/scripts/run_regression_suite.py" \
             --repo-root "$GITHUB_WORKSPACE/Wersja rozwojowa rozpakowana" > "$RUNNER_TEMP/regresja.txt" 2>&1
@@ -123,7 +160,7 @@ jobs:
           {
             cat "$RUNNER_TEMP/raport.md"
             echo
-            cat "$RUNNER_TEMP/monitoring.md" 2>/dev/null || true
+            cat "$RUNNER_TEMP/monitoring-zgloszenie.md" 2>/dev/null || true
             echo
             if [ "${{ steps.regresja.outputs.kod }}" = "0" ]; then
               echo "Regresja: PASS."
@@ -131,7 +168,15 @@ jobs:
               echo "Regresja: FAIL (kod ${{ steps.regresja.outputs.kod }}). Nie scalać przed poprawą."
               echo; echo '```'; tail -40 "$RUNNER_TEMP/regresja.txt"; echo '```'
             fi
-          } > "$RUNNER_TEMP/opis.md"
+          } > "$RUNNER_TEMP/opis-pelny.md"
+          # Opis PR: ten sam limit 65 536 znaków co zgłoszenie.
+          python3 - "$RUNNER_TEMP/opis-pelny.md" "$RUNNER_TEMP/opis.md" <<'PY'
+          import sys
+          tekst = open(sys.argv[1], encoding="utf-8").read()
+          if len(tekst) > 62000:
+              tekst = tekst[:62000].rsplit("\n", 1)[0] + "\n\n… opis skrócony; pełny raport w artefakcie monitoring-dr\n"
+          open(sys.argv[2], "w", encoding="utf-8").write(tekst)
+          PY
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git switch -C "$BRANCH"
