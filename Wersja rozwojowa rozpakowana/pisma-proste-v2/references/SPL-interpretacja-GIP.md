@@ -16,11 +16,9 @@ brzmienie cytuj z ELI, nie z modułu.
 ## ⭐ ZNACZENIE STRATEGICZNE — DLACZEGO WARTO ZŁOŻYĆ TEN WNIOSEK
 
 ```
-Od 8.07.2026 r. Państwowa Inspekcja Pracy MA prawo SAMODZIELNIE, w
-DRODZE DECYZJI ADMINISTRACYJNEJ, stwierdzić ISTNIENIE stosunku pracy
-zamiast umowy cywilnoprawnej (art. 10 ust. 1 pkt 7a ustawy o PIP,
-NOWY) — decyzja ta jest NATYCHMIAST wykonalna "na przyszłość" (BEZ
-wstrzymania przez odwołanie do sądu pracy).
+Od 8.07.2026 r. inspektor pracy może w DRODZE DECYZJI stwierdzić ISTNIENIE
+stosunku pracy zamiast umowy cywilnoprawnej — przesłanki, skutki i wykonalność:
+→ `view JUR:pisma-proste-spl-gip-tryb` (sekcja „references/SPL-interpretacja-GIP.md — interpretacja GIP i decyzja stwierdzająca stosunek pracy”).
 
 WNIOSEK o interpretację indywidualną GIP, złożony PRZED rozpoczęciem
 współpracy (lub PRZY jej modyfikacji), pozwala UZYSKAĆ WIĄŻĄCE
@@ -76,9 +74,7 @@ w OBU wnioskach były IDENTYCZNE.
 ## FORMA I ZŁOŻENIE
 
 ```
-□ Właściwy OKRĘGOWY INSPEKTOR PRACY (⚠️ zweryfikuj czy interpretacje
-  wydaje OIP czy WYŁĄCZNIE GIP centralnie — mechanizm BARDZO ŚWIEŻY,
-  sprawdź aktualną praktykę na pip.gov.pl)
+□ Organ, opłata, termin wydania, wymogi wniosku — → `view JUR:pisma-proste-spl-gip-tryb` (sekcja „references/SPL-interpretacja-GIP.md — interpretacja GIP i decyzja stwierdzająca stosunek pracy”)
 □ Forma PISEMNA lub ELEKTRONICZNA (ePUAP/profil zaufany)
 ```
 
@@ -97,7 +93,7 @@ w OBU wnioskach były IDENTYCZNE.
 
 ## ŹRÓDŁA (zweryfikowane online 2026-07-21)
 
-- Pełny opis reformy PIP (art. 10 ust. 1 pkt 7a, art. 14b) →
+- Pełny opis reformy PIP (art. 11 ust. 1 pkt 7a, art. 14b) →
   `dr-04-prawo-pracy-zus-swiadczenia/modules/mod-ustawa-PIP-inspekcja-pracy.md` sekcja 6.1-6.2
   (dodane we wcześniejszej sesji, ⚠️ zweryfikuj status wdrożenia
   mechanizmu interpretacyjnego na pip.gov.pl przy konkretnej sprawie —

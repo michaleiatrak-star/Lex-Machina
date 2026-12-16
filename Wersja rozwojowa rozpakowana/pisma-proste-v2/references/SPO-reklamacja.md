@@ -52,13 +52,9 @@ brzmienie cytuj z ELI, nie z modułu.
 ## TERMINY — WSKAŻ NA POCZĄTKU ODPOWIEDZI
 
 ```
-Konsument, towar: brak zgodności ujawniony w 2 lata od dostarczenia (art. 43c ust. 1);
-  domniemanie, że istniał przy dostarczeniu. Przedawnienie roszczeń — odczytaj w ELI
+Terminy (konsument/towar, rękojmia KC, B2B, odpowiedź na reklamację) — `view JUR:pisma-proste-spo-podstawy`
+  (wiersze art. 43c, 568, 563, 7a). Przedawnienie roszczeń — odczytaj w ELI
   (u.p.k. rozdz. 5a) przed podaniem użytkownikowi daty.
-Rękojmia KC: wada stwierdzona w 2 lata (nieruchomość 5) od wydania; roszczenie o naprawę
-  lub wymianę przedawnia się z upływem roku od stwierdzenia wady (art. 568 § 1–2).
-B2B: zawiadomienie o wadzie niezwłocznie (art. 563).
-Odpowiedź przedsiębiorcy na reklamację konsumenta: 14 dni, milczenie = uznanie (art. 7a).
 ```
 
 ---

@@ -20,9 +20,7 @@ Aktualne stopy NBP — sprawdź na:
 ```
 https://www.nbp.pl/home.aspx?f=/dzienne/stopy_procentowe.htm
 ```
-- Odsetki ustawowe = stopa referencyjna NBP + 3,5 pp (art. 359 §2 KC)
-- Odsetki za opóźnienie = stopa referencyjna NBP + 5,5 pp (art. 481 §2 KC)
-- Odsetki ustawowe za opóźnienie w transakcjach handlowych = stopa ref. NBP + 10 pp
+→ `view JUR:pisma-proste-m3-odsetki` (sekcja „references/M3-weryfikacja.md — odsetki ustawowe”)
 
 ### Opłaty sądowe (KSCU)
 Weryfikuj aktualną wersję KSCU na ELI (RZĄD 1).

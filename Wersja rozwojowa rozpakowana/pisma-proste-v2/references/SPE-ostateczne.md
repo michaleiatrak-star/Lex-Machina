@@ -7,7 +7,7 @@ z zapowiedzią natychmiastowego skierowania do sądu i egzekucji komorniczej.*
 > **Różnice wobec SPE (zwykłe wezwanie):**
 > - Krótszy termin płatności: 3–5 dni roboczych
 > - Ostrzejszy ton — jawna zapowiedź egzekucji komorniczej i wpisu do rejestru BIG/KRD
-> - Ryczałt windykacyjny (B2B): 40/70/100 EUR na podstawie ustawy o transakcjach handlowych
+> - Ryczałt windykacyjny (B2B) — rekompensata z ustawy o transakcjach handlowych (`JUR:pisma-proste-spe-ostateczne-podstawy`)
 > - Wyraźne sformułowanie "ostateczne" / "bezpośrednio przed sądem"
 > - Opcjonalne: wzmianka o kosztach zastępstwa adwokackiego/radcowskiego
 
@@ -28,7 +28,7 @@ brzmienie cytuj z ELI, nie z modułu.
 □ Dane dłużnika (imię i nazwisko / firma, adres, PESEL/NIP)
 □ Podstawa zobowiązania (umowa, faktura, data)
 □ Kwota należności głównej + odsetki narosłe do dnia wezwania
-□ [B2B] Kwota ryczałtu windykacyjnego (40/70/100 EUR × kurs NBP z dnia wymagalności)
+□ [B2B] Kwota ryczałtu windykacyjnego (progi i kurs przeliczenia: `JUR:pisma-proste-spe-ostateczne-rekompensata`)
 □ Termin do zapłaty (3–5 dni roboczych)
 □ Numer rachunku bankowego do zapłaty
 □ Czy wierzyciel jest abonentem BIG/KRD? (wpis po bezskutecznym upływie terminu)
@@ -117,26 +117,18 @@ Załączniki:
   z dobrymi obyczajami. Minimum 3 dni robocze jest bezpieczne.
 
 **Ryczałt windykacyjny (B2B):**
-- Przysługuje **z mocy prawa** — nie wymaga osobnej klauzuli umownej.
-- Liczyć wg kursu NBP z dnia wymagalności pierwotnej faktury/wierzytelności.
-- W przypadku wielu faktur — ryczałt od każdej oddzielnie (uchwała SN
-  III CZP 6/19 — weryfikuj na sn.pl).
+→ `view JUR:pisma-proste-spe-ostateczne-rekompensata` (sekcja „references/SPE-ostateczne.md — rekompensata za koszty odzyskiwania, BIG, doręczenie”)
 
 **BIG / KRD:**
-- Konsument (art. 14 ust. 1 u.u.i.g., t.j. Dz.U. 2025 poz. 85): łącznie ≥ 200 zł,
-  wymagalne od ≥ 30 dni, upłynął CO NAJMNIEJ MIESIĄC od wysłania listem poleconym
-  (albo doręczenia do rąk własnych / na adres do doręczeń elektronicznych) wezwania
-  do zapłaty z ostrzeżeniem o zamiarze przekazania danych do biura (z firmą i
-  adresem biura), nie upłynęło 6 lat od wymagalności. B2B — warunki art. 15
-  (kwotę i terminy sprawdź w ELI). (Dodano warunek miesiąca — zgł. #168.)
+- Warunki wpisu (konsument / B2B): → `view JUR:pisma-proste-spe-ostateczne-rekompensata` (sekcja „references/SPE-ostateczne.md — rekompensata za koszty odzyskiwania, BIG, doręczenie”).
 - W ostatecznym wezwaniu wystarczy sama zapowiedź — faktyczny wpis następuje
   po bezskutecznym upływie terminu.
-- RODO: nie wymaga zgody dłużnika — podstawa: uzasadniony interes prawny.
+- Zgoda dłużnika, podstawa przetwarzania: → `view JUR:pisma-proste-spe-ostateczne-rekompensata` (sekcja „references/SPE-ostateczne.md — rekompensata za koszty odzyskiwania, BIG, doręczenie”).
 
 **Doręczenie:**
 - Wyłącznie **list polecony za zwrotnym potwierdzeniem odbioru** lub kurier
   z potwierdzeniem. Zachowaj dowód nadania i odpis pisma.
-- Opcjonalnie: doręczenie przez komornika (art. 139¹ KPC) — pewniejsze prawnie.
+- Doręczenie przez komornika: → `view JUR:pisma-proste-spe-ostateczne-rekompensata` (sekcja „references/SPE-ostateczne.md — rekompensata za koszty odzyskiwania, BIG, doręczenie”).
 
 **Jeśli dłużnik nie reaguje po ostatecznym wezwaniu:**
 → pisma-procesowe-v3 ([3] PISMO ZŁOŻONE) — pozew o zapłatę

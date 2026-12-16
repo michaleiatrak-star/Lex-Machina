@@ -25,8 +25,8 @@ na podstawie RODO (nie starej ustawy z 1997 r.).
 □ Czy klient NAJPIERW zwrócił się z żądaniem BEZPOŚREDNIO do
   administratora (dostęp/sprostowanie/usunięcie/ograniczenie
   przetwarzania/sprzeciw)?
-□ Czy UPŁYNĄŁ termin na odpowiedź administratora (zwykle 1 miesiąc,
-  możliwe przedłużenie o kolejne 2 miesiące z podaniem przyczyn)?
+□ Czy UPŁYNĄŁ termin na odpowiedź administratora (termin i przedłużenie:
+  `JUR:pisma-proste-spk-oplata-terminy`)?
 □ Czy administrator ODMÓWIŁ, NIE ODPOWIEDZIAŁ, lub odpowiedź jest
   NIEZADOWALAJĄCA?
 JEŚLI klient NIE PRZESZEDŁ jeszcze tej ścieżki — ZAREKOMENDUJ najpierw
@@ -74,23 +74,15 @@ zadania-osob.md`), skarga do UODO jest środkiem NASTĘPCZYM.
 ## OPŁATA
 
 ```
-□ BEZPŁATNIE — dla samego zainteresowanego (BEZ opłaty od 2018 r.)
-□ ⭐ WYJĄTEK: jeśli skargę składa PEŁNOMOCNIK — WYMAGANA opłata
-  skarbowa za pełnomocnictwo (obecnie 17 zł, ⚠️ zweryfikuj aktualną
-  kwotę) + KOPIA pełnomocnictwa dołączona do skargi
+□ Opłata (skarżący / pełnomocnik) — → `view JUR:pisma-proste-spk-oplata-terminy` (sekcja „references/SPK-skarga-do-UODO.md — termin administratora, opłata, zaskarżenie”)
+□ Przy PEŁNOMOCNIKU — KOPIA pełnomocnictwa dołączona do skargi
 ```
 
 ## TERMIN ROZPATRZENIA
 
 ```
-□ MIESIĄC (sprawa wymagająca postępowania wyjaśniającego), DWA MIESIĄCE
-  (sprawa szczególnie skomplikowana) — art. 35 § 3 KPA w zw. z art. 7 ust. 1
-  u.o.d.o. (✅ RZĄD 1 2026-09-16l)
-□ 3 miesiące z art. 78 ust. 2 RODO — przesłanka środka prawnego wobec organu
-  (✅ RZĄD 1 2026-09-17u); nie jest to termin załatwienia sprawy z art. 35 § 3 KPA
-□ Od DECYZJI — skarga do sądu administracyjnego, 30 dni od doręczenia
-  (art. 53 § 1 PPSA); brak odwołania — postępowanie jednoinstancyjne
-  (art. 7 ust. 2 u.o.d.o.)
+□ Terminy załatwienia sprawy, środek z art. 78 RODO, zaskarżenie decyzji —
+  → `view JUR:pisma-proste-spk-oplata-terminy` (sekcja „references/SPK-skarga-do-UODO.md — termin administratora, opłata, zaskarżenie”)
 □ Pierwsza odpowiedź informuje o PODJĘTYCH krokach (np. wszczęcie
   postępowania) — NIE jest jeszcze rozstrzygnięciem
 ```
@@ -111,8 +103,8 @@ pierwszeństwa.
 □ Czy opis naruszenia jest KONKRETNY i powołuje WŁAŚCIWY przepis RODO
 □ Czy żądanie NIE obejmuje wprost nałożenia kary administracyjnej
 □ Czy dołączono dostępne DOWODY
-□ Czy (przy pełnomocniku) uiszczono opłatę 17 zł i dołączono kopię
-  pełnomocnictwa
+□ Czy (przy pełnomocniku) uiszczono opłatę skarbową (kwota:
+  `JUR:pisma-proste-spk-oplata-terminy`) i dołączono kopię pełnomocnictwa
 □ Czy klient rozumie, że postępowanie MOŻE trwać od kilku tygodni do
   kilku lat, zależnie od tempa odpowiedzi administratora
 

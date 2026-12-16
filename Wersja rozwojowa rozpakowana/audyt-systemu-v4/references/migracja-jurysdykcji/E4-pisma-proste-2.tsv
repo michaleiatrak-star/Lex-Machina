@@ -1,0 +1,21 @@
+# Wiersze wydzielone z pisma-proste-v2 (M3, SPC-SPD-SPE, SPI, SPK, SPL-GIP, SPM-podatkowa; 2026-12-16) do prawo-polskie-moduly-v1/krajowe/pisma-proste-v2/PRAWO-PL.md.
+# klucz	przepis (regex)	termin (regex, dowolna z form)	opis
+JUR:pisma-proste-m3-odsetki	art\.\s*359\s*§\s*2	3,5\ punktu	KC odsetki ustawowe
+JUR:pisma-proste-m3-odsetki	art\.\s*481\s*§\s*2	5,5\ punktu	KC odsetki za opóźnienie
+JUR:pisma-proste-m3-odsetki	art\.\s*4\s*pkt\s*3	10\ punktów	u.p.n.o. odsetki w transakcjach handlowych
+JUR:pisma-proste-spc-spd-spe-klauzula-egzekucja	art\.\s*781¹	3\ dni	KPC termin rozpoznania wniosku o klauzulę
+JUR:pisma-proste-spc-spd-spe-klauzula-egzekucja	art\.\s*71\s*pkt\s*1–4	50\ zł	KSCU opłata od wniosku o klauzulę (tytuły pozasądowe)
+JUR:pisma-proste-spc-spd-spe-klauzula-egzekucja	art\.\s*7\s*ust\.\s*2	60\ zł	u.k.kom. zaliczka na doręczenia
+JUR:pisma-proste-spc-spd-spe-klauzula-egzekucja	art\.\s*27\s*ust\.\s*1	10%	u.k.kom. opłata stosunkowa
+JUR:pisma-proste-spc-spd-spe-klauzula-egzekucja	art\.\s*27\s*ust\.\s*2	3%	u.k.kom. opłata obniżona
+JUR:pisma-proste-spi-oplata-koszty	art\.\s*23a\s*ust\.\s*1	120\ zł	KSCU zawezwanie WPS do 20 000 zł
+JUR:pisma-proste-spi-oplata-koszty	art\.\s*19\s*ust\.\s*3\s*pkt\s*3	100\ zł	KSCU zawezwanie sprawy niemajątkowe
+JUR:pisma-proste-spk-oplata-terminy	art\.\s*12\s*ust\.\s*3	miesiąca	RODO termin administratora
+JUR:pisma-proste-spk-oplata-terminy	art\.\s*53\s*§\s*1	30\ dni	PPSA skarga na decyzję Prezesa UODO
+JUR:pisma-proste-spl-gip-tryb	ust\.\s*6	40\ zł	u.PIP art. 14b opłata od interpretacji
+JUR:pisma-proste-spl-gip-tryb	ust\.\s*4	30\ dni	u.PIP art. 14b termin wydania interpretacji
+JUR:pisma-proste-spm-podatkowa-tryb	art\.\s*14f\s*§\s*1	40\ zł	OP opłata od wniosku
+JUR:pisma-proste-spm-podatkowa-tryb	art\.\s*14d\s*§\s*1	3\ miesięcy	OP termin wydania interpretacji
+JUR:pisma-proste-spm-podatkowa-tryb	art\.\s*53\s*§\s*1	30\ dni	PPSA skarga na interpretację
+JUR:pisma-proste-spm-podatkowa-tryb	art\.\s*119zc\s*§\s*1	20\ 000\ zł	OP opłata od opinii zabezpieczającej
+JUR:pisma-proste-spm-podatkowa-tryb	art\.\s*119zb\s*§\s*1	6\ miesięcy	OP termin opinii zabezpieczającej

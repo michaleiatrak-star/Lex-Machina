@@ -62,7 +62,7 @@ w dniu [data]. W celu wszczęcia postępowania egzekucyjnego niezbędne
 jest uzyskanie tytułu wykonawczego poprzez nadanie klauzuli wykonalności
 (art. 776 KPC).
 
-Opłata sądowa w kwocie [50 zł — art. 71 KSCU / inna wg KSCU] uiszczona — dowód w załączniku.
+Opłata sądowa w kwocie [kwota wg `JUR:pisma-proste-spc-spd-spe-klauzula-egzekucja`; gdy opłata nie przysługuje — pomiń zdanie] uiszczona — dowód w załączniku.
 
 Załączniki:
 1. Oryginał / odpis [tytułu egzekucyjnego].
@@ -75,10 +75,7 @@ Załączniki:
 
 ## UWAGI SPC
 
-- Wniosek składa się do sądu, który wydał orzeczenie w I instancji (art. 782 §1 KPC).
-- Dla aktów notarialnych z klauzulą dobrowolnego poddania się egzekucji (art. 777 KPC)
-  — wniosek do sądu rejonowego miejsca siedziby notariusza.
-- Sąd wydaje tytuł wykonawczy bez rozprawy — zazwyczaj w ciągu 2–4 tygodni.
+- Sąd właściwy, termin rozpoznania, opłata: → `view JUR:pisma-proste-spc-spd-spe-klauzula-egzekucja` (sekcja „references/SPC-SPD-SPE.md — klauzula wykonalności, wybór komornika, koszty egzekucji, doręczenie wezwania”) (podsekcja „SPC”).
 
 ---
 
@@ -106,8 +103,8 @@ brzmienie cytuj z ELI, nie z modułu.
   koszty zasądzone w tytule)
 □ Sposób egzekucji (z rachunku bankowego / wynagrodzenia / ruchomości /
   nieruchomości / wierzytelności)
-□ Dane komornika lub rewir komorniczy (do wyboru wierzyciela — art. 10
-  ustawy o komornikach sądowych)
+□ Dane komornika (wybór komornika przez wierzyciela — zasady i wyjątki:
+  `JUR:pisma-proste-spc-spd-spe-klauzula-egzekucja`, podsekcja „SPD”)
 □ Znane rachunki bankowe lub pracodawca dłużnika (opcjonalnie)
 ```
 
@@ -154,8 +151,9 @@ Na podstawie art. 799 KPC wnoszę o prowadzenie egzekucji z:
 □ ruchomości dłużnika
 □ nieruchomości (adres: __________) — [tylko dla dużych kwot]
 
-[Opcjonalnie: wniosek o zapytanie do ZUS, US, CEPIK, banków w trybie
-art. 761 §1 KPC i art. 8913 KPC o majątek dłużnika]
+[Opcjonalnie: wniosek o zwrócenie się do ZUS, US, banków o informacje o majątku
+dłużnika / o poszukiwanie majątku — podstawa: `JUR:pisma-proste-spc-spd-spe-klauzula-egzekucja`,
+podsekcja „SPD”]
 
 W załączeniu przekazuję tytuł wykonawczy.
 
@@ -170,9 +168,7 @@ Załączniki:
 
 ## UWAGI SPD
 
-- Wierzyciel może wybrać **dowolnego komornika z rewiru** właściwego dla miejsca
-  zamieszkania/siedziby dłużnika lub miejsca położenia majątku (art. 10 u.k.s.).
-- Komornik pobierze **zaliczkę na koszty** — zazwyczaj 10% egzekwowanej kwoty.
+- Wybór komornika, zaliczki i opłaty komornicze: → `view JUR:pisma-proste-spc-spd-spe-klauzula-egzekucja` (sekcja „references/SPC-SPD-SPE.md — klauzula wykonalności, wybór komornika, koszty egzekucji, doręczenie wezwania”) (podsekcja „SPD”).
 - Warto dołączyć do wniosku znane informacje o majątku dłużnika (rachunki, pracodawca) —
   przyspiesza egzekucję.
 
@@ -252,14 +248,11 @@ i egzekucyjnego.
 
 ## UWAGI SPE
 
-- Wezwanie wysyłaj **listem poleconym za potwierdzeniem odbioru** lub przez
-  komornika (art. 139¹ KPC) — dowód doręczenia może być potrzebny w procesie.
-- Od dnia wymagalności (dnia następnego po upływie terminu z wezwania)
-  biegną **odsetki ustawowe za opóźnienie** (art. 481 §2 KC).
-- W sprawach B2B (obie strony są przedsiębiorcami) — odsetki mogą być wyższe
-  (odsetki w transakcjach handlowych — ustawa z 8.03.2013 r.).
+- Wezwanie wysyłaj **listem poleconym za potwierdzeniem odbioru** — dowód doręczenia może
+  być potrzebny w procesie.
+- Odsetki (konsument / B2B), doręczenie przez komornika: → `view JUR:pisma-proste-spc-spd-spe-klauzula-egzekucja` (sekcja „references/SPC-SPD-SPE.md — klauzula wykonalności, wybór komornika, koszty egzekucji, doręczenie wezwania”) (podsekcja „SPE”).
 - Zachowaj kopię wezwania i potwierdzenie nadania — sąd może wymagać wykazania
-  próby polubownego rozwiązania sporu (art. 187 §1 pkt 3 KPC).
+  próby polubownego rozwiązania sporu (`JUR:pisma-proste-spc-spd-spe-podstawy`).
 
 ---
 

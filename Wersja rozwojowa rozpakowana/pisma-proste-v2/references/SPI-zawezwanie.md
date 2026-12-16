@@ -1,7 +1,7 @@
 # SPI — Odpowiedź na Zawezwanie do Próby Ugodowej
 
 *Ładuj gdy: użytkownik chce odpowiedzieć na zawezwanie do próby ugodowej.*
-*Termin: złożyć na posiedzeniu lub co najmniej tydzień przed posiedzeniem.*
+*Termin: ustawa nie przewiduje terminu złożenia wniosku (praktyka: przed upływem przedawnienia, gdy celem jest jego przerwanie) — podstawy w JUR:pisma-proste-spi-oplata-koszty.*
 
 ---
 
@@ -138,18 +138,14 @@ Proszę o przygotowanie projektu ugody do podpisania na posiedzeniu.
 
 ## OPŁATA
 
-Odpowiedź na zawezwanie — **brak opłaty sądowej**.
-
-Opłata pobierana jest wyłącznie od wzywającego przy składaniu zawezwania
-(art. 23 ust. 1 KSCU — opłata stała 40 zł lub 300 zł w sprawach niemajątkowych).
+→ `view JUR:pisma-proste-spi-oplata-koszty` (sekcja „references/SPI-zawezwanie.md — opłata od zawezwania i koszty niestawiennictwa”)
 
 ---
 
 ## UWAGI PROCESOWE
 
 **Skutki niestawiennictwa bez usprawiedliwienia:**
-Sąd może obciążyć nieobecną stronę kosztami postępowania ugodowego (art. 185 §3 KPC)
-nawet jeśli w postępowaniu merytorycznym taka strona wygra sprawę.
+→ `view JUR:pisma-proste-spi-oplata-koszty` (sekcja „references/SPI-zawezwanie.md — opłata od zawezwania i koszty niestawiennictwa”)
 
 **Zarzut przedawnienia:**
 Jeśli roszczenie jest przedawnione — warto podnieść to w odpowiedzi jako argument
@@ -157,9 +153,8 @@ przeciw zasadności ugody, nie tracąc przy tym pozycji procesowej w ewentualnym
 procesie (podniesienie zarzutu przedawnienia nie jest przyznaniem długu).
 
 **Przerwa biegu przedawnienia:**
-Zawezwanie przerywa bieg przedawnienia (art. 123 §1 pkt 1 KC) — ustal czy to
-pierwsze zawezwanie czy kolejne (SN: kolejne zawezwanie przerywa bieg tylko gdy
-służy dochodzeniu roszczenia, a nie wyłącznie przerwaniu przedawnienia).
+Ustal, czy to pierwsze zawezwanie czy kolejne. Przepis i ocena skutku: `view JUR:pisma-proste-spi-podstawy`
+(art. 123 § 1 pkt 1 KC); linia orzecznicza — tylko przez `orzeczenia-sadowe-v2`.
 
 > ⚠ Zweryfikuj aktualną linię orzeczniczą SN w portalu sn.pl przed użyciem.
 

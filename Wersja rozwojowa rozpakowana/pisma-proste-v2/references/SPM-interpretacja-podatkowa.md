@@ -40,8 +40,8 @@ brzmienie cytuj z ELI, nie z modułu.
 ## OPŁATA I ZŁOŻENIE
 
 ```
-□ OPŁATA: 40 zł za KAŻDY odrębny stan faktyczny/zdarzenie przyszłe
-  opisane we wniosku (kilka pytań = wielokrotność 40 zł)
+□ OPŁATA: od KAŻDEGO odrębnego stanu faktycznego/zdarzenia przyszłego
+  (kwota i termin zapłaty: `JUR:pisma-proste-spm-podatkowa-tryb`)
 □ ZŁOŻENIE: przez ePUAP, portal podatki.gov.pl, lub pisemnie na adres
   Krajowej Informacji Skarbowej
 ```
@@ -49,35 +49,22 @@ brzmienie cytuj z ELI, nie z modułu.
 ## TERMIN I MECHANIZM MILCZĄCEJ ZGODY
 
 ```
-□ TERMIN na wydanie: 3 MIESIĄCE od złożenia KOMPLETNEGO wniosku (art.
-  14d Op) — jeśli organ ŻĄDA uzupełnienia, termin BIEGNIE OD DNIA
-  uzupełnienia, nie od pierwotnego złożenia
-□ ⭐ MILCZĄCA ZGODA: brak wydania interpretacji w terminie = UZNAJE
-  SIĘ za interpretację ZGODNĄ ze stanowiskiem WNIOSKODAWCY (analogicznie
-  do mechanizmu ZUS — SPJ — i milczącego załatwienia sprawy KPA)
+□ Termin wydania i skutek jego upływu (milczące załatwienie) —
+  → `view JUR:pisma-proste-spm-podatkowa-tryb` (sekcja „references/SPM-interpretacja-podatkowa.md — tryb interpretacji indywidualnej (Ordynacja podatkowa)”)
 ```
 
 ## MOC OCHRONNA
 
 ```
-□ Interpretacja WIĄŻE organ podatkowy WOBEC wnioskodawcy, JEŚLI:
-  □ Podatnik ZASTOSOWAŁ SIĘ do niej PRZED wszczęciem kontroli/
-    postępowania
-  □ Interpretacja BYŁA wydana DLA TEGO wnioskodawcy (nie dla kogoś
-    innego, choćby w analogicznej sprawie)
-  □ NIE zmieniono przepisów ani stanu faktycznego
-□ Interpretacja WYGASA przy zmianie/uchyleniu przez WSA/NSA, ALE NIE
-  wygasa automatycznie przy zmianie PRZEPISÓW (chroni AŻ do wejścia w
-  życie nowych przepisów)
+□ Ochrona wnioskodawcy, zmiana i wygaśnięcie interpretacji —
+  → `view JUR:pisma-proste-spm-podatkowa-tryb` (sekcja „references/SPM-interpretacja-podatkowa.md — tryb interpretacji indywidualnej (Ordynacja podatkowa)”)
+□ Ochrona dotyczy wnioskodawcy i stanu faktycznego opisanego we wniosku
 ```
 
 ## ZASKARŻENIE — TERMIN 30 DNI
 
 ```
-□ Skarga do WSA — w TERMINIE 30 DNI od doręczenia interpretacji
-  (art. 53 § 1 PPSA — obejmuje wprost akty z art. 3 § 2 pkt 4a; ✅ [VER] RZĄD 1 2026-09-16m,
-  PPSA t.j. Dz.U. 2026 poz. 143; Ordynacja nie przewiduje terminu szczególnego)
-□ Wnosi się za pośrednictwem organu, który wydał interpretację (art. 54 § 1)
+□ Termin i tryb skargi do WSA — → `view JUR:pisma-proste-spm-podatkowa-tryb` (sekcja „references/SPM-interpretacja-podatkowa.md — tryb interpretacji indywidualnej (Ordynacja podatkowa)”)
 ⛔ KOREKTA 2026-09-16m: poprzednia wersja podawała „14 DNI (art. 53 § 3 PPSA — <!-- T28-OK: cytat opisowy — dokumentacja korekty -->
   termin krótszy niż standardowe 30 dni)". Art. 53 § 3 to 6 miesięcy dla
   prokuratora, RPO i RPD — skrócony termin nie istnieje.
@@ -88,9 +75,9 @@ brzmienie cytuj z ELI, nie z modułu.
 ```
 □ WIĄŻĄCA INFORMACJA STAWKOWA (WIS) — dla klasyfikacji towaru/usługi
   na potrzeby STAWKI VAT — INNY tryb niż zwykła interpretacja
-□ OPINIA ZABEZPIECZAJĄCA — ochrona przed zastosowaniem GAAR, opłata
-  25 000 zł, termin 6 miesięcy — dla PLANOWANYCH transakcji o dużej
-  skali/złożoności
+□ OPINIA ZABEZPIECZAJĄCA — ochrona przed zastosowaniem GAAR — dla
+  PLANOWANYCH transakcji o dużej skali/złożoności (opłata i termin:
+  `JUR:pisma-proste-spm-podatkowa-tryb`)
 □ OBJAŚNIENIA PODATKOWE — wydawane przez MF, np. fundamentalne dla
   ulgi IP Box (objaśnienia z 15.07.2019 r.)
 ```
@@ -100,11 +87,10 @@ brzmienie cytuj z ELI, nie z modułu.
 ```
 □ Czy opis stanu faktycznego/zdarzenia przyszłego jest WYCZERPUJĄCY
 □ Czy zaproponowano WŁASNE stanowisko (nie samo pytanie)
-□ Czy uiszczono opłatę 40 zł (wielokrotność przy kilku pytaniach)
+□ Czy uiszczono opłatę (wielokrotność przy kilku stanach faktycznych — `JUR:pisma-proste-spm-podatkowa-tryb`)
 □ Czy klient rozumie RÓŻNICĘ między interpretacją indywidualną (jego
   własna sprawa) a WIS/opinią zabezpieczającą (inne tryby, inne opłaty)
-□ Przy ZASKARŻENIU — skarga do WSA w 30 DNI od doręczenia interpretacji (art. 53 § 1
-  PPSA, ELI t.j. Dz.U. 2026 poz. 143; poprawione 2026-12-03 — zgł. #168)
+□ Przy ZASKARŻENIU — termin skargi do WSA z `JUR:pisma-proste-spm-podatkowa-tryb`
 
 ---
 
