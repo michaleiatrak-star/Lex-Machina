@@ -626,7 +626,7 @@ MECHANIZM (art. 647¹ KC — brzmienie od 2025-12-04, Dz.U. 2025 poz. 1508; stos
   → Inwestor odpowiada tylko do wysokości wynagrodzenia GW (art. 647¹ §3 KC)
   → Formularz sprzeciwu i zgłoszenia: wyłącznie forma pisemna!
 → ZAWSZE wymagaj pisemnego zgłoszenia podwykonawcy inwestorowi przed rozpoczęciem robót
-→ Dokumentuj brak sprzeciwu (brak odpowiedzi w 30 dniach = odpowiedzialność inwestora)
+→ Dokumentuj brak sprzeciwu (brak sprzeciwu w terminie z art. 647¹ § 1¹ KC = odpowiedzialność inwestora; termin: 30 dni od doręczenia zgłoszenia, chyba że umowa inwestora z wykonawcą zastrzega krótszy — sprawdź umowę)
 → Weryfikuj: ELI (RZĄD 1) → KC art. 647¹ (t.j. Dz.U. 2026 poz. 795)
 ```
 
