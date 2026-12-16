@@ -1,7 +1,7 @@
 # Moduł — Prawo geologiczne i górnicze
 
 **Akt:** POS (Prawo ochrony środowiska) — t.j. Dz.U. 2026 poz. 1453 (zm. po t.j.: 2026/1632 [OD 2026-12-22: 2026/1632] — art. 195, 215, 216, 378, 380; 2026/1604 [OD 2027-01-01: 2026/1604] — art. 421l).
-**Akt:** UOOS (ustawa o udostępnianiu informacji o środowisku, udziale społeczeństwa i ocenach oddziaływania na środowisko) — t.j. Dz.U. 2026 poz. 670 (zm. po t.j.: 2026/1097 od 2026-09-02 — art. 1, 2, 15, 17a, 17b, 20, 39b, 72; 2026/1157 od 2026-09-16 — art. 21; 2026/875 [OD 2027-01-01: 2026/875] — art. 21, 59a, 63, 72, 72a, 72b, 72c, 74).
+**Akt:** UOOS (ustawa o udostępnianiu informacji o środowisku, udziale społeczeństwa i ocenach oddziaływania na środowisko) — t.j. Dz.U. 2026 poz. 670 (zm. po t.j.: 2026/1097 od 2026-09-02 — art. 72; 2026/1157 od 2026-09-16 — art. 21; 2026/875 [OD 2027-01-01: 2026/875] — art. 21, 59a, 63, 72, 72a, 72b, 72c, 74).
 **Akt:** PrGG (Prawo geologiczne i górnicze) — t.j. Dz.U. 2026 poz. 69.
 **Akt:** PrGeod (Prawo geodezyjne i kartograficzne) — t.j. Dz.U. 2026 poz. 1389.
 **Akt:** UGN (ustawa o gospodarce nieruchomościami) — t.j. Dz.U. 2026 poz. 399 (zm. po t.j.: 2026/912 od 2026-07-31 — art. 10; 2026/875 [OD 2027-01-01: 2026/875] — art. 93; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 37).

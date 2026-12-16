@@ -1,6 +1,6 @@
 # mod-CZ-ip-media-internet-dobra-osobiste.md — IP, media, Internet, dobra osobiste i platformy
 
-**Akt:** USUDE (ustawa o świadczeniu usług drogą elektroniczną) — t.j. Dz.U. 2024 poz. 1513 (zm. po t.j.: 2026/1296 od 2026-11-06 — art. 1, 2, 2a, 3, 4, 7, 9, 11, 12, 13, 14, 15, 15a, 16, 17, 18, 20, 21, 22, 22zj).
+**Akt:** USUDE (ustawa o świadczeniu usług drogą elektroniczną) — t.j. Dz.U. 2024 poz. 1513 (zm. po t.j.: 2026/1296 od 2026-11-06 — art. 1, 2, 3, 12–15 (uchylone), 15a–15f (dodane), 22a–22zzs (dodane)).
 **Akt:** PrAut (ustawa o prawie autorskim i prawach pokrewnych) — t.j. Dz.U. 2025 poz. 24 (zm. po t.j.: 2026/1296 od 2026-11-06 — art. 22¹ ust. 3; 2026/1477 od 2026-11-10 — art. 35¹, 127¹, 127² (dodany)).
 **Akt:** PWP (Prawo własności przemysłowej) — t.j. Dz.U. 2023 poz. 1170 (zm. po t.j.: 2026/1296 od 2026-11-06 — art. 296).
 **Akt:** KC (Kodeks cywilny) — t.j. Dz.U. 2026 poz. 795.
