@@ -77,4 +77,4 @@ Zastosowanie: parkingi P&R, autostrady, stadiony, sieci wod-kan z opłatami,
 
 **Powiązania:** `mod-PZP-zamowienia-publiczne-KIO` | `analizator-umow-v1` | `dr-08` (JST jako strona PPP)
 
-**Źródła:** https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20231688 | https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20230000140
+**Źródła:** https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20230001637 (PPP, t.j.) | https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001688 (koncesja, t.j.) (KOREKTA 2026-12-16: było WDU20231688 — ustawa planistyczna — i WDU20230000140 — wygasły t.j.)

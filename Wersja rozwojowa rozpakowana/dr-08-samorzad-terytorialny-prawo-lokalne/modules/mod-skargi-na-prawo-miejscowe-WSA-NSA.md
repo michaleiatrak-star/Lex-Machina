@@ -1,6 +1,6 @@
 # mod-skargi-na-prawo-miejscowe-WSA-NSA
 
-**Akt:** USG (ustawa o samorządzie gminnym) — t.j. Dz.U. 2026 poz. 662 (zm. po t.j.: 2026/912 od 2026-07-31 — art. 10b; 2026/1273 [OD 2027-03-30: 2026/1273] — art. 1, 36, 37, 37d, 37e).
+**Akt:** USG (ustawa o samorządzie gminnym) — t.j. Dz.U. 2026 poz. 662 (zm. po t.j.: 2026/912 od 2026-07-31 — art. 10b; 2026/1273 [OD 2027-03-30: 2026/1273] — art. 36, 37, 37e (dodany)).
 **Akt:** USP (ustawa o samorządzie powiatowym) — t.j. Dz.U. 2025 poz. 1684 (zm. po t.j.: 2026/252 od 2026-04-03 — art. 6a, 6b; 2026/912 od 2026-07-31 — art. 6b).
 **Akt:** USW (ustawa o samorządzie województwa) — t.j. Dz.U. 2026 poz. 720.
 **Akt:** UWoj (ustawa o wojewodzie i administracji rządowej w województwie) — t.j. Dz.U. 2025 poz. 428.

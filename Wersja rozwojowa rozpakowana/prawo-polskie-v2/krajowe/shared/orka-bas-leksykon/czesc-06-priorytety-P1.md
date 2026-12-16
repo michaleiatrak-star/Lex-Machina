@@ -169,8 +169,10 @@ STRONA W POSTĘPOWANIU WZ (sporna wykładnia NSA):
   organ ma obowiązek czynnie ustalać strony i informować
 
 SKUTEK PROCESOWY BŁĘDU:
-  Pominięcie strony = nieważność decyzji WZ (KPA art. 156 §1 pkt 2 — brak strony
-  w postępowaniu + art. 145 §1 pkt 4 — wznowienie)
+  Pominięcie strony = podstawa WZNOWIENIA postępowania (KPA art. 145 §1 pkt 4 —
+  strona bez własnej winy nie brała udziału), nie nieważności (KOREKTA 2026-12-16:
+  było „nieważność, art. 156 §1 pkt 2”; art. 156 §1 pkt 4 dotyczy decyzji skierowanej
+  do osoby niebędącej stroną; KPA t.j. Dz.U. 2025 poz. 1691)
   Właściciel pominięty = prawo do wznowienia postępowania (termin: 1 miesiąc
   od dnia dowiedzenia się o decyzji)
 
