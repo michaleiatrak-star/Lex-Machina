@@ -85,7 +85,7 @@ przedłużającej okres obowiązywania).
 | Nazwa potoczna | Ustawa | Cel/zakres |
 |---|---|---|
 | specustawa drogowa | z 10.04.2003 o szczególnych zasadach przygotowania i realizacji inwestycji w zakresie dróg publicznych | Decyzja ZRID zastępująca kilka odrębnych decyzji administracyjnych; wywłaszczenia pod drogi |
-| specustawa mieszkaniowa | z 5.07.2018 o ułatwieniach w przygotowaniu i realizacji inwestycji mieszkaniowych oraz inwestycji towarzyszących | Uproszczona procedura lokalizacyjna dla inwestycji mieszkaniowych, z pominięciem MPZP |
+| specustawa mieszkaniowa | z 5.07.2018 o ułatwieniach w przygotowaniu i realizacji inwestycji mieszkaniowych oraz inwestycji towarzyszących | Uproszczona procedura lokalizacyjna dla inwestycji mieszkaniowych, z pominięciem MPZP. **Wygasła 1.09.2026** (art. 59 tej ustawy w brzmieniu DU/2026/781; ELI DU/2018/1496: wygaśnięcie aktu); uchwały i sprawy w toku — przepisy przejściowe ustawy 2023/1688 (art. 70, 75–76) i 2026/781 (art. 13) (KOREKTA 2026-12-16: brak wskazania wygaśnięcia) |
 | specustawa koronawirusowa | z 2.03.2020 o szczególnych rozwiązaniach związanych z zapobieganiem, przeciwdziałaniem i zwalczaniem COVID-19... | Szeroki pakiet odstępstw międzybranżowych (terminy, zamówienia, praca zdalna) |
 | specustawa o pomocy obywatelom Ukrainy | z 12.03.2022 o pomocy obywatelom Ukrainy w związku z konfliktem zbrojnym na terytorium tego państwa | Legalizacja pobytu, dostęp do świadczeń, rynku pracy — odstępstwo od ogólnego reżimu cudzoziemskiego |
 | specustawa EURO 2012 | z 7.09.2007 o przygotowaniu finałowego turnieju UEFA EURO 2012 | Wzorzec dla późniejszych specustaw "wydarzeniowych" (ŚDM Kraków i in.) |

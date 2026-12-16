@@ -58,17 +58,24 @@ STATUT = akt prawa miejscowego:
 
 ```
 Obywatelska inicjatywa uchwałodawcza (art. 41a USG — weryfikuj w ELI (RZĄD 1)):
-  → Gmina z ≥ 5 000 mieszkańców: inicjatywa uchwałodawcza grupy mieszkańców
-  → Próg podpisów: określony w statucie (min. 100 podpisów w miastach)
-  → Procedura: zebranie podpisów → złożenie wniosku → obowiązek rozpatrzenia
+  → Każda gmina; grupa mieszkańców z czynnym prawem wyborczym do rady:
+    ≥100 osób (gmina do 5000 mieszk.), ≥200 (do 20 000), ≥300 (powyżej
+    20 000) — art. 41a ust. 2; szczegóły — uchwała rady (ust. 5)
+  → Procedura: zebranie podpisów → złożenie projektu → obrady na najbliższej
+    sesji, najpóźniej po 3 mies. (ust. 3); projekt uchwały o przystąpieniu
+    do sporządzania aktu planowania przestrzennego — najpóźniej po 3 mies.
+    (ust. 3a, dodany DU/2023/1688)
+  (KOREKTA 2026-12-16: było „Gmina z ≥ 5 000 mieszkańców … Próg podpisów:
+  określony w statucie (min. 100 podpisów w miastach)”; t.j. 2026/662)
 ```
 
 ### Sesje i transparentność
 
 ```
-Obowiązek transmisji i udostępniania nagrań z sesji rady (art. 18b USG — weryfikuj):
+Obowiązek transmisji i udostępniania nagrań z sesji rady (art. 20 ust. 1b USG;
+KOREKTA 2026-12-16: było „art. 18b USG” — art. 18b to skargi/wnioski/petycje; t.j. 2026/662):
   → Transmisja on-line sesji rady gminy
-  → Udostępnienie nagrań na stronie BIP
+  → Udostępnienie nagrań w BIP i na stronie internetowej gminy
 
 Protokoły sesji:
   → Dokumenty publiczne
