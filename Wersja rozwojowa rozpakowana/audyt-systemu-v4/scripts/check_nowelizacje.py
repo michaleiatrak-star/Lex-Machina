@@ -318,13 +318,19 @@ def main() -> int:
                 errors += 1
                 continue
             info = per_act[tj_id]
+            # Nagłówek z kilkoma aktami: nowelizację liczy się tylko w wierszu z t.j. tego aktu (METODYKA, „Znane granice”).
+            scope = head
+            if len(acts) > 1:
+                own = [ln for ln in head.splitlines() if re.search(rf"\b{year}\s*poz\.\s*{pos}\b|\b{year}/{pos}\b", ln)]
+                if own:
+                    scope = "\n".join(own)
             for newer in info["newer_tj"]:
                 found += 1
                 report(f"NOWY_TJ\t{rel}\t{tj_id} -> {newer}")
             for cid, date, prom, title in info["changes"]:
                 tag = short(cid)
                 year_c, pos_c = tag.split("/")
-                mentioned = tag in expand_tags(head) or re.search(rf"{year_c}\s*poz\.\s*{pos_c}\b", head)
+                mentioned = tag in expand_tags(scope) or re.search(rf"{year_c}\s*poz\.\s*{pos_c}\b", scope)
                 if not mentioned:
                     found += 1
                     report(f"BRAK_NOWELIZACJI\t{rel}\t{tj_id}\t{tag} od {date}\t{title[:110]}")
