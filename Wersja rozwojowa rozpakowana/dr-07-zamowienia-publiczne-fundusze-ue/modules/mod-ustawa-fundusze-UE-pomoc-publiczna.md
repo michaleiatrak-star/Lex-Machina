@@ -4,7 +4,7 @@
 **Akt:** NIK (ustawa o Najwyższej Izbie Kontroli) — t.j. Dz.U. 2022 poz. 623 (zm. po t.j.: 2026/26 [OD 2027-01-01: 2026/26] — art. 92, 93).
 **Akt:** URIO (ustawa o regionalnych izbach obrachunkowych) — t.j. Dz.U. 2025 poz. 7.
 **Akt:** UFP (ustawa o finansach publicznych) — t.j. Dz.U. 2026 poz. 1447 (zm. po t.j.: 2026/1556 od 2026-12-10 — art. 50; 2026/1590 [OD 2027-01-01: 2026/1590] — art. 53, 54).
-**Akt:** UZRFE (ustawa o zasadach realizacji zadań finansowanych ze środków europejskich 2021–2027) — t.j. Dz.U. 2025 poz. 1733 (zm. po t.j.: 2026/1605 [OD 2026-12-18: 2026/1605] — art. 92).
+**Akt:** UZRFE (ustawa o zasadach realizacji zadań finansowanych ze środków europejskich 2021–2027) — t.j. Dz.U. 2025 poz. 1733 (zm. po t.j.: 2025/1844 od 2026-01-01 — art. 84 (uchylony); 2026/912 od 2026-07-31 — art. 34; 2026/1605 [OD 2026-12-18: 2026/1605] — art. 92).
 **Akt:** UPSPP (ustawa o postępowaniu w sprawach dotyczących pomocy publicznej) — t.j. Dz.U. 2026 poz. 500 (zm. po t.j.: 2026/1605 [OD 2026-12-18: 2026/1605] — art. 2, 39a–39e; 2026/1605 [OD 2028-01-01: 2026/1605] — art. 37).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).

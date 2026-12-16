@@ -7,7 +7,7 @@
 **Akt:** UBZZ (ustawa o bezpieczeństwie żywności i żywienia) — t.j. Dz.U. 2026 poz. 1399.
 **Akt:** UJHAR (ustawa o jakości handlowej artykułów rolno-spożywczych) — t.j. Dz.U. 2023 poz. 1980 (zm. po t.j.: 2026/1154 od 2026-09-16 — art. 2, 3, 4, 10, 12, 12a, 13, 14, 15a, 15b, 15d, 17, 17a, 17d, 17e (dodany), 18, 20, 23a (dodany), 24, 24d, 24e (dodane), 25, 27a, 29, 30, 31, 32, 35, 39, 39f–39j (dodane, rozdz. 4b), 39k (dodany), 40, 40a, 40b).
 **Akt:** UPPZ (ustawa o produktach pochodzenia zwierzęcego) — t.j. Dz.U. 2026 poz. 981.
-**Akt:** UIW (ustawa o Inspekcji Weterynaryjnej) — t.j. Dz.U. 2024 poz. 12.
+**Akt:** UIW (ustawa o Inspekcji Weterynaryjnej) — t.j. Dz.U. 2024 poz. 12 (zm. po t.j.: 2025/1795 od 2026-03-18 — art. 1, 2, 3, 4, 4b (dodany), 5, 8a, 12, 13, 14, 14c (uchylony), 15c, 15d–15e (uchylone), 15i, 16, 17, 18, 21, 21b (dodany), 24a–24d (dodane), 25, 25a, 25e, 25f, 25h–25j (dodane, rozdz. 3a), 30, 31, 37b (dodany)).
 **Akt:** UZZw (ustawa o zdrowiu zwierząt) — akt pierwotny, bez t.j.: Dz.U. 2025 poz. 1795.
 **Akt:** UARiMR (ustawa o Agencji Restrukturyzacji i Modernizacji Rolnictwa) — t.j. Dz.U. 2026 poz. 942 (zm. po t.j.: 2026/1605 [OD 2028-01-01: 2026/1605] — art. 27a, 39a).
 **Akt:** UPSWPR (ustawa o Planie Strategicznym dla Wspólnej Polityki Rolnej 2023–2027) — t.j. Dz.U. 2026 poz. 1462.
