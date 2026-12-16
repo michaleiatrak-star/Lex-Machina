@@ -353,6 +353,16 @@ KROK 2: Weryfikacja online — sekwencja ŹRÓDEŁ (zatrzymaj się na pierwszym 
 
 KROK 3: Znajdź artykuł → odczytaj AKTUALNE brzmienie ze źródła
 KROK 4: Sprawdź datę "stan na dzień" — czy obowiązuje w dacie zdarzenia?
+  Data dobierana do KAŻDEGO przepisu osobno (dodano 2026-12-16, test CLI X P 19/26:
+  wszystkie przepisy, także KPC pisma składanego dziś, sprawdzono na dzień jednego
+  zdarzenia z 2024 r. i opisano starym t.j.):
+  - przepis materialny rozstrzygający zdarzenie → brzmienie z dnia TEGO zdarzenia;
+    kilka zdarzeń w różnych datach → osobna data dla każdego;
+  - przepis procesowy o czynności dokonywanej teraz (KPC, KPK, KPA, PPSA, KPW, procedura
+    KKS; terminy, forma i treść pisma, wnioski dowodowe, właściwość) → brzmienie z dnia
+    czynności (aktualne), chyba że przepisy przejściowe ustawy zmieniającej stanowią
+    inaczej — wtedy wskaż je i sprawdź w ELI;
+  - przy weryfikacji narzędziem: `asOf` tylko dla przepisów z pierwszej grupy.
 KROK 5: Zapisz pełne oznaczenie wg prawo-polskie-v2/krajowe/shared/FORMAT-CYTOWANIA.md:
         art. X § Y ustawy z dnia [...] r. o [...] (Dz. U. z RRRR r. poz. N)
 KROK 5A: Dołącz URL źródła do logu weryfikacji / części roboczej, nie do treści pisma
