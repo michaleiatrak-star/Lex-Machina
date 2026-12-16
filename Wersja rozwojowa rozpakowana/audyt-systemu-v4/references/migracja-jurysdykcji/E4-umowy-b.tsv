@@ -1,0 +1,28 @@
+# Wiersze wydzielone z analizator-umow-v1 (grupa umowy-b, 2026-12-16) do modułów prawo-polskie-moduly-v1/krajowe/analizator-umow-v1.
+# klucz	przepis (regex)	termin (regex, dowolna z form)	opis
+JUR:umowy-lifecycle-kc	art\.\s*114	30\ dni	KC miesiąc bez ciągłości
+JUR:umowy-lifecycle-kc	art\.\s*113	15\ dni	KC termin półmiesięczny
+JUR:umowy-missing-clause-podstawy	art\.\s*27\s*ust\.\s*1	14\ dni	u.p.k. odstąpienie
+JUR:umowy-missing-clause-podstawy	art\.\s*27\s*ust\.\s*2	30\ dni	u.p.k. odstąpienie przy nieumówionej wizycie
+JUR:umowy-missing-clause-podstawy	art\.\s*7a\s*ust\.\s*1	14\ dni	u.p.k. odpowiedź na reklamację
+JUR:umowy-missing-clause-podstawy	art\.\s*101²\s*§\s*3	25%	KP odszkodowanie za zakaz konkurencji
+JUR:umowy-ryzyko-kwant-kc-odsetki	art\.\s*359\s*§\s*2\s*KC	3,5\ pp	KC odsetki ustawowe
+JUR:umowy-ryzyko-kwant-kc-odsetki	art\.\s*481\s*§\s*2\s*KC	5,5\ pp	KC odsetki za opóźnienie
+JUR:umowy-ryzyko-kwant-kc-odsetki	art\.\s*359\s*§\s*2¹	2\ ×	KC odsetki maksymalne
+JUR:umowy-ryzyko-kwant-kc-odsetki	art\.\s*481\s*§\s*2¹	2\ ×	KC odsetki maksymalne za opóźnienie
+JUR:umowy-generator-hr-rodo-podstawy	art\.\s*104\s*KP	50\ pracowników|20–49	KP próg regulaminu pracy
+JUR:umowy-generator-hr-rodo-podstawy	art\.\s*104³	2\ tygodniach	KP wejście w życie regulaminu pracy
+JUR:umowy-generator-hr-rodo-podstawy	art\.\s*14\s*ust\.\s*3\s*RODO	w\ ciągu\ miesiąca	RODO termin informacji z innych źródeł
+JUR:umowy-ius-cogens-katalog	art\.\s*7\s*ust\.\s*2\b	60\ dni	u.p.n.o.t.h. termin zapłaty B2B
+JUR:umowy-ius-cogens-katalog	art\.\s*7\s*ust\.\s*2a	60\ dni	u.p.n.o.t.h. duży przedsiębiorca wobec MŚP
+JUR:umowy-ius-cogens-katalog	art\.\s*8\s*ust\.\s*2	30\ dni	u.p.n.o.t.h. podmiot publiczny
+JUR:umowy-ius-cogens-katalog	art\.\s*7\s*ust\.\s*3a	120\ dni	u.p.n.o.t.h. odstąpienie przy terminie ponad 120 dni
+JUR:umowy-poufnosc-podstawy	art\.\s*5b	18\.06\.2026	u.r.p. tajemnica a organ nadzorczy RODO
+JUR:umowy-poufnosc-podstawy	art\.\s*16b	17\.10\.2026	p.o.a. tajemnica a organ nadzorczy RODO
+JUR:umowy-regulatory-horizon-status	art\.\s*111\s*ust\.\s*4	02\.12\.2026	AI Act art. 50 ust. 2 dla systemów sprzed 02.08.2026
+JUR:umowy-regulatory-horizon-status	art\.\s*6\s*ust\.\s*1	02\.08\.2028	AI Act wysokie ryzyko zał. I
+JUR:umowy-regulatory-horizon-status	art\.\s*33\s*ust\.\s*1	12\ miesięcy	KSC nowelizacja 2026/252 obowiązki podmiotów
+JUR:umowy-regulatory-horizon-status	art\.\s*37\s*ust\.\s*1	26\.07\.2028	CSDDD transpozycja
+JUR:umowy-regulatory-horizon-status	Art\.\s*14	11\.09\.2026	CRA zgłaszanie podatności
+JUR:umowy-regulatory-horizon-status	Art\.\s*3\s*ust\.\s*1	12\.09\.2026	Data Act produkty skomunikowane
+JUR:umowy-generator-korporacyjne-podstawy	art\.\s*243\s*§\s*2	2026-12-03	KSH forma dokumentowa pełnomocnictwa

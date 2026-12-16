@@ -192,11 +192,8 @@ KARY DZIENNE (weryfikuj zawsze w aktualnej umowie):
   Naruszenie poufności:             jednorazowe 10–50 000 PLN lub % przychodu
   Naruszenie zakazu konkurencji:    3–12 × miesięczne wynagrodzenie/fee
 
-  LIMITY KARY UMOWNEJ (weryfikuj: ELI (RZĄD 1) → KC → art. 484):
-  KC nie ustala maksimum → strony mogą ustalić dowolną stawkę
-  MIARKOWANIE (art. 484 §2 KC): sąd może obniżyć gdy:
-    (a) zobowiązanie wykonane w znacznej części LUB
-    (b) kara rażąco wygórowana
+  LIMITY KARY UMOWNEJ I MIARKOWANIE:
+  → `view JUR:umowy-ryzyko-kwant-kc-odsetki` (sekcja „mod-shared-ryzyko-kwant.md — kara umowna, zakres odszkodowania, odsetki (KC)”, RK.3)
   → Kara >30% wartości umowy → wysokie ryzyko miarkowania przez sąd
   → PRAKTYKA SN: kary dzienne kumulowane bez limitu → miarkowanie niemal pewne
 ```
@@ -207,8 +204,7 @@ KARY DZIENNE (weryfikuj zawsze w aktualnej umowie):
 
 ```
 PROBLEM: Umowa nie zawiera limitu odpowiedzialności (cap liability).
-→ Odpowiedzialność = rzeczywista szkoda + utracone korzyści (art. 361 §2 KC)
-  Weryfikuj: ELI (RZĄD 1) → KC → art. 361
+→ Zakres odszkodowania: `view JUR:umowy-ryzyko-kwant-kc-odsetki` (sekcja „mod-shared-ryzyko-kwant.md — kara umowna, zakres odszkodowania, odsetki (KC)”, RK.4)
 
 SZACOWANIE WORST CASE dla nieograniczonej odpowiedzialności:
 
@@ -237,8 +233,7 @@ REKOMENDACJA LIMITU (cap liability):
    jest ograniczona do [kwoty/wartości umowy/12-krotności wynagrodzenia
    miesięcznego], z wyłączeniem szkód wyrządzonych umyślnie."
   
-  Weryfikuj dopuszczalność ograniczenia: KC art. 473 §2 — wyłączenie
-  odpowiedzialności za szkodę umyślną jest zawsze bezskuteczne.
+  Weryfikuj dopuszczalność ograniczenia: `view JUR:umowy-ryzyko-kwant-kc-odsetki` (sekcja „mod-shared-ryzyko-kwant.md — kara umowna, zakres odszkodowania, odsetki (KC)”, RK.4)
 ```
 
 ---
@@ -246,21 +241,12 @@ REKOMENDACJA LIMITU (cap liability):
 ## RK.5 ANALIZA KLAUZULI ODSETEK
 
 ```
-ODSETKI USTAWOWE (weryfikuj ZAWSZE aktualne stawki w NBP/ISAP):
-  Podstawa: KC art. 359 — weryfikuj: ELI (RZĄD 1)
-  Stawka ustawowa = stopa referencyjna NBP + 3,5 pp
-  Stawka ustawowa za opóźnienie = stopa referencyjna NBP + 5,5 pp
-  Odsetki maksymalne — DWA odrębne limity (KC t.j. Dz.U. 2026 poz. 795, ELI 2026-12-03):
-    • kapitałowe z czynności prawnej: 2 × odsetki ustawowe (art. 359 § 2^1)
-    • za opóźnienie: 2 × odsetki ustawowe za opóźnienie (art. 481 § 2^1)
-  (wcześniej jedna stawka „2× za opóźnienie” — zgł. #168)
+ODSETKI USTAWOWE, MAKSYMALNE I W TRANSAKCJACH HANDLOWYCH:
+  → `view JUR:umowy-ryzyko-kwant-kc-odsetki` (sekcja „mod-shared-ryzyko-kwant.md — kara umowna, zakres odszkodowania, odsetki (KC)”, RK.5)
   
   ⚠ STAWKA NBP ZMIENIA SIĘ — zawsze sprawdzaj aktualne dane:
   web_search "stopa referencyjna NBP [bieżący miesiąc rok]"
   
-  Odsetki w transakcjach handlowych (B2B):
-  Ustawa o przeciwdziałaniu nadmiernym opóźnieniom w transakcjach handlowych
-  Weryfikuj: ELI (RZĄD 1) → t.j. Dz.U. 2023 poz. 1790
 
 KALKULATOR ODSETEK:
   Kwota zaległa: [X] PLN

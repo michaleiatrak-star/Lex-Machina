@@ -21,12 +21,10 @@
 
 ## IC.1 GRANICE SWOBODY UMÓW (art. 353¹ KC)
 
-Swoboda umów ma trzy granice: **ustawę, właściwość (naturę) stosunku prawnego
-i zasady współżycia społecznego.** Klauzula, która przekracza te granice, jest
-**nieważna** (art. 58 § 1 lub § 3 KC — weryfikuj brzmienie przez R1) —
-niezależnie od tego, co strony podpisały i czy klauzula była negocjowana.
-To inna kategoria wady niż "ryzyko biznesowe" z Modułu D: nie da się jej
-wynegocjować ani zaakceptować świadomie, bo prawo na to nie pozwala.
+→ `view JUR:umowy-ius-cogens-katalog` (sekcja „IC.1 Granice swobody umów (art. 353¹ KC)”)
+
+Klauzula przekraczająca granice swobody umów to inna kategoria wady niż "ryzyko biznesowe"
+z Modułu D: nie da się jej wynegocjować ani zaakceptować świadomie, bo prawo na to nie pozwala.
 
 ## IC.2 KATALOG TYPOWYCH PRÓB OBEJŚCIA — bramka wstępna
 
@@ -36,40 +34,11 @@ nieważność, nie "ryzyko do rozważenia"). **Każdy artykuł zweryfikuj przez 
 przed umieszczeniem w raporcie — poniższa tabela to mapa robocza, nie źródło
 do cytowania z pamięci.**
 
-| Czego nie można (norma bezwzględna) | Typowa próba obejścia w tekście umowy |
-|---|---|
-| wyłączyć odpowiedzialności za szkodę wyrządzoną **umyślnie** (art. 473 § 2 KC) | „nie ponosi odpowiedzialności za jakiekolwiek szkody" / limit obejmujący wprost winę umyślną |
-| zastrzec karę umowną za zobowiązanie **pieniężne** (art. 483 § 1 KC) | „kara umowna za opóźnienie w zapłacie" (należą się odsetki, nie kara) |
-| pozbawić dłużnika prawa żądania **miarkowania** rażąco wygórowanej kary (art. 484 § 2 KC) | „Strony wyłączają możliwość miarkowania kary umownej" |
-| umownie skrócić/wydłużyć **terminy przedawnienia** (art. 119 KC) | „roszczenia przedawniają się po 6 miesiącach", gdy ustawa daje dłużej |
-| zbyć/zrzec się **autorskich praw osobistych** — niezbywalne (art. 16 PrAut) | „przenosi wszelkie prawa autorskie, w tym osobiste" (można zobowiązać do niewykonywania, nie przenieść) |
-| przenieść praw majątkowych **bez wskazania pól eksploatacji** (art. 41 ust. 2 PrAut) | „przenosi wszelkie prawa bez ograniczeń" — brak katalogu pól = brak skutku rozporządzającego |
-| dowolnie wydłużać **terminy zapłaty** B2B ponad granice ustawy o przeciwdziałaniu nadmiernym opóźnieniom | „termin płatności 120 dni" bez uzasadnienia niebudzącego rażącej nieuczciwości wobec wierzyciela |
-| powierzyć przetwarzanie danych osobowych **bez umowy powierzenia** (art. 28 RODO) | „Wykonawca może przetwarzać dane w dowolnym celu" / trenowanie modelu AI na danych klienta bez podstawy |
-| ukształtować stosunek sprzecznie z **zasadami współżycia społecznego** (art. 353¹ + 58 § 2 KC) | rażąca, jednostronna asymetria bez uzasadnienia gospodarczego |
-
-**Uwaga B2B vs konsument:** rękojmię **można** w B2B umownie ograniczyć lub
-wyłączyć (art. 558 § 1 KC) — to nie jest naruszenie ius cogens w tej relacji.
-Wobec konsumenta — nie można. Nie myl obu reżimów.
+→ `view JUR:umowy-ius-cogens-katalog` (sekcja „IC.2 Katalog typowych prób obejścia” — tabela i uwaga B2B vs konsument)
 
 ## IC.3 PRZEDSIĘBIORCA — OSOBA FIZYCZNA (art. 385⁵ KC)
 
-Art. 385⁵ § 1 KC [VER: ELI DU/1964/93 przez Leksio SIP, brzmienie od 2026-05-19, odczyt 2026-12-08]:
-art. 385¹–385³ KC (niedozwolone postanowienia) stosuje się do **osoby fizycznej** zawierającej umowę
-**bezpośrednio związaną z jej działalnością gospodarczą**, gdy **z treści tej umowy wynika**, że nie ma ona
-dla niej **charakteru zawodowego**, wynikającego w szczególności z przedmiotu działalności udostępnionego
-w CEIDG. Przesłanki łącznie:
-
-1. strona jest osobą fizyczną prowadzącą działalność (także wspólnik spółki cywilnej działający jako przedsiębiorca) —
-   **status mikroprzedsiębiorcy nie jest przesłanką**, liczba zatrudnionych i obroty nie mają znaczenia;
-2. umowa jest bezpośrednio związana z jej działalnością gospodarczą;
-3. brak charakteru zawodowego ma **wynikać z treści umowy** — punkt odniesienia: przedmiot działalności w CEIDG
-   (sprawdź wpis, nie zakładaj).
-
-§ 1¹: gdy z treści umowy nie wynika, czy ma ona charakter zawodowy, osoba ta najpóźniej przy zawarciu może
-złożyć **oświadczenie**, że umowa ma albo nie ma dla niej charakteru zawodowego; druga strona nie może
-uzależnić zawarcia umowy od złożenia oświadczenia. W audycie sprawdź, czy takie oświadczenie jest w umowie
-lub załączniku i czy nie zostało wymuszone (warunek zawarcia = flaga).
+→ `view JUR:umowy-ius-cogens-katalog` (sekcja „IC.3 Przedsiębiorca — osoba fizyczna (art. 385⁵ KC)” — przesłanki i oświadczenie z § 1¹)
 
 **Kiedy podnieść:** np. software house sprzedaje usługę IT jednoosobowej kancelarii adwokackiej, a z umowy
 i CEIDG wynika, że IT nie jest przedmiotem działalności kancelarii. Wtedy uruchom **dodatkowo** skan klauzul

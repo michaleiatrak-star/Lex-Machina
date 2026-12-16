@@ -13,22 +13,7 @@
 
 ## W.1 PODSTAWA PRAWNA — ART. 65 KC
 
-```
-Weryfikuj aktualne brzmienie: ELI (RZĄD 1) → KC → art. 65
-
-Art. 65 §1 KC:
-  "Oświadczenie woli należy tak tłumaczyć, jak tego wymagają
-   ze względu na okoliczności, w których złożone zostało,
-   zasady współżycia społecznego oraz ustalone zwyczaje."
-
-Art. 65 §2 KC:
-  "W umowach należy raczej badać, jaki był zgodny zamiar stron
-   i cel umowy, aniżeli opierać się na jej dosłownym brzmieniu."
-
-ZASADA: §2 ma pierwszeństwo nad §1 przy interpretacji umów
-→ Wola > Tekst (ale tekst jest punktem wyjścia)
-→ Kombinowana metoda wykładni (SN): subiektywna + obiektywna
-```
+→ `view JUR:umowy-wykladnia-podstawy` (sekcja „mod-shared-wykladnia.md — podstawa prawna wykładni umów (art. 65 i 385 § 2 KC)”, W.1)
 
 ---
 
@@ -93,13 +78,7 @@ POZIOM 3 — WYKŁADNIA OBIEKTYWNA (rozsądny uczestnik obrotu):
 ZASADA: "W razie wątpliwości — na niekorzyść tego, kto klauzulę sformułował"
 
 PODSTAWA PRAWNA:
-  B2C: art. 385 §2 KC — wprost: "niejednoznaczne postanowienia wzorca
-       tłumaczy się na korzyść konsumenta"
-  Weryfikuj: ELI (RZĄD 1) → KC → art. 385 §2
-  
-  B2B: wynika z art. 65 KC przez orzecznictwo SN
-  Weryfikuj: sn.pl → "in dubio contra proferentem" lub "wykładnia umowy 
-             niejasna klauzula autor"
+  → `view JUR:umowy-wykladnia-podstawy` (sekcja „mod-shared-wykladnia.md — podstawa prawna wykładni umów (art. 65 i 385 § 2 KC)”, W.3)
 
 KIEDY STOSOWAĆ:
   □ Klauzula sformułowana przez jedną stronę (wzorzec, OWU, projekt umowy)

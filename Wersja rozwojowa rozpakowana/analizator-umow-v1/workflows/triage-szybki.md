@@ -36,9 +36,10 @@ gdy już wiadomo, że trzeba.
 - przedmiot konkretny, mieszczący się w zakresie działalności klienta,
 - cap odpowiedzialności obecny, w typowym przedziale (zwykle 1–3× rocznego
   wynagrodzenia dla umów B2B usługowych — dostosuj branżowo),
-- wina umyślna i rażące niedbalstwo nie są wyłączone (art. 473 § 2 KC —
-  wyłączenie takie jest nieważne z mocy prawa, ale jego obecność w projekcie
-  to sygnał agresywnej redakcji drugiej strony, nawet jeśli nieskuteczne),
+- wina umyślna i rażące niedbalstwo nie są wyłączone (wyłączenie za szkodę
+  umyślną jest nieważne z mocy art. 473 § 2 KC; ten przepis nie obejmuje
+  rażącego niedbalstwa, którego wyłączenie ocenia się wg art. 58 i 353¹ KC;
+  obecność takich wyłączeń w projekcie to sygnał agresywnej redakcji),
 - terminy płatności w standardzie rynkowym (30–45 dni od FV),
 - forma rozstrzygania sporów obecna i uzgodniona,
 - klauzule poufności proporcjonalne (czas trwania, zakres),

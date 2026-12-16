@@ -95,10 +95,11 @@ KLAUZULE ZALECANE (brak = 🟡 ZALECANE):
 
 ```
 KLAUZULE OBOWIĄZKOWE (brak = 🔴 KRYTYCZNE):
-  □ Prawo do odstąpienia 14 dni (art. 27 u.p.k.)
-  □ Informacja przedkontraktowa (art. 12 u.p.k. — 23 elementy)
-  □ Dane identyfikacyjne przedsiębiorcy (art. 12 ust. 1 pkt 1 u.p.k.)
-  □ Procedura reklamacji + termin rozpatrzenia (14 dni — weryfikuj)
+  □ Prawo do odstąpienia od umowy (termin ustawowy)
+  □ Informacja przedkontraktowa (pełny katalog ustawowy)
+  □ Dane identyfikacyjne przedsiębiorcy
+  □ Procedura reklamacji + termin rozpatrzenia (termin ustawowy)
+  → terminy i podstawy: `view JUR:umowy-missing-clause-podstawy` (sekcja „mod-shared-missing-clause.md — podstawy klauzul obowiązkowych (B2C, umowa o pracę)”, MCD.3)
   □ Polityka zwrotów i reklamacji (rękojmia / niezgodność B2C)
   □ Klauzula dotycząca najniższej ceny z 30 dni (Omnibus)
   □ Informacja o ADR — pozasądowe rozstrzyganie sporów
@@ -173,7 +174,8 @@ KLAUZULE ZALECANE (brak = 🟡 ZALECANE):
 
 ```
 KLAUZULE OBOWIĄZKOWE (brak = 🔴 KRYTYCZNE):
-  □ Rodzaj umowy i czas trwania (art. 29 §1 KP — weryfikuj)
+  □ Rodzaj umowy i czas trwania
+  → elementy obowiązkowe i podstawy: `view JUR:umowy-missing-clause-podstawy` (sekcja „mod-shared-missing-clause.md — podstawy klauzul obowiązkowych (B2C, umowa o pracę)”, MCD.6)
   □ Strony umowy + data zawarcia
   □ Rodzaj pracy / stanowisko
   □ Miejsce wykonywania pracy
@@ -181,9 +183,9 @@ KLAUZULE OBOWIĄZKOWE (brak = 🔴 KRYTYCZNE):
   □ Wymiar czasu pracy
   
 KLAUZULE WAŻNE (brak = 🟠 WAŻNE):
-  □ Zakaz konkurencji (jeśli stosowany) — art. 101¹ KP
+  □ Zakaz konkurencji (jeśli stosowany)
   □ Klauzula poufności (tajemnica pracodawcy)
-  □ Procedura pracy zdalnej (jeśli dopuszczana) — art. 67⁵ KP
+  □ Procedura pracy zdalnej (jeśli dopuszczana)
   □ Benefity + warunki zmiany
   □ Warunki rozwiązania + okresy wypowiedzenia
 ```

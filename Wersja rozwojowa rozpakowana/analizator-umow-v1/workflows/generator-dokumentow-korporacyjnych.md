@@ -39,9 +39,8 @@ w `generator-umowy.md` — nie powtarzaj ich tutaj osobno, zastosuj wprost.
 - czy materia jest zastrzeżona do zgromadzenia wspólników (patrz §2 — katalog
   spraw wymagających uchwały wspólników) — jeśli tak, a użytkownik prosił o
   uchwałę zarządu, **zasygnalizuj to** zamiast generować niewłaściwy dokument,
-- obecni/reprezentowani, ewentualni pełnomocnicy (sprawdź zakaz z art. 243 § 3 KSH
-  dla zgromadzenia wspólników — członek zarządu/pracownik nie może być
-  pełnomocnikiem),
+- obecni/reprezentowani, ewentualni pełnomocnicy (sprawdź ustawowe ograniczenia
+  i formę pełnomocnictwa na zgromadzeniu wspólników → `view JUR:umowy-generator-korporacyjne-podstawy` (sekcja „generator-dokumentow-korporacyjnych.md — pełnomocnictwo i zgromadzenie wspólników”)),
 - numeracja uchwały (kontynuacja serii z poprzednich uchwał tego organu —
   dopytaj o ostatni użyty numer, nie zaczynaj od 1 bez potwierdzenia).
 
@@ -70,8 +69,8 @@ poprzednią serią, potwierdzona przez klienta?”.
 1. **Jaka dokładnie czynność** ma wykonać pełnomocnik? (nie poprzestawaj na
    „sprawy firmowe” — ustal konkretną czynność lub kategorię czynności).
 2. Czy ta czynność wymaga formy szczególnej (akt notarialny, forma pisemna z
-   podpisem poświadczonym itd.)? Jeśli tak → pełnomocnictwo **musi** mieć tę
-   samą formę (art. 99 § 1 KC) — nie generuj zwykłego dokumentu pisemnego, jeśli
+   podpisem poświadczonym itd.)? Jeśli tak → wymagana forma pełnomocnictwa:
+   `view JUR:umowy-generator-korporacyjne-podstawy` (sekcja „generator-dokumentow-korporacyjnych.md — pełnomocnictwo i zgromadzenie wspólników”) — nie generuj zwykłego dokumentu pisemnego, jeśli
    czynność wymaga aktu notarialnego; poinformuj klienta o konieczności wizyty
    u notariusza zamiast tworzyć nieskuteczny dokument.
 3. Zakres: ogólne / rodzajowe / szczególne (tabela w §3 pliku essentialia).

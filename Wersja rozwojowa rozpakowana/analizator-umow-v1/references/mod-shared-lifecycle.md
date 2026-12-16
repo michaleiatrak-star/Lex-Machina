@@ -58,11 +58,8 @@ z commercial-legal-pl v0.8, matematyka-kontraktowa, opracowanie własne):
   □ Przy analizie i przy projekcie umowy: osobna sekcja odpowiedzi (albo załącznik)
     z tabelą powyżej, nie terminy rozproszone w tekście analizy.
   □ Każdy wiersz: postanowienie źródłowe (§ / ust.), zdarzenie początkowe, sposób
-    liczenia, wynik. Reguły KC ✅ [VER: https://api.sejm.gov.pl/eli/acts/DU/2026/795/text.pdf, 2026-11-27]:
-    art. 111 (termin w dniach kończy się z upływem ostatniego dnia; dnia zdarzenia nie
-    liczy się), art. 112 (tygodnie/miesiące/lata — dzień odpowiadający nazwą lub datą,
-    brak takiego dnia → ostatni dzień miesiąca), art. 114 (bez ciągłości: miesiąc = 30
-    dni, rok = 365), art. 115 (koniec w dzień wolny lub sobotę → następny dzień roboczy).
+    liczenia, wynik. Reguły obliczania terminów:
+    → `view JUR:umowy-lifecycle-kc` (sekcja „mod-shared-lifecycle.md — terminy, przedawnienie, kara umowna, odstąpienie i waloryzacja (KC)”, LC.1)
   □ Daty i okresy liczy narzędzie `shared/tools/kontrakt_rachunek.py` (F-215), nie model;
     termin bez zdarzenia początkowego w umowie = ⬛ BRAK_ZRODLA, nie data szacowana.
 ```
@@ -138,7 +135,7 @@ ETAP 2 — NOTICE OF BREACH (wezwanie do naprawy):
   
   Dlaczego pisemnie?
     → Dowód wysłania wezwania (warunek dochodzenia kary umownej)
-    → Przerywa termin przedawnienia (art. 123 KC)
+    → Skutek dla biegu przedawnienia: `view JUR:umowy-lifecycle-kc` (sekcja „mod-shared-lifecycle.md — terminy, przedawnienie, kara umowna, odstąpienie i waloryzacja (KC)”, LC.3)
     → Podstawa do wypowiedzenia z ważnych przyczyn
 
 ETAP 3 — CURE PERIOD:
@@ -153,11 +150,8 @@ ETAP 4 — ESKALACJA:
     □ Wystaw notę obciążeniową / wezwanie do zapłaty kary
   
   ŚCIEŻKA B: Odszkodowanie (gdy brak kary lub szkoda > kara)
-    □ KC art. 484 §1: "W razie niewykonania lub nienależytego wykonania
-       zobowiązania kara umowna należy się wierzycielowi"
-    □ KC art. 484 §1 zd. 2: odszkodowanie ponad karę — TYLKO gdy umowa
-       to przewiduje lub gdy brak klauzuli (wtedy pełne odszkodowanie)
-    Weryfikuj: ELI (RZĄD 1) → KC → art. 484
+    □ Relacja kary umownej i odszkodowania uzupełniającego:
+       → `view JUR:umowy-lifecycle-kc` (sekcja „mod-shared-lifecycle.md — terminy, przedawnienie, kara umowna, odstąpienie i waloryzacja (KC)”, LC.3)
   
   ŚCIEŻKA C: Rozwiązanie umowy
     □ Czy naruszenie jest wystarczająco istotne by uzasadniać rozwiązanie?
@@ -189,8 +183,8 @@ CHECKLIST ROZWIĄZANIA UMOWY:
   [ ] Wypowiedzenie z zachowaniem okresu (umowa na czas nieokreślony)
   [ ] Wypowiedzenie z ważnych przyczyn (bez okresu, umowa na czas określony)
   [ ] Porozumienie stron (natychmiastowe, każdy czas)
-  [ ] Odstąpienie (gdy przewidziane w umowie lub art. 491–493 KC)
-  Weryfikuj: ELI (RZĄD 1) → KC → art. 491 (zwłoka, odstąpienie)
+  [ ] Odstąpienie (umowne lub ustawowe)
+  → podstawy ustawowe: `view JUR:umowy-lifecycle-kc` (sekcja „mod-shared-lifecycle.md — terminy, przedawnienie, kara umowna, odstąpienie i waloryzacja (KC)”, LC.4)
 
 □ OBOWIĄZKI POST-CONTRACTUAL (przeżywające rozwiązanie):
   [ ] Poufność: do kiedy trwa po rozwiązaniu?
@@ -205,7 +199,7 @@ CHECKLIST ROZWIĄZANIA UMOWY:
   [ ] Zaliczki i zadatki → zwrot lub zaliczenie
   [ ] Kary naliczone → potrącenie lub osobne wezwanie
   [ ] Koszty demontażu / usunięcia / przywrócenia stanu
-  [ ] Prowizja za okres po rozwiązaniu (umowy agencyjne — art. 764² KC)
+  [ ] Prowizja za okres po rozwiązaniu (umowy agencyjne — podstawa: `view JUR:umowy-lifecycle-kc`, LC.4)
 
 □ ZWROT I TRANSFER:
   [ ] Dokumenty i materiały Administratora → termin i protokół przekazania
@@ -232,7 +226,7 @@ PROTOKÓŁ ZAKOŃCZENIA UMOWY (rekomendowany):
 W umowach wieloletnich (>2 lata lub >12 miesięcy o podwyższonym ryzyku inflacji):
 
 KLAUZULA WALORYZACYJNA:
-  Podstawa: KC art. 358¹ — weryfikuj: ELI (RZĄD 1) → KC → art. 358¹
+  Podstawa: `view JUR:umowy-lifecycle-kc` (sekcja „mod-shared-lifecycle.md — terminy, przedawnienie, kara umowna, odstąpienie i waloryzacja (KC)”, LC.5)
   
   TYPY:
   □ Indeksacja do wskaźnika (GUS, NBP):
@@ -258,5 +252,5 @@ KLAUZULA WALORYZACYJNA:
 ---
 
 *← Powrót do routingu: `view JUR:umowy-j0-routing`*
-*Podstawa prawna: KC art. 123, 391, 471, 484, 491–493, 358¹ — weryfikuj: ELI (RZĄD 1)*
+*Podstawa prawna: `view JUR:umowy-lifecycle-kc` — weryfikuj: ELI (RZĄD 1)*
 *Powiązane: mod-shared-ryzyko-kwant.md (kwantyfikacja kar), JUR:umowy-shared-fm-hardship*

@@ -29,31 +29,13 @@ sn.pl → fraza "tajemnica przedsiębiorstwa" lub "klauzula poufności" → aktu
 
 ### Dwie odrębne, komplementarne podstawy ochrony
 
-| Podstawa | Źródło | Zakres | Czas trwania | Wymaga umowy? |
-|---|---|---|---|---|
-| Klauzula kontraktowa poufności (NDA) | art. 353¹ KC (swoboda umów) | Wszystko, co strony zdefiniują jako Informacje Poufne — może być szersze niż tajemnica przedsiębiorstwa | Wg umowy — brak automatycznego przedłużenia po jej wygaśnięciu bez wyraźnego zastrzeżenia | TAK — bez klauzuli/umowy brak tej podstawy |
-| Tajemnica przedsiębiorstwa | art. 11 ust. 2 UZNK | Wyłącznie informacje spełniające 3 przesłanki ustawowe (patrz K.1a) | Bezterminowo, dopóki spełnione przesłanki (wartość gospodarcza + poufność faktyczna) | NIE — ochrona ustawowa niezależna od umowy, ale umowa ułatwia dowód spełnienia przesłanek |
+→ `view JUR:umowy-poufnosc-podstawy` (sekcja „K.1 Dwie odrębne, komplementarne podstawy ochrony”)
 
 **KLUCZOWA ZASADA:** te dwie podstawy się NIE wykluczają, tylko uzupełniają. Klauzula
 kontraktowa powinna być redagowana świadomie względem obu — patrz K.3 Pułapka K-6.
 
 ### K.1a Przesłanki tajemnicy przedsiębiorstwa (art. 11 ust. 2 UZNK)
-```
-Informacja stanowi tajemnicę przedsiębiorstwa TYLKO gdy spełnia ŁĄCZNIE:
-□ Ma charakter techniczny, technologiczny, organizacyjny przedsiębiorstwa lub
-  inną informację posiadającą wartość gospodarczą
-□ Jako całość lub w szczególnym zestawieniu i zbiorze elementów nie jest
-  powszechnie znana osobom zwykle zajmującym się tym rodzajem informacji
-  ani nie jest łatwo dostępna dla takich osób
-□ Uprawniony podjął, przy zachowaniu należytej staranności, DZIAŁANIA w celu
-  utrzymania jej w poufności
-
-BRAK KTÓREJKOLWIEK przesłanki = informacja NIE jest tajemnicą przedsiębiorstwa,
-niezależnie od tego, czy strony nazwały ją "poufną" w umowie. Sama klauzula
-kontraktowa (K.1, wiersz pierwszy) wciąż może ją chronić — ale na innej podstawie
-i z innymi konsekwencjami (np. bez odrębnych roszczeń z UZNK: zakazowego,
-o usunięcie skutków naruszenia, o wydanie bezpodstawnie uzyskanych korzyści).
-```
+→ `view JUR:umowy-poufnosc-podstawy` (sekcja „K.1a Przesłanki tajemnicy przedsiębiorstwa (art. 11 ust. 2 u.z.n.k.)”)
 
 ---
 
@@ -215,22 +197,7 @@ przepis szczególny wobec niniejszej klauzuli poufności." Patrz też
 
 ```
 TAJEMNICA ZAWODOWA RADCY PRAWNEGO I ADWOKATA
-  u.r.p. (t.j. Dz.U. 2024 poz. 499 ze zm.) ✅ [VER: https://api.sejm.gov.pl/eli/acts/DU/2024/499/text.pdf, 2026-11-27]:
-  art. 3 ust. 3 — obowiązek zachowania w tajemnicy „wszystkiego, o czym dowiedział się
-  w związku z udzieleniem pomocy prawnej”; ust. 4 — nie może być ograniczony w czasie;
-  ust. 5 — brak zwolnienia co do faktów poznanych przy udzielaniu pomocy prawnej lub
-  prowadzeniu sprawy.
-  art. 3 ust. 6 w brzmieniu od 01.10.2026 (Dz.U. 2026 poz. 846, art. 3) ✅ [VER: https://api.sejm.gov.pl/eli/acts/DU/2026/846/text.pdf, 2026-11-27]:
-  wyjątek WYŁĄCZNIE dla informacji udostępnianych na podstawie przepisów o przeciwdziałaniu
-  praniu pieniędzy i finansowaniu terroryzmu (wyjątek z Ordynacji podatkowej usunięty).
-  art. 5b (od 18.06.2026, Dz.U. 2026 poz. 731) ✅ [VER: https://api.sejm.gov.pl/eli/acts/DU/2026/731/text.pdf, 2026-11-27] — tajemnica z art. 3
-  ust. 3–6 nie ustaje, gdy ujawnienia żąda organ nadzorczy w rozumieniu art. 4 pkt 22 RODO.
-  Prawo o adwokaturze (t.j. Dz.U. 2024 poz. 1564 ze zm.) ✅ [VER: https://api.sejm.gov.pl/eli/acts/DU/2024/1564/text.pdf, 2026-11-27]: art. 6 ust. 1–3
-  analogicznie; art. 6 ust. 4 od 01.10.2026 — wyjątek tylko AML (Dz.U. 2026 poz. 846, art. 2)
-  ✅ [VER: https://api.sejm.gov.pl/eli/acts/DU/2026/846/text.pdf, 2026-11-27]; art. 16b (Dz.U. 2026 poz. 1290, od 17.10.2026) — tajemnica z art. 6 nie
-  ustaje przy żądaniu organu nadzorczego ✅ [VER: https://api.sejm.gov.pl/eli/acts/DU/2026/1290/text.pdf, 2026-11-27].
-  → NDA z radcą/adwokatem/kancelarią: klauzula umowna nie zastępuje tajemnicy ustawowej
-    ani jej nie zawęża; limit czasowy w NDA nie skraca obowiązku bezterminowego.
+  → `view JUR:umowy-poufnosc-podstawy` (sekcja „K-8 Tajemnica zawodowa radcy prawnego i adwokata (NDA z kancelarią)”)
 
 NDA JEDNOSTRONNE: przy przepływie informacji w obie strony (due diligence, wdrożenie IT)
   — jednostronność to ryzyko strony ujawniającej z drugiej strony (por. K-1).

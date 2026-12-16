@@ -28,45 +28,7 @@ Skanuj umowę pod kątem słów kluczowych:
 ## RH.1 AI ACT (ROZP. UE 2024/1689)
 
 ```
-STATUS:
-  Obowiązuje: 01.08.2024 (wejście w życie)
-  Zakazy (art. 5): od 02.02.2025 ✅ OBOWIĄZUJE
-  Modele GPAI (art. 51–56): od 02.08.2025 ✅ OBOWIĄZUJE
-  Ogólna data stosowania rozporządzenia (art. 113): 02.08.2026 ✅ OBOWIĄZUJE
-  Przejrzystość — oznaczanie treści AI/deepfake/chatbot (art. 50): od
-    02.08.2026 ✅ OBOWIĄZUJE (⚠️ POPRAWIONE 2026-08-09: NIE "art. 52"
-    jak wskazywała poprzednia wersja — WŁAŚCIWY numer to art. 50)
-
-  ⭐⭐⭐ ROZBUDOWANE 2026-08-09 (FAZA 3E/ZASADA 14) — WAŻNA, BARDZO
-  ŚWIEŻA ZMIANA (weszła w życie 27.07.2026, dosłownie kilka dni przed
-  tą weryfikacją!): Rozporządzenie 2026/1744 ("Digital Omnibus on
-  AI") ZMIENIŁO art. 113 AI Act i ZNACZĄCO PRZESUNĘŁO poprzednio
-  planowany termin 02.08.2026 dla systemów WYSOKIEGO RYZYKA —
-  poprzednia wersja tego modułu ("Systemy wysokiego ryzyka: od
-  02.08.2026") jest NIEAKTUALNA:
-  → SAMODZIELNE systemy wysokiego ryzyka z ZAŁĄCZNIKA III (art. 6
-    ust. 2) — m.in. zatrudnienie, edukacja, infrastruktura krytyczna,
-    dostęp do usług podstawowych, migracja, ściganie przestępstw,
-    wymiar sprawiedliwości — NOWY termin: **2 GRUDNIA 2027 R.**
-    (przesunięcie o ponad ROK)
-  → Systemy AI będące ELEMENTEM produktów objętych unijnym prawem
-    harmonizacyjnym z ZAŁĄCZNIKA I (np. wyroby medyczne, produkty
-    przemysłowe) — NOWY termin: **2 SIERPNIA 2028 R.**
-  ⚠️ CO NIE ZOSTAŁO PRZESUNIĘTE (obowiązuje BEZ zmian od 02.08.2026):
-    ogólna data stosowania rozporządzenia, art. 50 (przejrzystość),
-    rozdział IX, art. 101
-  ⭐ DODATKOWY, PRAKTYCZNY BRAK: wytyczne Komisji ws. KLASYFIKACJI
-    systemów jako wysokiego ryzyka (wymagane art. 6 ust. 5, TERMIN
-    minął 02.02.2026) — Komisja opublikowała DOPIERO PROJEKT
-    wytycznych 19.05.2026, konsultacje w toku — BRAK finalnych
-    wytycznych na dzień tej weryfikacji
-
-  Potwierdzone w 8+ zgodnych, bardzo aktualnych źródeł (lex.pl [2
-  tygodnie przed weryfikacją], dlahandlu.pl, kirp.pl [Krajowa Izba
-  Radców Prawnych, z cytowanym numerem rozporządzenia 2026/1744],
-  gazetaprawna.pl, gov.pl/cyfryzacja [Rząd 1 — oficjalny komunikat
-  Ministerstwa Cyfryzacji], stronymonki.pl).
-  → Weryfikuj: eur-lex.europa.eu → 2024/1689 oraz 2026/1744
+STATUS: → `view JUR:umowy-regulatory-horizon-status` (sekcja „RH.1 AI Act (rozp. UE 2024/1689)”)
 
 KLAUZULE RYZYKA W UMOWACH (natychmiast):
   ⚠️ "Dostawca może używać danych klientów do trenowania modeli AI" →
@@ -77,15 +39,12 @@ KLAUZULE RYZYKA W UMOWACH (natychmiast):
 
 KLAUZULE DO DODANIA (umowy z dostawcami AI):
   □ Klasyfikacja systemu AI (poziom ryzyka: minimalny/ograniczony/wysoki/zakazany)
-  □ Zgodność z wymaganiami dla systemów wysokiego ryzyka (zał. III od 02.12.2027, zał. I od 02.08.2028 — art. 113 po zmianie 2026/1744)
+  □ Zgodność z wymaganiami dla systemów wysokiego ryzyka (terminy: STATUS)
   □ Obowiązek aktualizacji gdy AI Act wymaga zmian systemu
   □ Prawo do wyjaśnień (human oversight) przy decyzjach AI wysokiego ryzyka
   □ Klauzula AI Act compliance w SLA/umowie serwisowej
 
-HORYZONT:
-  Za 6 m-cy (do ~12.2025): systemy GPAI — pełne wymogi → audyt dokumentacji
-  Do 02.12.2027 (zał. III) / 02.08.2028 (zał. I): systemy wysokiego ryzyka — pełna compliance ✅ [VER: https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02024R1689-20260727, 2026-11-27]
-  → web_search: "AI Act harmonogram stosowania 2025 2026 art.6 systemy wysokiego ryzyka"
+HORYZONT: → `view JUR:umowy-regulatory-horizon-status` (sekcja „RH.1 AI Act (rozp. UE 2024/1689)”)
 ```
 
 ---
@@ -93,12 +52,7 @@ HORYZONT:
 ## RH.2 DATA ACT (ROZP. UE 2023/2854)
 
 ```
-STATUS:
-  Stosowanie od: 12.09.2025 ✅ OBOWIĄZUJE (nowe umowy)
-  Rozdział IV (nieuczciwe klauzule B2B): od 12.09.2025 (nowe) / 12.09.2027 (stare)
-  Rozdział V–VI (cloud switching): od 12.09.2025
-  IoT (art. 3): produkty wprowadzane po 12.09.2026
-  → eur-lex.europa.eu → 2023/2854
+STATUS: → `view JUR:umowy-regulatory-horizon-status` (sekcja „RH.2 Data Act (rozp. UE 2023/2854)”)
 
 KLAUZULE DO AKTUALIZACJI (natychmiast):
   □ Klauzule dot. własności danych → zgodność z art. 4 Data Act
@@ -106,11 +60,7 @@ KLAUZULE DO AKTUALIZACJI (natychmiast):
   □ Cloud switching clause → dodać do każdej umowy chmurowej
   □ Interoperability clause → standardy API dla systemów cloud
 
-HORYZONT:
-  Dziś: nowe umowy muszą być zgodne z Data Act rozdz. IV i V
-  12.09.2026: produkty IoT/skomunikowane wprowadzane na rynek od tej daty
-  12.09.2027: stare umowy (nieokreślone / długoterminowe) muszą być zaktualizowane
-  → Audit istniejących umów do 12.09.2027
+HORYZONT: → `view JUR:umowy-regulatory-horizon-status` (sekcja „RH.2 Data Act (rozp. UE 2023/2854)”)
 ```
 
 ---
@@ -118,10 +68,7 @@ HORYZONT:
 ## RH.3 NIS2 (DYREKTYWA 2022/2555)
 
 ```
-STATUS:
-  Implementacja PL: Ustawa o KSC nowelizacja Dz.U. 2026 poz. 252 ✅ W ŻYCIE 03.04.2026
-  Obowiązki podmiotów kluczowych i ważnych: od 03.04.2027
-  → Weryfikuj: ELI (RZĄD 1) + web_search "KSC NIS2 Polska 2026 wejście w życie"
+STATUS: → `view JUR:umowy-regulatory-horizon-status` (sekcja „RH.3 NIS2 (dyrektywa 2022/2555) — implementacja PL (KSC)”)
 
 KLAUZULE RYZYKA W UMOWACH:
   ⚠️ Brak klauzuli incident notification (72h) w umowach z dostawcami ICT
@@ -135,10 +82,7 @@ KLAUZULE DO DODANIA:
   □ Prawo do audytu lub certyfikacja ISO 27001/SOC 2 jako alternatywa
   □ Odpowiedzialność za naruszenie wymogów NIS2
 
-HORYZONT:
-  03.04.2026: KSC nowelizacja obowiązuje
-  03.04.2027: obowiązki podmiotów kluczowych/ważnych w pełni
-  → Przegląd umów z dostawcami ICT: do 03.2027
+HORYZONT: → `view JUR:umowy-regulatory-horizon-status` (sekcja „RH.3 NIS2 (dyrektywa 2022/2555) — implementacja PL (KSC)”)
 ```
 
 ---
@@ -146,10 +90,7 @@ HORYZONT:
 ## RH.4 DORA (ROZP. UE 2022/2554)
 
 ```
-STATUS:
-  Obowiązuje od: 17.01.2025 ✅ PEŁNE STOSOWANIE
-  Dotyczy: banki, ubezpieczyciele, fundusze inwestycyjne, firmy inwestycyjne,
-           instytucje płatnicze, dostawcy kryptoaktywów — weryfikuj zakres
+STATUS: → `view JUR:umowy-regulatory-horizon-status` (sekcja „RH.4 DORA (rozp. UE 2022/2554)”)
 
 KLAUZULE RYZYKA:
   ⚠️ Brak klauzul ICT risk management w umowach z dostawcami IT
@@ -169,11 +110,7 @@ KLAUZULE DO DODANIA (umowy ICT podmiotów DORA):
 ## RH.5 CRA — CYBER RESILIENCE ACT (ROZP. UE 2024/2847)
 
 ```
-STATUS:
-  Wejście w życie: 11.12.2024
-  Stosowanie pełne: 11.12.2027 (produkty z elementami cyfrowymi)
-  Przepisy dot. nadzoru rynku: 11.06.2026
-  → Weryfikuj: eur-lex.europa.eu → 2024/2847
+STATUS: → `view JUR:umowy-regulatory-horizon-status` (sekcja „RH.5 CRA — Cyber Resilience Act (rozp. UE 2024/2847)”)
 
 DOTYCZY: oprogramowanie (w tym SaaS jako produkt), hardware, IoT
   KLAUZULE RYZYKA:
@@ -193,10 +130,7 @@ KLAUZULE DO DODANIA:
 ## RH.6 EIDAS 2.0 (ROZP. UE 2024/1183)
 
 ```
-STATUS:
-  Wejście w życie: 20.05.2024
-  EUDIW (European Digital Identity Wallet): do 20.11.2026 wdrożenia krajowe
-  → Weryfikuj: eur-lex.europa.eu → 2024/1183
+STATUS: → `view JUR:umowy-regulatory-horizon-status` (sekcja „RH.6 eIDAS 2.0 (rozp. UE 2024/1183)”)
 
 KLAUZULE RYZYKA:
   ⚠️ Umowy wymagające QES (podpis kwalifikowany) — weryfikuj dostawcę
@@ -212,10 +146,7 @@ KLAUZULE DO DODANIA:
 ## RH.7 DSA / DMA — AKTUALIZACJE
 
 ```
-STATUS:
-  DSA (2022/2065): pełne stosowanie od 17.02.2024 ✅
-  DMA (2022/1925): wyznaczeni gatekeeperzy od 06.03.2024 ✅
-  Weryfikuj listę gatekeeperów: web_search "DMA designated gatekeepers 2025 2026"
+STATUS: → `view JUR:umowy-regulatory-horizon-status` (sekcja „RH.7 DSA / DMA”)
 
 HORYZONT:
   Przegląd wyznaczonych gatekeeperów: Komisja co roku
@@ -227,13 +158,8 @@ HORYZONT:
 ## RH.8 CSDDD — CORPORATE SUSTAINABILITY DUE DILIGENCE
 
 ```
-STATUS:
-  Dyrektywa UE 2024/1760 — opublikowana 05.07.2024
-  Implementacja krajowa: 26.07.2026 (dla największych firm)
-  Stopniowe wdrożenie: 2027–2029 według rozmiaru firmy
-  → Weryfikuj: eur-lex.europa.eu → 2024/1760
+STATUS: → `view JUR:umowy-regulatory-horizon-status` (sekcja „RH.8 CSDDD (dyrektywa UE 2024/1760)”)
 
-DOTYCZY (pierwszy etap): firmy >1000 pracowników + >450 mln EUR obrotu
 KLAUZULE RYZYKA:
   ⚠️ Brak klauzul due diligence w umowach z dostawcami (łańcuch wartości)
   ⚠️ Brak klauzul ESG/klimatycznych wymaganych od podwykonawców

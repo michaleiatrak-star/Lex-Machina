@@ -18,13 +18,8 @@ pracy/wynagradzania) lub `§ J21.5` (ZFŚS).
 
 ### KROK 1 — WYWIAD
 
-- liczba zatrudnionych (próg 50 pracowników = obowiązek regulaminu pracy;
-  20–49 = obowiązek na wniosek związku zawodowego; poniżej 20 = fakultatywnie —
-  **zweryfikuj aktualny próg online**, moduł J21.4 sygnalizuje zmianę progów
-  w 2026 r. [VER: wymagana weryfikacja przy każdym użyciu]),
-- czy działa zakładowa organizacja związkowa (tryb uzgadniania treści — art. 104²
-  KP: uzgodnienie z organizacją związkową, a przy braku uzgodnienia w terminie
-  lub braku organizacji — pracodawca ustala samodzielnie),
+- liczba zatrudnionych (progi obowiązku regulaminu pracy → `view JUR:umowy-generator-hr-rodo-podstawy` (sekcja „generator-dokumentow-hr-rodo.md — regulamin pracy i obowiązek informacyjny RODO”, Ścieżka A)),
+- czy działa zakładowa organizacja związkowa (tryb uzgadniania treści → `view JUR:umowy-generator-hr-rodo-podstawy`, Ścieżka A),
 - czy obowiązuje układ zbiorowy pracy pokrywający materię regulaminu (wtedy
   regulamin zbędny w tym zakresie),
 - specyfika zakładu: systemy i rozkłady czasu pracy, praca młodocianych, BHP,
@@ -33,17 +28,7 @@ pracy/wynagradzania) lub `§ J21.5` (ZFŚS).
 
 ### KROK 2 — SZKIELET (wg art. 104¹ KP, katalog otwarty)
 
-```
-1. Postanowienia ogólne
-2. Organizacja pracy, warunki przebywania na terenie zakładu, wyposażenie w narzędzia/odzież
-3. Systemy i rozkłady czasu pracy, okresy rozliczeniowe
-4. Pora nocna
-5. Termin, miejsce, czas i częstotliwość wypłaty wynagrodzenia
-6. [jeśli dotyczy] Wykaz prac wzbronionych młodocianym/kobietom; prace dla młodocianych
-7. BHP i ochrona przeciwpożarowa, informowanie o zagrożeniach
-8. Odpowiedzialność porządkowa pracowników (kary wg art. 108 KP)
-9. Postanowienia końcowe (wejście w życie, tryb zmiany)
-```
+→ `view JUR:umowy-generator-hr-rodo-podstawy` (sekcja „generator-dokumentow-hr-rodo.md — regulamin pracy i obowiązek informacyjny RODO”, Ścieżka A — szkielet wg art. 104¹ KP)
 
 Zatrzymaj się po szkielecie (R6).
 
@@ -62,8 +47,7 @@ brak organizacji / brak uzgodnienia w terminie)?”.
 ### KROK 1 — WYWIAD
 
 - czy dane pozyskiwane bezpośrednio od osoby (art. 13 RODO) czy z innych źródeł
-  (art. 14 RODO — inny termin przekazania informacji: przy pierwszym kontakcie
-  lub w ciągu miesiąca),
+  (art. 14 RODO — inny termin przekazania informacji → `view JUR:umowy-generator-hr-rodo-podstawy`, Ścieżka B),
 - tożsamość administratora + dane kontaktowe, czy powołano IOD,
 - **każdy** cel przetwarzania z osobną podstawą prawną (art. 6 ust. 1 RODO) —
   zbierz to jako listę, nie jedno zdanie ogólne; jeśli podstawą jest prawnie
@@ -81,17 +65,7 @@ brak organizacji / brak uzgodnienia w terminie)?”.
 
 ### KROK 2 — SZKIELET (art. 13 ust. 1–2 RODO)
 
-```
-1. Tożsamość i dane kontaktowe administratora (+ IOD, jeśli powołany)
-2. Cele przetwarzania i podstawy prawne — per cel
-3. Prawnie uzasadnione interesy (jeśli podstawa: art. 6 ust. 1 lit. f)
-4. Odbiorcy danych osobowych
-5. Zamiar transferu do państwa trzeciego/organizacji międzynarodowej i podstawa (jeśli dotyczy)
-6. Okres przechowywania danych (per cel)
-7. Prawa osoby, której dane dotyczą (pełny katalog + prawo skargi do PUODO)
-8. Informacja o dobrowolności/obowiązku podania danych i konsekwencjach niepodania
-9. Informacja o zautomatyzowanym podejmowaniu decyzji/profilowaniu (jeśli dotyczy)
-```
+→ `view JUR:umowy-generator-hr-rodo-podstawy` (sekcja „generator-dokumentow-hr-rodo.md — regulamin pracy i obowiązek informacyjny RODO”, Ścieżka B — szkielet art. 13 ust. 1–2 RODO)
 
 ### KROK 3 — TREŚĆ, STYL, BRAMKA
 

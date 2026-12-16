@@ -100,24 +100,7 @@ OCENIANE ELEMENTY:
 
 ## LD.3 WYMOGI PRAWNE DOTYCZĄCE CZYTELNOŚCI
 
-```
-DYREKTYWA 93/13/EWG art. 5: wymóg jasności i zrozumiałości klauzul
-  → Klauzula niejasna → wątpliwości na korzyść konsumenta
-  → Klauzula niezrozumiała → ryzyko uznania za abuzywną
-
-DSA art. 14 ust. 1: warunki korzystania muszą być "jasne, czytelne i dostępne"
-  → Wymóg wersji dla niepełnoletnich (jeśli platforma dostępna dla dzieci)
-
-OMNIBUS (2019/2161): wymóg przejrzystości algorytmów, opinii, cen
-  → Opisy cenowe muszą być zrozumiałe dla przeciętnego konsumenta
-
-KC art. 385 §2: niejednoznaczne postanowienia wzorca → na korzyść konsumenta
-  → Weryfikuj: ELI (RZĄD 1) → KC art. 385
-
-RODO art. 12: informacja dla osoby, której dane dotyczą: "w zwięzłej, przejrzystej,
-  zrozumiałej i łatwo dostępnej formie, jasnym i prostym językiem"
-  → Polityki prywatności: oceniaj wg tej zasady
-```
+→ `view JUR:umowy-legal-design-wymogi` (sekcja „mod-shared-legal-design.md — wymogi prawne dotyczące czytelności (LD.3)”)
 
 ---
 
