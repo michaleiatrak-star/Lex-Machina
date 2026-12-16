@@ -50,6 +50,10 @@ references:
   - references/migracja-jurysdykcji/E2-MD5-terminy.tsv
   - references/migracja-jurysdykcji/E4-SPN-wypowiedzenie.tsv
   - references/migracja-jurysdykcji/E4-pisma-proste-podstawy.tsv
+  - references/migracja-jurysdykcji/E4-dowody.tsv
+  - references/migracja-jurysdykcji/E4-analiza-sadowa.tsv
+  - references/migracja-jurysdykcji/E4-male.tsv
+  - references/migracja-jurysdykcji/E4-pisma-procesowe.tsv
 scripts:
   - scripts/check_wartosci_prawne.py
   - scripts/check_oplaty_mapa.py

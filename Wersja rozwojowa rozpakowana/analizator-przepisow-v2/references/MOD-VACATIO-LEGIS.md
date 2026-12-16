@@ -21,11 +21,10 @@ Vacatio legis to okres między dniem **ogłoszenia** aktu w Dzienniku Ustaw a dn
 
 ### Typ 1 — Standardowe vacatio legis (14 dni)
 
-Domyślny termin z art. 4 ustawy o ogłaszaniu aktów normatywnych (Dz.U. 2019 poz. 1461).
+→ `view JUR:analizator-przepisow-vacatio-legis` (sekcja „MOD-VACATIO-LEGIS.md — wejście w życie aktów normatywnych i przykład nowelizacji wieloetapowej”, „Typ 1”)
 
 ```
-Ogłoszenie w Dz.U. → 14 dni → Wejście w życie
-Przykład: opublikowano 1.03.2025 → obowiązuje od 15.03.2025
+Ogłoszenie w Dz.U. → termin ustawowy (moduł klucza) → Wejście w życie
 ```
 
 ### Typ 2 — Vacatio legis wydłużone (30, 60, 90, 180 dni lub więcej)
@@ -41,12 +40,7 @@ lub: "z dniem [konkretna data]"
 
 Część przepisów wchodzi w życie w różnych datach wskazanych w ustawie zmieniającej.
 
-```
-Przykład KPC (nowelizacja 2025 poz. 1172):
-  Art. 1–15 nowelizacji → od 1.03.2026
-  Art. 16–28 nowelizacji → od 1.03.2027
-  Przepisy dotyczące mediacji budowlanej → od 1.01.2027
-```
+→ `view JUR:analizator-przepisow-vacatio-legis` (sekcja „MOD-VACATIO-LEGIS.md — wejście w życie aktów normatywnych i przykład nowelizacji wieloetapowej”, „Typ 3”) — przykład etapów z przepisu końcowego nowelizacji.
 
 **Ryzyko:** analiza przepisu bez sprawdzenia której partii przepisów zmiana dotyczy
 prowadzi do błędnego ustalenia stanu prawnego.

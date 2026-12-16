@@ -1,0 +1,13 @@
+# Grupa male (E4, 2026-12-16): analizator-przepisow-v2, przesluchanie-swiadkow-v2-min90, przewodnik-prawny-v2 — moduły PRAWO-PL.md w prawo-polskie-moduly-v1/krajowe/<skill>/.
+# klucz	przepis (regex)	termin (regex, dowolna z form)	opis
+JUR:analizator-przepisow-vacatio-legis	art\.\s*4\s*ust\.\s*1	14\ dni|czternastu\ dni	u.o.a.n. — vacatio legis standardowe
+JUR:analizator-przepisow-vacatio-legis	art\.\s*4\s*ust\.\s*3	3\ dni|trzech\ dni	u.o.a.n. — przepisy porządkowe
+JUR:analizator-przepisow-vacatio-legis	art\.\s*6\s*ust\.\s*1	16\.03\.2025	u.o.a.n. — przykład liczenia (korekta: było 15.03.2025)
+JUR:analizator-przepisow-vacatio-legis	art\.\s*16\s*\(zasada\)	1\.03\.2026	Dz.U. 2025 poz. 1172 — wejście w życie (korekta przykładu)
+JUR:analizator-przepisow-vacatio-legis	art\.\s*16\s*pkt\s*1	1\.03\.2027	Dz.U. 2025 poz. 1172 — art. 125¹ § 2 KPC
+JUR:analizator-przepisow-vacatio-legis	art\.\s*16\s*pkt\s*2	14\ dni	Dz.U. 2025 poz. 1172 — przepisy po 14 dniach
+JUR:analizator-przepisow-vacatio-legis	art\.\s*16\s*pkt\s*3	1\.06\.2026	Dz.U. 2025 poz. 1172 — art. 1 pkt 11 lit. a i b
+JUR:analizator-przepisow-vacatio-legis	art\.\s*16\s*pkt\s*4	3\ miesięcy	Dz.U. 2025 poz. 1172 — art. 2, 9, 13
+JUR:przesluchanie-zakazy-dowodowe	art\.\s*180\s*§\s*2	19\.05\.2028	KPK — tajemnica psychologa od 19.05.2028
+JUR:przewodnik-walidacja-pisma	art\.\s*480²\s*§\s*2	dwa\ tygodnie	KPC — termin sprzeciwu od nakazu (upominawcze, kraj)
+JUR:przewodnik-walidacja-pisma	art\.\s*17\s*pkt\s*4\s+KPC	100\ 000\ zł|sto\ tysięcy	KPC — próg właściwości SO

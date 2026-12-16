@@ -1,0 +1,30 @@
+# Wiersze wydzielone z pisma-procesowe-v3 (modules/MOD-SZABLONY.md, modules/MOD-ADMIN.md, references/engines/*) (2026-12-16) do JUR:pisma-szablony-podstawy i JUR:pisma-admin-mapa-pism.
+# klucz	przepis (regex)	termin (regex, dowolna z form)	opis
+JUR:pisma-szablony-podstawy	art\.\s*13\s*ust\.\s*2	100\ 000\ zł	KSCU cap opłaty stosunkowej od 23.09.2025
+JUR:pisma-szablony-podstawy	art\.\s*17\s*pkt\s*4	100\ 000\ zł	KPC próg właściwości SO
+JUR:pisma-szablony-podstawy	art\.\s*369\s*§\s*1	14\ dni	KPC termin apelacji
+JUR:pisma-szablony-podstawy	art\.\s*369\s*§\s*1¹	trzy\ tygodnie	KPC termin apelacji przy przedłużonym uzasadnieniu
+JUR:pisma-szablony-podstawy	art\.\s*328\s*§\s*1	tydzień	KPC wniosek o uzasadnienie wyroku
+JUR:pisma-szablony-podstawy	art\.\s*25b\s*ust\.\s*1	100\ zł	KSCU opłata od wniosku o uzasadnienie
+JUR:pisma-szablony-podstawy	art\.\s*205¹\s*§\s*1	dwa\ tygodnie	KPC termin odpowiedzi na pozew
+JUR:pisma-szablony-podstawy	art\.\s*19\s*ust\.\s*3\s*pkt\s*2	piąta\ część	KSCU opłata od zażalenia
+JUR:pisma-szablony-podstawy	art\.\s*20\s*ust\.\s*1	30\ zł	KSCU minimum opłaty ułamkowej
+JUR:pisma-szablony-podstawy	art\.\s*394\s*§\s*2	tydzień|7\ dni	KPC termin zażalenia
+JUR:pisma-szablony-podstawy	art\.\s*480²\s*§\s*2	2\ tygodnie	KPC termin sprzeciwu od nakazu (upominawcze)
+JUR:pisma-szablony-podstawy	art\.\s*35\s*ust\.\s*1	50\ 000\ zł	KSCU próg opłaty od apelacji w sprawach pracowniczych
+JUR:pisma-szablony-podstawy	art\.\s*264\s*§\s*1	21\ dni	KP odwołanie od wypowiedzenia
+JUR:pisma-szablony-podstawy	art\.\s*264\s*§\s*2	21\ dni	KP rozwiązanie bez wypowiedzenia / wygaśnięcie
+JUR:pisma-szablony-podstawy	art\.\s*264\s*§\s*3	21\ dni	KP odmowa przyjęcia do pracy
+JUR:pisma-szablony-podstawy	art\.\s*265\s*§\s*2	7\ dni	KP wniosek o przywrócenie terminu
+JUR:pisma-szablony-podstawy	art\.\s*460	7\ dni	KPK termin zażalenia
+JUR:pisma-szablony-podstawy	art\.\s*306\s*§\s*3	6\ tygodni	KPK zażalenie na brak powiadomienia
+JUR:pisma-szablony-podstawy	art\.\s*23\s*pkt\s*1	100\ zł	KSCU opłata od wniosku nieprocesowego
+JUR:pisma-szablony-podstawy	art\.\s*40	2000\ zł	KSCU zasiedzenie nieruchomości
+JUR:pisma-szablony-podstawy	art\.\s*41	1000\ zł	KSCU zniesienie współwłasności
+JUR:pisma-admin-mapa-pism	art\.\s*129\s*§\s*2	14\ dni	KPA termin odwołania
+JUR:pisma-admin-mapa-pism	art\.\s*141\s*§\s*2	7\ dni	KPA termin zażalenia
+JUR:pisma-admin-mapa-pism	art\.\s*53\s*§\s*1	30\ dni	PPSA termin skargi do WSA
+JUR:pisma-admin-mapa-pism	art\.\s*148\s*§\s*1	1\ miesiąc	KPA termin wznowienia
+JUR:pisma-admin-mapa-pism	art\.\s*156\s*§\s*2	10\ lat	KPA granica stwierdzenia nieważności
+JUR:pisma-admin-mapa-pism	art\.\s*158\s*§\s*3	30\ lat	KPA zakaz wszczęcia postępowania nieważnościowego
+JUR:pisma-admin-mapa-pism	art\.\s*133	7\ dni	KPA przekazanie odwołania z aktami

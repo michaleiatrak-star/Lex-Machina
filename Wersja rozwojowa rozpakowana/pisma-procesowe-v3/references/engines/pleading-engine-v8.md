@@ -12,7 +12,7 @@
 - skarga do WSA,
 - skarga kasacyjna,
 - pismo administracyjne,
-- zażalenie do prokuratury, [⚠️ adresat: `JUR:zazalenie-adresat-gate` — wyjątki jak art. 306 §2 KPK trafiają do SĄDU mimo nazwy "do prokuratury"]
+- zażalenie do prokuratury, [⚠️ adresat: `JUR:zazalenie-adresat-gate`; zażalenie na odmowę wszczęcia / umorzenie → `view JUR:pisma-szablony-podstawy` (sekcja „SZ7 — Zawiadomienie o przestępstwie; zażalenie na odmowę wszczęcia i umorzenie (KPK)”)]
 - subsydiarny akt oskarżenia.
 
 ## Matryca roszczenia

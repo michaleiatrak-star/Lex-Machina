@@ -75,15 +75,15 @@ PROCEDURA:
 2. web_fetch ELI (RZĄD 1) → sprawdź istnienie i brzmienie
 3. Sprawdź nowelizacje po dacie zdarzenia
 
-WYNIK DLA LAIKA:
-✅ art. 505 § 1 KPC — POPRAWNY. Daje Ci prawo wniesienia sprzeciwu od nakazu
-   zapłaty (termin: art. 480² § 2 KPC). ⛔ art. 500–504 KPC są UCHYLONE —
-   pismo powołujące art. 503 wskazuje nieistniejącą podstawę.
-⚠ art. 415 KC — PRAWIDŁOWY, ale NIEKOMPLETNY.
-   Żeby wygrać na tej podstawie musisz udowodnić 3 rzeczy:
-   (1) wina, (2) szkoda, (3) związek między nimi. Brakuje (3).
-❌ art. 22 KP ust. 1b — NIE ISTNIEJE w tej numeracji.
-   Prawdopodobnie chodziło o art. 22¹ KP. Popraw przed złożeniem.
+WYNIK DLA LAIKA (przykład na przepisach KPC/KC/KP → `view JUR:przewodnik-walidacja-pisma`
+(sekcja „KROK-F.md — walidacja pisma: przykład wyniku F.2 i właściwość rzeczowa F.4”, „F.2”)):
+✅ art. [X] [akt] — POPRAWNY. Daje Ci prawo [...] (termin: [podstawa]).
+   ⛔ [przepisy uchylone] — pismo powołujące je wskazuje nieistniejącą podstawę.
+⚠ art. [X] [akt] — PRAWIDŁOWY, ale NIEKOMPLETNY.
+   Żeby wygrać na tej podstawie musisz udowodnić [n] rzeczy:
+   (1) [...], (2) [...], (3) [...]. Brakuje ([k]).
+❌ art. [X] [akt] [jednostka] — NIE ISTNIEJE w tej numeracji.
+   Prawdopodobnie chodziło o [art. Y]. Popraw przed złożeniem.
 ```
 
 ### F.3 Walidacja orzeczeń
@@ -102,7 +102,8 @@ Dla każdej sygnatury:
 
 ```
 □ TERMIN: oblicz od daty doręczenia → "[data]. Zostało [X] dni."
-□ SĄD: Rejonowy (do 100 000 zł) / Okręgowy (powyżej; art. 17 pkt 4 KPC; ochrona danych osobowych zawsze SO — pkt 4^5) + właściwość miejscowa
+□ SĄD: właściwość rzeczowa (próg wartości, sprawy SO niezależnie od wartości)
+  → `view JUR:przewodnik-walidacja-pisma` (sekcja „KROK-F.md — walidacja pisma: przykład wyniku F.2 i właściwość rzeczowa F.4”, „F.4”) + właściwość miejscowa
 □ OPŁATA: art. KSCU → "[kwota] zł — przelew na rachunek sądu"
 □ DANE STRON: kompletne (imię, nazwisko/firma, adres, PESEL/NIP)
 □ PODPIS: miejsce na podpis w piśmie

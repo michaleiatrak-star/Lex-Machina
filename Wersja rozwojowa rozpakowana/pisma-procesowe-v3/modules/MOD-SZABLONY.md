@@ -84,9 +84,7 @@ Pozwany:  [Imię Nazwisko / Nazwa spółki]
 Wartość przedmiotu sporu: [kwota cyframi] zł
 (słownie: [kwota słownie] złotych)
 
-Opłata sądowa: [kwota] zł — ⛔ najpierw sprawdź ZWOLNIENIA (art. 94–103 KSCU),
-  potem kwotę z `JUR:oplaty-sadowe`; cap opłaty stosunkowej z art. 13 ust. 2
-  to 100 000 zł od 23.09.2025, nie 200 000 zł
+Opłata sądowa: [kwota] zł — zwolnienia i kwota: view JUR:pisma-szablony-podstawy (sekcja „SZ1”)
                / wniosek o zwolnienie od kosztów w odrębnym piśmie
 
                               P O Z E W
@@ -94,14 +92,7 @@ o [zapłatę / ochronę dóbr osobistych / ustalenie / wydanie rzeczy / inne]
 ```
 
 **Właściwość sądu — reguły:**
-- SR: prawa majątkowe o WPS ≤ 100 000 zł (art. 16 i 17 pkt 4 KPC); sprawy pracownicze — sprawdź właściwość sądu pracy
-- SO: WPS > 100 000 zł (art. 17 pkt 4 KPC; wyjątki: alimenty, naruszenie posiadania, rozdzielność majątkowa, EPU); prawa niemajątkowe (pkt 1); roszczenia z naruszenia ochrony danych osobowych — ZAWSZE SO (pkt 4^5)
-  (ELI t.j. Dz.U. 2026 poz. 468, 2026-12-03; wcześniej błędnie 75 000 zł — zgł. #168)
-- Właściwość miejscowa ogólna: miejsce zamieszkania / siedziba pozwanego (art. 27 KPC)
-- Właściwość przemienna (art. 33 KPC): miejsce wykonania umowy / miejsce zdarzenia szkody
-- Sąd pracy: właściwy dla miejsca pracy lub siedziby pracodawcy (art. 461 §1 KPC)
-
-**Termin:** brak terminu zawitego (z wyjątkiem terminów przedawnienia roszczenia)
+→ `view JUR:pisma-szablony-podstawy` (sekcja „SZ1 — Pozew cywilny”: właściwość rzeczowa, miejscowa, przemienna, sąd pracy, termin)
 
 ---
 
@@ -123,7 +114,7 @@ Przeciwnik apelacji:          [Imię Nazwisko]
                               [Adres]
 
 Wartość przedmiotu zaskarżenia: [kwota] zł
-Opłata od apelacji: [kwota] zł (jak od pozwu: art. 18 ust. 2 w zw. z art. 13 KSCU — wg wartości przedmiotu zaskarżenia)
+Opłata od apelacji: [kwota] zł (view JUR:pisma-szablony-podstawy, sekcja „SZ2”)
 
                               A P E L A C J A
 od wyroku [Sądu Rejonowego/Okręgowego] w [miejscowości]
@@ -132,10 +123,7 @@ doręczonego z uzasadnieniem dnia [data] r.
 ```
 
 **Reguły apelacji — obowiązkowo sprawdź:**
-- Termin: 14 dni od doręczenia wyroku z uzasadnieniem (art. 369 §1 KPC) — TERMIN ZAWITY
-- Wniosek o uzasadnienie: tydzień od ogłoszenia wyroku, a gdy wyrok doręcza się z urzędu — od doręczenia (**art. 328 § 1 i § 2 KPC**; ⛔ jednostka 328[1] nie istnieje) — TERMIN ZAWITY (najpierw!)
-- Apelacja składana ZAWSZE za pośrednictwem sądu I instancji (art. 369 §3 KPC)
-- WPZ nie może przekraczać WPS z pozwu (art. 368 §2 KPC)
+→ `view JUR:pisma-szablony-podstawy` (sekcja „SZ2 — Apelacja cywilna”: termin, wniosek o uzasadnienie, sąd wniesienia, WPZ)
 
 ---
 
@@ -164,11 +152,8 @@ Powód / Pozwany:  [Imię Nazwisko]
 złożone w terminie wyznaczonym przez Sąd
 ```
 
-**Termin:** wskazany przez sąd w zarządzeniu (art. 205¹ KPC)
-**Uwagi do pisma przygotowawczego:**
-- Wymaga zezwolenia sądu (art. 127 §3 KPC) lub złożenia w terminie wyznaczonym przez sąd
-- Spóźnione twierdzenia i dowody sąd może pominąć (**art. 205¹² KPC**; w sprawach gospodarczych ostrzej — art. 458⁵. ⛔ art. 207 §6 UCHYLONY 7.11.2019, poprawione 2026-08-22 — ten sam plik dwa wiersze wyżej poprawnie powoływał już art. 205¹) — zaznacz, że składasz
-  w terminie lub że twierdzenia są nowe (powstały po doręczeniu pozwu)
+**Termin i uwagi do pisma przygotowawczego:**
+→ `view JUR:pisma-szablony-podstawy` (sekcja „SZ3 — Odpowiedź na pozew / pismo przygotowawcze”)
 
 ---
 
@@ -190,7 +175,7 @@ Uczestnik: [Imię Nazwisko]
            [Adres]
 
 Wartość przedmiotu zaskarżenia: [kwota] zł / nie dotyczy
-Opłata: [100 zł / 5% WPZ] (art. 25 KSCU)
+Opłata: [kwota] zł (view JUR:pisma-szablony-podstawy, sekcja „SZ4”)
 
                               Z A Ż A L E N I E
 na postanowienie [Sądu Rejonowego] w [Miejscowość]
@@ -199,7 +184,7 @@ doręczonego dnia [data] r.,
 w przedmiocie [zabezpieczenia / kosztów / odrzucenia pozwu / inne]
 ```
 
-**Termin:** 7 dni od doręczenia postanowienia (art. 394 §2 KPC) — TERMIN ZAWITY
+**Termin i adresat:** → `view JUR:pisma-szablony-podstawy` (sekcja „SZ4 — Zażalenie”)
 
 ---
 
@@ -212,11 +197,7 @@ przez [Sąd] dnia [data] r., sygn. akt [sygnatura],
 doręczonego pozwanemu dnia [data] r.
 ```
 
-**Termin:** **2 tygodnie** od doręczenia nakazu przy doręczeniu w kraju,
-**miesiąc** przy doręczeniu poza krajem na terytorium UE — **art. 480² § 2 pkt 1–2 KPC**.
-⛔ art. 503 KPC jest UCHYLONY; dopuszczalność sprzeciwu — art. 505 § 1 KPC,
-tryb — art. 480³ KPC.
-**Skutek:** nakaz traci moc w części zaskarżonej (art. 505 § 2 KPC)
+**Termin i skutek:** → `view JUR:pisma-szablony-podstawy` (sekcja „SZ5 — Sprzeciw od nakazu zapłaty”)
 
 ---
 
@@ -227,18 +208,15 @@ Powód (Pracownik): [Imię Nazwisko], [Adres], PESEL: [nr]
 Pozwany (Pracodawca): [Pełna nazwa], [Adres], NIP: [nr]
 
 Wartość przedmiotu sporu: [kwota] zł
-(Sprawy pracownicze — pracownik zwolniony z kosztów sądowych **niezależnie od WPS**, art. 96 ust. 1 pkt 4 KSCU; próg 50 000 zł z art. 35 ust. 1 zd. 2 KSCU uruchamia opłatę dopiero od **apelacji**, nie od pozwu)
+(Koszty w sprawach pracowniczych: view JUR:pisma-szablony-podstawy, sekcja „SZ6”)
 
                               P O Z E W
 o [przywrócenie do pracy / odszkodowanie / zapłatę wynagrodzenia /
    ustalenie stosunku pracy / inne]
 ```
 
-**Terminy zawite (art. 264 KP):**
-- Wypowiedzenie: 21 dni od doręczenia
-- Rozwiązanie bez wypowiedzenia: 21 dni od dnia rozwiązania
-- Odmowa zawarcia umowy: 21 dni od odmowy
-- Przywrócenie terminu: art. 265 KP — niezwłoczny wniosek + uprawdopodobnienie
+**Terminy zawite:**
+→ `view JUR:pisma-szablony-podstawy` (sekcja „SZ6 — Pozew pracowniczy / odwołanie do sądu pracy”)
 
 ---
 
@@ -249,9 +227,8 @@ o [przywrócenie do pracy / odszkodowanie / zapłatę wynagrodzenia /
                              z art. [X] KK [w zb. z art. Y KK]
 ```
 
-**Uwaga:** zawiadomienie ≠ akt oskarżenia — prokuratura bada, czy wszcząć dochodzenie.
-Na odmowę/umorzenie: zażalenie do sądu (art. 306 §1a KPK, termin 7 dni).
-**Opłata:** 0 zł
+**Uwaga, zażalenie na odmowę/umorzenie, opłata:**
+→ `view JUR:pisma-szablony-podstawy` (sekcja „SZ7 — Zawiadomienie o przestępstwie; zażalenie na odmowę wszczęcia i umorzenie (KPK)”)
 
 ---
 
@@ -261,7 +238,7 @@ Na odmowę/umorzenie: zażalenie do sądu (art. 306 §1a KPK, termin 7 dni).
 Wnioskodawca: [Imię Nazwisko], [Adres]
 Uczestnik/cy postępowania: [Imię Nazwisko], [Adres]
 Wartość przedmiotu wniosku: [kwota] zł / nie dotyczy
-Opłata: [stała 100–500 zł / stosunkowa 5%] (art. 23–39 KSCU)
+Opłata: [kwota] zł (view JUR:pisma-szablony-podstawy, sekcja „SZ8”)
 
                               W N I O S E K
 o [stwierdzenie nabycia spadku / zasiedzenie / zniesienie współwłasności /

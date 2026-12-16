@@ -2,7 +2,7 @@
 
 ## Zakres
 
-- zażalenie na odmowę wszczęcia, [⚠️ adresat: sąd rejonowy — art. 306 §2 KPK, WYJĄTEK od zasady prokurator nadrzędny; patrz `JUR:zazalenie-adresat-gate`]
+- zażalenie na odmowę wszczęcia, [⚠️ adresat i termin: `view JUR:pisma-szablony-podstawy` (sekcja „SZ7 — Zawiadomienie o przestępstwie; zażalenie na odmowę wszczęcia i umorzenie (KPK)”); patrz `JUR:zazalenie-adresat-gate`]
 - zażalenie na umorzenie, [⚠️ adresat: analogicznie — patrz `JUR:zazalenie-adresat-gate`]
 - wniosek dowodowy,
 - wniosek o dostęp do akt,

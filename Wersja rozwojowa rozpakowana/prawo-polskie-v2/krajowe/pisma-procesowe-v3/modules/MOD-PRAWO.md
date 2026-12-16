@@ -88,13 +88,11 @@ Najczęściej stosowane przepisy wg dziedzin (ORIENTACYJNIE — weryfikuj online
 - art. 5 §2 — in dubio pro reo
 - art. 7 — swobodna ocena dowodów
 - art. 304 §1 — obowiązek zawiadomienia o przestępstwie
-- art. 306 — zażalenie na postanowienie o odmowie wszczęcia. **Adresat:
-  sąd rejonowy właściwy miejscowo** (art. 306 §2 KPK) — WYJĄTEK od ogólnej
-  zasady art. 465 §2-3 KPK (zażalenie na inne postanowienia prokuratora
-  idzie zwykle do prokuratora nadrzędnego); tu ustawodawca celowo
-  przewidział kontrolę SĄDOWĄ, nie wewnątrzprokuratorską. Zweryfikowano
-  online 2026-07-25 (arslege.pl, legaartis.com) — patrz też
-  `prawo-polskie-v2/krajowe/shared/ZAZALENIE-ADRESAT-GATE.md`.
+- art. 306 § 1 i § 1a — zażalenie na postanowienie o odmowie wszczęcia i o umorzeniu. **Adresat:
+  sąd właściwy do rozpoznania sprawy** (art. 465 § 2 KPK — zasada dla postanowień prokuratora);
+  wyjątek: oskarżenie prywatne i brak interesu społecznego — prokurator nadrzędny (art. 465 § 2a).
+  Termin 7 dni (art. 460). Art. 306 § 2 KPK jest uchylony — nie powołuj. KPK t.j. Dz.U. 2026 poz. 490
+  (ELI 2026-12-16) — patrz też `prawo-polskie-v2/krajowe/shared/ZAZALENIE-ADRESAT-GATE.md`.
 
 ### Prawo administracyjne (KPA)
 - art. 7 — zasada prawdy obiektywnej
