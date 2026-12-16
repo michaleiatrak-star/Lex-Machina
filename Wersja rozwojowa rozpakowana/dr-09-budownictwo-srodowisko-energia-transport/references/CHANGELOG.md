@@ -1,5 +1,6 @@
 # CHANGELOG — dr-09-budownictwo-srodowisko-energia-transport
 
+- 3.80 (2026-12-16): Korekty błędnych powiązań aktów w ELI (JUR:korekty-eli, KOREKTY-ELI.md, korekty_eli.py, T53): 2026/1662 zmienia rozp. o KW teleinformatycznych (t.j. 2026/1512) od 2027-01-01, nie rozp. 2002/1377; stosowane w check_nowelizacje.changes_after; mutacje T52 i T53 w T49
 - 3.79 (2026-12-16): KATALOG-TJ: t.j. i nowelizacje po t.j. odświeżone z ELI (stan 2026-12-16, reguła check_nowelizacje); dziedziny aktów spoza nagłówków z podstawy prawnej/tytułu zamiast pętli przez katalog aplikacji; korekta t.j. 2026/1512 (rozp. o KW teleinformatycznych)
 - 3.78 (2026-12-16): mapa_dzu: t.j. Dz.U. 2026 poz. 1603 (UPPC, ELI 2026-12-16) — synchronizacja T11
 - 3.77 (2026-12-16): Etap 2 aktualizacji prawa: nowelizacje po t.j. wdrożone w modułach DR-01–DR-16 (nagłówki W-2, brzmienie od/do i przepisy przejściowe W-4–W-6, odczyt z text.pdf w ELI 2026-12-16; check_nowelizacje 1435 -> 9 znalezisk, pozostałe 9 to moduły metodyczne DR-16 bez jednego aktu); korekty merytoryczne potwierdzone w ELI (m.in. KK art. 205 uchylony, art. 67 § 3 KK, art. 190 KPK, VAT art. 100 ust. 3–7, ryczałt 12,5%, PrFarm art. 94a i 129b od 2026-12-03, UPPC t.j. 2026/1603); REJESTR-ZMIAN-W-CZASIE tabele B i C; migawka stanu zamknięta na 2026-12-16 (T52 PASS, otwarte 0)

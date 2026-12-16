@@ -111,6 +111,17 @@ jobs:
             gh issue create --title "$TYTUL" --body-file "$RUNNER_TEMP/monitoring-zgloszenie.md"
           fi
 
+      # Błędne powiązania aktów w ELI (JUR:korekty-eli, T53): korekty zbędne i nowe podejrzane
+      # powiązania na danych pobranych przez monitoring. Kod 1 = znaleziska; nie blokuje t.j.
+      - name: Korekty powiązań aktów w ELI
+        continue-on-error: true
+        shell: bash
+        run: |
+          set +e
+          python3 "Wersja rozwojowa rozpakowana/audyt-systemu-v4/scripts/korekty_eli.py" --eli \
+            --root "Wersja rozwojowa rozpakowana" | tee -a "$RUNNER_TEMP/raport.md"
+          exit 0
+
       # Migawka stanu prawnego (METODYKA-MODULY-DR W-8): tylko akty ogłoszone po dacie migawki
       # każdej dziedziny. Kod 1 = znaleziska; nie blokuje aktualizacji t.j.
       - name: Zmiany od migawki stanu prawnego

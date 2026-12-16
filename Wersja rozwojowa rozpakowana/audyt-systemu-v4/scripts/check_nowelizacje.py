@@ -45,6 +45,9 @@ from pathlib import Path
 sys.dont_write_bytecode = True
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from check_uchylone import header_acts  # noqa: E402
+import korekty_eli  # noqa: E402
+
+KOREKTY = korekty_eli.load()
 
 API = "https://api.sejm.gov.pl/eli/acts"
 CHECKED_RE = re.compile(r"sprawdzon\w*[^\n]{0,40}?(\d{4}-\d{2}-\d{2})", re.I)
@@ -112,7 +115,8 @@ def changes_after(tj_id: str, cache: Path) -> dict:
             eli = f"DU/{m.group(1)}/{m.group(2)}" if m else str(addr)
         date = effective.get(eli) or eli_json(eli, cache).get("entryIntoForce") or ""
         out["changes"].append((eli, date, prom, title))
-    out["changes"].sort(key=lambda c: c[1])
+    # Błędne powiązania aktów w ELI poprawione po odczycie tekstu (JUR:korekty-eli, T53).
+    out["changes"] = korekty_eli.apply(out["changes"], base, legal, eli_json, cache, KOREKTY)
     return out
 
 

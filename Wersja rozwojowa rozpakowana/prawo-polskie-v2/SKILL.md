@@ -1,6 +1,6 @@
 ---
 name: prawo-polskie-v2
-version: "6.157"
+version: "6.158"
 type: domain-router
 status: production
 compatibility: "live_web_lookup, cross_skill_file_read"
@@ -10,7 +10,8 @@ dependencies:
     - shared
   # 2026-09-27e: jawna zależność (każdy skill systemu korzysta z `shared`); pole czytane przy imporcie z marketplace
 changelog: |
-  Wersja bieżąca: 6.157 (2026-12-16): KATALOG-TJ: t.j. i nowelizacje po t.j. odświeżone z ELI (stan 2026-12-16, reguła check_nowelizacje); dziedziny aktów spoza nagłówków z podstawy prawnej/tytułu zamiast pętli przez katalog aplikacji; korekta t.j. 2026/1512 (rozp. o KW teleinformatycznych)
+  Wersja bieżąca: 6.158 (2026-12-16): Korekty błędnych powiązań aktów w ELI (JUR:korekty-eli, KOREKTY-ELI.md, korekty_eli.py, T53): 2026/1662 zmienia rozp. o KW teleinformatycznych (t.j. 2026/1512) od 2027-01-01, nie rozp. 2002/1377; stosowane w check_nowelizacje.changes_after; mutacje T52 i T53 w T49
+  6.157 (2026-12-16): KATALOG-TJ: t.j. i nowelizacje po t.j. odświeżone z ELI (stan 2026-12-16, reguła check_nowelizacje); dziedziny aktów spoza nagłówków z podstawy prawnej/tytułu zamiast pętli przez katalog aplikacji; korekta t.j. 2026/1512 (rozp. o KW teleinformatycznych)
   6.156 (2026-12-16): mapa_dzu: t.j. Dz.U. 2026 poz. 1603 (UPPC, ELI 2026-12-16) — synchronizacja T11
   6.155 (2026-12-16): Etap 2 aktualizacji prawa: nowelizacje po t.j. wdrożone w modułach DR-01–DR-16 (nagłówki W-2, brzmienie od/do i przepisy przejściowe W-4–W-6, odczyt z text.pdf w ELI 2026-12-16; check_nowelizacje 1435 -> 9 znalezisk, pozostałe 9 to moduły metodyczne DR-16 bez jednego aktu); korekty merytoryczne potwierdzone w ELI (m.in. KK art. 205 uchylony, art. 67 § 3 KK, art. 190 KPK, VAT art. 100 ust. 3–7, ryczałt 12,5%, PrFarm art. 94a i 129b od 2026-12-03, UPPC t.j. 2026/1603); REJESTR-ZMIAN-W-CZASIE tabele B i C; migawka stanu zamknięta na 2026-12-16 (T52 PASS, otwarte 0)
   6.154 (2026-12-16): Migawka stanu prawnego (W-8, T52): sekcja migawki 2026-12-16 w MAPA-AKTOW każdej DR i w ROUTING-MAP (t.j. i akty pierwotne z nagłówków, nowelizacje po nich wg ELI, otwarte pozycje). DR-10: usunięty błędny nagłówek „UDL — t.j. 2026/15→1628” (to t.j. ustawy o zawodach pielęgniarki i położnej; UDL = t.j. 2026/156, zm. 2026/972 — art. 27a), nagłówek UZPP t.j. 2026/1628 (obejmuje 2026/26, 203, 986, 1123; art. 16 ust. 2026/1123 od 2027-01-01). DR-08: skrót USP z pełną nazwą (samorząd powiatowy ≠ ustrój sądów). KATALOG-TJ przebudowany (mapy_tj.py).
@@ -23,7 +24,6 @@ changelog: |
   6.147 (2026-12-08): lex-oznaczenie: oznaczenie_sprawdz, jedno wejscie dla oznaczen (wzor Leksio lookup_citation) i powiazane dokumenty
   6.146 (2026-12-08): konektory sp, tk, kio, etpcz, umowy, ceidg w pluginie; zrodla tylko w aplikacji (search_case_law BAZA, court_for_address, read_national_legislation) przypisane do skilli
   6.145 (2026-12-08): isap_tekst: reguly_zastosowania (przepisy przejsciowe nowel zawezone do jednostki), okres_obowiazywania od-do, odeslania w akcie, artykuly (do 8 naraz), jednostka dodana nowela (brzmienie_z_noweli)
-  6.144 (2026-12-08): isap_tekst: nowele po t.j. czytane per punkt i litera (wyjatki przepisu koncowego), zmiana a jednostka, tekst nadany i zmiany obowiazujace; termin per nowela w budzecie, limit 15
 ---
 
 > **Universal runtime:** przed wykonaniem zastosuj kanoniczny `shared/UNIVERSAL-RUNTIME-ADAPTER.md` z osobnego skilla `shared`. Lokalna sekcja adaptera poniżej jedynie go doprecyzowuje.

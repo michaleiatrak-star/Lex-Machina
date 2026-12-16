@@ -4,7 +4,7 @@ description: "Audyt jakości, spójności i bezpieczeństwa systemu prawnych ski
 dependencies:
   requires:
     - shared
-version: "6.283"   # zawsze w cudzysłowie (6.10 bez niego = float 6.1)
+version: "6.284"   # zawsze w cudzysłowie (6.10 bez niego = float 6.1)
 type: governance-audit
 compatibility: "host-neutral; file read/write, fresh legal-source lookup and optional archive/UI operations mapped by the runtime adapter"
 entrypoint: SKILL.md
@@ -100,6 +100,7 @@ scripts:
   - scripts/check_uchylone.py
   - scripts/check_nowelizacje.py
   - scripts/migawka_stanu.py
+  - scripts/korekty_eli.py
   - scripts/check_procedowane.py
   - scripts/audit_amendment_scope.py
   - scripts/check_status_podstaw.py
@@ -1297,6 +1298,7 @@ z WARN-OTWARTE.md, dodaj pełny wpis do AUDIT-JOURNAL.md.
 > `dist/lex-mcp.mjs`, manifest rozszerzenia MCPB, instalator, skrypt budowy, README) — łącznie **192 pliki** (6.144: +`mcp-servers/LICENSE`). Drzewo niżej nie
 > rozpisuje `mcp-servers/` — opis w `mcp-servers/README.md`. Licznik w pierwszej linii drzewa jest
 > historyczny (stan 2026-09-09b).
+> ⚡ **2026-12-16b:** +`scripts/korekty_eli.py` (T53): błędne powiązania aktów w ELI poprawione według tekstu Dz.U. (`JUR:korekty-eli`, `prawo-polskie-v2/krajowe/shared/KOREKTY-ELI.md`), stosowane w `check_nowelizacje.changes_after`; `--eli` wykrywa nowe i zbędne korekty.
 > ⚡ **2026-12-16:** +`scripts/migawka_stanu.py` (T52, METODYKA-MODULY-DR W-8): migawka stanu prawnego — zamknięcie t.j. i nowelizacji na datę w `dr-XX/MAPA-AKTOW.md` i w `prawo-polskie-v2/ROUTING-MAP.md`; `--od-migawki` bada akty ogłoszone po dacie migawki; `--sprawdz` w regresji.
 > ⚡ **2026-11-06:** migracja prawa polskiego E0–E2: +`scripts/mapa_jurysdykcji.py` (inwentarz `--inwentarz`, plan per skill `--plan`, mapa kategorii; raport `references/migracja-jurysdykcji/PLAN-I-MAPA.md`), +`scripts/check_jurysdykcja.py` (T50: klucze `JUR:` i równoważność wierszy z `references/migracja-jurysdykcji/E2-MD5-terminy.tsv`).
 > ⚡ **2026-10-04e:** +`scripts/check_mapy_aktow.py` (T45) — **189 plików**.
@@ -1349,4 +1351,4 @@ audyt-systemu-v4/                               ← 89 plików (stan 2026-09-09b
 
 ---
 
-*Wersja: 6.283 | Ostatnia aktualizacja: 2026-12-16 (mapa_dzu)). Stopkę aktualizuj razem z polem `version`.*
+*Wersja: 6.284 | Ostatnia aktualizacja: 2026-12-16 (Korekty błędnych powiązań aktów w ELI (JUR)). Stopkę aktualizuj razem z polem `version`.*

@@ -55,6 +55,10 @@ ogłoszony po dacie migawki (`NOWELIZACJA_OD_MIGAWKI`) i nowelizacja z migawki, 
   wyjątków od daty wejścia dla pojedynczych jednostek — to zawsze W-4 (odczyt nowelizacji).
 - Data w „Akty zmieniające” to jedna data na parę akt–nowelizacja; przy wielu terminach wejścia
   rozstrzyga przepis końcowy nowelizacji.
+- ELI bywa błędne w powiązaniu akt zmieniający → akt zmieniany (2026/1662: rozp. o KW przypisane
+  rozp. o pojazdach uprzywilejowanych, z inną datą). Rozstrzyga tekst w Dz.U.: wiersz w
+  `JUR:korekty-eli` z cytatem (§ 1 i przepis o wejściu w życie); `korekty_eli.py --eli` wykrywa
+  kolejne i korekty zbędne, `check_nowelizacje` stosuje je przy każdym liczeniu (T53).
 - `check_uchylone.py` czyta `text.html` (identyfikatory jednostek, `arti_21_3` ≠ `arti_213`) i z niego
   sprawdza istnienie powołanej jednostki (`NIEISTNIEJACY`, `NIEISTNIEJACA_JEDNOSTKA`). Część t.j. ELI publikuje
   tylko w PDF (`textHTML: false`, KC 2026/795, KPC 2026/468, PrUp 2026/913): wtedy PDF z indeksami „[n]”
