@@ -248,8 +248,12 @@ Z RUCHOMOŚCI (art. 844–879 KPC):
 Z NIERUCHOMOŚCI (art. 921–1013 KPC):
   → Najdłuższa forma egzekucji
   → Wpis w KW o wszczęciu → opis i oszacowanie (rzeczoznawca)
-  → Licytacja I: cena wywołania = ¾ wartości oszacowania
-  → Licytacja II: cena wywołania = ⅔ wartości oszacowania
+  → Tryb sprzedaży (art. 952 w brzmieniu od 5.12.2025, Dz.U. 2025 poz. 1518): ZASADA —
+    licytacja ELEKTRONICZNA; licytacja publiczna tylko gdy wierzyciel zażąda przed
+    uprawomocnieniem się opisu i oszacowania (§ 2); egzekucje wszczęte przed 5.12.2025 —
+    przepisy dotychczasowe (art. 2 tej ustawy); art. 986² uchylony
+  → Licytacja I: cena wywołania = ¾ sumy oszacowania (art. 965)
+  → Licytacja II: cena wywołania = ⅔ sumy oszacowania (art. 983)
   → Podział sumy: kolejność z art. 1025 KPC — weryfikuj w ELI (RZĄD 1)
 
 Z WIERZYTELNOŚCI (art. 895–912 KPC):
@@ -327,9 +331,19 @@ Sąd: SR / SO wg wartości sporu
 ```
 Mediacja (art. 183¹ i n. KPC):
   → Możliwa przed wszczęciem i w toku postępowania sądowego
-  → Ugoda przed mediatorem = tytuł egzekucyjny po zatwierdzeniu przez sąd
-    (art. 777 §1 pkt 4 KPC)
-  → Ugoda sądowa = tytuł egzekucyjny bez klauzuli (art. 777 §1 pkt 3 KPC)
+  → Ugoda przed mediatorem: po zatwierdzeniu ma moc ugody sądowej; zatwierdzona
+    przez nadanie klauzuli wykonalności = tytuł WYKONAWCZY (art. 183¹⁴ § 2, 183¹⁵ § 1 KPC)
+  → Ugoda sądowa = tytuł egzekucyjny (art. 777 § 1 pkt 1 KPC); do egzekucji
+    potrzebna klauzula wykonalności (art. 776 KPC)
+  → Od 1.03.2026 (2025/1172): sprawy z umów o roboty budowlane (art. 458² § 1 pkt 5) —
+    sąd OBOWIĄZKOWO kieruje do mediacji przed posiedzeniem przygotowawczym/pierwszą
+    rozprawą (art. 458³ᵃ; nie w postępowaniu upominawczym/EPU/nakazowym przed sprzeciwem/
+    zarzutami; tylko sprawy wszczęte po 1.03.2026 — art. 14 ust. 7); nieuzasadniona odmowa
+    mediacji — art. 103 § 3 pkt 1¹ (koszty; w sprawach wszczętych przed 1.03.2026 art. 103
+    w dawnym brzmieniu — art. 14 ust. 6)
+(KOREKTA 2026-12-16: było „Ugoda przed mediatorem = tytuł egzekucyjny po zatwierdzeniu
+ (art. 777 §1 pkt 4)”; „Ugoda sądowa = tytuł egzekucyjny bez klauzuli (art. 777 §1 pkt 3)”;
+ t.j. KPC 2026/468)
   → Ugoda pozasądowa = zwykła umowa — NIE jest tytułem egzekucyjnym
 ```
 

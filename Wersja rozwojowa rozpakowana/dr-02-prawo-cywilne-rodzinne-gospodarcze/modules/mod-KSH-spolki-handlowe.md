@@ -49,7 +49,7 @@ Powiązane moduły: organy sp. z o.o. `mod-KSH-organy-spolki-zoo`; spółki osob
 |---|---|
 | art. 299 § 1 | bezskuteczna egzekucja przeciwko spółce → solidarna odpowiedzialność członków zarządu |
 | art. 299 § 2 | przesłanki uwolnienia (ciężar na członku zarządu): wniosek o upadłość we właściwym czasie / otwarcie restrukturyzacji lub zatwierdzenie układu / brak winy / brak szkody wierzyciela |
-| art. 299 § 1–2 + TK | wyrok TK (skutek od 19.04.2023, przypis w t.j.): były członek zarządu może bronić się zarzutem nieistnienia wierzytelności stwierdzonej orzeczeniem wobec spółki — pobierz przypis z t.j. |
+| art. 299 § 1–2 + TK | wyrok TK (skutek od 19.04.2023, przypis w t.j.): były członek zarządu może bronić się zarzutem nieistnienia wierzytelności stwierdzonej orzeczeniem wobec spółki, gdy orzeczenie zapadło w postępowaniu wszczętym po utracie przez niego statusu członka zarządu (wyrok P 5/19, Dz.U. 2023 poz. 739; także art. 365 § 1 KPC w tym zakresie) (KOREKTA 2026-12-16: dodano warunek z sentencji) — pobierz przypis z t.j. |
 | PrUp art. 11, 21 | niewypłacalność i termin na wniosek o upadłość — brzmienie z ELI (t.j. 2026/913) |
 | przedawnienie | brak przepisu szczególnego w art. 299 — ustal z KC i orzecznictwem SN (`orzeczenia-sadowe-v2`) |
 

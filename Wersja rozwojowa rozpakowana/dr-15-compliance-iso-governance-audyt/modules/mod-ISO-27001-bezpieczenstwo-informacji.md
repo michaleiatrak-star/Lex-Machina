@@ -22,7 +22,7 @@ na iso.org lub PKN (pkn.pl). Powiązane akty prawne (KSC, RODO) weryfikuj w ELI 
 - ISO 31000:2018 — Risk management. Guidelines
   [VER: iso.org/standard/65694.html — niecertyfikowalna, wytyczne]
 - Ustawa o krajowym systemie cyberbezpieczeństwa (KSC) — t.j. Dz.U. 2026 poz. 20, zm. Dz.U. 2026 poz. 252 (implementacja NIS2: podmioty kluczowe i ważne; ELI 2026-12-03; „2024 poz. 1226” nieaktualne — zgł. #168)
-  [WYMAGA WERYFIKACJI RZĄD 1 — wdrożenie NIS2 w toku; sprawdź aktualny stan]
+  [NIS2 wdrożona: nowelizacja 2026/252 w życie 3.04.2026; terminy przejściowe w art. 33–35 ustawy zmieniającej (KOREKTA 2026-12-16: było „wdrożenie NIS2 w toku”)]
 - Rozporządzenie RODO — Rozp. (UE) 2016/679
   [VER: eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:32016R0679]
 - Rozporządzenie DORA — Rozp. (UE) 2022/2554 (dla sektora finansowego)
@@ -218,7 +218,7 @@ Priorytety:
 Przed odpowiedzią lub dokumentem stosuj:
 - `shared/HYBRID-VALIDATION.md`
 - `shared/ISAP-AUDIT-PROTOCOL.md` — dla KSC i RODO
-- `shared/TEMPORAL-LAW-CHECK.md` — KSC implementuje NIS2 (zmiany w toku); ISO 27001:2013 → 2022
+- `shared/TEMPORAL-LAW-CHECK.md` — KSC implementuje NIS2 (2026/252 od 3.04.2026; okresy przejściowe art. 33–35 ustawy zmieniającej) (KOREKTA 2026-12-16: było „zmiany w toku”); ISO 27001:2013 → 2022
 - `shared/RISK-ASSESSMENT.md`
 - `prawo-polskie-v2/krajowe/shared/FORMAL-CHECK.md` jeśli sporządzane pismo lub raport compliance
 

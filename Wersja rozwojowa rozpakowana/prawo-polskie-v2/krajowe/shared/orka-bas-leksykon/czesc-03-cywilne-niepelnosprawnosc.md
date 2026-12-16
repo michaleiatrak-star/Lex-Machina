@@ -59,9 +59,15 @@ DOBRA WIARA (definicja SN, wyrok I CR 302/71):
   Dobra/zła wiara = klauzula generalna — ocena ad casum (ORKA-REG-04)
   Praktyka: w zdecydowanej większości spraw posiadacz = zła wiara → 30 lat
 
-SZCZEGÓLNY PRZYPADEK: nieruchomość rolna (art. 172 §3 KC):
-  → Zasiedzieć może WYŁĄCZNIE rolnik indywidualny (ustawa o kształtowaniu
-    ustroju rolnego) + nabycie nie przekracza łącznie 300 ha użytków rolnych
+SZCZEGÓLNY PRZYPADEK: nieruchomość rolna — art. 172 § 3 KC UCHYLONY od 5.10.2023
+  (Dz.U. 2023 poz. 1933, art. 2; t.j. KC 2026/795):
+  → ograniczenie „tylko rolnik indywidualny / 300 ha" nie obowiązuje; posiadacz inny niż
+    rolnik indywidualny posiadający w dniu 5.10.2023 — terminy z art. 172 § 1–2 z doliczeniem
+    posiadania sprzed tej daty (art. 10 ustawy 2023/1933)
+  → skutki nabycia nieruchomości rolnej przez zasiedzenie na gruncie ustawy o kształtowaniu
+    ustroju rolnego (zmienionej tą samą ustawą 2023/1933) — brzmienie z ELI
+  (KOREKTA 2026-12-16: było „Zasiedzieć może WYŁĄCZNIE rolnik indywidualny … + nabycie nie
+  przekracza łącznie 300 ha użytków rolnych”)
 
 OCHRONA WŁAŚCICIELA MAŁOLETNIEGO (art. 173 KC):
   Termin zasiedzenia nie kończy się wcześniej niż 2 lata po osiągnięciu

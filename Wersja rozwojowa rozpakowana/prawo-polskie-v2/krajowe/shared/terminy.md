@@ -761,6 +761,7 @@ i wniosków z działu VIII KPA). ⛔ **„Art. 50 ust. 4 u.o.d.o." nie istnieje.
 | do **3.10.2026** | byli operatorzy usług kluczowych — zgłaszanie według nowych art. 11–12b | art. 33 ust. 4 ustawy `2026/252` |
 | do **3.04.2027** | obowiązki z rozdziału 3 KSC dla podmiotów istniejących 3.04.2026 | art. 33 ust. 1 ustawy `2026/252` |
 | do **3.04.2028** | pierwszy audyt podmiotu kluczowego | art. 33 ust. 2 ustawy `2026/252` |
+| po upływie **2 lat** od 3.04.2026 | najwcześniejsze nałożenie kar z art. 73 ust. 1–4, art. 73a–73c, art. 76b KSC (KOREKTA 2026-12-16: brak wiersza) | art. 35 ustawy `2026/252` |
 | harmonogram z komunikatu ministra (poza Dz.U.) | wniosek o wpis do wykazu podmiotów kluczowych i ważnych | art. 33 ust. 3, art. 34 ust. 3 ustawy `2026/252` |
 
 ⛔ **Terminy przejściowe stoją w ustawie zmieniającej, nie w KSC.** Powołanie „art. 16 KSC"

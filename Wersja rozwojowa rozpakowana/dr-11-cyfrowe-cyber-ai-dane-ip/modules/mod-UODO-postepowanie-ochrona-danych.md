@@ -285,8 +285,12 @@ KPA `Dz.U. 2025 poz. 1691`; PPSA `Dz.U. 2026 poz. 143`.
   30 dni od doręczenia (art. 53 § 1 PPSA); na postanowienia, na które KPA
   przewiduje zażalenie — zamiast zażalenia skarga do sądu administracyjnego
   (art. 7 ust. 3–4 u.o.d.o.)
-□ Środek tymczasowy (art. 70) — na czas nie dłuższy niż 3 MIESIĄCE
-  (art. 75 ust. 2); na postanowienie — skarga do sądu administracyjnego (ust. 3)
+□ Postanowienie o ograniczeniu przetwarzania (art. 70 ust. 1) — najdłużej do
+  dnia wydania decyzji kończącej postępowanie (art. 70 ust. 2); skarga do sądu
+  administracyjnego (art. 70 ust. 3). Limit 3 MIESIĘCY dotyczy tylko środka
+  tymczasowego w trybie pilnym współpracy UE (art. 61 ust. 8, 62 ust. 7, 66 ust. 1
+  RODO — art. 75 ust. 1–2) (KOREKTA 2026-12-16: było „Środek tymczasowy (art. 70)
+  — na czas nie dłuższy niż 3 MIESIĄCE (art. 75 ust. 2)”; t.j. 2019/1781)
 □ Kara pieniężna — płatna w 14 DNI od upływu terminu na skargę albo od
   uprawomocnienia się orzeczenia sądu (art. 105 ust. 1); odroczenie / raty
   na wniosek (ust. 2); dane do wymiaru kary — 30 DNI od żądania (art. 101a)

@@ -199,6 +199,11 @@ Kluczowe zmiany wdrażające NIS2 (Dyrektywa 2022/2555):
   → Podmioty KLUCZOWE (art. 5 ust. 1 KSC): duże firmy z sektorów kluczowych
   → Podmioty WAŻNE (art. 5 ust. 2 KSC): średnie firmy z sektorów kluczowych i ważnych
     Wyjątek MSSP (zarządzane usługi cyberbezpieczeństwa): próg już od małego przedsiębiorcy
+    — i wtedy jest to podmiot KLUCZOWY (art. 5 ust. 1 pkt 3); przedsiębiorca komunikacji
+    elektronicznej: od średniego — kluczowy (art. 5 ust. 1 pkt 2), mikro/mały — ważny
+    (art. 5 ust. 2 pkt 4); niezależnie od wielkości — m.in. DNS, kwalifikowany dostawca usług
+    zaufania, podmiot krytyczny (art. 5 ust. 1 pkt 4) (KOREKTA 2026-12-16: było bez wskazania
+    kategorii; 2026/252 art. 1 pkt 10)
   → Mechanizm SAMOIDENTYFIKACJI: podmioty rejestrują się samodzielnie (nie decyzja)
   → CSIRT sektorowe: dla każdego sektora/podsektora
   
@@ -254,8 +259,18 @@ KARY PIENIĘŻNE (art. 73 KSC w brzmieniu od 3.04.2026):
   → podmiot WAŻNY: do 7 000 000 EUR lub 1,4 % przychodów jw.; nie mniej niż 15 000 zł (ust. 4)
     ⚠️ ust. 4 NIE zawiera wprost klauzuli „kwota wyższa" z ust. 3 — nie przenosić jej
     automatycznie; odczyt przy sprawie
-  → działalność krótsza niż 12 miesięcy albo brak przychodu — podstawa 500 000 EUR (ust. 3a)
+  → działalność krótsza niż 12 miesięcy albo brak przychodu — podstawa 500 000 EUR (ust. 3a);
+    dla podmiotu WAŻNEGO ust. 3a odpowiednio, ale podstawa 250 000 EUR (ust. 4 zd. 3)
+    (KOREKTA 2026-12-16: było bez kwoty dla podmiotu ważnego; 2026/252 art. 1 pkt 82 lit. f)
+  → naruszenie powodujące bezpośrednie i poważne cyberzagrożenie (obronność, bezpieczeństwo
+    państwa, porządek publiczny, życie i zdrowie) albo zagrożenie poważnej szkody majątkowej
+    / poważnych utrudnień w usługach — kara do 100 000 000 zł (ust. 5)
+  → KIEROWNIK podmiotu kluczowego/ważnego — odrębna kara do 300 % wynagrodzenia
+    (ekwiwalent urlopowy); w podmiocie publicznym do 100 % (art. 73a ust. 4–5)
   → kurs średni NBP z 31 grudnia roku poprzedzającego wydanie decyzji
+  → ⛔ PRZEJŚCIOWE: kary z art. 73 ust. 1–4, art. 73a–73c i art. 76b mogą być po raz pierwszy
+    nałożone po upływie 2 lat od wejścia w życie nowelizacji (3.04.2026), tj. ok. kwietnia 2028
+    (art. 35 ustawy zmieniającej 2026/252) (KOREKTA 2026-12-16: brak tego zastrzeżenia)
   (⛔ poprzednio: „2 % / 1,4 % rocznego OBROTU, wyższe" dla obu kategorii)
 
 Nowa ustawa o certyfikacji cyberbezpieczeństwa: Dz.U. 2025 poz. 1017

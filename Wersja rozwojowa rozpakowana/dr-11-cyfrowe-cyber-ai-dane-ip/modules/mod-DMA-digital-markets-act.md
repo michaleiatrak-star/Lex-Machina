@@ -9,6 +9,9 @@
 - Dz.Urz. UE L 265/1 z 12.10.2022
   VER: eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:32022R1925 [2026-05-31]
 - Stosowanie: od **02.05.2023** (dla dozorcow bramy - gatekeeperow od 06.03.2024)
+- PL: Prezes UOKiK = wlasciwy organ krajowy egzekwujacy reguly z art. 1 ust. 6 DMA
+  (art. 31 pkt 7c UOKiK, od 19.06.2025 - 2025/794 art. 2) (KOREKTA 2026-12-16: brak
+  wskazania podstawy krajowej)
 
 **Weryfikacja eur-lex przed kazdy cytowaniem.**
 

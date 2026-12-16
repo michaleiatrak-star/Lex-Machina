@@ -181,10 +181,18 @@ omówieniem art. 74a jako przepisu łączącego z RODO]).
   społecznemu
 
 ⭐⭐⭐ TERMIN 3 LAT — DWA różne, WAŻNE skutki:
-  → PRZY zawieszeniu obligatoryjnym (art. 97 §1 pkt 1-3a): JEŻELI
-    W okresie **3 LAT** od zawieszenia NIE ustąpią PRZYCZYNY —
-    organ MOŻE wydać DECYZJĘ o UMORZENIU (JEŚLI nie sprzeciwiają
-    się POZOSTAŁE strony i NIE zagraża interesowi SPOŁECZNEMU)
+  → PRZY zawieszeniu obligatoryjnym (art. 97 §1 pkt 1-3a) w
+    postępowaniu WSZCZĘTYM NA ŻĄDANIE STRONY (art. 97 § 4–7, od
+    13.07.2025 — Dz.U. 2025 poz. 769): JEŻELI W okresie **3 LAT** od
+    zawieszenia NIE ustąpią PRZYCZYNY — organ MOŻE wydać DECYZJĘ o
+    UMORZENIU (JEŚLI nie sprzeciwiają się POZOSTAŁE strony i NIE
+    zagraża interesowi SPOŁECZNEMU); wcześniej wyznacza pozostałym
+    stronom 7 DNI na sprzeciw — sprzeciw choćby jednej blokuje
+    umorzenie; decyzję o umorzeniu wobec stron z § 1 pkt 1–3a
+    pozostawia się w aktach ze skutkiem doręczenia. Sprawy wszczęte
+    przed 13.07.2025 — KPA w brzmieniu dotychczasowym (art. 31 ust. 1
+    ustawy 2025/769). (KOREKTA 2026-12-16: brak przesłanki "na
+    żądanie strony", § 5–7 i daty; t.j. 2025/1691)
   → ⭐⭐ PRZY zawieszeniu FAKULTATYWNYM (art. 98, na wniosek
     strony): JEŻELI w OKRESIE 3 lat ŻADNA ze stron NIE zwróci się
     O podjęcie — żądanie WSZCZĘCIA postępowania UWAŻA się za

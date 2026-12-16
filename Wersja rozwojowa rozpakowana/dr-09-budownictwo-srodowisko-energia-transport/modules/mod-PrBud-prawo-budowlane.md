@@ -39,6 +39,14 @@ służebności gruntowe związane z zabudową; rękojmia za wady obiektu budowla
      decyzja była ostateczna. Weryfikuj stan przed złożeniem wniosku.
    - Brak wolnej legalizacji, brak nakazu → PINB wszczyna postępowanie z art. 48 PrBud
      lub art. 49f PrBud (zależnie od czasu od zakończenia budowy).
+   - ⚡ Od 7.01.2026 (Dz.U. 2025 poz. 1847): **art. 50 ust. 6** — gdy od zakończenia
+     robót (art. 50 ust. 1 pkt 1–3 lub istotne odstępstwo) upłynęło **≥ 10 lat**: organ
+     bada tylko zagrożenie życia/zdrowia (art. 51 ust. 1 pkt 1–2), a przy istotnym
+     odstępstwie od pozwolenia/projektu — odpowiednio art. 49f–49i; **art. 51a** — przy
+     robotach z art. 50 ust. 1 pkt 4 organ może zamiast wstrzymania POUCZYĆ inwestora;
+     kontrola po 60 dniach (wcześniej na wniosek), potem art. 50–51. Sprawy w toku —
+     nowe brzmienie art. 50 ust. 6 (art. 7 ust. 2 ustawy 2025/1847).
+     (KOREKTA 2026-12-16: brak wskazania zmiany; t.j. 2026/524 art. 50 ust. 6, 51a)
 
 2. **KOLEJNOŚĆ: MPZP przed WZ** → jeśli obowiązuje miejscowy plan zagospodarowania
    przestrzennego, decyzja WZ nie jest wydawana. MPZP jest aktem prawa miejscowego.
@@ -58,14 +66,23 @@ służebności gruntowe związane z zabudową; rękojmia za wady obiektu budowla
     TERMIN WYDANIA DECYZJI o pozwoleniu na budowę (dotąd BRAKUJĄCY w
     module):
     - **65 DNI** — termin OGÓLNY, maksymalny, od dnia złożenia
-      KOMPLETNEGO wniosku (art. 35 ust. 6 PrBud) — liczony w dniach
+      wniosku (art. 35 ust. 6 pkt 1 PrBud) — liczony w dniach
       KALENDARZOWYCH, wliczając weekendy i dni wolne
-    - **30 DNI** — termin SKRÓCONY dla budynków MIESZKALNYCH
-      JEDNORODZINNYCH (efekt nowelizacji upraszczającej proces dla
-      najprostszych obiektów)
+    - **45 DNI** — inwestycje kolejowe i biogazownie rolnicze spełniające
+      warunki art. 4 ust. 1 ustawy o biogazowniach (art. 35 ust. 6 pkt 2)
+    - **30 DNI** — inwestycje na terenach zamkniętych MON służące
+      obronności; instalowanie na budynku PV > 150 kW (z magazynami
+      energii); nadbudowa/rozbudowa/przebudowa/remont instalacji OZE
+      i urządzeń przyłączeniowych (art. 35 ust. 6 pkt 3)
+      (KOREKTA 2026-12-16: było „30 DNI — termin SKRÓCONY dla budynków
+      MIESZKALNYCH JEDNORODZINNYCH”; t.j. 2026/524 — art. 35 ust. 6 nie
+      przewiduje terminu 30 dni dla domów jednorodzinnych)
+    - ust. 6 nie stosuje się do przedsięwzięć z oceną OOŚ / Natura 2000
+      (art. 35 ust. 6a)
     - SANKCJA za przekroczenie 65-dniowego terminu: organ WYŻSZEGO
       STOPNIA wymierza organowi, który się spóźnił, KARĘ 500 zł ZA
-      KAŻDY DZIEŃ ZWŁOKI (art. 35 ust. 6 pkt 1 PrBud) — kara idzie do
+      KAŻDY DZIEŃ ZWŁOKI (art. 35 ust. 6 in fine PrBud — dotyczy każdego
+      z terminów z pkt 1–3) — kara idzie do
       budżetu, NIE jest odszkodowaniem dla inwestora
     - Do 65/30-dniowego terminu NIE WLICZA SIĘ okresów na uzupełnienie
       braków formalnych ani opóźnień z przyczyn niezależnych od organu
@@ -75,9 +92,10 @@ służebności gruntowe związane z zabudową; rękojmia za wady obiektu budowla
       odwołał
     - Potwierdzone w 8+ zgodnych źródłach 2025-2026 (porady.pl,
       epuap.pl, pozytywniezbudowani.pl, mocnyfundament.pl — wszystkie
-      spójne). ⚠️ Odnotowano nowelizację z 4.12.2025 (ogłoszona
-      23.12.2025) zmieniającą Prawo budowlane — sprawdź, czy nie
-      dotyczy akurat tego terminu, zanim zacytujesz w piśmie
+      spójne). Nowelizacja z 4.12.2025 (Dz.U. 2025 poz. 1847) NIE
+      zmieniła art. 35 ust. 6–8 (zmieniła art. 35 ust. 1 pkt 3a lit. b
+      i ust. 6b) — sprawdzone w ELI 2026-12-16 (KOREKTA 2026-12-16: było
+      „sprawdź, czy nie dotyczy akurat tego terminu”; 2025/1847 art. 1 pkt 12)
 
 3a-bis. ⚠️ DODANE 2026-07-27 (na wyraźne żądanie użytkownika) —
     ZMIANA SPOSOBU UŻYTKOWANIA W TRAKCIE BUDOWY (przed zakończeniem/
@@ -262,6 +280,11 @@ NIE SĄ małą architekturą: wolnostojące reklamy, tymczasowe obiekty
 5. **TERMINY ODWOŁAŃ — ZAWITE:**
    - Odwołanie od decyzji PINB (I inst.) → **14 dni** do WINB
    - Skarga do WSA → **30 dni** od decyzji WINB
+   - ⚡ Od 7.01.2026 (art. 10b PrBud, dodany Dz.U. 2025 poz. 1847): odwołanie/zażalenie
+     od aktu wydanego na podstawie PrBud MUSI zawierać zarzuty, zakres żądania i wskazanie
+     dowodów; braki → wezwanie z art. 64 § 2 KPA (organ wzywa nie później niż 14 dni od
+     wpływu). Odstępstwo od art. 128 KPA — nie pisz „odwołanie nie wymaga uzasadnienia”.
+     (KOREKTA 2026-12-16: brak wskazania zmiany; t.j. 2026/524 art. 10b)
 
 6. **PRZEDAWNIENIE roszczeń z umowy o roboty budowlane:** 3 lata dla roszczeń związanych
    z prowadzeniem działalności gospodarczej, w pozostałych — 6 lat; koniec terminu na ostatni

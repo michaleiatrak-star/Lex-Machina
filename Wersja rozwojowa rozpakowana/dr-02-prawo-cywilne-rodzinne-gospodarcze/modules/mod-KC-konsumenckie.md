@@ -144,6 +144,11 @@ KROK 2 (dopiero gdy krok 1 nieskuteczny): Obniżenie ceny LUB odstąpienie
 Osoba fizyczna nieprowadząca działalności w zakresie umowy
 OD 01.01.2021: jednoosobowy przedsiębiorca gdy umowa nie ma charakteru ZAWODOWEGO
   → JDG może korzystać z ochrony konsumenckiej przy zakupach niezawodowych
+OD 27.11.2025 (Dz.U. 2025 poz. 1172, art. 2): gdy z treści umowy nie wynika, czy ma
+  charakter zawodowy — osoba fizyczna najpóźniej przy zawarciu może oświadczyć, że ma
+  albo nie ma; druga strona nie może uzależniać zawarcia umowy od oświadczenia
+  (art. 385⁵ § 1¹, 556⁴ § 2, 556⁵ § 2 KC; art. 7aa ust. 2 UPK); umowy zawarte
+  przed 27.11.2025 — przepisy dotychczasowe (art. 13 ustawy 2025/1172)
 ```
 
 ---

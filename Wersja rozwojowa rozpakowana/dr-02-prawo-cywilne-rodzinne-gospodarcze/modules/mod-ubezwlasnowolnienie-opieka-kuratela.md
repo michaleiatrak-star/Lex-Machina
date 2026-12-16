@@ -203,6 +203,17 @@ funkcjonowanie → droga proceduralna:
   wobec trudności FAKTYCZNYCH wynikających z niepełnosprawności
 □ Osoba objęta tą kuratelą ZACHOWUJE PEŁNĄ zdolność do czynności
   prawnych — kurator jedynie WSPIERA, nie ZASTĘPUJE
+□ Brzmienie od 15.02.2024 (Dz.U. 2023 poz. 1606; t.j. KRO 2026/236):
+  → przesłanka: pełnoletnia osoba niepełnosprawna „potrzebuje wsparcia”
+    w prowadzeniu wszelkich spraw, spraw określonego rodzaju albo określonej
+    sprawy; zakres obowiązków i uprawnień określa sąd (art. 183 § 1)
+  → REPREZENTACJA tylko gdy sąd tak postanowi, w sprawach wskazanych
+    w postanowieniu (§ 1¹)
+  → osoba niepełnosprawna może wskazać kandydata (§ 1²); kurator uzgadnia
+    z nią sposób prowadzenia spraw i informuje o działaniach (§ 1⁴)
+  → kuratelę uchyla się na żądanie tej osoby (§ 2)
+  → KPC art. 600 § 3–6: obowiązkowe wysłuchanie (odstąpienie tylko gdy brak
+    porozumienia potwierdzi lekarz), wywiad kuratora sądowego, biegły
 ```
 
 ---

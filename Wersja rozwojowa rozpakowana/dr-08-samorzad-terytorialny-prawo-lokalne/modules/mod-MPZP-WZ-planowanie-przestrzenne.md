@@ -17,7 +17,13 @@ USTAWA z 07.07.2023 r. o zmianie ustawy o planowaniu i zagospodarowaniu przestrz
   → Zlikwidowano STUDIUM UWARUNKOWAŃ — zastąpione przez PLAN OGÓLNY GMINY
   → Plan ogólny: akt prawa miejscowego obowiązkowy dla każdej gminy
     Termin uchwalenia planu ogólnego: 31.12.2025 r. (pierwotnie)
-    → Weryfikuj aktualny termin i stan uchwalenia przez gminy
+    → przesunięty: 30.06.2026 (Dz.U. 2025 poz. 527), następnie 31.08.2026
+      (Dz.U. 2026 poz. 781) — studia utraciły moc z upływem 31.08.2026
+      (art. 65 ust. 1 ustawy 2023/1688). Od 1.09.2026 w gminie BEZ POG:
+      brak nowych/zmian MPZP (art. 67 ust. 4, wyjątki) i brak WZ/LICP na
+      wniosek złożony od 1.09.2026 (art. 59 ust. 3). Sprawdź BIP gminy.
+      (KOREKTA 2026-12-16: było tylko „Weryfikuj aktualny termin”; ELI
+      DU/2023/1688 w brzmieniu DU/2026/781)
   → Zintegrowany Plan Inwestycyjny (ZPI): nowy instrument urbanistyczny
   web_search: "plan ogólny gminy termin uchwalenie 2025 2026 status"
 ```
@@ -106,8 +112,10 @@ HIERARCHIA ZGODNOŚCI (obowiązkowa): ZPI musi być zgodny z (1) strategią
 
 RELACJA DO "LEX DEWELOPER": ZPI ma DOCELOWO ZASTĄPIĆ mechanizm
   specustawy mieszkaniowej z 5.07.2018 (uchwała lokalizacyjna) —
-  specustawa formalnie TRACI MOC 1.09.2026 (postępowania wszczęte
-  wcześniej będą kontynuowane na starych zasadach). Różnica kluczowa:
+  specustawa UTRACIŁA MOC 1.09.2026 (ELI DU/2018/1496: wygaśnięcie
+  2026-09-01; art. 59 tej ustawy w brzmieniu 2023/1688, 2025/527, 2026/781)
+  (KOREKTA 2026-12-16: było „TRACI MOC 1.09.2026”); los postępowań w toku —
+  odczytaj przepisy przejściowe ustawy 2023/1688 przy sprawie. Różnica kluczowa:
   ZPI NIE jest ograniczony do inwestycji mieszkaniowych i — w
   przeciwieństwie do lex deweloper — MUSI być zgodny z planem
   ogólnym/studium (silniejsze związanie politykę przestrzenną gminy).

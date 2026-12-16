@@ -188,7 +188,20 @@ WYMAGA WYŁĄCZNIE ZGŁOSZENIA (nie pozwolenia):
     (reforma 2022, tzw. "budowa bez pozwolenia") — WARUNKI DODATKOWE:
     obszar oddziaływania mieszczący się w CAŁOŚCI na działce
     inwestora, budowa na WŁASNY UŻYTEK (nie komercyjny), projekt
-    budowlany i kierownik budowy WCIĄŻ WYMAGANE (mimo braku pozwolenia)
+    budowlany i projekt techniczny WCIĄŻ WYMAGANE (art. 42 ust. 1 pkt 1
+    lit. b); kierownik budowy NIE jest obowiązkowy — art. 42 ust. 1 pkt 2
+    lit. b obejmuje art. 29 ust. 1 pkt 1 i 1b, ale nie pkt 1a
+    (KOREKTA 2026-12-16: było „projekt budowlany i kierownik budowy WCIĄŻ
+    WYMAGANE”; t.j. 2026/524 art. 42 ust. 1)
+  □ ⚡ Od 7.01.2026 (art. 29 ust. 1 pkt 1b, Dz.U. 2025 poz. 1847):
+    wolno stojące, max 2-kondygnacyjne BUDYNKI UŻYTECZNOŚCI PUBLICZNEJ
+    o pow. użytkowej ≤ 200 m², z obszarem oddziaływania w całości na
+    działce — zgłoszenie z projektem (kierownik budowy wymagany —
+    art. 42 ust. 1 pkt 2 lit. b; użytkowanie po zawiadomieniu — art. 54
+    ust. 1). Ten sam akt dodał też m.in. przydomowe budowle ochronne do
+    35 m² (pkt 2a), kontenery telekomunikacyjne (pkt 3a–3b), magazyny
+    energii 300–2000 kWh (pkt 3c) i 30–300 kWh (pkt 40) — próg odczytaj
+    z art. 29 przy sprawie.
   □ Inne kategorie obiektów wg pełnej listy art. 29-30 — ZAWSZE
     weryfikuj w ELI (RZĄD 1) przy konkretnej sprawie, katalog jest OBSZERNY
     i BYŁ WIELOKROTNIE nowelizowany

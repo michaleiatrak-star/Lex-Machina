@@ -310,9 +310,12 @@ do zasiedzenia jego udziału przez drugiego.
   poprzednik był w dobrej czy złej wierze i czy łączny okres spełnia
   odpowiedni próg (patrz ostrzeżenie sekcja 10 — zweryfikuj dokładną
   liczbę lat na ISAP)
-□ Czy przedmiotem jest NIERUCHOMOŚĆ ROLNA — jeśli tak, sprawdź czy
-  wnioskodawca jest rolnikiem indywidualnym i czy nie przekracza
-  limitu 300 ha łącznie
+□ Czy przedmiotem jest NIERUCHOMOŚĆ ROLNA — art. 172 § 3 KC uchylony od
+  5.10.2023 (Dz.U. 2023 poz. 1933); wymóg „rolnik indywidualny / 300 ha”
+  tylko dla terminu, który upłynął przed tą datą (sekcja 12); posiadacz
+  inny niż rolnik indywidualny w dniu 5.10.2023 — art. 10 tej ustawy
+  (KOREKTA 2026-12-16: było „sprawdź czy wnioskodawca jest rolnikiem
+  indywidualnym i czy nie przekracza limitu 300 ha łącznie”)
 □ Czy nieruchomość jest przedmiotem WSPÓŁWŁASNOŚCI — jeśli tak, samo
   niewykonywanie prawa przez innego współwłaściciela NIE WYSTARCZA
 □ Czy upłynął już termin (licząc od faktycznego objęcia w posiadanie,

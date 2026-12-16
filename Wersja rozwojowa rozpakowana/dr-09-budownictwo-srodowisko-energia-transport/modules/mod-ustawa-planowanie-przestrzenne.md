@@ -15,14 +15,20 @@
 Plan Ogólny Gminy (POG):  ZASTAPIL Studium Uwarunkowan i Kierunkow Zagospodarowania
   Termin:   ⚠️ POPRAWKA 2026-07-27 (FAZA 3E/ZASADA 14) — BYŁO błędnie
             "31.12.2025". Termin PRZESUWANO DWUKROTNIE: pierwotnie
-            31.12.2025 → przesunięty do 30.06.2026 → przesunięty PONOWNIE
-            do **31.08.2026** (nowelizacja uchwalona przez Sejm, ustawa o
-            zmianie ustawy o planowaniu i zagospodarowaniu przestrzennym,
-            projekt UD316). Studia uwarunkowań zachowują moc DO 31.08.2026.
-            **Po 1.09.2026 r. gminy BEZ uchwalonego POG co do zasady NIE
-            BĘDĄ MOGŁY uchwalać/zmieniać MPZP ani wydawać decyzji WZ/LICP**
-            (art. 67 ust. 4 reformy) — to KRYTYCZNY, BLISKI termin (dziś
-            jest 26.07.2026 — ok. miesiąc do terminu). Stan realizacji
+            31.12.2025 → przesunięty do 30.06.2026 (Dz.U. 2025 poz. 527) →
+            przesunięty PONOWNIE do **31.08.2026** (ustawa z 30.04.2026,
+            Dz.U. 2026 poz. 781, art. 5 pkt 6 — zmiana art. 65 ust. 1 ustawy
+            2023/1688, w mocy od 30.06.2026). Studia uwarunkowań utraciły moc
+            z upływem 31.08.2026 (o ile wcześniej nie wszedł w życie POG).
+            **Od 1.09.2026 r. w gminie BEZ POG co do zasady NIE MOŻNA
+            uchwalić/zmienić MPZP (art. 67 ust. 4 ustawy 2023/1688, wyjątki
+            pkt 1–3) ani wydać decyzji WZ/LICP na wniosek złożony od
+            1.09.2026 (art. 59 ust. 3 ustawy 2023/1688 w brzmieniu
+            2026/781; nie dotyczy terenów zamkniętych)** — termin MINĄŁ.
+            (KOREKTA 2026-12-16: było „nowelizacja uchwalona przez Sejm …
+            projekt UD316”, „Po 1.09.2026 … NIE BĘDĄ MOGŁY … (art. 67 ust. 4
+            reformy) — BLISKI termin (dziś jest 26.07.2026)”; ELI DU/2026/781,
+            DU/2023/1688). Stan realizacji
             ALARMUJĄCY: w marcu 2026 POG uchwaliło zaledwie 31 z ponad
             2400 gmin (1,3%). Potwierdzone: gov.pl/MRiT (Rząd 1, wprost:
             "po 1 września 2026 r. co do zasady nie będzie możliwości

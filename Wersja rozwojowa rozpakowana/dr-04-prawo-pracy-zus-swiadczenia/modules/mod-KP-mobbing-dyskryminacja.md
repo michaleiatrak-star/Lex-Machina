@@ -73,9 +73,11 @@ linia orzecznicza SN (przesłanki sporne: długotrwałość, uporczywość, wzor
 
 | Roszczenie | Podstawa | Przesłanki | Min. kwota |
 |---|---|---|---|
-| Zadośćuczynienie | art. 94³ §3 KP | Mobbing + rozstrój zdrowia | brak limitu dolnego |
-| Odszkodowanie po rozwiązaniu umowy | art. 94³ §4–5 KP | Mobbing + rozwiązanie umowy przez pracownika | min. wynagrodzenie |
-| Odszkodowanie za dyskryminację | art. 18³d KP | Dyskryminacja | min. wynagrodzenie |
+| Zadośćuczynienie LUB odszkodowanie za mobbing (od 5.11.2026) | art. 94³ § 11 KP (2026/1046) | Mobbing (bez wymogu rozstroju zdrowia ani rozwiązania umowy); regres pracodawcy do sprawcy — § 12 | zadośćuczynienie ≥ 6× minimalne wynagrodzenie |
+| Zadośćuczynienie / odszkodowanie za mobbing — do 4.11.2026 | art. 94³ § 3 / § 4–5 KP w brzmieniu dotychczasowym | Mobbing + rozstrój zdrowia / rozwiązanie umowy przez pracownika | brak / min. wynagrodzenie |
+| Zadośćuczynienie lub odszkodowanie za dyskryminację | art. 18³d § 1 KP | Naruszenie zasady równego traktowania | ≥ min. wynagrodzenie; przy wielokrotnym naruszeniu zadośćuczynienie ≥ 3× (§ 2–3, od 5.11.2026) |
+
+(KOREKTA 2026-12-16: tabela podawała wyłącznie brzmienie sprzed 2026/1046 — „art. 94³ §3 … Mobbing + rozstrój zdrowia … brak limitu dolnego”. Brzmienie nowe stosuje się także do nękania rozpoczętego przed 5.11.2026 i trwającego po tej dacie — art. 3 ustawy 2026/1046; t.j. 2026/1245.)
 
 ### Strategia dowodowa pracownika (mobbing)
 
@@ -98,16 +100,20 @@ linia orzecznicza SN (przesłanki sporne: długotrwałość, uporczywość, wzor
 □ Linia 4: Brak związku przyczynowego z rozstrojem zdrowia pracownika
 ```
 
-### Projekt nowelizacji KP — UD183 / RM 17.02.2026 — WERYFIKUJ STATUS
+### Nowelizacja KP — ustawa z 19.06.2026 (Dz.U. 2026 poz. 1046) — OBOWIĄZUJE od 5.11.2026
 
 ```
-⚠️ SCALONE 2026-06-12: ten projekt jest opisany w dwóch miejscach z różnymi
-szczegółami — oba dotyczą TEGO SAMEGO projektu (numer RCL: UD183, przyjęty
-przez Radę Ministrów 17.02.2026, stan na 10.06.2026: w Sejmie, NIE ustawa):
+(KOREKTA 2026-12-16: było „Projekt nowelizacji KP — UD183 … WERYFIKUJ STATUS
+… stan na 10.06.2026: w Sejmie, NIE ustawa … PLANOWANE ZMIANY” — projekt
+uchwalony jako Dz.U. 2026 poz. 1046, w życie 5.11.2026; art. 94³, 94³ᵃ,
+18³a, 18³d–18³g, 94 pkt 2b–2c, 104¹ § 1 pkt 10 KP; KPC art. 47, 461 § 1¹,
+477⁶ᵃ. Przejściowe: art. 3 (nękanie/naruszenia trwające w dniu wejścia),
+art. 4 (6 miesięcy na regulamin), art. 5 (KPC — sprawy w toku po staremu).)
 
-PLANOWANE ZMIANY (zestaw scalony):
+ZMIANY (wg ustawy 2026/1046):
   → Nowa definicja mobbingu — wykluczenie zachowań incydentalnych
-  → "Nawracający lub stały" charakter zamiast "długotrwały"
+  → Mobbing = uporczywe nękanie; uporczywość = "powtarzalne, nawracające
+    lub stałe" (art. 94³ § 2–3) zamiast dawnego "uporczywe i długotrwałe"
   → Formy: fizyczna, werbalna, pozawerbalna
   → Sprawca: przełożony, współpracownik, podwładny LUB GRUPA
   → Min. zadośćuczynienie: 6× minimalne wynagrodzenie (2026: ~28 000 zł)
@@ -117,10 +123,15 @@ PLANOWANE ZMIANY (zestaw scalony):
     94³a KP — szczegóły: prawo-polskie-v2/krajowe/shared/definicje/DEF-PRACA.md)
   → PRAWO REGRESU pracodawcy wobec mobbera (pracodawca, który wypłacił
     zadośćuczynienie, może żądać zwrotu od pracownika-mobbera)
-  → Planowane odejście od wymogu intencjonalności sprawcy
+  → Mobbing także gdy celem nie było uporczywe nękanie (art. 94³ § 7) —
+    odejście od wymogu intencjonalności (KOREKTA 2026-12-16: było
+    „Planowane odejście”)
+  → Równe traktowanie: dyskryminacja przez założenie/skojarzenie
+    (art. 18³a § 4¹), rozkład ciężaru dowodu (art. 18³f), obowiązek
+    przeciwdziałania (art. 18³g)
 
 Pełna treść alertu: → view prawo-polskie-v2/krajowe/shared/definicje/DEF-PRACA.md (sekcja MOBBING)
-web_search: "UD183 nowelizacja kodeks pracy mobbing Sejm 2026 status pierwsze czytanie"
+web_search: "Dz.U. 2026 poz. 1046 mobbing art. 94(3) orzecznictwo"
 ```
 
 ### Przedawnienie roszczeń mobbingowych

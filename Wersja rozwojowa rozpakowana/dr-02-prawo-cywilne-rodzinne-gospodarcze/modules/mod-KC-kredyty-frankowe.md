@@ -61,6 +61,10 @@ TERMIN PRZEDAWNIENIA (weryfikuj — zmieniane przez TSUE):
 
 PROCEDURA:
   → Powództwo do sądu okręgowego (wartość przedmiotu sporu > 100 000 zł ✅ POPRAWIONE 2026-08-05, FAZA 3E/ZASADA 14 — było błędnie "75 000 zł"; próg podniesiono nowelizacją z 9.03.2023, w życie od 1.07.2023, art. 17 pkt 4 KPC)
+  → Właściwość miejscowa WYŁĄCZNA: sąd miejsca zamieszkania konsumenta-powoda (art. 18 ust. 1
+    ustawy Dz.U. 2023 poz. 614 — przez 5 lat od 15.04.2023; przelew wierzytelności nie zmienia
+    właściwości, ust. 2); od 7.08.2026 przy braku miejsca zamieszkania w Polsce — ostatnie miejsce
+    zamieszkania w Polsce (zd. 2 dodane art. 15 Dz.U. 2026 poz. 985)
   → Zabezpieczenie: wniosek o zawieszenie obowiązku spłat rat w toku procesu
   → Rejestr klauzul niedozwolonych: https://uokik.gov.pl
 ```

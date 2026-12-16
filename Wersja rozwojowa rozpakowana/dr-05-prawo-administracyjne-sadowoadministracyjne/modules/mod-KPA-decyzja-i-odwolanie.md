@@ -124,8 +124,11 @@ opisany (sekcja "TERMINY" wyżej), BEZ samej materialnej procedury
   → JEŻELI WSZYSTKIE strony postępowania WNIOSŁY odwołanie, A
     organ, KTÓRY wydał decyzję, UZNA, że ZASŁUGUJE ono W CAŁOŚCI
     na UWZGLĘDNIENIE — MOŻE wydać NOWĄ decyzję, W której UCHYLI
-    lub ZMIENI zaskarżoną decyzję — BEZ przekazywania SPRAWY
-    organowi wyższej INSTANCJI
+    zaskarżoną decyzję w całości albo w części i w tym zakresie
+    ORZEKA co do istoty, ALBO uchyli ją i UMORZY postępowanie w
+    całości albo w części (art. 132 § 1 w brzmieniu od 13.07.2025 —
+    Dz.U. 2025 poz. 769; KOREKTA 2026-12-16: było „UCHYLI lub
+    ZMIENI”) — BEZ przekazywania SPRAWY organowi wyższej INSTANCJI
   → TA SAMA zasada, GDY odwołanie WNIOSŁA tylko JEDNA ze stron,
     ale POZOSTAŁE strony WYRAZIŁY zgodę na UCHYLENIE/zmianę
   → ⭐⭐⭐ WAŻNE ograniczenie: uprawnienie TO NIE przysługuje
@@ -172,6 +175,18 @@ opisany (sekcja "TERMINY" wyżej), BEZ samej materialnej procedury
   → UMORZENIE postępowania odwoławczego (§1 pkt 3) — GDY
     postępowanie STAŁO się bezprzedmiotowe, LUB gdy okaże SIĘ w
     toku, że WNOSZĄCY odwołanie NIE jest STRONĄ
+  → ⭐ ART. 139a (od 13.07.2025, Dz.U. 2025 poz. 769): po kasacji
+    (art. 138 § 2, 2a) organ I instancji jest ZWIĄZANY wskazanymi
+    okolicznościami i wytycznymi organu odwoławczego (chyba że
+    zmieniły się przepisy); przy ich naruszeniu organ odwoławczy
+    może zarządzić wyjaśnienie przyczyn (KOREKTA 2026-12-16: brak
+    wskazania art. 139a; t.j. 2025/1691)
+
+⭐ ART. 127 § 1a (od 12.05.2023, Dz.U. 2023 poz. 803): decyzja I
+  instancji, od której uzasadnienia organ odstąpił z powodu
+  uwzględnienia w całości żądania strony, jest OSTATECZNA; art. 127a
+  § 1 — zrzeczenie się odwołania przed upływem terminu (KOREKTA
+  2026-12-16: brak wskazania; t.j. 2025/1691)
 
 ⭐⭐⭐ ⚡ ART. 139 — ZAKAZ REFORMATIONIS IN PEIUS (⭐ jedna Z
   najważniejszych, praktycznych GWARANCJI procesowych): organ

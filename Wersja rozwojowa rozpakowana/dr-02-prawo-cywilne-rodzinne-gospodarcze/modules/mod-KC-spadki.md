@@ -133,15 +133,25 @@ sekcji, pogrupowane tematycznie tak blisko systematyki KC, jak pozwala zastany u
 PRZED 15.11.2023: Dziadkowie + ich zstępni (dowolnie dalecy)
 PO 15.11.2023: Dziadkowie + ich dzieci (wujostwo) + wnuki dziadków (kuzyni I°)
 WYŁĄCZENI od 15.11.2023: cioteczne/stryjeczne wnuki i dalej (kuzyni II° i dalsi)
+Kryterium: data OTWARCIA SPADKU — do spadków otwartych przed 15.11.2023 art. 934 § 2–3
+w brzmieniu dotychczasowym; § 2¹ tylko do spadków otwartych po 15.11.2023
+(art. 11 ust. 2–3 Dz.U. 2023 poz. 1615)
 ```
 
 ### 2. Niegodność dziedziczenia — rozszerzona do 5 przesłanek (art. 928 §1 KC)
 
 ```
 Pkt 1–3: bez zmian (klasyczne — umyślne przestępstwo, podrobienie testamentu, przeszkoda)
-Pkt 4 (NOWY): Uporczywe niewykonywanie sądowo/umownie ustalonego obowiązku
-               alimentacyjnego lub obowiązku pieczy wobec spadkodawcy
-Pkt 5 (NOWY): Porzucenie małoletniego lub osoby niesamodzielnej przez rodzica/opiekuna
+Pkt 4 (NOWY): Uporczywe uchylanie się od wykonywania wobec spadkodawcy obowiązku
+               alimentacyjnego określonego co do wysokości orzeczeniem sądowym,
+               ugodą przed sądem/innym organem albo inną umową
+Pkt 5 (NOWY): Uporczywe uchylanie się od wykonywania obowiązku pieczy nad spadkodawcą
+               (w szczególności z władzy rodzicielskiej, opieki, funkcji rodzica
+               zastępczego, małżeńskiego obowiązku pomocy, obowiązku szacunku
+               i wspierania się rodzica i dziecka)
+Pkt 4–5 stosuje się do zdarzeń zaistniałych po 15.11.2023 (art. 11 ust. 1 Dz.U. 2023 poz. 1615)
+(KOREKTA 2026-12-16: było „Pkt 4: ... obowiązku alimentacyjnego lub obowiązku pieczy;
+Pkt 5: Porzucenie małoletniego lub osoby niesamodzielnej przez rodzica/opiekuna”; t.j. 2026/795)
 ```
 
 ### 2a. Terminy postępowania spadkowego (KPC) — dodane 2026-09-16h, F-135
@@ -181,6 +191,14 @@ DO zachowania terminu 6 miesięcy wystarczy:
 Gdy złożenie wymaga ZEZWOLENIA SĄDU (małoletni):
   → termin 6 miesięcy ZAWIESZA SIĘ na czas postępowania o zezwolenie
   → Złóż wniosek o zezwolenie PRZED upływem terminu!
+
+Od 15.11.2023 (Dz.U. 2023 poz. 1615; t.j. KRO 2026/236, KPC 2026/468):
+  → BEZ zezwolenia sądu (art. 101 § 4 KRO): dziecko powołane wskutek odrzucenia
+    przez rodzica + odrzucają inni zstępni rodziców dziecka + rodzice działają
+    wspólnie albo jeden za zgodą drugiego; brak porozumienia → art. 101 § 3
+  → rodzic składa oświadczenia z art. 641 § 3¹ KPC pod rygorem odpowiedzialności karnej
+  → zezwolenie w toku postępowania o stwierdzenie nabycia spadku wydaje SĄD SPADKU
+    (art. 640¹ KPC), poza tym sąd opiekuńczy
 ```
 
 ---

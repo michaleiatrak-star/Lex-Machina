@@ -71,6 +71,12 @@ Ustal:
 Elektroniczny dziennik budowy jest elementem cyfrowego procesu budowlanego,
 nie zwykłym prywatnym plikiem inwestora.
 
+⚡ **Art. 47v (brzmienie od 7.01.2026, Dz.U. 2025 poz. 1847 art. 1 pkt 16):**
+dziennik budowy w postaci PAPIEROWEJ wydaje się do **31.12.2031** (poza
+terenami zamkniętymi MON/MSWiA/ABW/AW — bez limitu daty). Nie powołuj
+dawnej daty granicznej 31.12.2029 (t.j. 2025/418). (KOREKTA 2026-12-16:
+brak wskazania zmiany; t.j. 2026/524 art. 47v)
+
 ## 5. Książka obiektu budowlanego — art. 60a–60r
 
 Przy istniejącym obiekcie ustal:

@@ -130,9 +130,14 @@ tę samą pracę lub pracę o tej samej wartości.
 
 ```
 ETAP 1 — JUŻ OBOWIĄZUJE od 24 GRUDNIA 2025 r. (nowelizacja KP):
-  □ Obowiązek podania WIDEŁEK PŁACOWYCH (kwoty lub przedziału) —
-    najpóźniej PRZED pierwszą rozmową kwalifikacyjną lub w ogłoszeniu
-  □ ZAKAZ pytania kandydata o wynagrodzenie u POPRZEDNIEGO pracodawcy
+  □ Obowiązek podania WIDEŁEK PŁACOWYCH (kwoty lub przedziału) + postanowień
+    układu/regulaminu wynagradzania (art. 18³ᶜᵃ KP) — w ogłoszeniu, a gdy
+    go nie było lub nie zawierało informacji: przed rozmową kwalifikacyjną,
+    a w braku i tego — przed nawiązaniem stosunku pracy (§ 2 pkt 1–3)
+    (KOREKTA 2026-12-16: było „najpóźniej PRZED pierwszą rozmową
+    kwalifikacyjną lub w ogłoszeniu”; Dz.U. 2025 poz. 807, t.j. 2026/1245)
+  □ ZAKAZ żądania od kandydata informacji o wynagrodzeniu w obecnym i
+    poprzednich stosunkach pracy (art. 22¹ § 1 pkt 6 KP)
   □ Wymóg NEUTRALNOŚCI PŁCIOWEJ nazw stanowisk i treści ogłoszeń
   ⚠️ Zakaz pytania o historię zarobków NIE blokuje pytania o
   OCZEKIWANIA finansowe kandydata (to element negocjacji nowej umowy,

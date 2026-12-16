@@ -128,6 +128,13 @@ klienta co do przewidywalności wyniku takiej sprawy.
      takich substancji W CZASIE PRACY → możliwa też KARA PIENIĘŻNA
 ```
 
+Dowód stanu nietrzeźwości/po użyciu: kontrola trzeźwości przez pracodawcę
+(art. 22¹ᶜ–22¹ʰ KP, od 21.02.2023 — Dz.U. 2023 poz. 240): tylko gdy
+niezbędna dla ochrony życia/zdrowia lub mienia; zasady w układzie/
+regulaminie pracy/obwieszczeniu, informacja 2 tygodnie przed wprowadzeniem;
+wynik w aktach osobowych max rok (przy karze — do jej zatarcia, art. 113).
+(KOREKTA 2026-12-16: brak wskazania reformy 2023/240; t.j. 2026/1245)
+
 **⭐ KATALOG ZAMKNIĘTY — KLUCZOWE:** pracodawca NIE MOŻE stosować ŻADNEJ
 innej sankcji niż upomnienie/nagana/kara pieniężna. Zastosowanie INNEJ
 kary (w tym: **degradacji jako "kary"** — patrz Część C) stanowi

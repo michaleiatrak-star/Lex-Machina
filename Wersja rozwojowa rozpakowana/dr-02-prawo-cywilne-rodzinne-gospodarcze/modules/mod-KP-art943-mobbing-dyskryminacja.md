@@ -206,4 +206,4 @@ Przedawnienie:
 |---|---|
 | Mobbing + wypowiedzenie w tym samym czasie | `dr-04` → `mod-KP-prawo-pracy` (termin 21 dni!) |
 | Skarga do PIP | `dr-04` → `mod-ustawa-PIP-inspekcja-pracy` |
-| Projekt nowelizacji KP (UD183) | `dr-04` → `mod-KP-prawo-pracy` → Aneks A |
+| Nowelizacja KP Dz.U. 2026 poz. 1046 (dawny projekt UD183), w życie 5.11.2026 | `dr-04` → `mod-KP-mobbing-dyskryminacja` (KOREKTA 2026-12-16: było „Projekt nowelizacji KP (UD183) → mod-KP-prawo-pracy → Aneks A”) |

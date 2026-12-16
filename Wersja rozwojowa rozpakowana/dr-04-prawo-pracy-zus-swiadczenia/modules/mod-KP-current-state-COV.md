@@ -73,9 +73,9 @@ Zakres: obowiązki pracodawcy i pracownika, obiekty i pomieszczenia, maszyny, cz
 
 Przy normach technicznych i czynnikach szkodliwych zawsze dołącz aktualne rozporządzenia wykonawcze.
 
-### Dział XI — Układy zbiorowe pracy
+### Dział XI — Układy zbiorowe pracy (uchylony)
 
-Zakres: układy ponadzakładowe i zakładowe. Sprawdź również aktualne prawo związkowe i przepisy szczególne, jeżeli sprawa dotyczy reprezentatywności lub sporu zbiorowego.
+Dział XI KP uchylony od 13.12.2025 przez art. 40 pkt 8 ustawy z 5.11.2025 o układach zbiorowych pracy i porozumieniach zbiorowych (Dz.U. 2025 poz. 1661); układy zakładowe i ponadzakładowe, rejestracja w KEUZP — ta ustawa (`mod-ustawa-zwiazki-zawodowe-spory-zbiorowe.md`). Sprawdź również aktualne prawo związkowe i przepisy szczególne, jeżeli sprawa dotyczy reprezentatywności lub sporu zbiorowego. (KOREKTA 2026-12-16: było „Zakres: układy ponadzakładowe i zakładowe.”; t.j. 2026/1245)
 
 ### Dział XII — Rozpatrywanie sporów o roszczenia ze stosunku pracy
 

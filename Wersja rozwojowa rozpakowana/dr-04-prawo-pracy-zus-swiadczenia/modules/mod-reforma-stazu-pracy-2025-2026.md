@@ -20,9 +20,15 @@ audytu (28.07.2026):**
 1.01.2026 — sektor PUBLICZNY (jednostki finansów publicznych)
 1.05.2026 — sektor PRYWATNY (pozostali pracodawcy)
 ```
-Przepis przejściowy: do umów o pracę TRWAJĄCYCH w dniu wejścia w
-życie, które zostały WYPOWIEDZIANE PRZED tym dniem — stosuje się
-przepisy DOTYCHCZASOWE (stare zasady).
+Przepisy przejściowe (art. 5–9 ustawy 2025/1423): okresów z art. 302¹
+§ 1–7 KP nie wlicza się do okresu zatrudnienia, od którego zależy okres
+wypowiedzenia TRWAJĄCY w dniu wejścia w życie (art. 8), ani do stażu
+wymaganego w naborach wszczętych i niezakończonych przed tym dniem
+(art. 7); uprawnienia z wliczenia przysługują nie wcześniej niż od dnia
+wejścia w życie właściwego dla sektora (art. 6) — brak wyrównań za okres
+sprzed tej daty. (KOREKTA 2026-12-16: było „do umów o pracę TRWAJĄCYCH
+w dniu wejścia w życie, które zostały WYPOWIEDZIANE PRZED tym dniem —
+stosuje się przepisy DOTYCHCZASOWE”; 2025/1423 art. 6–8)
 
 ---
 
@@ -41,20 +47,25 @@ stosunek pracy RÓWNIEŻ się liczą, jeśli spełniają przesłanki ustawowe.
 □ Współpraca z osobą prowadzącą działalność gospodarczą
 □ Zawieszenie działalności gospodarczej W CELU SPRAWOWANIA OSOBISTEJ
   OPIEKI NAD DZIECKIEM
-□ Udokumentowana praca za granicą (zatrudnienie u pracodawcy
-  zagranicznego)
-□ Członkostwo w rolniczej spółdzielni produkcyjnej
+□ Udokumentowana praca zarobkowa za granicą na innej podstawie niż
+  stosunek pracy (art. 302¹ § 7 KP) (KOREKTA 2026-12-16: było
+  „zatrudnienie u pracodawcy zagranicznego”; t.j. 2026/1245)
+□ Członkostwo w rolniczej spółdzielni produkcyjnej i w spółdzielni
+  kółek rolniczych (art. 302¹ § 2 pkt 4–5)
+□ Okres z art. 18 ust. 1 Prawa przedsiębiorców (start działalności bez
+  ubezpieczeń emerytalnego i rentowych) (art. 302¹ § 4)
 ```
 
-⚠️ **KLUCZOWE KRYTERIUM: podleganie ubezpieczeniom społecznym
-(emerytalnemu i rentowemu)** — liczą się okresy, za które odprowadzano
-składki. **KONSEKWENCJA PRAKTYCZNA:** okresy tzw. "zerowego ZUS-u" (np.
-umowa zlecenia ze studentem do 26. roku życia, zwolniona ze składek)
-MOGĄ NIE PODLEGAĆ zaliczeniu — to WĄSKIE GARDŁO reformy, istotne dla
-branż opierających zatrudnienie na studentach/uczniach. ⚠️ NIE
-rozstrzygnięto ostatecznie w tej sesji, czy istnieje wyjątek
-pozwalający zaliczyć te okresy mimo braku składek — sprawdź aktualne
-interpretacje MRPiPS/PIP przed poradą w konkretnej sprawie.
+⚠️ **KRYTERIA (art. 302¹ KP, t.j. 2026/1245):** działalność gospodarcza
+i współpraca — okresy, za które **opłacono składki** emerytalne, rentowe
+lub wypadkowe (§ 1); zlecenie/umowa agencyjna/spółdzielnie — okresy
+**podlegania** ubezpieczeniom emerytalnemu i rentowym (§ 2); ORAZ
+udokumentowane okresy z § 1 i 2, w których osoba **nie podlegała**
+tym ubezpieczeniom na podstawie odrębnych przepisów (§ 3) — więc np.
+zlecenie studenta do 26. r.ż. (bez obowiązku ubezpieczeń) wlicza się,
+jeśli zostanie udokumentowane. (KOREKTA 2026-12-16: było „okresy tzw.
+"zerowego ZUS-u" ... MOGĄ NIE PODLEGAĆ zaliczeniu ... NIE rozstrzygnięto”;
+art. 302¹ § 3 KP, t.j. 2026/1245)
 
 ## 2. DZIAŁANIE WSTECZNE
 
@@ -63,10 +74,15 @@ sprzed 2026 r. RÓWNIEŻ mogą być zaliczone, pod warunkiem
 UDOKUMENTOWANIA.
 
 ```
-Dokumenty akceptowalne: oświadczenie zleceniodawcy, umowa zlecenia,
+Dokumenty (art. 302¹ § 11–13, art. 302² KP): okresy z § 1, § 4 pkt 2,
+  § 5–6 — zaświadczenie ZUS o opłaceniu składek; § 2 — zaświadczenie
+  ZUS o podleganiu ubezpieczeniom; § 4 pkt 1 — zaświadczenie ZUS o
+  zgłoszeniu do ubezpieczenia zdrowotnego; wniosek do ZUS wyłącznie
+  elektronicznie przez profil informacyjny (PUE). Okresy z § 3 i § 7
+  (praca za granicą) — "udokumentowane" (ustawa nie zamyka katalogu).
+  (KOREKTA 2026-12-16: było „oświadczenie zleceniodawcy, umowa zlecenia,
   świadectwa pracy z zagranicy, dokumenty z ZUS/urzędu skarbowego/
-  instytucji ubezpieczeniowej, inne dokumenty uznane przez pracownika
-  za istotne
+  instytucji ubezpieczeniowej, inne dokumenty”; t.j. 2026/1245)
 
 TERMIN NA PRZEDŁOŻENIE DOKUMENTÓW: 24 MIESIĄCE od wejścia przepisów w
   życie — PO UPŁYWIE tego terminu pracodawca NIE JEST zobowiązany do
@@ -132,7 +148,8 @@ Staż ogólny PO reformie: 8+3 = 11 lat → PRZEKROCZENIE progu 10 lat
 □ Sprawdzono, czy sektor pracodawcy to publiczny (od 1.01.2026) czy
   prywatny (od 1.05.2026) — obie daty już minęły na 28.07.2026, więc
   reforma JUŻ OBOWIĄZUJE w obu sektorach
-□ Ustalono, czy sporne okresy były OSKŁADKOWANE (nie "zerowy ZUS")
+□ Ustalono podstawę wliczenia: opłacone składki (§ 1), podleganie
+  ubezpieczeniom (§ 2) albo udokumentowany okres bez ubezpieczeń (§ 3)
 □ Rozróżniono staż OGÓLNY (urlop) od ZAKŁADOWEGO (wypowiedzenie/odprawa)
 □ Sprawdzono, czy termin 24 miesięcy na przedłożenie dokumentów
   historycznych jeszcze nie upłynął (licząc od 1.01.2026 lub 1.05.2026

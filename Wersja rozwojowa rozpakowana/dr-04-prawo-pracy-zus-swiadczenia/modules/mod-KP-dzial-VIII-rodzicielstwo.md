@@ -48,6 +48,16 @@ pracowniczych. Zamyka F-27.
   POTOCZNA, KP jej NIE UŻYWA): matka może zrzec się CZĘŚCI urlopu
   macierzyńskiego (po wykorzystaniu co najmniej 14 tygodni) na rzecz
   ojca dziecka — wymaga wniosku matki złożonego odpowiednio wcześnie
+
+⭐⭐ ART. 180² — UZUPEŁNIAJĄCY URLOP MACIERZYŃSKI (od 19.03.2025, Dz.U.
+  2024 poz. 1871): bezpośrednio po macierzyńskim, tydzień za każdy
+  tydzień pobytu dziecka w szpitalu — do 15. tyg. po porodzie (przed
+  28. tyg. ciąży lub ≤1000 g), do 8. tyg. (28.–37. tyg. i >1000 g),
+  od 5. dnia do 8. tyg. (po 37. tyg., min. 2 kolejne dni pobytu z
+  pierwszym w 5.–28. dniu); jednorazowo, wniosek ≥21 dni przed końcem
+  macierzyńskiego + zaświadczenie szpitala; ochrona z art. 177 § 1
+  obejmuje też ten urlop. (KOREKTA 2026-12-16: brak wskazania art. 180²;
+  t.j. 2026/1245)
 ```
 
 ---

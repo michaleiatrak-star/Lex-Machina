@@ -36,12 +36,18 @@ KATALOG CZYNNOŚCI WYMAGAJĄCYCH POZWOLENIA WKZ (art. 36 ust. 1 —
   pozwolenia na budowę/zgłoszenia wg Prawa budowlanego — OBA są
   wymagane JEDNOCZEŚNIE (art. 36 ust. 8 u.o.z.o.z. + art. 39 PrBud):
   → Obiekt WPISANY do rejestru zabytków → zawsze wymaga POZWOLENIA
-    na budowę (art. 39 ust. 4 pkt 1 PrBud) — NIGDY nie wystarczy samo
+    na budowę (art. 29 ust. 7 pkt 1 PrBud) — NIGDY nie wystarczy samo
     zgłoszenie, choćby w innych okolicznościach robota kwalifikowała
     się do zgłoszenia
   → Obszar (nie sam obiekt) wpisany do rejestru zabytków → wymaga
-    ZGŁOSZENIA, DO KTÓREGO trzeba DOŁĄCZYĆ pozwolenie WKZ (art. 39
-    ust. 4 pkt 2 PrBud)
+    ZGŁOSZENIA (art. 29 ust. 7 pkt 2 PrBud)
+  → Do wniosku/zgłoszenia dołącza się pozwolenie WKZ ALBO — od 3.06.2026
+    (Dz.U. 2025 poz. 1673 art. 2) — zaświadczenie WKZ o zgłoszeniu robót
+    do konserwatora, wobec którego nie wniósł sprzeciwu (art. 29 ust. 7
+    in fine, art. 39 ust. 1 PrBud)
+    (KOREKTA 2026-12-16: było „art. 39 ust. 4 pkt 1 / pkt 2 PrBud” —
+    art. 39 ust. 4 dotyczy stanowiska WKZ w 30 dni dla obiektów z gminnej
+    ewidencji; brak wskazania ścieżki zgłoszeniowej do WKZ; t.j. 2026/524)
 
 DECYZJA WKZ JEST UZNANIOWA: organ opiera się na WŁASNEJ ocenie
   merytorycznej (nie jest sztywno związany przepisami określającymi

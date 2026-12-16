@@ -12,8 +12,8 @@
 - Tekst jednolity: **Dz.U. 2024 poz. 288** (ze zm.)
   ✅ VER: isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20240000288 [2026-05-31]
 - ⚡ NOWELIZACJA Dz.U. 2026 poz. 25 (ustawa z 4.12.2025 o zmianie ustawy —
-  Kodeks pracy oraz ustawy o ZFŚS, w życie 26/27.01.2026 — sprawdź dokładną
-  datę w ISAP) ✅ VER: 2026-06-15 — zmienia PROCEDURĘ UZGADNIANIA regulaminu
+  Kodeks pracy oraz ustawy o ZFŚS, w życie 27.01.2026 wg ELI — KOREKTA
+  2026-12-16: było „26/27.01.2026 — sprawdź dokładną datę”) ✅ VER: 2026-06-15 — zmienia PROCEDURĘ UZGADNIANIA regulaminu
   ZFŚS: u pracodawców BEZ zakładowej organizacji związkowej postanowienia
   o wysokości odpisu / nietworzeniu Funduszu wymagają UZGODNIENIA z
   pracownikami wybranymi przez załogę do reprezentowania jej interesów

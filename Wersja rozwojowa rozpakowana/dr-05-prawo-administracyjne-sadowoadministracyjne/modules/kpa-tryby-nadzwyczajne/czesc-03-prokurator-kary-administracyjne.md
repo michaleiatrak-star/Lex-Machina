@@ -373,6 +373,16 @@ najczęściej DECYDUJĄ o dopuszczalności nałożenia/egzekucji kary
     wydawanej W odrębnym postępowaniu WSZCZYNANYM na WNIOSEK strony
     (⭐ NIE jest to element TEJ SAMEJ decyzji nakładającej KARĘ —
     odrębny, NASTĘPCZY tryb)
+  ⭐⭐ OD 13.07.2025 (Dz.U. 2025 poz. 769): art. 189k § 2a–2f — odsetki
+    od zaległej kary odroczonej/rozłożonej naliczane do dnia wniosku;
+    odmowa doręczona po 2 miesiącach od wniosku — przerwa w odsetkach;
+    niezapłacenie odroczonej kary lub raty → decyzja WYGASA z mocy
+    prawa (w całości / co do raty; po 3 niezapłaconych ratach — co do
+    wszystkich rat); art. 189l — ulgi (umorzenie, art. 189k § 1 pkt
+    3–4) Z URZĘDU m.in. przy bezskutecznej egzekucji, po zakończonej
+    likwidacji/upadłości lub przy karze ≤ 5× koszty upomnienia
+    (KOREKTA 2026-12-16: brak wskazania art. 189k § 2a–2f i 189l;
+    t.j. 2025/1691)
   ⭐ DOKTRYNA: WZOROWANE na przepisach Ordynacji PODATKOWEJ o ulgach
     W spłacie zobowiązań PODATKOWYCH — MOŻNA posiłkowo SIĘGAĆ do
     dorobku ORZECZNICZEGO/doktrynalnego wypracowanego NA gruncie

@@ -21,9 +21,9 @@
 | Zmiana | Status | Podstawa |
 |---|---|---|
 | **Nowy próg krajowy: 170 000 zł** (poprzednio 130 000 zł) | **OBOWIĄZUJE od 01.01.2026** | Dz.U. 2025 poz. 1173 |
-| **Zdalne rozprawy KIO** | **OBOWIĄZUJE od 13.03.2026** — złóż wniosek | Dz.U. 2025 poz. 769 |
+| **Zdalne rozprawy KIO** + zmiany postępowania odwoławczego (art. 507, 508a, 511 ust. 1a, 521, 524, 525, 535, 544) | **OBOWIĄZUJE od 13.03.2026** — zdalną rozprawę zarządza Prezes Izby (art. 544 ust. 3a) (KOREKTA 2026-12-16: było „złóż wniosek”; t.j. 2026/793); do odwołań w postępowaniach wszczętych przed 13.03.2026 — przepisy dotychczasowe (art. 44 ustawy 2025/769) | Dz.U. 2025 poz. 769 |
 | **Certyfikacja wykonawców** | **OBOWIĄZUJE od 12.07.2026** — nowa ustawa | Dz.U. 2025 poz. 1235 |
-| **Zm. PZP + ustawa koncesyjna** | **OBOWIĄZUJE** | Dz.U. 2025 poz. 1165 |
+| **Zm. PZP + ustawa koncesyjna** — wykonawcy z państw trzecich niebędących stronami GPA/umów UE: art. 16a–16b, odrzucenie oferty art. 226 ust. 1 pkt 5a (wniosku art. 146 ust. 1 pkt 4a), brak środków ochrony prawnej art. 505 ust. 1a | **OBOWIĄZUJE od 09.09.2025**; przejściowe art. 3–4 ustawy 2025/1165 (art. 16a i odrzucenie z pkt 5a także w postępowaniach w toku) | Dz.U. 2025 poz. 1165 |
 | **Progi UE 2026–2027 (kurs EUR: 4,31 zł)** | **OBOWIĄZUJĄ od 01.01.2026** | M.P. 2025 poz. 1247 |
 | **Nowe przesłanki odrzucenia oferty ICT (art. 226 ust. 1 pkt 17/19)** | **OBOWIĄZUJE od 03.04.2026** — dotyczy też postępowań w toku | Dz.U. 2026 poz. 252 (zm. ustawy o KSC) |
 
@@ -311,7 +311,15 @@ PLATFORMA: e-Zamówienia (ezamowienia.gov.pl)
   → Wymagany kwalifikowany podpis elektroniczny lub ePUAP
 
 ZDALNE ROZPRAWY (od 13.03.2026 — Dz.U. 2025 poz. 769):
-  → Możliwe na wniosek strony — złóż wniosek razem z odwołaniem lub przed rozprawą
+  → Zarządza Prezes Izby przy wyznaczaniu terminu rozpoznania odwołania (art. 544 ust. 3a);
+    przesłanki i przebieg — art. 508a; pisma na zdalnej rozprawie w postaci elektronicznej
+    (art. 508 ust. 4); odmowa udziału osoby — art. 549 ust. 5–6. Strona może jedynie
+    zasugerować tę formę — ustawa nie przewiduje wniosku strony.
+    (KOREKTA 2026-12-16: było „Możliwe na wniosek strony — złóż wniosek razem z odwołaniem
+    lub przed rozprawą”; t.j. 2026/793)
+  → Intertemporalnie (art. 44 ustawy 2025/769): do odwołań dotyczących postępowań wszczętych
+    (konkursów rozpoczętych) przed 13.03.2026 — przepisy dotychczasowe, z wyjątkiem odwołań
+    na zaniechanie przeprowadzenia postępowania/konkursu (ust. 3).
 
 TERMIN ROZPOZNANIA przez KIO:
   15 dni od doręczenia odwołania Prezesowi KIO (termin instrukcyjny — art. 544 ust. 1 PZP);

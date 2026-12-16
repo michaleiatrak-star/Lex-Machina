@@ -54,8 +54,10 @@
 >   weryfikuj aktualny t.j. w ELI (RZĄD 1)
 > Kodeks pracy — t.j. Dz.U. 2026 poz. 1245 ze zm.
 >   ✅ VER: nowelizacja Dz.U. 2026 poz. 25 (ustawa z 4.12.2025, w życie
->   26/27.01.2026 — sprawdź dokładną datę w ELI (RZĄD 1)) — KLUCZOWA dla regulaminu
->   pracy/wynagradzania, patrz J21.4
+>   27.01.2026 wg ELI) — forma "papierowa lub elektroniczna" wniosków KP,
+>   art. 171 § 4–5; NIE zmienia progów regulaminu pracy/wynagradzania
+>   (KOREKTA 2026-12-16: było „w życie 26/27.01.2026 … KLUCZOWA dla
+>   regulaminu pracy/wynagradzania”; ELI DU/2026/25), patrz J21.4
 > Ustawa o ZFŚS — t.j. Dz.U. 2024 poz. 288 ze zm.
 >   ✅ VER: zmieniona RÓWNIEŻ przez Dz.U. 2026 poz. 25 (reprezentacja
 >   pracowników przy uzgadnianiu regulaminu ZFŚS w braku związków
@@ -82,8 +84,8 @@
 | Wyznaczenie IOD (DPO) | RODO art. 37 | sektor publiczny / przetwarzanie na dużą skalę / monitorowanie regularne i systematyczne / dane szczególnych kategorii na dużą skalę (art. 37 ust. 1 — WERYFIKUJ kryteria) | J21.3 |
 | Procedura zgłaszania naruszeń ochrony danych | RODO art. 33/34 | każdy administrator (procedura wewnętrzna) | J21.3 |
 | Instrukcja kancelaryjna / polityka archiwizacji i retencji | przepisy sektorowe (Ordynacja podatkowa, KP, ustawa o rachunkowości) + RODO (zasada ograniczenia przechowywania, art. 5 ust. 1 lit. e) | każdy podmiot — zakres i forma zależą od wielkości | J21.6 |
-| Regulamin pracy | KP art. 104 i n. | ⚡ NOWY PRÓG: pracodawca ≥50 pracowników (od 26/27.01.2026, wcześniej ≥20) — patrz J21.4 | J21.4 |
-| Regulamin wynagradzania | KP art. 77² | ⚡ analogiczny próg ≥50 (wcześniej ≥20) — patrz J21.4 | J21.4 |
+| Regulamin pracy | KP art. 104 i n. | pracodawca ≥50 pracowników (art. 104 § 1¹); 20–49 na wniosek zakładowej organizacji związkowej (§ 3) — progi istniejące już w t.j. Dz.U. 2018 poz. 917, nie zmienione przez 2026/25 (KOREKTA 2026-12-16: było „NOWY PRÓG … od 26/27.01.2026, wcześniej ≥20”) — patrz J21.4 | J21.4 |
+| Regulamin wynagradzania | KP art. 77² | próg ≥50 (art. 77² § 1; bez zmian w 2026/25 — KOREKTA 2026-12-16: było „analogiczny próg ≥50 (wcześniej ≥20)”) — patrz J21.4 | J21.4 |
 | Regulamin ZFŚS | ustawa o ZFŚS | przy obowiązku/decyzji tworzenia ZFŚS — zmieniona procedura uzgadniania przy braku ZZ (Dz.U. 2026 poz. 25) | J21.5 |
 | Regulamin korzystania ze sprzętu/poczty/Internetu, monitoring | KP art. 22¹–22³ (monitoring) | przy wprowadzaniu monitoringu — obowiązek informacyjny i regulaminowy | J21.7 |
 | Polityka korzystania z AI w organizacji | AI Act (Rozp. UE 2024/1689) art. 4 (kompetencje), art. 50 (transparentność) | KAŻDA firma korzystająca z AI, niezależnie od wielkości — art. 4 już obowiązuje, bez wyłączeń dla MŚP | J21.7a |
@@ -290,22 +292,17 @@ ELEMENTY PROCEDURY WEWNĘTRZNEJ:
 
 ---
 
-## J21.4 REGULAMIN PRACY I REGULAMIN WYNAGRADZANIA — ⚡ ZMIANA PROGÓW 2026
+## J21.4 REGULAMIN PRACY I REGULAMIN WYNAGRADZANIA — progi i forma po 2026/25
 
 ```
-⚡⚡⚡ KRYTYCZNA ZMIANA — ✅ VER online 2026-06-15:
+(KOREKTA 2026-12-16: blok opisywał „zmianę progów 20→50” przez Dz.U.
+2026 poz. 25 „w życie 26/27.01.2026”. Ustawa 2026/25 (w życie 27.01.2026
+wg ELI) NIE zmienia art. 104 ani 77² KP — zmienia formę czynności
+(„w postaci papierowej lub elektronicznej”), art. 171 § 4–5 KP oraz
+art. 4 ust. 3 i art. 8 ust. 2 UZFŚS. Progi poniżej obowiązywały już
+w t.j. Dz.U. 2018 poz. 917; t.j. KP 2026/1245.)
 
-Ustawa z 4.12.2025 r. o zmianie ustawy – Kodeks pracy oraz ustawy o
-zakładowym funduszu świadczeń socjalnych, Dz.U. 2026 poz. 25, w życie
-26/27.01.2026 (sprawdź dokładną datę publikacji vs wejścia w życie w ELI (RZĄD 1) —
-źródła podają 26.01 i 27.01, rozbieżność do wyjaśnienia przed cytowaniem)
-
-PRZED zmianą (do 25/26.01.2026):
-- regulamin pracy (art. 104 §1 KP) — obowiązkowy dla pracodawców
-  zatrudniających ≥20 pracowników (chyba że obowiązuje układ zbiorowy)
-- regulamin wynagradzania (art. 77² KP) — analogicznie ≥20 pracowników
-
-PO zmianie (od 26/27.01.2026) — art. 104 KP nowe brzmienie:
+BRZMIENIE OBOWIĄZUJĄCE — art. 104 KP (t.j. 2026/1245):
 - § 1¹: pracodawca zatrudniający CO NAJMNIEJ 50 PRACOWNIKÓW wprowadza
   regulamin pracy (chyba że obowiązuje układ zbiorowy w zakresie § 1)
 - § 2: pracodawca <50 pracowników MOŻE wprowadzić regulamin pracy
@@ -313,26 +310,22 @@ PO zmianie (od 26/27.01.2026) — art. 104 KP nowe brzmienie:
 - § 3: pracodawca zatrudniający ≥20 i <50 pracowników WPROWADZA regulamin
   pracy, JEŚLI zakładowa organizacja związkowa WYSTĄPI Z WNIOSKIEM o jego
   wprowadzenie (chyba że obowiązuje układ zbiorowy)
-- analogiczna zmiana dla regulaminu wynagradzania (art. 77² — próg ≥50,
-  z odpowiednikiem zasady "na wniosek ZZ" dla 20-49)
-
-BRAK PRZEPISÓW PRZEJŚCIOWYCH — zmiana weszła w życie jednolicie dla
-wszystkich pracodawców tego samego dnia (✅ VER: poradnikprzedsiebiorcy.pl,
-2026-06-15 — potwierdź w ISAP).
+- regulamin wynagradzania (art. 77² KP): ≥50 — obowiązek (§ 1); <50 —
+  fakultatywnie (§ 1¹); 20–49 — na wniosek zakładowej organizacji
+  związkowej (§ 1²); do regulaminu wynagradzania stosuje się odpowiednio
+  art. 7 ust. 1, 10 ust. 3, 16 ust. 4–6 i 18 ust. 1 ustawy o układach
+  zbiorowych pracy 2025/1661 (art. 77² § 5, od 13.12.2025)
 
 PRAKTYCZNA KONSEKWENCJA DLA KLIENTÓW SILNIKA:
-□ pracodawca z 20-49 pracownikami, który WCZEŚNIEJ miał obowiązek
-  regulaminu (stan prawny do 01.2026) i go wprowadził — regulamin NIE
-  PRZESTAJE automatycznie obowiązywać (akt wewnętrzny, dalej wiąże jako
-  źródło prawa pracy w zakładzie, art. 9 KP), ALE pracodawca może
-  rozważyć jego UCHYLENIE jeśli chce (z zachowaniem procedury — konsultacja
-  ze związkami/przedstawicielami, okres wypowiedzenia warunków jeśli
-  postanowienia są dla pracowników korzystniejsze niż ustawa — art. 24113
-  KP, weryfikuj)
-□ pracodawca z 20-49 pracowników, który NIE miał regulaminu — od 01.2026
-  NIE MA obowiązku, chyba że ZZ złoży wniosek
-□ pracodawca z ≥50 pracowników — obowiązek bez zmian (próg już go
-  obejmował i nadal obejmuje)
+□ pracodawca z 20-49 pracowników bez regulaminu — obowiązek tylko na
+  wniosek zakładowej organizacji związkowej
+□ pracodawca z ≥50 pracowników — obowiązek (o ile nie obowiązuje układ
+  zbiorowy w odpowiednim zakresie)
+□ wprowadzenie mniej korzystnych postanowień regulaminu wynagradzania —
+  art. 77² § 5 KP w zw. z art. 16 ust. 4–6 ustawy 2025/1661 (dawny
+  art. 241¹³ KP uchylony wraz z działem XI przez 2025/1661 art. 40 pkt 8)
+(KOREKTA 2026-12-16: usunięto opis „stanu do 01.2026 (≥20)” i
+odesłanie do art. 241¹³ KP — dział XI KP uchylony; t.j. 2026/1245)
 
 CHECKLIST TREŚCI REGULAMINU PRACY (art. 104¹ KP — weryfikuj aktualne
 brzmienie po nowelizacji, część przepisów zmieniona z "na piśmie" na
@@ -377,8 +370,9 @@ czy wydano nowszy t.j. po tej nowelizacji)
 
 OBOWIĄZEK TWORZENIA ZFŚS: pracodawcy ≥50 pracowników w przeliczeniu na
 pełne etaty (próg ISTNIEJĄCY już wcześniej, NIE zmieniony przez tę
-nowelizację — nie myl z progiem regulaminu pracy/wynagradzania, który
-DOPIERO TERAZ zrównano na 50)
+nowelizację; 20–49 — na wniosek zakładowej organizacji związkowej, art. 3
+ust. 1c UZFŚS; progi regulaminu pracy/wynagradzania również nie zmienione —
+KOREKTA 2026-12-16: było „który DOPIERO TERAZ zrównano na 50”)
 
 ⚡ ZMIANA — REPREZENTACJA ZAŁOGI PRZY UZGADNIANIU REGULAMINU ZFŚS W BRAKU
 ZWIĄZKÓW ZAWODOWYCH:
@@ -663,7 +657,8 @@ sprawdź DODATKOWO:
 □ AUDYT PRZED REDAKCJĄ: czy dokument (polityka prywatności, RCP, regulamin)
   odpowiada RZECZYWISTYM procesom organizacji, nie jest "kopiuj-wklej"?
 □ PRÓG ZATRUDNIENIA: czy sprawdzono AKTUALNY stan zatrudnienia względem
-  progów (50 — regulamin pracy/wynagradzania/ZFŚS po Dz.U. 2026/25; 250 —
+  progów (50 / 20–49 na wniosek ZZ — regulamin pracy/wynagradzania/ZFŚS,
+  bez zmian w Dz.U. 2026/25 — KOREKTA 2026-12-16; 250 —
   wyjątek od RCP wg art. 30 ust. 5 RODO, z zastrzeżeniami)?
 □ SPÓJNOŚĆ MIĘDZY DOKUMENTAMI: polityka prywatności ↔ RCP (te same procesy,
   te same okresy retencji) ↔ polityka retencji ↔ regulamin pracy
@@ -714,6 +709,6 @@ web_search: "regulamin ZFŚS uzgodnienie przedstawiciele załogi 2026 Dz.U. poz.
 ---
 *MODUŁ J21 / analizator-umow-v1 · utworzony 2026-06-15*
 *⚡ Sekcje J21.4 i J21.5 dotyczą zmian Dz.U. 2026 poz. 25 (w życie
-26/27.01.2026) — BARDZO ŚWIEŻA nowelizacja, dokładną datę wejścia w życie i
-finalną numerację artykułów ZAWSZE weryfikuj w ELI (RZĄD 1) przed cytowaniem.*
+27.01.2026 wg ELI; KOREKTA 2026-12-16: było „26/27.01.2026”) — numerację
+artykułów ZAWSZE weryfikuj w ELI (RZĄD 1) przed cytowaniem.*
 *Prawo weryfikuj ZAWSZE w ELI (RZĄD 1)/EUR-LEX/UODO.*

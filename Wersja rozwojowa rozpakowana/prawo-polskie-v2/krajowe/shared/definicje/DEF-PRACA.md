@@ -218,11 +218,19 @@ pulshr.pl, bankier.pl, biznesinfo.pl, biznes.wprost.pl).
 
 
   
-OBECNIE OBOWIĄZUJĄCE ROSZCZENIA (art. 94³ §3–4 KP):
-  → Zadośćuczynienie za rozstrój zdrowia: nie mniej niż minimalne wynagrodzenie
-  → Odszkodowanie przy rozwiązaniu umowy z powodu mobbingu: nie mniej niż min. wynagrodzenie
-  Ciężar dowodu: PRACOWNIK (wykazuje mobbing)
-  → po nowelizacji: planowane odejście od wymogu intencjonalności sprawcy
+ROSZCZENIA OD 5.11.2026 (art. 94³ § 11–12 KP, 2026/1046; także do nękania
+rozpoczętego wcześniej i trwającego po 5.11.2026 — art. 3 ustawy):
+  → Zadośćuczynienie (nie niższe niż 6× minimalne wynagrodzenie) LUB
+    odszkodowanie — bez wymogu rozstroju zdrowia ani rozwiązania umowy
+  → Regres pracodawcy do sprawcy wg stopnia winy (§ 12)
+  → Mobbing także bez celu uporczywego nękania (§ 7)
+  Ciężar dowodu: PRACOWNIK (wykazuje mobbing; art. 18³f dotyczy tylko
+  równego traktowania)
+DO 4.11.2026 (brzmienie dawne, art. 94³ § 3–4): zadośćuczynienie za
+  rozstrój zdrowia; odszkodowanie przy rozwiązaniu umowy — nie mniej niż
+  min. wynagrodzenie.
+(KOREKTA 2026-12-16: było „OBECNIE OBOWIĄZUJĄCE ROSZCZENIA (art. 94³ §3–4 KP)
+… po nowelizacji: planowane odejście od wymogu intencjonalności”; t.j. 2026/1245)
 
 ŹRÓDŁA: pip.gov.pl + web_search "mobbing definicja elementy SN wyrok 2024 2025"
 ```
@@ -234,7 +242,13 @@ Weryfikacja: KP art. 94³ (Dz.U. 2026 poz. 1245 t.j.; ⛔ nowe brzmienie z 2026/
 
 STATUS: DEFINICJA LEGALNA ISTNIEJE — ale 2 kluczowe przesłanki są ocenne i sporne
 
-DEFINICJA (art. 94³ §2 KP):
+⛔ OD 5.11.2026 (2026/1046): art. 94³ § 2–3 KP — "Mobbing oznacza zachowania
+  polegające na uporczywym nękaniu pracownika"; uporczywość = powtarzalne,
+  nawracające lub stałe; DŁUGOTRWAŁOŚĆ i 5 łącznych przesłanek poniżej
+  dotyczą brzmienia DAWNEGO (zachowania zakończone przed 5.11.2026 — art. 3
+  ustawy 2026/1046). (KOREKTA 2026-12-16: definicja dawna podana bez cezury)
+
+DEFINICJA DAWNA (art. 94³ §2 KP, do 4.11.2026):
   "Działania lub zachowania dotyczące pracownika lub skierowane przeciwko
   pracownikowi, polegające na UPORCZYWYM i DŁUGOTRWAŁYM nękaniu lub
   zastraszaniu pracownika, wywołujące u niego zaniżoną ocenę przydatności
@@ -273,8 +287,9 @@ WAŻNA REGUŁA: Przepisy KP o mobbingu stosują się WYŁĄCZNIE do pracowników
 (umowa o pracę, mianowanie, wybór, powołanie). NIE stosuje się do:
   → zleceniobiorców, B2B, praktykantów, funkcjonariuszy służb
 
-→ Projekt nowelizacji UD183/RM 17.02.2026: patrz alert na początku tej sekcji
-  (powyżej) — pełny zestaw planowanych zmian.
+→ Nowelizacja Dz.U. 2026 poz. 1046 (projekt UD183), w życie 5.11.2026: patrz
+  alert na początku tej sekcji (KOREKTA 2026-12-16: było „Projekt nowelizacji
+  … pełny zestaw planowanych zmian”).
 ```
 
 ---
