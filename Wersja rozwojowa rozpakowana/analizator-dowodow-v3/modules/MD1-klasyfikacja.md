@@ -27,7 +27,7 @@ DZIEDZINY: [kody z MX — np. CYW-ZOB, PRAC-ROZW]
 
 ## Reguły korekty poziomu
 
-- Kopia + poświadczenie radcy/adwokata → równoważna oryginałowi (art. 129 §3 KPC)
+- Kopia poświadczona przez uprawniony podmiot → zastępuje oryginał (przeciwnik może żądać oryginału) → `view JUR:dowody-md1-moc-dokumentow` (sekcja „Odpis poświadczony”)
 - Dokument A bez pieczęci/sygnatury → obniż do B, alert M3a
 - Twierdzenie D + SMS/mail → podnieś do C
 - Nagranie bez pewności legalności → wstrzymaj, wczytaj MD3b

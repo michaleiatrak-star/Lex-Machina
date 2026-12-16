@@ -26,15 +26,17 @@ nazw w dalszej części i w ewentualnym piśmie procesowym.
 ## Lista kontrolna
 
 ```
-□ ORYGINAŁ vs KOPIA niepoświadczona → art. 129 §1 KPC
+□ ORYGINAŁ vs KOPIA niepoświadczona
 □ CIĄGŁOŚĆ stron / parafowanie wielostronicowych
 □ METADANE: data modyfikacji ≠ data dokumentu → ryzyko antydatowania
-□ TŁUMACZENIE PRZYSIĘGŁE dla dokumentów obcojęzycznych → art. 256 KPC
+□ TŁUMACZENIE PRZYSIĘGŁE dla dokumentów obcojęzycznych
 □ PIECZĘCIE / SYGNATURY urzędowe (brak = obniżenie z A do B)
 □ PODPIS osoby uprawnionej + pieczęć imienna
 □ KOMPLETNOŚĆ: brak stron, brak załączników wymienionych w treści
 □ PAGINACJA: brak ciągłości numerowania stron
 ```
+
+→ `view JUR:dowody-md3a-forma-dokumentu` (podstawy: oryginał/odpis, tłumaczenie, uszkodzenia dokumentu)
 
 ## Format alertu
 

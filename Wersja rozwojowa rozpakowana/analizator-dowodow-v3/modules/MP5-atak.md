@@ -20,16 +20,17 @@ Co będzie próbował przemilczeć:
 - **dowodowe** (patrz: MOD-ATAK-NA-DOWOD.md §AD-1..AD-12):
   - AD-1 autentyczność: metadane, podpis, fałszerstwo
   - AD-2 custody: łańcuch przechowywania, przerwy
-  - AD-3 relewantność: fakt bez znaczenia (art. 227 KPC / art. 170 §1 pkt 2 KPK)
-  - AD-4 forma: kopia bez oryginału / poświadczenia (art. 129 §1 KPC)
+  - AD-3 relewantność: fakt bez znaczenia
+  - AD-4 forma: kopia bez oryginału / poświadczenia
   - AD-5 zakaz ustawowy: nagrania, tajemnica, RODO
   - AD-6 wiarygodność treści: retrospektywne, interes autora
-  - AD-7 zakres wniosku: nieokreślony, nieprzydatny (art. 235¹ KPC)
-  - AD-8 prekluzja: spóźniony (art. 235² KPC / art. 170 §1 pkt 5-6 KPK)
+  - AD-7 zakres wniosku: nieokreślony, nieprzydatny
+  - AD-8 prekluzja: spóźniony
   - AD-9 kontrdowód aktywny: KD-1 dokument → KD-5 chronologia negatywna
   - AD-10 elektroniczne: brak metadanych, hash, AI/deepfake
   - AD-11 jednostronny ex parte: wytworzony przez stronę dla sporu
   - AD-12 systemowy: sprzeczność, cherry-picking, koordynacja, luki
+  - podstawy procesowe AD-3, AD-4, AD-7, AD-8 → `view JUR:dowody-mp5-instrumenty-ataku` (sekcja „Podstawy wektorów AD”)
 - kauzalne: brak związku przyczynowego;
 - kwotowe: niewykazana wysokość;
 - reputacyjne: atak na konsekwencję i wiarygodność;
@@ -43,7 +44,7 @@ Co będzie próbował przemilczeć:
 Cel uderzenia:
 Typ:                          (formalne / materialnoprawne / dowodowe / kauzalne / kwotowe)
   Jeśli dowodowe → Wektor AD: [AD-X opis] (patrz: MOD-ATAK-NA-DOWOD.md)
-  Instrument procesowy:       [wniosek o oddalenie art. 235² KPC / oryginał art. 129 / biegły art. 278 / obniżenie wartości]
+  Instrument procesowy:       [wniosek o pominięcie/oddalenie dowodu / żądanie oryginału / biegły / obniżenie wartości] → `view JUR:dowody-mp5-instrumenty-ataku` (sekcja „Instrumenty procesowe”)
 Fakty z M1:
 Kolizje z M3:
 Słabości z M4:

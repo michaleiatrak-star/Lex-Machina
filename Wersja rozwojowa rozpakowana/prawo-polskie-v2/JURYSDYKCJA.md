@@ -165,6 +165,10 @@ Wygenerowana z `audyt-systemu-v4/scripts/mapa_jurysdykcji.py` (klasa MODUŁ PL) 
 | `JUR:weryfikacja-przepisow-kanon` | `prawo-polskie-v2/krajowe/shared/PRAWO-HARDGATE.md` | źródła i bazy, akty i przepisy; pakiet PL (dziś shared/router) |
 | `JUR:weryfikacja-orzeczen-kanon` | `prawo-polskie-v2/krajowe/shared/PRAWO-HARDGATE-ORZECZENIA.md` | sądy i procedura, źródła i bazy; pakiet PL (dziś shared/router) |
 | `JUR:analiza-koszty-terminy` | `prawo-polskie-v2/krajowe/analiza-sadowa-v6/references/koszty-terminy.md` | waluta, akty i przepisy; E3: przenieść do pakietu PL (dziś w skillu wykonawczym) |
+| `JUR:dowody-md1-moc-dokumentow` | `prawo-polskie-moduly-v1/krajowe/analizator-dowodow-v3/PRAWO-PL.md` | akty i przepisy (odpis poświadczony, ciężar dowodu, fałszywe zeznania); E4: wydzielone z `analizator-dowodow-v3/modules/MD1-klasyfikacja.md` (2026-12-16), sekcja „modules/MD1-klasyfikacja.md — moc dowodowa dokumentów i ciężar dowodu” |
+| `JUR:dowody-md3a-forma-dokumentu` | `prawo-polskie-moduly-v1/krajowe/analizator-dowodow-v3/PRAWO-PL.md` | akty i przepisy (forma dokumentu w KPC); E4: wydzielone z `analizator-dowodow-v3/modules/MD3a-walidacja-formalna.md` (2026-12-16), sekcja „modules/MD3a-walidacja-formalna.md — forma dokumentu w postępowaniu cywilnym” |
+| `JUR:dowody-mp5-instrumenty-ataku` | `prawo-polskie-moduly-v1/krajowe/analizator-dowodow-v3/PRAWO-PL.md` | akty i przepisy, terminy (pominięcie/oddalenie dowodu, prekluzja KPC/KPK); E4: wydzielone z `analizator-dowodow-v3/modules/MP5-atak.md` (2026-12-16), sekcja „modules/MP5-atak.md — podstawy wektorów AD i instrumentów procesowych” |
+| `JUR:dowody-lapsus-przepisy` | `prawo-polskie-moduly-v1/krajowe/analizator-dowodow-v3/PRAWO-PL.md` | akty i przepisy, progi (przepisy w przykładach lapsusów); E4: wydzielone z `analizator-dowodow-v3/modules/MOD-LAPSUS-AUDYT.md` (2026-12-16), sekcja „modules/MOD-LAPSUS-AUDYT.md — przepisy w przykładach lapsusów” |
 
 Zasady:
 - Jeden klucz = jeden moduł. Klucz nie zmienia znaczenia; zmienia się tylko moduł, na który wskazuje.

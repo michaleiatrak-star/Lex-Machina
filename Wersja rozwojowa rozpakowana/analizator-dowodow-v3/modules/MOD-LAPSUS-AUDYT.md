@@ -117,14 +117,16 @@ Przykład: Bishal Poudel (pokwitowanie) ≠ Bishwas Pudasaini (świadek)
 Wzorzec: dwie wzajemnie sprzeczne kwalifikacje prawne tej samej okoliczności
 Test: czy kwalifikacja X i kwalifikacja Y mogą być jednocześnie prawdziwe w polskim prawie?
 Źródło: BARBRI — "contradictory clauses are among the most common and damaging mistakes"
-Przykład: "zaliczka" (art. 91 KP) i "nienależnie pobrane" (art. 405 KC) dla tej samej kwoty
+Przykład: "zaliczka" (potrącenie z wynagrodzenia) i "nienależnie pobrane" (bezpodstawne wzbogacenie) dla tej samej kwoty
+          → `view JUR:dowody-lapsus-przepisy` (sekcja „LA-KWALIF”)
 
 [LA-KWALIFIKACJA-PRAWNA]
 Wzorzec: użyte sformułowanie osłabia ustawowe znamię na które się powołuje
 Test: czy słowa użyte przez autora odpowiadają językowi ustawy lub są od niego słabsze?
 Weryfikacja: sprawdź dosłowne brzmienie znamion przepisu w ELI (RZĄD 1) ⚠️ HARDGATE
-Przykład: "wywołują wrażenie nękania" zamiast "wzbudza uzasadnione poczucie zagrożenia"
+Przykład: "wywołują wrażenie nękania" zamiast ustawowego znamienia skutku nękania
           (art. 190a §1 KK) — "wrażenie" to kategoria subiektywna, znamię wymaga obiektywności
+          → `view JUR:dowody-lapsus-przepisy` (sekcja „LA-KWALIFIKACJA-PRAWNA”)
 
 [LA-KWALIFIKACJA-TECHNICZNA]
 Wzorzec: wniosek prawny oparty na błędnym założeniu co do mechanizmu technicznego
@@ -137,8 +139,9 @@ Przykład: "podpisano profilem zaufanym na komputerze służbowym" — profil za
 Wzorzec: powołanie przepisu o zakresie węższym niż teza wniosku
 Test: czy zakres normy art. X obejmuje skutek Y który autor wywodzi?
 Weryfikacja: treść przepisu w ELI (RZĄD 1) ⚠️ HARDGATE
-Przykład: art. 3 u.r.p. chroni informacje z pomocy prawnej → nie wyłącza świadka in toto
-          z przesłuchania co do faktów nieobjętych tajemnicą
+Przykład: tajemnica radcy prawnego (art. 3 u.r.p.) powołana jako podstawa wyłączenia świadka in toto
+          z przesłuchania, także co do faktów nieobjętych tajemnicą
+          → `view JUR:dowody-lapsus-przepisy` (sekcja „LA-LEGAL”)
 
 [LA-BRAK-KONKRETYZACJI]
 Wzorzec: żądanie lub wezwanie bez wskazania konkretnego czynu, daty, zakresu lub adresata
@@ -244,7 +247,7 @@ Przykład: "zwrot 1.060 zł" (s. 1) vs "kwota 1.000 zł" (s. 2) dla tego samego 
 [LA-KWOTA-SLOWNIE-CYFRAMI]
 Wzorzec: kwota słowna ≠ kwota cyfrowa w tym samym dokumencie
 Test: przelicz kwotę słowną na liczby i porównaj z cyfrową co do grosza
-Uwaga: przy niezgodności zazwyczaj decyduje kwota słowna (reguła cywilnoprawna)
+Uwaga: która kwota decyduje → `view JUR:dowody-lapsus-przepisy` (sekcja „LA-KWOTA-SLOWNIE-CYFRAMI”)
 Przykład: "1.000,17 zł" (cyfry) vs "tysiąc złotych" (słownie) = różnica 0,17 zł
 
 [LA-ODRECZNIE]

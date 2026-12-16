@@ -1,0 +1,6 @@
+# Przepisy PL wydzielone z analizator-dowodow-v3 (MD1, MD3a, MP5, MOD-LAPSUS-AUDYT) do prawo-polskie-moduly-v1/krajowe/analizator-dowodow-v3/PRAWO-PL.md (E4, 2026-12-16).
+# klucz	przepis (regex)	termin (regex, dowolna z form)	opis
+JUR:dowody-md1-moc-dokumentow	art\.\s*233	od\ 6\ miesięcy\ do\ lat\ 8	MD1 zeznania pod rygorem (fałszywe zeznania)
+JUR:dowody-mp5-instrumenty-ataku	art\.\s*458⁵	dwóch\ tygodni|2\ tygodni|14\ dni	MP5 AD-8 prekluzja w sprawach gospodarczych
+JUR:dowody-lapsus-przepisy	art\.\s*87\s*§\s*3	połowy\ wynagrodzenia	LAPSUS LA-KWALIF granica potrącenia zaliczki
+JUR:dowody-lapsus-przepisy	art\.\s*190a	od\ 6\ miesięcy\ do\ lat\ 8	LAPSUS LA-KWALIFIKACJA-PRAWNA sankcja uporczywego nękania
