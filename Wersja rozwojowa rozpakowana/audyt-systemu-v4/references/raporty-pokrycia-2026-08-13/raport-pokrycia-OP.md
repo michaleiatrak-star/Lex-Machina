@@ -1,5 +1,7 @@
 # Raport pokrycia — Ordynacja podatkowa (Op)
 
+*Archiwum audytu — stan na 2026-08-13; nie jest źródłem prawa ani stanem bieżącym (bieżący: `prawo-polskie-v2/krajowe/shared/KATALOG-TJ.md` / mapy DR).*
+
 **Data analizy:** 2026-08-13
 **Zakres skilla:** `dr-06-podatki-finanse-publiczne-aml`
 **Stan prawny bazowy w modułach:** Dz.U. 2026 poz. 622 t.j. (publ. 11.05.2026)

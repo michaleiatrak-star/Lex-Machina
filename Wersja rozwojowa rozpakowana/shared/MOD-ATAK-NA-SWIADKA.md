@@ -21,13 +21,13 @@
 >   - MOD-ATAK-NA-DOWOD §AD-3 (brak weryfikowalności), §AD-10 (konflikt interesu)
 >   - MOD-NEGACJA-DOWODOW §N2 (odporność klasy D)
 >   - KPC art. 248, 261, 266, 271–272 (dowód ze świadków i przesłuchanie)
->     ⚠️ art. 258 KPC — UCHYLONY 23.04.2026 (Dz.U.2026.0.468); obowiązki strony
->     dotyczące wskazania świadków i faktów przeniesione do art. 235² §1 KPC
+>     ⚠️ art. 258 KPC — uchylony (t.j. Dz.U. 2026 poz. 468: „(uchylony)”); oznaczenie
+>     dowodu i faktów we wniosku dowodowym — art. 235¹ KPC (korekta E4 2026-12-16)
 >
 > ⛔ HARD GATE: przepisy i sygnatury — weryfikuj ISAP przed użyciem w piśmie.
 > ⛔ WERYFIKACJA art. KPC: wszystkie art. zweryfikowane w Dz.U.2026.0.468 (24.06.2026):
 >   art. 248 ✅ · art. 261 ✅ · art. 266 ✅ · art. 271 ✅ · art. 272 ✅
->   art. 258 ❌ UCHYLONY — zastąp art. 235² §1 KPC przy powoływaniu świadków
+>   art. 258 ❌ UCHYLONY — przy powoływaniu świadków stosuj art. 235¹ KPC
 
 ---
 
@@ -377,12 +377,12 @@ SW-W1: KONFRONTACJA (art. 272 k.p.c.) — weryfikuj ISAP
   Wniosek: "Wnoszę o zarządzenie konfrontacji świadka [X] ze świadkiem [Y]
     w zakresie [sprzecznych twierdzeń W-001 vs W-007]."
 
-SW-W2: WNIOSEK O POWOŁANIE ŚWIADKA (art. 235² §1 k.p.c.) — weryfikuj ISAP
-  ⚠️ art. 258 KPC UCHYLONY 23.04.2026 (Dz.U.2026.0.468) — używaj art. 235² §1 KPC
+SW-W2: WNIOSEK O POWOŁANIE ŚWIADKA (art. 235¹ k.p.c.) — weryfikuj ISAP
+  ⚠️ art. 258 KPC uchylony — używaj art. 235¹ KPC (oznaczenie dowodu i faktów)
   Trigger: SW-A3 (relacja wtórna — osoba pierwotna znana)
   Wniosek: "Wnoszę o wezwanie [imię osoby pierwotnej] w charakterze świadka
     na okoliczność [X], o której świadek [imię wtórny] zeznawał z relacji.
-    Powołuję ww. świadka na podstawie art. 235² §1 k.p.c., wskazując że
+    Powołuję ww. świadka na podstawie art. 235¹ k.p.c., wskazując że
     wykazanie [faktu X] jest istotne dla rozstrzygnięcia sprawy."
 
 SW-W3: PYTANIA DO CROSS-EXAMINATION

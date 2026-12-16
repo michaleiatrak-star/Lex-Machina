@@ -152,7 +152,7 @@ ręcznie — nie ma testu, który by tego pilnował.
 > sama → wezwanie (art. 130 §1 KPC). **Adwokat, radca prawny, rzecznik patentowy**
 > i opłata stała albo stosunkowa od wskazanej WPS → **zwrot bez wezwania
 > (art. 130² §1 KPC)**, z tygodniem na dopłatę od doręczenia zarządzenia o zwrocie
-> i skutkiem od pierwotnego wniesienia (§2). Szczegóły: `shared/MOD-WALIDACJA_v2.md`.
+> i skutkiem od pierwotnego wniesienia (§2). Szczegóły: `JUR:shared-walidacja-wymogi-kpc`.
 > ✅ [VER: ELI DU/2026/468, art. 130², odczyt 2026-10-31, RZĄD 1]
 
 ## Przedawnienia (instrukcyjne)

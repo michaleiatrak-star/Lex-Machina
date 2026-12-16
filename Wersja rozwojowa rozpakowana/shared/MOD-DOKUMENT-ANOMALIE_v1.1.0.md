@@ -57,7 +57,7 @@ DA-1: CROSS-CHECK WEWNĘTRZNY (dokument z dokumentem)
   Porównaj te same pola MIĘDZY dokumentami:
     □ Czy KRS jest taki sam we wszystkich umowach?
     □ Czy NIP jest spójny z KRS w każdym dokumencie?
-    □ Czy REGON ma prawidłowy format (9 cyfr dla firm, 14 dla jednostek)?
+    □ Czy REGON ma prawidłowy format (→ `view JUR:shared-anomalie-regon`)?
     □ Czy adres powoda/pozwanego jest spójny we wszystkich pismach?
     □ Czy PESEL ma prawidłowy format (11 cyfr) i jest spójny?
     □ Czy podpisujący ma umocowanie (prezes, prokurent, pełnomocnik)?
@@ -72,7 +72,7 @@ DA-2: CROSS-CHECK Z REJESTREM
 DA-3: KLASYFIKACJA ANOMALII
   KLASA I (błąd pracodawcy/strony przeciwnej):
     → KRS od podmiotu A + NIP od podmiotu B w jednej umowie
-    → REGON w nieprawidłowym formacie
+    → REGON w nieprawidłowym formacie lub REGON jednostki lokalnej w miejscu podmiotu
     → Podpisujący bez widocznego umocowania
     → Data wsteczna lub niespójna
     EFEKT: argument "błąd pracodawcy nie szkodzi pracownikowi"
@@ -86,7 +86,8 @@ DA-3: KLASYFIKACJA ANOMALII
     → PESEL inny w różnych dokumentach tego samego podmiotu
     → Dwie wersje podpisu/pieczęci
     → Daty niezgodne z chronologią zdarzeń
-    EFEKT: wniosek o zbadanie autentyczności dokumentu (art. 253 k.p.c.)
+    EFEKT: wniosek o zbadanie autentyczności dokumentu (biegły); ciężar dowodu
+    prawdziwości dokumentu prywatnego — art. 253 k.p.c.
 
 ⛔ TRIGGER ISU — PO DA-3, GDY KLASA I LUB II (rozbieżność identyfikatorów podmiotu):
   → view JUR:identyfikacja-strony-umowy
@@ -143,9 +144,9 @@ REGUŁA-KRS-NIP-CROSS:
   → NIE argumentuj: "ten sam KRS = ten sam podmiot"
 
 REGUŁA-REGON-FORMAT:
-  REGON firm: 9 cyfr (np. [REGON-B])
-  REGON jednostek budżetowych/ich wydziałów: 14 cyfr
-  Jeśli firma ma REGON 14-cyfrowy w umowie → błąd wzorca → Klasa I
+  → `view JUR:shared-anomalie-regon` (sekcja „MOD-DOKUMENT-ANOMALIE_v1.1.0.md — format numeru REGON”)
+  REGON 14-cyfrowy w umowie: porównaj pierwsze 9 cyfr z REGON podmiotu (np. [REGON-B]);
+  rozbieżność albo numer jednostki lokalnej tam, gdzie umowa identyfikuje podmiot → Klasa I
 
 REGUŁA-PESEL-ROZBIEZ:
   Różne PESEL tego samego pracownika w różnych dokumentach:

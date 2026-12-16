@@ -1,5 +1,7 @@
 # Raport pokrycia — Prawo o postępowaniu przed sądami administracyjnymi (PPSA)
 
+*Archiwum audytu — stan na 2026-08-13; nie jest źródłem prawa ani stanem bieżącym (bieżący: `prawo-polskie-v2/krajowe/shared/KATALOG-TJ.md` / mapy DR).*
+
 **Data analizy:** 2026-08-13
 **Zakres skilla:** `dr-05-prawo-administracyjne-sadowoadministracyjne`
 **Stan prawny bazowy w modułach:** Dz.U. 2026 poz. 143 t.j.

@@ -1,5 +1,7 @@
 # Raport pokrycia — Kodeks spółek handlowych (KSH)
 
+*Archiwum audytu — stan na 2026-08-13; nie jest źródłem prawa ani stanem bieżącym (bieżący: `prawo-polskie-v2/krajowe/shared/KATALOG-TJ.md` / mapy DR).*
+
 **Data analizy:** 2026-08-13
 **Zakres skilla:** `dr-02-prawo-cywilne-rodzinne-gospodarcze`
 **Stan prawny bazowy w modułach:** Dz.U. 2024 poz. 18 t.j. ze zm. (2026.176 dematerializacja akcji, 2026.187 art. 88 — psycholog w spółce partnerskiej)

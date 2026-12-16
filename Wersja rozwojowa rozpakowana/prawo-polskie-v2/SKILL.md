@@ -1,6 +1,6 @@
 ---
 name: prawo-polskie-v2
-version: "6.160"
+version: "6.161"
 type: domain-router
 status: production
 compatibility: "live_web_lookup, cross_skill_file_read"
@@ -11,7 +11,8 @@ dependencies:
     - prawo-polskie-moduly-v1  # 2026-12-16: druga część warstwy PL (moduły kluczy JUR:)
   # 2026-09-27e: jawna zależność (każdy skill systemu korzysta z `shared`); pole czytane przy imporcie z marketplace
 changelog: |
-  Wersja bieżąca: 6.160 (2026-12-16): Migracja PL (E4): normy z narzędzi wykonawczych do prawo-polskie-moduly-v1 (klucze JUR), korekty merytoryczne wg t.j. ELI 2026-12-16
+  Wersja bieżąca: 6.161 (2026-12-16): Migracja PL (E4) shared i audyt: normy do prawo-polskie-moduly-v1 (klucze JUR), korekty wg t.j. ELI 2026-12-16; linie archiwum w raportach audytu
+  6.160 (2026-12-16): Migracja PL (E4): normy z narzędzi wykonawczych do prawo-polskie-moduly-v1 (klucze JUR), korekty merytoryczne wg t.j. ELI 2026-12-16
   6.159 (2026-12-16): W-5: zmiany przyszłe ujęte w t.j. w nagłówkach modułów (288 wpisów, odczyt W-4 37 par); znaczniki [OD] dla 2023/1904, 2026/507, 2026/176; rejestr zmian w czasie (W-4 11 nowelizacji); podstawy prawne pism prostych w warstwie PL (PODSTAWY-PISM-PROSTYCH.md, klucze pisma-proste-*-podstawy); uzupełnienia DR-02/03/04/08/09; KATALOG-TJ z segmentem przyszłych zmian (ELI 2026-12-16)
   6.158 (2026-12-16): Korekty błędnych powiązań aktów w ELI (JUR:korekty-eli, KOREKTY-ELI.md, korekty_eli.py, T53): 2026/1662 zmienia rozp. o KW teleinformatycznych (t.j. 2026/1512) od 2027-01-01, nie rozp. 2002/1377; stosowane w check_nowelizacje.changes_after; mutacje T52 i T53 w T49
   6.157 (2026-12-16): KATALOG-TJ: t.j. i nowelizacje po t.j. odświeżone z ELI (stan 2026-12-16, reguła check_nowelizacje); dziedziny aktów spoza nagłówków z podstawy prawnej/tytułu zamiast pętli przez katalog aplikacji; korekta t.j. 2026/1512 (rozp. o KW teleinformatycznych)
@@ -24,7 +25,6 @@ changelog: |
   6.150 (2026-12-09): eurlex_tekst: wyrok TSUE po urzedowych punktach i sentencja; saos_pobierz: wyrok z osobnym uzasadnieniem; isap_tekst spis: dzialy z zakresem artykulow i klucze jednostek (wzor Leksio)
   6.149 (2026-12-09): sn_pobierz, cbosa_pobierz: uzasadnienie wedlug autora (wlasne_rozwazania, relacja_innej_instancji, argumenty_stron, bez_granicy) i zakres_rozstrzygniecia; isap_tekst historia zmian przepisu z okresami (wzor Leksio)
   6.148 (2026-12-08): konektory zus, knf, uokik we wtyczce (wzor aplikacji): interpretacje ZUS z BIP (skan jako obrazy stron), KNF/UKNF w pelnym zakresie dat, rejestr klauzul UOKiK z eksportu CSV; przypisanie do dr-02/04/06/15 i analizator-umow-v1
-  6.147 (2026-12-08): lex-oznaczenie: oznaczenie_sprawdz, jedno wejscie dla oznaczen (wzor Leksio lookup_citation) i powiazane dokumenty
 ---
 
 > **Universal runtime:** przed wykonaniem zastosuj kanoniczny `shared/UNIVERSAL-RUNTIME-ADAPTER.md` z osobnego skilla `shared`. Lokalna sekcja adaptera poniżej jedynie go doprecyzowuje.

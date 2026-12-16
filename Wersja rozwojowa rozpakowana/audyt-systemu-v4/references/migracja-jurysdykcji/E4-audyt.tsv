@@ -1,0 +1,5 @@
+# Grupa audyt (E4, 2026-12-16): audyt-systemu-v4 — moduł PRAWO-PL.md w prawo-polskie-moduly-v1/krajowe/audyt-systemu-v4/.
+# klucz	przepis (regex)	termin (regex, dowolna z form)	opis
+JUR:audyt-interpretacje-gip	art\.\s*14b\s*ust\.\s*6	40\ zł	ustawa o PIP — opłata za interpretację indywidualną GIP
+JUR:audyt-interpretacje-gip	art\.\s*14b\s*ust\.\s*4	30\ dni	ustawa o PIP — termin wydania interpretacji
+JUR:audyt-interpretacje-gip	art\.\s*14b\s*ust\.\s*7	7\ dni	ustawa o PIP — termin usunięcia braków wniosku

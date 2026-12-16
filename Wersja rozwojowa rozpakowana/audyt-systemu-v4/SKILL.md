@@ -4,7 +4,7 @@ description: "Audyt jakości, spójności i bezpieczeństwa systemu prawnych ski
 dependencies:
   requires:
     - shared
-version: "6.286"   # zawsze w cudzysłowie (6.10 bez niego = float 6.1)
+version: "6.287"   # zawsze w cudzysłowie (6.10 bez niego = float 6.1)
 type: governance-audit
 compatibility: "host-neutral; file read/write, fresh legal-source lookup and optional archive/UI operations mapped by the runtime adapter"
 entrypoint: SKILL.md
@@ -57,6 +57,10 @@ references:
   - references/migracja-jurysdykcji/E4-pisma-proste-2.tsv
   - references/migracja-jurysdykcji/E4-umowy-a.tsv
   - references/migracja-jurysdykcji/E4-umowy-b.tsv
+  - references/migracja-jurysdykcji/E4-shared-dowody.tsv
+  - references/migracja-jurysdykcji/E4-shared-zrodla.tsv
+  - references/migracja-jurysdykcji/E4-shared-walidacja.tsv
+  - references/migracja-jurysdykcji/E4-audyt.tsv
 scripts:
   - scripts/check_wartosci_prawne.py
   - scripts/check_oplaty_mapa.py
@@ -1360,4 +1364,4 @@ audyt-systemu-v4/                               ← 89 plików (stan 2026-09-09b
 
 ---
 
-*Wersja: 6.286 | Ostatnia aktualizacja: 2026-12-16 (Migracja PL (E4))). Stopkę aktualizuj razem z polem `version`.*
+*Wersja: 6.287 | Ostatnia aktualizacja: 2026-12-16 (Migracja PL (E4) shared i audyt))). Stopkę aktualizuj razem z polem `version`.*

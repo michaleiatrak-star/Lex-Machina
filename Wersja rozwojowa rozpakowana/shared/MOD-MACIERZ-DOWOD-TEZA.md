@@ -319,7 +319,7 @@ RF     = RYZYKO FORMALNE (brak oryginału, skan, brak podpisu, brak daty)
          → wyjaśnić lub pominąć
 RS     = RYZYKO SPORNOŚCI (strona przeciwna prawdopodobnie zakwestionuje autentyczność)
          → przygotować kontrargument lub potwierdzenie
-RP     = RYZYKO PREKLUZJI (dowód może być uznany za spóźniony — art. 205³ KPC)
+RP     = RYZYKO PREKLUZJI (dowód może być uznany za spóźniony — JUR:shared-negacja-podstawy, sekcja „Prekluzja (N9)”)
          → natychmiastowe powołanie w bieżącym piśmie
 RU     = RYZYKO UJAWNIENIA (powołanie dowodu ujawnia stronie przeciwnej
          informacje które mogą wykorzystać przeciwko naszej pozycji)

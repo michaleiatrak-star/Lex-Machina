@@ -1,0 +1,8 @@
+# Grupa shared-walidacja (E4, 2026-12-16): shared/LEGAL-STATUS-LOCK.md, shared/MOD-WALIDACJA_v2.md — moduł prawo-polskie-moduly-v1/krajowe/shared/PRAWO-PL-WALIDACJA.md.
+# klucz	przepis (regex)	termin (regex, dowolna z form)	opis
+JUR:shared-status-aktow	art\.\s*55\s*§\s*1	miesiąca	KPK — subsydiarny akt oskarżenia od doręczenia zawiadomienia prokuratora nadrzędnego
+JUR:shared-status-aktow	art\.\s*88\s*§\s*2	roku	KC — wygaśnięcie uprawnienia do uchylenia się od skutków oświadczenia (błąd, groźba)
+JUR:shared-status-aktow	art\.\s*203\s*§\s*3	dwutygodniowym	KPC — milczenie pozwanego po cofnięciu pozwu poza rozprawą = zgoda
+JUR:shared-walidacja-wymogi-kpc	art\.\s*130\s*§\s*1	tygodniowym|7\ dni	KPC — wezwanie do usunięcia braków formalnych lub opłaty
+JUR:shared-walidacja-wymogi-kpc	art\.\s*130²\s*§\s*2	tygodniowym	KPC — dopłata po zwrocie pisma profesjonalnego pełnomocnika
+JUR:shared-walidacja-wymogi-kpc	art\.\s*458⁵\s*§\s*4	dwóch\ tygodni	KPC — sprawy gospodarcze, dalsze twierdzenia i dowody po uprawdopodobnieniu

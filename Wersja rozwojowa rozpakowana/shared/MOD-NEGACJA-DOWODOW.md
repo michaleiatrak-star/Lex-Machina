@@ -82,39 +82,7 @@ SKUTEK NIEUDOWODNIENIA:
 
 ### N1.2 — Dziedziny z ODWRÓCONYM ciężarem dowodu
 
-```
-⚠️ WERYFIKUJ ISAP przed powołaniem — lista poglądowa, nie wyczerpująca.
-
-[OD-1] MOBBING (art. 94³ KP):
-  Pracownik → uprawdopodabnia mobbing (nie musi udowodnić w pełni)
-  Pracodawca → ciężar obalenia: wykaże, że zachowań nie było lub
-               miały inny charakter
-  Linia SN: II PK 173/10 (weryfikuj aktualność)
-
-[OD-2] DYSKRYMINACJA PRACOWNICZA (art. 18³b KP):
-  Pracownik → uprawdopodabnia dyskryminację
-  Pracodawca → ciężar obalenia: wykaże obiektywne kryterium różnicowania
-
-[OD-3] ZWOLNIENIE DYSCYPLINARNE (art. 52 KP):
-  Pracodawca → udowadnia winę pracownika i jej stopień
-  Pracownik → kwestionuje faktyczną podstawę
-
-[OD-4] PRZYCZYNA WYPOWIEDZENIA (art. 45 KP):
-  Pracodawca → wykazuje prawdziwość i konkretność przyczyny
-  (SN: przyczyna musi być rzeczywista i konkretna)
-
-[OD-5] WYPADEK PRZY PRACY — domniemanie związku (art. 231 KPC):
-  Jeśli wypadek nastąpił w czasie i miejscu pracy → domniemanie faktyczne
-  związku ze stosunkiem pracy (wymaga obalenia przez pracodawcę)
-
-[OD-6] PROBATIO DIABOLICA — twierdzenie negatywne (doktryna):
-  Gdy strona musi udowodnić fakt negatywny (że coś NIE istniało /
-  NIE nastąpiło), sąd może: (a) zastosować domniemanie faktyczne
-  (art. 231 KPC) na podstawie faktów pozytywnych; lub (b) przerzucić
-  ciężar na drugą stronę, by wykazała fakt pozytywny.
-  → Reguła: "impossibilium nulla est obligatio" — nie można wymagać
-    dowodu absolutnie niemożliwego do przeprowadzenia.
-```
+→ `view JUR:shared-negacja-podstawy` (sekcja „Katalog OD (odwrócenie lub modyfikacja ciężaru dowodu)”) — kategorie OD-1..OD-6.
 
 ### N1.3 — Procedura CIĘŻAR per teza (dla każdej T-X)
 
@@ -447,16 +415,16 @@ Riposta na B1-B9 (atak na biegłego):
 
 ```
 Opis: Przeciwnik twierdzi, że dowód / twierdzenie jest spóźnione
-      i powinno zostać pominięte (art. 235² KPC).
+      i powinno zostać pominięte (prekluzja).
 Sygnał: "twierdzenie spóźnione", "dowód powinien być złożony w pozwie",
          "wniosek dowodowy na etapie rozprawy jest spóźniony".
 Siła: 8/10 — może być skuteczne; sądy stosują prekluzję rygorystycznie.
-Riposta (przesłanki art. 235² §1 KPC):
-  Jeden z trzech warunków zwalnia z prekluzji:
+Riposta (przesłanki zwalniające z prekluzji):
+  → `view JUR:shared-negacja-podstawy` (sekcja „Prekluzja (N9) — przesłanki zwalniające”)
+  Uprawdopodobnij przesłankę zwalniającą, np.:
   (a) "Potrzeba powołania powstała później [opis — np. po ujawnieniu
       dokumentu przez pozwaną w odpowiedzi na pozew]"
   (b) "Powołanie we wcześniejszym piśmie nie było możliwe [opis]"
-  (c) "Uwzględnienie nie spowoduje zwłoki w rozpoznaniu sprawy"
   ZAWSZE: podnieś który warunek zachodzi + uzasadnij.
   → JUR:prekluzja-dowodowa — pełny protokół.
 ```
@@ -517,7 +485,8 @@ Jak to wykorzystać:
           pochodnych: skoro była umowa, musiała być dokumentacja;
           skoro były wypłaty, musiały być listy płac).
   KROK 2: Wykaż, że pozwany miał obowiązek przechowywać
-          (art. 94 pkt 9b KP — akta osobowe; przepisy o archiwizacji).
+          (dokumentacja pracownicza, przepisy o archiwizacji —
+          `view JUR:shared-negacja-podstawy`, sekcja „Dokumenty i odmowa przedstawienia dowodu (N5–N7, N12)”).
   KROK 3: Powołaj art. 233 §2 KPC: "Odmowa/niemożność złożenia
           dokumentów, które musiały istnieć i co do których pozwana
           miała obowiązek archiwizacji, uzasadnia wyciągnięcie
@@ -525,8 +494,9 @@ Jak to wykorzystać:
   KROK 4: Złóż wniosek o zobowiązanie do złożenia (art. 248 KPC)
           + wniosek o zabezpieczenie dowodów (art. 310 KPC).
   KROK 5: Złóż wniosek o biegłego IT — odzyskanie usuniętych danych.
-Analog polskie prawo: art. 276 KPC (kary za utrudnianie postępowania);
-                      art. 233 §2 KPC (ocena odmowy).
+Analog polskie prawo: art. 233 §2 KPC (ocena odmowy); grzywna wobec osoby
+                      trzeciej — `view JUR:shared-negacja-podstawy`
+                      (sekcja „Dokumenty i odmowa przedstawienia dowodu (N5–N7, N12)”).
 ⚠️ HARDGATE: brak polskiego kodeksowego odpowiednika FRCP 37(e) adverse
    inference instruction — podstawa to art. 231 + 233 §2 KPC kombinacja.
    Weryfikuj aktualną linię SN w ELI (RZĄD 1) przed powołaniem.
@@ -538,27 +508,9 @@ Analog polskie prawo: art. 276 KPC (kary za utrudnianie postępowania);
 
 ### N4.1 — Mechanizm art. 229-230 KPC
 
-```
-ART. 229 KPC — PRZYZNANIE WYRAŹNE:
-  "Nie wymagają dowodu fakty przyznane w toku postępowania przez stronę
-   przeciwną, jeżeli przyznanie nie budzi wątpliwości."
-  → Wyraźne "przyznaję że X" = fakt niewymagający dowodu (pseudo-dowód).
-
-ART. 230 KPC — PRZYZNANIE MILCZĄCE:
-  "Gdy strona nie wypowie się co do twierdzeń strony przeciwnej o faktach,
-   sąd, mając na uwadze wyniki całej rozprawy, może fakty te uznać
-   za przyznane."
-  → Milczenie = potencjalne przyznanie (nie automatyczne — sąd ocenia).
-
-WARUNKI MILCZĄCEGO PRZYZNANIA (linia orzecznicza — weryfikuj):
-  (a) Strona miała możliwość wypowiedzenia się (art. 210 §2 KPC)
-  (b) Nie wypowiedziała się co do konkretnego twierdzenia
-  (c) Sąd ocenia z uwzględnieniem całości rozprawy
-  (d) Brak oczywistego kontekstu odmowy (np. zasada ogólnego zaprzeczenia
-      art. 4 nie znosi obowiązku z art. 210 §2)
-  SN IV CSK 669/15: milczenie nie jest automatycznym przyznaniem —
-  wymaga oceny całości materiału.
-```
+→ `view JUR:shared-negacja-podstawy` (sekcja „Przyznanie i obowiązek wypowiedzenia się co do faktów”).
+Metoda: milczenie nie jest automatycznym przyznaniem — sąd ocenia je z uwzględnieniem wyników całej rozprawy;
+SN IV CSK 669/15 — weryfikuj.
 
 ### N4.2 — Procedura wykrywania milczenia [PRZYZ-MIL]
 

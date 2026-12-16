@@ -1,5 +1,7 @@
 # Raport pokrycia — Kodeks wykroczeń (KW)
 
+*Archiwum audytu — stan na 2026-08-13; nie jest źródłem prawa ani stanem bieżącym (bieżący: `prawo-polskie-v2/krajowe/shared/KATALOG-TJ.md` / mapy DR).*
+
 **Data analizy:** 2026-08-13
 **Zakres skilla:** `dr-03-prawo-karne-wykroczenia-egzekucja`
 **Stan prawny bazowy w modułach:** Dz.U. 2025 poz. 734 t.j. (KW), Dz.U. 2025 poz. 860 t.j. (KPSW)

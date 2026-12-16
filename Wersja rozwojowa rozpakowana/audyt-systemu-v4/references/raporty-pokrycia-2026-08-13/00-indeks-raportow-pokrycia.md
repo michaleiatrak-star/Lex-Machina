@@ -1,5 +1,7 @@
 # Indeks raportów pokrycia — audyt systemu skilli prawniczych
 
+*Archiwum audytu — stan na 2026-08-13; nie jest źródłem prawa ani stanem bieżącym (bieżący: `prawo-polskie-v2/krajowe/shared/KATALOG-TJ.md` / mapy DR).*
+
 > ⛔ **BASELINE HISTORYCZNY — 2026-08-13, NIE STAN BIEŻĄCY.**
 > Raporty w tym katalogu są migawką wejściową audytu. Po 13.08.2026 wiele
 > wskazanych luk zostało naprawionych (m.in. KKW, PPSA, SUS Rozdz. 2,

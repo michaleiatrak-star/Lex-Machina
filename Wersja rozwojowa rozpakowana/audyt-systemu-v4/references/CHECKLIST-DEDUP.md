@@ -8,6 +8,15 @@ Terminy, kwalifikacja, stawki półroczne i rekompensata za opóźnienia handlow
 nie kopią stawek. Fragment KC i moduł UZNK odsyłają do nowego modułu.
 Definicje ogólne BAS-W34 pozostają w shared; nie duplikowano ich katalogu.
 
+## Weryfikacja wartości z ELI (2026-12-16)
+
+Kwoty, terminy i progi w tabeli sprawdzone z t.j. w ELI (i nowelizacjami po t.j.): NIK art. 54 ust. 1 (2022/623) 21 dni;
+KP (2026/1245) art. 25¹ § 1, 92 § 1, 131 § 1, 151 § 3, 151¹, 154 § 1, 291 § 1; KW (2026/1372) art. 119 § 1 800 zł;
+VAT (2026/1263) art. 22a ust. 1 pkt 3 (10 000 euro = 42 000 zł), art. 86a ust. 1; PIT (2026/592) art. 12 ust. 2a;
+CIT (2026/554) art. 24ca ust. 1 10%; Pzp (2026/793) art. 56 ust. 2; SUS (2026/1474) art. 24 ust. 4; RODO art. 33 ust. 1;
+rozp. 2018/1672 art. 3 ust. 1; dyr. 2007/74/WE art. 7; KP zm. Dz.U. 2025 poz. 807 (od 24.12.2025) — zgodne.
+Jedna korekta: wiersz świadczenia pielęgnacyjnego (próg „>5 dni/tydzień”).
+
 ## audyt-systemu-v4 · Mapa pojęć → lokalizacje (proaktywne wykrywanie duplikatów)
 
 > **Cel:** przed dodaniem NOWEJ definicji/pojęcia do systemu — sprawdź tę
@@ -77,7 +86,7 @@ Definicje ogólne BAS-W34 pozostają w shared; nie duplikowano ich katalogu.
 | BRD II (Dz.U. 2025 poz. 1872) — dożywotni zakaz prowadzenia (art. 42 §3), nowy obowiązkowy zakaz (art. 42 §1a), podwyższone dolne granice kar | `dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-PRD-nowe-przestepstwa-drogowe-BRD.md` (uzupełnione placeholdery) | DR-03 (lokalne) | ✅ uzupełnione 2026-07-20 |
 | Dodatek pielęgnacyjny (ZUS), zasiłek pielęgnacyjny (gmina), świadczenie rehabilitacyjne (ZUS), świadczenie wyrównawcze (2 warianty) | `dr-04-prawo-pracy-zus-swiadczenia/modules/mod-dodatek-pielegnacyjny-swiadczenie-rehabilitacyjne-wyrownawcze.md` — KANONICZNE, nowy moduł | DR-04 (lokalne, komplementarne do mod-ustawa-swiadczenia-rodzinne i mod-ustawa-swiadczenie-wspierajace-WZON) | ✅ nowe 2026-07-20, odpowiedź na pytanie użytkownika, z uczciwą korektą terminologiczną ws. "dodatku rehabilitacyjnego" |
 | Plan dla Chorób Rzadkich, Ośrodki Eksperckie (OECR), leki sieroce/refundacja | `dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-rzadkie-choroby-genetyczne-plan-leki-sieroce.md` — KANONICZNE, nowy moduł | DR-10 (lokalne), DR-04 (świadczenia dla rodzin/opiekunów — komplementarne) | ✅ nowe 2026-07-20, odpowiedź na pytanie użytkownika |
-| Świadczenie pielęgnacyjne (reforma 2024 — praca bez limitu), ustawa "za życiem", opieka wytchnieniowa (z pułapką utraty świadczenia >5 dni/tydzień) | `dr-04-prawo-pracy-zus-swiadczenia/modules/mod-ustawa-swiadczenia-rodzinne.md` (rozbudowane sekcje) | DR-04 (lokalne, komplementarne do mod-ustawa-swiadczenie-wspierajace-WZON), DR-10, DR-02 (piecza zastępcza) | ✅ rozbudowane 2026-07-20, odpowiedź na pytanie użytkownika |
+| Świadczenie pielęgnacyjne (reforma 2024 — praca bez limitu), ustawa "za życiem", opieka wytchnieniowa (ryzyko utraty świadczenia przy pobycie całodobowym — art. 17 ust. 5 pkt 2 u.ś.r., t.j. Dz.U. 2026 poz. 1240: „została umieszczona lub przebywa” w placówce całodobowej, bez progu dni; próg „>5 dni w tygodniu” w t.j. dotyczy dodatku z art. 10 ust. 5 pkt 4, nie świadczenia pielęgnacyjnego — korekta ELI 2026-12-16) | `dr-04-prawo-pracy-zus-swiadczenia/modules/mod-ustawa-swiadczenia-rodzinne.md` (rozbudowane sekcje) | DR-04 (lokalne, komplementarne do mod-ustawa-swiadczenie-wspierajace-WZON), DR-10, DR-02 (piecza zastępcza) | ✅ rozbudowane 2026-07-20, odpowiedź na pytanie użytkownika |
 | Likwidacja Wypożyczalni PFRON (fiasko programu, "reaktywacja likwidacyjna" od 10.06.2026, druk sejmowy 2701) | `dr-04-prawo-pracy-zus-swiadczenia/modules/mod-ustawa-rehabilitacja-PFRON.md` (ANEKS) | DR-04 (lokalne), potencjalnie DR-15/DR-03 (dwie prokuratury badające sprawę) | ⚡ nowe 2026-07-20, TEMAT BARDZO ŚWIEŻY W TOKU, odpowiedź na pytanie użytkownika |
 | Sekcja "DO MONITOROWANIA" — 4 konkurencyjne projekty zmian ustawy o wychowaniu w trzeźwości | `dr-06-podatki-finanse-publiczne-aml/modules/mod-alkohol-tyton-regulacja-sprzedazy.md` (Część A, wstęp) | DR-06 (lokalne) | ⚡ nowe 2026-07-20, WATCH-LIST nie stan prawny, odpowiedź na pytanie użytkownika |
 | Test kwalifikacji B2B/zlecenie vs stosunek pracy (art. 22 KP), wskazówki redakcyjne §-po-§, orzecznictwo SN, powiązanie ze świeżą reformą PIP (Dz.U. 2026 poz. 473) | `prawo-polskie-v2/krajowe/analizator-umow-v1/references/b2b-podwykonawcze.md` (sekcje G.1, G.1B, G.1C) — KANONICZNE, rozbudowane | analizator-umow-v1 (lokalne), DR-04 (mod-ustawa-PIP-inspekcja-pracy.md — pełny opis reformy proceduralnej, bez duplikacji) | ✅ rozbudowane 2026-07-20, odpowiedź na pytanie użytkownika o analizę umów pod kątem kontroli PIP |

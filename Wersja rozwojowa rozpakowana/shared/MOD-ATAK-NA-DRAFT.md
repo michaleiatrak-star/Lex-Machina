@@ -113,7 +113,8 @@ RYZYKO PRAWNE (RP):
   RP-2: Czy istnieje rozbieżność w orzecznictwie co do tej kwestii?
         → Jeśli TAK: wstaw zdanie uprzedzające ("W doktrynie przyjmuje się...")
   RP-3: Czy roszczenie może być przedawnione lub sprekludowane?
-        → Sprawdź termin z art. 291 KP (3 lata) / art. 117 KC / art. 193 §3 KPC
+        → Sprawdź termin z art. 291 § 1 KP / art. 117–118 KC; skutki zmiany powództwa
+          od zgłoszenia na rozprawie lub doręczenia pisma — art. 193 §3 KPC
   RP-4: Czy żądanie jest na tyle precyzyjne, że sąd może wpisać je
         do sentencji wyroku bez redakcji? Jeśli NIE → przepisz petitum.
 
@@ -121,14 +122,16 @@ RYZYKO DOWODOWE (RD):
   RD-1: Które twierdzenie kluczowe opiera się WYŁĄCZNIE na zeznaniach
         jednego świadka? → oznacz ⚠️ RYZYKO POJEDYNCZEGO ŚWIADKA
   RD-2: Które dowody mogą zostać zakwestionowane jako spóźnione
-        (prekluzja art. 205(3) KPC w zw. z art. 458(5) KPC)?
+        (prekluzja: art. 205³ §2, 205¹² §1 KPC; sprawy gospodarcze art. 458⁵ §4 KPC;
+        apelacja art. 381 KPC — `view JUR:shared-negacja-podstawy`, sekcja „Prekluzja (N9)”)?
   RD-3: Czy jest dowód, który może szkodzić bardziej niż pomagać?
         → sprawdź zeznania świadka pod kątem wypowiedzi dwuznacznych
 
 RYZYKO PROCESOWE (RPC):
   RPC-1: Czy rozszerzenie powództwa jest dopuszczalne na tym etapie?
-         (art. 193 §1 KPC — do zamknięcia rozprawy; weryfikacja czy
-         nie ma zakazu po doręczeniu odpowiedzi na pozew — §2¹)
+         (art. 193 §1 KPC — zmiana nie może wpływać na właściwość sądu;
+         §2¹ — tylko w piśmie procesowym, poza alimentami; sprawy gospodarcze —
+         zakaz nowych roszczeń art. 458⁸ KPC)
   RPC-2: Czy WPS jest poprawnie oznaczone? Czy opłata jest należna?
   RPC-3: Czy pismo może wywołać skutek niekorzystny
          (przyznanie, prekluzja, zmiana właściwości)?

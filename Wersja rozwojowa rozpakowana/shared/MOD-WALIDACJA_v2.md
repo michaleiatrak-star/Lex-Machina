@@ -23,48 +23,43 @@ Brak któregokolwiek z poniższych = BLOKADA złożenia pisma.
 
 ```
 ☐ Właściwy sąd (rzeczowo i miejscowo)?
-   → SR/SO: właściwość rzeczowa (art. 16–17 KPC)
-   → Miejscowość: właściwość ogólna (art. 27 KPC) lub szczególna
-     (np. art. 461 KPC dla spraw pracy — sąd miejsca pracy)
+   → `view JUR:shared-walidacja-wymogi-kpc` (sekcja „Blok A — wymogi proceduralne”)
    → Błąd właściwości → przekazanie = opóźnienie min. kilka miesięcy
 
 ☐ Sygnatura akt podana prawidłowo (jeśli sprawa w toku)?
 
 ☐ Pełna identyfikacja stron (imię, nazwisko/nazwa, PESEL/NIP/KRS, adres)?
-   → Brak PESEL/NIP → ryzyko zwrotu pisma (art. 126 §2 KPC od 2020 r.)
+   → Brak identyfikatora → ryzyko zwrotu pisma
+   → `view JUR:shared-walidacja-wymogi-kpc` (sekcja „Blok A — wymogi proceduralne”)
 
 ☐ Wartość przedmiotu sporu/zaskarżenia wskazana i wyliczona?
    → Wpływa na: właściwość sądu, opłatę, dopuszczalność kasacji
-   → Reguły obliczania: art. 19–24 KPC (sumowanie, nie szacowanie)
+   → Reguły obliczania (sumowanie, nie szacowanie):
+   → `view JUR:shared-walidacja-wymogi-kpc` (sekcja „Blok A — wymogi proceduralne”)
 
 ☐ Opłata sądowa: uiszczona / zwolnienie wskazane?
-   → Brak opłaty → wezwanie do uzupełnienia + 7 dni (art. 130 §1 KPC)
-   → Po bezskutecznym wezwaniu: zwrot pisma
-   ⛔ WYJĄTEK — pismo ADWOKATA, RADCY PRAWNEGO lub RZECZNIKA PATENTOWEGO, nieopłacone
-     należycie, podlegające opłacie stałej albo stosunkowej od WPS wskazanej przez
-     stronę → przewodniczący ZWRACA BEZ WEZWANIA (art. 130² §1 KPC); strona może
-     uiścić brakującą opłatę w tydzień od doręczenia zarządzenia o zwrocie — pismo
-     wywołuje wtedy skutek od daty pierwotnego wniesienia, ale nie przy kolejnym
-     zwrocie z tej samej przyczyny (§2); §1 nie stosuje się, gdy opłata stosunkowa
-     wynika ze sprawdzenia WPS przez sąd (§5). Pytanie o „brak wezwania do opłaty”
-     → zawsze ustal, kto wniósł pismo (art. 130 vs 130²).
-     ✅ [VER: ELI DU/2026/468 (KPC t.j.), art. 130² — odczyt 2026-10-31, RZĄD 1]
+   → Brak opłaty → wezwanie do uzupełnienia; po bezskutecznym wezwaniu: zwrot pisma
+   ⛔ WYJĄTEK — pismo profesjonalnego pełnomocnika: zwrot bez wezwania.
+     Pytanie o „brak wezwania do opłaty” → zawsze ustal, kto wniósł pismo.
+   → `view JUR:shared-walidacja-wymogi-kpc` (sekcja „Blok A — wymogi proceduralne”)
 
 ☐ Pełnomocnictwo dołączone (jeśli pełnomocnik)?
-   → Brak pełnomocnictwa → wezwanie do uzupełnienia (art. 130 §1 KPC)
+   → Brak pełnomocnictwa → wezwanie do uzupełnienia
+   → `view JUR:shared-walidacja-wymogi-kpc` (sekcja „Blok A — wymogi proceduralne”)
 
-☐ Odpisy dla każdej strony postępowania (art. 128 §1 KPC)?
+☐ Odpisy dla każdej strony postępowania?
+   → `view JUR:shared-walidacja-wymogi-kpc` (sekcja „Blok A — wymogi proceduralne”)
 
 ☐ Lista załączników kompletna i numerowana?
 
 ☐ Data i podpis strony lub pełnomocnika?
-   → Brak podpisu → wezwanie do uzupełnienia (art. 130 §1 KPC)
+   → Brak podpisu → wezwanie do uzupełnienia
 ```
 
 **Format alertu blokującego:**
 ```
 [⛔ FORM-PROC-[nr]] Brak/błąd: [nazwa wymogu]
-Przepis: [art. X KPC]
+Przepis: [podstawa z `JUR:shared-walidacja-wymogi-kpc`]
 Skutek: [zwrot / odrzucenie / wezwanie do uzupełnienia]
 Działanie: [co konkretnie uzupełnić]
 ```
@@ -119,7 +114,8 @@ Działanie: [co konkretnie uzupełnić]
    → Patrz: MOD-OPLATY, tabela OP-3
 
 ☐ Wszystkie wnioski dowodowe zgłoszone (nie objęte prekluzją)?
-   → art. 205¹ §3 KPC — dowody nieznane wcześniej: wyjaśnij dlaczego
+   → dowody nieznane wcześniej: wyjaśnij dlaczego
+   → `view JUR:shared-walidacja-wymogi-kpc` (sekcja „Blok D — prekluzja”)
 
 ☐ Jeśli dowody zgłoszone po terminie: wyjaśnienie dlaczego nieznane?
 ```
@@ -157,7 +153,8 @@ Działanie: [co konkretnie uzupełnić]
    → Np. "Choć pracownik spóźniał się, to..." = przyznanie spóźnień
 
 ☐ Wniosek o świadka: adres/dane świadka podane?
-   → Brak adresu = wniosek formalnie niekompletny (art. 258 KPC)
+   → Brak adresu = wniosek formalnie niekompletny
+   → `view JUR:shared-walidacja-wymogi-kpc` (sekcja „Blok F — wniosek o dowód ze świadka”)
 
 ☐ Wniosek o biegłego: teza dowodowa precyzyjna?
    → Ogólna teza → biegły nie wie co oceniać → opinia bezużyteczna

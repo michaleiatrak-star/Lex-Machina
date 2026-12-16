@@ -1,4 +1,7 @@
 # Audyt pokrycia KPC w systemie skilli — mapa jednostek redakcyjnych
+
+*Archiwum audytu — stan na 2026-08-13; nie jest źródłem prawa ani stanem bieżącym (bieżący: `prawo-polskie-v2/krajowe/shared/KATALOG-TJ.md` / mapy DR).*
+
 **Data audytu:** 13.08.2026  
 **Zakres:** wszystkie skille w `/mnt/skills/user`  
 **Akt odniesienia:** ustawa z 17.11.1964 — Kodeks postępowania cywilnego, **Dz.U. 2026 poz. 468 t.j.** (stan prawny na 13.08.2026)

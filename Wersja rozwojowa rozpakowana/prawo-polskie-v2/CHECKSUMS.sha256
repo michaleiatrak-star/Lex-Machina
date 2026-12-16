@@ -1,7 +1,7 @@
-46152837884dda66c99f7d0bf61c300a35349cd0ddff447c9f2649d40d256056  ./JURYSDYKCJA.md
+d671901f5529f86ed34859682bb9640f5c400971cee24a5caf977718f7203c31  ./JURYSDYKCJA.md
 f1cdf3365cc65a0884824ee41adb40058b6541d2073a03b2d7b6978e1d62d5f9  ./PORTABILITY-MANIFEST.md
 34d3bf5120dcd2680953a67a0eb424f687e52561dedc838d1d7aa4074264b8fe  ./ROUTING-MAP.md
-e051f6f4917c02764aaa1ab1c618d1f3371b8beb2143e8f219bd6a0b05bae1ba  ./SKILL.md
+752881fbd24caf7c542dbfd1cf909697c58ed6d87cd1fff96a85b659d339c480  ./SKILL.md
 9534a6fc6d1ced5da09bf3de3cd8763e08a0cbe70a3b41813ce56de9f74c9015  ./agents/openai.yaml
 51a6923974188748638a424aa59b42b6afad2d910f910a1d43bb13ee10f3ce26  ./assets/icon.svg
 c07fe8367fe79ca5c5e2b5338523373f221a16a7a6f88eea95cda4bd7a825653  ./krajowe/analiza-sadowa-v6/references/koszty-terminy.md
@@ -110,7 +110,7 @@ f1162baa6b9dc3fc6611484c9709ce596f3731b90ef225f9e8dcedb7dd87c605  ./krajowe/shar
 01840a324e42f6d5b18b6a7b1abc6d0983dda19b1f4765482aeec8c574cb5045  ./krajowe/shared/orka-bas-leksykon/czesc-06-priorytety-P1.md
 0df60641cdd8bd5482ac8274d63fecc6082bb63c223ecf716e4e60ee02e59357  ./krajowe/shared/orka-bas-leksykon/czesc-07-priorytety-P2-bas-v18.md
 f86d87ff0e95d7da3f4f26f95e58570bdd7c3fca85e5afce39d521095a8c2932  ./krajowe/shared/orka-bas-leksykon/czesc-08-praktyka-prawnicza.md
-3fce86e092ef63b6ee9f85506952f5061981529308c323c48c1c805e4e527bac  ./krajowe/shared/terminy.md
+f3c8c2f242ba89105e92c5b3da16cb1c4603af8929f352db6b53e46329b1dae6  ./krajowe/shared/terminy.md
 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986  ./mcp-servers/LICENSE
 11b75a9b9c734adbbff0e41c07ca664e01a67d27d9dfbca0d540ba9ab2f578c8  ./mcp-servers/README.md
 02485cf7669a746b64a1caa8d1cb7dd8c6f0c94e1fef7eba67d5ebb3814bf373  ./mcp-servers/bzp-example/bzp-mcp-server.js
@@ -194,5 +194,5 @@ fd4f72fb54f4b3d6570485da18b042031a768e1253951062c4c92da6768da3a7  ./mcp-servers/
 fef217b023ac5a1dc69aa8ef2a92aae46fd18748c9c3c313ce14a80d1c8a8992  ./mcp-servers/wspolne/test_wybor.mjs
 169e6c16447a1a26ba05987ce900b9fe196663ad608188b37ec22615d74de020  ./mcp-servers/wspolne/wybor-tekstu.mjs
 7e3d6c1b6276af819972fc937925e31858f9cc928adbdc891b23dfa3ea622061  ./mcp-servers/zbuduj_pakiet.py
-580aeef5f0397dd71b10b3d4bb4441967da2025421a46572918e757250be7de3  ./references/CHANGELOG.md
+7c4343b74d1ac1185d588fe9774c81e4819c8c0f2a9ac2da5bc953aa0692a606  ./references/CHANGELOG.md
 68b8052c1361e3a07733ee1fd2ad97e9169620b287e603c50b217ba4ffb57c48  ./references/HISTORIA-ZMIAN-PLIKOW.md

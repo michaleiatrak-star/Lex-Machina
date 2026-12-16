@@ -40,7 +40,7 @@ CO TEN MODUŁ DODAJE (luki systemowe):
   ✗ → Atak na relewantność i proporcjonalność (art. 227 KPC)
   ✗ → Atak na formę: oryginał vs kopia, niepoświadczone
   ✗ → Atak przez dowód przeciwny: kontrdowód aktywny
-  ✗ → Oddalenie wniosku dowodowego (art. 170 KPK, art. 235² KPC) — jak żądać
+  ✗ → Pominięcie dowodu (KPC) / oddalenie wniosku dowodowego (KPK) — jak żądać
   ✗ → Procedura "szczepienia dowodu" (hardening przed atakiem)
   ✗ → Specyfika dowodów elektronicznych: email, SMS, zrzuty ekranu, nagrania
   ✗ → Atak na zakres wniosku dowodowego (okoliczność bez znaczenia)
@@ -109,8 +109,7 @@ SYGNAŁY DO SPRAWDZENIA:
   CC-5: Numer koperty / sygnatury nie odpowiada treści
 
 PODSTAWA PRAWNA:
-  KPK: brak kodeksowej definicji "łańcucha przechowywania" — stosowana praktycznie
-  KPC art. 233 §1 — swobodna ocena dowodów uwzględniająca integralność
+  → `view JUR:shared-atak-dowod-podstawy` (sekcja „Łańcuch przechowywania (AD-2)”)
   Porównawcze: FRE 901(b)(1) — chain of custody jako metoda autentykacji
 
 MECHANIZM ATAKU (KPK):
@@ -136,13 +135,12 @@ Cel: Oddalenie wniosku dowodowego; ograniczenie zakresu postępowania.
 Siła: 6/10 — sądy są ostrożne w oddalaniu
 
 PODSTAWA PRAWNA:
-  KPC art. 227 — przedmiotem dowodu są fakty mające istotne znaczenie
-  KPK art. 170 §1 pkt 2 — okoliczność bez znaczenia dla rozstrzygnięcia
+  → `view JUR:dowody-mp5-instrumenty-ataku` (sekcja „Podstawy wektorów AD”) — wiersz AD-3
   Porównawcze: FRE 401-403 — relevance + unfair prejudice
 
 MECHANIZM ATAKU:
-  "Strona wnosi o oddalenie wniosku dowodowego dotyczącego [opis]
-   na podstawie art. 235² §1 KPC / art. 170 §1 pkt 2 KPK.
+  "Strona wnosi o pominięcie dowodu (KPC) / oddalenie wniosku dowodowego (KPK)
+   dotyczącego [opis] — podstawa: wiersz AD-3 z JUR:dowody-mp5-instrumenty-ataku.
    Fakt który wniosek ma wykazać ([opis faktu]) nie ma znaczenia
    dla rozstrzygnięcia, ponieważ [uzasadnienie: nie jest przesłanką
    żadnego roszczenia, jest już udowodniony, lub jest bezsporny]."
@@ -156,9 +154,9 @@ OBRONA:
     "na okoliczność: [konkretna przesłanka przepisu art. X §Y]"
     → Bez powiązania dowód–przesłanka sąd może go oddalić jako nieistotny.
   → Jeśli fakt jest sporny → podnieś że jest sporny i wymaga udowodnienia.
-  → ⚠️ Art. 170 §2 KPK: "Nie można oddalić wniosku na tej podstawie,
-     że dotychczasowe dowody wykazały przeciwieństwo tego, co wnioskodawca
-     zamierza udowodnić." → wnioski kontrdownodowe są dopuszczalne.
+  → ⚠️ KPK: kontrdowód nie może być oddalony z tego powodu, że dotychczasowe
+     dowody wykazały przeciwieństwo → `view JUR:shared-atak-dowod-podstawy`
+     (sekcja „Oddalenie wniosku dowodowego w KPK — ograniczenia (AD-3, AD-8)”).
 ```
 
 ### [AD-4] ATAK NA FORMĘ: ORYGINAŁ VS KOPIA (best evidence attack)
@@ -170,9 +168,8 @@ Cel: Obniżenie wartości dowodowej; wymuszenie złożenia oryginału.
 Siła: 6/10 — sądy dopuszczają kopie gdy niekwestionowane
 
 PODSTAWA PRAWNA:
-  KPC art. 129 §1 — strona może żądać złożenia oryginału
-  KPC art. 129 §2 — zamiast oryginału odpis jeśli notarialnie poświadczony
-  KPC art. 233 §1 — sąd ocenia moc kopii jako dowodu
+  → `view JUR:dowody-mp5-instrumenty-ataku` (sekcja „Podstawy wektorów AD”) — wiersz AD-4; odpis poświadczony →
+    `view JUR:dowody-md1-moc-dokumentow` (sekcja „Odpis poświadczony”)
   Porównawcze: "Best Evidence Rule" (FRE 1001-1008)
 
 SYGNAŁY:
@@ -204,43 +201,18 @@ Opis: Twierdzenie, że przepis prawa zakazuje przeprowadzenia tego dowodu.
 Cel: Definitywne wykluczenie dowodu z postępowania.
 Siła: 9/10 gdy zakaz bezwzględny; 5/10 gdy warunkowy
 
-KATALOG ZAKAZÓW DOWODOWYCH (weryfikuj ISAP):
-  ZD-1 NAGRANIA:
-    KPK art. 168a — zakaz bezwzględny dowodu z przestępstwa
-    KPC: brak analogicznego zakazu — sąd ocenia swobodnie
-    SN III CSK 253/13 — nagrania bez wiedzy dopuszczalne w cywilnym
-    ⚠️ Granica: naruszenie prawa do prywatności vs prawo do sądu
-    → MD3b §LEG-CONTRA-N już to obejmuje; tu procedura ataku przeciwnika
-
-  ZD-2 TAJEMNICA ADWOKACKA / RADCOWSKA:
-    art. 6 PrAdw, art. 3 URadPr — bezwzględna tajemnica
-    KPK art. 178 pkt 1 — zakaz przesłuchiwania obrońcy
-    KPC art. 261 §2 — prawo odmowy zeznań (nie jest zakazem bezwzględnym)
-
-  ZD-3 TAJEMNICA LEKARSKA / BANKOWA / ZAWODOWA:
-    art. 40 UZL (lekarz) — zakaz z wyjątkami
-    art. 104 PrBank — tajemnica bankowa
-    → w KPC: strona może zwolnić z tajemnicy lub sąd może uchylić
-
-  ZD-4 ART. 174 KPK — zakaz zastępowania zeznań pismami:
-    "Dowodu z zeznań nie wolno zastępować treścią pism, zapisków,
-    notatek urzędowych." → Notatka policjanta ze słów świadka nie zastąpi
-    zeznania świadka.
-
-  ZD-5 NARUSZENIE RODO:
-    art. 5-6 RODO — dane uzyskane bez podstawy prawnej
-    art. 22¹ KP — dane pracownika uzyskane spoza katalogu
-
-  ZD-6 DOWÓD Z NIELEGALNIE POZYSKANEJ KORESPONDENCJI:
-    art. 267 §3 KK — bezprawne ujawnienie informacji
-    KPC: doktryna podzielona (repozytorium Wroc. 2018 — "warunkowa dopuszczalność")
-    → W KPC sąd waży prawo do sądu vs tajemnica korespondencji
+KATALOG ZAKAZÓW DOWODOWYCH ZD-1..ZD-6 (nagrania i dowody uzyskane bezprawnie,
+  tajemnica adwokacka/radcowska, lekarska/bankowa, zastępowanie zeznań pismami,
+  dane osobowe, korespondencja uzyskana bezprawnie):
+  → `view JUR:shared-atak-dowod-podstawy` (sekcja „Katalog zakazów i ograniczeń dowodowych (AD-5)”)
+  Nagrania w KPC: SN III CSK 253/13 — weryfikuj; MD3b §LEG-CONTRA-N już to obejmuje;
+  tu procedura ataku przeciwnika.
 
 MECHANIZM ATAKU:
   "Dowód [opis] jest niedopuszczalny z uwagi na zakaz ustawowy:
    [art. X ustawy Y — zweryfikuj ISAP].
-   Strona wnosi o oddalenie wniosku dowodowego (art. 235² §1 pkt 1 KPC /
-   art. 170 §1 pkt 1 KPK)."
+   Strona wnosi o pominięcie dowodu (art. 235² §1 pkt 1 KPC) /
+   oddalenie wniosku dowodowego (art. 170 §1 pkt 1 KPK)."
 
 OBRONA:
   → Zidentyfikuj czy zakaz jest bezwzględny czy warunkowy
@@ -287,15 +259,14 @@ Cel: Oddalenie wniosku z przyczyn formalnych lub ograniczenie zakresu.
 Siła: 6/10 — skuteczny gdy wniosek faktycznie wadliwy formalnie
 
 PODSTAWA PRAWNA:
-  KPC art. 235¹ — oznaczenie dowodu w sposób umożliwiający jego przeprowadzenie
-  KPC art. 235² §1 — pomijanie wniosków spóźnionych lub zbędnych
-  KPK art. 170 §1 pkt 3 — dowód nieprzydatny do stwierdzenia okoliczności
+  → `view JUR:dowody-mp5-instrumenty-ataku` (sekcja „Podstawy wektorów AD”) — wiersz AD-7
 
 MECHANIZM ATAKU:
   "Wniosek dowodowy [opis] nie spełnia wymogu art. 235¹ KPC —
    nie oznacza dowodu w sposób umożliwiający jego przeprowadzenie:
    [brak wskazania dokumentu / daty / osoby / zakresu tematycznego].
-   Strona wnosi o oddalenie (art. 235² §1 KPC)."
+   Strona wnosi o pominięcie dowodu (podstawa: wiersz AD-7
+   z JUR:dowody-mp5-instrumenty-ataku)."
 
 WARIANT — OBSTRUKCJA:
   Wniosek złożony "na wszelki wypadek" bez uzasadnienia powiązania
@@ -307,7 +278,8 @@ OBRONA:
   → Sformułuj każdy wniosek dowodowy zgodnie z art. 235¹ KPC:
     "Wnoszę o dopuszczenie dowodu z [dokument / zeznanie / opinia]:
      [dokładne oznaczenie] na okoliczność: [konkretna przesłanka art. X §Y]"
-  → Uzasadnij dlaczego nie powołano wcześniej (art. 235² §2 pkt 1-3 KPC)
+  → Uzasadnij dlaczego nie powołano wcześniej (przesłanki zwalniające z prekluzji —
+    `view JUR:shared-negacja-podstawy`, sekcja „Prekluzja (N9) — przesłanki zwalniające”)
 ```
 
 ### [AD-8] ATAK PRZEZ PREKLUZJĘ DOWODOWĄ (exclusion by lateness)
@@ -319,26 +291,24 @@ Cel: Definitywne wykluczenie z procesu — nawet prawidłowego dowodu.
 Siła: 9/10 w postępowaniach z rygorystyczną koncentracją; 5/10 ogólnie
 
 PODSTAWA PRAWNA:
-  KPC art. 235² §1 — pomijanie spóźnionych twierdzeń i dowodów
-  KPC art. 458⁵ — postępowanie gospodarcze (prekluzja po pozwie/odpowiedzi)
-  KPK art. 170 §1 pkt 6 — wniosek po upływie terminu
+  → `view JUR:dowody-mp5-instrumenty-ataku` (sekcja „Podstawy wektorów AD”) — wiersz AD-8
   → JUR:prekluzja-dowodowa — PEŁNY PROTOKÓŁ (odsyłam)
 
 MECHANIZM ATAKU:
   "Twierdzenie [opis] i wniosek dowodowy [opis] powołany zostały
-   po terminie wynikającym z art. 235² §1 KPC / art. 458⁵ KPC.
-   Strona wnosi o pominięcie (art. 235² §1 KPC) — powód nie wykazał,
-   że potrzeba powołania powstała później ani że brak zwłoki."
+   po terminie [przepis prekluzyjny z wiersza AD-8].
+   Strona wnosi o ich pominięcie — powód nie uprawdopodobnił, że ich
+   powołanie nie było możliwe ani że potrzeba powołania wynikła później."
 
 OBRONA:
   → Powołuj dowody jak najwcześniej — najlepiej w pozwie / odpowiedzi
-  → Jeśli spóźnione: wykaż JEDEN z trzech warunków (art. 235² §2 KPC):
-    (a) potrzeba powołania powstała po upływie terminu
-    (b) niemożność powołania wcześniej
-    (c) uwzględnienie nie spowoduje zwłoki w rozpoznaniu sprawy
+  → Jeśli spóźnione: uprawdopodobnij przesłankę zwalniającą —
+    `view JUR:shared-negacja-podstawy` (sekcja „Prekluzja (N9) — przesłanki zwalniające”):
+    (a) potrzeba powołania wynikła później
+    (b) powołanie wcześniej nie było możliwe
   → Złóż uzasadnienie w piśmie EXPLICITE — nie zakładaj że sąd domyśli się
-  → ⚠️ KPK art. 170 §2: "Nie można oddalić, że dotychczasowe dowody
-     wykazały przeciwieństwo" → kontrdownód zawsze dopuszczalny w karnym
+  → ⚠️ KPK: ograniczenia oddalenia (kontrdowód, wnioski spóźnione o istotnym
+     znaczeniu) → `view JUR:shared-atak-dowod-podstawy` (sekcja „Oddalenie wniosku dowodowego w KPK — ograniczenia (AD-3, AD-8)”)
 ```
 
 ### [AD-9] AKTYWNY KONTRDOWNÓD (rebuttal evidence — atak przez dowód przeciwny)
@@ -505,14 +475,14 @@ KROK ADIS-2 — SCREENING PER DOWÓD (AD-1..AD-12):
   □ AD-12 Systemic: sprzeczności, luki, koordynacja?
 
 KROK ADIS-3 — PRIORYTETYZACJA:
-  🔴 KRYTYCZNE (8-10/10): składasz wniosek o oddalenie (art. 235² KPC)
+  🔴 KRYTYCZNE (8-10/10): składasz wniosek o pominięcie dowodu (KPC) / oddalenie wniosku (KPK)
   🟠 ISTOTNE (5-7/10): w piśmie: obniżenie wartości dowodowej + kontrdowód
   🟡 UMIARKOWANE (2-4/10): odnotuj; podniesiesz na rozprawie jeśli konieczne
   🟢 KOSMETYCZNE (0-1/10): ignoruj — atak kosztuje więcej niż wart
 
 KROK ADIS-4 — OFENSYWA PROCESOWA:
   Per każdy atak 🔴/🟠: wybierz instrument procesowy:
-  [a] Wniosek o oddalenie wniosku dowodowego (art. 235² KPC / art. 170 KPK)
+  [a] Wniosek o pominięcie dowodu / oddalenie wniosku dowodowego (art. 235² KPC / art. 170 KPK)
   [b] Wniosek o zobowiązanie do złożenia oryginału (art. 129 §1 KPC)
   [c] Wniosek o biegłego na autentyczność (art. 278 KPC)
   [d] Wniosek o konfrontację / uzupełnienie (art. 272 / 286 KPC)
@@ -552,7 +522,7 @@ I — INTEGRATE (zintegruj z przesłanką prawną):
 
 E — ENUMERATE (wyprzedź prekluzję):
   → Wszystkie dowody w pozwie / odpowiedzi (AD-8)
-  → Jeśli późniejsze: uzasadnij dlaczego (art. 235² §2 KPC)
+  → Jeśli późniejsze: uzasadnij dlaczego (przesłanki zwalniające — JUR:shared-negacja-podstawy)
 
 L — LINK (powiąż z narracją):
   → Każdy dowód ma miejsce w chronologii sprawy (MP3 linia czasu §3.5)
@@ -604,9 +574,7 @@ Najczęstsze ataki:
 
 ```
 Specyfika:
-  Art. 168a KPK — dowód z przestępstwa: zakaz bezwzględny (AD-5)
-  Art. 170 KPK — katalog przesłanek oddalenia (szerszy niż KPC)
-  Art. 174 KPK — zakaz zastępowania zeznań notatkami (AD-5 ZD-4)
+  → `view JUR:shared-atak-dowod-podstawy` (sekcja „Specyfika dziedzin”)
   Najsilniejszy atak: AD-5 (niedopuszczalność) → definitywne wykluczenie
 ```
 
@@ -614,8 +582,7 @@ Specyfika:
 
 ```
 Specyfika KPA:
-  Zasada prawdy obiektywnej (art. 7 KPA) — organ z urzędu zbiera dowody
-  Dowody w KPA: dokumenty urzędowe mają szczególną moc (art. 76 KPA)
+  → `view JUR:shared-atak-dowod-podstawy` (sekcja „Specyfika dziedzin”)
   Atak AD-3 (relewantność) jest rzadszy — organ sam ustala fakty
   Atak AD-5 (zakaz) przez tajemnicę służbową / informację niejawną
 ```

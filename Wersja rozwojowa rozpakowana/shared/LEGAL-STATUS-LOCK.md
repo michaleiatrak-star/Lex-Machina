@@ -112,14 +112,8 @@ Q1  Data ogłoszenia lub doręczenia orzeczenia?
 
 Q2  Tryb postępowania i właściwy kodeks?
     KPC / KPK / KPW / KPA / PPSA → wyznacza termin zaskarżenia
-    Terminy referencyjne (weryfikuj online — nie z pamięci):
-      KPC apelacja: 14 dni od doręczenia z uzasadnieniem
-                    (lub od ogłoszenia gdy strona była obecna i nie złożyła
-                    wniosku o uzasadnienie — wtedy 14 dni od ogłoszenia)
-      KPK apelacja: 14 dni od doręczenia z uzasadnieniem
-      KPW apelacja: 7 dni od ogłoszenia (gdy strona obecna)
-                    lub 7 dni od doręczenia (gdy nieobecna)
-      KPA odwołanie: 14 dni od doręczenia decyzji
+    Terminy i początek ich biegu (weryfikuj online — nie z pamięci):
+    → `view JUR:terminy-procesowe` (lista przepisów: `view JUR:shared-status-aktow` (sekcja „Terminy zaskarżenia”))
 
 Q3  Czy strona była obecna przy ogłoszeniu?
     Źródło wymagane: protokół ogłoszenia / rozprawy
@@ -127,7 +121,7 @@ Q3  Czy strona była obecna przy ogłoszeniu?
 
 Q4  Czy złożono wniosek o uzasadnienie?
     Źródło wymagane: pismo w aktach / wzmianka w protokole
-    Wpływ: w KPC wyznacza punkt startowy terminu apelacji
+    Wpływ: wyznacza punkt startowy terminu apelacji (`view JUR:terminy-procesowe`)
 
 Q5  Czy w dostarczonych dokumentach jest dowód złożenia środka
     zaskarżenia (apelacja / zażalenie / sprzeciw / zarzuty)?
@@ -160,14 +154,12 @@ Q1  Data doręczenia decyzji stronie?
     Źródło wymagane: zwrotka / potwierdzenie odbioru / adnotacja w aktach
 
 Q2  Organ wydający i właściwy tryb zaskarżenia?
-    KPA: odwołanie do organu II instancji (14 dni)
-    Ordynacja podatkowa: odwołanie (14 dni)
+    KPA / Ordynacja podatkowa: odwołanie do organu II instancji
+    → `view JUR:terminy-procesowe`
     Prawo budowlane / ustawa szczególna: weryfikuj tryb online
 
-Q3  Rozróżnienie: ostateczność vs. prawomocność (art. 16 KPA):
-    OSTATECZNA = brak możliwości odwołania w trybie administracyjnym
-                 (upływ terminu bez odwołania LUB rozstrzygnięcie II inst.)
-    PRAWOMOCNA = dodatkowo upłynął termin skargi do WSA (30 dni)
+Q3  Rozróżnienie: ostateczność vs. prawomocność:
+    → `view JUR:shared-status-aktow` (sekcja „Ostateczność i prawomocność decyzji”)
     ⛔ Nie stosuj zamiennie — to dwa różne stany prawne
 
 Q4  Czy złożono odwołanie w terminie?
@@ -176,12 +168,12 @@ Q4  Czy złożono odwołanie w terminie?
 Q5  Czy jest rozstrzygnięcie organu II instancji?
     Źródło wymagane: decyzja/postanowienie II instancji
 
-Q6  Czy złożono skargę do WSA (30 dni od doręczenia decyzji II inst.)?
+Q6  Czy złożono skargę do WSA w terminie (`JUR:terminy-procesowe`)?
     Źródło wymagane: pismo do WSA, potwierdzenie
 
 WYNIK:
-  Brak odwołania + upływ 14 dni → OSTATECZNA (✅ LSL-CONFIRMED)
-  Brak skargi WSA + upływ 30 dni od II inst. → PRAWOMOCNA (✅ LSL-CONFIRMED)
+  Brak odwołania + upływ terminu odwołania → OSTATECZNA (✅ LSL-CONFIRMED)
+  Brak skargi WSA + upływ terminu skargi → PRAWOMOCNA (✅ LSL-CONFIRMED)
   Odwołanie złożone → w toku (⚠️ LSL-ASSERTED jeśli tylko z pisma strony)
   Brak danych o doręczeniu → ❓ LSL-UNKNOWN
 ```
@@ -200,20 +192,20 @@ Q2  Data i sposób doręczenia adresatowi?
     Źródło wymagane: zwrotka / potwierdzenie odbioru / e-mail z potwierdzeniem
     Jeśli brak → Q3
 
-Q3  Czy istnieje podstawa do przyjęcia domniemania doręczenia
-    z art. 61 KC (możliwość zapoznania się)?
+Q3  Czy istnieje podstawa do przyjęcia, że oświadczenie doszło do adresata
+    tak, że mógł zapoznać się z treścią?
+    → `view JUR:shared-status-aktow` (sekcja „Doręczenie, forma i wady oświadczeń woli”)
     Przesłanki: adresat aktywny na komunikatorach, adres znany,
     brak zwrotu przesyłki, wzmianka w innym piśmie
     Jeśli TAK → ⚠️ LSL-ASSERTED (skuteczne z zastrzeżeniem)
     Jeśli NIE → ❓ LSL-UNKNOWN
 
 Q4  Forma wymagana przepisem i zachowana?
-    Wypowiedzenie umowy o pracę: pisemna (art. 30 §3 KP)
-    Odstąpienie od umowy: forma umowy lub pisemna gdy ustawa wymaga
+    → `view JUR:shared-status-aktow` (sekcja „Doręczenie, forma i wady oświadczeń woli”)
     Weryfikuj dla danego rodzaju oświadczenia online
 
 Q5  Czy podniesiono wadę oświadczenia woli?
-    (błąd, podstęp, groźba bezprawna — art. 82–88 KC)
+    (błąd, podstęp, groźba bezprawna — `view JUR:shared-status-aktow`, ta sama sekcja)
     Jeśli TAK → skuteczność kwestionowana → ⚠️ LSL-ASSERTED
     + nota: "kwestionowane w postępowaniu [sygnatura]"
 
@@ -232,9 +224,7 @@ cofnięcie apelacji, ugoda sądowa)*
 
 ```
 Q1  Rodzaj czynności i jej odwołalność?
-    Cofnięcie pozwu przed doręczeniem odpisu: bez zgody pozwanego
-    Cofnięcie po doręczeniu: wymaga zgody pozwanego (art. 203 §1 KPC)
-    Zrzeczenie się roszczenia: nieodwołalne po zatwierdzeniu
+    → `view JUR:shared-status-aktow` (sekcja „Czynności procesowe stron”)
 
 Q2  Etap postępowania przy dokonaniu czynności?
     Źródło wymagane: protokół / zarządzenie sądu
@@ -266,16 +256,12 @@ Q1  Data zawarcia i podpisania przez obie strony?
     Źródło wymagane: dokument z podpisami
 
 Q2  Forma wymagana i zachowana?
-    Umowa o pracę: pisemna (art. 29 §2 KP)
-    Porozumienie rozwiązujące: pisemna (art. 30 §3 KP)
-    Umowa o przeniesienie własności nieruchomości: akt notarialny
+    → `view JUR:shared-status-aktow` (sekcja „Doręczenie, forma i wady oświadczeń woli”)
     Weryfikuj dla danego typu online
 
 Q3  Czy podniesiono wadę oświadczenia woli?
-    Groźba bezprawna (art. 87 KC): wymaga udowodnienia
-      → przymusowe okoliczności + bezprawność + adekwatny związek
-    Błąd (art. 84 KC): co do treści czynności prawnej
-    Podstęp (art. 86 KC): celowe wprowadzenie w błąd
+    Groźba bezprawna / błąd / podstęp: przesłanki i forma uchylenia się
+    → `view JUR:shared-status-aktow` (sekcja „Doręczenie, forma i wady oświadczeń woli”)
     Jeśli TAK i toczy się postępowanie → ⚠️ LSL-ASSERTED
     + nota: "kwestionowane w postępowaniu [sygnatura]"
 
@@ -311,8 +297,8 @@ Q1  Data doręczenia odpisu postanowienia pokrzywdzonemu?
     Źródło wymagane: pismo przewodnie / zwrotka
     Jeśli brak daty doręczenia → ❓ LSL-UNKNOWN
 
-Q2  Termin na zażalenie: 7 dni od doręczenia (art. 460 KPK) — zawity
-    Oblicz: data Q1 + 7 dni = ostatni dzień
+Q2  Termin na zażalenie: `view JUR:terminy-procesowe` (zażalenie w postępowaniu karnym)
+    Oblicz: data Q1 + termin = ostatni dzień
 
 Q3  Czy złożono zażalenie w terminie?
     Źródło wymagane: pismo zażaleniowe + data wniesienia
@@ -324,12 +310,13 @@ Q4  Czy sąd rozstrzygnął zażalenie?
     Jeśli uchylił → postępowanie wznowione
     Jeśli utrzymał → drugi środek lub akt oskarżenia subsydiarny
 
-Q5  Czy wykorzystano środki dwukrotnie (art. 330 §2 KPK)?
-    Ścieżka do subsydiarnego aktu oskarżenia (art. 55 §1 KPK)
+Q5  Czy wykorzystano środki dwukrotnie?
+    Ścieżka do subsydiarnego aktu oskarżenia i jej termin:
+    → `view JUR:shared-status-aktow` (sekcja „Postanowienia prokuratorskie — subsydiarny akt oskarżenia”)
     Źródło wymagane: dwa postanowienia + zażalenia na oba
 
 WYNIK:
-  Brak zażalenia + upływ 7 dni → PRAWOMOCNE (✅ LSL-CONFIRMED)
+  Brak zażalenia + upływ terminu → PRAWOMOCNE (✅ LSL-CONFIRMED)
   Zażalenie złożone → w toku (⚠️ lub ❓)
   Brak daty doręczenia → ❓ LSL-UNKNOWN
 ```

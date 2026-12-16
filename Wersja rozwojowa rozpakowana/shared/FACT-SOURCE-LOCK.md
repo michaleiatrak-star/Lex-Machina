@@ -70,8 +70,8 @@ a twierdzenia o statusie aktów przechodzą dodatkowo przez LSL.
 │    "[wynik] (obliczenie: [składnik A] + [składnik B] = [wynik],  │
 │    źródła: [dok. A], [dok. B])"                                  │
 │  Przykłady:                                                      │
-│    • "termin apelacji upłynął 20.02.2026                         │
-│      (ogłoszenie 13.02.2026 + 7 dni KPW,                        │
+│    • "termin żądania uzasadnienia upłynął 20.02.2026            │
+│      (ogłoszenie 13.02.2026 + termin z JUR:terminy-procesowe,   │
 │      źródło: protokół ogłoszenia z 13.02.2026)"                  │
 │    • "łączny staż pracy: 2 lata 3 miesiące                       │
 │      (suma z umów 1-5, źródła: umowy w aktach)"                  │
@@ -152,10 +152,10 @@ Każdy wniosek FSL-C musi zawierać:
   - ewentualne zastrzeżenie co do dni wolnych
 
 Przykład poprawny:
-  "Termin zaskarżenia upłynął 20.02.2026
+  "Termin żądania uzasadnienia upłynął 20.02.2026
    (ogłoszenie: 13.02.2026 [protokół publ. VIII W 633/25]
-   + termin KPW: 7 dni = 20.02.2026;
-   brak dowodu apelacji w aktach → ✅ LSL-CONFIRMED: prawomocny)"
+   + termin żądania uzasadnienia wg JUR:terminy-procesowe = 20.02.2026;
+   brak żądania uzasadnienia i apelacji w aktach → ✅ LSL-CONFIRMED: prawomocny)"
 
 Przykład błędny:
   "Wyrok jest prawomocny."

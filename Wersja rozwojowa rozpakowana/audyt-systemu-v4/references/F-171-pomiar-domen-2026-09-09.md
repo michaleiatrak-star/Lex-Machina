@@ -1,5 +1,7 @@
 # F-171 — pomiar osiągalności źródeł prawnych, 2026-09-09
 
+*Archiwum audytu — stan na 2026-09-09; nie jest źródłem prawa ani stanem bieżącym (bieżący: `prawo-polskie-v2/krajowe/shared/KATALOG-TJ.md` / mapy DR).*
+
 Surowy wynik `scripts/check_domeny_allowlist.py` (T25) uruchomionego bez
 argumentów, kanał kodu, host Claude. Materiał dowodowy do §5/§6
 `PORTALE-ORZECZNICZE-API.md` i do flag F-157 / F-171.

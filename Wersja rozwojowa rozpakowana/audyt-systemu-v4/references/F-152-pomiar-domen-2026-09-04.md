@@ -1,5 +1,7 @@
 # F-152 / F-157 / F-158 — surowy wynik pomiaru osiągalności, 2026-09-04b
 
+*Archiwum audytu — stan na 2026-09-04; nie jest źródłem prawa ani stanem bieżącym (bieżący: `prawo-polskie-v2/krajowe/shared/KATALOG-TJ.md` / mapy DR).*
+
 > **Plik:** `audyt-systemu-v4/references/F-152-pomiar-domen-2026-09-04.md`
 > **Narzędzie:** `scripts/check_domeny_allowlist.py` (T25), **52 sondy**
 > **Wynik:** 52/52 zgodnych ze stanem odniesienia, **0 regresji**, exit 0.

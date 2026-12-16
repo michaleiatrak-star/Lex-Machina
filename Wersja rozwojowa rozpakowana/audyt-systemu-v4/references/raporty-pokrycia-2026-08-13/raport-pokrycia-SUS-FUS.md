@@ -1,5 +1,7 @@
 # Raport pokrycia — Ustawa o systemie ubezpieczeń społecznych (SUS) i Ustawa o emeryturach i rentach z FUS
 
+*Archiwum audytu — stan na 2026-08-13; nie jest źródłem prawa ani stanem bieżącym (bieżący: `prawo-polskie-v2/krajowe/shared/KATALOG-TJ.md` / mapy DR).*
+
 **Data analizy:** 2026-08-13
 **Zakres skilla:** `dr-04-prawo-pracy-zus-swiadczenia`
 **Stan prawny bazowy w modułach:** SUS — Dz.U. 2026 poz. 199 t.j.; FUS — Dz.U. 2025 poz. 1749 t.j.

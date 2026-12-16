@@ -1,5 +1,7 @@
 # F-108 — benchmark 52 aktów MS 2026 — stan bieżący
 
+*Archiwum audytu — stan na 2026-08-28; nie jest źródłem prawa ani stanem bieżącym (bieżący: `prawo-polskie-v2/krajowe/shared/KATALOG-TJ.md` / mapy DR).*
+
 **Stan operacyjny:** 2026-08-28  
 **Źródło wykazu:** oficjalne ogłoszenie Ministerstwa Sprawiedliwości z 2.04.2026.  
 **Funkcja:** bieżący benchmark głębokości pokrycia. Bez historii kategorii obecności.

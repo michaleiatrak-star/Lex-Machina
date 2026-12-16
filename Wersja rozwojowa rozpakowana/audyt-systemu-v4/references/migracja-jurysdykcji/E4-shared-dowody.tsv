@@ -1,0 +1,13 @@
+# Przepisy PL wydzielone z shared/ (MOD-NEGACJA-DOWODOW, MOD-ATAK-NA-DOWOD, MOD-GRAF-PRZYCZYNOWY, MOD-KALKULATORY, MOD-DOKUMENT-ANOMALIE) do prawo-polskie-moduly-v1/krajowe/shared/PRAWO-PL-DOWODY.md (E4, 2026-12-16).
+# klucz	przepis (regex)	termin (regex, dowolna z form)	opis
+JUR:shared-negacja-podstawy	art\.\s*458⁵\s*§\s*4	dwóch\ tygodni|2\ tygodni|14\ dni	KPC prekluzja w sprawach gospodarczych — termin na dalsze twierdzenia i dowody
+JUR:shared-kalkulatory-podstawy	art\.\s*359\s*§\s*2	3,5\ punktów	KC odsetki ustawowe
+JUR:shared-kalkulatory-podstawy	art\.\s*481\s*§\s*2	5,5\ punktów	KC odsetki za opóźnienie
+JUR:shared-kalkulatory-podstawy	art\.\s*85\s*§\s*2	10\ dni	KP termin wypłaty wynagrodzenia
+JUR:shared-kalkulatory-podstawy	art\.\s*291\s*§\s*1	3\ lat|trzech\ lat	KP przedawnienie roszczeń ze stosunku pracy
+JUR:shared-kalkulatory-podstawy	art\.\s*137\s*§\s*1	lat\ trzech|3\ lat	KRO przedawnienie alimentów
+JUR:shared-kalkulatory-podstawy	art\.\s*13\s*ust\.\s*2	100\ 000\ zł	UKSC górna granica opłaty stosunkowej od 23.09.2025
+JUR:shared-kalkulatory-podstawy	art\.\s*118	sześć\ lat	KC ogólny termin przedawnienia
+JUR:shared-kalkulatory-podstawy	art\.\s*991\s*§\s*1	dwie\ trzecie	KC zachowek uprzywilejowany
+JUR:shared-anomalie-regon	§\s*12\s*ust\.\s*3	dziewięciu\ cyfr	REGON podmiotu
+JUR:shared-anomalie-regon	§\s*12\s*ust\.\s*8	czternastu\ cyfr	REGON jednostki lokalnej (korekta: źródło przypisywało 14 cyfr jednostkom budżetowym)

@@ -118,29 +118,10 @@ udzielającym pomocy, nie przez odczyt z bazy.
 
 ## 2C. INTERPRETACJE ORGANÓW — stan po 8 lipca 2026
 
-**⚑ NOWA INSTYTUCJA — interpretacja indywidualna Głównego Inspektora Pracy.**
-Od 8 lipca 2026 r. GIP wydaje na wniosek interpretacje indywidualne w zakresie
-ustalenia, czy przedstawiony stosunek prawny stanowi stosunek pracy
-✅ [VER: api.sejm.gov.pl/eli → Dz.U. 2026 poz. 473, text.pdf, 2026-09-01] · RZĄD 1.
-Podstawa: art. 14b ustawy o Państwowej Inspekcji Pracy, dodany ustawą z dnia
-11 marca 2026 r. (Dz.U. 2026 poz. 473, wejście w życie 2026-07-08) — ta sama ✅ [VER].
-Cechy rozstrzygające dla routingu:
-- wniosek składa podmiot z art. 13 pkt 1–6 ustawy o PIP; opłata **40 zł** od
-  każdego odrębnego stanu faktycznego lub zdarzenia przyszłego; termin **30 dni**
-  od kompletnego wniosku; braki — wezwanie z terminem **7 dni** pod rygorem
-  pozostawienia bez rozpoznania — wszystkie te wartości ✅ [VER: jw.];
-- forma **decyzji**, a odwołanie **na zasadach KPC**, nie KPA ✅ [VER: jw.] —
-  czyli tor sądu pracy, nie sądu administracyjnego; to nietypowe i łatwe do
-  przeoczenia przy routingu;
-- wydanie interpretacji **nie wyłącza** oceny rzeczywistego charakteru stosunku
-  w toku kontroli, jeżeli stan faktyczny okaże się inny ✅ [VER: jw.];
-- interpretacje publikowane w **BIP GIP** po anonimizacji
-  📚 [ŹRÓDŁO POMOCNICZE — RZĄD 2A: pip.gov.pl, 2026] — nowa baza interpretacyjna
-  dla DR-04, bez API, bez wyszukiwarki maszynowej.
-
-⛔ **Nie mylić z poradami PIP.** Porada prawna inspektora nie ma statusu
-wykładni i nie chroni przed odmienną oceną w kontroli. Ochrona sankcyjna wiąże
-się z interpretacją z art. 14b, nie z poradą.
+Źródło: interpretacje indywidualne Głównego Inspektora Pracy (od 8 lipca 2026 r.), publikowane w **BIP GIP**
+po anonimizacji — nowa baza interpretacyjna dla DR-04, bez API, bez wyszukiwarki maszynowej
+📚 [ŹRÓDŁO POMOCNICZE — RZĄD 2A: pip.gov.pl, 2026].
+→ `view JUR:audyt-interpretacje-gip` (sekcja „PORTALE-ORZECZNICZE-API.md — interpretacje indywidualne GIP (art. 14b ustawy o PIP)”)
 
 ⚠️ **Pułapka temporalna zmierzona na tym właśnie akcie** — patrz §3a.
 
@@ -181,22 +162,8 @@ tysiące, przy cichym przetworzeniu wygląda w raporcie jak poprawny wynik.
 
 ## 2D. INTERPRETACJE INDYWIDUALNE GIP — NOWE ŹRÓDŁO, BRAK W SYSTEMIE
 
-Od **8 lipca 2026 r.** Główny Inspektor Pracy wydaje interpretacje indywidualne
-w przedmiocie tego, czy przedstawiony stosunek prawny stanowi stosunek pracy
-w rozumieniu art. 22 § 1 Kodeksu pracy.
-
-- Podstawa: **art. 14b ustawy o Państwowej Inspekcji Pracy**, dodany art. 1
-  pkt 5 ustawy z dnia 11 marca 2026 r. o zmianie ustawy o Państwowej Inspekcji
-  Pracy oraz niektórych innych ustaw, **Dz.U. 2026 poz. 473**, wejście w życie
-  **2026-07-08** ✅ [VER: api.sejm.gov.pl/eli → DU/2026/473/text.pdf,
-  2026-09-01] · RZĄD 1.
-- Tekst jednolity ustawy o PIP: **Dz.U. 2024 poz. 1712** (obwieszczenie,
-  status: obowiązujący) ✅ [VER: api.sejm.gov.pl/eli, 2026-09-01] · RZĄD 1.
-- Obowiązek publikacji: art. 14b ust. 15 — GIP **niezwłocznie zamieszcza**
-  interpretację w BIP urzędu obsługującego GIP, po usunięciu danych
-  identyfikujących ✅ [VER: jw.] · RZĄD 1.
-- Termin wydania: bez zbędnej zwłoki, nie później niż **30 dni** od otrzymania
-  kompletnego wniosku (art. 14b ust. 4) ✅ [VER: jw.] · RZĄD 1.
+Od **8 lipca 2026 r.** GIP wydaje interpretacje indywidualne w przedmiocie stosunku pracy (podstawa, t.j.,
+terminy, publikacja w BIP): → `view JUR:audyt-interpretacje-gip` (sekcja „PORTALE-ORZECZNICZE-API.md — interpretacje indywidualne GIP (art. 14b ustawy o PIP)”)
 
 ⛔ **Skutek dla systemu:** powstał nowy, publikowany urzędowo zbiór stanowisk
 organu w dziedzinie DR-04, którego żaden moduł ani mapa źródeł nie zna.

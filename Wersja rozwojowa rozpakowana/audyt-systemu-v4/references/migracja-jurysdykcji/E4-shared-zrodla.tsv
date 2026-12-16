@@ -1,0 +1,8 @@
+# Wiersze wydzielone z shared/portale-branzowe-rzad-2b/czesc-01..03 (2026-12-16) do JUR:shared-portale-normy-* (plik prawo-polskie-moduly-v1/krajowe/shared/PRAWO-PL-ZRODLA.md).
+# klucz	przepis (regex)	termin (regex, dowolna z form)	opis
+JUR:shared-portale-normy-dr02	art\.\s*154\s*§\s*1	5000\ złotych	KSH minimalny kapitał zakładowy sp. z o.o.
+JUR:shared-portale-normy-dr02	art\.\s*52\s*ust\.\s*1	500\ złotych	KSCU opłata od wniosku o rejestrację w rejestrze przedsiębiorców KRS
+JUR:shared-portale-normy-dr02	art\.\s*7\s*ust\.\s*1\s*pkt\s*9	0,5\ %|0,5%	u.p.c.c. stawka od umowy spółki
+JUR:shared-portale-normy-dr02	art\.\s*169\s*§\s*1	sześciu\ miesięcy|6\ miesięcy	KSH termin zgłoszenia spółki do sądu rejestrowego
+JUR:shared-portale-normy-dr05-dr09	art\.\s*138\s*ust\.\s*1	35\ dni	Pzp minimalny termin składania ofert w przetargu nieograniczonym (progi UE)
+JUR:shared-portale-normy-dr05-dr09	art\.\s*30\s*ust\.\s*5	21\ dni	Prawo budowlane termin sprzeciwu od zgłoszenia (korekta: źródło podawało 30 dni)

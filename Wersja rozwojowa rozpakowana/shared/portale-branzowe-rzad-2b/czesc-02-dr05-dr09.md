@@ -70,7 +70,7 @@ poziomie porównywalnym do gofin.pl.
 | Portal | Specjalizacja | Status |
 |---|---|---|
 | uzp.gov.pl, kio.gov.pl | Oficjalne (Rząd 1/2A, nie 2B — organy) | patrz `JUR:interpretacje-urzedowe` |
-| **portalzp.pl** | Zamówienia publiczne — schematy procedur (przetarg nieograniczony/ograniczony, tryb podstawowy), progi kwotowe UNIJNE/krajowe, terminy, wzory dokumentów, komentarze eksperckie z cytatami art. ustawy Pzp | ✅ ZWERYFIKOWANE 2026-07-21 (test: przetarg nieograniczony — wynik DOBRY, konkretne progi kwotowe 2025, art. 132-139 Pzp, terminy 35 dni; ⚠️ CZĘŚĆ treści PŁATNA — "zaloguj się lub zamów dostęp" pojawia się przy niektórych artykułach, ale WYSTARCZAJĄCO dużo treści darmowej/indeksowanej do praktycznego użytku) |
+| **portalzp.pl** | Zamówienia publiczne — schematy procedur (przetarg nieograniczony/ograniczony, tryb podstawowy), progi kwotowe UNIJNE/krajowe, terminy, wzory dokumentów, komentarze eksperckie z cytatami art. ustawy Pzp | ✅ ZWERYFIKOWANE 2026-07-21 (test: przetarg nieograniczony — wynik DOBRY, konkretne progi kwotowe 2025, art. 132-139 Pzp, terminy składania ofert — normy: → `view JUR:shared-portale-normy-dr05-dr09` (sekcja „czesc-02-dr05-dr09.md — Pzp: termin składania ofert; Prawo budowlane: termin sprzeciwu od zgłoszenia”); ⚠️ CZĘŚĆ treści PŁATNA — "zaloguj się lub zamów dostęp" pojawia się przy niektórych artykułach, ale WYSTARCZAJĄCO dużo treści darmowej/indeksowanej do praktycznego użytku) |
 
 ## DR-08 — Samorząd Terytorialny, Prawo Lokalne
 
@@ -104,7 +104,7 @@ generalistycznego prawo.pl.
 |---|---|---|
 | prawniknabudowie.com | Spory KONTRAKTOWE budowlane — kary umowne, odbiory robót, odstąpienie od umowy, FIDIC, kaucje gwarancyjne, gwarancja należytego wykonania | ✅ ZWERYFIKOWANE 2026-07-21 (prowadzony przez radcę prawnego, Kancelaria Mróz — praktyk specjalizujący się WYŁĄCZNIE w kontraktach budowlanych od 10+ lat) |
 | prawnikpodpowienabudowie.pl | Prawo budowlane SZEROKO (zmiany ustawy, odpowiedzialność solidarna inwestor/wykonawca/podwykonawca) | ✅ ZWERYFIKOWANE 2026-07-21 — ⚠️ UWAGA: NAZWA BARDZO PODOBNA do prawniknabudowie.com, ale to DWIE RÓŻNE strony, RÓŻNI autorzy — NIE MYLIĆ przy referencjonowaniu |
-| **muratorplus.pl** | Strona REGULACYJNO-PROCEDURALNA prawa budowlanego — pozwolenie na budowę vs zgłoszenie, procedury administracyjne, terminy (30 dni sprzeciwu), progi ustawowe — KOMPLEMENTARNE do prawniknabudowie.com (TAM spory kontraktowe, TU procedury administracyjne) | ✅ ZWERYFIKOWANE 2026-07-21 (test: pozwolenie na budowę/zgłoszenie — wynik DOSKONAŁY, konkretne cytaty art. 29-30 Prawa budowlanego, terminy, częścią większego portalu "Murator" o budownictwie) |
+| **muratorplus.pl** | Strona REGULACYJNO-PROCEDURALNA prawa budowlanego — pozwolenie na budowę vs zgłoszenie, procedury administracyjne, terminy (sprzeciw od zgłoszenia — → `view JUR:shared-portale-normy-dr05-dr09` (sekcja „czesc-02-dr05-dr09.md — Pzp: termin składania ofert; Prawo budowlane: termin sprzeciwu od zgłoszenia”)), progi ustawowe — KOMPLEMENTARNE do prawniknabudowie.com (TAM spory kontraktowe, TU procedury administracyjne) | ✅ ZWERYFIKOWANE 2026-07-21 (test: pozwolenie na budowę/zgłoszenie — wynik DOSKONAŁY, konkretne cytaty art. 29-30 Prawa budowlanego, terminy, częścią większego portalu "Murator" o budownictwie) |
 | rynekzdrowia.pl | (patrz DR-10 w `czesc-03-dr10-dr16.md`, nie DR-09 — pomyłka kategoryzacyjna wykluczona) | — |
 | gramwzielone.pl (przykładowy wzorzec dla energetyki odnawialnej) | Energetyka, OZE | ⚠️ NIE testowane w tej sesji, punkt startowy |
 

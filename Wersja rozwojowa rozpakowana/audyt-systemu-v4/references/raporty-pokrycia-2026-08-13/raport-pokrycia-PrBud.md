@@ -1,5 +1,7 @@
 # Raport pokrycia — Prawo budowlane (PrBud)
 
+*Archiwum audytu — stan na 2026-08-13; nie jest źródłem prawa ani stanem bieżącym (bieżący: `prawo-polskie-v2/krajowe/shared/KATALOG-TJ.md` / mapy DR).*
+
 **Data analizy:** 2026-08-13
 **Zakres skilla:** `dr-09-budownictwo-srodowisko-energia-transport`
 **Stan prawny bazowy w modułach:** Dz.U. 2026 poz. 524 t.j. (obwieszczenie Marszałka Sejmu z 27.03.2026)

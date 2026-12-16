@@ -76,7 +76,7 @@ z normalnymi warunkami ✅ [VER].
 ```
 art. 190 §1 KK ✅ [VER: isap.gov.pl]
 art. 190a §4 KK — tryb na wniosek ✅ [VER: orka.sejm.gov.pl, 25.05.2026]
-Termin: 2 tygodnie na sprzeciw od nakazu zapłaty (art. 502 §1 KPC) ✅ [VER: isap.gov.pl]
+Termin na sprzeciw od nakazu zapłaty (art. 480² § 2 KPC; wartość: `view JUR:terminy-procesowe`) ✅ [VER: isap.gov.pl]
 ```
 
 ### Poziom pełny (sekcja na końcu analizy / pisma)

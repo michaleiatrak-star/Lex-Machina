@@ -2,7 +2,7 @@
 9a26324ab500f08dcda68ce236dcaba2edb447babb39dcb7d48b236e16fd0907  ./MAPA-AKTOW.md
 84fbdd6dfdb3ad551151d32894512f714a9bac83704cc5785ed005145dedf73a  ./MAPA-POKRYCIA.md
 a986dcd31efdd096cf4b443546167244d8a775903ead547b5efd34c80f594660  ./PORTABILITY-MANIFEST.md
-8b604970f4a541a83881004fd2c4e9334d864f18a1400eebd35c61a28ba5af5e  ./SKILL.md
+19c79e717edf6e3c87859d587fe84779be6e05c7882066d822e3399109655c21  ./SKILL.md
 47051ab8dbef53d8b88099b73b2ef0aa23b5d25890379654938526598bbafd37  ./agents/openai.yaml
 9be88f8dd4c5e658961515c71389eafd45142ffa68bcae58e8dcff57d178ed91  ./assets/icon.svg
 5ecfc54fdbb85a5cec63c76b942afc3053fdd9b2fc4034b250b46c1a39f3ee57  ./modules/mod-BHP-ogolne-oswietlenie-monitory.md
@@ -47,7 +47,7 @@ bffc11a07b13e3286430026ab306f6d294bfc323a7a8413821d5e00eeea589d9  ./modules/mod-
 5b29dec33740f30321bc642d6e14ef56c431336cf43cc1f1ad8b34fa8aec38e4  ./modules/mod-ustawa-rehabilitacja-PFRON.md
 32f193cdf21b943626307c5b0c7379e4ead63d680c0e2f73016c59155d6a0184  ./modules/mod-ustawa-rynek-pracy-zatrudnienie.md
 7b0116e88e68c784ccde1d4ff870662dd0a3502a793554c29a77d04052577eb3  ./modules/mod-ustawa-sady-pracy-1985-historyczna.md
-9df6cee41f36a4e809f2ff31a932331750dc2c7aa7760438f4e3ff5edb765dfd  ./modules/mod-ustawa-swiadczenia-rodzinne.md
+a28f91e6fc596d4f7bedf86fe93e1d9097250fd46c1b168705edd7e15c027486  ./modules/mod-ustawa-swiadczenia-rodzinne.md
 35edea38cc6abf98ebcf6f7c9f00f858574a3fa431a3e4d50ea30106f7bb5276  ./modules/mod-ustawa-swiadczenie-wspierajace-WZON.md
 759ce78aecec783a2aef2b515f1a4a7f9196e2e6b6a7bea64a1ee553f5cab83b  ./modules/mod-ustawa-uczestnictwo-pracownikow-spolka-transgraniczna.md
 dd097803f4a8d9f13986917c71aa971ac1a40d922d8b1f0e7045b51dd6fc5871  ./modules/mod-ustawa-zasilkowa-choroba-macierzynstwo.md
@@ -56,5 +56,5 @@ c180aa570ec64f5e2fa90d4341b35af2c8a8a40697aefa790d285a316a906133  ./modules/mod-
 f82c5610f474a2afc9bf205de58d85c7c000a8234adc58b6087248c8dec77bd6  ./modules/mod-ustawa-zwolnienia-grupowe.md
 80e05d21f03188e1c1240a67767a8f28f250a76ddbf2600906f625bb268aae11  ./modules/mod-wypadek-przy-pracy-choroba-zawodowa.md
 5ff5de30ca704f7af7d5b79a23a75990649db2fa965088368a522170952f67ba  ./modules/mod-zwolnienia-grupowe-current-state-COV.md
-3f7c2e8e0eda3198c4cfe0bf802da7c0e514d8ba687fc9752e7f84a6b650eaa4  ./references/CHANGELOG.md
+799b817cbb6bab7d86cb9d8c1227d0c3e20011afb8c037d32a47484a9083e160  ./references/CHANGELOG.md
 524575362b60f3d2eeb1b219131da9540142ca27bf15bcd7e46e31618e6ccc06  ./references/HISTORIA-ZMIAN-PLIKOW.md

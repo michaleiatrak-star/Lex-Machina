@@ -199,6 +199,11 @@ BEZPOŚREDNIEJ OPIEKI — MOGĄ UTRACIĆ PRAWO do tego świadczenia (logika:
 opieki przez wnioskodawcę — długotrwałe przekazanie opieki komuś
 innemu, nawet w ramach legalnego programu wytchnieniowego, PODWAŻA tę
 przesłankę)
+PODSTAWA USTAWOWA (ELI 2026-12-16): art. 17 ust. 5 pkt 2 u.ś.r. (t.j. Dz.U. 2026
+poz. 1240) — świadczenie pielęgnacyjne nie przysługuje, gdy osoba wymagająca
+opieki została umieszczona lub przebywa w placówce zapewniającej całodobową
+opiekę; ustawa NIE przewiduje progu dni. Próg „więcej niż 5 dni w tygodniu”
+pochodzi z zasad programu (sprawdź w aktualnej edycji programu przed powołaniem).
 
 Checklist praktyczny:
 □ Czy klient (opiekun) planuje SKORZYSTAĆ z pobytu CAŁODOBOWEGO — jeśli

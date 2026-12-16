@@ -1,5 +1,7 @@
 # Migracja prawa polskiego — inwentarz, plan per skill i mapa kategorii (2026-11-06)
 
+*Archiwum audytu — stan na 2026-11-06; nie jest źródłem prawa ani stanem bieżącym (bieżący: `prawo-polskie-v2/krajowe/shared/KATALOG-TJ.md` / mapy DR).*
+
 Wygenerowane skryptem `scripts/mapa_jurysdykcji.py` (`--inwentarz`, `--plan --app=<src aplikacji>`, bez flag — mapa). Zakres: 12 skilli wykonawczych, audyt-systemu-v4 i shared; skille dziedzinowe `dr-*` (w tym `dr-16`) poza zakresem — to warstwa prawa polskiego. Akapit z powołaniem aktu lub przepisu PL liczony w całości (zawyża udział, gdy przepis jest przykładem w metodzie).
 
 ## 1. Inwentarz (E0)

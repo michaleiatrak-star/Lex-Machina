@@ -85,30 +85,23 @@ w MP13, pole `fakt_m1` wiąże węzeł z faktem M1 (F-nnn) — jedna przestrzeń
    **Zaniechanie:** związek jest **hipotetyczny** — pytanie brzmi, czy działanie zgodne z obowiązkiem zapobiegłoby
    skutkowi. Krawędź z węzła `ZANIECHANIE` wymaga pola `dzialanie_hipotetyczne`, a jej `p` oznacza
    prawdopodobieństwo zapobieżenia skutkowi (nie pewność). Brak pola → ostrzeżenie.
-3. **Przypisanie prawne** (osobno od faktów):
-   - prawo cywilne — art. 361 § 1 KC: zobowiązany odpowiada „tylko za normalne następstwa działania lub
-     zaniechania, z którego szkoda wynikła” (brzmienie z ELI, t.j. Dz.U. 2026 poz. 795) → pole `adekwatnosc`;
-   - przyczynienie się poszkodowanego — art. 362 KC: obowiązek naprawienia szkody „ulega odpowiedniemu
-     zmniejszeniu stosownie do okoliczności, a zwłaszcza do stopnia winy obu stron” → jawne `przyczynienie: true`
-     przy węźle zachowania poszkodowanego (sama strona „powód/poszkodowany” NIE oznacza przyczynienia — skarga
-     czy wniosek pracownika to nie przyczynienie się do szkody);
-   - kilku sprawców — art. 441 § 1 KC (odpowiedzialność solidarna przy czynie niedozwolonym) i § 2 (regres
-     „od stopnia, w jakim przyczyniła się do powstania szkody”) → jawne `sprawca: true` przy ≥ 2 węzłach różnych
-     podmiotów;
-   - prawo karne — art. 2 KK: za przestępstwo skutkowe popełnione przez zaniechanie odpowiada „ten tylko, na kim
-     ciążył prawny, szczególny obowiązek zapobiegnięcia skutkowi” (t.j. Dz.U. 2026 poz. 1342; nowelizacja po t.j. 2026/1466
-     nie zmienia art. 2 — ELI 2026-12-16) → pole `obowiazek_dzialania` przy węźle `ZANIECHANIE`;
+3. **Przypisanie prawne** (osobno od faktów). Brzmienie przepisów: → `view JUR:shared-graf-przypisanie`
+   (sekcja „MOD-GRAF-PRZYCZYNOWY.md — przypisanie prawne skutku i standard dowodu”).
+   - prawo cywilne — adekwatny związek przyczynowy (art. 361 § 1 KC) → pole `adekwatnosc`;
+   - przyczynienie się poszkodowanego (art. 362 KC) → jawne `przyczynienie: true` przy węźle zachowania poszkodowanego
+     (sama strona „powód/poszkodowany” NIE oznacza przyczynienia — skarga czy wniosek pracownika to nie przyczynienie
+     się do szkody);
+   - kilku sprawców (art. 441 § 1–2 KC) → jawne `sprawca: true` przy ≥ 2 węzłach różnych podmiotów;
+   - prawo karne — odpowiedzialność za skutek z zaniechania tylko przy prawnym, szczególnym obowiązku (art. 2 KK) →
+     pole `obowiazek_dzialania` przy węźle `ZANIECHANIE`;
    - przerwanie związku (zdarzenie nowe, niezależne, które samo wywołało skutek) → krawędź `PRZERYWA`;
    - prawo karne, **obiektywne przypisanie skutku** (doktryna; poza art. 2 KK): sprawca stworzył albo zwiększył
      prawnie nieakceptowalne ryzyko, a skutek jest realizacją właśnie tego ryzyka → pola `ryzyko`
      i `realizacja_ryzyka` na krawędziach ścieżki do tezy; braki → flaga;
-   - **standard dowodu i wątpliwości:** w sprawie karnej „niedające się usunąć wątpliwości rozstrzyga się na korzyść
-     oskarżonego” (art. 5 § 2 KPK, t.j. Dz.U. 2026 poz. 490; nowelizacje po t.j. sprawdzone 2026-10-02 — art. 5 bez
-     zmian) → krawędź ze ścieżki do tezy z `csqn` NIEUSTALONE albo tylko korelacją = flaga, nie domniemanie
-     związku; w sprawie cywilnej nieustalony związek obciąża tego, kto wywodzi z niego skutki prawne (art. 6 KC,
-     t.j. Dz.U. 2026 poz. 795), dowody wskazuje strona (art. 232 KPC), a sąd może wywnioskować fakt z innych
-     ustalonych faktów (art. 231 KPC — domniemanie faktyczne; t.j. Dz.U. 2026 poz. 468, nowelizacje po t.j.
-     sprawdzone — art. 231–232 bez zmian) → podstawa krawędzi `POSREDNI`.
+   - **standard dowodu i wątpliwości:** w sprawie karnej wątpliwości na korzyść oskarżonego (art. 5 § 2 KPK) → krawędź
+     ze ścieżki do tezy z `csqn` NIEUSTALONE albo tylko korelacją = flaga, nie domniemanie związku; w sprawie cywilnej
+     nieustalony związek obciąża tego, kto wywodzi z niego skutki prawne (art. 6 KC, art. 232 KPC), a sąd może
+     wywnioskować fakt z innych ustalonych faktów (domniemanie faktyczne, art. 231 KPC) → podstawa krawędzi `POSREDNI`.
    Doktrynalne testy (adekwatność, obiektywne przypisanie, przerwanie związku) i ich wykładnię potwierdzaj
    orzecznictwem pobranym przez MCP (`saos_search` z frazą, np. „normalne następstwa”; NSA/WSA: `cbosa_szukaj`,
    snapshot 🟨), nie z pamięci. Brak trafień = OUT_OF_SCOPE, bez dopowiadania tez.
