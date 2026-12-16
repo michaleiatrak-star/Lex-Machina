@@ -2,7 +2,7 @@
 
 <!-- mapy_tj:start -->
 
-## Obowiązujące teksty jednolite — DR-07 (128)
+## Obowiązujące teksty jednolite — DR-07 (127)
 
 Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite z ELI przypisane do tej dziedziny (nagłówki **Akt:** modułów oraz katalog ELI), w konwencji modułów. Indeks core-law (RAG) czyta ten plik; routing modułów — tylko MAPA-AKTOW. Brzmienie przepisu zawsze z ELI.
 
@@ -87,10 +87,9 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | Rozporządzenie Ministra Rozwoju Regionalnego — w sprawie udzielania pomocy ze środków instrumentów inżynierii finansowej w ramach regionalnych programów operacyjnych | Dz.U. 2016 poz. 1193 t.j. | — | podstawa prawna: o zasadach prowadzenia polityki rozwoju |
 | Rozporządzenie Ministra Rozwoju — w sprawie udzielania pomocy na rewitalizację w ramach regionalnych programów operacyjnych | Dz.U. 2014 poz. 1736 t.j. | — | podstawa prawna: o zasadach prowadzenia polityki rozwoju |
 | Rozporządzenie Ministra Rozwoju — w sprawie warunków obniżania wartości korekt finansowych oraz wydatków poniesionych nieprawidłowo związanych z udzielaniem zamówień | Dz.U. 2021 poz. 2179 t.j. | — | podstawa prawna: o zasadach realizacji programów w zakresie polityki spójnośc |
-| Rozporządzenie Ministra Sprawiedliwości — w sprawie komisji egzaminacyjnej do spraw aplikacji notarialnej oraz przeprowadzania egzaminu wstępnego i notarialnego | Dz.U. 2025 poz. 191 t.j. | — | podstawa prawna: PrNot |
+| Rozporządzenie Ministra Sprawiedliwości — w sprawie komisji egzaminacyjnej do spraw aplikacji notarialnej oraz przeprowadzania egzaminu wstępnego i notarialnego | Dz.U. 2025 poz. 191 t.j.; zm. po t.j.: 2026/1553 od 2026-12-10 | — | podstawa prawna: PrNot |
 | Rozporządzenie Ministra sprawiedliwości — w sprawie komisji egzaminacyjnej II stopnia przy Ministrze Sprawiedliwości do spraw odwołań od wyników egzaminu notarialnego | Dz.U. 2024 poz. 1414 t.j. | — | podstawa prawna: PrNot |
 | Rozporządzenie Ministra Sprawiedliwości — w sprawie maksymalnych stawek taksy notarialnej | Dz.U. 2024 poz. 1566 t.j.; zm. po t.j.: 2026/1370 od 2026-11-05 | — | podstawa prawna: PrNot |
-| Rozporządzenie Ministra Sprawiedliwości — w sprawie minimalnej funkcjonalności oraz warunków organizacyjno-technicznych funkcjonowania systemu teleinformatycznego, w którym Krajowa Rada Notarialna prowadzi listę notariuszy oraz zastępców notarialnych | Dz.U. 2017 poz. 733 t.j. | — | podstawa prawna: PrNot |
 | Rozporządzenie Ministra Sprawiedliwości — w sprawie określenia brzmienia klauzuli wykonalności | Dz.U. 2021 poz. 2324 t.j. | — | podstawa prawna: KPC |
 | Rozporządzenie Ministra Sprawiedliwości — w sprawie określenia stawek wynagrodzenia biegłych, taryf zryczałtowanych oraz sposobu dokumentowania wydatków niezbędnych dla wydania opinii w postępowaniu cywilnym | Dz.U. 2025 poz. 1444 t.j. | — | podstawa prawna: KSCU |
 | Rozporządzenie Ministra Sprawiedliwości — w sprawie określenia wzoru oświadczenia o stanie rodzinnym, majątku, dochodach i źródłach utrzymania osoby fizycznej ubiegającej się o ustanowienie adwokata lub radcy prawnego | Dz.U. 2015 poz. 526 t.j. | — | podstawa prawna: KPC |
@@ -102,7 +101,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | Rozporządzenie Ministra Sprawiedliwości — w sprawie sposobu przeprowadzenia licytacji elektronicznej ruchomości w sądowym postępowaniu egzekucyjnym | Dz.U. 2024 poz. 995 t.j. | — | podstawa prawna: KPC |
 | Rozporządzenie Ministra Sprawiedliwości — w sprawie sposobu przeprowadzenia sprzedaży nieruchomości w drodze licytacji elektronicznej oraz sposobu uwierzytelniania użytkowników systemu teleinformatycznego obsługującego licytację elektroniczną | Dz.U. 2024 poz. 1015 t.j. | — | podstawa prawna: KPC |
 | Rozporządzenie Ministra Sprawiedliwości — w sprawie sposobu uiszczania opłat sądowych w sprawach cywilnych | Dz.U. 2023 poz. 923 t.j. | — | podstawa prawna: KSCU |
-| Rozporządzenie Ministra Sprawiedliwości — w sprawie sposobu wnoszenia pism procesowych za pośrednictwem systemu teleinformatycznego obsługującego postępowanie sądowe | Dz.U. 2026 poz. 1679 t.j.; zm. po t.j.: 2025/1092 od 2025-08-11 | — | podstawa prawna: KPC |
+| Rozporządzenie Ministra Sprawiedliwości — w sprawie sposobu wnoszenia pism procesowych za pośrednictwem systemu teleinformatycznego obsługującego postępowanie sądowe | Dz.U. 2026 poz. 1679 t.j. | — | podstawa prawna: KPC |
 | Rozporządzenie Ministra Sprawiedliwości — w sprawie szczegółowego sposobu przeprowadzenia opisu i oszacowania nieruchomości | Dz.U. 2025 poz. 1465 t.j. | — | podstawa prawna: KPC |
 | Rozporządzenie Ministra Sprawiedliwości — w sprawie trybu i sposobu dokonywania doręczeń elektronicznych | Dz.U. 2026 poz. 1456 t.j. | — | podstawa prawna: KPC |
 | Rozporządzenie Ministra Sprawiedliwości — w sprawie trybu i sposobu udzielenia zamówienia na wydrukowanie i doręczenie zestawów pytań testowych na egzamin wstępny na aplikację notarialną | Dz.U. 2026 poz. 746 t.j. | — | podstawa prawna: PrNot |
@@ -135,6 +134,6 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | UPGRP — o Prokuratorii Generalnej Rzeczypospolitej Polskiej | Dz.U. 2024 poz. 1192 t.j.; zm. po t.j.: 2025/1172 od 2026-03-01, 2026/370 od 2026-04-03 | mod-ustawa-Prokuratorii-Generalnej | nagłówek modułu |
 | UPSPP — o postępowaniu w sprawach dotyczących pomocy publicznej | Dz.U. 2026 poz. 500 t.j.; zm. po t.j.: 2026/1605 [OD 2026-12-18: 2026/1605], 2026/1605 [OD 2028-01-01: 2026/1605] | mod-PZP-fundusze-UE-podwojny-rezim, mod-PZP-zamowienia-publiczne-KIO, mod-ustawa-fundusze-UE-pomoc-publiczna | nagłówek modułu |
 | URIO — o regionalnych izbach obrachunkowych | Dz.U. 2025 poz. 7 t.j. | mod-PZP-dzial-XI-XII-kontrola-kary-UZP, mod-ustawa-RIO-regionalne-izby, mod-ustawa-dyscyplina-finansow-publicznych, mod-ustawa-fundusze-UE-pomoc-publiczna, mod-JST-ustroj-samorzad-gminny-powiatowy-wojewodztwa, mod-akty-porzadkowe-bezpieczenstwo-lokalne, mod-lokalne-dane-publiczne-RODO-BIP, mod-skargi-na-prawo-miejscowe-WSA-NSA, mod-ustawa-samorzad-wojewodztwa, mod-zwiazki-metropolitalne | nagłówek modułu |
-| UZRFE — o zasadach realizacji zadań finansowanych ze środków europejskich w perspektywie finansowej 2021-2027 | Dz.U. 2025 poz. 1733 t.j.; zm. po t.j.: 2026/1605 [OD 2026-12-18: 2026/1605] | mod-ustawa-fundusze-UE-pomoc-publiczna | nagłówek modułu |
+| UZRFE — o zasadach realizacji zadań finansowanych ze środków europejskich w perspektywie finansowej 2021-2027 | Dz.U. 2025 poz. 1733 t.j.; zm. po t.j.: 2025/1844 od 2026-01-01, 2026/912 od 2026-07-31, 2026/1605 [OD 2026-12-18: 2026/1605] | mod-ustawa-fundusze-UE-pomoc-publiczna | nagłówek modułu |
 
 <!-- mapy_tj:koniec -->

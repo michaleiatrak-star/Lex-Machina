@@ -2,7 +2,7 @@
 
 <!-- mapy_tj:start -->
 
-## Obowiązujące teksty jednolite — DR-04 (164)
+## Obowiązujące teksty jednolite — DR-04 (166)
 
 Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite z ELI przypisane do tej dziedziny (nagłówki **Akt:** modułów oraz katalog ELI), w konwencji modułów. Indeks core-law (RAG) czyta ten plik; routing modułów — tylko MAPA-AKTOW. Brzmienie przepisu zawsze z ELI.
 
@@ -28,7 +28,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | O kombatantach oraz niektórych osobach będących ofiarami represji wojennych i okresu powojennego | Dz.U. 2022 poz. 2039 t.j.; zm. po t.j.: 2026/26 [OD 2027-01-01: 2026/26] | — | tytuł (heurystyka) |
 | O kształtowaniu wynagrodzeń w państwowej sferze budżetowej oraz o zmianie niektórych ustaw | Dz.U. 2024 poz. 1356 t.j. | — | tytuł (heurystyka) |
 | O minimalnym wynagrodzeniu za pracę | Dz.U. 2024 poz. 1773 t.j. | — | tytuł (heurystyka) |
-| O ochronie roszczeń pracowniczych w razie niewypłacalności pracodawcy | Dz.U. 2026 poz. 186 t.j.; zm. po t.j.: 2026/1206 [OD 2027-01-11: 2026/1206] | — | tytuł (heurystyka) |
+| O ochronie roszczeń pracowniczych w razie niewypłacalności pracodawcy | Dz.U. 2026 poz. 186 t.j.; zm. po t.j.: 2026/1206 [OD 2027-01-11: 2026/1206], 2026/1605 [OD 2028-01-01: 2026/1605] | — | tytuł (heurystyka) |
 | O organizacjach pracodawców | Dz.U. 2025 poz. 423 t.j. | — | tytuł (heurystyka) |
 | O osobach deportowanych do pracy przymusowej oraz osadzonych w obozach pracy przez III Rzeszę i Związek Socjalistycznych Republik Radzieckich | Dz.U. 2021 poz. 1818 t.j. | — | tytuł (heurystyka) |
 | O pomocy publicznej dla przedsiębiorców o szczególnym znaczeniu dla rynku pracy | Dz.U. 2026 poz. 96 t.j.; zm. po t.j.: 2026/176 [OD 2027-02-18: 2026/176] | — | tytuł (heurystyka) |
@@ -36,10 +36,11 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | O pracy na statkach rybackich | Dz.U. 2025 poz. 1463 t.j. | — | tytuł (heurystyka) |
 | O rentach strukturalnych w rolnictwie | Dz.U. 2018 poz. 872 t.j. | — | tytuł (heurystyka) |
 | O rozpoznawaniu przez sądy spraw z zakresu prawa pracy i ubezpieczeń społecznych | Dz.U. 1985 poz. 85 (akt pierwotny, bez t.j.) | mod-ustawa-sady-pracy-1985-historyczna | nagłówek modułu |
+| O rynku pracy i służbach zatrudnienia | Dz.U. 2026 poz. 1575 t.j.; zm. po t.j.: 2026/1605 [OD 2028-01-01: 2026/1605] | — | tytuł (heurystyka) |
 | O skutkach powierzania wykonywania pracy cudzoziemcom przebywającym wbrew przepisom na terytorium Rzeczypospolitej Polskiej | Dz.U. 2025 poz. 1567 t.j. | — | tytuł (heurystyka) |
 | O sposobie ustalania najniższego wynagrodzenia zasadniczego niektórych pracowników zatrudnionych w podmiotach leczniczych | Dz.U. 2022 poz. 2139 t.j. | — | tytuł (heurystyka) |
 | O społecznej inspekcji pracy | Dz.U. 2015 poz. 567 t.j.; zm. po t.j.: 2018/830 od 2018-05-02 | — | tytuł (heurystyka) |
-| O szczególnych rozwiązaniach związanych z ochroną miejsc pracy | Dz.U. 2025 poz. 1694 t.j. | — | tytuł (heurystyka) |
+| O szczególnych rozwiązaniach związanych z ochroną miejsc pracy | Dz.U. 2025 poz. 1694 t.j.; zm. po t.j.: 2026/1605 [OD 2028-01-01: 2026/1605] | — | tytuł (heurystyka) |
 | O szczególnych zasadach rozwiązywania z pracownikami stosunków pracy z przyczyn niedotyczących pracowników | Dz.U. 2026 poz. 1195 t.j. | — | tytuł (heurystyka) |
 | O służbie medycyny pracy | Dz.U. 2022 poz. 437 t.j.; zm. po t.j.: 2026/187 [OD 2028-05-19: 2026/187] | — | tytuł (heurystyka) |
 | O uczestnictwie pracowników w spółce powstałej w wyniku transgranicznego przekształcenia, połączenia lub podziału spółek | Dz.U. 2023 poz. 1784 (akt pierwotny, bez t.j.) | mod-ustawa-uczestnictwo-pracownikow-spolka-transgraniczna | nagłówek modułu |
@@ -132,11 +133,12 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | Rozporządzenie Ministra Spraw Wewnętrznych — w sprawie postępowania o nadanie Odznaki Honorowej "Za zasługi w działaniach poza granicami Rzeczypospolitej Polskiej" | Dz.U. 2022 poz. 1085 t.j. | — | podstawa prawna: o weteranach działań poza granicami państwa |
 | Rozporządzenie Ministra Spraw Wewnętrznych — w sprawie warunków i trybu przyznawania pomocy finansowej na kształcenie weteranów poszkodowanych-funkcjonariuszy | Dz.U. 2022 poz. 1111 t.j. | — | podstawa prawna: o weteranach działań poza granicami państwa |
 | Rozporządzenie Ministra Spraw Wewnętrznych — w sprawie wzoru zaświadczenia, wzoru legitymacji weterana-funkcjonariusza albo weterana poszkodowanego-funkcjonariusza | Dz.U. 2017 poz. 1594 t.j.; zm. po t.j.: 2024/1028 od 2024-07-12 | — | podstawa prawna: o weteranach działań poza granicami państwa |
+| Rozporządzenie Ministra Spraw Zagranicznych — w sprawie wewnętrznej organizacji i trybu pracy Rady do Spraw Polaków poza Granicami Kraju | Dz.U. 2026 poz. 1701 t.j. | — | tytuł (heurystyka) |
 | Rozporządzenie Ministra Sprawiedliwości — w sprawie służby medycyny pracy w jednostkach organizacyjnych Służby Więziennej | Dz.U. 2025 poz. 983 t.j.; zm. po t.j.: 2026/598 od 2026-05-19 | — | podstawa prawna: o służbie medycyny pracy |
 | Rozporządzenie Ministra Zdrowia i Opieki Społecznej — w sprawie przeprowadzania badań lekarskich pracowników, zakresu profilaktycznej opieki zdrowotnej nad pracownikami oraz orzeczeń lekarskich wydawanych do celów przewidzianych w Kodeksie pracy | Dz.U. 2023 poz. 607 t.j.; zm. po t.j.: 2026/456 od 2026-04-17, 2026/726 od 2026-06-04 | — | podstawa prawna: KP |
 | Rozporządzenie Ministra Zdrowia — w sprawie badań i pomiarów czynników szkodliwych dla zdrowia w środowisku pracy | Dz.U. 2025 poz. 949 t.j. | — | podstawa prawna: KP |
 | Rozporządzenie Ministra Zdrowia — w sprawie bezpieczeństwa i higieny pracy związanej z występowaniem w miejscu pracy czynników chemicznych | Dz.U. 2025 poz. 836 t.j.; zm. po t.j.: 2026/694 od 2026-05-28 | — | podstawa prawna: KP |
-| Rozporządzenie Ministra Zdrowia — w sprawie formy opieki medycznej nad kobietą w ciąży, uprawniającej do dodatku z tytułu urodzenia dziecka oraz wzoru zaświadczenia potwierdzającego pozostawanie pod tą opieką | Dz.U. 2021 poz. 199 t.j. | — | podstawa prawna: o świadczeniach rodzinnych |
+| Rozporządzenie Ministra Zdrowia — w sprawie formy opieki medycznej nad kobietą w ciąży, uprawniającej do dodatku z tytułu urodzenia dziecka oraz wzoru zaświadczenia potwierdzającego pozostawanie pod tą opieką | Dz.U. 2021 poz. 199 t.j. | — | podstawa prawna: ŚwRodz |
 | Rozporządzenie Ministra Zdrowia — w sprawie rodzajów dokumentacji badań i orzeczeń psychologicznych, sposobu jej prowadzenia, przechowywania i udostępniania oraz wzorów stosowanych dokumentów | Dz.U. 2022 poz. 2264 t.j. | — | podstawa prawna: o służbie medycyny pracy |
 | Rozporządzenie Ministra Zdrowia — w sprawie rodzajów dokumentacji medycznej służby medycyny pracy, sposobu jej prowadzenia i przechowywania oraz wzorów stosowanych dokumentów | Dz.U. 2026 poz. 651 t.j. | — | podstawa prawna: o służbie medycyny pracy |
 | Rozporządzenie Ministra Zdrowia — w sprawie specjalizacji lekarskich niezbędnych do wykonywania orzecznictwa w zakresie chorób zawodowych | Dz.U. 2022 poz. 1157 t.j. | — | podstawa prawna: o służbie medycyny pracy |

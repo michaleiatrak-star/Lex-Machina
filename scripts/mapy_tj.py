@@ -218,7 +218,6 @@ def load_catalog(path):
     return out
 
 
-DR_NAME = re.compile(r"^dr-(\d\d)-")
 TODAY = os.environ.get("MAPY_TJ_DZIS", "")
 
 
@@ -244,6 +243,42 @@ def changes_after_tj(tj_id):
         print(f"ELI_ERROR\t{tj_id}\t{exc}", file=sys.stderr)
         return []
     return [(eli_id, date) for eli_id, date, _prom, _title in info["changes"] if date]
+
+
+def newest_tj(base):
+    tjs = sorted((x["id"] for x in eli(base).get("references", {}).get("Inf. o tekście jednolitym", [])), key=key, reverse=True)
+    return tjs[0] if tjs else None
+
+
+def repair_catalog(catalog):
+    """Katalog aplikacji nie czyta ponownie raz zapisanych obwieszczeń, a ELI poprawia „Tekst jednolity dla
+    aktu” (2026-12-16: t.j. 2026/1512 przypisany najpierw 2002/1377, potem 2016/312). Para akt–t.j. zostaje,
+    gdy ELI ją nadal potwierdza; inaczej akt dostaje najnowszy t.j. z „Inf. o tekście jednolitym”, a akt,
+    któremu ELI przypisuje obwieszczenie teraz, wchodzi do katalogu."""
+    out = {}
+    for base, act in catalog.items():
+        tj = act["tj"]
+        try:
+            real = [x["id"] for x in eli(tj).get("references", {}).get("Tekst jednolity dla aktu", [])]
+            if base in real:
+                out[base] = act
+                continue
+            fixed = newest_tj(base)
+        except Exception as exc:
+            print(f"ELI_ERROR\t{tj}\t{exc}", file=sys.stderr)
+            out[base] = act
+            continue
+        print(f"KATALOG_TJ_NIEAKTUALNY\t{base}\t{tj} -> {fixed or 'brak t.j.'}; obwieszczenie {tj} dla: {', '.join(real) or '-'}",
+              file=sys.stderr)
+        if fixed:
+            out[base] = {**act, "tj": fixed}
+        for other in real:
+            if other in catalog or other in out:
+                continue
+            d = eli(other)
+            if d.get("inForce") == "IN_FORCE" and newest_tj(other):
+                out[other] = {"tj": newest_tj(other), "title": d.get("title", ""), "type": d.get("type", ""), "inForce": True}
+    return out
 
 
 # Dziedzina ustawy spoza nagłówków modułów po tytule (heurystyka, jawnie oznaczona w „Źródło dziedziny”).
@@ -301,26 +336,25 @@ def basis_domains(base, system):
 
 
 def merged(system, catalog):
-    """Akty systemu: nagłówki modułów (dziedzina z modułu) + katalog ELI (dziedzina z mapy albo tytułu)."""
+    """Akty systemu: nagłówki modułów (dziedzina z modułu) + katalog ELI (dziedzina z podstawy prawnej albo tytułu)."""
     today = TODAY or __import__("datetime").date.today().isoformat()
     acts = {}
     for base, e in system.items():
         acts[base] = {**e, "zrodlo": "nagłówek modułu"}
-    for base, act in catalog.items():
-        doms = [f"DR-{DR_NAME.match(d).group(1)}" for d in act.get("domains", []) if DR_NAME.match(d)]
-        doms = [d for d in doms if d != PAUZA]
+    for base, act in repair_catalog(catalog).items():
         if base in acts:
             e = acts[base]
             if not e["tj"]:
                 e["tj"] = act["tj"]
             continue
-        zm = []
-        for amend, d in changes_after_tj(act["tj"]):
-            zm.append((amend.replace("DU/", ""), d, d > today))
+        tj = act["tj"]
+        # Reguła audytu (check_nowelizacje), nie pole `amendments` katalogu: katalog jest migawką z chwili
+        # odświeżenia, a ELI uzupełnia „Akty zmieniające” później (2026-12-16: 3 z 2672 aktów bez zmian).
+        zm = [(amend.replace("DU/", ""), d, d > today) for amend, d in changes_after_tj(tj)]
         title = act.get("title", "")
-        if doms and act.get("domainSource") == "MAP":
-            src = "katalog ELI (mapa DR)"
-        elif act.get("type") != "Ustawa":
+        # Dziedzin z katalogu („MAP”) nie bierze się: aplikacja liczy je z korpusu skilli, w tym z plików
+        # KATALOG-TJ generowanych tutaj — heurystyka wracałaby jako „mapa DR” (2026-12-16: 2407 aktów).
+        if act.get("type") != "Ustawa":
             doms, via = basis_domains(base, system)
             src = f"podstawa prawna: {via}".rstrip() if doms else ""
         else:
@@ -330,7 +364,7 @@ def merged(system, catalog):
             doms = title_domains(title)
             src = "tytuł (heurystyka)" if doms else "brak trafienia — domyślnie DR-05, do przypisania"
             doms = doms or ["DR-05"]
-        acts[base] = {"abbr": "", "tj": act["tj"], "zm": zm, "moduly": [], "tytul": title, "status": "",
+        acts[base] = {"abbr": "", "tj": tj, "zm": zm, "moduly": [], "tytul": title, "status": "",
                       "domeny": doms, "zrodlo": src}
     return acts
 
