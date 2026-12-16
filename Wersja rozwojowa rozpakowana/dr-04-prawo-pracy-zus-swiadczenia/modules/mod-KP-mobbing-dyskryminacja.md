@@ -108,7 +108,7 @@ linia orzecznicza SN (przesłanki sporne: długotrwałość, uporczywość, wzor
 uchwalony jako Dz.U. 2026 poz. 1046, w życie 5.11.2026; art. 94³, 94³ᵃ,
 18³a, 18³d–18³g, 94 pkt 2b–2c, 104¹ § 1 pkt 10 KP; KPC art. 47, 461 § 1¹,
 477⁶ᵃ. Przejściowe: art. 3 (nękanie/naruszenia trwające w dniu wejścia),
-art. 4 (6 miesięcy na regulamin), art. 5 (KPC — sprawy w toku po staremu).)
+art. 4 ustawy (6 miesięcy na regulamin), art. 5 ustawy (KPC — sprawy w toku po staremu).)
 
 ZMIANY (wg ustawy 2026/1046):
   → Nowa definicja mobbingu — wykluczenie zachowań incydentalnych

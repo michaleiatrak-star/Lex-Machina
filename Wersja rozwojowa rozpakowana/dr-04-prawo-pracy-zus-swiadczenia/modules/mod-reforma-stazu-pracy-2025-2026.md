@@ -24,8 +24,8 @@ Przepisy przejściowe (art. 5–9 ustawy 2025/1423): okresów z art. 302¹
 § 1–7 KP nie wlicza się do okresu zatrudnienia, od którego zależy okres
 wypowiedzenia TRWAJĄCY w dniu wejścia w życie (art. 8), ani do stażu
 wymaganego w naborach wszczętych i niezakończonych przed tym dniem
-(art. 7); uprawnienia z wliczenia przysługują nie wcześniej niż od dnia
-wejścia w życie właściwego dla sektora (art. 6) — brak wyrównań za okres
+(art. 7 ustawy); uprawnienia z wliczenia przysługują nie wcześniej niż od dnia
+wejścia w życie właściwego dla sektora (art. 6 ustawy) — brak wyrównań za okres
 sprzed tej daty. (KOREKTA 2026-12-16: było „do umów o pracę TRWAJĄCYCH
 w dniu wejścia w życie, które zostały WYPOWIEDZIANE PRZED tym dniem —
 stosuje się przepisy DOTYCHCZASOWE”; 2025/1423 art. 6–8)
