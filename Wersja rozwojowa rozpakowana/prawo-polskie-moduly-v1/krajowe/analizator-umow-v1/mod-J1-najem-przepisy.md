@@ -2,7 +2,7 @@
 
 *Moduł `JUR:umowy-j1-najem-przepisy` — wydzielone 2026-12-16 z `analizator-umow-v1/references/mod-J1-najem.md` (metoda zostaje w narzędziu).
 Stan ELI 2026-12-16: ustawa z 21.06.2001 o ochronie praw lokatorów, mieszkaniowym zasobie gminy i o zmianie Kodeksu cywilnego (OPL) —
-t.j. Dz.U. 2023 poz. 725, brak aktów zmieniających ogłoszonych po t.j. (ELI references DU/2001/733); KC — t.j. Dz.U. 2026 poz. 795,
+t.j. Dz.U. 2023 poz. 725, brak aktów zmieniających ogłoszonych po t.j. (ELI references DU/2001/733); KC — t.j. Dz.U. 2026 poz. 795 (przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 860 § 3–4 (dodane)),
 brak zmian po t.j. Brzmienie art. 6, 6b, 6d, 6e, 11, 19a, 19b, 19e, 19f OPL oraz art. 675 KC odczytane z text.pdf t.j. 2026-12-16.*
 
 ## J.2 — podstawa prawna najmu mieszkaniowego (do weryfikacji)

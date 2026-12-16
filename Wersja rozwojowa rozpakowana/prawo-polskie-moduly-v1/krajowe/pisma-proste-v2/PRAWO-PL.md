@@ -10,7 +10,7 @@ który budujesz. Sekcje PODSTAWA PRAWNA schematów są osobno: `prawo-polskie-v2
 ## references/M3-weryfikacja.md — odsetki ustawowe
 
 *Moduł `JUR:pisma-proste-m3-odsetki` — wydzielone 2026-12-16 z `pisma-proste-v2/references/M3-weryfikacja.md` (metoda zostaje w narzędziu).
-Stan ELI 2026-12-16: KC t.j. Dz.U. 2026 poz. 795 (brak zmian po t.j.); u.p.n.o. (ustawa z 8.03.2013 r. o przeciwdziałaniu nadmiernym
+Stan ELI 2026-12-16: KC t.j. Dz.U. 2026 poz. 795 (przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 860 § 3–4 (dodane)) (brak zmian po t.j.); u.p.n.o. (ustawa z 8.03.2013 r. o przeciwdziałaniu nadmiernym
 opóźnieniom w transakcjach handlowych) t.j. Dz.U. 2023 poz. 1790 (brak zmian po t.j.).*
 
 - Odsetki ustawowe (art. 359 § 2 KC) = stopa referencyjna NBP + 3,5 punktu procentowego (gdy wysokość nie jest określona inaczej).
@@ -27,7 +27,7 @@ opóźnieniom w transakcjach handlowych) t.j. Dz.U. 2023 poz. 1790 (brak zmian p
 ## references/SPC-SPD-SPE.md — klauzula wykonalności, wybór komornika, koszty egzekucji, doręczenie wezwania
 
 *Moduł `JUR:pisma-proste-spc-spd-spe-klauzula-egzekucja` — wydzielone 2026-12-16 z `pisma-proste-v2/references/SPC-SPD-SPE.md` (metoda zostaje w narzędziu).
-Stan ELI 2026-12-16: KPC t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473, 830, 1003, 1046, 1296, 1608 [OD 2027-01-03] — nie obejmują
+Stan ELI 2026-12-16: KPC t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473, 830, 1003, 1046, 1296, 2026/1608 [OD 2027-01-03: 2026/1608] — nie obejmują
 art. 139¹, 761, 776, 781, 781¹, 782, 797, 799, 801–801²); KSCU t.j. Dz.U. 2025 poz. 1228 (zm. po t.j.: 2026/346 [OD 2028-09-30],
 2026/473, 2026/1003 — nie obejmują art. 71, 77, 77a); u.k.s. (ustawa z 22.03.2018 r. o komornikach sądowych) t.j. Dz.U. 2026 poz. 881
 (brak zmian po t.j.); u.k.kom. (ustawa z 28.02.2018 r. o kosztach komorniczych) t.j. Dz.U. 2024 poz. 377 (brak zmian po t.j.);

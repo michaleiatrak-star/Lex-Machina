@@ -6,7 +6,7 @@ skonsolidowany 02024R1689-20260727 (zm. 2026/1744, art. 111, 113); Data Act 2023
 CRA 2024/2847 art. 71 (zm. 2025/327 — art. 31 ust. 3 od 26.03.2027, nie obejmuje art. 71); DORA 2022/2554 art. 64; eIDAS 2024/1183
 art. 5a ust. 1 + akty wykonawcze 2024/2977, 2024/2979 (w życie 24.12.2024); DSA 2022/2065 art. 93; DMA 2022/1925 art. 54; CSDDD
 2024/1760 — tekst skonsolidowany 02024L1760-20260318 (zm. 2025/794, 2026/470; art. 2, 37); KSC t.j. Dz.U. 2026 poz. 20 (zm. po t.j.:
-2026/252 od 2026-04-03, 2026/815, 2026/1003, 2026/1206); ustawa o systemach sztucznej inteligencji Dz.U. 2026 poz. 1003 (w życie 2026-08-11).*
+2026/252 od 2026-04-03, 2026/815, 2026/1003, 2026/1206 [OD 2027-01-11: 2026/1206]); ustawa o systemach sztucznej inteligencji Dz.U. 2026 poz. 1003 (w życie 2026-08-11).*
 
 ## RH.1 AI Act (rozp. UE 2024/1689)
 

@@ -3,7 +3,7 @@
 *Moduł `JUR:umowy-ius-cogens-katalog` — wydzielone 2026-12-16 z `analizator-umow-v1/references/mod-shared-ius-cogens.md` (metoda zostaje w narzędziu:
 bramka IC.2, test IC.4, procedura IC.5). Atrybucja (Apache 2.0): plik pochodny `commercial-legal-pl` (© 2026 Kancelaria Radców Prawnych
 Żurawska Piotrowski i Wspólnicy), zmieniony w ramach Lex Machina; `NOTICE` w katalogu `analizator-umow-v1`.
-Stan ELI/EUR-Lex 2026-12-16: KC t.j. Dz.U. 2026 poz. 795 (brak zmian po t.j.; art. 58, 119, 353¹, 385⁵, 473, 483–484, 558 odczytane);
+Stan ELI/EUR-Lex 2026-12-16: KC t.j. Dz.U. 2026 poz. 795 (przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 860 § 3–4 (dodane)) (brak zmian po t.j.; art. 58, 119, 353¹, 385⁵, 473, 483–484, 558 odczytane);
 PrAut t.j. Dz.U. 2025 poz. 24 (zm. po t.j.: 2026/1296, 2026/1477 — nie obejmują art. 16 i 41); ustawa o przeciwdziałaniu nadmiernym
 opóźnieniom w transakcjach handlowych t.j. Dz.U. 2023 poz. 1790 (brak zmian po t.j.; art. 7–8 odczytane); RODO art. 28 (EUR-Lex).*
 

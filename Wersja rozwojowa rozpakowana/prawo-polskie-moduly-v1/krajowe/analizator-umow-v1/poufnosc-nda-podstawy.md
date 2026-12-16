@@ -1,7 +1,7 @@
 # Poufność i NDA — podstawy prawa polskiego (Moduł K)
 
 *Moduł `JUR:umowy-poufnosc-podstawy` — wydzielone 2026-12-16 z `analizator-umow-v1/references/poufnosc-nda.md` (metoda zostaje w narzędziu).
-Stan ELI 2026-12-16: KC t.j. Dz.U. 2026 poz. 795 (brak zmian po t.j.); u.z.n.k. t.j. Dz.U. 2026 poz. 85 (brak zmian po t.j.; art. 11 ust. 2
+Stan ELI 2026-12-16: KC t.j. Dz.U. 2026 poz. 795 (przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 860 § 3–4 (dodane)) (brak zmian po t.j.); u.z.n.k. t.j. Dz.U. 2026 poz. 85 (brak zmian po t.j.; art. 11 ust. 2
 odczytany); u.r.p. t.j. Dz.U. 2024 poz. 499 (zm. po t.j.: 2025/1172 — art. 6, 221¹, nie obejmuje art. 3; 2026/370 — nie obejmuje art. 3, 5b;
 2026/731 — dodaje art. 5b od 2026-06-18; 2026/846 art. 3 — nowe brzmienie art. 3 ust. 6 od 2026-10-01); p.o.a. t.j. Dz.U. 2024 poz. 1564
 (zm. po t.j.: 2025/1172 — art. 4, 37d, nie obejmuje art. 6; 2026/370; 2026/846 art. 2 — art. 6 ust. 4 od 2026-10-01; 2026/1290 — art. 16b

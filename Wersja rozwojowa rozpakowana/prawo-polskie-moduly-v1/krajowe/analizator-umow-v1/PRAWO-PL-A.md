@@ -7,7 +7,7 @@ JUR grupy umów w `prawo-polskie-v2/JURYSDYKCJA.md` wskazują ten plik i nazwę 
 
 *Moduł `JUR:umowy-j6-it-przepisy` — wydzielone 2026-12-16 z `analizator-umow-v1/references/mod-J6-it-konsorcjum.md` (metoda zostaje w narzędziu).
 Stan ELI 2026-12-16: PrAut t.j. Dz.U. 2025 poz. 24 (zm. po t.j.: 2026/1296 — art. 22¹; 2026/1477 — art. 35¹, 127² — nie obejmują art. 1, 41–77²);
-KC t.j. Dz.U. 2026 poz. 795 (brak zmian po t.j.); u.z.n.k. t.j. Dz.U. 2026 poz. 85 (brak zmian po t.j.).*
+KC t.j. Dz.U. 2026 poz. 795 (przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 860 § 3–4 (dodane)) (brak zmian po t.j.); u.z.n.k. t.j. Dz.U. 2026 poz. 85 (brak zmian po t.j.).*
 
 ### J6.1 Podstawy prawne
 

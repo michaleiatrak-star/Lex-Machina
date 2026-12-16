@@ -1,7 +1,7 @@
-85f562dd028636ae2015b20b63b1e324c28016da4e17bfc4e270aba0fcd266b5  ./JURYSDYKCJA.md
+46152837884dda66c99f7d0bf61c300a35349cd0ddff447c9f2649d40d256056  ./JURYSDYKCJA.md
 f1cdf3365cc65a0884824ee41adb40058b6541d2073a03b2d7b6978e1d62d5f9  ./PORTABILITY-MANIFEST.md
 34d3bf5120dcd2680953a67a0eb424f687e52561dedc838d1d7aa4074264b8fe  ./ROUTING-MAP.md
-9c123d0f08b6a0899ecebc38f80ca923ac0cb96468da8d7c3e56f6c3a6f64654  ./SKILL.md
+e051f6f4917c02764aaa1ab1c618d1f3371b8beb2143e8f219bd6a0b05bae1ba  ./SKILL.md
 9534a6fc6d1ced5da09bf3de3cd8763e08a0cbe70a3b41813ce56de9f74c9015  ./agents/openai.yaml
 51a6923974188748638a424aa59b42b6afad2d910f910a1d43bb13ee10f3ce26  ./assets/icon.svg
 c07fe8367fe79ca5c5e2b5338523373f221a16a7a6f88eea95cda4bd7a825653  ./krajowe/analiza-sadowa-v6/references/koszty-terminy.md
@@ -32,7 +32,7 @@ c02b20ff86baf7c4224a2b9403622b4c143a6cd204e28a49e0bca1bb8eb42e8d  ./krajowe/anal
 d7c643ab970c0f32c592952b3dd05706b2ff44acda1c7226b9630e5531ab9920  ./krajowe/analizator-umow-v1/references/zakaz-konkurencji.md
 0a1ea7e887257ab343f7002e7a122391d078c5e65c1b547bc0d32a3496d6f652  ./krajowe/pisma-procesowe-v3/modules/MOD-OPLATY.md
 c2c1fe2d460b6ef13d5c5a103fc48b427d88be2a5fc4b00aa25ddad614f7dcf9  ./krajowe/pisma-procesowe-v3/modules/MOD-PRACODAWCA-RZECZYWISTY.md
-3d0a709657e6dda2891bb19fb00787470ca148704278c3df9085fe11d23623b7  ./krajowe/pisma-procesowe-v3/modules/MOD-PRAWO.md
+20112d083830893f585fcad140dd50c9a1f9940c57f4fe9c4506aa7fe86185b3  ./krajowe/pisma-procesowe-v3/modules/MOD-PRAWO.md
 ad4d88d54eee32b52f468645ae5a793242ca46db824925f298bdb55034231161  ./krajowe/pisma-procesowe-v3/references/W3-PODMIOT-GATE.md
 21a0fcdd44231787535689ef7850a675d1ee3a5c9f5f5279239461467d9a7398  ./krajowe/pisma-proste-v2/references/M6-oplaty.md
 e0c049508845e49793b35bbfa34cf49b1c7906b48054657f56d0574bd6b45f0a  ./krajowe/pisma-proste-v2/references/PODSTAWY-PISM-PROSTYCH.md
@@ -80,7 +80,7 @@ e483c2f7ca40c8df7bd4bc6f8d6988c51c4f5c7056f6e279461587d239cddc9a  ./krajowe/shar
 2756704864d6e8e627e224382a18c5eb99383a430428908dd5092329e4c94036  ./krajowe/shared/TRYBY-PROCESOWE.md
 b37bebc28fd1bc0500de51fe28e37a938f41a220b8f696d827ac7e9bbd81c02e  ./krajowe/shared/WLASCIWOSC-GATE.md
 ff03524a01bf035a91faf7a065be9bec11f5d7a6f2ded14fb32f7b8bdc2af4a2  ./krajowe/shared/ZAWIADOMIENIA-KRZYZOWE.md
-2443e9075ca23e522204c8cdb4d9175f925acde78b51706c5801e1780d14b78b  ./krajowe/shared/ZAZALENIE-ADRESAT-GATE.md
+ddab89d67adae5b9cafd10f648610eff0ca11572a60f5b1716392a825c61af0a  ./krajowe/shared/ZAZALENIE-ADRESAT-GATE.md
 7a4dc320444f769a75920a8c1b2c5699dfcf7322eb80f935425fa2f651f81628  ./krajowe/shared/ZMIANY-OD-AKTUALIZACJI.md
 af16e0bcaa11994934ca676135e1ee3590748b9c41d2695b196dbc974c2658ac  ./krajowe/shared/definicje/DEF-ADMINISTRACYJNE.md
 1980d1819ab92f7b0d706b5abc1a2b87213f56b7ad407f0647bf53698f97c1a7  ./krajowe/shared/definicje/DEF-BUDOWLANE-DROGOWE.md
@@ -194,5 +194,5 @@ fd4f72fb54f4b3d6570485da18b042031a768e1253951062c4c92da6768da3a7  ./mcp-servers/
 fef217b023ac5a1dc69aa8ef2a92aae46fd18748c9c3c313ce14a80d1c8a8992  ./mcp-servers/wspolne/test_wybor.mjs
 169e6c16447a1a26ba05987ce900b9fe196663ad608188b37ec22615d74de020  ./mcp-servers/wspolne/wybor-tekstu.mjs
 7e3d6c1b6276af819972fc937925e31858f9cc928adbdc891b23dfa3ea622061  ./mcp-servers/zbuduj_pakiet.py
-a8d78497797034ae54c9d1a9cfebdd35609854615c8ca08e0ac0f8fa80f3050b  ./references/CHANGELOG.md
+580aeef5f0397dd71b10b3d4bb4441967da2025421a46572918e757250be7de3  ./references/CHANGELOG.md
 68b8052c1361e3a07733ee1fd2ad97e9169620b287e603c50b217ba4ffb57c48  ./references/HISTORIA-ZMIAN-PLIKOW.md

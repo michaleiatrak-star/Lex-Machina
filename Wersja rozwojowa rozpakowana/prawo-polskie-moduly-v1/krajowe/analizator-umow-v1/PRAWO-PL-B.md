@@ -6,7 +6,7 @@ JUR grupy umów w `prawo-polskie-v2/JURYSDYKCJA.md` wskazują ten plik i nazwę 
 ## mod-shared-lifecycle.md — terminy, przedawnienie, kara umowna, odstąpienie i waloryzacja (KC)
 
 *Moduł `JUR:umowy-lifecycle-kc` — wydzielone 2026-12-16 z `analizator-umow-v1/references/mod-shared-lifecycle.md` (metoda zostaje w narzędziu).
-Stan ELI 2026-12-16: KC t.j. Dz.U. 2026 poz. 795 (brak aktów zmieniających po t.j.; brzmienie art. 111–115, 119, 121, 123, 358¹,
+Stan ELI 2026-12-16: KC t.j. Dz.U. 2026 poz. 795 (przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 860 § 3–4 (dodane)) (brak aktów zmieniających po t.j.; brzmienie art. 111–115, 119, 121, 123, 358¹,
 484, 491–493, 761¹, 764²–764³ odczytane z t.j.).*
 
 ### LC.1 Obliczanie terminów (rozpiska terminów)

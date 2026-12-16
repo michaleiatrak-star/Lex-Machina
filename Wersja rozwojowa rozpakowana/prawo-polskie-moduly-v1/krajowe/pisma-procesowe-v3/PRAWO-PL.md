@@ -4,7 +4,7 @@
 
 ## modules/MOD-ADMIN.md — mapa pism administracyjnych (KPA, PPSA): podstawy, terminy, adresat
 
-*Moduł `JUR:pisma-admin-mapa-pism` — wydzielone 2026-12-16 z `pisma-procesowe-v3/modules/MOD-ADMIN.md` (metoda zostaje w narzędziu). Stan ELI 2026-12-16: KPA t.j. Dz.U. 2025 poz. 1691 (brak zmian po t.j.); PPSA t.j. Dz.U. 2026 poz. 143 (zm. po t.j.: 2026/846 — art. 53 § 1 dodaje odesłanie do art. 3 § 2 pkt 4b, od 2026-06-26; termin 30 dni bez zmian; nie obejmuje art. 52, 53 § 2b, 54).*
+*Moduł `JUR:pisma-admin-mapa-pism` — wydzielone 2026-12-16 z `pisma-procesowe-v3/modules/MOD-ADMIN.md` (metoda zostaje w narzędziu). Stan ELI 2026-12-16: KPA t.j. Dz.U. 2025 poz. 1691 (brak zmian po t.j.); PPSA t.j. Dz.U. 2026 poz. 143 (przyszłe ujęte w t.j.: 2023/1860 [OD 2029-10-01: 2023/1860] — art. 66) (zm. po t.j.: 2026/846 — art. 53 § 1 dodaje odesłanie do art. 3 § 2 pkt 4b, od 2026-06-26; termin 30 dni bez zmian; nie obejmuje art. 52, 53 § 2b, 54).*
 
 | Pismo | Podstawa/tryb | Termin kontrolny | Cel |
 |---|---|---|---|

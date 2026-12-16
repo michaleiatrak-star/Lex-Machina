@@ -1,5 +1,6 @@
 # CHANGELOG — analiza-sadowa-v6
 
+- 6.21 (2026-12-16): Migracja PL (E4): normy z narzędzi wykonawczych do prawo-polskie-moduly-v1 (klucze JUR), korekty merytoryczne wg t.j. ELI 2026-12-16
 - 6.20 (2026-11-06): migracja prawa polskiego E3: moduły prawa krajowego tego skilla i shared przeniesione do prawo-polskie-v2/krajowe/; odwołania jako klucze `JUR:` (manifest jurysdykcji prawo-polskie-v2/JURYSDYKCJA.md)
 - 6.19 (2026-11-06, porównanie aplikacja/czat — wezwanie do zapłaty kar umownych): lista PP-1…PP-8 dla każdego pisma strony przeciwnej (fakty, konstrukcja instytucji, rachunek sankcji, weryfikacja przepisów powołanych przez przeciwnika, właściwość i tryb, nadawca w KRS, CAL-GATE podstawy umownej, orzecznictwo SN i sądów powszechnych bez zatrzymania na captcha); wynik w tabeli „Zarzuty wobec pisma”.
 - 6.18 (2026-11-03): KROK 0 SD-GATE-0: wzmianka o dokumencie bez pliku -> SD-GATE-0-INFO i REJESTR BRAK-DOK (shared/CP-GATE.md §3B), bez STOP; lokalna kopia bramki przeslaniala modul wspolny.

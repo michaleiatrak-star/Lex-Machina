@@ -6,7 +6,7 @@ w odesłaniu. Brzmienie przepisów cytuj z ELI, nie z modułu.*
 
 ## KROK-F.md — walidacja pisma: przykład wyniku F.2 i właściwość rzeczowa F.4
 
-*Moduł `JUR:przewodnik-walidacja-pisma` — wydzielone 2026-12-16 z `przewodnik-prawny-v2/references/KROK-F.md` (metoda zostaje w narzędziu). Stan ELI 2026-12-16: KPC t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473, 830, 1003, 1046, 1296, 1608 — Dz.U. 2026 poz. 1296 dodaje art. 17 pkt 4⁶ od 6.11.2026, pozostałe nie obejmują art. 16, 17, 480², 500–505); KC t.j. Dz.U. 2026 poz. 795 (brak zmian po t.j.); KP t.j. Dz.U. 2026 poz. 1245 (brak zmian po t.j.).*
+*Moduł `JUR:przewodnik-walidacja-pisma` — wydzielone 2026-12-16 z `przewodnik-prawny-v2/references/KROK-F.md` (metoda zostaje w narzędziu). Stan ELI 2026-12-16: KPC t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473, 830, 1003, 1046, 1296, 2026/1608 [OD 2027-01-03: 2026/1608] — Dz.U. 2026 poz. 1296 dodaje art. 17 pkt 4⁶ od 6.11.2026, pozostałe nie obejmują art. 16, 17, 480², 500–505); KC t.j. Dz.U. 2026 poz. 795 (przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 860 § 3–4 (dodane)) (brak zmian po t.j.); KP t.j. Dz.U. 2026 poz. 1245 (brak zmian po t.j.).*
 
 ### F.2 — przykład wyniku dla laika (przepisy zweryfikowane w t.j.)
 

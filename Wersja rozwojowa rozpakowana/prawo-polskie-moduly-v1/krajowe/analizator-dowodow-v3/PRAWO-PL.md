@@ -8,8 +8,8 @@ Czytaj tylko sekcję modułu narzędzia, który wykonujesz. Metoda (karty, listy
 ## modules/MD1-klasyfikacja.md — moc dowodowa dokumentów i ciężar dowodu
 
 *Moduł `JUR:dowody-md1-moc-dokumentow` — wydzielone 2026-12-16 z `analizator-dowodow-v3/modules/MD1-klasyfikacja.md` (metoda zostaje w narzędziu).
-Stan ELI 2026-12-16: KPC t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473, 830, 1003, 1046, 1296, 1608 [OD 2027-01-03] — nie obejmują art. 129);
-KK t.j. Dz.U. 2026 poz. 1342 (zm. po t.j.: 2026/1466 — nie obejmuje art. 233); KC t.j. Dz.U. 2026 poz. 795 (brak zmian po t.j.).*
+Stan ELI 2026-12-16: KPC t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473, 830, 1003, 1046, 1296, 2026/1608 [OD 2027-01-03: 2026/1608] — nie obejmują art. 129);
+KK t.j. Dz.U. 2026 poz. 1342 (zm. po t.j.: 2026/1466 — nie obejmuje art. 233); KC t.j. Dz.U. 2026 poz. 795 (przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 860 § 3–4 (dodane)) (brak zmian po t.j.).*
 
 ### Odpis poświadczony (reguła korekty poziomu „kopia + poświadczenie”)
 
@@ -35,7 +35,7 @@ KK t.j. Dz.U. 2026 poz. 1342 (zm. po t.j.: 2026/1466 — nie obejmuje art. 233);
 ## modules/MD3a-walidacja-formalna.md — forma dokumentu w postępowaniu cywilnym
 
 *Moduł `JUR:dowody-md3a-forma-dokumentu` — wydzielone 2026-12-16 z `analizator-dowodow-v3/modules/MD3a-walidacja-formalna.md` (metoda zostaje w narzędziu).
-Stan ELI 2026-12-16: KPC t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473, 830, 1003, 1046, 1296, 1608 [OD 2027-01-03] — nie obejmują art. 129, 256, 257).*
+Stan ELI 2026-12-16: KPC t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473, 830, 1003, 1046, 1296, 2026/1608 [OD 2027-01-03: 2026/1608] — nie obejmują art. 129, 256, 257).*
 
 - Oryginał a kopia niepoświadczona: art. 129 § 1 KPC — strona powołująca się w piśmie na dokument obowiązana jest na
   żądanie przeciwnika złożyć oryginał w sądzie jeszcze przed rozprawą; odpis poświadczony — art. 129 § 2–4 KPC
@@ -46,7 +46,7 @@ Stan ELI 2026-12-16: KPC t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473, 830, 1
 ## modules/MP5-atak.md — podstawy wektorów AD i instrumentów procesowych
 
 *Moduł `JUR:dowody-mp5-instrumenty-ataku` — wydzielone 2026-12-16 z `analizator-dowodow-v3/modules/MP5-atak.md` (metoda zostaje w narzędziu).
-Stan ELI 2026-12-16: KPC t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473, 830, 1003, 1046, 1296, 1608 [OD 2027-01-03] — nie obejmują
+Stan ELI 2026-12-16: KPC t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473, 830, 1003, 1046, 1296, 2026/1608 [OD 2027-01-03: 2026/1608] — nie obejmują
 art. 129, 205¹², 227, 235¹, 235², 278, 458⁵); KPK t.j. Dz.U. 2026 poz. 490 (zm. po t.j.: 2026/638, 760, 882, 901, 1600 [OD 2026-12-18],
 1657 [OD 2027-03-01] — nie obejmują art. 170).*
 

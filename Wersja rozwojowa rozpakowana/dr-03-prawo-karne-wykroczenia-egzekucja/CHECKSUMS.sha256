@@ -2,7 +2,7 @@
 154ac49007cc45c7a43b94637cbd5d86daaf400e145effabb9b49aa08a37ea11  ./MAPA-AKTOW.md
 87997b6a2385ed2002d50f985ffdb901e4da816ad1bd9efdbd91586ff4e0859b  ./MAPA-POKRYCIA.md
 7114bc8b687168e76fb874a553183db97691e69a7864d60a31f348a6e408dc3f  ./PORTABILITY-MANIFEST.md
-cb4f8428429783fda751f0c08c8492d0cbec4872e1a99f07e84f8f423d83d72d  ./SKILL.md
+921a86c32a5183aafd4120cf1b4fae230251f1c885c3141b59a719ec3c1720d7  ./SKILL.md
 d015e63761fe4291d6a7faa309515a05d52d9d0e65242b36d2693f056fef03b1  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
 205a48f9b3a15b7392aa6d29cdccfca881f902c749cd2a4f9a720d1e0af6fe9b  ./modules/kwalifikator-karnomaterialny/part-01-ogolny-mienie-rozboj.md
@@ -85,5 +85,5 @@ d2c164bada1da129da53d11263faddae96ffc3ff35ffe3d8cc82efcf822495ce  ./modules/mod-
 b8b52d84bc15d79b2e125c38660b6808ad5aa9aee5f0a3d59bb47b6e7bce82a2  ./modules/mod-ustawa-narkomania.md
 47c088ae3c84f734201e86bf6deeaebfe1a45fbf049120d801aafe2e8bf657cf  ./modules/mod-ustawa-odpowiedzialnosc-podmiotow-zbiorowych.md
 681055faf6b563688ed7ef4d8b98bf6104f75f594090fa00e588aa4cc5b54545  ./modules/mod-ustawa-oplaty-w-sprawach-karnych.md
-2b983014ba9cc6517f1bee1c0074f581bfbd994a6ec436facb453bf214fddd20  ./references/CHANGELOG.md
+76478b0bfbb3cec79445008f0ffee0abee5498ef4740e9b0c0158e146812b766  ./references/CHANGELOG.md
 c537bcd52ab8b224148b204932e65753214dbef21468654ff293799339ba752d  ./references/HISTORIA-ZMIAN-PLIKOW.md

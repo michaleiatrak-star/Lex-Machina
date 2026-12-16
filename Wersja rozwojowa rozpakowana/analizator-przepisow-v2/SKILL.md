@@ -1,6 +1,6 @@
 ---
 name: analizator-przepisow-v2
-version: "2.15"
+version: "2.16"
 type: executive-analiza
 status: production
 compatibility: "live_web_lookup, file_read, optional_interactive_ui"
