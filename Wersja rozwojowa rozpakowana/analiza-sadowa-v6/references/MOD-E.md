@@ -6,8 +6,10 @@
 
 | Typ konta | Status prawny |
 |-----------|--------------|
-| `@spółka.pl` (domena pracodawcy) | Pracodawca co do zasady uprawniony do dostępu |
+| `@spółka.pl` (domena pracodawcy) | Poczta służbowa — dostęp pracodawcy w granicach monitoringu poczty (cel, tajemnica korespondencji) |
 | `@gmail.com`, `@wp.pl` (domena zewnętrzna) | Konto należy do dostawcy usługi — zmiana hasła może naruszać art. 49 Konstytucji RP, art. 267 KK |
+
+Podstawy (art. 49 Konstytucji RP, art. 267 KK, art. 22³ KP) → `view JUR:analiza-sadowa-tajemnica-komunikowania` (sekcja „MOD-C.md, MOD-E.md — nagrania i konto e-mail: tajemnica komunikowania się”).
 
 Nawet jeśli zewnętrzne konto ma w adresie nazwę firmy (np. `konto@zewnetrzna-poczta.example`) — jest to konto zewnętrzne, nie firmowe.
 

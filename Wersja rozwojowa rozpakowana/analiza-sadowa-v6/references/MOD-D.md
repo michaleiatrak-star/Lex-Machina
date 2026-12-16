@@ -9,14 +9,16 @@ Jedna kwota pieniężna nie może mieć jednocześnie dwóch wzajemnie wykluczaj
 ## Przykład wykluczenia
 
 ```
-KWALIFIKACJA A: nienależne pobranie / przywłaszczenie (art. 278/286 KK)
+KWALIFIKACJA A: nienależne pobranie / przywłaszczenie (kradzież / przywłaszczenie / oszustwo — KK)
 → środki należą do pokrzywdzonego, sprawca nie ma tytułu prawnego
 
-KWALIFIKACJA B: zaliczka pracownicza podlegająca potrąceniu (art. 91 KP)
+KWALIFIKACJA B: zaliczka pracownicza podlegająca potrąceniu (KP)
 → środki należą do pracodawcy, pracownik ma obowiązek zwrotu z wynagrodzenia
 
 Te kwalifikacje się WYKLUCZAJĄ.
 ```
+
+Przepisy obu kwalifikacji → `view JUR:analiza-sadowa-podwojna-kwalifikacja` (sekcja „MOD-D.md — przywłaszczenie a zaliczka pracownicza; potrącenia z wynagrodzenia”).
 
 ## Konsekwencja procesowa
 
@@ -26,4 +28,4 @@ Wykrycie podwójnej kwalifikacji dowodzi instrumentalnego traktowania przepisów
 
 ## Weryfikacja przy potrąceniu
 
-Sprawdź: czy po potrąceniu kwoty pracownik otrzymał co najmniej minimalne wynagrodzenie netto (art. 87 KP — kwoty wolne od potrąceń).
+Sprawdź: czy po potrąceniu kwoty pracownikowi pozostała kwota wolna od potrąceń i czy zachowano granice potrąceń → `view JUR:analiza-sadowa-podwojna-kwalifikacja` (sekcja „MOD-D.md — przywłaszczenie a zaliczka pracownicza; potrącenia z wynagrodzenia”).

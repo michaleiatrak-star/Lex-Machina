@@ -57,6 +57,7 @@ WERYFIKACJA W3: [ ] cytat w pełnym akapicie [ ] brak odwołania [ ] nie ostroż
 ## MODUŁ B — Groźba bezprawna / presja ekonomiczna
 **Uruchom:** Porozumienie zawarte pod presją, art. 87 KC | Etap: Przejście II
 **Nie każda presja jest groźbą bezprawną.**
+→ `view JUR:analiza-sadowa-grozba-bezprawna` (sekcja „MOD-B.md — groźba bezprawna i presja przy zawarciu porozumienia”): art. 87–88 KC (przesłanki, forma i roczny termin uchylenia się), art. 8 KP.
 
 Drzewo decyzyjne:
 ```
@@ -99,7 +100,8 @@ Checklist oceny nagrania (Weryfikacja Pierwsza W1 dla nagrań):
 [ ] Czy nagrano całość spotkania czy tylko fragment?
 [ ] Czy rozmowa prowadzona naturalnie czy kierowana przez nagrywającego?
 [ ] Czy nagrana strona wiedziała o nagraniu?
-    NIE → ryzyko art. 267 KK (bezprawne uzyskanie informacji)
+    NIE → zbadaj ryzyko art. 267 KK (znamiona, w tym brak uprawnienia do informacji):
+          → `view JUR:analiza-sadowa-tajemnica-komunikowania` (sekcja „MOD-C.md, MOD-E.md — nagrania i konto e-mail: tajemnica komunikowania się”)
 [ ] Czy nagranie zawiera pauzy, cięcia, anomalie brzmieniowe?
 [ ] Czy długość nagrania odpowiada deklarowanemu czasowi spotkania?
 [ ] Czy wnioskować o biegłego z zakresu fonoskopii?
@@ -122,14 +124,15 @@ Zasada podstawowa: jedna kwota nie może mieć jednocześnie dwóch wykluczając
 
 Przykład wykluczenia:
 ```
-KWALIFIKACJA A: nienależne pobranie / przywłaszczenie (art. 278/286 KK)
+KWALIFIKACJA A: nienależne pobranie / przywłaszczenie (kradzież / przywłaszczenie / oszustwo — KK)
 → środki należą do pokrzywdzonego, sprawca nie ma tytułu prawnego
 
-KWALIFIKACJA B: zaliczka pracownicza podlegająca potrąceniu (art. 91 KP)
+KWALIFIKACJA B: zaliczka pracownicza podlegająca potrąceniu (KP)
 → środki należą do pracodawcy, pracownik ma obowiązek zwrotu z wynagrodzenia
 
 Te kwalifikacje się WYKLUCZAJĄ.
 ```
+Przepisy obu kwalifikacji → `view JUR:analiza-sadowa-podwojna-kwalifikacja` (sekcja „MOD-D.md — przywłaszczenie a zaliczka pracownicza; potrącenia z wynagrodzenia”).
 
 Konsekwencja procesowa:
 Jeśli strona wystawiła pokwitowanie zaliczki i żądała potrącenia z wynagrodzenia —
@@ -138,8 +141,8 @@ Wykrycie podwójnej kwalifikacji dowodzi instrumentalnego traktowania przepisów
 i podważa wiarygodność całej narracji (V10-5).
 
 Weryfikacja przy potrąceniu:
-Sprawdź: czy po potrąceniu kwoty pracownik otrzymał co najmniej minimalne wynagrodzenie netto
-(art. 87 KP — kwoty wolne od potrąceń).
+Sprawdź: czy po potrąceniu kwoty pracownikowi pozostała kwota wolna od potrąceń i czy zachowano granice potrąceń
+→ `view JUR:analiza-sadowa-podwojna-kwalifikacja` (sekcja „MOD-D.md — przywłaszczenie a zaliczka pracownicza; potrącenia z wynagrodzenia”).
 
 ---
 
@@ -150,8 +153,10 @@ Kluczowe pytanie: domena pracodawcy czy zewnętrzna?
 
 | Typ konta | Status prawny |
 |-----------|--------------|
-| @spółka.pl (domena pracodawcy) | Pracodawca co do zasady uprawniony do dostępu |
+| @spółka.pl (domena pracodawcy) | Poczta służbowa — dostęp pracodawcy w granicach monitoringu poczty (cel, tajemnica korespondencji) |
 | @gmail.com, @wp.pl (domena zewnętrzna) | Konto należy do dostawcy — zmiana hasła może naruszać art. 49 Konstytucji RP, art. 267 KK |
+
+Podstawy (art. 49 Konstytucji RP, art. 267 KK, art. 22³ KP) → `view JUR:analiza-sadowa-tajemnica-komunikowania` (sekcja „MOD-C.md, MOD-E.md — nagrania i konto e-mail: tajemnica komunikowania się”).
 
 Nawet jeśli zewnętrzne konto ma w adresie nazwę firmy (np. konto@zewnetrzna-poczta.example)
 — jest to konto zewnętrzne, nie firmowe.

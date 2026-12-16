@@ -13,7 +13,8 @@
 □ Czy nagrano całość spotkania czy fragment?
 □ Czy rozmowa była prowadzona naturalnie czy kierowana przez nagrywającego?
 □ Czy nagrana strona wiedziała o nagraniu?
-  NIE → ryzyko art. 267 KK (bezprawne uzyskanie informacji)
+  NIE → zbadaj ryzyko art. 267 KK (znamiona, w tym brak uprawnienia do informacji):
+        → `view JUR:analiza-sadowa-tajemnica-komunikowania` (sekcja „MOD-C.md, MOD-E.md — nagrania i konto e-mail: tajemnica komunikowania się”)
 □ Czy nagranie zawiera pauzy, cięcia, anomalie brzmieniowe?
 □ Czy wnioskować o biegłego z zakresu fonoskopii?
 ```

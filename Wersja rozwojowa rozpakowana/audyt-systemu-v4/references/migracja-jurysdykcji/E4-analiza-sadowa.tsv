@@ -1,0 +1,5 @@
+# Wiersze wydzielone z analiza-sadowa-v6/references (MOD-B, MOD-D, moduly-spec) (2026-12-16) do kluczy analiza-sadowa-* (plik prawo-polskie-moduly-v1/krajowe/analiza-sadowa-v6/PRAWO-PL.md).
+# klucz	przepis (regex)	termin (regex, dowolna z form)	opis
+JUR:analiza-sadowa-grozba-bezprawna	art\.\s*88\s*§\s*2	z\ upływem\ roku	KC termin uchylenia się od skutków oświadczenia pod wpływem groźby
+JUR:analiza-sadowa-podwojna-kwalifikacja	art\.\s*87\s*§\s*3\s*pkt\s*2	połowy\ wynagrodzenia	KP granica potrącenia zaliczek
+JUR:analiza-sadowa-podwojna-kwalifikacja	art\.\s*87¹\s*§\s*1\s*pkt\s*2	75%	KP kwota wolna przy potrącaniu zaliczek (korekta: źródło wskazywało pełne minimalne wynagrodzenie netto)

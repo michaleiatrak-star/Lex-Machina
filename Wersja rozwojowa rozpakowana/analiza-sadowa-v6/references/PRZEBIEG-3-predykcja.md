@@ -87,7 +87,7 @@ KONKLUZJA in dubio:
 ```
 
 > Dla spraw cywilnych i pracowniczych: zamiast in dubio stosuj ciężar dowodu
-> (art. 6 KC, art. 232 KPC) — kto nie udowodnił → ponosi skutki.
+> (art. 6 KC, art. 232 KPC) → `view JUR:analiza-sadowa-ciezar-dowodu` (sekcja „PRZEBIEG-3-predykcja.md — in dubio pro reo i ciężar dowodu”).
 
 ---
 

@@ -4,6 +4,10 @@
 
 **Uruchom:** gdy porozumienie zostało zawarte pod presją wypowiedzenia lub innej groźby ekonomiczno-prawnej.
 
+## Podstawa prawna
+
+→ `view JUR:analiza-sadowa-grozba-bezprawna` (sekcja „MOD-B.md — groźba bezprawna i presja przy zawarciu porozumienia”): art. 87–88 KC (przesłanki, forma i roczny termin uchylenia się), art. 8 KP.
+
 ## Drzewo decyzyjne
 
 ```
