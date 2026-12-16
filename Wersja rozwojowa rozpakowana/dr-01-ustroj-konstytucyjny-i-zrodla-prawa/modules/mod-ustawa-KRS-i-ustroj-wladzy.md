@@ -2,7 +2,7 @@
 
 **Status:** moduł klasy kancelaryjnej — poziom DR-03
 **Akt:** UKRS (ustawa o Krajowej Radzie Sądownictwa) — t.j. Dz.U. 2024 poz. 1186 (po t.j. bez zmian w ELI na 2026-11-14).
-**Akt:** URM (ustawa o Radzie Ministrów) — t.j. Dz.U. 2025 poz. 780 (zm. 2026/160 od 2026-02-27 — art. 8–8b, 9a–9b, 10c, 14b–14ca, 26, 35, 39).
+**Akt:** URM (ustawa o Radzie Ministrów) — t.j. Dz.U. 2025 poz. 780 (zm. 2026/160 od 2026-02-27 — art. 8a, 8b (dodane), 9b (dodany), 10c (uchylony), 14b, 14ca–14ce (dodane), 26, 35, 39).
 **Akt:** UMPS (ustawa o wykonywaniu mandatu posła i senatora) — t.j. Dz.U. 2026 poz. 1282.
 **Akt:** Konstytucja RP — Dz.U. 1997 nr 78 poz. 483 (art. 144–162, 173–187).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1; poprawki: art. 157 ust. 1 = odpowiedzialność solidarna, ust. 2 = indywidualna (były zamienione); art. 158–159 — większość ustawowej liczby posłów, wnioski 46 i 69 posłów, 7 dni; art. 160 — zwykła większość przy kworum, nie bezwzględna; t.j. ustawy o mandacie 2026/1282 zamiast 2018/1799).

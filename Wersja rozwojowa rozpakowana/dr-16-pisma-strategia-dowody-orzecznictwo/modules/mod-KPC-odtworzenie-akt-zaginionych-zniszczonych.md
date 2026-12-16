@@ -1,7 +1,7 @@
 # mod-KPC-odtworzenie-akt-zaginionych-zniszczonych
 
 **Wersja:** 1.0 | **Dodano:** 2026-07-18
-**Akt:** KPC — t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473 od 2026-07-08 — art. 63¹, 63², 398², 460, 461, 465, 476, 477¹c, 477¹d, 477⁷b–477⁷j, 755⁶; 2026/830 od 2026-07-08 — art. 4¹; 2026/1003 od 2026-10-28 — art. 479⁸⁸ᵃ–479⁸⁸ʲ (dodane); 2026/1046 od 2026-11-05 — art. 47, 461, 477⁶ᵃ (dodany); 2026/1296 od 2026-11-06 — art. 17; 2026/1608 [OD 2027-01-03: 2026/1608] — art. 477¹⁴); żadna z tych zmian nie dotyczy art. 716–729 — ELI 2026-12-16.
+**Akt:** KPC — t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473 od 2026-07-08 — art. 63¹, 63², 398², 460, 461, 465, 476, 477¹ᶜ–477¹ᵈ, 477⁷ᵇ–477⁷ʲ, 755⁶; 2026/830 od 2026-07-08 — art. 4¹; 2026/1003 od 2026-10-28 — art. 479⁸⁸ᵃ–479⁸⁸ʲ (dodane); 2026/1046 od 2026-11-05 — art. 47, 461, 477⁶ᵃ (dodany); 2026/1296 od 2026-11-06 — art. 17; 2026/1608 [OD 2027-01-03: 2026/1608] — art. 477¹⁴); żadna z tych zmian nie dotyczy art. 716–729 — ELI 2026-12-16.
 **Stan prawny na dzień:** 2026-07-18 (data dodania modułu; 2026-12-16 sprawdzono w ELI tylko t.j. KPC, nowelizacje po t.j. i istnienie art. 716–729 w t.j.; zmiany późniejsze sprawdź w ELI).
 **Rola w systemie:** odpowiedź na pytanie użytkownika o "odtwarzanie
 dokumentów" — dotąd całkowita luka mimo istnienia odrębnej Księgi KPC

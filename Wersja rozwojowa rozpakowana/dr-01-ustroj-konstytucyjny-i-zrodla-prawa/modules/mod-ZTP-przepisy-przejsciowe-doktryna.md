@@ -1,7 +1,7 @@
 # MOD-ZTP — Zasady Techniki Prawodawczej: Przepisy Przejściowe (warstwa doktrynalna)
 
 **Akt:** ZTP (rozporządzenie w sprawie „Zasad techniki prawodawczej”) — t.j. Dz.U. 2026 poz. 300 (obejmuje 2026/100; § 29a–29c przepisy epizodyczne, § 30–35 przejściowe i dostosowujące).
-**Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j.: 2026/1466 od 2026-11-21 — art. 42 § 1b, 1c, 2; art. 84 § 2; nie dotyczy art. 4).
+**Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j.: 2026/1466 od 2026-11-21 — art. 42 § 1b, 1c, 2, art. 84 § 2; nie dotyczy art. 4).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (nowelizacje po t.j., W-2/W-4/W-6; pełny W-1: 2026-11-14).
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 **Wersja:** 1.0 | **Dodano:** 2026-07-17

@@ -4,7 +4,7 @@
 **Akt:** USW (ustawa o samorządzie województwa) — t.j. Dz.U. 2026 poz. 720.
 **Akt:** UWoj (ustawa o wojewodzie i administracji rządowej w województwie) — t.j. Dz.U. 2025 poz. 428.
 **Akt:** UDJST (ustawa o dochodach jednostek samorządu terytorialnego z 1.10.2024) — t.j. Dz.U. 2026 poz. 1252.
-**Akt:** UZZW (ustawa o zbiorowym zaopatrzeniu w wodę i zbiorowym odprowadzaniu ścieków) — t.j. Dz.U. 2024 poz. 757 (zm. po t.j.: 2026/605 od 2026-05-21 — art. 1, 1a, 1b, 2, 2a, 2b, 4a, 4b, 4c, 4d, 4e, 4f, 4g, 4i, 4j, 4k, 4m, 4p, 5, 7).
+**Akt:** UZZW (ustawa o zbiorowym zaopatrzeniu w wodę i zbiorowym odprowadzaniu ścieków) — t.j. Dz.U. 2024 poz. 757 (zm. po t.j.: 2026/605 od 2026-05-21 — art. 1, 1a, 1b (dodane), 2, 2a, 2b (dodane), 4a–4r (dodane, rozdz. 1a), 5, 8, 12, 12a–12c (uchylone), 13, 13a–13g (dodane), 19a, 21, 24b, 27a, 29).
 **Akt:** UZM (ustawa o związku metropolitalnym w województwie śląskim) — t.j. Dz.U. 2025 poz. 186.
 **Akt:** UOAN (ustawa o ogłaszaniu aktów normatywnych) — t.j. Dz.U. 2019 poz. 1461.
 **Akt:** UDIP (ustawa o dostępie do informacji publicznej) — t.j. Dz.U. 2022 poz. 902 (zm. po t.j.: 2025/1844 od 2026-07-01 — art. 10).
