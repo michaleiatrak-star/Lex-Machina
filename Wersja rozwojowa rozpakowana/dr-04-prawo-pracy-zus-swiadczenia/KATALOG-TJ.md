@@ -54,7 +54,6 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | O zrekompensowaniu okresowego niepodwyższania płac w sferze budżetowej oraz utraty niektórych wzrostów lub dodatków do emerytur i rent | Dz.U. 2000 poz. 294 t.j.; zm. po t.j.: 2008/1056 od 2008-10-08 | — | tytuł (heurystyka) |
 | O związkach zawodowych rolników indywidualnych | Dz.U. 2024 poz. 908 t.j. | — | tytuł (heurystyka) |
 | O zwrocie majątku utraconego przez związki zawodowe i organizacje społeczne w wyniku wprowadzenia stanu wojennego | Dz.U. 1996 poz. 661 t.j.; zm. po t.j.: 1997/518 od 1997-08-08, 1998/1113 od 1998-12-30, 2002/1271 od 2004-01-01, 2009/1316 od 2009-10-21 | — | tytuł (heurystyka) |
-| O świadczeniach rodzinnych | Dz.U. 2026 poz. 1240 t.j. | — | tytuł (heurystyka) |
 | O świadczeniu pieniężnym i uprawnieniach przysługującym cywilnym niewidomym ofiarom działań wojennych | Dz.U. 2021 poz. 1820 t.j.; zm. po t.j.: 2026/26 [OD 2027-01-01: 2026/26] | — | tytuł (heurystyka) |
 | O świadczeniu pieniężnym przysługującym osobom zesłanym lub deportowanym przez władze Związku Socjalistycznych Republik Radzieckich | Dz.U. 2021 poz. 2029 t.j. | — | tytuł (heurystyka) |
 | O świadczeniu pieniężnym z tytułu pełnienia funkcji sołtysa | Dz.U. 2024 poz. 1650 t.j. | — | tytuł (heurystyka) |
@@ -166,11 +165,12 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | UOKiK — o ochronie konkurencji i konsumentów | Dz.U. 2025 poz. 1714 t.j.; zm. po t.j.: 2026/1296 od 2026-11-06 | mod-reklama-wobec-nieletnich, mod-ustawa-UOKIK-antymonopolowe, mod-ustawa-ochrona-konkurencji-konsumentow-UOKiK, mod-DMA-digital-markets-act, mod-ustawa-regulatorzy-UOKiK-URE-UKE-KNF, mod-inwestycje-transgraniczne-FDI-BIT | nagłówek modułu |
 | UPIP — o Państwowej Inspekcji Pracy | Dz.U. 2024 poz. 1712 t.j.; zm. po t.j.: 2025/321 od 2025-03-15, 2025/368 od 2025-04-09, 2025/620 od 2025-06-01, 2025/769 od 2026-01-01, 2026/160 od 2026-02-27, 2026/473 od 2026-07-08 | mod-ustawa-PIP-inspekcja-pracy | nagłówek modułu |
 | UPS — o pomocy społecznej | Dz.U. 2026 poz. 639 t.j.; zm. po t.j.: 2026/974 od 2026-08-05, 2026/986 od 2026-08-07 | mod-ustawa-pomoc-spoleczna | nagłówek modułu |
-| URehab — o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych | Dz.U. 2026 poz. 884 t.j.; zm. po t.j.: 2026/26 [OD 2027-01-01: 2026/26], 2026/1102 [OD 2029-01-01: 2026/1102] | mod-ustawa-rehabilitacja-PFRON | nagłówek modułu |
+| URehab — o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych | Dz.U. 2026 poz. 884 t.j.; zm. po t.j.: 2026/1556 od 2026-12-10, 2026/26 [OD 2027-01-01: 2026/26], 2026/1102 [OD 2029-01-01: 2026/1102] | mod-ustawa-rehabilitacja-PFRON | nagłówek modułu |
 | UUZP — o układach zbiorowych pracy i porozumieniach zbiorowych | Dz.U. 2025 poz. 1661 (akt pierwotny, bez t.j.) | mod-ustawa-zwiazki-zawodowe-spory-zbiorowe | nagłówek modułu |
 | UWyp — o ubezpieczeniu społecznym z tytułu wypadków przy pracy i chorób zawodowych | Dz.U. 2025 poz. 1644 t.j.; zm. po t.j.: 2025/1083 od 2026-01-01, 2026/26 [OD 2027-01-01: 2026/26] | mod-KP-praca-zdalna, mod-umowa-PL-Japonia-zabezpieczenie-spoleczne, mod-umowa-PL-UA-zabezpieczenie-spoleczne, mod-wypadek-przy-pracy-choroba-zawodowa | nagłówek modułu |
 | UZas — o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa | Dz.U. 2026 poz. 854 t.j.; zm. po t.j.: 2026/441 od 2026-07-01, 2026/1123 [OD 2028-01-01: 2026/1123] | mod-KP-current-state-COV, mod-KP-dzial-III-wynagrodzenie-swiadczenia-jawnosc, mod-KP-dzial-VIII-rodzicielstwo, mod-SUS-ZUS-ubezpieczenia-spoleczne, mod-dodatek-pielegnacyjny-swiadczenie-rehabilitacyjne-wyrownawcze, mod-umowa-PL-UA-zabezpieczenie-spoleczne, mod-ustawa-zasilkowa-choroba-macierzynstwo, mod-ustawa-zasilkowa-current-state-COV | nagłówek modułu |
 | UZFSS — o zakładowym funduszu świadczeń socjalnych | Dz.U. 2024 poz. 288 t.j.; zm. po t.j.: 2026/1123 [OD 2028-01-01: 2026/1123] | mod-ustawa-ZFSS | nagłówek modułu |
 | UZZ — o związkach zawodowych | Dz.U. 2026 poz. 549 t.j.; zm. po t.j.: 2026/1340 od 2026-10-30 | mod-ustawa-zwiazki-zawodowe-spory-zbiorowe | nagłówek modułu |
+| ŚwRodz — o świadczeniach rodzinnych | Dz.U. 2026 poz. 1240 t.j.; zm. po t.j.: 2026/1542 [OD 2027-12-31: 2026/1542] | mod-ustawa-swiadczenia-rodzinne | nagłówek modułu |
 
 <!-- mapy_tj:koniec -->

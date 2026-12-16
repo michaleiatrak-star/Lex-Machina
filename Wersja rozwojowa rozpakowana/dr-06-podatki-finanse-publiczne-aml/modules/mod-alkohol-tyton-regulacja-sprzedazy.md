@@ -1,10 +1,10 @@
 # mod-alkohol-tyton-regulacja-sprzedazy
 
 **Akt:** Akcyza (ustawa o podatku akcyzowym) — t.j. Dz.U. 2026 poz. 412.
-**Akt:** UWT (ustawa o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi) — t.j. Dz.U. 2023 poz. 2151 (zm. po t.j.: 2026/875 [OD 2027-01-01: 2026/875] — art. 18).
+**Akt:** UWT (ustawa o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi) — t.j. Dz.U. 2023 poz. 2151 (zm. po t.j.: 2026/875 [OD 2027-01-01: 2026/875] — art. 18; 2026/1703 [OD 2027-06-01: 2026/1703] — art. 2¹, 9², 9³, 9⁶, 9⁷, 12, 13, 13¹, 13¹ᵃ, 13¹ᵇ, 13², 13³, 14, 14¹, 15, 21, 45², 45⁴, 45⁵, 46 (art. 13 ust. 1d — po upływie 18 mies., art. 13 ust. 1c i 45⁵ pkt 2 — po upływie 24 mies. od ogłoszenia 2026-12-15, art. 9 noweli); 2026/1703 [OD 2028-01-01: 2026/1703] — art. 11¹).
 **Akt:** UTyt (ustawa o ochronie zdrowia przed następstwami używania tytoniu) — t.j. Dz.U. 2026 poz. 1214.
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14; W-2/W-4–W-6: nowelizacje po t.j. i ich przepisy przejściowe — 2026-12-16).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Wersja:** 1.2 | **Dodano:** 2026-07-19 | **Zaktualizowano:** 2026-07-20 (Część C — bimbrownictwo; sekcja monitorująca projekty zmian ustawy alkoholowej)
 **Rola w systemie:** odpowiedź na pytanie użytkownika o "alkohole,
@@ -27,6 +27,37 @@ zmian, potwierdzone przy tym audycie.
 ---
 
 ## CZĘŚĆ A — SPRZEDAŻ ALKOHOLU (ustawa z 26.10.1982 o wychowaniu w trzeźwości)
+
+> **[OD 2027-06-01: 2026/1703] NOWELIZACJA UCHWALONA I OGŁOSZONA** — ustawa z 19.11.2026
+> o zmianie ustawy o wychowaniu w trzeźwości… (Dz.U. 2026 poz. 1703, ogł. 15.12.2026; ELI
+> 2026-12-16). Wchodzi 1.06.2027 (art. 9), z wyjątkami: art. 11¹ (opłaty) — [OD 2028-01-01:
+> 2026/1703]; art. 13 ust. 1d — po upływie 18 mies., art. 13 ust. 1c i 45⁵ pkt 2 — po upływie
+> 24 mies. od ogłoszenia. Do tych dat obowiązuje dotychczasowe brzmienie t.j. Dz.U. 2023 poz. 2151.
+> Zakres (wskazanie, brzmienie czytaj w ELI):
+> - art. 13¹ ust. 1 — zakaz reklamy i promocji WSZYSTKICH napojów alkoholowych (także piwa;
+>   ust. 2 uchylony); ust. 1a–1b, art. 13¹ᵃ–13¹ᵇ — wyjątki: przekazy informacyjno-kulturalne,
+>   wydarzenia enokulinarne i związane z piwem rzemieślniczym; ust. 5a — sponsoring sportu
+>   (napoje do 18%); ust. 9 nowy; art. 13² (opłata od reklamy) uchylony; przejściowe art. 6–7
+>   (reklama piwa i reklama z dotychczasowego ust. 9 — najdłużej do 31.12.2027; wyposażenie
+>   punktów — do 31.12.2030; opłata za grudzień 2027 — na zasadach dotychczasowych);
+> - art. 13 ust. 1a–1d — opakowania do 300 ml wyłącznie szkło lub metal; zakazane cechy
+>   opakowań; oznaczenia graficzne (ust. 1c–1d — później); przejściowe art. 3 (zapasy);
+> - art. 14 ust. 1 pkt 1a — zakaz sprzedaży w podmiotach leczniczych (zezwolenia — art. 4,
+>   najdłużej 5 lat); ust. 1b — ZAKAZ sprzedaży na wynos między 22.00 a 6.00 w całym kraju
+>   (poza wolnymi obszarami celnymi i strefami zastrzeżonymi lotnisk); art. 14¹ — zakaz
+>   sprzedaży alkoholu etylowego w postaci innej niż płyn;
+> - art. 15 ust. 2–3 — przy wątpliwości co do wieku obowiązek żądania dokumentu, przy jego
+>   nieokazaniu — obowiązek odmowy;
+> - art. 9⁶ ust. 1–1a (punkty sprzedaży detalicznej), art. 9⁷ — sprzedaż na odległość
+>   (tylko posiadacze zezwoleń z art. 18 ust. 1; weryfikacja wieku węzłem krajowym,
+>   oznakowanie przesyłki, dostawa nie wcześniej niż po 24 h, tylko do rąk własnych);
+> - art. 12 ust. 4 — rada gminy może ograniczyć sprzedaż na wynos między 21.00–22.00
+>   lub 6.00–9.00; art. 11¹ ust. 2, 5 — wyższe opłaty minimalne i procentowe (od 2028 r.,
+>   art. 5 noweli); art. 9³ — 6% na Fundusz Zajęć Sportowych dla Uczniów;
+> - kary: art. 45² ust. 1 (grzywna 30 000–1 000 000 zł albo ograniczenie wolności),
+>   art. 45⁴, 45⁵; art. 46 ust. 1 — definicja napoju alkoholowego.
+> Sekcja „DO MONITOROWANIA” poniżej opisuje stan projektów z 20.07.2026 — HISTORYCZNA;
+> obowiązujące rozstrzygnięcie to Dz.U. 2026 poz. 1703.
 
 > ⚡⚡ SEKCJA "DO MONITOROWANIA" (dodana 2026-07-20) — TRWA obecnie
 > RÓWNOLEGLE KILKA odrębnych, KONKURENCYJNYCH procesów legislacyjnych
@@ -133,7 +164,12 @@ WARUNEK proceduralny: zezwolenia wydaje się po uzyskaniu POZYTYWNEJ
   niż PO UPŁYWIE 3 LAT od cofnięcia
 □ SPRZEDAŻ DETALICZNA napojów >4,5% (poza piwem) do spożycia POZA
   miejscem sprzedaży — WYŁĄCZNIE w określonych PUNKTACH SPRZEDAŻY
-  (art. 96)
+  (art. 96 = art. 9⁶ w t.j.; [OD 2027-06-01: 2026/1703] art. 9⁶ ust. 1 —
+  wszystkie napoje na wynos: sklepy branżowe, wydzielone stoiska (nowa
+  definicja art. 2¹ ust. 1 pkt 6 — placówki powyżej 200 m²), inne placówki
+  z bezpośrednią sprzedażą przez sprzedawcę; ust. 1a — wymóg sprzedaży
+  bezpośredniej nie dotyczy napojów do 4,5% i piwa; art. 9⁷ — sprzedaż
+  na odległość)
 ```
 
 ### 4. Przesłanki COFNIĘCIA zezwolenia detalicznego (art. 18 ust. 10) — kluczowe dla praktyki
@@ -176,6 +212,16 @@ Rada GMINY MOŻE, w drodze UCHWAŁY, ustalić dla terenu gminy (lub
   miejscem sprzedaży — to KOMPETENCJA LOKALNA (samorządowa), różniąca
   się między gminami — sprawdź KONKRETNĄ uchwałę danej gminy przy
   praktycznej sprawie, NIE zakładaj jednolitych godzin ogólnokrajowo
+  (art. 12 ust. 4 w brzmieniu t.j. 2023/2151 — ograniczenia dla sprzedaży
+  między 22.00 a 6.00; brzmienie do 2027-05-31, patrz niżej)
+
+[OD 2027-06-01: 2026/1703] art. 14 ust. 1b — OGÓLNOKRAJOWY zakaz sprzedaży
+  napojów alkoholowych przeznaczonych do spożycia poza miejscem sprzedaży
+  między 22.00 a 6.00 (poza wolnymi obszarami celnymi i strefami
+  zastrzeżonymi lotnisk międzynarodowych); art. 12 ust. 4 — uchwała rady
+  gminy może dodatkowo ograniczyć taką sprzedaż między 21.00–22.00 lub
+  6.00–9.00. Do 2027-05-31 — dotychczasowy art. 12 ust. 4 (uchwała gminy,
+  ograniczenia między 22.00 a 6.00), bez zakazu ogólnokrajowego.
 ```
 
 ---

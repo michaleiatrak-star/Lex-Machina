@@ -1,10 +1,10 @@
 # mod-system-kaucyjny-opakowania
 
-**Akt:** UOP (ustawa o ochronie przyrody) — t.j. Dz.U. 2026 poz. 1315.
-**Akt:** UOdp (ustawa o odpadach) — t.j. Dz.U. 2026 poz. 1328.
-**Akt:** UOpak (ustawa o gospodarce opakowaniami i odpadami opakowaniowymi) — t.j. Dz.U. 2026 poz. 619.
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Akt:** UOP (ustawa o ochronie przyrody) — t.j. Dz.U. 2026 poz. 1315 (zm. po t.j.: 2026/1556 od 2026-12-10 — art. 12; 2026/1686 [OD 2028-01-01: 2026/1686] — art. 126, tytuł rozdz. 10).
+**Akt:** UOdp (ustawa o odpadach) — t.j. Dz.U. 2026 poz. 1328 (zm. po t.j.: 2026/1605 [OD 2028-01-01: 2026/1605] — art. 49, 79).
+**Akt:** UOpak (ustawa o gospodarce opakowaniami i odpadami opakowaniowymi) — t.j. Dz.U. 2026 poz. 619 (zm. po t.j.: 2026/1605 [OD 2028-01-01: 2026/1605] — art. 7).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: terminy, progi i kwoty porównane z t.j.).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Wersja:** 1.0 | **Dodano:** 2026-07-19
 **Rola w systemie:** odpowiedź na pytanie użytkownika o "kaucję" —

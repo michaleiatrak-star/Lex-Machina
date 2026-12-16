@@ -12,8 +12,8 @@ source_policy: "RZĄD 1 only"
 
 Kodeks postępowania cywilnego — aktualny tekst jednolity
 **Dz.U. 2026 poz. 468**, stan prawny t.j. 25.03.2026.
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: zakresy i jednostki zgodne z t.j. KPC 2026/468). **Zmiany KPC po t.j. 2026/468 (ELI 2026-11-13, wszystkie w mocy):** 2026/473 — art. 63¹–63², 398² § 2 pkt 4, 460 § 1, 461 § 1¹–1², 2³–2⁴, 465 § 1², 476 § 1 pkt 12–13, 477¹ᶜ–477¹ᵈ, 477⁷ᵇ–477⁷ʲ, 755⁶ (w brzmieniu od 2026-07-08; przejściowy art. 15: sprawy z powództwa PIP wszczęte wcześniej — dotychczasowe); 2026/830 — art. 4¹ zd. 2 (w brzmieniu od 2026-07-08; art. 19: w sprawach w toku do czynności po tej dacie); 2026/1003 — dział IVfa, art. 479⁸⁸ᵃ i n. (od 2026-10-28); 2026/1046 — art. 47 § 2 pkt 1 lit. d, 461 § 1¹, 477⁶ᵃ (w brzmieniu od 2026-11-05; art. 5: sprawy w toku — dotychczasowe); 2026/1296 — art. 17 pkt 4⁶ (od 2026-11-06). Brzmienie po zmianie: tekst nowelizacji w ELI.
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (nowelizacje po t.j.; W-1: 2026-11-14; W-1: zakresy i jednostki zgodne z t.j. KPC 2026/468). **Zmiany KPC po t.j. 2026/468 (ELI 2026-12-16; w mocy, o ile nie oznaczono [OD …]):** 2026/473 — art. 63¹–63², 398² § 2 pkt 4, 460 § 1, 461 § 1¹–1², 2³–2⁴, 465 § 1², 476 § 1 pkt 12–13, 477¹ᶜ–477¹ᵈ, 477⁷ᵇ–477⁷ʲ, 755⁶ (w brzmieniu od 2026-07-08; przejściowy art. 15: sprawy z powództwa PIP wszczęte wcześniej — dotychczasowe); 2026/830 — art. 4¹ zd. 2 (w brzmieniu od 2026-07-08; art. 19: w sprawach w toku do czynności po tej dacie); 2026/1003 — dział IVfa, art. 479⁸⁸ᵃ i n. (od 2026-10-28); 2026/1046 — art. 47 § 2 pkt 1 lit. d, 461 § 1¹, 477⁶ᵃ (w brzmieniu od 2026-11-05; art. 5: sprawy w toku — dotychczasowe); 2026/1296 — art. 17 pkt 4⁶ (od 2026-11-06). **Przyszła:** 2026/1608 [OD 2027-01-03: 2026/1608] — art. 477¹⁴ § 2¹ (nowe brzmienie), § 2²–2³ (dod.) — przejściowy art. 2: sprawy, w których odwołanie wniesiono przed 2027-01-03 — § 2¹ w brzmieniu dotychczasowym, § 2²–2³ nie stosuje się. Brzmienie po zmianie: tekst nowelizacji w ELI.
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 - https://eli.gov.pl/eli/DU/2026/468/ogl
 - https://eli.gov.pl/api/acts/DU/2026/468/text.html
@@ -77,7 +77,7 @@ Odwołanie od decyzji ZUS ma szczególny tor. Ustal:
 - organ, przez który wnosi się odwołanie;
 - termin i możliwe wyjątki;
 - zakres samokontroli organu;
-- możliwe rozstrzygnięcia sądu, w tym art. 477¹⁴.
+- możliwe rozstrzygnięcia sądu, w tym art. 477¹⁴; § 2¹ (uchylenie decyzji i przekazanie sprawy organowi rentowemu) — do 2027-01-02: obowiązkowo, tylko gdy decyzja nakładająca zobowiązanie, ustalająca jego wymiar lub obniżająca świadczenie wydana z rażącym naruszeniem przepisów o postępowaniu; **[OD 2027-01-03: 2026/1608]** fakultatywnie („sąd może”), gdy decyzja inna niż rozstrzygająca o prawie do świadczenia po raz pierwszy wydana z rażącym naruszeniem tych przepisów (sąd wskazuje okoliczności do wzięcia pod uwagę); nowe § 2² (decyzja nierozstrzygająca co do istoty, a kończąca postępowanie — uchylenie i przekazanie) i § 2³ (przesłanki umorzenia przed organem — uchylenie i umorzenie); art. 2 nowelizacji: odwołanie wniesione przed 2027-01-03 — § 2¹ w brzmieniu dotychczasowym, § 2²–2³ nie stosuje się.
 
 Połącz z DR-04; nie stosuj wyłącznie ogólnej apelacyjnej logiki KPC.
 

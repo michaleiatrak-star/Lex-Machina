@@ -12,12 +12,12 @@ compatibility:
 
 # mod-AK — Prawo Energetyczne / OZE / URE
 
-**Akt:** PrBud (Prawo budowlane) — t.j. Dz.U. 2026 poz. 524 (zm. po t.j.: 2026/605 od 2026-05-21 — art. 64; 2026/646 od 2026-05-29 — art. 33; 2026/1161 od 2026-10-02 — art. 1, 2, 12, 96, 99; 2026/1347 od 2026-10-17 — art. 9, 9a).
-**Akt:** PrEn (Prawo energetyczne) — t.j. Dz.U. 2026 poz. 43 (zm. po t.j.: 2026/516 od 2026-04-30 — art. 2, 3, 4, 4j, 5, 5ad, 5ga, 5gb, 6g, 6h, 6i, 7, 16, 31d, 49, 71, 72, 306i, 777; 2026/607 od 2026-05-21 — art. 23r, 35; 2026/900 od 2026-07-21 — art. 3, 3a, 4j, 5, 7, 7b, 11, 23, 32, 33, 43, 45, 46, 47, 54, 62c; 2026/1348 od 2026-10-17 — art. 3, 4k, 7, 9g, 9j, 9ja, 11, 11t, 11y, 11zc, 11zh, 11zha, 20d, 20e, 20f, 28, 32d, 43c, 56; 2026/1347 [OD 2026-12-01: 2026/1347] — art. 3, 7, 7a, 9g, 16, 23, 56).
-**Akt:** UOZE (ustawa o odnawialnych źródłach energii) — t.j. Dz.U. 2026 poz. 68 (zm. po t.j.: 2026/516 od 2026-04-30 — art. 9, 38ac, 38ad, 69b, 69c, 70b, 81, 120; 2026/900 od 2026-07-21 — art. 47, 116, 135, 152; 2026/912 od 2026-07-31 — art. 2, 133; 2026/1347 [OD 2026-12-01: 2026/1347] — art. 2, 2a, 4, 7, 8, 8a, 9, 11, 12, 19, 23, 25, 28, 30, 31, 31a, 31b, 33, 38c, 38da).
+**Akt:** PrBud (Prawo budowlane) — t.j. Dz.U. 2026 poz. 524 (zm. po t.j.: 2026/605 od 2026-05-21 — art. 64; 2026/646 od 2026-05-29 — art. 33; 2026/1161 od 2026-10-02 — art. 1, 2, 12, 96, 99; 2026/1347 [OD 2027-10-17: 2026/1347] — art. 9a).
+**Akt:** PrEn (Prawo energetyczne) — t.j. Dz.U. 2026 poz. 43 (zm. po t.j.: 2026/516 od 2026-04-30 — art. 2, 3, 4, 4j, 5, 5ad, 5ga, 5gb, 6g, 6h, 6i, 7, 16, 31d, 49, 71, 72, 306i, 777; 2026/607 od 2026-05-21 — art. 23r, 35; 2026/900 od 2026-07-21 — art. 3, 3a, 4j, 5, 7, 7b, 11, 23, 32, 33, 43, 45, 46, 47, 54, 62c; 2026/1348 od 2026-10-17 — art. 3, 4k, 7, 9g, 9j, 9ja, 11, 11t, 11y, 11zc, 11zh, 11zha, 20d, 20e, 20f, 28, 32d, 43c, 56; 2026/1347 od 2026-12-01 — art. 3, 7, 9g, 16; 2026/1347 [OD 2027-10-17: 2026/1347] — art. 7a, 7a¹, 23, 56).
+**Akt:** UOZE (ustawa o odnawialnych źródłach energii) — t.j. Dz.U. 2026 poz. 68 (zm. po t.j.: 2026/516 od 2026-04-30 — art. 9, 38ac, 38ad, 69b, 69c, 70b, 81, 120; 2026/900 od 2026-07-21 — art. 47, 116, 135, 152; 2026/912 od 2026-07-31 — art. 2, 133; 2026/1347 od 2026-12-01 — art. 2, 2a, 9, 12, 19, 25, 28, 30, 31, 31a, 31b, 33, 38c, 38da, 38e, 38g, 38j, 38o, 39, 39a, 40, 60a, 60aa, 69a, 69b, 70b, 70e, 70j, 71, 73, 74, 75, 76, 78, 79, 83, 83k, 83m, 83o, 84, 87, 88, 92, 93, 93a, 94, 121, 124, 124a, 136, 138, 168, 169, 170 (art. 92 ust. 11¹–11³, 11a od 2026-10-17; art. 38m, art. 168 pkt 22 od 2026-10-19); 2026/1347 [OD 2027-01-17: 2026/1347] — art. 4; 2026/1347 [OD 2027-02-17: 2026/1347] — art. 83s, 83t–83zg, 86, 184q oraz art. 84, 87, 88, 92, 93, 94, 168 w zakresie aukcji biometanu).
 **Akt:** KPA (Kodeks postępowania administracyjnego) — t.j. Dz.U. 2025 poz. 1691.
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: terminy, progi i kwoty porównane z t.j.).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 ## AKTY PRAWNE — WERYFIKUJ
 
@@ -145,17 +145,17 @@ ograniczenie zmian warunków przyłączenia (art. 7 ust. 8i3) — zakres czasowy
 
 ---
 
-## ⏳ NOWELIZACJE `Dz.U. 2026 poz. 1347` (OZE) i `poz. 1348` (PE) — ogł. 16.10.2026
+## NOWELIZACJE `Dz.U. 2026 poz. 1347` (OZE) i `poz. 1348` (PE) — ogł. 16.10.2026 (1347 w zasadniczej części obowiązuje od 2026-12-01; część jednostek z datą przyszłą — znaczniki niżej)
 
-✅ [VER] RZĄD 1 2026-10-20 — 1347: metadane ELI i text.pdf (art. 1–6, 41); 1348: tylko metadane ELI.
+✅ [VER] RZĄD 1 2026-10-20 — 1347: metadane ELI i text.pdf (art. 1–6, 41); 1348: tylko metadane ELI. W-6 2026-12-16: art. 41 1347 ponownie odczytany z ELI text.pdf.
 
 | Akt | Co zmienia 1347 | Od kiedy (art. 41) |
 |---|---|---|
-| ustawa o OZE (t.j. `2026/68`) | art. 1 — m.in. biometan i aukcje biometanu, spółdzielnie energetyczne (art. 13–14 przejściowe) | 1.12.2026; pkt 48 lit. c–e: 17.10.2026; pkt 19, pkt 57 lit. e: 19.10.2026; pkt 3: 17.01.2027; aukcje biometanu: 17.02.2027 |
-| Prawo energetyczne (t.j. `2026/43`) | art. 4: art. 3 pkt 3a (paliwa gazowe obejmują biometan, biogaz, biogaz rolniczy), art. 7 (ust. 1e–1ef: odmowa przyłączenia instalacji biometanu, lokalizacja alternatywna, deklaracja zawarcia umowy; ust. 2a pkt 3–4: termin pierwszego dostarczenia biometanu do 60 mies.; ust. 8d⁵, 8d¹²: mikroinstalacja z magazynem — moc magazynu do 2,2× mocy mikroinstalacji nie wlicza się), art. 9g, art. 16 | 1.12.2026 |
-| Prawo energetyczne | art. 4 pkt 3, 4, 7, 8: art. 7a ust. 5–7, art. 7a¹, art. 23 ust. 2 pkt 18b lit. m, art. 56 (gazociągi bezpośrednie) | 17.10.2027 |
-| kogeneracja (t.j. `2025/602`) | art. 5: uchylenia w art. 2 pkt 40, art. 11 pkt 2 lit. b, art. 14 ust. 2 pkt 1 lit. c, art. 94 ust. 1 pkt 2 lit. b | 1.12.2026 |
-| Prawo budowlane | art. 3: art. 9a — art. 9 nie stosuje się do gazociągu bezpośredniego biogazu, biogazu rolniczego, biometanu | 17.10.2027 |
+| ustawa o OZE (t.j. `2026/68`) | art. 1 — m.in. biometan i aukcje biometanu, spółdzielnie energetyczne (art. 13–14 przejściowe) | w brzmieniu od 2026-12-01 (2026/1347); pkt 48 lit. c–e (art. 92 ust. 11¹–11³, 11a): od 17.10.2026; pkt 19 (art. 38m), pkt 57 lit. e (art. 168 pkt 22): od 19.10.2026; pkt 3 (art. 4): [OD 2027-01-17: 2026/1347]; aukcje biometanu (pkt 42, 43, 45, 49 lit. i, 51 lit. a i c, 57 lit. b i c, 60 oraz pkt 44, 46, 47, 48 lit. a–d, 49 lit. a i j, 51 lit. b w zakresie aukcji biometanu): [OD 2027-02-17: 2026/1347] |
+| Prawo energetyczne (t.j. `2026/43`) | art. 4: art. 3 pkt 3a (paliwa gazowe obejmują biometan, biogaz, biogaz rolniczy), art. 7 (ust. 1e–1ef: odmowa przyłączenia instalacji biometanu, lokalizacja alternatywna, deklaracja zawarcia umowy; ust. 2a pkt 3–4: termin pierwszego dostarczenia biometanu do 60 mies.; ust. 8d⁵, 8d¹²: mikroinstalacja z magazynem — moc magazynu do 2,2× mocy mikroinstalacji nie wlicza się), art. 9g, art. 16 | w brzmieniu od 2026-12-01 (2026/1347) |
+| Prawo energetyczne | art. 4 pkt 3, 4, 7, 8: art. 7a ust. 5–7, art. 7a¹, art. 23 ust. 2 pkt 18b lit. m, art. 56 (gazociągi bezpośrednie) | [OD 2027-10-17: 2026/1347] (art. 41 pkt 5: po upływie 12 mies. od ogłoszenia) |
+| kogeneracja (t.j. `2025/602`) | art. 5: uchylenia w art. 2 pkt 40, art. 11 pkt 2 lit. b, art. 14 ust. 2 pkt 1 lit. c, art. 94 ust. 1 pkt 2 lit. b | od 2026-12-01 (2026/1347) |
+| Prawo budowlane | art. 3: art. 9a — art. 9 nie stosuje się do gazociągu bezpośredniego biogazu, biogazu rolniczego, biometanu | [OD 2027-10-17: 2026/1347] (art. 41 pkt 5) |
 
 Przepisy przejściowe 1347: art. 12–40 (m.in. wnioski o przyłączenie złożone przed wejściem w życie — art. 31–34; art. 9g PE — art. 35). `1348` (ustawa z 18.09.2026 o zmianie PE; w mocy 17.10.2026, art. 1 pkt 1, 4–6, 12, pkt 15 lit. a tiret pierwsze, lit. c i d oraz art. 7–9 od 31.10.2026) ✅ [VER: ELI DU/2026/1348 text.pdf, RZĄD 1, 2026-10-20]:
 - PE: art. 3 pkt 97–100 (nowe definicje), 4k, 7 ust. 3df, 9g ust. 4 pkt 5b–5c, 9j i nowe art. 9ja–9je (dane grafikowe), 11, 11t, 11y, 11zc, nowy 11zha, 28, 32d, 43c („organom administracji miar”), 56 (kary);

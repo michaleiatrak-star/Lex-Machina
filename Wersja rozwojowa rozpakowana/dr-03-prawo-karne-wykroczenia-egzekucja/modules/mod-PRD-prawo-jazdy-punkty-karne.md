@@ -1,11 +1,11 @@
 # mod-PRD-prawo-jazdy-punkty-karne
 
-**Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. 2026/1466 [OD 2026-11-21: 2026/1466] — art. 42, 84).
-**Akt:** KPK — t.j. Dz.U. 2026 poz. 490 (zm. po t.j., w mocy: 2026/421 od 2026-04-14 i 2026/760 od 2026-06-12 — art. 21h, 74, 213, 332, 336; 2026/638 od 2026-05-28 — art. 25; 2026/882 od 2026-07-16 — art. 607k–607zb; 2026/901 od 2026-07-21 — art. 87).
+**Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j., w mocy: 2026/1466 od 2026-11-21 — art. 42 § 1b, 1c, 2, art. 84 § 2).
+**Akt:** KPK — t.j. Dz.U. 2026 poz. 490 (zm. po t.j., w mocy: 2026/421 od 2026-04-14 i 2026/760 od 2026-06-12 — art. 21h, 74, 213, 332, 336; 2026/638 od 2026-05-28 — art. 25; 2026/882 od 2026-07-16 — art. 607k–607zb; 2026/901 od 2026-07-21 — art. 87; przyszłe: 2026/1600 [OD 2026-12-18: 2026/1600] — art. 81a, 119, 132, 148a, 191, 192a, 299a, 332, 333, 589y, 607c; 2026/1657 [OD 2027-03-01: 2026/1657] — art. 16, 244, 263, 300, 338, 339, 343, 353, 489, 505, 517c, 573, 607l).
 **Akt:** KW — t.j. Dz.U. 2026 poz. 1372 (po t.j. bez zmian, ELI 2026-11-14).
 **Akt:** KPW — t.j. Dz.U. 2026 poz. 1336 (zm. 2020/2320 [OD 2029-10-01: 2020/2320] — art. 38 (doręczenia elektroniczne)).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: zagrożenia karą i terminy porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: zagrożenia karą i terminy porównane z t.j.; W-6: 2026/1466).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Status:** moduł klasy kancelaryjskiej — aktualizacja 2026-06-09 (weryfikacja online)
 **Źródła weryfikacji (WERYFIKUJ ZAWSZE W ISAP PRZED POWOŁANIEM):**
@@ -17,7 +17,7 @@
 | Ustawa o zmianie PRD (BRD I) | Dz.U. 2025 poz. 1676 | Ogł. 2.12.2025; zasadniczo od 3.03.2026 (w tym okres próbny art. 91–92 u.k.p.); część od 3.12.2025, 17.12.2025, 3.06.2026 i 3.09.2026 (art. 22) ✅ [VER: ELI DU/2025/1676 text.pdf, RZĄD 1, 2026-10-20] | Prawo jazdy od 17 lat, cofnięcie za jazdę po zatrzymaniu |
 | Ustawa o poprawie BRD (BRD II) | Dz.U. 2025 poz. 1872 | W życie 29.01.2026; PRD art. 60 ust. 5, 135, 135a i u.k.p. art. 102 od 30.03.2026 (art. 9) ✅ [VER: ELI DU/2025/1872 text.pdf, RZĄD 1, 2026-10-20] | Nielegalne wyścigi, drift, brawurowa jazda — KK i KW |
 | Rozp. MSWiA ws. ewidencji kierujących | Dz.U. 2026 poz. 724 (nowe) | W życie 03.06.2026 | **ZASTĄPIONE**: Dz.U. 2023 poz. 1897 ze zm. Dz.U. 2026 poz. 144 → nowe rozporządzenie 29.05.2026 |
-| KK (art. 178a, 180a, 115 §26) | Dz.U. 2026 poz. 1342 t.j. | t.j. obejmuje Dz.U. 2025 poz. 1872; brak zmian po t.j. | Nowe przestępstwa drogowe od 29.01.2026; szczegóły: `mod-PRD-nowe-przestepstwa-drogowe-BRD` |
+| KK (art. 178a, 180a, 115 §26) | Dz.U. 2026 poz. 1342 t.j. | t.j. obejmuje Dz.U. 2025 poz. 1872; po t.j. tych jednostek nie zmieniono (2026/1466 od 2026-11-21 zmienia art. 42 i 84 — sekcja zakazów) | Nowe przestępstwa drogowe od 29.01.2026; szczegóły: `mod-PRD-nowe-przestepstwa-drogowe-BRD` |
 | KW (art. 86c — drift, wyścigi) | Dz.U. 2026 poz. 1372 t.j. | ujmuje Dz.U. 2025 poz. 1872 | Nowe art. 86c od 29.01.2026 |
 
 ```
@@ -242,6 +242,11 @@ PODSTAWY ZATRZYMANIA — najważniejsze (weryfikuj aktualną listę w ELI (RZĄD
   □ Kierowanie w sposób z art. 60 ust. 5 PRD (celowy poślizg kół — drift; celowa utrata
     styczności koła z nawierzchnią; nie dot. osi podnoszonych N2, N3, M3) — art. 135 ust. 1
     pkt 2 lit. c PRD, od 30.03.2026 (Dz.U. 2025 poz. 1872); ⛔ sam „wyścig” nie jest tu podstawą
+  □ Przejazd kolejowy — art. 135 ust. 1 pkt 2 lit. d i e PRD (oraz art. 135a), w brzmieniu od 2026-11-21
+    (Dz.U. 2026 poz. 1466 art. 1): (d) objeżdżanie opuszczonych zapór/półzapór, wjazd przy rozpoczętym
+    opuszczaniu lub niezakończonym podnoszeniu zapór, wjazd za sygnalizator przy sygnale czerwonym,
+    czerwonym migającym lub dwóch na przemian migających czerwonych; (e) wjazd na przejazd bez miejsca
+    do kontynuowania jazdy po drugiej stronie ✅ [VER: ELI DU/2026/1466 text.pdf, RZĄD 1, 2026-12-16]
   □ Brak dokumentu (pj) — ale od 03.03.2026 mObywatel = ważne pj w PL
 
 SKUTEK: pokwitowanie → zakaz prowadzenia
@@ -260,6 +265,9 @@ PODSTAWY (art. 102 ust. 1 u.k.p. — weryfikuj w ELI (RZĄD 1)):
     pojazdem silnikowym lub motorowerem w sposób powodujący poślizg kół (drift) lub
     utratę styczności z nawierzchnią chociażby jednego koła (bez osi podnoszonych N2,
     N3, M3) → decyzja o zatrzymaniu PJ na 3 miesiące (ust. 1c)
+  → pkt 10 i 11 (od 2026-11-21, Dz.U. 2026 poz. 1466 art. 3): przejazd kolejowy — zachowania jak
+    w art. 135 ust. 1 pkt 2 lit. d i e PRD; odesłania w ust. 1b, 1c, 1e, 2b, 3 („7, 9, 10 i 11” /
+    „7, 9, 10 lub 11”) oraz w art. 103 ust. 1 pkt 5, ust. 1a i art. 104a ust. 1 pkt 2 u.k.p. rozszerzone
   → ⚠️ Przekroczenie limitu punktów — sprawdź podstawę w ELI: art. 102 ust. 1 u.k.p.
     (t.j. 2025/1226) nie wymienia punktów jako przesłanki; skutki punktów reguluje
     odrębny przepis u.k.p. — nie powołuj art. 102 bez odczytu
@@ -298,7 +306,8 @@ PRZYWRÓCENIE (art. 103 ust. 3 u.k.p.):
 
 → Wydzielone do `mod-PRD-nowe-przestepstwa-drogowe-BRD.md`:
 - sekcja 1 — Sądowy zakaz prowadzenia pojazdów (art. 42 KK / art. 29 KW),
-  dożywotni zakaz, przepadek pojazdu, skrócenie zakazu (art. 84 KK)
+  dożywotni zakaz, przepadek pojazdu, skrócenie zakazu (art. 84 KK; § 2 w brzmieniu od 2026-11-21, 2026/1466);
+  od 2026-11-21 obligatoryjny zakaz przy art. 173 (art. 42 § 1b, min. 3 lata) i art. 174 (art. 42 § 1c)
 - sekcja 2 — Nowe przestępstwa drogowe od 29.01.2026: brawurowa jazda,
   nielegalne wyścigi (art. 115 §26 KK), drift (art. 86c KW)
 - sekcja 3 — Prawo jazdy od 17 lat (BRD I, od 03.03.2026)

@@ -1,7 +1,7 @@
 402911049ba5f6ae1f1f27fa4a1f5af0fef70752cb02527ebdce251d0d4ef813  ./JURYSDYKCJA.md
 f1cdf3365cc65a0884824ee41adb40058b6541d2073a03b2d7b6978e1d62d5f9  ./PORTABILITY-MANIFEST.md
-707b292fa1371b2b1d9d997e7fe4bd138968faf040f9a7b999cf28a3d4d7303d  ./ROUTING-MAP.md
-0d7de0c013a50e36e1db8dc517927b23589bcfd2980a2722d01e63933fd93d48  ./SKILL.md
+34d3bf5120dcd2680953a67a0eb424f687e52561dedc838d1d7aa4074264b8fe  ./ROUTING-MAP.md
+16b48e7e7f693a078238ba29d7eebcd419fdf0cbc59259d6a03ff4cba52d2863  ./SKILL.md
 9534a6fc6d1ced5da09bf3de3cd8763e08a0cbe70a3b41813ce56de9f74c9015  ./agents/openai.yaml
 51a6923974188748638a424aa59b42b6afad2d910f910a1d43bb13ee10f3ce26  ./assets/icon.svg
 c07fe8367fe79ca5c5e2b5338523373f221a16a7a6f88eea95cda4bd7a825653  ./krajowe/analiza-sadowa-v6/references/koszty-terminy.md
@@ -48,7 +48,7 @@ f42147cb62b8690523c74db123efde46ef9bbc9b858031e1d0e9a98202154840  ./krajowe/shar
 1966e68e4895505292146c9b361691dc20c3c1dd3612ae4e845e50cc271f56a3  ./krajowe/shared/HIERARCHIA-ZRODEL.md
 aaaa96d66b0d54c0287fd899c482f3930167a5a0dfe4d7f863947b9e8148843a  ./krajowe/shared/INTERPRETACJE-URZEDOWE.md
 4f2d841ece03006e76dedba95fc05f166168a6085c7d5543f5ca79bc9b8611b4  ./krajowe/shared/ISAP-METRYKI-AKTOW.md
-44b74cce6453f3c2bfc39d9e03ef0505e356c005f5516abb5bb09a4bcfafa64b  ./krajowe/shared/KATALOG-TJ.md
+d7f99d246721e504675b610b82d279f1f7094ccb34762e907a5f2f935ffa3a0f  ./krajowe/shared/KATALOG-TJ.md
 df82047619819ad2c7a552f4206ee63d4d75f536b9feabdf47ffe695f9dcaaae  ./krajowe/shared/KONFLIKT-DZIEDZIN.md
 05e1907ce1474a3a785e31752b5f734bbd2a99102ec59242ffe2d711e54c4b1e  ./krajowe/shared/LEGAL-REGISTRY.md
 31af9a7506e9edd134a3d6e1697b8a07a14deae4171afe36596d079b4949d506  ./krajowe/shared/MOD-IDENTYFIKACJA-STRONY-UMOWY.md
@@ -66,7 +66,7 @@ f546ee8dcf86581087eda8e47764c34222cdeb1e4a28187640598036feb46d30  ./krajowe/shar
 94694cf9d08da4af399d850d16503ad9d097496a3956a550c0cbee858ba7c469  ./krajowe/shared/PREKLUZJA-DOWODOWA.md
 2cfd84d6a8ec88d565a6da1c785c46e382e414a91beb348aa1ef2942799aa4f0  ./krajowe/shared/PROJEKTY-W-TOKU.md
 0ae2db7321b716bbc4103a850a68bbc7844f7417273d465bfd8d764a77a35003  ./krajowe/shared/PRZESLUCHANIE-SWIADKOW-KPC.md
-117dd5f422d23f57f2018b7ae6256e4246f61e3a23fa2506c576d75366c1f388  ./krajowe/shared/REJESTR-ZMIAN-W-CZASIE.md
+cc5c23fea392c8a9c75865912f6280d3170da0db2d87ca9a9d5d442763b4183c  ./krajowe/shared/REJESTR-ZMIAN-W-CZASIE.md
 bf0b9bcb50353ef6f6904ad377a9d1117c50dcc5f6bc3f783c982da297ae87eb  ./krajowe/shared/RYZYKO-DEZAKTUALIZACJI.md
 bdac9e0666b216ad43b7dfe52beaa538d005e3261e0e65d0e8f197f7879b0bb3  ./krajowe/shared/SAMORZADY-ZAWODOWE-DOKUMENTY.md
 6c054870d323d16cede19104aec6dbbde588d37b25e63787545f88a4a7644c5e  ./krajowe/shared/STALKING-NEKANIE.md
@@ -99,7 +99,7 @@ c58f64cfcf732df541198be03205843e5b55c595c36ef6387d7b2b0394b82328  ./krajowe/shar
 cd14a8167599b5e6e5af21840cfbadc3c9b12ed59cb98959622f93ff715ed4eb  ./krajowe/shared/oplaty/04-wartosci-powtarzalne-kotwice.md
 a478a8d5d70d9c3f681f5aef9bff8f5ea12dc5076d347994d9298ac282b055c0  ./krajowe/shared/oplaty/05-sprawy-karne.md
 5f79861acad51aa6af208b83c1e59f26a00da922e678cde145ea66ada3cd14a6  ./krajowe/shared/oplaty/06-administracyjne-wieczystoksiegowe-KIO.md
-c624a291d2efa9a4ba0fda34716daff1e94e9e38096092e7e511da0a6a89ad47  ./krajowe/shared/oplaty/07-komornicze-skarbowe-notarialne.md
+98ea5902e43b8ddd9042afd2dbae528ef00799fe7196e45cf1a71ebc025a7a94  ./krajowe/shared/oplaty/07-komornicze-skarbowe-notarialne.md
 702cb14ed4b2db3a6e22971f6c41e5d78ea00ebcfd39558d3ee2e6033338d3c4  ./krajowe/shared/orka-bas-leksykon/czesc-01-praca-admin-drogowe.md
 daf82e778a2489eece013936d04fb82f1a8d147879d9e846f8d052ea8e8d23db  ./krajowe/shared/orka-bas-leksykon/czesc-02-finanse-nieruchomosci-energetyczne.md
 4d982114ec44a3d359e35e9f1527b9a086d16f4858fe8e758d08e10aac0552ea  ./krajowe/shared/orka-bas-leksykon/czesc-03-cywilne-niepelnosprawnosc.md
@@ -192,5 +192,5 @@ fd4f72fb54f4b3d6570485da18b042031a768e1253951062c4c92da6768da3a7  ./mcp-servers/
 fef217b023ac5a1dc69aa8ef2a92aae46fd18748c9c3c313ce14a80d1c8a8992  ./mcp-servers/wspolne/test_wybor.mjs
 169e6c16447a1a26ba05987ce900b9fe196663ad608188b37ec22615d74de020  ./mcp-servers/wspolne/wybor-tekstu.mjs
 7e3d6c1b6276af819972fc937925e31858f9cc928adbdc891b23dfa3ea622061  ./mcp-servers/zbuduj_pakiet.py
-ea2a49882881224b83ab433ed717191e823ba6328f8823faebd01ac0cb9dacc7  ./references/CHANGELOG.md
+baa054a425fd93dca3eae2a086528d532dec344f3b2992e6485cc416e356de86  ./references/CHANGELOG.md
 68b8052c1361e3a07733ee1fd2ad97e9169620b287e603c50b217ba4ffb57c48  ./references/HISTORIA-ZMIAN-PLIKOW.md

@@ -8,10 +8,10 @@ source_policy: "RZĄD 1 only"
 
 # Przepisy wprowadzające reformy samorządu (1990, 1998) — komunalizacja mienia, następstwo organów
 
-**Akt:** Przepisy wprowadzające ustawę o samorządzie terytorialnym i ustawę o pracownikach samorządowych — Dz.U. 1990 poz. 191 (akt pierwotny, bez t.j.; 14 zmian; ELI 2026-12-02).
-**Akt:** Przepisy wprowadzające ustawy reformujące administrację publiczną — Dz.U. 1998 poz. 872 (akt pierwotny, bez t.j.; 15 zmian; ELI 2026-12-02).
+**Akt:** PwSt (Przepisy wprowadzające ustawę o samorządzie terytorialnym i ustawę o pracownikach samorządowych) — akt pierwotny, bez t.j.: Dz.U. 1990 poz. 191 (14 zmian, ostatnia 2020/462; bez t.j. i bez nowych zmian w ELI 2026-12-16).
+**Akt:** PwRap (Przepisy wprowadzające ustawy reformujące administrację publiczną) — akt pierwotny, bez t.j.: Dz.U. 1998 poz. 872 (15 zmian, ostatnia 2024/1572; bez t.j. i bez nowych zmian w ELI 2026-12-16).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Odczyt z tekstów ELI (tekst pierwotny); po kilkunastu zmianach potwierdź brzmienie przed powołaniem — szczególnie art. 5–20 ustawy z 1990 r.
-**Stan prawny na dzień:** 2026-12-02 (weryfikacja w ELI (verified_on); zmiany późniejsze sprawdź w ELI).
+**Stan prawny na dzień:** 2026-12-16 (status aktów i akty zmieniające sprawdzone w ELI 2026-12-16; treść odczytana 2026-12-02 (verified_on); zmiany późniejsze sprawdź w ELI).
 
 ## 1. Ustawa z 1990 r. — komunalizacja (nadal stosowana)
 

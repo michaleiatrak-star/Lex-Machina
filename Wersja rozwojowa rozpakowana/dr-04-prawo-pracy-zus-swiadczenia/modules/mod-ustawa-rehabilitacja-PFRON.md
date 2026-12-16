@@ -1,8 +1,8 @@
 # mod-BK-niepelnosprawnosc-pfron-swiadczenie-wspierajace — NIEPEŁNOSPRAWNOŚĆ — PZON/WZON/PFRON/świadczenie wspierające
 
-**Akt:** URehab (ustawa o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych) — t.j. Dz.U. 2026 poz. 884 (zm. 2026/26 [OD 2027-01-01: 2026/26] — art. 5; 2026/1102 [OD 2029-01-01: 2026/1102] — art. 47a–47b).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Akt:** URehab (ustawa o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych) — t.j. Dz.U. 2026 poz. 884 (zm. 2026/1556 od 2026-12-10 — art. 6b³ ust. 3a (dod.; stosuje się od 2030-01-01 — art. 123 ustawy 2026/1556), art. 6d ust. 4e, art. 34 ust. 6a (dod.); 2026/26 [OD 2027-01-01: 2026/26] — art. 5; 2026/1102 [OD 2029-01-01: 2026/1102] — art. 47a–47b).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (nowelizacje po t.j.; W-1: 2026-11-14; W-1: terminy, progi i kwoty porównane z t.j.).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Status:** moduł klasy kancelaryjnej — poziom DR-03
 

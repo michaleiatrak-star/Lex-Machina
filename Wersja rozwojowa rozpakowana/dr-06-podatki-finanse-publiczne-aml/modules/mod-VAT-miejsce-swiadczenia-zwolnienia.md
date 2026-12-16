@@ -1,9 +1,9 @@
 # Moduł — VAT: miejsce świadczenia usług, grupa VAT, zwolnienie podmiotowe, VAT marża, eksport/WDT
 
-**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 [OD 2026-11-18: 2026/1446] — art. 1, 2, 33, 33a, 33b, 34, 41, 52, 138i; 2026/1270 [OD 2027-01-01: 2026/1270] — art. 2, 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41, 42, 43, 45, 83, 86, 88).
-**Akt:** CIT (ustawa o podatku dochodowym od osób prawnych) — t.j. Dz.U. 2026 poz. 554 (zm. po t.j.: 2026/779 od 2026-07-01 — art. 9, 38ab; 2026/912 od 2026-07-31 — art. 17; 2026/846 od 2026-10-01 — art. 24a, 24aa, 24m; 2026/1287 od 2026-11-01 — art. 38za, 38zb; 2026/1371 od 2026-11-05 — art. 11e, 11t, 12, 15d; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 15).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 od 2026-11-18 — art. 2, 33, 33a, 33b, 41 (art. 34, 52, 138i od 2026-11-04, art. 7 noweli); 2026/1556 od 2026-12-10 — art. 43; 2026/1270 [OD 2027-01-01: 2026/1270] — art. 2, 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41, 42, 43, 45, 83, 86, 88; 2026/1509 [OD 2027-01-01: 2026/1509] — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o; 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109).
+**Akt:** CIT (ustawa o podatku dochodowym od osób prawnych) — t.j. Dz.U. 2026 poz. 554 (zm. po t.j.: 2026/779 od 2026-07-01 — art. 9, 38ab; 2026/912 od 2026-07-31 — art. 17; 2026/846 od 2026-10-01 — art. 24a, 24aa, 24m; 2026/1287 od 2026-11-01 — art. 38za, 38zb; 2026/1371 od 2026-11-05 — art. 11e, 11t, 12, 15d; 2026/1585 od 2026-11-30 — art. 16 ust. 1 pkt 4 lit. b–c, 24ca ust. 14 pkt 5 lit. f; 2026/1541 [OD 2026-12-31: 2026/1541] — art. 38eb ust. 5; 2026/1541 [OD 2027-01-01: 2026/1541] — art. 18eb, 38eb ust. 2a, 5a; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 1a, 11n, 17, 17b, 18d, 18ea, 24ca, 24m, 28k; 2026/1584 [OD 2027-01-01: 2026/1584] — art. 38ae; 2026/1585 [OD 2027-01-01: 2026/1585] — art. 8, 11g, 12, 15, 16 ust. 1d–1e, 16b, 16h, 16i, 17, 24aa, 24ca ust. 14 pkt 5 lit. e, 27a, 28e, 28h, 28j, 28m; 2026/1586 [OD 2027-01-01: 2026/1586] — art. 6, 24a, 24f, 24q, 24r; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 15).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14; W-2/W-4–W-6: nowelizacje po t.j. i ich przepisy przejściowe — 2026-12-16).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 > ⚠️ TEN moduł jest CZĘŚCIĄ RODZINY plików VAT, PODZIELONEJ
 > 2026-08-12 (NOTA-4, audyt-systemu-v4/references/CHECKLIST-DEDUP.md — moduł
@@ -432,9 +432,27 @@ ORZECZNICTWO — ZAKRES ODPOWIEDZIALNOŚCI DOSTAWCY (TSUE, postanowienie
   oszustwa VAT lub o nim WIEDZIAŁ/mógł wiedzieć — korzystne dla
   uczciwych podatników w łańcuchach dostaw
 
-EKSPORT TOWARÓW (poza UE, odrębnie od WDT) — analogicznie stawka 0%,
-  ale WYMAGA innych dowodów (dokument celny SAD/potwierdzenie wywozu
-  poza obszar celny UE), NIE dokumentów przewozowych WEWNĄTRZUNIJNYCH
+EKSPORT TOWARÓW (poza UE, odrębnie od WDT) — stawka 0% (art. 41 ust. 4–5),
+  w brzmieniu od 2026-11-18 (2026/1446):
+  □ art. 2 pkt 8 — definicja eksportu bez warunku „potwierdzenia wywozu
+    przez organ celny” (lit. a — wywóz przez dostawcę, lit. b — przez
+    nabywcę zagranicznego; 0% dla obu, ust. 4 i 5 bez ograniczenia
+    do lit. a; ust. 11 uchylony)
+  □ art. 41 ust. 6 — przed upływem terminu deklaracji za dany okres
+    podatnik POSIADA DOWODY wywozu poza UE; ust. 6a — dokumenty
+    potwierdzone przez organy celne (w szczególności), ust. 6c — także:
+    dokument przewozowy przewoźnika/spedytora, potwierdzenie
+    doręczenia przez operatora pocztowego, dokument administracji
+    celnej państwa spoza UE (lub kopia) + pisemne oświadczenie nabywcy
+  □ ust. 7 — brak dowodów: wykazanie w następnym okresie z 0%;
+    ust. 7a — dalszy brak: stawka krajowa; ust. 8 uchylony; ust. 9 —
+    korekta w okresie otrzymania dowodów; ust. 9a — zapłata przed
+    eksportem: wywóz w 6 miesięcy od końca miesiąca zapłaty i dowody
+    w tym terminie
+  □ przejściowe (art. 3 noweli): eksport, dla którego termin deklaracji
+    nie upłynął przed 2026-11-18 — art. 2 pkt 8 i 41 ust. 6–7a, 9 nowe;
+    zapłata przed 2026-11-18, wywóz od tego dnia — ust. 9a nowy
+  □ dowody INNE niż dokumenty przewozowe WEWNĄTRZUNIJNE z art. 42
 
 Checklist praktyczny:
 □ Czy nabywca ma WAŻNY i AKTYWNY numer VAT-UE — zweryfikuj w systemie

@@ -1,12 +1,12 @@
 # Kodeks karny — current-state COV
 
-**Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. 2026/1466 [OD 2026-11-21: 2026/1466] — art. 42, 84).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: zagrożenia karą i terminy porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j., w mocy: 2026/1466 od 2026-11-21 — art. 42 § 1b, 1c, 2, art. 84 § 2).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: zagrożenia karą i terminy porównane z t.j.; W-6: 2026/1466).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Stan operacyjny:** 2026-08-28  
 **Status:** B+ / COV  
-**Źródło kanoniczne:** ELI, t.j. Dz.U. 2026 poz. 1342 (obwieszczenie Marszałka Sejmu z 2.10.2026, ogł. 16.10.2026; ELI: „obowiązujący”, brak nowelizacji po t.j.; 2026/902 i 988 — „akt objęty tekstem jednolitym”; 2025/1818 i 1872 weszły w życie przed obwieszczeniem i są w treści t.j.). Tekst t.j. udostępniony w ELI 2026-10-20 (text.pdf) — brzmienie czytaj z DU/2026/1342. ✅ [VER] RZĄD 1 2026-10-20 (ELI DU/2026/1342 text.pdf odczytany; porównanie artykułów z DU/2025/383: zmienione wyłącznie przepisy objęte 2025/1818, 1872, 2026/902, 988, m.in. art. 42, 43a, 44b, 69, 115 § 26, 177 § 2a, 178–178d, 217a, 222, 223, 231b, 255b, 269b; art. 278–295 bez zmian).
+**Źródło kanoniczne:** ELI, t.j. Dz.U. 2026 poz. 1342 (obwieszczenie Marszałka Sejmu z 2.10.2026, ogł. 16.10.2026; ELI: „obowiązujący”; nowelizacja po t.j.: 2026/1466 od 2026-11-21 — art. 42 § 1b, 1c, 2, art. 84 § 2, zob. tabela niżej; 2026/902 i 988 — „akt objęty tekstem jednolitym”; 2025/1818 i 1872 weszły w życie przed obwieszczeniem i są w treści t.j.). Tekst t.j. udostępniony w ELI 2026-10-20 (text.pdf) — brzmienie czytaj z DU/2026/1342. ✅ [VER] RZĄD 1 2026-10-20 (ELI DU/2026/1342 text.pdf odczytany; porównanie artykułów z DU/2025/383: zmienione wyłącznie przepisy objęte 2025/1818, 1872, 2026/902, 988, m.in. art. 42, 43a, 44b, 69, 115 § 26, 177 § 2a, 178–178d, 217a, 222, 223, 231b, 255b, 269b; art. 278–295 bez zmian).
 
 ## Struktura
 
@@ -42,6 +42,15 @@ zmianami przypisów i numeracji odnośników zmieniły się wyłącznie poniższ
 | art. 269b §1 | 2026/902 (21.07.2026) | katalog obejmuje art. 267 §1–3 (wcześniej §3) | `mod-KK-art267-269c-cyberprzestepstwa`, `mod-KK-cyberprzestepstwa-szczegolowy` |
 | art. 198 | — | bez zmiany treści (tylko przypis w 2025/383) | — |
 
+### Zmiany po t.j. 1342 (odczyt ELI 2026-12-16)
+
+| Przepis | Nowelizacja (w mocy) | Istota | Moduł |
+|---|---|---|---|
+| art. 42 § 1b, § 1c (dodane), § 2 (skreślone „art. 173,”) | 2026/1466 art. 2 pkt 1, w brzmieniu od 2026-11-21 | § 1b: obligatoryjny zakaz prowadzenia wszelkich pojazdów albo pojazdów określonego rodzaju na okres nie krótszy niż 3 lata w razie skazania za art. 173 (niezależnie od stanu sprawcy); § 1c: obligatoryjny zakaz prowadzenia wszelkich pojazdów albo pojazdów określonego rodzaju w razie skazania za art. 174 (bez minimum szczególnego — okres wg art. 43 § 1); § 2 (min. 3 lata przy nietrzeźwości, środku odurzającym, ucieczce) obejmuje już tylko zdarzenia z art. 174 i 177 | `mod-PRD-nowe-przestepstwa-drogowe-BRD`; `kwalifikator…/part-04` |
+| art. 84 § 2 | 2026/1466 art. 2 pkt 2, w brzmieniu od 2026-11-21 | brak skrócenia (uznania za wykonany po połowie okresu) środków z art. 41 § 1a, art. 42 § 2 oraz zakazu z art. 42 § 1b, gdy sprawca zbiegł z miejsca zdarzenia z art. 173 albo po zdarzeniu, przed badaniem, spożywał alkohol lub zażywał środek odurzający | BRD; `mod-PRD-prawo-jazdy-punkty-karne` |
+
+2026/1466 nie zawiera przepisów przejściowych dotyczących KK (art. 4: wejście po 14 dniach od ogłoszenia 2026-11-06) — do czynów popełnionych przed 2026-11-21 stosuje się regułę ogólną art. 4 § 1 KK (ustawa względniejsza dla sprawcy).
+
 Korekty modułów wynikające z audytu (2026-10-20): BRD — progi art. 178 §1a przypisane wcześniej
 ogólnie do wypadków (stosują się tylko przy alkoholu/ucieczce), „art. 44a” zamiast 44b, znamiona
 art. 178d; ochrona funkcjonariusza — brak art. 222 §1a, §3, 223 §3, 231b; cyber-szczegółowy —
@@ -55,7 +64,7 @@ Każda kwalifikacja wymaga kolejno: czasu czynu, strony podmiotowej, znamion, st
 
 ## Temporal gate
 
-Najnowszy t.j. to Dz.U. 2026 poz. 1342 (tekst w ELI od 2026-10-20; obejmuje 2025/1818, 1872, 2026/902, 988; brak nowelizacji po t.j.). Przed podaniem znamion, granic kary, środka karnego, terminu przedawnienia lub innej wartości normatywnej pobierz aktualny tekst ujednolicony ELI i sprawdź datę czynu.
+Najnowszy t.j. to Dz.U. 2026 poz. 1342 (tekst w ELI od 2026-10-20; obejmuje 2025/1818, 1872, 2026/902, 988; po t.j.: 2026/1466 od 2026-11-21 — art. 42 § 1b, 1c, 2, art. 84 § 2). Przed podaniem znamion, granic kary, środka karnego, terminu przedawnienia lub innej wartości normatywnej pobierz aktualny tekst ujednolicony ELI i sprawdź datę czynu.
 
 ## Quality gate
 - [ ] ustalono datę czynu;

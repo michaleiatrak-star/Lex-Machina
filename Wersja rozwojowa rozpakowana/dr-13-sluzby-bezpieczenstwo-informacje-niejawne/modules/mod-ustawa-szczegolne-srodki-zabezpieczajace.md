@@ -2,9 +2,9 @@
 
 **Akt:** UPOZP (ustawa o postępowaniu wobec osób z zaburzeniami psychicznymi stwarzających zagrożenie) — t.j. Dz.U. 2022 poz. 1689.
 **Akt:** UPZPS (ustawa o przeciwdziałaniu zagrożeniom przestępczością na tle seksualnym i ochronie małoletnich) — t.j. Dz.U. 2026 poz. 110 (zm. po t.j.: 2026/421 od 2026-04-14 — art. 7, 12; 2026/187 [OD 2028-05-19: 2026/187] — art. 22j).
-**Akt:** KK (Kodeks karny) — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j.: 2026/1466 [OD 2026-11-21: 2026/1466] — art. 42, 84).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Akt:** KK (Kodeks karny) — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j.: 2026/1466 od 2026-11-21 — art. 42, 84).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: terminy, progi i kwoty porównane z t.j.).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 ## Akt prawny / źródło
 - ⛔ KOREKTA 2026-11-14: poprzednio wskazana „ustawa o szczególnych środkach zabezpieczających wobec

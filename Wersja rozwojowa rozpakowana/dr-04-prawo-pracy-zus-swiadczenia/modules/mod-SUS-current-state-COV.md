@@ -8,10 +8,10 @@ source_policy: "RZĄD 1 ELI"
 
 # Ustawa o systemie ubezpieczeń społecznych — current-state COV
 
-**Akt:** SUS (ustawa o systemie ubezpieczeń społecznych) — t.j. Dz.U. 2026 poz. 1474 (stan 2026-10-04; zm. 2025/1413 od 2026-11-01 — art. 45, 50; 2026/507 [OD 2028-11-01: 2026/507] — art. 36b, 43).
+**Akt:** SUS (ustawa o systemie ubezpieczeń społecznych) — t.j. Dz.U. 2026 poz. 1474 (stan 2026-10-04; zm. 2025/1413 od 2026-11-01 — art. 45, 50; 2026/1556 od 2026-12-10 — art. 4 pkt 2 lit. zf, art. 6 ust. 4d, art. 13 pkt 2b–2c (dod.: asystenci osobiści świadczący asystencję na podstawie kontraktu); 2026/507 [OD 2028-11-01: 2026/507] — art. 36b, 43; 2026/1605 [OD 2028-01-01: 2026/1605] — art. 36d ust. 2 pkt 4 (uchyl.), ust. 3; przejściowy art. 23).
 **Akt:** FUS (ustawa o emeryturach i rentach z FUS) — t.j. Dz.U. 2026 poz. 1533 (stan prawny 27.10.2026; obejmuje zm. 2025/718, 2025/1159 (m.in. art. 80, 94, 115–118a, 129–130, 138, 144), 2026/425 (art. 50e) i 2026/26; przepisy 2026/26 od 2027-01-01 t.j. drukuje jako brzmienie przyszłe [OD 2027-01-01: 2026/26] — art. 5, 5a, 13, 14, 50c, 50d, 119, 126, 134, część przepisów od 2026-04-13).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (nowelizacje po t.j.; W-1: 2026-11-14; W-1: terminy, progi i kwoty porównane z t.j.).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 ## 1. Baza
 
@@ -31,11 +31,19 @@ Zmiany ujęte w t.j. 2026/1474 względem poprzedniego t.j. 2026/199 (odczyt prze
   zaliczane na poczet składek pracowniczych; bez art. 24 ust. 6a–6g), art. 50 ust. 11–13a;
 - Dz.U. 2026 poz. 252 (od 3.04.2026) — art. 50 ust. 32 (dane dla organów cyberbezpieczeństwa);
 - Dz.U. 2026 poz. 426 (od 14.04.2026) — art. 53 ust. 2 (dotacje i pożyczki dla FUS);
-- Dz.U. 2026 poz. 734 (art. 2) — art. 50 ust. 16a; ⏳ art. 36 ust. 13a–13b od 6.12.2026;
+- Dz.U. 2026 poz. 734 (art. 2) — art. 50 ust. 16a; art. 36 ust. 13a–13b w brzmieniu od 2026-12-06 (art. 8 ustawy 2026/734: 6 mies. od ogłoszenia);
 - Dz.U. 2026 poz. 507 (art. 5) — ⏳ art. 36b ust. 2, art. 43 ust. 5aa od 1.11.2028.
-Ujęte w t.j. z datą przyszłą: ⏳ Dz.U. 2025 poz. 1413 od 1.11.2026 — art. 45 ust. 1 pkt 4,
+Ujęte w t.j. (wówczas z datą przyszłą, w mocy od 2026-11-01): Dz.U. 2025 poz. 1413 — art. 45 ust. 1 pkt 4,
 art. 50 ust. 28–31 (dane z konta płatnika dla banków i przedsiębiorców za jego zgodą);
 ⏳ Dz.U. 2026 poz. 26 — część zmian od 1.01.2027 (przypisy t.j.).
+
+Zmiany po t.j. 2026/1474 (odczyt tekstu nowelizacji w ELI 2026-12-16):
+- Dz.U. 2026 poz. 1556 (ustawa o asystencji osobistej, art. 112; w brzmieniu od 10.12.2026) — art. 4 pkt 2 lit. zf
+  (realizator jako płatnik składek za asystentów osobistych), art. 6 ust. 4d (asystenci osobiści na podstawie kontraktu —
+  ubezpieczenia emerytalne, rentowe, chorobowe i wypadkowe na zasadach dla zleceniobiorców albo prowadzących pozarolniczą
+  działalność), art. 13 pkt 2b–2c (okresy podlegania);
+- Dz.U. 2026 poz. 1605 (art. 4) — [OD 2028-01-01: 2026/1605] art. 36d ust. 2 pkt 4 uchylony, ust. 3 (oświadczenia tylko z ust. 2 pkt 3);
+  do wniosków o pomoc de minimis złożonych i nierozpatrzonych przed 1.01.2028 — przepisy dotychczasowe (art. 23 nowelizacji).
 
 ## 2. Mapa 13 rozdziałów
 

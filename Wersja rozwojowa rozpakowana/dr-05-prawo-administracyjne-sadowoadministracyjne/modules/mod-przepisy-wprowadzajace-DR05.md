@@ -8,10 +8,10 @@ source_policy: "RZĄD 1 only"
 
 # Przepisy wprowadzające — sądownictwo administracyjne i reforma centrum administracji
 
-**Akt:** Przepisy wprowadzające ustawę — Prawo o ustroju sądów administracyjnych i ustawę — Prawo o postępowaniu przed sądami administracyjnymi — Dz.U. 2002 poz. 1271 (akt pierwotny, bez t.j.; 13 zmian; ELI 2026-12-02).
-**Akt:** Przepisy wprowadzające ustawy reformujące funkcjonowanie gospodarki i administracji publicznej — Dz.U. 1996 poz. 497 (akt pierwotny, bez t.j.; ELI 2026-12-02).
+**Akt:** PwPpsa (Przepisy wprowadzające ustawę — Prawo o ustroju sądów administracyjnych i ustawę — Prawo o postępowaniu przed sądami administracyjnymi) — akt pierwotny, bez t.j.: Dz.U. 2002 poz. 1271 (13 zmian, ostatnia 2007/1650; bez t.j. i bez nowych zmian w ELI 2026-12-16).
+**Akt:** PwRef (Przepisy wprowadzające ustawy reformujące funkcjonowanie gospodarki i administracji publicznej) — akt pierwotny, bez t.j.: Dz.U. 1996 poz. 497 (2 zmiany, ostatnia 2004/2703; bez t.j. i bez nowych zmian w ELI 2026-12-16).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Odczyt z tekstów ELI (tekst pierwotny); po zmianach potwierdź brzmienie.
-**Stan prawny na dzień:** 2026-12-02 (weryfikacja w ELI (verified_on); zmiany późniejsze sprawdź w ELI).
+**Stan prawny na dzień:** 2026-12-16 (status aktów i akty zmieniające sprawdzone w ELI 2026-12-16; treść odczytana 2026-12-02 (verified_on); zmiany późniejsze sprawdź w ELI).
 
 ## 1. Sądy administracyjne (2002) — dwuinstancyjność od 1.01.2004
 

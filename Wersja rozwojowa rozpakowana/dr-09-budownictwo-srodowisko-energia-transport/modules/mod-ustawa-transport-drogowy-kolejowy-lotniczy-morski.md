@@ -1,26 +1,26 @@
 # mod-ustawa-transport-drogowy-kolejowy-lotniczy-morski
 
-**Akt:** PrBud (Prawo budowlane) — t.j. Dz.U. 2026 poz. 524 (zm. po t.j.: 2026/605 od 2026-05-21 — art. 64; 2026/646 od 2026-05-29 — art. 33; 2026/1161 od 2026-10-02 — art. 1, 2, 12, 96, 99; 2026/1347 od 2026-10-17 — art. 9, 9a).
-**Akt:** PrEn (Prawo energetyczne) — t.j. Dz.U. 2026 poz. 43 (zm. po t.j.: 2026/516 od 2026-04-30 — art. 2, 3, 4, 4j, 5, 5ad, 5ga, 5gb, 6g, 6h, 6i, 7, 16, 31d, 49, 71, 72, 306i, 777; 2026/607 od 2026-05-21 — art. 23r, 35; 2026/900 od 2026-07-21 — art. 3, 3a, 4j, 5, 7, 7b, 11, 23, 32, 33, 43, 45, 46, 47, 54, 62c; 2026/1348 od 2026-10-17 — art. 3, 4k, 7, 9g, 9j, 9ja, 11, 11t, 11y, 11zc, 11zh, 11zha, 20d, 20e, 20f, 28, 32d, 43c, 56; 2026/1347 [OD 2026-12-01: 2026/1347] — art. 3, 7, 7a, 9g, 16, 23, 56).
+**Akt:** PrBud (Prawo budowlane) — t.j. Dz.U. 2026 poz. 524 (zm. po t.j.: 2026/605 od 2026-05-21 — art. 64; 2026/646 od 2026-05-29 — art. 33; 2026/1161 od 2026-10-02 — art. 1, 2, 12, 96, 99; 2026/1347 [OD 2027-10-17: 2026/1347] — art. 9a).
+**Akt:** PrEn (Prawo energetyczne) — t.j. Dz.U. 2026 poz. 43 (zm. po t.j.: 2026/516 od 2026-04-30 — art. 2, 3, 4, 4j, 5, 5ad, 5ga, 5gb, 6g, 6h, 6i, 7, 16, 31d, 49, 71, 72, 306i, 777; 2026/607 od 2026-05-21 — art. 23r, 35; 2026/900 od 2026-07-21 — art. 3, 3a, 4j, 5, 7, 7b, 11, 23, 32, 33, 43, 45, 46, 47, 54, 62c; 2026/1348 od 2026-10-17 — art. 3, 4k, 7, 9g, 9j, 9ja, 11, 11t, 11y, 11zc, 11zh, 11zha, 20d, 20e, 20f, 28, 32d, 43c, 56; 2026/1347 od 2026-12-01 — art. 3, 7, 9g, 16; 2026/1347 [OD 2027-10-17: 2026/1347] — art. 7a, 7a¹, 23, 56).
 **Akt:** PrGeod (Prawo geodezyjne i kartograficzne) — t.j. Dz.U. 2026 poz. 1389.
-**Akt:** UGN (ustawa o gospodarce nieruchomościami) — t.j. Dz.U. 2026 poz. 399 (zm. po t.j.: 2026/912 od 2026-07-31 — art. 10; 2026/875 [OD 2027-01-01: 2026/875] — art. 93).
+**Akt:** UGN (ustawa o gospodarce nieruchomościami) — t.j. Dz.U. 2026 poz. 399 (zm. po t.j.: 2026/912 od 2026-07-31 — art. 10; 2026/875 [OD 2027-01-01: 2026/875] — art. 93; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 37).
 **Akt:** UDP (ustawa o drogach publicznych) — t.j. Dz.U. 2025 poz. 889 (zm. po t.j.: 2026/982 od 2026-09-21 — art. 13, 13k, 13naa, 40a).
 **Akt:** ZRID (specustawa drogowa — ustawa o szczególnych zasadach przygotowania i realizacji inwestycji w zakresie dróg publicznych) — t.j. Dz.U. 2024 poz. 311.
 **Akt:** UTD (ustawa o transporcie drogowym) — t.j. Dz.U. 2025 poz. 1490 (zm. po t.j.: 2025/1843 od 2026-01-01 — art. 30a, 30b, 87, 89; 2025/1676 od 2026-03-03 — art. 4, 39a, 39aa, 39b, 39e, 39ha, 39hb, 39i, 103a; 2025/1795 od 2026-03-18 — art. 4; 2026/982 od 2026-08-06 — art. 1, 23, 24, 24a, 39aa, 39c; 2026/875 [OD 2027-01-01: 2026/875] — art. 18).
-**Akt:** UTK (ustawa o transporcie kolejowym) — t.j. Dz.U. 2026 poz. 1324.
+**Akt:** UTK (ustawa o transporcie kolejowym) — t.j. Dz.U. 2026 poz. 1324 (zm. po t.j.: 2026/1604 [OD 2027-01-01: 2026/1604] — art. 38).
 **Akt:** PrLot (Prawo lotnicze) — t.j. Dz.U. 2026 poz. 1407.
 **Akt:** KM (Kodeks morski) — t.j. Dz.U. 2023 poz. 1309 (zm. po t.j.: 2026/1004 od 2026-08-27 — art. 37, 37a).
 **Akt:** KC (Kodeks cywilny) — t.j. Dz.U. 2026 poz. 795.
 **Akt:** UEPA (ustawa o elektromobilności i paliwach alternatywnych) — t.j. Dz.U. 2026 poz. 1243.
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: terminy, progi i kwoty porównane z t.j.).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Status:** moduł klasy kancelaryjnej — poziom DR-03
 **Źródło weryfikacji:**
 - Transport drogowy: Dz.U. 2025 poz. 1490 t.j. ze zm. ✅ VER: 2026-06-05
 - Drogi publiczne: **Dz.U. 2025 poz. 889 t.j.** z 26.06.2025 ✅ VER: 2026-06-05; ⏳ Po t.j.: Dz.U. 2026 poz. 815 (od 4.07.2026 — dodany art. 20i: wojewoda „w drodze rozporządzenia porządkowego, po zasięgnięciu opinii zarządcy drogi" może w sytuacji kryzysowej wprowadzić „czasowe ograniczenia w korzystaniu z dróg publicznych, w tym czasowo wyłączyć je z ruchu"), 982 (od 21.09.2026)
 - Specustawa drogowa ZRID: Dz.U. 2024 poz. 311 t.j. ze zm. ✅ VER: 2026-06-05
-- Transport kolejowy: **Dz.U. 2026 poz. 1324 t.j.** (obwieszczenie z 1.09.2026; poprzedni t.j. 2025/1234) ✅ [VER] RZĄD 1 2026-10-15 (ELI); brak zmian po t.j.; t.j. obejmuje Dz.U. 2026 poz. 41, 815 (od 4.07.2026 — dodany art. 29g: wojewoda „w drodze rozporządzenia porządkowego, po zasięgnięciu opinii zarządcy infrastruktury kolejowej" może w sytuacji kryzysowej „wprowadzić czasowe ograniczenia w dostępie do infrastruktury kolejowej, w tym całkowicie wyłączyć dostęp do infrastruktury kolejowej"), 912
+- Transport kolejowy: **Dz.U. 2026 poz. 1324 t.j.** (obwieszczenie z 1.09.2026; poprzedni t.j. 2025/1234) ✅ [VER] RZĄD 1 2026-10-15 (ELI); brak zmian po t.j. na 2026-10-15; W-2 2026-12-16: 2026/1604 [OD 2027-01-01: 2026/1604] — art. 38 ust. 10 (odesłanie „ust. 1, 6b i 9”); t.j. obejmuje Dz.U. 2026 poz. 41, 815 (od 4.07.2026 — dodany art. 29g: wojewoda „w drodze rozporządzenia porządkowego, po zasięgnięciu opinii zarządcy infrastruktury kolejowej" może w sytuacji kryzysowej „wprowadzić czasowe ograniczenia w dostępie do infrastruktury kolejowej, w tym całkowicie wyłączyć dostęp do infrastruktury kolejowej"), 912
 - Prawo lotnicze: Dz.U. 2026 poz. 1407 t.j. (obejmuje zmiany 2025 poz. 1668 i 2026 poz. 176, 607, 864, 1157) — VER RZĄD 1: ELI, 2026-10-31; ⏳ art. 209uo ust. 1 i 3 od 1.01.2027, zmiany z 2026 poz. 176 od 18.02.2027
 - Elektromobilność: **Dz.U. 2026 poz. 1243 t.j.** (obwieszczenie z 1.09.2026; poprzedni t.j. 2024/1289 wygasł) ✅ [VER] RZĄD 1 2026-10-04
 - Kodeks morski: Dz.U. 2023 poz. 1309 t.j. ze zm. ⛔ [POPRAWKA 2026-08-15n — BYŁO 2023.1523; poz. 1523/2023 to ustawa o delegowaniu kierowców w transporcie drogowym, nie Kodeks morski]

@@ -1,13 +1,13 @@
 # mod-SUS-ZUS-ubezpieczenia-spoleczne
 
-**Akt:** SUS (ustawa o systemie ubezpieczeń społecznych) — t.j. Dz.U. 2026 poz. 1474 (stan 2026-10-04; zm. 2025/1413 od 2026-11-01 — art. 45, 50; 2026/507 [OD 2028-11-01: 2026/507] — art. 36b, 43).
+**Akt:** SUS (ustawa o systemie ubezpieczeń społecznych) — t.j. Dz.U. 2026 poz. 1474 (stan 2026-10-04; zm. 2025/1413 od 2026-11-01 — art. 45, 50; 2026/1556 od 2026-12-10 — art. 4 pkt 2 lit. zf, art. 6 ust. 4d, art. 13 pkt 2b–2c (dod.: asystenci osobiści świadczący asystencję na podstawie kontraktu); 2026/507 [OD 2028-11-01: 2026/507] — art. 36b, 43; 2026/1605 [OD 2028-01-01: 2026/1605] — art. 36d ust. 2 pkt 4 (uchyl.), ust. 3; przejściowy art. 23).
 **Akt:** FUS (ustawa o emeryturach i rentach z FUS) — t.j. Dz.U. 2026 poz. 1533 (stan prawny 27.10.2026; obejmuje zm. 2025/718, 2025/1159 (m.in. art. 80, 94, 115–118a, 129–130, 138, 144), 2026/425 (art. 50e) i 2026/26; przepisy 2026/26 od 2027-01-01 t.j. drukuje jako brzmienie przyszłe [OD 2027-01-01: 2026/26] — art. 5, 5a, 13, 14, 50c, 50d, 119, 126, 134, część przepisów od 2026-04-13).
 **Akt:** UZas (ustawa zasiłkowa) — t.j. Dz.U. 2026 poz. 854 (zm. 2026/441 od 2026-07-01 — art. 1, 2, 61b, 69; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 32).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (nowelizacje po t.j.; W-1: 2026-11-14; W-1: terminy, progi i kwoty porównane z t.j.).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Status:** moduł klasy kancelaryjnej — poziom DR-03
-**Źródło weryfikacji:** SUS — Dz.U. 2026 poz. 1474 t.j. (ELI 2026-11-11) | FUS — Dz.U. 2026 poz. 1533 t.j. | Ustawa orzecznicza — Dz.U. 2026 poz. 26 | KPC art. 477⁸–477¹⁴ — Dz.U. 2026 poz. 468
+**Źródło weryfikacji:** SUS — Dz.U. 2026 poz. 1474 t.j. (ELI 2026-11-11) | FUS — Dz.U. 2026 poz. 1533 t.j. | Ustawa orzecznicza — Dz.U. 2026 poz. 26 | KPC art. 477⁸–477¹⁴ — Dz.U. 2026 poz. 468 (zm. 2026/1608 [OD 2027-01-03: 2026/1608] — art. 477¹⁴ § 2¹ nowe brzmienie, § 2²–2³ dod.)
 **Data weryfikacji online:** 2026-06-05
 **Zasada:** Każde brzmienie przepisu przed powołaniem → isap.sejm.gov.pl
 
@@ -394,7 +394,7 @@ strategia równoległego wniosku do GIP.
 - **Zakres sporu wyznacza decyzja (P7):** nie dochodzi się w sądzie prawa, o którym decyzja nie rozstrzygała `[ORZ-DO-WERYFIKACJI: SN II UKN 204/99, 23.11.1999]`; nowe żądanie sąd przekazuje organowi (art. 477¹⁰ § 2). Odwołanie przysługuje od decyzji, nie od pism informacyjnych ZUS (P7).
 - **Treść (art. 477¹⁰ § 1):** oznaczenie decyzji, zwięzłe zarzuty, wnioski, uzasadnienie, podpis. Orzecznictwo jest odformalizowane — wystarcza wyraźne niezadowolenie i wola zmiany `[ORZ-DO-WERYFIKACJI: SN III UK 52/09, 10.12.2009]` (P7); pismo nazwane „sprzeciwem” złożone w terminie może być odwołaniem (P7). Mimo to w piśmie zawodowym: konkretne zarzuty (co organ pominął, jak błędnie policzył staż, które dokumenty zignorował) i wnioski dowodowe (świadkowie, biegły właściwej specjalności).
 - **Braki formalne (P7):** brak podpisu albo oznaczenia decyzji nieusunięty po wezwaniu → zwrot; prawomocny zwrot = uprawomocnienie decyzji `[ORZ-DO-WERYFIKACJI: SN I UZ 7/09, 21.04.2009]`.
-- **Rozstrzygnięcie sądu:** oddalenie albo zmiana i orzeczenie co do istoty (art. 477¹⁴ § 1–2); uchylenie i przekazanie tylko przy decyzji z rażącym naruszeniem procedury nakładającej zobowiązanie/obniżającej świadczenie (§ 2¹). Wniosek pisma: o zmianę decyzji i przyznanie/ustalenie prawa — nie o „uchylenie” (poza § 2¹).
+- **Rozstrzygnięcie sądu:** oddalenie albo zmiana i orzeczenie co do istoty (art. 477¹⁴ § 1–2); uchylenie i przekazanie tylko przy decyzji z rażącym naruszeniem procedury nakładającej zobowiązanie/obniżającej świadczenie (§ 2¹ — do 2027-01-02; nadal w sprawach, w których odwołanie wniesiono przed 2027-01-03 — art. 2 pkt 1 ustawy 2026/1608). **[OD 2027-01-03: 2026/1608]** § 2¹ — sąd **może** uchylić decyzję wydaną z rażącym naruszeniem przepisów o postępowaniu przed organem rentowym, inną niż rozstrzygająca o prawie do świadczenia po raz pierwszy, i przekazać sprawę organowi, wskazując okoliczności do uwzględnienia; § 2² — może uchylić decyzję, która nie rozstrzyga co do istoty, a kończy postępowanie; § 2³ — przy przesłankach umorzenia przed organem: uchylenie decyzji i umorzenie obu postępowań (§ 2²–2³ nie stosuje się, gdy odwołanie wniesiono przed 2027-01-03 — art. 2 pkt 2). Wniosek pisma: o zmianę decyzji i przyznanie/ustalenie prawa — nie o „uchylenie” (poza § 2¹–2³).
 
 #### Źródła praktyki (odczyt 2026-11-19)
 

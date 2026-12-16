@@ -487,7 +487,7 @@ ORKA-REG-01–07 + ORKA-META-01–02: metareguły wykładni — stosuj przy KAŻ
 | Ustawa o skargach na przewlekłość | Dz.U. 2023 poz. 1725 t.j. | dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-ustawa-skargi-przewleklosc-dostep-sadu.md | ✅ OK |
 | UPEA — egzekucja administracyjna | Dz.U. 2026 poz. 1311 t.j. (obwieszczenie z 1.09.2026, ogł. 9.10.2026; obejmuje zm. 2026/516, 739 i 1003; art. 17 § 1a w dwóch brzmieniach — dotychczasowym do 27.10.2026 i nadanym art. 116 ustawy 2026/1003 od 28.10.2026 (odnośniki 13–14 t.j.); brak zmian po t.j. (ELI 2026-10-12, obwieszczenie odczytane); zastąpił t.j. 2026/268 ze zm. 2026/516, 2026/739) (⛔ KOREKTA: usunięto „+ Dz.U. 2026 poz. 532 t.j.” — to t.j. ustawy „Aktywny rodzic”) | dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-UPEA-egzekucja-administracyjna.md | ✅ OK |
 | Ustawa o cudzoziemcach (framework) | Dz.U. 2025 poz. 1079 t.j. ze zm. (zm.: 2025.619 Niebieska Karta; 2025.1794; 2026.203) | dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-ustawa-cudzoziemcy.md | ✅ OK |
-| Ustawa o warunkach dopuszczalności powierzania pracy cudzoziemcom | ✅ **SKORYGOWANE 2026-08-19 (F-89):** Dz.U. 2025 poz. 621 (w życie 01.06.2025), ze zm. 2025.1794, 2026.203, 2026.473, 2026.734, Dz.U. 2026 poz. 1072 (rozp. wykonawcze MRPiPS z 31.07.2026 ws. wykazu państw wyłączonych z pracy w ruchu bezwizowym — Wenezuela, Gruzja, Kolumbia, w życie 22.08.2026) — łańcuch nowelizacji zsynchronizowany z lokalną mapą dr-05 — ⭐ SYNC 2026-08-22: dopisane DWA powiązane, ale ODRĘBNE rozporządzenia MSZ z 10.08.2026 (Dz.U. 2026 poz. 1085 i 1086) — obowiązek wizowy przy WJEŹDZIE dla tych samych 3 państw, w mocy od 12-16.08.2026, inny minister/inna podstawa (rozp. UE 2018/1806), nie mylić z rozp. MRPiPS o pracy | dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-ustawa-cudzoziemcy-zatrudnianie.md | ✅ ZSYNCHRONIZOWANE 2026-08-22 (treść modułu w pełni opracowana, sekcja 0) |
+| Ustawa o warunkach dopuszczalności powierzania pracy cudzoziemcom | ✅ t.j. Dz.U. 2026 poz. 1603 (obwieszczenie 19.11.2026, stan na 17.11.2026; ELI 2026-12-16) — akt pierwotny Dz.U. 2025 poz. 621 (w życie 01.06.2025); t.j. obejmuje zm. 2025.1794, 2026.203, 2026.473, 2026.734; Dz.U. 2026 poz. 1072 (rozp. wykonawcze MRPiPS z 31.07.2026 ws. wykazu państw wyłączonych z pracy w ruchu bezwizowym — Wenezuela, Gruzja, Kolumbia, w życie 22.08.2026) — łańcuch nowelizacji zsynchronizowany z lokalną mapą dr-05 — ⭐ SYNC 2026-08-22: dopisane DWA powiązane, ale ODRĘBNE rozporządzenia MSZ z 10.08.2026 (Dz.U. 2026 poz. 1085 i 1086) — obowiązek wizowy przy WJEŹDZIE dla tych samych 3 państw, w mocy od 12-16.08.2026, inny minister/inna podstawa (rozp. UE 2018/1806), nie mylić z rozp. MRPiPS o pracy | dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-ustawa-cudzoziemcy-zatrudnianie.md | ✅ ZSYNCHRONIZOWANE 2026-08-22 (treść modułu w pełni opracowana, sekcja 0) |
 | Ustawa o udzielaniu ochrony cudzoziemcom | Dz.U. 2026 poz. 862 t.j. ✅ VER 2026-07-04 (POPRAWKA — było 2024.1546) | dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-ustawa-cudzoziemcy.md | ✅ OK |
 | Ustawa o Rzeczniku Praw Obywatelskich | Dz.U. 2024 poz. 1264 t.j. | dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-ustawa-RPO.md | ✅ OK |
 | Ustawa o Rzeczniku Praw Dziecka | Dz.U. 2023 poz. 292 t.j. — dodane 2026-07-27, na żądanie użytkownika | dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-ustawa-RPD.md | ✅ NOWY 2026-07-27 |
@@ -1040,20 +1040,20 @@ audyt-systemu-v4/references/AUDIT-JOURNAL.md, AUDYT-2026-06-14f.*
 
 | Dziedzina | Zamknięcie stanu | Teksty jednolite | Nowelizacje po t.j. | Otwarte |
 |---|---|---:|---:|---:|
-| dr-01-ustroj-konstytucyjny-i-zrodla-prawa | 2026-12-16 | 22 | 17 | 1 |
-| dr-02-prawo-cywilne-rodzinne-gospodarcze | 2026-12-16 | 67 | 67 | 6 |
-| dr-03-prawo-karne-wykroczenia-egzekucja | 2026-12-16 | 14 | 15 | 4 |
-| dr-04-prawo-pracy-zus-swiadczenia | 2026-12-16 | 27 | 25 | 4 |
-| dr-05-prawo-administracyjne-sadowoadministracyjne | 2026-12-16 | 16 | 3 | 1 |
-| dr-06-podatki-finanse-publiczne-aml | 2026-12-16 | 33 | 75 | 25 |
-| dr-07-zamowienia-publiczne-fundusze-ue | 2026-12-16 | 17 | 23 | 6 |
-| dr-08-samorzad-terytorialny-prawo-lokalne | 2026-12-16 | 30 | 30 | 1 |
-| dr-09-budownictwo-srodowisko-energia-transport | 2026-12-16 | 46 | 67 | 13 |
-| dr-10-zdrowie-farmacja-zywnosc-rolnictwo | 2026-12-16 | 52 | 53 | 13 |
-| dr-11-cyfrowe-cyber-ai-dane-ip | 2026-12-16 | 24 | 30 | 1 |
-| dr-12-sadownictwo-prokuratura-zawody-prawnicze | 2026-12-16 | 21 | 55 | 9 |
-| dr-13-sluzby-bezpieczenstwo-informacje-niejawne | 2026-12-16 | 27 | 75 | 6 |
-| dr-14-prawo-ue-miedzynarodowe-prawa-czlowieka | 2026-12-16 | 10 | 12 | 2 |
-| dr-15-compliance-iso-governance-audyt | 2026-12-16 | 13 | 21 | 2 |
-| dr-16-pisma-strategia-dowody-orzecznictwo | 2026-12-16 | 1 | 6 | 6 |
+| dr-01-ustroj-konstytucyjny-i-zrodla-prawa | 2026-12-16 | 22 | 17 | 0 |
+| dr-02-prawo-cywilne-rodzinne-gospodarcze | 2026-12-16 | 67 | 67 | 0 |
+| dr-03-prawo-karne-wykroczenia-egzekucja | 2026-12-16 | 14 | 15 | 0 |
+| dr-04-prawo-pracy-zus-swiadczenia | 2026-12-16 | 27 | 25 | 0 |
+| dr-05-prawo-administracyjne-sadowoadministracyjne | 2026-12-16 | 17 | 3 | 0 |
+| dr-06-podatki-finanse-publiczne-aml | 2026-12-16 | 34 | 83 | 0 |
+| dr-07-zamowienia-publiczne-fundusze-ue | 2026-12-16 | 17 | 23 | 0 |
+| dr-08-samorzad-terytorialny-prawo-lokalne | 2026-12-16 | 30 | 30 | 0 |
+| dr-09-budownictwo-srodowisko-energia-transport | 2026-12-16 | 47 | 67 | 0 |
+| dr-10-zdrowie-farmacja-zywnosc-rolnictwo | 2026-12-16 | 52 | 53 | 0 |
+| dr-11-cyfrowe-cyber-ai-dane-ip | 2026-12-16 | 24 | 30 | 0 |
+| dr-12-sadownictwo-prokuratura-zawody-prawnicze | 2026-12-16 | 21 | 55 | 0 |
+| dr-13-sluzby-bezpieczenstwo-informacje-niejawne | 2026-12-16 | 27 | 75 | 0 |
+| dr-14-prawo-ue-miedzynarodowe-prawa-czlowieka | 2026-12-16 | 10 | 12 | 0 |
+| dr-15-compliance-iso-governance-audyt | 2026-12-16 | 13 | 21 | 0 |
+| dr-16-pisma-strategia-dowody-orzecznictwo | 2026-12-16 | 1 | 6 | 0 |
 <!-- migawka:koniec -->

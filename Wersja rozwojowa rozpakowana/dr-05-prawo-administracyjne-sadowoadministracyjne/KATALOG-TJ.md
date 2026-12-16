@@ -216,9 +216,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | O tachografach | Dz.U. 2024 poz. 1037 t.j. | — | brak trafienia — domyślnie DR-05, do przypisania |
 | O towarach paczkowanych | Dz.U. 2026 poz. 1436 t.j. | — | brak trafienia — domyślnie DR-05, do przypisania |
 | O ubezpieczeniach gwarantowanych przez Skarb Państwa | Dz.U. 2026 poz. 146 t.j. | — | brak trafienia — domyślnie DR-05, do przypisania |
-| O udziale Rzeczypospolitej Polskiej w systemie Eurodac | Dz.U. 2026 poz. 760 (akt pierwotny, bez t.j.) | mod-ustawy-Eurodac-EES-systemy-UE-granica | nagłówek modułu |
 | O udziale Rzeczypospolitej Polskiej w Systemie Informacyjnym Schengen oraz Wizowym Systemie Informacyjnym | Dz.U. 2026 poz. 1061 t.j. | — | brak trafienia — domyślnie DR-05, do przypisania |
-| O udziale Rzeczypospolitej Polskiej w Systemie Wjazdu/Wyjazdu | Dz.U. 2024 poz. 1688 (akt pierwotny, bez t.j.) | mod-ustawy-Eurodac-EES-systemy-UE-granica | nagłówek modułu |
 | O udziale zagranicznych funkcjonariuszy lub pracowników we wspólnych operacjach lub wspólnych działaniach ratowniczych na terytorium Rzeczypospolitej Polskiej | Dz.U. 2018 poz. 1802 t.j. | — | brak trafienia — domyślnie DR-05, do przypisania |
 | O udzielaniu przez Skarb Państwa wsparcia instytucjom finansowym | Dz.U. 2023 poz. 776 t.j. | — | brak trafienia — domyślnie DR-05, do przypisania |
 | O uposażeniu byłego Prezydenta Rzeczypospolitej Polskiej | Dz.U. 2022 poz. 207 t.j. | — | brak trafienia — domyślnie DR-05, do przypisania |
@@ -287,8 +285,8 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | Prawo o miarach | Dz.U. 2022 poz. 2063 t.j. | — | brak trafienia — domyślnie DR-05, do przypisania |
 | Prawo o zgromadzeniach | Dz.U. 2022 poz. 1389 t.j. | — | brak trafienia — domyślnie DR-05, do przypisania |
 | Prawo probiercze | Dz.U. 2023 poz. 536 t.j. | — | brak trafienia — domyślnie DR-05, do przypisania |
-| Przepisy — Przepisy wprowadzające ustawy reformujące funkcjonowanie gospodarki i administracji publicznej | Dz.U. 1996 poz. 497 (akt pierwotny, bez t.j.) | mod-przepisy-wprowadzajace-DR05 | nagłówek modułu |
-| Przepisy — Przepisy wprowadzające ustawę - Prawo o ustroju sądów administracyjnych i ustawę - Prawo o postępowaniu przed sądami administracyjnymi | Dz.U. 2002 poz. 1271 (akt pierwotny, bez t.j.) | mod-przepisy-wprowadzajace-DR05 | nagłówek modułu |
+| PwPpsa — Przepisy wprowadzające ustawę - Prawo o ustroju sądów administracyjnych i ustawę - Prawo o postępowaniu przed sądami administracyjnymi | Dz.U. 2002 poz. 1271 (akt pierwotny, bez t.j.) | mod-przepisy-wprowadzajace-DR05 | nagłówek modułu |
+| PwRef — Przepisy wprowadzające ustawy reformujące funkcjonowanie gospodarki i administracji publicznej | Dz.U. 1996 poz. 497 (akt pierwotny, bez t.j.) | mod-przepisy-wprowadzajace-DR05 | nagłówek modułu |
 | Rozporządzenie Ministra - Szefa Urzędu Rady Ministrów — w sprawie nadania osobowości prawnej Drukarni Księży Werbistów | Dz.U. 2015 poz. 1683 t.j. | — | podstawa prawna: o stosunku Państwa do Kościoła Katolickiego w Rzeczypospolit |
 | Rozporządzenie Ministra - Szefa Urzędu Rady Ministrów — w sprawie nadania osobowości prawnej Federacji Bibliotek Kościelnych - Fides z siedzibą w Warszawie | Dz.U. 2022 poz. 802 t.j. | — | podstawa prawna: o stosunku Państwa do Kościoła Katolickiego w Rzeczypospolit |
 | Rozporządzenie Ministra - Szefa Urzędu Rady Ministrów — w sprawie nadania osobowości prawnej Katolickiemu Stowarzyszeniu Młodzieży w Warszawie | Dz.U. 2019 poz. 479 t.j. | — | podstawa prawna: o stosunku Państwa do Kościoła Katolickiego w Rzeczypospolit |
@@ -456,6 +454,8 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | Rozporządzenie Rady Ministrów — w sprawie wykazu przedsięwzięć Euro 2012 | Dz.U. 2013 poz. 1345 t.j. | — | brak trafienia — domyślnie DR-05, do przypisania |
 | Rozporządzenie Rady Ministrów — w sprawie wysokości oraz szczegółowych zasad pobierania wpisu w postępowaniu przed sądami administracyjnymi | Dz.U. 2021 poz. 535 t.j. | — | podstawa prawna: PPSA |
 | Rozporządzenie Rady Ministrów — w sprawie łódzkiej specjalnej strefy ekonomicznej | Dz.U. 2019 poz. 328 t.j. | — | brak trafienia — domyślnie DR-05, do przypisania |
+| UdEes — o udziale Rzeczypospolitej Polskiej w Systemie Wjazdu/Wyjazdu | Dz.U. 2024 poz. 1688 (akt pierwotny, bez t.j.) | mod-ustawy-Eurodac-EES-systemy-UE-granica | nagłówek modułu |
+| UdEurod — o udziale Rzeczypospolitej Polskiej w systemie Eurodac | Dz.U. 2026 poz. 760 (akt pierwotny, bez t.j.) | mod-ustawy-Eurodac-EES-systemy-UE-granica | nagłówek modułu |
 | UDIP — o dostępie do informacji publicznej | Dz.U. 2022 poz. 902 t.j.; zm. po t.j.: 2025/1844 od 2026-07-01 | mod-UDIP-dostep-informacji-publicznej, mod-JST-ustroj-samorzad-gminny-powiatowy-wojewodztwa, mod-UDP-strefy-platnego-parkowania, mod-akty-porzadkowe-bezpieczenstwo-lokalne, mod-dzienniki-urzedowe-BIP-publikacja, mod-kontrola-administracji-inspekcje, mod-lokalne-dane-publiczne-RODO-BIP, mod-procedury-JST-statuty-regulaminy, mod-zwiazki-metropolitalne | nagłówek modułu |
 | UDost — o zapewnianiu dostępności osobom ze szczególnymi potrzebami | Dz.U. 2024 poz. 1411 t.j.; zm. po t.j.: 2024/731 od 2025-06-28 | mod-ustawa-dostepnosc-niepelnosprawni, mod-PrBud-patodeweloperka-uzytkowanie-male-obiekty-ograniczenia, mod-PrBud-prawo-budowlane, mod-PrBud-uzupelnienie-pokrycia-2026, mod-ochrona-zabytkow-obiekty-uzytecznosci-publicznej, mod-ustawa-edukacja-specjalna-dostepnosc | nagłówek modułu |
 | UPEA — o postępowaniu egzekucyjnym w administracji | Dz.U. 2026 poz. 1311 t.j. | mod-UPEA-egzekucja-administracyjna, mod-ustawa-dostepnosc-niepelnosprawni, mod-UDP-strefy-platnego-parkowania | nagłówek modułu |

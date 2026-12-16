@@ -1,9 +1,9 @@
 # mod-DE-finanse-publiczne-nik-rio-dyscyplina — Finanse publiczne, NIK, RIO i dyscyplina finansów publicznych
 
-**Akt:** OP — t.j. Dz.U. 2026 poz. 622 (zm. po t.j.: 2026/1154 od 2026-09-16 — art. 299; 2026/825 od 2026-09-24 — art. 14i, 14j; 2026/846 od 2026-10-01 — art. 11j, 12, 14b, 17, 17a, 18c, 21, 23v, 52, 59, 60, 62, 62b, 63, 67a, 67d, 74, 75, 76b, 77; 2026/875 [OD 2027-01-01: 2026/875] — art. 67a; 2026/1098 [OD 2027-01-01: 2026/1098] — art. 3b, 297, 298, 299, 299c, 306; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 119zg).
-**Akt:** UKAS (ustawa o Krajowej Administracji Skarbowej) — t.j. Dz.U. 2026 poz. 1492.
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Akt:** OP — t.j. Dz.U. 2026 poz. 622 (zm. po t.j.: 2026/1154 od 2026-09-16 — art. 299; 2026/825 od 2026-09-24 — art. 14i, 14j; 2026/846 od 2026-10-01 — art. 11j, 12, 14b, 17, 17a, 18c, 21, 23v, 52, 59, 60, 62, 62b, 63, 67a, 67d, 74, 75, 76b, 77; 2026/875 [OD 2027-01-01: 2026/875] — art. 67a; 2026/1098 [OD 2027-01-01: 2026/1098] — art. 3b, 297, 298, 299, 299c, 306; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 299; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 119zg).
+**Akt:** UKAS (ustawa o Krajowej Administracji Skarbowej) — t.j. Dz.U. 2026 poz. 1492 (zm. po t.j.: 2026/1669 [OD 2026-12-26: 2026/1669] — art. 48, 48b; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 2, 14; 2026/1509 [OD 2029-07-01: 2026/1509] — art. 62, 84).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14; W-2/W-4–W-6: nowelizacje po t.j. i ich przepisy przejściowe — 2026-12-16).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 Status modułu: pełny moduł prawa polskiego klasy wzorcowej — analogiczny funkcjonalnie do modułów prawa pracy i prawa karnego.
 Data wdrożenia: 2026-05-28
@@ -17,7 +17,7 @@ Moduł obejmuje finanse publiczne, budżety jednostek, dotacje, subwencje, środ
 ### Akty i źródła kontrolne
 - Ustawa o finansach publicznych — **t.j. Dz.U. 2026 poz. 1447** (obwieszczenie z 2.10.2026; ELI 2026-12-03); ISAP: WDU20260001447.
 - Ustawa o odpowiedzialności za naruszenie dyscypliny finansów publicznych — WDU20050140114; ISAP tekst ujednolicony opracowany 2025-10-31.
-- Ustawa o NIK — t.j. Dz.U. 2022 poz. 623 (akt bazowy WDU19950130059).
+- Ustawa o NIK — t.j. Dz.U. 2022 poz. 623 (akt bazowy WDU19950130059; zm. po t.j.: 2026/26 [OD 2027-01-01: 2026/26] — art. 92 ust. 3, art. 93 ust. 1a: orzeczenia lekarza orzecznika ZUS wobec kontrolerów, art. 43 pkt 3 noweli).
 - Ustawa o regionalnych izbach obrachunkowych — WDU19920850428, tekst ujednolicony w ISAP.
 - Akty wykonawcze budżetowe i sprawozdawcze — kontrola ISAP przed użyciem.
 

@@ -1,8 +1,8 @@
 # VAT — część 4: grupa szybka — słowniczek, właściwość organu, WSTO/TBE, zwolnienia WNT, metody ustalania podatku
 
-**Akt:** OP — t.j. Dz.U. 2026 poz. 622 (zm. po t.j.: 2026/1154 od 2026-09-16 — art. 299; 2026/825 od 2026-09-24 — art. 14i, 14j; 2026/846 od 2026-10-01 — art. 11j, 12, 14b, 17, 17a, 18c, 21, 23v, 52, 59, 60, 62, 62b, 63, 67a, 67d, 74, 75, 76b, 77; 2026/875 [OD 2027-01-01: 2026/875] — art. 67a; 2026/1098 [OD 2027-01-01: 2026/1098] — art. 3b, 297, 298, 299, 299c, 306; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 119zg).
-**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 [OD 2026-11-18: 2026/1446] — art. 1, 2, 33, 33a, 33b, 34, 41, 52, 138i; 2026/1270 [OD 2027-01-01: 2026/1270] — art. 2, 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41, 42, 43, 45, 83, 86, 88).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
+**Akt:** OP — t.j. Dz.U. 2026 poz. 622 (zm. po t.j.: 2026/1154 od 2026-09-16 — art. 299; 2026/825 od 2026-09-24 — art. 14i, 14j; 2026/846 od 2026-10-01 — art. 11j, 12, 14b, 17, 17a, 18c, 21, 23v, 52, 59, 60, 62, 62b, 63, 67a, 67d, 74, 75, 76b, 77; 2026/875 [OD 2027-01-01: 2026/875] — art. 67a; 2026/1098 [OD 2027-01-01: 2026/1098] — art. 3b, 297, 298, 299, 299c, 306; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 299; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 119zg).
+**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 od 2026-11-18 — art. 2, 33, 33a, 33b, 41 (art. 34, 52, 138i od 2026-11-04, art. 7 noweli); 2026/1556 od 2026-12-10 — art. 43; 2026/1270 [OD 2027-01-01: 2026/1270] — art. 2, 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41, 42, 43, 45, 83, 86, 88; 2026/1509 [OD 2027-01-01: 2026/1509] — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o; 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14; W-2/W-4–W-6: nowelizacje po t.j. i ich przepisy przejściowe — 2026-12-16).
 
 > Część modułu `mod-VAT-podatek-od-towarow-i-uslug.md` (podział
 > 2026-08-20, naprawa F-78, priorytet 3). Alerty legislacyjne [PKWiU
@@ -133,7 +133,9 @@ ZAKRES ZASTOSOWANIA: dotyczy DWÓCH kategorii podmiotów:
 □ Dostawcy Z art. 22a ust. 3 i 6 (WSTO — wewnątrzwspólnotowa sprzedaż
   towarów na ODLEGŁOŚĆ, PONIŻEJ progu 10 000 EUR łącznie DLA usług
   TBE i WSTO — MOŻLIWOŚĆ wyboru opodatkowania W kraju KONSUMPCJI
-  zamiast kraju DOSTAWCY)
+  zamiast kraju DOSTAWCY; [OD 2027-01-01: 2026/1509] art. 22a ust. 3a
+  i art. 28k ust. 4a — identyfikacja w procedurze unijnej OSS uznawana
+  za dokonanie wyboru; próg dla dostawcy z siedzibą w Polsce 42 000 zł)
 □ Podatnicy Z art. 28k ust. 4 i 6 (usługi TELEKOMUNIKACYJNE,
   NADAWCZE, ELEKTRONICZNE — TBE — świadczone NA rzecz konsumentów
   W innych państwach UE, PONIŻEJ TEGO SAMEGO progu 10 000 EUR)

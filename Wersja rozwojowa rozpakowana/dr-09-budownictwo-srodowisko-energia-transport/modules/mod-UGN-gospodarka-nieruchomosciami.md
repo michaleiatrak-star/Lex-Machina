@@ -1,8 +1,8 @@
 # mod-UGN-gospodarka-nieruchomosciami
 
-**Akt:** UGN — t.j. Dz.U. 2026 poz. 399 (zm. 2026/912 od 2026-07-31 — art. 10 ust. 2; 2026/875 [OD 2027-01-01: 2026/875] — art. 93).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Akt:** UGN — t.j. Dz.U. 2026 poz. 399 (zm. 2026/912 od 2026-07-31 — art. 10 ust. 2; 2026/875 [OD 2027-01-01: 2026/875] — art. 93; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 37).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Stan operacyjny:** 2026-08-28  
 **Źródło kanoniczne:** ELI — ustawa z 21.08.1997 r. o gospodarce nieruchomościami, Dz.U. 2026 poz. 399 t.j., status obowiązujący; data stanu prawnego tekstu jednolitego: 10.03.2026.
@@ -33,6 +33,10 @@ Przy nieruchomości Skarbu Państwa lub JST ustal:
 □ czy istnieje wymóg zgody organu stanowiącego / wojewody / innego organu
 □ tryb zbycia lub oddania do korzystania
 □ czy wymagany jest przetarg i czy zachodzi ustawowy wyjątek
+  (art. 37 ust. 2 pkt 8 UGN: zbycie bezprzetargowe na rzecz zarządzającego SSE — do 2026-12-31;
+   [OD 2027-01-01: 2026/1542] — na rzecz zarządzającego obszarem w rozumieniu ustawy o wspieraniu
+   nowych inwestycji, nieruchomość położona na zarządzanym obszarze i przeznaczona w MPZP
+   na cele produkcyjne, usługowe lub produkcyjno-usługowe)
 □ podstawę ceny/opłaty i ewentualnej bonifikaty
 □ trwały zarząd, użytkowanie wieczyste albo inne prawo właściwe dla sprawy
 ```

@@ -1,14 +1,14 @@
 # mod-ustawa-cudzoziemcy [PERSPEKTYWA PRAWA PRYWATNEGO — zatrudnienie, umowy, sankcje pracodawcy]
 
-**Akt:** UCudz (ustawa o cudzoziemcach) — t.j. Dz.U. 2025 poz. 1079 (zm. 2025/1794 od 2026-01-01 — m.in. art. 2, 3, 7, 13, 24, 58–58b, 64a, 99, 104–105, 144–144a; 2026/203 od 2026-03-05 — m.in. art. 25–25a, 60, 77c–77d, 87–87a, 113b–113c, 120b–120c, 207a–207b, 223–223a, 299, 334, 449–451).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1; poprawka: pobyt stały — przesłanki z art. 195 ust. 1, brak ogólnej ścieżki „5 lat pobytu”).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Akt:** UCudz (ustawa o cudzoziemcach) — t.j. Dz.U. 2025 poz. 1079 (zm. 2025/1794 od 2026-01-01 — m.in. art. 2, 3, 7, 13, 24, 58–58b, 64a, 99, 104–105, 144–144a; 2026/203 od 2026-03-05 — m.in. art. 25–25a, 60, 77c–77d, 87–87a, 113b–113c, 120b–120c, 207a–207b, 223–223a, 299, 334, 449–451; przyszła: 2026/1646 [OD 2026-12-23: 2026/1646] — art. 3 pkt 5aa i 10b (dod.: interwencja i operacja powrotowa), art. 329b (dod.: współpraca Komendanta Głównego SG z Agencją Frontex przy powrotach); poza zakresem kwalifikatorów modułu).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (nowelizacje po t.j.; W-1: 2026-11-14; W-1; poprawka: pobyt stały — przesłanki z art. 195 ust. 1, brak ogólnej ścieżki „5 lat pobytu”).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Zakres modułu (DR-02):** Uprawnienia do pracy cudzoziemców, typy zezwoleń, kary dla pracodawcy, ścieżka odwoławcza od decyzji UW → SZUSC → WSA. Koncentracja na relacji pracodawca–cudzoziemiec i legalizacji zatrudnienia.
 **Wersja kanoniczna (pełna) — prawo administracyjne, wydalenie, procedura, pełna taksonomia tytułów pobytowych:** `dr-05` → `mod-ustawa-cudzoziemcy.md`
 **Świadome utrzymanie dwóch wersji:** TAK — DR-02 = zakres cywilno-pracowniczy (pobyt + praca), DR-05 = pełny moduł administracyjny (ścieżka procesowa, wydalenie, ochrona międzynarodowa, pełne matrycy). Przy sprawach wielowątkowych ładuj DR-05.
 
-**Źródło weryfikacji:** Ustawa o cudzoziemcach — Dz.U. 2025 poz. 1079 t.j. ze zm. (zm.: Dz.U. 2026 poz. 203) | Ustawa o warunkach dopuszczalności powierzania pracy cudzoziemcom — Dz.U. 2025 poz. 621 (w życie 01.06.2025)
+**Źródło weryfikacji:** Ustawa o cudzoziemcach — Dz.U. 2025 poz. 1079 t.j. ze zm. (zm.: Dz.U. 2026 poz. 203) | Ustawa o warunkach dopuszczalności powierzania pracy cudzoziemcom — Dz.U. 2025 poz. 621 (w życie 01.06.2025; t.j. Dz.U. 2026 poz. 1603, ELI 2026-12-16)
 **Data weryfikacji online:** 2026-06-05
 **ZASADA:** Każde brzmienie przepisu przed powołaniem → isap.sejm.gov.pl
 **⚠️ Przepisy imigracyjne są BARDZO często nowelizowane — weryfikuj ZAWSZE aktualne brzmienie.**

@@ -1,12 +1,12 @@
 # mod-PRD-nowe-przestepstwa-drogowe-BRD
 
-**Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. 2026/1466 [OD 2026-11-21: 2026/1466] — art. 42, 84).
-**Akt:** KPK — t.j. Dz.U. 2026 poz. 490 (zm. po t.j., w mocy: 2026/421 od 2026-04-14 i 2026/760 od 2026-06-12 — art. 21h, 74, 213, 332, 336; 2026/638 od 2026-05-28 — art. 25; 2026/882 od 2026-07-16 — art. 607k–607zb; 2026/901 od 2026-07-21 — art. 87).
+**Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j., w mocy: 2026/1466 od 2026-11-21 — art. 42 § 1b, 1c, 2, art. 84 § 2).
+**Akt:** KPK — t.j. Dz.U. 2026 poz. 490 (zm. po t.j., w mocy: 2026/421 od 2026-04-14 i 2026/760 od 2026-06-12 — art. 21h, 74, 213, 332, 336; 2026/638 od 2026-05-28 — art. 25; 2026/882 od 2026-07-16 — art. 607k–607zb; 2026/901 od 2026-07-21 — art. 87; przyszłe: 2026/1600 [OD 2026-12-18: 2026/1600] — art. 81a, 119, 132, 148a, 191, 192a, 299a, 332, 333, 589y, 607c; 2026/1657 [OD 2027-03-01: 2026/1657] — art. 16, 244, 263, 300, 338, 339, 343, 353, 489, 505, 517c, 573, 607l).
 **Akt:** KW — t.j. Dz.U. 2026 poz. 1372 (po t.j. bez zmian, ELI 2026-11-14).
 **Akt:** KPW — t.j. Dz.U. 2026 poz. 1336 (zm. 2020/2320 [OD 2029-10-01: 2020/2320] — art. 38 (doręczenia elektroniczne)).
-**Akt:** KKW — t.j. Dz.U. 2026 poz. 1307 (po t.j. bez zmian, ELI 2026-11-14).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: zagrożenia karą i terminy porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Akt:** KKW — t.j. Dz.U. 2026 poz. 1307 (zm. po t.j.: 2026/1592 [OD 2027-06-03: 2026/1592] — art. 43la § 1 pkt 1, § 6; wnioski złożone i nierozpoznane przed tą datą — przepisy dotychczasowe, art. 2 ustawy 2026/1592).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: zagrożenia karą i terminy porównane z t.j.; W-6: 2026/1466).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Status:** moduł uzupełniający do `mod-PRD-prawo-jazdy-punkty-karne.md`
 **Wydzielony:** 2026-06-14 (audyt — moduł nadrzędny >400 linii, podział tematyczny)
@@ -16,7 +16,7 @@
 |---|---|---|---|
 | Ustawa o poprawie BRD (BRD II) | Dz.U. 2025 poz. 1872 | W życie 29.01.2026; art. 4 pkt 1, 3, 4 (PRD art. 60 ust. 5, 135, 135a) i art. 6 (u.k.p. art. 102) od 30.03.2026 (art. 9) ✅ [VER: ELI DU/2025/1872 text.pdf, RZĄD 1, 2026-10-20]; ⛔ KOREKTA: data „03.06.2026” nie pochodzi z tej ustawy | Nielegalne wyścigi, drift, brawurowa jazda — KK i KW |
 | Ustawa o zmianie PRD (BRD I) | Dz.U. 2025 poz. 1676 | W życie od 01.2026 (różne daty) | Prawo jazdy od 17 lat |
-| KK (art. 42, 43a, 44b, 69 §4, 115 §26, 177 §2a, 178, 178c, 178d) | Dz.U. 2026 poz. 1342 t.j. | t.j. obejmuje Dz.U. 2025 poz. 1872; brak zmian po t.j. | Nowe przestępstwa drogowe od 29.01.2026; brzmienie poniżej z t.j. ✅ [VER: ELI DU/2026/1342 text.pdf (t.j. KK), RZĄD 1, 2026-10-20] |
+| KK (art. 42, 43a, 44b, 69 §4, 115 §26, 177 §2a, 178, 178c, 178d) | Dz.U. 2026 poz. 1342 t.j. | t.j. obejmuje Dz.U. 2025 poz. 1872; po t.j.: Dz.U. 2026 poz. 1466 (art. 2) od 2026-11-21 — art. 42 § 1b, 1c, 2, art. 84 § 2 | Nowe przestępstwa drogowe od 29.01.2026; brzmienie poniżej z t.j. ✅ [VER: ELI DU/2026/1342 text.pdf (t.j. KK), RZĄD 1, 2026-10-20] |
 | KW (art. 86c — drift, wyścigi) | Dz.U. 2026 poz. 1372 t.j. | ujmuje Dz.U. 2025 poz. 1872 | Nowe art. 86c od 29.01.2026 |
 
 ```
@@ -90,6 +90,16 @@ OD 29.01.2026 — NOWE PRZESTĘPSTWA KK i WYKROCZENIA KW (brzmienie KK z t.j. 13
     §6: wtedy nawiązka 5 000–500 000 zł (obligatoryjna przy §5 pkt 1, fakultatywna przy pkt 2).
   → Dożywotni zakaz prowadzenia pojazdów: art. 42 §3 i §4 KK (sekcja 1).
 
+OD 21.11.2026 — PRZEJAZDY KOLEJOWE (Dz.U. 2026 poz. 1466, art. 1 i 3; art. 4 — 14 dni od ogłoszenia 6.11.2026):
+  → Nowe podstawy zatrzymania PJ: art. 135 ust. 1 pkt 2 lit. d i e oraz art. 135a ust. 1 pkt 2 lit. d i e PRD —
+    (d) objeżdżanie opuszczonych zapór/półzapór, wjazd na przejazd, gdy opuszczanie zapór rozpoczęto lub
+    podnoszenia nie zakończono, wjazd za sygnalizator przy sygnale czerwonym/czerwonym migającym/dwóch
+    na przemian migających czerwonych; (e) wjazd na przejazd, gdy po drugiej stronie nie ma miejsca do
+    kontynuowania jazdy. W art. 135 ust. 3 i 135a ust. 3 odesłanie zawężono do „ust. 1 pkt 2 lit. a–c”.
+  → Decyzja starosty o zatrzymaniu PJ: art. 102 ust. 1 pkt 10 i 11 u.k.p. (odesłania w ust. 1b, 1c, 1e, 2b, 3
+    oraz art. 103 ust. 1 pkt 5, ust. 1a i art. 104a ust. 1 pkt 2 u.k.p. rozszerzone o pkt 10 i 11).
+  ✅ [VER: ELI DU/2026/1466 text.pdf, RZĄD 1, 2026-12-16]
+
 OD 30.03.2026 — ZATRZYMANIE PJ (art. 9 ustawy 1872):
   → Podstawa: kierowanie w sposób z art. 60 ust. 5 PRD — (1) celowy poślizg kół (drift),
     (2) celowa utrata styczności z nawierzchnią chociażby jednego koła; ⛔ nie dotyczy kół
@@ -115,6 +125,18 @@ NOWE PRZEPISY OD 29.01.2026 (Dz.U. 2025 poz. 1872; brzmienie z t.j. 1342) ✅ [V
   → Art. 42 §1a KK: sąd ORZEKA (obligatoryjnie) zakaz prowadzenia WSZELKICH pojazdów
     mechanicznych w razie skazania za art. 177 §2a, art. 178b, art. 178c §1 pkt 2,
     art. 178d lub art. 180a.
+  → Art. 42 §1b KK (w brzmieniu od 2026-11-21, Dz.U. 2026 poz. 1466): sąd ORZEKA (obligatoryjnie)
+    zakaz prowadzenia wszelkich pojazdów albo pojazdów określonego rodzaju, na okres NIE KRÓTSZY
+    NIŻ 3 LATA, w razie skazania za art. 173 (katastrofa w ruchu) — niezależnie od stanu sprawcy.
+  → Art. 42 §1c KK (od 2026-11-21, 2026/1466): sąd ORZEKA (obligatoryjnie) zakaz prowadzenia
+    wszelkich pojazdów albo pojazdów określonego rodzaju w razie skazania za art. 174
+    (sprowadzenie bezpośredniego niebezpieczeństwa katastrofy) — bez minimum szczególnego
+    (okres wg art. 43 § 1: od roku do lat 15).
+  → Art. 42 §2 KK (w brzmieniu od 2026-11-21): obligatoryjny zakaz min. 3 lata, gdy sprawca
+    przestępstwa przeciwko bezpieczeństwu w komunikacji był nietrzeźwy, pod wpływem środka
+    odurzającego lub zbiegł z miejsca zdarzenia z art. 174 lub 177 albo spożywał alkohol/
+    środek przed badaniem (wyrazy „art. 173,” skreślone — art. 173 obejmuje teraz §1b).
+  → 2026/1466 nie zawiera przepisów przejściowych dla KK — czyn sprzed 2026-11-21: art. 4 § 1 KK.
   → Art. 42 §3 KK: zakaz DOŻYWOTNI w razie popełnienia przestępstwa z art. 178a §4 lub
     art. 244 (gdy czyn polegał na niezastosowaniu się do zakazu prowadzenia pojazdów
     mechanicznych) albo gdy sprawca przestępstwa z art. 173 (ze skutkiem śmierci lub
@@ -144,9 +166,14 @@ odurzającego, zbiegły z miejsca zdarzenia albo spożywający alkohol/środek p
   wypadków/katastrof („prawdopodobnie art. 173/177”). Stosują się wyłącznie w warunkach
   art. 178 §1 (alkohol, środek odurzający, ucieczka).
 
-SKRÓCENIE ZAKAZU (art. 84 KK):
-  → Po połowie okresu (min. 1 rok), na wniosek skazanego
-  → Warunki: przestrzeganie zakazu, naprawa szkody
+SKRÓCENIE ZAKAZU (art. 84 KK) ✅ [VER: ELI DU/2026/1342 art. 84 + DU/2026/1466 art. 2 pkt 2, RZĄD 1, 2026-12-16]:
+  → §1: sąd może po upływie połowy okresu uznać środek karny z art. 39 pkt 1–3 za wykonany, jeżeli
+    skazany przestrzegał porządku prawnego, a środek był wykonywany przynajmniej przez rok
+    (⛔ KOREKTA 2026-12-16: wcześniej „przestrzeganie zakazu, naprawa szkody” — brak w ustawie).
+  → §2 (w brzmieniu od 2026-11-21, 2026/1466): §1 NIE stosuje się do środków z art. 39 pkt 2, 2a i 3
+    orzeczonych na podstawie art. 41 §1a, art. 42 §2 ani do zakazu z art. 42 §1b, gdy sprawca zbiegł
+    z miejsca zdarzenia z art. 173 lub po zdarzeniu, przed badaniem, spożywał alkohol/zażywał
+    środek odurzający. Zakaz dożywotni — §2a (po 15 latach).
   → Korekta dla zawodowych kierowców (art. 182a KKW): zmiana na zakaz określonych pojazdów
 
 OBLICZANIE OKRESU:
@@ -213,7 +240,8 @@ PRAWO INTERTEMPORALNE — CZYNY SPRZED 29.01.2026 (art. 4 § 1 KK):
      art. 44b, RZĄD 1, 2026-10-20]
 
 ZAKAZ DOŻYWOTNI I NOWY OBOWIĄZKOWY ZAKAZ:
-  → Pełne, zweryfikowane warunki — patrz sekcja 1 wyżej (art. 42 §1a i §3 KK)
+  → Pełne, zweryfikowane warunki — patrz sekcja 1 wyżej (art. 42 §1a i §3 KK; od 2026-11-21 także
+    §1b — art. 173, min. 3 lata, i §1c — art. 174, Dz.U. 2026 poz. 1466; czyn sprzed 2026-11-21 — art. 4 § 1 KK)
 ```
 
 ---
@@ -258,8 +286,11 @@ OD MANDATU ZA DRIFT/WYŚCIG (nowe od 29.01.2026):
   4. Odmowa mandatu → wyrok nakazowy → sprzeciw → rozprawa
 
 OD ZAKAZU SĄDOWEGO:
-  1. Warunkowe umorzenie (art. 66 KK / art. 39 KW) → brak zakazu
-  2. Skrócenie (art. 84 KK) po połowie okresu na wniosek
+  1. Warunkowe umorzenie (art. 66 KK) → brak skazania, więc obligatoryjny zakaz z art. 42 KK
+     nie wchodzi w grę; sąd MOŻE jednak orzec zakaz prowadzenia pojazdów do lat 2 (art. 67 § 3 KK).
+     W sprawie o wykroczenie: odstąpienie od wymierzenia kary lub środka karnego (art. 39 § 1 KW).
+     (KOREKTA 2026-12-16: było „brak zakazu”; t.j. KK 2026/1342, KW 2026/1372)
+  2. Skrócenie (art. 84 KK) po połowie okresu — z wyłączeniami art. 84 §2 (sekcja 1)
   3. Art. 182a KKW — zmiana wykonywania zakazu dla zawodowych kierowców
 
 BRAWUROWA JAZDA (nowe):

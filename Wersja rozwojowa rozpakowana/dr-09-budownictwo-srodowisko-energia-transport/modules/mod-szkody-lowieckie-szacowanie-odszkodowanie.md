@@ -1,12 +1,12 @@
 # mod-szkody-lowieckie-szacowanie-odszkodowanie
 
-**Akt:** UOP (ustawa o ochronie przyrody) — t.j. Dz.U. 2026 poz. 1315.
+**Akt:** UOP (ustawa o ochronie przyrody) — t.j. Dz.U. 2026 poz. 1315 (zm. po t.j.: 2026/1556 od 2026-12-10 — art. 12; 2026/1686 [OD 2028-01-01: 2026/1686] — art. 126, tytuł rozdz. 10).
 **Akt:** UL (ustawa o lasach) — t.j. Dz.U. 2026 poz. 663.
 **Akt:** PrLow (Prawo łowieckie) — t.j. Dz.U. 2025 poz. 539 (zm. po t.j.: 2025/1795 od 2026-03-18 — art. 8, 8a, 8c, 11, 22, 42aa).
 **Akt:** KC (Kodeks cywilny) — t.j. Dz.U. 2026 poz. 795.
 **Akt:** KPA (Kodeks postępowania administracyjnego) — t.j. Dz.U. 2025 poz. 1691.
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: terminy, progi i kwoty porównane z t.j.).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Wersja:** 1.0 | **Dodano:** 2026-08-16
 **Akt:** Prawo łowieckie z 13.10.1995, **Rozdział 9 — Szkody łowieckie
@@ -62,6 +62,16 @@ stronie i przegrana bez badania meritum.
 ochroną gatunkową (żubr, wilk, ryś, niedźwiedź, bóbr) idą **ustawą o ochronie
 przyrody (art. 126)**, nie Prawem łowieckim → `mod-formy-ochrony-przyrody-
 obszary-chronione.md`. To najczęstsza pomyłka reżimowa w tej materii.
+
+**[OD 2028-01-01: 2026/1686] art. 126 ustawy o ochronie przyrody** — katalog
+rozszerzony o ust. 1 pkt 6–25: kormorany, czaple siwe i białe (stawy hodowlane,
+obwody rybackie), żurawie, gęsi (gęgawy, zbożowe, krótkodziobe, białoczelne,
+tundrowe, małe), łabędzie (nieme, czarnodziobe, krzykliwe), kruki, gawrony,
+wrony siwe, kawki, sroki, sójki, orzechówki (uprawy na gruntach ornych i płody
+rolne); szkody z pkt 6–25 szacuje i wypłaca dyrektor oddziału terenowego KOWR
+(ust. 3a), z pkt 1–5 — RDOŚ / dyrektor parku narodowego (ust. 3). Postępowania
+z art. 126 wszczęte przed 2028-01-01 — przepisy dotychczasowe (art. 5 ustawy
+2026/1686). Do 2027-12-31 — art. 126 ust. 1 pkt 1–5 w brzmieniu t.j. 2026/1315.
 
 ---
 

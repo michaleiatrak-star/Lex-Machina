@@ -1,7 +1,7 @@
 # Kwalifikator karnomaterialny — część 5: wolność, przestępstwa seksualne
 
-**Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. 2026/1466 [OD 2026-11-21: 2026/1466] — art. 42, 84).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: zagrożenia karą i terminy porównane z t.j.).
+**Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j., w mocy: 2026/1466 od 2026-11-21 — art. 42 § 1b, 1c, 2, art. 84 § 2).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: zagrożenia karą i terminy porównane z t.j.).
 
 > Część modułu `mod-KK-kwalifikator-karnomaterialny.md` (podział 2026-08-20,
 > naprawa F-78 — plik źródłowy przekroczył 2000 linii). Pełny indeks i
@@ -184,9 +184,9 @@ INNE PRZESTĘPSTWA W ROZDZIALE XXV:
     TRYB ŚCIGANIA: Z URZĘDU (§1-3)
     UWAGA: sama PROSTYTUCJA nie jest w Polsce przestępstwem — karalne
         jest WYŁĄCZNIE organizowanie/ułatwianie/czerpanie korzyści
-  Art. 205 KK — tryb ścigania niektórych przestępstw z rozdziału (wnioskowy
-    w wybranych przypadkach — ⛔ zawsze weryfikuj aktualny tryb per przepis,
-    część typów kwalifikowanych ścigana z urzędu)
+  Art. 205 KK — UCHYLONY (t.j. 2026/1342: „Art. 205. (uchylony)”); przestępstwa
+    z rozdziału XXV ścigane z urzędu, chyba że przepis szczególny stanowi
+    inaczej — ⛔ tryb ustalaj per przepis z t.j. w ELI (KOREKTA 2026-12-16)
 ```
 
 ### OKOLICZNOŚCI SZCZEGÓLNE — OFIARA MAŁOLETNIA LUB NIEPEŁNOSPRAWNA
@@ -218,7 +218,9 @@ Trzy odrębne bazy: (1) Rejestr z dostępem ograniczonym (organy ścigania,
   wymiar sprawiedliwości, pracodawcy/organizatorzy działalności z dziećmi —
   obowiązek weryfikacji przed zatrudnieniem), (2) Rejestr publiczny (dostępny
   każdemu, bez logowania — obejmuje przypadki z określonymi kwalifikacjami,
-  m.in. art. 197 §3 pkt 2/4-6, §4-5), (3) Rejestr Państwowej Komisji ds.
+  m.in. art. 197 §3 pkt 2/4-6, §4-5 — brzmienie art. 6 ust. 2 ustawy 2026/110;
+  art. 197 §3 pkt 2 KK jest uchylony w t.j. 2026/1342, odesłanie obejmuje
+  orzeczenia wydane na podstawie wcześniejszego brzmienia — KOREKTA 2026-12-16), (3) Rejestr Państwowej Komisji ds.
   wyjaśniania przypadków wykorzystania seksualnego małoletnich poniżej 15 lat.
 
 Obowiązek pracodawców/organizatorów działalności z dziećmi (wychowanie,

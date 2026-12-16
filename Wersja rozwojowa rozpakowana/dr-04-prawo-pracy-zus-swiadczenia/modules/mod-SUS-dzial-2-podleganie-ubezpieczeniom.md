@@ -1,9 +1,9 @@
 # mod-SUS-dzial-2-podleganie-ubezpieczeniom
 
-**Akt:** SUS (ustawa o systemie ubezpieczeń społecznych) — t.j. Dz.U. 2026 poz. 1474 (stan 2026-10-04; zm. 2025/1413 od 2026-11-01 — art. 45, 50; 2026/507 [OD 2028-11-01: 2026/507] — art. 36b, 43).
+**Akt:** SUS (ustawa o systemie ubezpieczeń społecznych) — t.j. Dz.U. 2026 poz. 1474 (stan 2026-10-04; zm. 2025/1413 od 2026-11-01 — art. 45, 50; 2026/1556 od 2026-12-10 — art. 4 pkt 2 lit. zf, art. 6 ust. 4d, art. 13 pkt 2b–2c (dod.: asystenci osobiści świadczący asystencję na podstawie kontraktu); 2026/507 [OD 2028-11-01: 2026/507] — art. 36b, 43; 2026/1605 [OD 2028-01-01: 2026/1605] — art. 36d ust. 2 pkt 4 (uchyl.), ust. 3; przejściowy art. 23).
 **Akt:** FUS (ustawa o emeryturach i rentach z FUS) — t.j. Dz.U. 2026 poz. 1533 (stan prawny 27.10.2026; obejmuje zm. 2025/718, 2025/1159 (m.in. art. 80, 94, 115–118a, 129–130, 138, 144), 2026/425 (art. 50e) i 2026/26; przepisy 2026/26 od 2027-01-01 t.j. drukuje jako brzmienie przyszłe [OD 2027-01-01: 2026/26] — art. 5, 5a, 13, 14, 50c, 50d, 119, 126, 134, część przepisów od 2026-04-13).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (nowelizacje po t.j.; W-1: 2026-11-14; W-1: terminy, progi i kwoty porównane z t.j.).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Wersja:** 1.0.0 | **Dodano:** 2026-08-13 (NAPRAWA — wypełnienie luki
 F-72: SUS Rozdział 2 art. 6-14, fundamentalne pytanie kwalifikacyjne w
@@ -43,6 +43,13 @@ Z JAKIEGO tytułu. Zamyka F-72.
     tytułu) — prawo przysługuje JEDNEMU z rodziców, o ile drugi NIE
     jest objęty ubezpieczeniem z tego samego tytułu; może być
     wykorzystane w CAŁOŚCI lub NIE WIĘCEJ niż 4 CZĘŚCIACH
+  - ASYSTENCI OSOBIŚCI świadczący asystencję osobistą na podstawie
+    kontraktu (ustawa z 22.10.2026 o asystencji osobistej osób
+    z niepełnosprawnościami) — art. 6 ust. 4d w brzmieniu od 2026-12-10
+    (2026/1556): ubezpieczenia emerytalne, rentowe, chorobowe
+    i wypadkowe na zasadach dla zleceniobiorców albo dla osób
+    prowadzących pozarolniczą działalność; płatnik — realizator
+    (art. 4 pkt 2 lit. zf)
 
 ⭐⭐ ART. 6 ust. 14 — zatrudnienie obywateli POLSKICH ZA GRANICĄ w
   polskich przedstawicielstwach dyplomatycznych/konsularnych,
@@ -197,6 +204,15 @@ pytanie w tej materii
     UPŁYWU 12 MIESIĘCY kalendarzowych liczonych od tej daty, z
     WYŁĄCZENIEM okresu zawieszenia statusu (jeśli trwa 1-3 miesiące w
     danym roku kalendarzowym)
+
+  - ASYSTENCI OSOBIŚCI (art. 13 pkt 2b–2c w brzmieniu od 2026-12-10,
+    2026/1556): na zasadach zleceniobiorców — od dnia oznaczonego
+    w kontrakcie jako dzień rozpoczęcia świadczenia asystencji do
+    rozwiązania albo wygaśnięcia kontraktu (pkt 2b); na zasadach
+    działalności — od rozpoczęcia do zaprzestania działalności (pkt 2c);
+    w obu — z wyłączeniem okresu nieświadczenia asystencji (art. 50
+    ust. 1 ustawy o asystencji osobistej), a w pkt 2c także zawieszenia
+    działalności (gdy asystencja była jedynym przedmiotem działalności)
 
 ⚠️ POZOSTAŁE KATEGORIE z art. 13 (m.in. dokładny punkt dla samych
   pracowników, punkty dot. rolników, duchownych, posłów/senatorów) —

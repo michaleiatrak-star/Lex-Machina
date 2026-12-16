@@ -1,17 +1,17 @@
 # Ustawa o systemie informacji w ochronie zdrowia (SIOZ) v1.0.0 (dodany 2026-10-20)
 
-**Akt:** PrFarm (Prawo farmaceutyczne) — t.j. Dz.U. 2026 poz. 612 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 75, 83; 2026/1004 od 2026-08-27 — art. 72; 2026/1079 od 2026-09-10 — art. 37av, 37ava, 42, 70, 96, 103).
+**Akt:** PrFarm (Prawo farmaceutyczne) — t.j. Dz.U. 2026 poz. 612 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 75, 83; 2026/1004 od 2026-08-27 — art. 72; 2026/1079 od 2026-09-10 — art. 37av, 37ava, 42, 70, 96, 103; 2026/1518 od 2026-12-03 — art. 94a, 108, 129b).
 **Akt:** URef (ustawa o refundacji leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych) — t.j. Dz.U. 2026 poz. 253 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 38d, 38e).
 **Akt:** UPP (ustawa o prawach pacjenta i Rzeczniku Praw Pacjenta) — t.j. Dz.U. 2024 poz. 581 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 7, 10, 14, 26, 30a, 30b, 35; 2026/26 [OD 2027-01-01: 2026/26] — art. 28).
-**Akt:** USOZ (ustawa o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych) — t.j. Dz.U. 2025 poz. 1461 (zm. po t.j.: 2025/1537 od 2026-01-01 — art. 2, 4, 7, 7a, 19a, 20, 22, 23, 23b, 23c, 23e, 23h, 30, 31d, 40, 42d, 42f, 42i, 42j, 47c; 2025/1739 od 2026-01-01 — art. 97, 116, 132c, 132d; 2026/203 od 2026-03-05 — art. 12, 50, 87; 2026/791 od 2026-07-01 — art. 49, 50, 51, 188e, 240; 2026/972 od 2026-08-05 — art. 31lc, 31n, 31o; 2026/986 od 2026-08-07 — art. 42b, 159a, 189a, 189b; 2026/1007 od 2026-08-11 — art. 23e, 97, 102; 2026/26 [OD 2027-01-01: 2026/26] — art. 87a).
+**Akt:** USOZ (ustawa o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych) — t.j. Dz.U. 2025 poz. 1461 (zm. po t.j.: 2025/1537 od 2026-01-01 — art. 2, 4, 7, 7a, 19a, 20, 22, 23, 23b, 23c, 23e, 23h, 30, 31d, 40, 42d, 42f, 42i, 42j, 47c; 2025/1739 od 2026-01-01 — art. 97, 116, 132c, 132d; 2026/203 od 2026-03-05 — art. 12, 50, 87; 2026/791 od 2026-07-01 — art. 49, 50, 51, 188e, 240; 2026/972 od 2026-08-05 — art. 31lc, 31n, 31o; 2026/986 od 2026-08-07 — art. 42b, 159a, 189a, 189b; 2026/1007 od 2026-08-11 — art. 23e, 97, 102; 2026/26 [OD 2027-01-01: 2026/26] — art. 87a; 2026/1556 od 2026-12-10 — art. 66, 73, 75, 81, 86; 2026/1618 [OD 2026-12-19: 2026/1618] — art. 48, 97; 2026/1540 [OD 2027-01-01: 2026/1540] — art. 97, 131d; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 81; 2026/1703 [OD 2027-06-01: 2026/1703] — art. 97).
 **Akt:** UZL (ustawa o zawodach lekarza i lekarza dentysty) — t.j. Dz.U. 2026 poz. 37 (zm. po t.j.: 2026/203 od 2026-03-05 — art. 7; 2026/791 od 2026-07-01 — art. 3, 15b, 15d, 15f, 15g, 15h, 41a).
 **Akt:** UZPP (ustawa o zawodach pielęgniarki i położnej) — t.j. Dz.U. 2026 poz. 1628 (obwieszczenie z 19.11.2026, stan prawny na 16.11.2026; obejmuje 2026/26, 2026/203, 2026/986 i 2026/1123; art. 4 ust. 2 pkt 10 i art. 5 ust. 2 pkt 8 w brzmieniu z art. 16 ustawy 2026/1123 [OD 2027-01-01: 2026/1123]).
 **Akt:** UWM (ustawa o wyrobach medycznych) — t.j. Dz.U. 2024 poz. 1620.
-**Akt:** USIOZ (ustawa o systemie informacji w ochronie zdrowia) — t.j. Dz.U. 2026 poz. 1304.
-**Akt:** UZChZ (ustawa o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi) — t.j. Dz.U. 2025 poz. 1675 (zm. po t.j.: 2026/92 od 2026-02-12 — zakres: tekst nowelizacji w ELI; 2026/791 od 2026-07-01 — art. 21d; 2026/26 [OD 2027-01-01: 2026/26] — art. 47).
-**Akt:** o działalności leczniczej — t.j. Dz.U. 2026 poz. 156 (zm. po t.j.: 2026/972 od 2026-08-05 — art. 27a).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Akt:** USIOZ (ustawa o systemie informacji w ochronie zdrowia) — t.j. Dz.U. 2026 poz. 1304 (zm. po t.j.: 2026/1607 [OD 2027-01-04: 2026/1607] — art. 7).
+**Akt:** UZChZ (ustawa o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi) — t.j. Dz.U. 2025 poz. 1675 (zm. po t.j.: 2026/92 od 2026-02-12 — zakres: tekst nowelizacji w ELI; 2026/791 od 2026-07-01 — art. 21d; 2026/26 [OD 2027-01-01: 2026/26] — art. 47; 2026/1591 [OD 2026-12-17: 2026/1591] — bez zmiany tekstu UZChZ: zmienia art. 2 ust. 3 zd. 2 ustawy z 17.03.2021 o zmianie UZChZ (wykaz obowiązuje do 2029-06-30); 2026/1618 [OD 2026-12-19: 2026/1618] — art. 41).
+**Akt:** o działalności leczniczej — t.j. Dz.U. 2026 poz. 156 (zm. po t.j.: 2026/972 od 2026-08-05 — art. 27a; 2026/1607 [OD 2027-01-04: 2026/1607] — art. 26, 27).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (nowelizacje po t.j. i zmienione przez nie jednostki — W-2/W-4/W-5/W-6; W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 > ⛔ Moduł opisuje **wyłącznie** ustawę z 28.04.2011 r. o systemie informacji w ochronie zdrowia
 > (SIM, IKP, EDM, rejestry medyczne, dostęp do danych). **Nie** opisuje: prawa do dokumentacji
@@ -75,6 +75,8 @@ OBSŁUGA: P2 — Platforma Udostępniania On-Line… Rejestrów Medycznych (art.
          P1 — Elektroniczna Platforma Gromadzenia, Analizy i Udostępnienia… (art. 7) ← IKP, wymiana EDM
 Administrator systemów: jednostka MZ (art. 6 ust. 2, 7 ust. 2, 10 ust. 7, 40 ust. 2)
 ```
+
+- **[OD 2027-01-04: 2026/1607]** art. 7 ust. 1 pkt 20 (dodany art. 2 ustawy 2026/1607) — P1 przechowuje i udostępnia ogłoszenia, dane i informacje o konkursach ofert na udzielanie świadczeń z art. 26 ust. 4b i 4c oraz art. 27 ust. 1a, ust. 4 pkt 5 i ust. 4a ustawy o działalności leczniczej. Do 2027-01-03 art. 7 ust. 1 kończy się na pkt 19. Umieszczanie w systemie — od dnia umożliwienia przez jednostkę MZ, nie później niż po upływie 3 miesięcy od ogłoszenia ustawy 2026/1607 (art. 4 ust. 1 tej ustawy); konkursy wszczęte przed 2027-01-04 — art. 26 i 27 UDL w brzmieniu dotychczasowym (art. 3 tej ustawy).
 
 - Zakres danych o usługobiorcy: art. 4 ust. 3 (m.in. PESEL, dokument tożsamości, adresy, telefon, e-mail, opiekunowie faktyczni i pełnomocnicy, sprzeciw z rejestru transplantacyjnego, przyczyna zgonu). **Wykształcenie — wyłącznie cele statystyczne** (art. 4 ust. 4).
 - Dane z SIM, PUI, RUM–NFZ i in. **nie** podlegają udostępnieniu w trybie dostępu do informacji publicznej ani ustawy o otwartych danych (art. 5 ust. 3a; od 1.01.2027 także EPS).

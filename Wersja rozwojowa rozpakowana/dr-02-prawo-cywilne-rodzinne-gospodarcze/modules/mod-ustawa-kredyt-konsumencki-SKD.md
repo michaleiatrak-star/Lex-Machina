@@ -1,10 +1,10 @@
 # mod-ustawa-kredyt-konsumencki-SKD
 
 **Akt:** ustawa z 12.05.2011 o kredycie konsumenckim (u.k.k.) — t.j. Dz.U. 2025 poz. 1362 (zm. 2026/1206 art. 21 od 11.01.2027 — art. 5 pkt 2a lit. a, definicja instytucji pożyczkowej; nie dotyczy przepisów SKD). Dyrektywa 2023/2225 (CCD2) — sprawdź w ELI, czy ustawa transponująca została ogłoszona.
-**Inne akty:** KC — t.j. Dz.U. 2026 poz. 795 | KPC — t.j. Dz.U. 2026 poz. 468 (zm. 2026/473, 830, 1003, 1046 — w mocy, nie dotyczą art. 17 pkt 4 i art. 189; 2026/1296 — art. 17 pkt 4⁶, w brzmieniu od 2026-11-06: nowa kategoria spraw SO, pkt 4 bez zmian).
+**Inne akty:** KC — t.j. Dz.U. 2026 poz. 795 | KPC — t.j. Dz.U. 2026 poz. 468 (zm. 2026/473, 830, 1003, 1046 — w mocy, nie dotyczą art. 17 pkt 4 i art. 189; 2026/1296 — art. 17 pkt 4⁶, w brzmieniu od 2026-11-06: nowa kategoria spraw SO, pkt 4 bez zmian; 2026/1608 [OD 2027-01-03: 2026/1608] — art. 477¹⁴ § 2¹ (nowe brzmienie), § 2²–2³ (dod.) — nie dotyczy art. 17 pkt 4 i art. 189).
 **Brzmienie:** przed powołaniem pobierz z ELI (RZĄD 1): `isap_tekst` albo `https://api.sejm.gov.pl/eli/acts/DU/2025/1362/text.pdf` kanałem hosta; zmiany po t.j. — ELI, „Akty zmieniające” (akt bazowy DU/2011/715).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-13.
-**Stan prawny na dzień:** 2026-11-13 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (nowelizacje po t.j.; W-1: 2026-11-13).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 Temat dynamiczny: linia TSUE/SN zmienia się w tygodniach. Orzeczenia w tym module to snapshot — przed powołaniem sprawdź w sn.pl / curia.europa.eu / orzeczenia.ms.gov.pl.
 

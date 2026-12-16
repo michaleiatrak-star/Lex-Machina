@@ -8,13 +8,13 @@ source_policy: "RZĄD 1 only"
 
 # Przepisy wprowadzające — edukacja, nauka, rolnictwo, zdrowie
 
-**Akt:** Przepisy wprowadzające ustawę — Prawo o szkolnictwie wyższym i nauce — Dz.U. 2018 poz. 1669 (akt pierwotny, bez t.j.; 13 zmian; ELI 2026-12-02).
-**Akt:** Przepisy wprowadzające ustawę — Prawo oświatowe — Dz.U. 2017 poz. 60 (akt pierwotny, bez t.j.; 6 zmian; ELI 2026-12-02).
-**Akt:** Przepisy wprowadzające ustawy reformujące system nauki — Dz.U. 2010 poz. 620 (akt pierwotny, bez t.j.; ELI 2026-12-02).
-**Akt:** Przepisy wprowadzające reformę ustroju szkolnego — Dz.U. 1999 poz. 96 (akt pierwotny, bez t.j.; 6 zmian; ELI 2026-12-02).
-**Akt:** Przepisy wprowadzające ustawę o Krajowym Ośrodku Wsparcia Rolnictwa — Dz.U. 2017 poz. 624 (akt pierwotny, bez t.j.; ELI 2026-12-02).
-**Akt:** Przepisy wprowadzające ustawę o prawach pacjenta i Rzeczniku Praw Pacjenta, ustawę o akredytacji w ochronie zdrowia oraz ustawę o konsultantach w ochronie zdrowia — Dz.U. 2009 poz. 641 (akt pierwotny, bez t.j.; ELI 2026-12-02).
-**Akt:** Przepisy wprowadzające ustawę — Prawo farmaceutyczne, ustawę o wyrobach medycznych oraz ustawę o Urzędzie Rejestracji Produktów Leczniczych, Wyrobów Medycznych i Produktów Biobójczych — Dz.U. 2001 poz. 1382 (akt pierwotny, bez t.j.; 8 zmian; ELI 2026-12-02).
+**Akt:** PWPSWN (Przepisy wprowadzające ustawę — Prawo o szkolnictwie wyższym i nauce) — Dz.U. 2018 poz. 1669 (akt pierwotny, bez t.j.; 13 zmian; ELI 2026-12-02).
+**Akt:** PWPrOsw (Przepisy wprowadzające ustawę — Prawo oświatowe) — Dz.U. 2017 poz. 60 (akt pierwotny, bez t.j.; 6 zmian; ELI 2026-12-02).
+**Akt:** PWRSN (Przepisy wprowadzające ustawy reformujące system nauki) — Dz.U. 2010 poz. 620 (akt pierwotny, bez t.j.; ELI 2026-12-02).
+**Akt:** PWRUS (Przepisy wprowadzające reformę ustroju szkolnego) — Dz.U. 1999 poz. 96 (akt pierwotny, bez t.j.; 6 zmian; ELI 2026-12-02).
+**Akt:** PWKOWR (Przepisy wprowadzające ustawę o Krajowym Ośrodku Wsparcia Rolnictwa) — Dz.U. 2017 poz. 624 (akt pierwotny, bez t.j.; ELI 2026-12-02).
+**Akt:** PWUPP (Przepisy wprowadzające ustawę o prawach pacjenta i Rzeczniku Praw Pacjenta, ustawę o akredytacji w ochronie zdrowia oraz ustawę o konsultantach w ochronie zdrowia) — Dz.U. 2009 poz. 641 (akt pierwotny, bez t.j.; ELI 2026-12-02).
+**Akt:** PWPrFarm (Przepisy wprowadzające ustawę — Prawo farmaceutyczne, ustawę o wyrobach medycznych oraz ustawę o Urzędzie Rejestracji Produktów Leczniczych, Wyrobów Medycznych i Produktów Biobójczych) — Dz.U. 2001 poz. 1382 (akt pierwotny, bez t.j.; 8 zmian; ELI 2026-12-02).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Odczyt z tekstów ELI (tekst pierwotny); po zmianach potwierdź brzmienie przed powołaniem.
 **Stan prawny na dzień:** 2026-12-02 (weryfikacja w ELI (verified_on); zmiany późniejsze sprawdź w ELI).
 

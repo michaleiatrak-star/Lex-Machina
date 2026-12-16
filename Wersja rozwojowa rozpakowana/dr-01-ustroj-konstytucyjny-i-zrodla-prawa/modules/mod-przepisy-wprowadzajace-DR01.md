@@ -8,11 +8,11 @@ source_policy: "RZĄD 1 only"
 
 # Przepisy wprowadzające — ustrój: Kodeks wyborczy, Trybunał Konstytucyjny, ordery
 
-**Akt:** Przepisy wprowadzające ustawę — Kodeks wyborczy — Dz.U. 2011 poz. 113 (akt pierwotny, bez t.j.; 5 zmian; ELI 2026-12-02).
-**Akt:** Przepisy wprowadzające ustawę o organizacji i trybie postępowania przed Trybunałem Konstytucyjnym oraz ustawę o statusie sędziów Trybunału Konstytucyjnego — Dz.U. 2016 poz. 2074 (akt pierwotny, bez t.j.; ELI 2026-12-02).
-**Akt:** Przepisy wprowadzające ustawę o orderach i odznaczeniach — Dz.U. 1992 poz. 451 (akt pierwotny; status ELI: akt jednorazowy; ELI 2026-12-02).
+**Akt:** PwKwyb (Przepisy wprowadzające ustawę — Kodeks wyborczy) — akt pierwotny, bez t.j.: Dz.U. 2011 poz. 113 (5 zmian, ostatnia 2014/1072; bez t.j. i bez nowych zmian w ELI 2026-12-16).
+**Akt:** PwTk (Przepisy wprowadzające ustawę o organizacji i trybie postępowania przed Trybunałem Konstytucyjnym oraz ustawę o statusie sędziów Trybunału Konstytucyjnego) — akt pierwotny, bez t.j.: Dz.U. 2016 poz. 2074 (1 zmiana: 2018/849; bez t.j. i bez nowych zmian w ELI 2026-12-16).
+**Akt:** PwOrd (Przepisy wprowadzające ustawę o orderach i odznaczeniach) — akt pierwotny, bez t.j.: Dz.U. 1992 poz. 451 (status ELI: akt jednorazowy; 2 zmiany, ostatnia 2001/1070; bez nowych zmian w ELI 2026-12-16).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Odczyt z tekstów ELI (tekst pierwotny); zmiany sprawdź w aktach zmieniających.
-**Stan prawny na dzień:** 2026-12-02 (weryfikacja w ELI (verified_on); zmiany późniejsze sprawdź w ELI).
+**Stan prawny na dzień:** 2026-12-16 (status aktów i akty zmieniające sprawdzone w ELI 2026-12-16; treść odczytana 2026-12-02 (verified_on); zmiany późniejsze sprawdź w ELI).
 
 ## 1. Kodeks wyborczy (2011)
 

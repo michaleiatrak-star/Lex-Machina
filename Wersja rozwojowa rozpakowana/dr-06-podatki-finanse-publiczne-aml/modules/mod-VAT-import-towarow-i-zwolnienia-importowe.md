@@ -1,13 +1,13 @@
 # Moduł — VAT: import towarów — wymiar i pobór (Dział VII, art. 33–40), procedura uproszczona art. 33a, miejsce świadczenia przy imporcie (art. 26a), zwolnienia z tytułu importu (Dział VIII rozdz. 3, art. 45–82a)
 
-**Akt:** OP — t.j. Dz.U. 2026 poz. 622 (zm. po t.j.: 2026/1154 od 2026-09-16 — art. 299; 2026/825 od 2026-09-24 — art. 14i, 14j; 2026/846 od 2026-10-01 — art. 11j, 12, 14b, 17, 17a, 18c, 21, 23v, 52, 59, 60, 62, 62b, 63, 67a, 67d, 74, 75, 76b, 77; 2026/875 [OD 2027-01-01: 2026/875] — art. 67a; 2026/1098 [OD 2027-01-01: 2026/1098] — art. 3b, 297, 298, 299, 299c, 306; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 119zg).
-**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 [OD 2026-11-18: 2026/1446] — art. 1, 2, 33, 33a, 33b, 34, 41, 52, 138i).
+**Akt:** OP — t.j. Dz.U. 2026 poz. 622 (zm. po t.j.: 2026/1154 od 2026-09-16 — art. 299; 2026/825 od 2026-09-24 — art. 14i, 14j; 2026/846 od 2026-10-01 — art. 11j, 12, 14b, 17, 17a, 18c, 21, 23v, 52, 59, 60, 62, 62b, 63, 67a, 67d, 74, 75, 76b, 77; 2026/875 [OD 2027-01-01: 2026/875] — art. 67a; 2026/1098 [OD 2027-01-01: 2026/1098] — art. 3b, 297, 298, 299, 299c, 306; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 299; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 119zg).
+**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 od 2026-11-18 — art. 2, 33, 33a, 33b, 41 (art. 34, 52, 138i od 2026-11-04, art. 7 noweli); 2026/1556 od 2026-12-10 — art. 43; 2026/1509 [OD 2027-01-01: 2026/1509] — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o; 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109).
 **Akt:** Akcyza (ustawa o podatku akcyzowym) — t.j. Dz.U. 2026 poz. 412.
-**Akt:** UKAS (ustawa o Krajowej Administracji Skarbowej) — t.j. Dz.U. 2026 poz. 1492.
-**Akt:** UWT (ustawa o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi) — t.j. Dz.U. 2023 poz. 2151 (zm. po t.j.: 2026/875 [OD 2027-01-01: 2026/875] — art. 18).
+**Akt:** UKAS (ustawa o Krajowej Administracji Skarbowej) — t.j. Dz.U. 2026 poz. 1492 (zm. po t.j.: 2026/1669 [OD 2026-12-26: 2026/1669] — art. 48, 48b; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 2, 14; 2026/1509 [OD 2029-07-01: 2026/1509] — art. 62, 84).
+**Akt:** UWT (ustawa o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi) — t.j. Dz.U. 2023 poz. 2151 (zm. po t.j.: 2026/875 [OD 2027-01-01: 2026/875] — art. 18; 2026/1703 [OD 2027-06-01: 2026/1703] — art. 2¹, 9², 9³, 9⁶, 9⁷, 12, 13, 13¹, 13¹ᵃ, 13¹ᵇ, 13², 13³, 14, 14¹, 15, 21, 45², 45⁴, 45⁵, 46 (art. 13 ust. 1d — po upływie 18 mies., art. 13 ust. 1c i 45⁵ pkt 2 — po upływie 24 mies. od ogłoszenia 2026-12-15, art. 9 noweli); 2026/1703 [OD 2028-01-01: 2026/1703] — art. 11¹).
 **Akt:** UTyt (ustawa o ochronie zdrowia przed następstwami używania tytoniu) — t.j. Dz.U. 2026 poz. 1214.
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14; W-2/W-4–W-6: nowelizacje po t.j. i ich przepisy przejściowe — 2026-12-16).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 > **Akt:** ustawa z 11.03.2004 o podatku od towarów i usług — **t.j. Dz.U. 2026 poz. 1263**.
 > ⚠️ t.j. 2026/1263 OBEJMUJE Dz.U. 2025 poz. 894, 896, 1203, 1541, 1811; Dz.U. 2026 poz. 507 (⛔ art. 6 — art. 96 ust. 3e–3f — w życie dopiero 1.11.2028, art. 31 pkt 4; do tej daty NIE stosować), 846. ⏳ Po t.j.: Dz.U. 2026 poz. 1270 [OD 2027-01-01: 2026/1270] — sprawdź w ELI przed każdym powołaniem.
@@ -81,8 +81,14 @@
 
 ⭐ art. 33 ust. 2–3 — organ celny OKREŚLA podatek w drodze decyzji,
   gdy kwota w zgłoszeniu jest nieprawidłowa.
-⭐ art. 33b — DEKLARACJA IMPORTOWA (VAT-IM, VAT-IM/A) przy odprawie
-  scentralizowanej.
+⭐ art. 33b — DEKLARACJA IMPORTOWA przy odprawie scentralizowanej;
+  w brzmieniu od 2026-11-18 (2026/1446): ust. 1a — przy zgłoszeniu przez
+  przedstawiciela pośredniego deklarację składa podatnik, na rzecz
+  którego składane jest zgłoszenie; ust. 2 — składana za pomocą środków
+  komunikacji elektronicznej; ust. 2a — zakres danych; ust. 5 — nowa
+  delegacja (dotychczasowe rozporządzenie z art. 33b ust. 5 — wzory
+  VAT-IM — traci moc, art. 6 noweli). Deklaracje za okresy sprzed
+  2026-11-18 — przepisy dotychczasowe (art. 2 noweli).
 ⭐ art. 34–37 — decyzje organu celnego, korekty, zabezpieczenia.
 ⭐ art. 38–40 — odpowiednie stosowanie przepisów celnych; zwrot podatku
   nienależnie pobranego. ⛔ Zweryfikuj zakres odesłania w ISAP przed
@@ -100,7 +106,9 @@
   środków.
 
 ⭐⭐ WARUNKI (art. 33a ust. 2 i n.) — sprawdzaj ŁĄCZNIE:
-  □ status **zarejestrowanego podatnika VAT CZYNNEGO**
+  □ status **zarejestrowanego podatnika VAT CZYNNEGO** (ust. 1;
+    ust. 2 pkt 1 lit. b — „potwierdzenie zarejestrowania” — uchylona
+    w brzmieniu od 2026-11-18, 2026/1446: dokumentu już się nie składa)
   □ przedstawienie naczelnikowi urzędu celno-skarbowego zaświadczeń
     o BRAKU ZALEGŁOŚCI we wpłatach należnych podatków oraz składek
     na ubezpieczenie społeczne (⭐ zaświadczenia mają ograniczony
@@ -230,11 +238,12 @@
   zastosował wprost wykładnię TSUE z C-405/24, uwzględniając skargę
   spółki obsługującej celnie import paczek dla odbiorców w Polsce i w
   innych państwach UE. Potwierdzone 3+ źródłami (studio.pwc.pl, mddp.pl,
-  lex4you.pl) — BEZPIECZNE do powołania. ⚠️ NIE POTWIERDZONE w tej
-  sesji: czy przepis krajowy (art. 52 ust. 1) został formalnie
-  ZNOWELIZOWANY w ślad za tym wyrokiem, czy funkcjonuje nadal w
-  brzmieniu niezgodnym (z obowiązkiem prounijnej wykładni przez organy)
-  — sprawdź aktualny stan w ELI (RZĄD 1) przed powołaniem w piśmie.
+  lex4you.pl) — BEZPIECZNE do powołania. ✅ art. 52 ust. 1 w brzmieniu
+  od 2026-11-04 (2026/1446, art. 1 pkt 7 i art. 7 noweli): z wprowadzenia
+  do wyliczenia SKREŚLONO wyrazy „przebywającej na terytorium kraju” —
+  ustawa nie wymaga już przebywania odbiorcy w Polsce. Dla importu
+  sprzed 2026-11-04 — dotychczasowe brzmienie z wykładnią prounijną
+  (C-405/24, I FSK 110/21).
 
 ⭐ art. 53–80 — kazuistyka zwolnień celowych (m.in. towary dla
   organizacji charytatywnych, dla osób niepełnosprawnych, próbki,

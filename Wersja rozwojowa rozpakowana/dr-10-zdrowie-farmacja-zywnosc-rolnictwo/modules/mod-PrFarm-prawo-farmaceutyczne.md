@@ -1,16 +1,16 @@
 # Moduł [AA] — Prawo Farmaceutyczne
 
-**Akt:** PrFarm (Prawo farmaceutyczne) — t.j. Dz.U. 2026 poz. 612 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 75, 83; 2026/1004 od 2026-08-27 — art. 72; 2026/1079 od 2026-09-10 — art. 37av, 37ava, 42, 70, 96, 103).
+**Akt:** PrFarm (Prawo farmaceutyczne) — t.j. Dz.U. 2026 poz. 612 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 75, 83; 2026/1004 od 2026-08-27 — art. 72; 2026/1079 od 2026-09-10 — art. 37av, 37ava, 42, 70, 96, 103; 2026/1518 od 2026-12-03 — art. 94a, 108, 129b).
 **Akt:** URef (ustawa o refundacji leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych) — t.j. Dz.U. 2026 poz. 253 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 38d, 38e).
 **Akt:** UIA (ustawa o izbach aptekarskich) — t.j. Dz.U. 2025 poz. 1693.
-**Akt:** UDL (ustawa o działalności leczniczej) — t.j. Dz.U. 2026 poz. 156 (zm. po t.j.: 2026/972 od 2026-08-05 — art. 27a).
+**Akt:** UDL (ustawa o działalności leczniczej) — t.j. Dz.U. 2026 poz. 156 (zm. po t.j.: 2026/972 od 2026-08-05 — art. 27a; 2026/1607 [OD 2027-01-04: 2026/1607] — art. 26, 27).
 **Akt:** UPP (ustawa o prawach pacjenta i Rzeczniku Praw Pacjenta) — t.j. Dz.U. 2024 poz. 581 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 7, 10, 14, 26, 30a, 30b, 35; 2026/26 [OD 2027-01-01: 2026/26] — art. 28).
-**Akt:** USOZ (ustawa o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych) — t.j. Dz.U. 2025 poz. 1461 (zm. po t.j.: 2025/1537 od 2026-01-01 — art. 2, 4, 7, 7a, 19a, 20, 22, 23, 23b, 23c, 23e, 23h, 30, 31d, 40, 42d, 42f, 42i, 42j, 47c; 2025/1739 od 2026-01-01 — art. 97, 116, 132c, 132d; 2026/203 od 2026-03-05 — art. 12, 50, 87; 2026/791 od 2026-07-01 — art. 49, 50, 51, 188e, 240; 2026/972 od 2026-08-05 — art. 31lc, 31n, 31o; 2026/986 od 2026-08-07 — art. 42b, 159a, 189a, 189b; 2026/1007 od 2026-08-11 — art. 23e, 97, 102; 2026/26 [OD 2027-01-01: 2026/26] — art. 87a).
+**Akt:** USOZ (ustawa o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych) — t.j. Dz.U. 2025 poz. 1461 (zm. po t.j.: 2025/1537 od 2026-01-01 — art. 2, 4, 7, 7a, 19a, 20, 22, 23, 23b, 23c, 23e, 23h, 30, 31d, 40, 42d, 42f, 42i, 42j, 47c; 2025/1739 od 2026-01-01 — art. 97, 116, 132c, 132d; 2026/203 od 2026-03-05 — art. 12, 50, 87; 2026/791 od 2026-07-01 — art. 49, 50, 51, 188e, 240; 2026/972 od 2026-08-05 — art. 31lc, 31n, 31o; 2026/986 od 2026-08-07 — art. 42b, 159a, 189a, 189b; 2026/1007 od 2026-08-11 — art. 23e, 97, 102; 2026/26 [OD 2027-01-01: 2026/26] — art. 87a; 2026/1556 od 2026-12-10 — art. 66, 73, 75, 81, 86; 2026/1618 [OD 2026-12-19: 2026/1618] — art. 48, 97; 2026/1540 [OD 2027-01-01: 2026/1540] — art. 97, 131d; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 81; 2026/1703 [OD 2027-06-01: 2026/1703] — art. 97).
 **Akt:** UWM (ustawa o wyrobach medycznych) — t.j. Dz.U. 2024 poz. 1620.
 **Akt:** UBZZ (ustawa o bezpieczeństwie żywności i żywienia) — t.j. Dz.U. 2026 poz. 1399.
 **Akt:** UPB (ustawa o produktach biobójczych) — t.j. Dz.U. 2026 poz. 1502 (obwieszczenie z 6.11.2026, stan prawny na 2026-11-05; obejmuje 2025/1716 — art. 3, 7, 8, 11, 12, 13, 17, 19, 20, 21, 23, 24, 26, 27, 28, 29, 30, i 2025/1709 — art. 6, 6a, 45, 45a; poza t.j.: art. 2–6 ustawy 2025/1716 i art. 15 ustawy 2025/1709; brak zmian po t.j. — ELI 2026-11-19).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (nowelizacje po t.j. i zmienione przez nie jednostki — W-2/W-4/W-5/W-6; W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Standard jakości:** stosuj `prawo-polskie-v2/krajowe/shared/MODULE-STANDARD-POLISH-LAW.md` oraz `prawo-polskie-v2/krajowe/shared/POLISH-LAW-COMPLETENESS-MATRIX.md`.
 **Zakres:** Dopuszczanie produktów leczniczych do obrotu (pozwolenie, import
@@ -111,10 +111,9 @@ roszczenia procesowe → `prawo-polskie-v2/krajowe/shared/TERM-CALC.md`, `shared
 | Dz.U. 2025 poz. 1416 | Zmiany PF — weryfikuj pełny zakres w ELI (RZĄD 1) |
 | Dz.U. 2025 poz. 1537 | Zmiany podstawowych warunków prowadzenia apteki (rozp. MZ) |
 
-### Reklama aptek (art. 94a PF) — PRZEŁOMOWA ZMIANA
-- **Wyrok TSUE z 19.06.2025, C-200/2024:** całkowity zakaz reklamy aptek narusza dyrektywę 2000/31/WE oraz swobodę przedsiębiorczości.
-- **Projekt nowelizacji art. 94a PF** (stan: projekt rządowy, planowane przyjęcie przez RM — III kw. 2026) — zakaz ma być zastąpiony ograniczonym systemem reklamy neutralnej/obiektywnej.
-- ⚠️ Do czasu wejścia w życie nowelizacji — **art. 94a PF (zakaz) nadal obowiązuje.** Weryfikuj status projektu: legislacja.rcl.gov.pl / gov.pl
+### Reklama aptek (art. 94a PF) — w brzmieniu od 2026-12-03 (2026/1518)
+- Całkowity zakaz reklamy aptek i punktów aptecznych obowiązywał do 2026-12-02. Od 2026-12-03 art. 94a ust. 1 definiuje reklamę apteki, ust. 1b–1d wyznaczają jej zakazane formy, ust. 1a utrzymuje zakaz reklamy placówek obrotu pozaaptecznego tylko co do produktów leczniczych; kara z art. 129b — do 1 000 000 zł. Szczegóły i przepisy przejściowe (art. 2 ustawy 2026/1518): sekcja „REKLAMA APTEK” niżej.
+- Kontekst (niezweryfikowany w ELI): wyrok TSUE C-200/2024 z 19.06.2025 — sprawdź w EUR-Lex/CURIA przed powołaniem.
 
 ### Planowana deregulacja PF (projekt UDER114)
 - Zmiany dotyczące aptek, kar GIF, badań jakościowych, przedłużania pozwoleń na dopuszczenie, wymagań wobec Osób Wykwalifikowanych.
@@ -336,26 +335,53 @@ TRYB:
   ↓ [30 dni] skarga do WSA → NSA
 ```
 
-## REKLAMA APTEK — STAN NA DZIEŃ WERYFIKACJI (22.05.2026)
+## REKLAMA APTEK — art. 94a i 129b PF w brzmieniu od 2026-12-03 (2026/1518)
 ```
-OBECNY STAN: art. 94a PF (zakaz) NADAL OBOWIĄZUJE
+STAN OD 2026-12-03 (ustawa 2026/1518, art. 1 pkt 1 i 3; wejście w życie — art. 3):
+  → Całkowity zakaz reklamy aptek i punktów aptecznych (art. 94a ust. 1 w brzmieniu
+    do 2026-12-02) NIE OBOWIĄZUJE; reklama apteki/punktu dozwolona w granicach ust. 1b.
+  → art. 94a ust. 1 — definicja reklamy apteki lub punktu aptecznego (zachęcanie do
+    skorzystania z oferty w celu zwiększenia sprzedaży asortymentu, usług, świadczeń
+    lub programów wynikających z przepisów prawa)
+  → art. 94a ust. 1a — zakaz reklamy placówek obrotu pozaaptecznego i ich działalności
+    odnoszącej się do produktów leczniczych (wyroby medyczne skreślone od 2026-12-03)
+  → art. 94a ust. 1b pkt 1–8 — reklama apteki/punktu NIE MOŻE: oferować korzyści za nabycie
+    asortymentu lub skorzystanie z usług; być reklamą porównawczą (art. 16 ust. 3 UZNK);
+    kierować się do osób poniżej 18 lat ani używać ich wizerunku lub głosu; wykorzystywać
+    wizerunku/głosu osób znanych publicznie lub z wykształceniem medycznym (ani ich zaleceń);
+    wykorzystywać wizerunku/głosu farmaceutów z naruszeniem zasad wykonywania zawodu;
+    sugerować pogorszenia zdrowia przy nieskorzystaniu z oferty; być reklamą z art. 16
+    ust. 1 pkt 1–3 UZNK; być łączona z informacjami niezwiązanymi z działalnością apteki
+  → art. 94a ust. 1c — zakazy z ust. 1b niezależnie od tego, czy reklamę prowadzi,
+    finansuje lub organizuje podmiot prowadzący aptekę czy podmiot trzeci;
+    ust. 1d — wizerunek lub głos faktycznej osoby albo wygenerowany cyfrowo
+  → art. 94a ust. 2 — nadzór WIF; ust. 3 — decyzja WIF nakazująca zaprzestanie prowadzenia,
+    finansowania lub organizowania reklamy naruszającej ust. 1a lub 1b; może nakazać
+    publikację decyzji, sprostowanie reklamy lub usunięcie naruszeń; ust. 4 — rygor
+    natychmiastowej wykonalności
+  → art. 108 ust. 4 pkt 7 lit. c — decyzje Inspekcji Farmaceutycznej także w zakresie
+    reklamy placówek obrotu pozaaptecznego i ich działalności
 
-WYROK TSUE C-200/2024 (19.06.2025):
-  → TSUE uznał, że całkowity zakaz reklamy aptek narusza:
-    - Dyrektywę 2000/31/WE (handel elektroniczny)
-    - Swobodę przedsiębiorczości (art. 49 TFUE)
-  → Polska ma obowiązek dostosowania prawa
+SANKCJE (art. 129b w brzmieniu od 2026-12-03):
+  → ust. 1 — kara pieniężna do 1 000 000 zł za prowadzenie, finansowanie lub organizowanie
+    reklamy z naruszeniem art. 94a ust. 1a lub 1b (do 2026-12-02: do 50 000 zł)
+  → ust. 1a — do 1 000 000 zł za niewykonanie nakazu z art. 94a ust. 3 albo ponowną
+    reklamę objętą decyzją
+  → ust. 1b — naruszenie ust. 1b dotyczące kilku aptek/punktów: kara odrębnie za każdą
+  → ust. 2 — nakłada WIF decyzją; kryteria: okres, stopień, okoliczności naruszenia,
+    uprzednie naruszenia, możliwości finansowe podmiotu
 
-PROJEKT NOWELIZACJI:
-  → Planowane uchylenie art. 94a i zastąpienie ograniczonym systemem reklamy
-    neutralnej / obiektywnej
-  → Status: projekt rządowy; planowane przyjęcie przez RM III kw. 2026
-  → ⚠️ Do czasu wejścia w życie — zakaz reklamy OBOWIĄZUJE
-  → Weryfikuj: legislacja.rcl.gov.pl / gov.pl (projekt UDER114)
+PRZEPISY PRZEJŚCIOWE (art. 2 ustawy 2026/1518):
+  → ust. 1 — postępowania z art. 94a ust. 3 i art. 129b (brzmienie dotychczasowe) wszczęte
+    i niezakończone decyzją ostateczną przed 2026-12-03, dotyczące reklamy aptek i punktów
+    aptecznych oraz placówek obrotu pozaaptecznego w zakresie wyrobów medycznych —
+    UMORZENIE (decyzja o umorzeniu bez uzasadnienia)
+  → ust. 2 — takie postępowania dotyczące reklamy placówek obrotu pozaaptecznego
+    w zakresie produktów leczniczych — przepisy dotychczasowe
 
-RYZYKO: postępowania GIF/WIF za naruszenie art. 94a PF mimo wyroku TSUE —
-  rozważ powołanie się na wyrok TSUE i bezpośrednią skuteczność dyrektywy
-  (weryfikuj aktualną linię NSA przed powołaniem: orzeczenia-sadowe-v2)
+KONTEKST (wcześniejsza wersja modułu; niezweryfikowane w ELI): wyrok TSUE C-200/2024
+  z 19.06.2025 (zakaz reklamy aptek a dyrektywa 2000/31/WE i art. 49 TFUE) — sygnaturę,
+  datę i tezę sprawdź w EUR-Lex/CURIA przed powołaniem.
 ```
 
 ## REFUNDACJA I CENY
@@ -414,8 +440,10 @@ TRYB: skarga do OIA → postępowanie wyjaśniające → rozprawa → orzeczenie
 Szanse: [0–100%]
 IN PLUS: uchybienie proceduralne WIF, brak spełnienia przesłanek cofnięcia (art. 103),
          upływ terminu na wydanie decyzji (bezczynność), kryterium demograficzne
-         niezastosowane prawidłowo, wyrok TSUE jako argument przy reklamie
-IN MINUS: udokumentowane naruszenie art. 94a / warunków PF, utrata prawa wyk. zawodu,
+         niezastosowane prawidłowo; przy reklamie aptek — zakres art. 94a ust. 1b
+         od 2026-12-03 i umorzenie spraw wszczętych przed tą datą (art. 2 ust. 1
+         ustawy 2026/1518)
+IN MINUS: udokumentowane naruszenie art. 94a ust. 1a/1b / warunków PF, utrata prawa wyk. zawodu,
           wielokrotne wezwania do usunięcia naruszeń zignorowane
 
 BENCHMARKING:

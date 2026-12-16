@@ -8,7 +8,7 @@ source_policy: "RZĄD 1 only"
 
 # Nazwy pochodzenia, oznaczenia geograficzne, gwarantowane tradycyjne specjalności, lista produktów tradycyjnych
 
-**Akt:** ustawa o rejestracji i ochronie nazw pochodzenia, oznaczeń geograficznych oraz gwarantowanych tradycyjnych specjalności produktów rolnych i środków spożywczych, win lub napojów spirytusowych oraz o produktach tradycyjnych — Dz.U. 2023 poz. 588 (akt pierwotny, bez t.j.; w życie 28.04.2023; bez zmian, ELI 2026-12-02; akt wykonawczy Dz.U. 2023 poz. 1479).
+**Akt:** UNPOG (ustawa o rejestracji i ochronie nazw pochodzenia, oznaczeń geograficznych oraz gwarantowanych tradycyjnych specjalności produktów rolnych i środków spożywczych, win lub napojów spirytusowych oraz o produktach tradycyjnych) — Dz.U. 2023 poz. 588 (akt pierwotny, bez t.j.; w życie 28.04.2023; bez zmian i bez t.j., ELI 2026-12-16; akt wykonawczy Dz.U. 2023 poz. 1479).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z tekstem ELI DU/2023/588 (2026-12-02).
 **Stan prawny na dzień:** 2026-12-02 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 

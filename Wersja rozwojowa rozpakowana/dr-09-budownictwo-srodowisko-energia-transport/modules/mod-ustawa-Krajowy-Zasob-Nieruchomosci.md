@@ -1,13 +1,13 @@
 # Ustawa o Krajowym Zasobie Nieruchomości (KZN) v1.0.0 (dodany 2026-10-20)
 
-**Akt:** PrBud (Prawo budowlane) — t.j. Dz.U. 2026 poz. 524 (zm. po t.j.: 2026/605 od 2026-05-21 — art. 64; 2026/646 od 2026-05-29 — art. 33; 2026/1161 od 2026-10-02 — art. 1, 2, 12, 96, 99; 2026/1347 od 2026-10-17 — art. 9, 9a).
+**Akt:** PrBud (Prawo budowlane) — t.j. Dz.U. 2026 poz. 524 (zm. po t.j.: 2026/605 od 2026-05-21 — art. 64; 2026/646 od 2026-05-29 — art. 33; 2026/1161 od 2026-10-02 — art. 1, 2, 12, 96, 99; 2026/1347 [OD 2027-10-17: 2026/1347] — art. 9a).
 **Akt:** UL (ustawa o lasach) — t.j. Dz.U. 2026 poz. 663.
-**Akt:** UGN (ustawa o gospodarce nieruchomościami) — t.j. Dz.U. 2026 poz. 399 (zm. po t.j.: 2026/912 od 2026-07-31 — art. 10; 2026/875 [OD 2027-01-01: 2026/875] — art. 93).
+**Akt:** UGN (ustawa o gospodarce nieruchomościami) — t.j. Dz.U. 2026 poz. 399 (zm. po t.j.: 2026/912 od 2026-07-31 — art. 10; 2026/875 [OD 2027-01-01: 2026/875] — art. 93; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 37).
 **Akt:** UPZP (ustawa o planowaniu i zagospodarowaniu przestrzennym) — t.j. Dz.U. 2026 poz. 538 (zm. po t.j.: 2026/781 od 2026-07-01 — art. 1, 2, 8f, 8g, 8h, 14, 15, 17, 20, 37ea, 37eb, 37eba, 37ebb, 37ec, 37ed, 37ee, 37eea, 37ef, 37efa, 37g; 2026/912 od 2026-07-31 — art. 8e, 17, 38b; 2026/864 od 2026-10-01 — art. 53).
-**Akt:** UKZN (ustawa o Krajowym Zasobie Nieruchomości) — t.j. Dz.U. 2026 poz. 1299.
+**Akt:** UKZN (ustawa o Krajowym Zasobie Nieruchomości) — t.j. Dz.U. 2026 poz. 1299 (zm. po t.j.: 2026/1542 [OD 2027-01-01: 2026/1542] — art. 10).
 **Akt:** KPA (Kodeks postępowania administracyjnego) — t.j. Dz.U. 2025 poz. 1691.
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: terminy, progi i kwoty porównane z t.j.).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 > ⛔ Moduł dotyczy wyłącznie ustawy z 20.07.2017 o KZN. **Nie** zastępuje ugn
 > (`dr-09/mod-UGN-gospodarka-nieruchomosciami.md`) — ugn stosuje się tylko tam, gdzie ustawa o KZN
@@ -24,7 +24,7 @@
 
 ✅ [VER: ELI DU/2026/1299 text.pdf, RZĄD 1, 2026-10-20]
 
-✅ [VER: ELI DU/2017/1529 /references — „Akty zmieniające", RZĄD 1, 2026-10-20] — ostatnie zmiany: DU/2026/39 (w życie 28.01.2026), DU/2026/426 (14.04.2026), DU/2026/986 (7.08.2026) — **wszystkie uwzględnione w t.j.**; po t.j. brak aktów zmieniających w ELI na dzień odczytu.
+✅ [VER: ELI DU/2017/1529 /references — „Akty zmieniające", RZĄD 1, 2026-10-20] — ostatnie zmiany: DU/2026/39 (w życie 28.01.2026), DU/2026/426 (14.04.2026), DU/2026/986 (7.08.2026) — **wszystkie uwzględnione w t.j.**; po t.j. brak aktów zmieniających w ELI na dzień odczytu. W-2 2026-12-16: po t.j. — 2026/1542 [OD 2027-01-01: 2026/1542] (art. 18 ustawy z 22.10.2026 o zmianie ustawy o wspieraniu nowych inwestycji): art. 10 ust. 3 pkt 5 lit. f — skreślenie informacji o położeniu w specjalnej strefie ekonomicznej (ustawa o SSE traci moc z dniem 31.12.2027 — art. 29–30 ustawy 2026/1542).
 
 ⚠️ **Granice tej weryfikacji — czytaj przed użyciem w sprawie:**
 - Odczytany jest **tekst ustawy** (t.j. 2026 poz. 1299). Art. 112–128 (zmiany w innych ustawach) są w t.j. „pominięte".
@@ -78,7 +78,7 @@ Przepisy o nieruchomościach stosuje się odpowiednio do **części** i **udzia�
 
 ### 3.1 Wykazy (art. 10, 16–19)
 - Sporządzają: właściwe organy i spółki SP (art. 10 ust. 1). **Nie** zamieszcza się: pasa drogowego, wód płynących/stojących, nieruchomości Poczty Polskiej dla usług powszechnych, infrastruktury kolejowej, dworców (art. 10 ust. 1a).
-- Treść: EGiB, KW, MPZP / plan ogólny, WZ, stan prawny (obciążenia, roszczenia, postępowania), pozwolenia, ograniczenia środowiskowe itd. (art. 10 ust. 2–7). Wzór — rozporządzenie (art. 17).
+- Treść: EGiB, KW, MPZP / plan ogólny, WZ, stan prawny (obciążenia, roszczenia, postępowania), pozwolenia, ograniczenia środowiskowe itd. (art. 10 ust. 2–7). Art. 10 ust. 3 pkt 5 lit. f (położenie na terenie SSE lub w sąsiedztwie) — do 2026-12-31; [OD 2027-01-01: 2026/1542] uchylona. Wzór — rozporządzenie (art. 17).
 - **Terminy:** stan na 31.12; starosta → wojewoda do **31.01** (art. 18 ust. 1); wojewoda sprawdza w **60 dni** (art. 18 ust. 2), wezwanie do uzupełnienia **21 dni** (art. 18 ust. 4); po pozytywnej weryfikacji starosta przekazuje do KZN niezwłocznie (art. 18a ust. 1). KOWR, AMW, spółki SP → KZN do **31.01** (art. 18a ust. 2); Prezes KZN sprawdza w 60 dni, wezwanie 21 dni (art. 19 ust. 1–2).
 - Do **30.04** Prezes KZN informuje spółkę SP, o które nieruchomości wystąpi w danym roku; wniosek o nieruchomość spoza informacji jest **bezskuteczny** (art. 18a ust. 3).
 

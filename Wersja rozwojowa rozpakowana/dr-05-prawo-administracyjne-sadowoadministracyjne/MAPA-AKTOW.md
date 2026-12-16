@@ -19,7 +19,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt → moduł**. Histo
 | Ustawa o dostępie do informacji publicznej (UDIP) | Dz.U. 2022 poz. 902 t.j. ze zm. | `mod-UDIP-dostep-informacji-publicznej` | ✅ aktywny |
 | Ustawa o otwartych danych i ponownym wykorzystywaniu informacji sektora publicznego | Dz.U. 2023 poz. 1524 t.j. ze zm. | `mod-UDIP-dostep-informacji-publicznej` | ✅ aktywny |
 | Ustawa o cudzoziemcach | Dz.U. 2025 poz. 1079 t.j. ze zm. | `mod-ustawa-cudzoziemcy` | ✅ aktywny; fresh gate |
-| Ustawa o warunkach dopuszczalności powierzania pracy cudzoziemcom | Dz.U. 2025 poz. 621 ze zm. | `mod-ustawa-cudzoziemcy-zatrudnianie` | ✅ aktywny; fresh gate |
+| Ustawa o warunkach dopuszczalności powierzania pracy cudzoziemcom | Dz.U. 2026 poz. 1603 t.j. (akt pierwotny Dz.U. 2025 poz. 621; ELI 2026-12-16) | `mod-ustawa-cudzoziemcy-zatrudnianie` | ✅ aktywny; fresh gate |
 | Ustawa o udzielaniu cudzoziemcom ochrony na terytorium RP | Dz.U. 2026 poz. 862 t.j. ze zm. | `mod-ustawa-cudzoziemcy` | ✅ aktywny; fresh gate |
 | Reżim ochrony czasowej obywateli Ukrainy po zmianach z 2026 r. | ustawy właściwe dla ochrony cudzoziemców i pracy cudzoziemców; temporalność sprawdzana na dzień zdarzenia | `mod-ustawa-cudzoziemcy` + `mod-ustawa-cudzoziemcy-zatrudnianie` | ✅ routing aktualny; fresh gate |
 | Ustawa o skardze na naruszenie prawa strony do rozpoznania sprawy bez nieuzasadnionej zwłoki | Dz.U. 2023 poz. 1725 t.j. | `mod-ustawa-skargi-przewleklosc-dostep-sadu` + DR-01 `mod-przewleklosc-current-state-COV.md` | 🟢 B+/COV |
@@ -67,10 +67,11 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt → moduł**. Histo
 | DU/2024/1411 | — | — | 1 |
 | DU/2024/1688 | DU/2025/1794 (od 2025-12-18) | — | 1 |
 | DU/2025/428 | — | — | 1 |
-| DU/2025/621 | akt bazowy — t.j. DU/2026/1603 | nowszy t.j.: DU/2026/1603 | 1 |
+| DU/2025/621 | akt bazowy — t.j. DU/2026/1603 | — | 1 |
 | DU/2025/1158 | — | — | 1 |
 | DU/2025/1691 | — | — | 27 |
 | DU/2026/143 | DU/2026/846 (od 2026-06-26) | — | 24 |
 | DU/2026/760 | — | — | 1 |
 | DU/2026/1311 | — | — | 3 |
+| DU/2026/1603 | — | — | 1 |
 <!-- migawka:koniec -->

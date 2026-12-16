@@ -1,7 +1,8 @@
 # Moduł — Świadczenia rodzinne
 
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Akt:** ŚwRodz (ustawa o świadczeniach rodzinnych) — t.j. Dz.U. 2026 poz. 1240 (zm. po t.j.: 2026/1542 [OD 2027-12-31: 2026/1542] — art. 3 pkt 1 lit. c tiret dziewiętnaste uchylone (dochody z działalności w specjalnej strefie ekonomicznej); nie dotyczy kwalifikatorów modułu).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (nowelizacje po t.j.; W-1: 2026-11-14; W-1: terminy, progi i kwoty porównane z t.j.).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Status:** moduł klasy kancelaryjnej — poziom DR-03
 

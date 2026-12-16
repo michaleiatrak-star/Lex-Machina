@@ -8,8 +8,8 @@ source_policy: "RZĄD 1 only"
 
 # Homologacja pojazdów i silników maszyn mobilnych
 
-**Akt:** ustawa o systemach homologacji pojazdów oraz ich wyposażenia — Dz.U. 2023 poz. 919 (akt pierwotny, bez t.j.; w życie 1.07.2023; bez zmian, ELI 2026-12-02; akty wykonawcze m.in. Dz.U. 2023 poz. 1651, 1715, 2001, 2023, 2081, 2385).
-**Akt:** ustawa o systemach homologacji typu UE i nadzoru rynku silników spalinowych przeznaczonych do maszyn mobilnych nieporuszających się po drogach — Dz.U. 2020 poz. 1339 (akt pierwotny, bez t.j.; w życie 4.09.2020; bez zmian, ELI 2026-12-02).
+**Akt:** PHom (ustawa o systemach homologacji pojazdów oraz ich wyposażenia) — akt pierwotny, bez t.j.: Dz.U. 2023 poz. 919 (w życie 1.07.2023; bez aktów zmieniających i bez t.j. — ELI 2026-12-16; akty wykonawcze m.in. poz. 1651, 1715, 2001, 2023, 2081, 2385 z 2023 r.).
+**Akt:** SHom (ustawa o systemach homologacji typu UE i nadzoru rynku silników spalinowych przeznaczonych do maszyn mobilnych nieporuszających się po drogach) — akt pierwotny, bez t.j.: Dz.U. 2020 poz. 1339 (w życie 4.09.2020; bez aktów zmieniających i bez t.j. — ELI 2026-12-16).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z tekstami ELI DU/2023/919 i DU/2020/1339 (2026-12-02).
 **Stan prawny na dzień:** 2026-12-02 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 

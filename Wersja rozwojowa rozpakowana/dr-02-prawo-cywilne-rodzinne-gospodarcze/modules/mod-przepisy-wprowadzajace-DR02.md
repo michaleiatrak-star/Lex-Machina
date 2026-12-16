@@ -8,15 +8,15 @@ source_policy: "RZĄD 1 only"
 
 # Przepisy wprowadzające — prawo cywilne, rodzinne i gospodarcze
 
-**Akt:** Przepisy wprowadzające kodeks cywilny — Dz.U. 1964 poz. 94 (akt pierwotny, bez t.j.; 9 zmian; ELI 2026-12-02).
-**Akt:** Przepisy wprowadzające Kodeks postępowania cywilnego — Dz.U. 1964 poz. 297 (akt pierwotny, bez t.j.; 5 zmian; ELI 2026-12-02).
-**Akt:** Przepisy wprowadzające kodeks rodzinny i opiekuńczy — Dz.U. 1964 poz. 60 (akt pierwotny, bez t.j.; 1 zmiana; ELI 2026-12-02).
-**Akt:** Przepisy wprowadzające ustawę o Krajowym Rejestrze Sądowym — Dz.U. 1997 poz. 770 (akt pierwotny, bez t.j.; ELI 2026-12-02).
-**Akt:** Przepisy wprowadzające ustawę — Prawo przedsiębiorców oraz inne ustawy dotyczące działalności gospodarczej — Dz.U. 2018 poz. 650 (akt pierwotny; ELI 2026-12-02).
-**Akt:** Przepisy wprowadzające ustawę o zasadach zarządzania mieniem państwowym — Dz.U. 2016 poz. 2260 (akt pierwotny, bez t.j.; ELI 2026-12-02).
-**Akt:** Przepisy wprowadzające ustawę o działalności pożytku publicznego i o wolontariacie — Dz.U. 2003 poz. 874 (akt pierwotny, bez t.j.; ELI 2026-12-02).
+**Akt:** PwKc (Przepisy wprowadzające kodeks cywilny) — akt pierwotny, bez t.j.: Dz.U. 1964 poz. 94 (9 zmian, ostatnia 2007/1205; bez t.j. i bez nowych zmian w ELI 2026-12-16).
+**Akt:** PwKpc (Przepisy wprowadzające Kodeks postępowania cywilnego) — akt pierwotny, bez t.j.: Dz.U. 1964 poz. 297 (5 zmian, ostatnia 1996/189; bez t.j. i bez nowych zmian w ELI 2026-12-16).
+**Akt:** PwKro (Przepisy wprowadzające kodeks rodzinny i opiekuńczy) — akt pierwotny, bez t.j.: Dz.U. 1964 poz. 60 (1 zmiana: 1986/180; bez t.j. i bez nowych zmian w ELI 2026-12-16).
+**Akt:** PwKrs (Przepisy wprowadzające ustawę o Krajowym Rejestrze Sądowym) — akt pierwotny, bez t.j.: Dz.U. 1997 poz. 770 (33 zmiany, ostatnia 2022/2185; bez t.j. i bez nowych zmian w ELI 2026-12-16).
+**Akt:** PwPp (Przepisy wprowadzające ustawę — Prawo przedsiębiorców oraz inne ustawy dotyczące działalności gospodarczej) — akt pierwotny, bez t.j.: Dz.U. 2018 poz. 650 (ELI 2026-12-16: status „akt posiada tekst jednolity”, ale ELI nie wskazuje ani t.j., ani aktów zmieniających — rozbieżność metadanych, przed powołaniem sprawdź).
+**Akt:** PwZmp (Przepisy wprowadzające ustawę o zasadach zarządzania mieniem państwowym) — akt pierwotny, bez t.j.: Dz.U. 2016 poz. 2260 (3 zmiany, ostatnia 2019/730; bez t.j. i bez nowych zmian w ELI 2026-12-16).
+**Akt:** PwDpp (Przepisy wprowadzające ustawę o działalności pożytku publicznego i o wolontariacie) — akt pierwotny, bez t.j.: Dz.U. 2003 poz. 874 (7 zmian, ostatnia 2005/2104; bez t.j. i bez nowych zmian w ELI 2026-12-16).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Odczyt z tekstów ELI (tekst pierwotny). Ustawy były nowelizowane — przed powołaniem sprawdź brzmienie w aktach zmieniających (ELI: „Akty zmieniające”).
-**Stan prawny na dzień:** 2026-12-02 (weryfikacja w ELI (verified_on); zmiany późniejsze sprawdź w ELI).
+**Stan prawny na dzień:** 2026-12-16 (status aktów i akty zmieniające sprawdzone w ELI 2026-12-16; treść odczytana 2026-12-02 (verified_on); zmiany późniejsze sprawdź w ELI).
 
 ## Kiedy sięgać
 

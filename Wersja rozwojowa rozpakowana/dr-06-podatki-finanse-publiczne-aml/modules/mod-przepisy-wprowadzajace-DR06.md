@@ -8,11 +8,11 @@ source_policy: "RZĄD 1 only"
 
 # Przepisy wprowadzające — KAS, finanse publiczne, prawo celne
 
-**Akt:** Przepisy wprowadzające ustawę o Krajowej Administracji Skarbowej — Dz.U. 2016 poz. 1948 (akt pierwotny, bez t.j.; 6 zmian; ELI 2026-12-02).
-**Akt:** Przepisy wprowadzające ustawę o finansach publicznych — Dz.U. 2009 poz. 1241 (akt pierwotny, bez t.j.; 14 zmian; ELI 2026-12-02).
-**Akt:** Przepisy wprowadzające ustawę — Prawo celne — Dz.U. 2004 poz. 623 (akt pierwotny, bez t.j.; ELI 2026-12-02).
+**Akt:** PwUKAS (Przepisy wprowadzające ustawę o Krajowej Administracji Skarbowej) — akt pierwotny, bez t.j.: Dz.U. 2016 poz. 1948 (6 zmian, ostatnia ogłoszona w 2018 r.; bez t.j. i bez nowych zmian w ELI 2026-12-16).
+**Akt:** PwUFP (Przepisy wprowadzające ustawę o finansach publicznych) — akt pierwotny, bez t.j.: Dz.U. 2009 poz. 1241 (14 zmian; bez t.j. i bez nowych zmian w ELI 2026-12-16).
+**Akt:** PwPC (Przepisy wprowadzające ustawę — Prawo celne) — akt pierwotny, bez t.j.: Dz.U. 2004 poz. 623 (zm. 2005/214; bez t.j. i bez nowych zmian w ELI 2026-12-16).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Odczyt z tekstów ELI (tekst pierwotny); po zmianach potwierdź brzmienie.
-**Stan prawny na dzień:** 2026-12-02 (weryfikacja w ELI (verified_on); zmiany późniejsze sprawdź w ELI).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja w ELI (verified_on); zmiany późniejsze sprawdź w ELI).
 
 ## 1. KAS (2016) — reforma od 1.03.2017
 

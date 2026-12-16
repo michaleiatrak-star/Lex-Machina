@@ -8,11 +8,11 @@ source_policy: "RZĄD 1 only"
 
 # Przepisy wprowadzające — kodeksy karne, wykroczenia, karne skarbowe
 
-**Akt:** Przepisy wprowadzające Kodeks karny — Dz.U. 1997 poz. 554 (akt pierwotny, bez t.j.; 27 zmian; ELI 2026-12-02).
-**Akt:** Przepisy wprowadzające Kodeks postępowania karnego — Dz.U. 1997 poz. 556 (akt pierwotny, bez t.j.; ELI 2026-12-02).
-**Akt:** Przepisy wprowadzające Kodeks karny skarbowy — Dz.U. 1999 poz. 931 (akt pierwotny, bez t.j.; ELI 2026-12-02).
-**Akt:** Przepisy wprowadzające Kodeks wykroczeń — Dz.U. 1971 poz. 115 (akt pierwotny, bez t.j.; 21 zmian; ELI 2026-12-02).
-**Akt:** Przepisy wprowadzające Kodeks postępowania w sprawach o wykroczenia — Dz.U. 2001 poz. 1149 (akt pierwotny, bez t.j.; ELI 2026-12-02).
+**Akt:** PwKk (Przepisy wprowadzające Kodeks karny) — akt pierwotny, bez t.j.: Dz.U. 1997 poz. 554 (27 zmian; ELI 2026-12-02).
+**Akt:** PwKpk (Przepisy wprowadzające Kodeks postępowania karnego) — akt pierwotny, bez t.j.: Dz.U. 1997 poz. 556 (ELI 2026-12-02).
+**Akt:** PwKks (Przepisy wprowadzające Kodeks karny skarbowy) — akt pierwotny, bez t.j.: Dz.U. 1999 poz. 931 (ELI 2026-12-02).
+**Akt:** PwKw (Przepisy wprowadzające Kodeks wykroczeń) — akt pierwotny, bez t.j.: Dz.U. 1971 poz. 115 (21 zmian; ELI 2026-12-02).
+**Akt:** PwKpw (Przepisy wprowadzające Kodeks postępowania w sprawach o wykroczenia) — akt pierwotny, bez t.j.: Dz.U. 2001 poz. 1149 (ELI 2026-12-02).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Odczyt z tekstów ELI (tekst pierwotny); po licznych zmianach potwierdź brzmienie przed powołaniem.
 **Stan prawny na dzień:** 2026-12-02 (weryfikacja w ELI (verified_on); zmiany późniejsze sprawdź w ELI).
 

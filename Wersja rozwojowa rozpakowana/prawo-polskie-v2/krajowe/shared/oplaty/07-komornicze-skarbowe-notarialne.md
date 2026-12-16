@@ -97,7 +97,7 @@ przed kosztami wykładanymi, nie przed opłatą ściąganą z wyegzekwowanej kwo
 
 **Akt:** ustawa z 16.11.2006 r. o opłacie skarbowej, t.j.
 **`Dz.U. 2026 poz. 1395`** ✅ [VER] RZĄD 1 2026-10-31 (t.j. z 9.10.2026; cz. IV: 17 zł od pełnomocnictwa bez zmian; poprzednio t.j. 2025 poz. 1154) — status ELI
-`obowiązujący`.
+`obowiązujący`. Zm. po t.j.: 2026/1556 od 2026-12-10 — art. 2 ust. 1 pkt 10 (ELI 2026-12-16).
 
 ⛔ **Przedmiot opłaty jest wąski i łatwo go rozciągnąć za daleko.** Podlega jej
 (art. 1 ust. 1): w sprawach indywidualnych z zakresu administracji publicznej —
@@ -121,7 +121,9 @@ i przysposobienia**; ubezpieczenia społecznego i zdrowotnego oraz uprawnień os
 niepełnosprawnych i kombatantów; świadczeń socjalnych i pomocy społecznej,
 pieczy zastępczej, pomocy państwa w wychowywaniu dzieci; wyborcze i referendalne;
 obowiązku obrony Ojczyzny; **zatrudnienia i wynagrodzeń za pracę**; nauki,
-szkolnictwa i ochrony zdrowia; gospodarki nieruchomościami. ⛔ Katalog art. 2
+szkolnictwa i ochrony zdrowia; gospodarki nieruchomościami; od 2026-12-10 także **wydanie zaświadczenia
+potwierdzającego pełnienie funkcji asystenta osobistego** (art. 2 ust. 1 pkt 10,
+dodany przez 2026/1556). ⛔ Katalog art. 2
 jest dłuższy niż ten wyciąg, a art. 7 dodaje zwolnienia **podmiotowe** —
 odczytać oba przy sprawie.
 

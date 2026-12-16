@@ -1,8 +1,8 @@
 # VAT — część 6: grupa złożona — CESOP, wyroby medyczne, centralizacja JST, rolnik ryczałtowy
 
-**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 [OD 2026-11-18: 2026/1446] — art. 1, 2, 33, 33a, 33b, 34, 41, 52, 138i; 2026/1270 [OD 2027-01-01: 2026/1270] — art. 2, 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41, 42, 43, 45, 83, 86, 88).
-**Akt:** UKAS (ustawa o Krajowej Administracji Skarbowej) — t.j. Dz.U. 2026 poz. 1492.
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
+**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 od 2026-11-18 — art. 2, 33, 33a, 33b, 41 (art. 34, 52, 138i od 2026-11-04, art. 7 noweli); 2026/1556 od 2026-12-10 — art. 43; 2026/1270 [OD 2027-01-01: 2026/1270] — art. 2, 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41, 42, 43, 45, 83, 86, 88; 2026/1509 [OD 2027-01-01: 2026/1509] — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o; 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109).
+**Akt:** UKAS (ustawa o Krajowej Administracji Skarbowej) — t.j. Dz.U. 2026 poz. 1492 (zm. po t.j.: 2026/1669 [OD 2026-12-26: 2026/1669] — art. 48, 48b; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 2, 14; 2026/1509 [OD 2029-07-01: 2026/1509] — art. 62, 84).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14; W-2/W-4–W-6: nowelizacje po t.j. i ich przepisy przejściowe — 2026-12-16).
 
 > Część modułu `mod-VAT-podatek-od-towarow-i-uslug.md` (podział
 > 2026-08-20, naprawa F-78, priorytet 3). Alerty legislacyjne [PKWiU
@@ -244,7 +244,11 @@ loading):
   cywilno-karnej
 
 □ Art. 138i-138j (Rozdział 10 — procedura DEKLAROWANIA i zapłaty
-  podatku Z tytułu IMPORTU towarów, tzw. "IOSS uproszczony") —
+  podatku Z tytułu IMPORTU towarów, tzw. "IOSS uproszczony"; art. 138i
+  w brzmieniu od 2026-11-04 (2026/1446: osoba odpowiedzialna za pobór —
+  operator pocztowy albo AEO + oświadczenie, ust. 2 pkt 2; deklaracja
+  miesięczna elektronicznie do 16. dnia, ust. 5–5a; niedoręczona
+  przesyłka, ust. 6a; ewidencja, ust. 7a; przejściowe art. 4–5 noweli)) —
   POWIĄZANE tematycznie Z już OPRACOWANYM w iteracji VII modułem
   mod-VAT-import-towarow-i-zwolnienia-importowe.md — PRZY sprawie Z
   tego zakresu, sprawdź NAJPIERW ten moduł, GDYŻ może JUŻ zawierać

@@ -1,10 +1,10 @@
 # mod-KKW-kodeks-karny-wykonawczy.md — Kodeks karny wykonawczy
 
-**Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. 2026/1466 [OD 2026-11-21: 2026/1466] — art. 42, 84).
-**Akt:** KPK — t.j. Dz.U. 2026 poz. 490 (zm. po t.j., w mocy: 2026/421 od 2026-04-14 i 2026/760 od 2026-06-12 — art. 21h, 74, 213, 332, 336; 2026/638 od 2026-05-28 — art. 25; 2026/882 od 2026-07-16 — art. 607k–607zb; 2026/901 od 2026-07-21 — art. 87).
-**Akt:** KKW — t.j. Dz.U. 2026 poz. 1307 (po t.j. bez zmian, ELI 2026-11-14).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: zagrożenia karą i terminy porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j., w mocy: 2026/1466 od 2026-11-21 — art. 42 § 1b, 1c, 2, art. 84 § 2).
+**Akt:** KPK — t.j. Dz.U. 2026 poz. 490 (zm. po t.j., w mocy: 2026/421 od 2026-04-14 i 2026/760 od 2026-06-12 — art. 21h, 74, 213, 332, 336; 2026/638 od 2026-05-28 — art. 25; 2026/882 od 2026-07-16 — art. 607k–607zb; 2026/901 od 2026-07-21 — art. 87; przyszłe: 2026/1600 [OD 2026-12-18: 2026/1600] — art. 81a, 119, 132, 148a, 191, 192a, 299a, 332, 333, 589y, 607c; 2026/1657 [OD 2027-03-01: 2026/1657] — art. 16, 244, 263, 300, 338, 339, 343, 353, 489, 505, 517c, 573, 607l).
+**Akt:** KKW — t.j. Dz.U. 2026 poz. 1307 (zm. po t.j.: 2026/1592 [OD 2027-06-03: 2026/1592] — art. 43la § 1 pkt 1, § 6; wnioski złożone i nierozpoznane przed tą datą — przepisy dotychczasowe, art. 2 ustawy 2026/1592).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: zagrożenia karą i terminy porównane z t.j.; W-5: 2026/1592).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 ✅ NAPRAWA 2026-08-14 (F-75): plik od utworzenia (2026-05-28) nosił
 WEWNĘTRZNĄ nazwę "mod-BZ-sluzba-wiezienna-wykonawcze.md" niezgodną z
@@ -209,6 +209,24 @@ z tą instytucją (sprawa Marek Petelski — art. 161 § 4, ryzyko
   kwalifikujące do dozoru elektronicznego (rodzaj/wymiar kary, zgoda
   skazanego), pełna treść Oddziału 2a i 3 — punkt startowy do
   pogłębienia przy konkretnej sprawie.
+
+⭐⭐ ART. 43la — PRZESŁANKI ZEZWOLENIA NA SDE (sąd penitencjarny; warunki łącznie)
+  ✅ [VER: ELI DU/2026/1307 text.pdf (t.j. KKW) art. 43la + DU/2026/1592, RZĄD 1, 2026-12-16]
+  § 1 pkt 1 (do 2027-06-02): orzeczona kara PW nieprzekraczająca 1 roku i 6 miesięcy
+    ALBO kara niższa niż 3 lata, z której do odbycia w ZK pozostało nie więcej niż
+    6 miesięcy; nie zachodzą warunki art. 64 § 2, art. 64a lub art. 65 § 1 i 2 KK.
+  [OD 2027-06-03: 2026/1592] § 1 pkt 1: przy karze niższej niż 3 lata pozostała do
+    odbycia część — nieprzekraczająca 1 roku i 6 miesięcy; wyłączenie: art. 64 § 2,
+    art. 64a lub art. 65 § 1 LUB 2 KK.
+  § 1 pkt 2–5: brak szczególnych względów przeciw osiągnięciu celów kary; określone
+    miejsce stałego pobytu; zgoda pełnoletnich współmieszkańców (art. 43h § 3; wyjątek
+    § 4, zażalenie § 5); warunki techniczne (art. 43h § 1).
+  § 6 (kary podlegające wykonaniu kolejno): suma ≤ 1 rok i 6 miesięcy albo suma < 3 lata
+    i do odbycia pozostało ≤ 6 miesięcy [OD 2027-06-03: 2026/1592 — ≤ 1 rok i 6 miesięcy];
+    żadna kara za przestępstwo w warunkach art. 64 § 2 lub art. 64a KK
+    [OD 2027-06-03: 2026/1592 — także art. 65 § 1 lub 2 KK].
+  Przejściowy: art. 2 ustawy 2026/1592 — wnioski o SDE złożone i nierozpoznane do
+    2027-06-02 rozpoznaje się według przepisów dotychczasowych.
 ```
 
 ### 0.4. PRAWA I OBOWIĄZKI SKAZANEGO (Oddział 4, art. 101-120) — dodano

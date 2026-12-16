@@ -1,18 +1,18 @@
 # Moduł — Prawo Ochrony Środowiska: Szczegółowy Framework
 
-**Akt:** PrBud (Prawo budowlane) — t.j. Dz.U. 2026 poz. 524 (zm. po t.j.: 2026/605 od 2026-05-21 — art. 64; 2026/646 od 2026-05-29 — art. 33; 2026/1161 od 2026-10-02 — art. 1, 2, 12, 96, 99; 2026/1347 od 2026-10-17 — art. 9, 9a).
-**Akt:** POS (Prawo ochrony środowiska) — t.j. Dz.U. 2026 poz. 1453.
+**Akt:** PrBud (Prawo budowlane) — t.j. Dz.U. 2026 poz. 524 (zm. po t.j.: 2026/605 od 2026-05-21 — art. 64; 2026/646 od 2026-05-29 — art. 33; 2026/1161 od 2026-10-02 — art. 1, 2, 12, 96, 99; 2026/1347 [OD 2027-10-17: 2026/1347] — art. 9a).
+**Akt:** POS (Prawo ochrony środowiska) — t.j. Dz.U. 2026 poz. 1453 (zm. po t.j.: 2026/1632 [OD 2026-12-22: 2026/1632] — art. 195, 215, 216, 378, 380; 2026/1604 [OD 2027-01-01: 2026/1604] — art. 421l).
 **Akt:** UOOS (ustawa o udostępnianiu informacji o środowisku, udziale społeczeństwa i ocenach oddziaływania na środowisko) — t.j. Dz.U. 2026 poz. 670 (zm. po t.j.: 2026/1097 od 2026-09-02 — art. 1, 2, 15, 17a, 17b, 20, 39b, 72; 2026/1157 od 2026-09-16 — art. 21; 2026/875 [OD 2027-01-01: 2026/875] — art. 21, 59a, 63, 72, 72a, 72b, 72c, 74).
-**Akt:** UOP (ustawa o ochronie przyrody) — t.j. Dz.U. 2026 poz. 1315.
-**Akt:** UOdp (ustawa o odpadach) — t.j. Dz.U. 2026 poz. 1328.
-**Akt:** PrWod (Prawo wodne) — t.j. Dz.U. 2026 poz. 1335 (zm. po t.j.: 2026/1358 od 2026-11-03 — art. 16, 44, 45, 46, 46a, 47, 240, 344, 345, 346, 347).
+**Akt:** UOP (ustawa o ochronie przyrody) — t.j. Dz.U. 2026 poz. 1315 (zm. po t.j.: 2026/1556 od 2026-12-10 — art. 12; 2026/1686 [OD 2028-01-01: 2026/1686] — art. 126, tytuł rozdz. 10).
+**Akt:** UOdp (ustawa o odpadach) — t.j. Dz.U. 2026 poz. 1328 (zm. po t.j.: 2026/1605 [OD 2028-01-01: 2026/1605] — art. 49, 79).
+**Akt:** PrWod (Prawo wodne) — t.j. Dz.U. 2026 poz. 1335 (zm. po t.j.: 2026/1358 od 2026-11-03 — art. 16, 44, 45, 46, 46a, 47, 240, 344, 345, 346, 347; 2026/1632 [OD 2026-12-22: 2026/1632] — art. 340).
 **Akt:** UPZP (ustawa o planowaniu i zagospodarowaniu przestrzennym) — t.j. Dz.U. 2026 poz. 538 (zm. po t.j.: 2026/781 od 2026-07-01 — art. 1, 2, 8f, 8g, 8h, 14, 15, 17, 20, 37ea, 37eb, 37eba, 37ebb, 37ec, 37ed, 37ee, 37eea, 37ef, 37efa, 37g; 2026/912 od 2026-07-31 — art. 8e, 17, 38b; 2026/864 od 2026-10-01 — art. 53).
-**Akt:** UIOS (ustawa o Inspekcji Ochrony Środowiska) — t.j. Dz.U. 2024 poz. 425 (zm. po t.j.: 2025/1863 od 2026-01-13 — art. 2; 2026/1157 od 2026-09-16 — art. 2, 4a, 18).
+**Akt:** UIOS (ustawa o Inspekcji Ochrony Środowiska) — t.j. Dz.U. 2024 poz. 425 (zm. po t.j.: 2025/1863 od 2026-01-13 — art. 2; 2026/1157 od 2026-09-16 — art. 2, 4a, 18; 2026/1632 [OD 2026-12-22: 2026/1632] — art. 5, 10aa).
 **Akt:** UZSS (ustawa o zapobieganiu szkodom w środowisku i ich naprawie) — t.j. Dz.U. 2020 poz. 2187.
 **Akt:** KPA (Kodeks postępowania administracyjnego) — t.j. Dz.U. 2025 poz. 1691.
-**Akt:** KK (Kodeks karny) — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j.: 2026/1466 [OD 2026-11-21: 2026/1466] — art. 42, 84).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Akt:** KK (Kodeks karny) — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j.: 2026/1466 od 2026-11-21 — art. 42, 84).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: terminy, progi i kwoty porównane z t.j.).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 ## ZAKRES MODUŁU — ROZGRANICZENIE (ustalony 2026-09-10g)
 
@@ -52,13 +52,13 @@ odpowiedzialność za szkodę w środowisku, predykcja wyniku.
 | Akt | Tekst jednolity | ⛔ KROK 2C — nowelizacje PO tekście jednolitym |
 |---|---|---|
 | UOOŚiS | **Dz.U. 2026 poz. 670** ✅ [VER] RZĄD 1 — najnowszy | **1**: Dz.U. 2026 poz. 1097 |
-| POŚ | **Dz.U. 2026 poz. 1453 t.j.** ✅ [VER] RZĄD 1 ELI 2026-11-11 — najnowszy (poprzedni t.j. 2025 poz. 647) | **0** po t.j.; t.j. obejmuje 2025 poz. 1080, 1812, 1863; 2026 poz. 176 (⏳ art. 421d od 18.02.2027), 426, 605, 607, 635, 912, 982, 1157 |
-| Ustawa o ochronie przyrody | **Dz.U. 2026 poz. 1315** t.j. (ogł. 9.10.2026; obejmuje zm. 2026/426, 737, 912) (ELI 2026-10-12) | **0** |
-| KK (art. 181–188a) | **Dz.U. 2026 poz. 1342** t.j. (najnowszy; tekst w ELI od 2026-10-20; poprzedni Dz.U. 2025 poz. 383 ✅ [VER] RZĄD 1) | **0** (t.j. obejmuje Dz.U. 2025 poz. 1818, 1872; 2026 poz. 902, 988; art. 181–188a bez zmian wobec 2025/383 ✅ [VER] RZĄD 1 2026-10-20) |
+| POŚ | **Dz.U. 2026 poz. 1453 t.j.** ✅ [VER] RZĄD 1 ELI 2026-11-11 — najnowszy (poprzedni t.j. 2025 poz. 647) | **2** (W-2 2026-12-16, ELI text.pdf): 2026/1632 [OD 2026-12-22: 2026/1632] — art. 195, 215, 216, 378 ust. 2ab, 380 (przejściowe art. 4–5); 2026/1604 [OD 2027-01-01: 2026/1604] — art. 421l ust. 7; t.j. obejmuje 2025 poz. 1080, 1812, 1863; 2026 poz. 176 (⏳ art. 421d od 18.02.2027), 426, 605, 607, 635, 912, 982, 1157 |
+| Ustawa o ochronie przyrody | **Dz.U. 2026 poz. 1315** t.j. (ogł. 9.10.2026; obejmuje zm. 2026/426, 737, 912) (ELI 2026-10-12) | **2** (W-2 2026-12-16): 2026/1556 od 2026-12-10 — art. 12 ust. 7 pkt 8; 2026/1686 [OD 2028-01-01: 2026/1686] — art. 126 (szkody wyrządzone przez zwierzęta; przejściowe art. 5–6) |
+| KK (art. 181–188a) | **Dz.U. 2026 poz. 1342** t.j. (najnowszy; tekst w ELI od 2026-10-20; poprzedni Dz.U. 2025 poz. 383 ✅ [VER] RZĄD 1) | **1**: 2026/1466 od 2026-11-21 — art. 42, 84 (zakaz prowadzenia pojazdów; art. 181–188a bez zmian) (t.j. obejmuje Dz.U. 2025 poz. 1818, 1872; 2026 poz. 902, 988; art. 181–188a bez zmian wobec 2025/383 ✅ [VER] RZĄD 1 2026-10-20) |
 | KPA | **Dz.U. 2025 poz. 1691** ✅ [VER] RZĄD 1 — najnowszy | **0** |
 
-⛔ **POŚ ma dziewięć nowelizacji po tekście jednolitym** — to najbardziej ruchliwy
-akt w tym module. Wcześniejszy zapis wymieniał tylko jedną z nich
+⛔ **POŚ jest najbardziej ruchliwym aktem w tym module** (t.j. 2026/1453 wchłonął
+wcześniejsze nowelizacje; po nim — 2026/1632 i 2026/1604, tabela wyżej). Wcześniejszy zapis wymieniał tylko jedną z nich
 (Dz.U. 2025 poz. 1812), co dawało fałszywe wrażenie domknięcia. Brzmienie każdego
 powoływanego artykułu POŚ czytać u źródła bez wyjątku.
 

@@ -12,7 +12,7 @@
 **Świadome utrzymanie dwóch wersji:** TAK — DR-05 = moduł kanoniczny (pełna procedura, wydalenie, taksonomia), DR-02 = skrócony zakres cywilno-pracowniczy. Przy sprawach procesowo-administracyjnych zawsze ładuj DR-05.
 
 **Status:** moduł klasy kancelaryjnej — poziom DR-03
-**Źródło weryfikacji:** Ustawa o cudzoziemcach — Dz.U. 2025 poz. 1079 t.j. ze zm. (zm.: Dz.U. 2025 poz. 1794; Dz.U. 2026 poz. 203) | Ustawa o warunkach dopuszczalności powierzania pracy cudzoziemcom — Dz.U. 2025 poz. 621 (w życie 01.06.2025)
+**Źródło weryfikacji:** Ustawa o cudzoziemcach — Dz.U. 2025 poz. 1079 t.j. ze zm. (zm.: Dz.U. 2025 poz. 1794; Dz.U. 2026 poz. 203) | Ustawa o warunkach dopuszczalności powierzania pracy cudzoziemcom — t.j. Dz.U. 2026 poz. 1603; akt pierwotny Dz.U. 2025 poz. 621 (w życie 01.06.2025)
 **Data weryfikacji online:** 2026-07-02 (NAPRAWA WARN-27 — ANEKS A gruntownie
 zaktualizowany po zmianie systemowej z 5.03.2026, ustawa o wygaszeniu
 rozwiązań Dz.U. 2026 poz. 203; poprzednia weryfikacja: 2026-06-05)
@@ -46,7 +46,7 @@ Tytuły pobytowe (wiza, karta pobytu, pobyt stały, rezydent długoterminowy UE)
 | Akt | Dz.U. |
 |---|---|
 | Ustawa o cudzoziemcach | Dz.U. 2025 poz. 1079 t.j. ze zm. |
-| Ustawa o warunkach dopuszczalności powierzania pracy cudzoziemcom | Dz.U. 2025 poz. 621 |
+| Ustawa o warunkach dopuszczalności powierzania pracy cudzoziemcom | Dz.U. 2025 poz. 621 (t.j. Dz.U. 2026 poz. 1603, ELI 2026-12-16) |
 | Ustawa o udzielaniu cudzoziemcom ochrony na terytorium RP | weryfikuj aktualny t.j. w ELI (RZĄD 1) |
 | Konwencja Genewska 1951 (status uchodźcy) | ratyfikowana przez Polskę — ✅ warstwa traktatowa [definicja uchodźcy, non-refoulement, art. 31/32/33] opracowana 2026-08-20 (F-61) w `dr-14-prawo-ue-miedzynarodowe-prawa-czlowieka/modules/mod-konwencja-genewska-uchodzcy-1951-protokol-1967.md`, NIE duplikować tutaj |
 | KPA | Dz.U. 2025 poz. 1691 t.j. |
