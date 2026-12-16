@@ -21,15 +21,7 @@
 ## J6.1 PODSTAWY PRAWNE
 
 ```
-Weryfikuj aktualne brzmienie:
-  Prawo autorskie: isap.sejm.gov.pl → ustawa z 4.02.1994 o prawie autorskim
-    → art. 1 (co jest utworem IT), art. 41–65 (prawa majątkowe, pola eksploatacji)
-    → art. 53 (forma pisemna przeniesienia praw), art. 67 ust. 5 (forma pisemna licencji wyłącznej)
-    → art. 74–77² (szczególna ochrona programów komputerowych)
-  KC: art. 627–646 (umowa o dzieło — software development)
-      art. 734–751 (umowa zlecenia — wsparcie, maintenance)
-  Ustawa o zwalczaniu nieuczciwej konkurencji: isap.sejm.gov.pl → aktualny tekst ujednolicony
-    → art. 11 (tajemnica przedsiębiorstwa)
+→ `view JUR:umowy-j6-it-przepisy` (sekcja „mod-J6-it-konsorcjum.md”, „J6.1 Podstawy prawne”)
 ```
 
 ---
@@ -39,23 +31,11 @@ Weryfikuj aktualne brzmienie:
 ### SD-1 — Własność IP: brak przeniesienia praw lub wadliwe brzmienie (CRITICAL)
 
 ```
-PRAWO (art. 41 ust. 2 PrAut — weryfikuj w ELI (RZĄD 1)):
-  Umowa o przeniesienie praw autorskich lub licencja obejmuje tylko pola eksploatacji
-  wyraźnie w niej wymienione. Brak pola = brak skutecznego nabycia/licencji w tym zakresie;
-  dodatkowo przeniesienie praw wymaga formy pisemnej pod rygorem nieważności (art. 53 PrAut),
-  a licencja wyłączna wymaga formy pisemnej pod rygorem nieważności (art. 67 ust. 5 PrAut).
+PRAWO i POLA EKSPLOATACJI: → `view JUR:umowy-j6-it-przepisy` (sekcja „SD-1 — przeniesienie praw do oprogramowania”)
 
-POLA EKSPLOATACJI (art. 50 PrAut) — lista musi być kompletna:
-  □ Utrwalanie i zwielokrotnianie (wytwarzanie egzemplarzy)
-  □ Obrót oryginałem lub egzemplarzami (sprzedaż, najem)
-  □ Rozpowszechnianie w inny sposób (publiczne udostępnienie, internet)
-  □ Modyfikacja i tworzenie dzieł pochodnych
-  □ Utrwalanie, zwielokrotnianie, tłumaczenie, przystosowanie i rozpowszechnianie programu — formułuj zgodnie z art. 74 PrAut
-  UWAGA: dekompilacja i kopie zapasowe to szczególne uprawnienia/ograniczenia z art. 75 PrAut, nie klasyczne „pole eksploatacji”.
-  
   DLA OPROGRAMOWANIA (dodaj koniecznie):
   □ Instalacja i uruchomienie na określonej liczbie stanowisk/serwerów
-  □ Tworzenie kopii zapasowych (art. 75 ust. 1 PrAut)
+  □ Tworzenie kopii zapasowych (ustawowy wyjątek — SD-1 w module)
   □ Dostosowanie do potrzeb Zamawiającego (modyfikacja)
   □ Sublicencjonowanie podmiotom powiązanym (jeśli potrzebne)
   □ Udostępnienie jako usługa (SaaS) — osobne pole!
@@ -68,15 +48,13 @@ PUŁAPKA SD-1a — "wszelkie prawa autorskie":
   REKOMENDACJA: wylistuj pola + wyłącz biblioteki preistniejące
 
 PUŁAPKA SD-1b — brak wynagrodzenia za przeniesienie praw (MEDIUM):
-  PRAWO (art. 43 PrAut): jeśli umowa nie określa wynagrodzenia za przeniesienie,
-  twórcy należy się "wynagrodzenie odpowiednie" do zakresu przekazanych praw.
-  → Ryzyko: twórca może dochodzić dodatkowego wynagrodzenia
+  PRAWO: → `view JUR:umowy-j6-it-przepisy` (sekcja „SD-1 — przeniesienie praw do oprogramowania”, SD-1b — art. 43 nie dotyczy programów)
+  → Ryzyko: roszczenie o odrębne wynagrodzenie za poszczególne pola
   REKOMENDACJA: "Wynagrodzenie za przeniesienie praw autorskich zawarte jest
   w łącznym wynagrodzeniu określonym w §[X]."
 
 PUŁAPKA SD-1c — prawa do "przyszłych" niezdefiniowanych utworów (HIGH):
-  PRAWO (art. 41 ust. 3 PrAut):
-  Nieważna jest umowa dotycząca "wszystkich przyszłych utworów" bez ich określenia.
+  PRAWO: → `view JUR:umowy-j6-it-przepisy` (sekcja „SD-1 — przeniesienie praw do oprogramowania”, SD-1c)
   → UMOWA RAMOWA: można wskazać typ przyszłych utworów ("oprogramowanie tworzone
     na zlecenie Zamawiającego w ramach niniejszej Umowy") — to dozwolone.
   → ZAKAZ: "wszystkie przyszłe dzieła twórcy bez ograniczeń" — nieważne.
@@ -340,6 +318,5 @@ KJ-2 — Własność IP wytworzona przez konsorcjum:
 ---
 
 *← Powrót do routingu: `view JUR:umowy-j0-routing`*
-*Podstawa prawna: Prawo Autorskie — isap.sejm.gov.pl → t.j. Dz.U. 2025 poz. 24 (obwieszczenie 06.12.2024)*
-*KC art. 627–646 (o dzieło), art. 750 (usługi) · RODO art. 28 (DPA)*
+*Podstawa prawna: `view JUR:umowy-j6-it-przepisy` (sekcja „Stopka — podstawa prawna J6”)*
 *Powiązane: JUR:umowy-shared-rodo (DPA obowiązkowe dla SaaS/cloud)*

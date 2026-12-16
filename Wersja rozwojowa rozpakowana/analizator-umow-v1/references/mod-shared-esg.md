@@ -9,7 +9,7 @@
 > ⛔ HARD GATE — dyrektywy CSDDD i CSRD weryfikuj w EUR-Lex:
 > eur-lex.europa.eu → szukaj: "Corporate Sustainability Due Diligence"
 > → Dyrektywa (UE) 2024/1760 (CSDDD) · Dyrektywa (UE) 2022/2464 (CSRD)
-> Transpozycja polska: isap.sejm.gov.pl → projekty ustaw ESG (w toku)
+> Transpozycja polska (stan, akty): `view JUR:umowy-esg-antykorupcja` (sekcja „ESG.1 — transpozycja w Polsce”)
 
 ---
 
@@ -65,10 +65,8 @@ UWAGA PRAKTYCZNA (stan na 2026):
     poziomu (Tier 1) — usunięto klauzulę o włączeniu sektora
     finansowego, wykreślono przepisy o odpowiedzialności cywilnej
     na poziomie UE
-  → W POLSCE: transpozycja w toku (Ministerstwo Rozwoju i
-    Technologii), NA DZIEŃ tej weryfikacji BEZ finalnej ustawy
-    krajowej — sprawdź aktualny status przed cytowaniem w
-    konkretnej sprawie
+  → W POLSCE: `view JUR:umowy-esg-antykorupcja` (sekcja „ESG.1 — transpozycja w Polsce”)
+    — sprawdź aktualny status przed cytowaniem w konkretnej sprawie
   Duże korporacje stosują klauzule CSDDD/ESG JUŻ TERAZ z wyprzedzeniem,
   nawet wobec mniejszych dostawców. Wymagania mogą spływać z łańcucha.
 ```
@@ -172,8 +170,7 @@ PUŁAPKA ESG-3: Wymagania danych ESG bez wynagrodzenia / czasu na przygotowanie
 
 ```
 PRAWO POLSKIE:
-  → Ustawa o CBA (9.06.2006): isap.sejm.gov.pl
-  → Kodeks karny: art. 228–230a (łapownictwo bierne/czynne) — weryfikuj w ELI (RZĄD 1)
+  → `view JUR:umowy-esg-antykorupcja` (sekcja „ESG-4 — antykorupcja (prawo polskie)”) — weryfikuj w ELI (RZĄD 1)
   → FCPA (US): dotyczy podmiotów z operacjami w USA lub USD
   → UK Bribery Act 2010: dotyczy podmiotów z operacjami w UK
 
@@ -182,7 +179,7 @@ STANDARDOWA KLAUZULA ANTYKORUPCYJNA:
 1. Dostawca oświadcza i zobowiązuje się, że w związku z realizacją Umowy
    nie oferuje, nie obiecuje i nie przekazuje żadnych korzyści majątkowych
    lub osobistych pracownikom Zamawiającego ani osobom trzecim działającym
-   w imieniu Zamawiającego (art. 229 KK, FCPA, UK Bribery Act jeśli dotyczy).
+   w imieniu Zamawiającego (przepisy karne wskazane w module ESG-4, FCPA, UK Bribery Act jeśli dotyczy).
 
 2. Dostawca zobowiązuje się do niezwłocznego poinformowania Zamawiającego
    o wszelkich podejrzeniach korupcji lub żądaniach korzyści majątkowych
@@ -250,5 +247,5 @@ STANDARDOWA KLAUZULA ANTYKORUPCYJNA:
 *← Powrót do routingu: `view JUR:umowy-j0-routing`*
 *Podstawa prawna: Dyrektywa CSDDD 2024/1760 — eur-lex.europa.eu*
 *CSRD: Dyrektywa 2022/2464 — eur-lex.europa.eu*
-*KK art. 228–230a (korupcja) — isap.sejm.gov.pl*
+*Korupcja (prawo polskie): `view JUR:umowy-esg-antykorupcja`*
 *UN Global Compact: unglobalcompact.org*

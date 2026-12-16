@@ -1,0 +1,20 @@
+# Przepisy z terminem/kwotą/progiem wydzielone z analizator-umow-v1 (grupa umowy-a, 2026-12-16) do kluczy JUR:umowy-* (moduły w prawo-polskie-moduly-v1/krajowe/analizator-umow-v1/).
+# klucz	przepis (regex)	termin (regex, dowolna z form)	opis
+JUR:umowy-j1-najem-przepisy	art\.\s*6\s*ust\.\s*1	12-KROTNOŚĆ	OPL kaucja najem zwykły
+JUR:umowy-j1-najem-przepisy	art\.\s*19a\s*ust\.\s*4	6-krotność	OPL kaucja najem okazjonalny
+JUR:umowy-j1-najem-przepisy	art\.\s*19f\s*ust\.\s*5	6-krotność	OPL kaucja najem instytucjonalny
+JUR:umowy-j1-najem-przepisy	art\.\s*6\s*ust\.\s*4	1\ MIESIĄC	OPL zwrot kaucji
+JUR:umowy-j1-najem-przepisy	Art\.\s*11\s*ust\.\s*4	pół\ roku	OPL wypowiedzenie — własna potrzeba z lokalem zamiennym
+JUR:umowy-j1-najem-przepisy	Art\.\s*11\s*ust\.\s*5	3\ lata	OPL art. 11 ust. 5 — własna potrzeba bez lokalu zamiennego
+JUR:umowy-j1-najem-przepisy	art\.\s*19a\s*ust\.\s*1	10\ lat	OPL najem okazjonalny — maks. czas
+JUR:umowy-j1-najem-przepisy	art\.\s*19b\s*ust\.\s*1	14\ dni	OPL zgłoszenie najmu okazjonalnego do US (korekta: od rozpoczęcia najmu)
+JUR:umowy-j1-najem-przepisy	art\.\s*19a\s*ust\.\s*3	21\ dni	OPL wskazanie innego lokalu
+JUR:umowy-j9-prawo-autorskie-przepisy	art\.\s*66	5\ lat	PrAut licencja — domyślny okres
+JUR:umowy-j9-prawo-autorskie-przepisy	art\.\s*68	rok\ naprzód	PrAut wypowiedzenie licencji na czas nieoznaczony
+JUR:umowy-j3-agencja-franczyza	art\.\s*764⁶	2\ lata	KC zakaz konkurencji agenta
+JUR:umowy-j3-agencja-franczyza	§\s*2	jeden\ rok	KC art. 764³ § 2 górna granica świadczenia wyrównawczego
+JUR:umowy-j3-agencja-franczyza	§\s*5	roku\ od\ rozwiązania	KC art. 764³ § 5 termin zgłoszenia żądania
+JUR:umowy-economic-kary-odsetki	art\.\s*359\s*§\s*2	3,5\ p\.p\.	KC odsetki ustawowe
+JUR:umowy-economic-kary-odsetki	art\.\s*481\s*§\s*2	5,5\ p\.p\.	KC odsetki ustawowe za opóźnienie
+JUR:umowy-economic-kary-odsetki	art\.\s*359\s*§\s*2¹	2×	KC odsetki maksymalne (korekta: kapitałowe — art. 359 § 2¹)
+JUR:umowy-economic-kary-odsetki	art\.\s*481\s*§\s*2¹	2×	KC odsetki maksymalne za opóźnienie

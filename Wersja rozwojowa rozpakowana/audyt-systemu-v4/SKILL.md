@@ -55,6 +55,7 @@ references:
   - references/migracja-jurysdykcji/E4-male.tsv
   - references/migracja-jurysdykcji/E4-pisma-procesowe.tsv
   - references/migracja-jurysdykcji/E4-pisma-proste-2.tsv
+  - references/migracja-jurysdykcji/E4-umowy-a.tsv
 scripts:
   - scripts/check_wartosci_prawne.py
   - scripts/check_oplaty_mapa.py

@@ -39,9 +39,9 @@
    „ZAWSZE WYŁĄCZ Z OGRANICZENIA").
 
 **Pułapka przy przeniesieniu praw autorskich (routing: `mod-J9-ip-prawa-autorskie.md`):**
-jeśli Zamawiający wymaga pełnego przeniesienia praw majątkowych do Utworu
-(art. 41 PrAut), a Utwór zawiera komponent copyleft — przeniesienie jest
-**niewykonalne w tej części**. Zamiast przenoszenia praw do komponentu OSS,
+jeśli Zamawiający wymaga pełnego przeniesienia praw majątkowych do Utworu,
+a Utwór zawiera komponent copyleft — przeniesienie jest **niewykonalne w tej
+części** (`view JUR:umowy-doktryna-wizerunek-regulamin`, sekcja „D.1 — przeniesienie praw a komponent copyleft”). Zamiast przenoszenia praw do komponentu OSS,
 umowa powinna: (a) wyłączyć komponenty OSS z zakresu przenoszonych praw,
 (b) udzielić licencji na komponent OSS na warunkach jego pierwotnej licencji,
 (c) przenieść prawa wyłącznie do kodu autorskiego Wykonawcy otaczającego
@@ -51,9 +51,9 @@ komponent OSS.
 ## kursy online, zdjęcia/nagrania z udziałem osób fizycznych
 
 **Rozróżnienie fundamentalne (routing: `mod-J9-ip-prawa-autorskie.md` +
-ten plik):** ochrona wizerunku (art. 81 ustawy o prawie autorskim i prawach
-pokrewnych) to **dobro osobiste** (art. 23 KC), niezależne od praw autorskich
-do samego utworu (zdjęcia, nagrania). Fotograf ma prawa autorskie do zdjęcia;
+ten plik):** ochrona wizerunku to **dobro osobiste**, niezależne od praw autorskich
+do samego utworu (zdjęcia, nagrania) — podstawa: `view JUR:umowy-doktryna-wizerunek-regulamin` (sekcja „D.2 — wizerunek
+(art. 81 PrAut, art. 23 KC)”). Fotograf ma prawa autorskie do zdjęcia;
 osoba sfotografowana ma odrębne prawo do wizerunku. Przy generowaniu umowy z
 udziałem obu elementów — **potrzebne są dwie odrębne zgody/przeniesienia**,
 nie jedna.
@@ -66,15 +66,10 @@ nie jedna.
    reklama, czas trwania, terytorium) — **nie domniemywaj** zgody szerszej niż
    wyraźnie wskazana (orzecznictwo: sam fakt pozowania/wyboru zdjęć nie oznacza
    zgody na wszelkie formy rozpowszechniania);
-3. wyjątki ustawowe od wymogu zgody (art. 81 ust. 2): (a) osoba powszechnie
-   znana — tylko w związku z pełnieniem funkcji publicznych, i tylko wobec
-   kręgu odbiorców, w którym jest powszechnie znana, (b) osoba stanowiąca
-   jedynie szczegół całości (tłum, krajobraz, impreza publiczna) — stosuj
+3. wyjątki ustawowe od wymogu zgody — `view JUR:umowy-doktryna-wizerunek-regulamin` (sekcja „D.2 — wizerunek (art. 81 PrAut, art. 23 KC)”); stosuj
    ostrożnie, wąska wykładnia w orzecznictwie;
-4. domniemana zgoda przy zapłacie za pozowanie (art. 81 ust. 1 zd. 2) —
-   działa tylko przy braku wyraźnego zastrzeżenia przeciwnego; nie polegaj na
-   tym domniemaniu, gdy klient chce pewności — zawsze rekomenduj wyraźną
-   zgodę pisemną.
+4. zapłata za pozowanie — skutek ustawowy w module (sekcja „D.2 — wizerunek (art. 81 PrAut, art. 23 KC)”); nie polegaj
+   na nim, gdy klient chce pewności — zawsze rekomenduj wyraźną zgodę pisemną.
 
 **Zastosowanie praktyczne:** materiały szkoleniowe z wizerunkiem trenera/
 uczestników, case studies marketingowe z wizerunkiem klienta, nagrania webinarów
@@ -84,10 +79,10 @@ obok (nie zamiast) klauzuli o prawach autorskich do samego nagrania/materiału.
 ## D.3 NOTICE & ACTION — trigger: regulamin platformy z treściami użytkowników
 ## (UGC), marketplace, moderacja treści (routing: `workflows/generator-regulaminu.md`)
 
-Akt o usługach cyfrowych (DSA, rozporządzenie UE 2022/2065) rozszerza — nie
-zastępuje — obowiązki regulaminowe z art. 8 u.ś.u.d.e. Termin „warunki
-korzystania z usług" w DSA jest równoważny „regulaminowi świadczenia usług
-drogą elektroniczną" na gruncie polskiej ustawy [VER przy użyciu].
+Akt o usługach cyfrowych (DSA, rozporządzenie UE 2022/2065) a krajowe obowiązki
+regulaminowe: `view JUR:umowy-doktryna-wizerunek-regulamin` (sekcja „D.3 — regulamin usług drogą elektroniczną (art. 8
+u.ś.u.d.e.) a DSA”). Termin „warunki korzystania z usług" w DSA odpowiada
+krajowemu regulaminowi świadczenia usług drogą elektroniczną [VER przy użyciu].
 
 **Essentialia procedury notice & action, jeśli platforma hostuje treści
 użytkowników:**

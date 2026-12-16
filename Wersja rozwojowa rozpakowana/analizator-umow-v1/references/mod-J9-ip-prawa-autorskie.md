@@ -37,23 +37,7 @@
 ```
 Zanim ocenisz klauzulę IP — ustal, co umowa NAPRAWDĘ robi:
 
-[A] PRZENIESIENIE praw majątkowych (art. 41 ust. 1 pkt 1 PrAut — weryfikuj):
-    → twórca TRACI prawo; nabywca staje się właścicielem praw na wskazanych polach
-    → forma PISEMNA pod rygorem nieważności (art. 53 PrAut)
-    → skutek rozporządzający z chwilą przyjęcia utworu (art. 64 PrAut)
-
-[B] LICENCJA (art. 41 ust. 1 pkt 2 + art. 66–68 PrAut — weryfikuj):
-    → twórca ZACHOWUJE prawo; udziela upoważnienia do korzystania
-    → wyłączna → forma pisemna pod rygorem nieważności (art. 67 ust. 5 PrAut)
-    → niewyłączna → dowolna forma (ale zaleca się pisemną dla dowodu)
-
-⚠ DOMNIEMANIE LICENCJI (art. 65 PrAut): w braku WYRAŹNEGO postanowienia
-  o PRZENIESIENIU prawa — uważa się, że twórca udzielił tylko LICENCJI.
-  → Nabywca, który myślał, że "kupił prawa", może mieć jedynie licencję.
-
-⚠ AUTORSKIE PRAWA OSOBISTE (art. 16 PrAut): NIEZBYWALNE i nieograniczone w czasie.
-  → Nie da się ich "przenieść". Można jedynie umówić się o ich NIEWYKONYWANIE
-    przez twórcę i upoważnić nabywcę do wykonywania w jego imieniu.
+→ `view JUR:umowy-j9-prawo-autorskie-przepisy` (sekcja „J9.1 — przeniesienie vs licencja”)
 ```
 
 ---
@@ -62,21 +46,12 @@ Zanim ocenisz klauzulę IP — ustal, co umowa NAPRAWDĘ robi:
 
 **IP-1 — Pola eksploatacji niewymienione lub wymienione ogólnikowo (CRITICAL)**
 ```
-PRAWO (art. 41 ust. 2 PrAut — weryfikuj w ELI (RZĄD 1)):
-  Umowa obejmuje TYLKO pola eksploatacji WYRAŹNIE w niej wymienione.
-  → Brak pola = brak nabycia na tym polu, mimo zapłaty pełnej ceny.
-
-PRAWO (art. 41 ust. 4 PrAut): umowa może dotyczyć tylko pól ZNANYCH w chwili zawarcia.
-  → "wszelkie pola, w tym przyszłe/nieznane" — bezskuteczne w zakresie pól nieznanych.
+→ `view JUR:umowy-j9-prawo-autorskie-przepisy` (sekcja „IP-1 — pola eksploatacji”)
 
 PUŁAPKA: "Wykonawca przenosi wszelkie prawa autorskie do dzieła" — bez listy pól.
   → Sąd może uznać: brak skutecznego przeniesienia / przeniesienie wąskie.
 
-KATALOG PÓL (art. 50 PrAut — lista przykładowa, weryfikuj brzmienie):
-  (1) utrwalanie i zwielokrotnianie (druk, reprografia, zapis cyfrowy/magnetyczny)
-  (2) obrót oryginałem/egzemplarzami (wprowadzanie do obrotu, użyczenie, najem)
-  (3) rozpowszechnianie inne (publiczne wykonanie, wystawienie, wyświetlenie,
-      odtworzenie, nadawanie, reemitowanie, udostępnianie online on-demand)
+KATALOG PÓL: → `view JUR:umowy-j9-prawo-autorskie-przepisy` (sekcja „IP-1 — pola eksploatacji”)
   → Dla konkretnego utworu DOPISZ pola specyficzne (np. reklama, merchandising,
     wykorzystanie w mediach społecznościowych, modyfikacje, opracowania).
 
@@ -94,29 +69,12 @@ REKOMENDACJA (gotowe brzmienie):
   Przeniesienie obejmuje wyłączne prawo zezwalania na wykonywanie zależnego prawa
   autorskiego (opracowania) — zob. §[Y]."
 
-NOWE POLA EKSPLOATACJI — ZOBOWIĄZANIE, NIE PRZENIESIENIE (dodane 2026-11-27)
-  Atrybucja (Apache 2.0): zasada z commercial-legal-pl v0.8 (baza-klauzul/08), opracowanie własne.
-  Brzmienia (t.j. Dz.U. 2025 poz. 24, bez zmian art. 41 i 45 w nowelizacjach 2026/1296
-  i 2026/1477) ✅ [VER: https://api.sejm.gov.pl/eli/acts/DU/2025/24/text.pdf, 2026-11-27]:
-  art. 41 ust. 2 — umowa obejmuje pola „wyraźnie w nich wymienione”;
-  art. 41 ust. 4 — umowa może dotyczyć tylko pól „znanych w chwili jej zawarcia”;
-  art. 45 — „Jeżeli umowa nie stanowi inaczej”, twórcy przysługuje odrębne wynagrodzenie
-  za korzystanie z utworu na każdym odrębnym polu eksploatacji.
-  → Klauzula „przenosi także na polach, które powstaną w przyszłości” jest bezskuteczna
-    co do pól nieznanych (ust. 4). Skuteczna konstrukcja: ZOBOWIĄZANIE twórcy do
-    zawarcia umowy przenoszącej na nowe pole, gdy powstanie (z terminem, formą pisemną
-    pod rygorem nieważności — art. 53: umowa o przeniesienie autorskich praw majątkowych
-    wymaga formy pisemnej pod rygorem nieważności)
-    i z ustalonym wynagrodzeniem albo wyraźnym zastrzeżeniem, że wynagrodzenie
-    podstawowe obejmuje także to pole (art. 45 „jeżeli umowa nie stanowi inaczej”).
-  → Brak zastrzeżenia o wynagrodzeniu = ryzyko roszczenia o odrębne wynagrodzenie
-    za każde pole (art. 45).
+NOWE POLA EKSPLOATACJI (konstrukcja zobowiązania, nie przeniesienia) — dodane 2026-11-27:
+  → `view JUR:umowy-j9-prawo-autorskie-przepisy` (sekcja „IP-1 — pola eksploatacji”, „Nowe pola eksploatacji”)
 
 **IP-2 — Brak praw zależnych i prawa do modyfikacji (HIGH RISK)**
 ```
-PRAWO (art. 46 PrAut — weryfikuj): jeśli umowa nie stanowi inaczej, twórca zachowuje
-  wyłączne prawo zezwalania na wykonywanie ZALEŻNEGO prawa autorskiego (opracowań,
-  przeróbek, tłumaczeń, adaptacji).
+→ `view JUR:umowy-j9-prawo-autorskie-przepisy` (sekcja „IP-2 — prawa zależne”)
 
 PUŁAPKA: Nabywca kupuje logo/tekst/grafikę, ale nie może go zmodyfikować ani rozwinąć,
   bo nie nabył prawa do opracowań → przy każdej zmianie potrzebna zgoda twórcy.
@@ -130,8 +88,7 @@ REKOMENDACJA:
 
 **IP-3 — Autorskie prawa osobiste blokujące eksploatację (HIGH RISK)**
 ```
-PRAWO (art. 16 PrAut): prawa osobiste (autorstwo, integralność, nadzór autorski)
-  są NIEZBYWALNE. Nabywca nie może ich "kupić".
+→ `view JUR:umowy-j9-prawo-autorskie-przepisy` (sekcja „IP-3 — autorskie prawa osobiste”)
 
 PUŁAPKA: Twórca powołuje się na prawo do integralności utworu i blokuje modyfikacje
   albo żąda oznaczania autorstwa w sposób utrudniający komercjalizację.
@@ -147,13 +104,7 @@ REKOMENDACJA (granica: nie da się zrzec, ale można uregulować wykonywanie):
 
 **IP-4 — Wynagrodzenie: pułapka odrębności pól i klauzuli bestsellerowej (MEDIUM/HIGH)**
 ```
-PRAWO (art. 43 PrAut — weryfikuj): jeśli z umowy nie wynika nieodpłatność,
-  twórcy przysługuje wynagrodzenie. Brak ceny ≠ nieodpłatnie.
-PRAWO (art. 45 PrAut): jeżeli umowa nie stanowi inaczej, twórcy przysługuje
-  ODRĘBNE wynagrodzenie za korzystanie z utworu na KAŻDYM polu eksploatacji.
-PRAWO (art. 44 PrAut — tzw. klauzula bestsellerowa, zweryfikuj aktualne brzmienie
-  po nowelizacji 26.07.2024): w razie rażącej dysproporcji między wynagrodzeniem
-  twórcy a korzyściami nabywcy — twórca może żądać podwyższenia wynagrodzenia przez sąd.
+→ `view JUR:umowy-j9-prawo-autorskie-przepisy` (sekcja „IP-4 — wynagrodzenie”)
 
 PUŁAPKA dla NABYWCY: zapłata ryczałtu bez klauzuli "wynagrodzenie obejmuje wszystkie pola"
   → ryzyko roszczeń o dopłatę za poszczególne pola (art. 45).
@@ -183,33 +134,7 @@ REKOMENDACJA:
 
 **IP-6 — Własność egzemplarza/nośnika a prawa autorskie — rozdzielenie i prawo dostępu twórcy do oryginału (MEDIUM, dodane FAZA 3E 2026-09-27, naprawa F-205/U-14 — brzmienie dotąd nieodczytane)**
 ```
-✅ [VER: ELI (api.sejm.gov.pl), t.j. Dz.U. 2025 poz. 24, art. 52, pobranie
-bezpośrednie 2026-09-27] Pełne brzmienie:
-
-„Art. 52. 1. Jeżeli umowa nie stanowi inaczej, przeniesienie własności
-egzemplarza utworu nie powoduje przejścia autorskich praw majątkowych
-do utworu.
-2. Jeżeli umowa nie stanowi inaczej, przejście autorskich praw majątkowych
-nie powoduje przeniesienia na nabywcę własności egzemplarza utworu.
-3. Nabywca oryginału utworu jest obowiązany udostępnić go twórcy w takim
-zakresie, w jakim jest to niezbędne do wykonywania prawa autorskiego.
-Nabywca oryginału może jednak domagać się od twórcy odpowiedniego
-zabezpieczenia oraz wynagrodzenia za korzystanie."
-
-ZASADA (ust. 1–2): sprzedaż/wydanie NOŚNIKA (obraz, rękopis, prototyp,
-oryginalny plik na dysku wydany klientowi) i przeniesienie PRAW AUTORSKICH
-to DWIE NIEZALEŻNE czynności prawne — żadna nie pociąga za sobą drugiej,
-CHYBA że umowa wyraźnie tak stanowi. Domyślnie: kupujący obraz nie nabywa
-praw do jego powielania; twórca, który przeniósł prawa autorskie do dzieła,
-niekoniecznie przekazał WŁASNOŚĆ fizycznego egzemplarza/oryginału.
-
-PUŁAPKA dla NABYWCY oryginału (np. galerysta, kolekcjoner, zamawiający
-prototyp/rzeźbę): ust. 3 daje TWÓRCY ustawowe prawo DOSTĘPU do oryginału,
-gdy jest to niezbędne do wykonywania praw autorskich (np. wykonanie kopii,
-udział w wystawie retrospektywnej, dokumentacja dzieła) — nabywca NIE MOŻE
-tego prawa całkowicie wyłączyć umową, może jedynie żądać zabezpieczenia
-(np. depozyt, ubezpieczenie na czas udostępnienia) i wynagrodzenia za
-korzystanie z egzemplarza w tym celu.
+→ `view JUR:umowy-j9-prawo-autorskie-przepisy` (sekcja „IP-6 — własność egzemplarza a prawa”)
 
 REKOMENDACJA — dla NABYWCY oryginału:
   „§X. Nabywca udostępni Twórcy oryginał Utworu w zakresie niezbędnym do
@@ -246,18 +171,13 @@ REKOMENDACJA dla TWÓRCY (warianty zabezpieczające):
   → ogranicz terytorium i czas, jeśli charakter pozwala
   → zachowaj prawo do portfolio: „Twórca zachowuje prawo do prezentacji Utworu
     w swoim portfolio i materiałach autopromocyjnych."
-  → przy dużej wartości komercyjnej — wynagrodzenie procentowe (art. 47 PrAut)
+  → przy dużej wartości komercyjnej — wynagrodzenie procentowe (art. 43 ust. 3, art. 47 PrAut)
     lub klauzula podwyższenia przy przekroczeniu progów sprzedaży.
 ```
 
 **IP-T2 — Pułapka licencji bezterminowej i wypowiedzenia (MEDIUM)**
 ```
-PRAWO (art. 66 PrAut — weryfikuj): w braku postanowienia licencja uprawnia
-  do korzystania przez 5 lat, na terytorium państwa licencjobiorcy; po 5 latach wygasa.
-PRAWO (art. 68 PrAut): licencję na czas nieoznaczony twórca może wypowiedzieć
-  (terminy umowne, a w braku — na rok naprzód na koniec roku kalendarzowego);
-  licencję udzieloną na okres dłuższy niż 5 lat uważa się — po upływie tego terminu —
-  za udzieloną na czas nieoznaczony (czyli wypowiadalną).
+→ `view JUR:umowy-j9-prawo-autorskie-przepisy` (sekcja „IP-T2 — czas trwania i wypowiedzenie licencji”)
 
 WNIOSEK dla LICENCJOBIORCY: jeśli potrzebujesz trwałości > 5 lat — rozważ przeniesienie
   albo wyraźną licencję wieloletnią ze świadomością reguły art. 68.

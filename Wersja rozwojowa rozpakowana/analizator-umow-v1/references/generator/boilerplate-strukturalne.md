@@ -116,11 +116,9 @@ stronę lub sąd (routing: `mod-shared-wykladnia.md` przy sporach o zakres).
    3. Do czasu zawiadomienia oświadczenie skierowane na ostatni wskazany adres uważa się
    za doręczone [z chwilą pierwszej próby doręczenia / z upływem 14 dni od pierwszego
    awizowania]."
-   → Bez ust. 3 dwa pierwsze są „bezzębne”: art. 61 § 1 KC — oświadczenie jest złożone
-     z chwilą, gdy doszło do adresata tak, że MÓGŁ zapoznać się z treścią; § 2 — postać
-     elektroniczna: gdy wprowadzono je do środka komunikacji elektronicznej tak, by
-     mógł się zapoznać ✅ [VER: https://api.sejm.gov.pl/eli/acts/DU/2026/795/text.pdf, 2026-11-27]. Fikcja doręczenia na ostatni adres
-     rozstrzyga spór o „dojście” po przeprowadzce kontrahenta.
+   → Dlaczego ust. 3 (chwila złożenia oświadczenia):
+     `view JUR:umowy-boilerplate-doreczenia-cesja` (sekcja „B.4 pkt 7 — chwila złożenia oświadczenia (art. 61 KC)”). Fikcja
+     doręczenia na ostatni adres rozstrzyga spór o „dojście” po przeprowadzce kontrahenta.
    → Wskaż kanał wiodący dla oświadczeń kształtujących (wypowiedzenie, odstąpienie,
      kara umowna) i formę — e-mail bez podpisu kwalifikowanego to postać dokumentowa.
 ```
@@ -139,18 +137,16 @@ Routing: jeśli materiały obejmują dane osobowe — dodaj odesłanie do
 
 ## B.6 Cesja wierzytelności — essentialia szybkie (art. 509–518 KC)
 
-- Cesja skuteczna bez zgody dłużnika, **chyba że** umowa pierwotna wyłącza
-  zbywalność wierzytelności (pactum de non cedendo) — sprawdź to w umowie
-  źródłowej przed sporządzeniem cesji.
+Przepisy (zbywalność, odpowiedzialność zbywcy, forma, zawiadomienie dłużnika):
+`view JUR:umowy-boilerplate-doreczenia-cesja` (sekcja „B.6 — cesja wierzytelności (art. 509–518 KC)”).
+- Sprawdź w umowie źródłowej, czy nie wyłączono zbywalności wierzytelności
+  (pactum de non cedendo), przed sporządzeniem cesji.
 - Essentialia: oznaczenie cedenta i cesjonariusza, dokładne oznaczenie
   wierzytelności (tytuł, kwota, termin wymagalności), oświadczenie cedenta o
-  istnieniu i niezajęciu wierzytelności (odpowiedzialność za *nomen*, nie za
-  wypłacalność dłużnika — chyba że wyraźnie przyjęto gwarancję, art. 516 KC),
-  data i forma odpowiadająca formie wierzytelności (jeśli wierzytelność
-  stwierdzona pismem — cesja również pisemna dla celów dowodowych, art. 511 KC).
-- Zawiadomienie dłużnika — nie jest przesłanką skuteczności cesji między
-  stronami, ale chroni cesjonariusza przed skutecznym świadczeniem przez
-  dłużnika do rąk cedenta (art. 512 KC) — zawsze zalecaj zawiadomienie.
+  istnieniu i niezajęciu wierzytelności, zakres odpowiedzialności za wypłacalność
+  dłużnika (wyraźnie, jeśli ma być przyjęta), data i forma odpowiadająca formie
+  wierzytelności.
+- Zawsze zalecaj zawiadomienie dłużnika o przelewie.
 
 ## B.7 Wynagrodzenie i terminy płatności — warianty bazowe
 

@@ -105,29 +105,18 @@ OCENA MIARKOWANIA:
 > dwóch zastrzeżeń o charakterze bezwzględnie obowiązującym, które powinny
 > towarzyszyć każdej kalkulacji z OEK.2/OEK.3 przy redakcji lub audycie klauzuli.
 
-**1. Prawo do miarkowania (art. 484 §2 KC) jest NIEZRZEKALNE.** Żadna kalkulacja
-z tego modułu nie zastępuje tego zastrzeżenia — nawet przy karze mieszczącej się
-w widełkach "akceptowalnych" (10-30% wartości umowy), strona zobowiązana zachowuje
-prawo żądania miarkowania, jeśli wykaże którąkolwiek z dwóch niezależnych,
-rozłącznych przesłanek: (a) zobowiązanie wykonane w znacznej części, (b) kara
-rażąco wygórowana. Próba zapisania w umowie zrzeczenia się tego prawa jest
-bezskuteczna z mocy prawa — nie sugerować takiego zapisu jako realnego
-zabezpieczenia przy redakcji klauzuli.
+→ `view JUR:umowy-economic-kary-odsetki` (sekcja „OEK.3a Zastrzeżenia bezwzględnie obowiązujące (kara umowna)”) — trzy zastrzeżenia:
+(1) niezrzekalność prawa do miarkowania; (2) nieważność kary za zobowiązanie pieniężne;
+(3) skutek braku zastrzeżenia odszkodowania uzupełniającego.
 
-**2. Kara za zobowiązanie PIENIĘŻNE jest nieważna z mocy art. 483 §1 KC.**
-Przed jakąkolwiek kalkulacją z OEK.2/OEK.3 zweryfikuj, czy zabezpieczane
-zobowiązanie jest niepieniężne (np. termin realizacji, zachowanie poufności,
-zakaz konkurencji) — jeśli kara dotyczy opóźnienia w ZAPŁACIE, cała klauzula
-jest nieważna niezależnie od jej wysokości; właściwym zabezpieczeniem są
-wyłącznie odsetki (patrz OEK.4). To częsty błąd redakcyjny w praktyce rynkowej —
-flagować jako CRITICAL przy audycie, nie jako kwestię wysokości/miarkowania.
-
-**3. Brak zastrzeżenia prawa do odszkodowania uzupełniającego** (art. 484 §1 zd. 2
-KC) oznacza, że kara stanowi CAŁOŚĆ odszkodowania niezależnie od faktycznej
-wysokości szkody. Przy kalkulacji z OEK.2/OEK.3 zawsze sprawdzić, czy klauzula
-zawiera zdanie typu "Zastrzeżenie kary umownej nie wyłącza prawa do dochodzenia
-odszkodowania przewyższającego jej wysokość na zasadach ogólnych" — brak tego
-zastrzeżenia jest samodzielną, odrębną luką od samej wysokości kary.
+Stosowanie przy kalkulacji: każda kalkulacja z OEK.2/OEK.3 nie zastępuje zastrzeżenia (1),
+nawet przy karze w widełkach "akceptowalnych" — nie sugeruj zrzeczenia jako zabezpieczenia.
+Przed kalkulacją zweryfikuj, czy zabezpieczane zobowiązanie jest niepieniężne (np. termin
+realizacji, poufność, zakaz konkurencji) — kara za opóźnienie w ZAPŁACIE: flaguj jako CRITICAL
+(zastrzeżenie 2), nie jako kwestię wysokości/miarkowania; właściwe zabezpieczenie — OEK.4.
+Zawsze sprawdź, czy klauzula zawiera zdanie typu "Zastrzeżenie kary umownej nie wyłącza prawa
+do dochodzenia odszkodowania przewyższającego jej wysokość na zasadach ogólnych" — jego brak
+to samodzielna luka, odrębna od wysokości kary (zastrzeżenie 3).
 
 
 ---
@@ -135,9 +124,8 @@ zastrzeżenia jest samodzielną, odrębną luką od samej wysokości kary.
 ## OEK.4 ODSETKI
 
 ```
-ODSETKI UMOWNE vs. USTAWOWE:
-  Ustawowe za opóźnienie 2024/2025: weryfikuj NBP → stopa referencyjna + 5,5 p.p.
-  Maksymalne odsetki umowne: 2× ustawowe za opóźnienie (art. 481 §2¹ KC)
+ODSETKI UMOWNE vs. USTAWOWE (stopy, limity maksymalne, skutek przekroczenia):
+  → `view JUR:umowy-economic-kary-odsetki` (sekcja „OEK.4 Odsetki”)
   → Weryfikuj: ELI (RZĄD 1) + web_search "odsetki ustawowe NBP [rok]"
 
 Dla odsetek X% rocznie (P.A.) lub Y% miesięcznie:
@@ -151,8 +139,8 @@ Dla odsetek X% rocznie (P.A.) lub Y% miesięcznie:
 │ 12 miesięcy│ [V×X%]        │ [porównanie]          │
 └────────────┴────────────────┴──────────────────────┘
 
-Jeśli odsetki > max ustawowe → KLAUZULA NIEWAŻNA w tej części (art. 481 §2¹ KC)
-  → Skutek: zastosowanie odsetek maksymalnych (nie zero!)
+Jeśli odsetki > max ustawowe → skutek przekroczenia wg modułu (sekcja „OEK.4 Odsetki”)
+  → w kolumnie „vs. max ustawowe” porównuj z właściwym limitem (kapitałowe / za opóźnienie)
 ```
 
 ---
@@ -197,12 +185,9 @@ pojedynczy, najważniejszy element ochronny tej klauzuli — ważniejszy niż sa
 wysokość kwotowa limitu L. Przy audycie: brak tego wyłączenia = ryzyko, nawet gdy L
 wygląda na "bezpieczny" w kalkulacji powyżej.
 
-**2. Wyjątek winy umyślnej jest bezwzględnie obowiązujący.** Art. 473 §2 KC czyni
-nieważnym z mocy prawa każde zastrzeżenie wyłączające odpowiedzialność za szkodę
-wyrządzoną umyślnie — niezależnie od tego, czy strony to zapisały. Każda redakcja
-limitu odpowiedzialności powinna zawierać ten wyjątek wprost (nie tylko milcząco go
-zakładać) — jego brak w treści klauzuli nie unieważnia całej klauzuli, ale wprowadza
-niejasność, którą przy sporze sąd i tak rozstrzygnie na korzyść wyjątku ustawowego.
+**2. Wyjątek winy umyślnej jest bezwzględnie obowiązujący** — `view JUR:umowy-economic-kary-odsetki` (sekcja „OEK.5a Wyjątek
+winy umyślnej”). Każda redakcja limitu odpowiedzialności powinna zawierać ten wyjątek wprost
+(nie tylko milcząco go zakładać).
 
 **3. Asymetria limitu.** Jeśli L chroni tylko jedną stronę (np. wyłącznie Wykonawcę),
 to nie jest samo w sobie wadą prawną, ale wymaga świadomej decyzji negocjacyjnej —

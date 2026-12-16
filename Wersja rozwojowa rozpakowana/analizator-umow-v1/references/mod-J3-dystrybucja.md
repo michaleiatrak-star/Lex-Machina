@@ -12,12 +12,7 @@
 > Orzecznictwo: sn.pl / orzeczenia.ms.gov.pl — nie cytuj z pamięci.
 ## J.5 UMOWA FRANCZYZY
 
-**Podstawa: KC art. 353¹ (umowa nienazwana)**
-```
-UWAGA: Brak osobnej regulacji franczyzy w prawie polskim
-  Stosuje się KC oraz przepisy szczególne zależnie od modelu (konsument, konkurencja, dane, własność intelektualna).
-  Kodeksy branżowe traktuj wyłącznie jako standard kontraktowy/etyczny, nie jako źródło powszechnie obowiązującego prawa.
-```
+**Podstawa:** → `view JUR:umowy-j3-agencja-franczyza` (sekcja „J.5 Franczyza — podstawa”)
 
 ### Pułapki:
 
@@ -91,28 +86,13 @@ REKOMENDACJA:
 ## J.6 UMOWA AGENCYJNA
 
 **Podstawa: KC art. 758–764⁹ — WERYFIKUJ BEZWZGLĘDNIE W ISAP**
-```
-SZCZEGÓLNA UWAGA: Przepisy o umowie agencyjnej zawierają liczne normy bezwzględnie
-  wiążące (ius cogens) — strony nie mogą ich wyłączyć ani ograniczyć na niekorzyść agenta.
-```
+→ `view JUR:umowy-j3-agencja-franczyza` (sekcja „J.6 Umowa agencyjna — przepisy”)
 
 ### Pułapki:
 
 **AG-1 — Świadczenie wyrównawcze pominięte (CRITICAL)**
 ```
-PRAWO: KC art. 764³ — świadczenie wyrównawcze:
-  Po rozwiązaniu umowy agent może żądać świadczenia wyrównawczego jeśli:
-  (1) pozyskał nowych klientów lub rozwinął istniejących
-  (2) dający zlecenie czerpie znaczne korzyści z klientów po rozwiązaniu
-  (3) wypłata jest słuszna
-
-UWAGA: Art. 764³ §4 — agent TRACI prawo do wyrównawczego jeśli:
-  → Sam wypowiedział umowę (wyjątek: wypowiedzenie z winy dającego zlecenie)
-  → Przeniósł prawa i obowiązki na inną osobę bez zgody zlecającego
-
-PUŁAPKA: "Agent zrzeka się wszelkich roszczeń z tytułu rozwiązania umowy"
-  → Art. 764⁹ KC: zrzeczenie PRZED rozwiązaniem → bezskuteczne!
-  → Zrzeczenie jest możliwe dopiero PO rozwiązaniu umowy
+→ `view JUR:umowy-j3-agencja-franczyza` (sekcja „J.6 Umowa agencyjna — przepisy”, AG-1)
 
 REKOMENDACJA DLA AGENTA:
   → Dokumentuj aktywnie pozyskanych klientów (listy, raporty, bazy danych)
@@ -122,12 +102,10 @@ REKOMENDACJA DLA AGENTA:
 
 **AG-2 — Prowizja del credere bez limitu (HIGH RISK)**
 ```
-PRAWO: KC art. 761⁷ — agent przejmujący ryzyko wypłacalności klienta (del credere)
-  musi za to otrzymać dodatkowe wynagrodzenie; ryzyko del credere ograniczone do
-  konkretnej transakcji (nie ogólne)
+→ `view JUR:umowy-j3-agencja-franczyza` (sekcja „J.6 Umowa agencyjna — przepisy”, AG-2)
 
 PUŁAPKA: "Agent odpowiada za wypłacalność klientów pozyskanych przez agenta"
-  → Bez dodatkowego wynagrodzenia del credere → naruszenie art. 761⁷ KC
+  → Bez odrębnego wynagrodzenia del credere → sprzeczne z ustawą (AG-2 w module)
   → Agent przejmuje ryzyko kredytowe przedsiębiorcy bez zapłaty
 ```
 

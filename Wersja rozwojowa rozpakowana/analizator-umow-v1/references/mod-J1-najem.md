@@ -9,64 +9,30 @@
 > ⛔ HARD GATE — przed podaniem art. KC, OPL, terminów wypowiedzenia weryfikuj w ELI (RZĄD 1):
 > isap.sejm.gov.pl → KC → art. 659–692 (najem)
 > isap.sejm.gov.pl → ustawa z 21.06.2001 r. o ochronie praw lokatorów (OPL) — tekst jedn.
-> isap.sejm.gov.pl → ustawa z 20.07.2017 r. o Krajowym Zasobie Nieruchomości (najem instytucjonalny)
+> isap.sejm.gov.pl → ustawa z 21.06.2001 r. o ochronie praw lokatorów (najem instytucjonalny: art. 19f i nast.) — szczegóły JUR:umowy-j1-najem-przepisy
 > Orzecznictwo: orzeczenia.ms.gov.pl — nie cytuj z pamięci.
 ## J.2 NAJEM MIESZKANIOWY
 
 **Podstawa prawna do weryfikacji:**
-```
-isap.sejm.gov.pl → ustawa z 21.06.2001 o ochronie praw lokatorów (OPL)
-isap.sejm.gov.pl → KC → art. 659–692 (najem)
-isap.sejm.gov.pl → OPL → rozdziały o najmie okazjonalnym i instytucjonalnym (to reżimy w OPL, nie osobna ustawa)
-```
+→ `view JUR:umowy-j1-najem-przepisy` (sekcja „J.2 — podstawa prawna najmu mieszkaniowego”)
 
 ### Pułapki dla Najemcy:
 
 **NM-1 — Kaucja bez górnego limitu (HIGH RISK)**
 ```
-⚠️ POPRAWIONE 2026-08-05 (FAZA 3E/ZASADA 14) — poprzednia wersja
-BŁĘDNIE podawała 6-krotność jako limit DLA NAJMU ZWYKŁEGO:
-
-PRAWO: OPL art. 6 ust. 1 → kaucja max **12-KROTNOŚĆ** miesięcznego
-  czynszu — DLA NAJMU ZWYKŁEGO (ten moduł) — ⚠️ 6-krotność DOTYCZY
-  WYŁĄCZNIE najmu OKAZJONALNEGO (art. 19a ust. 4) oraz
-  INSTYTUCJONALNEGO (art. 19f) — TO INNE, ODRĘBNE limity dla INNYCH
-  typów umowy — NIE MYLIĆ przy redagowaniu umowy najmu zwykłego
-PUŁAPKA: "kaucja w wysokości X" bez wskazania co wchodzi w kaucję
-  → Wynajmujący potrąca kaucję za "normalne zużycie" (niedopuszczalne)
-  → Normalne zużycie mieszkania NIE obciąża najemcy (OPL art. 6d)
-TERMIN ZWROTU: **1 MIESIĄC** od opróżnienia lokalu (art. 6 ust. 4) —
-  NIE sztywno "30 dni" (miesiąc kalendarzowy ≠ zawsze 30 dni)
-WALORYZACJA: kaucja PODLEGA obowiązkowej waloryzacji (art. 6 ust. 3)
-  — zwrot w kwocie odpowiadającej AKTUALNEJ (na dzień zwrotu) stawce
-  czynszu × krotność przyjęta przy pobieraniu, NIE MNIEJ niż kwota
-  pobrana
-WERYFIKUJ: ELI (RZĄD 1) → OPL → art. 6 (aktualne brzmienie!)
+→ `view JUR:umowy-j1-najem-przepisy` (sekcja „NM-1 — kaucja (OPL art. 6)”)
 
 REKOMENDACJA:
-  „§X. Kaucja w wysokości [X] zł (max 12-krotność czynszu) zostanie zwrócona
-  w terminie 1 miesiąca od opróżnienia lokalu, po potrąceniu jedynie udokumentowanych
-  szkód wykraczających poza normalne zużycie odpowiadające sposobowi korzystania
-  z lokalu (art. 6d ustawy o ochronie praw lokatorów).
+  „§X. Kaucja w wysokości [X] zł (nie więcej niż limit ustawowy — NM-1 w module)
+  zostanie zwrócona w terminie [termin ustawowy — NM-1] od opróżnienia lokalu,
+  po potrąceniu jedynie udokumentowanych szkód wykraczających poza normalne
+  zużycie odpowiadające sposobowi korzystania z lokalu [podstawa — NM-1 w module].
   Na żądanie Najemcy Wynajmujący przedstawi szczegółowe rozliczenie kaucji."
-
-Potwierdzone w 8+ zgodnych źródłach, w tym dosłowny tekst art. 6
-(dlajurysty.pl) i lexlege.pl.
 ```
 
 **NM-2 — Wypowiedzenie bez zachowania ustawowych przesłanek (CRITICAL)**
 ```
-PRAWO: OPL art. 11 → Wynajmujący może wypowiedzieć TYLKO z przyczyn ustawowych:
-  (1) zaległości czynszowe ≥ 3 miesiące (po wezwaniu z 1-miesięcznym terminem)
-  (2) używanie sprzecznie z umową / niszczenie (po wezwaniu)
-  (3) sublokator bez zgody (po wezwaniu)
-  (4) własna potrzeba mieszkaniowa (min. 6-miesięczne wypowiedzenie + lokal zamienny)
-
-PUŁAPKA: "Wynajmujący może wypowiedzieć umowę z 3-miesięcznym wyprzedzeniem bez podania przyczyny"
-  → NIEWAŻNE — OPL jest bezwzględnie wiążąca, strony nie mogą ograniczyć ochrony najemcy
-
-PUŁAPKA 2: Umowa na czas określony → OPL nie pozwala na wypowiedzenie POZA przyczynami z art. 11
-  → Musi trwać do końca lub wypowiedziana w trybie OPL
+→ `view JUR:umowy-j1-najem-przepisy` (sekcja „NM-2 — wypowiedzenie przez wynajmującego (OPL art. 11)”)
 
 REKOMENDACJA DLA NAJEMCY:
   → Nie podpisuj umowy zawierającej szersze podstawy wypowiedzenia niż OPL art. 11
@@ -93,15 +59,7 @@ REKOMENDACJA:
 
 **NM-4 — Najem okazjonalny — pułapki formalne (HIGH RISK)**
 ```
-PRAWO: ustawa o ochronie praw lokatorów → najem okazjonalny:
-  Wymogi: (1) właściciel = osoba fizyczna, (2) lokal mieszkalny,
-          (3) oświadczenie najemcy o dobrowolnym poddaniu się egzekucji (akt notarialny)
-          (4) wskazanie lokalu do zamieszkania po zakończeniu najmu
-          (5) zgłoszenie do US w terminie 14 dni od zawarcia
-
-PUŁAPKA: Brak zgłoszenia do US → umowa traktowana jak zwykły najem (pełna ochrona OPL)
-PUŁAPKA: Oświadczenie notarialne złożone po zawarciu umowy → wątpliwa skuteczność
-PUŁAPKA: "Lokal zastępczy" nie istnieje lub jest niedostępny → egzekucja niemożliwa
+→ `view JUR:umowy-j1-najem-przepisy` (sekcja „NM-4 — najem okazjonalny (OPL art. 19a–19e)”)
 
 REKOMENDACJA DLA WYNAJMUJĄCEGO:
   → Wszystkie formalności PRZED wydaniem lokalu, nie po
