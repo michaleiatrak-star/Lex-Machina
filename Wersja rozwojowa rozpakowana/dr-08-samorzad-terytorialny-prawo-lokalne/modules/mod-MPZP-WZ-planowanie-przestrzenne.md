@@ -20,10 +20,14 @@ USTAWA z 07.07.2023 r. o zmianie ustawy o planowaniu i zagospodarowaniu przestrz
     → przesunięty: 30.06.2026 (Dz.U. 2025 poz. 527), następnie 31.08.2026
       (Dz.U. 2026 poz. 781) — studia utraciły moc z upływem 31.08.2026
       (art. 65 ust. 1 ustawy 2023/1688). Od 1.09.2026 w gminie BEZ POG:
-      brak nowych/zmian MPZP (art. 67 ust. 4, wyjątki) i brak WZ/LICP na
-      wniosek złożony od 1.09.2026 (art. 59 ust. 3). Sprawdź BIP gminy.
+      brak nowych/zmian MPZP (art. 67 ust. 4, wyjątki) i brak WZ na
+      wniosek złożony od 1.09.2026 (art. 59 ust. 3; nie dotyczy terenów
+      zamkniętych — ust. 4). ULICP nadal możliwa — do wejścia w życie POG
+      art. 54 w brzmieniu dotychczasowym (art. 59 ust. 2a). Sprawdź BIP gminy.
       (KOREKTA 2026-12-16: było tylko „Weryfikuj aktualny termin”; ELI
       DU/2023/1688 w brzmieniu DU/2026/781)
+      (KOREKTA 2026-12-16: było „brak WZ/LICP”; art. 59 ust. 3 obejmuje
+      tylko WZ od zm. DU/2025/1543; t.j. 2026/538, obwieszczenie pkt 2)
   → Zintegrowany Plan Inwestycyjny (ZPI): nowy instrument urbanistyczny
   web_search: "plan ogólny gminy termin uchwalenie 2025 2026 status"
 ```
@@ -33,7 +37,7 @@ USTAWA z 07.07.2023 r. o zmianie ustawy o planowaniu i zagospodarowaniu przestrz
 ## 1. CORE
 
 ### Zakres
-Miejscowy Plan Zagospodarowania Przestrzennego (MPZP), decyzja o Warunkach Zabudowy (WZ), decyzja o ustaleniu lokalizacji inwestycji celu publicznego (ULICP), Plan Ogólny Gminy (nowy od 2024), Zintegrowany Plan Inwestycyjny (ZPI), renta planistyczna, odszkodowanie z tytułu obniżenia wartości nieruchomości, procedura uchwalania MPZP.
+Miejscowy Plan Zagospodarowania Przestrzennego (MPZP), decyzja o Warunkach Zabudowy (WZ), decyzja o ustaleniu lokalizacji inwestycji celu publicznego (ULICP), Plan Ogólny Gminy (nowy od 24.09.2023 — DU/2023/1688; KOREKTA 2026-12-16: było „nowy od 2024”), Zintegrowany Plan Inwestycyjny (ZPI), renta planistyczna, odszkodowanie z tytułu obniżenia wartości nieruchomości, procedura uchwalania MPZP.
 
 ### Akty
 
@@ -71,7 +75,10 @@ gov.pl/kontaktoze — w tym oficjalne rozstrzygnięcia nadzorcze wojewodów).
 ```
 PODSTAWA: ustawa z 7.07.2023 o zmianie ustawy o planowaniu i
   zagospodarowaniu przestrzennym — weszła w życie 24.09.2023, dodała do
-  u.p.z.p. art. 37ea-37n (ZPI) oraz art. 37ec (umowa urbanistyczna).
+  u.p.z.p. art. 37ea–37eg (ZPI; umowa urbanistyczna — art. 37ed) oraz
+  zmienił art. 37n (KOREKTA 2026-12-16: było „art. 37ea-37n (ZPI) oraz
+  art. 37ec (umowa urbanistyczna)”; DU/2023/1688 art. 1 pkt 39; art. 37f–37m
+  to miejscowy plan rewitalizacji).
 
 CHARAKTER: ZPI to SZCZEGÓLNA FORMA planu miejscowego — "mikroplan
   miejscowy" uchwalany dla KONKRETNEJ inwestycji, NA WNIOSEK inwestora
@@ -84,9 +91,12 @@ CHARAKTER: ZPI to SZCZEGÓLNA FORMA planu miejscowego — "mikroplan
 
 PROCEDURA (skrócona względem zwykłego MPZP):
   1. Inwestor składa WNIOSEK do wójta/burmistrza/prezydenta.
-  2. Organ sprawdza wymogi formalne (termin ustawowo wydłużony
-     nowelizacją z 30.04.2026 z 3 do 14 dni roboczych — pierwotny
-     termin okazał się nierealistyczny dla małych gmin).
+  2. Organ wzywa do uzupełnienia braków projektu (≤14 dni, art. 37eb
+     ust. 2–3), następnie udostępnia wniosek i przekazuje go radzie gminy
+     w terminie 14 dni (art. 37eb ust. 4 w brzmieniu DU/2026/781 od
+     1.07.2026; wcześniej 3 dni robocze). (KOREKTA 2026-12-16: było
+     „sprawdza wymogi formalne … z 3 do 14 dni roboczych”; DU/2026/781
+     art. 1 pkt 8 lit. c; wnioski sprzed 1.07.2026 — art. 10 ust. 3 tej ustawy)
   3. NEGOCJACJE z inwestorem nad treścią UMOWY URBANISTYCZNEJ — organ
      MOŻE odstąpić od negocjacji w każdej chwili, informując radę gminy.
   4. Równoległe (nie sekwencyjne, jak w zwykłym MPZP) opiniowanie,
@@ -103,12 +113,20 @@ PROCEDURA (skrócona względem zwykłego MPZP):
      ŻADNYCH POPRAWEK (art. 37ef) — wyłącznie PRZYJĄĆ w całości albo
      ODRZUCIĆ. Przy odrzuceniu z uwagami — wraca do wójta na ponowne
      negocjacje z inwestorem.
+  Od 1.07.2026 (DU/2026/781): rada podejmuje uchwałę w przedmiocie ZPI
+     w 2 mies. od przedstawienia projektu (art. 37eea); zgodę na
+     przystąpienie można wycofać do zawarcia umowy urbanistycznej
+     (art. 37ec ust. 1a); WSA rozpoznaje skargę na ZPI w 2 mies.
+     (art. 37efa); sprawy w toku — art. 10 ust. 3–4 ustawy 2026/781.
 
 HIERARCHIA ZGODNOŚCI (obowiązkowa): ZPI musi być zgodny z (1) strategią
-  rozwoju gminy, (2) strategią ponadlokalną, (3) planem ogólnym gminy —
-  a DO CZASU jego uchwalenia — ze STUDIUM. Plan ogólny obowiązkowy dla
-  każdej gminy najpóźniej od 31.08.2026 (termin przesunięty
-  nowelizacją — pierwotnie 31.12.2025).
+  rozwoju gminy, (2) strategią ponadlokalną, (3) planem ogólnym gminy.
+  Studia utraciły moc najpóźniej z upływem 31.08.2026 (art. 65 ust. 1
+  ustawy 2023/1688 w brzmieniu DU/2026/781); od utraty mocy studium
+  uchwalenie planu miejscowego, w tym ZPI (art. 37n ust. 2), wymaga planu
+  ogólnego w gminie, z wyjątkami art. 67 ust. 4 pkt 1–3 ustawy 2023/1688.
+  (KOREKTA 2026-12-16: było „a DO CZASU jego uchwalenia — ze STUDIUM.
+  Plan ogólny obowiązkowy dla każdej gminy najpóźniej od 31.08.2026”)
 
 RELACJA DO "LEX DEWELOPER": ZPI ma DOCELOWO ZASTĄPIĆ mechanizm
   specustawy mieszkaniowej z 5.07.2018 (uchwała lokalizacyjna) —
@@ -248,24 +266,46 @@ wymagającej szerszego przeglądu linii nadzorczej.
 ```
 Plan ogólny gminy (NOWY — zastąpił Studium):
   → Akt prawa miejscowego
-  → Obowiązkowy dla każdej gminy (termin: weryfikuj aktualnie)
+  → Uchwala rada gminy (art. 13a ust. 1); studia utraciły moc najpóźniej
+    z upływem 31.08.2026 (art. 65 ust. 1 ustawy 2023/1688 w brzmieniu
+    DU/2026/781) (KOREKTA 2026-12-16: było „termin: weryfikuj aktualnie”)
   → Podstawa dla MPZP i decyzji WZ
 
 MPZP (Miejscowy Plan Zagospodarowania Przestrzennego):
   → Akt prawa miejscowego
   → Szczegółowe przeznaczenie terenu, parametry zabudowy
-  → Procedura: uchwała o przystąpieniu → opracowanie → wyłożenie do wglądu (21 dni min.)
-    → uwagi publiczne → uchwalenie → publikacja w dzienniku woj.
+  → Procedura (art. 17): uchwała o przystąpieniu → wnioski (≥21 dni) →
+    projekt → opinie/uzgodnienia → konsultacje społeczne (art. 8i–8k;
+    zbieranie uwag ≥28 dni — art. 8j pkt 1) → raport z konsultacji →
+    uchwalenie → publikacja w dzienniku woj.
+    (KOREKTA 2026-12-16: było „wyłożenie do wglądu (21 dni min.) → uwagi
+    publiczne” — stan sprzed DU/2023/1688; t.j. 2026/538; do planów
+    w toku przed 24.09.2023 — art. 67 ust. 3 ustawy 2023/1688)
 
 WZ (Warunki Zabudowy):
   → Decyzja administracyjna (gdy brak MPZP dla obszaru)
+  → Wniosek złożony od 1.09.2026: WZ tylko w gminie z planem ogólnym
+    (art. 59 ust. 3–4 ustawy 2023/1688 w brzmieniu DU/2026/781; nie dotyczy
+    terenów zamkniętych)
   → Wydaje: wójt/burmistrz/prezydent
   → Odwołanie: SKO (14 dni) → WSA (30 dni od decyzji SKO)
   → Ważność: wygasa po 5 latach od dnia, w którym stała się prawomocna (art. 64c); warunek obszaru uzupełnienia zabudowy — art. 61 ust. 1 pkt 1a
+    Art. 64c NIE dotyczy WZ prawomocnych przed 1.01.2026 ani wydanych
+    w sprawach wszczętych przed 16.10.2025 (art. 62 ustawy 2023/1688
+    w brzmieniu DU/2025/1668). Do spraw WZ wszczętych przed utratą mocy
+    studium — art. 61 ust. 1 pkt 1a nie stosuje się (art. 59 ust. 2 tej
+    ustawy). (KOREKTA 2026-12-16: brak przepisów przejściowych)
+  → [OD 2027-01-01: DU/2026/781 art. 1 pkt 21] WZ wydaje się wnioskodawcy
+    z prawem do dysponowania nieruchomością na cele budowlane + oświadczenie
+    (art. 63 ust. 1a–1d; ust. 1 i 4 uchylone); sprawy wszczęte i
+    niezakończone przed tą datą — art. 63 dotychczasowy (art. 12 tej ustawy)
 
 ULICP (Ustalenie Lokalizacji Inwestycji Celu Publicznego):
   → Decyzja dla inwestycji publicznych na obszarze bez MPZP
-  → Analogiczna procedura do WZ
+  → Analogiczna procedura do WZ; plan ogólny NIE jest warunkiem jej wydania;
+    sprawy wszczęte od 24.09.2023 do wejścia w życie planu ogólnego — art. 54
+    w brzmieniu dotychczasowym (art. 59 ust. 2a ustawy 2023/1688 w brzmieniu
+    DU/2025/1543)
 ```
 
 ### Renta planistyczna i odszkodowanie
@@ -275,13 +315,17 @@ RENTA PLANISTYCZNA (art. 36 ust. 4 u.p.z.p. — weryfikuj w ELI (RZĄD 1)):
   → Gdy wartość nieruchomości wzrosła wskutek uchwalenia / zmiany MPZP
   → Gmina może pobrać jednorazową opłatę przy zbyciu nieruchomości
   → Stawka: określona w MPZP (max 30%)
-  → Termin gminy na pobranie: 5 lat od daty nabycia
+  → Opłata, gdy zbycie nastąpi w ciągu 5 lat od dnia, w którym plan (zmiana)
+    stał się obowiązujący (art. 37 ust. 3–4) (KOREKTA 2026-12-16: było
+    „Termin gminy na pobranie: 5 lat od daty nabycia”; t.j. 2026/538)
 
 ODSZKODOWANIE (art. 36 ust. 1–3 u.p.z.p. — weryfikuj w ELI (RZĄD 1)):
   → Gdy wskutek zmiany MPZP korzystanie z nieruchomości stało się niemożliwe
     lub istotnie ograniczone
   → Żądanie: odszkodowanie LUB wykup LUB zamiana nieruchomości
-  → Termin na roszczenie: 5 lat od uchwalenia planu (weryfikuj w ELI (RZĄD 1))
+  → Termin 5 lat od dnia, w którym plan (zmiana) stał się obowiązujący —
+    ustawowo tylko dla roszczenia z art. 36 ust. 3 (art. 37 ust. 3)
+    (KOREKTA 2026-12-16: było „5 lat od uchwalenia planu”; t.j. 2026/538)
 ```
 
 ---

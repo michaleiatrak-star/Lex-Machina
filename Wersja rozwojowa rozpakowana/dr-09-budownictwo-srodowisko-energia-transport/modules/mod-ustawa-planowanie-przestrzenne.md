@@ -22,9 +22,14 @@ Plan Ogólny Gminy (POG):  ZASTAPIL Studium Uwarunkowan i Kierunkow Zagospodarow
             z upływem 31.08.2026 (o ile wcześniej nie wszedł w życie POG).
             **Od 1.09.2026 r. w gminie BEZ POG co do zasady NIE MOŻNA
             uchwalić/zmienić MPZP (art. 67 ust. 4 ustawy 2023/1688, wyjątki
-            pkt 1–3) ani wydać decyzji WZ/LICP na wniosek złożony od
+            pkt 1–3) ani wydać decyzji WZ na wniosek złożony od
             1.09.2026 (art. 59 ust. 3 ustawy 2023/1688 w brzmieniu
             2026/781; nie dotyczy terenów zamkniętych)** — termin MINĄŁ.
+            ULICP bez POG nadal możliwa (art. 59 ust. 2a tej ustawy —
+            art. 54 dotychczasowy do wejścia w życie POG).
+            (KOREKTA 2026-12-16: było „WZ/LICP”; art. 59 ust. 3 obejmuje
+            tylko WZ od zm. DU/2025/1543; t.j. 2026/538, obwieszczenie pkt 2;
+            wypowiedź MRiT niżej o „LICP” — nieaktualna wobec tej zmiany)
             (KOREKTA 2026-12-16: było „nowelizacja uchwalona przez Sejm …
             projekt UD316”, „Po 1.09.2026 … NIE BĘDĄ MOGŁY … (art. 67 ust. 4
             reformy) — BLISKI termin (dziś jest 26.07.2026)”; ELI DU/2026/781,
@@ -37,26 +42,27 @@ Plan Ogólny Gminy (POG):  ZASTAPIL Studium Uwarunkowan i Kierunkow Zagospodarow
             investorrealestateexpert.co, dsk-kancelaria.pl.
             ⚠️ SPRAWDŹ PONOWNIE PRZED UŻYCIEM — historia dwóch przesunięć
             w ciągu roku pokazuje, że kolejne przesunięcie jest możliwe.
-  Zawartosc: Strefy planistyczne (min. 13 typow), zasady ograniczen
+  Zawartosc: Strefy planistyczne (zamknięty katalog 13 stref — art. 13c ust. 2; KOREKTA 2026-12-16: było „min. 13 typow”), zasady ograniczen
   
 Miejscowy Plan Ogólny (MPZP): Bez zmian (akt pr. miejscowego)
 Miejscowy Plan Zagospodarowania Przestrzennego (MPZP): Jak dotad
 
-Nowe: Zintegrowany Plan Inwestycyjny (ZPI): Zastąpił specustawa 'lex deweloper'
+Nowe: Zintegrowany Plan Inwestycyjny (ZPI, art. 37ea–37eg; od 24.09.2023). Specustawa 'lex deweloper' (DU/2018/1496) wygasła 1.09.2026 (art. 59 tej ustawy w brzmieniu DU/2026/781; ELI) (KOREKTA 2026-12-16: było „Zastąpił specustawa 'lex deweloper'”)
   ZPI: Inicjuje deweloper + gmina -> uchwala rady gminy po negocjacjach
   Zawartosc: Warunki inwestycji + zobowiązania dewelopera (infrastruktura, mieszkania)
 ```
 
 ## WZ (Warunki Zabudowy) po reformie
 ```
-WZ możliwe: Tylko jesli POG danej gminy uchwala taka możliwość (strefa uzupelnienia zabudowy)
+WZ możliwe: na wniosek złożony od 1.09.2026 tylko w gminie z POG (art. 59 ust. 3 ustawy 2023/1688 w brzmieniu 2026/781); teren w obszarze uzupełnienia zabudowy z POG (art. 61 ust. 1 pkt 1a; wyjątki ust. 1a, 3); sprawy wszczęte przed utratą mocy studium — bez pkt 1a (art. 59 ust. 2 ustawy 2023/1688) (KOREKTA 2026-12-16: było „Tylko jesli POG danej gminy uchwala taka możliwość (strefa uzupelnienia zabudowy)”)
 WZ termin:  wygasa po 5 latach od uprawomocnienia (art. 64c); obszar uzupełnienia zabudowy — art. 61 ust. 1 pkt 1a
+            art. 64c nie dotyczy WZ prawomocnych przed 1.01.2026 ani wydanych w sprawach wszczętych przed 16.10.2025 (art. 62 ustawy 2023/1688 w brzmieniu DU/2025/1668) (KOREKTA 2026-12-16: brak przepisu przejściowego)
 WZ wygasniecie: Przy uchwaleniu MPZP obejmujacego teren
 ```
 
 ## Weryfikacja online
 ```
-web_search: "ustawa planowanie przestrzenne Dz.U. 2024 poz. 1907 isap t.j."
+web_search: "ustawa planowanie przestrzenne Dz.U. 2026 poz. 538 isap t.j."
 web_search: "Plan Ogólny Gminy POG reforma 2025 termin uchwalenia"
 web_search: "Zintegrowany Plan Inwestycyjny ZPI lex deweloper 2025"
 ```
@@ -65,7 +71,7 @@ web_search: "Zintegrowany Plan Inwestycyjny ZPI lex deweloper 2025"
 
 ## QUALITY GATE / STATUS KANCELARSKI
 
-- [ ] Aktualny t.j. UPZP zweryfikowany w ISAP (Dz.U. 2026 poz. 538 t.j. + zmiany — Dz.U. 2024 poz. 1907, 1940; Dz.U. 2025 poz. 527, 680)?
+- [ ] Aktualny t.j. UPZP zweryfikowany w ISAP (Dz.U. 2026 poz. 538 t.j. + zmiany po t.j. — Dz.U. 2026 poz. 781, 864, 912; KOREKTA 2026-12-16: było „Dz.U. 2024 poz. 1907, 1940; Dz.U. 2025 poz. 527, 680” — zmiany już ujęte w t.j.)?
 - [ ] Plan Ogólny Gminy uchwalony przez daną gminę — sprawdź BIP?
 - [ ] Reforma 2023 uwzględniona (POG zastąpił Studium)?
 - [ ] Terminy odwołania (WZ → SKO 14 dni → WSA 30 dni) obliczone?
