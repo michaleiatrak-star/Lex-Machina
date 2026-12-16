@@ -214,7 +214,7 @@ KROKI (dla każdego klucza z manifestu, którego moduł leży w skillu wykonawcz
   Historia (AUDIT-JOURNAL, CHANGELOG, CHECKSUMS, migracja-jurysdykcji/, ZIP) zostaje bez zmian.
 
 Użycie:
-  migruj_jurysdykcje.py [katalog_skilli] [--pakiet=prawo-polskie-v2] [--klucz=JUR:a,JUR:b]
+  migruj_jurysdykcje.py [katalog_skilli] [--pakiet=prawo-polskie-v2] [--cel=prawo-polskie-moduly-v1] [--klucz=JUR:a,JUR:b]
                         [--bez-zmian=<skill,...>] [--wykonaj]
   Bez --wykonaj: tylko plan (co, dokąd, ile odwołań w których skillach).
 """
@@ -275,6 +275,9 @@ def zgodny(prefiks, stara, plik_skill, skill_modulu, unikalna):
 def migruj():
     root, opts = argumenty_migracji()
     pakiet = opts.get("pakiet", "prawo-polskie-v2")
+    # Pakiet docelowy plików (manifest zostaje w `pakiet`): druga część warstwy PL, gdy pakiet
+    # osiągnął limit 200 plików na skill (T41) — prawo-polskie-moduly-v1.
+    cel = opts.get("cel", pakiet)
     bez_zmian = set(str(opts.get("bez-zmian", "")).split(",")) - {""}
     wybrane = set(str(opts["klucz"]).split(",")) if "klucz" in opts else None
     wykonaj = bool(opts.get("wykonaj"))
@@ -293,7 +296,7 @@ def migruj():
         if not (root / module).is_file():
             print(f"✗ {key}: brak {module}")
             return 1
-        ruchy.append((key, module, f"{pakiet}/krajowe/{module}"))
+        ruchy.append((key, module, f"{cel}/krajowe/{module}"))
 
     korpus = {path: path.read_text(encoding="utf-8") for path in pliki(root)}
     moduly_pl = set(rows.values())
@@ -316,7 +319,7 @@ def migruj():
                 continue
             # Ścieżka zamiast klucza: warstwa prawa krajowego (dr-*, pakiet, moduły z manifestu),
             # audyt (rejestry i kontrole czytają ścieżki) i pliki inne niż .md (kod testów).
-            dziedzinowy = (plik_skill.startswith("dr-") or plik_skill in (pakiet, "audyt-systemu-v4")
+            dziedzinowy = (plik_skill.startswith("dr-") or plik_skill in (pakiet, cel, "audyt-systemu-v4")
                            or path.suffix != ".md" or rel in moduly_pl)
 
             def podmien(match):
@@ -329,7 +332,7 @@ def migruj():
                 korpus[path] = nowy
                 zmiany.setdefault(rel, set()).add(key)
 
-    print(f"Pakiet: {pakiet}; moduły do przeniesienia: {len(ruchy)}; pliki z odwołaniami: {len(zmiany)}")
+    print(f"Pakiet: {pakiet} (pliki: {cel}); moduły do przeniesienia: {len(ruchy)}; pliki z odwołaniami: {len(zmiany)}")
     for key, stara, nowa in ruchy:
         print(f"  {key}: {stara} → {nowa}")
     for rel in sorted(zmiany):

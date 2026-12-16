@@ -92,7 +92,11 @@ schematu, który budujesz.*
   wezwania jw. (ust. 1a — wezwanie e-mailem, jeżeli przewiduje to umowa)
 - **art. 187 §1 pkt 3 KPC** — wymóg informacji o próbie polubownego zakończenia sporu
 
-> ⚠ Ryczałt windykacyjny dotyczy wyłącznie transakcji B2B (obaj przedsiębiorcy).
+> ⚠ Ryczałt windykacyjny tylko w transakcji handlowej (art. 4 pkt 1: odpłatna dostawa towaru lub usługi zawarta
+> w związku z wykonywaną działalnością), której wyłącznymi stronami są podmioty z art. 2 (przedsiębiorcy, podmioty
+> z art. 6 ust. 1 Prawa przedsiębiorców, podmioty z art. 4, 5 ust. 1 i 6 PZP, wolne zawody, oddziały i przedstawicielstwa
+> przedsiębiorców zagranicznych, przedsiębiorcy z UE/EFTA-EOG/Szwajcarii); nigdy wobec konsumenta (t.j. 2023/1790,
+> ELI 2026-12-16: brak zmian po t.j.).
 > ⚠ Weryfikuj przepisy i kurs EUR na ELI (RZĄD 1) i nbp.pl.
 
 
@@ -121,17 +125,22 @@ schematu, który budujesz.*
 
 ## SPK — Skarga do Prezesa UODO — podstawa prawna (prawo polskie)
 
-*Moduł `JUR:pisma-proste-spk-podstawy` — sekcja wydzielona 2026-12-16 z `pisma-proste-v2/references/SPK-skarga-do-UODO.md` (metoda pisma; migracja jurysdykcji, rozdzielenie). Stan ELI 2026-12-16: u.o.d.o. t.j. 2019/1781 — najnowszy (zm. po t.j.: 2026/252 — art. 104; 2026/548 — art. 34 ust. 2a; 2026/1003 — art. 59a (dodany); nie obejmują art. 7, 50, 60–62); KPA t.j. 2025/1691 (brak zmian po t.j.). RODO — poza ELI (Cellar).*
+*Moduł `JUR:pisma-proste-spk-podstawy` — sekcja wydzielona 2026-12-16 z `pisma-proste-v2/references/SPK-skarga-do-UODO.md` (metoda pisma; migracja jurysdykcji, rozdzielenie). Stan ELI 2026-12-16: u.o.d.o. t.j. 2019/1781 — najnowszy (zm. po t.j.: 2026/252 — art. 104; 2026/548 — art. 34 ust. 2a; 2026/1003 — art. 59a (dodany); nie obejmują art. 7, 50, 60–62); KPA t.j. 2025/1691 (brak zmian po t.j.). RODO — poza ELI; sprawdzono w EUR-Lex 2026-12-16 (CELEX 32016R0679, wersja polska, przez Cellar Urzędu Publikacji UE; brak konsolidacji zmieniających po 2016-05-04): art. 77 ust. 1–2, art. 78 ust. 2–3.*
 
 ### PODSTAWA PRAWNA
 
-- **art. 77 RODO (Rozporządzenie (UE) 2016/679)** — prawo do wniesienia
-  skargi do organu nadzorczego
-- **art. 60 i n. ustawy z 10.05.2018 r. o ochronie danych osobowych** —
-  krajowe uregulowanie postępowania skargowego (⚠️ zweryfikuj aktualny
-  t.j. na ISAP)
-- **art. 7 ust. 1–4 u.o.d.o.** — w sprawach nieuregulowanych stosuje się KPA; postępowanie
-  **jednoinstancyjne**; na postanowienia — skarga do sądu administracyjnego
+- **art. 77 ust. 1 RODO (Rozporządzenie (UE) 2016/679)** — prawo do wniesienia
+  skargi do organu nadzorczego, w szczególności w państwie zwykłego pobytu, miejsca pracy lub miejsca
+  domniemanego naruszenia (art. 77–78 porównane z EUR-Lex, CELEX 32016R0679, wersja PL, 2026-12-16 — zgodne)
+- **art. 60–62 ustawy z 10.05.2018 r. o ochronie danych osobowych** (t.j. Dz.U. 2019 poz. 1781,
+  rozdział 7 „Postępowanie w sprawie naruszenia przepisów o ochronie danych osobowych”) —
+  art. 60: postępowanie prowadzi Prezes Urzędu; art. 61: organizacja społeczna (art. 31 § 1 KPA)
+  może występować za zgodą osoby, której dane dotyczą, w jej imieniu i na jej rzecz; art. 62:
+  zawiadamiając o niezałatwieniu sprawy w terminie (art. 36 KPA), Prezes Urzędu informuje też
+  o stanie sprawy i przeprowadzonych czynnościach
+- **art. 7 ust. 1–4 u.o.d.o.** — w sprawach nieuregulowanych stosuje się KPA (ust. 1); postępowanie
+  **jednoinstancyjne** (ust. 2); na postanowienia, na które KPA przewiduje zażalenie, zażalenie
+  nie przysługuje (ust. 3) — służy na nie skarga do sądu administracyjnego (ust. 4)
 - **art. 35 § 3 KPA** — termin załatwienia sprawy: **miesiąc**, sprawa szczególnie
   skomplikowana — **dwa miesiące** od wszczęcia; bezczynność — art. 36–37 KPA
   ✅ [VER] RZĄD 1 2026-09-16l — u.o.d.o. t.j. `Dz.U. 2019 poz. 1781` (zmiany po t.j.
@@ -182,8 +191,8 @@ schematu, który budujesz.*
 
 - **art. 14b-14p Ordynacji podatkowej** — przepis centralny
 - Pełna mapa systemu interpretacji (indywidualna/ogólna/objaśnienia/
-  opinia zabezpieczająca/WIS/WIA) → `dr-06/modules/mod-interpretacje-
-  definicje-podatkowe.md` sekcja 1 (NIE duplikowana tutaj)
+  opinia zabezpieczająca/WIS/WIA) → 
+  `dr-06-podatki-finanse-publiczne-aml/modules/mod-interpretacje-definicje-podatkowe.md` sekcja 1 (NIE duplikowana tutaj)
 
 
 ## SPM — Oświadczenie o Skorzystaniu z Sankcji Kredytu Darmowego (SKD) — podstawa prawna (prawo polskie)

@@ -124,11 +124,28 @@ Strona procesowa art. 266 KK: kiedy osoba zobowiązana do tajemnicy może
     tej ustawy, zasada ogólna: 2 lata i 3 miesiące od ogłoszenia
     18.02.2026; art. 134 nie jest objęty wyjątkami art. 161 pkt 1–3).
     Obie wersje zdania pierwszego podaje t.j. 2026/490 (odnośniki 62–63).
-  Do 2028-05-19 tajemnica psychologa podlega § 1 (zwolnienie przez sąd
-  lub prokuratora); od 2028-05-19 — reżimowi § 2. Materialna podstawa
-  tajemnicy psychologa od 2028-05-19: art. 27 ust. 1 ustawy 2026/187
-  (wyłączenia — art. 27 ust. 2, m.in. pkt 1: „wynika to z odrębnych
-  przepisów”).
+  PSYCHOLOG — stan ustalony z przepisów (ELI 2026-12-16):
+  - do 18.05.2028 (włącznie): materialna podstawa — art. 14 ust. 1 ustawy
+    z 8.06.2001 o zawodzie psychologa i samorządzie zawodowym psychologów
+    (t.j. Dz.U. 2019 poz. 1026; jedyna zmiana po t.j.: art. 139 ustawy
+    2026/187 — art. 8 ust. 1 pkt 1, od 05.03.2026; art. 14 bez zmian):
+    obowiązek zachowania w tajemnicy informacji związanych z klientem,
+    uzyskanych w związku z wykonywaniem zawodu; ust. 2 — nieograniczony
+    w czasie; ust. 3 — nie stosuje się, gdy pkt 1 poważnie zagrożone jest
+    zdrowie, życie klienta lub innych osób, pkt 2 „tak stanowią ustawy”.
+    Psychologa nie ma w katalogu art. 180 § 2 KPK (brzmienie do 2028-05-19),
+    więc jest to „tajemnica związana z wykonywaniem zawodu” z art. 180 § 1:
+    może odmówić zeznań, chyba że sąd lub prokurator zwolni go dla dobra
+    wymiaru sprawiedliwości (zażalenie).
+  - od 19.05.2028: art. 160 ustawy 2026/187 — traci moc ustawa z 2001 r.
+    (ELI: data uchylenia 2028-05-19); wchodzi art. 134 (psycholog w art. 180
+    § 2 KPK) i art. 27 ust. 1 ustawy 2026/187 (tajemnica „wszystko, o czym
+    dowiedział się w związku z udzielaniem świadczeń psychologicznych”;
+    wyłączenia — art. 27 ust. 2, m.in. pkt 1: „wynika to z odrębnych
+    przepisów”). Wejście w życie wg art. 161 (2 lata i 3 miesiące od
+    ogłoszenia 18.02.2026; ELI: 2028-05-19); wyjątki art. 161 pkt 1–3
+    (art. 139, 151–159 — 14 dni; art. 145 — 12 miesięcy; art. 17 ust. 3 —
+    5 lat i 3 miesiące) nie obejmują art. 27, 134 ani 160.
 
 §3–§5 — DZIENNIKARZ: zwolnienie nie może dotyczyć danych identyfikujących
   autora materiału ani informatora, który zastrzegł anonimowość (§3);

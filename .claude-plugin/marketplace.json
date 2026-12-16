@@ -66,6 +66,15 @@
       "source": "./Wersja rozwojowa rozpakowana/prawo-polskie-v2",
       "description": "Fasada routingu prawa polskiego: wybiera jeden z DR-01–DR-16 i przekazuje sprawę do właściwego skilla dziedzinowego; nie zawiera treści prawa materialnego.",
       "dependencies": [
+        "shared",
+        "prawo-polskie-moduly-v1"
+      ]
+    },
+    {
+      "name": "prawo-polskie-moduly-v1",
+      "source": "./Wersja rozwojowa rozpakowana/prawo-polskie-moduly-v1",
+      "description": "Moduły prawa polskiego dla narzędzi wykonawczych (pakiet PL, część 2), czytane tylko kluczami JUR: z prawo-polskie-v2/JURYSDYKCJA.md. Nie odpowiada użytkownikowi samodzielnie.",
+      "dependencies": [
         "shared"
       ]
     },

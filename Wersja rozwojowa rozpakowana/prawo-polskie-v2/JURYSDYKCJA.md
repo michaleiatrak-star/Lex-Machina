@@ -35,6 +35,9 @@ nigdy z komponentem innego kraju.
 
 ## KLUCZE TREŚCI
 
+Moduły leżą w `prawo-polskie-v2/krajowe/` albo w `prawo-polskie-moduly-v1/krajowe/` (druga część pakietu PL od 2026-12-16:
+limit 200 plików na skill, T41). Nowe moduły wydzielane z narzędzi wykonawczych — do `prawo-polskie-moduly-v1`.
+
 | Klucz | Moduł | Zakres |
 |---|---|---|
 | `JUR:terminy-procesowe` | `prawo-polskie-v2/krajowe/shared/terminy.md` | terminy procesowe i materialne wszystkich reżimów (KPC, KPK, KPW, KPA, PPSA, KP, KC i inne), reguły liczenia |

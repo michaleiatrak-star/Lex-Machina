@@ -1,0 +1,25 @@
+---
+name: prawo-polskie-moduly-v1
+version: "1.0"
+type: library
+entrypoint: SKILL.md
+compatibility: "wszystkie skille prawne systemu (przez klucze JUR:)"
+description: "Moduły prawa polskiego dla narzędzi wykonawczych (pakiet PL, część 2), czytane tylko kluczami JUR: z prawo-polskie-v2/JURYSDYKCJA.md. Nie odpowiada użytkownikowi samodzielnie."
+dependencies:
+  requires:
+    - shared
+changelog: |
+  Wersja bieżąca: 1.0 (2026-12-16): pakiet utworzony — druga część warstwy prawa polskiego (limit 200 plików na skill w prawo-polskie-v2); moduły wydzielane z narzędzi wykonawczych (migracja jurysdykcji E4).
+  Pełna historia: references/CHANGELOG.md (ZASADA 15).
+---
+
+> **Universal runtime:** przed wykonaniem zastosuj kanoniczny `shared/UNIVERSAL-RUNTIME-ADAPTER.md` z osobnego skilla `shared`.
+
+# Prawo polskie — moduły narzędzi wykonawczych
+
+Część pakietu jurysdykcji PL. Manifest i klucze: `prawo-polskie-v2/JURYSDYKCJA.md` (jedyne źródło ścieżek).
+Pliki tego pakietu czyta się wyłącznie przez `view JUR:<klucz>` z narzędzia wykonawczego; nie aktywuj go
+samodzielnie i nie odpowiadaj z niego użytkownikowi. Zmiana prawa = zmiana pliku tutaj, nie w narzędziu.
+
+Układ: `krajowe/<narzędzie-wykonawcze>/<plik>.md` — treść prawa PL wydzielona z tego narzędzia (metoda zostaje w narzędziu).
+Zasady weryfikacji (ELI, t.j., nowelizacje po t.j.): `audyt-systemu-v4/references/METODYKA-MODULY-DR.md`.

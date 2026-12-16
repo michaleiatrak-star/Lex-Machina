@@ -50,7 +50,7 @@ def sekcja(tytul: str):
 # ⛔ Preflight NIE zastępuje testów i niczego nie naprawia. Zatrzymuje przebieg
 #   ZANIM zielone/czerwone wyniki zaczną wprowadzać w błąd, i nazywa przyczynę.
 # ---------------------------------------------------------------------------
-SKILLE_OCZEKIWANE = 32
+SKILLE_OCZEKIWANE = 33  # + prawo-polskie-moduly-v1 (2026-12-16)
 SKILLE_KRYTYCZNE = ("shared", "prawny-router-v3", "prawo-polskie-v2", "audyt-systemu-v4")
 
 
