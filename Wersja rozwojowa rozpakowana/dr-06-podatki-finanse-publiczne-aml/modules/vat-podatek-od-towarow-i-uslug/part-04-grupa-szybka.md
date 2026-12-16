@@ -106,12 +106,12 @@ WŁAŚCIWOŚĆ SZCZEGÓLNA (art. 3 ust. 3):
 □ Naczelnik Urzędu Skarbowego Łódź-Śródmieście — DLA podatników
   korzystających ZE zwolnienia TRANSGRANICZNEGO SME z art. 113a
   (podatnik Z SIEDZIBĄ w INNYM państwie UE, sprzedający W Polsce)
-  — ⚠️ [NIEJEDNOZNACZNOŚĆ ŹRÓDŁOWA] tekst przepisu W dostępnym
-  źródle WYMIENIA dwa RÓŻNE organy (Łódzki US ORAZ Łódź-Śródmieście)
-  DLA zbliżonych, ale ODMIENNYCH kategorii (art. 113a I 113b) — PRZED
-  zastosowaniem W konkretnej sprawie POTWIERDŹ dokładne brzmienie
-  wprost NA ISAP, ROZRÓŻNIAJĄC precyzyjnie który przepis (113a CZY
-  113b) dotyczy DANEGO podatnika
+  — ROZSTRZYGNIĘTE 2026-12-16 z t.j. Dz.U. 2026 poz. 1263, art. 3
+  ust. 3: art. 113a ust. 1 → US Łódź-Śródmieście (pkt 4); art. 113b
+  ust. 1 (polski podatnik korzystający ze zwolnienia w innym państwie
+  UE) → Drugi US Warszawa-Śródmieście (pkt 2 lit. e); Łódzki US —
+  wyłącznie procedury szczególne z PL jako państwem konsumpcji (pkt 3)
+  (było: „[NIEJEDNOZNACZNOŚĆ ŹRÓDŁOWA] … POTWIERDŹ na ISAP”)
 □ Organ WŁAŚCIWY dla ZMARŁEGO podatnika w dniu ŚMIERCI (art. 3 ust.
   6) — DLA następców w PRZYPADKACH z art. 15 ust. 1a i art. 17 ust. 1i
 □ Naczelnik US WŁAŚCIWY dla PRZEDSTAWICIELA grupy VAT (art. 3 ust. 7)

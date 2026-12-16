@@ -85,13 +85,21 @@ DLA CELÓW VAT: PKWiU 2015 stosuje się NADAL do 31.12.2027 r.
 
 ```
 KSeF (Krajowy System e-Faktur) — HARMONOGRAM WDROŻENIA:
-  01.02.2026: obowiązkowy dla firm z obrotem > 200 mln zł w 2025 r.
+  01.02.2026: obowiązkowy dla podatników, u których łączna wartość
+    sprzedaży wraz z VAT przekroczyła w 2024 r. 200 000 000 zł (art. 145l
+    — pozostali mogli do 31.03.2026 wystawiać faktury elektroniczne/papierowe)
+    (KOREKTA 2026-12-16: było „z obrotem > 200 mln zł w 2025 r.”;
+    t.j. Dz.U. 2026 poz. 1263, art. 145l; brzmienie nadane 2025/1203)
   01.04.2026: obowiązkowy dla pozostałych podatników VAT (JDG, MŚP)
-  01.01.2027: dla najmniejszych firm — ⚠️ UZUPEŁNIONO 2026-07-27
-    (FAZA 3E/ZASADA 14): DWA warunki łącznie, nie jeden — sprzedaż
-    fakturami ≤ 10 tys. zł/mies. ORAZ pojedyncza faktura ≤ 450 zł
-    (poprzednia wersja pomijała drugi warunek). Potwierdzone w 3+
-    źródłach 2026 r. (infakt.pl, delkom.pl)
+  01.01.2027: koniec okresu przejściowego z art. 145m — do 31.12.2026
+    poza KSeF mógł fakturować podatnik, u którego wartość sprzedaży z VAT
+    udokumentowana fakturami wystawionymi w danym miesiącu ≤ 10 000 zł;
+    prawo traci od faktury, którą przekroczono limit (art. 145m ust. 2).
+    JEDEN warunek — w ustawie NIE MA progu 450 zł na pojedynczą fakturę
+    (KOREKTA 2026-12-16: było „DWA warunki łącznie … ORAZ pojedyncza
+    faktura ≤ 450 zł”; t.j. Dz.U. 2026 poz. 1263, art. 145m)
+  Do 31.12.2026: faktury z kas rejestrujących i paragony z NIP uznane
+    za faktury — poza KSeF (art. 145n)
 
   UWAGA: Odbiór faktur przez KSeF obowiązkowy dla wszystkich od 01.02.2026 r.
   (nawet jeśli dana firma jeszcze nie wystawia w KSeF)
@@ -99,7 +107,9 @@ KSeF (Krajowy System e-Faktur) — HARMONOGRAM WDROŻENIA:
   Certyfikat wystawcy faktury: dostępny od 01.11.2025 (ważny 2 lata)
   Tryb offline (awaryjny): umożliwia wystawienie poza systemem + przesłanie do następnego dnia roboczego
 
-  Podstawa: Ustawa z 5.08.2025 r. o KSeF — weryfikuj w ELI (RZĄD 1)
+  Podstawa: ustawa o VAT (art. 106ga–106nh, 145l–145n) w brzmieniu
+  nadanym ustawą Dz.U. 2023 poz. 1598 i ustawą z 5.08.2025 r. Dz.U. 2025
+  poz. 1203 (nowelizacja, nie odrębna „ustawa o KSeF”) — weryfikuj w ELI
   web_search: "KSeF obowiązkowy termin 2026 ustawa Dz.U. 2025 MF aktualna"
 ```
 

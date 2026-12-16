@@ -266,18 +266,33 @@ zidentyfikowanej w audycie pokrycia DR-06 (dotąd CAŁKOWICIE nieobecne
     interpretacjami KIS, m.in. Z 3.06.2025 i 30.06.2023)
 
 ⭐⭐⭐ WARUNKI FORMALNE OBNIŻENIA — FAKTURA KORYGUJĄCA IN MINUS (ust.
-  13-14) — ⚠️ ZASADNICZO ZMIENIONE OD 1.02.2026 (KSeF):
-  □ ZASADA OGÓLNA (ust. 13): obniżenia PODSTAWY dokonuje SIĘ za
-    okres, W KTÓRYM wystawiono FAKTURĘ korygującą — POD warunkiem
-    POSIADANIA dokumentacji, Z KTÓREJ wynika, że: (a) UZGODNIONO Z
-    nabywcą WARUNKI obniżenia oraz (b) WARUNKI te ZOSTAŁY spełnione
-  □ ⭐⭐ "UZGODNIENIE" NIE wymaga odrębnego OŚWIADCZENIA — MOŻE
+  13-14) — ⚠️ ZASADNICZO ZMIENIONE OD 1.02.2026 (KSeF; Dz.U. 2023
+  poz. 1598; do faktur korygujących wystawionych PRZED 1.02.2026
+  stosuje się art. 29a i 86 w brzmieniu dotychczasowym — art. 11 tej
+  ustawy):
+  □ ZASADA OD 1.02.2026 (ust. 13): obniżenia podstawy dokonuje się za
+    okres, w którym podatnik wystawił fakturę korygującą w postaci
+    faktury USTRUKTURYZOWANEJ (z zastrzeżeniem ust. 13a–13c); ustawa
+    nie wymaga tu dokumentacji uzgodnienia ani potwierdzenia odbioru
+  □ FAKTURA korygująca INNA niż ustrukturyzowana (ust. 13a): za okres,
+    w którym podatnik OTRZYMAŁ potwierdzenie otrzymania korekty przez
+    nabywcę; ust. 13b — korekta udostępniona poza KSeF (art. 106nda,
+    106nf, 106nh) → za okres przesłania jej do KSeF
+    (KOREKTA 2026-12-16: było „ZASADA OGÓLNA (ust. 13) … POD warunkiem
+    POSIADANIA dokumentacji … UZGODNIONO z nabywcą warunki obniżenia” —
+    to brzmienie sprzed 1.02.2026, stosowane już tylko do korekt
+    wystawionych przed tą datą; t.j. Dz.U. 2026 poz. 1263, art. 29a
+    ust. 13–13b; art. 11 ustawy Dz.U. 2023 poz. 1598)
+  □ ⭐⭐ [DAWNY STAN — korekty wystawione przed 1.02.2026]
+    "UZGODNIENIE" NIE wymaga odrębnego OŚWIADCZENIA — MOŻE
     wynikać z: postanowienia UMOWY handlowej (np. rabat PO
     przekroczeniu obrotu), REGULAMINU współpracy, PRZYJĘCIA zwrotu
     towaru W systemie, uznania REKLAMACJI, korespondencji MAILOWEJ
     — DECYDUJE uzgodnienie TREŚCI ekonomicznej, NIE formalna
     "akceptacja" samego DOKUMENTU faktury
-  □ ⭐⭐⭐ NOWY MECHANIZM art. 29a ust. 13a (OD 1.02.2026, ZWIĄZANY z
+  □ ⭐⭐⭐ NOWY MECHANIZM art. 29a ust. 13 (KOREKTA 2026-12-16: było
+    „ust. 13a”; ust. 13a dotyczy korekt innych niż ustrukturyzowane;
+    t.j. Dz.U. 2026 poz. 1263) (OD 1.02.2026, ZWIĄZANY z
     obowiązkowym KSeF): DLA faktur korygujących WYSTAWIONYCH jako
     faktura USTRUKTURYZOWANA (W KSeF) — sprzedawca OBNIŻA podstawę
     ZA okres, W KTÓRYM wystawił fakturę KORYGUJĄCĄ w SYSTEMIE (data
@@ -290,11 +305,14 @@ zidentyfikowanej w audycie pokrycia DR-06 (dotąd CAŁKOWICIE nieobecne
   □ FAKTURA NIE-ustrukturyzowana (papierowa/PDF) — STARA zasada
     NADAL obowiązuje: obniżenie ZA okres OTRZYMANIA potwierdzenia
     otrzymania faktury KORYGUJĄCEJ przez nabywcę
-  □ BRAK dokumentacji W momencie wystawienia KOREKTY (przy
-    fakturach nie-ustrukturyzowanych) → obniżenia DOKONUJE się W
+  □ [DAWNY STAN — korekty wystawione przed 1.02.2026, art. 11 ustawy
+    Dz.U. 2023 poz. 1598] BRAK dokumentacji W momencie wystawienia
+    KOREKTY → obniżenia DOKONUJE się W
     rozliczeniu ZA okres, w KTÓRYM dokumentację TĘ uzyskano —
     ODROCZENIE, nie UTRATA prawa
-  □ ⭐ WYJĄTKI od WYMOGU dokumentacji uzgodnienia (ust. 15): EKSPORT
+  □ ⭐ WYJĄTKI od WYMOGU POTWIERDZENIA OTRZYMANIA korekty z ust. 13a
+    (ust. 15; KOREKTA 2026-12-16: było „od WYMOGU dokumentacji
+    uzgodnienia”; t.j. Dz.U. 2026 poz. 1263, art. 29a ust. 15): EKSPORT
     towarów i WDT; dostawy/usługi Z miejscem opodatkowania POZA
     Polską; sprzedaż ENERGII elektrycznej/cieplnej/gazu, USŁUGI
     dystrybucji energii, TELEKOMUNIKACYJNE i NIEKTÓRE inne z zał. 3;

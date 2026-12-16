@@ -169,6 +169,8 @@ NAJŚWIEŻSZE źródło].
 | Ryczałt ewidencjonowany | 2%–17% zależnie od PKD | JDG — wybór | NIE |
 | Karta podatkowa | uchylona od 01.01.2022 | Tylko kontynuacja | — |
 
+> Metoda kasowa rozliczania przychodów JDG (art. 14c, od 1.01.2025 — Dz.U. 2024 poz. 1593): przychody z roku poprzedniego ≤ **2 000 000 zł** (od 1.01.2026 — Dz.U. 2025 poz. 1858; wcześniej 1 000 000 zł), brak ksiąg rachunkowych, oświadczenie do 20 lutego; tylko transakcje B2B udokumentowane fakturą; przychód najpóźniej po 2 latach od wystawienia faktury (t.j. Dz.U. 2026 poz. 592, art. 14c).
+
 > ⚠️ Progi i kwoty wolne — weryfikuj AKTUALNIE:
 > `web_search: "PIT skala podatkowa progi kwota wolna 2025 2026"`
 

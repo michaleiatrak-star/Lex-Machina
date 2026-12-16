@@ -126,11 +126,15 @@ DEREGULACYJNY (BRZOSKI)
      — ⚠️ NIE jest to ZASADA bezwzględna, WYMAGA oceny W
      konkretnych OKOLICZNOŚCIACH
 
-⭐ OD 1.01.2026 R.: kontrole OPARTE NA analizie RYZYKA — ⭐ MODEL
-  kontroli EWOLUUJE W kierunku BARDZIEJ selektywnego, opartego NA
-  analizie DANYCH — organy WYKORZYSTUJĄ narzędzia ANALITYCZNE do
-  TYPOWANIA przedsiębiorców DO kontroli, ZAMIAST losowego/
-  równomiernego DOBORU
+⭐ OD 1.01.2026 R.: w zawiadomieniu o zamiarze wszczęcia PLANOWEJ
+  kontroli podatkowej organ podaje informację o KATEGORII RYZYKA
+  (art. 47 ust. 1 Prawa przedsiębiorców) — art. 282b § 4 pkt 4b OP;
+  stosuje się do kontroli planowych wszczętych od 1.01.2026 (art. 36
+  ust. 2 ustawy Dz.U. 2025 poz. 769); pkt 4a (wstępna lista dokumentów)
+  — od 13.07.2025, nie dotyczy kontroli wszczętych wcześniej (art. 36
+  ust. 1) (KOREKTA 2026-12-16: było ogólnikowe „kontrole OPARTE NA
+  analizie RYZYKA … organy WYKORZYSTUJĄ narzędzia ANALITYCZNE do
+  TYPOWANIA” bez wskazania normy; t.j. Dz.U. 2026 poz. 622, art. 282b)
 ```
 
 ---

@@ -21,13 +21,21 @@ Notariusze, adwokaci, radcy prawni (przy okr. czynnosciach)
 Biegli rewidenci, doradcy podatkowi, biura rachunkowe
 Posrednicy w obrocie nieruchomosciami
 Dostawcy uslug kryptoaktywow (CASP - po wdrozeniu MiCA)
+Podmioty prowadzace system DLT (pkt 10a, od 29.09.2023 - 2023/1723)
+Przedsiebiorcy lombardowi (pkt 26, od 7.01.2024 - 2023/1285)
+Podmioty obslugujace kredyty (pkt 27, od 19.02.2025 - 2025/146)
+[OD 2027-01-11: pkt 1 obejmie "oddzialy z panstw trzecich" zamiast
+ oddzialow bankow zagranicznych - 2026/1206 art. 33]
+(KOREKTA 2026-12-16: brak instytucji dodanych w 2023-2025; t.j. 2025/644)
 ```
 
 ## Obowiazki instytucji obowiazkowej
 ```
 1. Identyfikacja i weryfikacja klienta (CDD/KYC) - art. 34-46
 2. Ocena ryzyka prania pieniedzy
-3. Rejestracja transakcji gotowkowych >= 15 000 EUR
+3. Informacje do GIIF o transakcjach PRZEKRACZAJACYCH 15 000 EUR (art. 72: wplata/wyplata,
+   transfer srodkow, kupno/sprzedaz wartosci dewizowych) (KOREKTA 2026-12-16: bylo
+   „Rejestracja transakcji gotowkowych >= 15 000 EUR”; t.j. 2025/644)
 4. Raportowanie do GIIF (STR - podejrzane transakcje)
 5. Przechowywanie dokumentow (5 lat)
 6. Wyznaczenie AML Compliance Officera
@@ -35,12 +43,20 @@ Dostawcy uslug kryptoaktywow (CASP - po wdrozeniu MiCA)
 ```
 
 ## GIIF
-- Blokada rachunku: do 96 godzin (art. 86)
-- Zamrozenie srodkow: postanowienie Prokuratora - do 6 miesiecy
+- Blokada rachunku: do 96 godzin (art. 86 ust. 5, art. 87 ust. 2)
+- Zamrozenie srodkow: postanowienie Prokuratora - do 6 miesiecy (art. 86 ust. 9);
+  przedluzenie o kolejne do 6 miesiecy (art. 86 ust. 11a) (KOREKTA 2026-12-16: brak
+  przedluzenia; t.j. 2025/644)
 
 ## Kary
 ```
-Administracyjne: Do 5 000 000 EUR lub 10% obrotu
+Administracyjne (art. 150): co do zasady do 2x korzysci/unikniętej straty, a gdy
+                 nieustalalne - do 1 000 000 EUR (ust. 2); instytucje z art. 2 ust. 1
+                 pkt 1-5, 7-11, 24, 25: osoba fizyczna do 20 868 500 zl, osoba prawna
+                 do 5 000 000 EUR albo 10% obrotu (ust. 3); osoba odpowiedzialna
+                 (art. 6-8) do 1 000 000 zl (art. 154)
+                 (KOREKTA 2026-12-16: bylo „Do 5 000 000 EUR lub 10% obrotu” jako
+                 regula ogolna; t.j. 2025/644)
 Karne:           KKS + KK art. 299
 ```
 
@@ -61,16 +77,31 @@ PODSTAWA: art. 55-68 ustawy AML — system TELEINFORMATYCZNY
   KONTAKT wstępny Z organem przez dedykowany e-mail
   identyfikator_crbr@mf.gov.pl DLA nadania identyfikatora, GDY
   trust NIE MA nadanego NIP)
+  → katalog art. 58: spółki jawne, komandytowe, SKA, z o.o., PSA, SA
+    (bez spółek publicznych), partnerskie, EZIG, SE, SPÓŁDZIELNIE
+    i spółdzielnie europejskie, stowarzyszenia podlegające wpisowi do
+    KRS, fundacje, trusty (KOREKTA 2026-12-16: brak spółdzielni i
+    wyłączenia spółek publicznych; t.j. 2025/644)
+  → FUNDACJA RODZINNA = „trust” w rozumieniu art. 2 ust. 2 pkt 24
+    (od 22.05.2023, 2023/326 art. 139); beneficjent rzeczywisty: fundator,
+    członkowie zarządu i RN, beneficjenci (art. 2 ust. 2 pkt 1 lit. b);
+    zgłoszenie jak dla trustu — 14 dni od utworzenia (art. 60 ust. 1
+    pkt 2 lit. a) (KOREKTA 2026-12-16: brak fundacji rodzinnej)
   → ⭐ JEDNOOSOBOWA działalność GOSPODARCZA NIE JEST podmiotem
     zobowiązanym DO zgłoszenia (choć OSOBA fizyczna prowadząca JDG
     MOŻE być IDENTYFIKOWANA jako beneficjent RZECZYWISTY W RAMACH
     procedur AML innych PODMIOTÓW)
 
 ⭐⭐⭐ TERMINY:
-  → PIERWSZE zgłoszenie: NIE PÓŹNIEJ niż **7 DNI** od DNIA wpisu
-    DO KRS (DLA spółek wpisanych PO 13.10.2019 r.)
-  → AKTUALIZACJA przy KAŻDEJ zmianie STRUKTURY/danych: **14 DNI**
-    od ZMIANY
+  → PIERWSZE zgłoszenie: **14 DNI** od DNIA wpisu DO KRS (art. 60
+    ust. 1 pkt 1) (KOREKTA 2026-12-16: było „7 DNI”; t.j. 2025/644)
+  → AKTUALIZACJA: **14 DNI** od zmiany w KRS, a gdy zmiana nie wymaga
+    wpisu do KRS — od jej dokonania (art. 60 ust. 1a pkt 1)
+  → do biegu terminów NIE wlicza się sobót i dni ustawowo wolnych
+    (art. 60 ust. 2); awaria systemu ogłoszona w BIP wstrzymuje bieg
+    (art. 60 ust. 3)
+  → BENEFICJENT ma obowiązek dostarczyć spółce dane (art. 60a) —
+    kara dla niego do 50 000 zł (art. 153 ust. 3)
 
 ⭐ FORMA: zgłoszenie BEZPŁATNE, WYŁĄCZNIE elektroniczne, NA stronie
   crbr.podatki.gov.pl — Z kwalifikowanym PODPISEM elektronicznym
@@ -85,7 +116,7 @@ PODSTAWA: art. 55-68 ustawy AML — system TELEINFORMATYCZNY
   poszkodowanego/OSOBY trzeciej
 
 ⭐⭐⭐ KARY I ODPOWIEDZIALNOŚĆ — DWA POZIOMY:
-  → KARA ADMINISTRACYJNA na PODMIOT: DO **1 000 000 ZŁ** (za
+  → KARA ADMINISTRACYJNA na PODMIOT: DO **1 000 000 ZŁ** (art. 153 ust. 1) (za
     niedopełnienie OBOWIĄZKU, podanie NIEPRAWDZIWYCH danych, LUB
     brak AKTUALIZACJI)
   → ⭐⭐ ODPOWIEDZIALNOŚĆ ZA WYKONANIE spoczywa NA osobach
@@ -104,12 +135,16 @@ PODSTAWA: art. 55-68 ustawy AML — system TELEINFORMATYCZNY
   granica ustawowa
 
 ⚠️ JAWNOŚĆ REJESTRU — TEMAT AKTYWNY: NA dzień weryfikacji CRBR
-  POZOSTAJE JAWNY i PUBLICZNY — ALE TRWAJĄ prace NAD zmianą zasad
+  POZOSTAJE JAWNY i PUBLICZNY („Rejestr jest jawny” — art. 67 t.j.
+  2025/644; nowelizacje po t.j. 2025/1669, 2026/875, 2026/1206 nie
+  zmieniają art. 67) — ALE TRWAJĄ prace NAD zmianą zasad
   DOSTĘPU do danych — NALEŻY monitorować AKTUALNY status
   legislacyjny w 2026 R.
 
-⭐ POWIĄZANIE Z NOWELIZACJĄ AML (patrz akt PRAWNY wyżej, Dz.U. 2025
-  poz. 644): PODMIOTY, KTÓRE DOPIERO nową ustawą ZOSTAŁY zobowiązane
+⭐ POWIĄZANIE Z NOWELIZACJĄ AML (⚠️ Dz.U. 2025 poz. 644 to TEKST
+  JEDNOLITY, nie nowelizacja — okres przejściowy 6 mies. pochodzi
+  z wcześniejszej ustawy zmieniającej; przepis przejściowy NIEZWERYFIKOWANY
+  w ELI (KOREKTA 2026-12-16)): PODMIOTY, KTÓRE DOPIERO nową ustawą ZOSTAŁY zobowiązane
   DO zgłoszenia SWOICH beneficjentów — MIAŁY **6 MIESIĘCY** okresu
   PRZEJŚCIOWEGO (TEN SAM okres DLA weryfikacji danych JUŻ
   zawartych W rejestrze/wpisania WSZYSTKICH obywatelstw

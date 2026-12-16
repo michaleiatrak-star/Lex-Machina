@@ -99,7 +99,7 @@ B. KONTROLA CELNO-SKARBOWA (KAS):
 C. SAMODZIELNA KOREKTA DEKLARACJI (art. 81 Op):
    → Możliwa PRZED wszczęciem kontroli/postępowania
    → Zawieszona w trakcie postępowania (art. 81b Op)
-   → Odsetki obniżone do 50%: korekta w ciągu 6 m-cy od zakończenia roku + zapłata w 7 dni
+   → Odsetki obniżone do 50%: korekta w ciągu 6 m-cy od upływu terminu złożenia deklaracji + zapłata w 7 dni (art. 56a § 1; KOREKTA 2026-12-16: było „od zakończenia roku”; t.j. Dz.U. 2026 poz. 622)
 ```
 
 ---
@@ -116,7 +116,14 @@ ZAWIESZENIE (termin nie biegnie) — art. 70 §6:
     o którym podatnik został zawiadomiony (art. 70 § 6 pkt 1 — ⛔ W MOCY,
     ✅ [VER] RZĄD 1 2026-09-16, `Dz.U. 2026 poz. 622`; twierdzenie o jego
     uchyleniu — patrz zastrzeżenie w sekcji 6)
-  → Inne przesłanki — art. 70 § 6 pkt 2–4 (odczyt treści przed użyciem)
+  → Inne przesłanki — art. 70 § 6 pkt 2–4 (odczyt treści przed użyciem);
+    od 8.07.2026 także pkt 3a–3b: przekazanie do sądu odwołania od decyzji
+    PIP stwierdzającej stosunek pracy / powództwo PIP o ustalenie stosunku
+    pracy (Dz.U. 2026 poz. 473; t.j. Dz.U. 2026 poz. 622)
+  ⚠️ Skarga kasacyjna nie jest odrębną przesłanką — zawieszenie z pkt 2
+    trwa od wniesienia skargi do WSA do dnia doręczenia organowi odpisu
+    orzeczenia sądu adm. ze stwierdzeniem prawomocności (art. 70 § 7 pkt 2) (KOREKTA 2026-12-16: wyżej wymieniono „wniesienie
+    skargi kasacyjnej” jako osobną przesłankę; t.j. Dz.U. 2026 poz. 622)
 
 PRZERWANIE (termin biegnie od nowa) — art. 70 §4:
   → Zastosowanie środka egzekucyjnego o którym podatnik był zawiadomiony
@@ -758,19 +765,39 @@ CZYNNY ŻAL (art. 16 KKS):
   WARUNKI łączne:
   □ Złożyć PRZED wszczęciem przez organ postępowania przygotowawczego
     LUB przed ujawnieniem czynu organowi
-  □ Zawiadomić pisemnie właściwy organ podatkowy o popełnieniu czynu
-  □ Uiścić uszczuploną należność publicznoprawną wraz z odsetkami
+  □ Zawiadomić ORGAN POWOŁANY DO ŚCIGANIA (na piśmie albo ustnie do
+    protokołu; do finansowego organu postępowania przygotowawczego także
+    przez e-Urząd Skarbowy — art. 16 §4–4a), ujawniając istotne
+    okoliczności czynu, w szczególności osoby współdziałające (§1)
+  □ Uiścić w całości wymagalną należność publicznoprawną uszczuploną
+    czynem w terminie wyznaczonym przez uprawniony organ postępowania
+    przygotowawczego (§2)
+    (KOREKTA 2026-12-16: było „Zawiadomić pisemnie właściwy organ
+    podatkowy” i „wraz z odsetkami”; t.j. KKS Dz.U. 2025 poz. 633 art. 16)
 
   SKUTEK: niepodleganie karze za przestępstwo / wykroczenie skarbowe
 
-  NIESKUTECZNY gdy:
-  □ Organ już wiedział o naruszeniu z innego źródła
+  NIESKUTECZNY gdy (§5):
+  □ Organ ścigania miał już wyraźnie udokumentowaną wiadomość o czynie
+  □ Po rozpoczęciu czynności służbowej (przeszukanie, czynność
+    sprawdzająca, kontrola zmierzająca do ujawnienia czynu), chyba że nie
+    dała podstaw do wszczęcia postępowania
   □ Czynny żal złożony przez jednego ze współsprawców — nie chroni pozostałych
-  □ Sprawca jest "sprawcą kierowniczym" lub "podżegaczem"
+  WYŁĄCZENIA PODMIOTOWE (§6): sprawca, który kierował wykonaniem czynu;
+    polecił jego wykonanie, wykorzystując uzależnienie innej osoby;
+    zorganizował grupę/związek lub nim kierował (chyba że zawiadomił ze
+    wszystkimi członkami); nakłaniał inną osobę do czynu w celu skierowania
+    przeciwko niej postępowania (KOREKTA 2026-12-16: było „sprawca
+    kierowniczy lub podżegacz”; art. 16 §6 KKS)
 
-KOREKTA DEKLARACJI jako forma czynnego żalu:
-  → Możliwa gdy złożona PRZED wszczęciem kontroli/postępowania
-  → + jednoczesne uiszczenie zaległości z odsetkami
+KOREKTA DEKLARACJI (art. 16a KKS — odrębna instytucja, nie czynny żal):
+  → Prawnie skuteczna korekta deklaracji/księgi (skuteczność korekty
+    ocenia się wg Op); bezskuteczna dla KKS, jeżeli przed nią wszczęto
+    postępowanie przygotowawcze albo ujawniono czyn w jego toku (§3)
+  → Uszczuplona należność uiszczona niezwłocznie, nie później niż w terminie
+    wyznaczonym przez finansowy organ postępowania przygotowawczego (§2)
+  (KOREKTA 2026-12-16: było „PRZED wszczęciem kontroli/postępowania” i
+  „uiszczenie zaległości z odsetkami”; t.j. KKS 2025/633 art. 16a)
 ```
 
 ---
@@ -896,19 +923,29 @@ REKOMENDACJA: □ Odwołanie  □ Skarga do WSA  □ Korekta  □ Czynny żal  �
 
 ```
 Odsetki standardowe:
-  → Stawka = 2 × stopa referencyjna NBP + 2 pp (zmieniają się co decyzją RPP)
+  → Stawka = 200% stopy kredytu lombardowego NBP + 2%, nie mniej niż 8%
+    (art. 56 § 1; zmiana z każdą zmianą stopy lombardowej — art. 56c)
+    (KOREKTA 2026-12-16: było „2 × stopa referencyjna NBP + 2 pp”;
+    t.j. Dz.U. 2026 poz. 622, art. 56 § 1)
   → ZAWSZE weryfikuj aktualną stawkę: web_search: "odsetki za zwłokę podatki 2025 2026 MF"
 
 Odsetki obniżone do 50% stawki standardowej:
   Warunki łączne:
-  □ Korekta deklaracji złożona w ciągu 6 miesięcy od zakończenia terminu
-    do złożenia deklaracji (rok podatkowy) LUB w ciągu 6 miesięcy od wykrycia
-    błędu przez podatnika
+  □ Prawnie skuteczna korekta deklaracji złożona nie później niż w terminie
+    6 miesięcy od dnia upływu terminu do złożenia deklaracji
+    (KOREKTA 2026-12-16: usunięto wariant „LUB w ciągu 6 miesięcy od
+    wykrycia błędu” — brak w art. 56a § 1 pkt 1; t.j. Dz.U. 2026 poz. 622)
   □ Zaległość wpłacona w ciągu 7 dni od dnia złożenia korekty
+  □ Wyłączenie (§ 3): korekta po zawiadomieniu o zamiarze kontroli,
+    po upoważnieniu do kontroli celno-skarbowej, w wyniku czynności
+    sprawdzających
   ⚠️ Weryfikuj aktualne warunki w art. 56a Op w ELI (RZĄD 1).
 
-Odsetki podwyższone (200%):
-  → Przy zaległościach z tytułu VAT i akcyzy (wykryte przez organ)
+Odsetki podwyższone (150%) (KOREKTA 2026-12-16: było „200%”; t.j.
+Dz.U. 2026 poz. 622, art. 56b):
+  → Przy zaległościach z tytułu VAT i akcyzy (wykryte przez organ;
+    w przypadkach z art. 56b pkt 2 — gdy zaniżenie > 25% kwoty należnej
+    i > 5× minimalne wynagrodzenie)
   → Weryfikuj aktualny art. 56b Op w ELI (RZĄD 1).
 ```
 

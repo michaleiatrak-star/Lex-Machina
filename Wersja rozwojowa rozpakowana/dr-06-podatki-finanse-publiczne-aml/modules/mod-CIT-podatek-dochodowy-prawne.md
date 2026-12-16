@@ -134,6 +134,13 @@ prawo.pl, arslege.pl [dosłowny tekst art. 3]).
 19%: Stawka standardowa
 9%:  Mali podatnicy (przychód ≤ 2 mln EUR) i podatnicy w pierwszym roku
      ⚠️ Weryfikuj aktualny próg 2 mln EUR w ustawie
+Banki i SKOK (od 1.01.2026, Dz.U. 2025 poz. 1658; art. 19 ust. 1 pkt 3–5):
+     23% banki (bez spółdzielczych); 21% banki spółdzielcze i SKOK;
+     11% gdy spełniają warunek małego podatnika — stawki przejściowe:
+     art. 38aa (pkt 3): 30% za rok rozpoczęty w 2026 r., 26% w kolejnym;
+     art. 38ab (pkt 4): 27% za rok rozpoczęty w 2026 r., 23% w kolejnym
+     (ust. 1 pkt 2 lit. b popr. 2026/779 od 1.07.2026) — t.j. Dz.U. 2026
+     poz. 554; szczegóły lat przesuniętych — art. 38aa–38ad
 Estoński CIT (ryczałt od dochodów spółek):
      Brak podatku do momentu dystrybucji zysku
      Warunki wstępne — weryfikuj aktualnie w art. 28j i n. CIT
@@ -175,8 +182,11 @@ PODSTAWA OPODATKOWANIA — DWIE ALTERNATYWNE METODY (podatnik WYBIERA):
     3) Koszty USŁUG/OPŁAT za korzystanie z wartości niematerialnych/
        prawnych lub przeniesienia ryzyka niewypłacalności pożyczek,
        poniesione na rzecz podmiotów powiązanych
-  METODA 2 (art. 24ca ust. 3a) — UPROSZCZONA, alternatywna formuła
-    (⚠️ dokładny wzór niepotwierdzony w pełni w tej sesji)
+  METODA 2 (art. 24ca ust. 3a) — UPROSZCZONA: 3% wartości przychodów
+    ze źródła innego niż zyski kapitałowe; wybór wskazuje się w zeznaniu
+    CIT-8 za dany rok (t.j. Dz.U. 2026 poz. 554, art. 24ca ust. 3a)
+  ODLICZENIE (art. 24ca ust. 13): zapłacony podatek minimalny odlicza się
+    od podatku z art. 19 w zeznaniach za 3 kolejne lata podatkowe
 
 MECHANIZM ROZLICZENIA (art. 24ca ust. 12) — ZAPOBIEGANIE PODWÓJNEMU
   OPODATKOWANIU: jeśli oprócz podatku minimalnego wystąpi RÓWNIEŻ
@@ -259,11 +269,13 @@ CAŁKOWICIE nieobecny temat
   1) ART. 24N — zwolnienie DYWIDEND wypłacanych spółce holdingowej
      PRZEZ spółkę zależną (KRAJOWĄ LUB zagraniczną) — Z 19% CIT
   2) ART. 24O — zwolnienie DOCHODU ze zbycia UDZIAŁÓW/akcji spółki
-     zależnej NA rzecz PODMIOTU niepowiązanego — ⭐ WARUNEK
-     FORMALNY: OŚWIADCZENIE O zamiarze SKORZYSTANIA ze zwolnienia,
-     złożone WŁAŚCIWEMU naczelnikowi US NA CO NAJMNIEJ **5 DNI**
-     PRZED dniem ZBYCIA — BRAK oświadczenia W terminie = UTRATA
-     prawa DO zwolnienia dla TEJ konkretnej transakcji
+     zależnej NA rzecz PODMIOTU niepowiązanego — w brzmieniu od
+     22.10.2025 (Dz.U. 2025 poz. 1426) BEZ warunku formalnego
+     (ust. 2 uchylony; nowe brzmienie ust. 1 stosuje się do zbycia
+     dokonanego od 22.10.2025 — art. 2 noweli)
+     (KOREKTA 2026-12-16: było „WARUNEK FORMALNY: OŚWIADCZENIE …
+     na co najmniej 5 DNI przed dniem ZBYCIA — brak = UTRATA prawa”
+     — stan sprzed 22.10.2025; t.j. Dz.U. 2026 poz. 554, art. 24o)
 
 ⭐⭐⭐ WYŁĄCZENIE ZE ZWOLNIENIA ZBYCIA — "KLAUZULA NIERUCHOMOŚCIOWA"
   (art. 24o ust. 3): zwolnienie NIE MA zastosowania, GDY co
@@ -423,13 +435,20 @@ Limit kosztów finansowania dłużnego:
 ```
 Warunki do spełnienia łącznie (art. 28j CIT — weryfikuj w ELI (RZĄD 1)):
   □ Brak udziałów w innych spółkach
-  □ Zatrudnienie co najmniej 3 pracowników (lub kontrakt B2B z 3 osobami)
+  □ Zatrudnienie co najmniej 3 osób (etaty, nie udziałowcy) na umowę
+    o pracę ALBO wydatki ≥ 3× przeciętne wynagrodzenie miesięcznie na
+    wynagrodzenia ≥ 3 osób fizycznych na innej umowie, jeżeli podatnik
+    jest od nich płatnikiem PIT lub składek (art. 28j ust. 1 pkt 3;
+    mały podatnik w 1. roku — 1 osoba, ust. 3) (KOREKTA 2026-12-16:
+    było „lub kontrakt B2B z 3 osobami” — faktura B2B od przedsiębiorcy
+    nie spełnia warunku, bo spółka nie jest płatnikiem; t.j. Dz.U. 2026
+    poz. 554, art. 28j)
   □ Przychody pasywne < 50% przychodów ogółem
   □ Prosta struktura właścicielska (tylko osoby fizyczne)
   □ Złożenie zawiadomienia do US o wyborze estońskiego CIT
 
 Opodatkowanie: wyłącznie przy dystrybucji (dywidenda, nagroda, zaliczka)
-Stawki: 10% (mały podatnik) / 20% (pozostali) — weryfikuj aktualne!
+Stawki: 10% (mały podatnik oraz podatnik rozpoczynający działalność) / 20% (pozostali) — art. 28o ust. 1 (t.j. Dz.U. 2026 poz. 554)
 Efektywna stawka przy wypłacie + PIT: ok. 20% / 25% — weryfikuj
 
 INTERPRETACJA OGÓLNA MF DD8.8203.1.2023 z 25.01.2024:

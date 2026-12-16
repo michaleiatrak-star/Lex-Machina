@@ -61,6 +61,14 @@ VAT — dotąd CAŁKOWICIE nieobecne)
     działalność Z proporcjonalnym limitem, PODATNICY zagraniczni
     bez SIEDZIBY w PL Z limitem krajowym + DODATKOWYM limitem
     UNIJNYM 100 000 EUR
+  → ⚠️ WARUNEK WSPÓLNY wyłączenia (art. 10 ust. 1 pkt 2): całkowita
+    wartość WNT w roku podatkowym NIE przekroczyła **50 000 zł**
+    (limit 240 000 zł dotyczy zwolnienia z art. 113, nie WNT); kategorie
+    z ustawy: rolnicy ryczałtowi, podatnicy wykonujący wyłącznie
+    czynności bez prawa odliczenia, zwolnieni na podstawie art. 113
+    ust. 1 i 9 albo art. 113a ust. 1, osoby prawne niebędące podatnikami
+    (KOREKTA 2026-12-16: brak progu 50 000 zł WNT; t.j. Dz.U. 2026
+    poz. 1263, art. 10 ust. 1 pkt 2)
   → INFORMACJA PODSUMOWUJĄCA VAT-UE: WYMAGANA dla WNT
 
 ⭐⭐⭐ IMPORT USŁUG:
