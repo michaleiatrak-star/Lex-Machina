@@ -1,4 +1,4 @@
-# Sekcje PODSTAWA PRAWNA wydzielone ze schematów pisma-proste-v2 (2026-12-16) do kluczy JUR:pisma-proste-*-podstawy.
+# Sekcje PODSTAWA PRAWNA wydzielone ze schematów pisma-proste-v2 (2026-12-16) do kluczy pisma-proste-<schemat>-podstawy (plik PODSTAWY-PISM-PROSTYCH.md).
 # klucz	przepis (regex)	termin (regex, dowolna z form)	opis
 JUR:pisma-proste-spo-podstawy	art\.\s*7a	14\ dni	SPO-reklamacja
 JUR:pisma-proste-spo-podstawy	art\.\s*43c	2\ lata	SPO-reklamacja

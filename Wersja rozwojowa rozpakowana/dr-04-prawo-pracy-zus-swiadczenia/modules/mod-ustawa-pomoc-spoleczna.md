@@ -1,6 +1,6 @@
 # Moduł [AY] — Pomoc społeczna, świadczenia i sprawy lokalowe publiczne
 
-**Akt:** UPS (ustawa o pomocy społecznej) — t.j. Dz.U. 2026 poz. 639 (zm. 2026/974 od 2026-08-05 — art. 50, 50a, 50b (dodany); 2026/986 od 2026-08-07 — art. 16b, 111b (dodany), 112b (dodany)).
+**Akt:** UPS (ustawa o pomocy społecznej) — t.j. Dz.U. 2026 poz. 639 (zm. 2026/974 od 2026-08-05 — art. 50, 50a, 50b (dodany); 2026/986 od 2026-08-07 — art. 16b, 111b (dodany), 112b (dodany); przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] — art. 107 ust. 5b pkt 5).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 

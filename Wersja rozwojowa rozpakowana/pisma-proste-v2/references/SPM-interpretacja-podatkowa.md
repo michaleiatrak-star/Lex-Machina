@@ -7,7 +7,7 @@ faktycznym LUB zdarzeniu przyszłym).*
 
 ---
 
-## PODSTAWA PRAWNA — `view JUR:pisma-proste-spm-podatkowa-podstawy`
+## PODSTAWA PRAWNA — `view JUR:pisma-proste-spm-podatkowa-podstawy` (sekcja „SPM — Wniosek o Interpretację Indywidualną Podatkową (KIS) — podstawa prawna (prawo polskie)”)
 
 Przepisy, terminy i organy dla tego pisma — w module klucza (pakiet jurysdykcji). Wczytaj go przed redakcją;
 brzmienie cytuj z ELI, nie z modułu.

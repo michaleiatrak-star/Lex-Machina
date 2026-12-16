@@ -13,7 +13,7 @@ compatibility:
 # mod-AH — Prawo Rolne / Żywność / Weterynaria
 
 **Akt:** UPIS (ustawa o Państwowej Inspekcji Sanitarnej) — t.j. Dz.U. 2024 poz. 416 (zm. po t.j.: 2026/605 od 2026-05-21 — art. 4, 25, 27, 37aa–37azb (dodane, rozdz. 3a–3d)).
-**Akt:** UBZZ (ustawa o bezpieczeństwie żywności i żywienia) — t.j. Dz.U. 2026 poz. 1399.
+**Akt:** UBZZ (ustawa o bezpieczeństwie żywności i żywienia) — t.j. Dz.U. 2026 poz. 1399 (przyszłe ujęte w t.j.: 2026/1123 [OD 2027-09-01: 2026/1123] — art. 103 ust. 1 pkt 10, art. 103 ust. 1 pkt 11 (dodany), art. 103 ust. 2 pkt 2).
 **Akt:** UJHAR (ustawa o jakości handlowej artykułów rolno-spożywczych) — t.j. Dz.U. 2023 poz. 1980 (zm. po t.j.: 2026/1154 od 2026-09-16 — art. 2, 3, 4, 10, 12, 12a, 13, 14, 15a, 15b, 15d, 17, 17a, 17d, 17e (dodany), 18, 20, 23a (dodany), 24, 24d, 24e (dodane), 25, 27a, 29, 30, 31, 32, 35, 39, 39f–39j (dodane, rozdz. 4b), 39k (dodany), 40, 40a, 40b).
 **Akt:** UPPZ (ustawa o produktach pochodzenia zwierzęcego) — t.j. Dz.U. 2026 poz. 981.
 **Akt:** UARiMR (ustawa o Agencji Restrukturyzacji i Modernizacji Rolnictwa) — t.j. Dz.U. 2026 poz. 942 (zm. po t.j.: 2026/1605 [OD 2028-01-01: 2026/1605] — art. 27a, 39a).

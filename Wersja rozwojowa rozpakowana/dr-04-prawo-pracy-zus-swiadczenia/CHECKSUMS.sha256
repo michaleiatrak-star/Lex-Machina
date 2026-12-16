@@ -1,8 +1,8 @@
-dc17fa35a05ff2f576b551e9250ffb1bd492cc4d686eb4be9b4325faace59a20  ./KATALOG-TJ.md
+3b5cadd065cbea058ebd5b25c15c3d452f5270274a462f29696a807bc9bef0d5  ./KATALOG-TJ.md
 9a26324ab500f08dcda68ce236dcaba2edb447babb39dcb7d48b236e16fd0907  ./MAPA-AKTOW.md
 84fbdd6dfdb3ad551151d32894512f714a9bac83704cc5785ed005145dedf73a  ./MAPA-POKRYCIA.md
 a986dcd31efdd096cf4b443546167244d8a775903ead547b5efd34c80f594660  ./PORTABILITY-MANIFEST.md
-c4c6346eb2480533dec38139257b5a61cdc27ebc3afc67fa3a1a166a0452ce37  ./SKILL.md
+8b604970f4a541a83881004fd2c4e9334d864f18a1400eebd35c61a28ba5af5e  ./SKILL.md
 47051ab8dbef53d8b88099b73b2ef0aa23b5d25890379654938526598bbafd37  ./agents/openai.yaml
 9be88f8dd4c5e658961515c71389eafd45142ffa68bcae58e8dcff57d178ed91  ./assets/icon.svg
 5ecfc54fdbb85a5cec63c76b942afc3053fdd9b2fc4034b250b46c1a39f3ee57  ./modules/mod-BHP-ogolne-oswietlenie-monitory.md
@@ -18,7 +18,7 @@ e746b2867b7a4c115b9c7caa8784c76fc1bb7686438df7af6bae7707f831d409  ./modules/mod-
 d2a55dc90eed45bfc5c7d96689fafb1c0a476322898b2d2fdf4c31c8fbbb4f2e  ./modules/mod-KP-mobbing-dyskryminacja.md
 00d117495214bef0bad3af179464c0fd7fb84e8b60ddf7a274e50264b325a859  ./modules/mod-KP-naduzycia-pracodawcy-limity-kary-degradacja.md
 bcfab4cda33a83a5955b1c4c4704a5f3497e6c316eb44c24715f21a72ad36dcb  ./modules/mod-KP-praca-zdalna.md
-332a46d9b53bf577b8c861c46e0b7dc415545d06d4536a8a2b3c6ae5f0e181d2  ./modules/mod-KP-prawo-pracy.md
+894fa27a44d2c200dd808e871341fb1d99e80c3c2c127289b021f02f5adf40aa  ./modules/mod-KP-prawo-pracy.md
 ab0ad188cb3b6c04d783dad01cf66566fdea4d17adf97c506658c6ca5e5cb268  ./modules/mod-KRUS-rolnicze-ubezpieczenia.md
 019f847d519bb68307c0181f64adf6d977c53555a06208d90061564d94e3b628  ./modules/mod-ROZP-SKLADKOWE-podstawa-wymiaru.md
 78c762790d936158de8d25135642f27e27fa3863b414f18890e3bb694045d055  ./modules/mod-SUS-ZUS-ubezpieczenia-spoleczne.md
@@ -42,7 +42,7 @@ fc87080a9212bb77450c0dd0069252c7ccdce4e9ca051a6bd1d166c1a9069607  ./modules/mod-
 89d7090e481e5880f99d5180f1bb6bfafed6aadef1c3c379aaeca1460e79721e  ./modules/mod-ustawa-minimalne-wynagrodzenie.md
 c9c8031398a10c4e0bb57b57032019b0ac8c71a801a4d7017abcdc87720388eb  ./modules/mod-ustawa-ochrona-konkurencji-konsumentow-UOKiK.md
 bffc11a07b13e3286430026ab306f6d294bfc323a7a8413821d5e00eeea589d9  ./modules/mod-ustawa-osoby-starsze-opieka-dlugoterminowa-bon-senioralny.md
-e6461d7b784b64dcb4cf35808864f22f2dff4d4cd793ed1a2542905f5e7ef691  ./modules/mod-ustawa-pomoc-spoleczna.md
+3aff7326401172aafaf76b73f8804cb71b877bfacff3edbff365efb35c3e2fcd  ./modules/mod-ustawa-pomoc-spoleczna.md
 26569f4425d144199bdcf2c9e854ee343aeba94d6d8383fc115fa5935af1bc6d  ./modules/mod-ustawa-praca-tymczasowa.md
 5b29dec33740f30321bc642d6e14ef56c431336cf43cc1f1ad8b34fa8aec38e4  ./modules/mod-ustawa-rehabilitacja-PFRON.md
 32f193cdf21b943626307c5b0c7379e4ead63d680c0e2f73016c59155d6a0184  ./modules/mod-ustawa-rynek-pracy-zatrudnienie.md
@@ -56,5 +56,5 @@ c180aa570ec64f5e2fa90d4341b35af2c8a8a40697aefa790d285a316a906133  ./modules/mod-
 f82c5610f474a2afc9bf205de58d85c7c000a8234adc58b6087248c8dec77bd6  ./modules/mod-ustawa-zwolnienia-grupowe.md
 80e05d21f03188e1c1240a67767a8f28f250a76ddbf2600906f625bb268aae11  ./modules/mod-wypadek-przy-pracy-choroba-zawodowa.md
 5ff5de30ca704f7af7d5b79a23a75990649db2fa965088368a522170952f67ba  ./modules/mod-zwolnienia-grupowe-current-state-COV.md
-34897393d17bf0c030cbfc283c17b6aeb98ce98318157bd4b3fa0c6056fd07a5  ./references/CHANGELOG.md
+3f7c2e8e0eda3198c4cfe0bf802da7c0e514d8ba687fc9752e7f84a6b650eaa4  ./references/CHANGELOG.md
 524575362b60f3d2eeb1b219131da9540142ca27bf15bcd7e46e31618e6ccc06  ./references/HISTORIA-ZMIAN-PLIKOW.md

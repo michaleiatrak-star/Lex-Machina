@@ -10,8 +10,8 @@ source_policy: "RZĄD 1 only"
 
 **Akt:** USW (ustawa o samorządzie województwa) — t.j. Dz.U. 2026 poz. 720.
 **Akt:** UWoj (ustawa o wojewodzie i administracji rządowej w województwie) — t.j. Dz.U. 2025 poz. 428.
-**Akt:** PPSA (Prawo o postępowaniu przed sądami administracyjnymi) — t.j. Dz.U. 2026 poz. 143 (zm. po t.j.: 2026/846 od 2026-06-26 — art. 53, 264).
-**Akt:** UDJST (ustawa o dochodach jednostek samorządu terytorialnego z 1.10.2024) — t.j. Dz.U. 2026 poz. 1252.
+**Akt:** PPSA (Prawo o postępowaniu przed sądami administracyjnymi) — t.j. Dz.U. 2026 poz. 143 (zm. po t.j.: 2026/846 od 2026-06-26 — art. 53, 264; przyszłe ujęte w t.j.: 2023/1860 [OD 2029-10-01: 2023/1860] — art. 66).
+**Akt:** UDJST (ustawa o dochodach jednostek samorządu terytorialnego z 1.10.2024) — t.j. Dz.U. 2026 poz. 1252 (przyszłe ujęte w t.j.: 2026/875 [OD 2027-01-01: 2026/875] — art. 22 ust. 1a (dodany), art. 22 ust. 1b (dodany)).
 **Akt:** UOAN (ustawa o ogłaszaniu aktów normatywnych) — t.j. Dz.U. 2019 poz. 1461 (zm. po t.j.: 2026/912 od 2026-07-31 — art. 13).
 **Akt:** URIO (ustawa o regionalnych izbach obrachunkowych) — t.j. Dz.U. 2025 poz. 7.
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).

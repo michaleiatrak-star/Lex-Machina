@@ -5,6 +5,7 @@ Konwencja (moduł, MAPA-AKTOW, LEGAL-REGISTRY):
   Dz.U. RRRR poz. N t.j.                      najnowszy tekst jednolity z ELI
   Dz.U. RRRR poz. N (akt pierwotny, bez t.j.) akt bez tekstu jednolitego
   ; zm. po t.j.: RRRR/N od RRRR-MM-DD, RRRR/N [OD RRRR-MM-DD: RRRR/N]
+  ; przyszłe ujęte w t.j.: RRRR/N [OD RRRR-MM-DD: RRRR/N]   (ogłoszone przed t.j., wchodzą po dziś — W-5)
 
 Co robi:
   1. dr-XX/MAPA-AKTOW.md — sekcja „Akty z nagłówków modułów (RAG)”: każdy akt z nagłówków
@@ -33,6 +34,7 @@ PAUZA = "DR-16"  # wstrzymany — poza zakresem
 START = "<!-- mapy_tj:start -->"
 KONIEC = "<!-- mapy_tj:koniec -->"
 REF = re.compile(r"Dz\.\s?U\.\s?(?:z\s)?((?:19|20)\d\d)\s?(?:r\.\s?,?\s?)?(?:[Nn]r\s?\d+\s?,?\s)?poz\.\s?(\d+)")
+PRZYSZLE = "przyszłe ujęte w t.j.:"
 ZM = re.compile(r"(\d{4}/\d+)\s+(?:od\s+(\d{4}-\d{2}-\d{2})|\[OD\s+(\d{4}-\d{2}-\d{2}):\s*\d{4}/\d+\])")
 
 
@@ -82,7 +84,7 @@ def header_acts(skill_dir):
         for line in head:
             if not line.startswith("**Akt:**"):
                 continue
-            main = line.split("(zm.")[0]
+            main = line.split("(zm.")[0].split("(" + PRZYSZLE)[0]
             refs = REF.findall(main)
             if not refs:
                 continue
@@ -96,15 +98,23 @@ def header_acts(skill_dir):
             if abbr and not re.search(r"[A-ZŁŚŻ]", abbr.group(1)):
                 abbr = None
             zm_part = line[line.find("(zm."):] if "(zm." in line else ""
+            fut_part = ""
+            if PRZYSZLE in line:
+                zm_part = zm_part.split(PRZYSZLE)[0]
+                fut_part = line[line.find(PRZYSZLE):]
             zm = []
             for tag, od, od_przysz in ZM.findall(zm_part):
                 zm.append((tag, od or od_przysz, bool(od_przysz)))
-            entry = acts.setdefault(base, {"abbr": abbr.group(1) if abbr else "", "tj": tj, "zm": [], "moduly": [], "tytul": title, "status": status})
+            fut = [(tag, d) for tag, _od, d in ZM.findall(fut_part) if d]
+            entry = acts.setdefault(base, {"abbr": abbr.group(1) if abbr else "", "tj": tj, "zm": [], "przyszle": [], "moduly": [], "tytul": title, "status": status})
             if name not in entry["moduly"]:
                 entry["moduly"].append(name)
             for z in zm:
                 if z not in entry["zm"]:
                     entry["zm"].append(z)
+            for z in fut:
+                if z not in entry["przyszle"]:
+                    entry["przyszle"].append(z)
     return acts
 
 
@@ -118,6 +128,9 @@ def tekst(entry, base):
     if entry["zm"]:
         zm = sorted(entry["zm"], key=lambda z: (z[1], key("DU/" + z[0])))
         cell += "; zm. po t.j.: " + ", ".join(f"{t} [OD {d}: {t}]" if f else f"{t} od {d}" for t, d, f in zm)
+    if entry.get("przyszle"):
+        fut = sorted(entry["przyszle"], key=lambda z: (z[1], key("DU/" + z[0])))
+        cell += f"; {PRZYSZLE} " + ", ".join(f"{t} [OD {d}: {t}]" for t, d in fut)
     return cell
 
 
@@ -224,6 +237,16 @@ TODAY = os.environ.get("MAPY_TJ_DZIS", "")
 _NOWEL = None
 
 
+_INFO = {}
+
+
+def future_in_tj(tj_id, today):
+    """Zmiany ogłoszone przed t.j. z datą wejścia po dziś (check_nowelizacje, W-5) — [(RRRR/N, data)]."""
+    changes_after_tj(tj_id)
+    info = _INFO.get(tj_id) or {}
+    return [(cid.replace("DU/", ""), d) for cid, d, _p, _t in info.get("future_in_tj", []) if d > today]
+
+
 def changes_after_tj(tj_id):
     """Zmiany po t.j. tą samą regułą co monitoring (check_nowelizacje.changes_after: unia
     dat stanu prawnego/ogłoszenia i sekcji API, F-153/F-155) — [(ELI zmiany, data wejścia)]."""
@@ -238,7 +261,8 @@ def changes_after_tj(tj_id):
         spec.loader.exec_module(_NOWEL)
         _NOWEL._cache = Path(CACHE)
     try:
-        info = _NOWEL.changes_after(tj_id, _NOWEL._cache)
+        info = _INFO.get(tj_id) or _NOWEL.changes_after(tj_id, _NOWEL._cache)
+        _INFO[tj_id] = info
     except Exception as exc:
         print(f"ELI_ERROR\t{tj_id}\t{exc}", file=sys.stderr)
         return []
@@ -364,7 +388,7 @@ def merged(system, catalog):
             doms = title_domains(title)
             src = "tytuł (heurystyka)" if doms else "brak trafienia — domyślnie DR-05, do przypisania"
             doms = doms or ["DR-05"]
-        acts[base] = {"abbr": "", "tj": tj, "zm": zm, "moduly": [], "tytul": title, "status": "",
+        acts[base] = {"abbr": "", "tj": tj, "zm": zm, "przyszle": future_in_tj(tj, today), "moduly": [], "tytul": title, "status": "",
                       "domeny": doms, "zrodlo": src}
     return acts
 
@@ -433,6 +457,9 @@ def main():
             for z in entry["zm"]:
                 if z not in sys_entry["zm"]:
                     sys_entry["zm"].append(z)
+            for z in entry["przyszle"]:
+                if z not in sys_entry.setdefault("przyszle", []):
+                    sys_entry["przyszle"].append(z)
         map_file = os.path.join(skill_dir, "MAPA-AKTOW.md")
         text = open(map_file, encoding="utf-8").read()
         problems = write(map_file, replace_section(add_tj_suffix(text), ""), args, os.path.relpath(map_file, root), problems)

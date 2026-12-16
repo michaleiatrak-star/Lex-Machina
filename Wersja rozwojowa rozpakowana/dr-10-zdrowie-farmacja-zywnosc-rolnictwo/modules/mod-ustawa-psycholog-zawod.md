@@ -4,8 +4,8 @@
 **Akt:** UIL (ustawa o izbach lekarskich) — t.j. Dz.U. 2021 poz. 1342 (zm. po t.j.: 2023/1234 od 2023-07-14 — art. 49).
 **Akt:** UOZP (ustawa o ochronie zdrowia psychicznego) — t.j. Dz.U. 2024 poz. 917 (zm. po t.j.: 2026/187 [OD 2028-05-19: 2026/187] — art. 5).
 **Akt:** UZPs (ustawa o zawodzie psychologa i samorządzie zawodowym psychologów) — t.j. Dz.U. 2019 poz. 1026 (zm. po t.j.: 2026/187 od 2026-03-05 — art. 8).
-**Akt:** PSWN (Prawo o szkolnictwie wyższym i nauce) — t.j. Dz.U. 2026 poz. 1362.
-**Akt:** KC (Kodeks cywilny) — t.j. Dz.U. 2026 poz. 795.
+**Akt:** PSWN (Prawo o szkolnictwie wyższym i nauce) — t.j. Dz.U. 2026 poz. 1362 (przyszłe ujęte w t.j.: 2026/187 [OD 2027-02-19: 2026/187] — art. 68 ust. 1 pkt 11, art. 68 ust. 1 pkt 12 (dodany), art. 68 ust. 3 pkt 4, art. 68 ust. 3 pkt 5 (dodany); 2026/637 [OD 2027-01-01: 2026/637] — art. 365 pkt 6, art. 402 pkt 3).
+**Akt:** KC (Kodeks cywilny) — t.j. Dz.U. 2026 poz. 795 (przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 860 § 3 (dodany), art. 860 § 4 (dodany)).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (nowelizacje po t.j. i zmienione przez nie jednostki — W-2/W-4/W-5/W-6; W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14).
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 

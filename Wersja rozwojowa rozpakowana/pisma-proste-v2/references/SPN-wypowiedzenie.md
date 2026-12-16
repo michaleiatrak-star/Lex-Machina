@@ -13,7 +13,7 @@ z art. 11 ust. 10 u.o.p.l. → `pisma-procesowe-v3`; analiza postanowień umowy 
 
 ---
 
-## PODSTAWA PRAWNA — `view JUR:pisma-proste-spn-podstawy`
+## PODSTAWA PRAWNA — `view JUR:pisma-proste-spn-podstawy` (sekcja „SPN — podstawy i terminy wypowiedzenia umów (prawo polskie)”)
 
 Przepisy i terminy wypowiedzenia (KC, u.o.p.l., ustawy szczególne), kolizja reżimów najmu lokalu mieszkalnego,
 oświadczenia, które nie są wypowiedzeniem — w module klucza (pakiet jurysdykcji). Wczytaj go przed KROKIEM 0;

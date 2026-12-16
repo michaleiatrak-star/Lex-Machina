@@ -14,7 +14,7 @@ umowa o pracę → `dr-04`.
 
 ---
 
-## PODSTAWA PRAWNA — `view JUR:pisma-proste-spr-podstawy`
+## PODSTAWA PRAWNA — `view JUR:pisma-proste-spr-podstawy` (sekcja „SPR — Odstąpienie od umowy („zerwanie umowy”) — podstawa prawna (prawo polskie)”)
 
 Przepisy, terminy i organy dla tego pisma — w module klucza (pakiet jurysdykcji). Wczytaj go przed redakcją;
 brzmienie cytuj z ELI, nie z modułu.

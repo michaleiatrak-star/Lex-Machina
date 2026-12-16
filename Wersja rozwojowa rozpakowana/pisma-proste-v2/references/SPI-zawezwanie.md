@@ -5,7 +5,7 @@
 
 ---
 
-## PODSTAWA PRAWNA — `view JUR:pisma-proste-spi-podstawy`
+## PODSTAWA PRAWNA — `view JUR:pisma-proste-spi-podstawy` (sekcja „SPI — Odpowiedź na Zawezwanie do Próby Ugodowej — podstawa prawna (prawo polskie)”)
 
 Przepisy, terminy i organy dla tego pisma — w module klucza (pakiet jurysdykcji). Wczytaj go przed redakcją;
 brzmienie cytuj z ELI, nie z modułu.

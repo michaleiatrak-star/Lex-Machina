@@ -1,6 +1,6 @@
 ---
 name: shared
-version: "3.99.78"   # ⛔ CUDZYSŁÓW OBOWIĄZKOWY: niecytowane `3.17` YAML parsuje
+version: "3.99.79"   # ⛔ CUDZYSŁÓW OBOWIĄZKOWY: niecytowane `3.17` YAML parsuje
                   # jako float 3.17, a 3.17 < 3.9 — porządek wersji odwraca się
                   # dla każdego narzędzia porównującego liczbowo. Wykryte
                   # testem T12 (check_wersje_changelog.py), 2026-08-20z.
@@ -49,7 +49,8 @@ limitations:
 required_modules: []
   # nie ma zastosowania — shared jest wczytywany, nie wczytuje sam siebie
 changelog: |
-  Wersja bieżąca: 3.99.78 (2026-12-09): eurlex_tekst: wyrok TSUE po urzedowych punktach i sentencja; saos_pobierz: wyrok z osobnym uzasadnieniem; isap_tekst spis: dzialy z zakresem artykulow i klucze jednostek (wzor Leksio)
+  Wersja bieżąca: 3.99.79 (2026-12-16): W-5: zmiany przyszłe ujęte w t.j. w nagłówkach modułów (288 wpisów, odczyt W-4 37 par); znaczniki [OD] dla 2023/1904, 2026/507, 2026/176; rejestr zmian w czasie (W-4 11 nowelizacji); podstawy prawne pism prostych w warstwie PL (PODSTAWY-PISM-PROSTYCH.md, klucze pisma-proste-*-podstawy); uzupełnienia DR-02/03/04/08/09; KATALOG-TJ z segmentem przyszłych zmian (ELI 2026-12-16)
+  3.99.78 (2026-12-09): eurlex_tekst: wyrok TSUE po urzedowych punktach i sentencja; saos_pobierz: wyrok z osobnym uzasadnieniem; isap_tekst spis: dzialy z zakresem artykulow i klucze jednostek (wzor Leksio)
   3.99.77 (2026-12-09): sn_pobierz, cbosa_pobierz: uzasadnienie wedlug autora (wlasne_rozwazania, relacja_innej_instancji, argumenty_stron, bez_granicy) i zakres_rozstrzygniecia; isap_tekst historia zmian przepisu z okresami (wzor Leksio)
   3.99.76 (2026-12-08): konektory zus, knf, uokik we wtyczce (wzor aplikacji): interpretacje ZUS z BIP (skan jako obrazy stron), KNF/UKNF w pelnym zakresie dat, rejestr klauzul UOKiK z eksportu CSV; przypisanie do dr-02/04/06/15 i analizator-umow-v1
   3.99.75 (2026-12-08): lex-oznaczenie: oznaczenie_sprawdz, jedno wejscie dla oznaczen (wzor Leksio lookup_citation) i powiazane dokumenty
@@ -62,7 +63,6 @@ changelog: |
   3.99.68 (2026-11-20): F-241: pismo w toku sprawy (MOD-PISMO-W-TOKU: forma art. 205³ § 5 / 235¹ k.p.c., zakres = teza dowodowa, styl kancelaryjny i papier firmowy z numeracją stron, czysty tekst); MOD-ATAK-NA-SWIADKA 1.3.0 (SW-A1b, SW-A10, SW-CYT, SW-ZRODLA, SW-W4); PR-A6/PR-B6
   3.99.67 (2026-11-19): F-240: podważenie świadka — SW-DETECT-HARD, inwentarz zeznań ze wszystkich protokołów (tools/inwentarz_zeznan.py), SW-P6/SW-A9 niepamięć wobec wiedzy, checkpoint SW-INW, PEER-APPLY PA-1–PA-5, kroki W1-SW-INW i W3-PEER-APPLY
   3.99.66 (2026-11-13): HIERARCHIA-ZRODEL-MIEDZYNARODOWE §2–§3: stan 2026-11-13 — treść aktu UE przez Cellar (eurlex_tekst), eur-lex.europa.eu w kanale kodu 202/0 B; tabela kanałów zaktualizowana.
-  3.99.65 (2026-11-11): MOD-SLOWNIK-STATUSOW 1.0.0 (wspólny słownik statusów faktów, prawa i orzeczeń; TRANSITIONAL_UNRESOLVED; zakres IN_SCOPE / OUT_OF_SCOPE przy kilku sprawach w teczce; rekord teza → źródło → akapit; status pliku DRAFT_UNVERIFIED / DRAFT_REVIEWABLE / READY_FOR_HUMAN_REVIEW). tools/zgodnosc_pliku.py: FILE CHECK pliku końcowego wobec projektu (kwoty, daty, rachunek, załączniki; exit 4), export_gate.py --projekt, HYBRID-VALIDATION F3.0, TEMPORAL-LAW-CHECK: NIEUSTALONE = TRANSITIONAL_UNRESOLVED.
 ---
 
 > **Universal runtime:** przed wykonaniem zastosuj kanoniczny `shared/UNIVERSAL-RUNTIME-ADAPTER.md` z osobnego skilla `shared`. Lokalna sekcja adaptera poniżej jedynie go doprecyzowuje.

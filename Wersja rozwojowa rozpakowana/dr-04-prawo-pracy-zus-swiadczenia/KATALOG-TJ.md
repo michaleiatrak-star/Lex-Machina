@@ -36,7 +36,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | O pracy na statkach rybackich | Dz.U. 2025 poz. 1463 t.j. | — | tytuł (heurystyka) |
 | O rentach strukturalnych w rolnictwie | Dz.U. 2018 poz. 872 t.j. | — | tytuł (heurystyka) |
 | O rozpoznawaniu przez sądy spraw z zakresu prawa pracy i ubezpieczeń społecznych | Dz.U. 1985 poz. 85 (akt pierwotny, bez t.j.) | mod-ustawa-sady-pracy-1985-historyczna | nagłówek modułu |
-| O rynku pracy i służbach zatrudnienia | Dz.U. 2026 poz. 1575 t.j.; zm. po t.j.: 2026/1605 [OD 2028-01-01: 2026/1605] | — | tytuł (heurystyka) |
+| O rynku pracy i służbach zatrudnienia | Dz.U. 2026 poz. 1575 t.j.; zm. po t.j.: 2026/1605 [OD 2028-01-01: 2026/1605]; przyszłe ujęte w t.j.: 2026/1123 [OD 2028-01-01: 2026/1123] | — | tytuł (heurystyka) |
 | O skutkach powierzania wykonywania pracy cudzoziemcom przebywającym wbrew przepisom na terytorium Rzeczypospolitej Polskiej | Dz.U. 2025 poz. 1567 t.j. | — | tytuł (heurystyka) |
 | O sposobie ustalania najniższego wynagrodzenia zasadniczego niektórych pracowników zatrudnionych w podmiotach leczniczych | Dz.U. 2022 poz. 2139 t.j. | — | tytuł (heurystyka) |
 | O społecznej inspekcji pracy | Dz.U. 2015 poz. 567 t.j.; zm. po t.j.: 2018/830 od 2018-05-02 | — | tytuł (heurystyka) |
@@ -166,7 +166,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | UAktRodz — o wspieraniu rodziców w aktywności zawodowej oraz w wychowaniu dziecka - "Aktywny rodzic" | Dz.U. 2026 poz. 532 t.j.; zm. po t.j.: 2026/1123 [OD 2028-01-01: 2026/1123] | mod-ustawa-aktywny-rodzic | nagłówek modułu |
 | UOKiK — o ochronie konkurencji i konsumentów | Dz.U. 2025 poz. 1714 t.j.; zm. po t.j.: 2026/1296 od 2026-11-06 | mod-reklama-wobec-nieletnich, mod-ustawa-UOKIK-antymonopolowe, mod-ustawa-ochrona-konkurencji-konsumentow-UOKiK, mod-DMA-digital-markets-act, mod-ustawa-regulatorzy-UOKiK-URE-UKE-KNF, mod-inwestycje-transgraniczne-FDI-BIT | nagłówek modułu |
 | UPIP — o Państwowej Inspekcji Pracy | Dz.U. 2024 poz. 1712 t.j.; zm. po t.j.: 2025/321 od 2025-03-15, 2025/368 od 2025-04-09, 2025/620 od 2025-06-01, 2025/769 od 2026-01-01, 2026/160 od 2026-02-27, 2026/473 od 2026-07-08 | mod-ustawa-PIP-inspekcja-pracy | nagłówek modułu |
-| UPS — o pomocy społecznej | Dz.U. 2026 poz. 639 t.j.; zm. po t.j.: 2026/974 od 2026-08-05, 2026/986 od 2026-08-07 | mod-ustawa-pomoc-spoleczna | nagłówek modułu |
+| UPS — o pomocy społecznej | Dz.U. 2026 poz. 639 t.j.; zm. po t.j.: 2026/974 od 2026-08-05, 2026/986 od 2026-08-07; przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] | mod-ustawa-pomoc-spoleczna | nagłówek modułu |
 | URehab — o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych | Dz.U. 2026 poz. 884 t.j.; zm. po t.j.: 2026/1556 od 2026-12-10, 2026/26 [OD 2027-01-01: 2026/26], 2026/1102 [OD 2029-01-01: 2026/1102] | mod-ustawa-rehabilitacja-PFRON | nagłówek modułu |
 | UUZP — o układach zbiorowych pracy i porozumieniach zbiorowych | Dz.U. 2025 poz. 1661 (akt pierwotny, bez t.j.) | mod-ustawa-zwiazki-zawodowe-spory-zbiorowe | nagłówek modułu |
 | UWyp — o ubezpieczeniu społecznym z tytułu wypadków przy pracy i chorób zawodowych | Dz.U. 2025 poz. 1644 t.j.; zm. po t.j.: 2025/1083 od 2026-01-01, 2026/26 [OD 2027-01-01: 2026/26] | mod-KP-praca-zdalna, mod-umowa-PL-Japonia-zabezpieczenie-spoleczne, mod-umowa-PL-UA-zabezpieczenie-spoleczne, mod-wypadek-przy-pracy-choroba-zawodowa | nagłówek modułu |

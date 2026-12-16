@@ -125,7 +125,8 @@ def changes_after(tj_id: str, cache: Path) -> dict:
     wrong = {k["zmieniajacy"] for k in KOREKTY if k["w_eli"] == base}
     for it in brefs.get("Akty zmieniające", []):
         cid, date = it.get("id"), it.get("date") or ""
-        if cid and date and cid not in after and cid not in wrong:
+        # date ≤ stan prawny t.j. = zmiana już obowiązująca w t.j. (nie przyszła) — bez pobierania metadanych.
+        if cid and date > legal and cid not in after and cid not in wrong:
             act = eli_json(cid, cache)
             out["future_in_tj"].append((cid, date, act.get("promulgation") or act.get("announcementDate") or "", act.get("title", "")))
     return out

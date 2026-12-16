@@ -1,7 +1,7 @@
 # Moduł — Dochody jednostek samorządu terytorialnego
 
 **Akt:** UPOL (ustawa o podatkach i opłatach lokalnych) — t.j. Dz.U. 2025 poz. 707 (zm. po t.j.: 2026/1354 [OD 2027-01-01: 2026/1354] — art. 1a, 17, 19, 20, 20a; 2026/1542 [OD 2027-12-31: 2026/1542] — art. 1b ust. 2 uchylony (zwolnienia w SSE), art. 7 ust. 3 (skreślenie odesłania do art. 10 ust. 1 ustawy z 2.10.2003 o zmianie ustawy o SSE); uchwały rady gminy z art. 7 ust. 3 zachowują moc — art. 25 ust. 2 ustawy 2026/1542).
-**Akt:** UDJST (ustawa o dochodach jednostek samorządu terytorialnego z 1.10.2024) — t.j. Dz.U. 2026 poz. 1252.
+**Akt:** UDJST (ustawa o dochodach jednostek samorządu terytorialnego z 1.10.2024) — t.j. Dz.U. 2026 poz. 1252 (przyszłe ujęte w t.j.: 2026/875 [OD 2027-01-01: 2026/875] — art. 22 ust. 1a (dodany), art. 22 ust. 1b (dodany)).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (nowelizacje po t.j.; W-1: 2026-11-14; W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 

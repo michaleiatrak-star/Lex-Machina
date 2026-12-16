@@ -1,8 +1,8 @@
 # mod-system-kaucyjny-opakowania
 
 **Akt:** UOP (ustawa o ochronie przyrody) — t.j. Dz.U. 2026 poz. 1315 (zm. po t.j.: 2026/1556 od 2026-12-10 — art. 12; 2026/1686 [OD 2028-01-01: 2026/1686] — art. 126, tytuł rozdz. 10).
-**Akt:** UOdp (ustawa o odpadach) — t.j. Dz.U. 2026 poz. 1328 (zm. po t.j.: 2026/1605 [OD 2028-01-01: 2026/1605] — art. 49, 79).
-**Akt:** UOpak (ustawa o gospodarce opakowaniami i odpadami opakowaniowymi) — t.j. Dz.U. 2026 poz. 619 (zm. po t.j.: 2026/1605 [OD 2028-01-01: 2026/1605] — art. 7).
+**Akt:** UOdp (ustawa o odpadach) — t.j. Dz.U. 2026 poz. 1328 (zm. po t.j.: 2026/1605 [OD 2028-01-01: 2026/1605] — art. 49, 79; przyszłe ujęte w t.j.: 2026/875 [OD 2027-01-01: 2026/875] — art. 44 ust. 4–9 (dodane)).
+**Akt:** UOpak (ustawa o gospodarce opakowaniami i odpadami opakowaniowymi) — t.j. Dz.U. 2026 poz. 619 (zm. po t.j.: 2026/1605 [OD 2028-01-01: 2026/1605] — art. 7; przyszłe ujęte w t.j.: 2026/176 [OD 2027-02-18: 2026/176] — art. 29 ust. 5 (uchylony), art. 40g ust. 7 (uchylony)).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 

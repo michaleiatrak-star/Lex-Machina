@@ -1,7 +1,7 @@
 # mod-CI-nauczyciele-uczelnie-dyscyplinarne.md — Nauczyciele, uczelnie i postępowania akademickie
 
-**Akt:** KN (Karta Nauczyciela) — t.j. Dz.U. 2026 poz. 515 (zm. po t.j.: 2026/1527 [OD 2028-01-01: 2026/1527] — art. 70a).
-**Akt:** PSWN (Prawo o szkolnictwie wyższym i nauce) — t.j. Dz.U. 2026 poz. 1362.
+**Akt:** KN (Karta Nauczyciela) — t.j. Dz.U. 2026 poz. 515 (zm. po t.j.: 2026/1527 [OD 2028-01-01: 2026/1527] — art. 70a; przyszłe ujęte w t.j.: 2026/187 [OD 2028-05-19: 2026/187] — art. 9fa ust. 5a (dodany), art. 10 ust. 8c i 8d (dodane), art. 26 ust. 1 pkt 6–8 (dodane), art. 28c (dodany), art. 39a (dodany), art. 42d ust. 1 zdanie drugie (dodane)).
+**Akt:** PSWN (Prawo o szkolnictwie wyższym i nauce) — t.j. Dz.U. 2026 poz. 1362 (przyszłe ujęte w t.j.: 2026/187 [OD 2027-02-19: 2026/187] — art. 68 ust. 1 pkt 11, art. 68 ust. 1 pkt 12 (dodany), art. 68 ust. 3 pkt 4, art. 68 ust. 3 pkt 5 (dodany); 2026/637 [OD 2027-01-01: 2026/637] — art. 365 pkt 6, art. 402 pkt 3).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 

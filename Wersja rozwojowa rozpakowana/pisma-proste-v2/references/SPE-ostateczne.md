@@ -13,7 +13,7 @@ z zapowiedzią natychmiastowego skierowania do sądu i egzekucji komorniczej.*
 
 ---
 
-## PODSTAWA PRAWNA — `view JUR:pisma-proste-spe-ostateczne-podstawy`
+## PODSTAWA PRAWNA — `view JUR:pisma-proste-spe-ostateczne-podstawy` (sekcja „SPE-OSTATECZNE — Ostateczne Wezwanie Przedsądowe do Zapłaty — podstawa prawna (prawo polskie)”)
 
 Przepisy, terminy i organy dla tego pisma — w module klucza (pakiet jurysdykcji). Wczytaj go przed redakcją;
 brzmienie cytuj z ELI, nie z modułu.

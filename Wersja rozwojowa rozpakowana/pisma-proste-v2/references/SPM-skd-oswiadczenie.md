@@ -13,7 +13,7 @@ skorzystaniu z sankcji kredytu darmowego (art. 45 u.k.k.), lub pyta o
 
 ---
 
-## PODSTAWA PRAWNA — `view JUR:pisma-proste-spm-skd-podstawy`
+## PODSTAWA PRAWNA — `view JUR:pisma-proste-spm-skd-podstawy` (sekcja „SPM — Oświadczenie o Skorzystaniu z Sankcji Kredytu Darmowego (SKD) — podstawa prawna (prawo polskie)”)
 
 Przepisy, terminy i organy dla tego pisma — w module klucza (pakiet jurysdykcji). Wczytaj go przed redakcją;
 brzmienie cytuj z ELI, nie z modułu.

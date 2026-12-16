@@ -6,7 +6,7 @@ PO WYCZERPANIU ścieżki bezpośredniej z administratorem.*
 
 ---
 
-## PODSTAWA PRAWNA — `view JUR:pisma-proste-spk-podstawy`
+## PODSTAWA PRAWNA — `view JUR:pisma-proste-spk-podstawy` (sekcja „SPK — Skarga do Prezesa UODO — podstawa prawna (prawo polskie)”)
 
 Przepisy, terminy i organy dla tego pisma — w module klucza (pakiet jurysdykcji). Wczytaj go przed redakcją;
 brzmienie cytuj z ELI, nie z modułu.
