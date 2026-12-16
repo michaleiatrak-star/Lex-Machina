@@ -382,7 +382,7 @@ obejmuje NSA i wszystkie 16 WSA.
 **Zasada 8 — Uchwały SN z mocą zasady prawnej (Kat. 6A — priorytet):**
 Uchwały pełnego składu SN, połączonych izb lub całej izby oraz uchwały
 składu 7 sędziów SN, którym nadano moc zasady prawnej (art. 87 § 1 ustawy
-z 8 grudnia 2017 r. o Sądzie Najwyższym, Dz.U. 2023 poz. 1093), tworzą kategorię
+z 8 grudnia 2017 r. o Sądzie Najwyższym, t.j. Dz.U. 2024 poz. 622; zm. po t.j. 2026/26 i 2026/1123 nie obejmują art. 87 — ELI 2026-12-16), tworzą kategorię
 6A — wyższą rangą niż zwykłe orzeczenia SN.
 Wiążą wszystkie składy orzekające SN (odstąpienie wymaga uchwały całej Izby).
 Sędziowie sądów powszechnych nie są nimi formalnie związani, lecz mają

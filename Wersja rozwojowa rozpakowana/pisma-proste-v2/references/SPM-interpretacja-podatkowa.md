@@ -7,12 +7,11 @@ faktycznym LUB zdarzeniu przyszłym).*
 
 ---
 
-## PODSTAWA PRAWNA
+## PODSTAWA PRAWNA — `view JUR:pisma-proste-spm-podatkowa-podstawy`
 
-- **art. 14b-14p Ordynacji podatkowej** — przepis centralny
-- Pełna mapa systemu interpretacji (indywidualna/ogólna/objaśnienia/
-  opinia zabezpieczająca/WIS/WIA) → `dr-06/modules/mod-interpretacje-
-  definicje-podatkowe.md` sekcja 1 (NIE duplikowana tutaj)
+Przepisy, terminy i organy dla tego pisma — w module klucza (pakiet jurysdykcji). Wczytaj go przed redakcją;
+brzmienie cytuj z ELI, nie z modułu.
+
 
 ## KTO MOŻE ZŁOŻYĆ
 

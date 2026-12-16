@@ -5,15 +5,11 @@
 
 ---
 
-## PODSTAWA PRAWNA
+## PODSTAWA PRAWNA — `view JUR:pisma-proste-spi-podstawy`
 
-- **art. 185 §1 KPC** — zawezwanie do próby ugodowej
-- **art. 185 §3 KPC** — obowiązek stawiennictwa i możliwość obciążenia kosztami
-  strony, która bez uzasadnienia nie stawiła się lub odmówiła ugody
-- **art. 917–918 KC** — ugoda jako umowa prawa materialnego (definicja, wady)
-- **art. 123 §1 pkt 1 KC** — zawezwanie przerywa bieg przedawnienia
+Przepisy, terminy i organy dla tego pisma — w module klucza (pakiet jurysdykcji). Wczytaj go przed redakcją;
+brzmienie cytuj z ELI, nie z modułu.
 
-> ⚠ Weryfikuj aktualność przepisów na ELI (RZĄD 1) przed użyciem.
 
 ---
 

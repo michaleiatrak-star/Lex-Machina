@@ -13,6 +13,8 @@ Zgłasza:
   WESZLA_PO_PRZEGLADZIE  nowelizacja weszła w życie po dacie „sprawdzone …” modułu
   BRAK_NAGLOWKA_TJ   moduł bez rozpoznawalnego „t.j. Dz.U. RRRR poz. N” w nagłówku — nie da się go monitorować
   BEZ_ZNACZNIKA      nowelizacja z datą przyszłą odnotowana w nagłówku bez „[OD RRRR-MM-DD: RRRR/poz]”
+  BRAK_ZMIANY_PRZYSZLEJ_W_TJ  zmiana ogłoszona przed t.j. (w jego tekście jako brzmienie przyszłe) z datą
+                     wejścia po dniu dzisiejszym, nieodnotowana w wierszu aktu nagłówka (W-5)
 Raport monitoringu (--raport) wypisuje też wszystkie zmiany wchodzące po dniu dzisiejszym.
 Ani przepisów przejściowych, ani treści zmian skrypt nie ocenia: to krok W-4 (człowiek/model
 z brzmieniem nowelizacji z ELI).
@@ -89,7 +91,7 @@ def changes_after(tj_id: str, cache: Path) -> dict:
     # Próg: wcześniejsza z dat — stan prawny t.j. albo ogłoszenie (zmiana ogłoszona między nimi
     # nie jest w t.j.).
     legal = min(d for d in (tj.get("legalStatusDate"), tj.get("promulgation"), tj.get("announcementDate")) if d)
-    out = {"base": base, "legal": legal, "newer_tj": [], "changes": []}
+    out = {"base": base, "legal": legal, "newer_tj": [], "changes": [], "future_in_tj": []}
     if not base:
         return out
     b = eli_json(base, cache)
@@ -117,6 +119,15 @@ def changes_after(tj_id: str, cache: Path) -> dict:
         out["changes"].append((eli, date, prom, title))
     # Błędne powiązania aktów w ELI poprawione po odczycie tekstu (JUR:korekty-eli, T53).
     out["changes"] = korekty_eli.apply(out["changes"], base, legal, eli_json, cache, KOREKTY)
+    # Zmiany ogłoszone przed t.j. (w jego tekście jako brzmienie przyszłe, przypisy obwieszczenia), z datą
+    # wejścia dla aktu: wywołujący wybiera te po dniu dzisiejszym (W-5: znacznik [OD …] mimo braku „po t.j.”).
+    after = {c[0] for c in out["changes"]}
+    wrong = {k["zmieniajacy"] for k in KOREKTY if k["w_eli"] == base}
+    for it in brefs.get("Akty zmieniające", []):
+        cid, date = it.get("id"), it.get("date") or ""
+        if cid and date and cid not in after and cid not in wrong:
+            act = eli_json(cid, cache)
+            out["future_in_tj"].append((cid, date, act.get("promulgation") or act.get("announcementDate") or "", act.get("title", "")))
     return out
 
 
@@ -351,6 +362,22 @@ def main() -> int:
                     upcoming.setdefault((date, cid, title, tj_id), set()).add(str(rel))
                     for zm in re.finditer(rf"\[OD {re.escape(date)}: {year_c}/{pos_c}\]\**\s*—\s*([^;)\n|]+)", head):
                         scopes.setdefault(cid, set()).add(zm.group(1).replace("*", "").strip().rstrip("."))
+            # W-5: zmiana z datą przyszłą ujęta już w t.j. (ogłoszona przed jego stanem prawnym) — w nagłówku
+            # w wierszu aktu jako „przyszłe ujęte w t.j.: RRRR/poz [OD DATA: RRRR/poz] — jednostki” (METODYKA W-5).
+            for cid, date, prom, title in info["future_in_tj"]:
+                if date <= args.dzis:
+                    continue
+                tag = short(cid)
+                year_c, pos_c = tag.split("/")
+                if not (tag in expand_tags(scope) or re.search(rf"{year_c}\s*poz\.\s*{pos_c}\b", scope)):
+                    found += 1
+                    report(f"BRAK_ZMIANY_PRZYSZLEJ_W_TJ\t{rel}\t{tj_id}\t{tag} od {date}\t{title[:110]}")
+                elif not re.search(rf"\[OD {re.escape(date)}: {year_c}/{pos_c}\]", text):
+                    found += 1
+                    report(f"BEZ_ZNACZNIKA\t{rel}\t{tag} od {date}: brak [OD {date}: {tag}]")
+                upcoming.setdefault((date, cid, title, tj_id), set()).add(str(rel))
+                for zm in re.finditer(rf"\[OD {re.escape(date)}: {year_c}/{pos_c}\]\**\s*—\s*([^;)\n|]+)", head):
+                    scopes.setdefault(cid, set()).add(zm.group(1).replace("*", "").strip().rstrip("."))
     if args.rejestr:
         found_r, errors_r = update_registry(args.rejestr, upcoming, scopes, args.dzis, args.cache, report, per_act)
         found += found_r

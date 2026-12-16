@@ -3,7 +3,7 @@
 ## Akt prawny
 **Ustawa z 27.03.2003 r. o planowaniu i zagospodarowaniu przestrzennym**
 **Akt:** UPZP (ustawa o planowaniu i zagospodarowaniu przestrzennym) — t.j. Dz.U. 2026 poz. 538 (zm. po t.j., w mocy: 2026/781 od 2026-07-01 — art. 2, 8g, 15, 17, 20, 37ea, 37eb, 37eba (dodany), 37ebb (dodany), 37ec, 37ed, 37eea (dodany), 37efa (dodany), 37g, 37i, 37k, 53, 54, 62, 67h (przez zmianę art. 1 ustawy 2023/1688), 67i (przez zmianę art. 1 ustawy 2023/1688); 2026/781 od 2026-10-01 — art. 8f (przez zmianę art. 1 ustawy 2023/1688), 8g ust. 1a, 8h; 2026/781 [OD 2027-01-01: 2026/781] — art. 52, 63, 64b; 2026/912 od 2026-07-31 — art. 8e ust. 2 pkt 4, 17 pkt 6 lit. a tiret trzecie, 38b ust. 2 pkt 2 lit. e (związek metropolitalny pomorski); 2026/864 od 2026-10-01 — art. 53).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (przegląd reform 2023–2026: treść i nowelizacje; wcześniej 2026-11-14; W-1; poprawki: wykaz zmian po t.j. podawał zmiany sprzed t.j. 2026/538; decyzja WZ wygasa po 5 latach od uprawomocnienia — art. 64c).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (przegląd reform 2023–2026: treść i nowelizacje; wcześniej 2026-11-14; W-1; poprawki: wykaz zmian po t.j. podawał zmiany sprzed t.j. 2026/538; decyzja WZ wygasa po 5 latach od uprawomocnienia — art. 64c; 2026-12-16: art. 37a–37e uchwała krajobrazowa + TK P 20/19, DU/2023/2739).
 **Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
   ✅ VER: isap.sejm.gov.pl [2026-06-05] — zawsze weryfikuj aktualny stan w ELI (RZĄD 1)
   REFORMA 2023: Ustawa z 07.07.2023 o zmianie u.p.z.p. — gruntowna reforma narzędzi
@@ -58,6 +58,46 @@ WZ możliwe: na wniosek złożony od 1.09.2026 tylko w gminie z POG (art. 59 ust
 WZ termin:  wygasa po 5 latach od uprawomocnienia (art. 64c); obszar uzupełnienia zabudowy — art. 61 ust. 1 pkt 1a
             art. 64c nie dotyczy WZ prawomocnych przed 1.01.2026 ani wydanych w sprawach wszczętych przed 16.10.2025 (art. 62 ustawy 2023/1688 w brzmieniu DU/2025/1668) (KOREKTA 2026-12-16: brak przepisu przejściowego)
 WZ wygasniecie: Przy uchwaleniu MPZP obejmujacego teren
+```
+
+## Uchwała krajobrazowa (reklamowa) — art. 37a–37e
+```
+Podstawa:  art. 37a ust. 1 — rada gminy MOŻE ustalić w uchwale zasady i warunki sytuowania
+           obiektów małej architektury, tablic i urządzeń reklamowych oraz ogrodzeń, ich gabaryty,
+           standardy jakościowe i rodzaje materiałów; szyldy — zasady, gabaryty i liczba na
+           nieruchomość (ust. 2); możliwy zakaz sytuowania ogrodzeń oraz tablic i urządzeń
+           reklamowych, z wyłączeniem szyldów (ust. 3).
+Charakter: akt prawa miejscowego (ust. 4); cały obszar gminy, bez terenów zamkniętych ustalonych
+           przez organy inne niż minister ds. transportu (ust. 5); różne regulacje dla obszarów
+           o jednoznacznych granicach + część graficzna (ust. 6–7); w zakresie ogrodzeń nie dotyczy
+           autostrad, dróg ekspresowych i linii kolejowych (ust. 8).
+Istniejące obiekty: uchwała określa warunki i termin dostosowania istniejących w dniu jej wejścia
+           w życie obiektów małej architektury, ogrodzeń oraz tablic i urządzeń reklamowych —
+           nie krótszy niż 12 miesięcy od wejścia w życie uchwały (art. 37a ust. 9); może zwolnić
+           wskazane rodzaje obiektów małej architektury oraz obszary/rodzaje ogrodzeń z obowiązku
+           dostosowania (ust. 10).
+TK P 20/19 (wyrok z 12.12.2023, Dz.U. 2023 poz. 2739): art. 37a ust. 9 — w zakresie, w jakim
+           przewiduje obowiązek określenia w uchwale warunków i terminu dostosowania istniejących
+           w dniu jej wejścia w życie, wzniesionych na podstawie zgody budowlanej, tablic
+           reklamowych i urządzeń reklamowych do zakazów określonych w uchwale, bez zapewnienia
+           ustawowych podstaw i trybu dochodzenia odszkodowania przez podmioty zobowiązane do ich
+           usunięcia — niezgodny z art. 21 w zw. z art. 2 Konstytucji; w pozostałym zakresie
+           postępowanie umorzono. Utrata mocy w tym zakresie z dniem ogłoszenia — 21.12.2023
+           (sentencja bez odroczenia; odnośnik 26 do ust. 9 w t.j. 2026/538). Brzmienie ust. 9
+           w t.j. 2026/538 bez zmian; nowelizacje po t.j. (2026/781, 864, 912) art. 37a nie zmieniają.
+           Poza zakresem wyroku: mała architektura, ogrodzenia, dostosowanie do zasad i warunków.
+Procedura: art. 37b — uchwała o przystąpieniu (ust. 1); wójt: ogłoszenie, projekt, opinia RDOŚ,
+           PSP, marszałka; uzgodnienie z WKZ i ministrem ds. zdrowia (uzdrowiska); konsultacje
+           społeczne (art. 8h ust. 1, art. 8k ust. 2 — raport); przedstawienie radzie
+           (ust. 2); brak stanowiska w terminie miesiąca = uzgodnienie / opinia uznana (ust. 4–5).
+Wyłączenia: art. 37c — informacje trwale upamiętniające oraz religijne w granicach miejsc kultu
+           i cmentarzy.
+Kara:      art. 37d — podmiot, który umieścił tablicę/urządzenie niezgodne z uchwałą (subsydiarnie:
+           właściciel, użytkownik wieczysty, posiadacz samoistny — ust. 2); wymierza wójt
+           (burmistrz, prezydent miasta) w drodze decyzji (ust. 3), od dnia wszczęcia postępowania
+           do dostosowania/usunięcia (ust. 4–7); wysokość wg stawek opłaty reklamowej (ust. 8–10);
+           dochód gminy (ust. 11); w sprawach nieuregulowanych — dział III Ordynacji podatkowej
+           (art. 37e).
 ```
 
 ## Weryfikacja online

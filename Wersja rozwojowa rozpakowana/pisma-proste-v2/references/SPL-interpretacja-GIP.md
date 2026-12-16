@@ -7,15 +7,11 @@ WYKONYWANY W WARUNKACH stosunku pracy.*
 
 ---
 
-## PODSTAWA PRAWNA
+## PODSTAWA PRAWNA — `view JUR:pisma-proste-spl-gip-podstawy`
 
-- **art. 14b ustawy o Państwowej Inspekcji Pracy** (przepis NOWY,
-  wprowadzony ustawą z 11.03.2026 r., Dz.U. 2026 poz. 473, w życie
-  8.07.2026 r.) — ⚠️ zweryfikuj aktualny t.j. na ISAP, przepis BARDZO
-  ŚWIEŻY
-- Pełny opis mechanizmu (procedura, skutki temporalne, zakaz retorsji)
-  → `dr-04-prawo-pracy-zus-swiadczenia/modules/mod-ustawa-PIP-inspekcja-pracy.md` sekcja 6.1 (NIE
-  duplikowany tutaj)
+Przepisy, terminy i organy dla tego pisma — w module klucza (pakiet jurysdykcji). Wczytaj go przed redakcją;
+brzmienie cytuj z ELI, nie z modułu.
+
 
 ## ⭐ ZNACZENIE STRATEGICZNE — DLACZEGO WARTO ZŁOŻYĆ TEN WNIOSEK
 

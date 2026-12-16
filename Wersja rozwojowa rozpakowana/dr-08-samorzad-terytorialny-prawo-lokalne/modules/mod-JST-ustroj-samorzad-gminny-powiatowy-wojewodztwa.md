@@ -9,7 +9,7 @@
 **Akt:** UOAN (ustawa o ogłaszaniu aktów normatywnych) — t.j. Dz.U. 2019 poz. 1461 (zm. po t.j.: 2026/912 od 2026-07-31 — art. 13).
 **Akt:** UDIP (ustawa o dostępie do informacji publicznej) — t.j. Dz.U. 2022 poz. 902 (zm. po t.j.: 2025/1844 od 2026-07-01 — art. 10).
 **Akt:** URIO (ustawa o regionalnych izbach obrachunkowych) — t.j. Dz.U. 2025 poz. 7.
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (przegląd reform 2023–2026: treść i nowelizacje; wcześniej 2026-11-14; W-1: terminy, progi i kwoty porównane z t.j.).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (przegląd reform 2023–2026: treść i nowelizacje; USG art. 5b, 5c, 7 ust. 1 pkt 16a, 24fa, 28e–28i, 29a, 37a, 37c, 37d, 48 ust. 1b — t.j. 2026/662 i ustawy 2023/572, 2023/1463, 2024/721, 2025/1436, 2026/1273; wcześniej 2026-11-14; W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Stan weryfikacji:** 2026-08-28  
@@ -45,6 +45,25 @@ Przed oceną działania ustal, czy konkretna kompetencja należy:
 2. do organu wykonawczego;
 3. do jednostki pomocniczej;
 4. do organu administracji rządowej lub innego szczebla JST na podstawie ustawy szczególnej.
+
+### 3.1 Rady konsultacyjne: seniorzy i młodzież (art. 5b, 5c, 7 ust. 1 pkt 16a USG)
+
+- **Polityka senioralna** — zadanie własne gminy: art. 7 ust. 1 pkt 16a USG (dodany przez 2023/572, od 2023-04-11).
+- **Gminna rada seniorów** — art. 5c USG (w brzmieniu od 2023-04-11, 2023/572):
+  - utworzenie fakultatywne — z inicjatywy rady gminy lub na wniosek zainteresowanych środowisk (art. 5c ust. 2); wniosek rozpatrywany w terminie nie dłuższym niż 3 miesiące od złożenia (ust. 2b); po odrzuceniu kolejny wniosek tego samego podmiotu nie wcześniej niż po 6 miesiącach (ust. 2d);
+  - utworzenie obligatoryjne — na wniosek co najmniej 50 mieszkańców, którzy ukończyli 60 lat (gmina do 20 000 mieszkańców), albo co najmniej 100 takich mieszkańców (gmina powyżej 20 000) — art. 5c ust. 2a; jeżeli wniosek spełnia wymogi, rada tworzy radę seniorów w terminie nie dłuższym niż 3 miesiące od złożenia (ust. 2c);
+  - charakter konsultacyjny, doradczy i inicjatywny (ust. 3); zapytania i wnioski w formie uchwały — wójt (lub osoba przez niego wyznaczona) odpowiada na piśmie nie później niż w terminie 30 dni od otrzymania uchwały (ust. 3a);
+  - statut nadaje rada gminy (tryb i kryteria wyboru, zasady działania, kadencja nie dłuższa niż kadencja rady gminy, wygaśnięcie mandatu i odwołanie członków) — ust. 5; zwrot kosztów członkom fakultatywny (ust. 4a), a gdy rada o nim zadecyduje — zasady i maksymalna wysokość w statucie (ust. 5a); obsługa i koszty — urząd gminy (ust. 8);
+  - przejściowe (2023/572): art. 5 — dostosowanie statutów istniejących rad seniorów w terminie 6 miesięcy od 2023-04-11; art. 6 — kadencja rad utworzonych wcześniej; art. 7 — do wniosków z art. 5c ust. 2 wszczętych i niezakończonych przed 2023-04-11 — przepisy dotychczasowe.
+- **Młodzieżowa rada gminy** — art. 5b ust. 1–15 USG. **Młodzieżowa rada jednostki pomocniczej** — art. 5b ust. 16–18 (dodane przez 2025/1436, od 2026-01-01): rada gminy może w statucie jednostki pomocniczej upoważnić ją do utworzenia takiej rady (ust. 16); zadania — ust. 17; odpowiednie stosowanie ust. 5–7 i 9–15 z modyfikacjami (zapytania i wnioski do organu wykonawczego jednostki pomocniczej; tryb wniosku o inicjatywę uchwałodawczą w statucie jednostki pomocniczej) — ust. 18. Przejściowe (2025/1436): art. 3 (istniejące rady stają się radami w rozumieniu art. 5b), art. 4 (kadencja), art. 5 — dostosowanie statutów jednostek pomocniczych i statutów młodzieżowych rad w terminie 6 miesięcy od 2026-01-01.
+
+### 3.2 Jednostki pomocnicze — zmiany 2025/1436 (od 2026-01-01)
+
+- art. 37a USG — przewodniczący organu wykonawczego jednostki pomocniczej może uczestniczyć w pracach rady gminy bez prawa głosu; przewodniczący rady zawiadamia go, na zasadach jak radnych, o sesji rady gminy **oraz posiedzeniach jej komisji** (zdanie drugie w brzmieniu od 2026-01-01).
+- art. 37c USG — gmina zapewnia członkom organu wykonawczego jednostki pomocniczej ubezpieczenie OC i NNW w związku z obowiązkami inkasenta, poborem podatków w drodze inkasa oraz realizacją umów z art. 48 ust. 1b.
+- art. 37d USG — wójt może zarządzeniem powołać konwent przewodniczących organów wykonawczych jednostek pomocniczych (organ opiniodawczo-doradczy wójta, posiedzeniom przewodniczy wójt); w zarządzeniu zakres i tryb działania, fakultatywnie zasady diet i zwrotu kosztów podróży.
+- art. 48 ust. 1b USG — wójt może upoważnić przewodniczącego organu wykonawczego jednostki pomocniczej do zawierania umów związanych z określonym w statucie zarządzaniem i korzystaniem z mienia komunalnego.
+- [OD 2027-03-30: 2026/1273] art. 36 ust. 2 i art. 37 ust. 2, 4, 5 (nowe zasady wyboru sołtysa, rady sołeckiej, rady i zarządu dzielnicy/osiedla) oraz art. 37e (dodany) — wygaśnięcie mandatu członka organu jednostki pomocniczej (śmierć; pisemna rezygnacja — z dniem doręczenia radzie gminy albo z dniem w niej wskazanym; utrata prawa wybieralności do rady gminy lub jego brak w dniu wyborów — stwierdza rada gminy uchwałą w terminie 3 miesięcy od powzięcia informacji, po umożliwieniu złożenia wyjaśnień); art. 37e stosuje się także do członków wybranych przed 2027-03-30 (art. 2 ustawy 2026/1273). Do 2027-03-30 art. 37e nie obowiązuje.
 
 ## 4. Uchwały rady — art. 14 USG
 
@@ -111,6 +130,15 @@ Jeżeli sprawa dotyczy budżetu, absolutorium, wieloletniej prognozy finansowej,
 Przy wygaśnięciu mandatu radnego lub organu wykonawczego najpierw ustal właściwy akt wyborczy i konkretną podstawę materialną. Zakazy działalności, oświadczenia majątkowe i niepołączalność funkcji są rozproszone między USG i innymi ustawami.
 
 Nie podawaj katalogu podstaw wygaśnięcia wyłącznie z pamięci ani nie zakładaj, że każdą sprawę rozstrzyga rada gminy.
+
+- **Zakaz najmu i nabywania lokali gminnych** — art. 24fa USG (dodany przez 2023/1463, od 2023-08-31): wójt, zastępca wójta, radny, ich małżonkowie i osoby pozostające z nimi we wspólnym pożyciu nie mogą zawierać umów najmu lokali mieszkalnych z mieszkaniowego zasobu gminy (oraz lokali SIM, w której gmina ma ponad 50% głosów) ani nabywać własności takich lokali (oraz lokali SIM będącej samorządową osobą prawną) — ust. 1; wyjątki: najem w związku z umową partycypacji zawartą przed objęciem funkcji/uzyskaniem mandatu (ust. 2) i najem lokalu wydzielonego na czas trwania stosunku pracy z wójtem lub zastępcą na czas pełnienia funkcji (ust. 3). Przejściowy: art. 11 ustawy 2023/1463 — ust. 1 pkt 1 nie stosuje się do najmu związanego z umową partycypacji zawartą przed 2023-08-31. USG nie określa w art. 24fa sankcji — ustal ją z innych przepisów (NIEROZSTRZYGNIĘTE w module).
+- **Wygaśnięcie mandatu wójta i zastępstwo** — art. 28e–28i USG (w brzmieniu od 2024-05-28, 2024/721):
+  - art. 28e — wygaśnięcie mandatu wójta z przyczyn z art. 492 § 1 pkt 8 lub 9 Kodeksu wyborczego = odwołanie zastępcy (zastępców);
+  - art. 28f — do objęcia obowiązków przez nowo wybranego wójta funkcję pełni zastępca (pierwszy zastępca), a gdy zastępcy nie powołano albo został odwołany — osoba wyznaczona przez Prezesa Rady Ministrów (ust. 1); przewodniczący rady informuje wojewodę pisemnie w terminie 7 dni od wygaśnięcia mandatu (ust. 2); PRM wyznacza osobę na wniosek wojewody (przez ministra właściwego do spraw administracji publicznej) w terminie 7 dni od otrzymania wniosku (ust. 3); gdy mandat wygaśnie w czasie przejęcia zadań na podstawie art. 28g — funkcję pełni osoba, która je przejęła (ust. 4);
+  - art. 28g–28h — przemijająca przeszkoda (katalog w art. 28g ust. 1): zadania przejmuje zastępca, a gdy go nie ma, gdy przeszkoda dotyczy zastępcy albo powstała przed ślubowaniem wójta — osoba wyznaczona przez PRM (art. 28g ust. 2, 3, 3a; art. 28h); przewodniczący rady informuje wojewodę w terminie 48 godzin (art. 28g ust. 7);
+  - art. 28i — zrzeczenie się funkcji wójta lub przyczyna z art. 492 § 1 pkt 2, 4–7 i 10 Kodeksu wyborczego w czasie pełnienia funkcji/wykonywania zadań wójta przez zastępcę = odwołanie zastępcy; stwierdza je wojewoda zarządzeniem; skarga do sądu administracyjnego w terminie 7 dni od doręczenia, za pośrednictwem wojewody; WSA rozpoznaje w 14 dni, skarga kasacyjna w 14 dni, NSA rozpoznaje w 30 dni; odwołanie następuje z dniem uprawomocnienia się wyroku oddalającego skargę albo upływu terminu do jej wniesienia;
+  - osoba wyznaczona przez PRM — zatrudnienie na podstawie powołania, odpowiednie stosowanie przepisów o wójcie, wynagrodzenie ustala PRM: art. 4 ust. 3–4 ustawy o pracownikach samorządowych (dodane art. 2 ustawy 2024/721). Przejściowy: art. 4 ust. 1 ustawy 2024/721 — osoba wyznaczona przed 2024-05-28 pełni funkcję do objęcia obowiązków przez nowo wybranego wójta.
+- **Ślubowanie wójta** — art. 29a USG (ust. 2–3 w brzmieniu od 2024-05-28, 2024/721): termin ślubowania na pierwszej sesji wskazanej w ust. 2, nie później niż 14 dni od ogłoszenia wyników wyborów; gdy sesja się nie odbyła albo upłynął ten termin — ślubowanie przed komisarzem wyborczym (ust. 3); uchylanie się od ślubowania przez 3 miesiące od ogłoszenia wyników = odmowa złożenia ślubowania (ust. 4).
 
 ## 10. Powiat i województwo
 

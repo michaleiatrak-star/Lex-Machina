@@ -2,7 +2,7 @@
 
 **Akt:** KP — t.j. Dz.U. 2026 poz. 1245 (stan 2026-08-27; zm. 2026/1046 od 2026-11-05 — art. 18³ᵃ, 18³ᵈ, 18³ᵉ, 18³ᶠ (dodany), 18³ᵍ (dodany), 94, 94³, 94³ᵃ (dodany), 104¹: mobbing i równe traktowanie, oba brzmienia w t.j. z odnośnikami).
 **Akt:** SUS (ustawa o systemie ubezpieczeń społecznych) — t.j. Dz.U. 2026 poz. 1474 (stan 2026-10-04; zm. 2025/1413 od 2026-11-01 — art. 45, 50; 2026/1556 od 2026-12-10 — art. 4 pkt 2 lit. zf, art. 6 ust. 4d, art. 13 pkt 2b–2c (dod.: asystenci osobiści świadczący asystencję na podstawie kontraktu); 2026/507 [OD 2028-11-01: 2026/507] — art. 36b, 43; 2026/1605 [OD 2028-01-01: 2026/1605] — art. 36d ust. 2 pkt 4 (uchyl.), ust. 3; przejściowy art. 23).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (nowelizacje po t.j.; W-1: 2026-11-14; W-1: terminy, progi i kwoty porównane z t.j.).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (nowelizacje po t.j.; W-1: 2026-11-14; W-1: terminy, progi i kwoty porównane z t.j.; 2026-12-16: odesłanie do art. 477² § 2, 755⁵ KPC — t.j. KPC 2026/468).
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Status:** moduł klasy kancelaryjnej — poziom DR-03
@@ -270,7 +270,7 @@ Wykonaj przed opuszczeniem stanowiska pracy:
 
 1. Oblicz termin 21 dni — to absolutny priorytet.
 2. Nie podpisuj porozumienia bez konsultacji z prawnikiem — porozumienie = brak odwołania + karencja zasiłku.
-3. Oceń czy warto żądać przywrócenia czy odszkodowania (szczególnie przy ochronie szczególnej).
+3. Oceń czy warto żądać przywrócenia czy odszkodowania (szczególnie przy ochronie szczególnej). Przy przywróceniu/bezskuteczności: wniosek o dalsze zatrudnienie w wyroku (art. 477² § 2 KPC) i — przy ochronie szczególnej — o zabezpieczenie dalszego zatrudnienia (art. 755⁵ KPC); opis: DR-02 mod-KPC-uzupelnienie-pokrycia-2026 § 7.
 4. Zgromadź dowody PRZED opuszczeniem miejsca pracy.
 5. Po reformie stażu: sprawdź czy nowe wliczenie zlecenia/JDG wydłuża staż → wyższe roszczenia.
 

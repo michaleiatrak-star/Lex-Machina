@@ -12,7 +12,7 @@ source_policy: "RZĄD 1 only"
 
 Kodeks postępowania cywilnego — aktualny tekst jednolity
 **Dz.U. 2026 poz. 468**, stan prawny t.j. 25.03.2026.
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (nowelizacje po t.j.; W-1: 2026-11-14; W-1: zakresy i jednostki zgodne z t.j. KPC 2026/468). **Zmiany KPC po t.j. 2026/468 (ELI 2026-12-16; w mocy, o ile nie oznaczono [OD …]):** 2026/473 — art. 63¹–63², 398² § 2 pkt 4, 460 § 1, 461 § 1¹–1², 2³–2⁴, 465 § 1², 476 § 1 pkt 12–13, 477¹ᶜ–477¹ᵈ, 477⁷ᵇ–477⁷ʲ, 755⁶ (w brzmieniu od 2026-07-08; przejściowy art. 15: sprawy z powództwa PIP wszczęte wcześniej — dotychczasowe); 2026/830 — art. 4¹ zd. 2 (w brzmieniu od 2026-07-08; art. 19: w sprawach w toku do czynności po tej dacie); 2026/1003 — dział IVfa, art. 479⁸⁸ᵃ i n. (od 2026-10-28); 2026/1046 — art. 47 § 2 pkt 1 lit. d, 461 § 1¹, 477⁶ᵃ (w brzmieniu od 2026-11-05; art. 5: sprawy w toku — dotychczasowe); 2026/1296 — art. 17 pkt 4⁶ (od 2026-11-06). **Przyszła:** 2026/1608 [OD 2027-01-03: 2026/1608] — art. 477¹⁴ § 2¹ (nowe brzmienie), § 2²–2³ (dod.) — przejściowy art. 2: sprawy, w których odwołanie wniesiono przed 2027-01-03 — § 2¹ w brzmieniu dotychczasowym, § 2²–2³ nie stosuje się. Brzmienie po zmianie: tekst nowelizacji w ELI.
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (nowelizacje po t.j.; 2026-12-16: art. 477² § 2, 755⁵ — 2023/1667, art. 479⁵⁸ § 1 — 2024/1222; W-1: 2026-11-14; W-1: zakresy i jednostki zgodne z t.j. KPC 2026/468). **Zmiany KPC po t.j. 2026/468 (ELI 2026-12-16; w mocy, o ile nie oznaczono [OD …]):** 2026/473 — art. 63¹–63², 398² § 2 pkt 4, 460 § 1, 461 § 1¹–1², 2³–2⁴, 465 § 1², 476 § 1 pkt 12–13, 477¹ᶜ–477¹ᵈ, 477⁷ᵇ–477⁷ʲ, 755⁶ (w brzmieniu od 2026-07-08; przejściowy art. 15: sprawy z powództwa PIP wszczęte wcześniej — dotychczasowe); 2026/830 — art. 4¹ zd. 2 (w brzmieniu od 2026-07-08; art. 19: w sprawach w toku do czynności po tej dacie); 2026/1003 — dział IVfa, art. 479⁸⁸ᵃ i n. (od 2026-10-28); 2026/1046 — art. 47 § 2 pkt 1 lit. d, 461 § 1¹, 477⁶ᵃ (w brzmieniu od 2026-11-05; art. 5: sprawy w toku — dotychczasowe); 2026/1296 — art. 17 pkt 4⁶ (od 2026-11-06). **Przyszła:** 2026/1608 [OD 2027-01-03: 2026/1608] — art. 477¹⁴ § 2¹ (nowe brzmienie), § 2²–2³ (dod.) — przejściowy art. 2: sprawy, w których odwołanie wniesiono przed 2027-01-03 — § 2¹ w brzmieniu dotychczasowym, § 2²–2³ nie stosuje się. Brzmienie po zmianie: tekst nowelizacji w ELI.
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 - https://eli.gov.pl/eli/DU/2026/468/ogl
@@ -81,6 +81,22 @@ Odwołanie od decyzji ZUS ma szczególny tor. Ustal:
 
 Połącz z DR-04; nie stosuj wyłącznie ogólnej apelacyjnej logiki KPC.
 
+**Sprawy z zakresu prawa pracy — dalsze zatrudnienie w toku procesu (w brzmieniu od 2023-09-22, 2023/1667 art. 2):**
+- art. 477² § 2 — uznając wypowiedzenie umowy o pracę za bezskuteczne albo przywracając do pracy, sąd na wniosek
+  pracownika **nakłada** w wyroku na pracodawcę obowiązek dalszego zatrudnienia do prawomocnego zakończenia
+  postępowania (do 2023-09-21: „może nałożyć”);
+- art. 755⁵ — pracownik podlegający szczególnej ochronie przed rozwiązaniem stosunku pracy, dochodzący uznania
+  wypowiedzenia za bezskuteczne lub przywrócenia do pracy: na wniosek, na każdym etapie postępowania, sąd udziela
+  zabezpieczenia przez nakazanie dalszego zatrudnienia do prawomocnego zakończenia postępowania; wystarczy
+  uprawdopodobnienie roszczenia, odmowa tylko gdy roszczenie oczywiście bezzasadne (§ 1); wykonanie w drodze
+  egzekucji, art. 756² stosuje się (§ 2); uchylenie prawomocnego postanowienia na żądanie obowiązanego wyłącznie
+  po wykazaniu przesłanek z art. 52 § 1 KP zaistniałych po udzieleniu zabezpieczenia, zmiana niedopuszczalna (§ 3);
+  zażalenie do sądu II instancji (§ 4);
+- przejściowy art. 6 ustawy 2023/1667: w sprawach wszczętych i niezakończonych przed 2023-09-22 prawomocne
+  oddalenie wcześniejszego wniosku o zabezpieczenie nie wyklucza wniosku z art. 755⁵ § 1 (ust. 1); obowiązany
+  może wystąpić z wnioskiem „o którym mowa w art. 755⁵ § 1” (tak w ustawie) także co do zabezpieczenia udzielonego
+  według przepisów dotychczasowych (ust. 2).
+
 **Sprawy z zakresu prawa pracy — zmiany 2026 (w mocy):**
 - ustalenie istnienia lub treści stosunku pracy: posiedzenie niejawne i wyrok wstępny (art. 477¹ᶜ),
   termin posiedzenia ≤ miesiąc od pozwu (art. 477¹ᵈ); powództwo i udział okręgowego inspektora pracy
@@ -98,6 +114,14 @@ Brzmienie każdej jednostki — tekst nowelizacji w ELI (t.j. 2026/468 go nie za
 
 SOKiK (SO w Warszawie) — odwołania od decyzji i zażalenia na postanowienia Komisji Rozwoju i Bezpieczeństwa
 Sztucznej Inteligencji (art. 479⁸⁸ᵃ i n.); brzmienie z ustawy 2026/1003 w ELI.
+
+## 7b. Regulacja komunikacji elektronicznej i poczty — dział IVd (art. 479⁵⁷ i n.)
+
+SOKiK (SO w Warszawie) — odwołania od decyzji i zażalenia na postanowienia Prezesa UKE (art. 479⁵⁷). Odwołanie
+od decyzji wnosi się za pośrednictwem Prezesa UKE w terminie **miesiąca** od doręczenia decyzji (art. 479⁵⁸ § 1;
+w brzmieniu od 2024-11-10, 2024/1222 art. 2 pkt 3; wcześniej termin dwutygodniowy); spóźnione lub niedopuszczalne
+odwołanie oraz nieuzupełnione braki — odrzucenie (§ 2). Przejściowy art. 98 ustawy 2024/1222: postępowania
+sądowe wszczęte odwołaniem od decyzji Prezesa UKE i niezakończone przed 2024-11-10 — przepisy dotychczasowe.
 
 ## 8. Ograniczenia egzekucji — art. 829 i 833
 

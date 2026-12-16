@@ -12,31 +12,11 @@
 *Ładuj gdy: użytkownik ma tytuł egzekucyjny (wyrok, nakaz, ugoda, akt notarialny)
 i chce uzyskać klauzulę wykonalności, aby przekazać sprawę komornikowi.*
 
-## PODSTAWA PRAWNA
+## PODSTAWA PRAWNA — `view JUR:pisma-proste-spc-spd-spe-podstawy` (sekcja „SEKCJA SPC — Wniosek o Nadanie Klauzuli Wykonalności”)
 
-- **art. 781 KPC** — wniosek o nadanie klauzuli wykonalności
-- **art. 782 KPC** — właściwość sądu do nadania klauzuli
-- **art. 788 §1 KPC** — klauzula na rzecz lub przeciwko następcy prawnemu
-  (⚠️ POPRAWIONE 2026-08-08, FAZA 3E/ZASADA 14: poprzednia wersja
-  BŁĘDNIE wskazywała "art. 786 KPC" — TEN przepis dotyczy ZUPEŁNIE
-  INNEJ kwestii — dostarczenia dowodu zdarzenia WARUNKUJĄCEGO nadanie
-  klauzuli [np. wypłata wynagrodzenia po przywróceniu do pracy], NIE
-  następstwa prawnego — potwierdzone w 6+ zgodnych źródłach, w tym
-  Palestra 5-6/2014 z bezpośrednim cytatem przepisu i uchwałą SN III
-  CZP 5/09: sąd bada WYŁĄCZNIE formalną treść dokumentów wykazujących
-  przejście uprawnień, BEZ merytorycznej kontroli materialnoprawnej
-  zasadności tego przejścia)
-- **art. 71 KSCU** — opłata stała **50 zł** m.in. od wniosku o nadanie klauzuli wykonalności:
-  pkt 1 — tytułowi egzekucyjnemu INNEMU niż orzeczenie sądu, ugoda sądowa, nakaz zapłaty
-  albo ugoda przed mediatorem zatwierdzona przez sąd (np. akt notarialny);
-  pkt 2 — przeciwko małżonkowi dłużnika; pkt 3 — przeciwko / na rzecz następcy prawnego;
-  pkt 4 — przeciwko wspólnikowi odpowiadającemu całym majątkiem.
-  Klauzula do orzeczenia sądu, ugody sądowej, nakazu zapłaty — art. 71 jej NIE obejmuje;
-  opłatę (jeśli należna) ustal w KSCU w ELI przed wpisaniem kwoty.
-  (ELI t.j. Dz.U. 2025 poz. 1228, 2026-12-03; wcześniej „pkt 1 — 6 zł (tytuł z sądu)”,
-  „pkt 2 — akt notarialny” — zgł. #168)
+Przepisy, terminy i organy dla tego pisma — w module klucza (pakiet jurysdykcji). Wczytaj go przed redakcją;
+brzmienie cytuj z ELI, nie z modułu.
 
-> ⚠ Weryfikuj przepisy na ELI (RZĄD 1).
 
 ## DANE WYMAGANE
 
@@ -110,14 +90,11 @@ Załączniki:
 i chce wszcząć egzekucję u komornika. Brak opłaty sądowej — opłaty egzekucyjne
 pobiera komornik zgodnie z ustawą o kosztach komorniczych.*
 
-## PODSTAWA PRAWNA
+## PODSTAWA PRAWNA — `view JUR:pisma-proste-spc-spd-spe-podstawy` (sekcja „SEKCJA SPD — Wniosek o Wszczęcie Postępowania Egzekucyjnego”)
 
-- **art. 797 KPC** — wniosek o wszczęcie egzekucji
-- **art. 799 KPC** — wskazanie sposobu egzekucji
-- **art. 8 ust. 1 ustawy o kosztach komorniczych** — zaliczka na koszty egzekucji
-  (10% egzekwowanego świadczenia, nie mniej niż 200 zł i nie więcej niż 2 000 zł)
+Przepisy, terminy i organy dla tego pisma — w module klucza (pakiet jurysdykcji). Wczytaj go przed redakcją;
+brzmienie cytuj z ELI, nie z modułu.
 
-> ⚠ Weryfikuj przepisy i stawki komornicze na ELI (RZĄD 1).
 
 ## DANE WYMAGANE
 
@@ -209,14 +186,11 @@ Załączniki:
 Brak opłaty sądowej. Dokument nie jest pismem procesowym — jest prywatnym
 wezwaniem dłużnika.*
 
-## PODSTAWA PRAWNA
+## PODSTAWA PRAWNA — `view JUR:pisma-proste-spc-spd-spe-podstawy` (sekcja „SEKCJA SPE — Wezwanie Przedsądowe do Zapłaty”)
 
-- **art. 455 KC** — wymagalność świadczenia po wezwaniu
-- **art. 481 §1 KC** — odsetki za opóźnienie od chwili wymagalności
-- **art. 187 §1 pkt 3 KPC** — obowiązek informacji o próbie ugodowej
-  (od 03.05.2012; weryfikuj aktualną wersję)
+Przepisy, terminy i organy dla tego pisma — w module klucza (pakiet jurysdykcji). Wczytaj go przed redakcją;
+brzmienie cytuj z ELI, nie z modułu.
 
-> ⚠ Weryfikuj przepisy na ELI (RZĄD 1).
 
 ## DANE WYMAGANE
 

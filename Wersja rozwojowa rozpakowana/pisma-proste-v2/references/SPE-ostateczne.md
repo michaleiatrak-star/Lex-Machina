@@ -13,23 +13,11 @@ z zapowiedzią natychmiastowego skierowania do sądu i egzekucji komorniczej.*
 
 ---
 
-## PODSTAWA PRAWNA
+## PODSTAWA PRAWNA — `view JUR:pisma-proste-spe-ostateczne-podstawy`
 
-- **art. 455 KC** — wymagalność świadczenia po wezwaniu
-- **art. 481 §1 KC** — odsetki ustawowe za opóźnienie
-- **art. 10 ust. 1 ustawy z 8.03.2013 r. o przeciwdziałaniu nadmiernym opóźnieniom
-  w transakcjach handlowych** (Dz.U. 2023 poz. 1790 t.j.) — ryczałt windykacyjny:
-  - 40 EUR — gdy należność ≤ 5 000 zł
-  - 70 EUR — gdy należność > 5 000 zł i < 50 000 zł
-  - 100 EUR — gdy należność ≥ 50 000 zł
-  (art. 10 ust. 1 pkt 1–3, ELI t.j. Dz.U. 2023 poz. 1790, 2026-12-03; równowartość wg
-  średniego kursu NBP z ostatniego dnia roboczego miesiąca poprzedzającego wymagalność — ust. 1a)
-- **art. 14–15 ustawy o udostępnianiu informacji gospodarczych** (BIG/KRD) —
-  wpis do biura informacji gospodarczej
-- **art. 187 §1 pkt 3 KPC** — wymóg informacji o próbie polubownego zakończenia sporu
+Przepisy, terminy i organy dla tego pisma — w module klucza (pakiet jurysdykcji). Wczytaj go przed redakcją;
+brzmienie cytuj z ELI, nie z modułu.
 
-> ⚠ Ryczałt windykacyjny dotyczy wyłącznie transakcji B2B (obaj przedsiębiorcy).
-> ⚠ Weryfikuj przepisy i kurs EUR na ELI (RZĄD 1) i nbp.pl.
 
 ---
 

@@ -1,0 +1,14 @@
+# Sekcje PODSTAWA PRAWNA wydzielone ze schematów pisma-proste-v2 (2026-12-16) do kluczy JUR:pisma-proste-*-podstawy.
+# klucz	przepis (regex)	termin (regex, dowolna z form)	opis
+JUR:pisma-proste-spo-podstawy	art\.\s*7a	14\ dni	SPO-reklamacja
+JUR:pisma-proste-spo-podstawy	art\.\s*43c	2\ lata	SPO-reklamacja
+JUR:pisma-proste-spo-podstawy	art\.\s*43e	14\ dni	SPO-reklamacja
+JUR:pisma-proste-spo-podstawy	art\.\s*568	2\ lata	SPO-reklamacja
+JUR:pisma-proste-spo-podstawy	art\.\s*577	2\ lata	SPO-reklamacja
+JUR:pisma-proste-spk-podstawy	art\.\s*36	dwa\ miesiące	SPK-skarga-do-UODO
+JUR:pisma-proste-spk-podstawy	art\.\s*78	trzech\ miesięcy	SPK-skarga-do-UODO
+JUR:pisma-proste-spk-podstawy	art\.\s*35	3\ miesięcy	SPK-skarga-do-UODO
+JUR:pisma-proste-spm-skd-podstawy	art\.\s*45\s*ust\.\s*5	1\ rok	SPM-skd-oswiadczenie
+JUR:pisma-proste-spr-podstawy	art\.\s*27	14\ dni	SPR-odstapienie
+JUR:pisma-proste-spr-podstawy	art\.\s*32	14\ dni	SPR-odstapienie
+JUR:pisma-proste-spr-podstawy	art\.\s*34	14\ dni	SPR-odstapienie

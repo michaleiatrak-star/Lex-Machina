@@ -13,18 +13,11 @@ skorzystaniu z sankcji kredytu darmowego (art. 45 u.k.k.), lub pyta o
 
 ---
 
-## PODSTAWA PRAWNA
+## PODSTAWA PRAWNA — `view JUR:pisma-proste-spm-skd-podstawy`
 
-- **art. 45 ust. 1 u.k.k.** — sankcja: zwrot kredytu bez odsetek i innych
-  kosztów, przy naruszeniu art. 29 ust. 1, art. 30 ust. 1 pkt 1–8, 10, 11,
-  14–17, art. 31–33, art. 33a, art. 36a–36c u.k.k.
-- **art. 45 ust. 5 u.k.k.** — termin zawity 1 rok od wykonania umowy
-- **art. 410 §2 KC** — nienależne świadczenie (podstawa żądania zwrotu
-  nadpłaty w piśmie następczym / pozwie, jeśli pismo obejmuje też wezwanie
-  do zapłaty)
+Przepisy, terminy i organy dla tego pisma — w module klucza (pakiet jurysdykcji). Wczytaj go przed redakcją;
+brzmienie cytuj z ELI, nie z modułu.
 
-> ⚠ Weryfikuj aktualny t.j. ustawy o kredycie konsumenckim na ELI (RZĄD 1)
-> przed każdym użyciem — akt nowelizowany często.
 
 ---
 
