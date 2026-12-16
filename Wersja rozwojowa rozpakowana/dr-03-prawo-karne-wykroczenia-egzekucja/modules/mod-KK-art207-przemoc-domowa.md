@@ -58,7 +58,7 @@ nakaz opuszczenia lokalu przez sprawcę, zakaz zbliżania, izolacja ofiary.
 | Zakaz zbliżania (275a KPK) | Karny | Prokurator / sąd | W toku postępowania |
 | Niebieska Karta | Administracyjny | GKRPA / MOPS | Wszczęcie natychmiast |
 | Zakaz zbliżania (wyrok) | Karny (art. 41a KK) | Sąd karny | W wyroku skazującym |
-| Zakaz zbliżania (cywilny) | Cywilny (art. 755 KPC) | Sąd cywilny | Zabezpieczenie tymczasowe |
+| Zakaz zbliżania / kontaktowania / opuszczenie mieszkania (cywilny) | Cywilny — nieproces, art. 560² i n. KPC (sprawy z art. 11a–11ab ustawy o przeciwdziałaniu przemocy domowej; brzmienie od 15.08.2023, Dz.U. 2023 poz. 289); zabezpieczenie, w tym przedłużenie policyjnego nakazu/zakazu — art. 755² KPC | Sąd cywilny (rejonowy) | Orzeczenie lub zabezpieczenie (KOREKTA 2026-12-16: było „Cywilny (art. 755 KPC) … Zabezpieczenie tymczasowe”; t.j. KPC 2026/468) |
 
 ---
 

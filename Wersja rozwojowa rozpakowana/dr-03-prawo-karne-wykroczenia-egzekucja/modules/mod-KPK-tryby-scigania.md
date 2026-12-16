@@ -44,10 +44,10 @@
 | Ciężki uszczerbek na zdrowiu | art. 156 | Z urzędu | Zawsze |
 | Średni uszczerbek na zdrowiu (>7 dni) — umyślny | art. 157 §1 | Z urzędu | Zawsze z urzędu — §4 KK dotyczy wyłącznie §2 i §3 (≤7 dni). Brak przepisu wnioskowego dla §1. Źródło: Dz.U. 2026 poz. 1342 t.j. |
 | Znęcanie się | art. 207 | Z urzędu | Zawsze — ofiara nie może cofnąć |
-| Zmuszanie | art. 191 | Z urzędu | Nie mylić z art. 190! |
+| Zmuszanie — wymuszenie zwrotu wierzytelności | art. 191 §2 | Z urzędu | §1 i §1a — NA WNIOSEK (art. 191 §3) → sekcja B1 (KOREKTA 2026-12-16: było „art. 191 — Z urzędu”; t.j. 2026/1342) |
 | Handel ludźmi | art. 189a | Z urzędu | Zawsze |
 | Rozbój | art. 280 | Z urzędu | Zawsze |
-| Zgwałcenie i inne przestępstwa seksualne | art. 197–199 | Z urzędu | Od nowelizacji 2023 |
+| Zgwałcenie i inne przestępstwa seksualne | art. 197–199 | Z urzędu | Art. 205 KK (dawny tryb wnioskowy) uchylony — t.j. 2026/1342 (KOREKTA 2026-12-16: było „Od nowelizacji 2023”; data uchylenia nie wynika z t.j. — nie powołuj jej bez odczytu w ELI) |
 | Stalking — typ kwalifikowany (targnięcie się na życie) | art. 190a §3 | Z urzędu | Kara 2–15 lat. §4 wskazuje tryb wnioskowy wyłącznie dla §1 i §2 — §3 z urzędu. Źródło: Dz.U. 2026 poz. 1342 t.j. |
 | Zniszczenie mienia — mienie znacznej wartości | art. 288 w zw. z art. 294 §1 | Z urzędu | Typ kwalifikowany (>200 000 zł) |
 
@@ -61,6 +61,7 @@
 | Stalking / uporczywe nękanie | art. 190a §1, §2 | §4: „Ściganie przestępstwa określonego w § 1 lub 2 następuje na wniosek pokrzywdzonego" | §3 (targnięcie się na życie) → typ kwalifikowany, kara 2–15 lat, **ścigany z urzędu** (§4 wyklucza §3 z trybu wnioskowego). Źródło: Dz.U. 2026 poz. 1342 t.j. |
 | Zakłócanie miru domowego | art. 193 | §2: „Ściganie następuje na wniosek pokrzywdzonego" (Dz.U. 2026 poz. 1342) | Bezwzględnie wnioskowe. Uwaga: oficjalna nazwa art. 193 to „Zakłócanie miru domowego" (nie „naruszenie"). |
 | Utrwalanie nagiego wizerunku bez zgody | art. 191a | §2: ściganie na wniosek | Bezwzględnie wnioskowe |
+| Zmuszanie (przemoc/groźba bezprawna; §1a — przemoc innego rodzaju stosowana uporczywie lub utrudniająca korzystanie z lokalu mieszkalnego) | art. 191 §1, §1a | §3: „Ściganie przestępstwa określonego w § 1 lub 1a następuje na wniosek pokrzywdzonego" (t.j. 2026/1342) | §2 (wymuszenie zwrotu wierzytelności) — z urzędu (dodano 2026-12-16) |
 | Zniszczenie mienia — typ podstawowy i uprzywilejowany | art. 288 §1 i §2 | §4: ściganie na wniosek | Bezwzględnie wnioskowe; typ kwalifikowany (art. 294) → z urzędu |
 | Nieumyślny uszczerbek na zdrowiu — ≤7 dni | art. 157 §3 | §5: „Jeżeli pokrzywdzonym jest osoba najbliższa, ściganie przestępstwa określonego w §3 następuje na jej wniosek" | Dotyczy wyłącznie §3 (nieumyślny) + pokrzywdzony = osoba najbliższa. §4: ściganie §2 i §3 (≤7 dni) z oskarżenia prywatnego — wyjątek: wspólne zamieszkanie z osobą najbliższą → z urzędu. Źródło: Dz.U. 2026 poz. 1342 t.j. |
 | Nieumyślne narażenie na niebezpieczeństwo | art. 160 §5 | na wniosek | Bezwzględnie wnioskowe |

@@ -517,6 +517,20 @@ oddzielny temat).
   potwierdzona źródłowo, ale bez pełnego rozbicia pozostałych
   artykułów), art. 13 (rozstrzyganie wątpliwości co do wykonania
   orzeczenia — zażalenie przysługuje).
+
+⭐⭐ ART. 11a–11c — WYKONANIE Z ZABEZPIECZONEGO MIENIA (dodane ustawą
+  Dz.U. 2023 poz. 1860, art. 10 pkt 2; w t.j. 2026/1307; dopisano
+  2026-12-16): zabezpieczone ŚRODKI PIENIĘŻNE skazanego → sąd ZARZĄDZA
+  ściągnięcie z nich grzywny, świadczenia pieniężnego, środków
+  kompensacyjnych, przepadku/zwrotu korzyści (kwota pieniężna) i kosztów
+  (art. 11a); zabezpieczone INNE mienie → wezwanie do zapłaty w terminie
+  pod rygorem wykonania z tego mienia (art. 11b); także gdy należności nie
+  były tytułem zabezpieczenia (art. 11c §1) — wtedy sąd może odstąpić
+  (co do grzywny, świadczenia pieniężnego, nawiązki na rzecz podmiotu
+  innego niż pokrzywdzony/osoba najbliższa, kosztów) tylko w szczególnie
+  uzasadnionych wypadkach, gdy uiszczono co najmniej połowę (art. 11c §2).
+  Przepis przejściowy: art. 36 ustawy 2023/1860 (egzekucje w toku —
+  przepisy dotychczasowe do ich zakończenia).
 ```
 
 **ODDZIAŁ 2 — POSTĘPOWANIE PRZED SĄDEM (art. 18-24)**

@@ -41,8 +41,10 @@ nieadekwatne do bieżącej sytuacji geopolitycznej.
 
 ## 2. ART. 130 — SZPIEGOSTWO (radykalnie zaostrzone reformą z 17.08.2023)
 
-**Kontekst reformy:** ustawa z 13.01.2023 r., w życie od **17.08.2023 r.**
-— bezpośrednia reakcja ustawodawcy na wzrost zagrożenia szpiegowskiego
+**Kontekst reformy:** ustawa z 17.08.2023 r. (Dz.U. 2023 poz. 1834) —
+art. 130 i 131 w brzmieniu od **1.10.2023 r.** (art. 12 tej ustawy; reszta
+ustawy, w tym art. 112a KK, od 23.09.2023) (KOREKTA 2026-12-16: było
+„ustawa z 13.01.2023 r., w życie od 17.08.2023 r.”; ELI DU/2023/1834) — bezpośrednia reakcja ustawodawcy na wzrost zagrożenia szpiegowskiego
 związany z wojną Rosji przeciwko Ukrainie. Sankcje wzrosły DRASTYCZNIE
 względem stanu sprzed nowelizacji.
 
@@ -58,7 +60,7 @@ względem stanu sprzed nowelizacji.
 | 6 | Udział w działalności obcego wywiadu NIESKIEROWANEJ przeciwko RP, prowadzonej na jej terytorium BEZ ZGODY właściwego organu (⚠️ ZGODA właściwego organu działa jako KONTRATYP — ta sama działalność ZA ZGODĄ nie jest karalna) | **6 miesięcy - 8 lat** |
 | **7** | ⭐ **Kto, biorąc udział w działalności obcego wywiadu albo działając na jego rzecz, dokonuje DYWERSJI, SABOTAŻU lub dopuszcza się przestępstwa o charakterze TERRORYSTYCZNYM** — **BEZPOŚREDNI POMOST między szpiegostwem a sabotażem infrastruktury krytycznej** (patrz `mod-KK-art163-172-bezpieczenstwo-powszechne.md`) | nie krócej niż **10 lat ALBO dożywocie** |
 | 8 | Przygotowanie do przestępstwa z §7 | **6 miesięcy - 8 lat** |
-| 9 | "Szpiegostwo NIEUMYŚLNE" — kto wiadomość, której ujawnienie/wykorzystanie może wyrządzić szkodę RP, przekazuje podmiotowi, co do którego NA PODSTAWIE TOWARZYSZĄCYCH OKOLICZNOŚCI powinien i może przypuszczać, że bierze udział w działalności wywiadowczej (⚠️ przepis KONTROWERSYJNY w doktrynie — patrz niżej) | ⚠️ dokładny wymiar niepotwierdzony w pełni w tej sesji (fragment źródłowy urwany na "od trzech...") |
+| 9 | DEZINFORMACJA na rzecz obcego wywiadu — kto, biorąc udział w działalności obcego wywiadu albo działając na jego rzecz, rozpowszechnia nieprawdziwe lub wprowadzające w błąd informacje w celu wywołania poważnych zakłóceń w ustroju lub gospodarce RP, państwa sojuszniczego lub organizacji międzynarodowej, której członkiem jest RP, albo skłonienia ich organu do podjęcia/zaniechania czynności (KOREKTA 2026-12-16: było „Szpiegostwo NIEUMYŚLNE … powinien i może przypuszczać”; takiego typu nie ma w art. 130 — t.j. 2026/1342, brzmienie z 2023/1834) | nie krócej niż **8 lat** |
 
 **§7 — kluczowe dla kontekstu obecnej sytuacji bezpieczeństwa:** ten
 paragraf penalizuje DYWERSJĘ i SABOTAŻ dokonywane W RAMACH działalności
@@ -70,9 +72,12 @@ systemy sterowania, jeśli istnieje powiązanie z obcym wywiadem — możliwy
 ZBIEG kwalifikacji (art. 130 §7 + art. 165 §1 pkt 3/4), z art. 130 §7
 jako surowszym (min. 10 lat/dożywocie) ze względu na element wywiadowczy.
 
-**§9 — kontrowersja doktrynalna (odnotowana uczciwie):** krytycy (cyt. za
+**Kontrowersja doktrynalna dot. projektowanego „szpiegostwa nieumyślnego”
+(odnotowana uczciwie):** ⚠️ typ ten NIE występuje w art. 130 w t.j.
+2026/1342 (§9 dotyczy dezinformacji na rzecz obcego wywiadu — tabela wyżej;
+KOREKTA 2026-12-16: było „§9 — kontrowersja doktrynalna”); krytycy (cyt. za
 publikacją Uniwersytetu Wrocławskiego, seria "Nowa Kodyfikacja Prawa
-Karnego" 2023) wskazują, że przepis o "szpiegostwie nieumyślnym" używa
+Karnego" 2023) wskazywali, że przepis o "szpiegostwie nieumyślnym" używa
 "nieodpowiednich narzędzi", które MOGĄ POSŁUŻYĆ jako środek wywierania
 presji na działaczy organizacji pozarządowych (NGO) — z uwagi na
 nieostre kryterium "powinien i może przypuszczać" na podstawie

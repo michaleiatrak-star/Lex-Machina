@@ -136,20 +136,29 @@ BEZ ważnej zgody osoby pokrzywdzonej?
     → ART. 200a KK — elektroniczna korupcja seksualna małoletniego
       (nawiązanie kontaktu online w celu seksualnego wykorzystania)
     → ART. 200b KK — propagowanie pedofilii
-    → ART. 202 KK — pornografia (§3: prezentowanie małoletniemu; §4:
-      produkcja/rozpowszechnianie z udziałem małoletniego; §4a:
-      przechowywanie/posiadanie/dostęp do pornografii dziecięcej)
+    → ART. 200 §3-5 KK — prezentowanie treści pornograficznych małoletniemu
+      poniżej lat 15 (do 3 lat)
+    → ART. 202 KK — pornografia (§3: produkcja w celu rozpowszechniania /
+      rozpowszechnianie z udziałem małoletniego — 2-15 lat; §4: utrwalanie —
+      1-10 lat; §4a: przechowywanie/posiadanie/dostęp — 3 m-ce-5 lat; §4b:
+      wytworzony/przetworzony wizerunek małoletniego — do 3 lat)
+      (KOREKTA 2026-12-16: było „§3: prezentowanie małoletniemu; §4:
+      produkcja/rozpowszechnianie”; t.j. 2026/1342)
 
 TYP KWALIFIKOWANY ZGWAŁCENIA (art. 197 §3-5 KK) — okoliczności zaostrzające:
+  §3 (od 3 do 20 lat):
   §3 pkt 1 — wspólnie z inną osobą
-  §3 pkt 2 — wobec MAŁOLETNIEGO PONIŻEJ LAT 15
+  §3 pkt 2 — (uchylony); zgwałcenie MAŁOLETNIEGO PONIŻEJ LAT 15 → §4
+             (od 5 lat albo dożywocie) (KOREKTA 2026-12-16: było „§3 pkt 2 —
+             wobec MAŁOLETNIEGO PONIŻEJ LAT 15”; t.j. 2026/1342)
   §3 pkt 3 — wobec wstępnego/zstępnego/przysposobionego/rodzeństwa (kazirodcze)
   §3 pkt 4 — z użyciem broni palnej/noża/podobnie niebezpiecznego przedmiotu
              lub środka obezwładniającego, lub w inny sposób zagrażający życiu
   §3 pkt 5 — wobec kobiety ciężarnej
   §3 pkt 6 — z utrwalaniem obrazu/dźwięku
-  §4 — działanie ze szczególnym okrucieństwem LUB następstwo: ciężki
-       uszczerbek na zdrowiu → od 5 lat albo dożywocie
+  §4 — zgwałcenie małoletniego poniżej lat 15, działanie ze szczególnym
+       okrucieństwem LUB następstwo: ciężki uszczerbek na zdrowiu → od 5 lat
+       albo dożywocie
   §5 — następstwem jest śmierć człowieka → od 8 lat albo dożywocie
 
 INNE PRZESTĘPSTWA W ROZDZIALE XXV:

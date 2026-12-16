@@ -31,12 +31,12 @@ przepisem z tego modułu.
 | 120 | Wyrąb drzewa w lesie w celu przywłaszczenia / kradzież drzewa wyrąbanego lub powalonego | ✅ **≤800 zł — ZRÓWNANY z progiem ogólnym** (starsze źródła podają 75 zł/"1/4 minimalnego wynagrodzenia" — to brzmienie SPRZED nowelizacji, obecnie ISAP/lexlege potwierdzają jednolity próg 800 zł, Dz.U. 2026 poz. 1372 t.j.). Obligatoryjna nawiązka w wysokości PODWÓJNEJ wartości drzewa (§3) |
 | 121 | Jazda bez biletu / bez opłaty za przejazd — KWALIFIKOWANA postać: trzecie w ciągu roku wyłudzenie przejazdu mimo dwukrotnie nałożonej kary pieniężnej z taryfy, bez zamiaru zapłaty | — |
 | 122 | Paserstwo (umyślne §1, nieumyślne §2 — łagodniejsze) | ≤800 zł (odpowiednio do progu z art. 119/120) |
-| 123 | ✅ Zabieranie w celu przywłaszczenia cudzych owoców/warzyw/kwiatów Z OGRODU, W NIEZNACZNEJ ILOŚCI — grzywna do 250 zł albo nagana. Ściganie NA WNIOSEK pokrzywdzonego (§2) |
+| 123 | ✅ Bezprawne zabieranie z nienależącego do sprawcy ogrodu owoców/warzyw/kwiatów W NIEZNACZNEJ ILOŚCI — grzywna do 250 zł albo nagana. Ściganie NA ŻĄDANIE pokrzywdzonego (§2) (KOREKTA 2026-12-16: było „NA WNIOSEK”; KW posługuje się „żądaniem” — t.j. 2026/1372) |
 | 124 | Umyślne niszczenie/uszkadzanie cudzej rzeczy | ≤800 zł |
-| 125 | Przywłaszczenie znalezionej rzeczy / nieoddanie jej właściwemu organowi | — |
-| 126 | ✅ Ochrona rzeczy o WARTOŚCI NIEMAJĄTKOWEJ (sentymentalnej/osobistej/emocjonalnej — np. pamiątki rodzinne, fotografie, listy) — wartość RYNKOWA nie ma znaczenia. Ściganie NA WNIOSEK pokrzywdzonego (charakter osobisty naruszonego dobra) |
+| 125 | Niezawiadomienie w ciągu 2 tygodni Policji/innego organu o znalezieniu cudzej rzeczy lub przybłąkaniu się zwierzęcia albo nieposzukiwanie posiadacza — grzywna do 500 zł albo nagana (KOREKTA 2026-12-16: było „Przywłaszczenie znalezionej rzeczy”; przywłaszczenie rzeczy znalezionej ≤800 zł — art. 119; t.j. 2026/1372) | — |
+| 126 | ✅ Ochrona rzeczy o WARTOŚCI NIEMAJĄTKOWEJ (sentymentalnej/osobistej/emocjonalnej — np. pamiątki rodzinne, fotografie, listy) — wartość RYNKOWA nie ma znaczenia. Grzywna albo nagana. Ściganie NA ŻĄDANIE pokrzywdzonego (§2) (KOREKTA 2026-12-16: było „NA WNIOSEK”; KW posługuje się „żądaniem” — t.j. 2026/1372) |
 | 127 | ✅ Samowolne użycie cudzej rzeczy ruchomej BEZ ZGODY uprawnionego (bez zamiaru przywłaszczenia — różni się tym od kradzieży) — grzywna albo nagana. Ściganie NA ŻĄDANIE pokrzywdzonego |
-| 128 | Urządzanie gier hazardowych bez wymaganego zezwolenia/rejestracji | — |
+| 128 | Urządzanie gry hazardowej w celu osiągnięcia korzyści majątkowej albo użyczanie do niej środków/pomieszczenia — areszt, ograniczenie wolności albo grzywna; przepadek pieniędzy i przedmiotów (KOREKTA 2026-12-16: było „bez wymaganego zezwolenia/rejestracji” — brak takiego znamienia; t.j. 2026/1372) | — |
 | 129 | Wyrabianie/posiadanie wytrychów bez uzasadnionej potrzeby | — |
 | 131 | Rozciągnięcie odpowiedzialności za art. 119/122/124 na czyny popełnione ZA GRANICĄ | — |
 
@@ -137,17 +137,20 @@ zapłaty, mimo dwukrotnie wcześniej nałożonej kary pieniężnej z taryfy.
 
 **Art. 123 (zabieranie owoców/warzyw/kwiatów):** ✅ z OGRODU (nie z lasu/
 pola, jak wcześniej niepewnie sugerowano), w NIEZNACZNEJ ILOŚCI —
-grzywna do 250 zł albo nagana. Ściganie NA WNIOSEK pokrzywdzonego —
+grzywna do 250 zł albo nagana. Ściganie NA ŻĄDANIE pokrzywdzonego (KOREKTA 2026-12-16: było „NA WNIOSEK”; KW posługuje się „żądaniem” — t.j. 2026/1372) —
 typowa "sąsiedzka" sprawa wykroczeniowa o niskiej wadze.
 
-**Art. 125 (znaleziona rzecz):** przywłaszczenie rzeczy znalezionej lub
-nieoddanie jej właściwemu organowi/osobie uprawnionej w wymaganym
-terminie — powiązanie z Kodeksem cywilnym (art. 183-189 KC, obowiązki
+**Art. 125 (znaleziona rzecz):** niezawiadomienie w ciągu dwóch tygodni
+Policji lub innego organu państwowego o znalezieniu cudzej rzeczy (albo
+przybłąkaniu się zwierzęcia) ani inne poszukiwanie posiadacza — grzywna
+do 500 zł albo nagana; przywłaszczenie rzeczy znalezionej to art. 119
+(KOREKTA 2026-12-16; t.j. 2026/1372) — powiązanie z Kodeksem cywilnym (art. 183-189 KC, obowiązki
 znalazcy).
 
 **Art. 126 (wartości niemajątkowe):** ✅ chroni rzeczy o wartości
 SENTYMENTALNEJ/OSOBISTEJ/EMOCJONALNEJ (pamiątki rodzinne, fotografie,
-listy) — wartość RYNKOWA nieistotna. Ściganie NA WNIOSEK pokrzywdzonego,
+listy) — wartość RYNKOWA nieistotna. Ściganie NA ŻĄDANIE pokrzywdzonego
+(KOREKTA 2026-12-16: było „NA WNIOSEK”; KW posługuje się „żądaniem” — t.j. 2026/1372),
 co odzwierciedla osobisty charakter chronionego dobra.
 
 **Art. 127 (samowolne użycie cudzej rzeczy):** ✅ różni się od kradzieży
@@ -156,8 +159,10 @@ używa rzeczy bez zgody, ale zamierza ją zwrócić — typowy przykład:
 "pożyczenie" cudzego roweru/samochodu bez pytania, z zamiarem oddania.
 Grzywna albo nagana. Ściganie NA ŻĄDANIE pokrzywdzonego.
 
-**Art. 128 (gry hazardowe):** urządzanie gier hazardowych bez wymaganego
-zezwolenia/rejestracji — powiązanie z ustawą o grach hazardowych (DR-06
+**Art. 128 (gry hazardowe):** urządzanie gry hazardowej w celu osiągnięcia
+korzyści majątkowej albo użyczanie do niej środków lub pomieszczenia
+(KOREKTA 2026-12-16: było „bez wymaganego zezwolenia/rejestracji”; t.j.
+2026/1372) — powiązanie z ustawą o grach hazardowych (DR-06
 lub odrębny akt — zweryfikuj przy konkretnej sprawie).
 
 **Art. 129 (wytrychy):** wyrabianie, przystosowywanie, nabywanie,

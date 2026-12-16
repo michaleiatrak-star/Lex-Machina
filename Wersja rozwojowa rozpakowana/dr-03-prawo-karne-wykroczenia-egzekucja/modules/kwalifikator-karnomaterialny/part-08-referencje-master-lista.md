@@ -159,6 +159,9 @@ AKTY PRAWNE (weryfikuj aktualność przed użyciem):
 | Jazda w stanie nietrzeźwości | art. 178a §1 KK | z urzędu | — | **3 lata PW** (od 01.10.2023; sankcja JEDNORODNA — bez grzywny i ogr. wolności) ✅ [VER 2026-08-25] |
 | Wypadek drogowy (średni/ciężki) | art. 177 §1 KK | z urzędu | — | 3 lata |
 | Wypadek drogowy ze śmiercią | art. 177 §2 KK | z urzędu | 6 m-cy | 8 lat |
+| — w nielegalnym wyścigu / w warunkach art. 178d / w czasie zakazu (od 2026-01-29, 2025/1872) | art. 177 §2a KK | z urzędu | 1 rok | 10 lat |
+| Nielegalny wyścig — organizacja/prowadzenie/udział jako kierujący (od 2026-01-29, 2025/1872; definicja art. 115 §26) | art. 178c §1 KK | z urzędu | 3 m-ce | 5 lat |
+| Rażące przekroczenie prędkości + rażące naruszenie innych zasad, narażenie (od 2026-01-29, 2025/1872) | art. 178d KK | z urzędu | 3 m-ce | 5 lat |
 | Posiadanie narkotyków | art. 62 §1 ustawy PN | z urzędu | — | 3 lata |
 | Posiadanie — znaczna ilość | art. 62 §2 ustawy PN | z urzędu | 1 rok | 10 lat |
 | Udział w zorganizowanej grupie/związku | art. 258 §1 KK | z urzędu | 6 m-cy | 8 lat |
@@ -225,18 +228,19 @@ AKTY PRAWNE (weryfikuj aktualność przed użyciem):
 | — z następstwem śmierci | art. 158 §3 KK | z urzędu | 2 lata | 15 lat |
 | Bójka/pobicie z niebezpiecznym przedmiotem | art. 159 KK | z urzędu | 6 m-cy | 8 lat |
 | Zgwałcenie — typ podstawowy | art. 197 §1 KK | z urzędu | 2 lata | 15 lat |
+| Zgwałcenie — wykorzystanie braku możliwości rozpoznania znaczenia czynu/pokierowania postępowaniem (od 2025-02-13, 2024/1228) | art. 197 §1a KK | z urzędu | 2 lata | 15 lat |
 | Zgwałcenie — inna czynność seksualna | art. 197 §2 KK | z urzędu | 6 m-cy | 8 lat |
-| Zgwałcenie kwalifikowane (małoletni <15, kazirodcze, z bronią i in.) | art. 197 §3 KK | z urzędu | jak §1/2, zaostrzone | — |
-| Zgwałcenie ze szczególnym okrucieństwem/ciężki uszczerbek | art. 197 §4 KK | z urzędu | 5 lat | dożywocie |
+| Zgwałcenie kwalifikowane (wspólnie, kazirodcze, z bronią, wobec ciężarnej, z utrwalaniem) | art. 197 §3 KK | z urzędu | 3 lata | 20 lat |
+| Zgwałcenie małoletniego <15 / ze szczególnym okrucieństwem / ciężki uszczerbek | art. 197 §4 KK | z urzędu | 5 lat | dożywocie |
 | Zgwałcenie ze skutkiem śmiertelnym | art. 197 §5 KK | z urzędu | 8 lat | dożywocie |
-| Wykorzystanie niepoczytalności/bezradności | art. 198 KK | z urzędu | — | zależnie od stanu |
-| Nadużycie stosunku zależności/krytycznego położenia | art. 199 §1 KK | **na wniosek** (⚠️weryfikuj) | — | 3 lata |
-| Seksualne wykorzystanie małoletniego | art. 200 §1 KK | z urzędu | — | zależnie od typu |
-| Pornografia dziecięca — posiadanie | art. 202 §4a KK | z urzędu | — | zależnie od typu |
-| Uszkodzenie mienia — wykroczenie (≤800 zł) | art. 124 §1 KW | na wniosek | — | areszt/ogr. wolności/grzywna |
+| Wykorzystanie bezradności / znacznego ograniczenia zdolności rozpoznania | art. 198 KK | z urzędu | 6 m-cy | 8 lat |
+| Nadużycie stosunku zależności/krytycznego położenia | art. 199 §1 KK | z urzędu | — | 3 lata |
+| Seksualne wykorzystanie małoletniego <15 | art. 200 §1 KK | z urzędu | 2 lata | 15 lat |
+| Pornografia z udziałem małoletniego — przechowywanie/posiadanie/dostęp | art. 202 §4a KK | z urzędu | 3 m-ce | 5 lat (KOREKTA 2026-12-16: wiersze 197 §1a–§4, 198, 199 §1, 200 §1, 202 §4a — było m.in. „§3 małoletni <15 … jak §1/2, zaostrzone”, „199 §1 na wniosek”, „zależnie od stanu/typu”; t.j. 2026/1342 — art. 205 uchylony, w rozdz. XXV brak ścigania na wniosek) |
+| Uszkodzenie mienia — wykroczenie (≤800 zł) | art. 124 §1 KW | na żądanie pokrzywdzonego (art. 124 §3 KW; KOREKTA 2026-12-16: było „na wniosek”; t.j. 2026/1372) | — | areszt/ogr. wolności/grzywna |
 | Zniszczenie/uszkodzenie mienia — typ podstawowy (>800 zł) | art. 288 §1 KK | na wniosek | 3 m-ce | 5 lat |
 | — wypadek mniejszej wagi | art. 288 §2 KK | na wniosek | — | 1 rok |
-| — uszkodzenie kabla podmorskiego | art. 288 §3 KK | z urzędu | — | — |
+| — uszkodzenie kabla podmorskiego | art. 288 §3 KK | z urzędu | 3 m-ce | 5 lat (KOREKTA 2026-12-16: było „— / —”; §3 „karze określonej w § 1”, t.j. 2026/1342) |
 
 *⚠️ = weryfikuj aktualny tryb po nowelizacjach 2023–2024*
 
