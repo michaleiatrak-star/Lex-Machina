@@ -42,3 +42,22 @@ Mapa runtime pokazuje wyłącznie bieżący stan akt → moduł. Historia weryfi
 - Umowy międzynarodowe: osobno sprawdź obowiązywanie wobec Polski, zastrzeżenia, protokoły i ewentualne zawieszenie stosowania.
 - BIT/ISDS i mały ruch graniczny są zakresami szczególnie podatnymi na zmianę stanu praktycznego; mapa nie zastępuje bieżącej weryfikacji.
 - `B+/COV` nie oznacza `FULL`.
+
+<!-- migawka:start -->
+## Migawka stanu prawnego
+
+**Zamknięcie stanu:** 2026-12-16 — teksty jednolite i nowelizacje po nich według ELI na ten dzień (`audyt-systemu-v4/scripts/migawka_stanu.py --zamknij`, METODYKA-MODULY-DR W-8). Następne sprawdzenie bada akty ogłoszone po 2026-12-16 (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku co najmniej jednego modułu — do wdrożenia (W-2…W-6), nie stan pozytywny.
+
+| Akt — t.j. albo akt pierwotny (ELI) | Nowelizacje po t.j. / po ogłoszeniu znane w migawce | Otwarte w modułach | Moduły |
+|---|---|---|---|
+| DU/1997/483 | — (+2 ogłoszonych przed 2023 r.) | — | 8 |
+| DU/2019/1461 | DU/2026/912 (od 2026-07-31) | — | 1 |
+| DU/2020/127 | — | — | 5 |
+| DU/2023/503 | — | — | 3 |
+| DU/2024/1770 | — | — | 1 |
+| DU/2025/1079 | DU/2025/1794 (od 2026-01-01), DU/2026/203 (od 2026-03-05), DU/2026/1646 (od 2026-12-23) | DU/2026/1646 | 3 |
+| DU/2025/1714 | DU/2026/1296 (od 2026-11-06) | — | 1 |
+| DU/2026/47 | DU/2026/815 (od 2026-07-04) | — | 1 |
+| DU/2026/468 | DU/2026/473 (od 2026-07-08), DU/2026/830 (od 2026-07-08), DU/2026/1003 (od 2026-10-28), DU/2026/1046 (od 2026-11-05), DU/2026/1296 (od 2026-11-06), DU/2026/1608 (od 2027-01-03) | DU/2026/1608 | 5 |
+| DU/2026/862 | — | — | 1 |
+<!-- migawka:koniec -->

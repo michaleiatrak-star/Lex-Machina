@@ -27,3 +27,13 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / narzędzie → mo
 - mapy nie przechowują historii napraw numerów, wyników dawnych projektów katalogowania ani zamkniętych flag;
 - przy KPC, procedurach UE i danych rejestrowych obowiązuje fresh gate do właściwego publikatora przed użyciem konkretnej jednostki, terminu lub wymogu;
 - narzędzia metodyczne nie są źródłami prawa.
+
+<!-- migawka:start -->
+## Migawka stanu prawnego
+
+**Zamknięcie stanu:** 2026-12-16 — teksty jednolite i nowelizacje po nich według ELI na ten dzień (`audyt-systemu-v4/scripts/migawka_stanu.py --zamknij`, METODYKA-MODULY-DR W-8). Następne sprawdzenie bada akty ogłoszone po 2026-12-16 (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku co najmniej jednego modułu — do wdrożenia (W-2…W-6), nie stan pozytywny.
+
+| Akt — t.j. albo akt pierwotny (ELI) | Nowelizacje po t.j. / po ogłoszeniu znane w migawce | Otwarte w modułach | Moduły |
+|---|---|---|---|
+| DU/2026/468 | DU/2026/473 (od 2026-07-08), DU/2026/830 (od 2026-07-08), DU/2026/1003 (od 2026-10-28), DU/2026/1046 (od 2026-11-05), DU/2026/1296 (od 2026-11-06), DU/2026/1608 (od 2027-01-03) | DU/2026/473, DU/2026/830, DU/2026/1003, DU/2026/1046, DU/2026/1296, DU/2026/1608 | 1 |
+<!-- migawka:koniec -->

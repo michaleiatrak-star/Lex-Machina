@@ -144,3 +144,79 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | PrUp — Upadłość — masa, umowy, bezskuteczność i procesy | Dz.U. 2026 poz. 913 t.j.; metryka i kontrola nowelizacji w korpusie | `mod-PrUpad-skutki-masa-bezskutecznosc` | ✅ A / COV-ART (każdy aktywny artykuł omówiony); fresh gate |
 | PrUp — Upadłość — organy, wierzyciele i wspólna procedura | Dz.U. 2026 poz. 913 t.j.; metryka i kontrola nowelizacji w korpusie | `mod-PrUpad-organy-procedura` | ✅ A / COV-ART (każdy aktywny artykuł omówiony); fresh gate |
 | PrUp — Upadłość — zakończenie, oddłużenie przedsiębiorcy, zakaz i przepisy końcowe | Dz.U. 2026 poz. 913 t.j.; metryka i kontrola nowelizacji w korpusie | `mod-PrUpad-zakonczenie-zakaz-karne` | ✅ A / COV-ART (każdy aktywny artykuł omówiony); fresh gate |
+
+<!-- migawka:start -->
+## Migawka stanu prawnego
+
+**Zamknięcie stanu:** 2026-12-16 — teksty jednolite i nowelizacje po nich według ELI na ten dzień (`audyt-systemu-v4/scripts/migawka_stanu.py --zamknij`, METODYKA-MODULY-DR W-8). Następne sprawdzenie bada akty ogłoszone po 2026-12-16 (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku co najmniej jednego modułu — do wdrożenia (W-2…W-6), nie stan pozytywny.
+
+| Akt — t.j. albo akt pierwotny (ELI) | Nowelizacje po t.j. / po ogłoszeniu znane w migawce | Otwarte w modułach | Moduły |
+|---|---|---|---|
+| DU/1964/60 | — (+1 ogłoszonych przed 2023 r.) | — | 1 |
+| DU/1964/94 | — (+9 ogłoszonych przed 2023 r.) | — | 1 |
+| DU/1964/297 | — (+5 ogłoszonych przed 2023 r.) | — | 1 |
+| DU/1990/255 | — (+6 ogłoszonych przed 2023 r.) | — | 1 |
+| DU/1997/770 | — (+33 ogłoszonych przed 2023 r.) | — | 1 |
+| DU/2003/874 | — (+7 ogłoszonych przed 2023 r.) | — | 1 |
+| DU/2016/462 | — | — | 2 |
+| DU/2016/2260 | — (+3 ogłoszonych przed 2023 r.) | — | 1 |
+| DU/2018/650 | — | — | 1 |
+| DU/2018/2017 | DU/2026/1073 (od 2027-05-11), DU/2025/1792 (od 2027-06-17) | — | 2 |
+| DU/2019/1631 | — | — | 1 |
+| DU/2020/2261 | DU/2026/316 (od 2026-03-27), DU/2026/346 (od 2028-09-30) | — | 1 |
+| DU/2022/282 | — | — | 2 |
+| DU/2022/1007 | — | — | 1 |
+| DU/2022/1722 | DU/2024/96 (od 2024-01-26), DU/2024/1222 (od 2024-11-10), DU/2026/1003 (od 2026-10-28), DU/2026/1296 (od 2026-11-06) | — | 1 |
+| DU/2022/2025 | DU/2026/340 (od 2026-03-31), DU/2026/1098 (od 2027-01-01) | — | 1 |
+| DU/2023/166 | DU/2026/316 (od 2026-03-27) | — | 1 |
+| DU/2023/326 | DU/2023/825 (od 2023-05-22) | — | 1 |
+| DU/2023/501 | DU/2026/184 (od 2026-05-19) | — | 1 |
+| DU/2023/503 | — | — | 1 |
+| DU/2023/725 | — | — | 2 |
+| DU/2023/845 | DU/2026/1353 (od 2027-09-27) | — | 1 |
+| DU/2023/1790 | — | — | 1 |
+| DU/2023/1843 | DU/2026/1206 (od 2027-01-11) | — | 1 |
+| DU/2024/18 | DU/2024/96 (od 2024-01-26), DU/2026/1440 (od 2026-12-03), DU/2026/176 (od 2027-02-18), DU/2026/187 (od 2028-05-19), DU/2026/644 (od 2030-01-10) | — | 5 |
+| DU/2024/377 | — | — | 1 |
+| DU/2024/499 | DU/2025/1172 (od 2026-03-01), DU/2026/370 (od 2026-04-03), DU/2026/731 (od 2026-06-18), DU/2026/846 (od 2026-10-01) | — | 1 |
+| DU/2024/1111 | DU/2026/875 (od 2027-01-01), DU/2026/1206 (od 2027-01-11) | — | 1 |
+| DU/2024/1564 | DU/2025/1172 (od 2026-03-01), DU/2026/370 (od 2026-04-03), DU/2026/846 (od 2026-10-01), DU/2026/1290 (od 2026-10-17) | — | 1 |
+| DU/2025/146 | — | — | 1 |
+| DU/2025/592 | DU/2026/644 (od 2026-05-29), DU/2026/1034 (od 2026-08-18), DU/2026/1206 (od 2027-01-11), DU/2026/1074 (od 2027-02-11), DU/2026/176 (od 2027-02-18) | — | 1 |
+| DU/2025/595 | DU/2026/1040 (od 2027-01-01), DU/2026/1206 (od 2027-01-11), DU/2026/176 (od 2027-02-18) | — | 1 |
+| DU/2025/1079 | DU/2025/1794 (od 2026-01-01), DU/2026/203 (od 2026-03-05), DU/2026/1646 (od 2026-12-23) | DU/2026/1646 | 1 |
+| DU/2025/1228 | DU/2026/473 (od 2026-07-08), DU/2026/1003 (od 2026-10-28), DU/2026/346 (od 2028-09-30) | — | 2 |
+| DU/2025/1362 | DU/2026/1206 (od 2027-01-11) | — | 2 |
+| DU/2025/1584 | DU/2025/1792 (od 2027-06-17) | — | 1 |
+| DU/2025/1714 | DU/2026/1296 (od 2026-11-06) | — | 2 |
+| DU/2025/1826 | — | — | 1 |
+| DU/2026/85 | — | — | 1 |
+| DU/2026/113 | — | — | 1 |
+| DU/2026/232 | — | — | 1 |
+| DU/2026/236 | — | — | 13 |
+| DU/2026/393 | — | — | 1 |
+| DU/2026/468 | DU/2026/473 (od 2026-07-08), DU/2026/830 (od 2026-07-08), DU/2026/1003 (od 2026-10-28), DU/2026/1046 (od 2026-11-05), DU/2026/1296 (od 2026-11-06), DU/2026/1608 (od 2027-01-03) | DU/2026/1608 | 24 |
+| DU/2026/490 | DU/2026/421 (od 2026-04-14), DU/2026/638 (od 2026-05-28), DU/2026/760 (od 2026-06-12), DU/2026/882 (od 2026-07-16), DU/2026/901 (od 2026-07-21), DU/2026/1600 (od 2026-12-18), DU/2026/1657 (od 2027-03-01) | DU/2026/1600, DU/2026/1657 | 2 |
+| DU/2026/521 | — | — | 1 |
+| DU/2026/533 | DU/2026/1206 (od 2027-01-11), DU/2026/1605 (od 2028-01-01) | DU/2026/1605 | 16 |
+| DU/2026/558 | — | — | 1 |
+| DU/2026/783 | — | — | 2 |
+| DU/2026/795 | — | — | 22 |
+| DU/2026/830 | — | — | 1 |
+| DU/2026/880 | DU/2026/1077 (od 2026-11-11) | — | 1 |
+| DU/2026/881 | — | — | 1 |
+| DU/2026/889 | — | — | 1 |
+| DU/2026/913 | DU/2026/1206 (od 2027-01-11) | — | 16 |
+| DU/2026/980 | — | — | 1 |
+| DU/2026/985 | — | — | 1 |
+| DU/2026/1066 | — | — | 1 |
+| DU/2026/1208 | — | — | 1 |
+| DU/2026/1244 | DU/2026/1353 (od 2027-09-27) | — | 2 |
+| DU/2026/1245 | — | — | 1 |
+| DU/2026/1313 | — | — | 1 |
+| DU/2026/1342 | DU/2026/1466 (od 2026-11-21) | — | 3 |
+| DU/2026/1372 | — | — | 1 |
+| DU/2026/1407 | — | — | 1 |
+| DU/2026/1484 | DU/2026/1542 (od 2027-01-01) | DU/2026/1542 | 2 |
+| DU/2026/1505 | — | — | 1 |
+<!-- migawka:koniec -->

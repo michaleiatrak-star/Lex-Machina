@@ -1,8 +1,8 @@
 feee619dd117b3067d0f44ab3bf557b18b6671d810fa127afc68a046f984974c  ./KATALOG-TJ.md
-b4d1ac0682fbb5358f9c0db505d432825c52b3bc731338d97dc0701f2419ebe6  ./MAPA-AKTOW.md
+03a2fb1b752a65e5c03189654e6babf3365e3c48e93fed94a3b914a3f8793f0e  ./MAPA-AKTOW.md
 c51e0247bbfb3b9377a8c8018bf6a3917f020a47b1579f1cc36ddf6b0e2782da  ./MAPA-POKRYCIA.md
 7c457e1307ad99afea550a549ede21895435a27f83e9063245575b7342edcca4  ./PORTABILITY-MANIFEST.md
-ff676a175ab6020e8242e3d88da7086194b0f24315678d90774b7b6f933399c8  ./SKILL.md
+2708a421b1cf316ef5e9a310d7ade8dc9da968c1bae5c6497f0c078149143971  ./SKILL.md
 0723118e130945c731bd069a055c853011fcada42c7815680bd87b474239c8c5  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
 8375aa70fabf97511ec15c1f638282b5c45bbc0981ac45eef849e595b256b54b  ./modules/mod-CIT-podatek-dochodowy-prawne.md
@@ -54,7 +54,7 @@ b40ecc25b2f4bfc306a89f2cd96cbd4a16594cb93753bc8f5936683fbff6791e  ./modules/mod-
 fa69231164580098c293ac11abb585ba0e08eafaec6944edf76702128473ce79  ./modules/mod-ustawa-podatek-wyrownawczy-Filar-2.md
 66e1bb38503eddf43780bfa578042e87b336404732084fa5b78601836a650d1e  ./modules/mod-ustawa-rachunkowosci.md
 6ce017603f25f9e5fa1aeddc55dd5fa86459854601c4e2878e69f4bf8010cb77  ./modules/mod-ustawa-ryczalt-przychody.md
-6e80d38bf7a7b18efa1d0bfd200767c98df52c5626ca0523d72a0ea01e0365d5  ./modules/mod-ustawa-rynek-kapitalowy-fundusze.md
+83f047b97e10102ab2f557af16046d5167005fcfd47d929a108dc42bab4679ac  ./modules/mod-ustawa-rynek-kapitalowy-fundusze.md
 224e4f5c4780883a1553bb4188cd1314c101429d941e3ac79f838e1d996fc052  ./modules/mod-ustawa-uslugi-platnicze.md
 9341b2b3bd123a9c8e5110a90b3b64fc4240370678dbf46e6e181d545fa508ae  ./modules/ustawa-akcyzowa-clo/part-01-weglowe-nikotynowe.md
 8ad05debf054e322f2c1c729507f6e57aa82738f4d6ffe107362dddf64bf0905  ./modules/ustawa-akcyzowa-clo/part-02-olej-automaty-oplata.md
@@ -79,5 +79,5 @@ db27530d594b0519c320eb2241f46b41152815eaf772216366aa0468d72fd624  ./modules/vat-
 feaa33d8da95a1c791afea16ce167fffa770d514bc36f51b9caf816278b224a6  ./modules/vat-podatek-od-towarow-i-uslug/part-06-grupa-zlozona.md
 96b0b7e6d97ec2eee1d0e3790763ad44fad0ec2d2a0aafb6404e60617d203450  ./references/BAZA-AKTOW-OKOLOAKCYZOWYCH.md
 917e190c5b7f72f753c2ca739edef6ca06b29e6a8e410d70bf7f7d605703c839  ./references/BAZA-AKTOW-OKOLOPODATKOWYCH.md
-71c3441741a9bcf3303048149b1ee7511fe28d306ebca05ac07b2534d074f2d2  ./references/CHANGELOG.md
+3fba29fb47826f155678a1d926351ac46eb7486379cab90ef652500bb3d54ea1  ./references/CHANGELOG.md
 0f04d7c347f094d44d41df4e026937cf23482a7e4ce7e3393ee611dad0c8e05a  ./references/HISTORIA-ZMIAN-PLIKOW.md

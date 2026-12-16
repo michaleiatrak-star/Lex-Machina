@@ -1,8 +1,8 @@
 a89aeda99b5e98e4a9ee356d3f50fa6253e54a386f4851ac89b2f40d15e7cb97  ./KATALOG-TJ.md
-9ab9359c781cd3841534d7fdf36ff2842212c3c879e8cd87fc6728fee59c744d  ./MAPA-AKTOW.md
+f49c08e1542551b5f88f719e8d88d38e46258051c86745e45ae604c0d069f702  ./MAPA-AKTOW.md
 620d3d416fc9c4969f9c293f61962eaad4e4236d399fd70239afb685527bf082  ./MAPA-POKRYCIA.md
 eac5e4f81d8a3c6282ed293c7dec591f0c0415e02c2739425f139bb644ff1846  ./PORTABILITY-MANIFEST.md
-b3f09203ce00a1e3fce0d9ad2ebc2b0126cf550e2bee8ffc61b1132c6cc2f26e  ./SKILL.md
+99567ad4019866cd06af642569448c034d5296eb88849dcdfc7fd31f7c3cdb83  ./SKILL.md
 56eed0622890a10e5faf863e13f3e2c692f13d83c5e8e0f49319936852b100c5  ./agents/openai.yaml
 9be88f8dd4c5e658961515c71389eafd45142ffa68bcae58e8dcff57d178ed91  ./assets/icon.svg
 afa1de991f54edb4932fa96b0d4118a761103196ad2c7891dd4e9b24229f2fd4  ./modules/mod-KPC-arbitraz-mediacja-ADR.md
@@ -21,6 +21,6 @@ f4b3596eb99c008812579857362a8962ada6866cdc588b739c1730bdc1909c07  ./modules/mod-
 fff087fac504fb6592e443b83f3a30701961dd0f64d1ba76ed1253f2bc1c9595  ./modules/mod-ustawa-rzecznicy-patentowi-zawod.md
 acc40eb690f3f8582a2fb93db811451f9902ab3301e97594b322d9db3a5fdafc  ./modules/mod-ustawa-sedziowie-referendarze-kuratorzy.md
 9c65ce167fc451161ca528519b19191105a0360ec64440e7960e6661112f44d4  ./modules/mod-wlasciwosc-miejscowa-sadow-powszechnych.md
-1f4c4790432923154160f484e07b76b079dd9af13a1780927c334f620632c7b3  ./references/CHANGELOG.md
+a6215cf8e8a5c3c3a53310cc614f10412beeb03c40b585560c3fb0fd2a6dd3c2  ./references/CHANGELOG.md
 6d577f0ec1363735343a495462aadeddd8891741a26ca60e27a18a499fc8e5f0  ./references/HISTORIA-ZMIAN-PLIKOW.md
 2dfc25de5c6de2e9a50c66b14af9f7aa0cdff66af29c507f0c7886ae9dfc3508  ./references/wlasciwosc-sadow-tj-2026-492.tsv

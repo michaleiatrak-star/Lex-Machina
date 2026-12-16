@@ -43,3 +43,36 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 - mapy nie przechowują poprzednich numerów, dawnych nazw ustaw, opisów napraw ani zamkniętych flag;
 - dla prawa UE, cyberbezpieczeństwa, AI, telekomunikacji i KSeF obowiązuje fresh/temporal gate przed użyciem konkretnej jednostki, daty lub obowiązku;
 - status runtime wskazuje routing, nie `FULL` artykuł-po-artykule.
+
+<!-- migawka:start -->
+## Migawka stanu prawnego
+
+**Zamknięcie stanu:** 2026-12-16 — teksty jednolite i nowelizacje po nich według ELI na ten dzień (`audyt-systemu-v4/scripts/migawka_stanu.py --zamknij`, METODYKA-MODULY-DR W-8). Następne sprawdzenie bada akty ogłoszone po 2026-12-16 (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku co najmniej jednego modułu — do wdrożenia (W-2…W-6), nie stan pozytywny.
+
+| Akt — t.j. albo akt pierwotny (ELI) | Nowelizacje po t.j. / po ogłoszeniu znane w migawce | Otwarte w modułach | Moduły |
+|---|---|---|---|
+| DU/2018/1914 | — | — | 3 |
+| DU/2019/1781 | DU/2026/252 (od 2026-04-03), DU/2026/548 (od 2026-07-23), DU/2026/1003 (od 2026-10-28) | — | 12 |
+| DU/2022/1722 | DU/2024/96 (od 2024-01-26), DU/2024/1222 (od 2024-11-10), DU/2026/1003 (od 2026-10-28), DU/2026/1296 (od 2026-11-06) | — | 3 |
+| DU/2023/1170 | DU/2026/1296 (od 2026-11-06) | — | 4 |
+| DU/2023/1440 | — | — | 1 |
+| DU/2023/1524 | — | — | 1 |
+| DU/2024/1221 | DU/2025/637 (od 2025-05-30), DU/2025/820 (od 2025-07-25), DU/2026/252 (od 2026-04-03), DU/2026/815 (od 2026-07-04), DU/2026/1296 (od 2026-11-06) | — | 4 |
+| DU/2024/1222 | DU/2026/252 (od 2026-04-03) | — | 1 |
+| DU/2024/1513 | DU/2026/1296 (od 2026-11-06) | — | 3 |
+| DU/2024/1725 | DU/2026/252 (od 2026-04-03) | — | 2 |
+| DU/2025/24 | DU/2026/1296 (od 2026-11-06), DU/2026/1477 (od 2026-11-10) | — | 6 |
+| DU/2025/644 | DU/2025/1669 (od 2026-06-30), DU/2026/875 (od 2027-01-01), DU/2026/1206 (od 2027-01-11) | — | 1 |
+| DU/2025/1691 | — | — | 2 |
+| DU/2025/1714 | DU/2026/1296 (od 2026-11-06) | — | 1 |
+| DU/2026/3 | DU/2026/507 (od 2026-10-14), DU/2026/1600 (od 2026-12-18) | DU/2026/1600 | 1 |
+| DU/2026/20 | DU/2026/252 (od 2026-04-03), DU/2026/815 (od 2026-07-04), DU/2026/1003 (od 2026-10-28), DU/2026/1206 (od 2027-01-11) | — | 5 |
+| DU/2026/85 | — | — | 2 |
+| DU/2026/143 | DU/2026/846 (od 2026-06-26) | — | 1 |
+| DU/2026/548 | — | — | 1 |
+| DU/2026/558 | — | — | 1 |
+| DU/2026/795 | — | — | 4 |
+| DU/2026/1241 | — | — | 5 |
+| DU/2026/1245 | — | — | 4 |
+| DU/2026/1342 | DU/2026/1466 (od 2026-11-21) | — | 1 |
+<!-- migawka:koniec -->

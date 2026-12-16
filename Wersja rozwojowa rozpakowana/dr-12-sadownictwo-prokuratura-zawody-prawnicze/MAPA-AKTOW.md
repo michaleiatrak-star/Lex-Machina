@@ -57,3 +57,33 @@ Kodeksy etyki są aktami korporacyjnymi właściwych samorządów, a nie aktami 
 |---|---|---|---|
 | Lekarz sądowy — usprawiedliwienie niestawiennictwa z powodu choroby | Dz.U. 2007 poz. 849 (akt pierwotny; zm. 2008/293, 2011/622) ✅ [VER] ELI 2026-12-02 | `mod-ustawa-lekarz-sadowy` | 🟢 FULL; art. 5 po zmianie 2011 — sprawdź |
 | Przepisy wprowadzające ustawę - Prawo o prokuraturze | Dz.U. 2016 poz. 178 (akt pierwotny; przepisy intertemporalne) ✅ [VER] ELI 2026-12-02 | `mod-przepisy-wprowadzajace-DR12` | B; intertemporalne |
+
+<!-- migawka:start -->
+## Migawka stanu prawnego
+
+**Zamknięcie stanu:** 2026-12-16 — teksty jednolite i nowelizacje po nich według ELI na ten dzień (`audyt-systemu-v4/scripts/migawka_stanu.py --zamknij`, METODYKA-MODULY-DR W-8). Następne sprawdzenie bada akty ogłoszone po 2026-12-16 (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku co najmniej jednego modułu — do wdrożenia (W-2…W-6), nie stan pozytywny.
+
+| Akt — t.j. albo akt pierwotny (ELI) | Nowelizacje po t.j. / po ogłoszeniu znane w migawce | Otwarte w modułach | Moduły |
+|---|---|---|---|
+| DU/2007/849 | — (+2 ogłoszonych przed 2023 r.) | — | 1 |
+| DU/2016/178 | — (+2 ogłoszonych przed 2023 r.) | — | 1 |
+| DU/2020/823 | DU/2026/1290 (od 2026-10-17) | — | 1 |
+| DU/2024/334 | DU/2024/1907 (od 2025-01-01), DU/2025/526 (od 2025-05-07), DU/2025/820 (od 2025-07-25), DU/2025/1609 (od 2025-12-09), DU/2025/1172 (od 2026-03-01), DU/2025/1178 (od 2026-03-01), DU/2026/370 (od 2026-04-03), DU/2026/1621 (od 2026-12-19), DU/2026/26 (od 2027-01-01), DU/2026/1123 (od 2028-01-01) | DU/2026/1621 | 8 |
+| DU/2024/377 | — | — | 1 |
+| DU/2024/499 | DU/2025/1172 (od 2026-03-01), DU/2026/370 (od 2026-04-03), DU/2026/731 (od 2026-06-18), DU/2026/846 (od 2026-10-01) | — | 4 |
+| DU/2024/1221 | DU/2025/637 (od 2025-05-30), DU/2025/820 (od 2025-07-25), DU/2026/252 (od 2026-04-03), DU/2026/815 (od 2026-07-04), DU/2026/1296 (od 2026-11-06) | — | 1 |
+| DU/2024/1564 | DU/2025/1172 (od 2026-03-01), DU/2026/370 (od 2026-04-03), DU/2026/846 (od 2026-10-01), DU/2026/1290 (od 2026-10-17) | — | 9 |
+| DU/2025/1228 | DU/2026/473 (od 2026-07-08), DU/2026/1003 (od 2026-10-28), DU/2026/346 (od 2028-09-30) | — | 5 |
+| DU/2025/1714 | DU/2026/1296 (od 2026-11-06) | — | 1 |
+| DU/2026/43 | DU/2026/516 (od 2026-04-30), DU/2026/607 (od 2026-05-21), DU/2026/900 (od 2026-07-21), DU/2026/1348 (od 2026-10-17), DU/2026/1347 (od 2026-12-01) | — | 1 |
+| DU/2026/143 | DU/2026/846 (od 2026-06-26) | — | 7 |
+| DU/2026/200 | DU/2026/794 (od 2026-07-01) | — | 1 |
+| DU/2026/468 | DU/2026/473 (od 2026-07-08), DU/2026/830 (od 2026-07-08), DU/2026/1003 (od 2026-10-28), DU/2026/1046 (od 2026-11-05), DU/2026/1296 (od 2026-11-06), DU/2026/1608 (od 2027-01-03) | DU/2026/473, DU/2026/830, DU/2026/1003, DU/2026/1046, DU/2026/1296, DU/2026/1608 | 12 |
+| DU/2026/490 | DU/2026/421 (od 2026-04-14), DU/2026/638 (od 2026-05-28), DU/2026/760 (od 2026-06-12), DU/2026/882 (od 2026-07-16), DU/2026/901 (od 2026-07-21), DU/2026/1600 (od 2026-12-18), DU/2026/1657 (od 2027-03-01) | DU/2026/1600, DU/2026/1657 | 7 |
+| DU/2026/614 | DU/2026/1099 (od 2026-11-19) | — | 4 |
+| DU/2026/778 | DU/2026/846 (od 2026-10-01) | — | 3 |
+| DU/2026/795 | — | — | 1 |
+| DU/2026/810 | DU/2026/1281 (od 2026-10-31), DU/2026/1123 (od 2028-01-01) | — | 4 |
+| DU/2026/881 | — | — | 5 |
+| DU/2026/935 | DU/2026/1206 (od 2026-09-29), DU/2026/1003 (od 2026-10-28), DU/2026/1098 (od 2027-01-01) | — | 1 |
+<!-- migawka:koniec -->

@@ -134,3 +134,26 @@ Brzmienie każdego powoływanego artykułu KPK czytać u źródła; tekst jednol
 - mapy nie przechowują dawnych błędów, wpisów `NAPRAWIONE/ZAMKNIĘTE/NOWY`, opisów sesji ani projektów niewchodzących jeszcze w życie;
 - znamiona, sankcje, tryb ścigania, terminy, kwoty, środki zapobiegawcze i przepisy intertemporalne zawsze wymagają fresh gate do ELI/ISAP przed użyciem;
 - `COV` oznacza aktualną strukturę/routing, nie `FULL` artykuł-po-artykule.
+
+<!-- migawka:start -->
+## Migawka stanu prawnego
+
+**Zamknięcie stanu:** 2026-12-16 — teksty jednolite i nowelizacje po nich według ELI na ten dzień (`audyt-systemu-v4/scripts/migawka_stanu.py --zamknij`, METODYKA-MODULY-DR W-8). Następne sprawdzenie bada akty ogłoszone po 2026-12-16 (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku co najmniej jednego modułu — do wdrożenia (W-2…W-6), nie stan pozytywny.
+
+| Akt — t.j. albo akt pierwotny (ELI) | Nowelizacje po t.j. / po ogłoszeniu znane w migawce | Otwarte w modułach | Moduły |
+|---|---|---|---|
+| DU/1971/115 | — (+21 ogłoszonych przed 2023 r.) | — | 1 |
+| DU/1997/554 | — (+27 ogłoszonych przed 2023 r.) | — | 1 |
+| DU/1997/556 | — (+7 ogłoszonych przed 2023 r.) | — | 1 |
+| DU/1999/931 | — (+6 ogłoszonych przed 2023 r.) | — | 1 |
+| DU/2001/1149 | — (+2 ogłoszonych przed 2023 r.) | — | 1 |
+| DU/2016/325 | — | — | 1 |
+| DU/2023/1939 | DU/2026/1004 (od 2026-08-27) | — | 1 |
+| DU/2025/633 | DU/2026/347 (od 2026-03-18), DU/2026/421 (od 2026-04-14), DU/2026/901 (od 2026-07-21), DU/2026/846 (od 2026-10-01), DU/2026/1509 (od 2029-07-01) | DU/2026/1509 | 16 |
+| DU/2025/1298 | — | — | 1 |
+| DU/2026/490 | DU/2026/421 (od 2026-04-14), DU/2026/638 (od 2026-05-28), DU/2026/760 (od 2026-06-12), DU/2026/882 (od 2026-07-16), DU/2026/901 (od 2026-07-21), DU/2026/1600 (od 2026-12-18), DU/2026/1657 (od 2027-03-01) | DU/2026/1600, DU/2026/1657 | 41 |
+| DU/2026/1307 | DU/2026/1592 (od 2027-06-03) | DU/2026/1592 | 12 |
+| DU/2026/1336 | — | — | 16 |
+| DU/2026/1342 | DU/2026/1466 (od 2026-11-21) | — | 74 |
+| DU/2026/1372 | — | — | 23 |
+<!-- migawka:koniec -->

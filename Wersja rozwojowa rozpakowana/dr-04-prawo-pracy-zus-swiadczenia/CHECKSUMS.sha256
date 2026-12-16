@@ -1,8 +1,8 @@
 1335641ce9dcc2494f1c9e7ac7fc8ac9aea7081e09ab5d539ea359619970135b  ./KATALOG-TJ.md
-dc70dda49827f4746663302dd1eaa55dc5c0262e52313b160535168b4bd82849  ./MAPA-AKTOW.md
+a9491aab9768e3cf489663611d4d55e23625ccecc2a584ec730f563c69345f31  ./MAPA-AKTOW.md
 84fbdd6dfdb3ad551151d32894512f714a9bac83704cc5785ed005145dedf73a  ./MAPA-POKRYCIA.md
 a986dcd31efdd096cf4b443546167244d8a775903ead547b5efd34c80f594660  ./PORTABILITY-MANIFEST.md
-c06473f88a8f1536a78335c09b9622398eedf50dc3828f1861ad8b670559bee0  ./SKILL.md
+fb8408f36adb2cb4bf8c80f94e9053314d6276dced9a9baf91086ddcb0fa648a  ./SKILL.md
 47051ab8dbef53d8b88099b73b2ef0aa23b5d25890379654938526598bbafd37  ./agents/openai.yaml
 9be88f8dd4c5e658961515c71389eafd45142ffa68bcae58e8dcff57d178ed91  ./assets/icon.svg
 376416c869ebce4e05dc391b962e0c92019e9e615f11c78f3837cc57a24ca0a4  ./modules/mod-BHP-ogolne-oswietlenie-monitory.md
@@ -56,5 +56,5 @@ c762a78330195a928cec0ff80ca854f43ff881cf58141cee4b78ac5ff2e4cb5d  ./modules/mod-
 972e47cdac377274d6acb7c0aa1b395b26abd944f4c12f203488c1763d326f2b  ./modules/mod-ustawa-zwolnienia-grupowe.md
 69b8fc42ce657e0b8640326b404327e5a9597b6d16fff003cbce1a1ba40dabe3  ./modules/mod-wypadek-przy-pracy-choroba-zawodowa.md
 2d1f3d6d9085c7098ebbd70bcbb80b6341e2748d45c08cbbe91fe6e91674b98d  ./modules/mod-zwolnienia-grupowe-current-state-COV.md
-b1467b14e1528f68b05c1281ee3f2f5c34f830462804c70ca283267b7088f4ea  ./references/CHANGELOG.md
+27825f8d92690f8cfe030befb3d7e1c92295f307be3deb6641a602d5ce07ff5f  ./references/CHANGELOG.md
 524575362b60f3d2eeb1b219131da9540142ca27bf15bcd7e46e31618e6ccc06  ./references/HISTORIA-ZMIAN-PLIKOW.md

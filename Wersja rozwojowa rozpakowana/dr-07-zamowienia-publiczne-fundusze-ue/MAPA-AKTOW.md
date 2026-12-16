@@ -39,3 +39,29 @@ Mapa runtime pokazuje wyłącznie bieżący stan aktu → moduł. Historia korek
 | Akt / zakres | Bieżąca podstawa | Moduł / routing | Status runtime |
 |---|---|---|---|
 | Przepisy wprowadzające ustawę - Prawo zamówień publicznych | Dz.U. 2019 poz. 2020 (akt pierwotny; przepisy intertemporalne) ✅ [VER] ELI 2026-12-02 | `mod-przepisy-wprowadzajace-DR07` | B; intertemporalne |
+
+<!-- migawka:start -->
+## Migawka stanu prawnego
+
+**Zamknięcie stanu:** 2026-12-16 — teksty jednolite i nowelizacje po nich według ELI na ten dzień (`audyt-systemu-v4/scripts/migawka_stanu.py --zamknij`, METODYKA-MODULY-DR W-8). Następne sprawdzenie bada akty ogłoszone po 2026-12-16 (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku co najmniej jednego modułu — do wdrożenia (W-2…W-6), nie stan pozytywny.
+
+| Akt — t.j. albo akt pierwotny (ELI) | Nowelizacje po t.j. / po ogłoszeniu znane w migawce | Otwarte w modułach | Moduły |
+|---|---|---|---|
+| DU/2019/2020 | — (+2 ogłoszonych przed 2023 r.) | — | 1 |
+| DU/2022/623 | DU/2026/26 (od 2027-01-01) | — | 3 |
+| DU/2023/1637 | DU/2026/426 (od 2026-04-14) | — | 1 |
+| DU/2024/1192 | DU/2025/1172 (od 2026-03-01), DU/2026/370 (od 2026-04-03) | — | 1 |
+| DU/2025/7 | — | — | 4 |
+| DU/2025/1228 | DU/2026/473 (od 2026-07-08), DU/2026/1003 (od 2026-10-28), DU/2026/346 (od 2028-09-30) | — | 1 |
+| DU/2025/1235 | DU/2026/421 (od 2026-07-12) | — | 3 |
+| DU/2025/1484 | — | — | 5 |
+| DU/2025/1688 | — | — | 2 |
+| DU/2025/1733 | DU/2025/1844 (od 2026-01-01), DU/2026/912 (od 2026-07-31), DU/2026/1605 (od 2026-12-18) | DU/2026/1605 | 1 |
+| DU/2026/468 | DU/2026/473 (od 2026-07-08), DU/2026/830 (od 2026-07-08), DU/2026/1003 (od 2026-10-28), DU/2026/1046 (od 2026-11-05), DU/2026/1296 (od 2026-11-06), DU/2026/1608 (od 2027-01-03) | DU/2026/1608 | 4 |
+| DU/2026/500 | DU/2026/1605 (od 2028-01-01) | DU/2026/1605 | 3 |
+| DU/2026/614 | DU/2026/1099 (od 2026-11-19) | — | 1 |
+| DU/2026/793 | DU/2026/1347 (od 2026-12-01), DU/2026/1542 (od 2027-01-01) | DU/2026/1542 | 17 |
+| DU/2026/795 | — | — | 4 |
+| DU/2026/1252 | — | — | 1 |
+| DU/2026/1447 | DU/2026/1556 (od 2026-12-10), DU/2026/1590 (od 2027-01-01) | DU/2026/1556, DU/2026/1590 | 1 |
+<!-- migawka:koniec -->

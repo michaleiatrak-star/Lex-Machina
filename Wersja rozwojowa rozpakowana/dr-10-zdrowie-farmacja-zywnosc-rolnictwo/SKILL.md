@@ -1,6 +1,6 @@
 ---
 name: dr-10-zdrowie-farmacja-zywnosc-rolnictwo
-version: "3.69"
+version: "3.71"
 description: "Zdrowie, farmacja, żywność i rolnictwo: działalność lecznicza, prawa pacjenta, produkty lecznicze, żywność, weterynaria i regulacje sektora rolnego."
 dependencies:
   requires:
@@ -171,7 +171,7 @@ ZAWODY MEDYCZNE:
   [✓] OK    mod-ustawa-zawod-lekarza
               (ustawa o zawodach lekarza i lekarza dentysty — Dz.U. 2026 poz. 37 t.j.)
   [✓] OK    mod-ustawa-pielegniarka-polozna
-              (ustawa o zawodach pielęgniarki i położnej — Dz.U. 2026 poz. 15 t.j.)
+              (ustawa o zawodach pielęgniarki i położnej — Dz.U. 2026 poz. 1628 t.j.)
   [✓] OK    mod-ustawa-zdrowie-psychiczne
               (ustawa o ochronie zdrowia psychicznego — przymus, psychiatria sądowa)
   [✓] OK    mod-ustawa-diagnostyka-laboratoryjna

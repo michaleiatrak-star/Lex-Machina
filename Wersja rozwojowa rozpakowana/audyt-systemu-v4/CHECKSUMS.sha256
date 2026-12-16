@@ -1,6 +1,6 @@
 f1306e7d29cbbac14d14f7a3c096c646d340ab41c8bae37f1250c6c3916e5978  ./PORTABILITY-MANIFEST.md
 2cf33abe59a4fc8cfb7ca289790b86a818eaf6c885379d4ef2fa5c63d749ac3b  ./README.md
-d70d5ff215347508f76b80270853b491d3f181d62faf496cf806e19c31db1685  ./SKILL.md
+7414cf9283a0df900fb4081886c6fd671a75134f7575a312a9de99bba8d061a4  ./SKILL.md
 6ab72bd687f07b8de1615a237b2c3813b4375c88775ae09e9c16136a424cb68b  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
 4e1fb6c25693e16536b9397c060ecfb476328c75513dd15b7b77732009c02e52  ./modules/MOD-DESCRIPTION.md
@@ -10,7 +10,7 @@ f06c3969a5625a2560967736e6ff8646e822d6af40573c4a77910816f281cf7d  ./modules/MOD-
 1e9a008f510d7c111cf383cc8d189de424c03d1b319d7261dbf05001aeabd803  ./modules/MOD-WSTAWKI.md
 2551c6572cef8d5d825456d0bd3b2af7a9b500101dfb00f6d29f1834f84f93df  ./references/ALIASY-NAZW-AKTOW.md
 8a69f6dd59b87d0c7f03073108b7d14db9cf6d98eb6367ff8488534f0a614fba  ./references/AUDIT-JOURNAL.md
-9cfd0a44b0c7b7b3cb427a66294247a317cbaf0c381841f38b62dc75cc8e85f9  ./references/CHANGELOG.md
+a98931c300b1765aea9f836ca4ef75bcddfe3e618724040c5f5848e526deaeeb  ./references/CHANGELOG.md
 2c8734225cfd75c6c1c021f014a63f64806b58e35d5dce11d878b9b0c3f97f8e  ./references/CHECKLIST-DEDUP.md
 07e3147e3888c7e81ff3f7ca82de4434653787ce1ff03f5be03f05736c86fcf0  ./references/COWORK-HARMONOGRAM-NATYWNY.md
 1f88191f1bdb4d3170f23c48f9874b499f750e94ad13d6cd14c2f234a7ead034  ./references/F-108-lista-MS-egzamin-2026.md
@@ -20,7 +20,7 @@ baa43c96154b351da65b3af2c3971ba95f1b2c4199d317c77bb9c36a825c659e  ./references/F
 2efd55dbc611204a517f0bec3a2e90087f6ffb7c1ab7da72926d75e572a71f92  ./references/FORMAT-RAPORTU-ROZNIC.md
 81bd5703506a077e4297d684c41d5f83d89310d4437b5ca057a51183d24e507d  ./references/HARMONOGRAM-CRON.md
 3e942ed743bd772dc42b93bff517a69ca72b1121f9a70575853b1384c9382307  ./references/HISTORIA-ZMIAN-PLIKOW.md
-7aad761ad35b13ec38804c1469b90effb2b8b45d93f7dfeda974f7e9ad3f76f7  ./references/METODYKA-MODULY-DR.md
+b6f2d15956a19847f26adeaf64c133871047a645992541d2ba60447127378ae1  ./references/METODYKA-MODULY-DR.md
 51eb171184ccb5b1a915258215d13c45835ce7d5f1007f98cec53a32e83b4ba3  ./references/PAMIEC-TRWALA-ROUTER.md
 130d83bf178bce74155d999e5569e344dd2c454fc8e21e311ece0f7f97e599ae  ./references/PLAN-POMIARU-BRAMEK-UNIWERSALNY.md
 4dbdcec1400c5e3e8aa2d7d1bc5f9bf90d9526a5e1770bf6b9a49a5870e8c7f6  ./references/PLAN-TESTU-BRAMEK-F113.md
@@ -34,7 +34,7 @@ b27452efd9a7f3cdb30f4d045594ba0aa4ce71190f41faaccb5efd8f0d28a657  ./references/R
 82a72e5ef250fdbbbd184bd943bfc2a408d5b6a459a8a3d913624c48573dc4b9  ./references/SYNC-DZU-AUTOMATYCZNY.md
 2413e6f5b42f1883970fc1398c4946cd746342f5b1eea697a53d8c209cf59073  ./references/WARN-OTWARTE.md
 b53258f9480de7129bdc392b9fbd403dde496cfa6e17720c70b21a6a99b417b3  ./references/mapa_dzu_2026-08-28.md
-dff3f1397b42946c65b66ccce8e6a16ace0c4ea04e793a1a90c0e12b1b86fd5d  ./references/mapa_dzu_2026-10-04.md
+e7e15a1259eb440c4c9f5ec70506cf5b5056aaffa02a30cde8d359bea1c79510  ./references/mapa_dzu_2026-10-04.md
 739de991711f7fce2ef84d99cbf0bbe7cb670ba00040d72bb19cd105d611560d  ./references/migracja-jurysdykcji/E2-MD5-terminy.tsv
 de37fa13fcde1cf12dbd30791956571c03dccbda188c9e68d40bb1609cecee67  ./references/migracja-jurysdykcji/PLAN-I-MAPA.md
 aaf41a327d52af06d7bdf33cbf50817b265e5ab81c25d7e689be83ec75994f6f  ./references/plan_akty_spoza_map.csv
@@ -96,10 +96,11 @@ ae9c86c919aa6c84d95bf67edab209e3d37374e5f11603187ad1858473bfec37  ./scripts/chec
 b6d55c7955dca4c22b873de2f163de340ce94e5fc6e9b897abdbcb9e45dadef4  ./scripts/dostarcz_skill.sh
 3333bdd98e99d85f13ab66bf3bcc58066a0e5ab7e99a7af58becf287ffa41889  ./scripts/install_precommit_hook.sh
 9da93ef684ab94ac571cca3ab676b2f9a8621a9015dadd7f2409a373ef4fc05e  ./scripts/mapa_jurysdykcji.py
+d8645ac769059d6bf96983b39e3cea0a097a3b2a61d7be507e6f9701ae4c622f  ./scripts/migawka_stanu.py
 0812db765a4605cad8958cfd9c3cfa4a47e27638277abb313038015f5209bd78  ./scripts/mock_eli_server_test.py
 bf175474f9fa4b572aa464ea5b7841c91ce1ffa9c651b6805908814895348f7d  ./scripts/napraw_tekst_dzu.py
 86cf8d80aaaa873dafe3fd6101edfb399ad7335ad753fc1932cccae00ec52612  ./scripts/ocena_transkryptow_f113.py
-e4d0879163479289c8df3f23aa694cd6c6c926fe406bbcf5b6f4e092e769ec55  ./scripts/run_regression_suite.py
+23fe563548d5ffd9da720f8ab4da98dfab407966398186162d57497ac2de7ef5  ./scripts/run_regression_suite.py
 e305cf93cfaa97898c4457992eec69a355f474011b14b9e91bfecc8baecd1c8d  ./scripts/sync_dzu_eli.py
 828f7d962dc2f447168556b92d4bc450928139c380f240299fe4fa5fe6e0be0d  ./scripts/test_cross_map_dzu.py
 652c76d806f370deb5108197925241015e63c6bb4fb63f84ce77e285b35a1e35  ./scripts/test_f108_consistency.py

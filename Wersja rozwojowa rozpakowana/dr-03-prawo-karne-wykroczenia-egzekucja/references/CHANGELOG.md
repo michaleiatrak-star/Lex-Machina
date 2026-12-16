@@ -1,5 +1,6 @@
 # CHANGELOG — dr-03-prawo-karne-wykroczenia-egzekucja
 
+- 3.86 (2026-12-16): Migawka stanu prawnego (W-8, T52): sekcja migawki 2026-12-16 w MAPA-AKTOW każdej DR i w ROUTING-MAP (t.j. i akty pierwotne z nagłówków, nowelizacje po nich wg ELI, otwarte pozycje). DR-10: usunięty błędny nagłówek „UDL — t.j. 2026/15→1628” (to t.j. ustawy o zawodach pielęgniarki i położnej; UDL = t.j. 2026/156, zm. 2026/972 — art. 27a), nagłówek UZPP t.j. 2026/1628 (obejmuje 2026/26, 203, 986, 1123; art. 16 ust. 2026/1123 od 2027-01-01). DR-08: skrót USP z pełną nazwą (samorząd powiatowy ≠ ustrój sądów). KATALOG-TJ przebudowany (mapy_tj.py).
 - 3.85 (2026-12-08): konektory sp, tk, kio, etpcz, umowy, ceidg w pluginie; zrodla tylko w aplikacji (search_case_law BAZA, court_for_address, read_national_legislation) przypisane do skilli
 - 3.84 (2026-12-08): Zgł. #172 pkt 3/4/6/7/8/11: nagłówek „Stan prawny na dzień” w modułach DR (T45 D); WT 2002→2026 tabela odpowiedników (DU/2026/1579); konektory lex-dzu (dzienniki wojewódzkie) i lex-bzp (BZP); moduły BHP-oświetlenie-monitory (t.j. 2003/1650, 2025/58, 2026/927) i termomodernizacja-CEEB (t.j. 2026/920); lista domen w README (ELI 2026-12-08)
 - 3.83 (2026-12-02): Akty spoza map, plan P1: 36 przepisów wprowadzających (przepisy intertemporalne) w modułach zbiorczych DR-01..DR-13

@@ -22,7 +22,7 @@ Fundusze inwestycyjne (FIO, SFIO, FIZ, ASI), TFI, rynek kapitałowy (GPW, Cataly
 
 | Akt | Dz.U. | Uwaga |
 |---|---|---|
-| Ustawa o funduszach inwestycyjnych | Dz.U. 2026 poz. 60 t.j. ze zm. | AIFMD II — implementacja 2024 |
+| Ustawa o funduszach inwestycyjnych | Dz.U. 2026 poz. 1665 t.j. ze zm. | AIFMD II — implementacja 2024 |
 | Ustawa o obrocie instrumentami finansowymi | Dz.U. 2024 poz. 722 t.j. ze zm. — weryfikuj | MiFID II |
 | Ustawa o ofercie publicznej | Dz.U. 2025 poz. 592 t.j. ze zm. — weryfikuj | Rozp. Prospektowy UE 2017/1129 |
 | Ustawa o obligacjach | Dz.U. 2025 poz. 1667 t.j. ze zm. (POPRAWKA 2026-07-02g) | zastępuje nieaktualny 2022.2218 |

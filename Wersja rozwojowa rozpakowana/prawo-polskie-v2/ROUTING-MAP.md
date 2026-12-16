@@ -542,7 +542,7 @@ ORKA-REG-01–07 + ORKA-META-01–02: metareguły wykładni — stosuj przy KAŻ
 | Ustawa AML | Dz.U. 2025 poz. 644 t.j. | dr-06-podatki-finanse-publiczne-aml/modules/mod-ustawa-AML-instytucje-obowiazkowe.md | ✅ OK |
 | KKS — kodeks karny skarbowy | Dz.U. 2025 poz. 633 t.j. | dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KKS-karny-skarbowy-i-AML.md | ✅ KANONICZNY DR-03; KAS proceduralnie pozostaje w DR-06 |
 | Ustawa o obligacjach | Dz.U. 2025 poz. 1667 t.j. (sync 2026-07-02 z dr-06) | dr-06-podatki-finanse-publiczne-aml/modules/mod-ustawa-rynek-kapitalowy-fundusze.md | ✅ OK |
-| Ustawa o funduszach inwestycyjnych | Dz.U. 2026 poz. 60 t.j. | dr-06-podatki-finanse-publiczne-aml/modules/mod-ustawa-rynek-kapitalowy-fundusze.md | ✅ OK |
+| Ustawa o funduszach inwestycyjnych | Dz.U. 2026 poz. 1665 t.j. | dr-06-podatki-finanse-publiczne-aml/modules/mod-ustawa-rynek-kapitalowy-fundusze.md | ✅ OK |
 | Ustawa o biegłych rewidentach, firmach audytorskich oraz nadzorze publicznym (zawód zaufania publicznego) | Dz.U. 2025 poz. 1891 t.j. ✅ VER: 2026-06-14 | dr-06-podatki-finanse-publiczne-aml/modules/mod-ustawa-biegli-rewidenci-zawod.md | ✅ NOWY |
 | ⭐⭐ Ustawa o rachunkowości z 29.09.1994 | ✅ Dz.U. 2026 poz. 522 t.j. (VER 2026-08-11; potwierdzone niezależnie 2026-08-11v — nagłówek OpenLEX „Dz.U.2026.522 t.j.") — ROZBUDOWANE do v1.14.0 (2026-08-13, na żądanie użytkownika): konsolidacja/grupy kapitałowe (5b), ESG/CSRD (5c), wycena walut art. 30 (5d), odpowiedzialność cywilna KSH art. 293/483 (5e), usługowe prowadzenie ksiąg (5f), wynik finansowy sygnalizowany (5g), KSR usystematyzowane (5h). ⛔⛔ KOREKTA SYSTEMOWA 2026-08-13: poprzedni wpis w tym wierszu twierdził "v1.11.0, transza 3" z numeracją sekcji 5b-5h ale INNĄ treścią (przechowywanie/usługowe/konsolidacja/ESG/wycena/KSR/wynik+odpowiedzialność) — TA treść NIGDY NIE ISTNIAŁA w pliku na dysku (weryfikacja bezpośrednia: plik był w v1.9.0, sekcje 5b-5h fizycznie nieobecne, sama mapa pokrycia modułu przyznawała te tematy za 🔴 brak). Prawdopodobnie przerwana/niezapisana sesja "2026-08-11w". Treść ODTWORZONO od podstaw 2026-08-13 z nową, zweryfikowaną numeracją sekcji — NIE zakładaj zgodności numeracji sekcji między tym wpisem a ewentualnymi starszymi odniesieniami | dr-06-podatki-finanse-publiczne-aml/modules/mod-ustawa-rachunkowosci.md (v1.14.0) | ✅ ROZBUDOWANE 2026-08-13 — <!-- zapis źródła cytowany dosłownie — CELOWO nieujednolicony (F-125, 2026-08-24d) --> |
 | ⭐⭐ Rozporządzenie MFiG z 6.09.2025 ws. prowadzenia PKPiR | Dz.U. 2025 poz. 1299 — W ŻYCIE 1.01.2026 ✅ VER 2026-08-11u, RE-VER 2026-08-13 (ISAP WDU20250001299). ⛔ ZASTĄPIŁO Dz.U. 2019 poz. 2544 (utraciło moc 1.01.2026 — właściwe dla stanów 2020-2025) | dr-06-podatki-finanse-publiczne-aml/modules/mod-PKPiR-ewidencje-uproszczone.md (v1.0.0) | ✅ MODUŁ UTWORZONY 2026-08-13 (odtworzony od podstaw po naprawie flagi F-20) — próg 2,5 mln EUR, obowiązek elektroniczny/JPK_PKPIR od 2026, 19 kolumn, terminy zapisów, rzetelność księgi, metody kasowa/memoriałowa |
@@ -748,7 +748,7 @@ ORKA-REG-01–07 + ORKA-META-01–02: metareguły wykładni — stosuj przy KAŻ
 | Ustawa o świadczeniach zdrowotnych — NFZ | Dz.U. 2025 poz. 1461 t.j. | dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-NFZ-swiadczenia.md | ✅ OK |
 | Ustawa o jakości w opiece zdrowotnej | Dz.U. 2023 poz. 1692 ze zm. | dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-jakosc-opieka-zdrowotna.md | ✅ OK |
 | Ustawa o zawodach lekarza i lekarza dentysty | Dz.U. 2026 poz. 37 t.j. | dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-zawod-lekarza.md (wskaźnik poprawiony T5 2026-09-16) | ✅ OK |
-| Ustawa o zawodach pielęgniarki i położnej | Dz.U. 2026 poz. 15 t.j. | dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-pielegniarka-polozna.md | ✅ OK |
+| Ustawa o zawodach pielęgniarki i położnej | Dz.U. 2026 poz. 1628 t.j. | dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-pielegniarka-polozna.md | ✅ OK |
 | Ustawa o medycynie laboratoryjnej (15.09.2022) — dawniej „ustawa o diagnostyce laboratoryjnej”|**Dz.U. 2025 poz. 1295 t.j.** ✅ [VER] RZĄD 1 2026-09-10j — obwieszczenie Marszałka Sejmu z 15.09.2025, akt bazowy **Dz.U. 2022 poz. 2280**, najnowszy z 2 t.j. (poprzedni 2023/2125 — wygaśnięcie aktu), zero nowelizacji po tekście jednolitym. ⛔ **NAZWA SKORYGOWANA:** akt nazywa się dziś *ustawą o medycynie laboratoryjnej*; nazwa „o diagnostyce laboratoryjnej” dotyczy ustawy z 27.07.2001 (2001/1083 — Dz.U. 2001 nr 100, **uchylona**, ostatni t.j. 2022/2162). ⛔ Łańcuch w poprzednim zapisie był zbudowany na dwóch podmianach aktu — patrz mapa centralna, wiersze 2022/2162 i 2023/1517|Dz.U. 2025 poz. 1295 t.j. (sync 2026-07-02 — łańcuch 2022.2162[błąd]→2022.2280→2023.2125)| dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-diagnostyka-laboratoryjna.md — ✅ ROZSTRZYGNIĘTE 2026-09-10j |
 | Ustawa o wyrobach medycznych | Dz.U. 2024 poz. 1620 t.j. (akt pierwotny: Dz.U. 2022 poz. 974) ✅ [VER: api.sejm.gov.pl/eli, 2026-09-01] | dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-GIF-GIS-nadzor-farmaceutyczny-sanitarny.md | ✅ OK |
 | Ustawa o produktach biobójczych | Dz.U. 2026 poz. 1502 t.j. | dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-produkty-biobojcze.md | ✅ OK |
@@ -1032,3 +1032,28 @@ zbiorowych→2024/1822 (był 2024/1247, też nieaktualny!), C4 prawa
 pacjenta→2024/581 (dodany), C5 działalność lecznicza→2026/156 (był 2024/799,
 podwójnie nieaktualny). Pełny dziennik:
 audyt-systemu-v4/references/AUDIT-JOURNAL.md, AUDYT-2026-06-14f.*
+
+<!-- migawka:start -->
+## Migawka stanu prawnego systemu
+
+**Zamknięcie stanu systemu:** 2026-12-16 — najstarsza migawka dziedziny. Szczegóły i otwarte pozycje: sekcja „Migawka stanu prawnego” w `dr-XX/MAPA-AKTOW.md`. Kolejne sprawdzenie bada akty ogłoszone po dacie migawki dziedziny (`audyt-systemu-v4/scripts/migawka_stanu.py --od-migawki`, METODYKA-MODULY-DR W-8).
+
+| Dziedzina | Zamknięcie stanu | Teksty jednolite | Nowelizacje po t.j. | Otwarte |
+|---|---|---:|---:|---:|
+| dr-01-ustroj-konstytucyjny-i-zrodla-prawa | 2026-12-16 | 22 | 17 | 1 |
+| dr-02-prawo-cywilne-rodzinne-gospodarcze | 2026-12-16 | 67 | 67 | 6 |
+| dr-03-prawo-karne-wykroczenia-egzekucja | 2026-12-16 | 14 | 15 | 4 |
+| dr-04-prawo-pracy-zus-swiadczenia | 2026-12-16 | 27 | 25 | 4 |
+| dr-05-prawo-administracyjne-sadowoadministracyjne | 2026-12-16 | 16 | 3 | 1 |
+| dr-06-podatki-finanse-publiczne-aml | 2026-12-16 | 33 | 75 | 25 |
+| dr-07-zamowienia-publiczne-fundusze-ue | 2026-12-16 | 17 | 23 | 6 |
+| dr-08-samorzad-terytorialny-prawo-lokalne | 2026-12-16 | 30 | 30 | 1 |
+| dr-09-budownictwo-srodowisko-energia-transport | 2026-12-16 | 46 | 67 | 13 |
+| dr-10-zdrowie-farmacja-zywnosc-rolnictwo | 2026-12-16 | 52 | 53 | 13 |
+| dr-11-cyfrowe-cyber-ai-dane-ip | 2026-12-16 | 24 | 30 | 1 |
+| dr-12-sadownictwo-prokuratura-zawody-prawnicze | 2026-12-16 | 21 | 55 | 9 |
+| dr-13-sluzby-bezpieczenstwo-informacje-niejawne | 2026-12-16 | 27 | 75 | 6 |
+| dr-14-prawo-ue-miedzynarodowe-prawa-czlowieka | 2026-12-16 | 10 | 12 | 2 |
+| dr-15-compliance-iso-governance-audyt | 2026-12-16 | 13 | 21 | 2 |
+| dr-16-pisma-strategia-dowody-orzecznictwo | 2026-12-16 | 1 | 6 | 6 |
+<!-- migawka:koniec -->

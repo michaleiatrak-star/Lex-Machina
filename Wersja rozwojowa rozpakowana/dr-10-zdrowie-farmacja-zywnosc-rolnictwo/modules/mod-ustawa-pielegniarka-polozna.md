@@ -1,7 +1,6 @@
 # Modul - Zawody pielegniarki i poloznej
 
-**Akt:** UDL (ustawa o działalności leczniczej) — t.j. Dz.U. 2026 poz. 15 (zm. po t.j.: 2026/203 od 2026-03-05 — art. 35a; 2026/26 od 2026-04-13 — art. 4; 2026/986 od 2026-08-07 — art. 5a; 2026/1123 [OD 2027-01-01: 2026/1123] — art. 4, 5).
-**Akt:** UZPP (ustawa o zawodach pielęgniarki i położnej) — t.j. Dz.U. 2026 poz. 15.
+**Akt:** UZPP (ustawa o zawodach pielęgniarki i położnej) — t.j. Dz.U. 2026 poz. 1628 (obwieszczenie z 19.11.2026, stan prawny na 16.11.2026; obejmuje 2026/26, 2026/203, 2026/986 i 2026/1123; art. 4 ust. 2 pkt 10 i art. 5 ust. 2 pkt 8 w brzmieniu z art. 16 ustawy 2026/1123 [OD 2027-01-01: 2026/1123]).
 **Akt:** USPP (ustawa o samorządzie pielęgniarek i położnych) — t.j. Dz.U. 2025 poz. 1760.
 **Akt:** o działalności leczniczej — t.j. Dz.U. 2026 poz. 156 (zm. po t.j.: 2026/972 od 2026-08-05 — art. 27a).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
@@ -9,9 +8,9 @@
 
 ## Akt prawny
 **Ustawa z 15.07.2011 r. o zawodach pielegniarki i poloznej**
-- Tekst jednolity: **Dz.U. 2026 poz. 15** (obwieszczenie z 4.12.2025 r.)
-  ✅ VER: ELI/ISAP WDU20260000015 [2026-08-25]
-- Poprzednie t.j.: Dz.U. 2025 poz. 450 i Dz.U. 2024 poz. 814
+- Tekst jednolity: **Dz.U. 2026 poz. 1628** (obwieszczenie z 19.11.2026 r., stan prawny na 16.11.2026; obejmuje 2026/26, 203, 986, 1123)
+  ✅ VER: ELI DU/2026/1628 [2026-12-16]
+- Poprzednie t.j.: Dz.U. 2026 poz. 15 i Dz.U. 2024 poz. 814 (2025/450 to t.j. ustawy o działalności leczniczej, nie tej ustawy)
 
 **Weryfikacja w ELI (RZĄD 1) przed kazdy cytowaniem.**
 
@@ -66,6 +65,6 @@ sprawdź przed powołaniem konkretnego przepisu w piśmie.
 
 ## Weryfikacja online
 ```
-**Dz.U. 2026 poz. 15 t.j.** ✅ [VER] RZĄD 1 2026-09-10o — ustawa o zawodach pielęgniarki i położnej, ⛔ KROK 2C: 3 nowelizacje po nim (Dz.U. 2026 poz. 26, 203, 986).
+**Dz.U. 2026 poz. 1628 t.j.** ✅ [VER] RZĄD 1 2026-12-16 — ustawa o zawodach pielęgniarki i położnej; t.j. obejmuje nowelizacje 2026/26, 203, 986 i 1123 (art. 16 ustawy 2026/1123 wchodzi 2027-01-01). Wcześniej (2026-09-10o): t.j. Dz.U. 2026 poz. 15 + 3 nowelizacje po nim.
 ⛔ **BŁĄD SKORYGOWANY:** wiersz kierował do `Dz.U. 2025 poz. 450`, a to tekst jednolity **ustawy o działalności leczniczej** — inny akt (klasa F-149/3)
 ```

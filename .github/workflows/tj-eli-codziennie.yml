@@ -111,6 +111,19 @@ jobs:
             gh issue create --title "$TYTUL" --body-file "$RUNNER_TEMP/monitoring-zgloszenie.md"
           fi
 
+      # Migawka stanu prawnego (METODYKA-MODULY-DR W-8): tylko akty ogłoszone po dacie migawki
+      # każdej dziedziny. Kod 1 = znaleziska; nie blokuje aktualizacji t.j.
+      - name: Zmiany od migawki stanu prawnego
+        continue-on-error: true
+        shell: bash
+        run: |
+          set +e
+          set -uo pipefail
+          python3 "Wersja rozwojowa rozpakowana/audyt-systemu-v4/scripts/migawka_stanu.py" --od-migawki \
+            --root "Wersja rozwojowa rozpakowana" > "$RUNNER_TEMP/migawka.txt" 2>&1
+          tail -3 "$RUNNER_TEMP/migawka.txt"
+          { echo; echo "## Zmiany od migawki stanu prawnego (W-8)"; echo; echo '```'; head -200 "$RUNNER_TEMP/migawka.txt"; echo '```'; } >> "$RUNNER_TEMP/raport.md"
+
       - name: Pełny raport monitoringu
         if: always()
         uses: actions/upload-artifact@v4
@@ -119,6 +132,7 @@ jobs:
           path: |
             ${{ runner.temp }}/monitoring.md
             ${{ runner.temp }}/monitoring.txt
+            ${{ runner.temp }}/migawka.txt
           if-no-files-found: ignore
 
       # mapy_tj.py i check_procedowane.py --zapisz zmieniają pliki skilli po przepakowaniu

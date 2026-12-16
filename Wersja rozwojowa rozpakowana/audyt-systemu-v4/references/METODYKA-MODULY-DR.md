@@ -5,7 +5,7 @@
 > i przy obsłudze zmiany wykrytej przez monitoring. Źródło: wyłącznie ELI (RZĄD 1);
 > pamięć modelu nie jest źródłem żadnego kwalifikatora, daty ani numeru.
 
-## Kroki W-1…W-7 (każdy obowiązkowy, kolejność wiążąca)
+## Kroki W-1…W-8 (każdy obowiązkowy, kolejność wiążąca)
 
 | Krok | Co | Źródło w ELI | Kontrola |
 |---|---|---|---|
@@ -16,6 +16,7 @@
 | W-5 | **Zmiany z datą przyszłą**: znacznik `[OD RRRR-MM-DD: RRRR/poz]` przy nagłówku i przy każdej zmienianej jednostce; obok dotychczasowe brzmienie „do RRRR-MM-DD” | data z `/references` („Akty zmieniające”, pole daty wobec tego aktu) zweryfikowana z przepisem końcowym nowelizacji | `check_nowelizacje.py` (BEZ_ZNACZNIKA) |
 | W-6 | **Wejście zmiany w życie**: gdy data minie — brzmienie po zmianie staje się podstawowym kwalifikatorem z adnotacją „w brzmieniu od RRRR-MM-DD (RRRR/poz)”; dawne brzmienie zostaje jako „do RRRR-MM-DD”, gdy przepisy przejściowe każą je stosować; znacznik `[OD …]` usuwany | jw. | `check_nowelizacje.py` (ZMIANA_WESZLA, WESZLA_PO_PRZEGLADZIE) |
 | W-7 | **Kontrola mechaniczna i data przeglądu**: każde powołanie istnieje w t.j. i nie jest uchylone; nagłówek „Kwalifikatory sprawdzone z t.j. w ELI RRRR-MM-DD” aktualizowany przy każdym przeglądzie | `/struct` | `check_uchylone.py`, `check_nowelizacje.py` dla zmienionych plików; regresja |
+| W-8 | **Migawka stanu prawnego (zasada audytowa)**: po każdej pracy nad modułami dziedziny zamknij stan na datę — `migawka_stanu.py --zamknij --skill dr-XX`; sekcja „Migawka stanu prawnego” w `dr-XX/MAPA-AKTOW.md` (data, t.j. i akty pierwotne z nagłówków, nowelizacje po nich znane w ELI w tym dniu, otwarte pozycje) i wiersz dziedziny w migawce systemu (`prawo-polskie-v2/ROUTING-MAP.md`). Kolejne sprawdzenie bada tylko akty ogłoszone po dacie migawki (`--od-migawki`); znalezisko obsługuj W-1…W-7, potem zamknij migawkę ponownie | `/references` t.j. i aktu bazowego | `migawka_stanu.py --sprawdz` (regresja T52: FAIL, gdy nagłówki modułów i migawka się rozjechały; WARN po 31 dniach i przy otwartych pozycjach) |
 
 ## Nagłówek modułu (kontrakt maszynowy)
 
@@ -42,6 +43,11 @@ Codziennie (`.github/workflows/tj-eli-codziennie.yml`): `check_nowelizacje.py --
 modułów DR (zmiana rejestru trafia do codziennego PR t.j.) → zgłoszenie „Monitoring zmian w aktach modułów DR” z tabelą zmian wchodzących
 w życie i listą znalezisk (BRAK_NOWELIZACJI, ZMIANA_WESZLA, BEZ_ZNACZNIKA, NOWY_TJ…).
 Znalezisko obsługuje się krokami W-2…W-7 dla wskazanych modułów.
+
+Migawka (W-8): codziennie `migawka_stanu.py --od-migawki` — nowy t.j. (`NOWY_TJ_OD_MIGAWKI`), akt zmieniający
+ogłoszony po dacie migawki (`NOWELIZACJA_OD_MIGAWKI`) i nowelizacja z migawki, która weszła w życie po jej dacie
+(`WESZLA_OD_MIGAWKI`). Akt pierwotny (bez t.j.): otwarte są nowelizacje nieodnotowane w module i ogłoszone po jego
+„Stan prawny na dzień” (bez tej daty — od 2023-01-01); akt pierwotny, którego t.j. jest w migawce, to „akt bazowy”.
 
 ## Znane granice
 
