@@ -1,7 +1,7 @@
 d671901f5529f86ed34859682bb9640f5c400971cee24a5caf977718f7203c31  ./JURYSDYKCJA.md
 f1cdf3365cc65a0884824ee41adb40058b6541d2073a03b2d7b6978e1d62d5f9  ./PORTABILITY-MANIFEST.md
 34d3bf5120dcd2680953a67a0eb424f687e52561dedc838d1d7aa4074264b8fe  ./ROUTING-MAP.md
-677f338e6a5e123153773263787394e67c8a0c8bd415bbdf7bf1e7e4cc77cb09  ./SKILL.md
+daa0a7826f928435990dbfe26c711f08748d1307c262f137c4e139b3402cd361  ./SKILL.md
 9534a6fc6d1ced5da09bf3de3cd8763e08a0cbe70a3b41813ce56de9f74c9015  ./agents/openai.yaml
 51a6923974188748638a424aa59b42b6afad2d910f910a1d43bb13ee10f3ce26  ./assets/icon.svg
 c07fe8367fe79ca5c5e2b5338523373f221a16a7a6f88eea95cda4bd7a825653  ./krajowe/analiza-sadowa-v6/references/koszty-terminy.md
@@ -23,7 +23,7 @@ e8e7432ec46c9b81529e7f7d2832908fa68326fd18c03a46c69da778b7d979a2  ./krajowe/anal
 d849f606c50c294443dfec3dd3ddcc2bea2dc6257627995db0f6c13ed77b8e96  ./krajowe/analizator-umow-v1/references/mod-J8-b2c.md
 0059e8507ee82877df2e0befcaae16c6a53ab8ac99108d47780ae80c6f3b29ca  ./krajowe/analizator-umow-v1/references/mod-J9a-kod-ai.md
 ead22e203403dd938d440bedace734ea5f28513ff37f994ea2d4662317e267a3  ./krajowe/analizator-umow-v1/references/mod-MA-transakcje.md
-fc5ca3129907321783eb95ab620cf281e12da6e844b6827d09e293e6921a0809  ./krajowe/analizator-umow-v1/references/mod-shared-abusive-clauses.md
+83e0fd3c51c3e26ee5392b91bf6f25610b92738e71b36caaa329e4101dd8725f  ./krajowe/analizator-umow-v1/references/mod-shared-abusive-clauses.md
 9b1f380f2022a9cd6cf36238ec3f7503a57f340084f763f1be6d076e43b14919  ./krajowe/analizator-umow-v1/references/mod-shared-fm-hardship.md
 4b4f7c509acf1fa61303d5ad744b25d8efd549e4fd7f3d5c9335e16e0f6c8b44  ./krajowe/analizator-umow-v1/references/mod-shared-orzecznictwo-umow.md
 af878655b962d26e65d7b7bf17bee8d71a9d94bc176508c3ff6173f10d13321d  ./krajowe/analizator-umow-v1/references/mod-shared-rodo.md
@@ -194,5 +194,5 @@ fd4f72fb54f4b3d6570485da18b042031a768e1253951062c4c92da6768da3a7  ./mcp-servers/
 fef217b023ac5a1dc69aa8ef2a92aae46fd18748c9c3c313ce14a80d1c8a8992  ./mcp-servers/wspolne/test_wybor.mjs
 169e6c16447a1a26ba05987ce900b9fe196663ad608188b37ec22615d74de020  ./mcp-servers/wspolne/wybor-tekstu.mjs
 7e3d6c1b6276af819972fc937925e31858f9cc928adbdc891b23dfa3ea622061  ./mcp-servers/zbuduj_pakiet.py
-dd3869b02dffc72ea576c2c9cc58d0fa1e3fe7574c001939f34c7e70c0704aae  ./references/CHANGELOG.md
+624f8562ce6fcceded93a5196357fb1956d03c0d237c08b2148fcd19c0c868fa  ./references/CHANGELOG.md
 68b8052c1361e3a07733ee1fd2ad97e9169620b287e603c50b217ba4ffb57c48  ./references/HISTORIA-ZMIAN-PLIKOW.md

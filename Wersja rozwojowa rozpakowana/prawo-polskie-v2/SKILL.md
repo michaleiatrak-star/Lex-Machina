@@ -1,6 +1,6 @@
 ---
 name: prawo-polskie-v2
-version: "6.162"
+version: "6.163"
 type: domain-router
 status: production
 compatibility: "live_web_lookup, cross_skill_file_read"
@@ -11,7 +11,8 @@ dependencies:
     - prawo-polskie-moduly-v1  # 2026-12-16: druga część warstwy PL (moduły kluczy JUR:)
   # 2026-09-27e: jawna zależność (każdy skill systemu korzysta z `shared`); pole czytane przy imporcie z marketplace
 changelog: |
-  Wersja bieżąca: 6.162 (2026-12-16): PRAWO-HARDGATE KROK 4: data brzmienia dobierana do każdego przepisu (materialny: data zdarzenia; procesowy: dzień czynności)
+  Wersja bieżąca: 6.163 (2026-12-17): Data Act w module umow: art. 13 (nieuczciwe postanowienia B2B), art. 4 ust. 6-8 (tajemnica przedsiebiorstwa), art. 23-31 i 29 (zmiana dostawcy), art. 50 (stosowanie); organ PL Prezes UKE wg ustawy uchwalonej 8.12.2026, przed publikacja w Dz.U. (EUR-Lex 32023R2854, ISAP 2026-12-17)
+  6.162 (2026-12-16): PRAWO-HARDGATE KROK 4: data brzmienia dobierana do każdego przepisu (materialny: data zdarzenia; procesowy: dzień czynności)
   6.161 (2026-12-16): Migracja PL (E4) shared i audyt: normy do prawo-polskie-moduly-v1 (klucze JUR), korekty wg t.j. ELI 2026-12-16; linie archiwum w raportach audytu
   6.160 (2026-12-16): Migracja PL (E4): normy z narzędzi wykonawczych do prawo-polskie-moduly-v1 (klucze JUR), korekty merytoryczne wg t.j. ELI 2026-12-16
   6.159 (2026-12-16): W-5: zmiany przyszłe ujęte w t.j. w nagłówkach modułów (288 wpisów, odczyt W-4 37 par); znaczniki [OD] dla 2023/1904, 2026/507, 2026/176; rejestr zmian w czasie (W-4 11 nowelizacji); podstawy prawne pism prostych w warstwie PL (PODSTAWY-PISM-PROSTYCH.md, klucze pisma-proste-*-podstawy); uzupełnienia DR-02/03/04/08/09; KATALOG-TJ z segmentem przyszłych zmian (ELI 2026-12-16)
@@ -24,7 +25,6 @@ changelog: |
   6.152 (2026-12-13): świadczenie wspierające: odwołanie od decyzji WZON do sądu pracy i ubezpieczeń społecznych (art. 6c ust. 8 u.r.z.s., art. 477^9 KPC), nie SKO/WSA; kwoty zaokrąglane w górę (art. 4 ust. 2 u.ś.w.: 40% = 792 zł) (ELI 2026-12-13)
   6.151 (2026-12-09): isap_diagnoza: oba hosty ELI (api.sejm.gov.pl, eli.gov.pl) - DNS, TLS, HTTP i rozpoznanie odmowy zapory F5; wniosek: blokada IP/odcisku klienta, awaria zrodla albo siec uzytkownika (#180 pkt 3)
   6.150 (2026-12-09): eurlex_tekst: wyrok TSUE po urzedowych punktach i sentencja; saos_pobierz: wyrok z osobnym uzasadnieniem; isap_tekst spis: dzialy z zakresem artykulow i klucze jednostek (wzor Leksio)
-  6.149 (2026-12-09): sn_pobierz, cbosa_pobierz: uzasadnienie wedlug autora (wlasne_rozwazania, relacja_innej_instancji, argumenty_stron, bez_granicy) i zakres_rozstrzygniecia; isap_tekst historia zmian przepisu z okresami (wzor Leksio)
 ---
 
 > **Universal runtime:** przed wykonaniem zastosuj kanoniczny `shared/UNIVERSAL-RUNTIME-ADAPTER.md` z osobnego skilla `shared`. Lokalna sekcja adaptera poniżej jedynie go doprecyzowuje.

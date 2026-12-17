@@ -250,31 +250,39 @@ Rozporządzenie (UE) 2023/2854 z 13.12.2023
   → Stosowanie od: 12.09.2025 (nowe umowy zawarte po tej dacie)
   → Rozdział IV (nieuczciwe postanowienia B2B): umowy po 12.09.2025 lub od 12.09.2027
 
-KLUCZOWE ZAKAZY KONTRAKTOWE (art. 34–36 Data Act — klauzule B2B):
-  NIEUCZCIWE gdy:
-  □ Nakładają na słabszą stronę rażącą nierównowagę praw/obowiązków dot. danych
-  □ Wyłączają/ograniczają środki prawne przy niewykonaniu obowiązku dostępu do danych
-  □ Dają silniejszej stronie prawo jednostronnego ustalania warunków dostępu do danych
+KLUCZOWE ZAKAZY KONTRAKTOWE (art. 13 Data Act — postanowienia B2B narzucone jednostronnie):
+  NIEWIĄŻĄCE, gdy nieuczciwe (rażąco odbiegają od dobrej praktyki handlowej, ust. 3), w szczególności (ust. 4):
+  □ Wyłączają/ograniczają odpowiedzialność za winę umyślną lub rażące niedbalstwo
+  □ Wyłączają środki ochrony prawnej przy niewykonaniu zobowiązań
+  □ Dają stronie narzucającej wyłączne prawo oceny zgodności danych z umową lub wykładni umowy
+  Domniemanie nieuczciwości: ust. 5 lit. a–g (np. brak kopii własnych danych, brak rozwiązania umowy w rozsądnym terminie).
+  Ciężar wykazania, że postanowienie nie było narzucone — na proponującym (ust. 6).
+  (KOREKTA 2026-12-17: było „art. 34–36”; EUR-Lex 32023R2854)
 
-OBOWIĄZKI DOSTAWCÓW USŁUG CHMUROWYCH (rozdziały V–VI):
+OBOWIĄZKI DOSTAWCÓW USŁUG CHMUROWYCH (rozdział VI):
   □ Zapewnienie prawa do przenoszenia danych i usług (cloud switching)
   □ Zakaz klauzul vendor lock-in: nie można kontraktowo utrudniać zmiany dostawcy
-  □ Interoperacyjność: stosowanie otwartych standardów (art. 33–36)
+  □ Zmiana dostawcy: art. 23–31 (umowa: art. 25; opłaty: art. 29); interoperacyjność: art. 33–36
   □ Obowiązek udostępnienia danych na żądanie użytkownika (IoT, urządzenia skomunikowane)
 
 KLAUZULE RYZYKA DATA ACT (najczęstsze w SaaS/cloud/IoT):
   ⚠️ "Dane wytworzone przez urządzenie/usługę są własnością wyłącznie dostawcy" → art. 4 Data Act
-  ⚠️ "Zakaz przenoszenia danych do innego dostawcy" lub opłaty transferowe zaporowe → art. 25-26
+  ⚠️ "Zakaz przenoszenia danych do innego dostawcy" lub opłaty transferowe zaporowe → art. 23 i 25 (umowa o zmianie dostawcy), opłaty: art. 29
   ⚠️ "Dostawca może zmienić format danych bez powiadomienia" → naruszenie interoperacyjności
   ⚠️ Brak klauzuli exit/switching w umowie chmurowej → niezgodność od 12.09.2025
   ⚠️ IoT: brak dostępu użytkownika do danych z własnego urządzenia → art. 4–5 Data Act
-  ⚠️ Klauzule poufności blokujące dostęp do danych generowanych przez użytkownika → art. 34
+  ⚠️ Klauzule poufności blokujące dostęp do danych generowanych przez użytkownika → art. 4 ust. 6–8 (tajemnica przedsiębiorstwa: środki ochrony, wstrzymanie lub odmowa tylko z uzasadnieniem i zawiadomieniem organu)
+    (KOREKTA 2026-12-17: było „art. 34” — art. 34 dotyczy interoperacyjności przy równoczesnym korzystaniu z usług przetwarzania danych; EUR-Lex 32023R2854)
 
-ORGAN NADZORU PL (planowany):
-  → Prezes UKE (planowany) — weryfikuj: web_search "Data Act organ nadzoru Polska 2025 2026"
+ORGAN NADZORU PL:
+  → Prezes UKE — ustawa o sprawiedliwym dostępie do danych i ich wykorzystywaniu (wdraża Data Act):
+    Sejm uchwalił 19.11.2026, Senat bez poprawek 8.12.2026 (doniesienia prasowe, np. prawo.pl);
+    stan na 2026-12-17: brak pozycji w ELI/ISAP. ⚠️ Przed powołaniem sprawdź publikację w Dz.U.,
+    numer pozycji i datę wejścia w życie (isap_lookup); do tego czasu organ podawaj jako „wskazany w uchwalonej ustawie”.
 
-NOTA: Data Act stosuje się do umów zawartych po 12.09.2025.
-Umowy starsze: od 12.09.2027 (gdy zawarte na czas nieokreślony lub po 11.01.2034).
+NOTA (art. 50 Data Act): rozporządzenie stosuje się od 12.09.2025; art. 3 ust. 1 — do produktów wprowadzonych po 12.09.2026.
+Rozdział IV (nieuczciwe warunki umowne B2B) — do umów zawartych po 12.09.2025; do umów zawartych do 12.09.2025 włącznie
+od 12.09.2027, gdy zawarte na czas nieokreślony albo wygasają co najmniej 10 lat po 11.01.2024.
 ```
 
 ---
