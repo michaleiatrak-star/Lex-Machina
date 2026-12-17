@@ -63,6 +63,12 @@ Orzeczenie może być użyte tylko gdy podano:
 - konkretna teza,
 - związek z przesłanką sprawy.
 
+⛔ Karta orzeczenia przed użyciem w piśmie (F-243, `shared/MOD-REJESTR-TWIERDZEN.md` RT-6):
+wynik sprawy (kto wygrał, los apelacji/skargi), czyj pogląd (sąd orzekający / niższej instancji /
+referowany), stan faktyczny w 1 zdaniu, teza przeciwna lub ograniczenie w tym samym orzeczeniu,
+status odczytu A (pełny tekst bezpośrednio) / B (narzędzie streszczające) / C (źródło wtórne).
+Cytat w cudzysłowie tylko przy A. Przemilczany wynik albo teza przeciwna = blokada użycia.
+
 ## Blokada
 Jeżeli nie zweryfikowano sygnatury:
 - nie wolno użyć orzeczenia jako argumentu,
