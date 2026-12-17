@@ -133,6 +133,11 @@ MOD-REDAKCJA NIE MOŻE bez wyraźnej zgody użytkownika:
   ✗ zmieniać kwoty, daty, oznaczenia stron, sygnatury
   ✗ zmieniać kwalifikację prawną zarzutu
 
+⛔ Kontrola usunięć (F-243): przed oddaniem wersji uruchom
+  `shared/tools/rejestr_twierdzen.py regresja POPRZEDNIA NOWA` (shared/MOD-REJESTR-TWIERDZEN.md RT-5).
+  Każda utracona kotwica: zgoda użytkownika + wiersz w --akceptuj. Skrót = redakcja istniejącego
+  tekstu; przepisanie od nowa nie jest redakcją. Lista usunięć idzie do R.5.
+
 Jeśli w trakcie redakcji MOD-REDAKCJA zauważy, że usunięcie czegoś
 POPRAWIŁOBY pismo (np. argument szkodliwy, sprzeczność wewnętrzna,
 przyznanie niekorzystne) — NIE usuwaj automatycznie. Odnotuj w RAPORCIE
@@ -252,6 +257,8 @@ GŁÓWNE ZMIANY:
   2. ...
 
 DŁUGOŚĆ: [przed] słów → [po] słów ([%] zmiana) — tylko jeśli ZWIĘZŁY
+
+REGRESJA (RT-5): kotwice utracone [N] — zaakceptowane [N] | zdania bez odpowiednika [N] — przejrzane
 
 ZACHOWANE BEZ ZMIAN (zgodnie z R.3):
   - wszystkie żądania/petitum

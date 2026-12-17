@@ -176,6 +176,11 @@ W3.7 MOD-PEER-REVIEW (gdy warunek aktywacji spełniony)
     kontrola regresji (nowy fakt? inny ciężar dowodu? sprzeczność z wcześniejszym pismem? termin?),
     ponowne W3.5 HYBRID-VALIDATION i nowa runda W3.7 w nowym kontekście.
     Korekta czysto redakcyjna (literówka) — bez nowej rundy.
+  → Każda wersja oddawana po wersji zrecenzowanej (także poprawka na prośbę użytkownika,
+    skrót, przywrócenie treści): recenzja ZMIAN (F-243, MOD-REJESTR-TWIERDZEN RT-7).
+    Recenzent dostaje: nową wersję, ostatnią oddaną wersję, wynik `rejestr_twierdzen.py regresja`
+    i listę swoich wcześniejszych zarzutów; ocenia zmienione fragmenty i każdy wcześniejszy zarzut
+    (usunięty / pozostał / nowy). Werdykt wpisz do ST-FINAL z numerem wersji.
   ↓
 W3.7a PEER-APPLY (F-240) — przed wprowadzeniem uwag recenzenta
   ↓

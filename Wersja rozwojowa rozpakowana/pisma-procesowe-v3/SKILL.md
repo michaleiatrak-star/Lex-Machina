@@ -1,6 +1,6 @@
 ---
 name: pisma-procesowe-v3
-version: "5.61"
+version: "5.62"
 type: executive-pisma
 status: production
 description: "Zaawansowane pisma procesowe: pozwy, odpowiedzi, apelacje, zażalenia i inne pisma wymagające strategii, faktów, dowodów, weryfikacji prawa i finalnej walidacji dokumentu."
@@ -345,7 +345,9 @@ na bardziej stanowczy/neutralny/negocjacyjny", "wygładź styl", "sprawdź i
 popraw" (po raporcie z KROK F przewodnika).
 
 → TAK: przejdź do `modules/MOD-REDAKCJA.md` — NIE wykonuj W1-W2-W3, NIE
-  sprawdzaj Testu B/C.
+  sprawdzaj Testu B/C. ⛔ Wyjątek od pominięcia W3 (F-243): przed plikiem zawsze
+  `shared/MOD-REJESTR-TWIERDZEN.md` RT-1, RT-4, RT-5 (narzędzie) i RT-7 (recenzja zmian),
+  także dla „drobnej poprawki” wcześniej oddanego pisma.
 → NIE: przejdź do Testu B.
 
 Test A ma priorytet — jeśli użytkownik dostarczył gotowe pismo i prosi
@@ -502,6 +504,12 @@ KROK ET: Eliminacja tez i weryfikacja przepisów
 > PT-3 styl kancelaryjny, objętość według sprawy, papier firmowy z numeracją stron,
 > PT-4 czysty tekst dla sądu, PT-5 kontrola w W3.
 > Razem z `shared/MOD-ATAK-NA-SWIADKA.md` SW-A1b, SW-A10, SW-CYT, SW-ZRODLA, SW-W4.
+
+### W1.2c-RT — REJESTR SPRAWY (⛔ OBOWIĄZKOWE, F-243)
+
+> `view shared/MOD-REJESTR-TWIERDZEN.md` → RT-0: `rejestr.json` (sprawy równoległe klienta,
+> fakty znane tylko z relacji klienta, role osób). Każdą korektę użytkownika dopisz od razu.
+> W W3 i przy każdej kolejnej wersji: RT-1…RT-7 przed ST-FINAL (wiersz RT). Niewykonane = W1-RT ✗.
 
 ### W1.2c-PRE — KARTY DOWODOWE I ŁAŃCUCHY (gdy ≥2 dokumenty dostarczone)
 
