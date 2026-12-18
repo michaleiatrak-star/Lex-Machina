@@ -1,6 +1,6 @@
 ---
 name: pisma-proste-v2
-version: "2.40"
+version: "2.41"
 type: executive-pisma
 status: production
 description: "Proste pisma prawne i urzędowe: wezwania, wnioski, odpowiedzi i krótsze dokumenty; kompletność danych, aktualna weryfikacja prawa i walidacja przed wygenerowaniem pliku."
@@ -417,7 +417,8 @@ CHECKLISTA FINALNA (pisma proste)
                     Żadna fikcja faktyczna w treści pisma (⛔ = błąd krytyczny)?
 □ HYBRID-VALIDATION Uruchomiony? Raport braków wyświetlony? Licznik ⬛ podany?
 □ RT (F-243)        view shared/MOD-REJESTR-TWIERDZEN.md — cytaty i (od 2. wersji) regresja
-                    narzędziem tools/rejestr_twierdzen.py; wynik w raporcie przed plikiem.
+                    narzędziem tools/rejestr_twierdzen.py, RT-9 lista/werdykty (weryfikator
+                    bez kontekstu autora); wynik w raporcie przed plikiem.
 □ [ANTY-FASADA + AF-6] Wykonaj self-check antyfasadowy z modułu kanonicznego:
     view shared/SELF-CHECK-ANTY-FASADA.md
   ⛔ Treść listy NIE jest tu kopiowana (F-115, 2026-08-23i). Poprzednia kopia

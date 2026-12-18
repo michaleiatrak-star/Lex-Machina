@@ -158,5 +158,78 @@ class Inwentarz(unittest.TestCase):
             self.assertIn("Data | Zdarzenie", i["tabela"])
 
 
+class Weryfikacja(Baza):
+    """RT-9: lista twierdzeń i kontrola werdyktów weryfikatora niezależnego."""
+    PISMO = ("Pozwany przyznał, że działał w imieniu klienta (k. 12). "
+             "Pozwany nie odniósł się do zarzutu przedawnienia roszczenia. "
+             "Strony spotkały się w biurze na krótkiej rozmowie.")
+
+    def lista(self, pismo):
+        out = str(self.d / "lista.json")
+        self.assertEqual(rt.main(["lista", pismo, "--wyjscie", out]), 0)
+        return out, json.loads(Path(out).read_text(encoding="utf-8"))
+
+    def werdykty(self, pismo, lista, w):
+        wp = self.plik("w.json", json.dumps(w, ensure_ascii=False))
+        return rt.main(["werdykty", pismo, "--lista", lista, "--werdykty", wp, "--zrodla", str(self.d / "zrodla")])
+
+    def test_lista_wybiera_atrybucje_i_milczenie(self):
+        _, lst = self.lista(self.plik("p.txt", self.PISMO))
+        flagi = {f for x in lst for f in x["flagi"]}
+        self.assertTrue({"ATRYBUCJA", "MILCZENIE"} <= flagi)
+        self.assertEqual(len(lst), 2)  # zdanie neutralne poza listą
+
+    def test_intensyfikator_i_fakt_bez_dowodu(self):
+        _, lst = self.lista(self.plik("p.txt", "Spór ogranicza się wyłącznie do wysokości kary umownej. "
+                                               "Strony podpisały aneks 3 maja 2024 r. w biurze zarządu."))
+        self.assertEqual([x["flagi"] for x in lst], [["INTENSYFIKATOR"], ["BEZ_DOWODU"]])
+
+    def test_inicjal_nie_dzieli_zdania(self):
+        # F-244: kwalifikator z początku zdania nie może odpaść przez „M.” w środku
+        self.assertEqual(len(rt.zdania("Według powoda M. Kowalska nie była obecna na spotkaniu.")), 1)
+
+    def test_brak_werdyktu_blokuje(self):
+        p = self.plik("p.txt", self.PISMO)
+        lst, dane = self.lista(p)
+        self.assertEqual(self.werdykty(p, lst, [{"id": dane[0]["id"], "werdykt": "POPARTE",
+                                                 "dowod": "działał w imieniu klienta celem zrealizowania"}]), 1)
+
+    def test_poparte_z_dowodem_ze_zrodla_przechodzi(self):
+        p = self.plik("p.txt", self.PISMO)
+        lst, dane = self.lista(p)
+        w = [{"id": x["id"], "werdykt": "POPARTE", "dowod": "działał w imieniu klienta celem zrealizowania"}
+             for x in dane]
+        self.assertEqual(self.werdykty(p, lst, w), 0)
+
+    def test_dowod_zmyslony_blokuje(self):
+        # weryfikator nie może poprzeć twierdzenia fragmentem, którego nie ma w źródłach
+        p = self.plik("p.txt", self.PISMO)
+        lst, dane = self.lista(p)
+        w = [{"id": x["id"], "werdykt": "POPARTE", "dowod": "pozwany wyraźnie przyznał wszystkie fakty pozwu"}
+             for x in dane]
+        self.assertEqual(self.werdykty(p, lst, w), 1)
+
+    def test_dowod_sklejony_z_kilku_miejsc_przechodzi(self):
+        p = self.plik("p.txt", self.PISMO)
+        lst, dane = self.lista(p)
+        d = "działał w imieniu klienta celem […] || Kara umowna zostaje nałożona na Pana"
+        w = [{"id": x["id"], "werdykt": "POPARTE", "dowod": d} for x in dane]
+        self.assertEqual(self.werdykty(p, lst, w), 0)
+
+    def test_niepoparte_blokuje(self):
+        p = self.plik("p.txt", self.PISMO)
+        lst, dane = self.lista(p)
+        w = [{"id": dane[0]["id"], "werdykt": "NIEPOPARTE", "poprawka": "Pozwany twierdzi, że..."},
+             {"id": dane[1]["id"], "werdykt": "POPARTE", "dowod": "działał w imieniu klienta celem zrealizowania"}]
+        self.assertEqual(self.werdykty(p, lst, w), 1)
+
+    def test_zmienione_zdanie_wymaga_nowego_werdyktu(self):
+        p = self.plik("p.txt", self.PISMO)
+        lst, dane = self.lista(p)
+        w = [{"id": x["id"], "werdykt": "POPARTE", "dowod": "działał w imieniu klienta celem zrealizowania"} for x in dane]
+        p2 = self.plik("p2.txt", self.PISMO.replace("nie odniósł się do", "nie zaprzeczył"))
+        self.assertEqual(self.werdykty(p2, lst, w), 1)
+
+
 if __name__ == "__main__":
     unittest.main()

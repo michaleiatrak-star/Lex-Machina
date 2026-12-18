@@ -1,10 +1,10 @@
-# MOD-REJESTR-TWIERDZEN — rejestr sprawy i kontrola pisma poza modelem (RT-0…RT-8)
+# MOD-REJESTR-TWIERDZEN — rejestr sprawy i kontrola pisma poza modelem (RT-0…RT-9)
 
-> **Wersja:** 1.0.0 (2026-12-18, F-243)
+> **Wersja:** 1.1.0 (2026-12-18, F-243, F-244)
 > **Wyzwalacz (mechaniczny):** każde pismo (procesowe, proste, redakcja gotowego pisma) oddawane
 > jako plik ALBO jako nowa wersja wcześniej oddanego pisma.
 > **Pozycja:** RT-0 w W1 (przed redakcją); RT-1…RT-7 w W3 i przy KAŻDEJ kolejnej wersji, przed ST-FINAL;
-> RT-8 na początku każdej tury po skróceniu rozmowy lub w nowej sesji.
+> RT-9 po RT-1…RT-6, przed RT-7; RT-8 na początku każdej tury po skróceniu rozmowy lub w nowej sesji.
 > **Narzędzie:** `shared/tools/rejestr_twierdzen.py` (offline, deterministyczne; testy: `test_rejestr_twierdzen.py`).
 > Wynik narzędzia jest źródłem statusu. Ocena modelu „sprawdziłem, jest dobrze” nie zastępuje wyniku.
 
@@ -107,7 +107,8 @@ lub teza przeciwna = ⛔ (HARD-GATES-ORZECZNICTWO).
 ## RT-7 · Wersja oddawana = kontrola zewnętrzna
 
 Każda wersja po pierwszej (także „drobna poprawka na prośbę”):
-1. RT-1, RT-4, RT-5 na CAŁYM piśmie (narzędzie, kilka sekund).
+1. RT-1, RT-4, RT-5 na CAŁYM piśmie (narzędzie, kilka sekund); RT-9 `werdykty` na nowej wersji —
+   zdania zmienione od ostatniej weryfikacji wracają do weryfikatora.
 2. Recenzja zmian (MOD-PEER-REVIEW §5): recenzent bez kontekstu autora dostaje pismo, poprzednią
    wersję i listę wcześniejszych zarzutów; werdykt dotyczy TEJ wersji.
 3. ST-FINAL: wiersz `RT` z wynikami 1–2 i numerem wersji, której dotyczą. Brak albo inna wersja →
@@ -120,14 +121,61 @@ Rozmowa skrócona, nowa sesja albo powrót po przerwie → przed odpowiedzią o 
 `rejestr.json`, eksport MOD-KONTEKST-SESJI i dokument, o który pyta użytkownik. Role i treść dokumentów
 bierz z plików, nie ze streszczenia rozmowy.
 
+## RT-9 · Weryfikacja rozłożona twierdzeń ryzykownych (F-244)
+
+Autor nie ocenia własnych twierdzeń. Ocenia je weryfikator bez kontekstu autora, zdanie po zdaniu, z akt.
+1. `rejestr_twierdzen.py lista PISMO --wyjscie lista.json` — zdania z flagami: ATRYBUCJA (kto, gdzie,
+   jakim czasownikiem), ORZECZENIE (wynik, czyj pogląd), INTENSYFIKATOR (słowo mocne lub absolutne),
+   MILCZENIE (art. 229–230 k.p.c.: niezaprzeczenie ≠ przyznanie), FORMA_PRAWNA (nazwa instytucji
+   zgodna z przepisem), OCENA_SKUTKU, BEZ_DOWODU (zdarzenie z datą bez dowodu; art. 126 § 1 pkt 5 k.p.c.).
+2. Weryfikator niezależny (`shared:recenzent-niezalezny` albo świeży agent; partie ≤ 25 zdań) dostaje
+   TYLKO listę, akta i pytania z listy. Nie dostaje pisma ani rozumowania autora. Zwraca JSON:
+   `id, werdykt (POPARTE|CZESCIOWO|NIEPOPARTE|BRAK_DOSTEPU), dowod (dosłowny fragment ≤ 40 słów), zrodlo, problem, poprawka`.
+   Polecenie dla weryfikatora (obowiązkowe elementy): dowód kopiuj z pliku źródła dosłownie, z błędami OCR,
+   bez dopisków w nawiasach i bez łączenia miejsc (kilka miejsc = kilka fragmentów rozdzielonych „||”);
+   wiersze tabel sprawdzaj jak zdania (kto, co, gdzie); pisma własnej strony dowodzą tylko tego, co strona
+   twierdziła; orzeczenie bez pełnego tekstu = BRAK_DOSTEPU, nie POPARTE; ocena lub wniosek autora
+   („świadczy o”, „Wniosek:”) = POPARTE, gdy fakty, na których się opiera, są w aktach — nie oceniaj trafności
+   argumentu; twierdzenie oznaczone jako relacja strony („według powoda”) = POPARTE.
+3. `rejestr_twierdzen.py werdykty PISMO --lista lista.json --werdykty w.json --zrodla AKTA` — BLOKADA, gdy:
+   brak werdyktu, CZESCIOWO/NIEPOPARTE, POPARTE bez dowodu, dowód niewystępujący w aktach (weryfikator też
+   halucynuje), zdanie spoza listy (nowe lub zmienione po weryfikacji). Wskaźnik poparcia = POPARTE / ocenione.
+4. Autor stosuje poprawki albo dodaje kwalifikator („według powoda”) i ponawia 1 i 3 dla zmienionych zdań.
+   BRAK_DOSTEPU przy orzeczeniu = status odczytu C (RT-6): bez cudzysłowu i bez opisu wyniku.
+
+Podstawa: weryfikacja rozłożona, w której odpowiedzi na pytania kontrolne powstają bez widoku szkicu,
+ogranicza powielanie własnych halucynacji (Dhuliawala i in., *Chain-of-Verification Reduces Hallucination
+in Large Language Models*, Findings ACL 2024, s. 3563–3578); jednostką oceny jest fakt atomowy sprawdzany
+wobec źródła (Min i in., *FActScore*, EMNLP 2023, s. 12076–12100); modele słabo przewidują własne
+halucynacje prawnicze (Dahl i in., *Large Legal Fictions*, J. Legal Analysis 2024, t. 16, s. 64–93);
+częste intensyfikatory w pismach korelują z przegraną (Long, Christensen, 45 Idaho L. Rev. 171, 2008);
+art. 126 § 1 pkt 5 k.p.c. (t.j. Dz.U. 2026 poz. 468, ELI, odczyt 2026-12-18): wskazanie dowodu na wykazanie
+każdego faktu.
+
+Pomiar na historii pisma F-243 (2026-12-18; 26 błędów merytorycznych z poprawek r1–r22 wymieszanych
+z 40 innymi zdaniami z listy, 3 weryfikatorów bez wiedzy, które zdania są błędne):
+- samo narzędzie bez rejestru (RT-1): 1 z 34 błędów historii;
+- lista RT-9 wybiera 29 z 34 (ok. połowa zdań pisma trafia do weryfikacji);
+- weryfikator: 19 z 26 jako CZESCIOWO/NIEPOPARTE, 4 jako BRAK_DOSTEPU (orzeczenia; z pkt 4 → status C),
+  3 przeoczone (słowo „w całości”, nazwa przestępstwa, przypisanie w wierszu tabeli);
+- czysta próba (nowe pismo od zera, ta sama sprawa): W3 przeszło RT-1/3/4/5 bez blokad po 13 poprawkach;
+  RT-9 na 118 twierdzeniach W2: 57 uwag, 37 w zdaniach niezmienionych w W3; w ocenie ręcznej ok. 31 realnych
+  (przyznanie z milczenia, art. 205³ „Sąd” zamiast Przewodniczącego, błąd rachunkowy, pomylony mocodawca,
+  opis postanowienia niezgodny z treścią), ok. 6 to oceny autora — stąd reguła o ocenach powyżej;
+- dowody weryfikatorów (46 z aktami): wszystkie odcinki w aktach 31, część 12, żaden 3 (2 szum OCR,
+  1 opis wyszukiwania zamiast cytatu) — stąd reguła „blokuje dowód bez żadnego odcinka w aktach”.
+
 ## Wpis do ST-FINAL (wzór)
 
 ```
 RT  wersja v7 | cytaty: 41 (BRAK 0, ZBLIZONY 2 potwierdzone) | rejestr: 0 trafień |
-    regresja vs v6: kotwice utracone 3 (zaakceptowane 3, zgoda użytkownika) | recenzja v7: PEER-UWAGI
+    regresja vs v6: kotwice utracone 3 (zaakceptowane 3, zgoda użytkownika) |
+    RT-9: 118 twierdzeń, poparcie 0,97, blokad 0 | recenzja v7: PEER-UWAGI
 ```
 
 ## Ograniczenia jawne
 
 Narzędzie nie ocenia trafności tezy, wierności parafrazy ani kompletności rejestru: rejestr bez
-pozycji = brak kontroli tej pozycji. Wzorce `ryzykowne` pisze model z akt — przegląd przy RT-7.
+pozycji = brak kontroli tej pozycji. Wzorce `ryzykowne` pisze model z akt — przegląd przy RT-7. RT-9 wybiera zdania wzorcami
+ogólnymi: zdanie błędne bez flagi nie trafi do weryfikatora (tryb `--wszystkie` = każde zdanie).
+Werdykt POPARTE ze źródłem URL nie jest sprawdzany offline.

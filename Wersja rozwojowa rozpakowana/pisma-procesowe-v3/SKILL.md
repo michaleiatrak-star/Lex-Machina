@@ -1,6 +1,6 @@
 ---
 name: pisma-procesowe-v3
-version: "5.62"
+version: "5.63"
 type: executive-pisma
 status: production
 description: "Zaawansowane pisma procesowe: pozwy, odpowiedzi, apelacje, zażalenia i inne pisma wymagające strategii, faktów, dowodów, weryfikacji prawa i finalnej walidacji dokumentu."
@@ -509,7 +509,7 @@ KROK ET: Eliminacja tez i weryfikacja przepisów
 
 > `view shared/MOD-REJESTR-TWIERDZEN.md` → RT-0: `rejestr.json` (sprawy równoległe klienta,
 > fakty znane tylko z relacji klienta, role osób). Każdą korektę użytkownika dopisz od razu.
-> W W3 i przy każdej kolejnej wersji: RT-1…RT-7 przed ST-FINAL (wiersz RT). Niewykonane = W1-RT ✗.
+> W W3 i przy każdej kolejnej wersji: RT-1…RT-7 i RT-9 przed ST-FINAL (wiersz RT). Niewykonane = W1-RT ✗.
 
 ### W1.2c-PRE — KARTY DOWODOWE I ŁAŃCUCHY (gdy ≥2 dokumenty dostarczone)
 
