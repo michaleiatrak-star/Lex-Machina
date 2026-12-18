@@ -1,6 +1,6 @@
 ---
 name: dr-02-prawo-cywilne-rodzinne-gospodarcze
-version: "3.144"
+version: "3.145"
 description: "Prawo cywilne, rodzinne i gospodarcze: KC, KPC, spadki, rodzina, spółki, upadłość, restrukturyzacja, windykacja i odpowiedzialność kontraktowa/deliktowa."
 dependencies:
   requires:
@@ -123,7 +123,7 @@ Przy sprawach z tej dziedziny rozważ doładowanie (`view`) definicji:
 - BAS-W35 Nakaz zapłaty: sprzeciw vs zarzuty vs EPU (różne terminy/skutki)
 
 <!-- lex:wykonuje-aplikacja: REJESTR-MODULOW -->
-## Moduły (93 łącznie — rejestracja w SKILL.md; głębokość w MAPA-POKRYCIA)
+## Moduły (94 łącznie — rejestracja w SKILL.md; głębokość w MAPA-POKRYCIA)
 
   [✓] OK    mod-KC-current-state-COV
   [✓] OK    mod-KPC-current-state-COV
@@ -147,6 +147,8 @@ Przy sprawach z tej dziedziny rozważ doładowanie (`view`) definicji:
               (krytyczne luki audytu KPC: orzeczenia, postępowania odrębne, nieproces, egzekucja, jurysdykcja)
   [✓] OK    mod-kaucja-najem-lokalu
               (kaucja przy najmie zwykłym i okazjonalnym)
+  [✓] NOWY  mod-KC-zlecenie-uslugi
+              (umowa zlecenia i usług, art. 734–751 KC: wynagrodzenie, zastępca, wypowiedzenie, przedawnienie, klauzule)
 ```
 
 **KOREKTA LICZNIKA 2026-08-14d:** poprzednia wartość („43” przy 42 modułach na dysku) była ZAWYŻONA O 1 JUŻ PRZED dodaniem mod-KPC-nieproces-czesc-ogolna — wykryte przy mechanicznej kontroli dysk/checklista. Po dodaniu nowego modułu rzeczywisty stan to 43 moduły i 43 wpisy [✓], zero modułów-widm.

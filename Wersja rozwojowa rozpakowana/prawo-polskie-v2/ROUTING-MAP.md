@@ -1041,7 +1041,7 @@ audyt-systemu-v4/references/AUDIT-JOURNAL.md, AUDYT-2026-06-14f.*
 | Dziedzina | Zamknięcie stanu | Teksty jednolite | Nowelizacje po t.j. | Otwarte |
 |---|---|---:|---:|---:|
 | dr-01-ustroj-konstytucyjny-i-zrodla-prawa | 2026-12-16 | 22 | 17 | 0 |
-| dr-02-prawo-cywilne-rodzinne-gospodarcze | 2026-12-16 | 67 | 67 | 0 |
+| dr-02-prawo-cywilne-rodzinne-gospodarcze | 2026-12-18 | 67 | 67 | 0 |
 | dr-03-prawo-karne-wykroczenia-egzekucja | 2026-12-16 | 14 | 15 | 0 |
 | dr-04-prawo-pracy-zus-swiadczenia | 2026-12-16 | 27 | 25 | 0 |
 | dr-05-prawo-administracyjne-sadowoadministracyjne | 2026-12-16 | 17 | 3 | 0 |

@@ -14,6 +14,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | KC — indeks current-state całego kodeksu; szkoda na osobie: odszkodowanie i zadośćuczynienie za krzywdę | `mod-KC-current-state-COV.md` | 🟢 B+/COV |
 | KC — zobowiązania / odpowiedzialność | `mod-KC-cywilne-zobowiazania-odpowiedzialnosc` | ✅ aktywny; fresh gate |
 | KC — konsumenckie | `mod-KC-konsumenckie` | ✅ aktywny; fresh gate |
+| KC — zlecenie i umowy o świadczenie usług (art. 734–751) | `mod-KC-zlecenie-uslugi` | ✅ aktywny; fresh gate |
 | KC — spadki, część główna | `mod-KC-spadki` | ✅ aktywny |
 | KC — zachowek / dział / rozrządzenia | `mod-KC-spadki-zachowek-dzial-rozrzadzenia` | ✅ aktywny |
 | KC — długi spadkowe / umowy / transgraniczne | `mod-KC-spadki-dlugi-umowy-transgraniczne` | ✅ aktywny; fresh gate UE |
@@ -148,7 +149,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 <!-- migawka:start -->
 ## Migawka stanu prawnego
 
-**Zamknięcie stanu:** 2026-12-16 — teksty jednolite i nowelizacje po nich według ELI na ten dzień (`audyt-systemu-v4/scripts/migawka_stanu.py --zamknij`, METODYKA-MODULY-DR W-8). Następne sprawdzenie bada akty ogłoszone po 2026-12-16 (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku co najmniej jednego modułu — do wdrożenia (W-2…W-6), nie stan pozytywny.
+**Zamknięcie stanu:** 2026-12-18 — teksty jednolite i nowelizacje po nich według ELI na ten dzień (`audyt-systemu-v4/scripts/migawka_stanu.py --zamknij`, METODYKA-MODULY-DR W-8). Następne sprawdzenie bada akty ogłoszone po 2026-12-18 (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku co najmniej jednego modułu — do wdrożenia (W-2…W-6), nie stan pozytywny.
 
 | Akt — t.j. albo akt pierwotny (ELI) | Nowelizacje po t.j. / po ogłoszeniu znane w migawce | Otwarte w modułach | Moduły |
 |---|---|---|---|
@@ -201,7 +202,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | DU/2026/533 | DU/2026/1206 (od 2027-01-11), DU/2026/1605 (od 2028-01-01) | — | 16 |
 | DU/2026/558 | — | — | 1 |
 | DU/2026/783 | — | — | 2 |
-| DU/2026/795 | — | — | 22 |
+| DU/2026/795 | — | — | 23 |
 | DU/2026/830 | — | — | 1 |
 | DU/2026/880 | DU/2026/1077 (od 2026-11-11) | — | 1 |
 | DU/2026/881 | — | — | 1 |

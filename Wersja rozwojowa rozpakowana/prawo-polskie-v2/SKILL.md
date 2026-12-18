@@ -1,6 +1,6 @@
 ---
 name: prawo-polskie-v2
-version: "6.164"
+version: "6.165"
 type: domain-router
 status: production
 compatibility: "live_web_lookup, cross_skill_file_read"
@@ -11,7 +11,8 @@ dependencies:
     - prawo-polskie-moduly-v1  # 2026-12-16: druga część warstwy PL (moduły kluczy JUR:)
   # 2026-09-27e: jawna zależność (każdy skill systemu korzysta z `shared`); pole czytane przy imporcie z marketplace
 changelog: |
-  Wersja bieżąca: 6.164 (2026-12-18): Routing błyskawiczny DR-02: umowa zlecenia (cywilna, art. 734-751 KC: tytuł XXI Zlecenie, t.j. Dz.U. 2026 poz. 795, ISAP 2026-12-18, bez zmian po t.j.), zleceniodawca, zleceniobiorca, wypowiedzenie zlecenia, klauzula umowna, ograniczenie / wyłączenie odpowiedzialności, utracone korzyści; składki ZUS, stawka minimalna i staż od zlecenia zostają w DR-04 (fraza "umowa zlecenie"); test 10/10 pytań
+  Wersja bieżąca: 6.165 (2026-12-18): ROUTING-MAP: migawka DR-02 zamknięta 2026-12-18 po dodaniu mod-KC-zlecenie-uslugi (art. 734–752 KC)
+  6.164 (2026-12-18): Routing błyskawiczny DR-02: umowa zlecenia (cywilna, art. 734-751 KC: tytuł XXI Zlecenie, t.j. Dz.U. 2026 poz. 795, ISAP 2026-12-18, bez zmian po t.j.), zleceniodawca, zleceniobiorca, wypowiedzenie zlecenia, klauzula umowna, ograniczenie / wyłączenie odpowiedzialności, utracone korzyści; składki ZUS, stawka minimalna i staż od zlecenia zostają w DR-04 (fraza "umowa zlecenie"); test 10/10 pytań
   6.163 (2026-12-17): Data Act w module umow: art. 13 (nieuczciwe postanowienia B2B), art. 4 ust. 6-8 (tajemnica przedsiebiorstwa), art. 23-31 i 29 (zmiana dostawcy), art. 50 (stosowanie); organ PL Prezes UKE wg ustawy uchwalonej 8.12.2026, przed publikacja w Dz.U. (EUR-Lex 32023R2854, ISAP 2026-12-17)
   6.162 (2026-12-16): PRAWO-HARDGATE KROK 4: data brzmienia dobierana do każdego przepisu (materialny: data zdarzenia; procesowy: dzień czynności)
   6.161 (2026-12-16): Migracja PL (E4) shared i audyt: normy do prawo-polskie-moduly-v1 (klucze JUR), korekty wg t.j. ELI 2026-12-16; linie archiwum w raportach audytu
@@ -24,7 +25,6 @@ changelog: |
   6.154 (2026-12-16): Migawka stanu prawnego (W-8, T52): sekcja migawki 2026-12-16 w MAPA-AKTOW każdej DR i w ROUTING-MAP (t.j. i akty pierwotne z nagłówków, nowelizacje po nich wg ELI, otwarte pozycje). DR-10: usunięty błędny nagłówek „UDL — t.j. 2026/15→1628” (to t.j. ustawy o zawodach pielęgniarki i położnej; UDL = t.j. 2026/156, zm. 2026/972 — art. 27a), nagłówek UZPP t.j. 2026/1628 (obejmuje 2026/26, 203, 986, 1123; art. 16 ust. 2026/1123 od 2027-01-01). DR-08: skrót USP z pełną nazwą (samorząd powiatowy ≠ ustrój sądów). KATALOG-TJ przebudowany (mapy_tj.py).
   6.153 (2026-12-16): automatyczna aktualizacja numerów t.j. z ELI 2026-12-16: Ministra Edukacji Narodowej w sprawie indywidualnego obowiązkowego rocznego przy 2023/2468 → 2026/1558; Ministra Edukacji Narodowej w sprawie oddziałów i szkół sportowych oraz oddziałó 2020/2138 → 2026/1534; Ministra Edukacji Narodowej w sprawie warunków i sposobu organizowania nauki rel 2020/983 → 2026/1648; Ministra Gospodarki Morskiej i Żeglugi Śródlądowej w sprawie wymiarów i okresów  2022/1556 → 2026/1645; Ministra Kultury, Dziedzictwa Narodowego i Sportu w sprawie szczegółowych kwalif 2023/2238 → 2026/1673; Ministra Rolnictwa i Rozwoju Wsi w sprawie szczegółowych warunków i trybu udziel 2020/2244 → 2026/1568; Ministra Sprawiedliwości w sprawie limitu przyjęć na kierunki studiów dla funkcj 2022/1208 → 2026/1624; Ministra Sprawiedliwości w sprawie sposobu wnoszenia pism procesowych za pośredn 2023/540 → 2026/1679; Ministra Środowiska w sprawie nadania statutu Regionalnej Dyrekcji Ochrony Środo 2023/2004 → 2026/1683; o funduszach inwestycyjnych i zarządzaniu alternatywnymi funduszami inwestycyjny 2026/60 → 2026/1665; o zawodach pielęgniarki i położnej 2026/15 → 2026/1628 (sam numer t.j.; treść przepisów nie porównywana)
   6.152 (2026-12-13): świadczenie wspierające: odwołanie od decyzji WZON do sądu pracy i ubezpieczeń społecznych (art. 6c ust. 8 u.r.z.s., art. 477^9 KPC), nie SKO/WSA; kwoty zaokrąglane w górę (art. 4 ust. 2 u.ś.w.: 40% = 792 zł) (ELI 2026-12-13)
-  6.151 (2026-12-09): isap_diagnoza: oba hosty ELI (api.sejm.gov.pl, eli.gov.pl) - DNS, TLS, HTTP i rozpoznanie odmowy zapory F5; wniosek: blokada IP/odcisku klienta, awaria zrodla albo siec uzytkownika (#180 pkt 3)
 ---
 
 > **Universal runtime:** przed wykonaniem zastosuj kanoniczny `shared/UNIVERSAL-RUNTIME-ADAPTER.md` z osobnego skilla `shared`. Lokalna sekcja adaptera poniżej jedynie go doprecyzowuje.
