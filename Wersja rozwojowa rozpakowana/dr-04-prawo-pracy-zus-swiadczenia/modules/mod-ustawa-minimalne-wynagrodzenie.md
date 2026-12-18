@@ -33,6 +33,10 @@ Rozporządzenie RM w sprawie wysokości minimalnego wynagrodzenia i minimalnej s
       potwierdzone bezpośrednio treścią rozporządzenia (dziennikustaw.gov.pl,
       Rząd 1) oraz gov.pl/MRPiPS (Rząd 1). WERYFIKUJ PONOWNIE, jeśli
       używasz tego po ogłoszeniu ewentualnej korekty w trakcie 2026 r.
+2027 [OD 2027-01-01: 2026/1213]: 4950 zł brutto/mies. — minimalna stawka
+      godzinowa: 32,30 zł. Rozp. RM z 14.09.2026 r. (Dz.U. 2026 poz. 1213,
+      § 1–3, wejście w życie 1.01.2027) ✅ ELI tekst ogłoszony 2026-12-18.
+      Do 31.12.2026 stosuj wartości 2026.
 ```
 
 ## Zakres

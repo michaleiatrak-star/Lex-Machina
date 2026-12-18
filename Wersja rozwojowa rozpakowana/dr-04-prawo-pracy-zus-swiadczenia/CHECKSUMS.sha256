@@ -2,7 +2,7 @@
 9a26324ab500f08dcda68ce236dcaba2edb447babb39dcb7d48b236e16fd0907  ./MAPA-AKTOW.md
 84fbdd6dfdb3ad551151d32894512f714a9bac83704cc5785ed005145dedf73a  ./MAPA-POKRYCIA.md
 a986dcd31efdd096cf4b443546167244d8a775903ead547b5efd34c80f594660  ./PORTABILITY-MANIFEST.md
-19c79e717edf6e3c87859d587fe84779be6e05c7882066d822e3399109655c21  ./SKILL.md
+29734cc98f6d0e66ceddad638f01b20d37beb880be3d1d5b6d5603201558662b  ./SKILL.md
 47051ab8dbef53d8b88099b73b2ef0aa23b5d25890379654938526598bbafd37  ./agents/openai.yaml
 9be88f8dd4c5e658961515c71389eafd45142ffa68bcae58e8dcff57d178ed91  ./assets/icon.svg
 5ecfc54fdbb85a5cec63c76b942afc3053fdd9b2fc4034b250b46c1a39f3ee57  ./modules/mod-BHP-ogolne-oswietlenie-monitory.md
@@ -39,7 +39,7 @@ aafd38cb102c155ae885439c49d8d0eb52e2ec88aab81c8adc3ac8cfe2bc668d  ./modules/mod-
 fc87080a9212bb77450c0dd0069252c7ccdce4e9ca051a6bd1d166c1a9069607  ./modules/mod-ustawa-asystencja-osobista.md
 6e230e832205ff732753ec550d8c3747bd75c97e817e304a14c966dffd1023b7  ./modules/mod-ustawa-karta-nauczyciela-pracownicze.md
 14d82297f1c8cf008e9087190ce5de055b2cb401a3a3c714c52e86b698272992  ./modules/mod-ustawa-kasy-zapomogowo-pozyczkowe.md
-89d7090e481e5880f99d5180f1bb6bfafed6aadef1c3c379aaeca1460e79721e  ./modules/mod-ustawa-minimalne-wynagrodzenie.md
+e91161ed617205885a1088b1899f238cdbf135474133c638c14d7028a8dcad6d  ./modules/mod-ustawa-minimalne-wynagrodzenie.md
 c9c8031398a10c4e0bb57b57032019b0ac8c71a801a4d7017abcdc87720388eb  ./modules/mod-ustawa-ochrona-konkurencji-konsumentow-UOKiK.md
 bffc11a07b13e3286430026ab306f6d294bfc323a7a8413821d5e00eeea589d9  ./modules/mod-ustawa-osoby-starsze-opieka-dlugoterminowa-bon-senioralny.md
 3aff7326401172aafaf76b73f8804cb71b877bfacff3edbff365efb35c3e2fcd  ./modules/mod-ustawa-pomoc-spoleczna.md
@@ -56,5 +56,5 @@ c180aa570ec64f5e2fa90d4341b35af2c8a8a40697aefa790d285a316a906133  ./modules/mod-
 f82c5610f474a2afc9bf205de58d85c7c000a8234adc58b6087248c8dec77bd6  ./modules/mod-ustawa-zwolnienia-grupowe.md
 80e05d21f03188e1c1240a67767a8f28f250a76ddbf2600906f625bb268aae11  ./modules/mod-wypadek-przy-pracy-choroba-zawodowa.md
 5ff5de30ca704f7af7d5b79a23a75990649db2fa965088368a522170952f67ba  ./modules/mod-zwolnienia-grupowe-current-state-COV.md
-799b817cbb6bab7d86cb9d8c1227d0c3e20011afb8c037d32a47484a9083e160  ./references/CHANGELOG.md
+b4e11a04dbeeeda2f30a0f46ec046d3e4bbfe820810aa76414c77befc2a9127c  ./references/CHANGELOG.md
 524575362b60f3d2eeb1b219131da9540142ca27bf15bcd7e46e31618e6ccc06  ./references/HISTORIA-ZMIAN-PLIKOW.md
