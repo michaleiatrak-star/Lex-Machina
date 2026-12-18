@@ -1,5 +1,6 @@
 # CHANGELOG — prawo-polskie-v2
 
+- 6.164 (2026-12-18): Routing błyskawiczny DR-02: umowa zlecenia (cywilna, art. 734-751 KC: tytuł XXI Zlecenie, t.j. Dz.U. 2026 poz. 795, ISAP 2026-12-18, bez zmian po t.j.), zleceniodawca, zleceniobiorca, wypowiedzenie zlecenia, klauzula umowna, ograniczenie / wyłączenie odpowiedzialności, utracone korzyści; składki ZUS, stawka minimalna i staż od zlecenia zostają w DR-04 (fraza "umowa zlecenie"); test 10/10 pytań
 - 6.163 (2026-12-17): Data Act w module umow: art. 13 (nieuczciwe postanowienia B2B), art. 4 ust. 6-8 (tajemnica przedsiebiorstwa), art. 23-31 i 29 (zmiana dostawcy), art. 50 (stosowanie); organ PL Prezes UKE wg ustawy uchwalonej 8.12.2026, przed publikacja w Dz.U. (EUR-Lex 32023R2854, ISAP 2026-12-17)
 - 6.162 (2026-12-16): PRAWO-HARDGATE KROK 4: data brzmienia dobierana do każdego przepisu (materialny: data zdarzenia; procesowy: dzień czynności)
 - 6.161 (2026-12-16): Migracja PL (E4) shared i audyt: normy do prawo-polskie-moduly-v1 (klucze JUR), korekty wg t.j. ELI 2026-12-16; linie archiwum w raportach audytu

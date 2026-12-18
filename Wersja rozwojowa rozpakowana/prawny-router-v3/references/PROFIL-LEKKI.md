@@ -1,7 +1,8 @@
 # PROFIL-LEKKI — kolejność odczytu zasobów obowiązkowych
 
 > **Plik:** `prawny-router-v3/references/PROFIL-LEKKI.md`
-> **Wersja:** 1.3 (2026-10-10) — koszty zmierzone ponownie (`wc -c`), ST jako bezwarunkowy;
+> **Wersja:** 1.4 (2026-12-18) — UP-6 w LEKKIM = wykonanie skrócone UP-6-L, bez odczytu CN/REM (test A/B);
+>              1.3 (2026-10-10) — koszty zmierzone ponownie (`wc -c`), ST jako bezwarunkowy;
 >              1.2 (2026-09-10b) — rdzeń po F-180;
 >              1.1 (2026-09-10) — przesłanka kosztowa skorygowana (F-179);
 >              1.0 wprowadzona w routerze 3.43, flaga F-173.
@@ -57,7 +58,7 @@ Tokeny szacowane przy ≈3,7 B/token (polski tekst z diakrytykami) — szacunek,
 | `name` + `description` 32 skilli | **zawsze**, niezależnie od sprawy | ≈5,9 kB ≈ 1,5 tys. tokenów |
 | Rdzeń R-1…R-5 (router, KROK 0A, KROK 1, PRAWO-HARDGATE, SELF-CHECK) | po wyzwoleniu routera — **bezwarunkowo, w każdej sprawie** | ≈102,8 kB ≈ 28 tys. tokenów |
 | `MOD-STEP-TRACKER` | ⛔ **praktycznie bezwarunkowo** — router KROK 0-ST (ST-INIT w każdej sesji) | ≈12,4 kB ≈ 3,4 tys. tokenów |
-| Rdzeń + CN-GATE + REM-GATE (UP-6: każda sprawa) | w praktyce w każdej sprawie z rozstrzygnięciem i oddaniem wyniku | ≈126 kB ≈ 34 tys. tokenów |
+| Rdzeń + CN-GATE + REM-GATE (UP-6, profil PEŁNY) | w każdej sprawie profilu PEŁNEGO; w LEKKIM zamiast nich UP-6-L w rdzeniu | ≈126 kB ≈ 34 tys. tokenów |
 | Zasoby warunkowe (CN, REM, WYJ, OŚ, HIERARCHIA, DISCLAIMER, …) | wyłącznie po padnięciu wyzwalacza | 0–103 kB |
 | PRIMARY + moduły dziedzinowe + materiał sprawy | po routingu | zmienne |
 
@@ -132,10 +133,8 @@ przez F-113.
 | `JUR:oplaty-sadowe` | ⛔ zamierzasz podać KWOTĘ opłaty, taksy albo wyliczenia | przed pierwszą liczbą — KROK 0 to pytanie, czy strona w ogóle płaci |
 | `JUR:hierarchia-zrodel` | pierwszy URL w odpowiedzi | przed nadaniem pierwszego znacznika RZĄD |
 | `references/ZRODLA-AKTOW-FALLBACK.md` | pierwszy akt polski | przed pierwszą próbą pobrania tekstu |
-| `shared/MOD-CN-GATE.md` | pierwsze rozstrzygnięcie / zarzut / roszczenie / kwalifikacja | przed sformułowaniem tego rozstrzygnięcia |
 | `shared/MOD-WYJATEK-GATE.md` | ≥1 powołany artykuł | przy pierwszym powołaniu aktu |
 | `shared/MOD-OS-CZASU-PRZESLANEK.md` | ≥2 daty w stanie faktycznym | przed konkluzją |
-| `shared/MOD-REM-GATE.md` | oddajesz analizę / opinię / raport / pismo | przed HYBRID-VALIDATION |
 | `shared/DISCLAIMER.md` | odpowiedź zawiera treść prawną | KROK 7 |
 | `shared/MOD-STEP-TRACKER.md` | ⛔ ST-INIT: każda sesja (router KROK 0-ST — faktycznie bezwarunkowo) · FAZA 2/3: ścieżka dokumentu | ST-INIT: zaraz po HG-ACTIVE; FAZA 3: przed pierwszym `present_files` |
 | `shared/DOSTEP-MASZYNOWY-API.md` | użycie kanału kodu (`bash`/`curl`) | przed pierwszym wywołaniem |
@@ -153,9 +152,27 @@ przez F-113.
 | `references/AUDYT-KLUCZA-ODPOWIEDZI.md` | kategoria [11] | przed werdyktem porównawczym |
 | `dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-kwalifikator-karnomaterialny.md` | sprawa karna, po decyzji frameworku | przed kwalifikacją |
 
-⛔ **UP-6 pozostaje bez zmian.** CN-GATE i REM-GATE działają w KAŻDEJ sprawie,
-w obu jurysdykcjach, bez wyjątku. Odroczony jest ODCZYT modułu, nie WYKONANIE
-bramki — i odczyt następuje najpóźniej w chwili, gdy bramka ma zadziałać.
+### UP-6-L — CN i REM w profilu LEKKIM
+
+⛔ CN-GATE i REM-GATE działają w KAŻDEJ sprawie, w obu jurysdykcjach, bez wyjątku.
+W profilu LEKKIM wykonuje je rdzeń, bez odczytu `MOD-CN-GATE` i `MOD-REM-GATE`
+i bez bloku w odpowiedzi. Przed oddaniem odpowiedzi sprawdź normę, na której
+opierasz rozstrzygnięcie:
+
+- **CN-1 czasowy:** obowiązuje w dacie zdarzenia (przepis przejściowy, wejście w życie);
+- **CN-2 podmiotowy:** obejmuje ten podmiot (status, wyłączenie podmiotowe);
+- **CN-3 przedmiotowy:** obejmuje tę czynność lub sytuację;
+- **REM-1:** odmowa, oddalenie lub „nie przysługuje” → wskaż drogę alternatywną albo napisz, że jej nie ma;
+- **REM-2:** brak danych → rozstrzygnięcie warunkowe („jeśli X — A, jeśli Y — B”), nie non liquet.
+
+Wynik NIE albo wątpliwość w CN-1…CN-3 mówisz wprost w odpowiedzi.
+
+Pełne moduły i widoczne bloki obowiązują w profilu PEŁNYM, a więc także
+w każdym przypadku zakazu profilu LEKKIEGO (sprawa karna, pismo, kategoria [11]).
+
+Podstawa (pomiar, nie teza): test A/B 2026-12-18, 5 pytań DR w świeżych sprawach.
+Odczyt CN, WYJ i REM z góry kosztował +9% i nie poprawił wyniku: ocena na ślepo
+50 pkt bez odczytu wobec 44 z odczytem.
 
 ---
 
