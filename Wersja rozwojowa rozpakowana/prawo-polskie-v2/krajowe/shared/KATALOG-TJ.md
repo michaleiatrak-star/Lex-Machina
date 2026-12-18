@@ -15,7 +15,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | Dekret Polskiego Komitetu Wyzwolenia Narodowego — o wymiarze kary dla faszystowsko-hitlerowskich zbrodniarzy winnych zabójstw i znęcania się nad ludnością cywilną i jeńcami oraz dla zdrajców Narodu Polskiego | Dz.U. 1946 poz. 377 t.j.; zm. po t.j.: 1947/390 od 1947-11-05, 1948/124 od 1948-04-10, 1949/238 od 1949-07-01 | DR-10 | podstawa prawna: o tymczasowym trybie wydawania dekretów z mocą ustawy |
 | Dekret — o rejestracji i umarzaniu niektórych dokumentów na okaziciela emitowanych przed dniem 1 września 1939 r | Dz.U. 1948 poz. 190 t.j. | DR-10 | podstawa prawna: o trybie wydawania dekretów z mocą ustawy |
 | Dekret — o uwłaszczeniu i o uregulowaniu innych spraw, związanych z reformą rolną i osadnictwem rolnym | Dz.U. 1959 poz. 78 t.j.; zm. po t.j.: 1961/161 od 1961-07-21, 1971/250 od 1971-11-04, 1990/198 od 1990-05-27, 1998/668 od 1999-01-01 | DR-10 | tytuł (heurystyka) |
-| FUS — o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych | Dz.U. 2026 poz. 1533 t.j. | DR-04 | nagłówek modułu |
+| FUS — o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych | Dz.U. 2026 poz. 1533 t.j.; zm. po t.j.: 2026/1713 [OD 2027-09-17: 2026/1713] | DR-04 | nagłówek modułu |
 | KC — Kodeks cywilny | Dz.U. 2026 poz. 795 t.j.; zm. po t.j.: 2026/507 [OD 2028-11-01: 2026/507]; przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] | DR-02, DR-07, DR-09, DR-10, DR-11, DR-12 | nagłówek modułu |
 | KK — Kodeks karny | Dz.U. 2026 poz. 1342 t.j.; zm. po t.j.: 2026/1466 od 2026-11-21 | DR-01, DR-02, DR-03, DR-09, DR-11, DR-13, DR-15 | nagłówek modułu |
 | KKS — Kodeks karny skarbowy | Dz.U. 2025 poz. 633 t.j.; zm. po t.j.: 2026/347 od 2026-03-18, 2026/421 od 2026-04-14, 2026/901 od 2026-07-21, 2026/846 od 2026-10-01, 2026/846 [OD 2026-12-26: 2026/846], 2026/1509 [OD 2029-07-01: 2026/1509] | DR-03, DR-06 | nagłówek modułu |
@@ -27,7 +27,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | KP — Kodeks pracy | Dz.U. 2026 poz. 1245 t.j. | DR-02, DR-04, DR-11, DR-15 | nagłówek modułu |
 | KPA — Kodeks postępowania administracyjnego | Dz.U. 2025 poz. 1691 t.j. | DR-05, DR-08, DR-09, DR-11, DR-13 | nagłówek modułu |
 | KPC — Kodeks postępowania cywilnego | Dz.U. 2026 poz. 468 t.j.; zm. po t.j.: 2026/473 od 2026-07-08, 2026/830 od 2026-07-08, 2026/1003 od 2026-10-28, 2026/1046 od 2026-11-05, 2026/1296 od 2026-11-06, 2026/1608 [OD 2027-01-03: 2026/1608] | DR-02, DR-07, DR-12, DR-14 | nagłówek modułu |
-| KPK — Kodeks postępowania karnego | Dz.U. 2026 poz. 490 t.j.; zm. po t.j.: 2026/421 od 2026-04-14, 2026/638 od 2026-05-28, 2026/760 od 2026-06-12, 2026/882 od 2026-07-16, 2026/901 od 2026-07-21, 2026/1600 [OD 2026-12-18: 2026/1600], 2026/1657 [OD 2027-03-01: 2026/1657]; przyszłe ujęte w t.j.: 2026/187 [OD 2028-05-19: 2026/187] | DR-02, DR-03, DR-12, DR-13 | nagłówek modułu |
+| KPK — Kodeks postępowania karnego | Dz.U. 2026 poz. 490 t.j.; zm. po t.j.: 2026/421 od 2026-04-14, 2026/638 od 2026-05-28, 2026/760 od 2026-06-12, 2026/882 od 2026-07-16, 2026/901 od 2026-07-21, 2026/1600 od 2026-12-18, 2026/1657 [OD 2027-03-01: 2026/1657]; przyszłe ujęte w t.j.: 2026/187 [OD 2028-05-19: 2026/187] | DR-02, DR-03, DR-12, DR-13 | nagłówek modułu |
 | KPW — Ustawa z dnia 24 sierpnia 2001 r - Kodeks postępowania w sprawach o wykroczenia | Dz.U. 2026 poz. 1336 t.j.; zm. po t.j.: 2020/2320 [OD 2029-10-01: 2020/2320] | DR-03 | nagłówek modułu |
 | KredKons — o kredycie konsumenckim | Dz.U. 2025 poz. 1362 t.j.; zm. po t.j.: 2026/1206 [OD 2027-01-11: 2026/1206] | DR-02 | nagłówek modułu |
 | KRO — Kodeks rodzinny i opiekuńczy | Dz.U. 2026 poz. 236 t.j. | DR-02 | nagłówek modułu |
@@ -634,7 +634,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | OP — Ordynacja podatkowa | Dz.U. 2026 poz. 622 t.j.; zm. po t.j.: 2026/846 od 2026-06-26, 2025/1235 od 2026-07-12, 2026/1154 od 2026-09-16, 2026/825 od 2026-09-24, 2026/846 od 2026-10-01, 2026/875 [OD 2027-01-01: 2026/875], 2026/1098 [OD 2027-01-01: 2026/1098], 2026/1542 [OD 2027-01-01: 2026/1542], 2026/1206 [OD 2027-01-11: 2026/1206]; przyszłe ujęte w t.j.: 2025/1669 [OD 2027-04-02: 2025/1669] | DR-06 | nagłówek modułu |
 | PCC — o podatku od czynności cywilnoprawnych | Dz.U. 2026 poz. 191 t.j.; zm. po t.j.: 2026/1354 od 2026-11-03 | DR-06 | nagłówek modułu |
 | PHom — o systemach homologacji pojazdów oraz ich wyposażenia | Dz.U. 2023 poz. 919 (akt pierwotny, bez t.j.) | DR-09 | nagłówek modułu |
-| PIT — o podatku dochodowym od osób fizycznych | Dz.U. 2026 poz. 592 t.j.; zm. po t.j.: 2026/779 od 2026-07-01, 2026/1079 od 2026-09-10, 2026/846 od 2026-10-01, 2026/1287 od 2026-11-01, 2026/1371 od 2026-11-05, 2026/1585 od 2026-11-30, 2026/1347 od 2026-12-01, 2026/1556 od 2026-12-10, 2026/1609 [OD 2026-12-18: 2026/1609], 2026/1541 [OD 2026-12-31: 2026/1541], 2026/1098 [OD 2027-01-01: 2026/1098], 2026/1354 [OD 2027-01-01: 2026/1354], 2026/1541 [OD 2027-01-01: 2026/1541], 2026/1542 [OD 2027-01-01: 2026/1542], 2026/1585 [OD 2027-01-01: 2026/1585], 2026/1586 [OD 2027-01-01: 2026/1586], 2026/1123 [OD 2028-01-01: 2026/1123] | DR-06 | nagłówek modułu |
+| PIT — o podatku dochodowym od osób fizycznych | Dz.U. 2026 poz. 592 t.j.; zm. po t.j.: 2026/779 od 2026-07-01, 2026/1079 od 2026-09-10, 2026/846 od 2026-10-01, 2026/1287 od 2026-11-01, 2026/1371 od 2026-11-05, 2026/1585 od 2026-11-30, 2026/1347 od 2026-12-01, 2026/1556 od 2026-12-10, 2026/1609 od 2026-12-18, 2026/1541 [OD 2026-12-31: 2026/1541], 2026/1098 [OD 2027-01-01: 2026/1098], 2026/1354 [OD 2027-01-01: 2026/1354], 2026/1541 [OD 2027-01-01: 2026/1541], 2026/1542 [OD 2027-01-01: 2026/1542], 2026/1585 [OD 2027-01-01: 2026/1585], 2026/1586 [OD 2027-01-01: 2026/1586], 2026/1123 [OD 2028-01-01: 2026/1123] | DR-06 | nagłówek modułu |
 | PKE — Prawo komunikacji elektronicznej | Dz.U. 2024 poz. 1221 (akt pierwotny, bez t.j.) | DR-11, DR-12 | nagłówek modułu |
 | POS — Prawo ochrony środowiska | Dz.U. 2026 poz. 1453 t.j.; zm. po t.j.: 2026/1632 [OD 2026-12-22: 2026/1632], 2026/1604 [OD 2027-01-01: 2026/1604]; przyszłe ujęte w t.j.: 2026/176 [OD 2027-02-18: 2026/176] | DR-09 | nagłówek modułu |
 | PożLomb — o konsumenckiej pożyczce lombardowej | Dz.U. 2024 poz. 1111 t.j.; zm. po t.j.: 2026/875 [OD 2027-01-01: 2026/875], 2026/1206 [OD 2027-01-11: 2026/1206] | DR-02 | nagłówek modułu |
@@ -2574,12 +2574,12 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | Rozporządzenie — w sprawie ogólnych przepisów bezpieczeństwa i higieny pracy | Dz.U. 2003 poz. 1650 t.j. | DR-04 | nagłówek modułu |
 | RzeczZnal — o rzeczach znalezionych | Dz.U. 2023 poz. 501 t.j. | DR-02 | nagłówek modułu |
 | SHom — o systemach homologacji typu UE i nadzoru rynku silników spalinowych przeznaczonych do maszyn mobilnych nieporuszających się po drogach | Dz.U. 2020 poz. 1339 (akt pierwotny, bez t.j.) | DR-09 | nagłówek modułu |
-| SUS — o systemie ubezpieczeń społecznych | Dz.U. 2026 poz. 1474 t.j. | DR-04 | nagłówek modułu |
+| SUS — o systemie ubezpieczeń społecznych | Dz.U. 2026 poz. 1474 t.j.; zm. po t.j.: 2026/1713 [OD 2027-12-17: 2026/1713] | DR-04 | nagłówek modułu |
 | Timeshare — o timeshare | Dz.U. 2011 poz. 1370 (akt pierwotny, bez t.j.) | DR-02 | nagłówek modułu |
 | u.KRS — o Krajowym Rejestrze Sądowym | Dz.U. 2026 poz. 1505 t.j. | DR-02 | nagłówek modułu |
 | UABW — o Agencji Bezpieczeństwa Wewnętrznego oraz Agencji Wywiadu | Dz.U. 2026 poz. 937 t.j.; zm. po t.j.: 2026/1003 od 2026-10-28, 2026/1281 od 2026-10-31, 2026/1123 [OD 2028-01-01: 2026/1123] | DR-13 | nagłówek modułu |
 | UAktRodz — o wspieraniu rodziców w aktywności zawodowej oraz w wychowaniu dziecka - "Aktywny rodzic" | Dz.U. 2026 poz. 532 t.j.; zm. po t.j.: 2026/1123 [OD 2028-01-01: 2026/1123] | DR-04 | nagłówek modułu |
-| UAnt — o ograniczeniu prowadzenia działalności gospodarczej przez osoby pełniące funkcje publiczne | Dz.U. 2025 poz. 499 t.j.; zm. po t.j.: 2026/160 od 2026-02-27, 2026/177 od 2026-03-04, 2026/1003 od 2026-10-28 | DR-15 | nagłówek modułu |
+| UAnt — o ograniczeniu prowadzenia działalności gospodarczej przez osoby pełniące funkcje publiczne | Dz.U. 2026 poz. 1705 t.j. | DR-15 | nagłówek modułu |
 | UARiMR — o Agencji Restrukturyzacji i Modernizacji Rolnictwa | Dz.U. 2026 poz. 942 t.j.; zm. po t.j.: 2026/1605 [OD 2028-01-01: 2026/1605] | DR-10 | nagłówek modułu |
 | UbezpObow — o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych | Dz.U. 2026 poz. 783 t.j. | DR-02 | nagłówek modułu |
 | UBiA — o broni i amunicji | Dz.U. 2024 poz. 485 t.j.; zm. po t.j.: 2025/1795 od 2026-03-18, 2026/1646 [OD 2026-12-23: 2026/1646], 2026/187 [OD 2028-05-19: 2026/187] | DR-13 | nagłówek modułu |
@@ -2593,7 +2593,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | UCW — o certyfikacji wykonawców zamówień publicznych | Dz.U. 2025 poz. 1235 (akt pierwotny, bez t.j.) | DR-07 | nagłówek modułu |
 | UDA — o działaniach antyterrorystycznych | Dz.U. 2025 poz. 194 t.j.; zm. po t.j.: 2026/815 od 2026-07-04, 2026/1517 od 2026-12-03 | DR-13 | nagłówek modułu |
 | UDC — o dostępności cyfrowej stron internetowych i aplikacji mobilnych podmiotów publicznych | Dz.U. 2023 poz. 1440 t.j. | DR-11 | nagłówek modułu |
-| UDE — o doręczeniach elektronicznych | Dz.U. 2026 poz. 3 t.j.; zm. po t.j.: 2026/507 od 2026-10-14, 2026/1600 [OD 2026-12-18: 2026/1600] | DR-11 | nagłówek modułu |
+| UDE — o doręczeniach elektronicznych | Dz.U. 2026 poz. 3 t.j.; zm. po t.j.: 2026/507 od 2026-10-14, 2026/1600 od 2026-12-18 | DR-11 | nagłówek modułu |
 | UdEes — o udziale Rzeczypospolitej Polskiej w Systemie Wjazdu/Wyjazdu | Dz.U. 2024 poz. 1688 (akt pierwotny, bez t.j.) | DR-05 | nagłówek modułu |
 | UdEurod — o udziale Rzeczypospolitej Polskiej w systemie Eurodac | Dz.U. 2026 poz. 760 (akt pierwotny, bez t.j.) | DR-05 | nagłówek modułu |
 | UDew — o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym | Dz.U. 2026 poz. 880 t.j.; zm. po t.j.: 2026/1077 od 2026-11-11; przyszłe ujęte w t.j.: 2025/1669 [OD 2027-04-02: 2025/1669] | DR-02 | nagłówek modułu |
@@ -2633,7 +2633,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | UL — o lasach | Dz.U. 2026 poz. 663 t.j. | DR-09 | nagłówek modułu |
 | ULicDR — o licencji doradcy restrukturyzacyjnego | Dz.U. 2022 poz. 1007 t.j. | DR-02 | nagłówek modułu |
 | UMFW — o promowaniu wytwarzania energii elektrycznej w morskich farmach wiatrowych | Dz.U. 2026 poz. 1557 t.j. | DR-09 | nagłówek modułu |
-| UML — o medycynie laboratoryjnej | Dz.U. 2025 poz. 1295 t.j. | DR-10 | nagłówek modułu |
+| UML — o medycynie laboratoryjnej | Dz.U. 2025 poz. 1295 t.j.; zm. po t.j.: 2026/1713 [OD 2026-12-31: 2026/1713] | DR-10 | nagłówek modułu |
 | UMPS — o wykonywaniu mandatu posła i senatora | Dz.U. 2026 poz. 1282 t.j. | DR-01 | nagłówek modułu |
 | UNDFP — o odpowiedzialności za naruszenie dyscypliny finansów publicznych | Dz.U. 2025 poz. 1484 t.j. | DR-07 | nagłówek modułu |
 | UNPOG — w sprawie wzorów świadectw jakości | Dz.U. 2023 poz. 1479 (akt pierwotny, bez t.j.) | DR-10 | nagłówek modułu |
@@ -2670,7 +2670,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | UPN — o przeciwdziałaniu narkomanii | Dz.U. 2023 poz. 1939 t.j.; zm. po t.j.: 2026/1004 od 2026-08-27 | DR-03 | nagłówek modułu |
 | UPol — o Policji | Dz.U. 2025 poz. 636 t.j.; zm. po t.j.: 2025/1366 od 2025-07-01, 2025/1366 od 2025-10-14, 2025/718 od 2026-01-01, 2026/421 od 2026-04-14, 2026/646 od 2026-06-01, 2026/760 od 2026-06-12, 2026/821 od 2026-06-23, 2026/815 od 2026-07-04, 2026/1004 od 2026-08-27, 2026/864 od 2026-10-01, 2026/1281 od 2026-10-31, 2026/1123 [OD 2028-01-01: 2026/1123], 2026/187 [OD 2028-05-19: 2026/187] | DR-13 | nagłówek modułu |
 | UPomRatRestr — o udzielaniu pomocy publicznej w celu ratowania lub restrukturyzacji przedsiębiorców | Dz.U. 2026 poz. 113 t.j. | DR-02 | nagłówek modułu |
-| UPOZP — o postępowaniu wobec osób z zaburzeniami psychicznymi stwarzających zagrożenie życia, zdrowia lub wolności seksualnej innych osób | Dz.U. 2022 poz. 1689 t.j. | DR-13 | nagłówek modułu |
+| UPOZP — o postępowaniu wobec osób z zaburzeniami psychicznymi stwarzających zagrożenie życia, zdrowia lub wolności seksualnej innych osób | Dz.U. 2022 poz. 1689 t.j.; zm. po t.j.: 2026/1713 [OD 2026-12-31: 2026/1713] | DR-13 | nagłówek modułu |
 | UPP — o partiach politycznych | Dz.U. 2023 poz. 1215 t.j. | DR-01 | nagłówek modułu |
 | UPP — o prawach pacjenta i Rzeczniku Praw Pacjenta | Dz.U. 2024 poz. 581 t.j.; zm. po t.j.: 2026/791 od 2026-07-01, 2026/26 [OD 2027-01-01: 2026/26] | DR-10 | nagłówek modułu |
 | UPPC — o warunkach dopuszczalności powierzania pracy cudzoziemcom na terytorium Rzeczypospolitej Polskiej | Dz.U. 2026 poz. 1603 t.j. | DR-05 | nagłówek modułu |
@@ -2679,7 +2679,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | UPS — o pomocy społecznej | Dz.U. 2026 poz. 639 t.j.; zm. po t.j.: 2026/974 od 2026-08-05, 2026/986 od 2026-08-07; przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] | DR-04 | nagłówek modułu |
 | UPS — o pracownikach samorządowych | Dz.U. 2024 poz. 1135 t.j. | DR-08 | nagłówek modułu |
 | UPSP — o Państwowej Straży Pożarnej | Dz.U. 2026 poz. 1473 t.j.; przyszłe ujęte w t.j.: 2026/1123 [OD 2028-01-01: 2026/1123] | DR-13 | nagłówek modułu |
-| UPSPP — o postępowaniu w sprawach dotyczących pomocy publicznej | Dz.U. 2026 poz. 500 t.j.; zm. po t.j.: 2026/1605 [OD 2026-12-18: 2026/1605], 2026/1605 [OD 2028-01-01: 2026/1605] | DR-07 | nagłówek modułu |
+| UPSPP — o postępowaniu w sprawach dotyczących pomocy publicznej | Dz.U. 2026 poz. 500 t.j.; zm. po t.j.: 2026/1605 od 2026-12-18, 2026/1605 [OD 2028-01-01: 2026/1605] | DR-07 | nagłówek modułu |
 | UPSWPR — o Planie Strategicznym dla Wspólnej Polityki Rolnej na lata 2023-2027 | Dz.U. 2026 poz. 1462 t.j. | DR-10 | nagłówek modułu |
 | UPZ — o świadczeniu przez prawników zagranicznych pomocy prawnej w Rzeczypospolitej Polskiej | Dz.U. 2020 poz. 823 t.j.; zm. po t.j.: 2026/1290 od 2026-10-17 | DR-12 | nagłówek modułu |
 | UPZagr — o zasadach uczestnictwa przedsiębiorców zagranicznych i innych osób zagranicznych w obrocie gospodarczym na terytorium Rzeczypospolitej Polskiej | Dz.U. 2026 poz. 1313 t.j. | DR-02 | nagłówek modułu |
@@ -2705,7 +2705,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | USM — o spółdzielniach mieszkaniowych | Dz.U. 2026 poz. 889 t.j. | DR-02 | nagłówek modułu |
 | USN — o Sądzie Najwyższym | Dz.U. 2024 poz. 622 t.j.; zm. po t.j.: 2026/26 [OD 2027-01-01: 2026/26], 2026/1123 [OD 2028-01-01: 2026/1123] | DR-01 | nagłówek modułu |
 | USOP — o Służbie Ochrony Państwa | Dz.U. 2025 poz. 34 t.j.; zm. po t.j.: 2025/179 od 2025-02-27, 2024/1871 od 2025-03-19, 2025/1366 od 2025-07-01, 2025/1823 od 2025-07-01, 2025/1366 od 2025-10-14, 2025/718 od 2026-01-01, 2026/646 od 2026-06-01, 2026/821 od 2026-06-23, 2026/815 od 2026-07-04, 2026/1281 od 2026-10-31, 2026/1123 [OD 2028-01-01: 2026/1123] | DR-13 | nagłówek modułu |
-| USOZ — o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych | Dz.U. 2025 poz. 1461 t.j.; zm. po t.j.: 2025/1537 od 2026-01-01, 2025/1739 od 2026-01-01, 2026/203 od 2026-03-05, 2025/1537 od 2026-07-01, 2026/791 od 2026-07-01, 2026/972 od 2026-08-05, 2026/986 od 2026-08-07, 2026/1007 od 2026-08-11, 2026/1556 od 2026-12-10, 2026/1618 [OD 2026-12-19: 2026/1618], 2026/26 [OD 2027-01-01: 2026/26], 2026/1540 [OD 2027-01-01: 2026/1540], 2026/1542 [OD 2027-01-01: 2026/1542], 2026/986 [OD 2027-02-08: 2026/986], 2026/1703 [OD 2027-06-01: 2026/1703] | DR-10 | nagłówek modułu |
+| USOZ — o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych | Dz.U. 2025 poz. 1461 t.j.; zm. po t.j.: 2025/1537 od 2026-01-01, 2025/1739 od 2026-01-01, 2026/203 od 2026-03-05, 2025/1537 od 2026-07-01, 2026/791 od 2026-07-01, 2026/972 od 2026-08-05, 2026/986 od 2026-08-07, 2026/1007 od 2026-08-11, 2026/1556 od 2026-12-10, 2026/1618 [OD 2026-12-19: 2026/1618], 2026/26 [OD 2027-01-01: 2026/26], 2026/1540 [OD 2027-01-01: 2026/1540], 2026/1542 [OD 2027-01-01: 2026/1542], 2026/986 [OD 2027-02-08: 2026/986], 2026/1703 [OD 2027-06-01: 2026/1703], 2026/1713 [OD 2026-12-31: 2026/1713] | DR-10 | nagłówek modułu |
 | USP — o samorządzie powiatowym | Dz.U. 2025 poz. 1684 t.j.; zm. po t.j.: 2026/252 od 2026-04-03, 2026/912 od 2026-07-31 | DR-08 | nagłówek modułu |
 | USPB — o środkach przymusu bezpośredniego i broni palnej | Dz.U. 2026 poz. 244 t.j.; zm. po t.j.: 2026/737 od 2026-06-23, 2026/815 od 2026-07-04 | DR-13 | nagłówek modułu |
 | USport — o sporcie | Dz.U. 2026 poz. 95 t.j.; zm. po t.j.: 2026/615 od 2026-05-22 | DR-10 | nagłówek modułu |
@@ -2735,7 +2735,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | UWRPZ — o wspieraniu rodziny i systemie pieczy zastępczej | Dz.U. 2026 poz. 980 t.j. | DR-02 | nagłówek modułu |
 | UWyp — o ubezpieczeniu społecznym z tytułu wypadków przy pracy i chorób zawodowych | Dz.U. 2025 poz. 1644 t.j.; zm. po t.j.: 2025/1083 od 2026-01-01, 2026/26 [OD 2027-01-01: 2026/26] | DR-04 | nagłówek modułu |
 | UZas — o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa | Dz.U. 2026 poz. 854 t.j.; zm. po t.j.: 2026/441 od 2026-07-01, 2026/1123 [OD 2028-01-01: 2026/1123] | DR-04 | nagłówek modułu |
-| UZChZ — o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi | Dz.U. 2025 poz. 1675 t.j.; zm. po t.j.: 2026/92 od 2026-02-12, 2026/791 od 2026-07-01, 2026/1591 [OD 2026-12-17: 2026/1591], 2026/1618 [OD 2026-12-19: 2026/1618], 2026/26 [OD 2027-01-01: 2026/26] | DR-10 | nagłówek modułu |
+| UZChZ — o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi | Dz.U. 2025 poz. 1675 t.j.; zm. po t.j.: 2026/92 od 2026-02-12, 2026/791 od 2026-07-01, 2026/1591 od 2026-12-17, 2026/1618 [OD 2026-12-19: 2026/1618], 2026/26 [OD 2027-01-01: 2026/26] | DR-10 | nagłówek modułu |
 | UZFSS — o zakładowym funduszu świadczeń socjalnych | Dz.U. 2024 poz. 288 t.j.; zm. po t.j.: 2026/1123 [OD 2028-01-01: 2026/1123] | DR-04 | nagłówek modułu |
 | UZK — o zarządzaniu kryzysowym | Dz.U. 2026 poz. 574 t.j.; zm. po t.j.: 2026/815 od 2026-07-04, 2026/1206 [OD 2027-01-11: 2026/1206] | DR-01, DR-08, DR-13 | nagłówek modułu |
 | UZL — o zawodach lekarza i lekarza dentysty | Dz.U. 2026 poz. 37 t.j.; zm. po t.j.: 2026/203 od 2026-03-05, 2026/791 od 2026-07-01 | DR-10 | nagłówek modułu |
@@ -2745,7 +2745,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | UZP — o zdrowiu publicznym | Dz.U. 2026 poz. 149 t.j.; zm. po t.j.: 2026/1004 od 2026-08-27 | DR-10 | nagłówek modułu |
 | UZPP — o zawodach pielęgniarki i położnej | Dz.U. 2026 poz. 1628 t.j. | DR-10 | nagłówek modułu |
 | UZPs — o zawodzie psychologa i samorządzie zawodowym psychologów | Dz.U. 2019 poz. 1026 t.j.; zm. po t.j.: 2026/187 od 2026-03-05 | DR-10 | nagłówek modułu |
-| UZRFE — o zasadach realizacji zadań finansowanych ze środków europejskich w perspektywie finansowej 2021-2027 | Dz.U. 2025 poz. 1733 t.j.; zm. po t.j.: 2025/1844 od 2026-01-01, 2026/912 od 2026-07-31, 2026/1605 [OD 2026-12-18: 2026/1605] | DR-07 | nagłówek modułu |
+| UZRFE — o zasadach realizacji zadań finansowanych ze środków europejskich w perspektywie finansowej 2021-2027 | Dz.U. 2025 poz. 1733 t.j.; zm. po t.j.: 2025/1844 od 2026-01-01, 2026/912 od 2026-07-31, 2026/1605 od 2026-12-18 | DR-07 | nagłówek modułu |
 | UZSS — o zapobieganiu szkodom w środowisku i ich naprawie | Dz.U. 2020 poz. 2187 t.j. | DR-09 | nagłówek modułu |
 | UZW — o Żandarmerii Wojskowej i wojskowych organach porządkowych | Dz.U. 2026 poz. 159 t.j.; zm. po t.j.: 2026/815 od 2026-07-04, 2026/1281 od 2026-10-31 | DR-13 | nagłówek modułu |
 | UZZ — o związkach zawodowych | Dz.U. 2026 poz. 549 t.j.; zm. po t.j.: 2026/1340 od 2026-10-30 | DR-04 | nagłówek modułu |

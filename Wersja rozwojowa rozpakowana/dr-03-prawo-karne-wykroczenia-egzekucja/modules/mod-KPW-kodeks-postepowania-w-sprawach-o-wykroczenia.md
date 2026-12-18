@@ -1,9 +1,9 @@
 # KPW — Kodeks postępowania w sprawach o wykroczenia
 
-**Akt:** KPK — t.j. Dz.U. 2026 poz. 490 (zm. po t.j., w mocy: 2026/421 od 2026-04-14 — art. 213, 332, 336; 2026/760 od 2026-06-12 — art. 213, 332; 2026/638 od 2026-05-28 — art. 25; 2026/882 od 2026-07-16 — art. 607k, 607m, 607t, 607ya (dodany), 607zb; 2026/901 od 2026-07-21 — art. 87; przyszłe: 2026/1600 [OD 2026-12-18: 2026/1600] — art. 81a, 119, 132, 148a, 191, 192a, 299a, 332, 333, 589y, 607c; 2026/1657 [OD 2027-03-01: 2026/1657] — art. 16, 244, 263, 300, 338, 339, 343, 353, 489, 505, 517c, 573, 607l; przyszłe ujęte w t.j.: 2026/187 [OD 2028-05-19: 2026/187] — art. 180 § 2).
+**Akt:** KPK — t.j. Dz.U. 2026 poz. 490 (zm. po t.j., w mocy: 2026/421 od 2026-04-14 — art. 213, 332, 336; 2026/760 od 2026-06-12 — art. 213, 332; 2026/638 od 2026-05-28 — art. 25; 2026/882 od 2026-07-16 — art. 607k, 607m, 607t, 607ya (dodany), 607zb; 2026/901 od 2026-07-21 — art. 87; 2026/1600 od 2026-12-18 — art. 81a, 119, 132, 148a, 191, 192a, 299a, 332, 333, 589y, 607c; przyszłe: 2026/1657 [OD 2027-03-01: 2026/1657] — art. 16, 244, 263, 300, 338, 339, 343, 353, 489, 505, 517c, 573, 607l; przyszłe ujęte w t.j.: 2026/187 [OD 2028-05-19: 2026/187] — art. 180 § 2).
 **Akt:** KW — t.j. Dz.U. 2026 poz. 1372 (po t.j. bez zmian, ELI 2026-11-14).
 **Akt:** KPW — t.j. Dz.U. 2026 poz. 1336 (zm. 2020/2320 [OD 2029-10-01: 2020/2320] — art. 38 (doręczenia elektroniczne)).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: zagrożenia karą i terminy porównane z t.j.).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-18 (W-1: zagrożenia karą i terminy porównane z t.j.).
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Stan weryfikacji:** 2026-10-17  

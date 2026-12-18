@@ -1,4 +1,7 @@
 # CHANGELOG — prawo-polskie-moduly-v1
 
+## 1.1 (2026-12-18)
+- W-6: KPK 2026/1600 w mocy od 2026-12-18 — znaczniki [OD] zamienione w PRAWO-PL-WALIDACJA, przesłuchanie świadków, SZABLONY-PODSTAWY (zmienione artykuły poza zakresem tych plików)
+
 ## 1.0 (2026-12-16)
 - Pakiet utworzony: druga część warstwy prawa polskiego (prawo-polskie-v2 osiągnął limit 200 plików). Klucze w `prawo-polskie-v2/JURYSDYKCJA.md`.

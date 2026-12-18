@@ -21,7 +21,7 @@ Premie BGK na termomodernizację (termomodernizacyjna, kompensacyjna) oraz dekla
 ## Ryzyka
 - [OD 2028-01-01: 2026/1605] art. 9d ust. 2, art. 11n ust. 3, art. 13 ust. 1a, art. 14 ust. 1 — skreślenie „zaświadczeń, oświadczeń oraz” (dokumenty o pomocy de minimis); wnioski o pomoc de minimis nierozpatrzone przed 2028-01-01 — przepisy dotychczasowe (art. 23 ustawy 2026/1605). Przy zdarzeniach od tej daty czytać brzmienie `na_dzien` w ELI.
 - Art. 25 ust. 1a (dodany, w brzmieniu od 2026-12-15 (2026/1680)) — niewykorzystane środki Funduszu przekazane na przedsięwzięcia niskoemisyjne przeznacza się na wypłatę przyznanych premii, premii MZG i premii powodziowych.
-- Warunki programów (np. „Czyste Powietrze”) wynikają z regulaminów NFOŚiGW, nie z ustawy — weryfikacja na stronie programu, poza ELI.
+- Warunki programów (np. „Czyste Powietrze”) wynikają z regulaminów NFOŚiGW, nie z ustawy — weryfikacja na stronie programu, poza ELI. Żądanie zwrotu dotacji z winy wykonawcy → `mod-ustawa-czyste-powietrze-pomoc-poszkodowanym` (Dz.U. 2026 poz. 1609).
 
 ## Weryfikacja
 `isap_tekst eli=DU/2008/1459` (t.j. 2026/920), `na_dzien` = data przedsięwzięcia; wniosek o premię — BGK.

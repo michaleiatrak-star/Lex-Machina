@@ -1,8 +1,8 @@
-673cd91634a85863fa9dcba4231490f575046ca322e6a0c9aa56490c0433dbc0  ./KATALOG-TJ.md
-23c50379a356bace82995a35abf257fd16de612dd24de33e38e0fc4ec941734f  ./MAPA-AKTOW.md
+7669047780939549bb108204f6c778835939b5266a48c5771f35d849e282797b  ./KATALOG-TJ.md
+b5b8ffc17b53ac35bdf4fea3ee16164d4d8a11673cd345e2983807bdcf91374f  ./MAPA-AKTOW.md
 972cf2ef83a28f9fccc6dbf8f4fdc3db7dad01c33d28683e56eea61586a39332  ./MAPA-POKRYCIA.md
 6c3d025cebaf55649c653846e434164faad4a8ed618f3489bcc72a53f0447ddc  ./PORTABILITY-MANIFEST.md
-cfbab0e7e063ca005f66affce56d88735526a23c44e9495bc756a345a95b18ec  ./SKILL.md
+7fa5bfd0c4e68e3caf6322633a92f92cd66e02411b73c31897c046e04fd88f9f  ./SKILL.md
 d27a6bc6669c2682e6f6b034bae8e340e317cacdd03d8bb5411ab000182eebd0  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
 131e6b7057d186166b93731dd21ef4a7ea20c83538cd75bc05a9df1a05d7b801  ./modules/mod-AI-Act-framework.md
@@ -23,10 +23,10 @@ ead4d2d587c7710e75e5700dd2d6bc859f98328df04c3e8b561ad411476f9506  ./modules/mod-
 b7f553eec6d18d58fb53dae2d9c1f4216db80ae2bc2b04b8ba03b34bc171d324  ./modules/mod-UODO-postepowanie-ochrona-danych.md
 7c31a1da05cf02f5cae5310b7b2260a1880dbb03d0e465cf2d9fc2916428f49b  ./modules/mod-przepisy-wprowadzajace-DR11.md
 efbd4662adde3b98ad2479069f010b35fd69d56f543b878086bfa26f51a4a62c  ./modules/mod-ustawa-certyfikacja-cyberbezpieczenstwa.md
-ae60d074951eeae48c6bcacc70b0b508ffacf94c9284b43b2cb505998ab32dc6  ./modules/mod-ustawa-informatyzacja-podmiotow-publicznych.md
+b34a0ff92e5fbb36df52d2bec16b7ff4f21cc913e8d1216a7bcfc008d8a728fe  ./modules/mod-ustawa-informatyzacja-podmiotow-publicznych.md
 f4c541c467013f1914a2105f12ffecaf7d12d3e46d4490ee51d9275de230af66  ./modules/mod-ustawa-otwarte-dane.md
 5c4f60a1e92a73a3d0bfa2a3f0b28501df9438e1b33f40a210e437af6ad1b0cc  ./modules/mod-ustawa-podpis-elektroniczny.md
 e3669c5c939db128b21f48c596f2c73ae951671c7f18267ff46b1ce232fe0320  ./modules/mod-ustawa-prawo-wlasnosci-przemyslowej.md
 0053a1c50fa70d4d0a8e552ca08030917d81a514db112b0c41bf0f3f6a82d538  ./modules/mod-ustawa-uslugi-elektroniczne.md
 33e6408c2baf45e981b19d5846f958770852160e881f42042a98f788ba33b221  ./modules/mod-ustawa-zarzadzanie-danymi-DGA.md
-3908434f0e4233f52e1e5e04c8cb7846360d1b60868a0da927ea4bd6feb395d8  ./references/CHANGELOG.md
+24f7a5ad546bbfe53035b42272e75c99693fa966a6c482e6846e9d98699744c1  ./references/CHANGELOG.md

@@ -1,8 +1,8 @@
-eed6364e90b63ef72e311e6cb44ccefc57eda9612ba28b67d6b3b564da5be5ce  ./KATALOG-TJ.md
+dc7061e38f0e35eb30481f6b1aba9b5a4dc6b68f4f3bc69d1e2a4fad7e671b3d  ./KATALOG-TJ.md
 961140171746f91842187f421a0ca8e32cfed78ba1d553b4d26b419343042ff5  ./MAPA-AKTOW.md
 c5d5adcfa2677b8007688d350b1e1c42e9de599ddbfaa6270b63a74f55509891  ./MAPA-POKRYCIA.md
 cd7bd68c282c1dd8fc5b99072282ebc1b74eddbaf3985b53ebb69ec554af1413  ./PORTABILITY-MANIFEST.md
-428813d1ee1ebf33a4f8951dab69d683139fab3b13e46d1c56d902494a0fce12  ./SKILL.md
+421b45590cf23ce2d373a421c4c87a7233cc5a6a915f0712758e089417c2eb73  ./SKILL.md
 069bc49db133821e80d2750404468587e1e29b9982151c0e333c89f68c55a153  ./agents/openai.yaml
 d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6  ./assets/icon.svg
 b7afbbc17c22df867fc237d028e15715bbb712bce1835a9934e261bcabddf37d  ./modules/kc-zobowiazania/czesc-01-przedawnienie-kara-umowna-wady-wzbogacenie-odsetki.md
@@ -75,7 +75,7 @@ ee30f557c06864ed89bf2bd605e8255f313b581af435deb596813b4e0c41e30f  ./modules/mod-
 22e429dd306486bb7742e8346dcba6c66e856197175e4d604bbb421ed9d4b521  ./modules/mod-PrUpad-zrodla-i-wersje.md
 ba0b05240a3eba1ecc90a46631ff452e7f4f4b8bd14bdee55bf215b02c3a14a5  ./modules/mod-Prawo-przedsiebiorcow-current-state-COV.md
 1fe6bbe81688431e284a823d7907eac2793c21122bc05ff7ad42ab36cc313af2  ./modules/mod-kaucja-najem-lokalu.md
-77e0a3902ac5e70e2b5781759bf312a6f85db23223c950857cbfa9228bd45785  ./modules/mod-liczba-pelnomocnikow-strona-samodzielna.md
+197603037a295813c493eb41c3755e2eb554ed330761fdd7fac91b999e6f0687  ./modules/mod-liczba-pelnomocnikow-strona-samodzielna.md
 cb4847c1bcec1a0a2e7b693e10fe3834a8486a83bb417eaaf4a77ea754067424  ./modules/mod-parabanki-chwilowki-lombardy-lichwa.md
 fa8f6ecc7b44f91fdf977fbd45e9cdd68e21b89a0746946ba39676e068f91be5  ./modules/mod-piecza-zastepcza-rodzina-zastepcza.md
 6e59df585aed6b71a314fc8891905af8ec20ef3ba34475ca081c5d3476482fa8  ./modules/mod-pies-droga-rowerowa-odpowiedzialnosc.md
@@ -85,7 +85,7 @@ f71bf435c90fd2dc09717d1348ab39eaa79a15e9bb8cf8ec4cab70becdaac5e2  ./modules/mod-
 fec85aee3e6068576825380c554409ff86be426c8406156a056036a00e401197  ./modules/mod-przepisy-wprowadzajace-DR02.md
 2648cdb7c37b6fe81090c7cc269ba7a12148ca12962235cb3dc30559199859dd  ./modules/mod-reklama-wobec-nieletnich.md
 5d2e32ed5d409a1a6b9ff0fc4adfd8d9119b97b19937b2db957c4a65baa95153  ./modules/mod-rzeczy-znalezione-zasiedzenie.md
-3932393c81998e8bdcb5cf0186226f5a276b0e44892c3f3446736ae71f5033b4  ./modules/mod-sklad-sadu-liczba-sedziow.md
+50ce2ed04795c89d376d4755ff68abcb7f768ea3ba4e18c8806b337ee3545161  ./modules/mod-sklad-sadu-liczba-sedziow.md
 d3dddd662b774daf58c4d85bab40e5f0a83b2a019a8cca760a93fc2544d29f58  ./modules/mod-transakcje-handlowe-opoznienia.md
 2a4f4276e96dc724d9b116174f6fc578464ec9c9639a0973318885c8d88dc1c0  ./modules/mod-ubezwlasnowolnienie-opieka-kuratela.md
 677b1b69b825ab46e62b0782af3b021bcf1f46244ce151a9da01fc163ce9c427  ./modules/mod-ustawa-KRS-rejestr-sadowy.md
@@ -115,7 +115,7 @@ e7e0d0dd999d0ddc8191b1fa51a42e8c171bd2c9e4d1e68a9ec39d5fe69cd8e5  ./modules/mod-
 c88f4aa3f84f25eaf7d5648622abbc39a42e8a10fc649673794c08bdf97ec12b  ./modules/mod-ustawa-zastaw-rejestrowy.md
 2e50267a00861b2866c6cc4e9410ef82ee7702d585fea394174252373f16bd09  ./modules/mod-ustawa-zwrot-korzysci-Skarb-Panstwa-1990.md
 0eb045f09fca68c10500154d4aa69ecafca3d6f3adb65181a50e4af76424542b  ./modules/mod-wekslowe-kontrola-przedsiebiorcy-koncesje.md
-26959daa984bf3e7ef0dc7c90e6aeef4e118fbe4541a97332878753e1e27fe88  ./references/CHANGELOG.md
+4c3b04c3216862c827db893fe11918b3f8aa762ced3e1a31027a1e22dd4f8e48  ./references/CHANGELOG.md
 4d51963f97e602ce7096f71b128555e98a58e34f91ce0b97b0f8cc4f04c31824  ./references/HISTORIA-ZMIAN-PLIKOW.md
 75f689351857edca8c4ab78f188cc885b289b14e26f549431869548fcbd21c46  ./references/REJESTR-ZRODEL.json
 df54acfa82cfd439fe06603cd0c54dba3494c9337c0a016f9f3d961dde35cd59  ./references/insolvency/coverage-summary.json

@@ -1,7 +1,7 @@
 # Modul - Diagnostyka laboratoryjna
 
-**Akt:** UML (ustawa o medycynie laboratoryjnej) — t.j. Dz.U. 2025 poz. 1295.
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
+**Akt:** UML (ustawa o medycynie laboratoryjnej) — t.j. Dz.U. 2025 poz. 1295 (zm. po t.j.: 2026/1713 [OD 2026-12-31: 2026/1713] — art. 10 ust. 2a–2b (dod.), ust. 3 pkt 6).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-18 (W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 ## Akt prawny

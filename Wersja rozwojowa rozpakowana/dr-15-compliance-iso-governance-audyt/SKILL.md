@@ -1,6 +1,6 @@
 ---
 name: dr-15-compliance-iso-governance-audyt
-version: "3.37"
+version: "3.38"
 description: "Compliance, governance i audyt: systemy zgodności, sygnaliści, AML instytucjonalny, zarządzanie ryzykiem, kontrole, ISO i audyt organizacyjno-prawny."
 dependencies:
   requires:
@@ -107,7 +107,7 @@ PRAWO KRAJOWE — COMPLIANCE I NADZÓR:
                rejestr zgłoszeń, odpowiedzialność karna za odwet i ujawnienie tożsamości)
 
   [✓] OK    mod-ustawa-antykorupcyjna-1997-ograniczenia
-              (Dz.U. 2025 poz. 499 t.j. ze zm.; ustawa z 21.08.1997 r.;
+              (Dz.U. 2026 poz. 1705 t.j.; ustawa z 21.08.1997 r.;
                ograniczenie prowadzenia działalności gospodarczej przez osoby
                pełniące funkcje publiczne, oświadczenia majątkowe, wygaśnięcie
                mandatu jako sankcja administracyjno-ustrojowa — NIE karna,

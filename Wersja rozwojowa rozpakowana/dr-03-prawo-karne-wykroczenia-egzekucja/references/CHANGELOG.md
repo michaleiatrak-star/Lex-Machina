@@ -1,5 +1,6 @@
 # CHANGELOG — dr-03-prawo-karne-wykroczenia-egzekucja
 
+- 3.92 (2026-12-18): W-6: KPK 2026/1600 w mocy od 2026-12-18 — 40 modułów: znaczniki [OD] na brzmienie obowiązujące; art. 119 § 1 pkt 2 (telefon i e-mail, do 2026-12-17 także telefaks; od 2029-10-01 zgoda na e-doręczenia) i art. 607c § 1 pkt 1 sprawdzone w ELI; migawka zamknięta
 - 3.91 (2026-12-16): Migracja PL (E4): normy z narzędzi wykonawczych do prawo-polskie-moduly-v1 (klucze JUR), korekty merytoryczne wg t.j. ELI 2026-12-16
 - 3.90 (2026-12-16): W-5: zmiany przyszłe ujęte w t.j. w nagłówkach modułów (288 wpisów, odczyt W-4 37 par); znaczniki [OD] dla 2023/1904, 2026/507, 2026/176; rejestr zmian w czasie (W-4 11 nowelizacji); podstawy prawne pism prostych w warstwie PL (PODSTAWY-PISM-PROSTYCH.md, klucze pisma-proste-*-podstawy); uzupełnienia DR-02/03/04/08/09; KATALOG-TJ z segmentem przyszłych zmian (ELI 2026-12-16)
 - 3.89 (2026-12-16): KATALOG-TJ: t.j. i nowelizacje po t.j. odświeżone z ELI (stan 2026-12-16, reguła check_nowelizacje); dziedziny aktów spoza nagłówków z podstawy prawnej/tytułu zamiast pętli przez katalog aplikacji; korekta t.j. 2026/1512 (rozp. o KW teleinformatycznych)

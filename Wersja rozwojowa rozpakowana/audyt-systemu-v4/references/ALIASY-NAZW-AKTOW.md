@@ -66,7 +66,7 @@ w rejestrze operacyjnym unieważnia alias i sygnał wraca — celowo.
 | Dz.U. 2025 poz. 1733 | Ustawa wdrożeniowa 2021 | ustawa o zasadach realizacji zadań finansowanych ze środków europejskich w perspektywie finansowej 2021–2027 | 2026-09-16d, RZĄD 1 (T31) |
 | Dz.U. 2023 poz. 1448 | Ustawa o bezpieczeństwie żywności | ustawa o bezpieczeństwie żywności i żywienia | 2026-09-16d, RZĄD 1 (T31) |
 | Dz.U. 2018 poz. 1000 | Ustawa UODO stara (2018) | ustawa o ochronie danych osobowych (akt pierwotny; odesłanie historyczne) | 2026-09-16d, RZĄD 1 (T31) |
-| Dz.U. 2025 poz. 499 | Ustawa antykorupcyjna z 1997 r. | ustawa o ograniczeniu prowadzenia działalności gospodarczej przez osoby pełniące funkcje publiczne | 2026-09-16d, RZĄD 1 (T31) |
+| Dz.U. 2026 poz. 1705 | Ustawa antykorupcyjna z 1997 r. | ustawa o ograniczeniu prowadzenia działalności gospodarczej przez osoby pełniące funkcje publiczne | 2026-09-16d, RZĄD 1 (T31) |
 | Dz.U. 2026 poz. 191 | Ustawa o PCC | ustawa o podatku od czynności cywilnoprawnych | 2026-09-16d, RZĄD 1 (T31) |
 | Dz.U. 2024 poz. 1292 | Ustawa o ochronie zabytków | ustawa o ochronie zabytków i opiece nad zabytkami | 2026-09-16d, RZĄD 1 (T31) |
 | Dz.U. 2025 poz. 1208 | Ustawa o świadczeniach rodzinnych | ustawa o świadczeniach rodzinnych (wiersz złożony z „Za życiem") | 2026-09-16d, RZĄD 1 (T31) |

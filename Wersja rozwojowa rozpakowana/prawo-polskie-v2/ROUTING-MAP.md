@@ -725,6 +725,7 @@ ORKA-REG-01–07 + ORKA-META-01–02: metareguły wykładni — stosuj przy KAŻ
 | Ustawa o gospodarce opakowaniami i odpadami opakowaniowymi (system kaucyjny, z 13.06.2013) | ✅ **SKORYGOWANE 2026-08-18 (F-89):** t.j. **Dz.U. 2026 poz. 619** (obwieszczenie 30.04.2026, zastępuje t.j. 2025 poz. 870; uwzględnia zmiany z Dz.U. 2025 poz. 1812, ustaw z 9.01.2026 i 23.01.2026) — zsynchronizowane z lokalną mapą dr-09 (F-41, 2026-08-14b) | dr-09-budownictwo-srodowisko-energia-transport/modules/mod-system-kaucyjny-opakowania.md | ✅ ZSYNCHRONIZOWANE 2026-08-18 |
 | ✅ **DODANE 2026-10-20:** Ustawa o Krajowym Zasobie Nieruchomości | **Dz.U. 2026 poz. 1299 t.j.** ✅ [VER: ELI DU/2026/1299 text.pdf, RZĄD 1, 2026-10-20]; akt bazowy ELI DU/2017/1529; brak zmian po t.j. w ELI `references` na 2026-10-20 | dr-09-budownictwo-srodowisko-energia-transport/modules/mod-ustawa-Krajowy-Zasob-Nieruchomosci.md | ✅ NOWY MODUŁ 2026-10-20 |
 | ✅ **DODANE 2026-12-18:** Ustawa o usprawnieniu procesu inwestycyjnego w zakresie kluczowych inwestycji infrastrukturalnych | **Dz.U. 2026 poz. 1709** (akt pierwotny, bez t.j.; w życie 2026-12-31) ✅ [VER: ELI DU/2026/1709 text.pdf, RZĄD 1, 2026-12-18] | dr-09-budownictwo-srodowisko-energia-transport/modules/mod-ustawa-kluczowe-inwestycje-infrastrukturalne.md | ✅ NOWY MODUŁ 2026-12-18 |
+| ✅ **DODANE 2026-12-18:** Ustawa o pomocy beneficjentom – osobom fizycznym poszkodowanym w związku z realizacją Programu Priorytetowego „Czyste Powietrze” | **Dz.U. 2026 poz. 1609** (akt pierwotny, bez t.j.; w życie 2026-12-18) ✅ [VER: ELI DU/2026/1609 text.pdf, RZĄD 1, 2026-12-18] | dr-09-budownictwo-srodowisko-energia-transport/modules/mod-ustawa-czyste-powietrze-pomoc-poszkodowanym.md | ✅ NOWY MODUŁ 2026-12-18 |
 | ✅ **DODANE 2026-10-20:** Ustawa o obszarach morskich RP i administracji morskiej | **Dz.U. 2026 poz. 1305 t.j.** ✅ [VER: ELI DU/2026/1305 text.pdf, RZĄD 1, 2026-10-20]; akt bazowy ELI DU/1991/131; brak zmian po t.j. w ELI `references` na 2026-10-20 | dr-09-budownictwo-srodowisko-energia-transport/modules/mod-ustawa-obszary-morskie-administracja-morska.md | ✅ NOWY MODUŁ 2026-10-20 |
 | Ustawa o wsparciu przedsiębiorców sektorów energochłonnych z tytułu ponoszenia kosztów energii elektrycznej | Dz.U. 2026 poz. 1584 (akt pierwotny, w życie 1.01.2027; wsparcie po decyzji KE) ✅ [VER] ELI 2026-12-02 | dr-09-budownictwo-srodowisko-energia-transport/modules/mod-ustawa-wsparcie-energochlonnych-2027.md | ✅ OK |
 | Ustawa o działalności kosmicznej | Dz.U. 2026 poz. 465 (akt pierwotny, w życie 18.04.2026) ✅ [VER] ELI 2026-12-02 | dr-09-budownictwo-srodowisko-energia-transport/modules/mod-ustawa-dzialalnosc-kosmiczna.md | ✅ OK |
@@ -945,7 +946,7 @@ ORKA-REG-01–07 + ORKA-META-01–02: metareguły wykładni — stosuj przy KAŻ
 | ISO 37301:2021 — Compliance management systems | Norma ISO | dr-15-compliance-iso-governance-audyt/modules/mod-ISO-37301-compliance-management.md | ✅ OK |
 | ISO 27001:2022 — Information security management | Norma ISO | dr-15-compliance-iso-governance-audyt/modules/mod-ISO-27001-bezpieczenstwo-informacji.md | ✅ OK |
 | ISO 42001:2023 — AI management system | Norma ISO | dr-15-compliance-iso-governance-audyt/modules/mod-ISO-42001-AI-management.md | ✅ OK |
-| Ustawa antykorupcyjna z 1997 r. (ograniczenia w prowadzeniu działalności gospodarczej przez osoby pełniące funkcje publiczne) | ✅ SKORYGOWANE 2026-08-21 (F-89, T11): t.j. **Dz.U. 2025 poz. 499** — zweryfikowane 2026-07-16 (isap.sejm.gov.pl, gofin.pl, trybunal.gov.pl) w dr-15/MAPA-AKTOW, teraz zsynchronizowane z ROUTING-MAP. ⚠️ WERYFIKUJ ponownie przed użyciem (częste nowelizacje) | dr-15-compliance-iso-governance-audyt/modules/mod-ustawa-antykorupcyjna-1997-ograniczenia.md | ✅ ZSYNCHRONIZOWANE 2026-08-21 — ✅ [VER] RZĄD 1 2026-09-10f — Dz.U. 2025 poz. 499 potwierdzony jako najnowszy tekst jednolity ustawy antykorupcyjnej. ⛔ KROK 2C (✅ [VER] RZĄD 1 2026-10-09 (ELI, daty z przepisów o wejściu w życie)): w mocy Dz.U. 2026 poz. 160 i 2026 poz. 177; ✅ Dz.U. 2026 poz. 1003 art. 118 w mocy od 28.10.2026 (ustawa o systemach sztucznej inteligencji — rozdz. 9; ELI: art. 8–18 i rozdz. 3–5, 8, 9 od 28.10.2026): art. 2 pkt 3d, art. 5 ust. 1 pkt 1, art. 10 ust. 6 pkt 5–6 — Przewodniczący i Zastępcy Przewodniczącego KRiBSI ✅ [VER: ELI DU/2026/1003 text.pdf art. 118, RZĄD 1, 2026-11-04]. |
+| Ustawa antykorupcyjna z 1997 r. (ograniczenia w prowadzeniu działalności gospodarczej przez osoby pełniące funkcje publiczne) | ✅ t.j. **Dz.U. 2026 poz. 1705** (stan prawny 2026-11-25; obejmuje zm. 2026/160, 177, 1003; brak zmian po t.j.) — ELI 2026-12-18 (poprzedni t.j. 2025/499) | dr-15-compliance-iso-governance-audyt/modules/mod-ustawa-antykorupcyjna-1997-ograniczenia.md | ✅ ZSYNCHRONIZOWANE 2026-08-21 — ✅ [VER] RZĄD 1 2026-09-10f — Dz.U. 2025 poz. 499 potwierdzony jako najnowszy tekst jednolity ustawy antykorupcyjnej. ⛔ KROK 2C (✅ [VER] RZĄD 1 2026-10-09 (ELI, daty z przepisów o wejściu w życie)): w mocy Dz.U. 2026 poz. 160 i 2026 poz. 177; ✅ Dz.U. 2026 poz. 1003 art. 118 w mocy od 28.10.2026 (ustawa o systemach sztucznej inteligencji — rozdz. 9; ELI: art. 8–18 i rozdz. 3–5, 8, 9 od 28.10.2026): art. 2 pkt 3d, art. 5 ust. 1 pkt 1, art. 10 ust. 6 pkt 5–6 — Przewodniczący i Zastępcy Przewodniczącego KRiBSI ✅ [VER: ELI DU/2026/1003 text.pdf art. 118, RZĄD 1, 2026-11-04]. |
 | Ustawa o zapewnianiu spełniania wymagań dostępności niektórych produktów i usług przez podmioty gospodarcze (EAA) | Dz.U. 2024 poz. 731 (akt pierwotny, w życie 28.06.2025) ✅ [VER] ELI 2026-12-02 | dr-15-compliance-iso-governance-audyt/modules/mod-ustawa-dostepnosc-produktow-uslug-EAA.md | ✅ OK |
 
 ---
@@ -1043,18 +1044,18 @@ audyt-systemu-v4/references/AUDIT-JOURNAL.md, AUDYT-2026-06-14f.*
 |---|---|---:|---:|---:|
 | dr-01-ustroj-konstytucyjny-i-zrodla-prawa | 2026-12-16 | 22 | 17 | 0 |
 | dr-02-prawo-cywilne-rodzinne-gospodarcze | 2026-12-18 | 67 | 67 | 0 |
-| dr-03-prawo-karne-wykroczenia-egzekucja | 2026-12-16 | 14 | 15 | 0 |
-| dr-04-prawo-pracy-zus-swiadczenia | 2026-12-16 | 27 | 25 | 0 |
+| dr-03-prawo-karne-wykroczenia-egzekucja | 2026-12-18 | 14 | 15 | 0 |
+| dr-04-prawo-pracy-zus-swiadczenia | 2026-12-18 | 27 | 27 | 0 |
 | dr-05-prawo-administracyjne-sadowoadministracyjne | 2026-12-16 | 17 | 3 | 0 |
-| dr-06-podatki-finanse-publiczne-aml | 2026-12-16 | 34 | 83 | 0 |
-| dr-07-zamowienia-publiczne-fundusze-ue | 2026-12-16 | 17 | 23 | 0 |
+| dr-06-podatki-finanse-publiczne-aml | 2026-12-18 | 34 | 83 | 0 |
+| dr-07-zamowienia-publiczne-fundusze-ue | 2026-12-18 | 17 | 23 | 0 |
 | dr-08-samorzad-terytorialny-prawo-lokalne | 2026-12-16 | 30 | 30 | 0 |
-| dr-09-budownictwo-srodowisko-energia-transport | 2026-12-18 | 48 | 70 | 0 |
-| dr-10-zdrowie-farmacja-zywnosc-rolnictwo | 2026-12-16 | 52 | 53 | 0 |
-| dr-11-cyfrowe-cyber-ai-dane-ip | 2026-12-16 | 24 | 30 | 0 |
+| dr-09-budownictwo-srodowisko-energia-transport | 2026-12-18 | 49 | 70 | 0 |
+| dr-10-zdrowie-farmacja-zywnosc-rolnictwo | 2026-12-18 | 52 | 56 | 0 |
+| dr-11-cyfrowe-cyber-ai-dane-ip | 2026-12-18 | 24 | 30 | 0 |
 | dr-12-sadownictwo-prokuratura-zawody-prawnicze | 2026-12-18 | 21 | 56 | 0 |
-| dr-13-sluzby-bezpieczenstwo-informacje-niejawne | 2026-12-16 | 27 | 75 | 0 |
+| dr-13-sluzby-bezpieczenstwo-informacje-niejawne | 2026-12-18 | 27 | 76 | 0 |
 | dr-14-prawo-ue-miedzynarodowe-prawa-czlowieka | 2026-12-16 | 10 | 12 | 0 |
-| dr-15-compliance-iso-governance-audyt | 2026-12-16 | 13 | 21 | 0 |
+| dr-15-compliance-iso-governance-audyt | 2026-12-18 | 13 | 18 | 0 |
 | dr-16-pisma-strategia-dowody-orzecznictwo | 2026-12-16 | 1 | 6 | 0 |
 <!-- migawka:koniec -->

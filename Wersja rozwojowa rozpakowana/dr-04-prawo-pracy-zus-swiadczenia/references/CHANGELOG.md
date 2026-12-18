@@ -1,5 +1,6 @@
 # CHANGELOG — dr-04-prawo-pracy-zus-swiadczenia
 
+- 3.81 (2026-12-18): Nowelizacja 2026/1713: SUS [OD 2027-12-17] art. 24 ust. 6a, 50; FUS [OD 2027-09-17] art. 139 ust. 1 pkt 2ca (potrącenie zaległych składek zdrowotnych); nagłówki 18 modułów, katalog t.j.; migawka zamknięta
 - 3.80 (2026-12-18): mod-ustawa-minimalne-wynagrodzenie: wartości na 2027 [OD 2027-01-01: 2026/1213] — 4950 zł, stawka godzinowa 32,30 zł (rozp. RM z 14.09.2026, ELI 2026-12-18)
 - 3.79 (2026-12-16): Migracja PL (E4) shared i audyt: normy do prawo-polskie-moduly-v1 (klucze JUR), korekty wg t.j. ELI 2026-12-16; linie archiwum w raportach audytu
 - 3.78 (2026-12-16): W-5: zmiany przyszłe ujęte w t.j. w nagłówkach modułów (288 wpisów, odczyt W-4 37 par); znaczniki [OD] dla 2023/1904, 2026/507, 2026/176; rejestr zmian w czasie (W-4 11 nowelizacji); podstawy prawne pism prostych w warstwie PL (PODSTAWY-PISM-PROSTYCH.md, klucze pisma-proste-*-podstawy); uzupełnienia DR-02/03/04/08/09; KATALOG-TJ z segmentem przyszłych zmian (ELI 2026-12-16)

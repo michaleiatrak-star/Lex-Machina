@@ -1,5 +1,6 @@
 # CHANGELOG — audyt-systemu-v4
 
+- 6.289 (2026-12-18): mapa_dzu: 2026/1609 (UCzP), 2026/1705 (t.j. UAnt, 2025/499 → PREV); ALIASY: UAnt 2026/1705
 - 6.288 (2026-12-18): T17: wpisy TYMCZASOWE w korpusie routera (<!-- TYMCZASOWE do: RRRR-MM-DD — ID -->) poza budżetem 500 linii; FAIL po dacie „do” (LEX_DZIS do testów); kontrakt PAKIET-PL2 (weryfikacja obecności prawo-polskie-moduly-v1, komunikat bez blokady, instrukcje); T49: 2 mutacje T17 (brak sprawdzenia, przeterminowanie); mapa_dzu: Dz.U. 2026 poz. 1709 (T11)
 - 6.287 (2026-12-16): Migracja PL (E4) shared i audyt: normy do prawo-polskie-moduly-v1 (klucze JUR), korekty wg t.j. ELI 2026-12-16; linie archiwum w raportach audytu
 - 6.286 (2026-12-16): Migracja PL (E4): normy z narzędzi wykonawczych do prawo-polskie-moduly-v1 (klucze JUR), korekty merytoryczne wg t.j. ELI 2026-12-16

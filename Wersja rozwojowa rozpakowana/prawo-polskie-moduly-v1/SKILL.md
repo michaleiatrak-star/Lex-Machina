@@ -1,6 +1,6 @@
 ---
 name: prawo-polskie-moduly-v1
-version: "1.0"
+version: "1.1"
 type: library
 entrypoint: SKILL.md
 compatibility: "wszystkie skille prawne systemu (przez klucze JUR:)"
@@ -9,7 +9,8 @@ dependencies:
   requires:
     - shared
 changelog: |
-  Wersja bieżąca: 1.0 (2026-12-16): pakiet utworzony — druga część warstwy prawa polskiego (limit 200 plików na skill w prawo-polskie-v2); moduły wydzielane z narzędzi wykonawczych (migracja jurysdykcji E4).
+  Wersja bieżąca: 1.1 (2026-12-18): W-6: KPK 2026/1600 w mocy od 2026-12-18 — znaczniki [OD] zamienione w PRAWO-PL-WALIDACJA, przesłuchanie świadków, SZABLONY-PODSTAWY (zmienione artykuły poza zakresem tych plików)
+  1.0 (2026-12-16): pakiet utworzony — druga część warstwy prawa polskiego (limit 200 plików na skill w prawo-polskie-v2); moduły wydzielane z narzędzi wykonawczych (migracja jurysdykcji E4).
   Pełna historia: references/CHANGELOG.md (ZASADA 15).
 ---
 

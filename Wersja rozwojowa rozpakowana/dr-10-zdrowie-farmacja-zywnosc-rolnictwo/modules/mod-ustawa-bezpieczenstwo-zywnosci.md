@@ -2,7 +2,7 @@
 
 **Akt:** PrFarm (Prawo farmaceutyczne) — t.j. Dz.U. 2026 poz. 612 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 75, 83; 2026/1004 od 2026-08-27 — art. 72; 2026/1079 od 2026-09-10 — art. 37ava (dodany), 96, 103; 2026/1518 od 2026-12-03 — art. 94a, 108, 129b).
 **Akt:** UPIS (ustawa o Państwowej Inspekcji Sanitarnej) — t.j. Dz.U. 2024 poz. 416 (zm. po t.j.: 2026/605 od 2026-05-21 — art. 4, 25, 27, 37aa–37azb (dodane, rozdz. 3a–3d)).
-**Akt:** UZChZ (ustawa o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi) — t.j. Dz.U. 2025 poz. 1675 (zm. po t.j.: 2026/92 od 2026-02-12 — zakres: tekst nowelizacji w ELI; 2026/791 od 2026-07-01 — art. 21d–21f (uchylone); 2026/26 [OD 2027-01-01: 2026/26] — art. 47; 2026/1591 [OD 2026-12-17: 2026/1591] — bez zmiany tekstu UZChZ: zmienia art. 2 ust. 3 zd. 2 ustawy z 17.03.2021 o zmianie UZChZ (wykaz obowiązuje do 2029-06-30); 2026/1618 [OD 2026-12-19: 2026/1618] — art. 41).
+**Akt:** UZChZ (ustawa o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi) — t.j. Dz.U. 2025 poz. 1675 (zm. po t.j.: 2026/92 od 2026-02-12 — zakres: tekst nowelizacji w ELI; 2026/791 od 2026-07-01 — art. 21d–21f (uchylone); 2026/26 [OD 2027-01-01: 2026/26] — art. 47; 2026/1591 od 2026-12-17 — bez zmiany tekstu UZChZ: zmienia art. 2 ust. 3 zd. 2 ustawy z 17.03.2021 o zmianie UZChZ (wykaz obowiązuje do 2029-06-30); 2026/1618 [OD 2026-12-19: 2026/1618] — art. 41).
 **Akt:** UZP (ustawa o zdrowiu publicznym) — t.j. Dz.U. 2026 poz. 149 (zm. po t.j.: 2026/1004 od 2026-08-27 — art. 8b).
 **Akt:** UBZZ (ustawa o bezpieczeństwie żywności i żywienia) — t.j. Dz.U. 2026 poz. 1399 (przyszłe ujęte w t.j.: 2026/1123 [OD 2027-09-01: 2026/1123] — art. 103 ust. 1 pkt 10, art. 103 ust. 1 pkt 11 (dodany), art. 103 ust. 2 pkt 2).
 **Akt:** UJHAR (ustawa o jakości handlowej artykułów rolno-spożywczych) — t.j. Dz.U. 2023 poz. 1980 (zm. po t.j.: 2026/1154 od 2026-09-16 — art. 2, 3, 4, 10, 12, 12a, 13, 14, 15a, 15b, 15d, 17, 17a, 17d, 17e (dodany), 18, 20, 23a (dodany), 24, 24d, 24e (dodane), 25, 27a, 29, 30, 31, 32, 35, 39, 39f–39j (dodane, rozdz. 4b), 39k (dodany), 40, 40a, 40b).
@@ -11,7 +11,7 @@
 **Akt:** UZZw (ustawa o zdrowiu zwierząt) — akt pierwotny, bez t.j.: Dz.U. 2025 poz. 1795.
 **Akt:** UARiMR (ustawa o Agencji Restrukturyzacji i Modernizacji Rolnictwa) — t.j. Dz.U. 2026 poz. 942 (zm. po t.j.: 2026/1605 [OD 2028-01-01: 2026/1605] — art. 27a, 39a).
 **Akt:** UPSWPR (ustawa o Planie Strategicznym dla Wspólnej Polityki Rolnej 2023–2027) — t.j. Dz.U. 2026 poz. 1462.
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (nowelizacje po t.j. i zmienione przez nie jednostki — W-2/W-4/W-5/W-6; W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-18 (nowelizacje po t.j. i zmienione przez nie jednostki — W-2/W-4/W-5/W-6; W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14).
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 > ⚠️ PODZIELONY 2026-08-12 (audyt-systemu-v4/references/CHECKLIST-DEDUP.md —

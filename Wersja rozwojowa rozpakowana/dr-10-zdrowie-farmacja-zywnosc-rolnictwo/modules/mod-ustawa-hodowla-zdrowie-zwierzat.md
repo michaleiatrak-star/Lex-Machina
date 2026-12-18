@@ -2,14 +2,14 @@
 
 **Akt:** UIL (ustawa o izbach lekarskich) — t.j. Dz.U. 2021 poz. 1342 (zm. po t.j.: 2023/1234 od 2023-07-14 — art. 49).
 **Akt:** UPIS (ustawa o Państwowej Inspekcji Sanitarnej) — t.j. Dz.U. 2024 poz. 416 (zm. po t.j.: 2026/605 od 2026-05-21 — art. 4, 25, 27, 37aa–37azb (dodane, rozdz. 3a–3d)).
-**Akt:** UZChZ (ustawa o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi) — t.j. Dz.U. 2025 poz. 1675 (zm. po t.j.: 2026/92 od 2026-02-12 — zakres: tekst nowelizacji w ELI; 2026/791 od 2026-07-01 — art. 21d–21f (uchylone); 2026/26 [OD 2027-01-01: 2026/26] — art. 47; 2026/1591 [OD 2026-12-17: 2026/1591] — bez zmiany tekstu UZChZ: zmienia art. 2 ust. 3 zd. 2 ustawy z 17.03.2021 o zmianie UZChZ (wykaz obowiązuje do 2029-06-30); 2026/1618 [OD 2026-12-19: 2026/1618] — art. 41).
+**Akt:** UZChZ (ustawa o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi) — t.j. Dz.U. 2025 poz. 1675 (zm. po t.j.: 2026/92 od 2026-02-12 — zakres: tekst nowelizacji w ELI; 2026/791 od 2026-07-01 — art. 21d–21f (uchylone); 2026/26 [OD 2027-01-01: 2026/26] — art. 47; 2026/1591 od 2026-12-17 — bez zmiany tekstu UZChZ: zmienia art. 2 ust. 3 zd. 2 ustawy z 17.03.2021 o zmianie UZChZ (wykaz obowiązuje do 2029-06-30); 2026/1618 [OD 2026-12-19: 2026/1618] — art. 41).
 **Akt:** UIW (ustawa o Inspekcji Weterynaryjnej) — t.j. Dz.U. 2024 poz. 12 (zm. po t.j.: 2025/1795 od 2026-03-18 — art. 1, 2, 3, 4, 4b (dodany), 5, 8a, 12, 13, 14, 14c (uchylony), 15c, 15d–15e (uchylone), 15i, 16, 17, 18, 21, 21b (dodany), 24a–24d (dodane), 25, 25a, 25e, 25f, 25h–25j (dodane, rozdz. 3a), 30, 31, 37b (dodany)).
 **Akt:** UZZw (ustawa o zdrowiu zwierząt) — akt pierwotny, bez t.j.: Dz.U. 2025 poz. 1795.
 **Akt:** UOZw (ustawa o ochronie zwierząt) — t.j. Dz.U. 2026 poz. 1485 (przyszłe ujęte w t.j.: 2026/1005 [OD 2027-07-28: 2026/1005] — art. 4 pkt 26 (dodany), art. 9 ust. 2, art. 9 ust. 3–9 (dodane); 2026/755 [OD 2028-06-11: 2026/755] — art. 9a ust. 1 (oznaczenie dotychczasowej treści), art. 9a ust. 2 (dodany), art. 11 ust. 5 (dodany), art. 11a ust. 3, art. 11b ust. 3 pkt 1 (uchylony), art. 11b ust. 4 pkt 3 (uchylony)).
 **Akt:** UOHZ (ustawa o organizacji hodowli i rozrodzie zwierząt gospodarskich) — t.j. Dz.U. 2017 poz. 2132.
 **Akt:** UARiMR (ustawa o Agencji Restrukturyzacji i Modernizacji Rolnictwa) — t.j. Dz.U. 2026 poz. 942 (zm. po t.j.: 2026/1605 [OD 2028-01-01: 2026/1605] — art. 27a, 39a).
 **Akt:** UPSWPR (ustawa o Planie Strategicznym dla Wspólnej Polityki Rolnej 2023–2027) — t.j. Dz.U. 2026 poz. 1462.
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (nowelizacje po t.j. i zmienione przez nie jednostki — W-2/W-4/W-5/W-6; W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-18 (nowelizacje po t.j. i zmienione przez nie jednostki — W-2/W-4/W-5/W-6; W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14).
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 > WYDZIELONY 2026-08-12 z mod-ustawa-bezpieczenstwo-zywnosci.md, w ramach

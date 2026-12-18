@@ -1,5 +1,5 @@
 756ed5637a935dba85795a39c4d64fb57634c3636ae0c96a8a4386991d9904d6  ./PORTABILITY-MANIFEST.md
-281faa81c2495ce85908d41836cdee98638aaf9b525523ff38c98cd980529174  ./SKILL.md
+c020d7b1ae42082ff8414262ac9c73d790970db8fcfbd7313b04eff5bef16b91  ./SKILL.md
 c73017a349237cb8f10084fecb4ee8f0de64f2cdc336ddec94c7d29b90409f92  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
 9b201bdee10ad476a9f11e86b9eec2b6c074e8dc7bc0f7dad6fedc976a3d61e8  ./krajowe/analiza-sadowa-v6/PRAWO-PL.md
@@ -14,11 +14,11 @@ be140b8e0c5cb5ab3988999c7393615044db8dcc062493f9733abb7200cd208c  ./krajowe/anal
 820f838e34e994072e6839eccae4c60945d98d34121b167cf5fe7bbc86ffa209  ./krajowe/analizator-umow-v1/poufnosc-nda-podstawy.md
 784a14f5099d237b098c3d9a9fe3cbed1c4f8ce63185d8e7b081ab40c17ded14  ./krajowe/audyt-systemu-v4/PRAWO-PL.md
 77a0d18cba3ad91e25785899d5fb9bcdcb6a54831ab6230dde9b14d8da58e80a  ./krajowe/pisma-procesowe-v3/PRAWO-PL.md
-64a04489be8d3581aeaa8735cfc08aef5e2ad9be82819941400c6177946062e6  ./krajowe/pisma-procesowe-v3/SZABLONY-PODSTAWY.md
+703e46f4c3af8315ea1d071394f7c9f88d39fffb0092c06d6a2e2f36437a5daa  ./krajowe/pisma-procesowe-v3/SZABLONY-PODSTAWY.md
 4e915b04a0cd17492ceec365387b61c821725e8a36b0b83db3fbf300b77e574b  ./krajowe/pisma-proste-v2/PRAWO-PL.md
-a47a5918eb0907810364e98ecf0e048a34121bf8a9f2364025fd3c2e5bffcb3b  ./krajowe/przesluchanie-swiadkow-v2-min90/PRAWO-PL.md
+05f323d359e607fec953269c5b2d28eb5c0b08a9c2f978fc2d2be1737132662c  ./krajowe/przesluchanie-swiadkow-v2-min90/PRAWO-PL.md
 89bb238db4449ef7f1a1a79b88125c55a8b2c6376c542ef1f866a946d289ddbe  ./krajowe/przewodnik-prawny-v2/PRAWO-PL.md
 e54a3d79fbc1cc3fd3412debcf5d4dc49378a2dac74f1851011c171755db7923  ./krajowe/shared/PRAWO-PL-DOWODY.md
-6596ed8a99fac4936648b5fdeccc10095d6e2ce47fc825d4609c256453e18b29  ./krajowe/shared/PRAWO-PL-WALIDACJA.md
+f3bbe0a6fe157a1f20804b6a563b1cde8b4de690a96a16a51569c68addbcd490  ./krajowe/shared/PRAWO-PL-WALIDACJA.md
 876db9033a2166b4648a4255288c970ad4b4c7050d7a9c3d804591f1d49785c3  ./krajowe/shared/PRAWO-PL-ZRODLA.md
-2ebdf72b5b26d32e5c0f2df26ad34a4696e3061f4165acead07448c0a207e29b  ./references/CHANGELOG.md
+b3a13507fffbda51ec58d0881b96dcf45fdc84707c95db5f423b7cfeb54efd58  ./references/CHANGELOG.md

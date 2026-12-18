@@ -10,7 +10,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / norma → moduł*
 | Ustawa AML — nadzór finansowy / instytucje obowiązane | Dz.U. 2025 poz. 644 t.j. ze zm. | `mod-AML-nadzor-finansowy-instytucje` | ✅ aktywny; fresh gate |
 | Karta Nauczyciela + Prawo o szkolnictwie wyższym — compliance pracodawcy | KN: Dz.U. 2026 poz. 515 t.j. ze zm.; PSWiN: Dz.U. 2026 poz. 1362 t.j. (stan 10.09.2026) | `mod-ustawa-nauczyciele-uczelnie` | ✅ aktywny; fresh gate |
 | Ustawa o ochronie sygnalistów | Dz.U. 2024 poz. 928 ze zm. | `mod-ustawa-sygnalisci` | ✅ aktywny |
-| Ustawa o ograniczeniu prowadzenia działalności gospodarczej przez osoby pełniące funkcje publiczne | Dz.U. 2025 poz. 499 t.j. ze zm. | `mod-ustawa-antykorupcyjna-1997-ograniczenia` | ✅ aktywny; fresh gate |
+| Ustawa o ograniczeniu prowadzenia działalności gospodarczej przez osoby pełniące funkcje publiczne | Dz.U. 2026 poz. 1705 t.j. (ELI 2026-12-18) | `mod-ustawa-antykorupcyjna-1997-ograniczenia` | ✅ aktywny; fresh gate |
 | ISO 37001 — anti-bribery management | aktualna wersja normy ISO | `mod-ISO-37001-antykorupcja` | ✅ aktywny; norma fresh gate |
 | ISO/IEC 27001 — information security management | aktualna wersja normy ISO/IEC | `mod-ISO-27001-bezpieczenstwo-informacji` | ✅ aktywny; norma fresh gate |
 | ISO/IEC 42001 — AI management system | aktualna wersja normy ISO/IEC | `mod-ISO-42001-AI-management` | ✅ aktywny; norma fresh gate |
@@ -34,7 +34,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / norma → moduł*
 <!-- migawka:start -->
 ## Migawka stanu prawnego
 
-**Zamknięcie stanu:** 2026-12-16 — teksty jednolite i nowelizacje po nich według ELI na ten dzień (`audyt-systemu-v4/scripts/migawka_stanu.py --zamknij`, METODYKA-MODULY-DR W-8). Następne sprawdzenie bada akty ogłoszone po 2026-12-16 (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku co najmniej jednego modułu — do wdrożenia (W-2…W-6), nie stan pozytywny.
+**Zamknięcie stanu:** 2026-12-18 — teksty jednolite i nowelizacje po nich według ELI na ten dzień (`audyt-systemu-v4/scripts/migawka_stanu.py --zamknij`, METODYKA-MODULY-DR W-8). Następne sprawdzenie bada akty ogłoszone po 2026-12-18 (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku co najmniej jednego modułu — do wdrożenia (W-2…W-6), nie stan pozytywny.
 
 | Akt — t.j. albo akt pierwotny (ELI) | Nowelizacje po t.j. / po ogłoszeniu znane w migawce | Otwarte w modułach | Moduły |
 |---|---|---|---|
@@ -42,7 +42,6 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / norma → moduł*
 | DU/2024/731 | — | — | 1 |
 | DU/2024/928 | — | — | 4 |
 | DU/2024/1822 | DU/2026/516 (od 2026-04-30) | — | 1 |
-| DU/2025/499 | DU/2026/160 (od 2026-02-27), DU/2026/177 (od 2026-03-04), DU/2026/1003 (od 2026-10-28) | — | 2 |
 | DU/2025/644 | DU/2025/1669 (od 2026-06-30), DU/2026/875 (od 2027-01-01), DU/2026/1206 (od 2027-01-11) | — | 3 |
 | DU/2026/20 | DU/2026/252 (od 2026-04-03), DU/2026/815 (od 2026-07-04), DU/2026/1003 (od 2026-10-28), DU/2026/1206 (od 2027-01-11) | — | 4 |
 | DU/2026/515 | DU/2026/1527 (od 2028-01-01) | — | 1 |
@@ -51,4 +50,5 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / norma → moduł*
 | DU/2026/1245 | — | — | 1 |
 | DU/2026/1342 | DU/2026/1466 (od 2026-11-21) | — | 4 |
 | DU/2026/1362 | — | — | 1 |
+| DU/2026/1705 | — | — | 2 |
 <!-- migawka:koniec -->

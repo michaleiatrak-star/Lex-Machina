@@ -1,5 +1,6 @@
 # CHANGELOG — dr-12-sadownictwo-prokuratura-zawody-prawnicze
 
+- 4.52 (2026-12-18): W-6: KPK 2026/1600 w mocy od 2026-12-18 — znaczniki [OD] zamienione w pozostałych modułach i katalogu t.j.; migawka zamknięta
 - 4.51 (2026-12-18): mod-ustawa-adwokatura i mod-ustawa-radcowie-prawni: sekcja 7a „Uchybienie terminu przez pełnomocnika” — przywrócenie terminu (art. 168–172 KPC: tydzień od ustania przyczyny, równoczesne dokonanie czynności, rok) i odpowiedzialność odszkodowawcza (art. 471, 750, 118 KC); KPK 2026/1600 weszła 2026-12-18 — poza zakresem modułów; mod-ustawa-regulatorzy: PrEn zm. 2026/1709 od 2026-12-31 (art. 7, 8, 9c, 16); migawka DR-12 zamknięta 2026-12-18, otwarte 0 (ELI 2026-12-18)
 - 4.50 (2026-12-16): W-5: zmiany przyszłe ujęte w t.j. w nagłówkach modułów (288 wpisów, odczyt W-4 37 par); znaczniki [OD] dla 2023/1904, 2026/507, 2026/176; rejestr zmian w czasie (W-4 11 nowelizacji); podstawy prawne pism prostych w warstwie PL (PODSTAWY-PISM-PROSTYCH.md, klucze pisma-proste-*-podstawy); uzupełnienia DR-02/03/04/08/09; KATALOG-TJ z segmentem przyszłych zmian (ELI 2026-12-16)
 - 4.49 (2026-12-16): KATALOG-TJ: t.j. i nowelizacje po t.j. odświeżone z ELI (stan 2026-12-16, reguła check_nowelizacje); dziedziny aktów spoza nagłówków z podstawy prawnej/tytułu zamiast pętli przez katalog aplikacji; korekta t.j. 2026/1512 (rozp. o KW teleinformatycznych)

@@ -37,6 +37,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | Konwencja brukselska o konosamentach (25.08.1924) z Protokołami 1968 i 1979 | Dz.U. 1937 poz. 258 (DU/1937/258); Protokoły: DU/1980/48, DU/1985/26 ✅ [VER: ELI, RZĄD 1, 2026-11-09] | `mod-umowa-przewozu-CMR-konwencje-przewozowe`; Kodeks morski → `mod-ustawa-transport-drogowy-kolejowy-lotniczy-morski` § 8 | ✅ NOWY 2026-11-09 |
 | Specustawa drogowa / ZRID | Dz.U. 2024 poz. 311 t.j. ze zm. | `mod-GDDKiA-specustawa-drogowa-ZRID` | ✅ aktywny |
 | Kluczowe inwestycje infrastrukturalne (UKII) | Dz.U. 2026 poz. 1709 (akt pierwotny, [OD 2026-12-31]; zmienia PrBud art. 29–62, PrEn art. 7–16, PrGG art. 81; ELI 2026-12-18) | `mod-ustawa-kluczowe-inwestycje-infrastrukturalne` | ✅ aktywny |
+| Pomoc poszkodowanym beneficjentom „Czyste Powietrze” (UCzP) | Dz.U. 2026 poz. 1609 (akt pierwotny, w życie 2026-12-18; zmienia PIT art. 21 ust. 1 pkt 161; ELI 2026-12-18) | `mod-ustawa-czyste-powietrze-pomoc-poszkodowanym` | ✅ aktywny |
 | Ustawa o odpadach / gospodarka komunalna | Dz.U. 2026 poz. 1328 t.j. (obwieszczenie 1.09.2026, ogł. 14.10.2026; obejmuje 12 ustaw zmieniających, m.in. 2025/1812, 2026/174, 815, 875 — 2026/875 w tekście jako brzmienie od 1.01.2027); brak zmian po t.j. (ELI 2026-10-15) | `mod-ustawa-odpadach-gospodarka-komunalna` | ✅ aktywny; fresh gate |
 | Ustawa o ochronie przyrody — formy ochrony | Dz.U. 2026 poz. 1315 t.j. (ogł. 9.10.2026; brak zmian po t.j. (ELI 2026-10-12)) | `mod-formy-ochrony-przyrody-obszary-chronione` | ✅ aktywny |
 | Wycinka / odpady niebezpieczne / remediacja | ustawa o ochronie przyrody Dz.U. 2026 poz. 1315 t.j. + ustawa o odpadach Dz.U. 2026 poz. 1328 t.j. (brak zmian po t.j., ELI 2026-10-15) + POŚ Dz.U. 2026 poz. 1453 t.j. (ELI 2026-11-11) | `mod-srodowisko-wycinka-odpady-niebezpieczne-rekultywacja` | ✅ aktywny; fresh gate |
@@ -140,5 +141,6 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | DU/2026/1557 | — | — | 1 |
 | DU/2026/1579 | — | — | 1 |
 | DU/2026/1584 | — | — | 1 |
+| DU/2026/1609 | — | — | 1 |
 | DU/2026/1709 | — | — | 1 |
 <!-- migawka:koniec -->
