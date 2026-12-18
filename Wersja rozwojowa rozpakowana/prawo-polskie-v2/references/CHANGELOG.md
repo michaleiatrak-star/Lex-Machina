@@ -1,5 +1,6 @@
 # CHANGELOG — prawo-polskie-v2
 
+- 6.170 (2026-12-18): PROJEKTY-W-TOKU i ZMIANY-OD-AKTUALIZACJI odświeżone z API Sejmu (2026-12-18): ogłoszone ustawy (m.in. 2026/1600, 1609, 1709, 1713) usunięte z projektów, 24 nowelizacje ogłoszone od 2026-11-14
 - 6.169 (2026-12-18): ROUTING-MAP: migawki 11 DR zamknięte 2026-12-18; UCzP Dz.U. 2026 poz. 1609 (DR-09), UAnt t.j. 2026/1705; routing błyskawiczny DR-09: Czyste Powietrze, zwrot dotacji WFOŚiGW; REJESTR-ZMIAN-W-CZASIE: W-4 dla 2026/1709 i 2026/1713 (tabele B i C); KATALOG-TJ: 2026/1713, W-6 znaczników
 - 6.168 (2026-12-18): Routing błyskawiczny DR-09: inwestycja kluczowa, kluczowe inwestycje infrastrukturalne, port zewnętrzny, elektrownia jądrowa (Dz.U. 2026 poz. 1709); ROUTING-MAP: migawka DR-09 zamknięta 2026-12-18
 - 6.167 (2026-12-18): ROUTING-MAP: migawki DR-02 i DR-12 zamknięte 2026-12-18 (DR-02: art. 7aa UPK w mod-KC-konsumenckie; DR-12: przywrócenie terminu art. 168–172 KPC, PrEn zm. 2026/1709)

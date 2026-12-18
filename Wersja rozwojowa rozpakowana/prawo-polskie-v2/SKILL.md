@@ -1,6 +1,6 @@
 ---
 name: prawo-polskie-v2
-version: "6.169"
+version: "6.170"
 type: domain-router
 status: production
 compatibility: "live_web_lookup, cross_skill_file_read"
@@ -11,7 +11,8 @@ dependencies:
     - prawo-polskie-moduly-v1  # 2026-12-16: druga część warstwy PL (moduły kluczy JUR:)
   # 2026-09-27e: jawna zależność (każdy skill systemu korzysta z `shared`); pole czytane przy imporcie z marketplace
 changelog: |
-  Wersja bieżąca: 6.169 (2026-12-18): ROUTING-MAP: migawki 11 DR zamknięte 2026-12-18; UCzP Dz.U. 2026 poz. 1609 (DR-09), UAnt t.j. 2026/1705; routing błyskawiczny DR-09: Czyste Powietrze, zwrot dotacji WFOŚiGW; REJESTR-ZMIAN-W-CZASIE: W-4 dla 2026/1709 i 2026/1713 (tabele B i C); KATALOG-TJ: 2026/1713, W-6 znaczników
+  Wersja bieżąca: 6.170 (2026-12-18): PROJEKTY-W-TOKU i ZMIANY-OD-AKTUALIZACJI odświeżone z API Sejmu (2026-12-18): ogłoszone ustawy (m.in. 2026/1600, 1609, 1709, 1713) usunięte z projektów, 24 nowelizacje ogłoszone od 2026-11-14
+  6.169 (2026-12-18): ROUTING-MAP: migawki 11 DR zamknięte 2026-12-18; UCzP Dz.U. 2026 poz. 1609 (DR-09), UAnt t.j. 2026/1705; routing błyskawiczny DR-09: Czyste Powietrze, zwrot dotacji WFOŚiGW; REJESTR-ZMIAN-W-CZASIE: W-4 dla 2026/1709 i 2026/1713 (tabele B i C); KATALOG-TJ: 2026/1713, W-6 znaczników
   6.168 (2026-12-18): Routing błyskawiczny DR-09: inwestycja kluczowa, kluczowe inwestycje infrastrukturalne, port zewnętrzny, elektrownia jądrowa (Dz.U. 2026 poz. 1709); ROUTING-MAP: migawka DR-09 zamknięta 2026-12-18
   6.167 (2026-12-18): ROUTING-MAP: migawki DR-02 i DR-12 zamknięte 2026-12-18 (DR-02: art. 7aa UPK w mod-KC-konsumenckie; DR-12: przywrócenie terminu art. 168–172 KPC, PrEn zm. 2026/1709)
   6.166 (2026-12-18): Routing błyskawiczny DR-04: minimalna stawka godzinowa, stawka godzinowa (pytanie „stawka godzinowa na zleceniu” bez dziedziny)
@@ -24,7 +25,6 @@ changelog: |
   6.159 (2026-12-16): W-5: zmiany przyszłe ujęte w t.j. w nagłówkach modułów (288 wpisów, odczyt W-4 37 par); znaczniki [OD] dla 2023/1904, 2026/507, 2026/176; rejestr zmian w czasie (W-4 11 nowelizacji); podstawy prawne pism prostych w warstwie PL (PODSTAWY-PISM-PROSTYCH.md, klucze pisma-proste-*-podstawy); uzupełnienia DR-02/03/04/08/09; KATALOG-TJ z segmentem przyszłych zmian (ELI 2026-12-16)
   6.158 (2026-12-16): Korekty błędnych powiązań aktów w ELI (JUR:korekty-eli, KOREKTY-ELI.md, korekty_eli.py, T53): 2026/1662 zmienia rozp. o KW teleinformatycznych (t.j. 2026/1512) od 2027-01-01, nie rozp. 2002/1377; stosowane w check_nowelizacje.changes_after; mutacje T52 i T53 w T49
   6.157 (2026-12-16): KATALOG-TJ: t.j. i nowelizacje po t.j. odświeżone z ELI (stan 2026-12-16, reguła check_nowelizacje); dziedziny aktów spoza nagłówków z podstawy prawnej/tytułu zamiast pętli przez katalog aplikacji; korekta t.j. 2026/1512 (rozp. o KW teleinformatycznych)
-  6.156 (2026-12-16): mapa_dzu: t.j. Dz.U. 2026 poz. 1603 (UPPC, ELI 2026-12-16) — synchronizacja T11
 ---
 
 > **Universal runtime:** przed wykonaniem zastosuj kanoniczny `shared/UNIVERSAL-RUNTIME-ADAPTER.md` z osobnego skilla `shared`. Lokalna sekcja adaptera poniżej jedynie go doprecyzowuje.
