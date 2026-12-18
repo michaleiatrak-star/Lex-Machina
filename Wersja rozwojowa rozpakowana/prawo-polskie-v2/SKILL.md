@@ -1,6 +1,6 @@
 ---
 name: prawo-polskie-v2
-version: "6.171"
+version: "6.172"
 type: domain-router
 status: production
 compatibility: "live_web_lookup, cross_skill_file_read"
@@ -11,7 +11,8 @@ dependencies:
     - prawo-polskie-moduly-v1  # 2026-12-16: druga część warstwy PL (moduły kluczy JUR:)
   # 2026-09-27e: jawna zależność (każdy skill systemu korzysta z `shared`); pole czytane przy imporcie z marketplace
 changelog: |
-  Wersja bieżąca: 6.171 (2026-12-18): KATALOG-TJ: W-6 z wyprzedzeniem dla 2026/1618, 2026/1621, 2026/1622 (w mocy od 2026-12-19); ROUTING-MAP: migawki DR-01, DR-10, DR-12, DR-13, DR-16
+  Wersja bieżąca: 6.172 (2026-12-19): ROUTING-MAP: wiersz mod-KC-zlecenie-uslugi (DR-02, art. 734–751 KC; t.j. 2026/795 sprawdzone w ELI 2026-12-18) — naprawa F-138 check_rejestracja_modulow
+  6.171 (2026-12-18): KATALOG-TJ: W-6 z wyprzedzeniem dla 2026/1618, 2026/1621, 2026/1622 (w mocy od 2026-12-19); ROUTING-MAP: migawki DR-01, DR-10, DR-12, DR-13, DR-16
   6.170 (2026-12-18): PROJEKTY-W-TOKU i ZMIANY-OD-AKTUALIZACJI odświeżone z API Sejmu (2026-12-18): ogłoszone ustawy (m.in. 2026/1600, 1609, 1709, 1713) usunięte z projektów, 24 nowelizacje ogłoszone od 2026-11-14
   6.169 (2026-12-18): ROUTING-MAP: migawki 11 DR zamknięte 2026-12-18; UCzP Dz.U. 2026 poz. 1609 (DR-09), UAnt t.j. 2026/1705; routing błyskawiczny DR-09: Czyste Powietrze, zwrot dotacji WFOŚiGW; REJESTR-ZMIAN-W-CZASIE: W-4 dla 2026/1709 i 2026/1713 (tabele B i C); KATALOG-TJ: 2026/1713, W-6 znaczników
   6.168 (2026-12-18): Routing błyskawiczny DR-09: inwestycja kluczowa, kluczowe inwestycje infrastrukturalne, port zewnętrzny, elektrownia jądrowa (Dz.U. 2026 poz. 1709); ROUTING-MAP: migawka DR-09 zamknięta 2026-12-18
@@ -24,7 +25,6 @@ changelog: |
   6.161 (2026-12-16): Migracja PL (E4) shared i audyt: normy do prawo-polskie-moduly-v1 (klucze JUR), korekty wg t.j. ELI 2026-12-16; linie archiwum w raportach audytu
   6.160 (2026-12-16): Migracja PL (E4): normy z narzędzi wykonawczych do prawo-polskie-moduly-v1 (klucze JUR), korekty merytoryczne wg t.j. ELI 2026-12-16
   6.159 (2026-12-16): W-5: zmiany przyszłe ujęte w t.j. w nagłówkach modułów (288 wpisów, odczyt W-4 37 par); znaczniki [OD] dla 2023/1904, 2026/507, 2026/176; rejestr zmian w czasie (W-4 11 nowelizacji); podstawy prawne pism prostych w warstwie PL (PODSTAWY-PISM-PROSTYCH.md, klucze pisma-proste-*-podstawy); uzupełnienia DR-02/03/04/08/09; KATALOG-TJ z segmentem przyszłych zmian (ELI 2026-12-16)
-  6.158 (2026-12-16): Korekty błędnych powiązań aktów w ELI (JUR:korekty-eli, KOREKTY-ELI.md, korekty_eli.py, T53): 2026/1662 zmienia rozp. o KW teleinformatycznych (t.j. 2026/1512) od 2027-01-01, nie rozp. 2002/1377; stosowane w check_nowelizacje.changes_after; mutacje T52 i T53 w T49
 ---
 
 > **Universal runtime:** przed wykonaniem zastosuj kanoniczny `shared/UNIVERSAL-RUNTIME-ADAPTER.md` z osobnego skilla `shared`. Lokalna sekcja adaptera poniżej jedynie go doprecyzowuje.
