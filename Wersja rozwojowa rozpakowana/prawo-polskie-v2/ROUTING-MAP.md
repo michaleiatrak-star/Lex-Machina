@@ -1051,7 +1051,7 @@ audyt-systemu-v4/references/AUDIT-JOURNAL.md, AUDYT-2026-06-14f.*
 | dr-09-budownictwo-srodowisko-energia-transport | 2026-12-16 | 47 | 67 | 0 |
 | dr-10-zdrowie-farmacja-zywnosc-rolnictwo | 2026-12-16 | 52 | 53 | 0 |
 | dr-11-cyfrowe-cyber-ai-dane-ip | 2026-12-16 | 24 | 30 | 0 |
-| dr-12-sadownictwo-prokuratura-zawody-prawnicze | 2026-12-16 | 21 | 55 | 0 |
+| dr-12-sadownictwo-prokuratura-zawody-prawnicze | 2026-12-18 | 21 | 56 | 0 |
 | dr-13-sluzby-bezpieczenstwo-informacje-niejawne | 2026-12-16 | 27 | 75 | 0 |
 | dr-14-prawo-ue-miedzynarodowe-prawa-czlowieka | 2026-12-16 | 10 | 12 | 0 |
 | dr-15-compliance-iso-governance-audyt | 2026-12-16 | 13 | 21 | 0 |

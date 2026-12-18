@@ -27,7 +27,7 @@
 ## Kwalifikator umowy B2C
 
 ```text
-1. Czy strona jest konsumentem w danej czynności?
+1. Czy strona jest konsumentem w danej czynności? JDG: art. 7aa UPK (rozdz. 4, 5a, 5b; treść umowy, CEIDG, oświadczenie od 27.11.2025) — szczegóły mod-KC-konsumenckie, blok JDG.
 2. Czy druga strona działa jako przedsiębiorca?
 3. Jaki typ umowy: w lokalu / na odległość / poza lokalem / towar / treść cyfrowa / usługa cyfrowa / finansowa?
 4. Jakie informacje przedkontraktowe należało przekazać i kiedy?

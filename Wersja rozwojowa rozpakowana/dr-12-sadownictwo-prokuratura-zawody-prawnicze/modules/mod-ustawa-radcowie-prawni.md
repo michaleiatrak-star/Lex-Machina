@@ -3,9 +3,9 @@
 **Akt:** PrAdw (Prawo o adwokaturze) — t.j. Dz.U. 2024 poz. 1564 (zm. po t.j.: 2025/1172 od 2026-03-01 — art. 4, 37d; 2026/370 od 2026-04-03 — art. 66, 78a; 2026/846 od 2026-10-01 — art. 6; 2026/1290 od 2026-10-17 — art. 1, 1a (dodany), 3, 4, 4b, 4c, 4ca (dodany), 7, 8a, 10, 11, 12, 16a, 16b, 16c, 16d, 16e (dodane), 40, 42, 44, 45, 48, 49, 49a (dodany), 51, 54, 58, 58a, 59, 63, 63a, 64, 68, 68a (dodany), 69, 69a, 70, 71, 72, 73, 75, 77, 79, 81, 85 (uchylony), 91, 91a, 91d, 93, 93a, 93b, 93c (dodany), 95a, 95b, 95j, 95l, 95ł, 95ła (dodany), 95o–95q (dodane, dział VIIIa), załącznik (dodany); 2026/1290 [OD 2027-01-01: 2026/1290] — art. 37a, 75a, 75e).
 **Akt:** URP (ustawa o radcach prawnych) — t.j. Dz.U. 2024 poz. 499 (zm. po t.j.: 2025/1172 od 2026-03-01 — art. 6, 22¹¹; 2026/370 od 2026-04-03 — art. 25, 362; 2026/731 od 2026-06-18 — art. 5a, 5b, 5c, 5d (dodany), 8a (dodany), 12, 12a (dodany), 22², 22⁷, 22⁸, 22¹⁰, 28, 35¹, 37, 45, 45¹ (dodany), 52, 52a (dodany), 60, 60a (dodany), 62², 62⁵, 64, 74² (dodany, rozdz. 6a); 2026/846 od 2026-10-01 — art. 3).
 **Akt:** KPC (Kodeks postępowania cywilnego) — t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473 od 2026-07-08 — art. 63¹, 63², 398², 460, 461, 465, 476, 477¹ᶜ–477¹ᵈ (dodane), 477⁷ᵇ–477⁷ʲ (dodane), 755⁶ (dodany); 2026/830 od 2026-07-08 — art. 4¹; 2026/1003 od 2026-10-28 — dział IVfa, art. 479⁸⁸ᵃ–479⁸⁸ʲ; 2026/1046 od 2026-11-05 — art. 47, 461, 477⁶ᵃ (dodany); 2026/1296 od 2026-11-06 — art. 17; 2026/1608 [OD 2027-01-03: 2026/1608] — art. 477¹⁴).
-**Akt:** KPK (Kodeks postępowania karnego) — t.j. Dz.U. 2026 poz. 490 (zm. po t.j.: 2026/421 od 2026-04-14 — art. 213, 332, 336; 2026/638 od 2026-05-28 — art. 25; 2026/760 od 2026-06-12 — art. 213, 332; 2026/882 od 2026-07-16 — art. 607k, 607m, 607t, 607ya (dodany), 607zb; 2026/901 od 2026-07-21 — art. 87; 2026/1600 [OD 2026-12-18: 2026/1600] — art. 81a, 119, 132, 148a, 191, 192a, 299a, 332, 333, 589y, 607c; 2026/1657 [OD 2027-03-01: 2026/1657] — art. 16, 244, 263, 300, 338, 339, 343, 353, 489, 505, 517c, 573, 607l; przyszłe ujęte w t.j.: 2026/187 [OD 2028-05-19: 2026/187] — art. 180 § 2).
+**Akt:** KPK (Kodeks postępowania karnego) — t.j. Dz.U. 2026 poz. 490 (zm. po t.j.: 2026/421 od 2026-04-14 — art. 213, 332, 336; 2026/638 od 2026-05-28 — art. 25; 2026/760 od 2026-06-12 — art. 213, 332; 2026/882 od 2026-07-16 — art. 607k, 607m, 607t, 607ya (dodany), 607zb; 2026/901 od 2026-07-21 — art. 87; 2026/1600 od 2026-12-18 — art. 81a, 119, 132, 148a, 191, 192a, 299a, 332, 333, 589y, 607c; 2026/1657 [OD 2027-03-01: 2026/1657] — art. 16, 244, 263, 300, 338, 339, 343, 353, 489, 505, 517c, 573, 607l; przyszłe ujęte w t.j.: 2026/187 [OD 2028-05-19: 2026/187] — art. 180 § 2).
 **Akt:** PPSA (Prawo o postępowaniu przed sądami administracyjnymi) — t.j. Dz.U. 2026 poz. 143 (zm. po t.j.: 2026/846 od 2026-06-26 — art. 53, 264; przyszłe ujęte w t.j.: 2023/1860 [OD 2029-10-01: 2023/1860] — art. 66).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: terminy, progi i kwoty porównane z t.j.).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-18 (KPK 2026/1600: art. 81a, 119, 132, 148a, 191, 192a, 299a, 332, 333, 589y, 607c — poza zakresem modułu; art. 168–172 KPC, 471, 118, 750 KC) (W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Stan weryfikacji:** 2026-08-28  
@@ -97,6 +97,25 @@ Nie zastępuj KERP stanowiskiem komisji etyki ani opracowaniem prasowym. Stanowi
 Po nowelizacji 2026 szczególnie uważnie sprawdzaj aktualny model OC w ustawie i aktach wykonawczych. Kwot, sum gwarancyjnych i stawek nie utrwalaj w module.
 
 Aktualne rozporządzenie o opłatach za czynności radców prawnych ma tekst jednolity ogłoszony w **Dz.U. 2026 poz. 118**. Koszty pomocy prawnej z urzędu mają odrębny obowiązujący akt — weryfikuj go osobno w ELI.
+
+## 7a. Uchybienie terminu przez pełnomocnika — dwa tory
+
+Sprawdzone w ELI 2026-12-18: KPC t.j. Dz.U. 2026 poz. 468 (nowele po t.j. nie zmieniają art. 168–172); KC t.j. Dz.U. 2026 poz. 795.
+
+```text
+TOR 1 — ratowanie czynności (KPC), ZAWSZE NAJPIERW, bo termin biegnie:
+  art. 168 § 1 — przywrócenie, gdy uchybienie bez winy strony; § 2 — tylko gdy ujemne skutki procesowe
+  art. 169 § 1 — wniosek do sądu, w którym czynność miała być dokonana, W CIĄGU TYGODNIA od ustania przyczyny
+  art. 169 § 2–3 — uprawdopodobnić okoliczności; RÓWNOCZEŚNIE dokonać czynności (np. wnieść apelację)
+  art. 169 § 4 — po roku od uchybionego terminu tylko w wypadkach wyjątkowych
+  art. 171 — wniosek spóźniony lub niedopuszczalny sąd odrzuca; art. 172 — nie wstrzymuje wykonania
+  Ryzyko: zaniedbanie pełnomocnika co do zasady obciąża stronę (orzecznictwo SN — sygnaturę ustal
+  przez orzeczenia-sadowe, nie z pamięci); wniosek opieraj na przyczynie niezależnej od pełnomocnika.
+TOR 2 — odpowiedzialność pełnomocnika (gdy przywrócenie nieudane lub wykluczone):
+  art. 471 KC (umowa o świadczenie usług prawnych, art. 750 → zlecenie); szkoda = utrata wyniku sprawy,
+  wykazana hipotetycznym rozstrzygnięciem; przedawnienie art. 118 KC; OC zawodowe (sekcja 7); równolegle
+  skarga dyscyplinarna (sekcja 5) — nie daje odszkodowania.
+```
 
 ## 8. Zmiana przyszła — Dz.U. 2026 poz. 846
 
