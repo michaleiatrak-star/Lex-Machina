@@ -74,7 +74,7 @@ REJESTR = {
   "W3-AUDYT":    { name: "AUDYT-KOŃCOWY + COURT-SIMULATION",      status: "○ OCZEKUJE" },
   "W3-PEER":     { name: "PEER-REVIEW + POST-VALIDATION [CP-PEER]", status: "○ OCZEKUJE" },
   "W3-PEER-APPLY": { name: "PEER-APPLY PA-1..PA-5 + SW-INW --pismo (F-240)", status: "○ OCZEKUJE" },
-  "W3-RT":       { name: "RT-1..RT-7: rejestr_twierdzen.py cytaty/rejestr/regresja + recenzja tej wersji (F-243)", status: "○ OCZEKUJE" },
+  "W3-RT":       { name: "RT-1..RT-9: rejestr_twierdzen.py cytaty/rejestr/regresja + lista/werdykty weryfikatora + recenzja tej wersji (F-243, F-244)", status: "○ OCZEKUJE" },
   "HYBRID":      { name: "HYBRID-VALIDATION",                     status: "○ OCZEKUJE" },
   "DOCX":        { name: "Generowanie .docx",                     status: "○ OCZEKUJE" },
 
@@ -203,7 +203,8 @@ Wyświetl PEŁNY REJESTR KROKÓW w formacie:
   └─────────────────────────────────────────────────────────────┘
 
 ⛔ Wiersz RT (F-243, shared/MOD-REJESTR-TWIERDZEN.md RT-7) — obowiązkowy w każdym ST-FINAL pisma:
-  RT  wersja vN | cytaty (BRAK/ZBLIZONY) | rejestr (trafienia) | regresja vs ostatnia oddana | recenzja vN
+  RT  wersja vN | cytaty (BRAK/ZBLIZONY) | rejestr (trafienia) | regresja vs ostatnia oddana |
+      RT-9 werdykty (twierdzeń, poparcie, blokad) | recenzja vN
   Wyniki z narzędzia tools/rejestr_twierdzen.py i recenzja dotyczą TEJ wersji pliku.
   Brak wiersza, BRAK > 0, trafienie rejestru, niezaakceptowana kotwica albo recenzja innej wersji
   → krok W3-RT = ⚠️ POMINIĘTY → STATUS ⚠️ DRAFT, nazwa pliku z sufiksem _DRAFT.

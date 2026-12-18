@@ -361,8 +361,9 @@ Zawartość: generuj dynamicznie per sprawę na podstawie:
   Wykonaj SVG-1 → SVG-2 → SVG-3 przed generowaniem pliku.
   Blokada: nie wywołuj docx/SKILL.md dopóki SVG-1–SVG-3 niezamknięte.
 
-⛔ W3-RT (F-243) → view shared/MOD-REJESTR-TWIERDZEN.md RT-1…RT-7:
-  rejestr_twierdzen.py cytaty / rejestr / regresja (od 2. wersji) + recenzja tej wersji.
+⛔ W3-RT (F-243, F-244) → view shared/MOD-REJESTR-TWIERDZEN.md RT-1…RT-9:
+  rejestr_twierdzen.py cytaty / rejestr / regresja (od 2. wersji) + RT-9 (lista → weryfikator
+  niezależny → werdykty, F-244) + recenzja tej wersji.
   Wynik = wiersz RT w ST-FINAL. BRAK, trafienie rejestru, niezaakceptowana kotwica
   albo recenzja innej wersji → plik _DRAFT.
 

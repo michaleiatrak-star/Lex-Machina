@@ -149,7 +149,7 @@
 □ MOD-FAKTY przeszedł bez ⛔ FIKCJA i bez ⛔ BRAK ŹRÓDŁA (gdy dostarczono materiały)?
 □ HYBRID-VALIDATION Block Zero zamknięty (wynik ✅)?
 □ ⛔ RT (F-243, shared/MOD-REJESTR-TWIERDZEN.md): oddaję plik albo kolejną wersję →
-  wiersz RT tej wersji (cytaty, rejestr, regresja, recenzja zmian)? Oceniam własne pismo
+  wiersz RT tej wersji (cytaty, rejestr, regresja, RT-9 werdykty, recenzja zmian)? Oceniam własne pismo
   („gotowe”, „nic bym nie zmieniał”) → tylko z wynikiem RT tej wersji. Po skróceniu rozmowy →
   role i fakty z rejestr.json, nie ze streszczenia (RT-8).
 □ WYMOGI FORMALNE: macierz elementów pisma z `JUR:wymogi-formalne-pism` – sąd z wydziałem, strony z rolami

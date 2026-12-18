@@ -8,6 +8,10 @@ Polecenia (kod wyjścia: 0 = brak blokad, 1 = blokada, 2 = błąd użycia):
   regresja   STARY NOWY [--akceptuj PLIK]       kotwice utracone między wersjami (RT-5)
   rejestr    PISMO --rejestr REJESTR.json       przyznania, pochodzenie faktów, role (RT-2, RT-3, RT-4)
   inwentarz  PISMO                              lista kotwic (sygnatury, przepisy, karty, daty, kwoty, cytaty, tabele)
+  lista      PISMO --wyjscie LISTA.json [--wszystkie]
+                                               twierdzenia ryzykowne do weryfikacji niezależnej (RT-9)
+  werdykty   PISMO --lista LISTA.json --werdykty W.json --zrodla ...
+                                               kompletność, aktualność i dowody werdyktów weryfikatora (RT-9)
 
 Wejście: .docx, .txt, .md, .pdf (pdftotext). Skan bez warstwy tekstowej = brak tekstu: dołącz OCR.
 Ograniczenia jawne: nie ocenia trafności tezy ani wierności parafrazy; dopasowanie cytatu jest
@@ -15,6 +19,7 @@ tekstowe (normalizacja diakrytyków i interpunkcji, „[…]” dzieli cytat na 
 """
 import argparse
 import difflib
+import hashlib
 import json
 import os
 import re
@@ -100,7 +105,8 @@ def zdania(text: str):
         for k in kawalki:
             bufor = f"{bufor} {k}".strip() if bufor else k
             ostatnie = re.findall(r"([\w.]+)\.$", bufor)
-            if ostatnie and ostatnie[0].lower() in SKROTY:
+            # skrót albo inicjał imienia („M. Koroleva”): zdanie trwa dalej
+            if ostatnie and (ostatnie[0].lower() in SKROTY or re.fullmatch(r"[A-ZĄĆĘŁŃÓŚŹŻ]", ostatnie[0])):
                 continue
             if bufor:
                 wynik.append(bufor)
@@ -243,6 +249,119 @@ def rejestr(text, rej):
     return trafienia
 
 
+# ---------- RT-9: lista weryfikacji niezależnej i kontrola werdyktów ----------
+# Wybór zdań: ogólne klasy ryzyka (nie słowa jednej sprawy). Źródła: Dhuliawala i in. 2024 (CoVe, weryfikacja
+# rozłożona), Min i in. 2023 (FActScore, fakty atomowe), Long i Christensen 2008 (intensyfikatory), art. 126 § 1
+# pkt 5 k.p.c. (dowód dla każdego faktu), art. 229–230 k.p.c. (przyznanie ≠ niezaprzeczenie).
+_PODMIOT = (r"(pozwan\w*|powod\w*|powód|pełnomocni\w*|sąd\w*|prokurat\w*|rzeczni\w*|świad\w*|biegł\w*|prezes\w*"
+            r"|kancelari\w*|adw\.|r\.\s?pr\.|organ\w*|stron\w*|pracodawc\w*)")
+_RAPORT = (r"(oświadcz\w*|przyzna\w*|przyznał\w*|zaprzecz\w*|poda\w*|podał\w*|wskaz\w*|twierdz\w*|stwierdz\w*|uzna\w*"
+           r"|uznał\w*|odnotow\w*|przytocz\w*|potwierdz\w*|zrezygnow\w*|kwestionu\w*|zarzuc\w*|zleci\w*|zlecił\w*"
+           r"|odni[oe]s\w*|odniósł|ujawni\w*|wymieni\w*|powołuj\w*|powołał\w*|zapowiad\w*|żąda\w*|sporządzi\w*|działa\w*)")
+FLAGI = {
+    "ATRYBUCJA": (re.compile(rf"\b{_PODMIOT}\b.{{0,80}}\b{_RAPORT}\b|\b{_RAPORT}\b.{{0,40}}\b{_PODMIOT}\b", re.I),
+                  "Kto to powiedział lub zrobił, gdzie (karta, strona) i czy źródło mówi dokładnie to, ten podmiot, "
+                  "tym czasownikiem (przyznał / nie zaprzeczył / twierdzi / zlecił)?"),
+    "ORZECZENIE": (re.compile(r"(\b[IVXL]{1,5}\s+[A-Z][A-Za-z]{0,5}\s+\d+/\d{2}|[A-Z]\.[IVX]+\.\s*\d+/\d{2}|\bwyrok\w*"
+                              r"|orzeczeni\w*|uchwał\w*|w tamtej sprawie|w sprawie tej|w sprawie, w której)", re.I),
+                   "Jaki był wynik sprawy, czyj to pogląd (sąd orzekający czy referowany), jaki stan faktyczny; "
+                   "czy opis i teza są wierne pełnemu tekstowi?"),
+    "INTENSYFIKATOR": (re.compile(r"\b(w całości|całkowici\w*|zupełni\w*|wyłącznie|oczywist\w*|niewątpliw\w*|bezsporn\w*"
+                                  r"|bezsprzeczn\w*|jednoznaczn\w*|rażąc\w*|zawsze|nigdy|żadn\w*|nikt\w*|ogranicza się"
+                                  r"|wykazuje|dowodzi|przesądza|z wewnątrz|co najmniej|jedyn\w*|wszyscy|wszystk\w*)\b", re.I),
+                       "Czy źródła uzasadniają słowo mocne lub absolutne? Jeśli nie, podaj słabsze brzmienie."),
+    "MILCZENIE": (re.compile(r"\bnie\s+(odni[oe]sł\w*|odniósł|odnosz\w*|odnosi|zaprzecz\w*|wskaza\w*|wskazuj\w*|podal\w*"
+                             r"|podał\w*|poda\w*|ujawni\w*|kwestionu\w*|twierdz\w*)|\b(pomin\w*|pomija\w*|przemilcz\w*)\b", re.I),
+                  "Czy druga strona rzeczywiście się nie odniosła (przeszukaj całe jej pisma)? Milczenie nie jest "
+                  "przyznaniem (art. 229–230 k.p.c.)."),
+    "FORMA_PRAWNA": (re.compile(r"art\.\s*\d+\S*\s*(?:§\s*\d+\S*\s*)?k\.\w+\.|przestępstw\w*\s+\w+|\b(zezwol\w*|zarządz\w*"
+                                r"|dopuszcz\w*)\b", re.I),
+                     "Czy przepis i instytucja są nazwane zgodnie z brzmieniem przepisu (kto, co, w jakiej formie)?"),
+    "OCENA_SKUTKU": (re.compile(r"\b(nie ma (więc |zatem )?znaczenia|bez znaczenia|nie rozstrzyga|jest nietrafn\w*"
+                                r"|jest bezzasadn\w*|nie może\w* uzasadniać)\b", re.I),
+                     "Czy ocena skutku prawnego wynika z przepisu lub orzeczenia, a nie tylko z tezy autora?"),
+}
+_ODWOLANIE = re.compile(r"\b(dowód|dowody|zał\.|załącznik\w*|pismo z|pisma z|protok\w+|wiadomoś\w+ z|wezwani\w+ z"
+                        r"|s\.\s*\d|pkt\s+[IVX]+|wnios\w+ nr)", re.I)
+BEZ_DOWODU = ("BEZ_DOWODU", "Twierdzenie o zdarzeniu z datą bez wskazania dowodu (art. 126 § 1 pkt 5 k.p.c.): "
+              "jaki dowód je wykazuje, czy pochodzi tylko z relacji strony?")
+
+
+def odcisk(zd):
+    return hashlib.sha1(norm(zd).encode()).hexdigest()[:12]
+
+
+def flagi_zdania(zd):
+    f = [k for k, (r, _) in FLAGI.items() if r.search(zd)]
+    if KOTWICE["data"].search(zd) and not (KOTWICE["karta"].search(zd) or _ODWOLANIE.search(zd)):
+        f.append(BEZ_DOWODU[0])
+    return f
+
+
+def lista(text, wszystkie=False):
+    pytania = {k: q for k, (_, q) in FLAGI.items()}
+    pytania[BEZ_DOWODU[0]] = BEZ_DOWODU[1]
+    out = []
+    for zd in zdania(text):
+        if len(zd.split()) < 5 or zd.startswith("[TABELA] ") and len(zd) < 40:
+            continue
+        f = flagi_zdania(zd)
+        if f or wszystkie:
+            out.append({"id": f"T{len(out) + 1:03d}", "odcisk": odcisk(zd), "zdanie": zd, "flagi": f,
+                        "pytania": [pytania[x] for x in f] or ["Czy twierdzenie wynika ze źródeł?"]})
+    return out
+
+
+WERDYKTY = {"POPARTE", "CZESCIOWO", "NIEPOPARTE", "BRAK_DOSTEPU"}
+# Dowód weryfikatora bywa sklejony z kilku miejsc („||”, „…”, „[…]”, „/”) i ma szum OCR: blokuje dopiero
+# dowód, którego żaden odcinek (≥ 4 słowa) nie występuje w aktach; odcinki częściowo znalezione są raportowane.
+_DOWOD_PODZIAL = re.compile(r"\|\||\.\.\.|…|\[[^\]]*\]|\s/\s|;\s|„|”|\(OCR[^)]*\)")
+
+
+def werdykty(text, lst, wer, zr):
+    """Kontrola werdyktów: aktualność (odcisk zdania), kompletność, dowód POPARTE dosłownie w źródle."""
+    biezace = {odcisk(zd) for zd in zdania(text)}
+    po_id = {x["id"]: x for x in lst}
+    w_id = {w.get("id"): w for w in wer}
+    problemy, stat, czesciowe = [], {k: 0 for k in WERDYKTY}, []
+    for x in lst:
+        if x["odcisk"] not in biezace:
+            continue  # zdanie zmienione albo usunięte: werdykt nieaktualny, nowe zdanie trafi do nowej listy
+        w = w_id.get(x["id"])
+        if not w:
+            problemy.append({"id": x["id"], "problem": "BRAK WERDYKTU", "zdanie": x["zdanie"][:200]})
+            continue
+        v = str(w.get("werdykt", "")).upper()
+        if v not in WERDYKTY:
+            problemy.append({"id": x["id"], "problem": f"NIEZNANY WERDYKT {v}"})
+            continue
+        stat[v] += 1
+        if v in {"CZESCIOWO", "NIEPOPARTE"}:
+            problemy.append({"id": x["id"], "problem": v, "zdanie": x["zdanie"][:200],
+                             "poprawka": str(w.get("poprawka", ""))[:300]})
+        elif v == "POPARTE":
+            dowod, zrodlo = str(w.get("dowod", "")), str(w.get("zrodlo", ""))
+            if re.search(r"https?://", zrodlo) and len(norm(dowod).split()) >= 3:
+                continue  # źródło zewnętrzne (ELI, orzeczenie): adres jawny, dowodu nie da się sprawdzić offline
+            odc = [o for o in (norm(s) for s in _DOWOD_PODZIAL.split(dowod)) if len(o.split()) >= 4]
+            if not odc:
+                problemy.append({"id": x["id"], "problem": "POPARTE BEZ DOWODU", "zdanie": x["zdanie"][:200]})
+                continue
+            znalezione = sum(sprawdz_odcinek(o, zr)[0] != "BRAK" for o in odc)
+            if not znalezione:
+                problemy.append({"id": x["id"], "problem": "DOWÓD NIE WYSTĘPUJE W ŹRÓDŁACH", "dowod": dowod[:200]})
+            elif znalezione < len(odc):
+                czesciowe.append(x["id"])
+    nieaktualne = sum(1 for x in lst if x["odcisk"] not in biezace)
+    nowe = [zd for zd in zdania(text) if flagi_zdania(zd) and len(zd.split()) >= 5
+            and odcisk(zd) not in {x["odcisk"] for x in lst}]
+    for zd in nowe:
+        problemy.append({"id": "-", "problem": "ZDANIE SPOZA LISTY (nowe lub zmienione)", "zdanie": zd[:200]})
+    ocenione = sum(stat[k] for k in ("POPARTE", "CZESCIOWO", "NIEPOPARTE"))
+    wsk = round(stat["POPARTE"] / ocenione, 3) if ocenione else None
+    return problemy, stat, nieaktualne, wsk, czesciowe
+
+
 def drukuj(obiekt, jako_json):
     if jako_json:
         print(json.dumps(obiekt, ensure_ascii=False, indent=1))
@@ -267,11 +386,32 @@ def main(argv=None):
     r.add_argument("--scisle", action="store_true", help="zdania bez odpowiednika też blokują")
     j = sub.add_parser("rejestr"); j.add_argument("pismo"); j.add_argument("--rejestr", required=True)
     i = sub.add_parser("inwentarz"); i.add_argument("pismo")
+    li = sub.add_parser("lista"); li.add_argument("pismo"); li.add_argument("--wyjscie", required=True)
+    li.add_argument("--wszystkie", action="store_true", help="każde zdanie (tryb FActScore), nie tylko ryzykowne")
+    w = sub.add_parser("werdykty"); w.add_argument("pismo"); w.add_argument("--lista", required=True)
+    w.add_argument("--werdykty", required=True); w.add_argument("--zrodla", nargs="+", required=True)
     a = ap.parse_args(argv)
 
     if a.cmd == "inwentarz":
         drukuj(inwentarz(czytaj(Path(a.pismo))), a.json)
         return 0
+    if a.cmd == "lista":
+        lst = lista(czytaj(Path(a.pismo)), a.wszystkie)
+        Path(a.wyjscie).write_text(json.dumps(lst, ensure_ascii=False, indent=1), encoding="utf-8")
+        from collections import Counter
+        drukuj({"flagi": [f"{k}: {v}" for k, v in Counter(f for x in lst for f in x["flagi"]).most_common()],
+                "WYNIK": f"twierdzeń do weryfikacji {len(lst)} -> {a.wyjscie}"}, a.json)
+        return 0
+    if a.cmd == "werdykty":
+        zr = zrodla(a.zrodla)
+        lst = json.loads(Path(a.lista).read_text(encoding="utf-8"))
+        wer = json.loads(Path(a.werdykty).read_text(encoding="utf-8"))
+        p, stat, stare, wsk, czesc = werdykty(czytaj(Path(a.pismo)), lst, wer, zr)
+        drukuj({"problemy": p, "statystyka": [f"{k}: {v}" for k, v in stat.items()],
+                "dowod_czesciowo_w_aktach": czesc,
+                "WYNIK": f"{'BLOKADA' if p else 'OK'} — problemów {len(p)}, werdyktów nieaktualnych {stare}, "
+                         f"wskaźnik poparcia {wsk}"}, a.json)
+        return 1 if p else 0
     if a.cmd == "cytaty":
         zr = zrodla(a.zrodla)
         if not zr:
