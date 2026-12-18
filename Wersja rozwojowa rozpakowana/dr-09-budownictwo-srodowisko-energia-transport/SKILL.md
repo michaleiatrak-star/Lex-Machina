@@ -1,6 +1,6 @@
 ---
 name: dr-09-budownictwo-srodowisko-energia-transport
-version: "3.81"
+version: "3.82"
 description: "Budownictwo, środowisko, energia i transport: prawo budowlane, planowanie, odpady, ochrona środowiska, energetyka, drogi i regulacje transportowe."
 dependencies:
   requires:
@@ -92,7 +92,7 @@ Przy sprawach z tej dziedziny rozważ doładowanie (`view`) definicji:
 - BAS-W14 ⚠️ Reforma upol 2025 — nowe definicje budynek/budowla (dot. też DR-06)
 
 <!-- lex:wykonuje-aplikacja: REJESTR-MODULOW -->
-## Moduły (45 łącznie — ✓ 45 OK, ☐ 0 STUB)
+## Moduły (46 łącznie — ✓ 46 OK, ☐ 0 STUB)
 
 ```
 BUDOWNICTWO:
@@ -524,6 +524,9 @@ TRANSPORT:
                użytkownika)
               (scalony kanceryjski: drogowy ITD, kolejowy UTK, lotniczy ULC, morski,
                drogi publ., specustawa drogowa ZRID, elektromobilność, drony, pasażerowie)
+  [✓] NOWY  mod-ustawa-kluczowe-inwestycje-infrastrukturalne
+              (UKII Dz.U. 2026 poz. 1709 od 2026-12-31: zamknięty katalog art. 2 — porty, linie kolejowe,
+               elektrownia jądrowa, przeciwpowodziowe, RMR, lotniska; terminy, zgłoszenie zamiast PnB, przejściowe)
   [✓] OK    mod-ustawa-prawo-gazowe
               (Prawo energetyczne — część gazowa, URE, TGE, odbiorca wrażliwy)
   [✓] NOWY  mod-ustawa-Krajowy-Zasob-Nieruchomosci

@@ -1,5 +1,6 @@
 # CHANGELOG — prawo-polskie-v2
 
+- 6.168 (2026-12-18): Routing błyskawiczny DR-09: inwestycja kluczowa, kluczowe inwestycje infrastrukturalne, port zewnętrzny, elektrownia jądrowa (Dz.U. 2026 poz. 1709); ROUTING-MAP: migawka DR-09 zamknięta 2026-12-18
 - 6.167 (2026-12-18): ROUTING-MAP: migawki DR-02 i DR-12 zamknięte 2026-12-18 (DR-02: art. 7aa UPK w mod-KC-konsumenckie; DR-12: przywrócenie terminu art. 168–172 KPC, PrEn zm. 2026/1709)
 - 6.166 (2026-12-18): Routing błyskawiczny DR-04: minimalna stawka godzinowa, stawka godzinowa (pytanie „stawka godzinowa na zleceniu” bez dziedziny)
 - 6.165 (2026-12-18): ROUTING-MAP: migawka DR-02 zamknięta 2026-12-18 po dodaniu mod-KC-zlecenie-uslugi (art. 734–752 KC)

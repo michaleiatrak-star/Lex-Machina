@@ -85,6 +85,11 @@ MUTACJE = [
     ("T17", "test_router_contract.py", lambda R: ["--repo-root", R], "utrata PATH-SELFTEST w routerze",
      lambda R: (R / "prawny-router-v3/SKILL.md").write_text(
          (R / "prawny-router-v3/SKILL.md").read_text(encoding="utf-8").replace("PATH-SELFTEST", "PATH-XXX"), encoding="utf-8")),
+    ("T17", "test_router_contract.py", lambda R: ["--repo-root", R], "PAKIET-PL2 bez sprawdzenia obecności prawo-polskie-moduly-v1",
+     lambda R: _sub(R / "prawny-router-v3/SKILL.md", "view prawo-polskie-moduly-v1/SKILL.md", "view prawo-polskie-v2/SKILL.md")),
+    ("T17", "test_router_contract.py", lambda R: ["--repo-root", R], "przeterminowany wpis TYMCZASOWE w routerze",
+     lambda R: (R / "prawny-router-v3/SKILL.md").write_text(re.sub(r"<!-- TYMCZASOWE do: \d{4}-\d{2}-\d{2}", "<!-- TYMCZASOWE do: 2000-01-01",
+         (R / "prawny-router-v3/SKILL.md").read_text(encoding="utf-8"), count=1), encoding="utf-8")),
     ("T18", "check_coverage_coherence.py", lambda R: [R], "brak ROUTING-MAP",
      lambda R: (R / "prawo-polskie-v2/ROUTING-MAP.md").unlink()),
     ("T22", "check_frontmatter_rejestracja.py", lambda R: [R], "skrypt w scripts/ bez wpisu we frontmatterze",

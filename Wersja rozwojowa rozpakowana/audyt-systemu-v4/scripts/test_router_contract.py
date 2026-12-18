@@ -11,9 +11,21 @@ Rozpoznaje skill po polu `name`, więc nie zależy od nazwy katalogu hosta.
 from __future__ import annotations
 
 import argparse
+import datetime
 import re
 import sys
 from pathlib import Path
+
+# Wpisy tymczasowe w korpusie routera: <!-- TYMCZASOWE do: RRRR-MM-DD — ID --> ... <!-- /TYMCZASOWE -->.
+# Nie liczą się do budżetu 500 linii (decyzja użytkownika 2026-12-18), ale po dacie „do” T17 = FAIL:
+# aktualizacja po tej dacie musi wpis usunąć. LEX_DZIS=RRRR-MM-DD podmienia dzisiejszą datę (mutacje T49).
+TEMP_RE = re.compile(r"<!-- TYMCZASOWE do: (\d{4}-\d{2}-\d{2}) — ([A-Z0-9-]+) -->\n.*?<!-- /TYMCZASOWE -->\n*", re.S)
+
+
+def today() -> datetime.date:
+    import os
+    forced = os.environ.get("LEX_DZIS")
+    return datetime.date.fromisoformat(forced) if forced else datetime.date.today()
 
 
 def skill_name(path: Path) -> str | None:
@@ -55,6 +67,9 @@ def main() -> int:
 
     desc = description(skill)
     body = skill.split("---", 2)[-1]
+    temporary = [(datetime.date.fromisoformat(m.group(1)), m.group(2), m.group(0)) for m in TEMP_RE.finditer(body)]
+    core = TEMP_RE.sub("", body)
+    pl2 = next((text for _, ident, text in temporary if ident == "PAKIET-PL2"), "")
     always_pos = body.find("## ŁADOWANE ZAWSZE — BEZWZGLĘDNIE")
     adapter_pos = body.find("## ADAPTER RUNTIME")
     # ⚡ 2026-09-09 (F-169): dopisane 12b (CN-GATE, router 3.39), 12c (REM-GATE,
@@ -90,7 +105,13 @@ def main() -> int:
         # metadanych, nie z rozdęcia procedury, którą ten warunek ma chronić
         # (ZASADA z 3.28: korpus skrócony z 924 do ~400). Rozdzielone na dwa
         # niezależne progi; podniesienie któregokolwiek wymaga wpisu w dzienniku.
-        ("lekki korpus ≤500 linii", len(body.splitlines()) <= 500),
+        ("lekki korpus ≤500 linii (bez wpisów TYMCZASOWE)", len(core.splitlines()) <= 500),
+        ("wpisy TYMCZASOWE nieprzeterminowane (po dacie „do” usuń wpis)", all(until >= today() for until, _, _ in temporary)),
+        ("wpis tymczasowy ma parę znaczników", body.count("<!-- TYMCZASOWE do:") == len(temporary) == body.count("<!-- /TYMCZASOWE -->")),
+        # PAKIET-PL2 (do 2027-01-18): sprawdzenie obecności prawo-polskie-moduly-v1, komunikat przy braku, instrukcje.
+        ("PAKIET-PL2: weryfikacja obecności skilla", not pl2 or "view prawo-polskie-moduly-v1/SKILL.md" in pl2),
+        ("PAKIET-PL2: komunikat przy każdej odpowiedzi, bez blokady", not pl2 or ("KAŻDEJ odpowiedzi" in pl2 and "nie blokuj" in pl2)),
+        ("PAKIET-PL2: instrukcje Claude Code i aplikacji", not pl2 or all(x in pl2 for x in ("/plugin install prawo-polskie-moduly-v1@lex-machina-legal-skills", "prawo-polskie-moduly-v1.zip", "po zgodzie"))),
         ("frontmatter ≤150 linii", len(skill.splitlines()) - len(body.splitlines()) <= 150),
         ("bez narracji incydentów", not re.search(r"ROOT CAUSE|\[SYGN-SPRAWY\]|\[SPÓŁKA-A\] sp\. z o\.o\.|Dlaczego OSOBNA|przeniesione stąd|flaga F-126", skill, re.IGNORECASE)),
         ("bez zduplikowanej reguły 13", "13" not in actual_rules and "13. Weryfikacja:" not in skill),
@@ -105,7 +126,9 @@ def main() -> int:
     ]
 
     failed = [name for name, ok in checks if not ok]
-    print(f"T17 — kontrakt routera: {router.name}; description={len(desc)}/200")
+    print(f"T17 — kontrakt routera: {router.name}; description={len(desc)}/200; korpus {len(core.splitlines())}/500")
+    for until, ident, text in temporary:
+        print(f"ℹ️ wpis TYMCZASOWE {ident}: do {until} ({len(text.splitlines())} linii poza budżetem)")
     for name, ok in checks:
         print(f"{'✅' if ok else '⛔'} {name}")
     if failed:

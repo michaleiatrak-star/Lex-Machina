@@ -8,7 +8,7 @@ source_policy: "RZĄD 1 only"
 
 # Prawo budowlane — uzupełnienie pozostałego pokrycia
 
-**Akt:** PrBud (Prawo budowlane) — t.j. Dz.U. 2026 poz. 524 (zm. po t.j.: 2026/605 od 2026-05-21 — art. 64; 2026/646 od 2026-05-29 — art. 33; 2026/1161 od 2026-09-02 — art. 102a–102c (dodane, rozdz. 10a); 2026/1161 od 2026-10-02 — art. 12, 96, 99; 2026/1347 [OD 2027-10-17: 2026/1347] — art. 9a).
+**Akt:** PrBud (Prawo budowlane) — t.j. Dz.U. 2026 poz. 524 (zm. po t.j.: 2026/605 od 2026-05-21 — art. 64; 2026/646 od 2026-05-29 — art. 33; 2026/1161 od 2026-09-02 — art. 102a–102c (dodane, rozdz. 10a); 2026/1161 od 2026-10-02 — art. 12, 96, 99; 2026/1709 [OD 2026-12-31: 2026/1709] — art. 29 ust. 1 pkt 41–44 (dodane), 30 ust. 2a pkt 5, 41 ust. 4, 42 ust. 1 pkt 2 lit. b, 43 ust. 1 pkt 2, 62 ust. 2 pkt 2 lit. b; 2026/1347 [OD 2027-10-17: 2026/1347] — art. 9a).
 **Akt:** PrGeod (Prawo geodezyjne i kartograficzne) — t.j. Dz.U. 2026 poz. 1389 (przyszłe ujęte w t.j.: 2025/1792 [OD 2027-06-17: 2025/1792] — art. 7a ust. 1 pkt 6 lit. b tiret trzecie (uchylone), art. 7a ust. 3 (dodany), art. 24 ust. 6 (dodany)).
 **Akt:** USZAI (ustawa o samorządach zawodowych architektów oraz inżynierów budownictwa) — t.j. Dz.U. 2025 poz. 1783 (zm. po t.j.: 2026/1161 od 2026-10-02 — art. 13a (dodany), 19, 42, 43, 55).
 **Akt:** UDost (ustawa o zapewnianiu dostępności osobom ze szczególnymi potrzebami) — t.j. Dz.U. 2024 poz. 1411.

@@ -1,5 +1,6 @@
 # CHANGELOG — audyt-systemu-v4
 
+- 6.288 (2026-12-18): T17: wpisy TYMCZASOWE w korpusie routera (<!-- TYMCZASOWE do: RRRR-MM-DD — ID -->) poza budżetem 500 linii; FAIL po dacie „do” (LEX_DZIS do testów); kontrakt PAKIET-PL2 (weryfikacja obecności prawo-polskie-moduly-v1, komunikat bez blokady, instrukcje); T49: 2 mutacje T17 (brak sprawdzenia, przeterminowanie); mapa_dzu: Dz.U. 2026 poz. 1709 (T11)
 - 6.287 (2026-12-16): Migracja PL (E4) shared i audyt: normy do prawo-polskie-moduly-v1 (klucze JUR), korekty wg t.j. ELI 2026-12-16; linie archiwum w raportach audytu
 - 6.286 (2026-12-16): Migracja PL (E4): normy z narzędzi wykonawczych do prawo-polskie-moduly-v1 (klucze JUR), korekty merytoryczne wg t.j. ELI 2026-12-16
 - 6.285 (2026-12-16): W-5: zmiany przyszłe ujęte w t.j. w nagłówkach modułów (288 wpisów, odczyt W-4 37 par); znaczniki [OD] dla 2023/1904, 2026/507, 2026/176; rejestr zmian w czasie (W-4 11 nowelizacji); podstawy prawne pism prostych w warstwie PL (PODSTAWY-PISM-PROSTYCH.md, klucze pisma-proste-*-podstawy); uzupełnienia DR-02/03/04/08/09; KATALOG-TJ z segmentem przyszłych zmian (ELI 2026-12-16)

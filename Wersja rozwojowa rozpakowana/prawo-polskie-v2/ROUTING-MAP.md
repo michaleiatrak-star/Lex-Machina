@@ -724,6 +724,7 @@ ORKA-REG-01–07 + ORKA-META-01–02: metareguły wykładni — stosuj przy KAŻ
 | Ustawa o Inspekcji Ochrony Środowiska (20.07.1991) — GIOŚ + 16 WIOŚ | ✅ **SKORYGOWANE 2026-08-18 (F-89):** t.j. **Dz.U. 2024 poz. 425** + zmiana **Dz.U. 2025 poz. 1863** (weszła w życie 13.01.2026, dot. art. 2 zakresu działania Inspekcji) — zsynchronizowane z lokalną mapą dr-09 (F-41, 2026-08-14b) | dr-09-budownictwo-srodowisko-energia-transport/modules/mod-inspekcja-ochrony-srodowiska-GIOS-WIOS.md | ✅ ZSYNCHRONIZOWANE 2026-08-18 |
 | Ustawa o gospodarce opakowaniami i odpadami opakowaniowymi (system kaucyjny, z 13.06.2013) | ✅ **SKORYGOWANE 2026-08-18 (F-89):** t.j. **Dz.U. 2026 poz. 619** (obwieszczenie 30.04.2026, zastępuje t.j. 2025 poz. 870; uwzględnia zmiany z Dz.U. 2025 poz. 1812, ustaw z 9.01.2026 i 23.01.2026) — zsynchronizowane z lokalną mapą dr-09 (F-41, 2026-08-14b) | dr-09-budownictwo-srodowisko-energia-transport/modules/mod-system-kaucyjny-opakowania.md | ✅ ZSYNCHRONIZOWANE 2026-08-18 |
 | ✅ **DODANE 2026-10-20:** Ustawa o Krajowym Zasobie Nieruchomości | **Dz.U. 2026 poz. 1299 t.j.** ✅ [VER: ELI DU/2026/1299 text.pdf, RZĄD 1, 2026-10-20]; akt bazowy ELI DU/2017/1529; brak zmian po t.j. w ELI `references` na 2026-10-20 | dr-09-budownictwo-srodowisko-energia-transport/modules/mod-ustawa-Krajowy-Zasob-Nieruchomosci.md | ✅ NOWY MODUŁ 2026-10-20 |
+| ✅ **DODANE 2026-12-18:** Ustawa o usprawnieniu procesu inwestycyjnego w zakresie kluczowych inwestycji infrastrukturalnych | **Dz.U. 2026 poz. 1709** (akt pierwotny, bez t.j.; w życie 2026-12-31) ✅ [VER: ELI DU/2026/1709 text.pdf, RZĄD 1, 2026-12-18] | dr-09-budownictwo-srodowisko-energia-transport/modules/mod-ustawa-kluczowe-inwestycje-infrastrukturalne.md | ✅ NOWY MODUŁ 2026-12-18 |
 | ✅ **DODANE 2026-10-20:** Ustawa o obszarach morskich RP i administracji morskiej | **Dz.U. 2026 poz. 1305 t.j.** ✅ [VER: ELI DU/2026/1305 text.pdf, RZĄD 1, 2026-10-20]; akt bazowy ELI DU/1991/131; brak zmian po t.j. w ELI `references` na 2026-10-20 | dr-09-budownictwo-srodowisko-energia-transport/modules/mod-ustawa-obszary-morskie-administracja-morska.md | ✅ NOWY MODUŁ 2026-10-20 |
 | Ustawa o wsparciu przedsiębiorców sektorów energochłonnych z tytułu ponoszenia kosztów energii elektrycznej | Dz.U. 2026 poz. 1584 (akt pierwotny, w życie 1.01.2027; wsparcie po decyzji KE) ✅ [VER] ELI 2026-12-02 | dr-09-budownictwo-srodowisko-energia-transport/modules/mod-ustawa-wsparcie-energochlonnych-2027.md | ✅ OK |
 | Ustawa o działalności kosmicznej | Dz.U. 2026 poz. 465 (akt pierwotny, w życie 18.04.2026) ✅ [VER] ELI 2026-12-02 | dr-09-budownictwo-srodowisko-energia-transport/modules/mod-ustawa-dzialalnosc-kosmiczna.md | ✅ OK |
@@ -1048,7 +1049,7 @@ audyt-systemu-v4/references/AUDIT-JOURNAL.md, AUDYT-2026-06-14f.*
 | dr-06-podatki-finanse-publiczne-aml | 2026-12-16 | 34 | 83 | 0 |
 | dr-07-zamowienia-publiczne-fundusze-ue | 2026-12-16 | 17 | 23 | 0 |
 | dr-08-samorzad-terytorialny-prawo-lokalne | 2026-12-16 | 30 | 30 | 0 |
-| dr-09-budownictwo-srodowisko-energia-transport | 2026-12-16 | 47 | 67 | 0 |
+| dr-09-budownictwo-srodowisko-energia-transport | 2026-12-18 | 48 | 70 | 0 |
 | dr-10-zdrowie-farmacja-zywnosc-rolnictwo | 2026-12-16 | 52 | 53 | 0 |
 | dr-11-cyfrowe-cyber-ai-dane-ip | 2026-12-16 | 24 | 30 | 0 |
 | dr-12-sadownictwo-prokuratura-zawody-prawnicze | 2026-12-18 | 21 | 56 | 0 |

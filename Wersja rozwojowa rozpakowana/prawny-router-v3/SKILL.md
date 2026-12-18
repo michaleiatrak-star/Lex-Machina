@@ -1,6 +1,6 @@
 ---
 name: prawny-router-v3
-version: "3.83"
+version: "3.84"
 type: orchestration
 status: production
 entrypoint: SKILL.md
@@ -120,7 +120,8 @@ required_modules:
   - shared/MOD-REM-GATE.md
   - dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-kwalifikator-karnomaterialny.md
 changelog: |
-  Wersja bieżąca: 3.83 (2026-12-18): UP-6 w profilu LEKKI = wykonanie skrócone UP-6-L (CN-1…CN-3 i REM-1/REM-2 w rdzeniu, bez odczytu modułów i bez bloku); pełne moduły i bloki w profilu PEŁNY. Podstawa: test A/B 2026-12-18 (5 pytań DR, ocena na ślepo 50 pkt bez odczytu wobec 44 z odczytem, koszt +9%)
+  Wersja bieżąca: 3.84 (2026-12-18): Wpis tymczasowy PAKIET-PL2 (do 2027-01-18, poza budżetem 500 linii): sprawdzenie obecności prawo-polskie-moduly-v1 przed routingiem; przy braku ostrzeżenie w każdej odpowiedzi (bez blokady) z instrukcją dla Claude Code (/plugin install prawo-polskie-moduly-v1@lex-machina-legal-skills) i aplikacji Claude (ZIP); instalacja z czatu tylko w Claude Code po zgodzie użytkownika
+  3.83 (2026-12-18): UP-6 w profilu LEKKI = wykonanie skrócone UP-6-L (CN-1…CN-3 i REM-1/REM-2 w rdzeniu, bez odczytu modułów i bez bloku); pełne moduły i bloki w profilu PEŁNY. Podstawa: test A/B 2026-12-18 (5 pytań DR, ocena na ślepo 50 pkt bez odczytu wobec 44 z odczytem, koszt +9%)
   3.82 (2026-12-18): F-243: MOD-REJESTR-TWIERDZEN RT-0..RT-8 i narzedzie rejestr_twierdzen.py (cytaty, regresja wersji, przyznania w sprawach rownoleglych, pochodzenie faktow, role); karta orzeczenia, wiersz RT w ST-FINAL, recenzja kazdej wersji
   3.81 (2026-11-24): Oznaczenia lex:wykonuje-aplikacja: bramka anonimizera (ANONIMIZER), detekcja trybu (TRYB), renderowanie widgetow (WIDGET-HOST); tresc bez zmian dla czatu
   3.80 (2026-11-19): F-240: podważenie świadka — SW-DETECT-HARD, inwentarz zeznań ze wszystkich protokołów (tools/inwentarz_zeznan.py), SW-P6/SW-A9 niepamięć wobec wiedzy, checkpoint SW-INW, PEER-APPLY PA-1–PA-5, kroki W1-SW-INW i W3-PEER-APPLY
@@ -129,6 +130,30 @@ changelog: |
   3.77 (2026-11-08): UP-5 — rodzina common law i systemy mieszane: shared/RODZINA-PRAWA-COMMON-LAW.md (CL-1…CL-7: jurysdykcja, moc wiążąca, ratio, losy precedensu, ustawa a precedens, odróżnienie, forma pisma)
   Pełna historia: references/CHANGELOG.md (ZASADA 15).
 ---
+
+<!-- TYMCZASOWE do: 2027-01-18 — PAKIET-PL2 -->
+<!-- lex:wykonuje-aplikacja: PAKIET-PL2 -->
+## ⚠️ KONTROLA PAKIETU PL-2 (wpis tymczasowy — usunąć w aktualizacji po 2027-01-18)
+
+Od 2026-12-16 część modułów prawa polskiego (klucze `JUR:` z `prawo-polskie-v2/JURYSDYKCJA.md`) leży
+w osobnym skillu `prawo-polskie-moduly-v1`. Kto zaktualizował skille bez niego, traci te moduły po cichu.
+
+**Sprawdzenie (każda sprawa z prawem polskim, przed routingiem):** `view prawo-polskie-moduly-v1/SKILL.md`
+tą samą ścieżką co inne skille pakietu (albo skill widoczny na liście dostępnych skilli).
+Obecny → nic nie wyświetlaj. **Brak → nie blokuj pracy;** na początku KAŻDEJ odpowiedzi wyświetl:
+
+> ⚠️ Brak skilla `prawo-polskie-moduly-v1` (pakiet PL, część 2). Część przepisów wskazywanych kluczami
+> `JUR:` jest niedostępna; odpowiedź może być niepełna. Dodaj go:
+> - **Claude Code:** `/plugin marketplace update lex-machina-legal-skills`, potem
+>   `/plugin install prawo-polskie-moduly-v1@lex-machina-legal-skills` i uruchom sesję ponownie.
+> - **Claude (aplikacja / claude.ai):** Ustawienia → Możliwości (Capabilities) → Umiejętności (Skills) →
+>   Prześlij `prawo-polskie-moduly-v1.zip` z folderu `WERSJA ROZWOJOWA` repozytorium lex-machina.
+
+Z czatu: gdy masz narzędzie powłoki w Claude Code, zaproponuj wykonanie
+`claude plugin install prawo-polskie-moduly-v1@lex-machina-legal-skills` i uruchom je dopiero po zgodzie
+użytkownika (instalacja zmienia jego konfigurację); w aplikacji claude.ai instalacji z czatu nie ma —
+tylko instrukcja. Klucz `JUR:` z brakującego pakietu → `⚠️ [NIEWERYFIKOWANE]` i źródło z ELI (RZĄD 1).
+<!-- /TYMCZASOWE -->
 
 ## ŁADOWANE ZAWSZE — BEZWZGLĘDNIE
 

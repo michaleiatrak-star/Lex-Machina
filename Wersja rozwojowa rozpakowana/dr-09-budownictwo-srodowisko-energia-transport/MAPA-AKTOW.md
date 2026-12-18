@@ -36,6 +36,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | COTIF (Berno 9.05.1980) z Protokołem wileńskim 1999 (Przepisy CIM — załącznik B) | Dz.U. 1985 poz. 158 (DU/1985/158); Dz.U. 2007 poz. 674 (DU/2007/674, w mocy od 1.07.2006; zm. DU/2011/1073) ✅ [VER: ELI metadane, RZĄD 1, 2026-11-09; tekst CIM w Dz.U. — skan] | `mod-umowa-przewozu-CMR-konwencje-przewozowe` | ✅ NOWY 2026-11-09 |
 | Konwencja brukselska o konosamentach (25.08.1924) z Protokołami 1968 i 1979 | Dz.U. 1937 poz. 258 (DU/1937/258); Protokoły: DU/1980/48, DU/1985/26 ✅ [VER: ELI, RZĄD 1, 2026-11-09] | `mod-umowa-przewozu-CMR-konwencje-przewozowe`; Kodeks morski → `mod-ustawa-transport-drogowy-kolejowy-lotniczy-morski` § 8 | ✅ NOWY 2026-11-09 |
 | Specustawa drogowa / ZRID | Dz.U. 2024 poz. 311 t.j. ze zm. | `mod-GDDKiA-specustawa-drogowa-ZRID` | ✅ aktywny |
+| Kluczowe inwestycje infrastrukturalne (UKII) | Dz.U. 2026 poz. 1709 (akt pierwotny, [OD 2026-12-31]; zmienia PrBud art. 29–62, PrEn art. 7–16, PrGG art. 81; ELI 2026-12-18) | `mod-ustawa-kluczowe-inwestycje-infrastrukturalne` | ✅ aktywny |
 | Ustawa o odpadach / gospodarka komunalna | Dz.U. 2026 poz. 1328 t.j. (obwieszczenie 1.09.2026, ogł. 14.10.2026; obejmuje 12 ustaw zmieniających, m.in. 2025/1812, 2026/174, 815, 875 — 2026/875 w tekście jako brzmienie od 1.01.2027); brak zmian po t.j. (ELI 2026-10-15) | `mod-ustawa-odpadach-gospodarka-komunalna` | ✅ aktywny; fresh gate |
 | Ustawa o ochronie przyrody — formy ochrony | Dz.U. 2026 poz. 1315 t.j. (ogł. 9.10.2026; brak zmian po t.j. (ELI 2026-10-12)) | `mod-formy-ochrony-przyrody-obszary-chronione` | ✅ aktywny |
 | Wycinka / odpady niebezpieczne / remediacja | ustawa o ochronie przyrody Dz.U. 2026 poz. 1315 t.j. + ustawa o odpadach Dz.U. 2026 poz. 1328 t.j. (brak zmian po t.j., ELI 2026-10-15) + POŚ Dz.U. 2026 poz. 1453 t.j. (ELI 2026-11-11) | `mod-srodowisko-wycinka-odpady-niebezpieczne-rekultywacja` | ✅ aktywny; fresh gate |
@@ -88,7 +89,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 <!-- migawka:start -->
 ## Migawka stanu prawnego
 
-**Zamknięcie stanu:** 2026-12-16 — teksty jednolite i nowelizacje po nich według ELI na ten dzień (`audyt-systemu-v4/scripts/migawka_stanu.py --zamknij`, METODYKA-MODULY-DR W-8). Następne sprawdzenie bada akty ogłoszone po 2026-12-16 (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku co najmniej jednego modułu — do wdrożenia (W-2…W-6), nie stan pozytywny.
+**Zamknięcie stanu:** 2026-12-18 — teksty jednolite i nowelizacje po nich według ELI na ten dzień (`audyt-systemu-v4/scripts/migawka_stanu.py --zamknij`, METODYKA-MODULY-DR W-8). Następne sprawdzenie bada akty ogłoszone po 2026-12-18 (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku co najmniej jednego modułu — do wdrożenia (W-2…W-6), nie stan pozytywny.
 
 | Akt — t.j. albo akt pierwotny (ELI) | Nowelizacje po t.j. / po ogłoszeniu znane w migawce | Otwarte w modułach | Moduły |
 |---|---|---|---|
@@ -113,12 +114,12 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | DU/2025/1783 | DU/2026/1161 (od 2026-10-02) | — | 2 |
 | DU/2025/1795 | — | — | 4 |
 | DU/2026/41 | — | — | 1 |
-| DU/2026/43 | DU/2026/516 (od 2026-04-30), DU/2026/607 (od 2026-05-21), DU/2026/900 (od 2026-07-21), DU/2026/1348 (od 2026-10-17), DU/2026/1347 (od 2026-12-01) | — | 6 |
+| DU/2026/43 | DU/2026/516 (od 2026-04-30), DU/2026/607 (od 2026-05-21), DU/2026/900 (od 2026-07-21), DU/2026/1348 (od 2026-10-17), DU/2026/1347 (od 2026-12-01), DU/2026/1709 (od 2026-12-31) | — | 6 |
 | DU/2026/68 | DU/2026/516 (od 2026-04-30), DU/2026/900 (od 2026-07-21), DU/2026/912 (od 2026-07-31), DU/2026/1347 (od 2026-12-01) | — | 4 |
-| DU/2026/69 | — | — | 2 |
+| DU/2026/69 | DU/2026/1709 (od 2026-12-31) | — | 2 |
 | DU/2026/399 | DU/2026/912 (od 2026-07-31), DU/2026/875 (od 2027-01-01), DU/2026/1542 (od 2027-01-01) | — | 7 |
 | DU/2026/465 | — | — | 1 |
-| DU/2026/524 | DU/2026/605 (od 2026-05-21), DU/2026/646 (od 2026-05-29), DU/2026/1161 (od 2026-10-02), DU/2026/1347 (od 2026-10-17) | — | 19 |
+| DU/2026/524 | DU/2026/605 (od 2026-05-21), DU/2026/646 (od 2026-05-29), DU/2026/1161 (od 2026-10-02), DU/2026/1347 (od 2026-10-17), DU/2026/1709 (od 2026-12-31) | — | 19 |
 | DU/2026/538 | DU/2026/781 (od 2026-07-01), DU/2026/912 (od 2026-07-31), DU/2026/864 (od 2026-10-01) | — | 12 |
 | DU/2026/619 | DU/2026/1605 (od 2028-01-01) | — | 2 |
 | DU/2026/663 | — | — | 9 |
@@ -139,4 +140,5 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | DU/2026/1557 | — | — | 1 |
 | DU/2026/1579 | — | — | 1 |
 | DU/2026/1584 | — | — | 1 |
+| DU/2026/1709 | — | — | 1 |
 <!-- migawka:koniec -->
