@@ -117,7 +117,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | O finansowaniu wspólnej polityki rolnej | Dz.U. 2022 poz. 2068 t.j. | DR-05 | brak trafienia — domyślnie DR-05, do przypisania |
 | O finansowaniu zadań oświatowych | Dz.U. 2026 poz. 650 t.j. | DR-05 | tytuł (heurystyka) |
 | O finansowym wsparciu niektórych przedsięwzięć mieszkaniowych | Dz.U. 2026 poz. 511 t.j.; zm. po t.j.: 2026/986 od 2026-08-07, 2026/1680 od 2026-12-15 | DR-09 | tytuł (heurystyka) |
-| O finansowym wsparciu rodzin i innych osób w nabywaniu własnego mieszkania | Dz.U. 2021 poz. 403 t.j.; zm. po t.j.: 2022/1561 od 2022-08-10 | DR-09 | tytuł (heurystyka) |
+| O finansowym wsparciu rodzin i innych osób w nabywaniu własnego mieszkania | Dz.U. 2023 poz. 1296 t.j.; zm. po t.j.: 2022/1561 od 2022-08-10 | DR-09 | tytuł (heurystyka) |
 | O finansowym wspieraniu produkcji audiowizualnej | Dz.U. 2021 poz. 198 t.j.; zm. po t.j.: 2026/1522 [OD 2027-01-01: 2026/1522] | DR-05 | brak trafienia — domyślnie DR-05, do przypisania |
 | O fundacji - Zakład Narodowy imienia Ossolińskich | Dz.U. 2017 poz. 1881 t.j. | DR-02 | tytuł (heurystyka) |
 | O fundacji - Zakłady Kórnickie | Dz.U. 2020 poz. 1705 t.j. | DR-02 | tytuł (heurystyka) |
@@ -2579,7 +2579,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | u.KRS — o Krajowym Rejestrze Sądowym | Dz.U. 2026 poz. 1505 t.j. | DR-02 | nagłówek modułu |
 | UABW — o Agencji Bezpieczeństwa Wewnętrznego oraz Agencji Wywiadu | Dz.U. 2026 poz. 937 t.j.; zm. po t.j.: 2026/1003 od 2026-10-28, 2026/1281 od 2026-10-31, 2026/1123 [OD 2028-01-01: 2026/1123] | DR-13 | nagłówek modułu |
 | UAktRodz — o wspieraniu rodziców w aktywności zawodowej oraz w wychowaniu dziecka - "Aktywny rodzic" | Dz.U. 2026 poz. 532 t.j.; zm. po t.j.: 2026/1123 [OD 2028-01-01: 2026/1123] | DR-04 | nagłówek modułu |
-| UAnt — o ograniczeniu prowadzenia działalności gospodarczej przez osoby pełniące funkcje publiczne | Dz.U. 2025 poz. 499 t.j.; zm. po t.j.: 2026/160 od 2026-02-27, 2026/177 od 2026-03-04, 2026/1003 od 2026-10-28 | DR-15 | nagłówek modułu |
+| UAnt — o ograniczeniu prowadzenia działalności gospodarczej przez osoby pełniące funkcje publiczne | Dz.U. 2026 poz. 1705 t.j.; zm. po t.j.: 2026/160 od 2026-02-27, 2026/177 od 2026-03-04, 2026/1003 od 2026-10-28 | DR-15 | nagłówek modułu |
 | UARiMR — o Agencji Restrukturyzacji i Modernizacji Rolnictwa | Dz.U. 2026 poz. 942 t.j.; zm. po t.j.: 2026/1605 [OD 2028-01-01: 2026/1605] | DR-10 | nagłówek modułu |
 | UbezpObow — o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych | Dz.U. 2026 poz. 783 t.j. | DR-02 | nagłówek modułu |
 | UBiA — o broni i amunicji | Dz.U. 2024 poz. 485 t.j.; zm. po t.j.: 2025/1795 od 2026-03-18, 2026/1646 [OD 2026-12-23: 2026/1646], 2026/187 [OD 2028-05-19: 2026/187] | DR-13 | nagłówek modułu |

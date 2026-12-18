@@ -1,6 +1,6 @@
 ---
 name: prawo-polskie-v2
-version: "6.163"
+version: "6.164"
 type: domain-router
 status: production
 compatibility: "live_web_lookup, cross_skill_file_read"
@@ -11,7 +11,8 @@ dependencies:
     - prawo-polskie-moduly-v1  # 2026-12-16: druga część warstwy PL (moduły kluczy JUR:)
   # 2026-09-27e: jawna zależność (każdy skill systemu korzysta z `shared`); pole czytane przy imporcie z marketplace
 changelog: |
-  Wersja bieżąca: 6.163 (2026-12-17): Data Act w module umow: art. 13 (nieuczciwe postanowienia B2B), art. 4 ust. 6-8 (tajemnica przedsiebiorstwa), art. 23-31 i 29 (zmiana dostawcy), art. 50 (stosowanie); organ PL Prezes UKE wg ustawy uchwalonej 8.12.2026, przed publikacja w Dz.U. (EUR-Lex 32023R2854, ISAP 2026-12-17)
+  Wersja bieżąca: 6.164 (2026-12-18): automatyczna aktualizacja numerów t.j. z ELI 2026-12-18: Kodeks pracy 2018/917 → 2026/1245; o finansowym wsparciu rodzin i innych osób w nabywaniu własnego mieszkania 2021/403 → 2023/1296; o ograniczeniu prowadzenia działalności gospodarczej przez osoby pełniące funkcj 2025/499 → 2026/1705 (sam numer t.j.; treść przepisów nie porównywana)
+  6.163 (2026-12-17): Data Act w module umow: art. 13 (nieuczciwe postanowienia B2B), art. 4 ust. 6-8 (tajemnica przedsiebiorstwa), art. 23-31 i 29 (zmiana dostawcy), art. 50 (stosowanie); organ PL Prezes UKE wg ustawy uchwalonej 8.12.2026, przed publikacja w Dz.U. (EUR-Lex 32023R2854, ISAP 2026-12-17)
   6.162 (2026-12-16): PRAWO-HARDGATE KROK 4: data brzmienia dobierana do każdego przepisu (materialny: data zdarzenia; procesowy: dzień czynności)
   6.161 (2026-12-16): Migracja PL (E4) shared i audyt: normy do prawo-polskie-moduly-v1 (klucze JUR), korekty wg t.j. ELI 2026-12-16; linie archiwum w raportach audytu
   6.160 (2026-12-16): Migracja PL (E4): normy z narzędzi wykonawczych do prawo-polskie-moduly-v1 (klucze JUR), korekty merytoryczne wg t.j. ELI 2026-12-16
@@ -24,7 +25,6 @@ changelog: |
   6.153 (2026-12-16): automatyczna aktualizacja numerów t.j. z ELI 2026-12-16: Ministra Edukacji Narodowej w sprawie indywidualnego obowiązkowego rocznego przy 2023/2468 → 2026/1558; Ministra Edukacji Narodowej w sprawie oddziałów i szkół sportowych oraz oddziałó 2020/2138 → 2026/1534; Ministra Edukacji Narodowej w sprawie warunków i sposobu organizowania nauki rel 2020/983 → 2026/1648; Ministra Gospodarki Morskiej i Żeglugi Śródlądowej w sprawie wymiarów i okresów  2022/1556 → 2026/1645; Ministra Kultury, Dziedzictwa Narodowego i Sportu w sprawie szczegółowych kwalif 2023/2238 → 2026/1673; Ministra Rolnictwa i Rozwoju Wsi w sprawie szczegółowych warunków i trybu udziel 2020/2244 → 2026/1568; Ministra Sprawiedliwości w sprawie limitu przyjęć na kierunki studiów dla funkcj 2022/1208 → 2026/1624; Ministra Sprawiedliwości w sprawie sposobu wnoszenia pism procesowych za pośredn 2023/540 → 2026/1679; Ministra Środowiska w sprawie nadania statutu Regionalnej Dyrekcji Ochrony Środo 2023/2004 → 2026/1683; o funduszach inwestycyjnych i zarządzaniu alternatywnymi funduszami inwestycyjny 2026/60 → 2026/1665; o zawodach pielęgniarki i położnej 2026/15 → 2026/1628 (sam numer t.j.; treść przepisów nie porównywana)
   6.152 (2026-12-13): świadczenie wspierające: odwołanie od decyzji WZON do sądu pracy i ubezpieczeń społecznych (art. 6c ust. 8 u.r.z.s., art. 477^9 KPC), nie SKO/WSA; kwoty zaokrąglane w górę (art. 4 ust. 2 u.ś.w.: 40% = 792 zł) (ELI 2026-12-13)
   6.151 (2026-12-09): isap_diagnoza: oba hosty ELI (api.sejm.gov.pl, eli.gov.pl) - DNS, TLS, HTTP i rozpoznanie odmowy zapory F5; wniosek: blokada IP/odcisku klienta, awaria zrodla albo siec uzytkownika (#180 pkt 3)
-  6.150 (2026-12-09): eurlex_tekst: wyrok TSUE po urzedowych punktach i sentencja; saos_pobierz: wyrok z osobnym uzasadnieniem; isap_tekst spis: dzialy z zakresem artykulow i klucze jednostek (wzor Leksio)
 ---
 
 > **Universal runtime:** przed wykonaniem zastosuj kanoniczny `shared/UNIVERSAL-RUNTIME-ADAPTER.md` z osobnego skilla `shared`. Lokalna sekcja adaptera poniżej jedynie go doprecyzowuje.
