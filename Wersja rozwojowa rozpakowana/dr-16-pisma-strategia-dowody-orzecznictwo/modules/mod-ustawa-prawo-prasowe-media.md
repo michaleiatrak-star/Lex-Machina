@@ -1,5 +1,7 @@
 # mod-DB-prawo-prasowe-media-publiczne.md — Prawo prasowe, media, sprostowania i publikacje
 
+**Akt:** PrPras (Prawo prasowe) — t.j. Dz.U. 2018 poz. 1914; sprawdzone z t.j. w ELI 2026-12-18.
+
 **Stan prawny na dzień:** 2026-05-28 (stan metodyczny modułu; zmiany późniejsze sprawdź w ELI).
 
 **Hasła spraw:** sprostowanie prasowe, sprostowanie artykułu, nieprawdziwy artykuł, gazeta, portal internetowy, redakcja, dziennikarz, autoryzacja wywiadu, publikacja nieprawdy, odpowiedź na artykuł.

@@ -1,6 +1,6 @@
 # Moduł — Inspekcja Weterynaryjna
 
-**Akt:** UZChZ (ustawa o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi) — t.j. Dz.U. 2025 poz. 1675 (zm. po t.j.: 2026/92 od 2026-02-12 — zakres: tekst nowelizacji w ELI; 2026/791 od 2026-07-01 — art. 21d–21f (uchylone); 2026/26 [OD 2027-01-01: 2026/26] — art. 47; 2026/1591 od 2026-12-17 — bez zmiany tekstu UZChZ: zmienia art. 2 ust. 3 zd. 2 ustawy z 17.03.2021 o zmianie UZChZ (wykaz obowiązuje do 2029-06-30); 2026/1618 [OD 2026-12-19: 2026/1618] — art. 41).
+**Akt:** UZChZ (ustawa o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi) — t.j. Dz.U. 2025 poz. 1675 (zm. po t.j.: 2026/92 od 2026-02-12 — zakres: tekst nowelizacji w ELI; 2026/791 od 2026-07-01 — art. 21d–21f (uchylone); 2026/26 [OD 2027-01-01: 2026/26] — art. 47; 2026/1591 od 2026-12-17 — bez zmiany tekstu UZChZ: zmienia art. 2 ust. 3 zd. 2 ustawy z 17.03.2021 o zmianie UZChZ (wykaz obowiązuje do 2029-06-30); 2026/1618 od 2026-12-19 — art. 41).
 **Akt:** UPPZ (ustawa o produktach pochodzenia zwierzęcego) — t.j. Dz.U. 2026 poz. 981.
 **Akt:** UIW (ustawa o Inspekcji Weterynaryjnej) — t.j. Dz.U. 2024 poz. 12 (zm. po t.j.: 2025/1795 od 2026-03-18 — art. 1, 2, 3, 4, 4b (dodany), 5, 8a, 12, 13, 14, 14c (uchylony), 15c, 15d–15e (uchylone), 15i, 16, 17, 18, 21, 21b (dodany), 24a–24d (dodane), 25, 25a, 25e, 25f, 25h–25j (dodane, rozdz. 3a), 30, 31, 37b (dodany)).
 **Akt:** UZZw (ustawa o zdrowiu zwierząt) — akt pierwotny, bez t.j.: Dz.U. 2025 poz. 1795.

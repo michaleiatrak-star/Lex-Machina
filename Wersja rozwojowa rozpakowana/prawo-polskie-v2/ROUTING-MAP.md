@@ -1042,7 +1042,7 @@ audyt-systemu-v4/references/AUDIT-JOURNAL.md, AUDYT-2026-06-14f.*
 
 | Dziedzina | Zamknięcie stanu | Teksty jednolite | Nowelizacje po t.j. | Otwarte |
 |---|---|---:|---:|---:|
-| dr-01-ustroj-konstytucyjny-i-zrodla-prawa | 2026-12-16 | 22 | 17 | 0 |
+| dr-01-ustroj-konstytucyjny-i-zrodla-prawa | 2026-12-18 | 22 | 17 | 0 |
 | dr-02-prawo-cywilne-rodzinne-gospodarcze | 2026-12-18 | 67 | 67 | 0 |
 | dr-03-prawo-karne-wykroczenia-egzekucja | 2026-12-18 | 14 | 15 | 0 |
 | dr-04-prawo-pracy-zus-swiadczenia | 2026-12-18 | 27 | 27 | 0 |
@@ -1057,5 +1057,5 @@ audyt-systemu-v4/references/AUDIT-JOURNAL.md, AUDYT-2026-06-14f.*
 | dr-13-sluzby-bezpieczenstwo-informacje-niejawne | 2026-12-18 | 27 | 76 | 0 |
 | dr-14-prawo-ue-miedzynarodowe-prawa-czlowieka | 2026-12-16 | 10 | 12 | 0 |
 | dr-15-compliance-iso-governance-audyt | 2026-12-18 | 13 | 18 | 0 |
-| dr-16-pisma-strategia-dowody-orzecznictwo | 2026-12-16 | 1 | 6 | 0 |
+| dr-16-pisma-strategia-dowody-orzecznictwo | 2026-12-18 | 17 | 23 | 0 |
 <!-- migawka:koniec -->

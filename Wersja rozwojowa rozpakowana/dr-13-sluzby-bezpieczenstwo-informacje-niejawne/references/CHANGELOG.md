@@ -1,5 +1,6 @@
 # CHANGELOG — dr-13-sluzby-bezpieczenstwo-informacje-niejawne
 
+- 3.39 (2026-12-18): W-6 z wyprzedzeniem: rozporządzenie 2026/1622 (zwolnienia od zajęć służbowych funkcjonariuszy SG) od 2026-12-19 — katalog t.j.; migawka zamknięta
 - 3.38 (2026-12-18): W-6: KPK 2026/1600 w mocy od 2026-12-18 (8 modułów); 2026/1713 [OD 2026-12-31] UPOZP art. 26; migawka zamknięta
 - 3.37 (2026-12-16): W-5: zmiany przyszłe ujęte w t.j. w nagłówkach modułów (288 wpisów, odczyt W-4 37 par); znaczniki [OD] dla 2023/1904, 2026/507, 2026/176; rejestr zmian w czasie (W-4 11 nowelizacji); podstawy prawne pism prostych w warstwie PL (PODSTAWY-PISM-PROSTYCH.md, klucze pisma-proste-*-podstawy); uzupełnienia DR-02/03/04/08/09; KATALOG-TJ z segmentem przyszłych zmian (ELI 2026-12-16)
 - 3.36 (2026-12-16): KATALOG-TJ: t.j. i nowelizacje po t.j. odświeżone z ELI (stan 2026-12-16, reguła check_nowelizacje); dziedziny aktów spoza nagłówków z podstawy prawnej/tytułu zamiast pętli przez katalog aplikacji; korekta t.j. 2026/1512 (rozp. o KW teleinformatycznych)

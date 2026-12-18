@@ -1,6 +1,6 @@
 # mod-USP-ustroj-sadow-powszechnych
 
-**Akt:** PUSP (Prawo o ustroju sądów powszechnych) — t.j. Dz.U. 2024 poz. 334 (zm. po t.j., w mocy: 2024/1907 od 2025-01-01 — art. 49; 2025/526 od 2025-05-07 — art. 77; 2025/820 od 2025-07-25 — art. 16; 2025/1609 od 2025-12-09 — art. 2 § 1a pkt 3 uchylony; 2025/1172 i 2025/1178 od 2026-03-01 — art. 41, 53e; 2026/370 od 2026-04-03 — art. 147, 149, 155–155e (asystenci sędziów); przyszłe: 2026/26 [OD 2027-01-01: 2026/26] — art. 70, 94, 94b, 94d; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 94; 2026/1621 [OD 2026-12-19: 2026/1621] — art. 5 § 2a (dod.), § 3; art. 157 § 1, § 1a (uchyl. zd. 2), § 1b–1e (dod.; lista biegłych sądowych w systemie teleinformatycznym; przejściowe art. 2–3 tej ustawy); art. 175da § 9).
+**Akt:** PUSP (Prawo o ustroju sądów powszechnych) — t.j. Dz.U. 2024 poz. 334 (zm. po t.j., w mocy: 2024/1907 od 2025-01-01 — art. 49; 2025/526 od 2025-05-07 — art. 77; 2025/820 od 2025-07-25 — art. 16; 2025/1609 od 2025-12-09 — art. 2 § 1a pkt 3 uchylony; 2025/1172 i 2025/1178 od 2026-03-01 — art. 41, 53e; 2026/370 od 2026-04-03 — art. 147, 149, 155–155e (asystenci sędziów); 2026/1621 od 2026-12-19 — art. 5 § 2a (dod.), § 3; art. 157 § 1, § 1a (uchyl. zd. 2), § 1b–1e (dod.; lista biegłych sądowych w systemie teleinformatycznym; przejściowe art. 2–3 tej ustawy); art. 175da § 9; przyszłe: 2026/26 [OD 2027-01-01: 2026/26] — art. 70, 94, 94b, 94d; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 94).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (nowelizacje po t.j., W-2/W-4/W-6; pełny W-1: 2026-11-14).
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
@@ -33,7 +33,8 @@ Nie zastępuje KPC, KPK ani PPSA — właściwa procedura procesowa jest pobiera
 3. Przy statusie sędziego/asesora rozdziel: powołanie, miejsce służbowe, prawa i obowiązki, delegowanie, odpowiedzialność dyscyplinarną i administracyjny nadzór nad sądem.
 4. Nadzór administracyjny nie może być utożsamiany z ingerencją w treść orzekania.
 5. Przy asystentach sędziego stosuj aktualne brzmienie po Dz.U. 2026 poz. 370; ustawa wprowadziła m.in. kategorie młodszego asystenta, asystenta i starszego asystenta sędziego oraz zmiany powiązane.
-6. Dla organizacji konkretnego sądu kontroluj aktualne rozporządzenia o siedzibach, obszarach właściwości i zakresach rozpoznawanych spraw.
+6. Od 2026-12-19 (2026/1621, sprawdzone w ELI 2026-12-18): art. 5 § 2a — osoba z trwałymi lub okresowymi trudnościami w komunikowaniu się może występować przed sądem w wybranej formie komunikowania się (art. 3 pkt 2–4 ustawy o języku migowym) i bezpłatnie korzystać z tłumacza. Art. 157 § 1–1e — prezes sądu okręgowego prowadzi listę biegłych w sądowym systemie teleinformatycznym; zakres danych § 1b; publicznie (siedziba SO i wyszukiwarka) tylko imię i nazwisko, termin i specjalizacja, pozostałe dane za zgodą biegłego (§ 1d); przechowywanie 10 lat (§ 1e). Przejściowe art. 2–3 ustawy 2026/1621: przeniesienie listy, wyszukiwarka i wezwanie biegłych do uzupełnienia danych w 3 mies. (do 2027-03-19); do tego czasu udostępnianie na dotychczasowych zasadach.
+7. Dla organizacji konkretnego sądu kontroluj aktualne rozporządzenia o siedzibach, obszarach właściwości i zakresach rozpoznawanych spraw.
 
 ## Routing praktyczny
 

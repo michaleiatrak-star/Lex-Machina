@@ -1,6 +1,10 @@
 # mod-DO — Sądy — administracja sądowa, sekretariaty, Portal Informacyjny, doręczenia i dostęp do akt
 
-**Stan prawny na dzień:** nieustalony w module — ustal w ELI przed powołaniem.
+**Akt:** KPC — t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473 od 2026-07-08; 2026/830 od 2026-07-08; 2026/1003 od 2026-10-28; 2026/1046 od 2026-11-05; 2026/1296 od 2026-11-06; przyszłe: 2026/1608 [OD 2027-01-03: 2026/1608] — art. 477¹⁴); sprawdzone z t.j. w ELI 2026-12-18.
+**Akt:** PUSP — t.j. Dz.U. 2024 poz. 334 (zm. po t.j., w mocy: 2024/1907 od 2025-01-01; 2025/526 od 2025-05-07; 2025/820 od 2025-07-25; 2025/1609 od 2025-12-09; 2025/1172 i 2025/1178 od 2026-03-01; 2026/370 od 2026-04-03; 2026/1621 od 2026-12-19 — art. 5, 157, 175da; przyszłe: 2026/26 [OD 2027-01-01: 2026/26] — art. 70, 94, 94b, 94d; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 94); sprawdzone z t.j. w ELI 2026-12-18.
+**Akt:** UDE — t.j. Dz.U. 2026 poz. 3 (zm. po t.j.: 2026/507 od 2026-10-14 — art. 152; 2026/1600 od 2026-12-18 — art. 82); sprawdzone z t.j. w ELI 2026-12-18.
+
+**Stan prawny na dzień:** 2026-12-18 (t.j. i nowelizacje w nagłówku **Akt:**; zmiany późniejsze sprawdź w ELI).
 
 ## Status modułu
 

@@ -1,5 +1,8 @@
 # mod-CJ-archiwa-dokumentacja-dostep.md — Prawo archiwalne, dokumentacja i dostęp do akt administracyjnych
 
+**Akt:** UNZA (ustawa o narodowym zasobie archiwalnym i archiwach) — t.j. Dz.U. 2026 poz. 1519; sprawdzone z t.j. w ELI 2026-12-18.
+**Akt:** UDIP — t.j. Dz.U. 2022 poz. 902 (zm. po t.j.: 2025/1844 od 2026-07-01 — art. 10); sprawdzone z t.j. w ELI 2026-12-18.
+
 **Stan prawny na dzień:** 2026-05-28 (stan metodyczny modułu; zmiany późniejsze sprawdź w ELI).
 
 Status: moduł prawa polskiego klasy wzorcowej. Stan metodyczny: 2026-05-28. Źródła prawa muszą być każdorazowo weryfikowane w ELI (RZĄD 1) / Dzienniku Ustaw; LEX/Legalis dopuszczalne pomocniczo przy braku praktycznego dostępu do aktu albo dla komentarza.

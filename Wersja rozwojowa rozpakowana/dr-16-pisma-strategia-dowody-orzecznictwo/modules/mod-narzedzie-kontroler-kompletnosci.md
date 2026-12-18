@@ -1,6 +1,8 @@
 # mod-BI — Kontroler kompletności prawa polskiego
 
-**Stan prawny na dzień:** nieustalony w module — ustal w ELI przed powołaniem.
+**Akt:** brak — moduł metodyczny bez aktu własnego; akty i ich t.j. podaje moduł docelowy (sprawdzone 2026-12-18).
+
+**Stan prawny na dzień:** 2026-12-18 (t.j. i nowelizacje w nagłówku **Akt:**; zmiany późniejsze sprawdź w ELI).
 
 **Status:** moduł nadrzędny dla `prawo-polskie-v2`.
 

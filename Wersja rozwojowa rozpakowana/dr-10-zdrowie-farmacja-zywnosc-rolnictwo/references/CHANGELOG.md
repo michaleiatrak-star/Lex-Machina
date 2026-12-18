@@ -1,5 +1,6 @@
 # CHANGELOG — dr-10-zdrowie-farmacja-zywnosc-rolnictwo
 
+- 3.77 (2026-12-18): W-6 z wyprzedzeniem: 2026/1618 od 2026-12-19 — USOZ art. 48 ust. 1b, 97 ust. 3 pkt 3e, 3k–3l; UZChZ art. 41 ust. 6 (sprawdzone w ELI); nagłówki 17 modułów, katalog t.j.; migawka zamknięta
 - 3.76 (2026-12-18): Nowelizacja 2026/1713 (USOZ i in.): nagłówki 13 modułów [OD 2026-12-31 / 2027-09-17 / 2027-12-17], OECR art. 47j–47r w mod-rzadkie-choroby, UML art. 10; W-6: 2026/1591 w mocy od 2026-12-17; migawka zamknięta
 - 3.75 (2026-12-16): W-5: zmiany przyszłe ujęte w t.j. w nagłówkach modułów (288 wpisów, odczyt W-4 37 par); znaczniki [OD] dla 2023/1904, 2026/507, 2026/176; rejestr zmian w czasie (W-4 11 nowelizacji); podstawy prawne pism prostych w warstwie PL (PODSTAWY-PISM-PROSTYCH.md, klucze pisma-proste-*-podstawy); uzupełnienia DR-02/03/04/08/09; KATALOG-TJ z segmentem przyszłych zmian (ELI 2026-12-16)
 - 3.74 (2026-12-16): KATALOG-TJ: t.j. i nowelizacje po t.j. odświeżone z ELI (stan 2026-12-16, reguła check_nowelizacje); dziedziny aktów spoza nagłówków z podstawy prawnej/tytułu zamiast pętli przez katalog aplikacji; korekta t.j. 2026/1512 (rozp. o KW teleinformatycznych)

@@ -12,6 +12,7 @@ Zgłasza:
                      obowiązujące („w brzmieniu od RRRR-MM-DD”), dawne — jako „do RRRR-MM-DD”
   WESZLA_PO_PRZEGLADZIE  nowelizacja weszła w życie po dacie „sprawdzone …” modułu
   BRAK_NAGLOWKA_TJ   moduł bez rozpoznawalnego „t.j. Dz.U. RRRR poz. N” w nagłówku — nie da się go monitorować
+                     (pomijany: „**Akt:** brak — moduł metodyczny …”)
   BEZ_ZNACZNIKA      nowelizacja z datą przyszłą odnotowana w nagłówku bez „[OD RRRR-MM-DD: RRRR/poz]”
   BRAK_ZMIANY_PRZYSZLEJ_W_TJ  zmiana ogłoszona przed t.j. (w jego tekście jako brzmienie przyszłe) z datą
                      wejścia po dniu dzisiejszym, nieodnotowana w wierszu aktu nagłówka (W-5)
@@ -313,6 +314,8 @@ def main() -> int:
         # Także „Tekst jednolity: Dz.U. RRRR poz. N” (moduły sprzed formatu wskazań).
         for m in re.finditer(r"[Tt]ekst(?:u|em)? jednolit\w*\W{0,6}(?:Dz\.\s*U\.?\s*(?:z\s*)?)(\d{4})(?:\s*r\.)?\s*poz\.\s*(\d+)", head):
             acts.add((m.group(1), m.group(2)))
+        if not acts and re.search(r"^\*\*Akt:\*\*\s*brak\s+—\s+moduł metodyczny", head, re.M):
+            continue  # moduł metodyczny bez aktu własnego (np. kontroler kompletności)
         if not acts:
             found += 1
             report(f"BRAK_NAGLOWKA_TJ\t{path.relative_to(args.root) if args.root in path.parents else path}")
@@ -353,6 +356,8 @@ def main() -> int:
                 elif checked and prom > checked.group(1):
                     found += 1
                     report(f"PRZEGLAD_STARY\t{rel}\t{tag} ogłoszona {prom} > sprawdzono {checked.group(1)}")
+                elif re.search(rf"(?<![\d/]){re.escape(tag)} od {re.escape(date)}\b", expand_tags(scope)):
+                    pass  # W-6 wykonane (także z wyprzedzeniem): „RRRR/poz od DATA” — zmiana ujęta w treści
                 elif checked and checked.group(1) < date <= args.dzis:
                     found += 1
                     report(f"WESZLA_PO_PRZEGLADZIE\t{rel}\t{tag} od {date} > sprawdzono {checked.group(1)}")

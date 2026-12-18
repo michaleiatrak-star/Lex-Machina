@@ -1,5 +1,7 @@
 # mod-CX-konstytucyjne-prawa-wolnosci.md — Prawo konstytucyjne praktyczne, prawa i wolności
 
+**Akt:** Konstytucja RP — akt pierwotny, bez t.j.: Dz.U. 1997 poz. 483 (ELI DU/1997/483; zmiany: 2006 nr 200 poz. 1471, 2009 nr 114 poz. 946); sprawdzone z t.j. w ELI 2026-12-18.
+
 **Stan prawny na dzień:** 2026-05-28 (stan metodyczny modułu; zmiany późniejsze sprawdź w ELI).
 
 Status: moduł prawa polskiego klasy wzorcowej. Stan metodyczny: 2026-05-28. Źródła prawa muszą być każdorazowo weryfikowane w ELI (RZĄD 1) / Dzienniku Ustaw; LEX/Legalis dopuszczalne pomocniczo przy braku praktycznego dostępu do aktu albo dla komentarza.

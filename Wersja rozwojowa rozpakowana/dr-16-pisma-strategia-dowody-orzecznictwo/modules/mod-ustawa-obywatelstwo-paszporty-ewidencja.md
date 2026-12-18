@@ -1,6 +1,12 @@
 # mod-DX — Obywatelstwo, paszporty, USC, ewidencja ludności i dokumenty publiczne
 
-**Stan prawny na dzień:** nieustalony w module — ustal w ELI przed powołaniem.
+**Akt:** UOP (ustawa o obywatelstwie polskim) — t.j. Dz.U. 2025 poz. 1611; sprawdzone z t.j. w ELI 2026-12-18.
+**Akt:** UEL (ustawa o ewidencji ludności) — t.j. Dz.U. 2026 poz. 384 (przyszłe: 2026/1206 [OD 2027-01-11: 2026/1206] — art. 23m ust. 1 pkt 3, 49a ust. 1; 2026/1656 [OD 2027-01-12: 2026/1656] — art. 49a (nowe brzmienie; udostępnianie z rejestru PESEL danych dowodów osobistych bankom, SKOK, firmom inwestycyjnym, TFI, zakładom ubezpieczeń)); sprawdzone z t.j. w ELI 2026-12-18.
+**Akt:** UDO (ustawa o dowodach osobistych) — t.j. Dz.U. 2025 poz. 1753 (przyszłe: 2026/1206 [OD 2027-01-11: 2026/1206] — art. 68a ust. 1 pkt 3); sprawdzone z t.j. w ELI 2026-12-18.
+**Akt:** UDP (ustawa o dokumentach paszportowych) — t.j. Dz.U. 2026 poz. 196; sprawdzone z t.j. w ELI 2026-12-18.
+**Akt:** PrASC — t.j. Dz.U. 2026 poz. 393; sprawdzone z t.j. w ELI 2026-12-18.
+
+**Stan prawny na dzień:** 2026-12-18 (t.j. i nowelizacje w nagłówku **Akt:**; zmiany późniejsze sprawdź w ELI).
 
 **Hasła spraw:** wymeldowanie, zameldowanie, meldunek, wymeldować byłego partnera, paszport, dowód osobisty, PESEL, obywatelstwo polskie, akt urodzenia z zagranicy, transkrypcja.
 

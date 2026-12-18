@@ -1,6 +1,12 @@
 # Kalkulatory Procesowe — Prawo Polskie v2
 
-**Stan prawny na dzień:** nieustalony w module — ustal w ELI przed powołaniem.
+**Akt:** KC — t.j. Dz.U. 2026 poz. 795 (przyszłe: 2026/507 [OD 2028-11-01: 2026/507]); sprawdzone z t.j. w ELI 2026-12-18.
+**Akt:** KP — t.j. Dz.U. 2026 poz. 1245; sprawdzone z t.j. w ELI 2026-12-18.
+**Akt:** KPC — t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473 od 2026-07-08; 2026/830 od 2026-07-08; 2026/1003 od 2026-10-28; 2026/1046 od 2026-11-05; 2026/1296 od 2026-11-06; przyszłe: 2026/1608 [OD 2027-01-03: 2026/1608] — art. 477¹⁴); sprawdzone z t.j. w ELI 2026-12-18.
+**Akt:** UDWP (ustawa o dniach wolnych od pracy) — t.j. Dz.U. 2025 poz. 296; sprawdzone z t.j. w ELI 2026-12-18.
+**Akt:** UEP (ustawa o emeryturach pomostowych) — t.j. Dz.U. 2024 poz. 1696; sprawdzone z t.j. w ELI 2026-12-18.
+
+**Stan prawny na dzień:** 2026-12-18 (t.j. i nowelizacje w nagłówku **Akt:**; zmiany późniejsze sprawdź w ELI).
 
 Plik wczytywany **wyłącznie gdy sprawa wymaga obliczeń.**
 Zawiera: kalkulator terminów, zachowku, nadgodzin, emerytury.
@@ -120,8 +126,8 @@ SYSTEM STARY (urodzeni przed 01.01.1949 lub uprawnienia mieszane):
 EMERYTURA POMOSTOWA:
   → praca w szczególnych warunkach lub o szczególnym charakterze
   → minimum 15 lat pracy szczególnej
-  → Wykaz prac szczególnych: Ustawa o emeryturach pomostowych Dz.U. 2024 poz. 1696 t.j. ✅ VER: 2026-06-09
-    (pierwotnie Dz.U. 2008 nr 237 poz. 1656 — zastąpiony przez t.j. 2025.468)
+  → Wykaz prac szczególnych: Ustawa o emeryturach pomostowych Dz.U. 2024 poz. 1696 t.j. ✅ VER: 2026-12-18
+    (pierwotnie Dz.U. 2008 nr 237 poz. 1656; aktualny t.j. Dz.U. 2024 poz. 1696 — sprawdzone w ELI 2026-12-18)
 
 UWAGA: Dokładne wyliczenie wymaga danych z konta ZUS (PUE ZUS: pue.zus.pl)
 ```
