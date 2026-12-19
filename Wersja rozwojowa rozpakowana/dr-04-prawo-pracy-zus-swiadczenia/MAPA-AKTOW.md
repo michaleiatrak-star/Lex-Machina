@@ -66,6 +66,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | Ustawa o rodzicielskim świadczeniu uzupełniającym | Dz.U. 2025 poz. 1577 t.j. (zm. po t.j.: 2026/1542 [OD 2027-01-01]) ✅ [VER] ELI 2026-12-19 | `mod-ustawa-rodzicielskie-swiadczenie-uzupelniajace` | ✅ aktywny; kwalifikatory |
 | Ustawa o rencie socjalnej | Dz.U. 2026 poz. 377 t.j. ✅ [VER] ELI 2026-12-19 | `mod-ustawa-renta-socjalna` | ✅ aktywny; kwalifikatory |
 | Ustawa o Karcie Dużej Rodziny | Dz.U. 2024 poz. 1512 t.j. ✅ [VER] ELI 2026-12-19 | `mod-ustawa-karta-duzej-rodziny` | ✅ aktywny; kwalifikatory |
+| Ustawa o emeryturach i rentach z FUS — renta z tytułu niezdolności do pracy, lekarz orzecznik, komisja lekarska, sprzeciw, staż rentowy (art. 12-14, 57-62) | Dz.U. 2026 poz. 1533 t.j. ✅ [VER] ELI 2026-12-19 | `mod-ustawa-FUS-renta-niezdolnosc-do-pracy` | A; renta, niezdolność do pracy, komisja lekarska, sprzeciw |
 | Przepisy wprowadzające Kodeks pracy | Dz.U. 1974 poz. 142 (akt pierwotny; przepisy intertemporalne) ✅ [VER] ELI 2026-12-02 | `mod-przepisy-wprowadzajace-DR04` | B; intertemporalne |
 
 
@@ -116,6 +117,6 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | DU/2026/1245 | — | — | 27 |
 | DU/2026/1277 | — | — | 1 |
 | DU/2026/1474 | DU/2026/1556 (od 2026-12-10), DU/2026/1713 (od 2027-12-17), DU/2026/1605 (od 2028-01-01) | — | 14 |
-| DU/2026/1533 | DU/2026/1713 (od 2027-09-17) | — | 10 |
+| DU/2026/1533 | DU/2026/1713 (od 2027-09-17) | — | 11 |
 | DU/2026/1556 | — | — | 1 |
 <!-- migawka:koniec -->

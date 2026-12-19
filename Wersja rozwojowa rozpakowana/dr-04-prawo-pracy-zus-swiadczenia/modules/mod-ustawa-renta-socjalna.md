@@ -4,7 +4,7 @@
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory odczytane z t.j. w ELI 2026-12-19 (art. 4–7, 9, 10, 12).
 **Stan prawny na dzień:** 2026-12-19 (zmiany późniejsze sprawdź w ELI).
 
-Renta z tytułu niezdolności do pracy (FUS) → `mod-SUS-ZUS-ubezpieczenia-spoleczne.md`; świadczenie wspierające → `mod-ustawa-swiadczenie-wspierajace-WZON.md`; RSU → `mod-ustawa-rodzicielskie-swiadczenie-uzupelniajace.md`.
+Renta z tytułu niezdolności do pracy (FUS) → `mod-ustawa-FUS-renta-niezdolnosc-do-pracy.md`; świadczenie wspierające → `mod-ustawa-swiadczenie-wspierajace-WZON.md`; RSU → `mod-ustawa-rodzicielskie-swiadczenie-uzupelniajace.md`.
 
 ## Kwalifikatory
 

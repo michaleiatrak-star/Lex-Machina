@@ -1,6 +1,6 @@
 ---
 name: dr-04-prawo-pracy-zus-swiadczenia
-version: "3.86"
+version: "3.87"
 description: "Prawo pracy, ZUS i świadczenia: KP, zatrudnienie, rozwiązanie stosunku pracy, ubezpieczenia społeczne, emerytury, renty, KRUS, PFRON i pomoc społeczna."
 dependencies:
   requires:
@@ -104,7 +104,7 @@ Przy sprawach z tej dziedziny rozważ doładowanie (`view`) definicji:
   prawo-polskie-v2/krajowe/shared/mod-niewidomy-prawa-prawne.md, prawo-polskie-v2/krajowe/shared/mod-prawa-obywatelskie-srodki-karne.md)
 
 <!-- lex:wykonuje-aplikacja: REJESTR-MODULOW -->
-## Moduły (56 łącznie — ✓ 56 OK, ☐ 0 STUB; 1 przeniesiony do DR-05)
+## Moduły (57 łącznie — ✓ 57 OK, ☐ 0 STUB; 1 przeniesiony do DR-05)
 
   [✓] OK    mod-KP-current-state-COV
   [✓] OK    mod-SUS-current-state-COV
@@ -357,6 +357,8 @@ AUDIT-JOURNAL.md`.
               (renta socjalna Dz.U. 2026 poz. 377: niezdolność do pracy z przyczyn przed 18/25 r.ż., zbieg, zawieszenie, odwołanie)
   [✓] NOWY  mod-ustawa-karta-duzej-rodziny
               (Karta Dużej Rodziny Dz.U. 2024 poz. 1512: 3+ dzieci, rodzice dożywotnio, wniosek, odmowa decyzją)
+  [✓] NOWY  mod-ustawa-FUS-renta-niezdolnosc-do-pracy
+              (renta z tytułu niezdolności do pracy FUS Dz.U. 2026 poz. 1533: art. 12-14, 57-62, sprzeciw 14 dni, staż, 18 miesięcy, odwołanie)
   [✓] NOWY  mod-przepisy-wprowadzajace-DR04
               (przepisy wprowadzające (DR-04): przepisy intertemporalne i przejściowe ustaw wprowadzających, z pominięciem przepisów zmieniających)
 ```

@@ -479,6 +479,7 @@ ORKA-REG-01–07 + ORKA-META-01–02: metareguły wykładni — stosuj przy KAŻ
 | Ustawa o rodzicielskim świadczeniu uzupełniającym | Dz.U. 2025 poz. 1577 t.j. (zm. po t.j.: 2026/1542 [OD 2027-01-01]) | dr-04-prawo-pracy-zus-swiadczenia/modules/mod-ustawa-rodzicielskie-swiadczenie-uzupelniajace.md | ✅ OK |
 | Ustawa o rencie socjalnej | Dz.U. 2026 poz. 377 t.j. | dr-04-prawo-pracy-zus-swiadczenia/modules/mod-ustawa-renta-socjalna.md | ✅ OK |
 | Ustawa o Karcie Dużej Rodziny | Dz.U. 2024 poz. 1512 t.j. | dr-04-prawo-pracy-zus-swiadczenia/modules/mod-ustawa-karta-duzej-rodziny.md | ✅ OK |
+| Renta z tytułu niezdolności do pracy (FUS art. 12-14, 57-62) | Dz.U. 2026 poz. 1533 t.j. | dr-04-prawo-pracy-zus-swiadczenia/modules/mod-ustawa-FUS-renta-niezdolnosc-do-pracy.md | ✅ OK |
 | Przepisy wprowadzające Kodeks pracy | Dz.U. 1974 poz. 142 (akt pierwotny; przepisy intertemporalne) ✅ [VER] ELI 2026-12-02 | dr-04-prawo-pracy-zus-swiadczenia/modules/mod-przepisy-wprowadzajace-DR04.md | ✅ OK |
 
 ---
