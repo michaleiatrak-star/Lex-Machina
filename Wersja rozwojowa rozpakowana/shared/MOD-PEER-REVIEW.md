@@ -1,36 +1,44 @@
 # MOD-PEER-REVIEW — weryfikacja krzyżowa pisma przed złożeniem
 
-> Wersja: 1.2.0 (2026-11-19, F-240: §6 PEER-APPLY) | Typ: moduł jakości | shared/
+> Wersja: 2.0.0 (2026-12-19, F-245: dwie izolowane role — sędzia referent właściwy dla sprawy i red team strony;
+> reguły R-1…R-7) | Typ: moduł jakości | shared/
 > Wywoływany z: pisma-procesowe-v3 (W3, krok W3.7 — po HYBRID-VALIDATION)
 > Opcjonalny: TAK — aktywuj gdy pismo ma status GOTOWE DO ZŁOŻENIA i dotyczy
 >             sprawy o wartości powyżej progu istotności lub wysokiego ryzyka
-> Podstawa ekspercka: Suntum ALI-ABA 2007 ("No pleading of substance leaves
-> the office without first being freely circulated to at least one other attorney.")
-> Scalia/Garner: "Spend time getting your arguments — review each fact and how
-> it correlates to a legal claim or defense."
+> Podstawa ekspercka: Suntum ALI-ABA 2007 ("No pleading of substance leaves the office without first being
+> freely circulated to at least one other attorney."); A. Scalia, B.A. Garner, Making Your Case: The Art of
+> Persuading Judges (2008) — jak sędzia czyta pismo; G. Klein, Performing a Project Premortem, Harvard Business
+> Review, wrzesień 2007 — pre-mortem; art. 233 § 1 k.p.c. — ocena całego zebranego materiału.
 
 ---
 
 ## 1. Cel
 
-Moduł symuluje "drugiego adwokata" — niezależny przegląd pisma z perspektywy:
-- adwokata diabła (co zaatakuje przeciwnik?),
-- sędziego (co wzbudzi wątpliwości sądu?),
-- klienta (czy pismo realizuje jego interes, nie tylko formalne żądania?).
+Dwa niezależne przeglądy gotowego pisma, każdy w osobnym kontekście:
+- **sędzia referent** (§3.1) — organ, który rozstrzyga na podstawie pisma, dobrany do tej sprawy;
+- **red team strony** (§3.2) — zespół strony, który zakłada przegraną i szuka jej przyczyn.
 
 Niezależność to izolacja techniczna, nie polecenie „bądź bezstronny” (LEGAL GAUNTLET v3, II.4): nowy kontekst,
-brak historii autora, na wejściu tylko pismo (bez CZĘŚCI ROBOCZEJ), akta i sprawdzone przepisy. Trzy tryby:
+brak historii autora, na wejściu tylko pismo (bez CZĘŚCI ROBOCZEJ), wcześniejsze pisma strony, akta i lista
+powołań zweryfikowanych. Trzy tryby:
 
 | Środowisko | Jak | Izolacja |
 |---|---|---|
-| Claude Code | subagent `shared:recenzent-niezalezny` (`shared/agents/recenzent-niezalezny.md`), tylko plik pisma i akta (zgł. #110) | BLIND |
-| Aplikacja Lex Machina (modele w chmurze, sprawa z aktami) | narzędzie `independent_review`: osobne wywołanie modelu bez historii; akta czyta aplikacja (każdy dokument, także materiał przeciwnika); test znacznika autora | BLIND albo NON_BLIND (wynik narzędzia) |
-| Pozostałe (claude.ai, API, Codex, model lokalny) | `analiza-sadowa-v6` w trybie weryfikacji krzyżowej w tym samym kontekście co autor | NON_BLIND |
+| Claude Code | subagenci `shared:sedzia-referent` i `shared:red-team-strony` (`shared/agents/`), uruchamiani równolegle | BLIND |
+| Aplikacja Lex Machina (modele w chmurze, sprawa z aktami) | narzędzie `independent_review`: dwa osobne wywołania modelu (sędzia, red team) bez historii; akta czyta aplikacja (każdy dokument, także materiał przeciwnika); test znacznika autora | BLIND albo NON_BLIND (wynik narzędzia) |
+| Pozostałe (claude.ai, API, Codex, model lokalny) | obie role kolejno w tym samym kontekście co autor | NON_BLIND |
 
-**NON_BLIND** = wewnętrzny red team, nie niezależna ocena. Napisz to w raporcie wprost; nie przedstawiaj wyniku jako
-opinii niezależnego recenzenta. Do recenzenta nie przekazuj: własnych ocen, listy mocnych tez, wyników wcześniejszego
-przeglądu ani oczekiwanego werdyktu. Druga runda = nowe wywołanie (nowy subagent / nowe `independent_review`),
+**NON_BLIND** = wewnętrzny przegląd, nie niezależna ocena. Napisz to w raporcie wprost. Do żadnej roli nie
+przekazuj: własnych ocen, listy mocnych tez, wyników wcześniejszego przeglądu ani oczekiwanego werdyktu.
+Red team dostaje dodatkowo wiążące decyzje użytkownika i limit stron (to decyzje, nie rozumowanie autora);
+sędzia ich nie dostaje. Druga runda = nowe wywołanie (nowy subagent / nowe `independent_review`),
 nigdy pytanie w starej sesji; najwyżej 2 rundy i tylko po materialnej zmianie pisma.
+
+Wejście obu ról:
+1. pismo do przeglądu;
+2. WSZYSTKIE wcześniejsze pisma tej samej strony w sprawie (R-1);
+3. akta, także pisma i dowody przeciwnika, ze skanami;
+4. lista powołań zweryfikowanych w W3.1/W3.2 (przepis, orzeczenie, karta akt sprawdzona na skanie) (R-4).
 
 ---
 
@@ -43,7 +51,7 @@ AKTYWUJ MOD-PEER-REVIEW gdy WSZYSTKIE są prawdą:
     - wartość przedmiotu sporu > 50 000 zł, LUB
     - pismo zawiera ≥3 żądania, LUB
     - pismo jest apelacją / zażaleniem do SN/SA, LUB
-    - użytkownik wpisał "peer review" / "sprawdź jeszcze raz" / "adwokat diabła"
+    - użytkownik wpisał "peer review" / "sprawdź jeszcze raz" / "adwokat diabła" / "sędzia" / "red team"
 
 NIE AKTYWUJ gdy:
   - pisma-proste-v2 (pisma jednotemowe — peer review nadmiarowy)
@@ -52,72 +60,62 @@ NIE AKTYWUJ gdy:
 
 ---
 
-## 3. Protokół peer review — 4 role
+## 3. Role
 
-### ROLA 1 — Adwokat diabła (perspektywa przeciwnika)
+### 3.1 Sędzia referent właściwy dla sprawy (`shared:sedzia-referent`)
 
-```
-Przeczytaj pismo jak pełnomocnik strony pozwanej / wnioskodawcy.
-Odpowiedz na pytania:
+SR-1 PROFIL — z oznaczenia pisma i akt: organ, rodzaj, instancja, wydział, tryb, stadium, skład, czy strona ma
+profesjonalnego pełnomocnika. Rola stosuje reguły TEGO organu:
 
-PR-A1: Które twierdzenie faktyczne najłatwiej podważyć i dlaczego?
-PR-A2: Które żądanie jest najsłabiej uargumentowane?
-PR-A3: Czy pismo zawiera przyznanie niekorzystne (choćby ukryte)?
-        → "Choć pracownik spóźniał się, to..." = przyznanie spóźnień
-PR-A4: Czy jest zdanie, które — wyrwane z kontekstu — szkodzi klientowi?
-PR-A5: Czy jest argument, który można obrócić przeciwko stronie składającej?
-PR-A6: Czy pismo powtarza wersję przeciwnika (pełne cytaty zarzutów wobec klienta), zamiast uciąć
-        cytat przed zarzutem? (MOD-ATAK-NA-SWIADKA SW-CYT, F-241)
+| Organ | Czym rozstrzyga pismo | Na co patrzy najpierw |
+|---|---|---|
+| Sąd powszechny, I instancja (cywilny, gospodarczy, rodzinny) | k.p.c. | forma pisma (205³), istotność dowodów (227, 235²), ciężar dowodu, fakty przyznane (229, 230) |
+| Sąd pracy i ubezpieczeń społecznych | k.p.c., przepisy o sprawach z zakresu prawa pracy | jak wyżej oraz pouczenia i ustne zgłoszenia pracownika bez pełnomocnika |
+| Sąd odwoławczy (SO, SA) | k.p.c. / k.p.k. — postępowanie odwoławcze | granice zaskarżenia, zarzuty, nowe fakty i dowody (prekluzja) |
+| SN (skarga kasacyjna, nadzwyczajna) | k.p.c. / k.p.k., ustawa o SN | przedsąd, podstawy kasacyjne, wymogi formalne |
+| Sąd karny / wykroczeniowy | k.p.k. / k.p.w. | dopuszczalność, inicjatywa dowodowa, granice oskarżenia |
+| WSA / NSA | p.p.s.a. | kontrola legalności, wyczerpanie środków, termin skargi |
+| Organ administracji | k.p.a. / Ordynacja podatkowa | właściwość, strona, termin, uzasadnienie faktyczne i prawne |
+| KIO | p.z.p. | termin, interes, zarzuty w odwołaniu |
+| Sąd lub rzecznik dyscyplinarny | ustawa ustrojowa zawodu, regulamin | przedmiot przewinienia, przedawnienie |
+| Organ zagraniczny | procedura tej jurysdykcji (UP-5) | dopuszczalność według tamtego prawa |
 
-Format: lista ATAK-[nr]: [cytat lub opis] → [jak zaatakować]
-```
+SR-2 Dopuszczalność przed meritum (MOD-DOPUSZCZALNOSC-GATE D1–D8). Wada wykluczająca żądanie = KRYTYCZNA.
+SR-3 Rozstrzygnięcie KAŻDEGO wniosku (petitum i dowody): uwzględniam / częściowo / pomijam / oddalam / zwrot,
+     z podstawą. Wnioski ewentualne oceniaj także pod kątem, czy chronią przed zwrotem całego pisma.
+SR-4 Oceny 1–10 obu stron: siła merytoryczna, warsztat, zgodność z aktami, wiarygodność autora.
+SR-5 Co przekonuje i co pomija jako dygresję — u każdej strony, z cytatem.
+SR-6 Pytania na rozprawę: po 5 do każdej strony.
+SR-7 Notatka referenta: najbardziej narażone żądania i podmioty, kluczowe ustalenia, rola biegłego, kwota;
+     odbiór autorów (amator / profesjonalista / strona zaangażowana w konflikt) ze zdaniami.
+Pytania kontrolne z dawnej roli sądu pozostają: czy po dwóch akapitach wiadomo, o co chodzi; czy żądanie da się
+wpisać do sentencji; czy każde twierdzenie ma dowód; czy język jest procesowy; czy pismo jest dłuższe niż
+trzeba (MOD-KONCENTRACJA); czy forma pozwala je przyjąć (MOD-PISMO-W-TOKU PT-1/PT-2).
 
-### ROLA 2 — Sędzia (perspektywa sądu)
+### 3.2 Red team strony (`shared:red-team-strony`)
 
-```
-Przeczytaj pismo jak sędzia z 15-minutowym budżetem na sprawę.
+RT-1 Pre-mortem (Klein): strona przegrała — 5–7 przyczyn od najgroźniejszej, także z urzędu.
+RT-2 Steelman przeciwnika z akt dla każdej przyczyny; czy pisma strony to rozbrajają (TAK / CZĘŚCIOWO / NIE).
+RT-3 Nieużyte atuty z akt (z adnotacją R-2 i miejscem w aktach).
+RT-4 Najwyżej 6 poprawek według wpływu: brzmienie, miejsce, uzasadnienie, adnotacja R-2, budżet stron (R-5).
+RT-5 Czego nie ruszać — mocne fragmenty z funkcją.
+RT-6 Interes strony i spójność: żądania z W1, czego strona nie chce ujawniać, zgodność z jej wcześniejszymi
+     pismami i zeznaniami, oś pisma w trzech zdaniach, przyznania niekorzystne (także ukryte), zdania, które
+     wyrwane z kontekstu szkodzą, cytaty zarzutów przeciwnika zamiast ich ucięcia (MOD-ATAK-NA-SWIADKA SW-CYT).
 
-PR-B1: Czy po przeczytaniu pierwszych 2 akapitów wiem o co chodzi?
-        NIE → brak executive summary / intro — wróć do MOD-INTRO
-PR-B2: Czy żądania są precyzyjne i wykonalne (mogę je wpisać do sentencji)?
-PR-B3: Czy każde twierdzenie ma dowód wprost wskazany w piśmie?
-PR-B4: Czy pismo jest dłuższe niż potrzeba? Gdzie można skrócić?
-        → użyj MOD-KONCENTRACJA do weryfikacji limitu stron
-PR-B5: Czy język jest procesowy, czy publicystyczny?
-PR-B6: Czy forma pisma pozwala je przyjąć (pismo przygotowawcze bez zarządzenia = zwrot) i czy
-        każdy akapit służy tezie dowodowej sądu? (MOD-PISMO-W-TOKU PT-1/PT-2, F-241)
+### 3.3 Reguły wspólne R-1…R-7 (F-245)
 
-Format: lista UWAGA-SĄDU-[nr]: [kwestia] → [rekomendacja]
-```
+Każda reguła odpowiada błędowi zmierzonemu w teście na rzeczywistej sprawie z zakresu prawa pracy (dwie rundy recenzji):
 
-### ROLA 3 — Klient (perspektywa interesu)
-
-```
-Przeczytaj pismo jak klient, który nie zna prawa, ale zna swoją sprawę.
-
-PR-C1: Czy pismo opisuje to, co faktycznie się wydarzyło — a nie konstrukcję prawną
-        oderwana od rzeczywistości?
-PR-C2: Czy wszystkie żądania klienta zostały uwzględnione (lista z W1)?
-PR-C3: Czy pismo nie ujawnia informacji, których klient nie chciał ujawniać
-        (np. słabości finansowej, problemów wewnętrznych, innych sporów)?
-PR-C4: Czy pismo jest spójne z wcześniejszą korespondencją i zeznaniami klienta?
-
-Format: lista INTERES-KLIENTA-[nr]: [kwestia] → [rekomendacja]
-```
-
-### ROLA 4 — Audyt wewnętrznej spójności (automatyczny)
-
-```
-PR-D1: Czy teza z W1.2 jest widoczna w piśmie (wprowadzenie + konkluzja)?
-PR-D2: Czy kolejność argumentów = kolejność od najsilniejszego (QUALITY-CHECK §2)?
-PR-D3: Czy argument przeciwnika jest uprzedzony i obalony?
-PR-D4: Czy pismo "da się streścić w trzech zdaniach" (QUALITY-CHECK §2)?
-        → zrób próbę: [zdanie 1 — kto i co]; [zdanie 2 — dlaczego ma rację];
-          [zdanie 3 — czego żąda]
-        NIE → pismo nie ma wyraźnej osi — wymaga przepisania W2
-
-Format: lista SPÓJNOŚĆ-[nr]: [wynik TAK/NIE] + uwaga
-```
+| Reguła | Treść | Błąd, który zamyka |
+|---|---|---|
+| R-1 | Czytaj ŁĄCZNIE pismo i wszystkie wcześniejsze pisma strony; argument z wcześniejszego pisma jest w sprawie. | Recenzenci proponowali dopisać argumenty obecne we wcześniejszym piśmie strony. |
+| R-2 | Każda propozycja dodania: wynik wyszukiwania w pismach strony („brak w …” albo „jest w … pkt X — odpada”). Propozycja bez adnotacji jest nieważna. | Jak wyżej. |
+| R-3 | Brak w OCR ≠ brak w aktach. Przed „brak w aktach” wyrenderuj stronę skanu i obejrzyj ją; podaj, czy sprawdzono OCR, czy skan. | Cytat z karty akt uznany za nieistniejący, bo OCR go zgubił. |
+| R-4 | Powołań z listy zweryfikowanych nie oznaczaj jako niesprawdzonych; możesz kwestionować ich zastosowanie. Hipotezy o prawie bez źródła = [NIEWERYFIKOWANE], bez wniosków. | Sprawdzone przepisy oznaczane jako niesprawdzone; niesprawdzona hipoteza o zmianie numeracji zbioru zasad etyki podana jak fakt. |
+| R-5 | Propozycja skrócenia lub usunięcia musi wskazać funkcję fragmentu i stratę. Dosłowny cytat przeciwnika użyty do wykazania różnicy miar lub sprzeczności to dowód, nie emocje. | Zalecenie usunięcia zestawienia z pismem przeciwnika jako „emocjonalnego”; skrót, który usunął z niego kluczowy cytat. |
+| R-6 | Sędzia ocenia według reguł organu z SR-1, nie ogólnego „sądu”. | Ogólna rola sądu nie widziała przepisów szczególnych dla sprawy pracy. |
+| R-7 | Decyzje użytkownika przekazane red teamowi są wiążące; wskazuje się tylko, jak je zabezpieczyć. | Recenzenci wracali do decyzji, które użytkownik już podjął. |
 
 ---
 
@@ -126,34 +124,33 @@ Format: lista SPÓJNOŚĆ-[nr]: [wynik TAK/NIE] + uwaga
 ```
 RAPORT MOD-PEER-REVIEW
 ═══════════════════════════════════════════════════════════
-Pismo:      [typ] | Sprawa: [sygn./opis] | Data: [data]
+Pismo:      [typ] | Sprawa: [sygn./opis] | Data: [data] | Wersja: [nr]
 Weryfikacja: pisma-procesowe-v3 W3.7
-Izolacja:   [BLIND — tryb: subagent / independent_review | NON_BLIND — powód]
+Izolacja:   [BLIND — tryb: subagenci / independent_review | NON_BLIND — powód]
 ═══════════════════════════════════════════════════════════
 
-ROLA 1 — Adwokat diabła:
-  [lista ATAK-n lub "brak krytycznych luk"]
+SĘDZIA REFERENT — profil: [organ, wydział, instancja, tryb]
+  Rozstrzygnięcia wniosków: | wniosek | rozstrzygnięcie | podstawa | uzasadnienie |
+  Oceny 1–10 (strona / przeciwnik): merytorycznie, warsztat, zgodność z aktami, wiarygodność
+  Przekonuje / pomija: [z cytatami]
+  Pytania na rozprawę: [5 + 5]
+  Notatka referenta: [narażone żądania, ustalenia, biegły, kwota; odbiór autorów]
+  Werdykt sędziego: PEER-OK / PEER-UWAGI / PEER-STOP
 
-ROLA 2 — Sędzia:
-  PR-B1 (intro): [✅ JASNE / ⚠️ NIEJASNE — wymaga MOD-INTRO]
-  PR-B4 (długość): [✅ OK / ⚠️ ZA DŁUGIE — sprawdź MOD-KONCENTRACJA]
-  [lista UWAGA-SĄDU-n]
-
-ROLA 3 — Klient:
-  [lista INTERES-KLIENTA-n lub "brak zastrzeżeń"]
-
-ROLA 4 — Spójność:
-  Teza widoczna: [TAK/NIE]
-  3-zdaniowe streszczenie: [próba lub "nie udało się — wymaga przepisania osi"]
-  Argument przeciwnika uprzedzony: [TAK / NIE / CZĘŚCIOWO]
-  [lista SPÓJNOŚĆ-n]
+RED TEAM STRONY
+  Pre-mortem: | przyczyna | steelman przeciwnika | rozbraja (TAK/CZĘŚCIOWO/NIE) | poprawka |
+  Nieużyte atuty: [z adnotacją R-2]
+  Poprawki (≤ 6): | brzmienie | miejsce | adnotacja R-2 | co skrócić |
+  Nie ruszać: [fragment — funkcja]
+  Interes strony i spójność: [oś w 3 zdaniach; przyznania; ujawnienia]
+  Werdykt red teamu: PEER-OK / PEER-UWAGI / PEER-STOP
 
 ═══════════════════════════════════════════════════════════
-WYNIK PEER REVIEW:
+WYNIK PEER REVIEW (gorszy z dwóch werdyktów):
   ✅ PEER-OK    — pismo gotowe bez zastrzeżeń
   ⚠️ PEER-UWAGI — pismo gotowe, uwagi do rozważenia przed złożeniem
-  🔴 PEER-STOP  — pismo wymaga korekty przed złożeniem (ATAK-n krytyczny
-                  lub PR-B1=NIEJASNE lub PR-D4=NIE)
+  🔴 PEER-STOP  — pismo wymaga korekty przed złożeniem (wada KRYTYCZNA, zwrot
+                  lub odrzucenie u sędziego, przyczyna przegranej oceniona NIE)
 ═══════════════════════════════════════════════════════════
 ```
 
@@ -168,7 +165,7 @@ W3.6 Pismo finalne
   ↓
 W3.7 MOD-PEER-REVIEW (gdy warunek aktywacji spełniony)
   view shared/MOD-PEER-REVIEW.md
-  → Wykonaj 4 role
+  → Uruchom obie role (§3.1, §3.2) z wejściem z §1
   → Wyświetl RAPORT MOD-PEER-REVIEW
   → Wynik PEER-OK lub PEER-UWAGI → generuj .docx
   → Wynik PEER-STOP → powróć do W2 z listą korekt
@@ -178,19 +175,19 @@ W3.7 MOD-PEER-REVIEW (gdy warunek aktywacji spełniony)
     Korekta czysto redakcyjna (literówka) — bez nowej rundy.
   → Każda wersja oddawana po wersji zrecenzowanej (także poprawka na prośbę użytkownika,
     skrót, przywrócenie treści): recenzja ZMIAN (F-243, MOD-REJESTR-TWIERDZEN RT-7).
-    Recenzent dostaje: nową wersję, ostatnią oddaną wersję, wynik `rejestr_twierdzen.py regresja`
-    i listę swoich wcześniejszych zarzutów; ocenia zmienione fragmenty i każdy wcześniejszy zarzut
+    Role dostają: nową wersję, ostatnią oddaną wersję, wynik `rejestr_twierdzen.py regresja`
+    i listę swoich wcześniejszych zarzutów; oceniają zmienione fragmenty i każdy wcześniejszy zarzut
     (usunięty / pozostał / nowy). Werdykt wpisz do ST-FINAL z numerem wersji.
   ↓
-W3.7a PEER-APPLY (F-240) — przed wprowadzeniem uwag recenzenta
+W3.7a PEER-APPLY (F-240, F-245) — przed wprowadzeniem uwag
   ↓
 W3.8 (po PEER-OK / PEER-UWAGI) → .docx → present_files
 ```
 
-## 6. PEER-APPLY — wprowadzanie uwag recenzenta (F-240)
+## 6. PEER-APPLY — wprowadzanie uwag (F-240, F-245)
 
 ```
-Uwaga recenzenta to hipoteza, nie polecenie. Przed usunięciem lub osłabieniem twierdzenia:
+Uwaga sędziego lub red teamu to hipoteza, nie polecenie. Przed usunięciem lub osłabieniem twierdzenia:
 PA-1 Przeczytaj źródło twierdzenia w CAŁOŚCI we WSZYSTKICH protokołach / dokumentach
      (recenzent mógł widzieć tylko cytowany fragment). Kotwica w innym protokole
      (SW-P6) = uwaga odrzucona albo twierdzenie przeformułowane, nie usunięte.
@@ -201,6 +198,12 @@ PA-3 Twierdzenie, które użytkownik wskazał lub o które prosił, oraz wypowie
 PA-4 Raport dla użytkownika: tabela | uwaga | decyzja (WPROWADZONA / ODRZUCONA / ZMIENIONA) |
      co usunięto z pisma | powód. Ciche usunięcie treści = błąd.
 PA-5 Po zmianach: SW-INW z --pismo ponownie (MOD-ATAK-NA-SWIADKA FAZA 1A).
-Luka źródłowa F-240: uwaga „sprzeczność słaba” przyjęta bez odczytu drugiego protokołu,
-w którym świadek ocenił współpracę z okresu, którego później „nie pamiętał”.
+PA-6 Uwaga, której treść jest już we wcześniejszym piśmie strony (R-1/R-2) = ODRZUCONA
+     albo zastąpiona odesłaniem do tamtego pisma — nie powtarzaj argumentu.
+PA-7 Skrót (także na prośbę o mniejszą liczbę stron): przed usunięciem cytatu przeciwnika lub
+     zdania z cytatem sprawdź jego funkcję (R-5). Cytat dowodowy zostaje; skracaj opisy, powtórzenia
+     i odesłania. Każdy usunięty cytat wymień użytkownikowi z nazwy przed oddaniem wersji.
+Luka źródłowa F-240: uwaga „sprzeczność słaba” przyjęta bez odczytu drugiego protokołu.
+Luka źródłowa F-245: skrót do limitu stron usunął kluczowy cytat przeciwnika z zestawienia
+podwójnej miary; użytkownik musiał to wychwycić sam.
 ```

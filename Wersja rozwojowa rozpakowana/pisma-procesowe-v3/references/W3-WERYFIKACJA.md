@@ -294,24 +294,26 @@ Aktywuj gdy CHOĆBY JEDNO jest prawdą:
   □ użytkownik użył zwrotu "peer review" / "adwokat diabła" / "sprawdź jeszcze raz"
 
 Jeśli aktywny:
-W Claude Code (subagent shared:recenzent-niezalezny): przekaż WYŁĄCZNIE ścieżkę pliku pisma
-  i ścieżki akt — bez rozumowania autora, bez list W2/W3, bez raportu W3 (zgł. #110).
-  Wynik subagenta (tabela ATAK/UWAGA-SĄDU/INTERES-KLIENTA/SPÓJNOŚĆ + PEER-OK/UWAGI/STOP)
-  zastępuje 4 role poniżej. Izolacja: BLIND.
-⛔ Uwagi recenzenta wprowadzaj wg MOD-PEER-REVIEW §6 PEER-APPLY (PA-1…PA-5, F-240):
+W Claude Code: dwa subagenty RÓWNOLEGLE — shared:sedzia-referent (sędzia właściwy dla tej
+  sprawy, profil SR-1) i shared:red-team-strony (pre-mortem). Każdy dostaje WYŁĄCZNIE: ścieżkę
+  pisma, ścieżki WSZYSTKICH wcześniejszych pism tej strony, ścieżki akt (ze skanami) i listę powołań
+  zweryfikowanych w W3.1/W3.2 — bez rozumowania autora, bez list W2/W3, bez raportu W3 (zgł. #110).
+  Red team dostaje dodatkowo wiążące decyzje użytkownika i limit stron. Izolacja: BLIND.
+  Reguły R-1…R-7 (F-245) są w MOD-PEER-REVIEW §3.3.
+⛔ Uwagi wprowadzaj wg MOD-PEER-REVIEW §6 PEER-APPLY (PA-1…PA-7, F-240, F-245):
   przed usunięciem twierdzenia — odczyt źródła we wszystkich protokołach, kierunek wobec
   dosłownej tezy, zgoda użytkownika dla treści przez niego wskazanej, tabela decyzji dla
   użytkownika, inwentarz SW-INW z --pismo po zmianach.
 W aplikacji Lex Machina (narzędzie independent_review dostępne): wywołaj je z samym tekstem
-  pisma (bez CZĘŚCI ROBOCZEJ, bez ocen i listy mocnych tez); akta dobiera aplikacja.
-  Wynik zastępuje 4 role poniżej; zapisz izolację z wyniku (BLIND / NON_BLIND).
-Gdzie indziej albo bez subagenta i narzędzia: 4 role jak niżej, izolacja NON_BLIND —
-  w raporcie „przegląd własny (red team), nie niezależna ocena” (MOD-PEER-REVIEW §1).
+  pisma (bez CZĘŚCI ROBOCZEJ, bez ocen i listy mocnych tez); akta dobiera aplikacja; opcjonalnie
+  lista zweryfikowanych powołań i decyzje użytkownika (tylko dla red teamu). Narzędzie wywołuje
+  sędziego i red team osobno; zapisz izolację z wyniku (BLIND / NON_BLIND).
+Gdzie indziej albo bez subagentów i narzędzia: obie role kolejno, izolacja NON_BLIND —
+  w raporcie „przegląd własny, nie niezależna ocena” (MOD-PEER-REVIEW §1).
 view shared/MOD-PEER-REVIEW.md
 
-Wykonaj 4 role: Adwokat diabła (ATAK-n), Sędzia (UWAGA-SĄDU-n),
-Klient (INTERES-KLIENTA-n), Audyt spójności (SPÓJNOŚĆ-n).
-Wynik: PEER-OK / PEER-UWAGI / PEER-STOP.
+Dwie role: sędzia referent właściwy dla sprawy (§3.1) i red team strony (§3.2).
+Wynik: gorszy z dwóch werdyktów — PEER-OK / PEER-UWAGI / PEER-STOP.
 PEER-STOP = ⛔ BLOKADA .docx — wykonaj wskazaną korektę, powtórz ocenę.
 Powtórna ocena = nowy kontekst (nowy subagent / nowe independent_review), najwyżej 2 rundy,
   tylko po zmianie materialnej; po niej ponów W3.5 HYBRID-VALIDATION (kontrola regresji).

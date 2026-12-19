@@ -2,7 +2,7 @@
 
 > Wersja: 1.0.0 | Typ: bramka jakości | shared/
 > Źródło metody: LEGAL GAUNTLET UNIVERSAL v3, II.7 GATE 3 (PROCEDURE) i VI.4; testy akceptacyjne T07, T09, T10, T11, T20, T25.
-> Wywoływany z: pisma-procesowe-v3 (W1.1, przed tezą centralną) i recenzent-niezalezny (punkt 7).
+> Wywoływany z: pisma-procesowe-v3 (W1.1, przed tezą centralną) i sedzia-referent (MOD-PEER-REVIEW SR-2).
 > Parametry krajowe (środki, terminy, wymogi) wyłącznie z kluczy jurysdykcji i z ELI: `JUR:tryby-procesowe`,
 > `JUR:terminy-procesowe`, `JUR:liczenie-terminow`, `JUR:wymogi-formalne-pism`. Żadnego przepisu z pamięci.
 
