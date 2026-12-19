@@ -36,7 +36,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 
 | Akt / zakres | Bieżąca podstawa | Moduł / routing | Status runtime |
 |---|---|---|---|
-| Kodeks rodzinny i opiekuńczy — rozwód, separacja, alimenty, władza rodzicielska, kontakty z dzieckiem | Dz.U. 2026 poz. 236 t.j. ze zm. | `mod-KRO-rodzinne` | 🟢 B+/COV |
+| Kodeks rodzinny i opiekuńczy — rozwód, separacja, alimenty, alimenty na dziecko, władza rodzicielska, kontakty z dzieckiem | Dz.U. 2026 poz. 236 t.j. ze zm. | `mod-KRO-rodzinne` | 🟢 B+/COV |
 | KRO — zawarcie małżeństwa / bigamia / transgraniczne | jw. + właściwe prawo międzynarodowe | `mod-KRO-zawarcie-malzenstwa-bigamia-transgraniczne` | ✅ aktywny; fresh gate |
 | KRO — przysposobienie | jw. + Konwencja haska 1993 | `mod-KRO-przysposobienie-adopcja-miedzynarodowa` | ✅ aktywny |
 | KRO — opieka i kuratela | jw. | `mod-KRO-opieka-i-kuratela` | ✅ aktywny |
@@ -90,7 +90,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | Ochrona praw lokatorów | Dz.U. 2023 poz. 725 t.j. ze zm. | `mod-ustawa-ochrona-praw-lokatorow-najem-eksmisja` | 🟢 B+/COV |
 | Kaucja przy najmie lokalu | ustawa o ochronie praw lokatorów — aktualne brzmienie na dzień sprawy | `mod-kaucja-najem-lokalu` | ✅ aktywny; fresh gate |
 | Ustawa deweloperska / ochrona nabywcy | Dz.U. 2026 poz. 880 t.j.; po t.j.: 2026/1077 art. 1 (art. 19b ust. 1, 2a–2b — dane w formie dokumentu elektronicznego, od 11.11.2026) ✅ [VER] ELI 2026-11-11 | `mod-ustawa-deweloperska` | ✅ aktywny; fresh gate |
-| Własność lokali | Dz.U. 2026 poz. 232 t.j. ze zm. | `mod-ustawa-spoldzielnie-wlasnosc-lokali` | 🟢 B+/COV |
+| Własność lokali — wspólnota mieszkaniowa, uchwała wspólnoty, zaskarżenie uchwały, zarząd, zaliczki na koszty | Dz.U. 2026 poz. 232 t.j. ze zm. | `mod-ustawa-spoldzielnie-wlasnosc-lokali` | 🟢 B+/COV |
 | Księgi wieczyste i hipoteka (wpis, odmowa wpisu, skarga na orzeczenie referendarza, niezgodność treści księgi z rzeczywistym stanem prawnym, zakup mieszkania — sprawdzenie księgi) | Dz.U. 2026 poz. 1066 t.j. ze zm. | `mod-KW-ksiega-wieczysta-zakup-nieruchomosci` | 🟢 B+/COV |
 | Prawo spółdzielcze | Dz.U. 2026 poz. 521 t.j. ze zm. | `mod-prawo-spoldzielcze` | 🟢 B+/COV |
 | Spółdzielnie mieszkaniowe | Dz.U. 2026 poz. 889 t.j. ze zm. | `mod-ustawa-spoldzielnie-mieszkaniowe` | 🟢 B+/COV |
