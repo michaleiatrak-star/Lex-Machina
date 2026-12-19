@@ -1,0 +1,600 @@
+ŹRÓDŁO: Dz.U. 2015 poz. 2052 (ELI DU/2015/2052) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2015/2052/text.pdf
+SHA-256 PDF: 804c54c144ef6ec783d32518009722ba0dded4bea2ca45e9fefe959b25e06551
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2015/2052; wzory_urzedowe.py sprawdz --online)
+
+Dokument podpisany
+przez Marek Głuch
+
+DZIENNIK USTAW
+
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 7 grudnia 2015 r.
+Poz. 2052
+
+ROZPORZĄDZENIE
+MINISTRA ŚRODOWISKA 1)
+
+z dnia 6 listopada 2015 r.
+
+w sprawie wzorów wniosków o odstępstwa od zakazów dotyczących niektórych substancji kontrolowanych
+Na podstawie art. 6 ust. 12 ustawy z dnia 15 maja 2015 r. o substancjach zubożających warstwę ozonową oraz o niektórych fluorowanych gazach cieplarnianych (Dz. U. poz. 881) zarządza się, co następuje:
+§ 1. Określa się:
+
+wzór wniosku o odstępstwo, o którym mowa w art. 11 ust. 8 rozporządzenia Parlamentu Europejskiego i Rady (WE)
+nr 1005/2009 z dnia 16 września 2009 r. w sprawie substancji zubożających warstwę ozonową (Dz. Urz. UE L 286
+z 31.10.2009, str. 1, z późn. zm.), zwanego dalej „rozporządzeniem (WE) nr 1005/2009”, który stanowi załącznik nr 1
+do rozporządzenia;
+
+wzór wniosku o odstępstwo, o którym mowa w art. 12 ust. 3 rozporządzenia (WE) nr 1005/2009, który stanowi załącznik nr 2 do rozporządzenia;
+
+wzór wniosku o odstępstwo, o którym mowa w art. 13 ust. 4 rozporządzenia (WE) nr 1005/2009, który stanowi załącznik nr 3 do rozporządzenia;
+
+wzór wniosku o odstępstwo, o którym mowa w art. 17 ust. 3 rozporządzenia (WE) nr 1005/2009, który stanowi załącznik nr 4 do rozporządzenia.
+
+§ 2. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.
+
+Minister Środowiska: M.H. Grabowski
+
+Minister Środowiska kieruje działem administracji rządowej – środowisko, na podstawie § 1 ust. 2 pkt 2 rozporządzenia Prezesa
+Rady Ministrów z dnia 22 września 2014 r. w sprawie szczegółowego zakresu działania Ministra Środowiska (Dz. U. poz. 1267).
+
+Dziennik Ustaw
+
+Załączniki do rozporządzenia
+Poz. 2052
+Ministra Środowiska
+z dnia Załączniki
+6 listopada
+2015 r. Ministra
+(poz. Środowiska
+do rozporządzenia
+…) z dnia 6 listopada 2015 r. (poz. 2052)
+
+WZÓR
+
+WZÓR
+
+Załącznik nr 1
+Załącznik
+nr 1
+
+WNIOSEK O ODSTĘPSTWO, O KTÓRYM MOWA W ART. 11 UST. 8
+
+ROZPORZĄDZENIA PARLAMENTU EUROPEJSKIEGO I RADY (WE) NR
+1005/2009 Z DNIA 16 WRZEŚNIA 2009 R. W SPRAWIE SUBSTANCJI
+
+ZUBOŻAJĄCYCH WARSTWĘ OZONOWĄ (DZ. URZ. UE L 286 Z 31.10.2009,
+STR. 1, Z PÓŹN. ZM.)
+
+1. Dane wnioskodawcy
+
+Nazwa wnioskodawcy
+
+Oznaczenie siedziby i adres1)
+
+Województwo
+Kod pocztowy
+
+Miejscowość
+
+Ulica
+
+domu
+
+lokalu
+
+Adres poczty elektronicznej lub
+
+adres strony internetowej lub
+numer telefonu2)
+
+2. Przedmiot wniosku3)
+
+3. Zastosowanie wodorochlorofluorowęglowodoru4)
+
+4. Przewidywana data wdrożenia rozwiązania alternatywnego oraz ilość
+
+wodorochlorofluorowęglowodoru, której dotyczy wniosek, lub przewidywana całkowita masa
+produktu zawierającego wodorochlorofluorowęglowodór (w kg) lub przewidywana liczba
+
+sztuk urządzeń zawierających wodorochlorofluorowęglowodór, których dotyczy wniosek
+
+W przypadku osoby fizycznej prowadzącej działalność gospodarczą – adres wykonywania działalności.
+Jeśli wnioskodawca je posiada.
+Poniżej 30 słów. Informacja na temat zakresu odstępstwa i uzasadnienie potrzeby uzyskania zgody na
+wnioskowane odstępstwo.
+Szczegółowy opis zastosowania wodorochlorofluorowęglowodoru, produktu lub urządzenia zawierającego
+wodorochlorofluorowęglowodór lub od niego uzależnionego wraz z uzasadnieniem przyczyn wnioskowania
+o odstępstwo.
+
+Dziennik Ustaw
+
+Poz. 2052
+
+5. Ilość wodorochlorofluorowęglowodoru (w kg) wyemitowana w zastosowaniu, którego
+
+dotyczy wniosek, w każdym z dwóch lat poprzedzających datę rozpoczęcia jego stosowania
+zgodnie z wnioskiem oraz w każdym z kolejnych lat aż do przewidywanej daty wdrożenia
+
+rozwiązania alternatywnego oraz informacja, jaki procent zastosowanych ilości stanowiła ta
+emisja w poszczególnych latach5)
+
+6. Opis wyposażenia, jakie zostało zainstalowane, i procedur, jakie zostały wprowadzone,
+w celu ograniczenia emisji wodorochlorofluorowęglowodoru w zastosowaniu, którego
+
+dotyczy wniosek
+
+7. Opis wyposażenia, jakie zamierza się zainstalować, i procedur, jakie zamierza się
+wprowadzić, w celu ograniczenia emisji wodorochlorofluorowęglowodoru w zastosowaniu,
+którego dotyczy wniosek
+
+8. Ilość wodorochlorofluorowęglowodoru (w kg) wykorzystywanego w zastosowaniu,
+którego dotyczy wniosek, w każdym z trzech lat poprzedzających datę rozpoczęcia jego
+
+stosowania zgodnie z wnioskiem oraz w każdym z kolejnych trzech lat, od kiedy rozpoczęto
+stosowanie substancji
+
+9. Ilość wodorochlorofluorowęglowodoru (w kg) zmagazynowanego z przeznaczeniem do
+wykorzystania w zastosowaniu, którego dotyczy wniosek
+
+10. Nazwa i dane kontaktowe importera6) albo nazwa i dane kontaktowe producenta oraz
+miejsce produkcji7)
+
+Województwo
+
+Kod pocztowy
+
+Adres poczty
+
+Miejscowość
+
+Ulica
+
+Nr telefonu
+
+Nr domu
+
+lokalu
+
+Nr faksu
+
+elektronicznej
+
+W przypadku gdy wniosek dotyczy kilku oddziałów wnioskodawcy, dane, o których mowa w pkt 5–15
+wniosku, podaje się dla każdego oddziału oddzielnie.
+W przypadku gdy zakłada się przywóz.
+W przypadku gdy zakłada się produkcję.
+
+Dziennik Ustaw
+
+Poz. 2052
+
+Miejsce
+
+identyfikacji
+
+produkcji
+
+Numer
+podatkowej8)
+
+11. Ilość wodorochlorofluorowęglowodoru (w kg) przeznaczonego do przywozu lub
+
+wyprodukowania do zastosowania, którego dotyczy wniosek, w roku złożenia wniosku i w
+każdym z kolejnych trzech lat
+12. Problemy techniczne9)
+
+13. Opis rozwiązań alternatywnych10)
+
+14. Stan prac dotyczących rozważanego aktualnie rozwiązania alternatywnego11)
+15. Inne informacje, które mogą uzasadnić wniosek12)
+16. Dane osoby, która sporządziła wniosek
+Nazwisko
+
+Imię
+
+Numer telefonu służbowego lub służbowy adres poczty
+elektronicznej lub numer faksu służbowego
+Data sporządzenia wniosku
+
+O ile został nadany.
+Opis problemów technicznych, jakie należy rozwiązać dla wprowadzenia rozwiązań alternatywnych,
+związanych ze spełnieniem wymagań technicznych, bezpieczeństwem, sprawami inżynieryjnymi
+i ewentualnymi innymi przeszkodami.
+Opis każdego rozwiązania alternatywnego, które było sprawdzane albo jest aktualnie sprawdzane,
+z uwzględnieniem alternatywnych substancji, które nie są jeszcze dostępne na rynku; dla każdego z tych
+rozwiązań – jego zalety i wady; dla każdego rozwiązania, jakie zostało odrzucone – szczegółowe
+uzasadnienie przyczyn odrzucenia.
+Dla każdego rozwiązania aktualnie rozważanego – aktualny stan jego sprawdzania, prowadzonych badań lub
+wdrożenia oraz główne przeszkody w jego zastosowaniu wraz z określeniem terminu, w którym zostanie
+zakończone wdrożenie.
+Inne informacje (niż podane w pkt 2), które mogą uzasadnić wniosek – np. uwarunkowania ekonomiczne
+związane z wnioskiem i konsekwencje nieprzyznania odstępstwa, którego dotyczy wniosek.
+
+Dziennik Ustaw
+
+Poz. 2052
+
+Załącznik nr 2
+
+WZÓR
+
+WZÓR
+
+Załącznik nr 2
+
+WNIOSEK O ODSTĘPSTWO, O KTÓRYM MOWA W ART. 12 UST. 3
+
+ROZPORZĄDZENIA PARLAMENTU EUROPEJSKIEGO I RADY (WE) NR
+1005/2009 Z DNIA 16 WRZEŚNIA 2009 R. W SPRAWIE SUBSTANCJI
+
+ZUBOŻAJĄCYCH WARSTWĘ OZONOWĄ (DZ. URZ. UE L 286 Z 31.10.2009,
+STR. 1, Z PÓŹN. ZM.)
+Nazwa wnioskodawcy
+
+1. Dane wnioskodawcy
+
+Oznaczenie siedziby i adres1)
+
+Województwo
+
+Miejscowość
+
+Kod pocztowy
+
+Ulica
+
+domu
+
+lokalu
+
+Adres poczty elektronicznej lub
+adres strony internetowej lub
+
+numer telefonu2)
+
+2. Przedmiot wniosku3)
+
+3. Zastosowanie bromku metylu4)
+
+4. Przewidywana data wdrożenia rozwiązania alternatywnego oraz ilość bromku metylu,
+którego dotyczy wniosek
+
+5. Opis wyposażenia, jakie zostało zainstalowane, i procedur, jakie zostały wprowadzone,
+
+w celu ograniczenia emisji bromku metylu w zastosowaniu, którego dotyczy wniosek5)
+
+W przypadku osoby fizycznej prowadzącej działalność gospodarczą – adres wykonywania działalności.
+Jeśli wnioskodawca je posiada.
+Poniżej 30 słów. Informacja na temat zakresu odstępstwa i uzasadnienie potrzeby uzyskania zgody na
+wnioskowane odstępstwo.
+Szczegółowy opis zastosowania bromku metylu.
+W przypadku gdy wniosek dotyczy kilku oddziałów wnioskodawcy, dane, o których mowa w pkt 5–13
+wniosku, podaje się dla każdego oddziału oddzielnie.
+
+Dziennik Ustaw
+
+Poz. 2052
+
+6. Opis wyposażenia, jakie zamierza się zainstalować, i procedur, jakie zamierza się
+wniosek
+
+wprowadzić, w celu ograniczenia emisji bromku metylu w zastosowaniu, którego dotyczy
+
+7. Ilość bromku metylu (w kg) zmagazynowanego z przeznaczeniem do wykorzystania
+w zastosowaniu, którego dotyczy wniosek
+
+8. Nazwa i dane kontaktowe importera6) albo nazwa i dane kontaktowe producenta oraz
+miejsce produkcji7)
+Kod pocztowy
+
+Miejscowość
+
+Województwo
+
+Ulica
+
+Nr domu
+
+lokalu
+
+Adres poczty
+elektronicznej
+Numer
+identyfikacji
+
+telefonu
+
+faksu
+
+Miejsce
+
+produkcji
+
+podatkowej8)
+
+9. Ilość bromku metylu (w kg) przeznaczonego do przywozu lub wyprodukowania do
+
+zastosowania, którego dotyczy wniosek, w roku złożenia wniosku i w każdym z kolejnych
+trzech lat
+
+10. Problemy techniczne9)
+
+11. Opis rozwiązań alternatywnych10)
+
+W przypadku gdy zakłada się przywóz.
+W przypadku gdy zakłada się produkcję.
+O ile został nadany.
+Opis problemów technicznych, jakie należy rozwiązać dla wprowadzenia rozwiązań alternatywnych,
+związanych ze spełnieniem wymagań technicznych, bezpieczeństwem, sprawami inżynieryjnymi
+i ewentualnymi innymi przeszkodami.
+Opis każdego rozwiązania alternatywnego, które było sprawdzane albo jest aktualnie sprawdzane,
+z uwzględnieniem alternatywnych substancji, które nie są jeszcze dostępne na rynku; dla każdego z tych
+rozwiązań – jego zalety i wady; dla każdego rozwiązania, jakie zostało odrzucone – szczegółowe
+uzasadnienie przyczyn odrzucenia.
+
+Dziennik Ustaw
+
+Poz. 2052
+
+12. Stan prac dotyczących rozważanego aktualnie rozwiązania alternatywnego11)
+13. Inne informacje, które mogą uzasadnić wniosek12)
+14. Dane osoby, która sporządziła wniosek
+Imię
+
+Nazwisko
+
+Numer telefonu służbowego lub służbowy adres poczty
+elektronicznej lub numer faksu służbowego
+
+Data sporządzenia wniosku
+
+Dla każdego rozwiązania aktualnie rozważanego – aktualny stan jego sprawdzania, prowadzonych badań lub
+wdrożenia oraz główne przeszkody w jego zastosowaniu wraz z określeniem terminu, w którym zostanie
+zakończone wdrożenie.
+Inne informacje (niż podane w pkt 2), które mogą uzasadnić wniosek – np. uwarunkowania ekonomiczne
+związane z wnioskiem i konsekwencje nieprzyznania odstępstwa, którego dotyczy wniosek.
+
+Dziennik Ustaw
+
+Poz. 2052
+
+Załącznik nr 3
+
+WZÓR
+
+WZÓR
+
+Załącznik nr 3
+
+WNIOSEK O ODSTĘPSTWO, O KTÓRYM MOWA W ART. 13 UST. 4
+
+ROZPORZĄDZENIA PARLAMENTU EUROPEJSKIEGO I RADY (WE) NR
+1005/2009 Z DNIA 16 WRZEŚNIA 2009 R. W SPRAWIE SUBSTANCJI
+
+ZUBOŻAJĄCYCH WARSTWĘ OZONOWĄ (DZ. URZ. UE L 286 Z 31.10.2009,
+STR. 1, Z PÓŹN. ZM.)
+1. Dane wnioskodawcy
+
+Nazwa wnioskodawcy
+
+Oznaczenie siedziby i adres1)
+
+Województwo
+Kod pocztowy
+
+Miejscowość
+
+Ulica
+
+domu
+
+lokalu
+
+Adres poczty elektronicznej lub adres
+strony internetowej lub numer
+
+telefonu2)
+
+2. Przedmiot wniosku3)
+
+3. Zastosowanie halonu4)
+
+4. Przewidywana data wdrożenia rozwiązania alternatywnego
+
+W przypadku osoby fizycznej prowadzącej działalność gospodarczą – adres wykonywania działalności.
+Jeśli wnioskodawca je posiada.
+Poniżej 30 słów. Informacja na temat zakresu odstępstwa, uzasadnienie potrzeby uzyskania zgody na
+wnioskowane odstępstwo oraz rodzaj zastosowania krytycznego halonu zgodnie z odpowiednim punktem
+załącznika do rozporządzenia Komisji (UE) nr 744/2010 z dnia 18 sierpnia 2010 r. zmieniającego
+rozporządzenie Parlamentu Europejskiego i Rady (WE) nr 1005/2009 w sprawie substancji zubożających
+warstwę ozonową, w zakresie zastosowań krytycznych halonów (Dz. Urz. UE L 218 z 19.08.2010, str. 2),
+rodzaj halonu zainstalowanego w tym zastosowaniu oraz wnioskowaną nową datę końcową lub graniczną.
+Szczegółowy opis zastosowania krytycznego halonu określonego zgodnie z odpowiednim punktem
+załącznika do rozporządzenia Komisji (UE) nr 744/2010 z dnia 18 sierpnia 2010 r. zmieniającego
+rozporządzenie Parlamentu Europejskiego i Rady (WE) nr 1005/2009 w sprawie substancji zubożających
+warstwę ozonową, w zakresie zastosowań krytycznych halonów, wraz z uzasadnieniem przyczyn
+wnioskowania o odstępstwo.
+
+Dziennik Ustaw
+
+Poz. 2052
+
+5. Ilość halonu (w kg) wyemitowana w zastosowaniu, którego dotyczy wniosek, w każdym
+
+z dwóch lat poprzedzających datę rozpoczęcia jego stosowania zgodnie z wnioskiem oraz
+
+w każdym z kolejnych lat aż do przewidywanej daty wdrożenia rozwiązania alternatywnego,
+oraz informacja, jaki procent zastosowanych ilości stanowiła ta emisja w poszczególnych
+latach5)
+
+6. Opis wyposażenia, jakie zostało zainstalowane, i procedur, jakie zostały wprowadzone,
+w celu ograniczenia emisji halonu w zastosowaniu, którego dotyczy wniosek
+
+7. Opis wyposażenia, jakie zamierza się zainstalować, i procedur, jakie zamierza się
+
+wprowadzić, w celu ograniczenia emisji halonu w zastosowaniu, którego dotyczy wniosek
+8. Ilość halonu (w kg) wykorzystywanego w zastosowaniu, którego dotyczy wniosek, w
+każdym z trzech lat poprzedzających datę rozpoczęcia jego stosowania zgodnie z wnioskiem
+oraz w każdym z kolejnych trzech lat, od kiedy rozpoczęto stosowanie halonu
+
+9. Ilość halonu (w kg) zmagazynowanego z przeznaczeniem do wykorzystania
+w zastosowaniu, którego dotyczy wniosek
+10. Problemy techniczne6)
+
+11. Opis rozwiązań alternatywnych7)
+
+12. Stan prac dotyczących rozważanego aktualnie rozwiązania alternatywnego8)
+
+W przypadku gdy wniosek dotyczy kilku oddziałów wnioskodawcy, dane, o których mowa w pkt 5–12
+wniosku, podaje się dla każdego oddziału oddzielnie.
+Opis problemów technicznych, jakie należy rozwiązać dla wprowadzenia rozwiązań alternatywnych,
+związanych ze spełnieniem wymagań technicznych, bezpieczeństwem, sprawami inżynieryjnymi
+i ewentualnymi innymi przeszkodami.
+Opis każdego rozwiązania alternatywnego, które było sprawdzane albo jest aktualnie sprawdzane,
+z uwzględnieniem alternatywnych substancji, które nie są jeszcze dostępne na rynku; dla każdego z tych
+rozwiązań – jego zalety i wady; dla każdego rozwiązania, jakie zostało odrzucone – szczegółowe
+uzasadnienie przyczyn odrzucenia.
+Dla każdego rozwiązania aktualnie rozważanego – aktualny stan jego sprawdzania, prowadzonych badań lub
+wdrożenia oraz główne przeszkody w jego zastosowaniu wraz z określeniem terminu, w którym zostanie
+zakończone wdrożenie.
+
+Dziennik Ustaw
+
+– 10 –
+
+Poz. 2052
+
+Imię
+
+Nazwisko
+
+Numer telefonu służbowego lub służbowy
+adres poczty elektronicznej lub numer faksu
+służbowego
+
+Data sporządzenia wniosku
+
+13. Dane osoby, która sporządziła wniosek
+
+Dziennik Ustaw
+
+– 11 –
+
+Poz. 2052
+Załącznik nr 4
+
+WZÓR
+
+WZÓR
+
+Załącznik nr 4
+
+WNIOSEK O ODSTĘPSTWO, O KTÓRYM MOWA W ART. 17 UST. 3
+
+ROZPORZĄDZENIA PARLAMENTU EUROPEJSKIEGO I RADY (WE) NR
+1005/2009 Z DNIA 16 WRZEŚNIA 2009 R. W SPRAWIE SUBSTANCJI
+
+ZUBOŻAJĄCYCH WARSTWĘ OZONOWĄ (DZ. URZ. UE L 286 Z 31.10.2009,
+STR. 1, Z PÓŹN. ZM.)
+Nazwa wnioskodawcy
+
+1. Dane wnioskodawcy
+
+Oznaczenie siedziby i adres1)
+
+Województwo
+Kod pocztowy
+Adres poczty
+elektronicznej lub adres
+strony internetowej lub
+
+Ulica
+
+Nr domu
+
+Nr lokalu
+
+numer telefonu2)
+
+Miejscowość
+
+2. Przedmiot wniosku3)
+
+3. Rodzaj produktu lub urządzenia zawierającego wodorochlorofluorowęglowodór
+przewidywanego do wywozu4)
+
+4. Przewidywana data/daty wywozu produktu lub urządzenia zawierającego
+
+wodorochlorofluorowęglowodór, nazwa i dane kontaktowe eksportera oraz kraj/kraje
+przeznaczenia produktu lub urządzenia
+
+Nazwa
+
+Województwo
+
+Miejscowość
+
+W przypadku osoby fizycznej prowadzącej działalność gospodarczą – adres wykonywania działalności.
+Jeśli wnioskodawca je posiada.
+Poniżej 30 słów. Informacja na temat zakresu odstępstwa i uzasadnienie potrzeby uzyskania zgody na
+wnioskowane odstępstwo.
+Szczegółowy opis rodzaju produktu lub urządzenia zawierającego wodorochlorofluorowęglowodór
+przewidywanego do wywozu z podaniem kodu klasyfikacji celnej oraz liczby sztuk (w przypadku gdy jest to
+urządzenie) lub całkowitej masy towaru w kg (w przypadku gdy jest to produkt).
+
+Dziennik Ustaw
+
+– 12 –
+
+Ulica
+
+Poz. 2052
+
+Nr domu
+
+pocztowy
+
+Nr lokalu
+
+Adres poczty
+
+elektronicznej
+
+Nr faksu
+
+telefonu
+
+Numer identyfikacji
+
+Data/daty wywozu
+
+podatkowej5)
+Kraj/kraje przeznaczenia
+produktu lub urządzenia
+
+5. Rodzaj i ilość wodorochlorofluorowęglowodoru (w kg) zawartego w produkcie lub
+
+urządzeniu przewidywanym do wywozu
+6. Szczegółowe uzasadnienie wniosku6)
+
+7. Dane osoby, która sporządziła wniosek
+Imię
+
+Nazwisko
+
+Numer telefonu służbowego
+
+lub służbowy adres poczty
+
+elektronicznej lub numer faksu
+służbowego
+
+Data sporządzenia wniosku
+
+O ile został nadany.
+Należy wykazać, że ze względu na wartość ekonomiczną danego produktu lub urządzenia i jego
+przewidywany pozostający czas eksploatacji, zakaz wywozu stanowiłby niewspółmierne obciążenie dla
+eksportera.

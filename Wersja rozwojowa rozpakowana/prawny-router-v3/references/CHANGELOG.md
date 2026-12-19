@@ -597,6 +597,9 @@ changelog:
     podmiotu ⬛ bez dostępu do rejestru."
 ```
 
+## 3.85 (2026-12-19)
+- [1]: typy umów będące dokumentem do pracy bez czasownika (NDA, franczyza, licencja, kontrakt menedżerski, umowa powierzenia, polityka prywatności, podwykonawca, ugoda pozasądowa)
+
 ## 3.38 (2026-09-04c) — naprawa YAML + podpięcie instrukcji dostępu do API
 
 ### Błąd naprawiony (F-159)

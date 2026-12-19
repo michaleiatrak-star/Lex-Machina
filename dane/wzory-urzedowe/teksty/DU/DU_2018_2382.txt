@@ -1,0 +1,763 @@
+ŹRÓDŁO: Dz.U. 2018 poz. 2382 (ELI DU/2018/2382) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2018/2382/text.pdf
+SHA-256 PDF: 40d7c12f6b2c46016e74e966b1d0f76077a15d44f80e28af7342d683b0762b54
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2018/2382; wzory_urzedowe.py sprawdz --online)
+
+Krzysztof Madej
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 21 grudnia 2018 r.
+Poz. 2382
+rozporządzenie
+ministra infrastruktury 1)
+z dnia 5 grudnia 2018 r.
+w sprawie szczegółowego zakresu informacji dotyczących publicznego transportu zbiorowego
+oraz wzorów formularzy do przekazywania tych informacji2)
+Na podstawie art. 49 ust. 5 ustawy z dnia 16 grudnia 2010 r. o publicznym transporcie zbiorowym (Dz. U. z 2018 r.
+poz. 2016) zarządza się, co następuje:
+§ 1. Rozporządzenie określa szczegółowy zakres informacji dotyczących publicznego transportu zbiorowego, o których
+mowa w art. 49 ust. 1 i 2 ustawy z dnia 16 grudnia 2010 r. o publicznym transporcie zbiorowym, oraz wzory formularzy do
+przekazywania tych informacji.
+§ 2. Zakres:
+1)	informacji dotyczących publicznego transportu zbiorowego przekazywanych marszałkowi województwa przez:
+a)	wójta, burmistrza albo prezydenta miasta,
+b)	zarząd związku międzygminnego,
+c)	prezydenta miasta na prawach powiatu,
+d)	starostę,
+e)	zarząd związku powiatów,
+f)	zarząd związku powiatowo-gminnego,
+g)	zarząd związku metropolitalnego,
+h)	marszałka województwa działającego jako organizator publicznego transportu zbiorowego
+– oraz wzór formularza do przekazywania tych informacji określa załącznik nr 1 do rozporządzenia;
+2)	zbiorczej informacji dotyczącej publicznego transportu zbiorowego przekazywanej ministrowi właściwemu do spraw
+transportu przez marszałka województwa oraz wzór formularza do przekazywania tej informacji określa załącznik
+nr 2 do rozporządzenia.
+§ 3. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.3)
+Minister Infrastruktury: wz. A. Bittel
+
+Minister Infrastruktury kieruje działem administracji rządowej – transport, na podstawie § 1 ust. 2 pkt 3 rozporządzenia Prezesa Rady
+Ministrów z dnia 11 stycznia 2018 r. w sprawie szczegółowego zakresu działania Ministra Infrastruktury (Dz. U. poz. 101 i 176).
+Niniejsze rozporządzenie służy stosowaniu rozporządzenia (WE) nr 1370/2007 Parlamentu Europejskiego i Rady z dnia 23 października 2007 r. dotyczącego usług publicznych w zakresie kolejowego i drogowego transportu pasażerskiego oraz uchylającego rozporządzenia Rady (EWG) nr 1191/69 i 1107/70 (Dz. Urz. UE L 315 z 03.12.2007, str. 1, Dz. Urz. UE L 240 z 16.09.2015, str. 65
+oraz Dz. Urz. UE L 354 z 23.12.2016, str. 22).
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Infrastruktury z dnia 23 marca 2011 r. w sprawie wzoru formularza do przekazywania informacji dotyczących publicznego transportu zbiorowego (Dz. U. poz. 473), które utraciło moc z dniem
+29 maja 2018 r. w związku z wejściem w życie ustawy z dnia 22 marca 2018 r. o zmianie ustawy o publicznym transporcie zbiorowym (Dz. U. poz. 907).
+
+Czas trwania umowy o świadczenie
+usług w zakresie publicznego transportu
+zbiorowego, w tym data rozpoczęcia
+świadczenia tych usług
+Kwota rekompensaty otrzymywana
+przez operatora publicznego transportu
+zbiorowego
+
+Liczba
+podmiotów
+wykonujących
+publiczny transport zbiorowy
+
+operatora
+publicznego
+transportu
+zbiorowego
+wybranego
+w trybie ustawy
+PZP5)
+
+Miejsce na pieczątkę3):
+
+operatora
+publicznego
+transportu
+zbiorowego
+wybranego
+w trybie ustawy
+o koncesji6)
+ust. 1
+pkt 1 lub
+ust. 2
+
+ust. 1
+pkt 2
+
+ust. 1
+pkt 3
+
+ust. 1
+pkt 4
+
+operatora publicznego transportu
+zbiorowego wybranego w trybie
+bezpośredniego zawarcia umowy
+o świadczenie usług w zakresie publicznego
+transportu zbiorowego na podstawie art. 22
+ustawy z dnia 16 grudnia 2010 r.
+o publicznym transporcie zbiorowym (Dz. U. z 2018 r.
+poz. 2016)
+
+operatora
+publicznego transportu
+zbiorowego będącego
+samorządowym
+zakładem budżetowym
+
+PRZEWOZY O CHARAKTERZE UŻYTECZNOŚCI PUBLICZNEJ WYKONYWANE PRZEZ:
+
+CZĘŚĆ A
+
+INFORMACJE DOTYCZĄCE PUBLICZNEGO TRANSPORTU ZBIOROWEGO
+W4) ________________________________ ZA ROK 20 _____
+
+Zakres wykonywanych przewozów2):
+
+POZOSTAŁE
+PRZEWOZY
+WYKONYWANE
+PRZEZ
+PRZEWOŹNIKÓW7)
+
+Dziennik Ustaw
+
+Nazwa organizatora publicznego transportu zbiorowego1):
+
+FORMULARZ DO PRZEKAZYWANIA INFORMACJI DOTYCZĄCYCH PUBLICZNEGO TRANSPORTU ZBIOROWEGO
+
+WZÓR
+WZÓR
+
+Załącznik
+Załącznik
+nr nr
+1 1
+
+z dnia
+2018
+r. (Dz.
+U. 2382)
+poz. …..)
+z dnia55grudnia
+grudnia 2018
+r. (Dz.
+U. poz.
+
+Załączniki do rozporządzenia Ministra Infrastruktury
+
+Załączniki do rozporządzenia
+Ministra Infrastruktury
+
+– 2 –
+Poz. 2382
+
+Łączny przebieg roczny na wszystkich
+liniach komunikacyjnych odpowiednio
+w kilometrach lub pociągokilometrach8)
+
+Łączna liczba przewiezionych
+pasażerów w publicznym transporcie
+zbiorowym w danym roku kalendarzowym liczona według liczby9):
+
+Łączna liczba autobusów, którymi są
+wykonywane przewozy na obszarze
+właściwości organizatora, w tym o
+liczbie miejsc:
+
+Inne informacje11)
+
+Uwagi12)
+
+– powyżej 50
+
+– od 18 do 50
+
+– od 9 do 17
+
+Łączna liczba przewiezionych
+pasażerów w publicznym transporcie
+zbiorowym w danym roku kalendarzowym10)
+
+Dziennik Ustaw
+
+– sprzedanych biletów okresowych,
+gdzie jeden bilet
+okresowy = liczba dni w tym
+okresie x 2 przejazdy
+
+– sprzedanych biletów miesięcznych,
+gdzie jeden bilet
+miesięczny = 44 pasażerów
+
+– sprzedanych biletów jednorazowych, gdzie jeden bilet
+= 1 pasażer
+
+Liczba linii komunikacyjnych,
+na których jest wykonywany
+publiczny transport zbiorowy
+
+– 3 –
+Poz. 2382
+
+Uwagi12)
+
+UWAGI
+
+...................................................................................
+(data i podpis właściwego organizatora publicznego transportu zbiorowego)
+
+– 4 –
+
+1. Formularz należy wypełnić w następujący sposób:
+– w niewypełnionych rubrykach należy wstawić znak „X”,
+– w niewypełnionych ze względu na brak danych rubrykach należy wpisać: „brak danych”.
+
+Inne informacje11)
+
+– własnością lub w zarządzie
+innych podmiotów
+
+– w zarządzie jednostki samorządu terytorialnego
+
+– własnością jednostki samorządu terytorialnego
+
+Liczba przystanków, w tym będących:
+
+– własnością lub w zarządzie
+innych podmiotów
+
+– w zarządzie jednostki samorządu terytorialnego
+
+– własnością jednostki samorządu terytorialnego
+
+Liczba dworców, w tym będących:
+
+NIEUDOSTĘPNIONE DLA WSZYSTKICH
+OPERATORÓW I PRZEWOŹNIKÓW
+
+Dziennik Ustaw
+
+UDOSTĘPNIONE DLA WSZYSTKICH OPERATORÓW I PRZEWOŹNIKÓW
+
+CZĘŚĆ B
+DWORCE I PRZYSTANKI
+
+Poz. 2382
+
+OBJAŚNIENIA
+
+Należy wpisać właściwy podmiot wykonujący zadania organizatora publicznego transportu zbiorowego, o którym mowa w art. 7 ust. 4 ustawy z dnia 16
+grudnia 2010 r. o publicznym transporcie zbiorowym. W przypadku:
+– porozumienia międzygminnego albo porozumienia powiatów – wskazać, że podany organizator jest organizatorem, któremu powierzono zadanie
+organizacji publicznego transportu zbiorowego na mocy porozumienia między odpowiednimi gminami albo powiatami, oraz wymienić wszystkie jednostki
+samorządu terytorialnego wchodzące w skład porozumienia międzygminnego albo porozumienia powiatów w pkt 14 formularza („Uwagi”),
+– związku międzygminnego, związku powiatów, związku powiatowo-gminnego albo związku metropolitalnego – podać numer wpisu takiego związku
+w rejestrze związków prowadzonym przez ministra właściwego do spraw administracji publicznej.
+W przypadku przewozu wykonywanego na obszarze:
+– gminy, związku międzygminnego, porozumienia międzygminnego – wpisać odpowiednio: komunikacja miejska albo gminne przewozy pasażerskie,
+– powiatu, związku powiatów, porozumienia powiatów – wpisać: powiatowe przewozy pasażerskie,
+– związku powiatowo-gminnego – wpisać: powiatowo-gminne przewozy pasażerskie,
+– związku metropolitalnego – wpisać: metropolitalne przewozy pasażerskie.
+Należy umieścić pieczątkę odpowiednio:
+– urzędu gminy lub urzędu miasta,
+– biura związku międzygminnego z adresem siedziby,
+– starostwa powiatowego,
+– biura związku powiatów z adresem siedziby,
+– biura związku powiatowo-gminnego z adresem siedziby,
+– biura związku metropolitalnego z adresem siedziby,
+– urzędu marszałkowskiego
+tylko w przypadku przekazywania formularza w postaci papierowej.
+Wstawić odpowiednio:
+– transporcie drogowym, w którym środkiem transportu są autobusy,
+– transporcie kolejowym,
+– transporcie innym szynowym,
+– transporcie linowym,
+– transporcie linowo-terenowym,
+– transporcie morskim,
+– żegludze śródlądowej.
+
+2. Jeżeli na obszarze danej gminy, związku międzygminnego lub porozumienia międzygminnego wykonywane są przewozy w komunikacji miejskiej oraz
+pozostałe gminne przewozy pasażerskie, właściwy organizator publicznego transportu zbiorowego powinien przekazać informacje dotyczące tych
+przewozów na odrębnych formularzach.
+3. Jeżeli na obszarze właściwości danego organizatora publicznego transportu zbiorowego wykonywane są przewozy w ramach różnych rodzajów transportu,
+organizator ten powinien przekazać informacje dotyczące przewozów wykonywanych w zakresie każdego rodzaju transportu na odrębnych formularzach.
+4. W przypadku przewozów wykonywanych w transporcie innym szynowym, wypełniając formularz, należy uwzględnić rozróżnienie środków transportu na
+tramwaje oraz metro; w przypadku danych dotyczących przewozów wykonywanych przez metro należy przy nich wstawić „(m)”.
+
+Dziennik Ustaw
+– 5 –
+Poz. 2382
+
+Opis formularza:
+– format A-4, poziomo.
+
+Ustawa z dnia 29 stycznia 2004 r. – Prawo zamówień publicznych (Dz. U. z 2018 r. poz. 1986, z późn. zm.).
+Ustawa z dnia 21 października 2016 r. o umowie koncesji na roboty budowlane lub usługi (Dz. U. poz. 1920, z późn. zm.).
+Należy podać informacje dotyczące przewozów niebędących przewozami o charakterze użyteczności publicznej wykonywanymi na podstawie
+potwierdzenia zgłoszenia przewozu, a w transporcie kolejowym – na podstawie decyzji o przyznaniu otwartego dostępu (w transporcie drogowym, w którym
+środkiem transportu są autobusy, do dnia 31 grudnia 2018 r. – na podstawie zezwolenia na wykonywanie krajowych regularnych przewozów osób w
+transporcie drogowym).
+Dotyczy przewozów wykonywanych w transporcie drogowym, w którym środkiem transportu są autobusy, kolejowym oraz innym szynowym.
+Dotyczy przewozów wykonywanych w transporcie drogowym, w którym środkiem transportu są autobusy.
+Uzupełnić w przypadku, gdy formularz dotyczy przewozów wykonywanych w transporcie innym niż transport drogowy, w którym środkiem transportu są
+autobusy.
+Inne informacje dotyczące przewozów o charakterze użyteczności publicznej wykonywanych w zakresie publicznego transportu zbiorowego, które
+organizator publicznego transportu zbiorowego uzna za zasadne.
+W przypadku nieposiadania przez właściwego organizatora publicznego transportu zbiorowego wszystkich danych dotyczących przewozów wykonywanych
+na obszarze właściwości tego organizatora należy wskazać, jakiego zakresu (w liczbie i procentach) przewozów, w stosunku do wszystkich przewozów,
+dotyczą podane dane.
+
+Dziennik Ustaw
+– 6 –
+Poz. 2382
+
+komunikacji miejskiej:
+
+- czas trwania umowy o świadczenie usług
+w zakresie publicznego transportu
+zbiorowego, w tym data rozpoczęcia
+świadczenia tych usług
+- kwota rekompensaty otrzymywana przez
+operatora publicznego transportu
+zbiorowego
+b) gminnych przewozów
+pasażerskich:
+- czas trwania umowy o świadczenie usług
+w zakresie publicznego transportu
+zbiorowego, w tym data rozpoczęcia
+świadczenia tych usług
+
+Liczba organizatorów:
+
+operatora
+publicznego
+transportu
+zbiorowego
+wybranego
+w trybie
+ustawy PZP3)
+
+operatora
+publicznego
+transportu
+zbiorowego
+wybranego
+w trybie
+ustawy
+o koncesji4)
+ust. 1 pkt 1
+lub ust. 2
+
+ust. 1 pkt 2
+
+ust. 1 pkt 3
+
+ust. 1 pkt 4
+
+operatora publicznego transportu
+zbiorowego wybranego w trybie bezpośredniego
+zawarcia umowy o świadczenie usług w zakresie
+publicznego transportu zbiorowego na podstawie
+art. 22 ustawy z dnia 16 grudnia 2010 r.
+o publicznym transporcie zbiorowym (Dz. U. z 2018 r. poz. 2016)
+
+PRZEWOZY O CHARAKTERZE UŻYTECZNOŚCI PUBLICZNEJ WYKONYWANE PRZEZ:
+
+CZĘŚĆ A
+
+INFORMACJE DOTYCZĄCE PUBLICZNEGO TRANSPORTU ZBIOROWEGO
+W2) ________________________________ ZA ROK 20 _____
+
+operatora
+publicznego
+transportu
+zbiorowego
+będącego
+samorządowym
+zakładem
+budżetowym
+
+POZOSTAŁE
+PRZEWOZY
+WYKONYWANE
+PRZEZ
+PRZEWOŹNIKÓW5)
+
+Dziennik Ustaw
+
+Miejsce na pieczątkę1):
+
+FORMULARZ DO PRZEKAZYWANIA ZBIORCZEJ INFORMACJI DOTYCZĄCEJ PUBLICZNEGO TRANSPORTU ZBIOROWEGO
+PRZEZ MARSZAŁKA WOJEWÓDZTWA
+
+WZÓR
+WZÓR
+
+Załącznik nr 2
+
+Załącznik nr 2
+
+– 7 –
+Poz. 2382
+
+- kwota rekompensaty otrzymywana przez
+operatora publicznego transportu
+zbiorowego
+c) powiatowych przewozów
+pasażerskich:
+- czas trwania umowy o świadczenie usług
+w zakresie publicznego transportu
+zbiorowego, w tym data rozpoczęcia
+świadczenia tych usług
+- kwota rekompensaty otrzymywana przez
+operatora publicznego transportu
+zbiorowego
+d) powiatowo-gminnych przewozów
+pasażerskich:
+- czas trwania umowy o świadczenie usług
+w zakresie publicznego transportu
+zbiorowego, w tym data rozpoczęcia
+świadczenia tych usług
+- kwota rekompensaty otrzymywana przez
+operatora publicznego transportu
+zbiorowego
+e) metropolitalnych przewozów
+pasażerskich:
+- czas trwania umowy o świadczenie usług
+w zakresie publicznego transportu
+zbiorowego, w tym data rozpoczęcia
+świadczenia tych usług
+- kwota rekompensaty otrzymywana przez
+operatora publicznego transportu
+zbiorowego
+f) wojewódzkich przewozów
+pasażerskich:
+- czas trwania umowy o świadczenie usług
+w zakresie publicznego transportu
+zbiorowego, w tym data rozpoczęcia
+świadczenia tych usług
+- kwota rekompensaty otrzymywana przez
+operatora publicznego transportu
+zbiorowego
+g) międzywojewódzkich przewozów
+pasażerskich6)
+- czas trwania umowy o świadczenie usług
+w zakresie publicznego transportu
+zbiorowego, w tym data rozpoczęcia
+świadczenia tych usług
+- kwota rekompensaty otrzymywana przez
+operatora publicznego transportu
+zbiorowego
+
+Dziennik Ustaw
+– 8 –
+Poz. 2382
+
+– gminnych przewozach
+pasażerskich
+
+Łączny przebieg roczny na
+wszystkich liniach komunikacyjnych
+odpowiednio w kilometrach lub
+pociągokilometrach w7):
+– komunikacji miejskiej
+
+– międzywojewódzkich
+przewozach pasażerskich6)
+
+– wojewódzkich przewozach
+pasażerskich
+
+– metropolitalnych przewozach
+pasażerskich
+
+– powiatowo-gminnych przewozach
+pasażerskich
+
+– powiatowych przewozach
+pasażerskich
+
+– gminnych przewozach
+pasażerskich
+
+– komunikacji miejskiej
+
+Liczba linii komunikacyjnych, na
+których jest wykonywany publiczny
+transport zbiorowy w:
+
+– gminnych przewozach
+pasażerskich
+– powiatowych przewozach
+pasażerskich
+– powiatowo-gminnych przewozach
+pasażerskich
+– metropolitalnych przewozach
+pasażerskich
+– wojewódzkich przewozach
+pasażerskich
+– międzywojewódzkich
+przewozach pasażerskich6)
+
+– komunikacji miejskiej
+
+Liczba podmiotów wykonujących
+publiczny transport zbiorowy w:
+
+Dziennik Ustaw
+
+– 9 –
+Poz. 2382
+
+– 10 –
+
+– gminnych przewozach
+pasażerskich
+– powiatowych przewozach
+pasażerskich
+– powiatowo-gminnych przewozach
+pasażerskich
+
+– komunikacji miejskiej
+
+b) sprzedanych biletów
+miesięcznych, gdzie jeden bilet
+miesięczny = 44 pasażerów w:
+
+Dziennik Ustaw
+
+– gminnych przewozach
+pasażerskich
+– powiatowych przewozach
+pasażerskich
+– powiatowo-gminnych przewozach
+pasażerskich
+– metropolitalnych przewozach
+pasażerskich
+– wojewódzkich przewozach
+pasażerskich
+– międzywojewódzkich
+przewozach pasażerskich6)
+
+– komunikacji miejskiej
+
+a) sprzedanych biletów jednorazowych,
+gdzie jeden bilet
+= 1 pasażer w:
+
+Łączna liczba przewiezionych
+pasażerów w publicznym transporcie
+zbiorowym w danym roku
+kalendarzowym, liczona według
+liczby8):
+
+– powiatowych przewozach
+pasażerskich
+– powiatowo-gminnych przewozach
+pasażerskich
+– metropolitalnych przewozach
+pasażerskich
+– wojewódzkich przewozach
+pasażerskich
+– międzywojewódzkich
+przewozach pasażerskich6)
+
+Poz. 2382
+
+Łączna liczba autobusów, którymi są
+wykonywane przewozy
+w transporcie drogowym na
+obszarze właściwości organizatora,
+w tym o liczbie miejsc:
+
+Inne informacje9)
+
+– powyżej 50
+
+– od 18 do 50
+
+– od 9 do 17
+
+Łączna liczba przewiezionych
+pasażerów w publicznym transporcie
+zbiorowym w danym roku
+kalendarzowym w transporcie kolejowym
+
+Dziennik Ustaw
+
+– gminnych przewozach
+pasażerskich
+– powiatowych przewozach
+pasażerskich
+– powiatowo-gminnych przewozach
+pasażerskich
+– metropolitalnych przewozach
+pasażerskich
+– wojewódzkich przewozach
+pasażerskich
+– międzywojewódzkich
+przewozach pasażerskich6)
+
+– komunikacji miejskiej
+
+c) sprzedanych biletów okresowych, gdzie
+jeden bilet
+okresowy = liczba dni w tym
+okresie x 2 przejazdy, w:
+
+– metropolitalnych przewozach
+pasażerskich
+– wojewódzkich przewozach
+pasażerskich
+– międzywojewódzkich
+przewozach pasażerskich6)
+
+– 11 –
+Poz. 2382
+
+– własnością powiatu
+
+– własnością lub w zarządzie innych niż
+gmina podmiotów
+
+– w zarządzie gmin
+
+– własnością gmin
+
+Liczba przystanków, w tym będących:
+
+– własnością lub w zarządzie innych
+niż województwo podmiotów
+
+– w zarządzie województwa
+
+– własnością województwa
+
+– własnością lub w zarządzie innych niż
+powiat podmiotów
+
+– w zarządzie powiatu
+
+– własnością powiatu
+
+– własnością lub w zarządzie innych niż
+gmina podmiotów
+
+– w zarządzie gmin
+
+UDOSTĘPNIONE DLA WSZYSTKICH OPERATORÓW I PRZEWOŹNIKÓW
+
+CZĘŚĆ B
+DWORCE I PRZYSTANKI
+NIEUDOSTĘPNIONE DLA
+WSZYSTKICH OPERATORÓW
+I PRZEWOŹNIKÓW
+
+Dziennik Ustaw
+
+Liczba dworców, w tym będących:
+
+– własnością gmin
+
+Uwagi10)
+
+– 12 –
+Poz. 2382
+
+Uwagi10)
+
+Zawarte porozumienia
+międzygminne lub powiatów oraz
+utworzone związki międzygminne,
+powiatów, powiatowo-gminne lub
+metropolitalne na obszarze
+właściwości marszałka
+województwa11)
+
+Łączna liczba gmin oraz powiatów
+położonych na obszarze właściwości
+marszałka województwa12)
+
+Łączna liczba gmin (porozumień,
+związków międzygminnych) oraz
+powiatów (porozumień, związków
+powiatów), związków powiatowo-gminnych
+oraz metropolitalnych, które przekazały
+informacje na temat przewozów
+wykonywanych w określonym
+rodzaju transportu
+
+..............................................................................
+(data i podpis marszałka województwa)
+
+CZĘŚĆ C
+INFORMACJE DOTYCZĄCE ORGANIZATORÓW PUBLICZNEGO TRANSPORTU ZBIOROWEGO
+NA OBSZARZE WŁAŚCIWOŚCI MARSZAŁKA WOJEWÓDZTWA
+
+Inne informacje9)
+
+– własnością lub w zarządzie innych niż
+województwo podmiotów
+
+– w zarządzie województwa
+
+– własnością województwa
+
+– własnością lub w zarządzie innych
+niż powiat podmiotów
+
+– w zarządzie powiatu
+
+Dziennik Ustaw
+– 13 –
+Poz. 2382
+
+Ustawa z dnia 29 stycznia 2004 r. – Prawo zamówień publicznych (Dz. U. z 2018 r. poz. 1986, z późn. zm.).
+Ustawa z dnia 21 października 2016 r. o umowie koncesji na roboty budowlane lub usługi (Dz. U. poz. 1920, z późn. zm.)
+Należy podać informacje dotyczące przewozów niebędących przewozami o charakterze użyteczności publicznej wykonywanymi na podstawie
+potwierdzenia zgłoszenia przewozu, a w transporcie kolejowym - na podstawie decyzji o przyznaniu otwartego dostępu (w transporcie drogowym, w którym
+środkiem transportu są autobusy, do dnia 31 grudnia 2018 r. - na podstawie zezwolenia na wykonywanie krajowych regularnych przewozów osób w
+transporcie drogowym).
+Chodzi o przewozy, o których mowa w art. 7 ust. 1 pkt 5 lit. b oraz c ustawy z dnia 16 grudnia 2010 r. o publicznym transporcie zbiorowym. Wypełnia
+marszałek województwa, któremu powierzono zadanie organizacji publicznego transportu zbiorowego.
+Dotyczy przewozów wykonywanych w transporcie drogowym, w którym środkiem transportu są autobusy, oraz kolejowym.
+Dotyczy przewozów wykonywanych w transporcie drogowym, w którym środkiem transportu są autobusy.
+Inne informacje dotyczące przewozów o charakterze użyteczności publicznej wykonywanych w zakresie publicznego transportu zbiorowego, które
+organizator publicznego transportu zbiorowego uzna za zasadne.
+W przypadku nieposiadania przez właściwego organizatora publicznego transportu zbiorowego wszystkich danych dotyczących przewozów
+wykonywanych na obszarze właściwości tego organizatora należy wskazać, jakiego zakresu (w liczbie i procentach) przewozów, w stosunku do wszystkich
+przewozów, dotyczą podane dane.
+Uzupełnić w przypadku, gdy takie porozumienia lub związki zostały zawarte lub utworzone, ze wskazaniem jednostek samorządu terytorialnego
+
+Dziennik Ustaw
+
+Należy umieścić pieczątkę właściwego urzędu marszałkowskiego tylko w przypadku przekazywania formularza w postaci papierowej.
+Wstawić odpowiednio:
+– transporcie drogowym, w którym środkiem transportu są autobusy,
+– transporcie kolejowym,
+– transporcie innym szynowym,
+– transporcie linowym,
+– transporcie linowo-terenowym,
+– transporcie morskim,
+– żegludze śródlądowej.
+
+OBJAŚNIENIA:
+
+Formularz należy wypełnić w następujący sposób:
+– w niewypełnionych rubrykach należy wstawić znak „X”,
+– w niewypełnionych ze względu na brak danych rubrykach należy wpisać: „brak danych”.
+
+UWAGI
+
+– 14 –
+Poz. 2382
+
+Opis formularza:
+– format A-4, poziomo.
+
+wchodzących w skład danego porozumienia lub numeru wpisu danego związku w rejestrze związków prowadzonym przez ministra właściwego do spraw
+administracji publicznej.
+Porozumienie międzygminne oraz związek międzygminny uznaje się za jedną gminę. Porozumienie powiatów oraz związek powiatów uznaje się za jeden
+powiat.
+
+Dziennik Ustaw
+– 15 –
+Poz. 2382

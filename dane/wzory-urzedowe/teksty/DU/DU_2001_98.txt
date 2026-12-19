@@ -1,0 +1,78 @@
+ŹRÓDŁO: Dz.U. 2001 poz. 98 (ELI DU/2001/98) - zmiana; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2001/98/text.pdf
+SHA-256 PDF: 38c7e3143feb618082ffd2ec1b568cd0b2c769fabbd06796b30e3a3fb4673a92
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2001/98; wzory_urzedowe.py sprawdz --online)
+
+Dziennik Ustaw Nr 12
+
+— 764 —
+
+Poz. 98 i 99
+
+ROZPORZÑDZENIE RADY MINISTRÓW
+z dnia 30 stycznia 2001 r.
+zmieniajàce rozporzàdzenie w sprawie okreÊlenia wzoru kwestionariusza przedsi´biorstwa paƒstwowego przeznaczonego do komercjalizacji oraz wykazu dokumentów niezb´dnych do sporzàdzenia aktu komercjalizacji.
+Na podstawie art. 4 ust. 6 ustawy z dnia 30 sierpnia
+1996 r. o komercjalizacji i prywatyzacji przedsi´biorstw
+paƒstwowych (Dz. U. Nr 118, poz. 561 i Nr 156,
+poz. 775, z 1997 r. Nr 32, poz. 184, Nr 98, poz. 603,
+Nr 106, poz. 673, Nr 121, poz. 770, Nr 137, poz. 926
+i Nr 141, poz. 945, z 1998 r. Nr 106, poz. 668, z 1999 r.
+Nr 40, poz. 400 i Nr 101, poz. 1178 oraz z 2000 r. Nr 15,
+poz. 180, Nr 26, poz. 306, Nr 31, poz. 383, Nr 60,
+poz. 703, Nr 84, poz. 948 i Nr 122, poz. 1315) zarzàdza
+si´, co nast´puje:
+
+nych do sporzàdzenia aktu komercjalizacji (Dz. U.
+Nr 22, poz. 114) w za∏àczniku nr 2 w ust. 1 wprowadza
+si´ nast´pujàce zmiany:
+
+§ 1. W rozporzàdzeniu Rady Ministrów z dnia 4 lutego 1997 r. w sprawie okreÊlenia wzoru kwestionariusza przedsi´biorstwa paƒstwowego przeznaczonego
+do komercjalizacji oraz wykazu dokumentów niezb´d-
+
+§ 2. Rozporzàdzenie wchodzi w ˝ycie po up∏ywie
+14 dni od dnia og∏oszenia.
+
+1) pkt 5 otrzymuje brzmienie:
+„5) wykaz dokumentów, na podstawie których
+przedsi´biorstwo naby∏o okreÊlone prawo do
+nieruchomoÊci, oraz kopie tych dokumentów,”;
+2) skreÊla si´ pkt 14 i 15.
+
+Prezes Rady Ministrów: J. Buzek
+
+ROZPORZÑDZENIE RADY MINISTRÓW
+z dnia 8 lutego 2001 r.
+zmieniajàce rozporzàdzenie w sprawie sposobu i metodologii prowadzenia i aktualizacji rejestru podmiotów
+gospodarki narodowej, w tym wzorów wniosków, ankiet i zaÊwiadczeƒ, oraz szczegó∏owych warunków i trybu wspó∏dzia∏ania s∏u˝b statystyki publicznej z innymi organami prowadzàcymi urz´dowe rejestry i systemy
+informacyjne administracji publicznej.
+Na podstawie art. 46 ustawy z dnia 29 czerwca
+1995 r. o statystyce publicznej (Dz. U. Nr 88, poz. 439,
+z 1996 r. Nr 156, poz. 775, z 1997 r. Nr 88, poz. 554
+i Nr 121, poz. 769 oraz z 1998 r. Nr 99, poz. 632 i Nr 106,
+poz. 668) zarzàdza si´, co nast´puje:
+§ 1. W rozporzàdzeniu Rady Ministrów z dnia 27 lipca 1999 r. w sprawie sposobu i metodologii prowadzenia i aktualizacji rejestru podmiotów gospodarki narodowej, w tym wzorów wniosków, ankiet i zaÊwiadczeƒ,
+oraz szczegó∏owych warunków i trybu wspó∏dzia∏ania
+s∏u˝b statystyki publicznej z innymi organami prowadzàcymi urz´dowe rejestry i systemy informacyjne administracji publicznej (Dz. U. Nr 69, poz. 763) wprowadza si´ nast´pujàce zmiany:
+1) w § 2:
+a) ust. 1 otrzymuje brzmienie:
+„1. W rejestrze podmiotów za osob´ fizycznà
+prowadzàcà dzia∏alnoÊç gospodarczà, z zastrze˝eniem ust. 1a, uznaje si´ osob´, której
+dzia∏alnoÊç jest wpisana do ewidencji dzia∏alnoÊci gospodarczej, i innà osob´ prowadzàcà dzia∏alnoÊç na w∏asny rachunek w ce-
+
+lu osiàgni´cia zysku oraz osob´ prowadzàcà
+indywidualne gospodarstwo rolne.”,
+b) po ust. 1 dodaje si´ ust. 1a w brzmieniu:
+„1a. Osoby fizyczne prowadzàce dzia∏alnoÊç gospodarczà jako wspólnicy spó∏ki cywilnej
+nie podlegajà odr´bnej rejestracji w rejestrze podmiotów.”;
+2) w § 4:
+a) w ust. 3 ostatnie zdanie otrzymuje brzmienie:
+„Do wniosku do∏àcza si´ odpis, wyciàg lub zaÊwiadczenie z w∏aÊciwego rejestru albo ewidencji dzia∏alnoÊci gospodarczej, wymagane przepisami prawa dzia∏alnoÊci gospodarczej i innych
+ustaw, potwierdzajàce powstanie podmiotu lub
+podj´cie dzia∏alnoÊci albo zmian´ cech obj´tych
+wpisem w zakresie okreÊlonym w art. 42 ust. 2
+ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej.”,
+b) po ust. 5 dodaje si´ ust. 6 w brzmieniu:
+„6. W przypadku zg∏oszenia wniosku na formularzu RG-1, o którym mowa w ust. 1, przez
+osob´ fizycznà prowadzàcà indywidualne

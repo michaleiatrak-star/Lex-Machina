@@ -1,0 +1,214 @@
+ŹRÓDŁO: Dz.U. 2019 poz. 1071 (ELI DU/2019/1071) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2019/1071/text.pdf
+SHA-256 PDF: 58746ff022c9b26e506124082d4ed85445e268e3a6a1baf02a9a930a9df316ed
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2019/1071; wzory_urzedowe.py sprawdz --online)
+
+Krzysztof Madej
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 10 czerwca 2019 r.
+Poz. 1071
+ROZPORZĄDZENIE
+MINISTRA RODZINY, PRACY I POLITYKI SPOŁECZNEJ 1)
+z dnia 24 maja 2019 r.
+w sprawie wzoru protokołu ustalenia okoliczności i przyczyn wypadku przy pracy
+Na podstawie art. 237 § 2 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2019 r. poz. 1040 i 1043) zarządza
+się, co następuje:
+§ 1. 1. Określa się wzór protokołu ustalenia okoliczności i przyczyn wypadku przy pracy.
+2. Wzór protokołu, o którym mowa w ust. 1, jest określony w załączniku do rozporządzenia.
+§ 2. Formularze protokołu ustalenia okoliczności i przyczyn wypadku przy pracy, sporządzone według dotychczasowego wzoru, mogą być stosowane do czasu wyczerpania ich zapasów, nie dłużej jednak niż do dnia 31 grudnia 2019 r.
+§ 3. Traci moc rozporządzenie Ministra Gospodarki i Pracy z dnia 16 września 2004 r. w sprawie wzoru protokołu ustalenia okoliczności i przyczyn wypadku przy pracy (Dz. U. poz. 2298).
+§ 4. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.
+Minister Rodziny, Pracy i Polityki Społecznej: E. Rafalska
+
+Minister Rodziny, Pracy i Polityki Społecznej kieruje działem administracji rządowej – praca, na podstawie § 1 ust. 2 pkt 1 rozporządzenia Prezesa Rady Ministrów z dnia 13 grudnia 2017 r. w sprawie szczegółowego zakresu działania Ministra Rodziny, Pracy
+i Polityki Społecznej (Dz. U. poz. 2329).
+
+Dziennik Ustaw
+
+Poz. 1071
+Załącznik do rozporządzenia
+Ministra Rodziny, Pracy i Polityki Społecznej
+Załącznik do rozporządzenia
+Ministra
+Rodziny,
+z dnia
+24 maja
+2019Pracy
+i Polityki Społecznej z dnia 24 maja 2019 r. (poz. 1071)
+
+Wzór
+
+WZÓR
+
+Protokół nr
+ustalenia okoliczności i przyczyn wypadku przy pracy
+1. Dane pracodawcy:
+nazwa lub imię i nazwisko pracodawcy
+adres siedziby pracodawcy
+
+NIP1)
+
+PESEL
+
+numer dowodu osobistego albo inny dokument potwierdzający tożsamość pracodawcy
+
+Kod PKD
+
+2. Zespół powypadkowy w składzie:
+
+imię i nazwisko
+
+funkcja
+
+imię i nazwisko
+
+dokonał w dniach od
+
+funkcja
+
+wypadku przy pracy, jakiemu w dniu
+
+ustaleń dotyczących okoliczności i przyczyn
+o godz.
+
+Pan(i)
+
+uległ(a)
+
+urodzony(-na)
+
+zamieszkały(-ła)
+
+kod pocztowy
+
+miejscowość
+
+ulica
+
+PESEL2)
+
+zatrudniony(-na) w
+3. Wypadek zgłosił(a)
+4. Ustalono następujące okoliczności wypadku:4)
+
+data
+numer domu
+
+numer lokalu
+
+numer dowodu osobistego albo innego dokumentu
+potwierdzającego tożsamość
+
+na stanowisku
+w dniu
+
+nazwa stanowiska
+
+kod zawodu3)
+
+Dziennik Ustaw
+
+Poz. 1071
+
+5. Ustalono następujące przyczyny wypadku:4)
+
+– stwierdzono nieprzestrzeganie przez pracodawcę następujących przepisów prawa pracy, w szczególności
+przepisów i zasad bezpieczeństwa i higieny pracy lub innych przepisów dotyczących ochrony życia i zdrowia
+(wskazać dowody):4), 5)
+
+– stwierdzono, że wyłączną przyczyną wypadku było naruszenie przez poszkodowanego pracownika przepisów
+dotyczących ochrony życia i zdrowia, spowodowane przez niego umyślnie lub wskutek rażącego niedbalstwa
+(wskazać dowody):4)
+
+– stwierdzono stan nietrzeźwości albo użycie przez poszkodowanego pracownika środków odurzających lub
+substancji psychotropowych przyczyniające się w znacznym stopniu do powstania wypadku przy pracy
+(wskazać dowody, a w przypadku odmowy przez poszkodowanego poddania się badaniom na zawartość tych
+substancji w organizmie – zamieścić informację o tym fakcie):4)
+
+6. Skutki wypadku dla poszkodowanego (rodzaj i umiejscowienie urazu)
+
+Dziennik Ustaw
+
+Poz. 1071
+
+7. Stwierdza się, że wypadek:
+– wypadkiem przy pracy,6)
+– traktowany na równi z wypadkiem przy pracy6),
+co uzasadnia się następująco:4)
+
+JEST
+
+8. Rodzaj wypadku:6) indywidualny
+
+ciężki
+
+powodujący czasową niezdolność do pracy
+
+zbiorowy
+
+9. Wnioski i zalecane środki profilaktyczne:4)
+
+śmiertelny
+
+NIE JEST
+
+Dziennik Ustaw
+
+Poz. 1071
+
+10. Podpisy członków zespołu powypadkowego uczestniczących w ustalaniu okoliczności i przyczyn wypadku:
+
+czytelny podpis
+
+11. Protokół sporządzono dnia:
+
+czytelny podpis
+
+data
+
+12. Przeszkody lub trudności, które uniemożliwiły sporządzenie protokołu w wymaganym terminie 14 dni:
+
+13. Poszkodowany / członek rodziny:6)
+– zapoznany został z niniejszym protokołem oraz pouczony o prawie zgłoszenia do protokołu uwag i zastrzeżeń,
+– zgłasza uwagi i zastrzeżenia do protokołu: TAK/NIE6)
+(zgłoszone uwagi i zastrzeżenia należy dołączyć do protokołu).
+imię i nazwisko poszkodowanego pracownika lub uprawnionego członka rodziny
+
+14. Protokół zatwierdzono dnia:
+15. Potwierdzenie odbioru protokołu
+16. Wykaz załączników do protokołu:
+
+data
+
+data
+
+podpis
+
+podpis pracodawcy
+
+imię i nazwisko poszkodowanego pracownika lub uprawnionego członka rodziny
+
+podpis / nr przesyłki poleconej
+
+Dziennik Ustaw
+
+Poz. 1071
+
+POUCZENIE
+
+Przed zatwierdzeniem protokołu zespół powypadkowy jest obowiązany zapoznać z treścią protokołu poszkodowanego pracownika, a w razie wypadku
+śmiertelnego – uprawnionego członka rodziny pracownika, który ma prawo zgłoszenia uwag i zastrzeżeń do ustaleń zawartych w protokole.
+Poszkodowany pracownik, a w razie wypadku śmiertelnego – uprawniony członek rodziny zmarłego pracownika, może wystąpić do sądu rejonowego
+– sądu pracy w ........................................................................................................................... z powództwem o ustalenie i sprostowanie protokołu na podstawie
+art. 189 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2018 r. poz. 1360, z późn. zm.). Z powództwem takim, w interesie
+poszkodowanego pracownika, może wystąpić również organizacja związkowa działająca u pracodawcy zatrudniającego poszkodowanego pracownika.
+Jeżeli nie został nadany NIP, podać PESEL lub numer dowodu osobistego albo innego dokumentu potwierdzającego tożsamość.
+Jeżeli nie został nadany numer PESEL, podać numer dowodu osobistego albo innego dokumentu potwierdzającego tożsamość.
+Podać pełny kod zawodu (specjalności), tj. sześciocyfrowy symbol zgodny z obowiązującą klasyfikacją zawodów i specjalności na potrzeby rynku pracy.
+Jeżeli zabraknie miejsca na druku, należy go uzupełnić kolejną stroną podpisaną przez członków zespołu powypadkowego.
+Przez inne przepisy dotyczące ochrony życia i zdrowia rozumie się np. przepisy o ochronie przeciwpożarowej, o dozorze technicznym, przepisy prawa
+geologicznego i górniczego, budowlanego, o ruchu drogowym.
+Niepotrzebne skreślić.

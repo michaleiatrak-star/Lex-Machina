@@ -1,6 +1,6 @@
 ---
 name: dr-13-sluzby-bezpieczenstwo-informacje-niejawne
-version: "3.39"
+version: "3.40"
 description: "Służby, bezpieczeństwo i informacje niejawne: Policja, ABW/AW i inne służby, obrona, ochrona informacji niejawnych oraz publicznoprawne ramy bezpieczeństwa."
 dependencies:
   requires:
@@ -200,6 +200,7 @@ view dr-13-sluzby-bezpieczenstwo-informacje-niejawne/MAPA-AKTOW.md
 ```
 
 Akt bez wiersza w mapie: katalog wszystkich obowiązujących tekstów jednolitych dziedziny w konwencji modułów (t.j., zmiany po t.j., moduły) — `dr-13-sluzby-bezpieczenstwo-informacje-niejawne/KATALOG-TJ.md`. Brzmienie przepisu zawsze z ELI.
+Wzory urzędowe dziedziny (rozporządzenia ze wzorami, formularze urzędów; przed użyciem sprawdź aktualność — `JUR:wzory-urzedowe`) — `dr-13-sluzby-bezpieczenstwo-informacje-niejawne/WZORY-URZEDOWE.md`.
 
 ## Mapa pokrycia treściowego (planowanie rozwoju skilla)
 

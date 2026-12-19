@@ -1,0 +1,1765 @@
+ŹRÓDŁO: Dz.U. 2019 poz. 2349 (ELI DU/2019/2349) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2019/2349/text.pdf
+SHA-256 PDF: 25ac77c75a8867b67f890c195304ba16e6e0dfdff043a606881cbf393b7899bc
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2019/2349; wzory_urzedowe.py sprawdz --online)
+
+Marek Głuch
+Data:
+2019.12.03
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 3 grudnia 2019 r.
+Poz. 2349
+ROZPORZĄDZENIE
+MINISTRA SPRAWIEDLIWOŚCI
+z dnia 28 listopada 2019 r.
+w sprawie wzorów formularzy uzasadnień wyroków oraz sposobu ich wypełniania
+Na podstawie art. 99a § 2 ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego (Dz. U. z 2018 r. poz. 1987
+i 2399 oraz z 2019 r. poz. 150, 679, 1255 i 1694) zarządza się, co następuje:
+§ 1. Rozporządzenie określa wzory formularzy uzasadnień: wyroku sądu pierwszej instancji, w tym wyroku nakazowego, wyroku wydanego w postępowaniu, o którym mowa w rozdziale 58 ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego, wyroku łącznego, oraz wyroku sądu odwoławczego i wyroku wydanego w postępowaniu o wznowienie
+postępowania oraz sposób ich wypełniania.
+§ 2. 1. Wzór formularza uzasadnienia wyroku sądu pierwszej instancji, w tym wyroku nakazowego (UK 1), jest określony w załączniku nr 1 do rozporządzenia.
+2. Wzór formularza uzasadnienia wyroku sądu pierwszej instancji – wyroku wydanego w postępowaniu, o którym mowa w rozdziale 58 ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego (UWO), jest określony w załączniku
+nr 2 do rozporządzenia.
+3. Wzór formularza uzasadnienia wyroku sądu pierwszej instancji – wyroku łącznego (UWŁ) jest określony w załączniku nr 3 do rozporządzenia.
+4. Wzór formularza uzasadnienia wyroku sądu odwoławczego (UK 2) jest określony w załączniku nr 4 do rozporządzenia.
+5. Wzór załącznika do formularza uzasadnienia wyroku sądu odwoławczego jest określony w załączniku nr 5 do rozporządzenia.
+6. Wzór formularza uzasadnienia wyroku wydanego w postępowaniu o wznowienie postępowania (UWP) jest określony w załączniku nr 6 do rozporządzenia.
+7. Sposób wypełniania formularza uzasadnienia wyroku sądu pierwszej instancji, w tym wyroku nakazowego jest określony w załączniku nr 7 do rozporządzenia.
+8. Sposób wypełniania formularza uzasadnienia wyroku sądu pierwszej instancji – wyroku wydanego w postępowaniu,
+o którym mowa w rozdziale 58 ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego, jest określony w załączniku nr 8 do rozporządzenia.
+9. Sposób wypełniania formularza uzasadnienia wyroku sądu pierwszej instancji – wyroku łącznego jest określony
+w załączniku nr 9 do rozporządzenia.
+10. Sposób wypełniania formularza uzasadnienia wyroku sądu odwoławczego oraz załącznika do tego formularza jest
+określony w załączniku nr 10 do rozporządzenia.
+11. Sposób wypełniania formularza uzasadnienia wyroku wydanego w postępowaniu o wznowienie postępowania jest
+określony w załączniku nr 11 do rozporządzenia.
+
+Dziennik Ustaw
+
+Poz. 2349
+
+§ 3. Dopuszczalne modyfikacje układu rubryk formularzy uzasadnień wyroków są określone w sposobach ich wypełniania, o których mowa w § 2 ust. 7–11.
+§ 4. Do wypełniania formularzy uzasadnień wyroków może być użyte oprogramowanie udostępnione przez Ministra
+Sprawiedliwości.
+§ 5. Wzory formularzy uzasadnień wyroków, o których mowa w § 1:
+
+udostępnia się w Biuletynie Informacji Publicznej na stronie podmiotowej urzędu obsługującego Ministra Sprawiedliwości;
+
+mogą być również udostępnione za pośrednictwem oprogramowania, o którym mowa w § 4.
+§ 6. Rozporządzenie wchodzi w życie z dniem 5 grudnia 2019 r.
+Minister Sprawiedliwości: Z. Ziobro
+
+Dziennik Ustaw
+
+Poz. 2349
+Załączniki do rozporządzenia Ministra Sprawiedliwości
+z dnia 28 listopada 2019 r. (poz. 2349)
+
+Załącznik
+nr 1 nr 1
+Załącznik
+
+WZÓR FORMULARZA UZASADNIENIA WYROKU SĄDU PIERWSZEJ
+WZÓR FORMULARZA UZASADNIENIA WYROKU SĄDU PIERWSZEJ INSTANCJI,
+WYROKU
+NAKAZOWEGO
+(UK 1)
+INSTANCJI,
+WYROKU
+NAKAZOWEGO
+(UK 1)
+
+UZASADNIENIE
+Formularz UK 1
+
+Sygnatura akt
+
+Jeżeli wniosek o uzasadnienie wyroku dotyczy tylko niektórych czynów lub niektórych oskarżonych, sąd może
+ograniczyć uzasadnienie do części wyroku objętych wnioskiem. Jeżeli wyrok został wydany w trybie art. 343,
+art. 343a lub art. 387 k.p.k. albo jeżeli wniosek o uzasadnienie wyroku obejmuje jedynie rozstrzygnięcie
+o karze i o innych konsekwencjach prawnych czynu, sąd może ograniczyć uzasadnienie do informacji
+zawartych w częściach 3–8 formularza.
+
+1. USTALENIE FAKTÓW
+1.1. Fakty uznane za udowodnione
+
+Oskarżony
+
+Czyn przypisany oskarżonemu (ewentualnie zarzucany, jeżeli czynu nie
+przypisano)
+
+Przy każdym czynie wskazać fakty uznane za udowodnione
+
+Dowód
+
+Numer karty
+
+1.2. Fakty uznane za nieudowodnione
+
+Oskarżony
+
+Czyn przypisany oskarżonemu (ewentualnie zarzucany, jeżeli czynu nie
+przypisano)
+
+Przy każdym czynie wskazać fakty uznane za nieudowodnione
+
+Dowód
+
+Numer karty
+
+Dziennik Ustaw
+
+Poz. 2349
+
+2. OCENA DOWODÓW
+2.1. Dowody będące podstawą ustalenia faktów
+Lp. faktu z pkt 1.1
+
+Dowód
+
+Zwięźle o powodach uznania dowodu
+
+2.2. Dowody nieuwzględnione przy ustaleniu faktów
+(dowody, które sąd uznał za niewiarygodne oraz niemające znaczenia
+dla ustalenia faktów)
+Lp. faktu z pkt
+1.1 albo 1.2
+
+Dowód
+
+Zwięźle o powodach nieuwzględnienia dowodu
+
+3. PODSTAWA PRAWNA WYROKU
+Punkt rozstrzygnięcia
+z wyroku
+
+3.1. Podstawa prawna
+skazania albo warunkowego
+umorzenia postępowania
+zgodna z zarzutem
+
+Zwięźle o powodach przyjętej kwalifikacji prawnej
+
+3.2. Podstawa prawna
+skazania albo warunkowego
+umorzenia postępowania
+niezgodna z zarzutem
+
+Oskarżony
+
+Dziennik Ustaw
+
+Poz. 2349
+
+Zwięźle o powodach przyjętej kwalifikacji prawnej
+
+3.3. Warunkowe umorzenie
+
+☐ postępowania
+
+Zwięzłe wyjaśnienie podstawy prawnej oraz zwięźle o powodach warunkowego umorzenia postępowania
+
+☐ 3.4. Umorzenie postępowania
+Zwięzłe wyjaśnienie podstawy prawnej oraz zwięźle o powodach umorzenia postępowania
+
+☐ 3.5. Uniewinnienie
+Zwięzłe wyjaśnienie podstawy prawnej oraz zwięźle o powodach uniewinnienia
+
+4. KARY, ŚRODKI KARNE, PRZEPADEK, ŚRODKI KOMPENSACYJNE
+I ŚRODKI ZWIĄZANE Z PODDANIEM SPRAWCY PRÓBIE
+Oskarżony
+
+Punkt
+rozstrzygnięcia
+z wyroku
+
+Punkt z wyroku
+odnoszący się
+do przypisanego
+czynu
+
+Przytoczyć okoliczności
+
+Dziennik Ustaw
+
+Poz. 2349
+
+5. INNE ROZSTRZYGNIĘCIA ZAWARTE W WYROKU
+
+Oskarżony
+
+Punkt
+rozstrzygnięcia
+z wyroku
+
+Punkt z wyroku
+odnoszący się
+do przypisanego
+czynu
+
+Przytoczyć okoliczności
+
+6. INNE ZAGADNIENIA
+W tym miejscu sąd może odnieść się do innych kwestii mających znaczenie dla rozstrzygnięcia,
+a niewyjaśnionych w innych częściach uzasadnienia, w tym do wyjaśnienia, dlaczego nie zastosował
+określonej instytucji prawa karnego, zwłaszcza w przypadku wnioskowania orzeczenia takiej instytucji przez
+stronę
+
+7. KOSZTY PROCESU
+Punkt
+rozstrzygnięcia
+z wyroku
+
+Przytoczyć okoliczności
+
+8. PODPIS
+
+Dziennik Ustaw
+
+Poz. 2349
+Załącznik nr 2
+
+WZÓR FORMULARZA UZASADNIENIA WYROKU SĄDU PIERWSZEJZałącznik nr 2
+INSTANCJI – WYROKU WYDANEGO W POSTĘPOWANIU, O KTÓRYM MOWA
+WZÓR FORMULARZA UZASADNIENIA WYROKU SĄDU PIERWSZEJ INSTANCJI
+W ROZDZIALE
+Z DNIA
+6 CZERWCA
+1997
+R. – KODEKS
+– WYROKU
+WYDANEGO58
+W USTAWY
+POSTĘPOWANIU,
+O KTÓRYM
+MOWA W
+ROZDZIALE
+58 USTAWY
+Z DNIA 6 CZERWCA 1997 R. – KODEKS POSTĘPOWANIA KARNEGO (UWO)
+
+POSTĘPOWANIA KARNEGO (UWO)
+
+UZASADNIENIE
+Formularz UWO
+
+Sygnatura akt
+
+WNIOSKODAWCA
+
+2. ZWIĘZŁE PRZEDSTAWIENIE ZGŁOSZONEGO ŻĄDANIA
+Odszkodowanie (kwota główna)
+
+Odsetki
+
+Zadośćuczynienie (kwota główna)
+
+Odsetki
+
+Inne
+
+3. USTALENIE FAKTÓW
+3.1. Fakty uznane za udowodnione
+
+Fakt
+
+Dowód
+
+Numer karty
+
+3.2. Fakty uznane za nieudowodnione
+
+Fakt
+
+Dowód
+
+Numer karty
+
+Dziennik Ustaw
+
+Poz. 2349
+
+4. OCENA DOWODÓW
+4.1. Dowody będące podstawą ustalenia faktów
+Lp. faktu
+z pkt 3.1
+
+Dowód
+
+Zwięźle o powodach uznania dowodu
+
+4.2. Dowody nieuwzględnione przy ustaleniu faktów
+(dowody, które sąd uznał za niewiarygodne oraz niemające
+znaczenia dla ustalenia faktów)
+Lp. faktu
+z pkt 3.1
+albo 3.2
+
+Dowód
+
+Zwięźle o powodach nieuwzględnienia dowodu
+
+5. PODSTAWA PRAWNA
+Odszkodowanie
+
+Kwota główna
+
+Zwięźle o powodach podstawy prawnej
+
+Odsetki
+
+Dziennik Ustaw
+
+Poz. 2349
+
+Zadośćuczynienie
+Kwota główna
+
+Odsetki
+
+Zwięźle o powodach podstawy prawnej
+
+Inne
+
+Zwięźle o powodach podstawy prawnej
+
+6. ROZSTRZYGNIĘCIE SĄDU W PRZEDMIOCIE ŻĄDANIA
+Zwięźle o powodach rozstrzygnięcia
+Odszkodowanie
+
+Kwota główna
+
+Odsetki
+
+Zadośćuczynienie
+Kwota główna
+
+Odsetki
+
+Dziennik Ustaw
+
+– 10 –
+
+Inne
+
+7. INNE ROZSTRZYGNIĘCIA ZAWARTE W WYROKU
+Punkt
+rozstrzygnięcia
+z wyroku
+
+Przytoczyć okoliczności
+
+8. KOSZTY PROCESU
+Punkt
+rozstrzygnięcia
+z wyroku
+
+Przytoczyć okoliczności
+
+9. PODPIS
+
+Poz. 2349
+
+Dziennik Ustaw
+
+– 11 –
+
+Poz. 2349
+Załącznik
+nr 3 nr 3
+Załącznik
+
+WZÓR FORMULARZA UZASADNIENIA WYROKU SĄDU PIERWSZEJ
+WZÓR FORMULARZA UZASADNIENIA
+WYROKU
+SĄDU PIERWSZEJ
+INSTANCJI
+– WYROKU ŁĄCZNEGO (UWŁ)
+INSTANCJI
+– WYROKU
+ŁĄCZNEGO
+(UWŁ)
+
+UZASADNIENIE
+Formularz UWŁ
+
+Sygnatura akt
+
+Jeżeli został złożony wniosek o uzasadnienie wyroku jedynie co do rozstrzygnięcia o karze i o innych
+konsekwencjach prawnych, można wypełnić część 3–8 formularza
+
+1. USTALENIE FAKTÓW
+1.1. Wyroki wydane wobec skazanego
+
+Sąd, który wydał wyrok albo wyrok łączny
+
+Data wyroku albo
+wyroku łącznego
+
+Sygnatura akt sprawy
+
+1.2. Inne fakty
+1.2.1. Fakty uznane za udowodnione
+
+Fakt oraz czyn, do którego fakt się odnosi
+
+Dowód
+
+Numer karty
+
+1.2.2. Fakty uznane za nieudowodnione
+
+Fakt oraz czyn, do którego fakt się odnosi
+
+Dowód
+
+2. OCENA DOWODÓW
+2.1. Dowody będące podstawą ustalenia faktów
+
+Numer karty
+
+Dziennik Ustaw
+Lp. faktu
+z pkt 1.2.1
+
+– 12 –
+
+Dowód
+
+Poz. 2349
+
+Zwięźle o powodach uznania dowodu
+
+2.2. Dowody nieuwzględnione przy ustaleniu faktów
+(dowody, które sąd uznał za niewiarygodne oraz niemające znaczenia dla
+ustalenia faktów)
+Lp. faktu
+z pkt 1.2.1
+albo 1.2.2
+
+Dowód
+
+Zwięźle o powodach nieuwzględnienia dowodu
+
+3. PODSTAWA KARY ŁĄCZNEJ
+
+Sąd, który wydał wyrok albo
+wyrok łączny, data wydania
+wyroku albo wyroku łącznego
+i sygnatura akt sprawy
+
+Kary lub środki karne podlegające łączeniu
+
+Zwięźle o powodach połączenia kar lub środków karnych z wyjaśnieniem podstawy prawnej
+
+4. WYMIAR KARY
+Przytoczyć okoliczności, które sąd uwzględnił przy wymiarze kary łącznej
+
+Dziennik Ustaw
+
+– 13 –
+
+Poz. 2349
+
+5. WYMIAR ŚRODKA KARNEGO
+Przytoczyć okoliczności, które sąd uwzględnił przy łącznym wymiarze środka karnego
+
+6. INNE ROZSTRZYGNIĘCIA ZAWARTE W WYROKU ŁĄCZNYM
+Zwięźle o powodach uzasadniających inne rozstrzygnięcia z wyroku łącznego, w tym umorzenie postępowania,
+zaliczenie okresów na poczet kary łącznej
+Punkt
+rozstrzygnięcia
+z wyroku
+
+Przytoczyć okoliczności
+
+7. KOSZTY PROCESU
+Punkt
+rozstrzygnięcia
+z wyroku
+
+Przytoczyć okoliczności
+
+8. PODPIS
+
+Dziennik Ustaw
+
+– 14 –
+
+Poz. 2349
+Załącznik
+nr 4 nr 4
+Załącznik
+
+WZÓR FORMULARZA UZASADNIENIA WYROKU SĄDU ODWOŁAWCZEGO
+WZÓR FORMULARZA UZASADNIENIA
+WYROKU
+SĄDU ODWOŁAWCZEGO (UK 2)
+
+UZASADNIENIE
+Formularz UK 2
+
+Sygnatura akt
+
+Załącznik dołącza się w każdym przypadku. Podać liczbę załączników:
+
+1. CZĘŚĆ WSTĘPNA
+1.1. Oznaczenie wyroku sądu pierwszej instancji
+
+1.2. Podmiot wnoszący apelację
+
+☐ oskarżyciel publiczny albo prokurator w sprawie o wydanie wyroku łącznego
+☐ oskarżyciel posiłkowy
+☐ oskarżyciel prywatny
+☐ obrońca
+☐ oskarżony albo skazany w sprawie o wydanie wyroku łącznego
+☐ inny
+1.3. Granice zaskarżenia
+1.3.1. Kierunek i zakres zaskarżenia
+
+☐ w całości
+☐ na korzyść
+☐ na niekorzyść
+
+☐ w części
+
+co do winy
+
+co do kary
+
+co do środka karnego lub innego rozstrzygnięcia
+albo ustalenia
+
+1.3.2. Podniesione zarzuty
+Zaznaczyć zarzuty wskazane przez strony w apelacji
+
+art. 438 pkt 1 k.p.k. – obraza przepisów prawa materialnego w zakresie kwalifikacji prawnej
+czynu przypisanego oskarżonemu
+
+art. 438 pkt 1a k.p.k. – obraza przepisów prawa materialnego w innym wypadku niż wskazany
+w art. 438 pkt 1 k.p.k., chyba że pomimo błędnej podstawy prawnej orzeczenie odpowiada
+prawu
+
+Dziennik Ustaw
+
+– 15 –
+
+Poz. 2349
+
+art. 438 pkt 2 k.p.k. – obraza przepisów postępowania, jeżeli mogła ona mieć wpływ na treść
+orzeczenia
+
+art. 438 pkt 3 k.p.k. – błąd w ustaleniach faktycznych przyjętych za podstawę orzeczenia,
+jeżeli mógł on mieć wpływ na treść tego orzeczenia
+
+art. 438 pkt 4 k.p.k. – rażąca niewspółmierność kary, środka karnego, nawiązki lub niesłusznego
+zastosowania albo niezastosowania środka zabezpieczającego, przepadku lub innego środka
+
+art. 439 k.p.k.
+
+brak zarzutów
+
+1.4. Wnioski
+
+uchylenie
+
+zmiana
+
+2. USTALENIE FAKTÓW W ZWIĄZKU Z DOWODAMI
+PRZEPROWADZONYMI PRZEZ SĄD ODWOŁAWCZY
+2.1. Ustalenie faktów
+2.1.1. Fakty uznane za udowodnione
+
+Oskarżony
+
+Fakt oraz czyn, do którego fakt się odnosi
+
+Dowód
+
+Numer karty
+
+Dowód
+
+Numer karty
+
+2.1.2. Fakty uznane za nieudowodnione
+
+Oskarżony
+
+Fakt oraz czyn, do którego fakt się odnosi
+
+2.2. Ocena dowodów
+2.2.1. Dowody będące podstawą ustalenia faktów
+
+Dziennik Ustaw
+
+– 16 –
+
+Lp. faktu
+z pkt 2.1.1
+
+Dowód
+
+Poz. 2349
+
+Zwięźle o powodach uznania dowodu
+
+2.2.2. Dowody nieuwzględnione przy ustaleniu faktów
+(dowody, które sąd uznał za niewiarygodne oraz niemające
+znaczenia dla ustalenia faktów)
+Lp. faktu
+z pkt 2.1.1
+albo 2.1.2
+
+Dowód
+
+Zwięźle o powodach nieuwzględnienia dowodu
+
+3. STANOWISKO SĄDU ODWOŁAWCZEGO WOBEC ZGŁOSZONYCH
+ZARZUTÓW I WNIOSKÓW
+
+Zarzut
+
+☐ zasadny
+☐ częściowo zasadny
+☐ niezasadny
+Zwięźle o powodach uznania zarzutu za zasadny, częściowo zasadny albo niezasadny
+
+Wniosek
+
+☐ zasadny
+☐ częściowo zasadny
+☐ niezasadny
+Zwięźle o powodach uznania wniosku za zasadny, częściowo zasadny albo niezasadny.
+
+Dziennik Ustaw
+
+– 17 –
+
+Poz. 2349
+
+4. OKOLICZNOŚCI PODLEGAJĄCE UWZGLĘDNIENIU Z URZĘDU
+
+Zwięźle o powodach uwzględnienia okoliczności
+
+5. ROZSTRZYGNIĘCIE SĄDU ODWOŁAWCZEGO
+5.1. Utrzymanie w mocy wyroku sądu pierwszej instancji
+Przedmiot utrzymania w mocy
+
+Zwięźle o powodach utrzymania w mocy
+
+5.2. Zmiana wyroku sądu pierwszej instancji
+Przedmiot i zakres zmiany
+
+Zwięźle o powodach zmiany
+
+5.3. Uchylenie wyroku sądu pierwszej instancji
+5.3.1. Przyczyna, zakres i podstawa prawna uchylenia
+
+Dziennik Ustaw
+
+– 18 –
+
+Poz. 2349
+
+☐ art. 439 k.p.k.
+Zwięźle o powodach uchylenia
+
+1.1.
+
+Konieczność przeprowadzenia na nowo przewodu w całości
+
+☐ art. 437 § 2 k.p.k.
+
+Zwięźle o powodach uchylenia
+
+2.1.
+
+Konieczność umorzenia postępowania
+
+☐ art. 437 § 2 k.p.k.
+
+Zwięźle o powodach uchylenia i umorzenia ze wskazaniem szczególnej podstawy prawnej umorzenia
+
+3.1.
+
+☐ art. 454 § 1 k.p.k.
+
+4.1.
+
+Zwięźle o powodach uchylenia
+
+5.3.2. Zapatrywania prawne i wskazania co do dalszego postępowania
+
+Dziennik Ustaw
+
+– 19 –
+
+5.4. Inne rozstrzygnięcia zawarte w wyroku
+Punkt
+rozstrzygnięcia
+z wyroku
+
+Przytoczyć okoliczności
+
+6. KOSZTY PROCESU
+Punkt
+rozstrzygnięcia
+z wyroku
+
+Przytoczyć okoliczności
+
+7. PODPIS
+
+Poz. 2349
+
+Dziennik Ustaw
+
+– 20 –
+
+Poz. 2349
+Załącznik
+Załącznik
+nr 5 nr 5
+
+WZÓR ZAŁĄCZNIKA DO FORMULARZA UZASADNIENIA WYROKU SĄDU
+WZÓR ZAŁĄCZNIKA DO FORMULARZA UZASADNIENIA WYROKU SĄDU ODWOŁAWCZEGO
+
+ODWOŁAWCZEGO
+
+Załącznik do formularza UK 2
+
+1.3. Granice zaskarżenia
+Kolejny numer załącznika
+Podmiot wnoszący apelację
+Rozstrzygnięcie, brak rozstrzygnięcia albo ustalenie,
+którego dotyczy apelacja
+
+1.3.1. Kierunek i zakres zaskarżenia
+
+☐ w całości
+☐ na korzyść
+☐ na niekorzyść
+
+☐ w części
+
+co do winy
+
+co do kary
+
+co do środka karnego lub innego rozstrzygnięcia
+albo ustalenia
+
+1.3.2. Podniesione zarzuty
+Zaznaczyć zarzuty wskazane przez strony w apelacji
+
+art. 438 pkt 1 k.p.k. – obraza przepisów prawa materialnego w zakresie kwalifikacji prawnej
+czynu przypisanego oskarżonemu
+
+art. 438 pkt 1a k.p.k. – obraza przepisów prawa materialnego w innym wypadku niż wskazany
+w art. 438 pkt 1 k.p.k., chyba że pomimo błędnej podstawy prawnej orzeczenie odpowiada prawu
+
+art. 438 pkt 2 k.p.k. – obraza przepisów postępowania, jeżeli mogła ona mieć wpływ na treść
+orzeczenia
+
+art. 438 pkt 3 k.p.k. – błąd w ustaleniach faktycznych przyjętych za podstawę orzeczenia,
+jeżeli mógł on mieć wpływ na treść tego orzeczenia
+
+art. 438 pkt 4 k.p.k. – rażąca niewspółmierność kary, środka karnego, nawiązki lub niesłusznego
+zastosowania albo niezastosowania środka zabezpieczającego, przepadku lub innego środka
+
+art. 439 k.p.k.
+
+brak zarzutów
+
+1.4. Wnioski
+
+uchylenie
+
+zmiana
+
+Dziennik Ustaw
+
+– 21 –
+
+Poz. 2349
+Załącznik nr 6
+
+Załącznik nr 6
+
+WZÓR
+FORMULARZA
+UZASADNIENIA
+WYROKUWWYDANEGO
+WZÓR
+FORMULARZA
+UZASADNIENIA
+WYROKU WYDANEGO
+POSTĘPOWANIU
+O WZNOWIENIE POSTĘPOWANIA (UWP)
+W POSTĘPOWANIU O WZNOWIENIE POSTĘPOWANIA (UWP)
+
+UZASADNIENIE
+Formularz UWP
+
+Sygnatura akt
+
+1. OZNACZENIE ORZECZENIA SĄDU
+
+2. USTALENIE FAKTÓW
+2.1.
+
+Oskarżony
+
+Fakty uznane za udowodnione
+
+Czyn przypisany lub zarzucany oskarżonemu
+
+Przy każdym czynie wskazać fakty uznane za udowodnione
+
+2.2.
+
+Oskarżony
+
+Dowód
+
+Numer karty
+
+Fakty uznane za nieudowodnione
+
+Czyn przypisany lub zarzucany oskarżonemu
+
+Przy każdym czynie wskazać fakty uznane za nieudowodnione.
+
+Dowód
+
+Numer karty
+
+Dziennik Ustaw
+
+– 22 –
+
+Poz. 2349
+
+3. OCENA DOWODÓW
+3.1.
+Lp. faktu
+z pkt 2.1
+
+Dowody będące podstawą ustalenia faktów
+
+Dowód
+
+Zwięźle o powodach uznania dowodu
+
+3.2. Dowody nieuwzględnione przy ustaleniu faktów
+(dowody, które sąd uznał za niewiarygodne oraz niemające
+znaczenia dla ustalenia faktów)
+Lp. faktu z pkt
+2.1 albo 2.2
+
+Dowód
+
+Zwięźle o powodach nieuwzględnienia dowodu
+
+4. ROZSTRZYGNIĘCIE SĄDU
+4.1. Wznowienie postępowania
+Przyczyna i zakres wznowienia
+
+Zwięźle o powodach wznowienia
+
+Podstawa prawna
+
+Dziennik Ustaw
+
+– 23 –
+
+Poz. 2349
+
+4.2. Rodzaj rozstrzygnięcia na skutek wznowienia
+4.2.1. Uchylenie orzeczenia i przekazanie sprawy do ponownego
+rozpoznania
+Przyczyna i zakres
+
+Podstawa prawna
+
+Zwięźle o powodach uchylenia orzeczenia i przekazania sprawy do ponownego rozpoznania
+
+Zapatrywania prawne i wskazania co do dalszego postępowania
+
+4.2.2. Uchylenie orzeczenia i uniewinnienie oskarżonego
+Przyczyna i zakres
+
+Podstawa prawna
+uchylenia orzeczenia
+
+Zwięźle o powodach uchylenia orzeczenia i uniewinnienia ze wskazaniem szczególnej podstawy prawnej
+uniewinnienia
+
+Dziennik Ustaw
+
+– 24 –
+
+Poz. 2349
+
+4.2.3. Uchylenie orzeczenia i umorzenie postępowania
+Podstawa prawna
+uchylenia orzeczenia
+
+Przyczyna i zakres
+
+Zwięźle o powodach uchylenia orzeczenia i umorzenia ze wskazaniem szczególnej podstawy prawnej umorzenia
+
+4.3. Inne rozstrzygnięcia zawarte w wyroku
+Punkt
+rozstrzygnięcia
+z wyroku
+
+Przytoczyć okoliczności
+
+5. KOSZTY PROCESU
+Punkt
+rozstrzygnięcia
+z wyroku
+
+Przytoczyć okoliczności
+
+6. PODPIS
+
+Dziennik Ustaw
+
+– 25 –
+
+Załącznik nr
+Poz. 2349
+Załącznik nr 7
+
+SPOSÓB WYPEŁNIANIA FORMULARZA UZASADNIENIA WYROKU SĄDU
+PIERWSZEJ INSTANCJI, W TYM WYROKU NAKAZOWEGO (UK 1)
+
+SPOSÓB WYPEŁNIANIA FORMULARZA UZASADNIENIA WYROKU SĄDU PIERWSZEJ INSTANCJI,
+W TYM WYROKU NAKAZOWEGO
+
+Formularz UK 1 jest przeznaczony do sporządzenia uzasadnienia w sprawach karnych
+i o przestępstwa karnoskarbowe rozstrzyganych przez sąd pierwszej instancji.
+W postępowaniu lustracyjnym dla celów wypełnienia formularza rubryki dotyczące oskarżonego
+należy wypełnić w odniesieniu do osoby lustrowanej, zaś rubryki dotyczące oskarżyciela
+publicznego – w odniesieniu do prokuratora występującego w postępowaniu lustracyjnym.
+W sprawach, w których wniesiono oskarżenie wzajemne, należy osobno wypełnić rubryki
+formularza w odniesieniu do oskarżyciela prywatnego – również do oskarżyciela prywatnego
+wzajemnego oraz w odniesieniu do oskarżonego – również do oskarżonego wzajemnego.
+Jeżeli wyrok nie został zredagowany w punktach, w miejscach, w których formularz nakazuje
+odwołanie się do punktu wyroku należy jednoznacznie określić opisowo właściwy element
+rozstrzygnięcia sądu.
+W wypadku, o którym mowa w art. 424 § 3 k.p.k., można wypełnić jedynie część 3-8 formularza.
+Jeżeli do wypełnienia formularza używa się oprogramowania udostępnionego przez Ministra
+Sprawiedliwości, części formularza, które nie zostały wypełnione, mogą zostać automatycznie
+usunięte z jego treści. Poza tym niedopuszczalne są modyfikacje treści zawartych we wzorze
+formularza, ani też zmiany w jego strukturze, poza możliwością powielania rubryk w przypadkach
+wskazanych poniżej.
+Należy wskazać sygnaturę akt sprawy.
+Sekcja 1. USTALENIE FAKTÓW
+Jeżeli jest to w konkretnej sprawie celowe z merytorycznego punktu widzenia i nie będzie
+miało negatywnego wpływu na czytelność uzasadnienia, można te same czyny wskazać jednokrotnie,
+odnosząc je do więcej niż jednego oskarżonego, to samo dotyczy faktów i dowodów.
+1.1. Fakty uznane za udowodnione (art. 424 § 1 pkt 1 k.p.k.)
+W podsekcji należy wskazać w poszczególnych kolumnach kolejno liczbę porządkową
+oznaczoną cyfrą arabską, personalia oskarżonego, oznaczenie czynu przypisanego oskarżonemu
+(jeżeli czynu nie przypisano, np. w wyroku uniewinniającym, to oznaczenie czynu zarzucanego
+oskarżonemu), zwięźle wskazać fakty uznane za udowodnione oraz dowód (dowody), na którego
+podstawie ustalono dany fakt, ze wskazaniem numeru karty, na której znajduje się ten dowód.
+Wskazanie czynu lub czynów przypisanych oskarżonemu lub oskarżonym przez sąd może
+nastąpić poprzez wskazanie numeru czynu z zarzutu, rozstrzygnięcia sądu, jak też w inny sposób
+niebudzący wątpliwości co do identyfikacji konkretnego czynu.
+
+Dziennik Ustaw
+
+– 26 –
+
+Poz. 2349
+
+Dopuszczalne jest w razie potrzeby powielanie wierszy w ramach tej podsekcji.
+1.2. Fakty uznane za nieudowodnione (art. 424 § 1 pkt 1 k.p.k.)
+W podsekcji należy wskazać w poszczególnych kolumnach kolejno liczbę porządkową
+oznaczoną cyfrą arabską, personalia oskarżonego, oznaczenie czynu przypisanego oskarżonemu
+(jeżeli czynu nie przypisano, np. w wyroku uniewinniającym, to oznaczenie czynu zarzucanego
+oskarżonemu), zwięźle wskazać fakty uznane za nieudowodnione oraz dowód (dowody), który odnosi
+się do danego faktu uznanego za nieudowodniony, ze wskazaniem numeru karty, na której znajduje
+się ten dowód.
+Jeżeli dana teza dowodowa nie była przedmiotem dowodzenia przy pomocy jakiegokolwiek
+dowodu, przy wskazaniu faktu uznanego za nieudowodniony w kolumnie „Dowód” należy zamieścić
+wzmiankę o braku dowodu (nieprzeprowadzenie dowodu w celu wykazania tezy dowodowej
+sformułowanej przez stronę twierdzącą o istnieniu danego faktu objętego tą tezą).
+Wskazanie czynu lub czynów przypisanych oskarżonemu lub oskarżonym przez sąd może
+nastąpić poprzez wskazanie numeru czynu z zarzutu, rozstrzygnięcia sądu, jak też w inny sposób
+niebudzący wątpliwości co do identyfikacji konkretnego czynu.
+Dopuszczalne jest w razie potrzeby powielanie wierszy w ramach tej podsekcji.
+Sekcja 2. OCENA DOWODÓW
+Jeżeli sąd uznał dany dowód za zasługujący na wiarę jedynie w części, należy ten dowód
+wymienić zarówno w podsekcji dotyczącej dowodów będących podstawą ustalenia faktów, jak i w
+podsekcji dotyczącej dowodów nieuwzględnionych przy ustaleniu faktów, wskazując w tej samej
+rubryce (obok określenia dowodu) w sposób wyraźny i jednoznaczny, w jakiej części dowód został
+uznany za zasługujący na wiarę albo na tę wiarę nie zasługuje.
+Jeżeli jest to w konkretnej sprawie celowe z merytorycznego punktu widzenia i nie będzie
+miało negatywnego wpływu na czytelność uzasadnienia, możliwe jest ponumerowanie faktów, o
+których mowa w sekcji 1, a w sekcji niniejszej odwołanie się do tej numeracji przy omawianiu
+wiarygodności lub niewiarygodności dowodów.
+2.1. Dowody będące podstawą ustalenia faktów (art. 424 § 1 pkt 1 k.p.k., art. 424 § 2 k.p.k.)
+Należy wskazać w poszczególnych kolumnach kolejno liczbę porządkową oznaczoną cyfrą
+arabską odnoszącą się do faktu określonego w podsekcji 1.1, zwięzłe oznaczenie dowodu oraz zwięźle
+(w miarę możliwości w postaci równoważników zdań) wskazać powody uznania dowodu.
+W razie gdy jeden dowód odnosi się do więcej niż jednego faktu, dopuszczalne jest
+jednokrotne omówienie powodów uznania dowodu ze wskazaniem wszystkich faktów, do których się
+on odnosi.
+Dopuszczalne jest w razie potrzeby powielanie wierszy w ramach tej podsekcji.
+2.2. Dowody nieuwzględnione przy ustaleniu faktów (dowody, które sąd uznał za niewiarygodne
+oraz niemające znaczenia dla ustalenia faktów) (art. 424 § 1 pkt 1 k.p.k.)
+
+Dziennik Ustaw
+
+– 27 –
+
+Poz. 2349
+
+Należy wskazać w poszczególnych kolumnach kolejno liczbę porządkową oznaczoną cyfrą
+arabską odnoszącą się do faktu określonego w sekcji 1, zwięzłe oznaczenie dowodu oraz zwięźle
+(w miarę możliwości w postaci równoważników zdań) wskazać powody nieuwzględnienia dowodu
+(uznania dowodu przez sąd za niewiarygodny lub niemający znaczenia dla ustalenia faktów).
+W razie gdy jeden dowód odnosi się do więcej niż jednego faktu, dopuszczalne jest
+jednokrotne omówienie powodów nieuwzględnienia dowodu ze wskazaniem wszystkich faktów, do
+których się on odnosi.
+Dopuszczalne jest w razie potrzeby powielanie wierszy w ramach tej podsekcji.
+Sekcja 3. PODSTAWA PRAWNA WYROKU (art. 424 § 1 pkt 2 k.p.k.)
+W podsekcji 3.1 należy wstawić w kratce symbol „x”, gdy sąd w wyroku skazującym albo
+warunkowo umarzającym potwierdził dokonanie czynu zarzucanego aktem oskarżenia i przyjętą dla
+niego kwalifikację prawną (podstawa prawna zgodna ze wskazaną w akcie oskarżenia).
+Wskazanie czynu przypisanego może nastąpić poprzez wskazanie numeru, pod jakim został
+opisany w wyroku, jak też w inny sposób niebudzący wątpliwości co do identyfikacji konkretnego
+czynu.
+Przy każdym czynie lub czynach przypisanych należy wymienić oskarżonego lub oskarżonych,
+którzy go popełnili.
+Należy również zwięźle (w miarę możliwości w postaci równoważników zdań) wskazać
+powody przyjętej kwalifikacji prawnej.
+Dopuszczalne jest w razie potrzeby powielanie wierszy w ramach tej podsekcji.
+W podsekcji 3.2 należy wstawić w kratce symbol „x”, gdy sąd dokonał w wyroku skazującym
+albo warunkowo umarzającym zmiany kwalifikacji prawnej czynu zarzucanego (podstawa prawna
+niezgodna ze wskazaną w akcie oskarżenia).
+Wskazanie czynu przypisanego może nastąpić poprzez wskazanie numeru, pod jakim został
+opisany w wyroku, jak też w inny sposób niebudzący wątpliwości co do identyfikacji konkretnego
+czynu.
+Przy każdym czynie lub czynach przypisanych należy wymienić oskarżonego lub oskarżonych,
+którzy go popełnili.
+Należy również zwięźle (w miarę możliwości w postaci równoważników zdań) wskazać
+powody przyjętej kwalifikacji prawnej.
+Dopuszczalne jest w razie potrzeby powielanie wierszy w ramach tej podsekcji.
+W podsekcji 3.3 należy wstawić w kratce symbol „x”, gdy sąd warunkowo umorzył
+postępowanie karne.
+
+Dziennik Ustaw
+
+– 28 –
+
+Poz. 2349
+
+Wskazanie czynu przypisanego może nastąpić poprzez wskazanie numeru, pod jakim został
+opisany w wyroku, jak też w inny sposób niebudzący wątpliwości co do identyfikacji konkretnego
+czynu.
+Przy każdym czynie lub czynach przypisanych należy wymienić oskarżonego lub oskarżonych,
+którzy go popełnili.
+Należy również zwięźle (w miarę możliwości w postaci równoważników zdań) wskazać
+wyjaśnienie zaistnienia przesłanek ustawowych warunkowego umorzenia postępowania (podstawy
+prawnej) oraz powody warunkowego umorzenia postępowania.
+Dopuszczalne jest w razie potrzeby powielanie wierszy w ramach tej podsekcji.
+W podsekcji 3.4 należy wstawić w kratce symbol „x”, gdy sąd umorzył postępowanie karne.
+Wskazanie czynu, w którego zakresie umorzono postępowanie, może nastąpić poprzez
+wskazanie numeru, pod jakim został opisany w wyroku, jak też w inny sposób niebudzący wątpliwości
+co do identyfikacji konkretnego czynu.
+Przy każdym czynie lub czynach należy wymienić oskarżonego lub oskarżonych, do których
+odnosi się umorzenie postępowania.
+Należy również zwięźle (w miarę możliwości w postaci równoważników zdań) wskazać
+wyjaśnienie zaistnienia przesłanek ustawowych umorzenia postępowania oraz powody umorzenia
+postępowania.
+Dopuszczalne jest w razie potrzeby powielanie wierszy w ramach tej podsekcji.
+W podsekcji 3.5 należy wstawić w kratce symbol „x”, gdy sąd uniewinnił oskarżonego od
+popełnienia zarzuconego mu czynu.
+Wskazanie czynu, od którego popełnienia oskarżonego uniewinniono, może nastąpić poprzez
+wskazanie numeru, pod jakim został opisany w wyroku, jak też w inny sposób niebudzący wątpliwości
+co do identyfikacji konkretnego czynu.
+Przy każdym czynie lub czynach należy wymienić oskarżonego lub oskarżonych, do których
+odnosi się uniewinnienie.
+Należy również zwięźle (w miarę możliwości w postaci równoważników zdań) wskazać
+wyjaśnienie podstawy prawnej oraz powody uniewinnienia.
+Dopuszczalne jest w razie potrzeby powielanie wierszy w ramach tej podsekcji.
+Sekcja 4. KARY, ŚRODKI KARNE, PRZEPADEK, ŚRODKI KOMPENSACYJNE I ŚRODKI ZWIĄZANE
+Z PODDANIEM SPRAWCY PRÓBIE (art. 424 § 2 k.p.k.)
+W sekcji należy wskazać w poszczególnych kolumnach kolejno personalia oskarżonego, punkt
+rozstrzygnięcia z wyroku, punkt z wyroku odnoszący się do przypisanego czynu, w związku z którym
+orzeczono dany środek, oraz zwięźle (w miarę możliwości w postaci równoważników zdań) przytoczyć
+okoliczności, które sąd miał na względzie przy wyborze i wymiarze kary (zwłaszcza przy zastosowaniu
+
+Dziennik Ustaw
+
+– 29 –
+
+Poz. 2349
+
+nadzwyczajnego złagodzenia lub obostrzenia kary), środków karnych oraz zastosowaniu przepadku,
+środków kompensacyjnych i środków związanych z poddaniem sprawcy próbie. W tym ostatnim
+wypadku należy także uzasadnić długość przyjętego okresu próby oraz nałożone obowiązki, oddanie
+pod dozór itd.
+W kolumnie trzeciej chodzi o czyn, za popełnienie którego orzeczono daną karę, środek
+karny, przepadek, środek kompensacyjny lub środek związany z poddaniem sprawcy próbie.
+Wskazanie czynu lub czynów przypisanych oskarżonemu lub oskarżonym przez sąd może nastąpić
+poprzez wskazanie numeru czynu z aktu oskarżenia, jak też w inny sposób niebudzący wątpliwości co
+do identyfikacji konkretnego czynu.
+Dopuszczalne jest w razie potrzeby powielanie wierszy w ramach tej sekcji.
+Sekcja 5. INNE ROZSTRZYGNIĘCIA ZAWARTE W WYROKU (art. 424 § 2 k.p.k.)
+W sekcji należy wskazać w poszczególnych kolumnach kolejno personalia oskarżonego, punkt
+rozstrzygnięcia z wyroku, punkt z wyroku odnoszący się do przypisanego czynu, w związku z którym
+orzeczono dany środek, oraz zwięźle (w miarę możliwości w postaci równoważników zdań) przytoczyć
+okoliczności, które sąd miał na względzie przy zastosowaniu innych rozstrzygnięć, np. co do środka
+zabezpieczającego, zaliczenia na poczet kary i środka karnego okresów stosowanych środków
+zapobiegawczych, dowodów rzeczowych.
+W kolumnie trzeciej chodzi o czyn, w związku z popełnieniem którego wydano inne
+rozstrzygnięcie zawarte w wyroku. Wskazanie czynu lub czynów przypisanych oskarżonemu lub
+oskarżonym przez sąd może nastąpić poprzez wskazanie numeru czynu z aktu oskarżenia, jak też w
+inny sposób niebudzący wątpliwości co do identyfikacji konkretnego czynu.
+Dopuszczalne jest w razie potrzeby powielanie wierszy w ramach tej sekcji.
+Sekcja 6. INNE ZAGADNIENIA
+W sekcji można odnieść się, w miarę potrzeby, do innych kwestii mających znaczenie dla
+rozstrzygnięcia, a niewyjaśnionych w innych częściach uzasadnienia, w tym do wyjaśnienia, dlaczego
+sąd nie zastosował określonej instytucji prawa karnego materialnego (której zastosowanie jest
+obligatoryjne bądź fakultatywne), zwłaszcza w przypadku wnioskowania orzeczenia takiej instytucji
+przez stronę. Chodzi tu w szczególności o niezastosowanie wnioskowanej lub wskazywanej w trybie
+art. 399 § 1 k.p.k. kwalifikacji prawnej czynu, nadzwyczajnego złagodzenia kary lub nadzwyczajnego
+obostrzenia kary, środka probacyjnego itd.
+Sekcja 7. KOSZTY PROCESU
+W sekcji należy wskazać w poszczególnych kolumnach kolejno personalia oskarżonego, punkt
+rozstrzygnięcia z wyroku dotyczący kosztów procesu oraz przytoczyć okoliczności, które sąd miał na
+względzie przy rozstrzyganiu o kosztach.
+Należy wskazać przyczyny, dla których sąd zasądził koszty procesu od stron, a w razie
+występowania więcej niż jednego oskarżonego lub oskarżyciela, czym kierował się, zasądzając koszty
+w takim, a nie innym stosunku od poszczególnych uczestników. W wypadku zasądzenia konkretnych
+
+Dziennik Ustaw
+
+– 30 –
+
+Poz. 2349
+
+kwot w rozstrzygnięciu o kosztach należy wskazać podstawy do wyliczenia konkretnych kwot w takiej,
+a nie innej wysokości.
+W wypadku całkowitego albo częściowego zwolnienia od poniesienia kosztów procesu należy
+uzasadnić powód takiego zwolnienia oraz wykazać zaistnienie ustawowych przesłanek do
+zastosowania zwolnienia. Całkowite albo częściowe zwolnienie od kosztów powinno być
+poprzedzone analizą sytuacji majątkowej osoby zwolnionej oraz jej możliwości zarobkowych.
+Dopuszczalne jest w razie potrzeby powielanie wierszy w ramach tej sekcji.
+Sekcja 8. PODPIS
+Sędzia orzekający jednoosobowo albo członkowie składu orzekającego składają podpisy na
+wypełnionym formularzu po jego wydrukowaniu.
+
+Załącznik nr 8
+Dziennik Ustaw
+
+– 31 –
+SPOSÓB WYPEŁNIANIA FORMULARZA
+UZASADNIENIA WYROKU SĄDUPoz. 2349
+Załącznik nr 8
+PIERWSZEJ INSTANCJI – WYROKU WYDANEGO W POSTĘPOWANIU,
+
+O KTÓRYM MOWA W ROZDZIALE 58 USTAWY Z DNIA 6 CZERWCA 1997 R. –
+
+SPOSÓB WYPEŁNIANIA FORMULARZA UZASADNIENIA WYROKU SĄDU PIERWSZEJ INSTANCJI –
+KODEKS
+POSTĘPOWANIA
+KARNEGO
+(UWO)
+WYROKU WYDANEGO
+W POSTĘPOWANIU,
+O KTÓRYM
+MOWA W
+ROZDZIALE 58 USTAWY
+Z DNIA 6 CZERWCA 1997 R. – KODEKS POSTĘPOWANIA KARNEGO
+
+Formularz UWO jest przeznaczony do sporządzenia uzasadnienia w sprawach, o których mowa
+w rozdziale 58 k.p.k.
+Jeżeli wyrok nie został zredagowany w punktach, w miejscach, w których formularz nakazuje
+odwołanie się do punktu wyroku należy jednoznacznie określić opisowo właściwy element
+rozstrzygnięcia sądu.
+Jeżeli do wypełnienia formularza używa się oprogramowania udostępnionego przez Ministra
+Sprawiedliwości, części formularza, które nie zostały wypełnione, mogą zostać automatycznie
+usunięte z jego treści. Poza tym niedopuszczalne są modyfikacje treści zawartych we wzorze
+formularza, ani też zmiany w jego strukturze, poza możliwością powielania rubryk w przypadkach
+wskazanych poniżej.
+Należy wskazać sygnaturę akt sprawy.
+Sekcja 1. WNIOSKODAWCA
+Należy wskazać podmiot, który domaga się odszkodowania za poniesioną szkodę lub
+zadośćuczynienia za doznaną krzywdę.
+Sekcja 2. ZWIĘZŁE PRZEDSTAWIENIE ZGŁOSZONEGO ŻĄDANIA
+W sekcji należy zwięźle (w miarę możliwości w postaci równoważników zdań) przedstawić
+istotę (kwotę roszczenia, wysokość odsetek i sposób ich obliczania) żądania wnioskodawcy.
+W wierszu 3 należy przedstawić żądanie innego rodzaju niż kwota dochodzonego
+odszkodowania lub zadośćuczynienia oraz odsetki od tych kwot.
+Dopuszczalne jest w razie potrzeby powielanie wierszy w ramach tej sekcji.
+Sekcja 3. USTALENIE FAKTÓW
+W sekcji należy wskazać kolejną liczbę porządkową oznaczoną cyfrą arabską, zwięźle fakty
+uznane za udowodnione oraz fakty uznane za nieudowodnione, a także dowód (dowody), który
+odnosi się do danego faktu uznanego za udowodniony albo nieudowodniony, ze wskazaniem numeru
+karty, na której znajduje się ten dowód.
+Jeżeli dana teza dowodowa nie była przedmiotem dowodzenia przy pomocy jakiegokolwiek
+dowodu, przy wskazaniu faktu uznanego za nieudowodniony w kolumnie „Dowód” należy zamieścić
+
+Dziennik Ustaw
+
+– 32 –
+
+Poz. 2349
+
+wzmiankę o braku dowodu (nieprzeprowadzenie dowodu w celu wykazania tezy dowodowej
+sformułowanej przez stronę twierdzącą o istnieniu danego faktu objętego tą tezą).
+Dopuszczalne jest w razie potrzeby powielanie wierszy w ramach tej sekcji.
+Sekcja 4. OCENA DOWODÓW
+Jeżeli sąd uznał dany dowód za zasługujący na wiarę jedynie w części, należy ten dowód
+wymienić zarówno w podsekcji dotyczącej dowodów będących podstawą ustalenia faktów, jak
+i w podsekcji dotyczącej dowodów nieuwzględnionych przy ustaleniu faktów, wskazując w tej samej
+rubryce (obok określenia dowodu) w sposób wyraźny i jednoznaczny, w jakiej części dowód został
+uznany za zasługujący na wiarę albo na tę wiarę nie zasługuje.
+Jeżeli jest to w konkretnej sprawie celowe z merytorycznego punktu widzenia i nie będzie
+miało negatywnego wpływu na czytelność uzasadnienia, możliwe jest ponumerowanie faktów,
+o których mowa w sekcji 3, a w sekcji niniejszej odwołanie się do tej numeracji przy omawianiu
+wiarygodności lub niewiarygodności dowodów.
+4.1. Dowody będące podstawą ustalenia faktów (art. 424 § 1 pkt 1 k.p.k., art. 424 § 2 k.p.k.)
+Należy wskazać w poszczególnych kolumnach kolejno liczbę porządkową oznaczoną cyfrą
+arabską odnoszącą się do faktu określonego w podsekcji 3.1, zwięzłe oznaczenie dowodu oraz zwięźle
+(w miarę możliwości w postaci równoważników zdań) wskazać powody uznania dowodu.
+W razie gdy jeden dowód odnosi się do więcej niż jednego faktu, dopuszczalne jest
+jednokrotne omówienie powodów uznania dowodu ze wskazaniem wszystkich faktów, do których się
+on odnosi.
+Dopuszczalne jest w razie potrzeby powielanie wierszy w ramach tej podsekcji.
+4.2. Dowody nieuwzględnione przy ustaleniu faktów (dowody, które sąd uznał za niewiarygodne
+oraz niemające znaczenia dla ustalenia faktów) (art. 424 § 1 pkt 1 k.p.k.)
+Należy wskazać w poszczególnych kolumnach kolejno liczbę porządkową oznaczoną cyfrą
+arabską odnoszącą się do faktu określonego w sekcji 3, zwięzłe oznaczenie dowodu oraz zwięźle
+(w miarę możliwości w postaci równoważników zdań) wskazać powody nieuwzględnienia dowodu
+(uznania dowodu przez sąd za niewiarygodny lub niemający znaczenia dla ustalenia faktów).
+W razie gdy jeden dowód odnosi się do więcej niż jednego faktu, dopuszczalne jest
+jednokrotne omówienie powodów nieuwzględnienia dowodu ze wskazaniem wszystkich faktów, do
+których się on odnosi.
+Dopuszczalne jest w razie potrzeby powielanie wierszy w ramach tej podsekcji.
+Sekcja 5. PODSTAWA PRAWNA
+Należy wskazać podstawę prawną (z podaniem przepisów ustawy) rozstrzygnięcia
+w przedmiocie kwoty głównej odszkodowania lub zadośćuczynienia oraz odsetek od tych kwot, jak
+również innych rozstrzygnięć będących przedmiotem żądania oraz zwięźle przedstawić powody
+przyjęcia takiej podstawy prawnej.
+
+Dziennik Ustaw
+
+– 33 –
+
+Poz. 2349
+
+Dopuszczalne jest w razie potrzeby powielanie wierszy w ramach tej sekcji.
+Sekcja 6. ROZSTRZYGNIĘCIE SĄDU W PRZEDMIOCIE ŻĄDANIA
+Należy wskazać zwięźle (w miarę możliwości w postaci równoważników zdań) powody
+rozstrzygnięcia w przedmiocie kwoty głównej odszkodowania lub zadośćuczynienia oraz odsetek
+od tych kwot, jak również innych rozstrzygnięć będących przedmiotem żądania.
+Dopuszczalne jest w razie potrzeby powielanie wierszy w ramach tej sekcji.
+Sekcja 7. INNE ROZSTRZYGNIĘCIA ZAWARTE W WYROKU
+W sekcji należy wskazać w poszczególnych kolumnach kolejno liczbę porządkową oznaczoną
+cyfrą arabską, punkt rozstrzygnięcia z wyroku oraz zwięźle (w miarę możliwości w postaci
+równoważników zdań) wskazać powody innych rozstrzygnięć z wyroku.
+Dopuszczalne jest w razie potrzeby powielanie wierszy w ramach tej sekcji.
+Sekcja 8. KOSZTY PROCESU
+W sekcji należy wskazać w poszczególnych kolumnach kolejno punkt rozstrzygnięcia z wyroku
+dotyczący kosztów procesu oraz przytoczyć okoliczności, które sąd miał na względzie przy
+rozstrzyganiu o kosztach.
+Należy wskazać przyczyny, dla których sąd zasądził koszty procesu. W wypadku zasądzenia
+konkretnych kwot w rozstrzygnięciu o kosztach należy wskazać podstawy do wyliczenia konkretnych
+kwot w takiej, a nie innej wysokości.
+W wypadku całkowitego albo częściowego zwolnienia od poniesienia kosztów procesu należy
+uzasadnić powód takiego zwolnienia oraz wykazać zaistnienie ustawowych przesłanek do
+zastosowania zwolnienia. Całkowite albo częściowe zwolnienie od kosztów powinno być
+poprzedzone analizą sytuacji majątkowej osoby zwolnionej oraz jej możliwości zarobkowych.
+Dopuszczalne jest w razie potrzeby powielanie wierszy w ramach tej sekcji.
+Sekcja 9. PODPIS
+Sędzia orzekający jednoosobowo albo członkowie składu orzekającego składają podpisy na
+wypełnionym formularzu po jego wydrukowaniu.
+
+Dziennik Ustaw
+
+– 34 –
+
+Załącznik Poz.
+nr 9 2349
+Załącznik nr 9
+
+SPOSÓB WYPEŁNIANIA FORMULARZA UZASADNIENIA WYROKU SĄDU
+PIERWSZEJ INSTANCJI – WYROKU ŁĄCZNEGO (UWŁ)
+
+SPOSÓB WYPEŁNIANIA FORMULARZA UZASADNIENIA WYROKU SĄDU PIERWSZEJ INSTANCJI
+– WYROKU ŁĄCZNEGO
+
+Formularz UWŁ jest przeznaczony do sporządzenia uzasadnienia w sprawach o wydanie wyroku
+łącznego.
+Jeżeli wyrok nie został zredagowany w punktach, w miejscach, w których formularz nakazuje
+odwołanie się do punktu wyroku należy jednoznacznie określić opisowo właściwy element
+rozstrzygnięcia sądu.
+W wypadku, o którym mowa w art. 424 § 3 k.p.k., można wypełnić jedynie część 3-8 formularza.
+Jeżeli do wypełnienia formularza używa się oprogramowania udostępnionego przez Ministra
+Sprawiedliwości, części formularza, które nie zostały wypełnione, mogą zostać automatycznie
+usunięte z jego treści. Poza tym niedopuszczalne są modyfikacje treści zawartych we wzorze
+formularza, ani też zmiany w jego strukturze, poza możliwością powielania rubryk w przypadkach
+wskazanych poniżej.
+Należy wskazać sygnaturę akt sprawy.
+Sekcja 1. USTALENIE FAKTÓW
+W podsekcji 1.1 należy wskazać w poszczególnych kolumnach w odniesieniu do każdego
+wyroku wydanego wobec skazanego kolejno sąd, który wydał wyrok albo wyrok łączny, datę wyroku
+albo wyroku łącznego oraz sygnaturę akt sprawy.
+Dopuszczalne jest w razie potrzeby powielanie wierszy w ramach tej podsekcji.
+W podsekcji 1.2 należy wskazać kolejną liczbę porządkową oznaczoną cyfrą arabską, zwięźle
+fakty uznane za udowodnione oraz fakty uznane za nieudowodnione, czyny, do których się odnoszą,
+a także dowód (dowody), który odnosi się do danego faktu uznanego za udowodniony albo
+nieudowodniony, ze wskazaniem numeru karty, na której znajduje się ten dowód.
+Jeżeli dana teza dowodowa nie była przedmiotem dowodzenia przy pomocy jakiegokolwiek
+dowodu, przy wskazaniu faktu uznanego za nieudowodniony w kolumnie „Dowód” należy zamieścić
+wzmiankę o braku dowodu (nieprzeprowadzenie dowodu w celu wykazania tezy dowodowej
+sformułowanej przez stronę twierdzącą o istnieniu danego faktu objętego tą tezą).
+Dopuszczalne jest w razie potrzeby powielanie wierszy w ramach tej podsekcji.
+Sekcja 2. OCENA DOWODÓW
+Jeżeli sąd uznał dany dowód za zasługujący na wiarę jedynie w części, należy ten dowód
+wymienić zarówno w podsekcji dotyczącej dowodów będących podstawą ustalenia faktów, jak
+i w podsekcji dotyczącej dowodów nieuwzględnionych przy ustaleniu faktów, wskazując w tej samej
+
+Dziennik Ustaw
+
+– 35 –
+
+Poz. 2349
+
+rubryce (obok określenia dowodu) w sposób wyraźny i jednoznaczny, w jakiej części dowód został
+uznany za zasługujący na wiarę albo na tę wiarę nie zasługuje.
+Jeżeli jest to w konkretnej sprawie celowe z merytorycznego punktu widzenia i nie będzie
+miało negatywnego wpływu na czytelność uzasadnienia, możliwe jest ponumerowanie faktów,
+o których mowa w sekcji 1, a w sekcji niniejszej odwołanie się do tej numeracji przy omawianiu
+wiarygodności lub niewiarygodności dowodów.
+2.1. Dowody będące podstawą ustalenia faktów (art. 424 § 1 pkt 1 k.p.k., art. 424 § 2 k.p.k.)
+Należy wskazać w poszczególnych kolumnach kolejno liczbę porządkową oznaczoną cyfrą
+arabską odnoszącą się do faktu określonego w podsekcji 1.2.1, zwięzłe oznaczenie dowodu oraz
+zwięźle (w miarę możliwości w postaci równoważników zdań) wskazać powody uznania dowodu.
+W razie gdy jeden dowód odnosi się do więcej niż jednego faktu, dopuszczalne jest
+jednokrotne omówienie powodów uznania dowodu ze wskazaniem wszystkich faktów, do których się
+on odnosi.
+Dopuszczalne jest w razie potrzeby powielanie wierszy w ramach tej podsekcji.
+2.2. Dowody nieuwzględnione przy ustaleniu faktów (dowody, które sąd uznał za niewiarygodne
+oraz niemające znaczenia dla ustalenia faktów) (art. 424 § 1 pkt 1 k.p.k.)
+Należy wskazać w poszczególnych kolumnach kolejno liczbę porządkową oznaczoną cyfrą
+arabską odnoszącą się do faktu określonego w podsekcji 1.2, zwięzłe oznaczenie dowodu oraz zwięźle
+(w miarę możliwości w postaci równoważników zdań) wskazać powody nieuwzględnienia dowodu
+(uznania dowodu przez sąd za niewiarygodny lub niemający znaczenia dla ustalenia faktów).
+W razie gdy jeden dowód odnosi się do więcej niż jednego faktu, dopuszczalne jest
+jednokrotne omówienie powodów nieuwzględnienia dowodu ze wskazaniem wszystkich faktów, do
+których się on odnosi.
+Dopuszczalne jest w razie potrzeby powielanie wierszy w ramach tej podsekcji.
+Sekcja 3. PODSTAWA KARY ŁĄCZNEJ
+W sekcji należy wskazać sąd, który wydał wyrok albo wyrok łączny, datę wyroku albo wyroku
+łącznego oraz sygnaturę akt sprawy, jak również wskazać kary i środki karne podlegające łączeniu.
+Jeżeli wskutek zastosowanych przepisów prawa materialnego dla określenia kar lub środków
+karnych podlegających łączeniu ma znaczenie czas popełnienia czynu, za który orzeczono karę lub
+środek karny, czas ten można – w razie potrzeby – wskazać również w kolumnie drugiej, obok daty
+wydania wyroku albo wyroku łącznego, z wyraźnym zaznaczeniem, że chodzi o czas popełnienia
+czynu.
+Dopuszczalne jest w razie potrzeby powielanie wierszy w ramach tej sekcji.
+Należy również zwięźle (w miarę możliwości w postaci równoważników zdań) wypowiedzieć
+się o powodach połączenia kar z wyjaśnieniem podstawy prawnej.
+
+Dziennik Ustaw
+
+– 36 –
+
+Poz. 2349
+
+Sekcja 4. WYMIAR KARY
+Należy wskazać okoliczności, które sąd uwzględnił przy wymiarze kary łącznej.
+Sekcja 5. WYMIAR ŚRODKA KARNEGO
+Należy wskazać okoliczności, które sąd uwzględnił przy wymiarze środka karnego.
+Sekcja 6. INNE ROZSTRZYGNIĘCIA ZAWARTE W WYROKU ŁĄCZNYM
+W sekcji należy wskazać w poszczególnych kolumnach kolejno liczbę porządkową oznaczoną
+cyfrą arabską, punkt rozstrzygnięcia z wyroku oraz zwięźle (w miarę możliwości w postaci
+równoważników zdań) wskazać powody innych rozstrzygnięć z wyroku łącznego, w tym umorzenia
+postępowania czy zaliczenia okresów na poczet kary łącznej.
+Dopuszczalne jest w razie potrzeby powielanie wierszy w ramach tej sekcji.
+Sekcja 7. KOSZTY PROCESU
+W sekcji należy wskazać w poszczególnych kolumnach kolejno punkt rozstrzygnięcia z wyroku
+dotyczący kosztów procesu oraz przytoczyć okoliczności, które sąd miał na względzie przy
+rozstrzyganiu o kosztach.
+Należy wskazać przyczyny, dla których sąd zasądził koszty procesu. W wypadku zasądzenia
+konkretnych kwot w rozstrzygnięciu o kosztach należy wskazać podstawy do wyliczenia konkretnych
+kwot w takiej, a nie innej wysokości.
+W wypadku całkowitego albo częściowego zwolnienia od poniesienia kosztów procesu należy
+uzasadnić powód takiego zwolnienia oraz wykazać zaistnienie ustawowych przesłanek do
+zastosowania zwolnienia. Całkowite albo częściowe zwolnienie od kosztów powinno być
+poprzedzone analizą sytuacji majątkowej osoby zwolnionej oraz jej możliwości zarobkowych.
+Dopuszczalne jest w razie potrzeby powielanie wierszy w ramach tej sekcji.
+Sekcja 8. PODPIS
+Sędzia orzekający jednoosobowo albo członkowie składu orzekającego składają podpisy na
+wypełnionym formularzu po jego wydrukowaniu.
+
+Dziennik Ustaw
+
+– 37 –
+
+Załącznik nrPoz.
+10 2349
+Załącznik nr 10
+
+SPOSÓB WYPEŁNIANIA FORMULARZA UZASADNIENIA WYROKU SĄDU
+
+ODWOŁAWCZEGO
+(UK 2) ORAZUZASADNIENIA
+ZAŁĄCZNIKA
+DO TEGO
+SPOSÓB
+WYPEŁNIANIA FORMULARZA
+WYROKU
+SĄDUFORMULARZA
+ODWOŁAWCZEGO
+ORAZ ZAŁĄCZNIKA DO TEGO FORMULARZA
+Formularz UK 2 jest przeznaczony do sporządzenia uzasadnienia w sprawach karnych
+i o przestępstwa karnoskarbowe rozstrzyganych przez sąd drugiej instancji.
+W postępowaniu lustracyjnym dla celów wypełnienia formularza rubryki dotyczące oskarżonego
+należy wypełnić w odniesieniu do osoby lustrowanej, zaś rubryki dotyczące oskarżyciela
+publicznego – w odniesieniu do prokuratora występującego w postępowaniu lustracyjnym.
+Jeżeli wyrok nie został zredagowany w punktach, w miejscach, w których formularz nakazuje
+odwołanie się do punktu wyroku należy jednoznacznie określić opisowo właściwy element
+rozstrzygnięcia sądu.
+Jeżeli jest to w konkretnej sprawie celowe z merytorycznego punktu widzenia i nie będzie miało
+negatywnego wpływu na czytelność uzasadnienia, a treść zaskarżenia pochodząca od różnych
+podmiotów jest zbieżna, możliwe jest zbiorcze przedstawienie treści zaskarżenia oraz stanowiska
+sądu odwoławczego wobec zgłoszonych zarzutów i wniosków.
+Jeżeli do wypełnienia formularza używa się oprogramowania udostępnionego przez Ministra
+Sprawiedliwości, części formularza, które nie zostały wypełnione, mogą zostać automatycznie
+usunięte z jego treści. Poza tym niedopuszczalne są modyfikacje treści zawartych we wzorze
+formularza, ani też zmiany w jego strukturze, poza możliwością powielania rubryk w przypadkach
+wskazanych poniżej.
+Należy wskazać sygnaturę akt sprawy.
+Do każdego formularza dołącza się załącznik. Należy podać liczbę załączników liczbą arabską.
+Sekcja 1. CZĘŚĆ WSTĘPNA
+1.1. Oznaczenie wyroku sądu pierwszej instancji
+Należy wskazać oznaczenie wyroku sądu pierwszej instancji, datę jego wydania, sąd, który
+go wydał, oraz sygnaturę akt sprawy.
+1.2. Podmioty wnoszące apelację
+W podsekcji 1.2 należy zaznaczyć symbolem „x” wszystkie podmioty, które wniosły apelacje.
+Jeżeli apelacje wniosły te same podmioty (np. dwóch oskarżonych), należy zaznaczyć ten podmiot.
+Jeżeli apelację wniósł pełnomocnik, należy zaznaczyć podmiot, który jest przez niego
+reprezentowany.
+1.3. Granice zaskarżenia
+1.3.1. Kierunek i zakres zaskarżenia (art. 425 § 2-4 k.p.k.)
+
+Dziennik Ustaw
+
+– 38 –
+
+Poz. 2349
+
+W podsekcji 1.3.1 należy zaznaczyć symbolem „x” kierunek i zakres zaskarżenia
+w odniesieniu do wszystkich wniesionych apelacji.
+1.3.2. Podniesione zarzuty
+W podsekcji 1.3.2 należy zaznaczyć symbolem „x” zarzuty wskazane przez strony w apelacji
+(art. 427 § 2 k.p.k.) w odniesieniu do wszystkich wniesionych apelacji. Jeżeli zarzuty nie zostały
+określone, należy zaznaczyć symbolem „x” rubrykę „brak zarzutów”.
+1.4. Wnioski
+W podsekcji 1.4 należy zaznaczyć symbolem „x” wnioski w odniesieniu do wszystkich
+wniesionych apelacji.
+Sekcja 2. USTALENIE FAKTÓW W ZWIĄZKU Z DOWODAMI PRZEPROWADZONYMI PRZEZ SĄD
+ODWOŁAWCZY
+Dotyczy ustalenia faktów w związku z dowodami przeprowadzonymi przez sąd odwoławczy,
+zarówno w odniesieniu do oceny przeprowadzonych przez sąd odwoławczy dowodów, jak
+i odmiennej oceny dowodów przeprowadzonych przez sąd pierwszej instancji, dokonanej przez sąd
+odwoławczy.
+2.1. Ustalenie faktów
+Jeżeli jest to w konkretnej sprawie celowe z merytorycznego punktu widzenia i nie będzie
+miało negatywnego wpływu na czytelność uzasadnienia, można te same czyny wskazać jednokrotnie,
+odnosząc je do więcej niż jednego oskarżonego, to samo dotyczy faktów i dowodów.
+2.1.1. Fakty uznane za udowodnione
+W podsekcji należy wskazać w poszczególnych kolumnach kolejno liczbę porządkową
+oznaczoną cyfrą arabską, personalia oskarżonego, zwięźle wskazać fakty uznane za udowodnione,
+czyny, do których się odnoszą oraz dowód (dowody), na którego podstawie ustalono dany fakt, ze
+wskazaniem numeru karty, na której znajduje się ten dowód.
+Dopuszczalne jest w razie potrzeby powielanie wierszy w ramach tej podsekcji.
+2.1.2. Fakty uznane za nieudowodnione
+W podsekcji należy wskazać w poszczególnych kolumnach kolejno liczbę porządkową
+oznaczoną cyfrą arabską, personalia oskarżonego, zwięźle wskazać fakty uznane za nieudowodnione,
+czyny oraz dowód (dowody), które odnoszą się do danego faktu uznanego za nieudowodniony, ze
+wskazaniem numeru karty, na której znajduje się ten dowód.
+Jeżeli dana teza dowodowa nie była przedmiotem dowodzenia przy pomocy jakiegokolwiek
+dowodu, przy wskazaniu faktu uznanego za nieudowodniony w kolumnie „Dowód” należy zamieścić
+wzmiankę o braku dowodu (nieprzeprowadzenie dowodu w celu wykazania tezy dowodowej
+sformułowanej przez stronę twierdzącą o istnieniu danego faktu objętego tą tezą).
+Dopuszczalne jest w razie potrzeby powielanie wierszy w ramach tej podsekcji.
+
+Dziennik Ustaw
+
+– 39 –
+
+Poz. 2349
+
+2.2. OCENA DOWODÓW
+Jeżeli sąd uznał dany dowód za zasługujący na wiarę jedynie w części, należy ten dowód
+wymienić zarówno w podsekcji dotyczącej dowodów będących podstawą ustalenia faktów, jak
+i w podsekcji dotyczącej dowodów nieuwzględnionych przy ustaleniu faktów, wskazując w tej samej
+rubryce (obok określenia dowodu) w sposób wyraźny i jednoznaczny, w jakiej części dowód został
+uznany za zasługujący na wiarę albo na tę wiarę nie zasługuje.
+Jeżeli jest to w konkretnej sprawie celowe z merytorycznego punktu widzenia i nie będzie
+miało negatywnego wpływu na czytelność uzasadnienia, możliwe jest ponumerowanie faktów,
+o których mowa w podsekcji 2.1, a w podsekcji niniejszej odwołanie się do tej numeracji przy
+omawianiu wiarygodności lub niewiarygodności dowodów.
+2.2.1. Dowody będące podstawą ustalenia faktów
+Należy wskazać w poszczególnych kolumnach kolejno zwięzłe określenie faktu uznanego za
+udowodniony, zwięzłe oznaczenie dowodu, na którego podstawie udowodniono ten fakt, oraz
+zwięźle (w miarę możliwości w postaci równoważników zdań) wskazać powody uznania dowodu.
+W razie gdy jeden dowód odnosi się do więcej niż jednego faktu, dopuszczalne jest
+jednokrotne omówienie powodów uznania dowodu ze wskazaniem wszystkich faktów, do których się
+on odnosi.
+Dopuszczalne jest w razie potrzeby powielanie wierszy w ramach tej podsekcji.
+2.2.2. Dowody nieuwzględnione przy ustaleniu faktów (dowody, które sąd uznał za niewiarygodne
+oraz niemające znaczenia dla ustalenia faktów)
+Należy wskazać w poszczególnych kolumnach kolejno zwięzłe określenie faktu, którego
+dotyczy dowód, zwięzłe oznaczenie dowodu oraz zwięźle (w miarę możliwości w postaci
+równoważników zdań) wskazać powody nieuwzględnienia dowodu (uznania dowodu przez sąd za
+niewiarygodny lub niemający znaczenia dla ustalenia faktów).
+W razie, gdy jeden dowód odnosi się do więcej niż jednego faktu, dopuszczalne jest
+jednokrotne omówienie powodów nieuwzględnienia dowodu ze wskazaniem wszystkich faktów, do
+których się on odnosi.
+Dopuszczalne jest w razie potrzeby powielanie wierszy w ramach tej podsekcji.
+Sekcja 3. STANOWISKO SĄDU ODWOŁAWCZEGO WOBEC ZGŁOSZONYCH ZARZUTÓW I WNIOSKÓW
+Należy wskazać zarzut z apelacji, a następnie zaznaczyć symbolem „x” jego ocenę dokonaną
+przez sąd odwoławczy jako zasadny, częściowo zasadny albo niezasadny.
+Należy wypowiedzieć się zwięźle (w miarę możliwości w postaci równoważników zdań)
+o powodach uwzględnienia lub nieuwzględnienia zarzutu lub zarzutów.
+Należy wskazać wniosek z apelacji, a następnie zaznaczyć symbolem „x” jego ocenę
+dokonaną przez sąd odwoławczy jako zasadny, częściowo zasadny albo niezasadny.
+
+Dziennik Ustaw
+
+– 40 –
+
+Poz. 2349
+
+Należy wypowiedzieć się zwięźle (w miarę możliwości w postaci równoważników zdań)
+o powodach uwzględnienia lub nieuwzględnienia wniosku.
+Dopuszczalne jest w razie potrzeby powielanie wierszy w ramach tej sekcji.
+Sekcja 4. OKOLICZNOŚCI PODLEGAJĄCE UWZGLĘDNIENIU Z URZĘDU
+Należy wskazać okoliczności, które sąd uwzględnił z urzędu, niezależnie od granic zaskarżenia
+i podniesionych zarzutów (art. 439 k.p.k., art. 440 k.p.k.).
+Należy wypowiedzieć się zwięźle (w miarę możliwości w postaci równoważników zdań)
+o powodach uwzględnienia okoliczności.
+Dopuszczalne jest w razie potrzeby powielanie wierszy w ramach tej sekcji.
+Sekcja 5. ROZSTRZYGNIĘCIE SĄDU ODWOŁAWCZEGO
+W podsekcji 5.1 należy wskazać, które rozstrzygnięcia sądu pierwszej instancji w zakresie
+objętym zaskarżeniem zostały utrzymane w mocy, oraz zwięźle (w miarę możliwości w postaci
+równoważników zdań) wskazać powody uznania apelacji za niezasadną w tym zakresie.
+Dopuszczalne jest w razie potrzeby powielanie wierszy w ramach tej podsekcji.
+W podsekcji 5.2 należy wskazać, które rozstrzygnięcia sądu pierwszej instancji zostały
+zmienione i w jakim zakresie, oraz zwięźle (w miarę możliwości w postaci równoważników zdań)
+wskazać powody zmiany.
+Dopuszczalne jest w razie potrzeby powielanie wierszy w ramach tej podsekcji.
+W podsekcji 5.3.1 należy zaznaczyć symbolem „x” podstawę prawną uchylenia wyroku sądu
+pierwszej instancji ze wskazaniem w odniesieniu do podstawy z art. 439 k.p.k. konkretnej przyczyny
+uchylenia (pkt 1).
+Należy również zwięźle (w miarę możliwości w postaci równoważników zdań) wskazać
+powody uchylenia wyroku sądu pierwszej instancji oraz wydania rozstrzygnięcia następczego
+w postaci umorzenia postępowania. W tym ostatnim wypadku należy również wskazać podstawę
+prawną umorzenia postępowania.
+Dopuszczalne jest w razie potrzeby powielanie wierszy w ramach tej podsekcji.
+W podsekcji 5.3.2 zwięźle (w miarę możliwości w postaci równoważników zdań) wskazać
+zapatrywania prawne sądu odwoławczego oraz jego wskazania co do dalszego postępowania.
+W podsekcji 5.4 należy wskazać w poszczególnych kolumnach kolejno liczbę porządkową
+oznaczoną cyfrą arabską, punkt rozstrzygnięcia z wyroku oraz zwięźle (w miarę możliwości w postaci
+równoważników zdań) wskazać powody innych rozstrzygnięć z wyroku, np. zaliczenia na poczet kary
+lub środków karnych okresów stosowania środków zapobiegawczych.
+Dopuszczalne jest w razie potrzeby powielanie wierszy w ramach tej podsekcji.
+Sekcja 6. KOSZTY PROCESU
+
+Dziennik Ustaw
+
+– 41 –
+
+Poz. 2349
+
+W sekcji należy wskazać w poszczególnych kolumnach kolejno personalia oskarżonego, punkt
+rozstrzygnięcia z wyroku dotyczący kosztów procesu oraz przytoczyć okoliczności, które sąd miał na
+względzie przy rozstrzyganiu o kosztach.
+Należy wskazać przyczyny, dla których sąd zasądził koszty procesu od stron, a w razie
+występowania więcej niż jednego oskarżonego lub oskarżyciela, czym kierował się, zasądzając koszty
+w takim, a nie innym stosunku od poszczególnych uczestników. W wypadku zasądzenia konkretnych
+kwot w rozstrzygnięciu o kosztach należy wskazać podstawy do wyliczenia konkretnych kwot w takiej,
+a nie innej wysokości.
+W wypadku całkowitego albo częściowego zwolnienia od poniesienia kosztów procesu należy
+uzasadnić powód takiego zwolnienia oraz wykazać zaistnienie ustawowych przesłanek do
+zastosowania zwolnienia. Całkowite albo częściowe zwolnienie od kosztów powinno być
+poprzedzone analizą sytuacji majątkowej osoby zwolnionej oraz jej możliwości zarobkowych.
+Dopuszczalne jest w razie potrzeby powielanie wierszy w ramach tej sekcji.
+Sekcja 7. PODPIS
+Sędzia orzekający jednoosobowo albo członkowie składu orzekającego składają podpisy na
+wypełnionym formularzu po jego wydrukowaniu.
+ZAŁĄCZNIK DO FORMULARZA UK 2
+Załącznik do formularza UK 2 jest składany osobno w odniesieniu do każdego zaskarżonego
+rozstrzygnięcia przez jeden podmiot wnoszący apelację. Dopuszczalne jest odniesienie załącznika do
+więcej niż jednego zaskarżenia rozstrzygnięcia albo wniesionego przez więcej niż jeden podmiot,
+jeżeli elementy wyznaczające granice zaskarżenia oraz wnioski są wspólne i podlegają łącznemu
+rozpoznaniu.
+W podsekcji 1.3 należy wpisać liczbą arabską numer załącznika, określić podmiot wnoszący
+apelację oraz rozstrzygnięcie, brak rozstrzygnięcia albo ustalenie, którego dotyczy apelacja.
+W podsekcji 1.3.1 należy zaznaczyć symbolem „x” kierunek i zakres zaskarżenia.
+W podsekcji 1.3.2 należy zaznaczyć symbolem „x” zarzuty wskazane przez strony w apelacji
+(art. 427 § 2 k.p.k.) w odniesieniu do wszystkich wniesionych apelacji. Jeżeli zarzuty nie zostały
+określone, należy zaznaczyć symbolem „x” rubrykę „brak zarzutów”.
+W podsekcji 1.4 należy zaznaczyć symbolem „x” wnioski w odniesieniu do wszystkich
+wniesionych apelacji.
+
+Dziennik Ustaw
+
+– 42 –
+
+Załącznik nrPoz.
+11 2349
+Załącznik nr 11
+
+SPOSÓB WYPEŁNIANIA FORMULARZA UZASADNIENIA WYROKU
+
+WYDANEGO W POSTĘPOWANIU O WZNOWIENIE POSTĘPOWANIA (UWP)
+
+SPOSÓB WYPEŁNIANIA FORMULARZA UZASADNIENIA WYROKU WYDANEGO W POSTĘPOWANIU
+O WZNOWIENIE POSTĘPOWANIA
+
+Formularz UWP jest przeznaczony do sporządzenia uzasadnienia wyroku w sprawach karnych
+i o przestępstwa karnoskarbowe w przedmiocie wznowienia postępowania.
+W postępowaniu lustracyjnym dla celów wypełnienia formularza rubryki dotyczące oskarżonego
+należy wypełnić w odniesieniu do osoby lustrowanej, zaś rubryki dotyczące oskarżyciela
+publicznego – w odniesieniu do prokuratora występującego w postępowaniu lustracyjnym.
+Jeżeli wyrok nie został zredagowany w punktach, w miejscach, w których formularz nakazuje
+odwołanie się do punktu wyroku należy jednoznacznie określić opisowo właściwy element
+rozstrzygnięcia sądu.
+Jeżeli do wypełnienia formularza używa się oprogramowania udostępnionego przez Ministra
+Sprawiedliwości, części formularza, które nie zostały wypełnione, mogą zostać automatycznie
+usunięte z jego treści. Poza tym niedopuszczalne są modyfikacje treści zawartych we wzorze
+formularza, ani też zmiany w jego strukturze, poza możliwością powielania rubryk w przypadkach
+wskazanych poniżej.
+Należy wskazać sygnaturę akt sprawy.
+Sekcja 1. OZNACZENIE ORZECZENIA SĄDU
+Należy wskazać oznaczenie orzeczenia sądu, datę jego wydania, sąd, który je wydał, oraz
+sygnaturę akt sprawy, w której zostało wznowione postępowanie.
+Sekcja 2. USTALENIE FAKTÓW
+Jeżeli jest to w konkretnej sprawie celowe z merytorycznego punktu widzenia i nie będzie
+miało negatywnego wpływu na czytelność uzasadnienia, można te same czyny wskazać jednokrotnie,
+odnosząc je do więcej niż jednego oskarżonego, to samo dotyczy faktów i dowodów.
+2.1. Fakty uznane za udowodnione (art. 424 § 1 pkt 1 k.p.k.)
+W podsekcji należy wskazać w poszczególnych kolumnach kolejno liczbę porządkową
+oznaczoną cyfrą arabską, personalia oskarżonego, oznaczenie czynu przypisanego lub zarzucanego
+oskarżonemu (jeżeli czynu nie przypisano, to oznaczenie czynu zarzucanego oskarżonemu), zwięźle
+wskazać fakty uznane za udowodnione oraz dowód (dowody), na którego podstawie ustalono dany
+fakt, ze wskazaniem numeru karty, na której znajduje się ten dowód.
+Wskazanie czynu lub czynów przypisanych oskarżonemu lub oskarżonym przez sąd może
+nastąpić poprzez wskazanie numeru czynu z zarzutu, rozstrzygnięcia sądu, jak też w inny sposób
+niebudzący wątpliwości co do identyfikacji konkretnego czynu.
+
+Dziennik Ustaw
+
+– 43 –
+
+Poz. 2349
+
+Dopuszczalne jest w razie potrzeby powielanie wierszy w ramach tej podsekcji.
+2.2. Fakty uznane za nieudowodnione (art. 424 § 1 pkt 1 k.p.k.)
+W podsekcji należy wskazać w poszczególnych kolumnach kolejno liczbę porządkową
+oznaczoną cyfrą arabską, personalia oskarżonego, oznaczenie czynu przypisanego oskarżonemu
+(jeżeli czynu nie przypisano, to oznaczenie czynu zarzucanego oskarżonemu), zwięźle wskazać fakty
+uznane za nieudowodnione oraz dowód (dowody), który odnosi się do danego faktu uznanego za
+nieudowodniony, ze wskazaniem numeru karty, na której znajduje się ten dowód.
+Jeżeli dana teza dowodowa nie była przedmiotem dowodzenia przy pomocy jakiegokolwiek
+dowodu, przy wskazaniu faktu uznanego za nieudowodniony w kolumnie „Dowód” należy zamieścić
+wzmiankę o braku dowodu (nieprzeprowadzenie dowodu w celu wykazania tezy dowodowej
+sformułowanej przez stronę twierdzącą o istnieniu danego faktu objętego tą tezą).
+Wskazanie czynu lub czynów przypisanych oskarżonemu lub oskarżonym przez sąd może
+nastąpić poprzez wskazanie numeru czynu z zarzutu, rozstrzygnięcia sądu, jak też w inny sposób
+niebudzący wątpliwości co do identyfikacji konkretnego czynu.
+Dopuszczalne jest w razie potrzeby powielanie wierszy w ramach tej podsekcji.
+Sekcja 3. OCENA DOWODÓW
+Jeżeli sąd uznał dany dowód za zasługujący na wiarę jedynie w części, należy ten dowód
+wymienić zarówno w podsekcji dotyczącej dowodów będących podstawą ustalenia faktów, jak
+i w podsekcji dotyczącej dowodów nieuwzględnionych przy ustaleniu faktów, wskazując w tej samej
+rubryce (obok określenia dowodu) w sposób wyraźny i jednoznaczny, w jakiej części dowód został
+uznany za zasługujący na wiarę albo na tę wiarę nie zasługuje.
+Jeżeli jest to w konkretnej sprawie celowe z merytorycznego punktu widzenia i nie będzie
+miało negatywnego wpływu na czytelność uzasadnienia, możliwe jest ponumerowanie faktów,
+o których mowa w sekcji 2, a w sekcji niniejszej odwołanie się do tej numeracji przy omawianiu
+wiarygodności lub niewiarygodności dowodów.
+3.1. Dowody będące podstawą ustalenia faktów (art. 424 § 1 pkt 1 k.p.k., art. 424 § 2 k.p.k.)
+Należy wskazać w poszczególnych kolumnach kolejno liczbę porządkową oznaczoną cyfrą
+arabską odnoszącą się do faktu określonego w podsekcji 2.1., zwięzłe oznaczenie dowodu oraz
+zwięźle (w miarę możliwości w postaci równoważników zdań) wskazać powody uznania dowodu.
+W razie gdy jeden dowód odnosi się do więcej niż jednego faktu, dopuszczalne jest
+jednokrotne omówienie powodów uznania dowodu ze wskazaniem wszystkich faktów, do których się
+on odnosi.
+Dopuszczalne jest w razie potrzeby powielanie wierszy w ramach tej podsekcji.
+3.2. Dowody nieuwzględnione przy ustaleniu faktów (dowody, które sąd uznał za niewiarygodne
+oraz niemające znaczenia dla ustalenia faktów) (art. 424 § 1 pkt 1 k.p.k.)
+
+Dziennik Ustaw
+
+– 44 –
+
+Poz. 2349
+
+Należy wskazać w poszczególnych kolumnach kolejno liczbę porządkową oznaczoną cyfrą
+arabską odnoszącą się do faktu określonego w sekcji 2, zwięzłe oznaczenie dowodu oraz zwięźle
+(w miarę możliwości w postaci równoważników zdań) wskazać powody nieuwzględnienia dowodu
+(uznania dowodu przez sąd za niewiarygodny lub niemający znaczenia dla ustalenia faktów).
+W razie gdy jeden dowód odnosi się do więcej niż jednego faktu, dopuszczalne jest
+jednokrotne omówienie powodów nieuwzględnienia dowodu ze wskazaniem wszystkich faktów, do
+których się on odnosi.
+Dopuszczalne jest w razie potrzeby powielanie wierszy w ramach tej podsekcji.
+Sekcja 4. ROZSTRZYGNIĘCIE SĄDU
+W podsekcji 4.1 należy wskazać przyczynę (podstawę) i zakres (w odniesieniu do których
+rozstrzygnięć) wznowienia postępowania oraz podstawę prawną (ze wskazaniem przepisów ustawy)
+wznowienia.
+Należy również zwięźle (w miarę możliwości w postaci równoważników zdań) wskazać
+powody wznowienia postępowania.
+Dopuszczalne jest w razie potrzeby powielanie wierszy w ramach tej podsekcji.
+W podsekcji 4.2.1. – 4.2.3. należy wskazać przyczynę i zakres oraz podstawę prawną
+(ze wskazaniem przepisów ustawy) rozstrzygnięcia następczego w postaci odpowiednio: uchylenia
+orzeczenia i przekazania sprawy do ponownego rozpoznania, uchylenia orzeczenia i uniewinnienia
+oskarżonego, uchylenia orzeczenia i umorzenia postępowania.
+Należy również zwięźle (w miarę możliwości w postaci równoważników zdań) wskazać
+powody rozstrzygnięcia następczego w postaci odpowiednio: uchylenia orzeczenia i przekazania
+sprawy do ponownego rozpoznania, uchylenia orzeczenia i uniewinnienia oskarżonego, uchylenia
+orzeczenia i umorzenia postępowania.
+Dopuszczalne jest w razie potrzeby powielanie wierszy w ramach tej podsekcji.
+W podsekcji 4.3 należy wskazać w poszczególnych kolumnach kolejno liczbę porządkową
+oznaczoną cyfrą arabską, punkt rozstrzygnięcia z wyroku oraz zwięźle (w miarę możliwości w postaci
+równoważników zdań) wskazać powody innych rozstrzygnięć z wyroku.
+Dopuszczalne jest w razie potrzeby powielanie wierszy w ramach tej podsekcji.
+Sekcja 5. KOSZTY PROCESU
+W sekcji należy wskazać w poszczególnych kolumnach kolejno punkt rozstrzygnięcia z wyroku
+dotyczący kosztów procesu oraz przytoczyć okoliczności, które sąd miał na względzie przy
+rozstrzyganiu o kosztach.
+Należy wskazać przyczyny, dla których sąd zasądził koszty procesu. W wypadku zasądzenia
+konkretnych kwot w rozstrzygnięciu o kosztach należy wskazać podstawy do wyliczenia konkretnych
+kwot w takiej, a nie innej wysokości.
+
+Dziennik Ustaw
+
+– 45 –
+
+Poz. 2349
+
+W wypadku całkowitego albo częściowego zwolnienia od poniesienia kosztów procesu należy
+uzasadnić powód takiego zwolnienia oraz wykazać zaistnienie ustawowych przesłanek do
+zastosowania zwolnienia. Całkowite albo częściowe zwolnienie od kosztów powinno być
+poprzedzone analizą sytuacji majątkowej osoby zwolnionej oraz jej możliwości zarobkowych.
+Dopuszczalne jest w razie potrzeby powielanie wierszy w ramach tej sekcji.
+Sekcja 6. PODPIS
+Sędzia orzekający jednoosobowo albo członkowie składu orzekającego składają podpisy na
+wypełnionym formularzu po jego wydrukowaniu.

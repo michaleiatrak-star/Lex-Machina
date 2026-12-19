@@ -1,0 +1,91 @@
+ŹRÓDŁO: Dz.U. 2001 poz. 1724 (ELI DU/2001/1724) - zmiana; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2001/1724/text.pdf
+SHA-256 PDF: 3871b8a3a5404a328f880cef8c38486f5c6110f4a9cc168f3cfa0c9cda505cae
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2001/1724; wzory_urzedowe.py sprawdz --online)
+
+Dziennik Ustaw Nr 151
+
+— 12376 —
+
+Poz. 1723 i 1724
+
+1723
+ROZPORZÑDZENIE MINISTRA ZDROWIA
+z dnia 19 grudnia 2001 r.
+zmieniajàce rozporzàdzenie w sprawie wykazu Êwiadczeƒ ponadstandardowych.
+Na podstawie art. 31a ust. 1 pkt 6 ustawy z dnia
+6 lutego 1997 r. o powszechnym ubezpieczeniu zdrowotnym (Dz. U. Nr 28, poz. 153 i Nr 75, poz. 468,
+z 1998 r. Nr 117, poz. 756, Nr 137, poz. 887, Nr 144,
+poz. 929 i Nr 162, poz. 1116, z 1999 r. Nr 45, poz. 439,
+Nr 49, poz. 483, Nr 63, poz. 700, Nr 70, poz. 777, Nr 72,
+poz. 802, Nr 109, poz. 1236 i Nr 110, poz. 1255 i 1256,
+z 2000 r. Nr 12, poz. 136, Nr 18, poz. 230, Nr 95,
+poz. 1041 i Nr 122, poz. 1311 i 1324 oraz z 2001 r. Nr 8,
+poz. 64, Nr 52, poz. 539, Nr 88, poz. 961, Nr 97,
+poz. 1050 i Nr 126, poz. 1382 i 1384) zarzàdza si´, co nast´puje:
+
+§ 1. W rozporzàdzeniu Ministra Zdrowia i Opieki
+Spo∏ecznej z dnia 2 listopada 1998 r. w sprawie wykazu Êwiadczeƒ ponadstandardowych (Dz. U. Nr 140,
+poz. 909) w za∏àczniku skreÊla si´ pkt 1.
+§ 2. Rozporzàdzenie wchodzi w ˝ycie z dniem og∏oszenia.
+
+Minister Zdrowia: M. ¸apiƒski
+
+1724
+ROZPORZÑDZENIE MINISTRA ZDROWIA
+z dnia 20 grudnia 2001 r.
+zmieniajàce rozporzàdzenie w sprawie zakresu niezb´dnych danych gromadzonych przez Êwiadczeniodawców, szczegó∏owego sposobu rejestrowania tych danych oraz ich udost´pniania kasom chorych, Prezesowi
+Urz´du Nadzoru Ubezpieczeƒ Zdrowotnych, ministrowi w∏aÊciwemu do spraw zdrowia i wojewodom, w tym
+tak˝e rodzajów wykorzystywanych noÊników informacji oraz wzorów dokumentów.
+Na podstawie art. 141e ust. 1 pkt 1 ustawy z dnia
+6 lutego 1997 r. o powszechnym ubezpieczeniu zdrowotnym (Dz. U. Nr 28, poz. 153 i Nr 75, poz. 468,
+z 1998 r. Nr 117, poz. 756, Nr 137, poz. 887, Nr 144,
+poz. 929 i Nr 162, poz. 1116, z 1999 r. Nr 45, poz. 439,
+Nr 49, poz. 483, Nr 63, poz. 700, Nr 70, poz. 777, Nr 72,
+poz. 802, Nr 109, poz. 1236 i Nr 110, poz. 1255 i 1256,
+z 2000 r. Nr 12, poz. 136, Nr 18, poz. 230, Nr 95,
+poz. 1041 i Nr 122, poz. 1311 i 1324 oraz z 2001 r. Nr 8,
+poz. 64, Nr 52, poz. 539, Nr 88, poz. 961, Nr 97,
+poz. 1050 i Nr 126, poz. 1382 i 1384) zarzàdza si´, co nast´puje:
+
+szczegó∏owego sposobu rejestrowania tych danych
+oraz ich udost´pniania kasom chorych, Prezesowi
+Urz´du Nadzoru Ubezpieczeƒ Zdrowotnych, ministrowi w∏aÊciwemu do spraw zdrowia i wojewodom,
+w tym tak˝e rodzajów wykorzystywanych noÊników informacji oraz wzorów dokumentów (Dz. U. Nr 121, poz.
+1318) § 8 otrzymuje brzmienie:
+„§ 8. Rozporzàdzenie wchodzi w ˝ycie z dniem
+1 stycznia 2003 r.”
+§ 2. Rozporzàdzenie wchodzi w ˝ycie z dniem
+31 grudnia 2001 r.
+
+§ 1. W rozporzàdzeniu Ministra Zdrowia z dnia
+11 paêdziernika 2001 r. w sprawie zakresu niezb´dnych
+danych gromadzonych przez Êwiadczeniodawców,
+
+Minister Zdrowia: M. ¸apiƒski
+
+Dziennik Ustaw i Monitor Polski dost´pne sà w Internecie pod adresem www.gpkprm.gov.pl
+Wydawca: Kancelaria Prezesa Rady Ministrów
+Redakcja: Rzàdowe Centrum Legislacji — Redakcja Dziennika Ustaw Rzeczypospolitej Polskiej
+i Dziennika Urz´dowego Rzeczypospolitej Polskiej „Monitor Polski”,
+ul. Bagatela 14, 00-585 Warszawa, tel. 622-66-56
+Sk∏ad i kolporta˝: Wydzia∏ Wydawnictw i Poligrafii Gospodarstwa Pomocniczego Kancelarii Prezesa Rady Ministrów
+ul. Powsiƒska 69/71, 02-903 Warszawa, tel.: 694-67-50, 694-67-52, 694-64-77; fax 694-62-06, 694-64-77
+Bezp∏atna infolinia: 0-800-287-581
+www.gpkprm.gov.pl
+e-mail: dziust@gpkprm.gov.pl
+Druk w kooperacji: Wojskowe Zak∏ady Graficzne, ul. Grzybowska 77, 00-844 Warszawa
+
+
+
+ 
+
+T∏oczono z polecenia Prezesa Rady Ministrów w Wydziale Wydawnictw i Poligrafii Gospodarstwa Pomocniczego Kancelarii Prezesa Rady Ministrów,
+ul. Powsiƒska 69/71, 02-903 Warszawa
+
+Zam. 752/W/S/2001
+
+ISSN 0867-3411
+
+Cena brutto 26,90 z∏

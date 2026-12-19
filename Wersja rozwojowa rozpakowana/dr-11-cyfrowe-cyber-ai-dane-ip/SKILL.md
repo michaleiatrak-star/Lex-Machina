@@ -1,6 +1,6 @@
 ---
 name: dr-11-cyfrowe-cyber-ai-dane-ip
-version: "3.54"
+version: "3.55"
 description: "Prawo cyfrowe, cyber, AI, dane i IP: RODO, KSC/NIS2, AI Act, usługi cyfrowe, prywatność, cyberbezpieczeństwo, prawo autorskie i własność intelektualna."
 dependencies:
   requires:
@@ -212,6 +212,7 @@ view dr-11-cyfrowe-cyber-ai-dane-ip/MAPA-AKTOW.md
 ```
 
 Akt bez wiersza w mapie: katalog wszystkich obowiązujących tekstów jednolitych dziedziny w konwencji modułów (t.j., zmiany po t.j., moduły) — `dr-11-cyfrowe-cyber-ai-dane-ip/KATALOG-TJ.md`. Brzmienie przepisu zawsze z ELI.
+Wzory urzędowe dziedziny (rozporządzenia ze wzorami, formularze urzędów; przed użyciem sprawdź aktualność — `JUR:wzory-urzedowe`) — `dr-11-cyfrowe-cyber-ai-dane-ip/WZORY-URZEDOWE.md`.
 
 ## Mapa pokrycia treściowego (planowanie rozwoju skilla)
 

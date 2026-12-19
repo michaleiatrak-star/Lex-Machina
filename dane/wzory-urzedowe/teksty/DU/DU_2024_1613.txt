@@ -1,0 +1,117 @@
+ŹRÓDŁO: Dz.U. 2024 poz. 1613 (ELI DU/2024/1613) - zmiana; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2024/1613/text.pdf
+SHA-256 PDF: 8b93acd691113da12f1da3bd42a337ae9a2878e94e33b76a7ffc385f908dc72f
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2024/1613; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 4 listopada 2024 r.
+Poz. 1613
+ROZPORZĄDZENIE
+MINISTRA INFRASTRUKTURY 1)
+z dnia 29 października 2024 r.
+zmieniające rozporządzenie w sprawie wzoru zaświadczenia na przewozy drogowe na potrzeby własne
+oraz wypisu z tego zaświadczenia
+Na podstawie art. 33 ust. 10 ustawy z dnia 6 września 2001 r. o transporcie drogowym (Dz. U. z 2024 r. poz. 1539 i 1544)
+zarządza się, co następuje:
+§ 1. W rozporządzeniu Ministra Infrastruktury i Rozwoju z dnia 4 lipca 2014 r. w sprawie wzoru zaświadczenia na przewozy drogowe na potrzeby własne oraz wypisu z tego zaświadczenia (Dz. U. poz. 961) załączniki nr 1 i 2 do rozporządzenia
+otrzymują brzmienie określone w załącznikach nr 1 i 2 do niniejszego rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia.
+Minister Infrastruktury: D. Klimczak
+
+Minister Infrastruktury kieruje działem administracji rządowej – transport, na podstawie § 1 ust. 2 pkt 3 rozporządzenia Prezesa Rady
+Ministrów z dnia 18 grudnia 2023 r. w sprawie szczegółowego zakresu działania Ministra Infrastruktury (Dz. U. poz. 2725).
+
+Dziennik Ustaw
+
+– 2 –
+
+Załączniki do rozporządzeniaPoz. 1613
+Ministra Infrastruktury z dnia 29
+Załączniki do rozporządzenia
+Ministra
+października
+2024 r. (Dz.
+U.Infrastruktury
+poz. …)
+z dnia 29 października 2024 r. (Dz. U. poz. 1613)
+
+Załącznik
+Załączniknr
+nr 11
+WZÓR
+WZÓR
+
+Dziennik Ustaw
+
+– 3 –
+
+Poz. 1613
+
+–ϯ–
+
+Dziennik Ustaw
+
+– 4 –
+
+Opis zabezpieczeń: 
+1. Zaświadczenie na przewozy drogowe na potrzeby własne ma formę dwustronicowego
+dokumentu formatu A4.
+2. Zabezpieczenia zastosowane w papierze:
+– papier zabezpieczony chemicznie, niewykazujący luminescencji w promieniowaniu
+ultrafioletowym,
+– dwutonowy, bieżący znak wodny,
+– włókna zabezpieczające widoczne w promieniowaniu ultrafioletowym.
+3. Zabezpieczenia zastosowane w druku:
+– tło giloszowe,
+– elementy graficzne wykonane farbą aktywną w promieniowaniu ultrafioletowym,
+– mikrodruki.
+4. Inne zabezpieczenia: element graficzny wykonany techniką suchego tłoczenia.
+5. Numeracja typograficzna wykonana farbą aktywną w promieniowaniu ultrafioletowym.
+
+Poz. 1613
+
+Dziennik Ustaw
+
+–ϰ–
+– 5 –
+
+Poz. 1613
+
+Załącznik nr 2
+
+Załącznik nr 2
+
+WZÓR
+WZÓR
+
+–ϱ–
+Dziennik Ustaw
+
+– 6 –
+
+Poz. 1613
+
+Dziennik Ustaw
+
+–ϲ–
+
+– 7 –
+
+Poz. 1613
+
+Opis zabezpieczeń: 
+1. Wypis z zaświadczenia na przewozy drogowe na potrzeby własne ma formę dwustronicowego
+dokumentu formatu A4.
+2. Zabezpieczenia zastosowane w papierze:
+– papier zabezpieczony chemicznie, niewykazujący luminescencji w promieniowaniu
+ultrafioletowym,
+– dwutonowy, bieżący znak wodny,
+– włókna zabezpieczające widoczne w promieniowaniu ultrafioletowym.
+3. Zabezpieczenia zastosowane w druku:
+– tło giloszowe,
+– elementy graficzne wykonane farbą aktywną w promieniowaniu ultrafioletowym,
+– mikrodruki.
+4. Inne zabezpieczenia: element graficzny wykonany techniką suchego tłoczenia.
+5. Numeracja typograficzna wykonana farbą aktywną w promieniowaniu ultrafioletowym.

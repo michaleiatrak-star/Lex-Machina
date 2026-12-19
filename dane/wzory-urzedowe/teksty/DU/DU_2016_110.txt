@@ -1,0 +1,138 @@
+ŹRÓDŁO: Dz.U. 2016 poz. 110 (ELI DU/2016/110) - zmiana; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2016/110/text.pdf
+SHA-256 PDF: da54bf58e52064a4c4b16cdaa5c825569e950a80f85e1dc212db12c24b03c7ac
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2016/110; wzory_urzedowe.py sprawdz --online)
+
+Dokument podpisany
+przez Marek Głuch
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 25 stycznia 2016 r.
+Poz. 110
+
+RO ZP O R ZĄ D ZE N I E
+
+M INI S TR A SP R AW I E DL I WO ŚC I
+z dnia 8 stycznia 2016 r.
+
+zmieniające rozporządzenie w sprawie określenia wzorców dotyczących spółki komandytowej udostępnionych
+w systemie teleinformatycznym
+
+Na podstawie art. 1061 § 5 ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych (Dz. U. z 2013 r.
+poz. 1030, z późn. zm.1)) zarządza się, co następuje:
+§ 1. W rozporządzeniu Ministra Sprawiedliwości z dnia 14 stycznia 2015 r. w sprawie określenia wzorców dotyczących spółki komandytowej udostępnionych w systemie teleinformatycznym (Dz. U. poz. 70) wprowadza się następujące
+zmiany:
+
+w § 1 w ust. 1 w pkt 7 kropkę zastępuje się średnikiem i dodaje się pkt 8 i 9 w brzmieniu:
+
+wzorzec uchwały o zmianie adresu spółki komandytowej, stanowiący załącznik nr 8 do rozporządzenia;
+
+wzorzec uchwały o zatwierdzeniu sprawozdania finansowego spółki komandytowej, stanowiący załącznik
+nr 9 do rozporządzenia.”;
+
+§ 5 otrzymuje brzmienie:
+
+„§ 5. Określając siedzibę i adres spółki, miejscowość na terytorium Rzeczypospolitej Polskiej należy wskazać
+w oparciu o dane z systemu teleinformatycznego pobrane z krajowego rejestru urzędowego podziału terytorialnego
+kraju TERYT.”;
+
+załącznik nr 5 do rozporządzenia otrzymuje brzmienie określone w załączniku nr 1 do niniejszego rozporządzenia;
+
+dodaje się załączniki nr 8 i 9 do rozporządzenia w brzmieniu określonym odpowiednio w załącznikach nr 2 i 3 do
+niniejszego rozporządzenia.
+
+§ 2. Rozporządzenie wchodzi w życie z dniem 1 kwietnia 2016 r.
+
+Minister Sprawiedliwości: Z. Ziobro
+
+Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2014 r. poz. 265 i 1161 oraz z 2015 r. poz. 4, 978,
+1333 i 1830.
+
+Dziennik Ustaw
+
+Poz. 110
+
+Załączniki do rozporządzenia Ministra Sprawiedliwości
+z dnia 8 stycznia 2016 r. (poz. 110)
+
+Załącznik nr 1
+
+WZORZEC UCHWAŁY O USTANOWIENIU PROKURY PRZEZ SPÓŁKĘ KOMANDYTOWĄ
+Uchwała nr .......... z dnia ..........
+
+Wspólnicy spółki …............................................................................................…………… ustanawiają prokurentem spółki
+następujące osoby:
+
+................................................................. , rodzaj prokury: (oddzielna / łączna / oddziałowa oddzielna / oddziałowa
+łączna); oznaczenie oddziału spółki1): ………… ; sposób wykonywania prokury2): ………… ;
+
+................................................................ , rodzaj prokury: (oddzielna / łączna / oddziałowa oddzielna / oddziałowa
+łączna); oznaczenie oddziału spółki1): ………… ; sposób wykonywania prokury2): ………… .
+
+Podpisy wspólników:
+........................
+
+........................
+
+........................
+
+Dotyczy prokury oddziałowej oddzielnej i prokury oddziałowej łącznej.
+Dotyczy prokury łącznej i prokury oddziałowej łącznej.
+
+Dziennik Ustaw
+
+Poz. 110
+Załącznik nr 2
+
+WZORZEC UCHWAŁY O ZMIANIE ADRESU SPÓŁKI KOMANDYTOWEJ
+Uchwała nr ………… z dnia ………………
+
+Wspólnicy spółki …………………………………………………………………………………………………………….
+podejmują uchwałę w sprawie zmiany z dniem ………………………………………………………………. adresu spółki
+
+z: …………………………………………………………………………………………….. (dotychczasowy adres spółki)
+na: …………………………………………………………………………………………………….. (nowy adres spółki).
+
+Uchwała wchodzi w życie z dniem podjęcia.
+
+Uchwała została podjęta jednogłośnie / za uchwałą oddano ………… głosów za, ………… głosów przeciw.
+
+Podpisy wspólników:
+........................
+
+........................
+........................
+
+Dziennik Ustaw
+
+Poz. 110
+Załącznik nr 3
+
+WZORZEC UCHWAŁY O ZATWIERDZENIU SPRAWOZDANIA FINANSOWEGO
+SPÓŁKI KOMANDYTOWEJ
+Uchwała nr ………… z dnia ………………
+
+Wspólnicy spółki ……………………………………………………………………………………… po rozpatrzeniu
+
+sprawozdania finansowego za rok obrotowy: (data pierwszego dnia roku obrotowego: dzień, miesiąc, rok – data ostatniego
+dnia roku obrotowego: dzień, miesiąc, rok) zatwierdzają:
+
+Bilans spółki;
+
+Rachunek zysków i strat;
+
+Informację dodatkową, obejmującą wprowadzenie do sprawozdania finansowego oraz dodatkowe informacje
+i objaśnienia.
+
+Uchwała wchodzi w życie z dniem podjęcia.
+
+Uchwała została podjęta jednogłośnie / za uchwałą oddano ……. głosów za, …….. głosów przeciw.
+
+Podpisy wspólników:
+
+........................
+........................
+
+........................

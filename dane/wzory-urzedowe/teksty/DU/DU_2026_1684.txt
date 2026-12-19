@@ -1,0 +1,1173 @@
+ŹRÓDŁO: Dz.U. 2026 poz. 1684 (ELI DU/2026/1684) - zmiana po t.j.; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2026/1684/text.pdf
+SHA-256 PDF: 09361066128ec3ff4dec2e542491eb32039af7e011910494debd340c02e91d2c
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2026/1684; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 15 grudnia 2026 r.
+Poz. 1684
+ROZPORZĄDZENIE
+MINISTRA FINANSÓW I GOSPODARKI 1)
+z dnia 1 grudnia 2026 r.
+zmieniające rozporządzenie w sprawie wzorów deklaracji podatkowych w sprawie podatku akcyzowego
+oraz deklaracji w sprawie przedpłaty podatku akcyzowego
+Na podstawie art. 26 ust. 1 i art. 106 ust. 4 pkt 1 ustawy z dnia 6 grudnia 2008 r. o podatku akcyzowym (Dz. U. z 2026 r.
+poz. 412, 414, 846, 1206, 1398 i 1540) zarządza się, co następuje:
+§ 1. W rozporządzeniu Ministra Finansów z dnia 17 grudnia 2021 r. w sprawie wzorów deklaracji podatkowych w sprawie podatku akcyzowego oraz deklaracji w sprawie przedpłaty podatku akcyzowego (Dz. U. z 2024 r. poz. 1082, z 2025 r.
+poz. 698 oraz z 2026 r. poz. 1224) wprowadza się następujące zmiany:
+
+załącznik nr 14c do rozporządzenia otrzymuje brzmienie określone w załączniku nr 1 do niniejszego rozporządzenia;
+
+załączniki nr 19 i 20 do rozporządzenia otrzymują brzmienie określone odpowiednio w załącznikach nr 2 i 3 do niniejszego rozporządzenia.
+
+§ 2. 1. Do rozliczeń podatku akcyzowego za okresy rozliczeniowe przypadające przed dniem 1 lutego 2027 r. stosuje się
+wzór deklaracji określony w załączniku nr 14c do rozporządzenia zmienianego w § 1, w brzmieniu dotychczasowym.
+2. Do rozliczeń podatku akcyzowego za okresy rozliczeniowe przypadające przed dniem 1 stycznia 2027 r. stosuje się
+wzór deklaracji określony w załączniku nr 19 do rozporządzenia zmienianego w § 1, w brzmieniu dotychczasowym.
+3. W przypadku przedpłaty podatku akcyzowego dotyczącej produkcji wyrobów akcyzowych prowadzonej przed dniem
+1 lutego 2027 r. stosuje się wzór deklaracji określony w załączniku nr 20 do rozporządzenia zmienianego w § 1, w brzmieniu dotychczasowym.
+§ 3. 1. W przypadku rozliczeń podatku akcyzowego za okresy rozliczeniowe przypadające od dnia 1 lutego 2027 r.
+stosuje się wzór deklaracji określony w załączniku nr 14c do rozporządzenia zmienianego w § 1, w brzmieniu nadanym
+niniejszym rozporządzeniem, przy czym w odniesieniu do urządzeń do waporyzacji, dla których obowiązek podatkowy
+powstał przed dniem 8 lutego 2027 r. w części F w kolumnie „b” „Rodzaj urządzenia do waporyzacji” w danym wierszu
+należy wskazać jeden z następujących rodzajów urządzeń do waporyzacji: wielorazowe papierosy elektroniczne, podgrzewacze albo urządzenia wielofunkcyjne.
+2. W przypadku rozliczeń podatku akcyzowego za okresy rozliczeniowe przypadające od dnia 1 stycznia 2027 r. stosuje
+się wzór deklaracji określony w załączniku nr 19 do rozporządzenia zmienianego w § 1, w brzmieniu nadanym niniejszym
+rozporządzeniem, przy czym w odniesieniu do urządzeń do waporyzacji, dla których obowiązek podatkowy powstał przed
+dniem 8 lutego 2027 r. w części C w kolumnie „b” „Nazwa grupy wyrobów akcyzowych” w danym wierszu należy wskazać
+jeden z następujących rodzajów urządzeń do waporyzacji: wielorazowe papierosy elektroniczne, podgrzewacze albo urządzenia wielofunkcyjne.
+
+Minister Finansów i Gospodarki kieruje działem administracji rządowej – finanse publiczne, na podstawie § 1 ust. 2 pkt 3 rozporządzenia Prezesa Rady Ministrów z dnia 25 lipca 2025 r. w sprawie szczegółowego zakresu działania Ministra Finansów i Gospodarki
+(Dz. U. poz. 997).
+
+Dziennik Ustaw
+
+Poz. 1684
+
+3. W przypadku przedpłaty podatku akcyzowego dotyczącej produkcji urządzeń do waporyzacji prowadzonej od 1 lutego 2027 r. stosuje się wzór deklaracji określony w załączniku nr 20 do rozporządzenia zmienianego w § 1, w brzmieniu
+nadanym niniejszym rozporządzeniem, przy czym w odniesieniu do produkcji urządzeń do waporyzacji prowadzonej
+od dnia 1 lutego do dnia 7 lutego 2027 r. w części D w kolumnie „b” „Nazwa grupy wyrobów, dla których ustalono odrębne
+stawki podatku” w danym wierszu należy wskazać jeden z następujących rodzajów urządzeń do waporyzacji: wielorazowe
+papierosy elektroniczne, podgrzewacze albo urządzenia wielofunkcyjne.
+§ 4. Rozporządzenie wchodzi w życie z dniem 1 stycznia 2027 r.
+Minister Finansów i Gospodarki: wz. J. Neneman
+
+Dziennik Ustaw
+
+Poz. 1684
+ZałącznikiZałączniki
+do rozporządzenia
+Ministra
+Finansów
+i Gospodarki
+do rozporządzenia
+Ministra
+Finansów
+i Gospodarki
+z dnia 1 grudnia
+20261r.grudnia
+(Dz. U. poz.
+1684)
+z dnia
+2026
+r. (Dz. U. poz. …)
+Załącznik
+Załączniknr
+nr11
+
+1. Identyfikator podatkowy NIP / numer PESEL(niepotrzebne skreślić) podatnika
+
+AKC−4/R
+PODATEK AKCYZOWY OD URZĄDZEŃ DO WAPORYZACJI
+
+2. Miesiąc
+
+3. Rok
+
+Załącznik do deklaracji AKC-4.
+
+A. DANE IDENTYFIKACYJNE PODATNIKA
+
+dotyczy podatników niebędących osobami fizycznymi
+
+dotyczy podatników będących osobami fizycznymi
+
+4. Rodzaj podatnika (zaznaczyć właściwy kwadrat):
+
+❑ 1. podatnik niebędący osobą fizyczną
+
+5. Nazwa pełna1) / Nazwisko, pierwsze imię2)
+
+❑ 2. osoba fizyczna
+
+B. DANE O SKŁADZIE PODATKOWYM
+Numer akcyzowy składu
+(poz. 6 wypełnia podatnik prowadzący skład)
+
+Numer akcyzowy składu
+(poz. 7 wypełnia podatnik będący właścicielem wyrobów akcyzowych,
+korzystający z cudzego składu)
+
+8. Adres składu
+
+C. OBLICZENIE WYSOKOŚCI PODATKU AKCYZOWEGO
+Razem obliczony podatek
+Suma kwot z poz. 261 formularzy AKC-4/R.
+
+Zwolnienia
+
+Obniżenia
+
+Razem zwolnienia i obniżenia
+Suma kwot z poz. 10 i 11 nie może przekroczyć kwoty z poz. 9.
+
+Ogółem podatek
+Od kwoty z poz. 9 należy odjąć kwotę z poz. 12.
+
+D. ROZLICZENIE PODATKU AKCYZOWEGO
+Kwota stanowiąca wartość podatkowych znaków akcyzy
+
+Przedpłata podatku akcyzowego
+Suma kwot z poz. 20 i 21 deklaracji AKC-PA (R) złożonej za miesiąc, którego niniejsza deklaracja dotyczy.
+
+Podatek należny
+Od kwoty z poz. 13 należy odjąć sumę kwot z poz. 14 i 15; jeżeli różnica jest liczbą ujemną, należy wpisać
+
+Nadwyżka (Nadwyżka przedpłaty – w przypadku produkcji poza składem podatkowym)
+Od sumy kwot z poz. 14 i 15 należy odjąć kwotę z poz. 13; jeżeli różnica jest liczbą ujemną, należy wpisać
+
+AKC-4/R(3)
+
+Dziennik Ustaw
+
+Poz. 1684
+
+E. INFORMACJA O WPŁATACH DZIENNYCH
+
+Data powstania
+obowiązku podatkowego
+
+Podatek akcyzowy z dnia
+powstania obowiązku
+podatkowego
+(pomniejszony
+o przysługujące
+zwolnienia i obniżenia)
+
+103.
+
+104.
+
+108.
+
+109.
+
+113.
+
+114.
+
+118.
+
+119.
+
+123.
+
+124.
+
+128.
+
+129.
+
+133.
+
+134.
+
+138.
+
+139.
+
+AKC-4/R(3)
+
+Data dokonania wpłaty
+dziennej
+
+Nadwyżka wpłat
+z poprzedniej deklaracji
+zaliczona na poczet
+wpłat dziennych
+
+100.
+
+101.
+
+105.
+
+106.
+
+110.
+
+111.
+
+115.
+
+116.
+
+120.
+
+121.
+
+125.
+
+126.
+
+130.
+
+131.
+
+135.
+
+136.
+
+140.
+
+141.
+
+Dokonana wpłata dzienna
+
+102.
+107.
+112.
+117.
+122.
+127.
+132.
+137.
+142.
+
+Dziennik Ustaw
+
+143.
+
+144.
+
+148.
+
+149.
+
+153.
+
+154.
+
+158.
+
+159.
+
+163.
+
+164.
+
+168.
+
+169.
+
+Razem należne wpłaty dzienne
+(suma kwot z kolumny c)
+
+173.
+
+Poz. 1684
+
+145.
+
+146.
+
+150.
+
+151.
+
+155.
+
+156.
+
+160.
+
+161.
+
+165.
+
+166.
+
+170.
+
+171.
+
+Razem nadwyżka wpłat
+z poprzedniej
+deklaracji zaliczona na
+poczet wpłat dziennych
+(suma kwot z kolumny e)
+
+174.
+
+147.
+
+152.
+
+157.
+
+162.
+
+167.
+
+172.
+Razem
+dokonane
+wpłaty
+dzienne (suma
+kwot z kolumny f)
+
+175.
+
+Objaśnienia
+Dla każdego składu podatkowego formularz AKC-4/R należy wypełnić oddzielnie, dodając w systemie kolejne formularze (część E należy wypełnić tylko
+w formularzu dodanym jako pierwszy – dla urządzeń do waporyzacji wykazanych dla wszystkich składów łącznie).
+Części B i E formularza nie wypełnia podatnik, który jest obowiązany do dokonania przedpłaty podatku akcyzowego zgodnie z art. 22 ust. 1 ustawy
+z dnia 6 grudnia 2008 r. o podatku akcyzowym.
+
+AKC-4/R(3)
+
+189.
+
+195.
+
+201.
+
+207.
+
+213.
+
+219.
+
+225.
+
+231.
+
+237.
+
+243.
+
+249.
+
+255.
+
+188.
+
+194.
+
+200.
+
+206.
+
+212.
+
+218.
+
+224.
+
+230.
+
+236.
+
+242.
+
+248.
+
+254.
+
+260.
+
+256.
+
+250.
+
+244.
+
+238.
+
+232.
+
+226.
+
+220.
+
+214.
+
+208.
+
+202.
+
+196.
+
+190.
+
+184.
+
+178.
+
+Liczba wyrobów w sztukach
+
+257.
+
+251.
+
+245.
+
+239.
+
+233.
+
+227.
+
+221.
+
+215.
+
+209.
+
+203.
+
+197.
+
+191.
+
+185.
+
+179.
+
+Stawka podatku
+
+261.
+
+258.
+
+252.
+
+246.
+
+240.
+
+234.
+
+228.
+
+222.
+
+216.
+
+210.
+
+204.
+
+198.
+
+192.
+
+186.
+
+180.
+
+Podatek akcyzowy
+
+259. ❑ tak / ❑ nie
+
+253. ❑ tak / ❑ nie
+
+247. ❑ tak / ❑ nie
+
+241. ❑ tak / ❑ nie
+
+235. ❑ tak / ❑ nie
+
+229. ❑ tak / ❑ nie
+
+223. ❑ tak / ❑ nie
+
+217. ❑ tak / ❑ nie
+
+211. ❑ tak / ❑ nie
+
+205. ❑ tak / ❑ nie
+
+199. ❑ tak / ❑ nie
+
+193. ❑ tak / ❑ nie
+
+187. ❑ tak / ❑ nie
+
+AKC-4/R(3)
+
+181. ❑ tak / ❑ nie
+
+Zwolnienie od podatku
+akcyzowego
+(zaznaczyć właściwy kwadrat)
+
+W przypadku wykazywania ubytków wyrobów akcyzowych lub całkowitego zniszczenia wyrobów akcyzowych w kolumnie „b”, obok nazwy grupy wyrobów należy wpisać odpowiednio: „ubytki” albo „całkowite zniszczenie”.
+Należy wskazać jeden z następujących rodzajów urządzeń do waporyzacji: wielorazowe papierosy elektroniczne na wymienne wkłady, pozostałe papierosy elektroniczne, podgrzewacze albo urządzenia wielofunkcyjne.
+
+183.
+
+182.
+
+177.
+
+Ośmiocyfrowy kod CN
+
+Dziennik Ustaw
+
+Razem
+
+176.
+
+Rodzaj urządzenia do waporyzacji3), 4)
+
+F. OBLICZENIE WYSOKOŚCI PODATKU AKCYZOWEGO OD POSZCZEGÓLNYCH WYROBÓW
+
+Poz. 1684
+
+Dziennik Ustaw
+
+Poz. 1684
+Załącznik
+Załącznik
+nr 2nr 2
+
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY.
+
+Składanie w postaci elektronicznej: www.puesc.gov.pl
+
+1. Identyfikator podatkowy NIP podatnika
+
+2. Nr dokumentu
+
+3. Status
+
+AKC−KZ
+KWARTALNA DEKLARACJA W SPRAWIE PODATKU AKCYZOWEGO OD WYROBÓW
+AKCYZOWYCH OBJĘTYCH ZWOLNIENIEM OD PODATKU AKCYZOWEGO I ZEROWĄ
+STAWKĄ PODATKU AKCYZOWEGO
+4. Kwartał
+
+5. Rok
+
+Podstawa prawna:
+
+Art. 24e ust. 1 ustawy z dnia 6 grudnia 2008 r. o podatku akcyzowym, zwanej dalej „ustawą”.
+
+Termin składania:
+
+Do 25. dnia drugiego miesiąca następującego po kwartale, w którym powstał obowiązek podatkowy.
+
+Miejsce składania:
+
+Urząd skarbowy, przy pomocy którego wykonuje swoje zadania naczelnik urzędu skarbowego właściwy ze względu na miejsce
+wykonywania czynności lub wystąpienia stanów faktycznych, podlegających opodatkowaniu podatkiem akcyzowym; jeżeli czynności
+podlegające opodatkowaniu są wykonywane lub stany faktyczne podlegające opodatkowaniu występują na obszarze właściwości
+miejscowej dwóch lub więcej naczelników urzędów skarbowych – zgodnie z art. 14 ust. 4–4f ustawy; jeżeli właściwym organem
+podatkowym jest Naczelnik Trzeciego Urzędu Skarbowego Warszawa-Śródmieście w Warszawie, to miejscem składania jest Trzeci
+Urząd Skarbowy Warszawa-Śródmieście w Warszawie.
+
+A. WŁAŚCIWY ORGAN I CEL SKŁADANIA DEKLARACJI
+6. Naczelnik urzędu skarbowego
+
+7. Cel złożenia formularza (zaznaczyć właściwy kwadrat):
+
+❑ 1. złożenie deklaracji
+
+❑ 2. korekta deklaracji1)
+
+B. DANE PODATNIKA
+B.1. DANE IDENTYFIKACYJNE
+8. Rodzaj podatnika (zaznaczyć właściwy kwadrat):
+
+❑ 1. podatnik niebędący osobą fizyczną ❑ 2. osoba fizyczna
+9. Nazwa pełna2) / Nazwisko, pierwsze imię3)
+
+B.2. ADRES SIEDZIBY2) / ADRES ZAMIESZKANIA3)
+10. Kraj
+
+13. Gmina
+
+17. Miejscowość
+
+11. Województwo
+
+12. Powiat
+
+14. Ulica
+
+15. Nr domu
+
+16. Nr lokalu
+
+18. Kod pocztowy
+
+AKC-KZ(5)
+
+Ośmiocyfrowy kod CN
+wyrobów akcyzowych,
+z wyłączeniem zestawów
+części do urządzeń do
+waporyzacji (dla wyrobów
+węglowych – pozycja CN)
+
+Składanie w postaci elektronicznej: www.puesc.gov.pl
+
+100.
+
+101b.
+
+101a.
+
+95b.
+
+95a.
+
+89b.
+
+89a.
+
+83b.
+
+83a.
+
+77b.
+
+77a.
+
+71b.
+
+71a.
+
+65b.
+
+65a.
+
+59b.
+
+59a.
+
+53b.
+
+53a.
+
+47b.
+
+47a.
+
+41b.
+
+41a.
+
+35b.
+
+35a.
+
+29b.
+
+29a.
+
+23b.
+
+23a.
+
+Stawka podatku11), 12)
+
+103.
+
+102.
+
+Podatek akcyzowy,
+który przypadałby
+do zapłaty13), 14), 15)
+
+AKC-KZ(5)
+
+Ilość albo liczba wyrobów8), 9), 10)
+
+Dziennik Ustaw
+
+Razem:
+
+Nazwa wyrobów akcyzowych
+
+Nazwa grupy wyrobów akcyzowych4), 5), 6), 7)
+
+C. WYROBY AKCYZOWE OBJĘTE ZWOLNIENIEM OD PODATKU AKCYZOWEGO, Z WYJĄTKIEM ZWOLNIEŃ CZĘŚCIOWYCH
+LUB ZWOLNIEŃ REALIZOWANYCH PRZEZ ZWROT PODATKU AKCYZOWEGO, LUB ZWOLNIEŃ UBYTKÓW WYROBÓW
+AKCYZOWYCH, LUB CAŁKOWITEGO ZNISZCZENIA WYROBÓW AKCYZOWYCH, O KTÓRYCH MOWA W ART. 30 UST. 3 USTAWY,
+I WYROBY AKCYZOWE WYMIENIONE W ZAŁĄCZNIKU NR 2 DO USTAWY, OBJĘTE ZEROWĄ STAWKĄ PODATKU AKCYZOWEGO
+
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY.
+
+Poz. 1684
+
+Dziennik Ustaw
+
+Poz. 1684
+
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY.
+
+Składanie w postaci elektronicznej: www.puesc.gov.pl
+
+C.1. ZWOLNIENIA OD PODATKU AKCYZOWEGO WYROBÓW GAZOWYCH
+(z wyłączeniem gazu do napędu silników spalinowych)
+Rodzaj zwolnienia
+104.
+
+Podatek akcyzowy, który
+przypadałby do zapłaty14)
+105.
+
+zwolnienie na podstawie art. 31b ust. 1 pkt 3a ustawy16)
+
+106.
+
+107.
+
+zwolnienie na podstawie art. 31b ust. 1 pkt 3b ustawy16)
+
+108.
+
+109.
+
+pozostałe zwolnienia
+
+110.
+
+111.
+
+Ilość wyrobów8)
+
+zwolnienie na podstawie art. 31b ust. 1 pkt 3 ustawy16)
+
+C.2. ZWOLNIENIA OD PODATKU AKCYZOWEGO ENERGII ELEKTRYCZNEJ
+Rodzaj zwolnienia
+
+zwolnienie na podstawie art. 30 ust. 6 ustawy
+
+112.
+
+Podatek akcyzowy, który
+przypadałby do zapłaty14)
+113.
+
+zwolnienie na podstawie art. 30 ust. 7 ustawy
+
+114.
+
+115.
+
+zwolnienie na podstawie art. 30 ust. 7a pkt 1 ustawy
+
+116.
+
+117.
+
+zwolnienie na podstawie art. 30 ust. 7a pkt 2 ustawy
+
+118.
+
+119.
+
+zwolnienie na podstawie art. 30 ust. 7a pkt 3 ustawy
+
+120.
+
+121.
+
+zwolnienie na podstawie art. 30 ust. 7a pkt 4 ustawy
+
+122.
+
+123.
+
+pozostałe zwolnienia
+
+124.
+
+125.
+
+Ilość wyrobów8)
+
+D. PODPIS PODATNIKA LUB OSOBY REPREZENTUJĄCEJ PODATNIKA
+127. Nazwisko
+
+126. Imię
+
+128. Podpis podatnika lub osoby reprezentującej podatnika
+
+129. Identyfikator podatkowy NIP / numer PESEL(niepotrzebne skreślić) osoby składającej
+podpis
+
+130. Data wypełnienia deklaracji (dzień – miesiąc – rok)
+
+131. Numer telefonu lub adres e-mail podatnika lub osoby reprezentującej podatnika (pozycja nieobowiązkowa)
+
+Objaśnienia
+
+Zgodnie z art. 81 albo art. 81b § 1a ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa. W przypadku korekty, o której mowa w art. 81b § 1a ustawy
+z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa, korektę składa się wraz z uzasadnieniem przyczyn korekty.
+Dotyczy podatników niebędących osobami fizycznymi.
+Dotyczy podatników będących osobami fizycznymi.
+Należy wskazać jedną z następujących grup: 1. alkohol etylowy, 2. wino, napoje fermentowane i wyroby pośrednie, 3. piwo, 4. paliwa silnikowe (z wyłączeniem
+gazu), 5. energia elektryczna, 6. wyroby tytoniowe, 7. paliwa opałowe (z wyłączeniem wyrobów węglowych i wyrobów gazowych), 8. gaz do napędu silników
+spalinowych, 9. oleje smarowe, preparaty smarowe i pozostałe oleje, 10. wyroby gazowe (z wyłączeniem gazu do napędu silników spalinowych), 11. płyn do
+papierosów elektronicznych, 12. wyroby nowatorskie, 13. wyroby węglowe, 14. susz tytoniowy, 15. wyroby akcyzowe wymienione w załączniku nr 2 do ustawy,
+objęte zerową stawką podatku akcyzowego, 16. saszetki nikotynowe, 17. inne wyroby nikotynowe, 18. urządzenia do waporyzacji, 19. zestawy części do
+urządzeń do waporyzacji.
+W przypadku urządzeń do waporyzacji w danym wierszu należy wskazać jeden z następujących rodzajów tych urządzeń: wielorazowe papierosy elektroniczne
+na wymienne wkłady, pozostałe papierosy elektroniczne, podgrzewacze albo urządzenia wielofunkcyjne.
+W przypadku wyrobów gazowych (z wyłączeniem gazu do napędu silników spalinowych) objętych zwolnieniem od podatku akcyzowego należy dodatkowo
+wskazać odpowiednie dane w części C.1.
+W przypadku energii elektrycznej objętej zwolnieniem od podatku akcyzowego należy dodatkowo wskazać odpowiednie dane w części C.2.
+W przypadku:
+a) mililitrów – ilość zaokrągla się z dokładnością do jednego miejsca po przecinku,
+b) hektolitrów i kilogramów (z wyłączeniem wyrobów nowatorskich, saszetek nikotynowych i innych wyrobów nikotynowych) – ilość zaokrągla się
+z dokładnością do dwóch miejsc po przecinku,
+c) kilogramów wyrobów nowatorskich, saszetek nikotynowych i innych wyrobów nikotynowych, megawatogodzin, gigadżuli, tysięcy litrów, tysięcy
+kilogramów, tysięcy sztuk – ilość zaokrągla się z dokładnością do trzech miejsc po przecinku.
+Liczbę urządzeń do waporyzacji oraz liczbę zestawów części do urządzeń do waporyzacji wykazuje się jako liczbę całkowitą.
+Wartość opałowa odpowiadająca ilości wyrobów węglowych, wyrażona w gigadżulach.
+Stawkę podatku akcyzowego należy wpisać w polu oznaczonym numerem z literą „a”. W przypadku wyrobów akcyzowych, dla których określono stawkę
+kwotową i procentową, w polach oznaczonych numerem z literą „a” należy wpisać stawkę kwotową, a w polach oznaczonych numerem z literą „b” należy
+wpisać stawkę procentową.
+W przypadku wyrobów objętych zwolnieniem od podatku akcyzowego wpisuje się stawkę, jaka miałaby zastosowanie w przypadku niespełnienia warunków
+uprawniających do zwolnienia, a w przypadku wyrobów objętych zerową stawką podatku akcyzowego wpisuje się 0.
+W przypadku wyrobów akcyzowych objętych zerową stawką podatku akcyzowego wpisuje się 0.
+Kwoty podatków zaokrągla się do pełnych złotych w ten sposób, że końcówki kwot wynoszące mniej niż 50 groszy pomija się, a końcówki kwot wynoszące
+50 i więcej groszy podwyższa się do pełnych złotych – zgodnie z art. 63 § 1 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa.
+W przypadku płynu do papierosów elektronicznych zawartego w jednorazowym papierosie elektronicznym wpisuje się kwotę będącą iloczynem liczby mililitrów
+tego płynu i stawki podatku powiększoną o iloczyn liczby jednorazowych papierosów elektronicznych zawierających płyn do papierosów elektronicznych
+i kwoty, o której mowa w art. 99b ust. 4a ustawy.
+Do możliwości korzystania ze zwolnienia mają zastosowanie warunki określone w art. 163c ustawy.
+Pouczenie
+
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie podatku na uszczuplenie grozi odpowiedzialność przewidziana w Kodeksie karnym
+skarbowym.
+
+AKC-KZ(5)
+
+Dziennik Ustaw
+
+– 10 –
+
+Poz. 1684
+Załącznik nr 3
+Załącznik nr 3
+
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY.
+
+Składanie w postaci elektronicznej: www.puesc.gov.pl
+
+2. Nr dokumentu
+
+1. Identyfikator podatkowy NIP podatnika
+
+3. Status
+
+AKC−PA (.....)1)
+DEKLARACJA W SPRAWIE PRZEDPŁATY PODATKU AKCYZOWEGO
+4. Miesiąc2)
+
+5. Rok2)
+
+Podstawa prawna:
+
+Art. 22 ust. 1 pkt 1 ustawy z dnia 6 grudnia 2008 r. o podatku akcyzowym, zwanej dalej „ustawą”.
+
+Termin składania:
+
+Do ostatniego dnia miesiąca poprzedzającego miesiąc, w którym wyroby akcyzowe zostaną wyprodukowane.
+
+Miejsce składania:
+
+Urząd skarbowy, przy pomocy którego wykonuje swoje zadania naczelnik urzędu skarbowego właściwy ze względu na miejsce wykonywania
+czynności lub wystąpienia stanów faktycznych, podlegających opodatkowaniu podatkiem akcyzowym; jeżeli czynności podlegające
+opodatkowaniu są wykonywane lub stany faktyczne podlegające opodatkowaniu występują na obszarze właściwości miejscowej dwóch
+lub więcej naczelników urzędów skarbowych – zgodnie z art. 14 ust. 4–4f ustawy; jeżeli właściwym organem podatkowym jest Naczelnik
+Trzeciego Urzędu Skarbowego Warszawa-Śródmieście w Warszawie, to miejscem składania jest Trzeci Urząd Skarbowy Warszawa-Śródmieście
+w Warszawie.
+
+A. WŁAŚCIWY ORGAN I CEL SKŁADANIA DEKLARACJI
+6. Naczelnik urzędu skarbowego
+7. Cel złożenia formularza (zaznaczyć właściwy kwadrat):
+
+❑ 1. złożenie deklaracji
+
+❑ 2. korekta deklaracji3)
+
+B. DANE PODATNIKA
+B.1. DANE IDENTYFIKACYJNE
+8. Rodzaj podatnika (zaznaczyć właściwy kwadrat):
+
+❑ 1. podatnik niebędący osobą fizyczną ❑ 2. osoba fizyczna
+9. Nazwa pełna4) / Nazwisko, pierwsze imię5)
+
+B.2. ADRES SIEDZIBY4) / ADRES ZAMIESZKANIA5)
+10. Kraj
+
+13. Gmina
+
+11. Województwo
+
+14. Ulica
+
+12. Powiat
+
+15. Nr domu
+
+17. Miejscowość
+
+16. Nr lokalu
+
+18. Kod pocztowy
+
+C. WYSOKOŚĆ PRZEDPŁATY PODATKU AKCYZOWEGO
+Obliczona przedpłata podatku akcyzowego
+Kwota z poz. 122.
+
+Nadwyżka przedpłaty podatku akcyzowego
+Nadwyżka przedpłaty wykazana w ostatniej złożonej deklaracji podatkowej.
+
+Przedpłata podatku akcyzowego do zapłaty6)
+Od kwoty z poz. 19 należy odjąć kwotę z poz. 20; jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+
+AKC-PA(11)
+
+104.
+
+113.
+
+103.
+
+112.
+
+114.
+
+105.
+
+115.
+
+106.
+
+116.
+
+107.
+
+100.
+109.
+118.
+
+45. ❑ tak / ❑ nie
+54. ❑ tak / ❑ nie
+63. ❑ tak / ❑ nie
+72. ❑ tak / ❑ nie
+81. ❑ tak / ❑ nie
+90. ❑ tak / ❑ nie
+99. ❑ tak / ❑ nie
+108. ❑ tak / ❑ nie
+117. ❑ tak / ❑ nie
+
+121.
+
+36. ❑ tak / ❑ nie
+
+27. ❑ tak / ❑ nie
+
+Liczba
+jednorazowych
+papierosów
+elektronicznych
+zawierających płyn do
+papierosów
+elektronicznych10),11)
+
+Płyn do papierosów
+elektronicznych
+zawarty
+w jednorazowym
+papierosie
+elektronicznym
+(zaznaczyć
+właściwy kwadrat)
+
+119b.
+
+119a.
+
+110b.
+
+110a.
+
+101b.
+
+101a.
+
+92b.
+
+92a.
+
+83b.
+
+83a.
+
+74b.
+
+74a.
+
+65b.
+
+65a.
+
+56b.
+
+56a.
+
+47b.
+
+47a.
+
+38b.
+
+38a.
+
+29b.
+
+29a.
+
+Stawka podatku12)
+
+122.
+
+120.
+
+111.
+
+102.
+
+Przedpłata podatku
+akcyzowego6),13)
+
+– 11 –
+
+AKC-PA(11)
+
+Podstawa
+obliczenia
+przedpłaty8),9)
+
+Średnia ważona
+detaliczna cena
+sprzedaży tytoniu
+do palenia
+obowiązująca
+w danym roku
+kalendarzowym
+(dotyczy wyrobów
+nowatorskich)
+
+Składanie w postaci elektronicznej: www.puesc.gov.pl
+
+Dziennik Ustaw
+
+Razem:
+
+Ośmiocyfrowy
+kod CN
+
+Nazwa grupy wyrobów,
+dla których ustalono odrębne
+stawki podatku7)
+
+Wartość wg
+maksymalnej ceny
+detalicznej
+(dotyczy
+papierosów
+i tytoniu do
+palenia)
+
+D. OBLICZENIE WYSOKOŚCI PRZEDPŁATY PODATKU AKCYZOWEGO
+
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY.
+
+Poz. 1684
+
+Dziennik Ustaw
+
+– 12 –
+
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY.
+
+Poz. 1684
+Składanie w postaci elektronicznej: www.puesc.gov.pl
+
+E. PODPIS PODATNIKA LUB OSOBY REPREZENTUJĄCEJ PODATNIKA
+123. Imię
+
+124. Nazwisko
+
+125. Podpis podatnika lub osoby reprezentującej podatnika
+126. Identyfikator podatkowy NIP / numer PESEL(niepotrzebne skreślić) osoby składającej podpis
+
+127. Data wypełnienia deklaracji (dzień – miesiąc – rok)
+
+128. Numer telefonu lub adres e-mail podatnika lub osoby reprezentującej podatnika (pozycja nieobowiązkowa)
+
+Objaśnienia
+
+Dla każdej grupy wyrobów akcyzowych należy złożyć oddzielną deklarację AKC-PA, wybierając z listy na formularzu odpowiednio literę: A,
+B, C, D, F, I, J, K, M, N, O, P lub R (przykładowo jeżeli przedpłata będzie dotyczyła produkcji piwa i zostanie uwzględniona
+w deklaracji AKC-4/C, w miejsce kropek należy wpisać literę C, natomiast jeżeli przedpłata będzie dotyczyła produkcji paliw silnikowych
+i zostanie uwzględniona w deklaracji AKC-4/D, w miejsce kropek należy wpisać literę D).
+Należy wpisać miesiąc (i rok), w którym wyroby akcyzowe zostaną wyprodukowane.
+Zgodnie z art. 81 albo art. 81b § 1a ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa. W przypadku korekty, o której mowa
+w art. 81 § 2b (tj. gdy z korekty deklaracji wynika nadpłata w wysokości większej niż 10 000 zł) albo art. 81b § 1a ustawy z dnia 29 sierpnia
+1997 r. – Ordynacja podatkowa, korektę składa się wraz z uzasadnieniem przyczyn korekty.
+Dotyczy podatników niebędących osobami fizycznymi.
+Dotyczy podatników będących osobami fizycznymi.
+Kwoty przedpłat podatku akcyzowego zaokrągla się do pełnych złotych w ten sposób, że końcówki kwot wynoszące mniej niż 50 groszy
+pomija się, a końcówki kwot wynoszące 50 i więcej groszy podwyższa się do pełnych złotych – zgodnie z art. 63 § 1 ustawy z dnia
+29 sierpnia 1997 r. – Ordynacja podatkowa.
+W przypadku urządzeń do waporyzacji w danym wierszu należy wskazać jeden z następujących rodzajów tych urządzeń: wielorazowe
+papierosy elektroniczne na wymienne wkłady, pozostałe papierosy elektroniczne, podgrzewacze albo urządzenia wielofunkcyjne.
+Ilość wyrobów wykazuje się w mililitrach, w hektolitrach, w hektolitrach 100% vol. alkoholu etylowego, w hektolitrach x stopień Plato
+(% m/m ekstraktu brzeczki podstawowej), w kilogramach, w tysiącach litrów, w tysiącach kilogramów, w tysiącach sztuk, w gigadżulach,
+przy czym w przypadku:
+a) mililitrów – ilość zaokrągla się z dokładnością do jednego miejsca po przecinku,
+b) hektolitrów i kilogramów (z wyłączeniem wyrobów nowatorskich, saszetek nikotynowych i innych wyrobów nikotynowych) – ilość
+zaokrągla się z dokładnością do dwóch miejsc po przecinku,
+c) kilogramów wyrobów nowatorskich, saszetek nikotynowych i innych wyrobów nikotynowych, gigadżuli, tysięcy litrów, tysięcy
+kilogramów, tysięcy sztuk – ilość zaokrągla się z dokładnością do trzech miejsc po przecinku.
+Liczbę urządzeń do waporyzacji wykazuje się jako liczbę całkowitą.
+Pole wypełnia się w przypadku zaznaczenia kwadratu „TAK” w kolumnie „g” „Płyn do papierosów elektronicznych zawarty
+w jednorazowym papierosie elektronicznym”.
+Liczbę jednorazowych papierosów elektronicznych zawierających płyn do papierosów elektronicznych wykazuje się jako liczbę całkowitą.
+W polach oznaczonych numerem z literą „a” należy wpisać stawkę procentową, w polach oznaczonych numerem z literą „b” należy wpisać
+stawkę kwotową.
+W przypadku zaznaczenia kwadratu „TAK” w kolumnie „g” „Płyn do papierosów elektronicznych zawarty w jednorazowym papierosie
+elektronicznym” przedpłatę podatku akcyzowego od płynu do papierosów elektronicznych zawartego w jednorazowym papierosie
+elektronicznym, obliczoną według stawki wykazanej w kolumnie „i” „Stawka podatku”, powiększa się o kwotę, o której mowa w art. 99b
+ust. 4a ustawy.
+Pouczenia
+
+W przypadku niewpłacenia w obowiązującym terminie przedpłaty z poz. 21 lub wpłacenia jej w niepełnej wysokości niniejsza deklaracja stanowi
+podstawę do wystawienia tytułu wykonawczego zgodnie z przepisami ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym
+w administracji.
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie podatku na uszczuplenie grozi odpowiedzialność przewidziana w Kodeksie
+karnym skarbowym.
+
+AKC-PA(11)

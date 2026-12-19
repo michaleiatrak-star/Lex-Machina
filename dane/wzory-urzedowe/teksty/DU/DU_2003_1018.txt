@@ -1,0 +1,159 @@
+ŹRÓDŁO: Dz.U. 2003 poz. 1018 (ELI DU/2003/1018) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2003/1018/text.pdf
+SHA-256 PDF: 5632540e553e6be0c407141f3ed2dfcf21efb89a755e51aec4948f101ef5aaad
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2003/1018; wzory_urzedowe.py sprawdz --online)
+
+Dziennik Ustaw Nr 108
+
+— 7105 —
+
+Poz. 1018
+
+1018
+ROZPORZÑDZENIE MINISTRA SPRAWIEDLIWOÂCI
+z dnia 11 czerwca 2003 r.
+w sprawie regulaminu czynnoÊci w zakresie przeprowadzania wywiadu Êrodowiskowego oraz wzoru
+kwestionariusza tego wywiadu
+Na podstawie art. 214 § 9 ustawy z dnia 6 czerwca
+1997 r. — Kodeks post´powania karnego (Dz. U. Nr 89,
+poz. 555, z póên. zm.1)) zarzàdza si´, co nast´puje:
+§ 1. 1. Wywiad Êrodowiskowy, zwany dalej „wywiadem”, przeprowadza podmiot wyznaczony przez organ zarzàdzajàcy wywiad, na którego obszarze dzia∏ania oskar˝ony ma miejsce zamieszkania.
+2. Je˝eli oskar˝ony ma miejsce pobytu, pracy lub
+nauki w miejscowoÊci znajdujàcej si´ poza okr´giem,
+w którym w∏aÊciwy podmiot dzia∏a, przeprowadzajàcy
+wywiad mo˝e zwróciç si´ do innego odpowiedniego
+podmiotu o przeprowadzenie wywiadu w okreÊlonym
+zakresie.
+3. W stosunku do nieletniego, który odpowiada
+przed sàdem powszechnym, stosuje si´ przepisy dotyczàce wywiadów Êrodowiskowych przeprowadzanych
+w sprawach nieletnich.
+§ 2. 1. Wywiad przeprowadza si´ w miejscu zamieszkania i pobytu oskar˝onego oraz w miejscu jego
+pracy lub nauki.
+2. Przeprowadzajàcy wywiad zbiera niezb´dne informacje od rodziny oskar˝onego i sàsiadów, prze∏o˝onych oskar˝onego w miejscu jego pracy, nauczycieli
+lub wychowawców w szkole oraz od innych osób lub
+instytucji, które mogà posiadaç niezb´dnà wiedz´
+o oskar˝onym.
+3. W razie potrzeby przeprowadzenia wywiadu
+w odniesieniu do ˝o∏nierza w czynnej s∏u˝bie wojskowej, w szczególnie uzasadnionych przypadkach przeprowadzajàcy wywiad mo˝e zwróciç si´ o nades∏anie
+niezb´dnych informacji do dowódcy jednostki, w której ˝o∏nierz ten pe∏ni s∏u˝b´ wojskowà.
+§ 3. Wywiad przeprowadza si´ w godzinach od 600
+do 2200.
+§ 4. Przed przystàpieniem do zbierania informacji,
+o których mowa w § 2 ust. 2, przeprowadzajàcy wywiad jest obowiàzany okazaç legitymacj´ s∏u˝bowà
+oraz poinformowaç osoby udzielajàce informacji o nazwie i adresie organu zarzàdzajàcego przeprowadzenie
+wywiadu oraz o jego celu.
+———————
+1) Zmiany wymienionej ustawy zosta∏y og∏oszone w Dz. U.
+
+z 1999 r. Nr 83, poz. 931, z 2000 r. Nr 50, poz. 580, Nr 62,
+poz. 717, Nr 73, poz. 852 i Nr 93, poz. 1027, z 2001 r. Nr 98,
+poz. 1071 i Nr 106, poz. 1149, z 2002 r. Nr 74, poz. 676 oraz
+z 2003 r. Nr 17, poz. 155.
+
+§ 5. 1. Wywiad obejmuje informacje dotyczàce:
+1) zachowania oskar˝onego;
+2) warunków Êrodowiskowych oskar˝onego;
+3) sytuacji bytowej oskar˝onego i jego rodziny;
+4) sposobu sp´dzania przez oskar˝onego wolnego
+czasu;
+5) przebiegu i oceny pracy zawodowej lub nauki
+oskar˝onego;
+6) kontaktów oskar˝onego ze Êrodowiskowymi grupami patologii spo∏ecznej, z uwzgl´dnieniem nadu˝ywajàcych alkoholu lub Êrodków odurzajàcych;
+7) stanu zdrowia oskar˝onego, z uwzgl´dnieniem stanu zdrowia psychicznego, uzale˝nienia od alkoholu lub Êrodków odurzajàcych.
+2. Na polecenie organu zarzàdzajàcego przeprowadzajàcy wywiad ma obowiàzek go uzupe∏niç.
+§ 6. 1. Po przeprowadzeniu wywiadu przeprowadzajàcy wywiad wype∏nia kwestionariusz wywiadu
+Êrodowiskowego, którego wzór stanowi za∏àcznik do
+rozporzàdzenia.
+2. Wype∏niony kwestionariusz wywiadu Êrodowiskowego przeprowadzajàcy wywiad przesy∏a niezw∏ocznie organowi, który zarzàdzi∏ jego przeprowadzenie.
+§ 7. Wywiad przeprowadza si´ w terminie 14 dni od
+dnia otrzymania zarzàdzenia o jego przeprowadzeniu,
+chyba ˝e organ zarzàdzajàcy wyznaczy∏ inny termin.
+§ 8. Przeprowadzajàcy wywiad Êrodowiskowy jest
+obowiàzany zachowaç w tajemnicy wszystkie okolicznoÊci, o których dowiedzia∏ si´ w zwiàzku z przeprowadzeniem tego wywiadu.
+§ 9. Rozporzàdzenie wchodzi w ˝ycie z dniem 1 lipca 2003 r.2)
+Minister SprawiedliwoÊci: G. Kurczuk
+———————
+
+2) Niniejsze rozporzàdzenie by∏o poprzedzone rozporzàdze-
+
+niem Ministra SprawiedliwoÊci z dnia 12 sierpnia 1998 r.
+w sprawie regulaminu czynnoÊci kuratora sàdowego w zakresie przeprowadzania wywiadu Êrodowiskowego oraz
+wzoru kwestionariusza tego wywiadu (Dz. U. Nr 111,
+poz. 695 oraz z 2002 r. Nr 97, poz. 877), które traci moc
+z dniem wejÊcia w ˝ycie niniejszego rozporzàdzenia.
+
+Dziennik Ustaw Nr 108
+
+— 7106 —
+
+Poz. 1018
+Za∏àcznik do rozporzàdzenia Ministra SprawiedliwoÊci
+z dnia 11 czerwca 2003 r. (poz. 1018)
+
+WZÓR KWESTIONARIUSZA WYWIADU ÂRODOWISKOWEGO
+Oznaczenie podmiotu, któremu zlecono przeprowadzenie wywiadu Êrodowiskowego
+...........................................................................................................................................................................................
+Imi´ i nazwisko osoby przeprowadzajàcej wywiad
+...........................................................................................................................................................................................
+Sygnatura akt sprawy, w której zarzàdzono przeprowadzenie wywiadu, oraz data i miejsce przeprowadzenia
+wywiadu ...........................................................................................................................................................................
+I. Dane osobowe oskar˝onego:
+1. Imi´ i nazwisko ........................................................................................................................................................
+2. Imiona rodziców .....................................................................................................................................................
+3. Data i miejsce urodzenia .........................................................................................................................................
+4. Stan cywilny ............................................................................................................................................................
+5. Wykszta∏cenie .........................................................................................................................................................
+6. Zawód (wyuczony, wykonywany) ..........................................................................................................................
+7. Praca zawodowa (pracuje, pracuje dorywczo, nie pracuje) ..................................................................................
+......................................................................................................................................................................................
+II. Charakterystyka Êrodowiska rodzinnego oskar˝onego, z uwzgl´dnieniem jego zachowania i warunków
+bytowych rodziny .......................................................................................................................................................
+......................................................................................................................................................................................
+......................................................................................................................................................................................
+......................................................................................................................................................................................
+......................................................................................................................................................................................
+......................................................................................................................................................................................
+III. Charakterystyka Êrodowiska szkolnego oskar˝onego, z uwzgl´dnieniem wyników nauczania i ewentualnych
+trudnoÊci wychowawczych (dotyczy oskar˝onego w wieku szkolnym lub uczàcego si´) ......................................
+......................................................................................................................................................................................
+......................................................................................................................................................................................
+......................................................................................................................................................................................
+......................................................................................................................................................................................
+......................................................................................................................................................................................
+......................................................................................................................................................................................
+
+Dziennik Ustaw Nr 108
+
+— 7107 —
+
+Poz. 1018
+
+IV. Charakterystyka Êrodowiska zawodowego oskar˝onego, z uwzgl´dnieniem jego stosunku do pracy
+......................................................................................................................................................................................
+......................................................................................................................................................................................
+......................................................................................................................................................................................
+......................................................................................................................................................................................
+......................................................................................................................................................................................
+......................................................................................................................................................................................
+V. Charakterystyka stanu zdrowia oskar˝onego, z uwzgl´dnieniem znanej w jego Êrodowisku informacji
+dotyczàcej jego stanu zdrowia, a w szczególnoÊci choroby psychicznej, uzale˝nienia od alkoholu lub Êrodków
+odurzajàcych (stopieƒ ograniczenia zdolnoÊci do pracy, renta) .............................................................................
+......................................................................................................................................................................................
+......................................................................................................................................................................................
+......................................................................................................................................................................................
+......................................................................................................................................................................................
+VI. W∏asne spostrze˝enia i konkluzje osoby sporzàdzajàcej wywiad ............................................................................
+......................................................................................................................................................................................
+......................................................................................................................................................................................
+......................................................................................................................................................................................
+......................................................................................................................................................................................
+......................................................................................................................................................................................
+......................................................................................................................................................................................
+......................................................................................................................................................................................
+......................................................................................................................................................................................
+......................................................................................................................................................................................
+......................................................................................................................................................................................
+
+.................................................................
+(podpis osoby sporzàdzajàcej wywiad)

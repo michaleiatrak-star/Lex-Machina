@@ -1,0 +1,146 @@
+ŹRÓDŁO: Dz.U. 2026 poz. 271 (ELI DU/2026/271) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2026/271/text.pdf
+SHA-256 PDF: 69640249411ce0e8bf379916f366c40aaf8601a86e7b9a32ff53f37ef986ba65
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2026/271; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 5 marca 2026 r.
+Poz. 271
+ROZPORZĄDZENIE
+MINISTRA FINANSÓW I GOSPODARKI 1)
+z dnia 18 lutego 2026 r.
+w sprawie określenia wzoru formularza wniosku o wszczęcie uproszczonego postępowania legalizacyjnego
+Na podstawie art. 53a ust. 4 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U. z 2025 r. poz. 418, 1080, 1535,
+1673 i 1847) zarządza się, co następuje:
+§ 1. Określa się wzór formularza wniosku o wszczęcie uproszczonego postępowania legalizacyjnego, w tym w formie
+dokumentu elektronicznego w rozumieniu ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2025 r. poz. 1703 oraz z 2026 r. poz. 160), stanowiący załącznik do rozporządzenia.
+§ 2. Formularz wniosku o wszczęcie uproszczonego postępowania legalizacyjnego, w tym w formie dokumentu elektronicznego w rozumieniu ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania
+publiczne, określony w załączniku do rozporządzenia stosuje się do wniosków o wszczęcie uproszczonego postępowania
+legalizacyjnego składanych od dnia wejścia w życie rozporządzenia.
+§ 3. Traci moc rozporządzenie Ministra Rozwoju, Pracy i Technologii z dnia 16 lutego 2021 r. w sprawie określenia
+wzoru formularza wniosku o wszczęcie uproszczonego postępowania legalizacyjnego (Dz. U. poz. 338).
+§ 4. Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia.
+Minister Finansów i Gospodarki: wz. M. Jaros
+
+Minister Finansów i Gospodarki kieruje działem administracji rządowej – budownictwo, planowanie i zagospodarowanie przestrzenne
+oraz mieszkalnictwo, na podstawie § 1 ust. 2 pkt 1 rozporządzenia Prezesa Rady Ministrów z dnia 25 lipca 2025 r. w sprawie
+szczegółowego zakresu działania Ministra Finansów i Gospodarki (Dz. U. poz. 997).
+
+Dziennik Ustaw
+
+Poz. 271
+
+Załącznik do rozporządzenia Ministra Finansów
+Załącznik
+do rozporządzenia
+Finansów
+i Gospodarki
+i Gospodarki
+z dnia 18
+lutego 2026 r.Ministra
+(Dz. U.
+poz. …)
+z dnia 18 lutego 2026 r. (Dz. U. poz. 271)
+
+WZÓR
+
+WZÓR
+
+WNIOSEK
+o wszczęcie uproszczonego postępowania legalizacyjnego
+(PB-15)
+Podstawa prawna: art. 53a ust. 2 w zw. z ust. 3 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U.
+z 2025 r. poz. 418, 1080, 1535, 1673 i 1847).
+
+1. ORGAN NADZORU BUDOWLANEGO
+Nazwa:
+
+2.1. DANE WŁAŚCICIELA/ZARZĄDCY1)
+Imię i nazwisko lub nazwa:
+Kraj:
+Województwo:
+Powiat:
+Gmina:
+Ulica:
+Nr domu:
+Nr lokalu:
+Miejscowość:
+Kod pocztowy:
+E-mail (nieobowiązkowo):
+Nr tel. (nieobowiązkowo):
+
+2.2. DANE WŁAŚCICIELA/ZARZĄDCY (DO KORESPONDENCJI)1)
+Wypełnia się, jeżeli adres do korespondencji właściciela/zarządcy jest inny niż wskazany w pkt 2.1.
+
+Kraj:
+Województwo:
+Powiat:
+Gmina:
+Ulica:
+Nr domu:
+Nr lokalu:
+Miejscowość:
+Kod pocztowy:
+Adres do doręczeń elektronicznych2):
+
+3. DANE PEŁNOMOCNIKA/PEŁNOMOCNIKA DO DORĘCZEŃ1)
+Wypełnia się, jeżeli właściciel/zarządca działa przez pełnomocnika.
+
+☐ pełnomocnik
+
+☐ pełnomocnik do doręczeń
+
+Dziennik Ustaw
+
+Poz. 271
+
+Imię i nazwisko:
+Kraj:
+Województwo:
+Powiat:
+Gmina:
+Ulica:
+Nr domu:
+Nr lokalu:
+Miejscowość:
+Kod pocztowy:
+Adres do doręczeń elektronicznych2):
+E-mail (nieobowiązkowo):
+Nr tel. (nieobowiązkowo):
+
+4. DANE DOTYCZĄCE OBIEKTU
+Data zakończenia budowy:
+Opis obiektu:
+
+5. DANE NIERUCHOMOŚCI, NA KTÓREJ ZNAJDUJE SIĘ OBIEKT1)
+Województwo:
+Powiat:
+Gmina:
+Ulica:
+Nr domu:
+Miejscowość:
+Kod pocztowy:
+Identyfikator działki ewidencyjnej3):
+
+6. ZAŁĄCZNIKI
+☐ Pełnomocnictwo do reprezentowania właściciela/zarządcy (opłacone zgodnie z ustawą z dnia
+16 listopada 2006 r. o opłacie skarbowej (Dz. U. z 2025 r. poz. 1154, 1795 i 1847)) – jeżeli
+właściciel/zarządca działa przez pełnomocnika.
+☐ Potwierdzenie uiszczenia opłaty skarbowej – jeżeli obowiązek uiszczenia takiej opłaty wynika
+z ustawy z dnia 16 listopada 2006 r. o opłacie skarbowej.
+Inne:
+
+7. PODPIS WŁAŚCICIELA/ZARZĄDCY (PEŁNOMOCNIKA) I DATA PODPISU
+
+Podpis powinien być czytelny. Podpis i datę podpisu umieszcza się w przypadku składania wniosku w postaci papierowej.
+
+……………………………………………………………………………………………………………
+W przypadku większej liczby właścicieli, zarządców, pełnomocników lub nieruchomości dane kolejnych właścicieli, zarządców,
+pełnomocników lub nieruchomości dodaje się w formularzu albo zamieszcza na osobnych stronach i dołącza do formularza.
+W przypadku określonym w art. 147 ust. 1 ustawy z dnia 18 listopada 2020 r. o doręczeniach elektronicznych (Dz. U. z 2026 r.
+poz. 3) w razie braku adresu do doręczeń elektronicznych wskazuje się adres skrzynki ePUAP. Możliwość doręczania
+korespondencji na skrzynkę ePUAP obowiązuje do dnia określonego w tym przepisie.
+W przypadku formularza w postaci papierowej zamiast identyfikatora działki ewidencyjnej można wskazać jednostkę
+ewidencyjną, obręb ewidencyjny i numer działki ewidencyjnej oraz arkusz mapy, jeżeli występuje.

@@ -1,0 +1,359 @@
+ŹRÓDŁO: Dz.U. 2012 poz. 646 (ELI DU/2012/646) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2012/646/text.pdf
+SHA-256 PDF: 27241dbaf0506bd5c57147f23c733e97cebbeda18b498166aba638beb5588b97
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2012/646; wzory_urzedowe.py sprawdz --online)
+
+Elektronicznie
+Grzegorz Paczowski
+
+DZIENNIK USTAW
+
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 11 czerwca 2012 r.
+Poz. 646
+
+ROZPORZĄDZENIE
+MINISTRA ROLNICTWA I ROZWOJU WSI 1)
+
+z dnia 29 maja 2012 r.
+
+w sprawie wzorów formularzy do przekazywania informacji dyrektorom oddziałów terenowych
+Agencji Rynku Rolnego i dostawcom hurtowym
+Na podstawie art. 10 ust. 2 ustawy z dnia 20 kwietnia 2004 r. o organizacji rynku mleka i przetworów mlecznych (Dz. U.
+z 2009 r. Nr 11, poz. 65, z późn. zm.2)) zarządza się, co następuje:
+§ 1. Określa się wzór formularza:
+
+1) miesięcznych informacji przekazywanych przez podmioty skupujące:
+
+a) dyrektorom oddziałów terenowych Agencji Rynku Rolnego, stanowiący załącznik nr 1 do rozporządzenia,
+b) dostawcom hurtowym, stanowiący załącznik nr 2 do rozporządzenia;
+2) rocznych informacji przekazywanych przez podmioty skupujące:
+
+a) dyrektorom oddziałów terenowych Agencji Rynku Rolnego, stanowiący załącznik nr 3 do rozporządzenia,
+b) dostawcom hurtowym, stanowiący załącznik nr 4 do rozporządzenia.
+
+§ 2. Traci moc rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 7 kwietnia 2005 r. w sprawie wzorów formularzy do przekazywania informacji dyrektorom oddziałów terenowych Agencji Rynku Rolnego i dostawcom hurtowym
+(Dz. U. Nr 69, poz. 617).
+§ 3. Rozporządzenie wchodzi w życie z dniem ogłoszenia.
+
+Minister Rolnictwa i Rozwoju Wsi: wz. K. Plocke
+
+ Minister Rolnictwa i Rozwoju Wsi kieruje działem administracji rządowej – rynki rolne, na podstawie § 1 ust. 2 pkt 3 rozporządzenia
+Prezesa Rady Ministrów z dnia 18 listopada 2011 r. w sprawie szczegółowego zakresu działania Ministra Rolnictwa i Rozwoju Wsi
+(Dz. U. Nr 248, poz. 1486).
+ Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2009 r. Nr 97, poz. 799, z 2010 r. Nr 148, poz. 990,
+z 2011 r. Nr 106, poz. 622 oraz z 2012 r. poz. 574.
+
+Załącznik nr 1
+
+Imię
+i nazwisko
+albo nazwa
+dostawcy
+
+Numer
+identyfikacyjny
+dostawcy
+
+rozpoczęcia
+dostaw
+
+zaprzestania
+dostaw
+
+Data
+(dd/mm/rr)
+
+[w kg]
+
+Wielkość kwoty
+indywidualnej
+przysługującej
+na dany dzień
+roku1)
+
+[w g/kg]
+
+Referencyjna
+zawartość
+tłuszczu
+
+Rok kwotowy ..../.....
+Miesiąc ............
+
+[w kg]
+
+[w g/kg]
+
+Średnia ważona
+zawartość
+tłuszczu w
+mleku
+dostarczonym
+w danym
+miesiącu
+
+[w kg]
+
+[w kg]
+
+Ilość mleka
+dostarczonego
+od początku roku
+kwotowego
+przeliczonego
+na mleko
+o referencyjnej
+zawartości
+tłuszczu
+
+[w kg]
+
+Łączna ilość mleka
+przeliczonego na
+mleko o referencyjnej
+zawartości tłuszczu
+dostarczonego
+od początku danego
+roku kwotowego
+w ilości
+przekraczającej kwotę
+indywidualną
+przysługującą na
+dany dzień roku2)
+
+Ilość mleka
+dostarczonego
+w danym
+miesiącu
+przeliczonego
+na mleko
+o referencyjnej
+zawartości
+tłuszczu
+
+Ilość mleka
+dostarczonego
+w danym
+miesiącu
+
+Dziennik Ustaw
+
+Numer identyfikacyjny podmiotu skupującego
+
+Imię i nazwisko albo nazwa podmiotu skupującego……………………………………………………………………………………………………………………………..
+Miejsce zamieszkania i adres albo siedziba i adres podmiotu skupującego .....................................................................................................................................
+
+WZÓR FORMULARZA MIESIĘCZNYCH INFORMACJI PRZEKAZYWANYCH PRZEZ PODMIOTY SKUPUJĄCE DYREKTOROM ODDZIAŁÓW
+TERENOWYCH AGENCJI RYNKU ROLNEGO
+
+Załączniki do rozporządzenia Ministra Rolnictwa
+i Rozwoju Wsi z dnia …………… 2012 r. Załącznik
+(poz. ……)
+nr 1
+
+Załączniki do rozporządzenia Ministra Rolnictwa i Rozwoju Wsi
+z dnia 29 maja 2012 r. (poz. 646)
+
+– 2 –
+Poz. 646
+
+Dziennik Ustaw
+
+.................................
+(miejscowość, data)
+
+……...........................................
+(pieczątka podmiotu skupującego
+i podpis osoby upoważnionej)
+
+Kwota indywidualna przysługująca dostawcy na dany dzień roku oznacza kwotę indywidualną według stanu na ostatni dzień danego miesiąca,
+po uwzględnieniu zmian tej kwoty związanych ze zbyciem, oddaniem w używanie, konwersją, dziedziczeniem lub zwiększeniem tej kwoty w związku
+z przyznaniem kwot indywidualnych z krajowej rezerwy kwoty krajowej.
+W przypadku gdy dostawca nie przekroczył przysługującej kwoty indywidualnej, należy wpisać cyfrę „0".
+
+Objaśnienia:
+
+– 3 –
+Poz. 646
+
+[w kg]
+
+[w kg]
+
+Ilość mleka przeliczonego na mleko o referencyjnej
+zawartości tłuszczu dostarczonego od początku danego
+roku kwotowego w ilości przekraczającej kwotę
+indywidualną przysługującą na dany dzień roku2)
+
+…………..................................
+(miejscowość, data)
+
+……………………...................................
+(pieczątka podmiotu skupującego
+i podpis osoby upoważnionej)
+
+Na podstawie ilości mleka dostarczonego od początku roku kwotowego przewiduje się, że przekroczenie przysługującej kwoty indywidualnej nastąpi za .............. dni.
+
+Kwota indywidualna przysługująca dostawcy na dany dzień roku oznacza kwotę indywidualną według stanu na ostatni dzień danego miesiąca, po uwzględnieniu
+zmian tej kwoty związanych ze zbyciem, oddaniem w używanie, konwersją, dziedziczeniem lub zwiększeniem tej kwoty w związku z przyznaniem kwot indywidualnych
+z krajowej rezerwy kwoty krajowej.
+W przypadku gdy dostawca nie przekroczył przysługującej kwoty indywidualnej, należy wpisać cyfrę „0".
+
+Objaśnienia:
+
+[w kg]
+
+[w kg]
+
+[w g/kg]
+
+[w kg]
+
+Ilość mleka o referencyjnej zawartości
+tłuszczu pozostała do wykorzystania
+do końca danego roku kwotowego
+w ramach kwoty indywidualnej
+przysługującej na dany dzień roku,
+zadeklarowanej w celu dostarczenia
+do danego podmiotu skupującego1)
+
+Dziennik Ustaw
+
+Ilość mleka dostarczonego
+od początku danego roku
+kwotowego przeliczonego
+na mleko o referencyjnej
+zawartości tłuszczu
+
+Ilość mleka
+dostarczonego w danym
+miesiącu przeliczonego
+na mleko o referencyjnej
+zawartości tłuszczu
+
+Średnia ważona
+zawartość tłuszczu
+w mleku dostarczonym
+w danym miesiącu
+
+Ilość mleka
+dostarczonego
+w danym miesiącu
+
+Informacja o ilości mleka dostarczonego w miesiącu ..................roku kwotowego 20...../20......
+Numer identyfikacyjny dostawcy _ _ _ _ _ _ _ _ _ _ * _ _ _ _ _ _ _ _
+Imię i nazwisko albo nazwa dostawcy ................................................................................................................................................................................................................
+Miejsce zamieszkania i adres albo siedziba i adres dostawcy............................................................................................................................................................................
+Kwota indywidualna przysługująca na dany dzień roku, według stanu na ostatni dzień danego miesiąca, w kg ....................
+Referencyjna zawartość tłuszczu w mleku objętym kwotą indywidualną przysługującą na dany dzień roku, według stanu na ostatni dzień danego miesiąca, w g/kg ..........
+
+WZÓR FORMULARZA MIESIĘCZNYCH INFORMACJI PRZEKAZYWANYCH PRZEZ PODMIOTY SKUPUJĄCE DOSTAWCOM HURTOWYM
+
+Załącznik nr 2
+
+Załącznik nr 2
+
+– 4 –
+Poz. 646
+
+Imię i nazwisko albo nazwa
+dostawcy
+
+..............................
+(miejscowość, data)
+
+...............................................................
+(pieczątka podmiotu skupującego
+i podpis osoby upoważnionej)
+
+[w g/kg]
+
+[w kg]
+
+[w kg]
+
+Średnia ważona zawartość
+tłuszczu w mleku
+dostarczonym w danym
+roku kwotowym
+
+Ilość mleka dostarczonego
+w danym roku kwotowym
+
+Ilość mleka dostarczonego
+w danym roku kwotowym
+przeliczonego na mleko
+o referencyjnej zawartości
+tłuszczu
+
+Dziennik Ustaw
+
+Numer identyfikacyjny
+dostawcy
+
+Rok kwotowy ..../....
+
+Numer identyfikacyjny podmiotu skupującego
+
+Imię i nazwisko albo nazwa podmiotu skupującego ………………………………………………………………………………………………………………...
+Miejsce zamieszkania i adres albo siedziba i adres podmiotu skupującego .....................................................................................................................
+
+TERENOWYCH AGENCJI RYNKU ROLNEGO
+
+WZÓR FORMULARZA ROCZNYCH INFORMACJI PRZEKAZYWANYCH PRZEZ PODMIOTY SKUPUJĄCE DYREKTOROM ODDZIAŁÓW
+
+Załącznik nr 3
+Załącznik nr 3
+
+– 5 –
+Poz. 646
+
+[w g/kg]
+
+[w kg]
+
+…..................................
+(miejscowość, data)
+
+…………………….................................
+(pieczątka podmiotu skupującego
+i podpis osoby upoważnionej)
+
+Kwota indywidualna przysługująca dostawcy na ostatni dzień danego roku kwotowego oznacza kwotę indywidualną, po uwzględnieniu zmian
+tej kwoty związanych ze zbyciem, oddaniem w używanie, konwersją, dziedziczeniem lub zwiększeniem tej kwoty w związku z przyznaniem
+kwot indywidualnych z krajowej rezerwy kwoty krajowej.
+
+[w kg]
+
+Łączna ilość mleka dostarczonego w danym roku
+kwotowym przeliczonego na mleko o referencyjnej
+zawartości tłuszczu
+
+Dziennik Ustaw
+
+Objaśnienie :
+
+Średnia ważona zawartość tłuszczu w mleku
+dostarczonym w danym roku kwotowym
+
+Ilość mleka dostarczonego w danym roku kwotowym
+
+Kwota indywidualna przysługująca na ostatni dzień danego roku kwotowego , w kg .........
+Referencyjna zawartość tłuszczu w mleku objętym kwotą indywidualną przysługującą na ostatni dzień danego roku kwotowego , w g/kg ............
+
+Imię i nazwisko albo nazwa dostawcy .........................................................................................................................................................................
+Miejsce zamieszkania i adres albo siedziba i adres dostawcy.....................................................................................................................................
+
+Informacja o ilości mleka dostarczonego w roku kwotowym 20 ..../20.....
+Numer identyfikacyjny dostawcy _ _ _ _ _ _ _ _ _ _ * _ _ _ _ _ _ _ _
+
+WZÓR FORMULARZA ROCZNYCH INFORMACJI PRZEKAZYWANYCH PRZEZ PODMIOTY SKUPUJĄCE DOSTAWCOM HURTOWYM
+
+Załącznik nr 4
+
+Załącznik nr 4
+
+– 6 –
+Poz. 646

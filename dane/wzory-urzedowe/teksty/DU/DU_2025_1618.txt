@@ -1,0 +1,1107 @@
+ŹRÓDŁO: Dz.U. 2025 poz. 1618 (ELI DU/2025/1618) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2025/1618/text.pdf
+SHA-256 PDF: 091af1c6048dd072e49e7451a6eb63a8bc5c2c77476e898f8d02b8825a25d440
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2025/1618; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 25 listopada 2025 r.
+Poz. 1618
+ROZPORZĄDZENIE
+MINISTRA KLIMATU I ŚRODOWISKA 1)
+z dnia 6 listopada 2025 r.
+w sprawie wzoru sprawozdania kwartalnego przekazywanego Prezesowi Urzędu Regulacji Energetyki
+przez podmiot realizujący Narodowy Cel Wskaźnikowy
+Na podstawie art. 30b ust. 6 ustawy z dnia 25 sierpnia 2006 r. o biokomponentach i biopaliwach ciekłych (Dz. U.
+z 2025 r. poz. 901) zarządza się, co następuje:
+§ 1. Określa się wzór sprawozdania kwartalnego, o którym mowa w art. 30b ust. 3 ustawy z dnia 25 sierpnia 2006 r.
+o biokomponentach i biopaliwach ciekłych, stanowiący załącznik do rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie z dniem 31 stycznia 2026 r.2)
+Minister Klimatu i Środowiska: P. Hennig-Kloska
+
+Minister Klimatu i Środowiska kieruje działem administracji rządowej – klimat, na podstawie § 1 ust. 2 pkt 1 rozporządzenia Prezesa
+Rady Ministrów z dnia 25 lipca 2025 r. w sprawie szczegółowego zakresu działania Ministra Klimatu i Środowiska (Dz. U. poz. 995).
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Energii z dnia 3 czerwca 2019 r. w sprawie wzoru sprawozdania kwartalnego podmiotu realizującego Narodowy Cel Wskaźnikowy w zakresie dotyczącym paliw ciekłych, biopaliw ciekłych
+i innych paliw odnawialnych (Dz. U. poz. 1113), które traci moc z dniem wejścia w życie niniejszego rozporządzenia, zgodnie
+z art. 22 ust. 2 ustawy z dnia 21 lutego 2025 r. o zmianie ustawy o biokomponentach i biopaliwach ciekłych oraz niektórych innych
+ustaw (Dz. U. poz. 303).
+
+Informacje o podmiocie realizującym Narodowy Cel Wskaźnikowy
+
+Informacje o podmiocie realizującym Narodowy Cel Wskaźnikowy
+
+Państwo
+Ulica i numer budynku / lokalu zamieszkania / siedziby
+
+Ulica i numer budynku / lokalu zamieszkania / siedziby
+Kod pocztowy
+
+Miejscowość
+Województwo
+
+Województwo
+Numer identyfikacji podatkowej3)
+
+Kod pocztowy
+Miejscowość
+
+1/10
+
+1/10
+
+Dziennik Ustaw
+
+Numer identyfikacji podatkowej
+
+za … kwartał 20… r.
+za … kwartał 20… r.
+
+Oznaczenie
+podmiotu1)
+Państwo2)
+
+Oznaczenie podmiotu1)
+
+Załącznik do rozporządzenia
+Ministra Klimatu i Środowiska z dnia 6 listopada 2025 r. (Dz. U. poz. )
+
+Sprawozdanie kwartalne przekazywane Prezesowi Urzędu Regulacji Energetyki przez podmiot realizujący
+Sprawozdanie kwartalne przekazywaneNarodowy
+PrezesowiCel
+Urzędu
+Regulacji Energetyki przez podmiot realizujący
+Wskaźnikowy
+Narodowy Cel Wskaźnikowy
+
+WZÓR WZÓR
+SPRAWOZDANIA
+KWARTALNEGO
+SPRAWOZDANIA KWARTALNEGO
+
+WZÓR SPRAWOZDANIA KWARTALNEGO
+
+Załącznik do rozporządzenia MinistraZałącznik
+Klimatudoirozporządzenia
+Środowiska
+Klimatu2025
+i Środowiska
+6 listopada
+2025 r. (Dz. U. poz. )
+z dniaMinistra
+6 listopada
+r. (Dz.z dnia
+U. poz.
+1618)
+
+Poz. 1618
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+Ilość [tony]
+
+wiersza
+
+Paliwo ciekłe
+
+Benzyny silnikowe o kodzie
+CN 2710 12 45 (E5), które mogą
+zawierać biowęglowodory ciekłe lub
+do 10 % objętościowo innych
+biokomponentów, lub do 22 %
+objętościowo eteru etylo-tert-butylowego lub eteru etylo-tert-amylowego
+
+Benzyny silnikowe o kodzie
+CN 2710 12 49 (E10), które mogą
+zawierać biowęglowodory ciekłe lub
+do 10 % objętościowo innych
+biokomponentów, lub do 22 %
+objętościowo eteru etylo-tert-butylowego lub eteru etylo-tert-amylowego
+
+Olej napędowy, który może zawierać
+biowęglowodory ciekłe lub
+do 7,0 % objętościowo innych
+biokomponentów
+
+RAZEM
+(suma wierszy: od 8 do 10)
+
+bioetanol
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+2/10
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+etylowy kwasów
+tłuszczowych
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+biometanol
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+czysty olej
+roślinny
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+biobutanol
+
+Zawartość biokomponentów w paliwie ciekłym [tony]
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+biowęglowodory
+ciekłe stanowiące
+hydrorafinowane
+oleje
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+biowęglowodory ciekłe
+stanowiące
+biowęglowodory ciekłe
+wytworzone
+węglowodory
+w procesie
+syntetyczne
+współuwodornienia
+wytworzone metodą
+Fischera-Tropscha
+
+Dziennik Ustaw
+
+0,00
+
+0,00
+
+0,00
+
+ester
+metylowy kwasów
+tłuszczowych
+
+1. ILOŚĆ I RODZAJE PALIW CIEKŁYCH, WYKORZYSTANYCH DO REALIZACJI OBOWIĄZKU, O KTÓRYM MOWA W ART. 23B USTAWY Z DNIA 25 SIERPNIA 2006 R. O BIOKOMPONENTACH I BIOPALIWACH CIEKŁYCH, ZWANEJ DALEJ
+„USTAWĄ”, ROZPORZĄDZONYCH PRZEZ DOKONANIE JAKIEJKOLWIEK CZYNNOŚCI PRAWNEJ LUB FAKTYCZNEJ SKUTKUJĄCEJ TRWAŁYM WYZBYCIEM SIĘ PALIW CIEKŁYCH LUB ZUŻYTYCH NA POTRZEBY WŁASNE, Z OKREŚLENIEM
+ZAWARTOŚCI BIOKOMPONENTÓW4) W TYCH PALIWACH5), 6)
+
+Poz. 1618
+
+Ilość [tony]
+
+wiersza
+
+Paliwo ciekłe
+
+Benzyny silnikowe o kodzie
+CN 2710 12 45 (E5), które mogą
+zawierać biowęglowodory ciekłe lub
+do 10 % objętościowo innych
+biokomponentów, lub do 22 %
+objętościowo eteru etylo-tert-butylowego lub eteru etylo-tert-amylowego
+
+Benzyny silnikowe o kodzie
+CN 2710 12 49 (E10), które mogą
+zawierać biowęglowodory ciekłe lub
+do 10 % objętościowo innych
+biokomponentów, lub do 22 %
+objętościowo eteru etylo-tert-butylowego lub eteru etylo-tert-amylowego
+
+Olej napędowy, który może zawierać
+biowęglowodory ciekłe lub
+do 7,0 % objętościowo innych
+biokomponentów
+
+RAZEM
+(suma wierszy: od 12 do 14)
+
+0,00
+
+bioetanol
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+ester
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+metylowy kwasów
+tłuszczowych
+
+3/10
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+etylowy kwasów
+tłuszczowych
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+biometanol
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+czysty olej
+roślinny
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+biobutanol
+
+Zawartość biokomponentów w paliwie ciekłym [tony]
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+biowęglowodory
+ciekłe stanowiące
+hydrorafinowane
+oleje
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+biowęglowodory ciekłe
+stanowiące
+biowęglowodory ciekłe
+wytwarzane
+węglowodory
+w procesie
+syntetyczne
+współuwodornienia
+wytworzone metodą
+Fischera-Tropscha
+
+Dziennik Ustaw
+
+0,00
+
+0,00
+
+0,00
+
+2. ILOŚĆ I RODZAJE PALIW CIEKŁYCH, KTÓRE NIE ZOSTAŁY WYKORZYSTANE DO REALIZACJI OBOWIĄZKU, O KTÓRYM MOWA W ART. 23B USTAWY, ROZPORZĄDZONYCH PRZEZ DOKONANIE JAKIEJKOLWIEK CZYNNOŚCI PRAWNEJ
+LUB FAKTYCZNEJ SKUTKUJĄCEJ TRWAŁYM WYZBYCIEM SIĘ PALIW CIEKŁYCH LUB ZUŻYTYCH NA POTRZEBY WŁASNE, Z OKREŚLENIEM ZAWARTOŚCI BIOKOMPONENTÓW4) W TYCH PALIWACH5, 8)
+
+Poz. 1618
+
+Bioetanol stanowiący samoistne paliwo
+
+Biometanol stanowiący samoistne paliwo
+
+Czysty olej roślinny stanowiący
+samoistne paliwo
+
+Biobutanol stanowiący samoistne paliwo
+
+0,00
+
+0,00
+
+0,00
+
+Biowęglowodory ciekłe wytworzone
+w procesie współuwodornienia
+stanowiące samoistne paliwo
+
+RAZEM
+(suma wierszy: od 16 do 26)
+
+0,00
+
+Biowęglowodory ciekłe –
+hydrorafinowane oleje stanowiące
+samoistne paliwo
+Biowęglowodory ciekłe – węglowodory
+syntetyczne wytworzone metodą
+Fischera-Tropscha stanowiące
+samoistne paliwo
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+bioetanol
+
+ester
+
+0,00
+
+0,00
+
+0,00
+
+metylowy kwasów tłuszczowych
+
+4/10
+
+0,00
+
+0,00
+
+0,00
+
+biometanol
+
+0,00
+
+0,00
+
+0,00
+
+Zawartość biokomponentów w biopaliwie ciekłym [tony]
+
+etylowy kwasów tłuszczowych
+
+czysty olej roślinny
+
+0,00
+
+0,00
+
+0,00
+
+biobutanol
+
+0,00
+
+0,00
+
+0,00
+
+Dziennik Ustaw
+
+Ester stanowiący
+samoistne paliwo
+
+etylowy kwasów
+tłuszczowych
+
+Olej napędowy zawierający powyżej
+7 % objętościowo biokomponentów,
+z wyłączeniem oleju napędowego
+zawierającego biowęglowodory ciekłe
+
+Benzyny silnikowe zawierające powyżej
+10 % objętościowo biokomponentów lub
+powyżej 22 % objętościowo eteru etylo-tert-butylowego lub eteru etylo-tertamylowego, z wyłączeniem benzyn
+silnikowych zawierających
+biowęglowodory ciekłe
+
+metylowy kwasów
+tłuszczowych
+
+Ilość [tony]
+
+wiersza
+
+Biopaliwo ciekłe
+
+0,00
+
+3. ILOŚĆ I RODZAJE BIOPALIW CIEKŁYCH ROZPORZĄDZONYCH PRZEZ DOKONANIE JAKIEJKOLWIEK CZYNNOŚCI PRAWNEJ LUB FAKTYCZNEJ SKUTKUJĄCEJ TRWAŁYM WYZBYCIEM SIĘ BIOPALIW CIEKŁYCH LUB ZUŻYTYCH NA
+POTRZEBY WŁASNE, Z OKREŚLENIEM ZAWARTOŚCI BIOKOMPONENTÓW4) W TYCH BIOPALIWACH5), 9)
+
+Poz. 1618
+
+Biowęglowodory ciekłe – hydrorafinowane oleje do silników
+z zapłonem iskrowym
+
+Biowęglowodory ciekłe – węglowodory syntetyczne
+wytworzone metodą Fischera-Tropscha do silników
+z zapłonem iskrowym
+
+Biowęglowodory ciekłe wytwarzane w procesie
+współuwodornienia do silników z zapłonem iskrowym
+
+RAZEM
+(suma wierszy: od 28 do 36)
+
+Biowęglowodory ciekłe – węglowodory syntetyczne
+wytworzone metodą Fischera-Tropscha do silników
+z zapłonem iskrowym
+
+Biowęglowodory ciekłe wytwarzane w procesie
+współuwodornienia do silników z zapłonem iskrowym
+
+RAZEM
+(suma wierszy: od 38 do 46)
+
+5/10
+
+Biowęglowodory ciekłe – hydrorafinowane oleje do silników
+z zapłonem iskrowym
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+Czysty olej roślinny
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+etylowy kwasów tłuszczowych
+
+Biobutanol
+
+0,00
+
+0,00
+
+Wartość energetyczna [MJ/kg]
+
+Biometanol
+
+Ilość [tony]
+
+metylowy kwasów tłuszczowych
+
+Bioetanol
+
+Nr wiersza
+
+Rodzaj biokomponentu
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+Wartość energetyczna [MJ]
+
+Dziennik Ustaw
+
+Ester
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+Wartość energetyczna [MJ]
+
+4.2. ZAWARTYCH W BENZYNACH SILNIKOWYCH O KODZIE CN 2710 12 49 (E10), KTÓRE MOGĄ ZAWIERAĆ BIOWĘGLOWODORY CIEKŁE LUB DO 10 % OBJĘTOŚCIOWO INNYCH BIOKOMPONENTÓW, LUB DO 22 % OBJĘTOŚCIOWO ETERU ETYLO-TERT-BUTYLOWEGO LUB ETERU ETYLO-TERT-AMYLOWEGO
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+Czysty olej roślinny
+0,00
+
+0,00
+
+Ester
+
+0,00
+
+0,00
+
+etylowy kwasów tłuszczowych
+
+Wartość energetyczna [MJ/kg]
+
+Biobutanol
+
+0,00
+
+0,00
+
+Ilość [tony]
+
+metylowy kwasów tłuszczowych
+
+Biometanol
+
+Nr wiersza
+
+Rodzaj biokomponentu
+
+Bioetanol
+
+4.1. ZAWARTYCH W BENZYNACH SILNIKOWYCH O KODZIE CN 2710 12 45 (E5), KTÓRE MOGĄ ZAWIERAĆ BIOWĘGLOWODORY CIEKŁE LUB DO 10 % OBJĘTOŚCIOWO INNYCH BIOKOMPONENTÓW, LUB DO 22 % OBJĘTOŚCIOWO ETERU ETYLO-TERT-BUTYLOWEGO LUB ETERU ETYLO-TERT-AMYLOWEGO
+
+4. WARTOŚĆ ENERGETYCZNA BIOKOMPONENTÓW4) WYKORZYSTANYCH W PALIWACH CIEKŁYCH, O KTÓRYCH MOWA W ART. 30B UST. 3 PKT 1 LIT. A USTAWY10)
+
+Poz. 1618
+
+Biowęglowodory ciekłe – hydrorafinowane oleje stosowane
+do silników z zapłonem samoczynnym
+
+Biowęglowodory ciekłe – węglowodory syntetyczne
+wytworzone metodą Fischera-Tropscha do silników
+z zapłonem samoczynnym
+
+Biowęglowodory ciekłe wytwarzane w procesie
+współuwodornienia do silników z zapłonem samoczynnym
+
+RAZEM
+(suma wierszy: od 48 do 56)
+
+etylowy kwasów tłuszczowych
+
+Czysty olej roślinny
+
+metylowy kwasów tłuszczowych
+
+Biobutanol
+
+Ester
+
+Biometanol
+
+Nr wiersza
+
+Rodzaj biokomponentu
+
+Bioetanol
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+Ilość [tony]
+
+6/10
+
+4.3. ZAWARTYCH W OLEJU NAPĘDOWYM, KTÓRY MOŻE ZAWIERAĆ BIOWĘGLOWODORY CIEKŁE LUB DO 7,0 % OBJĘTOŚCIOWO INNYCH BIOKOMPONENTÓW
+
+Wartość energetyczna [MJ/kg]
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+Wartość energetyczna [MJ]
+
+Dziennik Ustaw
+Poz. 1618
+
+Olej napędowy bez dodatku biokomponentów
+
+Nr wiersza
+
+Rodzaj paliwa
+
+Olej napędowy
+
+Benzyny silnikowe E10
+
+Benzyny silnikowe E5
+
+Benzyny silnikowe E10 bez dodatku biokomponentów
+0,00
+
+0,00
+
+0,00
+
+Ilość [tony]
+
+Wartość energetyczna [MJ/kg]
+
+7/10
+
+Udział [%]
+
+0,00
+
+0,00
+
+0,00
+
+Wartość energetyczna [MJ]
+
+Dziennik Ustaw
+
+6. UDZIAŁ BIOKOMPONENTÓW W PALIWACH CIEKŁYCH, O KTÓRYCH MOWA W ART. 30B UST. 3 PKT 1 LIT. A USTAWY [%]12)
+
+Nr wiersza
+
+Rodzaj paliwa ciekłego
+
+Benzyny silnikowe E5 bez dodatku biokomponentów
+
+5. WARTOŚĆ ENERGETYCZNA PALIW CIEKŁYCH, O KTÓRYCH MOWA W ART. 30B UST. 3 PKT 1 LIT. A USTAWY11)
+
+Poz. 1618
+
+Rodzaj 2:
+
+Rodzaj 3:
+
+RAZEM
+(suma wierszy: od 64 do 66)
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+Ilość [tony]
+
+Rodzaj 2:
+
+Rodzaj 3:
+
+Rodzaj 4:
+
+Rodzaj 5:
+
+RAZEM
+(suma wierszy: od 68 do 72)
+
+Nr wiersza
+
+Rodzaj ciekłego paliwa węglowego pochodzącego
+z recyklingu lub gazowego paliwa węglowego
+pochodzącego z recyklingu
+
+Rodzaj 1:
+
+8/10
+
+0,00
+
+0,00
+
+0,00
+
+Dziennik Ustaw
+
+0,00
+
+0,00
+
+0,00
+
+Ilość [tony]
+
+7.2. ILOŚĆ I RODZAJE CIEKŁYCH PALIW WĘGLOWYCH POCHODZĄCYCH Z RECYKLINGU I GAZOWYCH PALIW WĘGLOWYCH POCHODZĄCYCH Z RECYKLINGU, O KTÓRYCH MOWA W ART. 30B UST. 3 PKT 3 USTAWY,
+ROZPORZĄDZONYCH PRZEZ DOKONANIE JAKIEJKOLWIEK CZYNNOŚCI PRAWNEJ LUB FAKTYCZNEJ SKUTKUJĄCEJ TRWAŁYM WYZBYCIEM SIĘ TYCH PALIW LUB ZUŻYTYCH NA POTRZEBY WŁASNE7), 14)
+
+Nr wiersza
+
+Rodzaj innego paliwa odnawialnego
+
+Rodzaj 1:
+
+7.1. ILOŚĆ I RODZAJE INNYCH PALIW ODNAWIALNYCH ROZPORZĄDZONYCH PRZEZ DOKONANIE JAKIEJKOLWIEK CZYNNOŚCI PRAWNEJ LUB FAKTYCZNEJ SKUTKUJĄCEJ TRWAŁYM WYZBYCIEM SIĘ TYCH PALIW LUB ZUŻYTYCH
+NA POTRZEBY WŁASNE13), 14)
+
+Poz. 1618
+
+Ie – ilość energii elektrycznej
+dostarczonej z sieci
+elektroenergetycznej do pojazdów
+kolejowych
+[ MJ ]
+
+Ie – ilość energii elektrycznej
+dostarczonej z sieci
+elektroenergetycznej do pojazdów
+drogowych
+[ MJ ]
+
+0,00
+
+0,00
+
+0,00
+
+[ MJ ]
+
+0,00
+
+Ioze – ilość energii elektrycznej
+z OZE dostarczona do pojazdów
+drogowych lub kolejowych
+
+Ib – ilość energii elektrycznej z OZE
+uzyskana z bezpośredniego
+podłączenia do instalacji
+wytwarzającej energię elektryczną
+z OZE (o której mowa w art. 21a
+ust. 3 i 4 ustawy) i dostarczana
+do pojazdów drogowych
+
+Uoze – średni udział energii
+elektrycznej z odnawialnych źródeł
+energii w całości zużytej energii
+elektrycznej brutto, o którym mowa
+w art. 21a ust. 2 ustawy, określony
+w obwieszczeniu, o którym mowa
+w art. 21a ust. 5 ustawy
+
+0,00
+
+0,00
+
+0,00
+
+[ MJ ]
+
+[ MJ ]
+
+[ MJ ]
+
+[ MJ ]
+
+Miejsce i data sporządzenia sprawozdania
+
+9/10
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+[ MJ ]
+
+Ioze – ilość energii elektrycznej
+z OZE dostarczona do pojazdów
+drogowych lub kolejowych
+
+Podpis osoby upoważnionej do reprezentowania podmiotu składającego sprawozdanie16)
+
+0,00
+
+0,00
+
+Ib – ilość energii elektrycznej z OZE
+uzyskana z bezpośredniego
+podłączenia do instalacji
+wytwarzającej energię elektryczną
+z OZE (o której mowa w art. 21a
+ust. 3 i 4 ustawy) i dostarczana
+do pojazdów drogowych
+
+Uoze – średni udział energii
+elektrycznej z odnawialnych źródeł
+energii w całości zużytej energii
+elektrycznej brutto, o którym mowa
+w art. 21a ust. 2 ustawy, określony
+w obwieszczeniu, o którym mowa
+w art. 21a ust. 5 ustawy
+
+0,00
+
+Jestem świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia wynikającej z art. 233 § 6 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny.
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+Ie – ilość energii elektrycznej
+dostarczonej z sieci
+elektroenergetycznej do pojazdów
+kolejowych
+
+Ie – ilość energii elektrycznej
+dostarczonej z sieci
+elektroenergetycznej do pojazdów
+drogowych
+
+Nr wiersza
+
+Rodzaj energii elektrycznej z OZE
+
+Dziennik Ustaw
+
+Energia elektryczna z OZE dostarczona do pojazdów
+drogowych
+Energia elektryczna z OZE dostarczona do pojazdów
+kolejowych
+RAZEM
+(suma wierszy: od 77 do 78)
+
+8.2. ILOŚĆ ENERGII ELEKTRYCZNEJ Z ODNAWIALNYCH ŹRÓDEŁ ENERGII W ENERGII ELEKTRYCZNEJ, O KTÓREJ MOWA W ART. 30B UST. 3 PKT 6 USTAWY, DOSTARCZONEJ DO POJAZDÓW DROGOWYCH LUB KOLEJOWYCH PRZEZ
+OPERATORA INFRASTRUKTURY ŁADOWANIA ORAZ PRZEWOŹNIKA KOLEJOWEGO, O KTÓREJ MOWA W ART. 21C UST. 1 USTAWY15)
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+Nr wiersza
+
+Rodzaj energii elektrycznej z OZE
+
+Energia elektryczna z OZE dostarczona do pojazdów
+drogowych
+Energia elektryczna z OZE dostarczona do pojazdów
+kolejowych
+RAZEM
+(suma wierszy: od 74 do 75)
+
+8.1. ILOŚĆ ENERGII ELEKTRYCZNEJ Z ODNAWIALNYCH ŹRÓDEŁ ENERGII W ENERGII ELEKTRYCZNEJ, O KTÓREJ MOWA W ART. 30B UST. 3 PKT 5 USTAWY,15) DOSTARCZONEJ DO POJAZDÓW DROGOWYCH LUB KOLEJOWYCH
+
+– 10 –
+Poz. 1618
+
+Minister właściwy do spraw klimatu ogłasza, w terminie do dnia 31 stycznia każdego roku, w drodze obwieszczenia, w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski” średni udział energii elektrycznej z odnawialnych źródeł energii w całości zużytej energii elektrycznej
+brutto.
+
+W przypadku sprawozdania składanego w postaci papierowej – czytelny podpis ze wskazaniem imienia i nazwiska; w przypadku sprawozdania składanego w postaci elektronicznej – kwalifikowany podpis elektroniczny albo podpis zaufany, albo podpis osobisty.
+
+Dziennik Ustaw
+
+10/10
+
+Wartość energetyczna dla ciekłych paliw węglowych pochodzących z recyklingu, gazowych paliw węglowych pochodzących z recyklingu oraz innych paliw odnawialnych przyjmuje wartość odpowiednią dla rodzaju paliwa powstałego w procesie produkcji i stanowiącego produkt
+końcowy.
+
+Wypełniając tabelę nr 3, należy w niej umieścić całkowitą ilość biopaliw ciekłych wraz z zawartością danego rodzaju biokomponentu (biokomponentów), rozporządzonych przez dokonanie jakiejkolwiek czynności prawnej lub faktycznej skutkującej trwałym wyzbyciem się biopaliw
+ciekłych lub zużytych przez podmiot realizujący Narodowy Cel Wskaźnikowy w okresie sprawozdawczym.
+
+Wypełniając tabelę nr 7.1, należy w niej umieścić całkowitą ilość innych paliw odnawialnych, rozporządzonych przez dokonanie jakiejkolwiek czynności prawnej lub faktycznej skutkującej trwałym wyzbyciem się innych paliw odnawialnych lub zużytych przez podmiot realizujący
+Narodowy Cel Wskaźnikowy w okresie sprawozdawczym.
+
+Wypełniając tabelę nr 2, należy w niej umieścić całkowitą ilość paliwa ciekłego wraz z zawartością danego rodzaju biokomponentu (biokomponentów), o której mowa w art. 23b ust. 2 ustawy, odpowiadającą ilości komponentów lub dodatków dodanych do tego paliwa.
+
+Udział biokomponentów w paliwach ciekłych, których ilości sprawozdano w tabeli nr 1, tj. zawartych w paliwach ciekłych wykorzystanych do realizacji obowiązku, o którym mowa w art. 23b ustawy, liczony według wartości energetycznej.
+
+W celu dokonania przeliczenia z jednostki objętości na jednostkę masy oraz z jednostki masy na jednostkę objętości należy stosować wartości wskazane w przepisach wydanych na podstawie art. 23 ust. 3 ustawy.
+
+Wypełniając tabelę nr 1, należy w niej umieścić całkowitą ilość paliwa ciekłego wraz z zawartością danego rodzaju biokomponentu (biokomponentów), która została wykorzystana przez podmiot realizujący Narodowy Cel Wskaźnikowy do realizacji obowiązku, o którym mowa w art. 23b
+ustawy.
+
+Wypełniając kolumnę 2 w tabelach nr 1–3, należy w niej uwzględnić całkowitą ilość paliwa ciekłego lub biopaliwa ciekłego, tj. wraz z zawartością danego rodzaju biokomponentu (biokomponentów).
+Natomiast wypełniając w tabelach nr 1–2 kolumny 3–11, a w tabeli nr 3 wypełniając kolumny 3–8, należy podać ilość danego rodzaju biokomponentu (biokomponentów) rozumianą jako jego zawartość w całkowitej ilości paliwa ciekłego lub biopaliwa ciekłego, podanej w kolumnie 2.
+
+Wartość energetyczna biokomponentów, których ilości sprawozdano w tabeli nr 1, tj. zawartych w paliwach ciekłych wykorzystanych do realizacji obowiązku, o którym mowa w art. 23b ustawy.
+
+Tabela uwzględnia jedynie biokomponenty ciekłe, o których mowa w art. 2 ust. 1 pkt 3a ustawy, które jako jedyne mają zastosowanie w paliwach ciekłych i biopaliwach ciekłych zgodnie z wymaganiami technicznymi.
+
+Wartość energetyczna benzyn silnikowych bez dodatku biokomponentów oraz oleju napędowego bez dodatku biokomponentów, których ilości sprawozdano w tabeli nr 1, tj. wykorzystanych do realizacji obowiązku, o którym mowa w art. 23b ustawy.
+
+Jeżeli podmiot posiada.
+
+Należy wpisać państwo, w którym podmiot realizujący Narodowy Cel Wskaźnikowy ma siedzibę lub miejsce zamieszkania.
+
+Firma, w brzmieniu zgodnym z wpisem występującym we właściwym rejestrze, tj. w Krajowym Rejestrze Sądowym lub Centralnej Ewidencji i Informacji o Działalności Gospodarczej, w przypadku podmiotów prowadzących działalność gospodarczą lub imię i nazwisko w przypadku osób
+fizycznych.
+
+Objaśnienia
+
+– 11 –
+Poz. 1618

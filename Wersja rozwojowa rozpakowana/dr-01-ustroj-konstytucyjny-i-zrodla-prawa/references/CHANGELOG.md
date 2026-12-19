@@ -1,5 +1,6 @@
 # CHANGELOG — dr-01-ustroj-konstytucyjny-i-zrodla-prawa
 
+- 3.37 (2026-12-19): WZORY-URZEDOWE.md dziedziny: wzory z rozporządzeń (rejestr JUR:wzory-urzedowe, ELI), czytane przez indeks prawa aplikacji z codzienną kontrolą zmian; odesłanie w SKILL.md
 - 3.36 (2026-12-18): W-6 z wyprzedzeniem: PUSP 2026/1621 od 2026-12-19 (art. 5 § 2a — forma komunikowania się i bezpłatny tłumacz; art. 157 § 1–1e — lista biegłych w systemie teleinformatycznym, przejściowe art. 2–3 do 2027-03-19; art. 175da § 9) — sprawdzone w ELI, reguła w mod-USP; migawka zamknięta
 - 3.35 (2026-12-16): W-5: zmiany przyszłe ujęte w t.j. w nagłówkach modułów (288 wpisów, odczyt W-4 37 par); znaczniki [OD] dla 2023/1904, 2026/507, 2026/176; rejestr zmian w czasie (W-4 11 nowelizacji); podstawy prawne pism prostych w warstwie PL (PODSTAWY-PISM-PROSTYCH.md, klucze pisma-proste-*-podstawy); uzupełnienia DR-02/03/04/08/09; KATALOG-TJ z segmentem przyszłych zmian (ELI 2026-12-16)
 - 3.34 (2026-12-16): mapa_dzu: t.j. Dz.U. 2026 poz. 1603 (UPPC, ELI 2026-12-16) — synchronizacja T11

@@ -1,0 +1,855 @@
+ŹRÓDŁO: Dz.U. 2023 poz. 827 (ELI DU/2023/827) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2023/827/text.pdf
+SHA-256 PDF: 13f868789022b0407add38e3f1228dcdb4475d697e8d94f4c805e9ed50a32d99
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2023/827; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 28 kwietnia 2023 r.
+Poz. 827
+ROZPORZĄDZENIE
+MINISTRA RODZINY I POLITYKI SPOŁECZNEJ 1)
+z dnia 27 kwietnia 2023 r.
+w sprawie określenia wzorów miesięcznych i rocznych informacji o zatrudnieniu, kształceniu lub o działalności
+na rzecz osób niepełnosprawnych
+Na podstawie art. 21 ust. 2f2 ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu
+osób niepełnosprawnych (Dz. U. z 2023 r. poz. 100, 173 i 240) zarządza się, co następuje:
+§ 1. Określa się wzory informacji, składanych Zarządowi Państwowego Funduszu Rehabilitacji Osób Niepełnosprawnych
+przez pracodawców osiągających wskaźniki zatrudnienia osób niepełnosprawnych, o których mowa w art. 21 ust. 2–2b
+ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych, zwanej
+dalej „ustawą”, jednostki organizacyjne, o których mowa w art. 21 ust. 2e ustawy, oraz pracodawców, o których mowa
+w art. 22 ust. 1 ustawy:
+
+wzór informacji ewidencyjnej zgłoszeniowej lub aktualizacyjnej, o symbolu INF-Z, stanowiący załącznik nr 1 do rozporządzenia;
+
+wzór informacji miesięcznej o zatrudnieniu osób niepełnosprawnych, o zatrudnieniu i kształceniu osób niepełnosprawnych lub o działalności na rzecz osób niepełnosprawnych, o symbolu INF-1, stanowiący załącznik nr 2 do rozporządzenia;
+
+wzór informacji rocznej o zatrudnieniu osób niepełnosprawnych, o zatrudnieniu i kształceniu osób niepełnosprawnych
+lub o działalności na rzecz osób niepełnosprawnych, o symbolu INF-2, stanowiący załącznik nr 3 do rozporządzenia.
+
+§ 2. 1. Informacje, o których mowa w § 1 pkt 1 i 2, za okresy sprawozdawcze począwszy od października 2022 r. oraz
+informacje, o których mowa w § 1 pkt 3, za okresy sprawozdawcze począwszy od 2022 r. składa się według wzorów określonych w niniejszym rozporządzeniu.
+2. Informacje, o których mowa w § 1 pkt 1 i 2, za okresy sprawozdawcze do września 2022 r. włącznie oraz informacje,
+o których mowa w § 1 pkt 3, za okresy sprawozdawcze do 2021 r. włącznie składa się według wzorów określonych w przepisach dotychczasowych.
+3. Zmian w informacjach, o których mowa w ust. 1 i 2, dokonuje się, składając informacje według wzorów określonych
+w niniejszym rozporządzeniu.
+4. W okresie czterech miesięcy od dnia wejścia w życie niniejszego rozporządzenia:
+
+informacje, o których mowa w § 1 pkt 1 i 2, za okresy sprawozdawcze począwszy od października 2022 r. oraz informacje,
+o których mowa w § 1 pkt 3, za 2022 rok mogą być składane według wzorów określonych w przepisach dotychczasowych;
+
+zmian w informacjach, o których mowa w pkt 1 i ust. 2, można dokonywać, składając informacje według wzorów
+określonych w przepisach dotychczasowych.
+
+Minister Rodziny i Polityki Społecznej kieruje działem administracji rządowej – zabezpieczenie społeczne, na podstawie § 1 ust. 2
+pkt 2 rozporządzenia Prezesa Rady Ministrów z dnia 6 października 2020 r. w sprawie szczegółowego zakresu działania Ministra
+Rodziny i Polityki Społecznej (Dz. U. z 2022 r. poz. 416).
+
+Dziennik Ustaw
+
+Poz. 827
+
+§ 3. Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia.2)
+Minister Rodziny i Polityki Społecznej: M. Maląg
+
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Rodziny, Pracy i Polityki Społecznej z dnia 27 września 2018 r.
+w sprawie określenia wzorów miesięcznych i rocznych informacji o zatrudnieniu, kształceniu lub o działalności na rzecz osób niepełnosprawnych (Dz. U. poz. 1857), które traci moc z dniem wejścia w życie niniejszego rozporządzenia zgodnie z art. 81 pkt 1 ustawy
+z dnia 5 sierpnia 2022 r. o ekonomii społecznej (Dz. U. poz. 1812 i 2140).
+
+Dziennik Ustaw
+
+Poz. 827
+Załączniki do rozporządzenia Ministra Rodziny i Polityki
+Społecznej z dnia 27 kwietnia 2023 r. (Dz. U. poz. 827)
+Załączniki do rozporządzeniaZałącznik
+Ministra Rodzinynr 1
+i Polityki Społecznej z dnia 27 kwietnia 2023 r..(poz. ….)
+
+WZÓR
+
+WZÓR
+
+Załącznik nr 1
+
+Informacja ewidencyjna zgłoszeniowa lub aktualizacyjna
+Tę informację sporządza pracodawca zwolniony z wpłat na Państwowy Fundusz Rehabilitacji Osób Niepełnosprawnych (PFRON), jeżeli osiąga
+odpowiedni wskaźnik zatrudnienia osób niepełnosprawnych, o którym mowa w art. 21 ust. 2, 2a lub 2b ustawy z dnia 27 sierpnia 1997 r. o
+rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych (Dz. U. z 2023 r. poz. 100, z późn. zm.), zwanej dalej „ustawą”, lub jest
+jednostką organizacyjną, o której mowa w art. 21 ust. 2e ustawy, a także pracodawca uprawniony do wystawiania informacji o kwocie obniżenia wpłat
+na PFRON, o którym mowa w art. 22 ust. 1 ustawy – za okres wpisany w pozycji 3. Składa się ją1 do PFRON2 nie później niż 20. dnia miesiąca
+następującego po miesiącu z poz. 3. Obowiązek ten wynika z art. 21 ust. 2f pkt 1 ustawy. Informację INF-Z można składać wraz z informacją INF-1 lub
+INF-2 albo odrębnie. Można nie składać informacji INF-Z, jeżeli nie zmieniły się dane wykazane we wcześniejszej informacji INF-Z lub w deklaracji
+DEK-Z3.
+
+INF-Z
+
+To jest informacja (1)  zgłoszeniowa /  aktualizacyjna z dnia (2)└──┴──┴──┴──┘-└──┴──┘-└──┴──┘ za okres (3)└──┴──┴──┴──┘–└──┴──┘,
+
+składana wraz z informacją (4) └──┘.
+
+Dane pracodawcy
+
+Numer w rejestrze PFRON: (5)└──┴──┴──┴──┴──┴──┴──┴──┴──┘ NIP: (6)└──┴──┴──┴──┴──┴──┴──┴──┴──┴──┘ REGON:
+Pracodawca:
+
+(7)└──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┘
+
+______________________________________________________________________ Ulica: (9) ______________________________
+
+Nr domu: (10) ______ Nr lokalu: (11) ______ Miejscowość: (12) ____________________________________________ Kod pocztowy: (13)└──┴──┘–└──┴──┴──┘
+
+Poczta: (14) ____________________________________________ Telefon:
+
+(15)
+
+_____________ E-mail:
+
+(16)
+
+__________________________________
+
+Adres do korespondencji14
+Adresat:
+
+(17)
+
+________________________________________________________________________ Ulica: (18) ______________________________
+
+Nr domu: (19) ______ Nr lokalu: (20) ______ Miejscowość: (21) ____________________________________________ Kod pocztowy: (22)└──┴──┘–└──┴──┴──┘
+
+Poczta: (23) ____________________________________________ Telefon:
+
+(24)
+
+_____________ E-mail:
+
+(25)
+
+__________________________________
+
+Dodatkowe informacje o pracodawcy16
+Typ pracodawcy:
+
+(26) └──┴──┴──┘└──┘
+
+Status pracodawcy:
+
+Struktura pracodawcy:
+
+(30) └──┘└──┘└──┘ Data wydania decyzji:
+
+(27)└──┘
+
+Stan pracodawcy:
+
+(28) └──┘└──┘└──┘
+
+Identyfikator adresu:
+
+(29) └──┴──┴──┴──┴──┴──┴──┘
+
+(31)└──┴──┴──┴──┘-└──┴──┘-└──┴──┘ Data uzyskania statusu: (32)└──┴──┴──┴──┘-└──┴──┘-└──┴──┘
+Data utraty statusu: (33)└──┴──┴──┴──┘-└──┴──┘-└──┴──┘ Dysponowanie zakładowym funduszem: (34) └──┘└──┘└──┘ Bycie podmiotem pomocy: (35) └──┘└──┘
+
+Status przedsiębiorstwa społecznego:
+Forma prawna:
+
+(39) └──┴──┘
+
+(36) └──┴──┘ └──┘└──┘
+
+Szczególna forma prawna:
+
+Pełna nazwa organu rejestrowego
+Nazwa rejestru lub ewidencji
+
+(46)
+
+(uzyskany:
+
+(40) └──┴──┴──┘
+
+(37)└──┴──┴──┴──┘ └──┴──┘ └──┴──┘
+
+Forma własności:
+
+(41) └──┴──┴──┘
+
+utracony:
+
+Wielkość:
+
+(38)└──┴──┴──┴──┘ └──┴──┘ └──┴──┘
+
+(42) └──┘
+
+PKD:
+
+(43)└──┴──┘└──┴──┘└──┘
+
+(44) ___________________________________________________ Data rejestracji (45)└──┴──┴──┴──┘-└──┴──┘-└──┴──┘
+_________________________________________ Numer w rejestrze lub ewidencji (47) ________________________
+
+Podleganie obowiązkowi wpłat na PFRON
+Okres, za który po raz pierwszy pracodawca podlegał obowiązkowi składania informacji INF-1 lub deklaracji wpłat:
+Pierwszy obowiązek sprawozdawczy:
+
+(48) └──┴──┴──┴──┘ └──┴──┘
+
+(49) └──┴──┘
+
+Osoba odpowiedzialna za kontakty z PFRON
+
+Imię i nazwisko: (50) ______________________________________ Telefon:
+
+(51)
+
+_____________ E-mail:
+
+(52)
+
+__________________________________
+
+Uwagi
+
+Oświadczenia końcowe
+Oświadczam, że znam przepisy dotyczące wpłat na PFRON. Dane zawarte w informacji są zgodne ze stanem prawnym i faktycznym.
+Imię i nazwisko osoby upoważnionej:
+
+(53)
+
+______________________________________________ Podpis:
+
+Informacja ewidencyjna zgłoszeniowa lub aktualizacyjna
+
+(54)
+
+______________________________
+
+INF-Z str. 1/1
+
+Dziennik Ustaw
+
+Poz. 827
+
+Objaśnienia do formularza INF-Z
+
+Informację INF-Z składa się w formie dokumentu elektronicznego.
+
+Zarząd PFRON mieści się pod adresem: al. Jana Pawła II 13, 00-828 Warszawa.
+
+Deklaracja wpłat na Państwowy Fundusz Rehabilitacji Osób Niepełnosprawnych – deklaracja ewidencyjna składana na podstawie art. 49 ust. 2
+ustawy.
+
+Proszę w odpowiednim polu wstawić znak „X”.
+
+Proszę wpisać datę w formacie: rok-miesiąc-dzień.
+
+Proszę wpisać okres sprawozdawczy w formacie rok-miesiąc, w którym:
+− pracodawca stał się podmiotem zobowiązanym do składania informacji INF-1, a dotychczas nie złożył informacji INF-Z ani deklaracji DEK-Z lub
+− zmieniły się dane wykazane we wcześniejszej informacji INF-Z lub w deklaracji DEK-Z.
+
+W poz. 4 proszę wpisać kod informacji, wraz z którą jest składana ta informacja INF-Z: 1 – dla informacji INF-1, 2 – dla informacji INF-2. W przypadku
+składania tej informacji INF-Z bez innych informacji proszę wpisać 0.
+
+Proszę wpisać numer, jeżeli został nadany pracodawcy przed dniem złożenia informacji.
+
+Proszę wpisać numer identyfikacji podatkowej, o ile jego nadanie wynika z przepisów prawa.
+
+Proszę wpisać numer REGON, o ile jego nadanie wynika z przepisów prawa. W przypadku posiadania 9-cyfrowego numeru REGON w poz. 7 proszę
+po dziewiątej cyfrze wpisać pięć zer.
+
+Proszę wpisać pełną nazwę albo imię i nazwisko pracodawcy. Pozycję 8 proszę wypełniać jednolicie w składanych informacjach, o których
+mowa w art. 21 ust. 2f ustawy, i deklaracjach, o których mowa w art. 49 ust. 2 ustawy.
+
+W przypadku korzystania z telefonu proszę wpisać dziewięciocyfrowy numer telefonu.
+
+Proszę wypełnić w przypadku korzystania z poczty elektronicznej.
+
+Poz. 17–25 proszę wypełnić, jeżeli adres, na który PFRON ma kierować korespondencję do pracodawcy, jest inny niż adres wykazany w bloku Dane
+pracodawcy.
+
+Proszę wpisać odpowiednio imię i nazwisko osoby lub nazwę podmiotu, do których należy kierować korespondencję do pracodawcy. Pozycję 17
+proszę wypełniać jednolicie w składanych informacjach, o których mowa w art. 21 ust. 2f ustawy, i deklaracjach, o których mowa w art. 49 ust. 2 ustawy.
+
+Poz. 44–47 wypełnia się, jeżeli obowiązek wykazania pracodawcy w ewidencji lub rejestrze wynika z przepisów prawa.
+
+Kod typu pracodawcy składa się z dwóch znaków.
+
+Pierwszy dotyczy podstawowego typu pracodawcy.
+Pracodawcy, o których mowa w art. 21 ust. 2a ustawy, wpisują: A01 – państwowa jednostka organizacyjna – jednostka budżetowa, A02 – państwowa
+jednostka organizacyjna – zakład budżetowy, A03 – państwowa jednostka organizacyjna – gospodarstwo pomocnicze, A04 – państwowa jednostka
+organizacyjna – instytucja kultury, A05 – państwowa jednostka organizacyjna – jednostka organizacyjna zajmująca się statutowo ochroną dóbr kultury
+uznanych za pomnik historii, A06 – samorządowa jednostka organizacyjna – jednostka budżetowa, A07 – samorządowa jednostka organizacyjna – zakład
+budżetowy, A08 – samorządowa jednostka organizacyjna – gospodarstwo pomocnicze, A09 – samorządowa jednostka organizacyjna – instytucja kultury,
+A10 – samorządowa jednostka organizacyjna – jednostka organizacyjna zajmująca się statutowo ochroną dóbr kultury uznanych za pomnik historii, A11 –
+inna jednostka organizacyjna zajmująca się statutowo ochroną dóbr kultury uznanych za pomnik historii,
+Pracodawcy, o których mowa w art. 21 ust. 2b ustawy, wpisują: B01 – uczelnia publiczna, B02 − uczelnia niepubliczna, B03 – publiczna wyższa szkoła
+zawodowa, B04 – niepubliczna wyższa szkoła zawodowa, B05 – szkoła publiczna, B06 ‒ szkoła niepubliczna, B07 – publiczna placówka opiekuńczo-wychowawcza, B08 – niepubliczna placówka opiekuńczo-wychowawcza, B09 ‒ publiczna placówka resocjalizacyjna, B10 – niepubliczna placówka
+resocjalizacyjna, B11 – zakład kształcenia nauczycieli, B12 – publiczny żłobek, B13 ‒ niepubliczny żłobek, B14 – regionalna placówka opiekuńczo-terapeutyczna, B15 – interwencyjny ośrodek preadopcyjny, B16 – klub dziecięcy, B17 – publiczne przedszkole, B18 – niepubliczne przedszkole, B19 –
+publiczne inne formy wychowania przedszkolnego, B20 – niepubliczne inne formy wychowania przedszkolnego,
+Pracodawcy, o których mowa w art. 21 ust. 2e ustawy, wpisują: E01 – publiczna jednostka organizacyjna niedziałająca w celu osiągnięcia zysku, której
+wyłącznym przedmiotem prowadzonej działalności jest rehabilitacja społeczna i lecznicza osób niepełnosprawnych, E02 – publiczna jednostka
+organizacyjna niedziałająca w celu osiągnięcia zysku, której wyłącznym przedmiotem prowadzonej działalności jest edukacja osób niepełnosprawnych,
+E03 ‒ publiczna jednostka organizacyjna niedziałająca w celu osiągnięcia zysku, której wyłącznym przedmiotem prowadzonej działalności jest opieka nad
+osobami niepełnosprawnymi, E04 – niepubliczna jednostka organizacyjna niedziałająca w celu osiągnięcia zysku, której wyłącznym przedmiotem
+prowadzonej działalności jest rehabilitacja społeczna i lecznicza osób niepełnosprawnych, E05 – hospicjum, E06 – dom pomocy społecznej,
+E07 ‒ niepubliczna jednostka organizacyjna niedziałająca w celu osiągnięcia zysku, której wyłącznym przedmiotem prowadzonej działalności jest
+edukacja osób niepełnosprawnych, E08 – niepubliczna jednostka organizacyjna niedziałająca w celu osiągnięcia zysku, której wyłącznym przedmiotem
+prowadzonej działalności jest opieka nad osobami niepełnosprawnymi, E09 – zakład opiekuńczo-leczniczy,
+Pozostali pracodawcy wpisują: ZZZ – inny pracodawca, podmiot lub inna osoba.
+Drugi znak dotyczy uzupełniającego typu pracodawcy: 1 – podmiot publiczny w rozumieniu art. 3 ustawy z dnia 19 lipca 2019 r. o zapewnianiu
+dostępności osobom ze szczególnymi potrzebami (Dz. U. z 2022 r. poz. 2240), 2 – podmiot inny niż publiczny realizujący zadanie finansowane z udziałem
+środków publicznych lub zamówienie publiczne, 3 – niewymieniony w 1 ani 2 przedsiębiorca lub organizacje pozarządowe, o których mowa w art. 3 ust. 2
+ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie (Dz. U. z 2023 r. poz. 571), 0 – inny pracodawca.
+
+Proszę wpisać 1 – w przypadku jednostki organizacyjnej, o której mowa w art. 2 pkt 1 ustawy z dnia 5 września 2016 r. o szczególnych zasadach
+rozliczeń podatku od towarów i usług oraz dokonywania zwrotu środków publicznych przeznaczonych na realizację projektów finansowanych z udziałem
+środków pochodzących z budżetu Unii Europejskiej lub od państw członkowskich Europejskiego Porozumienia o Wolnym Handlu przez jednostki
+samorządu terytorialnego (Dz. U. z 2018 r. poz. 280), 2 – w przypadku wydzielonej jednostki organizacyjnej wchodzącej w skład innych podmiotów,
+0 ‒ w przypadku innej jednostki.
+
+Kod stanu pracodawcy składa się z trzech znaków. Pierwszy dotyczy stanu, w którym znajduje się pracodawca: 1 – w likwidacji,
+2 − w upadłości obejmującej likwidację majątku upadłego, 3 – w upadłości z możliwością zawarcia układu, 0 – inny. Drugi znak dotyczy tego, czy stan ten
+powstał w okresie z poz. 3: 0 – nie, 1 – tak. Trzeci znak dotyczy tego, czy stan ten dobiegł końca w okresie z poz. 3: 0 – nie, 1 – tak.
+
+Proszę wpisać pełne, siedmiocyfrowe oznaczenie gminy, na obszarze której pracodawca ma odpowiednio siedzibę lub ostatnie miejsce
+zamieszkania – zgodnie z rozporządzeniem Rady Ministrów z dnia 15 grudnia 1998 r. w sprawie szczegółowych zasad prowadzenia, stosowania
+i udostępniania krajowego rejestru urzędowego podziału terytorialnego kraju oraz związanych z tym obowiązków organów administracji rządowej
+i jednostek samorządu terytorialnego (Dz. U. poz. 1031, z późn. zm.). Identyfikatory terytorialne gmin dostępne są na stronie internetowej Głównego
+Urzędu Statystycznego.
+
+Dziennik Ustaw
+
+Poz. 827
+
+Kod statusu pracodawcy składa się z trzech znaków. Pierwszy znak dotyczy przynależności pracodawcy do podmiotów otwartego lub chronionego
+rynku pracy: 1 – pracodawca prowadzący zakład pracy chronionej, 2 – zakład aktywności zawodowej, 3 – organizator zakładu aktywności zawodowej
+będący pracodawcą pracowników zatrudnionych w zakładzie aktywności zawodowej, 0 – inny pracodawca. Jeżeli przynależność pracodawcy
+do jednej z grup oznaczonych kodami 1–3 uległa zmianie w trakcie okresu sprawozdawczego, to proszę podać kod ostatniej przynależności pracodawcy.
+Drugi znak dotyczy tego, czy status ten został nabyty z dniem przypadającym w okresie z poz. 3: 0 – nie, 1 – tak. Trzeci znak dotyczy tego, czy status
+o kodzie 1, 2 lub 3 został utracony z dniem przypadającym w okresie z poz. 3: 0 – nie, 1 – tak.
+
+Proszę wpisać datę wydania ostatniej decyzji dotyczącej statusu zakładu pracy chronionej lub zakładu aktywności zawodowej, jeżeli drugi lub trzeci
+znak kodu z poz. 30 to 1. Proszę wpisać datę w formacie: rok-miesiąc-dzień.
+
+Proszę wypełnić poz. 32, jeżeli drugi znak kodu z poz. 30 to 1. Proszę wpisać datę w formacie: rok-miesiąc-dzień.
+
+Proszę wypełnić poz. 33, jeżeli trzeci znak kodu z poz. 30 to 1. Proszę wpisać datę w formacie: rok-miesiąc-dzień.
+
+Kod dysponowania zakładowym funduszem składa się z trzech znaków. Pierwszy znak dotyczy bycia dysponentem zakładowego funduszu:
+1 ‒ dysponent zakładowego funduszem aktywności, 2 – dysponent zakładowego funduszu rehabilitacji osób niepełnosprawnych, 0 – pracodawca
+niebędący dysponentem zakładowego funduszu aktywności ani zakładowego funduszu rehabilitacji osób niepełnosprawnych. Jeżeli przynależność
+pracodawcy do jednej z grup oznaczonych kodami 1 lub 2 uległa zmianie w trakcie okresu sprawozdawczego, to proszę podać kod ostatniej
+przynależności pracodawcy. Drugi znak dotyczy tego, czy stan oznaczony kodem 1 lub 2 w pierwszym znaku w tej pozycji powstał w dniu przypadającym
+w okresie z poz. 3: 0 – nie, 1 – tak. Trzeci znak dotyczy tego, czy stan oznaczony kodem 1 lub 2 w pierwszym znaku w tej pozycji zakończył się z dniem
+przypadającym w okresie z poz. 3: 0 – nie, 1 – tak.
+
+Kod przynależności pracodawcy do beneficjentów pomocy publicznej składa się z dwóch znaków. Pierwszy znak dotyczy zakresu podlegania
+zasadom pomocy publicznej: 1 – pracodawca jest podmiotem pomocy publicznej w całości, 2 – pracodawca jest podmiotem pomocy publicznej w części,
+0 – pracodawca nie jest podmiotem pomocy publicznej. Drugi znak dotyczy możliwości stosowania szczególnych rozwiązań w związku z sytuacją
+ekonomiczną pracodawcy: 1 – pracodawca będący podmiotem pomocy publicznej jest w trudnej sytuacji ekonomicznej i spełnia warunki określone
+w Sekcji 3.1 komunikatu Komisji – Tymczasowe ramy środków pomocy państwa w celu wsparcia gospodarki w kontekście trwającej epidemii COVID-19
+(2020/C 91 I/01) (Dz. Urz. UE C 91I z 20.03.2020, str. 1, ze zm.), 2 – pracodawca będący podmiotem pomocy publicznej jest w trudnej sytuacji
+ekonomicznej i nie spełnia warunków określonych w Sekcji 3.1 komunikatu Komisji, 3 – pracodawca nie jest w trudnej sytuacji ekonomicznej,
+0 ‒ pracodawca nie jest podmiotem pomocy publicznej.
+
+Kod statusu przedsiębiorstwa społecznego pracodawcy składa się z trzech znaków.
+
+Pierwszy znak dotyczy przynależności do przedsiębiorstw społecznych przez pracodawców – podmioty ekonomii społecznej (P1-P8) lub pracodawców
+– organizatorów i tworzących podmioty ekonomii społecznej (O1-O4) lub nieposiadania statusu przedsiębiorstwa społecznego (XX): P1 – spółdzielnia
+socjalna, P2 – spółdzielnia inwalidów, P3 – spółdzielnia niewidomych, inna spółdzielnia pracy, P4 – spółdzielnia produkcji rolnej, P5 – organizacja
+pozarządowa, o której mowa w art. 3 ust. 2 ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie, niebędąca partią
+polityczną, europejską partią polityczną, związkiem zawodowym i organizacją pracodawców, samorządem zawodowym, fundacją utworzoną przez partie
+polityczne i europejską fundacją polityczną), P6 – osoba prawna lub jednostka organizacyjna działająca na podstawie przepisów o stosunku Państwa do
+kościołów i związków wyznaniowych oraz o gwarancjach wolności sumienia i wyznania, której cele statutowe obejmują prowadzenie działalności pożytku
+publicznego, P7 – stowarzyszenie jednostek samorządu terytorialnego, P8 – spółka akcyjna, spółka z ograniczoną odpowiedzialnością lub klub sportowy
+będący spółką działającą na podstawie przepisów ustawy z dnia 25 czerwca 2010 r. o sporcie (Dz. U. z 2022 r. poz. 1599, z późn. zm.), jeżeli nie działa
+w celu osiągnięcia zysku oraz przeznacza całość dochodu na realizację celów statutowych oraz nie przeznacza zysku do podziału między swoich
+udziałowców, akcjonariuszy i pracowników, O1 – organizator zakładu aktywności zawodowej, O2 – organizator warsztatu terapii zajęciowej, O3 –
+instytucja tworząca centrum integracji społecznej, O4 – podmiot prowadzący klub integracji społecznej, XX – pracodawca nieposiadający statusu
+przedsiębiorstwa społecznego. Jeżeli przynależność pracodawcy do jednej z grup oznaczonych kodami P1–O4 uległa zmianie w trakcie okresu
+sprawozdawczego, to proszę podać kod ostatniej przynależności pracodawcy.
+Drugi znak dotyczy tego, czy status o kodzie innym niż XX został nabyty z dniem przypadającym w okresie z poz. 3: 0 – nie, 1 – tak.
+Trzeci znak dotyczy tego, czy status o kodzie innym niż XX został utracony z dniem przypadającym w okresie z poz. 3: 0 – nie, 1 – tak.
+Pierwszy znak poz. 36 = XX w przypadku składania informacji INF-Z za okresy sprawozdawcze do sierpnia 2022 r. włącznie.
+
+Proszę wypełnić poz. 37, jeżeli drugi znak kodu z poz. 36 to 1. Proszę wpisać datę w formacie: rok-miesiąc-dzień.
+
+Proszę wypełnić poz. 38, jeżeli trzeci znak kodu z poz. 36 to 1. Proszę wpisać datę w formacie: rok-miesiąc-dzień.
+
+Proszę wpisać kod odpowiadający formie prawnej pracodawcy: 1A – przedsiębiorstwo państwowe, 1B – jednoosobowa spółka Skarbu Państwa, 1C –
+jednoosobowa spółka jednostki samorządu terytorialnego, w rozumieniu przepisów o gospodarce komunalnej, 1D – spółka akcyjna albo spółka
+z ograniczoną odpowiedzialnością, w stosunku do których Skarb Państwa, jednostka samorządu terytorialnego, przedsiębiorstwo państwowe
+lub jednoosobowa spółka Skarbu Państwa są podmiotami, które posiadają uprawnienia takie jak przedsiębiorcy dominujący w rozumieniu przepisów
+o ochronie konkurencji i konsumentów, 2 – pracodawca nienależący do kategorii określonych kodem od 1A do 1D.
+
+Proszę wpisać kod szczególnej formy prawnej określony w przepisach dotyczących sposobu i metodologii prowadzenia i aktualizacji rejestru
+podmiotów gospodarki narodowej.
+
+Forma własności jest określana na podstawie procentowego udziału własności, zgodnie z przepisami dotyczącymi sposobu i metodologii
+prowadzenia i aktualizacji krajowego rejestru urzędowego podmiotów gospodarki narodowej. Proszę podać kolejno odpowiednie kody odpowiadające
+własności: 1 – Skarbu Państwa, 2 – państwowych osób prawnych, 3 – jednostek samorządu terytorialnego, 4 – krajowych osób fizycznych,
+5 ‒ pozostałych krajowych jednostek prywatnych, 6 – osób zagranicznych.
+
+Proszę podać odpowiedni kod. Kod 0 – mikroprzedsiębiorca, kod 1 – przedsiębiorca mały, kod 2 – przedsiębiorca średni, kod 3 – inny przedsiębiorca,
+kod 4 – pracodawca niebędący przedsiębiorcą. Proszę ustalić wielkość przedsiębiorcy zgodnie ze wspólnotową definicją mikroprzedsiębiorstw, małych
+i średnich przedsiębiorstw obowiązującą w okresie z poz. 3.
+
+Proszę wpisać numer, o ile jego nadanie wynika z przepisów prawa. Proszę wpisać klasę rodzaju działalności zgodnie z rozporządzeniem Rady
+Ministrów z dnia 24 grudnia 2007 r. w sprawie Polskiej Klasyfikacji Działalności (PKD) (Dz. U. poz. 1885, z późn. zm.).
+
+Dotyczy także organów wydających koncesje, zezwolenia, pozwolenia.
+
+Nazwa rejestru lub ewidencji, w których pracodawca jest zarejestrowany, np. Krajowy Rejestr Sądowy, Centralna Ewidencja i Informacja
+o Działalności Gospodarczej.
+
+Proszę wpisać datę w formacie: rok-miesiąc.
+
+Proszę wpisać kod pierwszego obowiązku sprawozdawczego: D1 – jeżeli pierwszym obowiązkiem sprawozdawczym była deklaracja DEK-1-0, DEK1-a lub DEK-1-b, D2 – jeżeli pierwszym obowiązkiem sprawozdawczym była deklaracja DEK-W, D3 – jeżeli pierwszym obowiązkiem sprawozdawczym
+była deklaracja DEK-2-a, D4 – jeżeli pierwszym obowiązkiem sprawozdawczym była deklaracja DEK-2-b, D5 – jeżeli pierwszym obowiązkiem
+sprawozdawczym była deklaracja DEK-2-u, I1 – jeżeli pierwszym obowiązkiem sprawozdawczym była informacja INF 1 składana w związku z
+korzystaniem ze zwolnienia z wpłat, I2 – jeżeli pierwszym obowiązkiem sprawozdawczym była informacja INF 1 składana w związku ze spełnianiem
+warunków określonych w art. 22 ust. 1 ustawy przez przedsiębiorstwa społeczne, I3 – jeżeli pierwszym obowiązkiem sprawozdawczym była informacja
+INF 1 składana w związku ze spełnianiem warunków określonych w art. 22 ust. 1 ustawy przez zakłady aktywności zawodowej.
+
+Dziennik Ustaw
+
+Poz. 827
+
+Proszę wpisać dane osoby uprawnionej lub upoważnionej do reprezentowania pracodawcy w przypadku wypełniania informacji przez tę osobę, a nie
+osobiście przez pracodawcę.
+
+Podpis osoby z poz. 53, a w przypadku niewypełnienia poz. 53 – podpis pracodawcy. Po podpisaniu informacji podpisem elektronicznym poz. 54 jest
+wypełniana automatycznie imieniem i nazwiskiem osoby, która użyła tego podpisu.
+
+Dziennik Ustaw
+
+Poz. 827
+Załącznik nr 2
+Załącznik nr 2
+
+WZÓR
+WZÓR
+
+Informacja miesięczna o zatrudnieniu osób niepełnosprawnych, o zatrudnieniu
+i kształceniu osób niepełnosprawnych lub o działalności na rzecz osób niepełnosprawnych
+Tę informację wypełnia pracodawca zwolniony z wpłat na Państwowy Fundusz Rehabilitacji Osób Niepełnosprawnych
+(PFRON), jeżeli osiąga
+odpowiedni wskaźnik zatrudnienia osób niepełnosprawnych, o którym mowa w art. 21 ust. 2, 2a lub 2b1 ustawy z dnia 27 sierpnia 1997 r. o
+rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych (Dz. U. z 2023 r. poz. 100, z późn. zm.), zwanej dalej „ustawą”, lub jest
+jednostką organizacyjną, o której mowa w art. 21 ust. 2e ustawy, a także pracodawca uprawniony do wystawiania informacji o kwocie obniżenia wpłat
+na PFRON, o którym mowa w art. 22 ust. 1 ustawy za miesiąc z poz. 2. Składa się ją2 do PFRON3 nie później niż 20. dnia miesiąca następującego po
+miesiącu z poz. 2. Obowiązek ten wynika z art. 21 ust. 2f pkt 2 ustawy. W przypadku zmian danych ewidencyjnych lub składania informacji INF-1 po
+raz pierwszy, proszę dołączyć do niej informację INF-Z.
+
+INF-1
+
+To jest informacja (1)  zwykła /  korygująca za okres (2)└──┴──┴──┴──┘–└──┴──┘ wypełniona w dniu (3)└──┴──┴──┴──┘-└──┴──┘-└──┴──┘
+
+Dane pracodawcy
+
+Numer w rejestrze PFRON: (4)└──┴──┴──┴──┴──┴──┴──┴──┴──┘ NIP: (5)└──┴──┴──┴──┴──┴──┴──┴──┴──┴──┘ REGON: (6)└──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┘
+Pracodawca:
+
+______________________________________________________________________ Ulica: (8) ______________________________
+
+Nr domu: (9) ______ Nr lokalu: (10) ______ Miejscowość: (11) ____________________________________________ Kod pocztowy: (12)└──┴──┘–└──┴──┴──┘
+
+Poczta: (13) ____________________________________________ Telefon:
+Zwolnienie z wpłat na PFRON:
+
+(16)└──┘
+
+(14)
+
+_____________ E-mail:
+
+(15)
+
+__________________________________
+
+Uprawnienie do wystawiania informacji o kwocie obniżenia wpłat na PFRON:
+
+(17)└──┘
+
+Dane o zatrudnieniu i kształceniu osób niepełnosprawnych oraz o działalności na ich rzecz15
+
+Proszę podać stany zatrudnienia pracowników w etatach (E) i osobach (O) oraz liczbę dzieci, wychowanków, uczniów, studentów i słuchaczy (K).
+
+Stan E ogółem to: (E0)└──┴──┴──┴──┴──┘,└──┴──┘ Stan O ogółem to: (O0)└──┴──┴──┴──┴──┘,└──┴──┘ Stan K ogółem to: (K0)└──┴──┴──┴──┴──┘,└──┴──┘.
+
+Ogółem
+osoby
+niepełnosprawne
+
+Osoby niepełnosprawne
+
+Osoby niepełnosprawne
+
+o znacznym
+
+o umiarkowanym
+
+stopniu niepełnosprawności
+
+stopniu niepełnosprawności
+
+ze szczególnymi
+
+pozostałe
+
+schorzeniami18
+
+Osoby
+
+Osoby
+niepełnosprawne
+o lekkim stopniu
+
+ze szczególnymi
+schorzeniami18
+
+pozostałe
+
+niepełnosprawności
+
+niepełnosprawne
+bez ustalonego
+stopnia
+niepełnosprawności
+
+Proszę podać stany zatrudnienia: pracowników ze schorzeniami wymienionymi w art. 22 ust. 1 pkt 2 ustawy (U) , osób, o których mowa w art. 28 ust. 1
+
+pkt 1 lit. b ustawy (C) , pracowników zakładu aktywności zawodowej wymienionych w art. 29 ust. 1 pkt 1 lit. b ustawy (Z) , wykonawców pracy
+
+nakładczej (W) oraz osób wliczanych do stanu ogółem w przedsiębiorstwie społecznym (P) .
+
+Osoby niepełnosprawne
+
+Osoby niepełnosprawne
+
+Osoby niepełnosprawne
+
+Osoby niepełnosprawne
+
+o znacznym
+
+o umiarkowanym
+
+o lekkim stopniu
+
+bez ustalonego
+
+wszyscy zatrudnieni
+
+stopniu niepełnosprawności
+
+stopniu niepełnosprawności
+
+niepełnosprawności
+
+stopnia niepełnosprawności
+
+Ogółem
+
+Proszę wskazać rodzaje działań pracodawcy na rzecz osób niepełnosprawnych:
+
+(18)└──┴──┘
+
+Uwagi
+Oświadczenia końcowe
+Oświadczam, że znam przepisy dotyczące wpłat na PFRON oraz ich obniżania. Dane zawarte w informacji są zgodne ze stanem prawnym i faktycznym.
+
+Imię i nazwisko osoby upoważnionej:
+
+(19)
+
+______________________________________________ Podpis:
+
+(20)
+
+______________________________
+
+Informacja miesięczna o zatrudnieniu osób niepełnosprawnych, o zatrudnieniu i kształceniu osób niepełnosprawnych lub o działalności na rzecz (…)
+
+INF-1 str. 1/1
+
+Dziennik Ustaw
+
+Poz. 827
+
+Objaśnienia do formularza INF-1
+
+Informację INF-1 składają także pracodawcy będący zespołami szkół lub placówek, jeżeli zespoły te składają się wyłącznie z jednostek, o których
+mowa w art. 21 ust. 2b ustawy (niebędących odrębnymi pracodawcami), a także pracodawcy będący podmiotami prowadzącymi wyłącznie jednostki,
+o których mowa w art. 21 ust. 2b ustawy (niebędące odrębnymi pracodawcami).
+
+Informację INF-1 składa się w formie dokumentu elektronicznego.
+
+Zarząd PFRON mieści się pod adresem: al. Jana Pawła II 13, 00-828 Warszawa.
+
+Proszę w odpowiednim polu wstawić znak „X”.
+
+Proszę wpisać rok i miesiąc, za który odpowiednio pracodawca osiągnął dotyczący go wskaźnik, o którym mowa w art.21 ust. 2, 2a lub 2b ustawy,
+prowadził działalność, o której mowa w art. 21 ust. 2e stawy lub spełniał warunki określone w art. 22 ust. 1 ustawy.
+
+Proszę wpisać datę w formacie: rok-miesiąc-dzień.
+
+Proszę wpisać numer, jeżeli został nadany pracodawcy przed dniem złożenia informacji.
+
+Proszę wpisać numer identyfikacji podatkowej, o ile jego nadanie wynika z przepisów prawa.
+
+Proszę wpisać numer REGON, o ile jego nadanie wynika z przepisów prawa. W przypadku posiadania 9-cyfrowego numeru REGON w poz. 6
+proszę po dziewiątej cyfrze wpisać pięć zer.
+
+Proszę wpisać pełną nazwę albo imię i nazwisko pracodawcy. Poz. 7 proszę wypełniać jednolicie w składanych informacjach, o których mowa
+w art. 21 ust. 2f ustawy, i deklaracjach, o których mowa w art. 49 ust. 2 ustawy.
+
+W przypadku korzystania z telefonu, proszę wpisać dziewięciocyfrowy numer telefonu w poz. 14.
+
+Proszę wypełnić w przypadku korzystania z poczty elektronicznej.
+
+Proszę wpisać kod zwolnienia z wpłat: 0 – w przypadku korzystania ze zwolnienia na podstawie art. 21 ust. 2 ustawy, A – w przypadku
+korzystania ze zwolnienia na podstawie art. 21 ust. 2a ustawy, B – w przypadku korzystania ze zwolnienia na podstawie art. 21 ust. 2b ustawy, E – w
+przypadku korzystania ze zwolnienia na podstawie art. 21 ust. 2e ustawy, X – w pozostałych przypadkach.
+
+Proszę wpisać kod uprawnienia do wystawiania informacji o kwocie obniżenia wpłat na PFRON pracodawcy spełniającego warunki określone w
+art. 22 ust. 1 ustawy w okresie z poz. 2: 1 – w przypadku zakładu aktywności zawodowej, 2 – w przypadku przedsiębiorstwa społecznego, 3 – w
+przypadku innego pracodawcy, X – w przypadku niespełniania warunków określonych w art. 22 ust. 1 ustawy w okresie z poz. 2.
+
+W poz. E0, O0 i K0 oraz w tabelach T1 i T2 wpisuje się dane z dokładnością do dwóch miejsc po przecinku. Jeżeli trzecia cyfra po przecinku
+należy do przedziału od 5 do 9, to stosuje się zaokrąglenie w górę, a gdy jest mniejsza niż 5, to pierwszą i drugą cyfrę po przecinku pozostawia się bez
+zmian.
+
+W poz.E0 i O0 oraz w tabeli T1 w wierszach oznaczonych symbolami E i O proszę wpisać przeciętne miesięczne stany zatrudnienia
+pracowników: w etatach (w poz. E0 i komórkach E1‒E7) oraz w osobach (w poz. O0 i komórkach O1–O7). W poz. E0 i O0 oraz w komórkach E1–O7
+proszę wykazać rzeczywiste zatrudnienie pracowników w rozumieniu art. 2 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2022 r. poz.
+1510, z późn. zm.) w okresie sprawozdawczym z poz. 2. Dane do wpisania w poz. E0 i O0 ustala się na podstawie art. 21 ust. 1 i 5 ustawy, a dane do
+wpisania w komórkach E1–E7 i O1–O7 – na podstawie art. 2a oraz art. 21 ust. 1 i 5 ustawy.
+
+W poz. K0 i w wierszu oznaczonym symbolem K (w komórkach K1–K7) proszę wpisać przeciętne miesięczne stany dzieci, wychowanków,
+uczniów, studentów i słuchaczy – w osobach. W poz. K0 proszę wpisać ostatni stan dzieci, wychowanków, uczniów, studentów i słuchaczy wykazany w
+roku poprzedzającym rok z poz. 2 na podstawie przepisów o systemie informacji oświatowej lub w sprawozdaniu na podstawie przepisów w sprawie
+określenia wzorów formularzy sprawozdawczych, objaśnień co do sposobu ich wypełniania oraz wzorów kwestionariuszy i ankiet statystycznych
+stosowanych w badaniach statystycznych ustalonych w programie badań statystycznych statystyki publicznej. Jeżeli w roku poprzedzającym rok
+z poz. 2 składający nie miał obowiązku wykazywania tego stanu lub stan ten był równy 0, to w komórce K0 proszę wpisać 0,01. W komórkach K1–K7
+proszę wpisać rzeczywisty stan dzieci, wychowanków, uczniów, studentów i słuchaczy (będących osobami niepełnosprawnymi) w okresie
+sprawozdawczym z poz. 2. .
+
+W komórkach E2, E4, O2, O4, K2, K4 proszę wpisać stany dotyczące osób, u których stwierdzono którekolwiek ze szczególnych schorzeń
+wymienionych w § 1 rozporządzenia Ministra Pracy i Polityki Socjalnej z dnia 18 września 1998 r. w sprawie rodzajów schorzeń uzasadniających
+obniżenie wskaźnika zatrudnienia osób niepełnosprawnych oraz sposobu jego obniżania (Dz. U. poz. 820, z późn. zm.).
+
+W tabeli T2 w wierszu oznaczonym symbolem U proszę wpisać przeciętne miesięczne stany zatrudnienia pracowników w okresie
+sprawozdawczym z poz. 2 (w etatach). W komórkach U2–U5 proszę wykazać rzeczywiste zatrudnienie pracowników w rozumieniu art. 2 Kodeksu pracy
+będących osobami niewidomymi lub osobami, w odniesieniu do których orzeczono chorobę psychiczną, upośledzenie umysłowe, całościowe
+zaburzenia rozwojowe lub epilepsję. Dane do wpisania w komórkach U2–U5 ustala się zgodnie z art. 2a oraz art. 21 ust. 1 i 5 ustawy.
+
+Wypełnia pracodawca będący zakładem pracy chronionej. W tabeli T2 w wierszu oznaczonym symbolem C proszę wpisać przeciętne miesięczne
+stany zatrudnienia osób o szczególnych schorzeniach wymienionych w art. 28 ust. 1 pkt 1 lit b ustawy, w okresie sprawozdawczym z poz. 2 (w
+etatach). W komórkach C1–C5 proszę wykazać rzeczywiste zatrudnienie i uwzględnić pracowników w rozumieniu art. 2 Kodeksu pracy i wykonawców
+pracy nakładczej, o których mowa w art. 28 ust. 3 ustawy, będących osobami niewidomymi, psychicznie chorymi lub z upośledzonymi umysłowo. Dane
+do wpisania w komórkach C2–C5 ustala się zgodnie z art. 2a i art. 21 ust. 5 ustawy.
+
+Wypełnia pracodawca będący zakładem aktywności zawodowej. W tabeli T2 w wierszu oznaczonym symbolem Z proszę wpisać przeciętne
+miesięczne stany zatrudnienia osób o szczególnych schorzeniach wymienionych w art. 29 ust. 1 pkt 1 lit b ustawy, w okresie sprawozdawczym z poz. 2
+(w osobach). W komórkach Z2–Z5 proszę wykazać rzeczywiste zatrudnienie pracowników w rozumieniu art. 2 Kodeksu pracy, u których stwierdzono
+autyzm, upośledzenie umysłowe lub chorobę psychiczną. Dane do wpisania w komórkach Z2–Z5 ustala się zgodnie z art. 2a i art. 21 ust. 5 ustawy.
+
+Wypełnia pracodawca będący zakładem pracy chronionej lub innym dysponentem zakładowego funduszu rehabilitacji osób niepełnosprawnych.
+W tabeli T2 w wierszu oznaczonym symbolem W proszę wpisać przeciętne miesięczne stany zatrudnienia wykonawców pracy nakładczej (w etatach).
+W komórkach W2–W5 proszę wykazać rzeczywiste zatrudnienie wykonawców pracy nakładczej, o których mowa w art. 28 ust. 3 ustawy. Dane do
+wpisania w komórkach W2–W5 ustala się zgodnie z art. 2a i art. 21 ust. 5 ustawy.
+
+Wypełnia pracodawca będący przedsiębiorstwem społecznym. W tabeli T2 w wierszu oznaczonym symbolem P proszę wpisać przeciętne
+miesięczne stany zatrudnienia w przedsiębiorstwie społecznym (w etatach). W komórce P1 proszę wpisać rzeczywiste zatrudnienie w przedsiębiorstwie
+ekonomii społecznej osób świadczących pracę na podstawie stosunku pracy, stosunku służbowego, umowy o pracę nakładczą lub umowy
+cywilnoprawnej i liczbę osób prowadzących jednoosobową działalność gospodarczą niebędące pracodawcami świadczących na rzecz przedsiębiorstwa
+społecznego usługi przez nieprzerwany okres co najmniej 3 miesięcy. W komórkach P2-P5 proszę wpisać rzeczywiste zatrudnienie zagrożonych
+wykluczeniem społecznym w rozumieniu ustawy z dnia 5 sierpnia 2022 r. o ekonomii społecznej (Dz. U. poz. 1812, z późn. zm.) w przedsiębiorstwie
+ekonomii społecznej na podstawie umowy o pracę lub spółdzielczej umowy o pracę. Dane do wpisania w komórkach P2–P5 ustala się zgodnie z art. 2a.
+
+Dziennik Ustaw
+
+Poz. 827
+
+Pozycję 18 wypełnia pracodawca zwolniony z wpłat na podstawie art. 21 ust. 2e ustawy. Proszę podać kod odpowiadający rodzajowi działań: A1
+– prowadzenie publicznej jednostki organizacyjnej, której wyłącznym przedmiotem prowadzonej działalności jest rehabilitacja społeczna i lecznicza osób
+niepełnosprawnych, A2 – prowadzenie niepublicznej jednostki organizacyjnej, której wyłącznym przedmiotem prowadzonej działalności jest rehabilitacja
+społeczna i lecznicza osób niepełnosprawnych, B1 – prowadzenie publicznej jednostki organizacyjnej, której wyłącznym przedmiotem prowadzonej
+działalności jest edukacja osób niepełnosprawnych, B2 – prowadzenie niepublicznej jednostki organizacyjnej, której wyłącznym przedmiotem
+prowadzonej działalności jest edukacja osób niepełnosprawnych, B3 – prowadzenie publicznej jednostki organizacyjnej, której wyłącznym przedmiotem
+prowadzonej działalności jest opieka nad osobami niepełnosprawnymi, B4 – prowadzenie niepublicznej jednostki organizacyjnej, której wyłącznym
+przedmiotem prowadzonej działalności jest opieka nad osobami niepełnosprawnymi, B5 – prowadzenie publicznej jednostki organizacyjnej, której
+wyłącznym przedmiotem prowadzonej działalności jest edukacja osób niepełnosprawnych i opieka nad osobami niepełnosprawnymi, B6 – prowadzenie
+niepublicznej jednostki organizacyjnej, której wyłącznym przedmiotem prowadzonej działalności jest edukacja osób niepełnosprawnych i opieka nad
+osobami niepełnosprawnymi, C1 – prowadzenie hospicjum (jednostka publiczna), C2 – prowadzenie hospicjum (jednostka niepubliczna), D1 –
+prowadzenie domu pomocy społecznej (jednostka publiczna), D2 – prowadzenie domu pomocy społecznej (jednostka niepubliczna), E1 – prowadzenie
+zakładu opiekuńczo-leczniczego (jednostka publiczna). E2 – prowadzenie zakładu opiekuńczo-leczniczego (jednostka niepubliczna).
+
+Proszę wpisać dane osoby uprawnionej lub upoważnionej do reprezentowania pracodawcy w przypadku wypełniania informacji przez tę osobę,
+a nie osobiście przez pracodawcę.
+
+Podpis osoby z poz. 19, a w przypadku niewypełnienia poz. 19 – podpis pracodawcy. Po podpisaniu informacji podpisem elektronicznym poz. 20
+jest wypełniana automatycznie imieniem i nazwiskiem osoby, która użyła tego podpisu.
+
+Dziennik Ustaw
+
+– 10 –
+
+Poz. 827
+Załącznik nr 3
+
+WZÓR
+WZÓR
+
+Załącznik nr 3
+
+WZÓR
+
+Informacja roczna o zatrudnieniu osób niepełnosprawnych, o zatrudnieniu i kształceniu
+osób niepełnosprawnych lub o działalności na rzecz osób niepełnosprawnych
+Tę informację wypełnia pracodawca, który – w odniesieniu do któregokolwiek z miesięcy roku z poz. 2 – był zwolniony z wpłat na Państwowy Fundusz
+Rehabilitacji Osób Niepełnosprawnych (PFRON), jeżeli osiągał odpowiedni wskaźnik zatrudnienia osób niepełnosprawnych, o którym mowa w art. 21
+ust. 2, 2a lub 2b ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych (Dz. U. z 2023 r.
+poz. 100, z późn. zm.), zwanej dalej „ustawą”, lub był jednostką organizacyjną, o której mowa w art. 21 ust. 2e ustawy lub był pracodawcą
+uprawnionym do wystawiania informacji o kwocie obniżenia wpłat na PFRON, o którym mowa w art. 22 ust. 1 ustawy. Składa się ją1 do PFRON2 nie
+później niż 20 stycznia roku następującego po roku z poz. 2. Obowiązek ten wynika z art. 21 ust. 2f pkt 3 ustawy. W przypadku zmian danych
+ewidencyjnych lub składania informacji INF-2 po raz pierwszy, proszę dołączyć do niej informację INF-Z.
+
+INF-2
+
+To jest Informacja (1)  zwykła /  korygująca za okres (2)└──┴──┴──┴──┘ wypełniona w dniu (3)└──┴──┴──┴──┘-└──┴──┘-└──┴──┘.
+
+Dane pracodawcy
+
+Numer w rejestrze PFRON: (4)└──┴──┴──┴──┴──┴──┴──┴──┴──┘ NIP: (5)└──┴──┴──┴──┴──┴──┴──┴──┴──┴──┘ REGON: (6)└──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┘
+
+Pracodawca: (7) _______________________________________________________________________ Ulica: (8) ______________________________
+
+Nr domu: (9) ______ Nr lokalu: (10) ______ Miejscowość: (11) ____________________________________________ Kod pocztowy: (12)└──┴──┘–└──┴──┴──┘
+
+Poczta: (13) __________________________________________ Telefon:
+
+(14)
+
+_____________ E-mail:
+
+(15)
+
+____________________________________
+
+Składanie informacji za poszczególne miesiące
+Proszę wstawić w odpowiednich polach znak „X”.
+
+Sytuacja pracodawcy i czynności za miesiąc:
+
+Składanie informacji INF-1 w związku
+ze zwolnieniem z wpłat na podstawie:
+
+art. 21 ust. 2 ustawy
+
+art. 21 ust. 2a ustawy
+
+art. 21 ust. 2b ustawy
+
+art. 21 ust. 2e ustawy
+
+Brak obowiązku składania informacji INF-1
+z uwagi na:
+
+niepodleganie obowiązkowi wpłat
+miesięcznych np. w związku ze zbyt niskim
+zatrudnieniem ogółem
+
+zwolnienie z wpłat na podstawie
+art. 21 ust. 3 ustawy
+
+zwolnienie z wpłat, o których mowa
+w art. 21 ustawy, na podstawie
+odrębnych przepisów
+
+zobowiązanie z tytułu wpłat,
+o których mowa w art. 21 ustawy
+
+zakład aktywności zawodowej
+
+przedsiębiorstwo społeczne
+
+inny pracodawca
+
+Składanie informacji INF-1 jako sprzedający,
+o którym mowa w art. 22 ust. 1 ustawy:
+
+Brak obowiązku składania informacji INF-1
+z uwagi na nie bycie sprzedającym, o którym
+mowa w art. 22 ust. 1 ustawy
+
+Uwagi
+
+Oświadczenia końcowe
+Oświadczam, że znam przepisy dotyczące wpłat na PFRON. Dane zawarte w informacji są zgodne ze stanem prawnym i faktycznym.
+Imię i nazwisko osoby upoważnionej:
+
+(16)
+
+______________________________________________ Podpis:
+
+(17)
+
+______________________________
+
+Informacja roczna o zatrudnieniu osób niepełnosprawnych, o zatrudnieniu i kształceniu osób niepełnosprawnych lub o działalności na rzecz osób niepełnosprawnych
+
+INF-2 str. 1/1
+
+Dziennik Ustaw
+
+– 11 –
+
+Poz. 827
+
+Objaśnienia do formularza INF-2
+
+Informację INF-2 składa się w formie dokumentu elektronicznego.
+
+Zarząd PFRON mieści się pod adresem: al. Jana Pawła II 13, 00-828 Warszawa.
+
+Proszę w odpowiednim polu wstawić znak „X”.
+
+Proszę wpisać rok zaistnienia zdarzenia skutkującego powstaniem zwolnienia z wpłat na podstawie art. 21 ust. 2, 2a, 2b lub 2e ustawy lub przynależnością
+do podmiotów spełniających warunki określone w art. 22 ust. 1 ustawy.
+
+Proszę wpisać datę w formacie: rok-miesiąc-dzień.
+
+Proszę wpisać numer, jeżeli został nadany pracodawcy przed dniem złożenia informacji.
+
+Proszę wpisać numer identyfikacji podatkowej, o ile jego nadanie wynika z przepisów prawa.
+
+Proszę wpisać numer REGON, o ile jego nadanie wynika z przepisów prawa. W przypadku posiadania 9-cyfrowego numeru REGON w poz. 6 proszę
+po dziewiątej cyfrze wpisać pięć zer.
+
+Proszę wpisać pełną nazwę albo imię i nazwisko pracodawcy. Pozycję 7 proszę wypełniać jednolicie w składanych informacjach, o których mowa
+w art. 21 ust. 2f ustawy, i deklaracjach, o których mowa w art. 49 ust. 2 ustawy.
+
+W przypadku korzystania z telefonu proszę wpisać dziewięciocyfrowy numer telefonu w poz. 14.
+
+Proszę wypełnić w przypadku korzystania z poczty elektronicznej.
+
+W danym miesiącu należy wypełnić jedno pole w wierszach A-H oraz jedno pole w wierszach I-L.
+
+Proszę zaznaczyć zdarzenia i stany prawne, które dotyczyły pracodawcy w poszczególnych miesiącach roku sprawozdawczego.
+
+Zaznacza pracodawca, który nie składał informacji INF-1 z uwagi na to, że nie podlegał obowiązkowi wpłat, o których mowa w art. 21 ustawy. Proszę
+zaznaczyć np. gdy przeciętne miesięczne zatrudnienie ogółem pracowników w etatach – obliczone po pomniejszeniach, o których mowa w art. 21 ust. 5
+ustawy – było niższe od 25 (dotyczy to także okresów nieposiadania statusu pracodawcy).
+
+Pracodawcy spełniający warunki dotyczące struktury zatrudnienia określone w art. 22 ust. 1 ustawy.
+
+Proszę wpisać dane osoby uprawnionej lub upoważnionej do reprezentowania pracodawcy w przypadku wypełniania informacji przez tę osobę, a nie
+osobiście przez pracodawcę.
+
+Podpis osoby z poz. 16, a w przypadku niewypełnienia poz. 16 – podpis pracodawcy. Po podpisaniu informacji podpisem elektronicznym poz. 17 jest
+wypełniana automatycznie imieniem i nazwiskiem osoby, która użyła tego podpisu.

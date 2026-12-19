@@ -1,0 +1,1557 @@
+ŹRÓDŁO: Dz.U. 2021 poz. 2275 (ELI DU/2021/2275) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2021/2275/text.pdf
+SHA-256 PDF: 1e321e2bcc1f1beda226e4f5c5e9fe289888cae332df660fb8b6321438cd25af
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2021/2275; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 10 grudnia 2021 r.
+Poz. 2275
+ROZPORZĄDZENIE
+MINISTRA ZDROWIA 1)
+z dnia 10 grudnia 2021 r.
+w sprawie apteczek okrętowych i apteczek medycznych oraz wzoru karty zdrowia dla marynarza
+na statku morskim2)
+Na podstawie art. 72 ustawy z dnia 5 sierpnia 2015 r. o pracy na morzu (Dz. U. z 2020 r. poz. 1353 oraz z 2021 r.
+poz. 1653) zarządza się, co następuje:
+§ 1. Rozporządzenie określa:
+1) 	 wymagania dotyczące wyposażenia apteczek okrętowych w odpowiednie rodzaje i ilości produktów leczniczych, wyrobów medycznych i odtrutek, sposobu ich przechowywania, kontroli, wymiany oraz ewidencjonowania;
+2) 	 wymagania dotyczące wyposażenia apteczek medycznych, stanowiących wyposażenie środków ratunkowych, w odpowiednie rodzaje i ilości produktów leczniczych i wyrobów medycznych, sposobu ich kontroli, wymiany oraz ewidencjonowania;
+3) 	 wykaz substancji i materiałów stanowiących zagrożenie dla zdrowia lub życia, znajdujących się na statku morskim,
+zwanym dalej „statkiem”;
+4) 	 wzór karty zdrowia dla marynarza na statku.
+§ 2. Statki wyposaża się w apteczki okrętowe następujących typów:
+1) 	 typ A – dla statków pełnomorskich bez ograniczenia długości rejsu;
+2) 	 typ В ­– dla statków pełnomorskich odbywających rejs w odległości mniejszej niż 150 mil morskich od najbliższego
+portu z odpowiednim sprzętem medycznym oraz statków pełnomorskich, które odbywają rejs w odległości mniejszej
+niż 175 mil morskich od najbliższego portu z odpowiednim sprzętem medycznym i pozostają stale w zasięgu helikopterowej służby ratownictwa;
+3) 	 typ C – dla statków portowych, łodzi i statków pozostających bardzo blisko brzegu lub nieposiadających kabiny
+mieszkalnej innej niż sterówka.
+§ 3. 1. Wymagania dotyczące wyposażenia apteczek okrętowych, o których mowa w § 2, w produkty lecznicze i wyroby
+medyczne, według grup wskazań terapeutycznych w odniesieniu do określonych rodzajów statków, określa załącznik nr 1
+do rozporządzenia.
+2. Rodzaje odtrutek, w jakie wyposaża się apteczki okrętowe, określa załącznik nr 2 do rozporządzenia.
+
+Minister Zdrowia kieruje działem administracji rządowej – zdrowie, na podstawie § 1 ust. 2 rozporządzenia Prezesa Rady Ministrów
+z dnia 27 sierpnia 2020 r. w sprawie szczegółowego zakresu działania Ministra Zdrowia (Dz. U. z 2021 r. poz. 932).
+Niniejsze rozporządzenie dokonuje wdrożenia dyrektywy Rady 92/29/EWG z dnia 31 marca 1992 r. dotyczącej minimalnych wymagań w dziedzinie bezpieczeństwa i ochrony zdrowia w celu poprawy opieki medycznej na statkach (Dz. Urz. WE L 113 z 30.04.1992,
+str. 19 – Dz. Urz. UE Polskie wydanie specjalne, rozdz. 5, t. 2, str. 21, Dz. Urz. UE L 284 z 31.10.2003, str. 1 – Dz. Urz. UE Polskie
+wydanie specjalne, rozdz. 1, t. 4, str. 447, Dz. Urz. UE L 165 z 27.06.2007, str. 21, Dz. Urz. UE L 311 z 21.11.2008, str. 1, Dz. Urz.
+UE L 198 z 25.07.2019, str. 241 oraz Dz. Urz. UE L 279 z 31.10.2019, str. 80) oraz dyrektywy Rady 2009/13/WE z dnia 16 lutego
+2009 r. w sprawie wdrożenia Umowy zawartej między Stowarzyszeniem Armatorów Wspólnoty Europejskiej (ECSA) a Europejską
+Federacją Pracowników Transportu (ETF) w sprawie Konwencji o pracy na morzu z 2006 r. oraz w sprawie zmiany dyrektywy
+1999/63/WE (Dz. Urz. UE L 124 z 20.05.2009, str. 30 oraz Dz. Urz. UE L 22 z 26.01.2018, str. 28).
+
+Dziennik Ustaw
+
+– 2 –
+
+Poz. 2275
+
+§ 4. Wymagania dotyczące wyposażenia apteczek medycznych, stanowiących wyposażenie środków ratunkowych,
+w produkty lecznicze i wyroby medyczne, według grup wskazań terapeutycznych lub zastosowania, określa załącznik nr 3
+do rozporządzenia.
+§ 5. 1. Rodzaje i ilości produktów leczniczych, wyrobów medycznych lub odtrutek stanowiących wyposażenie apteczki
+okrętowej oraz rodzaje i ilości produktów leczniczych i wyrobów medycznych stanowiących wyposażenie apteczki medycznej określa osoba wystawiająca zapotrzebowanie, o którym mowa w art. 96 ustawy z dnia 6 września 2001 r. – Prawo
+farmaceutyczne (Dz. U. z 2021 r. poz. 1977 i 2120), przez sporządzenie listy asortymentowej.
+2. Przy sporządzaniu listy asortymentowej uwzględnia się: wielkość statku lub środka ratunkowego, liczbę osób znajdujących się na statku, w tym liczbę osób z chorobami przewlekłymi, przewidywane odległości i czas trwania podróży morskiej oraz możliwość wymiany w czasie trwania tej podróży części albo całości asortymentu stanowiącego wyposażenie
+apteczki okrętowej albo apteczki medycznej.
+3. Apteczki okrętowej i apteczki medycznej nie wyposaża się w produkty lecznicze, wyroby medyczne lub w odtrutki,
+jeżeli termin ich ważności nie jest dłuższy od przewidywanego czasu trwania podróży morskiej.
+§ 6. 1. Ewidencjonowanie produktów leczniczych, wyrobów medycznych i odtrutek polega na prowadzeniu ewidencji
+przychodów i rozchodów w odniesieniu do każdego produktu leczniczego, wyrobu medycznego i odtrutki stanowiących
+wyposażenie apteczki okrętowej lub apteczki medycznej.
+2. Ewidencję prowadzi się w postaci papierowej lub elektronicznej w formie książki przychodów i rozchodów, której
+wzór określa załącznik nr 4 do rozporządzenia.
+3. Ewidencję w postaci elektronicznej prowadzi się na elektronicznych wewnętrznych lub zewnętrznych nośnikach danych w sposób uniemożliwiający modyfikowanie rekordów po ich wprowadzeniu do ewidencji, zapewniający możliwość
+podglądu oraz wydruku ewidencji i jej poszczególnych rekordów.
+§ 7. 1. Produkty lecznicze, wyroby medyczne i odtrutki są przechowywane w warunkach zapewniających ich właściwą
+jakość, określonych dla:
+1) 	 produktu leczniczego – w Charakterystyce Produktu Leczniczego;
+2) 	 wyrobu medycznego i odtrutki – w instrukcji używania.
+2. Dostęp do produktów leczniczych, wyrobów medycznych i odtrutek, stanowiących wyposażenie apteczki okrętowej,
+może mieć jedynie lekarz, o którym mowa w art. 71 ust. 2 ustawy z dnia 5 sierpnia 2015 r. o pracy na morzu, zwanej dalej
+„ustawą”, a w przypadku, w którym obecność lekarza na statku nie jest wymagana – osoba, o której mowa w art. 71 ust. 3
+ustawy.
+3. Produkty lecznicze, wyroby medyczne i odtrutki, stanowiące wyposażenie apteczki okrętowej, przechowuje się w pomieszczeniu, o którym mowa w art. 71 ust. 4 ustawy.
+4. W przypadku gdy ze względu na specyfikę danego statku brak jest na nim pomieszczenia, o którym mowa w art. 71
+ust. 4 ustawy, produkty lecznicze i odtrutki przechowuje się w sposób utrudniający dostęp osób nieuprawnionych. Produkty
+lecznicze zawierające środki odurzające lub substancje psychotropowe, w szczególności produkty lecznicze będące silnymi
+lekami przeciwbólowymi albo anksjolitykami, przechowuje się z zachowaniem wymagań określonych w przepisach wydanych na podstawie art. 42 ust. 4 ustawy z dnia 29 lipca 2005 r. o przeciwdziałaniu narkomanii (Dz. U. z 2020 r. poz. 2050).
+5. Produkty lecznicze i wyroby medyczne, stanowiące wyposażenie apteczki medycznej, przechowuje się na statku
+w postaci gotowych zestawów zamkniętych w wodoszczelnych i odpornych na działanie wody morskiej skrzynkach.
+§ 8. 1. Produkty lecznicze, wyroby medyczne i odtrutki, w odniesieniu do których upłynął termin ich ważności, uległy
+zniszczeniu lub zepsuciu lub z innych przyczyn została stwierdzona konieczność ich utylizacji, podlegają wymianie.
+2. Produkty lecznicze, wyroby medyczne i odtrutki, których zapas uległ wyczerpaniu, podlegają uzupełnieniu zgodnie
+z listą asortymentową.
+3. Produkty lecznicze, wyroby medyczne i odtrutki, o których mowa w ust. 1, oddziela się od pozostałego asortymentu
+i oznacza w taki sposób, aby wykluczyć możliwość pomylenia ich z asortymentem przeznaczonym do zastosowania u ludzi.
+4. Produkty lecznicze, wyroby medyczne i odtrutki, o których mowa w ust. 1, przekazuje się do utylizacji w najszybszym możliwym terminie. Przekazanie do utylizacji odbywa się na podstawie protokołu uwzględniającego informacje,
+o których mowa w załączniku nr 4 do rozporządzenia, w tym datę przekazania, nazwę podmiotu odbierającego, opis asortymentu przekazanego do utylizacji i ilość przekazana do utylizacji, podpisane przez przekazującego oraz przedstawiciela
+przedsiębiorcy odbierającego produkt leczniczy, wyrób medyczny lub odtrutkę do utylizacji.
+
+Dziennik Ustaw
+
+– 3 –
+
+Poz. 2275
+
+§ 9. 1. Kontrolę apteczek okrętowych i apteczek medycznych, obejmującą weryfikację dat ważności produktów leczniczych, wyrobów medycznych i odtrutek, oraz ich zgodność z listą asortymentową przeprowadza, w sposób ciągły, lekarz,
+o którym mowa w art. 71 ust. 2 ustawy, a w przypadku, w którym obecność lekarza na statku nie jest wymagana – osoba,
+o której mowa w art. 71 ust. 3 ustawy. Przeprowadzenie kontroli dokumentuje się odpowiednim wpisem w książce przychodów i rozchodów.
+2. Kontroli pod względem ilościowym i jakościowym apteczek okrętowych i apteczek medycznych, w tym aktualizacji
+listy asortymentowej, dokonuje lekarz, o którym mowa w art. 71 ust. 2 ustawy, a w przypadku, w którym obecność lekarza
+na statku nie jest wymagana – osoba, o której mowa w art. 71 ust. 3 ustawy, każdorazowo po dotarciu do portu.
+§ 10. Wykaz substancji i materiałów stanowiących zagrożenie dla zdrowia lub życia znajdujących się na statku określa
+załącznik nr 5 do rozporządzenia.
+§ 11. Wzór karty zdrowia dla marynarza na statku określa załącznik nr 6 do rozporządzenia.
+§ 12. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.3)
+Minister Zdrowia: A. Niedzielski
+
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Zdrowia z dnia 10 grudnia 2015 r. w sprawie apteczek okrętowych i apteczek medycznych oraz wzoru karty zdrowia dla marynarza na statku morskim (Dz. U. poz. 2106), które utraciło moc
+z dniem 15 listopada 2021 r. na podstawie art. 79 ustawy z dnia 11 września 2019 r. o pracy na statkach rybackich (Dz. U. poz. 2197).
+
+oraz statków pełnomorskich, które
+odbywają rejs w odległości mniejszej
+niż 175 mil morskich od najbliższego
+
+długości rejsu.
+
+– sympatykomimetyki
+
+analeptyki sercowo-krążeniowe
+
+Sercowo-naczyniowe
+
+innej niż sterówka.
+
+z odpowiednim sprzętem medycznym
+
+ograniczenia
+
+kabiny mieszkalnej
+
+morskich od najbliższego portu
+
+pełnomorskich bez
+
+PRODUKTY LECZNICZE
+
+ratownictwa.
+
+w zasięgu helikopterowej służby
+
+medycznym i pozostają stale
+
+bardzo blisko brzegu
+
+i statków pozostających
+
+portowych, łodzi
+
+Dziennik Ustaw
+
+portu z odpowiednim sprzętem
+
+lub nieposiadających
+
+rejs w odległości mniejszej niż 150 mil
+
+dla statków
+
+typu C* – dla statków
+
+statków pełnomorskich odbywających
+
+okrętowa typu A –
+
+zastosowania
+
+Apteczka okrętowa
+
+Apteczka okrętowa typu B – dla
+
+Apteczka
+
+Grupy wskazań terapeutycznych lub
+
+WEDŁUG GRUP WSKAZAŃ TERAPEUTYCZNYCH W ODNIESIENIU DO OKREŚLONYCH RODZAJÓW STATKÓW
+
+WYMAGANIA DOTYCZĄCE WYPOSAŻENIA APTECZEK OKRĘTOWYCH W PRODUKTY LECZNICZE I WYROBY MEDYCZNE,
+WYMAGANIA
+DOTYCZĄCE
+WYPOSAŻENIA
+APTECZEK W
+OKRĘTOWYCH
+W PRODUKTY
+LECZNICZERODZAJÓW
+I WYROBY MEDYCZNE,
+WEDŁUG
+GRUP
+WSKAZAŃ
+TERAPEUTYCZNYCH
+ODNIESIENIU
+DO OKREŚLONYCH
+STATKÓW
+
+Załącznik nr 1
+
+Załącznik nr 1
+
+z dnia 10 grudnia 2021 r. (poz. 2275)
+
+z dnia
+… do
+2021
+r. (poz.Ministra
+…) Zdrowia
+Załączniki
+rozporządzenia
+
+Ministra Zdrowia
+
+Załączniki do rozporządzenia
+
+– 4 –
+Poz. 2275
+
+3) środki przeczyszczające
+
+4) leki przeciwbiegunkowe
+
+5) preparaty przeciw hemoroidom
+
+silne środki przeciwbólowe
+
+spazmolityki
+
+i przeciwzapalne
+
+przeciwgorączkowe
+
+preparaty przeciwbólowe,
+
+– 5 –
+
+2) leki przeciwwymiotne
+
+Leki przeciwbólowe i przeciwskurczowe
+
+b) leki zobojętniające
+
+żołądka i zapaleniu żołądka
+
+a) leki stosowane przy wrzodach
+
+1) leki stosowane w chorobach żołądka i dwunastnicy:
+
+Układ trawienny
+
+leki hipotensyjne
+
+pokładzie znajdują się kobiety
+
+skurczową macicy, jeżeli na
+
+pobudzające czynność
+
+Dziennik Ustaw
+
+leki przeciwkrwotoczne,
+
+włączając także leki
+
+leki moczopędne
+
+bolesnej
+
+preparaty przeciw dusznicy
+
+Poz. 2275
+
+środki przeciw chorobie
+
+leki przeciwpadaczkowe
+
+glikokortykoidy
+
+leki stosowane
+
+szczepionki przeciwtężcowe
+
+i immunoglobuliny
+
+leki przeciwpasożytnicze
+
+grupy)
+
+antybiotyki (co najmniej dwie
+
+Przeciwzakaźne
+
+zatok
+
+w przeziębieniach i zapaleniu
+
+leki przeciwkaszlowe
+
+bronchospasmolityczne
+
+preparaty
+
+Układ oddechowy
+
+leki przeciwhistaminowe
+
+Leki przeciwuczuleniowe i przeciwwstrząsowe
+
+neuroleptyki
+
+morskiej
+
+anksjolityki
+
+Układ nerwowy
+
+Dziennik Ustaw
+
+– 6 –
+Poz. 2275
+
+operacyjnego
+
+w zależności od obszaru
+
+leki przeciwmalaryczne –
+
+– 7 –
+
+śródgałkowe
+
+i obniżające ciśnienie
+
+d) krople zwężające źrenicę
+
+oczu
+
+c) płyn fizjologiczny do płukania
+
+znieczulającym
+
+b) krople o działaniu
+
+i środkami przeciwzaplanymi
+
+a) krople z antybiotykami
+
+2) leki okulistyczne
+
+oparzeniach
+
+Dziennik Ustaw
+
+e) preparaty stosowane przy
+
+d) kremy przeciwgrzybicze
+
+i przeciwbólowe
+
+b) maści z antybiotykami
+
+c) maści przeciwzapalne
+
+a) roztwory antyseptyczne
+
+1) leki dermatologiczne
+
+Leki do użytku zewnętrznego
+
+i osoczowe
+
+Preparaty nawadniające, odżywcze
+
+Poz. 2275
+
+WYROBY MEDYCZNE
+
+– 8 –
+
+oddechowych
+
+oczyszczania górnych dróg
+
+3) mechaniczny aspirator do
+
+statku lub pojemnik z tlenem
+
+być używany tlen przemysłowy ze
+
+z zaworem redukcyjnym, aby mógł
+
+2) urządzenie do podawania tlenu
+
+i małym
+
+o rozmiarach dużym, średnim
+
+wraz z maseczkami
+
+(resuscytator) lub równoważnik
+
+Dziennik Ustaw
+
+1) worek samorozprężalny
+
+Sprzęt resuscytacyjny
+
+do iniekcji podskórnej
+
+b) miejscowe środki znieczulające
+
+działające przez zamrożenie
+
+a) miejscowe środki znieczulające
+
+5) miejscowe środki znieczulające
+
+antyseptyczne płukanki do ust
+
+4) leki stosowane przy zakażeniach jamy ustnej i gardła:
+
+i przeciwzapalne
+
+roztwory znieczulające
+
+3) leki stosowane do ucha
+
+Poz. 2275
+
+10) opatrunki przylepne
+
+11) jałowe bandaże uciskowe
+
+1) jednorazowe skalpele
+
+14) gaza nasycona wazeliną
+
+Narzędzia
+
+13) niewchłanialne nici z igłami
+
+bandaże z tlenkiem cynku
+
+9) jednorazowe rękawiczki
+
+12) adhezyjny materiał do szycia lub
+
+8) chusta trójkątna
+
+poparzonych
+
+7) jałowe prześcieradła dla
+
+6) jałowe kompresy gazowe
+
+palców
+
+4) paski z gazy
+
+5) opatrunki do bandażowania
+
+3) adhezyjny bandaż elastyczny
+
+z igłami
+
+brzegów lub zestaw do szycia
+
+automatycznego zszywania
+
+2) jednorazowe narzędzie do
+
+1) opaski uciskowe
+
+Sprzęt opatrunkowy i do zakładania szwów
+
+Dziennik Ustaw
+
+– 9 –
+Poz. 2275
+
+5) kleszczyki hemostatyczne
+
+6) imadło do igieł
+
+7) jednorazowe żyletki
+
+5) stetoskop
+
+6) ciśnieniomierz
+
+7) termometr lekarski
+
+8) termometr hypotermiczny
+
+– 10 –
+
+operacyjnego
+
+– w zależności od obszaru
+
+4) prześcieradła ewakuacyjne
+
+9) szybki test do diagnostyki malarii
+
+3) karty gorączkowe
+
+moczu
+
+Dziennik Ustaw
+
+2) papierki wskaźnikowe do analizy
+
+uciskania języka
+
+1) jednorazowa szpatułka do
+
+4) pincety chirurgiczne
+
+Sprzęt diagnostyczny i monitoringowy
+
+3) nożyczki
+
+materiału
+
+i przyrządy, z odpowiedniego
+
+2) pojemnik na narzędzia
+
+Poz. 2275
+
+4) butla na mocz
+
+5) worek na lód
+
+2) płynny insektycyd
+
+3) sproszkowany insektycyd
+
+1) środek odkażający wodę
+
+Dezynfekcja, dezynsekcja i zapobieganie
+
+2) kołnierz do unieruchomienia szyi
+
+rozmiarach, do kończyn
+
+1) komplet szyn w różnych
+
+– 11 –
+
+W skład apteczki nie mogą wchodzić produkty wrażliwe na wysoką temperaturę wymagające przechowywania w specjalnych
+warunkach.
+
+3) termofor
+
+Sprzęt unieruchamiający i do nastawiania kości
+
+2) basen dla chorego
+
+lekarzy i pielęgniarek
+
+1) środki ochrony indywidualnej dla
+
+3) jednorazowe strzykawki i igły
+
+Ogólny sprzęt medyczny
+
+2) zestaw do wlewu dożylnego
+
+kobiet i mężczyzn)
+
+pęcherza moczowego (dla
+
+1) zestaw do cewnikowania
+
+Sprzęt do iniekcji, perfuzji, punkcji i cewnikowania
+
+Dziennik Ustaw
+
+Poz. 2275
+
+Dziennik Ustaw
+
+– 12 –
+
+Poz. 2275
+Załącznik nr 2
+
+RODZAJE
+W JAKIE
+WYPOSAŻA
+SIĘ APTECZKI OKRĘTOWE
+RODZAJE ODTRUTEK,
+WODTRUTEK,
+JAKIE WYPOSAŻA
+SIĘ APTECZKI
+OKRĘTOWE
+1. Leki:
+1) ogólne;
+2) sercowo-naczyniowe;
+3) układ trawienny;
+4) układ nerwowy;
+5) układ oddechowy;
+6) przeciwzakaźne;
+7) do użytku zewnętrznego.
+2. Sprzęt medyczny niezbędny do podawania tlenu (włączając konieczną konserwację).
+
+maska do prowadzenia restytucji metodą usta-usta
+
+Sprzęt resuscytacyjny
+
+2) preparaty stosowane przy oparzeniach
+
+1) roztwory antyseptyczne
+
+WYROBY MEDYCZNE
+
+Leki do użytku zewnętrznego – leki dermatologiczne
+
+środki przeciw chorobie morskiej
+
+Układ nerwowy
+
+preparaty przeciwbólowe, przeciwgorączkowe i przeciwzapalne
+
+Leki przeciwbólowe i przeciwskurczowe
+
+3) leki przeciwbiegunkowe
+
+2) leki przeciwwymiotne
+
+1) leki stosowane w chorobach żołądka i dwunastnicy
+
+Układ trawienny
+
+kobiety
+
+2) leki przeciwkrwotoczne, włączając także leki pobudzające czynność skurczową macicy, jeżeli na pokładzie znajdują się
+
+1) preparaty przeciw dusznicy bolesnej
+
+Sercowo-naczyniowe
+
+PRODUKTY LECZNICZE
+
+Dziennik Ustaw
+
+WYMAGANIA
+DOTYCZĄCE
+WYPOSAŻENIA
+APTECZEK
+MEDYCZNYCH,
+STANOWIĄCYCH
+ŚRODKÓW
+RATUNKOWYCH,
+RATUNKOWYCH,
+W PRODUKTY
+LECZNICZE
+I WYROBY
+MEDYCZNE,
+WEDŁUG WYPOSAŻENIE
+GRUP WSKAZAŃ
+TERAPEUTYCZNYCH
+W PRODUKTY LECZNICZE I WYROBY MEDYCZNE,
+WEDŁUG
+GRUP WSKAZAŃ TERAPEUTYCZNYCH LUB ZASTOSOWANIA
+ZASTOSOWANIA
+
+WYMAGANIA DOTYCZĄCE WYPOSAŻENIA APTECZEK MEDYCZNYCH, STANOWIĄCYCH WYPOSAŻENIE ŚRODKÓW
+
+Załącznik nr 3
+
+Załącznik nr 3
+
+– 13 –
+Poz. 2275
+
+Dziennik Ustaw
+– 14 –
+
+5) adhezyjny materiał do szycia lub bandaże z tlenkiem cynku
+
+4) jałowe bandaże uciskowe
+
+3) opatrunek adhezyjny
+
+2) jednorazowe rękawiczki z polietylenu
+
+1) adhezyjny bandaż elastyczny
+
+Sprzęt opatrunkowy i do zakładania szwów
+
+Poz. 2275
+
+2) preparaty przeciw dusznicy bolesnej
+
+1) analeptyki sercowo-krążeniowe – sympatykomimetyki
+
+Sercowo-naczyniowe
+
+ważności)
+
+znajdujące
+się na
+PRODUKTY LECZNICZE
+
+daty
+
+faktyczne
+
+ilości
+
+pokładzie
+
+(szczególnie
+
+Ilości
+
+Wymagane
+
+Uwagi ogólne
+
+Załącznik nr 4
+
+Dziennik Ustaw
+
+II. Wyposażenie medyczne
+
+Port macierzysty: .........................................................................................................
+
+Bandera: ..................................................................................................................
+
+Nazwa: ...................................................................................................................
+
+I. Szczegóły dotyczące statku
+
+KATEGORIA STATKÓW A
+
+SEKCJA A
+
+EWIDENCJA PRZYCHODÓW I ROZCHODÓW
+Wapteczki
+ODNIESIENIU
+DO PRODUKTÓW
+WYROBÓW MEDYCZNYCH
+wyposażenie
+okrętowej
+lub apteczkiLECZNICZYCH,
+medycznej
+I ODTRUTEK STANOWIĄCYCH WYPOSAŻENIE APTECZKI OKRĘTOWEJ LUB APTECZKI MEDYCZNEJ
+
+Ewidencja przychodów i rozchodów w odniesieniu do produktów leczniczych, wyrobów medycznych i odtrutek stanowiących
+
+WZÓR
+
+Wzór
+
+Załącznik nr 4
+
+– 15 –
+Poz. 2275
+
+– 16 –
+
+4) leki przeciwpadaczkowe
+
+3) środki przeciw chorobie morskiej
+
+2) neuroleptyki
+
+1) anksjolityki
+
+Układ nerwowy
+
+3) spazmolityki
+
+2) silne środki przeciwbólowe
+
+i przeciwzapalne
+
+1) preparaty przeciwbólowe, przeciwgorączkowe
+
+Leki przeciwbólowe i przeciwskurczowe
+
+5) preparaty przeciw hemoroidom
+
+4) leki przeciwbiegunkowe
+
+3) środki przeczyszczające
+
+2) leki przeciwwymiotne
+
+b) leki zobojętniające
+
+a) leki stosowane przy wrzodach żołądka i zapaleniu żołądka
+
+1) leki stosowane w chorobach żołądka i dwunastnicy:
+
+Układ trawienny
+
+Dziennik Ustaw
+
+5) leki hipotensyjne
+
+kobiety
+
+czynność skurczową macicy, jeżeli na pokładzie znajdują się
+
+4) leki przeciwkrwotoczne, włączając także leki pobudzające
+
+3) leki moczopędne
+
+Poz. 2275
+
+Leki do użytku zewnętrznego
+
+maści z antybiotykami
+
+maści przeciwzapalne i przeciwbólowe
+
+kremy przeciwgrzybicze
+
+preparaty stosowane przy oparzeniach
+
+krople o działaniu znieczulającym
+
+– 17 –
+
+krople z antybiotykami i środkami przeciwzaplanymi
+
+2) leki okulistyczne
+
+roztwory antyseptyczne
+
+1) leki dermatologiczne
+
+Preparaty nawadniające, odżywcze i osoczowe
+
+operacyjnego
+
+4) leki przeciwmalaryczne – w zależności od obszaru
+
+3) szczepionki przeciwtężcowe i immunoglobuliny
+
+2) leki przeciwpasożytnicze
+
+1) antybiotyki (co najmniej dwie grupy)
+
+Przeciwzakaźne
+
+3) leki stosowane w przeziębieniach i zapaleniu zatok
+
+2) leki przeciwkaszlowe
+
+1) preparaty bronchospasmolityczne
+
+Układ oddechowy
+
+2) glikokortykoidy
+
+1) leki przeciwhistaminowe
+
+Leki przeciwuczuleniowe i przeciwwstrząsowe
+
+Dziennik Ustaw
+
+Poz. 2275
+
+krople zwężające źrenicę i obniżające ciśnienie śródgałkowe
+
+oddechowych
+
+mechaniczny aspirator do oczyszczania górnych dróg
+
+– 18 –
+
+4) paski z gazy
+
+3) adhezyjny bandaż elastyczny
+
+brzegów lub zestaw do szycia z igłami
+
+2) jednorazowe narzędzie do automatycznego zszywania
+
+1) opaski uciskowe
+
+11. Sprzęt opatrunkowy i do zakładania szwów
+
+z tlenem
+
+mógł być używany tlen przemysłowy ze statku lub pojemnik
+
+urządzenie do podawania tlenu z zaworem redukcyjnym, aby
+
+z maseczkami o rozmiarach dużym, średnim i małym
+
+worek samorozprężalny (resuscytator) lub równoważnik wraz
+
+Dziennik Ustaw
+
+10. Sprzęt resuscytacyjny
+
+WYROBY MEDYCZNE
+
+b) miejscowe środki znieczulające do iniekcji podskórnej
+
+a) miejscowe środki znieczulające działające przez zamrożenie
+
+5) miejscowe środki znieczulające
+
+antyseptyczne płukanki do ust
+
+4) leki stosowane przy zakażeniach jamy ustnej i gardła:
+
+roztwory znieczulające i przeciwzapalne
+
+3) leki stosowane do ucha
+
+płyn fizjologiczny do płukania oczu
+
+Poz. 2275
+
+– 19 –
+
+5) stetoskop
+
+4) prześcieradła ewakuacyjne
+
+3) karty gorączkowe
+
+2) papierki wskaźnikowe do analizy moczu
+
+1) jednorazowa szpatułka do uciskania języka
+
+Sprzęt diagnostyczny i monitoringowy
+
+7) jednorazowe żyletki
+
+6) imadło do igieł
+
+5) kleszczyki hemostatyczne
+
+4) pincety chirurgiczne
+
+3) nożyczki
+
+Dziennik Ustaw
+
+2) pojemnik na narzędzia i przyrządy, z odpowiedniego materiału
+
+1) jednorazowe skalpele
+
+12. Narzędzia
+
+14) gaza nasycona wazeliną
+
+13) niewchłanialne nici z igłami
+
+12) adhezyjny materiał do szycia lub bandaże z tlenkiem cynku
+
+11) jałowe bandaże uciskowe
+
+10) opatrunki przylepne
+
+9) jednorazowe rękawiczki
+
+8) chusta trójkątna
+
+7) jałowe prześcieradła dla poparzonych
+
+6) jałowe kompresy gazowe
+
+5) opatrunki do bandażowania palców
+
+Poz. 2275
+
+– 20 –
+
+3) sproszkowany insektycyd
+
+2) płynny insektycyd
+
+1) środek odkażający wodę
+
+Dezynfekcja, dezynsekcja i zapobieganie
+
+2) kołnierz do unieruchomienia szyi
+
+1) komplet szyn w różnych rozmiarach, do kończyn
+
+Sprzęt unieruchamiający i do nastawiania kości
+
+5) worek na lód
+
+4) butla na mocz
+
+3) termofor
+
+2) basen dla chorego
+
+Dziennik Ustaw
+
+1) środki ochrony indywidualnej dla lekarzy i pielęgniarek
+
+15. Ogólny sprzęt medyczny
+
+3) jednorazowe strzykawki i igły
+
+2) zestaw do wlewu dożylnego
+
+i mężczyzn)
+
+1) zestaw do cewnikowania pęcherza moczowego (dla kobiet
+
+14. Sprzęt do iniekcji, perfuzji, punkcji i cewnikowania
+
+operacyjnego
+
+9) szybki test do diagnostyki malarii – w zależności od obszaru
+
+8) termometr hypotermiczny
+
+7) termometr lekarski
+
+6) ciśnieniomierz
+
+Poz. 2275
+
+– 21 –
+
+Zatwierdzenie przez właściwą osobę lub właściwy organ: ................................................
+
+Podpis kapitana: ..........................................................................................................
+
+Dziennik Ustaw
+
+Miejscowość i data: .......................................................................................................
+
+konserwację)
+
+9) niezbędny do podawania tlenu (włączając konieczną
+
+8) inne
+
+7) do użytku zewnętrznego
+
+6) przeciwzakaźne
+
+5) układ oddechowy
+
+4) układ nerwowy
+
+3) układ trawienny
+
+2) sercowo-naczyniowe
+
+1) ogólne
+
+RODZAJE ODTRUTEK
+
+Poz. 2275
+
+– 22 –
+
+1) leki stosowane w chorobach żołądka i dwunastnicy:
+
+Układ trawienny
+
+5) leki hipotensyjne
+
+kobiety
+
+czynność skurczową macicy, jeżeli na pokładzie znajdują się
+
+4) leki przeciwkrwotoczne, włączając także leki pobudzające
+
+3) leki moczopędne
+
+2) preparaty przeciw dusznicy bolesnej
+
+1) analeptyki sercowo-krążeniowe – sympatykomimetyki
+
+Sercowo-naczyniowe
+
+ważności)
+
+się na
+PRODUKTY LECZNICZE
+
+daty
+
+znajdujące
+pokładzie
+
+(szczególnie
+
+faktyczne
+
+ilości
+
+Uwagi ogólne
+
+Ilości
+
+Wymagane
+
+Dziennik Ustaw
+
+II. Wyposażenie medyczne
+
+Port macierzysty: .........................................................................................................
+
+Bandera: ..................................................................................................................
+
+Nazwa: ...................................................................................................................
+
+I. Szczegóły dotyczące statku
+
+KATEGORIA STATKÓW B
+
+SEKCJA B
+
+Poz. 2275
+
+– 23 –
+
+1) antybiotyki (co najmniej dwie grupy)
+
+Przeciwzakaźne
+
+3) leki stosowane w przeziębieniach i zapaleniu zatok
+
+2) leki przeciwkaszlowe
+
+1) preparaty bronchospasmolityczne
+
+Układ oddechowy
+
+2) glikokortykoidy
+
+1) leki przeciwhistaminowe
+
+Leki przeciwuczuleniowe i przeciwwstrząsowe
+
+4) leki przeciwpadaczkowe
+
+3) środki przeciw chorobie morskiej
+
+2) neuroleptyki
+
+1) anksjolityki
+
+Układ nerwowy
+
+3) spazmolityki
+
+2) silne środki przeciwbólowe
+
+i przeciwzapalne
+
+1) preparaty przeciwbólowe, przeciwgorączkowe
+
+Leki przeciwbólowe i przeciwskurczowe
+
+Dziennik Ustaw
+
+4) preparaty przeciw hemoroidom
+
+3) leki przeciwbiegunkowe
+
+2) leki przeciwwymiotne
+
+b) leki zobojętniające
+
+a) leki stosowane przy wrzodach żołądka i zapaleniu żołądka
+
+Poz. 2275
+
+Leki do użytku zewnętrznego
+
+– 24 –
+
+10. Sprzęt resuscytacyjny
+
+WYROBY MEDYCZNE
+
+miejscowe środki znieczulające do iniekcji podskórnej
+
+5) miejscowe środki znieczulające
+
+antyseptyczne płukanki do ust
+
+4) leki stosowane przy zakażeniach jamy ustnej i gardła:
+
+roztwory znieczulające i przeciwzapalne
+
+3) leki stosowane do ucha
+
+d) krople zwężające źrenicę i obniżające ciśnienie śródgałkowe
+
+c) płyn fizjologiczny do płukania oczu
+
+b) krople o działaniu znieczulającym
+
+Dziennik Ustaw
+
+a) krople z antybiotykami i środkami przeciwzaplanymi
+
+2) leki okulistyczne
+
+d) preparaty stosowane przy oparzeniach
+
+c) maści przeciwzapalne i przeciwbólowe
+
+b) maści z antybiotykami
+
+a) roztwory antyseptyczne
+
+1) leki dermatologiczne
+
+Preparaty nawadniające, odżywcze i osoczowe
+
+operacyjnego
+
+4) leki przeciwmalaryczne – w zależności od obszaru
+
+3) szczepionki przeciwtężcowe i immunoglobuliny
+
+2) leki przeciwpasożytnicze
+
+Poz. 2275
+
+jednorazowe narzędzie do automatycznego zszywania
+
+paski z gazy
+
+jałowe kompresy gazowe
+
+jałowe prześcieradła dla poparzonych
+
+chusta trójkątna
+
+jednorazowe rękawiczki
+
+opatrunki przylepne
+
+– 25 –
+
+2) nożyczki
+
+1) pojemnik na narzędzia i przyrządy, z odpowiedniego materiału
+
+12. Narzędzia
+
+12) gaza nasycona wazeliną
+
+11) adhezyjny materiał do szycia lub bandaże z tlenkiem cynku
+
+Dziennik Ustaw
+
+10) jałowe bandaże uciskowe
+
+adhezyjny bandaż elastyczny
+
+brzegów lub zestaw do szycia z igłami
+
+opaski uciskowe
+
+11. Sprzęt opatrunkowy i do zakładania szwów
+
+oddechowych
+
+3) mechaniczny aspirator do oczyszczania górnych dróg
+
+z tlenem
+
+mógł być używany tlen przemysłowy ze statku lub pojemnik
+
+2) urządzenie do podawania tlenu z zaworem redukcyjnym, aby
+
+z maseczkami o rozmiarach dużym, średnim i małym
+
+1) worek samorozprężalny (resuscytator) lub równoważnik wraz
+
+Poz. 2275
+
+operacyjnego
+
+7) szybki test do diagnostyki malarii – w zależności od obszaru
+
+6) termometr hypotermiczny
+
+5) termometr lekarski
+
+4) ciśnieniomierz
+
+3) stetoskop
+
+2) prześcieradła ewakuacyjne
+
+1) jednorazowa szpatułka do uciskania języka
+
+Sprzęt diagnostyczny i monitoringowy
+
+RODZAJE ODTRUTEK
+
+– 26 –
+
+4) układ nerwowy
+
+3) układ trawienny
+
+2) sercowo-naczyniowe
+
+1) ogólne
+
+2) kołnierz do unieruchomienia szyi
+
+1) komplet szyn w różnych rozmiarach, do kończyn
+
+Sprzęt unieruchamiający i do nastawiania kości
+
+środki ochrony indywidualnej dla lekarzy i pielęgniarek
+
+15. Ogólny sprzęt medyczny
+
+2) jednorazowe strzykawki i igły
+
+Dziennik Ustaw
+
+1) zestaw do wlewu dożylnego
+
+14. Sprzęt do iniekcji, perfuzji, punkcji i cewnikowania
+
+4) kleszczyki hemostatyczne
+
+3) pincety chirurgiczne
+
+Poz. 2275
+
+Dziennik Ustaw
+– 27 –
+
+Zatwierdzenie przez właściwą osobę lub właściwy organ: ................................................
+
+Podpis kapitana: ..........................................................................................................
+
+Miejscowość i data: .......................................................................................................
+
+konserwację)
+
+9) niezbędny do podawania tlenu (włączając konieczną
+
+8) inne
+
+7) do użytku zewnętrznego
+
+6) przeciwzakaźne
+
+5) układ oddechowy
+
+Poz. 2275
+
+– 28 –
+
+1) leki dermatologiczne
+
+Leki do użytku zewnętrznego
+
+środki przeciw chorobie morskiej
+
+Układ nerwowy
+
+preparaty przeciwbólowe, przeciwgorączkowe i przeciwzapalne
+
+Leki przeciwbólowe i przeciwskurczowe
+
+leki przeciwbiegunkowe
+
+Układ trawienny
+
+preparaty przeciw dusznicy bolesnej
+
+Sercowo-naczyniowe
+
+ważności)
+
+się na
+PRODUKTY LECZNICZE
+
+daty
+
+znajdujące
+pokładzie
+
+(szczególnie
+
+faktyczne
+
+ilości
+
+Uwagi ogólne
+
+Ilości
+
+Wymagane
+
+Dziennik Ustaw
+
+II. Wyposażenie medyczne
+
+Port macierzysty: .........................................................................................................
+
+Bandera: ..................................................................................................................
+
+Nazwa: ...................................................................................................................
+
+I. Szczegóły dotyczące statku
+
+KATEGORIA STATKÓW C
+
+SEKCJA C
+
+Poz. 2275
+
+WYROBY MEDYCZNE
+
+– 29 –
+
+konserwację)
+
+9) niezbędny do podawania tlenu (włączając konieczną
+
+8) inne
+
+7) do użytku zewnętrznego
+
+6) przeciwzakaźne
+
+5) układ oddechowy
+
+4) układ nerwowy
+
+3) układ trawienny
+
+2) sercowo-naczyniowe
+
+1) ogólne
+
+RODZAJE ODTRUTEK
+
+Dziennik Ustaw
+
+7) adhezyjny materiał do szycia lub bandaże z tlenkiem cynku
+
+6) jałowe bandaże uciskowe
+
+5) opatrunki przylepne
+
+4) jednorazowe rękawiczki
+
+3) jałowe kompresy gazowe
+
+2) adhezyjny bandaż elastyczny
+
+1) opaski uciskowe
+
+Sprzęt opatrunkowy i do zakładania szwów
+
+płyn fizjologiczny do płukania oczu
+
+2) leki okulistyczne
+
+b) preparaty stosowane przy oparzeniach
+
+a) roztwory antyseptyczne
+
+Poz. 2275
+
+Dziennik Ustaw
+– 30 –
+
+Zatwierdzenie przez właściwą osobę lub właściwy organ: ................................................
+
+Podpis kapitana: ..........................................................................................................
+
+Miejscowość i data: .......................................................................................................
+
+Poz. 2275
+
+Dziennik Ustaw
+
+– 31 –
+
+Poz. 2275
+Załącznik nr 5
+
+WYKAZ SUBSTANCJI I MATERIAŁÓW STANOWIĄCYCH ZAGROŻENIE DLA ZDROWIA LUB ŻYC
+WYKAZ SUBSTANCJI I MATERIAŁÓW STANOWIĄCYCH ZAGROŻENIE DLA ZDROWIA
+STATKU**
+LUB ŻYCIA ZNAJDUJĄCYCH SIĘSIĘ
+NA NA
+STATKU**
+1. Substancje i przedmioty wybuchowe
+2. Gazy: sprężone, skroplone i rozpuszczone pod ciśnieniem
+3. Łatwopalne ciecze
+4. Łatwopalne ciała stałe
+5. Substancje zdolne do spontanicznego wybuchu
+6. Substancje, które w zetknięciu z wodą wydzielają łatwopalne gazy
+7. Substancje palne, nadtlenki organiczne
+8. Substancje toksyczne
+9. Substancje radioaktywne
+10. Substancje korozyjne
+11. Materiały zakaźne
+12. Substancje żrące
+13. Inne substancje, które okazały się lub mogą okazać się na tyle niebezpieczne,
+że może zaistnieć potrzeba stosowania odtrutek
+** Substancje mogą być niebezpieczne bez względu na formę, w jakiej występują na pokładzie,
+również jako odpady lub pozostałości ładunku.
+
+Data
+
+Opis dolegliwości
+
+Ilość
+
+Podpis
+kapitana
+statku
+
+Imię i nazwisko kapitana statku:
+
+Uwagi
+
+Załącznik nr 6
+
+Dziennik Ustaw
+– 32 –
+
+Zastosowane produkty lecznicze /
+wyroby medyczne
+
+Imię i nazwisko marynarza na statku:
+
+Nazwa statku:
+
+KARTA ZDROWIA DLA MARYNARZA NA STATKU
+
+KARTA ZDROWIA DLA MARYNARZA NA STATKU
+
+WZÓR
+
+WZÓR
+
+Załącznik nr 6
+
+Poz. 2275

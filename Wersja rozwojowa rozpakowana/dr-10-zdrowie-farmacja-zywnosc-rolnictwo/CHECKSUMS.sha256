@@ -2,7 +2,8 @@ fc04d4f1a56955a680b137ea9e8d26b90e2263c115e5ba580e71f7b16c9be690  ./KATALOG-TJ.m
 f7c553c2e8f282ecce995184206fbf815ddb7257fbbf8fdb8235c65337554eb2  ./MAPA-AKTOW.md
 3f9cf7cd239729f3105feb60e002df6239a889656d7d1752de5d6ff60bd14d63  ./MAPA-POKRYCIA.md
 93c70aa27ded8dd55a23051bde455f08453fa3d966b2b0d6bfde845a27df6de1  ./PORTABILITY-MANIFEST.md
-68ec331a19c57b87611191c6d6a2291a5dce92b3592dc3ae2f372f74f648457f  ./SKILL.md
+fd6ffb506c4993384033685ef382d35423125d733045443ed028d1c03b099d86  ./SKILL.md
+6cdb8756b82347a8a7a5d725289f7cae0fdb7637173dccd9d39ec77dc3033fc2  ./WZORY-URZEDOWE.md
 ee2f304c7b47b9ae45e7c4a708348f6be9a5d29f60faa1b3f15124ea502375ea  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
 26798c5eee0f6c96375f6751f8c9c9631b15d03ed29b4fab16f7504d8eca723a  ./modules/mod-GIF-GIS-nadzor-farmaceutyczny-sanitarny.md
@@ -41,5 +42,5 @@ e328684f4dc5ed935c9c7b6ad0bed221b95c7a17c35454eeaae5bcb5d2c66f8b  ./modules/mod-
 56759f776dc0c91035a01df8653eb9ac3f8f75a75692c1846603728515253c0e  ./modules/mod-ustawa-zawody-prawnicze-pokrewne.md
 4d48d68a3a446d6ccc05a6e30f41a036413f3219da926cd021cd09bea28027fe  ./modules/mod-ustawa-zdrowie-psychiczne.md
 dddc7ce793b4f95cab02ccedd43d041890a4174b160dfc442dc8cbbf73f9283c  ./modules/mod-wyroby-medyczne.md
-f4e64542b3d76c2824adaac35735205bd8eddef0463424b327988e9e15e0b7f9  ./references/CHANGELOG.md
+f1af8bb62e5ea4c6dd99a22d9a88c604d5fdca2cfa3ab8073b7a2494abb5445c  ./references/CHANGELOG.md
 855248345d0da0b0116e7414a8819b5e9c8ce4113495cb3b8388e40ac593d670  ./references/HISTORIA-ZMIAN-PLIKOW.md

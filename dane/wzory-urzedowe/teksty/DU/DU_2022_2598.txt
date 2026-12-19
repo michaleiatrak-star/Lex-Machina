@@ -1,0 +1,98 @@
+ŹRÓDŁO: Dz.U. 2022 poz. 2598 (ELI DU/2022/2598) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2022/2598/text.pdf
+SHA-256 PDF: 266c64110251262fec9ceac837816c1e59bc77efcaef583f1a1286b5b6191c34
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2022/2598; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 13 grudnia 2022 r.
+Poz. 2598
+ROZPORZĄDZENIE
+MINISTRA ROLNICTWA I ROZWOJU WSI 1)
+z dnia 9 grudnia 2022 r.
+w sprawie określenia wzoru dyplomu lekarza weterynarii z tytułem specjalisty
+Na podstawie art. 3i ustawy z dnia 21 grudnia 1990 r. o zawodzie lekarza weterynarii i izbach lekarsko­-weterynaryjnych
+(Dz. U. z 2019 r. poz. 1140 oraz z 2022 r. poz. 1570 i 1616) zarządza się, co następuje:
+§ 1. Rozporządzenie określa:
+
+wzór dyplomu lekarza weterynarii z tytułem specjalisty, zwanego dalej „dyplomem”;
+
+rodzaje zabezpieczeń dyplomu przed przerobieniem lub podrobieniem.
+
+§ 2. Wzór dyplomu oraz rodzaje zabezpieczeń dyplomu przed jego przerobieniem lub podrobieniem są określone w załączniku do rozporządzenia.
+§ 3. Rozporządzenie wchodzi w życie po upływie 3 miesięcy od dnia ogłoszenia.2)
+Minister Rolnictwa i Rozwoju Wsi: wz. R. Romanowski
+
+Minister Rolnictwa i Rozwoju Wsi kieruje działem administracji rządowej – rolnictwo, na podstawie § 1 ust. 2 pkt 1 rozporządzenia
+Prezesa Rady Ministrów z dnia 27 października 2021 r. w sprawie szczegółowego zakresu działania Ministra Rolnictwa i Rozwoju Wsi
+(Dz. U. poz. 1950).
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Rolnictwa i Gospodarki Żywnościowej z dnia 28 listopada
+1994 r. w sprawie trybu i szczegółowych zasad uzyskania tytułu specjalisty przez lekarza weterynarii (Dz. U. z 2022 r. poz. 239),
+które utraciło moc z dniem 11 sierpnia 2022 r. w związku z wejściem w życie ustawy z dnia 23 czerwca 2022 r. o zmianie ustawy
+o Inspekcji Weterynaryjnej oraz niektórych innych ustaw (Dz. U. poz. 1570).
+
+Dziennik Ustaw
+
+– 2 –
+
+Poz. 2598
+
+Załącznik do rozporządzenia
+Ministra
+Rolnictwa
+i Rozwoju
+Wsi Wsi
+Załącznik
+do rozporządzenia
+Ministra
+Rolnictwa i Rozwoju
+z dnia
+9 grudnia
+2022 r. (Dz. 2022
+U. poz. 2598)
+z dnia
+9 grudnia
+r. (Dz. U.
+poz. …)
+
+WZÓR DYPLOMU LEKARZA WETERYNARII Z TYTUŁEM SPECJALISTY
+
+WZÓR DYPLOMU LEKARZA WETERYNARII Z TYTUŁEM SPECJALISTY
+
+Opis:
+Opis:
+
+Dyplom jest dokumentem jednostronnym w kolorze niebieskim, ma format A4
+
+Dyplom jest dokumentem jednostronnym w kolorze niebieskim, ma format A4 o orientacji pionowej.
+
+o orientacji pionowej.
+
+Papier dyplomu ma gramaturę 120 g/m2.
+
+Dziennik Ustaw
+
+– 3 –
+
+Poz. 2598
+
+Rodzaje zabezpieczeń dyplomu lekarza weterynarii z tytułem specjalisty
+przed przerobieniem lub podrobieniem
+Do personalizacji dyplomu wykorzystuje się urządzenia lub przyrządy pisarskie ze środkami kryjącymi trwale wnikającymi w papierowe podłoże dokumentu oraz stosuje się inne rodzaje zabezpieczeń dyplomu przed przerobieniem lub podrobieniem, którymi są:
+
+znak wodny dwutonowy;
+
+włókna zabezpieczające widoczne w świetle widzialnym oraz promieniowaniu ultrafioletowym;
+
+druk offsetowy;
+
+dwukolorowe linie giloszowe wykonane w technice druku irysowego;
+
+mikrodruki;
+
+element graficzny wykonany farbą aktywną w promieniowaniu ultrafioletowym;
+
+element graficzny wykonany farbą irydyscentną;
+
+numer blankietu, naniesiony techniką druku typograficznego, farbą aktywną w promieniowaniu ultrafioletowym, składający się z dwóch liter i siedmiu cyfr.

@@ -1,0 +1,491 @@
+ŹRÓDŁO: Dz.U. 2016 poz. 67 (ELI DU/2016/67) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2016/67/text.pdf
+SHA-256 PDF: 7a8aa3857b4968220ae784875d52bb69669633892708fcabb523867ce044bcb6
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2016/67; wzory_urzedowe.py sprawdz --online)
+
+Dokument podpisany
+przez Marek Głuch
+
+DZIENNIK USTAW
+
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 15 stycznia 2016 r.
+Poz. 67
+
+ROZPORZĄDZENIE
+MINISTRA ŚRODOWISKA 1)
+
+z dnia 16 grudnia 2015 r.
+
+w sprawie wzoru sprawozdania dla podmiotów użytkujących systemy ochrony przeciwpożarowej
+i gaśnice zawierające halony i przeznaczone do zastosowań krytycznych
+Na podstawie art. 41 ust. 6 ustawy z dnia 15 maja 2015 r. o substancjach zubożających warstwę ozonową oraz o niektórych fluorowanych gazach cieplarnianych (Dz. U. poz. 881) zarządza się, co następuje:
+
+§ 1. Określa się wzór sprawozdania, o którym mowa w art. 41 ust. 4 ustawy z dnia 15 maja 2015 r. o substancjach zubożających warstwę ozonową oraz o niektórych fluorowanych gazach cieplarnianych, dla podmiotów użytkujących systemy
+ochrony przeciwpożarowej i gaśnice zawierające halony i przeznaczone do zastosowań krytycznych, który stanowi załącznik do rozporządzenia.
+
+§ 2. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.
+
+Minister Środowiska: J. Szyszko
+
+Minister Środowiska kieruje działem administracji rządowej – środowisko, na podstawie § 1 ust. 2 pkt 2 rozporządzenia Prezesa
+Rady Ministrów z dnia 17 listopada 2015 r. w sprawie szczegółowego zakresu działania Ministra Środowiska (Dz. U. poz. 1904
+i 2095).
+
+RODZAJ SYSTEMU
+OCHRONY
+PRZECIWPOŻAROWEJ
+GAŚNICY
+
+RODZAJ SPRZĘTU
+LUB OBIEKTU
+
+LICZBA SZTUK
+DANEGO
+SPRZĘTU LUB
+OBIEKTU
+
+LICZBA BUTLI
+
+WYBRANY RODZAJ HALONU - CAŁKOWITE
+ILOŚCI HALONU (KG)
+
+POSTĘP W
+ZASTĘPOWANIU
+HALONU
+
+PODJĘTE
+DZIAŁANIA W
+CELU
+OGRANICZENIA
+EMISJI
+
+WYJAŚNIENIE DLA
+JAKICHKOLWIEK
+BRAKUJĄCYCH
+DANYCH
+
+UWAGI
+DODATKOWE10)
+
+ILOŚĆ
+HALONU
+(KG)
+
+Sprawozdanie wypełnia się dla każdego rodzaju halonu oddzielnie. W przypadku większej ilości zastosowań należy dodać wiersze. Wymagane informacje dotyczące ilości gazów wyrażonej w kg należy wprowadzać w
+każde pole o kolorze jasnożółtym. W białych polach należy wpisać informacje o charakterze opisowym. Szare pola nie wymagają wypełnienia. Dane w komórkach o kolorze szarym są obliczane automatycznie na podstawie
+danych wpisanych w komórki o kolorze jasnożółtym.
+Wszystkie przekazywane dane powinny odnosić się do danego wybranego roku kalendarzowego.
+Należy podać nazwę, typ sprzętu lub obiektu, w którym znajduje się gaśnica lub system ochrony przeciwpożarowej zawierający halon jako środek gaśniczy (np. samolot typu Skytrack (M28B/PT)).
+Należy podać liczbę sztuk danego sprzętu lub obiektu, w którym znajduje się gaśnica lub system ochrony przeciwpożarowej (o takiej samej pojemności) zawierający halon jako środek gaśniczy.
+Należy podać liczbę butli o identycznej pojemności zawierających halon jako środek gaśniczy w danym rodzaju sprzętu lub obiektu.
+Należy podać ilość halonu znajdującego się w jednej butli (w danej gaśnicy przenośnej lub w butli zainstalowanej w systemie ochrony przeciwpożarowej) w danym rodzaju sprzętu lub obiektu dla każdego zastosowania w
+każdej kategorii sprzętu lub obiektu. Powinna to być ilość zainstalowana na dzień 31 grudnia roku, dla którego sporządzane jest sprawozdanie. Dane muszą być podawane w kilogramach substancji (masa netto), zaokrąglone
+do najbliższego kilograma.
+Należy przedstawić opis działań w kierunku zastępowania halonów, przeprowadzonych przez użytkowników zastosowań krytycznych w każdej kategorii w roku, którego dotyczy sprawozdanie. Powinny też zostać
+przedstawione przeszkody w zastępowaniu halonów wraz z opisem środków podjętych w celu ich przezwyciężenia.
+Należy opisać środki podjęte w celu redukcji emisji halonów dla każdej kategorii sprzętu lub obiektu.
+Należy wyjaśnić brak danych lub ewentualne nieścisłości w danych, tam gdzie wypełniający sprawozdanie jest tego świadomy albo podejrzewa potencjalne niedoszacowanie czy podwójne liczenie. W przypadku gdy
+podejrzewane jest niedoszacowanie albo podwójne liczenie, należy opisać środki podjęte, aby temu przeciwdziałać. Jeżeli nie ma żadnych przypadków krytycznych zastosowań w danej kategorii, to powinno to też zostać
+tutaj odnotowane.
+Można przedstawić tutaj jakiekolwiek dodatkowe informacje albo wyjaśnienia w jakimkolwiek aspekcie, jeżeli istnieje taka potrzeba.
+
+KATEGORIA SPRZĘTU LUB
+OBIEKTU
+
+KRYTYCZNE ZASTOSOWANIA HALONÓW
+(NALEŻY WYBRAĆ RODZAJ HALONU: HALON 1301, HALON 1211
+LUB HALON 2402)
+
+ZAWIERAJĄCE HALONY I PRZEZNACZONE DO ZASTOSOWAŃ KRYTYCZNYCH1)
+
+Dziennik Ustaw
+
+WZÓR
+
+Załącznik do rozporządzenia Ministra Środowiska
+z dnia 16 grudnia
+2015 r. (poz. …)
+WZÓR
+
+Sprawozdanie dla podmiotów użytkujących systemy ochrony przeciwpożarowej i gaśnice zawierające halony
+SPRAWOZDANIE DLA PODMIOTÓW
+UŻYTKUJĄCYCH
+SYSTEMY krytycznych
+OCHRONY PRZECIWPOŻAROWEJ
+I GAŚNICE
+i przeznaczone
+do zastosowaŃ
+
+Załącznik do rozporządzenia Ministra Środowiska
+z dnia 16 grudnia 2015 r. (poz. 67)
+
+Poz. 67
+
+CAŁOŚĆ DLA 1.1:
+
+CAŁOŚĆ DLA 1.2:
+
+WYEMITOWANY
+
+UŻYTY12)
+
+ZAINSTALOWANY11)
+
+ZMAGAZYNOWANY14)
+
+Należy obliczyć na podstawie iloczynu liczby sztuk danego sprzętu lub obiektu, liczby butli oraz ilości halonu.
+Należy podać całkowitą ilość każdego rodzaju halonu zastosowanego w trakcie roku kalendarzowego, dla którego sporządzane jest sprawozdanie, dla każdej kategorii sprzętu lub obiektu. „Całkowita ilość zastosowana” jest
+to wartość, która została użyta do napełniania, ponownego napełniania albo uzupełniania gaśnic lub butli stałych systemów gaśniczych. Dane muszą zostać podane w kilogramach substancji, zaokrąglone do najbliższego
+kilograma.
+Należy podać najlepsze oszacowanie całkowitej ilości każdego rodzaju halonu wyemitowanego w trakcie roku kalendarzowego, dla którego sporządzane jest sprawozdanie, dla każdej kategorii sprzętu lub obiektu.
+„Całkowita ilość wyemitowana” to całkowita ilość, która została wyemitowana do atmosfery wskutek rozładowania albo wycieków z gaśnic albo stałych systemów gaśniczych, w trakcie napełniania, ponownego
+napełniania, uzupełniania albo procesu recyklingu. Dane muszą być podawane w kilogramach substancji, zaokrąglone do najbliższego kilograma.
+Należy podać całkowitą ilość każdego halonu, który został zmagazynowany i jest dostępny do stosowania dla każdej kategorii sprzętu albo obiektu. „Całkowita ilość zmagazynowana” to ilość zgromadzona, na dzień
+31 grudnia roku, dla którego sporządzane jest sprawozdanie. Dane muszą być podawane w kilogramach substancji, zaokrąglone do najbliższego kilograma.
+
+DO OCHRONY
+PRZEDZIAŁÓW
+SILNIKOWYCH
+
+W WOJSKOWYCH
+POJAZDACH
+LĄDOWYCH
+
+Dziennik Ustaw
+
+DO OCHRONY
+PRZEDZIAŁÓW
+ZAŁOGI
+
+STAŁY SYSTEM GAŚNICZY
+
+STAŁY SYSTEM
+GAŚNICZY
+
+Poz. 67
+
+W NAWODNYCH
+OKRĘTACH
+MARYNARKI
+WOJENNEJ
+
+CAŁOŚĆ DLA 2.2:
+
+CAŁOŚĆ DLA 2.1:
+
+DO OCHRONY
+PRZEDZIAŁÓW
+ZAŁOGI
+
+CAŁOŚĆ DLA 1:
+
+CAŁOŚĆ DLA 1.3:
+
+DO OCHRONY ZWYKLE ZAJMOWANYCH
+PRZEZ LUDZI PRZESTRZENI MASZYNOWNI
+
+DO OCHRONY ZWYKLE NIEZAJMOWANYCH PRZEZ
+LUDZI PRZEDZIAŁÓW SILNIKOWYCH
+
+STAŁY SYSTEM GAŚNICZY
+
+STAŁY SYSTEM GAŚNICZY
+
+GAŚNICA
+PRZENOŚNA
+
+Dziennik Ustaw
+
+Poz. 67
+
+DO OCHRONY ZWYKLE NIEZAJMOWANYCH PRZEZ LUDZI
+PRZEDZIAŁÓW URZĄDZEŃ ELEKTRYCZNYCH
+
+CAŁOŚĆ DLA 2.5:
+
+CAŁOŚĆ DLA 2.3:
+
+CAŁOŚĆ DLA 2.4:
+
+DO OCHRONY
+OŚRODKÓW
+DOWODZENIA
+
+DO OCHRONY
+POMIESZCZEŃ POMPY
+PALIWOWEJ
+
+STAŁY SYSTEM
+GAŚNICZY
+
+STAŁY SYSTEM
+GAŚNICZY
+
+STAŁY SYSTEM GAŚNICZY
+
+Dziennik Ustaw
+
+Poz. 67
+
+W OKRĘTACH
+PODWODNYCH
+MARYNARKI
+WOJENNEJ
+
+DO OCHRONY ZBIORNIKÓW ZASOBNIKOWYCH ŁATWOPALNYCH CIECZY
+
+CAŁOŚĆ DLA 3.1:
+
+CAŁOŚĆ DLA 2.7:
+
+CAŁOŚĆ DLA 2.6:
+
+CAŁOŚĆ DLA 2:
+
+DO OCHRONY STATKÓW
+POWIETRZNYCH W
+HANGARACH
+
+DO OCHRONY
+PRZESTRZENI
+MASZYNOWNI
+
+STAŁY SYSTEM
+GAŚNICZY
+
+GAŚNICA PRZENOŚNA
+
+STAŁY SYSTEM GAŚNICZY
+
+Dziennik Ustaw
+
+Poz. 67
+
+DO OCHRONY
+OŚRODKÓW
+DOWODZENIA
+
+CAŁOŚĆ DLA 3:
+
+CAŁOŚĆ DLA 3.3:
+
+CAŁOŚĆ DLA 3.2:
+
+CAŁOŚĆ DLA 3.4:
+
+DO OCHRONY PRZESTRZENI ZESPOŁU
+PRĄDNICOWEGO Z SILNIKIEM
+WYSOKOPRĘŻNYM
+
+DO OCHRONY PRZEDZIAŁÓW
+URZĄDZEŃ ELEKTRYCZNYCH
+
+STAŁY SYSTEM GAŚNICZY
+
+STAŁY SYSTEM GAŚNICZY
+
+STAŁY SYSTEM
+GAŚNICZY
+
+Dziennik Ustaw
+
+Poz. 67
+
+DO OCHRONY ZWYKLE
+NIEZAJMOWANYCH PRZEZ LUDZI
+ŁADOWNI
+
+CAŁOŚĆ DLA 4.3:
+
+CAŁOŚĆ DLA 4.2:
+
+CAŁOŚĆ DLA 4.1:
+
+NA STATKACH
+POWIETRZNYCH
+
+DO OCHRONY KABIN I
+PRZEDZIAŁÓW ZAŁOGI
+
+DO OCHRONY GONDOLI SILNIKOWYCH I POMOCNICZYCH
+POKŁADOWYCH ZESPOŁÓW ENERGETYCZNYCH
+
+STAŁY SYSTEM GAŚNICZY
+
+GAŚNICA PRZENOŚNA
+
+STAŁY SYSTEM GAŚNICZY
+
+Dziennik Ustaw
+
+Poz. 67
+
+DO ZOBOJĘTNIANIA ZBIORNIKÓW
+PALIWOWYCH
+
+CAŁOŚĆ DLA 4:
+
+CAŁOŚĆ DLA 4.5:
+
+CAŁOŚĆ DLA 4.4:
+
+CAŁOŚĆ DLA 4.6:
+
+DO OCHRONY
+ZBIORNIKA NA ŚCIEKI Z
+TOALET
+
+DO OCHRONY
+PRZEGRÓD
+KADŁUBOWYCH
+
+STAŁY SYSTEM
+GAŚNICZY
+
+STAŁY SYSTEM
+GAŚNICZY
+
+STAŁY SYSTEM GAŚNICZY
+
+Dziennik Ustaw
+
+Poz. 67
+
+NA HANDLOWYCH
+STATKACH
+TOWAROWYCH
+
+W LĄDOWYCH
+OŚRODKACH
+DOWODZENIA I
+KOMUNIKACJI NIEZBĘDNYCH DLA
+BEZPIECZEŃSTWA
+NARODOWEGO
+
+DO OCHRONY PRZESTRZENI, GDZIE MOŻLIWE JEST
+UWOLNIENIE ŁATWOPALNEGO PŁYNU LUB GAZU
+
+DO ZWYKLE ZAJMOWANYCH PRZEZ LUDZI PRZESTRZENI,
+GDZIE MOŻLIWE JEST UWOLNIENIE ŁATWOPALNEGO PŁYNU
+LUB GAZU
+
+DO OCHRONY ZWYKLE
+ZAJMOWANYCH PRZEZ LUDZI
+PRZESTRZENI
+
+CAŁOŚĆ DLA 7.1:
+
+W OBIEKTACH
+SEKTORA
+NAFTOWEGO,
+GAZOWEGO I
+PETROCHEMICZNEGO
+
+STAŁY SYSTEM GAŚNICZY
+
+STAŁY SYSTEM GAŚNICZY
+
+STAŁY SYSTEM GAŚNICZY
+
+Dziennik Ustaw
+
+– 10 –
+
+Poz. 67
+
+NA PŁYCIE LOTNISKA
+I W PORTACH
+LOTNICZYCH
+
+DO OCHRONY ZWYKLE
+ZAJMOWANYCH PRZEZ LUDZI
+PRZESTRZENI
+
+CAŁOŚĆ DLA 7:
+
+CAŁOŚĆ DLA 7.3:
+
+CAŁOŚĆ DLA 7.2:
+
+CAŁOŚĆ DLA 8.1:
+
+DO OCHRONY ZWYKLE NIEZAJMOWANYCH PRZEZ LUDZI
+PRZESTRZENI
+
+W POJAZDACH
+RATUNKOWYCH
+
+GAŚNICA
+PRZENOŚNA
+
+STAŁY SYSTEM GAŚNICZY
+
+GAŚNICA PRZENOŚNA
+
+Dziennik Ustaw
+
+– 11 –
+
+Poz. 67
+
+W SIŁOWNIACH
+JĄDROWYCH I
+JĄDROWYCH
+OBIEKTACH
+BADAWCZYCH
+
+DO OCHRONY PRZESTRZENI, W KTÓRYCH NALEŻY ZMINIMALIZOWAĆ ZAGROŻENIE
+ZWIĄZANE Z ROZPRZESTRZENIANIEM SIĘ SKAŻENIA RADIOAKTYWNEGO
+
+DO OCHRONY STATKÓW POWIETRZNYCH W
+HANGARACH I PUNKTACH OBSŁUGI TECHNICZNEJ
+
+CAŁOŚĆ DLA 8:
+
+CAŁOŚĆ DLA 8.2:
+
+STAŁY SYSTEM GAŚNICZY
+
+GAŚNICA PRZENOŚNA
+
+Dziennik Ustaw
+
+– 12 –
+
+Poz. 67
+
+Należy przekazać informacje o jakichkolwiek innych zastosowaniach halonu, których nie obejmują zastosowania ujęte w Załączniku VI do rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 1005/2009
+z dnia 16 września 2009 r. w sprawie substancji zubożających warstwę ozonową (Dz. Urz. UE L 286 z 31.10.2009, str. 1, z późn. zm.).
+
+Dziennik Ustaw
+
+NL 4
+
+NL 3
+
+NL 2
+
+NL 1
+
+W INNYCH NIŻ WYŻEJ
+WYMIENIONE
+ZASTOSOWANIACH
+(GDZIE ZOSTAŁY
+ZIDENTYFIKOWANE)
+
+STAŁY SYSTEM
+GAŚNICZY
+
+STAŁY SYSTEM
+GAŚNICZY
+
+STAŁY SYSTEM
+GAŚNICZY
+
+GAŚNICA
+PRZENOŚNA
+
+– 13 –
+Poz. 67

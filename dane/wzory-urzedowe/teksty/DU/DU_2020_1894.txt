@@ -1,0 +1,215 @@
+ŹRÓDŁO: Dz.U. 2020 poz. 1894 (ELI DU/2020/1894) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2020/1894/text.pdf
+SHA-256 PDF: 40f68391f65556fe84f62453973f0ec9dcda400f198adeb4707637c7c2558b2a
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2020/1894; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 28 października 2020 r.
+Poz. 1894
+ROZPORZĄDZENIE
+MINISTRA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI 1)
+z dnia 23 października 2020 r.
+w sprawie wzoru legitymacji członka Państwowej Komisji Badania Wypadków Kolejowych
+Na podstawie art. 28d ust. 3 ustawy z dnia 28 marca 2003 r. o transporcie kolejowym (Dz. U. z 2020 r. poz. 1043, 1378
+i 1778) zarządza się, co następuje:
+§ 1. Wzór legitymacji członka Państwowej Komisji Badania Wypadków Kolejowych określa załącznik do rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie z dniem 1 listopada 2020 r.2)
+Minister Spraw Wewnętrznych i Administracji: M. Kamiński
+
+Minister Spraw Wewnętrznych i Administracji kieruje działem administracji rządowej – sprawy wewnętrzne, na podstawie § 1 ust. 2
+pkt 2 rozporządzenia Prezesa Rady Ministrów z dnia 18 listopada 2019 r. w sprawie szczegółowego zakresu działania Ministra
+Spraw Wewnętrznych i Administracji (Dz. U. poz. 2264).
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Transportu z dnia 21 lutego 2007 r. w sprawie wzoru legity­
+macji członka Państwowej Komisji Badania Wypadków Kolejowych (Dz. U. poz. 269), które utraciło moc z dniem wejścia w życie
+ustawy z dnia 30 sierpnia 2019 r. o zmianie ustawy o transporcie kolejowym (Dz. U. poz. 1979).
+
+Dziennik Ustaw
+
+Załącznik do rozporządzenia Ministra
+Poz. 1894
+Spraw Wewnętrznych i Administracji
+z dnia
+23dopaździernika
+2020Spraw
+r. (poz.
+Załącznik
+rozporządzenia Ministra
+Wewnętrznych
+i Administracji z dnia 23 października 2020 r. (poz. 1894)
+
+legitymacji
+członkaPAŃSTWOWEJ
+Państwowej Komisji
+Wypadków
+Kolejowych
+WZÓRWzór
+LEGITYMACJI
+CZŁONKA
+KOMISJIBadania
+BADANIA
+WYPADKÓW
+KOLEJOWYCH
+
+Strona wewnętrzna wzoru legitymacji1)
+
+I. Strona wewnętrzna wzoru legitymacji 1)
+PAŃSTWOWA KOMISJA BADANIA
+WYPADKÓW KOLEJOWYCH
+STATE COMMISSION ON RAILWAY
+ACCIDENT INVESTIGATION
+Legitymacja nr …………………….………….
+
+Posiadacz tego dokumentu jest upoważniony do
+podejmowania czynności, o których mowa
+w art. 28h ust. 2 ustawy z dnia 28 marca 2003 r.
+o transporcie kolejowym (Dz. U. z 2020 r. poz. 1043,
+z późn. zm.).
+The holder of this document is authorized to
+undertake actions indicated in Art. 28h sec. 2 of the
+Railway transport Act of 28 March 2003.
+
+ważna do/valid through: ……………………….
+
+…………………………………………
+Imię – First name
+
+fotografia
+posiadacza
+o wymiarach
+3,5 × 4,5 cm
+
+minister właściwy
+do spraw wewnętrznych/
+the minister competent for interior
+pieczęć/stamp
+
+Warszawa, dn. ……………
+
+………………………………..
+
+…………………………………………
+Nazwisko – Surname
+
+Podstawa prawna: art. 28d ust. 3 ustawy z dnia 28 marca 2003 r.
+o transporcie kolejowym.
+
+…………………………………………
+Stanowisko – Position
+
+Prosi się właściwe Władze o udzielenie posiadaczowi tego
+dokumentu pomocy przy wykonywaniu jego obowiązków
+służbowych.
+The competent Authorities are kindly required to assist the
+holder of this document in performing his / her duties.
+
+…………………………………………
+Podpis posiadacza – Holder’s signature
+
+Opis wewnętrznej strony legitymacji:
+1) tło w kolorze białym, tekst w kolorze czarnym, w języku polskim i w języku angielskim, drukowane zgodnie
+ze wzorem;
+2) po prawej stronie wyrazów „Legitymacja nr” – miejsce na wpisanie numeru legitymacji;
+3) po prawej stronie wyrazów „ważna do/valid through:” – miejsce na wpisanie odpowiednio:
+− wyrazu „bezterminowo” – w przypadku członka stałego Państwowej Komisji Badania Wypadków
+Kolejowych albo
+− dnia, miesiąca i roku ważności legitymacji – w przypadku członka doraźnego Państwowej Komisji
+Badania Wypadków Kolejowych;
+4) po prawej stronie miejsca na umieszczenie fotografii posiadacza legitymacji:
+− nad wyrazami „Imię – First name” – miejsce na wpisanie imienia posiadacza legitymacji,
+Opis wewnętrznej strony legitymacji:
+− nad wyrazami „Nazwisko – Surname” – miejsce na wpisanie nazwiska posiadacza legitymacji,
+1) tło w kolorze białym, tekst w kolorze czarnym, w języku polskim i w języku angielskim, drukowane zgodnie ze wzorem;
+− nad wyrazami „Stanowisko – Position” – miejsce na wpisanie stanowiska posiadacza legitymacji,
+2) po prawej stronie wyrazów „Legitymacja nr” – miejsce na wpisanie numeru legitymacji;
+nad wyrazami
+„Podpis
+posiadacza
+– Holder’s
+signature”
+– miejsce
+na złożenie podpisu posiadacza
+3) po prawej
+stronie wyrazów
+„ważna
+do/valid through:”
+– miejsce
+na wpisanie
+odpowiednio:
+legitymacji;
+– wyrazu „bezterminowo” – w przypadku członka stałego Państwowej Komisji Badania Wypadków Kolejowych albo
+5) –pod
+wyrazami
+właściwy
+do spraw
+wewnętrznych/the
+ministerPaństwowej
+competent Komisji
+for interior
+dnia,
+miesiąca „minister
+i roku ważności
+legitymacji
+– w przypadku
+członka doraźnego
+Badania Wypadków Kole­
+pieczęć/stamp”
+miejsce
+podpis
+pieczęć
+ministra
+właściwego
+spraw
+wewnętrznych;
+jowych;
+po prawej
+wyrazach
+„Warszawa,
+– miejsce
+na wpisanie
+daty legitymacji:
+wydania legitymacji.
+4)6) po
+stronie
+miejsca na dn.”
+umieszczenie
+fotografii
+posiadacza
+
+– nad wyrazami „Imię – First name” – miejsce na wpisanie imienia posiadacza legitymacji,
+– nad wyrazami „Nazwisko – Surname” – miejsce na wpisanie nazwiska posiadacza legitymacji,
+– nad wyrazami „Stanowisko – Position” – miejsce na wpisanie stanowiska posiadacza legitymacji,
+– nad wyrazami „Podpis posiadacza – Holder’s signature” – miejsce na złożenie podpisu posiadacza legitymacji;
+pod wyrazami „minister właściwy do spraw wewnętrznych/the minister competent for interior pieczęć/stamp” – miejsce na
+podpis i pieczęć ministra właściwego do spraw wewnętrznych;
+po wyrazach „Warszawa, dn.” – miejsce na wpisanie daty wydania legitymacji.
+
+Dziennik Ustaw
+
+Poz. 1894
+
+Strona zewnętrzna wzoru legitymacji (okładka)2)
+
+II. Strona zewnętrzna wzoru legitymacji (okładka) 2)
+
+105 mm
+
+R Z E C Z P O S P O L I TA P O L S K A
+REPUBLIC OF POLAND
+
+150 mm
+
+Opis zewnętrznej strony legitymacji:
+1) legitymacja wykonana z tektury pokrytej w części zewnętrznej płótnem introligatorskim w kolorze
+granatowym;
+2) na okładce wzoru legitymacji, centralnie wizerunek orła według wzoru ustalonego dla godła
+Rzeczypospolitej Polskiej, w kolorze srebrnym;
+3) poniżej wizerunku orła napis w kolorze srebrnym: „RZECZPOSPOLITA POLSKA REPUBLIC OF
+POLAND”.
+
+Opis zewnętrznej strony legitymacji:
+1) legitymacja wykonana z tektury pokrytej w części zewnętrznej płótnem introligatorskim w kolorze granatowym;
+2) na okładce wzoru legitymacji, centralnie wizerunek orła według wzoru ustalonego dla godła Rzeczypospolitej Polskiej, w kolorze
+srebrnym;
+3) poniżej wizerunku orła napis w kolorze srebrnym: „RZECZPOSPOLITA POLSKA REPUBLIC OF POLAND”.

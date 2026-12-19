@@ -1,0 +1,172 @@
+ŹRÓDŁO: Dz.U. 2016 poz. 1378 (ELI DU/2016/1378) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2016/1378/text.pdf
+SHA-256 PDF: 97c4bf704f5c43404ed20080190b43916996b890ade6042a0db25d6fcda6b58d
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2016/1378; wzory_urzedowe.py sprawdz --online)
+
+Marek Głuch
+
+DZIENNIK USTAW
+
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 31 sierpnia 2016 r.
+Poz. 1378
+
+ROZPORZĄDZENIE
+MINISTRA EDUKACJI NARODOWEJ 1)
+
+z dnia 26 sierpnia 2016 r.
+
+w sprawie wzoru formularza wniosku o udzielenie informacji z centralnego rejestru orzeczeń dyscyplinarnych
+Na podstawie art. 85y ust. 10 ustawy z dnia 26 stycznia 1982 r. – Karta Nauczyciela (Dz. U. z 2014 r. poz. 191, z późn.
+zm.2)) zarządza się, co następuje:
+§ 1. Określa się wzór formularza wniosku o udzielenie informacji z centralnego rejestru orzeczeń dyscyplinarnych, stanowiący załącznik do rozporządzenia.
+
+§ 2. Rozporządzenie wchodzi w życie z dniem 1 września 2016 r.
+
+Minister Edukacji Narodowej: A. Zalewska
+
+Minister Edukacji Narodowej kieruje działem administracji rządowej – oświata i wychowanie, na podstawie § 1 ust. 2 rozporządzenia Prezesa Rady Ministrów z dnia 17 listopada 2015 r. w sprawie szczegółowego zakresu działania Ministra Edukacji Narodowej
+(Dz. U. poz. 1903).
+Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2014 r. poz. 1198, z 2015 r. poz. 357, 1268 i 1418 oraz
+z 2016 r. poz. 668 i 1010.
+
+WZÓR
+WZÓR
+
+Poz. 1378
+Załącznik do rozporządzenia
+Ministra Edukacji Narodowej
+Załącznik do rozporządzenia Ministra Edukacji Narodowej
+zzdnia
+sierpnia
+r. (poz…..)
+dnia 2626
+sierpnia
+2016 r.2016
+(poz. 1378)
+
+Dziennik Ustaw
+
+WNIOSEK O UDZIELENIE INFORMACJI Z CENTRALNEGO REJESTRU
+ORZECZEŃ DYSCYPLINARNYCH
+
+WNIOSEK O UDZIELENIE INFORMACJI Z CENTRALNEGO REJESTRU ORZECZEŃ
+DYSCYPLINARNYCH
+1. DANE WNIOSKODAWCY
+Imię
+Nazwisko
+
+Nazwa podmiotu1)
+
+2. ADRES DO KORESPONDENCJI WNIOSKODAWCY
+Kraj
+Miejscowość
+Kod pocztowy
+Poczta
+
+Ulica
+Numer budynku
+Numer lokalu
+
+Adres elektroniczny wnioskodawcy2)
+
+3. DANE OSOBY, KTÓREJ WNIOSEK DOTYCZY
+
+Nazwisko
+
+Pierwsze imię
+Drugie imię
+Płeć
+
+Kobieta ☐
+
+Mężczyzna ☐
+
+Data urodzenia
+(dd-mm-rr)
+
+Miejsce urodzenia
+Imię ojca
+
+Nazwa podmiotu, o którym mowa w art. 85x ust. 1 pkt 3–6 i ust. 2 ustawy z dnia 26 stycznia 1982 r. – Karta
+Nauczyciela (Dz. U. z 2014 r. poz. 191, z późn. zm.).
+Dotyczy wniosku składanego w postaci elektronicznej lub gdy osoba wnioskuje o udzielenie informacji
+w postaci elektronicznej.
+
+Strona | 1
+
+Dziennik Ustaw
+
+Poz. 1378
+
+Obywatelstwo(-wa)
+Numer PESEL
+
+Imię matki
+
+Nie posiada numeru PESEL ☐
+
+Seria i numer dokumentu potwierdzającego tożsamość
+(w przypadku braku numeru PESEL)
+
+4. MIEJSCE ZAMIESZKANIA OSOBY, KTÓREJ WNIOSEK DOTYCZY
+Kraj
+Miejscowość
+
+Poczta3)
+Ulica3)
+Numer budynku3)
+Numer lokalu3)
+
+Kod pocztowy3)
+
+5. RODZAJ I ZAKRES DANYCH, KTÓRE MAJĄ BYĆ PRZEDMIOTEM INFORMACJI Z REJESTRU
+☐ Informacja o ukaraniu:
+
+prawomocne ukaranie karą dyscyplinarną zwolnienia z pracy z zakazem
+☐ przyjmowania ukaranego do pracy w zawodzie nauczyciela w okresie 3 lat
+od ukarania
+☐ prawomocne ukaranie karą dyscyplinarną wydalenia z zawodu nauczyciela
+
+☐ Informacja o zawieszeniu nauczyciela w pełnieniu obowiązków oraz okres zawieszenia
+☐ Wszystkie dane dotyczące wnioskodawcy4)
+
+6. UZASADNIENIE UZYSKANIA INFORMACJI Z REJESTRU:
+
+O ile wnioskodawca posiada.
+W przypadku gdy wniosek składa osoba, której dane znajdują się w rejestrze (art. 85x ust. 2 ustawy z dnia
+26 stycznia 1982 r. – Karta Nauczyciela).
+
+Strona | 2
+
+Dziennik Ustaw
+
+Poz. 1378
+
+☐ w postaci papierowej
+☐ w postaci elektronicznej
+Miejscowość
+
+Proszę o udzielenie informacji z centralnego rejestru orzeczeń dyscyplinarnych o osobie, której dane zostały
+podane w części 3
+
+Data
+
+Podpis wnioskodawcy5)
+
+Pouczenie:
+Zgodnie z art. 85y ust. 5 ustawy z dnia 26 stycznia 1982 r. – Karta Nauczyciela wniosek pozostawia się bez
+rozpoznania, jeżeli:
+1) nie został złożony na formularzu w postaci papierowej albo postaci elektronicznej;
+2) nie zawiera wszystkich danych wymaganych w formularzu;
+3) nie zawiera podpisu wnioskodawcy, a w przypadku wniosku składanego w postaci elektronicznej – nie został
+podpisany kwalifikowanym podpisem elektronicznym, podpisem potwierdzonym profilem zaufanym ePUAP
+albo nie został uwierzytelniony zgodnie z art. 20a ust. 2 ustawy z dnia 17 lutego 2005 r. o informatyzacji
+działalności podmiotów realizujących zadania publiczne (Dz. U. z 2014 r. poz. 1114, z późn. zm.).
+
+Wniosek składany w postaci elektronicznej podpisuje się kwalifikowanym podpisem elektronicznym,
+podpisem potwierdzonym profilem zaufanym ePUAP albo uwierzytelnia się zgodnie z art. 20a ust. 2 ustawy
+z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne.
+
+Strona | 3

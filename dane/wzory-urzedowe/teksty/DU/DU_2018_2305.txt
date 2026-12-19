@@ -1,0 +1,295 @@
+ŹRÓDŁO: Dz.U. 2018 poz. 2305 (ELI DU/2018/2305) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2018/2305/text.pdf
+SHA-256 PDF: e1b19c5f91b6aa8d42e8519a86c906aa9a7948fb6177202515ffbce213eec72d
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2018/2305; wzory_urzedowe.py sprawdz --online)
+
+Krzysztof Madej
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 10 grudnia 2018 r.
+Poz. 2305
+ROZPORZĄDZENIE
+MINISTRA SPRAWIEDLIWOŚCI
+z dnia 23 listopada 2018 r.
+w sprawie wzorów zaświadczeń i świadectw ukończenia szkolenia wstępnego, zawodowego oraz specjalistycznego
+w Służbie Więziennej
+Na podstawie art. 43c ust. 5 ustawy z dnia 9 kwietnia 2010 r. o Służbie Więziennej (Dz. U. z 2018 r. poz. 1542, 1669
+i 2245) zarządza się, co następuje:
+§ 1. Określa się wzór:
+
+zaświadczenia ukończenia szkolenia wstępnego Służby Więziennej, który jest określony w załączniku nr 1 do rozporządzenia;
+
+świadectwa ukończenia szkolenia zawodowego Służby Więziennej, który jest określony w załączniku nr 2 do rozporządzenia;
+
+świadectwa ukończenia szkolenia specjalistycznego Służby Więziennej, który jest określony w załączniku nr 3 do
+rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie z dniem 1 stycznia 2019 r.
+Minister Sprawiedliwości: Z. Ziobro
+
+Dziennik Ustaw
+
+Poz. 2305
+Załączniki do rozporządzenia Ministra Sprawiedliwości
+z dnia 23 listopada 2018 r. (poz. 2305)
+
+Załączniki do rozporządzenia Ministra Sprawiedliwości
+Załącznik nr 1
+z dnia 23 listopada 2018 r. (poz. .........)
+
+Załącznik nr 1
+
+WZÓR
+
+WZÓR ZAŚWIADCZENIA UKOŃCZENIA SZKOLENIA WSTĘPNEGO SŁUŻBY WIĘZIENNEJ
+
+zaświadczenia ukończenia szkolenia wstępnego Służby Więziennej
+
+.....................................................................................................
+
+(pieczęć podłużna jednostki organizacyjnej Służby Więziennej realizującej kurs)
+
+ZAŚWIADCZENIE
+
+ukończenia szkolenia wstępnego Służby Więziennej
+...................................................................................................................................................................................
+(stopień służbowy; imię i nazwisko funkcjonariusza/pracownika)
+
+ur. ................................................................................ w ...................................................................................
+(data urodzenia)
+
+(miejsce urodzenia)
+
+............................................................................................................................................................................
+(stanowisko służbowe funkcjonariusza/pracownika)
+po pozytywnym ukończeniu wstępnej adaptacji zawodowej
+
+był(a) słuchaczem(-czką) kursu przygotowawczego
+w okresie od dnia ....................................... do dnia .......................................
+zorganizowanego w .............................................................................................................
+(jednostka organizacyjna Służby Więziennej)
+
+W dniu .................................................. komisja w składzie:
+
+1) ........................................................................................................................,
+2) ........................................................................................................................,
+3) ........................................................................................................................
+(stopień służbowy, imię i nazwisko)
+
+przeprowadziła egzamin obejmujący sprawdzenie stopnia przyswojenia wiedzy
+i opanowania umiejętności określonych w programie.
+Funkcjonariusz został przeszkolony w zakresie ...........................................................
+(typ i rodzaj broni)
+
+Ocena z egzaminu .......................................................
+(ocena)
+
+Podpisy członków komisji egzaminacyjnej:
+1. .............................................. 2. ............................................... 3. .................................................
+
+
+(miejscowość, data)
+
+NUMER EWIDENCYJNY ................................................
+Skala ocen: bardzo dobra, dobra, dostateczna, niedostateczna.
+
+Kierownik jednostki
+organizacyjnej realizującej kurs:
+
+..................................................................
+(pieczątka imienna i podpis)
+
+Dziennik Ustaw
+
+Poz. 2305
+
+..................................................................................................................
+
+(pieczęć podłużna jednostki organizacyjnej Służby Więziennej realizującej praktykę zawodową)
+
+W dniu .................................................. komisja w składzie:
+1) ........................................................................................................................,
+2) ........................................................................................................................,
+3) ........................................................................................................................
+(stopień służbowy, imię i nazwisko)
+
+przeprowadziła egzamin obejmujący sprawdzenie wiedzy i umiejętności
+przewidzianych programem, kończący praktykę zawodową trwającą w okresie
+od .................................................... do ............................................................
+
+Ocena z egzaminu .......................................................
+(ocena)
+
+Ocena predyspozycji do służby/pracy:
+...................................................................................................................................................................
+...................................................................................................................................................................
+...
+
+Podpisy członków komisji egzaminacyjnej:
+1. ..............................................
+
+2. ...............................................
+
+3. .................................................
+
+Kierownik jednostki organizacyjnej Służby Więziennej,
+w której odbył się egzamin:
+
+..
+
+Skala ocen: bardzo dobra, dobra, dostateczna, niedostateczna.
+
+Dziennik Ustaw
+
+Poz. 2305
+Załącznik nr 2
+
+Załącznik nr 2
+WZÓR
+WZÓR ŚWIADECTWA UKOŃCZENIA SZKOLENIA ZAWODOWEGO SŁUŻBY WIĘZIENNEJ
+świadectwa ukończenia szkolenia zawodowego Służby Więziennej
+
+...........................................................................................................................
+
+(pieczęć podłużna jednostki organizacyjnej Służby Więziennej realizującej szkolenie)
+
+ŚWIADECTWO
+UKOŃCZENIA
+
+SZKOLENIA ZAWODOWEGO
+...................................................................................................................................................................................
+(stopień służbowy; imię i nazwisko funkcjonariusza/pracownika)
+
+ur. .................................................................................... w ...........................................................................
+(data urodzenia)
+
+(miejsce urodzenia)
+
+odbył(a) szkolenie zawodowe
+przygotowujące do zajmowania stanowiska:
+w korpusie .. Służby Więziennej
+(funkcjonariusz: podoficerskim, chorążego, oficerskim)
+
+..
+(pracownik)
+
+Ukończył(a) w dniu . szkolenie zawodowe
+z ogólnym wynikiem końcowym
+
+.................................................................................................................
+
+(ocena)
+
+
+(miejscowość, data)
+
+NUMER EWIDENCYJNY ................................................
+Skala ocen: bardzo dobra, dobra, dostateczna, niedostateczna.
+
+Kierownik jednostki
+organizacyjnej realizującej
+szkolenie:
+
+..................................................................
+(pieczątka imienna i podpis)
+
+Dziennik Ustaw
+
+Poz. 2305
+
+Ukończył(a) część unitarną realizowaną w formie stacjonarnej:
+w okresie od ................................................................ do ......................................................................
+w ...............................................................................................................................................................
+(jednostka organizacyjna Służby Więziennej)
+
+Część unitarna
+
+Liczba godzin
+
+Zajęcia wspierane materiałami dydaktycznymi na platformie edukacyjnej.
+
+Ukończył(a) część specjalistyczną w formie stacjonarnej:
+w okresie od ................................................................ do ......................................................................
+w ...............................................................................................................................................................
+(jednostka organizacyjna Służby Więziennej)
+
+Zakres szkolenia zawodowego w specjalizacji: .
+
+Zagadnienia
+
+Liczba godzin
+
+Zajęcia wspierane materiałami dydaktycznymi na platformie edukacyjnej.
+
+Funkcjonariusz zdał egzamin uprawniający do użytkowania .................................................................
+(typ i rodzaj broni)
+
+Dziennik Ustaw
+
+Poz. 2305
+
+WZÓR
+świadectwa ukończenia szkolenia specjalistycznego
+
+Załącznik nrZałącznik
+nr 3
+
+WZÓR ŚWIADECTWA UKOŃCZENIA SZKOLENIA SPECJALISTYCZNEGO
+
+...............................................................................................................................
+
+(pieczęć podłużna jednostki organizacyjnej Służby Więziennej realizującej szkolenie)
+
+ŚWIADECTWO
+
+ukończenia szkolenia specjalistycznego
+...................................................................................................................................................................................
+(stopień służbowy; imię i nazwisko funkcjonariusza/pracownika)
+
+ur. ................................................................................ w ...............................................................................
+(data urodzenia)
+
+(miejsce urodzenia)
+
+uczestniczył(a) w szkoleniu specjalistycznym
+
+.
+.
+(nazwa szkolenia specjalistycznego)
+
+w........................................................................................................................................................
+(jednostka organizacyjna realizująca szkolenie)
+
+w okresie od dnia .................................. do dnia .............................
+
+i ukończył(a) szkolenie specjalistyczne
+
+z wynikiem końcowym ...............................................................................
+(ocena)
+
+
+(miejscowość, data)
+
+NUMER EWIDENCYJNY ................................................
+Skala ocen: bardzo dobra, dobra, dostateczna, niedostateczna.
+
+Kierownik jednostki organizacyjnej
+realizującej szkolenie:
+
+.........................................................................
+(pieczątka imienna i podpis)
+
+Dziennik Ustaw
+
+Poz. 2305
+
+Zakres tematyczny i liczba godzin szkolenia specjalistycznego
+..
+..
+(nazwa szkolenia specjalistycznego)
+
+TEMATYKA
+
+Liczba
+godzin

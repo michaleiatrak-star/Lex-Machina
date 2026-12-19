@@ -1,0 +1,2105 @@
+ŹRÓDŁO: Dz.U. 2023 poz. 995 (ELI DU/2023/995) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2023/995/text.pdf
+SHA-256 PDF: ecfce0b159eab94b04d001221c16a756e0b5ed00a52a8173b8d1de26613486eb
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2023/995; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 24 maja 2023 r.
+Poz. 995
+ROZPORZĄDZENIE
+MINISTRA RODZINY I POLITYKI SPOŁECZNEJ 1)
+z dnia 10 maja 2023 r.
+w sprawie ustalenia wzorów deklaracji składanych Zarządowi Państwowego Funduszu Rehabilitacji
+Osób Niepełnosprawnych przez pracodawców zobowiązanych do wpłat na ten Fundusz
+Na podstawie art. 49 ust. 2 ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu
+osób niepełnosprawnych (Dz. U. z 2023 r. poz. 100, 173, 240 i 852) zarządza się, co następuje:
+§ 1. 1. Określa się wzory miesięcznych deklaracji składanych przez pracodawców zobowiązanych do wpłat na Państwowy
+Fundusz Rehabilitacji Osób Niepełnosprawnych:
+
+wzór deklaracji miesięcznych wpłat na Państwowy Fundusz Rehabilitacji Osób Niepełnosprawnych, o symbolu DEK-1-0,
+dotyczącej wpłat należnych na podstawie art. 21 ust. 1 ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej
+i społecznej oraz zatrudnianiu osób niepełnosprawnych, zwanej dalej „ustawą”, stanowiący załącznik nr 1 do rozporządzenia;
+
+wzór deklaracji miesięcznych wpłat na Państwowy Fundusz Rehabilitacji Osób Niepełnosprawnych, o symbolu DEK-1-a,
+dotyczącej wpłat należnych na podstawie art. 21 ust. 2a i 2g ustawy, stanowiący załącznik nr 2 do rozporządzenia;
+
+wzór deklaracji miesięcznych wpłat na Państwowy Fundusz Rehabilitacji Osób Niepełnosprawnych, o symbolu DEK-1-b,
+dotyczącej wpłat należnych na podstawie art. 21 ust. 2b i 2g ustawy, stanowiący załącznik nr 3 do rozporządzenia.
+
+2. Określa się wzór deklaracji wpłat na Państwowy Fundusz Rehabilitacji Osób Niepełnosprawnych – korzystanie z obniżenia wpłat, o symbolu DEK-1-u, dotyczącej korzystania z obniżenia wpłat przez pracodawców, o których mowa w art. 21
+ust. 1, 2a, 2b i 2g ustawy, stanowiący załącznik nr 4 do rozporządzenia.
+3. Określa się wzór deklaracji wpłat na Państwowy Fundusz Rehabilitacji Osób Niepełnosprawnych, o symbolu DEK-2-a,
+dotyczącej wpłat należnych na podstawie art. 31 ust. 3 pkt 1 lit. a lub art. 33 ust. 4a, 4a1, 4c, 7 i 7a, lub art. 33b ust. 8 ustawy,
+lub art. 38 ust. 2 pkt 1 lit. a tiret pierwsze ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych (Dz. U.
+z 2022 r. poz. 2647, z późn. zm.2)), zwanej dalej „ustawą o podatku dochodowym od osób fizycznych”, stanowiący załącznik nr 5 do rozporządzenia.
+4. Określa się wzór deklaracji wpłat na Państwowy Fundusz Rehabilitacji Osób Niepełnosprawnych, o symbolu DEK-2-b,
+dotyczącej wpłat należnych na podstawie art. 29 ust. 3a1, 3b, 3c lub 3g lub art. 33b ust. 8 ustawy, stanowiący załącznik nr 6
+do rozporządzenia.
+5. Określa się wzór deklaracji wpłat na Państwowy Fundusz Rehabilitacji Osób Niepełnosprawnych, o symbolu DEK-2-u,
+dotyczącej wpłat należnych na podstawie art. 22b ustawy, stanowiący załącznik nr 7 do rozporządzenia.
+
+Minister Rodziny i Polityki Społecznej kieruje działem administracji rządowej – zabezpieczenie społeczne, na podstawie § 1 ust. 2
+pkt 2 rozporządzenia Prezesa Rady Ministrów z dnia 6 października 2020 r. w sprawie szczegółowego zakresu działania Ministra
+Rodziny i Polityki Społecznej (Dz. U. z 2022 r. poz. 416).
+Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2022 r. poz. 2687 i 2745 oraz z 2023 r. poz. 28, 185,
+326, 605, 641, 658 i 825.
+
+Dziennik Ustaw
+
+Poz. 995
+
+6. Określa się wzór deklaracji wpłat na Państwowy Fundusz Rehabilitacji Osób Niepełnosprawnych, o symbolu DEK-W,
+dotyczącej wpłat należnych na podstawie art. 23 ustawy, stanowiący załącznik nr 8 do rozporządzenia.
+7. Określa się wzór deklaracji rocznej wpłat na Państwowy Fundusz Rehabilitacji Osób Niepełnosprawnych – rozliczenie wpłat, o symbolu DEK-R, dotyczącej rozliczenia wpłat należnych na podstawie art. 21 ust. 1, 2a, 2b i 2g, art. 22b,
+art. 23, art. 29 ust. 3a1, 3b, 3c i 3g, art. 31 ust. 3 pkt 1 lit. a, art. 33 ust. 4a, 4a1, 4c, 7 i 7a lub art. 33b ust. 8 ustawy, lub art. 38
+ust. 2 pkt 1 lit. a tiret pierwsze ustawy o podatku dochodowym od osób fizycznych, stanowiący załącznik nr 9 do rozporządzenia.
+8. Określa się wzór deklaracji wpłat na Państwowy Fundusz Rehabilitacji Osób Niepełnosprawnych – deklaracji ewidencyjnej, o symbolu DEK-Z, dotyczącej danych ewidencyjnych pracodawców zobowiązanych do wpłat na podstawie
+art. 21 ust. 1, 2a, 2b i 2g, art. 22b, art. 23, art. 29 ust. 3a1, 3b, 3c i 3g, art. 31 ust. 3 pkt 1 lit. a, art. 33 ust. 4a, 4a1, 4c, 7 i 7a
+lub art. 33b ust. 8 ustawy, lub art. 38 ust. 2 pkt 1 lit. a tiret pierwsze ustawy o podatku dochodowym od osób fizycznych,
+stanowiący załącznik nr 10 do rozporządzenia.
+§ 2. 1. Deklaracje, o których mowa w § 1 ust. 1–6 i 8, za okresy sprawozdawcze począwszy od kwietnia 2022 r. oraz
+deklaracje roczne, o których mowa w § 1 ust. 7, za okresy sprawozdawcze począwszy od 2022 r. składa się według wzorów
+określonych w niniejszym rozporządzeniu.
+2. Deklaracje, o których mowa w § 1 ust. 1–6 i 8, za okresy sprawozdawcze do marca 2022 r. włącznie oraz deklaracje
+roczne, o których mowa w § 1 ust. 7, za okresy sprawozdawcze do 2021 r. włącznie składa się według wzorów określonych
+w rozporządzeniu Ministra Rodziny i Polityki Społecznej z dnia 29 września 2021 r. w sprawie ustalenia wzorów deklaracji
+składanych Zarządowi Państwowego Funduszu Rehabilitacji Osób Niepełnosprawnych przez pracodawców zobowiązanych
+do wpłat na ten Fundusz (Dz. U. poz. 1939).
+3. Zmian w deklaracjach, o których mowa w ust. 1 i 2, dokonuje się, składając deklaracje według wzorów określonych
+w niniejszym rozporządzeniu.
+4. Od dnia 10 marca 2023 r. do upływu czterech miesięcy od dnia wejścia w życie rozporządzenia:
+
+deklaracje, o których mowa w § 1 ust. 1–6 i 8, za okresy sprawozdawcze począwszy od kwietnia 2022 r. oraz deklaracje, o których mowa w § 1 ust. 7, za okresy począwszy od 2022 r. są składane według wzorów określonych w rozporządzeniu, o którym mowa w ust. 2;
+
+zmian w deklaracjach, o których mowa w pkt 1 i ust. 2, dokonuje się, składając deklaracje według wzorów określonych w rozporządzeniu, o którym mowa w ust. 2.
+§ 3. Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia, z mocą od dnia 10 marca 2023 r.3)
+Minister Rodziny i Polityki Społecznej: M. Maląg
+
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Rodziny i Polityki Społecznej z dnia 29 września 2021 r.
+w sprawie ustalenia wzorów deklaracji składanych Zarządowi Państwowego Funduszu Rehabilitacji Osób Niepełnosprawnych przez
+pracodawców zobowiązanych do wpłat na ten Fundusz (Dz. U. poz. 1939), które utraciło moc z dniem 10 marca 2023 r. na podstawie
+art. 6 ustawy z dnia 24 lutego 2022 r. o zmianie ustawy o podatku dochodowym od osób fizycznych, ustawy o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych oraz ustawy o podatku od wydobycia niektórych kopalin (Dz. U.
+poz. 558).
+
+Dziennik Ustaw
+
+Poz. 995
+Załączniki do rozporządzenia Ministra Rodziny i Polityki
+Społecznej z dnia 10 maja 2023 r. (Dz. U. poz. 995)
+
+Załączniki do rozporządzenia Ministra Rodziny i Polityki Społecznej z dnia 10 majaZałącznik
+2023 r. (poz. nr
+) 1
+Załącznik nr 1
+
+WZÓR
+WZÓR
+WZÓR
+
+Deklaracja miesięcznych wpłat
+na Państwowy Fundusz Rehabilitacji Osób Niepełnosprawnych
+Tę deklarację wypełnia pracodawca, o którym mowa w art. 21 ust. 1 ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej
+oraz zatrudnianiu osób niepełnosprawnych (Dz. U. z 2023 r. poz. 100, z późn. zm.), zwanej dalej „ustawą”, zobowiązany do wpłaty na Państwowy Fundusz
+Rehabilitacji Osób Niepełnosprawnych (PFRON) za miesiąc z poz. 2, w którym zaistniały okoliczności powodujące powstanie obowiązku wpłaty. Składa
+się ją1 do PFRON2 nie później niż 20. dnia miesiąca następującego po miesiącu z poz. 2. Obowiązek ten wynika z art. 49 ust. 2 ustawy.
+W przypadku zmian danych ewidencyjnych lub składania deklaracji DEK-1-0 po raz pierwszy, proszę dołączyć do niej deklarację DEK-Z.
+
+DEK-1-0
+
+To jest deklaracja3 (1) ❑ zwykła / ❑ korygująca za okres4 (2)└──┴──┴──┴──┘–└──┴──┘ wypełniona w dniu5 (3)└──┴──┴──┴──┘-└──┴──┘-└──┴──┘.
+
+Dane pracodawcy
+Numer w rejestrze PFRON:6 (4)└──┴──┴──┴──┴──┴──┴──┴──┴──┘ NIP:7 (5)└──┴──┴──┴──┴──┴──┴──┴──┴──┴──┘ REGON:8 (6)└──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┘
+Pracodawca:9 (7) _______________________________________________________________________ Ulica: (8) ______________________________
+Nr domu: (9) ______ Nr lokalu: (10) ______ Miejscowość: (11) ____________________________________________ Kod pocztowy: (12)└──┴──┘–└──┴──┴──┘
+
+Poczta: (13) ____________________________________________ Telefon:10 (14) _____________ E-mail:11 (15) ___________________________________
+
+Dane o zatrudnieniu i przeciętnym wynagrodzeniu12
+Proszę podać stany zatrudnienia pracowników w etatach (E) i osobach (O)13.
+Stan E ogółem to: (E0)└──┴──┴──┴──┴──┘,└──┴──┘ Stan O ogółem to: (O0)└──┴──┴──┴──┴──┘,└──┴──┘.
+Ogółem
+
+Osoby niepełnosprawne
+
+Osoby niepełnosprawne
+
+o znacznym stopniu niepełnosprawności
+
+o umiarkowanym stopniu niepełnosprawności
+
+osoby
+niepełnosprawne14
+
+ze szczególnymi
+schorzeniami15
+
+pozostałe
+
+ze szczególnymi
+schorzeniami15
+
+Osoby
+niepełnosprawne
+
+Osoby
+niepełnosprawne
+bez ustalonego
+
+o lekkim stopniu
+pozostałe
+
+niepełnosprawności
+
+stopnia
+niepełnosprawności16
+
+Wskaźnik zatrudnienia osób pozbawionych wolności:17 (16)└──┘,└──┴──┴──┴──┘.
+
+Obliczona na podstawie tych danych liczba pracowników odpowiadająca różnicy między zatrudnieniem zapewniającym osiągnięcie wymaganego
+
+wskaźnika zatrudnienia osób niepełnosprawnych a rzeczywistym zatrudnieniem osób niepełnosprawnych wyniosła: 18 (17) └──┴──┴──┴──┘,└──┴──┴──┴──┘.
+
+Przeciętne wynagrodzenie ustalone dla okresu z poz. 2 było równe:19 (18) ________________________ zł.
+
+Rozliczenie wpłaty20
+Wpłata należna to:21 (19) ________________________ zł.
+(20)
+(21)
+
+❑ Korzystam z ulg za dostępność lub za zakupy do obniżenia tej wpłaty / ❑ Nie korzystam z żadnych ulg do obniżenia tej wpłaty22.
+
+❑ Nie mam certyfikatu dostępności / ❑ Mam certyfikat dostępności23, a obniżenie wpłaty („ulga za dostępność”, D0) to:24 (22) _________________ zł.
+
+Z przysługującego obniżenia („stara ulga za zakupy”, U0)25 (23) ________________________ zł wykorzystuję26 (24) ________________________ zł.
+
+Z przysługującego obniżenia („nowa ulga za zakupy”, U1–U3)27 (25) ________________________ zł wykorzystuję28 (26) ________________________ zł.
+Liczba dokumentów (informacji o kwocie obniżenia i certyfikatów dostępności) wykorzystanych do obniżenia wpłaty29 (27) _____________________.
+Wpłata po obniżeniu to:30 (28) ________________________ zł.
+
+Podstawa prawna złagodzenia obowiązku wpłaty:31 (29) ___________/_____–_____. Kwota złagodzenia wpłaty to:32 (30) ______________________ zł.
+Kwota do zapłaty (po obniżeniu i złagodzeniu obowiązku wpłaty) to:33 (31) ________________________ zł.
+Uwaga! W przypadku niewpłacenia w obowiązującym terminie kwoty z poz. 31 lub wpłacenia jej w niepełnej wysokości deklaracja stanowi podstawę do wystawienia
+tytułu wykonawczego zgodnie z przepisami ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2022 r. poz. 479, z późn. zm.).
+
+Uwagi
+
+Oświadczenia końcowe
+Oświadczam, że znam przepisy dotyczące wpłat na PFRON oraz ich obniżania. Dane zawarte w deklaracji są zgodne ze stanem prawnym i faktycznym.
+Imię i nazwisko osoby upoważnionej:34 (32) ______________________________________________ Podpis:35 (33) ______________________________
+Deklaracja miesięcznych wpłat na Państwowy Fundusz Rehabilitacji Osób Niepełnosprawnych
+
+DEK-1-0 str. 1/1
+
+Dziennik Ustaw
+
+Poz. 995
+
+Objaśnienia do formularza DEK-1-0
+
+Deklarację DEK-1-0 składa się w formie dokumentu elektronicznego.
+
+Zarząd PFRON mieści się pod adresem: al. Jana Pawła II 13, 00-828 Warszawa.
+
+Proszę w odpowiednim polu wstawić znak „X”.
+
+Proszę wpisać rok i miesiąc zaistnienia zdarzenia skutkującego powstaniem zobowiązania z tytułu wpłat, wskazanego w bloku Rozliczenie wpłaty.
+
+Proszę wpisać datę w formacie: rok-miesiąc-dzień.
+
+Proszę wpisać numer, jeżeli został nadany pracodawcy przed dniem złożenia deklaracji.
+
+Proszę wpisać numer identyfikacji podatkowej, o ile jego nadanie wynika z przepisów prawa.
+
+Proszę wpisać numer REGON, o ile jego nadanie wynika z przepisów prawa. W przypadku posiadania 9-cyfrowego numeru REGON w poz. 6 proszę
+po dziewiątej cyfrze wpisać pięć zer.
+
+Proszę wpisać pełną nazwę albo imię i nazwisko pracodawcy. Poz. 7 proszę wypełniać jednolicie w składanych informacjach, o których mowa w art. 21
+ust. 2f ustawy, i deklaracjach, o których mowa w art. 49 ust. 2 ustawy.
+
+W przypadku korzystania z telefonu proszę wpisać dziewięciocyfrowy numer telefonu w poz. 14.
+
+Proszę wypełnić w przypadku korzystania z poczty elektronicznej.
+
+W poz. 16 i 17 wpisuje się dane z dokładnością do czterech miejsc po przecinku. Jeżeli piąta cyfra po przecinku należy do przedziału od 5 do 9,
+to stosuje się zaokrąglenie w górę, a gdy jest mniejsza niż 5, to pierwszą, drugą, trzecią i czwartą cyfrę po przecinku pozostawia się bez zmian.
+
+W poz. E0 i O0 oraz w wierszach oznaczonych symbolami E i O proszę wpisać przeciętne miesięczne stany zatrudnienia pracowników: w etatach
+(w poz. E0 i komórkach E1–E7) oraz w osobach (w poz. O0 i komórkach O1–O7). W poz. E0 i O0 oraz w komórkach E1–O7 proszę wykazać rzeczywiste
+zatrudnienie pracowników w rozumieniu art. 2 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2022 r. poz. 1510, z późn. zm.) w okresie
+sprawozdawczym z poz. 2. Dane do wpisania w poz. E0 i O0 ustala się na podstawie art. 21 ust. 1 i 5 ustawy, a dane do wpisania w komórkach E1–E7
+i O1–O7 – na podstawie art. 2a oraz art. 21 ust. 1 i 5 ustawy. W poz. E0 i O0 oraz w komórkach E1–O7 wpisuje się dane z dokładnością do dwóch miejsc
+po przecinku. Jeżeli trzecia cyfra po przecinku należy do przedziału od 5 do 9, to stosuje się zaokrąglenie w górę, a gdy jest mniejsza niż 5, to pierwszą
+i drugą cyfrę po przecinku pozostawia się bez zmian.
+
+E1 to suma z komórek E2–E7, a O1 to suma z komórek O2–O7.
+
+W komórkach E2, E4, O2 i O4 proszę wpisać stany dotyczące osób, u których stwierdzono którekolwiek ze szczególnych schorzeń wymienionych w § 1
+rozporządzenia Ministra Pracy i Polityki Socjalnej z dnia 18 września 1998 r. w sprawie rodzajów schorzeń uzasadniających obniżenie wskaźnika
+zatrudnienia osób niepełnosprawnych oraz sposobu jego obniżania (Dz. U. poz. 820, z późn. zm.).
+
+W komórkach E7 i O7 wpisuje się stany dotyczące osób z orzeczeniem o niepełnosprawności (tj. osób, które nie ukończyły 16. roku życia) lub osób,
+których niepełnosprawność została potwierdzona orzeczeniem, o którym mowa w art. 3, art. 5, art. 5a lub art. 62 ustawy, lecz w odniesieniu do całości
+lub części okresu sprawozdawczego w orzeczeniu tym nie ustalono stopnia niepełnosprawności tej osoby.
+Wypełnia pracodawca prowadzący przywięzienny zakład pracy. Proszę wpisać średnioroczny wskaźnik zatrudnienia osób pozbawionych wolności
+w przeliczeniu na pełny wymiar czasu pracy w roku podatkowym poprzedzającym rok, na który przypada okres sprawozdawczy z poz. 2. Średnioroczny
+wskaźnik zatrudnienia osób pozbawionych wolności jest równy 1/12 sumy przeciętnych miesięcznych wskaźników zatrudnienia osób pozbawionych
+wolności. Wskaźniki te ustala się, dzieląc stan zatrudnienia osób pozbawionych wolności, uwzględniający osoby zatrudnione na podstawie skierowania
+do pracy, przez stan zatrudnienia ogółem, uwzględniający pracowników oraz osoby pozbawione wolności zatrudnione na podstawie skierowania do pracy.
+Przy ustalaniu tych wskaźników proszę również uwzględniać osoby zatrudnione na podstawie innych tytułów wymienionych w art. 121 § 2 ustawy z dnia
+6 czerwca 1997 r. – Kodeks karny wykonawczy (Dz. U. z 2023 r. poz. 127, z późn. zm.).
+
+Poz. 17 = E0 × 0,06 – (3 × E2 + 2 × E4) – E1.
+
+Przeciętne miesięczne wynagrodzenie w gospodarce narodowej w poprzednim kwartale od pierwszego dnia następnego miesiąca po ogłoszeniu przez
+Prezesa Głównego Urzędu Statystycznego w formie komunikatu w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”, na podstawie art. 20
+pkt 2 ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych (Dz. U. z 2022 r. poz. 504, z późn. zm.).
+
+Kwoty z poz. 19, 28, 30 i 31 zaokrągla się do pełnych złotych w ten sposób, że końcówki kwot wynoszące mniej niż 50 groszy pomija się, a końcówki
+kwot wynoszące 50 i więcej groszy podwyższa się do pełnych złotych. W poz. 22–26 wpisuje się dane z dokładnością do dwóch miejsc po przecinku. Jeżeli
+trzecia cyfra po przecinku należy do przedziału od 5 do 9, to stosuje się zaokrąglenie w górę, a gdy jest mniejsza niż 5, to pierwszą i drugą cyfrę po przecinku
+pozostawia się bez zmian.
+Poz. 19 = 0,4065 × poz. 17 × poz. 18. Poz. 19 = 0 dla przywięziennych zakładów pracy, w których w poprzednim roku wskaźnik osób pozbawionych
+wolności wynosił co najmniej 0,5. Jeżeli wskaźnik ten wynosił co najmniej 0,2 (lecz nie osiągnął 0,3), to poz. 19 = 0,75 × 0,4065 × poz. 17 × poz. 18, jeżeli
+wynosił co najmniej 0,3 (lecz nie osiągnął 0,4), to poz. 19 = 0,5 × 0,4065 × poz. 17 × poz. 18, a jeżeli wynosił co najmniej 0,4 (lecz nie osiągnął 0,5),
+to poz. 19 = 0,25 × 0,4065 × poz. 17 × poz. 18.
+Proszę w odpowiednim polu wstawić znak „X”. Jeżeli korzystają Państwo z obniżenia wpłaty z poz. 19 na podstawie art. 21 ust. 8 lub art. 22 ustawy
+lub na zasadach określonych w rozporządzeniu Ministra Finansów z dnia 30 września 1991 r. w sprawie szczegółowych zasad obniżania wpłat zakładów
+pracy na Państwowy Fundusz Rehabilitacji Osób Niepełnosprawnych (Dz. U. poz. 401), które utraciło moc obowiązującą z dniem 2 stycznia 1999 r.,
+to w poz. 20 proszę zaznaczyć „Korzystam z ulg za dostępność lub za zakupy do obniżenia tej wpłaty”.
+Proszę w odpowiednim polu wstawić znak „X”. Proszę zaznaczyć „Mam certyfikat dostępności”, jeżeli przez co najmniej jeden dzień okresu z poz. 2
+pracodawca był podmiotem innym niż podmiot publiczny, o którym mowa w art. 3 ustawy z dnia 19 lipca 2019 r. o zapewnianiu dostępności osobom
+ze szczególnymi potrzebami (Dz. U. z 2022 r. poz. 2240), oraz uzyskał certyfikat, o którym mowa w art. 19 tej ustawy, a rodzaj obniżenia D0 został wpisany
+w poz. 18, 30, 42, 54 lub 66 DEK-1-u za okres z poz. 2, który nie jest ani wcześniejszy od okresu początkowego (odpowiednio z: poz. 25, 37, 49, 61 i 73
+DEK-1-u), ani późniejszy od okresu końcowego (odpowiednio z: poz. 26, 38, 50, 62 i 74 DEK-1-u) dla tego obniżenia. W pozostałych przypadkach proszę
+zaznaczyć „Nie mam certyfikatu dostępności”.
+Kwota obniżenia, o którym mowa w art. 21 ust. 8 ustawy, wykorzystana do obniżenia wpłaty z poz. 19. Jeżeli w poz. 21 zaznaczyli Państwo
+„Mam certyfikat dostępności”, to poz. 22 = 0,05 × poz. 19. W pozostałych przypadkach poz. 22 = 0.
+Łączna kwota obniżenia wpłat nabytego na zasadach określonych w rozporządzeniu Ministra Finansów z dnia 30 września 1991 r. w sprawie
+szczegółowych zasad obniżania wpłat zakładów pracy na Państwowy Fundusz Rehabilitacji Osób Niepełnosprawnych (Dz. U. poz. 401), które utraciło moc
+obowiązującą z dniem 2 stycznia 1999 r. Proszę nie uwzględniać kwot obniżenia w części wykorzystanej, a w przypadku wpłat należnych za okresy
+począwszy od lipca 2016 r. – także w zakresie, w którym uprawnienie do obniżenia wpłat uległo przedawnieniu i nie mogłoby zostać wykazane w poz. 28,
+40, 52, 64 ani 76 DEK-1-u za okres z poz. 2.
+
+Dziennik Ustaw
+
+Poz. 995
+
+Kwota z poz. 23 wykorzystana do obniżenia wpłaty z poz. 19 (suma z poz. 29, 41, 53, 65 i 77 DEK-1-u przy odpowiednio poz. 18, 30, 42, 54 lub 66
+DEK-1-u równym U0). Poz. 24 ≤ poz. 23. Poz. 24 + poz. 26 ≤ poz. 19. Począwszy od wpłaty za styczeń 2004 r., poz. 24 + poz. 26 ≤ 0,8 × poz. 19. Począwszy
+od wpłaty za lipiec 2016 r., poz. 24 + poz. 26 ≤ 0,5 × poz. 19.
+Łączna kwota obniżenia wpłat, o którym mowa w art. 22 ustawy, nabytego na zasadach obowiązujących od dnia 1 stycznia 1999 r. Proszę
+nie uwzględniać kwot obniżenia w części wykorzystanej ani w zakresie, w którym uprawnienie do obniżenia wpłat uległo przedawnieniu i nie mogłoby zostać
+wykazane w poz. 28, 40, 52, 64 ani 76 DEK-1-u za okres z poz. 2.
+Kwota z poz. 25 wykorzystana do obniżenia wpłaty z poz. 19 (suma z poz. 29, 41, 53, 65 i 77 DEK-1-u przy odpowiednio poz. 18, 30, 42, 54 lub 66
+DEK-1-u równym U1, U2 lub U3). Poz. 26 ≤ poz. 25. Poz. 24 + poz. 26 ≤ poz. 19. Począwszy od wpłaty za styczeń 2004 r., poz. 24 + poz. 26 ≤ 0,8 × poz. 19.
+Począwszy od wpłaty za lipiec 2016 r., poz. 24 + poz. 26 ≤ 0,5 × poz. 19.
+Proszę wpisać łączną liczbę informacji o obniżeniu wpłat na PFRON oraz certyfikatów dostępności uzyskanych do dnia złożenia deklaracji DEK-1-0
+i wykorzystanych do obniżenia wpłaty z poz. 19. Dane o tych informacjach i certyfikatach proszę wykazać w deklaracji DEK-1-u. Jeżeli poz. 22 + poz. 24 +
+poz. 26 = 0, to poz. 27 = 0.
+
+Poz. 28 = poz. 19 – poz. 22 – poz. 24 – poz. 26. Poz. 28 ≥ 0.
+
+Proszę wskazać podstawę prawną zaniechania poboru, umorzenia, rozłożenia na raty lub odroczenia terminu płatności wpłat (z mocy prawa
+lub w drodze ostatecznej decyzji). Proszę wpisać dane w formacie: przepis (odpowiednio artykuł, paragraf, ustęp, punkt i litera) / rok – pozycja Dziennika
+Ustaw, w którym został opublikowany akt prawny zawierający przepis, na podstawie którego wpłata za miesiąc z poz. 2 została objęta zaniechaniem poboru,
+umorzeniem, rozłożeniem na raty lub odroczeniem terminu płatności wpłat.
+
+Proszę wpisać wyłącznie kwotę wpłaty objętą zaniechaniem poboru lub umorzeniem przed dniem złożenia deklaracji. Poz. 30 ≤ poz. 28. Jeżeli
+pracodawca nie skorzystał z zaniechania poboru lub umorzenia wpłaty z poz. 28 przed dniem złożenia deklaracji, to poz. 30 = 0.
+
+Poz. 31 = poz. 28 – poz. 30.
+
+Proszę wpisać dane osoby uprawnionej lub upoważnionej do reprezentowania pracodawcy w przypadku wypełniania deklaracji przez tę osobę,
+a nie osobiście przez pracodawcę.
+
+Podpis osoby z poz. 32, a w przypadku niewypełnienia poz. 32 – podpis pracodawcy. Po podpisaniu deklaracji podpisem elektronicznym poz. 33
+jest wypełniana automatycznie imieniem i nazwiskiem osoby, która użyła tego podpisu.
+
+Dziennik Ustaw
+
+Poz. 995
+Załącznik nr 2
+
+WZÓR
+
+Załącznik nr 2
+Załącznik
+
+WZÓR
+
+Deklaracja miesięcznych wpłat
+na Państwowy Fundusz Rehabilitacji Osób Niepełnosprawnych
+Tę deklarację wypełnia pracodawca, o którym mowa w art. 21 ust. 2a i 2g ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej
+oraz zatrudnianiu osób niepełnosprawnych (Dz. U. z 2023 r. poz. 100, z późn. zm.), zwanej dalej „ustawą”, zobowiązany do wpłaty na Państwowy Fundusz
+Rehabilitacji Osób Niepełnosprawnych (PFRON) za miesiąc z poz. 2, w którym zaistniały okoliczności powodujące powstanie obowiązku wpłaty. Składa
+się ją1 do PFRON2 nie później niż 20. dnia miesiąca następującego po miesiącu z poz. 2. Obowiązek ten wynika z art. 49 ust. 2 ustawy.
+W przypadku zmian danych ewidencyjnych lub składania deklaracji DEK-1-a po raz pierwszy, proszę dołączyć do niej deklarację DEK-Z.
+
+DEK-1-a
+
+To jest deklaracja3 (1) ❑ zwykła / ❑ korygująca za okres4 (2)└──┴──┴──┴──┘–└──┴──┘ wypełniona w dniu5 (3)└──┴──┴──┴──┘-└──┴──┘-└──┴──┘.
+
+Dane pracodawcy
+Numer w rejestrze PFRON:6 (4)└──┴──┴──┴──┴──┴──┴──┴──┴──┘ NIP:7 (5)└──┴──┴──┴──┴──┴──┴──┴──┴──┴──┘ REGON:8 (6)└──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┘
+Pracodawca:9 (7) _______________________________________________________________________ Ulica: (8) ______________________________
+Nr domu: (9) ______ Nr lokalu: (10) ______ Miejscowość: (11) ____________________________________________ Kod pocztowy: (12)└──┴──┘–└──┴──┴──┘
+
+Poczta: (13) ____________________________________________ Telefon:10 (14) _____________ E-mail:11 (15) ___________________________________
+
+Dane o zatrudnieniu i przeciętnym wynagrodzeniu12
+Proszę podać stany zatrudnienia pracowników w etatach (E) i osobach (O)13.
+Stan E ogółem to: (E0)└──┴──┴──┴──┴──┘,└──┴──┘ Stan O ogółem to: (O0)└──┴──┴──┴──┴──┘,└──┴──┘.
+Ogółem
+osoby
+niepełnosprawne
+
+Osoby niepełnosprawne
+
+Osoby niepełnosprawne
+
+o znacznym
+
+o umiarkowanym
+
+stopniu niepełnosprawności
+
+stopniu niepełnosprawności
+
+ze szczególnymi
+schorzeniami
+
+pozostałe
+
+ze szczególnymi
+schorzeniami
+
+Osoby
+niepełnosprawne
+
+Osoby
+niepełnosprawne
+bez ustalonego
+
+o lekkim stopniu
+pozostałe
+
+niepełnosprawności
+
+stopnia
+niepełnosprawności16
+
+Wskaźnik zatrudnienia osób pozbawionych wolności:17 (16)└──┘,└──┴──┴──┴──┘.
+
+Obliczona na podstawie tych danych liczba pracowników odpowiadająca różnicy między zatrudnieniem zapewniającym osiągnięcie wymaganego
+
+wskaźnika zatrudnienia osób niepełnosprawnych a rzeczywistym zatrudnieniem osób niepełnosprawnych wyniosła: 18 (17) └──┴──┴──┴──┘,└──┴──┴──┴──┘.
+
+Przeciętne wynagrodzenie ustalone dla okresu z poz. 2 było równe:19 (18) ________________________ zł.
+
+Rozliczenie wpłaty20
+Wpłata należna to:21 (19) ________________________ zł.
+(20)
+(21)
+
+❑ Korzystam z ulg za dostępność lub za zakupy do obniżenia tej wpłaty / ❑ Nie korzystam z żadnych ulg do obniżenia tej wpłaty22.
+
+❑ Nie mam certyfikatu dostępności / ❑ Mam certyfikat dostępności23, a obniżenie wpłaty („ulga za dostępność”, D0) to:24 (22) _________________ zł.
+
+Z przysługującego obniżenia („stara ulga za zakupy”, U0)25 (23) ________________________ zł wykorzystuję26 (24) ________________________ zł.
+
+Z przysługującego obniżenia („nowa ulga za zakupy”, U1–U3)27 (25) ________________________ zł wykorzystuję28 (26) ________________________ zł.
+Liczba dokumentów (informacji o kwocie obniżenia i certyfikatów dostępności) wykorzystanych do obniżenia wpłaty29 (27) _____________________.
+Wpłata po obniżeniu to:30 (28) ________________________ zł.
+
+Podstawa prawna złagodzenia obowiązku wpłaty:31 (29) ___________/_____–_____. Kwota złagodzenia wpłaty to:32 (30) ______________________ zł.
+Kwota do zapłaty (po obniżeniu i złagodzeniu obowiązku wpłaty) to:33 (31) ________________________ zł.
+Uwaga! W przypadku niewpłacenia w obowiązującym terminie kwoty z poz. 31 lub wpłacenia jej w niepełnej wysokości deklaracja stanowi podstawę do wystawienia tytułu
+wykonawczego zgodnie z przepisami ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2022 r. poz. 479, z późn. zm.).
+
+Uwagi
+
+Oświadczenia końcowe
+Oświadczam, że znam przepisy dotyczące wpłat na PFRON oraz ich obniżania. Dane zawarte w deklaracji są zgodne ze stanem prawnym i faktycznym.
+Imię i nazwisko osoby upoważnionej:34 (32) ______________________________________________ Podpis:35 (33) ______________________________
+Deklaracja miesięcznych wpłat na Państwowy Fundusz Rehabilitacji Osób Niepełnosprawnych
+
+DEK-1-a str. 1/1
+
+Dziennik Ustaw
+
+Poz. 995
+
+Objaśnienia do formularza DEK-1-a
+
+Deklarację DEK-1-a składa się w formie dokumentu elektronicznego.
+
+Zarząd PFRON mieści się pod adresem: al. Jana Pawła II 13, 00-828 Warszawa.
+
+Proszę w odpowiednim polu wstawić znak „X”.
+
+Proszę wpisać rok i miesiąc zaistnienia zdarzenia skutkującego powstaniem zobowiązania z tytułu wpłat, wskazanego w bloku Rozliczenie wpłaty.
+
+Proszę wpisać datę w formacie: rok-miesiąc-dzień.
+
+Proszę wpisać numer, jeżeli został nadany pracodawcy przed dniem złożenia deklaracji.
+
+Proszę wpisać numer identyfikacji podatkowej, o ile jego nadanie wynika z przepisów prawa.
+
+Proszę wpisać numer REGON, o ile jego nadanie wynika z przepisów prawa. W przypadku posiadania 9-cyfrowego numeru REGON w poz. 6 proszę
+po dziewiątej cyfrze wpisać pięć zer.
+
+Proszę wpisać pełną nazwę albo imię i nazwisko pracodawcy. Poz. 7 proszę wypełniać jednolicie w składanych informacjach, o których mowa w art. 21
+ust. 2f ustawy, i deklaracjach, o których mowa w art. 49 ust. 2 ustawy.
+
+W przypadku korzystania z telefonu proszę wpisać dziewięciocyfrowy numer telefonu w poz. 14.
+
+Proszę wypełnić w przypadku korzystania z poczty elektronicznej.
+
+W poz. 16 i 17 wpisuje się dane z dokładnością do czterech miejsc po przecinku. Jeżeli piąta cyfra po przecinku należy do przedziału od 5 do 9,
+to stosuje się zaokrąglenie w górę, a gdy jest mniejsza niż 5, to pierwszą, drugą, trzecią i czwartą cyfrę po przecinku pozostawia się bez zmian.
+
+W poz. E0 i O0 oraz w wierszach oznaczonych symbolami E i O proszę wpisać przeciętne miesięczne stany zatrudnienia pracowników: w etatach
+(w poz. E0 i komórkach E1–E7) oraz w osobach (w poz. O0 i komórkach O1–O7). W poz. E0 i O0 oraz w komórkach E1–O7 proszę wykazać rzeczywiste
+zatrudnienie pracowników w rozumieniu art. 2 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2022 r. poz. 1510, z późn. zm.) w okresie
+sprawozdawczym z poz. 2. Dane do wpisania w poz. E0 i O0 ustala się na podstawie art. 21 ust. 1 i 5 ustawy, a dane do wpisania w komórkach E1–E7
+i O1–O7 – na podstawie art. 2a oraz art. 21 ust. 1 i 5 ustawy. W poz. E0 i O0 oraz w komórkach E1–O7 wpisuje się dane z dokładnością do dwóch miejsc
+po przecinku. Jeżeli trzecia cyfra po przecinku należy do przedziału od 5 do 9, to stosuje się zaokrąglenie w górę, a gdy jest mniejsza niż 5, to pierwszą
+i drugą cyfrę po przecinku pozostawia się bez zmian.
+
+E1 to suma z komórek E2–E7, a O1 to suma z komórek O2–O7.
+
+W komórkach E2, E4, O2 i O4 proszę wpisać stany dotyczące osób, u których stwierdzono którekolwiek ze szczególnych schorzeń wymienionych w § 1
+rozporządzenia Ministra Pracy i Polityki Socjalnej z dnia 18 września 1998 r. w sprawie rodzajów schorzeń uzasadniających obniżenie wskaźnika
+zatrudnienia osób niepełnosprawnych oraz sposobu jego obniżania (Dz. U. poz. 820, z późn. zm.).
+
+W komórkach E7 i O7 wpisuje się stany dotyczące osób z orzeczeniem o niepełnosprawności (tj. osób, które nie ukończyły 16. roku życia) lub osób,
+których niepełnosprawność została potwierdzona orzeczeniem, o którym mowa w art. 3, art. 5, art. 5a lub art. 62 ustawy, lecz w odniesieniu do całości
+lub części okresu sprawozdawczego w orzeczeniu tym nie ustalono stopnia niepełnosprawności tej osoby.
+Wypełnia pracodawca prowadzący przywięzienny zakład pracy. Proszę wpisać średnioroczny wskaźnik zatrudnienia osób pozbawionych wolności
+w przeliczeniu na pełny wymiar czasu pracy w roku podatkowym poprzedzającym rok, na który przypada okres sprawozdawczy z poz. 2. Średnioroczny
+wskaźnik zatrudnienia osób pozbawionych wolności jest równy 1/12 sumy przeciętnych miesięcznych wskaźników zatrudnienia osób pozbawionych
+wolności. Wskaźniki te ustala się, dzieląc stan zatrudnienia osób pozbawionych wolności, uwzględniający osoby zatrudnione na podstawie skierowania
+do pracy, przez stan zatrudnienia ogółem, uwzględniający pracowników oraz osoby pozbawione wolności zatrudnione na podstawie skierowania do pracy.
+Przy ustalaniu tych wskaźników proszę również uwzględniać osoby zatrudnione na podstawie innych tytułów wymienionych w art. 121 § 2 ustawy z dnia
+6 czerwca 1997 r. – Kodeks karny wykonawczy (Dz. U. z 2023 r. poz. 127, z późn. zm.).
+
+Poz. 17 = E0 × 0,06 – (3 × E2 + 2 × E4) – E1.
+
+Przeciętne miesięczne wynagrodzenie w gospodarce narodowej w poprzednim kwartale od pierwszego dnia następnego miesiąca po ogłoszeniu przez
+Prezesa Głównego Urzędu Statystycznego w formie komunikatu w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”, na podstawie art. 20
+pkt 2 ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych (Dz. U. z 2022 r. poz. 504, z późn. zm.).
+
+Kwoty wpisywane w poz. 19, 28, 30 i 31 zaokrągla się do pełnych złotych w ten sposób, że końcówki kwot wynoszące mniej niż 50 groszy pomija się,
+a końcówki kwot wynoszące 50 i więcej groszy podwyższa się do pełnych złotych. W poz. 22–26 wpisuje się dane z dokładnością do dwóch miejsc
+po przecinku. Jeżeli trzecia cyfra po przecinku należy do przedziału od 5 do 9, to stosuje się zaokrąglenie w górę, a gdy jest mniejsza niż 5, to pierwszą
+i drugą cyfrę po przecinku pozostawia się bez zmian.
+Poz. 19 = 0,4065 × poz. 17 × poz. 18. Poz. 19 = 0 dla przywięziennych zakładów pracy, w których w poprzednim roku wskaźnik osób pozbawionych
+wolności wynosił co najmniej 0,5. Jeżeli wskaźnik ten wynosił co najmniej 0,2 (lecz nie osiągnął 0,3), to poz. 19 = 0,75 × 0,4065 × poz. 17 × poz. 18, jeżeli
+wynosił co najmniej 0,3 (lecz nie osiągnął 0,4), to poz. 19 = 0,5 × 0,4065 × poz. 17 × poz. 18, a jeżeli wynosił co najmniej 0,4 (lecz nie osiągnął 0,5),
+to poz. 19 = 0,25 × 0,4065 x poz. 17 × poz. 18.
+Proszę w odpowiednim polu wstawić znak „X”. Jeżeli korzystają Państwo z obniżenia wpłaty z poz. 19 na podstawie art. 21 ust. 8 lub art. 22 ustawy
+lub na zasadach określonych w rozporządzeniu Ministra Finansów z dnia 30 września 1991 r. w sprawie szczegółowych zasad obniżania wpłat zakładów
+pracy na Państwowy Fundusz Rehabilitacji Osób Niepełnosprawnych (Dz. U. poz. 401), które utraciło moc obowiązującą z dniem 2 stycznia 1999 r.,
+to w poz. 20 proszę zaznaczyć „Korzystam z ulg za dostępność lub za zakupy do obniżenia tej wpłaty”.
+Proszę w odpowiednim polu wstawić znak „X”. Proszę zaznaczyć „Mam certyfikat dostępności”, jeżeli przez co najmniej jeden dzień okresu z poz. 2
+pracodawca był podmiotem innym niż podmiot publiczny, o którym mowa w art. 3 ustawy z dnia 19 lipca 2019 r. o zapewnianiu dostępności osobom
+ze szczególnymi potrzebami (Dz. U. z 2022 r. poz. 2240), oraz uzyskał certyfikat, o którym mowa w art. 19 tej ustawy, a rodzaj obniżenia D0 został wpisany
+w poz. 18, 30, 42, 54 lub 66 DEK-1-u za okres z poz. 2, który nie jest ani wcześniejszy od okresu początkowego (odpowiednio z: poz. 25, 37, 49, 61 i 73
+DEK-1-u), ani późniejszy od okresu końcowego (odpowiednio z: poz. 26, 38, 50, 62 i 74 DEK-1-u) dla tego obniżenia. W pozostałych przypadkach proszę
+zaznaczyć „Nie mam certyfikatu dostępności”.
+Kwota obniżenia, o którym mowa w art. 21 ust. 8 ustawy, wykorzystana do obniżenia wpłaty z poz. 19. Jeżeli w poz. 21 zaznaczyli Państwo
+„Mam certyfikat dostępności”, to poz. 22 = 0,05 × poz. 19. W pozostałych przypadkach poz. 22 = 0.
+Łączna kwota obniżenia wpłat nabytego na zasadach określonych w rozporządzeniu Ministra Finansów z dnia 30 września 1991 r. w sprawie
+szczegółowych zasad obniżania wpłat zakładów pracy na Państwowy Fundusz Rehabilitacji Osób Niepełnosprawnych (Dz. U. poz. 401), które utraciło moc
+obowiązującą z dniem 2 stycznia 1999 r. Proszę nie uwzględniać kwot obniżenia w części wykorzystanej, a w przypadku wpłat należnych za okresy
+począwszy od lipca 2016 r. – także w zakresie, w którym uprawnienie do obniżenia wpłat uległo przedawnieniu i nie mogłoby zostać wykazane w poz. 28,
+40, 52, 64 ani 76 DEK-1-u za okres z poz. 2.
+
+Dziennik Ustaw
+
+Poz. 995
+
+Kwota z poz. 23 wykorzystana do obniżenia wpłaty z poz. 19 (suma z poz. 29, 41, 53, 65 i 77 DEK-1-u przy odpowiednio poz. 18, 30, 42, 54 lub 66
+DEK-1-u równym U0). Poz. 24 ≤ poz. 23. Poz. 24 + poz. 26 ≤ poz. 19. Począwszy od wpłaty za styczeń 2004 r., poz. 24 + poz. 26 ≤ 0,8 × poz. 19. Począwszy
+od wpłaty za lipiec 2016 r., poz. 24 + poz. 26 ≤ 0,5 × poz. 19.
+Łączna kwota obniżenia wpłat, o którym mowa w art. 22 ustawy, nabytego na zasadach obowiązujących od dnia 1 stycznia 1999 r. Proszę
+nie uwzględniać kwot obniżenia w części wykorzystanej ani w zakresie, w którym uprawnienie do obniżenia wpłat uległo przedawnieniu i nie mogłoby zostać
+wykazane w poz. 28, 40, 52, 64 ani 76 DEK-1-u za okres z poz. 2.
+Kwota z poz. 25 wykorzystana do obniżenia wpłaty z poz. 19 (suma z poz. 29, 41, 53, 65 i 77 DEK-1-u przy odpowiednio poz. 18, 30, 42, 54 lub 66
+DEK-1-u równym U1, U2 lub U3). Poz. 26 ≤ poz. 25. Poz. 24 + poz. 26 ≤ poz. 19. Począwszy od wpłaty za styczeń 2004 r., poz. 24 + poz. 26 ≤ 0,8 × poz. 19.
+Począwszy od wpłaty za lipiec 2016 r., poz. 24 + poz. 26 ≤ 0,5 × poz. 19.
+Proszę wpisać łączną liczbę informacji o obniżeniu wpłat na PFRON oraz certyfikatów dostępności uzyskanych do dnia złożenia deklaracji DEK-1-a
+i wykorzystanych do obniżenia wpłaty z poz. 19. Dane o tych informacjach i certyfikatach proszę wykazać w deklaracji DEK-1-u. Jeżeli poz. 22 + poz. 24 +
+poz. 26 = 0, to poz. 27 = 0.
+
+Poz. 28 = poz. 19 – poz. 22 – poz. 24 – poz. 26. Poz. 28 ≥ 0.
+
+Proszę wskazać podstawę prawną zaniechania poboru, umorzenia, rozłożenia na raty lub odroczenia terminu płatności wpłat (z mocy prawa
+lub w drodze ostatecznej decyzji). Proszę wpisać dane w formacie: przepis (odpowiednio artykuł, paragraf, ustęp, punkt i litera) / rok – pozycja Dziennika
+Ustaw, w którym został opublikowany akt prawny zawierający przepis, na podstawie którego wpłata za miesiąc z poz. 2 została objęta zaniechaniem poboru,
+umorzeniem, rozłożeniem na raty lub odroczeniem terminu płatności wpłat.
+
+Proszę wpisać wyłącznie kwotę wpłaty objętą zaniechaniem poboru lub umorzeniem przed dniem złożenia deklaracji. Poz. 30 ≤ poz. 28. Jeżeli
+pracodawca nie skorzystał z zaniechania poboru lub umorzenia wpłaty z poz. 28 przed dniem złożenia deklaracji, to poz. 30 = 0.
+
+Poz. 31 = poz. 28 – poz. 30.
+
+Proszę wpisać dane osoby uprawnionej lub upoważnionej do reprezentowania pracodawcy w przypadku wypełniania deklaracji przez tę osobę,
+a nie osobiście przez pracodawcę.
+
+Podpis osoby z poz. 32, a w przypadku niewypełnienia poz. 32 – podpis pracodawcy. Po podpisaniu deklaracji podpisem elektronicznym poz. 33
+jest wypełniana automatycznie imieniem i nazwiskiem osoby, która użyła tego podpisu.
+
+Dziennik Ustaw
+
+Poz. 995
+Załącznik nr 3
+
+WZÓR
+
+Załącznik nr 3
+
+WZÓR
+
+Deklaracja miesięcznych wpłat
+na Państwowy Fundusz Rehabilitacji Osób Niepełnosprawnych
+Tę deklarację wypełnia pracodawca, o którym mowa w art. 21 ust. 2b i 2g ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej
+oraz zatrudnianiu osób niepełnosprawnych (Dz. U. z 2023 r. poz. 100, z późn. zm.), zwanej dalej „ustawą”, zobowiązany do wpłaty na Państwowy Fundusz
+Rehabilitacji Osób Niepełnosprawnych (PFRON) za miesiąc z poz. 2, w którym zaistniały okoliczności powodujące powstanie obowiązku wpłaty.1 Składa
+się ją2 do PFRON3 nie później niż 20. dnia miesiąca następującego po miesiącu z poz. 2. Obowiązek ten wynika z art. 49 ust. 2 ustawy.
+W przypadku zmian danych ewidencyjnych lub składania deklaracji DEK-1-b po raz pierwszy, proszę dołączyć do niej deklarację DEK-Z.
+
+DEK-1-b
+
+To jest deklaracja4 (1) ❑ zwykła / ❑ korygująca za okres5 (2)└──┴──┴──┴──┘–└──┴──┘ wypełniona w dniu6 (3)└──┴──┴──┴──┘-└──┴──┘-└──┴──┘.
+
+Dane pracodawcy
+Numer w rejestrze PFRON:7 (4)└──┴──┴──┴──┴──┴──┴──┴──┴──┘ NIP:8 (5)└──┴──┴──┴──┴──┴──┴──┴──┴──┴──┘ REGON:9 (6)└──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┘
+Pracodawca:10 (7) ______________________________________________________________________ Ulica: (8) ______________________________
+Nr domu: (9) ______ Nr lokalu: (10) ______ Miejscowość: (11) ____________________________________________ Kod pocztowy: (12)└──┴──┘–└──┴──┴──┘
+
+Poczta: (13) ____________________________________________ Telefon:11 (14) _____________ E-mail:12 (15) __________________________________
+
+Dane o zatrudnieniu, kształceniu i przeciętnym wynagrodzeniu13
+Proszę podać stany zatrudnienia pracowników w etatach (E) i osobach (O)14 oraz liczbę dzieci, wychowanków, uczniów, studentów i słuchaczy (K).15
+
+Stan E ogółem to: (E0)└──┴──┴──┴──┴──┘,└──┴──┘ Stan O ogółem to: (O0)└──┴──┴──┴──┴──┘,└──┴──┘ Stan K ogółem to: (K0)└──┴──┴──┴──┴──┘,└──┴──┘.
+Ogółem
+osoby
+niepełnosprawne16
+
+Osoby niepełnosprawne
+
+Osoby niepełnosprawne
+
+o znacznym
+
+o umiarkowanym
+
+stopniu niepełnosprawności
+
+stopniu niepełnosprawności
+
+ze szczególnymi
+schorzeniami
+
+pozostałe
+
+ze szczególnymi
+schorzeniami
+
+Osoby
+niepełnosprawne
+
+Osoby
+niepełnosprawne
+bez ustalonego
+
+o lekkim stopniu
+pozostałe
+
+niepełnosprawności
+
+stopnia
+niepełnosprawności18
+
+Wskaźnik zatrudnienia osób niepełnosprawnych wyniósł:19 (16)└──┘, └──┴──┴──┴──┘, wskaźnik niepełnosprawnych dzieci, wychowanków, uczniów, studentów
+lub słuchaczy to:20 (17)└──┘,└──┴──┴──┴──┘, a wskaźnik zatrudnienia osób pozbawionych wolności to:21 (18)└──┘,└──┴──┴──┴──┘.
+
+Obliczona na podstawie tych danych liczba pracowników odpowiadająca różnicy między zatrudnieniem zapewniającym osiągnięcie wymaganego
+wskaźnika zatrudnienia osób niepełnosprawnych a rzeczywistym zatrudnieniem osób niepełnosprawnych wyniosła:22 (19)└──┴──┴──┴──┘,└──┴──┴──┴──┘.
+Przeciętne wynagrodzenie ustalone dla okresu z poz. 2 było równe:23 (20) ________________________ zł.
+
+Rozliczenie wpłaty24
+Wpłata należna to:25 (21) ________________________ zł.
+(22)
+(23)
+
+❑ Korzystam z ulg za dostępność lub za zakupy do obniżenia tej wpłaty / ❑ Nie korzystam z żadnych ulg do obniżenia tej wpłaty26.
+
+❑ Nie mam certyfikatu dostępności / ❑ Mam certyfikat dostępności27, a obniżenie wpłaty („ulga za dostępność”, D0) to:28 (24) _______________ zł.
+
+Z przysługującego obniżenia („stara ulga za zakupy”, U0)29 (25) _________________ zł wykorzystuję30 (26) _________________ zł.
+
+Z przysługującego obniżenia („nowa ulga za zakupy”, U1–U3)31 (27) _________________ zł wykorzystuję32 (28) _________________ zł.
+
+Liczba dokumentów (informacji o kwocie obniżenia i certyfikatów dostępności) wykorzystanych do obniżenia wpłaty 33 (29) _________________
+
+Wpłata po obniżeniu to:34 (30) _________________ zł.
+
+Podstawa prawna złagodzenia obowiązku wpłaty:35 (31) ___________/_____–_____. Kwota złagodzenia wpłaty to:36 (32) _________________ zł.
+Kwota do zapłaty (po obniżeniu i złagodzeniu obowiązku wpłaty) to:37 (33) ________________________ zł.
+Uwaga! W przypadku niewpłacenia w obowiązującym terminie kwoty z poz. 33 lub wpłacenia jej w niepełnej wysokości deklaracja stanowi podstawę do wystawienia
+tytułu wykonawczego zgodnie z przepisami ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2022 r. poz. 479, z późn. zm.).
+
+Uwagi
+Oświadczenia końcowe
+Oświadczam, że znam przepisy dotyczące wpłat na PFRON oraz ich obniżania. Dane zawarte w deklaracji są zgodne ze stanem prawnym i faktycznym.
+Imię i nazwisko osoby upoważnionej:38 (34) ______________________________________________ Podpis:39 (35) ______________________________
+Deklaracja miesięcznych wpłat na Państwowy Fundusz Rehabilitacji Osób Niepełnosprawnych
+
+DEK-1-b str. 1/1
+
+Dziennik Ustaw
+
+– 10 –
+
+Poz. 995
+
+Objaśnienia do formularza DEK-1-b
+Deklarację DEK-1-b składają także pracodawcy będący zespołami szkół lub placówek, jeżeli zespoły te składają się wyłącznie z jednostek, o których
+mowa w art. 21 ust. 2b ustawy (jednostki niebędące odrębnymi pracodawcami), a także pracodawcy będący podmiotami prowadzącymi wyłącznie jednostki,
+o których mowa w art. 21 ust. 2b ustawy (jednostki niebędące odrębnymi pracodawcami).
+
+Deklarację DEK-1-b składa się w formie dokumentu elektronicznego.
+
+Zarząd PFRON mieści się pod adresem: al. Jana Pawła II 13, 00-828 Warszawa.
+
+Proszę w odpowiednim polu wstawić znak „X”.
+
+Proszę wpisać rok i miesiąc zaistnienia zdarzenia skutkującego powstaniem zobowiązania z tytułu wpłat, wskazanego w bloku Rozliczenie wpłaty.
+
+Proszę wpisać datę w formacie: rok-miesiąc-dzień.
+
+Proszę wpisać numer, jeżeli został nadany pracodawcy przed dniem złożenia deklaracji.
+
+Proszę wpisać numer identyfikacji podatkowej, o ile jego nadanie wynika z przepisów prawa.
+
+Proszę wpisać numer REGON, o ile jego nadanie wynika z przepisów prawa. W przypadku posiadania 9-cyfrowego numeru REGON w poz. 6 proszę
+po dziewiątej cyfrze wpisać pięć zer.
+
+Proszę wpisać pełną nazwę albo imię i nazwisko pracodawcy. Poz. 7 proszę wypełniać jednolicie w składanych informacjach, o których mowa w art. 21
+ust. 2f ustawy, i deklaracjach, o których mowa w art. 49 ust. 2 ustawy.
+
+W przypadku korzystania z telefonu proszę wpisać dziewięciocyfrowy numer telefonu w poz. 14.
+
+Proszę wypełnić w przypadku korzystania z poczty elektronicznej.
+
+W poz. 16–19 wpisuje się dane z dokładnością do czterech miejsc po przecinku. Jeżeli piąta cyfra po przecinku należy do przedziału od 5 do 9,
+to stosuje się zaokrąglenie w górę, a gdy jest mniejsza niż 5, to pierwszą, drugą, trzecią i czwartą cyfrę po przecinku pozostawia się bez zmian.
+
+W poz. E0 i O0 oraz w wierszach oznaczonych symbolami E i O proszę wpisać przeciętne miesięczne stany zatrudnienia pracowników: w etatach
+(w poz. E0 i komórkach E1 ‒ E7) oraz w osobach (w poz. O0 i komórkach O1–O7). W poz. E0 i O0 oraz w komórkach E1–O7 proszę wykazać rzeczywiste
+zatrudnienie pracowników w rozumieniu art. 2 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2022 r. poz. 1510, z późn. zm.) w okresie
+sprawozdawczym z poz. 2. Dane do wpisania w poz. E0 i O0 ustala się na podstawie art. 21 ust. 1 i 5 ustawy, a dane do wpisania w komórkach E1–E7
+i O1–O7 – na podstawie art. 2a oraz art. 21 ust. 1 i 5 ustawy. W poz. E0 i O0 oraz w komórkach E1–O7 wpisuje się dane z dokładnością do dwóch miejsc
+po przecinku. Jeżeli trzecia cyfra po przecinku należy do przedziału od 5 do 9, to stosuje się zaokrąglenie w górę, a gdy jest mniejsza niż 5, to pierwszą
+i drugą cyfrę po przecinku pozostawia się bez zmian.
+W poz. K0 i w wierszu oznaczonym symbolem K (w komórkach K1–K7) proszę wpisać przeciętne miesięczne stany dzieci, wychowanków, uczniów,
+studentów i słuchaczy – w osobach. W poz. K0 proszę wpisać ostatni stan dzieci, wychowanków, uczniów, studentów i słuchaczy wykazany w roku
+poprzedzającym rok z poz. 2 na podstawie przepisów o systemie informacji oświatowej lub w sprawozdaniu na podstawie przepisów w sprawie określenia
+wzorów formularzy sprawozdawczych, objaśnień co do sposobu ich wypełniania oraz wzorów kwestionariuszy i ankiet statystycznych stosowanych
+w badaniach statystycznych ustalonych w programie badań statystycznych statystyki publicznej. Jeżeli w roku poprzedzającym rok z poz. 2 składający
+nie miał obowiązku wykazywania tego stanu lub stan ten był równy 0, to w komórce K0 proszę wpisać 0,01. W komórkach K1–K7 proszę wpisać rzeczywisty
+stan dzieci, wychowanków, uczniów, studentów i słuchaczy (będących osobami niepełnosprawnymi) w okresie sprawozdawczym z poz. 2. W poz. K0 oraz
+w komórkach K1–K7 wpisuje się dane z dokładnością do dwóch miejsc po przecinku. Jeżeli trzecia cyfra po przecinku należy do przedziału od 5 do 9,
+to stosuje się zaokrąglenie w górę, a gdy jest mniejsza niż 5, to pierwszą i drugą cyfrę po przecinku pozostawia się bez zmian.
+
+E1 to suma z komórek E2–E7, O1 to suma z komórek O2–O7, a K1 to suma z komórek K2–K7.
+
+W komórkach E2, E4, O2, O4, K2 i K4 proszę wpisać stany dotyczące osób, u których stwierdzono którekolwiek ze szczególnych schorzeń
+wymienionych w § 1 rozporządzenia Ministra Pracy i Polityki Socjalnej z dnia 18 września 1998 r. w sprawie rodzajów schorzeń uzasadniających obniżenie
+wskaźnika zatrudnienia osób niepełnosprawnych oraz sposobu jego obniżania (Dz. U. poz. 820, z późn. zm.).
+
+W komórkach E7, O7 i K7 wpisuje się stany dotyczące osób z orzeczeniem o niepełnosprawności (tj. osób, które nie ukończyły 16. roku życia) lub osób,
+których niepełnosprawność została potwierdzona orzeczeniem, o którym mowa w art. 3, art. 5, art. 5a lub art. 62 ustawy, lecz w odniesieniu do całości lub
+części okresu sprawozdawczego w orzeczeniu tym nie ustalono stopnia niepełnosprawności tej osoby.
+Poz. 16 = (3 × E2 + 2 × E4 + E1) / E0. Poz. 16 + 17 ≤ 1. Jeżeli w poz. 1 zaznaczyli Państwo „korygująca” i E0 = 0, to poz. 16 = 0. Proszę nie składać
+deklaracji DEK-1-0, DEK-1-a ani DEK-1-b w pozostałych przypadkach, gdy poz. E0 = 0.
+
+Poz. 17 = (3 × K2 + 2 × K4 + 2 × K1) / K0. Poz. 16 + 17 ≤ 1. Jeżeli K0 = 0, to poz. 17 = 0.
+
+Wypełnia pracodawca prowadzący przywięzienny zakład pracy. Proszę wpisać średnioroczny wskaźnik zatrudnienia osób pozbawionych wolności
+w przeliczeniu na pełny wymiar czasu pracy w roku podatkowym poprzedzającym rok, na który przypada okres sprawozdawczy z poz. 2. Średnioroczny
+wskaźnik zatrudnienia osób pozbawionych wolności jest równy 1/12 sumy przeciętnych miesięcznych wskaźników zatrudnienia osób pozbawionych
+wolności. Wskaźniki te ustala się, dzieląc stan zatrudnienia osób pozbawionych wolności, uwzględniający osoby zatrudnione na podstawie skierowania
+do pracy, przez stan zatrudnienia ogółem, uwzględniający pracowników oraz osoby pozbawione wolności, zatrudnione na podstawie skierowania do pracy.
+Przy ustalaniu tych wskaźników proszę również uwzględniać osoby zatrudnione na podstawie innych tytułów wymienionych w art. 121 § 2 ustawy z dnia
+6 czerwca 1997 r. – Kodeks karny wykonawczy (Dz. U. z 2023 r. poz. 127, z późn. zm.).
+
+Poz. 19 = E0 × (Wu – poz. 16 – poz. 17). Wu = 0,01 w latach 2001–2004, Wu = 0,02 w roku 2005 oraz w latach następnych.
+
+Przeciętne miesięczne wynagrodzenie w gospodarce narodowej w poprzednim kwartale od pierwszego dnia następnego miesiąca po ogłoszeniu przez
+Prezesa Głównego Urzędu Statystycznego w formie komunikatu w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”, na podstawie art. 20
+pkt 2 ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych (Dz. U. z 2022 r. poz. 504, z późn. zm.).
+
+Kwoty z poz. 21, 30, 32 i 33 zaokrągla się do pełnych złotych w ten sposób, że końcówki kwot wynoszące mniej niż 50 groszy pomija się, a końcówki
+kwot wynoszące 50 i więcej groszy podwyższa się do pełnych złotych. W poz. 24–28 wpisuje się dane z dokładnością do dwóch miejsc po przecinku. Jeżeli
+trzecia cyfra po przecinku należy do przedziału od 5 do 9, to stosuje się zaokrąglenie w górę, a gdy jest mniejsza niż 5, to pierwszą i drugą cyfrę po przecinku
+pozostawia się bez zmian.
+Poz. 21 = 0,4065 × poz. 20 × poz. 19. Poz. 21 = 0 dla przywięziennych zakładów pracy, w których w poprzednim roku wskaźnik osób pozbawionych
+wolności wynosił co najmniej 0,5. Jeżeli wskaźnik ten wynosił co najmniej 0,2 (lecz nie osiągnął 0,3), to poz. 21 = 0,75 × 0,4065 × poz. 20 × poz. 19, jeżeli
+wynosił co najmniej 0,3 (lecz nie osiągnął 0,4), to poz. 21 = 0,5 × 0,4065 × poz. 20 × poz. 19, a jeżeli wynosił co najmniej 0,4 (lecz nie osiągnął 0,5),
+to poz. 21 = 0,25 × 0,4065 × poz. 20 × poz. 19.
+Proszę w odpowiednim polu wstawić znak „X”. Jeżeli korzystają Państwo z obniżenia wpłaty z poz. 21 na podstawie art. 21 ust. 8 lub art. 22 ustawy
+lub na zasadach określonych w rozporządzeniu Ministra Finansów z dnia 30 września 1991 r. w sprawie szczegółowych zasad obniżania wpłat zakładów
+pracy na Państwowy Fundusz Rehabilitacji Osób Niepełnosprawnych (Dz. U. poz. 401), które utraciło moc obowiązującą z dniem 2 stycznia 1999 r., to
+w poz. 22 proszę zaznaczyć „Korzystam z ulg za dostępność lub za zakupy do obniżenia tej wpłaty”.
+
+Dziennik Ustaw
+
+– 11 –
+
+Poz. 995
+
+Proszę w odpowiednim polu wstawić znak „X”. Proszę zaznaczyć „Mam certyfikat dostępności”, jeżeli przez co najmniej jeden dzień okresu z poz. 2
+pracodawca był podmiotem innym niż podmiot publiczny, o którym mowa w art. 3 ustawy z dnia 19 lipca 2019 r. o zapewnianiu dostępności osobom
+ze szczególnymi potrzebami (Dz. U. z 2022 r. poz. 2240), oraz uzyskał certyfikat, o którym mowa w art. 19 tej ustawy, a rodzaj obniżenia D0 został wpisany
+w poz. 18, 30, 42, 54 lub 66 Dek-1-u za okres z poz. 2, który nie jest ani wcześniejszy od okresu początkowego (odpowiednio z: poz. 25, 37, 49, 61 i 73
+DEK-1-u), ani późniejszy od okresu końcowego (odpowiednio z: poz. 26, 38, 50, 62 i 74 DEK-1-u) dla tego obniżenia. W pozostałych przypadkach proszę
+zaznaczyć „Nie mam certyfikatu dostępności”.
+Kwota obniżenia, o którym mowa w art. 21 ust. 8 ustawy, wykorzystana do obniżenia wpłaty z poz. 21. Jeżeli w poz. 23 zaznaczyli Państwo
+„Mam certyfikat dostępności”, to poz. 24 = 0,05 × poz. 21. W pozostałych przypadkach poz. 24 = 0.
+Łączna kwota obniżenia wpłat nabytego na zasadach określonych w rozporządzeniu Ministra Finansów z dnia 30 września 1991 r. w sprawie
+szczegółowych zasad obniżania wpłat zakładów pracy na Państwowy Fundusz Rehabilitacji Osób Niepełnosprawnych (Dz. U. poz. 401), które utraciło moc
+obowiązującą z dniem 2 stycznia 1999 r. Proszę nie uwzględniać kwot obniżenia w części wykorzystanej, a w przypadku wpłat należnych za okresy
+począwszy od lipca 2016 r. – także w zakresie, w którym uprawnienie do obniżenia wpłat uległo przedawnieniu i nie mogłoby zostać wykazane w poz. 28,
+40, 52, 64 ani 76 DEK-1-u za okres z poz. 2.
+Kwota z poz. 25 wykorzystana do obniżenia wpłaty z poz. 21 (suma z poz. 29, 41, 53, 65 i 77 DEK-1-u przy odpowiednio poz. 18, 30, 42, 54 lub 66
+DEK-1-u równym U0.). Poz. 26 ≤ poz. 25. Poz. 26 + poz. 28 ≤ poz. 21. Począwszy od wpłaty za styczeń 2004 r., poz. 26 + poz. 28 ≤ 0,8 × poz. 21.
+Począwszy od wpłaty za lipiec 2016 r., poz. 26 + poz. 28 ≤ 0,5 × poz. 21.
+Łączna kwota obniżenia wpłat, o którym mowa w art. 22 ustawy, nabytego na zasadach obowiązujących od dnia 1 stycznia 1999 r.
+Proszę nie uwzględniać kwot obniżenia w części wykorzystanej ani w zakresie, w którym uprawnienie do obniżenia wpłat uległo przedawnieniu i nie mogłoby
+zostać wykazane w poz. 28, 40, 52, 64 ani 76 DEK-1-u za okres z poz. 2.
+Kwota z poz. 27 wykorzystana do obniżenia wpłaty z poz. 21 (suma z poz. 29, 41, 53, 65 i 77 DEK-1-u przy odpowiednio poz. 18, 30, 42, 54 lub 66
+DEK-1-u równym U1, U2 lub U3). Poz. 28 ≤ poz. 27. Poz. 26 + poz. 28 ≤ poz. 21. Począwszy od wpłaty za styczeń 2004 r., poz. 26 + poz. 28 ≤ 0,8 × poz. 21.
+Począwszy od wpłaty za lipiec 2016 r., poz. 26 + poz. 28 ≤ 0,5 × poz. 21.
+Proszę wpisać łączną liczbę informacji o obniżeniu wpłat na PFRON oraz certyfikatów dostępności uzyskanych do dnia złożenia deklaracji DEK-1-b
+i wykorzystanych do obniżenia wpłaty z poz. 21. Dane o tych informacjach i certyfikatach proszę wykazać w deklaracji DEK-1-u. Jeżeli poz. 24 + poz. 26 +
+poz. 28 = 0, to poz. 29 = 0.
+
+Poz. 30 = poz. 21 – poz. 24 – poz. 26 – poz. 28. Poz. 30 ≥ 0.
+
+Proszę wskazać podstawę prawną zaniechania poboru, umorzenia, rozłożenia na raty lub odroczenia terminu płatności wpłat (z mocy prawa
+lub w drodze ostatecznej decyzji). Proszę wpisać dane w formacie: przepis (odpowiednio artykuł, paragraf, ustęp, punkt i litera) / rok – pozycja Dziennika
+Ustaw, w którym został opublikowany akt prawny zawierający przepis, na podstawie którego wpłata za miesiąc z poz. 2 została objęta zaniechaniem poboru,
+umorzeniem, rozłożeniem na raty lub odroczeniem terminu płatności wpłat.
+
+Proszę wpisać wyłącznie kwotę wpłaty objętą zaniechaniem poboru lub umorzeniem przed dniem złożenia deklaracji. Poz. 32 ≤ poz. 30. Jeżeli
+pracodawca nie skorzystał z zaniechania poboru lub umorzenia wpłaty z poz. 30 przed dniem złożenia deklaracji, to poz. 32 = 0.
+
+Poz. 33 = poz. 30 – poz. 32.
+
+Proszę wpisać dane osoby uprawnionej lub upoważnionej do reprezentowania pracodawcy w przypadku wypełniania deklaracji przez tę osobę,
+a nie osobiście przez pracodawcę.
+
+Podpis osoby z poz. 34, a w przypadku niewypełnienia poz. 34 – podpis pracodawcy. Po podpisaniu deklaracji podpisem elektronicznym poz. 35
+jest wypełniana automatycznie imieniem i nazwiskiem osoby, która użyła tego podpisu.
+
+Dziennik Ustaw
+
+– 12 –
+
+Poz. 995
+Załącznik nr 4
+
+WZÓR
+
+Załącznik nr 4
+
+WZÓR
+
+Deklaracja wpłat na Państwowy Fundusz Rehabilitacji Osób Niepełnosprawnych
+— korzystanie z obniżenia wpłat
+Tę deklarację wypełnia pracodawca, o którym mowa w art. 21 ust. 1, 2a, 2b i 2g ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej
+oraz zatrudnianiu osób niepełnosprawnych (Dz. U. z 2023 r. poz. 100, z późn. zm.), zwanej dalej „ustawą”, zobowiązany do wpłaty na Państwowy
+Fundusz Rehabilitacji Osób Niepełnosprawnych (PFRON) za miesiąc z poz. 3, w którym zaistniały okoliczności powodujące powstanie obowiązku wpłaty.
+Składa się ją1 do PFRON2 nie później niż 20. dnia miesiąca następującego po miesiącu z poz. 3. Obowiązek ten wynika z art. 49 ust. 2 ustawy. Deklarację
+DEK-1-u składa się tylko z deklaracją DEK-1-0, DEK-1-a lub DEK-1-b, jeżeli pracodawca korzysta z obniżenia wpłaty za okres z poz. 3.
+
+DEK-1-u
+
+To jest deklaracja3 (1) ❑ zwykła / ❑ korygująca z dnia4 (2)└──┴──┴──┴──┘-└──┴──┘-└──┴──┘ za okres5 (3)└──┴──┴──┴──┘–└──┴──┘
+
+(nr kolejny deklaracji za okres6 (4) └──┴──┘), składana wraz z deklaracją7 (5) ❑ DEK-1-0 / ❑ DEK-1-a / ❑ DEK-1-b.
+
+Dane pracodawcy
+Numer w rejestrze PFRON:8 (6)└──┴──┴──┴──┴──┴──┴──┴──┴──┘ NIP:9 (7)└──┴──┴──┴──┴──┴──┴──┴──┴──┴──┘ REGON:10 (8)└──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┘
+Pracodawca:11 (9) _____________________________________________________________________ Ulica: (10) ______________________________
+Nr domu: (11) ______ Nr lokalu: (12) ______ Miejscowość: (13) ____________________________________________ Kod pocztowy: (14)└──┴──┘–└──┴──┴──┘
+
+Poczta: (15) ____________________________________________ Telefon:12 (16) _____________ E-mail:13 (17) __________________________________
+
+Wykorzystane obniżenie wpłat14
+A. Dane o dokumencie uprawniającym do obniżenia wpłat, jego wystawcy i obniżeniu wpłaty (1)
+Rodzaj obniżenia:15 (18) └──┴──┘ Wystawca:16 (19) ___________________________________________________ NIP:17 (20)└──┴──┴──┴──┴──┴──┴──┴──┴──┴──┘
+
+Dokument z dnia:18 (21)└──┴──┴──┴──┘-└──┴──┘-└──┴──┘ (znak:19 (22) ____________________________) otrzymany w dniu:20 (23)└──┴──┴──┴──┘-└──┴──┘-└──┴──┘
+niezdatny od dnia:21 (24)└──┴──┴──┴──┘-└──┴──┘-└──┴──┘ uprawnia do obniżenia wpłat za okresy od:22 (25)└──┴──┴──┴──┘-└──┴──┘ do:23 (26)└──┴──┴──┴──┘-└──┴──┘
+nabytego w kwocie:24 (27) __________________ zł. Z pozostałego obniżenia:25 (28) __________________ zł wykorzystuję:26 (29) _________________ zł.
+
+B. Dane o dokumencie uprawniającym do obniżenia wpłat, jego wystawcy i obniżeniu wpłaty (2)
+Rodzaj obniżenia:15 (30)└──┴──┘ Wystawca:16 (31) ___________________________________________________ NIP: 17 (32)└──┴──┴──┴──┴──┴──┴──┴──┴──┴──┘
+
+Dokument z dnia:18 (33)└──┴──┴──┴──┘-└──┴──┘-└──┴──┘ (znak:19 (34) ____________________________) otrzymany w dniu:20 (35)└──┴──┴──┴──┘-└──┴──┘-└──┴──┘
+
+niezdatny od dnia:21 (36)└──┴──┴──┴──┘-└──┴──┘-└──┴──┘ uprawnia do obniżenia wpłat za okresy od:22 (37)└──┴──┴──┴──┘-└──┴──┘ do:23 (38)└──┴──┴──┴──┘-└──┴──┘
+nabytego w kwocie:24 (39) __________________ zł. Z pozostałego obniżenia:25 (40) __________________ zł wykorzystuję:26 (41) _________________ zł.
+
+C. Dane o dokumencie uprawniającym do obniżenia wpłat, jego wystawcy i obniżeniu wpłaty (3)
+Rodzaj obniżenia:15 (42)└──┴──┘ Wystawca:16 (43) ___________________________________________________ NIP: 17 (44)└──┴──┴──┴──┴──┴──┴──┴──┴──┴──┘
+
+Dokument z dnia:18 (45)└──┴──┴──┴──┘-└──┴──┘-└──┴──┘ (znak:19 (46) ____________________________) otrzymany w dniu:20 (47)└──┴──┴──┴──┘-└──┴──┘-└──┴──┘
+
+niezdatny od dnia:21 (48)└──┴──┴──┴──┘-└──┴──┘-└──┴──┘ uprawnia do obniżenia wpłat za okresy od:22 (49)└──┴──┴──┴──┘-└──┴──┘ do:23 (50)└──┴──┴──┴──┘-└──┴──┘
+
+nabytego w kwocie:24 (51) __________________ zł. Z pozostałego obniżenia:25 (52) __________________ zł wykorzystuję:26 (53) _________________ zł.
+
+D. Dane o dokumencie uprawniającym do obniżenia wpłat, jego wystawcy i obniżeniu wpłaty (4)
+Rodzaj obniżenia:15 (54)└──┴──┘ Wystawca:16 (55) ___________________________________________________ NIP: 17 (56)└──┴──┴──┴──┴──┴──┴──┴──┴──┴──┘
+
+Dokument z dnia:18 (57)└──┴──┴──┴──┘-└──┴──┘-└──┴──┘ (znak:19 (58) ____________________________) otrzymany w dniu:20 (59)└──┴──┴──┴──┘-└──┴──┘-└──┴──┘
+niezdatny od dnia:21 (60)└──┴──┴──┴──┘-└──┴──┘-└──┴──┘ uprawnia do obniżenia wpłat za okresy od:22 (61)└──┴──┴──┴──┘-└──┴──┘ do:23 (62)└──┴──┴──┴──┘-└──┴──┘
+nabytego w kwocie:24 (63) __________________ zł. Z pozostałego obniżenia:25 (64) __________________ zł wykorzystuję:26 (65) _________________ zł.
+
+E. Dane o dokumencie uprawniającym do obniżenia wpłat, jego wystawcy i obniżeniu wpłaty (5)
+Rodzaj obniżenia:15 (66)└──┴──┘ Wystawca:16 (67) ___________________________________________________ NIP: 17 (68)└──┴──┴──┴──┴──┴──┴──┴──┴──┴──┘
+
+Dokument z dnia:18 (69)└──┴──┴──┴──┘-└──┴──┘-└──┴──┘ (znak:19 (70) ____________________________) otrzymany w dniu:20 (71)└──┴──┴──┴──┘-└──┴──┘-└──┴──┘
+
+niezdatny od dnia:21 (72)└──┴──┴──┴──┘-└──┴──┘-└──┴──┘ uprawnia do obniżenia wpłat za okresy od:22 (73)└──┴──┴──┴──┘-└──┴──┘ do:23 (74)└──┴──┴──┴──┘-└──┴──┘
+
+nabytego w kwocie:24 (75) __________________ zł. Z pozostałego obniżenia:25 (76) __________________ zł wykorzystuję:26 (77) _________________ zł.
+
+Uwagi
+
+Oświadczenia końcowe
+Oświadczam, że znam przepisy dotyczące wpłat na PFRON oraz ich obniżania. Dane zawarte w deklaracji są zgodne ze stanem prawnym i faktycznym.
+Imię i nazwisko osoby upoważnionej:27 (78) ______________________________________________ Podpis:28 (79) ______________________________
+Deklaracja wpłat na Państwowy Fundusz Rehabilitacji Osób Niepełnosprawnych – korzystanie z obniżenia wpłat
+
+DEK-1-u str. 1/1
+
+Dziennik Ustaw
+
+– 13 –
+
+Poz. 995
+
+Objaśnienia do formularza DEK-1-u
+
+Deklarację DEK-1-u składa się w formie dokumentu elektronicznego.
+
+Zarząd PFRON mieści się pod adresem: al. Jana Pawła II 13, 00-828 Warszawa.
+
+Proszę wstawić znak „X” w odpowiednim polu.
+
+Proszę wpisać datę w formacie: rok-miesiąc-dzień.
+
+Proszę wpisać okres sprawozdawczy taki sam, jak w poz. 2 deklaracji DEK-1-0, DEK-1-a lub DEK-1-b, z którą jest składana ta deklaracja DEK-1-u.
+Proszę wpisać datę w formacie: rok-miesiąc.
+
+Jeżeli za okres z poz. 3 korzystają Państwo z obniżenia wpłat wynikającego z co najmniej sześciu dokumentów uprawniających do obniżenia wpłat, to
+proszę za ten sam okres sprawozdawczy złożyć kolejną deklarację DEK-1-u i nadać jej odpowiedni numer porządkowy.
+
+W poz. 5 proszę wybrać rodzaj deklaracji, z którą zostanie złożona deklaracja DEK-1-u, i w odpowiednich polach wstawić znak „X”.
+
+Proszę wpisać numer, jeżeli został nadany pracodawcy przed dniem złożenia deklaracji.
+
+Proszę wpisać numer identyfikacji podatkowej, o ile jego nadanie wynika z przepisów prawa.
+
+Proszę wpisać numer REGON, o ile jego nadanie wynika z przepisów prawa. W przypadku posiadania 9-cyfrowego numeru REGON w poz. 8 proszę
+po dziewiątej cyfrze wpisać pięć zer.
+
+Proszę wpisać pełną nazwę albo imię i nazwisko pracodawcy. Poz. 9 wypełnia się jednolicie w składanych informacjach, o których mowa w art. 21 ust. 2f
+ustawy, i deklaracjach, o których mowa w art. 49 ust. 2 ustawy.
+
+W przypadku korzystania z telefonu proszę wpisać dziewięciocyfrowy numer telefonu w poz. 16.
+
+Proszę wypełnić w przypadku korzystania z poczty elektronicznej.
+
+W bloku Wykorzystane obniżenie wpłat proszę wpisać dane o dokumentach uprawniających do obniżenia wpłat, ich wystawcach i obniżeniu wpłaty.
+Dokumentem uprawniającym do obniżenia wpłat jest:
+
+– informacja dotycząca obniżenia wpłat na PFRON, w tym informacja INF-U wystawiana na podstawie rozporządzenia Ministra Rodziny, Pracy i Polityki
+Społecznej z dnia 27 września 2018 r. w sprawie informacji dotyczących kwot obniżenia wpłat na Państwowy Fundusz Rehabilitacji Osób
+Niepełnosprawnych oraz ewidencji wystawionych informacji o kwocie obniżenia (Dz. U. poz. 1858), zwana dalej: „INF-U”, i informacja INF-U
+wystawiana na podstawie rozporządzenia Ministra Rodziny, Pracy i Polityki Społecznej z dnia 22 czerwca 2016 r. w sprawie informacji dotyczących
+kwot obniżenia wpłat na Państwowy Fundusz Rehabilitacji Osób Niepełnosprawnych oraz ewidencji wystawionych informacji o kwocie obniżenia
+(Dz. U. poz. 928) – zwana dalej „INF-U(2016)”,
+– certyfikat dostępności, o którym mowa w art. 19 ustawy z dnia 19 lipca 2019 r. o zapewnianiu dostępności osobom ze szczególnymi potrzebami
+(Dz. U. z 2022 r. poz. 2240) – zwany dalej: „certyfikatem dostępności”.
+Proszę uwzględnić dane wynikające tylko z tych dokumentów, których zamierzają Państwo użyć do obniżenia wpłaty należnej z poz. 19 DEK-1-0, poz. 19
+DEK-1-a lub poz. 21 DEK-1-b za okres z poz. 3. Pierwsze wykazanie certyfikatu dostępności w deklaracji DEK-1-u jest zawiadomieniem wymaganym
+na podstawie art. 21 ust. 8 ustawy, z tym że data z poz. 2 deklaracji DEK-1-u, którą pracodawca zawiadomił Zarząd PFRON o tym certyfikacie, nie może
+być wcześniejsza od daty jego otrzymania. W przypadku posiadania kilku certyfikatów dostępności umożliwiających zastosowanie obniżenia za dany okres,
+w DEK-1-u za ten okres do obniżenia wpłaty wystarczy wykazanie jednego, wybranego certyfikatu.
+W bloku Wykorzystane obniżenie wpłat (w pozycjach 27, 28, 29, 39, 40, 41, 51, 52, 53, 63, 64, 65, 75, 76 i 77) wpisuje się dane z dokładnością do dwóch
+miejsc po przecinku. Jeżeli trzecia cyfra po przecinku należy do przedziału od 5 do 9, to stosuje się zaokrąglenie w górę, a gdy jest mniejsza niż 5, to
+pierwszą i drugą liczbę po przecinku pozostawia się bez zmian.
+Proszę wpisać: U0 – w przypadku prawa do obniżenia wpłat nabytego na zasadach określonych w rozporządzeniu Ministra Finansów z dnia 30 września
+1991 r. w sprawie szczegółowych zasad obniżania wpłat zakładów pracy na Państwowy Fundusz Rehabilitacji Osób Niepełnosprawnych (Dz. U. poz. 401),
+które utraciło moc z dniem 2 stycznia 1999 r., U1 – w przypadku prawa do obniżenia wpłat, o którym mowa w art. 22 ustawy, nabytego na zasadach
+obowiązujących od dnia 2 stycznia 1999 r. do dnia 30 czerwca 2016 r., U2 – w przypadku prawa do obniżenia wpłat, o którym mowa w art. 22 ustawy,
+nabytego na zasadach obowiązujących od dnia 1 lipca 2016 r. do dnia 30 września 2018 r., U3 – w przypadku prawa do obniżenia wpłat, o którym mowa
+w art. 22 ustawy, nabytego na zasadach obowiązujących od dnia 1 października 2018 r., D0 – w przypadku obniżenia wpłat, o którym mowa w art. 21 ust. 8
+ustawy.
+Proszę wpisać pełną nazwę albo firmę albo imię i nazwisko wystawcy dokumentu, na podstawie którego obniżają Państwo wpłatę za okres z poz. 3.
+Jeżeli rodzaj obniżenia to U0, U1, U2 lub U3, to proszę wpisać dane sprzedającego z informacji o kwocie obniżenia. Znajdują się one w poz. 4 INF-U lub
+w poz. 4 INF-U(2016). Jeżeli rodzaj obniżenia to D0, to proszę wpisać dane podmiotu dokonującego certyfikacji, które zostały umieszczone na certyfikacie
+dostępności.
+Proszę wpisać numer identyfikacji podatkowej wystawcy dokumentu, na podstawie którego obniżają Państwo wpłatę za okres z poz. 3. Jeżeli rodzaj
+obniżenia to U0, U1, U2 lub U3, to proszę wpisać NIP sprzedającego z informacji o kwocie obniżenia. Znajduje się on w poz. 2 INF-U lub w poz. 2
+INF-U(2016). Jeżeli rodzaj obniżenia to D0, to proszę uwzględnić oznaczenie podmiotu dokonującego certyfikacji wpisane na certyfikacie dostępności.
+Jeżeli nie mogą Państwo ustalić numeru NIP wystawcy, to tę pozycję proszę pozostawić niewypełnioną i zamieścić adnotację w bloku Uwagi.
+Jeżeli rodzaj obniżenia to U0, U1, U2 lub U3, to proszę wpisać datę wystawienia informacji o kwocie obniżenia wpłat na PFRON (znajduje się ona
+w poz. 50 INF-U lub w poz. 40 INF-U(2016)), a gdy rodzaj obniżenia to D0, to proszę wpisać datę wydania certyfikatu dostępności. Proszę wpisać datę
+w formacie: rok-miesiąc-dzień.
+Proszę wpisać znak dokumentu, na podstawie którego obniżają Państwo wpłatę za okres z poz. 3. Jeżeli rodzaj obniżenia to U0, U1, U2 lub U3,
+to proszę wpisać znak informacji o kwocie obniżenia. Jeżeli został on nadany, to znajduje się on w poz. 25 INF-U albo w poz. 16 INF-U(2016). Jeżeli
+informacji o kwocie obniżenia nie został nadany znak, to proszę wpisać „brak”. Jeżeli rodzaj obniżenia to D0, to proszę wpisać numer i oznaczenie certyfikatu
+dostępności.
+Proszę wpisać datę otrzymania dokumentu, na podstawie którego obniżają Państwo wpłatę należną z poz. 19 DEK-1-0, poz. 19 DEK-1-a lub poz. 21
+DEK-1-b za okres z poz. 3. Proszę wpisać datę w formacie: rok-miesiąc-dzień.
+
+Proszę wpisać dzień następujący po dniu, z którym odpowiednio:
+– upływa okres na wykorzystanie obniżenia ustalony na podstawie odpowiednio: art. 22 ust. 4 ustawy, art. 22 ust. 9 ustawy w brzmieniu obowiązującym
+do dnia 30 czerwca 2016 r. lub art. 2 ustawy z dnia 25 września 2015 r. o zmianie ustawy o rehabilitacji zawodowej i społecznej oraz zatrudnianiu
+osób niepełnosprawnych (Dz. U. poz. 1886, z późn. zm.),
+– upływa czteroletni okres ważności certyfikatu dostępności lub
+– certyfikat dostępności został cofnięty.
+
+Dziennik Ustaw
+
+– 14 –
+
+Poz. 995
+
+W przypadku uzyskania od sprzedającego, o którym mowa w art. 22 ust. 1 ustawy, informacji o zawyżeniu kwoty obniżenia o 100% lub uzyskania od
+sprzedającego lub od PFRON informacji o wydaniu ostatecznej decyzji dotyczącej wpłaty określającej wysokość zobowiązania z tytułu wpłaty, o której
+mowa w art. 22b ust. 1 pkt 2 lub 3 ustawy, albo wpłaty, o której mowa w art. 22b ust. 1 pkt 4 ustawy w przypadku zawyżenia kwoty obniżenia o 100% –
+proszę wpisać dzień wystawienia informacji odpowiednio zawyżonej lub objętej decyzją. Proszę wpisać datę w formacie: rok-miesiąc-dzień.
+Okres początkowy, za który można po raz pierwszy skorzystać z obniżenia na podstawie danego dokumentu. Jeżeli rodzaj obniżenia to U0, U1, U2 lub
+U3, to proszę wpisać okres sprawozdawczy pierwszej deklaracji, której termin składania upływa nie wcześniej niż w dniu otrzymania informacji o kwocie
+obniżenia wpłat na PFRON. Jeżeli rodzaj obniżenia to D0, to proszę wpisać okres sprawozdawczy poprzedzający miesiąc, w którym pracodawca po raz
+pierwszy zawiadomił Zarząd PFRON o uzyskaniu certyfikatu dostępności, z którego skorzysta do obniżenia wpłat za okres z poz. 3. Proszę wpisać datę
+w formacie: rok-miesiąc.
+Okres końcowy, za który na podstawie danego dokumentu można skorzystać z obniżenia wpłaty po raz ostatni. Proszę wpisać okres sprawozdawczy
+deklaracji, której termin składania lub poprzedzająca go data złożenia deklaracji przypada nie później niż w dniu odpowiednio z poz. 24, 36, 48, 60 lub 72.
+Proszę wpisać datę w formacie: rok-miesiąc.
+Proszę wpisać kwotę nabytego obniżenia wpłat. Jeżeli rodzaj obniżenia to U0, U1, U2 lub U3, to proszę wpisać dane z informacji o kwocie obniżenia.
+Znajdują się one w poz. 37 INF-U lub w poz. 38 INF-U(2016). Jeżeli rodzaj obniżenia to D0, to obniżenie nabyte jest równe iloczynowi 0,05 i kwoty
+odpowiednio z poz. 19 DEK-1-0, poz. 19 DEK-1-a lub poz. 21 DEK-1-b za okres z poz. 3 nie wcześniejszy od okresu początkowego i nie późniejszy od
+okresu końcowego.
+
+W przypadku uzyskania od sprzedającego, o którym mowa w art. 22 ust. 1 ustawy, informacji o zawyżeniu kwoty obniżenia o 100% lub uzyskania od
+sprzedającego lub od PFRON informacji o wydaniu ostatecznej decyzji dotyczącej wpłaty określającej wysokość zobowiązania z tytułu wpłaty, o której
+mowa w art. 22b ust. 1 pkt 2 lub 3 ustawy, albo wpłaty, o której mowa w art. 22b ust. 1 pkt 4 ustawy w przypadku zawyżenia kwoty obniżenia o 100% –
+proszę wpisać dzień wystawienia informacji odpowiednio zawyżonej lub objętej decyzją. Proszę wpisać datę w formacie: rok-miesiąc-dzień.
+Proszę wpisać kwotę przysługującego obniżenia wpłat. Jeżeli rodzaj obniżenia to U0, U1, U2 lub U3, to kwotę nabytego obniżenia proszę pomniejszyć
+o kwotę obniżenia w części wykorzystanej. Jeżeli rodzaj obniżenia to D0, to obniżenie pozostałe jest równe kwocie obniżenia nabytego. Kwota
+przysługującego obniżenia wynosi 0, gdy okres z poz. 3 jest wcześniejszy od okresu początkowego lub późniejszy od okresu końcowego.
+Proszę wpisać kwotę przysługującego obniżenia wpłat, która została wykorzystana do obniżenia wpłaty należnej z poz. 19 DEK-1-0, poz. 19 DEK-1-a
+lub poz. 21 DEK-1-b za okres z poz. 3. Jeżeli rodzaj obniżenia to U0, U1, U2 lub U3, to kwota wykorzystanego obniżenia nie może być wyższa od kwoty
+pozostałego obniżenia ani od: kwoty wpłaty należnej za okres z poz. 3 nie późniejszy niż grudzień 2003 r., 0,8 kwoty wpłaty należnej za okres z poz. 3
+nie wcześniejszy niż styczeń 2004 i nie późniejszy niż czerwiec 2016 r., ani od 0,5 kwoty wpłaty należnej za okres z poz. 3 nie wcześniejszy niż lipiec 2016 r.
+Jeżeli rodzaj obniżenia to D0, to kwota wykorzystanego obniżenia jest równa kwocie obniżenia nabytego.
+Proszę wpisać dane osoby uprawnionej lub upoważnionej do reprezentowania pracodawcy w przypadku wypełniania deklaracji przez tę osobę, a nie
+osobiście przez pracodawcę.
+Podpis osoby z poz. 78, a w przypadku niewypełnienia poz. 78 – podpis pracodawcy. Po podpisaniu deklaracji podpisem elektronicznym poz. 79 jest
+wypełniana automatycznie imieniem i nazwiskiem osoby, która użyła tego podpisu.
+
+Dziennik Ustaw
+
+– 15 –
+
+Poz. 995
+Załącznik nr 5
+
+WZÓR
+
+Załącznik nr 5
+
+WZÓR
+
+Deklaracja wpłat
+na Państwowy Fundusz Rehabilitacji Osób Niepełnosprawnych
+Tę deklarację wypełnia pracodawca, o którym mowa w art. 31 ust. 3 pkt 1 lit. a, art. 33 ust. 4a, 4a1, 4c, 7 i 7a lub art. 33b ust. 8 ustawy z dnia 27 sierpnia
+1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych (Dz. U. z 2023 r. poz. 100, z późn. zm.), zwanej dalej „ustawą”,
+lub w art. 38 ust. 2 pkt 1 lit. a tiret pierwsze ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych (Dz. U. z 2022 r. poz. 2647,
+z późn. zm.), zwanej dalej „ustawą o podatku dochodowym od osób fizycznych”, zobowiązany do wpłaty na Państwowy Fundusz Rehabilitacji Osób
+Niepełnosprawnych (PFRON) za miesiąc z poz. 2, w którym zaistniały okoliczności powodujące powstanie obowiązku wpłaty. Składa się ją1 do PFRON2
+nie później niż 20. dnia miesiąca następującego po miesiącu z poz. 2. Obowiązek ten wynika z art. 49 ust. 2 ustawy. W przypadku zmian danych
+ewidencyjnych lub składania deklaracji DEK-2-a po raz pierwszy, proszę dołączyć do niej deklarację DEK-Z.
+
+DEK-2-a
+
+To jest deklaracja3 (1) ❑ zwykła / ❑ korygująca za okres4 (2)└──┴──┴──┴──┘–└──┴──┘ wypełniona w dniu5 (3)└──┴──┴──┴──┘–└──┴──┘–└──┴──┘.
+
+Dane pracodawcy
+Numer w rejestrze PFRON6 (4)└──┴──┴──┴──┴──┴──┴──┴──┴──┘ NIP7 (5)└──┴──┴──┴──┴──┴──┴──┴──┴──┴──┘ REGON8 (6)└──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┘
+Pracodawca9 (7) _______________________________________________________________________ Ulica (8) ______________________________
+Nr domu (9) ______ Nr lokalu (10) ______ Miejscowość (11) ____________________________________________ Kod pocztowy (12)└──┴── ┘–└──┴──┴──┘
+
+Poczta (13) __________________________________________ Telefon10 (14) _____________ E-mail11 (15) ____________________________________
+
+Dane o zatrudnieniu12
+Zatrudnienie ogółem to: (16) _______________________ etatów i (17) _______________________ osób, a stany zatrudnienia osób niepełnosprawnych
+o znacznym (Z), umiarkowanym (U) i lekkim (L) stopniu niepełnosprawności oraz bez ustalonego stopnia niepełnosprawności (BS) przedstawia tabela:
+Osoby niepełnosprawne
+ogółem
+
+Osoby niepełnosprawne,
+
+Osoby niepełnosprawne,
+
+Osoby niepełnosprawne,
+
+o których mowa
+
+o których mowa
+
+o których mowa
+
+w art. 21 ust. 4 ustawy
+
+w art. 22 ust. 1 ustawy
+
+w art. 28 ust. 1 pkt 1 lit. b ustawy
+
+Wykonawcy
+pracy nakładczej,
+o których mowa
+w art. 28 ust. 3 ustawy
+
+w etatach
+
+w osobach
+
+w etatach
+
+w osobach
+
+w etatach
+
+w osobach
+
+w etatach
+
+w osobach
+
+w etatach
+
+w osobach
+
+Rozliczenie wpłaty13
+Wpłata należna to:14 (18) __________________ zł.
+
+Składają się na nią wpłaty naliczone na podstawie:
+
+art. 38 ust. 2 pkt 1 lit. a tiret pierwsze ustawy o podatku dochodowym od osób fizycznych:15 (19) ___________________ zł,
+
+art. 31 ust. 3 pkt 1 lit. a ustawy16 (20) __________________ zł,
+
+art. 33 ust. 4a ustawy – w zw. z art. 68gd ust. 3 ustawy17 (21) __________________ zł i w pozostałym zakresie18 (22) __________________ zł,
+
+art. 33 ust. 4a1 ustawy – w zw. z art. 33 ust. 32 lub 33 ustawy19 (23) __________________ zł i pozostałym zakresie20 (24) __________________ zł,
+art. 33b ust. 8 ustawy21 (całość) – (25) __________________ zł, art. 33b ust. 8 ustawy22 (część niepotrącona) – (26) __________________ zł,
+
+art. 33 ust. 4c ustawy23 (27) __________________ zł,
+
+art. 33 ust. 7 i 8a ustawy24 (28) __________________ zł, art. 33 ust. 7 i 7a ustawy:25 (29) __________________ zł.
+
+Podstawa prawna złagodzenia obowiązku wpłaty:26 (30) ___________/_____–_____. Kwota złagodzenia wpłaty to27 (31) ______________________ zł.
+Kwota do zapłaty (po złagodzeniu obowiązku wpłaty) to28 (32) ________________________ zł.
+Uwaga! W przypadku niewpłacenia w obowiązującym terminie kwoty z poz. 32 lub wpłacenia jej w niepełnej wysokości deklaracja stanowi podstawę do wystawienia
+tytułu wykonawczego zgodnie z przepisami ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2022 r. poz. 479, z późn. zm.).
+
+Uwagi
+Oświadczenia końcowe
+Oświadczam, że znam przepisy dotyczące wpłat na PFRON oraz ich obniżania. Dane zawarte w deklaracji są zgodne ze stanem prawnym i faktycznym.
+Imię i nazwisko osoby upoważnionej29 (33) ______________________________________________ Podpis30 (34) ______________________________
+Deklaracja wpłat na Państwowy Fundusz Rehabilitacji Osób Niepełnosprawnych
+
+DEK-2-a str. 1/1
+
+Dziennik Ustaw
+
+– 16 –
+
+Poz. 995
+
+Objaśnienia do formularza DEK-2-a
+
+Deklarację DEK-2-a składa się w formie dokumentu elektronicznego.
+
+Zarząd PFRON mieści się pod adresem: al. Jana Pawła II 13, 00-828 Warszawa.
+
+Proszę w odpowiednim polu wstawić znak „X”.
+
+Proszę wpisać rok i miesiąc zaistnienia zdarzenia skutkującego powstaniem zobowiązania z tytułu wpłat, wskazanego w bloku Rozliczenie wpłaty.
+
+Proszę wpisać datę w formacie: rok-miesiąc-dzień.
+
+Proszę wpisać numer, jeżeli został nadany pracodawcy przed dniem złożenia deklaracji.
+
+Proszę wpisać numer identyfikacji podatkowej, o ile jego nadanie wynika z przepisów prawa.
+
+Proszę wpisać numer REGON, o ile jego nadanie wynika z przepisów prawa. W przypadku posiadania 9-cyfrowego numeru REGON w poz. 6 proszę
+po dziewiątej cyfrze wpisać pięć zer.
+
+Proszę wpisać pełną nazwę albo imię i nazwisko pracodawcy. Poz. 7 proszę wypełniać jednolicie w składanych informacjach, o których mowa w art. 21
+ust. 2f ustawy, i deklaracjach, o których mowa w art. 49 ust. 2 ustawy.
+
+W przypadku korzystania z telefonu proszę wpisać dziewięciocyfrowy numer telefonu w poz. 14.
+
+Proszę wypełnić w przypadku korzystania z poczty elektronicznej.
+
+W poz. 16 i 17 oraz w tabeli proszę wpisać przeciętne miesięczne stany zatrudnienia w okresie sprawozdawczym z poz. 2. W poz. 16 oraz w kolumnach
+1, 3, 5, 7 i 9 tabeli proszę podać dane w etatach, a w poz. 17 oraz w kolumnach 2, 4, 6, 8 i 10 tabeli – w osobach. Do danych z poz. 16 i 17 oraz z tabeli
+stosuje się wyłączenia, o których mowa w art. 21 ust. 5 ustawy, a w przypadku stanów zatrudnienia osób niepełnosprawnych proszę także zastosować
+art. 2a ustawy.
+
+W poz. 16 i 17 oraz w kolumnach 1–6 tabeli proszę wykazać rzeczywiste zatrudnienie pracowników w rozumieniu art. 2 ustawy z dnia 26 czerwca 1974 r. –
+Kodeks pracy (Dz. U. z 2022 r. poz. 1510, z późn. zm.). W kolumnach 7 i 8 tabeli proszę wykazać rzeczywiste zatrudnienie pracowników w rozumieniu art. 2
+Kodeksu pracy oraz wykonawców pracy nakładczej, o których mowa w art. 28 ust. 3 ustawy. W kolumnach 9 i 10 tabeli proszę wykazać rzeczywiste
+zatrudnienie wykonawców pracy nakładczej, o których mowa w art. 28 ust. 3 ustawy. W komórkach Z3, Z4, U3 i U4 proszę wpisać stany dotyczące osób,
+u których stwierdzono którekolwiek ze szczególnych schorzeń wymienionych w § 1 rozporządzenia Ministra Pracy i Polityki Socjalnej z dnia 18 września
+1998 r. w sprawie rodzajów schorzeń uzasadniających obniżenie wskaźnika zatrudnienia osób niepełnosprawnych oraz sposobu jego obniżania
+(Dz. U. poz. 820, z późn. zm.).
+W poz. 16 i 17 oraz w kolumnach 1–10 tabeli wpisuje się dane z dokładnością do dwóch miejsc po przecinku. Jeżeli trzecia cyfra po przecinku należy do
+przedziału od 5 do 9, to stosuje się zaokrąglenie w górę, a gdy jest mniejsza niż 5, to pierwszą i drugą cyfrę po przecinku pozostawia się bez zmian.
+Kwoty wykazywane w poz. 18–29, 31 i 32 zaokrągla się do pełnych złotych w ten sposób, że końcówki kwot wynoszące mniej niż 50 groszy pomija się,
+a końcówki kwot wynoszące 50 i więcej groszy podwyższa się do pełnych złotych.
+
+Poz. 18 jest równa sumie pozycji od 19 do 29 włącznie.
+
+10% kwoty zaliczek, o których mowa w art. 38 ust. 2 pkt 1 lit. a ustawy o podatku dochodowym od osób fizycznych, naliczonych od wynagrodzeń
+i innych dochodów należnych za okresy przypadające do dnia 31 grudnia 2010 r. włącznie oraz 40% kwoty zaliczek, o których mowa w art. 38 ust. 2 pkt 1
+lit. a ustawy o podatku dochodowym od osób fizycznych, naliczonych od wynagrodzeń i innych dochodów należnych za okresy przypadające od dnia
+1 stycznia 2011 r. W odniesieniu do tej wpłaty okresem sprawozdawczym jest miesiąc, w którym pracodawca faktycznie skorzystał z przysługującego mu
+uprawnienia, o którym mowa w art. 38 ust. 2 pkt 1 ustawy o podatku dochodowym od osób fizycznych.
+
+10% kwoty zwolnień, o których mowa w art. 31 ust. 1 ustawy. W odniesieniu do tej wpłaty okresem sprawozdawczym jest miesiąc, w którym pracodawca
+faktycznie skorzystał z przysługującego mu zwolnienia.
+Kwota 30% środków, o których mowa w art. 68gd ust. 1 ustawy, wydatkowanych bez zgody, o której mowa w art. 68gd ust. 2 ustawy. Okresem
+sprawozdawczym jest w odniesieniu do tej wpłaty miesiąc, w którym przypada dzień przeznaczenia tych środków bez zgody, o której mowa w art. 68gd
+ust. 2 ustawy.
+Kwota 30% niezgodnie z ustawą przeznaczonych środków zakładowego funduszu rehabilitacji osób niepełnosprawnych (ZFRON) oraz środków
+nieterminowo przekazanych na ten fundusz. Okresem sprawozdawczym jest w odniesieniu do tej wpłaty miesiąc, w którym przypada dzień ujawnienia
+niezgodnego z ustawą przeznaczenia środków ZFRON lub nieterminowego przekazania środków na ten fundusz.
+Kwota 30% środków ZFRON, których dotyczyło naruszenie przez dysponenta art. 33 ust. 32 lub ust. 33 ustawy. Okresem sprawozdawczym jest miesiąc,
+w którym przypada dzień ujawnienia naruszenia przez dysponenta art. 33 ust. 32 lub ust. 33 ustawy.
+Kwota 30% środków ZFRON, który powinien był zostać utworzony lub dla którego pracodawca powinien był prowadzić ewidencję lub rachunek
+bankowy. Okresem sprawozdawczym jest miesiąc, w którym przypada dzień ujawnienia nieutworzenia ZFRON, nieprowadzenia ewidencji środków ZFRON
+lub nieprowadzenia rachunku bankowego środków tego funduszu.
+Kwota różnicy pomiędzy otrzymaną nienależną lub zawyżoną kwotą środków, o których mowa w art. 33b ust. 1 ustawy, a prawidłowo obliczoną kwotą
+tych środków, ujawnionej przez PFRON w wyniku kontroli, o której mowa w art. 33b ust. 7 ustawy, lub czynności sprawdzających, o których mowa w art. 272
+ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2022 r. poz. 2651, z późn. zm.), zwanej dalej „Ordynacją podatkową”. Jeżeli kwota ta
+nie przekracza kwoty pięciokrotności kosztów upomnienia w postępowaniu egzekucyjnym, to poz. 25 = 0. Okresem sprawozdawczym jest miesiąc, w którym
+przypada dzień ujawnienia wspomnianej kwoty różnicy przez PFRON w wyniku kontroli, o której mowa w art. 33b ust. 7 ustawy, lub czynności
+sprawdzających, o których mowa w art. 272 Ordynacji podatkowej.
+Kwota różnicy pomiędzy otrzymaną nienależną lub zawyżoną kwotą środków, o których mowa w art. 33b ust. 1 ustawy, a prawidłowo obliczoną kwotą
+tych środków, ujawnionej przez PFRON w wyniku kontroli, o której mowa w art. 33b ust. 7 ustawy, lub czynności sprawdzających, o których mowa w art. 272
+Ordynacji podatkowej, która nie została potrącona w drugim, trzecim ani czwartym miesiącu następującym po miesiącu ujawnienia tej różnicy. Jeżeli kwota
+ta przekracza kwotę pięciokrotności kosztów upomnienia w postępowaniu egzekucyjnym, to poz. 26 = 0. Okresem sprawozdawczym jest czwarty miesiąc
+następujący po miesiącu ujawnienia wspomnianej kwoty różnicy przez PFRON w wyniku kontroli, o której mowa w art. 33b ust. 7 ustawy, lub czynności
+sprawdzających, o których mowa w art. 272 Ordynacji podatkowej.
+Suma środków ZFRON pochodzących ze zwolnień, o których mowa w art. 31 ust. 1 ustawy lub z pobranych zaliczek na podatek dochodowy od osób
+fizycznych, o których mowa w art. 33 ust. 2 pkt 2 ustawy, oraz środki, o których mowa w art. 33b ust. 1 ustawy, które nie zostały wykorzystane do dnia
+31 grudnia roku następującego po roku uzyskania tych środków. Nie należy pomniejszać tej kwoty o kwoty środków pochodzących tych źródeł ponownie
+wpłaconych na ZFRON. Okresem sprawozdawczym jest miesiąc, w którym przypada dzień upływu okresu na wykorzystanie środków ZFRON pochodzących
+ze zwolnień, o których mowa w art. 31 ust. 1 ustawy, kwot pobranych zaliczek na podatek dochodowy od osób fizycznych, o których mowa w art. 33 ust. 2
+pkt 2 ustawy, oraz kwot środków, o których mowa w art. 33b ust. 1 ustawy.
+
+Dziennik Ustaw
+
+– 17 –
+
+Poz. 995
+
+Kwota stanowiąca różnicę między kwotą środków ZFRON pracodawcy dotychczas prowadzącego zakład pracy chronionej, w odniesieniu do którego
+dokonano podziału lub zbycia części lub całości zakładu, a kwotą podzieloną zgodnie z art. 33 ust. 8a pkt 1 ustawy pomiędzy:
+
+– pracodawcę, o którym mowa w art. 30 ust. 2a pkt 1a ustawy, oraz
+– pracodawcę dotychczas legitymującego się statusem zakładu pracy chronionej, który pozostał dysponentem tego funduszu.
+
+Okresem sprawozdawczym jest w odniesieniu do tej wpłaty miesiąc, w którym przypada dzień upływu 3 miesięcy od dnia dokonania podziału lub zbycia
+części lub całości zakładu pracy chronionej, o którym mowa w art. 30 ust. 2a pkt 1a ustawy.
+Suma niewykorzystanych środków ZFRON (wpłata, o której mowa w art. 33 ust. 7 ustawy) oraz kwoty odpowiadającej kwocie wydatkowanej ze środków
+funduszu rehabilitacji na nabycie, wytworzenie lub ulepszenie środków trwałych w związku z modernizacją zakładu, utworzeniem lub przystosowaniem
+stanowisk pracy dla osób niepełnosprawnych, budową lub rozbudową bazy rehabilitacyjnej, wypoczynkowej i socjalnej oraz na zakup środków transportu –
+w części, która nie została pokryta odpisami amortyzacyjnymi, ustalonymi przy zastosowaniu stawek amortyzacyjnych wynikających z Wykazu rocznych
+stawek amortyzacyjnych (wpłata, o której mowa w art. 33 ust. 7a ustawy).
+
+Wpłatę, o której mowa w art. 33 ust. 7 ustawy, oraz wpłatę, o której mowa w art. 33 ust. 7a ustawy, ustala się według stanu na dzień powstania obowiązku
+zwrotu środków ZFRON:
+– w przypadku upadłości – na dzień wydania postanowienia o ogłoszeniu upadłości,
+– w przypadku wydania postanowienia o ogłoszeniu upadłości po ponownym rozpoznaniu sprawy w następstwie uchylenia postanowienia przez sąd
+
+drugiej instancji – na dzień wydania pierwszego postanowienia o ogłoszeniu upadłości,
+
+– w przypadku utraty statusu zakładu pracy chronionej – na ostatni dzień miesiąca, w którym nastąpiło zaprzestanie spełniania warunków określonych
+
+w art. 33 ust. 7b ustawy (z tym że za miesiące od marca 2020 r. do drugiego miesiąca od dnia odwołania stanu zagrożenia epidemicznego albo stanu
+epidemii włącznie proszę uwzględnić wskaźnik zatrudnienia osób niepełnosprawnych w wysokości obniżonej do 18% na podstawie art. 68gg ustawy),
+
+– w przypadku likwidacji – na dzień wykreślenia z Centralnej Ewidencji i Informacji o Działalności Gospodarczej lub Krajowego Rejestru Sądowego.
+
+Proszę wskazać podstawę prawną zaniechania poboru, umorzenia, rozłożenia na raty lub odroczenia terminu płatności wpłat (z mocy prawa
+lub w drodze ostatecznej decyzji). Proszę wpisać dane w formacie: przepis (odpowiednio artykuł, paragraf, ustęp, punkt i litera) / rok – pozycja Dziennika
+Ustaw, w którym został opublikowany akt prawny zawierający przepis, na podstawie którego wpłata za miesiąc z poz. 2 została objęta zaniechaniem poboru,
+umorzeniem, rozłożeniem na raty lub odroczeniem terminu płatności wpłat.
+
+Proszę wpisać wyłącznie kwotę wpłaty objętą zaniechaniem poboru lub umorzeniem przed dniem złożenia deklaracji. Poz. 31 ≤ poz. 18. Jeżeli
+pracodawca nie skorzystał z zaniechania poboru lub umorzenia wpłaty z poz. 18 przed dniem złożenia deklaracji, to poz. 31 = 0.
+
+Poz. 32 = poz. 18 – poz. 31.
+
+Proszę wpisać dane osoby uprawnionej lub upoważnionej do reprezentowania pracodawcy w przypadku wypełniania deklaracji przez tę osobę, a nie
+osobiście przez pracodawcę.
+
+Podpis osoby z poz. 33, a w przypadku niewypełnienia poz. 33 – podpis pracodawcy. Po podpisaniu deklaracji podpisem elektronicznym poz. 34 jest
+wypełniana automatycznie imieniem i nazwiskiem osoby, która użyła tego podpisu.
+
+Dziennik Ustaw
+
+– 18 –
+
+Poz. 995
+Załącznik nr 6
+
+WZÓR
+
+Załącznik nr 6
+
+WZÓR
+
+Deklaracja wpłat
+na Państwowy Fundusz Rehabilitacji Osób Niepełnosprawnych
+Tę deklarację wypełnia podmiot1, o którym mowa w art. 29 ust. 3a1, 3b, 3c lub 3g lub art. 33b ust. 8 ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji
+zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych (Dz. U. z 2023 r. poz. 100, z późn. zm.), zwanej dalej „ustawą”, zobowiązany
+do wpłaty na Państwowy Fundusz Rehabilitacji Osób Niepełnosprawnych (PFRON) za miesiąc z poz. 2, w którym zaistniały okoliczności powodujące
+powstanie obowiązku wpłaty. Składa się ją2 do PFRON3 nie później niż 20. dnia miesiąca następującego po miesiącu z poz. 2. Obowiązek ten wynika
+z art. 49 ust. 2 ustawy. W przypadku zmian danych ewidencyjnych lub w przypadku składania deklaracji DEK-2-b po raz pierwszy, proszę dołączyć
+do niej deklarację DEK-Z.
+
+DEK-2-b
+
+To jest deklaracja4 (1) ❑ zwykła / ❑ korygująca za okres5 (2)└──┴──┴──┴──┘–└──┴──┘ wypełniona w dniu6 (3)└──┴──┴──┴──┘-└──┴──┘-└──┴──┘.
+
+Dane pracodawcy
+Numer w rejestrze PFRON:7 (4)└──┴──┴──┴──┴──┴──┴──┴──┴──┘ NIP:8 (5)└──┴──┴──┴──┴──┴──┴──┴──┴──┴──┘ REGON:9 (6)└──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┘
+Pracodawca:10 (7) ______________________________________________________________________ Ulica: (8) ______________________________
+
+Nr domu: (9) ______ Nr lokalu: (10) ______ Miejscowość: (11) ____________________________________________ Kod pocztowy: (12)└──┴──┘–└──┴──┴──┘
+
+Poczta: (13) __________________________________________ Telefon:11 (14) _____________ E-mail:12 (15) ____________________________________
+
+Rozliczenie wpłaty13
+Wpłata należna to:14 (16) ____________________ zł.
+Składają się na nią wpłaty naliczone na podstawie:
+
+z art. 29 ust. 3a1 pkt 2 ustawy – w zw. z art. 68gd ust. 3 ustawy:15 (17) ________________ zł, w pozostałym zakresie:16 (18) ________________ zł.
+
+art. 33b ust. 8 ustawy17 (całość) – (19) __________________ zł, art. 33b ust. 8 ustawy18 (część niepotrącona) – (20) __________________ zł,
+
+z art. 29 ust. 3g ustawy:19 (21) __________________ zł,
+
+z art. 29 ust. 3b i 3c ustawy:20 (22) __________________ zł.
+
+Podstawa prawna złagodzenia obowiązku wpłaty:21 (23) ___________/_____–_____. Kwota złagodzenia wpłaty to:22 (24) ______________________ zł.
+Kwota do zapłaty (po złagodzeniu obowiązku wpłaty) to:23 (25) ________________________ zł.
+Uwaga! W przypadku niewpłacenia w obowiązującym terminie kwoty z poz. 25 lub wpłacenia jej w niepełnej wysokości deklaracja stanowi podstawę do wystawienia
+tytułu wykonawczego zgodnie z przepisami ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2022 r. poz. 479, z późn. zm.).
+
+Uwagi
+
+Oświadczenia końcowe
+Oświadczam, że znam przepisy dotyczące wpłat na PFRON oraz ich obniżania. Dane zawarte w deklaracji są zgodne ze stanem prawnym i faktycznym.
+Imię i nazwisko osoby upoważnionej:24 (26) ______________________________________________ Podpis:25 (27) _____________________________
+Deklaracja wpłat na Państwowy Fundusz Rehabilitacji Osób Niepełnosprawnych
+
+DEK-2-b str. 1/1
+
+Dziennik Ustaw
+
+– 19 –
+
+Poz. 995
+
+Objaśnienia do formularza DEK-2-b
+Podmiotem tym jest zakład aktywności zawodowej lub organizator tego zakładu – w zależności od tego, który z nich jest odpowiednio pracodawcą,
+dysponentem ZFA lub dysponuje środkami PFRON.
+
+Deklarację DEK-2-b składa się w formie dokumentu elektronicznego.
+
+Zarząd PFRON mieści się pod adresem: al. Jana Pawła II 13, 00-828 Warszawa.
+
+Proszę w odpowiednim polu wstawić znak „X”.
+
+Proszę wpisać rok i miesiąc zaistnienia zdarzenia skutkującego powstaniem zobowiązania z tytułu wpłat, wskazanego w bloku Rozliczenie wpłaty.
+
+Proszę wpisać datę w formacie: rok-miesiąc-dzień.
+
+Proszę wpisać numer, jeżeli został nadany pracodawcy przed dniem złożenia deklaracji.
+
+Proszę wpisać numer identyfikacji podatkowej, o ile jego nadanie wynika z przepisów prawa.
+
+Proszę wpisać numer REGON, o ile jego nadanie wynika z przepisów prawa. W przypadku posiadania 9-cyfrowego numeru REGON w poz. 6 proszę
+po dziewiątej cyfrze wpisać pięć zer.
+
+Proszę wpisać pełną nazwę albo imię i nazwisko pracodawcy. Poz. 7 proszę wypełniać jednolicie w składanych informacjach, o których mowa w art. 21
+ust. 2f ustawy, i deklaracjach, o których mowa w art. 49 ust. 2 ustawy.
+
+W przypadku korzystania z telefonu proszę wpisać dziewięciocyfrowy numer telefonu w poz. 14.
+
+Proszę wypełnić w przypadku korzystania z poczty elektronicznej.
+
+Kwoty wykazywane w poz. 16–22, 24 i 25 zaokrągla się do pełnych złotych w ten sposób, że końcówki kwot wynoszące mniej niż 50 groszy pomija się,
+a końcówki kwot wynoszące 50 i więcej groszy podwyższa się do pełnych złotych.
+
+Poz. 16 = poz. 17 + poz. 18 + poz. 19 + poz. 20 + poz. 21 + poz. 22.
+
+Kwota 30% środków, o których mowa w art. 68gd ust. 1 ustawy wydatkowanych bez zgody, o której mowa w art. 68gd ust. 2 ustawy. Okresem
+sprawozdawczym jest w odniesieniu do tej wpłaty miesiąc, w którym przypada dzień przeznaczenia tych środków bez zgody, o której mowa w art. 68gd ust. 2
+ustawy.
+
+Kwota 30% sumy środków zakładowego funduszu aktywności (ZFA) wydatkowanych niezgodnie z przepisami wydanymi na podstawie art. 29 ust. 4
+ustawy oraz:
+
+– niewykorzystanych środków ZFA nieprzekazanych na wyodrębniony rachunek bankowy ZFA w terminie do dnia 31 grudnia roku, w którym uzyskano
+te środki – w odniesieniu do środków uzyskanych do dnia 31 grudnia 2019 r.,
+– środków ZFA nieprzekazanych na wyodrębniony rachunek bankowy ZFA w terminie do dnia 15 lipca roku następującego po roku uzyskania tych
+środków – w odniesieniu do środków uzyskanych nie wcześniej niż w dniu 1 stycznia 2020 r.
+Okresem sprawozdawczym jest w odniesieniu do tej wpłaty miesiąc, w którym przypada data ujawnienia:
+– wydatkowania ZFA niezgodnego z przepisami wydanymi na podstawie art. 29 ust. 4 ustawy lub
+– niedotrzymania terminu do przekazania odpowiednio środków ZFA lub niewykorzystanych środków ZFA na wyodrębniony rachunek bankowy tego
+funduszu w ustawowym terminie.
+Kwota różnicy pomiędzy otrzymaną nienależną lub zawyżoną kwotą środków, o których mowa w art. 33b ust. 1 ustawy, a prawidłowo obliczoną kwotą
+tych środków, ujawnionej przez PFRON w wyniku kontroli, o której mowa w art. 33b ust. 7 ustawy, lub czynności sprawdzających, o których mowa w art. 272
+ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2022 r. poz. 2651, z późn. zm.), zwanej dalej „Ordynacją podatkową”. Jeżeli kwota ta
+nie przekracza kwoty pięciokrotności kosztów upomnienia w postępowaniu egzekucyjnym, to poz. 19 = 0. Okresem sprawozdawczym jest miesiąc, w którym
+przypada dzień ujawnienia wspomnianej kwoty różnicy przez PFRON w wyniku kontroli, o której mowa w art. 33b ust. 7 ustawy, lub czynności
+sprawdzających, o których mowa w art. 272 Ordynacji podatkowej.
+Kwota różnicy pomiędzy otrzymaną nienależną lub zawyżoną kwotą środków, o których mowa w art. 33b ust. 1 ustawy, a prawidłowo obliczoną kwotą
+tych środków, ujawnionej przez PFRON w wyniku kontroli, o której mowa w art. 33b ust. 7 ustawy, lub czynności sprawdzających, o których mowa w art. 272
+Ordynacji podatkowej, która nie została potrącona w drugim, trzecim ani czwartym miesiącu następującym po miesiącu ujawnienia tej różnicy. Jeżeli kwota
+ta przekracza kwotę pięciokrotności kosztów upomnienia w postępowaniu egzekucyjnym, to poz. 20 = 0. Okresem sprawozdawczym jest czwarty miesiąc
+następujący po miesiącu ujawnienia wspomnianej kwoty różnicy przez PFRON w wyniku kontroli, o której mowa w art. 33b ust. 7 ustawy, lub czynności
+sprawdzających, o których mowa w art. 272 Ordynacji podatkowej.
+Suma kwoty stanowiącej wartość mienia zakładu aktywności zawodowej sfinansowanego ze środków PFRON w części, która nie została pokryta
+odpisami amortyzacyjnymi wynikającymi z Wykazu rocznych stawek amortyzacyjnych na dzień przejęcia, oraz kwot niewykorzystanych środków PFRON,
+środków przekazanych na tworzenie lub działanie zakładu aktywności zawodowej i środków znajdujących się na rachunku ZFA – ustalonych według stanu
+na dzień przejęcia prowadzenia zakładu aktywności zawodowej. Okresem sprawozdawczym jest miesiąc, w którym przypada odpowiednio:
+
+– data upływu terminu, o którym mowa w art. 29 ust. 3f ustawy, w razie niewystąpienia z wnioskiem o wydanie decyzji o przyznanie statusu zakładu
+aktywności zawodowej albo
+– data upływu terminu do wniesienia odwołania od decyzji o odmowie przyznania statusu, jeżeli strona nie wniosła odwołania, albo
+– data wydania decyzji o odmowie przyznania statusu przez organ II instancji.
+Kwota środków publicznych otrzymanych na utworzenie zakładu, niewykorzystanych środków PFRON oraz niewykorzystanych środków ZFA wraz
+z kwotą odpowiadającą kwocie wydatkowanej z ZFA na nabycie, wytworzenie lub ulepszenie środków trwałych w związku z modernizacją zakładu,
+utworzeniem lub przystosowaniem stanowisk pracy dla osób niepełnosprawnych – w części, która nie została pokryta odpisami amortyzacyjnymi, ustalonymi
+przy zastosowaniu stawek amortyzacyjnych wynikających z Wykazu rocznych stawek amortyzacyjnych na dzień powstania obowiązku zwrotu środków:
+
+– na dzień utraty statusu zakładu aktywności zawodowej,
+– w przypadku upadłości organizatora zakładu aktywności zawodowej – na dzień wydania postanowienia o ogłoszeniu upadłości, a w przypadku
+wydania postanowienia o ogłoszeniu upadłości po ponownym rozpoznaniu sprawy w następstwie uchylenia postanowienia przez sąd drugiej instancji –
+na dzień wydania pierwszego postanowienia o ogłoszeniu upadłości,
+– w przypadku likwidacji zakładu aktywności zawodowej lub organizatora zakładu aktywności zawodowej – na dzień wykreślenia z Centralnej Ewidencji
+i Informacji o Działalności Gospodarczej lub Krajowego Rejestru Sądowego.
+Okresem sprawozdawczym jest miesiąc, w którym przypada data likwidacji zakładu aktywności zawodowej lub utraty statusu zakładu aktywności
+zawodowej albo wykreślenia organizatora z Centralnej Ewidencji i Informacji o Działalności Gospodarczej lub Krajowego Rejestru Sądowego, likwidacji lub
+upadłości organizatora zakładu aktywności zawodowej.
+
+Dziennik Ustaw
+
+– 20 –
+
+Poz. 995
+
+Proszę wskazać podstawę prawną zaniechania poboru, umorzenia, rozłożenia na raty lub odroczenia terminu płatności wpłat (z mocy prawa
+lub w drodze ostatecznej decyzji). Proszę wpisać dane w formacie: przepis (odpowiednio artykuł, paragraf, ustęp, punkt i litera) / rok – pozycja Dziennika
+Ustaw, w którym został opublikowany akt prawny zawierający przepis, na podstawie którego wpłata za miesiąc z poz. 2 została objęta zaniechaniem poboru,
+umorzeniem, rozłożeniem na raty lub odroczeniem terminu płatności wpłat.
+Proszę wpisać wyłącznie kwotę wpłaty objętą zaniechaniem poboru lub umorzeniem przed dniem złożenia deklaracji. Poz. 24 ≤ poz. 16. Jeżeli
+pracodawca nie skorzystał z zaniechania poboru lub umorzenia wpłaty z poz. 16 przed dniem złożenia deklaracji, to poz. 24 = 0.
+
+Poz. 25 = poz. 16 – poz. 24.
+
+Proszę wpisać dane osoby uprawnionej lub upoważnionej do reprezentowania pracodawcy w przypadku wypełniania deklaracji przez tę osobę, a nie
+osobiście przez pracodawcę.
+
+Podpis osoby z poz. 26, a w przypadku niewypełnienia poz. 26 – podpis pracodawcy. Po podpisaniu deklaracji podpisem elektronicznym poz. 27 jest
+wypełniana automatycznie imieniem i nazwiskiem osoby, która użyła tego podpisu.
+
+Dziennik Ustaw
+
+– 21 –
+
+Poz. 995
+Załącznik nr 7
+
+WZÓR
+
+Załącznik nr 7
+
+WZÓR
+
+Deklaracja wpłat
+na Państwowy Fundusz Rehabilitacji Osób Niepełnosprawnych
+Tę deklarację wypełnia pracodawca, o którym mowa w art. 22b ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu
+osób niepełnosprawnych (Dz. U. z 2023 r. poz. 100, z późn. zm.), zwanej dalej „ustawą”, zobowiązany do wpłaty na Państwowy Fundusz Rehabilitacji
+Osób Niepełnosprawnych (PFRON) za miesiąc z poz. 2, w którym zaistniały okoliczności powodujące powstanie obowiązku wpłaty. Składa się ją1
+do PFRON2 nie później niż 20. dnia miesiąca następującego po miesiącu z poz. 2. Obowiązek ten wynika z art. 49 ust. 2 ustawy.
+W przypadku zmian danych ewidencyjnych lub składania deklaracji DEK-2-u po raz pierwszy, proszę dołączyć do niej deklarację DEK-Z.
+
+DEK-2-u
+
+To jest deklaracja3 (1) ❑ zwykła / ❑ korygująca za okres4 (2)└──┴──┴──┴──┘–└──┴──┘ wypełniona w dniu5 (3)└──┴──┴──┴──┘-└──┴──┘-└──┴──┘.
+
+Dane pracodawcy
+Numer w rejestrze PFRON:6 (4)└──┴──┴──┴──┴──┴──┴──┴──┴──┘ NIP:7 (5)└──┴──┴──┴──┴──┴──┴──┴──┴──┴──┘ REGON:8 (6)└──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┘
+Pracodawca:9 (7) _______________________________________________________________________ Ulica: (8) ______________________________
+Nr domu: (9) ______ Nr lokalu: (10) ______ Miejscowość: (11) ____________________________________________ Kod pocztowy: (12)└──┴──┘–└──┴──┴──┘
+
+Poczta: (13) __________________________________________ Telefon:10 (14) _____________ E-mail:11 (15) ____________________________________
+
+Rozliczenie wpłaty12
+Wpłata należna to:13 (16) ____________________ zł.
+Składają się na nią wpłaty naliczone na podstawie:
+
+art. 22b ust. 1 pkt 1:14 (17) __________________ zł,
+
+art. 22b ust. 1 pkt 3:16 (19) __________________ zł,
+
+art. 22b ust. 1 pkt 2:15 (18) __________________ zł,
+
+art. 22b ust. 1 pkt 4:17 (20) __________________ zł.
+
+Podstawa prawna złagodzenia obowiązku wpłaty:18 (21) ___________/_____–_____. Kwota złagodzenia wpłaty to:19 (22) ______________________ zł.
+Kwota do zapłaty (po złagodzeniu obowiązku wpłaty) to:20 (23) ________________________ zł.
+Uwaga! W przypadku niewpłacenia w obowiązującym terminie kwoty z poz. 23 lub wpłacenia jej w niepełnej wysokości deklaracja stanowi podstawę do wystawienia
+tytułu wykonawczego zgodnie z przepisami ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2022 r. poz. 479, z późn. zm.).
+
+Uwagi
+
+Oświadczenia końcowe
+Oświadczam, że znam przepisy dotyczące wpłat na PFRON oraz ich obniżania. Dane zawarte w deklaracji są zgodne ze stanem prawnym i faktycznym.
+Imię i nazwisko osoby upoważnionej:21 (24) ______________________________________________ Podpis:22 (25) ______________________________
+Deklaracja wpłat na Państwowy Fundusz Rehabilitacji Osób Niepełnosprawnych
+
+DEK-2-u str. 1/1
+
+Dziennik Ustaw
+
+– 22 –
+
+Poz. 995
+
+Objaśnienia do formularza DEK-2-u
+
+Deklarację DEK-2-u składa się w formie dokumentu elektronicznego.
+
+Zarząd PFRON mieści się pod adresem: al. Jana Pawła II 13, 00-828 Warszawa.
+
+Proszę w odpowiednim polu wstawić znak „X”.
+
+Proszę wpisać rok i miesiąc zaistnienia zdarzenia skutkującego powstaniem zobowiązania z tytułu wpłat, wskazanego w bloku Rozliczenie wpłaty, tj. rok
+i miesiąc ujawnienia okoliczności, o których mowa w art. 22b ust. 1 ustawy, w wyniku kontroli, o której mowa w art. 22a ustawy, lub czynności sprawdzającej,
+o której mowa w art. 272 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2022 r. poz. 2651, z późn. zm.).
+
+Proszę wpisać datę w formacie: rok-miesiąc-dzień.
+
+Proszę wpisać numer, jeżeli został nadany pracodawcy przed dniem złożenia deklaracji.
+
+Proszę wpisać numer identyfikacji podatkowej, o ile jego nadanie wynika z przepisów prawa.
+
+Proszę wpisać numer REGON, o ile jego nadanie wynika z przepisów prawa. W przypadku posiadania 9-cyfrowego numeru REGON w poz. 6 proszę
+po dziewiątej cyfrze wpisać pięć zer.
+
+Proszę wpisać pełną nazwę albo imię i nazwisko pracodawcy. Poz. 7 proszę wypełniać jednolicie w składanych informacjach, o których mowa w art. 21
+ust. 2f ustawy, i deklaracjach, o których mowa w art. 49 ust. 2 ustawy.
+
+W przypadku korzystania z telefonu proszę wpisać dziewięciocyfrowy numer telefonu w poz. 14.
+
+Proszę wypełnić w przypadku korzystania z poczty elektronicznej.
+
+Kwoty wykazywane w poz. 16–20, 22 i 23 zaokrągla się do pełnych złotych w ten sposób, że końcówki kwot wynoszące mniej niż 50 groszy pomija się,
+a końcówki kwot wynoszące 50 i więcej groszy podwyższa się do pełnych złotych.
+
+Poz. 16 = poz. 17 + poz. 18 + poz. 19 + poz. 20. Jeżeli suma poz. 17, 18, 19 i 20 nie przekracza pięciokrotności kosztów upomnienia w postępowaniu
+egzekucyjnym, to poz. 16 = 0.
+Kwota 5% sumy kwot obniżenia wykazanych w informacjach o kwocie obniżenia, które nie zostały ujęte w ewidencji lub w informacjach, o których
+mowa odpowiednio w art. 22 ust. 10 pkt 2 i 3 ustawy.
+
+Kwota 10% kwoty obniżenia wykazanej w informacji o kwocie obniżenia w przypadku naruszenia terminu, o którym mowa w art. 22 ust. 10 pkt 1 ustawy.
+
+Kwota 30% kwoty obniżenia wykazanej w informacji o kwocie obniżenia, w przypadku niespełnienia warunków, o których mowa w art. 22 ust. 1 ustawy.
+
+W przypadku podania niezgodnych ze stanem faktycznym danych skutkujących zawyżeniem kwoty obniżenia w informacji, o której mowa w art. 22 ust. 2
+pkt 3 ustawy, proszę wpisać:
+
+– trzykrotność kwoty stanowiącej różnicę pomiędzy prawidłowo obliczoną a zawyżoną kwotą obniżenia, nie wyższą jednak niż 30% kwoty obniżenia
+wykazanej w tej informacji, jeżeli informacja ta została wystawiona przed dniem 1 października 2018 r., albo
+– kwotę stanowiącą różnicę pomiędzy zawyżoną kwotą obniżenia wskazaną w tej informacji a prawidłowo obliczoną kwotą obniżenia, jeżeli informacja
+ta została wystawiona nie wcześniej niż w dniu 1 października 2018 r.
+Proszę wskazać podstawę prawną zaniechania poboru, umorzenia, rozłożenia na raty lub odroczenia terminu płatności wpłat (z mocy prawa
+lub w drodze ostatecznej decyzji). Proszę wpisać dane w formacie: przepis (odpowiednio artykuł, paragraf, ustęp, punkt i litera) / rok – pozycja Dziennika
+Ustaw, w którym został opublikowany akt prawny zawierający przepis, na podstawie którego wpłata za miesiąc z poz. 2 została objęta zaniechaniem poboru,
+umorzeniem, rozłożeniem na raty lub odroczeniem terminu płatności wpłat.
+Proszę wpisać wyłącznie kwotę wpłaty objętą zaniechaniem poboru lub umorzeniem przed dniem złożenia deklaracji. Poz. 22 ≤ poz. 16. Jeżeli
+pracodawca nie skorzystał z zaniechania poboru lub umorzenia wpłaty z poz. 16 przed dniem złożenia deklaracji, to poz. 22 = 0.
+
+Poz. 23 = poz. 16 – poz. 22.
+
+Proszę wpisać dane osoby uprawnionej lub upoważnionej do reprezentowania pracodawcy w przypadku wypełniania deklaracji przez tę osobę, a nie
+osobiście przez pracodawcę.
+
+Podpis osoby z poz. 24, a w przypadku niewypełnienia poz. 24 – podpis pracodawcy. Po podpisaniu deklaracji podpisem elektronicznym poz. 24 jest
+wypełniana automatycznie imieniem i nazwiskiem osoby, która użyła tego podpisu.
+
+Dziennik Ustaw
+
+– 23 –
+
+Poz. 995
+Załącznik nr 8
+
+WZÓR
+
+Załącznik nr 8
+
+WZÓR
+WZÓR
+
+Deklaracja wpłat
+na Państwowy Fundusz Rehabilitacji Osób Niepełnosprawnych
+Tę deklarację wypełnia pracodawca, o którym mowa w art. 23 ust. 1 ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej
+oraz zatrudnianiu osób niepełnosprawnych (Dz. U. z 2023 r. poz. 100, z późn. zm.), zwanej dalej „ustawą”, zobowiązany do wpłaty na Państwowy Fundusz
+Rehabilitacji Osób Niepełnosprawnych (PFRON) za miesiąc z poz. 2, w którym zaistniały okoliczności powodujące powstanie obowiązku wpłaty. Składa
+się ją1 do PFRON2 nie później niż 20. dnia miesiąca następującego po miesiącu z poz. 2. Obowiązek ten wynika z art. 49 ust. 2 ustawy.
+W przypadku zmian danych ewidencyjnych lub składania deklaracji DEK-W po raz pierwszy, proszę dołączyć do niej deklarację DEK-Z.
+
+DEK-W
+
+To jest deklaracja3 (1) ❑ zwykła / ❑ korygująca za okres4 (2)└──┴──┴──┴──┘–└──┴──┘ wypełniona w dniu5 (3)└──┴──┴──┴──┘-└──┴──┘-└──┴──┘.
+
+Dane pracodawcy
+Numer w rejestrze PFRON:6 (4)└──┴──┴──┴──┴──┴──┴──┴──┴──┘ NIP:7 (5)└──┴──┴──┴──┴──┴──┴──┴──┴──┴──┘ REGON:8 (6)└──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┘
+Pracodawca:9 (7) _______________________________________________________________________ Ulica: (8) ______________________________
+
+Nr domu: (9) ______ Nr lokalu: (10) ______ Miejscowość: (11) ____________________________________________ Kod pocztowy: (12)└──┴──┘–└──┴──┴──┘
+
+Poczta: (13) __________________________________________ Telefon:10 (14) _____________ E-mail:11 (15) ____________________________________
+
+Dane o okolicznościach dotyczących powstania obowiązku wpłaty
+Co było przyczyną utraty zdolności do pracy na dotychczasowym stanowisku pracy?12 (16) ❑ Wypadek przy pracy / ❑ Choroba zawodowa.
+Kiedy pracownik został uznany za osobę niepełnosprawną?5 (17)└──┴──┴──┴──┘-└──┴──┘-└──┴──┘.
+
+Kiedy osoba ta zgłosiła gotowość przystąpienia do pracy?5 (18)└──┴──┴──┴──┘-└──┴──┘-└──┴──┘.
+
+Kiedy została rozwiązana umowa o pracę z tą osobą?5 (19)└──┴──┴──┴──┘-└──┴──┘-└──┴──┘.
+
+Przeciętne wynagrodzenie ustalone dla okresu z poz. 2 było równe:13 (20) ________________________ zł.
+
+Rozliczenie wpłaty14
+Wpłata należna to:15 (21) ________________________ zł.
+Podstawa prawna złagodzenia obowiązku wpłaty:16 (22) ___________/_____–_____. Kwota złagodzenia wpłaty to:17 (23) ______________________ zł.
+Kwota do zapłaty (po złagodzeniu obowiązku wpłaty) to:18 (24) ________________________ zł.
+Uwaga! W przypadku niewpłacenia w obowiązującym terminie kwoty z poz. 24 lub wpłacenia jej w niepełnej wysokości deklaracja stanowi podstawę do wystawienia
+tytułu wykonawczego zgodnie z przepisami ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2022 r. poz. 479, z późn. zm.).
+
+Uwagi
+
+Oświadczenia końcowe
+Oświadczam, że znam przepisy dotyczące wpłat na PFRON. Dane zawarte w deklaracji są zgodne ze stanem prawnym i faktycznym.
+Imię i nazwisko osoby upoważnionej:19 (25) ______________________________________________ Podpis:20 (26) ______________________________
+Deklaracja wpłat na Państwowy Fundusz Rehabilitacji Osób Niepełnosprawnych
+
+DEK-W str. 1/1
+
+Dziennik Ustaw
+
+– 24 –
+
+Poz. 995
+
+Objaśnienia do formularza DEK-W
+
+Deklarację DEK-W składa się w formie dokumentu elektronicznego.
+
+Zarząd PFRON mieści się pod adresem: al. Jana Pawła II 13, 00-828 Warszawa.
+
+Proszę w odpowiednim polu wstawić znak „X”.
+
+Proszę wpisać rok i miesiąc zaistnienia zdarzenia skutkującego powstaniem zobowiązania z tytułu wpłat, wskazanego w bloku Rozliczenie wpłaty.
+
+Proszę wpisać datę w formacie: rok-miesiąc-dzień.
+
+Proszę wpisać numer, jeżeli został nadany pracodawcy przed dniem złożenia deklaracji.
+
+Proszę wpisać numer identyfikacji podatkowej, o ile jego nadanie wynika z przepisów prawa.
+
+Proszę wpisać numer REGON, o ile jego nadanie wynika z przepisów prawa. W przypadku posiadania 9-cyfrowego numeru REGON w poz. 6 proszę
+po dziewiątej cyfrze wpisać pięć zer.
+
+Proszę wpisać pełną nazwę albo imię i nazwisko pracodawcy. Pozycję 7 proszę wypełniać jednolicie w składanych informacjach, o których mowa w art. 21
+ust. 2f ustawy, i deklaracjach, o których mowa w art. 49 ust. 2 ustawy.
+
+W przypadku korzystania z telefonu proszę wpisać dziewięciocyfrowy numer telefonu w poz. 14.
+
+Proszę wypełnić w przypadku korzystania z poczty elektronicznej.
+
+Proszę w odpowiednich polach wstawić znak „X”.
+
+Przeciętne miesięczne wynagrodzenie w gospodarce narodowej w poprzednim kwartale od pierwszego dnia następnego miesiąca po ogłoszeniu przez
+Prezesa Głównego Urzędu Statystycznego w formie komunikatu w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”, na podstawie art. 20
+pkt 2 ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych (Dz. U. z 2022 r. poz. 504, z późn. zm.).
+
+Kwoty wykazywane w poz. 21, 23 i 24 zaokrągla się do pełnych złotych w ten sposób, że końcówki kwot wynoszące mniej niż 50 groszy pomija się,
+a końcówki kwot wynoszące 50 i więcej groszy podwyższa się do pełnych złotych.
+
+Poz. 21 = 15 × poz. 20.
+
+Proszę wskazać podstawę prawną zaniechania poboru, umorzenia, rozłożenia na raty lub odroczenia terminu płatności wpłat (z mocy prawa
+lub w drodze ostatecznej decyzji). Proszę wpisać dane w formacie: przepis (odpowiednio artykuł, paragraf, ustęp, punkt i litera) / rok – pozycja Dziennika
+Ustaw, w którym został opublikowany akt prawny zawierający przepis, na podstawie którego wpłata za miesiąc z poz. 2 została objęta zaniechaniem poboru,
+umorzeniem, rozłożeniem na raty lub odroczeniem terminu płatności wpłat.
+
+Proszę wpisać wyłącznie kwotę wpłaty objętą zaniechaniem poboru lub umorzeniem przed dniem złożenia deklaracji. Poz. 23 ≤ poz. 21. Jeżeli
+pracodawca nie skorzystał z zaniechania poboru lub umorzenia wpłaty z poz. 21 przed dniem złożenia deklaracji, to poz. 23 = 0.
+
+Poz. 24 = poz. 21 – poz. 23.
+
+Proszę wpisać dane osoby uprawnionej lub upoważnionej do reprezentowania pracodawcy w przypadku wypełniania deklaracji przez tę osobę, a nie
+osobiście przez pracodawcę.
+
+Podpis osoby z poz. 25, a w przypadku niewypełnienia poz. 25 – podpis pracodawcy. Po podpisaniu deklaracji podpisem elektronicznym poz. 26 jest
+wypełniana automatycznie imieniem i nazwiskiem osoby, która użyła tego podpisu.
+
+Dziennik Ustaw
+
+– 25 –
+
+Poz. 995
+Załącznik nr 9
+
+WZÓR
+
+Załącznik nr 9
+
+WZÓR
+WZÓR
+
+Deklaracja roczna wpłat na Państwowy Fundusz Rehabilitacji Osób Niepełnosprawnych
+– rozliczenie wpłat
+Tę deklarację wypełnia pracodawca, o którym mowa w art. 21 ust. 1, 2a, 2b i 2g, art. 22b, art. 23, art. 29 ust. 3a1, 3b, 3c i 3g, art. 31 ust. 3 pkt 1 lit. a, art. 33
+ust. 4a, 4a1, 4c, 7 i 7a, art. 33b ust. 8 ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych
+(Dz. U. z 2023 r. poz. 100, z późn. zm.), zwanej dalej „ustawą”, lub art. 38 ust. 2 pkt 1 lit. a tiret pierwsze ustawy z dnia 26 lipca 1991 r. o podatku
+dochodowym od osób fizycznych (Dz. U. z 2022 r. poz. 2647, z późn. zm.), zobowiązany do wpłaty na Państwowy Fundusz Rehabilitacji Osób
+Niepełnosprawnych (PFRON) za którykolwiek z miesięcy roku z poz. 2, w którym zaistniały okoliczności powodujące powstanie obowiązku wpłaty.
+Składa się ją1 do PFRON2 nie później niż 20 stycznia roku następującego po roku z poz. 2. Obowiązek ten wynika z art. 49 ust. 2 ustawy. W przypadku
+zmian danych ewidencyjnych lub składania deklaracji DEK-R po raz pierwszy, proszę dołączyć do niej deklarację DEK-Z.
+
+DEK-R
+
+To jest deklaracja3 (1) ❑ zwykła / ❑ korygująca za okres4 (2)└──┴──┴──┴──┘ wypełniona w dniu5 (3)└──┴──┴──┴──┘-└──┴──┘-└──┴──┘.
+
+Dane pracodawcy
+Numer w rejestrze PFRON:6 (4)└──┴──┴──┴──┴──┴──┴──┴──┴──┘ NIP:7 (5)└──┴──┴──┴──┴──┴──┴──┴──┴──┴──┘ REGON:8 (6)└──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┘
+Pracodawca:9 (7) _______________________________________________________________________ Ulica: (8) ______________________________
+
+Nr domu: (9) ______ Nr lokalu: (10) ______ Miejscowość: (11) ____________________________________________ Kod pocztowy: (12)└──┴──┘–└──┴──┴──┘
+
+Poczta: (13) __________________________________________ Telefon:10 (14) _____________ E-mail:11 (15) ____________________________________
+
+Obowiązek wpłat i składanie deklaracji
+Proszę wstawić w odpowiednich polach znak „X”.12
+Sytuacja pracodawcy i czynności za miesiąc:13
+
+Składanie deklaracji miesięcznych wpłat:
+
+DEK-1-0
+
+DEK-1-a
+
+DEK-1-b
+
+art. 21 ust. 2, 2a, 2b lub 2e ustawy14
+
+art. 21 ust. 3 ustawy
+
+odrębnych przepisów
+
+Brak obowiązku składania tych deklaracji
+w związku ze zwolnieniem z wpłat na
+podstawie:
+
+Niepodleganie obowiązkowi wpłat miesięcznych
+np. z uwagi na zbyt niskie zatrudnienie ogółem:15
+Składanie deklaracji wpłat:
+
+DEK-2-a
+
+DEK-2-b
+
+DEK-2-u
+
+DEK-W
+
+Nie dotyczy
+
+Rozliczenie wpłaty17
+Suma kwot wpłat do zapłaty:18 (16) ________________________ zł. Suma dokonanych wpłat:19 (17) ________________________ zł.
+Nadpłata:20 (18) ________________________ zł. Kwota należna do zapłaty:21 (19) ________________________ zł.
+Uwaga! W przypadku niewpłacenia w obowiązującym terminie kwoty z poz. 19 lub wpłacenia jej w niepełnej wysokości deklaracja stanowi podstawę do wystawienia
+tytułu wykonawczego zgodnie z przepisami ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2022 r. poz. 479, z późn. zm.).
+
+Uwagi
+
+Oświadczenia końcowe
+Oświadczam, że znam przepisy dotyczące wpłat na PFRON. Dane zawarte w deklaracji są zgodne ze stanem prawnym i faktycznym.
+Imię i nazwisko osoby upoważnionej:22 (20) ______________________________________________ Podpis:23 (21) ______________________________
+Deklaracja roczna wpłat na Państwowy Fundusz Rehabilitacji Osób Niepełnosprawnych – rozliczenie wpłat
+
+DEK-R str. 1/1
+
+Dziennik Ustaw
+
+– 26 –
+
+Poz. 995
+
+Objaśnienia do formularza DEK-R
+
+Deklarację DEK-R składa się w formie dokumentu elektronicznego.
+
+Zarząd PFRON mieści się pod adresem: al. Jana Pawła II 13, 00-828 Warszawa.
+
+Proszę w odpowiednim polu wstawić znak „X”.
+
+Proszę wpisać rok zaistnienia zdarzenia skutkującego powstaniem zobowiązania z tytułu wpłat, wskazanego w bloku Rozliczenie wpłaty.
+
+Proszę wpisać datę w formacie: rok-miesiąc-dzień.
+
+Proszę wpisać numer, jeżeli został nadany pracodawcy przed dniem złożenia deklaracji.
+
+Proszę wpisać numer identyfikacji podatkowej, o ile jego nadanie wynika z przepisów prawa.
+
+Proszę wpisać numer REGON, o ile jego nadanie wynika z przepisów prawa. W przypadku posiadania 9-cyfrowego numeru REGON w poz. 6 proszę
+po dziewiątej cyfrze wpisać pięć zer.
+
+Proszę wpisać pełną nazwę albo imię i nazwisko pracodawcy. Pozycję 7 proszę wypełniać jednolicie w składanych informacjach, o których mowa w art. 21
+ust. 2f ustawy, i deklaracjach, o których mowa w art. 49 ust. 2 ustawy.
+
+W przypadku korzystania z telefonu proszę wpisać dziewięciocyfrowy numer telefonu w poz. 14.
+
+Proszę wypełnić w przypadku korzystania z poczty elektronicznej.
+
+W danym miesiącu należy wypełnić jedno pole w wierszach A-G oraz jedno pole w wierszach H-L.
+
+Proszę zaznaczyć zdarzenia i stany prawne, które dotyczyły pracodawcy w poszczególnych miesiącach roku sprawozdawczego.
+
+Proszę zaznaczyć, jeżeli w danym miesiącu pracodawca był zwolniony z wpłat na podstawie art. 21 ust. 2, 2a, 2b lub 2e ustawy (składał informację
+INF-1 zamiast deklaracji DEK-1-0, DEK-1-a i DEK-1-b).
+
+Zaznacza pracodawca, który nie składał deklaracji z uwagi na to, że nie podlegał obowiązkowi wpłat wykazywanych w deklaracjach DEK-1-0, DEK-1-a
+ani DEK-1-b. Proszę zaznaczyć np. gdy przeciętne miesięczne zatrudnienie ogółem pracowników w etatach – obliczone po pomniejszeniach, o których
+mowa w art. 21 ust. 5 ustawy – było niższe od 25 (dotyczy to także okresów nieposiadania statusu pracodawcy).
+Zaznacza pracodawca, który nie składał deklaracji z uwagi na to, że nie podlegał obowiązkowi wpłat wykazywanych w deklaracjach DEK-2-a, DEK-2-b,
+DEK-2-u ani DEK-W.
+Kwoty wykazywane w poz. 16–19 zaokrągla się do pełnych złotych w ten sposób, że końcówki kwot wynoszące mniej niż 50 groszy pomija się,
+a końcówki kwot wynoszące 50 i więcej groszy podwyższa się do pełnych złotych.
+Proszę wpisać sumę kwot do zapłaty, które pracodawca był zobowiązany wykazać w deklaracjach DEK-1-0, DEK-1-a, DEK-1-b, DEK-2-a, DEK-2-b,
+DEK-2-u lub DEK-W za okresy od stycznia do grudnia roku z poz. 2.
+
+Proszę wpisać kwotę z poz. 16 w części wpłaconej do PFRON (bez odsetek).
+
+Poz. 18 = poz. 17 – poz. 16. Jeżeli poz. 18 < 0, to proszę wpisać 0.
+
+Poz. 19 = poz. 16 – poz. 17. Jeżeli poz. 19 < 0, to proszę wpisać 0.
+
+Proszę wpisać dane osoby uprawnionej lub upoważnionej do reprezentowania pracodawcy w przypadku wypełniania deklaracji przez tę osobę, a nie
+osobiście przez pracodawcę.
+
+Podpis osoby z poz. 20, a w przypadku niewypełnienia poz. 20 – podpis pracodawcy. Po podpisaniu deklaracji podpisem elektronicznym poz. 21 jest
+wypełniana automatycznie imieniem i nazwiskiem osoby, która użyła tego podpisu.
+
+Dziennik Ustaw
+
+– 27 –
+
+Poz. 995
+Załącznik nr 10
+
+WZÓR
+
+Załącznik nr 10
+
+WZÓR
+
+Deklaracja wpłat na Państwowy Fundusz Rehabilitacji Osób Niepełnosprawnych
+— deklaracja ewidencyjna
+Tę deklarację sporządza pracodawca, o którym mowa w art. 21 ust. 1, 2a, 2b i 2g, art. 22b, art. 23, art. 29 ust. 3a 1, 3b, 3c i 3g, art. 31 ust. 3 pkt 1 lit. a,
+art. 33 ust. 4a, 4a1, 4c, 7 i 7a, art. 33b ust. 8 ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób
+niepełnosprawnych (Dz. U. z 2023 r. poz. 100, z późn. zm.), zwanej dalej „ustawą”, lub art. 38 ust. 2 pkt 1 lit. a tiret pierwsze ustawy z dnia 26 lipca
+1991 r. o podatku dochodowym od osób fizycznych (Dz. U. z 2022 r. poz. 2647, z późn. zm.), zobowiązany do wpłaty na Państwowy Fundusz Rehabilitacji
+Osób Niepełnosprawnych (PFRON) za okres wpisany w pozycji 3. Składa się ją1 do PFRON2 nie później niż 20. dnia miesiąca następującego po miesiącu
+z poz. 3. Obowiązek ten wynika z art. 49 ust. 2 ustawy. Deklarację DEK-Z składa się wraz z deklaracją DEK-1-0, DEK-1-a, DEK-1-b, DEK-2-a, DEK-2-b,
+DEK-2-u, DEK-W lub DEK-R. Można nie składać deklaracji DEK-Z, jeżeli nie zmieniły się dane wykazane we wcześniejszej deklaracji DEK-Z lub
+w informacji INF-Z3.
+
+DEK-Z
+
+To jest deklaracja4 (1) ❑ zgłoszeniowa / ❑ aktualizacyjna z dnia5 (2)└──┴──┴──┴──┘-└──┴──┘-└──┴──┘ za okres6 (3)└──┴──┴──┴──┘–└──┴──┘,
+składana wraz z deklaracją7 (4) └──┴──┘.
+
+Dane pracodawcy
+Numer w rejestrze PFRON:8 (5)└──┴──┴──┴──┴──┴──┴──┴──┴──┘ NIP:9 (6)└──┴──┴──┴──┴──┴──┴──┴──┴──┴──┘ REGON:10 (7)└──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┘
+Pracodawca:11 (8) ______________________________________________________________________ Ulica: (9) ______________________________
+Nr domu: (10) ______ Nr lokalu: (11) ______ Miejscowość: (12) ____________________________________________ Kod pocztowy: (13)└──┴──┘–└──┴──┴──┘
+
+Poczta: (14) ____________________________________________ Telefon:12 (15) _____________ E-mail:13 (16) __________________________________
+
+Adres do korespondencji14
+Adresat:15 (17) ________________________________________________________________________ Ulica: (18) ______________________________
+Nr domu: (19) ______ Nr lokalu: (20) ______ Miejscowość: (21) ____________________________________________ Kod pocztowy: (22)└──┴──┘–└──┴──┴──┘
+
+Poczta: (23) ____________________________________________ Telefon:12 (24) _____________ E-mail:13 (25) __________________________________
+
+Dodatkowe informacje o pracodawcy16
+Typ pracodawcy:17 (26) └──┴──┴──┘└──┘ Struktura pracodawcy:18 (27)└──┘ Stan pracodawcy:19 (28) └──┘└──┘└──┘ Identyfikator adresu:20 (29) └──┴──┴──┴──┴──┴──┴──┘
+Status pracodawcy:21 (30) └──┘└──┘└──┘ Data wydania decyzji:22 (31)└──┴──┴──┴──┘-└──┴──┘-└──┴──┘ Data uzyskania statusu:23 (32)└──┴──┴──┴──┘-└──┴──┘-└──┴──┘
+
+Data utraty statusu:24 (33)└──┴──┴──┴──┘-└──┴──┘-└──┴──┘ Dysponowanie zakładowym funduszem:25 (34) └──┘└──┘└──┘ Bycie podmiotem pomocy:26 (35) └──┘└──┘
+Status przedsiębiorstwa społecznego:27 (36) └──┴──┘└──┘└──┘ (uzyskany:28 (37)└──┴──┴──┴──┘-└──┴──┘-└──┴──┘ utracony:29 (38)└──┴──┴──┴──┘-└──┴──┘-└──┴──┘)
+
+Forma prawna:30 (39) └──┴──┘ Szczególna forma prawna:31 (40) └──┴──┴──┘ Forma własności:32 (41) └──┴──┴──┘ Wielkość:33 (42) └──┘ PKD:34 (43)└──┴──┘└──┴──┘└──┘
+Pełna nazwa organu rejestrowego35 (44) ___________________________________________________ Data rejestracji5 (45)└──┴──┴──┴──┘-└──┴──┘-└──┴──┘
+
+Nazwa rejestru lub ewidencji36 (46) _________________________________________ Numer w rejestrze lub ewidencji (47) ________________________
+
+Podleganie obowiązkowi wpłat na PFRON
+Okres, za który po raz pierwszy pracodawca podlegał obowiązkowi składania informacji INF-137 lub deklaracji wpłat:38 (48) └──┴──┴──┴──┘–└──┴──┘
+Pierwszy obowiązek sprawozdawczy:39 (49) └──┴──┘
+
+Osoba odpowiedzialna za kontakty z PFRON
+Imię i nazwisko: (50) ______________________________________ Telefon:12 (51) _____________ E-mail:13 (52) __________________________________
+
+Uwagi
+
+Oświadczenia końcowe
+Oświadczam, że znam przepisy dotyczące wpłat na PFRON. Dane zawarte w deklaracji są zgodne ze stanem prawnym i faktycznym.
+Imię i nazwisko osoby upoważnionej:40 (53) ______________________________________________ Podpis:41 (54) ______________________________
+Deklaracja wpłat na Państwowy Fundusz Rehabilitacji Osób Niepełnosprawnych – deklaracja ewidencyjna
+
+DEK-Z str. 1/1
+
+Dziennik Ustaw
+
+– 28 –
+
+Poz. 995
+
+Objaśnienia do formularza DEK-Z
+
+Deklarację DEK-Z składa się w formie dokumentu elektronicznego.
+
+Zarząd PFRON mieści się pod adresem: al. Jana Pawła II 13, 00-828 Warszawa.
+
+Informacja miesięczna o zatrudnieniu, kształceniu lub o działalności na rzecz osób niepełnosprawnych – informacja ewidencyjna składana na podstawie
+art. 21 ust. 2f ustawy.
+
+Proszę w odpowiednim polu wstawić znak „X”.
+
+Proszę wpisać datę w formacie: rok-miesiąc-dzień.
+
+Proszę wpisać okres sprawozdawczy taki sam, jak w poz. 2 deklaracji DEK-1-0, DEK-1-a, DEK-1-b, DEK-2-a, DEK-2-b, DEK-2-u, DEK-W lub DEK-R,
+z którą składają Państwo tę deklarację. Proszę wpisać datę w formacie: rok-miesiąc.
+
+W poz. 4 proszę wpisać kod deklaracji, wraz z którą jest składana ta deklaracja DEK-Z: 10 – dla deklaracji DEK-1-0, 1a – dla deklaracji DEK-1-a,
+1b ‒ dla deklaracji DEK-1-b, 2a – dla deklaracji DEK-2-a, 2b – dla deklaracji DEK-2-b, 2u – dla deklaracji DEK-2-u, 0W – dla deklaracji DEK-W albo 0R ‒ dla
+deklaracji DEK-R.
+
+Proszę wpisać numer, jeżeli został nadany pracodawcy przed dniem złożenia deklaracji.
+
+Proszę wpisać numer identyfikacji podatkowej, o ile jego nadanie wynika z przepisów prawa.
+
+Proszę wpisać numer REGON, o ile jego nadanie wynika z przepisów prawa. W przypadku posiadania 9-cyfrowego numeru REGON w poz. 7 proszę
+po dziewiątej cyfrze wpisać pięć zer.
+
+Proszę wpisać pełną nazwę albo imię i nazwisko pracodawcy. Pozycję 8 proszę wypełniać jednolicie w składanych informacjach, o których mowa
+w art. 21 ust. 2f ustawy, i deklaracjach, o których mowa w art. 49 ust. 2 ustawy.
+
+W przypadku korzystania z telefonu proszę wpisać dziewięciocyfrowy numer telefonu.
+
+Proszę wypełnić w przypadku korzystania z poczty elektronicznej.
+
+Poz. 17–25 proszę wypełnić, jeżeli adres, na który PFRON ma kierować korespondencję do pracodawcy, jest inny niż adres wykazany w bloku Dane
+pracodawcy.
+
+Proszę wpisać odpowiednio imię i nazwisko osoby lub nazwę podmiotu, do których należy kierować korespondencję do pracodawcy. Pozycję 17 proszę
+wypełniać jednolicie w składanych informacjach, o których mowa w art. 21 ust. 2f ustawy, i deklaracjach, o których mowa w art. 49 ust. 2 ustawy.
+
+Poz. 44–47 wypełnia się, jeżeli obowiązek wykazania pracodawcy w ewidencji lub rejestrze wynika z przepisów prawa.
+
+Kod typu pracodawcy składa się z dwóch znaków.
+
+Pierwszy dotyczy podstawowego typu pracodawcy.
+Pracodawcy, o których mowa w art. 21 ust. 2a ustawy, wpisują: A01 – państwowa jednostka organizacyjna – jednostka budżetowa, A02 – państwowa
+jednostka organizacyjna – zakład budżetowy, A03 – państwowa jednostka organizacyjna – gospodarstwo pomocnicze, A04 – państwowa jednostka
+organizacyjna – instytucja kultury, A05 – państwowa jednostka organizacyjna – jednostka organizacyjna zajmująca się statutowo ochroną dóbr kultury
+uznanych za pomnik historii, A06 – samorządowa jednostka organizacyjna – jednostka budżetowa, A07 – samorządowa jednostka organizacyjna – zakład
+budżetowy, A08 – samorządowa jednostka organizacyjna – gospodarstwo pomocnicze, A09 – samorządowa jednostka organizacyjna – instytucja kultury,
+A10 – samorządowa jednostka organizacyjna – jednostka organizacyjna zajmująca się statutowo ochroną dóbr kultury uznanych za pomnik historii, A11 –
+inna jednostka organizacyjna zajmująca się statutowo ochroną dóbr kultury uznanych za pomnik historii,
+Pracodawcy, o których mowa w art. 21 ust. 2b ustawy, wpisują: B01 – uczelnia publiczna, B02 − uczelnia niepubliczna, B03 – publiczna wyższa szkoła
+zawodowa, B04 – niepubliczna wyższa szkoła zawodowa, B05 – szkoła publiczna, B06 ‒ szkoła niepubliczna, B07 – publiczna placówka opiekuńczo-wychowawcza, B08 – niepubliczna placówka opiekuńczo-wychowawcza, B09 ‒ publiczna placówka resocjalizacyjna, B10 – niepubliczna placówka
+resocjalizacyjna, B11 – zakład kształcenia nauczycieli, B12 – publiczny żłobek, B13 ‒ niepubliczny żłobek, B14 – regionalna placówka opiekuńczo-terapeutyczna, B15 – interwencyjny ośrodek preadopcyjny, B16 – klub dziecięcy, B17 – publiczne przedszkole, B18 – niepubliczne przedszkole, B19 –
+publiczne inne formy wychowania przedszkolnego, B20 – niepubliczne inne formy wychowania przedszkolnego,
+Pracodawcy, o których mowa w art. 21 ust. 2e ustawy, wpisują: E01 – publiczna jednostka organizacyjna niedziałająca w celu osiągnięcia zysku, której
+wyłącznym przedmiotem prowadzonej działalności jest rehabilitacja społeczna i lecznicza osób niepełnosprawnych, E02 – publiczna jednostka
+organizacyjna niedziałająca w celu osiągnięcia zysku, której wyłącznym przedmiotem prowadzonej działalności jest edukacja osób niepełnosprawnych,
+E03 ‒ publiczna jednostka organizacyjna niedziałająca w celu osiągnięcia zysku, której wyłącznym przedmiotem prowadzonej działalności jest opieka nad
+osobami niepełnosprawnymi, E04 – niepubliczna jednostka organizacyjna niedziałająca w celu osiągnięcia zysku, której wyłącznym przedmiotem
+prowadzonej działalności jest rehabilitacja społeczna i lecznicza osób niepełnosprawnych, E05 – hospicjum, E06 – dom pomocy społecznej,
+E07 ‒ niepubliczna jednostka organizacyjna niedziałająca w celu osiągnięcia zysku, której wyłącznym przedmiotem prowadzonej działalności jest edukacja
+osób niepełnosprawnych, E08 – niepubliczna jednostka organizacyjna niedziałająca w celu osiągnięcia zysku, której wyłącznym przedmiotem prowadzonej
+działalności jest opieka nad osobami niepełnosprawnymi, E09 – zakład opiekuńczo-leczniczy,
+Pozostali pracodawcy wpisują: ZZZ – inny pracodawca, podmiot lub inna osoba.
+Drugi znak dotyczy uzupełniającego typu pracodawcy: 1 – podmiot publiczny w rozumieniu art. 3 ustawy z dnia 19 lipca 2019 r. o zapewnianiu dostępności
+osobom ze szczególnymi potrzebami (Dz. U. z 2022 r. poz. 2240), 2 – podmiot inny niż publiczny realizujący zadanie finansowane z udziałem środków
+publicznych lub zamówienie publiczne, 3 – niewymieniony w 1 ani 2 przedsiębiorca lub organizacje pozarządowe, o których mowa w art. 3 ust. 2 ustawy
+z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie (Dz. U. z 2023 r. poz. 571), 0 – inny pracodawca.
+Proszę wpisać 1 – w przypadku jednostki organizacyjnej, o której mowa w art. 2 pkt 1 ustawy z dnia 5 września 2016 r. o szczególnych zasadach
+rozliczeń podatku od towarów i usług oraz dokonywania zwrotu środków publicznych przeznaczonych na realizację projektów finansowanych z udziałem
+środków pochodzących z budżetu Unii Europejskiej lub od państw członkowskich Europejskiego Porozumienia o Wolnym Handlu przez jednostki samorządu
+terytorialnego (Dz. U. z 2018 r. poz. 280), 2 – w przypadku wydzielonej jednostki organizacyjnej wchodzącej w skład innych podmiotów, 0 ‒ w przypadku
+innej jednostki.
+Kod stanu pracodawcy składa się z trzech znaków. Pierwszy dotyczy stanu, w którym znajduje się pracodawca: 1 – w likwidacji,
+2 − w upadłości obejmującej likwidację majątku upadłego, 3 – w upadłości z możliwością zawarcia układu, 0 – inny. Drugi znak dotyczy tego, czy stan ten
+powstał w okresie z poz. 3: 0 – nie, 1 – tak. Trzeci znak dotyczy tego, czy stan ten dobiegł końca w okresie z poz. 3: 0 – nie, 1 – tak.
+Proszę wpisać pełne, siedmiocyfrowe oznaczenie gminy, na obszarze której pracodawca ma odpowiednio siedzibę lub ostatnie miejsce zamieszkania –
+zgodnie z rozporządzeniem Rady Ministrów z dnia 15 grudnia 1998 r. w sprawie szczegółowych zasad prowadzenia, stosowania i udostępniania krajowego
+rejestru urzędowego podziału terytorialnego kraju oraz związanych z tym obowiązków organów administracji rządowej i jednostek samorządu terytorialnego
+(Dz. U. poz. 1031, z późn. zm.). Identyfikatory terytorialne gmin dostępne są na stronie internetowej Głównego Urzędu Statystycznego.
+
+Dziennik Ustaw
+
+– 29 –
+
+Poz. 995
+
+Kod statusu pracodawcy składa się z trzech znaków. Pierwszy znak dotyczy przynależności pracodawcy do podmiotów otwartego lub chronionego
+rynku pracy: 1 – pracodawca prowadzący zakład pracy chronionej, 2 – zakład aktywności zawodowej, 3 – organizator zakładu aktywności zawodowej
+będący pracodawcą pracowników zatrudnionych w zakładzie aktywności zawodowej, 0 – inny pracodawca. Jeżeli przynależność pracodawcy
+do jednej z grup oznaczonych kodami 1–3 uległa zmianie w trakcie okresu sprawozdawczego, to proszę podać kod ostatniej przynależności pracodawcy.
+Drugi znak dotyczy tego, czy status ten został nabyty z dniem przypadającym w okresie z poz. 3: 0 – nie, 1 – tak. Trzeci znak dotyczy tego, czy status
+o kodzie 1, 2 lub 3 został utracony z dniem przypadającym w okresie z poz. 3: 0 – nie, 1 – tak.
+Proszę wpisać datę wydania ostatniej decyzji dotyczącej statusu zakładu pracy chronionej lub zakładu aktywności zawodowej, jeżeli drugi lub trzeci
+znak kodu z poz. 30 to 1. Proszę wpisać datę w formacie: rok-miesiąc-dzień.
+
+Proszę wypełnić poz. 32, jeżeli drugi znak kodu z poz. 30 to 1. Proszę wpisać datę w formacie: rok-miesiąc-dzień.
+
+Proszę wypełnić poz. 33, jeżeli trzeci znak kodu z poz. 30 to 1. Proszę wpisać datę w formacie: rok-miesiąc-dzień.
+
+Kod dysponowania zakładowym funduszem składa się z trzech znaków. Pierwszy znak dotyczy bycia dysponentem zakładowego funduszu:
+1 ‒ dysponent zakładowego funduszem aktywności, 2 – dysponent zakładowego funduszu rehabilitacji osób niepełnosprawnych, 0 – pracodawca niebędący
+dysponentem zakładowego funduszu aktywności ani zakładowego funduszu rehabilitacji osób niepełnosprawnych. Jeżeli przynależność pracodawcy
+do jednej z grup oznaczonych kodami 1 lub 2 uległa zmianie w trakcie okresu sprawozdawczego, to proszę podać kod ostatniej przynależności pracodawcy.
+Drugi znak dotyczy tego, czy stan oznaczony kodem 1 lub 2 w pierwszym znaku w tej pozycji powstał w dniu przypadającym w okresie z poz. 3: 0 – nie,
+1 – tak. Trzeci znak dotyczy tego, czy stan oznaczony kodem 1 lub 2 w pierwszym znaku w tej pozycji zakończył się z dniem przypadającym w okresie
+z poz. 3: 0 – nie, 1 – tak.
+
+Kod przynależności pracodawcy do beneficjentów pomocy publicznej składa się z dwóch znaków. Pierwszy znak dotyczy zakresu podlegania zasadom
+pomocy publicznej: 1 – pracodawca jest podmiotem pomocy publicznej w całości, 2 – pracodawca jest podmiotem pomocy publicznej w części, 0 –
+pracodawca nie jest podmiotem pomocy publicznej. Drugi znak dotyczy możliwości stosowania szczególnych rozwiązań w związku z sytuacją ekonomiczną
+pracodawcy: 1 – pracodawca będący podmiotem pomocy publicznej jest w trudnej sytuacji ekonomicznej i spełnia warunki określone w Sekcji 3.1
+komunikatu Komisji – Tymczasowe ramy środków pomocy państwa w celu wsparcia gospodarki w kontekście trwającej epidemii COVID-19 (2020/C 91 I/01)
+(Dz. Urz. UE C 91I z 20.03.2020, str. 1, ze zm.), 2 – pracodawca będący podmiotem pomocy publicznej jest w trudnej sytuacji ekonomicznej i nie spełnia
+warunków określonych w Sekcji 3.1 komunikatu Komisji, 3 – pracodawca nie jest w trudnej sytuacji ekonomicznej, 0 ‒ pracodawca nie jest podmiotem
+pomocy publicznej.
+
+Kod statusu przedsiębiorstwa społecznego pracodawcy składa się z trzech znaków.
+
+Pierwszy znak dotyczy przynależności do przedsiębiorstw społecznych przez pracodawców – podmioty ekonomii społecznej (P1-P8) lub pracodawców
+– organizatorów i tworzących podmioty ekonomii społecznej (O1-O4) lub nieposiadania statusu przedsiębiorstwa społecznego (XX): P1 – spółdzielnia
+socjalna, P2 – spółdzielnia inwalidów, P3 – spółdzielnia niewidomych, inna spółdzielnia pracy, P4 – spółdzielnia produkcji rolnej, P5 – organizacja
+pozarządowa, o której mowa w art. 3 ust. 2 ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie, niebędąca partią
+polityczną, europejską partią polityczną, związkiem zawodowym i organizacją pracodawców, samorządem zawodowym, fundacją utworzoną przez partie
+polityczne i europejską fundacją polityczną), P6 – osoba prawna lub jednostka organizacyjna działająca na podstawie przepisów o stosunku Państwa do
+kościołów i związków wyznaniowych oraz o gwarancjach wolności sumienia i wyznania, której cele statutowe obejmują prowadzenie działalności pożytku
+publicznego, P7 – stowarzyszenie jednostek samorządu terytorialnego, P8 – spółka akcyjna, spółka z ograniczoną odpowiedzialnością lub klub sportowy
+będący spółką działającą na podstawie przepisów ustawy z dnia 25 czerwca 2010 r. o sporcie (Dz. U. z 2022 r. poz. 1599, z późn. zm.), jeżeli nie działa
+w celu osiągnięcia zysku oraz przeznacza całość dochodu na realizację celów statutowych oraz nie przeznacza zysku do podziału między swoich
+udziałowców, akcjonariuszy i pracowników, O1 – organizator zakładu aktywności zawodowej, O2 – organizator warsztatu terapii zajęciowej, O3 – instytucja
+tworząca centrum integracji społecznej, O4 – podmiot prowadzący klub integracji społecznej, XX – pracodawca nieposiadający statusu przedsiębiorstwa
+społecznego. Jeżeli przynależność pracodawcy do jednej z grup oznaczonych kodami P1–O4 uległa zmianie w trakcie okresu sprawozdawczego, to proszę
+podać kod ostatniej przynależności pracodawcy.
+Drugi znak dotyczy tego, czy status o kodzie innym niż XX został nabyty z dniem przypadającym w okresie z poz. 3: 0 – nie, 1 – tak.
+Trzeci znak dotyczy tego, czy status o kodzie innym niż XX został utracony z dniem przypadającym w okresie z poz. 3: 0 – nie, 1 – tak.
+Pierwszy znak poz. 36 - XX w przypadku składania deklaracji DEK-Z za okresy sprawozdawcze do sierpnia 2022 r. włącznie.
+
+Proszę wypełnić poz. 37, jeżeli drugi znak kodu z poz. 36 to 1. Proszę wpisać datę w formacie: rok-miesiąc-dzień.
+
+Proszę wypełnić poz. 38, jeżeli trzeci znak kodu z poz. 36 to 1. Proszę wpisać datę w formacie: rok-miesiąc-dzień.
+
+Proszę wpisać kod odpowiadający formie prawnej pracodawcy: 1A – przedsiębiorstwo państwowe, 1B – jednoosobowa spółka Skarbu Państwa, 1C –
+jednoosobowa spółka jednostki samorządu terytorialnego, w rozumieniu przepisów o gospodarce komunalnej, 1D – spółka akcyjna albo spółka
+z ograniczoną odpowiedzialnością, w stosunku do których Skarb Państwa, jednostka samorządu terytorialnego, przedsiębiorstwo państwowe
+lub jednoosobowa spółka Skarbu Państwa są podmiotami, które posiadają uprawnienia takie jak przedsiębiorcy dominujący w rozumieniu przepisów
+o ochronie konkurencji i konsumentów, 2 – pracodawca nienależący do kategorii określonych kodem od 1A do 1D.
+
+Proszę wpisać kod szczególnej formy prawnej określony w przepisach dotyczących sposobu i metodologii prowadzenia i aktualizacji rejestru podmiotów
+gospodarki narodowej.
+Forma własności jest określana na podstawie procentowego udziału własności, zgodnie z przepisami dotyczącymi sposobu i metodologii prowadzenia
+i aktualizacji krajowego rejestru urzędowego podmiotów gospodarki narodowej. Proszę podać kolejno odpowiednie kody odpowiadające własności: 1 –
+Skarbu Państwa, 2 – państwowych osób prawnych, 3 – jednostek samorządu terytorialnego, 4 – krajowych osób fizycznych, 5 ‒ pozostałych krajowych
+jednostek prywatnych, 6 – osób zagranicznych.
+Proszę podać odpowiedni kod. Kod 0 – mikroprzedsiębiorca, kod 1 – przedsiębiorca mały, kod 2 – przedsiębiorca średni, kod 3 – inny przedsiębiorca,
+kod 4 – pracodawca niebędący przedsiębiorcą. Proszę ustalić wielkość przedsiębiorcy zgodnie ze wspólnotową definicją mikroprzedsiębiorstw, małych
+i średnich przedsiębiorstw obowiązującą w okresie z poz. 3.
+Proszę wpisać numer, o ile jego nadanie wynika z przepisów prawa. Proszę wpisać klasę rodzaju działalności zgodnie z rozporządzeniem Rady
+Ministrów z dnia 24 grudnia 2007 r. w sprawie Polskiej Klasyfikacji Działalności (PKD) (Dz. U. poz. 1885, z późn. zm.).
+
+Dotyczy także organów wydających koncesje, zezwolenia, pozwolenia.
+
+Nazwa rejestru lub ewidencji, w których pracodawca jest zarejestrowany, np. Krajowy Rejestr Sądowy, Centralna Ewidencja i Informacja o Działalności
+Gospodarczej.
+
+Informacja miesięczna o zatrudnieniu osób niepełnosprawnych, o zatrudnieniu i kształceniu osób niepełnosprawnych lub o działalności na rzecz osób
+niepełnosprawnych składana na podstawie art. 21 ust. 2f ustawy.
+
+Proszę wpisać datę w formacie: rok-miesiąc.
+
+Dziennik Ustaw
+
+– 30 –
+
+Poz. 995
+
+Proszę wpisać kod pierwszego obowiązku sprawozdawczego: D1 – jeżeli pierwszym obowiązkiem sprawozdawczym była deklaracja DEK-1-0, DEK-1-a
+lub DEK-1-b, D2 – jeżeli pierwszym obowiązkiem sprawozdawczym była deklaracja DEK-W, D3 – jeżeli pierwszym obowiązkiem sprawozdawczym była
+deklaracja DEK-2-a, D4 – jeżeli pierwszym obowiązkiem sprawozdawczym była deklaracja DEK-2-b, D5 – jeżeli pierwszym obowiązkiem sprawozdawczym
+była deklaracja DEK-2-u, I1 – jeżeli pierwszym obowiązkiem sprawozdawczym była informacja INF 1 składana w związku z korzystaniem ze zwolnienia
+z wpłat, I2 – jeżeli pierwszym obowiązkiem sprawozdawczym była informacja INF 1 składana w związku ze spełnianiem warunków określonych w art. 22
+ust. 1 ustawy przez przedsiębiorstwa społeczne, I3 – jeżeli pierwszym obowiązkiem sprawozdawczym była informacja INF 1 składana w związku ze
+spełnianiem warunków określonych w art. 22 ust. 1 ustawy przez zakłady aktywności zawodowej.
+Proszę wpisać dane osoby uprawnionej lub upoważnionej do reprezentowania pracodawcy w przypadku wypełniania deklaracji przez tę osobę, a nie
+osobiście przez pracodawcę.
+Podpis osoby z poz. 53, a w przypadku niewypełnienia poz. 53 – podpis pracodawcy. Po podpisaniu deklaracji podpisem elektronicznym poz. 54 jest
+wypełniana automatycznie imieniem i nazwiskiem osoby, która użyła tego podpisu.

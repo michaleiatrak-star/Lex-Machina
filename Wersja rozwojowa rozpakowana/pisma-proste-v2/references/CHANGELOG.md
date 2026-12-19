@@ -1,5 +1,6 @@
 # CHANGELOG — pisma-proste-v2
 
+- 2.42 (2026-12-19): M-WZORY: JUR:wzory-urzedowe przy wzorze urzędowym lub formularzu
 - 2.41 (2026-12-18): F-244: RT-9 weryfikacja rozlozona twierdzen ryzykownych (rejestr_twierdzen.py lista/werdykty, kontrola dowodu weryfikatora w aktach, aktualnosc werdyktow); inicjaly nie dziela zdan; pomiar na historii pisma i czystej probie
 - 2.40 (2026-12-18): F-243: MOD-REJESTR-TWIERDZEN RT-0..RT-8 i narzedzie rejestr_twierdzen.py (cytaty, regresja wersji, przyznania w sprawach rownoleglych, pochodzenie faktow, role); karta orzeczenia, wiersz RT w ST-FINAL, recenzja kazdej wersji
 - 2.39 (2026-12-16): Migracja PL (E4): normy z narzędzi wykonawczych do prawo-polskie-moduly-v1 (klucze JUR), korekty merytoryczne wg t.j. ELI 2026-12-16

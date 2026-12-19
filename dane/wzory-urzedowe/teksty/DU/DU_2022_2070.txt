@@ -1,0 +1,6798 @@
+ŹRÓDŁO: Dz.U. 2022 poz. 2070 (ELI DU/2022/2070) - tekst jednolity; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2022/2070/text.pdf
+SHA-256 PDF: 30d18c8133b0fb26d376467b35e28ce9b7e429c874fb4eee5f577e134ac173dd
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2022/2070; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 10 października 2022 r.
+Poz. 2070
+OBWIESZCZENIE
+MINISTRA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI
+z dnia 5 września 2022 r.
+w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Spraw Wewnętrznych i Administracji
+w sprawie określenia wzorów i sposobu wypełniania formularzy
+stosowanych przy wykonywaniu obowiązku meldunkowego
+1. Na podstawie art. 16 ust. 3 ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych
+aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst rozporządzenia Ministra Spraw Wewnętrznych i Administracji z dnia 13 grudnia 2017 r. w sprawie określenia wzorów i sposobu
+wypełniania formularzy stosowanych przy wykonywaniu obowiązku meldunkowego (Dz. U. poz. 2411), z uwzględnieniem
+zmian wprowadzonych rozporządzeniem Ministra Spraw Wewnętrznych i Administracji z dnia 21 maja 2020 r. zmieniającym rozporządzenie w sprawie określenia wzorów i sposobu wypełniania formularzy stosowanych przy wykonywaniu
+obowiązku meldunkowego (Dz. U. poz. 930).
+2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity rozporządzenia nie obejmuje § 2 rozporządzenia
+Ministra Spraw Wewnętrznych i Administracji z dnia 21 maja 2020 r. zmieniającego rozporządzenie w sprawie określenia
+wzorów i sposobu wypełniania formularzy stosowanych przy wykonywaniu obowiązku meldunkowego (Dz. U. poz. 930),
+który stanowi:
+„§ 2. Rozporządzenie wchodzi w życie z dniem 28 maja 2020 r.”.
+Minister Spraw Wewnętrznych i Administracji: wz. P. Szefernaker
+
+Dziennik Ustaw
+
+Poz. 2070
+Załącznik do obwieszczenia Ministra Spraw Wewnętrznych
+i Administracji z dnia 5 września 2022 r. (Dz. U. poz. 2070)
+
+ROZPORZĄDZENIE
+MINISTRA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI 1)
+z dnia 13 grudnia 2017 r.
+w sprawie określenia wzorów i sposobu wypełniania formularzy stosowanych
+przy wykonywaniu obowiązku meldunkowego
+Na podstawie art. 39 ust. 1 ustawy z dnia 24 września 2010 r. o ewidencji ludności (Dz. U. z 2022 r. poz. 1191) zarządza się,
+co następuje:
+§ 1. Rozporządzenie określa:
+
+wzór i sposób wypełniania formularza zgłoszenia pobytu stałego;
+
+wzór i sposób wypełniania formularza zgłoszenia pobytu czasowego;
+
+wzór i sposób wypełniania formularza zgłoszenia wymeldowania z miejsca pobytu stałego;
+
+wzór i sposób wypełniania formularza zgłoszenia wymeldowania z miejsca pobytu czasowego;
+
+wzór i sposób wypełniania formularza zgłoszenia wyjazdu poza granice Rzeczypospolitej Polskiej;
+
+wzór i sposób wypełniania formularza zgłoszenia powrotu z wyjazdu poza granice Rzeczypospolitej Polskiej;
+
+wzór zaświadczenia o zameldowaniu na pobyt stały;
+
+wzór zaświadczenia o zameldowaniu na pobyt czasowy.
+§ 2. 1. Wzór formularza zgłoszenia pobytu stałego jest określony w załączniku nr 1 do rozporządzenia.
+2. Wzór formularza zgłoszenia pobytu czasowego jest określony w załączniku nr 2 do rozporządzenia.
+
+3. Wzór formularza zgłoszenia wymeldowania z miejsca pobytu stałego jest określony w załączniku nr 3 do rozporządzenia.
+4. Wzór formularza zgłoszenia wymeldowania z miejsca pobytu czasowego jest określony w załączniku nr 4 do rozporządzenia.
+5. Wzór formularza zgłoszenia wyjazdu poza granice Rzeczypospolitej Polskiej jest określony w załączniku nr 5 do
+rozporządzenia.
+6. Wzór formularza zgłoszenia powrotu z wyjazdu poza granice Rzeczypospolitej Polskiej trwającego dłużej niż 6 miesięcy
+jest określony w załączniku nr 6 do rozporządzenia.
+7. Wzór zaświadczenia o zameldowaniu na pobyt stały jest określony w załączniku nr 7 do rozporządzenia.
+8. Wzór zaświadczenia o zameldowaniu na pobyt czasowy jest określony w załączniku nr 8 do rozporządzenia.
+§ 3. Formularze, o których mowa w § 2, wypełnia się w języku polskim.
+§ 4. 1. Osoba dokonująca zgłoszenia wypełnia formularz kolorem niebieskim lub czarnym, drukowanymi literami.
+2. Formularz może być sporządzony przez pracownika organu gminy w postaci wydruku z systemu teleinformatycznego,
+w obecności osoby dokonującej zgłoszenia na podstawie danych zawartych w rejestrze PESEL oraz podanych przez tę osobę.
+
+Minister Spraw Wewnętrznych i Administracji kieruje działem administracji rządowej – sprawy wewnętrzne, na podstawie § 1 ust. 2
+pkt 2 rozporządzenia Prezesa Rady Ministrów z dnia 18 listopada 2019 r. w sprawie szczegółowego zakresu działania Ministra
+Spraw Wewnętrznych i Administracji (Dz. U. poz. 2264).
+
+Dziennik Ustaw
+
+Poz. 2070
+
+3. Potwierdzenia wiarygodności danych zamieszczonych na formularzu sporządzanym w postaci, o której mowa w ust. 1
+i 2, dokonuje własnoręcznym podpisem osoba zgłaszająca.
+4. Potwierdzenia faktu pobytu osoby, której zgłoszenie dotyczy, pod wskazanym adresem, na formularzach, o których
+mowa w § 2 ust. 1 i 2, dokonuje własnoręcznym podpisem właściciel lub inny podmiot dysponujący tytułem prawnym do
+lokalu.
+5. Potwierdzenia przyjęcia zgłoszenia na formularzach, o których mowa w § 2, składanych w formie dokumentu papierowego dokonuje własnoręcznym podpisem pracownik organu gminy przyjmujący zgłoszenie.
+§ 5. Rozporządzenie wchodzi w życie z dniem 1 stycznia 2018 r.2)
+
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Spraw Wewnętrznych i Administracji z dnia 29 września
+2011 r. w sprawie określenia wzorów i sposobu wypełniania formularzy stosowanych przy wykonywaniu obowiązku meldunkowego
+(Dz. U. z 2015 r. poz. 1852 oraz z 2017 r. poz. 1241), które na podstawie art. 4 ustawy z dnia 27 października 2017 r. o zmianie
+ustawy o ewidencji ludności (Dz. U. poz. 2286) utraciło moc z dniem wejścia w życie niniejszego rozporządzenia.
+
+Dziennik Ustaw
+
+Poz. 2070
+
+Załączniki do rozporządzenia Ministra Spraw Wewnętrznych i Administracji
+z dnia 13 grudnia
+2017 r. (Dz.
+U. z 2022 r. poz.
+2070)
+Załączniki
+do rozporządzenia
+Ministra
+Spraw Wewnętrznych
+
+Rzeczpospolita
+Rzeczpospolita
+Polska
+
+i Administracji z dniaEL/ZPS/1
+21 maja 2020 r. (poz. 930)
+
+Polska
+Rzeczpospolita
+Rzeczpospolita
+Polska
+
+EL/ZPS/1
+
+WZÓR
+WZÓR
+
+Załącznik nr3)13)
+
+Załącznik nr 1
+
+EL/ZPS/1
+EL/ZPS/1
+
+Polska
+
+=JÊRV]HQLHSRE\WXstałego/ Permanent residence registra�on form
+=JÊRV]HQLHSRE\WXstałego
+/ Permanent
+registra�on form
+,QVWUXNFMDZ\SHÊQLDQLDZNURNDFK
+Instruc�on
+for comple�on in �residence
+steps
+,QVWUXNFMDZ\SHÊQLDQLDZNURNDFK
+Instruc�on
+for comple�on in �residence
+steps
+=JÊRV]HQLHSRE\WXstałego
+/ Permanent
+registra�on form
+1. Instruc�on
+=JÊRV]HQLHSRE\WXstałego
+/ Permanent
+registra�on
+form
+:<3(Ñ1,$-:,(/.,0,/,7(5$0,
+ILOO,1&$3,7$//(77(56
+,QVWUXNFMDZ\SHÊQLDQLDZNURNDFK
+for comple�on in �residence
+steps
+1. Instruc�on
+:<3(Ñ1,$-:,(/.,0,/,7(5$0,
+ILOO,1&$3,7$//(77(56
+,QVWUXNFMDZ\SHÊQLDQLDZNURNDFK
+for comple�on in � steps
+Mark selec�on bo�es with
+OXEor
+1. 3RODZ\ERUX]D]QDF]DM
+:<3(Ñ1,$-:,(/.,0,/,7(5$0,
+ILOO,1&$3,7$//(77(56
+OXEor
+2. 3RODZ\ERUX]D]QDF]DM Mark selec�on bo�es with
+:<3(Ñ1,$-:,(/.,0,/,7(5$0,Complete
+ILOO,1&$3,7$//(77(56
+ :\SHÊQLDMNRORUHPF]DUQ\POXEQLHELHVNLP
+in black or blue
+Mark
+selec�on
+bo�es
+with
+or or blue
+3RODZ\ERUX]D]QDF]DM
+ :\SHÊQLDMNRORUHPF]DUQ\POXEQLHELHVNLPCompleteOXE
+in black
+OXEor
+2. 3RODZ\ERUX]D]QDF]DM Mark selec�on bo�es with
+ :\SHÊQLDMNRORUHPF]DUQ\POXEQLHELHVNLPComplete in black or blue
+1. 'DQHRVRE\NWµUHMGRW\F]\]JÊRV]HQLH�etails of the person to whom the applica�on relates
+ :\SHÊQLDMNRORUHPF]DUQ\POXEQLHELHVNLP
+Complete
+in black or blue
+1. 'DQHRVRE\NWµUHMGRW\F]\]JÊRV]HQLH
+�etails of the person to whom the applica�on
+relates
+�azwisko
+1. 'DQHRVRE\NWµUHMGRW\F]\]JÊRV]HQLH
+�etails of the person to whom the applica�on relates
+Surname
+�azwisko
+Surname
+1. 'DQHRVRE\NWµUHMGRW\F]\]JÊRV]HQLH
+�etails of the person to whom the applica�on relates
+�azwisko
+Imię
+(imiona)
+Surname
+�ame
+(names)
+Imię
+(imiona)
+�azwisko
+�ameSurname
+(names)
+
+Imię
+(imiona)
+Numer PESEL (o ile
+zosta�
+nadany)
+�ame
+(names)
+number
+(ifzosta�
+it was
+issued)
+NumerPESEL
+PESEL
+(o ile
+nadany)
+Imię
+(imiona)
+PESEL number (if�ame
+it was(names)
+issued)
+
+Numer PESEL (oKraj
+ile zosta�
+nadany)
+urodzenia
+PESEL number (if it was issued)
+
+Country
+of birth
+urodzenia
+Numer PESEL (oKraj
+zosta�
+nadany)
+birth
+PESEL number Country
+(if it was of
+issued)
+
+Kraj urodzenia
+Kraj poprzedniego
+miejsca
+Country of birth
+zamieszkania
+Kraj
+urodzenia
+Kraj poprzedniego
+miejsca
+Country of the previous place
+of residence
+zamieszkania
+Country
+of birth
+Kraj
+poprzedniego
+miejsca
+Country of the previous place of residence
+zamieszkania
+Kraj poprzedniego miejsca
+Country of the previous place of residence
+zamieszkania
+Data urodzenia
+Country of the previous place of residence
+�ate of birth
+Data urodzenia
+�ate of birth
+
+Data urodzenia
+Miejsce urodzenia
+�ate of birth
+Data urodzenia
+of birth
+Miejsce Place
+urodzenia
+�ate of birth
+Place of birth
+
+Miejsce urodzenia
+
+Wypełnij, jHÐOLQLHPDV]QXPHUX3(6(/: &RPSOHWHLI\RXGRQRWKDYHD3(6(/QXPEHU :
+Wypełnij, jHÐOLQLHPDV]QXPHUX3(6(/: &RPSOHWHLI\RXGRQRWKDYHD3(6(/QXPEHU :
+
+&RPSOHWHLI\RXGRQRWKDYHD3(6(/QXPEHU :
+Wypełnij, –
+jHÐOLQLHPDV]QXPHUX3(6(/:
+L GGPPUUUUGGPP\\\\
+Wypełnij, jHÐOLQLHPDV]QXPHUX3(6(/: &RPSOHWHLI\RXGRQRWKDYHD3(6(/QXPEHU :
+L GGPPUUUU
+GGPP\\\\
+
+GGPPUUUU
+GGPP\\\\
+
+GGPPUUUUGGPP\\\\
+
+Place of
+birth
+2. Dane kontaktowe
+osoby,
+której dotyczy zgłoszenie / Contact details of the person to whom the application relates
+Miejsce urodzenia
+2. Dane kontaktowe
+osoby,
+której dotyczy zgłoszenie / Contact details of the person to whom the application relates
+Place of
+birth
+
+Numer
+komórkowego
+Danetelefonu
+kontaktowe
+osoby, której dotyczy zgłoszenie / Contact details of the person to whom the application relates
+Mobile
+phone number
+Numer telefonu
+komórkowego
+
+2. Dane kontaktowe
+osoby, której
+dotyczy
+/ Contact
+of w
+personmeldunkowej.
+to whom the/ Providing
+application
+relates
+Numer
+nie jestzgłoszenie
+obowiązkowy,
+ale ułatwidetails
+kontakt
+sprawie
+the number
+is optional, but it
+Mobile phone number
+Numer telefonu komórkowego
+
+Mobile phone number
+
+Numer
+telefonu
+Adres
+pocztykomórkowego
+elektronicznej
+Mobile
+phone
+Email number
+address
+Adres poczty
+elektronicznej
+
+will facilitate contacting you in matters regarding residence registraction.
+Numer
+nie jest obowiązkowy, ale ułatwi kontakt w sprawie meldunkowej. / Providing the number is optional, but it
+will facilitate contacting you in matters regarding residence registraction.
+
+Adres poczty elektronicznej
+
+Numer nie jest obowiązkowy, ale ułatwi kontakt w sprawie meldunkowej. / Providing the number is optional, but it
+will facilitate contacting you in matters regarding residence registraction.
+/ Providing
+Adres poczty
+obowiązkowy,
+ułatwi
+kontakt w sprawie
+meldunkowej.
+Numer
+nie jestelektronicznej
+obowiązkowy,nie
+alejest
+ułatwi
+kontakt w ale
+sprawie
+meldunkowej.
+/ Providing
+the number is optional,
+but it
+the facilitate
+email address
+is optional,
+it will regarding
+facilitate contacting
+you in matters regarding residence registraction.
+will
+contacting
+you inbut
+matters
+residence registraction.
+Adres
+poczty
+elektronicznej
+jest obowiązkowy,
+ale ułatwi kontakt w sprawie meldunkowej. / Providing
+
+Email address
+Adres poczty elektronicznej
+
+Adres poczty elektronicznej nie jest obowiązkowy, ale ułatwi kontakt w sprawie meldunkowej. / Providing
+
+Email address
+
+the email address is optional, but it will facilitate contacting you in matters regarding residence registraction.
+
+Email
+the email
+is optional,
+but it will
+facilitate contacting you
+in matters regarding
+residence
+registraction.
+Wyrażam zgodę
+naaddress
+przekazanie
+doaddress
+rejestru
+danych
+kontaktowych
+imienia,
+nazwiska,
+numeru
+PESEL oraz: /
+Adres poczty elektronicznej nie jest obowiązkowy, ale ułatwi kontakt w sprawie meldunkowej. / Providing
+IWyrażam
+consent tozgodę
+the transfer
+to the contact
+data
+register
+my kontaktowych
+name,
+surname, PESEL
+number
+and:
+na przekazanie
+doaddress
+rejestru
+danych
+imienia,
+nazwiska,
+numeru
+PESEL oraz: /
+the email
+is optional,
+but it will
+facilitate contacting you
+in matters regarding
+residence
+registraction.
+
+I consent to the transfer to the contact data register of my name, surname, PESEL number and:
+Jeśli wyrażasz
+zgodę
+przekazaniedo
+danych,
+zaznacz
+co najmniej
+jedno pole
+wyboru.nazwiska,
+/ If you consentnumeru
+to the transfer
+of data, oraz:
+mark at least
+Wyrażam
+zgodę
+na na
+przekazanie
+rejestru
+danych
+kontaktowych
+imienia,
+PESEL
+one checkbox.
+I consent
+to the zgodę
+transfer
+toprzekazanie
+the contactdanych,
+data register
+of co
+mynajmniej
+name, surname,
+PESEL
+number
+and:
+Jeśli wyrażasz
+zaznacz
+jedno pole
+wyboru.
+/ If you
+consent to the transfer of data, mark at least
+Wyrażam
+zgodę
+przekazanie
+rejestru
+danych
+kontaktowych
+imienia,
+nazwiska,
+numeru
+PESEL
+oraz:
+one checkbox.
+I consent
+to thetelefonu
+transfer
+toprzekazanie
+the contactdanych,
+data register
+of co
+mynajmniej
+name, surname,
+PESEL
+number
+and:
+numeru
+komórkowego
+adresu
+poczty
+elektronicznej
+Jeśli wyrażasz
+zgodę
+zaznacz
+jedno pole
+wyboru.
+/ If you
+consent
+to the transfer of data, mark at least
+one checkbox.
+email address
+mobile
+phone
+number komórkowego
+numeru
+telefonu
+adresu
+poczty
+elektronicznej
+Jeśli wyrażasz zgodę na przekazanie danych, zaznacz co najmniej jedno pole wyboru.
+/ If you consent to the transfer of data, mark at least
+mobile phone number
+
+email address
+
+checkbox.
+Zgodę one
+możesz
+wyrazić
+jedynie,
+jeśli składasz wniosek w swoim imieniu. Przekazanieadresu
+danych
+do rejestru
+danych kontaktowych nie
+numeru
+telefonu
+komórkowego
+poczty
+elektronicznej
+jest obowiązkowe.
+onejeśliumożliwić
+innym w
+podmiotom
+(np. Przekazanie
+urzędom) email
+szybki
+kontakt
+z danych
+tobą celem
+sprawnego
+address
+mobile
+phoneMogą
+number
+Zgodę
+możesz
+wyrazić
+jedynie,
+składasz wniosek
+swoim imieniu.
+danych
+do rejestru
+kontaktowych
+numeru
+telefonu
+komórkowego
+adresu
+poczty
+elektronicznej
+załatwienia
+sprawy
+poinformowania
+działaniach,
+jakie
+podmioty
+podejmują
+twoich
+sprawach.
+Zgodę
+jest obowiązkowe. Mogą one umożliwić innym podmiotom (np. urzędom) szybki kontakt z tobą możesz
+celem wycofać
+sprawnego
+email
+address
+mobile
+phone
+number
+only
+give
+your
+consent,
+submit
+application
+your
+behalf.
+transfer
+data
+contact
+data
+register
+optional.
+They
+każdej
+chwili.
+Zgodę możesz
+wyrazić
+jedynie, jeśli składasz
+wniosek wjakie
+swoim
+imieniu. Przekazanie
+rejestru Zgodę
+danychmożesz
+kontaktowych
+załatwienia
+sprawy
+i poinformowania
+cię o działaniach,
+te podmioty
+podejmują wdanych
+twoichdo
+sprawach.
+wycofaćnie
+used
+byobowiązkowe.
+other entities (e.g. offices)
+to quickly
+contact
+you in order
+to efficiently handle your
+case and
+inform you about thekontakt
+measures, that these entities
+are taking
+regarding
+jestkażdej
+Mogą
+umożliwić
+(np.
+urzędom)
+sprawnego
+/rescind
+You can
+only
+give
+your
+consent,
+if you innym
+submit thepodmiotom
+application on your
+behalf.
+The transferszybki
+of data to the contactzdatatobą
+registercelem
+is optional.
+They can be
+chwili.
+your
+matters.
+your
+consent
+time.
+Zgodę
+możesz
+wyrazić
+jedynie,
+jeśli składasz
+wniosek wjakie
+swoim
+imieniu.
+Przekazanie
+danych
+rejestru
+danychmożesz
+kontaktowych
+used
+by other entities
+(e.g. ioffices)
+to quickly contact
+in order to efficiently
+handle
+your case podejmują
+and inform youwabout
+the measures,
+that Zgodę
+these entities
+are taking
+regarding
+załatwienia
+sprawy
+poinformowania
+cięyou
+o działaniach,
+te podmioty
+twoich
+sprawach.
+wycofać
+jestkażdej
+obowiązkowe.
+Mogą
+oneat any
+umożliwić
+podmiotom (np. urzędom) szybki kontakt z tobą celem sprawnego
+your
+matters.
+You can/rescind
+your
+consent
+time. if you innym
+You can
+only
+give your
+consent,
+submit the application on your behalf. The transfer of data to the contact data register is optional. They can be
+chwili.
+załatwienia
+sprawy
+poinformowania
+cięyou
+o działaniach,
+jakie handle
+te podmioty
+twoich
+sprawach.
+możesz
+wycofać
+used
+by other entities
+(e.g. ioffices)
+to quickly contact
+in order to efficiently
+your case podejmują
+and inform youwabout
+the measures,
+that Zgodę
+these entities
+are taking
+regarding
+your
+matters.chwili.
+You can/rescind
+your
+consent
+at any
+time. if you submit the application on your behalf. The transfer of data to the contact data register is optional. They can be
+You can
+only
+give your
+consent,
+w każdej
+used by other entities (e.g. offices) to quickly contact you in order to efficiently handle your case and inform you about the measures, that these entities are taking regarding
+your matters. You can rescind your consent at any time.
+
+=JÊRV]HQLHSRE\WXstałegoPermanent residence registra�on form
+=JÊRV]HQLHSRE\WXstałegoPermanent residence registra�on form
+
+VWURQD
+VWURQD
+
+Załącznik nr 1 w brzmieniu ustalonym przez § 1 pkt 1 rozporządzenia Ministra Spraw Wewnętrznych i Administracji z dnia 21 maja
+1/32020 r. zmieniaVWURQD
+=JÊRV]HQLHSRE\WXstałego
+residence registra�on
+form
+W brzmieniu
+ustalonym przez
+§ 1 pkt Permanent
+1wrozporządzenia
+i Administracji
+dniawykonywaniu
+21 maja
+2020 r. zmieniającego
+rozporządzenie
+sprawie określeniaMinistra
+wzorów i Spraw
+sposobuWewnętrznych
+wypełniania formularzy
+stosowanychz przy
+VWURQD
+=JÊRV]HQLHSRE\WXstałego
+Permanent
+residence
+registra�on
+form
+meldunkowego
+(Dz. U.
+poz. 930), które
+weszło
+w życie z dniem
+28 maja 2020
+jącego obowiązku
+rozporządzenie
+w sprawie
+określenia
+wzorów
+i sposobu
+wypełniania
+formularzy
+stosowanych przy wykonywaniu
+obowiązku
+meldunkowego (Dz. U. poz. 930), które weszło w życie z dniem 28 maja 2020 r.
+
+Dziennik Ustaw
+
+Poz. 2070
+
+3. 'DQHGR]DPHOGRZDQLDQDSRE\Wstały �etail� o� t�e permanent re�idence
+
+$GUHVQRZHJRPLHMVFDSRE\WXstałego
+�ddre��
+o� t�e new place o� permanent re�idence
+3. 'DQHGR]DPHOGRZDQLDQDSRE\Wstały
+�etail� o� t�e permanent
+re�idence
+Ulica
+
+$GUHVQRZHJRPLHMVFDSRE\WXstałego
+�ddre�� o� t�e new place o� permanent re�idence
+Street
+Numer domu
+Ulica
+House number
+
+��mer lo�al�
+Flat number
+
+Street
+
+Kod pocztowy
+Numer
+domu
+Postal
+code
+
+��mer lo�al�
+
+House number
+
+Flat number
+
+�ie��cowość - dzielnica
+Kod pocztowy
+
+City � City di�trict
+Postal code
+
+Gmina
+�ie��cowość - dzielnica
+Commune
+City � City di�trict
+
+�o�ew�dztwo
+Gmina
+�oi�ode��ip
+Commune
+
+�o�ew�dztwo
+�oi�ode��ip
+
+$XWRPDW\F]QLH]RVWDQLHV]Z\PHOGRZDQ\]GRW\FKF]DVRZHJRPLHMVFDSRE\WXVWDÊHJR<RXU
+previous SHUPDQHQWUHVLGHQFHZLOOEHDXWRPDWLFDOO\GHOHWHG.
+
+4 W\PHOGRZDQLe]PLHMVFDSRE\WXczasowegoC�an�e o� temporary re�idence
+$XWRPDW\F]QLH]RVWDQLHV]Z\PHOGRZDQ\]GRW\FKF]DVRZHJRPLHMVFDSRE\WXVWDÊHJR<RXU
+previous SHUPDQHQWUHVLGHQFHZLOOEHDXWRPDWLFDOO\GHOHWHG.
+
+ZaznaczMHÐOLFKFHV]VLÇZ\PHOGRZDÅ]miejsca SRE\WXczasowegoCheck, LI\RXwishWRGHOHWH\RXUUHJLVWHUHGtemporaryUHVLGHQFH.
+4 W\PHOGRZDQLe]PLHMVFDSRE\WXczasowegoC�an�e o� temporary re�idence
+Check, LI\RXwishWRGHOHWH\RXUUHJLVWHUHGtemporaryUHVLGHQFH.
+ZaznaczMHÐOLFKFHV]VLÇZ\PHOGRZDÅ]miejsca
+SRE\WXczasowego
+5. 1D]ZLVNRLLPLÇSHÊQRPRFQLND
+��rname and �r�t
+name o� t�e pro�y
+
+:\SHÊQLMMHÐOLSHÊQRPRFQLN]JÊDV]DPHOGXQHN&RPSOHWHLIDSUR[\QRWLĆHVWKHUHJLVWUDWLRQ
+RIUHVLGHQFH.
+
+5. 1D]ZLVNRLLPLÇSHÊQRPRFQLND ��rname and �r�t name o� t�e pro�y
+�azwi��o
+Surname
+
+:\SHÊQLMMHÐOLSHÊQRPRFQLN]JÊDV]DPHOGXQHN&RPSOHWHLIDSUR[\QRWLĆHVWKHUHJLVWUDWLRQ
+RIUHVLGHQFH.
+
+�mi�
+�azwi��o
+
+Name
+Surname
+
+�mi�
+Name
+
+6. 2ÐZLDGF]HQLDSRGSLV\ Statements, signatures
+3RWZLHUG]DP×HZ\×HMZ\PLHQLRQDRVREDSU]HE\ZDSRGZVND]DQ\PDGUHVHP/ � �ere�y
+con�rm t�at t�e a�o�e-men�oned per�on �tay� at t�e addre�� pro�ided.
+
+6. 2ÐZLDGF]HQLDSRGSLV\
+�ie��cowość Statements, signatures
+Place
+
+Data
+Date
+�ie��cowość
+Place
+
+3RWZLHUG]DP×HZ\×HMZ\PLHQLRQDRVREDSU]HE\ZDSRGZVND]DQ\PDGUHVHP/ � �ere�y
+con�rm t�at t�e a�o�e-men�oned per�on �tay� at t�e addre�� pro�ided.
+
+GGPPUUUUGGPP\\\\
+
+GGPPUUUUGGPP\\\\
+
+Data
+
+Date
+
+=JÊRV]HQLHSRE\WXstałegoPermanent re�idence re�i�tra�on �orm
+
+VWURQD
+
+=JÊRV]HQLHSRE\WXstałegoPermanent re�idence re�i�tra�on �orm
+
+VWURQD
+
+Dziennik Ustaw
+
+Poz. 2070
+
+��a�n�r���n� ���te�n� p��p��
+��a�����e�a ���a�� ��� �nne��
+p��m��t� ���p�n����e��
+t�t��em pra�n�m �� ���a��
+��a�n�r���n�
+���te�n� p��p��
+�an��r��en �e����e ���nat�re
+��a�����e�a ���a�� ��� �nne��
+�� t�e ��ner �� t�e �at �r a per��n ���
+p��m��t�
+���p�n����e��
+����� a �e�a� �t�e t� t�e �at
+t�t��em pra�n�m �� ���a��
+�an��r��en �e����e ���nat�re
+�� t�e ��ner �� t�e �at �r a per��n ���
+
+2ÐZLDGF]DP×HSRZ\×V]HGDQHVÃSUDZG]LZH / � �ere�� �er��� t�at t�e a���e �n��rma��n
+
+is true and correct.
+
+����� a �e�a� �t�e t� t�e �at
+
+Miejs������
+Place
+
+2ÐZLDGF]DP×HSRZ\×V]HGDQHVÃSUDZG]LZH / � �ere�� �er��� t�at t�e a���e �n��rma��n
+
+is true and correct.
+
+Data
+Miejs������
+
+Date
+Place
+
+GGPPUUUUGGPP\\\\
+
+GGPPUUUUGGPP\\\\
+
+Data
+Date
+��a�n�r���n� ���te�n� podpis
+����� ���a��a���e�
+
+�an��r��en �e����e ���nat�re
+�� t�e applicant
+
+��a�n�r���n� ���te�n� podpis
+����� ���a��a���e�
+�an��r��en �e����e ���nat�re
+�� t�e applicant
+
+6HNFMDGODXU]ÇGQLND�e���n ��r ����a� ��e
+3U]\MÇWR]JÊRV]HQLHSRE\WXstałego / ��e permanent re���en�e re���tra��n ��rm �� �ere��
+
+accepted
+6HNFMDGODXU]ÇGQLND�e���n ��r
+����a� ��e
+Miejs������
+
+Place
+
+Data
+Miejs������
+Date
+
+Place
+
+P�e���� � p��p�� �r���n��a
+Data
+�ea� an� ���nat�re �� t�e ����a�
+
+3U]\MÇWR]JÊRV]HQLHSRE\WXstałego / ��e permanent re���en�e re���tra��n ��rm �� �ere��
+accepted
+
+P�e���� � p��p�� �r���n��a
+
+GGPPUUUUGGPP\\\\
+
+Date
+
+GGPPUUUUGGPP\\\\
+
+�ea� an� ���nat�re �� t�e ����a�
+
+=JÊRV]HQLHSRE\WXstałegoPermanent re���en�e re���tra��n ��rm
+
+VWURQD
+
+=JÊRV]HQLHSRE\WXstałegoPermanent re���en�e re���tra��n ��rm
+
+VWURQD
+
+Dziennik Ustaw
+
+Poz. 2070
+Załącznik nr 24)
+
+Rzeczpospolita
+Rzeczpospolita
+Polska
+Polska
+Rzeczpospolita
+Rzeczpospolita
+Polska
+Polska
+
+EL/ZC/1
+EL/ZC/1
+
+WZÓR
+
+EL/ZC/1
+EL/ZC/1
+
+=JÊRV]HQLHSRE\WXF]DVRZHJR/ Temporary residence registra�on form
+=JÊRV]HQLHSRE\WXF]DVRZHJR/ Temporary residence registra�on form
+,QVWUXNFMDZ\SHÊQLDQLDZNURNDFKInstruc�on for comple�on in � steps
+,QVWUXNFMDZ\SHÊQLDQLDZNURNDFK
+Instruc�on for/comple�on
+in � stepsresidence registra�on form
+=JÊRV]HQLHSRE\WXF]DVRZHJR
+Temporary
+=JÊRV]HQLHSRE\WXF]DVRZHJR
+/ Temporary residence registra�on form
+,QVWUXNFMDZ\SHÊQLDQLDZNURNDFKInstruc�on for comple�on in � steps
+
+:<3(Ñ1,$-:,(/.,0,/,7(5$0,ILOO,1&$3,7$//(77(56
+
+,QVWUXNFMDZ\SHÊQLDQLDZNURNDFK
+for comple�on in � steps
+1. Instruc�on
+:<3(Ñ1,$-:,(/.,0,/,7(5$0,
+ILOO,1&$3,7$//(77(56
+
+:<3(Ñ1,$-:,(/.,0,/,7(5$0,
+ILOO,1&$3,7$//(77(56
+Mark selec�on bo�es with
+OXEor
+2. 3RODZ\ERUX]D]QDF]DM
+Mark selec�on bo�es with
+OXEor
+2. 3RODZ\ERUX]D]QDF]DM
+:<3(Ñ1,$-:,(/.,0,/,7(5$0,
+ILOO,1&$3,7$//(77(56
+:\SHÊQLDMNRORUHPF]DUQ\POXEQLHELHVNLP
+CompleteOXE
+in black
+Mark selec�on bo�es with
+or or blue
+3RODZ\ERUX]D]QDF]DM
+ :\SHÊQLDMNRORUHPF]DUQ\POXEQLHELHVNLPComplete in black
+or blue
+OXEor
+2. 3RODZ\ERUX]D]QDF]DM Mark selec�on bo�es with
+ :\SHÊQLDMNRORUHPF]DUQ\POXEQLHELHVNLPComplete in black or blue
+ :\SHÊQLDMNRORUHPF]DUQ\POXEQLHELHVNLP
+Complete
+in black or blue
+1. 'DQHRVRE\NWµUHMGRW\F]\]JÊRV]HQLH
+�etails of the person to whom the applica�on
+relates
+1. 'DQHRVRE\NWµUHMGRW\F]\]JÊRV]HQLH�etails of the person to whom the applica�on relates
+�azwisko
+1. 'DQHRVRE\NWµUHMGRW\F]\]JÊRV]HQLH
+�etails of the person to whom the applica�on relates
+�azwisko
+Surname
+1. 'DQHRVRE\NWµUHMGRW\F]\]JÊRV]HQLH
+�etails of the person to whom the applica�on relates
+Surname
+�azwisko
+Imię
+(imiona)
+�azwisko
+Surname
+Imię
+(imiona)
+�ame (names)
+Surname
+�ame (names)
+
+Imię (imiona)
+Numer PESEL (o ile
+zosta�
+nadany)
+Imię
+(imiona)
+�ame
+(names)
+NumerPESEL
+PESEL
+(o ile zosta� nadany)
+number (if it was issued)
+�ame (names)
+PESEL number (if it was issued)
+
+Numer PESEL (o ile zosta� nadany)
+Kraj
+urodzenia
+NumerPESEL
+PESEL
+ile(ifzosta�
+number
+wasnadany)
+issued)
+Kraj
+urodzenia
+Country of birth
+PESEL number (if it was issued)
+Country of birth
+
+Kraj urodzenia
+Kraj
+urodzenia
+Country
+of birth
+Data
+urodzenia
+Country
+of birth
+Data urodzenia
+�ate of birth
+�ate of birth
+
+Data urodzenia
+Data urodzenia
+�ate of birth
+Miejsce urodzenia
+�ate of birth
+Miejsce Place
+urodzenia
+of birth
+Place of birth
+
+Miejsce urodzenia
+Miejsce Place
+urodzenia
+of birth
+
+Wypełnij, jHÐOLQLHPDV]QXPHUX3(6(/: &RPSOHWHLI\RXGRQRWKDYHD3(6(/QXPEHU :
+Wypełnij, jHÐOLQLHPDV]QXPHUX3(6(/: &RPSOHWHLI\RXGRQRWKDYHD3(6(/QXPEHU :
+
+&RPSOHWHLI\RXGRQRWKDYHD3(6(/QXPEHU :
+Wypełnij, –
+jHÐOLQLHPDV]QXPHUX3(6(/:
+&RPSOHWHLI\RXGRQRWKDYHD3(6(/QXPEHU :
+Wypełnij,
+jHÐOLQLHPDV]QXPHUX3(6(/:
+L GGPPUUUU
+GGPP\\\\
+L GGPPUUUU
+GGPP\\\\
+
+GGPPUUUUGGPP\\\\
+GGPPUUUUGGPP\\\\
+
+Place of birth
+
+:\SHÊQLMMHÐOLQLHPDV]PLHMVFDSRE\WXVWDÊHJRZ3ROVFH: &RPSOHWH,LI\RXKDYHQRSODFHRISHUPDQHQW UHVLGHQFHLQ3RODQG :
+:\SHÊQLMMHÐOLQLHPDV]PLHMVFDSRE\WXVWDÊHJRZ3ROVFH: &RPSOHWH,LI\RXKDYHQRSODFHRISHUPDQHQW UHVLGHQFHLQ3RODQG :
+
+Country of the place of residence
+
+:\SHÊQLMMHÐOLQLHPDV]PLHMVFDSRE\WXVWDÊHJRZ3ROVFH: &RPSOHWH,LI\RXKDYHQRSODFHRISHUPDQHQW UHVLGHQFHLQ3RODQG :
+:\SHÊQLMMHÐOLQLHPDV]PLHMVFDSRE\WXVWDÊHJRZ3ROVFH: &RPSOHWH,LI\RXKDYHQRSODFHRISHUPDQHQW UHVLGHQFHLQ3RODQG :
+
+Kraj miejsca zamieszkania
+Kraj
+miejsca zamieszkania
+Country of the place of residence
+Kraj miejsca zamieszkania
+Kraj
+miejsca
+zamieszkania
+Country
+of the place
+of residence
+
+2. Dane
+kontaktowe
+osoby, której dotyczy zgłoszenie / Contact details of the person to whom the application relates
+Countrykontaktowe
+of the place of residence
+2. Dane
+osoby, której dotyczy zgłoszenie / Contact details of the person to whom the application relates
+Numer
+komórkowego
+Danetelefonu
+kontaktowe
+osoby, której dotyczy zgłoszenie / Contact details of the person to whom the application relates
+Numer
+telefonu
+komórkowego
+Mobile
+phone number
+2. Dane kontaktowe
+Mobile phoneosoby,
+number której dotyczy zgłoszenie / Contact details of the person to whom the application relates
+Numer telefonu komórkowego
+Mobile
+phone number
+Numer telefonu
+komórkowego
+Mobile
+phone number
+Adres poczty
+elektronicznej
+Adres poczty elektronicznej
+Email address
+Email address
+
+Adres poczty elektronicznej
+Adres poczty elektronicznej
+Email address
+Email address
+
+Numer nie jest obowiązkowy, ale ułatwi kontakt w sprawie meldunkowej. / Providing the number is optional, but it
+Numer
+niecontacting
+jest obowiązkowy,
+ale ułatwi
+kontakt
+w sprawie meldunkowej. / Providing the number is optional, but it
+will
+facilitate
+you in matters regarding
+residence
+registraction.
+will facilitate contacting you in matters regarding residence registraction.
+Numer nie jest obowiązkowy, ale ułatwi kontakt w sprawie meldunkowej. / Providing the number is optional, but it
+will
+facilitate
+you in matters regarding
+residence
+registraction.
+Numer
+niecontacting
+jest obowiązkowy,
+ale ułatwi
+kontakt
+w sprawie meldunkowej. / Providing the number is optional, but it
+Adres
+poczty
+elektronicznej
+jest obowiązkowy,
+ale ułatwi kontakt w sprawie meldunkowej. / Providing
+will
+facilitate
+contacting
+you in matters
+regarding
+residence registraction.
+Adres
+jest obowiązkowy,
+ale ułatwi
+kontakt
+w registraction.
+sprawie meldunkowej. / Providing
+emailpoczty
+address elektronicznej
+is optional, but it will
+facilitate
+contacting you in matters
+regarding
+residence
+the email address is optional, but it will facilitate contacting you in matters regarding residence registraction.
+Adres poczty elektronicznej nie jest obowiązkowy, ale ułatwi kontakt w sprawie meldunkowej. / Providing
+emailpoczty
+address elektronicznej
+is optional, but it will
+facilitate
+contacting you in matters
+regarding
+residence
+Adres
+jest obowiązkowy,
+ale ułatwi
+kontakt
+w registraction.
+sprawie meldunkowej. / Providing
+
+Wyrażam zgodę na przekazanie
+do rejestru danych kontaktowych imienia, nazwiska, numeru PESEL oraz: /
+the email address is optional, but it will facilitate contacting you in matters regarding residence registraction.
+na przekazanie
+dodata
+rejestru
+danych
+imienia,
+nazwiska,
+IWyrażam
+consent tozgodę
+the transfer
+to the contact
+register
+of my kontaktowych
+name, surname, PESEL
+number
+and: numeru PESEL oraz: /
+
+I consent to the transfer to the contact data register of my name, surname, PESEL number and:
+Wyrażam
+zgodę na przekazanie do rejestru danych kontaktowych imienia, nazwiska, numeru PESEL oraz: /
+Jeśli wyrażasz zgodę na przekazanie danych, zaznacz co najmniej jedno pole wyboru. / If you consent to the transfer of data, mark at least
+na na
+przekazanie
+dodanych,
+rejestru
+danych
+kontaktowych
+imienia,
+nazwiska,
+PESEL
+IWyrażam
+consent
+tozgodę
+the zgodę
+transfer
+toprzekazanie
+the contact
+data
+register
+of co
+mynajmniej
+name, surname,
+PESEL
+number
+and:
+Jeśli
+wyrażasz
+zaznacz
+jedno pole
+wyboru.
+/ If you
+consentnumeru
+to the transfer
+of data, oraz:
+mark at least
+checkbox.
+one checkbox.
+I consent
+to the transfer to the contact data register of my name, surname, PESEL number and:
+Jeśli wyrażasz
+zgodę na
+przekazanie danych, zaznacz co najmniej jedno pole wyboru. / If you consent to the transfer of data, mark at least
+numeru telefonu
+komórkowego
+adresu poczty elektronicznej
+checkbox.
+Jeśli
+wyrażasz
+zgodę na
+przekazanie danych, zaznacz co najmniej jedno pole wyboru.
+/ If you consent
+to the transfer of data, mark at least
+numeru telefonu
+komórkowego
+adresu
+poczty
+elektronicznej
+email address
+mobile phone number
+one checkbox.
+mobile phone number
+
+email address
+
+numeru telefonu komórkowego
+adresu poczty elektronicznej
+Zgodę możesz wyrazić jedynie, jeśli składasz wniosek w swoim imieniu. Przekazanie danych do rejestru danych kontaktowych nie
+email
+address
+numeru
+telefonu
+komórkowego
+mobile
+phone
+number
+poczty
+elektronicznej
+Zgodę
+możesz
+wyrazić
+jedynie,
+składasz wniosek
+swoim imieniu.
+danych
+do rejestru
+kontaktowych
+jest obowiązkowe.
+Mogą
+onejeśliumożliwić
+innym w
+podmiotom
+(np. Przekazanie
+urzędom) adresu
+szybki
+kontakt
+z danych
+tobą celem
+sprawnego
+address
+mobile
+phone
+number one umożliwić
+jest obowiązkowe.
+Mogą
+innym podmiotom
+(np. podejmują
+urzędom) email
+szybki
+kontakt
+z Zgodę
+tobą możesz
+celem wycofać
+sprawnego
+załatwienia
+sprawy
+i poinformowania
+cię o działaniach,
+jakie te podmioty
+twoich
+sprawach.
+Zgodę
+możesz
+wyrazić
+jedynie,
+jeśli
+składasz
+wniosek
+swoim
+imieniu.
+Przekazanie
+danych
+rejestru
+danych
+kontaktowych
+załatwienia
+sprawy
+poinformowania
+cię oif działaniach,
+te podmioty
+podejmują
+woftwoich
+sprawach.
+Zgodę
+wycofać
+w każdej chwili.
+/ Youi can
+only give your consent,
+you submit the jakie
+application
+on your behalf.
+The transfer
+data to the
+contact data
+registermożesz
+is optional.
+They can be
+jestkażdej
+Mogą
+umożliwić
+innym
+podmiotom
+(np.
+urzędom)
+zdatathese
+tobą
+celem
+sprawnego
+Zgodę
+możesz
+wyrazić
+jedynie,
+jeśli
+składasz
+swoim
+imieniu.
+Przekazanie
+danych
+danych
+kontaktowych
+/(e.g.
+Youoffices)
+only
+your
+consent,
+if you
+submit
+thew
+application
+your
+behalf.
+transfer
+of datathe
+tokontakt
+the rejestru
+contact
+register
+optional.
+They
+cannie
+chwili.
+used
+byobowiązkowe.
+other
+entities
+togive
+quickly
+contact
+in wniosek
+order
+to efficiently
+handle
+your
+case
+inform
+youszybki
+about
+measures,
+that
+entities
+are taking
+regarding
+załatwienia
+sprawy
+poinformowania
+cięyou
+o działaniach,
+jakie handle
+te podmioty
+twoich
+sprawach.
+możesz
+wycofać
+your
+can rescind
+your consent
+time.
+used
+byobowiązkowe.
+otherYou
+entities
+(e.g. ioffices)
+to quickly
+in order
+to efficiently
+your
+case podejmują
+inform youw
+about
+thekontakt
+measures,
+that
+these
+are taking
+regarding
+jest matters.
+Mogą
+oneat contact
+umożliwić
+innym
+podmiotom
+(np.
+urzędom)
+szybki
+z Zgodę
+tobąentities
+celem
+sprawnego
+your
+matters.
+rescind
+your
+consent
+time.
+każdej
+chwili.
+only
+give
+your
+consent,
+submit
+application
+your
+behalf.
+transfer
+data
+contact
+data
+register
+optional.
+They
+załatwienia sprawy i poinformowania cię o działaniach, jakie te podmioty podejmują w twoich sprawach. Zgodę możesz wycofać be
+used
+by other
+entities/(e.g.
+togive
+quickly
+in order
+to efficiently
+handle
+andThe
+inform
+you about
+that
+these
+entities
+are taking
+regarding
+w każdej
+chwili.
+Youoffices)
+can only
+yourcontact
+consent,
+if you
+submit
+the application
+onyour
+yourcase
+behalf.
+transfer
+of datathe
+to measures,
+the contact
+data
+register
+is optional.
+They
+can be
+your matters. You can rescind your consent at any time.
+used by other entities (e.g. offices) to quickly contact you in order to efficiently handle your case and inform you about the measures, that these entities are taking regarding
+your matters. You can rescind your consent at any time.
+
+=JÊRV]HQLHSRE\WXF]DVRZHJRTemporary residence registra�on form
+=JÊRV]HQLHSRE\WXF]DVRZHJRTemporary residence registra�on form
+
+4) Załącznik nr 2 w brzmieniu ustalonym przez § 1 pkt 2 rozporządzenia, o którym mowa w odnośniku 3.
+
+residence
+registra�on
+form
+W=JÊRV]HQLHSRE\WXF]DVRZHJR
+brzmieniu ustalonym przez § 1 pktTemporary
+2 rozporządzenia,
+o którym
+mowa
+w odnośniku 3.
+=JÊRV]HQLHSRE\WXF]DVRZHJRTemporary residence registra�on form
+
+VWURQD
+VWURQD
+
+VWURQD
+VWURQD
+
+Dziennik Ustaw
+
+Poz. 2070
+
+3. 'DQHGR]DPHOGRZDQLDQDSRE\WF]DVRZ\ �etail� o� t�e temporary re�idence
+
+$GUHVQRZHJRPLHMVFDSRE\WXF]DVRZHJR
+�ddre��
+o� t�e new place o� temporary re�idence
+3. 'DQHGR]DPHOGRZDQLDQDSRE\WF]DVRZ\
+�etail� o� t�e temporary
+re�idence
+Ulica
+
+$GUHVQRZHJRPLHMVFDSRE\WXF]DVRZHJR
+�ddre�� o� t�e new place o� temporary re�idence
+Street
+Numer domu
+Ulica
+House number
+
+��mer lo�al�
+Flat number
+
+Street
+
+Kod pocztowy
+Numer
+domu
+Postal
+code
+
+��mer lo�al�
+
+House number
+
+Flat number
+
+�ie��cowość - dzielnica
+Kod pocztowy
+
+City � City di�trict
+Postal code
+
+Gmina
+�ie��cowość - dzielnica
+Commune
+City � City di�trict
+
+�o�ew�dztwo
+Gmina
+�oi�ode��ip
+Commune
+
+�o�ew�dztwo
+�oi�ode��ip
+
+'HNODURZDQ\RNUHVSRE\WX �eclared period o� re�idence
+
+'HNODURZDQ\RNUHVSRE\WX
+–�eclared period o� re�idence
+From
+
+From
+
+GGPPUUUUGGPP\\\\
+
+GGPPUUUUGGPP\\\\
+GGPP\\\\
+
+L GGPPUUUUGGPP\\\\
+$XWRPDW\F]QLH]RVWDQLHV]Z\PHOGRZDQ\]GRW\FKF]DVRZHJRPLHMVFDSRE\WXczasowego
+<RXU previous temporaryUHVLGHQFHZLOOEHDXWRPDWLFDOO\GHOHWHG.
+
+$XWRPDW\F]QLH]RVWDQLHV]Z\PHOGRZDQ\]GRW\FKF]DVRZHJRPLHMVFDSRE\WXczasowego
+<RXU previous temporaryUHVLGHQFHZLOOEHDXWRPDWLFDOO\GHOHWHG.
+
+4 W\PHOGRZDQLe]PLHMVFDSRE\WXstałegoC�an�e o� permanent re�idence
+
+ZaznaczMHÐOLFKFHV]VLÇZ\PHOGRZDÅ]miejsca SRE\WXstałego / Check, LI\RXZishWRGHOHWH \RXUUHJLVWHUHGpermanentUHVLGHQFH.
+4 W\PHOGRZDQLe]PLHMVFDSRE\WXstałegoC�an�e o� permanent re�idence
+ZaznaczMHÐOLFKFHV]VLÇZ\PHOGRZDÅ]miejsca SRE\WXstałego / Check, LI\RXZishWRGHOHWH \RXUUHJLVWHUHGpermanentUHVLGHQFH.
+
+=JÊRV]HQLHSRE\WXF]DVRZHJR�emporary re�idence re�i�tra�on �orm
+
+VWURQD
+
+=JÊRV]HQLHSRE\WXF]DVRZHJR�emporary re�idence re�i�tra�on �orm
+
+VWURQD
+
+Dziennik Ustaw
+
+Poz. 2070
+
+5. 1D]ZLVNRLLPLÇSHÊQRPRFQLND
+1D]ZLVNRLLPLÇSHÊQRPRFQLND �������
+������� ���
+��� ����
+���� ����
+���� ��
+�� ���
+��� �����
+�����
+:\SHÊQLMMHÐOLSHÊQRPRFQLN]JÊDV]DPHOGXQHN
+:\SHÊQLMMHÐOLSHÊQRPRFQLN]JÊDV]DPHOGXQHN&RPSOHWHLIDSUR[\QRWLĆHVWKHUHJLVWUDWLRQ
+&RPSOHWHLIDSUR[\QRWLĆHVWKHUHJLVWUDWLRQ
+
+RIUHVLGHQFH
+RIUHVLGHQFH
+��������
+��������
+
+Surname
+Surname
+
+����
+����
+
+Name
+Name
+
+Statements, signatures
+signatures
+6. 2ÐZLDGF]HQLDSRGSLV\
+2ÐZLDGF]HQLDSRGSLV\ Statements,
+3RWZLHUG]DP×HZ\×HMZ\PLHQLRQDRVREDSU]HE\ZDSRGZVND]DQ\PDGUHVHP
+3RWZLHUG]DP×HZ\×HMZ\PLHQLRQDRVREDSU]HE\ZDSRGZVND]DQ\PDGUHVHP// �� ������
+������
+������
+������ ����
+���� ���
+��� ��������������
+�������������� ������
+������ �����
+����� ��
+�� ���
+��� �������
+������� ��������
+��������
+
+�����������
+�����������
+
+Place
+Place
+
+Data
+Data
+
+Date
+Date
+
+������������
+������������ ��������
+�������� ������
+������
+����������� ������
+������ ���
+�����������
+��� ������
+������
+��������
+�������� �������������
+�������������
+�������
+������� �������
+������� ��
+�� ������
+������
+
+GGPPUUUU
+GGPPUUUUGGPP\\\\
+GGPP\\\\
+
+���������� ������� ���������
+���������� ������� ���������
+�� ��� ����� �� ��� ��� �� � ������ ���
+�� ��� ����� �� ��� ��� �� � ������ ���
+����� � ����� ���� �� ��� ���
+����� � ����� ���� �� ��� ���
+
+2ÐZLDGF]DP×HSRZ\×V]HGDQHVÃSUDZG]LZH
+2ÐZLDGF]DP×HSRZ\×V]HGDQHVÃSUDZG]LZH // �� ������
+������ ������
+������ ����
+���� ���
+��� �����
+����� ����������
+����������
+
+is true
+true and
+and correct
+correct
+Miejs������
+Miejs������
+
+Place
+Place
+
+Data
+Data
+
+Date
+Date
+
+GGPPUUUU
+GGPPUUUUGGPP\\\\
+GGPP\\\\
+
+������������
+������������ ��������
+�������� podpis
+podpis
+�����
+����� ������������
+������������
+���������� ������� ���������
+���������� ������� ���������
+�� ��� applicant
+�� ��� applicant
+
+6HNFMDGODXU]ÇGQLND
+6HNFMDGODXU]ÇGQLND������
+������ ���
+��� ������
+������ ���
+3U]\MÇWR]JÊRV]HQLHSRE\WXF]DVRZHJR/
+3U]\MÇWR]JÊRV]HQLHSRE\WXF]DVRZHJR/ ���
+��� ���������
+��������� ���������
+��������� �����������
+����������� ����
+���� ��
+�� ������
+������
+
+Miejs������
+Miejs������
+
+accepted
+accepted
+
+Place
+Place
+
+Data
+Data
+
+Date
+Date
+
+������� �� ������
+������ ���������
+���������
+�������
+
+GGPPUUUU
+GGPPUUUUGGPP\\\\
+GGPP\\\\
+
+���� ��� ��������� �� ��� ������
+���� ��� ��������� �� ��� ������
+
+=JÊRV]HQLHSRE\WXF]DVRZHJR
+=JÊRV]HQLHSRE\WXF]DVRZHJR���������
+��������� ���������
+��������� �����������
+����������� ����
+����
+
+VWURQD
+VWURQD
+
+Dziennik Ustaw
+
+– 10 –
+
+Poz. 2070
+
+Rzeczpospolita
+EL/WPS/2
+Rzeczpospolita
+Rzeczpospolita
+Polska
+EL/WPS/2
+WZÓR
+EL/WPS/2
+Rzeczpospolita
+Polska
+Polska
+EL/WPS/2
+WZÓR
+WZÓR
+Rzeczpospolita
+Rzeczpospolita
+Polska
+EL/WPS/2
+EL/WPS/2
+Rzeczpospolita
+Polska
+Polska
+=JÊRV]HQLHwymeldowania
+z miejsca SRE\WXstałego/ Notification ofEL/WPS/2
+a change
+Polska residence
+=JÊRV]HQLHwymeldowania
+z miejsca SRE\WXstałego// Notification
+Notification of
+of aa change
+change
+of permanent
+
+Załącznik nr 35)
+Załączniknr
+nr335)5)
+Załącznik
+
+=JÊRV]HQLHwymeldowania z miejsca SRE\WXstałego/ Notification of a change
+=JÊRV]HQLHwymeldowania
+z miejsca
+SRE\WXstałego
+/ Notification
+Notification of
+of aa change
+change
+of permanent residence Instruc�on
+,QVWUXNFMDZ\SHÊQLDQLDZNURNDFK
+,QVWUXNFMDZ\SHÊQLDQLDZNURNDFK
+Instruc�on for
+for comple�on
+comple�on in
+in �
+� steps
+steps
+=JÊRV]HQLHwymeldowania
+miejsca
+SRE\WXstałego
+Notification
+change
+permanent
+residence
+,QVWUXNFMDZ\SHÊQLDQLDZNURNDFK
+for comple�on in � steps
+1. Instruc�on
+:<3(Ñ1,$-:,(/.,0,/,7(5$0,
+ILOO,1&$3,7$//(77(56
+permanent residence
+residence Instruc�on for comple�on in � steps
+of permanent
+,QVWUXNFMDZ\SHÊQLDQLDZNURNDFK
+
+of permanent residence1.
+,QVWUXNFMDZ\SHÊQLDQLDZNURNDFK
+:<3(Ñ1,$-:,(/.,0,/,7(5$0,
+ILOO,1&$3,7$//(77(56
+,QVWUXNFMDZ\SHÊQLDQLDZNURNDFK
+Instruc�on
+for comple�on
+comple�on in
+in �
+� steps
+steps
+1. Instruc�on
+:<3(Ñ1,$-:,(/.,0,/,7(5$0,
+ILOO,1&$3,7$//(77(56
+Mark selec�on bo�es with
+OXEor
+3RODZ\ERUX]D]QDF]DM
+1. Instruc�on
+,QVWUXNFMDZ\SHÊQLDQLDZNURNDFK
+for comple�on in � steps
+:<3(Ñ1,$-:,(/.,0,/,7(5$0,
+ILOO,1&$3,7$//(77(56
+Mark
+OXEor
+3RODZ\ERUX]D]QDF]DM
+Mark selec�on
+selec�on bo�es
+bo�es with
+with
+OXE
+3RODZ\ERUX]D]QDF]DM
+:<3(Ñ1,$-:,(/.,0,/,7(5$0,
+ILOO,1&$3,7$//(77(56
+:<3(Ñ1,$-:,(/.,0,/,7(5$0,
+ILOO,1&$3,7$//(77(56
+ :\SHÊQLDMNRORUHPF]DUQ\POXEQLHELHVNLP
+Complete
+in black or blue
+Mark
+selec�on
+bo�es
+with
+OXE
+3RODZ\ERUX]D]QDF]DM
+:<3(Ñ1,$-:,(/.,0,/,7(5$0,Complete
+ILOO,1&$3,7$//(77(56
+:\SHÊQLDMNRORUHPF]DUQ\POXEQLHELHVNLP
+:\SHÊQLDMNRORUHPF]DUQ\POXEQLHELHVNLP
+Complete in
+in black
+black or
+or blue
+blue
+Mark selec�on
+selec�on bo�es
+bo�es with
+with
+OXE
+OXEor
+2. 3RODZ\ERUX]D]QDF]DM
+3RODZ\ERUX]D]QDF]DM Mark
+ :\SHÊQLDMNRORUHPF]DUQ\POXEQLHELHVNLPComplete in black or blue
+OXEor
+2. 3RODZ\ERUX]D]QDF]DM Mark selec�on bo�es with
+:\SHÊQLDMNRORUHPF]DUQ\POXEQLHELHVNLP
+Complete
+blue
+ wypełnij
+:\SHÊQLDMNRORUHPF]DUQ\POXEQLHELHVNLP
+Complete
+in black
+black or
+blue
+Jeśli wyjeżdżasz za granicę na stałe,
+tylko formularz Zgłoszenie wyjazdu poza granice
+Rzeczypospolitej
+Polskiej.
+
+go abroad
+permanently,
+complete
+only
+W ten
+sposób zostaniesz
+wymeldowany
+z obutylko
+miejsc pobytu: Zgłoszenie
+stałego i czasowego.
+/ If you
+ wypełnij
+:\SHÊQLDMNRORUHPF]DUQ\POXEQLHELHVNLP
+Complete
+in black
+blue
+Jeśli
+wyjeżdżasz
+za granicę
+na stałe,
+wyjazdu poza
+granice
+Rzeczypospolitej
+Polskiej.
+Jeśli
+wyjeżdżasz
+granicę
+stałe,
+wypełnij
+tylko formularz
+formularz
+poza
+Polskiej.
+form:
+Notification za
+of leaving
+the na
+territory
+of Republic
+of Poland.
+This will resultZgłoszenie
+in the deletionwyjazdu
+of permanent
+andgranice
+temporaryRzeczypospolitej
+residence.
+abroad
+permanently,
+complete
+sposób
+zostaniesz
+wymeldowany
+miejsc
+pobytu:
+stałego
+czasowego.
+go abroad permanently, complete only
+only
+W ten
+sposób zostaniesz
+wymeldowany
+z obutylko
+miejsc
+pobytu: Zgłoszenie
+stałego i czasowego.
+/ If you
+Jeśli
+wyjeżdżasz
+zaleaving
+granicę
+na stałe,
+wypełnij
+formularz
+wyjazdu
+poza
+granice
+Rzeczypospolitej Polskiej.
+the form:
+form: Notification
+Notification of
+of leaving the
+the territory
+territory of
+of Republic
+Republic of
+of Poland.
+Poland. This
+This will
+will result
+result in
+in the
+the deletion
+deletion of
+of permanent
+permanent and
+and temporary
+temporary residence.
+residence.
+If you go abroad permanently, complete only
+sposób
+zostaniesz
+wymeldowany
+miejsc
+pobytu:
+stałego
+czasowego.
+Jeśli
+wyjeżdżasz
+granicę
+stałe,
+wypełnij
+tylko
+formularz
+Zgłoszenie
+wyjazdu
+poza
+granice
+Rzeczypospolitej
+Polskiej.
+Jeśli
+wyjeżdżasz
+granicę
+stałe,
+wypełnij
+tylko formularz
+poza
+Polskiej.
+form:
+Notification za
+of leaving
+the na
+territory
+of Republic
+of Poland.
+This will resultZgłoszenie
+in the deletionwyjazdu
+of permanent
+andgranice
+temporaryRzeczypospolitej
+residence.
+W ten
+ten sposób
+sposób zostaniesz
+zostaniesz wymeldowany
+wymeldowany zz obu
+obu miejsc
+miejsc pobytu:
+pobytu: stałego
+stałego ii czasowego.
+czasowego. // IfIf you
+go abroad
+abroad permanently,
+permanently, complete
+complete only
+only
+Jeśli wyjeżdżasz
+zaleaving
+granicę na
+stałe, Republic
+wypełnijPoland.
+tylko formularz
+Zgłoszenie
+wyjazdu
+pozayou
+granice
+Rzeczypospolitej
+Polskiej.
+This
+temporary
+the form:
+form: Notification
+Notification of
+of leaving the
+the territory
+territory of
+of Republic of
+of Poland.
+This will
+will
+result
+the deletion
+deletion
+of permanent
+permanent
+temporary residence.
+residence.
+'DQHRVRE\NWµUHMGRW\F]\]JÊRV]HQLH
+�etails
+ofresult
+the in
+person
+to whom
+the and
+applica�on
+relates
+W ten sposób zostaniesz wymeldowany z obu miejsc pobytu: stałego i czasowego. / If you go abroad permanently, complete only
+the form: Notification of leaving the territory of Republic of Poland.
+This will
+the deletion
+of permanent
+temporary residence.
+'DQHRVRE\NWµUHMGRW\F]\]JÊRV]HQLH
+�etails
+person
+applica�on
+relates
+'DQHRVRE\NWµUHMGRW\F]\]JÊRV]HQLH
+�etails
+ofresult
+the in
+person
+to whom
+whom
+the and
+applica�on
+relates
+
+Nazwisko
+
+1. 'DQHRVRE\NWµUHMGRW\F]\]JÊRV]HQLH
+�etails of the person to whom the applica�on relates
+Surname
+Nazwisko
+Nazwisko
+�etails
+1. 'DQHRVRE\NWµUHMGRW\F]\]JÊRV]HQLH
+'DQHRVRE\NWµUHMGRW\F]\]JÊRV]HQLH
+�etails of
+of the
+the person
+person to
+to whom
+whom the
+the applica�on
+applica�on relates
+relates
+Surname
+Surname
+Nazwisko
+
+Imię (imiona)
+1. 'DQHRVRE\NWµUHMGRW\F]\]JÊRV]HQLH
+�etails of the person to whom the applica�on relates
+Surname
+Nazwisko
+Name
+(names)
+Nazwisko
+Imię
+(imiona)
+Imię
+(imiona)
+Surname
+Surname
+Name
+(names)
+Nazwisko
+Name
+(names)
+Imię
+(imiona)
+Numer PESEL (o ile
+zosta� nadany)
+Surname
+Name
+(names)
+Imię
+(imiona)
+PESEL
+number
+issued)
+Imię
+(imiona)
+Numer
+(o ile
+ile zosta�
+zosta� nadany)
+nadany)
+Numer PESEL
+PESEL (o
+Name
+(names)
+Name
+(names)
+PESEL
+number
+issued)
+Imię
+(imiona)
+number
+it wasnadany)
+issued)
+NumerPESEL
+PESEL
+(o ile(ifzosta�
+Name
+(names)
+Data
+urodzenia
+PESEL
+number
+issued)
+Numer
+Numer PESEL
+PESEL (o
+(o ile
+ile zosta�
+zosta� nadany)
+nadany)
+�ate of birth
+Data
+urodzenia
+PESEL
+number
+issued)
+Data
+urodzenia
+number
+it wasnadany)
+issued)
+NumerPESEL
+PESEL
+(o ile(ifzosta�
+�ate
+�ate of
+of birth
+birth
+Data
+urodzenia
+PESEL number (if it was issued)
+�ate of birth
+Data urodzenia
+Miejsce
+Data urodzenia
+�ate
+of birth
+birth
+�ate of
+Miejsce
+Data Place
+urodzenia
+Miejsce
+Place of birth
+
+�ate of
+of birth
+birth
+Miejsce Place
+urodzenia
+Place of birth
+Miejsce
+Miejsce urodzenia
+urodzenia
+
+GGPPUUUU
+GGPPUUUUGGPP\\\\
+GGPP\\\\
+GGPPUUUUGGPP\\\\
+GGPPUUUU
+GGPP\\\\
+GGPPUUUUGGPP\\\\
+
+GGPPUUUUGGPP\\\\
+
+GGPPUUUU
+GGPP\\\\
+
+Placeosoby,
+Dane kontaktowe
+of birth
+birth której dotyczy zgłoszenie / Contact details of the person to whom the application relates
+Miejsce Place
+urodzenia
+
+Placeosoby,
+of birth której
+Contact details
+details of
+of the
+the person
+person to
+to whom
+whom the
+the application
+application relates
+relates
+2. Dane
+Dane kontaktowe
+kontaktowe
+osoby,
+której dotyczy
+dotyczy zgłoszenie
+zgłoszenie // Contact
+Numer telefonu komórkowego
+
+2.Numer
+Dane kontaktowe
+osoby,
+Mobile phone
+number której dotyczy zgłoszenie / Contact details of the person to whom the application relates
+Numer telefonu
+telefonu komórkowego
+komórkowego
+Numer
+nie jest
+obowiązkowy,
+ale ułatwi
+kontakt
+w sprawie
+/ Providing therelates
+number is optional,
+// Contact
+details
+person
+2. Dane
+osoby,
+dotyczy
+zgłoszenie
+Mobile
+number
+Contact
+details
+of the
+personwymeldowania.
+to whom
+whom the
+the application
+application
+relates
+Dane kontaktowe
+kontaktowe
+osoby,
+której
+dotyczy
+zgłoszenie
+Mobile phone
+phone
+number której
+Numer telefonu komórkowego
+
+but it will facilitate contacting you in matters regarding the change of residence.
+
+Numer
+obowiązkowy,
+kontakt
+// Providing
+number
+Numer
+nie jest
+jest
+obowiązkowy,
+ale ułatwi
+ułatwi
+kontakt
+w sprawie
+sprawie
+wymeldowania.
+Providing the
+therelates
+number is
+is optional,
+optional,
+/ Contact
+details
+of the
+personwymeldowania.
+to whom the application
+2.Numer
+Danetelefonu
+kontaktowe
+osoby,
+dotyczy
+zgłoszenie
+Mobile phone
+number której
+komórkowego
+Numer
+telefonu
+Adres
+pocztykomórkowego
+elektronicznej
+Mobile
+Mobile phone
+phone
+number
+Email number
+address
+Numer
+telefonu
+Adres
+elektronicznej
+Adres poczty
+pocztykomórkowego
+elektronicznej
+
+but it
+it will
+will facilitate
+facilitate contacting
+contacting you
+you in
+in matters
+matters regarding
+regarding the
+the change
+change of
+of residence.
+residence.
+
+Numer nie jest obowiązkowy, ale ułatwi kontakt w sprawie wymeldowania. / Providing the number is optional,
+
+but it will facilitate contacting you in matters regarding the change of residence.
+
+Numer
+obowiązkowy,
+ułatwi
+kontakt
+sprawie
+wymeldowania.
+// Providing
+Adres poczty
+obowiązkowy,
+ułatwi
+kontakt w sprawie
+wymeldowania.
+Numer
+nie jest
+jestelektronicznej
+obowiązkowy,nie
+alejest
+ułatwi
+kontakt w
+w ale
+sprawie
+wymeldowania.
+Providing
+the number
+number is
+is optional,
+optional,
+facilitate
+change
+residence.
+Providing
+the emailcontacting
+address is optional,
+but it regarding
+will facilitate
+you in matters regarding the change of residence.
+it will
+willpoczty
+facilitate
+contacting
+you in
+in matters
+matters
+regarding
+the contacting
+change of
+residence.
+Adres
+elektronicznej
+jest
+obowiązkowy,
+ułatwi
+kontakt
+sprawie
+wymeldowania.
+Numer
+nie jestelektronicznej
+obowiązkowy,nie
+alejest
+ułatwi
+kontakt w ale
+sprawie
+wymeldowania.
+/ Providing
+the number is optional,
+Adres poczty
+obowiązkowy,
+ułatwi
+kontakt w sprawie
+wymeldowania.
+Email address
+Providing
+address
+will
+Adres
+it will facilitate
+you in matters
+the contacting
+change of residence.
+Providing
+the email
+emailcontacting
+address is
+is optional,
+optional,
+but it
+it regarding
+will facilitate
+facilitate
+contacting
+you in
+in matters
+matters regarding
+regarding the
+the change
+change of
+of residence.
+residence.
+Adres poczty
+poczty elektronicznej
+elektronicznej
+Adres poczty elektronicznej nie jest obowiązkowy, ale ułatwi kontakt w sprawie wymeldowania. /
+Email
+Email
+address
+Wyrażam
+zgodę
+naaddress
+przekazanie
+dothe
+rejestru
+danych
+kontaktowych
+imienia,
+nazwiska,
+numeru
+PESEL
+oraz: /
+Providing
+email address
+is optional,
+but it will facilitate contacting
+you in
+matters regarding
+the change
+of residence.
+Adres poczty
+elektronicznej
+Adres
+elektronicznej
+jest
+obowiązkowy,
+ułatwi
+Adres poczty
+poczty
+elektronicznej
+jestsurname,
+obowiązkowy,
+alenumber
+ułatwi kontakt
+kontakt
+w sprawie
+sprawie wymeldowania.
+wymeldowania. //
+IWyrażam
+consent tozgodę
+the transfer
+contact
+data
+register
+ofoptional,
+my kontaktowych
+name,
+PESEL
+and:
+Email
+address
+przekazanie
+rejestru
+danych
+imienia,
+nazwiska,
+numeru
+PESEL
+oraz: //
+Providing
+email
+address
+will
+facilitate
+contacting
+matters
+regarding
+change
+residence.
+Wyrażam zgodę na przekazanie
+dothe
+rejestru
+danych
+kontaktowych
+imienia,
+nazwiska,
+numeru
+PESEL
+oraz:
+Providing
+email address
+is optional,
+but it will facilitate contacting
+you in
+matters regarding
+the change
+of residence.
+Adres poczty
+elektronicznej
+jestsurname,
+obowiązkowy,
+alenumber
+ułatwi kontakt
+w sprawie wymeldowania. /
+II consent
+transfer
+data
+register
+name,
+PESEL
+and:
+consent
+tozgodę
+the zgodę
+transfer
+toprzekazanie
+the contact
+contact
+data
+register
+name,
+surname,
+PESEL
+number
+and:
+Wyrażam
+na na
+przekazanie
+rejestru
+danych
+kontaktowych
+imienia,
+nazwiska,
+numeru
+PESEL
+oraz:
+Jeśli wyrażasz
+danych,
+zaznacz
+najmniej
+jedno
+pole
+wyboru.
+consent
+transfer
+data,
+mark at least
+Providing the email address is optional, but it will facilitate contacting you in matters regarding the change of residence.
+one checkbox.
+IWyrażam
+consent
+tozgodę
+the zgodę
+transfer
+toprzekazanie
+the contact
+data
+register
+of co
+mynajmniej
+name, surname,
+PESEL
+number
+and:
+przekazanie
+rejestru
+danych
+kontaktowych
+imienia,
+nazwiska,
+numeru
+PESEL
+oraz:
+Jeśli
+wyrażasz
+danych,
+zaznacz
+jedno
+pole
+wyboru.
+consent
+transfer
+data,
+mark
+least
+Wyrażam
+zgodę
+na na
+przekazanie
+rejestru
+danych
+kontaktowych
+imienia,
+PESEL
+Jeśli wyrażasz
+zgodę
+przekazaniedo
+danych,
+zaznacz
+co najmniej
+jedno pole
+wyboru.nazwiska,
+/ If you consentnumeru
+to the transfer
+of data, oraz:
+mark at least
+II consent
+transfer
+data
+register
+name,
+PESEL
+number
+and:
+one checkbox.
+checkbox.
+consent
+tozgodę
+thetelefonu
+transfer
+toprzekazanie
+the contact
+contact
+data
+register
+of co
+mynajmniej
+name, surname,
+surname,
+PESEL
+number
+and:
+numeru
+komórkowego
+Jeśli
+wyrażasz
+zgodę
+zaznacz
+jedno pole
+wyboru.
+consent
+transfer
+Wyrażam
+na na
+przekazanie
+dodanych,
+rejestru
+danych
+kontaktowych
+imienia,
+nazwiska,
+numeru
+PESEL
+oraz:
+data,
+mark
+least
+adresu poczty elektronicznej
+one checkbox.
+mobile
+phone
+numberna
+email
+address
+I consent
+transfer
+contact
+data
+register
+name,
+surname,
+PESEL
+number
+and:
+numeru
+telefonu
+komórkowego
+Jeśli
+wyrażasz
+zgodę
+przekazanie
+danych,
+zaznacz
+najmniej
+jedno
+pole
+wyboru.
+consent
+transfer
+data,
+mark
+least
+adresu
+poczty
+elektronicznej
+numeru telefonu
+Jeśli wyrażasz
+zgodę nakomórkowego
+przekazanie danych, zaznacz co najmniej jedno pole wyboru.
+/ If you consent
+to the transfer of data, mark at least
+adresu poczty
+elektronicznej
+mobile
+phone
+number
+email
+address
+one checkbox.
+checkbox.
+mobile
+phone
+numberna
+email
+address
+numeru
+telefonu
+komórkowego
+adresu
+poczty
+elektronicznej
+wyrażasz
+zgodę
+przekazanie
+danych,
+zaznacz
+co najmniej
+pole wyboru.
+/ Ifdo
+you rejestru
+consent
+to the
+transfer kontaktowych
+of data, mark at leastnie
+Zgodę Jeśli
+możesz
+wyrazić
+jedynie,
+jeśli składasz
+wniosek
+w swoim
+imieniu.jedno
+Przekazanie
+danych
+danych
+one checkbox.
+mobile
+phone
+number komórkowego
+jest obowiązkowe.
+Mogą
+one umożliwić innym podmiotom (np. urzędom) email
+szybki
+kontakt z tobą celem sprawnego
+address
+numeru
+telefonu
+Mobile phone
+Email number
+address
+
+Email address
+Adres poczty elektronicznej
+
+adresu
+poczty
+elektronicznej
+Zgodę
+wyrazić
+jedynie,
+jeśli
+wniosek
+swoim
+imieniu.
+danych
+rejestru
+danych
+kontaktowych
+numeru
+telefonu
+komórkowego
+adresu
+poczty
+elektronicznej
+Zgodę możesz
+możesz
+wyrazić
+jedynie,
+jeśli składasz
+składasz
+wniosek w
+wjakie
+swoim
+imieniu. Przekazanie
+Przekazanie
+danych
+rejestru
+danychmożesz
+kontaktowych
+załatwienia
+sprawy
+i poinformowania
+cię o działaniach,
+te podmioty
+podejmują
+twoich
+sprawach.
+wycofać
+mobile
+phone
+number
+jest
+obowiązkowe.
+Mogą
+umożliwić
+innym
+podmiotom
+(np.
+urzędom)
+szybki
+kontakt
+zz Zgodę
+tobą
+celem
+sprawnego
+email
+address
+mobile
+phone
+number
+jest
+obowiązkowe.
+Mogą
+umożliwić
+innym
+podmiotom
+(np.
+urzędom)
+szybki
+kontakt
+tobą
+celem
+sprawnego
+email
+address
+numeru
+komórkowego
+Zgodę
+możesz
+wyrazić
+jeśli
+składasz
+wniosek
+swoim
+imieniu.
+Przekazanie
+danych
+danych
+kontaktowych
+adresu
+elektronicznej
+/ Youtelefonu
+canjedynie,
+only give
+your
+consent,
+if you
+submit thewapplication
+your behalf.
+The transfer
+of datapoczty
+todo
+the rejestru
+contact
+data
+register is
+optional. They cannie
+każdej
+chwili.
+załatwienia sprawy
+sprawy ii poinformowania
+poinformowania cię
+cię o
+o działaniach, jakie
+jakie te
+te podmioty
+podmioty podejmują
+podejmują w
+w twoich
+twoich sprawach.
+sprawach. Zgodę
+Zgodę możesz
+możesz wycofać
+wycofać be
+załatwienia
+used
+byobowiązkowe.
+other entities
+(e.g. offices)
+to quickly
+contact
+you działaniach,
+in order
+to efficiently
+handle
+your
+case and
+inform you
+about
+thekontakt
+measures, that
+entities
+are taking
+regarding
+jestkażdej
+Mogą
+umożliwić
+innym
+podmiotom
+(np.
+mobile phone
+number
+urzędom)
+szybki
+zdatathese
+tobą
+celem
+sprawnego
+email
+address
+Zgodę
+możesz
+wyrazić
+jedynie,
+jeśli
+składasz
+wniosek
+swoim on
+imieniu.
+Przekazanie
+danych
+rejestru
+danych
+kontaktowych
+/rescind
+You can
+only
+give your
+your
+consent,
+if you
+submit the
+thew
+application
+your behalf.
+behalf.
+The transfer
+transferdanych
+of data
+data to
+todo
+the rejestru
+contact data
+register is
+optional. They
+They can
+cannie
+chwili.
+Zgodę
+możesz
+wyrazić
+jedynie,
+jeśli
+składasz
+wniosek
+swoim
+imieniu.
+Przekazanie
+danych
+kontaktowych
+your
+matters.
+You can
+your
+consent
+at any
+time. if
+only
+give
+consent,
+submit
+application
+your
+contact
+register
+optional.
+każdej
+chwili.
+załatwienia
+sprawy ioffices)
+poinformowania
+cięyou
+o działaniach,
+jakie handle
+te podmioty
+podejmują
+twoichkontakt
+sprawach.
+możesz
+wycofać
+used
+other
+case
+inform
+about
+measures,
+these
+regarding
+jest by
+obowiązkowe.
+Mogąto
+one contact
+umożliwić
+innym
+podmiotom
+(np.
+urzędom)
+szybki
+z Zgodę
+tobąentities
+celem
+sprawnego
+used
+byobowiązkowe.
+other entities
+entities (e.g.
+(e.g. offices)
+to quickly
+quickly
+contact
+you in
+in order
+order
+to efficiently
+efficiently
+handle your
+your
+case and
+inform you
+youszybki
+about the
+thekontakt
+measures, that
+that
+these
+entities
+are taking
+taking
+regarding
+jest
+Mogą
+umożliwić
+innym
+podmiotom
+(np.
+urzędom)
+tobą
+celem
+sprawnego
+your
+matters.
+rescind
+your
+consent
+time.
+Zgodę
+możesz
+wyrazić
+jedynie,
+jeśli
+składasz
+wniosek
+swoim
+imieniu.
+Przekazanie
+danych
+rejestru
+danych
+kontaktowych
+only
+give
+your
+consent,
+submit
+application
+your
+behalf.
+transfer
+data
+contact
+data
+register
+optional.
+They
+każdej
+chwili.
+your matters. You
+can rescind
+your consent at any time.
+załatwienia
+sprawy
+i poinformowania
+poinformowania
+cię o
+o działaniach, jakie
+jakie te
+te podmioty
+podmioty podejmują
+podejmują w
+w twoich
+twoich sprawach.
+sprawach. Zgodę
+Zgodę możesz
+możesz wycofać
+wycofać
+załatwienia
+sprawy
+used
+byobowiązkowe.
+other entities
+(e.g. ioffices)
+to quickly
+contact
+you działaniach,
+in order
+to efficiently
+handle
+your
+case and
+inform youszybki
+about thekontakt
+measures, that
+entities
+are taking
+regarding
+jestkażdej
+Mogą
+umożliwić
+innym
+podmiotom
+(np.
+urzędom)
+zdatathese
+tobą
+celem
+sprawnego
+You can
+only
+give your
+your
+consent,
+if you
+you submit
+submit the
+the application
+application on
+on your
+your behalf.
+behalf. The
+The transfer
+transfer of
+of data
+data to
+to the
+the contact
+contact data
+register is
+is optional.
+optional. They
+They can
+can be
+chwili.
+your
+matters.chwili.
+You can//rescind
+your
+consent
+at any
+time. if
+only
+give
+consent,
+register
+każdej
+załatwienia
+sprawy
+poinformowania
+działaniach,
+jakie
+podmioty
+podejmują
+twoich
+sprawach.
+Zgodę
+możesz
+wycofać
+used by
+by other
+other entities
+entities (e.g.
+(e.g. offices)
+offices) to
+to quickly
+quickly contact
+contact you
+you in
+in order
+order to
+to efficiently
+efficiently handle
+handle your
+your case
+case and
+and inform
+inform you
+you about
+about the
+the measures,
+measures, that
+that these
+these entities
+entities are
+are taking
+taking
+regarding
+used
+regarding
+your
+matters.
+rescind
+your
+consent
+time.
+only
+give
+your
+consent,
+submit
+application
+your
+behalf.
+transfer
+data
+contact
+data
+register
+optional.
+They
+każdej
+chwili.
+your matters. You can rescind your consent at any time.
+used by other entities (e.g. offices) to quickly contact you in order to efficiently handle your case and inform you about the measures, that these entities are taking regarding
+
+your matters. You can rescind your consentzatmiejsca
+any time.
+=JÊRV]HQLHwymeldowania
+SRE\WXstałegoNotification of a change
+permanent residence
+=JÊRV]HQLHwymeldowania
+zz miejsca
+=JÊRV]HQLHwymeldowania
+miejsca SRE\WXstałegoNotification
+SRE\WXstałegoNotification of
+of aa change
+change
+permanent
+residence
+=JÊRV]HQLHwymeldowania
+z miejsca
+of a change
+5) Załącznik
+permanent
+nr 3residence
+w brzmieniu ustalonym
+przezSRE\WXstałegoNotification
+§ 1 pkt 3 rozporządzenia, o którym mowa
+w odnośniku 3.
+brzmieniu
+ustalonym przez §z 1miejsca
+pkt 3 rozporządzenia,
+o którym mowa wof
+odnośniku
+permanent residence
+=JÊRV]HQLHwymeldowania
+SRE\WXstałegoNotification
+aa change
+=JÊRV]HQLHwymeldowania
+miejsca
+SRE\WXstałegoNotification
+change
+5) Załącznik
+nr 3 w brzmieniu ustalonym przez § 1 pkt 3 rozporządzenia, o którym mowa w odnośniku 3.
+permanent
+residence
+of permanent residence
+=JÊRV]HQLHwymeldowania
+z miejsca SRE\WXstałegoNotification of a change
+of permanent residence
+
+VWURQD
+VWURQD
+VWURQD
+VWURQD
+VWURQD
+VWURQD
+VWURQD
+
+Dziennik Ustaw
+
+– 11 –
+
+Poz. 2070
+
+3. 1D]ZLVNRLLPLÇSHÊQRPRFQLND �urname and �rst name of the pro�y
+3. 1D]ZLVNRLLPLÇSHÊQRPRFQLND �urname and �rst name of the pro�y
+:\SHÊQLMMHÐOLSHÊQRPRFQLN]JÊDV]Dwymeldowanie&RPSOHWHLIDSUR[\QRWLfiHVWKHdeletion
+RIUHVLGHQFH
+
+:\SHÊQLMMHÐOLSHÊQRPRFQLN]JÊDV]Dwymeldowanie&RPSOHWHLIDSUR[\QRWLfiHVWKHdeletion
+Naz�is�o
+
+RIUHVLGHQFH
+
+Surname
+
+Naz�is�o
+Surname
+
+�mi�
+
+Name
+
+�mi�
+Name
+
+4. 2ÐZLDGF]HQLeSRGSLV Statement, signature
+4. 2ÐZLDGF]HQLeSRGSLV Statement,
+signature
+Oświadczam×Hpowyższe
+dane są prawdziwe/ � hereby certify that the abo�e information
+is true and correct
+
+Oświadczam×Hpowyższe dane są prawdziwe/ � hereby certify that the abo�e information
+
+is true and correct
+�iejsco�o��
+Place
+
+�iejsco�o��
+Data
+Place
+
+GGPPUUUUGGPP\\\\
+
+GGPPUUUUGGPP\\\\
+
+Date
+
+�łasnor�czny czytelny podpis
+osoby zgłaszającej
+�and�ri�en
+legible podpis
+signature
+�łasnor�czny
+czytelny
+of the applicant
+osoby zgłaszającej
+
+Date
+
+Data
+
+�and�ri�en legible signature
+of the applicant
+
+6HNFMDGODXU]ÇGQLND�ec�on for official use
+6HNFMDGODXU]ÇGQLND�ec�on3U]\MÇWR]JÊRV]HQLHwymeldowania
+for official use
+z miejsca SRE\WXstałego / �he notification of a change
+of permanent residence registra�on form is hereby accepted
+
+Miejsco�o��
+Place
+
+3U]\MÇWR]JÊRV]HQLHwymeldowania z miejsca SRE\WXstałego / �he notification of a change
+
+of permanent residence registra�on form is hereby accepted
+
+Miejsco�o��
+Data
+Place
+
+Date
+
+Data
+�iecz�� i podpis urz�dni�a
+Date
+
+GGPPUUUUGGPP\\\\
+
+�eal and signature of the official
+
+GGPPUUUUGGPP\\\\
+
+�iecz�� i podpis urz�dni�a
+
+�eal and signature of the official
+
+=JÊRV]HQLHwymeldowania z miejsca SRE\WXstałegoNotification of a change
+of permanent residence
+=JÊRV]HQLHwymeldowania z miejsca SRE\WXstałegoNotification of a change
+of permanent residence
+
+VWURQD
+
+VWURQD
+
+Dziennik Ustaw
+
+– 12 –
+WZÓR
+WZÓR
+WZÓR
+
+Rzeczpospolita
+Rzeczpospolita
+Rzeczpospolita
+Polska
+Rzeczpospolita
+Polska
+Polska
+Polska
+
+Poz. 2070
+
+Załącznik nr 46)
+Załączniknr
+nr446)6)
+Załącznik
+
+(/:3&
+(/:3&
+(/:3&
+(/:3&
+
+=JÊRV]HQLHZ\PHOGRZDQLD]PLHMVFDSRE\WXF]DVRZHJR
+�o�fica�on of a change
+=JÊRV]HQLHZ\PHOGRZDQLD]PLHMVFDSRE\WXF]DVRZHJR
+�o�fica�on
+=JÊRV]HQLHZ\PHOGRZDQLD]PLHMVFDSRE\WXF]DVRZHJR
+�o�fica�on of
+of aa change
+change
+temporary
+residence
+=JÊRV]HQLHZ\PHOGRZDQLD]PLHMVFDSRE\WXF]DVRZHJR
+�o�fica�on
+of a change
+of temporary
+temporary residence
+residence
+of temporary residence Instruc�on for comple�on in � steps
+,QVWUXNFMDZ\SHÊQLDQLDZNURNDFK
+
+,QVWUXNFMDZ\SHÊQLDQLDZNURNDFKInstruc�on
+Instruc�on for
+for comple�on
+comple�on in
+in �
+� steps
+steps
+,QVWUXNFMDZ\SHÊQLDQLDZNURNDFKInstruc�on for comple�on in � steps
+,QVWUXNFMDZ\SHÊQLDQLDZNURNDFK
+Instruc�on
+comple�on
+for comple�on in �
+� steps
+steps
+ Instruc�on
+:<3(Ñ1,$-:,(/.,0,/,7(5$0,ILOO,1&$3,7$//(77(56
+
+:<3(Ñ1,$-:,(/.,0,/,7(5$0,ILOO,1&$3,7$//(77(56
+:<3(Ñ1,$-:,(/.,0,/,7(5$0,ILOO,1&$3,7$//(77(56
+:<3(Ñ1,$-:,(/.,0,/,7(5$0,ILOO,1&$3,7$//(77(56
+OXEor
+3RODZ\ERUX]D]QDF]DMMark selec�on bo�es with
+OXEor
+3RODZ\ERUX]D]QDF]DMMark selec�on bo�es with
+OXEor
+3RODZ\ERUX]D]QDF]DMMark selec�on bo�es with
+:\SHÊQLDMNRORUHPF]DUQ\POXEQLHELHVNLP
+CompleteOXE
+in black
+or or blue
+3RODZ\ERUX]D]QDF]DMMark selec�on bo�es with
+:\SHÊQLDMNRORUHPF]DUQ\POXEQLHELHVNLP
+Complete in black or blue
+:\SHÊQLDMNRORUHPF]DUQ\POXEQLHELHVNLPComplete in black or blue
+:\SHÊQLDMNRORUHPF]DUQ\POXEQLHELHVNLPComplete in black or blue
+
+-HÐOLZ\MH×G×DV]]DJUDQLFHQDGÊX×HMQL×PLHVLÇF\Z\SHÊQLMW\ONRIRUPXODU]=JÊRV]HQLHZ\MD]GXSR]DJUDQLFH
+-HÐOLZ\MH×G×DV]]DJUDQLFHQDGÊX×HMQL×PLHVLÇF\Z\SHÊQLMW\ONRIRUPXODU]=JÊRV]HQLHZ\MD]GXSR]DJUDQLFH
+,I\RXJRDEURDGIRUDSHULRGORQJHU
+5]HF]\SRVSROLWHM3ROVNLHM:WHQVSRVµE]RVWDQLHV]Z\PHOGRZDQ\]PLHMVFDSRE\WXF]DVRZHJR
+-HÐOLZ\MH×G×DV]]DJUDQLFHQDGÊX×HMQL×PLHVLÇF\Z\SHÊQLMW\ONRIRUPXODU]=JÊRV]HQLHZ\MD]GXSR]DJUDQLFH
+,I\RXJRDEURDGIRUDSHULRGORQJHU
+5]HF]\SRVSROLWHM3ROVNLHM:WHQVSRVµE]RVWDQLHV]Z\PHOGRZDQ\]PLHMVFDSRE\WXF]DVRZHJR
+WKDQPRQWKVFRPSOHWHRQO\WKHIRUP
+1RWLfiFDWLRQRIOHDYLQJWKHWHUULWRU\RIWKH5HSXEOLFRI3RODQG7KLVZLOOUHVXOWLQWKHGHOHWLRQ
+-HÐOLZ\MH×G×DV]]DJUDQLFHQDGÊX×HMQL×PLHVLÇF\Z\SHÊQLMW\ONRIRUPXODU]=JÊRV]HQLHZ\MD]GXSR]DJUDQLFH
+,I\RXJRDEURDGIRUDSHULRGORQJHU
+5]HF]\SRVSROLWHM3ROVNLHM:WHQVSRVµE]RVWDQLHV]Z\PHOGRZDQ\]PLHMVFDSRE\WXF]DVRZHJR
+WKDQPRQWKVFRPSOHWHRQO\WKHIRUP
+1RWLfiFDWLRQRIOHDYLQJWKHWHUULWRU\RIWKH5HSXEOLFRI3RODQG7KLVZLOOUHVXOWLQWKHGHOHWLRQ
+RIWHPSRUDU\UHVLGHQFH
+,I\RXJRDEURDGIRUDSHULRGORQJHU
+5]HF]\SRVSROLWHM3ROVNLHM:WHQVSRVµE]RVWDQLHV]Z\PHOGRZDQ\]PLHMVFDSRE\WXF]DVRZHJR
+WKDQPRQWKVFRPSOHWHRQO\WKHIRUP
+1RWLfiFDWLRQRIOHDYLQJWKHWHUULWRU\RIWKH5HSXEOLFRI3RODQG7KLVZLOOUHVXOWLQWKHGHOHWLRQ
+
+RIWHPSRUDU\UHVLGHQFH
+WKDQPRQWKVFRPSOHWHRQO\WKHIRUP
+1RWLfiFDWLRQRIOHDYLQJWKHWHUULWRU\RIWKH5HSXEOLFRI3RODQG7KLVZLOOUHVXOWLQWKHGHOHWLRQ
+RIWHPSRUDU\UHVLGHQFH
+RIWHPSRUDU\UHVLGHQFH
+ 'DQHRVRE\NWµUHMGRW\F]\]JÊRV]HQLH�etails of the person to whom the applica�on relates
+ 'DQHRVRE\NWµUHMGRW\F]\]JÊRV]HQLH�etails of the person to whom the applica�on relates
+ 'DQHRVRE\NWµUHMGRW\F]\]JÊRV]HQLH�etails of the person to whom the applica�on relates
+ 'DQHRVRE\NWµUHMGRW\F]\]JÊRV]HQLH
+�etails of the person to whom the applica�on relates
+�azwisko
+�azwisko
+Surname
+�azwisko
+Surname
+Surname
+�azwisko
+Surname
+Surname
+Imię (imiona)
+Surname
+Imię
+(imiona)
+�ame
+(names)
+Imię
+(imiona)
+�ame (names)
+(names)
+�ame
+Imię
+(imiona)
+�ame
+(names)
+�ame nadany)
+(names)
+�umer PESEL (o ile zosta�
+�ame
+(names)
+(o ile
+ile zosta�
+zosta� nadany)
+nadany)
+�umerPESEL
+PESEL
+number
+it wasnadany)
+issued)
+�umer PESEL
+(o ile(ifzosta�
+PESEL number
+number
+(ifzosta�
+it was
+wasnadany)
+issued)
+issued)
+(o ile
+ile(if
+�umerPESEL
+PESEL
+PESEL
+number
+(ifzosta�
+it wasnadany)
+issued)
+PESEL number
+number
+(if it
+was issued)
+issued)
+�ata
+urodzenia
+PESEL
+�ata urodzenia
+�ate of birth
+�ata urodzenia
+�ate of
+of birth
+birth
+�ate
+�ata urodzenia
+i GGPPUUUU
+GGPP\\\\
+�ate of birth
+GGPP\\\\
+i GGPPUUUUGGPP\\\\
+�ate of
+of birth
+birth
+�ate
+i GGPPUUUUGGPP\\\\
+GGPP\\\\
+Miejsce urodzenia
+i GGPPUUUUGGPP\\\\
+Miejsce Place
+urodzenia
+of birth
+Miejsce urodzenia
+Place of
+of birth
+birth
+Miejsce Place
+urodzenia
+Place
+of birth
+Place of birth
+
+Place of birth
+2. Dane kontaktowe
+osoby, której dotyczy zgłoszenie / Contact details of the person to whom the application relates
+Dane
+kontaktowe
+details of the person to whom the application relates
+2. Dane kontaktowe osoby,
+osoby, której
+której dotyczy
+dotyczy zgłoszenie
+zgłoszenie // Contact
+Contact details of the person to whom the application relates
+komórkowego
+2.Numer
+Danetelefonu
+kontaktowe
+osoby, której dotyczy zgłoszenie / Contact details of the person to whom the application relates
+Numer telefonu komórkowego
+
+Numer telefonu
+komórkowego
+Mobile
+phone number
+Numer telefonu
+komórkowego
+Mobile
+phone number
+number
+Mobile
+phone
+Numer telefonu
+komórkowego
+Mobile phone number
+Mobile phone
+phone number
+number
+Mobile
+
+Adres poczty elektronicznej
+Adres poczty elektronicznej
+Email address
+Adres poczty elektronicznej
+Email
+Email address
+address
+Adres poczty elektronicznej
+Email address
+Email
+Email address
+address
+
+Numer nie jest obowiązkowy, ale ułatwi kontakt w sprawie wymeldowania. / Providing the number is optional,
+Providing the
+the number
+number is
+is optional,
+optional,
+it will nie
+facilitate
+you in matters
+regarding
+the change
+residence.wymeldowania. // Providing
+Numer
+jestcontacting
+obowiązkowy,
+ale ułatwi
+kontakt
+w ofsprawie
+Numer
+jestcontacting
+obowiązkowy,
+ale ułatwi
+kontakt
+w of
+sprawie
+it will
+will nie
+facilitate
+contacting
+you in
+in matters
+matters
+regarding
+the change
+change
+residence.wymeldowania. / Providing the number is optional,
+facilitate
+regarding
+residence.
+Providing the
+the number
+number is
+is optional,
+optional,
+it will nie
+facilitate
+you in matters
+regarding
+the change
+residence.wymeldowania. // Providing
+Numer
+jestcontacting
+obowiązkowy,
+ale ułatwi
+kontakt
+w ofsprawie
+but it
+it will
+will facilitate
+facilitate contacting
+contacting you
+you in
+in matters
+matters regarding
+regarding the
+the change
+change of
+of residence.
+residence.
+Adres poczty elektronicznej nie jest obowiązkowy, ale ułatwi kontakt w sprawie wymeldowania. /
+Adres
+obowiązkowy,
+aleyou
+ułatwi
+kontakt
+w the
+sprawie
+Providingpoczty
+the emailelektronicznej
+address is optional,
+butjest
+it will
+facilitate contacting
+in matters
+regarding
+change wymeldowania.
+of residence.
+Adres
+poczty
+elektronicznej
+jest
+obowiązkowy,
+aleyou
+ułatwi
+kontakt
+w the
+sprawie
+wymeldowania.
+Providing
+address
+facilitate
+regarding
+change
+Providingpoczty
+the email
+emailelektronicznej
+address is
+is optional,
+optional,
+butjest
+it will
+will
+facilitate contacting
+contacting
+in matters
+matters
+regarding
+change wymeldowania.
+of residence.
+residence.
+Adres
+obowiązkowy,
+ułatwi
+kontakt
+sprawie
+Providing the email address is optional, but it will facilitate contacting you in matters regarding the change of residence.
+Providing the
+the email
+email address
+address is
+is optional,
+optional, but
+but it
+it will
+will facilitate
+facilitate contacting
+contacting you
+you in
+in matters
+matters regarding
+regarding the
+the change
+change of
+of residence.
+residence.
+Providing
+
+Wyrażam zgodę na przekazanie do rejestru danych kontaktowych imienia, nazwiska, numeru PESEL oraz:
+na przekazanie
+dodata
+rejestru
+danych
+imienia,
+nazwiska,
+PESEL oraz:
+IWyrażam
+consent tozgodę
+the transfer
+to the contact
+register
+of my kontaktowych
+name, surname, PESEL
+number
+and: numeru
+Wyrażam
+zgodę
+na przekazanie
+do rejestru
+danych
+kontaktowych
+imienia,
+nazwiska,
+numeru PESEL oraz:
+IWyrażam
+consent tozgodę
+the transfer
+to the contact
+data
+register
+of my kontaktowych
+name, surname, PESEL
+number
+and: numeru PESEL oraz:
+przekazanie
+rejestru
+danych
+imienia,
+nazwiska,
+I consent to the transfer to the contact data register of my name, surname, PESEL number and:
+
+Jeśli wyrażasz
+natoprzekazanie
+zaznacz
+jedno pole
+wyboru.
+/ If you consent to the transfer of data, mark at least
+I consent
+to the zgodę
+transfer
+the contactdanych,
+data register
+of co
+mynajmniej
+name, surname,
+PESEL
+number
+and:
+consent to
+to the
+the transfer
+transfer of
+of data,
+data, mark
+mark at
+at least
+least
+one checkbox.
+Jeśli
+wyrażasz zgodę na przekazanie danych, zaznacz co najmniej jedno pole wyboru. // IfIf you
+consent
+Jeśli
+wyrażasz
+zgodę
+przekazanie
+danych,
+zaznacz
+najmniej
+jedno
+pole
+wyboru.
+/ If you consent to the transfer of data, mark at least
+checkbox.
+one checkbox.
+Jeśli
+wyrażasz
+zgodę
+przekazanie
+danych,
+zaznacz
+najmniej
+jedno
+pole
+wyboru.
+one checkbox.
+/ If you consent
+consent to
+to the
+the transfer
+transfer of
+of data,
+data, mark
+mark at
+at least
+least
+numeru telefonu komórkowego
+adresu poczty elektronicznej
+one checkbox.
+checkbox.
+numeru
+telefonu
+komórkowego
+adresu
+poczty
+elektronicznej
+email
+address
+mobile
+phone
+number
+numeru telefonu komórkowego
+adresu
+poczty elektronicznej
+email address
+address
+mobile
+phone
+number komórkowego
+email
+mobile
+phone
+number
+numeru
+telefonu
+adresu
+poczty elektronicznej
+email address
+mobile phone number
+Zgodę możesz
+wyrazić
+jedynie,
+jeśli
+składasz
+wniosek
+swoim
+imieniu.
+Przekazanie
+danych
+do rejestru danych kontaktowych nie
+email address
+address
+mobile phone
+phone number
+number
+email
+mobile
+Zgodęobowiązkowe.
+możesz wyrazić
+jedynie,
+jeśliumożliwić
+składasz wniosek
+swoim imieniu.
+Przekazanie
+danych kontakt
+do rejestru
+kontaktowych
+jest
+Mogą
+innym
+podmiotom
+(np.
+urzędom)
+szybki
+z danych
+tobą celem
+sprawnego
+Zgodę możesz wyrazić jedynie, jeśli składasz wniosek w swoim imieniu. Przekazanie danych do rejestru
+danych
+kontaktowych
+jest
+Mogą
+onejeśliumożliwić
+innym w
+podmiotom
+(np. Przekazanie
+urzędom) w
+szybki
+z Zgodę
+tobą możesz
+celem
+sprawnego
+załatwienia
+sprawy
+i poinformowania
+cię o działaniach,
+jakie
+te podmioty
+twoichkontakt
+sprawach.
+wycofać
+Zgodęobowiązkowe.
+możesz
+wyrazić
+jedynie,
+składasz
+wniosek
+swoim
+imieniu.
+danych
+rejestru
+kontaktowych
+jest
+obowiązkowe.
+Mogą
+one umożliwić
+innym podmiotom
+(np. podejmują
+urzędom) szybki
+kontakt
+z danych
+tobą celem
+sprawnego
+załatwienia
+sprawy
+poinformowania
+działaniach,
+jakie
+podmioty
+podejmują
+twoich
+sprawach.
+Zgodę
+możesz
+wycofać
+only
+give
+your
+consent,
+submit
+application
+your
+behalf.
+transfer
+data
+contact
+data
+register
+optional.
+They
+każdej
+chwili.
+jest obowiązkowe.
+Mogą one umożliwić
+innym podmiotom
+(np. podejmują
+urzędom) w
+szybki
+kontakt
+z Zgodę
+tobą możesz
+celem wycofać
+sprawnego
+załatwienia
+sprawy
+i can
+poinformowania
+cięyou
+oif działaniach,
+jakie
+te podmioty
+twoich
+sprawach.
+Youoffices)
+only
+give
+yourcontact
+consent,
+submit
+the application
+application
+onyour
+yourcase
+behalf.
+transfer
+of data
+datathe
+to measures,
+the contact
+contact
+data
+register
+is optional.
+optional.
+They
+can be
+used
+by other
+entities//(e.g.
+togive
+quickly
+in order
+to efficiently
+handle
+andThe
+inform
+you about
+that
+these
+entities
+are taking
+regarding
+can only
+your
+consent,
+if you
+submit
+your
+behalf.
+transfer
+data
+register
+They
+każdej
+chwili.
+załatwienia
+sprawy
+poinformowania
+działaniach,
+jakie
+podmioty
+podejmują
+twoich
+sprawach.
+Zgodę
+możesz
+wycofać
+only
+give
+your
+consent,
+submit
+application
+your
+behalf.
+transfer
+data
+contact
+data
+register
+optional.
+They
+każdej
+chwili.
+used matters.
+by other
+otherYou
+entities
+(e.g. offices)
+offices)
+to quickly
+quickly
+contact
+you in
+in order
+order to
+to efficiently
+efficiently handle
+handle your
+your case
+case and
+and inform
+inform you
+you about
+about the
+the measures,
+measures, that
+that these
+these entities
+entities are
+are taking
+taking regarding
+regarding
+your
+can rescind
+your consent
+at contact
+any time.
+used
+entities
+(e.g.
+/(e.g.
+Youoffices)
+only
+give
+your
+consent,
+if you
+submit
+the application
+application
+onyour
+yourcase
+behalf.
+transfer
+of data
+datathe
+to measures,
+the contact
+contact
+data
+register
+is optional.
+optional.
+They
+can be
+used
+by other
+entities
+togive
+quickly
+in order
+to efficiently
+handle
+andThe
+inform
+you about
+that
+these
+entities
+are taking
+regarding
+only
+your
+consent,
+submit
+your
+behalf.
+transfer
+data
+register
+They
+każdej
+chwili.
+your
+matters.
+your
+consent
+time.
+your
+matters.
+can/rescind
+rescind
+your
+consent
+at contact
+time.
+used
+entities
+(e.g.
+your
+can rescind
+your consent
+at contact
+any time.
+used matters.
+by other
+otherYou
+entities
+(e.g. offices)
+offices)
+to quickly
+quickly
+contact
+you in
+in order
+order to
+to efficiently
+efficiently handle
+handle your
+your case
+case and
+and inform
+inform you
+you about
+about the
+the measures,
+measures, that
+that these
+these entities
+entities are
+are taking
+taking regarding
+regarding
+your matters.
+matters. You
+You can
+can rescind
+rescind your
+your consent
+consent at
+at any
+any time.
+time.
+your
+
+=JÊRV]HQLHZ\PHOGRZDQLD]PLHMVFDSRE\WXF]DVRZHJR�o�fica�on of a change of temporary
+=JÊRV]HQLHZ\PHOGRZDQLD]PLHMVFDSRE\WXF]DVRZHJR
+�o�fica�on of a change of temporary
+residence
+=JÊRV]HQLHZ\PHOGRZDQLD]PLHMVFDSRE\WXF]DVRZHJR
+�o�fica�on of a change of temporary
+residence
+=JÊRV]HQLHZ\PHOGRZDQLD]PLHMVFDSRE\WXF]DVRZHJR
+�o�fica�on of a change of temporary
+residence
+residence
+Załącznik nr
+4 w brzmieniu
+§ 1 pkt 4 rozporządzenia,
+o którym
+mowa w odnośniku
+W brzmieniu
+ustalonym
+przezustalonym
+§ 1 pkt 4przez
+rozporządzenia,
+o którym mowa
+w odnośniku
+6) Załącznik nr 4 w brzmieniu ustalonym przez § 1 pkt 4 rozporządzenia, o którym mowa w odnośniku 3.
+
+VWURQD
+VWURQD
+VWURQD
+VWURQD
+
+2. Dane kontaktowe osoby, której dotyczy zgłoszenie
+Numer telefonu komórkowego
+
+Dziennik Ustaw
+
+– 13 –
+
+Poz. 2070
+
+3 $GUHVPLHMVFDSRE\WXVWDÊHJR������� �f ��� ����� �f ��������� ���i�����
+1LHZ\SHÊQLDMMHÐOLQLHPDV]PLHMVFDSRE\WXVWDÊHJR'RQRWFRPSOHWHLI\RXKDYHQRSODFH
+RISHUPDQHQWUHVLGHQFH
+��i��
+������
+
+����� ������
+
+����� ����
+
+���� ������
+
+����� ������
+
+��� ��������
+
+������ ����
+
+�i��������� � ��i���i��
+�i�� � �i�� �i���i��
+
+��i��
+�������
+
+�����������
+��i������i�
+
+ 1D]ZLVNRLLPLÇSHÊQRPRFQLND ������� ��� ���� ���� �f ��� �����
+:\SHÊQLMMHÐOLSHÊQRPRFQLN]JÊDV]DZ\PHOGRZDQLH&RPSOHWHLIDSUR[\QRWLĆHVWKHGHOHWLRQ
+RIUHVLGHQFH
+����i���
+�������
+
+��i�
+����
+
+ 2ÐZLDGF]HQLHSRGSLV���������� �i�������
+
+2ÐZLDGF]DP×HSRZ\×V]HGDQHVÃSUDZG]LZH� ������ ����f� ���� ��� ����� i�f�������
+i� ���� ��� �������
+
+�i���������
+�����
+
+����
+����
+
+GGPPUUUUGGPP\\\\
+
+������������ �������� ����i�
+����� ������������
+������i��� ���i��� �i�������
+�f ��� ����i����
+
+6HNFMDGODXU]ÇGQLND ������ f�� �ffi�i�� ���
+3U]\MÇWR]JÊRV]HQLHZ\PHOGRZDQLD]PLHMVFDSRE\WXF]DVRZHJR� ��� ���������
+
+�f � ������ �f ��������� ���i����� ���i������� f��� i� ������ ��������
+�i���������
+�����
+
+����
+
+����
+
+�i����� i ����i� ������i��
+
+GGPPUUUUGGPP\\\\
+
+���� ��� �i������� �f ��� �ffi�i��
+
+=JÊRV]HQLHZ\PHOGRZDQLD]PLHMVFDSRE\WXF]DVRZHJR���fi����� �f � ������ �f ���������
+���i�����
+
+VWURQD
+
+Dziennik Ustaw
+
+– 14 –
+
+Poz. 2070
+
+Załącznik nr 57)
+
+WZÓR
+WZÓR
+WZÓR
+WZÓR
+WZÓR
+
+Rzeczpospolita
+Polska
+Rzeczpospolita
+Rzeczpospolita
+Rzeczpospolita
+Polska
+Polska
+Polska
+
+Załącznik
+Załącznik nr
+nr 557)
+Załącznik
+Załącznik nr
+nr 557)
+
+(/=:
+(/=:
+(/=:
+(/=:
+
+=JÊRV]HQLHZ\MD]GXSR]DJUDQLFH5]HF]\SRVSROLWHM3ROVNLHM�o�fica�on of leaving
+territory of the �epublic of Poland
+=JÊRV]HQLHZ\MD]GXSR]DJUDQLFH5]HF]\SRVSROLWHM3ROVNLHM
+�o�fica�on of
+leaving
+=JÊRV]HQLHZ\MD]GXSR]DJUDQLFH5]HF]\SRVSROLWHM3ROVNLHM
+=JÊRV]HQLHZ\MD]GXSR]DJUDQLFH5]HF]\SRVSROLWHM3ROVNLHM
+�o�fica�on
+�o�fica�on of
+of leaving
+leaving
+,QVWUXNFMDZ\SHÊQLDQLDZNURNDFK
+Instruc�on
+for comple�on in � steps
+territory of the �epublic
+of Poland
+the territory
+territory of
+of the
+the �epublic
+�epublic of
+of Poland
+Poland
+
+1. Instruc�on
+,QVWUXNFMDZ\SHÊQLDQLDZNURNDFK
+for comple�on in � steps
+:<3(Ñ1,$-:,(/.,0,/,7(5$0,
+ILOO,1&$3,7$//(77(56
+,QVWUXNFMDZ\SHÊQLDQLDZNURNDFK
+Instruc�on
+for comple�on in � steps
+,QVWUXNFMDZ\SHÊQLDQLDZNURNDFKInstruc�on for comple�on in � steps
+
+:<3(Ñ1,$-:,(/.,0,/,7(5$0,
+ILOO,1&$3,7$//(77(56
+:<3(Ñ1,$-:,(/.,0,/,7(5$0,
+ILOO,1&$3,7$//(77(56
+Mark selec�on bo�es with
+OXEor
+3RODZ\ERUX]D]QDF]DM
+:<3(Ñ1,$-:,(/.,0,/,7(5$0,
+ILOO,1&$3,7$//(77(56
+
+Mark
+OXE
+Mark selec�on
+selec�on bo�es
+bo�es with
+with
+or or blue
+3RODZ\ERUX]D]QDF]DM
+ 3RODZ\ERUX]D]QDF]DM
+:\SHÊQLDMNRORUHPF]DUQ\POXEQLHELHVNLP
+CompleteOXE
+in black
+OXEor
+2. 3RODZ\ERUX]D]QDF]DM Mark selec�on bo�es with
+zgłoszenie
+:\SHÊQLDMNRORUHPF]DUQ\POXEQLHELHVNLP
+Complete
+:\SHÊQLDMNRORUHPF]DUQ\POXEQLHELHVNLP
+Complete
+in black
+black or
+or blue
+blue
+1. Dane osoby, której dotyczy
+/ Details of the person to whom the application
+relates
+ :\SHÊQLDMNRORUHPF]DUQ\POXEQLHELHVNLPComplete in black or blue
+dotyczy
+1. Dane
+Dane osoby,
+osoby, której
+której
+dotyczy zgłoszenie
+zgłoszenie // Details
+Details of
+of the
+the person
+person to
+to whom
+whom the
+the application
+application relates
+relates
+�azwisko
+1. Dane osoby, której
+dotyczy zgłoszenie / Details of the person to whom the application relates
+Surname
+
+�azwisko
+�azwisko
+�azwisko
+Surname
+Surname
+Imię (imiona)
+Surname
+�ame (names)
+
+Imię
+Imię (imiona)
+(imiona)
+Imię
+(imiona)
+�ame
+(names)
+
+�ame nadany)
+(names)
+�umer PESEL (o ile zosta�
+
+�ame (names)
+PESEL number (if it was issued)
+
+�umer
+ile zosta� nadany)
+�umer PESEL
+PESEL (o
+(o ile zosta� nadany)
+�umerPESEL
+PESEL
+(o ile(ifzosta�
+number
+it wasnadany)
+issued)
+PESEL number
+(if iturodzenia
+was issued)
+Data
+
+PESEL number (if it was issued)
+Date of birth
+
+Data
+Data urodzenia
+urodzenia
+Data urodzenia
+Date of birth
+
+GGPPUUUU
+GGPP\\\\
+
+Miejsce urodzenia
+
+GGPPUUUU
+GGPPUUUUGGPP\\\\
+GGPP\\\\
+GGPPUUUUGGPP\\\\
+
+Date of birth
+Date of birth
+
+Place of birth
+
+Miejsce
+Miejsce urodzenia
+urodzenia
+Miejsce Place
+urodzenia
+of birth
+of birth
+�raj Place
+urodzenia
+Place of birth
+Country of birth
+
+�raj
+�raj urodzenia
+urodzenia
+�raj
+urodzenia
+Country
+of birth
+
+Country of birth
+2. Dane kontaktowe
+osoby,
+Country
+of birth której dotyczy zgłoszenie / Contact details of the person to whom the application relates
+
+2. Dane
+Dane kontaktowe
+kontaktowe osoby,
+osoby, której
+której dotyczy
+dotyczy zgłoszenie
+zgłoszenie // Contact
+Contact details
+details of
+of the
+the person
+person to
+to whom
+whom the
+the application
+application relates
+relates
+komórkowego
+2.Numer
+Danetelefonu
+kontaktowe
+osoby, której dotyczy zgłoszenie / Contact details of the person to whom the application relates
+Mobile phone number
+
+Numer
+Numer telefonu
+telefonu komórkowego
+komórkowego
+Numer telefonu
+komórkowego
+Mobile
+phone number
+Mobile phone number
+Mobile phone number
+
+Adres poczty elektronicznej
+Email address
+
+Adres
+Adres poczty
+poczty elektronicznej
+elektronicznej
+Adres poczty elektronicznej
+Email address
+Email address
+Email address
+
+Numer nie jest obowiązkowy, ale ułatwi kontakt w sprawie zgłoszenia wyjazdu. / Providing the number is
+optional, but it will facilitate contacting you in matters regarding the notification of leaving.
+
+Numer
+the number is
+Numer nie
+nie jest
+jest obowiązkowy,
+obowiązkowy, ale
+ale ułatwi
+ułatwi kontakt
+kontakt w
+w sprawie
+sprawie zgłoszenia
+zgłoszenia wyjazdu.
+wyjazdu. // Providing
+Providing the number is
+optional, but
+will facilitate
+contacting ale
+you in
+matterskontakt
+regarding w
+thesprawie
+notification
+of leaving. wyjazdu. / Providing the number is
+Numer
+nieitjest
+obowiązkowy,
+ułatwi
+zgłoszenia
+optional, but it will facilitate contacting you in matters regarding the notification of leaving.
+optional, but it will facilitate contacting you in matters regarding the notification of leaving.
+
+Adres poczty elektronicznej nie jest obowiązkowy, ale ułatwi kontakt w sprawie zgłoszenia wyjazdu. /
+Providing the email address is optional, but it will facilitate contacting you in matters regarding the notification of leaving.
+
+Adres
+Adres poczty
+poczty elektronicznej
+elektronicznej nie
+nie jest
+jest obowiązkowy,
+obowiązkowy, ale
+ale ułatwi
+ułatwi kontakt
+kontakt w
+w sprawie
+sprawie zgłoszenia
+zgłoszenia wyjazdu.
+wyjazdu. //
+Providing
+the emailelektronicznej
+address is optional,
+butjest
+it will
+facilitate contacting
+in matters
+regarding
+notification
+of leaving.wyjazdu. /
+Adres poczty
+obowiązkowy,
+aleyou
+ułatwi
+kontakt
+w the
+sprawie
+zgłoszenia
+Providing the email address is optional, but it will facilitate contacting you in matters regarding the notification of leaving.
+
+Providing the email address is optional, but it will facilitate contacting you in matters regarding the notification of leaving.
+Wyrażam zgodę na przekazanie
+do rejestru danych kontaktowych imienia, nazwiska, numeru PESEL oraz: /
+
+I consent to the transfer to the contact data register of my name, surname, PESEL number and:
+
+Wyrażam
+Wyrażam zgodę
+zgodę na
+na przekazanie
+przekazanie do
+do rejestru
+rejestru danych
+danych kontaktowych
+kontaktowych imienia,
+imienia, nazwiska,
+nazwiska, numeru
+numeru PESEL
+PESEL oraz:
+oraz: //
+zgodę
+na przekazanie
+dodata
+rejestru
+danych
+kontaktowych
+imienia,
+nazwiska,
+PESEL
+IIWyrażam
+consent
+transfer
+name,
+PESEL
+number
+and:
+Jeśli wyrażasz
+nato
+zaznacz
+jedno pole
+wyboru.
+/ If you
+consentnumeru
+to the transfer
+of data,oraz:
+mark at least
+consent
+to the
+the zgodę
+transfer
+toprzekazanie
+the contact
+contactdanych,
+data register
+register
+of co
+mynajmniej
+name, surname,
+surname,
+PESEL
+number
+and:
+I consent
+to the transfer to the contact data register of my name, surname, PESEL number and:
+one checkbox.
+Jeśli
+consent to the transfer of data, mark at least
+Jeśli wyrażasz
+wyrażasz zgodę
+zgodę na
+na przekazanie
+przekazanie danych,
+danych, zaznacz
+zaznacz co
+co najmniej
+najmniej jedno
+jedno pole
+pole wyboru.
+wyboru. // IfIf you
+you consent to the transfer of data, mark at least
+checkbox.
+Jeśli
+wyrażasz
+zgodę na
+przekazanie danych, zaznacz co najmniej jedno pole wyboru.
+/ If you consent
+to the transfer of data, mark at least
+numeru telefonu
+komórkowego
+adresu poczty
+elektronicznej
+one checkbox.
+one checkbox.
+mobile phone number
+
+email address
+
+numeru
+adresu
+numeru telefonu
+telefonu komórkowego
+komórkowego
+adresu poczty
+poczty elektronicznej
+elektronicznej
+numeru
+telefonu
+komórkowego
+poczty
+elektronicznej
+email
+address
+mobile
+phone
+number
+Zgodę możesz
+wyrazić
+jedynie,
+jeśli składasz wniosek w swoim imieniu. Przekazanieadresu
+danych
+do rejestru
+danych kontaktowych nie
+email
+address
+mobile
+phone number
+address
+mobile phone Mogą
+number one umożliwić innym podmiotom (np. urzędom) email
+jest obowiązkowe.
+szybki
+kontakt z tobą celem sprawnego
+Zgodę
+możesz
+wyrazić
+jedynie,
+wniosek
+swoim
+imieniu.
+rejestru
+danych
+kontaktowych
+załatwienia
+sprawy
+i poinformowania
+cię o działaniach,
+te podmioty
+podejmują wdanych
+twoichdo
+sprawach.
+wycofaćnie
+Zgodę
+możesz
+wyrazić
+jedynie, jeśli
+jeśli składasz
+składasz
+wniosek w
+wjakie
+swoim
+imieniu. Przekazanie
+Przekazanie
+danych
+rejestru Zgodę
+danychmożesz
+kontaktowych
+Zgodę
+możesz
+jedynie,
+jeśliumożliwić
+składasz
+wniosek
+swoim imieniu.
+Przekazanie
+danych
+danych
+kontaktowych
+jest
+obowiązkowe.
+Mogą
+innym
+podmiotom
+(np.
+urzędom)
+sprawnego
+/ You can
+only give
+your
+consent,
+if you
+submit thew
+application
+on your
+The transferszybki
+of data tokontakt
+the rejestru
+contactz
+registercelem
+optional.
+They cannie
+w każdej
+chwili.wyrazić
+jest
+obowiązkowe.
+Mogą
+umożliwić
+innym
+podmiotom
+(np.behalf.
+urzędom)
+szybki
+kontakt
+zdatatobą
+tobą
+celem
+sprawnego
+jest
+Mogąto quickly
+one contact
+umożliwić
+innym
+podmiotom
+(np.
+urzędom)
+szybki
+z Zgodę
+tobąentities
+celem
+sprawnego
+załatwienia
+sprawy
+poinformowania
+działaniach,
+jakie
+podmioty
+twoich
+sprawach.
+możesz
+wycofać
+used byobowiązkowe.
+other entities
+(e.g.ioffices)
+in order
+to efficiently
+handle
+your
+case podejmują
+and inform you
+about
+thekontakt
+measures,
+that
+these
+are taking
+regarding
+załatwienia
+sprawy
+i poinformowania
+cię o działaniach, jakie te podmioty podejmują w twoich sprawach. Zgodę możesz wycofać
+your
+matters.
+rescind
+your
+consent
+time.
+załatwienia
+sprawy
+poinformowania
+cię oif działaniach,
+te podmioty
+podejmują
+woftwoich
+sprawach.
+Zgodę
+wycofać
+/ Youi can
+only give your consent,
+you submit the jakie
+application
+on your behalf.
+The transfer
+data to the
+contact data
+registermożesz
+is optional.
+They can be
+każdej
+chwili.
+/ You can only give your consent, if you submit the application on your behalf. The transfer of data to the contact data register is optional. They can be
+każdej
+chwili.
+used
+by other
+entities/(e.g.
+togive
+quickly
+in order
+to efficiently
+handle
+andThe
+inform
+you about
+that
+these
+entities
+are taking
+regarding
+Youoffices)
+can only
+yourcontact
+consent,
+if you
+submit
+the application
+onyour
+yourcase
+behalf.
+transfer
+of datathe
+to measures,
+the contact
+data
+register
+is optional.
+They
+can be
+każdej
+chwili.
+used
+by other
+entities (e.g.
+offices)
+to quickly
+contact
+in order
+to efficiently
+handle
+your
+case
+and inform
+you about
+measures,
+that
+these
+entities
+are taking
+regarding
+your matters.
+can rescind
+your consent
+at contact
+any time.
+used
+by otherYou
+entities
+(e.g. offices)
+to quickly
+you in order to efficiently handle your case and inform you about the measures, that these entities are taking regarding
+your matters.
+can rescind
+your consent
+at any time.
+your matters. You can rescind your consent at any time.
+
+3 5RG]DMZ\MD]GXPurpose of leaving
+
+8ZDJD-HÐOL]JÊDV]DV]Z\MD]GSR]DJUDQLFH5]HF]\SRVSROLWHM3ROVNLHMQDSRE\WF]DVRZ\åDXWRPDW\F]QLH]RVWDQLHV]Z\PHOGRZDQ\]PLHMVFDSRE\WX
+3 5RG]DMZ\MD]GX
+5RG]DMZ\MD]GXPurpose
+Purpose of
+of leaving
+leaving
+3 5RG]DMZ\MD]GXPurpose of leaving
+F]DVRZHJR-HÐOL]JÊDV]DV]WDNLZ\MD]GQDSRE\WVWDÊ\å]RVWDQLHV]Z\PHOGRZDQ\]REXSRE\WµZ
+VWDÊHJRLF]DVRZHJR,I\RXQRWLI\OHDYLQJWKHWHUULWRU\
+8ZDJD-HÐOL]JÊDV]DV]Z\MD]GSR]DJUDQLFH5]HF]\SRVSROLWHM3ROVNLHMQDSRE\WF]DVRZ\åDXWRPDW\F]QLH]RVWDQLHV]Z\PHOGRZDQ\]PLHMVFDSRE\WX
+RIWKH5HSXEOLFRI3RODQG ZLWKDSXUSRVHRIWHPSRUDU\VWD\\RXUWHPSRUDU\UHVLGHQFHZLOOEHDXWRPDWLFDOO\GHOHWHG,I\RXQRWLI\OHDYLQJZLWKDSXUSRVHRISHUPDQHQWVWD\ERWK\RXUSHUPDQHQW
+8ZDJD-HÐOL]JÊDV]DV]Z\MD]GSR]DJUDQLFH5]HF]\SRVSROLWHM3ROVNLHMQDSRE\WF]DVRZ\åDXWRPDW\F]QLH]RVWDQLHV]Z\PHOGRZDQ\]PLHMVFDSRE\WX
+8ZDJD-HÐOL]JÊDV]DV]Z\MD]GSR]DJUDQLFH5]HF]\SRVSROLWHM3ROVNLHMQDSRE\WF]DVRZ\åDXWRPDW\F]QLH]RVWDQLHV]Z\PHOGRZDQ\]PLHMVFDSRE\WX
+F]DVRZHJR-HÐOL]JÊDV]DV]WDNLZ\MD]GQDSRE\WVWDÊ\å]RVWDQLHV]Z\PHOGRZDQ\]REXSRE\WµZ
+VWDÊHJRLF]DVRZHJR
+,I\RXQRWLI\OHDYLQJWKHWHUULWRU\
+DQGWHPSRUDU\UHVLGHQFHZLOOEHGHOHWHG
+F]DVRZHJR-HÐOL]JÊDV]DV]WDNLZ\MD]GQDSRE\WVWDÊ\å]RVWDQLHV]Z\PHOGRZDQ\]REXSRE\WµZ
+VWDÊHJRLF]DVRZHJR
+,I\RXQRWLI\OHDYLQJWKHWHUULWRU\
+RIWKH5HSXEOLFRI3RODQG
+ZLWKDSXUSRVHRIWHPSRUDU\VWD\\RXUWHPSRUDU\UHVLGHQFHZLOOEHDXWRPDWLFDOO\GHOHWHG,I\RXQRWLI\OHDYLQJZLWKDSXUSRVHRISHUPDQHQWVWD\ERWK\RXUSHUPDQHQW
+F]DVRZHJR-HÐOL]JÊDV]DV]WDNLZ\MD]GQDSRE\WVWDÊ\å]RVWDQLHV]Z\PHOGRZDQ\]REXSRE\WµZ
+VWDÊHJRLF]DVRZHJR
+,I\RXQRWLI\OHDYLQJWKHWHUULWRU\
+RIWKH5HSXEOLFRI3RODQG ZLWKDSXUSRVHRIWHPSRUDU\VWD\\RXUWHPSRUDU\UHVLGHQFHZLOOEHDXWRPDWLFDOO\GHOHWHG,I\RXQRWLI\OHDYLQJZLWKDSXUSRVHRISHUPDQHQWVWD\ERWK\RXUSHUPDQHQW
+DQGWHPSRUDU\UHVLGHQFHZLOOEHGHOHWHG
+RIWKH5HSXEOLFRI3RODQG
+ZLWKDSXUSRVHRIWHPSRUDU\VWD\\RXUWHPSRUDU\UHVLGHQFHZLOOEHDXWRPDWLFDOO\GHOHWHG,I\RXQRWLI\OHDYLQJZLWKDSXUSRVHRISHUPDQHQWVWD\ERWK\RXUSHUPDQHQW
+�a pobyt sta�y / To stay permanently
+DQGWHPSRUDU\UHVLGHQFHZLOOEHGHOHWHG
+DQGWHPSRUDU\UHVLGHQFHZLOOEHGHOHWHG
+
+� miesięcy / To stay temporarily for more than � months
+To stay niż
+permanently
+pobyt
+sta�y
+/ d�uższy
+To stay permanently
+�a pobyt
+pobytczasowy
+sta�y /
+�a pobyt sta�y / To stay permanently
+�a pobyt czasowy d�uższy niż � miesięcy / To stay temporarily for more than � months
+�a pobyt czasowy d�uższy niż � miesięcy / To stay temporarily for more than � months
+�a pobyt czasowy d�uższy niż � miesięcy / To stay temporarily for more than � months
+
+=JÊRV]HQLHZ\MD]GXSR]DJUDQLFH5]HF]\SRVSROLWHM3ROVNLHM�o�fica�on of leaving
+=JÊRV]HQLHZ\MD]GXSR]DJUDQLFH5]HF]\SRVSROLWHM3ROVNLHM
+�o�fica�on of
+the territory of the �epublic of Poland
+=JÊRV]HQLHZ\MD]GXSR]DJUDQLFH5]HF]\SRVSROLWHM3ROVNLHM
+of leaving
+leaving
+=JÊRV]HQLHZ\MD]GXSR]DJUDQLFH5]HF]\SRVSROLWHM3ROVNLHM�o�fica�on
+�o�fica�on of leaving
+
+territory
+�epublic
+Załącznik
+nrof
+w brzmieniu
+przez § 1 pkt 5 rozporządzenia,
+o którym
+mowa w odnośniku
+territory
+of5the
+�epublic
+Poland
+W brzmieniu
+ustalonym
+przez ustalonym
+§ 1Poland
+pkt 5 rozporządzenia,
+o którym mowa
+w odnośniku
+the territory
+of the �epublic
+Poland
+
+7) Załącznik nr 5 w brzmieniu ustalonym przez § 1 pkt 5 rozporządzenia, o którym mowa w odnośniku 3.
+7) Załącznik nr 5 w brzmieniu ustalonym przez § 1 pkt 5 rozporządzenia, o którym mowa w odnośniku 3.
+7) Załącznik nr 5 w brzmieniu ustalonym przez § 1 pkt 5 rozporządzenia, o którym mowa w odnośniku 3.
+
+VWURQD
+
+VWURQD
+VWURQD
+VWURQD
+
+Dziennik Ustaw
+
+– 15 –
+
+Poz. 2070
+
+4 'DWDZ\MD]GX������f����������
+����
+
+������f����������
+
+GGPPUUUUGGPP\\\\
+
+5 .UDMZ\MD]GX���������f����������
+����
+�������
+
+6 3U]HZLG\ZDQ\RNUHVSRE\WXSR]DJUDQLFDPL5]HF]\SRVSROLWHM3ROVNLHM�������������i����f����������i���
+����������i���f�������
+
+:\SHÊQLMMHÐOL]JÊDV]DV]Z\MD]GQDSRE\WF]DVRZ\&RPSOHWHLQWKHFDVHRIDQRWLĆFDWLRQ
+RIOHDYLQJWKHFRXQWU\IRUWHPSRUDU\VWD\
+
+����
+
+GGPPUUUUGGPP\\\\
+
+GGPPUUUUGGPP\\\\
+
+7 1D]ZLVNRLLPLÇSHÊQRPRFQLND������������������������f����������
+:\SHÊQLMMHÐOLSHÊQRPRFQLN]JÊDV]DZ\MD]G&RPSOHWHLIWKHQRWLfiFDWLRQRIOHDYLQJLVPDG
+H E\DSUR[\
+����i���
+�������
+
+��i�
+����
+
+8 2ÐZLDGF]HQLHSRGSLV������������i�������
+2ÐZLDGF]DP×HSRZ\×V]HGDQHVÃSUDZG]LZH�������������f�����������������i�f��������
+
+i������������������
+�i���������
+�����
+
+����
+
+����
+
+��������������������������i��
+��������������������
+
+GGPPUUUUGGPP\\\\
+
+������i�������i�����i��������
+�f���������i����
+
+6HNFMDGODXU]ÇGQLND��������f����ffi�i������
+3U]\MÇWR]JÊRV]HQLHZ\MD]GXSR]DJUDQLFH5]HF]\SRVSROLWHM3ROVNLHM����������������
+
+�f�����i�����������i������f�����������i���f��������i�����������������
+�i���������
+�����
+
+����
+
+����
+
+�i������i�����i��������i���
+
+GGPPUUUUGGPP\\\\
+
+����������i���������f������ffi�i��
+
+=JÊRV]HQLHZ\MD]GXSR]DJUDQLFH5]HF]\SRVSROLWHM3ROVNLHM���fi�������f�����i��
+��������i������f�����������i���f�������
+
+VWURQD
+
+Dziennik Ustaw
+
+– 16 –
+
+Poz. 2070
+
+Załącznik nr 68)
+Rzeczpospolita
+(/=3
+WZÓR
+Załącznik nr 68)8)
+Polska
+Załącznik nr 6
+Rzeczpospolita
+(/=3
+WZÓR
+Rzeczpospolita
+Polska
+WZÓR
+(/=3
+Rzeczpospolita
+(/=3
+Polska
+Rzeczpospolita
+Polska
+(/=3
+Polska
+=JÊRV]HQLHSRZURWX]Z\MD]GXSR]DJUDQLFH5]HF]\SRVSROLWHM3ROVNLHMWUZDMÃFHJRGÊX×HM
+
+QL×PLHVLÇF\�o�fica�on of return to the �epublic of Poland a�er leaving for more than �months
+=JÊRV]HQLHSRZURWX]Z\MD]GXSR]DJUDQLFH5]HF]\SRVSROLWHM3ROVNLHMWUZDMÃFHJRGÊX×HM
+=JÊRV]HQLHSRZURWX]Z\MD]GXSR]DJUDQLFH5]HF]\SRVSROLWHM3ROVNLHMWUZDMÃFHJRGÊX×HM
+QL×PLHVLÇF\
+�o�fica�on of return to the �epublic of Poland a�er leaving for more than �months
+=JÊRV]HQLHSRZURWX]Z\MD]GXSR]DJUDQLFH5]HF]\SRVSROLWHM3ROVNLHMWUZDMÃFHJRGÊX×HM
+QL×PLHVLÇF\�o�fica�on
+return
+to the �epublic
+for more than �months
+,QVWUXNFMDZ\SHÊQLDQLDZNURNDFK
+for comple�on
+in � steps of Poland a�er leaving
+ Instruc�on
+:<3(Ñ1,$-:,(/.,0,/,7(5$0,
+ILOO,1&$3,7$//(77(56
+=JÊRV]HQLHSRZURWX]Z\MD]GXSR]DJUDQLFH5]HF]\SRVSROLWHM3ROVNLHMWUZDMÃFHJRGÊX×HM
+QL×PLHVLÇF\
+�o�fica�on of return to the �epublic of Poland a�er leaving for more than �months
+,QVWUXNFMDZ\SHÊQLDQLDZNURNDFKInstruc�on for comple�on in � steps
+QL×PLHVLÇF\�o�fica�on
+return
+to the �epublic
+of Poland a�er leaving
+for more than �months
+3RODZ\ERUX]D]QDF]DM
+,QVWUXNFMDZ\SHÊQLDQLDZNURNDFK
+for comple�on
+in � steps
+:<3(Ñ1,$-:,(/.,0,/,7(5$0,
+ILOO,1&$3,7$//(77(56
+Mark selec�on bo�es with
+OXEor
+ Instruc�on
+,QVWUXNFMDZ\SHÊQLDQLDZNURNDFKInstruc�on for comple�on in � steps
+
+,QVWUXNFMDZ\SHÊQLDQLDZNURNDFK
+for comple�on in � steps
+ Instruc�on
+:<3(Ñ1,$-:,(/.,0,/,7(5$0,
+ILOO,1&$3,7$//(77(56
+ :\SHÊQLDMNRORUHPF]DUQ\POXEQLHELHVNLP
+:<3(Ñ1,$-:,(/.,0,/,7(5$0,
+Complete
+in black
+ILOO,1&$3,7$//(77(56
+Mark selec�on bo�es with
+OXE
+or or blue
+3RODZ\ERUX]D]QDF]DM
+
+:<3(Ñ1,$-:,(/.,0,/,7(5$0,
+ILOO,1&$3,7$//(77(56
+Mark selec�on bo�es with
+OXEor
+ 3RODZ\ERUX]D]QDF]DM
+CompleteOXE
+in black
+or or blue
+ :\SHÊQLDMNRORUHPF]DUQ\POXEQLHELHVNLP
+3RODZ\ERUX]D]QDF]DMMark selec�on bo�es with
+Complete
+in black
+Mark
+selec�on
+with
+OXE
+or or blue
+ :\SHÊQLDMNRORUHPF]DUQ\POXEQLHELHVNLP
+3RODZ\ERUX]D]QDF]DM
+ 'DQHRVRE\NWµUHMGRW\F]\]JÊRV]HQLH
+�etails of the person
+to whom
+thebo�es
+applica�on
+relates
+ :\SHÊQLDMNRORUHPF]DUQ\POXEQLHELHVNLPComplete in black or blue
+ :\SHÊQLDMNRORUHPF]DUQ\POXEQLHELHVNLP
+Complete
+ 'DQHRVRE\NWµUHMGRW\F]\]JÊRV]HQLH
+�etails of the person to whom the applica�on
+relatesin black or blue
+�azwisko
+
+ 'DQHRVRE\NWµUHMGRW\F]\]JÊRV]HQLH
+�etails of the person to whom the applica�on relates
+Surname
+ 'DQHRVRE\NWµUHMGRW\F]\]JÊRV]HQLH
+�etails of the person to whom the applica�on relates
+�azwisko
+Imię (imiona)
+ 'DQHRVRE\NWµUHMGRW\F]\]JÊRV]HQLH
+�etails of the person to whom the applica�on relates
+Surname
+�azwisko
+�ame (names)
+
+�azwisko
+Surname
+Imię (imiona)
+Surname
+�azwisko
+�umer PESEL (o ile zosta�
+nadany)
+�ame
+(names)
+Imię
+(imiona)
+Surname
+PESEL number (if it was issued)
+Imię
+(imiona)
+�ame
+(names)
+�umer PESEL (o ile zosta�
+nadany)
+�ame
+(names)
+Imię
+(imiona)
+�ata
+urodzenia
+number
+it was issued)
+�umerPESEL
+PESEL
+(o ile(ifzosta�
+�ame nadany)
+(names)
+�ate of birth
+�umerPESEL
+PESEL
+(o ile(ifzosta�
+number
+it wasnadany)
+issued)
+�ata
+urodzenia
+number
+it wasnadany)
+issued)
+�umerPESEL
+PESEL
+(o ile(ifzosta�
+�ate of birth
+�ata
+urodzenia
+PESEL number
+(if it
+was issued)
+Miejsce urodzenia
+�ata urodzenia
+�ate of birth
+Place of birth
+
+GGPPUUUUGGPP\\\\
+
+i GGPPUUUUGGPP\\\\
+i GGPPUUUUGGPP\\\\
+i GGPPUUUUGGPP\\\\
+
+�ate of birth
+�ata urodzenia
+Miejsce urodzenia
+�ate of birth
+�raj Place
+urodzenia
+of birth
+Miejsce urodzenia
+i GGPPUUUUGGPP\\\\
+Country of birth
+Miejsce Place
+urodzenia
+of birth
+�raj Place
+urodzenia
+of birth
+Miejsce urodzenia
+Country
+of birth
+�raj
+urodzenia
+Place
+of birth
+2. Dane kontaktowe
+osoby,
+której dotyczy zgłoszenie / Contact details of the person to whom the application relates
+�raj
+urodzenia
+Country
+of birth
+Country
+of birth
+�raj
+urodzenia
+
+2.Numer
+Danetelefonu
+kontaktowe
+osoby,
+Country
+of birth której dotyczy zgłoszenie / Contact details of the person to whom the application relates
+komórkowego
+2. Dane kontaktowe
+osoby,
+Mobile phone
+number której dotyczy zgłoszenie / Contact details of the person to whom the application relates
+nie jest
+obowiązkowy,
+ale ułatwi
+kontakt
+w sprawie
+zgłoszenia
+powrotu.
+/ Providing
+the number is
+2.Numer
+Danetelefonu
+kontaktowe
+osoby, którejNumer
+dotyczy
+zgłoszenie
+/ Contact
+details
+of the
+person to
+whom the
+application
+relates
+komórkowego
+optional, but it will facilitate contacting you in matters regarding the notification of return.
+2.Numer
+Danetelefonu
+kontaktowe
+osoby,
+której
+dotyczy
+zgłoszenie
+/ Contact details of the person to whom the application relates
+Mobile
+phone
+number
+komórkowego
+Adres
+poczty
+elektronicznej
+Numer
+telefonu
+komórkowego
+Mobile
+phone number
+
+Numer nie jest obowiązkowy, ale ułatwi kontakt w sprawie zgłoszenia powrotu. / Providing the number is
+optional, but it will facilitate contacting you in matters regarding the notification of return.
+
+Adres poczty
+elektronicznej
+Mobile
+phone number
+
+Numer nie jest obowiązkowy, ale ułatwi kontakt w sprawie zgłoszenia powrotu. / Providing the number is
+Adres poczty
+elektronicznej
+jestmatters
+obowiązkowy,
+ułatwi of
+kontakt
+w sprawie zgłoszenia powrotu. /
+optional, but
+will facilitate
+contacting ale
+you in
+regarding w
+thesprawie
+notification
+return. powrotu. / Providing the number is
+Numer
+nieitjest
+obowiązkowy,
+ułatwi kontakt
+zgłoszenia
+Providing the email address is optional, but it will facilitate contacting you in matters regarding the notification of return.
+
+Email address
+Adres poczty elektronicznej
+Adres poczty elektronicznej
+Email address
+
+Providing the email address is optional, but it will facilitate contacting you in matters regarding the notification of return.
+
+Email number
+address
+Mobile
+phone
+Numer telefonu
+komórkowego
+
+optional, but it will facilitate contacting you in matters regarding the notification of return.
+
+Numer nie jest obowiązkowy, ale ułatwi kontakt w sprawie zgłoszenia powrotu. / Providing the number is
+Adres poczty
+jest
+obowiązkowy,
+ułatwi of
+kontakt
+optional,
+but it willelektronicznej
+facilitate contacting
+in matters
+regarding theale
+notification
+return. w sprawie zgłoszenia powrotu. /
+
+Providing the email address is optional, but it will facilitate contacting you in matters regarding the notification of return.
+Wyrażam zgodę na przekazanie
+rejestru
+danych nie
+kontaktowych
+imienia,
+nazwiska,
+oraz:
+Adresdo
+poczty
+elektronicznej
+jest obowiązkowy,
+ale ułatwi
+kontakt numeru
+w sprawiePESEL
+zgłoszenia
+powrotu.
+Email address
+Adres
+poczty
+Providing
+email
+address isof
+optional,
+butjest
+it will
+facilitate contacting
+in matters
+regarding
+notification
+of return. powrotu. /
+I consent
+to elektronicznej
+the transfer to the contact
+data
+register
+my nie
+name,
+surname,
+PESEL
+number
+and:
+Adres poczty
+elektronicznej
+obowiązkowy,
+aleyou
+ułatwi
+kontakt
+w the
+sprawie
+zgłoszenia
+Email address
+Providing the email address is optional, but it will facilitate contacting you in matters regarding the notification of return.
+rejestru
+danych nie
+kontaktowych
+Adresdo
+poczty
+elektronicznej
+jest obowiązkowy,
+ale ułatwi
+kontakt numeru
+w sprawiePESEL
+zgłoszenia
+powrotu.
+Wyrażam
+zgodę na przekazanie
+imienia,
+nazwiska,
+oraz:
+Jeśli wyrażasz zgodę na przekazanie
+danych,
+zaznacz
+co najmniej
+jedno pole wyboru.
+/ If you consent to the transfer of data, mark at least
+Providing the
+email
+address isof
+optional,
+but it will
+facilitate contacting
+in matters
+regarding the notification of return.
+IWyrażam
+consent
+transfer
+contact
+register
+my kontaktowych
+name,
+surname,
+PESEL
+number
+and:
+one checkbox. zgodę na przekazanie dodata
+rejestru
+danych
+imienia,
+nazwiska,
+numeru PESEL oraz: /
+
+na przekazanie
+dodata
+rejestru
+danych
+imienia,
+nazwiska,
+IWyrażam
+consent tozgodę
+the transfer
+to the contact
+register
+of my kontaktowych
+name, surname, PESEL
+number
+and: numeru PESEL oraz: /
+Jeśli wyrażasz
+zgodę na
+przekazanie danych, zaznacz co najmniej jedno pole wyboru. / If you consent to the transfer of data, mark at least
+numeru
+adresu
+poczty
+IWyrażam
+consent
+to thetelefonu
+transferkomórkowego
+to the contact data register of my name, surname, PESEL
+number
+and:elektronicznej
+one checkbox. zgodę na przekazanie do rejestru danych kontaktowych imienia, nazwiska, numeru PESEL oraz: /
+Jeśli wyrażasz
+/ If you consent to the transfer of data, mark at least
+email address
+mobile phonezgodę
+numberna przekazanie danych, zaznacz co najmniej jedno pole wyboru.
+I consent
+transfer
+contact
+data
+register
+name,
+surname,
+PESEL
+number
+and:
+checkbox.
+Jeśli
+wyrażasz zgodę na przekazanie danych, zaznacz co najmniej jedno pole wyboru. / If you consent to the transfer of data, mark at least
+numeru telefonu komórkowego
+adresu poczty elektronicznej
+checkbox.
+Zgodę one
+możesz
+wyrazić
+jedynie,
+jeśli
+składasz
+wniosek
+swoim
+imieniu.
+Przekazanie
+danych
+rejestru danych kontaktowych nie
+Jeśli wyrażasz
+zgodę
+przekazanie danych, zaznacz co najmniej jedno pole wyboru.
+/ If you consent to the transfer of data, mark at least
+email address
+mobile
+phone
+numberna
+numeru
+telefonu
+komórkowego
+elektronicznej
+jest obowiązkowe.
+Mogą
+one umożliwić innym podmiotom (np. urzędom) adresu
+szybkipoczty
+kontakt
+z tobą celem sprawnego
+one checkbox.
+numeru
+telefonu
+poczty
+elektronicznej
+email
+address
+załatwienia mobile
+sprawy
+i poinformowania
+cię o działaniach, jakie te podmioty podejmują adresu
+w twoich
+sprawach.
+Zgodę możesz wycofać
+phone
+number komórkowego
+Zgodę możesz wyrazić jedynie, jeśli składasz wniosek w swoim imieniu. Przekazanie danych do rejestru danych kontaktowych nie
+email
+address
+/phone
+only give
+your consent, if you submit the application on your behalf. The transfer
+of data
+to the contact
+data register is optional. They can be
+w każdej chwili.
+mobile
+number
+numeru
+telefonu
+komórkowego
+adresu
+poczty
+elektronicznej
+jest
+obowiązkowe.
+Mogą
+umożliwić
+innym
+podmiotom
+(np.
+urzędom)
+szybki
+kontakt
+tobąentities
+celem
+sprawnego
+used by other
+entities
+(e.g. offices)
+to quickly
+contact
+you in wniosek
+order to efficiently
+handle
+your casePrzekazanie
+and inform youdanych
+about the do
+measures,
+that these
+are taking
+regarding
+Zgodę
+możesz
+wyrazić
+jedynie,
+jeśli
+składasz
+w swoim
+imieniu.
+rejestru
+danych
+kontaktowych
+email
+addresssprawach. Zgodę możesz wycofać
+mobile
+number
+załatwienia
+sprawy
+i poinformowania
+cię o działaniach,
+jakie
+te podmioty
+podejmują
+twoich
+your matters. You
+can phone
+rescind
+your consent at any time.
+jest obowiązkowe.
+Mogą
+onejeśliumożliwić
+innym w
+podmiotom
+(np. Przekazanie
+urzędom) w
+szybki
+kontakt
+z danych
+tobą celem
+sprawnego
+Zgodę
+możesz
+wyrazić
+jedynie,
+składasz
+wniosek
+swoim
+imieniu.
+danych
+do rejestru
+kontaktowych
+/ You can only give your consent, if you submit the application on your behalf. The transfer of data to the contact data register is optional. They can be
+każdej
+chwili.
+załatwienia
+sprawy
+i poinformowania
+cięyou
+o działaniach,
+jakie
+te podmioty
+twoichkontakt
+sprawach.
+możesz
+wycofać
+jest obowiązkowe.
+Mogą
+onejeśli
+umożliwić
+innym w
+podmiotom
+(np. podejmują
+urzędom) w
+szybki
+z Zgodę
+tobąentities
+celem
+sprawnego
+Zgodę
+możesz
+wyrazić
+jedynie,
+składasz
+swoim
+imieniu.
+rejestru
+danych
+kontaktowych
+used by other
+entities
+(e.g. offices)
+to quickly
+contact
+in wniosek
+order to efficiently
+handle
+your casePrzekazanie
+and inform youdanych
+about the do
+measures,
+that these
+are taking regarding
+Youi can
+only
+give your
+consent,
+you submit the jakie
+application
+on your behalf.
+The transfer
+oftwoich
+data to the
+contact data
+registermożesz
+is optional.
+They can be
+chwili.
+załatwienia
+sprawy
+poinformowania
+cię oif działaniach,
+te podmioty
+sprawach.
+wycofać
+your
+matters.
+can/rescind
+your
+consent
+time.
+jestkażdej
+obowiązkowe.
+Mogą
+oneat contact
+umożliwić
+innym
+podmiotom
+(np. podejmują
+urzędom)
+szybki
+kontakt
+z Zgodę
+tobą
+celem
+sprawnego
+used
+by other
+entities/(e.g.
+togive
+quickly
+in order
+to efficiently
+handle
+andThe
+inform
+you about
+that
+these
+entities
+are taking
+regarding
+Youoffices)
+can only
+your consent,
+if you
+submit
+the application
+onyour
+yourcase
+behalf.
+transfer
+of datathe
+to measures,
+the contact
+data
+register
+is optional.
+They
+can be
+każdej
+chwili.
+załatwienia
+sprawy
+i poinformowania
+cięyou
+o działaniach,
+jakie te podmioty podejmują w twoich sprawach. Zgodę możesz wycofać
+your matters.
+can rescind
+your consent
+at contact
+any time.
+used
+by otherYou
+entities
+(e.g. offices)
+to quickly
+in order to efficiently handle your case and inform you about the measures, that these entities are taking regarding
+You can
+only
+give your
+consent,
+każdej
+your
+matters.chwili.
+You can/rescind
+your
+consent
+at any
+time. if you submit the application on your behalf. The transfer of data to the contact data register is optional. They can be
+used by other entities (e.g. offices) to quickly contact you in order to efficiently handle your case and inform you about the measures, that these entities are taking regarding
+your matters. You can rescind your consent at any time.
+
+=JÊRV]HQLHSRZURWX]Z\MD]GXSR]DJUDQLFH5]HF]\SRVSROLWHM3ROVNLHMWUZDMÃFHJRGÊX×HM
+QL×PLHVLÇF\�o�fica�on of return to the �epublic of Poland a�er leaving for more than �months
+=JÊRV]HQLHSRZURWX]Z\MD]GXSR]DJUDQLFH5]HF]\SRVSROLWHM3ROVNLHMWUZDMÃFHJRGÊX×HM
+ustalonym
+przezof§return
+1 pkttoprzez
+6 the
+rozporządzenia,
+o którym
+mowa
+w mowa
+odnośniku
+�epublic of Poland
+a�er leaving
+more
+than �months
+QL×PLHVLÇF\
+=JÊRV]HQLHSRZURWX]Z\MD]GXSR]DJUDQLFH5]HF]\SRVSROLWHM3ROVNLHMWUZDMÃFHJRGÊX×HM
+8) brzmieniu
+Załącznik nr 6 w�o�fica�on
+brzmieniu ustalonym
+§ 1 pkt 6 rozporządzenia,
+o którym
+w odnośniku 3.
+=JÊRV]HQLHSRZURWX]Z\MD]GXSR]DJUDQLFH5]HF]\SRVSROLWHM3ROVNLHMWUZDMÃFHJRGÊX×HM
+�o�fica�on of return to the �epublic of Poland a�er leaving for more than �months
+QL×PLHVLÇF\
+of return to the �epublic of Poland a�er leaving for more than �months
+QL×PLHVLÇF\
+=JÊRV]HQLHSRZURWX]Z\MD]GXSR]DJUDQLFH5]HF]\SRVSROLWHM3ROVNLHMWUZDMÃFHJRGÊX×HM
+8) Załącznik nr 6 w�o�fica�on
+brzmieniu ustalonym
+przez § 1 pkt 6 rozporządzenia, o którym mowa w odnośniku 3.
+QL×PLHVLÇF\�o�fica�on of return to the �epublic of Poland a�er leaving for more than �months
+
+VWURQD
+
+VWURQD
+VWURQD
+VWURQD
+VWURQD
+
+Dziennik Ustaw
+
+– 17 –
+
+Poz. 2070
+
+3 'DWDSRZURWX]Z\MD]GXSR]DJUDQLFH5]HF]\SRVSROLWHM3ROVNLHM���� �f ������ �� ��� ����i���� �f ��� ������i� �f ������
+����
+
+����
+
+GGPPUUUUGGPP\\\\
+
+4 1D]ZLVNRLLPLÇSHÊQRPRFQLND ������� ��� ���� ���� �f ��� �����
+:\SHÊQLMMHÐOLSHÊQRPRFQLN]JÊDV]DSRZUµW&RPSOHWHLIWKHQRWLfiFDWLRQRIUHWXUQLVPDGHE\DSUR[\
+����i���
+�������
+
+��i�
+����
+
+5 2ÐZLDGF]HQLHSRGSLV���������� �i�������
+2ÐZLDGF]DP×HSRZ\×V]HGDQHVÃSUDZG]LZH� ������ ����f� ���� ��� ����� i�f�������
+
+i� ���� ��� �������
+�i���������
+�����
+
+����
+
+����
+
+GGPPUUUUGGPP\\\\
+
+������������ �������� ����i�
+����� ������������
+������i��� ���i��� �i�������
+�f ��� ����i����
+
+6HNFMDGODXU]ÇGQLND������ f�� �ffi�i�� ���
+3U]\MÇWR]JÊRV]HQLHSRZURWX]Z\MD]GXSR]DJUDQLFH5]HF]\SRVSROLWHM3ROVNLHM
+WUZDMÃFHJRGÊX×HMQL×PLHVLÇF\� ��� ��������� �f ������ �� ��� ������i� �f ������ ����
+����i�� f�� ���� ���� � ������ i� ������ ��������
+
+�i���������
+�����
+
+����
+
+����
+
+GGPPUUUUGGPP\\\\
+
+�i����� i ����i� ������i��
+���� ��� �i������� �f ��� �ffi�i��
+
+=JÊRV]HQLHSRZURWX]Z\MD]GXSR]DJUDQLFH5]HF]\SRVSROLWHM3ROVNLHMWUZDMÃFHJRGÊX×HM
+QL×PLHVLÇF\���fi����� �f ������ �� ��� ������i� �f ������ ���� ����i�� f�� ���� ���� �������
+
+VWURQD
+
+Dziennik Ustaw
+Rzeczpospolita
+
+oznaczenie organu
+
+WZÓR
+– 18 –
+
+Polska
+
+=DáąF]QLNQU
+
+Poz. 2070
+
+(/=6
+
+Załącznik nr 7
+
+=DÐZLDGF]HQLHR]DPHOGRZDQLXQDSRE\WVWDÊ\
+WZÓR
+
+=DáąF]QLNQU
+
+WZÓR
+
+*oznaczenie
+Rzeczpospolita
+organu
+=DÐZLDGF]DVLÇ×H3DQ3DQL
+Polska
+Nazwisko
+
+(/=6
+
+lb<Őblbom-ő
+
+=DÐZLDGF]HQLHR]DPHOGRZDQLXQDSRE\WVWDÊ\
+-|-uo7;mb-
+
+=DÐZLDGF]DVLÇ×H3DQ3DQL
+b;fv1;uo7;mb*QDSRE\WVWDÊ\
+MHVW]DPHOGRZDQ\]DPHOGRZDQD
+Nazwisko
+
+lb<Őblbom-ő
+-|--l;Ѵ7o-mb-
+(dd-mm-rrrr)
+-|-uo7;mb-
+
+SRGDGUHVHP
+
+b;fv1;uo7;mb&Ѵb1-
+MHVW]DPHOGRZDQ\]DPHOGRZDQD*QDSRE\WVWDÊ\
+l;u7ol
+-|--l;Ѵ7o-mb-
+l;uѴoh-Ѵ
+(dd-mm-rrrr)
+o7ro1|o
+
+SRGDGUHVHP
+
+b;fv1ooঋࣀŋ7b;Ѵmb1&Ѵb1-
+lbml;u7ol
+)of;ॕ7|o
+l;uѴoh-Ѵ
+o7ro1|o
+,QIRUPDFMHR]DÐZLDGF]HQLX
+
+3RGSLVXU]ÇGQLNDLSLHF]ÇÅRNUÃJÊDRUJDQX
+
+b;fv1ooঋࣀŋ7b;Ѵmb1=DÐZLDGF]HQLHZ\GDQH
+0LHMVFRZRÐÅ
+
+lbm'DWD
+)of;ॕ7|o
+=DÐZLDGF]HQLHZD×QHMHVWGRFKZLOL]PLDQ\
+PLHMVFD]DPHOGRZDQLD
+,QIRUPDFMHR]DÐZLDGF]HQLX
+
+3RGVWDZDSUDZQD
+DUWXVWXVWDZ\]GQLDZU]HÐQLD
+URHZLGHQFMLOXGQRÐFL
+=DÐZLDGF]HQLHZ\GDQH
+0LHMVFRZRÐÅ
+
+'DWD
+
+3RGSLVXU]ÇGQLNDLSLHF]ÇÅRNUÃJÊDRUJDQX
+
+=DÐZLDGF]HQLHZD×QHMHVWGRFKZLOL]PLDQ\
+PLHMVFD]DPHOGRZDQLD
+3RGVWDZDSUDZQD
+DUWXVWXVWDZ\]GQLDZU]HÐQLD
+URHZLGHQFMLOXGQRÐFL
+
+1LHSRWU]HEQHVNUHÐOLÅ
+
+=DÐZLDGF]HQLHR]DPHOGRZDQLXQDSRE\WVWDÊ\
+
+1LHSRWU]HEQHVNUHÐOLÅ
+
+VWURQD
+
+Dziennik Ustaw
+Rzeczpospolita
+
+oznaczenie organu
+
+WZÓR
+– 19 –
+
+Polska
+
+=DáąF]QLNQU
+
+Poz. 2070
+
+(/=&
+
+Załącznik nr 8
+
+=DÐZLDGF]HQLHR]DPHOGRZDQLXQDSRE\WF]DVRZ\
+WZÓR
+WZÓR
+
+*oznaczenie
+Rzeczpospolita
+organu
+=DÐZLDGF]DVLÇ×H3DQ3DQL
+
+Polska
+
+=DáąF]QLNQU
+
+(/=&
+
+Nazwisko
+
+lb<Őblbom-ő
+
+=DÐZLDGF]HQLHR]DPHOGRZDQLXQDSRE\WF]DVRZ\
+-|-uo7;mb-
+
+=DÐZLDGF]DVLÇ×H3DQ3DQL
+b;fv1;uo7;mb*QDSRE\WF]DVRZ\
+MHVW]DPHOGRZDQ\]DPHOGRZDQD
+Nazwisko
+
+lb<Őblbom-ő
+-|--l;Ѵ7o-mb-
+(dd-mm-rrrr)
+-|-uo7;mbb;fv1;uo7;mb-|-rj|;ulbm-l;Ѵ7o-mb-
+(dd-mm-rrrr)
+MHVW]DPHOGRZDQ\]DPHOGRZDQD*QDSRE\WF]DVRZ\
+SRGDGUHVHP
+-|--l;Ѵ7o-mb-
+&Ѵb1-
+(dd-mm-rrrr)
+l;u7ol
+-|-rj|;ulbm-l;Ѵ7o-mb-
+l;uѴoh-Ѵ
+(dd-mm-rrrr)
+o7ro1|o
+
+SRGDGUHVHP
+
+b;fv1ooঋࣀŋ7b;Ѵmb1&Ѵb1-
+lbml;u7ol
+)of;ॕ7|o
+l;uѴoh-Ѵ
+o7ro1|o
+,QIRUPDFMHR]DÐZLDGF]HQLX
+
+3RGSLVXU]ÇGQLNDLSLHF]ÇÅRNUÃJÊDRUJDQX
+
+b;fv1ooঋࣀŋ7b;Ѵmb1=DÐZLDGF]HQLHZ\GDQH
+0LHMVFRZRÐÅ
+
+lbm'DWD
+)of;ॕ7|o
+=DÐZLDGF]HQLHMHVWZD×QHGRFKZLOL]PLDQ\PLHMVFD
+]DPHOGRZDQLDQLHGÊX×HMQL×GRXSÊ\ZXWHUPLQX
+]DPHOGRZDQLD
+,QIRUPDFMHR]DÐZLDGF]HQLX
+
+3RGSLVXU]ÇGQLNDLSLHF]ÇÅRNUÃJÊDRUJDQX
+
+3RGVWDZDSUDZQD
+DUWXVWXVWDZ\]GQLDZU]HÐQLD
+=DÐZLDGF]HQLHZ\GDQH
+URHZLGHQFMLOXGQRÐFL
+0LHMVFRZRÐÅ
+
+'DWD
+
+=DÐZLDGF]HQLHMHVWZD×QHGRFKZLOL]PLDQ\PLHMVFD
+]DPHOGRZDQLDQLHGÊX×HMQL×GRXSÊ\ZXWHUPLQX
+]DPHOGRZDQLD
+3RGVWDZDSUDZQD
+DUWXVWXVWDZ\]GQLDZU]HÐQLD
+URHZLGHQFMLOXGQRÐFL
+
+1LHSRWU]HEQHVNUHÐOLÅ
+
+=DÐZLDGF]HQLHR]DPHOGRZDQLXQDSRE\WF]DVRZ\
+
+1LHSRWU]HEQHVNUHÐOLÅ
+
+VWURQD

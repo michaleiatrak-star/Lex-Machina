@@ -1,5 +1,6 @@
 # CHANGELOG — dr-03-prawo-karne-wykroczenia-egzekucja
 
+- 3.98 (2026-12-19): MAPA-AKTOW: KKS — nieprowadzenie i nierzetelne prowadzenie ksiąg (art. 60–61, sprawdzone w t.j. 2025/633); WZORY-URZEDOWE.md dziedziny: wzory z rozporządzeń (rejestr JUR:wzory-urzedowe, ELI), czytane przez indeks prawa aplikacji z codzienną kontrolą zmian; odesłanie w SKILL.md
 - 3.97 (2026-12-19): MAPA-AKTOW: wiersz KKS — fikcyjne i puste faktury, uszczuplenie VAT, czynny żal
 - 3.96 (2026-12-19): MAPA-AKTOW: KK art. 10 — nieletni (UWRN: demoralizacja, czyn karalny, kurator, MOW, zakład poprawczy)
 - 3.95 (2026-12-19): MAPA-AKTOW KK 278–295: fraza oszustwa internetowego zawężona (OLX, Allegro, portal ogłoszeniowy) — ogólne „zapłata, towar” kierowały spór handlowy z elementem zagranicznym do DR-03

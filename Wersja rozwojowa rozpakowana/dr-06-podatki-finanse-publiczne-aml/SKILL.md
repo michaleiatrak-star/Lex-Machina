@@ -1,6 +1,6 @@
 ---
 name: dr-06-podatki-finanse-publiczne-aml
-version: "3.99.37"
+version: "3.99.38"
 description: "Podatki, finanse publiczne i AML: Ordynacja podatkowa, PIT, CIT, VAT, akcyza, cło, KAS, finanse publiczne i obowiązki przeciwdziałania praniu pieniędzy."
 dependencies:
   requires:
@@ -758,6 +758,7 @@ view dr-06-podatki-finanse-publiczne-aml/MAPA-AKTOW.md
 ```
 
 Akt bez wiersza w mapie: katalog wszystkich obowiązujących tekstów jednolitych dziedziny w konwencji modułów (t.j., zmiany po t.j., moduły) — `dr-06-podatki-finanse-publiczne-aml/KATALOG-TJ.md`. Brzmienie przepisu zawsze z ELI.
+Wzory urzędowe dziedziny (rozporządzenia ze wzorami, formularze urzędów; przed użyciem sprawdź aktualność — `JUR:wzory-urzedowe`) — `dr-06-podatki-finanse-publiczne-aml/WZORY-URZEDOWE.md`.
 
 Bazy aktów (rejestry pomocnicze — kierunek, nie weryfikacja; KROK 2C
 `prawo-polskie-v2/krajowe/shared/PRAWO-HARDGATE.md` obowiązuje przy każdym użyciu):

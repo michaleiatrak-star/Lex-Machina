@@ -1,0 +1,154 @@
+ŹRÓDŁO: Dz.U. 2014 poz. 1673 (ELI DU/2014/1673) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2014/1673/text.pdf
+SHA-256 PDF: 9daf8706f07214a526f847e7364742325638b63060aea7c69f23491c0ac244ca
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2014/1673; wzory_urzedowe.py sprawdz --online)
+
+Dokument podpisany
+przez Jarosław
+Deminet; RCL
+
+DZIENNIK USTAW
+
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 28 listopada 2014 r.
+Poz. 1673
+
+ROZPORZĄDZENIE
+MINISTRA FINANSÓW 1)
+
+z dnia 27 listopada 2014 r.
+
+w sprawie określenia wzoru części uzupełniającej zeznania podatkowego składanego za rok 2014
+Na podstawie art. 5 ust. 2 ustawy z dnia 23 października 2014 r. o zmianie ustawy o podatku dochodowym od osób
+fizycznych oraz niektórych innych ustaw (Dz. U. poz. 1644) zarządza się, co następuje:
+§ 1. Określa się wzór części uzupełniającej zeznania, o którym mowa w art. 45 ust. 1 ustawy z dnia 26 lipca 1991 r.
+o podatku dochodowym od osób fizycznych (Dz. U. z 2012 r. poz. 361, z późn. zm.2)), składanego za rok 2014, stanowiący
+załącznik do rozporządzenia.
+
+§ 2. Wzór, o którym mowa w § 1, stosuje się do uzyskanych dochodów lub poniesionych strat w 2014 r.
+
+§ 3. Rozporządzenie wchodzi w życie z dniem 1 stycznia 2015 r.
+
+Minister Finansów: wz. J. Cichoń
+
+Minister Finansów kieruje działem administracji rządowej – finanse publiczne, na podstawie § 1 ust. 2 pkt 2 rozporządzenia Prezesa
+Rady Ministrów z dnia 22 września 2014 r. w sprawie szczegółowego zakresu działania Ministra Finansów (Dz. U. poz. 1256).
+Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2012 r. poz. 362, 596, 769, 1278, 1342, 1448, 1529
+i 1540, z 2013 r. poz. 21, 888, 1027, 1036, 1287, 1304, 1387 i 1717 oraz z 2014 r. poz. 223, 312, 567, 598, 773, 915, 1052, 1215,
+1328, 1563, 1644 i 1662.
+
+Dziennik Ustaw
+
+Poz. 1673
+Załącznik do rozporządzenia Ministra Finansów
+z dnia 27 listopada 2014 r. (poz. 1673)
+
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ NA MASZYNIE, KOMPUTEROWO LUB RĘCZNIE, DUŻYMI, DRUKOWANYMI
+LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.portalpodatkowy.mf.gov.pl
+
+1. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić) podatnika
+
+2. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić) małżonka
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+PIT/UZ
+
+POLTAX
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+CZĘŚĆ UZUPEŁNIAJĄCA
+ZEZNANIA PODATKOWEGO PIT-36 I PIT-37 ZA 2014 R.
+
+Formularz przeznaczony jest dla podatników, którzy w zeznaniu podatkowym PIT-36 albo PIT-37 za 2014 r. korzystają z ulgi na
+dzieci, o której mowa w art. 27f ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych (Dz. U. z 2012 r.
+poz. 361, z późn. zm.), zwanej dalej „ustawą”, a kwota przysługującego odliczenia jest wyższa od kwoty odliczonej w zeznaniu.
+W przypadku łącznego opodatkowania dochodów małżonków składa się wspólny PIT/UZ. Jeżeli małżonkowie rozliczają się
+indywidualnie i każdy z nich korzysta z ulgi, PIT/UZ wypełnia i dołącza do swojego zeznania każdy z małżonków, podając w nim
+dane identyfikacyjne obojga małżonków.
+
+Termin składania:
+Miejsce składania:
+
+Art. 5 ust. 2 ustawy z dnia 23 października 2014 r. o zmianie ustawy o podatku dochodowym od osób fizycznych oraz
+niektórych innych ustaw (Dz. U. poz.1644).
+Do dnia 30 kwietnia roku następującego po roku podatkowym.
+Urząd, o którym mowa w art. 45 ustawy.
+
+Podstawa prawna:
+
+A. CEL ZŁOŻENIA FORMULARZA
+
+3. Uzupełnienie zeznania podatkowego (zaznaczyć właściwy kwadrat):
+
+1. PIT-36
+
+B. DANE IDENTYFIKACYJNE
+B.1. DANE PODATNIKA
+4. Nazwisko
+
+B.2. DANE MAŁŻONKA
+7. Nazwisko
+
+2. PIT-37
+
+5. Pierwsze imię
+
+6. Data urodzenia (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+8. Pierwsze imię
+
+9. Data urodzenia (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+C. KWOTA STANOWIĄCA RÓŻNICĘ MIĘDZY KWOTĄ PRZYSŁUGUJĄCEGO ODLICZENIA
+A KWOTĄ ODLICZONĄ W ZEZNANIU PODATKOWYM
+Składki na ubezpieczenia społeczne i zdrowotne 1)
+
+Różnica między kwotą przysługującego odliczenia a kwotą odliczoną w zeznaniu podatkowym 2)
+
+Podatnik – od sumy kwot z poz. 7 części E załącznika PIT/O należy odjąć kwotę z poz. 41 tego
+załącznika.
+Małżonek – od sumy kwot z poz. 8 części E załącznika PIT/O należy odjąć kwotę z poz. 42 tego
+załącznika.
+Przysługująca kwota różnicy 3)
+
+Suma kwot z poz. 12 i 13 nie więcej niż suma kwot z poz. 10 i 11.
+Kwota do zapłaty z zeznania podatkowego PIT-36
+
+Kwota z poz. 209 zeznania PIT-36
+Kwota do zapłaty pomniejszona o przysługującą kwotę różnicy
+
+Od kwoty z poz. 15 należy odjąć kwotę z poz. 14. Jeżeli wynik jest liczbą ujemną, należy wpisać 0.
+Nadpłata z zeznania podatkowego PIT-37 albo PIT-36
+
+Kwota z poz. 129 zeznania PIT-37 albo z poz. 210 zeznania PIT-36.
+Łączna kwota zwrotu
+Od sumy kwot z poz. 14 i 17 należy odjąć kwotę z poz. 15. Jeżeli wynik jest liczbą ujemną,
+należy wpisać 0.
+
+podatnik
+
+małżonek
+
+1) Należy wpisać kwotę składek, o których mowa w art. 26 ust. 1 pkt 2 i 2a oraz art. 27b ust. 1 i 2 ustawy, tj. zapłaconych w roku podatkowym
+
+i podlegających odliczeniu (wykazanych przez płatnika lub samodzielnie wpłaconych do ZUS, lub zagranicznych systemów ubezpieczeń),
+pomniejszonych o składki odliczone w PIT-36L, PIT-28 lub wykazane jako odliczone w PIT-16A lub PIT-19A. W przypadku obojga rodziców,
+opiekunów prawnych dziecka, rodziców zastępczych, którzy pozostają w związku małżeńskim przez cały rok podatkowy, należy wypełnić zarówno
+poz. 10 jak i poz. 11. Zasada ta obejmuje również podatnika, który zawarł związek małżeński przed rozpoczęciem roku podatkowego, a jego
+małżonek zmarł w trakcie roku podatkowego.
+
+2) Poz. 13 wypełnia się jedynie w przypadku łącznego opodatkowania dochodów małżonków (wspólny PIT/UZ).
+
+3) W przypadku obojga rodziców, opiekunów prawnych dziecka, rodziców zastępczych, którzy pozostają w związku małżeńskim przez cały rok
+
+podatkowy, składających odrębne zeznania PIT-36 albo PIT-37, suma kwot z poz. 14 PIT/UZ każdego z małżonków, nie może przekroczyć sumy
+kwot z poz. 10 i 11. Na podstawie art. 72 § 1a ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2012 r. poz. 749, z późn. zm.),
+kwotę obliczoną zgodnie z art. 27f ust. 8-10 ustawy traktuje się na równi z nadpłatą.
+
+PIT/UZ

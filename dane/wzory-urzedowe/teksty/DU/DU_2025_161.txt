@@ -1,0 +1,776 @@
+ŹRÓDŁO: Dz.U. 2025 poz. 161 (ELI DU/2025/161) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2025/161/text.pdf
+SHA-256 PDF: 1319661c0ddfd7bc0d5ee36b47d7e2c4834833482d8f55e22ae821ab305c1c59
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2025/161; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 7 lutego 2025 r.
+Poz. 161
+ROZPORZĄDZENIE
+MINISTRA SPRAWIEDLIWOŚCI
+z dnia 2 lutego 2025 r.
+w sprawie określenia wzoru kwestionariusza indywidualnej oceny pokrzywdzonego i świadka
+Na podstawie art. 52a § 6 ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego (Dz. U. z 2025 r. poz. 46)
+zarządza się, co następuje:
+§ 1. Rozporządzenie określa:
+
+wzór kwestionariusza indywidualnej oceny pokrzywdzonego;
+
+wzór kwestionariusza indywidualnej oceny świadka, o którym mowa w art. 52a § 5 ustawy z dnia 6 czerwca 1997 r. –
+Kodeks postępowania karnego, zwanej dalej „k.p.k.”;
+
+sposób i miejsce przechowywania kwestionariusza, o którym mowa w pkt 1 i 2.
+§ 2. Wzór kwestionariusza indywidualnej oceny pokrzywdzonego jest określony w załączniku nr 1 do rozporządzenia.
+
+§ 3. Wzór kwestionariusza indywidualnej oceny świadka, o którym mowa w art. 52a § 5 k.p.k., jest określony w załączniku nr 2 do rozporządzenia.
+§ 4. Kwestionariusz przechowuje się w aktach sprawy w sposób uniemożliwiający zapoznanie się z nim przez osoby
+nieuprawnione.
+§ 5. Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia.
+Minister Sprawiedliwości: A. Bodnar
+
+Dziennik Ustaw
+
+Poz. 161
+Załączniki do rozporządzenia Ministra Sprawiedliwości
+
+z dnia 2 lutego
+2025 r. (Dz. U. poz. 161)
+Załączniki do rozporządzenia Ministra
+Sprawiedliwości
+Załączniki
+do2025
+rozporządzenia
+Ministra
+dnia
+2 lutego
+r. (Dz. U. poz.
+…) Sprawiedliwości z
+Załącznik nr 1
+dnia 2 lutego 2025 r. (Dz. U. poz. …)
+Załącznik nr 1
+Załącznik nr 1
+WZÓR
+WZÓR
+WZÓR
+
+<ǁĞƐƚŝŽŶĂƌŝƵƐǌŝŶĚǇǁŝĚƵĂůŶĞũŽĐĞŶǇƉŽŬƌǌǇǁĚǌŽŶĞŐŽ
+<ǁĞƐƚŝŽŶĂƌŝƵƐǌŝŶĚǇǁŝĚƵĂůŶĞũŽĐĞŶǇƉŽŬƌǌǇǁĚǌŽŶĞŐŽ
+
+Kwestionariusz sporządza organ prowadzący postępowanie karne͕mając nawzględzie
+Kwestionariusz sporządza organ prowadzący postępowanie karne͕mając nawzględzie
+potrzebę zastosowania wobec pokrzywdzonego:
+potrzebę zastosowania wobec pokrzywdzonego:
+ϭͿ art. 147 § 1 ustawy z dnia 6 czerwca 1997 r. –Kodeks postępowania karnego 
+ϭͿ art. 147 § 1 ustawy z dnia 6 czerwca 1997 r. –Kodeks postępowania karnego 
+;ǌ͘h͘ǌϮϬϮϱƌ͘ƉŽǌ͘ϰϲ), zwanej dalej „k.p.k.”, w odniesieniu doczynności, o której
+;ǌ͘h͘ǌϮϬϮϱƌ͘ƉŽǌ͘ϰϲ), zwanej dalej „k.p.k.”, w odniesieniu doczynności, o której
+mowa w art. 143 § 1 pkt 2Ŭ͘Ɖ͘Ŭ͖͘
+mowa w art. 143 § 1 pkt 2Ŭ͘Ɖ͘Ŭ͖͘
+ϮͿ art. 177 § 1a k.p.k., art. 184–ϭϴϱĐŬ͘Ɖ͘Ŭ͕͘Ăƌƚ͘ϭϴϱĞŬ͘Ɖ͘Ŭ͕͘Ăƌƚ͘299a § 1 k.p.k., art. 360
+ϮͿ art. 177 § 1a k.p.k., art. 184–ϭϴϱĐŬ͘Ɖ͘Ŭ͕͘Ăƌƚ͘ϭϴϱĞŬ͘Ɖ͘Ŭ͕͘Ăƌƚ͘299a § 1 k.p.k., art. 360
+§1 pkt 1 lit. d oraz pkt 3 k.p.k., art. 390 § 2 i 3 k.p.k. oraz art.ϭϬƵƐƚ͘ϮƵƐƚĂǁǇǌĚŶŝĂ
+§1 pkt 1 lit. d oraz pkt 3 k.p.k., art. 390 § 2 i 3 k.p.k. oraz art.ϭϬƵƐƚ͘ϮƵƐƚĂǁǇǌĚŶŝĂ
+ϮϴůŝƐƚŽƉĂĚĂϮϬϭϰƌ͘ŽŽĐŚƌŽŶŝĞŝƉŽŵŽĐǇĚůĂƉŽŬƌǌǇǁĚǌŽŶĞŐŽŝświadka (Dz. U. z 2015 r.
+ϮϴůŝƐƚŽƉĂĚĂϮϬϭϰƌ͘ŽŽĐŚƌŽŶŝĞŝƉŽŵŽĐǇĚůĂƉŽŬƌǌǇǁĚǌŽŶĞŐŽŝświadka (Dz. U. z 2015 r.
+poz. 21, z późn. zm.).
+poz. 21, z późn. zm.).
+
+Przed przystąpieniem do wypełniania kwestionariusza ǌĂǁƐǌĞnależy ustalić, czy
+Przed przystąpieniem do wypełniania kwestionariusza ǌĂǁƐǌĞnależy ustalić, czy
+ƉŽŬƌǌǇǁĚǌŽŶǇ͗
+ƉŽŬƌǌǇǁĚǌŽŶǇ͗
+ϭͿ włada językiem polskim w stopniu komunikatywnym –ĂďǇmożna było stwierdzić͕ĐǌǇ
+ϭͿ włada językiem polskim w stopniu komunikatywnym –ĂďǇmożna było stwierdzić͕ĐǌǇ
+ƉƌǌǇƉƌǌĞƉƌŽǁĂĚǌĂŶǇĐŚczynnościach powinien być obecnytłumacz języka obcego;
+ƉƌǌǇƉƌǌĞƉƌŽǁĂĚǌĂŶǇĐŚczynnościach powinien być obecnytłumacz języka obcego;
+ϮͿ posiada szczególne potrzeby w komunikowaniu się –ĂďǇmożna było ƐƚǁŝĞƌĚǌić͕ĐǌǇƉƌǌǇ
+ϮͿ posiada szczególne potrzeby w komunikowaniu się –ĂďǇmożna było ƐƚǁŝĞƌĚǌić͕ĐǌǇƉƌǌǇ
+przeprowadzanych czynnościach powinien być obecny͗
+przeprowadzanych czynnościach powinien być obecny͗
+ĂͿ tłumacz ƉŽůƐŬŝĞŐŽũęzyka ŵŝŐŽǁĞŐŽ;W:DͿ͕
+ĂͿ tłumacz ƉŽůƐŬŝĞŐŽũęzyka ŵŝŐŽǁĞŐŽ;W:DͿ͕
+ďͿ biegłǇz zakresu komunikacji wspomagającej i alternatywnej (biegły posługującǇsię
+ďͿ biegłǇz zakresu komunikacji wspomagającej i alternatywnej
+(biegły posługującǇsię
+systemem komunikacji, z którego korzysta pokrzywdzonyϭͿ͘
+systemem komunikacji, z którego korzysta pokrzywdzonyϭͿ͘
+Imię i nazwisko ŽƌĂǌĚĂƚĂƵƌŽĚǌĞŶŝĂƉŽŬƌǌǇǁĚǌŽŶĞŐŽ͗
+Imię i nazwisko ŽƌĂǌĚĂƚĂƵƌŽĚǌĞŶŝĂƉŽŬƌǌǇǁĚǌŽŶĞŐŽ͗
+EƵŵĞƌƐƉƌĂǁǇ͗
+EƵŵĞƌƐƉƌĂǁǇ͗
+
+ŚŽĚǌŝŽƐystem znaków manualnych, system znaków graficznychůƵďsystem znaków przestrzennoͲĚŽƚǇŬŽǁǇĐŚ͘
+ŚŽĚǌŝŽƐystem znaków manualnych, system znaków graficznychůƵďsystem znaków przestrzennoͲĚŽƚǇŬŽǁǇĐŚ͘
+^ƚƌŽŶĂϭǌϭϬ
+^ƚƌŽŶĂϭǌϭϬ
+
+Dziennik Ustaw
+
+Poz. 161
+
+Część͘Właściwości i warunki osobiste pokrzywdzonego
+
+WŽŬƌǌǇǁĚǌŽŶy jest osobą
+
+ ŶŝĞ
+
+ǌniepełnosprawnościąruchową
+
+ ƚĂŬ
+
+ůƵďǌniepełnosprawnością ǁǌƌŽŬƵ
+ůƵďsłuchu͘
+
+hǁĂŐĂ͗jeśli zaznaczono odpowiedź „ƚak”,
+należy rozważyć ǌĂƐƚŽƐŽǁĂŶŝĞ͗
+ϭͿ art. 147 § 1 Ŭ͘Ɖ͘Ŭ͘ǁŽĚŶŝĞƐŝĞŶŝƵ
+ĚŽczynności, o której mowa 
+ǁart. 143 § 1 pktϮŬ͘Ɖ͘Ŭ͖͘
+ϮͿ art. 177 § 1ĂŬ͘Ɖ͘Ŭ͖͘
+ϯͿ art. 299a § 1 Ŭ͘Ɖ͘Ŭ͘
+
+WŽŬƌǌǇǁĚǌŽŶǇŬŽƌǌǇƐƚĂǌĞǁƐƉĂƌĐŝĂ
+
+ ŶŝĞ
+
+innych osób w codziennym
+
+ ƚĂŬ
+
+ĨƵŶŬĐũŽŶŽǁĂŶŝƵ͘
+
+hǁĂŐĂ͗jeśli zaznaczono odpowiedź „ƚak”,
+należy rozważyć ǌĂƐƚŽƐŽǁĂŶŝĞ͗
+ϭͿ Ăƌƚ͘ϮϵϵĂ§ 1Ŭ͘Ɖ͘Ŭ͖͘
+ϮͿ art. 177 § 1ĂŬ͘Ɖ͘Ŭ͘
+
+WŽŬƌǌǇǁĚǌŽŶǇwykazuje lękŝŽďĂǁǇ
+
+ ŶŝĞ
+
+ƉƌǌĞĚ͗
+
+ ƚĂŬ͗͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘
+
+ϭͿ określonymi ŵŝĞũƐĐĂŵŝ͕
+ϮͿ sprawcą
+–co może powodować
+ƵƉŽŬƌǌǇǁĚǌŽŶĞŐŽskrępowanie
+ƉŽĚĐǌĂƐczynności procesowej͘
+hǁĂŐĂ͗ƚŽƵƐƚĂůĞŶŝĞũĞƐƚszczególnie
+
+;należy wskazać͕jakiego rodzaju lękŝŽďĂǁǇ
+występują u pokrzywdzonego)
+
+hǁĂŐĂ͗jeśli zaznaczono odpowiedź „ƚak”,
+należy rozważyć ǌĂƐƚŽƐŽǁĂŶŝĞ͗
+ϭͿ art. 299a § 1 Ŭ͘Ɖ͘Ŭ͖͘
+ϮͿ art. 390 § 2 Ŭ͘Ɖ͘Ŭ͖͘
+ϯͿ Ăƌƚ͘177 § 1a Ŭ͘Ɖ͘Ŭ͘
+
+ŝƐƚŽƚŶĞǁƉƌǌǇƉĂĚŬƵ͗
+ϭͿ pokrzywdzonego małoletniego͖
+ϮͿ pokrzywdzonego posiadającego
+doświadczenie uchodźcze;
+ϯͿ pokrzywdzonego, który przynależy
+do określonego kręgu kulturowego͘
+^ƚƌŽŶĂϮǌϭϬ
+
+Dziennik Ustaw
+
+Poz. 161
+
+W postępowaniu przygotowawczym
+
+ ŶŝĞ
+
+pokrzywdzony wskazuje na potrzebę
+
+ ƚĂŬ͗͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘
+;należy wpisaćĚĂŶĞŽƐŽďǇ͕
+którą wskazuje pokrzywdzony)
+
+obecności innej osoby podczas
+czynności procesowej͘
+
+hǁĂŐĂ͗jeśli zaznaczono odpowiedź „ƚak”,
+należy rozważyć ǌĂƐƚŽƐŽǁĂŶŝĞĂƌƚ͘ϮϵϵĂ
+§ϭŬ͘Ɖ͘Ŭ͘
+
+hpokrzywdzonego występują
+
+ ŶŝĞ
+
+problemy zdrowotne mogące utrudniać
+
+ ƚĂŬ͗͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘
+;należy ǁƐŬĂzać͕ũĂŬŝĞŐŽƌŽĚǌĂũƵƉƌŽďůĞŵǇ
+występują u ƉŽŬƌǌǇǁĚǌŽŶĞŐŽͿ
+
+ƉƌǌĞƉƌŽǁĂĚǌĞŶŝĞůƵďpowtórzenie
+czynności.
+
+hǁĂŐĂ͗jeśli zaznaczono odpowiedź „ƚak”,
+należy rozważyć ǌĂƐƚŽƐŽǁĂŶŝĞ͗
+ϭͿ art. 147 § 1 Ŭ͘Ɖ͘Ŭ͘ǁŽĚŶŝĞƐŝĞŶŝƵ
+ĚŽczynności, o której mowa w Ăƌƚ͘ϭϰϯ
+§ 1 pkt 2 Ŭ͘Ɖ͘Ŭ͖͘
+ϮͿ art. 177 § 1ĂŬ͘Ɖ͘Ŭ͘
+
+W postępowaniu sądowym
+
+ ŶŝĞ
+
+pokrzywdzony jest przesłuchiwany
+
+ ƚĂŬ
+
+ǁcharakterze świadka w drodze
+ƉŽŵŽĐǇƉƌĂǁŶĞũ;Ăƌƚ͘ϯϵϲŬ͘Ɖ͘Ŭ͘Ϳ͘
+
+hǁĂŐĂ͗jeśli zaznaczono odpowiedź „ƚak”,
+należy rozważyć zastosowanie Ăƌƚ͘ϭϰϳ
+§ϭŬ͘Ɖ͘Ŭ͘w odniesieniu do czynności,
+Žktórej mowa w art. 143 § 1 pkt 2 Ŭ͘Ɖ͘Ŭ͘
+
+WŽŬƌǌǇǁĚǌŽŶǇůĞĐǌǇłsię
+
+ ŶŝĞ
+
+ƉƐǇĐŚŝĂƚƌǇĐǌŶŝĞůƵďŶĞƵƌŽůŽŐŝĐǌŶŝĞ
+
+ ƚĂŬ
+
+ƉƌǌĞĚpopełnieniem ĐǌǇŶƵ
+ǌĂďƌŽŶŝŽŶĞŐŽŶĂjego szkodę ůƵďleczył
+się lubleczy się psychiatrycznie
+ůƵďŶĞƵƌŽůŽŐŝĐǌŶŝĞǁzwiązku
+ǌpopełnieniem czynu zabronionego
+ŶĂjego szkodę.
+
+hǁĂŐĂ͗jeśli zaznaczono odpowiedź „ƚak”,
+należy rozważyćǌĂƐƚŽƐŽǁĂŶŝĞ͗
+ϭͿ Ăƌƚ. 177 § 1a Ŭ͘Ɖ͘Ŭ͖͘
+ϮͿ Ăƌƚ. 185a § 4 Ŭ͘Ɖ͘Ŭ͘ǁŽĚŶŝĞƐŝĞŶŝƵ
+ĚŽƉŽŬƌǌǇǁĚǌŽŶĞŐŽprzestępstwem
+wymienionym w art. 185a § 1 k.p.k.,
+^ƚƌŽŶĂϯǌϭϬ
+
+Dziennik Ustaw
+
+Poz. 161
+
+który ukończył ϭϱůĂƚ͕ĂůĞŶŝĞukończył
+ϭϴůĂƚ–jeżeli przesłuchanie w innych
+warunkach niż wskazane w art. 185a
+§ϭ–ϯŬ.p.k. mogłoby wywrzeć negatywny
+wpływ na jegoƐƚĂŶƉƐǇĐŚŝĐǌŶǇ͘
+W przypadku wątpliwości co ĚŽƐƉŽƐŽďƵ
+przesłuchaniapokrzywdzonego należy
+rozważyć dopuszczenie dowodu z opinii
+biegłego.
+
+Pokrzywdzony korzystałǌĞǁƐƉĂƌĐŝĂ
+
+ ŶŝĞ
+
+ƉƐǇĐŚŽůŽŐĂƉƌǌĞĚpopełnieniem ĐǌǇŶƵ
+
+ ƚĂŬ
+
+ǌĂďƌŽŶŝŽŶĞŐŽŶĂjego szkodę
+ůƵďkorzystał lub korzysta ze wsparcia
+ƉƐǇĐŚŽůŽŐĂw związku zpopełnieniem
+ĐǌǇŶƵǌĂďƌŽŶŝŽŶĞŐŽŶĂjego szkodę.
+
+hǁĂŐĂ͗jeśli zaznaczono odpowiedź „ƚak”,
+należy rozważyć zastosowanieĂƌƚ͘ϭϴϱĂ
+§ϰŬ͘Ɖ͘Ŭ͘ǁŽĚŶŝĞƐŝĞŶŝƵĚŽƉŽŬƌǌǇǁĚǌŽŶĞŐŽ
+przestępstwem wymienionym w art. 185a
+§1 k.p.k., który ukończył ϭϱůĂƚ͕ĂůĞŶŝĞ
+ukończył 18 lat–jeżeli przesłuchanie
+ǁŝŶŶǇĐŚǁĂƌƵŶŬĂĐŚniż wskazane
+ǁĂƌƚ͘185a § 1 Ŭ.p.k. mogłoby wywrzeć
+negatywny wpływ na jego stan psychiczny.
+W przypadku wątpliwości co do sposobu
+przesłuchania pokrzywdzonego należy
+rozważyć dopuszczenie dowodu zŽƉŝŶŝŝ
+biegłego.
+
+Wokrzywdzony orientuje się co do ĐǌĂƐƵ  ŽƌŝĞŶƚuje się
+;określa datę͗dzień ƚǇŐŽĚŶŝĂ͕miesiąc,
+ƌŽŬ͕ƉŽƌęƌŽŬƵͿ͘
+
+ ma problemy z orientacją
+hǁĂŐĂ͗jeśli zaznaczono odpowiedź
+„ŵĂproblemy z orientacją”͕
+należyrozważyć zastosowaniĞ͗
+ϭͿ Ăƌƚ͘ϮϵϵĂ§ 1Ŭ͘Ɖ͘Ŭ͖͘
+^ƚƌŽŶĂϰǌϭϬ
+
+Dziennik Ustaw
+
+Poz. 161
+
+ϮͿ Ăƌƚ͘ϭϴϱĞŬ͘Ɖ͘Ŭ͕͘ŐĚǇƐƚĂŶƚĞŶũĞƐƚ
+związany z zaburzeniem psychicznym͕
+ƌŽǌǁŽũŽǁǇŵ͕zakłóceniem zdolności
+ƉŽƐƚƌǌĞŐĂŶŝĂůƵďŽĚƚǁĂƌǌĂŶŝĂ
+postrzeżeń͘
+Eależy ustalić, czy przesłuchanie wzwykłych
+warunkach mogłoby wpłynąć negatywnie
+ŶĂƐƚĂŶƉƐǇĐŚŝĐǌŶǇƉŽŬƌǌǇǁĚǌŽŶĞŐŽůƵď
+ĐǌǇbyłoby znacznie utrudnione͘
+ϭϬ Wokrzywdzony orientuje się
+ĐŽĚŽmiejsca i okoliczności, w których
+się znajduje (ŽƉŝƐƵũĞ͕ŐĚǌŝĞƚĞƌĂǌũĞƐƚ
+ŽƌĂǌĚůĂĐǌĞŐŽi jak się ƚƵƚĂũǌŶĂlazłͿ͘
+
+ orientuje się
+ ma problemy z orientacją
+hǁĂŐĂ͗jeśli zaznaczono odpowiedź
+„ŵĂproblemy z orientacją”,
+należyrozważyć zastosowanie:
+ϭͿ art. 299a § 1 Ŭ͘Ɖ͘Ŭ͖͘
+ϮͿ Ăƌƚ͘ϭϴϱĞŬ͘Ɖ͘Ŭ͕͘ŐĚǇƐƚĂŶƚĞŶũĞƐƚ
+związany z zaburzeniem ƉƐǇĐŚŝĐǌŶǇŵ͕
+rozwojowym, zakłóceniem zdolności
+ƉŽƐƚƌǌĞŐĂŶŝĂůƵďŽĚƚǁĂƌǌĂŶŝĂ
+postrzeżeń.
+Eależy ustalić, czy przesłuchanie w zwykłych
+warunkach mogłoby wpłynąć negatywnie
+ŶĂƐƚĂŶƉƐǇĐŚŝĐǌŶǇƉŽŬƌǌǇǁĚǌŽŶĞŐŽůƵď
+ĐǌǇbyłoby znacznie utrudnione.
+
+ϭϭ hpokrzywdzonego występują
+ǌĂďƵƌǌĞŶŝĂƉƐǇĐŚŝĐǌŶĞ͕ƌŽǌǁŽũŽǁĞ͕
+zakłóceŶŝĂzdolności postrzegania
+ůƵďodtwarzania postrzeżeń.
+
+ ŶŝĞ
+ ƚĂŬ͗͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘
+;należy ǁƐŬĂzaćƌŽĚǌĂũzaburzeń
+ůƵďzakłóceń)
+
+hǁĂŐĂ͗jeśli zaznaczono odpowiedź „ƚak”͕
+należy rozważyć ǌĂƐƚŽƐŽǁĂŶŝĞĂƌƚ͘ϭϴϱĞŬ͘Ɖ͘Ŭ͘
+
+^ƚƌŽŶĂϱǌϭϬ
+
+Dziennik Ustaw
+
+Poz. 161
+
+Eależy ustalić, czy przesłuchanie w zwykłych
+warunkach mogłoby wpłynąć negatywnie
+ŶĂƐƚĂŶƉƐǇĐŚŝĐǌŶǇƉŽŬƌǌǇǁĚǌŽŶĞŐŽůƵď
+ĐǌǇbyłoby znacznie utrudnione.
+ϭϮ Przesłuchanie w innych warunkach niż
+
+ ŶŝĞ
+
+ǁƐŬĂǌĂŶĞǁĂƌƚ͘ϭϴϱĞŬ͘Ɖ͘Ŭ͘mogłoby
+
+ ƚĂŬ
+
+wpłynąć negatywnie na stan psychiczny
+pokrzywdzonego lub byłoby znacznie
+
+ brak możliwości udzielenia
+ũĞĚŶŽǌŶĂĐǌŶĞũŽĚƉŽǁŝĞĚǌŝ
+
+ƵƚƌƵĚŶŝŽŶĞ͘
+
+hǁĂŐĂ͗jeśliŶŝĞjest możliwe ƵĚǌŝĞůĞŶŝĞ
+ŽĚƉŽǁŝĞĚǌŝĐŽĚŽƐƉŽƐŽďƵƉƌǌĞƉƌŽǁĂĚǌĞŶŝĂ
+czynności͕należy rozważyć dopuszczenie
+dowodu z opinii biegłego͘
+
+ϭϯ Przesłuchanie może być
+ƉƌǌĞƉƌŽǁĂĚǌŽŶĞǁŽĚƉŽǁŝĞĚŶŝŽ
+ƉƌǌǇƐƚŽƐŽǁĂŶǇŵƉŽŵŝĞƐǌĐǌĞŶŝƵ
+ǁsiedzibie sądu lub poza jego siedzibą͘
+
+ ŶŝĞ͗͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘
+;należy ǁƐŬĂzaćprzyczynę)
+ ƚĂŬ
+hǁĂŐĂ͗ǁƉƌǌǇƉĂĚŬƵŐĚǇƉŽŬƌǌǇǁĚǌŽŶǇ
+ŶŝĞmoże być przesłuchany w odpowiednio
+ƉƌǌǇƐƚŽƐŽǁĂŶǇŵƉŽŵŝĞƐǌĐǌĞŶŝƵǁƐŝĞĚǌŝďŝĞ
+sądu lub poza jego siedzibą, przesłuchanie
+może odbyć sięǁŝŶŶǇŵŵŝĞũƐĐƵ–jeżeli
+uzasadniają to indywidualne potrzeby
+ƉŽŬƌǌǇǁĚǌŽŶĞŐŽŽƌĂǌjeżeli ŝƐƚŶŝĞũĞ
+możliwość utrwalenia czynności 
+za pomocą urządzenia rejestrującego 
+obraz i dźwięk. Należy ustalić miejsce, 
+w którym można przeprowadzić
+przesłuchanie.
+
+ϭϰ Pokrzywdzony ujawnia obawy związane
+z płcią sprawcy, które przejawiają się
+ǁszczególności trudnością
+ǁŬŽŶƚƌŽůŽǁĂŶŝƵĞŵŽĐũŝŝƌĞĂŬĐũŝ͘
+
+ ŶŝĞ
+ ƚĂŬ͗͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘
+;należy ǁƐŬĂzaćpłeć, która wywołuje 
+ŽďĂǁǇƵƉŽŬƌǌǇǁĚǌŽŶĞŐŽͿ
+
+^ƚƌŽŶĂϲǌϭϬ
+
+Dziennik Ustaw
+
+Poz. 161
+
+hǁĂŐĂ͗ǁƉƌǌǇƉĂĚŬƵƐƚŽƐŽǁĂŶŝĂƚƌǇďƵ
+określonegoǁ͗
+ϭͿ Ăƌƚ͘ϭϴϱĂŬ͘Ɖ͘Ŭ͘ůƵďϭϴϱĞŬ͘Ɖ͘Ŭ͘należy
+zapewnić biegłego płci wskazanej przez
+pokrzywdzonego, chyba że będzie to
+utrudniać postępowanie –ŽƌŐĂŶ
+prowadzący czynnośćƵƐƚĂůĂ͕na przykład
+ǁƌŽǌŵŽǁŝĞǌƉŽŬƌǌǇǁĚǌŽŶǇŵ͕
+ũĂŬŝĞũpłci ŵĂbyćbiegły biorący udział
+ǁpostępowaniƵ͖
+ϮͿ Ăƌƚ͘ϭϴϱĐŬ͘Ɖ͘Ŭ͘ŶĂǁŶŝŽƐĞŬ
+pokrzywdzonego należy zapewnić,
+ĂďǇbiegły psycholog biorący udział
+ǁprzesłuchaniu był osobą o wskazanej
+przez niego płci, chyba że będzie
+ƚŽutrudniać postępowanie.
+ϭϱ Na rozprawie mogą być roztrząsane
+
+ ŶŝĞ
+
+szczegóły życia intymnego lub
+
+ ƚĂŬ
+
+szczegóły ze sfery prywatności
+ƉŽŬƌǌǇǁĚǌŽŶĞŐŽ͕których ƵũĂǁŶŝĞŶŝĞ
+publiczności może wywołać poważne
+następstwa dlaƉŽŬƌǌǇǁĚǌŽŶĞŐŽ͘
+
+hǁĂŐĂ͗jeśli zaznaczono odpowiedź „ƚak”͕
+należy rozważyć zastosowaniĞĂƌƚ͘360 § 1
+ƉŬƚϭůŝƚ͘ĚŬ͘Ɖ͘Ŭ͘
+
+ϭϲ Na rozprawie mogą być roztrząsane
+
+ ŶŝĞ
+
+okoliczności dotyczące życia
+
+ ƚĂŬ
+
+ƉƌǇǁĂƚŶĞŐŽƉŽŬƌǌǇǁĚǌŽŶĞŐŽ͕
+którǇzłożył wniosek o ściganie͕
+ŽƌĂǌǌĂĐŚŽĚǌŝƉŽƚƌǌĞďĂŽĐŚƌŽŶǇ
+ŝŶƚĞƌĞƐƵƉƌǇǁĂƚŶĞŐŽƉŽŬƌǌǇǁĚǌŽŶĞŐŽ͕
+
+hǁĂŐĂ͗jeśli zaznaczono odpowiedź „ƚĂŬ”͕
+należy rozważyć zastosowanie podczas
+postępowania przed sądem art. 360 § 1
+ƉŬƚϯŬ͘Ɖ͘Ŭ͘
+
+a pokrzywdzony ten zażądał wyłączenia
+jawności rozprawy͘
+
+^ƚƌŽŶĂϳǌϭϬ
+
+Dziennik Ustaw
+
+ϭϳ Inne ustalone właściwości i warunki
+ŽƐŽďŝƐƚĞ, któremogą mieć wpływ
+ŶĂocenę potrzeby zastosowania:
+ϭͿ art. 147 § 1 Ŭ͘Ɖ͘Ŭ͘ǁŽĚŶŝĞƐŝĞŶŝƵ
+ĚŽczynności, o której mowa
+ǁĂƌƚ͘143 § 1 pkt 2 Ŭ͘Ɖ͘Ŭ͖͘
+ϮͿ art. 177 § 1aŬ͘Ɖ͘Ŭ͕͘
+Ăƌƚ͘ϭϴϰ–ϭϴϱĐŬ͘Ɖ͘Ŭ͕͘
+Ăƌƚ͘ϭϴϱĞŬ͘Ɖ͘Ŭ͕͘Ăƌƚ͘299a § 1Ŭ͘Ɖ͘Ŭ͕͘
+art. 360 §ϭƉŬƚϭůŝƚ͘ĚŝƉŬƚϯŬ͘Ɖ͘Ŭ͕͘
+Ăƌƚ͘390 §ϮŝϯŬ͘Ɖ͘Ŭ͘ŽƌĂǌĂƌƚ͘ϭϬ
+
+Poz. 161
+
+͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘
+͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘
+͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘
+͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘
+͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘
+͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘
+͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘
+͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘
+͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘
+͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘
+
+ƵƐƚ͘ϮƵƐƚĂǁǇǌĚŶŝĂϮϴůŝƐƚŽƉĂĚĂ
+ϮϬϭϰƌ͘ŽŽĐŚƌŽŶŝĞŝƉŽŵŽĐǇĚůĂ
+ƉŽŬƌǌǇǁĚǌŽŶĞŐŽŝświadka͘
+Część B͘Zodzaj i rozmiar ujemnych następstw przestępstwa popełnionego 
+na szkodę pokrzywdzonego
+
+Charakter zgłaszanego przestępstwa
+
+PrzestępstwoǌĂƌƚ͘……………………͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘
+
+ŝokoliczności jego popełnienia͘
+
+hǁĂŐĂ͗
+
+ϭͿ obligatoryjnie należy zastosować tryb
+określonyǁ͗
+ĂͿ Ăƌƚ͘ϭϴϱĂŬ͘Ɖ͘Ŭ͘–ǁƉƌǌǇƉĂĚŬƵ
+pokrzywdzonego przestępstwem
+wymienionym w art. 185a § 1 Ŭ͘Ɖ͘Ŭ͕͘
+którǇnie ukończył 15 lat͕
+ďͿ Ăƌƚ͘ϭϴϱĐŬ͘Ɖ͘Ŭ͘–ǁƉƌǌǇƉĂĚŬƵ
+pokrzywdzonego przestępstwem
+ǁǇŵŝĞŶŝŽŶǇŵǁĂƌƚ͘ϭϵϳ–ϭϵϵ
+<ŽĚĞŬƐƵŬĂƌŶĞŐŽ͖
+
+^ƚƌŽŶĂϴǌϭϬ
+
+Dziennik Ustaw
+
+– 10 –
+
+Poz. 161
+
+ϮͿ na wniosek pokrzywdzonego należy
+rozważyć zastosowanie Ăƌƚ͘ϯϵϬ
+§ϯŬ͘Ɖ͘Ŭ͘w sprawie o przestępstwo
+zagrożone karą pozbawienia wolności,
+której górna granica wynosi co najmniej
+8 lat, umyślne przestępstwo 
+przeciwko życiu i zdrowiu, przeciwko
+wolności lubprzestępstwo z użyciem
+przemocy lub groźby bezprawnej–
+gdy podczas postępowania przed 
+sądem obecność oskarżonego mogłaby
+oddziaływać krępująco na
+ƉŽŬƌǌǇǁĚǌŽŶĞŐŽ͘
+
+/ƐƚŶŝĞũĞƵǌĂƐĂĚŶŝŽŶĂŽďĂǁĂ
+
+ ŶŝĞ
+
+niebezpieczeństwa dla życia, zdrowia,
+
+ ƚĂŬ
+
+wolności albo ŵŝĞŶŝĂǁǌŶĂĐǌŶǇĐŚ
+ƌŽǌŵŝĂƌĂĐŚƉŽŬƌǌǇǁĚǌŽŶĞŐŽůƵďŽƐŽďǇ
+dla niego najbliższej.
+
+hǁĂŐĂ͗jeśli zaznaczono odpowiedź „ƚak”͕
+należy rozważyć zastosowaniĞĂƌƚ͘ϭϴϰŬ͘Ɖ͘Ŭ͘
+;ǁǇĚĂŶŝĞƉŽƐƚĂŶŽǁŝĞŶŝĂŽǌĂĐŚŽǁĂŶŝƵ
+ǁtajemnicy okoliczności umożliwiających
+ujawnienie tożsamości pokrzywdzonego)͘
+
+Pokrzywdzony doznał obrażeń ciała.
+
+ ŶŝĞ
+ ƚĂŬ
+hǁĂŐĂ͗jeśli zaznaczono odpowiedź „ƚak”͕
+należy rozważyć zastosowaniĞ͗
+ϭͿ art. 147 § 1 Ŭ͘Ɖ͘Ŭ͘ǁŽĚŶŝĞƐŝĞŶŝƵ
+ĚŽczynności, o której mowa 
+ǁart. 143 § 1 pkt 2 Ŭ͘Ɖ͘Ŭ͖͘
+ϮͿ art. 177 § 1a Ŭ͘Ɖ͘Ŭ͘
+
+^ƚƌŽŶĂϵǌϭϬ
+
+Dziennik Ustaw
+
+– 11 –
+
+Istnieje zagrożenie dla zdrowia
+
+ ŶŝĞ
+
+ƉƐǇĐŚŝĐǌŶĞŐŽƉŽŬƌǌǇǁĚǌŽŶĞŐŽ͘
+
+ ƚĂŬ
+
+Poz. 161
+
+hǁĂŐĂ͗jeśli zaznaczono odpowiedź „ƚak”͕
+należy rozważyć ǌĂƐƚŽƐŽǁĂŶŝĞĂƌƚ͘ϭϬ
+ƵƐƚ͘ϮƵƐƚĂǁǇǌĚŶŝĂϮϴůŝƐƚŽƉĂĚĂϮϬϭϰƌ͘
+ŽŽĐŚƌŽŶŝĞŝƉŽŵŽĐǇĚůĂƉŽŬƌǌǇǁĚǌŽŶĞŐŽ
+ŝświadka͘
+
+/ŶŶǇƌŽĚǌĂũŝƌŽǌŵŝĂƌƵũĞŵŶǇĐŚ
+następstw przestępstwa popełnionego
+na szkodę pokrzywdzonego, któremogą
+mieć wpływ na potrzebę zastosowania:
+ϭͿ art. 147 § 1 Ŭ͘Ɖ͘Ŭ͘ǁŽĚŶŝĞƐŝĞŶŝƵĚŽ
+czynności, o której mowa w art. 143
+§ 1 pkt 2 Ŭ͘Ɖ͘Ŭ͖͘
+ϮͿ Ăƌƚ. 177 § 1a Ŭ͘Ɖ͘Ŭ͕͘
+Ăƌƚ͘ϭϴϰ–ϭϴϱĐŬ͘Ɖ͘Ŭ͕͘Ăƌƚ͘ϭϴϱĞŬ͘Ɖ͘Ŭ͕͘
+Ăƌƚ͘299a § 1 Ŭ͘Ɖ͘Ŭ͕͘art. 360 § 1 pkt 1
+ůŝƚ͘ĚŽƌĂǌƉŬƚϯŬ͘Ɖ͘Ŭ͕͘art. 390 § 2
+ŝϯŬ͘Ɖ͘Ŭ͘ŽƌĂǌĂƌƚ͘ϭϬƵƐƚ͘ϮƵƐƚĂǁǇ
+
+͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘
+͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘
+͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘
+͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘
+͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘
+͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘
+͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘
+͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘
+͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘
+͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘
+͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘
+
+ǌĚŶŝĂϮϴůŝƐƚŽƉĂĚĂϮϬϭϰƌ͘
+ŽŽĐŚƌŽŶŝĞŝƉŽŵŽĐǇĚůĂ
+ƉŽŬƌǌǇǁĚǌŽŶĞŐŽŝświadka.
+
+^ƚƌŽŶĂϭϬǌϭϬ
+
+Dziennik Ustaw
+
+– 12 –
+
+Poz. 161
+Załącznik nr 2
+
+Załącznik nr 2
+WZÓR
+WZÓR
+
+<ǁĞƐƚŝŽŶĂƌŝƵƐǌŝŶĚǇǁŝĚƵĂůŶĞũŽĐĞŶǇświadka
+/ndywidualnej oceny świadka, w oparciu o ten kwestionariusz, należy dokonać͕jeżeli
+Ƶświadka zostaną zaobserwowane lub ustalonena podstawie dokumentów znajdujących
+się wĂŬƚĂĐŚƐƉƌĂǁǇ͗
+• ƐƚĂŶƉƐǇĐŚŽƐŽŵĂƚǇĐǌŶǇůƵď
+• cechy zachowania oraz komunikowania się wskazujące, że u świadka występują
+zaburzenia psychiczne, rozwojowe, zakłócenia zdolności postrzegania lub odtwarzania
+przez niego postrzeżeń 
+–uzasadniające przekonanie, że przesłuchanie powinno odbyć się w trybie określonym
+ǁĂƌƚ͘ϭϴϱĞƵƐƚĂǁǇǌĚŶŝĂϲĐǌĞƌǁĐĂϭϵϵϳƌ͘–Kodeks postępowania karnego 
+;ǌ͘h͘ǌϮϬϮϱƌ͘ƉŽǌ͘ϰϲͿ͕ǌǁĂŶĞũĚĂůĞũ„k͘Ɖ͘Ŭ͘”.
+Przed przystąpieniem do wypełniania kwestionariusza zawsze należy ustalić, czy świadek͗
+ϭͿ włada językiem polskim w stopniu komunikatywnym –ĂďǇmożna było ƐƚǁŝĞƌĚǌić͕
+ĐǌǇƉƌǌǇƉƌǌĞƉƌŽǁĂĚǌĂŶǇĐŚczynnościach powinien być obecny tłumacz języka obcego;
+ϮͿ posiada szczególne potrzeby w komunikowaniu się –ĂďǇmożna było ƐƚǁŝĞƌĚǌić͕ĐǌǇƉƌǌǇ
+ƉƌǌĞƉƌŽǁĂĚǌĂŶǇĐŚczynnościach powinien być obecny͗
+ĂͿ tłumacz ƉŽůƐŬŝĞŐŽũęzyka ŵŝŐŽǁĞŐŽ;W:DͿ͕
+ďͿ biegłǇz zakresu komunikacji wspomagającej i alternatywnej (biegłǇƉŽƐługującǇsię
+systemem komunikacji, z którego korzystaświadekϭͿ͘
+
+Imię i nazwisko ŽƌĂǌĚĂƚĂƵƌŽĚǌĞŶŝĂświadka͗
+EƵŵĞƌƐƉƌĂǁǇ͗
+
+Chodzi o system znaków manualnych, system znaków graficznych lub system znaków przestrzennoͲĚŽƚǇŬŽǁǇĐŚ͘
+^ƚƌŽŶĂϭǌϯ
+
+Dziennik Ustaw
+
+– 13 –
+
+Poz. 161
+
+Właściwości i warunki osobiste świadka
+
+hświadka występująǌĂďƵƌǌĞŶŝĂ
+
+ ƚĂŬ͗͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘
+;należy ǁƐŬĂzaćrodzaj zaburzeń
+ůƵďzakłóceńͿ
+
+ƉƐǇĐŚŝĐǌŶĞ͕ƌŽǌǁŽũŽǁĞ, zakłóceŶŝĂ
+zdolności postrzegania lub
+odtwarzania postrzeżeń.
+
+Należy ustalić, czy przesłuchanie
+ǁzwykłych warunkach mogłoby wpłynąć
+ŶĞŐĂƚǇǁŶŝĞŶĂƐƚĂŶƉƐǇĐŚŝĐǌŶǇświadkaůƵď
+ĐǌǇbyłoby znacznie utrudnione.
+
+Przesłuchanie w innych warunkach niż
+
+ ŶŝĞ
+
+ǁƐŬĂǌĂŶĞǁĂƌƚ͘ϭϴϱĞŬ͘Ɖ͘Ŭ͘mogłoby
+
+ ƚĂŬ
+
+wpłynąć negatywnie na stan
+psychiczny świadka lub byłoby
+
+ ďrak możliwości udzielenia
+ũĞĚŶŽǌŶĂĐǌŶĞũŽĚƉŽǁŝĞĚǌŝ
+
+ǌŶĂĐǌŶŝĞƵƚƌƵĚŶŝŽŶĞ͘
+
+hǁĂŐĂ͗jeśli nie jest możliweƵĚǌŝĞůĞŶŝĞ
+ŽĚƉŽǁŝĞĚǌŝĐŽĚŽƐƉŽƐŽďƵ
+przeprowadzenia czynności͕należy
+rozważyć dopuszczenie dowodu z opinii
+biegłego.
+
+Świadekujawnia obawy związane
+ǌokreśloną płcią͕które przejawiają się
+ǁszczególności trudnością
+ǁŬŽŶƚƌŽůŽǁĂŶŝƵĞŵŽĐũŝŝƌĞĂŬĐũŝ͘
+
+ ŶŝĞ
+ ƚĂŬ͗͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘
+;należy ǁƐŬĂzaćpłeć, która wywołuje 
+ŽďĂǁǇƵświadkaͿ
+
+hǁĂŐĂ͗ǁƉƌǌǇƉĂĚŬƵƐƚŽƐŽǁĂŶŝĂƚƌǇďƵ
+określonegoǁĂƌƚ͘ϭϴϱĞŬ͘Ɖ͘Ŭ͘należy
+zapewnićbiegłego płci wskazanej przez
+świadka, chyba że będzie to utrudniać
+postępowanie –organ prowadzący
+czynnośćƵƐƚĂůĂǁrozmowie ze świadkiem,
+jakiej płci ma byćbiegły biorący udział
+ǁpostępowaniu͘
+
+^ƚƌŽŶĂϮǌϯ
+
+Dziennik Ustaw
+
+Przesłuchanie może być
+ƉƌǌĞƉƌŽǁĂĚǌŽŶĞǁŽĚƉŽǁŝĞĚŶŝŽ
+
+– 14 –
+
+Poz. 161
+
+ ŶŝĞ͗͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘
+;należy ǁƐŬĂzaćprzyczynę)
+
+ƉƌǌǇƐƚŽƐŽǁĂŶǇŵƉŽŵŝĞƐǌĐǌĞŶŝƵ
+
+ ƚĂŬ
+
+ǁsiedzibie sądu lub poza ũĞŐŽ
+
+hǁĂŐĂ͗ǁƉƌǌǇƉĂĚŬƵŐĚǇświadek nie może
+
+siedzibą͘
+
+być przesłuchany ǁŽĚƉŽǁŝĞĚŶŝŽ
+ƉƌǌǇƐƚŽƐŽǁĂŶǇŵƉŽŵŝĞƐǌĐǌĞŶŝƵǁƐŝĞĚǌŝďŝĞ
+sądu lub poza jego siedzibą͕przesłuchanie
+może odbyć sięǁŝŶŶǇŵŵŝĞũƐĐƵ–jeżeli
+uzasadniają to indywidualne potrzeby
+świadka oraz jeżeliistnieje możliwość
+utrwalenia czynności za pomocą urządzenia
+rejestrującego obraz i dźwięk͘Należy
+ustalić miejsce, w którym można
+przeprowadzić przesłuchanie.
+
+^ƚƌŽŶĂϯǌϯ

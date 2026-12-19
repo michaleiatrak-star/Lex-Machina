@@ -1,0 +1,337 @@
+ŹRÓDŁO: Dz.U. 2026 poz. 1658 (ELI DU/2026/1658) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2026/1658/text.pdf
+SHA-256 PDF: 135797f73055a799e456bb8c5de4821396fb7b99dc425651faa8d4e2068c1197
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2026/1658; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 10 grudnia 2026 r.
+Poz. 1658
+ROZPORZĄDZENIE
+MINISTRA FINANSÓW I GOSPODARKI 1)
+z dnia 3 grudnia 2026 r.
+w sprawie wzoru deklaracji uproszczonej w sprawie podatku akcyzowego od nabycia wewnątrzwspólnotowego
+wyrobów akcyzowych objętych stawką podatku akcyzowego inną niż stawka zerowa
+Na podstawie art. 78 ust. 10 ustawy z dnia 6 grudnia 2008 r. o podatku akcyzowym (Dz. U. z 2026 r. poz. 412, 414, 846,
+1206, 1398 i 1540) zarządza się, co następuje:
+§ 1. Określa się wzór deklaracji uproszczonej w sprawie podatku akcyzowego od nabycia wewnątrzwspólnotowego
+wyrobów akcyzowych objętych stawką podatku akcyzowego inną niż stawka zerowa (AKC-UA), stanowiący załącznik do
+rozporządzenia.
+§ 2. W przypadku rozliczeń podatku akcyzowego od urządzeń do waporyzacji, dla których obowiązek podatkowy powstał
+przed dniem wejścia w życie niniejszego rozporządzenia, w deklaracji według wzoru określonego w załączniku do niniejszego rozporządzenia w części D w kolumnie „b” „Nazwa wyrobów akcyzowych, dla których ustalono odrębne stawki podatku” w danym wierszu należy wskazać jeden z następujących rodzajów urządzeń do waporyzacji: wielorazowe papierosy
+elektroniczne, podgrzewacze albo urządzenia wielofunkcyjne.
+§ 3. Traci moc rozporządzenie Ministra Finansów z dnia 17 czerwca 2025 r. w sprawie wzoru deklaracji uproszczonej
+w sprawie podatku akcyzowego od nabycia wewnątrzwspólnotowego wyrobów akcyzowych objętych stawką podatku
+akcyzowego inną niż stawka zerowa (Dz. U. poz. 822).
+§ 4. Rozporządzenie wchodzi w życie z dniem 8 lutego 2027 r.
+Minister Finansów i Gospodarki: wz. J. Neneman
+
+Minister Finansów i Gospodarki kieruje działem administracji rządowej – finanse publiczne, na podstawie § 1 ust. 2 pkt 3 rozporządzenia Prezesa Rady Ministrów z dnia 25 lipca 2025 r. w sprawie szczegółowego zakresu działania Ministra Finansów i Gospodarki
+(Dz. U. poz. 997).
+
+Dziennik Ustaw
+
+Poz. 1658
+Załącznik do rozporządzenia Ministra Finansów i Gospodarki
+
+Załącznik do rozporządzenia
+Finansów
+i Gospodarki
+z dnia 3 grudnia Ministra
+2026 r. (Dz.
+U. poz. 1658)
+z dnia 3 grudnia 2026 r. (Dz. U. poz. )
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY.
+
+1. Identyfikator podatkowy NIP / numer PESEL
+
+(niepotrzebne skreślić)
+
+podatnika
+
+Składanie w postaci elektronicznej: www.puesc.gov.pl
+
+2. Nr dokumentu
+
+3. Status
+
+AKC-UA
+DEKLARACJA UPROSZCZONA W SPRAWIE PODATKU AKCYZOWEGO OD NABYCIA
+WEWNĄTRZWSPÓLNOTOWEGO WYROBÓW AKCYZOWYCH OBJĘTYCH STAWKĄ
+PODATKU AKCYZOWEGO INNĄ NIŻ STAWKA ZEROWA
+Podstawa prawna:
+
+Art. 78 ust. 1 pkt 3 ustawy z dnia 6 grudnia 2008 r. o podatku akcyzowym, zwanej dalej „ustawą”.
+
+Termin składania:
+
+Do 10 dni, licząc od dnia powstania obowiązku podatkowego, w przypadku nabycia wewnątrzwspólnotowego wyrobów akcyzowych
+znajdujących się poza procedurą zawieszenia poboru akcyzy, dokonanego na potrzeby wykonywanej przez podatnika działalności
+gospodarczej.
+
+Miejsce składania:
+
+Urząd skarbowy, przy pomocy którego wykonuje swoje zadania naczelnik urzędu skarbowego właściwy ze względu na miejsce
+wykonywania czynności lub wystąpienia stanów faktycznych, podlegających opodatkowaniu podatkiem akcyzowym; jeżeli czynności
+podlegające opodatkowaniu są wykonywane lub stany faktyczne podlegające opodatkowaniu występują na obszarze właściwości
+miejscowej dwóch lub więcej naczelników urzędów skarbowych – zgodnie z art. 14 ust. 4-4f ustawy; jeżeli właściwym organem
+podatkowym jest Naczelnik Trzeciego Urzędu Skarbowego Warszawa-Śródmieście w Warszawie, to miejscem składania jest Trzeci
+Urząd Skarbowy Warszawa-Śródmieście w Warszawie.
+
+A. WŁAŚCIWY ORGAN I CEL SKŁADANIA DEKLARACJI
+4. Naczelnik urzędu skarbowego
+5. Cel złożenia formularza (zaznaczyć właściwy kwadrat):
+
+❑ 1. złożenie deklaracji
+
+❑ 2. korekta deklaracji1)
+
+B. DANE PODATNIKA
+
+B.1. DANE IDENTYFIKACYJNE
+6. Rodzaj podatnika (zaznaczyć właściwy kwadrat):
+
+❑ 1. podatnik niebędący osobą fizyczną ❑ 2. osoba fizyczna
+
+7. Nazwa pełna2) / Nazwisko, pierwsze imię3)
+
+B.2. ADRES SIEDZIBY2) / ADRES ZAMIESZKANIA3)
+8. Kraj
+
+9. Województwo
+
+11. Gmina
+
+12. Ulica
+
+10. Powiat
+13. Nr domu
+
+15. Miejscowość
+
+14. Nr lokalu
+
+16. Kod pocztowy
+
+C. WYSOKOŚĆ PODATKU AKCYZOWEGO
+Podatek akcyzowy z poz. 118
+
+Zwolnienia i obniżenia
+
+Kwota stanowiąca wartość podatkowych znaków akcyzy
+Kwota stanowiąca wartość podatkowych znaków akcyzy, które zostały naniesione na wyroby
+akcyzowe nabyte wewnątrzwspólnotowo.
+
+Podatek akcyzowy do zapłaty
+Kwota z poz. 17 pomniejszona o kwotę z poz. 18 i 19. Jeżeli różnica jest liczbą ujemną, należy
+wpisać 0.
+
+AKC-UA(4)
+
+106.
+
+105.
+
+107.
+
+Ośmiocyfrowy kod CN
+
+108.
+
+Podstawa opodatkowania7), 8)
+
+109.
+
+Wartość wg maksymalnej ceny
+detalicznej (dotyczy papierosów
+i tytoniu do palenia)
+
+110.
+
+Średnia ważona detaliczna cena
+sprzedaży tytoniu do palenia
+obowiązująca w danym roku
+kalendarzowym (dotyczy
+wyrobów nowatorskich)
+
+Płyn do papierosów
+elektronicznych zawarty
+w jednorazowym papierosie
+elektronicznym
+(zaznaczyć właściwy kwadrat)
+
+100.
+
+112.
+
+39. ❑ tak / ❑ nie
+51. ❑ tak / ❑ nie
+63. ❑ tak / ❑ nie
+75. ❑ tak / ❑ nie
+87. ❑ tak / ❑ nie
+99. ❑ tak / ❑ nie
+111. ❑ tak / ❑ nie
+
+117.
+
+Liczba jednorazowych
+papierosów elektronicznych
+zawierających płyn do
+papierosów elektronicznych9), 10)
+
+27. ❑ tak / ❑ nie
+
+113b.
+
+113a.
+
+101b.
+
+101a.
+
+89b.
+
+89a.
+
+77b.
+
+77a.
+
+65b.
+
+65a.
+
+53b.
+
+53a.
+
+41b.
+
+41a.
+
+29b.
+
+29a.
+
+118.
+
+114.
+
+102.
+
+Podatek akcyzowy12), 13)
+
+115.
+
+103.
+
+116.
+
+104.
+
+AKC-UA(4)
+
+Dziennik Ustaw
+
+RAZEM:
+
+Data powstania obowiązku
+podatkowego6)
+(dzień-miesiąc-rok)
+
+Nazwa wyrobów akcyzowych, dla
+których ustalono odrębne stawki
+podatku4), 5)
+
+Stawka podatku11)
+
+D. OBLICZENIE WYSOKOŚCI PODATKU AKCYZOWEGO OD POSZCZEGÓLNYCH WYROBÓW AKCYZOWYCH
+
+Numer e-SAD14)
+
+Składanie w postaci elektronicznej: www.puesc.gov.pl
+
+Numer GRN15)
+
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY.
+
+Poz. 1658
+
+Dziennik Ustaw
+
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY.
+
+Poz. 1658
+Składanie w postaci elektronicznej: www.puesc.gov.pl
+
+E. PODPIS PODATNIKA LUB OSOBY REPREZENTUJĄCEJ PODATNIKA
+119. Imię
+
+120. Nazwisko
+
+121. Data wypełnienia deklaracji (dzień – miesiąc – rok)
+
+122. Podpis podatnika lub osoby reprezentującej podatnika
+
+123. Numer telefonu lub adres e-mail podatnika lub osoby reprezentującej podatnika (pole nieobowiązkowe)
+
+F. ADNOTACJE URZĘDU SKARBOWEGO16)
+124. Uwagi urzędu skarbowego
+
+125. Identyfikator przyjmującego formularz
+
+126. Podpis przyjmującego formularz
+
+Objaśnienia
+
+Zgodnie z art. 81 albo art. 81b § 1a ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa. W przypadku korekty, o której mowa w art. 81
+§ 2b (tj. gdy z korekty deklaracji wynika nadpłata w wysokości większej niż 10 000 zł) albo art. 81b § 1a ustawy z dnia 29 sierpnia 1997 r. –
+Ordynacja podatkowa, korektę składa się wraz z uzasadnieniem przyczyn korekty.
+Dotyczy podatników niebędących osobami fizycznymi.
+Dotyczy podatników będących osobami fizycznymi.
+W przypadku wykazywania ubytków lub całkowitego zniszczenia wyrobów akcyzowych, o których mowa w art. 2 ust. 1 pkt 20 lit. f ustawy,
+w kolumnie „b”, obok nazwy wyrobów akcyzowych, dla których ustalono odrębne stawki podatku, należy wpisać odpowiednio: „ubytki” lub
+„całkowite zniszczenie”.
+W przypadku urządzeń do waporyzacji w danym wierszu należy wskazać jeden z następujących rodzajów tych urządzeń: wielorazowe
+papierosy elektroniczne na wymienne wkłady, pozostałe papierosy elektroniczne, podgrzewacze albo urządzenia wielofunkcyjne.
+Datę powstania obowiązku podatkowego z tytułu nabycia wewnątrzwspólnotowego wyrobów akcyzowych znajdujących się poza procedurą
+zawieszenia poboru akcyzy określa się na podstawie art. 10 ust. 4, 5 i 6 ustawy, a w przypadku wysyłającego podmiotu zagranicznego –
+art. 10 ust. 7 ustawy.
+W przypadku:
+a) mililitrów – ilość zaokrągla się z dokładnością do jednego miejsca po przecinku,
+b) hektolitrów i kilogramów (z wyłączeniem wyrobów nowatorskich, saszetek nikotynowych i innych wyrobów nikotynowych) – ilość
+zaokrągla się z dokładnością do dwóch miejsc po przecinku,
+c) kilogramów wyrobów nowatorskich, saszetek nikotynowych i innych wyrobów nikotynowych, gigadżuli, tysięcy litrów, tysięcy
+kilogramów, tysięcy sztuk – ilość zaokrągla się z dokładnością do trzech miejsc po przecinku.
+Liczbę urządzeń do waporyzacji wykazuje się jako liczbę całkowitą.
+Pole wypełnia się w przypadku zaznaczenia kwadratu „TAK” w kolumnie „h” „Płyn do papierosów elektronicznych zawarty w jednorazowym
+papierosie elektronicznym”.
+Liczbę jednorazowych papierosów elektronicznych zawierających płyn do papierosów elektronicznych wykazuje się jako liczbę całkowitą.
+Stawkę podatku należy wpisać w pole oznaczone numerem z literą „a”. W przypadku wyrobów akcyzowych, dla których określono stawkę
+kwotową i procentową, w polach oznaczonych numerem z literą „a” należy wpisać stawkę kwotową, w polach oznaczonych numerem
+z literą „b” należy wpisać stawkę procentową.
+Kwoty podatków zaokrągla się do pełnych złotych w ten sposób, że końcówki kwot wynoszące mniej niż 50 groszy pomija się, a końcówki
+kwot wynoszące 50 i więcej groszy podwyższa się do pełnych złotych – zgodnie z art. 63 § 1 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja
+podatkowa.
+W przypadku zaznaczenia kwadratu „TAK” w kolumnie „h” „Płyn do papierosów elektronicznych zawarty w jednorazowym papierosie
+elektronicznym” podatek akcyzowy od płynu do papierosów elektronicznych zawartego w jednorazowym papierosie elektronicznym,
+obliczony według stawki wykazanej w kolumnie „j” „Stawka podatku”, powiększa się o kwotę, o której mowa w art. 99b ust. 4a ustawy.
+Należy wpisać numer referencyjny nadany przez system EMCS PL2 dla elektronicznego uproszczonego dokumentu administracyjnego
+(e-SAD). Kolumnę wypełnia się w przypadku nabycia wewnątrzwspólnotowego przez uprawnionego odbiorcę wyrobów akcyzowych
+wymienionych w załączniku nr 2 do ustawy, objętych stawką podatku akcyzowego inną niż stawka zerowa, z wyłączeniem nabycia
+wewnątrzwspólnotowego dokonywanego na podstawie dokumentu zastępującego e-SAD.
+Należy wpisać unikalny numer referencyjny zabezpieczenia akcyzowego nadany w systemie OSOZ 2. Kolumnę wypełnia
+się w przypadku nabycia wewnątrzwspólnotowego przez uprawnionego odbiorcę wyrobów akcyzowych wymienionych w załączniku
+nr 2 do ustawy, objętych stawką podatku akcyzowego inną niż stawka zerowa, z wyłączeniem nabycia wewnątrzwspólnotowego
+dokonywanego na podstawie dokumentu zastępującego e-SAD.
+Część F nie jest wypełniana w przypadku otrzymania przez urząd skarbowy deklaracji za pomocą środków komunikacji elektronicznej.
+Pouczenia
+
+W przypadku niewpłacenia w obowiązującym terminie podatku z poz. 20 lub wpłacenia go w niepełnej wysokości niniejsza deklaracja stanowi
+podstawę do wystawienia tytułu wykonawczego zgodnie z przepisami ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym
+w administracji.
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie podatku na uszczuplenie grozi odpowiedzialność przewidziana w Kodeksie
+karnym skarbowym.
+
+AKC-UA(4)

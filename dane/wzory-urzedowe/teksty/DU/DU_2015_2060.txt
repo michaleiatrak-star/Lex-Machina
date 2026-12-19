@@ -1,0 +1,982 @@
+ŹRÓDŁO: Dz.U. 2015 poz. 2060 (ELI DU/2015/2060) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2015/2060/text.pdf
+SHA-256 PDF: c1933ebd8d8f29b5797cc4aec2a1250c8b152880d079adf7ce5f923329743f9f
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2015/2060; wzory_urzedowe.py sprawdz --online)
+
+Dokument podpisany
+przez Marek Głuch
+
+DZIENNIK USTAW
+
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 8 grudnia 2015 r.
+Poz. 2060
+
+ROZPORZĄDZENIE
+MINISTRA FINANSÓW 1)
+
+z dnia 20 listopada 2015 r.
+
+w sprawie wzoru zgłoszenia o nabyciu własności rzeczy lub praw majątkowych
+Na podstawie art. 4a ust. 5 ustawy z dnia 28 lipca 1983 r. o podatku od spadków i darowizn (Dz. U. z 2015 r. poz. 86,
+z późn. zm.2)) zarządza się, co następuje:
+§ 1. Rozporządzenie określa:
+
+zakres danych zawartych w zgłoszeniu o nabyciu własności rzeczy lub praw majątkowych;
+
+wzór zgłoszenia o nabyciu własności rzeczy lub praw majątkowych.
+
+datę nabycia;
+
+datę powstania obowiązku podatkowego, a w przypadku nabycia w drodze dziedziczenia dzień uprawomocnienia się
+orzeczenia sądu stwierdzającego nabycie spadku, zarejestrowania aktu poświadczenia dziedziczenia albo wydania
+europejskiego poświadczenia spadkowego;
+miejsce i cel składania zgłoszenia;
+
+dane identyfikacyjne i aktualny adres zamieszkania podatnika obowiązanego do złożenia zgłoszenia;
+
+dane identyfikujące i ostatni adres zamieszkania spadkodawcy, darczyńcy lub innej osoby, od której lub po której zostały nabyte rzeczy lub prawa majątkowe;
+tytuł nabycia własności rzeczy lub praw majątkowych;
+
+rodzaj dokumentu potwierdzającego nabycie własności rzeczy lub praw majątkowych;
+dane dotyczące nabytych rzeczy lub praw majątkowych;
+
+dane dotyczące stosunku osobistego nabywcy do osoby, od której lub po której zostały nabyte rzeczy lub prawa majątkowe;
+
+§ 2. Zgłoszenie, o którym mowa w § 1, zawiera następujące dane:
+
+10) sposób przekazania środków pieniężnych tytułem darowizny lub polecenia darczyńcy;
+11) podpis nabywcy (pełnomocnika).
+
+§ 3. Określa się wzór zgłoszenia o nabyciu własności rzeczy lub praw majątkowych, stanowiący załącznik do rozporządzenia.
+
+Minister Finansów kieruje działem administracji rządowej – finanse publiczne, na podstawie § 1 ust. 2 pkt 2 rozporządzenia Prezesa
+Rady Ministrów z dnia 17 listopada 2015 r. w sprawie szczegółowego zakresu działania Ministra Finansów (Dz. U. poz. 1900).
+Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2015 r. poz. 211, 1045 i 1137.
+
+Dziennik Ustaw
+
+– 2 –
+
+Poz. 2060
+
+§ 4. Do dnia 30 czerwca 2016 r. może być składane w postaci papierowej  zgłoszenie o nabyciu własności rzeczy lub
+praw majątkowych zgodnie ze wzorem obowiązującym przed dniem wejścia w życie niniejszego rozporządzenia, z wyłączeniem zgłoszenia nabycia własności rzeczy lub praw majątkowych tytułem nieodpłatnego zniesienia współwłasności
+i tytułem określonym w art. 1a ustawy z dnia 28 lipca 1983 r. o podatku od spadków i darowizn.
+
+§ 5. Traci moc rozporządzenie Ministra Finansów z dnia 18 grudnia 2006 r. w sprawie wzoru zgłoszenia o nabyciu
+własności rzeczy lub praw majątkowych (Dz. U. Nr 243, poz. 1762, z późn. zm.3)).
+§ 6. Rozporządzenie wchodzi w życie z dniem 1 stycznia 2016 r.
+
+Minister Finansów: P. Szałamacha
+
+Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. U. z 2008 r. Nr 77, poz. 457 i Nr 235, poz. 1590, z 2011 r. Nr 216,
+poz. 1278 oraz z 2014 r. poz. 1379.
+
+Dziennik Ustaw
+
+– 3 –
+
+Poz. 2060
+Załącznik do rozporządzenia Ministra Finansów
+z dnia 20 listopada 2015 r. (poz. 2060)
+3. Status
+Status
+
+2. Nr
+Nr dokumentu
+dokumentu
+
+(niepotrzebne skreślić) podatnika
+1. Identyfikator
+Identyfikator podatkowy
+podatkowyNIP
+NIP // numer
+numer PESEL
+PESEL (niepotrzebne
+skreślić) podatnika
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+SD- Z2
+
+POLA JASNE
+JASNE WYPEŁNIA
+WYPEŁNIA PODATNIK,
+PODATNIK, POLA
+POLA CIEMNE
+CIEMNE WYPEŁNIA
+WYPEŁNIA ORGAN
+ORGAN PODATKOWY.
+PODATKOWY. WYPEŁNIĆ
+WYPEŁNIĆ NA
+NA MASZYNIE,
+MASZYNIE, KOMPUTEROWO
+KOMPUTEROWO LUB
+LUB RĘCZNIE,
+RĘCZNIE, DUŻYMI,
+DUŻYMI, DRUKOWANYMI
+DRUKOWANYMI LITERAMI,
+LITERAMI,
+POLA
+CZARNYMLUB
+LUB NIEBIESKIM
+NIEBIESKIMKOLOREM.
+KOLOREM.
+Składanie w
+w wersji
+wersji elektronicznej:
+elektronicznej: www.portalpodatkowy.mf.gov.pl
+www.portalpodatkowy.mf.gov.pl
+CZARNYM
+Składanie
+
+ZGŁOSZENIE O
+O NABYCIU
+NABYCIU WŁASNOŚCI
+WŁASNOŚCI RZECZY
+RZECZY LUB
+LUB PRAW
+PRAW MAJĄTKOWYCH
+MAJĄTKOWYCH
+ZGŁOSZENIE
+
+4. Data
+Data nabycia
+nabycia (dzień
+(dzień -- miesiąc
+miesiąc -- rok)
+rok)
+
+Podstawaprawna:
+prawna:
+Podstawa
+
+Składający:
+Składający:
+Termin składania:
+składania:
+Termin
+
+Miejsce składania:
+składania:
+Miejsce
+
+1) (dzień - miesiąc - rok)
+5. Data
+Data powstania
+powstania obowiązku
+obowiązku podatkowego
+podatkowego1)
+(dzień - miesiąc - rok)
+
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+Art. 4a
+4a ustawy
+ustawy zz dnia
+dnia 28
+28 lipca
+lipca 1983
+1983 r.r. oo podatku
+podatku od
+od spadków
+spadków ii darowizn
+darowizn (Dz.
+(Dz.U.
+U.zz2015
+2015r.r. poz.
+poz.86,
+86,zzpóźn.
+późn.zm.),
+zm.),
+Art.
+zwanej dalej
+dalej „ustawą”.
+„ustawą”.
+zwanej
+Małżonek, zstępny,
+zstępny, wstępny,
+wstępny, rodzeństwo,
+rodzeństwo, pasierb,
+pasierb, ojczym,
+ojczym, macocha.
+macocha.
+Małżonek,
+miesięcy od
+od dnia
+dnia powstania
+powstania obowiązku
+obowiązku podatkowego,
+podatkowego, oo którym
+którym mowa
+mowa w
+w art.6
+art.6 ust.1
+ust.1 pkt
+pkt 2-5,
+2-5, 77 ii 88 oraz
+oraz ust.2
+ust.2 ustawy,
+ustawy,
+66 miesięcy
+w przypadku
+przypadku nabycia
+nabycia w
+w drodze
+drodze dziedziczenia
+dziedziczenia w
+w terminie
+terminie 66 miesięcy
+miesięcy od
+od dnia
+dnia uprawomocnienia
+uprawomocnienia się
+się orzeczenia
+orzeczenia sądu
+sądu
+aa w
+stwierdzającego nabycie
+nabycie spadku,
+spadku, zarejestrowania
+zarejestrowania aktu
+aktu poświadczenia
+poświadczenia dziedziczenia
+dziedziczenia lub
+lub wydania
+wydania europejskiego
+europejskiego
+stwierdzającego
+poświadczenia spadkowego.
+spadkowego.
+poświadczenia
+Urząd skarbowy,
+skarbowy, przy
+przy pomocy
+pomocy którego
+którego naczelnik
+naczelnik urzędu
+urzędu skarbowego
+skarbowego właściwy
+właściwy w
+w sprawie
+sprawie podatku
+podatku od
+od spadków
+spadków ii darowizn
+darowizn
+Urząd
+wykonuje swoje
+swoje zadania.
+zadania.
+wykonuje
+
+A. MIEJSCE
+MIEJSCE II CEL
+CEL SKŁADANIA
+SKŁADANIA ZGŁOSZENIA
+ZGŁOSZENIA
+
+6. Urząd
+Urząd skarbowy,
+skarbowy, do
+do którego
+którego jest
+jest adresowane
+adresowane zgłoszenie
+zgłoszenie2)
+
+7. Cel
+Cel złożenia
+złożenia formularza
+formularza (zaznaczyć
+(zaznaczyć właściwy
+właściwy kwadrat):
+kwadrat):
+1. złożenie
+złożenie zgłoszenia
+zgłoszenia
+
+2.2. korekta
+korekta zgłoszenia
+zgłoszenia
+
+B. DANE
+DANE IDENTYFIKACYJNE
+IDENTYFIKACYJNE II AKTUALNY
+AKTUALNY ADRES
+ADRES ZAMIESZKANIA
+ZAMIESZKANIA PODATNIKA
+PODATNIKA (spadkobiercy,
+(spadkobiercy,
+obdarowanego, innego
+innego nabywcy)
+nabywcy)
+obdarowanego,
+8. Nazwisko
+Nazwisko
+
+11. Imię
+Imię matki
+matki
+
+10. Imię
+Imię ojca
+ojca
+
+14. Kraj
+Kraj
+
+9. Pierwsze
+Pierwsze imię
+imię
+
+12. Data
+Data urodzenia
+urodzenia (dzień
+(dzień -- miesiąc
+miesiąc -- rok)
+rok)
+
+15. Województwo
+Województwo
+
+17. Gmina
+Gmina
+
+18. Ulica
+Ulica
+
+16. Powiat
+Powiat
+
+19. Nr
+Nr domu
+domu
+
+22. Kod
+Kod pocztowy
+pocztowy
+
+20. Nr
+Nr lokalu
+lokalu
+
+23. Poczta
+Poczta
+
+21. Miejscowość
+Miejscowość
+
+13. Obywatelstwo
+Obywatelstwo
+
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+C.DANE
+DANEIDENTYFIKUJĄCE
+IDENTYFIKUJĄCEIIOSTATNI
+OSTATNIADRES
+ADRESZAMIESZKANIA
+ZAMIESZKANIASPADKODAWCY,
+SPADKODAWCY,DARCZYŃCY
+DARCZYŃCYLUB
+LUBINNEJ
+INNEJ
+OSOBY,OD
+ODKTÓREJ
+KTÓREJLUB
+LUBPO
+POKTÓREJ
+KTÓREJZOSTAŁY
+ZOSTAŁYNABYTE
+NABYTERZECZY
+RZECZYLUB
+LUBPRAWA
+PRAWAMAJĄTKOWE
+MAJĄTKOWE3)3)
+OSOBY,
+(niepotrzebne skreślić)
+24. Identyfikator
+Identyfikator podatkowy
+podatkowyNIP
+NIP // numer
+numer PESEL
+PESEL (niepotrzebne skreślić)
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+26. Pierwsze
+Pierwsze imię
+imię
+
+25. Nazwisko
+Nazwisko
+
+27. Imię
+Imię ojca
+ojca
+30. Kraj
+Kraj
+
+28. Imię
+Imię matki
+matki
+
+29. Data
+Data urodzenia
+urodzenia (dzień
+(dzień -- miesiąc
+miesiąc -- rok)
+rok)
+
+31. Województwo
+Województwo
+
+33. Gmina
+Gmina
+
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+32. Powiat
+Powiat
+
+34. Ulica
+Ulica
+
+37. Miejscowość
+Miejscowość
+
+38. Kod
+Kod pocztowy
+pocztowy
+
+35. Nr
+Nr domu
+domu
+
+36. Nr
+Nr lokalu
+lokalu
+
+39. Poczta
+Poczta
+
+D. TYTUŁ
+TYTUŁ NABYCIA
+NABYCIA WŁASNOŚCI
+WŁASNOŚCI RZECZY
+RZECZY LUB
+LUB PRAW
+PRAW MAJĄTKOWYCH
+MAJĄTKOWYCH
+40. Określenie
+Określenie tytułu
+tytułu nabycia
+nabycia własności
+własności rzeczy
+rzeczylub
+lub praw
+praw majątkowych
+majątkowych (zaznaczyć
+(zaznaczyć właściwy
+właściwy kwadrat):
+kwadrat):
+
+1.1. dziedziczenie
+dziedziczenie
+2.2. zapis
+zapis zwykły
+zwykły
+3.3. dalszy
+dalszy zapis
+zapis
+4.4. zapis
+zapis windykacyjny
+windykacyjny 
+5.5. polecenie
+polecenie testamentowe
+testamentowe 
+6.6. darowizna
+darowizna
+polecenie
+darczyńcy
+zachowek
+nieodpłatne
+zniesienie
+współwłasności
+tytuły
+określone
+art.
+ustawy
+7. polecenie darczyńcy
+8. zachowek
+9. nieodpłatne zniesienie współwłasności i tytuły określone w art. 1a ustawy
+10.
+10.nieodpłatna
+nieodpłatna renta
+renta
+11.
+11. nieodpłatne
+nieodpłatne użytkowanie
+użytkowanie
+12.
+12. nieodpłatna
+nieodpłatna służebność
+służebność
+nabycie
+praw
+wkładów
+oszczędnościowych
+podstawie
+dyspozycji
+wkładcy
+13. nabycie praw do wkładów oszczędnościowych na podstawie dyspozycji wkładcy
+14.
+14. nabycie
+nabycie jednostek
+jednostek uczestnictwa
+uczestnictwa na
+na podstawie
+podstawie dyspozycji
+dyspozycji uczestnika
+uczestnika funduszu
+funduszu inwestycyjnego
+inwestycyjnego otwartego
+otwartego albo
+albo specjalistycznego
+specjalistycznego funduszu
+funduszu inwestycyjnego
+inwestycyjnego
+otwartego na wypadek jego śmierci
+otwartego na wypadek jego śmierci
+
+E. NIEODPŁATNE
+NIEODPŁATNE ZNIESIENIE
+ZNIESIENIE WSPÓŁWŁASNOŚCI
+WSPÓŁWŁASNOŚCI II TYTUŁY
+TYTUŁY OKREŚLONE
+OKREŚLONE W
+W ART.
+ART. 1A
+USTAWY (zaznaczyć
+(zaznaczyć właściwy
+właściwy kwadrat
+kwadrat lub
+lub właściwe
+właściwe kwadraty,
+kwadraty, jeżeli
+jeżeli w
+w poz.
+poz. 40
+40 zaznaczono
+zaznaczono kwadrat
+kwadrat nr
+nr 9)
+USTAWY
+
+ nieodpłatne
+nieodpłatne zniesienie
+zniesienie współwłasności
+współwłasności (całkowite)
+(całkowite)
+42. 
+ nieodpłatne
+nieodpłatne nabycie
+nabycie własności
+własności rzeczy
+rzeczy wspólnej
+wspólnej (wspólnego
+(wspólnego prawa
+prawa majątkowego)
+majątkowego) na
+na dalszą
+dalszą współwłasność
+współwłasność (zwiększenie
+(zwiększenie udziału)
+udziału)
+43. 
+ nieodpłatne
+nieodpłatne nabycie
+nabycie własności
+własności części
+części rzeczy
+rzeczy wspólnej
+wspólnej (wspólnego
+(wspólnego prawa
+prawa majątkowego)
+majątkowego) 44.
+44. 
+ nieodpłatne
+nieodpłatne wyodrębnienie
+wyodrębnienie własności
+własności lokalu
+lokalu
+
+F. RODZAJ
+RODZAJ DOKUMENTU
+DOKUMENTU POTWIERDZAJĄCEGO
+POTWIERDZAJĄCEGO NABYCIE
+NABYCIE WŁASNOŚCI
+WŁASNOŚCI RZECZY
+RZECZY LUB
+PRAW MAJĄTKOWYCH
+MAJĄTKOWYCH (zaznaczyć
+(zaznaczyć właściwy
+właściwy kwadrat
+kwadrat lub
+lub właściwe
+właściwe kwadraty)
+kwadraty)
+PRAW
+
+ oświadczenie
+oświadczenie oo przyjęciu
+przyjęciu spadku
+spadku
+ugoda
+inny
+dokument
+ ugoda
+50.  inny dokument
+
+ testament
+testament
+47. 
+ prawomocne
+prawomocne orzeczenie
+orzeczenie sądu
+sądu 48.
+48. 
+ umowa
+umowa
+zarejestrowany
+poświadczenia
+dziedziczenia
+europejskie
+poświadczenie
+spadkowe
+ zarejestrowany akt poświadczenia dziedziczenia 52.  europejskie poświadczenie spadkowe
+SD- Z2
+Z2(6)(6)
+SD11/4/4
+
+..... .....
+..... .....
+
+Jednostki uczestnictwa w funduszu inwestycyjnym otwartym albo specjalistycznym
+Jednostki
+w funduszu inwestycyjnym otwartym albo specjalistycznym
+funduszu uczestnictwa
+inwestycyjnym
+funduszu inwestycyjnym
+
+..... .....
+..... .....
+
+..... .....
+..... .....
+
+..... .....
+..... .....
+
+..... .....
+..... .....
+
+..... .....
+..... .....
+
+..... .....
+..... .....
+
+..... .....
+..... .....
+
+Środki pieniężne
+Środki pieniężne
+
+nr Kw . . . . . . . . . . . . . . . . . . . . . .
+nr Kw . . . . . . . . . . . . . . . . . . . . . .
+Samochód osobowy, marka . . . . . . . . . . . . . . . ,
+typ . . . . . . . . ,
+Samochód osobowy, marka . . . . . . . . . . . . . . . ,
+typ . . . . . . . . ,
+model. . . . . . . . . . . . . . . , nr rejestracyjny. . . . . . . . . . . . . . . ,
+model. . . . . . . . . . . . . . . , nr rejestracyjny. . . . . . . . . . . . . . . ,
+rok produkcji . . . . . . . . .
+rok produkcji . . . . . . . . .
+
+mieszkalnym o pow. użytk. . . . . . . . . . . . . . m2;
+mieszkalnym o pow. użytk. . . . . . . . . . . . . . m2;
+
+85. Nazwa towarzystwa funduszy inwestycyjnych
+85. Nazwa towarzystwa funduszy inwestycyjnych
+
+SD- Z2
+Z2(6)(6)
+
+74. (w tym wartość budynku mieszkalnego – udziału)
+74. (w tym wartość budynku mieszkalnego – udziału)
+
+69. (w tym wartość budynku mieszkalnego – udziału)
+69. (w tym wartość budynku mieszkalnego – udziału)
+
+81. Miejsce, z którego są nabywane środki
+81. Miejsce,
+z którego
+sąbanku,
+nabywane
+środki
+(należy podać
+nazwę
+SKOK-u
+lub inne miejsce położenia
+(należy
+podać nazwę banku, SKOK-u lub inne miejsce położenia
+środków):
+środków):
+
+Wartość rynkowa nabywanych
+Wartość
+rynkowa
+nabywanych
+rzeczy lub
+praw majątkowych
+rzeczy
+lub w
+praw
+majątkowych
+(udziału)
+dniu
+powstania
+(udziału) w
+dniu powstania
+obowiązku
+podatkowego
+(w zł)
+obowiązku podatkowego (w zł)
+
+Miejsce położenia rzeczy lub wykonywania prawa
+Miejsce położenia majątkowego
+rzeczy lub wykonywania prawa
+majątkowego
+(adres)
+(adres)
+
+Wielkość
+Wielkość
+nabywanego
+nabywanego
+udziału w rzeczy
+udziału
+rzeczy
+lub w w
+prawie
+w prawie
+majątkowym
+majątkowym
+
+Lokal mieszkalny stanowiący odrębną nieruchomość o pow. użytk. . . . . . . m2;
+Lokal mieszkalny stanowiący odrębną nieruchomość o pow. użytk. . . . . . . m2;
+nr Kw . . . . . . . . . . . . . . . . . . . . . . .
+nr Kw . . . . . . . . . . . . . . . . . . . . . . .
+wraz z udziałem w nieruchomości wspólnej
+wraz z udziałem w nieruchomości wspólnej
+Nieruchomość niezabudowana o powierzchni gruntu . . . . . . . . . . . . . m2;
+Nieruchomość niezabudowana o powierzchni gruntu . . . . . . . . . . . . . m2;
+nr Kw . . . . . . . . . . . . . . . . . . . . . .
+nr Kw . . . . . . . . . . . . . . . . . . . . . .
+1. własność
+2. użytkowanie wieczyste
+1. własność
+2. użytkowanie wieczyste
+Nieruchomość o powierzchni gruntu. . . . . . . . m2;
+Nieruchomość o powierzchni gruntu. . . . . . . . m2;
+1. własność
+2. użytkowanie wieczyste
+nr Kw . . . . . . . . . . . . . . .
+nr Kw . . . . . . . . . . . . . . .
+1. własność
+2. użytkowanie wieczyste
+zabudowana budynkiem mieszkalnym o pow. użytk. . . . . . . . . m22;
+zabudowana budynkiem mieszkalnym o pow. użytk. . . . . . . . . m ;
+nr Kw . . . . . . . . . . . . . . . . . . . . . .
+70.Kw . . . . . . . . . . . . . . . . . . . . . .
+Gospodarstwo rolne o łącznej pow. . . . . . . . ha, w tym zabudowane budynkiem
+Gospodarstwo rolne o łącznej pow. . . . . . . . ha, w tym zabudowane budynkiem
+
+nr Kw . . . . . . . . . . . . . . . . . . . . . .
+nr Kw . . . . . . . . . . . . . . . . . . . . . .
+
+Spółdzielcze własnościowe prawo do lokalu mieszkalnego o pow. użytk. . . . . m22;
+Spółdzielcze własnościowe prawo do lokalu mieszkalnego o pow. użytk. . . . . m ;
+
+Rzeczy lub prawa majątkowe według stanu w dniu nabycia
+Rzeczy lub prawa majątkowe według stanu w dniu nabycia
+
+Dziennik Ustaw
+
+G. DANE DOTYCZĄCE NABYTYCH RZECZY LUB PRAW MAJĄTKOWYCH
+G. DANE DOTYCZĄCE NABYTYCH RZECZY LUB PRAW MAJĄTKOWYCH
+
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA ORGAN PODATKOWY. WYPEŁNIĆ NA MASZYNIE, KOMPUTEROWO LUB RĘCZNIE, DUŻYMI, DRUKOWANYMI LITERAMI,
+POLA
+JASNE
+WYPEŁNIA
+PODATNIK,
+POLA CIEMNE WYPEŁNIA ORGAN PODATKOWY. WYPEŁNIĆ NA MASZYNIE, KOMPUTEROWO
+RĘCZNIE, DUŻYMI,
+DRUKOWANYMI LITERAMI,
+CZARNYM
+NIEBIESKIM
+KOLOREM.
+Składanie w wersji
+elektronicznej:
+www.portalpodatkowy.mf.gov.pl
+CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.portalpodatkowy.mf.gov.pl
+
+– 4 –
+Poz. 2060
+
+Dziennik Ustaw
+
+– 5 –
+
+Poz. 2060
+
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA ORGAN PODATKOWY. WYPEŁNIĆ NA MASZYNIE, KOMPUTEROWO LUB RĘCZNIE, DUŻYMI, DRUKOWANYMI LITERAMI,
+CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.portalpodatkowy.mf.gov.pl
+
+Rzeczy lub prawa majątkowe
+według stanu w dniu nabycia
+
+Miejsce położenia rzeczy
+lub wykonywania
+prawa majątkowego
+(adres)
+
+Wartość rynkowa
+nabywanych rzeczy
+lub praw majątkowych
+(udziału) w dniu
+powstania obowiązku
+podatkowego (w zł)
+
+..... .....
+
+..... .....
+
+..... .....
+
+..... .....
+
+..... .....
+
+..... .....
+
+..... .....
+
+..... .....
+
+..... .....
+
+..... .....
+
+..... .....
+
+Wielkość
+nabywanego
+udziału
+w rzeczy lub
+w prawie
+majątkowym
+
+..... .....
+
+Łączna wartość nabytych rzeczy lub praw majątkowych (w zł)
+Suma kwot z kolumny d z wyłączeniem kwot z poz.69 i 74.
+
+H. DANE DOTYCZĄCE STOSUNKU OSOBISTEGO NABYWCY DO OSOBY, OD KTÓREJ LUB
+PO KTÓREJ ZOSTAŁY NABYTE RZECZY LUB PRAWA MAJĄTKOWE
+88. Stosunek pokrewieństwa (powinowactwa) nabywcy do osoby, od której lub po której zostały nabyte rzeczy lub prawa majątkowe (zaznaczyć właściwy
+kwadrat):
+
+1. małżonek
+
+2. zstępny
+
+3. wstępny
+
+4. rodzeństwo
+
+5. pasierb
+
+6. ojczym
+
+7. macocha
+
+SD- Z2(6)
+
+Dziennik Ustaw
+
+– 6 –
+
+Poz. 2060
+
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA ORGAN PODATKOWY. WYPEŁNIĆ NA MASZYNIE, KOMPUTEROWO LUB RĘCZNIE, DUŻYMI, DRUKOWANYMI LITERAMI,
+CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.portalpodatkowy.mf.gov.pl
+
+ rachunek bankowy
+
+ rachunek w SKOK
+
+I. SPOSÓB PRZEKAZANIA ŚRODKÓW PIENIĘŻNYCH TYTUŁEM DAROWIZNY LUB
+POLECENIA DARCZYŃCY (zaznaczyć właściwy kwadrat lub właściwe kwadraty)
+
+ rachunek płatniczy inny niż w banku lub w SKOK
+
+ przekaz pocztowy
+
+J. UWAGI SKŁADAJĄCEGO ZGŁOSZENIE (np. informacja o adresie do korespondencji lub numerze telefonu)
+
+93. Uwagi
+
+K. PODPIS NABYWCY (PEŁNOMOCNIKA)
+95. Imię i nazwisko
+
+96. Podpis
+
+94. Data (dzień - miesiąc - rok)
+
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+1) W przypadku nabycia w drodze dziedziczenia należy podać dzień uprawomocnienia się orzeczenia sądu stwierdzającego nabycie spadku,
+
+zarejestrowania aktu poświadczenia dziedziczenia lub wydania europejskiego poświadczenia spadkowego.
+
+2) Należy wskazać urząd, przy pomocy którego właściwy w sprawie podatku od spadków i darowizn naczelnik urzędu skarbowego wykonuje swoje
+
+zadania.
+
+3) W przypadku zapisu zwykłego, dalszego zapisu, polecenia testamentowego lub zachowku należy wpisać dane spadkodawcy.
+4) Rachunek płatniczy, w rozumieniu ustawy z dnia 19 sierpnia 2011 r. o usługach płatniczych (Dz. U. z 2014 r. poz. 873, z późn. zm.),
+
+prowadzony przez podmiot inny niż bank lub SKOK.
+
+Pouczenie
+
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie podatku na uszczuplenie grozi odpowiedzialność przewidziana w Kodeksie karnym
+skarbowym.
+
+SD- Z2(6)

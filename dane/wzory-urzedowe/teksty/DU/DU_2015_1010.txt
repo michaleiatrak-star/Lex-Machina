@@ -1,0 +1,535 @@
+ŹRÓDŁO: Dz.U. 2015 poz. 1010 (ELI DU/2015/1010) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2015/1010/text.pdf
+SHA-256 PDF: 529c838b8f252dcf7cf1973df1014abcc7729e11f0c97f1e208e4cc82819f778
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2015/1010; wzory_urzedowe.py sprawdz --online)
+
+Marek Głuch
+
+DZIENNIK USTAW
+
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 21 lipca 2015 r.
+Poz. 1010
+
+rozporządzenie
+ministra finansów 1)
+
+z dnia 2 lipca 2015 r.
+
+w sprawie wzoru formularza informacyjnego zawierającego informacje
+o ofercie odwróconego kredytu hipotecznego
+
+Na podstawie art. 8 ust. 4 ustawy z dnia 23 października 2014 r. o odwróconym kredycie hipotecznym (Dz. U. poz. 1585)
+zarządza się, co następuje:
+
+§ 1. Określa się wzór formularza informacyjnego zawierającego informacje o ofercie odwróconego kredytu hipotecznego,
+przekazywanego kredytobiorcy przed zawarciem umowy odwróconego kredytu hipotecznego, stanowiący załącznik do rozporządzenia.
+
+§ 2. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.
+
+Minister Finansów: M. Szczurek
+
+Minister Finansów kieruje działem administracji rządowej – instytucje finansowe, na podstawie § 1 ust. 2 pkt 3 rozporządzenia Prezesa
+Rady Ministrów z dnia 22 września 2014 r. w sprawie szczegółowego zakresu działania Ministra Finansów (Dz. U. poz. 1256).
+
+Dziennik Ustaw
+
+Poz. 1010
+Załącznik do rozporządzenia Ministra Finansów
+z dnia 2 lipca 2015 r. (poz. 1010)
+
+WZÓR
+
+z dnia 2 lipca 2015 r. (poz. …)
+
+Załącznik do rozporządzenia Ministra Finansów
+
+FORMULARZ INFORMACYJNY
+FORMULARZ INFORMACYJNY
+O OFERCIE ODWRÓCONEGO
+KREDYTU HIPOTECZNEGO
+O OFERCIE ODWRÓCONEGO KREDYTU HIPOTECZNEGO
+
+Wprowadzenie
+
+Udzielenie poniższych informacji wymagane jest prawem, aby zapoznać Kredytobiorcę ze
+szczegółowymi warunkami udzielania i rozliczania odwróconego kredytu hipotecznego
+(dalej: „kredytu”). Formularz informacyjny umożliwi porównanie różnych ofert kredytu.
+
+Niniejszy formularz informacyjny został przygotowany:
+przez
+[imię i nazwisko pracownika Banku/Pośrednika1]
+w dniu [bieżąca data]
+[imię i nazwisko Kredytobiorcy 2 ], [który jest właścicielem (współwłaścicielem)
+nieruchomości/któremu przysługuje spółdzielcze własnościowe prawo do lokalu (udział
+w spółdzielczym własnościowym prawie do lokalu)/któremu przysługuje prawo
+użytkowania wieczystego (udział w prawie użytkowania wieczystego) 3 ] [adres
+nieruchomości4].
+Niniejszy formularz informacyjny został przedstawiony Kredytobiorcy:
+przez
+[imię i nazwisko pracownika Banku/ Pośrednika]
+w dniu [bieżąca data].
+
+Niniejszy formularz informacyjny został przygotowany na podstawie informacji dostarczonych
+przez Kredytobiorcę, które nie zostały zweryfikowane przez Bank/Pośrednika, przy uwzględnieniu
+aktualnej sytuacji na rynku finansowym.
+Przedstawiona poniżej oferta obowiązuje do dnia [termin ważności]. Po tym terminie może się
+zmienić odpowiednio do sytuacji na rynku.
+Niniejszy formularz informacyjny nie stanowi oferty w rozumieniu art. 66 ustawy z dnia 23 kwietnia
+1964 r. – Kodeks cywilny (Dz. U. z 2014 r. poz. 121, z późn. zm.).
+1. Dane identyfikacyjne i kontaktowe Banku/Pośrednika
+Bank5:
+Adres:
+
+[Nazwa]
+[Adres,
+którego
+korzystać
+Kredytobiorca]
+Numer telefonu:
+[Numer telefonu]
+Numer faksu:
+[Numer faksu]
+Adres poczty elektronicznej:
+[Adres poczty elektronicznej]
+Adres strony internetowej:
+[Adres strony internetowej]
+(W odpowiednich przypadkach) Osoba [Imię i nazwisko osoby wyznaczonej do
+wyznaczona do kontaktu/punkt kontaktowy: kontaktu/punkt kontaktowy]
+
+1.1.
+
+„Pośrednik” – oznacza podmiot, któremu Bank zgodnie z ustawą z dnia 29 sierpnia 1997 r. – Prawo bankowe
+(Dz. U. z 2015 r. poz. 128, z późn. zm.) powierzył wykonywanie pośrednictwa w zakresie odwróconego kredytu
+hipotecznego.
+„Kredytobiorca” – oznacza Kredytobiorcę lub kilku Kredytobiorców.
+Wybrać odpowiednie oraz użyć w odpowiedniej liczbie i przypadku.
+„Nieruchomość” – w tym przypadku oznacza odpowiednio: nieruchomość lub lokal.
+„Bank” – oznacza także oddział banku zagranicznego, oddział instytucji kredytowej lub instytucję kredytową prowadzącą
+działalność transgraniczną, o których mowa w ustawie z dnia 29 sierpnia 1997 r. – Prawo bankowe.
+
+Dziennik Ustaw
+
+[Nazwa]
+[Adres,
+którego
+korzystać
+Kredytobiorca]
+Numer telefonu:
+[Numer telefonu]
+Numer faksu:
+[Numer faksu]
+Adres poczty elektronicznej:
+[Adres poczty elektronicznej]
+Adres strony internetowej:
+[Adres strony internetowej]
+(W odpowiednich przypadkach) Osoba [Imię i nazwisko osoby wyznaczonej do
+wyznaczona do kontaktu/punkt kontaktowy: kontaktu/punkt kontaktowy]
+Pośrednik:
+Adres:
+
+2. Główne cechy kredytu
+
+2.2.
+
+Sposób wypłaty kredytu: [podać sposób, w jaki zostaną udostępnione środki pieniężne,
+np. wypłata gotówkowa, przelew na rachunek, linia kredytowa] [podać, czy kredyt zostanie
+wypłacony, np. jednorazowo, w ratach]
+Waluta kredytu: [nazwa waluty, w której zostanie udzielony kredyt]
+
+2.1.
+
+Poz. 1010
+
+1.2.
+
+(W odpowiednich przypadkach) Warunki przeliczenia kwoty [kredytu/rat kredytu] na inną
+walutę: [opisać warunki, na jakich może zostać dokonane przeliczenie].
+(W odpowiednich przypadkach) Zasady ustalania wysokości spreadu walutowego: [opisać
+zasady]
+(W odpowiednich przypadkach) Zmiana kursu waluty może mieć wpływ na wysokość
+[kwoty kredytu/kwot rat kredytu]. [Podać reprezentatywny przykład]
+
+2.3.
+
+(W odpowiednich przypadkach) Powyższe dane mogą mieć charakter szacunkowy.
+Orientacyjna wartość nieruchomości6, stanowiąca podstawę ustalenia szacunkowej kwoty
+kredytu: [kwota] [waluta]
+
+2.4.
+
+Orientacyjna wartość nieruchomości6 podana przez Kredytobiorcę. Na wskazanej
+nieruchomości6 zostanie ustanowione zabezpieczenie kredytu.
+Kwota kredytu udzielana Kredytobiorcy: [kwota] [waluta]. (W odpowiednich przypadkach)
+[W przypadku kredytów indeksowanych w walucie innej niż waluta polska podać kwotę
+kredytu w tej walucie obliczoną na dzień przygotowania formularza informacyjnego]
+(W odpowiednich przypadkach) Wysokość raty kredytu: [kwota w przypadku płatności
+kredytu w równych ratach] [waluta]
+(W odpowiednich przypadkach) Wysokość raty kredytu: [w przypadku płatności kredytu
+w ratach innych niż równe przekazać Kredytobiorcy poglądowe zestawienie płatności rat]
+
+2.5.
+
+(W odpowiednich przypadkach) Powyższe dane mogą mieć charakter szacunkowy.
+Termin wypłaty [kwoty kredytu/pierwszej raty kredytu]: [data dzienna postawienia środków
+pieniężnych do dyspozycji Kredytobiorcy]. [Podać, w jaki sposób został wyliczony termin,
+czy uwzględnia 14-dniowy lub wskazany przez Kredytobiorcę termin dostarczenia
+Kredytobiorcy niniejszego formularza informacyjnego przed zawarciem umowy kredytu,
+czy uwzględnia 30-dniowy okres na odstąpienie od umowy kredytu]
+(W odpowiednich przypadkach) Okres udostępniania kredytu: [długość okresu w miesiącach
+oraz w latach w przypadku płatności kredytu w ratach]
+Częstotliwość płatności raty kredytu: [długość okresu, co który Kredytobiorca będzie
+otrzymywać środki pieniężne w przypadku płatności kredytu w ratach, np. miesięcznie,
+kwartalnie]
+
+„Nieruchomość” – w tym przypadku oznacza odpowiednio: nieruchomość lub spółdzielcze własnościowe prawo do
+lokalu, lub prawo użytkowania wieczystego, lub udział w nieruchomości, lub udział w spółdzielczym własnościowym
+prawie do lokalu, lub udział w prawie użytkowania wieczystego.
+
+Dziennik Ustaw
+
+Poz. 1010
+
+2.7.
+
+(W odpowiednich przypadkach) Powyższe dane mogą mieć charakter szacunkowy.
+Stosunek kwoty kredytu do orientacyjnej wartości nieruchomości6 (LtV): [wartość] %
+
+2.6.
+
+Śmierć jednego z Kredytobiorców powoduje wygaśnięcie obowiązku realizacji świadczenia
+w stosunku do zmarłego Kredytobiorcy.
+Sposób ustalenia kwoty kredytu: [opisać sposób ustalenia kwoty kredytu]
+
+(W odpowiednich przypadkach) Powyższe dane mogą mieć charakter szacunkowy.
+
+2.8.
+
+Informacja obrazuje, jaką część orientacyjnej wartości nieruchomości6 podanej przez
+Kredytobiorcę stanowi udzielony kredyt.
+Oprocentowanie kredytu
+Stopa oprocentowania kredytu: [wartość w skali roku] %
+
+Sposób ustalenia wysokości stopy oprocentowania kredytu: [opisać sposób ustalenia
+wysokości stopy oprocentowania kredytu z podaniem indeksu lub stopy referencyjnej,
+mającej zastosowanie do pierwotnej stopy oprocentowania kredytu]
+
+Warunki zmiany stopy oprocentowania kredytu: [opisać warunki, na jakich stopa może
+ulegać zmianie]
+Kwota odsetek od kredytu ogółem: [kwota wyliczona na podstawie aktualnej stopy
+procentowej] [waluta]
+Zasady i częstotliwość kapitalizacji odsetek: [podać informacje o zasadach i częstotliwości
+kapitalizacji odsetek]
+(W odpowiednich przypadkach) Powyższe dane mogą mieć charakter szacunkowy.
+Zmiana stopy oprocentowania może mieć wpływ na całkowitą kwotę zadłużenia.
+Prowizja
+
+2.9.
+
+Wysokość prowizji: [kwota] [waluta]
+
+Wartość procentowa prowizji: [wartość] %
+
+Podstawa naliczenia prowizji: [kwota] [waluta]
+
+Sposób płatności: [podać sposób płatności, np. wpłata gotówkowa, przelew na rachunek,
+potrącenie z kwoty kredytu/raty kredytu]
+Sposób rozliczenia: [podać sposób rozliczenia, np. płatność jednorazowa, w ratach]
+
+(W odpowiednich przypadkach) Powyższe dane mogą mieć charakter szacunkowy.
+2.10. Przygotowanie i rozpatrzenie wniosku kredytowego
+Sposób płatności: [podać sposób płatności, np. wpłata gotówkowa, przelew na rachunek,
+potrącenie z kwoty kredytu /raty kredytu]
+Sposób rozliczenia: [podać sposób rozliczenia, np. płatność jednorazowa, w ratach]
+
+(W odpowiednich przypadkach) Powyższe dane mogą mieć charakter szacunkowy.
+2.11. Wymagane zabezpieczenie kredytu: [podać przedmiot zabezpieczenia kredytu]
+Zabezpieczeniem kredytu jest: [podać sposób (formę) zabezpieczenia kredytu]
+
+Bankowi przysługuje roszczenie o przeniesienie własności nieruchomości6, stanowiącej
+zabezpieczenie kredytu, jeżeli nie zostanie spłacona całkowita kwota do zapłaty.
+
+Zabezpieczeniem kredytu może być hipoteka ustanowiona na jednej lub kilku
+nieruchomościach6 oraz ujawnione w księdze wieczystej roszczenie o przeniesienie
+własności nieruchomości6.
+Całkowita kwota do zapłaty – suma wypłaconej kwoty kredytu, odsetek oraz innych kosztów
+niezapłaconych przez Kredytobiorcę przed spłatą kredytu, należnych do dnia spłaty.
+
+Dziennik Ustaw
+
+Poz. 1010
+
+2.12. Wycena nieruchomości6
+
+Koszt wyceny nieruchomości6 ponosi: [strona umowy kredytu, która ponosi koszt]
+
+(W odpowiednich przypadkach) Sposób płatności: [podać sposób płatności, np. wpłata
+gotówkowa, przelew na rachunek, potrącenie z kwoty kredytu/raty kredytu]
+(W odpowiednich przypadkach) Sposób rozliczenia: [podać sposób rozliczenia, np. płatność
+jednorazowa, w ratach]
+(W odpowiednich przypadkach) Dane mogą mieć charakter szacunkowy.
+2.13. Monitorowanie wartości nieruchomości6
+
+Koszt monitorowania wartości nieruchomości6 ponosi: [strona umowy kredytu, która ponosi
+koszt]
+
+Częstotliwość monitorowania wartości nieruchomości6: [długość okresu, co który będzie
+monitorowana wartość nieruchomości6]
+Sposób monitorowania wartości nieruchomości6: [podać zasady]
+
+Sposób płatności: [podać sposób płatności, np. wpłata gotówkowa, przelew na rachunek,
+potrącenie z kwoty kredytu/raty kredytu]
+Sposób rozliczenia płatności: [podać sposób rozliczenia, np. płatność jednorazowa, w ratach]
+(W odpowiednich przypadkach) Powyższe dane mogą mieć charakter szacunkowy.
+2.14. Zasady spłaty i rozliczenia kredytu
+Sposób spłaty i rozliczenia kredytu w przypadku odstąpienia Kredytobiorcy od umowy
+kredytu: [podać sposób spłaty i rozliczenia]
+
+Sposób spłaty i rozliczenia kredytu w przypadku przedterminowej spłaty całkowitej kwoty
+do zapłaty przez Kredytobiorcę: [podać sposób spłaty i rozliczenia]. Bank w terminie 14 dni
+od dnia dokonania spłaty potwierdzi rozliczenie umowy kredytu.
+
+Sposób spłaty i rozliczenia kredytu w przypadku przedterminowej spłaty części kredytu
+przez Kredytobiorcę: [podać sposób spłaty i rozliczenia]. (W odpowiednich przypadkach)
+[W przypadku płatności kredytu w ratach podać, czy nastąpi wstrzymanie wypłat]
+Sposób spłaty i rozliczenia kredytu w przypadku wypowiedzenia umowy kredytu przez
+Kredytobiorcę: [podać sposób spłaty i rozliczenia]
+Sposób spłaty i rozliczenia kredytu w przypadku wypowiedzenia umowy kredytu przez
+Bank: [podać sposób spłaty i rozliczenia]. (W odpowiednich przypadkach) [W przypadku
+płatności kredytu w ratach podać, czy nastąpi wstrzymanie wypłat]
+Sposób spłaty i rozliczenia kredytu po śmierci Kredytobiorcy: [podać sposób spłaty
+i rozliczenia]
+
+(W odpowiednich przypadkach) W przypadku śmierci jednego z Kredytobiorców pozostali
+Kredytobiorcy są uprawnieni do otrzymania całości świadczenia, tj. kwot, które otrzymywali
+dotychczas, oraz kwoty udostępnianej dotąd zmarłemu Kredytobiorcy. Realizacja świadczeń
+jest kontynuowana do chwili śmierci ostatniego z Kredytobiorców.
+(W odpowiednich przypadkach) Dodatkowe informacje: [podać dodatkowe informacje]
+
+3. Koszty kredytu ponoszone przez Kredytobiorcę
+3.1.
+
+Prowizja
+
+Koszt prowizji: [podać kwotę lub wpisać: „0”] [waluta]
+
+(W odpowiednich przypadkach) Częstotliwość ponoszenia kosztu: [długość okresu, co który
+Kredytobiorca będzie ponosić koszt, np. jednorazowo, co miesiąc, co rok]
+(W odpowiednich przypadkach) Powyższe dane mogą mieć charakter szacunkowy.
+
+Dziennik Ustaw
+
+3.2.
+
+Poz. 1010
+
+Przygotowanie i rozpatrzenie wniosku kredytowego
+
+Wysokość opłaty: [podać kwotę lub wpisać: „0”] [waluta]
+
+(W odpowiednich przypadkach) Częstotliwość ponoszenia kosztu: [długość okresu, co który
+Kredytobiorca będzie ponosić koszt, np. jednorazowo, co miesiąc, co rok]
+3.3.
+
+(W odpowiednich przypadkach) Powyższe dane mogą mieć charakter szacunkowy.
+Ustanowienie zabezpieczenia kredytu
+
+(W odpowiednich przypadkach) Opłata za ustanowienie hipoteki na nieruchomości6: [podać
+kwotę lub wpisać: „podstawą naliczenia opłaty jest kwota” i podać kwotę] [waluta]
+(W odpowiednich przypadkach) Opłata za ujawnienie w księdze wieczystej roszczenia
+o przeniesienie własności nieruchomości6: [podać kwotę lub wpisać: „podstawą naliczenia
+opłaty jest kwota” i podać kwotę] [waluta]
+
+3.4.
+
+(W odpowiednich przypadkach) Częstotliwość ponoszenia kosztu: [długość okresu, co który
+Kredytobiorca będzie ponosić koszt, np. jednorazowo, co miesiąc, co rok]
+Wycena nieruchomości6
+Wysokość kosztu: [podać kwotę lub wpisać: „0”] [waluta]
+
+(W odpowiednich przypadkach) Częstotliwość ponoszenia kosztu: [długość okresu, co który
+Kredytobiorca będzie ponosić koszt, np. jednorazowo, co miesiąc, co rok]
+3.5.
+
+(W odpowiednich przypadkach) Powyższe dane mogą mieć charakter szacunkowy.
+Monitorowanie wartości nieruchomości6
+Wysokość kosztu: [podać kwotę lub wpisać: „0”] [waluta]
+
+(W odpowiednich przypadkach) Częstotliwość ponoszenia kosztu: [długość okresu, co który
+Kredytobiorca będzie ponosić koszt, np. jednorazowo, co miesiąc, co rok]
+
+3.6.
+
+(W odpowiednich przypadkach) Powyższe dane mogą mieć charakter szacunkowy.
+Ubezpieczenie od zdarzeń losowych nieruchomości4
+Wysokość kosztu: [podać kwotę lub wpisać: „0”, lub wpisać: „brak produktu w ofercie”]
+(W odpowiednich przypadkach) [waluta]
+(W odpowiednich przypadkach) Częstotliwość ponoszenia kosztu: [długość okresu, co który
+Kredytobiorca będzie ponosić koszt, np. jednorazowo, co miesiąc, co rok]
+
+3.7.
+
+(W odpowiednich przypadkach) Powyższe dane mogą mieć charakter szacunkowy.
+Inne koszty
+
+(W odpowiednich przypadkach) [podać informacje o wysokości lub konieczności
+poniesienia przez Kredytobiorcę wszystkich innych kosztów, w związku z zawarciem
+i zmianą umowy kredytu, w szczególności: opłat, podatków oraz kosztów usług
+dodatkowych]
+
+4. Pozostałe informacje
+4.1.
+
+Odstąpienie od umowy kredytu przez Kredytobiorcę
+Termin odstąpienia od umowy kredytu: Kredytobiorca może bez podania przyczyny odstąpić
+od umowy kredytu w terminie 30 dni od dnia jej zawarcia.
+Sposób odstąpienia od umowy kredytu: Kredytobiorca, przed upływem terminu 30 dni,
+składa oświadczenie o odstąpieniu od umowy, według wzoru dołączonego do umowy
+kredytu, pod adres wskazany przez Bank [podać adres] lub nadaje oświadczenie w placówce
+pocztowej operatora wyznaczonego w rozumieniu ustawy z dnia 23 listopada 2012 r. –
+Prawo pocztowe (Dz. U. poz. 1529).
+
+Dziennik Ustaw
+
+Poz. 1010
+
+Warunki i sposób dokonania przez Kredytobiorcę zwrotu środków: Kredytobiorca
+obowiązany jest do zwrotu Bankowi wypłaconej kwoty kredytu, powiększonej o odsetki
+naliczone przez Bank do dnia odstąpienia od umowy kredytu, oraz opłat lub ich części
+poniesionych przez Bank na rzecz organów administracji państwowej lub sądów. [Podać
+sposób zwrotu środków]
+Sposób postępowania w przypadku niedokonania przez Kredytobiorcę zwrotu środków:
+[podać sposób postępowania]
+4.2.
+
+(W odpowiednich przypadkach) Dodatkowe informacje: [podać dodatkowe informacje]
+Wypowiedzenie umowy kredytu przez Kredytobiorcę
+
+Termin wypowiedzenia umowy kredytu: Kredytobiorca może wypowiedzieć umowę kredytu
+w każdym czasie, z zachowaniem 30-dniowego terminu.
+
+Sposób wypowiedzenia umowy kredytu: Kredytobiorca składa pisemne oświadczenie
+o wypowiedzeniu umowy kredytu, pod adres wskazany przez Bank [podać adres],
+w oddziale (placówce) Banku lub nadaje oświadczenie za pośrednictwem poczty.
+
+Warunki i sposób dokonania przez Kredytobiorcę zwrotu środków: [podać informacje
+o kategorii kosztów, jakie Kredytobiorca obowiązany jest zwrócić Bankowi]. [Podać sposób
+zwrotu środków]
+Sposób postępowania w przypadku niedokonania przez Kredytobiorcę zwrotu środków:
+[podać sposób postępowania]
+(W odpowiednich przypadkach) Dodatkowe informacje: [podać dodatkowe informacje]
+Wypowiedzenie umowy kredytu przez Bank
+Termin wypowiedzenia umowy kredytu: Okres wypowiedzenia umowy kredytu przez Bank
+wynosi 30 dni.
+
+4.3.
+
+Warunki wypowiedzenia umowy kredytu: Bank może wypowiedzieć umowę kredytu,
+wyłącznie jeżeli:
+1) została wszczęta egzekucja z nieruchomości6, stanowiącej zabezpieczenie kredytu, przez
+innego niż ten Bank wierzyciela, przy czym o istnieniu tej wierzytelności Bank nie
+wiedział w dniu zawarcia umowy kredytu lub
+2) Kredytobiorca przeniósł na osoby trzecie własność nieruchomości6, stanowiącej
+zabezpieczenie kredytu, bez zgody Banku, w przypadku gdy w umowie kredytu strony
+zastrzegły obowiązek niezbywania własności tej nieruchomości6 bez zgody Banku, lub
+3) wartość nieruchomości6 z przyczyn zawinionych przez Kredytobiorcę uległa istotnemu
+zmniejszeniu, lub
+4) Kredytobiorca odmówił udzielenia Bankowi upoważnienia do realizacji w imieniu
+Kredytobiorcy obowiązków względem nieruchomości6, w przypadku gdy Kredytobiorca
+nie może wykonywać obowiązków sam.
+
+Sposób wypowiedzenia umowy kredytu: [podać sposób wypowiedzenia umowy kredytu
+przez Bank]
+Warunki i sposób zwrotu przez Kredytobiorcę środków: [podać informacje o kategorii
+kosztów, jakie Kredytobiorca obowiązany jest zwrócić Bankowi]. [Podać sposób zwrotu
+środków]
+Sposób postępowania w przypadku niedokonania przez Kredytobiorcę zwrotu środków:
+[podać sposób postępowania]
+(W odpowiednich przypadkach) Dodatkowe informacje: [podać dodatkowe informacje]
+
+Dziennik Ustaw
+
+4.4.
+
+Poz. 1010
+
+Prawa Kredytobiorcy
+
+Kredytobiorca, zawierając umowę kredytu wspólnie z innymi Kredytobiorcami,
+w przypadku śmierci jednego z Kredytobiorców, ma prawo do wypłaty rat kredytu
+przysługujących zmarłemu Kredytobiorcy, jeśli nabył po zmarłym udział we własności
+nieruchomości6, stanowiącej zabezpieczenie kredytu. Wypłaty rat kredytu są proporcjonalne
+do wysokości nabytego przez niego udziału.
+
+Kredytobiorca ma prawo w każdym czasie, bez konieczności uprzedniego zawiadomienia
+Banku, spłacić całkowitą kwotę do zapłaty lub jej część (przedterminowa spłata). Za
+przedterminową spłatę Bank nie pobiera prowizji.
+
+Kredytobiorca może wypowiedzieć umowę kredytu i spłacić całkowitą kwotę do zapłaty bez
+dziesiątej części odsetek i innych kosztów lub może żądać od Banku zapłaty dziesiątej części
+odsetek i innych kosztów należnych od wypłaconej części kredytu, gdy Bank:
+1) dostarczy Kredytobiorcy formularz informacyjny w terminie krótszym niż 14 dni przed
+zawarciem umowy kredytu lub w terminie krótszym niż wskazany przez Kredytobiorcę
+2) dostarczy Kredytobiorcy formularz informacyjny, którego treść nie odpowiada
+wymogom art. 8 ust. 2 ustawy z dnia 23 października 2014 r. o odwróconym kredycie
+hipotecznym, lub
+3) sporządzi umowę kredytu niezgodnie z wymogami art. 10 ustawy z dnia 23 października
+2014 r. o odwróconym kredycie hipotecznym.
+Kredytobiorca może zobowiązać się do niezbywania bez zgody Banku własności
+nieruchomości6, stanowiącej zabezpieczenie kredytu.
+
+Kredytobiorca może wskazać w umowie kredytu osobę do kontaktu po jego śmierci.
+4.5.
+
+(W odpowiednich przypadkach) Dodatkowe informacje: [podać dodatkowe informacje]
+Obowiązki Kredytobiorcy
+Kredytobiorca ma obowiązek ustanowienia zabezpieczenia spłaty kredytu wraz z należnymi
+odsetkami oraz innymi kosztami w postaci hipoteki na nieruchomości6 lub ujawnienia
+w księdze wieczystej roszczenia o przeniesienie własności nieruchomości6.
+
+Jeżeli wymaga tego Bank, Kredytobiorca ma obowiązek posiadania i dysponowania
+dowodem zawarcia umowy ubezpieczenia nieruchomości6, stanowiącej zabezpieczenie
+kredytu, od zdarzeń losowych. Bank może uzależnić zawarcie umowy kredytu od zawarcia
+umowy ubezpieczenia od zdarzeń losowych wraz z udokumentowaniem opłacenia składki.
+Kredytobiorca ma obowiązek utrzymywać nieruchomość6, stanowiącą zabezpieczenie
+kredytu, w stanie niepogorszonym, z uwzględnieniem zwykłego używania rzeczy zgodnie
+z jej przeznaczeniem, w szczególności dokonywać bieżących napraw i remontów.
+
+Kredytobiorca ma obowiązek terminowo uiszczać podatki i obowiązkowe opłaty związane
+z korzystaniem z nieruchomości6, stanowiącej zabezpieczenie kredytu.
+Kredytobiorca ma obowiązek udzielenia Bankowi upoważnienia do realizacji w imieniu
+Kredytobiorcy obowiązków względem nieruchomości6, w przypadku gdy Kredytobiorca nie
+może wykonywać obowiązków sam.
+Konsekwencje niewykonywania obowiązków przez Kredytobiorcę: [podać konsekwencje]
+
+4.6.
+
+(W odpowiednich przypadkach) Dodatkowe informacje: [podać dodatkowe informacje]
+Inne informacje niezbędne do podjęcia przez Kredytobiorcę decyzji o zawarciu umowy
+kredytu
+(W odpowiednich przypadkach) [podać dodatkowe informacje niezbędne do podjęcia przez
+Kredytobiorcę decyzji o zawarciu umowy kredytu]
+
+- –9 9- –
+
+Dziennik Ustaw
+
+Poz. 1010
+
+Wskazówki dotyczące wypełniania formularza informacyjnego
+o ofercie odwróconego kredytu hipotecznego
+
+1. W formularzu należy zachować kolejność następujących po sobie sekcji oraz wierszy.
+2. Dopuszcza się możliwość usuwania tylko wierszy zaczynających się wyrażeniem „(W odpowiednich
+przypadkach)”, jeśli odnośna informacja nie ma zastosowania dla danej umowy kredytu. W przeciwnym
+wypadku należy wypełnić tę część sekcji formularza.
+3. Objaśnienia w nawiasach kwadratowych zastępuje się odpowiednimi informacjami.
+4. Należy używać jasnego i zrozumiałego języka. Należy unikać żargonu finansowego i terminologii
+finansowej, które nie są od razu oczywiste dla Kredytobiorcy. Informacje powinny być krótkie i zwięzłe.
+5. Czcionka powinna być wyraźnie czytelna, o wielkości nie mniejszej niż wielkość odpowiadająca
+czcionce Times New Roman 12 pkt.
+6. Dopuszcza się stosowanie w formularzu wyróżnień poszczególnych informacji poprzez zastosowanie
+pogrubienia lub większej czcionki. Wszystkie mające zastosowanie ostrzeżenia można wyróżnić
+graficznie. Jeżeli w formularzu użyto kolorów, nie mogą one utrudniać zrozumienia informacji,
+w przypadku gdy formularz jest drukowany lub kopiowany w trybie czarno-białym.

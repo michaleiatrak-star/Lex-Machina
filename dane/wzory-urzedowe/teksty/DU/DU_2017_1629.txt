@@ -1,0 +1,154 @@
+ŹRÓDŁO: Dz.U. 2017 poz. 1629 (ELI DU/2017/1629) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2017/1629/text.pdf
+SHA-256 PDF: 83d5fc294a0c0a49fdc2d3d6d3224ffd6fb079dfbcc2dd3c97b68b101a8397e8
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2017/1629; wzory_urzedowe.py sprawdz --online)
+
+Marek Głuch
+Data:
+2017.08.30
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 30 sierpnia 2017 r.
+Poz. 1629
+ROZPORZĄDZENIE
+MINISTRA ROLNICTWA I ROZWOJU WSI 1)
+z dnia 18 sierpnia 2017 r.
+w sprawie wzoru upoważnienia do wykonywania czynności kontrolnych, w ramach kontroli podmiotów
+uczestniczących w mechanizmach administrowanych przez Krajowy Ośrodek Wsparcia Rolnictwa
+Na podstawie art. 19 ust. 10 ustawy z dnia 10 lutego 2017 r. o Krajowym Ośrodku Wsparcia Rolnictwa (Dz. U. poz. 623
+i 1503) zarządza się, co następuje:
+§ 1. Określa się wzór upoważnienia do wykonywania czynności kontrolnych, w ramach kontroli, o których mowa
+w art. 19 ust. 1 ustawy z dnia 10 lutego 2017 r. o Krajowym Ośrodku Wsparcia Rolnictwa, stanowiący załącznik do rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie z dniem 1 września 2017 r.
+Minister Rolnictwa i Rozwoju Wsi: K. Jurgiel
+
+Minister Rolnictwa i Rozwoju Wsi kieruje działem administracji rządowej – rozwój wsi, na podstawie § 1 ust. 2 pkt 2 rozporządzenia
+Prezesa Rady Ministrów z dnia 17 listopada 2015 r. w sprawie szczegółowego zakresu działania Ministra Rolnictwa i Rozwoju Wsi
+(Dz. U. poz. 1906).
+
+Dziennik Ustaw
+
+Poz. 1629
+Załącznik
+rozporządzenia Ministra Rolnictwa i Rozwoju Wsi
+Załącznik
+dodo
+rozporządzenia
+z dniaRolnictwa
+18 sierpniai Rozwoju
+2017 r. (poz.
+Ministra
+Wsi 1629)
+z dnia 18 sierpnia2017 r. (poz. )
+
+WZÓR
+WZÓR
+Awers
+
+Awers
+
+Logo
+Krajowego
+Ośrodka
+Wsparcia
+Rolnictwa
+
+Krajowy
+Ośrodek
+
+UPOWA ŻN IEN IE
+
+Nr ……….
+……….
+
+Wsparcia
+Rolnictwa
+
+Data ważności upoważnienia: ..
+Na podstawie art. 19 ust. 2 ustawy z dnia 10 lutego 2017 r.
+o Krajowym Ośrodku Wsparcia Rolnictwa (Dz. U. poz. 623, z późn. zm.)
+udzielam upoważnienia
+
+fotografia
+24×18 mm
+
+
+(imię i nazwisko)
+
+zatrudnionej(-emu) w .........
+(nazwa komórki organizacyjnej Krajowego Ośrodka Wsparcia Rolnictwa lub jednostki organizacyjnej,
+o której mowa w art. 20 ust. 1 ustawy z dnia 10 lutego 2017 r. o Krajowym Ośrodku Wsparcia Rolnictwa)
+
+...
+
+legitymującej(-emu) się dowodem osobistym seria . numer ..
+
+(podpis posiadacza upoważnienia)
+
+wydanym przez 
+
+prze
+
+do wykonywania czynności kontrolnych.
+Miejsce wykonywania czynności kontrolnych .....
+Zakres czynności kontrolnych ..
+
+..
+
+(pieczęć Krajowego Ośrodka Wsparcia Rolnictwa)
+
+Wystawiono
+. data
+
+..
+
+(pieczątka imienna i podpis Dyrektora Generalnego
+Krajowego Ośrodka Wsparcia Rolnictwa)
+
+Dziennik Ustaw
+
+Poz. 1629
+
+Rewers Rewers
+
+Osoba upoważniona do wykonywania czynności kontrolnych ma prawo do*):
+1) wstępu do obiektów i pomieszczeń należących do podmiotów uczestniczących
+w mechanizmach administrowanych przez Krajowy Ośrodek Wsparcia Rolnictwa,
+w szczególności do pomieszczeń produkcyjnych i magazynowych;
+2) wstępu na teren gospodarstwa rolnego;
+3) żądania pisemnych lub ustnych informacji związanych z przedmiotem czynności
+kontrolnych;
+4) wglądu do dokumentów związanych z przedmiotem czynności kontrolnych,
+sporządzania z nich odpisów, wyciągów lub kopii oraz zabezpieczania tych
+dokumentów;
+5) sporządzania
+
+dokumentacji
+
+fotograficznej
+
+przeprowadzonych
+
+czynności
+
+kontrolnych;
+6) pobierania do badań próbek produktów rolnych i żywnościowych oraz innych
+produktów zawierających w swoim składzie produkty rolne i żywnościowe.
+
+* Art. 19 ust. 5 ustawy z dnia 10 lutego 2017 r. o Krajowym Ośrodku Wsparcia Rolnictwa (Dz. U. poz. 623, z późn. zm.).
+
+Opis techniczny:
+Opis techniczny:
+1) upoważnienie ma formę kartki papieru zalaminowanej folią zabezpieczającą;
+2) wymiary1)
+minimalne:
+szerokośćma
+100formę
+mm, wysokość
+90 mm. zalaminowanej folią zabezpieczającą;
+upoważnienie
+kartki papieru
+
+2) wymiary minimalne: szerokość 100 mm, wysokość 90 mm.

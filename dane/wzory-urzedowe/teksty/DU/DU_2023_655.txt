@@ -1,0 +1,403 @@
+ŹRÓDŁO: Dz.U. 2023 poz. 655 (ELI DU/2023/655) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2023/655/text.pdf
+SHA-256 PDF: 1c09d69cbd48ea1437258c9bf8691fee78c740862f3d7d1a3064b71cb1e3487b
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2023/655; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 6 kwietnia 2023 r.
+Poz. 655
+ROZPORZĄDZENIE
+MINISTRA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI 1)
+z dnia 5 kwietnia 2023 r.
+w sprawie wzoru formularza wniosku o udostępnienie cudzoziemcowi informacji o umieszczeniu jego danych
+w wykazie cudzoziemców, których pobyt na terytorium Rzeczypospolitej Polskiej jest niepożądany,
+lub Systemie Informacyjnym Schengen do celów odmowy wjazdu i pobytu, o terminie obowiązywania wpisu
+i podstawie prawnej i faktycznej wpisu, o sprostowanie albo usunięcie danych cudzoziemca umieszczonych
+w tym wykazie lub Systemie
+Na podstawie art. 446 ust. 3 ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach (Dz. U. z 2023 r. poz. 519, 185 i 547)
+zarządza się, co następuje:
+§ 1. 1. Rozporządzenie określa wzór formularza wniosku o:
+
+udostępnienie cudzoziemcowi informacji o umieszczeniu jego danych w wykazie cudzoziemców, których pobyt na
+terytorium Rzeczypospolitej Polskiej jest niepożądany, zwanym dalej „wykazem”, lub Systemie Informacyjnym Schengen do celów odmowy wjazdu i pobytu, o terminie obowiązywania wpisu i podstawie prawnej i faktycznej wpisu;
+
+sprostowanie danych cudzoziemca umieszczonych w wykazie lub Systemie Informacyjnym Schengen do celów odmowy wjazdu i pobytu, jeżeli są niekompletne, nieaktualne lub nieprawdziwe;
+
+usunięcie danych cudzoziemca umieszczonych w wykazie lub Systemie Informacyjnym Schengen do celów odmowy
+wjazdu i pobytu, jeżeli zostały umieszczone lub są przechowywane z naruszeniem przepisów ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach lub rozporządzenia Parlamentu Europejskiego i Rady (UE) 2018/1861 z dnia 28 listopada 2018 r. w sprawie utworzenia, funkcjonowania i użytkowania Systemu Informacyjnego Schengen (SIS) w dziedzinie odpraw granicznych, zmiany konwencji wykonawczej do układu z Schengen oraz zmiany i uchylenia rozporządzenia (WE) nr 1987/2006 (Dz. Urz. UE L 312 z 07.12.2018, str. 14, z późn. zm.2)).
+2. Wzór formularza wniosku jest określony w załączniku do rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie z dniem 7 kwietnia 2023 r.3)
+Minister Spraw Wewnętrznych i Administracji: M. Kamiński
+
+Minister Spraw Wewnętrznych i Administracji kieruje działem administracji rządowej – sprawy wewnętrzne, na podstawie § 1 ust. 2
+pkt 2 rozporządzenia Prezesa Rady Ministrów z dnia 18 listopada 2019 r. w sprawie szczegółowego zakresu działania Ministra
+Spraw Wewnętrznych i Administracji (Dz. U. poz. 2264).
+Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 135 z 22.05.2019, str. 27, Dz. Urz. UE L 248 z 13.07.2021,
+str. 11 oraz Dz. Urz. UE L 249 z 14.07.2021, str. 15.
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Spraw Wewnętrznych z dnia 23 kwietnia 2014 r. w sprawie
+wzoru formularza wniosku o udostępnienie cudzoziemcowi informacji umieszczonych w wykazie cudzoziemców, których pobyt na
+terytorium Rzeczypospolitej Polskiej jest niepożądany, lub Systemie Informacyjnym Schengen do celów odmowy wjazdu, a także
+o sprostowanie albo usunięcie danych umieszczonych w tym wykazie lub Systemie (Dz. U. poz. 549), które traci moc z dniem wejścia w życie niniejszego rozporządzenia zgodnie z art. 31 pkt 1 ustawy z dnia 9 marca 2023 r. o zmianie ustawy o cudzoziemcach
+oraz niektórych innych ustaw (Dz. U. poz. 547).
+
+Dziennik Ustaw
+
+Poz. 655
+Załącznik do rozporządzenia Ministra Spraw Wewnętrznych
+i Administracji z dnia 5 kwietnia 2023 r. (Dz. U. poz. 655)
+
+Załącznik do rozporządzenia
+Ministra Spraw Wewnętrznych
+i Administracji
+WZÓR
+z dnia 5 kwietnia 2023 r.
+(Dz. U. poz. ...)
+WNIOSEK O UDOSTĘPNIENIE CUDZOZIEMCOWI
+INFORMACJI O UMIESZCZENIU JEGO DANYCH
+WZÓR
+W WYKAZIE CUDZOZIEMCÓW, KTÓRYCH POBYT NA TERYTORIUM RZECZYPOSPOLITEJ POLSKIEJ
+JEST NIEPOŻĄDANY,
+LUB SYSTEMIE
+INFORMACYJNYM
+SCHENGEN
+DO CELÓW
+ODMOWY
+WJAZDU
+WNIOSEK
+O UDOSTĘPNIENIE
+CUDZOZIEMCOWI
+INFORMACJI O
+UMIESZCZENIU
+JEGO DANYCH
+W WYKAZIE
+I POBYTU, O TERMINIE
+OBOWIĄZYWANIA
+WPISURZECZYPOSPOLITEJ
+I PODSTAWIE PRAWNEJ
+I FAKTYCZNEJ
+WPISU,
+CUDZOZIEMCÓW,
+KTÓRYCH
+POBYT NA TERYTORIUM
+POLSKIEJ
+JEST NIEPOŻĄDANY,
+SYSTEMIE INFORMACYJNYM
+SCHENGEN DO UMIESZCZONYCH
+CELÓW ODMOWY WJAZDU
+I POBYTU,
+TERMINIE
+O SPROSTOWANIE
+DANYCH CUDZOZIEMCA
+W WYKAZIE
+LUBOSYSTEMIE
+OBOWIĄZYWANIA
+WPISU I PODSTAWIE
+PRAWNEJ
+I FAKTYCZNEJ
+WPISU, O SPROSTOWANIE
+DANYCH
+INFORMACYJNYM
+SCHENGEN
+DO CELÓW
+ODMOWY
+WJAZDU I POBYTU,
+JEŻELI SĄ NIEKOMPLETNE,
+CUDZOZIEMCA UMIESZCZONYCH
+WYKAZIE
+SYSTEMIE
+INFORMACYJNYM
+SCHENGEN
+CELÓW
+NIEAKTUALNE LUB NIEPRAWDZIWE, ALBO O USUNIĘCIE DANYCH
+ODMOWY WJAZDU I POBYTU, JEŻELI SĄ NIEKOMPLETNE, NIEAKTUALNE LUB NIEPRAWDZIWE, ALBO
+CUDZOZIEMCA UMIESZCZONYCH W WYKAZIE LUB SYSTEMIE INFORMACYJNYM SCHENGEN
+O USUNIĘCIE DANYCH
+DOCUDZOZIEMCA
+CELÓW ODMOWY
+WJAZDU I POBYTU,
+JEŻELI
+SĄ PRZECHOWYWANE
+UMIESZCZONYCH
+W WYKAZIE
+LUBZOSTAŁY
+SYSTEMIEUMIESZCZONE
+INFORMACYJNYM
+SCHENGEN
+DO CELÓW
+Z NARUSZENIEM
+PRZEPISÓW
+USTAWY
+Z DNIA 12 GRUDNIA
+2013 R. O CUDZOZIEMCACH
+ODMOWY
+WJAZDU I POBYTU,
+JEŻELI ZOSTAŁY
+UMIESZCZONE
+LUB SĄ PRZECHOWYWANE
+Z NARUSZENIEM
+LUB ROZPORZĄDZENIA
+PARLAMENTU
+EUROPEJSKIEGO
+I RADY (UE)
+2018/1861 Z DNIA 28
+LISTOPADA
+PRZEPISÓW
+USTAWY Z DNIA
+12 GRUDNIA 2013
+R. O CUDZOZIEMCACH
+LUB ROZPORZĄDZENIA
+PARLAMENTU
+I RADY (UE) 2018/1861
+Z DNIA 28 LISTOPADA
+2018 R. W SPRAWIE
+UTWORZENIA,
+2018 R.EUROPEJSKIEGO
+W SPRAWIE UTWORZENIA,
+FUNKCJONOWANIA
+I UŻYTKOWANIA
+SYSTEMU
+INFORMACYJNEGO
+FUNKCJONOWANIA
+UŻYTKOWANIA
+SYSTEMU GRANICZNYCH,
+INFORMACYJNEGO
+SCHENGEN
+(SIS) W DZIEDZINIE
+ODPRAW
+SCHENGEN (SIS)I W
+DZIEDZINIE ODPRAW
+ZMIANY
+KONWENCJI
+WYKONAWCZEJ
+GRANICZNYCH,
+ZMIANY
+KONWENCJI
+WYKONAWCZEJ
+UKŁADU
+SCHENGEN
+ORAZ
+ZMIANY
+DO UKŁADU Z SCHENGEN ORAZ ZMIANY I UCHYLENIA ROZPORZĄDZENIA (WE) NR 1987/2006
+I UCHYLENIA ROZPORZĄDZENIA (WE) NR 1987/2006
+
+Szef Urzędu do Spraw Cudzoziemców
+
+(Nazwa organu, do którego jest składany wniosek)
+
+miesiąc
+
+dzień
+
+(data)
+
+Przed wypełnieniem wniosku należy zapoznać się z pouczeniem zamieszczonym na stronie 5.
+Wniosek wypełnia się w języku polskim.
+WNIOSEK1)
+o udostępnienie cudzoziemcowi informacji o umieszczeniu jego danych w wykazie cudzoziemców, których pobyt na
+terytorium Rzeczypospolitej Polskiej jest niepożądany, zwanym dalej „wykazem”, lub Systemie Informacyjnym
+Schengen do celów odmowy wjazdu i pobytu, o terminie obowiązywania wpisu i podstawie prawnej i faktycznej wpisu
+o sprostowanie danych cudzoziemca umieszczonych w wykazie lub Systemie Informacyjnym Schengen do celów
+odmowy wjazdu i pobytu, jeżeli są niekompletne, nieaktualne lub nieprawdziwe
+o usunięcie danych cudzoziemca umieszczonych w wykazie lub Systemie Informacyjnym Schengen do celów odmowy
+wjazdu i pobytu, jeżeli zostały umieszczone lub są przechowywane z naruszeniem przepisów ustawy z dnia 12 grudnia
+2013 r. o cudzoziemcach (Dz. U. z 2023 r. poz. 519, 185 i 547) lub rozporządzenia Parlamentu Europejskiego
+i Rady (UE) 2018/1861 z dnia 28 listopada 2018 r. w sprawie utworzenia, funkcjonowania i użytkowania Systemu
+Informacyjnego Schengen (SIS) w dziedzinie odpraw granicznych, zmiany konwencji wykonawczej do układu
+z Schengen oraz zmiany i uchylenia rozporządzenia (WE) nr 1987/2006 (Dz. Urz. UE L 312 z 07.12.2018, str. 14,
+z późn. zm.2))3)
+
+Należy zaznaczyć znakiem „X” tylko jedną właściwą rubrykę.
+Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 135 z 22.05.2019, str. 27, Dz. Urz. UE L 248 z 13.07.2021, str. 11 oraz Dz. Urz. UE L 249
+z 14.07.2021, str. 15.
+W przypadku gdy dane cudzoziemca zostały umieszczone w wykazie lub Systemie Informacyjnym Schengen w związku z decyzją o odmowie wjazdu i pobytu
+cudzoziemca na terytorium państw obszaru Schengen, o której mowa w art. 440a ust. 1 ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach, wniosek o usunięcie
+danych jest jednocześnie wnioskiem o uchylenie tej decyzji.
+
+Dziennik Ustaw
+
+Poz. 655
+
+A. DANE OSOBOWE CUDZOZIEMCA [CZĘŚĆ OBOWIĄZKOWA]
+1. Nazwisko*)
+
+2. Nazwiska
+poprzednie
+3. Nazwisko
+rodowe
+4. Imię (imiona)*)
+
+5. Imię (imiona)
+poprzednie
+6. Imię ojca
+
+7. Imię matki
+
+8. Nazwisko
+rodowe matki
+
+9. Data urodzenia*)
+
+10. Płeć*) 4)
+
+miesiąc
+
+dzień
+
+11. Miejsce
+urodzenia5)
+12. Państwo
+urodzenia
+13. Obywatelstwo*)
+14. Seria i numer
+dokumentu podróży
+15. Numer telefonu
+
+W rubryce „Płeć” należy wpisać „M” – w przypadku mężczyzny, „K” – w przypadku kobiety.
+W rubryce „Miejsce urodzenia” należy wpisać nazwę miejscowości, w której urodziła się osoba, której wniosek dotyczy.
+
+Dziennik Ustaw
+
+Poz. 655
+
+B. ADRES ZAMIESZKANIA CUDZOZIEMCA [CZĘŚĆ OBOWIĄZKOWA]
+1. Województwo/
+obwód*)
+2. Powiat/rejon*)
+
+3. Miejscowość*)
+
+4. Ulica*) 6)
+
+5. Numer domu*
+
+6. Numer lokalu*) 7)
+
+7. Kod pocztowy*) 8)
+
+8. Kraj*
+
+C. ADRES DO KORESPONDENCJI NA TERYTORIUM RZECZYPOSPOLITEJ POLSKIEJ LUB ADRES
+PEŁNOMOCNIKA9) [CZĘŚĆ OBOWIĄZKOWA, O ILE DOTYCZY]
+1. Województwo*)
+
+2. Powiat*)
+
+3. Gmina*)
+
+4. Miejscowość*)
+
+5. Ulica*)
+
+6. Numer domu*)
+
+8. Kod pocztowy*)
+
+7. Numer lokalu*)
+
+Należy pozostawić puste pole w przypadku braku ulicy (dotyczy również pkt 5 części C).
+Należy wypełnić w przypadku podziału domu na lokale (dotyczy również pkt 7 części C).
+Należy wypełnić w przypadku określenia kodu pocztowego dla adresu w danym kraju.
+Należy wypełnić część C w sytuacji, gdy adres do korespondencji jest inny niż wskazany w części B lub gdy ustanowiono pełnomocnika.
+
+Dziennik Ustaw
+
+Poz. 655
+
+UZASADNIENIE WNIOSKU10) [CZĘŚĆ OBOWIĄZKOWA, O ILE DOTYCZY]
+
+....................................................................................................................................................................
+....................................................................................................................................................................
+....................................................................................................................................................................
+.....................................................................................................................................................................
+.....................................................................................................................................................................
+.....................................................................................................................................................................
+.....................................................................................................................................................................
+.....................................................................................................................................................................
+.....................................................................................................................................................................
+.....................................................................................................................................................................
+.....................................................................................................................................................................
+.....................................................................................................................................................................
+.....................................................................................................................................................................
+.....................................................................................................................................................................
+.....................................................................................................................................................................
+.....................................................................................................................................................................
+.....................................................................................................................................................................
+.....................................................................................................................................................................
+.....................................................................................................................................................................
+.....................................................................................................................................................................
+.....................................................................................................................................................................
+………………………………………………
+(podpis – imię i nazwisko)*)
+
+Załączniki do wniosku:
+(dołącza wnioskodawca)
+
+1. …………………………………..
+2. …………………………………..
+3. …………………………………..
+
+Uzasadnienie wniosku jest obowiązkowe w przypadku wniosku o sprostowanie danych oraz wniosku o usunięcie danych.
+
+Dziennik Ustaw
+
+Poz. 655
+
+POUCZENIE
+
+Wniosek należy wypełnić czytelnie, drukowanymi literami wpisywanymi w odpowiednie kratki.
+
+Należy wypełnić wszystkie wymagane części formularza wniosku i rubryki oznaczone gwiazdką (*)).
+
+Wniosek powinien być podpisany przez wnioskodawcę (własnoręcznym podpisem).
+
+Cudzoziemiec, którego dane zostały umieszczone w wykazie cudzoziemców, których pobyt na terytorium
+Rzeczypospolitej Polskiej jest niepożądany, zwanym dalej „wykazem”, lub Systemie Informacyjnym Schengen do celów
+odmowy wjazdu i pobytu, ma prawo złożyć do Szefa Urzędu do Spraw Cudzoziemców wniosek o:
+1) udostępnienie mu informacji o umieszczeniu jego danych w wykazie lub Systemie Informacyjnym Schengen do celów
+odmowy wjazdu i pobytu, o terminie obowiązywania wpisu i podstawie prawnej i faktycznej wpisu;
+2) sprostowanie jego danych umieszczonych w wykazie lub Systemie Informacyjnym Schengen do celów odmowy
+wjazdu i pobytu, jeżeli są niekompletne, nieaktualne lub nieprawdziwe;
+3) usunięcie jego danych umieszczonych w wykazie lub Systemie Informacyjnym Schengen do celów odmowy wjazdu
+i pobytu, jeżeli te dane zostały umieszczone lub są przechowywane z naruszeniem przepisów ustawy z dnia 12 grudnia
+2013 r. o cudzoziemcach (Dz. U. z 2023 r. poz. 519, 185 i 547) lub rozporządzenia Parlamentu Europejskiego
+i Rady (UE) 2018/1861 z dnia 28 listopada 2018 r. w sprawie utworzenia, funkcjonowania i użytkowania Systemu
+Informacyjnego Schengen (SIS) w dziedzinie odpraw granicznych, zmiany konwencji wykonawczej do układu
+z Schengen oraz zmiany i uchylenia rozporządzenia (WE) nr 1987/2006 (Dz. Urz. UE L 312 z 07.12.2018, str. 14,
+z późn. zm.11)).
+
+Do postępowania w sprawie niniejszego wniosku stosuje się przepisy działu VII ustawy z dnia 14 czerwca 1960 r. – Kodeks
+postępowania administracyjnego (Dz. U. z 2022 r. poz. 2000 i 2185).
+
+Jeżeli wniosek zostanie uwzględniony, to wnioskodawcy zostanie wydane zaświadczenie, a w przypadku odmowy wydania
+zaświadczenia albo wydania zaświadczenia o treści żądanej – postanowienie, które jest ostateczne.
+
+W przypadku wniosku o uchylenie decyzji o odmowie wjazdu i pobytu cudzoziemca na terytorium państw obszaru
+Schengen rozstrzygnięcie następuje w drodze wydania decyzji o uchyleniu decyzji, o której mowa w art. 440a ust. 1 ustawy
+z dnia 12 grudnia 2013 r. o cudzoziemcach, lub o odmowie jej uchylenia, która jest decyzją ostateczną.
+
+Do wniosku należy dołączyć dowód zapłaty opłaty skarbowej w wysokości 17 zł za wydanie zaświadczenia. Opłatę
+skarbową uiszcza się w kasie właściwego organu podatkowego lub na jego rachunek bankowy.
+
+Wnioskodawca przebywający poza granicami Rzeczypospolitej Polskiej oraz nieprzebywający w innym państwie
+członkowskim Unii Europejskiej, Konfederacji Szwajcarskiej albo państwie członkowskim Europejskiego Porozumienia
+w Wolnym Handlu (EFTA) – stronie umowy o Europejskim Obszarze Gospodarczym jest obowiązany na podstawie art. 40
+§ 4 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego wyznaczyć pełnomocnika do doręczeń
+lub ustanowić pełnomocnika do prowadzenia sprawy zamieszkałego w Rzeczypospolitej Polskiej. Złożenie dokumentu
+stwierdzającego udzielenie pełnomocnictwa lub prokury albo jego odpisu, wypisu lub kopii – w sprawie z zakresu
+administracji publicznej – podlega opłacie skarbowej w wysokości 17 zł. Opłatę skarbową uiszcza się w kasie właściwego
+organu podatkowego lub na jego rachunek bankowy. Z opłaty skarbowej od pełnomocnictwa są zwolnieni: małżonek,
+wstępni, zstępni i rodzeństwo osoby udzielającej pełnomocnictwa.
+
+10. Zgodnie z art. 64 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego, jeżeli we wniosku nie
+wskazano adresu wnioskodawcy i nie ma możności ustalenia tego adresu na podstawie posiadanych danych, wniosek
+pozostawia się bez rozpoznania. Jeżeli wniosek nie spełnia innych wymagań ustalonych w przepisach prawa,
+wnioskodawca będzie wezwany do usunięcia braków w wyznaczonym terminie, nie krótszym niż 7 dni, z pouczeniem, że
+nieusunięcie tych braków spowoduje pozostawienie wniosku bez rozpoznania.
+11. Jeżeli w jakiejkolwiek rubryce formularza jest zbyt mało miejsca na wpisanie wymaganych informacji, dalsze informacje,
+wraz ze wskazaniem rubryki/rubryk, których dotyczą, należy podać na osobnym arkuszu formatu A4 i dołączyć ten arkusz
+do wniosku jako załącznik.
+
+Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 135 z 22.05.2019, str. 27, Dz. Urz. UE L 248 z 13.07.2021, str. 11 oraz Dz. Urz. UE
+L 249 z 14.07.2021, str. 15.

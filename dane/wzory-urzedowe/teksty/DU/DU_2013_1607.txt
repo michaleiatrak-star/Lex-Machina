@@ -1,0 +1,174 @@
+ŹRÓDŁO: Dz.U. 2013 poz. 1607 (ELI DU/2013/1607) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2013/1607/text.pdf
+SHA-256 PDF: ac280c3a5cbc51157f967317106f0c0cad329a656884925cebad829d514f20da
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2013/1607; wzory_urzedowe.py sprawdz --online)
+
+Elektronicznie
+Grzegorz Paczowski
+
+DZIENNIK USTAW
+
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 20 grudnia 2013 r.
+Poz. 1607
+
+ROZPORZĄDZENIE
+MINISTRA ŚRODOWISKA 1)
+
+z dnia 9 grudnia 2013 r.
+
+w sprawie wzoru formularza przyjęcia odpadów metali
+
+Na podstawie art. 102 ust. 8 ustawy z dnia 14 grudnia 2012 r. o odpadach (Dz. U. z 2013 r. poz. 21, 888 i 1238) zarządza
+się, co następuje:
+§ 1. Określa się wzór formularza przyjęcia odpadów metali, stanowiący załącznik do rozporządzenia.
+
+§ 2. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.2)
+
+Minister Środowiska: M.H. Grabowski
+
+Minister Środowiska kieruje działem administracji rządowej – środowisko, na podstawie § 1 ust. 2 pkt 2 rozporządzenia Prezesa
+Rady Ministrów z dnia 18 listopada 2011 r. w sprawie szczegółowego zakresu działania Ministra Środowiska (Dz. U. Nr 248,
+poz. 1493 i Nr 284, poz. 1671).
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Środowiska z dnia 30 sierpnia 2004 r. w sprawie wzoru
+formularza przyjęcia odpadów metali (Dz. U. Nr 197, poz. 2033), które na podstawie art. 250 ust. 1 ustawy z dnia 14 grudnia
+2012 r. o odpadach (Dz. U. z 2013 r. poz. 21, 888 i 1238) traci moc z dniem wejścia w życie niniejszego rozporządzenia.
+
+Dziennik Ustaw
+
+Poz. 1607
+Załącznik do rozporządzenia Ministra Środowiska
+
+z dnia 9 grudnia
+2013 r.Środowiska
+(poz. 1607)
+Załącznik do rozporządzenia
+Ministra
+z dnia … (poz.….)
+
+WZÓR FORMULARZA PRZYJĘCIA ODPADÓW METALI
+
+WZÓR FORMULARZA PRZYJĘCIA ODPADÓW METALI
+FORMULARZ PRZYJĘCIA ODPADÓW METALI1)
+Osoba przekazująca odpady
+Imię i nazwisko
+Adres
+
+Przekazanie odpadów
+Data przyjęcia odpadów
+Źródło pochodzenia odpadów2)
+odpadów3)
+
+Rodzaj odpadów3)
+
+Suma
+
+Numer dowodu osobistego lub innego dokumentu
+stwierdzającego tożsamość
+
+Nr formularza:
+
+Rodzaj produktu,
+z którego powstały odpady4)
+
+Masa odpadów
+[Mg]5)
+
+Wartość
+odpadów6)
+
+Oświadczenie przekazującego odpady:
+Oświadczam, że odpad stanowi moją własność, nie jest obciążony prawami na rzecz osób trzecich i nie pochodzi z kradzieży.7)
+Uwagi:
+
+Posiadacz odpadów przyjmujący odpady
+(imię i nazwisko lub nazwa):
+
+Data i podpis przyjmującego odpady:
+
+Podpis osoby przekazującej
+odpady:
+
+Objaśnienia:
+
+Objaśnienia:
+
+egzemplarzu
+dla przekazującego
+i przyjmującego
+Miejsce
+wytworzenia
+lub pozyskania
+odpadów, odpady.
+w szczególności gospodarstwo domowe, gospodarstwo rolne i rozbiórka
+Miejsce wytworzenia lub pozyskania odpadów, w szczególności gospodarstwo domowe, gospodarstwo rolne i rozbiórka
+obiektu.
+obiektu.
+
+Formularz wypełnia w dwóch egzemplarzach posiadacz odpadów prowadzący punkt zbierania odpadów metali,
+po jednymwypełnia
+egzemplarzu
+dlaegzemplarzach
+przekazującego
+i przyjmującego
+odpady. punkt zbierania odpadów metali, po jednym
+Formularz
+w dwóch
+posiadacz
+odpadów prowadzący
+
+Zgodnie
+określającymi
+katalog
+odpadów.
+Zgodniezzprzepisami
+przepisami
+określającymi
+katalog
+odpadów.
+Na przykład: narzędzia ogrodnicze, elementy konstrukcyjne.
+przykład: narzędzia
+ogrodnicze,
+Z dokładnością
+do trzeciego
+miejsca poelementy
+przecinkukonstrukcyjne.
+– w przypadku ilości poniżej 1 kg należy zwiększyć dokładność do
+czwartego miejsca po przecinku.
+6) Z dokładnością do trzeciego miejsca po przecinku – w przypadku ilości poniżej 1 kg należy zwiększyć dokładność
+Kwota do zapłacenia posiadaczowi przekazującemu odpady (wartość odpadów = cena za 1 Mg x masa towaru) –
+dowypełnienie
+czwartegotego
+miejsca
+po jest
+przecinku.
+pola nie
+obowiązkowe.
+Oświadczenie nie zwalnia posiadacza odpadów prowadzącego punkt zbierania odpadów metali z odpowiedzialności na
+Kwota
+do zapłacenia posiadaczowi przekazującemu odpady (wartość odpadów = cena za 1 Mg x masa towaru) –
+zasadach określonych w art. 291 i art. 292 Kodeksu karnego oraz art. 122 Kodeksu wykroczeń, w szczególności gdy
+wypełnienie
+tegoodpadów
+pola niemogą
+jest obowiązkowe.
+skład lub postać
+sugerować, że odpady zostały nielegalnie pozyskane, na przykład gdy są przekazywane
+elementy
+infrastruktury
+kolejowej,
+elektroenergetycznej,
+telekomunikacyjnej
+i wodociągowej,
+w tymz odpowiedzialności
+opalonej lub
+Oświadczenie nie zwalnia posiadacza
+odpadów prowadzącego
+punkt zbierania
+odpadów metali
+zmielonej miedzi.
+
+na zasadach określonych w art. 291 i art. 292 Kodeksu karnego oraz art. 122 Kodeksu wykroczeń, w szczególności
+gdy skład lub postać odpadów mogą sugerować, że odpady zostały nielegalnie pozyskane, na przykład gdy są przekazywane elementy infrastruktury kolejowej, elektroenergetycznej, telekomunikacyjnej i wodociągowej, w tym opalonej
+lub zmielonej miedzi.

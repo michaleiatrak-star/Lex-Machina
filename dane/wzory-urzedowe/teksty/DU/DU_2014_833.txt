@@ -1,0 +1,994 @@
+ŹRÓDŁO: Dz.U. 2014 poz. 833 (ELI DU/2014/833) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2014/833/text.pdf
+SHA-256 PDF: a3b4fa87a370b1b7953dadab8eef68320adced171b40879da627e41b7b9c71c6
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2014/833; wzory_urzedowe.py sprawdz --online)
+
+Dokument podpisany przez
+Jarosław Deminet; RCL
+CEST
+
+DZIENNIK USTAW
+
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 25 czerwca 2014 r.
+Poz. 833
+
+ROZPORZĄDZENIE
+MINISTRA ADMINISTRACJI I CYFRYZACJI 1)
+
+z dnia 9 czerwca 2014 r.
+
+w sprawie wzorów dokumentów dotyczących zbiórek publicznych
+
+Na podstawie art. 21 ustawy z dnia 14 marca 2014 r. o zasadach prowadzenia zbiórek publicznych (Dz. U. poz. 498)
+zarządza się, co następuje:
+§ 1. Rozporządzenie określa wzór:
+
+aktu założycielskiego, stanowiący załącznik nr 1 do rozporządzenia;
+
+2) 	 zgłoszenia zbiórki publicznej, stanowiący załącznik nr 2 do rozporządzenia;
+
+3) 	 sprawozdania z przeprowadzonej zbiórki publicznej, stanowiący załącznik nr 3 do rozporządzenia;
+4) 	 sprawozdania ze sposobu rozdysponowania zebranych ofiar, stanowiący załącznik nr 4 do rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie z dniem 18 lipca 2014 r.
+
+Minister Administracji i Cyfryzacji: R. Trzaskowski
+
+Minister Administracji i Cyfryzacji kieruje działem administracji rządowej – administracja publiczna, na podstawie § 1 ust. 2 pkt 1
+rozporządzenia Prezesa Rady Ministrów z dnia 18 listopada 2011 r. w sprawie szczegółowego zakresu działania Ministra Administracji i Cyfryzacji (Dz. U. Nr 248, poz. 1479).
+
+Załączniki do rozporządzenia
+
+Dziennik Ustaw
+
+Ministra Administracji i Cyfryzacji
+Poz. 833
+
+z dnia ………………….(poz. ……).
+
+Załączniki do rozporządzenia Ministra Administracji
+i Cyfryzacji z dnia 9 czerwca 2014 r. (poz. 833)
+
+WZÓR
+
+Z a ł ą c z n i kZałącznik
+n r 1 nr 1
+
+AKT ZAŁOŻYCIELSKI
+komitetu społecznego
+
+…………………………………………………………..
+(nazwa komitetu)
+
+powołanego w dniu ………………. w…………..............
+(data)
+
+(miejscowość)
+
+§ 1.
+
+Komitet społeczny, zwany dalej „komitetem”, działa na obszarze Rzeczypospolitej Polskiej.
+§ 2.
+
+Komitet prowadzi zbiórkę publiczną, której celem jest: ………………………………………
+……………………………………………………………..……….………………………….1)
+§ 3.
+
+W skład komitetu wchodzą członkowie:
+
+a) ……………….……………………………………………………………………...
+(imię i nazwisko)
+
+b) …………..………..…………………………………………………………………
+(nr PESEL, a w przypadku gdy dana osoba nie posiada numeru PESEL – seria i nr dokumentu
+potwierdzającego tożsamość)
+
+c) ………………………………………………………………………………………
+(adres zamieszkania)
+
+a) ……………….……………………………………………………………………...
+(imię i nazwisko)
+
+b) …………..………..…………………………………………………………………
+(nr PESEL, a w przypadku gdy dana osoba nie posiada numeru PESEL – seria i nr dokumentu
+potwierdzającego tożsamość)
+
+c) …………..………..…………………………………………………………………
+
+(adres zamieszkania)
+
+Należy wpisać cel deklarowany w pkt II.5 zgłoszenia.
+
+Dziennik Ustaw
+
+Poz. 833
+
+a) …………..………..…………………………………………………………………
+
+(imię i nazwisko)
+
+b) …………..………..…………………………………………………………………
+(nr PESEL, a w przypadku gdy dana osoba nie posiada numeru PESEL – seria i nr dokumentu
+potwierdzającego tożsamość)
+
+c) …………..………..…………………………………………………………………
+(adres zamieszkania)
+
+§ 4.
+Siedzibą komitetu jest:
+
+…………………………………..……………………………………………………………….
+(miejscowość)
+
+§ 5.
+
+Adresem komitetu do korespondencji jest: ……………………………………………………
+…………………………………………………………………………………………………...
+(dokładny adres)
+
+§ 6.
+
+Osobą uprawnioną do reprezentowania komitetu jest:
+
+a) …………..………..…………………………………………………………………
+(imię i nazwisko)
+
+b) …………..………..…………………………………………………………………
+
+(nr PESEL, a w przypadku gdy dana osoba nie posiada numeru PESEL – seria i nr dokumentu
+potwierdzającego tożsamość)
+
+c) …………..………..…………………………………………………………………
+(adres zamieszkania)
+
+§ 7.
+
+Świadoma/świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia
+oświadczam, że nie byłam/byłem karana/karany za popełnienie przestępstwa przeciwko
+wiarygodności dokumentów, mieniu, obrotowi gospodarczemu, obrotowi pieniędzmi
+i papierami wartościowymi lub za przestępstwo skarbowe.
+
+1. …………………………………………………
+
+……………..……………………..
+
+2. …………………………………………………
+
+…………..………………………..
+
+(imię i nazwisko)
+
+(imię i nazwisko)
+
+3. …………………………………………………
+(imię i nazwisko)
+
+(czytelny podpis)
+(czytelny podpis)
+
+…………..………………………..
+(czytelny podpis)
+
+Dziennik Ustaw
+
+Poz. 833
+Załącznik nr 2
+
+Numer zbiórki
+(należy wypełnić tylko
+w przypadku aktualizacji
+zgłoszenia zgodnie
+z numerem nadanym
+przy zgłoszeniu widocznym
+na portalu zbiórek)
+
+Załącznik nr 2
+
+WZÓR
+
+Data wpływu
+zgłoszenia
+
+Ministerstwo
+Administracji
+i Cyfryzacji
+
+Zgłoszenie zbiórki publicznej
+
+ Formularz należy wypełnić w języku polskim, drukowanymi literami.
+ Wypełnić należy tylko białe pola.
+
+We wszystkich polach, w których nie będą wpisane odpowiednie informacje, należy wstawić
+pojedynczy znak „–” (myślnik).
+
+Przewidywany czas wypełnienia formularza:
+⇒ dla postaci elektronicznej – 15 min,
+⇒ dla postaci papierowej – 20 min.
+
+Aktualizacja zgłoszenia
+
+Zgłoszenie
+
+(w przypadku aktualizacji zgłoszenia
+należy wypełnić pole numeru zbiórki)
+
+Nazwa zbiórki
+
+I. Dane dotyczące organizatora zbiórki publicznej
+
+Organizacje, o których mowa w art. 3 pkt 1 i 2 ustawy z dnia 14 marca 2014 r. o zasadach prowadzenia zbiórek publicznych
+(Dz. U. poz. 498), wypełniają formularz cz. I pkt 1–8;
+komitety społeczne, o których mowa w art. 3 pkt 3 ustawy z dnia 14 marca 2014 r. o zasadach prowadzenia zbiórek publicznych
+(Dz. U. poz. 498), wypełniają formularz cz. I pkt 8–12.
+
+1. Nazwa organizacji
+
+Miejscowość
+
+2. Siedziba
+
+3. Dane do kontaktu
+
+Kraj
+
+Miejscowość
+
+Ulica
+
+Nr domu
+
+Nr lokalu
+
+Kod pocztowy
+
+Nr telefonu
+
+Nr faksu
+(pole nieobowiązkowe)
+
+E-mail
+(pole nieobowiązkowe)
+
+Strona WWW
+(pole nieobowiązkowe)
+
+4. Numer REGON
+
+(należy wpisać, jeśli organizacja posiada)
+
+Dziennik Ustaw
+
+Poz. 833
+
+(należy wpisać, jeśli organizacja posiada)
+
+6. Numer NIP
+(należy wpisać, jeśli organizacja posiada)
+
+7. Miesiąc zakończenia roku obrotowego
+
+5. Numer KRS
+
+8. Osoba uprawniona do reprezentowania organizatora zbiórki
+
+(w przypadku reprezentowania na podstawie pełnomocnictwa należy dołączyć kopię pełnomocnictwa)
+
+Kraj
+
+Nr domu
+
+Nr lokalu
+
+Nr faksu
+(pole nieobowiązkowe)
+
+E-mail
+(pole nieobowiązkowe)
+
+Imię
+
+Nazwisko
+
+Miejscowość
+
+Ulica
+
+Kod pocztowy
+
+Nr telefonu
+(pole nieobowiązkowe)
+
+9. Nazwa komitetu
+społecznego
+
+PESEL
+(w przypadku braku – seria
+i nr dokumentu
+potwierdzającego
+tożsamość)
+
+10. Siedziba
+
+Miejscowość
+
+11. Dane do kontaktu
+
+Kraj
+
+Miejscowość
+
+Ulica
+
+Nr domu
+
+Nr lokalu
+
+Kod pocztowy
+
+Nr telefonu
+
+Nr faksu
+(pole nieobowiązkowe)
+
+E-mail
+(pole nieobowiązkowe)
+
+(pole nieobowiązkowe)
+
+12. Członkowie komitetu społecznego
+
+Nazwisko
+
+Miejscowość
+
+Ulica
+
+Nr domu
+
+Kod pocztowy
+
+Nr telefonu
+
+Dodatkowe informacje ułatwiające kontakt (np. e-mail)
+(pole nieobowiązkowe)
+
+Imię
+
+PESEL
+(w przypadku braku – seria
+i nr dokumentu
+potwierdzającego
+tożsamość)
+
+Kraj
+
+Nr lokalu
+
+Dziennik Ustaw
+
+Poz. 833
+
+Nazwisko
+
+Miejscowość
+
+Ulica
+
+Nr domu
+
+Kod pocztowy
+
+Nr telefonu
+
+Dodatkowe informacje ułatwiające kontakt (np. e-mail)
+(pole nieobowiązkowe)
+
+Imię
+
+PESEL
+(w przypadku braku – seria
+i nr dokumentu
+potwierdzającego
+tożsamość)
+
+Kraj
+
+Nr lokalu
+
+Kraj
+
+Nr domu
+
+Nr lokalu
+
+PESEL
+(w przypadku braku – seria
+i nr dokumentu
+potwierdzającego
+tożsamość)
+
+Imię
+
+Nazwisko
+
+Miejscowość
+
+Ulica
+
+Kod pocztowy
+
+Nr telefonu
+
+Dodatkowe informacje ułatwiające kontakt (np. e-mail)
+(pole nieobowiązkowe)
+
+II. Dane dotyczące zbiórki publicznej
+
+1. Sposób
+przeprowadzenia
+zbiórki publicznej:
+np. zbiórka do puszek,
+skarbon itp.
+2. Miejsce
+przeprowadzenia
+zbiórki publicznej
+3. Termin
+przeprowadzenia
+zbiórki publicznej
+
+(Polska/województwo/powiat/gmina)
+
+RRRR/MM/DD
+(data rozpoczęcia)
+
+RRRR/MM/DD
+(data zakończenia, w przypadku zbiórki
+permanentnej należy wstawić pojedynczy
+znak „–” (myślnik))
+
+4. Planowana liczba
+osób zaangażowanych
+w zbiórkę, w tym
+wolontariuszy
+
+5. Cel zbiórki
+publicznej
+(opis celu)
+
+5.1. Cel pozostaje
+w sferze zadań
+publicznych
+w zakresie:
+
+pomocy społecznej, w tym pomocy rodzinom i osobom w trudnej
+sytuacji życiowej oraz wyrównywania szans tych rodzin i osób
+wspierania rodziny i systemu pieczy zastępczej
+działalności na rzecz integracji i reintegracji zawodowej i społecznej
+osób zagrożonych wykluczeniem społecznym
+
+Dziennik Ustaw
+
+Poz. 833
+
+działalności charytatywnej
+podtrzymywania i upowszechniania tradycji narodowej, pielęgnowania
+polskości oraz rozwoju świadomości narodowej, obywatelskiej
+i kulturowej
+
+działalności na rzecz mniejszości narodowych i etnicznych oraz języka
+regionalnego
+ochrony i promocji zdrowia
+
+działalności na rzecz osób niepełnosprawnych
+
+promocji zatrudnienia i aktywizacji zawodowej osób pozostających bez
+pracy i zagrożonych zwolnieniem z pracy
+działalności na rzecz równych praw kobiet i mężczyzn
+działalności na rzecz osób w wieku emerytalnym
+
+działalności wspomagającej rozwój gospodarczy, w tym rozwój
+przedsiębiorczości
+
+działalności wspomagającej rozwój techniki, wynalazczości
+i innowacyjności oraz rozpowszechnianie i wdrażanie nowych
+rozwiązań technicznych w praktyce gospodarczej
+działalności wspomagającej rozwój wspólnot i społeczności lokalnych
+nauki, szkolnictwa wyższego, edukacji, oświaty i wychowania
+wypoczynku dzieci i młodzieży
+
+kultury, sztuki, ochrony dóbr kultury i dziedzictwa narodowego
+wspierania i upowszechniania kultury fizycznej
+ekologii i ochrony zwierząt oraz ochrony dziedzictwa przyrodniczego
+turystyki i krajoznawstwa
+
+porządku i bezpieczeństwa publicznego
+obronności państwa i działalności Sił Zbrojnych Rzeczypospolitej
+Polskiej
+upowszechniania i ochrony wolności i praw człowieka oraz swobód
+obywatelskich, a także działań wspomagających rozwój demokracji
+ratownictwa i ochrony ludności
+pomocy ofiarom katastrof, klęsk żywiołowych, konfliktów zbrojnych
+i wojen w kraju i za granicą
+
+Dziennik Ustaw
+
+Poz. 833
+
+upowszechniania i ochrony praw konsumentów
+działalności na rzecz integracji europejskiej oraz rozwijania kontaktów
+i współpracy między społeczeństwami
+promocji i organizacji wolontariatu
+
+pomocy Polonii i Polakom za granicą
+
+działalności na rzecz kombatantów i osób represjonowanych
+promocji Rzeczypospolitej Polskiej za granicą
+
+działalności na rzecz rodziny, macierzyństwa, rodzicielstwa,
+upowszechniania i ochrony praw dziecka
+przeciwdziałania uzależnieniom i patologiom społecznym
+
+działalności na rzecz organizacji pozarządowych oraz podmiotów
+wymienionych w art. 3 ust. 3 ustawy z dnia 24 kwietnia 2003 r.
+o działalności pożytku publicznego i o wolontariacie (Dz. U. z 2010 r.
+Nr 234, poz. 1536, z późn. zm.), w zakresie określonym w ww.
+zadaniach
+5.2. Cele religijne
+
+(nie dotyczy zbiórek wyłączonych na podstawie art. 2 pkt 1
+ustawy z dnia 14 marca 2014 r. o zasadach prowadzenia
+zbiórek publicznych)
+
+6. Dodatkowe
+informacje o zbiórce
+(pole nieobowiązkowe)
+
+III. Przewidywane koszty zbiórki, które zostaną pokryte z zebranych ofiar
+1. Koszty zbiórki publicznej ogółem
+
+(koszty ogółem muszą być sumą kosztów podanych w pkt 2–6)
+
+, PLN
+, PLN
+
+3. Koszty kampanii informacyjnej lub reklamowej dotyczącej zbiórki
+
+, PLN
+
+2. Koszty związane z organizacją zbiórki: koszty skarbon, identyfikatorów,
+wykorzystanie sprzętu itp.
+
+4. Koszty administracyjne
+
+, PLN
+
+5. Wynagrodzenia
+
+, PLN
+
+6. Pozostałe koszty ogółem
+
+, PLN
+
+7. Dodatkowe
+informacje o kosztach
+(pole nieobowiązkowe)
+
+Dziennik Ustaw
+
+Poz. 833
+
+Imię i nazwisko
+
+Imię i nazwisko
+
+Podpis
+
+Podpis
+
+Podpis
+
+Imię i nazwisko
+
+IV. Podpis osoby zgłaszającej/podpisy osób zgłaszających zbiórkę
+
+Dziennik Ustaw
+
+– 10 –
+
+Poz. 833
+Załącznik nr 3
+
+Numer zbiórki
+
+Załącznik nr 3
+
+WZÓR
+
+(należy wypełnić zgodnie
+z numerem nadanym
+przy zgłoszeniu widocznym
+na portalu zbiórek)
+
+Data wpływu
+sprawozdania
+
+Ministerstwo
+Administracji
+i Cyfryzacji
+
+Sprawozdanie z przeprowadzonej zbiórki publicznej
+
+Formularz wypełnia się dla zbiórek już przeprowadzonych, jak również dla tych, które trwają
+dłużej niż rok, za każdy 6-miesięczny okres.
+
+ Formularz należy wypełnić w języku polskim, drukowanymi literami.
+ Wypełnić należy tylko białe pola.
+ W polach wyboru należy wstawić znak X.
+
+We wszystkich polach, w których nie będą wpisane odpowiednie informacje, należy wstawić
+pojedynczy znak „–” (myślnik).
+
+Przewidywany czas wypełnienia formularza:
+⇒ dla postaci elektronicznej – 10 min,
+⇒ dla postaci papierowej – 15 min.
+
+Okres
+sprawozdawczy
+
+ - ... - ..
+RRRR MM DD
+
+- ... - ...
+RRRR MM DD
+
+Nazwa zbiórki
+
+I. Dane dotyczące organizatora zbiórki publicznej
+
+1. Nazwa
+organizacji/komitetu
+społecznego
+2. Siedziba
+
+Miejscowość
+
+3. Dane do kontaktu
+
+Kraj
+
+Miejscowość
+
+Ulica
+
+Nr domu
+
+Nr lokalu
+
+Kod pocztowy
+
+Nr telefonu
+
+Nr faksu
+(pole nieobowiązkowe)
+
+E-mail
+(pole nieobowiązkowe)
+
+Strona WWW
+(pole nieobowiązkowe)
+
+Dziennik Ustaw
+
+– 11 –
+
+Poz. 833
+
+4. Osoba uprawniona do reprezentowania organizatora zbiórki
+
+(w przypadku reprezentowania na podstawie pełnomocnictwa należy dołączyć kopię pełnomocnictwa; dane podane w pkt 4 nie
+będą zamieszczane na portalu zbiórek publicznych)
+
+Imię
+
+Nazwisko
+
+PESEL
+(przypadku braku – seria i nr
+dokumentu potwierdzającego
+tożsamość)
+
+Miejscowość
+
+Ulica
+
+Nr domu
+
+Nr lokalu
+
+Kod pocztowy
+
+Nr telefonu
+(pole nieobowiązkowe)
+
+Nr faksu
+(pole nieobowiązkowe)
+
+E-mail
+(pole nieobowiązkowe)
+
+Kraj
+
+II. Informacja o wysokości i rodzaju zebranych ofiar w okresie sprawozdawczym
+1. Suma zebranych środków pieniężnych
+
+2. Kategorie i ilość
+albo wartość
+zebranych darów
+rzeczowych
+
+, PLN
+
+3. Dodatkowe
+informacje
+o zebranych ofiarach
+(pole nieobowiązkowe)
+
+III. Informacja o wysokości i rodzaju poniesionych kosztów organizacji zbiórki publicznej
+w okresie sprawozdawczym, które zostały pokryte z zebranych ofiar
+1. Koszty organizacji zbiórki publicznej ogółem
+(koszty ogółem muszą być sumą kosztów podanych w pkt 2–6)
+
+, PLN
+, PLN
+
+3. Koszty kampanii informacyjnej lub reklamowej związanej
+z przeprowadzeniem zbiórki
+
+, PLN
+
+4. Koszty administracyjne
+
+, PLN
+
+5. Wynagrodzenia
+
+, PLN
+
+6. Pozostałe koszty ogółem
+
+, PLN
+
+2. Koszty związane z organizacją zbiórki: koszty skarbon, identyfikatorów,
+wykorzystanie sprzętu itp.
+
+7. Dodatkowe
+informacje o kosztach
+(pole nieobowiązkowe)
+
+Dziennik Ustaw
+
+– 12 –
+
+Poz. 833
+
+Imię i nazwisko
+
+Imię i nazwisko
+
+Podpis
+
+Podpis
+
+Podpis
+
+Imię i nazwisko
+
+IV. Podpis osoby składającej/podpisy osób składających sprawozdanie
+
+Dziennik Ustaw
+
+– 13 –
+
+Poz. 833
+Załącznik nr 4
+
+Załącznik nr 4
+
+Numer zbiórki
+
+WZÓR
+
+Data wpływu
+sprawozdania
+
+(należy wypełnić zgodnie
+z numerem nadanym
+przy zgłoszeniu)
+
+Sprawozdanie ze sposobu rozdysponowania
+zebranych ofiar
+
+Ministerstwo
+Administracji
+i Cyfryzacji
+
+Formularz wypełnia się dla zbiórek już przeprowadzonych, jak również dla tych, które trwają
+dłużej niż rok.
+
+ Formularz należy wypełnić w języku polskim, drukowanymi literami.
+ Wypełnić należy tylko białe pola.
+ W polach wyboru należy wstawić znak X.
+
+We wszystkich polach, w których nie będą wpisane odpowiednie informacje, należy wstawić pojedynczy
+znak „–” (myślnik).
+
+Przewidywany czas wypełnienia formularza:
+⇒ dla postaci elektronicznej – 10 min,
+⇒ dla postaci papierowej – 15 min.
+
+Sprawozdanie
+końcowe
+
+Okres
+sprawozdawczy
+
+Sprawozdanie
+częściowe
+
+ - ... - ..
+RRRR MM DD
+
+- ... - ...
+RRRR MM DD
+
+Nazwa zbiórki
+
+I. Dane dotyczące organizatora zbiórki publicznej
+
+1. Nazwa
+organizacji/komitetu
+społecznego
+2. Siedziba
+
+Miejscowość
+
+3. Dane do kontaktu
+
+Kraj
+
+Miejscowość
+
+Ulica
+
+Nr domu
+
+Nr lokalu
+
+Kod pocztowy
+
+Nr telefonu
+
+Nr faksu
+(pole nieobowiązkowe)
+
+E-mail
+(pole nieobowiązkowe)
+
+Strona WWW
+(pole nieobowiązkowe)
+
+Dziennik Ustaw
+
+– 14 –
+
+Poz. 833
+
+4. Osoba uprawniona do reprezentowania organizatora zbiórki
+
+(w przypadku reprezentowania na podstawie pełnomocnictwa należy dołączyć kopię pełnomocnictwa; dane podane w pkt 4 nie będą
+zamieszczane na portalu zbiórek publicznych)
+
+Imię
+
+Nazwisko
+
+PESEL
+(w przypadku braku – seria i nr
+dokumentu potwierdzającego
+tożsamość)
+
+Miejscowość
+
+Ulica
+
+Nr domu
+
+Nr lokalu
+
+Kod pocztowy
+
+Nr telefonu
+(pole nieobowiązkowe)
+
+Nr faksu
+(pole nieobowiązkowe)
+
+E-mail
+(pole nieobowiązkowe)
+
+Kraj
+
+II. Informacja o wysokości i rodzaju rozdysponowanych ofiar w okresie sprawozdawczym
+1. Suma rozdysponowanych środków pieniężnych w okresie sprawozdawczym
+
+2. Cele, na które
+wydatkowano środki
+w okresie
+sprawozdawczym
+
+, PLN
+, PLN
+, PLN
+, PLN
+, PLN
+
+3. Kategorie i ilość
+albo wartość
+rozdysponowanych
+darów rzeczowych
+
+4. Dodatkowe
+informacje
+o rozdysponowaniu
+ofiar
+(pole nieobowiązkowe)
+
+III. Informacja o wysokości i rodzaju poniesionych kosztów rozdysponowania ofiar w okresie
+sprawozdawczym, które zostały pokryte z zebranych ofiar
+1. Koszty rozdysponowania ofiar zbiórki publicznej ogółem
+(koszty ogółem muszą być sumą kosztów podanych w pkt 2–6)
+
+, PLN
+
+2. Koszty związane z organizacją rozdysponowania ofiar
+
+, PLN
+
+3. Koszty kampanii informacyjnej lub reklamowej dotyczącej zbiórki
+
+, PLN
+
+Dziennik Ustaw
+
+– 15 –
+
+Poz. 833
+
+5. Wynagrodzenia
+6. Pozostałe koszty ogółem
+7. Dodatkowe informacje
+o kosztach
+(pole nieobowiązkowe)
+
+, PLN
+
+4. Koszty administracyjne
+
+, PLN
+, PLN
+
+Imię i nazwisko
+
+Imię i nazwisko
+
+Imię i nazwisko
+
+IV. Podpis osoby składającej/podpisy osób składających sprawozdanie
+
+Podpis
+
+Podpis
+
+Podpis

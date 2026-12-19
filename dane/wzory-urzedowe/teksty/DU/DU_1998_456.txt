@@ -1,0 +1,102 @@
+ŹRÓDŁO: Dz.U. 1998 poz. 456 (ELI DU/1998/456) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/1998/456/text.pdf
+SHA-256 PDF: 98bed7f2c33f8b273e6658200da04c58e0c1bb42a783e9b988e025c648eb6916
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/1998/456; wzory_urzedowe.py sprawdz --online)
+
+Dzienn ik Ustaw Nr 69
+
+2682 -
+
+Poz. 456
+
+ROZPORZĄDZENIE MINISTRA SPRAWIEDLIWOŚCI
+
+z dnia 22 maja 1998 r.
+
+w sprawie sposobu prowadzenia rejestru funduszy emerytalnych, wzoru tego rejestru oraz szczegółowego
+trybu postępowania w sprawach o wpis do rejestru funduszy emerytalnych.
+§ 6. W postępowaniu w sprawach rejestru stosuje
+
+Na podstawie art. 21 ust. 3 ustawy z dnia 28 sierpnia 1997 r. o organizacji i funkcjonowaniu fundu szy
+emerytalnych (Dz. U. Nr 139, poz. 934) zarządza się , co
+
+następuje:
+
+sze stanowią inaczej .
+
+§ 1. Rejestr funduszy emerytalnych, zwan y dalej
+
+"rejestrem ", prowad zi się dla funduszy emeryta lnych
+określonych w przepisach ustawy z dnia 28 sierpnia
+1997 r. o organi zacji i funkcjonowaniu funduszy emerytalnych (Dz. U. Nr 139, poz. 934) .
+§ 2. Dla każdego fu-nduszu emerytalnego prowadzi
+się oddzielną księgę rejestrową.
+
+§ 3. Księga rejestrowa składa się z następujących
+rubryk :
+
+1) rubryka pierwsza -
+
+numer kolejny wpisu,
+
+2) rub ryka druga - nazwa funduszu emerytalnego,
+a w przypadku funduszu otwartego - także typ
+funduszu oraz numer identyfikacyjny nadany w rejestrze podmiotów gospodarki narodowej - REGON,
+3) rubryka trzecia - firma, siedziba i adres towarzystwa emerytalnego, sposób reprezentowania towarzystwa emerytalnego oraz numer wpisu towarzystwa do rejestru handlowego wraz z oznaczeniem sądu p rowadzącego ten rejestr,
+4) rubryka czwarta - lista członków zarządu towarzystwa emerytalnego oraz ustanowionych prokuren tów,
+5) rubryka piąta pozytari usza,
+
+firma (nazwa), siedziba i adres de-
+
+6) rubryka szósta - wzmianka o statucie oraz jego
+zmiana ch, ze wska zan iem tych zmian,
+7) rubryka siódma - przejęcie zarządzania fund uszem emerytalnym , likwidacja funduszu emeryta lnego, dane likwidatorów,
+8) rubryka ósma - data dokonania wpisu oraz podpis
+sekretarza sądu ,
+9) rubryka dz i ewiąta -
+
+uwagi.
+
+§ 4. Księg i rejestrowe nie mogą być wydawane poza miejsce ich przechowania.
+§ 5. Niezależnie od księgi rejestrowej dla każdego
+funduszu eme rytalnego prowadzi się akta rejestrowe
+obejmuj ące dokumenty stanowiące podstawę dokonania wpisu oraz dokumenty dotyczące postępowania rejestrowego.
+
+przepisy Kodeksu postępowania cywilnego o po-
+
+stępowaniu nieprocesowym, chyba że przepisy poniż­
+
+§ 7. Wniosek o wpis do rejestru powinien zawierać
+dane potrzebne do wypełnienia poszczególnych rubryk rejestru.
+§ 8. 1. Sąd rejestrowy bada, czy zgłoszony wniosek
+i dołączone do niego dokumenty zgadzają się pod
+względem formy i treści z bezwzględnie obowiązujący­
+mi przepisami prawa.
+
+2. Sąd bada, czy zgłosZCJne dane są zgodne z rzeczywistym stanem rzeczy, jeżeli ma w tym względzie uzasadnione wątpliwości.
+§ 9. W postanowieniu zarządzającym wpis sąd
+określa treść wpisu oraz rubrykę odpowiedniej księgi
+
+rejestrowej, do której wpis ma być dokonany.
+§ 10. Sąd może w treści wpisu powołać się na dokument złożony do akt rejestrowych. Powołane dokumenty uważa się za objęte treścią wp isu.
+§ 11 . Postanowienie zarządzające wpis uzasadnia
+się tylko na wniosek.
+
+§ 12. 1. O wnies ieniu apelacji od postanowienia zarządzającego wpis wpisuje się z urzędu wzmiankę w ru -
+
+bryce dz iew iątej rejestru.
+2. Wzmianka, o której mowa w ust. 1, ulega wykreśle niu po prawomocnym zakończeniu postępowania.
+
+§ 13. 1. W razie uchylenia postanowienia zarządza ­
+jącego dokonanie wpisu , sąd z urzędu zarządza wykreślenie tego wpisu.
+
+2. W razie zmiany postanowienia zarządzającego
+dokonanie wpisu, sąd z u rzędu zarządza odpowiednią
+zmianę wpisu .
+§ 14. Każdy może, pod nadzorem sekretarza sądo­
+wego, przegląda ć rejestr oraz złożone do akt dokumenty sta nowiące podstawę wpisu.
+§ 15. Rozporządzenie wchodzi w życie z dniem
+1 si erpni a 1998 r.
+
+Minister Sprawiedliwości: H. Suchocka

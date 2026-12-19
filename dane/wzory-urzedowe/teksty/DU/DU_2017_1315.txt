@@ -1,0 +1,173 @@
+ŹRÓDŁO: Dz.U. 2017 poz. 1315 (ELI DU/2017/1315) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2017/1315/text.pdf
+SHA-256 PDF: 366cc4e858b575a90dde3a7f673412afb10791b3b32a14d8d63c3bacfd31520e
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2017/1315; wzory_urzedowe.py sprawdz --online)
+
+Krzysztof Madej
+Data:
+2017.07.04
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 4 lipca 2017 r.
+Poz. 1315
+ROZPORZĄDZENIE
+MINISTRA ROZWOJU I FINANSÓW 1)
+z dnia 28 czerwca 2017 r.
+w sprawie określenia wzoru zaświadczenia o miejscu zamieszkania lub siedzibie dla celów podatkowych
+wydawanego przez organy podatkowe
+Na podstawie art. 306n ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2017 r. poz. 201, 648, 768
+i 935) zarządza się, co następuje:
+§ 1. Określa się wzór zaświadczenia o miejscu zamieszkania lub siedzibie dla celów podatkowych (certyfikat rezydencji) [CFR-1], stanowiący załącznik do rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie z dniem 5 lipca 2017 r.2)
+Minister Rozwoju i Finansów: M. Morawiecki
+
+Minister Rozwoju i Finansów kieruje działem administracji rządowej – finanse publiczne, na podstawie § 1 ust. 2 pkt 2 rozporządzenia Prezesa Rady Ministrów z dnia 30 września 2016 r. w sprawie szczegółowego zakresu działania Ministra Rozwoju i Finansów
+(Dz. U. poz. 1595).
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Finansów z dnia 14 grudnia 2011 r. w sprawie określenia
+wzorów zaświadczeń o miejscu zamieszkania lub siedzibie dla celów podatkowych wydawanych przez organy podatkowe (Dz. U.
+z 2012 r. poz. 10), które traci moc z dniem wejścia w życie niniejszego rozporządzenia zgodnie z art. 108 ustawy z dnia 9 marca
+2017 r. o wymianie informacji podatkowych z innymi państwami (Dz. U. poz. 648).
+
+Dziennik Ustaw
+
+Poz. 1315
+Załącznik do rozporządzenia Ministra Rozwoju
+
+Finansów
+z dnia 28
+czerwca 2017r.r.(poz.
+(poz. 1315)
+Załącznik do rozporządzenia Ministrai Rozwoju
+i Finansów
+z dnia
+W YPEŁNIA URZĄD SKARBOW Y
+
+Nazwa i adres organu podatkowego [Name and address of tax authority]
+
+. . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+Miejscowość
+[Locality]
+
+CFR-1
+
+ZA OKRES
+
+Data (dzień-miesiąc-rok)
+[Date (day–month–year)]
+
+ZAŚWIADCZENIE O MIEJSCU ZAMIESZKANIA LUB SIEDZIBIE
+DLA CELÓW PODATKOWYCH (CERTYFIKAT REZYDENCJI)
+[CERTIFICATE OF TAX RESIDENCE]
+
+1. Od (dzień - miesiąc - rok) [From (day-month-year)]
+
+[FOR PERIOD]
+Podstawa prawna:
+[Legal basis:
+
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+2. Do (dzień - miesiąc - rok) [To (day-month-year)]
+
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+Art. 306l ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2017 r. poz. 201, z późn. zm.).
+Art. 306l of the Act of 29 August 1997 – Tax Liabilities’ Code (Dz. U. 2017 item 201 with subsequent amendments).]
+
+3. Numer zaświadczenia [Certificate number]
+
+zaświadcza się niniejszym, że:
+[hereby certifies that:]
+
+A. DANE IDENTYFIKACYJNE [IDENTIFICATION]
+4. Nazwa pełna / Nazwisko, pierwsze imię [Full name / Family name, first name]
+
+5. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić) [Tax Identification Number / Personal number PESEL (delete as appropriate) ]
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+ma miejsce zamieszkania / siedzibę w Rzeczypospolitej Polskiej
+[is a resident in the Republic of Poland]
+
+B. MIEJSCE ZAMIESZKANIA LUB SIEDZIBA W RZECZYPOSPOLITEJ POLSKIEJ
+[PLACE OF RESIDENCE IN THE REPUBLIC OF POLAND]
+6. Województwo [Province]
+
+7. Powiat [District]
+
+8. Gmina [Commune]
+
+9. Ulica [Street]
+
+12. Miejscowość [Locality]
+
+10. Nr domu [Building number]
+
+13. Kod pocztowy [Postal code]
+
+11. Nr lokalu [Flat number]
+
+14. Poczta [Post office]
+
+i podlega nieograniczonemu obowiązkowi podatkowemu w rozumieniu umowy między Rządem
+Rzeczypospolitej Polskiej a:
+[and is subject to unlimited tax liability on his worldwide income within the meaning of agreement between the
+Government of the Republic of Poland and:]
+15. Umawiające się Państwo [Contracting State]
+
+w sprawie unikania podwójnego opodatkowania i zapobiegania uchylaniu się od opodatkowania w zakresie
+podatków od dochodu.
+[for the avoidance of double taxation and the prevention of fiscal evasion with respect to taxes on income.]
+
+CFR-1(5)
+
+Dziennik Ustaw
+
+Poz. 1315
+
+W YPEŁNIA URZĄD SKARBOW Y
+
+C. ADNOTACJA DOTYCZĄCA OPŁATY SKARBOWEJ
+[INFORMATION CONCERNING STAMP DUTY]
+16. Opłata skarbowa (zaznaczyć właściwy kwadrat) [Stamp duty (tick right box)]
+
+ 1. dokonano zapłaty opłaty skarbowej [stamp duty paid]
+
+ 2. nie pobrano opłaty skarbowej [stamp duty unpaid]
+
+w wysokości [in the amount] …………….......................................................…. zł
+
+…………………...................................….........................……
+
+podstawa prawna [legal basis]:
+
+ 3. zwolnienie lub wyłączenie od obowiązku zapłaty opłaty skarbowej [release or exemption from the obligation of payment of the stamp duty]
+podstawa prawna [legal basis]:
+
+…………………...................................….........................…................……………………...................................….........................…................…………………..
+
+Pieczęć urzędowa, jeżeli zaświadczenie nie
+jest
+wydawane
+formie
+dokumentu
+elektronicznego [Tax authority seal, unless
+the certificate is issued in the form of
+electronic document]
+
+Podpis z podaniem imienia, nazwiska i stanowiska służbowego. Jeżeli zaświadczenie zostało
+wydane w formie dokumentu elektronicznego – kwalifikowany podpis elektroniczny lub podpis
+potwierdzony profilem zaufanym ePUAP [Signature, including the first name, family name and
+official position. In the case of the certificate being issued in the form of electronic document –
+qualified electronic signature or electronic signature based on ePUAP trusted profile]
+
+Na wniosek podatnika, który na dzień wydania zaświadczenia posiada miejsce zamieszkania lub siedzibę dla celów podatkowych na terytorium
+Rzeczypospolitej Polskiej, pozycji 2 nie wypełnia się.
+[Upon taxpayer’s request, whose place of residence lies within the territory of the Republic of Poland on the day of issuing the certificate,
+column 2 shall not be filled.]
+
+CFR-1(5)

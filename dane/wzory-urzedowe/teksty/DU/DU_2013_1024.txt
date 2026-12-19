@@ -1,0 +1,711 @@
+ŹRÓDŁO: Dz.U. 2013 poz. 1024 (ELI DU/2013/1024) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2013/1024/text.pdf
+SHA-256 PDF: b499223c14cba4cf34351328854a25684f58076f0bea4edd942dc3a033adb7c7
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2013/1024; wzory_urzedowe.py sprawdz --online)
+
+Elektronicznie
+Grzegorz Paczowski
+
+DZIENNIK USTAW
+
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 5 września 2013 r.
+Poz. 1024
+
+ROZPORZĄDZENIE
+MINISTRA ADMINISTRACJI I CYFRYZACJI 1)
+
+z dnia 26 lipca 2013 r.
+
+w sprawie wzoru wniosku o wpis do rejestru operatorów pocztowych oraz wzoru zgłoszenia dotyczącego
+prowadzenia działalności pocztowej
+Na podstawie art. 12 ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe (Dz. U. poz. 1529) zarządza się, co następuje:
+§ 1. Rozporządzenie określa:
+
+wzór wniosku o wpis do rejestru operatorów pocztowych, stanowiący załącznik nr 1 do rozporządzenia;
+
+wzór zgłoszenia:
+
+zmiany przewidywanej daty rozpoczęcia działalności pocztowej,
+
+zmiany danych w zakresie objętym wnioskiem o wpis do rejestru operatorów pocztowych,
+
+zawieszenia albo zakończenia wykonywania działalności pocztowej
+
+– stanowiący załącznik nr 2 do rozporządzenia.
+
+§ 2. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.
+
+Minister Administracji i Cyfryzacji: M. Boni
+
+Minister Administracji i Cyfryzacji kieruje działem administracji rządowej – łączność, na podstawie § 1 ust. 2 pkt 3 rozporządzenia
+Prezesa Rady Ministrów z dnia 18 listopada 2011 r. w sprawie szczegółowego zakresu działania Ministra Administracji i Cyfryzacji
+(Dz. U. Nr 248, poz. 1479).
+
+Dziennik Ustaw
+
+Załączniki do rozporządzenia
+Ministra Administracji i Cyfryzacji
+z dnia … (poz. …)
+
+Poz. 1024
+
+Załączniki do rozporządzenia Ministra Administracji
+i Cyfryzacji z dnia 26 lipca 2013 r. (poz. 1024)
+
+Załącznik nr 1
+
+WZÓR
+WZÓR
+
+Załącznik nr 1
+
+PREZES
+
+URZĘDU KOMUNIKACJI ELEKTRONICZNEJ
+
+…..….………………………………………….
+(adres urzędu)
+
+WNIOSEK O WPIS DO REJESTRU OPERATORÓW POCZTOWYCH
+A. DANE WNIOSKODAWCY
+1. Firma przedsiębiorcy
+
+2. Siedziba i adres przedsiębiorcy albo miejsce zamieszkania przedsiębiorcy i adres głównego miejsca wykonywania działalności pocztowej
+a) kod pocztowy
+
+b) miejscowość
+
+c) gmina
+
+d) województwo
+
+e) ulica
+
+f) numer domu
+
+i) numer faksu1)
+
+j) e-mail1)
+
+h) numer telefonu1)
+
+g) numer lokalu
+
+3. Oznaczenie formy prawnej przedsiębiorcy
+
+4. Numer w rejestrze przedsiębiorców albo w innym właściwym rejestrze
+5. Numer Identyfikacji Podatkowej (NIP)
+
+B. OBSZAR, NA KTÓRYM BĘDZIE WYKONYWANA DZIAŁALNOŚĆ POCZTOWA
+6. Rzeczpospolita Polska – obszar całego kraju
+
+7. Rzeczpospolita Polska – obszar mniejszy niż określony w pkt 62)........................................................................................................................
+8. Zagranica
+
+C. PRZEWIDYWANA DATA ROZPOCZĘCIA DZIAŁALNOŚCI POCZTOWEJ
+(dzień)
+
+(miesiąc)
+
+(rok)
+
+D. DANE OSOBY UPOWAŻNIONEJ DO KONTAKTOWANIA SIĘ W
+IMIENIU PRZEDSIĘBIORCY Z PREZESEM UKE
+
+Nazwisko
+
+Imię
+
+Numer telefonu służbowego
+
+Dziennik Ustaw
+
+Poz. 1024
+
+9. Adres do korespondencji
+b) miejscowość
+
+c) gmina
+
+d) województwo
+
+e) ulica
+
+f) numer domu
+
+E. INFORMACJA O CZŁONKACH ZARZĄDU*
+10. Dane osobowe
+Nazwisko
+
+g) numer lokalu
+
+Numer PESEL
+
+Imię
+
+a) kod pocztowy
+
+11. Adres zamieszkania na terytorium Rzeczypospolitej Polskiej3)
+a) kod pocztowy
+c) gmina
+e) ulica
+
+b) miejscowość
+
+d) województwo
+f) numer domu
+
+g) numer lokalu
+
+12. W przypadku cudzoziemców nieposiadających numeru PESEL
+Informacja o numerze:
+ważnego dokumentu podróży
+
+innego dokumentu potwierdzającego tożsamość i obywatelstwo∗∗
+
+wizy∗∗∗
+
+F. INFORMACJA O PROKURENTACH*
+13. Dane osobowe
+
+Nazwisko
+
+Imię
+
+Numer PESEL
+
+14. Adres zamieszkania na terytorium Rzeczypospolitej Polskiej3)
+a) kod pocztowy
+
+b) miejscowość
+
+c) gmina
+
+d) województwo
+
+e) ulica
+
+f) numer domu
+
+g) numer lokalu
+
+Dziennik Ustaw
+
+Poz. 1024
+
+15. W przypadku cudzoziemców nieposiadających numeru PESEL
+
+Informacja o numerze:
+ważnego dokumentu podróży
+
+innego dokumentu potwierdzającego tożsamość i obywatelstwo∗∗
+
+wizy∗∗∗
+
+G. INFORMACJA O WSPÓLNIKACH POSIADAJĄCYCH PRAWO
+REPREZENTOWANIA SPÓŁKI*
+16. Dane osobowe
+Nazwisko
+
+Numer PESEL
+
+Imię
+
+17. Adres zamieszkania na terytorium Rzeczypospolitej Polskiej3)
+a) kod pocztowy
+c) gmina
+
+d) województwo
+f) numer domu
+
+g) numer lokalu
+
+e) ulica
+
+b) miejscowość
+
+18. W przypadku cudzoziemców nieposiadających numeru PESEL
+Informacja o numerze:
+ważnego dokumentu podróży
+
+innego dokumentu potwierdzającego tożsamość i obywatelstwo∗∗
+
+wizy∗∗∗
+
+H. INFORMACJA O PRZEDSIĘBIORCY BĘDĄCYM OSOBĄ FIZYCZNĄ
+19. Dane osobowe
+
+Nazwisko
+
+Imię
+
+Numer PESEL
+
+20. Adres zamieszkania na terytorium Rzeczypospolitej Polskiej3)
+a) kod pocztowy
+
+b) miejscowość
+
+c) gmina
+
+d) województwo
+
+e) ulica
+
+f) numer domu
+
+g) numer lokalu
+
+Dziennik Ustaw
+
+Poz. 1024
+
+21. W przypadku cudzoziemców nieposiadających numeru PESEL
+
+Informacja o numerze:
+ważnego dokumentu podróży
+
+innego dokumentu potwierdzającego tożsamość i obywatelstwo∗∗
+
+wizy∗∗∗
+
+INFORMACJA
+OSOBACH
+KIERUJĄCYCH
+PRZEDSIĘBIORCY NIEBĘDĄCEGO SPÓŁKĄ HANDLOWĄ
+22. Dane osobowe
+Nazwisko
+
+Numer PESEL
+
+Imię
+
+DZIAŁALNOŚCIĄ
+
+23. Adres zamieszkania na terytorium Rzeczypospolitej Polskiej3)
+a) kod pocztowy
+c) gmina
+e) ulica
+
+b) miejscowość
+
+d) województwo
+f) numer domu
+
+g) numer lokalu
+
+24. W przypadku cudzoziemców nieposiadających numeru PESEL
+Informacja o numerze:
+ważnego dokumentu podróży
+
+innego dokumentu potwierdzającego tożsamość i obywatelstwo∗∗
+
+wizy∗∗∗
+
+J. PODPIS WNIOSKODAWCY / OSOBY REPREZENTUJĄCEJ WNIOSKODAWCĘ
+25. Miejscowość i data wypełnienia wniosku
+
+26. Podpis wnioskodawcy albo osoby/osób
+
+uprawnionej/uprawnionych do reprezentowania
+
+wnioskodawcy
+
+K. WYKAZ WYMAGANYCH ZAŁĄCZNIKÓW
+
+Nazwa dokumentu
+Regulamin świadczenia usług pocztowych
+Cennik usług pocztowych
+Dowód wniesienia opłaty skarbowej∗∗∗∗
+
+Liczba egzemplarzy
+
+Dziennik Ustaw
+
+Poz. 1024
+
+OŚWIADCZENIE PRZEDSIĘBIORCY UBIEGAJĄCEGO SIĘ O WPIS DO
+REJESTRU OPERATORÓW POCZTOWYCH
+
+Przedsiębiorca ……………. (należy wskazać firmę przedsiębiorcy) ……………(należy wskazać siedzibę i adres
+przedsiębiorcy albo miejsce zamieszkania przedsiębiorcy i adres główny miejsca wykonywania działalności
+pocztowej)
+Świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia wynikającej z art. 233 § 6
+Kodeksu karnego oświadczam, że:
+1) dane zawarte we wniosku o wpis do rejestru operatorów pocztowych są kompletne i zgodne z prawdą;
+2) znane mi są i spełniam warunki wykonywania działalności gospodarczej w zakresie objętym obowiązkiem
+wpisu do rejestru operatorów pocztowych, określone w ustawie z dnia 23 listopada 2012 r. – Prawo pocztowe
+(Dz. U. poz. 1529).
+
+PODPIS WNIOSKODAWCY / OSOBY REPREZENTUJĄCEJ WNIOSKODAWCĘ
+
+Podpis wnioskodawcy albo osoby/osób uprawnionej/uprawnionych
+
+Miejscowość i data złożenia oświadczenia
+
+do reprezentowania wnioskodawcy (ze wskazaniem imienia i
+nazwiska oraz pełnionej funkcji)
+
+Wypełnia się w przypadku prowadzenia działalności gospodarczej w formie spółki handlowej.
+Wypełnia się w przypadku braku ważnego dokumentu podróży.
+Opcjonalnie zamiast podawania numeru wizy przedsiębiorca może załączyć do wniosku kopię dokumentu potwierdzającego
+zarejestrowanie pobytu.
+∗∗∗∗
+Opłatę za złożenie wniosku o wpis do rejestru operatorów pocztowych należy wnieść na konto urzędu dzielnicy m.st. Warszawy
+właściwej dla siedziby Urzędu Komunikacji Elektronicznej, z dopiskiem „opłata skarbowa za wpis do rejestru operatorów pocztowych
+prowadzonego przez Prezesa UKE”.
+
+OBJAŚNIENIA:
+
+Wypełnienie rubryki nie jest obowiązkowe.
+
+Wypełnić, jeżeli wnioskodawca zamierza wykonywać działalność pocztową na terytorium Rzeczypospolitej
+
+Polskiej na obszarze mniejszym niż obszar całego kraju, np. na obszarze województwa.
+
+Wypełnić, jeżeli miejsce zamieszkania znajduje się na terytorium Rzeczypospolitej Polskiej.
+
+Załącznik nr 2
+
+Poz. 1024
+
+WZÓR
+
+Załącznik nr 2
+
+WZÓR
+
+Dziennik Ustaw
+
+PREZES
+
+URZĘDU KOMUNIKACJI ELEKTRONICZNEJ
+
+………………………………………………….
+(adres urzędu)
+
+ZGŁOSZENIE*:
+
+zmiany przewidywanej daty rozpoczęcia działalności pocztowej
+albo
+
+zmiany danych w zakresie objętym wnioskiem o wpis do rejestru operatorów pocztowych**
+albo
+
+zawieszenia wykonywania działalności pocztowej
+albo
+
+zakończenia wykonywania działalności pocztowej
+
+pod numerem:
+
+– w rejestrze operatorów pocztowych prowadzonym przez Prezesa Urzędu Komunikacji Elektronicznej .....................................................
+
+A. DANE WNIOSKODAWCY
+1. Firma przedsiębiorcy
+
+2. Siedziba i adres przedsiębiorcy albo miejsce zamieszkania przedsiębiorcy i adres głównego miejsca wykonywania działalności pocztowej
+a) kod pocztowy
+
+b) miejscowość
+
+c) gmina
+
+d) województwo
+
+e) ulica
+
+f) numer domu
+
+h) numer telefonu1)
+
+i) numer faksu1)
+
+3. Oznaczenie formy prawnej przedsiębiorcy
+4. Numer w rejestrze przedsiębiorców albo w innym właściwym rejestrze
+5. Numer Identyfikacji Podatkowej (NIP)
+
+j) e-mail1)
+
+g) numer lokalu
+
+Dziennik Ustaw
+
+Poz. 1024
+
+6. Rzeczpospolita Polska – obszar całego kraju
+
+B. OBSZAR, NA KTÓRYM BĘDZIE WYKONYWANA DZIAŁALNOŚĆ POCZTOWA
+
+7. Rzeczpospolita Polska – obszar mniejszy niż określony w pkt 62) .................................................................................................................
+8. Zagranica
+
+C. DANE OSOBY UPOWAŻNIONEJ DO KONTAKTOWANIA SIĘ W
+
+Nazwisko
+
+Imię
+
+9. Adres do korespondencji
+
+IMIENIU PRZEDSIĘBIORCY Z PREZESEM UKE
+
+a) kod pocztowy
+c) gmina
+e) ulica
+
+Numer telefonu służbowego
+
+b) miejscowość
+
+d) województwo
+
+f) numer domu
+
+g) numer lokalu
+
+D. INFORMACJA O CZŁONKACH ZARZĄDU***
+10. Dane osobowe
+
+Nazwisko
+Imię
+
+Numer PESEL
+
+11. Adres zamieszkania na terytorium Rzeczypospolitej Polskiej3)
+a) kod pocztowy
+
+b) miejscowość
+
+c) gmina
+
+d) województwo
+
+e) ulica
+
+f) numer domu
+
+g) numer lokalu
+
+12. W przypadku cudzoziemców nieposiadających numeru PESEL
+Informacja o numerze:
+ważnego dokumentu podróży
+wizy∗∗∗∗∗
+
+innego dokumentu potwierdzającego tożsamość i obywatelstwo∗∗∗∗
+
+Dziennik Ustaw
+
+Poz. 1024
+
+13. Dane osobowe
+Nazwisko
+Imię
+
+E. INFORMACJA O PROKURENTACH***
+
+Numer PESEL
+
+14. Adres zamieszkania na terytorium Rzeczypospolitej Polskiej3)
+
+b) miejscowość
+
+c) gmina
+
+d) województwo
+
+e) ulica
+
+f) numer domu
+
+g) numer lokalu
+
+a) kod pocztowy
+
+15. W przypadku cudzoziemców nieposiadających numeru PESEL
+Informacja o numerze:
+ważnego dokumentu podróży
+
+wizy∗∗∗∗∗
+
+innego dokumentu potwierdzającego tożsamość i obywatelstwo∗∗∗∗
+
+F. INFORMACJA O WSPÓLNIKACH POSIADAJĄCYCH PRAWO
+REPREZENTOWANIA SPÓŁKI***
+16. Dane osobowe
+
+Nazwisko
+Imię
+
+Numer PESEL
+
+17. Adres zamieszkania na terytorium Rzeczypospolitej Polskiej3)
+
+b) miejscowość
+
+c) gmina
+
+d) województwo
+
+e) ulica
+
+f) numer domu
+
+a) kod pocztowy
+
+g) numer lokalu
+
+18. W przypadku cudzoziemców nieposiadających numeru PESEL
+Informacja o numerze:
+ważnego dokumentu podróży
+
+wizy∗∗∗∗∗
+
+innego dokumentu potwierdzającego tożsamość i obywatelstwo∗∗∗∗
+
+Dziennik Ustaw
+
+– 10 –
+
+Poz. 1024
+
+G. INFORMACJA O PRZEDSIĘBIORCY BĘDĄCYM OSOBĄ FIZYCZNĄ
+
+19. Dane osobowe
+Nazwisko
+Imię
+
+Numer PESEL
+
+20. Adres zamieszkania na terytorium Rzeczypospolitej Polskiej3)
+
+b) miejscowość
+
+c) gmina
+
+d) województwo
+
+e) ulica
+
+f) numer domu
+
+g) numer lokalu
+
+a) kod pocztowy
+
+21. W przypadku cudzoziemców nieposiadających numeru PESEL
+Informacja o numerze:
+ważnego dokumentu podróży
+
+wizy∗∗∗∗∗
+
+innego dokumentu potwierdzającego tożsamość i obywatelstwo∗∗∗∗
+
+H. INFORMACJA O OSOBACH KIERUJĄCYCH DZIAŁALNOŚCIĄ
+PRZEDSIĘBIORCY NIEBĘDĄCEGO SPÓŁKĄ HANDLOWĄ
+22. Dane osobowe
+
+Nazwisko
+Imię
+
+Numer PESEL
+
+23. Adres zamieszkania na terytorium Rzeczypospolitej Polskiej3)
+a) kod pocztowy
+
+b) miejscowość
+
+c) gmina
+
+d) województwo
+
+e) ulica
+
+f) numer domu
+
+g) numer lokalu
+
+24. W przypadku cudzoziemców nieposiadających numeru PESEL
+Informacja o numerze:
+ważnego dokumentu podróży
+
+wizy∗∗∗∗∗
+
+innego dokumentu potwierdzającego tożsamość i obywatelstwo∗∗∗∗
+
+– 11 –
+
+Dziennik Ustaw
+
+PRZEWIDYWANEJ
+
+DATY
+
+ROZPOCZĘCIA
+
+I. INFORMACJA O ZMIANIE
+DZIAŁALNOŚCI POCZTOWEJ
+
+Poz. 1024
+
+Na podstawie art. 10 ust. 1 pkt 1 ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe (Dz. U. poz. 1529) informuję
+o zmianie przewidywanej daty rozpoczęcia działalności pocztowej na:
+
+(dzień)
+
+(miesiąc)
+
+J. INFORMACJA
+POCZTOWEJ
+
+(rok)
+
+ZAWIESZENIU
+
+WYKONYWANIA
+
+DZIAŁALNOŚCI
+
+Na podstawie art. 10 ust. 1 pkt 3 ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe informuję o zawieszeniu
+wykonywania działalności pocztowej na okres:
+od dnia ......................................... do dnia ................................................
+
+K. INFORMACJA
+POCZTOWEJ
+
+ZAKOŃCZENIU
+
+WYKONYWANIA
+
+DZIAŁALNOŚCI
+
+Na podstawie art. 10 ust. 1 pkt 3 ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe informuję o zakończeniu
+wykonywania działalności pocztowej z dniem …………………………………………….
+
+PODPIS WNIOSKODAWCY / OSOBY REPREZENTUJĄCEJ WNIOSKODAWCĘ
+25. Miejscowość i data wypełnienia wniosku
+
+26. Podpis i pieczęć wnioskodawcy albo osoby/osób
+uprawnionej/uprawnionych do reprezentowania wnioskodawcy
+
+Zaznaczyć odpowiedni kwadrat.
+W przypadku wnioskowania o zmianę danych w zakresie objętym wnioskiem o wpis do rejestru operatorów pocztowych wypełnia się
+tylko pola, które ulegają zmianie.
+Informację wypełnia się w przypadku prowadzenia działalności gospodarczej w formie spółki handlowej.
+∗∗∗∗
+Wypełnia się w przypadku braku ważnego dokumentu podróży.
+∗∗∗∗∗
+Opcjonalnie zamiast podawania numeru wizy przedsiębiorca może załączyć do zgłoszenia kopię dokumentu potwierdzającego
+zarejestrowanie pobytu.
+
+OBJAŚNIENIA:
+
+Wypełnienie rubryki nie jest obowiązkowe.
+
+Wypełnić, jeżeli wnioskodawca zamierza wykonywać działalność pocztową na terytorium Rzeczypospolitej
+
+Polskiej na obszarze mniejszym niż obszar całego kraju, np. na obszarze województwa.
+
+Wypełnić, jeżeli miejsce zamieszkania znajduje się na terytorium Rzeczypospolitej Polskiej.

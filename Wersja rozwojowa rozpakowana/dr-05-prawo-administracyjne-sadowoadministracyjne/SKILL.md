@@ -1,6 +1,6 @@
 ---
 name: dr-05-prawo-administracyjne-sadowoadministracyjne
-version: "3.55"
+version: "3.56"
 description: "Prawo administracyjne i sądowoadministracyjne: KPA, PPSA, decyzje, bezczynność, WSA/NSA, egzekucja administracyjna, cudzoziemcy i postępowania urzędowe."
 dependencies:
   requires:
@@ -295,6 +295,7 @@ view dr-05-prawo-administracyjne-sadowoadministracyjne/MAPA-AKTOW.md
 ```
 
 Akt bez wiersza w mapie: katalog wszystkich obowiązujących tekstów jednolitych dziedziny w konwencji modułów (t.j., zmiany po t.j., moduły) — `dr-05-prawo-administracyjne-sadowoadministracyjne/KATALOG-TJ.md`. Brzmienie przepisu zawsze z ELI.
+Wzory urzędowe dziedziny (rozporządzenia ze wzorami, formularze urzędów; przed użyciem sprawdź aktualność — `JUR:wzory-urzedowe`) — `dr-05-prawo-administracyjne-sadowoadministracyjne/WZORY-URZEDOWE.md`.
 
 ## Mapa pokrycia treściowego (planowanie rozwoju skilla)
 

@@ -1,0 +1,264 @@
+ŹRÓDŁO: Dz.U. 2015 poz. 2215 (ELI DU/2015/2215) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2015/2215/text.pdf
+SHA-256 PDF: f1c2482dbbc94e07185af8a859a0636efad0fa82349eabe6fc84f491e44b8235
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2015/2215; wzory_urzedowe.py sprawdz --online)
+
+Marek Głuch
+
+DZIENNIK USTAW
+
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 28 grudnia 2015 r.
+Poz. 2215
+
+ROZPORZĄDZENIE
+MINISTRA SPRAWIEDLIWOŚCI
+
+z dnia 17 grudnia 2015 r.
+
+w sprawie określenia wzoru karty do głosowania w postępowaniu o zatwierdzenie układu
+Na podstawie art. 213 ust. 4 ustawy z dnia 15 maja 2015 r. – Prawo restrukturyzacyjne (Dz. U. poz. 978, z późn. zm.1))
+zarządza się, co następuje:
+§ 1. Wzór karty do głosowania w postępowaniu o zatwierdzenie układu jest określony w załączniku do rozporządzenia.
+
+§ 2. Rozporządzenie wchodzi w życie z dniem 1 stycznia 2016 r.
+
+Minister Sprawiedliwości: Z. Ziobro
+
+Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 2015 r. poz. 1259, 1513, 1830 i 1844.
+
+Dziennik Ustaw
+
+Poz. 2215
+
+WZÓR
+
+WZÓR
+
+Załącznik do rozporządzenia Ministra
+Załącznik
+do rozporządzenia
+Sprawiedliwości z dnia
+17 grudnia
+2015 r.Ministra
+(poz.Sprawiedliwości
+……………….)
+z dniaZałącznik
+17 grudnia 2015
+(poz. 2215)
+do r.rozporządzenia
+Ministra
+Sprawiedliwości
+dnia
+grudnia
+2015
+(poz.
+……………….)
+WZÓR
+strona 1
+strona 1
+
+KARTA DO GŁOSOWANIA W POSTĘPOWANIU O ZATWIERDZENIE UKŁADU
+
+A. DŁUŻNIK
+KARTA
+GŁOSOWANIA
+W POSTĘPOWANIU
+O ZATWIERDZENIE
+UKŁADU
+A.1. Imię i nazwisko,
+numerDO
+PESEL
+albo rodzaj i numer
+dokumentu potwierdzającego
+tożsamość dłużnika
+nieposiadającego
+A. Rejestrze
+DŁUŻNIK Sądowym albo numeru w rejestrze zagranicznym; w
+numeru PESEL/nazwa ze wskazaniem numeru w Krajowym
+A.1. Imiębraku
+i nazwisko,
+numerdanych
+PESEL należy
+albo rodzaj
+numer
+dokumentu
+potwierdzającego
+dłużnika
+nieposiadającego
+przypadku
+wskazanych
+podaći inne
+dane
+umożliwiające
+jednoznacznątożsamość
+identyfikację
+dłużnika
+numeru PESEL/nazwa ze wskazaniem numeru w Krajowym Rejestrze Sądowym albo numeru w rejestrze zagranicznym; w
+przypadku braku wskazanych danych należy podać inne dane umożliwiające jednoznaczną identyfikację dłużnika
+A.2. Miejsce zamieszkania albo siedziba
+
+Imię i nazwisko
+
+A.2. Miejsce zamieszkania albo siedziba
+A.3. Adres (nazwa ulicy, nr domu,
+numer lokalu, kod pocztowy, poczta)
+A.3. Adres (nazwa ulicy, nr domu,
+A.4.
+W przypadku,
+dłużnikiem
+jest osoba prawna, spółka osobowa albo inna jednostka organizacyjna nieposiadająca
+numer
+lokalu, kodgdy
+pocztowy,
+poczta)
+osobowości prawnej, której odrębna ustawa przyznaje zdolność prawną - imiona i nazwiska reprezentantów, w tym
+A.4. W przypadku,
+dłużnikiem jest osoba prawna, spółka osobowa albo inna jednostka organizacyjna nieposiadająca
+likwidatorów,
+jeżeli sągdy
+ustanowieni
+osobowości prawnej, której odrębna ustawa przyznaje zdolność prawną - imiona i nazwiska reprezentantów, w tym
+Imięjeżeli
+i nazwisko
+Funkcja
+Sposób reprezentacji
+likwidatorów,
+są ustanowieni
+Funkcja
+
+Sposób reprezentacji
+
+A.5. W przypadku spółki osobowej – imiona i nazwiska oraz miejsce zamieszkania wspólników odpowiadających za
+zobowiązanie spółki bez ograniczenia całym swoim majątkiem
+A.5. W przypadku spółki osobowej – imiona i nazwiska oraz miejsce zamieszkania wspólników odpowiadających za
+zobowiązanie spółki bez ograniczenia całym swoim majątkiem
+
+B. WIERZYCIEL
+
+B.1. Imię i nazwisko głosującego wierzyciela, numer PESEL, a w przypadku jego braku – inne dane umożliwiające jego
+B. WIERZYCIEL
+jednoznaczną identyfikację albo nazwa głosującego wierzyciela,
+numer w Krajowym Rejestrze Sądowym, a w przypadku jego
+B.1. –Imię
+nazwisko
+głosującego
+braku
+inne idane
+umożliwiające
+jegowierzyciela,
+identyfikacjęnumer PESEL, a w przypadku jego braku – inne dane umożliwiające jego
+jednoznaczną identyfikację albo nazwa głosującego wierzyciela, numer w Krajowym Rejestrze Sądowym, a w przypadku jego
+braku – inne dane umożliwiające jego identyfikację
+B. 2. Treść głosu (zakreślić właściwy kwadrat)
+
+ kwadrat)
+ZA UKŁADEM
+PRZECIW UKŁADOWI
+B. 2. Treść głosu (zakreślić właściwy
+B.3. Kwota wierzytelności głosującego 
+wierzyciela
+ ZA UKŁADEM
+PRZECIW UKŁADOWI
+
+B.3. Kwota wierzytelności głosującego wierzyciela
+
+B.4. Miejsce zamieszkania albo siedziba
+B.5.
+Adres
+wierzyciela
+(nazwaalbo
+ulicy,
+nr domu,
+B.4.
+Miejsce
+zamieszkania
+siedziba
+numer lokalu, kod pocztowy, poczta)
+B.5.WAdres
+wierzyciela
+ulicy,jest
+nr domu,
+B.6.
+przypadku,
+gdy (nazwa
+wierzyciel
+spółką osobową albo inną jednostką organizacyjną nieposiadającą osobowości
+numer której
+lokalu,odrębna
+kod pocztowy,
+prawnej,
+ustawapoczta)
+przyznaje zdolność prawną – imiona i nazwiska reprezentantów, w tym likwidatorów, jeżeli
+W przypadku, gdy wierzyciel jest spółką osobową albo inną jednostką organizacyjną nieposiadającą osobowości
+są B.6.
+ustanowieni
+prawnej, której
+ustawa przyznaje zdolność prawną
+– imiona i nazwiska reprezentantów,
+tym likwidatorów, jeżeli
+Imięodrębna
+i nazwisko
+Funkcja
+Sposóbwreprezentacji
+są ustanowieni
+Imię i nazwisko
+Funkcja
+Sposób reprezentacji
+
+Dziennik Ustaw
+
+Poz. 2215
+
+strona 2
+
+B.7. Grupa obejmująca kategorię interesu, jeżeli zostały przewidziane, do której został zaliczony głosujący wierzyciel
+B.7.1. Numer
+B.7.2. Opis Grupy
+Grupy
+
+B.8. Kwota wierzytelności, co do której wymagana jest zgoda wierzyciela na objęcie układem na podstawie art. 151 ust. 2 i 3
+ustawy z dnia 15 maja 2015 r. – Prawo restrukturyzacyjne (Dz. U. poz. 978, z późn. zm.)
+
+B.9. Czy wierzyciel wyraża zgodę na objęcie
+wierzytelności układem (zakreślić właściwy kwadrat)
+
+B.11. Dzień układowy
+
+B.10. Suma wierzytelności objętych układem
+
+ TAK
+ NIE
+
+C. Pełna treść propozycji układowych z jednoznacznym wskazaniem, które z propozycji dotyczą głosującego wierzyciela
+
+D. NADZORCA UKŁADU
+
+D.1. Imię i nazwisko/nazwa
+
+D.2. Numer licencji albo numer w Krajowym Rejestrze
+Sądowym spółki pełniącej funkcję nadzorcy układu
+D.3. Adres do korespondencji (nazwa ulicy, nr domu,
+numer lokalu, kod pocztowy, poczta)
+D.4. Numer telefonu
+D.5. Adres poczty elektronicznej
+
+E. Podpis wierzyciela/osób uprawnionych do jego reprezentowania/pełnomocnika
+
+F. Data
+oddania głosu
+
+POUCZENIA:
+
+W przypadku gdy informacje nie mieszczą się w odpowiednich rubrykach, należy je umieścić na kolejnych ponumerowanych
+kartach formatu A4 ze wskazaniem uzupełnianej rubryki, a jeżeli dokument wypełniany jest elektronicznie, należy dodać
+niezbędną liczbę wierszy w danej rubryce.
+
+Niewypełnione pola należy zakreślić.
+Kwoty wierzytelności w walucie obcej, na potrzeby postępowania restrukturyzacyjnego, podawane są w walucie
+polskiej po przeliczeniu według średniego kursu walut obcych w Narodowym Banku Polskim.
+W przypadku gdy kartę do głosowania podpisał pełnomocnik, do karty dołącza się pełnomocnictwo.
+Uprawnienie do podpisania karty do głosowania albo do udzielenia pełnomocnictwa wykazuje się odpisem lub
+wydrukiem z odpowiedniego rejestru. W przypadku gdy wierzyciel nie dołączył odpisu lub wydruku, dłużnik
+może pozyskać odpis lub wydruk z odpowiedniego rejestru.

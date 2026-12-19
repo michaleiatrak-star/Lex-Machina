@@ -1,0 +1,542 @@
+ŹRÓDŁO: Dz.U. 2022 poz. 2816 (ELI DU/2022/2816) - zmiana; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2022/2816/text.pdf
+SHA-256 PDF: 6dd667b8c8fb37ff8e4da4b6e855f0930f0ee9b22d8695d6ad0a0358d3f3b6f3
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2022/2816; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 29 grudnia 2022 r.
+Poz. 2816
+
+RO ZP OR ZĄD ZENI E
+MI NIS TRA R O ZWOJU I T ECHNO LO GI I 1)
+z dnia 15 grudnia 2022 r.
+zmieniające rozporządzenie w sprawie szczegółowego zakresu i form audytu energetycznego
+oraz części audytu remontowego, wzorów kart audytów, a także algorytmu oceny opłacalności
+przedsięwzięcia termomodernizacyjnego
+Na podstawie art. 18 ust. 1 ustawy z dnia 21 listopada 2008 r. o wspieraniu termomodernizacji i remontów oraz o centralnej ewidencji emisyjności budynków (Dz. U. z 2022 r. poz. 438, 1561, 1576, 1967 i 2456) zarządza się, co następuje:
+§ 1. W rozporządzeniu Ministra Infrastruktury z dnia 17 marca 2009 r. w sprawie szczegółowego zakresu i form audytu
+energetycznego oraz części audytu remontowego, wzorów kart audytów, a także algorytmu oceny opłacalności przedsięwzięcia termomodernizacyjnego (Dz. U. poz. 346, z 2015 r. poz. 1606 oraz z 2020 r. poz. 879) wprowadza się następujące
+zmiany:
+
+§ 1 otrzymuje brzmienie:
+„§ 1. Rozporządzenie określa szczegółowy zakres i formy audytu energetycznego oraz audytu remontowego
+w części określonej w art. 14 ust. 2 pkt 2 i 3 ustawy z dnia 21 listopada 2008 r. o wspieraniu termomodernizacji i remontów oraz o centralnej ewidencji emisyjności budynków oraz algorytm oceny opłacalności przedsięwzięcia termomodernizacyjnego i wzory kart audytów.”;
+
+w § 2 pkt 1 otrzymuje brzmienie:
+
+ustawie – rozumie się przez to ustawę z dnia 21 listopada 2008 r. o wspieraniu termomodernizacji i remontów
+oraz o centralnej ewidencji emisyjności budynków;”;
+
+w § 6 pkt 4 otrzymuje brzmienie:
+
+czwarty polegający na wyborze optymalnego wariantu przedsięwzięcia termomodernizacyjnego, pierwszego
+z kolejnych wariantów, dla którego wartości w kolumnach 5 i 6 tabeli części 4 załącznika nr 1 do rozporządzenia
+spełniają odpowiednio wymagania określone w:
+
+art. 3 ust. 1 ustawy – kolumna 5,
+
+b) art. 5 ustawy – kolumna 6.”;
+
+w § 12:
+
+pkt 2 otrzymuje brzmienie:
+
+rzeczowego zakresu prac wchodzących w skład wnioskowanego przedsięwzięcia remontowego, wraz z kosztami poszczególnych prac remontowych, całkowitym szacowanym kosztem przedsięwzięcia remontowego,
+obejmującego prace według tabeli 4 załącznika nr 4 do rozporządzenia oraz wybrane, w uzgodnieniu z inwestorem, prace (ulepszenia) stanowiące zestaw ulepszeń wchodzących w zakres przedsięwzięcia remontowego
+według tabeli 3 załącznika nr 4 do rozporządzenia, oraz wskaźnikiem kosztu przedsięwzięcia remontowego
+wg tabeli 2 załącznika nr 4 do rozporządzenia;”,
+
+Minister Rozwoju i Technologii kieruje działem administracji rządowej – budownictwo, planowanie i zagospodarowanie przestrzenne
+oraz mieszkalnictwo, na podstawie § 1 ust. 2 pkt 1 rozporządzenia Prezesa Rady Ministrów z dnia 15 kwietnia 2022 r. w sprawie
+szczegółowego zakresu działania Ministra Rozwoju i Technologii (Dz. U. poz. 838).
+
+Dziennik Ustaw
+
+Poz. 2816
+
+b) pkt 4 otrzymuje brzmienie
+
+zestawienia według tabeli 2 załącznika nr 4 do rozporządzenia planowanych danych i wskaźników dotyczących przedsięwzięcia, uzasadniających spełnienie wymagań zawartych w art. 7 ustawy;”;
+
+w załączniku nr 1 do rozporządzenia:
+
+w części 1 tabela 2 otrzymuje brzmienie:
+
+TABELA 2. KARTA AUDYTU ENERGETYCZNEGO BUDYNKU
+1. Dane ogólne
+
+Konstrukcja/technologia budynku
+
+Liczba kondygnacji
+
+Kubatura części ogrzewanej [m3]
+
+Powierzchnia użytkowa budynku [m2]
+
+Powierzchnia użytkowa służąca celom
+mieszkalnym i wykonywaniu zadań
+publicznych przez organy administracji
+publicznej [m2]
+
+Wskaźnik udziału powierzchni
+(poz. 5) / (poz. 4) [%]
+
+Liczba lokali mieszkalnych
+
+Liczba osób użytkujących budynek
+
+Sposób przygotowania ciepłej wody
+użytkowej
+
+Rodzaj systemu grzewczego budynku
+
+Współczynnik A/V [1/m]
+
+Inne dane charakteryzujące budynek
+
+Stan przed
+termomodernizacją
+
+Stan po
+termomodernizacji
+
+2. Współczynniki przenikania ciepła przez przegrody budowlane [W/(m2K)]
+
+Ściany zewnętrzne
+
+Dach/stropodach/strop pod nieogrzewanymi
+poddaszami lub nad przejazdami
+
+Strop nad piwnicą
+
+Podłoga na gruncie w pomieszczeniach
+ogrzewanych
+
+Okna, drzwi balkonowe
+
+Drzwi zewnętrzne/bramy
+
+Inne
+
+3. Sprawności składowe systemu grzewczego i współczynniki uwzględniające przerwy w ogrzewaniu
+
+Sprawność wytwarzania [-]
+
+Sprawność przesyłu [-]
+
+Sprawność regulacji i wykorzystania [-]
+
+Sprawność akumulacji [-]
+
+Uwzględnienie przerw na ogrzewanie
+w okresie tygodnia [-]
+
+Uwzględnienie przerw na ogrzewanie w ciągu
+doby [-]
+
+Dziennik Ustaw
+
+4. Sprawności składowe systemu przygotowania ciepłej wody użytkowej
+
+Sprawność wytwarzania [-]
+
+Sprawność przesyłu [-]
+
+Sprawność regulacji i wykorzystania [-]
+
+Sprawność akumulacji [-]
+5. Charakterystyka systemu wentylacji
+
+Rodzaj wentylacji (naturalna, mechaniczna,
+inna)
+
+Sposób doprowadzenia i odprowadzenia
+powietrza
+
+Strumień powietrza zewnętrznego [m3/h]
+
+Krotność wymian powietrza [1/h]
+6. Charakterystyka energetyczna budynku
+
+Obliczeniowa moc cieplna systemu
+grzewczego [kW]
+
+Obliczeniowa moc cieplna potrzebna
+do przygotowania ciepłej wody użytkowej
+[kW]
+
+Roczne zapotrzebowanie na ciepło do
+ogrzewania budynku (bez uwzględnienia
+sprawności systemu grzewczego i przerw
+w ogrzewaniu) [GJ/rok]
+
+Roczne obliczeniowe zużycie energii
+do ogrzewania budynku (z uwzględnieniem
+sprawności systemu grzewczego i przerw
+w ogrzewaniu) [GJ/rok]
+
+Roczne obliczeniowe zużycie energii
+do przygotowania ciepłej wody użytkowej
+[GJ/rok]
+
+Zmierzone zużycie ciepła na ogrzewanie
+przeliczone na warunki sezonu standardowego
+(służące weryfikacji przyjętych składowych
+danych obliczeniowych bilansu ciepła)
+[GJ/rok]
+
+Zmierzone zużycie ciepła na przygotowanie
+ciepłej wody użytkowej (służące weryfikacji
+przyjętych składowych danych
+obliczeniowych bilansu ciepła) [GJ/rok]
+
+Wskaźnik rocznego zapotrzebowania na ciepło
+do ogrzewania budynku (bez uwzględnienia
+sprawności systemu grzewczego i przerw
+w ogrzewaniu) [kWh/(m2rok)]
+
+Wskaźnik rocznego zapotrzebowania na ciepło
+do ogrzewania budynku (z uwzględnieniem
+sprawności systemu grzewczego i przerw
+w ogrzewaniu) [kWh/(m2rok)]
+
+10.1)
+
+Udział odnawialnych źródeł energii [%]
+
+Poz. 2816
+
+Dziennik Ustaw
+
+Poz. 2816
+
+7. Opłaty jednostkowe (obowiązujące w dniu sporządzania audytu)
+
+Koszt za 1 GJ ciepła do ogrzewania budynku2)
+[zł/GJ]
+
+Koszt 1 MW mocy zamówionej na ogrzewanie
+na miesiąc3) [zł/(MW m-c)]
+
+Koszt przygotowania 1 m3 ciepłej wody
+użytkowej2) [zł/m3]
+
+Koszt 1 MW mocy zamówionej
+na przygotowanie ciepłej wody użytkowej
+na miesiąc3) [zł/(MW m-c)]
+
+Miesięczny koszt ogrzewania 1 m2
+powierzchni użytkowej [zł/(m2 m-c)]
+
+Miesięczna opłata abonamentowa [zł/m-c]
+
+Inne [zł]
+8.1 Wskaźniki dla optymalnego wariantu przedsięwzięcia termomodernizacyjnego
+
+EK – wskaźnik rocznego zapotrzebowania na
+energię końcową [kWh/(m2∙rok)]
+
+EP – wskaźnik rocznego zapotrzebowania na
+nieodnawialną energię pierwotną
+[kWh/(m2∙rok)]
+
+Zmniejszenie rocznego zapotrzebowania na
+energię [%]
+
+Zmniejszenie zapotrzebowania na energię
+[GJ/rok]
+
+Średnioroczna oszczędność energii finalnej
+[toe/rok]
+
+Uniknięta emisja CO2 [t CO2/rok]
+
+Roczne oszczędności kosztów energii [zł/rok]
+
+Moc instalacji OZE w ramach
+termomodernizacji [kW]4)
+8.2 Charakterystyka ekonomiczna przedsięwzięcia termomodernizacyjnego
+
+Koszty całkowite przedsięwzięcia
+termomodernizacyjnego, bez kosztów,
+o których mowa w wierszu 2 [zł]
+
+netto
+
+brutto
+
+Koszty zakupu, montażu, budowy albo
+modernizacji instalacji odnawialnego źródła
+energii [zł]4)
+
+netto
+
+brutto
+
+Udział kosztów (brutto) zakupu, montażu,
+budowy albo modernizacji instalacji
+odnawialnego źródła energii w łącznych
+kosztach (brutto) przedsięwzięcia
+termomodernizacyjnego oraz zakupu,
+montażu, budowy lub modernizacji instalacji
+odnawialnego źródła energii [%]4)
+Czy inwestorowi przyznano grant OZE: TAK/NIE5)
+
+Premia termomodernizacyjna6) [zł]*)
+
+Dziennik Ustaw
+
+Poz. 2816
+
+9. Grant termomodernizacyjny
+1. Maksymalna wartość wskaźnika EP określona
+zgodnie z przepisami wydanymi na podstawie
+art. 7 ust. 2 pkt 1 ustawy z dnia 7 lipca 1994 r. – Prawo
+budowlane [kWh/(m2rok)]
+2. Przegrody oraz wyposażenie techniczne budynku ODPOWIADAJĄ / NIE ODPOWIADAJĄ7) wymaganiom
+izolacyjności cieplnej określonym w przepisach wydanych na podstawie art. 7 ust. 2 pkt 1 ustawy z dnia 7 lipca
+1994 r. – Prawo budowlane
+3. Wysokość grantu termomodernizacyjnego [zł]8)**)
+10. Premia MZG i grant MZG9)
+1. Przed realizacją przedsięwzięcia termomodernizacyjnego / W ramach przedsięwzięcia termomodernizacyjnego7)
+w budynku jest spełniony warunek, o którym mowa w art. 11h ust. 1 ustawy: TAK/NIE, jeżeli TAK, to:
+– pkt 1 / – pkt 2 / – pkt 37)
+2. Wysokość premii MZG [zł]
+3. Wysokość grantu MZG [zł]4)***)
+4. Wysokość premii MZG łącznie z wartością grantu
+MZG [zł]
+11. Inne
+1. W ramach przedsięwzięcia termomodernizacyjnego ZOSTANIE / NIE ZOSTANIE7) zastosowana
+wysokosprawna kogeneracja
+2. Budynek JEST / NIE JEST7) wpisany do rejestru zabytków lub znajduje się na obszarze wpisanym do rejestru
+zabytków
+3. Przedsięwzięcie STANOWI / NIE STANOWI7) przedsięwzięcia rewitalizacyjnego, o którym mowa w art. 11g
+ust. 2 ustawy
+4. Z audytu energetycznego WYNIKA / NIE WYNIKA7), że po zrealizowaniu przedsięwzięcia
+termomodernizacyjnego elementy budynku poddane temu przedsięwzięciu termomodernizacyjnemu będą spełniać
+wymagania, o których mowa w art. 5a ust. 2 i art. 11g ust. 1 pkt 4 ustawy10)
+UOZE [%] obliczany zgodnie z rozporządzeniem dotyczącym sporządzania świadectw, jako udział odnawialnych
+źródeł energii w rocznym zapotrzebowaniu na energię końcową dostarczaną do budynku dla systemu grzewczego
+oraz dla systemu przygotowania ciepłej wody użytkowej.
+Opłata zmienna związana z dystrybucją i przesyłem jednostki energii.
+Stała opłata miesięczna związana z dystrybucją i przesyłem energii.
+Jeśli dotyczy.
+Jeśli dotyczy, w przypadku gdy inwestorowi nie przyznano grantu OZE.
+Należy wpisać 0, jeśli inwestorowi została przyznana premia MZG.
+Niepotrzebne skreślić.
+Należy wpisać 0, jeśli inwestorowi nie przysługuje premia termomodernizacyjna.
+Dotyczy inwestora, o którym mowa w art. 11g ust. 1 pkt 1 ustawy.
+Jeżeli z audytu energetycznego wynika, że nie jest możliwe spełnienie tego warunku, to w przypadku budynku,
+o którym mowa w art. 11g ust. 2 ustawy, audytor załącza do karty audytu energetycznego oświadczenie, które to
+potwierdza, wraz z uzasadnieniem.
+Wysokość premii termomodernizacyjnej wynosi:
+1) 26% kosztów przedsięwzięcia termomodernizacyjnego, w przypadku, o którym mowa w art. 5 ust. 1 ustawy;
+2) 31% kosztów przedsięwzięcia termomodernizacyjnego, w przypadku, o którym mowa w art. 5 ust. 2a ustawy;
+3) 31% łącznych kosztów przedsięwzięcia termomodernizacyjnego oraz zakupu, montażu, budowy lub
+modernizacji instalacji odnawialnego źródła energii, w przypadku, o którym mowa w art. 5 ust. 2b ustawy.
+10% kosztów przedsięwzięcia termomodernizacyjnego netto.
+***)
+30% kosztów przedsięwzięcia netto.
+
+Dziennik Ustaw
+
+Poz. 2816
+
+b) część 4 otrzymuje brzmienie:
+„część 4
+TABELA. DOKUMENTACJA WYBORU OPTYMALNEGO WARIANTU PRZEDSIĘWZIĘCIA TERMOMODERNIZACYJNEGO BUDYNKU
+
+Wariant przedsięwzięcia
+termomodernizacyjnego
+
+Koszty
+całkowite
+
+Roczne
+oszczędności
+kosztów
+energii
+
+Procentowa
+oszczędność
+zapotrzebowania na
+energię
+(z uwzględnieniem
+sprawności
+całkowitej)
+
+[zł]
+
+[zł/rok]
+
+Premia
+termomodernizacyjna
+[zł]
+
+Zestaw wszystkich ulepszeń
+termomodernizacyjnych
+wymienionych w tabeli 1
+części 2 i wybranego wariantu
+optymalnego przedsięwzięcia
+termomodernizacyjnego
+poprawiającego sprawność
+systemu grzewczego
+określonego w tabeli 2 tej
+części
+Zestaw jak pod lp. 1 bez
+ulepszenia z tabeli 1 części 2
+o najwyższym wskaźniku
+prostego czasu zwrotu
+nakładów (SPBT)
+Zestaw jak pod lp. 2 bez
+ulepszenia z tabeli 1 części 2
+o kolejnym najwyższym
+wskaźniku prostego czasu
+zwrotu nakładów (SPBT)
+Przedsięwzięcie o najmniejszej
+wartości prostego czasu zwrotu
+nakładów (SPBT) z tabeli 1
+części 2 i wybrany wariant
+optymalny przedsięwzięcia
+termomodernizacyjnego
+poprawiający sprawność
+systemu grzewczego określony
+w tabeli 2 części 2
+Optymalny wariant
+przedsięwzięcia
+termomodernizacyjnego
+poprawiający sprawność
+systemu grzewczego określony
+w tabeli 2 części 2
+
+Wariantem optymalnym jest pierwszy z kolejnych wariantów spełniający wymagania określone w art. 3 ustawy, a wysokość
+premii termomodernizacyjnej oblicza się zgodnie z art. 5 ustawy.”;
+
+Dziennik Ustaw
+
+Poz. 2816
+
+w załączniku nr 4 do rozporządzenia:
+
+tabela 2 otrzymuje brzmienie:
+
+TABELA 2. KARTA AUDYTU REMONTOWEGO
+1. Dane podstawowe
+
+Data rozpoczęcia użytkowania budynku
+
+Powierzchnia użytkowa budynku [m2]
+
+Powierzchnia użytkowa służąca celom mieszkalnym i wykonywaniu
+zadań publicznych przez organy administracji publicznej [m2]
+
+Wskaźnik udziału powierzchni (poz. 3) / (poz. 2) [%]
+
+Liczba lokali mieszkalnych
+
+Liczba osób użytkujących budynek
+2. Wskaźniki
+
+Wskaźnik kosztu przedsięwzięcia remontowego [-]
+
+Wskaźnik kosztu wcześniej zrealizowanych przedsięwzięć
+remontowych i termomodernizacyjnych
+
+Suma wartości wskaźników (poz. 1) + (poz. 2)
+
+Zmniejszenie rocznego zapotrzebowania na energię [%]
+
+Zmniejszenie zapotrzebowania na energię [GJ/rok]
+
+Średnioroczna oszczędność energii finalnej [toe/rok]
+
+Uniknięta emisja CO2 [t CO2/rok]
+
+EP – wskaźnik rocznego zapotrzebowania na nieodnawialną energię
+pierwotną [kWh/(m2∙rok)]
+
+przed
+remontem
+
+remoncie
+
+EK – wskaźnik rocznego zapotrzebowania na energię końcową
+[kWh/(m2∙rok)]
+
+przed
+remontem
+
+remoncie
+
+netto
+
+brutto
+
+3. Charakterystyka ekonomiczna
+
+Koszty przedsięwzięcia remontowego [zł]
+
+Premia remontowa [zł]1)
+4. Informacje o budynku
+Omówienie
+
+Ocena
+
+Budynek jest wpisany do rejestru zabytków, znajduje się na obszarze
+wpisanym do rejestru zabytków
+
+Przedsięwzięcie w budynku stanowi przedsięwzięcie rewitalizacyjne,
+o którym mowa w art. 11g ust. 2 ustawy
+
+Dziennik Ustaw
+
+Z audytu remontowego wynika, że po zrealizowaniu przedsięwzięcia
+remontowego elementy budynku poddane temu przedsięwzięciu
+remontowemu będą spełniały wymagania, o których mowa w art. 11g
+ust. 1 pkt 4 ustawy2)
+
+Poz. 2816
+
+Dotychczasowe roboty remontowe
+
+Budynek był przedmiotem przedsięwzięcia remontowego, w związku
+z którym przekazano premię remontową
+
+W efekcie przeprowadzonych wcześniej przedsięwzięć remontowych
+osiągnięto oszczędność zapotrzebowania na energię co najmniej 25%
+
+Budynek był przedmiotem przedsięwzięcia termomodernizacyjnego,
+w związku z którym przekazano premię termomodernizacyjną
+
+Budynek w stanie istniejącym spełnia wymagania oszczędności
+energii określone w przepisach wydanych na podstawie art. 7 ust. 2
+pkt 1 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane
+
+5. Premia MZG i grant MZG4)
+1. Przed realizacją przedsięwzięcia remontowego / W ramach przedsięwzięcia remontowego3) w budynku jest
+spełniony warunek, o którym mowa w art. 11h ust. 1 ustawy: TAK/NIE3), jeżeli TAK, to:
+– pkt 1 / – pkt 2 / – pkt 33)
+2. Wysokość premii MZG [zł]
+3. Wysokość grantu MZG [zł]5)*)
+4. Wysokość premii MZG łącznie z wartością grantu MZG [zł]
+
+Dziennik Ustaw
+
+Poz. 2816
+
+6. Objaśnienia
+Należy wpisać 0, jeśli inwestor ubiega się o premię MZG.
+Jeżeli z audytu remontowego wynika, że nie jest możliwe spełnienie tego warunku, to w przypadku budynku,
+o którym mowa w art. 11g ust. 2 ustawy, audytor załącza do karty audytu remontowego oświadczenie, które to
+potwierdza, wraz z uzasadnieniem.
+Niepotrzebne skreślić.
+Dotyczy inwestora, o którym mowa w art. 11g ust. 1 pkt 1 ustawy.
+Jeśli dotyczy.
+Jeżeli w ramach inwestycji nastąpiła zmiana systemu grzewczego.
+30% kosztów przedsięwzięcia netto.
+
+b) uchyla się tabelę 5.
+§ 2. Rozporządzenie wchodzi w życie z dniem ogłoszenia.
+Minister Rozwoju i Technologii: W. Buda

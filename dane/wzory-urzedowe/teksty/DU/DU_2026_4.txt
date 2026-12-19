@@ -1,0 +1,166 @@
+ŹRÓDŁO: Dz.U. 2026 poz. 4 (ELI DU/2026/4) - tekst jednolity; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2026/4/text.pdf
+SHA-256 PDF: 55d5e6a869f344a4e626dcbc1499c08cf8883162f7300500517b119a5f4c224e
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2026/4; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 5 stycznia 2026 r.
+Poz. 4
+OBWIESZCZENIE
+MINISTRA ROLNICTWA I ROZWOJU WSI 1)
+z dnia 29 grudnia 2025 r.
+w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Rolnictwa i Rozwoju Wsi w sprawie kwalifikacji
+osób prowadzących czynności kontrolne przestrzegania wymagań integrowanej produkcji roślin
+oraz wzoru certyfikatu poświadczającego stosowanie integrowanej produkcji roślin
+1. Na podstawie art. 16 ust. 3 ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych
+aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst rozporządzenia Ministra Rolnictwa i Rozwoju Wsi z dnia 24 czerwca 2013 r. w sprawie kwalifikacji osób prowadzących czynności
+kontrolne przestrzegania wymagań integrowanej produkcji roślin oraz wzoru certyfikatu poświadczającego stosowanie integrowanej produkcji roślin (Dz. U. z 2023 r. poz. 1397), z uwzględnieniem zmiany wprowadzonej rozporządzeniem Ministra
+Rolnictwa i Rozwoju Wsi z dnia 7 lutego 2024 r. zmieniającym rozporządzenie w sprawie kwalifikacji osób prowadzących
+czynności kontrolne przestrzegania wymagań integrowanej produkcji roślin oraz wzoru certyfikatu poświadczającego stosowanie integrowanej produkcji roślin (Dz. U. poz. 180).
+2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity rozporządzenia nie obejmuje § 2 i § 3 rozporządzenia Ministra Rolnictwa i Rozwoju Wsi z dnia 7 lutego 2024 r. zmieniającego rozporządzenie w sprawie kwalifikacji
+osób prowadzących czynności kontrolne przestrzegania wymagań integrowanej produkcji roślin oraz wzoru certyfikatu
+poświadczającego stosowanie integrowanej produkcji roślin (Dz. U. poz. 180), które stanowią:
+„§ 2. Certyfikaty poświadczające stosowanie integrowanej produkcji roślin zgodne z dotychczasowym wzorem
+określonym w rozporządzeniu zmienianym w § 1 mogą być:
+
+wydawane do dnia 31 maja 2024 r.;
+
+stosowane przez okres, na jaki zostały wydane.
+§ 3. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.”.
+Minister Rolnictwa i Rozwoju Wsi: S. Krajewski
+
+Minister Rolnictwa i Rozwoju Wsi kieruje działem administracji rządowej – rolnictwo, na podstawie § 1 ust. 2 pkt 1 rozporządzenia
+Prezesa Rady Ministrów z dnia 25 lipca 2025 r. w sprawie szczegółowego zakresu działania Ministra Rolnictwa i Rozwoju Wsi
+(Dz. U. poz. 1000).
+
+Dziennik Ustaw
+
+– 2 –
+
+Poz. 4
+Załącznik do obwieszczenia Ministra Rolnictwa i Rozwoju Wsi
+z dnia 29 grudnia 2025 r. (Dz. U. z 2026 r. poz. 4)
+
+ROZPORZĄDZENIE
+MINISTRA ROLNICTWA I ROZWOJU WSI 1)
+z dnia 24 czerwca 2013 r.
+w sprawie kwalifikacji osób prowadzących czynności kontrolne przestrzegania wymagań integrowanej produkcji roślin
+oraz wzoru certyfikatu poświadczającego stosowanie integrowanej produkcji roślin2)
+Na podstawie art. 63 ustawy z dnia 8 marca 2013 r. o środkach ochrony roślin (Dz. U. z 2024 r. poz. 630 oraz z 2025 r.
+poz. 1168, 1697 i 1709) zarządza się, co następuje:
+§ 1. Osoby prowadzące czynności kontrolne przestrzegania wymagań integrowanej produkcji roślin powinny posiadać:
+
+wykształcenie:
+
+określone w § 6 ust. 1 pkt 1 rozporządzenia Ministra Rolnictwa i Rozwoju Wsi z dnia 8 maja 2013 r. w sprawie
+szkoleń w zakresie środków ochrony roślin (Dz. U. z 2022 r. poz. 824) lub
+
+wyższe, inne niż określone w § 6 ust. 1 pkt 1 rozporządzenia Ministra Rolnictwa i Rozwoju Wsi z dnia 8 maja
+2013 r. w sprawie szkoleń w zakresie środków ochrony roślin oraz ukończone szkolenie określone w § 6 ust. 1
+pkt 2 tego rozporządzenia, z uwzględnieniem jego § 6 ust. 2 i § 13;
+
+co najmniej:
+
+sześciomiesięczny staż pracy na stanowisku związanym z uprawą lub ochroną roślin, lub kontrolą żywności lub
+jej certyfikacją, lub
+
+sześciomiesięczne doświadczenie w prowadzeniu działalności gospodarczej związanej z uprawą lub ochroną roślin,
+lub kontrolą żywności lub jej certyfikacją, lub
+
+sześciomiesięczne doświadczenie w pracy związanej z uprawą lub ochroną roślin w gospodarstwie rolnym.
+
+§ 2. Wzór certyfikatu poświadczającego stosowanie integrowanej produkcji roślin określa załącznik do rozporządzenia.
+§ 3. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia3), z wyjątkiem § 2, który wchodzi w życie
+z dniem 1 stycznia 2014 r.
+
+Na dzień ogłoszenia obwieszczenia w Dzienniku Ustaw Rzeczypospolitej Polskiej działem administracji rządowej – rolnictwo kieruje
+Minister Rolnictwa i Rozwoju Wsi, na podstawie § 1 ust. 2 pkt 1 rozporządzenia Prezesa Rady Ministrów z dnia 25 lipca 2025 r.
+w sprawie szczegółowego zakresu działania Ministra Rolnictwa i Rozwoju Wsi (Dz. U. poz. 1000).
+Rozporządzenie wdraża częściowo postanowienia dyrektywy Parlamentu Europejskiego i Rady 2009/128/WE z dnia 21 października
+2009 r. ustanawiającej ramy wspólnotowego działania na rzecz zrównoważonego stosowania pestycydów (Dz. Urz. UE L 309
+z 24.11.2009, str. 71).
+Rozporządzenie zostało ogłoszone w dniu 2 lipca 2013 r.
+
+Dziennik Ustaw
+
+– 3 –
+
+Poz. 4
+Załącznik do rozporządzenia Ministra Rolnictwa i Rozwoju
+do rozporządzenia
+Wsi zZałącznik
+dnia 7 lutego
+2024 r. (Dz. U.Ministra
+poz. …)Rolnictwa i Rozwoju Wsi
+z dnia 24 czerwca 2013 r. (Dz. U. z 2026 r. poz. 4)4)
+
+WZÓR
+WZÓR
+
+CERTYFIKAT POŚWIADCZAJĄCY STOSOWANIE INTEGROWANEJ PRODUKCJI ROŚLIN
+CERTIFICATE OF COMPLIANCE WITH INTEGRATED PLANT PRODUCTION
+(numer certyfikatu / certificate number)
+………………………………………………………………………………………………………………………
+(imię, nazwisko oraz miejsce zamieszkania i adres albo nazwa, siedziba i adres producenta roślin
+name, surname, place of residence and address or company name and registered office address of the plant producer)
+
+Roślina uprawna / Crop plant …………………….
+wyprodukowana zgodnie z metodyką integrowanej produkcji ……..…..….… z ……..…..….… r.
+produced according to integrated production methodology ……..…..….… of …….....…….…
+
+.......................................... – ........ t
+.......................................... – ........ t
+.......................................... – ........ t
+.......................................... – ........ t
+.......................................... – ........ t
+.......................................... – ........ t
+.......................................... – ........ t
+.......................................... – ........ t
+
+Zaświadcza się, że wymienione rośliny zostały wyprodukowane
+zgodnie z metodyką integrowanej produkcji, zatwierdzoną
+przez Głównego Inspektora Ochrony Roślin i Nasiennictwa
+i udostępnioną na stronie internetowej administrowanej przez
+Główny Inspektorat Ochrony Roślin i Nasiennictwa, zgodnie
+z art. 57 ust. 2 pkt 2 ustawy z dnia 8 marca 2013 r. o środkach
+ochrony roślin (Dz. U. z 2024 r. poz. 630, z późn. zm.).
+Niniejszy certyfikat jest ważny do dnia:
+
+Podmiot certyfikujący
+
+(miejscowość, data)
+
+.......................................... – ........ t
+.......................................... – ........ t
+.......................................... – ........ t
+.......................................... – ........ t
+.......................................... – ........ t
+.......................................... – ........ t
+.......................................... – ........ t
+.......................................... – ........ t
+
+It is to certify that the above-mentioned plants have been
+produced according to the integrated plant production
+methodology approved by the Chief Inspector of Plant Health
+and Seed Inspection and made available on the website
+administered by the Chief Inspectorate of Plant Health and
+Seed Inspection pursuant to Art. 57 paragraph 2 point 2 of the
+Act on Plant Protection Products (O.J. of 2024 item 630, as
+amended).
+The certificate is valid until:
+
+Certificating Subject
+
+(podpis osoby wydającej certyfikat)
+
+symbol
+akredytacji
+Polskiego
+Centrum
+Akredytacji
+
+W brzmieniu ustalonym przez § 1 rozporządzenia Ministra Rolnictwa i Rozwoju Wsi z dnia 7 lutego 2024 r. zmieniającego rozporządzenie w sprawie kwalifikacji osób prowadzących czynności kontrolne przestrzegania wymagań integrowanej produkcji roślin
+oraz wzoru certyfikatu poświadczającego stosowanie integrowanej produkcji roślin (Dz. U. poz. 180), które weszło w życie z dniem
+28 lutego 2024 r.

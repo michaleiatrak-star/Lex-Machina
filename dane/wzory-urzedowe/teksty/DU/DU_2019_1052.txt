@@ -1,0 +1,197 @@
+ŹRÓDŁO: Dz.U. 2019 poz. 1052 (ELI DU/2019/1052) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2019/1052/text.pdf
+SHA-256 PDF: 5b12157c27458189818d7db2946e6ca03a4121b2a2c20c67c731f4cfdf076cf3
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2019/1052; wzory_urzedowe.py sprawdz --online)
+
+Marek Głuch
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 6 czerwca 2019 r.
+Poz. 1052
+ROZPORZĄDZENIE
+MINISTRA gospodarki morskiej i żeglugi śródlądowej 1)
+z dnia 31 maja 2019 r.
+w sprawie sposobu prowadzenia, w tym częstotliwości dokonywania wpisów,
+oraz wzoru dziennika gospodarowania wodą
+Na podstawie art. 189 ust. 9 ustawy z dnia 20 lipca 2017 r. – Prawo wodne (Dz. U. z 2018 r. poz. 2268 oraz z 2019 r.
+poz. 125 i 534) zarządza się, co następuje:
+§ 1. Dziennik gospodarowania wodą prowadzi się w sposób odzwierciedlający stan rzeczywisty w zakresie gospodarowania wodą, dokonując w nim wpisu:
+1) 	 za każdym razem po otwarciu, zamknięciu lub zmianie odpływu przez urządzenia umożliwiające regulowanie przepływu;
+2) 	 w normalnych warunkach użytkowania oraz podczas zjawiska suszy w zbiorniku codziennie o godzinie 6.00 międzynarodowego uniwersalnego czasu koordynowanego UTC, zwanego dalej „UTC”;
+3) 	 w warunkach użytkowania w okresie powodzi co 3 godziny, począwszy od godziny 6.00 UTC, lub częściej.
+§ 2. Wzór dziennika gospodarowania wodą jest określony w załączniku do rozporządzenia.
+§ 3. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.2)
+Minister Gospodarki Morskiej i Żeglugi Śródlądowej: M. Gróbarczyk
+
+Minister Gospodarki Morskiej i Żeglugi Śródlądowej kieruje działem administracji rządowej – gospodarka wodna, na podstawie § 1
+ust. 2 pkt 2 rozporządzenia Prezesa Rady Ministrów z dnia 13 grudnia 2017 r. w sprawie szczegółowego zakresu działania Ministra
+Gospodarki Morskiej i Żeglugi Śródlądowej (Dz. U. poz. 2324 oraz z 2018 r. poz. 100).
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Środowiska z dnia 9 listopada 2011 r. w sprawie dziennika
+gospodarowania wodą (Dz. U. poz. 1546), które traci moc z dniem wejścia w życie niniejszego rozporządzenia zgodnie z art. 566
+ust. 1 ustawy z dnia 20 lipca 2017 r. – Prawo wodne (Dz. U. z 2018 r. poz. 2268 oraz z 2019 r. poz. 125 i 534).
+
+m n.p.m.
+
+m n.p.m.
+
+rz. zw.
+WD19)
+
+Data Godzina rz. zw.
+WG18)
+
+martwa
+
+użytkowa
+
+powodziowa
+
+Ilość retencjonowanej wody wg
+pojemności zbiornika13)
+
+powodziowa
+forsowana
+
+Odczyty
+wodowskazowe
+
+...n
+
+m3/s m3/s m3/s m3/s
+
+Dopływ do budowli
+piętrzącej14)
+
+m3/s
+
+Dopływ
+średni
+dobowy
+budowli
+piętrzącej
+
+...n
+
+m3/s
+
+...n
+
+Odpływ ze zbiornika
+
+Vpf 12) ..... ..... mln m3
+
+Nad PP8) ......... m n.p.m.
+
+Miesiąc ..........
+
+...n
+
+m3/s m3/s m3/s m3/s
+
+Pobór wody
+
+m3/s
+
+Str. ..........
+Rok ..........
+
+m3/s
+...n
+
+Ogółem
+suma Uwagi
+rozbioru
+
+Rozbiór średni dobowy ze zbiornika lub stopnia16)
+
+m3/s m3/s m3/s m3/s m3/s m3/s
+
+Odpływ z budowli
+piętrzącej15)
+
+Vps11) ........... mln m3
+
+Vu10) ........... mln m3
+
+wykorzystana20)
+
+Vm9) ........... mln m3
+
+Max PP7) ........... m n.p.m.
+
+wolna21)
+
+NPP6) ........... m n.p.m.
+
+suma
+
+Min PP5) ........... m n.p.m.
+
+Budowla piętrząca ..............................................................................., rzeka ............................................, km rzeki ………………………
+Qgw3) ........... m3/s
+Qdoz4) ........... m3/s
+Ustalone:
+Qn2) ........... m3/s
+
+DZIENNIK GOSPODAROWANIA WODĄ1)
+
+Dziennik Ustaw
+
+suma
+
+WZÓR
+
+suma
+
+WZÓR
+
+suma
+
+Załącznik do rozporządzenia Ministra
+Załącznik do rozporządzenia
+Gospodarki
+Morskiej
+Gospodarki
+Morskiej iMinistra
+Żeglugi
+Śródlądowej
+i Żeglugi Śródlądowej z dnia 31 maja 2019 r. (poz. 1052)
+z dnia 31 maja 2019 r. (poz. ....)
+
+Poz. 1052
+
+W dzienniku gospodarowania wodą dane i informacje umieszczone nad tabelą dziennika zamieszcza się na stronie
+pierwszej dziennika.
+Przepływ nienaruszalny.
+Przepływ gwarantowany.
+Przepływ dozwolony.
+Minimalny poziom piętrzenia.
+Normalny poziom piętrzenia.
+Maksymalny poziom piętrzenia.
+Nadzwyczajny poziom piętrzenia.
+Pojemność martwa zbiornika.
+Pojemność użytkowa zbiornika.
+Pojemność powodziowa stała.
+Pojemność powodziowa forsowana.
+Wielkość wykorzystania charakterystycznych dla gospodarowania wodą pojemności określonych na podstawie
+pomiaru.
+Wielkość dopływu w czasie pomiaru w punktach kontrolnych lub obliczona z bilansu.
+Wielkość odpływu w czasie pomiaru przez każde urządzenie umożliwiające regulowanie przepływu.
+Wielkość średnich dobowych odpływów do odbiorników oraz wielkość średnich dobowych poborów wody przez
+poszczególne zakłady, liczona za okres od godziny 6.00 UTC do godziny 6.00 UTC następnego dnia.
+W kolumnie „Uwagi” zamieszcza się dane dotyczące warunków istotnych dla gospodarowania wodą za pomocą
+urządzeń umożliwiających regulowanie przepływu, takich jak zjawiska lodowe, tworzenie przepływem
+dozwolonym dodatkowej pojemności powodziowej, zrzuty dla żeglugi, ich wielkość i czas trwania.
+Rzędna stanu wody górnej.
+Rzędna stanu wody dolnej.
+Suma wykorzystanych pojemności określonych na podstawie pomiarów (suma pojemności wyrażonej
+w kolumnach 5–8).
+Pojemność pozostała w dyspozycji, pozwalająca na redukowanie fali powodziowej, stanowiąca różnicę między
+pojemnością przy Nad PP a pojemnością wykorzystaną.
+
+Ob j aś n ie ni a:
+
+Dziennik Ustaw
+Poz. 1052

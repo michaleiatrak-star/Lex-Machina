@@ -1,0 +1,90 @@
+ŹRÓDŁO: Dz.U. 2013 poz. 943 (ELI DU/2013/943) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2013/943/text.pdf
+SHA-256 PDF: 00f6aaf522e9971653013e26c9e18f197628218d7dfbbf2f70adeb3cb7f10f72
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2013/943; wzory_urzedowe.py sprawdz --online)
+
+Elektronicznie
+Grzegorz Paczowski
+
+DZIENNIK USTAW
+
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 21 sierpnia 2013 r.
+Poz. 943
+
+ROZPORZĄDZENIE
+MINISTRA SPRAWIEDLIWOŚCI
+
+z dnia 12 sierpnia 2013 r.
+
+w sprawie określenia wzoru zaświadczenia o uzyskaniu statusu zastępcy notarialnego
+Na podstawie art. 76 § 6 ustawy z dnia 14 lutego 1991 r. – Prawo o notariacie (Dz. U. z 2008 r. Nr 189, poz. 1158,
+z późn. zm.1)) zarządza się, co następuje:
+§ 1. Rozporządzenie określa wzór zaświadczenia o uzyskaniu statusu zastępcy notarialnego, o którym mowa w art. 76
+§ 2 ustawy z dnia 14 lutego 1991 r. – Prawo o notariacie, stanowiący załącznik do rozporządzenia.
+
+§ 2. Rozporządzenie wchodzi w życie z dniem 23 sierpnia 2013 r.
+
+Minister Sprawiedliwości: wz. J. Kozdroń
+
+Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2009 r. Nr 37, poz. 286 i Nr 166, poz. 1317, z 2010 r.
+Nr 182, poz. 1228, z 2011 r. Nr 85, poz. 458, Nr 87, poz. 483, Nr 106, poz. 622 i Nr 142, poz. 830 oraz z 2013 r. poz. 829.
+
+Dziennik Ustaw
+
+– 2 –
+
+Poz. 943
+Załącznik do rozporządzenia Ministra Sprawiedliwości
+z dnia 12 sierpnia 2013 r. (poz. 943)
+
+WZÓR
+
+MINISTER SPRAWIEDLIWOŚC I
+nr ………….
+
+Załącznik do rozporządzenia Ministra
+Sprawiedliwości z dnia ..........
+
+WZÓR
+
+…………………………….., dnia…………. 20…..r.
+
+ZAŚWIADCZENIE O UZYSKANIU STATUSU
+
+ZASTĘPCY NOTARIALNEGO
+
+Działając na podstawie art. 76 § 1 i 2 ustawy z dnia 14 lutego 1991 r. – Prawo
+o notariacie (Dz. U. z 2008 r. Nr 189, poz. 1158, z późn. zm.),
+
+zaświadczam, że Pan(i)
+
+….…....................................................................
+(imię i nazwisko zastępcy notarialnego)
+
+……….................................................................
+
+(imiona rodziców)
+
+uzyskał(a) status zastępcy notarialnego
+
+w związku z uzyskaniem pozytywnego wyniku z egzaminu notarialnego przeprowadzonego
+w dniach ……………………………………………………………………..........................................
+
+przed ………....………………………………………………………………………………….......... .
+(nazwa i siedziba komisji egzaminacyjnej)
+
+(pieczęć okrągła)
+
+Otrzymują:
+
+1) …………………………………
+…………………………………
+(zastępca notarialny)
+
+2) …………………………………
+…………………………………
+(prezes izby notarialnej)
+
+(Minister Sprawiedliwości)

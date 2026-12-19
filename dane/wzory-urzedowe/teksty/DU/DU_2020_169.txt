@@ -1,0 +1,171 @@
+ŹRÓDŁO: Dz.U. 2020 poz. 169 (ELI DU/2020/169) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2020/169/text.pdf
+SHA-256 PDF: a41050e1f2b4f3fec979f9191e8fb1c439453ce60ed3e8b8228bae770a9a9cad
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2020/169; wzory_urzedowe.py sprawdz --online)
+
+Krzysztof Madej
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 4 lutego 2020 r.
+Poz. 169
+ROZPORZĄDZENIE
+MINISTRA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI 1)
+z dnia 28 stycznia 2020 r.
+w sprawie wzorów dokumentów obowiązujących przy przetwarzaniu danych przez Policję
+Na podstawie art. 20 ust. 1n ustawy z dnia 6 kwietnia 1990 r. o Policji (Dz. U. z 2019 r. poz. 161, z późn. zm.2)) zarządza się,
+co następuje:
+§ 1. Rozporządzenie określa następujące wzory dokumentów obowiązujące przy przetwarzaniu danych przez Policję:
+
+wzór protokołu likwidacji systemu, zbioru danych lub zestawu zbiorów danych, zestawu zbiorów informacji, który
+jest określony w załączniku nr 1 do rozporządzenia;
+
+wzór protokołu usunięcia danych osobowych z systemu, zbioru danych, zestawu zbiorów danych, zestawu zbiorów
+informacji, który jest określony w załączniku nr 2 do rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie z dniem 7 lutego 2020 r.3)
+Minister Spraw Wewnętrznych i Administracji: wz. M. Wąsik
+
+Minister Spraw Wewnętrznych i Administracji kieruje działem administracji rządowej – sprawy wewnętrzne, na podstawie § 1 ust. 2
+pkt 2 rozporządzenia Prezesa Rady Ministrów z dnia 18 listopada 2019 r. w sprawie szczegółowego zakresu działania Ministra
+Spraw Wewnętrznych i Administracji (Dz. U. poz. 2264).
+Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2019 r. poz. 125, 1091, 1556, 1608, 1635, 1726 i 2020.
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Spraw Wewnętrznych i Administracji z dnia 23 sierpnia
+2018 r. w sprawie przetwarzania informacji przez Policję (Dz. U. poz. 1636 oraz z 2019 r. poz. 180), które utraciło moc na podstawie
+art. 105 pkt 1 ustawy z dnia 14 grudnia 2018 r. o ochronie danych osobowych przetwarzanych w związku z zapobieganiem i zwalczaniem przestępczości (Dz. U. z 2019 r. poz. 125).
+
+Dziennik Ustaw
+
+Poz. 169
+
+Załączniki do rozporządzenia
+Ministra
+Spraw do
+Wewnętrznych
+i Administracji
+Załączniki
+rozporządzenia Ministra
+Spraw Wewnętrznych
+i Administracji
+z dniar.28
+stycznia
+2020 r. (poz. 169)
+z dnia 28
+stycznia 2020
+(poz.
+………..)
+
+Załącznik nr 1Załącznik nr 1
+WZÓR
+WZÓR
+
+Protokół
+likwidacji systemu / zbioru danych / zestawu zbiorów danych / zestawu zbiorów informacji*
+……………………………….
+(numer ewidencyjny)
+
+……..…………...…...…………………………..
+(miejsce i data sporządzenia)
+
+Komisja w składzie:
+1. ………………………………………………………………………………...……………………………………..
+2. ………………………………………………………………………………………...……………………………..
+3. ………………………………………………………………………………………………...……………………..
+(dane członków komisji; w przypadku policjanta – stopień, imię i nazwisko oraz stanowisko służbowe; w przypadku pracownika Policji –
+imię i nazwisko oraz stanowisko służbowe)
+
+działająca na podstawie decyzji nr ……………………………………………………………...……………………..
+
+(oznaczenie decyzji kierownika jednostki organizacyjnej Policji w sprawie likwidacji systemu / zbioru danych / zestawu zbiorów danych / zestawu zbiorów informacji*)
+
+w dniu ………………………………………………… 20……. r. przeprowadziła likwidację systemu / zbioru
+danych / zestawu zbiorów danych / zestawu zbiorów informacji*
+………………………………………………………………………...………………………………………………..
+(rodzaj i nazwa likwidowanego systemu / zbioru danych / zestawu zbiorów danych / zestawu zbiorów informacji*)
+
+przez ………………………………………………………………………...…………………………………………
+……………………………………………………………………………………...…………………………………..
+……………………………………………………………………………………………...…………………………..
+……………………………………………………………………………………………………...…………………..
+……………………………………………………………………………………………………...…………………..
+……………………………………………………………………………………………………………...…………..
+…………………………………………………………………………………………………………...……………..
+…………………………………………………………………………………………………………...……………..
+(opis sposobu likwidacji systemu / zbioru danych / zestawu zbiorów danych / zestawu zbiorów informacji*)
+
+1. ………………………………………………
+2. ………………………………………………
+3. ………………………………………………
+(podpisy członków komisji)
+
+Uwaga do wzoru:
+Dopuszcza się sporządzenie protokołu z zastosowaniem procesora tekstu z zachowaniem zawartości protokołu, przy czym można pominąć te elementy,
+które służą jedynie wskazaniu miejsca i sposobu wypełnienia protokołu, oraz te, które podlegają skreśleniu jako niepotrzebne.
+____________________
+* Niepotrzebne skreślić.
+
+Dziennik Ustaw
+
+Poz. 169
+
+Załącznik nr 2
+
+Załącznik nr 2
+
+WZÓR
+
+WZÓR
+
+Protokół
+usunięcia danych osobowych z systemu / zbioru danych / zestawu zbiorów danych /
+zestawu zbiorów informacji*
+……………………………….
+
+……..…………………………………..
+
+(numer ewidencyjny)
+
+(miejsce i data sporządzenia)
+
+Komisja w składzie:
+1. ………………………………………………………………………………………………………………..
+2. ………………………………………………………………………………………………………………..
+3. ………………………………………………………………………………………………………………..
+(dane członków komisji; w przypadku policjanta – stopień, imię i nazwisko oraz stanowisko służbowe; w przypadku pracownika Policji –
+imię i nazwisko oraz stanowisko służbowe)
+
+wyznaczona przez ………………………………………………………..…… w dniu …………… 20…… r.
+(nazwa administratora danych osobowych lub osoby przez niego upoważnionej)
+
+na podstawie ……………………………………………………………………………………………………
+(podstawa prawna usunięcia danych)
+
+po dokonaniu weryfikacji w celu ustalenia, czy istnieją dane, których dalsze przechowywanie jest zbędne
+…………………………………………………………………………………………………………………..
+…………………………………………………………………………………………………………………..
+……….…………………………………………………………………………………………………………,
+(wskazać dane podlegające weryfikacji)
+
+biorąc pod uwagę zasady dotyczące przetwarzania danych osobowych określone w ustawie z dnia
+14 grudnia 2018 r. o ochronie danych osobowych przetwarzanych w związku z zapobieganiem
+i zwalczaniem przestępczości (Dz. U. z 2019 r. poz. 125), usunęła z systemu / zbioru danych / zestawu
+zbiorów danych / zestawu zbiorów informacji*
+……………….………………………………………………………………………….……………………....
+…………………………………………………………………………………………………………………..
+(nazwa systemu / zbioru danych / zestawu zbiorów danych / zestawu zbiorów informacji*)
+
+dane osobowe …………………………………………………………………………………………………..
+…………………………………………………………………………………………………………………..
+…………………………………………………………………………………………………………………..
+(opis usuniętych danych osobowych)
+
+1. ………………………………………………
+2. ………………………………………………
+3. ………………………………………………
+(podpisy członków komisji)
+
+Uwaga do wzoru:
+Dopuszcza się sporządzenie protokołu z zastosowaniem procesora tekstu z zachowaniem zawartości protokołu, przy czym można pominąć
+te elementy, które służą jedynie wskazaniu miejsca i sposobu wypełnienia protokołu.
+____________________
+* Niepotrzebne skreślić.

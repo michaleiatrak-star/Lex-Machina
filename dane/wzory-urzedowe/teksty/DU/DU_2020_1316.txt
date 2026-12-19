@@ -1,0 +1,1608 @@
+ŹRÓDŁO: Dz.U. 2020 poz. 1316 (ELI DU/2020/1316) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2020/1316/text.pdf
+SHA-256 PDF: c81b043930b04270fd88d81ce0d5f69e6be469cfae3a7ef210544d4576d36548
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2020/1316; wzory_urzedowe.py sprawdz --online)
+
+Krzysztof Madej
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 30 lipca 2020 r.
+Poz. 1316
+ROZPORZĄDZENIE
+MINISTRA ROZWOJU 1)
+z dnia 27 lipca 2020 r.
+w sprawie wzorów zgłoszenia prac geodezyjnych, zawiadomienia o przekazaniu wyników zgłoszonych prac
+oraz protokołu weryfikacji wyników zgłoszonych prac geodezyjnych
+Na podstawie art. 12d ust. 1 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne (Dz. U. z 2020 r.
+poz. 276, 284, 782 i 1086) zarządza się, co następuje:
+§ 1. Rozporządzenie określa:
+
+wzór zgłoszenia prac geodezyjnych, stanowiący załącznik nr 1 do rozporządzenia;
+
+wzór zawiadomienia o przekazaniu wyników zgłoszonych prac geodezyjnych, stanowiący załącznik nr 2 do rozporządzenia;
+
+wzór protokołu weryfikacji wyników zgłoszonych prac geodezyjnych, stanowiący załącznik nr 3 do rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie z dniem 31 lipca 2020 r.2)
+Minister Rozwoju: J. Emilewicz
+
+Minister Rozwoju kieruje działem administracji rządowej – budownictwo, planowanie i zagospodarowanie przestrzenne oraz mieszkalnictwo, na podstawie § 1 ust. 2 pkt 1 rozporządzenia Prezesa Rady Ministrów z dnia 18 listopada 2019 r. w sprawie szczegółowego
+zakresu działania Ministra Rozwoju (Dz. U. poz. 2261).
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Administracji i Cyfryzacji z dnia 8 lipca 2014 r. w sprawie
+formularzy dotyczących zgłaszania prac geodezyjnych i prac kartograficznych, zawiadomienia o wykonaniu tych prac oraz przekazywania ich wyników do państwowego zasobu geodezyjnego i kartograficznego (Dz. U. poz. 924), które traci moc z dniem wejścia
+w życie niniejszego rozporządzenia zgodnie z art. 19 ustawy z dnia 16 kwietnia 2020 r. o zmianie ustawy – Prawo geodezyjne i kartograficzne oraz niektórych innych ustaw (Dz. U. poz. 782).
+
+Dziennik Ustaw
+
+Poz. 1316
+Załączniki do rozporządzenia Ministra Rozwoju
+z dnia 27Załączniki
+lipca 2020
+r. (poz. 1316)
+do rozporządzenia
+Ministra Rozwoju
+z dnia .... 2020 r. (poz.)
+
+Załącznik nr 1
+Załącznik nr 1
+
+Część dotycząca prac geodezyjnych zgłaszanych właściwym miejscowo starostom
+
+WZÓR
+WZÓR
+Zgłoszenie prac geodezyjnych
+1. Imię
+Imię ii nazwisko
+nazwisko // nazwa
+nazwa wykonawcy
+wykonawcy prac
+prac geodezyjnych
+geodezyjnych zgodnie
+zgodnie zz art.
+art. 11
+11 ust.
+ust. 1
+1 ustawy
+ustawy11
+
+2. Data
+Data
+
+3. Adres
+Adres wykonawcy
+wykonawcy prac
+prac geodezyjnych
+geodezyjnych
+
+4. Adresat
+Adresat zgłoszenia
+zgłoszenia –
+– nazwa
+nazwa ii adres
+adres organu
+organu lub
+lub jednostki
+jednostki organizacyjnej,
+organizacyjnej, która
+która w
+w imieniu
+imieniu organu
+organu
+prowadzi
+prowadzi państwowy
+państwowy zasób
+zasób geodezyjny
+geodezyjny ii kartograficzny
+kartograficzny
+
+ZG-1
+
+5. Identyfikator
+Identyfikator wykonawcy
+wykonawcy prac
+prac geodezyjnych
+geodezyjnych2
+
+6. Adres
+Adres poczty
+poczty elektronicznej
+elektronicznej (e-mail)
+(e-mail)33
+
+7. Identyfikator
+Identyfikator zgłoszenia
+zgłoszenia prac
+prac nadany
+nadany przez
+przez adresata
+adresata zgłoszenia
+zgłoszenia
+Pole wypełnia
+wypełnia adresat
+adresat zgłoszenia
+zgłoszenia
+Pole
+
+8. Dane
+Dane identyfikujące
+identyfikujące osoby,
+osoby, którym
+którym przedsiębiorca
+przedsiębiorca lub
+lub kierownik
+kierownik jednostki
+jednostki organizacyjnej
+organizacyjnej powierzył
+powierzył samodzielne
+samodzielne wykonanie
+wykonanie czynności
+czynności składających
+składających się
+się na
+na zgłaszane
+zgłaszane prace
+prace geodezyjne
+geodezyjne
+lub powierzył
+powierzył funkcję
+funkcję kierownika
+kierownika tych
+tych prac
+prac4::
+
+Imię
+Im ię ii nazwisko
+nazwisko
+
+Nr uprawnień
+uprawnień zawodowych
+zawodowych lub
+lub nr
+nr wpisu
+wpisu
+w centralnym
+centralnym rejestrze
+rejestrze osób
+osób posiadających
+posiadających
+uprawnienia
+zawodowe
+uprawnienia zawodowe
+
+Zakres
+Zakres uprawnień
+uprawnień
+zawodowych
+zawodowych
+
+art. 43
+43 pkt
+pkt ….
+…. ustawy
+ustawy11
+art.
+
+art. 43
+43 pkt
+pkt ….
+…. ustawy
+ustawy11
+art.
+
+Dane
+Dane kontaktowe*
+kontaktowe*
+
+Zakres
+Zakres powierzonych
+powierzonych czynności
+czynności
+
+art. 43
+43 pkt
+pkt ….
+…. ustawy
+ustawy11
+art.
+
+9. Cel
+Cel zgłaszanych
+zgłaszanych prac
+prac geodezyjnych
+geodezyjnych (można
+(można zaznaczyć
+zaznaczyć tylko
+tylko jeden
+jeden cel
+cel pracy)
+pracy) ::
+sporządzenie mapy
+mapy do
+do celów
+celów projektowych
+projektowych
+q sporządzenie
+inwentaryzacja
+q geodezyjna
+geodezyjna inwentaryzacja powykonawcza
+powykonawcza obiektów
+obiektów budowlanych
+budowlanych
+q wznowienie
+wznowienie znaków
+znaków granicznych,
+granicznych, wyznaczenie
+wyznaczenie punktów
+punktów granicznych
+granicznych
+lub ustalenie
+ustalenie przebiegu
+przebiegu granic
+granic działek
+działek ewidencyjnych
+ewidencyjnych
+
+10. Sposób
+Sposób określenia
+określenia położenia
+położenia obszaru
+obszaru zgłoszenia
+zgłoszenia (należy
+zaznaczyć co
+co najmniej
+najmniej jeden
+jeden sposób)
+sposób) ::
+(należy zaznaczyć
+jednostki podziału
+podziału terytorialnego
+terytorialnego kraju
+kraju
+q jednostki
+lub podziału
+podziału dla
+dla celów
+celów EGiB
+EGiB
+
+q zakres
+zakres określony
+określony w
+w załączniku
+załączniku
+
+godło mapy
+mapy
+q godło
+
+q współrzędne
+współrzędne punktów
+punktów wielokąta
+wielokąta (poligonu)
+(poligonu)
+
+11. Dane
+Dane szczegółowe
+szczegółowe określające
+określające położenie
+położenie obszaru
+obszaru zgłoszenia
+zgłoszenia5
+
+sporządzenie mapy
+mapy zz projektem
+projektem podziału
+podziału nieruchomości
+nieruchomości
+q sporządzenie
+sporządzenie projektu
+projektu scalenia
+scalenia ii podziału
+podziału nieruchomości
+nieruchomości
+q sporządzenie
+sporządzenie innej
+innej mapy
+mapy do
+do celów
+celów prawnych
+prawnych
+q sporządzenie
+q sporządzenie
+sporządzenie projektu
+projektu scalenia
+scalenia lub
+lub wymiany
+wymiany gruntów
+gruntów
+
+q sporządzenie
+sporządzenie dokumentacji
+dokumentacji geodezyjnej
+geodezyjnej na
+na potrzeby
+potrzeby rozgraniczenia
+rozgraniczenia nieruchomości
+nieruchomości
+wykonanie innych
+innych czynności
+czynności niż
+niż wymienione
+wymienione powyżej
+powyżej lub
+lub dokumentacji
+dokumentacji geodezyjnej
+geodezyjnej
+q wykonanie
+
+w postaci
+postaci map,
+map, rejestrów
+rejestrów lub
+lub wykazów,
+wykazów, których
+których wykonanie
+wykonanie może
+może skutkować
+skutkować zmianą
+zmianą
+w bazach
+bazach danych,
+danych, o
+o których
+których mowa
+mowa w
+w art.
+art. 4
+4 ust.
+ust. 1a
+1a pkt
+pkt 2,
+2, 3,
+3, 10
+10 lub
+lub 12
+12 ustawy
+ustawy11,,
+zz wyjątkiem
+prac
+wykonywanych
+zamówienie
+organu
+Służby
+Geodezyjnej
+wyjątkiem prac wykonywanych na zamówienie organu Służby Geodezyjnej
+Kartograficznej
+ii Kartograficznej
+
+14. Termin
+Termin rozpoczęcia
+rozpoczęcia zgłaszanych
+zgłaszanych prac
+prac geodezyjnych
+geodezyjnych [dd-mm-rrrr]
+[dd-mm-rrrr]
+
+12. Szerokość
+Szerokość bufora
+bufora (określona
+(określona w
+w metrach)
+metrach) powiększającego
+powiększającego określony
+określony obszar
+obszar zgłoszenia*
+zgłoszenia*
+
+13. Powierzchnia
+Powierzchnia obszaru
+obszaru zgłoszenia
+zgłoszenia (określona
+(określona w
+w hektarach
+hektarach zz precyzją
+precyzją do
+do 0,0001
+0,0001 ha)
+Pole wypełnia
+wypełnia adresat
+adresat zgłoszenia
+zgłoszenia
+Pole
+
+15. Przewidywany
+Przewidywany termin
+termin przekazania
+przekazania zbiorów
+zbiorów danych
+danych lub
+lub dokumentów
+dokumentów do
+do organu
+organu Służby
+Służby Geodezyjnej
+Geodezyjnej
+[dd-mm-rrrr]
+ii Kartograficznej
+Kartograficznej (nie
+(nie dłuższy
+dłuższy niż
+niż rok
+rok od
+od terminu
+terminu wskazanego
+wskazanego w
+w pkt
+pkt 14
+14 6)) [dd-mm-rrrr]
+
+__-__-____
+
+__-__-____
+
+16. Dodatkowe
+Dodatkowe wyjaśnienia
+wyjaśnienia ii uwagi
+uwagi wykonawcy
+wykonawcy prac
+prac geodezyjnych
+geodezyjnych77
+
+Na podstawie
+podstawie art.
+art. 13
+13 ust.
+ust. 1
+1 ustawy
+ustawy11 osoby
+osoby wykonujące
+wykonujące prace
+prace geodezyjne
+geodezyjne mają
+mają prawo:
+prawo:
+
+17. Podpis
+Podpis wykonawcy
+wykonawcy prac
+prac geodezyjnych
+geodezyjnych8
+
+1) wstępu
+wstępu na
+na grunt
+grunt ii do
+do obiektów
+obiektów budowlanych
+budowlanych oraz
+oraz dokonywania
+dokonywania niezbędnych
+niezbędnych czynności
+czynności związanych;
+związanych;
+wykonywanymi pracami;
+pracami;
+zz wykonywanymi
+2) dokonywania
+dokonywania przecinek
+przecinek drzew
+drzew ii krzewów
+krzewów niezbędnych
+niezbędnych do
+do wykonania
+wykonania prac
+prac geodezyjnych;
+geodezyjnych;
+3) nieodpłatnego
+nieodpłatnego umieszczania
+umieszczania na
+na gruntach
+gruntach ii obiektach
+obiektach budowlanych
+budowlanych znaków
+znaków geodezyjnych,
+geodezyjnych,
+grawimetrycznych ii magnetycznych
+magnetycznych oraz
+oraz urządzeń
+urządzeń zabezpieczających
+zabezpieczających te
+te znaki;
+znaki;
+grawimetrycznych
+4) umieszczania
+umieszczania na
+na gruntach
+gruntach ii obiektach
+obiektach budowlanych
+budowlanych budowli
+budowli triangulacyjnych.
+triangulacyjnych.
+
+Przypisy:
+Przypisy:
+
+Ustawa zz dnia
+Prawo geodezyjne
+geodezyjne ii kartograficzne
+kartograficzne (Dz.
+(Dz. U.
+U. zz 2020
+2020 r.r. poz.
+poz. 276,
+276, zz późn.
+późn. zm.).
+zm.).
+Ustawa
+dnia 17
+17 maja
+maja 1989
+1989 r.r. –– Prawo
+Identyfikatorem wykonawcy
+Identyfikatorem
+wykonawcy jest:
+jest:
+w przypadku
+przypadku gdy
+gdy wykonawcą
+jest przedsiębiorca
+przedsiębiorca lub
+lub jednostka
+jednostka organizacyjna
+organizacyjna –– nr
+nr NIP,
+NIP,
+–– w
+wykonawcą jest
+w przypadku
+przypadku gdy
+gdy wykonawcą
+jest biegły
+biegły sądowy
+sądowy –– nr
+nr uprawnień
+uprawnień zawodowych
+zawodowych lub
+lub nr
+nr wpisu
+wpisu w
+w centralnym
+–– w
+wykonawcą jest
+centralnym rejestrze
+rejestrze osób
+osób posiadających
+posiadających uprawnienia
+uprawnienia zawodowe,
+zawodowe,
+w przypadku
+przypadku gdy
+gdy wykonawcą
+jest mierniczy
+mierniczy górniczy
+górniczy –– nr
+nr świadectwa
+świadectwa wydanego
+wydanego przez
+przez Prezesa
+Prezesa Wyższego
+Wyższego Urzędu
+Urzędu Górniczego
+Górniczego oo stwierdzeniu
+stwierdzeniu kwalifikacji
+kwalifikacji do
+do wykonywania
+wykonywania czynności
+czynności mierniczego
+mierniczego górniczego,
+górniczego,
+–– w
+wykonawcą jest
+–– w
+przypadku
+wykonawca
+jest
+podmiotem
+zagranicznym
+identyfikacyjny
+stosowany
+kraju,
+którym
+siedzibę
+wykonawca.
+w przypadku gdy wykonawca jest podmiotem zagranicznym – nr identyfikacyjny stosowany w kraju, w którym ma siedzibę wykonawca.
+Dane wymagane
+wymagane w
+w celu
+celu przekazania
+przekazania informacji
+informacji oo wyniku
+wyniku weryfikacji
+weryfikacji za
+za pomocą
+pomocą środków
+środków komunikacji
+Dane
+komunikacji elektronicznej
+elektronicznej zgodnie
+zgodnie zz art.
+art. 12b
+12b ust.
+ust. 3a
+3a ustawy
+ustawy zz dnia
+dnia 17
+17 maja
+maja 1989
+1989 r.r. –– Prawo
+Prawo geodezyjne
+geodezyjne ii kartograficzne.
+kartograficzne.
+
+Osoby wykonujące
+prac geodezyjnych.
+geodezyjnych.
+Osoby
+wykonujące funkcję
+funkcję biegłego
+biegłego sądowego
+sądowego lub
+lub mierniczego
+mierniczego górniczego
+górniczego wpisują
+wpisują swoje
+swoje dane
+dane jako
+jako kierownika
+kierownika prac
+Przy podawaniu
+identyfikatorów obiektów
+Przy
+podawaniu numerów
+numerów lub
+lub identyfikatorów
+obiektów EGiB
+EGiB (jednostka
+(jednostka ewidencyjna,
+ewidencyjna, obręb
+obręb ewidencyjny,
+ewidencyjny, działka
+działka ewidencyjna)
+ewidencyjna) wskazywane
+wskazywane nimi
+nimi obiekty
+obiekty muszą
+muszą przylegać
+przylegać do
+do siebie.
+siebie. Jeżeli
+Jeżeli zaznaczono,
+zaznaczono, że
+że zakres
+zakres pracy
+pracy jest
+jest określony
+określony w
+w załączniku,
+załączniku, pole
+pole może
+może
+pozostać
+niewypełnione
+zawierać
+identyfikatory
+działek
+objętych
+obszarem
+zgłoszenia.
+Przy
+zgłaszaniu
+prac
+geodezyjnych
+pozostać niewypełnione lub zawierać identyfikatory działek objętych obszarem zgłoszenia. Przy zgłaszaniu prac geodezyjnych za
+za pomocą
+pomocą systemu
+systemu teleinformatycznego,
+teleinformatycznego, oo którym
+którym mowa
+mowa w
+w przepisach
+przepisach wydanych
+wydanych na
+na podstawie
+podstawie art.
+art. 40
+40 ust.
+ust. 88 ustawy
+ustawy
+geodezyjne ii kartograficzne,
+kartograficzne, nie
+nie jest
+jest konieczne
+konieczne podawanie
+podawanie współrzędnych
+współrzędnych punktów
+punktów wielokąta
+wielokąta (poligonu)
+(poligonu) określającego
+określającego obszar
+obszar zgłoszenia.
+zgłoszenia. W
+zgłoszenia.
+zz dnia
+dnia 17
+17 maja
+maja 1989
+1989 r.r. –– Prawo
+Prawo geodezyjne
+W takim
+takim przypadku
+przypadku pole
+pole może
+może zawierać
+zawierać identyfikatory
+identyfikatory działek
+działek objętych
+objętych obszarem
+obszarem zgłoszenia.
+Nie dotyczy
+dotyczy sporządzenia
+sporządzenia projektu
+projektu scalenia
+scalenia lub
+lub wymiany
+wymiany gruntów.
+gruntów.
+W przypadku
+przypadku biegłych
+biegłych sądowych
+sądowych należy
+należy wskazać
+wskazać sygnaturę
+sygnaturę akt
+akt sprawy,
+sprawy, w
+w której
+której wykonawca
+wykonawca został
+został ustanowiony
+ustanowiony biegłym
+biegłym sądowym.
+sądowym. W
+W tym
+tym polu
+polu można
+można również
+również wskazać
+wskazać w
+w szczególności
+szczególności informacje
+informacje dotyczące
+dotyczące oczekiwanych
+oczekiwanych materiałów,
+materiałów, formy
+formy ich
+ich przekazania
+przekazania
+sposobu odbioru
+odbioru materiałów
+materiałów zasobu.
+zasobu.
+ii sposobu
+
+Podpis własnoręczny;
+Podpis
+własnoręczny; w
+w przypadku
+przypadku składania
+składania wniosku
+wniosku w
+w postaci
+postaci elektronicznej:
+elektronicznej: kwalifikowany
+kwalifikowany podpis
+podpis elektroniczny,
+elektroniczny, podpis
+podpis osobisty
+osobisty albo
+albo podpis
+podpis zaufany;
+zaufany; w
+w przypadku
+przypadku składania
+składania wniosku
+wniosku za
+za pomocą
+pomocą systemu
+systemu teleinformatycznego,
+teleinformatycznego, oo którym
+którym mowa
+mowa w
+w przepisach
+przepisach
+wydanych
+wydanych na
+na podstawie
+podstawie art.
+art. 40
+40 ust.
+ust. 88 ustawy
+ustawy zz dnia
+dnia 17
+17 maja
+maja 1989
+1989 r.r. –– Prawo
+Prawo geodezyjne
+geodezyjne ii kartograficzne,
+kartograficzne, identyfikator
+identyfikator umożliwiający
+umożliwiający weryfikację
+weryfikację wykonawcy
+wykonawcy w
+w tym
+tym systemie.
+systemie.
+Informacja
+nieobowiązkowa.
+** Informacja nieobowiązkowa.
+
+Wyjaśnienia:
+W yjaśnienia:
+1. W
+W formularzach
+formularzach można
+można nie
+nie uwzgledniać
+uwzgledniać oznaczeń
+oznaczeń kolorystycznych.
+kolorystycznych.
+2. Pola
+Pola formularza
+formularza można
+można rozszerzać
+rozszerzać w
+w zależności
+zależności od
+od potrzeb.
+potrzeb. Do
+Do formularza
+formularza papierowego
+papierowego można
+można dołączyć
+dołączyć załączniki
+załączniki zawierające
+zawierające informacje,
+informacje, których
+których nie
+nie można
+można było
+było zamieścić
+zamieścić w
+w formularzu.
+formularzu.
+
+Dziennik Ustaw
+
+Poz. 1316
+Część dotycząca prac geodezyjnych zgłaszanych Głównemu Geodecie Kraju
+
+WZÓR
+WZÓR
+ZgłoszenieWZÓR
+prac geodezyjnych
+
+Część dotycząca prac geodezyjnych zgłaszanych Głównemu Geodecie Kraju
+
+prac
+2. Datageodezyjnych
+1. Imię i nazwisko / nazwa wykonawcy prac geodezyjnych zgodnie z art. 11 ust. 1 Zgłoszenie
+ustawy1
+
+ZG-2
+ZG-2
+
+1. Imię i nazwisko / nazwa wykonawcy prac geodezyjnych zgodnie z art. 11 ust. 1 ustawy1
+
+2. Data
+
+3. Adres wykonawcy prac geodezyjnych
+
+4. Adresat zgłoszenia – nazwa i adres organu lub jednostki organizacyjnej, która w imieniu organu
+prowadzi państwowy zasób geodezyjny i kartograficzny
+4. Adresat zgłoszenia – nazwa i adres organu lub jednostki organizacyjnej, która w imieniu organu
+prowadzi państwowy zasób geodezyjny i kartograficzny
+
+3. Adres wykonawcy prac geodezyjnych
+
+Główny Geodeta Kraju
+
+5. Identyfikator wykonawcy prac geodezyjnych2
+5. Identyfikator wykonawcy prac geodezyjnych
+
+ul. Wspólna 2, 00-926 Warszawa
+
+Główny Geodeta Kraju
+
+ul. Wspólna 2, 00-926 Warszawa
+
+6. Adres poczty elektronicznej (e-mail)
+
+7. Identyfikator zgłoszenia prac nadany przez adresata zgłoszenia
+
+6. Adres poczty elektronicznej (e-mail)
+
+7. Identyfikator zgłoszenia prac nadany przez
+adresata
+zgłoszenia
+Pole wypełnia
+adresat
+zgłoszenia
+
+8. Dane identyfikujące osoby, którym przedsiębiorca lub kierownik jednostki organizacyjnej powierzył samodzielne wykonanie czynności składających się na zgłaszane prace geodezyjne
+Pole wypełnia adresat zgłoszenia
+lub powierzył funkcję kierownika tych prac:
+8. Dane identyfikujące osoby, którym przedsiębiorca lub kierownik jednostki organizacyjnej powierzył samodzielne wykonanie czynności składających się na zgłaszane prace geodezyjne
+Nr uprawnień zawodowych lub nr wpisu
+Zakres uprawnień
+lub powierzył funkcję kierownika tych prac:
+
+Imię i nazwisko
+
+Imię i nazwisko
+
+w centralnym rejestrze osób posiadających
+Nr uprawnień
+zawodowych
+lub nr wpisu
+uprawnienia
+zawodowe
+w centralnym rejestrze osób posiadających
+uprawnienia zawodowe
+
+9. Cel3 zgłaszanych prac geodezyjnych:
+
+zawodowych
+Zakres uprawnień
+art.
+43 pkt…...
+zawodowych
+
+Zakres powierzonych czynności
+
+Dane kontaktowe*
+
+Zakres powierzonych czynności
+
+Dane kontaktowe*
+
+ustawy1
+art. 43 pkt…...
+art. 43 pkt…...
+ustawy11
+ustawy
+art. 43 pkt…...
+art. 43 pkt…...
+ustawy11
+ustawy
+art. 43 pkt…...
+ustawy1
+
+9. Cel
+geodezyjnych:
+wykonanie prac
+zobrazowań
+lotniczych
+qzgłaszanych
+
+11. Dane szczegółowe określające położenie obszaru zgłoszenia4
+
+lotniczych
+numerycznego
+modelu terenu
+q wykonanie zobrazowań
+ortofotomapy modelu terenu
+q wykonanie numerycznego
+ortofotomapy
+q wykonanie
+10. Sposób
+określenia
+położenia obszaru zgłoszenia:
+
+11. Dane szczegółowe określające położenie obszaru zgłoszenia4
+
+10. Sposób
+określenia
+położenia
+obszaru zgłoszenia:
+q jednostki
+q godło mapy
+podziału
+terytorialnego
+kraju
+współrzędne
+q jednostki
+q godło
+mapy punktów wielokąta
+podziałuwterytorialnego
+zakres określony
+załączniku kraju
+(poligonu)
+q zakres
+q współrzędne punktów wielokąta
+określony
+w załączniku
+12. Termin
+rozpoczęcia
+zgłaszanych
+prac geodezyjnych [dd-mm-rrrr]
+(poligonu)
+
+12. Termin rozpoczęcia zgłaszanych prac geodezyjnych [dd-mm-rrrr]
+
+__-__-____
+__-__-____
+
+13. Przewidywany termin przekazania zbiorów danych lub dokumentów do organu Służby
+Geodezyjnej i Kartograficznej (nie dłuższy niż jeden rok od terminu wskazanego w pkt 12) [dd-mm-rrrr]
+13. Przewidywany termin przekazania zbiorów danych lub dokumentów do organu Służby
+Geodezyjnej i Kartograficznej (nie dłuższy
+niż- jeden
+od_terminu
+wskazanego w pkt 12) [dd-mm-rrrr]
+_ _ -rok
+
+__-__-____
+
+14. Dodatkowe wyjaśnienia i uwagi wykonawcy prac geodezyjnych5
+14. Dodatkowe wyjaśnienia i uwagi wykonawcy prac geodezyjnych5
+
+15. Podpis wykonawcy prac geodeyzjnych6
+15. Podpis wykonawcy prac geodeyzjnych6
+
+Przypisy:
+Przypisy:Ustawa z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne (Dz. U. z 2020 r. poz. 276, z późn. zm.).
+
+Identyfikatorem wykonawcy jest:
+Ustawa z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne (Dz. U. z 2020 r. poz. 276, z późn. zm.).
+– w przypadku gdy wykonawcą jest przedsiębiorca lub jednostka organizacyjna – nr NIP,
+Identyfikatorem
+wykonawcy
+jest: jest biegły sądowy – nr uprawnień zawodowych lub nr wpisu w centralnym rejestrze osób posiadających uprawnienia zawodowe,
+– w przypadku
+gdy wykonawcą
+–– w
+wykonawcą jest
+jest mierniczy
+przedsiębiorca
+lub jednostka
+organizacyjna
+– nr
+NIP,Prezesa Wyższego Urzędu Górniczego o stwierdzeniu kwalifikacji do wykonywania czynności mierniczego górniczego,
+w przypadku
+przypadku gdy
+gdy wykonawcą
+górniczy
+– nr świadectwa
+wydanego
+przez
+–– wwprzypadku
+przypadkugdy
+gdywykonawca
+wykonawcąjest
+jestpodmiotem
+biegły sądowy
+– nr uprawnień
+zawodowych lub
+nr wpisu ww kraju,
+centralnym
+rejestrze
+osób posiadających
+zagranicznym
+– nr identyfikacyjny
+stosowany
+w którym
+ma siedzibę
+wykonawca. uprawnienia zawodowe,
+przypadku
+wykonawcą
+jest
+mierniczy
+górniczy
+świadectwa
+wydanego
+przez
+Prezesa Wyższego Urzędu Górniczego o stwierdzeniu kwalifikacji do wykonywania czynności mierniczego górniczego,
+3. Dane wymagane w celu przekazania informacji o wyniku weryfikacji za pomocą środków komunikacji
+elektronicznej zgodnie z art. 12b ust. 3a ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne.
+przypadku
+wykonawca
+jest
+podmiotem
+zagranicznym
+identyfikacyjny
+stosowany
+kraju,
+którym
+siedzibę
+wykonawca.
+4. Jeżeli zaznaczono, że zakres pracy jest określony w załączniku, pole może pozostać niewypełnione. Przy zgłaszaniu prac geodezyjnych za pomocą systemu teleinformatycznego, o którym mowa w przepisach wydanych na podstawie art. 40 ust. 8 ustawy
+3. Dane wymagane w celu przekazania informacji o wyniku weryfikacji za pomocą środków komunikacji elektronicznej zgodnie z art. 12b ust. 3a ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne.
+z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne, nie jest konieczne podawanie współrzędnych punktów wielokąta (poligonu) określającego obszar zgłoszenia.
+4. Jeżeli zaznaczono, że zakres pracy jest określony w załączniku, pole może pozostać niewypełnione. Przy zgłaszaniu prac geodezyjnych za pomocą systemu teleinformatycznego, o którym mowa w przepisach wydanych na podstawie art. 40 ust. 8 ustawy
+5. W tym polu można również wskazać w szczególności informacje dotyczące oczekiwanych materiałów, formy ich przekazania i sposobu odbioru materiałów zasobu.
+z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne, nie jest konieczne podawanie współrzędnych punktów wielokąta (poligonu) określającego obszar zgłoszenia.
+6. Podpis własnoręczny; w przypadku składania wniosku w postaci elektronicznej: kwalifikowany podpis elektroniczny, podpis osobisty albo podpis zaufany; w przypadku składania wniosku za pomocą systemu teleinformatycznego, o którym mowa w przepisach
+5. W tym polu można również wskazać w szczególności informacje dotyczące oczekiwanych materiałów, formy ich przekazania i sposobu odbioru materiałów zasobu.
+wydanych na podstawie art. 40 ust. 8 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne, identyfikator umożliwiający weryfikację wykonawcy w tym systemie.
+6. Podpis własnoręczny; w przypadku składania wniosku w postaci elektronicznej: kwalifikowany podpis elektroniczny, podpis osobisty albo podpis zaufany; w przypadku składania wniosku za pomocą systemu teleinformatycznego, o którym mowa w przepisach
+Informacja nieobowiązkowa.
+* wydanych
+na podstawie art. 40 ust. 8 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne, identyfikator umożliwiający weryfikację wykonawcy w tym systemie.
+
+Wyjaśnienia:
+* Informacja nieobowiązkowa.
+
+1. W formularzach można nie uwzgledniać oznaczeń kolorystycznych.
+W yjaśnienia:
+
+2. Pola formularza można rozszerzać w zależności od potrzeb. Do formularza papierowego można dołączyć załączniki zawierające informacje, których nie można było zamieścić w formularzu.
+1. W formularzach można nie uwzgledniać oznaczeń kolorystycznych.
+2. Pola formularza można rozszerzać w zależności od potrzeb. Do formularza papierowego można dołączyć załączniki zawierające informacje, których nie można było zamieścić w formularzu.
+
+Dziennik Ustaw
+
+Poz. 1316
+Część dotycząca uzupełniania zgłoszonych wcześniej prac geodezyjnych
+
+WZÓR
+WZÓR
+WZÓR
+Zgłoszenie prac
+geodezyjnych
+
+Część dotycząca uzupełniania zgłoszonych wcześniej prac geodezyjnych
+
+2. Identyfikator
+zgłoszenia, którego dotyczy uzupełnienie
+prac
+geodezyjnych
+1. Imię i nazwisko / nazwa wykonawcy prac geodezyjnych zgodnie z art. 11 ust. Zgłoszenie
+1 ustawy1
+1. Imię i nazwisko / nazwa wykonawcy prac geodezyjnych zgodnie z art. 11 ust. 1 ustawy1
+
+ZG-3
+
+2. Identyfikator zgłoszenia, którego dotyczy uzupełnienie
+
+ZG-3
+
+4. Data
+
+3. Identyfikator wykonawcy prac geodezyjnych2
+
+4. Data
+
+5. Adres poczty elektronicznej (e-mail)3
+
+6. Adresat zgłoszenia – nazwa i adres organu lub jednostki organizacyjnej, która w imieniu organu
+prowadzi państwowy zasób geodezyjny i kartograficzny
+6. Adresat zgłoszenia – nazwa i adres organu lub jednostki organizacyjnej, która w imieniu organu
+prowadzi państwowy zasób geodezyjny i kartograficzny
+
+3. Identyfikator wykonawcy prac geodezyjnych
+
+5. Adres poczty elektronicznej (e-mail)
+
+7. Powód zgłoszenia uzupełniającego:
+
+q zwiększenie
+7. Powód
+zgłoszenia uzupełniającego:
+obszaru objętego zgłoszeniem o obszar bezpośrednio do niego przyległy (należy wskazać dane określające obszar objęty zgłaszanymi pracami geodezyjnymi):
+q zwiększenie obszaru
+objętego
+zgłoszeniem
+o obszar
+do EGiB
+niego przyległy
+(należy
+określające
+objęty zgłaszanymi
+pracamipunktów
+geodezyjnymi):
+q jednostki
+podziału
+terytorialnego
+kraju lubbezpośrednio
+podziału dla celów
+q godło
+mapywskazać
+qdane
+obszar
+określonyobszar
+w załączniku
+q współrzędne
+wielokąta (poligonu)
+Dane szczegółowe
+położenie
+obszaru zgłoszenia
+qokreślające
+jednostki podziału
+terytorialnego
+kraju lub podziału dla celów EGiB
+
+q godło mapy
+
+q obszar określony w załączniku
+
+Powierzchnia
+obszaru
+zgłoszenia
+po zmianie
+(określona
+w hektarach)
+Dane
+szczegółowe
+określające
+położenie
+obszaru
+zgłoszenia
+
+q współrzędne punktów wielokąta (poligonu)
+
+Pole wypełnia adresat zgłoszenia
+
+q Powierzchnia
+obszaru zgłoszenia po
+zmianie
+(określona w wyników
+hektarach)zgłoszonych
+wydłużenie przewidywanego
+terminu
+przekazania
+prac [dd-mm-rrrr]6 (należy wskazać nowy przewidywanyPole
+termin
+przekazania
+zbiorów
+danych lub dokumentów)
+wypełnia
+adresat
+zgłoszenia
+
+q wydłużenie przewidywanego terminu przekazania wyników zgłoszonych prac [dd-mm-rrrr]
+_ _ - _6 (należy
+_ - _wskazać
+_ _ _ nowy przewidywany termin przekazania zbiorów danych lub dokumentów)
+q zmiana kierownika zgłoszonych prac geodezyjnych (należy wskazać nowego kierownika_prac
+_ -geodezyjnych)
+__-____
+Nr uprawnień zawodowych lub nr wpisu
+q zmiana kierownika zgłoszonych prac geodezyjnych
+(należy wskazać nowego kierownika prac Zakres
+geodezyjnych)
+uprawnień
+Imię i nazwisko
+Imię i nazwisko
+
+w centralnym rejestrze osób posiadających
+Nr uprawnień
+zawodowych
+lub nr wpisu
+uprawnienia
+zawodowe
+w centralnym rejestrze osób posiadających
+uprawnienia zawodowe
+
+zawodowych
+Zakres uprawnień
+zawodowych
+art. 43
+pkt …. ustawy1
+
+Zakres powierzonych zadań
+
+Dane kontaktowe*
+
+Zakres powierzonych zadań
+
+Dane kontaktowe*
+
+art. 43punktów
+pkt …. ustawy
+q zgłoszenie prac dodatkowych dotyczących wznowienia znaków granicznych, wyznaczenia
+granicznych lub ustalenia przebiegu granic działek ewidencyjnych 5
+
+q zgłoszenie
+8. Dodatkowe
+wyjaśnienia
+i uwagi wykonawcy
+prac geodezyjnych
+prac dodatkowych
+dotyczących
+wznowienia znaków granicznych, wyznaczenia punktów granicznych lub ustalenia przebiegu granic działek ewidencyjnych 5
+
+8. Dodatkowe wyjaśnienia i uwagi wykonawcy prac geodezyjnych7
+
+9. Podpis wykonawcy prac geodezyjnych8
+9. Podpis wykonawcy prac geodezyjnych8
+
+Przypisy:
+Przypisy:Ustawa z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne (Dz. U. z 2020 r. poz. 276, z późn. zm.).
+
+Identyfikatorem wykonawcy jest:
+Ustawa
+z dnia 17 maja
+1989 r. – Prawo
+geodezyjne i kartograficzne
+U. z 2020 r.–poz.
+276, z późn. zm.).
+– w przypadku
+gdy wykonawcą
+jest przedsiębiorca
+lub jednostka(Dz.
+organizacyjna
+nr NIP,
+Identyfikatorem
+wykonawcy
+jest: jest biegły sądowy – nr uprawnień zawodowych lub nr wpisu w centralnym rejestrze osób posiadających uprawnienia zawodowe,
+– w przypadku
+gdy wykonawcą
+–– w
+w przypadku
+przypadku gdy
+gdy wykonawcą
+wykonawcą jest
+jest mierniczy
+przedsiębiorca
+jednostka
+organizacyjna
+NIP,
+górniczy – nr świadectwa wydanego przez Prezesa Wyższego Urzędu Górniczego o stwierdzeniu kwalifikacji do wykonywania czynności mierniczego górniczego,
+przypadkugdy
+gdywykonawca
+wykonawcąjest
+jestpodmiotem
+biegły sądowy
+– nr uprawnień
+zawodowych lub
+nr wpisu ww kraju,
+centralnym
+rejestrze
+osób posiadających
+–– wwprzypadku
+zagranicznym
+– nr identyfikacyjny
+stosowany
+w którym
+ma siedzibę
+wykonawca. uprawnienia zawodowe,
+– w przypadku gdy wykonawcą jest mierniczy górniczy – nr świadectwa wydanego przez Prezesa Wyższego Urzędu Górniczego o stwierdzeniu kwalifikacji do wykonywania czynności mierniczego górniczego,
+3. Dane
+wymagane w celu przekazania informacji o wyniku weryfikacji za pomocą środków komunikacji elektronicznej zgodnie z art. 12b ust. 3a ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne.
+przypadku
+wykonawca
+jest
+podmiotem
+zagranicznym
+identyfikacyjny
+stosowany
+kraju,
+którym
+siedzibę
+wykonawca.
+4. Przy podawaniu numerów lub identyfikatorów obiektów EGiB (jednostka ewidencyjna, obręb ewidencyjny, działka ewidencyjna) wskazywane nimi obiekty muszą przylegać do siebie. Jeżeli zaznaczono, że zakres pracy jest określony w załączniku, pole może
+3. Dane wymagane w celu przekazania informacji o wyniku weryfikacji za pomocą środków komunikacji elektronicznej zgodnie z art. 12b ust. 3a ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne.
+pozostać niewypełnione lub zawierać identyfikatory działek objętych obszarem zgłoszenia. Przy zgłaszaniu prac geodezyjnych za pomocą systemu teleinformatycznego, o którym mowa w przepisach wydanych na podstawie art. 40 ust. 8 ustawy
+4. Przy podawaniu numerów lub identyfikatorów obiektów EGiB (jednostka ewidencyjna, obręb ewidencyjny, działka ewidencyjna) wskazywane nimi obiekty muszą przylegać do siebie. Jeżeli zaznaczono, że zakres pracy jest określony w załączniku, pole może
+z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne, nie jest konieczne podawanie współrzędnych punktów wielokąta (poligonu) określającego obszar zgłoszenia. W takim przypadku pole może zawierać identyfikatory działek objętych obszarem zgłoszenia.
+pozostać
+niewypełnione
+lub zawierać
+identyfikatory
+działek objętych obszarem zgłoszenia. Przy zgłaszaniu prac geodezyjnych za pomocą systemu teleinformatycznego, o którym mowa w przepisach wydanych na podstawie art. 40 ust. 8 ustawy
+5. Nie
+dotyczy
+prac zgłaszanych
+Głównemu
+Geodeci Kraju.
+dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne, nie jest konieczne podawanie współrzędnych punktów wielokąta (poligonu) określającego obszar zgłoszenia. W takim przypadku pole może zawierać identyfikatory działek objętych obszarem zgłoszenia.
+6. z
+Termin nie dłuższy niż rok, licząc od dnia dokonania uzupełnienia zgłoszenia prac geodezyjnych. Nie dotyczy prac zgłaszanych Głównemu Geodecie Kraju.
+5. Nie dotyczy prac zgłaszanych Głównemu Geodeci Kraju.
+7. W tym polu można wskazać w szczególności informacje dotyczące oczekiwanych materiałów, formy ich przekazania i sposobu odbioru materiałów zasobu.
+6. Termin nie dłuższy niż rok, licząc od dnia dokonania uzupełnienia zgłoszenia prac geodezyjnych. Nie dotyczy prac zgłaszanych Głównemu Geodecie Kraju.
+8. Podpis własnoręczny; w przypadku składania wniosku w postaci elektronicznej: kwalifikowany podpis elektroniczny, podpis osobisty albo podpis zaufany; w przypadku składania wniosku za pomocą systemu teleinformatycznego, o którym mowa w przepisach
+7. W tym polu można wskazać w szczególności informacje dotyczące oczekiwanych materiałów, formy ich przekazania i sposobu odbioru materiałów zasobu.
+wydanych na podstawie art. 40 ust. 8 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne, identyfikator umożliwiający weryfikację wykonawcy w tym systemie.
+8. Podpis własnoręczny; w przypadku składania wniosku w postaci elektronicznej: kwalifikowany podpis elektroniczny, podpis osobisty albo podpis zaufany; w przypadku składania wniosku za pomocą systemu teleinformatycznego, o którym mowa w przepisach
+* Informacja nieobowiązkowa.
+wydanych na podstawie art. 40 ust. 8 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne, identyfikator umożliwiający weryfikację wykonawcy w tym systemie.
+
+* Informacja nieobowiązkowa.
+Wyjaśnienia:
+1. W formularzach można nie uwzgledniać oznaczeń kolorystycznych.
+W yjaśnienia:
+
+2. Pola formularza można rozszerzać w zależności od potrzeb. Do formularza papierowego można dołączyć załączniki zawierające informacje, których nie można było zamieścić w formularzu.
+1. W formularzach można nie uwzgledniać oznaczeń kolorystycznych.
+2. Pola formularza można rozszerzać w zależności od potrzeb. Do formularza papierowego można dołączyć załączniki zawierające informacje, których nie można było zamieścić w formularzu.
+
+Dziennik Ustaw
+
+Poz. 1316
+Załącznik
+Załącznik
+nr 2 nr 2
+
+WZÓR
+WZÓR
+…………………………………………..
+(miejscowość, data)
+
+...............................................................
+(imię i nazwisko / nazwa
+wykonawcy prac geodezyjnych)
+
+...............................................................
+(adres)
+
+...............................................................
+(numer telefonu, adres poczty elektronicznej)
+
+……….……..……..……….….…………………
+…………….………….……..……………………
+(nazwa organu, do którego zostały zgłoszone prace geodezyjne)
+
+ZAWIADOMIENIE
+o przekazaniu wyników zgłoszonych prac geodezyjnych
+Zawiadamiam, że prace geodezyjne objęte zgłoszeniem o identyfikatorze: …………………
+zostały wykonane1:
+
+w całości
+
+w części dotyczącej …………………………………………………………………
+
+W załączeniu przekazuję wyniki zgłoszonych prac geodezyjnych w postaci:
+– zbiorów danych należących do zakresu baz danych2:
+ EGiB,
+ GESUT,
+ BDOT500,
+– dokumentów wymaganych zgodnie z przepisami wydanymi na podstawie art. 19 ust. 1
+pkt 11 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne (Dz. U.
+z 2020 r. poz. 276, 284, 782 i 1086) lub ich uwierzytelnionych kopii.
+Wyniki zgłoszonych prac geodezyjnych zostały skompletowane w postaci operatu
+technicznego.
+
+……………………………….…….
+(podpis wykonawcy prac geodezyjnych)
+
+Należy zaznaczyć jedną pozycję.
+Należy zaznaczyć bazy danych, które podlegają aktualizacji.
+
+Dziennik Ustaw
+
+ZałącznikPoz.
+nr 1316
+
+Załącznik nr 3
+
+Załącznik nr 3
+
+WZÓR
+WZÓR
+
+WZÓR
+……………………………………………………………….
+(nazwa organu, do którego zostały zgłoszone prace geodezyjne)
+
+……………………………………………………………….
+……………………………………………………………….
+(nazwa organu,
+do którego
+zostały prac
+zgłoszone
+prace geodezyjne)
+(identyfikator
+zgłoszenia
+geodezyjnych)
+
+……………………………………………………………….
+(identyfikator zgłoszenia prac geodezyjnych)
+
+PROTOKÓŁ NR ……………
+weryfikacji wyników zgłoszonych prac geodezyjnych
+PROTOKÓŁ NR ……………
+weryfikacji wyników zgłoszonych prac geodezyjnych
+1. Data otrzymania zawiadomienia o przekazaniu wyników zgłoszonych prac geodezyjnych:
+........................................................................................................................................................
+1. Data otrzymania zawiadomienia o przekazaniu wyników zgłoszonych prac geodezyjnych:
+........................................................................................................................................................
+2. Osoba
+dokonująca weryfikacji: .....................................................................................................
+(imię i nazwisko, stanowisko służbowe)
+
+2. Osoba dokonująca weryfikacji: .....................................................................................................
+3. Imię i nazwisko / nazwa wykonawcy prac geodezyjnych:
+...........................................................
+(imię i nazwisko,
+stanowisko służbowe)
+........................................................................................................................................................
+3. Imię i nazwisko / nazwa wykonawcy prac geodezyjnych: ...........................................................
+........................................................................................................................................................
+4. Kierownik
+prac geodezyjnych: .....................................................................................................
+(imię i nazwisko, numer uprawnień zawodowych)
+
+4. Kierownik prac geodezyjnych: .....................................................................................................
+5. Wynik weryfikacji zgodności z obowiązującymi
+przepisami
+prawa
+z zakresu geodezji
+(imię i nazwisko,
+numer uprawnień
+zawodowych)
+i kartografii, w szczególności dotyczącymi kompletności przekazanych wyników:
+5. Wynik weryfikacji zgodności z obowiązującymi przepisami prawa z zakresu geodezji
+ pozytywny
+i kartografii, w szczególności dotyczącymi kompletności przekazanych wyników:
+ negatywny – stwierdzam następujące braki w przekazanej dokumentacji:
+ pozytywny
+
+ Informacja
+negatywnyo –zakresie
+stwierdzam
+następujące braki w przekazanej
+dokumentacji:
+nieprawidłowości
+Naruszony
+przepis prawa
+Informacja o zakresie nieprawidłowości
+
+Naruszony przepis prawa
+
+Dziennik Ustaw
+
+Poz. 1316
+
+6. Wynik weryfikacji zgodności z obowiązującymi przepisami prawa z zakresu geodezji
+i kartografii, w szczególności dotyczącymi wykonywania pomiarów, o których mowa
+w art. 2 pkt 1 lit. a ustawy1, oraz opracowywania wyników tych pomiarów:
+
+pozytywny
+
+negatywny – stwierdzam następujące naruszenia przepisów prawa:
+
+Informacja o zakresie nieprawidłowości
+
+Naruszony przepis prawa
+
+7. Wynik weryfikacji spójności przekazywanych zbiorów danych z bazami danych
+prowadzonymi przez ten organ:
+
+pozytywny
+
+negatywny – stwierdzam następujące błędy w przekazanych zbiorach danych:
+………..………………………………………………………………………………
+………..………………………………………………………………………………
+
+8. Ostateczny wynik weryfikacji prac operatu technicznego przekazanego przez wykonawcę
+uwzględniający wyniki cząstkowe opisane w pkt 5–7:
+
+pozytywny2
+
+negatywny
+
+9. Informacje dodatkowe3:
+…..………………………………………………………………………………………………
+………..…………………………………………………………………………………………
+10. Protokół sporządzono w dwóch jednobrzmiących egzemplarzach, z których jeden egzemplarz
+otrzymuje wykonawca prac geodezyjnych4.
+
+.................................................................................
+(data i podpis organu lub osoby upoważnionej przez organ)
+
+Ustawa z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne (Dz. U. z 2020 r. poz. 276, 284, 782 i 1086).
+Wynik pozytywny może być uzyskany pod warunkiem uzyskania pozytywnych ocen w każdym z punktów od 5 do 7.
+Przez informacje dodatkowe należy rozumieć w szczególności informacje o tym, że protokół zawiera wyniki weryfikacji usunięcia nieprawidłowości stwierdzonych we wcześniejszym protokole weryfikacji.
+Obowiązek sporządzania dwóch egzemplarzy nie dotyczy protokołu w postaci dokumentu elektronicznego.

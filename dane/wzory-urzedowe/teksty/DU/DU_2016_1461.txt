@@ -1,0 +1,68 @@
+ŹRÓDŁO: Dz.U. 2016 poz. 1461 (ELI DU/2016/1461) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2016/1461/text.pdf
+SHA-256 PDF: 0cb1bf5154c958d06c660fb77a3a20bee8f6e5d676236018c0ca805a57e48d6f
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2016/1461; wzory_urzedowe.py sprawdz --online)
+
+Marek Głuch
+
+DZIENNIK USTAW
+
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 14 września 2016 r.
+Poz. 1461
+
+ROZPORZĄDZENIE
+MINISTRA SKARBU PAŃSTWA 1)
+
+z dnia 9 września 2016 r.
+
+w sprawie określenia wzoru oświadczenia o przyjęciu obowiązku kształtowania w spółce wynagrodzeń członków
+organu zarządzającego
+Na podstawie art. 3 ust. 3 ustawy z dnia 9 czerwca 2016 r. o zasadach kształtowania wynagrodzeń osób kierujących
+niektórymi spółkami (Dz. U. poz. 1202) zarządza się, co następuje:
+§ 1. Określa się wzór oświadczenia o przyjęciu obowiązku kształtowania w spółce wynagrodzeń członków organu
+zarządzającego zgodnie z ustawą z dnia 9 czerwca 2016 r. o zasadach kształtowania wynagrodzeń osób kierujących niektórymi spółkami, stanowiący załącznik do rozporządzenia.
+
+§ 2. Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia.
+
+Minister Skarbu Państwa: wz. M. Wild
+
+Minister Skarbu Państwa kieruje działem administracji rządowej – Skarb Państwa, na podstawie § 1 ust. 2 rozporządzenia Prezesa
+Rady Ministrów z dnia 17 listopada 2015 r. w sprawie szczegółowego zakresu działania Ministra Skarbu Państwa (Dz. U. poz. 1902).
+
+Dziennik Ustaw
+
+Załącznik do rozporządzenia Ministra Skarbu Państwa
+Poz. 1461
+z dnia 9 września 2016 r. (poz. ……)
+
+WZÓR
+WZÓR
+
+Załącznik do rozporządzenia Ministra Skarbu
+Państwa z dnia 9 września 2016 r. (poz. 1461)
+
+OŚWIADCZENIE
+
+Ja niżej podpisany (a):
+
+imię, nazwisko: ………………………………….………………………………………………….
+
+PESEL: …………………………………………………………………………….……………….
+
+adres zamieszkania: …………………………………………………………………………..…….
+kandydat na członka organu nadzorczego w spółce …………………………………………….…
+(firma i siedziba spółki)
+………………………………………………………………………………………………………
+wskazany przez ……………………………………………………………………………………..
+(podmiot uprawniony do wykonywania praw udziałowych w spółce)
+
+………………………………………………………………………………………………………
+
+oświadczam, że przyjmuję obowiązek kształtowania w spółce wynagrodzeń członków organu
+zarządzającego zgodnie z ustawą z dnia 9 czerwca 2016 r. o zasadach kształtowania
+wynagrodzeń osób kierujących niektórymi spółkami (Dz. U. poz. 1202).
+
+…...……………………………………
+(data oraz podpis kandydata)

@@ -1,0 +1,110 @@
+ŹRÓDŁO: Dz.U. 2016 poz. 480 (ELI DU/2016/480) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2016/480/text.pdf
+SHA-256 PDF: fb70f2116d609a826db6822d5904f9088e8e01bd0e9ec6e36df58b6caff07ccb
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2016/480; wzory_urzedowe.py sprawdz --online)
+
+Marek Głuch
+
+DZIENNIK USTAW
+
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 11 kwietnia 2016 r.
+Poz. 480
+
+Rozporządzenie
+Ministra Cyfryzacji 1)
+
+z dnia 30 marca 2016 r.
+
+w sprawie wzoru formularza do przekazywania informacji dotyczących liczby naruszeń przepisów ruchu
+drogowego, w związku z którymi składano zapytania za pośrednictwem Krajowego Punktu Kontaktowego,
+oraz liczby wypadków śmiertelnych z udziałem pojazdów zarejestrowanych w innych państwach członkowskich
+Unii Europejskiej
+Na podstawie art. 80r ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym (Dz. U. z 2012 r. poz. 1137, z późn.
+zm.2)) zarządza się, co następuje:
+
+§ 1. Wzór formularza do przekazywania przez krajowe podmioty uprawnione, o których mowa w art. 80k ust. 4 ustawy
+z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym, ministrowi właściwemu do spraw informatyzacji informacji, o których mowa w art. 80p ust. 1 pkt 2 i 3 tej ustawy, jest określony w załączniku do rozporządzenia.
+§ 2. Traci moc rozporządzenie Ministra Spraw Wewnętrznych z dnia 29 kwietnia 2014 r. w sprawie wzoru formularza
+do przekazywania informacji dotyczących naruszeń, w związku z którymi składano zapytania za pośrednictwem Krajowego
+Punktu Kontaktowego (Dz. U. poz. 561).
+
+§ 3. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.
+
+Minister Cyfryzacji: A. Streżyńska
+
+Minister Cyfryzacji kieruje działem administracji rządowej – informatyzacja, na podstawie § 1 ust. 2 rozporządzenia Prezesa Rady
+Ministrów z dnia 17 listopada 2015 r. w sprawie szczegółowego zakresu działania Ministra Cyfryzacji (Dz. U. poz. 1910 i 2090).
+Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2012 r. poz. 1448, z 2013 r. poz. 700, 991, 1446 i 1611,
+z 2014 r. poz. 312, 486, 529, 768, 822 i 970, z 2015 r. poz. 211, 541, 591, 933, 1038, 1045, 1273, 1326, 1335, 1830, 1844, 1893, 2183
+i 2281 oraz z 2016 r. poz. 266 i 352.
+
+Dziennik Ustaw
+
+Poz. 480
+
+WZÓR
+
+WZÓR
+
+Cyfryzacji
+Załącznik do rozporządzenia Załącznik
+Ministrado rozporządzenia
+Cyfryzacji z Ministra
+dnia 30
+z dnia 30 marca 2016 r. (poz. 480)
+marca 2016 r. (poz. ...)
+
+Formularz do przekazywania informacji dotyczących liczby naruszeń przepisów ruchu drogowego,
+w związku z którymi składano zapytania za pośrednictwem Krajowego Punktu Kontaktowego, oraz
+liczby wypadków śmiertelnych z udziałem pojazdów zarejestrowanych w innych państwach
+członkowskich Unii Europejskiej
+1. Okres, za który informacje są przekazywane:
+od (rrrr)
+
+do (rrrr)
+
+nazwa podmiotu
+Adres
+ulica
+kod pocztowy
+gmina
+e-mail
+
+2. Krajowy podmiot uprawniony przekazujący informacje:
+
+nr domu
+
+nr lokalu
+
+miejscowość
+
+województwo
+
+3. Naruszenia przepisów ruchu drogowego związane z (należy podać liczbę przy każdym rodzaju
+naruszeń):
+niestosowaniem się do ograniczenia prędkości
+
+niedopełnieniem obowiązku korzystania z pasów bezpieczeństwa lub przewożenia dziecka
+w foteliku bezpieczeństwa dla dziecka lub innym urządzeniu przytrzymującym dla dzieci
+
+niestosowaniem się do sygnałów świetlnych lub znaków nakazujących zatrzymanie pojazdu
+
+prowadzeniem pojazdu po użyciu alkoholu albo w stanie nietrzeźwości
+
+prowadzeniem pojazdu po użyciu lub pod wpływem środków odurzających
+
+niedopełnieniem obowiązku używania w czasie jazdy kasków ochronnych
+
+wykorzystywaniem drogi lub poszczególnych jej części w sposób niezgodny
+z przeznaczeniem
+
+korzystaniem podczas jazdy z telefonu wymagającego trzymania słuchawki lub mikrofonu
+w ręku
+
+4. Liczba naruszeń przepisów ruchu drogowego ujawnionych przy pomocy urządzeń rejestrujących:
+5. Liczba naruszeń przepisów ruchu drogowego, w związku z którymi wysłano zawiadomienie
+o popełnieniu naruszenia:
+6. Liczba wypadków śmiertelnych z udziałem pojazdów zarejestrowanych w innych państwach
+członkowskich Unii Europejskiej:

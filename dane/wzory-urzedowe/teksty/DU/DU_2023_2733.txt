@@ -1,0 +1,127 @@
+ŹRÓDŁO: Dz.U. 2023 poz. 2733 (ELI DU/2023/2733) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2023/2733/text.pdf
+SHA-256 PDF: abd40f53a7045c8f2e9aad1c88f81ea81eec2a43ff55cdcfcbcff8b7c7e9d6e8
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2023/2733; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 20 grudnia 2023 r.
+Poz. 2733
+ROZPORZĄDZENIE
+MINISTRA ZDROWIA 1)
+z dnia 6 grudnia 2023 r.
+w sprawie wzorów karty urodzenia i karty martwego urodzenia
+Na podstawie art. 54 ust. 5 ustawy z dnia 28 listopada 2014 r. – Prawo o aktach stanu cywilnego (Dz. U. z 2023 r.
+poz. 1378 i 1615) zarządza się, co następuje:
+§ 1. 1. Wzór karty urodzenia jest określony w załączniku nr 1 do rozporządzenia.
+2. Wzór karty martwego urodzenia jest określony w załączniku nr 2 do rozporządzenia.
+§ 2. Karty urodzenia i karty martwego urodzenia wydane przed dniem wejścia w życie rozporządzenia zachowują ważność.
+§ 3. Rozporządzenie wchodzi w życie z dniem 1 stycznia 2024 r.2)
+Minister Zdrowia: E. Krajewska
+
+Minister Zdrowia kieruje działem administracji rządowej – zdrowie, na podstawie § 1 ust. 2 rozporządzenia Prezesa Rady Ministrów
+z dnia 28 listopada 2023 r. w sprawie szczegółowego zakresu działania Ministra Zdrowia (Dz. U. poz. 2587).
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Zdrowia z dnia 15 lipca 2021 r. w sprawie wzorów karty
+urodzenia i karty martwego urodzenia (Dz. U. poz. 1421), które traci moc z dniem 1 stycznia 2024 r.
+
+Załączniki
+– 2 – do rozporządzenia Ministra Zdrowia Poz. 2733
+z dnia 6 grudnia 2023 r. (Dz. U. poz. …)
+
+Dziennik Ustaw
+
+Załączniki do rozporządzenia Ministra Zdrowia
+z dnia 6 grudnia
+2023 r. (Dz. U.
+Załącznik
+nrpoz.
+1 2733)
+
+Załącznik nr 1
+
+WZÓR
+
+WZÓR
+
+Oznaczenie podmiotu
+wykonującego działalność leczniczą
+…………………………………………………….
+
+Karta urodzenia
+
+Dane matki dziecka:
+
+1. Nazwisko …………………………………………………………………………………
+2. Imię (imiona) …………………………………………………………………………….
+3. Nazwisko rodowe ………………………………………………………………………..
+4. Data urodzenia (dd-mm-rrrr) …………………………………………………………….
+5. Miejsce urodzenia ………………………………………………………………………...
+6. Numer PESEL1)
+
+Miejsce, data i godzina urodzenia dziecka:
+
+III.
+
+Płeć dziecka:
+
+w ……………………………
+
+męska □ żeńska □
+
+Pouczenie:
+Karta urodzenia jest przekazywana kierownikowi urzędu stanu cywilnego w terminie 3 dni od dnia jej
+sporządzenia na piśmie utrwalonym w postaci elektronicznej, opatrzonym kwalifikowanym podpisem
+elektronicznym albo podpisem osobistym.
+
+
+
+Numer PESEL wpisuje się, jeżeli został nadany.
+
+Załącznik nr 2
+
+Dziennik Ustaw
+
+Poz. 2733
+
+WZÓR
+
+Załącznik nr 2
+
+WZÓR
+
+Oznaczenie podmiotu
+wykonującego działalność leczniczą
+…………………………………………………….
+
+Karta martwego urodzenia
+
+Dane matki dziecka:
+
+1. Nazwisko …………………………………………………………………………………
+2. Imię (imiona) ……………………………………………………………………………..
+3. Nazwisko rodowe ………………………………….…………………………………...
+4. Data urodzenia (dd-mm-rrrr) …………………………………………………………….
+5. Miejsce urodzenia ………………………………………………………………………..
+6. Numer PESEL1)
+
+Miejsce, data i godzina urodzenia dziecka:
+
+III.
+
+Płeć dziecka:
+
+w ………………………
+
+męska □ żeńska □
+
+Dokument wystawiony dla dziecka, które urodziło się martwe.
+
+Pouczenie:
+Karta martwego urodzenia jest przekazywana kierownikowi urzędu stanu cywilnego w terminie jednego dnia od
+dnia jej sporządzenia na piśmie utrwalonym w postaci elektronicznej, opatrzonym kwalifikowanym podpisem
+elektronicznym albo podpisem osobistym.
+
+
+
+Numer PESEL wpisuje się, jeżeli został nadany.

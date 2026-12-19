@@ -1,0 +1,139 @@
+ŹRÓDŁO: Dz.U. 2021 poz. 199 (ELI DU/2021/199) - tekst jednolity; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2021/199/text.pdf
+SHA-256 PDF: 6f69a6eb41c79330f8259ceffe4006ccfd43a920d57acfc8cdcb6c156b7614e5
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2021/199; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 29 stycznia 2021 r.
+Poz. 199
+OBWIESZCZENIE
+ministrA ZDROWIA
+z dnia 20 stycznia 2021 r.
+w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Zdrowia w sprawie formy opieki medycznej
+nad kobietą w ciąży, uprawniającej do dodatku z tytułu urodzenia dziecka oraz wzoru zaświadczenia
+potwierdzającego pozostawanie pod tą opieką
+1. Na podstawie art. 16 ust. 3 ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych
+aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst rozporządzenia Ministra Zdrowia z dnia 14 września 2010 r. w sprawie formy opieki medycznej nad kobietą w ciąży, uprawniającej do dodatku z tytułu urodzenia dziecka oraz wzoru zaświadczenia potwierdzającego pozostawanie pod tą opieką (Dz. U.
+poz. 1234), z uwzględnieniem zmian wprowadzonych rozporządzeniem Ministra Zdrowia z dnia 30 października 2019 r.
+zmieniającym rozporządzenie w sprawie formy opieki medycznej nad kobietą w ciąży, uprawniającej do dodatku z tytułu
+urodzenia dziecka oraz wzoru zaświadczenia potwierdzającego pozostawanie pod tą opieką (Dz. U. poz. 2229).
+2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity rozporządzenia nie obejmuje § 2 i § 3 rozporządzenia Ministra Zdrowia z dnia 30 października 2019 r. zmieniającego rozporządzenie w sprawie formy opieki medycznej
+nad kobietą w ciąży, uprawniającej do dodatku z tytułu urodzenia dziecka oraz wzoru zaświadczenia potwierdzającego pozostawanie pod tą opieką (Dz. U. poz. 2229), które stanowią:
+„§ 2. Zaświadczenia potwierdzające pozostawanie kobiety pod opieką medyczną nie później niż od 10. tygodnia
+ciąży do porodu, uprawniającą do dodatku z tytułu urodzenia dziecka wydane przed dniem wejścia w życie rozporządzenia zachowują ważność przez okres, na jaki zostały wydane.
+§ 3. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.”.
+Minister Zdrowia: A. Niedzielski
+
+Dziennik Ustaw
+
+– 2 –
+
+Poz. 199
+Załącznik do obwieszczenia Ministra Zdrowia
+z dnia 20 stycznia 2021 r. (poz. 199)
+
+ROZPORZĄDZENIE
+MINISTRA ZDROWIA 1)
+z dnia 14 września 2010 r.
+w sprawie formy opieki medycznej nad kobietą w ciąży, uprawniającej do dodatku z tytułu urodzenia dziecka
+oraz wzoru zaświadczenia potwierdzającego pozostawanie pod tą opieką
+Na podstawie art. 9 ust. 8 ustawy z dnia 28 listopada 2003 r. o świadczeniach rodzinnych (Dz. U. z 2020 r. poz. 111)
+zarządza się, co następuje:
+§ 1. Rozporządzenie określa:
+
+formę opieki medycznej sprawowanej nad kobietą nie później niż od 10. tygodnia ciąży do porodu, uprawniającej do
+dodatku z tytułu urodzenia dziecka;
+
+wzór zaświadczenia lekarskiego lub wystawionego przez położną, potwierdzającego pozostawanie kobiety pod opieką
+medyczną, o której mowa w pkt 1.
+
+§ 2. 1. Formą opieki medycznej, o której mowa w § 1 pkt 1, są świadczenia zdrowotne udzielane w związku z ciążą
+w ramach:
+
+podstawowej opieki zdrowotnej;
+
+ambulatoryjnych świadczeń specjalistycznych;
+
+leczenia szpitalnego.
+2. Świadczenia zdrowotne, o których mowa w ust. 1, są udzielane kobiecie co najmniej raz w każdym trymestrze ciąży.
+3. Wzór zaświadczenia, o którym mowa w § 1 pkt 2, jest określony w załączniku do rozporządzenia.
+§ 3. Rozporządzenie wchodzi w życie z dniem 1 stycznia 2012 r.2)
+
+Minister Zdrowia kieruje działem administracji rządowej – zdrowie, na podstawie § 1 ust. 2 rozporządzenia Prezesa Rady Ministrów
+z dnia 27 sierpnia 2020 r. w sprawie szczegółowego zakresu działania Ministra Zdrowia (Dz. U. poz. 1470 i 1541).
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Zdrowia z dnia 18 listopada 2009 r. w sprawie formy opieki
+medycznej nad kobietą w ciąży, uprawniającej do dodatku z tytułu urodzenia dziecka (Dz. U. poz. 1305), które utraciło moc z dniem
+31 marca 2010 r. w związku z wejściem w życie ustawy z dnia 5 marca 2010 r. o zmianie ustawy o świadczeniach rodzinnych oraz
+ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (Dz. U. poz. 301).
+
+Dziennik Ustaw
+
+– 3 –
+
+Poz. 199
+Załącznik do rozporządzenia Ministra Zdrowia
+
+Załącznik
+rozporządzenia
+Ministra
+z dniado
+14 września
+2010 r.3)
+Zdrowia z dnia 14 września 2010 r.3)
+WZÓR
+WZÓR
+
+...............................................................
+
+......................., dnia .......... .... r.
+
+(pieczątka podmiotu leczniczego/
+praktyki lekarskiej/praktyki położnej
+albo nazwa (firma) tego podmiotu/praktyki1))
+
+ZAŚWIADCZENIE
+lekarskie/wystawione przez położną1)
+potwierdzające pozostawanie kobiety pod opieką medyczną nie później niż od
+10. tygodnia ciąży do porodu, uprawniającą do dodatku z tytułu urodzenia dziecka2)
+
+Pani ...................................................................................................................................................,
+(imię i nazwisko)
+
+numer PESEL lub nazwa i numer dokumentu potwierdzającego tożsamość3)
+...........................................................................................................................................................,
+zamieszkała: ......................................................................................................................................
+(adres zamieszkania)
+
+pozostawała pod opieką medyczną od ................................................. tygodnia ciąży do porodu.
+Terminy udzielenia świadczeń zdrowotnych4):
+1) pierwszy trymestr ciąży – ................................................
+2) drugi trymestr ciąży – ......................................................
+3) trzeci trymestr ciąży – ......................................................
+
+................................................................
+(podpis, imię i nazwisko, tytuł zawodowy
+oraz numer prawa wykonywania zawodu
+lekarza/położnej1))
+
+_________________________
+
+Niepotrzebne skreślić. Imię i nazwisko, tytuł zawodowy oraz numer prawa wykonywania zawodu mogą być
+naniesione także w formie pieczątki, nadruku lub naklejki.
+Niniejsze zaświadczenie zgodnie z art. 15b ust. 6 ustawy z dnia 28 listopada 2003 r. o świadczeniach rodzinnych
+(Dz. U. z 2020 r. poz. 111) stanowi także podstawę uzyskania jednorazowej zapomogi z tytułu urodzenia się żywego
+dziecka.
+W przypadku kobiety nieposiadającej numeru PESEL.
+Należy wpisać termin udzielonego jednego świadczenia zdrowotnego w każdym trymestrze ciąży.
+
+Ze zmianami
+wprowadzonymi przez § 1 rozporządzenia Ministra Zdrowia z dnia 30 października 2019 r. zmieniającego rozporzą3)
+Ze zmianami
+wprowadzonymi przez § 1 rozporządzenia Ministra Zdrowia z dnia 30 października 2019 r.
+dzenie w sprawie formy opieki medycznej nad kobietą w ciąży, uprawniającej do dodatku z tytułu urodzenia dziecka oraz wzoru
+zmieniającego rozporządzenie w sprawie formy opieki medycznej nad kobietą w ciąży, uprawniającej do dodatku
+zaświadczenia potwierdzającego pozostawanie pod tą opieką (Dz. U. poz. 2229), które weszło w życie z dniem 30 listopada 2019 r.
+
+z tytułu urodzenia dziecka oraz wzoru zaświadczenia potwierdzającego pozostawanie pod tą opieką (Dz. U. poz.
+2229), które weszło w życie z dniem 30 listopada 2019 r.

@@ -1,0 +1,1504 @@
+ŹRÓDŁO: Dz.U. 2019 poz. 1104 (ELI DU/2019/1104) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2019/1104/text.pdf
+SHA-256 PDF: 09ab2d70cadc8fe6f250a3557b265122d136673c113acf18818b37943e2d92be
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2019/1104; wzory_urzedowe.py sprawdz --online)
+
+Krzysztof Madej
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 14 czerwca 2019 r.
+Poz. 1104
+ROZPORZĄDZENIE
+MINISTRA FINANSÓW 1)
+z dnia 30 maja 2019 r.
+w sprawie wzorów informacji o nieruchomościach i obiektach budowlanych
+oraz deklaracji na podatek od nieruchomości
+Na podstawie art. 6 ust. 13 ustawy z dnia 12 stycznia 1991 r. o podatkach i opłatach lokalnych (Dz. U. z 2018 r.
+poz. 1445, z późn. zm.2)) zarządza się, co następuje:
+§ 1. Określa się wzór:
+
+informacji o nieruchomościach i obiektach budowlanych (IN-1), stanowiący załącznik nr 1 do rozporządzenia;
+
+załącznika do informacji o nieruchomościach i obiektach budowlanych – dane o przedmiotach opodatkowania podlegających opodatkowaniu (ZIN-1), stanowiący załącznik nr 2 do rozporządzenia;
+
+załącznika do informacji o nieruchomościach i obiektach budowlanych – dane o przedmiotach opodatkowania zwolnionych z opodatkowania (ZIN-2), stanowiący załącznik nr 3 do rozporządzenia;
+
+załącznika do informacji o nieruchomościach i obiektach budowlanych – dane pozostałych podatników (ZIN-3), stanowiący załącznik nr 4 do rozporządzenia;
+
+deklaracji na podatek od nieruchomości (DN-1), stanowiący załącznik nr 5 do rozporządzenia;
+
+załącznika do deklaracji na podatek od nieruchomości – dane o przedmiotach opodatkowania podlegających opodatkowaniu (ZDN-1), stanowiący załącznik nr 6 do rozporządzenia;
+
+załącznika do deklaracji na podatek od nieruchomości – dane o przedmiotach opodatkowania zwolnionych z opodatkowania (ZDN-2), stanowiący załącznik nr 7 do rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie z dniem 1 lipca 2019 r.
+Minister Finansów: T. Czerwińska
+
+Minister Finansów kieruje działem administracji rządowej – finanse publiczne, na podstawie § 1 ust. 2 pkt 2 rozporządzenia Prezesa
+Rady Ministrów z dnia 10 stycznia 2018 r. w sprawie szczegółowego zakresu działania Ministra Finansów (Dz. U. poz. 92).
+Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2018 r. poz. 1588, 1669, 1693, 1722, 2073 i 2244 oraz
+z 2019 r. poz. 534.
+
+Dziennik Ustaw
+
+Poz. 1104
+Załączniki do rozporządzenia Ministra Finansów
+z dnia 30 maja 2019 r. (poz. 1104)
+
+Załącznik nr 1
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+1. Identyfikator podatkowy NIP/numer PESEL (niepotrzebne skreślić)1)
+
+2. Nr dokumentu
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+IN-1
+INFORMACJA O NIERUCHOMOŚCIACH I OBIEKTACH BUDOWLANYCH
+
+Podstawa prawna:
+Składający:
+Termin składania:
+Miejsce składania:
+
+Art. 6 ust. 6 i 10 ustawy z dnia 12 stycznia 1991 r. o podatkach i opłatach lokalnych (Dz. U. z 2018 r. poz. 1445, z późn. zm.),
+zwanej dalej „ustawą”.
+Osoby fizyczne będące właścicielami nieruchomości lub obiektów budowlanych, posiadaczami samoistnymi nieruchomości
+lub obiektów budowlanych, użytkownikami wieczystymi gruntów, posiadaczami nieruchomości lub ich części albo obiektów
+budowlanych lub ich części, stanowiących własność Skarbu Państwa lub jednostki samorządu terytorialnego.
+W terminie 14 dni od dnia wystąpienia okoliczności uzasadniających powstanie albo wygaśnięcie obowiązku podatkowego
+lub od dnia zaistnienia zdarzenia mającego wpływ na wysokość opodatkowania, o którym mowa w art. 6 ust. 3 ustawy.
+Organ podatkowy właściwy ze względu na miejsce położenia przedmiotów opodatkowania.
+
+A. MIEJSCE I CEL SKŁADANIA INFORMACJI
+3. Nazwa i adres siedziby organu podatkowego
+4. Cel złożenia formularza (zaznaczyć właściwy kwadrat):
+
+❑1. złożenie informacji
+
+❑2. korekta informacji
+
+5. Okres – od którego informacja obowiązuje
+(miesiąc - rok) └────┴────┘-└────┴────┴────┴────┘
+
+B. PODMIOT ZOBOWIĄZANY DO ZŁOŻENIA INFORMACJI
+6. Rodzaj podmiotu (zaznaczyć właściwy kwadrat):
+
+❑1. właściciel, użytkownik wieczysty lub posiadacz ❑2. współwłaściciel, współużytkownik wieczysty lub współposiadacz
+
+C. DANE PODATNIKA
+C.1. DANE IDENTYFIKACYJNE
+7. Nazwisko
+
+8. Pierwsze imię
+
+9. Identyfikator REGON (w przypadku osób fizycznych REGON podaje się, o ile został nadany)
+└────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+Pola 10, 11, 12 wypełnia osoba fizyczna w przypadku, gdy numer PESEL nie został nadany.
+10. Data urodzenia (dzień - miesiąc - rok)
+
+11. Imię ojca
+
+12. Imię matki
+
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+C.2. ADRES ZAMIESZKANIA
+13. Kraj
+16. Gmina
+
+14. Województwo
+
+15. Powiat
+
+17. Ulica
+
+20. Miejscowość
+
+18. Nr domu
+
+19. Nr lokalu
+
+21. Kod pocztowy
+
+C.3. ADRES DO DORĘCZEŃ Należy wypełnić tylko wówczas, gdy adres do doręczeń jest inny niż w części C.2.
+22. Kraj
+25. Gmina
+29. Miejscowość
+
+23. Województwo
+
+24. Powiat
+
+26. Ulica
+
+27. Nr domu
+
+28. Nr lokalu
+
+30. Kod pocztowy
+
+IN-1(1)
+
+Dziennik Ustaw
+
+Poz. 1104
+
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+D. DANE O PRZEDMIOTACH OPODATKOWANIA PODLEGAJĄCYCH OPODATKOWANIU
+D.1. GRUNTY
+
+Powierzchnia w m2 / ha3)
+Związane z prowadzeniem działalności gospodarczej, bez względu na sposób zakwalifikowania w ewidencji gruntów
+i budynków
+
+Pod wodami powierzchniowymi stojącymi lub wodami powierzchniowymi płynącymi jezior i zbiorników sztucznych
+
+Pozostałe, w tym zajęte na prowadzenie odpłatnej statutowej działalności pożytku publicznego przez organizacje
+pożytku publicznego
+
+Niezabudowane objęte obszarem rewitalizacji, o którym mowa w ustawie z dnia 9 października 2015 r. o rewitalizacji 34.
+(Dz. U. z 2018 r. poz. 1398, z późn. zm.), i położone na terenach, dla których miejscowy plan zagospodarowania
+przestrzennego przewiduje przeznaczenie pod zabudowę mieszkaniową, usługową albo zabudowę o przeznaczeniu
+mieszanym obejmującym wyłącznie te rodzaje zabudowy, jeżeli od dnia wejścia w życie tego planu w odniesieniu do
+tych gruntów upłynął okres 4 lat, a w tym czasie nie zakończono budowy zgodnie z przepisami prawa budowlanego
+
+D.1.1. INNE GRUNTY (1) Należy wypełnić tylko dla rodzajów przedmiotów opodatkowania innych niż określone w części D.1. Podać
+nazwę rodzaju przedmiotu opodatkowania lub jednostkę redakcyjną - zgodnie z uchwałą rady gminy.
+35. Rodzaj przedmiotu opodatkowania
+
+37. Rodzaj przedmiotu opodatkowania
+
+D.1.2. INNE GRUNTY (2) Należy wypełnić tylko dla rodzajów przedmiotów opodatkowania innych niż określone w części D.1. Podać
+nazwę rodzaju przedmiotu opodatkowania lub jednostkę redakcyjną - zgodnie z uchwałą rady gminy.
+35. Rodzaj przedmiotu opodatkowania
+
+37. Rodzaj przedmiotu opodatkowania
+
+D.2. BUDYNKI LUB ICH CZĘŚCI Do powierzchni użytkowej budynku lub jego części zalicza się powierzchnię mierzoną po
+
+wewnętrznej długości ścian na wszystkich kondygnacjach, z wyjątkiem powierzchni klatek schodowych oraz szybów dźwigowych; za
+kondygnację uważa się również garaże podziemne, piwnice, sutereny i poddasza użytkowe.
+Powierzchnię pomieszczeń lub ich części oraz część kondygnacji o wysokości w świetle od 1,40 m do 2,20 m zalicza się do powierzchni
+użytkowej budynku w 50%, a jeżeli wysokość jest mniejsza niż 1,40 m, powierzchnię tę pomija się.
+Powierzchnia użytkowa w m2
+
+Budynki mieszkalne - ogółem
+
+w tym kondygnacji
+o wysokości:
+
+- od 1,40 do 2,20 m
+
+- powyżej 2,20 m
+
+Związane z prowadzeniem działalności gospodarczej oraz budynki mieszkalne lub ich części zajęte na prowadzenie
+działalności gospodarczej - ogółem
+
+w tym kondygnacji
+o wysokości:
+
+- od 1,40 do 2,20 m
+
+- powyżej 2,20 m
+
+Zajęte na prowadzenie działalności gospodarczej w zakresie obrotu kwalifikowanym materiałem siewnym - ogółem
+
+IN-1(1)
+
+Dziennik Ustaw
+
+Poz. 1104
+
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+w tym kondygnacji
+o wysokości:
+
+- od 1,40 do 2,20 m
+
+- powyżej 2,20 m
+
+Związane z udzielaniem świadczeń zdrowotnych w rozumieniu przepisów o działalności leczniczej, zajęte przez
+podmioty udzielające tych świadczeń - ogółem
+
+w tym kondygnacji
+o wysokości:
+
+- od 1,40 do 2,20 m
+
+- powyżej 2,20 m
+
+Pozostałe, w tym zajęte na prowadzenie odpłatnej statutowej działalności pożytku publicznego przez organizacje
+pożytku publicznego - ogółem
+
+w tym kondygnacji
+o wysokości:
+
+- od 1,40 do 2,20 m
+
+- powyżej 2,20 m
+
+D.2.1. INNE BUDYNKI LUB ICH CZĘŚCI (1) Należy wypełnić tylko dla rodzajów przedmiotów opodatkowania innych niż
+określone w części D.2. Podać nazwę rodzaju przedmiotu opodatkowania lub jednostkę redakcyjną - zgodnie z uchwałą rady gminy.
+54. Rodzaj przedmiotu opodatkowania
+
+w tym kondygnacji
+o wysokości:
+
+- od 1,40 do 2,20 m
+
+- powyżej 2,20 m
+
+58. Rodzaj przedmiotu opodatkowania
+
+w tym kondygnacji
+o wysokości:
+
+- od 1,40 do 2,20 m
+
+- powyżej 2,20 m
+
+D.2.2. INNE BUDYNKI LUB ICH CZĘŚCI (2) Należy wypełnić tylko dla rodzajów przedmiotów opodatkowania innych niż
+określone w części D.2. Podać nazwę rodzaju przedmiotu opodatkowania lub jednostkę redakcyjną - zgodnie z uchwałą rady gminy.
+54. Rodzaj przedmiotu opodatkowania
+
+w tym kondygnacji
+o wysokości:
+
+- od 1,40 do 2,20 m
+
+- powyżej 2,20 m
+
+58. Rodzaj przedmiotu opodatkowania
+
+w tym kondygnacji
+o wysokości:
+
+- od 1,40 do 2,20 m
+
+- powyżej 2,20 m
+
+IN-1(1)
+
+Dziennik Ustaw
+
+Poz. 1104
+
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+D.3. BUDOWLE LUB ICH CZĘŚCI ZWIĄZANE Z PROWADZENIEM DZIAŁALNOŚCI
+GOSPODARCZEJ
+Wartość
+
+(po zaokrągleniu do pełnych złotych)
+
+Budowle
+
+D.3.1. INNE BUDOWLE LUB ICH CZĘŚCI (1) Należy wypełnić tylko dla rodzajów przedmiotów opodatkowania innych niż
+określone w części D.3. Podać nazwę rodzaju przedmiotu opodatkowania lub jednostkę redakcyjną - zgodnie z uchwałą rady gminy.
+63. Rodzaj przedmiotu opodatkowania
+
+D.3.2. INNE BUDOWLE LUB ICH CZĘŚCI (2) Należy wypełnić tylko dla rodzajów przedmiotów opodatkowania innych niż
+określone w części D.3. Podać nazwę rodzaju przedmiotu opodatkowania lub jednostkę redakcyjną - zgodnie z uchwałą rady gminy.
+63. Rodzaj przedmiotu opodatkowania
+
+E. INFORMACJA O ZAŁĄCZNIKACH Informację należy składać wraz z odpowiednimi załącznikami, które stanowią jej integralną
+część.
+
+65. Liczba załączników ZIN-1
+
+66. Liczba załączników ZIN-2
+
+└────┴────┴────┘
+
+└────┴────┴────┘
+
+67. Dołączono załącznik ZIN-3
+
+❑1. tak
+
+❑2. nie
+
+F. DODATKOWE INFORMACJE
+
+Podanie informacji w części F nie jest obowiązkowe.
+
+68. Telefon podatnika / osoby reprezentującej podatnika4)
+
+69. E-mail podatnika / osoby reprezentującej podatnika4)
+
+70. Inne (np. określenie zdarzenia powodującego obowiązek złożenia informacji lub korekty informacji)
+
+G. PODPIS PODATNIKA (PODATNIKÓW) / OSOBY (OSÓB) REPREZENTUJĄCEJ PODATNIKA
+G.1. PODPIS PODATNIKA (1) / OSOBY REPREZENTUJĄCEJ PODATNIKA (1)4)
+Dotyczy podatnika wskazanego w części C.1.
+71. Pierwsze imię
+
+72. Nazwisko
+
+73. Data wypełnienia (dzień - miesiąc - rok)
+
+74. Podpis podatnika / osoby reprezentującej podatnika
+
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+G.2. PODPIS PODATNIKA (2) / OSOBY REPREZENTUJĄCEJ PODATNIKA (2)4)
+75. Pierwsze imię
+
+76. Nazwisko
+
+77. Data wypełnienia (dzień - miesiąc - rok)
+
+78. Podpis podatnika / osoby reprezentującej podatnika
+
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+G.3. PODPIS PODATNIKA (3) / OSOBY REPREZENTUJĄCEJ PODATNIKA (3)4)
+79. Pierwsze imię
+
+80. Nazwisko
+
+81. Data wypełnienia (dzień - miesiąc - rok)
+
+82. Podpis podatnika / osoby reprezentującej podatnika
+
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+H. ADNOTACJE ORGANU PODATKOWEGO
+83. Uwagi organu podatkowego
+
+IN-1(1)
+
+Dziennik Ustaw
+
+Poz. 1104
+
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+Objaśnienia
+Numer PESEL wpisują podatnicy będący osobami fizycznymi objętymi rejestrem PESEL, nieprowadzący działalności gospodarczej
+lub niebędący zarejestrowanymi podatnikami podatku od towarów i usług. Identyfikator podatkowy NIP wpisują pozostali podatnicy.
+Zgodnie z przepisami Ordynacji podatkowej.
+Powierzchnię w ha należy wykazać wyłącznie dla gruntów pod wodami powierzchniowymi stojącymi lub wodami powierzchniowymi
+płynącymi jezior i zbiorników sztucznych (z dokładnością do czterech miejsc po przecinku).
+Niepotrzebne skreślić.
+
+Pouczenie
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie podatku na uszczuplenie grozi odpowiedzialność przewidziana w Kodeksie karnym
+skarbowym.
+
+IN-1(1)
+
+- DANE O PRZEDMIOTACH OPODATKOWANIA
+PODLEGAJĄCYCH OPODATKOWANIU
+
+5. Pierwsze imię
+
+Nr działki
+
+Powierzchnia w m2 /
+ha3)
+
+Forma władania4)
+
+ZIN-1(1)
+
+Numer PESEL wpisują podatnicy będący osobami fizycznymi objętymi rejestrem PESEL, nieprowadzący działalności gospodarczej lub niebędący zarejestrowanymi podatnikami podatku od towarów i usług.
+Identyfikator podatkowy NIP wpisują pozostali podatnicy.
+Numer obrębu należy podać wraz z numerem arkusza mapy ewidencyjnej w przypadku, gdy działki numerowane są w ramach arkusza mapy.
+Powierzchnię w ha należy wykazać wyłącznie w przypadku gruntów pod wodami powierzchniowymi stojącymi lub wodami powierzchniowymi płynącymi jezior i zbiorników sztucznych (z dokładnością do
+czterech miejsc po przecinku).
+Należy podać jedną z form władania: własność, użytkowanie wieczyste, posiadanie samoistne, posiadanie zależne lub posiadanie bez tytułu prawnego.
+
+Nr obrębu
+(arkusza
+mapy)2)
+
+Nr księgi wieczystej
+(zbioru dokumentów)
+
+Położenie (adres, w tym dzielnica)
+
+└────┴────┴────┘
+
+3. Nr załącznika
+
+Załącznik nr 2
+
+Dziennik Ustaw
+
+B.1. GRUNTY
+
+B. DANE O POSZCZEGÓLNYCH PRZEDMIOTACH OPODATKOWANIA PODLEGAJĄCYCH OPODATKOWANIU
+
+4. Nazwisko
+
+2. Nr dokumentu
+
+ZAŁĄCZNIK DO INFORMACJI O NIERUCHOMOŚCIACH I OBIEKTACH BUDOWLANYCH
+
+A. DANE PODATNIKA WSKAZANEGO W CZĘŚCI C.1 INFORMACJI IN-1
+
+ZIN-1
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+1. Identyfikator podatkowy NIP/numer PESEL (niepotrzebne skreślić)1)
+
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+Załącznik nr 2
+
+Poz. 1104
+
+Nr księgi wieczystej
+(zbioru dokumentów)
+
+Położenie (adres, w tym dzielnica)
+
+Nr obrębu
+(arkusza
+mapy)2)
+
+Nr działki
+
+Nr inwentarzowy
+
+Nazwa budowli
+
+ZIN-1(1)
+
+Położenie (adres, w tym dzielnica)
+
+Nr obrębu
+(arkusza
+mapy)2)
+
+Nr działki
+
+Wartość w zł
+
+Powierzchnia użytkowa
+w m2
+
+Forma władania4)
+
+Forma władania4)
+
+Dziennik Ustaw
+
+B.3. BUDOWLE LUB ICH CZĘŚCI ZWIĄZANE Z PROWADZENIEM DZIAŁALNOŚCI GOSPODARCZEJ
+
+B.2. BUDYNKI LUB ICH CZĘŚCI
+
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+Poz. 1104
+
+- DANE O PRZEDMIOTACH OPODATKOWANIA
+ZWOLNIONYCH Z OPODATKOWANIA
+
+5. Pierwsze imię
+
+Nr obrębu
+(arkusza
+mapy)2)
+
+Nr działki
+
+Powierzchnia w m2 /
+ha3)
+
+Podstawa prawna zwolnienia4)
+
+ZIN-2(1)
+
+1) Numer PESEL wpisują podatnicy będący osobami fizycznymi objętymi rejestrem PESEL, nieprowadzący działalności gospodarczej lub niebędący zarejestrowanymi podatnikami podatku od towarów i usług.
+Identyfikator podatkowy NIP wpisują pozostali podatnicy.
+2) Numer obrębu należy podać wraz z numerem arkusza mapy ewidencyjnej w przypadku, gdy działki numerowane są w ramach arkusza mapy.
+3) Powierzchnię w ha należy wykazać wyłącznie w przypadku gruntów pod wodami powierzchniowymi stojącymi lub wodami powierzchniowymi płynącymi jezior i zbiorników sztucznych (z dokładnością do czterech
+miejsc po przecinku).
+4) Należy podać jednostkę redakcyjną z ustawy lub uchwały rady gminy.
+
+Nr księgi wieczystej
+(zbioru dokumentów)
+
+Położenie (adres, w tym dzielnica)
+
+└────┴────┴────┘
+
+3. Nr załącznika
+
+Załącznik nr 3
+
+Dziennik Ustaw
+
+B.1. GRUNTY
+
+B. DANE O POSZCZEGÓLNYCH PRZEDMIOTACH OPODATKOWANIA ZWOLNIONYCH Z OPODATKOWANIA
+
+4. Nazwisko
+
+2. Nr dokumentu
+
+ZAŁĄCZNIK DO INFORMACJI O NIERUCHOMOŚCIACH I OBIEKTACH BUDOWLANYCH
+
+A. DANE PODATNIKA WSKAZANEGO W CZĘŚCI C.1 INFORMACJI IN-1
+
+ZIN-2
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+1. Identyfikator podatkowy NIP/numer PESEL (niepotrzebne skreślić)1)
+
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+Załącznik nr 3
+
+Poz. 1104
+
+Nr księgi wieczystej
+(zbioru dokumentów)
+
+Położenie (adres, w tym dzielnica)
+
+Nr obrębu
+(arkusza
+mapy)2)
+
+Nr działki
+
+Nr inwentarzowy
+
+Nazwa budowli
+
+ZIN-2(1)
+
+Położenie (adres, w tym dzielnica)
+
+Nr obrębu
+(arkusza
+mapy)2)
+
+Nr działki
+
+Wartość w zł
+
+Powierzchnia użytkowa
+w m2
+
+Podstawa prawna zwolnienia4)
+
+Podstawa prawna zwolnienia4)
+
+Dziennik Ustaw
+
+B.3. BUDOWLE LUB ICH CZĘŚCI ZWIĄZANE Z PROWADZENIEM DZIAŁALNOŚCI GOSPODARCZEJ
+
+B.2. BUDYNKI LUB ICH CZĘŚCI
+
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+– 10 –
+Poz. 1104
+
+Dziennik Ustaw
+
+– 11 –
+
+Poz. 1104
+Załącznik nr 4
+
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+1. Identyfikator podatkowy NIP/numer PESEL (niepotrzebne skreślić)1)
+
+2. Nr dokumentu
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+ZIN-3
+ZAŁĄCZNIK DO INFORMACJI O NIERUCHOMOŚCIACH I OBIEKTACH BUDOWLANYCH
+- DANE POZOSTAŁYCH PODATNIKÓW
+A. DANE PODATNIKA WSKAZANEGO W CZĘŚCI C.1 INFORMACJI IN-1
+3. Nazwisko
+
+4. Pierwsze imię
+
+B. DANE IDENTYFIKACYJNE PODATNIKA WSKAZANEGO W CZĘŚCI G.2 INFORMACJI IN-1
+5. Nazwisko
+
+6. Pierwsze imię
+
+7. Identyfikator podatkowy NIP1)
+
+8. Numer PESEL1)
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+9. Identyfikator REGON (w przypadku osób fizycznych REGON podaje się, o ile został nadany)
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+Pola 10, 11, 12 wypełnia osoba fizyczna w przypadku, gdy numer PESEL nie został nadany.
+10. Data urodzenia (dzień-miesiąc-rok)
+
+11. Imię ojca
+
+12. Imię matki
+
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+B.1. ADRES ZAMIESZKANIA
+13. Kraj
+
+14. Województwo
+
+16. Gmina
+
+15. Powiat
+
+17. Ulica
+
+18. Nr domu
+
+20. Miejscowość
+
+19. Nr lokalu
+
+21. Kod pocztowy
+
+B.2. ADRES DO DORĘCZEŃ Należy wypełnić tylko wówczas, gdy adres do doręczeń jest inny niż w części B.1.
+22. Kraj
+
+23. Województwo
+
+25. Gmina
+
+24. Powiat
+
+26. Ulica
+
+27. Nr domu
+
+29. Miejscowość
+
+28. Nr lokalu
+
+30. Kod pocztowy
+
+C. DANE IDENTYFIKACYJNE PODATNIKA WSKAZANEGO W CZĘŚCI G.3 INFORMACJI IN-1
+31. Nazwisko
+
+32. Pierwsze imię
+
+33. Identyfikator podatkowy NIP1)
+
+34. Numer PESEL1)
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+35. Identyfikator REGON (w przypadku osób fizycznych REGON podaje się, o ile został nadany)
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+Pola 36, 37, 38 wypełnia osoba fizyczna w przypadku, gdy numer PESEL nie został nadany.
+36. Data urodzenia (dzień-miesiąc-rok)
+
+37. Imię ojca
+
+38. Imię matki
+
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+C.1. ADRES ZAMIESZKANIA
+39. Kraj
+42. Gmina
+46. Miejscowość
+
+40. Województwo
+
+41. Powiat
+
+43. Ulica
+
+44. Nr domu
+
+45. Nr lokalu
+
+47. Kod pocztowy
+
+ZIN-3(1)
+
+Dziennik Ustaw
+
+– 12 –
+
+Poz. 1104
+
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+C.2. ADRES DO DORĘCZEŃ Należy wypełnić tylko wówczas, gdy adres do doręczeń jest inny niż w części C.1.
+48. Kraj
+
+49. Województwo
+
+51. Gmina
+
+52. Ulica
+
+55. Miejscowość
+
+50. Powiat
+53. Nr domu
+
+54. Nr lokalu
+
+56. Kod pocztowy
+
+Numer PESEL wpisują podatnicy będący osobami fizycznymi objętymi rejestrem PESEL, nieprowadzący działalności gospodarczej lub niebędący
+zarejestrowanymi podatnikami podatku od towarów i usług. Identyfikator podatkowy NIP wpisują pozostali podatnicy.
+
+ZIN-3(1)
+
+Dziennik Ustaw
+
+– 13 –
+
+Poz. 1104
+Załącznik nr 5
+Załącznik nr 5
+
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+1. Identyfikator podatkowy NIP/numer PESEL
+
+(niepotrzebne skreślić)1)
+
+2. Nr dokumentu
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+DN-1
+
+DEKLARACJA NA PODATEK OD NIERUCHOMOŚCI
+NA ROK
+
+Podstawa prawna:
+
+3. Rok
+└────┴────┴────┴────┘
+
+Art. 6 ust. 9, 10 i 11 ustawy z dnia 12 stycznia 1991 r. o podatkach i opłatach lokalnych (Dz. U. z 2018 r. poz. 1445, z późn. zm.),
+zwanej dalej „ustawą”.
+Osoby prawne, jednostki organizacyjne oraz spółki niemające osobowości prawnej, jednostki organizacyjne Krajowego
+Ośrodka Wsparcia Rolnictwa, a także jednostki organizacyjne Państwowego Gospodarstwa Leśnego Lasy Państwowe będące
+właścicielami nieruchomości lub obiektów budowlanych, posiadaczami samoistnymi nieruchomości lub obiektów budowlanych,
+użytkownikami wieczystymi gruntów, posiadaczami nieruchomości lub ich części albo obiektów budowlanych lub ich części,
+stanowiących własność Skarbu Państwa lub jednostki samorządu terytorialnego oraz osoby fizyczne będące
+współwłaścicielami lub współposiadaczami nieruchomości lub obiektów budowlanych z osobami prawnymi, jednostkami
+organizacyjnymi nieposiadającymi osobowości prawnej lub spółkami nieposiadającymi osobowości prawnej, z wyjątkiem osób
+tworzących wspólnotę mieszkaniową.
+Do dnia 31 stycznia danego roku podatkowego lub w terminie 14 dni od dnia zaistnienia okoliczności uzasadniających
+powstanie obowiązku podatkowego lub od dnia zaistnienia zdarzenia mającego wpływ na wysokość opodatkowania, o którym
+mowa w art. 6 ust. 3 ustawy.
+Organ podatkowy właściwy ze względu na miejsce położenia przedmiotów opodatkowania.
+
+Składający:
+
+Termin składania:
+Miejsce składania:
+
+A. MIEJSCE I CEL SKŁADANIA DEKLARACJI2)
+4. Nazwa i adres siedziby organu podatkowego
+5. Cel złożenia formularza (zaznaczyć właściwy kwadrat):
+
+❑1. złożenie deklaracji
+
+❑2. korekta deklaracji
+
+6. Okres – od którego deklaracja obowiązuje
+(miesiąc) └────┴────┘
+
+B. PODMIOT ZOBOWIĄZANY DO ZŁOŻENIA DEKLARACJI
+7. Rodzaj podmiotu (zaznaczyć właściwy kwadrat):
+
+❑1. właściciel, użytkownik wieczysty lub posiadacz ❑2. współwłaściciel, współużytkownik wieczysty lub współposiadacz
+
+C. DANE PODATNIKA
+
+* - dotyczy podatnika niebędącego osobą fizyczną ** - dotyczy podatnika będącego osobą fizyczną
+
+C.1. DANE IDENTYFIKACYJNE
+8. Rodzaj podatnika (zaznaczyć właściwy kwadrat):
+
+❑ 2. osoba prawna
+
+1. osoba fizyczna
+9. Nazwa pełna * / Nazwisko **
+
+❑ 3. jednostka organizacyjna, w tym spółka nieposiadająca osobowości prawnej
+10. Nazwa skrócona * / Pierwsze imię**
+
+11. Identyfikator REGON (w przypadku osób fizycznych REGON podaje się, o ile został nadany)
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+Pola 12, 13, 14 wypełnia osoba fizyczna w przypadku, gdy numer PESEL nie został nadany.
+12. Data urodzenia (dzień - miesiąc - rok)
+
+13. Imię ojca
+
+14. Imię matki
+
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+C.2. ADRES SIEDZIBY * / ADRES ZAMIESZKANIA **
+15. Kraj
+18. Gmina
+
+16. Województwo
+
+17. Powiat
+
+19. Ulica
+
+22. Miejscowość
+
+20. Nr domu
+
+21. Nr lokalu
+
+23. Kod pocztowy
+
+C.3. ADRES DO DORĘCZEŃ Należy wypełnić tylko wówczas, gdy adres do doręczeń jest inny niż w części C.2.
+24. Kraj
+27. Gmina
+31. Miejscowość
+
+25. Województwo
+
+26. Powiat
+
+28. Ulica
+
+29. Nr domu
+
+30. Nr lokalu
+
+32. Kod pocztowy
+
+DN-1(1)
+
+Dziennik Ustaw
+
+– 14 –
+
+Poz. 1104
+
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+D. DANE O PRZEDMIOTACH OPODATKOWANIA PODLEGAJĄCYCH OPODATKOWANIU
+D.1. GRUNTY
+Powierzchnia w m2 / ha4)
+
+Stawka podatku
+
+Kwota podatku za okres,
+którego dotyczy deklaracja5)
+
+Związane z prowadzeniem działalności gospodarczej,
+bez względu na sposób zakwalifikowania w ewidencji
+gruntów i budynków
+
+Pod wodami powierzchniowymi stojącymi lub wodami
+powierzchniowymi płynącymi jezior i zbiorników
+sztucznych
+
+Pozostałe, w tym zajęte na prowadzenie odpłatnej
+statutowej działalności pożytku publicznego przez
+organizacje pożytku publicznego
+
+Niezabudowane objęte obszarem rewitalizacji, o którym
+mowa w ustawie z dnia 9 października 2015 r.
+o rewitalizacji (Dz. U. z 2018 r. poz. 1398, z późn. zm.),
+i położone na terenach, dla których miejscowy plan
+zagospodarowania przestrzennego przewiduje
+przeznaczenie pod zabudowę mieszkaniową, usługową
+albo zabudowę o przeznaczeniu mieszanym
+obejmującym wyłącznie te rodzaje zabudowy, jeżeli od
+dnia wejścia w życie tego planu w odniesieniu do tych
+gruntów upłynął okres 4 lat, a w tym czasie nie
+zakończono budowy zgodnie z przepisami prawa
+budowlanego
+
+D.1.1. INNE GRUNTY (1) Należy wypełnić tylko dla rodzajów przedmiotów opodatkowania innych niż określone w części D.1.
+Podać nazwę rodzaju przedmiotu opodatkowania lub jednostkę redakcyjną - zgodnie z uchwałą rady gminy.
+
+45. Rodzaj przedmiotu opodatkowania
+
+49. Rodzaj przedmiotu opodatkowania
+
+D.1.2. INNE GRUNTY (2) Należy wypełnić tylko dla rodzajów przedmiotów opodatkowania innych niż określone w części D.1.
+Podać nazwę rodzaju przedmiotu opodatkowania lub jednostkę redakcyjną - zgodnie z uchwałą rady gminy.
+
+45. Rodzaj przedmiotu opodatkowania
+
+49. Rodzaj przedmiotu opodatkowania
+
+D.2. BUDYNKI LUB ICH CZĘŚCI Do powierzchni użytkowej budynku lub jego części zalicza się powierzchnię mierzoną po
+
+wewnętrznej długości ścian na wszystkich kondygnacjach, z wyjątkiem powierzchni klatek schodowych oraz szybów dźwigowych;
+za kondygnację uważa się również garaże podziemne, piwnice, sutereny i poddasza użytkowe.
+Powierzchnię pomieszczeń lub ich części oraz część kondygnacji o wysokości w świetle od 1,40 m do 2,20 m zalicza się do powierzchni
+użytkowej budynku w 50%, a jeżeli wysokość jest mniejsza niż 1,40 m, powierzchnię tę pomija się.
+Powierzchnia użytkowa w m
+
+Budynki mieszkalne - ogółem
+
+w tym kondygnacji
+o wysokości:
+
+- od 1,40 do 2,20 m
+
+- powyżej 2,20 m
+
+DN-1(1)
+
+Stawka podatku
+
+Kwota podatku za okres,
+którego dotyczy deklaracja
+
+Dziennik Ustaw
+
+– 15 –
+
+Poz. 1104
+
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+Związane z prowadzeniem działalności gospodarczej
+oraz budynki mieszkalne lub ich części zajęte na
+prowadzenie działalności gospodarczej - ogółem
+
+w tym kondygnacji
+o wysokości:
+
+- od 1,40 do 2,20 m
+
+- powyżej 2,20 m
+
+Zajęte na prowadzenie działalności gospodarczej w
+zakresie obrotu kwalifikowanym materiałem siewnym ogółem
+
+w tym kondygnacji
+o wysokości:
+
+- od 1,40 do 2,20 m
+
+- powyżej 2,20 m
+
+Związane z udzielaniem świadczeń zdrowotnych w
+rozumieniu przepisów o działalności leczniczej, zajęte
+przez podmioty udzielające tych świadczeń - ogółem
+
+w tym kondygnacji
+o wysokości:
+
+- od 1,40 do 2,20 m
+
+- powyżej 2,20 m
+
+Pozostałe, w tym zajęte na prowadzenie odpłatnej
+statutowej działalności pożytku publicznego przez
+organizacje pożytku publicznego - ogółem
+
+w tym kondygnacji
+o wysokości:
+
+- od 1,40 do 2,20 m
+
+- powyżej 2,20 m
+
+D.2.1. INNE BUDYNKI LUB ICH CZĘŚCI (1) Należy wypełnić tylko dla rodzajów przedmiotów opodatkowania innych niż
+określone w części D.2. Podać nazwę rodzaju przedmiotu opodatkowania lub jednostkę redakcyjną - zgodnie z uchwałą rady gminy.
+78. Rodzaj przedmiotu opodatkowania
+
+w tym kondygnacji
+o wysokości:
+
+- od 1,40 do 2,20 m
+
+- powyżej 2,20 m
+
+84. Rodzaj przedmiotu opodatkowania
+
+w tym kondygnacji
+o wysokości:
+
+- od 1,40 do 2,20 m
+
+- powyżej 2,20 m
+
+D.2.2. INNE BUDYNKI LUB ICH CZĘŚCI (2) Należy wypełnić tylko dla rodzajów przedmiotów opodatkowania innych niż
+określone w części D.2. Podać nazwę rodzaju przedmiotu opodatkowania lub jednostkę redakcyjną - zgodnie z uchwałą rady gminy.
+78. Rodzaj przedmiotu opodatkowania
+
+w tym kondygnacji
+o wysokości:
+
+- od 1,40 do 2,20 m
+
+DN-1(1)
+
+Dziennik Ustaw
+
+– 16 –
+
+Poz. 1104
+
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+- powyżej 2,20 m
+
+84. Rodzaj przedmiotu opodatkowania
+
+w tym kondygnacji
+o wysokości:
+
+- od 1,40 do 2,20 m
+
+- powyżej 2,20 m
+
+D.3. BUDOWLE LUB ICH CZĘŚCI ZWIĄZANE Z PROWADZENIEM DZIAŁALNOŚCI
+GOSPODARCZEJ
+Stawka podatku
+
+Wartość
+
+(po zaokrągleniu do pełnych złotych)
+
+Budowle
+
+Kwota podatku za okres,
+którego dotyczy deklaracja5)
+
+D.3.1. INNE BUDOWLE LUB ICH CZĘŚCI (1) Należy wypełnić tylko dla rodzajów przedmiotów opodatkowania innych niż
+określone w części D.3. Podać nazwę rodzaju przedmiotu opodatkowania lub jednostkę redakcyjną - zgodnie z uchwałą rady gminy.
+93. Rodzaj przedmiotu opodatkowania
+
+D.3.2. INNE BUDOWLE LUB ICH CZĘŚCI (2) Należy wypełnić tylko dla rodzajów przedmiotów opodatkowania innych niż
+określone w części D.3. Podać nazwę rodzaju przedmiotu opodatkowania lub jednostkę redakcyjną - zgodnie z uchwałą rady gminy.
+93. Rodzaj przedmiotu opodatkowania
+
+E. WYSOKOŚĆ ZOBOWIĄZANIA PODATKOWEGO I RAT PODATKU
+Łączna kwota podatku za okres, którego dotyczy deklaracja
+
+Suma kwot podatku z części D.1, D.2 i D.3.
+Kwota podatku za miesiące nieobjęte deklaracją6)
+
+Jeżeli w poz. 5 zaznaczono kwadrat 1, należy wpisać 0.
+Wysokość zobowiązania podatkowego7)
+
+Suma kwot z poz. 97 i 98 (po zaokrągleniu do pełnych złotych).
+
+Suma kwot z poz. od 100 do 111 musi być równa kwocie z poz. 99 . W przypadku korekty deklaracji raty, które nie zostały objęte korektą,
+pozostają bez zmian.
+Kwota I raty
+
+100.
+
+Kwota III raty
+
+102.
+
+Kwota V raty
+
+104.
+
+Kwota VII raty
+
+106.
+
+Kwota IX raty
+
+108.
+
+Kwota XI raty
+
+110.
+
+Kwota II raty
+
+101.
+
+Kwota IV raty
+
+103.
+
+Kwota VI raty
+
+105.
+
+Kwota VIII raty
+
+107.
+
+Kwota X raty
+
+109.
+
+Kwota XII raty
+
+111.
+
+112. Liczba załączników ZDN-1
+
+113. Liczba załączników ZDN-2
+
+└────┴────┴────┘
+
+└────┴────┴────┘
+
+G. KONTAKT DO OSOBY ODPOWIEDZIALNEJ ZA SPORZĄDZENIE DEKLARACJI
+I DODATKOWE INFORMACJE
+Podanie informacji w części G nie jest obowiązkowe.
+114. Telefon
+
+DN-1(1)
+
+F. INFORMACJA O ZAŁĄCZNIKACH Deklarację należy składać wraz z odpowiednimi załącznikami, które stanowią jej integralną
+część.
+
+115. E-mail
+
+Dziennik Ustaw
+
+– 17 –
+
+Poz. 1104
+
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+116. Inne (np. określenie zdarzenia powodującego obowiązek złożenia deklaracji)
+
+H. PODPIS PODATNIKA I OSÓB REPREZENTUJĄCYCH PODATNIKA
+H.1. PODPIS PODATNIKA
+117. Pierwsze imię
+
+118. Nazwisko
+
+119. Data wypełnienia (dzień - miesiąc - rok)
+
+120. Podpis podatnika
+
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+H.2. PODPISY OSÓB REPREZENTUJĄCYCH PODATNIKA
+121. Pierwsze imię
+
+122. Nazwisko
+
+123. Data wypełnienia (dzień - miesiąc - rok)
+
+124. Podpis osoby reprezentującej podatnika
+
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+125. Pierwsze imię
+
+126. Nazwisko
+
+127. Data wypełnienia (dzień - miesiąc - rok)
+
+128. Podpis osoby reprezentującej podatnika
+
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+I. ADNOTACJE ORGANU PODATKOWEGO
+129. Uwagi organu podatkowego
+
+Objaśnienia
+
+Numer PESEL wpisują podatnicy będący osobami fizycznymi objętymi rejestrem PESEL, nieprowadzący działalności gospodarczej lub
+niebędący zarejestrowanymi podatnikami podatku od towarów i usług. Identyfikator podatkowy NIP wpisują pozostali podatnicy.
+Z wyjątkiem poz. 5 kwadrat 1, ilekroć jest mowa o deklaracji, rozumie się przez to również korektę deklaracji.
+Zgodnie z przepisami Ordynacji podatkowej.
+Powierzchnię w ha należy wykazać wyłącznie dla gruntów pod wodami powierzchniowymi stojącymi lub wodami powierzchniowymi
+płynącymi jezior i zbiorników sztucznych (z dokładnością do czterech miejsc po przecinku).
+Kwotę podatku należy obliczyć, mnożąc podstawę opodatkowania przez stawkę podatku, proporcjonalnie do liczby miesięcy, których
+dotyczy deklaracja.
+W przypadku korekty deklaracji należy wpisać sumę miesięcznych kwot podatku za miesiące nieobjęte składaną korektą deklaracji.
+Kwotę podatku (rat podatku) zaokrągla się do pełnych złotych, w ten sposób, że końcówki kwot wynoszące mniej niż 50 groszy pomija
+się, a końcówki kwot wynoszące 50 i więcej groszy podwyższa się do pełnych złotych.
+W ostatniej racie następuje wyrównanie do kwoty zobowiązania podatkowego (poz. 99).
+Obliczony w deklaracji podatek należy wpłacać w ratach proporcjonalnych do czasu trwania obowiązku podatkowego w terminach: I rata
+płatna do dnia 31 stycznia, a następne do dnia 15 każdego miesiąca.
+W przypadku gdy kwota podatku nie przekracza 100 zł, podatek jest płatny jednorazowo w terminie płatności pierwszej raty.
+Pouczenia
+
+W przypadku niewpłacenia w obowiązujących terminach zobowiązania podatkowego lub raty podatku lub wpłacenia ich w niepełnej wysokości
+niniejsza deklaracja stanowi podstawę do wystawienia tytułu wykonawczego, zgodnie z przepisami o postępowaniu egzekucyjnym w administracji.
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie podatku na uszczuplenie grozi odpowiedzialność przewidziana w Kodeksie karnym
+skarbowym.
+
+DN-1(1)
+
+2. Nr dokumentu
+
+- PODLEGAJĄCYCH OPODATKOWANIU
+- DANE O PRZEDMIOTACH OPODATKOWANIA
+
+ZAŁĄCZNIK DO DEKLARACJI NA PODATEK OD NIERUCHOMOŚCI
+
+* - dotyczy podatnika niebędącego osobą fizyczną
+
+** - dotyczy podatnika będącego osobą fizyczną
+
+5. Nazwa skrócona * / Pierwsze imię **
+
+Nr działki
+
+Powierzchnia w m2 /
+ha3)
+
+Stawka
+Podatku4)
+
+Forma władania5)
+
+ZDN-1(1)
+
+Numer PESEL wpisują podatnicy będący osobami fizycznymi objętymi rejestrem PESEL, nieprowadzący działalności gospodarczej lub niebędący zarejestrowanymi podatnikami podatku od towarów i usług.
+Identyfikator podatkowy NIP wpisują pozostali podatnicy.
+Numer obrębu należy podać wraz z numerem arkusza mapy ewidencyjnej w przypadku, gdy działki numerowane są w ramach arkusza mapy.
+Powierzchnię w ha należy wykazać wyłącznie w przypadku gruntów pod wodami powierzchniowymi stojącymi lub wodami powierzchniowymi płynącymi jezior i zbiorników sztucznych (z dokładnością
+do czterech miejsc po przecinku).
+
+Nr obrębu
+(arkusza
+mapy)2)
+
+– 18 –
+
+Nr księgi wieczystej
+(zbioru dokumentów)
+
+Położenie (adres, w tym dzielnica)
+
+└────┴────┴────┘
+
+3. Nr załącznika
+
+Załącznik nr 6
+
+Dziennik Ustaw
+
+B.1. GRUNTY
+
+B. DANE O POSZCZEGÓLNYCH PRZEDMIOTACH OPODATKOWANIA PODLEGAJĄCYCH OPODATKOWANIU
+
+4. Nazwa pełna * / Nazwisko **
+
+A. DANE PODATNIKA WSKAZANEGO W CZĘŚCI C.1 DEKLARACJI DN-1
+
+ZDN-1
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+1. Identyfikator podatkowy NIP/numer PESEL (niepotrzebne skreślić)
+
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+Załącznik nr 6
+
+Poz. 1104
+
+Nr księgi wieczystej
+(zbioru dokumentów)
+
+Położenie (adres, w tym dzielnica)
+
+Nr obrębu
+(arkusza
+mapy)2)
+
+Nr działki
+
+Położenie (adres, w tym dzielnica)
+
+Nr obrębu
+(arkusza
+mapy)2)
+
+Nr działki
+
+Wartość w zł
+
+Należy podać stawkę właściwą dla rodzaju przedmiotu opodatkowania zgodną z uchwałą rady gminy.
+Należy podać jedną z form władania: własność, użytkowanie wieczyste, posiadanie samoistne, posiadanie zależne lub posiadanie bez tytułu prawnego.
+
+Nr inwentarzowy
+
+Nazwa budowli
+
+Stawka
+Podatku4)
+
+Stawka
+Podatku4)
+
+Forma władania5)
+
+Forma władania5)
+
+– 19 –
+
+ZDN-1(1)
+
+Powierzchnia użytkowa
+w m2
+
+Dziennik Ustaw
+
+B.3. BUDOWLE LUB ICH CZĘŚCI ZWIĄZANE Z PROWADZENIEM DZIAŁALNOŚCI GOSPODARCZEJ
+
+B.2. BUDYNKI LUB ICH CZĘŚCI
+
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+Poz. 1104
+
+- DANE O PRZEDMIOTACH OPODATKOWANIA
+ZWOLNIONYCH Z OPODATKOWANIA
+
+* - dotyczy podatnika niebędącego osobą fizyczną
+
+** - dotyczy podatnika będącego osobą fizyczną
+
+5. Nazwa skrócona * / Pierwsze imię **
+
+Nr działki
+
+Powierzchnia
+w m2 / ha3)
+
+Podstawa prawna
+zwolnienia4)
+
+Stawka podatku5)
+
+ZDN-2(1)
+
+Numer PESEL wpisują podatnicy będący osobami fizycznymi objętymi rejestrem PESEL, nieprowadzący działalności gospodarczej lub niebędący zarejestrowanymi podatnikami podatku od towarów i usług.
+Identyfikator podatkowy NIP wpisują pozostali podatnicy.
+Numer obrębu należy podać wraz z numerem arkusza mapy ewidencyjnej w przypadku, gdy działki numerowane są w ramach arkusza mapy.
+Powierzchnię w ha należy wykazać wyłącznie w przypadku gruntów pod wodami powierzchniowymi stojącymi lub wodami powierzchniowymi płynącymi jezior i zbiorników sztucznych (z dokładnością
+do czterech miejsc po przecinku).
+
+Nr obrębu
+(arkusza
+mapy)2)
+
+– 20 –
+
+Nr księgi wieczystej
+(zbioru dokumentów)
+
+Położenie (adres, w tym dzielnica)
+
+└────┴────┴────┘
+
+3. Nr załącznika
+
+Załącznik nr 7
+
+Dziennik Ustaw
+
+B.1. GRUNTY
+
+B. DANE O POSZCZEGÓLNYCH PRZEDMIOTACH OPODATKOWANIA ZWOLNIONYCH Z OPODATKOWANIA
+
+4. Nazwa pełna * / Nazwisko **
+
+2. Nr dokumentu
+
+ZAŁĄCZNIK DO DEKLARACJI NA PODATEK OD NIERUCHOMOŚCI
+
+A. DANE PODATNIKA WSKAZANEGO W CZĘŚCI C.1 DEKLARACJI DN-1
+
+ZDN-2
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+1. Identyfikator podatkowy NIP/numer PESEL (niepotrzebne skreślić)1)
+
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+Załącznik nr 7
+
+Poz. 1104
+
+Nr księgi wieczystej
+(zbioru dokumentów)
+
+Położenie (adres, w tym dzielnica)
+
+Nr obrębu
+(arkusza
+mapy)2)
+
+Nr działki
+
+Powierzchnia
+użytkowa w m2
+
+Położenie (adres, w tym dzielnica)
+
+Należy podać jednostkę redakcyjną z ustawy lub uchwały rady gminy.
+Należy podać stawkę właściwą dla rodzaju przedmiotu opodatkowania zgodną z uchwałą rady gminy.
+
+Nr inwentarzowy
+
+Nazwa budowli
+
+Nr obrębu
+(arkusza
+mapy)2)
+
+Nr działki
+
+Wartość w zł
+
+Podstawa prawna
+zwolnienia4)
+
+Stawka podatku5)
+
+Stawka podatku5)
+
+– 21 –
+
+ZDN-2(1)
+
+Podstawa prawna
+zwolnienia4)
+
+Dziennik Ustaw
+
+B.3. BUDOWLE LUB ICH CZĘŚCI ZWIĄZANE Z PROWADZENIEM DZIAŁALNOŚCI GOSPODARCZEJ
+
+B.2. BUDYNKI LUB ICH CZĘŚCI
+
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+Poz. 1104

@@ -1,0 +1,469 @@
+ŹRÓDŁO: Dz.U. 2022 poz. 293 (ELI DU/2022/293) - tekst jednolity; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2022/293/text.pdf
+SHA-256 PDF: b0a4809fa56480df97b393dbbb2b3181c6dbb24e152e57879de25d734a151d89
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2022/293; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 7 lutego 2022 r.
+Poz. 293
+OBWIESZCZENIE
+MINISTRA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI 1)
+z dnia 22 grudnia 2021 r.
+w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Spraw Wewnętrznych w sprawie wzoru
+zezwolenia na przekraczanie granicy w ramach małego ruchu granicznego oraz wzoru formularza wniosku
+o udzielenie cudzoziemcowi tego zezwolenia
+1. Na podstawie art. 16 ust. 3 ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych
+aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst rozporządzenia Ministra Spraw Wewnętrznych z dnia 25 kwietnia 2014 r. w sprawie wzoru zezwolenia na przekraczanie granicy w ramach małego ruchu granicznego oraz wzoru formularza wniosku o udzielenie cudzoziemcowi tego zezwolenia
+(Dz. U. poz. 554), z uwzględnieniem zmian wprowadzonych:
+
+rozporządzeniem Ministra Spraw Wewnętrznych i Administracji z dnia 8 lipca 2020 r. zmieniającym rozporządzenie
+w sprawie wzoru zezwolenia na przekraczanie granicy w ramach małego ruchu granicznego oraz wzoru formularza
+wniosku o udzielenie cudzoziemcowi tego zezwolenia (Dz. U. poz. 1215);
+
+2) 	 rozporządzeniem Ministra Spraw Wewnętrznych i Administracji z dnia 5 stycznia 2021 r. zmieniającym rozporządzenie
+w sprawie wzoru zezwolenia na przekraczanie granicy w ramach małego ruchu granicznego oraz wzoru formularza
+wniosku o udzielenie cudzoziemcowi tego zezwolenia (Dz. U. poz. 35).
+2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity rozporządzenia nie obejmuje:
+
+odnośnika nr 2 oraz § 2–4 rozporządzenia Ministra Spraw Wewnętrznych i Administracji z dnia 8 lipca 2020 r. zmieniającego rozporządzenie w sprawie wzoru zezwolenia na przekraczanie granicy w ramach małego ruchu granicznego
+oraz wzoru formularza wniosku o udzielenie cudzoziemcowi tego zezwolenia (Dz. U. poz. 1215), które stanowią:
+„2) 	Niniejsze rozporządzenie służy stosowaniu rozporządzenia Parlamentu Europejskiego i Rady (UE) 2017/1954
+z dnia 25 października 2017 r. zmieniającego rozporządzenie Rady (WE) nr 1030/2002 ustanawiające jednolity
+wzór dokumentów pobytowych dla obywateli państw trzecich (Dz. Urz. UE L 286 z 01.11.2017, str. 9).”
+„§ 2. Zezwolenia na przekraczanie granicy w ramach małego ruchu granicznego wydane zgodnie ze wzorem określonym w przepisach dotychczasowych zachowują ważność do czasu upływu terminów w nich określonych.
+§ 3. Zezwolenia na przekraczanie granicy w ramach małego ruchu granicznego zgodne ze wzorem określonym
+w przepisach dotychczasowych wydaje się do czasu wyczerpania zapasów blankietów tych zezwoleń, jednak nie dłużej
+niż przez 6 miesięcy od dnia wejścia w życie niniejszego rozporządzenia.
+§ 4. Rozporządzenie wchodzi w życie z dniem 10 lipca 2020 r.”;
+
+§ 2–4 rozporządzenia Ministra Spraw Wewnętrznych i Administracji z dnia 5 stycznia 2021 r. zmieniającego rozporządzenie w sprawie wzoru zezwolenia na przekraczanie granicy w ramach małego ruchu granicznego oraz wzoru
+formularza wniosku o udzielenie cudzoziemcowi tego zezwolenia (Dz. U. poz. 35), które stanowią:
+„§ 2. Zezwolenia na przekraczanie granicy w ramach małego ruchu granicznego wydane zgodnie ze wzorem określonym w przepisach dotychczasowych zachowują ważność do czasu upływu terminów w nich określonych.
+
+Minister Spraw Wewnętrznych i Administracji kieruje działem administracji rządowej – sprawy wewnętrzne, na podstawie § 1 ust. 2
+pkt 2 rozporządzenia Prezesa Rady Ministrów z dnia 18 listopada 2019 r. w sprawie szczegółowego zakresu działania Ministra
+Spraw Wewnętrznych i Administracji (Dz. U. poz. 2264).
+
+Dziennik Ustaw
+
+– 2 –
+
+Poz. 293
+
+§ 3. Zezwolenia na przekraczanie granicy w ramach małego ruchu granicznego zgodne ze wzorem określonym
+w rozporządzeniu Ministra Spraw Wewnętrznych z dnia 25 kwietnia 2014 r. w sprawie wzoru zezwolenia na przekraczanie granicy w ramach małego ruchu granicznego oraz wzoru formularza wniosku o udzielenie cudzoziemcowi tego
+zezwolenia (Dz. U. poz. 554) w brzmieniu obowiązującym przed dniem wejścia w życie rozporządzenia Ministra
+Spraw Wewnętrznych i Administracji z dnia 8 lipca 2020 r. zmieniającego rozporządzenie w sprawie wzoru zezwolenia na przekraczanie granicy w ramach małego ruchu granicznego oraz wzoru formularza wniosku o udzielenie cudzoziemcowi tego zezwolenia (Dz. U. poz. 1215) wydaje się do czasu wyczerpania zapasów blankietów tych zezwoleń,
+jednak nie dłużej niż do dnia 10 stycznia 2021 r.
+§ 4. Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia.”.
+Minister Spraw Wewnętrznych i Administracji: wz. B. Grodecki
+
+Dziennik Ustaw
+
+– 3 –
+
+Poz. 293
+Załącznik do obwieszczenia Ministra Spraw Wewnętrznych
+i Administracji z dnia 22 grudnia 2021 r. (poz. 293)
+
+ROZPORZĄDZENIE
+MINISTRA SPRAW WEWNĘTRZNYCH 1)
+z dnia 25 kwietnia 2014 r.
+w sprawie wzoru zezwolenia na przekraczanie granicy w ramach małego ruchu granicznego
+oraz wzoru formularza wniosku o udzielenie cudzoziemcowi tego zezwolenia
+Na podstawie art. 46 ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach (Dz. U. z 2021 r. poz. 2354 oraz z 2022 r.
+poz. 91) zarządza się, co następuje:
+§ 1. Rozporządzenie określa:
+1) 	 wzór formularza wniosku o udzielenie cudzoziemcowi zezwolenia na przekraczanie granicy w ramach małego ruchu
+granicznego;
+2) 	 wzór zezwolenia na przekraczanie granicy w ramach małego ruchu granicznego;
+3) 	 liczbę fotografii dołączanych do wniosku, o którym mowa w pkt 1;
+4) 	 szczegółowe wymogi techniczne dotyczące fotografii dołączanych do wniosku, o którym mowa w pkt 1;
+5) 	 sposób pobierania odcisków linii papilarnych w celu udzielenia cudzoziemcowi zezwolenia na przekraczanie granicy
+w ramach małego ruchu granicznego;
+6) 	 sposób utrwalania danych umieszczanych w zezwoleniu na przekraczanie granicy w ramach małego ruchu granicznego
+i przekazywania ich do spersonalizowania zezwolenia na przekraczanie granicy w ramach małego ruchu granicznego.
+§ 2. 1. Wzór formularza wniosku o udzielenie cudzoziemcowi zezwolenia na przekraczanie granicy w ramach małego
+ruchu granicznego określa załącznik nr 1 do rozporządzenia.
+2. Wzór zezwolenia na przekraczanie granicy w ramach małego ruchu granicznego określa załącznik nr 2 do rozporządzenia.
+§ 3. 1. Do wniosku, o którym mowa w § 2 ust. 1, dołącza się jedną fotografię osoby, której wniosek dotyczy.
+2. Fotografia dołączana do wniosku, o którym mowa w § 2 ust. 1, spełnia następujące wymagania:
+1) 	 jest nieuszkodzona, kolorowa, o dobrej ostrości;
+2) 	 ma wymiary 35 mm × 45 mm;
+3) 	 została wykonana nie wcześniej niż w ciągu 6 miesięcy przed dniem złożenia wniosku;
+4) 	 przedstawia twarz cudzoziemca od wierzchołka głowy do górnej części barków, tak aby twarz zajmowała 70–80%
+fotografii;
+5) 	 przedstawia wyraźnie oczy cudzoziemca, a zwłaszcza źrenice, linia oczu cudzoziemca powinna być równoległa do
+górnej krawędzi fotografii;
+6) 	 przedstawia cudzoziemca na jednolitym jasnym tle, w pozycji frontalnej, patrzącego na wprost z otwartymi oczami,
+nieprzesłoniętymi włosami, z naturalnym wyrazem twarzy i zamkniętymi ustami, a także odwzorowuje naturalny kolor
+jego skóry.
+
+Obecnie działem administracji rządowej – sprawy wewnętrzne kieruje Minister Spraw Wewnętrznych i Administracji, na podstawie
+§ 1 ust. 2 pkt 2 rozporządzenia Prezesa Rady Ministrów z dnia 18 listopada 2019 r. w sprawie szczegółowego zakresu działania
+Ministra Spraw Wewnętrznych i Administracji (Dz. U. poz. 2264).
+
+Dziennik Ustaw
+
+– 4 –
+
+Poz. 293
+
+§ 4. 1. Od cudzoziemca ubiegającego się o udzielenie zezwolenia na przekraczanie granicy w ramach małego ruchu
+granicznego pobiera się odciski linii papilarnych palców wskazujących obu dłoni za pomocą urządzenia do elektronicznego
+pobierania odcisków linii papilarnych.
+2. W przypadku gdy linie papilarne na palcach wskazujących są nieczytelne lub brak jest jednego z tych palców, odciski
+linii papilarnych pobiera się kolejno z pary palców środkowych, serdecznych albo pary kciuków.
+3. W przypadku gdy cudzoziemiec ma tylko jedną dłoń lub nie ma pary palców odpowiadających sobie w obu dłoniach,
+pobiera się odcisk linii papilarnych palca wskazującego jednej dłoni. W przypadku gdy linie papilarne na palcu wskazującym są nieczytelne lub brak jest tego palca, odcisk linii papilarnych pobiera się w kolejności, o której mowa w ust. 2.
+4. W przypadku gdy pobranie odcisków linii papilarnych od cudzoziemca jest fizycznie niemożliwe, odcisków tych nie
+pobiera się.
+§ 5. 1. Dane, które są umieszczane w zezwoleniu na przekraczanie granicy w ramach małego ruchu granicznego, utrwala się
+w formie elektronicznej.
+2. W przypadku, o którym mowa w § 4 ust. 4, utrwala się w formie elektronicznej informację o braku odcisków linii
+papilarnych z podaniem przyczyny braku możliwości ich pobrania.
+3. Przekazanie danych i informacji, o których mowa w ust. 1 i 2, do spersonalizowania zezwolenia na przekraczanie
+granicy w ramach małego ruchu granicznego, następuje w drodze teletransmisji danych.
+§ 6. Do zezwoleń na przekraczanie granicy w ramach małego ruchu granicznego, o których udzielenie wniosek złożono
+przed dniem wejścia w życie niniejszego rozporządzenia, stosuje się przepisy dotychczasowe.
+§ 7. Rozporządzenie wchodzi w życie z dniem 1 maja 2014 r.2)
+
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Spraw Wewnętrznych i Administracji z dnia 23 grudnia
+2008 r. w sprawie wzoru formularza wniosku o wydanie zezwolenia na przekraczanie granicy w ramach małego ruchu granicznego
+i wzoru zezwolenia na przekraczanie granicy w ramach małego ruchu granicznego (Dz. U. poz. 1646 oraz z 2011 r. poz. 875), które
+utraciło moc z dniem wejścia w życie niniejszego rozporządzenia na podstawie art. 520 pkt 1 ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach (Dz. U. poz. 1650 oraz z 2014 r. poz. 463).
+
+Dziennik Ustaw
+
+– 5 –
+
+Poz. 293
+Załączniki
+do rozporządzenia
+Ministra Spraw Wewnętrznych
+Załączniki
+do rozporządzenia
+z dnia 25 kwietnia 2014 r.
+
+Ministra Spraw Wewnętrznych
+z dnia 25 kwietnia 2014 r.
+Załącznik nr 1
+
+Załącznik nr 1
+
+WZÓR
+WZÓR
+
+WNIOSEK O UDZIELENIE CUDZOZIEMCOWI ZEZWOLENIA
+NA PRZEKRACZANIE GRANICY
+W RAMACH MAŁEGO RUCHU GRANICZNEGO
+Pieczątka urzędu
+
+Formularz wniosku jest bezpłatny
+
+1. Nazwisko
+2. Inne nazwiska (nazwisko rodowe)
+3. Imiona
+4. Płeć i data urodzenia (dd-mm-rrrr)
+
+5. Miejsce i państwo urodzenia
+
+6. Obywatelstwo
+
+K M
+7. Seria i numer dokumentu podróży
+
+8. Wydany przez
+
+9. Wydany dnia
+
+10. Ważny do
+
+Adres stałego zamieszkania (ulica/numer domu/numer lokalu mieszkalnego)
+Miejscowość
+
+Od dnia
+
+WYPEŁNIA URZĄD
+
+Gmina
+Rodzaj gminy*
+
+(niepotrzebne skreślić)
+
+Powiat/rejon
+
+– gmina na prawach miejskich
+– gmina na prawach wiejskich
+
+Województwo/obwód
+
+Przyjmujący wniosek
+
+Odwiedziny
+
+Działalność gospodarcza
+
+Kontakty rodzinne
+
+Kultura
+
+Pobyt służbowy
+
+Współpraca transgraniczna
+
+Odwiedzanie grobów
+
+Inne (proszę wymienić, jakie)
+
+13. Dane osoby/firmy/instytucji w polskiej strefie przygranicznej, które będą odwiedzane w trakcie pobytów
+w Rzeczypospolitej Polskiej
+Nazwisko i imię/nazwa firmy lub instytucji
+Numer telefonu i faksu
+
+Adres (ulica/numer domu/numer lokalu mieszkalnego
+miejscowość/gmina/powiat/województwo)
+1. ……………………………………………………………………………………………………………….. /
+…………………………. / …………………………………….
+……………………………………………… / ……………………….…………………. /
+………………………………………… / ……………………...............….
+2. ……………………………………………………………………………………………………………….. /
+…………………………. / …………………………………….
+……………………………………………… / ……………………….…………………. /
+………………………………………… / ……………………...............….
+3. ……………………………………………………………………………………………………………….. /
+…………………………. / …………………………………….
+……………………………………………… / ……………………….…………………. /
+………………………………………… / ……………………...............….
+
+Data złożenia wniosku
+.......................................
+
+12. Powody częstego przekraczania granicy w ramach małego ruchu granicznego
+(wstawić krzyżyk przy odpowiednich rubrykach)
+
+* Wypełniają tylko mieszkańcy strefy przygranicznej na terytorium Republiki Białorusi.
+
+aktualna fotografia
+
+.......................................
+Dodatkowe dokumenty
+ paszport
+ potwierdzenie miejsca
+zamieszkania
+ dowód osobisty
+ zaświadczenie
+o zameldowaniu
+ inne
+Decyzja
+ odmowa wszczęcia
+postępowania
+ odmowa wydania
+zezwolenia
+ wydanie zezwolenia
+Zezwolenie ważne
+od dnia ..........................
+do dnia ..........................
+Data, pieczęć i podpis
+osoby podejmującej
+decyzję
+
+Dziennik Ustaw
+
+– 6 –
+
+Poz. 293
+
+4. ……………………………………………………………………………………………………………….. /
+…………………………. / …………………………………….
+……………………………………………… / ……………………….…………………. /
+………………………………………… / ……………………...............….
+14. Informacje o wcześniej uzyskanych zezwoleniach na przekraczanie granicy w ramach małego ruchu granicznego
+Seria i numer
+
+Organ wydający
+
+Data wydania
+
+Data ważności
+
+15. Data oraz okoliczności ewentualnego unieważnienia lub cofnięcia wcześniej posiadanego zezwolenia na przekraczanie granicy w ramach małego ruchu
+granicznego
+......................................................................................................................................................................................................................................................
+......................................................................................................................................................................................................................................................
+......................................................................................................................................................................................................................................................
+......................................................................................................................................................................................................................................................
+......................................................................................................................................................................................................................................................
+......................................................................................................................................................................................................................................................
+
+16. Jestem świadomy(-ma), że zawarte w niniejszym formularzu dane osobowe mogą być przechowywane i przetwarzane w zakresie
+niezbędnym do wydania zezwolenia oraz udostępniane właściwym organom w państwach obszaru Schengen.
+Oświadczam, że zgodnie z moją wiedzą powyższe dane są prawdziwe i pełne.
+Oświadczam, że zostałem(-łam) poinformowany(-na), że zezwolenie upoważnia mnie do przebywania jedynie w strefie
+przygranicznej, o której mowa w umowie o zasadach małego ruchu granicznego, i w okresie, do którego uprawnia wydane mi zezwolenie,
+oraz że przemieszczanie się poza tę strefę oraz przebywanie na terytorium Rzeczypospolitej Polskiej po upływie okresu pobytu, do którego
+byłem(-łam) uprawniony(-na) na podstawie zezwolenia, będzie podstawą do wydania decyzji o zobowiązaniu do powrotu, unieważnienia
+wydanego zezwolenia albo ukarania karą grzywny. Kolejne zezwolenie wydawane będzie pod warunkiem korzystania z poprzedniego
+zgodnie z umową o zasadach małego ruchu granicznego oraz przepisami dotyczącymi wjazdu i pobytu na terytorium Rzeczypospolitej
+Polskiej. Zezwolenie będzie także mogło zostać unieważnione w przypadku przebywania w strefie przygranicznej w celach innych niż te,
+które przewiduje zezwolenie.
+W przypadku zagubienia, uszkodzenia lub zniszczenia zezwolenia w czasie pobytu w polskiej strefie przygranicznej zobowiązuję się
+do poinformowania o powyższym właściwego organu Straży Granicznej.
+Jestem świadomy(-ma) faktu, że posiadanie zezwolenia stanowi tylko jeden z warunków wjazdu na terytorium polskiej strefy
+przygranicznej. Uzyskanie zezwolenia nie oznacza nabycia prawa do odszkodowania w przypadku odmówienia mi prawa wjazdu
+na terytorium polskiej strefy przygranicznej, jeżeli nie zostały spełnione warunki określone w ustawie z dnia 12 grudnia 2013 r.
+o cudzoziemcach, umowie o małym ruchu granicznym lub rozporządzeniu (WE) nr 1931/2006 Parlamentu Europejskiego i Rady z dnia
+20 grudnia 2006 r. ustanawiającym przepisy dotyczące małego ruchu granicznego na zewnętrznych granicach lądowych państw
+członkowskich i zmieniającym postanowienia Konwencji z Schengen. Warunki, które należy spełnić przy wjeździe, mogą być każdorazowo
+sprawdzone przy wjazdach na terytorium polskiej strefy przygranicznej.
+Oświadczam, że zapoznałem(-łam) się z wykazem jednostek administracyjnych znajdujących się w polskiej strefie przygranicznej.
+Miejscowość
+
+Data
+
+…………………………………
+
+………………………………………
+
+Podpis własnoręczny wnioskodawcy
+(w przypadku małoletniego podpis przedstawiciela prawnego)
+
+………………………………………………………………………………
+
+Adnotacje podmiotu przyjmującego wniosek
+1. Data, imię, nazwisko, stanowisko służbowe i podpis osoby pobierającej odciski linii papilarnych
+……………………………………………………………………………………………………………………………………………………
+…………………………………………………………….……
+2. Informacja, z których palców zostały pobrane odciski linii papilarnych, umieszczone następnie w zezwoleniu na przekraczanie granicy
+w ramach małego ruchu granicznego (zaznaczyć krzyżykiem), lub podanie przyczyny braku możliwości pobrania odcisków linii papilarnych
+
+...................................................................................................
+
+.....................................................................................................
+
+...................................................................................................
+
+.....................................................................................................
+
+...................................................................................................
+
+.....................................................................................................
+
+Dziennik Ustaw
+
+– 7 –
+
+Poz. nr
+29323)
+Załącznik
+Załącznik nr 23)
+
+WZÓR ZEZWOLENIA NA PRZEKRACZANIE GRANICY W RAMACH MAŁEGO RUCHU GRANICZNEGO
+
+WZÓR ZEZWOLENIA NA PRZEKRACZANIE GRANICY W RAMACH MAŁEGO RUCHU GRANICZNEGO
+Dokument w skali 1:11)
+Dokument w skali 1:11)
+1) W przypadku zezwolenia wydawanego obywatelom Federacji Rosyjskiej:
+1) W przypadku zezwolenia wydawanego obywatelom Federacji Rosyjskiej:
+
+AWERS
+
+REWERS
+
+Z tolerancją do 4 mm.
+
+Z tolerancją do 4 mm.
+
+________________________________
+
+3) brzmieniu ustalonym przez § 1 rozporządzenia Ministra Spraw Wewnętrznych i Administracji z dnia 5 stycznia 2021 r.
+W brzmieniu ustalonym przez § 1 rozporządzenia Ministra Spraw Wewnętrznych i Administracji z dnia 5 stycznia 2021 r. zmieniazmieniającego
+rozporządzenie
+w sprawie
+wzoru zezwolenia
+na przekraczanie
+granicy
+w ramach
+małego ruchu
+jącego rozporządzenie
+w sprawie
+wzoru zezwolenia
+na przekraczanie
+granicy w ramach
+małego
+ruchu granicznego
+oraz granicznego
+wzoru fororazmularza
+wzoru wniosku
+formularza
+wniosku
+udzielenie
+cudzoziemcowi
+tego
+zezwolenia
+(Dz.
+poz.
+35),
+które
+weszło
+w życie
+o udzielenie cudzoziemcowi tego zezwolenia (Dz. U. poz. 35), które weszło w życie z dniem 9 stycznia 2021
+dniem 9 stycznia 2021 r.
+
+Dziennik Ustaw
+
+– 8 –
+
+przypadkuzezwolenia
+zezwoleniawydawanego
+wydawanegoobywatelom
+obywatelomRepubliki
+RepublikiBiałorusi:
+Białorusi:
+2)2) WWprzypadku
+AWERS
+AWERS
+
+REWERS
+REWERS
+
+Poz. 293
+
+Dziennik Ustaw
+
+– 9 –
+
+Poz. 293
+
+W przypadku zezwolenia wydawanego obywatelom Ukrainy:
+W przypadku zezwolenia wydawanego obywatelom Ukrainy:
+AWERS
+AWERS
+
+REWERS
+REWERS
+
+Tekst NR DOKUMENTU oraz NR CAN nie jest tekstem stałym naniesionym trwale na blankiecie, a jedynie określa
+NR DOKUMENTU
+oraz NR będzie
+CAN nie
+jest tekstem
+stałym naniesionym
+na blankiecie,
+a jedynie
+określaoraz
+pole,Tekst
+w którym
+w trakcie personalizacji
+nanoszony
+indywidualny
+dla danegotrwale
+dokumentu
+numer tego
+dokumentu
+pole, wCAN.
+którym w trakcie personalizacji będzie nanoszony indywidualny dla danego dokumentu numer tego dokumentu oraz
+numer
+numer CAN.

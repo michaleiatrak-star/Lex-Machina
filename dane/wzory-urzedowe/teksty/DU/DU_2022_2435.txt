@@ -1,0 +1,230 @@
+ŹRÓDŁO: Dz.U. 2022 poz. 2435 (ELI DU/2022/2435) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2022/2435/text.pdf
+SHA-256 PDF: 05e6450559e7c3a8dc8301ea307b35b5bcfd0d951a73ab6546fbe0a502269a88
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2022/2435; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 25 listopada 2022 r.
+Poz. 2435
+ROZPORZĄDZENIE
+MINISTRA KLIMATU I ŚRODOWISKA 1)
+z dnia 23 listopada 2022 r.
+w sprawie określenia wzoru informacji w sprawie opłaty emisyjnej
+Na podstawie art. 321h ust. 3 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska (Dz. U. z 2021 r. poz. 1973,
+z późn. zm.2)) zarządza się, co następuje:
+§ 1. Określa się wzór informacji w sprawie opłaty emisyjnej, stanowiący załącznik do rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie z dniem 30 listopada 2022 r.3)
+Minister Klimatu i Środowiska: A. Moskwa
+
+Minister Klimatu i Środowiska kieruje działem administracji rządowej – klimat, na podstawie § 1 ust. 2 pkt 2 rozporządzenia Prezesa
+Rady Ministrów z dnia 27 października 2021 r. w sprawie szczegółowego zakresu działania Ministra Klimatu i Środowiska (Dz. U.
+poz. 1949).
+Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2021 r. poz. 2127 i 2269 oraz z 2022 r. poz. 1079, 1260,
+1504, 1576, 1747, 2088, 2127 i 2375.
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Środowiska z dnia 7 grudnia 2018 r. w sprawie określenia
+wzoru informacji w sprawie opłaty emisyjnej (Dz. U. poz. 2331), które zgodnie z art. 26 ustawy z dnia 30 marca 2021 r. o zmianie
+ustawy – Prawo celne oraz niektórych innych ustaw (Dz. U. poz. 802) traci moc z dniem wejścia w życie niniejszego rozporządzenia.
+
+Dziennik Ustaw
+
+Poz. 2435
+Załącznik do rozporządzenia Ministra Klimatu i Środowiska
+z dnia 23 listopada 2022 r. (Dz. U. poz. 2435)
+
+WZÓR
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA ORGAN. WYPEŁNIAĆ NA MASZYNIE, KOMPUTEROWO LUB RĘCZNIE, DUŻYMI DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+1. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić) składającego1)
+
+2. Numer zgłoszenia celnego2)
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+3. Numer dokumentu
+
+4. Status
+
+OEMIS
+INFORMACJA W SPRAWIE OPŁATY EMISYJNEJ
+5. Miesiąc
+
+6. Rok
+
+Podstawa prawna:
+
+Art. 321h ust. 1 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska (Dz. U. z 2021 r. poz. 1973, z późn. zm.).
+
+Termin składania:
+
+Miejsce składania:
+
+do 25. dnia miesiąca następującego po miesiącu, w którym powstał obowiązek zapłaty – w przypadku producenta paliw silnikowych,
+podmiotu dokonującego nabycia wewnątrzwspólnotowego w rozumieniu przepisów o podatku akcyzowym paliw silnikowych oraz innego
+podmiotu podlegającego na podstawie przepisów o podatku akcyzowym obowiązkowi podatkowemu w zakresie podatku akcyzowego
+od paliw silnikowych – jeżeli podlega on na podstawie przepisów o podatku akcyzowym obowiązkowi podatkowemu w zakresie podatku
+akcyzowego od paliw silnikowych z innego tytułu niż import,
+określony dla należności celnych – w przypadku importera paliw silnikowych oraz innego podmiotu podlegającego na podstawie przepisów
+o podatku akcyzowym obowiązkowi podatkowemu w zakresie podatku akcyzowego od paliw silnikowych – jeżeli podlega on na podstawie
+przepisów o podatku akcyzowym obowiązkowi podatkowemu w zakresie podatku akcyzowego od paliw silnikowych z tytułu importu.
+urząd skarbowy, przy pomocy którego swoje zadania wykonuje naczelnik urzędu skarbowego właściwy miejscowo w sprawach podatku
+akcyzowego – w przypadku producenta paliw silnikowych, podmiotu dokonującego nabycia wewnątrzwspólnotowego w rozumieniu
+przepisów o podatku akcyzowym paliw silnikowych oraz innego podmiotu podlegającego na podstawie przepisów o podatku akcyzowym
+obowiązkowi podatkowemu w zakresie podatku akcyzowego od paliw silnikowych – jeżeli podlega on na podstawie przepisów o podatku
+akcyzowym obowiązkowi podatkowemu w zakresie podatku akcyzowego od paliw silnikowych z innego tytułu niż import,
+urząd celno-skarbowy, przy pomocy którego swoje zadania wykonuje naczelnik urzędu celno-skarbowego właściwy ze względu na miejsce
+powstania długu celnego – w przypadku importera paliw silnikowych oraz innego podmiotu podlegającego na podstawie przepisów
+o podatku akcyzowym obowiązkowi podatkowemu w zakresie podatku akcyzowego od paliw silnikowych – jeżeli podlega on na podstawie
+przepisów o podatku akcyzowym obowiązkowi podatkowemu w zakresie podatku akcyzowego od paliw silnikowych z tytułu importu.
+
+A. WŁAŚCIWY ORGAN I CEL SKŁADANIA INFORMACJI
+7. Naczelnik urzędu skarbowego lub naczelnik urzędu celno-skarbowego
+
+8. Cel złożenia formularza (zaznaczyć właściwy kwadrat)
+1. złożenie informacji
+
+2. korekta informacji
+
+B. DANE SKŁADAJĄCEGO INFORMACJĘ
+* Dotyczy podmiotów niebędących osobami fizycznymi.
+
+** Dotyczy podmiotów będących osobami fizycznymi.
+
+B.1. DANE IDENTYFIKACYJNE
+9. Rodzaj składającego (zaznaczyć właściwy kwadrat)
+1. składający niebędący osobą fizyczną
+
+2. osoba fizyczna
+
+10. Nazwa pełna* / nazwisko, pierwsze imię**
+
+B.2. ADRES SIEDZIBY* / ADRES ZAMIESZKANIA**
+11. Kraj
+
+14. Gmina
+
+12. Województwo
+
+13. Powiat
+
+15. Ulica
+
+18. Miejscowość
+
+16. Numer domu
+
+17. Numer lokalu
+
+19. Kod pocztowy
+
+C. WYSOKOŚĆ OPŁATY EMISYJNEJ
+Opłata emisyjna do zapłaty
+
+Kwota z poz. 116
+
+OEMIS(2)
+
+Dziennik Ustaw
+
+Poz. 2435
+
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA ORGAN. WYPEŁNIAĆ NA MASZYNIE, KOMPUTEROWO LUB RĘCZNIE, DUŻYMI DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+D. OBLICZENIE WYSOKOŚCI OPŁATY EMISYJNEJ
+Nazwa wyrobów podlegających
+opłacie emisyjnej
+
+Kod CN
+
+Podstawa obliczenia wysokości
+opłaty emisyjnej3)
+
+Opłata emisyjna4)
+
+Stawka opłaty emisyjnej
+
+101.
+
+102.
+
+103.
+
+104.
+
+106.
+
+107.
+
+108.
+
+109.
+
+111.
+
+112.
+
+113.
+
+114.
+
+100.
+
+105.
+
+110.
+
+115.
+
+116.
+
+Razem
+
+E. PODPIS SKŁADAJĄCEGO INFORMACJĘ LUB OSOBY REPREZENTUJĄCEJ
+SKŁADAJĄCEGO INFORMACJĘ
+117. Imię
+
+118. Nazwisko
+
+119. Data wypełnienia informacji (dzień – miesiąc – rok)
+
+120. Podpis składającego informację lub osoby reprezentującej składającego informację
+
+121. Numer telefonu i adres e-mail składającego informację lub osoby reprezentującej składającego informację (pole nieobowiązkowe)
+
+OEMIS(2)
+
+Dziennik Ustaw
+
+Poz. 2435
+
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA ORGAN. WYPEŁNIAĆ NA MASZYNIE, KOMPUTEROWO LUB RĘCZNIE, DUŻYMI DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+F. ADNOTACJE ORGANU
+
+W przypadku informacji złożonej w postaci elektronicznej wypełnienie pól 122, 123 i 124 jest nieobowiązkowe.
+122. Uwagi organu
+
+123. Identyfikator przyjmującego formularz
+
+124. Podpis przyjmującego formularz
+
+Objaśnienia:
+
+Numer PESEL należy podać w przypadku składającego informację będącego osobą fizyczną objętą rejestrem
+PESEL nieprowadzącą działalności gospodarczej lub niebędącą zarejestrowanym podatnikiem podatku od
+towarów i usług.
+Numer zgłoszenia celnego należy podać w przypadku składającego informację będącego importerem paliw
+silnikowych oraz innym podmiotem podlegającym na podstawie przepisów o podatku akcyzowym obowiązkowi
+podatkowemu w zakresie podatku akcyzowego od paliw silnikowych.
+Podstawę obliczenia wysokości opłaty emisyjnej podaje się w tysiącach litrów z dokładnością do trzech miejsc
+po przecinku.
+Kwoty opłaty emisyjnej zaokrągla się do pełnych złotych w ten sposób, że końcówki kwot wynoszące mniej niż
+50 groszy pomija się, a końcówki kwot wynoszące 50 i więcej groszy podwyższa się do pełnych złotych – zgodnie
+z art. 63 § 1 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2021 r. poz. 1540, z późn. zm.).
+
+Pouczenie:
+W przypadku niewpłacenia w obowiązującym terminie opłaty z poz. 20 lub wpłacenia jej w niepełnej wysokości
+niniejsza informacja stanowi podstawę do wystawienia tytułu wykonawczego zgodnie z przepisami ustawy z dnia
+17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2022 r. poz. 479, z późn. zm.).
+
+OEMIS(2)

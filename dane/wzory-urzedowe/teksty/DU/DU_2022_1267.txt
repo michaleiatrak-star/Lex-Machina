@@ -1,0 +1,120 @@
+ŹRÓDŁO: Dz.U. 2022 poz. 1267 (ELI DU/2022/1267) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2022/1267/text.pdf
+SHA-256 PDF: 440954d47784e7048c535bce13269aa439a3b0205e22775638fec1b429c7a769
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2022/1267; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 15 czerwca 2022 r.
+Poz. 1267
+ROZPORZĄDZENIE
+MINISTRA KLIMATU I ŚRODOWISKA 1)
+z dnia 6 czerwca 2022 r.
+w sprawie wzoru legitymacji służbowej inspektora Inspekcji Ochrony Środowiska
+Na podstawie art. 9b ust. 5 ustawy z dnia 20 lipca 1991 r. o Inspekcji Ochrony Środowiska (Dz. U. z 2021 r. poz. 1070)
+zarządza się, co następuje:
+§ 1. Określa się wzór legitymacji służbowej inspektora Inspekcji Ochrony Środowiska stanowiący załącznik do rozporządzenia.
+§ 2. Traci moc rozporządzenie Ministra Środowiska z dnia 22 sierpnia 2018 r. w sprawie wzoru legitymacji służbowej
+inspektora Inspekcji Ochrony Środowiska (Dz. U. poz. 1644).
+§ 3. Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia.
+Minister Klimatu i Środowiska: A. Moskwa
+
+Minister Klimatu i Środowiska kieruje działem administracji rządowej – klimat, na podstawie § 1 ust. 2 pkt 2 rozporządzenia Prezesa
+Rady Ministrów z dnia 27 października 2021 r. w sprawie szczegółowego zakresu działania Ministra Klimatu i Środowiska (Dz. U.
+poz. 1949).
+
+Dziennik Ustaw
+
+Załącznik do rozporządzenia
+Ministra Klimatu i Środowiska
+Poz. 1267
+z dnia 6 czerwca 2022 r. (poz. …)
+Załącznik do rozporządzenia Ministra Klimatu i Środowiska
+
+WZÓR LEGITYMACJI SŁUŻBOWEJ INSPEKTORA
+OCHRONY
+z dnia INSPEKCJI
+6 czerwca 2022 r. (poz.
+1267)
+ŚRODOWISKA
+
+WZÓR LEGITYMACJI SŁUŻBOWEJ INSPEKTORA INSPEKCJI OCHRONY ŚRODOWISKA
+Okładka legitymacji
+Okładka
+legitymacji
+
+Dziennik Ustaw
+
+Poz. 1267
+
+Część wewnętrzna legitymacji
+Część wewnętrzna legitymacji
+Awers
+Awers
+
+Rewers Rewers
+
+Dziennik Ustaw
+
+Poz. 1267
+
+Opis wzoru legitymacji służbowej inspektora Inspekcji Ochrony Środowiska
+
+Okładka legitymacji
+Czarna okładka ze srebrnymi tłoczeniami zawierająca następujące elementy:
+
+napis „RZECZPOSPOLITA POLSKA”;
+
+wizerunek orła ustalony dla godła Rzeczypospolitej Polskiej – zgodny z załącznikiem nr 1 do ustawy z dnia 31 stycznia 1980 r. o godle, barwach i hymnie Rzeczypospolitej Polskiej oraz o pieczęciach państwowych (Dz. U. z 2019 r.
+poz. 1509), bez czerwonego tła;
+
+napis „INSPEKCJA OCHRONY ŚRODOWISKA”.
+
+Część wewnętrzna legitymacji
+Legitymacja o wymiarach 65 × 190 mm, wykonana na papierze zabezpieczonym z bieżącym znakiem wodnym, zalaminowana obustronnie folią zabezpieczającą.
+Awers
+
+Tło giloszowe, wykonane w technice druku irysowego;
+
+elementy graficzne wykonane farbą aktywną w promieniowaniu ultrafioletowym;
+
+w lewej części legitymacji – barwy Rzeczypospolitej Polskiej;
+
+wizerunek orła ustalony dla godła Rzeczypospolitej Polskiej – zgodny z załącznikiem nr 1 do ustawy z dnia 31 stycznia 1980 r. o godle, barwach i hymnie Rzeczypospolitej Polskiej oraz o pieczęciach państwowych, bez czerwonego tła;
+
+napis „RZECZPOSPOLITA POLSKA”;
+
+napis „INSPEKCJA OCHRONY ŚRODOWISKA”;
+
+miejsce na fotografię nanoszoną w procesie personalizacji;
+
+napis „LEGITYMACJA SŁUŻBOWA”;
+
+napis „Ważna do” wraz z miejscem na wpisanie daty ważności legitymacji;
+
+10) napis „Nr” wraz z miejscem na wpisanie numeru legitymacji;
+11) logo Inspekcji Ochrony Środowiska;
+12) zaznaczone miejsce na imię i nazwisko;
+13) napis „INSPEKTOR INSPEKCJI OCHRONY ŚRODOWISKA”;
+14) napis „Legitymacja upoważnia do wstępu i przeprowadzenia bez uprzedzenia, o każdej porze dnia i nocy, kontroli
+przestrzegania przepisów i decyzji administracyjnych w zakresie ochrony środowiska, a w przypadku kontroli
+planowej przedsiębiorcy, po okazaniu upoważnienia i uprzednim zawiadomieniu.
+Policja oraz organy administracji publicznej są prawnie obowiązane do udzielenia pomocy inspektorowi Inspekcji
+Ochrony Środowiska, jeżeli jest to niezbędne do przeprowadzenia czynności kontrolnych.”;
+15) numeracja blankietu legitymacji wykonana techniką druku typograficznego z zastosowaniem farby specjalnej;
+16) mikrodruk w linii pod miejscem umieszczenia podpisu organu wydającego legitymację;
+17) element wykonany farbą optycznie zmienną, techniką sitodruku, utworzony z liter „IOŚ”.
+Rewers
+
+Tło giloszowe, wykonane w technice druku irysowego z elementami mikrodruku;
+
+elementy graficzne wykonane farbą aktywną w promieniowaniu ultrafioletowym;
+
+logo Inspekcji Ochrony Środowiska;
+
+napis „RZECZPOSPOLITA POLSKA”;
+
+wizerunek orła ustalony dla godła Rzeczypospolitej Polskiej – zgodny z załącznikiem nr 1 do ustawy z dnia 31 stycznia 1980 r. o godle, barwach i hymnie Rzeczypospolitej Polskiej oraz o pieczęciach państwowych, bez czerwonego tła;
+
+napis „INSPEKCJA OCHRONY ŚRODOWISKA”.

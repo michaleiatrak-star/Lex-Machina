@@ -1,0 +1,294 @@
+ŹRÓDŁO: Dz.U. 2001 poz. 128 (ELI DU/2001/128) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2001/128/text.pdf
+SHA-256 PDF: c916e695955173e617e2ac9d3ce44795d368547771cdf9017c2c0ea1eb1149d4
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2001/128; wzory_urzedowe.py sprawdz --online)
+
+Dziennik Ustaw Nr 14
+
+— 827 —
+
+poz. 618, z 1999 r. Nr 50, poz. 504 i Nr 93, poz. 1072 oraz
+z 2000 r. Nr 9, poz. 121), dokonuje si´ zmiany specjalnoÊci kszta∏cenia polegajàcej na wprowadzeniu nast´pujàcych specjalnoÊci zawodowych:
+
+Poz. 126, 127 i 128
+
+— administracja europejska.
+§ 2. Rozporzàdzenie wchodzi w ˝ycie po up∏ywie
+14 dni od dnia og∏oszenia.
+
+— informatyka w zarzàdzaniu,
+
+Minister Edukacji Narodowej: E. Wittbrodt
+
+ROZPORZÑDZENIE MINISTRA FINANSÓW
+z dnia 2 lutego 2001 r.
+zmieniajàce rozporzàdzenie w sprawie sposobu obliczania wp∏at zak∏adów ubezpieczeƒ na pokrycie kosztów
+nadzoru nad dzia∏alnoÊcià ubezpieczeniowà i brokerskà oraz kosztów dzia∏alnoÊci Rzecznika Ubezpieczonych
+i jego Biura, terminów uiszczenia tych wp∏at i wysokoÊci odsetek za ich nieuiszczenie w terminie.
+Na podstawie art. 84 ust. 4 ustawy z dnia 28 lipca
+1990 r. o dzia∏alnoÊci ubezpieczeniowej (Dz. U. z 1996 r.
+Nr 11, poz. 62, z 1997 r. Nr 43, poz. 272, Nr 88, poz. 554,
+Nr 107, poz. 685, Nr 121, poz. 769 i 770 i Nr 139,
+poz. 934, z 1998 r. Nr 155, poz. 1015, z 1999 r. Nr 49,
+poz. 483, Nr 101, poz. 1178 i Nr 110, poz. 1255 oraz
+z 2000 r. Nr 43, poz. 483, Nr 48, poz. 552, Nr 70, poz. 819,
+Nr 114, poz. 1193 i Nr 116, poz. 1216) zarzàdza si´, co
+nast´puje:
+§ 1. W rozporzàdzeniu Ministra Finansów z dnia
+30 grudnia 1998 r. w sprawie sposobu obliczania wp∏at
+zak∏adów ubezpieczeƒ na pokrycie kosztów nadzoru
+nad dzia∏alnoÊcià ubezpieczeniowà i brokerskà oraz
+kosztów dzia∏alnoÊci Rzecznika Ubezpieczonych i jego
+
+Biura, terminów uiszczenia tych wp∏at i wysokoÊci odsetek za ich nieuiszczenie w terminie (Dz. U. Nr 166,
+poz. 1212 oraz z 2000 r. Nr 3, poz. 35 i Nr 100, poz. 1076)
+w § 6 w ust. 1 wprowadza si´ nast´pujàce zmiany:
+1) w pkt 1 wyrazy „0,11%” zast´puje si´ wyrazami
+„0,075%”;
+2) w pkt 2 wyrazy „0,055‰” zast´puje si´ wyrazami
+„0,0375‰”.
+§ 2. Rozporzàdzenie wchodzi w ˝ycie z dniem og∏oszenia z mocà od dnia 1 stycznia 2001 r.
+Minister Finansów: J. Bauc
+
+ROZPORZÑDZENIE MINISTRA FINANSÓW
+z dnia 16 lutego 2001 r.
+w sprawie wzoru sprawozdania finansowego o êród∏ach i wysokoÊci pozyskanych funduszy
+oraz wydatkach poniesionych na cele referendalne.
+Na podstawie art. 47 ustawy z dnia 15 wrzeÊnia
+2000 r. o referendum lokalnym (Dz. U. Nr 88, poz. 985)
+zarzàdza si´, co nast´puje:
+§ 1. Ustala si´ wzór sprawozdania finansowego
+o êród∏ach i wysokoÊci pozyskanych funduszy oraz wydatkach poniesionych na cele referendalne, sporzàdza-
+
+nego przez pe∏nomocnika inicjatora referendum lokalnego, stanowiàcy za∏àcznik do rozporzàdzenia.
+§ 2. Rozporzàdzenie wchodzi w ˝ycie po up∏ywie
+14 dni od dnia og∏oszenia.
+Minister Finansów: J. Bauc
+Za∏àcznik do rozporzàdzenia Ministra Finansów
+z dnia 16 lutego 2001 r. (poz. 128)
+
+WZÓR
+SPRAWOZDANIA FINANSOWEGO
+.......................................................................................
+(pe∏na nazwa inicjatora referendum)
+
+.......................................................................................
+(adres)
+
+*) Zarzàd ...........................................................................................................................................................................
+(gminy, powiatu, województwa — nazwa i siedziba)
+
+*) Wojewódzki Komisarz Wyborczy w ...........................................................................................................................
+*) zast´pca Wojewódzkiego Komisarza Wyborczego w ...............................................................................................
+
+Dziennik Ustaw Nr 14
+
+— 828 —
+
+Poz. 128
+
+Sprawozdanie finansowe
+o êród∏ach i wysokoÊci pozyskanych funduszy oraz wydatkach poniesionych na cele referendalne, sporzàdzone przez pe∏nomocnika inicjatora referendum ........................................................................... przeprowadzonego
+(gminnego, powiatowego, wojewódzkiego)
+
+w dniu ......................................... w sprawie ...................................................................................................................
+W wykonaniu obowiàzku na∏o˝onego art. 44 ust. 1*) i art. 45*) ustawy z dnia 15 wrzeÊnia 2000 r. o referendum lokalnym (Dz. U. Nr 88, poz. 985) przedstawia si´ sprawozdanie finansowe o êród∏ach i wysokoÊci pozyskanych funduszy oraz o wydatkach poniesionych na cele referendalne:
+Pozyskane Êrodki
+1. ...................................................................................................................
+(pe∏na nazwa inicjatora referendum)
+
+zgromadzi∏ na cele referendalne kwot´
+
+..................... z∏,
+
+obejmujàcà Êrodki ze êróde∏ w∏asnych, z tego pochodzàce:
+1) ze zbiórek publicznych
+
+..................... z∏,
+
+2) z darowizn
+w tym od1: .......................
+
+..................... z∏,
+
+..................... z∏,
+
+3) z funduszu wyborczego partii politycznych
+w tym od1: .........................
+
+..................... z∏,
+
+..................... z∏,
+
+4) ze Êrodków w∏asnych inicjatorów referendum
+
+..................... z∏,
+
+5) z kredytu bankowego
+w tym od1: .........................
+
+..................... z∏,
+
+..................... z∏,
+
+6) z po˝yczek pozabankowych
+w tym od1: .........................
+
+..................... z∏,
+
+..................... z∏,
+
+7) ze sprzeda˝y cegie∏ek na cele referendalne
+
+..................... z∏,
+
+8) ze Êwiadczeƒ niepieni´˝nych (rzeczowych i us∏ug), których wartoÊç
+oszacowana jest wed∏ug cen rynkowych
+w tym od1: ..............................
+..................... z∏,
+
+..................... z∏,
+
+9) z innych êróde∏ (okreÊliç, jakie)
+
+..................... z∏,
+
+.......................................................................
+
+..................... z∏.
+
+Poniesione wydatki
+2. Wydatki poniesione w zwiàzku z referendum ze Êrodków w∏asnych (z ust. 1) w kwocie
+
+..................... z∏,
+
+w tym na:
+1) pokrycie kosztów funkcjonowania inicjatora referendum
+
+..................... z∏,
+
+2) op∏aty za korzystanie ze Êrodków masowego przekazu
+
+..................... z∏,
+
+w tym na:
+— dzienniki i czasopisma
+
+..................... z∏,
+
+— radio
+
+..................... z∏,
+
+— telewizj´
+
+..................... z∏,
+
+3) wykonanie i rozprowadzanie materia∏ów referendalnych
+
+..................... z∏,
+
+w tym na:
+— plakaty referendalne
+
+..................... z∏,
+
+— wydawnictwa
+
+..................... z∏,
+
+— ulotki, plakietki, znaczki, reklamówki itp.
+
+..................... z∏,
+
+—————————
+
+*) Niepotrzebne skreÊliç.
+1 Wymieniç podmioty, od których uzyskano Êrodki na cele referendalne.
+
+Dziennik Ustaw Nr 14
+
+— 829 —
+
+Poz. 128 i 129
+
+4) organizacj´ spotkaƒ z mieszkaƒcami (wynaj´cie sali, sprz´tu, nag∏oÊnienie itp.)
+
+..................... z∏,
+
+5) przejazdy osób reprezentujàcych inicjatora referendum
+
+..................... z∏,
+
+6) pozosta∏e (okreÊliç, jakie)
+
+..................... z∏,
+
+.............................................................................................
+
+..................... z∏.
+
+3. Nadwy˝ka pozyskanych Êrodków nad wydatkami na cele referendalne w kwocie ........................... z∏ zosta∏a
+przekazana ni˝ej wymienionym instytucjom charytatywnym:
+(pe∏na nazwa instytucji charytatywnej i adres jej siedziby)
+1) ................................. z∏, z przeznaczeniem na cel ...............................................................................................,
+2) ................................. z∏, z przeznaczeniem na cel ...............................................................................................,
+3) ................................. z∏, z przeznaczeniem na cel ...............................................................................................
+4. Niedobór Êrodków2 po uwzgl´dnieniu kwoty wydatków i wysokoÊci pozyskanych Êrodków ..................... z∏.
+èród∏a pokrycia niedoboru:
+1) ......................................................................................................................
+
+.................... z∏,
+
+2) ......................................................................................................................
+
+..................... z∏.
+
+5. OÊwiadczam, ˝e inicjator referendum nie przyjmowa∏ na cele referendalne Êrodków finansowych ze êróde∏
+obj´tych zakazem, o którym mowa w art. 43 ustawy o referendum lokalnym.
+............................................, dnia .........................
+(miejscowoÊç)
+
+............................................................................................................
+(imi´, nazwisko pe∏nomocnika inicjatora referendum)
+
+............................................................................................................
+(adres pe∏nomocnika inicjatora referendum)
+
+............................................................................................................
+(podpis pe∏nomocnika inicjatora referendum)3
+
+———————
+
+2 Nie dotyczy us∏ug, o których mowa w ust. 1 pkt 8.
+3 Za∏àczyç pe∏nomocnictwo udzielane przez inicjatora referendum.
+
+ROZPORZÑDZENIE MINISTRA FINANSÓW
+z dnia 19 lutego 2001 r.
+zmieniajàce rozporzàdzenie w sprawie oznaczania wyrobów znakami akcyzy.
+Na podstawie art. 1 ust. 2, art. 5 ust. 6, art. 6 ust. 5
+pkt 1, art. 7 ust. 6 pkt 1, art. 8 ust. 3, art. 12 ust. 2, art. 13
+ust. 4, art. 17 i art. 19 ust. 2 ustawy z dnia 2 grudnia
+1993 r. o oznaczaniu wyrobów znakami skarbowymi
+akcyzy (Dz. U. Nr 127, poz. 584, z 1997 r. Nr 88, poz. 554
+i Nr 121, poz. 770, z 1999 r. Nr 83, poz. 931 oraz z 2000 r.
+Nr 120, poz. 1268 i Nr 122, poz. 1323) i art. 6 ust. 10 pkt 2
+i art. 35 ust. 4 ustawy z dnia 8 stycznia 1993 r. o podatku od towarów i us∏ug oraz o podatku akcyzowym
+(Dz. U. Nr 11, poz. 50, Nr 28, poz. 127 i Nr 129, poz. 599,
+z 1994 r. Nr 132, poz. 670, z 1995 r. Nr 44, poz. 231
+i Nr 142, poz. 702 i 703, z 1996 r. Nr 137, poz. 640,
+z 1997 r. Nr 111, poz. 722, Nr 123, poz. 776 i 780, Nr 137,
+
+poz. 926, Nr 141, poz. 943 i Nr 162, poz. 1104, z 1998 r.
+Nr 139, poz. 905 i Nr 161, poz. 1076, z 1999 r. Nr 50,
+poz. 499, Nr 57, poz. 596 i Nr 95, poz. 1100, z 2000 r.
+Nr 68, poz. 805 i Nr 105, poz. 1107 oraz z 2001 r. Nr 12,
+poz. 92) zarzàdza si´, co nast´puje:
+§ 1. W rozporzàdzeniu Ministra Finansów z dnia
+19 lutego 1994 r. w sprawie oznaczania wyrobów znakami akcyzy (Dz. U. Nr 26, poz. 93, Nr 43, poz. 167,
+Nr 71, poz. 313 i Nr 127, poz. 629, z 1995 r. Nr 135,
+poz. 664 i Nr 148, poz. 723, z 1996 r. Nr 23, poz. 105,
+Nr 51, poz. 219, Nr 149, poz. 706 i Nr 158, poz. 812,
+z 1998 r. Nr 65, poz. 425 oraz z 2000 r. Nr 116, poz. 1221)
+wprowadza si´ nast´pujàce zmiany:

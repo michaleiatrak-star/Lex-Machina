@@ -1,5 +1,6 @@
 # CHANGELOG — dr-12-sadownictwo-prokuratura-zawody-prawnicze
 
+- 4.54 (2026-12-19): WZORY-URZEDOWE.md dziedziny: wzory z rozporządzeń (rejestr JUR:wzory-urzedowe, ELI), czytane przez indeks prawa aplikacji z codzienną kontrolą zmian; odesłanie w SKILL.md
 - 4.53 (2026-12-18): W-6 z wyprzedzeniem: PUSP 2026/1621 od 2026-12-19 (art. 5, 157, 175da) — nagłówki 8 modułów, katalog t.j.; migawka zamknięta
 - 4.52 (2026-12-18): W-6: KPK 2026/1600 w mocy od 2026-12-18 — znaczniki [OD] zamienione w pozostałych modułach i katalogu t.j.; migawka zamknięta
 - 4.51 (2026-12-18): mod-ustawa-adwokatura i mod-ustawa-radcowie-prawni: sekcja 7a „Uchybienie terminu przez pełnomocnika” — przywrócenie terminu (art. 168–172 KPC: tydzień od ustania przyczyny, równoczesne dokonanie czynności, rok) i odpowiedzialność odszkodowawcza (art. 471, 750, 118 KC); KPK 2026/1600 weszła 2026-12-18 — poza zakresem modułów; mod-ustawa-regulatorzy: PrEn zm. 2026/1709 od 2026-12-31 (art. 7, 8, 9c, 16); migawka DR-12 zamknięta 2026-12-18, otwarte 0 (ELI 2026-12-18)

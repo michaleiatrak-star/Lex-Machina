@@ -1,0 +1,172 @@
+ŹRÓDŁO: Dz.U. 2014 poz. 1476 (ELI DU/2014/1476) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2014/1476/text.pdf
+SHA-256 PDF: b5b482bcd2ae5c8e48d3c424266e5e4845cc7993e668224a7705b01e384da0f0
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2014/1476; wzory_urzedowe.py sprawdz --online)
+
+Marek Głuch
+
+DZIENNIK USTAW
+
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 29 października 2014 r.
+Poz. 1476
+
+ROZPORZĄDZENIE
+MINISTRA SPRAW WEWNĘTRZNYCH 1)
+
+z dnia 10 października 2014 r.
+
+w sprawie wzoru formularza listy podróżujących dla wycieczek w Unii Europejskiej2)
+Na podstawie art. 287 ust. 1 ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach (Dz. U. poz. 1650 oraz z 2014 r. poz. 463
+i 1004) zarządza się, co następuje:
+§ 1. Określa się wzór formularza listy podróżujących dla wycieczek w Unii Europejskiej, stanowiący załącznik do rozporządzenia.
+
+§ 2. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.3)
+
+Minister Spraw Wewnętrznych: wz. P. Stachańczyk
+
+Minister Spraw Wewnętrznych kieruje działem administracji rządowej – sprawy wewnętrzne, na podstawie § 1 ust. 2 rozporządzenia
+Prezesa Rady Ministrów z dnia 18 listopada 2011 r. w sprawie szczegółowego zakresu działania Ministra Spraw Wewnętrznych
+(Dz. U. Nr 248, poz. 1491).
+Niniejsze rozporządzenie w zakresie swojej regulacji wdraża decyzję Rady 94/795/WSiSW z dnia 30 listopada 1994 r. w sprawie
+wspólnych działań przyjętych przez Radę na podstawie art. K.3 ust. 2 lit. b) Traktatu o Unii Europejskiej w sprawie ułatwień podróży
+dla uczniów pochodzących z państw trzecich przebywających w Państwach Członkowskich (Dz. Urz. WE L 327 z 19.12.1994).
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Spraw Wewnętrznych i Administracji z dnia 22 września
+2005 r. w sprawie wzoru formularza listy podróżujących dla wycieczek w Unii Europejskiej (Dz. U. Nr 188, poz. 1582), które traci
+moc z dniem wejścia w życie niniejszego rozporządzenia na podstawie art. 520 pkt 1 ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach (Dz. U. poz. 1650 oraz z 2014 r. poz. 463 i 1004).
+
+WZÓR
+
+WZÓR
+
+Poz. 1476
+Załącznik
+dorozporządzenia
+rozporządzenia
+Załącznik do
+Ministra Spraw Wewnętrznych
+z dnia 10Spraw
+października
+2014 r. (poz. 1476)
+Ministra
+Wewnętrznych
+z dnia ……………….. r. (poz. …….)
+
+Dziennik Ustaw
+
+LISTALISTA
+PODRÓŻUJĄCYCH
+UNII
+EUROPEJSKIEJ
+PODRÓŻUJĄCYCH
+DLAWYCIECZEK
+WYCIECZEK WW
+UNII
+EUROPEJSKIEJ
+LIST OF
+TRAVELLERS
+TRIPS
+WITHIN
+EUROPEAN
+UNION
+LIST OF TRAVELLERS FOR TRIPS WITHIN THE EUROPEAN UNION
+LISTEVOYAGEURS
+DES VOYAGEURS
+POUR
+DESEXCURSION
+EXCURSION DE
+L’UNION
+EUROPÉENNE
+LISTE DES
+POUR
+L´UNION
+EUROPÉENNE
+
+Nazwa szkoły /
+Name of school / Nom de l’école
+Adres szkoły /
+Address of school / Adresse de l’école
+Cel i długość podróży /
+Destination and duration of journey / Destination et durée du voyage
+Imię (imiona) i nazwisko (nazwiska) towarzyszącego nauczyciela (towarzyszących nauczycieli) /
+Name(s) of accompanying teacher(s) / Prénom (prénoms) et nom (noms) de l’enseignant (des enseignants) accompagnant
+Potwierdza się prawdziwość podanych informacji. Potwierdza się prawdziwość zamieszczonych na liście danych
+Rodzice (opiekunowie) niepełnoletnich uczniów wyrazili osób podróżujących niebędących obywatelami państwa
+zgodę na ich udział w wycieczce, w każdym członkowskiego Unii Europejskiej. Podróżujący są uprawnieni
+indywidualnym przypadku.
+do ponownego wjazdu na terytorium Rzeczypospolitej
+Hereby, the authenticity of provided information is Polskiej.
+confirmed. Parents (guardians) of under-aged pupils have Hereby, the authenticity of data regarding listed travellers, who
+expressed consent for their participation in the trip in are not citizens of a European Union Member State, is
+confirmed. Travellers are eligible for re-entry into the territory
+each individual case.
+Je confirme l’autenticité des informations communiquées. of the Republic of Poland.
+Les parents (personnes en charges) des élèves mineurs Je confirme l’autenticité des données personnelles des
+ont exprimé l’accord pour leur participation au voyage, voyageurs figurant sur la liste qui ne sont pas des citoyens d’un
+pays membre de l’Union européenne.
+dans chaque cas individuel.
+Les voyageurs ont le droit de rentrer sur le territore de la
+République de Pologne.
+…………………………
+..........…………...
+Miejscowość / Place / Lieu
+
+……………………….
+
+Pieczęć urzędowa /
+Official stamp / Sceau officiel
+
+Data / Date / Date
+
+……………………………...
+Dyrektor szkoły /
+School Principal / Directeur de l’école
+
+…………………………
+
+……………………….
+
+………………………..
+
+…………………………..
+
+Miejscowość / Place / Lieu
+
+Pieczęć urzędowa /
+Official stamp / Sceau officiel
+
+Numer /
+Number/
+Numéro
+
+Nazwisko /
+Surname / Nom
+
+Imię /
+First name / Prénom
+
+Miejsce urodzenia /
+Place of birth / Lieu
+de naissance
+
+Data / Date / Date
+
+Data urodzenia /
+Date of birth / Date
+de naissance
+
+Wojewoda /
+Voivod / Voïvode
+
+Obywatelstwo /
+Nationality /
+Nationalité
+
+Dziennik Ustaw
+
+Poz. 1476
+
+Miejsce na fotografie dla podróżujących bez dokumentu tożsamości zawierającego fotografię /
+Place for photographs of persons travelling without an ID with a photograph / Place pour des photos des
+voyageurs avec une pièce d’identité sans photo

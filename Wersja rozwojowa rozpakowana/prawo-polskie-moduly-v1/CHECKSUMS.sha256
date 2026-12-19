@@ -1,5 +1,5 @@
 756ed5637a935dba85795a39c4d64fb57634c3636ae0c96a8a4386991d9904d6  ./PORTABILITY-MANIFEST.md
-c020d7b1ae42082ff8414262ac9c73d790970db8fcfbd7313b04eff5bef16b91  ./SKILL.md
+177c07c0108236bbb73a13a9dd4ed049272dfc47e3ab84fd7b0c0a36c1816032  ./SKILL.md
 c73017a349237cb8f10084fecb4ee8f0de64f2cdc336ddec94c7d29b90409f92  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
 9b201bdee10ad476a9f11e86b9eec2b6c074e8dc7bc0f7dad6fedc976a3d61e8  ./krajowe/analiza-sadowa-v6/PRAWO-PL.md
@@ -8,6 +8,7 @@ e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.
 4e51b24eadf7ff51856ca41ff2c0e28ea7c3f075390bb80da5e16da4109f9f34  ./krajowe/analizator-umow-v1/PRAWO-PL-A.md
 4aeaa2c0ba50b9d2887ae83756bddfea9490fba5a0e36c877eb6014327596f8a  ./krajowe/analizator-umow-v1/PRAWO-PL-B.md
 2b462d35182db25498bf8f9dfdc8adbe040a894d92699e6a8c2eb2c7ff97d2aa  ./krajowe/analizator-umow-v1/mod-J1-najem-przepisy.md
+9f3b19a12dd75f1e45742def165395f360e9d8844db0faa87f732ea6e20718c4  ./krajowe/analizator-umow-v1/mod-J22-kc-umowy-nazwane.md
 be140b8e0c5cb5ab3988999c7393615044db8dcc062493f9733abb7200cd208c  ./krajowe/analizator-umow-v1/mod-J9-ip-prawa-autorskie-przepisy.md
 668fb4e39cb4f3c6eb878991b99b544bb67f4fa6c5f45e8b8ffea60865a006fc  ./krajowe/analizator-umow-v1/mod-shared-ius-cogens-katalog.md
 39c2d19103887cae1d5637b312583f39c9d547772052efd5d4dbbadb8242d262  ./krajowe/analizator-umow-v1/mod-shared-regulatory-horizon-status.md
@@ -21,4 +22,6 @@ be140b8e0c5cb5ab3988999c7393615044db8dcc062493f9733abb7200cd208c  ./krajowe/anal
 e54a3d79fbc1cc3fd3412debcf5d4dc49378a2dac74f1851011c171755db7923  ./krajowe/shared/PRAWO-PL-DOWODY.md
 f3bbe0a6fe157a1f20804b6a563b1cde8b4de690a96a16a51569c68addbcd490  ./krajowe/shared/PRAWO-PL-WALIDACJA.md
 876db9033a2166b4648a4255288c970ad4b4c7050d7a9c3d804591f1d49785c3  ./krajowe/shared/PRAWO-PL-ZRODLA.md
-b3a13507fffbda51ec58d0881b96dcf45fdc84707c95db5f423b7cfeb54efd58  ./references/CHANGELOG.md
+601965a6ba6fd762d0e2a5fa3f67dd88d92989828210766a6453936b14541f69  ./krajowe/wzory-urzedowe/WZORY-URZEDOWE.md
+84290037970cb3cde44c3c098e5f15dd148a5a0fe1a6b6b09a3f6d5557cad373  ./krajowe/wzory-urzedowe/rejestr/DU.json
+6d3a1de10ade53c342805bf1265667a8f967dbde02c24c44d211a8e042a574d5  ./references/CHANGELOG.md

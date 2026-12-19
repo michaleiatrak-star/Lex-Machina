@@ -1,0 +1,188 @@
+ŹRÓDŁO: Dz.U. 2023 poz. 2493 (ELI DU/2023/2493) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2023/2493/text.pdf
+SHA-256 PDF: 3d0a35a224785ece5b66cbe3d1fa1ac4800e33d023ebc441d27d960fcdec8718
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2023/2493; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 16 listopada 2023 r.
+Poz. 2493
+ROZPORZĄDZENIE
+MINISTRA KLIMATU I ŚRODOWISKA 1)
+z dnia 13 listopada 2023 r.
+w sprawie wzoru legitymacji służbowej pracowników Państwowego Instytutu Geologicznego –
+Państwowego Instytutu Badawczego realizujących zadania państwowej służby geologicznej
+Na podstawie art. 163 ust. 10 ustawy z dnia 9 czerwca 2011 r. – Prawo geologiczne i górnicze (Dz. U. z 2023 r. poz. 633,
+1688 i 2029) zarządza się, co następuje:
+§ 1. Wzór legitymacji służbowej pracowników Państwowego Instytutu Geologicznego – Państwowego Instytutu
+Badawczego realizujących zadania państwowej służby geologicznej określa załącznik do rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie z dniem 1 stycznia 2024 r.
+Minister Klimatu i Środowiska: A. Moskwa
+
+	Minister Klimatu i Środowiska kieruje działem administracji rządowej – środowisko, na podstawie § 1 ust. 2 pkt 3 rozporządzenia
+Prezesa Rady Ministrów z dnia 27 października 2021 r. w sprawie szczegółowego zakresu działania Ministra Klimatu i Środowiska
+(Dz. U. poz. 1949).
+
+Dziennik Ustaw
+
+Załącznik
+Załącznik do
+do rozporządzenia
+rozporządzenia
+Poz. 2493
+Ministra
+Klimatu
+Ministra Klimatu ii Środowiska
+Środowiska
+zz dnia
+listopada
+2023
+dnia 13 listopada 2023 r.r.
+Załącznik do rozporządzenia Ministra Klimatu i Środowiska
+z dnia 13 listopada 2023 r. (Dz. U. poz. 2493)
+
+WZÓR
+WZÓR LEGITYMACJI
+LEGITYMACJI SŁUŻBOWEJ
+SŁUŻBOWEJ PRACOWNIKÓW
+PRACOWNIKÓW PAŃSTWOWEGO
+PAŃSTWOWEGO INSTYTUTU
+INSTYTUTU
+WZÓR LEGITYMACJI SŁUŻBOWEJ PRACOWNIKÓW PAŃSTWOWEGO INSTYTUTU GEOLOGICZNEGO –
+GEOLOGICZNEGO
+GEOLOGICZNEGO –– PAŃSTWOWEGO
+PAŃSTWOWEGO INSTYTUTU
+INSTYTUTU BADAWCZEGO
+BADAWCZEGO
+PAŃSTWOWEGO INSTYTUTU BADAWCZEGO REALIZUJĄCEGO ZADANIA
+PAŃSTWOWEJ
+SŁUŻBY
+GEOLOGICZNEJ
+REALIZUJĄCEGO
+ZADANIA
+PAŃSTWOWEJ
+SŁUŻBY GEOLOGICZNEJ
+
+REALIZUJĄCEGO ZADANIA PAŃSTWOWEJ SŁUŻBY GEOLOGICZNEJ
+StronaStrona
+zewnętrzna
+Strona zewnętrzna
+zewnętrzna
+
+LEGITYMACJA
+LEGITYMACJA SŁUŻBOWA
+SŁUŻBOWA
+PAŃSTWOWY
+PAŃSTWOWY INSTYTUT
+INSTYTUT
+GEOLOGICZNY
+GEOLOGICZNY
+
+–– PAŃSTWOWY
+PAŃSTWOWY INSTYTUT
+INSTYTUT
+BADAWCZY
+BADAWCZY
+UL. RAKOWIECKA
+RAKOWIECKA 44
+00-975
+00-975 WARSZAWA
+WARSZAWA
+
+Strona wewnętrzna
+
+wewnętrzna
+StronaStrona
+wewnętrzna
+PAŃSTWOWY
+PAŃSTWOWY INSTYTUT
+INSTYTUT
+GEOLOGICZNY
+GEOLOGICZNY
+
+–– PAŃSTWOWY
+PAŃSTWOWY INSTYTUT
+INSTYTUT
+Zdjęcie
+Zdjęcie
+45 mm x 35 mm
+45 mm x 35 mm
+
+BADAWCZY
+BADAWCZY
+
+PAŃSTWOWA
+PAŃSTWOWA SŁUŻBA
+SŁUŻBA
+GEOLOGICZNA
+GEOLOGICZNA
+
+LEGITYMACJA
+LEGITYMACJANR
+NR …/…
+(pieczątka okrągła)
+(pieczątka okrągła)
+
+.………..………………………
+.………..………………………
+(nazwisko,
+(nazwisko,imię)
+imię)
+
+…………………………..
+…………………………..
+(podpis posiadacza legitymacji)
+(podpis posiadacza legitymacji)
+
+…………………………………
+…………………………………
+(stanowisko
+(stanowiskosłużbowe)
+służbowe)
+
+..…………………….………..…
+..…………………….………..…
+(data
+(data ii miejsce
+miejsce wystawienia)
+wystawienia)
+
+Dziennik Ustaw
+
+Poz. 2493
+
+Opis:
+Legitymacja służbowa ma formę 4-stronicowego tekturowego dokumentu o wymiarach 105 x 74 mm, gramaturze 200,
+posiada kolor biały oraz miękką zalaminowaną okładkę, tekst pisany jest czcionką w kolorze czarnym, styl czcionki – Times
+New Roman.
+Strona zewnętrzna:
+
+Logo Państwowego Instytutu Geologicznego – Państwowego Instytutu Badawczego w kolorze białym, czarnym
+i czerwonym.
+
+Napis „LEGITYMACJA SŁUŻBOWA” pisany wielkimi literami, pogrubioną czcionką 12.
+
+Napis „PAŃSTWOWY INSTYTUT GEOLOGICZNY – PAŃSTWOWY INSTYTUT BADAWCZY” pisany wielkimi literami, pogrubioną czcionką 10.
+
+Napis „UL. RAKOWIECKA 4 00-975 WARSZAWA” pisany wielkimi literami, czcionką 10.
+
+Strona wewnętrzna:
+
+Miejsce na zdjęcie posiadacza legitymacji o wymiarach 45 mm x 35 mm.
+
+Napis „(pieczątka okrągła)” pisany małymi literami, czcionką 9.
+
+Napis „(podpis posiadacza legitymacji)” pisany małymi literami, czcionką 9.
+
+Napis „PAŃSTWOWY INSTYTUT GEOLOGICZNY – PAŃSTWOWY INSTYTUT BADAWCZY” pisany wielkimi literami, pogrubioną czcionką 10.
+
+Napis „PAŃSTWOWA SŁUŻBA GEOLOGICZNA” pisany wielkimi literami, pogrubioną czcionką 10.
+
+Napis „LEGITYMACJA NR …/…” pisany wielkimi literami, pogrubioną czcionką 12.
+
+Napis „(nazwisko, imię)” pisany małymi literami, pogrubioną czcionką 9.
+
+Napis „(stanowisko służbowe)” pisany małymi literami, czcionką 9.
+
+Napis „(data i miejsce wystawienia)” pisany małymi literami, czcionką 9.

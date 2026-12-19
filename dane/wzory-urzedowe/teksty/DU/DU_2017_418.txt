@@ -1,0 +1,79 @@
+ŹRÓDŁO: Dz.U. 2017 poz. 418 (ELI DU/2017/418) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2017/418/text.pdf
+SHA-256 PDF: 70b197b3a3ed492d2b8c7274f9b3539049104cb1558b6e683e27bb41ca3ca8e6
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2017/418; wzory_urzedowe.py sprawdz --online)
+
+Krzysztof Madej
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 28 lutego 2017 r.
+Poz. 418
+ROZPORZĄDZENIE
+MINISTRA ROZWOJU I FINANSÓW 1)
+z dnia 24 lutego 2017 r.
+w sprawie wzoru informacji dotyczącej stosunku podległości służbowej pracowników jednostek organizacyjnych
+Krajowej Administracji Skarbowej oraz funkcjonariuszy Służby Celno-Skarbowej
+Na podstawie art. 147 ust. 6 ustawy z dnia 16 listopada 2016 r. o Krajowej Administracji Skarbowej (Dz. U. poz. 1947
+i 2255 oraz z 2017 r. poz. 88, 244 i 379) zarządza się, co następuje:
+§ 1. Określa się wzór informacji składanej przez pracowników oraz funkcjonariuszy Służby Celno-Skarbowej zatrudnionych albo pełniących służbę w jednostkach organizacyjnych Krajowej Administracji Skarbowej o zaistnieniu przesłanek
+określonych w art. 147 ust. 1 ustawy z dnia 16 listopada 2016 r. o Krajowej Administracji Skarbowej, stanowiący załącznik
+do rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie z dniem 1 marca 2017 r.2)
+Minister Rozwoju i Finansów: wz. W. Janczyk
+
+Minister Rozwoju i Finansów kieruje działem administracji rządowej – finanse publiczne, na podstawie § 1 ust. 2 pkt 2 rozporządzenia Prezesa Rady Ministrów z dnia 30 września 2016 r. w sprawie szczegółowego zakresu działania Ministra Rozwoju i Finansów
+(Dz. U. poz. 1595).
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Finansów z dnia 19 marca 2015 r. w sprawie wzoru informacji dotyczącej stosunku podległości służbowej funkcjonariuszy celnych, członków korpusu służby cywilnej oraz pracowników odpowiednio pełniących służbę albo zatrudnionych w jednostkach organizacyjnych Służby Celnej (Dz. U. poz. 420), które traci moc
+z dniem wejścia w życie niniejszego rozporządzenia w związku z wejściem w życie ustawy z dnia 16 listopada 2016 r. o Krajowej
+Administracji Skarbowej (Dz. U. poz. 1947 i 2255 oraz z 2017 r. poz. 88, 244 i 379).
+
+Dziennik Ustaw
+
+Załącznik do rozporządzenia
+Poz. 418
+Ministra Rozwoju i Finansów
+z dnia
+24 lutego2017 r. (poz.
+Załącznik do rozporządzenia Ministra Rozwoju
+...) i Finansów z dnia 24 lutego 2017 r. (poz. 418)
+
+– 2 –
+
+……………………….…………
+
+WZÓR
+WZÓR
+
+(imię i nazwisko)
+
+…………………………………
+
+(stanowisko, stopień służbowy )
+
+…………………………………
+
+(miejsce pracy, miejsce służby )
+
+INFORMACJA
+Na podstawie art. 147 ust. 2 ustawy z dnia 16 listopada 2016 r. o Krajowej Administracji
+Skarbowej (Dz. U. poz. 1947, z późn. zm.) informuję, że w odniesieniu do niżej wymienionej
+(wymienionych) osoby (osób) zaistniały przesłanki określone w art. 147 ust. 1 tej ustawy:
+1. …………………………………………………………………………………………….
+2. ……………………………………………………………………………………………..
+3. ……………………………………………………………………………………………..
+………………………………………..
+(podpis osoby składającej informację)
+
+……………………………….
+(miejscowość, data)
+
+Objaśnienia:
+Dotyczy funkcjonariusza Służby Celno-Skarbowej.
+Niepotrzebne skreślić.
+Należy podać imię (imiona) i nazwisko oraz odpowiednio miejsce pracy pracownika albo służby
+funkcjonariusza Służby Celno-Skarbowej, będącego małżonkiem, osobą pozostającą w stosunku
+pokrewieństwa do drugiego stopnia włącznie, powinowactwa pierwszego stopnia, przysposobienia, opieki
+lub kurateli albo osobą prowadzącą wspólne gospodarstwo domowe z pracownikiem albo
+funkcjonariuszem Służby Celno-Skarbowej składającym informację.

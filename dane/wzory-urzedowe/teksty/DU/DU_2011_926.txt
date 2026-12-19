@@ -1,0 +1,88 @@
+ŹRÓDŁO: Dz.U. 2011 poz. 926 (ELI DU/2011/926) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2011/926/text.pdf
+SHA-256 PDF: cb86d58aa8849010e1b08ebeb62e3cbb8c1a8418f61dc325defc860f35d6ed61
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2011/926; wzory_urzedowe.py sprawdz --online)
+
+Dziennik Ustaw Nr 156
+
+Elektronicznie
+Grzegorz Paczowski
+
+— 9222 —
+
+Poz. 926
+
+ROZPORZĄDZENIE PREZESA RADY MINISTRÓW
+z dnia 20 lipca 2011 r.
+
+w sprawie wzoru świadectwa akredytacji bezpieczeństwa systemu teleinformatycznego
+Na podstawie art. 48 ust. 13 ustawy z dnia 5 sierpnia 2010 r. o ochronie informacji niejawnych (Dz. U.
+Nr 182, poz. 1228) zarządza się, co następuje:
+§ 1. 1. Ustala się wzór świadectwa akredytacji bezpieczeństwa systemu teleinformatycznego.
+
+§ 3. Rozporządzenie wchodzi w życie po upływie
+14 dni od dnia ogłoszenia.
+
+2. Wzór świadectwa, o którym mowa w ust. 1, stanowi załącznik do rozporządzenia.
+
+offsetowym w kolorze beżowym, formatu A4, z tłem
+rastrowanym i z tekstem o treści „Agencja Bezpieczeństwa Wewnętrznego” albo „Służba Kontrwywiadu Wojskowego” — w zależności od służby, która
+udzieliła akredytacji.
+
+§ 2. Świadectwo akredytacji bezpieczeństwa systemu teleinformatycznego sporządza się na papierze
+
+Prezes Rady Ministrów: D. Tusk
+
+Dziennik Ustaw Nr 156
+
+— 9223 —
+
+Poz. 926
+
+Załącznik do rozporządzenia Prezesa Rady
+Ministrów z dnia 20 lipca 2011 r. (poz. 926)
+
+WZÓR
+
+ŚWI ADE CT WO A KRED YTA CJ I BEZPIECZEŃSTWA
+SYST E M U T E LE I N FORMA TYCZNEGO NR .......................
+
+Na podstawie art. 48 ust. 3 ustawy z dnia 5 sierpnia 2010 r. o ochronie informacji niejawnych (Dz. U. Nr 182,
+poz. 1228)
+..........................................................................................................................................................................................
+(nazwa i adres siedziby organu udzielającego akredytacji)
+
+na wniosek:
+
+..........................................................................................................................................................................................
+
+(nazwa i adres siedziby podmiotu organizującego system)
+
+udziela akredytacji bezpieczeństwa teleinformatycznego dla:
+
+..........................................................................................................................................................................................
+(oznaczenie przedmiotu podlegającego akredytacji bezpieczeństwa systemu teleinformatycznego)
+
+przeznaczonego do przetwarzania informacji niejawnych do klauzuli:
+
+…............................................................................... — na okres: ..................................................................................
+(okres ważności)
+
+(nazwa klauzuli tajności)
+
+UZASADNIENIE
+
+..........................................................................................................................................................................................
+..........................................................................................................................................................................................
+..........................................................................................................................................................................................
+
+..........................................................................................................................................................................................
+
+..........................................................
+(miejscowość i data)
+
+....................................................................................
+
+(stanowisko, imię, nazwisko i podpis osoby
+upoważnionej)

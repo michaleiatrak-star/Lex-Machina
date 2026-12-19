@@ -1,0 +1,3920 @@
+ŹRÓDŁO: Dz.U. 2023 poz. 974 (ELI DU/2023/974) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2023/974/text.pdf
+SHA-256 PDF: dcab11a2bfbc0df7914c2a8038b8af22da97231761b80c313d17e073b7256349
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2023/974; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 22 maja 2023 r.
+Poz. 974
+ROZPORZĄDZENIE
+MINISTRA SPRAWIEDLIWOŚCI
+z dnia 18 maja 2023 r.
+w sprawie określenia wzorów urzędowych formularzy wniosków o wpis do rejestru fundacji rodzinnych
+oraz sposobu i miejsca ich udostępniania
+Na podstawie art. 119 ust. 2 ustawy z dnia 26 stycznia 2023 r. o fundacji rodzinnej (Dz. U. poz. 326 i 825) zarządza się,
+co następuje:
+§ 1. Ustala się następujące wzory urzędowych formularzy:
+
+wzór formularza wniosku o rejestrację fundacji rodzinnej w rejestrze fundacji rodzinnych, oznaczonego symbolem
+RFR-W, stanowiący załącznik nr 1 do rozporządzenia;
+
+wzór formularza wniosku o zmianę danych fundacji rodzinnej w rejestrze fundacji rodzinnych, oznaczonego symbolem RFR-Z, stanowiący załącznik nr 2 do rozporządzenia;
+
+wzór formularza wniosku o zmianę danych w rejestrze fundacji rodzinnych – sprawozdania finansowe i inne dokumenty, oznaczonego symbolem RFR-Z30, stanowiący załącznik nr 3 do rozporządzenia;
+
+wzór formularza wniosku o zmianę danych w rejestrze fundacji rodzinnych ‒ likwidacja, rozwiązanie/unieważnienie,
+oznaczonego symbolem RFR-Z61, stanowiący załącznik nr 4 do rozporządzenia;
+
+wzór formularza wniosku o zmianę danych w rejestrze fundacji rodzinnych ‒ zarząd komisaryczny / zarząd przymusowy, oznaczonego symbolem RFR-Z63, stanowiący załącznik nr 5 do rozporządzenia;
+
+wzór formularza wniosku o zmianę danych w rejestrze fundacji rodzinnych ‒ postępowanie restrukturyzacyjne, oznaczonego symbolem RFR-Z67, stanowiący załącznik nr 6 do rozporządzenia;
+
+wzór formularza wniosku o zmianę wpisu w rejestrze fundacji rodzinnych ‒ postępowanie upadłościowe, oznaczonego symbolem RFR-Z68, stanowiący załącznik nr 7 do rozporządzenia;
+
+wzór formularza wniosku o wykreślenie fundacji rodzinnej z rejestru fundacji rodzinnych, oznaczonego symbolem
+RFR-X, stanowiący załącznik nr 8 do rozporządzenia;
+
+wzór formularza załącznika do wniosku o rejestrację fundacji rodzinnej w rejestrze fundacji rodzinnych ‒ jednostki
+terenowe fundacji rodzinnej, oznaczonego symbolem RFR-WA, stanowiący załącznik nr 9 do rozporządzenia;
+
+10) wzór formularza załącznika do wniosku o rejestrację fundacji rodzinnej w rejestrze fundacji rodzinnych – członkowie
+zgromadzenia beneficjentów, oznaczonego symbolem RFR-WB, stanowiący załącznik nr 10 do rozporządzenia;
+11) wzór formularza załącznika do wniosku o rejestrację lub o zmianę danych fundacji rodzinnej w rejestrze fundacji rodzinnych – pełnomocnik fundacji rodzinnej, oznaczonego symbolem RFR-WL, stanowiący załącznik nr 11 do rozporządzenia;
+12) wzór formularza załącznika do wniosku o rejestrację lub o zmianę danych fundacji rodzinnej w rejestrze fundacji rodzinnych ‒ zarząd / rada nadzorcza fundacji rodzinnej, oznaczonego symbolem RFR-WK, stanowiący załącznik nr 12
+do rozporządzenia;
+
+Dziennik Ustaw
+
+Poz. 974
+
+13) wzór formularza załącznika do wniosku o rejestrację lub o zmianę danych fundacji rodzinnej w rejestrze fundacji rodzinnych – przedmiot wykonywanej działalności gospodarczej przez fundację rodzinną, oznaczonego symbolem
+RFR-WM, stanowiący załącznik nr 13 do rozporządzenia;
+14) wzór formularza załącznika do wniosku o zmianę danych w rejestrze fundacji rodzinnych ‒ zmiana ‒ jednostki terenowe fundacji rodzinnej, oznaczonego symbolem RFR-ZA, stanowiący załącznik nr 14 do rozporządzenia;
+15) wzór formularza załącznika do wniosku o zmianę danych w rejestrze fundacji rodzinnych ‒ zmiana ‒ członkowie
+zgromadzenia beneficjentów, oznaczonego symbolem RFR-ZB, stanowiący załącznik nr 15 do rozporządzenia;
+16) wzór formularza załącznika do wniosku o zmianę danych w rejestrze fundacji rodzinnych ‒ zmiana – zarząd / rada
+nadzorcza fundacji rodzinnej, oznaczonego symbolem RFR-ZK, stanowiący załącznik nr 16 do rozporządzenia;
+17) wzór formularza załącznika do wniosku o zmianę danych w rejestrze fundacji rodzinnych ‒ zmiana ‒ pełnomocnik
+fundacji rodzinnej, oznaczonego symbolem RFR-ZL, stanowiący załącznik nr 17 do rozporządzenia;
+18) wzór formularza załącznika do wniosku o zmianę danych w rejestrze fundacji rodzinnych ‒ sprawozdania finansowe
+i inne dokumenty, oznaczonego symbolem RFR-ZN, stanowiący załącznik nr 18 do rozporządzenia;
+19) wzór formularza załącznika do wniosku o zmianę danych w rejestrze fundacji rodzinnych ‒ likwidator, zarządca, syndyk, osoba powołana w toku postępowania upadłościowego do reprezentowania upadłego, oznaczonego symbolem
+RFR-ZR, stanowiący załącznik nr 19 do rozporządzenia;
+20) wzór formularza załącznika do wniosku o zmianę danych w rejestrze fundacji rodzinnych ‒ zmiana ‒ przedmiot wykonywanej działalności gospodarczej przez fundację rodzinną, oznaczonego symbolem RFR-ZM, stanowiący załącznik nr 20 do rozporządzenia;
+21) wzór formularza załącznika do wniosku o zmianę danych w rejestrze fundacji rodzinnych ‒ numer identyfikacyjny
+REGON, numer identyfikacji podatkowej NIP, oznaczonego symbolem RFR-ZY, stanowiący załącznik nr 21 do rozporządzenia.
+§ 2. Formularze, o których mowa w § 1, są drukowane w kolorze czarnym oraz w kolorze szarym o odcieniu oznaczonym symbolem PANTONE Warm Gray 5 C.
+§ 3. Formularze, o których mowa w § 1, są udostępniane w siedzibach sądów okręgowych.
+§ 4. 1. Formularze, o których mowa w § 1, są udostępniane zainteresowanym za pośrednictwem wyznaczonych pracowników lub przez wyłożenie w siedzibach sądów wymienionych w § 3.
+2. Dopuszcza się zgłaszanie wniosków w postępowaniu rejestrowym na wydrukach urzędowych formularzy udostępnionych za pośrednictwem Internetu w Biuletynie Informacji Publicznej na stronie podmiotowej Ministra Sprawiedliwości.
+Przepisu § 2 nie stosuje się.
+§ 5. Rozporządzenie wchodzi w życie z dniem 22 maja 2023 r.
+Minister Sprawiedliwości: Z. Ziobro
+
+Dziennik Ustaw
+
+Poz. 974
+Załączniki do rozporządzenia Ministra Sprawiedliwości
+
+Załączniki do rozporządzenia
+z dnia 18Ministra
+maja 2023 r.Sprawiedliwości
+(Dz. U. poz. 974)
+z dnia 18 maja 2023 r. (Dz. U. poz. ……..)
+
+Załącznik nr 1
+
+Załącznik nr 1
+
+WZÓR
+WZÓR
+Sygnatura akt (wypełnia sąd)
+
+RFR-W
+
+Wniosek o rejestrację
+Rejestr
+Fundacji
+Rodzinnych
+
+fundacji rodzinnej
+w rejestrze fundacji rodzinnych
+
+Formularz należy wypełnić w języku polskim, czytelnie, na maszynie, komputerowo lub ręcznie, wielkimi drukowanymi literami.
+Wnioskodawca wypełnia pola jasne.
+We wszystkich wypełnianych polach, w których występuje możliwość wyboru, należy wstawić X w jednym odpowiednim kwadracie.
+Wszystkie pola, w których nie będą wpisane odpowiednie informacje, należy przekreślić.
+Wniosek składa się do Sądu Okręgowego w Piotrkowie Trybunalskim (sądu rejestrowego). Wniosek można złożyć w biurze
+podawczym właściwego sądu lub nadać w urzędzie pocztowym na adres sądu.
+Nieprawidłowe wypełnienie formularza, które uniemożliwia nadanie mu dalszego biegu, spowoduje wezwanie do uzupełnienia
+braków w terminie tygodniowym. Jeżeli braki nie zostaną w tym terminie uzupełnione, wniosek podlega zwrotowi.
+Miejsce na notatki sądu
+
+Data wpływu (wypełnia sąd)
+
+SĄD, DO KTÓREGO JEST SKŁADANY WNIOSEK
+
+Nazwa sądu
+
+Sąd Okręgowy w Piotrkowie Trybunalskim
+SIEDZIBA FUNDACJI RODZINNEJ, KTÓREJ DOTYCZY WPIS
+
+Województwo
+
+Powiat
+
+Gmina
+
+Miejscowość
+
+OKREŚLENIE REJESTRACJI
+
+Rejestracja dotyczy:
+
+FUNDACJI RODZINNEJ
+
+Część A
+
+DANE WNIOSKODAWCY LUB PODMIOTU UZUPEŁNIAJĄCEGO DANE
+
+Wnioskodawca:
+1. Fundator
+
+Zarząd
+
+DANE ADRESATA KORESPONDENCJI
+A.2.1 Oznaczenie adresata korespondencji
+
+Nazwa/firma lub nazwa organu, lub nazwisko
+
+Imię
+
+RFR-W 1/4
+
+Dziennik Ustaw
+
+Poz. 974
+
+A.2.2 Adres do korespondencji
+
+Ulica
+
+Kod pocztowy
+
+11. Nr domu
+
+12. Nr lokalu
+
+Poczta
+
+Miejscowość
+
+Kraj
+
+Miejscowość
+
+Kraj
+
+DANE PEŁNOMOCNIKA PROCESOWEGO
+A.3.1 Oznaczenie pełnomocnika
+
+Nazwa/firma lub nazwisko
+
+Imię
+
+A.3.2 Adres pełnomocnika
+
+Ulica
+
+Kod pocztowy
+
+20. Nr domu
+
+21. Nr lokalu
+
+Poczta
+
+Część B
+Wnoszę o dokonanie wpisu zgodnie z informacjami zamieszczonymi
+we wniosku i w załącznikach:
+
+DANE FUNDACJI RODZINNEJ
+
+Nazwa fundacji rodzinnej
+
+Oznaczenie formy prawnej:
+
+Fundacja rodzinna
+
+Część C
+
+DANE O NIP I NUMERZE IDENTYFIKACYJNYM REGON
+Pola o numerach 28 i 29 należy wypełnić, jeżeli fundacja rodzinna posiada NIP lub numer identyfikacyjny REGON. W przypadku gdy
+fundacja rodzinna nie posiada odpowiednich numerów, pola te należy przekreślić.
+
+Numer identyfikacyjny REGON
+
+SIEDZIBA I ADRES FUNDACJI RODZINNEJ
+
+Województwo
+
+Powiat
+
+Gmina
+
+Miejscowość
+
+Ulica
+
+Kod pocztowy
+
+Adres poczty elektronicznej
+
+Adres strony internetowej
+
+Adres dla doręczeń elektronicznych, o którym mowa w art. 2 pkt 1 ustawy z dnia 18 listopada 2020 r. o doręczeniach
+elektronicznych
+
+35. Nr domu
+
+36. Nr lokalu
+
+Poczta
+
+RFR-W 2/4
+
+Dziennik Ustaw
+
+Poz. 974
+
+INFORMACJA O STATUCIE FUNDACJI RODZINNEJ
+42. Data sporządzenia aktu notarialnego zawierającego statut fundacji rodzinnej, tj. (dzień–miesiąc–rok), oznaczenie notariusza
+i kancelarii notarialnej, wskazanie oznaczenia i numeru repertorium, w przypadku zmiany statutu fundacji rodzinnej przed
+zgłoszeniem wniosku o wpis, także numery zmienionych, dodanych, usuniętych paragrafów (innych jednostek redakcyjnych) oraz
+informacja o tekście jednolitym statutu fundacji rodzinnej, jeżeli został sporządzony.
+
+INFORMACJA O CZASIE, NA JAKI JEST UTWORZONA FUNDACJA RODZINNA
+
+Podmiot jest utworzony na czas:
+
+Oznaczony, jaki?
+Nieoznaczony
+
+INFORMACJA O FUNDUSZU ZAŁOŻYCIELSKIM
+44. Wysokość funduszu założycielskiego
+
+45. Waluta
+
+Słownie:
+
+INFORMACJA O DNIU KOŃCZĄCYM ROK OBROTOWY
+
+Dzień kończący pierwszy rok obrotowy, za który należy złożyć sprawozdanie finansowe, (dzień–miesiąc–rok):
+
+Część D
+
+INFORMACJA O ZAŁĄCZNIKACH:
+
+Jeśli podmiot posiada terenowe jednostki organizacyjne, należy wypełnić załącznik RFR-WA jednostki terenowe.
+W celu wpisania informacji o osobach wchodzących w skład zgromadzenia beneficjentów należy wypełnić załącznik RFR-WB
+członkowie zgromadzenia beneficjentów.
+W celu wpisania informacji na temat organu uprawnionego do reprezentacji fundacji rodzinnej i osób wchodzących w jego skład oraz
+sposobu reprezentacji należy wypełnić załącznik RFR-WK zarząd/rada nadzorcza fundacji rodzinnej.
+W celu wpisania informacji na temat organu nadzoru fundacji rodzinnej i osób wchodzących w jego skład należy wypełnić załącznik
+RFR-WK zarząd/rada nadzorcza fundacji rodzinnej.
+W celu wpisana informacji na temat wykonywanej działalności gospodarczej przez fundację rodzinną należy wypełnić załącznik RFRWM.
+W celu wpisania informacji o pełnomocniku fundacji rodzinnej należy wypełnić załącznik RFR-WL – pełnomocnik fundacji rodzinnej.
+
+D.1.1 Lista załączonych formularzy uzupełniających
+
+Symbol i nazwa załącznika
+
+RFR-WA jednostki terenowe fundacji rodzinnej
+
+RFR-WB członkowie zgromadzenia beneficjentów
+
+RFR-WK zarząd/rada nadzorcza
+
+RFR-WL pełnomocnik fundacji rodzinnej
+
+RFR-WM przedmiot wykonywanej działalności gospodarczej przez fundację rodzinną
+
+Liczba załączników
+
+RFR-W 3/4
+
+Dziennik Ustaw
+
+Poz. 974
+
+D.1.2 Lista załączonych dokumentów
+
+Liczba
+egzemplarzy
+
+Nazwa załączonego dokumentu
+
+Akt założycielski / Testament, w którym ustanowiono fundację rodzinną
+
+Statut fundacji rodzinnej
+
+Oświadczenie fundatora o wniesieniu mienia na pokrycie funduszu założycielskiego / Oświadczenie
+członków zarządu dotyczące wniesienia mienia na pokrycie funduszu założycielskiego
+
+Dowód ustanowienia organów fundacji rodzinnej
+
+OSOBY SKŁADAJĄCE WNIOSEK
+Imię i nazwisko
+
+Data
+
+Podpis
+
+RFR-W 4/4
+
+Dziennik Ustaw
+
+Poz. 974
+Załącznik nr 2
+
+Załącznik nr 2
+
+WZÓR
+WZÓR
+Sygnatura akt (wypełnia sąd)
+
+RFR-Z
+
+Wniosek o zmianę danych
+
+Rejestr
+Fundacji
+Rodzinnych
+
+fundacji rodzinnej
+w rejestrze fundacji rodzinnych
+
+Formularz należy wypełnić w języku polskim, czytelnie, na maszynie, komputerowo lub ręcznie, wielkimi, drukowanymi literami.
+Wnioskodawca wypełnia pola jasne.
+We wszystkich wypełnianych polach, w których występuje możliwość wyboru, należy wstawić X w jednym odpowiednim kwadracie.
+Wszystkie pola, w których nie będą wpisane odpowiednie informacje, należy przekreślić.
+Wniosek składa się do Sądu Okręgowego w Piotrkowe Trybunalskim (sądu rejestrowego).Wniosek można złożyć w biurze podawczym
+właściwego sądu lub nadać w urzędzie pocztowym na adres sądu.
+Nieprawidłowe wypełnienie formularza, które uniemożliwia nadanie mu dalszego biegu, spowoduje wezwanie do uzupełnienia braków
+w terminie tygodniowym. Jeżeli braki nie zostaną w tym terminie uzupełnione, wniosek podlega zwrotowi.
+Miejsce na notatki sądu
+
+Data wpływu (wypełnia sąd)
+
+SĄD, DO KTÓREGO JEST SKŁADANY WNIOSEK
+
+Nazwa sądu
+
+Sąd Okręgowy w Piotrkowie Trybunalskim
+SIEDZIBA FUNDACJI RODZINNEJ, KTÓREJ DOTYCZY WPIS
+
+Województwo
+
+Powiat
+
+Gmina
+
+Miejscowość
+
+Część A
+
+DANE FUNDACJI RODZINNEJ, KTÓREJ DOTYCZY WPIS
+
+Numer RFR
+
+Oznaczenie formy prawnej:
+
+Numer identyfikacji podatkowej NIP
+
+Fundacja rodzinna
+
+Numer identyfikacyjny REGON
+
+Część B
+
+DANE WNIOSKODAWCY
+
+Wnioskodawca:
+
+Fundacja rodzinna
+
+Inny wnioskodawca
+
+Pola o numerach 12 i 13 należy wypełnić tylko wówczas, gdy w polu oznaczonym numerem 11 zaznaczono „Inny wnioskodawca”.
+W pozostałych przypadkach pola te należy przekreślić.
+
+Nazwa/firma lub nazwisko
+
+Imię
+
+RFR-Z 1/4
+
+Dziennik Ustaw
+
+Poz. 974
+
+DANE ADRESATA KORESPONDENCJI
+B.2.1 Oznaczenie adresata korespondencji
+
+Nazwa/firma lub nazwisko
+
+Imię
+
+B.2.2 Adres do korespondencji
+
+Ulica
+
+Kod pocztowy
+
+Nr domu
+
+Nr lokalu
+
+Poczta
+
+Miejscowość
+
+Kraj
+
+Miejscowość
+
+Kraj
+
+DANE PEŁNOMOCNIKA PROCESOWEGO
+B.3.1 Oznaczenie pełnomocnika
+
+Nazwa/firma lub nazwisko
+
+Imię
+
+B.3.2 Adres pełnomocnika
+
+Ulica
+
+Kod pocztowy
+
+Nr domu
+
+Nr lokalu
+
+Poczta
+
+Część C
+Wnoszę o dokonanie wpisu zgodnie z informacjami zamieszczonymi
+we wniosku i w załącznikach:
+
+ZMIANA NAZWY FUNDACJI RODZINNEJ
+
+Wszystkie informacje o podmiocie, które uległy zmianie, należy wpisać w odpowiednim polu, podając ich aktualną treść.
+Jeśli któraś z informacji nie uległa zmianie, to pole przeznaczone na jej wpisanie należy przekreślić, a jeśli jest to pole, w którym występuje
+możliwość wyboru odpowiedzi, należy zaznaczyć odpowiedź „BEZ ZMIAN”.
+
+Nowa nazwa
+
+ZMIANA SIEDZIBY I/LUB ADRESU FUNDACJI RODZINNEJ
+
+W przypadku zmiany siedziby fundacji rodzinnej należy wypełnić pola oznaczone numerami od 32 do 40.
+W przypadku zmiany adresu bez zmiany siedziby należy wypełnić pola oznaczone numerami od 36 do 40.
+Jeśli podmiot, którego siedzibą jest Warszawa, zmienił adres, a z tym związana jest również zmiana gminy, należy wówczas wypełnić pola
+oznaczone numerami od 34 do 40.
+
+Województwo
+
+Powiat
+
+Gmina
+
+Miejscowość
+
+Ulica
+
+Kod pocztowy
+
+Nr domu
+
+Nr lokalu
+
+Poczta
+
+RFR-Z 2/4
+
+Dziennik Ustaw
+
+ZMIANA ADRESU STRONY INTERNETOWEJ I/LUB ADRESU POCZTY ELEKTRONICZNEJ I/LUB
+ADRESU DLA DORĘCZEŃ ELEKTRONICZNYCH
+
+Nowy adres strony internetowej
+
+Nowy adres poczty elektronicznej
+
+Nowy adres dla doręczeń elektronicznych, o którym mowa w art. 2 pkt 1 ustawy z dnia 18 listopada 2020 r. o doręczeniach
+elektronicznych
+
+ZMIANA STATUTU FUNDACJI RODZINNEJ
+
+Poz. 974
+
+Data zmiany statutu (dzień–miesiąc–rok), tj. data sporządzenia i oznaczenie aktu notarialnego zawierającego zmiany statutu
+fundacji rodzinnej, oznaczenie notariusza i kancelarii notarialnej, wskazanie oznaczenia i numeru repertorium oraz numery
+zmienionych, dodanych, usuniętych paragrafów (innych jednostek redakcyjnych), a także informacja o tekście jednolitym
+statutu fundacji rodzinnej, jeżeli został sporządzony.
+
+ZMIANA INFORMACJI O CZASIE, NA JAKI JEST UTWORZONA FUNDACJA RODZINNA
+
+Podmiot jest utworzony na czas:
+1. Oznaczony, jaki?
+2. Nieoznaczony
+3. Bez zmian
+
+ZMIANA INFORMACJI O DNIU KOŃCZĄCYM ROK OBROTOWY
+
+Dzień kończący pierwszy rok obrotowy, za który należy złożyć sprawozdanie finansowe, (dzień–miesiąc–rok):
+
+RFR-Z 3/4
+
+Dziennik Ustaw
+
+– 10 –
+
+Poz. 974
+
+Część D
+
+INFORMACJA O ZAŁĄCZNIKACH:
+
+1. W celu wpisania nowej jednostki terenowej lub wykreślenia jednostki terenowej, lub zmiany informacji o jednostce terenowej fundacji
+rodzinnej należy wypełnić załącznik RFR-ZA „Zmiana – jednostki terenowe fundacji rodzinnej”.
+2. W celu wpisania organu nadzoru należy wypełnić załącznik RFR-WK „Zarząd/rada nadzorcza fundacji rodzinnej ”. W celu wykreślenia
+organu uprawnionego do reprezentacji lub organu nadzoru, zmiany jego składu lub zmiany danych osób wchodzących w jego skład, lub
+zmiany sposobu reprezentacji należy wypełnić załącznik RFR-ZK „Zmiana – zarząd/rada nadzorcza fundacji rodzinnej”.
+3. W celu wpisania wzmianki o złożonych sprawozdaniach finansowych i innych dokumentach należy wypełnić załącznik RFR-ZN
+„Sprawozdania finansowe i inne dokumenty”.
+4. W celu wpisania informacji (jeśli wcześniej nie była zgłaszana) o wykonywanej działalności gospodarczej przez fundację rodzinną należy
+wypełnić załącznik RFR-WM „Przedmiot wykonywanej działalności gospodarczej przez fundację rodzinną”.
+5. W celu wpisania zmiany informacji o wykonywanej działalności gospodarczej przez fundację rodzinną należy wypełnić załącznik
+RFR-ZM „Zmiana – przedmiot wykonywanej działalności gospodarczej przez fundację rodzinną”.
+6. W celu wpisania informacji (jeśli wcześniej nie była zgłaszana) o posiadanym przez podmiot numerze REGON lub o numerze NIP należy
+wypełnić załącznik RFR-ZY „Numer identyfikacyjny REGON, numer identyfikacji podatkowej NIP”.
+7. W celu wpisania informacji (jeśli wcześniej nie była zgłaszana) o pełnomocniku fundacji rodzinnej należy wypełnić załącznik RFR-WL –
+Pełnomocnik fundacji rodzinnej.
+8. W celu wykreślenia pełnomocnika fundacji rodzinnej, wpisania nowego pełnomocnika fundacji rodzinnej lub zmiany danych pełnomocnika
+fundacji rodzinnej należy wypełnić załącznik RFR-ZL „Zmiana – pełnomocnik fundacji rodzinnej”.
+D.1.1 Lista załączonych formularzy uzupełniających
+
+Nazwa załącznika
+
+RFR-ZA Zmiana – jednostki terenowe fundacji rodzinnej
+
+Liczba załączników
+
+RFR-WK Zarząd/rada nadzorcza fundacji rodzinnej
+
+RFR-ZK Zmiana – zarząd/rada nadzorcza fundacji rodzinnej
+
+RFR-ZB Zmiana – członkowie zgromadzenia beneficjentów
+
+RFR-ZN Sprawozdania finansowe i inne dokumenty
+
+RFR-ZY Numer identyfikacyjny REGON, numer identyfikacji podatkowej NIP
+
+RFR-WM Przedmiot wykonywanej działalności gospodarczej przez fundację rodzinną
+
+RFR-ZM Zmiana – przedmiot wykonywanej działalności gospodarczej przez fundację rodzinną
+
+RFR-WL Pełnomocnik fundacji rodzinnej
+
+RFR- ZL Zmiana – pełnomocnik fundacji rodzinnej
+
+D.1.2 Lista załączonych dokumentów
+
+Liczba
+egzemplarzy
+
+Nazwa załączonego dokumentu
+
+OSOBY SKŁADAJĄCE WNIOSEK
+Imię i nazwisko
+
+Data
+
+Podpis
+
+RFR-Z 4/4
+
+Dziennik Ustaw
+
+– 11 –
+
+Poz. 974
+Załącznik nr 3
+
+Załącznik nr 3
+
+WZÓR
+WZÓR
+
+RFR-Z30
+
+Sygnatura akt (wypełnia sąd)
+
+Rejestr
+Fundacji
+Rodzinnych
+
+Wniosek o zmianę danych
+w rejestrze fundacji rodzinnych
+SPRAWOZDANIA FINANSOWE I INNE DOKUMENTY
+
+Formularz należy wypełnić w języku polskim, czytelnie, na maszynie, komputerowo lub ręcznie, wielkimi, drukowanymi literami.
+Wnioskodawca wypełnia pola jasne.
+We wszystkich wypełnianych polach, w których występuje możliwość wyboru, należy wstawić X w jednym odpowiednim kwadracie.
+Wszystkie pola, w których nie będą wpisane odpowiednie informacje, należy przekreślić.
+Wniosek składa się do Sądu Okręgowego w Piotrkowe Trybunalskim (sądu rejestrowego).Wniosek można złożyć w biurze podawczym
+właściwego sądu lub nadać w urzędzie pocztowym na adres sądu.
+Nieprawidłowe wypełnienie formularza, które uniemożliwia nadanie mu dalszego biegu, spowoduje wezwanie do uzupełnienia braków
+w terminie tygodniowym. Jeżeli braki nie zostaną w tym terminie uzupełnione, wniosek podlega zwrotowi.
+Miejsce na notatki sądu
+
+Data wpływu (wypełnia sąd)
+
+SĄD, DO KTÓREGO JEST SKŁADANY WNIOSEK
+
+Nazwa sądu
+
+Sąd Okręgowy w Piotrkowie Trybunalskim
+SIEDZIBA FUNDACJI, KTÓREJ DOTYCZY WPIS
+
+Województwo
+
+Powiat
+
+Gmina
+
+Miejscowość
+
+Część A
+
+DANE FUNDACJI RODZINNEJ, KTÓREGO DOTYCZY WPIS
+
+Numer RFR
+
+FUNDACJA RODZINNA
+
+Nazwa
+
+Numer identyfikacji podatkowej (NIP)
+
+10. Numer identyfikacyjny REGON
+
+Część B
+
+OZNACZENIE WNIOSKODAWCY
+
+Wnioskodawca: FUNDACJA RODZINNA
+
+DANE ADRESATA KORESPONDENCJI
+B.2.1 Oznaczenie adresata korespondencji
+
+Nazwa/firma lub nazwisko
+
+Imię
+
+B.2.2 Adres do korespondencji
+
+Ulica
+
+Kod pocztowy
+
+Poczta
+
+Nr domu 16.
+
+Nr lokalu
+
+Miejscowość
+
+Kraj
+
+RFR-Z30 1/3
+
+Dziennik Ustaw
+
+– 12 –
+
+Poz. 974
+
+DANE PEŁNOMOCNIKA PROCESOWEGO
+B.3.1 Oznaczenie pełnomocnika
+
+Nazwa/firma lub nazwisko
+
+Imię
+
+B.3.2 Adres pełnomocnika
+
+Ulica
+
+Kod pocztowy
+
+Nr domu 25.
+
+Poczta
+
+Nr lokalu
+
+Miejscowość
+
+Kraj
+
+Część C
+Wnoszę o dokonanie wpisu zgodnie z informacjami zamieszczonymi
+we wniosku i w załącznikach:
+
+INFORMACJA O ZŁOŻONYCH SPRAWOZDANIACH FINANSOWYCH I INNYCH DOKUMENTACH
+
+C.1.1 Roczne sprawozdanie finansowe
+
+Okres, za jaki złożono sprawozdanie
+
+(pierwszy dzień okresu)
+
+(ostatni dzień okresu)
+
+Data złożenia sprawozdania (dzień–miesiąc–
+rok)
+
+C.1.2 Sprawozdanie z badania
+32. Okres, za jaki złożono sprawozdanie z badania
+
+(pierwszy dzień okresu)
+
+(ostatni dzień okresu)
+
+C.1.3 Uchwała o zatwierdzeniu sprawozdania finansowego
+33. Okres, za jaki złożono dokument
+
+(pierwszy dzień okresu)
+
+(ostatni dzień okresu)
+
+INFORMACJA O SKONSOLIDOWANYM ROCZNYM SPRAWOZDANIU FINANSOWYM I INNYCH
+DOKUMENTACH
+
+C.2.1 Skonsolidowane roczne sprawozdanie finansowe
+34. Okres, za jaki złożono sprawozdanie
+
+35. Data złożenia sprawozdania (dzień–miesiąc–rok)
+
+(pierwszy dzień okresu)
+
+(ostatni dzień okresu)
+
+C.2.2 Sprawozdanie z badania
+36. Okres, za jaki złożono sprawozdanie z badania
+
+(pierwszy dzień okresu)
+
+(ostatni dzień okresu)
+
+C.2.3 Uchwała lub postanowienie o zatwierdzeniu skonsolidowanego rocznego sprawozdania finansowego
+37. Okres, za jaki złożono dokument
+
+(pierwszy dzień okresu)
+
+(ostatni dzień okresu)
+
+RFR-Z30 2/3
+
+Dziennik Ustaw
+
+– 13 –
+
+Poz. 974
+
+Część D
+
+INFORMACJA O ZAŁĄCZNIKACH:
+Jeśli jednocześnie jest składana większa liczba dokumentów za różne okresy sprawozdawcze, należy wypełnić odpowiednią liczbę
+egzemplarzy załącznika RFR-ZN „Sprawozdania finansowe i inne dokumenty”.
+
+D.1.1 Lista załączonych formularzy uzupełniających
+
+Nazwa załącznika
+
+RFR-ZN Sprawozdania finansowe i inne dokumenty
+
+Liczba załączników
+
+D.1.2 Lista załączonych dokumentów
+
+Liczba
+egzemplarzy
+
+Nazwa załączonego dokumentu
+
+OSOBY SKŁADAJĄCE WNIOSEK
+Imię i nazwisko
+
+Data
+
+Podpis
+
+RFR-Z30 3/3
+
+Dziennik Ustaw
+
+– 14 –
+
+Poz. 974
+Załącznik nr 4
+
+Załącznik nr 4
+
+WZÓR
+WZÓR
+
+RFR-Z61
+
+Sygnatura akt (wypełnia sąd)
+
+Wniosek o zmianę danych
+w rejestrze fundacji rodzinnych
+
+Rejestr
+Fundacji
+Rodzinnych
+
+LIKWIDACJA,
+ROZWIĄZANIE/UNIEWAŻNIENIE
+
+Formularz należy wypełnić w języku polskim, czytelnie, na maszynie, komputerowo lub ręcznie, wielkimi, drukowanymi literami.
+Wnioskodawca wypełnia pola jasne.
+We wszystkich wypełnianych polach, w których występuje możliwość wyboru, należy wstawić X w jednym odpowiednim kwadracie.
+Wszystkie pola, w których nie będą wpisane odpowiednie informacje, należy przekreślić.
+Wniosek składa się do Sądu Okręgowego w Piotrkowie Trybunalskim (sądu rejestrowego). Wniosek można złożyć w biurze podawczym
+właściwego sądu lub nadać w urzędzie pocztowym na adres sądu.
+Nieprawidłowe wypełnienie formularza, które uniemożliwia nadanie mu dalszego biegu, spowoduje wezwanie do uzupełnienia braków
+w terminie tygodniowym. Jeżeli braki nie zostaną w tym terminie uzupełnione, wniosek podlega zwrotowi.
+Miejsce na notatki sądu
+
+Data wpływu (wypełnia sąd)
+
+SĄD, DO KTÓREGO JEST SKŁADANY WNIOSEK
+
+Nazwa sądu
+
+Sąd Okręgowy w Piotrkowie Trybunalskim
+SIEDZIBA FUNDACJI RODZINNEJ, KTÓREJ DOTYCZY WPIS
+
+Województwo
+
+Powiat
+
+Gmina
+
+Miejscowość
+
+Część A
+
+DANE FUNDACJI RODZINNEJ, KTÓREJ DOTYCZY WPIS
+
+Numer RFR
+
+FUNDACJA RODZINNA
+
+Nazwa
+
+Numer identyfikacji podatkowej NIP
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+Numer identyfikacyjny REGON
+
+Część B
+
+DANE WNIOSKODAWCY
+11. Wnioskodawca:
+1. Fundacja rodzinna
+
+2. Inny wnioskodawca
+
+Pola o numerach 12 i 13 należy wypełnić tylko wówczas, gdy w polu o numerze 11 zaznaczono „Inny wnioskodawca”. W pozostałych
+przypadkach pola te należy przekreślić.
+
+Nazwa/firma lub nazwa organu, lub nazwisko
+
+Imię
+
+RFR-Z61 1/4
+
+Dziennik Ustaw
+
+– 15 –
+
+Poz. 974
+
+DANE ADRESATA KORESPONDENCJI
+B.2.1 Oznaczenie adresata korespondencji
+
+Nazwa/firma lub nazwa organu, lub nazwisko
+
+Imię
+
+B.2.2 Adres do korespondencji
+
+Ulica
+
+Kod pocztowy
+
+Nr domu
+
+Nr lokalu
+
+Poczta
+
+Miejscowość
+
+Kraj
+
+Miejscowość
+
+Kraj
+
+DANE PEŁNOMOCNIKA PROCESOWEGO
+B.3.1 Oznaczenie pełnomocnika
+
+Nazwa/firma lub nazwisko
+
+Imię
+
+B.3.2 Adres pełnomocnika
+
+Ulica
+
+Kod pocztowy
+
+Poczta
+
+Nr domu
+
+Nr lokalu
+
+Część C
+Wnoszę o dokonanie wpisu zgodnie z informacjami zamieszczonymi
+we wniosku i w załącznikach:
+
+Jeśli zgłoszenie dotyczy otwarcia likwidacji w wyniku rozwiązania / unieważnienia, należy wypełnić części C.1 oraz C.2, a części C.3 i C.4 przekreślić.
+Jeśli zgłoszenie dotyczy otwarcia likwidacji z innej przyczyny, należy wypełnić część C.2, a części: C.1, C.3 i C.4 przekreślić.
+Jeśli zgłoszenie dotyczy uchylenia likwidacji, należy wypełnić część C.4, a części: C.1, C.2 i C.3 przekreślić.
+Jeśli zgłoszenie dotyczy zmiany informacji o sposobie reprezentacji fundacji rodzinnej przez likwidatorów i/lub zmiany informacji o likwidatorach, należy
+wypełnić część C.3, a części: C.1, C.2 i C.4 przekreślić.
+
+ROZWIĄZANIE / UNIEWAŻNIENIE
+
+Wpis dotyczy:
+
+Przyczyna rozwiązania / unieważnienia oraz nazwa sądu prowadzącego postępowanie, data wydania prawomocnego orzeczenia
+oraz sygnatura akt lub organ podejmujący uchwałę, data podjęcia uchwały oraz numer uchwały, lub jeśli uchwała jest w postaci aktu
+notarialnego – oznaczenie notariusza i kancelarii notarialnej, data sporządzenia aktu oraz wskazanie oznaczenia i numeru repertorium,
+lub nazwa organu wydającego decyzję, data wydania decyzji oraz jej numer.
+
+1. Rozwiązania
+
+2. Unieważnienia
+
+└─┴─┘ └─┴─┘ └─┴─┴─┴─┘
+dzień
+
+miesiąc
+
+RFR-Z61 2/4
+
+Dziennik Ustaw
+
+– 16 –
+
+Poz. 974
+
+OTWARCIE LIKWIDACJI FUNDACJI RODZINNEJ
+34. Data orzeczenia, nazwa sądu prowadzącego postępowanie, sygnatura akt lub data podjęcia uchwały lub decyzji oraz organ
+podejmujący uchwałę / decyzję i numer uchwały / decyzji lub, jeśli uchwała jest w postaci aktu notarialnego – data sporządzenia aktu,
+oznaczenie notariusza i kancelarii notarialnej oraz wskazanie oznaczenia i numeru repertorium
+
+└─┴─┘ └─┴─┘ └─┴─┴─┴─┘
+dzień
+
+miesiąc
+
+35. Sposób reprezentacji fundacji rodzinnej przez likwidatorów
+
+36. Nazwa fundacji rodzinnej po otwarciu likwidacji
+
+37. Czy wykreślić z rejestru informację o zarządzie komisarycznym/zarządzie przymusowym, przedstawicielu ustanowionym do prowadzenia
+bieżących spraw? (Odpowiedź „TAK” należy zaznaczyć, jeśli przed otwarciem likwidacji podmiot był reprezentowany przez zarządcę komisarycznego, zarządcę
+przymusowego. W przypadku zaznaczenia odpowiedzi „NIE” pola oznaczone numerami 38 i 39 należy przekreślić.)
+
+38. Numer wpisu w rejestrze dotyczącego
+ustanowienia zarządu
+
+39. Data dokonania wpisu dotyczącego ustanowienia zarządu
+(dzień–miesiąc–rok)
+
+└─┴─┘ └─┴─┘ └─┴─┴─┴─┘
+(Informacje o likwidatorach należy wpisać na załączniku RFR-ZR „Likwidator, reprezentant / przedstawiciel upadłego”)
+
+ZMIANA INFORMACJI O LIKWIDATORACH I/LUB SPOSOBIE REPREZENTACJI FUNDACJI
+RODZINNEJ PRZEZ LIKWIDATORÓW
+
+(Jeśli zmianie uległa tylko informacja o likwidatorze, należy wypełnić załącznik RFR-ZR, a pole oznaczone numerem 42 należy przekreślić.)
+
+40. Numer wpisu w rejestrze dotyczącego otwarcia
+likwidacji
+
+41. Data dokonania wpisu dotyczącego otwarcia likwidacji
+(dzień–miesiąc–rok)
+
+└─┴─┘ └─┴─┘ └─┴─┴─┴─┘
+42. Nowy sposób reprezentacji podmiotu przez likwidatorów
+
+ZAKOŃCZENIE / UCHYLENIE LIKWIDACJI
+43. Numer wpisu w rejestrze dotyczącego otwarcia
+likwidacji fundacji rodzinnej
+
+44. Data dokonania wpisu dotyczącego otwarcia likwidacji
+(dzień–miesiąc–rok)
+
+└─┴─┘ └─┴─┘ └─┴─┴─┴─┘
+
+RFR-Z61 3/4
+
+Dziennik Ustaw
+
+– 17 –
+
+Poz. 974
+
+45. Sposób zakończenia likwidacji oraz data uchylenia likwidacji (dzień–miesiąc–rok) oraz organ podejmujący uchwałę i numer uchwały
+lub, jeśli uchwała jest w postaci aktu notarialnego – data sporządzenia aktu, oznaczenie notariusza i kancelarii notarialnej oraz numer
+repertorium lub nazwa sądu i sygnatura sprawy.
+
+46. Nazwa fundacji rodzinnej po zakończeniu likwidacji
+
+Część D
+
+D.1.1
+
+INFORMACJA O ZAŁĄCZNIKACH:
+Jeśli wniosek dotyczy otwarcia likwidacji, należy wypełnić załącznik:
+– RFR-ZR „Likwidator, zarządca, przedstawiciel / reprezentant upadłego” w celu wpisania informacji o likwidatorach,
+– RFR-ZK „Zmiana – zarząd/rada nadzorcza fundacji rodzinnej” w celu wykreślenia organu reprezentacji i osób wchodzących w jego skład
+oraz sposobu reprezentacji,
+– RFR-ZL „Zmiana – pełnomocnik fundacji rodzinnej” w celu wykreślenia pełnomocników.
+W celu wpisania zmiany danych likwidatora / likwidatorów należy wypełnić załącznik RFR-ZR „Likwidator, zarządca, syndyk, osoba
+powołana w toku postępowania upadłościowego do reprezentowania upadłego.
+Jeśli wniosek dotyczy uchylenia likwidacji, należy wypełnić załącznik:
+– RFR-WK „Zarząd/rada nadzorcza fundacji rodzinnej” w celu wpisania informacji o nowo powołanym organie reprezentacji oraz o sposobie
+reprezentacji,
+– RFR-ZR „Likwidator, zarządca, syndyk, osoba powołana w toku postępowania upadłościowego do reprezentowania upadłego w celu
+wykreślenia likwidatora.
+W celu wpisania informacji (jeśli wcześniej nie była zgłaszana) o posiadanym przez fundację rodzinną numerze REGON lub o numerze
+NIP należy wypełnić załącznik RFR-ZY „Numer identyfikacyjny REGON, numer identyfikacji podatkowej NIP”.
+
+Lista załączonych formularzy uzupełniających
+Liczba załączników
+
+Nazwa załącznika
+
+RFR–ZR Likwidator, zarządca, syndyk, osoba powołana w toku postępowania upadłościowego do
+reprezentowania upadłego
+
+RFR–WK Zarząd/rada nadzorcza fundacji rodzinnej
+
+RFR–ZK Zmiana – zarząd/rada nadzorcza fundacji rodzinnej
+
+RFR–ZL Zmiana – pełnomocnik fundacji rodzinnej
+
+RFR–ZY Numer identyfikacyjny REGON, numer identyfikacji podatkowej NIP
+
+D.1.2. Lista załączonych dokumentów
+Nazwa załączonego dokumentu
+
+Liczba egzemplarzy
+
+OSOBY SKŁADAJĄCE WNIOSEK
+Imię i nazwisko
+
+Data
+
+Podpis
+
+RFR-Z61 4/4
+
+Dziennik Ustaw
+
+– 18 –
+
+Poz. 974
+Załącznik nr 5
+
+Załącznik nr 5
+
+WZÓR
+WZÓR
+
+RFR-Z63
+
+Sygnatura akt (wypełnia sąd)
+
+Rejestr
+Fundacji
+Rodzinnych
+
+Wniosek o zmianę danych
+w rejestrze fundacji rodzinnych
+ZARZĄD KOMISARYCZNY / ZARZĄD PRZYMUSOWY
+
+Formularz należy wypełnić w języku polskim, czytelnie, na maszynie, komputerowo lub ręcznie, wielkimi, drukowanymi literami.
+Wnioskodawca wypełnia pola jasne.
+We wszystkich wypełnianych polach, w których występuje możliwość wyboru, należy wstawić X w jednym odpowiednim kwadracie.
+Wszystkie pola, w których nie będą wpisane odpowiednie informacje, należy przekreślić.
+Wniosek składa się do Sądu Okręgowego w Piotrkowie Trybunalskim (sądu rejestrowego). Wniosek można złożyć w biurze podawczym
+właściwego sądu lub nadać w urzędzie pocztowym na adres sądu.
+Nieprawidłowe wypełnienie formularza, które uniemożliwia nadanie mu dalszego biegu, spowoduje wezwanie do uzupełnienia braków
+w terminie tygodniowym. Jeżeli braki nie zostaną w tym terminie uzupełnione, wniosek podlega zwrotowi.
+
+Miejsce na notatki sądu
+
+Data wpływu (wypełnia sąd)
+
+SĄD, DO KTÓREGO JEST SKŁADANY WNIOSEK
+
+Nazwa sądu
+
+Sąd Okręgowy w Piotrkowie Trybunalskim
+SIEDZIBA FUNDACJI RODZINNEJ, KTÓREGO DOTYCZY WPIS
+
+Województwo
+
+Powiat
+
+Gmina
+
+Miejscowość
+
+Część A
+
+DANE FUNDACJI RODZINNEJ, KTÓREJ DOTYCZY WPIS
+
+Numer RFR
+
+FUNDACJA RODZINNA
+
+Nazwa
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘
+Numer identyfikacji podatkowej NIP
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┘
+10. Numer identyfikacyjny REGON
+
+Część B
+
+DANE WNIOSKODAWCY
+
+Wnioskodawca:
+1. Fundacja rodzinna
+
+2. Inny wnioskodawca
+
+Pola o numerach 12 i 13 należy wypełnić tylko wówczas, gdy w polu 11 zaznaczono „Inny wnioskodawca”. W pozostałych przypadkach pola te
+należy przekreślić.
+
+Nazwa/firma lub nazwa organu, lub nazwisko
+
+Imię
+
+RFR-Z63 1/4
+
+Dziennik Ustaw
+
+– 19 –
+
+Poz. 974
+
+DANE ADRESATA KORESPONDENCJI
+B.2.1 Oznaczenie adresata korespondencji
+Nazwa/firma lub nazwa organu, lub nazwisko
+
+Imię
+
+B.2.2 Adres do korespondencji
+16. Ulica
+
+Kod pocztowy
+
+17. Nr domu 18. Nr lokalu
+
+Poczta
+
+Miejscowość
+
+Kraj
+
+Miejscowość
+
+Kraj
+
+DANE PEŁNOMOCNIKA PROCESOWEGO
+B.3.1 Oznaczenie pełnomocnika
+
+Nazwa/firma lub nazwisko
+
+Imię
+
+B.3.2 Adres pełnomocnika
+25. Ulica
+
+Kod pocztowy
+
+26. Nr domu 27. Nr lokalu
+
+Poczta
+
+Część C
+Wnoszę o dokonanie wpisu zgodnie z informacjami zamieszczonymi
+we wniosku i w załącznikach:
+
+Jeśli zgłoszenie dotyczy ustanowienia zarządu komisarycznego lub zarządu przymusowego, lub osoby powołanej w toku postępowania upadłościowego
+do reprezentowania upadłego, należy wypełnić części C.1 i C.2, a części C.3 i C.4 przekreślić.
+Jeśli zgłoszenie dotyczy zmiany czasu, na jaki ustanowiono zarząd komisaryczny lub przymusowy, lub ustanowiono osobę powołaną w toku postępowania
+upadłościowego do reprezentowania upadłego i/lub zmiany informacji o zarządcy, należy odpowiednio wypełnić części C.2 i C.3, a części C.1 i C.4 przekreślić.
+Jeśli zgłoszenie dotyczy wykreślenia zarządu komisarycznego lub zarządu przymusowego, lub osoby powołanej w toku postępowania upadłościowego
+do reprezentowania upadłego, należy wypełnić część C.4, a pozostałe części przekreślić.
+
+USTANOWIENIE ZARZĄDU KOMISARYCZNEGO LUB ZARZĄDU PRZYMUSOWEGO, LUB OSOBY
+POWOŁANEJ W TOKU POSTĘPOWANIA UPADŁOŚCIOWEGO
+
+Czas, na jaki zarząd został ustanowiony
+
+Rodzaj zarządu lub zarządzania
+
+34. Sposób reprezentacji fundacji rodzinnej przez zarządcę lub osobę powołaną w toku postępowania
+upadłościowego do reprezentowania upadłego
+
+RFR-Z63 2/4
+
+Dziennik Ustaw
+
+– 20 –
+
+Poz. 974
+
+DANE ZARZĄDCY LUB OSOBY POWOŁANEJ W TOKU POSTĘPOWANIA UPADŁOŚCIOWEGO
+DO REPREZENTOWANIA UPADŁEGO
+
+Jeśli zgłoszenie dotyczy wpisania zarządcy lub osoby powołanej w toku postępowania upadłościowego do reprezentowania upadłego
+jednocześnie z wpisaniem informacji o ustanowieniu zarządu komisarycznego, zarządu przymusowego, pola o numerach 35 i 36
+należy przekreślić.
+Jeśli osób pełniących funkcję zarządcy jest więcej niż jedna, należy wówczas informacje o pozostałych osobach wpisać na załączniku
+RFR-ZR „Likwidator, zarządca, osoba powołana w toku postępowania upadłościowego do reprezentowania upadłego”.
+
+Numer wpisu w rejestrze dotyczącego
+ustanowienia zarządu
+
+Data dokonania wpisu dotyczącego ustanowienia zarządu
+(dzień–miesiąc–rok)
+
+└─┴─┘ └─┴─┘ └─┴─┴─┴─┘
+
+Wpis dotyczy:
+1. Wykreślenia jednej osoby i wpisania nowej osoby
+
+3. Wykreślenia osoby
+
+2. Zmiany danych osoby
+
+4. Wpisania nowej osoby
+
+W przypadku zaznaczenia kwadratu 1 należy w polach oznaczonych numerami od 38 do 43 wpisać dane, które są wykreślane, a w polach od 44 do 49
+dane nowej osoby.
+W przypadku zaznaczenia kwadratu 2 należy w polach oznaczonych numerami od 38 do 43 wpisać dotychczasowe dane identyfikujące osobę,
+a w polach oznaczonych numerami od 44 do 49 wpisać te dane, które uległy zmianie, przy czym:
+• jeśli zmiana dotyczy nazwiska dwuczłonowego, należy wpisać oba jego człony,
+• w przypadku zmiany jednego z imion należy wpisać oba imiona.
+
+W przypadku zaznaczenia kwadratu 3 należy wypełnić pola oznaczone numerami od 38 do 43, a pola oznaczone numerami od 44 do 49 przekreślić.
+
+W przypadku zaznaczenia kwadratu 4 należy wypełnić pola oznaczone numerami od 44 do 49, a pola oznaczone numerami od 38 do 43 przekreślić.
+
+Dane osoby, której dotyczy zmiana lub wykreślenie
+
+Czy zarządca jest osobą fizyczną?
+
+Nazwisko, nazwa lub firma
+
+Numer PESEL / Data urodzenia / Numer REGON*
+
+(Jeśli zaznaczono odpowiedź „TAK”, pole o numerze 42 należy przekreślić.)
+
+Numer KRS
+
+Imiona
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+43. Funkcja
+
+Dane nowej osoby lub nowe dane osoby, której dotyczy zmiana
+(Jeśli wpis dotyczy osoby, której dane uległy zmianie, pole oznaczone numerem 46 należy przekreślić.)
+
+Czy zarządca jest osobą fizyczną?
+
+45. Nazwisko, nazwa lub firma
+
+(Jeśli zaznaczono odpowiedź „TAK”, pole o numerze 48 należy przekreślić.)
+
+46. Imiona
+
+Numer PESEL / Data urodzenia / Numer REGON*
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+49. Funkcja
+
+Numer KRS
+
+ZMIANA CZASU, NA JAKI ZARZĄD ZOSTAŁ USTANOWIONY
+
+(Jeśli wpis dotyczy łącznej zmiany czasu oraz zmiany informacji o zarządcy lub osobie powołanej w toku postępowania upadłościowego do
+reprezentowania upadłego, pola oznaczone numerami 54 i 55 należy przekreślić.)
+
+Numer wpisu w rejestrze dotyczącego
+ustanowienia zarządu
+
+Data dokonania wpisu dotyczącego ustanowienia zarządu
+(dzień–miesiąc–rok)
+
+└─┴─┘ └─┴─┘ └─┴─┴─┴─┘
+
+Nowy czas
+
+* Niepotrzebne skreślić.
+
+RFR-Z63 3/4
+
+Dziennik Ustaw
+
+– 21 –
+
+Poz. 974
+
+WYKREŚLENIE INFORMACJI O ZARZĄDZIE KOMISARYCZNYM LUB ZARZĄDZIE
+PRZYMUSOWYM LUB O OSOBIE
+
+Numer wpisu w rejestrze dotyczącego
+ustanowienia zarządu
+
+Data dokonania wpisu dotyczącego ustanowienia zarządu
+(dzień–miesiąc–rok)
+
+└─┴─┘ └─┴─┘ └─┴─┴─┴─┘
+
+Część D
+
+INFORMACJA O ZAŁĄCZNIKACH:
+
+Jeśli wniosek dotyczy ustanowienia zarządu komisarycznego lub zarządu przymusowego, lub osoby powołanej w toku postępowania
+upadłościowego do reprezentowania upadłego, w celu wykreślenia dotychczasowego organu reprezentacji, należy wypełnić
+załącznik RFR-ZK „Zmiana – zarząd/rada nadzorcza fundacji rodzinnej.
+Jeśli wniosek dotyczy wykreślenia informacji o zarządzie komisarycznym lub o zarządzie przymusowym, lub osoby powołanej w toku
+postępowania upadłościowego do reprezentowania upadłego, w celu wpisania informacji o powołanym organie reprezentacji, należy
+wypełnić załącznik RFR-WK „Zarząd/rada nadzorcza fundacji rodzinnej”.
+Jeśli istnieje potrzeba wpisania informacji o większej liczbie osób pełniących funkcję zarządcy, należy wypełnić załącznik RFRZR "Likwidator, zarządca, osoba powołana w toku postępowania upadłościowego do reprezentowania upadłego".
+W celu wpisania informacji (jeśli wcześniej nie była zgłaszana) o posiadanym przez fundację rodzinna numerze REGON, należy
+wypełnić załącznik RFR-ZY „Numer identyfikacyjny REGON, numer identyfikacji podatkowej NIP”.
+
+D.1.1 Lista załączonych formularzy uzupełniających
+Liczba załączników
+
+Nazwa załącznika
+
+RFR–ZK Zmiana – zarząd/rada nadzorcza fundacji rodzinnej
+RFR–WK Zarząd/rada nadzorcza fundacji rodzinnej
+RFR–ZR Likwidator, zarządca, osoba powołanej w toku postępowania upadłościowego do
+reprezentowania upadłego
+RFR–ZY Numer identyfikacyjny REGON, numer identyfikacji podatkowej NIP
+
+D.1.2. Lista załączonych dokumentów
+Liczba
+egzemplarzy
+
+Nazwa załączonego dokumentu
+
+OSOBY SKŁADAJĄCE WNIOSEK
+Imię i nazwisko
+
+Data
+
+Podpis
+
+RFR-Z63 4/4
+
+Dziennik Ustaw
+
+– 22 –
+
+Poz. 974
+Załącznik nr 6
+
+Załącznik nr 6
+
+WZÓR
+WZÓR
+Sygnatura akt (wypełnia sąd)
+
+RFR-Z67
+
+Wniosek o zmianę danych
+w rejestrze fundacji rodzinnych
+
+Rejestr
+Fundacji
+Rodzinnych
+
+POSTĘPOWANIE RESTRUKTURYZACYJNE
+
+Formularz należy wypełnić w języku polskim, czytelnie, na maszynie, komputerowo lub ręcznie, wielkimi, drukowanymi literami.
+Wnioskodawca wypełnia pola jasne.
+We wszystkich wypełnianych polach, w których występuje możliwość wyboru, należy wstawić X w jednym odpowiednim kwadracie.
+Wszystkie pola, w których nie będą wpisane odpowiednie informacje, należy przekreślić.
+Wniosek składa się do Sądu Okręgowego w Piotrkowie Trybunalskim (sądu rejestrowego). Wniosek można złożyć w biurze
+podawczym właściwego sądu lub nadać w urzędzie pocztowym na adres sądu.
+Nieprawidłowe wypełnienie formularza, które uniemożliwia nadanie mu dalszego biegu, spowoduje wezwanie do uzupełnienia braków
+w terminie tygodniowym. Jeżeli braki nie zostaną w tym terminie uzupełnione, wniosek podlega zwrotowi.
+
+Miejsce na notatki sądu
+
+Data wpływu (wypełnia sąd)
+
+SĄD, DO KTÓREGO JEST SKŁADANY WNIOSEK
+
+Nazwa sądu
+
+Sąd Okręgowy w Piotrkowie Trybunalskim
+SIEDZIBA FUNDACJI RODZINNEJ, KTÓREGO DOTYCZY WPIS
+2. Województwo
+
+3. Powiat
+
+4. Gmina
+
+5. Miejscowość
+
+Część A
+
+DANE FUNDACJI RODZINNEJ, KTÓREJ DOTYCZY WPIS
+Numer RFR
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+Oznaczenie
+formyrodzinna
+prawnej:
+7. Fundacja
+8. Nazwa
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+Numer identyfikacji podatkowej NIP
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+Numer identyfikacyjny REGON
+
+Część B
+
+DANE WNIOSKODAWCY
+
+Wnioskodawca:
+
+Fundacja rodzinna
+
+Inny wnioskodawca
+
+Pola o numerach 12 i 13 należy wypełnić tylko wówczas, gdy w polu 11 zaznaczono „Inny wnioskodawca”. W pozostałych przypadkach pola te
+należy przekreślić.
+
+Nazwa/firma lub nazwa organu, lub nazwisko
+
+Imię
+
+RFR-Z67 1/3
+
+Dziennik Ustaw
+
+– 23 –
+
+Poz. 974
+
+DANE ADRESATA KORESPONDENCJI
+B.2.1 Oznaczenie adresata korespondencji
+Nazwa/firma lub nazwa organu, lub nazwisko
+
+Imię
+
+B.2.2 Adres do korespondencji
+Ulica
+
+Kod pocztowy
+
+17. Nr domu 18. Nr lokalu
+
+Poczta
+
+Miejscowość
+
+Kraj
+
+DANE PEŁNOMOCNIKA PROCESOWEGO
+B.3.1 Oznaczenie pełnomocnika
+23. Nazwa/firma lub nazwisko
+
+24. Imię
+B.3.2 Adres pełnomocnika
+25. Ulica
+29. Kod pocztowy
+
+26. Nr domu 27. Nr lokalu
+30. Poczta
+
+28. Miejscowość
+31. Kraj
+
+Część C
+Wnoszę o dokonanie wpisu zgodnie z informacjami zamieszczonymi
+we wniosku:
+
+Jeśli zgłoszenie dotyczy otwarcia postępowania restrukturyzacyjnego, należy wypełnić część C.1, a części C.2 i C.3 przekreślić.
+Jeśli zgłoszenie dotyczy zakończenia postępowania restrukturyzacyjnego, należy wypełnić część C.2, a części C.1 i C.3 przekreślić.
+Jeśli zgłoszenie dotyczy uchylenia układu, należy wypełnić część C.3, a części C.1 i C.2 przekreślić.
+
+WPIS DOTYCZY OTWARCIA POSTĘPOWANIA RESTRUKTURYZACYJNEGO
+
+Nazwa sądu prowadzącego postępowanie
+
+Sygnatura sprawy
+
+Data orzeczenia (dzień–miesiąc–rok)
+
+└─┴─┘ └─┴─┘ └─┴─┴─┴─┘
+
+35. Rodzaj postępowania
+
+WPIS DOTYCZY ZAKOŃCZENIA POSTĘPOWANIA RESTRUKTURYZACYJNEGO
+36. Numer wpisu w rejestrze dotyczący otwarcia
+postępowania restrukturyzacyjnego
+
+Data dokonania wpisu otwarcia postępowania układowego
+(dzień–miesiąc–rok)
+
+└─┴─┘ └─┴─┘ └─┴─┴─┴─┘
+
+Sposób zakończenia postępowania restrukturyzacyjnego
+
+Data zakończenia postępowania (dzień–miesiąc–rok)
+
+└─┴─┘ └─┴─┘ └─┴─┴─┴─┘
+
+RFR-Z67 2/3
+
+Dziennik Ustaw
+
+– 24 –
+
+WPIS DOTYCZY UCHYLENIA UKŁADU
+40. Numer wpisu w rejestrze dotyczącego układu
+
+Poz. 974
+
+41. Data dokonania wpisu dotyczącego układu
+(dzień–miesiąc–rok)
+
+└─┴─┘ └─┴─┘ └─┴─┴─┴─┘
+
+42. Nazwa sądu
+
+43. Sygnatura sprawy
+
+44. Data orzeczenia o uchyleniu układu (dzień–miesiąc–rok)
+
+└─┴─┘ └─┴─┘ └─┴─┴─┴─┘
+
+Część D
+
+INFORMACJA O ZAŁĄCZNIKACH:
+
+W celu wpisania informacji (jeśli wcześniej nie była zgłaszana) o posiadanym przez podmiot numerze REGON lub numerze
+NIP należy wypełnić załącznik RFR-ZY „Numer identyfikacyjny REGON, numer identyfikacji podatkowej NIP".
+
+D.1.1 Lista załączonych formularzy uzupełniających
+Liczba załączników
+
+Nazwa załącznika
+
+RFR-ZY Numer identyfikacyjny REGON, numer identyfikacji podatkowej NIP
+
+D.1.2. Lista załączonych dokumentów
+Liczba
+egzemplarzy
+
+Nazwa dokumentu
+
+OSOBY SKŁADAJĄCE WNIOSEK
+Imię i nazwisko
+
+Data
+
+Podpis
+
+RFR-Z67 3/3
+
+Dziennik Ustaw
+
+– 25 –
+
+Poz. 974
+Załącznik nr 7
+
+Załącznik nr 7
+
+WZÓR
+WZÓR
+
+RFR-Z68
+
+Sygnatura akt (wypełnia sąd)
+
+Rejestr
+Fundacji
+Rodzinnych
+
+Wniosek o zmianę danych
+w rejestrze fundacji rodzinnych
+POSTĘPOWANIE UPADŁOŚCIOWE
+
+Formularz należy wypełnić w języku polskim, czytelnie, na maszynie, komputerowo lub ręcznie, wielkimi, drukowanymi literami.
+Wnioskodawca wypełnia pola jasne.
+We wszystkich wypełnianych polach, w których występuje możliwość wyboru, należy wstawić X w jednym odpowiednim kwadracie.
+Wszystkie pola, w których nie będą wpisane odpowiednie informacje, należy przekreślić.
+Wniosek składa się do Sądu Okręgowego w Piotrkowie Trybunalskim (sądu rejestrowego). Wniosek można złożyć w biurze podawczym
+właściwego sądu lub nadać w urzędzie pocztowym na adres sądu.
+Nieprawidłowe wypełnienie formularza, które uniemożliwia nadanie mu dalszego biegu, spowoduje wezwanie do uzupełnienia braków
+w terminie tygodniowym. Jeżeli braki nie zostaną w tym terminie uzupełnione, wniosek podlega zwrotowi.
+
+Miejsce na notatki sądu
+
+Data wpływu (wypełnia sąd)
+
+SĄD, DO KTÓREGO JEST SKŁADANY WNIOSEK
+
+Nazwa sądu
+
+Sąd Okręgowy w Piotrkowie Trybunalskim
+
+SIEDZIBA FUNDACJI RODZINNEJ, KTÓREJ DOTYCZY WPIS
+
+Województwo
+
+Powiat
+
+Gmina
+
+Miejscowość
+
+Część A
+
+DANE FUNDACJI RODZINNEJ, KTÓREJ DOTYCZY WPIS
+
+Numer RFR
+
+FUNDACJA RODZINNA
+
+Nazwa
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘
+9. Numer identyfikacji podatkowej NIP
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┘
+10. Numer identyfikacyjny REGON
+
+RFR-Z68 1/3
+
+Dziennik Ustaw
+
+– 26 –
+
+Poz. 974
+
+Część B
+
+DANE WNIOSKODAWCY
+11. Wnioskodawca:
+1. Fundacja rodzinna
+
+2. Inny wnioskodawca
+
+Pola o numerach 12 i 13 należy wypełnić tylko wówczas, gdy w polu zaznaczono „Inny wnioskodawca”. W pozostałych przypadkach pola te
+należy przekreślić.
+
+12. Nazwa/firma lub nazwa organu, lub nazwisko
+
+13. Imię
+
+DANE ADRESATA KORESPONDENCJI
+B.2.1 Oznaczenie adresata korespondencji
+14. Nazwa/firma lub nazwa organu, lub nazwisko
+
+15. Imię
+B.2.2 Adres do korespondencji
+16. Ulica
+
+20. Kod pocztowy
+
+17. Nr domu 18. Nr lokalu
+
+21. Poczta
+
+19. Miejscowość
+
+22. Kraj
+
+DANE PEŁNOMOCNIKA PROCESOWEGO
+B.3.1 Oznaczenie pełnomocnika
+23. Nazwa/firma lub nazwisko
+
+24. Imię
+B.3.2 Adres pełnomocnika
+25. Ulica
+
+29. Kod pocztowy
+
+26. Nr domu 27. Nr lokalu
+
+30. Poczta
+
+28. Miejscowość
+
+31. Kraj
+
+Część C
+Wnoszę o dokonanie wpisu zgodnie z informacjami zamieszczonymi
+we wniosku:
+
+Jeśli zgłoszenie dotyczy ogłoszenia upadłości, należy wypełnić część C.1, a części C.2 i C.3 przekreślić.
+Jeśli zgłoszenie dotyczy zakończenia postępowania upadłościowego, należy wypełnić część C.2, a części C.1 i C.3 przekreślić.
+Jeśli zgłoszenie dotyczy uchylenia układu zawartego w postępowaniu upadłościowym, należy wypełnić część C.3, a części C.1 i C.2 przekreślić.
+
+WPIS DOTYCZY OGŁOSZENIA UPADŁOŚCI
+32. Nazwa sądu prowadzącego postępowanie
+
+33. Sygnatura sprawy
+
+34. Data orzeczenia (dzień–miesiąc–rok)
+
+└─┴─┘ └─┴─┘ └─┴─┴─┴─┘
+
+RFR-Z68 2/3
+
+Dziennik Ustaw
+
+– 27 –
+
+Poz. 974
+
+WPIS DOTYCZY ZAKOŃCZENIA POSTĘPOWANIA UPADŁOŚCIOWEGO
+35. Numer wpisu w rejestrze dotyczącego
+postępowania upadłościowego
+
+36. Data dokonania wpisu dotyczącego postępowania upadłościowego
+(dzień–miesiąc–rok)
+
+└─┴─┘ └─┴─┘ └─┴─┴─┴─┘
+
+37. Sposób zakończenia postępowania upadłościowego
+
+38. Data zakończenia postępowania (dzień–miesiąc–rok)
+
+└─┴─┘ └─┴─┘ └─┴─┴─┴─┘
+
+WPIS DOTYCZY UCHYLENIA UKŁADU
+39. Numer wpisu w rejestrze dotyczącego układu
+
+40. Data dokonania wpisu dotyczącego układu
+(dzień–miesiąc–rok)
+
+└─┴─┘ └─┴─┘ └─┴─┴─┴─┘
+
+41. Nazwa sądu
+
+42. Sygnatura sprawy
+
+43. Data orzeczenia o uchyleniu układu (dzień–miesiąc–rok)
+
+Część D
+
+└─┴─┘ └─┴─┘ └─┴─┴─┴─┘
+
+INFORMACJA O ZAŁĄCZNIKACH:
+
+W celu wpisania informacji (jeśli wcześniej nie była zgłaszana) o posiadanym przez fundację rodzinną numerze REGON lub numerze NIP
+należy wypełnić załącznik RFR-ZY „Numer identyfikacyjny REGON, numer identyfikacji podatkowej NIP".
+W celu wpisania informacji o syndyku lub osobie powołanej w toku postepowania upadłościowego do reprezentowania upadłego należy wypełnić
+załącznik RFR-ZR „Likwidator, zarządca, syndyk, osoba powołana w toku postępowania upadłościowego do reprezentowania upadłego”.
+
+D.1.1 Lista załączonych formularzy uzupełniających
+Lp. Nazwa załącznika
+1 RFR-ZY Numer identyfikacyjny REGON, numer identyfikacji podatkowej NIP
+
+Liczba załączników
+
+RFR-ZR Likwidator, zarządca, syndyk, osoba powołana w toku postępowania upadłościowego
+do reprezentowania upadłego
+
+D.1.2 Lista załączonych dokumentów
+Nazwa załączonego dokumentu
+
+Liczba egzemplarzy
+
+OSOBY SKŁADAJĄCE WNIOSEK
+Imię i nazwisko
+
+Data
+
+Podpis
+
+RFR-Z68 3/3
+
+Dziennik Ustaw
+
+– 28 –
+
+Poz. 974
+Załącznik nr 8
+
+Załącznik nr 8
+
+WZÓR
+WZÓR
+
+RFR-X
+
+Sygnatura akt (wypełnia sąd)
+
+Wniosek
+Rejestr
+Fundacji
+Rodzinnych
+
+o wykreślenie fundacji rodzinnej
+z rejestru fundacji rodzinnych
+
+Formularz należy wypełnić w języku polskim, czytelnie, na maszynie, komputerowo lub ręcznie, wielkimi drukowanymi literami.
+Wnioskodawca wypełnia pola jasne.
+We wszystkich wypełnianych polach, w których występuje możliwość wyboru, należy wstawić X w jednym odpowiednim kwadracie.
+Wszystkie pola, w których nie będą wpisane odpowiednie informacje, należy przekreślić.
+Wniosek składa się do Sądu Okręgowego w Piotrkowie Trybunalskim (sądu rejestrowego). Wniosek można złożyć w biurze podawczym
+właściwego sądu lub nadać w urzędzie pocztowym na adres sądu.
+Nieprawidłowe wypełnienie formularza, które uniemożliwia nadanie mu dalszego biegu, spowoduje wezwanie do uzupełnienia braków
+w terminie tygodniowym. Jeżeli braki nie zostaną w tym terminie uzupełnione, wniosek podlega zwrotowi.
+
+Wzmianka o nieprawomocności
+
+Podpis sędziego
+
+Data wpływu (wypełnia sąd)
+
+Miejsce na notatki sądu
+
+SĄD, DO KTÓREGO JEST KIEROWANY WNIOSEK
+
+Nazwa sądu
+
+Sąd Okręgowy w Piotrkowie Trybunalskim
+
+SIEDZIBA FUNDACJI RODZINNEJ, KTÓREJ DOTYCZY WPIS
+
+Województwo
+
+Powiat
+
+Gmina
+
+Miejscowość
+
+Część A
+
+DANE FUNDACJI RODZINNEJ, KTÓREJ DOTYCZY WPIS
+
+Numer RFR
+
+Fundacja rodzinna
+
+Nazwa
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘
+Numer identyfikacji podatkowej NIP
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┘
+10. Numer identyfikacyjny REGON
+
+Część B
+
+DANE WNIOSKODAWCY
+11. Wnioskodawca:
+1. Fundacja rodzinna
+
+2. Inny wnioskodawca
+
+RFR-X 1/4
+
+Dziennik Ustaw
+
+– 29 –
+
+Poz. 974
+
+Pola o numerach 12 i 13 należy wypełnić tylko wówczas, gdy w polu o numerze 11 zaznaczono „Inny wnioskodawca”. W pozostałych
+przypadkach pola te należy przekreślić.
+
+12. Nazwa/firma lub nazwa organu, lub nazwisko
+
+13. Imię
+
+DANE ADRESATA KORESPONDENCJI
+B.2.1 Oznaczenie adresata korespondencji
+14. Nazwa/firma lub nazwa organu, lub nazwisko
+
+15. Imię
+B.2.2 Adres do korespondencji
+16. Ulica
+
+20. Kod pocztowy
+
+17. Nr domu 18. Nr lokalu
+
+19. Miejscowość
+
+22. Kraj
+
+21. Poczta
+
+DANE PEŁNOMOCNIKA PROCESOWEGO
+B.3.1 Oznaczenie pełnomocnika
+
+Nazwa/firma lub nazwisko
+
+Imię
+
+B.3.2 Adres pełnomocnika
+25. Ulica
+
+29. Kod pocztowy
+
+26. Nr domu 27. Nr lokalu
+
+30. Poczta
+
+28. Miejscowość
+
+31. Kraj
+
+Część C
+Wnoszę o wykreślenie fundacji rodzinnej z rejestru fundacji rodzinnych:
+
+WYKREŚLENIE W WYNIKU ZAKOŃCZENIA LIKWIDACJI
+32. Numer wpisu w rejestrze dotyczący
+otwarcia likwidacji
+
+Data dokonania wpisu dotycząca otwarcia likwidacji
+(dzień–miesiąc–rok)
+
+└─┴─┘ └─┴─┘ └─┴─┴─┴─┘
+
+Data zakończenia likwidacji (dzień–miesiąc–rok) oraz informacja o sposobie zakończenia likwidacji
+
+└─┴─┘ └─┴─┘ └─┴─┴─┴─┘
+
+RFR-X 2/4
+
+Dziennik Ustaw
+
+– 30 –
+
+Poz. 974
+
+WYKREŚLENIE W WYNIKU ZAKOŃCZENIA POSTĘPOWANIA UPADŁOŚCIOWEGO
+35. Numer wpisu w rejestrze dotyczący ogłoszenia
+upadłości
+
+Data dokonania wpisu dotycząca ogłoszenia upadłości
+(dzień–miesiąc–rok)
+
+└─┴─┘ └─┴─┘ └─┴─┴─┴─┘
+37. Data zakończenia postępowania upadłościowego
+(dzień–miesiąc–rok)
+
+└─┴─┘ └─┴─┘ └─┴─┴─┴─┘
+
+38. Sposób zakończenia
+
+WYKREŚLENIE W WYNIKU ROZWIĄZANIA / UNIEWAŻNIENIA
+
+Wpis dotyczy:
+1. Rozwiązania
+
+2. Unieważnienia
+
+40. Przyczyna rozwiązania / unieważnienia, czyli: informacja o uchwale, data podjęcia uchwały oraz numer uchwały, lub nazwa sądu
+prowadzącego postępowanie, data wydania prawomocnego orzeczenia oraz sygnatura akt, lub jeśli uchwała jest w postaci aktu
+notarialnego – oznaczenie notariusza i kancelarii notarialnej, data sporządzenia aktu oraz wskazanie oznaczenia i numeru repertorium,
+lub nazwa organu wydającego decyzję, data wydania decyzji oraz jej numer.
+
+└─┴─┘ └─┴─┘ └─┴─┴─┴─┘
+dzień
+
+miesiąc
+
+Część D
+D.1 INFORMACJA O ZAŁĄCZNIKACH:
+D.1.1 Lista załączonych formularzy uzupełniających
+
+Nazwa załącznika
+
+Liczba załączników
+
+RFR-X 3/4
+
+Dziennik Ustaw
+
+– 31 –
+
+Poz. 974
+
+D.1.2 Lista załączonych dokumentów
+Nazwa załączonego dokumentu
+
+Liczba egzemplarzy
+
+OSOBY SKŁADAJĄCE WNIOSEK
+Imię i nazwisko
+
+Data
+
+Podpis
+
+RFR-X 4/4
+
+Dziennik Ustaw
+
+– 32 –
+
+Poz. 974
+Załącznik nr 9
+
+Załącznik nr 9
+
+WZÓR
+WZÓR
+
+RFR-WA
+Rejestr
+Fundacji
+Rodzinnych
+
+Załącznik do wniosku
+o rejestrację fundacji rodzinnej
+w rejestrze fundacji rodzinnych
+JEDNOSTKI TERENOWE FUNDACJI RODZINNEJ
+
+DANE FUNDACJI RODZINNEJ (zgodne z podanymi we wniosku)
+Nazwa fundacji rodzinnej
+
+Jeśli fundacja rodzinna posiada więcej niż cztery jednostki terenowe, informacje o pozostałych należy wpisać w kolejnych egzemplarzach załącznika
+RFR-WA jednostki terenowe fundacji rodzinnej.
+
+Część I
+
+DANE JEDNOSTKI TERENOWE FUNDACJI RODZINNEJ
+
+Nazwa
+
+Siedziba i adres
+
+Kraj
+
+Województwo
+
+Powiat
+
+Gmina
+
+Miejscowość
+
+Ulica
+
+10. Kod pocztowy
+
+Nr domu
+
+Nr lokalu
+
+Nr domu
+
+Nr lokalu
+
+11. Poczta
+
+DANE JEDNOSTKI TERENOWEJ FUNDACJI RODZINNEJ
+
+Nazwa
+
+Siedziba i adres
+
+Kraj
+
+Województwo
+
+Powiat
+
+Gmina
+
+Miejscowość
+
+Ulica
+
+10. Kod pocztowy
+
+11. Poczta
+
+RFR-WA 1/2
+
+Dziennik Ustaw
+
+– 33 –
+
+Poz. 974
+
+DANE JEDNOSTKI TERENOWEJ FUNDACJI RODZINNEJ
+
+Nazwa
+
+Siedziba i adres
+
+Kraj
+
+Województwo
+
+Powiat
+
+Gmina
+
+Miejscowość
+
+Ulica
+
+10. Kod pocztowy
+
+Nr domu
+
+Nr lokalu
+
+Nr domu
+
+Nr lokalu
+
+11. Poczta
+
+DANE JEDNOSTKI TERENOWEJ FUNDACJI RODZINNEJ
+
+Nazwa
+
+Siedziba i adres
+
+Kraj
+
+Województwo
+
+Powiat
+
+Gmina
+
+Miejscowość
+
+Ulica
+
+10. Kod pocztowy
+
+11. Poczta
+
+Część II
+II.1
+
+PODPISY OSÓB SKŁADAJĄCYCH WNIOSEK
+
+RFR-WA 2/2
+
+Dziennik Ustaw
+
+– 34 –
+
+Poz. 974
+Załącznik nr 10
+
+Załącznik nr 10
+
+WZÓR
+WZÓR
+
+Załącznik do wniosku
+o rejestrację fundacji rodzinnej
+w rejestrze fundacji rodzinnych
+
+RFR-WB
+Rejestr
+Fundacji
+Rodzinnych
+
+CZŁONKOWIE ZGROMADZENIA BENEFICJENTÓW
+
+DANE FUNDACJI RODZINNEJ (zgodne z podanymi we wniosku)
+Nazwa
+
+Jeśli zgromadzenia beneficjentów składa się z więcej niż czterech osób, informacje o pozostałych osobach należy wpisać w kolejnych
+egzemplarzach załącznika RFR-WB Zgromadzenie beneficjentów.
+
+Część I
+
+DANE CZŁONKA ZGROMADZENIA BENEFICJENTÓW
+1. Nazwisko, nazwa lub firma
+
+2. Imiona
+
+3. Numer PESEL / Data urodzenia / Numer REGON *
+
+4. Numer KRS
+
+ADRES DLA KORESPONDENCJI CZŁONKA ZGROMADZENIA BENEFICJENTÓW
+
+Kraj
+
+Województwo
+
+Powiat
+
+Gmina
+
+Miejscowość
+11. Nr domu
+
+10. Ulica
+
+13. Kod pocztowy
+
+II.1
+
+12. Nr lokalu
+
+Poczta
+
+DANE CZŁONKA ZGROMADZENIA BENEFICJENTÓW
+1. Nazwisko, nazwa lub firma
+
+2. Imiona
+
+3. Numer PESEL / Data urodzenia / Numer REGON*
+
+4. Numer KRS
+
+II.2
+
+ADRES DLA KORESPONDENCJI CZŁONKA ZGROMADZENIA BENEFICJENTÓW
+
+Kraj
+
+Województwo
+
+Powiat
+
+Gmina
+
+Miejscowość
+
+RFR-WB 1/2
+
+Dziennik Ustaw
+
+– 35 –
+
+Poz. 974
+11. Nr domu
+
+10. Ulica
+
+13. Kod pocztowy
+
+III.1
+
+12. Nr lokalu
+
+14. Poczta
+
+DANE CZŁONKA ZGROMADZENIA BENEFICJENTÓW
+1. Nazwisko, nazwa lub firma
+
+2. Imiona
+
+3. Numer PESEL / Data urodzenia / Numer REGON*
+
+4. Numer KRS
+
+III.2
+
+ADRES DLA KORESPONDENCJI CZŁONKA ZGROMADZENIA BENEFICJENTÓW
+
+Kraj
+
+Województwo
+
+Powiat
+
+Gmina
+
+Miejscowość
+11. Nr domu
+
+10. Ulica
+
+13. Kod pocztowy
+
+IV.1
+
+12. Nr lokalu
+
+14. Poczta
+
+DANE CZŁONKA ZGROMADZENIA BENEFICJENTÓW
+1. Nazwisko, nazwa lub firma
+
+2. Imiona
+
+3. Numer PESEL / Data urodzenia / Numer REGON*
+
+4. Numer KRS
+
+IV.2
+
+ADRES DLA KORESPONDENCJI CZŁONKA ZGROMADZENIA BENEFICJENTÓW
+
+Kraj
+
+Województwo
+
+Powiat
+
+Gmina
+
+Miejscowość
+11. Nr domu
+
+10. Ulica
+
+13. Kod pocztowy
+
+12. Nr lokalu
+
+14. Poczta
+
+Część II
+II.1
+
+PODPISY OSÓB SKŁADAJĄCYCH WNIOSEK
+
+* Niepotrzebne skreślić.
+
+RFR-WB 2/2
+
+Dziennik Ustaw
+
+– 36 –
+
+Poz. 974
+Załącznik nr 11
+
+Załącznik nr 11
+
+WZÓR
+WZÓR
+
+RFR-WL
+
+Załącznik do wniosku
+o rejestrację lub o zmianę danych fundacji rodzinnej
+w rejestrze fundacji rodzinnych
+
+Rejestr
+Fundacji
+Rodzinnych
+
+PEŁNOMOCNIK FUNDACJI RODZINNEJ
+
+DANE FUNDACJI RODZINNEJ (zgodne z podanymi we wniosku)
+Nazwa
+
+Jeśli pełnomocników jest więcej
+„pełnomocnicy fundacji rodzinnej".
+
+trzech,
+
+informacje
+
+nich
+
+należy
+
+wpisać
+
+kolejnych
+
+egzemplarzach
+
+załącznika
+
+Część I
+
+DANE PEŁNOMOCNIKA FUNDACJI RODZINNEJ
+
+Określenie pełnomocnictwa:
+
+Pełnomocnictwo ogólne
+
+Nazwisko
+
+Numer PESEL / Data urodzenia*
+
+Imiona
+
+ADRES DLA KORESPONDENCJI PEŁNOMOCNIKA FUNDACJI RODZINNEJ
+
+Województwo
+
+Powiat
+
+Gmina
+
+Miejscowość
+
+Ulica
+
+Kod pocztowy
+
+II.1
+
+DANE PEŁNOMOCNIKA FUNDACJI RODZINNEJ
+
+10. Nr domu
+
+Określenie pełnomocnictwa:
+
+Nazwisko
+
+Numer PESEL / Data urodzenia*
+
+11. Nr lokalu
+
+Poczta
+
+Pełnomocnictwo ogólne
+
+Imiona
+
+II.2
+
+ADRES DLA KORESPONDENCJI PEŁNOMOCNIKA FUNDACJI RODZINNEJ
+
+Województwo
+
+Powiat
+
+RFR-WL 1/2
+
+Dziennik Ustaw
+
+– 37 –
+
+Gmina
+
+Ulica
+
+Kod pocztowy
+
+III.1
+
+Poz. 974
+Miejscowość
+
+10. Nr domu
+
+11. Nr lokalu
+
+Poczta
+
+DANE PEŁNOMOCNIKA FUNDACJI RODZINNEJ
+
+Określenie pełnomocnictwa:
+
+Nazwisko
+
+Numer PESEL / Data urodzenia*
+
+Pełnomocnictwo ogólne
+
+Imiona
+
+III.2
+
+ADRES DLA KORESPONDENCJI PEŁNOMOCNIKA FUNDACJI RODZINNEJ
+
+Województwo
+
+Powiat
+
+Gmina
+
+Miejscowość
+
+Ulica
+
+Kod pocztowy
+
+10. Nr domu
+
+11. Nr lokalu
+
+Poczta
+
+Część II
+II.1
+
+PODPISY OSÓB SKŁADAJĄCYCH WNIOSEK
+
+* Niepotrzebne skreślić.
+
+RFR-WL 2/2
+
+Dziennik Ustaw
+
+– 38 –
+
+Poz. 974
+Załącznik nr 12
+
+WZÓR
+WZÓR
+
+RFR-WK
+
+Rejestr
+Fundacji
+Rodzinnych
+
+Załącznik nr 12
+
+Załącznik do wniosku
+o rejestrację lub o zmianę danych fundacji rodzinnej
+w rejestrze fundacji rodzinnych
+ZARZĄD / RADA NADZORCZA FUNDACJI RODZINNEJ
+
+DANE FUNDACJI RODZINNEJ (zgodne z podanymi we wniosku)
+Nazwa
+
+Jeśli w skład organu wchodzą więcej niż dwie osoby, informacje o nich należy wpisać w kolejnych egzemplarzach załącznikach
+RFR-WK Zarząd / rada nadzorcza fundacji rodzinnej.
+W przypadku gdy wpis dotyczy organu reprezentacji, informację o sposobie reprezentacji należy wpisać tylko w pierwszym
+egzemplarzu załącznika, a w pozostałych pole oznaczone numerem 3 należy przekreślić.
+
+Część I
+I.1 OKREŚLENIE ORGANU FUNDACJI RODZINNEJ
+1. Zgłoszenie dotyczy:
+1. Zarząd
+
+2. Rada nadzorcza
+
+W przypadku zaznaczenia kwadratu 2 pole oznaczone numerem 3 w części I.2 należy przekreślić.
+2. Nazwa organu
+
+INFORMACJA O SPOSOBIE REPREZENTACJI FUNDACJI RODZINNEJ
+(Informacja obejmuje sposób reprezentowania fundacji rodzinnej przez zarząd).
+Jeśli zgłoszenie dotyczy rady nadzorczej, pole oznaczone numerem 3 należy przekreślić.
+
+3. Sposób reprezentacji
+
+RFR-WK 1/2
+
+Dziennik Ustaw
+
+– 39 –
+
+Poz. 974
+
+Część II
+II.1
+
+DANE OSOBY WCHODZĄCEJ W SKŁAD ORGANU
+1. Nazwisko
+
+Imiona
+
+3. Numer PESEL / Data urodzenia*
+
+Informacje dotyczące osoby wchodzącej w skład organu reprezentacji
+
+(W przypadku osób wchodzących w skład organu nadzoru pola oznaczone numerem 4 należy przekreślić).
+
+4. Funkcja osoby w organie reprezentacji
+
+II.2
+
+ADRES DLA KORESPONDECJI CZŁONKA ORGANU
+
+Województwo
+
+Powiat
+
+Gmina
+
+Miejscowość
+
+Ulica
+
+Kod pocztowy
+
+II.3
+
+10. Nr domu
+
+11. Nr lokalu
+
+Poczta
+
+DANE OSOBY WCHODZĄCEJ W SKŁAD ORGANU
+
+1. Nazwisko
+
+2. Imiona
+
+3. Numer PESEL / Data urodzenia*
+
+Informacje dotyczące osoby wchodzącej w skład organu reprezentacji
+
+(W przypadku osób wchodzących w skład organu nadzoru pola oznaczone numerem 4 należy przekreślić).
+
+4. Funkcja osoby w organie reprezentacji
+
+II.4
+
+ADRES DLA KORESPONDECJI CZŁONKA ORGANU
+
+Województwo
+
+Powiat
+
+Gmina
+
+Miejscowość
+
+Ulica
+
+Kod pocztowy
+
+10. Nr domu
+
+11. Nr lokalu
+
+Poczta
+
+Część III
+III.1
+
+PODPISY OSÓB SKŁADAJĄCYCH WNIOSEK
+
+* Niepotrzebne skreślić.
+
+RFR-WK 2/2
+
+Dziennik Ustaw
+
+– 40 –
+
+Poz. 974
+Załącznik nr 13
+
+WZÓR
+WZÓR
+
+RFR-WM
+
+Załącznik nr 13
+
+Załącznik do wniosku
+o rejestrację lub o zmianę danych fundacji rodzinnej
+w rejestrze fundacji rodzinnych
+
+Rejestr
+Fundacji
+Rodzinnych
+
+PRZEDMIOT
+WYKONYWANEJ DZIAŁALNOŚCI GOSPODARCZEJ
+PRZEZ FUNDACJĘ RODZINNĄ
+
+DANE FUNDACJI RODZINNEJ (zgodne z podanymi we wniosku)
+Nazwa fundacji rodzinnej
+
+Część I
+I.1 OPIS PRZEDMIOTU DZIAŁALNOŚCI WEDŁUG POLSKIEJ KLASYFIKACJI DZIAŁALNOŚCI (PKD)
+l.1.1 Przedmiot wykonywanej działalności gospodarczej przez fundację rodzinną
+Kod PKD
+
+Opis przedmiotu działalności
+
+└─┴─┘.└─┴─┘.└─┘
+
+└─┴─┘.└─┴─┘.└─┘
+
+└─┴─┘.└─┴─┘.└─┘
+
+└─┴─┘.└─┴─┘.└─┘
+
+└─┴─┘.└─┴─┘.└─┘
+
+└─┴─┘.└─┴─┘.└─┘
+
+└─┴─┘.└─┴─┘.└─┘
+
+└─┴─┘.└─┴─┘.└─┘
+
+RFR-WM 1/2
+
+Dziennik Ustaw
+
+– 41 –
+
+Kod PKD
+
+Poz. 974
+
+Opis przedmiotu działalności
+
+└─┴─┘.└─┴─┘.└─┘
+
+└─┴─┘.└─┴─┘.└─┘
+
+└─┴─┘.└─┴─┘.└─┘
+
+└─┴─┘.└─┴─┘.└─┘
+
+└─┴─┘.└─┴─┘.└─┘
+
+└─┴─┘.└─┴─┘.└─┘
+
+└─┴─┘.└─┴─┘.└─┘
+
+└─┴─┘.└─┴─┘.└─┘
+
+└─┴─┘.└─┴─┘.└─┘
+
+└─┴─┘.└─┴─┘.└─┘
+
+└─┴─┘.└─┴─┘.└─┘
+
+Część II
+PODPISY OSÓB SKŁADAJĄCYCH WNIOSEK
+
+RFR-WM 2/2
+
+Dziennik Ustaw
+
+– 42 –
+
+Poz. 974
+Załącznik nr 14
+
+Załącznik nr 14
+
+WZÓR
+WZÓR
+
+Załącznik do wniosku
+o zmianę danych
+w rejestrze fundacji rodzinnych
+
+RFR-ZA
+
+Rejestr
+Fundacji
+Rodzinnych
+
+ZMIANA – JEDNOSTKI TERENOWE
+FUNDACJI RODZINNEJ
+
+DANE FUNDACJI RODZINNEJ (zgodne z podanymi we wniosku)
+Nazwa fundacji rodzinnej
+
+Część I
+
+DANE JEDNOSTKI TERENOWEJ FUNDACJI RODZINNEJ
+
+Wpis dotyczy:
+
+Wykreślenia jednej jednostki terenowej i wpisania nowej
+jednostki terenowej
+Zmiany danych jednostki terenowej
+
+Wykreślenia jednostki terenowej
+
+Wpisania nowej jednostki terenowej
+
+W przypadku zaznaczenia kwadratu 1 należy w polach oznaczonych numerami od 2 do 7 wpisać dane dotyczące wykreślanej jednostki terenowej,
+a w polach od 8 do 18 wpisać dane dotyczące nowej jednostki terenowej.
+W przypadku zaznaczenia kwadratu 2 należy w polach oznaczonych numerami od 2 do 7 wpisać dane dotychczasowe identyfikujące jednostkę
+terenową, a w polach oznaczonych numerami od 8 do 18 wpisać tylko te dane, które uległy zmianie, pozostałe pola przekreślić. Przy czym:
+• jeśli zmiana dotyczy adresu, należy wypełnić pola od 14 do 18,
+• jeśli zmiana dotyczy siedziby, należy wypełnić pola od 9 do 18.
+W przypadku zaznaczenia kwadratu 3 należy wypełnić pola oznaczone numerami od 2 do 7, a pola od 8 do 18 przekreślić.
+W przypadku zaznaczenia kwadratu 4 należy wypełnić pola oznaczone numerami od 8 do 18, a pola od 2 do 7 przekreślić.
+
+Dane jednostki terenowej, której dotyczy zmiana lub wykreślenie
+
+Nazwa
+
+Kraj
+
+Województwo stan, departament)
+
+Powiat
+
+Gmina
+
+Miejscowość
+
+Nowa jednostka terenowa lub nowe dane w przypadku zmiany danych
+
+Nazwa
+
+Kraj
+
+10. Województwo (stan, departament)
+
+11. Powiat
+
+12. Gmina
+
+13. Miejscowość
+14. Ulica
+
+17. Kod pocztowy
+
+15. Nr domu
+
+16. Nr lokalu
+
+18. Poczta
+
+RFR-ZA 1/2
+
+Dziennik Ustaw
+
+– 43 –
+
+Poz. 974
+
+DANE JEDNOSTKI TERENOWEJ FUNDACJI RODZINNEJ
+
+Wpis dotyczy:
+
+Wykreślenia jednej jednostki terenowej i wpisania
+nowej jednostki terenowej
+Zmiany danych jednostki terenowej
+
+Wykreślenia jednostki terenowej
+
+Wpisania nowej jednostki terenowej
+
+W przypadku zaznaczenia kwadratu 1 należy w polach oznaczonych numerami od 2 do 7 wpisać dane dotyczące wykreślanej jednostki terenowej,
+a w polach od 8 do 18 wpisać dane dotyczące nowej jednostki terenowej.
+W przypadku zaznaczenia kwadratu 2 należy w polach oznaczonych numerami od 2 do 7 wpisać dane dotychczasowe identyfikujące jednostkę
+terenową, a w polach oznaczonych numerami od 8 do 18 wpisać tylko te dane, które uległy zmianie, pozostałe pola przekreślić. Przy czym:
+• jeśli zmiana dotyczy adresu, należy wypełnić pola od 14 do 18,
+• jeśli zmiana dotyczy siedziby, należy wypełnić pola od 9 do 18.
+W przypadku zaznaczenia kwadratu 3 należy wypełnić pola oznaczone numerami od 2 do 7, a pola od 8 do 18 przekreślić.
+W przypadku zaznaczenia kwadratu 4 należy wypełnić pola oznaczone numerami od 8 do 18, a pola od 2 do 7 przekreślić.
+
+Dane jednostki terenowej, której dotyczy zmiana lub wykreślenie
+
+Nazwa
+
+Kraj
+
+Województwo (stan, departament)
+
+Powiat
+
+Gmina
+
+Miejscowość
+
+Nowa jednostka terenowa lub nowe dane w przypadku zmiany danych
+
+Nazwa
+
+Kraj
+
+10. Województwo (stan, departament)
+
+11. Powiat
+
+12. Gmina
+
+13. Miejscowość
+14. Ulica
+
+17. Kod pocztowy
+
+15. Nr domu
+
+16. Nr lokalu
+
+18. Poczta
+
+Część II
+II.1
+
+PODPISY OSÓB SKŁADAJĄCYCH WNIOSEK
+
+RFR-ZA 2/2
+
+Dziennik Ustaw
+
+– 44 –
+
+Poz. 974
+Załącznik nr 15
+
+Załącznik nr 15
+
+WZÓR
+WZÓR
+
+Załącznik do wniosku
+o zmianę danych
+w rejestrze fundacji rodzinnych
+
+RFR-ZB
+Rejestr
+Fundacji
+Rodzinnych
+
+ZMIANA ‒
+CZŁONKOWIE ZGROMADZENIA BENEFICJENTÓW
+
+DANE FUNDACJI RODZINNEJ (zgodne z podanymi we wniosku)
+Nazwa
+
+Część I
+
+DANE CZŁONKA ZGROMADZENIA BENEFICJENTÓW
+
+Wpis dotyczy:
+
+Wykreślenia jednego członka zgromadzenia
+beneficjentów i wpisania nowego
+członka zgromadzenia beneficjentów
+
+Wykreślenia członka zgromadzenia beneficjentów
+
+Zmiany danych członka zgromadzenia beneficjentów
+
+Wpisania nowego członka zgromadzenia
+beneficjentów
+
+W przypadku zaznaczenia kwadratu 1 należy w polach oznaczonych numerami od 3 do 6 wpisać dane osoby, która jest wykreślana,
+a w polach oznaczonych numerami od 8 do 20 wpisać dane nowej osoby.
+W przypadku zaznaczenia kwadratu 2 należy w polach oznaczonych numerami od 3 do 6 wpisać dotychczasowe dane identyfikujące
+osobę, a w polach oznaczonych numerami od 8 do 20 wpisać te dane, które uległy zmianie, przy czym:
+• jeśli zmiana dotyczy nazwiska dwuczłonowego, należy wpisać oba jego człony,
+• w przypadku zmiany jednego z imion należy wpisać oba imiona.
+W przypadku zaznaczenia kwadratu 3 należy wypełnić pola oznaczone numerami od 3 do 6, a pola oznaczone numerami od 8 do 20
+przekreślić.
+W przypadku zaznaczenia kwadratu 4 należy wypełnić pola oznaczone numerami od 8 do 20, a pola oznaczone numerami od 3 do 6
+przekreślić.
+
+Dane członka zgromadzenia beneficjentów, którego dotyczy zmiana lub wykreślenie
+
+Określenie osoby:
+
+Nazwisko, nazwa lub firma
+
+Imiona
+
+Numer PESEL / Data urodzenia / Numer REGON*
+
+Numer KRS
+
+Członek zgromadzenia beneficjentów
+
+Dane nowego członka zgromadzenia beneficjentów lub nowe dane członka zgromadzenia beneficjentów w przypadku
+zmiany danych
+
+Określenie osoby:
+
+Nazwisko, nazwa lub firma
+
+Członek zgromadzenia beneficjentów
+
+10. Numer PESEL / Data urodzenia / Numer REGON*
+
+Imiona
+
+11. Numer KRS
+
+NOWY ADRES DLA KORESPONDECJI
+
+Województwo
+
+Powiat
+
+Gmina
+
+Miejscowość
+
+Ulica
+
+Kod pocztowy
+
+17. Nr domu
+
+18. Nr lokalu
+
+Poczta
+
+RFR-ZB 1/2
+
+Dziennik Ustaw
+
+– 45 –
+
+Poz. 974
+
+DANE CZŁONKA ZGROMADZENIA BENEFICJENTÓW
+Wpis dotyczy:
+
+Wykreślenia jednego członka zgromadzenia
+beneficjentów i wpisania nowego
+członka zgromadzenia beneficjentów
+
+Wykreślenia członka zgromadzenia beneficjentów
+
+Zmiany danych członka zgromadzenia beneficjentów
+
+Wpisania nowego członka zgromadzenia
+beneficjentów
+
+W przypadku zaznaczenia kwadratu 1 należy w polach oznaczonych numerami od 3 do 6 wpisać dane osoby, która jest wykreślana,
+a w polach oznaczonych numerami od 8 do 20 wpisać dane nowej osoby.
+W przypadku zaznaczenia kwadratu 2 należy w polach oznaczonych numerami od 3 do 6 wpisać dotychczasowe dane identyfikujące
+osobę, a w polach oznaczonych numerami od 8 do 20 wpisać te dane, które uległy zmianie, przy czym:
+• jeśli zmiana dotyczy nazwiska dwuczłonowego, należy wpisać oba jego człony,
+• w przypadku zmiany jednego z imion należy wpisać oba imiona.
+W przypadku zaznaczenia kwadratu 3 należy wypełnić pola oznaczone numerami od 3 do 6, a pola oznaczone numerami od 8 do 20
+przekreślić.
+W przypadku zaznaczenia kwadratu 4 należy wypełnić pola oznaczone numerami od 8 do 20, a pola oznaczone numerami od 3 do 6
+przekreślić.
+
+Dane członka zgromadzenia beneficjentów, którego dotyczy zmiana lub wykreślenie
+
+Określenie osoby:
+
+Nazwisko, nazwa lub firma
+
+Imiona
+
+Numer PESEL / Data urodzenia / Numer REGON*
+
+Numer KRS
+
+Członek zgromadzenia beneficjentów
+
+Dane nowego członka zgromadzenia beneficjentów lub nowe dane członka zgromadzenia beneficjentów w przypadku
+zmiany danych
+
+Określenie osoby:
+
+Nazwisko, nazwa lub firma
+
+Członek zgromadzenia beneficjentów
+
+10. Numer PESEL / Data urodzenia / Numer REGON*
+
+Imiona
+
+11. Numer KRS
+
+NOWY ADRES DLA KORESPONDECJI
+
+Województwo
+
+Powiat
+
+Gmina
+
+Miejscowość
+
+Ulica
+
+Kod pocztowy
+
+17. Nr domu
+
+18. Nr lokalu
+
+Poczta
+
+Część II
+II.1
+
+PODPISY OSÓB SKŁADAJĄCYCH WNIOSEK
+
+* Niepotrzebne skreślić.
+
+RFR-ZB 2/2
+
+Dziennik Ustaw
+
+– 46 –
+
+Poz. 974
+Załącznik nr 16
+
+Załącznik nr 16
+
+WZÓR
+WZÓR
+
+Załącznik do wniosku
+o zmianę danych
+w rejestrze fundacji rodzinnych
+
+RFR-ZK
+
+Rejestr
+Fundacji
+Rodzinnych
+
+ZMIANA – ZARZĄD / RADA NADZORCZA
+FUNDACJI RODZINNEJ
+
+DANE FUNDACJI RODZINNEJ (zgodne z podanymi we wniosku)
+Nazwa
+
+Jeśli osób, dla których należy dokonać odpowiedniego wpisu, jest więcej niż jedna, informacje o nich należy wpisać na kolejnych egzemplarzach
+załącznika RFR-ZK przekreślając na nich pole w części I.2 oraz pole oznaczone numerem 4 w części II.2.
+
+Część I
+
+OKREŚLENIE ORGANU, KTÓREGO DOTYCZY WPIS
+1. Zgłoszenie dotyczy:
+2. Rada nadzorcza
+
+1. Zarząd
+
+W przypadku zaznaczenia kwadratu 1 lub 2 w części I.2 można zaznaczyć jeden z kwadratów: 1, 2, 4 lub 5.
+W przypadku zaznaczenia kwadratu 3 w części I.2 można zaznaczyć kwadrat 1 lub 3.
+
+OKREŚLENIE RODZAJU WPISU
+2. Wpis dotyczy:
+
+Zmiany informacji o osobach wchodzących
+w skład organu fundacji rodzinnej
+
+Wykreślenia organu nadzoru
+
+Zmiany sposobu reprezentacji łącznie ze zmianą
+informacji o osobach wchodzących w skład
+organu uprawnionego do reprezentacji fundacji
+rodzinnej
+
+Wykreślenia sposobu reprezentacji łącznie
+z organem uprawnionym do reprezentacji fundacji
+rodzinnej
+
+Zmiany informacji o sposobie reprezentacji
+
+W przypadku zaznaczenia kwadratu 1 należy wypełnić pole oznaczone numerem 3 w części II oraz odpowiednie pola w części III.
+W przypadku zaznaczenia kwadratu 2 należy wypełnić pola oznaczone numerami 3 i 4 w części II oraz odpowiednie pola w części III.
+W przypadku zaznaczenia kwadratu 3 lub 4 należy wypełnić pole oznaczone numerem 3 w części II. Pola w pozostałych częściach załącznika
+należy przekreślić.
+W przypadku zaznaczenia kwadratu 5 należy wypełnić tylko pole oznaczone numerem 4 w części II.
+
+UWAGA ! Wszystkie pola, w których nie będą wpisane dane, należy przekreślić.
+
+Część II
+II.1 DANE ORGANU FUNDACJI RODZINNEJ
+3. Nazwa organu
+
+II.2 ZMIANA SPOSOBU REPREZENTACJI FUNDACJI RODZINNEJ
+4. Nowy sposób reprezentacji fundacji rodzinnej
+
+RFR-ZK 1/2
+
+Dziennik Ustaw
+
+– 47 –
+
+Poz. 974
+
+Część III
+III.1 DANE OSOBY WCHODZĄCEJ W SKŁAD ORGANU
+
+Wpis dotyczy:
+
+Wykreślenia jednej osoby i wpisania nowej osoby
+
+Wykreślenia osoby
+
+Zmiany danych osoby
+
+Wpisania nowej osoby
+
+W przypadku zaznaczenia kwadratu 1 należy w polach oznaczonych numerami od 2 do 4 wpisać dane osoby, która jest wykreślana,
+a w polach oznaczonych numerami od 5 do 17 wpisać dane nowej osoby.
+W przypadku zaznaczenia kwadratu 2 należy w polach oznaczonych numerami od 2 do 4 wpisać dotychczasowe dane identyfikujące
+osobę, a w polach oznaczonych numerami od 5 do 17 wpisać te dane, które uległy zmianie, przy czym:
+• jeśli zmiana dotyczy nazwiska dwuczłonowego, należy wpisać oba jego człony,
+• w przypadku zmiany jednego z imion należy wpisać oba imiona.
+W przypadku zaznaczenia kwadratu 3 należy wypełnić pola oznaczone numerami od 2 do 4, a pola od 5 do 17 przekreślić.
+W przypadku zaznaczenia kwadratu 4 należy wypełnić pola oznaczone numerami od 5 do 17, a pola od 2 do 4 przekreślić.
+
+Dane osoby, której dotyczy zmiana lub wykreślenie
+
+Nazwisko
+
+Numer PESEL / Data urodzenia*
+
+Imiona
+
+Dane nowej osoby lub nowe dane osoby, której dotyczy zmiana
+
+Nazwisko
+
+Numer PESEL / Data urodzenia*
+
+Imiona
+
+Informacje dotyczące osoby wchodzącej w skład organu reprezentacji
+8. Funkcja osoby w organie reprezentacji
+
+III.2
+
+NOWY ADRES DLA KORESPONDECJI CZŁONKA ORGANU
+
+Województwo
+
+Powiat
+
+Gmina
+
+Miejscowość
+
+Ulica
+
+Kod pocztowy
+
+14. Nr domu
+
+15. Nr lokalu
+
+Poczta
+
+Część IV
+IV.1 PODPISY OSÓB SKŁADAJĄCYCH WNIOSEK
+
+* Niepotrzebne skreślić.
+
+RFR-ZK 2/2
+
+Dziennik Ustaw
+
+– 48 –
+
+Poz. 974
+Załącznik nr 17
+
+Załącznik nr 17
+
+WZÓR
+WZÓR
+
+Załącznik do wniosku
+o zmianę danych
+w rejestrze fundacji rodzinnych
+
+RFR-ZL
+Rejestr
+Fundacji
+Rodzinnej
+
+ZMIANA –
+PEŁNOMOCNIK FUNDACJI RODZINNEJ
+
+DANE FUNDACJI RODZINNEJ (zgodne z podanymi we wniosku)
+Nazwa
+
+Część I
+
+DANE PEŁNOMOCNIKA FUNDACJI RODZINNEJ
+
+Wpis dotyczy:
+
+Wykreślenia jednego pełnomocnika i wpisania
+nowego pełnomocnika
+
+Wykreślenia pełnomocnika
+
+Zmiany danych pełnomocnika
+
+Wpisania ustanowionego pełnomocnika
+
+W przypadku zaznaczenia kwadratu 1 należy w polach oznaczonych numerami od 3 do 5 wpisać dane osoby, która jest wykreślana,
+a w polach oznaczonych numerami od 7 do 18 wpisać dane nowej osoby.
+W przypadku zaznaczenia kwadratu 2 należy w polach oznaczonych numerami od 3 do 5 wpisać dotychczasowe dane identyfikujące
+osobę, a w polach oznaczonych numerami od 6 do 18 wpisać te dane, które uległy zmianie, przy czym:
+• jeśli zmiana dotyczy nazwiska dwuczłonowego, należy wpisać oba jego człony,
+• w przypadku zmiany jednego z imion należy wpisać oba imiona.
+W przypadku zaznaczenia kwadratu 3 należy wypełnić pola oznaczone numerami od 3 do 5, a pola oznaczone numerami od 7 do 18
+przekreślić.
+W przypadku zaznaczenia kwadratu 4 należy wypełnić pola oznaczone numerami od 7 do 18, a pola oznaczone numerami od 3 do 5
+przekreślić.
+
+Dane pełnomocnika, którego dotyczy zmiana lub wykreślenie
+
+Określenie pełnomocnictwa: Pełnomocnictwo ogólne
+
+Nazwisko
+
+Numer PESEL / Data urodzenia*
+
+Imiona
+
+Dane nowego pełnomocnika lub nowe dane pełnomocnika w przypadku zmiany danych
+
+Określenie pełnomocnictwa:
+
+Nazwisko
+
+Numer PESEL / Data urodzenia*
+
+Pełnomocnictwo ogólne
+
+Imiona
+
+NOWY ADRES DLA KORESPONDENCJI PEŁNOMOCNIKA FUNDACJI RODZINNEJ
+
+Województwo
+
+Powiat
+
+Gmina
+
+Miejscowość
+
+Ulica
+
+Kod pocztowy
+
+15. Nr domu
+
+16. Nr lokalu
+
+Poczta
+
+RFR-ZL 1/2
+
+Dziennik Ustaw
+
+– 49 –
+
+Poz. 974
+
+DANE PEŁNOMOCNIKA FUNDACJI RODZINNEJ
+Wpis dotyczy:
+
+Wykreślenia jednego pełnomocnika i wpisania
+nowego pełnomocnika
+
+Wykreślenia pełnomocnika
+
+Zmiany danych pełnomocnika
+
+Wpisania ustanowionego pełnomocnika
+
+W przypadku zaznaczenia kwadratu 1 należy w polach oznaczonych numerami od 3 do 5 wpisać dane osoby, która jest wykreślana,
+a w polach oznaczonych numerami od 7 do 18 wpisać dane nowej osoby.
+W przypadku zaznaczenia kwadratu 2 należy w polach oznaczonych numerami od 3 do 5 wpisać dotychczasowe dane identyfikujące
+osobę, a w polach oznaczonych numerami od 7 do 18 wpisać te dane, które uległy zmianie, przy czym:
+• jeśli zmiana dotyczy nazwiska dwuczłonowego, należy wpisać oba jego człony,
+• w przypadku zmiany jednego z imion należy wpisać oba imiona.
+W przypadku zaznaczenia kwadratu 3 należy wypełnić pola oznaczone numerami od 3 do 5, a pola oznaczone numerami od 6 do 18
+przekreślić.
+W przypadku zaznaczenia kwadratu 4 należy wypełnić pola oznaczone numerami od 6 do 18, a pola oznaczone numerami od 3 do 5
+przekreślić.
+
+Dane pełnomocnika, którego dotyczy zmiana lub wykreślenie
+
+Określenie pełnomocnictwa: Pełnomocnictwo ogólne
+
+Nazwisko
+
+Numer PESEL / Data urodzenia*
+
+Imiona
+
+Dane nowego pełnomocnika lub nowe dane pełnomocnika w przypadku zmiany danych
+
+Określenie osoby:
+
+Nazwisko lub pierwszy człon nazwiska złożonego
+
+Numer PESEL / Data urodzenia*
+
+Pełnomocnik
+
+Drugi człon nazwiska złożonego
+
+NOWY ADRES DLA KORESPONDENCJI PEŁNOMOCNIKA FUNDACJI RODZINNEJ
+
+Województwo
+
+Powiat
+
+Gmina
+
+Miejscowość
+
+Ulica
+
+Kod pocztowy
+
+15. Nr domu
+
+16. Nr lokalu
+
+Poczta
+
+Część II
+II.1
+
+PODPISY OSÓB SKŁADAJĄCYCH WNIOSEK
+
+* Niepotrzebne skreślić.
+
+RFR-ZL 2/2
+
+Dziennik Ustaw
+
+– 50 –
+
+Poz. 974
+Załącznik nr 18
+
+Załącznik nr 18
+
+WZÓR
+WZÓR
+
+Załącznik do wniosku
+o zmianę danych
+w rejestrze fundacji rodzinnych
+
+RFR-ZN
+Rejestr
+Fundacji
+Rodzinnych
+
+SPRAWOZDANIA FINANSOWE I INNE DOKUMENTY
+
+DANE FUNDACJI RODZINNEJ (zgodne z podanymi we wniosku)
+Nazwa
+
+Jeśli składane sprawozdania finansowe i inne dokumenty obejmują wiele okresów sprawozdawczych, wzmianki o nich należy wpisać na
+kolejnych egzemplarzach załącznika „Sprawozdania finansowe i inne dokumenty”.
+
+Część I
+
+ROCZNE SPRAWOZDANIE FINANSOWE
+1. Okres, za jaki złożono sprawozdanie
+
+(pierwszy dzień okresu)
+
+Data złożenia sprawozdania (dzień–miesiąc–rok)
+– wypełnia sąd
+
+(ostatni dzień okresu)
+
+SPRAWOZDANIE Z BADANIA
+
+Okres, za jaki złożono sprawozdanie z badania
+
+(pierwszy dzień okresu)
+
+(ostatni dzień okresu)
+
+UCHWAŁA O ZATWIERDZENIU SPRAWOZDANIA FINANSOWEGO
+
+Okres, za jaki złożono dokument
+
+(pierwszy dzień okresu)
+
+(ostatni dzień okresu)
+
+Część II
+II.1
+
+SKONSOLIDOWANE ROCZNE SPRAWOZDANIE
+1. Okres, za jaki złożono sprawozdanie
+
+(pierwszy dzień okresu)
+
+II.2
+
+Data złożenia sprawozdania (dzień–miesiąc–rok)
+– wypełnia sąd
+
+(ostatni dzień okresu)
+
+SPRAWOZDANIE Z BADANIA
+
+Okres, za jaki złożono sprawozdanie z badania
+
+(pierwszy dzień okresu)
+
+(ostatni dzień okresu)
+
+RFR-ZN 1/2
+
+Dziennik Ustaw
+
+II.3
+
+– 51 –
+
+Poz. 974
+
+UCHWAŁA O ZATWIERDZENIU SKONSOLIDOWANEGO ROCZNEGO SPRAWOZDANIA
+
+Okres, za jaki złożono dokument
+
+(pierwszy dzień okresu)
+
+(ostatni dzień okresu)
+
+Część III
+PODPISY OSÓB SKŁADAJĄCYCH WNIOSEK
+
+RFR-ZN 2/2
+
+Dziennik Ustaw
+
+– 52 –
+
+Poz. 974
+Załącznik nr 19
+
+Załącznik nr 19
+
+WZÓR
+WZÓR
+
+Załącznik do wniosku
+o zmianę danych w rejestrze
+fundacji rodzinnej
+
+RFR-ZR
+
+LIKWIDATOR, ZARZĄDCA, SYNDYK,
+OSOBA POWOŁANA W TOKU POSTĘPOWANIA
+UPADŁOŚCIOWEGO DO REPREZENTOWANIA UPADŁEGO
+
+Rejestr
+Fundacji
+Rodzinnych
+
+DANE FUNDACJI RODZINNEJ (zgodne z podanymi we wniosku)
+Nazwa
+
+Jeśli osób, których dane uległy zmianie, jest więcej niż jedna, informacje o pozostałych należy wpisać na kolejnych egzemplarzach załącznika
+RFR-ZR.
+
+Część I
+
+OKREŚLENIE OSOBY, KTÓREJ DOTYCZY WPIS
+
+– Kwadrat numer 1 należy zaznaczyć, gdy niniejszy formularz jest załącznikiem do wniosku RFR-Z61.
+– Kwadrat numer 2 należy zaznaczyć, gdy niniejszy formularz jest załącznikiem do wniosku RFR-Z63.
+– Kwadrat numer 3 należy zaznaczyć, gdy niniejszy formularz jest załącznikiem do wniosku RFR-Z64.
+
+1. Zgłoszenie dotyczy:
+
+LIKWIDATORA
+
+ZARZĄDCA
+
+SYNDYK / OSOBA POWOŁANA
+W TOKU POSTĘPOWANIA
+UPADŁOŚCIOWEGO DO
+REPREZENTOWANIA UPADŁEGO
+
+OKREŚLENIE RODZAJU WPISU
+– Kwadrat numer 1 należy zaznaczyć, gdy niniejszy formularz jest załącznikiem do części C.3 wniosku RFR-Z64 lub do części C2 lub C.3
+wniosku KRS-Z61, lub do części C.2 wniosku RFR-Z63.
+– Kwadrat numer 2 należy zaznaczyć, gdy niniejszy formularz jest załącznikiem do części C4 wniosku RFR-Z64 lub RFR-Z61.
+
+2. Wpis dotyczy:
+Zmiany informacji o osobie likwidatora, zarządcy,
+syndyka, osobie powołanej w toku postępowania
+upadłościowego do reprezentowania upadłego
+
+Wykreślenia wszystkich likwidatorów, zarządców,
+syndyka, osób powołanych w toku postępowania
+upadłościowego do reprezentowania upadłego
+
+W przypadku zaznaczenia kwadratu 1 należy wypełnić odpowiednie pola w części II.
+W przypadku zaznaczenia kwadratu 2 pola w części II należy przekreślić.
+
+Część II
+II.1
+
+DANE LIKWIDATORA, ZARZĄDCY, SYNDYKA, OSOBY POWOŁANEJ W TOKU
+POSTĘPOWANIA UPADŁOŚCIOWEGO DO REPREZENTOWANIA UPADŁEGO
+3. Wpis dotyczy:
+
+Wykreślenia jednej osoby i wpisania nowej
+osoby
+
+Wykreślenia osoby
+
+Zmiany danych osoby
+
+Wpisania nowej osoby
+
+W przypadku zaznaczenia kwadratu 1 należy w polach oznaczonych numerami od 4 do 9 wpisać dane osoby, która jest wykreślana,
+a w polach od 12 do 17 wpisać dane nowej osoby.
+W przypadku zaznaczenia kwadratu 2 należy w polach oznaczonych numerami od 4 do 9 wpisać dotychczasowe dane identyfikujące
+osobę, a w polach oznaczonych numerami od 13 do 17 wpisać te dane, które uległy zmianie, przy czym:
+• jeśli zmiana dotyczy nazwiska dwuczłonowego należy wpisać oba jego człony,
+• w przypadku zmiany jednego z imion należy wpisać oba imiona.
+W przypadku zaznaczenia kwadratu 3 należy wypełnić pola oznaczone numerami od 4 do 9, a pola od 12 do 17 przekreślić.
+W przypadku zaznaczenia kwadratu 4 należy wypełnić pola oznaczone numerami od 12 do 17, a pola od 4 do 9 przekreślić.
+
+Dane osoby, której dotyczy zmiana lub wykreślenie
+4. Czy osoba, której dotyczy wpis jest osobą fizyczną?
+
+(Jeśli zaznaczono odpowiedź „TAK” pole o numerze 8 należy przekreślić.)
+
+RFR-ZR 1/2
+
+Dziennik Ustaw
+
+– 53 –
+
+5. Nazwisko, nazwa lub firma
+
+Poz. 974
+6. Imiona
+
+7. Numer PESEL / Data urodzenia / Numer REGON*
+
+8. Numer KRS
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+9. Funkcja
+
+Dane nowej osoby lub nowe dane osoby, której dotyczy zmiana
+
+(Jeśli wpis dotyczy osoby, której dane uległy zmianie, pole oznaczone numerem 12 należy przekreślić.)
+
+10. Czy osoba, której dotyczy wpis jest osobą fizyczną?
+
+(Jeśli zaznaczono odpowiedź „TAK” pole o numerze 14 należy przekreślić.)
+
+11. Nazwisko, nazwa lub firma
+
+12. Imiona
+
+13. Numer PESEL / Data urodzenia / Numer REGON*
+
+14. Numer KRS
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+15. Funkcja
+
+Część III
+III.1
+
+PODPISY OSÓB SKŁADAJĄCYCH WNIOSEK
+
+* Niepotrzebne skreślić
+
+RFR-ZR 2/2
+
+Dziennik Ustaw
+
+– 54 –
+
+Poz. 974
+Załącznik nr 20
+
+Załącznik nr 20
+
+WZÓR
+WZÓR
+
+Załącznik do wniosku
+o zmianę danych
+w rejestrze fundacji rodzinnych
+
+RFR-ZM
+
+Rejestr
+Fundacji
+Rodzinnych
+
+ZMIANA – PRZEDMIOT WYKONYWANEJ DZIAŁALNOŚCI
+GOSPODARCZEJ PRZEZ FUNDACJĘ RODZINNĄ
+
+DANE FUNDACJI RODZINNEJ (zgodne z podanymi we wniosku)
+Nazwa fundacji rodzinnej
+
+Jeśli informacji o rodzajach wykonywanej działalności gospodarczej przez fundację rodzinną jest więcej niż wierszy przeznaczonych na
+ich wpisanie, informacje o pozostałych należy wpisać na kolejnych egzemplarzach załącznika RFR-ZM.
+
+Część I
+
+OKREŚLENIE SPOSOBU ZMIANY INFORMACJI O PRZEDMIOCIE DZIAŁALNOŚCI GOSPDARCZEJ
+1. Wpis informacji polega na:
+
+Wykreśleniu całej dotychczasowej treści
+informacji o przedmiocie działalności gospodarczej
+i wpisaniu nowego przedmiotu działalności
+gospodarczej
+
+Wykreśleniu tylko niektórych pozycji przedmiotu
+działalności gospodarczej i/lub dopisaniu nowych
+
+W przypadku zaznaczenia kwadratu nr 1 należy w części I.2 wpisać aktualny opis rodzaju działalności gospodarczej fundacji rodzinnej,
+zaznaczając jednocześnie kwadraty w kolumnie „Wpis”.
+W przypadku zaznaczenia kwadratu nr 2 należy podać każdy wykreślany rodzaj działalności gospodarczej fundacji rodzinnej, zaznaczając
+kwadraty w kolumnie „Wykreślenie”, i wpisać nowy rodzaj działalności gospodarczej fundacji rodzinnej, zaznaczając kwadrat w kolumnie
+„Wpis”.
+
+I.2 OPIS PRZEDMIOTU DZIAŁALNOŚCI GOSPODARCZEJ WG POLSKIEJ KLASYFIKACJI DZIAŁALNOŚCI (PKD)
+
+Wykreślenie
+
+Wpis
+
+I.2.2 Przedmiot pozostałej działalności
+
+Kod PKD
+
+Opis przedmiotu działalności
+
+└─┴─┘•└─┴─┘•└─┘
+
+└─┴─┘•└─┴─┘•└─┘
+
+└─┴─┘•└─┴─┘•└─┘
+
+└─┴─┘•└─┴─┘•└─┘
+
+RFR-ZM 1/2
+
+Dziennik Ustaw
+
+– 55 –
+
+Poz. 974
+
+└─┴─┘•└─┴─┘•└─┘
+
+└─┴─┘•└─┴─┘•└─┘
+
+└─┴─┘•└─┴─┘•└─┘
+
+└─┴─┘•└─┴─┘•└─┘
+
+└─┴─┘•└─┴─┘•└─┘
+
+└─┴─┘•└─┴─┘•└─┘
+
+└─┴─┘•└─┴─┘•└─┘
+
+└─┴─┘•└─┴─┘•└─┘
+
+└─┴─┘•└─┴─┘•└─┘
+
+└─┴─┘•└─┴─┘•└─┘
+
+└─┴─┘•└─┴─┘•└─┘
+
+└─┴─┘•└─┴─┘•└─┘
+
+Część II
+PODPISY OSÓB SKŁADAJĄCYCH WNIOSEK
+
+RFR-ZM 2/2
+
+Dziennik Ustaw
+
+– 56 –
+
+Poz. 974
+Załącznik nr 21
+
+Załącznik nr 21
+
+WZÓR
+WZÓR
+
+Załącznik do wniosku
+o zmianę danych
+w rejestrze fundacji rodzinnych
+
+RFR-ZY
+
+Rejestr
+Fundacji
+Rodzinnych
+
+NUMER IDENTYFIKACYJNY REGON,
+NUMER IDENTYFIKACJI PODATKOWEJ NIP
+
+DANE FUNDACJI RODZINNEJ (zgodne z podanymi we wniosku)
+Nazwa
+
+Część I
+
+WPISANIE LUB ZMIANA NUMERU IDENTYFIKACYJNEGO REGON
+(W przypadku zmiany należy podać nowy numer.)
+
+1. Numer identyfikacyjny REGON
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+WPISANIE LUB ZMIANA NUMERU IDENTYFIKACJI PODATKOWEJ NIP
+(W przypadku zmiany należy podać nowy numer.)
+
+2. Numer identyfikacji podatkowej NIP
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+Część II
+II.1
+
+PODPISY OSÓB SKŁADAJĄCYCH WNIOSEK
+
+RFR-ZY 1/1

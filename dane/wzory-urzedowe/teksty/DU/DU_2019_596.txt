@@ -1,0 +1,441 @@
+ŹRÓDŁO: Dz.U. 2019 poz. 596 (ELI DU/2019/596) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2019/596/text.pdf
+SHA-256 PDF: be212fdf1523b8d2d6415aff3aaa10ba65459df7410a609189f374d7283218b5
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2019/596; wzory_urzedowe.py sprawdz --online)
+
+Krzysztof Madej
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 29 marca 2019 r.
+Poz. 596
+ROZPORZĄDZENIE
+MINISTRA INFRASTRUKTURY 1)
+z dnia 14 marca 2019 r.
+w sprawie numeru ewidencyjnego ośrodka szkolenia kierowców i innego podmiotu prowadzącego szkolenie,
+wzorów dokumentów związanych z utworzeniem i działalnością ośrodka szkolenia kierowców oraz wysokości opłaty
+za wpis do rejestru przedsiębiorców prowadzących ośrodek szkolenia kierowców i opłaty za wydanie poświadczenia
+potwierdzającego spełnianie dodatkowych wymagań przez ten ośrodek
+Na podstawie art. 32 ust. 1 ustawy z dnia 5 stycznia 2011 r. o kierujących pojazdami (Dz. U. z 2019 r. poz. 341) zarządza się, co następuje:
+§ 1. Rozporządzenie określa:
+
+sposób tworzenia i nadawania numeru ewidencyjnego ośrodka szkolenia kierowców i innego podmiotu prowadzącego
+szkolenie;
+
+wzór:
+
+wniosku o wpis do rejestru przedsiębiorców prowadzących ośrodek szkolenia kierowców,
+
+zaświadczenia potwierdzającego wpis przedsiębiorcy do rejestru przedsiębiorców prowadzących ośrodek szkolenia kierowców,
+
+poświadczenia potwierdzającego spełnianie przez ośrodek szkolenia kierowców dodatkowych wymagań, o których mowa w art. 31 ust. 1 ustawy z dnia 5 stycznia 2011 r. o kierujących pojazdami, zwanych dalej „dodatkowymi wymaganiami”;
+
+wysokość opłaty za:
+
+wpis do rejestru przedsiębiorców prowadzących ośrodek szkolenia kierowców,
+
+wydanie poświadczenia potwierdzającego spełnianie dodatkowych wymagań przez ośrodek szkolenia kierowców.
+
+§ 2. 1. Starosta, wpisując przedsiębiorcę do rejestru przedsiębiorców prowadzących ośrodek szkolenia kierowców, nadaje mu numer ewidencyjny.
+2. Numer ewidencyjny, o którym mowa w ust. 1, nadaje się według następującego wzoru:
+„0001XXXX”
+w którym:
+
+cztery cyfry określają kolejny numer w rejestrze; w przypadku nadania numeru innego niż 4-cyfrowy puste pozycje
+uzupełnia się cyfrą 0;
+
+litery X stanowią identyfikator określony w krajowym rejestrze urzędowym podziału terytorialnego kraju nadany
+organowi dokonującemu wpisu do rejestru, o którym mowa w ust. 1.
+
+Minister Infrastruktury kieruje działem administracji rządowej – transport, na podstawie § 1 ust. 2 pkt 3 rozporządzenia Prezesa Rady
+Ministrów z dnia 11 stycznia 2018 r. w sprawie szczegółowego zakresu działania Ministra Infrastruktury (Dz. U. poz. 101 i 176).
+
+Dziennik Ustaw
+
+Poz. 596
+
+3. W przypadku skreślenia przedsiębiorcy z rejestru, o którym mowa w ust. 1, nadanego numeru ewidencyjnego nie
+wykorzystuje się powtórnie.
+§ 3. 1. Starosta, wydając przedsiębiorcy poświadczenie potwierdzające spełnianie dodatkowych wymagań, umieszcza
+informację o wydaniu tego poświadczenia w rejestrze, o którym mowa w § 2 ust. 1, przez dodanie po numerze ewidencyjnym litery P w następującym układzie:
+„0001XXXXP”
+2. W przypadku cofnięcia poświadczenia potwierdzającego spełnianie dodatkowych wymagań numer w rejestrze, o którym mowa w § 2 ust. 1, zmienia się przez usunięcie litery P.
+§ 4. 1. Starosta, wpisując podmiot, o którym mowa w art. 29 ustawy z dnia 5 stycznia 2011 r. o kierujących pojazdami,
+do ewidencji podmiotów prowadzących szkolenie, nadaje mu numer ewidencyjny.
+2. Numer ewidencyjny, o którym mowa w ust. 1, nadaje się według następującego wzoru:
+„01XXXX/ZZ”
+w którym:
+
+dwie cyfry określają kolejny numer w ewidencji; w przypadku nadania numeru innego niż 2-cyfrowy puste pozycje
+uzupełnia się cyfrą 0;
+
+litery X stanowią identyfikator określony w krajowym rejestrze urzędowym podziału terytorialnego kraju nadany
+organowi dokonującemu wpisu do tej ewidencji;
+
+w miejsce liter ZZ wprowadza się następujące oznaczenia:
+
+SZ – dla ośrodka prowadzonego przez szkołę,
+
+JW – dla ośrodka prowadzonego przez jednostkę wojskową,
+
+SW – dla ośrodka prowadzonego przez jednostkę organizacyjną służb podległych ministrowi właściwemu do
+spraw wewnętrznych lub przez niego nadzorowanych,
+
+PT – dla ośrodka prowadzonego przez podmiot wykonujący przewozy tramwajem.
+
+3. W przypadku skreślenia podmiotu z ewidencji, o której mowa w ust. 1, nadanego numeru ewidencyjnego nie wykorzystuje się powtórnie.
+§ 5. Wzór:
+
+wniosku o wpis do rejestru przedsiębiorców prowadzących ośrodek szkolenia kierowców jest określony w załączniku
+nr 1 do rozporządzenia;
+
+zaświadczenia potwierdzającego wpis przedsiębiorcy do rejestru przedsiębiorców prowadzących ośrodek szkolenia
+kierowców jest określony w załączniku nr 2 do rozporządzenia;
+
+poświadczenia potwierdzającego spełnianie przez ośrodek szkolenia kierowców dodatkowych wymagań jest określony w załączniku nr 3 do rozporządzenia.
+§ 6. Wysokość opłaty za:
+
+wpis do rejestru przedsiębiorców prowadzących ośrodek szkolenia kierowców,
+
+wydanie poświadczenia potwierdzającego spełnianie dodatkowych wymagań przez ośrodek szkolenia kierowców
+
+– wynosi 500 zł.
+§ 7. Numery ewidencyjne nadane przedsiębiorcom prowadzącym ośrodki szkolenia kierowców przed dniem wejścia
+w życie rozporządzenia zachowują ważność.
+§ 8. Poświadczenia potwierdzające spełnianie przez ośrodek szkolenia kierowców dodatkowych wymagań wydane na
+podstawie dotychczasowych przepisów zachowują ważność.
+
+Dziennik Ustaw
+
+Poz. 596
+
+§ 9. Do wniosków o wpis do rejestru przedsiębiorców prowadzących ośrodek szkolenia kierowców złożonych przed
+dniem wejścia w życie rozporządzenia stosuje się przepisy dotychczasowe.
+§ 10. Rozporządzenie wchodzi w życie po upływie 30 dni od dnia ogłoszenia.2)
+Minister Infrastruktury: A. Adamczyk
+
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Infrastruktury i Budownictwa z dnia 7 marca 2016 r. w sprawie numeru ewidencyjnego ośrodka szkolenia kierowców i innego podmiotu prowadzącego szkolenie, wzorów dokumentów i pieczęci związanych z utworzeniem i działalnością ośrodka szkolenia kierowców oraz wysokości opłaty za wpis do rejestru przedsiębiorców prowadzących ośrodek szkolenia kierowców i opłaty za wydanie poświadczenia potwierdzającego spełnianie dodatkowych
+wymagań przez ośrodek szkolenia kierowców (Dz. U. poz. 327), które na podstawie art. 230 ustawy z dnia 6 marca 2018 r. – Przepisy wprowadzające ustawę – Prawo przedsiębiorców oraz inne ustawy dotyczące działalności gospodarczej (Dz. U. poz. 650) oraz na
+podstawie art. 53 ustawy z dnia 9 listopada 2018 r. o zmianie niektórych ustaw w celu wprowadzenia uproszczeń dla przedsiębiorców
+w prawie podatkowym i gospodarczym (Dz. U. poz. 2244) traci moc z dniem wejścia w życie niniejszego rozporządzenia.
+
+Dziennik Ustaw
+
+Poz. 596
+Załączniki do rozporządzenia Ministra Infrastruktury
+Załączniki
+do rozporządzenia
+z dnia
+14 marca 2019
+r. (poz. 596)
+
+Ministra Infrastruktury z dnia
+nr 1
+……... 2019 r. (poz.Załącznik
+
+WZÓR
+(wypełnia organ dokonujący wpisu do
+rejestru)
+
+Załącznik nr 1
+
+……………………………………………………………………….…………….…...,
+(miejscowość)
+
+Kod terytorialny
+
+dnia ...……………………..
+(dzień – miesiąc – rok)
+
+…………………….…..........…...
+Data przyjęcia
+
+Organ ……………………………………….……………………………………………………………………..……...
+
+……………………………...…...
+Nr w rejestrze
+
+Ulica ……………………………………………………………….…………. Nr budynku …………………….…...…
+
+…………………………...……...
+
+Kod pocztowy ……………………… Miejscowość ………………………………….…………………………………
+
+Wniosek o wpis do rejestru przedsiębiorców
+prowadzących ośrodek szkolenia kierowców
+
+Dane przedsiębiorcy ubiegającego się o wpis
+
+Firma przedsiębiorcy …………............................................................................................................................................................................................
+
+…………………………………………………………………………………………………………………….…………………………………………
+Numer identyfikacji podatkowej NIP ………………….…………………………..………………………………………….…………………………...
+Numer REGON …………..…………………………………………………………………..…..………………………………………………………..
+
+Numer wpisu do KRS lub do Centralnej Ewidencji i Informacji o Działalności Gospodarczej
+
+………………………………………………………….
+
+Adres siedziby/miejsce zamieszkania przedsiębiorcy
+Kraj ………………….……………………...………….
+
+Województwo ………...…………………..………………………………………………….
+
+Powiat ……………………….………………...……….
+
+Gmina ……………………...……………………………………………………...…………
+
+Miejscowość ……….…………………………………..
+
+Ulica ………………………….……………
+
+Nr budynku ……...…
+
+Nr lokalu ……...
+
+Kod pocztowy ………………………….….
+Telefon4) ………………..………………….………….
+
+Faks4) ..………………………….…………
+
+E-mail4) ………..………………………….
+
+Jestem wpisany do rejestru przedsiębiorców prowadzących ośrodek szkolenia kierowców pod numerem …………………………………………..……
+
+Proszę o wpisanie/zmianę zakresu wpisu5) do rejestru przedsiębiorców prowadzących ośrodek szkolenia kierowców w zakresie (zaznaczyć właściwe
+kwadraty literą „X”)
+Prawa jazdy kat.
+
+            
+
+ 
+
+ Pozwolenia
+
+Przedsiębiorca prowadzi ośrodek szkolenia kierowców pod następującym adresem
+
+5.1.
+
+Biuro
+
+Kraj ………………………………………...…….…….
+
+Województwo ……………...……………..…………………………………………………
+
+Powiat ………………………………………...……….
+
+Gmina ………………………...…………………………………………………...…………
+
+Miejscowość …………………………….……………..
+
+Ulica ……...............………………………..
+
+Nr budynku …...……
+
+Nr lokalu ...........
+
+Kod pocztowy ………………………….….
+Tytuł prawny: ……………………………………………………
+5.2.
+
+Sala wykładowa
+
+Okres posiadania tytułu prawnego: od ………………… do ……………………
+
+Kraj ……………………………….………...………….
+
+Województwo …………...……………..……………………………………………………
+
+Powiat ………………………….……………...……….
+
+Gmina ………………………...………………………………………………...……………
+
+Miejscowość ……………….…………………………..
+
+Ulica ……...............………………………..
+
+Nr budynku ……...…
+
+Nr lokalu ...........
+
+Kod pocztowy ………………………….….
+Tytuł prawny: ……………………………………………………
+
+Okres posiadania tytułu prawnego: od ………………… do ……………………
+
+Dziennik Ustaw
+5.3.
+
+Poz. 596
+
+Plac manewrowy6)
+Kraj ………………………………………....………….
+
+Województwo …...……………………..……………………………………………………
+
+Powiat ……………………………………......…..…….
+
+Gmina ……..….………………………………………………………………...……………
+
+Miejscowość ……………………………………….…..
+
+Ulica ……...............………………………..
+
+Nr budynku …...……
+
+Kod pocztowy ……………………...….…..
+
+Powierzchnia ……………………….… m2
+
+Tytuł prawny: ……………………………………………………
+
+Nr lokalu ...........
+
+Okres posiadania tytułu prawnego: od ………………… do ……………………..
+
+Inne (np. nr działki) …………………………………………………………………………………………………………………………………..……..
+
+Przedsiębiorca posiada następujące pojazdy
+
+Poz.
+
+Nr rejestracyjny
+
+Rodzaj
+
+Wyżej wymienione pojazdy są oznakowane oraz wyposażone zgodnie z art. 24 ustawy z dnia 5 stycznia 2011 r. o kierujących pojazdami (Dz. U. z 2019 r.
+poz. 341) oraz § 43 rozporządzenia Ministra Infrastruktury z dnia 31 grudnia 2002 r. w sprawie warunków technicznych pojazdów oraz zakresu ich
+niezbędnego wyposażenia (Dz. U. z 2016 r. poz. 2022, z późn. zm.).
+Instruktorzy/wykładowcy prowadzący szkolenie w ośrodku szkolenia kierowców przedsiębiorcy5)
+
+Poz.
+
+Imię i nazwisko
+
+Nr ewidencyjny
+
+Zakres uprawnień
+
+………………………………………………………………………..
+(miejscowość i data oraz podpis i funkcja osoby składającej wniosek)
+
+Oświadczenie
+
+Oświadczam, że dane zawarte we wniosku o wpis do rejestru przedsiębiorców prowadzących ośrodek szkolenia kierowców są kompletne i zgodne z prawdą
+oraz że znane mi są i spełniam warunki wykonywania działalności gospodarczej w zakresie prowadzenia ośrodka szkolenia kierowców określone w ustawie
+z dnia 5 stycznia 2011 r. o kierujących pojazdami.
+Firma przedsiębiorcy: …………………………………………………………………………………………………………………………………………….
+Adres i siedziba albo miejsce zamieszkania przedsiębiorcy: …………………………………………………………………………………….
+……………………………………………………………………………………………………………………………………………………………………..
+Miejsce i data złożenia oświadczenia: ………………………………………………………………………………………………………………………….
+Podpis, imię i nazwisko oraz funkcja osoby uprawnionej do reprezentowania przedsiębiorcy: ……………………………………………………………..
+…………………………………………………………………………………………………………………………………………………………………….
+Objaśnienia:
+wpisać imię i nazwisko w przypadku osoby fizycznej,
+wpisać w przypadku, jeżeli taki numer został nadany,
+o ile jest wymagane,
+nieobowiązkowe,
+niepotrzebne skreślić,
+w przypadku kilku miejsc prowadzenia ośrodka szkolenia kierowców podać miejsca prowadzenia tych ośrodków.
+
+Załącznik nr 2
+
+Dziennik Ustaw
+
+Poz. 596
+Załącznik nr 2
+
+WZÓR
+WZÓR
+
+...................................., dnia ....................................
+(miejscowość)
+..............................................................................................
+(nazwa organu)
+
+Nr ....................................
+
+ZAŚWIADCZENIE
+Zaświadcza się, że pod numerem...................................................................................
+do rejestru przedsiębiorców prowadzących ośrodek szkolenia kierowców jest wpisany
+
+..................................................................................................................................................................
+(firma przedsiębiorcy)
+
+..................................................................................................................................................................
+(adres siedziby przedsiębiorcy)
+
+........................................................................................................................................................................
+
+jako przedsiębiorca prowadzący ośrodek szkolenia kierowców pod następującym adresem*):
+................................................................................................................................................................
+(adres miejsca prowadzenia ośrodka szkolenia kierowców)
+
+...........................................................................................................................................
+....................
+w zakresie:
+
+prawa jazdy kategorii**) – ............................................................................................................................ ,
+pozwolenia**).
+
+.......
+
+(podpis, imię i nazwisko organu wydającego)
+
+Objaśnienia:
+*) Pozostałe miejsca wykonywania działalności wskazać w załączniku do zaświadczenia.
+**) Niepotrzebne skreślić.
+
+Załącznik nr 3
+
+Dziennik Ustaw
+
+Poz. 596
+Załącznik nr 3
+
+WZÓR
+WZÓR
+
+…………………………….………,
+(miejscowość)
+
+dnia ………….......…
+
+……………………………………………….
+(nazwa organu)
+
+Nr …………………………………..
+
+POŚWIADCZENIE
+Na podstawie art. 31 ust. 3 ustawy z dnia 5 stycznia 2011 r. o kierujących pojazdami (Dz. U. z 2019 r. poz. 341) po
+sprawdzeniu spełnienia dodatkowych wymagań, o których mowa w art. 31 ust. 1 ustawy z dnia 5 stycznia 2011 r.
+o kierujących pojazdami oraz § 4 rozporządzenia Ministra Infrastruktury i Budownictwa z dnia 4 marca 2016 r.
+w sprawie szkolenia osób ubiegających się o uprawnienia do kierowania pojazdami, instruktorów i wykładowców
+(Dz. U. z 2018 r. poz. 1885, z późn. zm.), poświadcza się, że:
+
+……………………………………………………………………………………………………….
+(firma przedsiębiorcy)
+
+……………………………………………………………………………………………………….
+(adres siedziby przedsiębiorcy)
+
+wpisany do rejestru przedsiębiorców prowadzących ośrodek szkolenia kierowców pod numerem: ……………………
+
+…………………………………………………..…………………………………………………..
+
+spełnia dodatkowe wymagania, o których mowa w art. 31 ust. 1 ustawy z dnia 5 stycznia 2011 r.
+o kierujących pojazdami oraz § 4 rozporządzenia Ministra Infrastruktury i Budownictwa z dnia 4 marca 2016 r.
+w sprawie szkolenia osób ubiegających się o uprawnienia do kierowania pojazdami, instruktorów
+i wykładowców, w zakresie prawa jazdy kategorii*):
+
+POUCZENIE
+Od niniejszej decyzji stronie przysługuje odwołanie do organu administracji publicznej wyższego stopnia, za pośrednictwem organu, który wydał
+decyzję, w terminie 14 dni od dnia doręczenia decyzji stronie (art. 127 § 1 i 2 oraz art. 129 § 1 i 2 k.p.a.).
+
+…………………………………………………..….
+(podpis, imię i nazwisko organu wydającego)
+
+Objaśnienie:
+
+*) W odpowiednią kratkę wpisać „X” przy właściwej kategorii prawa jazdy i przekreślić pozostałe kategorie.

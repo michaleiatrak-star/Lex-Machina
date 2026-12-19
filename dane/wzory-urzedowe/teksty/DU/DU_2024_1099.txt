@@ -1,0 +1,576 @@
+ŹRÓDŁO: Dz.U. 2024 poz. 1099 (ELI DU/2024/1099) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2024/1099/text.pdf
+SHA-256 PDF: 6297cc5bd25a0b2ea6ce8275c49557b7d16e5841fbca3bff49135b0738ea1bd9
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2024/1099; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 23 lipca 2024 r.
+Poz. 1099
+ROZPORZĄDZENIE
+PREZESA RADY MINISTRÓW
+z dnia 15 lipca 2024 r.
+w sprawie kryteriów i trybu przyznawania nagród Prezesa Rady Ministrów oraz wzoru wniosku o ich przyznanie
+Na podstawie art. 364 ust. 3 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce (Dz. U. z 2023 r.
+poz. 742, z późn. zm.1)) zarządza się, co następuje:
+§ 1. Rozporządzenie określa:
+
+szczegółowe kryteria i tryb przyznawania przez Prezesa Rady Ministrów nagród, o których mowa w art. 364 ust. 1
+ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce, zwanych dalej „nagrodami”;
+
+rodzaje osiągnięć, za które mogą być przyznane nagrody, i sposób ich dokumentowania;
+
+skład i czas trwania kadencji zespołu, o którym mowa w art. 364 ust. 2 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce, zwanego dalej „zespołem”;
+
+zadania zespołu i sposób ich wykonywania;
+
+wysokość wynagrodzenia przysługującego członkom zespołu;
+
+sposób obsługi zespołu i finansowania jego prac;
+
+maksymalną liczbę przyznawanych nagród;
+
+maksymalną wysokość nagrody;
+
+wzór wniosku o przyznanie nagrody.
+§ 2. 1. Nagroda może zostać przyznana:
+
+obywatelowi polskiemu, który przygotował i obronił rozprawę doktorską, o której mowa w § 3, lub uzyskał osiągnięcia, o których mowa w § 4, albo co najmniej jedno z osiągnięć, o których mowa w § 5;
+
+cudzoziemcowi, który w trakcie pobytu na terytorium Rzeczypospolitej Polskiej przygotował i obronił rozprawę doktorską, o której mowa w § 3, lub uzyskał osiągnięcia, o których mowa w § 4, albo co najmniej jedno z osiągnięć,
+o których mowa w § 5.
+
+2. Nagroda za wyróżniającą się rozprawę doktorską lub nagroda za wysoko ocenione osiągnięcia będące podstawą nadania stopnia doktora habilitowanego może zostać przyznana osobie, której stopień doktora lub stopień doktora habilitowanego został nadany w roku poprzedzającym rok przyznania nagrody.
+3. Nagroda za osiągnięcia w zakresie działalności naukowej, w tym twórczości artystycznej, lub działalności wdrożeniowej może zostać przyznana osobie, która uzyskała te osiągnięcia w okresie zatrudnienia w podmiocie, o którym mowa
+w art. 7 ust. 1 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce, lub w zagranicznej uczelni lub instytucji naukowej.
+
+Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2023 r. poz. 1088, 1234, 1672, 1872 i 2005 oraz
+z 2024 r. poz. 124, 227 i 1089.
+
+Dziennik Ustaw
+
+Poz. 1099
+
+4. Nagroda za osiągnięcia w zakresie działalności naukowej, w tym twórczości artystycznej, lub działalności wdrożeniowej może zostać przyznana indywidualnie albo zespołowo.
+5. Nagroda może zostać przyznana osobie, która nie została skazana prawomocnym wyrokiem za przestępstwo umyślne
+lub umyślne przestępstwo skarbowe lub nie została prawomocnie ukarana karą dyscyplinarną.
+§ 3. Nagroda za wyróżniającą się rozprawę doktorską może zostać przyznana osobie, która uzyskała stopień doktora na
+podstawie rozprawy doktorskiej:
+
+której przedmiotem jest oryginalne:
+
+rozwiązanie istotnego problemu naukowego albo
+
+rozwiązanie w zakresie zastosowania wyników własnych badań naukowych w sferze gospodarczej lub społecznej, o doniosłym znaczeniu dla danej sfery, albo
+
+dokonanie artystyczne, stanowiące istotny wkład w rozwój kultury, oraz
+
+której rozwiązanie albo dokonanie, będące jej przedmiotem, ma wybitnie nowatorski lub innowacyjny charakter, oraz
+
+prezentującej wysoki poziom wiedzy teoretycznej autora w dyscyplinie naukowej lub artystycznej albo dyscyplinach
+naukowych lub artystycznych oraz wyróżniający poziom jego umiejętności w zakresie samodzielnego prowadzenia
+pracy naukowej lub artystycznej, oraz
+
+wysoko ocenionej i wyróżnionej przez podmiot, który przeprowadził postępowanie w sprawie nadania stopnia doktora.
+
+§ 4. Nagroda za wysoko ocenione osiągnięcia będące podstawą nadania stopnia doktora habilitowanego może zostać
+przyznana osobie, której został nadany stopień doktora habilitowanego i której osiągnięcia będące podstawą nadania stopnia
+doktora habilitowanego:
+
+stanowią znaczny wkład w rozwój danej dyscypliny naukowej albo artystycznej oraz
+
+są wynikiem istotnej aktywności naukowej albo artystycznej realizowanej w krajowych oraz zagranicznych uczelniach, instytucjach naukowych albo instytucjach kultury, oraz
+
+otrzymały wyłącznie pozytywne recenzje oraz pozytywną opinię komisji habilitacyjnej podmiotu, który przeprowadził postępowanie w sprawie nadania stopnia doktora habilitowanego.
+
+§ 5. Nagroda za osiągnięcia w zakresie działalności naukowej, w tym twórczości artystycznej, lub działalności wdrożeniowej może zostać przyznana za:
+
+prowadzenie badań naukowych, w wyniku których została zdobyta:
+
+nowa wiedza w dziedzinie nauki lub dyscyplinie naukowej, nienastawiona na bezpośrednie zastosowanie komercyjne, lub
+
+nowa wiedza w dziedzinie nauki lub dyscyplinie naukowej lub nowe umiejętności, nastawione na opracowywanie nowych produktów, procesów lub usług lub wprowadzanie do nich znaczących ulepszeń;
+
+prowadzenie prac rozwojowych, w wyniku których nabyto, połączono, ukształtowano lub wykorzystano dostępną
+aktualnie wiedzę lub posiadane umiejętności do planowania produkcji oraz projektowania i tworzenia zmienionych,
+ulepszonych lub nowych produktów, procesów lub usług – z wyłączeniem działalności obejmującej rutynowe i okresowe zmiany wprowadzane do nich, nawet jeżeli takie zmiany mają charakter ulepszeń;
+
+prowadzenie działań twórczych w zakresie sztuki, których efektem jest dzieło artystyczne stanowiące istotny wkład
+w rozwój kultury;
+
+kierowanie zespołami badawczymi realizującymi projekty finansowane w drodze konkursów krajowych i zagranicznych;
+
+autorstwo lub współautorstwo wybitnej publikacji naukowej, w szczególności monografii naukowej, cyklu powiązanych tematycznie artykułów naukowych lub prac projektowych, konstrukcyjnych lub technologicznych;
+
+praktyczne wykorzystanie wyników działalności naukowej, w szczególności w działalności przemysłowej, naukowej,
+handlowej, kulturalnej lub społecznej;
+
+komercjalizację wyników działalności naukowej oraz know-how związanego z tymi wynikami;
+
+wdrożenie oryginalnego osiągnięcia projektowego, konstrukcyjnego lub technologicznego;
+
+wybitny dorobek naukowy lub artystyczny.
+
+Dziennik Ustaw
+
+Poz. 1099
+
+§ 6. 1. Wniosek o przyznanie nagrody, zwany dalej „wnioskiem”, może złożyć:
+
+rektor;
+
+prezydent federacji podmiotów systemu szkolnictwa wyższego i nauki;
+
+Prezes Polskiej Akademii Nauk;
+
+Prezes Polskiej Akademii Umiejętności;
+
+dyrektor instytutu naukowego Polskiej Akademii Nauk;
+
+dyrektor instytutu badawczego;
+
+Prezes Centrum Łukasiewicz;
+
+dyrektor instytutu działającego w ramach Sieci Badawczej Łukasiewicz;
+
+dyrektor międzynarodowego instytutu naukowego utworzonego na podstawie odrębnej ustawy działającego na terytorium Rzeczypospolitej Polskiej;
+
+10) dyrektor międzynarodowego instytutu naukowego utworzonego na mocy umowy międzynarodowej, której Rzeczpospolita Polska jest stroną;
+11) osoba kierująca innym podmiotem, jeżeli do ustawowych lub statutowych zadań tego podmiotu należy organizowanie,
+planowanie lub prowadzenie badań naukowych.
+2. Osoba pełniąca funkcję, o której mowa w ust. 1, zwana dalej „wnioskodawcą”, może zgłosić jednego kandydata
+w danej dyscyplinie naukowej lub artystycznej, w której kierowany przez nią podmiot systemu szkolnictwa wyższego i nauki posiada uprawnienia do nadawania stopnia doktora lub doktora habilitowanego, do każdej z nagród, o których mowa
+w § 3 i § 4, albo posiadał takie uprawnienia w roku, w którym stopień został nadany, oraz jednego kandydata do nagrody,
+o której mowa w § 5.
+3. W przypadku nagrody, o której mowa w § 5, wnioskodawca zgłasza do nagrody osobę zatrudnioną w kierowanym
+przez niego podmiocie.
+4. W przypadku wniosku o przyznanie nagrody zespołowej wnioskodawcą jest osoba reprezentująca podmiot zatrudniający osobę kierującą pracami zespołu.
+§ 7. 1. Wniosek składa się do Prezesa Rady Ministrów w terminie do dnia 30 kwietnia danego roku, w formie dokumentu elektronicznego opatrzonego kwalifikowanym podpisem elektronicznym, podpisem osobistym albo podpisem zaufanym,
+na elektroniczną skrzynkę podawczą Kancelarii Prezesa Rady Ministrów.
+2. Wniosek zawiera:
+
+dane identyfikujące wnioskodawcę: nazwę podmiotu, imię i nazwisko oraz funkcję pełnioną przez wnioskodawcę,
+a także dane kontaktowe wnioskodawcy;
+
+wskazanie nagrody, której dotyczy wniosek;
+
+dane kandydata do nagrody: imiona i nazwisko, posiadany tytuł zawodowy, stopień naukowy, stopień w zakresie sztuki albo tytuł profesora, określenie dziedziny nauki albo sztuki oraz dyscypliny naukowej albo artystycznej, których
+dotyczy wniosek, oraz miejsce zatrudnienia, a także określenie procentowego udziału w powstaniu osiągnięcia –
+w przypadku wniosku o przyznanie nagrody zespołowej;
+
+tytuł (nazwę) i opis osiągnięcia kandydata do nagrody odpowiednio do rodzaju nagrody, której dotyczy wniosek;
+
+podpis wnioskodawcy wraz z określeniem miejscowości i daty sporządzenia wniosku;
+
+oświadczenie wnioskodawcy o zgodności informacji zawartych we wniosku ze stanem faktycznym i prawnym;
+
+oświadczenie wnioskodawcy o wyrażeniu zgody na przesyłanie korespondencji za pomocą środków komunikacji
+elektronicznej, o których mowa w ustawie z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną (Dz. U.
+z 2020 r. poz. 344).
+
+Dziennik Ustaw
+
+Poz. 1099
+
+3. Wzór wniosku określa załącznik do rozporządzenia.
+4. Wnioskodawca wraz z wnioskiem przedkłada odwzorowanie cyfrowe następujących dokumentów:
+
+uzasadnienia wniosku, sporządzonego odpowiednio przez:
+
+senat – w przypadku gdy wnioskodawcą jest rektor,
+
+zgromadzenie federacji podmiotów systemu szkolnictwa wyższego i nauki – w przypadku gdy wnioskodawcą
+jest prezydent,
+
+Zgromadzenie Ogólne Polskiej Akademii Nauk – w przypadku gdy wnioskodawcą jest Prezes Polskiej Akademii
+Nauk,
+
+Walne Zgromadzenie Polskiej Akademii Umiejętności – w przypadku gdy wnioskodawcą jest Prezes Polskiej
+Akademii Umiejętności,
+
+radę naukową instytutu naukowego Polskiej Akademii Nauk – w przypadku gdy wnioskodawcą jest dyrektor instytutu,
+
+radę naukową instytutu badawczego – w przypadku gdy wnioskodawcą jest dyrektor instytutu,
+
+Prezesa Centrum Łukasiewicz – w przypadku gdy wnioskodawcą jest Prezes Centrum Łukasiewicz,
+
+radę instytutu działającego w ramach Sieci Badawczej Łukasiewicz – w przypadku gdy wnioskodawcą jest dyrektor instytutu działającego w ramach Sieci Badawczej Łukasiewicz,
+
+radę naukową lub radę programową międzynarodowego instytutu naukowego utworzonego na podstawie ustawy,
+działającego na terytorium Rzeczypospolitej Polskiej – w przypadku gdy wnioskodawcą jest dyrektor instytutu,
+
+radę naukową lub radę programową międzynarodowego instytutu naukowego utworzonego na podstawie umowy
+międzynarodowej, której Rzeczpospolita Polska jest stroną – w przypadku gdy wnioskodawcą jest dyrektor instytutu,
+
+kolegialny organ stanowiący podmiotu, o którym mowa w § 6 ust. 1 pkt 11 – w przypadku gdy wnioskodawcą
+jest osoba kierująca tym podmiotem, a w przypadku braku takiego organu kolegialnego – osoba kierująca danym
+podmiotem;
+
+rozprawy doktorskiej wraz z recenzjami uzyskanymi w postępowaniu o nadanie stopnia doktora i uchwałą o wyróżnieniu – w przypadku nagrody za wyróżniającą się rozprawę doktorską;
+
+informacji o osiągnięciach będących podstawą nadania stopnia doktora habilitowanego wraz z recenzjami uzyskanymi
+w postępowaniu o nadanie stopnia doktora habilitowanego, monografią lub artykułami będącymi podstawą nadania
+stopnia doktora habilitowanego oraz opinią komisji habilitacyjnej – w przypadku nagrody za wysoko ocenione osiągnięcia będące podstawą nadania stopnia doktora habilitowanego;
+
+wybranych publikacji, patentów, informacji o dorobku artystycznym, autoreferatu kandydata do nagrody, a także
+przygotowanej przez powołaną przez wnioskodawcę osobę posiadającą tytuł profesora recenzji osiągnięcia naukowego lub wdrożeniowego, uwzględniającej indeks cytowań, z pominięciem autocytowań;
+
+dwóch rekomendacji sporządzonych w związku z wnioskiem o nagrodę;
+
+innych dokumentów istotnych z punktu widzenia uzasadnienia przyznania nagrody, w szczególności informacji o uzyskanych przez kandydata do nagrody wyróżnieniach i nagrodach w kraju lub za granicą;
+
+oświadczenia kandydata do nagrody o tym, że nie został skazany prawomocnym wyrokiem za przestępstwo umyślne
+lub umyślne przestępstwo skarbowe lub nie został prawomocnie ukarany karą dyscyplinarną.
+5. Rekomendację, o której mowa w ust. 4 pkt 5, może sporządzić osoba, która:
+
+nie jest zatrudniona w podmiocie, w którym jest zatrudniony kandydat do nagrody, oraz
+
+nie pozostaje z kandydatem do nagrody w takim stosunku prawnym lub faktycznym, który może budzić uzasadnione
+wątpliwości co do jej bezstronności, oraz
+
+nie była promotorem lub recenzentem w postępowaniu o nadanie kandydatowi do nagrody stopnia doktora lub doktora
+habilitowanego, oraz
+
+posiada co najmniej stopień doktora habilitowanego.
+
+6. W przypadku rekomendacji sporządzonej przez osobę nieposiadającą nadanego w Rzeczypospolitej Polskiej stopnia
+doktora habilitowanego lub tytułu profesora wraz z wnioskiem przedkłada się oświadczenie wnioskodawcy, że status naukowy autora rekomendacji odpowiada warunkowi, o którym mowa w ust. 5 pkt 4, i że autor rekomendacji nie jest zatrudniony w podmiocie, w którym jest zatrudniony kandydat do nagrody.
+
+Dziennik Ustaw
+
+Poz. 1099
+
+7. Rekomendacje i oświadczenia, o których mowa w ust. 4 pkt 5 i 7 oraz w ust. 6, mogą być sporządzone w języku obcym, przy czym dokumenty sporządzone w języku obcym innym niż język angielski składa się wraz z kopią ich tłumaczenia
+na język polski albo angielski, sporządzonego i poświadczonego przez tłumacza przysięgłego, albo z kopią tłumaczenia na
+język polski, sporządzonego i poświadczonego przez właściwego konsula Rzeczypospolitej Polskiej, albo kopią tłumaczenia na język polski, sporządzonego przez tłumacza lub inną osobę oraz sprawdzonego i poświadczonego przez właściwego
+konsula Rzeczypospolitej Polskiej.
+8. W przypadku wniosku o przyznanie nagrody zespołowej:
+
+oświadczenie, o którym mowa w ust. 4 pkt 7, składa każda z osób wchodzących w skład zespołu, którego dotyczy
+wniosek;
+
+każda z osób wchodzących w skład zespołu, którego dotyczy wniosek, składa oświadczenie o potwierdzeniu, określonego we wniosku, procentowego udziału poszczególnych osób w powstaniu osiągnięcia;
+
+wymagania, o których mowa w ust. 5 pkt 1 i 2, muszą być spełnione w stosunku do każdej z osób wchodzących
+w skład zespołu, którego dotyczy wniosek.
+
+§ 8. W przypadku stwierdzenia braków formalnych wniosku zespół wzywa wnioskodawcę do uzupełnienia wniosku
+w terminie 14 dni od dnia otrzymania wezwania do jego uzupełnienia, pod rygorem pozostawienia wniosku bez rozpoznania.
+§ 9. 1. Prezes Rady Ministrów może przyznać w danym roku nie więcej niż 45 nagród.
+2. Maksymalna wysokość nagrody nie może przekroczyć, w przypadku nagrody za:
+
+wyróżniającą się rozprawę doktorską – ośmiokrotności,
+
+wysoko ocenione osiągnięcia będące podstawą nadania stopnia doktora habilitowanego – dwunastokrotności,
+
+osiągnięcia w zakresie działalności naukowej, w tym twórczości artystycznej, lub działalności wdrożeniowej – dwudziestoczterokrotności
+
+– wysokości minimalnego miesięcznego wynagrodzenia zasadniczego dla profesora w uczelni publicznej, określonego
+w przepisach wydanych na podstawie art. 137 ust. 2 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce.
+3. Wysokość udziału w nagrodzie zespołowej dla poszczególnych nagrodzonych osób ustala się odpowiednio do procentowego udziału każdej z nich w powstaniu osiągnięcia określonego we wniosku.
+§ 10. Przy podejmowaniu decyzji o przyznaniu nagród uwzględnia się następujące kryteria:
+
+w przypadku nagrody za wyróżniające się rozprawy doktorskie:
+
+znaczenie przedmiotu rozprawy doktorskiej dla rozwoju nauki, kultury, społeczeństwa lub gospodarki, w skali
+międzynarodowej, kraju lub regionu,
+
+poziom innowacyjności i nowatorstwa rozwiązania stanowiącego przedmiot rozprawy doktorskiej,
+
+poziom wiedzy teoretycznej autora rozprawy doktorskiej w dyscyplinie naukowej lub artystycznej albo dyscyplinach naukowych lub artystycznych,
+
+poziom umiejętności autora rozprawy doktorskiej w zakresie samodzielnego prowadzenia pracy naukowej lub
+artystycznej;
+
+w przypadku nagrody za wysoko ocenione osiągnięcia będące podstawą nadania stopnia doktora habilitowanego:
+
+znaczenie osiągnięć będących podstawą nadania stopnia doktora habilitowanego dla rozwoju nauki, kultury, społeczeństwa lub gospodarki, w skali międzynarodowej, kraju lub regionu, a także dla rozwoju kadry dydaktycznej
+lub naukowej,
+
+poziom aktywności naukowej albo artystycznej realizowanej w krajowych oraz zagranicznych uczelniach, instytucjach naukowych lub instytucjach kultury;
+
+w przypadku nagrody za osiągnięcia w zakresie działalności naukowej, w tym twórczości artystycznej, lub działalności
+wdrożeniowej:
+a) w przypadku działalności naukowej, w tym twórczości artystycznej:
+– poziom innowacyjności i nowatorstwa uzyskanego osiągnięcia,
+– znaczenie uzyskanego osiągnięcia dla rozwoju gospodarki lub kultury w skali międzynarodowej, kraju lub
+regionu,
+
+Dziennik Ustaw
+
+Poz. 1099
+
+– znaczenie uzyskanego osiągnięcia dla dziedziny nauki lub w dziedzinie sztuki, w której zostało ono uzyskane,
+– znaczący wkład w rozwój dziedziny nauki lub dziedziny sztuki,
+– aktywność lub zaangażowanie w zakresie kierowania zespołem badawczym lub artystycznym realizującym
+projekty finansowane w drodze konkursów krajowych i zagranicznych lub inicjowanie działalności takich zespołów,
+
+w przypadku działalności wdrożeniowej:
+– nowatorstwo lub użyteczność wykorzystanych wyników badań naukowych lub prac rozwojowych,
+– znaczenie wykorzystanych wyników badań naukowych lub prac rozwojowych dla działalności przemysłowej,
+naukowej lub handlowej w skali międzynarodowej, kraju lub regionu,
+– aktywność w zakresie komercjalizowania wyników działalności naukowej oraz know-how związanego z tymi
+wynikami.
+
+§ 11. 1. Nagrodę przyznaje się po zasięgnięciu opinii zespołu.
+2. Prezes Rady Ministrów nie jest związany opinią zespołu.
+§ 12. Do zadań zespołu należy:
+
+opiniowanie wniosków pod względem formalnym;
+
+opiniowanie wniosków pod względem merytorycznym;
+
+ocena wniosków;
+
+przedstawianie Prezesowi Rady Ministrów propozycji listy nagrodzonych wraz z uzasadnieniem.
+§ 13. 1. Prezes Rady Ministrów powołuje w skład zespołu 26 członków posiadających tytuł profesora, z których:
+
+11 wskazuje Prezes Rady Ministrów;
+
+3 wskazuje Prezydium Polskiej Akademii Nauk;
+
+3 wskazuje minister właściwy do spraw szkolnictwa wyższego i nauki;
+
+3 wskazuje minister właściwy do spraw kultury i ochrony dziedzictwa narodowego;
+
+3 wskazuje Przewodniczący Rady Głównej Nauki i Szkolnictwa Wyższego;
+
+3 wskazuje Przewodniczący Konferencji Rektorów Akademickich Szkół Polskich.
+2. Członkiem zespołu nie może być:
+
+osoba pełniąca funkcję wymienioną w § 6 ust. 1;
+
+członek Komisji Ewaluacji Nauki;
+
+Sekretarz Generalny Akademii Kopernikańskiej.
+3. Kadencja zespołu trwa 5 lat kalendarzowych.
+4. Członek zespołu może pełnić funkcję nie dłużej niż przez dwie kadencje zespołu.
+5. Prezes Rady Ministrów odwołuje członka zespołu przed upływem kadencji zespołu w przypadku:
+
+złożenia rezygnacji;
+
+objęcia w trakcie kadencji zespołu jednej z funkcji wymienionych w ust. 2;
+
+zaistnienia okoliczności uniemożliwiających wypełnianie obowiązków członka zespołu.
+6. Prezes Rady Ministrów może odwołać członka zespołu na uzasadniony wniosek przewodniczącego zespołu.
+
+7. W przypadku śmierci albo odwołania członka zespołu Prezes Rady Ministrów powołuje nowego członka zespołu na
+okres do końca kadencji zespołu.
+8. W przypadku stwierdzenia konfliktu interesów polegającego na tym, że członek zespołu pozostaje z kandydatem do
+nagrody w stosunku prawnym lub faktycznym, który może budzić uzasadnione wątpliwości co do bezstronności członka
+zespołu, przewodniczący zespołu wyłącza członka zespołu od udziału w opiniowaniu pod względem merytorycznym wniosku o nagrodę, którego dotyczy ten konflikt interesów.
+
+Dziennik Ustaw
+
+Poz. 1099
+
+9. Jeżeli konflikt interesów dotyczy przewodniczącego zespołu, wyłączenia od udziału w opiniowaniu wniosku o nagrodę
+i zawieszenia w pełnieniu funkcji członka zespołu i funkcji przewodniczącego zespołu dokonuje zespół bezwzględną większością głosów w obecności co najmniej połowy liczby członków zespołu.
+10. Członkowie zespołu przed przystąpieniem do opiniowania wniosku składają oświadczenie o braku konfliktu interesów.
+§ 14. 1. Prezes Rady Ministrów wyznacza przewodniczącego zespołu spośród członków zespołu. Prezes Rady Ministrów
+odwołuje przewodniczącego zespołu z pełnionej funkcji.
+2. Przewodniczący zespołu:
+
+kieruje pracami zespołu;
+
+reprezentuje zespół na zewnątrz;
+
+zwołuje posiedzenia zespołu i im przewodniczy;
+
+wskazuje przewodniczącego podzespołu, o którym mowa w § 15 ust. 6 pkt 1, w przypadku jego powołania.
+3. Zespół wybiera spośród swoich członków wiceprzewodniczącego zespołu.
+4. Wiceprzewodniczący zespołu zastępuje przewodniczącego zespołu w przypadku jego nieobecności.
+
+§ 15. 1. Zespół podejmuje decyzje w formie uchwał na posiedzeniach. Decyzje są podejmowane zwykłą większością
+głosów w obecności co najmniej połowy liczby członków zespołu. W przypadku równej liczby głosów rozstrzyga głos przewodniczącego zespołu.
+2. Przewodniczący zespołu może zdecydować, że posiedzenie zespołu odbędzie się przy użyciu środków komunikacji
+elektronicznej, co obejmuje w szczególności:
+
+transmisję posiedzenia w czasie rzeczywistym między uczestnikami posiedzenia zespołu,
+
+wielostronną komunikację w czasie rzeczywistym, w ramach której uczestnicy posiedzenia zespołu mogą wypowiadać się w toku tego posiedzenia
+
+– z zachowaniem niezbędnych zasad bezpieczeństwa.
+3. Przepis ust. 2 stosuje się do posiedzeń podzespołów problemowych, o których mowa w ust. 6 pkt 1, z tym że posiedzenie podzespołu problemowego zwołuje jego przewodniczący.
+4. Z posiedzenia sporządza się protokół, który podpisuje przewodniczący zespołu oraz sekretarz zespołu.
+5. Protokół zawiera:
+
+datę posiedzenia zespołu;
+
+informacje o przedmiocie posiedzenia zespołu;
+
+informację o podjętych ustaleniach lub liczbę rozpatrzonych na posiedzeniu wniosków;
+
+inne kwestie istotne dla prac zespołu.
+6. Przewodniczący zespołu może:
+
+powoływać podzespoły problemowe spośród członków zespołu;
+
+zlecać ekspertom zewnętrznym, właściwym ze względu na przedmiot sprawy, w tym ekspertom zagranicznym, przygotowanie opinii dotyczącej wniosków o nagrodę.
+
+7. Przewodniczący zespołu przydziela członkowi zespołu lub, w przypadku ich powołania, podzespołom problemowym
+zgłoszone wnioski w celu przygotowania pisemnych opinii. Przydziału wniosków członkom podzespołu dokonuje przewodniczący podzespołu.
+8. W ramach opinii, o której mowa w ust. 7, bada się w szczególności, czy w danej sprawie zostały spełnione kryteria
+przyznania nagrody, o których mowa w § 10.
+§ 16. 1. Zespół, po analizie zgłoszonych wniosków oraz sporządzonych przez członków zespołu lub przez ekspertów
+zewnętrznych opinii dotyczących wniosków, przedstawia Prezesowi Rady Ministrów propozycję listy osób nagrodzonych
+wraz z uzasadnieniem w terminie do dnia 30 września danego roku.
+2. Lista osób nagrodzonych jest publikowana w Biuletynie Informacji Publicznej Kancelarii Prezesa Rady Ministrów.
+
+Dziennik Ustaw
+
+Poz. 1099
+
+§ 17. 1. Za udział w posiedzeniu zespołu jego członkom przysługuje wynagrodzenie w wysokości:
+
+600 zł – w przypadku członka zespołu pełniącego funkcję przewodniczącego;
+
+400 zł – w przypadku pozostałych członków zespołu.
+
+2. Za udział w posiedzeniu podzespołu problemowego jego przewodniczącemu oraz pozostałym członkom przysługuje
+wynagrodzenie w wysokości 400 zł.
+3. Za każdą indywidualnie sporządzoną opinię dotyczącą wniosku o przyznanie nagrody przysługuje wynagrodzenie
+w wysokości 400 zł.
+4. Członkom zespołu przysługują świadczenia z tytułu podróży służbowych, przyznawane w zakresie i na warunkach
+określonych w przepisach dotyczących pracowników Kancelarii Prezesa Rady Ministrów.
+§ 18. 1. Obsługę zespołu zapewnia Kancelaria Prezesa Rady Ministrów, której pracownik, wskazany przez Szefa Kancelarii Prezesa Rady Ministrów, pełni funkcję sekretarza zespołu.
+2. Sekretarz zespołu bierze udział w posiedzeniach zespołu i podzespołu problemowego bez prawa głosu.
+§ 19. Wydatki związane z działalnością zespołu oraz wydatki na nagrody są pokrywane z budżetu państwa z części 16,
+której dysponentem jest Szef Kancelarii Prezesa Rady Ministrów.
+§ 20. Prezes Rady Ministrów przyznaje nagrody w terminie do dnia 31 grudnia danego roku.
+§ 21. W przypadku gdy wniosek o przyznanie nagrody za wyróżniającą się rozprawę doktorską dotyczy osoby, do której
+ma zastosowanie art. 179 ust. 1 lub 2 ustawy z dnia 3 lipca 2018 r. – Przepisy wprowadzające ustawę – Prawo o szkolnictwie wyższym i nauce (Dz. U. poz. 1669, z późn. zm.2)), nagroda może zostać przyznana również za rozprawę, której przedmiotem jest oryginalne rozwiązanie problemu naukowego lub oryginalne rozwiązanie problemu w oparciu o opracowanie
+projektowe, konstrukcyjne, technologiczne lub oryginalne dokonanie artystyczne.
+§ 22. 1. Prezes Rady Ministrów powoła zespół, o którym mowa w art. 364 ust. 2 ustawy z dnia 20 lipca 2018 r. – Prawo
+o szkolnictwie wyższym i nauce, w terminie 14 dni od dnia wejścia w życie rozporządzenia. Kadencja zespołu trwa do dnia
+31 grudnia 2028 r.
+2. Organy i osoby uprawnione do wskazania swoich przedstawicieli do składu zespołu wskazują tych przedstawicieli
+w terminie 10 dni od dnia wejścia w życie rozporządzenia.
+3. Prezes Rady Ministrów może powołać zespół w terminie określonym w ust. 1 także w przypadku, gdy łączna liczba
+osób wyznaczonych do składu zespołu przez Prezesa Rady Ministrów i wskazanych przez pozostałe organy i osoby przekracza połowę składu zespołu. Prezes Rady Ministrów uzupełnia skład zespołu niezwłocznie po wskazaniu przedstawicieli
+przez uprawnione organy i osoby.
+4. Zespół, o którym mowa w ust. 1, dokona analizy wniosków o nagrodę złożonych przed dniem wejścia w życie rozporządzenia i przedstawi Prezesowi Rady Ministrów propozycję listy osób nagrodzonych wraz uzasadnieniem w terminie do
+dnia 31 października 2024 r. Wnioski o nagrodę złożone przed dniem wejścia w życie rozporządzenia zgodnie z dotychczasowym wzorem zachowują ważność.
+§ 23. Traci moc rozporządzenie Prezesa Rady Ministrów z dnia 21 maja 2019 r. w sprawie kryteriów i trybu przyznawania nagród Prezesa Rady Ministrów oraz wzoru wniosku o ich przyznanie (Dz. U. z 2023 r. poz. 368).
+§ 24. Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia.
+Prezes Rady Ministrów: D. Tusk
+
+Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 2019 r. poz. 39 i 534, z 2020 r. poz. 695, 875 i 1086, z 2021 r. poz. 1630
+i 2232, z 2022 r. poz. 1010, 1117 i 2306, z 2023 r. poz. 212 i 1672 oraz z 2024 r. poz. 124.
+
+Dziennik Ustaw
+
+Załącznik
+do rozporządzenia
+Poz. 1099
+Prezesa Rady Ministrów
+z dnia
+(poz.Załącznik
+) do rozporządzenia Prezesa Rady Ministrów
+z dnia 15 lipca 2024 r. (poz. 1099)
+
+WZÓR
+WZÓR
+
+WNIOSEK O PRZYZNANIE NAGRODY PREZESA RADY MINISTRÓW
+WNIOSKODAWCA
+nazwa podmiotu
+imię i nazwisko
+pełniona funkcja
+adres do korespondencji
+numer telefonu
+adres poczty elektronicznej
+Wnioskuję o przyznanie nagrody Prezesa Rady Ministrów za1):
+□ wyróżniającą się rozprawę doktorską
+□ wysoko ocenione osiągnięcia będące podstawą nadania stopnia doktora habilitowanego
+□ osiągnięcia w zakresie działalności naukowej, w tym twórczości artystycznej, lub działalności
+wdrożeniowej
+KANDYDAT DO NAGRODY2)
+imiona i nazwisko
+tytuł zawodowy, stopień
+naukowy, stopień
+w zakresie sztuki, tytuł
+profesora
+dziedzina nauki albo sztuki
+dyscyplina naukowa albo
+artystyczna
+miejsce zatrudnienia
+
+Dziennik Ustaw
+
+– 10 –
+
+Poz. 1099
+
+określenie procentowego
+udziału w powstaniu
+osiągnięcia3)
+TYTUŁ (NAZWA) I OPIS OSIĄGNIĘCIA KANDYDATA DO NAGRODY4), 5), 6)
+
+Miejscowość, data,
+podpis
+DOKUMENTY PRZEDKŁADANE WRAZ Z WNIOSKIEM
+Oświadczam, że informacje zawarte we wniosku są zgodne ze stanem faktycznym i prawnym.
+Miejscowość, data, podpis
+Wyrażam zgodę na przesyłanie korespondencji za pomocą środków komunikacji elektronicznej,
+o których mowa w ustawie z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną (Dz. U.
+z 2020 r. poz. 344).
+Miejscowość, data,
+podpis
+Objaśnienia:
+
+Należy zaznaczyć właściwy kwadrat.
+
+W przypadku wniosku o przyznanie nagrody zespołowej należy wpisać dane członków
+zespołu, rozpoczynając od danych osoby kierującej pracami zespołu.
+
+Należy wypełnić, jeżeli wniosek dotyczy nagrody zespołowej.
+
+Należy wpisać odpowiednio do rodzaju nagrody:
+a) w przypadku nagrody za wyróżniającą się rozprawę doktorską:
+– tytuł rozprawy doktorskiej,
+– zwięzły opis przedmiotu rozprawy doktorskiej,
+– datę obrony rozprawy doktorskiej,
+
+Dziennik Ustaw
+
+– 11 –
+
+Poz. 1099
+
+– datę nadania stopnia naukowego doktora albo doktora w zakresie sztuki,
+– nazwę podmiotu doktoryzującego, w którym zostało przeprowadzone postępowanie
+w sprawie nadania stopnia doktora albo przewód doktorski,
+– informację o trybie przygotowania rozprawy doktorskiej,
+b) w przypadku nagrody za wysoko ocenione osiągnięcia będące podstawą nadania stopnia
+doktora habilitowanego:
+– datę nadania stopnia naukowego doktora habilitowanego albo doktora habilitowanego
+w zakresie sztuki,
+– nazwę podmiotu habilitującego, w którym zostało przeprowadzone postępowanie
+w sprawie nadania stopnia doktora habilitowanego albo postępowanie habilitacyjne,
+– zwięzły opis wyróżniających się osiągnięć będących podstawą nadania stopnia doktora
+habilitowanego,
+c) w przypadku nagrody za osiągnięcia w zakresie działalności naukowej, w tym twórczości
+artystycznej, lub działalności wdrożeniowej, stosownie do zakresu osiągnięcia, zwięzłą
+informację o:
+– publikacjach naukowych kandydata do nagrody,
+– przebiegu badań naukowych lub prac rozwojowych, lub działań artystycznych,
+w wyniku których zostało uzyskane osiągnięcie objęte wnioskiem,
+– w przypadku wniosku o przyznanie nagrody zespołowej – zwięzłą informację
+o składzie zespołu, utworzeniu, celach zespołu oraz wskazanie zasięgu jego działania,
+– sposobie wykorzystania wyników badań naukowych lub prac rozwojowych, lub działań
+artystycznych, wraz ze wskazaniem podmiotu, który je wykorzystał, lub
+– działaniach podjętych przez kandydata do nagrody, zmierzających do komercjalizacji
+wyników działalności naukowej oraz know-how związanego z tymi wynikami lub
+o wynikach komercjalizacji przeprowadzonej przez kandydata.
+
+Wskazanie osiągnięcia kandydata do nagrody nie powinno przekraczać 5000 znaków.
+W przypadku gdy wskazanie osiągnięcia kandydata do nagrody przekracza dopuszczalną
+liczbę znaków, należy je sporządzić w formie odrębnego dokumentu i przedłożyć wraz
+z wnioskiem.
+
+Należy w szczególności wykazać spełnienie kryteriów określonych w § 3–5 lub § 21
+rozporządzenia Prezesa Rady Ministrów z dnia 15 lipca 2024 r. w sprawie kryteriów i trybu
+przyznawania nagród Prezesa Rady Ministrów oraz wzoru wniosku o ich przyznanie (Dz. U.
+poz. 1099).

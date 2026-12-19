@@ -1,0 +1,497 @@
+ŹRÓDŁO: Dz.U. 2017 poz. 378 (ELI DU/2017/378) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2017/378/text.pdf
+SHA-256 PDF: cc2239fd2375b11ac050d03ef85024e9e24d634bef39576926ace7bf039409ec
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2017/378; wzory_urzedowe.py sprawdz --online)
+
+Marek Głuch
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 27 lutego 2017 r.
+Poz. 378
+ROZPORZĄDZENIE
+MINISTRA ROZWOJU I FINANSÓW 1)
+z dnia 21 lutego 2017 r.
+w sprawie wzorów treści gwarancji bankowych i ubezpieczeniowych składanych jako zabezpieczenie akcyzowe
+Na podstawie art. 69 ust. 5 ustawy z dnia 6 grudnia 2008 r. o podatku akcyzowym (Dz. U. z 2017 r. poz. 43 i 60) zarządza się, co następuje:
+§ 1. Określa się wzór treści:
+
+gwarancji bankowej lub ubezpieczeniowej składanej jako zabezpieczenie akcyzowe dla zagwarantowania pokrycia
+jednego zobowiązania podatkowego, stanowiący załącznik nr 1 do rozporządzenia;
+
+gwarancji bankowej lub ubezpieczeniowej składanej jako zabezpieczenie akcyzowe dla zagwarantowania pokrycia
+wielu zobowiązań podatkowych, stanowiący załącznik nr 2 do rozporządzenia;
+
+gwarancji bankowej lub ubezpieczeniowej składanej jako zabezpieczenie akcyzowe dla zagwarantowania pokrycia
+zobowiązania podatkowego i opłaty paliwowej, stanowiący załącznik nr 3 do rozporządzenia;
+
+gwarancji bankowej lub ubezpieczeniowej składanej jako zabezpieczenie akcyzowe dla zagwarantowania pokrycia
+wielu zobowiązań podatkowych i opłat paliwowych, stanowiący załącznik nr 4 do rozporządzenia.
+
+§ 2. Traci moc rozporządzenie Ministra Finansów z dnia 15 grudnia 2014 r. w sprawie wzorów treści gwarancji bankowych i ubezpieczeniowych składanych jako zabezpieczenie akcyzowe (Dz. U. poz. 1837).
+§ 3. Rozporządzenie wchodzi w życie z dniem 1 marca 2017 r.
+Minister Rozwoju i Finansów: wz. W. Janczyk
+
+Minister Rozwoju i Finansów kieruje działem administracji rządowej – finanse publiczne, na podstawie § 1 ust. 2 pkt 2 rozporządzenia Prezesa Rady Ministrów z dnia 30 września 2016 r. w sprawie szczegółowego zakresu działania Ministra Rozwoju i Finansów
+(Dz. U. poz. 1595).
+
+Dziennik Ustaw
+
+Poz. 378
+Załączniki do rozporządzenia Ministra Rozwoju
+
+i Finansów zMinistra
+dnia 21 lutego
+2017 ir.Finansów
+(poz. 378)
+Załączniki do rozporządzenia
+Rozwoju
+z dnia 21 lutego 2017 r. (poz. …)
+Załączniknrnr1 1
+Załącznik
+
+WZÓR
+WZÓR
+GWARANCJA BANKOWA/UBEZPIECZENIOWA*
+składana jako zabezpieczenie akcyzowe
+dla zagwarantowania pokrycia jednego zobowiązania podatkowego
+nr .........................................................
+z dnia ...................................................
+
+Gwarant:
+....................................................................................................................................................................
+(nazwa i adres siedziby banku/zakładu ubezpieczeń* udzielającego gwarancji)
+....................................................................................................................................................................
+
+....................................................................................................................................................................
+(nazwa i adres siedziby oddziału banku/zakładu ubezpieczeń* udzielającego gwarancji)
+
+....................................................................................................................................................................
+reprezentowany przez:
+1) ..............................................................................................................................................................
+(imię i nazwisko osoby reprezentującej gwaranta)
+.................................................................................................................................................................. ,
+(tytuł reprezentacji i upoważnienie do reprezentowania gwaranta)
+
+2) ..............................................................................................................................................................
+(imię i nazwisko osoby reprezentującej gwaranta)
+.................................................................................................................................................................. .
+(tytuł reprezentacji i upoważnienie do reprezentowania gwaranta)
+
+Beneficjentem gwarancji jest Skarb Państwa reprezentowany przez1):
+....................................................................................................................................................................
+
+III. Podatnik2): ...................................................................................................................................................................
+(imię i nazwisko lub nazwa podatnika)
+....................................................................................................................................................................
+(adres miejsca zamieszkania lub adres siedziby podatnika)
+
+IV. Podmiot składający zabezpieczenie akcyzowe:
+....................................................................................................................................................................
+(imię i nazwisko lub nazwa podatnika albo imię i nazwisko lub nazwa podmiotu3))
+....................................................................................................................................................................
+(adres miejsca zamieszkania lub adres siedziby odpowiednio podatnika albo podmiotu)
+
+V. 1. Niniejsza gwarancja jest udzielona przez gwaranta celem złożenia jej jako zabezpieczenie akcyzowe, o
+którym mowa w ustawie z dnia 6 grudnia 2008 r. o podatku akcyzowym (Dz. U. z 2017 r. poz. 43 i 60), dla
+pokrycia zobowiązania podatkowego podatnika w kwocie ............................................... PLN (słownie
+złotych:
+................................................................................................................................................),
+powstałego lub mogącego powstać z tytułu4): ......................................................................................................
+...............................................................................................................................................................................
+2. Gwarant zobowiązuje się do zapłacenia solidarnie z podatnikiem, jego następcami prawnymi oraz osobą,
+której udzielił niniejszej gwarancji złożonej przez tę osobę jako zabezpieczenie akcyzowe zamiast podatnika
+lub łącznie z podatnikiem, bezwarunkowo i nieodwołalnie, na każde wezwanie beneficjenta gwarancji,
+zabezpieczonej kwoty zobowiązania podatkowego, o których mowa w pkt 1, wraz z odsetkami za zwłokę,
+jeżeli jej zapłacenie stanie się wymagalne.
+3. Odpowiedzialność gwaranta z tytułu niniejszej gwarancji wygasa z dniem, w którym zobowiązanie
+podatkowe określone w pkt 1 wygaśnie lub nie będzie mogło już powstać.
+
+Dziennik Ustaw
+
+Poz. 378
+str. 2
+
+4.1. Gwarant dokona zapłaty zabezpieczonej kwoty zobowiązania podatkowego na pierwsze pisemne
+wezwanie beneficjenta gwarancji złożone w okresie trwania odpowiedzialności gwaranta z tytułu niniejszej
+gwarancji. Wezwanie powinno być podpisane przez beneficjenta gwarancji lub osoby przez niego
+upoważnione, przy czym do wezwania powinna być załączona uwierzytelniona urzędowo kopia
+upoważnienia.
+4.2. Wezwanie, o którym mowa w pkt 4.1, powinno także zawierać oświadczenie beneficjenta gwarancji, że
+zapłacenie żądanych kwot stało się wymagalne.
+5. W sprawach nieuregulowanych w niniejszej gwarancji mają zastosowanie przepisy ustawy z dnia 6
+grudnia 2008 r. o podatku akcyzowym, ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz.U. z
+2017 r. poz. 201), ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2016 r. poz. 380, z późn.
+zm.) oraz ustawy z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (Dz. U. poz.
+1844, z późn. zm.) – w odniesieniu do gwarancji ubezpieczeniowej lub ustawy z dnia 29 sierpnia 1997 r. –
+Prawo bankowe (Dz. U. z 2016 r. poz. 1988, z późn. zm.) – w odniesieniu do gwarancji bankowej.
+VI. Inne postanowienia umowy**:
+
+______________________________________________________________________________
+*Niepotrzebne skreślić.
+**W treści pkt VI należy umieścić w szczególności właściwe klauzule dotyczące ochrony danych
+osobowych, jeżeli są one wymagane na podstawie ustawy z dnia 29 sierpnia 1997 r. o ochronie danych
+osobowych (Dz. U. z 2016 r. poz. 922).
+
+Należy wpisać nazwę naczelnika urzędu skarbowego właściwego w sprawie złożenia zabezpieczenia akcyzowego w formie
+niniejszej gwarancji.
+Podmiot obowiązany do złożenia zabezpieczenia akcyzowego na podstawie przepisów ustawy z dnia 6 grudnia 2008 r. o podatku
+akcyzowym.
+Podmiot, o którym mowa w art. 63 ust. 3 pkt 1–3 ustawy z dnia 6 grudnia 2008 r. o podatku akcyzowym.
+Wpisać właściwy tytuł:
+– nabycia wewnątrzwspólnotowego przez podatnika, któremu wydano zezwolenie na jednorazowe nabycie wyrobów akcyzowych
+jako zarejestrowany odbiorca, następujących wyrobów akcyzowych w procedurze zawieszenia poboru akcyzy (wymienić wyroby),
+– nabycia wewnątrzwspólnotowego przez podatnika, na potrzeby wykonywanej działalności gospodarczej na terytorium kraju,
+następujących wyrobów akcyzowych z akcyzą zapłaconą na terytorium państwa członkowskiego (wymienić wyroby),
+– nabycia wewnątrzwspólnotowego przez osobę fizyczną za pośrednictwem podatnika, jako przedstawiciela podatkowego,
+następujących wyrobów akcyzowych z akcyzą zapłaconą na terytorium państwa członkowskiego (wymienić wyroby).
+
+Dziennik Ustaw
+
+Poz. 378
+Załącznik
+Załączniknrnr2 2
+
+WZÓR
+WZÓR
+GWARANCJA BANKOWA/UBEZPIECZENIOWA*
+składana jako zabezpieczenie akcyzowe
+dla zagwarantowania pokrycia wielu zobowiązań podatkowych
+nr .........................................................
+z dnia ...................................................
+I. Gwarant:
+
+....................................................................................................................................................................
+(nazwa i adres siedziby banku/zakładu ubezpieczeń* udzielającego gwarancji)
+....................................................................................................................................................................
+
+....................................................................................................................................................................
+(nazwa i adres siedziby oddziału banku/zakładu ubezpieczeń* udzielającego gwarancji)
+....................................................................................................................................................................
+
+reprezentowany przez:
+1) ..............................................................................................................................................................
+(imię i nazwisko osoby reprezentującej gwaranta)
+.................................................................................................................................................................. ,
+(tytuł reprezentacji i upoważnienie do reprezentowania gwaranta)
+
+2) ..............................................................................................................................................................
+(imię i nazwisko osoby reprezentującej gwaranta)
+.................................................................................................................................................................. .
+(tytuł reprezentacji i upoważnienie do reprezentowania gwaranta)
+
+II. Beneficjentem gwarancji jest Skarb Państwa reprezentowany przez1):
+....................................................................................................................................................................
+III. Podatnik2): ...................................................................................................................................................................
+(imię i nazwisko lub nazwa podatnika2))
+....................................................................................................................................................................
+(adres miejsca zamieszkania lub adres siedziby podatnika2))
+
+IV. Podmiot składający zabezpieczenie generalne/ryczałtowe*:
+.........................................................................................................................................................
+(imię i nazwisko lub nazwa podatnika albo imię i nazwisko lub nazwa podmiotu3))
+.........................................................................................................................................................
+(adres miejsca zamieszkania lub adres siedziby odpowiednio podatnika albo podmiotu)
+
+V. 1.1. Niniejsza gwarancja jest udzielona przez gwaranta celem złożenia jej jako zabezpieczenie
+generalne/ryczałtowe*, o którym mowa w ustawie z dnia 6 grudnia 2008 r. o podatku akcyzowym (Dz. U. z
+2017 r. poz. 43 i 60), dla pokrycia zobowiązań podatkowych podmiotów, o których mowa w pkt III,
+powstałych lub mogących powstać z tytułu podatku akcyzowego w okresie od dnia ....................... do dnia
+.............................., do łącznej kwoty .................................. PLN (słownie złotych: ..................................
+............................................................................................................................................................................).
+1.2. Zabezpieczenie akcyzowe złożone w formie niniejszej gwarancji obejmuje również zobowiązania
+podatkowe podmiotu wysyłającego, innego niż podatnik, powstałe lub mogące powstać z tytułu
+przemieszczania wyrobów akcyzowych, o którym mowa w art. 63 ust. 4 ustawy z dnia 6 grudnia 2008 r. o
+podatku akcyzowym, w okresie, o którym mowa w pkt 1.1, w przypadku gdy podatnik działa w charakterze
+podmiotu odbierającego, o którym mowa w art. 63 ust. 4 tej ustawy.**
+1.3. Zabezpieczenie generalne złożone zgodnie z art. 65 ust. 1a pkt 2 ustawy z dnia 6 grudnia 2008 r. o
+podatku akcyzowym w formie niniejszej gwarancji przez przewoźnika lub spedytora, o którym mowa w pkt
+IV, obejmuje zobowiązania podatkowe powstałe lub mogące powstać w stosunku do przemieszczanych
+przez tego przewoźnika lub spedytora, z zastosowaniem procedury zawieszania poboru akcyzy, zgodnie z
+art. 65 ust. 1a pkt 2 ustawy z dnia 6 grudnia 2008 r. o podatku akcyzowym, wyrobów akcyzowych
+podmiotów obowiązanych do złożenia zabezpieczenia akcyzowego, o których mowa w pkt III.***
+
+Dziennik Ustaw
+
+Poz. 378
+str. 2
+
+2. Gwarant zobowiązuje się do zapłacenia solidarnie z podmiotami, o których mowa w pkt III, ich
+następcami prawnymi oraz osobą, której udzielił niniejszej gwarancji złożonej przez tę osobę jako
+zabezpieczenie akcyzowe zamiast tych podmiotów lub łącznie z tymi podmiotami, bezwarunkowo i
+nieodwołalnie, na każde wezwanie beneficjenta gwarancji, zabezpieczonej kwoty zobowiązań podatkowych,
+o których mowa w pkt 1.1, 1.2* i 1.3*, wraz z odsetkami za zwłokę, jeżeli jej zapłacenie stanie się
+wymagalne.
+3. Odpowiedzialność gwaranta z tytułu niniejszej gwarancji wygasa z dniem, w którym zobowiązania
+podatkowe określone w pkt 1.1, 1.2* i 1.3* wygasną lub nie będą mogły już powstać.
+4.1. Gwarant dokona zapłaty zabezpieczonej kwoty zobowiązania podatkowego na pierwsze pisemne
+wezwanie beneficjenta gwarancji złożone w okresie trwania odpowiedzialności gwaranta z tytułu niniejszej
+gwarancji. Wezwanie powinno być podpisane przez beneficjenta gwarancji lub osoby przez niego
+upoważnione, przy czym do wezwania powinna być załączona uwierzytelniona urzędowo kopia tego
+upoważnienia.
+4.2. Wezwanie, o którym mowa w pkt 4.1, powinno także zawierać oświadczenie beneficjenta gwarancji, że
+zapłacenie żądanych kwot stało się wymagalne.
+5. W sprawach nieuregulowanych w niniejszej gwarancji mają zastosowanie przepisy ustawy z dnia 6
+grudnia 2008 r. o podatku akcyzowym, ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz.U. z
+2017 r. poz. 201), ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2016 r. poz. 380, z późn.
+zm.) oraz ustawy z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (Dz. U. poz.
+1844, z późn. zm.) – w odniesieniu do gwarancji ubezpieczeniowej lub ustawy z dnia 29 sierpnia 1997 r. –
+Prawo bankowe (Dz. U. z 2016 r. poz. 1988, z późn. zm.) – w odniesieniu do gwarancji bankowej.
+
+Inne postanowienia umowy****:
+
+______________________________________________________________________________
+*Niepotrzebne skreślić.
+**Treść pkt 1.2 należy zawrzeć w treści gwarancji, w przypadku gdy podatnik zamierza działać w
+charakterze podmiotu odbierającego, o którym mowa w art. 63 ust. 4 ustawy z dnia 6 grudnia 2008 r. o
+podatku akcyzowym.
+***Treść pkt 1.3 należy zawrzeć w treści gwarancji, w przypadku gdy gwarancja jest udzielona
+przewoźnikowi lub spedytorowi, celem złożenia jej jako zabezpieczenie generalne, o którym mowa w art. 65
+ust. 1a pkt 2 ustawy z dnia 6 grudnia 2008 r. o podatku akcyzowym.
+****W treści pkt VI należy umieścić w szczególności właściwe klauzule dotyczące ochrony danych
+osobowych, jeżeli są one wymagane na podstawie ustawy z dnia 29 sierpnia 1997 r. o ochronie danych
+osobowych (Dz. U. z 2016 r. poz. 922).
+
+Należy wpisać nazwę naczelnika urzędu skarbowego lub naczelników urzędów skarbowych, właściwych w sprawie złożenia
+zabezpieczenia akcyzowego w formie niniejszej gwarancji.
+Podmiot obowiązany do złożenia zabezpieczenia akcyzowego na podstawie przepisów ustawy z dnia 6 grudnia 2008 r. o podatku
+akcyzowym. W przypadku gwarancji udzielonej przewoźnikowi lub spedytorowi celem jej złożenia jako zabezpieczenie generalne
+dla zagwarantowania pokrycia zobowiązań podatkowych mogących powstać w stosunku do przemieszczanych przez przewoźnika
+lub spedytora, z zastosowaniem procedury zawieszania poboru akcyzy, wyrobów akcyzowych podmiotów obowiązanych do złożenia
+zabezpieczenia akcyzowego, zgodnie z art. 65 ust. 1a pkt 2 ustawy z dnia 6 grudnia 2008 r. o podatku akcyzowym, należy w miejscu
+wykropkowanym wpisać wyrazy „Podmioty obowiązane do złożenia zabezpieczenia akcyzowego, o których mowa w art. 65 ust. 1a
+pkt 2 ustawy z dnia 6 grudnia 2008 r. o podatku akcyzowym.”.
+Podmiot, o którym mowa w art. 63 ust. 3 pkt 1–3 albo art. 65 ust. 1a pkt 2 ustawy z dnia 6 grudnia 2008 r. o podatku akcyzowym.
+
+Dziennik Ustaw
+
+Poz. 378
+Załącznik nr 3
+Załącznik nr 3
+
+WZÓR
+WZÓR
+GWARANCJA BANKOWA/UBEZPIECZENIOWA*
+składana jako zabezpieczenie akcyzowe
+dla zagwarantowania pokrycia zobowiązania podatkowego i opłaty paliwowej
+nr ..........................................................
+z dnia ...................................................
+I. Gwarant:
+
+....................................................................................................................................................................
+(nazwa i adres siedziby banku/zakładu ubezpieczeń* udzielającego gwarancji)
+....................................................................................................................................................................
+
+....................................................................................................................................................................
+(nazwa i adres siedziby oddziału banku/zakładu ubezpieczeń* udzielającego gwarancji)
+
+....................................................................................................................................................................
+
+reprezentowany przez:
+1) ..............................................................................................................................................................
+(imię i nazwisko osoby reprezentującej gwaranta)
+.................................................................................................................................................................. ,
+(tytuł reprezentacji i upoważnienie do reprezentowania gwaranta)
+
+2) ..............................................................................................................................................................
+(imię i nazwisko osoby reprezentującej gwaranta)
+.................................................................................................................................................................. .
+(tytuł reprezentacji i upoważnienie do reprezentowania gwaranta)
+
+II. Beneficjentem gwarancji jest Skarb Państwa reprezentowany przez1):
+....................................................................................................................................................................
+
+III. Podatnik : ...................................................................................................................................................................
+(imię i nazwisko lub nazwa podatnika2))
+....................................................................................................................................................................
+(adres miejsca zamieszkania lub adres siedziby podatnika2))
+
+IV. Podmiot składający zabezpieczenie akcyzowe:
+....................................................................................................................................................................
+(imię i nazwisko lub nazwa podatnika albo imię i nazwisko lub nazwa podmiotu3))
+....................................................................................................................................................................
+(adres miejsca zamieszkania lub adres siedziby odpowiednio podatnika albo podmiotu)
+
+V. 1. Niniejsza gwarancja jest udzielona przez gwaranta celem złożenia jej jako zabezpieczenie akcyzowe, o
+którym mowa w ustawie z dnia 6 grudnia 2008 r. o podatku akcyzowym (Dz. U. z 2017 r. poz. 43 i 60), dla
+pokrycia zobowiązania podatkowego z tytułu akcyzy oraz opłaty paliwowej, których obowiązek zapłaty
+przez podatnika powstał lub może powstać, w kwocie ............................................... PLN (słownie
+złotych:
+.................................................................................................................................................),
+z tytułu 4):
+......................................................................................................................................................
+...............................................................................................................................................................................
+2. Gwarant zobowiązuje się do zapłacenia solidarnie z podatnikiem, jego następcami prawnymi oraz osobą,
+której udzielił niniejszej gwarancji złożonej przez tę osobę jako zabezpieczenie akcyzowe zamiast podatnika
+lub łącznie z podatnikiem, bezwarunkowo i nieodwołalnie, na każde wezwanie beneficjenta gwarancji,
+zabezpieczonej kwoty zobowiązania podatkowego lub opłaty paliwowej, o których mowa w pkt 1, wraz z
+odsetkami za zwłokę, jeżeli jej zapłacenie stanie się wymagalne.
+3. Odpowiedzialność gwaranta z tytułu niniejszej gwarancji wygasa z dniem, w którym zobowiązanie
+podatkowe oraz obowiązek zapłaty opłaty paliwowej, określone w pkt 1, wygasną lub nie będą mogły już
+powstać.
+
+Dziennik Ustaw
+
+Poz. 378
+str. 2
+
+4.1. Gwarant dokona zapłaty zabezpieczonej kwoty zobowiązania podatkowego lub opłaty paliwowej na
+pierwsze pisemne wezwanie beneficjenta gwarancji złożone w okresie trwania odpowiedzialności gwaranta z
+tytułu niniejszej gwarancji. Wezwanie powinno być podpisane przez beneficjenta gwarancji lub osoby przez
+niego upoważnione, przy czym do wezwania powinna być załączona uwierzytelniona urzędowo kopia
+upoważnienia.
+4.2. Wezwanie, o którym mowa w pkt 4.1, powinno także zawierać oświadczenie beneficjenta gwarancji, że
+zapłacenie żądanych kwot stało się wymagalne.
+5. W sprawach nieuregulowanych w niniejszej gwarancji mają zastosowanie przepisy ustawy z dnia 6
+grudnia 2008 r. o podatku akcyzowym, ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz.U. z
+2017 r. poz. 201), ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2016 r. poz. 380, z późn.
+zm.) oraz ustawy z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (Dz. U. poz.
+1844, z późn. zm. ) – w odniesieniu do gwarancji ubezpieczeniowej lub ustawy z dnia 29 sierpnia 1997 r. –
+Prawo bankowe (Dz. U. z 2016 r. poz. 1988, z późn. zm.) – w odniesieniu do gwarancji bankowej.
+
+Inne postanowienia umowy**:
+
+______________________________________________________________________________
+*Niepotrzebne skreślić.
+**W treści pkt VI należy umieścić w szczególności właściwe klauzule dotyczące ochrony danych
+osobowych, jeżeli są one wymagane na podstawie ustawy z dnia 29 sierpnia 1997 r. o ochronie danych
+osobowych (Dz. U. z 2016 r. poz. 922).
+
+Należy wpisać nazwę naczelnika urzędu skarbowego właściwego w sprawie złożenia zabezpieczenia akcyzowego w
+formie niniejszej gwarancji.
+Podmiot obowiązany do złożenia zabezpieczenia akcyzowego na podstawie przepisów ustawy z dnia 6 grudnia 2008
+r. o podatku akcyzowym.
+Podmiot, o którym mowa w art. 63 ust. 3 pkt 1–3 ustawy z dnia 6 grudnia 2008 r. o podatku akcyzowym.
+Wpisać właściwy tytuł:
+– nabycia wewnątrzwspólnotowego przez podatnika, któremu wydano zezwolenie na jednorazowe nabycie wyrobów
+akcyzowych jako zarejestrowany odbiorca, następujących wyrobów akcyzowych w procedurze zawieszenia poboru
+akcyzy (wymienić wyroby),
+– nabycia wewnątrzwspólnotowego przez podatnika, na potrzeby wykonywanej działalności gospodarczej na
+terytorium kraju, następujących wyrobów akcyzowych z akcyzą zapłaconą na terytorium państwa członkowskiego
+(wymienić wyroby),
+– nabycia wewnątrzwspólnotowego przez osobę fizyczną za pośrednictwem podatnika, jako przedstawiciela
+podatkowego, następujących wyrobów akcyzowych z akcyzą zapłaconą na terytorium państwa członkowskiego
+(wymienić wyroby).
+
+Dziennik Ustaw
+
+Poz. 378
+Załącznik nr 4
+Załącznik nr 4
+
+WZÓR
+WZÓR
+GWARANCJA BANKOWA/UBEZPIECZENIOWA*
+składana jako zabezpieczenie akcyzowe
+dla zagwarantowania pokrycia wielu zobowiązań podatkowych i opłat paliwowych
+nr ......................... ..............................
+z dnia ...................................................
+I. Gwarant:
+
+....................................................................................................................................................................
+(nazwa i adres siedziby banku/zakładu ubezpieczeń* udzielającego gwarancji)
+
+....................................................................................................................................................................
+....................................................................................................................................................................
+(nazwa i adres siedziby oddziału banku/zakładu ubezpieczeń* udzielającego gwarancji)
+
+....................................................................................................................................................................
+reprezentowany przez:
+1) ..............................................................................................................................................................
+(imię i nazwisko osoby reprezentującej gwaranta)
+.................................................................................................................................................................. ,
+(tytuł reprezentacji i upoważnienie do reprezentowania gwaranta)
+
+2) ..............................................................................................................................................................
+(imię i nazwisko osoby reprezentującej gwaranta)
+
+.................................................................................................................................................................. .
+(tytuł reprezentacji i upoważnienie do reprezentowania gwaranta)
+II. Beneficjentem gwarancji jest Skarb Państwa reprezentowany przez1):
+....................................................................................................................................................................
+
+III. Podatnik : ...................................................................................................................................................................
+(imię i nazwisko lub nazwa podatnika2))
+....................................................................................................................................................................
+(adres miejsca zamieszkania lub adres siedziby podatnika2))
+
+IV. Podmiot składający zabezpieczenie generalne/ryczałtowe:
+....................................................................................................................................................................
+(imię i nazwisko lub nazwa podatnika albo imię i nazwisko lub nazwa podmiotu3))
+....................................................................................................................................................................
+(adres miejsca zamieszkania lub adres siedziby odpowiednio podatnika albo podmiotu)
+
+V. 1.1. Niniejsza gwarancja jest udzielona przez gwaranta celem złożenia jej jako zabezpieczenie
+generalne/ryczałtowe*, o którym mowa w ustawie z dnia 6 grudnia 2008 r. o podatku akcyzowym (Dz. U. z 2017 r.
+poz. 43 i 60), dla pokrycia zobowiązania podatkowego z tytułu akcyzy oraz opłat paliwowych, których obowiązek
+zapłaty przez podmioty, o których mowa w pkt III, powstał lub może powstać w okresie od dnia
+...................................... do dnia .................................., do łącznej kwoty .................................... PLN (słownie złotych:
+.....................................................................................................
+............................................................................................................................................................................).
+1.2. Zabezpieczenie akcyzowe złożone w formie niniejszej gwarancji obejmuje również zobowiązania podatkowe
+podmiotu wysyłającego, innego niż podatnik, powstałe lub mogące powstać z tytułu przemieszczania wyrobów
+akcyzowych, o którym mowa w art. 63 ust. 4 ustawy z dnia 6 grudnia 2008 r. o podatku akcyzowym, oraz opłaty
+paliwowe, do których zapłaty jest lub może być obowiązany ten podmiot z tego tytułu, w okresie, o którym mowa w pkt
+1.1, w przypadku gdy podatnik działa w charakterze podmiotu odbierającego, o którym mowa w art. 63 ust. 4 tej
+ustawy.**
+1.3. Zabezpieczenie generalne złożone zgodnie z art. 65 ust. 1a pkt 2 ustawy z dnia 6 grudnia 2008 r. o podatku
+akcyzowym w formie niniejszej gwarancji przez przewoźnika lub spedytora, o którym mowa w pkt IV, obejmuje
+zobowiązania podatkowe oraz opłaty paliwowe powstałe lub mogące powstać w stosunku do przemieszczanych przez
+tego przewoźnika lub spedytora, z zastosowaniem procedury zawieszania poboru akcyzy, zgodnie z art. 65 ust. 1a pkt 2
+tej ustawy, wyrobów akcyzowych podmiotów obowiązanych do złożenia zabezpieczenia akcyzowego, o których mowa
+w pkt III.***
+
+Dziennik Ustaw
+
+Poz. 378
+
+str. 2
+2. Gwarant zobowiązuje się do zapłacenia solidarnie z podmiotami, o których mowa w pkt III, ich
+następcami prawnymi oraz osobą, której udzielił niniejszej gwarancji złożonej przez tę osobę jako
+zabezpieczenie akcyzowe zamiast tych podmiotów lub łącznie z tymi podmiotami, bezwarunkowo i
+nieodwołalnie, na każde wezwanie beneficjenta gwarancji, zabezpieczonej kwoty zobowiązań podatkowych
+lub opłat paliwowych, o których mowa w pkt 1.1, 1.2* i 1.3*, wraz z odsetkami za zwłokę, jeżeli jej
+zapłacenie stanie się wymagalne.
+3. Odpowiedzialność gwaranta z tytułu niniejszej gwarancji wygasa z dniem, w którym zobowiązania
+podatkowe oraz obowiązek zapłaty opłat paliwowych, określone w pkt 1.1, 1.2* i 1.3*, wygasną lub nie będą
+mogły już powstać.
+4.1. Gwarant dokona zapłaty zabezpieczonej kwoty zobowiązania podatkowego lub opłaty paliwowej na
+pierwsze pisemne wezwanie beneficjenta gwarancji złożone w okresie trwania odpowiedzialności gwaranta z
+tytułu niniejszej gwarancji. Wezwanie powinno być podpisane przez beneficjenta gwarancji lub osoby przez
+niego upoważnione, przy czym do wezwania powinna być załączona uwierzytelniona urzędowo kopia tego
+upoważnienia.
+4.2. Wezwanie, o którym mowa w pkt 4.1, powinno także zawierać oświadczenie beneficjenta gwarancji, że
+zapłacenie żądanych kwot stało się wymagalne.
+5. W sprawach nieuregulowanych w niniejszej gwarancji mają zastosowanie przepisy ustawy z dnia 6
+grudnia 2008 r. o podatku akcyzowym, ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz.U. z
+2017 r. poz. 201), ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2016 r. poz. 380, z
+późn.zm.) oraz ustawy z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (Dz. U.
+poz. 1844, z późn. zm.) – w odniesieniu do gwarancji ubezpieczeniowej lub ustawy z dnia 29 sierpnia 1997
+r. – Prawo bankowe (Dz. U. z 2016 r. poz. 1988, z późn. zm.) – w odniesieniu do gwarancji bankowej.
+
+Inne postanowienia umowy****:
+
+______________________________________________________________________________
+
+*Niepotrzebne skreślić.
+**Treść pkt 1.2 należy zawrzeć w treści gwarancji, w przypadku gdy podatnik zamierza działać w
+charakterze podmiotu odbierającego, o którym mowa w art. 63 ust. 4 ustawy z dnia 6 grudnia 2008 r. o
+podatku akcyzowym.
+***Treść pkt 1.3 należy zawrzeć w treści gwarancji, w przypadku gdy gwarancja jest udzielona
+przewoźnikowi lub spedytorowi, celem złożenia jej jako zabezpieczenie generalne, o którym mowa w art. 65
+ust. 1a pkt 2 ustawy z dnia 6 grudnia 2008 r. o podatku akcyzowym.
+****W treści pkt VI należy umieścić w szczególności właściwe klauzule dotyczące ochrony danych
+osobowych, jeżeli są one wymagane na podstawie ustawy z dnia 29 sierpnia 1997 r. o ochronie danych
+osobowych (Dz. U. z 2016 r. poz. 922).
+
+Należy wpisać nazwę naczelnika urzędu skarbowego lub naczelników urzędów skarbowych, właściwych w sprawie złożenia
+zabezpieczenia akcyzowego w formie niniejszej gwarancji.
+Podmiot obowiązany do złożenia zabezpieczenia akcyzowego na podstawie przepisów ustawy z dnia 6 grudnia 2008 r. o podatku
+akcyzowym. W przypadku gwarancji udzielonej przewoźnikowi lub spedytorowi celem jej złożenia jako zabezpieczenie generalne
+dla zagwarantowania pokrycia zobowiązań podatkowych oraz opłat paliwowych mogących powstać w stosunku do
+przemieszczanych przez przewoźnika lub spedytora, z zastosowaniem procedury zawieszania poboru akcyzy, wyrobów akcyzowych
+podmiotów obowiązanych do złożenia zabezpieczenia akcyzowego, zgodnie z art. 65 ust. 1a pkt 2 ustawy z dnia 6 grudnia 2008 r. o
+podatku akcyzowym, należy w miejscu wykropkowanym wpisać wyrazy „Podmioty obowiązane do złożenia zabezpieczenia
+akcyzowego, o których mowa w art. 65 ust. 1a pkt 2 ustawy z dnia 6 grudnia 2008 r. o podatku akcyzowym.”.
+Podmiot, o którym mowa w art. 63 ust. 3 pkt 1–3 albo art. 65 ust. 1a pkt 2 ustawy z dnia 6 grudnia 2008 r. o podatku akcyzowym.

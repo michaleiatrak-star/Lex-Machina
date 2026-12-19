@@ -1,0 +1,224 @@
+ŹRÓDŁO: Dz.U. 2019 poz. 1022 (ELI DU/2019/1022) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2019/1022/text.pdf
+SHA-256 PDF: f6649772091cd536132b603a40fa8b3dfe9bfb660c34a6510470dd80fa7742ec
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2019/1022; wzory_urzedowe.py sprawdz --online)
+
+Marek Głuch
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 31 maja 2019 r.
+Poz. 1022
+ROZPORZĄDZENIE
+MINISTRA FINANSÓW 1)
+z dnia 30 maja 2019 r.
+w sprawie wzoru dokumentu potwierdzającego wywóz przez nabywcę nowego środka transportu
+z terytorium Rzeczypospolitej Polskiej na terytorium innego państwa członkowskiego
+Na podstawie art. 42 ust. 16 ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług (Dz. U. z 2018 r. poz. 2174,
+z późn. zm.2)) zarządza się, co następuje:
+§ 1. Określa się wzór dokumentu potwierdzającego wywóz przez nabywcę nowego środka transportu z terytorium
+Rzeczypospolitej Polskiej na terytorium innego państwa członkowskiego (VAT-22), stanowiący załącznik do rozporządzenia.
+§ 2. Do dnia 31 grudnia 2019 r. może być stosowany wzór dokumentu potwierdzającego wywóz przez nabywcę nowego
+środka transportu z terytorium Rzeczypospolitej Polskiej na terytorium innego państwa członkowskiego, określony w załączniku do rozporządzenia uchylanego w § 3, z tym że nie jest wymagane opatrzenie dokumentu pieczątką podatnika, nabywcy lub osób ich reprezentujących.
+§ 3. Traci moc rozporządzenie Ministra Finansów z dnia 26 czerwca 2012 r. w sprawie określenia wzoru dokumentu
+potwierdzającego wywóz przez nabywcę nowego środka transportu z terytorium Rzeczypospolitej Polskiej na terytorium
+innego państwa członkowskiego (Dz. U. poz. 767).
+§ 4. Rozporządzenie wchodzi w życie z dniem 1 czerwca 2019 r.
+Minister Finansów: T. Czerwińska
+
+Minister Finansów kieruje działem administracji rządowej – finanse publiczne, na podstawie § 1 ust. 2 pkt 2 rozporządzenia Prezesa
+Rady Ministrów z dnia 10 stycznia 2018 r. w sprawie szczegółowego zakresu działania Ministra Finansów (Dz. U. poz. 92).
+Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2018 r. poz. 2193, 2215, 2244, 2354, 2392 i 2433 oraz
+z 2019 r. poz. 675 i 1018.
+
+Dziennik Ustaw
+
+Poz. 1022
+Załącznik do rozporządzenia Ministra Finansów
+z dnia 30 maja 2019 r. (poz. 1022)
+
+Załącznik do rozporządzenia Ministra Finansów z dnia
+
+2019 r. (poz. ………)
+
+WYPEŁNIAĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+1. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić) podatnika1)
+└────┴────┘
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+VAT-22
+DOKUMENT POTWIERDZAJĄCY WYWÓZ PRZEZ NABYWCĘ
+NOWEGO ŚRODKA TRANSPORTU Z TERYTORIUM RZECZYPOSPOLITEJ POLSKIEJ
+NA TERYTORIUM INNEGO PAŃSTWA CZŁONKOWSKIEGO
+2. Numer dokumentu
+
+Podstawa prawna:
+
+Art. 42 ust. 5 ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług (Dz. U. z 2018 r. poz. 2174, z późn. zm.), zwanej dalej „ustawą”.
+
+A. DANE PODATNIKA
+
+* - dotyczy podatnika niebędącego osobą fizyczną
+
+** - dotyczy podatnika będącego osobą fizyczną
+
+A.1. DANE IDENTYFIKACYJNE
+3. Rodzaj podatnika (zaznaczyć właściwy kwadrat):
+
+ 2. osoba fizyczna
+
+1. podatnik niebędący osobą fizyczną
+4. Nazwa pełna / Nazwisko, pierwsze imię, data urodzenia**
+
+A.2. ADRES SIEDZIBY* / AKTUALNY ADRES ZAMIESZKANIA**
+6. Województwo
+
+7. Powiat
+
+8. Gmina
+
+9. Ulica
+
+10. Nr domu
+
+12. Kod pocztowy
+
+11. Nr lokalu
+
+13. Miejscowość
+
+B. SZCZEGÓŁY DOTYCZĄCE NOWEGO ŚRODKA TRANSPORTU
+14. Rodzaj nowego środka transportu (zaznaczyć właściwy kwadrat):
+
+5. Kraj
+
+16. Model
+
+ 1. pojazd lądowy  2. jednostka pływająca
+
+ 3. statek powietrzny
+
+15. Marka
+
+17. Typ (dotyczy pojazdu lądowego)
+
+18. Kolor
+
+19. Numer rejestracyjny / znak rozpoznawczy
+20. Numer w poz. 21 dotyczy (zaznaczyć właściwy kwadrat):
+
+ 1. VIN  2. nadwozia
+
+ 3. podwozia
+
+21. Numer VIN / nadwozia / podwozia / ramy (dotyczy pojazdu lądowego)
+23. Numer fabryczny (dotyczy statku powietrznego)
+
+22. Numer kadłuba (dotyczy jednostki pływającej)
+
+ 4. ramy
+
+24. Rok produkcji
+└────┴────┴────┴────┘
+
+25. Data dopuszczenia do użytku
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+28. Data faktury potwierdzającej dostawę
+
+27. Numer faktury potwierdzającej dostawę
+
+26. Przebieg (km) / liczba godzin roboczych
+
+30. Cena nowego środka transportu
+
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+31. VAT niezapłacony w chwili dostawy
+
+29. Data dostawy
+
+C. OŚWIADCZENIE PODATNIKA LUB OSOBY REPREZENTUJĄCEJ PODATNIKA
+
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+Oświadczam, że nowy środek transportu opisany powyżej spełnia wymogi definicji określonej w art. 2 pkt 10 ustawy.
+32. Imię
+
+33. Nazwisko
+
+34. Data wypełnienia (dzień-miesiąc-rok)
+
+35. Podpis podatnika lub osoby reprezentującej podatnika
+
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+1) W przypadku gdy podatnik jest zarejestrowany jako podatnik VAT UE, identyfikator podatkowy (NIP) należy poprzedzić kodem PL.
+
+VAT-22
+
+Dziennik Ustaw
+
+Poz. 1022
+
+WYPEŁNIAĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+D. DANE NABYWCY
+
+* - dotyczy nabywcy niebędącego osobą fizyczną
+
+** - dotyczy nabywcy będącego osobą fizyczną
+
+D.1. DANE IDENTYFIKACYJNE
+
+ 2. osoba fizyczna
+
+1. nabywca niebędący osobą fizyczną
+37. Nazwa pełna / Nazwisko, pierwsze imię, data urodzenia**
+
+36. Rodzaj nabywcy (zaznaczyć właściwy kwadrat):
+
+38. Inne dane identyfikacyjne
+
+D.2. ADRES SIEDZIBY* / AKTUALNY ADRES ZAMIESZKANIA**
+39. Kraj
+
+40. Kod pocztowy
+43. Nr domu
+
+44. Nr lokalu
+
+D.3. INNE DANE
+45. Nazwa państwa przeznaczenia nowego środka transportu, w którym VAT zostanie zapłacony
+
+E. OŚWIADCZENIE NABYWCY LUB OSOBY REPREZENTUJĄCEJ NABYWCĘ
+
+Oświadczam, że zamierzam wywieźć nowy środek transportu opisany w niniejszym dokumencie bez użycia innego środka transportu
+(przewozowego) z terytorium Rzeczypospolitej Polskiej do państwa członkowskiego przeznaczenia dla wywożonego nowego środka
+transportu w ciągu 14 dni od daty dostawy.
+Zobowiązuję się do powiadomienia władz podatkowych w państwie członkowskim przeznaczenia o nabyciu nowego środka transportu
+i zapłaty wszelkich należnych podatków.
+46. Imię
+
+47. Nazwisko
+
+42. Ulica
+
+41. Miejscowość
+
+48. Data wypełnienia (dzień-miesiąc-rok)
+
+49. Podpis nabywcy lub osoby reprezentującej nabywcę
+
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+Pouczenia
+W przypadku przekroczenia terminu, o którym mowa w art. 42 ust. 5 pkt 5 ustawy, nabywca nowego środka transportu jest obowiązany pierwszego
+dnia po upływie tego terminu do zapłaty podatku od dokonanej na jego rzecz dostawy tego środka transportu.
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie podatku na uszczuplenie grozi odpowiedzialność przewidziana w Kodeksie karnym
+skarbowym.
+
+VAT-22

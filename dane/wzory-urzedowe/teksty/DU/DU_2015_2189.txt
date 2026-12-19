@@ -1,0 +1,53 @@
+ŹRÓDŁO: Dz.U. 2015 poz. 2189 (ELI DU/2015/2189) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2015/2189/text.pdf
+SHA-256 PDF: ba693f359328eb40f37528dfc7d0d64617e4e537fafaade4518160237ec11de3
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2015/2189; wzory_urzedowe.py sprawdz --online)
+
+Marek Głuch
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 24 grudnia 2015 r.
+Poz. 2189
+
+RO ZP O R ZĄ D ZE N I E
+
+M INI S TR A F IN AN SÓ W 1)
+z dnia 16 grudnia 2015 r.
+
+w sprawie informacji zamieszczanych we wzorcach umów stosowanych przez zakład ubezpieczeń
+
+Na podstawie art. 17 ust. 3 ustawy z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej
+(Dz. U. poz. 1844) zarządza się, co następuje:
+§ 1. Rozporządzenie określa sposób sporządzania informacji, o których mowa w art. 17 ust. 1 ustawy z dnia
+11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej, zamieszczanych przez zakład ubezpieczeń
+w stosowanych przez siebie wzorcach umów, w szczególności w ogólnych warunkach ubezpieczenia.
+§ 2. 1. Informacje wskazujące, które postanowienia wzorca umowy określają:
+
+przesłanki wypłaty odszkodowania i innych świadczeń lub wartości wykupu ubezpieczenia,
+
+ograniczenia oraz wyłączenia odpowiedzialności zakładu ubezpieczeń uprawniające do odmowy wypłaty odszkodowania i innych świadczeń lub ich obniżenia,
+
+koszty oraz wszelkie inne obciążenia potrącane ze składek ubezpieczeniowych, z aktywów ubezpieczeniowych funduszy kapitałowych lub poprzez umorzenie jednostek uczestnictwa ubezpieczeniowych funduszy kapitałowych,
+
+wartość wykupu ubezpieczenia w poszczególnych okresach trwania ochrony ubezpieczeniowej oraz okres, w którym
+roszczenie o wypłatę wartości wykupu nie przysługuje
+
+‒ sporządza się w odrębnych sekcjach, odpowiadających powyższym punktom, wskazując numer jednostki redakcyjnej
+wzorca, w której zawarte są te postanowienia.
+2. Jeżeli we wzorcu umowy nie występuje którekolwiek z postanowień, o których mowa w ust. 1 pkt 1–4, informację
+sporządza się z pominięciem odpowiadającej mu sekcji.
+§ 3. Informacje, o których mowa w § 2, umieszcza się przed postanowieniami wzorca umowy, w formacie nie mniejszym niż A5 w formie po wydruku, z zachowaniem następujących warunków:
+tekst informacji sporządza się na białym tle, czcionką Times New Roman, Arial lub Tahoma, w kolorze czarnym
+o rozmiarze nie mniejszym niż 12;
+
+ustala się odstępy między wierszami z zastosowaniem interlinii co najmniej 1 wiersza;
+
+tekst informacji sporządza się w jednolitej wielkości.
+§ 4. Rozporządzenie wchodzi w życie z dniem 1 stycznia 2016 r.
+
+Minister Finansów: P. Szałamacha
+
+Minister Finansów kieruje działem administracji rządowej – instytucje finansowe, na podstawie § 1 ust. 2 pkt 3 rozporządzenia
+Prezesa Rady Ministrów z dnia 17 listopada 2015 r. w sprawie szczegółowego zakresu działania Ministra Finansów (Dz. U. poz. 1900).

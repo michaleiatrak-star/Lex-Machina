@@ -1,0 +1,151 @@
+ŹRÓDŁO: Dz.U. 2021 poz. 241 (ELI DU/2021/241) - tekst jednolity; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2021/241/text.pdf
+SHA-256 PDF: 44a2deb8c462e93c1a3296c9ccb6739efed5eb472e8ae42cd831f0823106e99c
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2021/241; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 4 lutego 2021 r.
+Poz. 241
+OBWIESZCZENIE
+MINISTRA ZDROWIA
+z dnia 22 stycznia 2021 r.
+w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Zdrowia w sprawie sposobu wydawania
+i określenia wzoru poświadczenia potwierdzającego prawo do świadczeń opieki zdrowotnej
+1. Na podstawie art. 16 ust. 3 ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych
+aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst rozporządzenia Ministra Zdrowia z dnia 15 grudnia 2004 r. w sprawie sposobu wydawania i określenia wzoru poświadczenia
+potwierdzającego prawo do świadczeń opieki zdrowotnej (Dz. U. poz. 2718), z uwzględnieniem zmian wprowadzonych
+rozporządzeniem Ministra Zdrowia z dnia 23 września 2019 r. zmieniającym rozporządzenie w sprawie sposobu wydawania
+i określenia wzoru poświadczenia potwierdzającego prawo do świadczeń opieki zdrowotnej (Dz. U. poz. 1896).
+2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity rozporządzenia nie obejmuje § 2 i § 3 rozporządzenia Ministra Zdrowia z dnia 23 września 2019 r. zmieniającego rozporządzenie w sprawie sposobu wydawania i określenia wzoru poświadczenia potwierdzającego prawo do świadczeń opieki zdrowotnej (Dz. U. poz. 1896), które stanowią:
+„§ 2. Poświadczenia potwierdzające prawo do świadczeń opieki zdrowotnej na terytorium Rzeczypospolitej Polskiej
+wydane przed dniem wejścia w życie niniejszego rozporządzenia zachowują ważność przez okres przysługiwania
+świadczeń opieki zdrowotnej na terytorium Rzeczypospolitej Polskiej wskazany w poświadczeniu lub do czasu ich
+unieważnienia.
+§ 3. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.”.
+Minister Zdrowia: A. Niedzielski
+
+Dziennik Ustaw
+
+Poz. 241
+Załącznik do obwieszczenia Ministra Zdrowia
+z dnia 22 stycznia 2021 r. (poz. 241)
+
+ROZPORZĄDZENIE
+MINISTRA ZDROWIA 1)
+z dnia 15 grudnia 2004 r.
+w sprawie sposobu wydawania i określenia wzoru poświadczenia potwierdzającego prawo
+do świadczeń opieki zdrowotnej
+Na podstawie art. 52 ust. 3 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (Dz. U. z 2020 r. poz. 1398, z późn. zm.2)) zarządza się, co następuje:
+§ 1. Rozporządzenie określa:
+
+sposób wydawania poświadczenia potwierdzającego prawo do świadczeń opieki zdrowotnej na terytorium Rzeczypospolitej Polskiej, zwanego dalej „poświadczeniem”;
+
+wzór poświadczenia.
+
+§ 2. 1. Poświadczenie, zaopatrzone w numer, wydaje właściwy ze względu na miejsce zamieszkania lub pobytu osoby
+uprawnionej do świadczeń opieki zdrowotnej oddział wojewódzki Narodowego Funduszu Zdrowia, na wniosek osoby
+uprawnionej do świadczeń opieki zdrowotnej na podstawie przepisów o koordynacji, nie później niż w terminie 7 dni od
+dnia złożenia wniosku.
+2. Przez złożenie wniosku, o którym mowa w ust. 1, rozumie się przedstawienie zaświadczenia o prawie do świadczeń
+opieki zdrowotnej przysługujących ubezpieczonemu, zgodnie z przepisami o koordynacji, wydanego przez instytucję właściwą w rozumieniu tych przepisów, oraz dowodu osobistego, paszportu lub innego dokumentu, na podstawie którego możliwe jest ustalenie danych osobowych osoby występującej o wydanie poświadczenia.
+§ 3. Wzór poświadczenia stanowi załącznik do rozporządzenia.
+§ 4. Poświadczenia wydane na podstawie poprzednio obowiązujących przepisów zachowują ważność przez okres przysługiwania świadczeń opieki zdrowotnej na terytorium Rzeczypospolitej Polskiej, wskazany w poświadczeniu.
+§ 5. Rozporządzenie wchodzi w życie z dniem 1 stycznia 2005 r.3)
+
+Minister Zdrowia kieruje działem administracji rządowej – zdrowie, na podstawie § 1 ust. 2 rozporządzenia Prezesa Rady Ministrów
+z dnia 27 sierpnia 2020 r. w sprawie szczegółowego zakresu działania Ministra Zdrowia (Dz. U. poz. 1470 i 1541).
+Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2020 r. poz. 1492, 1493, 1578, 1875, 2112, 2345 i 2401
+oraz z 2021 r. poz. 97 i 159.
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Zdrowia z dnia 1 maja 2004 r. w sprawie sposobu wydawania
+i określenia wzoru poświadczenia (Dz. U. poz. 1260).
+
+Dziennik Ustaw
+
+Poz. 241
+Załącznik do rozporządzenia Ministra Zdrowia
+z dnia 15 grudnia 2004 r.4)
+
+Załącznik do rozporządzenia Ministra Zdrowia z dnia 15 grudnia 2004 r.
+WZÓR POŚWIADCZENIA
+
+POTWIERDZAJĄCEGO
+PRAWO DO ŚWIADCZEŃ
+OPIEKI ZDROWOTNEJ
+WZÓR POŚWIADCZENIA
+POTWIERDZAJĄCEGO
+PRAWO DO ŚWIADCZEŃ
+OPIEKI ZDROWOTNEJ
+TERYTORIUM
+RZECZYPOSPOLITEJ
+NA TERYTORIUM RZECZYPOSPOLITEJ POLSKIEJ
+POLSKIEJ
+
+Narodowy Fundusz Zdrowia
+Oddział Wojewódzki w .................................................
+
+POŚWIADCZENIE nr .........................
+
+potwierdzające prawo do świadczeń opieki zdrowotnej na terytorium Rzeczypospolitej Polskiej
+Imiona
+
+Nazwisko(a)
+
+Data urodzenia
+
+......................
+.....................
+....................
+dzień
+miesiąc
+Numer PESEL, a w przypadku gdy osobie uprawnionej do świadczeń opieki zdrowotnej na podstawie przepisów
+o koordynacji nie nadano tego numeru – serię i numer paszportu albo numer identyfikacyjny innego dokumentu,
+na podstawie którego możliwe jest ustalenie danych osobowych
+.....................................................................................................................................................................................
+.....................................................................................................................................................................................
+Numer identyfikacyjny zamieszczony na zaświadczeniu
+.....................................................................................................................................................................................
+.....................................................................................................................................................................................
+Adres miejsca zamieszkania
+.....................................................................................................................................................................................
+.....................................................................................................................................................................................
+Adres miejsca zamieszkania lub pobytu na terytorium Rzeczypospolitej Polskiej
+.....................................................................................................................................................................................
+miejscowość
+kod pocztowy
+ulica
+nr domu
+nr lokalu
+Nazwa instytucji zagranicznej, na koszt której będą udzielane świadczenia opieki zdrowotnej
+.....................................................................................................................................................................................
+.....................................................................................................................................................................................
+Zakres świadczeń opieki zdrowotnej przysługujących uprawnionemu w rozumieniu przepisów o koordynacji
+.....................................................................................................................................................................................
+.....................................................................................................................................................................................
+Okres przysługiwania świadczeń opieki zdrowotnej na terytorium Rzeczypospolitej Polskiej
+.....................................................................................................................................................................................
+.....................................................................................................................................................................................
+data
+stanowisko oraz imię i nazwisko osoby wystawiającej dokument
+_______________________________________
+
+* Budowa numeru rejestracyjnego poświadczenia przyjmuje format: numer oddziału/oznaczenie rodzaju dokumentu
+uprawniającego wydanego przez instytucję właściwą (3-znakowe)/rok wydania poświadczenia (dwie ostatnie cyfry)/numer
+kolejny poświadczenia (5-cyfrowy).
+
+Ze zmianami wprowadzonymi przez § 1 rozporządzenia Ministra Zdrowia z dnia 23 września 2019 r. zmieniającego rozporządzenie
+w sprawie
+sposobu wydawania i określenia wzoru poświadczenia potwierdzającego prawo do świadczeń opieki zdrowotnej (Dz. U.
+Ze które
+zmianami
+przez
+§ 1 rozporządzenia
+Ministra Zdrowia z dnia 23 września 2019 r.
+poz. 1896),
+weszłowprowadzonymi
+w życie z dniem 22
+października
+2019 r.
+zmieniającego rozporządzenie w sprawie sposobu wydawania i określenia wzoru poświadczenia potwierdzającego
+prawo do świadczeń opieki zdrowotnej (Dz. U. poz. 1896), które weszło w życie z dniem 22 października 2019 r.

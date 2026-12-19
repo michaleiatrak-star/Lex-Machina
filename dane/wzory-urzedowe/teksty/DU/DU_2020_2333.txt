@@ -1,0 +1,168 @@
+ŹRÓDŁO: Dz.U. 2020 poz. 2333 (ELI DU/2020/2333) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2020/2333/text.pdf
+SHA-256 PDF: 6d57388b79914dda65e2792da07c5d04f7b89a96b7d74f7b8c762cd8340ed5d2
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2020/2333; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 22 grudnia 2020 r.
+Poz. 2333
+ROZPORZĄDZENIE
+MINISTRA FINANSÓW, FUNDUSZY I POLITYKI REGIONALNEJ 1)
+z dnia 18 grudnia 2020 r.
+w sprawie wzoru deklaracji podatkowej o wysokości podatku od sprzedaży detalicznej
+Na podstawie art. 10 ust. 3 ustawy z dnia 6 lipca 2016 r. o podatku od sprzedaży detalicznej (Dz. U. z 2020 r. poz. 1293)
+zarządza się, co następuje:
+§ 1. Określa się wzór deklaracji podatkowej o wysokości podatku od sprzedaży detalicznej (PSD-1), stanowiący
+załącznik do rozporządzenia.
+§ 2. Traci moc rozporządzenie Ministra Finansów z dnia 24 sierpnia 2016 r. w sprawie wzoru deklaracji podatkowej
+o wysokości podatku od sprzedaży detalicznej (Dz. U. poz. 1365).
+§ 3. Rozporządzenie wchodzi w życie z dniem 1 stycznia 2021 r.
+Minister Finansów, Funduszy i Polityki Regionalnej: T. Kościński
+
+Minister Finansów, Funduszy i Polityki Regionalnej kieruje działem administracji rządowej – finanse publiczne, na podstawie § 1
+ust. 2 pkt 2 rozporządzenia Prezesa Rady Ministrów z dnia 6 października 2020 r. w sprawie szczegółowego zakresu działania Ministra Finansów, Funduszy i Polityki Regionalnej (Dz. U. poz. 1719).
+
+Dziennik Ustaw
+
+Poz. 2333
+
+Załącznik do rozporządzenia Ministra Finansów, Funduszy
+i Polityki Regionalnej z dnia 18 grudnia 2020 r. (poz. 2333)
+Załącznik do rozporządzenia Ministra Finansów, Funduszy i Polityki Regionalnej z dnia ........................2020 r. (poz. .......)
+
+POLTAX
+
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE W YPEŁNIA URZĄD SKARBOWY. W YPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB
+NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+
+1. Identyfikator podatkowy NIP podatnika
+
+2. Nr dokumentu
+
+3. Status
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+PSD-1
+
+DEKLARACJA O WYSOKOŚCI PODATKU OD SPRZEDAŻY DETALICZNEJ
+
+Podstawa prawna:
+Składający:
+Termin składania:
+Miejsce składania:
+
+4. Miesiąc
+
+5. Rok
+
+└────┴────┴────┴────┘
+
+└────┴────┘
+
+Art. 10 ust. 1 ustawy z dnia 6 lipca 2016 r. o podatku od sprzedaży detalicznej (Dz. U. z 2020 r. poz. 1293), zwanej dalej
+ustawą”.
+Podatnicy, o których mowa w art. 4 ustawy.
+Do 25. dnia miesiąca następującego po miesiącu, którego dotyczy podatek (art. 10 ust. 1 ustawy).
+Urząd skarbowy.1)
+
+A. MIEJSCE I CEL SKŁADANIA DEKLARACJI
+6. Urząd skarbowy, do którego jest adresowana deklaracja
+
+7. Cel złożenia formularza (zaznaczyć właściwy kwadrat):
+
+1. złożenie deklaracji
+B. DANE IDENTYFIKACYJNE PODATNIKA
+* - dotyczy podmiotu niebędącego osobą fizyczną
+
+8. Rodzaj podatnika (zaznaczyć właściwy kwadrat):
+
+2. korekta deklaracji2)
+
+** - dotyczy podmiotu będącego osobą fizyczną
+
+ 2. osoba fizyczna
+
+1. podatnik niebędący osobą fizyczną
+9. Nazwa pełna* / Nazwisko, pierwsze imię, data urodzenia**
+
+C. OBLICZENIE PODATKU
+C.1. USTALENIE PRZYCHODU
+Przychód
+osiągnięty w
+danym miesiącu
+(nie obejmuje
+należnego podatku
+od towarów i usług)
+
+ustalony na podstawie wielkości sprzedaży zaewidencjonowanej przy użyciu kasy rejestrującej
+
+ustalony na podstawie wielkości sprzedaży niezaewidencjonowanej przy użyciu kasy rejestrującej
+(zgodnie ze zwolnieniem określonym w przepisach wydanych na podstawie art. 111 ust. 8 i art. 145a
+ust. 17 ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług (Dz. U. z 2020 r. poz. 106, z późn. zm.))
+
+Razem
+
+Suma kwot z poz. 10 i 11.
+
+C.2. ZMNIEJSZENIE PRZYCHODU
+
+Kwota wypłacona w danym miesiącu z tytułu zwrotu towarów po odliczeniu podatku od towarów i usług
+
+C.3. PODSTAWA OPODATKOWANIA
+Nadwyżka przychodu osiągniętego w danym miesiącu ponad kwotę 17 000 000 zł (po zaokrągleniu do pełnych zł)
+
+Różnica między kwotą z poz. 12 i kwotą z poz. 13, pomniejszona o kwotę 17 000 000 zł.
+
+Podstawa opodatkowania
+Nieprzekraczająca kwoty 170 000 000 zł
+Kwota z poz. 14, jeżeli nie przekracza kwoty 170 000 000 zł.
+W pozostałych przypadkach należy wpisać kwotę 170 000 000 zł.
+Przekraczająca kwotę 170 000 000 zł
+
+Stawka
+
+Różnica między kwotą z poz. 14 i kwotą 170 000 000 zł.
+
+0,8%
+1,4%
+
+D. PODATEK DO ZAPŁATY
+
+Podatek należny (po zaokrągleniu do pełnych zł)
+
+Podatek
+
+Suma kwot z poz. 16 i 18.
+
+E. PODPIS PODATNIKA LUB OSOBY REPREZENTUJĄCEJ PODATNIKA
+20. Imię
+
+21. Nazwisko
+
+22. Data wypełnienia (dzień – miesiąc – rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+23. Podpis podatnika lub osoby reprezentującej podatnika
+
+Objaśnienia
+
+1) Ilekroć w deklaracji jest mowa o urzędzie skarbowym, w tym urzędzie skarbowym, do którego adresowana jest deklaracja – oznacza to urząd
+
+skarbowy, przy pomocy którego właściwy dla podatnika naczelnik urzędu skarbowego wykonuje swoje zadania, zgodnie z art. 11 ustawy.
+
+2) Zgodnie z art. 81 albo art. 81b § 1a ustawy z dnia 29 sierpnia 1997 r. - Ordynacja podatkowa (Dz. U. z 2020 r. poz. 1325, z późn. zm.). W
+
+przypadku korekty, o której mowa w art. 81b § 1a ustawy z dnia 29 sierpnia 1997 r. - Ordynacja podatkowa, korektę składa się wraz z
+uzasadnieniem przyczyn korekty.
+Pouczenia
+W przypadku niewpłacenia w obowiązującym terminie podatku z poz. 19 lub wpłacenia go w niepełnej wysokości niniejsza deklaracja stanowi
+podstawę do wystawienia tytułu wykonawczego zgodnie z art. 3a § 1 pkt 1 ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym
+w administracji (Dz. U. z 2020 r. poz. 1427, z późn. zm.).
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie na uszczuplenie podatku grozi odpowiedzialność przewidziana w Kodeksie karnym
+skarbowym.
+
+PSD-1(2)

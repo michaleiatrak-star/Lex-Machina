@@ -2,7 +2,8 @@
 0934d4b40c7e9dfbc7672fac4452b1eabe019092f8f1aa13c7548b3df72a56d5  ./MAPA-AKTOW.md
 687e3e36469ed053dad761ac32adaaf36eec02dfa06025f7fa1c1e7077d4bf94  ./MAPA-POKRYCIA.md
 5bb12ce059b79b514a3d11ba63efd201748c8e3a064a8f97bf576eace6a83782  ./PORTABILITY-MANIFEST.md
-2baeed8035628463ee380ebbf4b8a8b9a4bc77c499764a50464d93698a9ff9ad  ./SKILL.md
+75445b8ce424c728c3c574ea69e8a04e90e457dde110c5b6a1d8e770978d372b  ./SKILL.md
+dfbd82b2f3718b3eba676744377bc605b44deb9cbe2e613da76bba1e41606489  ./WZORY-URZEDOWE.md
 5681f9c71bd5ec9f182f0618b4a75d9711a50f1d57cb6788f5a98b5b4603e99b  ./agents/openai.yaml
 d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6  ./assets/icon.svg
 96a5f51eaeaed56814f91e4525edd08440277e634efa919760149fe754d3553b  ./modules/mod-JST-ustroj-samorzad-gminny-powiatowy-wojewodztwa.md
@@ -27,4 +28,4 @@ c20f1b30f759e2fd4341c3e1e3af3d334a829a2a6f1f7ab0c46bbbf11c173515  ./modules/mod-
 c696ebca2294cd3bc288feed9186cb1c5a2bd43a3e3be46c5c0f3fe0e4b46f7a  ./modules/mod-ustawa-zarzadzanie-kryzysowe.md
 83dcb93286a7e38822992025adf37941630f38867bc400af7fb98027651f78c3  ./modules/mod-wojewoda-administracja-rzadowa-current-state-COV.md
 525d5423adb340d7210d66f64c5d49803087b71c9182f2a3af548f4f88ed65a6  ./modules/mod-zwiazki-metropolitalne.md
-eac0782f766d6be460f8f95f3251fc41fa9f26a5ef44b7a2aaee08332563f095  ./references/CHANGELOG.md
+833c10243ca3e4ef5f0be197595a05697cddcb5f7622a0e7e2b4f472383d5f3c  ./references/CHANGELOG.md

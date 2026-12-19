@@ -1,0 +1,514 @@
+#!/usr/bin/env python3
+"""Zbiory wzorów urzędowych (JUR:wzory-urzedowe): budowa, kontrola aktualności, aktualizacja.
+
+Zbiory:
+  DU    - wzory z rozporządzeń w Dzienniku Ustaw (ELI, RZĄD 1): rejestr/DU.json + teksty/DU/*.txt
+  ZUS, KRUS, KAS, MS, BIZNES, EJUSTICE - wzory publikowane przez urzędy: rejestr/<ZRODLO>.json
+      + teksty/<ZRODLO>/*.txt (crawlery: scripts/wzory/crawl_*.py, tryb --sprawdz)
+
+Polecenia:
+  sprawdz [--online] [--strict] [--zrodla DU,ZUS,...]
+      offline: kopie tekstowe istnieją i mają sumę z rejestru, wpisy kompletne, wiek sprawdzenia
+               (> MAX_WIEK dni = PRZETERMINOWANY: ostrzeżenie, nie blokada);
+      --online: DU - odcisk każdego aktu z ELI (status, t.j., zmiany, uchylenia) i nowe akty ze
+               wzorami opublikowane po dacie rejestru; urzędy - crawler --sprawdz.
+      Kod wyjścia: 1 tylko przy uszkodzeniu kopii (offline) albo, z --strict, przy zmianie wzoru.
+  buduj-du [--od RRRR-MM-DD] - pełna budowa zbioru DU z ELI (wyszukiwanie, metryki, PDF, teksty)
+  aktualizuj-du               - przebudowa wpisów DU, których odcisk w ELI się zmienił, i dodanie nowych
+
+Bez zależności spoza biblioteki standardowej; tekst z PDF: pdftotext (poppler).
+"""
+from __future__ import annotations
+
+import argparse
+import concurrent.futures as cf
+import datetime as dt
+import glob
+import hashlib
+import json
+import os
+import re
+import subprocess
+import sys
+import time
+import urllib.parse
+import urllib.request
+from collections import Counter
+
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
+# Rejestry (metryka, proweniencja, odcisk zmian) w pakiecie jurysdykcji: osiągalne kluczem JUR:wzory-urzedowe.
+ZBIOR = os.path.join(ROOT, "prawo-polskie-moduly-v1", "krajowe", "wzory-urzedowe")
+# Kopie tekstów poza paczką skilli (limit 200 plików na skill, T41): katalog repozytorium albo LEX_WZORY_KOPIE.
+# Aplikacja trzyma własne kopie: indeks prawa pobiera akty z WZORY-URZEDOWE.md dziedzin i sprawdza je codziennie.
+KOPIE = os.environ.get("LEX_WZORY_KOPIE") or os.path.join(ROOT, "..", "dane", "wzory-urzedowe")
+ELI = "https://api.sejm.gov.pl/eli/acts"
+UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) lex-wzory"}
+MAX_WIEK = 31          # dni od ostatniego sprawdzenia online, po których wpis jest PRZETERMINOWANY
+MAX_TEKST = 600_000    # bajtów kopii tekstowej; większe akty (formularze statystyczne) tylko przez ELI
+DZIS = dt.date.today().isoformat()
+URZEDY = ("ZUS", "KRUS", "KAS", "MS", "BIZNES", "EJUSTICE")
+
+# ── klasyfikacja ────────────────────────────────────────────────────────────────────────────
+# Rodzaj wzoru z tytułu rozporządzenia (po „w sprawie”): dokument składany przez stronę, dokument
+# wydawany przez organ, nie-dokument (odznaki, mundury, znaki, tablice, stroje) albo inny.
+NIEDOK = (r"ubior|wzorcowani|wzorcow\w* (?:medycz|procedur)|stroju|strój|znaku|znak |tablic|łańcuch|stempl|"
+          r"środków identyfikacji|oznakowani|etykiet|wzorcow|znak\w* graficzn|tablicy informując|napisów informując|"
+          r"stawek uposażenia|odznak|mundur|umundurowani|dystynkc|oznak\w* (?:stopni|rozpoznawcz|służbow)|sztandar|"
+          r"flag|pieczęci|insygni|szpad|biret|wzorów? (?:medal|krzyż|orderu)|barw|godła|kokard|proporc|gwiazd")
+ORGAN = (r"tytułów wykonawczych|wyjaśnień|metryki|dokumentacji|orzeczeni|przepustk|dyplom|pozwoleni|książek|planu|"
+         r"upoważnień|skierowani|nalepk|dokumentu podróży|pouczeń|arkusz|kwestionariusz|zarządzeni|zgod\w* przewozow|"
+         r"wzor\w* dokument|prawo wykonywania zawodu|kart\w* (?:tożsamości|parkingow|audyt)|legitymacj|zaświadcze|"
+         r"decyzji|protokoł|postanowie|kart[yi] |karty$|dowodu|paszport|świadectw|licencj|zezwole|certyfikat|pouczeni|"
+         r"mandat|nakaz|wezwani|upoważnieni|identyfikator|książeczk|książki|dziennik|rejestr|ewidencj|"
+         r"zawiadomienia o (?:nałożeniu|wszczęciu)|tytułu wykonawczego|odpis|wyciąg|kwit|pokwitowani")
+STRONA = (r"umowy|kontraktu|wzorców|gwarancj|zamówieni|zestawieni|wniosk|deklaracj|zgłosze|zeznani|informacj|"
+          r"oświadcze|zawiadomie|sprawozda|formularz|skarg|pełnomocnictw|podani|ofert|raport|wykaz|rozlicze|"
+          r"zapotrzebowani|odwoła|zażale|zapytani")
+
+
+def rodzaj(tytul: str) -> str:
+    s = tytul.split(" w sprawie ", 1)[-1]
+    if not re.search(r"wzor", re.sub(r"wzor\w* (?:użytkow|przemysłow|zdobnicz)\w*", "", s), re.I) and not re.search(r"formularz", s, re.I):
+        return "nie-dokument"
+    if re.search(NIEDOK, s, re.I) and not re.search(r"wniosk|deklaracj|zgłosze", s, re.I):
+        return "nie-dokument"
+    a, b = re.search(STRONA, s, re.I), re.search(ORGAN, s, re.I)
+    if a and (not b or a.start() <= b.start()):
+        return "strony"
+    return "organu" if b else "inny"
+
+
+# Dziedzina (DR) z ustawy upoważniającej: najpierw przypisania eksperckie dla aktów o największej
+# liczbie wzorów i spraw, potem mapy aktów DR (numery Dz.U. t.j.), potem słowa tytułu ustawy,
+# na końcu organ wydający.
+OVR = {"DU/1997/555": ["dr-03"], "DU/1994/414": ["dr-09"], "DU/1997/602": ["dr-09", "dr-03"], "DU/2013/1650": ["dr-05", "dr-14"],
+       "DU/1964/296": ["dr-02", "dr-12"], "DU/2012/161": ["dr-05"], "DU/2010/1427": ["dr-05"], "DU/2011/151": ["dr-09", "dr-03"],
+       "DU/2014/1741": ["dr-05", "dr-02"], "DU/2000/1118": ["dr-05"], "DU/2014/1822": ["dr-13"], "DU/2010/523": ["dr-03", "dr-13"],
+       "DU/2011/1203": ["dr-04"], "DU/2001/636": ["dr-09"], "DU/2003/1176": ["dr-05", "dr-14"], "DU/1966/151": ["dr-05", "dr-06"],
+       "DU/1997/1027": ["dr-03", "dr-13"], "DU/1998/887": ["dr-04"], "DU/2003/535": ["dr-02"], "DU/2001/1148": ["dr-03"],
+       "DU/1978/130": [], "DU/1992/450": ["dr-01"], "DU/2011/887": ["dr-04", "dr-02"], "DU/1991/31": ["dr-06", "dr-08"],
+       "DU/1982/19": ["dr-04", "dr-10"]}
+KW = [(r"podatk|akcyz|celn|skarbow|opłat\w* (?:skarbow|abonament)|identyfikacji podatników|doradztwie podatkowym|praniu pieniędzy", "dr-06"),
+      (r"Policj|Straży Granicznej|Agencji Bezpieczeństwa|Agencji Wywiadu|Służb\w* Ochrony|Biurze Ochrony|Żandarmerii|wojsk|obronie Ojczyzny|"
+       r"broni i amunicji|informacji niejawnych|Antykorupcyjnym|detektyw|ochronie osób i mienia|materiałach wybuchowych|ratownictwie w górach|"
+       r"powiadamiania ratunkowego", "dr-13"),
+      (r"Służbie Więziennej|Karnym|kryminaln|postępowania karnego|karny wykonawczy|wykroczeń", "dr-03"),
+      (r"emerytal|kombatant|inwalid|weteran|deportowanych|świadczeniach rodzinnych|alimentów|dodatk\w* (?:mieszkaniow|osłonow|węglow)|"
+       r"Karcie Dużej Rodziny|Za życiem|pieczy zastępczej|ubezpieczeń społecznych|ubezpieczeniu zdrowotnym|niepełnosprawn|pracy na morzu|"
+       r"statkach rybackich|pracownik|zatrudnieni|osłonach socjalnych|ekonomii społecznej", "dr-04"),
+      (r"rolni|rynk\w* (?:mleka|rybn|owoców|rolnych)|rybołówstw|rybactw|nasiennictw|paszach|roślin|żywnoś|zdrow|leczni|uzdrowisk|ratownik|"
+       r"leków|farmac|tytoniu|komórek, tkanek|Sanitarnej|felczera|zwierząt|oświatowej|krwi|weterynar", "dr-10"),
+      (r"odpad|morsk|żeglug|transport|drog|tachograf|pojazd|kolejow|lotnicz|energi|paliw|ciepła|ozon|azbest|homologacji|autostrad|statk|"
+       r"prac podwodnych|wodne|lasach|przyrody|zabytk|ekozarządzania|budowlane|planowaniu i zagospodarowaniu|atomowe|dozorze technicznym|"
+       r"przewozie towarów|górnicz", "dr-09"),
+      (r"wybor|referend|inicjatywy ustawodawczej|partiach politycznych|mniejszościach narodowych|odznak|orderach", "dr-01"),
+      (r"księgach wieczystych|zastaw|ubezpieczeniow|fundacj|stowarzysze|spółek handlowych|rachunkowości|obrocie instrumentami|kredyt|"
+       r"zbiórek publicznych|pożytku publicznego|spółdzielni|probiercze|miarach", "dr-02"),
+      (r"cudzoziem|repatri|ewidencji ludności|dowodach osobistych|Karcie Polaka|Schengen|Eurodac|obywatelstwie|aktach stanu cywilnego|"
+       r"paszport|uznawania kwalifikacji|ochrony na terytorium", "dr-05"),
+      (r"tłumacza przysięgłego|sądów|prokurat|komornik|adwokat|radc|notariat|Prokuratorii", "dr-12"),
+      (r"samorządzie (?:powiatowym|województwa|gminnym)|związku metropolitalnym|wójta", "dr-08"),
+      (r"zamówie|funduszy europejskich|Narodowym Planie Rozwoju|Europejskiego Funduszu", "dr-07"),
+      (r"telekomunik|pocztowe|radiofonii|informatyzacji|danych osobowych", "dr-11"),
+      (r"obrocie z zagranicą|strategiczn|dewizowe", "dr-14")]
+ORG = [(r"Finansów|Skarbu|Rozwoju i Finansów", "dr-06"), (r"Sprawiedliwości", "dr-12"), (r"Zdrowia|Rolnictwa|Edukacji|Nauki", "dr-10"),
+       (r"Infrastruktury|Transportu|Klimatu|Środowiska|Gospodarki Morskiej|Budownictwa|Energii|Rozwoju Regionalnego", "dr-09"),
+       (r"Rodziny|Pracy|Polityki Społecznej", "dr-04"), (r"Obrony Narodowej|Koordynatora Służb Specjalnych", "dr-13"),
+       (r"Spraw Wewnętrznych|Administracji", "dr-05"), (r"Cyfryzacji|Krajowej Rady Radiofonii", "dr-11"),
+       (r"Gospodarki|Przedsiębiorczości|Rozwoju|Aktywów", "dr-02"), (r"Kultury|Sportu|Turystyki", "dr-08"), (r"Spraw Zagranicznych", "dr-14")]
+
+
+# ── ELI ───────────────────────────────────────────────────────────────────────────────────────
+def get(url: str, binary: bool = False, tries: int = 4):
+    for i in range(tries):
+        try:
+            data = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=90).read()
+            return data if binary else json.loads(data)
+        except Exception:  # noqa: BLE001 - sieć: ponów z odstępem
+            if i == tries - 1:
+                raise
+            time.sleep(3 + 4 * i)
+
+
+def posord(eli: str):
+    _, y, p = eli.split("/")
+    return int(y), int(p)
+
+
+def odcisk(meta: dict) -> str:
+    r = meta.get("references", {})
+    tj = sorted((x["id"] for x in r.get("Inf. o tekście jednolitym", [])), key=posord)
+    zm = sorted((x["id"] for x in r.get("Akty zmieniające", [])), key=posord)
+    uch = sorted({x["id"] for k in ("Akty uchylające", "Uchylenia wynikające z") for x in r.get(k, [])})
+    return hashlib.sha256(json.dumps([meta.get("status"), meta.get("inForce"), tj, zm, uch], ensure_ascii=False).encode()).hexdigest()[:16]
+
+
+def szukaj_aktow(od: str | None = None) -> list[dict]:
+    """Rozporządzenia ze wzorami w DU (tytuł: wzór/formularz), bez zmieniających; od = data ogłoszenia."""
+    out = {}
+    for fraza in ("wzor", "formularz"):
+        off = 0
+        while True:
+            q = {"publisher": "DU", "title": fraza, "limit": 500, "offset": off}
+            if od:
+                q["dateFrom"] = od
+            else:
+                q["inForce"] = 1
+            d = get(f"{ELI}/search?" + urllib.parse.urlencode(q))
+            for x in d["items"]:
+                out[x["ELI"]] = x
+            off += len(d["items"])
+            if not d["items"] or off >= d.get("totalCount", 0):
+                break
+    return [x for x in out.values() if x["type"] == "Rozporządzenie" and not re.search(r"zmieniające|uchylające", x["title"])
+            and x.get("status") not in ("uchylony", "wygaśnięcie aktu", "akt jednorazowy")]
+
+
+def mapy_dr() -> dict:
+    """Numer Dz.U. (rok/poz) -> licznik DR z map aktów i modułów DR (mapa waży 3, moduł 1)."""
+    refs: dict[str, Counter] = {}
+    for f in glob.glob(os.path.join(ROOT, "dr-*", "MAPA-AKTOW.md")) + glob.glob(os.path.join(ROOT, "dr-*", "modules", "**", "*.md"), recursive=True):
+        dr = os.path.relpath(f, ROOT)[:5]
+        w = 3 if f.endswith("MAPA-AKTOW.md") else 1
+        t = open(f, encoding="utf-8").read()
+        for y, p in re.findall(r"Dz\.\s?U\.\s*(?:z\s*)?(\d{4})\s*(?:r\.\s*)?(?:,\s*)?(?:nr\s*\d+\s*,?\s*)?poz\.\s*(\d+)", t) + re.findall(r"DU/(\d{4})/(\d+)", t):
+            refs.setdefault(f"{y}/{p}", Counter())[dr] += w
+    return refs
+
+
+def dr_ustawy(meta: dict, refs: dict) -> list[str]:
+    if meta["ELI"] in OVR:
+        return OVR[meta["ELI"]]
+    c: Counter = Counter()
+    for i in [meta["ELI"]] + [x["id"] for x in meta.get("references", {}).get("Inf. o tekście jednolitym", [])]:
+        _, y, p = i.split("/")
+        c.update(refs.get(f"{y}/{p}", {}))
+    out = [d for d, _ in c.most_common(2)]
+    name = re.sub(r"^Ustawa z dnia \d+ \S+ \d{4} r\.\s*(-\s*)?", "", meta["title"])
+    for rx, dr in KW:
+        if re.search(rx, name, re.I):
+            out.append(dr)
+            break
+    return list(dict.fromkeys(out))[:2]
+
+
+def dr_wzoru(meta: dict, ustawy: dict) -> list[str]:
+    out: list[str] = []
+    for b in meta.get("references", {}).get("Podstawa prawna", []):
+        out += ustawy.get(b["id"], [])
+    if not out:
+        for rx, dr in KW:
+            if re.search(rx, meta["title"], re.I):
+                out.append(dr)
+                break
+    if not out:
+        m = re.match(r"Rozporządzenie (.+?) z dnia", meta["title"])
+        for rx, dr in ORG:
+            if m and re.search(rx, m.group(1)):
+                out.append(dr)
+                break
+    return list(dict.fromkeys(out))[:2]
+
+
+def tekst_pdf(pdf: bytes) -> str:
+    t = subprocess.run(["pdftotext", "-", "-"], input=pdf, capture_output=True).stdout.decode("utf-8", "replace")
+    lines = [l.rstrip() for l in t.splitlines()]
+    # znak wodny gov.pl i podpis elektroniczny w nagłówku strony
+    lines = [l for l in lines if not re.fullmatch(r"\s*(?:\S{1,3}|Dokument|podpisany przez|Data: .*|\d\d:\d\d:\d\d \S+|.*\.go|v\.p\S*)\s*", l)]
+    return re.sub(r"\n{3,}", "\n\n", "\n".join(lines)).strip() + "\n"
+
+
+def kopia(eli: str, rola: str, wzor: str, cache: str) -> dict:
+    """PDF aktu z ELI -> suma, rozmiar, kopia tekstowa z metryką pochodzenia (bez limitu: pole tekst=None)."""
+    p = os.path.join(cache, eli.replace("/", "_") + ".pdf")
+    if os.path.exists(p):
+        pdf = open(p, "rb").read()
+    else:
+        pdf = get(f"{ELI}/{eli}/text.pdf", binary=True)
+        if pdf[:4] != b"%PDF":
+            raise ValueError(f"{eli}: ELI nie zwróciło PDF")
+        os.makedirs(cache, exist_ok=True)
+        open(p, "wb").write(pdf)
+    h = hashlib.sha256(pdf).hexdigest()
+    url = f"{ELI}/{eli}/text.pdf"
+    wpis = {"eli": eli, "rola": rola, "pdf_url": url, "pdf_sha256": h, "pdf_rozmiar": len(pdf), "tekst": None, "tekst_sha256": None}
+    body = tekst_pdf(pdf)
+    if len(body.encode()) > MAX_TEKST:
+        wpis["uwaga"] = f"kopia tekstowa pominięta (>{MAX_TEKST // 1000} kB) - czytaj PDF z ELI"
+        return wpis
+    _, y, poz = eli.split("/")
+    # Nagłówek zależy tylko od aktu: jeden akt zmieniający kilka wzorów to jeden plik i jedna suma.
+    head = (f"ŹRÓDŁO: Dz.U. {y} poz. {poz} (ELI {eli}) - {rola}; wzory, których dotyczy: rejestr/DU.json\n"
+            f"PDF: {url}\nSHA-256 PDF: {h}\nPOBRANO: {DZIS}\n"
+            f"KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup {eli}; "
+            f"wzory_urzedowe.py sprawdz --online)\n\n")
+    rel = f"teksty/DU/{eli.replace('/', '_')}.txt"
+    data = (head + body).encode()
+    os.makedirs(os.path.join(KOPIE, "teksty", "DU"), exist_ok=True)
+    open(os.path.join(KOPIE, rel), "wb").write(data)
+    wpis.update(tekst=rel, tekst_sha256=hashlib.sha256(data).hexdigest())
+    return wpis
+
+
+def wpis_du(meta: dict, ustawy: dict, cache: str) -> dict:
+    r = meta.get("references", {})
+    tj = sorted((x["id"] for x in r.get("Inf. o tekście jednolitym", [])), key=posord)
+    zm = sorted((x["id"] for x in r.get("Akty zmieniające", [])), key=posord)
+    last = tj[-1] if tj else None
+    po = [z for z in zm if not last or posord(z) > posord(last)]
+    m = re.match(r"Rozporządzenie (.+?) z dnia", meta["title"])
+    wid = "DU:" + meta["ELI"].split("/", 1)[1]
+    e = {"id": wid, "eli": meta["ELI"], "dziennik": meta["displayAddress"], "tytul": meta["title"], "organ": m.group(1) if m else None,
+         "rodzaj": rodzaj(meta["title"]), "dr": dr_wzoru(meta, ustawy), "status": meta.get("status"),
+         "w_mocy_od": meta.get("validFrom") or meta.get("entryIntoForce"),
+         "podstawa": [f'{x["id"]} {x.get("art", "")}'.strip() for x in r.get("Podstawa prawna z art.", [])],
+         "tekst_jednolity": last, "zmiany_po_tj": po, "zmiany": zm,
+         "uchylenia": sorted({x["id"] for k in ("Akty uchylające", "Uchylenia wynikające z") for x in r.get(k, [])}),
+         "isap_url": f'https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id={meta["address"]}',
+         "eli_zmiana": meta.get("changeDate"), "odcisk": odcisk(meta), "sprawdzono": DZIS, "kopie": []}
+    if e["rodzaj"] != "nie-dokument":
+        e["kopie"].append(kopia(last or meta["ELI"], "tekst jednolity" if last else "tekst pierwotny", wid, cache))
+        for z in po:
+            e["kopie"].append(kopia(z, "zmiana po t.j." if last else "zmiana", wid, cache))
+    return e
+
+
+def ustawy_upowazniajace(metas: list[dict]) -> dict:
+    refs = mapy_dr()
+    ids = {b["id"] for m in metas for b in m.get("references", {}).get("Podstawa prawna", [])}
+    with cf.ThreadPoolExecutor(4) as ex:
+        basis = dict(zip(ids, ex.map(lambda i: get(f"{ELI}/{i}"), ids)))
+    return {i: dr_ustawy(b, refs) for i, b in basis.items()}
+
+
+def zapisz_du(rej: list[dict]) -> None:
+    rej.sort(key=lambda x: posord(x["eli"]))
+    os.makedirs(os.path.join(ZBIOR, "rejestr"), exist_ok=True)
+    with open(os.path.join(ZBIOR, "rejestr", "DU.json"), "w", encoding="utf-8") as f:
+        json.dump({"zrodlo": "DU", "wydawca": "Rządowe Centrum Legislacji - Dziennik Ustaw (ELI, api.sejm.gov.pl)",
+                   "zbudowano": DZIS, "wpisy": rej}, f, ensure_ascii=False, indent=1)
+        f.write("\n")
+
+
+def buduj_du(args) -> int:
+    cache = args.cache
+    akty = szukaj_aktow()
+    with cf.ThreadPoolExecutor(4) as ex:
+        metas = list(ex.map(lambda x: get(f"{ELI}/{x['ELI']}"), akty))
+    metas = [m for m in metas if m.get("inForce") == "IN_FORCE"]
+    ustawy = ustawy_upowazniajace(metas)
+    with cf.ThreadPoolExecutor(4) as ex:
+        rej = list(ex.map(lambda m: wpis_du(m, ustawy, cache), metas))
+    zapisz_du(rej)
+    print(f"DU: {len(rej)} wzorów, {sum(len(e['kopie']) for e in rej)} kopii; rodzaje {dict(Counter(e['rodzaj'] for e in rej))}")
+    return 0
+
+
+# ── kontrola ──────────────────────────────────────────────────────────────────────────────────
+def wczytaj(zrodlo: str):
+    p = os.path.join(ZBIOR, "rejestr", f"{zrodlo}.json")
+    if not os.path.exists(p):
+        return None
+    d = json.load(open(p, encoding="utf-8"))
+    return d["wpisy"] if isinstance(d, dict) else d
+
+
+def sprawdz_offline(zrodla: list[str]) -> tuple[list[str], list[str]]:
+    bledy, ostrz = [], []
+    if not os.path.isdir(KOPIE):
+        ostrz.append(f"kopie tekstów niedostępne ({os.path.normpath(KOPIE)}) - kontrola kopii pominięta; tekst wzoru z ELI")
+    for z in zrodla:
+        rej = wczytaj(z)
+        if rej is None:
+            ostrz.append(f"{z}: brak rejestru")
+            continue
+        for e in rej:
+            for k in ("id", "tytul", "sprawdzono" if z == "DU" else "pobrano"):
+                if not e.get(k):
+                    bledy.append(f"{z} {e.get('id')}: brak pola {k}")
+            data = e.get("sprawdzono") or e.get("pobrano")
+            try:
+                wiek = (dt.date.today() - dt.date.fromisoformat(data)).days
+            except (TypeError, ValueError):
+                wiek = 10 ** 6
+            if wiek > MAX_WIEK:
+                ostrz.append(f"{z} {e['id']}: PRZETERMINOWANY - sprawdzono {data} ({wiek} dni); uruchom sprawdz --online")
+            kopie = e.get("kopie") if z == "DU" else [{"tekst": e.get("tekst"), "tekst_sha256": e.get("tekst_sha256")}]
+            for k in kopie or [] if os.path.isdir(KOPIE) else []:
+                if not k.get("tekst"):
+                    continue
+                p = os.path.join(KOPIE, k["tekst"])
+                if not os.path.exists(p):
+                    bledy.append(f"{z} {e['id']}: brak kopii {k['tekst']}")
+                elif k.get("tekst_sha256") and hashlib.sha256(open(p, "rb").read()).hexdigest() != k["tekst_sha256"]:
+                    bledy.append(f"{z} {e['id']}: kopia {k['tekst']} różni się od rejestru (suma SHA-256)")
+    return bledy, ostrz
+
+
+def sprawdz_du_online(rej: list[dict], od: str) -> list[tuple[str, str]]:
+    def jeden(e):
+        try:
+            m = get(f"{ELI}/{e['eli']}")
+        except Exception as x:  # noqa: BLE001
+            return e["id"], f"NIEDOSTĘPNY ({x.__class__.__name__}) - sprawdź ręcznie isap_lookup"
+        if m.get("inForce") != "IN_FORCE":
+            return e["id"], f"UCHYLONY/NIEOBOWIĄZUJĄCY: status ELI „{m.get('status')}”"
+        if odcisk(m) != e["odcisk"]:
+            r = m.get("references", {})
+            nowe = sorted({x["id"] for x in r.get("Akty zmieniające", [])} - set(e["zmiany"]))
+            tj = [x["id"] for x in r.get("Inf. o tekście jednolitym", [])]
+            nowy_tj = sorted(set(tj) - {e["tekst_jednolity"]} - set()) if tj else []
+            return e["id"], "ZMIENIONY: " + "; ".join(filter(None, [
+                f"nowe akty zmieniające {', '.join(nowe)}" if nowe else "",
+                f"tekst jednolity {max(tj, key=posord)}" if tj and max(tj, key=posord) != e["tekst_jednolity"] else "",
+                f"status {m.get('status')}" if m.get("status") != e["status"] else ""])) or "ZMIENIONY: metryka aktu w ELI"
+        return e["id"], "BEZ_ZMIAN"
+    with cf.ThreadPoolExecutor(4) as ex:
+        wyniki = list(ex.map(jeden, rej))
+    znane = {e["eli"] for e in rej}
+    for x in szukaj_aktow(od):
+        if x["ELI"] not in znane:
+            wyniki.append(("DU:" + x["ELI"].split("/", 1)[1], f"NOWY: {x['title'][:160]}"))
+    return wyniki
+
+
+def sprawdz(args) -> int:
+    zrodla = args.zrodla.split(",") if args.zrodla else ["DU", *URZEDY]
+    bledy, ostrz = sprawdz_offline(zrodla)
+    zmiany = []
+    if args.online:
+        for z in zrodla:
+            rej = wczytaj(z)
+            if rej is None:
+                continue
+            if z == "DU":
+                d = json.load(open(os.path.join(ZBIOR, "rejestr", "DU.json"), encoding="utf-8"))
+                for wid, wynik in sprawdz_du_online(rej, d.get("zbudowano", "2026-01-01")):
+                    if wynik != "BEZ_ZMIAN":
+                        zmiany.append(f"DU {wid}: {wynik}")
+            else:
+                skrypt = os.path.join(os.path.dirname(__file__), "wzory", CRAWLER.get(z, ""))
+                if not CRAWLER.get(z) or not os.path.exists(skrypt):
+                    ostrz.append(f"{z}: brak crawlera do kontroli online")
+                    continue
+                out = subprocess.run([sys.executable, skrypt, "--sprawdz", os.path.join(ZBIOR, "rejestr", f"{z}.json")],
+                                     capture_output=True, text=True, timeout=7200)
+                for l in out.stdout.splitlines():
+                    if re.search(r"\b(ZMIENIONY|USUNIĘTY|NOWY)\b", l):
+                        zmiany.append(f"{z} {l.strip()}")
+    for l in bledy:
+        print("BŁĄD", l)
+    for l in ostrz[:200]:
+        print("OSTRZEŻENIE", l)
+    if len(ostrz) > 200:
+        print(f"OSTRZEŻENIE ... i {len(ostrz) - 200} kolejnych")
+    for l in zmiany:
+        print("ZMIANA", l)
+    n = {z: len(wczytaj(z) or []) for z in zrodla}
+    print(f"WYNIK WZORY: wpisów {n}; błędów kopii {len(bledy)}, ostrzeżeń {len(ostrz)}"
+          + (f", zmian wzorów {len(zmiany)}" if args.online else " (kontrola online pominięta)"))
+    if args.raport:
+        json.dump({"data": DZIS, "bledy": bledy, "ostrzezenia": ostrz, "zmiany": zmiany}, open(args.raport, "w"), ensure_ascii=False, indent=1)
+    return 1 if bledy or (args.strict and zmiany) else 0
+
+
+CRAWLER = {"ZUS": "crawl_zus_krus.py", "KRUS": "crawl_zus_krus.py", "KAS": "crawl_kas.py",
+           "MS": "crawl_ms_biznes_ejustice.py", "BIZNES": "crawl_ms_biznes_ejustice.py", "EJUSTICE": "crawl_ms_biznes_ejustice.py"}
+
+
+def aktualizuj_du(args) -> int:
+    d = json.load(open(os.path.join(ZBIOR, "rejestr", "DU.json"), encoding="utf-8"))
+    rej = {e["eli"]: e for e in d["wpisy"]}
+    wyniki = sprawdz_du_online(list(rej.values()), d.get("zbudowano", "2026-01-01"))
+    do = [w for w, r in wyniki if r != "BEZ_ZMIAN"]
+    metas = []
+    for wid in do:
+        eli = "DU/" + wid.split(":", 1)[1]
+        m = get(f"{ELI}/{eli}")
+        if m.get("inForce") != "IN_FORCE":
+            e = rej.pop(eli, None)
+            for k in (e or {}).get("kopie", []):
+                if k.get("tekst") and os.path.exists(os.path.join(KOPIE, k["tekst"])):
+                    os.remove(os.path.join(KOPIE, k["tekst"]))
+            print(f"usunięto {wid} (status {m.get('status')})")
+        else:
+            metas.append(m)
+    ustawy = ustawy_upowazniajace(metas) if metas else {}
+    for m in metas:
+        rej[m["ELI"]] = wpis_du(m, ustawy, args.cache)
+        print(f"odświeżono {m['ELI']}")
+    for e in rej.values():
+        e["sprawdzono"] = DZIS
+    d["wpisy"] = list(rej.values())
+    zapisz_du(d["wpisy"])
+    print(f"DU: zmienionych/nowych {len(metas)}, usuniętych {len(do) - len(metas)}")
+    return 0
+
+
+# ── indeksy dziedzin ─────────────────────────────────────────────────────────────────────────
+POCZ, KON = "<!-- wzory:start -->", "<!-- wzory:koniec -->"
+
+
+def indeksy(args) -> int:
+    """WZORY-URZEDOWE.md każdej dziedziny DR: wzory z rejestru DU (bez nie-dokumentów) i wzory urzędów.
+
+    Odesłanie „Dz.U. R poz. P” w tabeli czyta indeks prawa aplikacji (core-law-index): pobiera akt,
+    trzyma lokalną kopię i sprawdza zmiany codziennie. Treść między znacznikami jest generowana."""
+    rej = wczytaj("DU") or []
+    urz = {z: wczytaj(z) or [] for z in URZEDY}
+    zmienione = 0
+    for d in sorted(x for x in os.listdir(ROOT) if re.match(r"dr-\d\d-", x) and os.path.isfile(os.path.join(ROOT, x, "SKILL.md"))):
+        kod = d[:5]
+        wiersze = []
+        for e in sorted((e for e in rej if kod in e["dr"] and e["rodzaj"] != "nie-dokument"), key=lambda e: e["tytul"]):
+            y, p = e["eli"].split("/")[1:]
+            tj = e.get("tekst_jednolity")
+            ref = f"Dz.U. {tj.split('/')[1]} poz. {tj.split('/')[2]} t.j." if tj else f"Dz.U. {y} poz. {p}"
+            zm = ", ".join(x.split("/", 1)[1] for x in e.get("zmiany_po_tj") or [])
+            tyt = re.sub(r"^Rozporządzenie .+? z dnia \d{1,2} \S+ \d{4} r\. ", "", e["tytul"]).rstrip(".")
+            wiersze.append(f"| {tyt[:220]} | {ref}{'; zm. po t.j.: ' + zm if zm else ''} | {e['rodzaj']} | `{e['id']}` |")
+        u = []
+        for z, lst in urz.items():
+            for e in lst:
+                if kod in (e.get("dr") or []):
+                    u.append(f"| {e.get('symbol') or ''} {e['tytul'][:200]} | {z} | {e.get('strona_url') or ''} | `{e['id']}` |")
+        if not wiersze and not u:
+            continue
+        tresc = [POCZ, "", f"## Wzory urzędowe — {kod.upper()} ({len(wiersze)} z Dz.U., {len(u)} z urzędów)", "",
+                 "Generowane przez `audyt-systemu-v4/scripts/wzory_urzedowe.py indeksy` z rejestrów `JUR:wzory-urzedowe` "
+                 f"(stan {DZIS}). Przed użyciem wzoru sprawdź aktualność: `isap_lookup` aktu (status, zmiany po t.j.) "
+                 "albo `wzory_urzedowe.py sprawdz --online`; wzór zmieniony lub uchylony = ostrzeżenie w odpowiedzi, nie blokada.", ""]
+        if wiersze:
+            tresc += ["| Wzór (rozporządzenie) | Akt | Rodzaj | Rejestr |", "|---|---|---|---|", *wiersze, ""]
+        if u:
+            tresc += ["| Formularz urzędu | Źródło | Strona | Rejestr |", "|---|---|---|---|", *u, ""]
+        tresc.append(KON)
+        plik = os.path.join(ROOT, d, "WZORY-URZEDOWE.md")
+        stary = open(plik, encoding="utf-8").read() if os.path.exists(plik) else f"# {kod.upper()} — wzory urzędowe\n\n{POCZ}\n{KON}\n"
+        nowy = re.sub(re.escape(POCZ) + r".*?" + re.escape(KON), lambda _: "\n".join(tresc), stary, flags=re.S)
+        if nowy != stary:
+            open(plik, "w", encoding="utf-8").write(nowy)
+            zmienione += 1
+        print(f"{d}: {len(wiersze)} wzorów Dz.U., {len(u)} formularzy urzędów")
+    print(f"indeksy: zmienione pliki {zmienione}")
+    return 0
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    sub = ap.add_subparsers(dest="cmd", required=True)
+    s = sub.add_parser("sprawdz")
+    s.add_argument("--online", action="store_true")
+    s.add_argument("--strict", action="store_true")
+    s.add_argument("--zrodla")
+    s.add_argument("--raport")
+    for name in ("buduj-du", "aktualizuj-du"):
+        b = sub.add_parser(name)
+        b.add_argument("--cache", default=os.path.expanduser("~/.cache/lex-wzory/pdf"))
+    sub.add_parser("indeksy")
+    a = ap.parse_args()
+    return {"sprawdz": sprawdz, "buduj-du": buduj_du, "aktualizuj-du": aktualizuj_du, "indeksy": indeksy}[a.cmd](a)
+
+
+if __name__ == "__main__":
+    sys.exit(main())

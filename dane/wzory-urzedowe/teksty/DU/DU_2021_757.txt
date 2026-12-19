@@ -1,0 +1,651 @@
+ŹRÓDŁO: Dz.U. 2021 poz. 757 (ELI DU/2021/757) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2021/757/text.pdf
+SHA-256 PDF: 2b2faeef23f5430ba4383dfd461aa6aaa2a1b11d1c61020f4b10bb5aaad90dbd
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2021/757; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 23 kwietnia 2021 r.
+Poz. 757
+Rozpo R ządzenie
+Minist R a R olnictwa i R ozwoju wsi 1)
+z dnia 9 kwietnia 2021 r.
+w sprawie wzorów świadectw i informacji dotyczących oceny materiału siewnego
+Na podstawie art. 73 ust. 8 ustawy z dnia 9 listopada 2012 r. o nasiennictwie (Dz. U. z 2021 r. poz. 129) zarządza się,
+co następuje:
+§ 1. Określa się:
+
+wzory świadectw oceny materiału siewnego:
+
+świadectw oceny polowej,
+
+świadectwa oceny laboratoryjnej,
+
+świadectwa oceny weryfikacyjnej,
+
+świadectwa oceny cech zewnętrznych
+
+− stanowiące załącznik nr 1 do rozporządzenia;
+
+wzory informacji o dyskwalifikacji materiału siewnego w poszczególnych ocenach, stanowiące załącznik nr 2 do rozporządzenia;
+
+wzór informacji o wynikach badania, stanowiący załącznik nr 3 do rozporządzenia.
+
+§ 2. Traci moc rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 27 listopada 2013 r. w sprawie wzorów świadectw i informacji dotyczących oceny materiału siewnego (Dz. U. z 2019 r. poz. 1301).
+§ 3. Rozporządzenie wchodzi w życie z dniem 1 maja 2021 r.
+Minister Rolnictwa i Rozwoju Wsi: wz. A. Gembicka
+
+Minister Rolnictwa i Rozwoju Wsi kieruje działem administracji rządowej – rolnictwo, na podstawie § 1 ust. 2 pkt 1 rozporządzenia
+Prezesa Rady Ministrów z dnia 6 października 2020 r. w sprawie szczegółowego zakresu działania Ministra Rolnictwa i Rozwoju Wsi
+(Dz. U. poz. 1721 i 1928).
+
+Dziennik Ustaw
+
+Poz. 757
+Załączniki do rozporządzenia Ministra Rolnictwa
+i Rozwoju Wsi z dnia 9 kwietnia 2021 r. (poz. 757)
+
+Załączniki do rozporządzenia Ministra
+Rolnictwa i Rozwoju Wsi
+załącznik nr 1
+z dnia …..2021 r.
+Załącznik nr 1
+
+WZORY ŚWIADECTW OCENY MATERIAŁU SIEWNEGO
+
+WZORY ŚWIADECTW OCENY MATERIAŁU SIEWNEGO
+1. Świadectwo oceny polowej materiału siewnego
+
+str. 1
+
+Dziennik Ustaw
+
+Poz. 757
+
+str. 2
+I. Adnotacje o pobraniu prób do oceny laboratoryjnej materiału siewnego roślin warzywnych
+i rolniczych innych niż sadzeniaki ziemniaka
+data pobrania
+
+numer partii
+masa partii
+w tonach
+pieczęć i podpis
+próbobiorcy
+urzędowego/
+akredytowanego*
+
+II. Adnotacje o dokonanej ocenie cech zewnętrznych sadzeniaków ziemniaka
+data oceny
+
+numer partii
+masa partii
+w tonach
+pieczęć i podpis
+kwalifikatora
+urzędowego/
+akredytowanego*
+
+Informacje dodatkowe:
+
+* Niepotrzebne skreślić.
+
+Dziennik Ustaw
+
+Poz. 757
+
+2. Świadectwo oceny polowej materiału szkółkarskiego
+
+ŚWIADECTWO nr
+
+oceny polowej materiału szkółkarskiego
+ORYGINAŁ
+
+pieczęć wystawiającego świadectwo
+
+KOPIA*
+
+Dostawca:
+imię i nazwisko albo nazwa
+kod pocztowy
+
+miejsce zamieszkania i adres albo siedziba i adres
+
+Położenie szkółki:
+miejscowość, gmina, powiat
+
+Niżej wymieniony materiał szkółkarski został zgłoszony i poddany ocenie polowej
+Wynik oceny
+
+Rodzaj materiału: gatunek, odmiana lub
+podkładka
+
+Wiek
+materiału
+
+Spełnia wymagania dla
+wnioskowanego stopnia kwalifikacji
+kategoria, stopień
+wielkość partii
+kwalifikacji, numer
+(szt./kg)
+pokolenia
+
+Spełnia wymagania dla niższego
+stopnia kwalifikacji
+kategoria, stopień
+kwalifikacji, numer
+pokolenia
+
+wielkość partii
+(szt./kg)
+
+Informacje dodatkowe:
+
+Data zakończenia oceny:
+miejscowość, data wystawienia świadectwa
+
+pieczęć i podpis kwalifikatora urzędowego/akredytowanego*
+
+Otrzymują:
+oryginał – dostawca
+kopię – właściwy ze względu na miejsce położenia plantacji wojewódzki inspektor ochrony roślin i nasiennictwa
+* Niepotrzebne skreślić.
+
+Dziennik Ustaw
+
+3. Świadectwo oceny laboratoryjnej materiału siewnego
+
+Poz. 757
+
+Dziennik Ustaw
+
+Poz. 757
+
+4. Świadectwo oceny weryfikacyjnej sadzeniaków ziemniaka
+
+ŚWIADECTWO nr
+
+oceny weryfikacyjnej sadzeniaków ziemniaka
+ORYGINAŁ
+
+pieczęć wystawiającego świadectwo
+
+KOPIA*
+
+Producent:
+imię i nazwisko albo nazwa
+
+miejsce zamieszkania i adres albo siedziba i adres
+
+kod pocztowy
+
+nazwa powiatu, w którym była położona oceniana plantacja nasienna ziemniaka
+
+identyfikator powiatu
+
+Podmiot zgłaszający:
+imię i nazwisko albo nazwa
+
+miejsce zamieszkania i adres albo siedziba i adres
+
+bulwy ziemniaka odmiany
+wytworzone na plantacji o powierzchni
+
+na polu nr
+
+obsadzonej sadzeniakami z partii nr
+zakwalifikowane w ocenie polowej w stopniu
+świadectwo oceny polowej nr
+poddano ocenie
+
+z dnia
+
+w próbie
+oczkowej*
+
+testem ELISA*
+
+stwierdzono porażenie wirusami ogółem (%)
+
+Wynik oceny
+Badane bulwy spełniają wymagania szczegółowe dla materiału siewnego ziemniaka
+w zakresie porażenia wirusami określone dla stopnia:
+Informacje dodatkowe:
+
+Data zakończenia
+badań:
+
+miejscowość i data wystawienia świadectwa
+
+Otrzymują:
+oryginał – podmiot zgłaszający
+kopię – Główny Inspektor Ochrony Roślin i Nasiennictwa
+
+* Niepotrzebne skreślić.
+
+podpis i pieczątka kierownika pracowni (laboratorium)
+
+uproszczonej*
+
+Dziennik Ustaw
+
+5. Świadectwo oceny cech zewnętrznych sadzeniaków ziemniaka
+
+Poz. 757
+
+Dziennik Ustaw
+
+Poz. 757
+załącznik nr 2
+
+Załącznik nr 2
+WZORY
+INFORMACJI
+O DYSKWALIFIKACJI
+MATERIAŁU
+SIEWNEGO
+W POSZCZEGÓLNYCH
+OCENACH
+WZORY
+INFORMACJI
+O DYSKWALIFIKACJI
+MATERIAŁU
+SIEWNEGO
+W POSZCZEGÓLNYCH
+OCENACH
+
+1. Informacja o dyskwalifikacji materiału siewnego po ocenie polowej
+
+Dziennik Ustaw
+
+Poz. 757
+
+2. Informacja o dyskwalifikacji materiału szkółkarskiego po ocenie polowej
+
+INFORMACJA nr
+
+o dyskwalifikacji materiału szkółkarskiego
+po ocenie polowej
+ORYGINAŁ
+
+pieczęć wystawiającego informację
+
+KOPIA*
+
+Dostawca:
+imię i nazwisko albo nazwa
+
+Położenie szkółki:
+
+kod pocztowy
+
+miejsce zamieszkania i adres albo siedziba i adres
+miejscowość, gmina, powiat
+
+Wynik oceny
+Niżej wymieniony materiał szkółkarski poddany ocenie polowej nie spełnia określonych wymagań
+
+Rodzaj materiału: gatunek, odmiana lub
+podkładka
+
+Wiek
+materiału
+
+Kategoria, stopień
+kwalifikacji, numer
+pokolenia
+
+Wielkość
+partii (szt./kg)
+
+Uwagi
+
+Informacje dodatkowe:
+
+Data zakończenia oceny:
+
+miejscowość, data wystawienia informacji
+
+pieczęć i podpis kwalifikatora urzędowego/akredytowanego*
+
+Otrzymują:
+oryginał – dostawca
+kopię – właściwy ze względu na miejsce położenia plantacji wojewódzki inspektor ochrony roślin i nasiennictwa
+* Niepotrzebne skreślić.
+
+Dziennik Ustaw
+
+– 10 –
+
+Poz. 757
+
+3. Informacja o dyskwalifikacji materiału siewnego po ocenie laboratoryjnej
+
+INFORMACJA nr
+
+o dyskwalifikacji partii materiału siewnego
+po ocenie laboratoryjnej
+
+pieczęć wystawiającego informację
+
+ORYGINAŁ
+Podmiot zgłaszający:
+
+KOPIA*
+
+imię i nazwisko albo nazwa
+miejsce zamieszkania i adres albo siedziba i adres
+
+kod pocztowy
+
+Informacje podane przez podmiot zgłaszający:
+Gatunek
+Odmiana
+Numer partii materiału siewnego
+Masa partii (kg)
+
+Liczba opakowań (szt.)
+
+Świadectwo oceny polowej nr
+
+z dnia
+
+Data pobrania próby
+
+Data wpływu próby
+
+Wyniki badania:
+
+kiełkowanie nasion
+
+czystość nasion
+(% wagowy)
+nasiona
+czyste
+
+inne
+nasiona
+
+(% liczbowy)
+zanieczyszczenia
+
+po dniach
+
+siewki
+normalne
+
+nasiona
+twarde
+
+nasiona
+siewki
+zdrowe nienormalne
+
+nasiona
+martwe
+
+wilgotność nasion
+
+masa
+tysiąca
+nasion
+
+Nasiona innych gatunków roślin:
+
+Informacje dodatkowe:
+
+Wynik oceny
+
+Oceniona partia nie spełnia wymagań szczegółowych określonych dla materiału siewnego
+Data zakończenia badań:
+
+miejscowość i data wystawienia informacji
+
+Otrzymują:
+oryginał – podmiot zgłaszający
+kopię – Główny Inspektor Ochrony Roślin i Nasiennictwa
+** Niepotrzebne skreślić.
+
+podpis i pieczątka kierownika pracowni (laboratorium)
+
+Dziennik Ustaw
+
+– 11 –
+
+Poz. 757
+
+4. Informacja o dyskwalifikacji sadzeniaków ziemniaka po ocenie weryfikacyjnej
+
+INFORMACJA nr
+o dyskwalifikacji sadzeniaków ziemniaka
+po ocenie weryfikacyjnej
+pieczęć wystawiającego informację
+
+ORYGINAŁ
+
+KOPIA*
+
+Producent:
+
+imię i nazwisko albo nazwa
+
+miejsce zamieszkania i adres albo siedziba i adres
+
+kod pocztowy
+
+nazwa powiatu, w którym była położona oceniana plantacja nasienna ziemniaka
+
+identyfikator powiatu
+
+Podmiot zgłaszający:
+
+imię i nazwisko albo nazwa
+
+miejsce zamieszkania i adres albo siedziba i adres
+
+bulwy ziemniaka odmiany
+wytworzone na plantacji o powierzchni
+
+na polu nr
+
+obsadzonej sadzeniakami z partii nr
+zakwalifikowane w ocenie polowej w stopniu
+świadectwo oceny polowej nr
+poddano ocenie
+
+z dnia
+
+w próbie oczkowej*
+
+testem ELISA*
+
+uproszczonej*
+
+stwierdzono porażenie wirusami ogółem (%)
+
+Wynik oceny
+Badane bulwy nie spełniają wymagań szczegółowych dla sadzeniaków ziemniaka
+z powodu:
+Informacje dodatkowe:
+
+Data zakończenia badań:
+
+miejscowość i data wystawienia informacji
+
+Otrzym ują:
+oryginał – podmiot zgłaszający
+oryginał – podmiot zgłaszający
+kopię – Głów ny Inspektor Ochrony Roślin i Nasiennictw a
+kopię – Główny Inspektor Ochrony Roślin i Nasiennictwa
+
+* Niepotrzebne skreślić.
+
+podpis i pieczątka kierownika pracowni (laboratorium)
+
+Dziennik Ustaw
+
+– 12 –
+
+Poz. 757
+
+5. Informacja o dyskwalifikacji sadzeniaków ziemniaka po ocenie cech zewnętrznych
+
+INFORMACJA nr ..........................................................
+o dyskwalifikacji sadzeniaków ziemniaka
+po ocenie cech zewnętrznych
+
+ORYGINAŁ
+
+pieczęć wystawiającego informację
+
+KOPIA*
+
+Podmiot zgłaszający:
+imię i nazwisko albo nazwa
+
+kod pocztowy
+
+miejsce zamieszkania i adres albo siedziba i adres
+
+Miejsce dokonania oceny:
+Partia sadzeniaków ziemniaka nr:
+odmiana:
+liczba opakowań (szt.):
+
+o masie (kg):
+
+pochodząca z plantacji zakwalifikowanej po ocenie polowej i weryfikacyjnej:
+z dnia:
+
+1) świadectwo oceny polowej nr:
+
+z dnia:
+
+2) świadectwo oceny weryfikacyjnej sadzeniaków ziemniaka nr:
+partia posortowana na frakcje o kalibrażu:
+
+Wynik oceny
+nie spełnia wymagań określonych dla sadzeniaków ziemniaka z powodu:
+
+Ocenę wykonał:
+
+imię i nazwisko kwalifikatora urzędowego/akredytowanego* i jego numer
+
+pieczęć i podpis kwalifikatora urzędowego/akredytowanego*
+
+miejscowość i data wystawienia informacji
+
+podpis właściciela partii sadzeniaków
+
+Otrzymują:
+oryginał – podmiot zgłaszający
+kopię – właściwy ze względu na miejsce położenia plantacji wojewódzki inspektor ochrony roślin i nasiennictwa
+
+*Niepotrzebne skreślić.
+
+Dziennik Ustaw
+
+– 13 –
+
+Poz. 757
+załącznik nr 3
+
+Załącznik nr 3
+WZÓR INFORMACJI
+O WYNIKACH
+BADANIA
+WZÓR
+INFORMACJI
+O WYNIKACH
+BADANIA
+
+INFORMACJA nr
+
+o wynikach badania
+pieczęć wystawiającego informację
+
+ORYGINAŁ
+Podmiot zgłaszający:
+
+KOPIA*
+
+imię i nazwisko albo nazwa
+kod pocztowy
+
+miejsce zamieszkania i adres albo siedziba i adres
+
+Informacje podane przez podmiot zgłaszający:
+Gatunek
+Odmiana
+Numer partii materiału siewnego
+Masa partii
+
+Liczba opakowań (szt.)
+
+Świadectwo oceny polowej nr
+
+z dnia
+
+Data pobrania próby
+
+Data wpływu próby
+
+Wyniki badania:
+kiełkowanie nasion
+
+czystość nasion
+(% wagowy)
+nasiona
+czyste
+
+inne
+nasiona
+
+(% liczbowy)
+zanieczyszczenia
+
+po dniach
+
+siewki
+normalne
+
+nasiona
+twarde
+
+nasiona
+zdrowe
+
+siewki
+nienormalne
+
+nasiona
+martwe
+
+wilgotność nasion
+
+masa
+tysiąca
+nasion
+
+Nasiona innych gatunków roślin:
+
+Informacje dodatkowe:
+
+Powyższe wyniki odnoszą się do:
+
+ocenianej partii*
+
+badanej próby*
+
+Data zakończenia badań:
+
+miejscowość i data wystawienia informacji
+
+Otrzymują:
+oryginał – podmiot zgłaszający
+kopię – Główny Inspektor Ochrony Roślin i Nasiennictwa
+* Niepotrzebne skreślić.
+
+podpis i pieczątka kierownika pracowni (laboratorium)

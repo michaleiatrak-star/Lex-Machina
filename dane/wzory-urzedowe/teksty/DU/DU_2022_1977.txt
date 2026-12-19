@@ -1,0 +1,497 @@
+ŹRÓDŁO: Dz.U. 2022 poz. 1977 (ELI DU/2022/1977) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2022/1977/text.pdf
+SHA-256 PDF: 8a2bf41bbc7e41d4e125dde904c6ef43169affb1ccbfd7a13da22885399eba1d
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2022/1977; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 20 września 2022 r.
+Poz. 1977
+ROZPORZĄDZENIE
+MINISTRA KLIMATU I ŚRODOWISKA 1)
+z dnia 20 września 2022 r.
+w sprawie wzoru wniosku o wypłatę i wzoru wniosku o rozliczenie rekompensaty przysługującej przedsiębiorstwom
+energetycznym stosującym średnią cenę wytwarzania ciepła z rekompensatą
+Na podstawie art. 16 ustawy z dnia 15 września 2022 r. o szczególnych rozwiązaniach w zakresie niektórych źródeł
+ciepła w związku z sytuacją na rynku paliw (Dz. U. poz. 1967) zarządza się, co następuje:
+§ 1. Rozporządzenie określa wzór wniosku o:
+
+wypłatę rekompensaty przysługującej przedsiębiorstwom energetycznym stosującym średnią cenę wytwarzania ciepła
+z rekompensatą, o której mowa w art. 12 ust. 1 ustawy z dnia 15 września 2022 r. o szczególnych rozwiązaniach
+w zakresie niektórych źródeł ciepła w związku z sytuacją na rynku paliw, zwanej dalej „rekompensatą”, który stanowi
+załącznik nr 1 do rozporządzenia;
+
+rozliczenie rekompensaty, który stanowi załącznik nr 2 do rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia.
+Minister Klimatu i Środowiska: A. Moskwa
+
+Minister Klimatu i Środowiska kieruje działem administracji rządowej – energia, na podstawie § 1 ust. 2 pkt 1 rozporządzenia Prezesa
+Rady Ministrów z dnia 27 października 2021 r. w sprawie szczegółowego zakresu działania Ministra Klimatu i Środowiska (Dz. U.
+poz. 1949).
+
+Załącznik nr 1
+
+Załącznik
+z dnia 20 września 2022 r. (poz.
+….) nr 1
+
+103,82
+
+Średnia cena wytwarzania ciepła z rekompensatą, dla ciepła wytwarzanego w pozostałych źródłach, zgodnie z art. 3 ust. 3 pkt 2 ustawy
+[zł/GJ]
+
+Oświadczam, że podmiot uprawniony nie skorzystał ze wsparcia, o którym mowa w art. 4 ust. 2 ustawy
+
+150,95
+
+Średnia cena wytwarzania ciepła z rekompensatą, dla ciepła wytwarzanego w źródłach ciepła opalanych gazem ziemnym lub olejem
+opałowym, zgodnie z art. 3 ust. 3 pkt 1 ustawy z dnia 15 września 2022 r. o szczególnych rozwiązaniach w zakresie niektórych źródeł
+ciepła w związku z sytuacją na rynku paliw, zwanej dalej „ustawą” [zł/GJ]
+
+Miesiąc i rok, za który jest składany wniosek
+
+Numer telefonu podmiotu uprawnionego do kontaktu
+
+tak/nie**
+
+Dziennik Ustaw
+
+Adres poczty elektronicznej podmiotu uprawnionego do korespondencji4)
+
+Siedziba podmiotu uprawnionego (ulica, numer domu, numer lokalu, kod pocztowy, miasto, miejscowość, kraj)
+
+Oznaczenie podmiotu uprawnionego (nazwa firmy, pod którą podmiot uprawniony działa)³)
+
+NIP przedsiębiorstwa energetycznego, o którym mowa w art. 3 ust. 1 i 2 ustawy, stosującego średnią cenę wytwarzania ciepła z
+rekompensatą wobec odbiorców, o których mowa w art. 4 ust. 1 ustawy, zwanego dalej „podmiotem uprawnionym”²)
+
+Oznaczenie podmiotu, do którego jest kierowany wniosek¹)
+
+WNIOSEK O WYPŁATĘ REKOMPENSATY, O KTÓREJ MOWA W ART. 12 UST. 1 USTAWY Z DNIA 15 WRZEŚNIA 2022 R. O SZCZEGÓLNYCH ROZWIĄZANIACH W ZAKRESIE NIEKTÓRYCH ŹRÓDEŁ
+CIEPŁA W ZWIĄZKU Z SYTUACJĄ NA RYNKU PALIW (Dz. U. poz. 1967)
+
+WNIOSEK O WYPŁATĘ REKOMPENSATY*
+
+WZÓR
+
+WZÓR
+
+Załączniki do rozporządzenia
+
+Załączniki do rozporządzenia Ministra Klimatu i Środowiska
+z dnia 20
+września 2022
+r. (Dz. U.ipoz.
+1977)
+Ministra
+Klimatu
+Środowiska
+
+Poz. 1977
+
+tak/nie/nie dotyczy**
+
+OŚWIADCZENIE SKŁADAJĄCEGO WNIOSEK
+
+Imię i nazwisko podmiotu uprawnionego lub osoby reprezentującej podmiot
+uprawniony
+
+Miejsce i data złożenia oświadczenia
+
+podpis***
+
+Świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia wynikającej z art. 233 § 6 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny oświadczam, że ceny lub stawki opłat, za okres objęty wnioskiem o
+wypłatę rekompensaty, stosowane względem odbiorców, o których mowa w art. 4 ust. 1 ustawy z dnia 15 września 2022 r. o szczególnych rozwiązaniach służących ochronie odbiorców ciepła w związku z sytuacją na rynku
+paliw, zostały zastosowane zgodnie z art. 3 ust. 3 tej ustawy. ***
+
+Inne informacje niezbędne do obliczenia i wypłaty rekompensaty
+(np. informacja o uwzględnionych kosztach uzasadnionych)
+
+Dziennik Ustaw
+
+Numer rachunku bankowego lub numer rachunku w spółdzielczej kasie oszczędnościowo-kredytowej
+podmiotu uprawnionego prowadzonego w zł do wypłaty rekompensaty w formacie NRB
+Okres
+obowiązywani
+Procentowy udział
+a taryfy w
+Ilość
+ilości ciepła
+danym
+sprzedanego
+wytworzonego z
+miesiącu
+Nazwa
+ciepła ogółem z
+danego paliwa w
+Adres
+objętym
+właściwego ogólnej ilości
+danego źródła
+źródła
+CN7)
+CNR13)
+wnioskiem
+sprzedawcy wytworzonego
+ciepła lub
+9) PSN
+ciepła lub
+[zł/m
+[zł/m
+W20) T21) R22)
+ciepła w ciepła w tym źródle danego źródła
+[m3 lub
+grupy źródeł
+grupy
+[GJ] [MW]
+[zł/GJ] [zł/MW] lub [zł/GJ] [zł/MW] [zł/GJ] [zł/MW] [zł/GJ] [zł/GJ]
+[GJ] [%] [zł]
+ciepła lub [zł/GJ] [zł/MW] lub
+systemie
+tona]
+ciepła, w
+źródeł
+zł/tona]
+zł/tona]
+grupy źródeł
+ciepłownicz
+miesięcznym
+ciepła
+ciepła
+okresie
+rozliczeniowy
+m [GJ]
+ziemny
+Data
+Pozostałe Data od
+lub olej
+opałowy
+
+WNIOSKOWANA WYSOKOŚĆ ŁĄCZNEJ REKOMPENSATY
+DLA WSZYSTKICH ŹRÓDEŁ CIEPŁA OBJĘTYCH WNIOSKIEM [zł]
+
+Oświadczam, że został wypełniony obowiązek, o którym mowa w art. 55 ust. 3 pkt 2 ustawy
+
+Poz. 1977
+
+Miejsce i data złożenia wniosku
+
+PODPIS SKŁADAJĄCEGO WNIOSEK
+podpis****
+
+cena ciepła [zł/GJ].
+
+CT – średnia cena wytwarzania ciepła dla danego źródła ciepła lub grupy źródeł ciepła obliczona przez podmiot uprawniony na podstawie wielkości z zatwierdzonej taryfy lub wyznaczona na podstawie kalkulacji
+cen lub stawek opłat zgodnie z przepisami wydanymi na podstawie art. 46 ust. 5 i 6 ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne (Dz. U. z 2022 r. poz. 1385, z późn. zm.) [zł/GJ].
+
+SMR – dwunastokrotność stawki opłaty miesięcznej za zamówioną moc cieplną obliczona na podstawie średniej ceny wytwarzania ciepła z rekompensatą [zł/MW], należy wpisać wartość z dokładnością do trzech
+miejsc po przecinku.
+
+SCR – stawka opłaty za ciepło obliczona na podstawie średniej ceny wytwarzania ciepła z rekompensatą [zł/GJ].
+
+SM – dwunastokrotność stawki opłaty miesięcznej za zamówioną moc cieplną [zł/MW].
+
+SC – stawka opłaty za ciepło [zł/GJ].
+
+CNR – cena nośnika ciepła – wody dostarczonej do napełniania sieci ciepłowniczych i instalacji odbiorczych oraz do uzupełnienia ubytków wody poza źródłem ciepła lub niezwróconych skroplin obliczoną na
+podstawie średniej ceny wytwarzania ciepła z rekompensatą ‒ wyrażona odpowiednio w złotych za metr sześcienny lub za tonę.
+
+CMR – cena za zamówioną moc cieplną obliczoną na podstawie średniej ceny wytwarzania ciepła z rekompensatą [zł/MW], należy wpisać wartość z dokładnością do trzech miejsc po przecinku.
+
+CCR – cena ciepła obliczona na podstawie średniej ceny wytwarzania ciepła z rekompensatą [zł/GJ].
+
+PSN – planowana roczna ilość nośnika ciepła dostarczanego do sieci ciepłowniczych w celu napełniania i uzupełniania ubytków tego nośnika w tych sieciach oraz sprzedaży tego nośnika odbiorcom,
+uwzględniona w ostatnim wniosku o zatwierdzenie obowiązującej taryfy dla ciepła lub w ostatniej kalkulacji dokonanej przez przedsiębiorstwa energetyczne, o których mowa w art. 3 ust. 2 ustawy [w metrach
+sześciennych lub w tonach].
+
+PMZ – planowana wielkość zamówionej mocy cieplnej uwzględniona w ostatnim wniosku o zatwierdzenie obowiązującej taryfy dla ciepła lub w ostatniej kalkulacji dokonanej przez przedsiębiorstwa
+energetyczne, o których mowa w art. 3 ust. 2 ustawy [MW], należy wpisać wartość z dokładnością do trzech miejsc po przecinku.
+
+PSC – planowana roczna sprzedaż ciepła we wniosku o zatwierdzenie obowiązującej taryfy dla ciepła lub w ostatniej kalkulacji dokonanej przez przedsiębiorstwa energetyczne, o których mowa w art. 3 ust. 2
+ustawy [GJ].
+
+CN – cena nośnika ciepła – wody dostarczonej do napełniania sieci ciepłowniczych i instalacji odbiorczych oraz do uzupełnienia ubytków wody poza źródłem ciepła lub niezwróconych skroplin ‒ wyrażoną
+odpowiednio w złotych za metr sześcienny lub za tonę.
+
+CM – cena za zamówioną moc cieplną [zł/MW], należy wpisać wartość z dokładnością do trzech miejsc po przecinku.
+
+CC –
+
+Należy podać tylko jeden adres e-mail.
+
+Zgodnie z danymi ujawnionymi w Krajowym Rejestrze Sądowym lub Centralnej Ewidencji i Informacji o Działalności Gospodarczej.
+
+Należy wpisać tylko cyfry, bez odstępów i znaków specjalnych.
+
+Zarządca Rozliczeń S.A. albo wójt, burmistrz albo prezydent miasta.
+
+Dziennik Ustaw
+
+* We wniosku należy wpisywać tylko liczby z dokładnością do dwóch miejsc po przecinku (z wyłączeniem nazwy firmy, siedziby, adresu poczty elektronicznej, miesiąca, źródła ciepła, nazwy sprzedawcy i nazwy
+załącznika), nie należy stosować formuł, oznaczeń waluty, ani jednostek.
+** Niepotrzebne skreślić.
+*** W przypadku gdy oświadczenie jest składane przez pełnomocnika albo prokurenta, a pełnomocnictwo albo prokura nie zostały ujawnione w Krajowym Rejestrze Sądowym albo Centralnej Ewidencji i Informacji o
+Działalności Gospodarczej, do wniosku należy dołączyć odpowiednio poświadczoną za zgodność z oryginałem kopię dokumentu pełnomocnictwa albo prokury.
+**** W przypadku gdy wniosek jest składany przez pełnomocnika albo prokurenta, a pełnomocnictwo albo prokura nie zostały ujawnione w Krajowym Rejestrze Sądowym albo Centralnej Ewidencji i Informacji o
+Działalności Gospodarczej, do wniosku należy dołączyć odpowiednio poświadczoną za zgodność z oryginałem kopię dokumentu pełnomocnictwa albo prokury.
+
+O b j a ś n i e n i a:
+
+Nazwa załącznika
+
+Imię i nazwisko podmiotu uprawnionego albo osoby reprezentującej podmiot
+uprawniony
+
+Poz. 1977
+
+kwota rekompensaty dla danego źródła ciepła lub grupy źródeł ciepła za dany miesiąc [zł].
+
+T – stawka podatku od towarów i usług dla dostaw ciepła [%].
+
+W – ilość sprzedanego ciepła z danego źródła ciepła lub z grupy źródeł ciepła, w miesięcznym okresie rozliczeniowym (za miesiąc kalendarzowy, zgodnie z art. 12 ust. 2 ustawy), dla odbiorców, o których mowa w
+art. 4 ust. 1 ustawy [GJ].
+
+CR – średnia cena wytwarzania ciepła z rekompensatą dla danego źródła ciepła lub grupy źródeł ciepła, o której mowa w art. 3 ust. 3, z uwzględnieniem art. 3 ust. 4 i 5 ustawy [zł/GJ].
+
+Dziennik Ustaw
+Poz. 1977
+
+Oświadczam, że został wypełniony obowiązek, o którym mowa w art. 55 ust. 3 pkt 2 ustawy
+
+Oświadczam, że podmiot uprawniony nie skorzystał ze wsparcia, o którym mowa w art. 4 ust. 2 ustawy
+
+Średnia cena wytwarzania ciepła z rekompensatą, dla ciepła wytwarzanego w źródłach ciepła opalanych
+gazem ziemnym lub olejem opałowym, zgodnie z art. 3 ust. 3 pkt 1 ustawy z dnia 15 września 2022 r. o
+szczególnych rozwiązaniach w zakresie niektórych źródeł ciepła w związku z sytuacją na rynku paliw, zwanej
+dalej „ustawą” [zł/GJ]
+Średnia cena wytwarzania ciepła z rekompensatą, dla ciepła wytwarzanego w pozostałych źródłach, zgodnie z
+art. 3 ust. 3 pkt 2 ustawy
+
+Numer telefonu podmiotu uprawnionego do kontaktu
+
+Adres poczty elektronicznej (podmiotu uprawnionego do korespondencji)4)
+
+Siedziba podmiotu uprawnionego (ulica, numer domu, numer lokalu, kod pocztowy, miasto, miejscowość,
+kraj)
+
+Oznaczenie podmiotu uprawnionego (nazwa firmy, pod którą podmiot uprawniony działa)³)
+
+NIP przedsiębiorstwa energetycznego, o którym mowa w art. 3 ust. 1 i 2 ustawy, stosującego średnią cenę
+wytwarzania ciepła z rekompensatą wobec odbiorców, o których mowa w art. 4 ust. 1 ustawy, zwanego dalej
+„podmiotem uprawnionym”²)
+
+Oznaczenie podmiotu, do którego jest kierowany wniosek ¹)
+
+103,82
+
+150,95
+
+tak/nie/nie dotyczy**
+
+tak/nie**
+
+Dziennik Ustaw
+
+[zł/GJ]
+
+Załącznik nr 2
+
+Załącznik nr 2
+
+WNIOSEK O ROZLICZENIE REKOMPENSATY, O KTÓREJ MOWA W ART. 12 UST. 1 USTAWY Z DNIA 15 WRZEŚNIA 2022 R. O SZCZEGÓLNYCH ROZWIĄZANIACH W ZAKRESIE
+NIEKTÓRYCH ŹRÓDEŁ CIEPŁA W ZWIĄZKU Z SYTUACJĄ NA RYNKU PALIW (Dz. U. poz. 1967)
+
+WNIOSEK O ROZLICZENIE REKOMPENSATY*
+
+WZÓR
+
+WZÓR
+
+Poz. 1977
+
+OŚWIADCZENIE SKŁADAJĄCEGO WNIOSEK
+
+Imię i nazwisko podmiotu uprawnionego lub osoby reprezentującej
+podmiot uprawniony
+
+Imię i nazwisko podmiotu uprawnionego lub osoby reprezentującej
+podmiot uprawniony
+
+podpis****
+
+podpis***
+
+Miejsce i data złożenia wniosku
+
+PODPIS SKŁADAJĄCEGO WNIOSEK
+
+Miejsce i data złożenia
+oświadczenia
+
+Świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia wynikającej z art. 233 § 6 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny oświadczam, że ceny lub stawki opłat, za okres objęty
+wnioskiem o wypłatę rekompensaty, stosowane względem odbiorców, o których mowa w art. 4 ust. 1 ustawy z dnia 15 września 2022 r. o szczególnych rozwiązaniach służących ochronie odbiorców ciepła w
+związku z sytuacją na rynku paliw, zostały zastosowane zgodnie z art. 3 ust. 3 tej ustawy.
+
+Nazwa załącznika
+
+Dziennik Ustaw
+
+Miesiąc za Adres
+który
+źródła
+otrzymano ciepła
+Lp. rekompensatę lub
+miesięczną grupy
+dla danego źródeł
+źródła
+ciepła
+
+Okres
+Rzeczywista
+obowiązywania
+ilość
+taryfy w
+sprzedanego
+Procentowy udział
+Rzeczywista
+każdym
+ciepła
+ilości ciepła
+kwota
+miesiącu, w
+wytworzonego
+wytworzonego z
+Otrzymana rekompensaty
+którym
+Sprzedawca
+Rozliczenie
+danego paliwa w
+kwota
+dla danego
+otrzymano
+CN7)
+CNR13)
+danym źródle
+ciepła, o
+kwoty
+ogólnej ilości
+rekompensaty
+źródła
+rekompensatę CC5)
+9) PSN
+[zł/m
+[zł/m
+ciepła,
+którym
+rekompensaty
+wytworzonego ciepła
+[m3 lub
+za dany
+wytwarzania
+dla danego
+[zł/GJ] [zł/MW]
+[GJ] [MW]
+[zł/GJ] [zł/MW]
+[zł/GJ] [zł/MW] [zł/GJ] [zł/MW] [zł/GJ] [zł/GJ]
+okresie
+mowa w art.
+[%] dla danego
+w tym źródle (%)
+tona]
+miesiąc dla
+źródła ciepła lub
+zł/tona]
+zł/tona]
+rozliczeniowym,
+źródła ciepła
+danego źródła dany miesiąc
+grupy źródeł
+ustawy
+[zł]
+ciepła [zł]
+objęty
+ciepła
+odbiorców, o
+wnioskiem
+których mowa
+[zł]
+w art. 4 ust. 1
+ziemny
+Data
+Data
+Pozostałe
+ustawy
+lub olej
+[GJ]
+opałowy
+
+Wysokość pobranej rekompensaty, o której mowa w art. 12 ust. 1 ustawy (łącznie za wszystkie okresy
+rozliczeniowe) [zł]
+KWOTA ROZLICZENIA REKOMPENSATY (DO ZWROTU / DO WYPŁATY) DLA WSZYSTKICH
+ŹRÓDEŁ CIEPŁA Z ZATWIERDZONYCH WNIOSKÓW O WYPŁATĘ REKOMPENSATY [zł]
+Numer rachunku bankowego lub numer rachunku w spółdzielczej kasie oszczędnościowo-kredytowej
+podmiotu uprawnionego prowadzonego w zł do wypłaty rekompensaty w formacie NRB
+
+Poz. 1977
+
+Zarządca Rozliczeń S.A. albo wójt, burmistrz albo prezydent miasta.
+
+T –stawka podatku od towarów i usług dla dostaw ciepła [%].
+
+CR – średnia cena wytwarzania ciepła z rekompensatą dla danego źródła ciepła lub grupy źródeł ciepła, o której mowa w art. 3 ust. 3, z uwzględnieniem art. 3 ust. 4 i 5 ustawy [zł/GJ].
+
+CT – średnia cena wytwarzania ciepła dla danego źródła ciepła lub grupy źródeł ciepła obliczona przez podmiot uprawniony na podstawie wielkości z zatwierdzonej taryfy lub wyznaczona na podstawie kalkulacji
+cen lub stawek opłat zgodnie z przepisami wydanymi na podstawie art. 46 ust. 5 i 6 ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne [zł/GJ].
+
+SMR – dwunastokrotność stawki opłaty miesięcznej za zamówioną moc cieplną obliczona na podstawie średniej ceny wytwarzania ciepła z rekompensatą [zł/MW].
+
+SCR – stawka opłaty za ciepło obliczoną na podstawie średniej ceny wytwarzania ciepła z rekompensatą [zł/GJ].
+
+SM – dwunastokrotność stawki opłaty miesięcznej za zamówioną moc cieplną [zł/MW].
+
+SC – stawka opłaty za ciepło [zł/GJ].
+
+CNR – cena nośnika ciepła – wody dostarczonej do napełniania sieci ciepłowniczych i instalacji odbiorczych oraz do uzupełnienia ubytków wody poza źródłem ciepła lub niezwróconych skroplin obliczoną na
+podstawie średniej ceny wytwarzania ciepła z rekompensatą ‒ wyrażona odpowiednio w złotych za metr sześcienny lub za tonę.
+
+CMR – cena za zamówioną moc cieplną obliczona na podstawie średniej ceny wytwarzania ciepła z rekompensatą [zł/MW].
+
+CCR – cena ciepła obliczona na podstawie średniej ceny wytwarzania ciepła z rekompensatą [zł/GJ].
+
+PSN – planowana roczna ilość nośnika ciepła dostarczanego do sieci ciepłowniczych w celu napełniania i uzupełniania ubytków tego nośnika w tych sieciach oraz sprzedaży tego nośnika odbiorcom,
+uwzględnioną w ostatnim wniosku o zatwierdzenie obowiązującej taryfy dla ciepła lub w ostatniej kalkulacji dokonanej przez przedsiębiorstwa energetyczne, o których mowa w art. 3 ust. 2 ustawy [w metrach
+sześciennych lub w tonach].
+
+PMZ – planowana wielkość zamówionej mocy cieplnej uwzględniona w ostatnim wniosku o zatwierdzenie obowiązującej taryfy dla ciepła lub w ostatniej kalkulacji dokonanej przez przedsiębiorstwa
+energetyczne, o których mowa w art. 3 ust. 2 ustawy [MW], należy wpisać wartość z dokładnością do trzech miejsc po przecinku.
+
+PSC – planowana roczna sprzedaż ciepła we wniosku o zatwierdzenie obowiązującej taryfy dla ciepła lub w ostatniej kalkulacji dokonanej przez przedsiębiorstwa energetyczne, o których mowa w art. 3 ust. 2
+ustawy [GJ].
+
+CN – cena nośnika ciepła – wody dostarczonej do napełniania sieci ciepłowniczych i instalacji odbiorczych oraz do uzupełnienia ubytków wody poza źródłem ciepła lub niezwróconych skroplin ‒ wyrażoną
+odpowiednio w złotych za metr sześcienny lub za tonę.
+
+CM – cena za zamówioną moc cieplną [zł/MW], należy wpisać wartość z dokładnością do trzech miejsc po przecinku.
+
+CC – cena ciepła [zł/GJ].
+
+Należy podać tylko jeden adres e-mail.
+
+Zgodnie z danymi ujawnionymi w Krajowym Rejestrze Sądowym lub Centralnej Ewidencji i Informacji o Działalności Gospodarczej.
+
+Należy wpisać tylko cyfry, bez odstępów i znaków specjalnych.
+
+Dziennik Ustaw
+
+* We wniosku należy wpisywać tylko liczby z dokładnością do dwóch miejsc po przecinku (z wyłączeniem nazwy firmy, siedziby, adresu poczty elektronicznej, miesiąca, źródła ciepła, nazwy sprzedawcy i nazwy
+załącznika), nie należy stosować formuł, oznaczeń waluty, ani jednostek.
+** Niepotrzebne skreślić
+*** W przypadku gdy oświadczenie jest składane przez pełnomocnika albo prokurenta, a pełnomocnictwo albo prokura nie zostały ujawnione w Krajowym Rejestrze Sądowym albo Centralnej Ewidencji i Informacji
+o Działalności Gospodarczej, do wniosku należy dołączyć odpowiednio poświadczoną za zgodność z oryginałem kopię dokumentu pełnomocnictwa albo prokury.
+**** W przypadku gdy wniosek jest składany przez pełnomocnika albo prokurenta, a pełnomocnictwo albo prokura nie zostały ujawnione w Krajowym Rejestrze Sądowym albo Centralnej Ewidencji i Informacji o
+Działalności Gospodarczej, do wniosku należy dołączyć odpowiednio poświadczoną za zgodność z oryginałem kopię dokumentu pełnomocnictwa albo prokury.
+
+O b j a ś n i e n i a:
+
+Poz. 1977

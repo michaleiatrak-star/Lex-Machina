@@ -1,0 +1,159 @@
+ŹRÓDŁO: Dz.U. 2015 poz. 124 (ELI DU/2015/124) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2015/124/text.pdf
+SHA-256 PDF: 57ebcc077e66e43e2e269b32b4223b057a773bbaf9753c644b6f6cf9ac6da4c3
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2015/124; wzory_urzedowe.py sprawdz --online)
+
+Marek Głuch
+
+DZIENNIK USTAW
+
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 23 stycznia 2015 r.
+Poz. 124
+
+ROZPORZĄDZENIE
+MINISTRA SPRAWIEDLIWOŚCI
+
+z dnia 13 stycznia 2015 r.
+
+w sprawie określenia wzoru zawiadomienia o naruszeniu obowiązku przewidzianego w europejskim nakazie ochrony1)
+Na podstawie art. 611wi § 6 ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego (Dz. U. Nr 89, poz. 555,
+z późn. zm.2)) zarządza się, co następuje:
+§ 1. Określa się wzór zawiadomienia o naruszeniu obowiązku przewidzianego w europejskim nakazie ochrony, stanowiący załącznik do rozporządzenia.
+
+§ 2. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.
+
+Minister Sprawiedliwości: C. Grabarczyk
+
+Niniejsze rozporządzenie dokonuje w zakresie swojej regulacji wdrożenia dyrektywy Parlamentu Europejskiego i Rady 2011/99/UE
+z dnia 13 grudnia 2011 r. w sprawie europejskiego nakazu ochrony (Dz. Urz. UE L 338 z 21.12.2011, str. 2).
+Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 1999 r. Nr 83, poz. 931, z 2000 r. Nr 50, poz. 580, Nr 62, poz. 717, Nr 73,
+poz. 852 i Nr 93, poz. 1027, z 2001 r. Nr 98, poz. 1071 i Nr 106, poz. 1149, z 2002 r. Nr 74, poz. 676, z 2003 r. Nr 17, poz. 155,
+Nr 111, poz. 1061 i Nr 130, poz. 1188, z 2004 r. Nr 51, poz. 514, Nr 69, poz. 626, Nr 93, poz. 889, Nr 240, poz. 2405 i Nr 264,
+poz. 2641, z 2005 r. Nr 10, poz. 70, Nr 48, poz. 461, Nr 77, poz. 680, Nr 96, poz. 821, Nr 141, poz. 1181, Nr 143, poz. 1203, Nr 163,
+poz. 1363, Nr 169, poz. 1416 i Nr 178, poz. 1479, z 2006 r. Nr 15, poz. 118, Nr 66, poz. 467, Nr 95, poz. 659, Nr 104, poz. 708 i 711,
+Nr 141, poz. 1009 i 1013, Nr 167, poz. 1192 i Nr 226, poz. 1647 i 1648, z 2007 r. Nr 20, poz. 116, Nr 64, poz. 432, Nr 80, poz. 539,
+Nr 89, poz. 589, Nr 99, poz. 664, Nr 112, poz. 766, Nr 123, poz. 849 i Nr 128, poz. 903, z 2008 r. Nr 27, poz. 162, Nr 100, poz. 648,
+Nr 107, poz. 686, Nr 123, poz. 802, Nr 182, poz. 1133, Nr 208, poz. 1308, Nr 214, poz. 1344, Nr 225, poz. 1485, Nr 234, poz. 1571
+i Nr 237, poz. 1651, z 2009 r. Nr 8, poz. 39, Nr 20, poz. 104, Nr 28, poz. 171, Nr 68, poz. 585, Nr 85, poz. 716, Nr 127, poz. 1051,
+Nr 144, poz. 1178, Nr 168, poz. 1323, Nr 178, poz. 1375, Nr 190, poz. 1474 i Nr 206, poz. 1589, z 2010 r. Nr 7, poz. 46, Nr 98,
+poz. 626, Nr 106, poz. 669, Nr 122, poz. 826, Nr 125, poz. 842, Nr 182, poz. 1228 i Nr 197, poz. 1307, z 2011 r. Nr 48, poz. 245 i 246,
+Nr 53, poz. 273, Nr 112, poz. 654, Nr 117, poz. 678, Nr 142, poz. 829, Nr 191, poz. 1135, Nr 217, poz. 1280, Nr 240, poz. 1430, 1431
+i 1438 i Nr 279, poz. 1645, z 2012 r. poz. 886, 1091, 1101, 1327, 1426, 1447 i 1529, z 2013 r. poz. 480, 765, 849, 1247, 1262, 1282
+i 1650, z 2014 r. poz. 85, 384, 694, 1375 i 1556 oraz z 2015 r. poz. 21.
+
+Dziennik Ustaw
+
+Poz. 124
+
+WZÓR
+
+Załącznik do rozporządzenia Ministra Sprawiedliwości
+z dnia 13 stycznia 2015 r. (poz. 124)
+
+ZAŚWIADCZENIE
+ZAWIADOMIENIE O NARUSZENIU OBOWIĄZKU PRZEWIDZIANEGO
+W EUROPEJSKIM NAKAZIE OCHRONY
+
+Informacje zamieszczone w niniejszym formularzu należy traktować z zachowaniem należytej poufności.
+
+Dane osoby stwarzającej zagrożenie:
+Nazwisko:
+Imię (imiona):
+Pseudonim(y) (jeżeli dotyczy):
+Płeć:
+Obywatelstwo:
+
+Nazwisko rodowe lub poprzednie (jeżeli dotyczy):
+
+Numer w systemie ewidencji ludności lub numer ubezpieczenia społecznego (jeżeli jest dostępny):
+Data urodzenia:
+Miejsce urodzenia:
+Adres:
+
+Język lub języki, które dana osoba rozumie (jeżeli są znane):
+Dane osoby podlegającej ochronie:
+Nazwisko:
+
+Imię (imiona):
+
+Nazwisko rodowe lub poprzednie (jeżeli dotyczy):
+Płeć:
+
+Obywatelstwo:
+
+Data urodzenia:
+
+Miejsce urodzenia:
+Adres:
+
+Język lub języki, które dana osoba rozumie (jeżeli są znane):
+
+Informacje o europejskim nakazie ochrony:
+
+Nakaz został wydany w dniu:
+Sygnatura akt (jeżeli znana):
+Organ, który wydał nakaz:
+Oficjalna nazwa:
+Adres:
+
+Dane ewentualnego organu odpowiedzialnego za wykonanie środka ochrony, który został podjęty w państwie wykonującym zgodnie z europejskim nakazem ochrony:
+Oficjalna nazwa organu:
+
+Imię i nazwisko osoby kontaktowej:
+Funkcja (stanowisko/stopień służbowy):
+
+Dziennik Ustaw
+
+Poz. 124
+
+Adres:
+
+Nr tel.: (numer kierunkowy państwa) (numer kierunkowy miejscowości) (numer)
+Nr faksu: (numer kierunkowy państwa) (numer kierunkowy miejscowości) (numer)
+Adres poczty elektronicznej (jeżeli znany):
+Języki, w których można się komunikować:
+
+Naruszenie zakazu(-zów) lub ograniczenia(-eń) nałożonych przez odpowiednie organy państwa wykonującego po
+uznaniu europejskiego nakazu ochrony lub inne ustalenia mogące spowodować podjęcie decyzji następczych:
+Naruszenie dotyczy następującego(-cych) zakazu(-zów) lub ograniczenia(-eń) (można zaznaczyć kilka pól):
+
+zakaz przebywania w niektórych lokalizacjach, miejscach lub określonych obszarach, na których mieszka lub
+które odwiedza osoba podlegająca ochronie;
+
+zakaz lub reglamentacja wszelkich form kontaktu z osobą podlegającą ochronie, w tym kontaktów telefonicznych, elektronicznych, korespondencyjnych, faksowych czy innych;
+
+zakaz lub reglamentacja zbliżania się na określoną odległość do osoby podlegającej ochronie;
+
+każdy inny środek, odpowiadający środkowi ochrony leżącemu u podstaw europejskiego nakazu ochrony, podjęty przez odpowiednie organy państwa wykonującego po uznaniu europejskiego nakazu ochrony.
+
+Opis naruszenia lub naruszeń (miejsce, data i okoliczności naruszenia):
+
+Zgodnie z art. 11 ust. 2 dyrektywy 2011/99/UE w sprawie europejskiego nakazu ochrony:
+– środki podjęte w wykonującym państwie członkowskim w wyniku naruszenia:
+– ewentualne skutki prawne naruszenia w państwie wykonującym:
+Inne ustalenia mogące spowodować podjęcie decyzji następczych.
+
+Dane osoby kontaktowej, na wypadek gdyby konieczne były dodatkowe informacje dotyczące naruszenia:
+Nazwisko:
+
+Imię (imiona):
+Adres:
+
+Nr tel.: (numer kierunkowy państwa) (numer kierunkowy miejscowości) (numer)
+Nr faksu: (numer kierunkowy państwa) (numer kierunkowy miejscowości) (numer)
+Adres poczty elektronicznej:
+
+Języki, w których można się komunikować:
+
+Podpis w imieniu organu wydającego formularz lub podpis przedstawiciela tego organu potwierdzający zgodność
+treści formularza z prawdą:
+Imię i nazwisko:
+
+Funkcja (stanowisko/stopień służbowy):
+Data:
+
+Opis tych ustaleń:
+
+Pieczęć urzędowa (jeżeli dotyczy):

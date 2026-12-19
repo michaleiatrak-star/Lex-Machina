@@ -1,0 +1,769 @@
+ŹRÓDŁO: Dz.U. 2018 poz. 605 (ELI DU/2018/605) - tekst jednolity; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2018/605/text.pdf
+SHA-256 PDF: 8f07b09b236eaef354e7f611185b570954d1e6b4a7cecdb9b91c14eaba770ec0
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2018/605; wzory_urzedowe.py sprawdz --online)
+
+Krzysztof Madej
+Data:
+2018.03.23
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 23 marca 2018 r.
+Poz. 605
+
+O B WIESZCZENIE
+M INISTRA ZDRO WIA
+z dnia 27 lutego 2018 r.
+w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Zdrowia w sprawie zakresu badań niezbędnych
+do ustalenia właściwości leczniczych naturalnych surowców leczniczych i właściwości leczniczych klimatu,
+kryteriów ich oceny oraz wzoru świadectwa potwierdzającego te właściwości
+1. Na podstawie art. 16 ust. 3 ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych
+aktów prawnych (Dz. U. z 2017 r. poz. 1523) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst
+rozporządzenia Ministra Zdrowia z dnia 13 kwietnia 2006 r. w sprawie zakresu badań niezbędnych do ustalenia właściwości leczniczych naturalnych surowców leczniczych i właściwości leczniczych klimatu, kryteriów ich oceny oraz wzoru
+świadectwa potwierdzającego te właściwości (Dz. U. poz. 565), z uwzględnieniem zmian wprowadzonych rozporządzeniem Ministra Zdrowia z dnia 5 października 2016 r. zmieniającym rozporządzenie w sprawie zakresu badań niezbędnych
+do ustalenia właściwości leczniczych naturalnych surowców leczniczych i właściwości leczniczych klimatu, kryteriów ich
+oceny oraz wzoru świadectwa potwierdzającego te właściwości (Dz. U. poz. 1709).
+2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity rozporządzenia nie obejmuje § 2 rozporządzenia
+Ministra Zdrowia z dnia 5 października 2016 r. zmieniającego rozporządzenie w sprawie zakresu badań niezbędnych do
+ustalenia właściwości leczniczych naturalnych surowców leczniczych i właściwości leczniczych klimatu, kryteriów ich
+oceny oraz wzoru świadectwa potwierdzającego te właściwości (Dz. U. poz. 1709), który stanowi:
+„§ 2. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.”.
+Minister Zdrowia: Ł. Szumowski
+
+Dziennik Ustaw
+
+Poz. 605
+Załącznik do obwieszczenia Ministra Zdrowia
+z dnia 27 lutego 2018 r. (poz. 605)
+
+RO ZP O RZĄDZENIE
+M INISTRA ZDRO WIA 1)
+z dnia 13 kwietnia 2006 r.
+w sprawie zakresu badań niezbędnych do ustalenia właściwości leczniczych naturalnych surowców leczniczych
+i właściwości leczniczych klimatu, kryteriów ich oceny oraz wzoru świadectwa potwierdzającego te właściwości
+Na podstawie art. 36 ust. 5 ustawy z dnia 28 lipca 2005 r. o lecznictwie uzdrowiskowym, uzdrowiskach i obszarach
+ochrony uzdrowiskowej oraz o gminach uzdrowiskowych (Dz. U. z 2017 r. poz. 1056) zarządza się, co następuje:
+§ 1.2) Oceny właściwości leczniczych naturalnych surowców leczniczych i klimatu dokonuje się na podstawie udokumentowanych badań przeprowadzonych w okresie 24 miesięcy przed złożeniem wniosku o potwierdzenie właściwości
+leczniczych naturalnych surowców leczniczych i właściwości leczniczych klimatu.
+§ 2. Zakres badań niezbędnych do ustalenia właściwości leczniczych wód i gazów leczniczych określa załącznik nr 1
+do rozporządzenia.
+§ 3. Zakres badań niezbędnych do ustalenia właściwości leczniczych peloidów określa załącznik nr 2 do rozporządzenia.
+§ 4. Zakres badań niezbędnych do ustalenia właściwości leczniczych klimatu, w tym oceny stanu sanitarnego powietrza, określa załącznik nr 3 do rozporządzenia.
+§ 5. Kryteria oceny właściwości leczniczych wód i gazów, peloidów i klimatu oraz ich przydatności do celów leczniczych określa załącznik nr 4 do rozporządzenia.
+§ 6. Wzór świadectwa potwierdzającego właściwości lecznicze naturalnych surowców leczniczych i klimatu określa
+załącznik nr 5 do rozporządzenia.
+§ 7. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia3).
+
+Minister Zdrowia kieruje działem administracji rządowej – zdrowie, na podstawie § 1 ust. 2 rozporządzenia Prezesa Rady Ministrów
+z dnia 10 stycznia 2018 r. w sprawie szczegółowego zakresu działania Ministra Zdrowia (Dz. U. poz. 95).
+W brzmieniu ustalonym przez § 1 pkt 1 rozporządzenia Ministra Zdrowia z dnia 5 października 2016 r. zmieniającego rozporządzenie w sprawie zakresu badań niezbędnych do ustalenia właściwości leczniczych naturalnych surowców leczniczych i właściwości
+leczniczych klimatu, kryteriów ich oceny oraz wzoru świadectwa potwierdzającego te właściwości (Dz. U. poz. 1709), które weszło
+w życie z dniem 1 listopada 2016 r.
+Rozporządzenie zostało ogłoszone w dniu 11 maja 2006 r.
+
+Dziennik Ustaw
+
+Poz. 605
+Załączniki do rozporządzenia Ministra
+Zdrowia z dnia 13 kwietnia 2006 r.
+
+Załącznik nr 1
+
+ZAKRES BADAŃ NIEZBĘDNYCH DO USTALENIA WŁAŚCIWOŚCI LECZNICZYCH WÓD
+I GAZÓW LECZNICZYCH
+1. Badanie właściwości fizycznych i fizykochemicznych:
+
+odczyn wody;
+
+temperatura wody;
+
+potencjał redox;
+
+przewodność elektrolityczna właściwa mierzona na wypływie wody z ujęcia;
+
+absorbancja wody przy λ = 254 nm i λ = 436 nm;
+
+całkowita aktywność promieniotwórcza α i β, 226Ra, 222Rn.
+2. Badanie składników mineralnych zdysocjowanych:
+
+kationy: amonu, sodu, potasu, wapnia, magnezu, manganu, żelaza, litu, baru, strontu, miedzi, cynku, niklu, kadmu,
+ołowiu, chromu, selenu, arsenu, glinu, antymonu, kobaltu i rtęci;
+
+aniony: fluorkowy, chlorkowy, bromkowy, jodkowy, siarczanowy, wodorowęglanowy, azotanowy (III i V), fosforanowy, siarczkowy, cyjankowy.
+3. Badanie składników mineralnych niezdysocjowanych: związki boru i krzemu.
+4. Badanie składników gazowych:
+
+dwutlenek węgla;
+
+siarkowodór;
+
+radon.
+5. Badanie substancji organicznych potencjalnie szkodliwych dla zdrowia i wskaźników zanieczyszczenia:
+
+fenole;
+
+wielopierścieniowe węglowodory aromatyczne (WWA);
+
+substancje powierzchniowo czynne (anionowe);
+
+pestycydy.
+6. Badanie wskaźników zanieczyszczenia mikrobiologicznego:
+
+bakterie grupy coli;
+
+bakterie coli typu kałowego;
+
+Pseudomonas aeruginosa;
+
+Streptococcus faecalis;
+
+Clostridia redukujące siarczyny;
+
+ogólna liczba bakterii wyhodowanych na agarze w 1 dm3 wody w temperaturach +22°C/74 h oraz +37°C/24 h.
+
+Dziennik Ustaw
+
+Poz. 605
+Załącznik nr 2
+
+ZAKRES BADAŃ NIEZBĘDNYCH DO USTALENIA WŁAŚCIWOŚCI LECZNICZYCH PELOIDÓW
+1. Badanie właściwości fizykochemicznych:
+
+barwa;
+
+konsystencja;
+
+zapach;
+
+stopień humifikacji;
+
+zawartość wody;
+
+odczyn (pH) wyciągu wodnego;
+
+chłonność wody;
+
+objętość sedymentacyjna.
+2. Badanie zawartości składników:
+
+nieorganicznych (ogółem), nierozpuszczalnych w 10% kwasie solnym (krzemionka);
+
+organicznych (ogółem) oraz kwasów humusowych, bitumin, pektyn, białek i węglowodanów.
+3. Badanie wskaźników zanieczyszczenia mikrobiologicznego:
+
+bakterie grupy coli typu kałowego;
+
+Pseudomonas aeruginosa;
+
+Staphylococcus aureus;
+
+Enterobacteriacae;
+
+Candida albicans.
+
+Dziennik Ustaw
+
+Poz. 605
+Załącznik nr 3
+
+ZAKRES BADAŃ NIEZBĘDNYCH DO USTALENIA WŁAŚCIWOŚCI LECZNICZYCH KLIMATU,
+W TYM OCENY STANU SANITARNEGO POWIETRZA
+1. Określenie warunków klimatycznych poprzez elementy klimatu, do których należą:
+
+temperatura powietrza;
+
+usłonecznienie;
+
+zachmurzenie;
+
+wilgotność względna powietrza;
+
+ciśnienie atmosferyczne i ciśnienie pary wodnej;
+
+wiatry – siła i kierunek;
+
+opady atmosferyczne;
+
+zjawiska atmosferyczne: mgła, burze, wiatr fenowy i halny, pokrywa śnieżna, gołoledź.
+
+Przy określaniu klimatu uwzględniane są trzy kategorie danych statystycznych: przeciętnego stanu albo przeciętnej sumy
+rocznej elementów klimatu, ich wahań oraz wartości największych odchyleń od stanu przeciętnego (absolutne maksimum,
+absolutne minimum).
+2.4) Określenie zanieczyszczenia powietrza poprzez ocenę jakości powietrza, zgodnie z przepisami wydanymi na podstawie art. 86 ust. 1 i 2 oraz art. 90 ust. 3 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska (Dz. U. z 2017 r.
+poz. 519, z późn. zm.5)).
+3.4) Określenie poziomu hałasu zgodnie z przepisami wydanymi na podstawie art. 113 ust. 1 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska.
+4.4) Określenie poziomów pól elektromagnetycznych zgodnie z przepisami wydanymi na podstawie art. 122 ust. 1
+ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska.
+
+W brzmieniu ustalonym przez § 1 pkt 2 rozporządzenia, o którym mowa w odnośniku 2.
+Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2017 r. poz. 785, 898, 1089, 1529, 1566, 1888, 1999,
+2056, 2180 i 2290 oraz z 2018 r. poz. 9, 88 i 534.
+
+Dziennik Ustaw
+
+Poz. 605
+Załącznik nr 4
+
+KRYTERIA OCENY WŁAŚCIWOŚCI LECZNICZYCH WÓD I GAZÓW, PELOIDÓW I KLIMATU
+ORAZ ICH PRZYDATNOŚCI DO CELÓW LECZNICZYCH
+
+K ry t eria o ceny leczniczy ch w ła ściw o ści w ó d po dziemny ch
+1. Klasyfikacja fizykochemiczna wód podziemnych, które mogą być uznane za lecznicze
+
+Na podstawie składu chemicznego wody i jej właściwości oznaczonych według zakresu podanego w załączniku nr 1
+do rozporządzenia ust. 1–4 wody podziemne klasyfikuje się następująco:
+wody mineralne – wody zawierające w 1 dm3 co najmniej 1000 mg rozpuszczonych składników, w tym w szczególności: chlorki, siarczany i wodorowęglany sodu, wapnia i magnezu, występujące w poszczególnych wodach w różnych stosunkach ilościowych.
+
+W charakterystyce wody mineralnej podaje się procentową zawartość ogółu składników stałych, rozpuszczonych w danej
+wodzie oraz nazwy anionów i kationów, których udział ilościowy w przeliczeniu na miligramorównoważniki (meq)
+w 1 dm3 wody przekracza 20%, w kolejności malejących stężeń;
+wody swoiste (słabo zmineralizowane) – wody zawierające w dm3 poniżej 1000 mg rozpuszczonych składników stałych,
+w tym jeden lub więcej składników leczniczych swoistych, w podanych lub wyższych stężeniach:
+
+1 mg jodków – woda jodkowa,
+
+b) 1 mg siarczków lub innych związków siarki (II) – woda siarczkowa,
+
+2 mg fluorków – woda fluorkowa,
+
+d) 10 mg żelaza (II) – woda żelazista,
+
+70 mg kwasu metakrzemowego – woda krzemowa,
+
+1000 mg niezwiązanego dwutlenku węgla – szczawa,
+
+g) 250–999 mg niezwiązanego dwutlenku węgla – woda kwasowęglowa lub
+h) wykazująca na wypływie z ujęcia temperaturę co najmniej 20°C – woda termalna,
+
+wykazująca aktywność promieniotwórczą co najmniej 74 Bg/dm3 – woda radonowa.
+
+W charakterystyce wody swoistej wymienia się zawarte w niej składniki swoiste w porządku malejących stężeń;
+
+wody mineralne swoiste – wody mineralne zawierające jeden lub więcej składników swoistych wymienionych w pkt 2.
+W charakterystyce wody mineralnej swoistej podaje się procentową zawartość rozpuszczonych składników mineralnych, nazwy anionów i kationów, których udział ilościowy w przeliczeniu na miligramorównoważniki (meq) w 1 dm3
+wody przekracza 20%, oraz nazwę związaną z charakterystycznymi dla danej wody składnikami swoistymi, w porządku malejących stężeń.
+2. Wymagania organoleptyczne i fizykochemiczne
+
+Rodzaj
+właściwości
+
+Jednostka
+miary
+
+Wymagania dla wód leczniczych przeznaczonych do
+kuracji pitnych
+
+inhalacji
+
+kąpieli, płukania
+
+Barwa (Pt)
+
+mg/dm3
+
+poniżej 51)
+
+poniżej 51)
+
+Mętność
+
+mg/dm3
+
+poniżej 51)
+
+poniżej 101)
+
+Zapach
+
+Odczyn (pH)
+
+naturalny – swoisty, zależny od składników mineralnych
+zależny od składu
+chemicznego wody
+
+Uwaga: znak „-” oznacza, że wymagań w tym zakresie się nie określa.
+
+Wielkość dotyczy wody na stanowisku zabiegowym.
+
+Dziennik Ustaw
+
+Poz. 605
+
+3. Najwyższe dopuszczalne stężenia składników niepożądanych w nadmiernych stężeniach oraz toksycznych
+
+Nazwa składnika
+
+Najwyższe dopuszczalne stężenie w wodzie
+przeznaczonej do
+
+Jednostka
+stężenia
+
+kuracji pitnych
+
+inhalacji
+
+użytku
+zewnętrznego
+
+antymon
+
+mg/dm3
+
+0,01
+
+0,01
+
+azotany (III)
+
+mg/dm3
+
+0,02
+
+0,02
+
+azotany (V)
+
+mg/dm3
+
+10,00
+
+10,0
+
+20,0
+
+arsen (III + V)
+
+mg/dm3
+
+0,05x)
+
+0,1x)
+
+mg/dm3
+
+1,0x)
+
+10,0x)
+
+mg/dm3
+
+5,0x)
+
+30,0x)
+
+cyjanki
+
+mg/dm3
+
+0,01
+
+0,01
+
+0,01
+
+chrom (ogólny)
+
+mg/dm3
+
+0,01
+
+0,01
+
+glin
+
+mg/dm3
+
+kadm
+
+mg/dm3
+
+0,003
+
+0,003
+
+nikiel
+
+mg/dm
+
+0,03
+
+0,03
+
+ołów
+
+mg/dm3
+
+0,01
+
+0,01
+
+rtęć
+
+mg/dm3
+
+0,001
+
+0,001
+
+fenole
+
+mg/dm3
+
+0,002
+
+0,002
+
+0,002
+
+substancje powierzchniowo
+czynne (anionowe)
+
+nie występują
+
+pestycydy
+
+nie występują
+
+WWA (suma)
+w tym
+benzo(a)piren
+
+ng/dm3
+
+ng/dm3
+
+Uwaga: znak „-” oznacza, że wymagań w tym zakresie się nie określa.
+
+Wymagania dotyczą stosowania kuracji powyżej 1 miesiąca.
+
+Dziennik Ustaw
+
+Poz. 605
+
+4. Wymagania mikrobiologiczne
+Wymagania dla wody przeznaczonej do
+
+Rodzaj i liczba bakterii
+kuracji pitnych
+
+inhalacji
+
+kąpieli, płukania
+jam ciała
+
+Bakterie grupy coli w 0,25 dm3
+
+Bakterie grupy coli typu kałowego w 0,25 dm3
+
+Pseudomonas aeruginosa w 0,25 dm3
+
+Streptococcus faecalis w 0,25 dm3
+
+Clostridia redukujące siarczyny w 0,050 dm3
+
+Bakterie wyhodowane na agarze
+z 0,001 dm3 wody:
+1. w temp. ±37°C po 24 h
+
+2. w temp. +22°C po 72 h
+
+Bakterie z grupy Legionella w 1 dm3 wody
+
+Uwaga: znak „-” oznacza, że wymagań w tym zakresie się nie określa.
+II. K ry t eria o ceny leczniczy ch w ła ściw o ści pelo idó w
+Peloidem o właściwościach leczniczych jest surowiec pochodzący z nieodwodnionego złoża torfowego o udokumentowanych zasobach i stopniu humifikacji masy roślinnej powyżej 30%. Peloidy różnicuje się na surowiec typu wysokiego,
+przejściowego i niskiego z uwzględnieniem kryteriów podanych w tabeli 1.
+Za peloid leczniczy zostaje uznany peloid spełniający wymagania fizykochemiczne i mikrobiologiczne przedstawione
+w tabelach 1 i 2.
+1. Wymagania ogólne i fizykochemiczne peloidów
+Tabela 1
+
+Wilgotność %
+Typ peloidu
+
+Zdolność chłonięcia wody
+g H2O/1 g s.m.
+
+Objętość sedymentacyjna
+ml/1 g s.m.
+
+co najmniej
+
+Odczyn pH
+
+Zawartość składników
+w suchej masie %
+organiczne
+
+nieorganiczne
+
+od–do
+
+co najmniej
+
+nie więcej niż
+
+wysoki
+
+przejściowy
+
+niski
+
+niski zamulony
+
+50*)
+
+*) Części nierozpuszczonych w kwasie solnym (krzemionki) poniżej 10%.
+
+Dziennik Ustaw
+
+Poz. 605
+
+2. Wymagania mikrobiologiczne dla peloidów
+Tabela 2
+
+Rodzaj wskaźnika mikrobiologicznego
+
+Dopuszczalna liczba bakterii wyhodowanych w próbce 1 g peloidu
+o naturalnej wilgotności, przeznaczonej do
+kąpieli, okładów, zawijań
+
+zabiegów specjalnych
+
+Bakterie grupy coli
+
+Bakterie coli typu kałowego
+
+Pseudomonas aeruginosa
+
+Staphylococcus aureus
+
+Candida albicans
+
+Clostridium perfringens
+
+III. K ry t eria o ceny w ła ściw o ści leczniczy ch klima t u i st a nu sa nit a rneg o po w iet rza
+1. Parametry klimatu o właściwościach leczniczych:
+
+liczba godzin ze słońcem w roku co najmniej 1500;
+
+liczba dni z opadem (≥ 0,1 mm) w roku nie więcej niż 183;
+
+liczba dni z mgłą w okresie od października do marca nie więcej niż 50, a od kwietnia do września nie więcej niż 15.
+
+2. Klimat o właściwościach leczniczych nie powinien mieć cech stanowiących bodźce niekorzystne dla organizmu
+ludzkiego:
+
+częste występowanie dni parnych (ciśnienie pary wodnej ≥ 18,8 hPa);
+
+zbyt mała (poniżej 55%) lub zbyt duża (powyżej 86%) wilgotność względna powietrza;
+
+częste występowanie dni charakterystycznych termicznie: dni gorące (t max ≥ 25,0°C), dni upalne (t max ≥ 30,0°C),
+dni mroźne (t min ≥ −10,0°C), dni bardzo mroźne (t max < −10°C);
+
+długie okresy pogody pochmurnej (zachmurzenie 100%);
+
+zbyt małe przewietrzanie terenu (duża liczba dni z ciszą i bardzo małą prędkością wiatru, poniżej 2 m/s);
+
+częste występowanie dni z dużą prędkością wiatru, dni z ciszą i małą prędkością wiatru, poniżej 8 m/s;
+
+częste zmiany pogody (ponad 50% dni w miesiącu);
+
+częste występowanie burz i wiatru halnego;
+
+duże kontrasty dobowe temperatury i wilgotności powietrza związane z zastoiskami chłodnego powietrza i inwersjami
+temperatury;
+
+10) częste pojawianie się wysokich i niskich wartości temperatury odczuwalnej.
+3.6) Ocena właściwości leczniczych klimatu obejmuje kryteria jakości powietrza, ochrony przed hałasem i ochrony
+przed polami elektromagnetycznymi, zgodnie z przepisami wydanymi na podstawie:
+
+art. 86 ust. 1 i 2 oraz art. 90 ust. 3 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska;
+
+art. 113 ust. 1 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska;
+
+art. 122 ust. 1 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska.
+4. (uchylony).7)
+5. (uchylony).7)
+
+W brzmieniu ustalonym przez § 1 pkt 3 lit. a rozporządzenia, o którym mowa w odnośniku 2.
+Przez § 1 pkt 3 lit. b rozporządzenia, o którym mowa w odnośniku 2.
+
+Dziennik Ustaw
+
+– 10 –
+
+Poz. 605
+Załącznik nr 5
+
+...........................................................
+(nazwa instytucji wydającej świadectwo)
+
+...........................................................
+(adres)
+
+WZÓR
+
+ŚWIADECTWO
+potwierdzające właściwości lecznicze naturalnych surowców leczniczych i klimatu
+A. Naturalne surowce lecznicze (woda/peloidy)
+Stwierdza się, że ........................................................................................................................................................................
+(nazwa surowca leczniczego)
+
+pochodzący ze złoża zlokalizowanego w ..................................................................................................................................
+(nazwa i lokalizacja uzdrowiska lub miejscowości ubiegającej się o status uzdrowiska)
+
+...................................................................................................................................................................................................
+zlokalizowanego w ....................................................................................................................................................................
+(nazwa i lokalizacja złoża/ujęcia)
+
+następującej wielkości: ..............................................................................................................................................................
+(udokumentowane zasoby)
+
+ma następujące właściwości lecznicze: .....................................................................................................................................
+(charakterystyka właściwości leczniczych wody/peloidu)
+
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+i może być wykorzystywany w lecznictwie uzdrowiskowym do ...............................................................................................
+(wskazania do zastosowania w lecznictwie uzdrowiskowym)
+
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+
+B. Klimat
+Stwierdza się, że ........................................................................................................................................................................
+(nazwa i lokalizacja uzdrowiska lub miejscowości ubiegającej się o status uzdrowiska)
+
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+charakteryzuje się parametrami sanitarnymi powietrza .............................................................................................................
+...................................................................................................................................................................................................
+
+Dziennik Ustaw
+
+– 11 –
+
+Poz. 605
+
+warunkami bioklimatycznymi ...................................................................................................................................................
+...................................................................................................................................................................................................
+ma następujące właściwości lecznicze: .....................................................................................................................................
+(charakterystyka właściwości leczniczych klimatu)
+
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+i może być wykorzystywany w lecznictwie uzdrowiskowym do ...............................................................................................
+(wskazania do zastosowania w lecznictwie uzdrowiskowym)
+
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+
+..........................................................
+
+..........................................................
+
+(data)
+
+(podpis)
+
+Dziennik Ustaw
+
+– 12 –
+
+Poz. 605
+
+Charakterystyka i klasyfikacja fizykochemiczna naturalnego surowca leczniczego (wody/peloidy)
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+
+Dziennik Ustaw
+
+– 13 –
+
+Poz. 605
+
+Charakterystyka stanu sanitarnego powietrza i klimatu
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................
+...................................................................................................................................................................................................

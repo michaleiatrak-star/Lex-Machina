@@ -1,0 +1,1011 @@
+ŹRÓDŁO: Dz.U. 2019 poz. 1126 (ELI DU/2019/1126) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2019/1126/text.pdf
+SHA-256 PDF: 6ab40bab200557de8148d511a2f5e43ddb3ba8ed1e2c3b63ef851aeb98288fbe
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2019/1126; wzory_urzedowe.py sprawdz --online)
+
+Marek Głuch
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 17 czerwca 2019 r.
+Poz. 1126
+rozporządzenie
+MINISTRA FINANSÓW 1)
+z dnia 3 czerwca 2019 r.
+w sprawie wzorów informacji o lasach i deklaracji na podatek leśny
+Na podstawie art. 6 ust. 9 ustawy z dnia 30 października 2002 r. o podatku leśnym (Dz. U. z 2019 r. poz. 888) zarządza
+się, co następuje:
+§ 1. Określa się wzór:
+
+informacji o lasach (IL-1), stanowiący załącznik nr 1 do rozporządzenia;
+
+załącznika do informacji o lasach – dane o przedmiotach opodatkowania podlegających opodatkowaniu (ZIL-1), stanowiący załącznik nr 2 do rozporządzenia;
+
+załącznika do informacji o lasach – dane o przedmiotach opodatkowania zwolnionych z opodatkowania (ZIL-2), stanowiący załącznik nr 3 do rozporządzenia;
+
+załącznika do informacji o lasach – dane pozostałych podatników (ZIL-3), stanowiący załącznik nr 4 do rozporządzenia;
+
+deklaracji na podatek leśny (DL-1), stanowiący załącznik nr 5 do rozporządzenia;
+
+załącznika do deklaracji na podatek leśny – dane o przedmiotach opodatkowania podlegających opodatkowaniu
+(ZDL-1), stanowiący załącznik nr 6 do rozporządzenia;
+
+załącznika do deklaracji na podatek leśny – dane o przedmiotach opodatkowania zwolnionych z opodatkowania
+(ZDL-2), stanowiący załącznik nr 7 do rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie z dniem 1 lipca 2019 r.
+Minister Finansów: T. Czerwińska
+
+Minister Finansów kieruje działem administracji rządowej – finanse publiczne, na podstawie § 1 ust. 2 pkt 2 rozporządzenia Prezesa
+Rady Ministrów z dnia 10 stycznia 2018 r. w sprawie szczegółowego zakresu działania Ministra Finansów (Dz. U. poz. 92).
+
+Dziennik Ustaw
+
+Poz. 1126
+Załączniki do rozporządzenia Ministra Finansów
+z dnia 3 czerwca 2019 r. (poz. 1126)
+
+Załącznik nr 1
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM
+
+1. Identyfikator podatkowy NIP/numer PESEL (niepotrzebne skreślić)1)
+
+2. Nr dokumentu
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+IL-1
+INFORMACJA O LASACH
+Podstawa prawna:
+Składający:
+Termin składania:
+Miejsce składania:
+
+Art. 6 ust. 2 i 6 ustawy z dnia 30 października 2002 r. o podatku leśnym (Dz. U. z 2019 r. poz. 888), zwanej dalej „ustawą”.
+Osoby fizyczne będące właścicielami lasów, posiadaczami samoistnymi lasów, użytkownikami wieczystymi lasów,
+posiadaczami lasów stanowiących własność Skarbu Państwa lub jednostki samorządu terytorialnego.
+W terminie 14 dni od dnia zaistnienia okoliczności uzasadniających powstanie albo wygaśnięcie obowiązku podatkowego
+lub od dnia zaistnienia zmian mających wpływ na wysokość opodatkowania, o których mowa w art. 5 ust. 4 ustawy.
+Organ podatkowy właściwy ze względu na miejsce położenia przedmiotów opodatkowania.
+
+A. MIEJSCE I CEL SKŁADANIA INFORMACJI
+3. Nazwa i adres siedziby organu podatkowego
+4. Cel złożenia formularza (zaznaczyć właściwy kwadrat):
+
+❑1. złożenie informacji
+
+❑2. korekta informacji
+
+5. Okres – od którego informacja obowiązuje
+(miesiąc - rok) └────┴────┘-└────┴────┴────┴────┘
+
+B. PODMIOT ZOBOWIĄZANY DO ZŁOŻENIA INFORMACJI
+6. Rodzaj podmiotu (zaznaczyć właściwy kwadrat):
+
+❑1. właściciel, użytkownik wieczysty lub posiadacz ❑2. współwłaściciel, współużytkownik wieczysty lub współposiadacz
+
+C. DANE PODATNIKA
+C.1. DANE IDENTYFIKACYJNE
+7. Nazwisko
+
+8. Pierwsze imię
+
+9. Identyfikator REGON (w przypadku osób fizycznych REGON podaje się, o ile został nadany)
+└────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+Pola 10, 11, 12 wypełnia osoba fizyczna w przypadku, gdy numer PESEL nie został nadany.
+10. Data urodzenia (dzień - miesiąc - rok)
+
+11. Imię ojca
+
+12. Imię matki
+
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+C.2. ADRES ZAMIESZKANIA
+13. Kraj
+16. Gmina
+
+14. Województwo
+
+15. Powiat
+
+17. Ulica
+
+18. Nr domu
+
+20. Miejscowość
+
+19. Nr lokalu
+
+21. Kod pocztowy
+
+C.3. ADRES DO DORĘCZEŃ Należy wypełnić tylko wówczas, gdy adres do doręczeń jest inny niż w części C.2.
+22. Kraj
+25. Gmina
+
+23. Województwo
+
+24. Powiat
+
+26. Ulica
+
+27. Nr domu
+
+29. Miejscowość
+
+28. Nr lokalu
+
+30. Kod pocztowy
+
+D. DANE O LASACH PODLEGAJĄCYCH OPODATKOWANIU
+Powierzchnia w ha3)
+Lasy
+(z wyjątkiem lasów wchodzących w skład rezerwatów
+przyrody i parków narodowych)
+Lasy wchodzące w skład rezerwatów przyrody
+i parków narodowych
+
+IL-1(1)
+
+Dziennik Ustaw
+
+Poz. 1126
+
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM
+
+E. INFORMACJA O ZAŁĄCZNIKACH Informację należy składać wraz z odpowiednimi załącznikami, które stanowią jej integralną
+część.
+
+33. Liczba załączników ZIL-1
+
+34. Liczba załączników ZIL-2
+
+└────┴────┴────┘
+
+└────┴────┴────┘
+
+35. Dołączono załącznik ZIL-3
+
+❑1. tak
+
+❑2. nie
+
+F. DODATKOWE INFORMACJE
+
+Podanie informacji w części F nie jest obowiązkowe.
+
+36. Telefon podatnika / osoby reprezentującej podatnika4)
+
+37. E-mail podatnika / osoby reprezentującej podatnika4)
+
+38. Inne (np. określenie zdarzenia powodującego obowiązek złożenia informacji lub korekty informacji)
+
+G. PODPIS PODATNIKA (PODATNIKÓW) / OSOBY (OSÓB) REPREZENTUJĄCEJ PODATNIKA
+G.1. PODPIS PODATNIKA (1) / OSOBY REPREZENTUJĄCEJ PODATNIKA (1)4)
+Dotyczy podatnika wskazanego w części C.1.
+39. Pierwsze imię
+
+40. Nazwisko
+
+41. Data wypełnienia (dzień - miesiąc - rok)
+
+42. Podpis podatnika / osoby reprezentującej podatnika
+
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+G.2. PODPIS PODATNIKA (2) / OSOBY REPREZENTUJĄCEJ PODATNIKA (2)4)
+43. Pierwsze imię
+
+44. Nazwisko
+
+45. Data wypełnienia (dzień - miesiąc - rok)
+
+46. Podpis podatnika / osoby reprezentującej podatnika
+
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+G.3. PODPIS PODATNIKA (3) / OSOBY REPREZENTUJĄCEJ PODATNIKA (3)4)
+47. Pierwsze imię
+
+48. Nazwisko
+
+49. Data wypełnienia (dzień - miesiąc - rok)
+
+50. Podpis podatnika / osoby reprezentującej podatnika
+
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+H. ADNOTACJE ORGANU PODATKOWEGO
+51. Uwagi organu podatkowego
+
+Objaśnienia
+Numer PESEL wpisują podatnicy będący osobami fizycznymi objętymi rejestrem PESEL, nieprowadzący działalności gospodarczej
+lub niebędący zarejestrowanymi podatnikami podatku od towarów i usług. Identyfikator podatkowy NIP wpisują pozostali podatnicy.
+Zgodnie z przepisami Ordynacji podatkowej.
+Należy podać z dokładnością do czterech miejsc po przecinku.
+Niepotrzebne skreślić.
+Pouczenie
+
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie podatku na uszczuplenie grozi odpowiedzialność przewidziana w Kodeksie karnym
+skarbowym.
+
+IL-1(1)
+
+- DANE O PRZEDMIOTACH OPODATKOWANIA
+PODLEGAJĄCYCH OPODATKOWANIU
+
+5. Pierwsze imię
+
+Nr działki
+
+Powierzchnia
+w ha3)
+
+Forma władania4)
+
+ZIL-1(1)
+
+Numer PESEL wpisują podatnicy będący osobami fizycznymi objętymi rejestrem PESEL, nieprowadzący działalności gospodarczej lub niebędący zarejestrowanymi podatnikami podatku od towarów i usług.
+Identyfikator podatkowy NIP wpisują pozostali podatnicy.
+Numer obrębu należy podać wraz z numerem arkusza mapy ewidencyjnej w przypadku, gdy działki numerowane są w ramach arkusza mapy.
+Należy podać z dokładnością do czterech miejsc po przecinku.
+Należy podać jedną z form władania: własność, użytkowanie wieczyste, posiadanie samoistne, posiadanie zależne lub posiadanie bez tytułu prawnego.
+
+Nr obrębu
+(arkusza
+mapy)2)
+
+Nr księgi wieczystej
+(zbioru dokumentów)
+
+Położenie (adres, w tym dzielnica)
+
+└────┴────┴────┘
+
+3. Nr załącznika
+
+Dziennik Ustaw
+
+B.1. LASY (z wyjątkiem lasów wchodzących w skład rezerwatów przyrody i parków narodowych)
+
+B. DANE O POSZCZEGÓLNYCH PRZEDMIOTACH OPODATKOWANIA PODLEGAJĄCYCH OPODATKOWANIU
+
+4. Nazwisko
+
+2. Nr dokumentu
+
+ZAŁĄCZNIK DO INFORMACJI O LASACH
+
+A. DANE PODATNIKA WSKAZANEGO W CZĘŚCI C.1 INFORMACJI IL-1
+
+ZIL-1
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+1. Identyfikator podatkowy NIP/numer PESEL (niepotrzebne skreślić)1)
+
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+Załącznik nr 2
+
+Poz. 1126
+
+ZIL-1(1)
+
+Nr księgi wieczystej
+(zbioru dokumentów)
+
+Położenie (adres, w tym dzielnica)
+
+Nr obrębu
+(arkusza
+mapy)2)
+
+Nr działki
+
+B.2. LASY WCHODZĄCE W SKŁAD REZERWATÓW PRZYRODY I PARKÓW NARODOWYCH
+
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+Powierzchnia
+w ha3)
+
+Forma władania4)
+
+Dziennik Ustaw
+Poz. 1126
+
+- DANE O PRZEDMIOTACH OPODATKOWANIA
+ZWOLNIONYCH Z OPODATKOWANIA
+
+5. Pierwsze imię
+
+Nr działki
+
+Powierzchnia
+w ha3)
+
+Podstawa prawna zwolnienia4)
+
+ZIL-2(1)
+
+Numer PESEL wpisują podatnicy będący osobami fizycznymi objętymi rejestrem PESEL, nieprowadzący działalności gospodarczej lub niebędący zarejestrowanymi podatnikami podatku od towarów i usług.
+Identyfikator podatkowy NIP wpisują pozostali podatnicy.
+Numer obrębu należy podać wraz z numerem arkusza mapy ewidencyjnej w przypadku, gdy działki numerowane są w ramach arkusza mapy.
+Należy podać z dokładnością do czterech miejsc po przecinku.
+Należy podać jednostkę redakcyjną z ustawy lub uchwały rady gminy.
+
+Nr obrębu
+(arkusza
+mapy)2)
+
+Nr księgi wieczystej
+(zbioru dokumentów)
+
+Położenie (adres, w tym dzielnica)
+
+└────┴────┴────┘
+
+3. Nr załącznika
+
+Dziennik Ustaw
+
+B.1. LASY (z wyjątkiem lasów wchodzących w skład rezerwatów przyrody i parków narodowych)
+
+B. DANE O POSZCZEGÓLNYCH PRZEDMIOTACH OPODATKOWANIA ZWOLNIONYCH Z OPODATKOWANIA
+
+4. Nazwisko
+
+2. Nr dokumentu
+
+ZAŁĄCZNIK DO INFORMACJI O LASACH
+
+A. DANE PODATNIKA WSKAZANEGO W CZĘŚCI C.1 INFORMACJI IL-1
+
+ZIL-2
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+1. Identyfikator podatkowy NIP/numer PESEL (niepotrzebne skreślić)1)
+
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+Załącznik nr 3
+
+Poz. 1126
+
+ZIL-2(1)
+
+Nr księgi wieczystej
+(zbioru dokumentów)
+
+Położenie (adres, w tym dzielnica)
+
+Nr obrębu
+(arkusza
+mapy)2)
+
+Nr działki
+
+B.2. LASY WCHODZĄCE W SKŁAD REZERWATÓW PRZYRODY I PARKÓW NARODOWYCH
+
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+Powierzchnia
+w ha3)
+
+Podstawa prawna zwolnienia4)
+
+Dziennik Ustaw
+Poz. 1126
+
+Dziennik Ustaw
+
+Poz. 1126
+Załącznik nr 4
+
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+1. Identyfikator podatkowy NIP/numer PESEL (niepotrzebne skreślić)1)
+
+2. Nr dokumentu
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+ZIL-3
+ZAŁĄCZNIK DO INFORMACJI O LASACH
+- DANE POZOSTAŁYCH PODATNIKÓW
+A. DANE PODATNIKA WSKAZANEGO W CZĘŚCI C.1 INFORMACJI IL-1
+3. Nazwisko
+
+4. Pierwsze imię
+
+B. DANE IDENTYFIKACYJNE PODATNIKA WSKAZANEGO W CZĘŚCI G.2 INFORMACJI IL-1
+5. Nazwisko
+
+6. Pierwsze imię
+
+7. Identyfikator podatkowy NIP1)
+
+8. Numer PESEL1)
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+9. Identyfikator REGON (w przypadku osób fizycznych REGON podaje się, o ile został nadany)
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+Pola 10, 11, 12 wypełnia osoba fizyczna w przypadku, gdy numer PESEL nie został nadany.
+10. Data urodzenia (dzień-miesiąc-rok)
+
+11. Imię ojca
+
+12. Imię matki
+
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+B.1. ADRES ZAMIESZKANIA
+13. Kraj
+
+14. Województwo
+
+16. Gmina
+
+15. Powiat
+
+17. Ulica
+
+18. Nr domu
+
+20. Miejscowość
+
+19. Nr lokalu
+
+21. Kod pocztowy
+
+B.2. ADRES DO DORĘCZEŃ Należy wypełnić tylko wówczas, gdy adres do doręczeń jest inny niż w części B.1.
+22. Kraj
+
+23. Województwo
+
+25. Gmina
+
+24. Powiat
+
+26. Ulica
+
+27. Nr domu
+
+29. Miejscowość
+
+28. Nr lokalu
+
+30. Kod pocztowy
+
+C. DANE IDENTYFIKACYJNE PODATNIKA WSKAZANEGO W CZĘŚCI G.3 INFORMACJI IL-1
+31. Nazwisko
+
+32. Pierwsze imię
+
+33. Identyfikator podatkowy NIP1)
+
+34. Numer PESEL1)
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+35. Identyfikator REGON (w przypadku osób fizycznych REGON podaje się, o ile został nadany)
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+Pola 36, 37, 38 wypełnia osoba fizyczna w przypadku, gdy numer PESEL nie został nadany.
+36. Data urodzenia (dzień-miesiąc-rok)
+
+37. Imię ojca
+
+38. Imię matki
+
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+C.1. ADRES ZAMIESZKANIA
+39. Kraj
+42. Gmina
+46. Miejscowość
+
+40. Województwo
+
+41. Powiat
+
+43. Ulica
+
+44. Nr domu
+
+45. Nr lokalu
+
+47. Kod pocztowy
+
+ZIL-3(1)
+
+Dziennik Ustaw
+
+Poz. 1126
+
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+C.2. ADRES DO DORĘCZEŃ Należy wypełnić tylko wówczas, gdy adres do doręczeń jest inny niż w części C.1.
+48. Kraj
+
+49. Województwo
+
+51. Gmina
+
+52. Ulica
+
+55. Miejscowość
+
+50. Powiat
+53. Nr domu
+
+54. Nr lokalu
+
+56. Kod pocztowy
+
+Numer PESEL wpisują podatnicy będący osobami fizycznymi objętymi rejestrem PESEL, nieprowadzący działalności gospodarczej lub niebędący
+zarejestrowanymi podatnikami podatku od towarów i usług. Identyfikator podatkowy NIP wpisują pozostali podatnicy.
+
+ZIL-3(1)
+
+Dziennik Ustaw
+
+– 10 –
+
+Poz. 1126
+Załącznik nr 5
+
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM
+
+1. Identyfikator podatkowy NIP/numer PESEL (niepotrzebne skreślić)1)
+
+2. Nr dokumentu
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+DL-1
+DEKLARACJA NA PODATEK LEŚNY
+NA ROK
+Podstawa prawna:
+Składający:
+
+3. Rok
+└────┴────┴────┴────┘
+
+Art. 6 ust. 5, 6 i 7 ustawy z dnia 30 października 2002 r. o podatku leśnym (Dz. U. z 2019 r. poz. 888), zwanej dalej „ustawą”.
+Osoby prawne, jednostki organizacyjne, w tym spółki, nieposiadające osobowości prawnej, jednostki organizacyjne Lasów
+Państwowych, a także jednostki organizacyjne Krajowego Ośrodka Wsparcia Rolnictwa będące właścicielami lasów,
+posiadaczami samoistnymi lasów, użytkownikami wieczystymi lasów, posiadaczami lasów stanowiących własność Skarbu
+Państwa lub jednostki samorządu terytorialnego oraz osoby fizyczne będące współwłaścicielami lub współposiadaczami
+lasów z osobami prawnymi lub z jednostkami organizacyjnymi, w tym spółkami, nieposiadającymi osobowości prawnej.
+Do dnia 15 stycznia danego roku podatkowego lub w terminie 14 dni od dnia wystąpienia okoliczności uzasadniających
+powstanie obowiązku podatkowego lub od dnia zaistnienia zmian mających wpływ na wysokość opodatkowania, o których
+mowa w art. 5 ust. 4 ustawy.
+Organ podatkowy właściwy ze względu na miejsce położenia przedmiotów opodatkowania.
+
+Termin składania:
+Miejsce składania:
+
+A. MIEJSCE I CEL SKŁADANIA DEKLARACJI2)
+4. Nazwa i adres siedziby organu podatkowego
+5. Cel złożenia formularza (zaznaczyć właściwy kwadrat):
+
+❑1. złożenie deklaracji
+
+❑2. korekta deklaracji
+
+6. Okres – od którego deklaracja obowiązuje
+(miesiąc) └────┴────┘
+
+B. PODMIOT ZOBOWIĄZANY DO ZŁOŻENIA DEKLARACJI
+7. Rodzaj podmiotu (zaznaczyć właściwy kwadrat):
+
+❑1. właściciel, użytkownik wieczysty lub posiadacz ❑2. współwłaściciel, współużytkownik wieczysty lub współposiadacz
+
+C. DANE PODATNIKA
+
+* - dotyczy podatnika niebędącego osobą fizyczną ** - dotyczy podatnika będącego osobą fizyczną
+
+C.1. DANE IDENTYFIKACYJNE
+8. Rodzaj podatnika (zaznaczyć właściwy kwadrat):
+
+❑ 2. osoba prawna
+
+1. osoba fizyczna
+9. Nazwa pełna * / Nazwisko **
+
+❑ 3. jednostka organizacyjna, w tym spółka, nieposiadająca osobowości prawnej
+10. Nazwa skrócona * / Pierwsze imię**
+
+11. Identyfikator REGON (w przypadku osób fizycznych REGON podaje się, o ile został nadany)
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+Pola 12, 13, 14 wypełnia osoba fizyczna w przypadku, gdy numer PESEL nie został nadany.
+12. Data urodzenia (dzień - miesiąc - rok)
+
+13. Imię ojca
+
+14. Imię matki
+
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+C.2. ADRES SIEDZIBY * / ADRES ZAMIESZKANIA **
+15. Kraj
+18. Gmina
+
+16. Województwo
+
+17. Powiat
+
+19. Ulica
+
+22. Miejscowość
+
+20. Nr domu
+
+21. Nr lokalu
+
+23. Kod pocztowy
+
+C.3. ADRES DO DORĘCZEŃ Należy wypełnić tylko wówczas, gdy adres do doręczeń jest inny niż w części C.2.
+24. Kraj
+27. Gmina
+31. Miejscowość
+
+25. Województwo
+
+26. Powiat
+
+28. Ulica
+
+29. Nr domu
+
+30. Nr lokalu
+
+32. Kod pocztowy
+
+DL-1(1)
+
+Dziennik Ustaw
+
+– 11 –
+
+Poz. 1126
+
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM
+
+D. DANE O LASACH PODLEGAJĄCYCH OPODATKOWANIU
+Powierzchnia w ha4)
+
+Lasy
+(z wyjątkiem lasów wchodzących w skład rezerwatów
+przyrody i parków narodowych)
+Lasy wchodzące w skład rezerwatów przyrody
+i parków narodowych
+
+Stawka podatku
+
+Kwota podatku za okres,
+którego dotyczy deklaracja5)
+
+E. WYSOKOŚĆ ZOBOWIĄZANIA PODATKOWEGO I RAT PODATKU
+Łączna kwota podatku za okres, którego dotyczy deklaracja
+
+Suma kwot podatku z poz. 35 i 38.
+Kwota podatku za miesiące nieobjęte deklaracją6)
+
+Jeżeli w poz. 5 zaznaczono kwadrat 1, należy wpisać 0.
+Wysokość zobowiązania podatkowego7)
+
+Suma kwot z poz. 39 i 40 (po zaokrągleniu do pełnych złotych).
+
+Suma kwot z poz. od 42 do 53 musi być równa kwocie z poz. 417). W przypadku korekty deklaracji raty, które nie zostały objęte korektą, pozostają
+bez zmian.
+Kwota I raty
+
+Kwota III raty
+
+Kwota V raty
+
+Kwota VII raty
+
+Kwota IX raty
+
+Kwota XI raty
+
+Kwota II raty
+
+Kwota IV raty
+
+Kwota VI raty
+
+Kwota VIII raty
+
+Kwota X raty
+
+Kwota XII raty
+
+54. Liczba załączników ZDL-1
+
+55. Liczba załączników ZDL-2
+└────┴────┴────┘
+
+└────┴────┴────┘
+
+G. KONTAKT DO OSOBY ODPOWIEDZIALNEJ ZA SPORZĄDZENIE DEKLARACJI
+I DODATKOWE INFORMACJE
+Podanie informacji w części G nie jest obowiązkowe.
+56. Telefon
+
+57. E-mail
+
+58. Inne (np. określenie zdarzenia powodującego obowiązek złożenia deklaracji)
+
+H. PODPIS PODATNIKA I OSÓB REPREZENTUJĄCYCH PODATNIKA
+H.1. PODPIS PODATNIKA
+59. Pierwsze imię
+
+60. Nazwisko
+
+61. Data wypełnienia (dzień - miesiąc - rok)
+
+62. Podpis podatnika
+
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+H.2. PODPISY OSÓB REPREZENTUJĄCYCH PODATNIKA
+63. Pierwsze imię
+
+64. Nazwisko
+
+65. Data wypełnienia (dzień - miesiąc - rok)
+
+66. Podpis osoby reprezentującej podatnika
+
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+67. Pierwsze imię
+
+68. Nazwisko
+
+69. Data wypełnienia (dzień - miesiąc - rok)
+
+70. Podpis osoby reprezentującej podatnika
+
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+DL-1(1)
+
+F. INFORMACJA O ZAŁĄCZNIKACH Deklarację należy składać wraz z odpowiednimi załącznikami, które stanowią jej integralną
+część.
+
+Dziennik Ustaw
+
+– 12 –
+
+Poz. 1126
+
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM
+
+I. ADNOTACJE ORGANU PODATKOWEGO
+71. Uwagi organu podatkowego
+
+Objaśnienia
+
+Numer PESEL wpisują podatnicy będący osobami fizycznymi objętymi rejestrem PESEL, nieprowadzący działalności gospodarczej lub
+niebędący zarejestrowanymi podatnikami podatku od towarów i usług. Identyfikator podatkowy NIP wpisują pozostali podatnicy.
+Z wyjątkiem poz. 5 kwadrat 1, ilekroć jest mowa o deklaracji, rozumie się przez to również korektę deklaracji.
+Zgodnie z przepisami Ordynacji podatkowej.
+Należy podać z dokładnością do czterech miejsc po przecinku.
+Kwotę podatku należy obliczyć, mnożąc podstawę opodatkowania przez stawkę podatku, proporcjonalnie do liczby miesięcy, których
+dotyczy deklaracja.
+W przypadku korekty deklaracji należy wpisać sumę miesięcznych kwot podatku za miesiące nieobjęte składaną korektą deklaracji.
+Kwotę podatku (rat podatku) zaokrągla się do pełnych złotych, w ten sposób, że końcówki kwot wynoszące mniej niż 50 groszy pomija
+się, a końcówki kwot wynoszące 50 i więcej groszy podwyższa się do pełnych złotych.
+W ostatniej racie następuje wyrównanie do kwoty zobowiązania podatkowego (poz. 41).
+Obliczony w deklaracji podatek należy wpłacać w ratach proporcjonalnych do czasu trwania obowiązku podatkowego w terminach do
+dnia 15 każdego miesiąca.
+W przypadku gdy kwota podatku nie przekracza 100 zł, podatek jest płatny jednorazowo w terminie płatności pierwszej raty.
+Pouczenia
+
+W przypadku niewpłacenia w obowiązujących terminach zobowiązania podatkowego lub raty podatku lub wpłacenia ich w niepełnej wysokości
+niniejsza deklaracja stanowi podstawę do wystawienia tytułu wykonawczego, zgodnie z przepisami o postępowaniu egzekucyjnym w administracji.
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie podatku na uszczuplenie grozi odpowiedzialność przewidziana w Kodeksie karnym
+skarbowym.
+
+DL-1(1)
+
+2. Nr dokumentu
+
+- PODLEGAJĄCYCH OPODATKOWANIU
+- DANE O PRZEDMIOTACH OPODATKOWANIA
+
+ZAŁĄCZNIK DO DEKLARACJI NA PODATEK LEŚNY
+
+* - dotyczy podatnika niebędącego osobą fizyczną
+
+** - dotyczy podatnika będącego osobą fizyczną
+
+5. Nazwa skrócona * / Pierwsze imię **
+
+Nr działki
+
+Powierzchnia
+w ha3)
+
+Forma władania4)
+
+ZDL-1(1)
+
+Numer PESEL wpisują podatnicy będący osobami fizycznymi objętymi rejestrem PESEL, nieprowadzący działalności gospodarczej lub niebędący zarejestrowanymi podatnikami podatku od towarów i usług.
+Identyfikator podatkowy NIP wpisują pozostali podatnicy.
+Numer obrębu należy podać wraz z numerem arkusza mapy ewidencyjnej w przypadku, gdy działki numerowane są w ramach arkusza mapy.
+Należy podać z dokładnością do czterech miejsc po przecinku.
+Należy podać jedną z form władania: własność, użytkowanie wieczyste, posiadanie samoistne, posiadanie zależne lub posiadanie bez tytułu prawnego.
+
+Nr obrębu
+(arkusza
+mapy)2)
+
+– 13 –
+
+Nr księgi wieczystej
+(zbioru dokumentów)
+
+Położenie (adres, w tym dzielnica)
+
+└────┴────┴────┘
+
+3. Nr załącznika
+
+Dziennik Ustaw
+
+B.1. LASY (z wyjątkiem lasów wchodzących w skład rezerwatów przyrody i parków narodowych)
+
+B. DANE O POSZCZEGÓLNYCH PRZEDMIOTACH OPODATKOWANIA PODLEGAJĄCYCH OPODATKOWANIU
+
+4. Nazwa pełna * / Nazwisko **
+
+A. DANE PODATNIKA WSKAZANEGO W CZĘŚCI C.1 DEKLARACJI DL-1
+
+ZDL-1
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+1. Identyfikator podatkowy NIP/numer PESEL (niepotrzebne skreślić)1)
+
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+Załącznik nr 6
+
+Poz. 1126
+
+Nr księgi wieczystej
+(zbioru dokumentów)
+
+Położenie (adres, w tym dzielnica)
+
+Nr obrębu
+(arkusza
+mapy)2)
+
+Nr działki
+
+Powierzchnia
+w ha3)
+
+Forma władania4)
+
+Dziennik Ustaw
+– 14 –
+
+ZDL-1(1)
+
+B.2. LASY WCHODZĄCE W SKŁAD REZERWATÓW PRZYRODY I PARKÓW NARODOWYCH
+
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+Poz. 1126
+
+- DANE O PRZEDMIOTACH OPODATKOWANIA
+ZWOLNIONYCH Z OPODATKOWANIA
+
+* - dotyczy podatnika niebędącego osobą fizyczną
+
+** - dotyczy podatnika będącego osobą fizyczną
+
+5. Nazwa skrócona * / Pierwsze imię **
+
+Nr działki
+
+Powierzchnia
+w ha3)
+
+Podstawa prawna zwolnienia4)
+
+ZDL-2(1)
+
+Numer PESEL wpisują podatnicy będący osobami fizycznymi objętymi rejestrem PESEL, nieprowadzący działalności gospodarczej lub niebędący zarejestrowanymi podatnikami podatku od towarów i usług.
+Identyfikator podatkowy NIP wpisują pozostali podatnicy.
+Numer obrębu należy podać wraz z numerem arkusza mapy ewidencyjnej w przypadku, gdy działki numerowane są w ramach arkusza mapy.
+Należy podać z dokładnością do czterech miejsc po przecinku.
+Należy podać jednostkę redakcyjną z ustawy lub uchwały rady gminy.
+
+Nr obrębu
+(arkusza
+mapy)2)
+
+– 15 –
+
+Nr księgi wieczystej
+(zbioru dokumentów)
+
+Położenie (adres, w tym dzielnica)
+
+└────┴────┴────┘
+
+3. Nr załącznika
+
+Dziennik Ustaw
+
+B.1. LASY (z wyjątkiem lasów wchodzących w skład rezerwatów przyrody i parków narodowych)
+
+B. DANE O POSZCZEGÓLNYCH PRZEDMIOTACH OPODATKOWANIA ZWOLNIONYCH Z OPODATKOWANIA
+
+4. Nazwa pełna * / Nazwisko **
+
+2. Nr dokumentu
+
+ZAŁĄCZNIK DO DEKLARACJI NA PODATEK LEŚNY
+
+A. DANE PODATNIKA WSKAZANEGO W CZĘŚCI C.1 DEKLARACJI DL-1
+
+ZDL-2
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+1. Identyfikator podatkowy NIP/numer PESEL (niepotrzebne skreślić)1)
+
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+Załącznik nr 7
+
+Poz. 1126
+
+Nr księgi wieczystej
+(zbioru dokumentów)
+
+Położenie (adres, w tym dzielnica)
+
+Nr obrębu
+(arkusza
+mapy)2)
+
+Nr działki
+
+Powierzchnia
+w ha3)
+
+Podstawa prawna zwolnienia4)
+
+Dziennik Ustaw
+– 16 –
+
+ZDL-2(1)
+
+B.2. LASY WCHODZĄCE W SKŁAD REZERWATÓW PRZYRODY I PARKÓW NARODOWYCH
+
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+Poz. 1126

@@ -1,0 +1,168 @@
+ŹRÓDŁO: Dz.U. 2022 poz. 1372 (ELI DU/2022/1372) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2022/1372/text.pdf
+SHA-256 PDF: 164f21ecbdc6f3d3ba792a4f31eea04b91fe9e17d8965d1e4e65fe2d0326a3eb
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2022/1372; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 30 czerwca 2022 r.
+Poz. 1372
+ROZPORZĄDZENIE
+MINISTRA ZDROWIA 1)
+z dnia 24 czerwca 2022 r.
+w sprawie wzoru dokumentu „Prawo wykonywania zawodu fizjoterapeuty”
+Na podstawie art. 24 ust. 2 ustawy z dnia 25 września 2015 r. o zawodzie fizjoterapeuty (Dz. U. z 2022 r. poz. 168)
+zarządza się, co następuje:
+§ 1. Rozporządzenie określa:
+
+wzór dokumentu „Prawo wykonywania zawodu fizjoterapeuty”;
+
+szczegółowe rodzaje zabezpieczenia dokumentu „Prawo wykonywania zawodu fizjoterapeuty” przed przerobieniem,
+podrobieniem lub użyciem przez osobę nieuprawnioną.
+§ 2. Wzór dokumentu „Prawo wykonywania zawodu fizjoterapeuty” jest określony w załączniku do rozporządzenia.
+
+§ 3. Dokument, o którym mowa w § 1 pkt 1, jest wykonany z tworzywa niewykazującego luminescencji w promieniowaniu ultrafioletowym oraz zawiera następujące elementy zabezpieczające przed przerobieniem, podrobieniem lub użyciem
+przez osobę nieuprawnioną:
+
+zabezpieczający wzór tła odporny na podrabianie metodą skanowania, drukowania czy kopiowania:
+
+tło giloszowe wykonane w technice druku irysowego z elementami druku reliefowego,
+
+linie giloszowe nachodzące na pole fotografii;
+
+element wykonany farbą optycznie zmienną;
+
+element graficzny wykonany farbą widoczną w świetle widzialnym i jednocześnie wykazującą luminescencję w promieniowaniu ultrafioletowym;
+
+mikrodruki;
+
+grawerowanie laserowe.
+
+§ 4. Dokumenty „Prawo wykonywania zawodu fizjoterapeuty” wydane przed dniem wejścia w życie niniejszego rozporządzenia zachowują ważność.
+§ 5. Rozporządzenie wchodzi w życie po upływie 7 dni od dnia ogłoszenia.2)
+Minister Zdrowia: A. Niedzielski
+
+Minister Zdrowia kieruje działem administracji rządowej – zdrowie, na podstawie § 1 ust. 2 rozporządzenia Prezesa Rady Ministrów
+z dnia 27 sierpnia 2020 r. w sprawie szczegółowego zakresu działania Ministra Zdrowia (Dz. U. z 2021 r. poz. 932).
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Zdrowia z dnia 4 kwietnia 2017 r. w sprawie wzoru dokumentu
+„Prawo wykonywania zawodu fizjoterapeuty” (Dz. U. z 2020 r. poz. 1715), które traci moc z dniem wejścia w życie niniejszego
+rozporządzenia na podstawie art. 12 pkt 3 ustawy z dnia 24 czerwca 2021 r. o zmianie ustawy o Agencji Badań Medycznych oraz
+niektórych innych ustaw (Dz. U. poz. 1559).
+
+Dziennik Ustaw
+
+WZÓR
+WZÓR
+
+WZÓR
+awers
+
+awers
+awers
+
+rewers
+rewers
+rewers
+
+Załącznik do rozporządzenia
+Ministra Zdrowia z dnia 24
+czerwca
+r. (poz. ….)
+Poz. 1372
+Załącznik2022
+do rozporządzenia
+Ministra Zdrowia z dnia 24
+do rozporządzenia Ministra Zdrowia
+czerwcaZałącznik
+(poz.2022
+z2022
+dnia 24 r.
+czerwca
+r. (poz. 1372)
+
+Dziennik Ustaw
+
+Poz. 1372
+
+Opis dokumentu:
+Wzór dokumentu „Prawo wykonywania zawodu fizjoterapeuty” ma formę spersonalizowanej karty identyfikacyjnej
+o wymiarach 85,60 mm × 53,98 mm (format ID-1), wykonanej z poliwęglanu niewykazującego luminescencji w promieniowaniu ultrafioletowym. Dokument personalizowany jest przy użyciu wielkich liter i cyfr z wykorzystaniem techniki grawerowania laserowego.
+Awers:
+1. Wykonany w kolorze białym napis: „Prawo wykonywania zawodu fizjoterapeuty” oraz wykonany w systemie znaków
+Braille’a skrót „PWZFz”.
+2. Wykonane w kolorze czarnym napisy:
+
+„Nazwisko”;
+
+„Imię/imiona”;
+
+„Nr PESEL*”;
+
+„Numer Prawa wykonywania zawodu fizjoterapeuty”;
+
+„Seria i nr”;
+
+„* w przypadku jego braku – cechy dokumentu potwierdzającego tożsamość: nazwę, numer dokumentu oraz kraj wydania”.
+3. Zabezpieczenia przed fałszerstwem:
+
+tło giloszowe wykonane w technice druku irysowego z elementami druku reliefowego;
+
+mikrodruki;
+
+element graficzny wykonany farbą widoczną w świetle widzialnym i jednocześnie wykazujący luminescencję w promieniowaniu ultrafioletowym.
+
+4. W procesie personalizacji dokumentu nanoszone są w sposób zapewniający trwałe i bezpieczne użytkowanie następujące dane:
+
+wizerunek twarzy fizjoterapeuty, wykonany zgodnie z zasadami określonymi w ustawie z dnia 6 sierpnia 2010 r. o dowodach osobistych (Dz. U. z 2022 r. poz. 671), naniesiony w odcieniach szarości, w rozdzielczości co najmniej
+300 dpi; wzór tła oraz fotografia nachodzą na siebie w miejscu przeznaczonym na umieszczenie fotografii;
+
+numer „Prawa wykonywania zawodu fizjoterapeuty”, umieszczony pod napisem „Numer Prawa wykonywania zawodu
+fizjoterapeuty”;
+
+nazwisko posiadacza dokumentu, umieszczone pod napisem „Nazwisko”;
+
+imię/imiona posiadacza dokumentu, umieszczone pod napisem „Imię/imiona”;
+
+nr PESEL posiadacza dokumentu, a w przypadku jego braku – cechy dokumentu potwierdzającego tożsamość: nazwę,
+numer dokumentu oraz kraj wydania, umieszczone pod napisem „Nr PESEL*”;
+
+seria i nr blankietu, umieszczone obok napisu „Seria i nr”;
+
+w górnym prawym rogu wizerunek orła ustalony dla godła Rzeczypospolitej Polskiej, umieszczony według wzoru,
+w białym okręgu o wymiarach 14,6 mm, umieszczony w odległości 10,5 mm licząc od górnej krawędzi i 2,6 mm licząc
+od prawej krawędzi.
+
+Dziennik Ustaw
+
+Poz. 1372
+
+Rewers:
+1. Wykonany w kolorze białym napis: „Prawo wykonywania zawodu fizjoterapeuty” oraz wykonany w systemie znaków
+Braille’a skrót „PWZFz”.
+2. Wykonane w kolorze czarnym napisy:
+
+„jest jedynym dokumentem potwierdzającym prawo wykonywania zawodu fizjoterapeuty na obszarze Rzeczypospolitej
+Polskiej”;
+
+„Data i nr uchwały Krajowej Rady Fizjoterapeutów”;
+
+„Podpis Prezesa Krajowej Rady Fizjoterapeutów”.
+
+3. Wykonany w kolorze fioletowym napis: „Fizjoterapeuta wykonuje zawód z należytą starannością, zgodnie z zasadami
+etyki zawodowej, poszanowaniem praw pacjenta, dbałością o jego bezpieczeństwo i wykorzystując wskazania aktualnej
+wiedzy medycznej.”.
+4. Zabezpieczenia przed fałszerstwem:
+
+tło giloszowe wykonane w technice druku irysowego z elementami druku reliefowego;
+
+mikrodruki;
+
+element wykonany farbą optycznie zmienną.
+
+5. W procesie personalizacji dokumentu nanoszone są w sposób zapewniający trwałe i bezpieczne użytkowanie następujące dane:
+
+data i nr uchwały Krajowej Rady Fizjoterapeutów, umieszczone pod napisem „Data i nr uchwały Krajowej Rady
+Fizjoterapeutów”;
+
+podpis Prezesa Krajowej Rady Fizjoterapeutów, umieszczony pod napisem „Podpis Prezesa Krajowej Rady Fizjoterapeutów”.

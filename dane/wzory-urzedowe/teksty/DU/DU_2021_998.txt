@@ -1,0 +1,1033 @@
+ŹRÓDŁO: Dz.U. 2021 poz. 998 (ELI DU/2021/998) - tekst jednolity; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2021/998/text.pdf
+SHA-256 PDF: eb7c134cc22fe5a8a7c853d5d3c5e0d96cc05a9d91778fffb16acaf95cd8470e
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2021/998; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 1 czerwca 2021 r.
+Poz. 998
+OBWIESZCZENIE
+MINISTRA KLIMATU I ŚRODOWISKA 1)
+z dnia 14 maja 2021 r.
+w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Środowiska w sprawie operatu ewidencyjnego
+oraz wzorów informacji o zmianach zasobów złoża kopaliny
+1. Na podstawie art. 16 ust. 3 ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych
+aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst rozporządzenia Ministra Środowiska z dnia 15 listopada 2011 r. w sprawie operatu ewidencyjnego oraz wzorów informacji
+o zmianach zasobów złoża kopaliny (Dz. U. poz. 1568), z uwzględnieniem zmiany wprowadzonej rozporządzeniem Ministra Środowiska z dnia 31 października 2019 r. zmieniającym rozporządzenie w sprawie operatu ewidencyjnego oraz wzorów informacji o zmianach zasobów złoża kopaliny (Dz. U. poz. 2342).
+2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity rozporządzenia nie obejmuje § 2 rozporządzenia
+Ministra Środowiska z dnia 31 października 2019 r. zmieniającego rozporządzenie w sprawie operatu ewidencyjnego oraz
+wzorów informacji o zmianach zasobów złoża kopaliny (Dz. U. poz. 2342), który stanowi:
+„§ 2. Rozporządzenie wchodzi w życie z dniem 1 stycznia 2020 r.”.
+Minister Klimatu i Środowiska: M. Kurtyka
+
+Minister Klimatu i Środowiska kieruje działem administracji rządowej – środowisko, na podstawie § 1 ust. 2 pkt 4 rozporządzenia
+Prezesa Rady Ministrów z dnia 6 października 2020 r. w sprawie szczegółowego zakresu działania Ministra Klimatu i Środowiska
+(Dz. U. z 2021 r. poz. 941).
+
+Dziennik Ustaw
+
+– 2 –
+
+Poz. 998
+Załącznik do obwieszczenia Ministra Klimatu
+i Środowiska z dnia 14 maja 2021 r. (poz. 998)
+
+ROZPORZĄDZENIE
+MINISTRA ŚRODOWISKA 1)
+z dnia 15 listopada 2011 r.
+w sprawie operatu ewidencyjnego oraz wzorów informacji o zmianach zasobów złoża kopaliny
+Na podstawie art. 101 ust. 12 ustawy z dnia 9 czerwca 2011 r. – Prawo geologiczne i górnicze (Dz. U. z 2020 r. poz. 1064,
+1339 i 2320 oraz z 2021 r. poz. 234, 784 i 914) zarządza się, co następuje:
+§ 1. Rozporządzenie określa:
+
+szczegółowe wymagania dotyczące operatu ewidencyjnego;
+
+wzory informacji o zmianach zasobów złoża kopaliny.
+§ 2. 1. Operat ewidencyjny zawiera:
+
+część tekstową, która obejmuje uzasadnienie powstałych zmian w zasobach złoża kopaliny, klasyfikacji zasobów oraz strat;
+
+część tabelaryczną, która obejmuje:
+
+według stanu na dzień 31 grudnia poprzedniego roku – zestawienie zasobów bilansowych, pozabilansowych,
+przemysłowych i nieprzemysłowych złoża kopaliny, a w przypadku:
+– 	 złóż ropy naftowej oraz gazu ziemnego – także zasobów wydobywalnych,
+– złóż wód leczniczych, wód termalnych i solanek – także zasobów eksploatacyjnych,
+
+zestawienia przyrostów i ubytków zasobów, o których mowa w lit. a, w okresie rocznym, według przyczyn określonych w art. 101 ust. 1 ustawy z dnia 9 czerwca 2011 r. – Prawo geologiczne i górnicze,
+
+tabele obliczenia zasobów złoża kopaliny oraz zmian w tych zasobach,
+
+zestawienie wyników badań jakości kopaliny w poprzednim roku kalendarzowym, które mają wpływ na zmianę
+ilości zasobów złoża kopaliny, lub wskazanie nazwy i numeru ewidencyjnego dokumentu wchodzącego w skład
+dokumentacji mierniczo-geologicznej zawierającego takie zestawienie;
+
+część graficzną, która obejmuje, w zależności od rodzaju wydobywanej kopaliny:
+
+dla kopalin stałych oraz kopalin płynnych i gazowych, dokumentowanych metodami objętościowymi:
+– 	 kopię mapy obliczenia zasobów złoża kopaliny stanowiącą część dokumentacji geologicznej złoża kopaliny,
+sporządzonej na podkładzie mapy sytuacyjno-wysokościowej, z naniesionymi zmianami stwierdzonymi
+w okresie obliczeniowym – w przypadku złóż kopalin wydobywanych na podstawie koncesji udzielonej przez
+starostę,
+– 	 kopie map wyrobisk górniczych, z obliczeniem zasobów złoża kopaliny, z naniesionymi zmianami w blokach
+obliczeniowych, których użyto w dokumentacji geologicznej złoża kopaliny i projekcie zagospodarowania
+złoża, stwierdzonymi w poprzednim roku kalendarzowym – w przypadku złóż kopalin stałych innych niż
+wymienione w tiret pierwszym,
+
+dla ropy naftowej, gazu ziemnego, metanu wolnego z pokładów węgla kamiennego, wód leczniczych, wód termalnych i solanek, dokumentowanych metodami dynamicznymi:
+– 	 kopię mapy obliczenia zasobów złoża kopaliny – w przypadku nowo rozpoznanych poziomów gazonośnych
+i roponośnych lub ujęć w obrębie udokumentowanego złoża kopaliny,
+– 	 wykresy ilustrujące sposób oceny zasobów złoża kopaliny dostosowane do specyfiki złoża.
+
+2. W przypadku działalności prowadzonej na podstawie koncesji udzielonej przez starostę kopię mapy, o której mowa
+w ust. 1 pkt 3 lit. a tiret pierwsze, sporządza się co 3 lata, po dokonaniu obmiaru wyrobisk.
+
+Obecnie działem administracji rządowej – środowisko kieruje Minister Klimatu i Środowiska, na podstawie § 1 ust. 2 pkt 4 rozporządzenia Prezesa Rady Ministrów z dnia 6 października 2020 r. w sprawie szczegółowego zakresu działania Ministra Klimatu i Środowiska (Dz. U. z 2021 r. poz. 941).
+
+Dziennik Ustaw
+
+– 3 –
+
+Poz. 998
+
+§ 3. Operat ewidencyjny sporządza się z zachowaniem numeracji i oznaczeń poszczególnych parceli lub bloków obliczeniowych, poziomów gazonośnych i roponośnych lub ujęć, których użyto w dokumentacji geologicznej złoża kopaliny
+i projekcie zagospodarowania złoża.
+§ 4. Wzór informacji o zmianach zasobów złoża kopaliny:
+
+Z-1 Zestawienie zmian zasobów złoża – innej niż wskazana w pkt 2–4, jest określony w załączniku nr 1 do rozporządzenia;
+
+Z-2 Uproszczone zestawienie zmian zasobów złoża – wydobywanej ze złoża na podstawie koncesji udzielonej przez
+starostę, jest określony w załączniku nr 2 do rozporządzenia;
+
+Z-3 Zestawienie zmian zasobów złóż ropy naftowej, gazu ziemnego i metanu pokładów węgla kamiennego jest określony w załączniku nr 3 do rozporządzenia;
+
+Z-4 Zestawienie zmian zasobów złóż wód leczniczych, wód termalnych i solanek jest określony w załączniku nr 4 do
+rozporządzenia.
+§ 5. Rozporządzenie wchodzi w życie z dniem 1 stycznia 2012 r.2)
+
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Środowiska z dnia 20 czerwca 2005 r. w sprawie szczegółowych wymagań, jakim powinny odpowiadać operaty ewidencyjne zasobów złóż kopalin (Dz. U. poz. 979), które na podstawie
+art. 224 ustawy z dnia 9 czerwca 2011 r. – Prawo geologiczne i górnicze (Dz. U. poz. 981) utraciło moc z dniem wejścia w życie
+niniejszego rozporządzenia.
+
+W FILARACH OCHRONNYCH
+
+W brzmieniu ustalonym przez § 1 rozporządzenia Ministra Środowiska z dnia 31 października 2019 r. zmieniającego rozporządzenie w sprawie operatu ewidencyjnego oraz wzorów informacji
+o zmianach zasobów złoża kopaliny (Dz. U. poz. 2342), które weszło w życie z dniem 1 stycznia 2020 r.
+
+B I L A N S O W E
+
+– 4 –
+
+*) Niepotrzebne skreślić.
+
+Stan na
+31.12……...…. r. 7)
+
+w tym: z tytułu
+eksploatacji i strat
+
+w tym: z tytułu
+przeklasyfikowania
+zasobów
+
+UBYT KI
+OGÓŁEM
+
+w tym: z tytułu
+przeklasyfikowania
+zasobów
+
+PRZYROST Y
+OGÓŁEM
+
+BEZ FILARÓW OCHRONNYCH
+
+Przekazać w terminie do dnia 15 marca ……....…. r.
+
+Adresat:
+1. Właściwy organ koncesyjny
+2. Państwowy Instytut Geologiczny - Państwowy Instytut
+Badawczy
+ul. Rakowiecka 4, 00-975 Warszawa
+
+Dziennik Ustaw
+
+Stan na
+31.12……...…. r. 6)
+
+RODZAJ
+I TYP
+KOPALINY
+
+STAN I RUCH
+ZASOBÓW
+
+Z A S O B Y
+
+Koncesja nr……….…. wydana dnia ……...……. przez …………….....…………...……
+
+Nazwa Kopaliny 2) ………………..………………………………………….………..
+Za rok ……..…….
+Kod złoża w systemie MIDAS3) …….......………………
+
+Nazwa złoża1) ………………….…………………….………………………………..
+
+Z-1 Zestawienie zmian zasobów złoża
+
+Dział 1. Zmiany zasobów geologicznych złoża4) [tysiące ton/tysiące m3]*), 5)
+
+Nr identyfikacji podatkowej (NIP):
+
+Nazwa i adres przedsiębiorcy
+
+WZÓR
+WZÓR
+
+Załączniki do rozporządzenia Ministra Środowiska
+z dnia 15 listopada 2011 r.
+Załączniki do rozporządzenia Ministra Środowiska
+z dnia 31 października 2019 r. (poz.
+) Załącznik nr 1
+Załącznik nr 1
+
+Poz. 998
+
+*) Niepotrzebne skreślić.
+
+Stan na
+31.12……...…. r. 7)
+
+w tym: z tytułu
+eksploatacji i strat
+
+*) Niepotrzebne skreślić.
+
+STRATY
+EKSPLOATACYJNE
+
+W FILARACH OCHRONNYCH
+
+– 5 –
+
+Z FILARÓW
+OCHRONNYCH
+
+ILOŚĆ WYDOBYTEJ KOPALINY
+SPOZA FILARÓW
+OCHRONNYCH
+
+Dział 2. Wydobycie i straty8) [tysiące ton/tysiące m3]*), 5)
+
+RODZAJ I TYP
+KOPALINY
+
+P O Z A B I L A N S O W E
+
+Dziennik Ustaw
+
+w tym: z tytułu
+przeklasyfikowania
+zasobów
+
+UBYT KI
+OGÓŁEM
+
+w tym: z tytułu
+przeklasyfikowania
+zasobów
+
+PRZYROST Y
+OGÓŁEM
+
+Stan na
+31.12……...…. r. 6)
+
+BEZ FILARÓW OCHRONNYCH
+
+Z A S O B Y
+
+Zmiany zasobów geologicznych złoża4) [tysiące ton/tysiące m3]*), 5)
+
+RODZAJ
+I TYP
+KOPALINY
+
+cd. Działu 1.
+
+STAN I RUCH
+ZASOBÓW
+
+str. 2
+
+Poz. 998
+
+Niepotrzebne skreślić.
+
+Stan na
+31.12……...…. r. 7)
+
+w tym: z tytułu
+eksploatacji i strat
+
+W FILARACH OCHRONNYCH
+
+P R Z E M Y S Ł O W E
+
+Dziennik Ustaw
+
+w tym: z tytułu
+przeklasyfikowania
+zasobów
+
+UBYT KI
+OGÓŁEM
+
+w tym: z tytułu
+przeklasyfikowania
+zasobów
+
+PRZYROST Y
+OGÓŁEM
+
+Stan na
+31.12……...…. r. 6)
+
+Z A S O B Y
+BEZ FILARÓW OCHRONNYCH
+
+Zmiany zasobów przemysłowych złoża9) [tysiące ton/tysiące m3]*), 5)
+
+RODZAJ
+I TYP
+KOPALINY
+
+Dział 3.
+
+STAN I RUCH
+ZASOBÓW
+
+str. 3
+
+– 6 –
+Poz. 998
+
+……………………………………………………………………………………………………………………………………………………………………………………………………………………...
+
+……………………………………………………………………………………………………………………………………………………………………………………………………………………..
+
+……………………………………………………………………………………………………………………………………………………………………………………………………………………..
+
+U w a g i: ………………………………………………………………………………………………………………………………………………………………………………………………………….
+
+*) Niepotrzebne skreślić.
+
+Stan na
+31.12……...…. r. 7)
+
+w tym: z tytułu
+eksploatacji i strat
+
+W FILARACH OCHRONNYCH
+
+N I E P R Z E M Y S Ł O W E
+
+Dziennik Ustaw
+
+w tym: z tytułu
+przeklasyfikowania
+zasobów
+
+UBYT KI
+OGÓŁEM
+
+w tym: z tytułu
+przeklasyfikowania
+zasobów
+
+PRZYROST Y
+OGÓŁEM
+
+Stan na
+31.12……...…. r. 6)
+
+BEZ FILARÓW OCHRONNYCH
+
+Z A S O B Y
+
+Zmiany zasobów przemysłowych złoża9) [tysiące ton/tysiące m3]*), 5)
+
+RODZAJ
+I TYP
+KOPALINY
+
+cd. Działu 3.
+
+STAN I RUCH
+ZASOBÓW
+
+str. 4
+
+– 7 –
+Poz. 998
+
+Dziennik Ustaw
+
+– 8 –
+
+str. 5
+
+Dział 4.
+
+Poz. 998
+
+Zestawienie zasobów złoża10) [tysiące ton/tysiące m3 ]*), 5)
+ZASOBY PRZEMYSŁOWE I NIEPRZEMYSŁOWE
+określone w projekcie zagospodarowania złoża (pzz)
+
+KAT EGORIA
+ROZPOZNANIA
+
+według stanu na dzień . . . . . . . . . . . . . . . .
+RODZAJ I T YP KOPALINY
+
+decyzja/koncesja/zawiadomienie*) z dnia . . . . . . . . . . .
+znak/nr*) . . . . . . . . . . . . . . . .
+
+POZA FILARAMI
+OCHRONNYMI
+
+W FILARACH
+OCHRONNYCH
+
+P R Z EM YSŁO WE
+
+N I EP R Z EM YSŁO WE
+
+*) Niepotrzebne skreślić.
+
+.
+(imię, nazwisko i numer telefonu służbowego osoby,
+która sporządziła informację)
+
+
+(miejscowość i data)
+
+...
+(czytelny podpis z podaniem imienia
+i nazwiska przedsiębiorcy lub osoby
+upoważnionej do reprezentowania
+przedsiębiorcy wraz z jej stanowiskiem
+albo kwalifikowany podpis elektroniczny,
+podpis zaufany albo podpis osobisty11))
+
+Dziennik Ustaw
+
+– 9 –
+
+Objaśnienia:
+Należy wpisać nazwę złoża zgodnie z decyzją zatwierdzającą dokumentację geologiczną złoża kopaliny lub
+zawiadomieniem o przyjęciu dokumentacji geologicznej złoża kopaliny. Informację wypełnia się dla złoża
+kopaliny, o której mowa w § 4 pkt 1 rozporządzenia Ministra Środowiska z dnia 15 listopada 2011 r.
+w sprawie operatu ewidencyjnego oraz wzorów informacji o zmianach zasobów złoża kopaliny (Dz. U.
+z 2021 r. poz. 998).
+Należy wpisać nazwę kopaliny zgodnie z decyzją zatwierdzającą dokumentację geologiczną złoża kopaliny
+lub zawiadomieniem o przyjęciu dokumentacji geologicznej złoża kopaliny.
+System prowadzony przez Państwowy Instytut Geologiczny – Państwowy Instytut Badawczy; kodu nie
+wypełnia się w odniesieniu do nowych złóż.
+W dziale 1 należy podać:
+1) zasoby bilansowe oraz pozabilansowe w granicach udokumentowanego złoża;
+2) w kolumnie 1 w wierszach od 01 do 21 – rodzaj kopaliny z podziałem na typy zgodnie z zastosowaniem
+surowcowym przyjęty w dokumentacji geologicznej złoża kopaliny;
+3) w kolumnach 2–9 w wierszach:
+a) od 01 do 03 – wartości liczbowe określające sumaryczne zasoby geologiczne złoża na koniec roku
+poprzedzającego rok, za który jest sporządzana informacja,
+b) od 04 do 06 – wartości liczbowe określające przyrosty zasobów ogółem, jakie nastąpiły w zasobach
+geologicznych złoża w ciągu roku, za który jest sporządzana informacja,
+c) od 07 do 09 – wartości liczbowe określające przyrosty zasobów, jakie nastąpiły w zasobach
+geologicznych złoża z tytułu ich przeklasyfikowania w ciągu roku, za który jest sporządzana informacja,
+d) od 10 do 12 – sumaryczne wartości liczbowe określające ubytki zasobów ogółem, jakie nastąpiły
+w zasobach geologicznych złoża w ciągu roku, za który jest sporządzana informacja,
+e) od 13 do 15 – wartości liczbowe określające ubytki zasobów, jakie nastąpiły w zasobach
+geologicznych złoża w wyniku przeklasyfikowania zasobów w ciągu roku, za który jest sporządzana
+informacja,
+f) od 16 do 18 – wartości liczbowe określające ubytki zasobów, jakie nastąpiły w zasobach geologicznych złoża w wyniku eksploatacji i strat – w ciągu roku, za który jest sporządzana informacja,
+g) od 19 do 21 – stan zasobów osiągnięty na koniec roku, za który jest sporządzana informacja.
+Należy podać właściwą jednostkę miary w tysiącach ton lub tysiącach m3, z dokładnością do dwóch miejsc
+po przecinku.
+Należy wpisać rok poprzedzający rok, za który jest sporządzana informacja.
+Należy wpisać rok, za który jest sporządzana informacja.
+W dziale 2 należy podać w kolumnach:
+1) 0 w wierszach od 01 do 03 – rodzaj kopaliny z podziałem na typy zgodnie z zastosowaniem surowcowym
+przyjęty w dokumentacji geologicznej złoża kopaliny;
+2) 1 w wierszach od 01 do 03 – wartości liczbowe określające ilość wydobytej kopaliny spoza filarów
+ochronnych w ciągu roku, za który jest sporządzana informacja;
+3) 2 w wierszach od 01 do 03 – wartości liczbowe określające ilość wydobytej kopaliny z filarów
+ochronnych w ciągu roku, za który jest sporządzana informacja;
+4) 3 w wierszach od 01 do 03 – wartości liczbowe określające wysokość strat eksploatacyjnych zasobów
+przemysłowych powstałych w wyniku eksploatacji w roku, za który jest sporządzana informacja.
+Dział 3 wypełnia się analogicznie jak dział 1, z tym że zamieszczone w nim dane dotyczą zasobów
+zakwalifikowanych do przemysłowych i nieprzemysłowych; zasoby przemysłowe i nieprzemysłowe należy
+podać w granicach obowiązującej koncesji eksploatacyjnej.
+W dziale 4 należy:
+1) wpisać datę, znak lub numer decyzji zatwierdzającej projekt zagospodarowania złoża, koncesji lub
+zawiadomienia o przyjęciu dodatku do projektu zagospodarowania złoża ustalającego zasoby przemysłowe;
+2) podać w kolumnie 1 w wierszach od 01 do 24 – rodzaj kopaliny z podziałem na typy zgodnie z zastosowaniem surowcowym przyjęty w dokumentacji geologicznej złoża kopaliny;
+3) podać w kolumnie 2 w wierszach:
+a) od 01 do 12 – wartości liczbowe określające zatwierdzone zasoby przemysłowe poza filarami
+ochronnymi,
+b) od 13 do 24 – wartości liczbowe określające zatwierdzone zasoby nieprzemysłowe poza filarami
+ochronnymi;
+4) podać w kolumnie 3 w wierszach:
+a) od 01 do 12 – wartości liczbowe określające zatwierdzone zasoby przemysłowe w filarach ochronnych,
+b) od 13 do 24 – wartości liczbowe określające zatwierdzone zasoby nieprzemysłowe w filarach
+ochronnych.
+Czytelny podpis jest wymagany w przypadku złożenia informacji w postaci papierowej, w przypadku
+złożenia informacji w postaci elektronicznej jest wymagany kwalifikowany podpis elektroniczny, podpis
+zaufany albo podpis osobisty.
+
+Poz. 998
+
+Stan na 31.12. ………… r.7)
+
+Niepotrzebne skreślić.
+
+z tytułu eksploatacji i strat
+
+w tym:
+
+z tytułu przeklasyfikowania zasobów
+
+w tym:
+
+UBYTKI OGÓŁEM
+
+z tytułu przeklasyfikowania zasobów
+
+w tym:
+
+PRZYROSTY OGÓŁEM
+
+Stan na 31.12. ………… r.
+
+(B, C1, C2, D)
+
+ROZPOZNANIA
+
+KATEGORIE
+
+OCHRONNYCH
+
+OCHRONNYCH
+
+W FILARACH
+
+BEZ FILARÓW
+
+OCHRONNYCH
+
+OCHRONNYCH
+
+W FILARACH
+
+POZABILANSOWE
+BEZ FILARÓW
+
+ZASOBY GEOLOGICZNE
+
+Przekazać w terminie do dnia 15 marca …………... r.
+
+Dziennik Ustaw
+
+KOPALINY
+
+RODZAJ I TYP
+
+BILANSOWE
+
+przez ……………………………………………………………………………
+
+Koncesja nr……………………... wydana dnia ……….………………………
+
+Za rok .................... Kod złoża w systemie MIDAS3) .........................
+
+2. Państwowy Instytut Geologiczny – Państwowy Instytut
+Badawczy
+ul. Rakowiecka 4, 00-975 Warszawa
+
+Nazwa kopaliny2) ................................................................................
+
+Adresat:
+1. Właściwy organ koncesyjny
+
+Uproszczone zestawienie zmian zasobów złoża
+
+Nazwa złoża1) .....................................................................................
+
+Zmiany zasobów geologicznych złoża4) [tysiące ton/tysiące m3]*), 5)
+
+STAN I RUCH ZASOBÓW
+
+Dział 1.
+
+Nr identyfikacji podatkowej (NIP):
+
+Nazwa i adres przedsiębiorcy
+
+WZÓR
+WZÓR
+
+Załącznik nr 2
+
+Załącznik nr 23)
+
+– 10 –
+Poz. 998
+
+Niepotrzebne skreślić.
+
+STRATY
+
+…………………………………..
+(miejscowość i data)
+
+EKSPLOATACYJNE
+
+……………………………………………………………………………….
+(czytelny podpis z podaniem imienia i nazwiska
+przedsiębiorcy lub osoby upoważnionej do reprezentowania
+przedsiębiorcy wraz z jej stanowiskiem albo
+kwalifikowany podpis elektroniczny, podpis zaufany albo podpis osobisty9))
+
+Dziennik Ustaw
+
+Objaśnienia:
+Należy wpisać nazwę złoża zgodnie z decyzją zatwierdzającą dokumentację geologiczną złoża kopaliny, zawiadomieniem o przyjęciu dokumentacji geologicznej złoża kopaliny
+lub kartą rejestracyjną złoża kopaliny. Informację wypełnia się dla złoża kopaliny, o której mowa w § 4 pkt 2 rozporządzenia Ministra Środowiska z dnia 15 listopada 2011 r.
+w sprawie operatu ewidencyjnego oraz wzorów informacji o zmianach zasobów złoża kopaliny (Dz. U. z 2021 r. poz. 998).
+Należy wpisać nazwę kopaliny zgodnie z decyzją zatwierdzającą dokumentację geologiczną złoża kopaliny, zawiadomieniem o przyjęciu dokumentacji geologicznej złoża
+kopaliny lub kartą rejestracyjną złoża kopaliny.
+System prowadzony przez Państwowy Instytut Geologiczny – Państwowy Instytut Badawczy; kodu nie wypełnia się w odniesieniu do nowych złóż.
+W dziale 1 należy podać w kolumnach:
+1) 1 w wierszach od 01 do 14 – rodzaj kopaliny z podziałem na typy zgodnie z zastosowaniem surowcowym przyjęty w dokumentacji geologicznej złoża kopaliny lub karcie
+rejestracyjnej złoża kopaliny;
+2) 2 w wierszach od 01 do 14 – kategorie rozpoznania, jeżeli w dokumentacji geologicznej złoża kopaliny zostały ustalone; dla kart rejestracyjnych złoża kopaliny przyjmuje się
+domyślną kategorię rozpoznania C1; w przypadku udokumentowania zasobów w dwóch kategoriach rozpoznania, na przykład C1 i C2, należy wykorzystać wiersz 01 dla
+kategorii C1, a wiersz 02 – dla kategorii C2;
+3) 3–6 w wierszach:
+a) 01 i 02 – wartości liczbowe określające sumaryczne zasoby geologiczne złoża na koniec roku poprzedzającego rok, za który jest sporządzana informacja,
+b) 03 i 04 – wartości liczbowe określające przyrosty zasobów ogółem, jakie nastąpiły w zasobach geologicznych złoża w ciągu roku, za który jest sporządzana informacja,
+c) 05 i 06 – wartości liczbowe określające przyrosty zasobów geologicznych, jakie nastąpiły w zasobach geologicznych złoża z tytułu ich przeklasyfikowania w ciągu roku, za
+który jest sporządzana informacja,
+d) 07 i 08 – sumaryczne wartości liczbowe określające ubytki zasobów ogółem, jakie nastąpiły w zasobach geologicznych złoża w ciągu roku, za który jest sporządzana
+informacja,
+e) 09 i 10 – wartości liczbowe określające ubytki zasobów, jakie nastąpiły w zasobach geologicznych złoża w wyniku przeklasyfikowania zasobów w ciągu roku, za który jest
+sporządzana informacja,
+f) 11 i 12 – wartości liczbowe określające ubytki zasobów, jakie nastąpiły w zasobach geologicznych złoża w wyniku eksploatacji i strat w ciągu roku, za który jest
+sporządzana informacja,
+g) 13 i 14 – stan zasobów osiągnięty na koniec roku, za który jest sporządzana informacja.
+
+OCHRONNYCH
+
+OCHRONNYCH
+
+Z FILARÓW
+
+SPOZA FILARÓW
+
+…………………………………………………………
+(imię, nazwisko i numer telefonu służbowego osoby,
+która sporządziła informację)
+
+KOPALINY
+
+ILOŚĆ WYDOBYTEJ KOPALINY
+
+Wydobycie i straty8) [tysiące ton/tysiące m3]*), 5)
+
+RODZAJ I TYP
+
+Dział 2.
+
+– 11 –
+Poz. 998
+
+Należy podać właściwą jednostkę miary w tysiącach ton lub tysiącach m3, z dokładnością do dwóch miejsc po przecinku.
+Należy wpisać rok poprzedzający rok, za który jest sporządzana informacja.
+Należy wpisać rok, za który jest sporządzana informacja.
+W dziale 2 należy podać w kolumnach:
+1) 0 w wierszach 01 i 02 – rodzaj kopaliny z podziałem na typy zgodnie z zastosowaniem surowcowym przyjęty w dokumentacji geologicznej złoża kopaliny lub karcie
+rejestracyjnej złoża kopaliny;
+2) 1 w wierszach 01 i 02 – wartości liczbowe określające ilość wydobytej kopaliny spoza filarów ochronnych w ciągu roku, za który jest sporządzana informacja;
+3) 2 w wierszach 01 i 02 – wartości liczbowe określające ilość wydobytej kopaliny z filarów ochronnych w ciągu roku, za który jest sporządzana informacja;
+4) 3 w wierszach 01 i 02 – wartości liczbowe określające wysokość strat eksploatacyjnych powstałych w wyniku eksploatacji w roku, za który jest sporządzana informacja.
+Czytelny podpis jest wymagany w przypadku złożenia informacji w postaci papierowej, w przypadku złożenia informacji w postaci elektronicznej jest wymagany kwalifikowany
+podpis elektroniczny, podpis zaufany albo podpis osobisty.
+
+Dziennik Ustaw
+– 12 –
+Poz. 998
+
+Dziennik Ustaw
+
+– 13 –
+
+Poz. 998
+Załącznik nr 33)
+
+WZÓR
+Nazwa i adres przedsiębiorcy
+
+Zestawienie zmian zasobów
+złóż ropy naftowej, gazu ziemnego
+i metanu pokładów węgla kamiennego
+
+Nr identyfikacji podatkowej (NIP):
+
+Nazwa złoża1) ………………………………………………………………………
+Za rok ……………. Kod złoża w systemie MIDAS2) ……………………………
+
+Adresat:
+
+przez ………………………………………………………………………….
+
+Koncesja nr……………..…………..…wydana dnia ..………………………
+1. Właściwy organ koncesyjny
+
+Przekazać w terminie do dnia 15 marca …….…………….… r.
+
+2. Państwowy Instytut Geologiczny – Państwowy Instytut
+Badawczy
+ul. Rakowiecka 4, 00-975 Warszawa
+
+Dział 1.
+
+Zmiany zasobów wydobywalnych ropy naftowej3) [tysiące ton]4)
+BILANSOWE/
+POZABILANSOWE*)
+
+STAN I RUCH ZASOBÓW
+
+Pierwotne zasoby wydobywalne
+
+Dotychczasowe wydobycie
+
+od ....................... do ................
+Kategoria
+rozpoznania
+
+PRZEMYSŁOWE
+
+NIEPRZEMYSŁOWE
+
+Stan na
+
+31.12. ………….. r.5)
+
+Razem A+B+C 06
+
+PRZYROSTY
+
+OGÓŁEM
+w tym:
+z tytułu szczegółowego
+rozpoznania
+z tytułu
+przeliczenia zasobów
+
+OGÓŁEM
+
+UBYTKI
+
+w tym:
+z tytułu szczegółowego
+rozpoznania
+z tytułu
+przeliczenia zasobów
+
+Razem A+B+C
+
+Razem A+B+C
+
+Razem A+B+C
+
+Razem A+B+C
+
+Razem A+B+C
+
+Razem A+B+C
+
+Razem A+B+C
+
+Stan na
+
+31.12. ………….. r.6)
+
+z tytułu wydobycia
+
+Razem A+B+C 30
+*) Niepotrzebne skreślić.
+
+Dział 2.
+
+Zmiany zasobów wydobywalnych gazu ziemnego/metanu pokładów węgla kamiennego*), 7) [mln m3]8)
+STAN I RUCH ZASOBÓW
+Pierwotne zasoby wydobywalne
+
+BILANSOWE/
+POZABILANSOWE*)
+
+PRZEMYSŁOWE
+
+NIEPRZEMYSŁOWE
+
+Dziennik
+Ustaw skreślić.
+*) Niepotrzebne
+Dział 2.
+
+– 14 –
+
+Poz. 998
+
+Zmiany zasobów wydobywalnych gazu ziemnego/metanu pokładów węgla kamiennego*), 7) [mln m3]8)
+STAN I RUCH ZASOBÓW
+
+Pierwotne zasoby wydobywalne
+
+Dotychczasowe wydobycie:
+
+od ....................... do .................
+Kategoria
+rozpoznania
+
+BILANSOWE/
+POZABILANSOWE*)
+
+PRZEMYSŁOWE
+
+NIEPRZEMYSŁOWE
+
+Stan na
+
+31.12. ………….. r.5)
+
+Razem A+B+C 06
+
+PRZYROSTY
+
+OGÓŁEM
+
+w tym:
+z tytułu szczegółowego
+rozpoznania
+z tytułu
+przeliczenia zasobów
+
+UBYTKI
+
+OGÓŁEM
+
+w tym:
+z tytułu szczegółowego
+rozpoznania
+z tytułu
+przeliczenia zasobów
+
+z tytułu wydobycia
+
+Razem A+B+C
+
+Razem A+B+C
+
+Razem A+B+C
+
+Razem A+B+C
+
+Razem A+B+C
+
+Razem A+B+C
+
+Razem A+B+C
+
+Stan na
+
+31.12. ………….. r.6)
+
+Razem A+B+C 30
+* Niepotrzebne skreślić.
+
+Uwagi: ...................................................................................................................................
+.............................................................................................................................................
+.............................................................................................................................................
+.............................................................................................................................................
+.............................................................................................................................................
+
+....................................................................................
+(imię, nazwisko i numer telefonu służbowego osoby,
+która sporządziła informację)
+
+.............................................................
+(miejscowość i data)
+
+......................................................................
+(czytelny podpis z podaniem imienia
+i nazwiska przedsiębiorcy lub osoby
+upoważnionej do reprezentowania
+przedsiębiorcy wraz z jej stanowiskiem albo
+kwalifikowany podpis elektroniczny, podpis
+zaufany albo podpis osobisty9))
+
+Dziennik Ustaw
+
+– 15 –
+
+Poz. 998
+
+Objaśnienia:
+Należy wpisać nazwę złoża zgodnie z decyzją zatwierdzającą dokumentację geologiczną złoża kopaliny, dokumentację
+geologiczno-inwestycyjną złoża węglowodorów lub zawiadomieniem o przyjęciu dokumentacji geologicznej złoża
+kopaliny.
+System prowadzony przez Państwowy Instytut Geologiczny – Państwowy Instytut Badawczy; kodu nie wypełnia się
+w odniesieniu do nowych złóż.
+W dziale 1 należy podać w kolumnach 2–4 w wierszach:
+1) 01 – pierwotne zasoby wydobywalne;
+2) 02 – dotychczasowe wydobycie zasobów wydobywalnych;
+3) 03 – okres, za który podaje się dane dotyczące dotychczasowego wydobycia zasobów wydobywalnych;
+4) od 04 do 06 – wartości liczbowe określające sumaryczne zasoby wydobywalne złoża na koniec roku poprzedzającego
+rok, za który jest sporządzana informacja;
+5) od 07 do 09 – wartości liczbowe określające przyrosty zasobów ogółem, jakie nastąpiły w zasobach wydobywalnych
+złoża w ciągu roku, za który jest sporządzana informacja;
+6) od 10 do 12 – wartości liczbowe określające przyrosty zasobów, jakie nastąpiły w zasobach wydobywalnych złoża
+w wyniku szczegółowego rozpoznania w ciągu roku, za który jest sporządzana informacja;
+7) od 13 do 15 – wartości liczbowe określające przyrosty zasobów, jakie nastąpiły w zasobach wydobywalnych złoża
+w wyniku przeliczenia zasobów w ciągu roku, za który jest sporządzana informacja;
+8) od 16 do 18 – sumaryczne wartości liczbowe określające ubytki zasobów ogółem, jakie nastąpiły w zasobach
+wydobywalnych złoża w ciągu roku, za który jest sporządzana informacja;
+9) od 19 do 21 – wartości liczbowe określające ubytki zasobów, jakie nastąpiły w zasobach wydobywalnych złoża
+w wyniku szczegółowego rozpoznania w ciągu roku, za który jest sporządzana informacja;
+10) od 22 do 24 – wartości liczbowe określające ubytki zasobów, jakie nastąpiły w zasobach wydobywalnych złoża
+w wyniku przeliczenia zasobów w ciągu roku, za który jest sporządzana informacja;
+11) od 25 do 27 – wartości liczbowe określające ubytki zasobów, jakie nastąpiły w zasobach wydobywalnych złoża
+w wyniku wydobycia w ciągu roku, za który jest sporządzana informacja;
+12) od 28 do 30 – stan zasobów osiągnięty na koniec roku, za który jest sporządzana informacja.
+Należy podać jednostkę miary w tysiącach ton, z dokładnością do dwóch miejsc po przecinku.
+Należy wpisać rok poprzedzający rok, za który jest sporządzana informacja.
+Należy wpisać rok, za który jest sporządzana informacja.
+Dział 2 wypełnia się analogicznie jak dział 1, z tym że zamieszczane w nim dane dotyczą gazu ziemnego lub metanu
+pokładów węgla kamiennego.
+Należy podać jednostkę miary w mln m3, z dokładnością do dwóch miejsc po przecinku.
+Czytelny podpis jest wymagany w przypadku złożenia informacji w postaci papierowej, w przypadku złożenia informacji
+w postaci elektronicznej jest wymagany kwalifikowany podpis elektroniczny, podpis zaufany albo podpis osobisty.
+
+Dziennik Ustaw
+
+– 16 –
+
+Poz. 998
+Załącznik nr 43)
+
+WZÓR
+
+Załącznik nr 4
+
+WZÓR
+Nazwa i adres przedsiębiorcy
+
+Zestawienie zmian zasobów złóż
+wód leczniczych, wód termalnych
+i solanek
+
+Nr identyfikacji podatkowej (NIP):
+
+Nazwa złoża1): ................................................................................
+
+Adresat:
+1. Właściwy organ koncesyjny
+
+Za rok .............. Kod złoża w systemie MIDAS2) ..........................
+
+2. Państwowy Instytut Geologiczny –
+Państwowy Instytut Badawczy
+ul. Rakowiecka 4, 00-975 Warszawa
+
+Koncesja nr ............................... wydana dnia .............................
+przez ..............................................................................................
+Przekazać w terminie do dnia 15 marca ……………………. r.
+
+Dział Eksploatacja zasobów wód
+NAZWA POLA
+
+Wydobycie [m /rok]
+
+UJĘCIE3)
+.........................
+
+UJĘCIE3)
+.....................
+
+UJĘCIE3)
+....................
+
+UJĘCIE3)
+......................
+
+UJĘCIE3)
+.....................
+
+Wtłaczanie [m3/rok]5)
+Zrzut [m3/rok]6)
+………………………………….……
+………………. ………………. ………………. ………………. ……………..
+Stan zasobów dyspozycyjnych
+[m3/h]7)
+Stan zasobów eksploatacyjnych
+[m3/h]8)
+...................................................... ......................... ...................... ...................... ......................... ......................
+Data i numer zawiadomienia
+o przyjęciu dokumentacji
+hydrogeologicznej lub decyzji
+zatwierdzającej dokumentację
+hydrogeologiczną
+Uwagi: ...............................................................................................................................................................................................................................
+............................................................................................................................................................................................................................................
+............................................................................................................................................................................................................................................
+............................................................................................................................................................................................................................................
+
+....................................................................................
+(imię, nazwisko i numer telefonu służbowego osoby,
+która sporządziła informację)
+
+.............................................................
+(miejscowość i data)
+
+......................................................................
+(czytelny podpis z podaniem imienia
+i nazwiska przedsiębiorcy lub osoby
+upoważnionej do reprezentowania
+przedsiębiorcy wraz z jej stanowiskiem albo
+kwalifikowany podpis elektroniczny, podpis
+zaufany albo podpis osobisty9))
+
+Dziennik Ustaw
+
+– 17 –
+
+Poz. 998
+
+Objaśnienia:
+Należy wpisać nazwę złoża zgodnie z nazwą obszaru górniczego ustaloną w koncesji.
+System prowadzony przez Państwowy Instytut Geologiczny – Państwowy Instytut Badawczy; kodu nie wypełnia się
+w odniesieniu do nowych złóż.
+Należy podać nazwy ujęć zgodnie z projektem zagospodarowania złoża.
+Należy podać wielkość wydobycia wody w roku, za który jest sporządzana informacja.
+Należy podać wielkość wtłaczania wody w roku, za który jest sporządzana informacja.
+Należy podać wielkość zrzutu wody w roku, za który jest sporządzana informacja, oraz zlewnię, do której nastąpił zrzut.
+Należy podać wielkość zasobów dyspozycyjnych dla obszaru, w obrębie którego jest zlokalizowane ujęcie, według danych
+zawartych w zawiadomieniu o przyjęciu ostatniej dokumentacji hydrogeologicznej lub w decyzji zatwierdzającej ostatnią
+dokumentację hydrogeologiczną.
+Należy podać wielkość zasobów eksploatacyjnych właściwych dla ujęcia, według danych zawartych w zawiadomieniu
+o przyjęciu ostatniej dokumentacji hydrogeologicznej lub w decyzji zatwierdzającej ostatnią dokumentację hydrogeologiczną.
+Czytelny podpis jest wymagany w przypadku złożenia informacji w postaci papierowej, w przypadku złożenia informacji
+w postaci elektronicznej jest wymagany kwalifikowany podpis elektroniczny, podpis zaufany albo podpis osobisty.

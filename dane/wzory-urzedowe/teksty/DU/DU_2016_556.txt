@@ -1,0 +1,291 @@
+ŹRÓDŁO: Dz.U. 2016 poz. 556 (ELI DU/2016/556) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2016/556/text.pdf
+SHA-256 PDF: b44533e3c0f5a011decabc5845acac5b2339e32975237cd4212b5b9ab2e39739
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2016/556; wzory_urzedowe.py sprawdz --online)
+
+Marek Głuch
+
+DZIENNIK USTAW
+
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 21 kwietnia 2016 r.
+Poz. 556
+
+ROZPORZĄDZENIE
+MINISTRA GOSPODARKI MORSKIEJ I ŻEGLUGI ŚRÓDLĄDOWEJ 1)
+
+z dnia 6 kwietnia 2016 r.
+
+w sprawie wzoru dokumentu sprzedaży i wzoru deklaracji przejęcia
+
+Na podstawie art. 20 ustawy z dnia 5 grudnia 2008 r. o organizacji rynku rybnego (Dz. U. z 2015 r. poz. 1970) zarządza się,
+co następuje:
+§ 1. Określa się wzór:
+
+dokumentu sprzedaży, stanowiący załącznik nr 1 do rozporządzenia;
+
+deklaracji przejęcia, stanowiący załącznik nr 2 do rozporządzenia.
+
+§ 2. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.2)
+
+Minister Gospodarki Morskiej i Żeglugi Śródlądowej: M. Gróbarczyk
+
+Minister Gospodarki Morskiej i Żeglugi Śródlądowej kieruje działem administracji rządowej – rybołówstwo, na podstawie § 1 ust. 2
+pkt 2 rozporządzenia Prezesa Rady Ministrów z dnia 17 listopada 2015 r. w sprawie szczegółowego zakresu działania Ministra
+Gospodarki Morskiej i Żeglugi Śródlądowej (Dz. U. poz. 1909 i 2091).
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Rolnictwa i Rozwoju Wsi z dnia 24 czerwca 2013 r. w sprawie wzorów dokumentu sprzedaży i deklaracji przejęcia (Dz. U. poz. 780), które traci moc z dniem wejścia w życie niniejszego
+rozporządzenia, zgodnie z art. 2 ust. 1 ustawy z dnia 10 lipca 2015 r. o zmianie ustawy o organizacji rynku rybnego (Dz. U. poz. 1267).
+
+Oznaka rybacka
+i nazwa statku
+rybackiego, z którego
+dokonano wyładunku
+produktów
+rybołówstwa
+
+Kod alfa-3
+
+Rejon połowu
+(obszar
+geograficzny)
+
+Imię i nazwisko kapitana lub armatora
+albo nazwa armatora statku rybackiego
+oraz nazwa podmiotu, który przejął
+produkty rybołówstwa przed
+dokonaniem sprzedaży (jeżeli miało
+miejsce przejęcie produktów
+rybołówstwa)
+
+Cena 1 kg
+(bez VAT)
+
+Nr deklaracji przejęcia2)
+
+Masa w kg albo Standardy rynkowe
+masa w kg
+i liczba
+kategoria kategoria
+w sztukach4)
+świeżości wielkości
+
+Nr i data wystawienia faktury
+albo rachunku lub data
+zawarcia umowy sprzedaży,
+jeżeli została zawarta w formie
+pisemnej
+
+Nr dokumentu
+przewozowego
+
+Imię i nazwisko albo nazwa
+nabywcy produktów
+rybołówstwa oraz numer
+jego identyfikacji
+podatkowej (NIP)
+
+masa w kg albo
+przeznaczenie
+masa w kg i liczba produktów
+w sztukach4)
+rybołówstwa
+wycofanych
+z rynku5)
+
+Produkty niewprowadzane bezpośrednio
+na rynek
+
+Nazwa portu i data wyładunku
+produktów rybołówstwa
+
+Załącznik nr 1
+
+Dziennik Ustaw
+
+Gatunek i kod postaci
+produktu alfa-33)
+
+WZÓR
+
+WZÓR
+
+DOKUMENT SPRZEDAŻY NR: .........1)
+
+Nr wpisu nabywcy w rejestrze Data i miejsce
+przedsiębiorców skupujących sprzedaży produktów
+produkty rybołówstwa
+rybołówstwa
+
+Nr formularza dokumentu
+sprzedaży
+
+ZAŁĄCZNIK Nr 1
+
+Załączniki do rozporządzenia Ministra Gospodarki Morskiej
+i Żeglugi Śródlądowej z dnia 6 kwietnia 2016 r. (poz. 556)
+
+Załączniki do rozporządzenia
+Ministra Gospodarki Morskiej i Żeglugi Śródlądowej
+z dnia 6 kwietnia 2016 r. (poz. …….)
+
+Poz. 556
+
+………………………………
+
+…………………………………
+
+Numer nadany przez nabywcę produktów rybołówstwa.
+
+Op i s : Dokument sprzedaży produktów rybołówstwa jest wykonany na papierze samokopiującym i ma format A4.
+
+Według tabeli 1 załącznika I do rozporządzenia wykonawczego Komisji (UE) nr 404/2011 z dnia 8 kwietnia 2011 r. ustanawiającego szczegółowe przepisy
+Numer
+nadanydo
+przez
+nabywcę produktów
+rybołówstwa.
+wykonawcze
+rozporządzenia
+Rady (WE)
+nr 1224/2009 ustanawiającego wspólnotowy system kontroli w celu zapewnienia przestrzegania przepisów
+Numer
+deklaracji
+przejęcia
+należy
+podać
+przypadku
+przejęcia produktów
+rybołówstwa
+przed dokonaniem ich sprzedaży.
+wspólnej
+polityki
+rybołówstwa
+(Dz.
+Urz.
+112 z 30.04.2011,
+str. 1, z późn.
+zm.).
+Według
+tabeli
+załącznika
+rozporządzenia
+wykonawczego
+Komisji
+(UE)
+404/2011
+z dnia 8 kwietnia 2011 r. ustanawiającego szczegółowe przepisy
+W sztukach podaje się ryby łososiowate.
+5) wykonawcze do rozporządzenia Rady (WE) nr 1224/2009 ustanawiającego wspólnotowy system kontroli w celu zapewnienia przestrzegania przepisów
+Należy wpisać odpowiednio: FMEAL – wykorzystanie po przetworzeniu na mączkę (karma dla zwierząt), OTHER – wykorzystanie w stanie świeżym lub
+wspólnej polityki rybołówstwa
+Urz. UENOALIM
+L 112 z 30.04.2011,
+str. 1, z późn.
+zm.).innych niż jako karma dla zwierząt, DIST – swobodna dystrybucja,
+zakonserwowanym
+(karma dla(Dz.
+zwierząt),
+– wykorzystanie
+do celów
+sztukach
+podaje się ryby łososiowate.
+BAIT
+przynęta.
+Należy wpisać odpowiednio: FMEAL – wykorzystanie po przetworzeniu na mączkę (karma dla zwierząt), OTHER – wykorzystanie w stanie świeżym lub
+zakonserwowanym (karma dla zwierząt), NOALIM – wykorzystanie do celów innych niż jako karma dla zwierząt, DIST – swobodna dystrybucja,
+BAIT – przynęta.
+Op i s : Dokument sprzedaży produktów rybołówstwa jest wykonany na papierze samokopiującym i ma format A4.
+
+Numer deklaracji przejęcia należy podać w przypadku przejęcia produktów rybołówstwa przed dokonaniem ich sprzedaży.
+–––––––––––––––––––––––––––––––––––
+
+Dziennik Ustaw
+
+–––––––––––––––––––––––––––––––––––
+
+………………………………
+Czytelny podpis kupującego:
+
+…………………………………
+Czytelny podpis sprzedającego:
+
+Czytelny podpis kupującego:
+
+Czytelny podpis sprzedającego:
+
+Poz. 556
+
+Dziennik Ustaw
+
+Poz. 556
+Załącznik nr 2
+
+WZÓR
+
+WZÓR
+
+ZAŁĄCZNIK Nr 2
+
+DEKLARACJA PRZEJĘCIA NR: .........1)
+
+Oznaka rybacka i nazwa statku rybackiego, z którego
+dokonano wyładunku produktów rybołówstwa
+
+Nazwa portu i data wyładunku
+produktów rybołówstwa
+
+Imię i nazwisko kapitana lub armatora albo nazwa armatora
+statku rybackiego, z którego dokonano wyładunku produktów
+rybołówstwa
+
+Nr formularza deklaracji przejęcia
+
+Imię i nazwisko oraz adres i miejsce zamieszkania albo nazwa i adres siedziby przedsiębiorcy
+przejmującego produkty rybołówstwa oraz adres obiektu, w którym produkty są albo będą
+przechowywane
+
+Nr dokumentu przewozowego
+
+Gatunek
+Kod alfa-3
+produktów
+rybołówstwa
+
+Rejon połowu
+(obszar
+geograficzny)
+
+Masa w kg albo masa
+w kg i liczba
+w sztukach2)
+
+Kod postaci produktu
+alfa-33)
+
+Poz. 556
+
+Czytelny podpis przedsiębiorcy
+
+Czytelny podpis
+
+Dziennik Ustaw
+
+przejmującego produkty rybołówstwa:
+
+……………………………………
+
+…………………….…………………..
+
+dostawcy produktów rybołówstwa:
+
+–––––––––––––––––––––––––––––––––––
+
+Numer nadany przez przedsiębiorcę przejmującego produkty rybołówstwa.
+W sztukach podaje się ryby łososiowate.
+Według tabeli 1 załącznika I do rozporządzenia wykonawczego Komisji (UE) nr 404/2011 z dnia 8 kwietnia
+2011 r. ustanawiającego szczegółowe przepisy wykonawcze do rozporządzenia Rady (WE) nr 1224/2009
+ustanawiającego wspólnotowy system kontroli w celu zapewnienia przestrzegania przepisów wspólnej
+polityki rybołówstwa (Dz. Urz. UE L 112 z 30.04.2011, str. 1, z późn. zm.).
+
+Op i s : Deklaracja przejęcia produktów rybołówstwa jest wykonana na papierze samokopiującym i ma format A4.

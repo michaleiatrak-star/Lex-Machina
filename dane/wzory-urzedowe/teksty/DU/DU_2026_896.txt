@@ -1,0 +1,78 @@
+ŹRÓDŁO: Dz.U. 2026 poz. 896 (ELI DU/2026/896) - zmiana; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2026/896/text.pdf
+SHA-256 PDF: 5bfbb1510ae569a71f7e6ecc00ac8013c6c2c477ed1179072c65c618c5ca10a7
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2026/896; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 3 lipca 2026 r.
+Poz. 896
+
+RO ZPO RZ ĄD Z E N I E
+PR E Z ES A R AD Y M IN I S TRÓ W
+z dnia 1 lipca 2026 r.
+zmieniające rozporządzenie w sprawie wzoru i sposobu prowadzenia listy rzeczników patentowych,
+wzoru legitymacji rzecznika patentowego oraz wysokości opłat od wniosku o wpis lub zmianę wpisu
+na liście rzeczników patentowych
+Na podstawie art. 26 ustawy z dnia 11 kwietnia 2001 r. o rzecznikach patentowych (Dz. U. z 2026 r. poz. 778 i 846)
+zarządza się, co następuje:
+§ 1. W rozporządzeniu Prezesa Rady Ministrów z dnia 11 października 2016 r. w sprawie wzoru i sposobu prowadzenia listy rzeczników patentowych, wzoru legitymacji rzecznika patentowego oraz wysokości opłat od wniosku o wpis lub
+zmianę wpisu na liście rzeczników patentowych (Dz. U. poz. 1738) załącznik nr 1 otrzymuje brzmienie określone w załączniku do niniejszego rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.
+Prezes Rady Ministrów: D. Tusk
+
+Dziennik Ustaw
+
+Poz. 896
+Załącznik do rozporządzenia Prezesa Rady Ministrów
+z dnia 1 lipca 2026 r. (Dz. U. poz. 896)
+
+WZÓR LISTY RZECZNIKÓW PATENTOWYCH
+
+Imię lub imiona
+Nazwisko
+Data urodzenia
+Miejsce urodzenia
+Numer PESEL1)
+Wykształcenie
+Data złożenia egzaminu
+kwalifikacyjnego2)
+Data wydania decyzji w sprawie
+uznania kwalifikacji do
+wykonywania na terytorium
+Rzeczypospolitej Polskiej zawodu
+rzecznika patentowego3)
+Data wpisu na listę rzeczników
+patentowych
+Numer Wiadomości Urzędu
+Patentowego, w którym ogłoszono
+o wpisie
+Numer wpisu na listę rzeczników
+patentowych
+Miejsce wykonywania zawodu
+Forma wykonywania zawodu
+Adres zamieszkania
+Adres do korespondencji
+Adres poczty elektronicznej
+Numer telefonu
+Adnotacje o odpisach orzeczeń
+dyscyplinarnych
+Funkcje pełnione w organach
+samorządu
+Informacje o zawieszeniu prawa do
+wykonywania zawodu rzecznika
+patentowego
+Data skreślenia z listy rzeczników
+patentowych
+Numer Wiadomości Urzędu
+Patentowego, w którym ogłoszono
+o skreśleniu
+Adnotacja o wydaniu legitymacji
+rzecznika patentowego
+
+O ile rzecznik patentowy go posiada.
+Dotyczy osób spełniających kryteria wymagane do wpisu na listę rzeczników patentowych określone w art. 19 ust. 1 ustawy z dnia
+11 kwietnia 2001 r. o rzecznikach patentowych.
+Dotyczy osób spełniających kryteria wymagane do wpisu na listę rzeczników patentowych określone w art. 19 ust. 2 ustawy z dnia
+11 kwietnia 2001 r. o rzecznikach patentowych.

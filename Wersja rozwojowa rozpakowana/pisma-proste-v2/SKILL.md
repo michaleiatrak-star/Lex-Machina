@@ -1,6 +1,6 @@
 ---
 name: pisma-proste-v2
-version: "2.41"
+version: "2.42"
 type: executive-pisma
 status: production
 description: "Proste pisma prawne i urzędowe: wezwania, wnioski, odpowiedzi i krótsze dokumenty; kompletność danych, aktualna weryfikacja prawa i walidacja przed wygenerowaniem pliku."
@@ -108,6 +108,7 @@ Nie cytuj przepisów ani orzeczeń z pamięci bez weryfikacji online.
 | **M4 — Struktura i nagłówek** | `references/M4-struktura.md` | ZAWSZE przy redagowaniu pisma |
 | **M5 — Terminy zawite** | view JUR:terminy-procesowe | Gdy pismo ma termin zawity (sprzeciw, zarzuty, uzasadnienie, apelacja) |
 | **M6 — Opłaty sądowe** | `JUR:pisma-proste-m6-oplaty` | Gdy pismo wymaga opłaty lub pytasz o jej wysokość |
+| **M-WZORY — Wzory urzędowe** | `JUR:wzory-urzedowe` | Gdy wzór urzędowy, formularz urzędowy, druk lub deklaracja na urzędowym wzorze |
 | **M7 — Eskalacja i orzecznictwo** | `references/M7-eskalacja.md` | Gdy sprawa może wymagać pisma-procesowe-v3 lub orzecznictwa |
 | **M8 — Lista kontrolna** | `references/M8-checklista.md` | ZAWSZE przed wydaniem gotowego pisma |
 | **M-FAKTY — Weryfikacja faktyczna** | *(wbudowana — patrz sekcja poniżej)* | ZAWSZE gdy pismo z dostarczonych dokumentów/akt |

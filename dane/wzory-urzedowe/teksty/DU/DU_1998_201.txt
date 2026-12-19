@@ -1,0 +1,424 @@
+ŹRÓDŁO: Dz.U. 1998 poz. 201 (ELI DU/1998/201) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/1998/201/text.pdf
+SHA-256 PDF: 4d623875fdefd03efd63e16c0c03f649127bbc2c803a1f7a27ea59d9c0028030
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/1998/201; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+
+Nr 36
+
+Warszawa, dnia 21 marca 1998r.
+TREŚĆ:
+
+Poz.:
+ROZPORZĄDZENIE
+
+201 -
+
+Ministra Ochrony Środowiska, Zasobów Naturalnych i Leśnictwa z dnia 24 lutego 1998 r.
+w sprawie szczegółowych zasad cechowania drewna, wzorów urządzeń do cechowania
+i zasad ich stosowania oraz wzoru dokumentu stwierdzającego legalność pozyskania
+drewna
+
+1661
+
+ROZPORZĄDZENIE MINISTRA OCHRONY ŚRODOWISKA, ZASOBÓW NATURALNYCH I LEŚNICTWA
+
+z dnia 24 lutego 1998 r.
+w sprawie szczegółowych zasad cechowania drewna, wzorów urządzeń do cechowania
+i zasad ich stosowania oraz wzoru dokumentu stwierdzającego legalność pozyskania drewna.
+Na podstawie art. 14a ust. 4 ustawy z dnia 28 wrzer. o lasach (Dz. U. Nr 101, poz. 444, z 1992 r.
+Nr 21, poz. 85 i Nr 54, poz. 254, z 1994 r. Nr 1, poz. 3
+i Nr 127, poz. 627, z 1995 r. Nr 147, poz. 713, z 1996 r.
+Nr 91, poz. 409, z 1997 r. Nr 54, poz. 349, Nr 121,
+poz. 770 i Nr 160, poz. 1079) zarządza się, co następu­
+śnia 1991
+
+§ 1. Cechowanie drewna polega na trwałym
+umieszczeniu na pozyskanym drewnie znaku graficznego, literowego lub cyfrowego oraz kolejnego numeru sztuki albo numeru stosu drewna.
+§ 2. Urządzenia do cechowania drewna stanowią:
+1) tarcze do trwałego odwzorowania znajdujących się
+na nich znaków na pozyskanym drewnie,
+2) płytki wykonane z odpornego na oddziaływanie
+warunków atmosferycznych materiału, ze znajdującym się na niej numerem (z cyframi arabskimi),
+trwale umocowane do pozyskanego drewna,
+3) numeratory (z cyframi arabskimi).
+§ 3. 1. Cechowania drewna w lasach stanowiących
+własność Skarbu Państwa dokonuje się po jego pozy-
+
+skaniu, przed wywozem z lasu lub przerobem.
+2. Cechowania drewna w lasach nie stanowiących
+własności Skarbu Państwa dokonuje się w miejscu je-
+
+go pozyskania.
+§ 4. Cechowania drewna dokonuje się stosując odpowiednio Polską Normę określoną w przepisach
+szczególnych.
+
+§ 5. 1. Cechowania drewna w jednostkach organizacyjnych Państwowego Gospodarstwa Leśnego Lasy
+Państwowe, zwanego dalej "Lasami Państwowymi",
+
+dokonuje się przez naniesienie, za pomocą tarczy, na
+drewno znaku graficznego w kolorze czarnym oraz
+przymocowanie płytki z numerem w kolorze czerwonym.
+
+2. Płytka, o której mowa w ust. 1, przymocowana
+do pozyskanego drewna, zawiera oznaczenia cyfrowe
+w dwu liniach:
+1) w linii górnej - numer kolejny sztuki albo stosu
+drewna,
+2) w linii dolnej - zakodowany 6-cyfrowy znak jednostki organizacyjnej Lasów Państwowych, z której
+pochodzi drewno; płytka może zawierać dodatkowo kod paskowy do odczytu elektronicznego .
+3. Wzór tarczy i płytki, o których mowa w ust. 1 i 2,
+określa załącznik nr 1 do rozporządzenia.
+
+§ 6. 1. Cechowania drewna w parkach narodowych
+dokonuje się przez naniesienie, za pomocą tarczy, na
+drewno znaku graficznego w kolorze czarnym oraz
+przymocowanie płytki w kolorze zielonym; płytka zawiera oznaczenia cyfrowe określające kolejny numer
+sztuki albo stosu drewna.
+
+2. Wzór tarczy i płytki, o których mowa w ust. 1,
+określa załącznik nr 2 do rozporządzenia.
+
+§ 7. 1. Cechowania drewna pozyskanego w lasach
+wchodzących w skład Zasobu Własności Rolnej Skar-
+
+bu Państwa dokonuje się przez naniesienie, za pomocą tarczy, na drewno, znaków w kolorze czarnym, w po-
+
+staci liter oznaczających Agencję Własności Rolnej
+Skarbu Państwa, oraz przymocowanie płytki w kolorze
+żółtym z cyframi określającymi kolejny numer sztuki albo stosu drewna .
+2. Wzór tarczy i płytki, o których mowa w ust. 1,
+określa załącznik nr 3 do rozporządzenia.
+
+§ 8. 1. Cechowania drewna, pozyskanego w lasach
+będących w użytkowaniu wieczystym na mocy odręb­
+
+nych przepisów, dokonuje się przez naniesienie, za pomocą tarczy, na drewno znaków w kolorze czarnym,
+w postaci liter identyfikujących użytkownika, oraz przymocowanie płytki w kolorze żółtym z cyframi określa­
+jącymi kolejny numer sztuki albo stosu drewna.
+
+Dziennik Ustaw Nr 36
+
+1662 -
+
+2. Wzór tarczy i płytki, o których mowa w ust. 1,
+
+Poz. 201
+niezwłocznie
+
+rejonowego
+
+po zawiadomieniu przez
+
+określa załącznik nr 4 do rozporządzenia.
+
+właściciela lasu o pozyskaniu drewna.
+
+§ 9. 1. Cechowania drewna w lasach nie stanowią­
+cych własności Skarbu Państwa dokonuje się przez naniesienie, za pomocą tarczy, na drewno znaku w kolorze czarnym, w postaci liter oznaczających lasy nie stanowiące własności Skarbu Państwa i cyfr identyfikują­
+cych urząd rejonowy, oraz przymocowanie płytki w kolorze niebieskim z cyframi określającymi kolejny numer sztuki albo stosu drewna.
+2. Wzór tarczy i płytki, o których mowa w ust. 1,
+określa załącznik nr 5 do rozporządzenia.
+
+4. Dokumentem stwierdzającym legalność pozyskania drewna jest świadectwo legalności pozyskane~
+go drewna, którego wzór stanowi załącznik nr 6 do roz-
+
+3. Cechowania drewna w lasach nie stanowiących
+własności Skarbu Państwa dokonuje kierownik urzędu
+
+porządzenia.
+
+§ 10. Do cechowania drewna, o którym mowa
+w § 6-9, zamiast płytki może być użyty numerator.
+§ 11. Rozporządzenie wchodzi w życie po upływie
+14 dni od dnia ogłoszenia.
+
+Minister Ochrony Środowiska, Zasobów Naturalnych
+i Leśnictwa: J. Szyszko
+Załączniki do rozporządzenia Ministra Ochrony
+
+Środowiska, Zasobów Naturalnych i Leśnictwa
+z dnia 24 lutego 1998 r. (poz. 201)
+Załącznik nr 1
+
+Wzór tarczy stosowanej w Lasach Państwowych
+
+Wzory płytek stosowanych w Lasach Państwowych
+
+1"""<:----
+
+43 ,3 mm ------'~
+
+numer sztuki albo
+stosu drewna
+
+27 mm
+
+mak jednostki Lasów
+Państwowytch
+
+- E - - - - - - 43,3 mm ------'~
+
+27 mm
+
+numer sztuki albo
+stosu drewna
+:znak jednostki Lasów
+Państwowych
+
+kod paskowy do odczytu
+elekfroruc:znego
+
+Dziennik Ustaw Nr 36
+
+Poz. 201
+
+1663 -
+
+Załącznik nr 2
+
+Wzór tarczy stosowanej w parku narodowym
+
+30 mm
+
+- oznaczenie parku narodowego,
+02-09 - numer identyfikacyjny parku narodowego, numer cechówki
+w danym parku .
+
+Wzór płytki stosowanej w parku narodowym
+I~-- 43 ,3
+
+mm -------3;00
+
+27 mm
+
+nwner sztuki
+albo stosu drewna
+
+Dziennik Ustaw Nr 36
+
+1664 -
+
+Poz. 201
+Załącznik nr 3
+
+Wzór tarczy stosowanej w lasach
+Zasobu Własności Rolnej Skarbu Państwa
+
+30nun
+
+AWRSP - litery oznaczające Agencję Własności Rolnej Skarbu Państwa,
+- cyfry oznaczające numer cechówki AWRSP.
+
+Wzór płytki stosowanej w lasach
+Zasobu Własności Rolnej Skarbu Państwa
+j-E<-- 43,3 nun - -----': :>: :>-j
+
+~---".
+
+27Inun
+
+2732
+
+sztuki
+-+-- numer
+albo stosu
+drewna
+
+_l '----~
+
+Dziennik Ustaw Nr 36
+
+1665 -
+
+Poz. 201
+Załącznik nr 4
+
+Wzór tarczy stosowanej w lasach będących w użytkowaniu wieczystym
+na mocy odrębnych przepisów
+
+SP - litery oznaczające własność Skarbu Państwa ,
+HSW - 2-4 pierwsze litery użytkownika wieczystego (np. Huta Stalowa Wola) .
+
+Wzór płytki stosowanej w lasach będących w użytkowaniu
+wieczystym na mocy odrębnych przepisów
+
+I-EC--j27
+
+43,3 =
+
+---:3»
+
+2732
+
+numer sztuki
+
+--+-- albo stosu drewna
+
+_1 '_______
+
+Dziennik Ustaw Nr 36
+
+1666 -
+
+Poz. 201
+Załącznik nr 5
+
+Wzór tarczy stosowanej w lasach
+nie stanowiących własności Skarbu Państwa
+
+01-17
+
+36 mm
+
+- górny zapis cyfrowy oznacza liczbę porządkową województwa, ustaloną zgodnie
+z załącznikiem do ustawy z dnia 22 marca 1990 r. o terenowych organach rządowej
+administracji ogólnej (Dz.U. z 1998 r. Nr 32, poz. 176),
+- środkowy zapis literowy oznacza lasy nie stanowiące własności Skarbu Państwa,
+- dolny zapis cyfrowy oznacza liczbę porządkową wynikającą z rejestru terytorialnego,
+identyfikującą urząd rejonowy, zgodnie z ustawą z dnia 29 czerwca 1995 r. o statystyce
+publicznej (Dz.U. Nr 88, poz. 439, z 1996 r. Nr 156, poz. 775 oraz z 1997 r. Nr 88,
+poz. 554 i Nr 121 , poz. 769).
+
+Wzór płytki stosowanej w lasach
+nie stanowiących własności Skarbu Państwa
+- E - - - - 43,3 mm --~
+
+numer sztuki
+albo stosu drewna
+
+Dziennik Ustaw Nr 36
+
+Poz. 201
+
+1667 -
+
+Załącznik nr 6
+
+... .. ... ...... .... .. ...... , dnia ..... .. ........ r.
+pieczęć nagłówkowa
+
+Urząd rejonowy
+
+Gmina
+
+Świadectwo legalności pozyskania drewna nr ......... .
+Na podstawie art. l4a ust. l i 3 ustawy z dnia 28 września 1991 r. o lasach (Dz.u. Nr 101,
+poz. 444, z 1992 r. Nr 21, poz. 85 i Nr 54, poz. 254, z 1994 r. Nr l, poz. 3 i Nr 127,
+poz. 627, z 1995 r. Nr 147, poz. 713, z 1996 r. Nr 91, poz. 409 oraz z 1997 r. Nr 54,
+poz. 349, Nr 121, poz. 770 i Nr 160, poz. 1079) zaświadcza się, że wyszczególnione niżej
+drewno zostało pozyskane z lasu położonego w ...... ... ........ ...... ....... ............... ..... ... ..... .... ...... ,
+na działkach nr nr ...... ........ ....... ... ............ .. ..... ............... .. ... ........ .... .... , stanowiących własność
+(współwłasność) Pana (i) ......... .. ...................... ...... ..... .. ...... .. ....... .. .... ................. ... .......... ... .... .
+
+.... .......... ..... .. ....... ..... .... .. .. .... zam. w ..... ........ ... .. ................ ... ..... .. .... .... .... .... ..... ... ... .. ..... ....... ..
+
+na podstawie:
+uproszczonego planu urządzenia lasu - zadań z zakresu gospodarki leśnej określonych w decyzjt).
+Numer sztuki
+albo stosu
+drewna
+
+Gatunek drewna
+
+Objętość drewna
+
+Średnica drewna
+
+Długość drewna
+
+mierzona
+w 1/2 długości
+(wcmJ
+
+(wrn)
+
+podpis i pieczęć
+*)Niepotrzebne skreślić
+
+1668 -
+
+Szanowni Państwo
+WYDZIAŁ WYDAWNICTW I POLIGRAFII GOSPODARSTWA POMOCNICZEGO KANCELARII PREZESA RADY
+MINISTRÓW uprzejmie informuje o możliwości zaprenumerowania na rok 1998 następujących wydawnictw:
+
+DZIENNIKA USTAW RZECZYPOSPOLITEJ POLSKIEJ
+Cena rocznej prenumeraty wynosi 410,00 zł,
+Cena prenumeraty nie obejmuje załączników
+URZĘDOWEGO
+
+DZIENNIKA
+
+RZECZYPOSPOLITEJ POLSKIEJ "MONITOR POLSKI"
+Cena rocznej prenumeraty wynosi 160,00 zł,
+Cena prenumeraty nie obejmuje załączników
+
+MONITORA POLSKIEGO "B" -
+
+zawierającego ogłoszenia sprawozdań finansowych spółek akcyjnych i innych pod-
+
+miotów gospodarczych
+Cena rocznej prenumeraty wynosi 1000,00 zł,
+DZIENNIKA URZĘDOWEGO MINISTERSTWA ZDROWIA I OPIEKI
+prawne z zakresu problematyki resortu zdrowia
+
+SPOŁECZNEJ -
+
+zawierającego
+
+informacje
+
+Cena rocznej prenumeraty wynosi 26,00 zł.
+DZIENNIKA URZĘDOWEGO MINISTERSTWA FINANSÓW
+Cena rocznej prenumeraty wynosi 41,00 zł,
+BIULETYNU ZAMÓWIEŃ PUBLICZNYCH
+Cena rocznej prenumeraty wynosi 520,00 zł,
+PRZEGLĄDU
+
+LEGISLACYJNEGO Biuletynu Rady Legislacyjnej -
+
+zawierającego dokumenty i informacje o dzia-
+
+łalności Rady Legislacyjnej przy Prezesie Rady Ministrów oraz artykuły i studia dotyczące problemów legislacji, żró­
+deł prawa, procedur i technik legislacyjnych
+
+Cena rocznej prenumeraty wynosi 90,00 zł.
+Instytucje, urzędy i osoby fizyczne zainteresowane prenumeratą powyższych wydawnictw proszone są o dokonanie wpła­
+ty na konto BPH S.A. XVI Oddział Warszawa nr 10601028-1717-30000-622001
+Wydział Wydawnictw i Poligrafii Gospodarstwa Pomocniczego Kancelarii Prezesa Rady Ministrów
+ul. Powsińska 69/71, 02-903 Warszawa
+WYDZIAŁ WYDAWNICTW I POLIGRAFII GOSPODARSTWA POMOCNICZEGO KANCELARII PREZESA RADY
+MINISTRÓW uprzejmie informuje PT Klientów, że rezygnacja z prenumeraty w trakcie roku wydawniczego nie bę­
+dzie uwzględniona. Wyjątek stanowi rozwiązanie (likwidacja) firmy prenumerującej oraz uzasadnione wydarzenia losowe osób fizycznych. Wpłaty nie zawierające pełnego adresu płatnika oraz wpłaty poniżej ceny prenumeraty będą
+zwracane.
+
+Wszelkich informacji na temat prenumeraty lub zakupu powyższych wydawnictw udziela
+Wydział Wydawnictw i Poligrafii Gospodarstwa Pomocniczego Kancelarii Prezesa Rady Ministrów,
+
+tel. 694-67-50 i 694-67-52, fax 694-62-06
+
+Egzemplarze bieżące i z lat ubiegłych oraz załączniki można nabywać na podstawie nadesłanego zamówienia w Wydziale Wydawnictw i Poligrafii
+Gospodarstwa Pomocniczego Kancelarii Prezesa Rady Ministrów, ul. Powsińska 69/71, 02-903 Warszawa
+Reklamacje z powodu niedoręczenia poszczególnych numerów zgłaszać należy na piśmie do Wydziału Wydawnictw i Poligrafii
+Gospodarstwa Pomocniczego Kancelarii Prezesa Rady Ministrów, ul. Powsińska 69/71, 02-903 Warszawa,
+do 15 dni po otrzymaniu następnego kolejnego numeru
+
+o wszelkich zmianach nazwy prenumeratora lub adresu prosimy niezwłocznie informować na piśmie Wydział Wydawnictw i Poligrafii
+Gospodarstwa Pomocniczego Kancelarii Prezesa Rady Ministrów
+Wydawca : Kancelaria Prezesa Rady Ministrów
+Redakcja: Biuro Dziennika Ustaw Rzeczypospolitej Polskiej i Dziennika Urzędowego Rzeczypospolitej Polskiej "Monitor Polski"
+Al. Ujazdowskie 1/3,00-583 Warszawa, P-29
+Skład, organizacja druku i kolportaż: Wydział Wydawnictw i Poligrafii Gospodarstwa Pomocniczego Kancelarii Prezesa Rady Ministrów
+ul. Powsińska 69/71, 02-903 Warszawa , tel. 694-67-50, 694-67-52 i 694-67-03, fax 694-62-06
+Tłoczono z polecenia Prezesa Rady Ministrów w Zakładach Graficznych" Tamka" S.A.,
+
+Zam. 164/W/C/98
+
+ISSN 0867-3411
+
+ul. Tamka 3, 00-349 Warszawa
+
+Cena 72 gr

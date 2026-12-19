@@ -1,0 +1,121 @@
+ŹRÓDŁO: Dz.U. 2023 poz. 2338 (ELI DU/2023/2338) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2023/2338/text.pdf
+SHA-256 PDF: f16886fee84f13d1e4c319d89910a04f2812bfddcc78639d79df389ff5af3ba1
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2023/2338; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 27 października 2023 r.
+Poz. 2338
+
+RO ZP OR ZĄD ZENI E
+MI NIS TRA ZDR OWIA 1)
+z dnia 23 października 2023 r.
+w sprawie wzoru oświadczenia o powiązaniach branżowych
+Na podstawie art. 31sa ust. 19 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze
+środków publicznych (Dz. U. z 2022 r. poz. 2561, z późn. zm.2)) zarządza się, co następuje:
+§ 1. Ustala się wzór oświadczenia o powiązaniach branżowych, o którym mowa w art. 31sa ust. 8a ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych, stanowiący załącznik do rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie z dniem 1 listopada 2023 r.
+Minister Zdrowia: K. Sójka
+
+Minister Zdrowia kieruje działem administracji rządowej – zdrowie, na podstawie § 1 ust. 2 rozporządzenia Prezesa Rady Ministrów
+z dnia 14 sierpnia 2023 r. w sprawie szczegółowego zakresu działania Ministra Zdrowia (Dz. U. poz. 1616).
+Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2022 r. poz. 2674 i 2770 oraz z 2023 r. poz. 605, 650,
+658, 1234, 1429, 1675, 1692, 1733, 1831, 1872 i 1938.
+
+Dziennik Ustaw
+
+Poz. 2338
+Załącznik do rozporządzenia Ministra Zdrowia z dnia
+23 października 2023 r. (Dz. U. poz. 2338)
+
+WZÓR
+OŚWIADCZENIE O POWIĄZANIACH BRANŻOWYCH
+A. Dane osoby składającej oświadczenie oraz osób z nią związanych
+1. Imię (imiona) i nazwisko oraz numer PESEL osoby składającej oświadczenie, a jeżeli nie posiada numeru PESEL –
+data i miejsce urodzenia oraz obywatelstwo:
+.................................................................................................................................................................................................
+.................................................................................................................................................................................................
+.................................................................................................................................................................................................
+.................................................................................................................................................................................................
+2. Imię (imiona) i nazwisko małżonki/małżonka osoby składającej oświadczenie:
+.................................................................................................................................................................................................
+.................................................................................................................................................................................................
+.................................................................................................................................................................................................
+.................................................................................................................................................................................................
+3. Imię (imiona) i nazwisko wstępnego/wstępnych w linii prostej osoby składającej oświadczenie:
+.................................................................................................................................................................................................
+.................................................................................................................................................................................................
+.................................................................................................................................................................................................
+.................................................................................................................................................................................................
+4. Imię (imiona) i nazwisko zstępnego/zstępnych w linii prostej osoby składającej oświadczenie:
+.................................................................................................................................................................................................
+.................................................................................................................................................................................................
+.................................................................................................................................................................................................
+5. Imię i nazwisko oraz numer PESEL osoby, z którą osoba składająca oświadczenie pozostaje we wspólnym pożyciu,
+a jeżeli nie posiada ona numeru PESEL – data i miejsce jej urodzenia oraz obywatelstwo:
+.................................................................................................................................................................................................
+.................................................................................................................................................................................................
+.................................................................................................................................................................................................
+.................................................................................................................................................................................................
+B. Powód złożenia i wskazanie okresu, za jaki jest składane oświadczenie o powiązaniach branżowych
+
+kandydat na członka Rady do spraw Taryfikacji za okres 3 lat poprzedzających dzień złożenia oświadczenia;
+
+członek Rady do spraw Taryfikacji przed każdym posiedzeniem Rady do spraw Taryfikacji za okres od dnia złożenia
+ostatniego oświadczenia, w tym jako kandydata na członka Rady do spraw Taryfikacji, do dnia poprzedzającego
+posiedzenie Rady do spraw Taryfikacji, w którym bierze udział;
+
+osoba, o której mowa w art. 31lb ust. 5 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (Dz. U. z 2022 r. poz. 2561, z późn. zm.), zwanej dalej „ustawą”, za okres jednego
+roku poprzedzającego dzień zgłoszenia uwag;
+
+osoba, o której mowa w art. 31lb ust. 7 ustawy, za okres jednego roku poprzedzającego dzień posiedzenia Rady do spraw
+Taryfikacji dotyczącego konsultacji w sprawie taryfy świadczeń;
+
+osoba, o której mowa w art. 31sa ust. 10 ustawy, za okres jednego roku poprzedzającego dzień przyjęcia zlecenia,
+o którym mowa w art. 31sa ust. 10 ustawy;
+
+osoba, o której mowa w art. 31sa ust. 11 ustawy, za okres jednego roku poprzedzającego dzień posiedzenia Rady
+do spraw Taryfikacji lub za okres jednego roku poprzedzającego dzień przyjęcia zlecenia, o którym mowa w art. 31sa
+ust. 10 ustawy.
+
+Dziennik Ustaw
+
+Poz. 2338
+
+C. Oświadczenie (zaznaczyć właściwe)
+Oświadczam, że w stosunku do mnie, mojego małżonka / mojej małżonki, mojego zstępnego w linii prostej, wstępnego w linii
+prostej oraz osoby/osób, z którymi pozostaję we wspólnym pożyciu:
+
+nie zachodzą okoliczności określone w art. 31sa ust. 8 ustawy;
+
+zachodzą okoliczności określone w art. 31sa ust. 8 ustawy:
+☐ 1) pełnienie funkcji członka organu spółki handlowej lub przedstawiciela przedsiębiorcy prowadzących działalność gospodarczą w zakresie doradztwa związanego z wyceną lub rozliczaniem świadczeń opieki zdrowotnej
+lub restrukturyzacji, lub audytu świadczeniodawców, lub ubezpieczeń zdrowia i życia;
+☐ 2) pełnienie funkcji członka organu spółki handlowej lub przedstawiciela przedsiębiorcy prowadzących działalność gospodarczą w zakresie świadczenia usług prawnych, marketingowych lub doradczych dotyczących wytwarzania, obrotu lub refundacji leku, środka spożywczego specjalnego przeznaczenia żywieniowego, wyrobu
+medycznego lub realizacji świadczeń opieki zdrowotnej, lub ubezpieczeń zdrowia i życia;
+☐ 3) pełnienie funkcji członka organów spółdzielni, stowarzyszeń lub fundacji prowadzących działalność, o której
+mowa w pkt 1 lub 2;
+☐ 4) posiadanie akcji lub udziałów w spółkach handlowych prowadzących działalność, o której mowa w pkt 1 lub 2
+oraz udziałów w spółdzielniach prowadzących działalność, o której mowa w pkt 1 lub 2;
+☐ 5) prowadzenie działalności gospodarczej w zakresie, o którym mowa w pkt 1 lub 2;
+☐ 6) wykonywanie na podstawie stosunku pracy, umowy o świadczenie usług zarządczych, umowy zlecenia,
+umowy o dzieło lub innej umowy o podobnym charakterze zawartej z podmiotami, o których mowa w pkt 1 lub 2,
+następujących zajęć zarobkowych:
+.............................................................................................................................................................................
+.............................................................................................................................................................................
+
+W przypadku zaznaczenia przez osoby inne niż kandydaci na członków Rady do spraw Taryfikacji i członkowie Rady
+do spraw Taryfikacji, że zachodzą okoliczności określone w art. 31sa ust. 8 ustawy, należy opisać powiązania branżowe,
+w szczególności przez wskazanie podmiotu, z którym istnieje powiązanie branżowe, osoby wskazanej w oświadczeniu, której
+dotyczy powiązanie branżowe, zakresu występującego powiązania branżowego:
+.................................................................................................................................................................................................
+.................................................................................................................................................................................................
+.................................................................................................................................................................................................
+Jestem świadomy/świadoma odpowiedzialności karnej za złożenie fałszywego oświadczenia.
+.....................................................................
+(data i miejscowość złożenia oświadczenia)
+
+.................................................................
+(podpis osoby składającej oświadczenie)

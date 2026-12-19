@@ -1,0 +1,628 @@
+ŹRÓDŁO: Dz.U. 2024 poz. 783 (ELI DU/2024/783) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2024/783/text.pdf
+SHA-256 PDF: 2f5f71bdee78f27e6ddf9b6b708d8ecc591b78a3100545c90b13df1fb46a65e0
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2024/783; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 24 maja 2024 r.
+Poz. 783
+ROZPORZĄDZENIE
+MINISTRA ZDROWIA 1)
+z dnia 20 maja 2024 r.
+w sprawie wzorów dokumentów „Prawo wykonywania zawodu lekarza”
+i „Prawo wykonywania zawodu lekarza dentysty”
+Na podstawie art. 7e ustawy z dnia 5 grudnia 1996 r. o zawodach lekarza i lekarza dentysty (Dz. U. z 2023 r. poz. 1516,
+1617, 1831 i 1972) zarządza się, co następuje:
+§ 1. Rozporządzenie określa:
+
+wzory dokumentów „Prawo wykonywania zawodu lekarza” i „Prawo wykonywania zawodu lekarza dentysty” wydawanych w postaci spersonalizowanej dwustronnej karty identyfikacyjnej oraz udostępnianych w postaci dokumentu
+mobilnego, o którym mowa w art. 2 pkt 7 ustawy z dnia 26 maja 2023 r. o aplikacji mObywatel (Dz. U. poz. 1234),
+zwanego dalej „dokumentem mobilnym”;
+
+szczegółowe opisy dokumentów prawa wykonywania zawodu lekarza i lekarza dentysty, w tym treści adnotacji wskazujących zakres czynności zawodowych oraz miejsce zatrudnienia i czas, na jaki zostało przyznane prawo wykonywania zawodu;
+
+szczegółowe rodzaje zabezpieczenia przed przerobieniem, podrobieniem oraz użyciem przez osobę nieuprawnioną.
+
+§ 2. 1. Wzory dokumentów „Prawo wykonywania zawodu lekarza” i „Prawo wykonywania zawodu lekarza dentysty”
+wydawanych na czas nieokreślony w postaci spersonalizowanej dwustronnej karty identyfikacyjnej określa załącznik nr 1
+do rozporządzenia.
+2. Wzory dokumentów „Prawo wykonywania zawodu lekarza” i „Prawo wykonywania zawodu lekarza dentysty” wydawanych na czas nieokreślony i udostępnianych w postaci dokumentu mobilnego określa załącznik nr 2 do rozporządzenia.
+§ 3. 1. Wzory dokumentów „Prawo wykonywania zawodu lekarza” i „Prawo wykonywania zawodu lekarza dentysty”
+wydawanych na czas określony w postaci spersonalizowanej dwustronnej karty identyfikacyjnej, potwierdzających przyznanie prawa, o którym mowa w art. 5 ust. 7, art. 5f oraz art. 7 ust. 1a, 2, 2e i 13 ustawy z dnia 5 grudnia 1996 r. o zawodach
+lekarza i lekarza dentysty, określa załącznik nr 3 do rozporządzenia.
+2. Wzory dokumentów „Prawo wykonywania zawodu lekarza” i „Prawo wykonywania zawodu lekarza dentysty” wydawanych na czas określony i udostępnianych w postaci dokumentu mobilnego, potwierdzających przyznanie prawa, o którym mowa w art. 5 ust. 7, art. 5f oraz art. 7 ust. 1a, 2, 2e i 13 ustawy z dnia 5 grudnia 1996 r. o zawodach lekarza i lekarza
+dentysty, określa załącznik nr 4 do rozporządzenia.
+3. Wzory dokumentów „Prawo wykonywania zawodu lekarza” i „Prawo wykonywania zawodu lekarza dentysty” wydawanych na czas określony, o których mowa w art. 113d ust. 1 pkt 1 ustawy z dnia 12 marca 2022 r. o pomocy obywatelom
+Ukrainy w związku z konfliktem zbrojnym na terytorium tego państwa (Dz. U. z 2024 r. poz. 167 i 232), i udostępnianych
+w postaci dokumentu mobilnego określa załącznik nr 5 do rozporządzenia.
+
+Minister Zdrowia kieruje działem administracji rządowej – zdrowie, na podstawie § 1 ust. 2 rozporządzenia Prezesa Rady Ministrów
+z dnia 18 grudnia 2023 r. w sprawie szczegółowego zakresu działania Ministra Zdrowia (Dz. U. poz. 2704).
+
+Dziennik Ustaw
+
+Poz. 783
+
+§ 4. Dokumenty, o których mowa w § 2 ust. 1 i § 3 ust. 1, zawierają elementy zabezpieczające przed przerobieniem,
+podrobieniem lub użyciem przez osobę nieuprawnioną, mające postać:
+
+dwukolorowego tła giloszowego w technice druku irysowego;
+
+mikrodruków;
+
+elementów wykonanych farbą aktywną w promieniowaniu ultrafioletowym;
+
+elementu wykonanego farbą irydyscentną;
+
+transparentnego hologramu nachodzącego na pole zdjęciowe;
+
+indywidualnego oznaczenia nanoszonego w procesie produkcji dokumentu.
+
+§ 5. Dokumenty, o których mowa w § 2 ust. 2 i § 3 ust. 2 i 3, udostępniane w postaci dokumentu mobilnego, zawierają
+elementy zabezpieczające przed przerobieniem, podrobieniem lub użyciem przez osobę nieuprawnioną, mające postać:
+
+hologramu w kształcie odpowiadającym godłu Rzeczypospolitej Polskiej, w którym kolory zmieniają się w wyniku
+działania użytkownika;
+
+ruchomego elementu graficznego prezentującego flagę państwową Rzeczypospolitej Polskiej;
+
+giloszu umieszczonego jako tło, w którym kolory zmieniają się w wyniku działania użytkownika;
+
+kryptograficznej, polegającej na opatrzeniu dokumentu zaawansowaną pieczęcią elektroniczną ministra właściwego
+do spraw informatyzacji lub obsługującego ten organ urzędu, weryfikowaną przy użyciu ważnego kwalifikowanego
+certyfikatu, pozwalającą na potwierdzenie ważności, integralności, autentyczności i pochodzenia tego dokumentu.
+
+§ 6. Dokumenty „Prawo wykonywania zawodu lekarza” i „Prawo wykonywania zawodu lekarza dentysty” wydane
+przed dniem wejścia w życie niniejszego rozporządzenia zachowują ważność.
+§ 7. Traci moc rozporządzenie Ministra Zdrowia z dnia 17 grudnia 2021 r. w sprawie wzorów dokumentów: Prawo
+wykonywania zawodu lekarza, Prawo wykonywania zawodu lekarza dentysty (Dz. U. poz. 2374).
+§ 8. Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia, z wyjątkiem § 2 ust. 2 oraz § 3 ust. 2
+i 3, które wchodzą w życie z dniem określonym w komunikacie ministra właściwego do spraw informatyzacji, o którym
+mowa w art. 76 ust. 1 ustawy z dnia 26 maja 2023 r. o aplikacji mObywatel.
+Minister Zdrowia: I. Leszczyna
+
+Dziennik Ustaw
+
+Załączniki do rozporządzenia
+Ministra Zdrowia z dnia 20 maja
+2024 r.
+(poz. ….)
+Poz. 783
+Załączniki do rozporządzenia
+Ministra
+Załącznik
+nr Zdrowia
+z dnia 20 maja 2024 r. (Dz. U. poz. 783)
+
+WZORY DOKUMENTÓW „PRAWO WYKONYWANIA ZAWODU LEKARZA”
+I „PRAWO WYKONYWANIA ZAWODU LEKARZA DENTYSTY” Załącznik nr 1
+WYDAWANYCH
+NA CZAS
+NIEOKREŚLONY
+WZORY DOKUMENTÓW „PRAWO
+WYKONYWANIA
+ZAWODU
+LEKARZA” I „PRAWO WYKONYWANIA
+W POSTACI
+SPERSONALIZOWANEJ
+DWUSTRONNEJ
+KARTY
+ZAWODU
+LEKARZA
+DENTYSTY” WYDAWANYCH
+NA CZAS NIEOKREŚLONY
+W POSTACI SPERSONALIZOWANEJ
+DWUSTRONNEJ
+KARTY
+IDENTYFIKACYJNEJ
+IDENTYFIKACYJNEJ
+„Prawo wykonywania zawodu lekarza”
+awers
+
+rewers
+
+Dziennik Ustaw
+
+Poz. 783
+
+„Prawo wykonywania zawodu lekarza dentysty”
+awers
+
+rewers
+
+Opis:
+1. Dokumenty „Prawo wykonywania zawodu lekarza” i „Prawo wykonywania zawodu lekarza
+dentysty” wydawane na czas nieokreślony mają postać spersonalizowanej dwustronnej karty
+identyfikacyjnej formatu ID-1, wykonanej z poliwęglanu.
+2. Na stronie pierwszej (awers) w dokumentach „Prawo wykonywania zawodu lekarza”
+i „Prawo wykonywania zawodu lekarza dentysty” wydawanych na czas nieokreślony
+umieszcza się w warstwie graficznej:
+
+nazwę dokumentu – „Prawo wykonywania zawodu lekarza” albo „Prawo wykonywania
+zawodu lekarza dentysty”;
+
+wizerunek orła ustalony dla godła Rzeczypospolitej Polskiej;
+
+Dziennik Ustaw
+
+Poz. 783
+
+wizerunek twarzy lekarza albo lekarza dentysty, zgodny z zasadami określonymi
+w ustawie z dnia 6 sierpnia 2010 r. o dowodach osobistych (Dz. U. z 2022 r. poz. 671,
+z późn. zm.);
+
+wyrażenia, które określają zamieszczane dane:
+
+imię (imiona) i nazwisko,
+
+tytuł zawodowy,
+
+datę uzyskania prawa wykonywania zawodu,
+
+termin ważności prawa wykonywania zawodu.
+
+3. Na stronie drugiej (rewers) w dokumentach „Prawo wykonywania zawodu lekarza” i „Prawo
+wykonywania zawodu lekarza dentysty” wydawanych na czas nieokreślony umieszcza się
+w warstwie graficznej:
+
+wyrażenia, które określają zamieszczane dane i informacje:
+
+numer seryjny dokumentu,
+
+b) organ przyznający prawo wykonywania zawodu,
+
+numer prawa wykonywania zawodu;
+
+adnotację o treści: „Szczegółowe informacje dostępne są w Centralnym Rejestrze Lekarzy
+i Lekarzy Dentystów Rzeczpospolitej Polskiej: http://rejestr.nil.org.pl/”;
+
+dodane odpowiednio adnotacje:
+
+„Prawo wykonywania zawodu jest dokumentem uprawniającym do wykonywania
+zawodu lekarza na terytorium
+
+Rzeczypospolitej Polskiej.” albo
+
+„Prawo
+
+wykonywania zawodu jest dokumentem uprawniającym do wykonywania zawodu
+lekarza dentysty na terytorium Rzeczypospolitej Polskiej.”,
+
+„The right to practice the profession of a Physician.” albo „The right to practice the
+profession of a Dentist.”.
+
+Dziennik Ustaw
+
+Poz. 783
+Załącznik nr 2
+
+Załącznik nr 2
+
+WZORY
+DOKUMENTÓW
+„PRAWO WYKONYWANIA
+ZAWODU
+LEKARZA”
+WZORY
+DOKUMENTÓW
+„PRAWO WYKONYWANIA
+ZAWODU LEKARZA”
+I „PRAWO
+WYKONYWANIA
+I „PRAWO
+WYKONYWANIA
+ZAWODU LEKARZA
+ZAWODU
+LEKARZA
+DENTYSTY” WYDAWANYCH
+NA CZASDENTYSTY”
+NIEOKREŚLONY,
+UDOSTĘPNIANYCH
+W POSTACI DOKUMENTU
+MOBILNEGO W POSTACI
+WYDAWANYCH
+NA CZAS NIEOKREŚLONY,
+UDOSTĘPNIANYCH
+DOKUMENTU MOBILNEGO
+„Prawo wykonywania zawodu lekarza” – w formie dokumentu elektronicznego
+obsługiwanego przy użyciu aplikacji mObywatel
+
+Dziennik Ustaw
+
+Poz. 783
+
+„Prawo wykonywania zawodu lekarza dentysty” – w formie dokumentu elektronicznego
+obsługiwanego przy użyciu aplikacji mObywatel
+
+Opis:
+1. Dokumenty „Prawo wykonywania zawodu lekarza” i „Prawo wykonywania zawodu lekarza
+dentysty” wydawane na czas nieokreślony mają formę dokumentu elektronicznego
+obsługiwanego przy użyciu odpowiedniej usługi udostępnianej w aplikacji mObywatel.
+
+Dziennik Ustaw
+
+Poz. 783
+
+2. W dokumentach „Prawo wykonywania zawodu lekarza” i „Prawo wykonywania zawodu
+lekarza dentysty” wydawanych na czas nieokreślony umieszcza się w warstwie graficznej:
+
+nazwę dokumentu – „Prawo wykonywania zawodu lekarza” albo „Prawo wykonywania
+zawodu lekarza dentysty”;
+
+numer prawa wykonywania zawodu;
+
+datę uzyskania prawa wykonywania zawodu i termin jego ważności;
+
+wskazanie organu przyznającego prawo wykonywania zawodu;
+
+imię (imiona) i nazwisko lekarza albo lekarza dentysty;
+
+tytuł zawodowy;
+
+wizerunek twarzy lekarza albo lekarza dentysty, zgodny z zasadami określonymi
+w ustawie z dnia 6 sierpnia 2010 r. o dowodach osobistych;
+
+adnotację o treści: „Szczegółowe informacje dostępne są w Centralnym Rejestrze Lekarzy
+i Lekarzy Dentystów Rzeczpospolitej Polskiej: http://rejestr.nil.org.pl/”;
+
+dodane odpowiednio adnotacje:
+
+„Prawo wykonywania zawodu jest dokumentem uprawniającym do wykonywania
+zawodu lekarza na terytorium
+
+Rzeczypospolitej Polskiej.” albo
+
+„Prawo
+
+wykonywania zawodu jest dokumentem uprawniającym do wykonywania zawodu
+lekarza dentysty na terytorium Rzeczypospolitej Polskiej.”,
+
+„The right to practice the profession of a Physician.” albo „The right to practice the
+profession of a Dentist.”;
+
+10) numer identyfikujący dokument mobilny.
+
+Załącznik nr 3
+
+Dziennik Ustaw
+
+Poz. 783
+
+WZORY DOKUMENTÓW „PRAWO WYKONYWANIA ZAWODU LEKARZA”
+Załącznik nr 3
+ORAZ „PRAWO WYKONYWANIA ZAWODU LEKARZA DENTYSTY”
+WYDAWANYCH NA CZAS OKREŚLONY W POSTACI SPERSONALIZOWANEJ
+WZORY DOKUMENTÓW „PRAWO WYKONYWANIA ZAWODU LEKARZA”
+DWUSTRONNEJ KARTY IDENTYFIKACYJNEJ
+
+ORAZ „PRAWO WYKONYWANIA ZAWODU LEKARZA DENTYSTY” WYDAWANYCH NA CZAS OKREŚLONY
+W POSTACI SPERSONALIZOWANEJ DWUSTRONNEJ KARTY IDENTYFIKACYJNEJ
+
+„Prawo wykonywania zawodu lekarza”
+awers
+
+rewers
+
+Dziennik Ustaw
+
+– 10 –
+
+Poz. 783
+
+„Prawo wykonywania zawodu lekarza dentysty”
+awers
+
+rewers
+
+Opis:
+1. Dokumenty „Prawo wykonywania zawodu lekarza” i „Prawo wykonywania zawodu lekarza
+dentysty” wydawane na czas określony mają postać spersonalizowanej dwustronnej karty
+identyfikacyjnej formatu ID-1, wykonanej z poliwęglanu.
+2. Na stronie pierwszej (awers) w dokumentach „Prawo wykonywania zawodu lekarza”
+i „Prawo wykonywania zawodu lekarza dentysty” wydawanych na czas określony umieszcza
+się w warstwie graficznej:
+
+nazwę dokumentu – „Prawo wykonywania zawodu lekarza” albo „Prawo wykonywania
+zawodu lekarza dentysty”;
+
+wizerunek orła ustalony dla godła Rzeczypospolitej Polskiej;
+
+Dziennik Ustaw
+
+– 11 –
+
+Poz. 783
+
+wizerunek twarzy lekarza albo lekarza dentysty, zgodny z zasadami określonymi
+w ustawie z dnia 6 sierpnia 2010 r. o dowodach osobistych;
+
+wyrażenia, które określają zamieszczane dane:
+
+imię (imiona) i nazwisko,
+
+tytuł zawodowy,
+
+datę uzyskania prawa wykonywania zawodu,
+
+termin ważności prawa wykonywania zawodu.
+
+3. Na stronie drugiej (rewers) w dokumentach „Prawo wykonywania zawodu lekarza” oraz
+„Prawo wykonywania zawodu lekarza dentysty” wydawanych na czas określony w umieszcza
+się warstwie graficznej:
+
+wyrażenia, które określają zamieszczane dane i informacje:
+
+numer seryjny dokumentu,
+
+organ przyznający prawo wykonywania zawodu,
+
+numer prawa wykonywania zawodu;
+
+adnotację o treści: „Szczegółowe informacje dostępne są w Centralnym Rejestrze Lekarzy
+i Lekarzy Dentystów Rzeczpospolitej Polskiej: http://rejestr.nil.org.pl/”;
+
+dodaną odpowiednio adnotację:
+
+„Dokument uprawnia do wykonywania zawodu lekarza / lekarza dentysty na
+terytorium Rzeczypospolitej Polskiej wyłącznie w celu i na czas odbycia stażu
+podyplomowego” – w przypadku przyznania prawa wykonywania zawodu na
+podstawie art. 5 ust. 7 albo art. 7 ust. 2 ustawy z dnia 5 grudnia 1996 r. o zawodach
+lekarza i lekarza dentysty (Dz. U. z 2023 r. poz. 1516, z późn. zm.) lub
+
+„Dokument uprawnia do wykonywania zawodu lekarza / lekarza dentysty na
+terytorium Rzeczypospolitej Polskiej wyłącznie w celu i na czas odbycia szkolenia
+specjalizacyjnego” – w przypadku przyznania prawa wykonywania zawodu na
+podstawie art. 7 ust. 2 ustawy z dnia 5 grudnia 1996 r. o zawodach lekarza i lekarza
+dentysty, lub
+
+„Dokument uprawnia do wykonywania zawodu lekarza / lekarza dentysty na
+terytorium Rzeczypospolitej Polskiej wyłącznie w celu i na czas odbycia stażu
+adaptacyjnego / przystąpienia do testu umiejętności” – w przypadku przyznania
+prawa wykonywania zawodu na podstawie art. 5f ustawy z dnia 5 grudnia 1996 r.
+o zawodach lekarza i lekarza dentysty, lub
+
+Dziennik Ustaw
+
+– 12 –
+
+Poz. 783
+
+„Dokument uprawnia do wykonywania zawodu lekarza / lekarza dentysty na
+terytorium Rzeczypospolitej Polskiej wyłącznie w celu odbycia kształcenia
+podyplomowego / odbycia kształcenia w szkole doktorskiej w celu uzyskania stopnia
+naukowego / uczestniczenia w badaniach naukowych i pracach rozwojowych” –
+w przypadku przyznania prawa wykonywania zawodu na podstawie art. 7 ust. 1a
+ustawy z dnia 5 grudnia 1996 r. o zawodach lekarza i lekarza dentysty, lub
+
+„Dokument uprawnia do wykonywania zawodu lekarza / lekarza dentysty na
+terytorium Rzeczypospolitej Polskiej wyłącznie w określonym zakresie czynności
+zawodowych, przez określony czas oraz w określonym miejscu zatrudnienia” –
+w przypadku przyznania prawa wykonywania zawodu na podstawie art. 7 ust. 2e
+ustawy z dnia 5 grudnia 1996 r. o zawodach lekarza i lekarza dentysty, lub
+
+„Dokument uprawnia do warunkowego wykonywania zawodu lekarza / lekarza
+dentysty na terytorium Rzeczypospolitej Polskiej samodzielnie / pod nadzorem” –
+w przypadku przyznania prawa wykonywania zawodu na podstawie art. 7 ust. 13
+ustawy z dnia 5 grudnia 1996 r. o zawodach lekarza i lekarza dentysty;
+
+dodaną odpowiednio adnotację o treści: „The (limited) right to practice the profession of
+a Physician.” albo „The (limited) right to practice the profession of a Dentist.”.
+
+Dziennik Ustaw
+
+– 13 –
+
+Załącznik nr 4Poz. 783
+Załącznik nr 4
+
+WZORY DOKUMENTÓW „PRAWO WYKONYWANIA ZAWODU LEKARZA”
+I „PRAWO „PRAWO
+WYKONYWANIA
+ZAWODU
+LEKARZA
+DENTYSTY”
+WZORY DOKUMENTÓW
+WYKONYWANIA
+ZAWODU
+LEKARZA”
+I „PRAWO WYKONYWANIA
+WYDAWANYCH
+CZAS
+OKREŚLONY,
+UDOSTĘPNIANYCH
+W POSTACI
+ZAWODU LEKARZA DENTYSTY” WYDAWANYCH NA CZAS OKREŚLONY,
+UDOSTĘPNIANYCH
+W POSTACI
+DOKUMENTU MOBILNEGO
+DOKUMENTU
+MOBILNEGO
+„Prawo wykonywania zawodu lekarza” – w formie dokumentu elektronicznego
+obsługiwanego przy użyciu aplikacji mObywatel
+
+Dziennik Ustaw
+
+– 14 –
+
+Poz. 783
+
+„Prawo wykonywania zawodu lekarza dentysty” – w formie dokumentu elektronicznego
+obsługiwanego przy użyciu aplikacji mObywatel
+
+Opis:
+1. Dokumenty „Prawo wykonywania zawodu lekarza” i „Prawo wykonywania zawodu lekarza
+dentysty” wydawane na czas określony mają formę dokumentu elektronicznego obsługiwanego
+przy użyciu odpowiedniej usługi udostępnianej w aplikacji mObywatel.
+
+Dziennik Ustaw
+
+– 15 –
+
+Poz. 783
+
+2. W dokumentach „Prawo wykonywania zawodu lekarza” i „Prawo wykonywania zawodu
+lekarza dentysty” wydawanych na czas określony umieszcza się w warstwie graficznej:
+
+nazwę dokumentu – „Prawo wykonywania zawodu lekarza” albo „Prawo wykonywania
+zawodu lekarza dentysty”;
+
+numer prawa wykonywania zawodu;
+
+datę uzyskania prawa wykonywania zawodu i termin jego ważności;
+
+wskazanie organu przyznającego prawo wykonywania zawodu;
+
+imię (imiona) i nazwisko lekarza albo lekarza dentysty;
+
+tytuł zawodowy;
+
+wizerunek twarzy lekarza albo lekarza dentysty, zgodny z zasadami określonymi
+w ustawie z dnia 6 sierpnia 2010 r. o dowodach osobistych;
+
+adnotację o treści: „Szczegółowe informacje dostępne są w Centralnym Rejestrze Lekarzy
+i Lekarzy Dentystów Rzeczpospolitej Polskiej: http://rejestr.nil.org.pl/”;
+
+dodaną odpowiednio adnotację o treści:
+
+„Dokument uprawnia do wykonywania zawodu lekarza / lekarza dentysty na
+terytorium Rzeczypospolitej Polskiej wyłącznie w celu i na czas odbycia stażu
+podyplomowego” – w przypadku przyznania prawa wykonywania zawodu na
+podstawie art. 5 ust. 7 albo art. 7 ust. 2 ustawy z dnia 5 grudnia 1996 r. o zawodach
+lekarza i lekarza dentysty lub
+
+„Dokument uprawnia do wykonywania zawodu lekarza / lekarza dentysty na
+terytorium Rzeczypospolitej Polskiej wyłącznie w celu i na czas odbycia szkolenia
+specjalizacyjnego” – w przypadku przyznania prawa wykonywania zawodu na
+podstawie art. 7 ust. 2 ustawy z dnia 5 grudnia 1996 r. o zawodach lekarza i lekarza
+dentysty, lub
+
+„Dokument uprawnia do wykonywania zawodu lekarza / lekarza dentysty na
+terytorium Rzeczypospolitej Polskiej wyłącznie w celu i na czas odbycia stażu
+adaptacyjnego / przystąpienia do testu umiejętności” – w przypadku przyznania
+prawa wykonywania zawodu na podstawie art. 5f ustawy z dnia 5 grudnia 1996 r.
+o zawodach lekarza i lekarza dentysty, lub
+
+„Dokument uprawnia do wykonywania zawodu lekarza / lekarza dentysty na
+terytorium Rzeczypospolitej Polskiej wyłącznie w celu odbycia kształcenia
+podyplomowego / odbycia kształcenia w szkole doktorskiej w celu uzyskania stopnia
+
+Dziennik Ustaw
+
+– 16 –
+
+Poz. 783
+
+naukowego / uczestniczenia w badaniach naukowych i pracach rozwojowych” –
+w przypadku przyznania prawa wykonywania zawodu na podstawie art. 7 ust. 1a
+ustawy z dnia 5 grudnia 1996 r. o zawodach lekarza i lekarza dentysty, lub
+
+„Dokument uprawnia do wykonywania zawodu lekarza / lekarza dentysty na
+terytorium Rzeczypospolitej Polskiej wyłącznie w określonym zakresie czynności
+zawodowych, przez określony czas oraz w określonym miejscu zatrudnienia” –
+w przypadku przyznania prawa wykonywania zawodu na podstawie art. 7 ust. 2e
+ustawy z dnia 5 grudnia 1996 r. o zawodach lekarza i lekarza dentysty, lub
+
+„Dokument uprawnia do warunkowego wykonywania zawodu lekarza/lekarza
+dentysty na terytorium Rzeczypospolitej Polskiej samodzielnie/pod nadzorem” –
+w przypadku przyznania prawa wykonywania zawodu na podstawie art. 7 ust. 13
+ustawy z dnia 5 grudnia 1996 r. o zawodach lekarza i lekarza dentysty;
+
+dodaną odpowiednio adnotację o treści: „The (limited) right to practice the profession of
+a Physician.” albo „The (limited) right to practice the profession of a Dentist.”;
+
+11) numer identyfikujący dokument mobilny.
+
+Dziennik Ustaw
+
+– 17 –
+
+Załącznik nr 5
+
+Poz. 783
+
+Załącznik nr 5
+WZORY DOKUMENTÓW „PRAWO WYKONYWANIA ZAWODU LEKARZA”
+I „PRAWO WYKONYWANIA ZAWODU LEKARZA DENTYSTY”
+NA CZAS
+OKREŚLONY,
+UDOSTĘPNIANYCH
+W POSTACI
+WZORYWYDAWANYCH
+DOKUMENTÓW „PRAWO
+WYKONYWANIA
+ZAWODU
+LEKARZA” I „PRAWO
+WYKONYWANIA
+DOKUMENTU
+MOBILNEGO
+ZAWODU LEKARZA DENTYSTY” WYDAWANYCH NA CZAS OKREŚLONY,
+
+UDOSTĘPNIANYCH W POSTACI DOKUMENTU MOBILNEGO
+
+„Prawo wykonywania zawodu lekarza”, o którym mowa w art. 113d ust. 1 pkt 1 ustawy z dnia
+12 marca 2022 r. o pomocy obywatelom Ukrainy w związku z konfliktem zbrojnym na
+terytorium tego państwa, wydawanego w formie dokumentu elektronicznego obsługiwanego
+przy użyciu aplikacji mObywatel
+
+Dziennik Ustaw
+
+– 18 –
+
+Poz. 783
+
+„Prawo wykonywania zawodu lekarza dentysty”, o którym mowa w art. 113d ust. 1 pkt 1
+ustawy z dnia 12 marca 2022 r. o pomocy obywatelom Ukrainy w związku z konfliktem
+zbrojnym na terytorium tego państwa, wydawanego w formie dokumentu elektronicznego
+obsługiwanego przy użyciu aplikacji mObywatel
+
+Dziennik Ustaw
+
+– 19 –
+
+Poz. 783
+
+Opis:
+1. Dokumenty „Prawo wykonywania zawodu lekarza” oraz „Prawo wykonywania zawodu
+lekarza dentysty” wydawane na czas określony mają formę dokumentu elektronicznego
+obsługiwanego przy użyciu dedykowanej usługi udostępnianej w aplikacji mObywatel.
+2. W dokumentach „Prawo wykonywania zawodu lekarza” oraz „Prawo wykonywania zawodu
+lekarza dentysty” wydawanych na czas określony umieszcza się w warstwie graficznej:
+
+nazwę dokumentu – „Prawo wykonywania zawodu lekarza” albo „Prawo wykonywania
+zawodu lekarza dentysty”;
+
+numer prawa wykonywania zawodu;
+
+datę uzyskania prawa wykonywania zawodu i termin jego ważności;
+
+wskazanie organu przyznającego prawo wykonywania zawodu;
+
+imię (imiona) i nazwisko lekarza albo lekarza dentysty;
+
+tytuł zawodowy;
+
+wizerunek twarzy lekarza albo lekarza dentysty, zgodny z zasadami określonymi
+w ustawie z dnia 6 sierpnia 2010 r. o dowodach osobistych;
+
+adnotację o treści: „Szczegółowe informacje dostępne są w Centralnym Rejestrze Lekarzy
+i Lekarzy Dentystów Rzeczpospolitej Polskiej: http://rejestr.nil.org.pl/”;
+
+dodaną odpowiednio adnotację o treści:
+
+„Dokument uprawnia do wykonywania zawodu lekarza / lekarza dentysty na
+terytorium Rzeczypospolitej Polskiej wyłącznie w określonym zakresie czynności
+zawodowych, przez określony czas oraz w określonym miejscu zatrudnienia” –
+w przypadku przyznania prawa wykonywania zawodu na podstawie art. 7 ust. 2e
+ustawy z dnia 5 grudnia 1996 r. o zawodach lekarza i lekarza dentysty albo
+
+„Dokument uprawnia do warunkowego wykonywania zawodu lekarza / lekarza
+dentysty na terytorium Rzeczypospolitej Polskiej samodzielnie / pod nadzorem” –
+w przypadku przyznania prawa wykonywania zawodu na podstawie art. 7 ust. 13
+ustawy z dnia 5 grudnia 1996 r. o zawodach lekarza i lekarza dentysty;
+
+dodaną odpowiednio adnotację o treści: „The (limited) right to practice the profession of
+a Physician.” albo „The (limited) right to practice the profession of a Dentist.”;
+
+numer identyfikujący dokument mobilny.

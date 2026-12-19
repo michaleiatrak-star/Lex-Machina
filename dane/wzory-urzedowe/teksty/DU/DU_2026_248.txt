@@ -1,0 +1,391 @@
+ŹRÓDŁO: Dz.U. 2026 poz. 248 (ELI DU/2026/248) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2026/248/text.pdf
+SHA-256 PDF: 8f2cfd851b533d174d82017c0e3be91bcc41afa88946c2207188e6010dcc502f
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2026/248; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 2 marca 2026 r.
+Poz. 248
+ROZPORZĄDZENIE
+MINISTRA FINANSÓW I GOSPODARKI 1)
+z dnia 18 lutego 2026 r.
+w sprawie określenia wzorów formularzy wniosków o przeniesienie decyzji o pozwoleniu na budowę,
+decyzji o pozwoleniu na wznowienie robót budowlanych oraz praw i obowiązków wynikających ze zgłoszenia,
+wobec którego organ nie wniósł sprzeciwu
+Na podstawie art. 40 ust. 6 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U. z 2025 r. poz. 418, 1080, 1535,
+1673 i 1847) zarządza się, co następuje:
+§ 1. Określa się wzór formularza wniosku o przeniesienie:
+
+decyzji o pozwoleniu na budowę, stanowiący załącznik nr 1 do rozporządzenia,
+
+decyzji o pozwoleniu na wznowienie robót budowlanych, o której mowa w art. 51 ust. 4 ustawy z dnia 7 lipca 1994 r. –
+Prawo budowlane, stanowiący załącznik nr 2 do rozporządzenia,
+
+praw i obowiązków wynikających ze zgłoszenia, wobec którego organ nie wniósł sprzeciwu, stanowiący załącznik
+nr 3 do rozporządzenia
+
+– w tym w formie dokumentu elektronicznego w rozumieniu ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności
+podmiotów realizujących zadania publiczne (Dz. U. z 2025 r. poz. 1703 oraz z 2026 r. poz. 160).
+§ 2. Formularze wniosków o przeniesienie decyzji o pozwoleniu na budowę, o przeniesienie decyzji o pozwoleniu na
+wznowienie robót budowlanych, o której mowa w art. 51 ust. 4 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane, oraz
+o przeniesienie praw i obowiązków wynikających ze zgłoszenia, wobec którego organ nie wniósł sprzeciwu, w tym w formie dokumentu elektronicznego w rozumieniu ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów
+realizujących zadania publiczne, określone w załącznikach nr 1–3 do rozporządzenia stosuje się do wniosków o przeniesienie decyzji o pozwoleniu na budowę, o przeniesienie decyzji o pozwoleniu na wznowienie robót budowlanych, o której
+mowa w art. 51 ust. 4 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane, oraz o przeniesienie praw i obowiązków wynikających ze zgłoszenia, wobec którego organ nie wniósł sprzeciwu, składanych od dnia wejścia w życie rozporządzenia.
+§ 3. Traci moc rozporządzenie Ministra Rozwoju, Pracy i Technologii z dnia 16 lutego 2021 r. w sprawie określenia
+wzorów formularzy wniosków o przeniesienie decyzji o pozwoleniu na budowę, decyzji o pozwoleniu na wznowienie robót
+budowlanych oraz praw i obowiązków wynikających ze zgłoszenia, wobec którego organ nie wniósł sprzeciwu (Dz. U.
+poz. 322).
+§ 4. Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia.
+Minister Finansów i Gospodarki: wz. M. Jaros
+
+Minister Finansów i Gospodarki kieruje działem administracji rządowej – budownictwo, planowanie i zagospodarowanie przestrzenne oraz mieszkalnictwo, na podstawie § 1 ust. 2 pkt 1 rozporządzenia Prezesa Rady Ministrów z dnia 25 lipca 2025 r. w sprawie
+szczegółowego zakresu działania Ministra Finansów i Gospodarki (Dz. U. poz. 997).
+
+Dziennik Ustaw
+
+Poz. 248
+Załączniki do rozporządzenia Ministra Finansów i Gospodarki
+
+Załączniki
+dolutego
+rozporządzenia
+Ministra
+z dnia 18
+2026 r. (Dz. U.
+poz. 248)Finansów
+i Gospodarki z dnia 18 lutego 2026 r. (Dz. U. poz. …)
+Załącznik
+nr 1 nr 1
+Załącznik
+WZÓR
+WZÓR
+
+WNIOSEK
+o przeniesienie decyzji o pozwoleniu na budowę
+(PB-9)
+Podstawa prawna: art. 40 ust. 1 w zw. z ust. 5 pkt 1 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane
+(Dz. U. z 2025 r. poz. 418, 1080, 1535, 1673 i 1847).
+
+1. ORGAN ADMINISTRACJI ARCHITEKTONICZNO-BUDOWLANEJ
+Nazwa:
+
+2.1. DANE NOWEGO INWESTORA1)
+Imię i nazwisko lub nazwa:
+Kraj:
+Województwo:
+Powiat:
+Gmina:
+Ulica:
+Nr domu:
+Nr lokalu:
+Miejscowość:
+Kod pocztowy:
+E-mail (nieobowiązkowo):
+Nr tel. (nieobowiązkowo):
+
+2.2. DANE NOWEGO INWESTORA (DO KORESPONDENCJI)1)
+
+Wypełnia się, jeżeli adres do korespondencji inwestora jest inny niż wskazany w pkt 2.1.
+
+Kraj:
+Województwo:
+Powiat:
+Gmina:
+Ulica:
+Nr domu:
+Nr lokalu:
+Miejscowość:
+Kod pocztowy:
+Adres do doręczeń elektronicznych2):
+
+Dziennik Ustaw
+
+Poz. 248
+
+3. DANE PEŁNOMOCNIKA / PEŁNOMOCNIKA DO DORĘCZEŃ1)
+Wypełnia się, jeżeli inwestor działa przez pełnomocnika.
+
+☐ pełnomocnik
+
+☐ pełnomocnik do doręczeń
+
+Imię i nazwisko:
+Kraj:
+Województwo:
+Powiat:
+Gmina:
+Ulica:
+Nr domu:
+Nr lokalu:
+Miejscowość:
+Kod pocztowy:
+Adres do doręczeń elektronicznych2):
+E-mail (nieobowiązkowo):
+Nr tel. (nieobowiązkowo):
+
+4. DANE DOTYCHCZASOWEGO INWESTORA1)
+Imię i nazwisko lub nazwa:
+
+5. INFORMACJE O DECYZJI O POZWOLENIU NA BUDOWĘ
+Data wydania:
+Nr decyzji:
+Znak sprawy:
+Nazwa zamierzenia budowlanego objętego decyzją:
+
+6. OŚWIADCZENIE NOWEGO INWESTORA
+
+Przejmuję na siebie warunki zawarte w decyzji, o której mowa w pkt 5.
+
+7. ZAŁĄCZNIKI
+
+☐ Oświadczenie o posiadanym prawie do dysponowania nieruchomością na cele budowlane.
+☐ Pełnomocnictwo do reprezentowania inwestora (opłacone zgodnie z ustawą z dnia 16 listopada
+2006 r. o opłacie skarbowej (Dz. U. z 2025 r. poz. 1154, 1795 i 1847)) – jeżeli nowy inwestor działa
+przez pełnomocnika.
+☐ Potwierdzenie uiszczenia opłaty skarbowej – jeżeli obowiązek uiszczenia takiej opłaty wynika
+z ustawy z dnia 16 listopada 2006 r. o opłacie skarbowej.
+☐ Zgoda dotychczasowego inwestora, na rzecz którego decyzja została wydana 3), 4).
+
+8. PODPIS NOWEGO INWESTORA (PEŁNOMOCNIKA) I DATA PODPISU
+
+Podpis powinien być czytelny. Podpis i datę podpisu umieszcza się w przypadku składania wniosku w postaci papierowej.
+
+……………………………………………………………………………………………………………
+W przypadku większej liczby inwestorów lub pełnomocników dane kolejnych inwestorów lub pełnomocników dodaje się
+w formularzu albo zamieszcza na osobnych stronach i dołącza do formularza.
+W przypadku określonym w art. 147 ust. 1 ustawy z dnia 18 listopada 2020 r. o doręczeniach elektronicznych (Dz. U. z 2026 r.
+poz. 3) w razie braku adresu do doręczeń elektronicznych wskazuje się adres skrzynki ePUAP. Możliwość doręczania
+korespondencji na skrzynkę ePUAP obowiązuje do dnia określonego w tym przepisie.
+Zgoda dotychczasowego inwestora nie jest wymagana, jeżeli własność nieruchomości lub uprawnienia wynikające
+z użytkowania wieczystego dotyczącego nieruchomości, objęte decyzją o pozwoleniu na budowę po wydaniu tego pozwolenia
+przeszły z dotychczasowego inwestora na nowego inwestora wnioskującego o przeniesienie pozwolenia na budowę.
+Zamiast oryginału można dołączyć kopię dokumentu.
+
+Dziennik Ustaw
+
+Poz. 248
+Załącznik nr 2
+Załącznik nr 2
+
+WZÓR
+WZÓR
+
+WNIOSEK
+o przeniesienie decyzji o pozwoleniu na wznowienie robót
+budowlanych, o której mowa w art. 51 ust. 4 ustawy z dnia 7 lipca
+1994 r. – Prawo budowlane
+(PB-10)
+Podstawa prawna: art. 40 ust. 1 w zw. z ust. 2 i ust. 5 pkt 2 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane
+(Dz. U. z 2025 r. poz. 418, 1080, 1535, 1673 i 1847).
+
+1. ORGAN NADZORU BUDOWLANEGO
+Nazwa:
+
+2.1. DANE NOWEGO INWESTORA1)
+Imię i nazwisko lub nazwa:
+Kraj:
+Województwo:
+Powiat:
+Gmina:
+Ulica:
+Nr domu:
+Nr lokalu:
+Miejscowość:
+Kod pocztowy:
+E-mail (nieobowiązkowo):
+Nr tel. (nieobowiązkowo):
+
+2.2. DANE NOWEGO INWESTORA (DO KORESPONDENCJI)1)
+
+Wypełnia się, jeżeli adres do korespondencji inwestora jest inny niż wskazany w pkt 2.1.
+
+Kraj:
+Województwo:
+Powiat:
+Gmina:
+Ulica:
+Nr domu:
+Nr lokalu:
+Miejscowość:
+Kod pocztowy:
+Adres do doręczeń elektronicznych2):
+
+Dziennik Ustaw
+
+3. DANE PEŁNOMOCNIKA / PEŁNOMOCNIKA DO DORĘCZEŃ1)
+Wypełnia się, jeżeli inwestor działa przez pełnomocnika.
+
+☐ pełnomocnik
+
+☐ pełnomocnik do doręczeń
+
+Imię i nazwisko:
+Kraj:
+Województwo:
+Powiat:
+Gmina:
+Ulica:
+Nr domu:
+Nr lokalu:
+Miejscowość:
+Kod pocztowy:
+Adres do doręczeń elektronicznych2):
+E-mail (nieobowiązkowo):
+Nr tel. (nieobowiązkowo):
+
+4. DANE DOTYCHCZASOWEGO INWESTORA1)
+Imię i nazwisko lub nazwa:
+
+5. INFORMACJE O DECYZJI O POZWOLENIU NA WZNOWIENIE ROBÓT
+BUDOWLANYCH, O KTÓREJ MOWA W ART. 51 UST. 4 USTAWY Z DNIA 7 LIPCA
+1994 r. – PRAWO BUDOWLANE
+Data wydania:
+Nr decyzji:
+Znak sprawy:
+
+6. OŚWIADCZENIE NOWEGO INWESTORA
+
+Przejmuję na siebie warunki zawarte w decyzji, o której mowa w pkt 5.
+
+7. ZAŁĄCZNIKI
+
+☐ Oświadczenie o posiadanym prawie do dysponowania nieruchomością na cele budowlane.
+☐ Pełnomocnictwo do reprezentowania inwestora (opłacone zgodnie z ustawą z dnia 16 listopada
+2006 r. o opłacie skarbowej (Dz. U. z 2025 r. poz. 1154, 1795 i 1847)) – jeżeli nowy inwestor działa
+przez pełnomocnika.
+☐ Potwierdzenie uiszczenia opłaty skarbowej – jeżeli obowiązek uiszczenia takiej opłaty wynika
+z ustawy z dnia 16 listopada 2006 r. o opłacie skarbowej.
+☐ Zgoda dotychczasowego inwestora, na rzecz którego decyzja została wydana 3), 4).
+
+8. PODPIS NOWEGO INWESTORA (PEŁNOMOCNIKA) I DATA PODPISU
+
+Podpis powinien być czytelny. Podpis i datę podpisu umieszcza się w przypadku składania wniosku w postaci papierowej.
+
+……………………………………………………………………………………………………………
+W przypadku większej liczby inwestorów lub pełnomocników dane kolejnych inwestorów lub pełnomocników dodaje się
+w formularzu albo zamieszcza na osobnych stronach i dołącza do formularza.
+W przypadku określonym w art. 147 ust. 1 ustawy z dnia 18 listopada 2020 r. o doręczeniach elektronicznych (Dz. U. z 2026 r.
+poz. 3) w razie braku adresu do doręczeń elektronicznych wskazuje się adres skrzynki ePUAP. Możliwość doręczania
+korespondencji na skrzynkę ePUAP obowiązuje do dnia określonego w tym przepisie.
+Zgoda dotychczasowego inwestora nie jest wymagana, jeżeli własność nieruchomości lub uprawnienia wynikające
+z użytkowania wieczystego dotyczącego nieruchomości, objęte decyzją o pozwoleniu na wznowienie robót budowlanych,
+o której mowa w art. 51 ust. 4 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane, po wydaniu tej decyzji przeszły
+z dotychczasowego inwestora na nowego inwestora wnioskującego o przeniesienie decyzji o pozwoleniu na wznowienie robót
+budowlanych, o której mowa w art. 51 ust. 4 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane.
+Zamiast oryginału można dołączyć kopię dokumentu.
+
+Poz. 248
+
+Dziennik Ustaw
+
+Poz. 248
+Załącznik
+Załącznik
+nr 3 nr 3
+
+WZÓR
+WZÓR
+
+WNIOSEK
+o przeniesienie praw i obowiązków wynikających ze zgłoszenia,
+wobec którego organ nie wniósł sprzeciwu
+(PB-11)
+Podstawa prawna: art. 40 ust. 4 w zw. z ust. 1 i ust. 5 pkt 3 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane
+(Dz. U. z 2025 r. poz. 418, 1080, 1535, 1673 i 1847).
+
+1. ORGAN ADMINISTRACJI ARCHITEKTONICZNO-BUDOWLANEJ
+Nazwa:
+
+2.1. DANE NOWEGO INWESTORA1)
+Imię i nazwisko lub nazwa:
+Kraj:
+Województwo:
+Powiat:
+Gmina:
+Ulica:
+Nr domu:
+Nr lokalu:
+Miejscowość:
+Kod pocztowy:
+E-mail (nieobowiązkowo):
+Nr tel. (nieobowiązkowo):
+
+2.2. DANE NOWEGO INWESTORA (DO KORESPONDENCJI)1)
+
+Wypełnia się, jeżeli adres do korespondencji inwestora jest inny niż wskazany w pkt 2.1.
+
+Kraj:
+Województwo:
+Powiat:
+Gmina:
+Ulica:
+Nr domu:
+Nr lokalu:
+Miejscowość:
+Kod pocztowy:
+Adres do doręczeń elektronicznych2):
+
+Dziennik Ustaw
+
+Poz. 248
+
+3. DANE PEŁNOMOCNIKA / PEŁNOMOCNIKA DO DORĘCZEŃ1)
+Wypełnia się, jeżeli inwestor działa przez pełnomocnika.
+
+☐ pełnomocnik
+
+☐ pełnomocnik do doręczeń
+
+Imię i nazwisko:
+Kraj:
+Województwo:
+Powiat:
+Gmina:
+Ulica:
+Nr domu:
+Nr lokalu:
+Miejscowość:
+Kod pocztowy:
+Adres do doręczeń elektronicznych2):
+E-mail (nieobowiązkowo):
+Nr tel. (nieobowiązkowo):
+
+4. DANE DOTYCHCZASOWEGO INWESTORA1)
+Imię i nazwisko lub nazwa:
+
+5. INFORMACJE O ZGŁOSZENIU
+
+Rodzaj i zakres robót objętych zgłoszeniem:
+Data złożenia zgłoszenia:
+
+6. OŚWIADCZENIE NOWEGO INWESTORA
+
+Przejmuję na siebie prawa i obowiązki wynikające ze zgłoszenia, o którym mowa w pkt 5.
+
+7. ZAŁĄCZNIKI
+
+☐ Oświadczenie o posiadanym prawie do dysponowania nieruchomością na cele budowlane.
+☐ Pełnomocnictwo do reprezentowania inwestora (opłacone zgodnie z ustawą z dnia 16 listopada
+2006 r. o opłacie skarbowej (Dz. U. z 2025 r. poz. 1154, 1795 i 1847)) – jeżeli nowy inwestor działa
+przez pełnomocnika.
+☐ Potwierdzenie uiszczenia opłaty skarbowej – jeżeli obowiązek uiszczenia takiej opłaty wynika
+z ustawy z dnia 16 listopada 2006 r. o opłacie skarbowej.
+☐ Zgoda dotychczasowego inwestora, który dokonał zgłoszenia 3), 4).
+
+8. PODPIS NOWEGO INWESTORA (PEŁNOMOCNIKA) I DATA PODPISU
+
+Podpis powinien być czytelny. Podpis i datę podpisu umieszcza się w przypadku składania wniosku w postaci papierowej.
+
+……………………………………………………………………………………………………………
+W przypadku większej liczby inwestorów lub pełnomocników dane kolejnych inwestorów lub pełnomocników dodaje się
+w formularzu albo zamieszcza na osobnych stronach i dołącza do formularza.
+W przypadku określonym w art. 147 ust. 1 ustawy z dnia 18 listopada 2020 r. o doręczeniach elektronicznych (Dz. U. z 2026 r.
+poz. 3) w razie braku adresu do doręczeń elektronicznych wskazuje się adres skrzynki ePUAP. Możliwość doręczania
+korespondencji na skrzynkę ePUAP obowiązuje do dnia określonego w tym przepisie.
+Zgoda dotychczasowego inwestora nie jest wymagana, jeżeli własność nieruchomości lub uprawnienia wynikające
+z użytkowania wieczystego dotyczącego nieruchomości, objęte zgłoszeniem po dokonaniu tego zgłoszenia przeszły
+z dotychczasowego inwestora na nowego inwestora wnioskującego o przeniesienie praw i obowiązków wynikających ze
+zgłoszenia.
+Zamiast oryginału można dołączyć kopię dokumentu.

@@ -1,0 +1,311 @@
+ŹRÓDŁO: Dz.U. 2023 poz. 2180 (ELI DU/2023/2180) - tekst jednolity; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2023/2180/text.pdf
+SHA-256 PDF: a80d1fdba73502960260d7dc0e1788e5730098012d5848dc70cf6f3eaee8aab3
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2023/2180; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 11 października 2023 r.
+Poz. 2180
+OBWIESZCZENIE
+MINISTRA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI
+z dnia 3 października 2023 r.
+w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Spraw Wewnętrznych i Administracji
+w sprawie wzoru rocznego zestawienia zbiorczego przyczyn przebywania funkcjonariuszy
+Służby Ochrony Państwa na zwolnieniach lekarskich
+1. Na podstawie art. 16 ust. 3 ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych
+aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst rozporządzenia Ministra Spraw Wewnętrznych i Administracji z dnia 28 sierpnia 2018 r. w sprawie wzoru rocznego zestawienia
+zbiorczego przyczyn przebywania funkcjonariuszy Służby Ochrony Państwa na zwolnieniach lekarskich (Dz. U. poz. 1744),
+z uwzględnieniem zmian wprowadzonych rozporządzeniem Ministra Spraw Wewnętrznych i Administracji z dnia 10 marca
+2021 r. zmieniającym rozporządzenie w sprawie wzoru rocznego zestawienia zbiorczego przyczyn przebywania funkcjonariuszy Służby Ochrony Państwa na zwolnieniach lekarskich (Dz. U. poz. 466).
+2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity rozporządzenia nie obejmuje § 2 i § 3 rozporządzenia Ministra Spraw Wewnętrznych i Administracji z dnia 10 marca 2021 r. zmieniającego rozporządzenie w sprawie
+wzoru rocznego zestawienia zbiorczego przyczyn przebywania funkcjonariuszy Służby Ochrony Państwa na zwolnieniach
+lekarskich (Dz. U. poz. 466), które stanowią:
+„§ 2. Do rocznego zestawienia zbiorczego przyczyn przebywania funkcjonariuszy Służby Ochrony Państwa na
+zwolnieniach lekarskich w 2020 r. przepisy rozporządzenia, o którym mowa w § 1, w brzmieniu nadanym niniejszym
+rozporządzeniem stosuje się od dnia 5 września 2020 r.
+§ 3. Rozporządzenie wchodzi w życie po upływie 7 dni od dnia ogłoszenia.”.
+Minister Spraw Wewnętrznych i Administracji: wz. M. Wąsik
+
+Dziennik Ustaw
+
+Poz. 2180
+Załącznik do obwieszczenia Ministra Spraw Wewnętrznych
+i Administracji z dnia 3 października 2023 r. (Dz. U. poz. 2180)
+
+ROZPORZĄDZENIE
+MINISTRA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI 1)
+z dnia 28 sierpnia 2018 r.
+w sprawie wzoru rocznego zestawienia zbiorczego przyczyn przebywania funkcjonariuszy
+Służby Ochrony Państwa na zwolnieniach lekarskich
+Na podstawie art. 201 ust. 3 ustawy z dnia 8 grudnia 2017 r. o Służbie Ochrony Państwa (Dz. U. z 2023 r. poz. 66,
+z późn. zm.2)) zarządza się, co następuje:
+§ 1. Określa się wzór rocznego zestawienia zbiorczego przyczyn przebywania funkcjonariuszy Służby Ochrony Państwa na zwolnieniach lekarskich, który stanowi załącznik do rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia3).4)
+
+Minister Spraw Wewnętrznych i Administracji kieruje działem administracji rządowej – sprawy wewnętrzne, na podstawie § 1 ust. 2
+pkt 2 rozporządzenia Prezesa Rady Ministrów z dnia 18 listopada 2019 r. w sprawie szczegółowego zakresu działania Ministra
+Spraw Wewnętrznych i Administracji (Dz. U. poz. 2264).
+Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2022 r. poz. 2600 oraz z 2023 r. poz. 240, 347, 641,
+1586 i 1860.
+Rozporządzenie zostało ogłoszone w dniu 7 września 2018 r.
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Spraw Wewnętrznych z dnia 29 maja 2014 r. w sprawie wzoru
+rocznego zestawienia zbiorczego przyczyn przebywania funkcjonariuszy Biura Ochrony Rządu na zwolnieniach lekarskich (Dz. U.
+z 2016 r. poz. 1130), które utraciło moc z dniem wejścia w życie niniejszego rozporządzenia na podstawie art. 389 ust. 1 ustawy
+z dnia 8 grudnia 2017 r. o Służbie Ochrony Państwa (Dz. U. z 2018 r. poz. 138, 650, 730, 1544, 1562 i 1669).
+
+Dziennik Ustaw
+
+Poz. 2180
+Załącznik do rozporządzenia Ministra
+Spraw Wewnętrznych i Administracji
+z dnia 28dosierpnia
+2018 r. (Dz.
+U. z 2023
+r. Wewnętrznych
+Załącznik
+rozporządzenia
+Ministra
+Spraw
+i Administracji
+poz. …)5) z dnia 28 sierpnia 2018 r. (Dz. U. z 2023 r. poz. 2180)5)
+
+WZÓR
+
+WZÓR
+ROCZNE ZESTAWIENIE ZBIORCZE PRZYCZYN PRZEBYWANIA
+FUNKCJONARIUSZY SŁUŻBY OCHRONY PAŃSTWA NA ZWOLNIENIACH
+LEKARSKICH W ........................ ROKU
+Tabela nr 1
+Przeciętny stan osobowy funkcjonariuszy Służby
+Ochrony Państwa w danym roku kalendarzowym1)
+Tabela nr 2
+
+Przyczyny przebywania
+funkcjonariuszy Służby Ochrony
+Państwa na zwolnieniu lekarskim
+lub okoliczności ich przebywania
+na tym zwolnieniu
+
+Liczba dni
+udzielonych
+zwolnień
+lekarskich
+ogółem
+
+Średnia liczba dni
+przebywania
+funkcjonariuszy
+Służby Ochrony
+Państwa na
+zwolnieniu
+lekarskim2)
+
+Średnia roczna
+liczba godzin
+niewykonywania
+obowiązków przez
+funkcjonariuszy
+Służby Ochrony
+Państwa3)
+
+choroba funkcjonariusza, w tym
+niemożność wykonywania zajęć
+służbowych z przyczyn
+określonych w art. 6 ust. 2 ustawy
+z dnia 25 czerwca 1999 r.
+o świadczeniach pieniężnych
+z ubezpieczenia społecznego
+w razie choroby i macierzyństwa
+(Dz. U. z 2022 r. poz. 1732, 2140
+i 2476 oraz z 2023 r. poz. 641)
+– art. 194 ust. 2 pkt 1 ustawy
+z dnia 8 grudnia 2017 r. o Służbie
+Ochrony Państwa, zwanej dalej
+„ustawą o Służbie Ochrony
+Państwa”
+
+oddawanie krwi lub jej
+składników w jednostkach
+organizacyjnych publicznej
+służby krwi lub okresowe badanie
+lekarskie dawców krwi
+– art. 194 ust. 2 pkt 2 ustawy
+o Służbie Ochrony Państwa
+
+Ze zmianami wprowadzonymi przez § 1 rozporządzenia Ministra Spraw Wewnętrznych i Administracji z dnia 10 marca 2021 r.
+zmieniającego rozporządzenie w sprawie wzoru rocznego zestawienia zbiorczego przyczyn przebywania funkcjonariuszy Służby
+Ochrony Państwa na zwolnieniach lekarskich (Dz. U. poz. 466), które weszło w życie z dniem 23 marca 2021 r.
+
+Ze zmianami wprowadzonymi przez § 1 rozporządzenia Ministra Spraw Wewnętrznych i Administracji z dnia 10 marca 2021 r.
+zmieniającego rozporządzenie w sprawie wzoru rocznego zestawienia zbiorczego przyczyn przebywania funkcjonariuszy Służby
+Ochrony Państwa na zwolnieniach lekarskich (Dz. U. poz. 466), które weszło w życie z dniem 23 marca 2021 r.
+
+Dziennik Ustaw
+
+konieczność osobistego
+sprawowania opieki nad chorym
+dzieckiem własnym lub małżonka
+funkcjonariusza, dzieckiem
+przysposobionym, dzieckiem
+przyjętym na wychowanie
+i utrzymanie, do ukończenia
+przez nie 14. roku życia
+– art. 194 ust. 2 pkt 3 ustawy
+o Służbie Ochrony Państwa
+
+konieczność osobistego
+sprawowania opieki nad chorym
+członkiem rodziny
+– art. 194 ust. 2 pkt 4 ustawy
+o Służbie Ochrony Państwa
+
+konieczność osobistego
+sprawowania opieki nad
+dzieckiem własnym lub małżonka
+funkcjonariusza, dzieckiem
+przysposobionym, dzieckiem
+przyjętym na wychowanie
+i utrzymanie, do ukończenia
+przez nie 8. roku życia
+– art. 194 ust. 2 pkt 5 ustawy
+o Służbie Ochrony Państwa
+
+wypadek pozostający w związku
+z pełnieniem służby
+– art. 194 ust. 5 pkt 1 ustawy
+o Służbie Ochrony Państwa
+
+choroba powstała w związku ze
+szczególnymi właściwościami lub
+warunkami służby
+– art. 194 ust. 5 pkt 2 ustawy
+o Służbie Ochrony Państwa
+
+wypadek w drodze do miejsca
+pełnienia służby lub w drodze
+powrotnej ze służby
+– art. 194 ust. 5 pkt 3 ustawy
+o Służbie Ochrony Państwa
+
+choroba przypadająca w czasie
+ciąży
+– art. 194 ust. 5 pkt 4 ustawy
+o Służbie Ochrony Państwa
+
+poddanie się niezbędnym
+badaniom lekarskim
+przewidzianym dla kandydatów
+na dawców komórek, tkanek
+i narządów oraz poddanie się
+zabiegowi pobrania komórek,
+tkanek i narządów
+– art. 194 ust. 5 pkt 5 ustawy
+o Służbie Ochrony Państwa
+
+–4– –4–
+
+Poz. 2180
+
+Dziennik Ustaw
+
+–5– –5–
+
+Poz. 2180
+
+przebywanie na obserwacji
+w podmiocie leczniczym
+w wyniku skierowania przez
+komisję lekarską
+– art. 194 ust. 5 pkt 7 ustawy
+o Służbie Ochrony Państwa
+
+11a stwierdzenie zakażenia lub
+zachorowania na chorobę,
+o której mowa w przepisach
+o zapobieganiu oraz zwalczaniu
+zakażeń i chorób zakaźnych
+u ludzi, przy czym stwierdzone
+zakażenie lub zachorowanie
+powstało w związku
+z wykonywaniem zadań
+służbowych w okresie ogłoszenia
+stanu zagrożenia epidemicznego
+lub stanu epidemii
+z powodu tej choroby
+– art. 194 ust. 5 pkt 8 ustawy
+o Służbie Ochrony Państwa
+RAZEM (lp. 1–11a)
+ŚREDNIA (lp. 1–11a)
+
+zwolnienie od zajęć służbowych
+w wyniku popełnienia przez inną
+osobę umyślnego czynu
+zabronionego w związku
+z wykonywaniem przez
+funkcjonariusza czynności
+służbowych, stwierdzonego
+orzeczeniem wydanym przez
+uprawniony organ
+– art. 194 ust. 6 pkt 1 ustawy
+o Służbie Ochrony Państwa
+
+zwolnienie od zajęć służbowych
+na skutek czynów o charakterze
+bohaterskim dokonanych
+w szczególnie niebezpiecznych
+warunkach, z wykazaniem
+wyjątkowej odwagi, z narażeniem
+życia lub zdrowia, w obronie
+prawa, nienaruszalności granic
+państwowych, życia, mienia lub
+bezpieczeństwa obywateli
+– art. 194 ust. 6 pkt 2 ustawy
+o Służbie Ochrony Państwa
+
+podleganie obowiązkowej
+kwarantannie, izolacji lub izolacji
+w warunkach domowych,
+o których mowa w przepisach
+
+______
+______
+
+Dziennik Ustaw
+
+–6– –6–
+
+Poz. 2180
+
+o zapobieganiu oraz zwalczaniu
+zakażeń i chorób zakaźnych
+u ludzi, jeżeli podleganie
+tej kwarantannie lub izolacji
+powstało w związku
+z wykonywaniem zadań
+służbowych w okresie ogłoszenia
+stanu zagrożenia epidemicznego
+lub stanu epidemii z powodu
+tej choroby
+– art. 194 ust. 6 pkt 3 ustawy
+o Służbie Ochrony Państwa
+RAZEM (lp. 12–14)
+ŚREDNIA (lp. 12–14)
+
+–––––––––––––––––––––––
+
+______
+______
+
+Przeciętny stan osobowy funkcjonariuszy Służby Ochrony Państwa w danym roku kalendarzowym rozumiany jako średnia
+arytmetyczna stanów osobowych funkcjonariuszy Służby Ochrony Państwa z poszczególnych miesięcy roku, wykazywany
+w sprawozdawczości budżetowej o zatrudnieniu i wynagrodzeniach za okres od początku roku do końca IV kwartału danego
+roku kalendarzowego.
+Średnia liczba dni przebywania funkcjonariuszy Służby Ochrony Państwa na zwolnieniu lekarskim rozumiana jako iloraz liczby dni
+zwolnień lekarskich udzielonych funkcjonariuszom Służby Ochrony Państwa i przeciętnego stanu osobowego funkcjonariuszy
+Służby Ochrony Państwa w danym roku kalendarzowym.
+Średnia roczna liczba godzin niewykonywania obowiązków przez funkcjonariuszy Służby Ochrony Państwa rozumiana jako
+iloraz czasu służby, od której funkcjonariusze Służby Ochrony Państwa zostali zwolnieni na podstawie udzielonych im zwolnień
+lekarskich, wyrażonego w godzinach obowiązującego czasu służby i przeciętnego stanu osobowego funkcjonariuszy Służby
+Ochrony Państwa w danym roku kalendarzowym wskazanego w tabeli nr 1.

@@ -1,0 +1,109 @@
+ŹRÓDŁO: Dz.U. 2015 poz. 1719 (ELI DU/2015/1719) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2015/1719/text.pdf
+SHA-256 PDF: bf46a776ed76cc25a8003ee91513ae42a64803c5d883d959cac903665b829dd6
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2015/1719; wzory_urzedowe.py sprawdz --online)
+
+Marek Głuch
+
+DZIENNIK USTAW
+
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 27 października 2015 r.
+Poz. 1719
+
+ROZPORZĄDZENIE
+MINISTRA KULTURY I DZIEDZICTWA NARODOWEGO 1)
+
+z dnia 14 października 2015 r.
+
+w sprawie wzoru karty ewidencyjnej rzeczy ruchomej o wartości historycznej, artystycznej lub naukowej,
+wypożyczanej z zagranicy na wystawę czasową organizowaną na terytorium Rzeczypospolitej Polskiej,
+objętej ochroną prawną
+Na podstawie art. 31e ust. 4 ustawy z dnia 21 listopada 1996 r. o muzeach (Dz. U. z 2012 r. poz. 987 oraz z 2015 r.
+poz. 1505) zarządza się, co następuje:
+
+§ 1. Wzór karty ewidencyjnej rzeczy ruchomej o wartości historycznej, artystycznej lub naukowej, wypożyczanej z zagranicy na wystawę czasową organizowaną na terytorium Rzeczypospolitej Polskiej, objętej ochroną prawną określa załącznik do rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie z dniem 30 listopada 2015 r.
+
+Minister Kultury i Dziedzictwa Narodowego: M. Omilanowska
+
+Minister Kultury i Dziedzictwa Narodowego kieruje działem administracji rządowej – kultura i ochrona dziedzictwa narodowego, na
+podstawie § 1 ust. 2 rozporządzenia Prezesa Rady Ministrów z dnia 22 września 2014 r. w sprawie szczegółowego zakresu działania
+Ministra Kultury i Dziedzictwa Narodowego (Dz. U. poz. 1258).
+
+do rozporządzenia
+Ministra Kultury i Dziedzictwa Narodowego
+z dnia 14października 2015 r.
+(poz. ….)
+
+Dziennik Ustaw
+
+Poz. 1719
+
+Załącznik do rozporządzenia Ministra Kultury i Dziedzictwa
+Narodowego z dnia 14 października 2015 r. (poz. 1719)
+
+WZÓR
+WZÓR
+
+Karta ewidencyjna
+
+rzeczy ruchomej o wartości historycznej, artystycznej lub naukowej, wypożyczanej
+z zagranicy na wystawę czasową organizowaną na terytorium Rzeczypospolitej
+Polskiej, objętej ochroną prawną
+
+A.1. OKREŚLENIE RZECZY RUCHOMEJ
+
+Imię i nazwisko autora lub nazwa warsztatu:
+
+Wymiary, materiał, technika:
+
+Nazwa lub tytuł:
+
+Czas powstania:
+
+Opis, w tym cechy charakterystyczne (znaki, sygnatury, napisy itp.):
+
+Stan zachowania:
+
+Krótka historia:
+
+Planowany termin wwiezienia
+Rzeczypospolitej Polskiej:
+
+Okres objęcia ochroną prawną:
+
+terytorium
+
+Kraj będący miejscem stałego przechowywania:
+
+Planowany termin wywiezienia
+Rzeczypospolitej Polskiej:
+
+terytorium
+
+Dziennik Ustaw
+
+Poz. 1719
+
+Imię i nazwisko lub nazwa i siedziba:
+
+Adres:
+
+A.2. WYPOŻYCZAJĄCY (właściciel lub posiadacz)
+
+A.3. DANE DOTYCZĄCE WYSTAWY
+Nazwa i siedziba organizatora wystawy:
+
+Adres:
+
+Tytuł wystawy:
+
+Miejsce wystawy:
+
+Termin rozpoczęcia i zakończenia wystawy:
+
+A.4. Informacja o ustaniu ochrony prawnej rzeczy ruchomej z przyczyn określonych w art. 31a ust. 3
+pkt 3 ustawy z dnia 21 listopada 1996 r. o muzeach (Dz. U. z 2012 r. poz. 987 oraz z 2015 r.
+poz. 1505)

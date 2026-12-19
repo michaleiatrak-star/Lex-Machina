@@ -1,0 +1,61 @@
+ŹRÓDŁO: Dz.U. 2023 poz. 1108 (ELI DU/2023/1108) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2023/1108/text.pdf
+SHA-256 PDF: cf3e01e309d86cd8368a18daafa397edcbb0806a43cdcce58aa1e8e4e02752df
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2023/1108; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 15 czerwca 2023 r.
+Poz. 1108
+
+RO ZP OR ZĄD ZENI E
+MI NIS TRA SPRA WI ED LI W OŚC I
+z dnia 13 czerwca 2023 r.
+w sprawie określenia wzoru formularza skierowania kandydata do służby w Służbie Więziennej do lekarza
+wykonującego zadania służby medycyny pracy w jednostce organizacyjnej Służby Więziennej
+Na podstawie art. 39ca ust. 4 ustawy z dnia 9 kwietnia 2010 r. o Służbie Więziennej (Dz. U. z 2022 r. poz. 2470 oraz
+z 2023 r. poz. 240, 347, 641 i 1053) zarządza się, co następuje:
+§ 1. Określa się wzór formularza skierowania kandydata do służby w Służbie Więziennej do lekarza wykonującego
+zadania służby medycyny pracy w jednostce organizacyjnej Służby Więziennej, stanowiący załącznik do rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie z dniem 17 czerwca 2023 r.
+Minister Sprawiedliwości: Z. Ziobro
+
+Dziennik Ustaw
+
+Poz. 1108
+Załącznik do rozporządzenia Ministra Sprawiedliwości
+z dnia 13 czerwca 2023 r. (Dz. U. poz. 1108)
+
+WZÓR
+...........................................................................
+(pieczęć nagłówkowa organu kierującego)
+..................................................
+(miejscowość, data)
+
+SKIEROWANIE
+kandydata do służby w Służbie Więziennej
+do lekarza wykonującego zadania służby medycyny pracy w
+.......................................................................................................................................................
+(nazwa i adres jednostki organizacyjnej Służby Więziennej)
+
+Imię i nazwisko: ................................................................................................................
+Imiona rodziców: ..............................................................................................................
+Data i miejsce urodzenia: ..................................................................................................
+Numer PESEL: ..................................................................................................................
+Adres zamieszkania: ..........................................................................................................
+Załączniki1):
+1) posiadane informacje i dokumenty, które dotyczą stanu zdrowia kandydata do służby;
+2) opis stanowiska służby, charakteru i warunków służby z uwzględnieniem wykonywanych zadań, narażenia na czynniki szkodliwe, niebezpieczne i uciążliwe;
+3) opinia psychologiczna;
+4) inne:
+............................................................................................................................................
+................................................................................................................. .
+7. Uwagi:
+........................................................................................................................................................
+............................................................................................................................. .
+
+.......................................................
+(imienna pieczątka i podpis podmiotu kierującego)
+
+Właściwe zaznaczyć.

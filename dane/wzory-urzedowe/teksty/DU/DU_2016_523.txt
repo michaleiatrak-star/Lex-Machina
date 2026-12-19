@@ -1,0 +1,183 @@
+ŹRÓDŁO: Dz.U. 2016 poz. 523 (ELI DU/2016/523) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2016/523/text.pdf
+SHA-256 PDF: 53ce3b92deb703718e8ffd6c5fea442a4c7bb6369d0168ca9fd1072fff7b88a3
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2016/523; wzory_urzedowe.py sprawdz --online)
+
+Marek Głuch
+
+DZIENNIK USTAW
+
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 15 kwietnia 2016 r.
+Poz. 523
+
+ROZPORZĄDZENIE
+MINISTRA ROLNICTWA I ROZWOJU WSI 1)
+
+z dnia 21 marca 2016 r.
+
+w sprawie wzoru legitymacji służbowej pracowników Inspekcji Jakości Handlowej Artykułów Rolno-Spożywczych
+dokonujących kontroli
+Na podstawie art. 20a ust. 7 ustawy z dnia 21 grudnia 2000 r. o jakości handlowej artykułów rolno-spożywczych
+(Dz. U. z 2015 r. poz. 678, 1505 i 1893 oraz z 2016 r. poz. 50) zarządza się, co następuje:
+§ 1. Wzór legitymacji służbowej pracowników Inspekcji Jakości Handlowej Artykułów Rolno-Spożywczych dokonujących kontroli określa załącznik do rozporządzenia.
+
+§ 2. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.
+
+Minister Rolnictwa i Rozwoju Wsi: K. Jurgiel
+
+Minister Rolnictwa i Rozwoju Wsi kieruje działem administracji rządowej – rynki rolne, na podstawie § 1 ust. 2 pkt 3 rozporządzenia
+Prezesa Rady Ministrów z dnia 17 listopada 2015 r. w sprawie szczegółowego zakresu działania Ministra Rolnictwa i Rozwoju Wsi
+(Dz. U. poz. 1906).
+
+Dziennik Ustaw
+
+Załącznik do rozporządzenia
+Ministra Rolnictwa i Rozwoju Wsi
+z dnia 21 marca 2016 r. (poz. …..)
+
+Poz. 523
+
+Załącznik do rozporządzenia Ministra Rolnictwa
+i Rozwoju Wsi z dnia 21 marca 2016 r. (poz. 523)
+
+Wzór
+Legitymacja służbowa pracowników Inspekcji Jakości Handlowej Artykułów RolnoWzór
+Spożywczych dokonujących
+kontroli
+
+Legitymacja służbowa pracowników Inspekcji Jakości Handlowej Artykułów Rolno-Spożywczych dokonujących kontroli
+
+Awers
+
+Awers
+
+RZECZPOSPOLITA POLSKA
+
+INSPEKCJA JAKOŚCI
+HANDLOWEJ ARTYKUŁÓW
+ROLNO-SPOŻYWCZYCH
+ INSPEKTORAT
+
+JAKOŚCI HANDLOWEJ ARTYKUŁÓW
+
+ROLNO-SPOŻYWCZYCH W ..
+
+Rewers
+
+LEGITYMACJA SŁUŻBOWA
+
+Nazwisko
+
+.
+
+.
+
+FOTOGRAFIA
+
+Imię
+
+22 X 28 mm
+
+Stanowisko służbowe
+
+...
+Nr legitymacji
+
+.
+
+Organ wydający
+
+
+
+.
+
+
+Data wydania
+
+
+
+Wydano na podstawie art. 20a ust. 2 pkt  ustawy
+
+z dnia 21 grudnia 2000 r. o jakości handlowej artykułów
+
+rolno-spożywczych (Dz. U. z 2015 r. poz. 678, z późn. zm.).
+
+Opis:
+
+Awers legitymacji:
+Opis:
+
+– Awers
+orzełlegitymacji:
+w koronie według wzoru określonego dla godła Rzeczypospolitej Polskiej,
+
+– –napisy
+w kolorze
+czarnym
+natle
+tlewwkolorze
+kolorze
+jasnej
+zieleni
+PANTONE
+napisy
+w kolorze
+czarnym na
+jasnej
+zieleni
+PANTONE
+351: 351:
+
+• •„RZECZPOSPOLITA
+POLSKA”,
+„RZECZPOSPOLITA
+POLSKA”,
+• •„INSPEKCJA
+JAKOŚCI
+ARTYKUŁÓWROLNO-SPOŻYWCZYCH”,
+ROLNO-SPOŻYWCZYCH”,
+„INSPEKCJA
+JAKOŚCIHANDLOWEJ
+HANDLOWEJ ARTYKUŁÓW
+
+„WOJEWÓDZKI INSPEKTORAT JAKOŚCI HANDLOWEJ ARTYKUŁÓW ROLNO-SPOŻYWCZYCH W ...”
+(określenie siedziby) albo „GŁÓWNY INSPEKTORAT JAKOŚCI HANDLOWEJ ARTYKUŁÓW ROLNO-SPOŻYWCZYCH W …” (w przypadku pracowników Głównego Inspektoratu Jakości Handlowej Artykułów Rolno-Spożywczych).
+
+Dziennik Ustaw
+
+Poz. 523
+
+Rewers legitymacji:
+miejsce na fotografię o wymiarach 22 mm × 28 mm,
+
+napisy w kolorze czarnym na tle w kolorze jasnej zieleni PANTONE 351:
+
+„LEGITYMACJA SŁUŻBOWA”,
+
+„Imię”, poniżej linia kropek,
+
+„Nazwisko”, poniżej linia kropek,
+
+„Stanowisko służbowe”, poniżej linia kropek,
+
+„Nr legitymacji”, poniżej linia kropek,
+
+„Organ wydający”, poniżej trzy linie kropek,
+
+„Data wydania”, poniżej linia kropek,
+
+„Wydano na podstawie art. 20a ust. 2 pkt … ustawy z dnia 21 grudnia 2000 r. o jakości handlowej artykułów rolno-spożywczych (Dz. U. z 2015 r. poz. 678, z późn. zm.).”.
+
+znak Inspekcji Jakości Handlowej Artykułów Rolno-Spożywczych: stylizowany kłos zboża wpisany w literę Q z napisem „Inspekcja Jakości Handlowej Ar­tykułów Rolno-Spożywczych” na dole, ze skrótem
+„IJHARS” na górze. Całość w kolorze PANTONE 871 (złoty mat).
+
+Wymiary legitymacji – format CR80:
+wysokość: 54 mm,
+
+szerokość: 86 mm.
+
+Rodzaj materiału i zabezpieczeń:
+
+legitymacja wydrukowana na PVC bez możliwości naniesienia żadnych zmian.

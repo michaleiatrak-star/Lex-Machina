@@ -1,0 +1,292 @@
+ŹRÓDŁO: Dz.U. 2001 poz. 1668 (ELI DU/2001/1668) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2001/1668/text.pdf
+SHA-256 PDF: 6293ee7ba0d4203950fb9c2feffe0d554d4925ec638d7c36fbe5b917dd4eefc3
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2001/1668; wzory_urzedowe.py sprawdz --online)
+
+Dziennik Ustaw Nr 149
+
+— 11930 —
+
+Poz. 1668
+
+1668
+ROZPORZÑDZENIE MINISTRA FINANSÓW
+z dnia 10 grudnia 2001 r.
+w sprawie szczegó∏owych zasad i trybu przyznawania nagrody rocznej osobom kierujàcym niektórymi podmiotami prawnymi oraz wzoru wniosku o przyznanie nagrody rocznej.
+Na podstawie art. 10 ust. 8 ustawy z dnia 3 marca
+2000 r. o wynagradzaniu osób kierujàcych niektórymi
+podmiotami prawnymi (Dz. U. Nr 26, poz. 306 i z 2001 r.
+Nr 85, poz. 924) zarzàdza si´, co nast´puje:
+§ 1. Rozporzàdzenie okreÊla:
+1) szczegó∏owe zasady i tryb przyznawania nagrody
+rocznej osobom, o których mowa w art. 2 pkt 1—4
+ustawy z dnia 3 marca 2000 r. o wynagradzaniu
+osób kierujàcych niektórymi podmiotami prawnymi, zwanej dalej „ustawà”, kierujàcym podmiotami:
+a) podleg∏ymi ministrowi w∏aÊciwemu do spraw
+bud˝etu, ministrowi w∏aÊciwemu do spraw finansów publicznych lub ministrowi w∏aÊciwemu do spraw instytucji finansowych, zwanymi
+dalej „ministrem w∏aÊciwym do spraw finansów”,
+b) nadzorowanymi przez ministra w∏aÊciwego do
+spraw finansów,
+c) wobec których minister w∏aÊciwy do spraw finansów jest organem w∏aÊciwym do reprezentowania Skarbu Paƒstwa,
+d) utworzonymi przez ministra w∏aÊciwego do
+spraw finansów,
+e) utworzonymi przez kierowników podmiotów
+podleg∏ych ministrowi w∏aÊciwemu do spraw finansów,
+2) wzór wniosku rady nadzorczej lub innego statutowego organu nadzorczego o przyznanie nagrody
+rocznej kierownikom podmiotów, o których mowa
+w art. 1 pkt 2 i 5 ustawy, podleg∏ych lub nadzorowanych przez ministra w∏aÊciwego do spraw finansów lub w których minister w∏aÊciwy do spraw finansów jest organem w∏aÊciwym do reprezentowania Skarbu Paƒstwa albo utworzonych przez ministra w∏aÊciwego do spraw finansów.
+§ 2. U˝yte w rozporzàdzeniu okreÊlenia oznaczajà:
+1) podmiot — jednostk´ organizacyjnà wymienionà
+w art. 1 pkt 2, 5, 12 i 13 ustawy,
+2) uprawniony — osob´, o której mowa w § 1 pkt 1,
+3) rok obrotowy — rok obrotowy w rozumieniu przepisów ustawy z dnia 29 wrzeÊnia 1994 r. o rachunkowoÊci (Dz. U. Nr 121, poz. 591, z 1997 r. Nr 32,
+poz. 183, Nr 43, poz. 272, Nr 88, poz. 554, Nr 118,
+poz. 754, Nr 139, poz. 933 i 934, Nr 140, poz. 939
+i Nr 141, poz. 945, z 1998 r. Nr 60, poz. 382, Nr 106,
+poz. 668, Nr 107, poz. 669 i Nr 155, poz. 1014,
+z 1999 r. Nr 9, poz. 75 i Nr 83, poz. 931, z 2000 r.
+Nr 60, poz. 703, Nr 94, poz. 1037 i Nr 113, poz. 1186
+
+oraz z 2001 r. Nr 102, poz. 1117 i Nr 111, poz. 1195)
+poprzedzajàcy rok, w którym przyznaje si´ nagrod´
+rocznà.
+§ 3. W∏aÊciwy organ mo˝e przyznaç nagrod´ rocznà, je˝eli podmiot, o którym mowa w § 1 pkt 1
+lit. a)—c):
+1) poprawi∏ wyniki finansowe (wzrost zysku netto,
+zmniejszenie straty netto, zwi´kszenie rentownoÊci obrotu netto, obni˝enie poziomu kosztów dzia∏alnoÊci podmiotu, poprawa p∏ynnoÊci finansowej),
+2) w pe∏ni zrealizowa∏ planowane zadania przy
+uwzgl´dnieniu makroekonomicznych warunków,
+w których prowadzi dzia∏alnoÊç,
+3) terminowo regulowa∏ zobowiàzania o charakterze
+publicznoprawnym,
+4) uzyska∏ zatwierdzenie sprawozdania finansowego,
+5) nie przekroczy∏ maksymalnego rocznego wskaênika przyrostu przeci´tnego miesi´cznego wynagrodzenia u przedsi´biorców, z wyjàtkiem sytuacji
+okreÊlonej w art. 4 ust. 3a ustawy z dnia 16 grudnia
+1994 r. o negocjacyjnym systemie kszta∏towania
+przyrostu przeci´tnych wynagrodzeƒ u przedsi´biorców oraz o zmianie niektórych ustaw (Dz. U.
+z 1995 r. Nr 1, poz. 2 i Nr 43, poz. 221, z 1997 r.
+Nr 121, poz. 770, z 1998 r. Nr 162, poz. 1112 oraz
+z 2001 r. Nr 5, poz. 45 i Nr 100, poz. 1080).
+§ 4. W∏aÊciwy organ mo˝e przyznaç nagrod´ rocznà, je˝eli podmiot, o którym mowa w § 1 pkt 1 lit. d) i e):
+1) uzyska∏ dodatni wynik finansowy,
+2) w pe∏ni zrealizowa∏ planowane zadania podmiotu,
+3) terminowo realizowa∏ zobowiàzania o charakterze
+publicznoprawnym,
+4) z∏o˝y∏ w terminie okreÊlonym w odr´bnych przepisach prawid∏owo sporzàdzone sprawozdanie finansowe podmiotu za rok obrotowy, za który przyznawana jest nagroda.
+§ 5. Nagroda roczna mo˝e byç przyznana jedynie
+uprawnionemu, który pe∏ni∏ swojà funkcj´ przez ca∏y
+rok obrotowy i w tym okresie ra˝àco nie naruszy∏ swoich obowiàzków pracowniczych, nie rozwiàzano z nim
+umowy o prac´ z jego winy lub nie rozwiàzano umowy
+o zarzàdzanie albo nie odwo∏ano go ze stanowiska
+z przyczyn stanowiàcych podstaw´ do rozwiàzania
+umowy o prac´ bez wypowiedzenia.
+§ 6. Organem w∏aÊciwym do przyznania nagrody
+rocznej jest:
+
+Dziennik Ustaw Nr 149
+
+— 11931 —
+
+1) dla kierowników podmiotów, o których mowa
+w art. 1 pkt 2, 12 i 13 ustawy — minister w∏aÊciwy
+do spraw finansów,
+2) dla kierowników podmiotów, o których mowa
+w art. 1 pkt 5 ustawy — walne zgromadzenie akcjonariuszy albo zgromadzenie wspólników.
+§ 7. O przyznanie nagrody rocznej dla dyrektorów
+(kierowników) podmiotów, o których mowa w § 1 pkt 1
+lit. d) i e), wyst´puje:
+1) dyrektor generalny — w odniesieniu do Zak∏adu
+Obs∏ugi Ministerstwa Finansów, OÊrodka Wypoczynkowo-Szkoleniowego „Ba∏tyk” w Jastrz´biej
+Górze, Centrum Kszta∏cenia Kadr SkarbowoÊci
+w Bia∏obrzegach, OÊrodka Doskonalenia Kadr Resortu Finansów,
+2) dyrektor izby skarbowej — w odniesieniu do gospodarstw pomocniczych tej izby,
+3) dyrektor urz´du kontroli skarbowej — w odniesieniu do gospodarstw pomocniczych tego urz´du,
+
+Poz. 1668
+
+12) za∏àczniki do wniosku, o ile nie sà w posiadaniu organu uprawnionego do przyznania nagrody rocznej, a w szczególnoÊci:
+a) sprawozdanie finansowe podmiotu za rok obrotowy,
+b) dokument zatwierdzajàcy sprawozdanie finansowe podmiotu,
+c) oÊwiadczenie o terminowym regulowaniu przez
+podmiot zobowiàzaƒ publicznoprawnych,
+d) uchwa∏´ w∏aÊciwego organu, w szczególnoÊci
+rady nadzorczej, w sprawie przyznania uprawnionemu nagrody rocznej,
+13) podpisy osób reprezentujàcych organ uprawniony
+do wnioskowania o przyznanie nagrody rocznej.
+2. Organ uprawniony do wnioskowania o przyznanie nagrody rocznej sk∏ada wniosek w terminie trzech
+miesi´cy od dnia zatwierdzenia sprawozdania finansowego podmiotu za dany rok obrotowy.
+
+4) rada nadzorcza — w odniesieniu do podmiotów,
+o których mowa w art. 1 pkt 5 ustawy.
+
+3. OÊwiadczenie, o którym mowa w ust. 1 pkt 12
+lit. c), sk∏ada organ uprawniony do wnioskowania
+o przyznanie nagrody rocznej.
+
+§ 8. 1. Wniosek o przyznanie nagrody rocznej, o którym mowa w § 1 pkt 2, zawiera:
+
+4. Wzór wniosku o przyznanie nagrody rocznej stanowi za∏àcznik do rozporzàdzenia.
+
+1) dat´ wniosku i nazw´ miejscowoÊci,
+
+§ 9. Nagroda roczna w 2001 r. mo˝e zostaç przyznana po dokonaniu przez w∏aÊciwy organ oceny wyników
+dzia∏alnoÊci uprawnionego za rok obrotowy, który rozpoczà∏ si´ w 2000 r., bez koniecznoÊci zachowania przez
+organ wnioskujàcy terminu okreÊlonego w § 8 ust. 2,
+chyba ˝e nagroda zosta∏a wyp∏acona uprawnionemu
+na dotychczasowych zasadach.
+
+2) firm´ (nazw´ podmiotu) i jego siedzib´,
+3) wskazanie organu wnioskujàcego,
+4) oznaczenie adresata wniosku,
+5) imi´ (imiona) i nazwisko kierownika podmiotu,
+6) pe∏nionà funkcj´ (stanowisko zajmowane) przez
+kierownika podmiotu wraz z zakresem pe∏nionych
+obowiàzków,
+7) dat´ obj´cia funkcji (stanowiska),
+8) wysokoÊç przeci´tnego wynagrodzenia kierownika
+podmiotu za okres wnioskowany,
+9) proponowanà wysokoÊç nagrody rocznej, wraz
+z uzasadnieniem jej wysokoÊci,
+
+§ 10. Traci moc rozporzàdzenie Ministra Finansów
+z dnia 25 maja 2001 r. w sprawie szczegó∏owych zasad
+i trybu przyznawania nagrody rocznej osobom kierujàcym niektórymi podmiotami prawnymi (Dz. U. Nr 57,
+poz. 595).
+§ 11. Rozporzàdzenie wchodzi w ˝ycie po up∏ywie
+14 dni od dnia og∏oszenia.
+
+10) przes∏anki przyznania nagrody rocznej wraz z uzasadnieniem,
+11) opis wp∏ywu wyp∏aty nagrody rocznej na sytuacj´
+finansowà podmiotu,
+
+Minister Finansów: M. Belka
+
+Dziennik Ustaw Nr 149
+
+— 11932 —
+
+Poz. 1668
+Za∏àcznik do rozporzàdzenia Ministra Finansów z dnia 10 grudnia 2001 r.
+(poz. 1668)
+
+WZÓR
+WNIOSEK O PRZYZNANIE NAGRODY ROCZNEJ
+....................................................
+
+....................................................
+
+(miejscowoÊç)
+
+(data)
+
+.........................................................
+.........................................................
+(firma (nazwa) i siedziba podmiotu)
+
+.........................................................
+.........................................................
+(organ uprawniony do wnioskowania
+o przyznanie nagrody rocznej)
+
+.........................................................
+.........................................................
+(adresat wniosku)
+
+1. Imi´ (imiona) i nazwisko kierownika podmiotu
+.......................................................................................................................................................................................
+.......................................................................................................................................................................................
+.......................................................................................................................................................................................
+2. Pe∏niona funkcja (zajmowane stanowisko) przez kierownika podmiotu wraz z zakresem pe∏nionych obowiàzków
+.......................................................................................................................................................................................
+.......................................................................................................................................................................................
+.......................................................................................................................................................................................
+3. Data obj´cia funkcji (stanowiska) w podmiocie
+.......................................................................................................................................................................................
+.......................................................................................................................................................................................
+.......................................................................................................................................................................................
+4. WysokoÊç przeci´tnego wynagrodzenia kierownika podmiotu za okres wnioskowany
+.......................................................................................................................................................................................
+.......................................................................................................................................................................................
+.......................................................................................................................................................................................
+5. Proponowana wysokoÊç nagrody rocznej wraz z uzasadnieniem jej wysokoÊci
+.......................................................................................................................................................................................
+.......................................................................................................................................................................................
+.......................................................................................................................................................................................
+6. Przes∏anki przyznania nagrody rocznej wraz z uzasadnieniem
+.......................................................................................................................................................................................
+.......................................................................................................................................................................................
+.......................................................................................................................................................................................
+
+Dziennik Ustaw Nr 149
+
+— 11933 —
+
+Poz. 1668 i 1669
+
+7. Opis wp∏ywu nagrody rocznej na sytuacj´ finansowà podmiotu
+.......................................................................................................................................................................................
+.......................................................................................................................................................................................
+.......................................................................................................................................................................................
+8. Za∏àczniki do wniosku (zgodnie z § 8 ust. 1 pkt 12 rozporzàdzenia)
+.......................................................................................................................................................................................
+.......................................................................................................................................................................................
+.......................................................................................................................................................................................
+.........................................................
+.........................................................
+(podpisy wnioskodawców)
+
+1669
+ROZPORZÑDZENIE MINISTRA FINANSÓW
+z dnia 10 grudnia 2001 r.
+w sprawie szczególnych zasad rachunkowoÊci funduszy emerytalnych.
+Na podstawie art. 81 ust. 2 pkt 7 ustawy z dnia
+29 wrzeÊnia 1994 r. o rachunkowoÊci (Dz. U. Nr 121,
+poz. 591, z 1997 r. Nr 32, poz. 183, Nr 43, poz. 272, Nr 88,
+poz. 554, Nr 118, poz. 754, Nr 139, poz. 933 i 934,
+Nr 140, poz. 939 i Nr 141, poz. 945, z 1998 r. Nr 60,
+poz. 382, Nr 106, poz. 668, Nr 107, poz. 669 i Nr 155,
+poz. 1014, z 1999 r. Nr 9, poz. 75 i Nr 83, poz. 931,
+z 2000 r. Nr 60, poz. 703, Nr 94, poz. 1037 i Nr 113,
+poz. 1186 oraz z 2001 r. Nr 102, poz. 1117 i Nr 111,
+poz. 1195) zarzàdza si´, co nast´puje:
+
+3) powszechne towarzystwo — powszechne towarzystwo emerytalne w rozumieniu art. 8 pkt 8 ustawy,
+4) towarzystwo — powszechne towarzystwo oraz pracownicze towarzystwo emerytalne w rozumieniu
+art. 8 pkt 9 ustawy,
+5) otwarty fundusz — otwarty fundusz emerytalny
+w rozumieniu art. 8 pkt 5 ustawy,
+6) pracowniczy fundusz — pracowniczy fundusz emerytalny w rozumieniu art. 8 pkt 6 ustawy,
+
+Rozdzia∏ 1
+
+7) fundusz — otwarty fundusz oraz pracowniczy fundusz,
+
+Przepisy ogólne
+
+8) cz∏onek funduszu — osob´ fizycznà, o której mowa
+w art. 8 pkt 2 ustawy,
+
+§ 1. Rozporzàdzenie okreÊla szczególne zasady rachunkowoÊci funduszy emerytalnych, w tym zakres
+informacji wykazywanych w sprawozdaniu finansowym, terminy sporzàdzenia i z∏o˝enia do og∏oszenia
+rocznego sprawozdania finansowego, zakres og∏aszania rocznego sprawozdania finansowego oraz termin zatwierdzenia rocznego sprawozdania finansowego.
+§ 2. U˝yte w rozporzàdzeniu poj´cia oznaczajà:
+1) ustawa o rachunkowoÊci — ustaw´ z dnia 29 wrzeÊnia 1994 r. o rachunkowoÊci,
+2) ustawa — ustaw´ z dnia 28 sierpnia 1997 r. o organizacji i funkcjonowaniu funduszy emerytalnych
+(Dz. U. Nr 139, poz. 934, z 1998 r. Nr 98, poz. 610,
+Nr 106, poz. 668 i Nr 162, poz. 1118, z 1999 r. Nr 110,
+poz. 1256, z 2000 r. Nr 60, poz. 702 oraz z 2001 r.
+Nr 8, poz. 64 i Nr 110, poz. 1189),
+
+9) depozytariusz — podmiot okreÊlony w art. 158 ustawy,
+10) statut funduszu — statut, o którym mowa w art. 13
+ustawy,
+11) rejestr cz∏onków funduszu — rejestr, o którym mowa w art. 89 ust. 1 ustawy,
+12) kapita∏ funduszu — kapita∏ utworzony:
+a) ze sk∏adek cz∏onków funduszu,
+b) ze Êrodków przypadajàcych by∏emu ma∏˝onkowi
+cz∏onka funduszu, zgodnie z art. 126 ustawy,
+c) ze Êrodków przypadajàcych ma∏˝onkowi cz∏onka
+funduszu, zgodnie z art. 129 ustawy,
+d) ze Êrodków przypadajàcych ma∏˝onkowi zmar∏ego cz∏onka funduszu, zgodnie z art. 131 ust. 1
+ustawy, oraz osobom wskazanym przez zmar∏ego cz∏onka funduszu lub cz∏onkom jego najbli˝szej rodziny, zgodnie z art. 132 ust. 1 ustawy,

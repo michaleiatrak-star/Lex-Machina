@@ -1,0 +1,1773 @@
+ŹRÓDŁO: Dz.U. 2022 poz. 1957 (ELI DU/2022/1957) - tekst jednolity; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2022/1957/text.pdf
+SHA-256 PDF: 549fef3b4cb525b95c3e58870b07af4e7ec42136f6157698c5b917517e21fc22
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2022/1957; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 16 września 2022 r.
+Poz. 1957
+OBWIESZCZENIE
+MINISTRA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI
+z dnia 18 sierpnia 2022 r.
+w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Spraw Wewnętrznych i Administracji
+w sprawie rodzajów, zakresu i wzorów oraz sposobu przetwarzania dokumentacji medycznej
+w podmiotach leczniczych utworzonych przez ministra właściwego do spraw wewnętrznych
+1. Na podstawie art. 16 ust. 3 ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych
+aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst rozporządzenia Ministra Spraw Wewnętrznych i Administracji z dnia 29 kwietnia 2020 r. w sprawie rodzajów, zakresu i wzorów
+oraz sposobu przetwarzania dokumentacji medycznej w podmiotach leczniczych utworzonych przez ministra właściwego
+do spraw wewnętrznych (Dz. U. poz. 788), z uwzględnieniem zmian wprowadzonych:
+
+rozporządzeniem Ministra Spraw Wewnętrznych i Administracji z dnia 16 grudnia 2020 r. zmieniającym rozporządzenie w sprawie rodzajów, zakresu i wzorów oraz sposobu przetwarzania dokumentacji medycznej w podmiotach leczniczych utworzonych przez ministra właściwego do spraw wewnętrznych (Dz. U. poz. 2288);
+
+rozporządzeniem Ministra Spraw Wewnętrznych i Administracji z dnia 12 maja 2021 r. zmieniającym rozporządzenie
+w sprawie rodzajów, zakresu i wzorów oraz sposobu przetwarzania dokumentacji medycznej w podmiotach leczniczych utworzonych przez ministra właściwego do spraw wewnętrznych (Dz. U. poz. 916).
+2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity rozporządzenia nie obejmuje:
+
+§ 2 rozporządzenia Ministra Spraw Wewnętrznych i Administracji z dnia 16 grudnia 2020 r. zmieniającego rozporządzenie w sprawie rodzajów, zakresu i wzorów oraz sposobu przetwarzania dokumentacji medycznej w podmiotach
+leczniczych utworzonych przez ministra właściwego do spraw wewnętrznych (Dz. U. poz. 2288), który stanowi:
+„§ 2. Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia.”;
+
+§ 2 rozporządzenia Ministra Spraw Wewnętrznych i Administracji z dnia 12 maja 2021 r. zmieniającego rozporządzenie w sprawie rodzajów, zakresu i wzorów oraz sposobu przetwarzania dokumentacji medycznej w podmiotach leczniczych utworzonych przez ministra właściwego do spraw wewnętrznych (Dz. U. poz. 916), który stanowi:
+„§ 2. Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia.”.
+Minister Spraw Wewnętrznych i Administracji: wz. M. Wąsik
+
+Dziennik Ustaw
+
+Poz. 1957
+Załącznik do obwieszczenia Ministra Spraw Wewnętrznych
+i Administracji z dnia 18 sierpnia 2022 r. (Dz. U. poz. 1957)
+
+ROZPORZĄDZENIE
+MINISTRA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI 1)
+z dnia 29 kwietnia 2020 r.
+w sprawie rodzajów, zakresu i wzorów oraz sposobu przetwarzania dokumentacji medycznej
+w podmiotach leczniczych utworzonych przez ministra właściwego do spraw wewnętrznych
+Na podstawie art. 30 ust. 2 ustawy z dnia 6 listopada 2008 r. o prawach pacjenta i Rzeczniku Praw Pacjenta (Dz. U.
+z 2022 r. poz. 1876) zarządza się, co następuje:
+Rozdział 1
+Przepisy ogólne
+§ 1. Rozporządzenie określa rodzaje, zakres i wzory określonych rodzajów dokumentacji medycznej, zwanej dalej „dokumentacją”, oraz sposób jej przetwarzania w podmiotach leczniczych utworzonych przez ministra właściwego do spraw
+wewnętrznych, zwanych dalej „podmiotami”.
+§ 2. 1. Dokumentacja jest prowadzona w postaci elektronicznej.
+2. Dokumentacja może być prowadzona w postaci papierowej, jeżeli przepis rozporządzenia tak stanowi lub warunki
+organizacyjno-techniczne uniemożliwiają prowadzenie dokumentacji w postaci elektronicznej.
+3. Dokument prowadzony w jednej z postaci, o których mowa w ust. 1 i 2, nie może być jednocześnie prowadzony
+w drugiej z nich.
+4. Dokumentację uważa się za zabezpieczoną, jeżeli w sposób ciągły są spełnione łącznie następujące warunki:
+
+jest zapewniona jej dostępność wyłącznie dla osób uprawnionych, o których mowa w art. 24 ust. 2 i art. 26 ustawy
+z dnia 6 listopada 2008 r. o prawach pacjenta i Rzeczniku Praw Pacjenta;
+
+są zastosowane metody i środki ochrony dokumentacji, których skuteczność w czasie ich zastosowania jest powszechnie uznawana.
+5. Zabezpieczenie dokumentacji wymaga w szczególności:
+
+systematycznego szacowania ryzyka zagrożeń oraz zarządzania tym ryzykiem;
+
+opracowania i stosowania procedur zabezpieczania dokumentacji i systemów ich przetwarzania, w tym procedur dostępu oraz przechowywania;
+
+stosowania środków bezpieczeństwa adekwatnych do zagrożeń, uwzględniających najnowszy stan wiedzy;
+
+dbałości o aktualizację oprogramowania;
+
+bieżącego kontrolowania funkcjonowania organizacyjnych i techniczno-informatycznych sposobów zabezpieczenia,
+a także okresowego dokonywania oceny skuteczności tych sposobów;
+
+przygotowania i realizacji planów przechowywania dokumentacji w długim czasie, w tym jej przenoszenia na informatyczne nośniki danych i do nowych formatów danych, jeżeli tego wymaga zapewnienie ciągłości dostępu do dokumentacji.
+6. System teleinformatyczny, w którym jest prowadzona dokumentacja zapewnia:
+
+integralność treści dokumentacji i metadanych polegającą na zabezpieczeniu przed wprowadzaniem zmian, z wyjątkiem zmian wprowadzanych w ramach ustalonych i udokumentowanych procedur;
+
+stały dostęp do dokumentacji dla osób uprawnionych oraz zabezpieczenie przed dostępem osób nieuprawnionych;
+
+Minister Spraw Wewnętrznych i Administracji kieruje działem administracji rządowej – sprawy wewnętrzne, na podstawie § 1 ust. 2
+pkt 2 rozporządzenia Prezesa Rady Ministrów z dnia 18 listopada 2019 r. w sprawie szczegółowego zakresu działania Ministra
+Spraw Wewnętrznych i Administracji (Dz. U. poz. 2264).
+
+Dziennik Ustaw
+
+Poz. 1957
+
+wymagalność identyfikacji osoby sporządzającej dokumentację oraz dokonującej wpisu lub innej zmiany i zakresu
+dokonanych zmian w dokumentacji lub metadanych;
+
+informację o czasie sporządzenia dokumentacji, dokonania wpisu lub innej zmiany;
+
+przyporządkowanie cech informacyjnych dla odpowiednich rodzajów dokumentacji, zgodnie z § 10 pkt 3;
+
+możliwość prowadzenia i udostępniania dokumentacji w formatach i standardach wydanych na podstawie art. 11
+ust. 1a i 1b ustawy z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia (Dz. U. z 2022 r. poz. 1555),
+a w przypadku ich braku ‒ możliwość prowadzenia i udostępnienia dokumentacji w standardach HL7 oraz DICOM
+lub innych standardach i formatach;
+
+możliwość wydruku dokumentacji;
+
+możliwość eksportu całości danych w standardach i formatach, o których mowa w pkt 6, w sposób umożliwiający
+odtworzenie ich w innym systemie teleinformatycznym.
+
+7. Podmiot zapewnia odpowiednie warunki zabezpieczające dokumentację przed zniszczeniem, uszkodzeniem lub utratą i dostępem osób nieupoważnionych, a także umożliwiające jej wykorzystanie bez zbędnej zwłoki.
+§ 3. 1. Dokumentację stanowi:
+
+dokumentacja indywidualna ‒ dotycząca poszczególnych pacjentów korzystających ze świadczeń zdrowotnych;
+
+dokumentacja zbiorcza ‒ dotycząca ogółu pacjentów lub określonych grup pacjentów korzystających ze świadczeń
+zdrowotnych.
+2. Dokumentacja indywidualna obejmuje:
+
+dokumentację indywidualną wewnętrzną ‒ przeznaczoną na potrzeby podmiotu;
+
+dokumentację indywidualną zewnętrzną ‒ przeznaczoną na potrzeby pacjenta.
+3. Dokumentację indywidualną wewnętrzną stanowią:
+
+historia zdrowia i choroby;
+
+historia choroby;
+
+karta noworodka;
+
+karta indywidualnej opieki pielęgniarskiej;
+
+karta indywidualnej opieki prowadzonej przez położną;
+
+karta wizyty patronażowej;
+
+karta indywidualnej opieki fizjoterapeutycznej;
+
+karta wywiadu środowiskowo-rodzinnego;
+
+karta uodpornienia, o której mowa w ustawie z dnia 5 grudnia 2008 r. o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi (Dz. U. z 2022 r. poz. 1657);
+
+10) karta zleceń lekarskich;
+11) karta gorączkowa;
+12) karta zlecenia wyjazdu;
+13) karta medycznych czynności ratunkowych;
+14) karta transportu medycznego;
+15) karta transportu wyjazdowym sanitarnym zespołem typu „N”;
+16) karta przebiegu znieczulenia;
+
+Dziennik Ustaw
+
+Poz. 1957
+
+17) karta obserwacji;
+18) karta obserwacji porodu;
+19) wyniki badań diagnostycznych wraz z opisem;
+20) protokół operacyjny;
+21) okołooperacyjna karta kontrolna;
+22) dokumentacja określona w innych przepisach prawa powszechnie obowiązującego.
+4. Dokumentację indywidualną zewnętrzną stanowią:
+
+skierowanie do szpitala lub podmiotu albo innego podmiotu leczniczego utworzonego przez inny podmiot tworzący,
+zwanego dalej „podmiotem leczniczym”, udzielającego stacjonarnych i całodobowych świadczeń zdrowotnych innych niż szpitalne;
+
+skierowanie na badanie diagnostyczne, konsultację lub leczenie;
+
+2a)2) skierowanie na szczepienie przeciwko COVID-19;
+
+karta przebiegu ciąży;
+
+książeczka zdrowia dziecka;
+
+karta informacyjna z leczenia szpitalnego;
+
+informacja dla lekarza kierującego pacjenta do poradni specjalistycznej lub leczenia szpitalnego o rozpoznaniu, sposobie leczenia, rokowaniu, ordynowanych produktach leczniczych, środkach spożywczych specjalnego przeznaczenia
+żywieniowego i wyrobach medycznych, w tym okresie ich stosowania i sposobie dawkowania oraz wyznaczonych wizytach kontrolnych, o której mowa w przepisach wydanych na podstawie 137 ust. 2 ustawy z dnia 27 sierpnia 2004 r.
+o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (Dz. U. z 2021 r. poz. 1285, z późn. zm.3));
+
+książeczka szczepień, o której mowa w ustawie z dnia 5 grudnia 2008 r. o zapobieganiu oraz zwalczaniu zakażeń
+i chorób zakaźnych u ludzi;
+
+7a)4) Karta Szczepień;
+
+karta medycznych czynności ratunkowych;
+
+zaświadczenie, orzeczenie, opinia;
+
+10) dokumentacja określona w innych przepisach prawa powszechnie obowiązującego.
+5. W dokumentacji indywidualnej wewnętrznej dokonuje się wpisu o wydaniu dokumentacji indywidualnej zewnętrznej
+oraz zamieszcza się adres repozytorium, pod którym znajduje się wydana dokumentacja indywidualna zewnętrzna, lub załącza się cyfrowe odwzorowanie tej dokumentacji w postaci papierowej. W przypadku prowadzenia dokumentacji indywidualnej wewnętrznej w postaci papierowej załącza się kopię lub dokładny opis wydanej dokumentacji indywidualnej zewnętrznej.
+§ 4. 1. Dokumentacja, o której mowa w § 3 ust. 4 pkt 5 i 6 i § 24 ust. 2, jest przekazywana przez podmiot, który ją wytworzył, podmiotowi kierującemu na badanie diagnostyczne, konsultację lub leczenie za pomocą środków komunikacji
+elektronicznej, w rozumieniu art. 2 pkt 5 ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną (Dz. U.
+z 2020 r. poz. 344), w terminie 7 dni od dnia jej wytworzenia, z wyłączeniem sytuacji, w której osobą kierującą jest lekarz
+udzielający świadczeń nocnej i świątecznej opieki zdrowotnej albo lekarz udzielający świadczeń w tym samym podmiocie
+lub nastąpił zgon pacjenta.
+2. W przypadku gdy warunki organizacyjno-techniczne uniemożliwiają przekazanie dokumentacji, o której mowa w § 3
+ust. 4 pkt 5 i 6, § 9 ust. 4 i § 24 ust. 2, za pomocą środków komunikacji elektronicznej, dokumentacja jest przekazywana
+w postaci papierowej.
+
+Dodany przez § 1 pkt 1 lit. a rozporządzenia Ministra Spraw Wewnętrznych i Administracji z dnia 12 maja 2021 r. zmieniającego rozporządzenie w sprawie rodzajów, zakresu i wzorów oraz sposobu przetwarzania dokumentacji medycznej w podmiotach leczniczych
+utworzonych przez ministra właściwego do spraw wewnętrznych (Dz. U. poz. 916), które weszło w życie z dniem 19 maja 2021 r.
+Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2021 r. poz. 1292, 1559, 1773, 1834, 1981, 2105, 2120,
+2232, 2270, 2427 i 2469 oraz z 2022 r. poz. 64, 91, 526, 583, 655, 807, 974, 1002, 1079, 1265, 1352, 1700 i 1855.
+Dodany przez § 1 pkt 1 lit. b rozporządzenia, o którym mowa w odnośniku 2.
+
+Dziennik Ustaw
+
+Poz. 1957
+
+§ 5. 1. Wpisu w dokumentacji dokonuje się niezwłocznie po udzieleniu świadczenia zdrowotnego, z zapewnieniem niezaprzeczalności i integralności danych, a w dokumentacji w postaci papierowej w sposób czytelny i w porządku chronologicznym.
+2. Wpisy i inne zmiany opatruje się oznaczeniem osoby dokonującej zmian, zgodnie z § 10 pkt 3.
+3. Dokumentację podpisuje się kwalifikowanym podpisem elektronicznym, podpisem zaufanym, podpisem osobistym
+albo z wykorzystaniem sposobu potwierdzania pochodzenia oraz integralności danych dostępnego w systemie teleinformatycznym udostępnionym bezpłatnie przez Zakład Ubezpieczeń Społecznych; dokumentację wewnętrzną można podpisać
+również przy wykorzystaniu wewnętrznych mechanizmów systemu teleinformatycznego.
+4. Dokumentację w postaci papierowej opatruje się własnoręcznym podpisem.
+5. Wpis w dokumentacji w postaci papierowej nie może być z niej usunięty, a jeżeli został dokonany błędnie, skreśla się
+go i zamieszcza adnotację o przyczynie błędu oraz datę i oznaczenie osoby dokonującej adnotacji, zgodnie z § 10 pkt 3.
+6. Dokonując wpisu w dokumentacji dotyczącej czasu trwania ciąży, poronienia, urodzenia żywego lub urodzenia martwego, stosuje się kryteria oceny określone w załączniku nr 1 do rozporządzenia.
+7. Ilekroć w przepisach rozporządzenia jest mowa o lekarzu bez bliższego określenia, rozumie się przez to również lekarza dentystę.
+§ 6. 1. Strony wydruku dokumentacji oraz strony dokumentacji w postaci papierowej są numerowane i stanowią chronologicznie uporządkowaną całość.
+2. Pierwsza strona wydruku dokumentacji indywidualnej oraz pierwsza strona dokumentacji w postaci papierowej zawierają oznaczenie pacjenta, zgodnie z § 10 pkt 2, a kolejne strony co najmniej imię (imiona) i nazwisko pacjenta.
+3. Jeżeli nie jest możliwe ustalenie tożsamości pacjenta, w pierwszej wytworzonej dla tego pacjenta dokumentacji wewnętrznej dokonuje się oznaczenia „NN”, z podaniem przyczyny i okoliczności uniemożliwiających ustalenie tożsamości.
+4. Do dokumentacji indywidualnej wewnętrznej włącza się dokumentację udostępnioną przez pacjenta lub zamieszcza
+się adres repozytorium, pod którym znajduje się dokumentacja udostępniona za pomocą środków komunikacji elektronicznej, w rozumieniu art. 2 pkt 5 ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną, lub załącza się cyfrowe odwzorowanie dokumentacji w postaci papierowej lub odnotowuje się zawarte w udostępnionej dokumentacji informacje, które są istotne dla procesu diagnostycznego, leczniczego, pielęgnacyjnego lub rehabilitacyjnego.
+5. Dokument włączony do dokumentacji indywidualnej wewnętrznej w postaci papierowej nie może być z niej usunięty,
+z zastrzeżeniem § 15 ust. 5.
+6. W przypadku załączenia cyfrowego odwzorowania dokumentacji w postaci papierowej lub odnotowania zawartych
+w udostępnionej dokumentacji informacji, które są istotne dla procesu diagnostycznego, leczniczego, pielęgnacyjnego lub
+rehabilitacyjnego, o których mowa w ust. 4, dokumentacja dostarczona przez pacjenta w postaci papierowej jest zwracana
+pacjentowi.
+7. W przypadku braku możliwości zwrotu dokumentacja dostarczona przez pacjenta w postaci papierowej może być
+zniszczona w sposób uniemożliwiający identyfikację pacjenta.
+§ 7. 1. W dokumentacji wpisuje się nazwę i numer statystyczny rozpoznania choroby, problemu zdrowotnego lub urazu,
+według Międzynarodowej Statystycznej Klasyfikacji Chorób i Problemów Zdrowotnych Rewizja Dziesiąta.
+2. W dokumentacji prowadzonej przez fizjoterapeutę przy opisie stanu funkcjonowania stosuje się Międzynarodową
+Klasyfikację Funkcjonowania, Niepełnosprawności i Zdrowia.
+3. W dokumentacji, o której mowa w § 51, dopuszcza się odstąpienie od wpisywania numeru statystycznego rozpoznania choroby, problemu zdrowotnego lub urazu, o którym mowa w ust. 1.
+§ 8. 1. W przypadku gdy oświadczenie pacjenta o:
+
+wyrażeniu zgody na udzielanie informacji, o której mowa w art. 9 ust. 3 ustawy z dnia 6 listopada 2008 r. o prawach
+pacjenta i Rzeczniku Praw Pacjenta, ze wskazaniem imienia i nazwiska osoby upoważnionej oraz danych umożliwiających kontakt z tą osobą,
+
+Dziennik Ustaw
+
+Poz. 1957
+
+upoważnieniu do dostępu do dokumentacji, o którym mowa w art. 26 ust. 1 ustawy z dnia 6 listopada 2008 r. o prawach pacjenta i Rzeczniku Praw Pacjenta,
+
+wyrażeniu zgody na udzielenie świadczeń zdrowotnych, o której mowa w art. 16‒18 ustawy z dnia 6 listopada 2008 r.
+o prawach pacjenta i Rzeczniku Praw Pacjenta
+
+– zostało przez niego złożone w inny sposób niż za pośrednictwem Internetowego Konta Pacjenta, o którym mowa w art. 7a
+ustawy z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia, oświadczenie to zamieszcza się w dokumentacji indywidualnej wewnętrznej.
+2. Podmiot informuje pacjenta, przed złożeniem przez niego oświadczeń, o których mowa w ust. 1, o możliwości ich
+złożenia za pośrednictwem Internetowego Konta Pacjenta i skutkach ich złożenia.
+3. W przypadku gdy pacjent nie złożył oświadczenia, o którym mowa w ust. 1, adnotację o tym zamieszcza się w dokumentacji indywidualnej wewnętrznej.
+4. Sposób składania oświadczeń dotyczy również sprzeciwu, o którym mowa w art. 14 ust. 4 ustawy z dnia 6 listopada
+2008 r. o prawach pacjenta i Rzeczniku Praw Pacjenta.
+§ 9. 1. Osoba wystawiająca skierowanie na badanie diagnostyczne, konsultację lub leczenie przekazuje wraz ze skierowaniem informacje zawarte w dokumentacji indywidualnej wewnętrznej pacjenta niezbędne do przeprowadzenia tego badania, konsultacji lub leczenia.
+2. Skierowanie zawiera:
+
+oznaczenie podmiotu wystawiającego skierowanie, zgodnie z § 10 pkt 1;
+
+oznaczenie pacjenta, zgodnie z § 10 pkt 2;
+
+oznaczenie rodzaju badania, konsultacji lub leczenia, na które kieruje się pacjenta;
+
+rozpoznanie ustalone przez osobę kierującą;
+
+inne informacje lub dane, w zakresie niezbędnym do przeprowadzenia badania, konsultacji lub leczenia;
+
+datę wystawienia skierowania;
+
+oznaczenie osoby kierującej, zgodnie z § 10 pkt 3;
+
+numer identyfikujący skierowanie, o którym mowa w 59aa ust. 4 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach
+opieki zdrowotnej finansowanych ze środków publicznych, jeżeli dotyczy.
+
+3. W przypadku gdy osobą wystawiającą skierowanie jest lekarz ubezpieczenia zdrowotnego, pielęgniarka ubezpieczenia zdrowotnego albo położna ubezpieczenia zdrowotnego skierowanie zawiera dodatkowo numer umowy o udzielanie
+świadczeń opieki zdrowotnej zawartej z Narodowym Funduszem Zdrowia, chyba że skierowanie jest wystawiane w postaci
+elektronicznej i możliwe jest dokonanie weryfikacji uprawnień lekarza ubezpieczenia zdrowotnego, pielęgniarki ubezpieczenia zdrowotnego albo położnej ubezpieczenia zdrowotnego w systemie, o którym mowa w art. 7 ust. 1 ustawy z dnia
+28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia.
+4. Podmiot lub podmiot leczniczy przeprowadzający badanie, konsultację lub leczenie przekazuje podmiotowi lub podmiotowi leczniczemu, który wystawił skierowanie, wyniki tych badań lub konsultacji w sposób określony w § 4 ust. 1.
+§ 10. Dokumentacja indywidualna, jeżeli przepisy rozporządzenia nie stanowią inaczej, zawiera:
+
+oznaczenie podmiotu:
+
+nazwę podmiotu,
+
+kod resortowy, stanowiący część I systemu resortowych kodów identyfikacyjnych,
+
+nazwę zakładu leczniczego,
+
+nazwę jednostki organizacyjnej oraz jej kod resortowy stanowiący część V systemu resortowych kodów identyfikacyjnych ‒ w przypadku podmiotu, w którego strukturze organizacyjnej wyodrębniono jednostki organizacyjne,
+
+nazwę komórki organizacyjnej, w której udzielono świadczeń zdrowotnych, oraz jej kod resortowy stanowiący
+część VII systemu resortowych kodów identyfikacyjnych ‒ w przypadku podmiotu, w którego strukturze organizacyjnej wyodrębniono komórki organizacyjne;
+
+Dziennik Ustaw
+
+Poz. 1957
+
+oznaczenie pacjenta zgodnie z art. 25 ust. 1 pkt 1 ustawy z dnia 6 listopada 2008 r. o prawach pacjenta i Rzeczniku
+Praw Pacjenta, przy czym:
+
+określenie rodzaju dokumentu potwierdzającego tożsamość obejmuje jego nazwę oraz nazwę kraju, w którym
+został wystawiony,
+
+datę urodzenia oraz płeć pacjenta wpisuje się tylko w przypadku, jeżeli numer PESEL nie został nadany,
+
+adres miejsca zamieszkania wpisuje się w pierwszej wytworzonej dla tego pacjenta dokumentacji wewnętrznej;
+
+oznaczenie osoby udzielającej świadczeń zdrowotnych oraz osoby kierującej na badanie diagnostyczne, konsultację
+lub leczenie:
+
+imię (imiona) i nazwisko,
+
+tytuł zawodowy ‒ nie dotyczy osoby upoważnionej, o której mowa w art. 31b ust. 1 ustawy z dnia 28 kwietnia
+2011 r. o systemie informacji w ochronie zdrowia,
+
+numer prawa wykonywania zawodu, jeżeli został nadany,
+
+unikalny identyfikator upoważnienia nadany przez Rejestr Asystentów Medycznych, o którym mowa w art. 31b
+ust. 7 pkt 7 ustawy z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia ‒ w przypadku osoby
+upoważnionej, o której mowa w art. 31b ust. 1 tej ustawy,
+
+podpis;
+
+informacje dotyczące stanu zdrowia lub stanu funkcjonowania oraz procesu diagnostycznego, leczniczego, pielęgnacyjnego lub rehabilitacji, w szczególności:
+
+opis udzielonych świadczeń zdrowotnych,
+
+rozpoznanie choroby, problemu zdrowotnego, urazu, rozpoznanie ciąży lub opis stanu funkcjonowania,
+
+zalecenia,
+
+informacje o wydanych zaświadczeniach, orzeczeniach oraz opiniach,
+
+informacje o produktach leczniczych, wraz z dawkowaniem, lub wyrobach medycznych przepisanych pacjentowi
+na receptach lub zleceniach na zaopatrzenie w wyroby medyczne oraz unikalne numery identyfikujące recepty
+w postaci elektronicznej, o których mowa w art. 96a ust. 1 pkt 6 ustawy z dnia 6 września 2001 r. ‒ Prawo farmaceutyczne (Dz. U. z 2021 r. poz. 1977, z późn. zm.5));
+
+inne informacje wynikające z innych przepisów prawa powszechnie obowiązującego;
+
+adres poczty elektronicznej lub elektronicznej skrzynki podawczej pacjenta, na który ma być przekazana dokumentacja medyczna ‒ w przypadku udostępnienia dokumentacji w sposób, o którym mowa w art. 27 ust. 1 pkt 4 i ust. 3 ustawy z dnia 6 listopada 2008 r. o prawach pacjenta i Rzeczniku Praw Pacjenta.
+
+§ 11. Dokumentacja zbiorcza, jeżeli przepisy rozporządzenia nie stanowią inaczej, zawiera oznaczenie podmiotu, zgodnie
+z § 10 pkt 1, numer kolejny wpisu, imię (imiona) i nazwisko oraz numer PESEL pacjenta ‒ jeżeli został nadany, w przypadku
+noworodka ‒ numer PESEL matki, a w przypadku braku numeru PESEL ‒ rodzaj, serię i numer dokumentu potwierdzającego
+tożsamość, oznaczenie osoby udzielającej świadczeń zdrowotnych, zgodnie z § 10 pkt 3 lit. a‒d, datę dokonania wpisu oraz,
+jeżeli to wynika z przeznaczenia dokumentacji, istotne informacje dotyczące udzielonych świadczeń zdrowotnych.
+Rozdział 2
+Dokumentacja prowadzona w podmiocie
+§ 12. 1. Podmiot prowadzący szpital sporządza i prowadzi:
+
+dokumentację indywidualną wewnętrzną w formie historii choroby lub karty noworodka;
+
+dokumentację indywidualną zewnętrzną w formie:
+
+karty informacyjnej z leczenia szpitalnego,
+
+książeczki zdrowia dziecka,
+
+skierowania;
+
+Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2021 r. poz. 2120 oraz z 2022 r. poz. 830, 974, 1095,
+1344 i 1733.
+
+Dziennik Ustaw
+
+Poz. 1957
+
+dokumentację zbiorczą wewnętrzną w formie:
+
+wykazu głównego przyjęć i wypisów,
+
+wykazu odmów przyjęć i porad ambulatoryjnych udzielanych w izbie przyjęć lub wykazu odmów przyjęć w szpitalnym oddziale ratunkowym,
+
+wykazu chorych oddziału,
+
+wykazu raportów lekarskich,
+
+wykazu raportów pielęgniarskich,
+
+wykazu raportów fizjoterapeutycznych,
+
+wykazu zabiegów,
+
+wykazu bloku operacyjnego albo sali operacyjnej,
+
+wykazu bloku porodowego albo sali porodowej,
+
+wykazu noworodków,
+
+wykazu pracowni diagnostycznej;
+
+dokumentację zbiorczą zewnętrzną dla celów określonych w przepisach prawa powszechnie obowiązującego.
+
+2. W przypadku gdy co najmniej dokumentacja, o której mowa w ust. 1 pkt 1 i pkt 2 lit. a, jest prowadzona w postaci
+elektronicznej, prowadzenie dokumentacji, o której mowa w ust. 1 pkt 3, nie jest wymagane.
+§ 12a.6) 1. Podmiot prowadzący szpital, zlokalizowany w miejscu nieprzeznaczonym dotychczas do udzielania świadczeń zdrowotnych, w którym są udzielane świadczenia zdrowotne pacjentom zakażonym wirusem SARS-CoV-2, w zakresie świadczeń zdrowotnych udzielanych przez ten szpital sporządza i prowadzi:
+
+dokumentację indywidualną wewnętrzną w formie historii choroby lub karty noworodka;
+
+dokumentację indywidualną zewnętrzną w formie:
+
+karty informacyjnej z leczenia szpitalnego,
+
+książeczki zdrowia dziecka,
+
+skierowania;
+
+dokumentację zbiorczą wewnętrzną w formie:
+
+wykazu głównego przyjęć i wypisów,
+
+wykazu odmów przyjęć i porad ambulatoryjnych udzielanych w izbie przyjęć lub wykazu odmów przyjęć w szpitalnym oddziale ratunkowym,
+
+wykazu pracowni diagnostycznej;
+
+dokumentację zbiorczą zewnętrzną dla celów określonych w innych przepisach prawa powszechnie obowiązującego.
+
+2. W przypadku gdy co najmniej dokumentacja, o której mowa w ust. 1 pkt 1 i 2 lit. a, jest prowadzona w postaci elektronicznej, prowadzenie dokumentacji, o której mowa w ust. 1 pkt 3, nie jest wymagane.
+§ 13. 1. Historię choroby zakłada się niezwłocznie po przyjęciu pacjenta do szpitala.
+2. W przypadku gdy leczenie pacjenta wymaga wielokrotnego udzielania świadczeń zdrowotnych w tym samym zakładzie leczniczym, dopuszcza się dokonywanie kolejnych wpisów w historii choroby założonej przy przyjęciu pacjenta po raz
+pierwszy.
+§ 14. 1. Historia choroby zawiera informacje dotyczące:
+
+przyjęcia pacjenta do szpitala;
+
+przebiegu hospitalizacji;
+
+wypisania pacjenta ze szpitala.
+
+2. W przypadku rozpoznania onkologicznego ustalonego po wypisaniu pacjenta ze szpitala, na podstawie wyniku badania diagnostycznego, który nie był znany w dniu wypisu ze szpitala, historia choroby, o której mowa w ust. 1, zawiera również to rozpoznanie.
+
+Dodany przez § 1 rozporządzenia Ministra Spraw Wewnętrznych i Administracji z dnia 16 grudnia 2020 r. zmieniającego rozporządzenie w sprawie rodzajów, zakresu i wzorów oraz sposobu przetwarzania dokumentacji medycznej w podmiotach leczniczych utworzonych przez ministra właściwego do spraw wewnętrznych (Dz. U. poz. 2288), które weszło w życie z dniem 19 grudnia 2020 r.
+
+Dziennik Ustaw
+
+Poz. 1957
+
+§ 15. 1. Do historii choroby dołącza się dokumenty dodatkowe, w szczególności:
+
+kartę indywidualnej opieki pielęgniarskiej;
+
+kartę indywidualnej opieki prowadzonej przez położną;
+
+kartę indywidualnej opieki fizjoterapeutycznej;
+
+kartę obserwacji lub kartę obserwacji porodu;
+
+kartę gorączkową;
+
+kartę zleceń lekarskich;
+
+kartę przebiegu znieczulenia;
+
+kartę medycznych czynności ratunkowych;
+
+kartę informacyjną z leczenia szpitalnego;
+
+10) wyniki badań diagnostycznych wraz z opisem, jeżeli nie zostały wpisane w historii choroby;
+11) wyniki konsultacji, jeżeli nie zostały wpisane w historii choroby;
+12) protokół operacyjny;
+13) okołooperacyjną kartę kontrolną;
+14) skierowanie ‒ w przypadku przyjęcia pacjenta do szpitala na podstawie skierowania w postaci papierowej;
+15) kartę transportu medycznego lub transportu wyjazdowym sanitarnym zespołem typu „N”.
+2. W przypadku operacji w trybie natychmiastowym, dopuszcza się odstąpienie od prowadzenia okołooperacyjnej karty
+kontrolnej.
+3. Do historii choroby dołącza się również:
+
+dokumentację indywidualną udostępnioną przez pacjenta, w szczególności wyniki wcześniejszych badań diagnostycznych, kartę przebiegu ciąży, karty informacyjne z leczenia szpitalnego, zaświadczenia, orzeczenia oraz opinie,
+
+dokumentację indywidualną pacjenta prowadzoną przez inne jednostki lub komórki organizacyjne szpitala i dokumentację archiwalną szpitala dotyczącą poprzednich hospitalizacji pacjenta
+
+– jeżeli są istotne dla procesu diagnostycznego, leczniczego, pielęgnacyjnego lub rehabilitacji.
+4. Do historii choroby przepis § 6 ust. 4 stosuje się odpowiednio.
+5. Dokumenty, o których mowa w ust. 3 pkt 1, udostępnione w postaci papierowej, zwraca się za pokwitowaniem
+pacjentowi przy wypisie.
+§ 16. 1. Historia choroby, w zakresie informacji, o których mowa w § 14 ust. 1 pkt 1, zawiera dane określone w § 10
+pkt 1‒4 oraz:
+
+tryb przyjęcia;
+
+datę przyjęcia pacjenta do szpitala, ze wskazaniem roku, miesiąca, dnia oraz godziny i minuty w systemie 24-godzinnym;
+
+istotne dane z wywiadu i badania przedmiotowego przy przyjęciu pacjenta do szpitala oraz ewentualnych obserwacji,
+wyniki badań dodatkowych i dane o postępowaniu lekarskim przy przyjęciu do szpitala oraz uzasadnienie przyjęcia;
+
+rozpoznanie wstępne ustalone przez lekarza przyjmującego;
+
+oznaczenie lekarza przyjmującego, zgodnie z § 10 pkt 3;
+
+numer identyfikujący skierowanie, o którym mowa w art. 59aa ust. 4 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych, w przypadku przyjęcia pacjenta do szpitala na podstawie skierowania w postaci elektronicznej.
+
+Dziennik Ustaw
+
+– 10 –
+
+Poz. 1957
+
+2. Historia choroby, w zakresie informacji, o których mowa w § 14 ust. 1 pkt 2, zawiera:
+
+dane uzyskane z wywiadu oraz z badania przedmiotowego;
+
+wyniki badań diagnostycznych wraz z opisem, jeżeli został sporządzony;
+
+dane uzyskane z badania funkcjonalnego, jeżeli zostało przeprowadzone;
+
+wyniki konsultacji;
+
+opis zastosowanego leczenia, wykonanych zabiegów oraz operacji, z podaniem numeru statystycznego procedury
+medycznej, ustalonego według Międzynarodowej Klasyfikacji Procedur Medycznych Rewizja Dziewiąta;
+
+informacje na temat stopnia natężenia bólu, działań podjętych w zakresie leczenia bólu oraz skuteczności tego leczenia, w przypadkach wymagających monitorowania bólu;
+
+opis przebiegu rehabilitacji oraz opis funkcjonowania pacjenta.
+3. Historia choroby, w zakresie informacji, o których mowa w § 14 ust. 1 pkt 3, zawiera:
+
+rozpoznanie kliniczne składające się z określenia choroby zasadniczej, będącej główną przyczyną hospitalizacji, chorób współistniejących i powikłań;
+
+numery statystyczne chorób zasadniczych i chorób współistniejących, ustalone według klasyfikacji, o której mowa
+w § 7 ust. 1;
+
+epikryzę;
+
+adnotację o przyczynie i okolicznościach wypisania ze szpitala, o których mowa w art. 29 ustawy z dnia 15 kwietnia
+2011 r. o działalności leczniczej (Dz. U. z 2022 r. poz. 633, 655, 974 i 1079);
+
+adnotację o miejscu, do którego pacjent został skierowany, wraz z adnotacją o zleceniu transportu sanitarnego;
+
+datę wypisu.
+
+4. Historia choroby w zakresie informacji, o których mowa w § 14 ust. 1 pkt 3, w przypadku zgonu pacjenta, poza informacjami wymienionymi w ust. 3 pkt 1‒3, zawiera:
+
+datę zgonu pacjenta, ze wskazaniem roku, miesiąca, dnia oraz godziny i minuty w systemie 24-godzinnym;
+
+opis słowny stanów chorobowych prowadzących do zgonu wraz z odstępami czasu między ich wystąpieniem:
+
+przyczynę wyjściową albo przyczynę zewnętrzną urazu lub zatrucia,
+
+przyczynę wtórną,
+
+przyczynę bezpośrednią;
+
+protokół komisji stwierdzającej śmierć mózgową, jeżeli taka miała miejsce, lub nieodwracalne zatrzymanie krążenia
+poprzedzające pobranie narządów, jeżeli takie miało miejsce;
+
+adnotację o wykonaniu albo niewykonaniu sekcji zwłok z odpowiednim uzasadnieniem, a w przypadku określonym
+w art. 31 ust. 2 ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej, adnotację o zaniechaniu sekcji zwłok z powodu sprzeciwu;
+
+adnotację o pobraniu ze zwłok komórek, tkanek lub narządów.
+
+§ 17. W przypadku, o którym mowa w § 14 ust. 2, wynik badania dołącza się do historii choroby. Przepis § 6 ust. 4 stosuje się odpowiednio.
+§ 18. 1. Wpisy w karcie obserwacji lub w karcie obserwacji porodu są dokonywane przez lekarza, pielęgniarkę, położną
+lub ratownika medycznego.
+2. W przypadku porodu z zastosowaniem analgezji regionalnej prowadzi się kartę przebiegu znieczulenia.
+3. Wpisy w karcie zleceń lekarskich są dokonywane przez lekarza prowadzącego lub lekarza sprawującego opiekę nad
+pacjentem. Wpisy o wykonaniu zlecenia są dokonywane przez osobę wykonującą zlecenie.
+4. Wpisy w okołooperacyjnej karcie kontrolnej są dokonywane przez koordynatora karty, którym jest osoba określona
+w regulaminie organizacyjnym podmiotu.
+
+Dziennik Ustaw
+
+– 11 –
+
+Poz. 1957
+
+5. Koordynator karty, o którym mowa w ust. 4, dokonuje wpisów w okołooperacyjnej karcie kontrolnej na podstawie
+informacji udzielanych przez członków zespołu operacyjnego, zgodnie z zakresem ich zadań podczas operacji.
+6. Wpisy w karcie indywidualnej opieki pielęgniarskiej lub karcie indywidualnej opieki prowadzonej przez położną są
+dokonywane przez pielęgniarkę lub położną sprawującą opiekę nad pacjentem. Wpisy o wykonaniu zlecenia, czynności
+pielęgniarskiej lub położniczej są dokonywane przez osobę realizującą plan opieki.
+7. Wpisy w karcie indywidualnej opieki fizjoterapeutycznej są dokonywane przez fizjoterapeutę sprawującego opiekę
+nad pacjentem. Wpisy o wykonaniu czynności określonych w planie postępowania fizjoterapeutycznego są dokonywane
+przez fizjoterapeutę realizującego plan.
+8. Wpisy dotyczące monitorowania bólu są dokonywane przez lekarza, pielęgniarkę, położną lub fizjoterapeutę.
+9. Wzór karty obserwacji porodu określa załącznik nr 2 do rozporządzenia.
+§ 19. 1. Okołooperacyjna karta kontrolna zawiera oznaczenie podmiotu, zgodnie z § 10 pkt 1, oraz informacje dotyczące niezbędnych czynności wykonywanych:
+
+przed znieczuleniem pacjenta;
+
+przed wykonaniem nacięcia;
+
+przed opuszczeniem przez pacjenta bloku operacyjnego.
+2. Okołooperacyjna karta kontrolna zawiera imię (imiona) i nazwisko pacjenta.
+
+3. Okołooperacyjna karta kontrolna w części dotyczącej czynności wykonywanych przed znieczuleniem pacjenta zawiera w szczególności:
+
+datę operacji;
+
+nazwę jednostki lub komórki organizacyjnej, w której pacjent przebywał;
+
+numer pacjenta w wykazie głównym przyjęć i wypisów;
+
+określenie trybu wykonania operacji (planowy, pilny, przyspieszony);
+
+potwierdzenie:
+
+tożsamości pacjenta,
+
+miejsca operowanego,
+
+procedury operacyjnej,
+
+zgody na operację,
+
+rodzaju znieczulenia;
+
+informację o oznaczeniu miejsca operowanego (tak, nie);
+
+potwierdzenie dokonania oceny bezpieczeństwa przebiegu znieczulenia;
+
+potwierdzenie zapewnienia monitorowania:
+
+EKG,
+
+pulsoksymetrii,
+
+ciśnienia tętniczego krwi,
+
+kapnometrii;
+
+informację o alergiach (tak ‒ ze wskazaniem jakie, nie);
+
+10) informację o przewidywanych trudnościach w utrzymaniu drożności dróg oddechowych (tak ‒ zapewniono właściwy
+sprzęt, nie);
+11) informację o ryzyku krwawienia >500 ml u dorosłych albo >7 ml/kg masy ciała u dzieci (tak ‒ zabezpieczono płyny
+i preparaty krwiopochodne, nie).
+
+Dziennik Ustaw
+
+– 12 –
+
+Poz. 1957
+
+4. Okołooperacyjna karta kontrolna w części dotyczącej czynności wykonywanych przed wykonaniem nacięcia zawiera, w szczególności:
+
+informację o potwierdzeniu przez członków zespołu operacyjnego, że znają wzajemnie swoją tożsamość oraz funkcję
+w zespole operacyjnym (tak, nie);
+
+informację o przedstawieniu się wszystkich członków zespołu (tak, nie) ‒ w przypadku gdy członkowie zespołu operacyjnego nie znają się wzajemnie;
+
+potwierdzenie przez operatora, anestezjologa, pielęgniarkę anestezjologiczną, położną anestezjologiczną, pielęgniarkę
+operacyjną i położną operacyjną:
+
+tożsamości pacjenta,
+
+miejsca operowanego,
+
+procedury operacyjnej;
+
+potwierdzenie właściwego ułożenia pacjenta;
+
+potwierdzenie przez pielęgniarkę operacyjną lub położną operacyjną właściwego zestawu narzędzi;
+
+informację o możliwych odstępstwach od zaplanowanej procedury operacyjnej, w szczególności zmianie typu lub
+techniki operacji, wydłużeniu czasu operacji, zmianie rodzaju znieczulenia, oczekiwanej utracie krwi, uzupełnieniu
+lub zmianie zestawu narzędzi:
+
+przez operatora (tak, nie, nie dotyczy),
+
+przez anestezjologa (tak, nie, nie dotyczy),
+
+przez pielęgniarkę operacyjną (tak, nie, nie dotyczy),
+
+przez położną operacyjną (tak, nie, nie dotyczy);
+
+informację o zastosowaniu i udokumentowaniu okołooperacyjnej profilaktyki antybiotykowej w okresie do 60 minut
+przed operacją (tak, nie, nie dotyczy);
+
+informację o zastosowaniu profilaktyki przeciwzakrzepowej (tak ‒ ze wskazaniem daty i godziny, nie, nie dotyczy);
+
+informację o przygotowaniu wyników badań obrazowych (tak, nie, nie dotyczy).
+
+5. Okołooperacyjna karta kontrolna w części dotyczącej czynności wykonywanych przed opuszczeniem przez pacjenta
+bloku operacyjnego zawiera, w szczególności:
+
+potwierdzenie przez zespół operacyjny nazwy wykonanej procedury;
+
+potwierdzenie przez pielęgniarkę operacyjną lub położną operacyjną zgodności liczby użytych narzędzi i materiałów;
+
+informację o oznaczeniu materiału pobranego do badań (tak, nie, nie dotyczy);
+
+informację o wystąpieniu powikłań w trakcie operacji (tak, nie);
+
+informację o wystąpieniu problemów ze sprzętem lub trudności technicznych (tak, nie);
+
+informację o określeniu przez operatora i anestezjologa ewentualnych problemów pooperacyjnych (tak, nie);
+
+informację o wypisaniu zleceń pooperacyjnych przez:
+
+operatora (tak, nie),
+
+anestezjologa (tak, nie);
+
+informację o udokumentowaniu oceny stanu pacjenta przed przekazaniem z bloku operacyjnego do oddziału pooperacyjnego albo sali pooperacyjnej (tak, nie).
+6. Okołooperacyjną kartę kontrolną podpisuje koordynator karty, o którym mowa w § 18 ust. 4.
+§ 20. 1. Karta noworodka jest zakładana niezwłocznie po urodzeniu się noworodka.
+2. Karta noworodka zawiera dane, o których mowa w § 10 pkt 1‒4, oraz:
+
+dane dotyczące matki noworodka:
+
+imię (imiona) i nazwisko,
+
+adres zamieszkania,
+
+Dziennik Ustaw
+
+– 13 –
+
+Poz. 1957
+
+numer PESEL, a w przypadku braku numeru PESEL ‒ rodzaj, serię i numer dokumentu potwierdzającego tożsamość,
+
+wiek, w przypadku braku numeru PESEL,
+
+grupę krwi oraz czynnik Rh;
+
+dane dotyczące noworodka:
+
+datę urodzenia, ze wskazaniem roku, miesiąca, dnia oraz godziny i minuty w systemie 24-godzinnym,
+
+płeć,
+
+masę ciała,
+
+długość ciała,
+
+obwód głowy,
+
+obwód klatki piersiowej,
+
+ocenę według skali Apgar,
+
+urazy okołoporodowe,
+
+stwierdzone nieprawidłowości,
+
+w przypadku martwego urodzenia ‒ wskazanie, czy zgon nastąpił przed czy w trakcie porodu;
+
+opis postępowania po urodzeniu (odśluzowanie, osuszanie, zaopatrzenie pępowiny, zastosowanie tlenu, intubacja,
+cewnikowanie żyły pępowinowej, masaż serca, sztuczna wentylacja, zastosowane produkty lecznicze);
+
+informacje o przebiegu obserwacji w kolejnych dobach;
+
+informacje o stanie noworodka w dniu wypisu;
+
+informacje o wykonanych testach przesiewowych, szczepieniach i konsultacjach specjalistycznych;
+
+adnotacje o zleceniu transportu medycznego lub transportu wyjazdowym sanitarnym zespołem typu „N”;
+
+datę wypisania, a w przypadku zgonu noworodka albo martwego urodzenia ‒ datę zgonu albo martwego urodzenia,
+ze wskazaniem roku, miesiąca, dnia oraz godziny i minuty w systemie 24-godzinnym, oraz opis słowny stanów chorobowych prowadzących do zgonu, wraz z odstępami czasu między ich wystąpieniem.
+
+§ 21. 1. Karta informacyjna z leczenia szpitalnego wystawiana jest na podstawie informacji zawartych w historii choroby, o których mowa w § 16, § 18 i § 19, lub w karcie noworodka.
+2. Kartę informacyjną z leczenia szpitalnego podpisuje lekarz kierujący oddziałem albo lekarz przez niego upoważniony.
+3. W przypadku gdy leczenie pacjenta wymaga wielokrotnego udzielania tego samego świadczenia zdrowotnego, dopuszcza się wystawienie karty informacyjnej po zakończeniu cyklu leczenia.
+4. Karta informacyjna z leczenia szpitalnego zawiera dane, o których mowa w § 10 pkt 1‒4, oraz:
+
+rozpoznanie choroby w języku polskim wraz z numerem statystycznym, o którym mowa w § 7 ust. 1;
+
+wyniki badań diagnostycznych wraz z opisem oraz wyniki konsultacji;
+
+opis zastosowanego leczenia, a w przypadku wykonania zabiegu lub operacji ‒ datę wykonania;
+
+wskazania dotyczące dalszego sposobu leczenia, rehabilitacji, żywienia, pielęgnowania lub trybu życia;
+
+orzeczony przy wypisie okres czasowej niezdolności do pracy, a w miarę potrzeby ocenę zdolności do wykonywania
+dotychczasowego zatrudnienia;
+
+adnotacje o produktach leczniczych wraz z dawkowaniem i wyrobach medycznych w ilościach odpowiadających ilościom na receptach lub zleceniach na zaopatrzenie w wyroby medyczne wystawionych pacjentowi;
+
+terminy planowanych konsultacji, na które wystawiono skierowania;
+
+datę wypisu.
+
+Dziennik Ustaw
+
+– 14 –
+
+Poz. 1957
+
+5. Karta informacyjna z leczenia szpitalnego w przypadku zgonu pacjenta zawiera dane, o których mowa w § 10 pkt 1‒4,
+rozpoznanie choroby w języku polskim oraz dane, o których mowa w § 16 ust. 4 pkt 1, 2 i 4.
+6. Kartę informacyjną z leczenia szpitalnego wydaje się pacjentowi, jego przedstawicielowi ustawowemu albo osobie,
+o której mowa w § 8 ust. 1 pkt 2, w dniu wypisu, a w przypadku, o którym mowa w art. 29 ust. 1 pkt 2 lub 3 ustawy z dnia
+15 kwietnia 2011 r. o działalności leczniczej, bez zbędnej zwłoki.
+§ 22. 1. W przypadku podjęcia decyzji o wykonaniu sekcji zwłok historię choroby udostępnia się lekarzowi mającemu
+wykonać sekcję.
+2. Lekarz wykonujący sekcję zwłok sporządza protokół badania sekcyjnego z ustalonym rozpoznaniem anatomopatologicznym, który jest przechowywany przez podmiot wykonujący sekcję oraz dołączany do historii choroby. Do dołączania
+protokołu badania sekcyjnego do historii choroby stosuje się odpowiednio przepis § 6 ust. 4.
+3. Historię choroby wraz z protokołem badania sekcyjnego przekazuje się lekarzowi prowadzącemu lub lekarzowi wyznaczonemu przez lekarza kierującego oddziałem, w celu porównania rozpoznania klinicznego i epikryzy z rozpoznaniem
+anatomopatologicznym. W przypadku rozbieżności między rozpoznaniem klinicznym i rozpoznaniem anatomopatologicznym lekarz dokonuje zwięzłej oceny przyczyn rozbieżności oraz podaje ostateczne rozpoznanie choroby zasadniczej, chorób współistniejących i powikłań.
+§ 23. Wykaz główny przyjęć i wypisów, opatrzony numerem wykazu, zawiera:
+
+numer kolejny pacjenta w wykazie;
+
+datę przyjęcia pacjenta, ze wskazaniem roku, miesiąca, dnia oraz godziny i minuty w systemie 24-godzinnym;
+
+imię (imiona) i nazwisko, numer PESEL ‒ jeżeli został nadany, w przypadku noworodka ‒ numer PESEL matki,
+a w razie braku numeru PESEL ‒ rodzaj, serię i numer dokumentu potwierdzającego tożsamość;
+
+kody resortowe komórek organizacyjnych, w których pacjent przebywał;
+
+rozpoznanie wstępne;
+
+rozpoznanie przy wypisie;
+
+rozpoznanie onkologiczne po wypisaniu pacjenta, na podstawie wyniku badania diagnostycznego, który nie był znany
+w dniu wypisu;
+
+datę wypisu, a w przypadku zgonu pacjenta ‒ datę zgonu;
+
+w przypadku zgonu ‒ przyczyny zgonu, z podaniem ich numerów statystycznych określonych według klasyfikacji,
+o której mowa w § 7 ust. 1.
+
+§ 24. 1. Wykaz odmów przyjęć i porad ambulatoryjnych udzielanych w izbie przyjęć lub wykaz odmów przyjęć w szpitalnym oddziale ratunkowym, opatrzony numerem wykazu, zawiera:
+
+numer kolejny pacjenta w wykazie;
+
+imię (imiona) i nazwisko, numer PESEL ‒ jeżeli został nadany, w przypadku noworodka ‒ numer PESEL matki,
+a w razie braku numeru PESEL ‒ rodzaj, serię i numer dokumentu potwierdzającego tożsamość;
+
+oznaczenie lekarza kierującego, zgodnie z § 10 pkt 3 lit. a‒d, jeżeli dotyczy;
+
+datę zgłoszenia się pacjenta, ze wskazaniem roku, miesiąca, dnia oraz godziny i minuty w systemie 24-godzinnym;
+
+rozpoznanie ustalone przez lekarza kierującego albo adnotację o braku skierowania;
+
+istotne dane z wywiadu lekarskiego i badania przedmiotowego oraz wyniki wykonanych badań diagnostycznych;
+
+rozpoznanie choroby, problemu zdrowotnego lub urazu;
+
+informację o udzielonych świadczeniach zdrowotnych oraz produktach leczniczych wraz z dawkowaniem lub wyrobach medycznych, w ilościach odpowiadających ilościom przepisanym na receptach lub zleceniach na zaopatrzenie
+w wyroby medyczne wydanych pacjentowi;
+
+datę odmowy przyjęcia pacjenta do szpitala, ze wskazaniem roku, miesiąca, dnia oraz godziny i minuty w systemie
+24-godzinnym;
+
+Dziennik Ustaw
+
+– 15 –
+
+Poz. 1957
+
+10) wskazanie powodu odmowy przyjęcia do szpitala;
+11) adnotację o braku zgody pacjenta na pobyt w szpitalu;
+12) adnotację o miejscu, do którego pacjent został skierowany, wraz z adnotacją o zleceniu transportu sanitarnego, jeżeli
+zostało wydane;
+13) oznaczenie lekarza, zgodnie z § 10 pkt 3.
+2. W przypadku odmowy przyjęcia do szpitala pacjent lub jego przedstawiciel ustawowy otrzymuje informację o rozpoznaniu choroby, problemu zdrowotnego lub urazu, wynikach przeprowadzonych badań, przyczynie odmowy przyjęcia do
+szpitala, udzielonych świadczeniach zdrowotnych oraz ewentualnych zaleceniach.
+3. W przypadku nieprowadzenia wykazu, o którym mowa w ust. 1, adnotacji, o której mowa w ust. 1 pkt 11, dokonuje
+się w historii choroby.
+§ 25. Wykaz chorych oddziału, opatrzony numerem wykazu, zawiera:
+
+numer pacjenta w wykazie;
+
+datę przyjęcia, ze wskazaniem roku, miesiąca, dnia oraz godziny i minuty w systemie 24-godzinnym;
+
+numer pacjenta w wykazie głównym przyjęć i wypisów;
+
+imię (imiona) i nazwisko oraz numer PESEL pacjenta ‒ jeżeli został nadany, w przypadku noworodka ‒ numer PESEL
+matki, a w razie braku numeru PESEL ‒ rodzaj, serię i numer dokumentu potwierdzającego tożsamość matki;
+
+oznaczenie lekarza prowadzącego, zgodnie z § 10 pkt 3 lit. a;
+
+datę i godzinę wypisu, przeniesienia do innego oddziału albo zgonu pacjenta;
+
+rozpoznanie wstępne;
+
+rozpoznanie przy wypisie albo adnotację o wystawieniu karty zgonu;
+
+rozpoznanie onkologiczne po wypisaniu pacjenta, na podstawie wyniku badania diagnostycznego, który nie był znany
+w dniu wypisu;
+
+10) adnotację o miejscu, do którego pacjent został wypisany, lub oddziale, do którego został przeniesiony;
+11) oznaczenie lekarza wypisującego, zgodnie z § 10 pkt 3 lit. a.
+§ 26. Wykaz raportów lekarskich zawiera informacje niezbędne dla zapewnienia bezpieczeństwa pacjentów i ciągłości
+udzielania świadczeń zdrowotnych oraz oznaczenie lekarza dokonującego wpisu, zgodnie z § 10 pkt 3.
+§ 27. Wykaz raportów pielęgniarskich zawiera informacje niezbędne dla zapewnienia bezpieczeństwa pacjentów i ciągłości udzielania świadczeń zdrowotnych oraz oznaczenie pielęgniarki lub położnej dokonującej wpisu, zgodnie z § 10 pkt 3.
+§ 28. Wykaz raportów fizjoterapeutycznych zawiera informacje niezbędne dla zapewnienia bezpieczeństwa pacjentów
+i ciągłości udzielania świadczeń zdrowotnych oraz oznaczenie fizjoterapeuty dokonującego wpisu, zgodnie z § 10 pkt 3.
+§ 29. Wykaz zabiegów zawiera:
+
+numer kolejny pacjenta w wykazie;
+
+datę wykonania zabiegu;
+
+imię (imiona) i nazwisko oraz numer PESEL pacjenta ‒ jeżeli został nadany, w przypadku noworodka ‒ numer PESEL
+matki, a w razie braku numeru PESEL ‒ rodzaj, serię i numer dokumentu potwierdzającego tożsamość;
+
+oznaczenie osoby zlecającej zabieg, zgodnie z § 10 pkt 3 lit. a, a w przypadku gdy zlecającym jest inny podmiot albo
+inny podmiot leczniczy ‒ także nazwę tego podmiotu albo innego podmiotu leczniczego;
+
+adnotację o rodzaju zabiegu i jego przebiegu;
+
+oznaczenie lekarza albo innej osoby uprawnionej do udzielania świadczeń zdrowotnych wykonującej zabieg, zgodnie
+z § 10 pkt 3.
+
+Dziennik Ustaw
+
+– 16 –
+
+Poz. 1957
+
+§ 30. Wykaz bloku operacyjnego albo sali operacyjnej zawiera:
+
+numer kolejny pacjenta w wykazie;
+
+imię (imiona) i nazwisko oraz numer PESEL pacjenta ‒ jeżeli został nadany, w przypadku noworodka ‒ numer PESEL
+matki, a w razie braku numeru PESEL ‒ rodzaj, serię i numer dokumentu potwierdzającego tożsamość;
+
+kod resortowy jednostki lub komórki organizacyjnej, w której pacjent przebywał;
+
+rozpoznanie przedoperacyjne;
+
+oznaczenie lekarza kierującego na zabieg albo operację, zgodnie z § 10 pkt 3 lit. a, a w przypadku gdy kierującym jest
+inny podmiot albo inny podmiot leczniczy ‒ także nazwę tego podmiotu albo innego podmiotu leczniczego;
+
+oznaczenie lekarza kwalifikującego pacjenta do zabiegu albo operacji, zgodnie z § 10 pkt 3 lit. a;
+
+datę rozpoczęcia oraz zakończenia zabiegu albo operacji, ze wskazaniem roku, miesiąca, dnia oraz godziny i minuty
+w systemie 24-godzinnym;
+
+rodzaj zabiegu albo operacji;
+
+szczegółowy opis przebiegu zabiegu albo operacji wraz z rozpoznaniem pooperacyjnym;
+
+10) zlecone badania diagnostyczne;
+11) rodzaj znieczulenia zastosowanego u pacjenta i jego szczegółowy opis oraz oznaczenie lekarza anestezjologa, zgodnie
+z § 10 pkt 3 lit. a;
+12) oznaczenie osób wchodzących odpowiednio w skład zespołu operacyjnego, zespołu zabiegowego, zespołu anestezjologicznego, zgodnie z § 10 pkt 3 lit. a, z wyszczególnieniem osoby kierującej wykonaniem operacji albo zabiegu,
+oznaczonej zgodnie z § 10 pkt 3.
+§ 31. Wykaz bloku porodowego albo sali porodowej zawiera:
+
+numer kolejny pacjentki w wykazie;
+
+imię (imiona) i nazwisko oraz numer PESEL pacjentki, a w razie braku numeru PESEL ‒ rodzaj, serię i numer dokumentu potwierdzającego tożsamość;
+
+oznaczenie grupy krwi i czynnika Rh pacjentki;
+
+kod resortowy jednostki lub komórki organizacyjnej, w której pacjentka przebywała;
+
+rozpoznanie wstępne i ostateczne;
+
+informację o zastosowanych produktach leczniczych lub wyrobach medycznych;
+
+rodzaj znieczulenia zastosowanego u pacjentki, jeżeli było wykonane, i jego szczegółowy opis oraz oznaczenie lekarza anestezjologa, zgodnie z § 10 pkt 3 lit. a;
+
+datę przyjęcia pacjentki na blok porodowy albo salę porodową, ze wskazaniem roku, miesiąca, dnia oraz godziny
+i minuty w systemie 24-godzinnym;
+
+datę porodu, ze wskazaniem roku, miesiąca, dnia oraz godziny i minuty w systemie 24-godzinnym;
+
+10) czas trwania poszczególnych okresów porodu;
+11) szczegółowy opis przebiegu porodu;
+12) datę wypisania pacjentki z bloku porodowego albo sali porodowej, ze wskazaniem roku, miesiąca, dnia oraz godziny
+i minuty w systemie 24-godzinnym;
+13) adnotację o miejscu, do którego pacjentka została wypisana z bloku porodowego albo sali porodowej;
+14) oznaczenie lekarza albo położnej przyjmującej poród, zgodnie z § 10 pkt 3.
+§ 32. 1. Wykaz noworodków zawiera:
+
+numer kolejny noworodka w wykazie;
+
+imię (imiona) i nazwisko oraz numer PESEL matki noworodka, a w razie braku numeru PESEL ‒ rodzaj, serię i numer
+dokumentu potwierdzającego tożsamość;
+
+Dziennik Ustaw
+
+– 17 –
+
+Poz. 1957
+
+datę urodzenia noworodka, ze wskazaniem roku, miesiąca, dnia oraz godziny i minuty w systemie 24-godzinnym;
+
+dane dotyczące noworodka:
+
+płeć,
+
+masę ciała,
+
+długość ciała,
+
+ocenę według skali Apgar;
+
+datę wypisu noworodka, a w przypadku zgonu albo martwego urodzenia ‒ datę zgonu albo martwego urodzenia,
+ze wskazaniem roku, miesiąca, dnia oraz godziny i minuty w systemie 24-godzinnym oraz przyczynę zgonu.
+2. W wykazie noworodków wpisuje się noworodki urodzone w szpitalu.
+§ 33. 1. Wykaz pracowni diagnostycznej zawiera:
+
+numer kolejny pacjenta w wykazie;
+
+datę wpisu i datę wykonania badania;
+
+imię (imiona) i nazwisko, numer PESEL pacjenta ‒ jeżeli został nadany, w przypadku noworodka ‒ numer PESEL
+matki, a w razie braku numeru PESEL ‒ rodzaj, serię i numer dokumentu potwierdzającego tożsamość;
+
+kod resortowy jednostki lub komórki organizacyjnej zlecającej badanie, a w przypadku gdy zlecającym jest inny podmiot albo inny podmiot leczniczy ‒ także nazwę tego podmiotu albo innego podmiotu leczniczego;
+
+oznaczenie lekarza zlecającego badanie, zgodnie z § 10 pkt 3 lit. a;
+
+adnotację o rodzaju badania;
+
+oznaczenie osoby wykonującej badanie, zgodnie z § 10 pkt 3.
+
+2. W przypadku gdy dokumentacja w rodzaju wyniki badań jest prowadzona w postaci elektronicznej, prowadzenie
+dokumentacji, o której mowa w ust. 1, nie jest wymagane.
+§ 34. 1. Do prowadzenia dokumentacji w zakładzie opiekuńczo-leczniczym, zakładzie pielęgnacyjno-opiekuńczym, zakładzie rehabilitacji leczniczej lub innym zakładzie leczniczym przeznaczonym dla osób, których stan zdrowia wymaga
+udzielania stacjonarnych i całodobowych świadczeń zdrowotnych innych niż szpitalne, stosuje się odpowiednio przepisy
+§ 13, § 14‒16, § 21, § 23, § 25‒29 i § 33.
+2. Dokumentacja, o której mowa w ust. 1, jest sporządzana przez osoby udzielające świadczeń zdrowotnych w tym zakładzie.
+3. Do prowadzenia dokumentacji w zakładzie lecznictwa uzdrowiskowego stosuje się odpowiednio przepisy właściwe
+dla rodzaju działalności leczniczej wykonywanej w tym zakładzie.
+§ 35. 1. Podmiot prowadzący szpital, w którym czas pobytu pacjenta niezbędny do udzielenia świadczenia zdrowotnego
+nie przekracza 24 godzin, sporządza i prowadzi:
+
+dokumentację indywidualną wewnętrzną w formie historii choroby;
+
+dokumentację zbiorczą w formie:
+
+wykazu głównego przyjęć i wypisów,
+
+wykazu chorych oddziału,
+
+wykazu zabiegów,
+
+wykazu bloku operacyjnego lub sali operacyjnej.
+
+2. W przypadku, o którym mowa w ust. 1, do historii choroby dołącza się dokumenty dodatkowe, w szczególności:
+
+kartę obserwacji;
+
+kartę gorączkową;
+
+kartę zleceń lekarskich;
+
+Dziennik Ustaw
+
+– 18 –
+
+Poz. 1957
+
+kartę przebiegu znieczulenia, jeżeli było wykonane w związku z udzielonymi świadczeniami zdrowotnymi;
+
+wyniki badań diagnostycznych;
+
+protokół operacyjny, jeżeli była wykonana operacja.
+
+3. Przepisy § 6 ust. 4, § 12 ust. 2, § 13‒15 ust. 2, 3 i 5, § 16‒19, § 21‒23, § 25‒30 i § 33 stosuje się odpowiednio do
+dokumentacji prowadzonej przez podmiot, o którym mowa w ust. 1.
+4. Przepisy ust. 1‒3 stosuje się także do jednostki lub komórki organizacyjnej podmiotu, przyjmującej pacjentów z intencją wypisania w ciągu 24 godzin.
+§ 36. 1. Podmiot udzielający ambulatoryjnych świadczeń zdrowotnych sporządza i prowadzi:
+
+dokumentację indywidualną wewnętrzną w formie historii zdrowia i choroby;
+
+dokumentację indywidualną zewnętrzną, o której mowa w § 3 ust. 4 pkt 1‒4 i 6‒8;
+
+dokumentację zbiorczą w formie wykazu:
+
+przyjęć,
+
+pracowni diagnostycznej,
+
+zabiegów,
+
+porad ambulatoryjnych w zakresie nocnej i świątecznej opieki zdrowotnej.
+
+2. W przypadku gdy dokumentacja, o której mowa w ust. 1 pkt 1 i 2, jest prowadzona w postaci elektronicznej, prowadzenie dokumentacji, o której mowa w ust. 1 pkt 3, nie jest wymagane.
+§ 37. 1. Historię zdrowia i choroby zakłada się przy udzielaniu świadczenia zdrowotnego po raz pierwszy pacjentowi
+w podmiocie, o którym mowa w § 36.
+2. Jeżeli jest to uzasadnione rodzajem udzielanych świadczeń zdrowotnych, historię zdrowia i choroby zakłada się również w określonej komórce organizacyjnej podmiotu, o którym mowa w § 36.
+§ 38. 1. Historia zdrowia i choroby zawiera dane określone w § 10 pkt 1‒4 oraz informacje dotyczące:
+
+ogólnego stanu zdrowia, chorób, problemów zdrowotnych lub urazów;
+
+porad ambulatoryjnych lub wizyt domowych;
+
+świadczeń pielęgniarki lub położnej realizowanych w warunkach domowych, w tym wizyt patronażowych;
+
+pielęgniarskiej opieki długoterminowej domowej.
+
+2. W przypadku gdy pacjent posiada szczególne uprawnienia do świadczeń opieki zdrowotnej, o których mowa
+w art. 43‒47c ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych,
+w historii zdrowia i choroby zamieszcza się o tym adnotację, wraz z numerem dokumentu potwierdzającego przysługujące
+uprawnienia.
+3. Historia zdrowia i choroby w zakresie informacji, o których mowa w ust. 1 pkt 1, zawiera w szczególności informacje o:
+
+przebytych chorobach;
+
+chorobach przewlekłych;
+
+pobytach w szpitalu;
+
+zabiegach lub operacjach;
+
+szczepieniach i stosowanych surowicach;
+
+uczuleniach;
+
+obciążeniach dziedzicznych;
+
+orzeczeniu o niepełnosprawności, orzeczeniu o stopniu niepełnosprawności albo innych orzeczeniach traktowanych
+na równi z tym orzeczeniem.
+
+Dziennik Ustaw
+
+– 19 –
+
+Poz. 1957
+
+4. Historia zdrowia i choroby w zakresie informacji, o których mowa w ust. 1 pkt 2, zawiera:
+
+datę porady ambulatoryjnej lub wizyty domowej;
+
+dane z wywiadu i badania przedmiotowego;
+
+rozpoznanie choroby, problemu zdrowotnego lub urazu;
+
+informację o zleconych badaniach diagnostycznych lub konsultacjach;
+
+adnotacje o zaleconych zabiegach oraz produktach leczniczych wraz z dawkowaniem lub wyrobach medycznych,
+w ilościach odpowiadających ilościom zapisanym na receptach lub zleceniach na zaopatrzenie w wyroby medyczne
+wydanych pacjentowi oraz unikalne numery identyfikacyjne recepty w postaci elektronicznej, o których mowa
+w art. 96a ust. 1 pkt 6 ustawy z dnia 6 września 2001 r. ‒ Prawo farmaceutyczne;
+
+wyniki badań diagnostycznych wraz z opisem;
+
+wyniki konsultacji;
+
+opis udzielonych świadczeń zdrowotnych;
+
+adnotacje o zleceniu transportu sanitarnego;
+
+10) adnotacje o orzeczonym okresie czasowej niezdolności do pracy;
+11) oznaczenie osoby udzielającej świadczeń, zgodnie z § 10 pkt 3.
+5. Historia zdrowia i choroby w zakresie informacji, o których mowa w ust. 1 pkt 3, zawiera:
+
+uzyskane na podstawie wywiadu informacje o warunkach nauczania, wychowania lub pracy;
+
+opis warunków zamieszkania, jeżeli jest to istotne dla zapewnienia opieki środowiskowej;
+
+datę rozpoczęcia i zakończenia opieki pielęgniarskiej lub położniczej;
+
+rodzaj i zakres świadczeń zdrowotnych realizowanych przez pielęgniarkę lub położną, w szczególności: dane z wywiadu i badania fizykalnego, diagnozę pielęgniarską lub położniczą, plan opieki pielęgniarskiej lub położniczej oraz
+adnotacje związane z wykonywaniem świadczeń zdrowotnych, w tym wynikających ze zleceń lekarskich;
+
+oznaczenie pielęgniarki lub położnej, zgodnie z § 10 pkt 3.
+6. Do dołączania dokumentów do historii zdrowia i choroby stosuje się odpowiednio przepis § 6 ust. 4.
+§ 39. 1. Podmiot sprawujący opiekę nad kobietą ciężarną prowadzi kartę przebiegu ciąży.
+2. Karta przebiegu ciąży jest prowadzona w postaci papierowej.
+3. Karta przebiegu ciąży zawiera dane określone w § 10 pkt 1‒4 oraz:
+
+informacje o ogólnym stanie zdrowia;
+
+informacje o poradach ambulatoryjnych lub wizytach domowych.
+
+4. Karta przebiegu ciąży w zakresie informacji, o których mowa w ust. 3 pkt 1, zawiera informacje, o których mowa
+w § 38 ust. 3, oraz:
+
+oznaczenie grupy krwi i czynnika Rh;
+
+datę ostatniej miesiączki;
+
+przybliżony termin porodu;
+
+wynik pomiaru masy ciała przed ciążą lub w momencie rozpoznania ciąży;
+
+wzrost;
+
+liczbę poprzednich ciąż i porodów, w tym liczbę dzieci żywo urodzonych lub martwo urodzonych;
+
+czynniki ryzyka dla przebiegu ciąży i porodu, z uwzględnieniem powikłań ciąż i porodów przebytych;
+
+Dziennik Ustaw
+
+– 20 –
+
+opis wyniku badania ginekologicznego w momencie rozpoznania ciąży;
+
+datę rozpoznania ciąży ‒ datę pierwszej wizyty w związku z ciążą;
+
+Poz. 1957
+
+10) wyniki badań diagnostycznych zleconych w związku z ciążą.
+5. Karta przebiegu ciąży w zakresie informacji, o których mowa w ust. 3 pkt 2, zawiera informacje, o których mowa
+w § 38 ust. 4, oraz:
+
+zmierzony każdorazowo wynik pomiaru masy ciała;
+
+dokonaną każdorazowo ocenę czynników ryzyka dla przebiegu ciąży i porodu;
+
+kwalifikację do odpowiedniego poziomu opieki perinatalnej.
+§ 40. Wykaz przyjęć zawiera:
+
+numer kolejny pacjenta;
+
+datę i godzinę zgłoszenia się pacjenta;
+
+imię (imiona) i nazwisko, numer PESEL ‒ jeżeli został nadany, w przypadku noworodka ‒ numer PESEL matki,
+a w razie braku numeru PESEL ‒ rodzaj, serię i numer dokumentu potwierdzającego tożsamość;
+
+oznaczenie osoby udzielającej świadczenia zdrowotnego, zgodnie z § 10 pkt 3 lit. a;
+
+rodzaj udzielonego świadczenia zdrowotnego;
+
+imię (imiona) i nazwisko oraz podpis osoby dokonującej wpisu.
+
+§ 41. Do wykazu pracowni diagnostycznej prowadzonego przez podmiot udzielający ambulatoryjnych świadczeń zdrowotnych stosuje się odpowiednio przepisy § 33.
+§ 42. Do wykazu zabiegów prowadzonego przez podmiot udzielający ambulatoryjnych świadczeń zdrowotnych stosuje
+się odpowiednio przepisy § 29.
+§ 43. 1. Podmiot realizujący świadczenia w zakresie nocnej i świątecznej opieki zdrowotnej sporządza i prowadzi wykaz świadczeń udzielonych w zakresie nocnej i świątecznej opieki zdrowotnej.
+2. Wykaz, o którym mowa w ust. 1, zawiera:
+
+numer kolejny pacjenta;
+
+datę i godzinę zgłoszenia się pacjenta lub przyjęcia zgłoszenia przy użyciu systemów teleinformatycznych lub systemów łączności;
+
+imię (imiona) i nazwisko, numer PESEL ‒ jeżeli został nadany, w przypadku noworodka ‒ numer PESEL matki,
+a w razie braku numeru PESEL ‒ rodzaj, serię i numer dokumentu potwierdzającego tożsamość;
+
+opis udzielonego świadczenia zdrowotnego;
+
+oznaczenie osoby udzielającej świadczenia zdrowotnego, zgodnie z § 10 pkt 3.
+
+3. Podmiot udzielający świadczeń zdrowotnych nocnej i świątecznej opieki zdrowotnej nie prowadzi dokumentacji indywidualnej wewnętrznej.
+4. Przepisy ust. 1 i 2 stosuje się odpowiednio do podmiotu o prowadzącego szpital w zakresie udzielanych świadczeń
+nocnej i świątecznej opieki zdrowotnej.
+§ 44. 1. Dysponent zespołów ratownictwa medycznego sporządza i prowadzi dokumentację indywidualną w formie:
+
+karty zlecenia wyjazdu;
+
+karty medycznych czynności ratunkowych.
+
+2. W przypadku gdy w strukturze organizacyjnej dysponenta zespołów ratownictwa medycznego nie ma stanowiska
+dyspozytora medycznego, przepisu ust. 1 pkt 1 nie stosuje się.
+
+Dziennik Ustaw
+
+– 21 –
+
+Poz. 1957
+
+§ 45. Karta zlecenia wyjazdu zawiera:
+
+oznaczenie dyspozytorni medycznej, dyspozytora medycznego przyjmującego i wysyłającego, miejsca stacjonowania
+i zespołu ratownictwa medycznego realizującego zlecenie wyjazdu, kodu wyjazdu zespołu ratownictwa medycznego;
+
+adnotację o ponagleniu wyjazdu zespołu ratownictwa medycznego;
+
+oznaczenie daty oraz godziny, minuty i sekundy w systemie 24-godzinnym:
+
+przyjęcia wezwania przez dyspozytora medycznego,
+
+przekazania zlecenia wyjazdu do zespołu ratownictwa medycznego,
+
+przyjęcia zlecenia przez zespół ratownictwa medycznego,
+
+ponaglenia wyjazdu zespołu ratownictwa medycznego do zdarzenia,
+
+wyjazdu zespołu ratownictwa medycznego do zdarzenia,
+
+odwołania zlecenia wyjazdu zespołu ratownictwa medycznego,
+
+przybycia zespołu ratownictwa medycznego na miejsce zdarzenia,
+
+przybycia zespołu ratownictwa medycznego do szpitalnego oddziału ratunkowego lub izby przyjęć szpitala, centrum urazowego dla dorosłych, centrum urazowego dla dzieci, jednostki organizacyjnej szpitala wyspecjalizowanej w zakresie udzielania świadczeń zdrowotnych niezbędnych dla ratownictwa medycznego lub innego miejsca
+przekazania pacjenta,
+
+przekazania pacjenta do szpitalnego oddziału ratunkowego lub izby przyjęć szpitala, centrum urazowego dla dorosłych, centrum urazowego dla dzieci, jednostki organizacyjnej szpitala wyspecjalizowanej w zakresie udzielania świadczeń zdrowotnych niezbędnych dla ratownictwa medycznego lub innego miejsca przekazania pacjenta,
+
+zakończenia realizacji zlecenia wyjazdu zespołu ratownictwa medycznego,
+
+powrotu do miejsca stacjonowania zespołu ratownictwa medycznego;
+
+numer zdarzenia i numer karty zlecenia wyjazdu;
+
+adres albo informację o lokalizacji miejsca zdarzenia;
+
+dane wzywającego obejmujące: imię i nazwisko oraz numer telefonu do kontaktu z wzywającym;
+
+opis powodu wezwania zespołu ratownictwa medycznego oraz opis wywiadu medycznego przeprowadzonego przez
+dyspozytora medycznego;
+
+dane pacjenta obejmujące:
+
+imię (imiona) i nazwisko,
+
+wiek,
+
+płeć;
+
+informację o powiadomieniu służb ustawowo powołanych do niesienia pomocy;
+
+10) informację o wydaniu karty medycznych czynności ratunkowych;
+11) informację o składzie osobowym zespołu ratownictwa medycznego.
+§ 46. 1. Karta medycznych czynności ratunkowych zawiera:
+
+informacje, o których mowa w § 10 pkt 1‒4;
+
+oznaczenie zespołu ratownictwa medycznego realizującego zlecenie wyjazdu;
+
+opis powodu wezwania zespołu ratownictwa medycznego;
+
+wskazanie roku, miesiąca, dnia oraz godziny, minuty i sekundy w systemie 24-godzinnym:
+
+przekazania zlecenia wyjazdu do zespołu ratownictwa medycznego,
+
+wyjazdu zespołu ratownictwa medycznego do zdarzenia,
+
+Dziennik Ustaw
+
+– 22 –
+
+przybycia zespołu ratownictwa medycznego na miejsce zdarzenia,
+
+przybycia zespołu ratownictwa medycznego do podmiotu lub podmiotu leczniczego,
+
+przekazania pacjenta przez zespół ratownictwa medycznego do podmiotu lub podmiotu leczniczego,
+
+przekazania pacjenta innemu zespołowi ratownictwa medycznego,
+
+zakończenia realizacji zlecenia wyjazdu zespołu ratownictwa medycznego;
+
+Poz. 1957
+
+adres albo informację o lokalizacji miejsca zdarzenia;
+
+oświadczenie pacjenta o rezygnacji z udzielania mu pomocy medycznej bądź przewozu do szpitala, wraz z podaniem
+daty i godziny, minuty i sekundy odmowy w systemie 24-godzinnym;
+
+informację dotyczącą pozostawienia pacjenta w miejscu zdarzenia lub przekazania go przez zespół ratownictwa medycznego do innego podmiotu lub podmiotu leczniczego lub innego zespołu ratownictwa medycznego, Policji lub
+Straży Miejskiej;
+
+informację o odstąpieniu od medycznych czynności ratunkowych wraz ze wskazaniem przesłanek podjęcia takiej decyzji;
+
+w przypadku zgonu pacjenta ‒ przyczynę i datę zgonu, ze wskazaniem roku, miesiąca, dnia oraz godziny i minuty
+w systemie 24-godzinnym;
+
+10) informację o wystawieniu i wydaniu karty medycznych czynności ratunkowych ze wskazaniem imienia i nazwiska
+osoby, której została wydana;
+11) informację o składzie osobowym zespołu ratownictwa medycznego ze wskazaniem roli pełnionej przez każdego
+członka zespołu;
+12) informację o powiadomieniu innych podmiotów ustawowo powołanych do niesienia pomocy;
+13) inne istotne informacje dotyczące okoliczności realizacji zlecenia przez zespół ratownictwa medycznego;
+14) wykaz dodatkowych dokumentów wystawionych przez zespół ratownictwa medycznego.
+2. Kartę medycznych czynności ratunkowych wydaje się pacjentowi lub jego przedstawicielowi ustawowemu, a w przypadku przewiezienia pacjenta do podmiotu lub podmiotu leczniczego ‒ temu podmiotowi lub podmiotowi leczniczemu.
+§ 47. 1. Podmiot wykonujący transport medyczny lub transport wyjazdowy sanitarnym zespołem typu „N”, zwany dalej
+„transportem”, sporządza i prowadzi odpowiednio do rodzaju transportu kartę transportu medycznego lub kartę transportu
+wyjazdowego sanitarnym zespołem typu „N”.
+2. Karta transportu medycznego oraz karta transportu wyjazdowego sanitarnym zespołem typu „N” zawierają:
+
+oznaczenie podmiotu wykonującego transport, zgodnie z § 10 pkt 1;
+
+oznaczenie pacjenta, zgodnie z § 10 pkt 2;
+
+informacje dotyczące stanu zdrowia pacjenta, zawierające główne rozpoznanie według klasyfikacji, o której mowa
+w § 7 ust. 1;
+
+oznaczenie podmiotu zlecającego, zgodnie z § 10 pkt 1, oraz numer zlecenia;
+
+datę i godzinę przyjęcia lub odmowy przyjęcia zlecenia transportu;
+
+oznaczenie podmiotu albo podmiotu leczniczego, do którego wykonywany jest transport, zgodnie z § 10 pkt 1;
+
+opis udzielonych w trakcie transportu świadczeń zdrowotnych, jeżeli dotyczy;
+
+datę i godzinę rozpoczęcia i zakończenia transportu;
+
+oznaczenie osoby udzielającej świadczeń i dokonującej wpisu, zgodnie z § 10 pkt 3.
+
+§ 48. Do dokumentacji prowadzonej przez zakład badań diagnostycznych i medyczne laboratorium diagnostyczne stosuje się odpowiednio przepisy § 33.
+
+Dziennik Ustaw
+
+– 23 –
+
+Poz. 1957
+
+§ 49. 1. Pracownia protetyki stomatologicznej i ortodoncji prowadzi dokumentację zbiorczą w formie wykazu pracowni.
+2. Wykaz pracowni zawiera:
+
+oznaczenie pacjenta, zgodnie z § 10 pkt 2;
+
+oznaczenie lekarza kierującego, zgodnie z § 10 pkt 3 lit. a;
+
+datę przyjęcia i datę zakończenia zleconej pracy;
+
+rodzaj i opis zleconej pracy, w tym diagram zębowy;
+
+dane o użytych materiałach;
+
+oznaczenie osoby wykonującej zleconą pracę, zgodnie z § 10 pkt 3.
+§ 50. 1. Zakład rehabilitacji leczniczej prowadzi dokumentację:
+
+zbiorczą w formie wykazu świadczeń fizjoterapeutycznych;
+
+indywidualną w formie karty indywidualnej opieki fizjoterapeutycznej.
+
+2. W przypadku gdy dokumentacja, o której mowa w ust. 1 pkt 2, jest prowadzona w postaci elektronicznej, prowadzenie dokumentacji, o której mowa w ust. 1 pkt 1, nie jest wymagane.
+3. Wykaz świadczeń fizjoterapeutycznych zawiera:
+
+numer kolejny pacjenta w wykazie;
+
+imię (imiona) i nazwisko oraz numer PESEL pacjenta ‒ jeżeli został nadany, w przypadku noworodka ‒ numer PESEL
+matki, a w razie braku numeru PESEL ‒ rodzaj, serię i numer dokumentu potwierdzającego tożsamość;
+
+datę zabiegu leczniczego;
+
+rodzaj wykonanego zabiegu leczniczego.
+4. Karta indywidualnej opieki fizjoterapeutycznej zawiera informacje wymienione w ust. 3 oraz:
+
+informacje dotyczące stanu zdrowia, stanu funkcjonowania oraz postępowania fizjoterapeutycznego, w tym:
+
+rozpoznanie choroby, problemu zdrowotnego, urazu lub rozpoznanie ciąży oraz informacje o chorobach przebytych i współistniejących oraz opis stanu funkcjonowania,
+
+dane o postępowaniu fizjoterapeutycznym i jego wykonaniu,
+
+opis udzielonych świadczeń zdrowotnych,
+
+zalecenia,
+
+informacje o wydanych orzeczeniach, opiniach lub zaświadczeniach,
+
+informacje o zleconych przez fizjoterapeutę wyrobach medycznych;
+
+datę dokonania wpisu;
+
+oznaczenie fizjoterapeuty udzielającego świadczenia zdrowotnego, zgodnie z § 10 pkt 3.
+5. Do karty opieki fizjoterapeutycznej dołącza się skierowanie, jeżeli dotyczy.
+§ 50a.7) 1. Skierowanie na szczepienie przeciwko COVID-19 zawiera:
+
+numer identyfikujący skierowanie, nadawany przez system teleinformatyczny podmiotu wystawiającego skierowanie
+lub Elektroniczną Platformę Gromadzenia, Analizy i Udostępnienia Zasobów Cyfrowych o Zdarzeniach Medycznych,
+o której mowa w art. 7 ust. 1 ustawy z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia;
+
+datę wystawienia skierowania;
+
+oznaczenie podmiotu wystawiającego skierowanie, zgodnie z § 10 pkt 1;
+
+Dodany przez § 1 pkt 2 rozporządzenia, o którym mowa w odnośniku 2.
+
+Dziennik Ustaw
+
+– 24 –
+
+Poz. 1957
+
+oznaczenie pacjenta kierowanego na szczepienie:
+
+nazwisko i imię (imiona),
+
+datę urodzenia,
+
+wiek,
+
+płeć,
+
+adres miejsca zamieszkania, adres miejsca pobytu na terytorium Rzeczypospolitej Polskiej lub adres miejsca zameldowania, jeżeli posiada,
+
+numer PESEL, jeżeli został nadany, a w przypadku osób, które nie mają nadanego numeru PESEL ‒ rodzaj i numer dokumentu potwierdzającego tożsamość,
+
+dane kontaktowe (numer telefonu lub adres poczty elektronicznej), jeżeli posiada;
+
+oznaczenie osoby kierującej na szczepienie, zgodnie z § 10 pkt 3 lit. a‒d;
+
+rozpoznanie oraz kod procedury medycznej według Międzynarodowej Klasyfikacji Procedur Medycznych Rewizja
+Dziewiąta, w polskiej wersji uznanej przez Narodowy Fundusz Zdrowia za obowiązującą, wskazujące na potrzebę
+szczepienia przeciwko COVID-19;
+
+inne niż określone w pkt 1‒6 informacje lub dane niezbędne do przeprowadzenia szczepienia.
+
+2. Skierowanie na szczepienie przeciwko COVID-19 wystawione przez Elektroniczną Platformę Gromadzenia, Analizy
+i Udostępnienia Zasobów Cyfrowych o Zdarzeniach Medycznych nie zawiera danych osoby kierującej na szczepienie.
+§ 50b.6) 1. Karta Szczepień zawiera:
+
+oznaczenie pacjenta, zgodnie z § 50a ust. 1 pkt 4;
+
+informacje o przeprowadzeniu lekarskiego badania kwalifikacyjnego;
+
+dane dotyczące szczepienia:
+
+kod procedury medycznej ustalony według Międzynarodowej Klasyfikacji Procedur Medycznych Rewizja Dziewiąta, w polskiej wersji uznanej przez Narodowy Fundusz Zdrowia za obowiązującą,
+
+datę i godzinę przeprowadzenia szczepienia,
+
+numer podawanej dawki szczepionki oraz zalecaną liczbę dawek;
+
+informacje o podawanej szczepionce: jej nazwę handlową, numer serii, kod EAN, nazwę podmiotu odpowiedzialnego
+w rozumieniu art. 2 pkt 24 ustawy z dnia 6 września 2001 r. ‒ Prawo farmaceutyczne, ilość podanej szczepionki, drogę jej podania oraz część ciała, w którą ją podano;
+
+oznaczenie podmiotu udzielającego świadczeń zdrowotnych, zgodnie z § 10 pkt 1;
+
+oznaczenie osoby kwalifikującej do szczepienia lub przeprowadzającej szczepienie, zgodnie z § 10 pkt 3 lit. a‒d;
+
+informacje dotyczące stanu zdrowia, w zakresie niezbędnym do przeprowadzenia szczepienia, zgodnie z § 10 pkt 4;
+
+podpisy osób dokonujących wpisu.
+
+2. Osoby, o których mowa w art. 21a ust. 1 ustawy z dnia 5 grudnia 2008 r. o zapobieganiu oraz zwalczaniu zakażeń
+i chorób zakaźnych u ludzi, w zakresie szczepień przeciwko COVID-19, dokonują wpisów do Karty Szczepień.
+3. Wpisy w Karcie Szczepień są dokonywane w okresie nieprzekraczającym 24 godzin od momentu przeprowadzenia
+odpowiednio lekarskiego badania kwalifikacyjnego albo szczepienia.
+Rozdział 3
+Książeczka zdrowia dziecka
+§ 51. 1. Podmiot, w którym nastąpił poród albo do którego przyjęto noworodka urodzonego w warunkach pozaszpitalnych, wydaje książeczkę zdrowia dziecka przy wypisie ze szpitala.
+2. Książeczka zdrowia dziecka jest prowadzona w postaci papierowej.
+3. Możliwe jest dołączanie do książeczki zdrowia dziecka innej dokumentacji w postaci papierowej oraz wydruków
+z dokumentacji w postaci elektronicznej.
+
+Dziennik Ustaw
+
+– 25 –
+
+Poz. 1957
+
+4. Książeczka zdrowia dziecka jest wydawana przedstawicielowi ustawowemu dziecka za pokwitowaniem.
+5. Książeczka zdrowia dziecka zawiera informacje dotyczące okresu prenatalnego, porodu, stanu zdrowia po urodzeniu,
+wizyt patronażowych, badań profilaktycznych, w tym stomatologicznych, przebytych chorób zakaźnych, uczuleń i reakcji
+anafilaktycznych, zaopatrzenia w wyroby medyczne, zwolnienia z zajęć sportowych oraz inne informacje istotne dla oceny
+prawidłowości rozwoju dziecka od urodzenia do uzyskania pełnoletności.
+6. Wpisy i inne zmiany w książeczce zdrowia dziecka są dokonywane przez lekarza, położną, pielęgniarkę lub inną
+osobę wykonującą zawód medyczny niezwłocznie po udzieleniu świadczenia zdrowotnego, a w przypadku gdy nie jest to
+możliwe, są uzupełniane w trakcie następnej wizyty na podstawie dokumentacji wewnętrznej.
+7. Książeczka zdrowia dziecka zawiera kartki formatu A5, dwustronnie zadrukowane, w oprawie zeszytowej i tekturowych okładkach.
+8. Książeczkę zdrowia dziecka wydaje się według wzoru określonego w przepisach wydanych na podstawie art. 30
+ust. 1 ustawy z dnia 6 listopada 2008 r. o prawach pacjenta i Rzeczniku Praw Pacjenta.
+Rozdział 4
+Przechowywanie i udostępnianie dokumentacji
+§ 52. 1. Dokumentacja wewnętrzna jest przechowywana przez podmiot, który ją sporządził.
+2. Dokumentacja zewnętrzna w formie skierowań w postaci papierowej jest przechowywana przez podmiot, który zrealizował świadczenie zdrowotne na podstawie skierowania.
+§ 53. 1. Dokumentację udostępnia się z zachowaniem jej integralności, poufności oraz autentyczności, bez zbędnej
+zwłoki.
+2. W przypadku gdy dokumentacja jest udostępniana w formie wydruku, osoba upoważniona przez podmiot potwierdza
+jego zgodność z dokumentacją i opatruje swoim oznaczeniem, zawierającym imię (imiona), nazwisko, stanowisko i podpis.
+Wydruk sporządza się w sposób umożliwiający identyfikację osoby udzielającej świadczeń zdrowotnych, zgodnie z § 10 pkt 3.
+3. W przypadku udostępnienia dokumentacji w postaci papierowej w sposób określony w art. 27 ust. 1 pkt 3 ustawy
+z dnia 6 listopada 2008 r. o prawach pacjenta i Rzeczniku Praw Pacjenta pozostawia się kopię lub pełny odpis wydanej dokumentacji.
+§ 54. W przypadku gdy udostępnienie dokumentacji nie jest możliwe, odmowę przekazuje się w postaci elektronicznej
+lub papierowej, zgodnie z żądaniem uprawnionego organu lub podmiotu. W każdym przypadku wymagane jest podanie
+przyczyny odmowy.
+Rozdział 5
+Przepisy przejściowe i końcowe
+§ 55. 1. Podmioty mogą prowadzić dokumentację zgodnie z przepisami rozporządzenia Ministra Spraw Wewnętrznych
+i Administracji z dnia 25 lutego 2016 r. w sprawie rodzajów, zakresu i wzorów oraz sposobu przetwarzania dokumentacji
+medycznej w podmiotach leczniczych utworzonych przez ministra właściwego do spraw wewnętrznych (Dz. U. poz. 249)
+do dnia 31 grudnia 2020 r.
+2. Książeczki zdrowia dziecka wydane przed dniem 31 grudnia 2020 r. zachowują ważność również po tym terminie.
+§ 56. Do dnia 31 grudnia 2020 r. dokumentacja, za wyjątkiem elektronicznej dokumentacji medycznej, o której mowa
+w ustawie z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia, może być podpisywana przy wykorzystaniu
+wewnętrznych mechanizmów systemu teleinformatycznego.
+§ 57. Rozporządzenie wchodzi w życie z dniem 1 maja 2020 r.8)
+
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Spraw Wewnętrznych i Administracji z dnia 25 lutego 2016 r.
+w sprawie rodzajów, zakresu i wzorów oraz sposobu przetwarzania dokumentacji medycznej w podmiotach leczniczych utworzonych przez ministra właściwego do spraw wewnętrznych (Dz. U. poz. 249), które utraciło moc z dniem wejścia w życie niniejszego
+rozporządzenia, zgodnie z art. 8 ustawy z dnia 9 listopada 2018 r. o zmianie ustawy o działalności leczniczej oraz niektórych innych
+ustaw (Dz. U. poz. 2219 oraz z 2020 r. poz. 567).
+
+Dziennik Ustaw
+
+– 26 –
+
+Poz. 1957
+
+Załączniki do rozporządzenia Ministra Spraw Wewnętrznych i Administracji
+z dnia 29 kwietnia 2020 r. (Dz. U. z 2022 r. poz. 1957)
+
+Załącznik nr 1
+
+KRYTERIA OCENY STOSOWANE PRZY DOKONYWANIU WPISÓW W DOKUMENTACJI
+DOTYCZĄCYCH CZASU TRWANIA CIĄŻY, PORONIEŃ, URODZEŃ ŻYWYCH I MARTWYCH
+1. Czas trwania ciąży oblicza się w tygodniach, licząc od pierwszego dnia ostatniego normalnego krwawienia miesięcznego. Prawidłowy czas trwania ciąży wynosi 280 dni (40 tygodni) od pierwszego dnia ostatniego krwawienia miesiączkowego w cyklu 28-dniowym albo 266 dni (38 tygodni) od dnia owulacji (reguła Naegelego). W przypadku gdy zastosowanie
+reguły Naegelego nie jest możliwe, czas trwania ciąży ustala się na podstawie wyniku badania ultrasonograficznego.
+2. Poronieniem określa się wydalenie lub wydobycie z ustroju matki płodu, który nie oddycha ani nie wykazuje żadnego
+innego znaku życia, jak czynność serca, tętnienie pępowiny lub wyraźne skurcze mięśni zależnych od woli, o ile nastąpiło
+to przed upływem 22. tygodnia ciąży (21 tygodni i 7 dni).
+3. Urodzeniem żywym określa się całkowite wydalenie lub wydobycie z ustroju matki noworodka, niezależnie od czasu
+trwania ciąży, który po takim wydaleniu lub wydobyciu oddycha lub wykazuje jakiekolwiek inne oznaki życia, takie jak
+czynność serca, tętnienie pępowiny lub wyraźne skurcze mięśni zależnych od woli, bez względu na to, czy sznur pępowiny
+został przecięty lub łożysko zostało oddzielone.
+4. Urodzeniem martwym określa się całkowite wydalenie lub wydobycie z ustroju matki płodu, o ile nastąpiło po upływie 22. tygodnia ciąży, który po takim wydaleniu lub wydobyciu nie oddycha ani nie wykazuje żadnego innego znaku życia, jak czynność serca, tętnienie pępowiny lub wyraźne skurcze mięśni zależnych od woli.
+
+4. Wiek
+
+5. Para
+
+przedni
+
+międzykolcowy
+
+3) w próżni
+
+2) we wchodzie
+
+1) nad wchodem
+
+3) podniecona
+
+2) opanowuje się
+
+1) znosi dobrze
+
+3) obniżone
+
+2) średnie
+
+1) wzmożone
+
+ile sekund trwają
+
+częstość na kwadrans
+
+drugi
+
+międzygrzebieniowy
+
+16. Wysokie proste
+
+poprzeczne
+
+(imię, nazwisko, tytuł, stanowisko)
+
+………………………………………………………………………..
+
+nieokreślone
+
+międzykrętarzowy
+
+17. Zwrot nieprawidłowy
+
+skośne
+wierzchołkowe
+
+drugie
+twarzowe
+
+19. Pęcherz płodowy:
+
+14. Ułożenie główki: przygięciowe
+
+37. Wynik posiewu w kierunku
+paciorkowców B-hemolizujących grupy
+B (GBS)
+
+czołowe
+
+nieokreślone
+
+38. Wynik badania
+antygenu HBs
+
+(imię, nazwisko, tytuł, stanowisko)
+
+………………………………………………………………………..
+
+data ………
+
+przebity
+
+nieokreślone
+pękł
+
+40. Kontrolował …………………………..……………………………………… 41. Rozpoznanie po porodzie
+
+sprzężna zewnętrzna
+
+18. Niskie: poprzeczne
+
+13. Ustawienie:
+Ustawienie pierwsze
+pierwsze
+
+miesiąc dzień
+
+20. Tydzień
+ciąży ………..…
+
+urodzenia
+
+– 27 –
+
+39. Obserwował (a) ……………………………………………………………..
+
+36. Wymiary
+miednicy:
+
+35. Leki podawane
+
+34. Część przodująca
+
+33. Odczuwanie bólu
+
+32. Napięcie macicy
+
+31. Skurcze
+
+30. Rozwarcie ujścia
+
+piewszy
+
+poprzecznetylny
+
+poprzeczne
+miednicowe
+
+1. Znak tożsamości
+
+Załącznik nr 2
+
+Dziennik Ustaw
+
+29. Smółka
+
+0. Brak tętna
+1. Prawidłowe
+2. Szybkie
+3. Zwolnione
+4. Wahania małe
+5. Wahania duże
+6. Nieokreślone
+
+27. Ciepłota ciała "C"
+28. Tętno płodu na minutę
+okres
+
+26. Ciśnienie krwi (RR)
+
+25. Tętno rodzącej (na minutę)
+
+24. Krwawienie tak
+
+23. Odpłynięcie wód (godziny)
+
+22. Poród (ile godzin trwa)
+
+21. Godziny, doby-data
+
+15. Asynklityzm:
+
+12. Położenie: główkowe
+
+7. Termin porodu …………….
+
+11. Poród (data, godzina) ……………………
+
+6. Data ostatniej miesiączki ..………..
+
+KARTA OBSERWACJI PORODU
+
+WZÓR
+
+10. Bóle parte (data, godzina) ……………………………………..
+8. Rozpoczęcie obserwacji (data, godzina) ……………………………………..
+9. Pierwsze
+Pierwsze skurcze
+skurcze porodowe
+porodowe (data,
+(data, godzina)
+godzina)………….
+…………………………………………
+….….……
+
+………………….
+3. Nazwisko i imię ………………………………………………..…………………………………………………..
+
+2. Rozpoznanie przed porodem
+
+WZÓR
+
+Załącznik nr 2
+
+Poz. 1957

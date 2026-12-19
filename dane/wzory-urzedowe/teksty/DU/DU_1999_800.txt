@@ -1,0 +1,109 @@
+ŹRÓDŁO: Dz.U. 1999 poz. 800 (ELI DU/1999/800) - zmiana; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/1999/800/text.pdf
+SHA-256 PDF: aa7b227607665250170fb60f9d4e0add344759f78b8af1991c9b52d9179b95c5
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/1999/800; wzory_urzedowe.py sprawdz --online)
+
+Dziennik Ustaw Nr 71
+
+3843-
+
+Poz. 800
+
+ROZPORZĄDZENIE MINISTRA OCHRONY ŚRODOWISKA, ZASOBÓW NATURALNYCH I LEŚNICTWA
+z dnia 30 lipca 1999 r.
+zmieniające rozporządzenie w sprawie szczegółowych zasad cechowania drewna, wzorów urządzeń do cechowania i zasad ich stosowania oraz wzoru dokumentu stwierdzającego legalność pozyskania drewna.
+
+Na podstawie art. 14a ust. 4 ustawy z dnia 28 września 1991 r. o lasach (Dz. U. Nr 101, poz. 444, z 1992 r.
+
+1) w § 9:
+a) w ust. 1 wyrazy "urząd rejonowy" zastępuje się
+wyrazem "powiat",
+b) w ust. 3 wyrazy "kierownik urzędu rejonowego"
+zastępuje się wyrazem "starosta";
+
+Nr 21, poz. 85 i Nr 54, poz. 254, z 1994 r. Nr 1, poz. 3
+i Nr 127, poz. 627, z 1995 r. Nr 147, poz. 713, z 1996 r.
+Nr 91, poz. 409, z 1997 r. Nr 54, poz. 349, Nr 121,
+poz. 770 i Nr 160, poz. 1079, z 1998 r. Nr 106, poz. 668
+oraz z 1999 r. Nr 49, poz. 484) zarządza się, co następu­
+
+2) załącznik nr 5 otrzymuje brzmienie określone w załączniku do niniejszego rozporządzenia;
+
+§ 1. W rozporządzeniu Ministra Ochrony Środowi­
+
+3) w załączniku nr 6 wyrazy "Urząd rejonowy" zastę­
+puje się wyrazem "Powiat".
+
+ska, Zasobów Naturalnych i Leśnictwa z dnia 24 lutego
+1998 r. w sprawie szczegółowych zasad cechowania
+drewna, wzorów urządzeń do cechowania i zasad ich
+stosowania oraz wzoru dokumentu stwierdzającego legalność pozyskania drewna (Dz. U. Nr 36, poz. 201)
+wprowadza się następujące zmiany:
+
+§ 2. Rozporządzenie wchodzi w życie po upływie
+14 dni od dnia ogłoszenia.
+
+Minister Ochrony Środowiska,
+Zasobów Naturalnych i Leśnictwa: J. Szyszko
+Załącznik do rozporządzenia
+
+Ministra Ochrony
+Środowiska, Zasobów Naturalnych i Leśnictwa
+z dnia 30 lipca 1999 r. (poz. 800)
+
+Wzór tarczy stosowanej w lasach
+nie stanowiących własności Skarbu Państwa
+
+36rmn
+
+- zapisy cyfrowe oznaczają:
+
+a) górny, dwucyfrowy - identyfikator województwa, ustalony zgodnie z załącznikiem
+nr l do rozporządzenia Rady Ministrów z dnia 15 grudnia 1998 r. w sprawie
+szczegółowych zasad prowadzenia, stosowania i udostępniania krajowego rejestru
+urzędowego podziału terytorialnego kraju oraz związanych z tym obowiązków
+organów administracji rządowej i jednostek samorządu terytorialnego (Dz.U.
+Nr157, poz. 1031),
+b) dolny, dwucyfrowy - przed myślnikiem - drugi człon identyfikatora powiatu ~
+danym województwie, ustalony zgodnie z załącznikiem nr l do rozporządzema
+Rady Ministrów z dnia 15 grudnia 1998 r. w sprawie szczegółowych zasad
+prowadzenia, stosowania i udostępniania krajowego rejestru urzędowego podziału
+terytorialnego kraju oraz związanych z tym obowiązków organów administracji
+rządowej i jednostek samorządu terytorialnego (Dz.u. Nr 157, poz. 1031),
+c) dolny, dwucyfrowy - po myślniku - numer kolejny tarczy w powiecie,
+środkowy zapis literowy oznacza lasy nie stanowiące własności Skarbu Państwa.
+
+Dziennik Ustaw Nr 71
+
+3844-
+
+Poz. 800
+
+Wzór płytki stosowanej w lasach
+nie stanowiących własności Skarbu Państwa
+
+numer sztuki
+albo stosu drewna
+
+Egzemplarze bieżące i z lat ubiegłyc h oraz załączniki można nabywać na podstawie nadesłanego zamówienia w Wydziale Wydawnictw i Poligrafii
+Gospodarstwa Po mocniczego Kancelarii Prezesa Rady Ministrów. ul. Powsińska 69/71, 02-903 Warszawa
+Reklamacje z powodu niedoręczenia poszczególnych numerów zgła sza ć należy na piśmie do Wydziału Wydawnictw i Poligrafii
+Gospodarstwa Pomocniczego Kancelarii Prezesa Rady M inistrów, ul. Powsińska 69/71 , 02-903 Warszawa,
+do 15 dni po otrzymaniu następnego kolejnego numeru
+
+o wszelkich zmianach nazwy prenumeratora lub adresu prosimy niezwłocznie informowa ć na piśmie Wydział Wydawnictw i Poligrafii
+Gospodarstwa Pomocniczego Kancelarii Prezesa Rady Ministrów
+Wydawca: Kancelaria Prezesa Rady Ministrów
+Redakcja: Centrum Legislacyjne Rządu , Al. Ujazdowskie 1/3,00-583 Warszawa, P-29
+Skład, organizacja druku i kolportaż : Wydział Wydawnictw i Poligrafii Gospodarstwa Pomocniczego Kancelarii Prezesa Rady Ministrów
+ul. Powsińska 69/71, 02-903 Warszawa , tel. : 694-67-50, 694-67-52 i 694-67-03; fax : 694-64-77 , 694-62-06
+Tłoczono z polecenia Prezesa Rady Ministrów w Zakładach Graficznych " Tamka " S.A.,
+
+Zam . 413/W/S/99
+
+ISSN 0867-3411
+
+ul. Tamka 3, 00-349 Warszawa
+
+Cena 1 zł 8 gr

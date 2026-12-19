@@ -1,0 +1,129 @@
+ŹRÓDŁO: Dz.U. 2023 poz. 1888 (ELI DU/2023/1888) - tekst jednolity; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2023/1888/text.pdf
+SHA-256 PDF: 45a25235c8da5e01feb7fee5f49db0922ad71fca3b994f367736dec925b4bda9
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2023/1888; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 15 września 2023 r.
+Poz. 1888
+OBWIESZCZENIE
+PREZESA RADY MINISTRÓW
+z dnia 24 sierpnia 2023 r.
+w sprawie ogłoszenia jednolitego tekstu rozporządzenia Prezesa Rady Ministrów w sprawie przekazywania Biuru
+Nadzoru Wewnętrznego informacji oraz wzoru imiennego upoważnienia inspektora Biura Nadzoru Wewnętrznego
+1. Na podstawie art. 16 ust. 3 ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych
+aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst rozporządzenia Prezesa Rady Ministrów z dnia 29 stycznia 2018 r. w sprawie przekazywania Biuru Nadzoru Wewnętrznego informacji oraz wzoru imiennego upoważnienia inspektora Biura Nadzoru Wewnętrznego (Dz. U. poz. 283), z uwzględnieniem zmiany wprowadzonej rozporządzeniem Prezesa Rady Ministrów z dnia 24 lutego 2023 r. zmieniającym rozporządzenie w sprawie przekazywania Biuru Nadzoru Wewnętrznego informacji oraz wzoru imiennego upoważnienia inspektora
+Biura Nadzoru Wewnętrznego (Dz. U. poz. 392).
+2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity rozporządzenia nie obejmuje § 2 rozporządzenia
+Prezesa Rady Ministrów z dnia 24 lutego 2023 r. zmieniającego rozporządzenie w sprawie przekazywania Biuru Nadzoru
+Wewnętrznego informacji oraz wzoru imiennego upoważnienia inspektora Biura Nadzoru Wewnętrznego (Dz. U. poz. 392),
+który stanowi:
+„§ 2. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.”.
+Prezes Rady Ministrów: M. Morawiecki
+
+Dziennik Ustaw
+
+Poz. 1888
+Załącznik do obwieszczenia Prezesa Rady Ministrów
+z dnia 24 sierpnia 2023 r. (Dz. U. poz. 1888)
+
+ROZPORZĄDZENIE
+PREZESA RADY MINISTRÓW
+z dnia 29 stycznia 2018 r.
+w sprawie przekazywania Biuru Nadzoru Wewnętrznego informacji oraz wzoru imiennego upoważnienia
+inspektora Biura Nadzoru Wewnętrznego
+Na podstawie art. 11t ust. 11 ustawy z dnia 21 czerwca 1996 r. o szczególnych formach sprawowania nadzoru przez
+ministra właściwego do spraw wewnętrznych (Dz. U. z 2022 r. poz. 2487 i 2600 oraz z 2023 r. poz. 1860) zarządza się, co
+następuje:
+§ 1. Rozporządzenie określa:
+
+sposób i tryb przekazywania Biuru Nadzoru Wewnętrznego informacji uzyskanych przez podmioty, o których mowa
+w art. 11t ust. 1 ustawy z dnia 21 czerwca 1996 r. o szczególnych formach sprawowania nadzoru przez ministra właściwego do spraw wewnętrznych, zwane dalej „podmiotami zobowiązanymi”;
+
+wzór imiennego upoważnienia inspektora Biura Nadzoru Wewnętrznego, o którym mowa w art. 11t ust. 3 ustawy
+z dnia 21 czerwca 1996 r. o szczególnych formach sprawowania nadzoru przez ministra właściwego do spraw wewnętrznych.
+
+§ 2. 1. Inspektor Biura Nadzoru Wewnętrznego, zwany dalej „inspektorem Biura”, na podstawie imiennego upoważnienia wystawionego przez Inspektora Nadzoru Wewnętrznego występuje do właściwych jednostek lub komórek organizacyjnych podmiotów zobowiązanych z pisemnym wnioskiem, który zawiera:
+
+oznaczenie sprawy;
+
+dane umożliwiające wyszukanie informacji;
+
+3)1) zakres przekazywanych informacji, o których mowa w art. 11t ust. 1 ustawy z dnia 21 czerwca 1996 r. o szczególnych
+formach sprawowania nadzoru przez ministra właściwego do spraw wewnętrznych;
+
+cel przekazania informacji.
+
+2. Do wniosku dołącza się kopię ważnego poświadczenia bezpieczeństwa dotyczącego uprawnień inspektora Biura do
+dostępu do informacji niejawnych do klauzuli co najmniej takiej, jaką są oznaczone dokumenty, które mają być mu udostępnione, a także kopię aktualnego zaświadczenia stwierdzającego odbycie szkolenia w zakresie ochrony informacji niejawnych.
+§ 3. 1. Podmioty zobowiązane, po otrzymaniu wniosku, przekazują informacje wskazane w tym wniosku i udokumentowane w aktach prowadzonych spraw operacyjno-rozpoznawczych, rejestrach lub zbiorach.
+2. Podmioty zobowiązane przekazują inspektorowi Biura niezwłocznie, na jego wniosek, informacje stanowiące uzupełnienie danych przekazanych wcześniej.
+3. Informacje, o których mowa w ust. 1 i 2, przekazują kierownicy jednostek albo komórek organizacyjnych właściwych
+w sprawach operacyjno-rozpoznawczych, prowadzenia zbiorów lub rejestrów albo upoważnione przez nich osoby.
+4. Informacje, o których mowa w ust. 1 i 2, przekazuje się na piśmie w postaci papierowej lub elektronicznej za pomocą
+systemów lub urządzeń teleinformatycznych.
+§ 4. Wzór imiennego upoważnienia udzielanego inspektorowi Biura do dostępu do informacji uzyskanych przez podmioty zobowiązane jest określony w załączniku do rozporządzenia.
+§ 5. Rozporządzenie wchodzi w życie z dniem ogłoszenia2).
+
+W brzmieniu ustalonym przez § 1 rozporządzenia Prezesa Rady Ministrów z dnia 24 lutego 2023 r. zmieniającego rozporządzenie
+w sprawie przekazywania Biuru Nadzoru Wewnętrznego informacji oraz wzoru imiennego upoważnienia inspektora Biura Nadzoru
+Wewnętrznego (Dz. U. poz. 392), które weszło w życie z dniem 16 marca 2023 r.
+Rozporządzenie zostało ogłoszone w dniu 31 stycznia 2018 r.
+
+Dziennik Ustaw
+
+Poz. 1888
+Załącznik
+do rozporządzenia
+Załącznik
+do rozporządzenia
+Prezesa
+Rady
+Ministrów Prezesa Rady Ministrów
+z dnia 29 stycznia 2018 r. (Dz. U. z 2023 r. poz. 1888)
+z dnia 29 stycznia 2018 r.
+(Dz. U. z 2023 r. poz. )
+
+WZÓRIMIENNEGO
+IMIENNEGO UPOWAŻNIENIA
+WZÓR
+UPOWAŻNIENIA
+
+........................................................
+(miejsce i data wystawienia)
+
+...................................................................
+(pieczęć Biura Nadzoru Wewnętrznego)
+
+UPOWAŻNIENIE NR ....
+Na podstawie art. 11t ust. 3 ustawy z dnia 21 czerwca 1996 r. o szczególnych formach
+sprawowania nadzoru przez ministra właściwego do spraw wewnętrznych (Dz. U. z 2022 r. poz. 2487,
+z późn. zm.)
+
+Upoważniam
+…..............................................................
+(imię i nazwisko inspektora
+Biura Nadzoru Wewnętrznego)
+
+....................................................................
+(nr legitymacji służbowej)
+
+do dostępu do informacji posiadanych przez
+........................................................................................................................................................
+(nazwa podmiotu zobowiązanego do przekazania informacji, o których mowa w art. 11t ust. 1 ustawy
+z dnia 21 czerwca 1996 r. o szczególnych formach sprawowania nadzoru przez
+ministra właściwego do spraw wewnętrznych)
+
+Upoważnienie jest ważne jedynie przy równoczesnym okazaniu przez
+Nadzoru Wewnętrznego legitymacji służbowej wraz z wkładką do tej legitymacji.
+
+inspektora
+
+Biura
+
+Ważność upoważnienia upływa z dniem ............................................. .
+.........................................................................
+(imienna pieczęć i czytelny podpis
+Inspektora Nadzoru Wewnętrznego)

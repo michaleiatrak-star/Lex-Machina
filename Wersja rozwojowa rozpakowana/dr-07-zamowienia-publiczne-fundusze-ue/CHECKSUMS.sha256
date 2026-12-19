@@ -2,7 +2,8 @@
 142b8b6570d109ebb2c781fe3f69cb93de79c1bc68e4bc99fb24c46fc9c8cb61  ./MAPA-AKTOW.md
 45e6b02208be6e21ef104eb7300b235a42772566bad58bc37b9920ec19c51479  ./MAPA-POKRYCIA.md
 1f31019a1365f4cda2e6f4849e64b29cd2e793be0f09a763518d451db6a7a2b5  ./PORTABILITY-MANIFEST.md
-8cca01e2b213e1feaae7577ba5f46287cd84846011fe2ace881508d6b8ca8e0a  ./SKILL.md
+a80c1b4895967f8309d91706e35d81ca69d77cf6d0bf5ae5c5addb877ac8f33a  ./SKILL.md
+c2c37855abc162f7a37453978b4a26ecdeba06b5b24bb80ecb76792dc4cdab15  ./WZORY-URZEDOWE.md
 d233400387309c7a87d8e09858b5dc021fd6eac8faf77bf09dc6e4c1432c35ca  ./agents/openai.yaml
 0cdb7990dea3ad89ead04743eeac2dc58c119fb0b8b4a01499a21237f155bc1a  ./assets/icon.svg
 b902b0fca83d0ea947815924977e1c6fd6ff4f84cf9f3cb6e55fddb7f62de49e  ./modules/mod-PZP-dzial-I-podstawy-wylaczenia-szacowanie.md
@@ -26,5 +27,5 @@ a3ca3b98708f4044aba31748bc4c5d7d68206bf38b52d888d6a917890d275410  ./modules/mod-
 a72126eb12f2b4afd40cc1905e4b5f0d1973f663694fd4548af16626051c8fb9  ./modules/mod-ustawa-arbitraz-mediacja.md
 bad5f224e0ad4b34b456f16ab10328dd830bad321759cac1e296cfe2fb5cb6ba  ./modules/mod-ustawa-dyscyplina-finansow-publicznych.md
 8180b8a58935b5ad87271126f715e54824e6a928a99a2bf7f7f55d6b959255a9  ./modules/mod-ustawa-fundusze-UE-pomoc-publiczna.md
-cfe63f435326e00cff4dc528633752e63efeccf018ed85752959cbe607d588e9  ./references/CHANGELOG.md
+35feaa03806a5121614bd0f3b498ba36b8dd70b2dee8ba4ec2ed1443ee67e224  ./references/CHANGELOG.md
 4925736ce9856044215d5b0986eda1a9e0d15a01926bb7fabcbdbadab36a6b59  ./references/HISTORIA-ZMIAN-PLIKOW.md

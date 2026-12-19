@@ -1,0 +1,413 @@
+ŹRÓDŁO: Dz.U. 2021 poz. 1733 (ELI DU/2021/1733) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2021/1733/text.pdf
+SHA-256 PDF: bf6d6dc521cef6a052aa7f6ff38fe08e1f409b79e08035d859061afb0acf5426
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2021/1733; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 22 września 2021 r.
+Poz. 1733
+ROZPORZĄDZENIE
+MINISTRA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI 1)
+z dnia 1 września 2021 r.
+w sprawie wzoru informacji o sprzedaży materiałów wybuchowych, broni palnej innej niż strzelecka broń palna,
+na posiadanie której jest wymagane pozwolenie, oraz strzeleckiej broni palnej i istotnych części
+Na podstawie art. 64 ustawy z dnia 13 czerwca 2019 r. o wykonywaniu działalności gospodarczej w zakresie wytwarzania i obrotu materiałami wybuchowymi, bronią, amunicją oraz wyrobami i technologią o przeznaczeniu wojskowym lub
+policyjnym (Dz. U. z 2020 r. poz. 1545 oraz z 2021 r. poz. 1329) zarządza się, co następuje:
+§ 1. Określa się następujące wzory:
+
+wzór informacji o sprzedaży materiałów wybuchowych, który jest określony w załączniku nr 1 do rozporządzenia;
+
+wzór informacji o sprzedaży broni palnej innej niż strzelecka broń palna, na posiadanie której jest wymagane pozwolenie, który jest określony w załączniku nr 2 do rozporządzenia;
+
+wzór informacji o sprzedaży strzeleckiej broni palnej i istotnych części, który jest określony w załączniku nr 3 do
+rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.2)
+Minister Spraw Wewnętrznych i Administracji: M. Kamiński
+
+Minister Spraw Wewnętrznych i Administracji kieruje działem administracji rządowej – sprawy wewnętrzne, na podstawie § 1 ust. 2
+pkt 2 rozporządzenia Prezesa Rady Ministrów z dnia 18 listopada 2019 r. w sprawie szczegółowego zakresu działania Ministra
+Spraw Wewnętrznych i Administracji (Dz. U. poz. 2264).
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Spraw Wewnętrznych i Administracji z dnia 14 sierpnia
+2019 r. w sprawie wzoru informacji o sprzedaży materiałów wybuchowych, broni palnej innej niż strzelecka broń palna, na posiadanie której jest wymagane pozwolenie oraz strzeleckiej broni palnej i istotnych części (Dz. U. poz. 1577), które zgodnie z art. 5 ustawy z dnia 24 czerwca 2021 r. o zmianie ustawy o wykonywaniu działalności gospodarczej w zakresie wytwarzania i obrotu materiałami wybuchowymi, bronią, amunicją oraz wyrobami i technologią o przeznaczeniu wojskowym lub policyjnym (Dz. U. poz. 1329)
+traci moc z dniem wejścia w życie niniejszego rozporządzenia.
+
+Dziennik Ustaw
+
+– 2 – Załączniki do rozporządzenia
+
+Poz. 1733
+
+Ministra Spraw Wewnętrznych i Administracji
+Załączniki do rozporządzenia Ministra Spraw Wewnętrznych
+z dnia 1 września
+2021z r.dnia
+(poz.
+...) 2021 r. (poz. 1733)
+i Administracji
+1 września
+Załącznik
+nr 1 nr 1
+Załącznik
+
+WZÓR
+WZÓR
+INFORMACJA O SPRZEDAŻY MATERIAŁÓW WYBUCHOWYCH
+
+DANE SPRZEDAWCY:
+....................................................................................
+…………………………………………………................................
+………………………………………………………………………………..
+(imię i nazwisko / firma lub nazwa)
+
+…………..................................................................
+(miejscowość i data sporządzenia informacji)
+
+ADRESAT INFORMACJI: …………..................................................................
+
+....................................................................................
+………………………………………………………………………………..
+………………………………………………………………………………..
+
+…………..................................................................
+…………..................................................................
+
+(adres miejsca stałego pobytu / adres siedziby)
+
+…………..................................................................
+
+....................................................................................
+(numer koncesji)
+
+....................................................................................
+(numer identyfikacji podatkowej NIP)
+
+DATA I MIEJSCE SPRZEDAŻY:
+…………..................................................................
+
+DANE NABYWCY:
+....................................................................................
+…………………………………………………................................
+………………………………………………………………………………..
+
+…………..................................................................
+…………..................................................................
+
+(imię i nazwisko / firma lub nazwa)
+
+....................................................................................
+………………………………………………………………………………..
+………………………………………………………………………………..
+(adres miejsca stałego pobytu / adres siedziby)
+
+....................................................................................
+(numer koncesji – jeżeli dotyczy)
+
+....................................................................................
+
+(numer identyfikacji podatkowej NIP – nabywcy innego niż osoba
+fizyczna)
+
+………………………………………………………………………………..
+....................................................................................
+……………………………………………………………………………….
+
+(numer identyfikacji podatkowej NIP albo numer PESEL, a jeżeli nie
+został nadany – nazwa, seria i numer dokumentu tożsamości oraz
+organ, który wydał dokument tożsamości – w przypadku gdy
+nabywcą jest osoba fizyczna)
+
+………………………………………………………………………………..
+....................................................................................
+....................................................................................
+
+(nazwa, data, numer i oznaczenie wystawcy dokumentu
+uprawniającego do nabycia materiałów wybuchowych)
+
+DANE OSOBY UPOWAŻNIONEJ DO ODBIORU MATERIAŁÓW
+WYBUCHOWYCH:
+………………………………………………………………………………………………………
+(imię i nazwisko)
+
+………………………………………………………………………………………………………
+...........................................................................................................
+(nazwa, seria i numer dokumentu tożsamości oraz oznaczenie organu, który wydał
+dokument tożsamości)
+
+………………………………………………………………………………………………………
+...........................................................................................................
+...........................................................................................................
+(nazwa, data, numer i oznaczenie wystawcy dokumentu uprawniającego do odbioru
+materiałów wybuchowych)
+
+Dziennik Ustaw
+
+Poz. 1733
+
+WYKAZ SPRZEDANYCH MATERIAŁÓW WYBUCHOWYCH
+
+NAZWA HANDLOWA MATERIAŁU
+WYBUCHOWEGO
+
+OZNACZENIE
+PRODUCENTA
+
+NUMER PARTII
+
+PRODUKCJI
+
+ILOŚĆ
+(MASA)
+
+DODATKOWE OZNACZENIA
+FABRYCZNE STOSOWANE
+PRZEZ PRODUCENTA
+
+Dziennik Ustaw
+
+Załącznik nrPoz.
+2 1733
+Załącznik nr 2
+
+WZÓR
+WZÓR
+INFORMACJA O SPRZEDAŻY BRONI PALNEJ INNEJ NIŻ STRZELECKA BROŃ PALNA, NA POSIADANIE KTÓREJ JEST WYMAGANE
+POZWOLENIE
+
+DANE SPRZEDAWCY:
+.......................................................................................
+…………………………………………………...................................
+…………………………………………………………………………………..
+(imię i nazwisko / firma lub nazwa)
+
+…………...........................................................................
+(miejscowość i data sporządzenia informacji)
+
+ADRESAT INFORMACJI:
+
+.......................................................................................
+……………………………………………………………………………………
+……………………………………………………………………………………
+
+.…………..................................................................
+…………..................................................................
+…………..................................................................
+
+(adres miejsca stałego pobytu / adres siedziby)
+
+…………..................................................................
+
+.......................................................................................
+(numer koncesji)
+
+.......................................................................................
+(numer identyfikacji podatkowej NIP)
+
+DATA I MIEJSCE SPRZEDAŻY:
+
+DANE NABYWCY:
+
+……………………………………………………………………..
+
+.......................................................................................
+…………………………………………………...................................
+…………………………………………………………………………………..
+
+……………………………………………………………………..
+
+(imię i nazwisko / firma lub nazwa)
+
+……………………………………………………………………..
+
+.......................................................................................
+…………………………………………………………………………………..
+DANE OSOBY UPOWAŻNIONEJ DO ODBIORU BRONI:
+…………………………………………………………………………………..
+(adres miejsca stałego pobytu / adres siedziby)
+…………………………………………………………………………………………………………
+.......................................................................................
+(numer koncesji – jeżeli dotyczy)
+
+.......................................................................................
+
+(numer identyfikacji podatkowej NIP – nabywcy innego niż osoba
+fizyczna)
+
+……………………………………………………………………………………
+.......................................................................................
+……………………………………………………………………………………
+
+(numer identyfikacji podatkowej NIP albo numer PESEL, a jeżeli nie
+został nadany – nazwa, seria i numer dokumentu tożsamości oraz
+organ, który wydał dokument tożsamości – w przypadku gdy nabywcą
+jest osoba fizyczna)
+
+……………………………………………………………………………………
+.......................................................................................
+.......................................................................................
+(nazwa, data, numer i oznaczenie
+uprawniającego do nabycia broni palnej)
+
+wystawcy
+
+dokumentu
+
+(imię i nazwisko)
+
+…………………………………………………………………………………………………………
+.............................................................................................................
+.............................................................................................................
+(nazwa, seria i numer dokumentu tożsamości oraz oznaczenie organu, który wydał
+dokument tożsamości)
+
+………………………………………………………………………………………………………...
+.............................................................................................................
+.............................................................................................................
+(nazwa, data, numer i oznaczenie wystawcy dokumentu uprawniającego do odbioru
+broni palnej)
+
+Dziennik Ustaw
+
+Poz. 1733
+
+WYKAZ SPRZEDANEJ BRONI PALNEJ INNEJ NIŻ STRZELECKA BROŃ PALNA, NA POSIADANIE KTÓREJ JEST WYMAGANE POZWOLENIE
+(oddzielnie dla każdego typu broni)
+
+OZNAKOWANIE
+
+PAŃSTWO WYTWORZENIA∗
+
+KALIBER
+
+MARKA
+
+Rozporządzenie Komisji (UE) nr 1106/2012 z dnia 27 listopada 2012 r. w sprawie wykonania rozporządzenia Parlamentu Europejskiego i Rady (WE)
+nr 471/2009 w sprawie statystyk Wspólnoty dotyczących handlu zagranicznego z państwami trzecimi, w odniesieniu do aktualizacji nazewnictwa państw
+i terytoriów (Dz. Urz. UE L z 28.11.2012).
+
+Dziennik Ustaw
+
+Załącznik nrPoz.
+3 1733
+
+Załącznik nr 3
+
+WZÓR
+WZÓR
+INFORMACJA O SPRZEDAŻY STRZELECKIEJ BRONI PALNEJ I ISTOTNYCH CZĘŚCI
+
+DANE SPRZEDAWCY:
+..................................................................................
+…………………………………………………..............................
+………………………………………………………………………………
+(imię i nazwisko / firma lub nazwa)
+
+…………..................................................................................
+(miejscowość i data sporządzenia informacji)
+
+ADRESAT INFORMACJI:
+
+..................................................................................
+………………………………………………………………………………
+………………………………………………………………………………
+
+…………..........................................................................
+………….........................................................................
+………….........................................................................
+
+(adres miejsca stałego pobytu / adres siedziby)
+
+………….........................................................................
+
+..................................................................................
+(numer koncesji)
+
+..................................................................................
+(numer identyfikacji podatkowej NIP)
+
+DATA I MIEJSCE SPRZEDAŻY:
+
+DANE NABYWCY:
+
+…………………………………………………………………………
+
+..................................................................................
+…………………………………………………..............................
+………………………………………………………………………………
+
+…………………………………………………………………………
+…………………………………………………………………………
+
+(imię i nazwisko / firma lub nazwa)
+
+..................................................................................
+………………………………………………………………………………
+………………………………………………………………………………
+(adres miejsca stałego pobytu / adres siedziby)
+
+..................................................................................
+(numer koncesji – jeżeli dotyczy)
+
+..................................................................................
+
+(numer identyfikacji podatkowej NIP – nabywcy innego niż osoba
+fizyczna)
+
+………………………………………………………………………………
+..................................................................................
+………………………………………………………………………………
+(numer identyfikacji podatkowej NIP albo numer PESEL, a jeżeli
+nie został nadany – nazwa, seria i numer dokumentu tożsamości
+oraz organ, który wydał dokument tożsamości – w przypadku gdy
+nabywcą jest osoba fizyczna)
+
+………………………………………………………………………………
+..................................................................................
+..................................................................................
+(nazwa, data, numer i oznaczenie wystawcy dokumentu
+uprawniającego do nabycia strzeleckiej broni palnej lub istotnych
+części)
+
+DANE OSOBY UPOWAŻNIONEJ DO ODBIORU STRZELECKIEJ
+BRONI PALNEJ LUB ISTOTNYCH CZĘŚCI:
+………………………………………………………………………………………………………...
+(imię i nazwisko)
+
+………………………………………………………………………………………………………...
+………………………………………………………………………………………………………...
+(nazwa, seria i numer dowodu tożsamości oraz oznaczenie organu, który wydał
+dokument tożsamości)
+
+………………………………………………………………………………………………………...
+………………………………………………………………………………………………………...
+………………………………………………………………………………………………………...
+(nazwa, data, numer i oznaczenie wystawcy dokumentu uprawniającego do odbioru
+strzeleckiej broni palnej lub istotnych części)
+
+Dziennik Ustaw
+
+Poz. 1733
+
+WYKAZ SPRZEDANEJ STRZELECKIEJ BRONI PALNEJ I ISTOTNYCH CZĘŚCI
+
+OZNAKOWANIE BRONI /
+ISTOTNYCH CZĘŚCI∗
+
+OKREŚLENIE ISTOTNYCH
+CZĘŚCI∗ ∗
+
+KALIBER
+
+MARKA
+
+KATEGORIA /
+PODKATEGORIA / TYP∗ ∗∗
+
+W przypadku sprzedaży broni oprócz oznakowania broni należy wpisać oznakowanie istotnych części umieszczonych w broni, jeżeli jest inne od
+oznakowania na szkielecie lub komorze zamkowej broni.
+Istotne części zostały określone w art. 3 ust. 1 pkt 4 ustawy z dnia 13 czerwca 2019 r. o wykonywaniu działalności gospodarczej w zakresie wytwarzania
+i obrotu materiałami wybuchowymi, bronią, amunicją oraz wyrobami i technologią o przeznaczeniu wojskowym lub policyjnym (Dz. U. z 2020 r. poz. 1545
+oraz z 2021 r. poz. 1329).
+Kategorie i podkategorie broni są określone w załączniku do ustawy z dnia 13 czerwca 2019 r. o wykonywaniu działalności gospodarczej w zakresie
+wytwarzania i obrotu materiałami wybuchowymi, bronią, amunicją oraz wyrobami i technologią o przeznaczeniu wojskowym lub policyjnym.

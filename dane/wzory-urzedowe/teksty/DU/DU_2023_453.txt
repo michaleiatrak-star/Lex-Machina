@@ -1,0 +1,333 @@
+ŹRÓDŁO: Dz.U. 2023 poz. 453 (ELI DU/2023/453) - tekst jednolity; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2023/453/text.pdf
+SHA-256 PDF: 88a08a7917731ccccc37a10d7f325aae70eabce5bc85bd855395b580e85439a7
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2023/453; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 9 marca 2023 r.
+Poz. 453
+OBWIESZCZENIE
+MINISTRA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI 1)
+z dnia 17 lutego 2023 r.
+w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Administracji i Cyfryzacji w sprawie wzorów
+informacji przekazywanych przez wójta (burmistrza, prezydenta miasta) i wojewodę, trybu zwrotu części
+wydatków gmin wykonanych w ramach funduszu sołeckiego oraz wzoru wniosku o ten zwrot
+1. Na podstawie art. 16 ust. 3 ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych
+aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst rozporządzenia Ministra Administracji i Cyfryzacji z dnia 8 lipca 2014 r. w sprawie wzorów informacji przekazywanych przez
+wójta (burmistrza, prezydenta miasta) i wojewodę, trybu zwrotu części wydatków gmin wykonanych w ramach funduszu
+sołeckiego oraz wzoru wniosku o ten zwrot (Dz. U. poz. 916), z uwzględnieniem zmiany wprowadzonej rozporządzeniem
+Ministra Administracji i Cyfryzacji z dnia 20 sierpnia 2015 r. zmieniającym rozporządzenie w sprawie wzorów informacji
+przekazywanych przez wójta (burmistrza, prezydenta miasta) i wojewodę, trybu zwrotu części wydatków gmin wykonanych w ramach funduszu sołeckiego oraz wzoru wniosku o ten zwrot (Dz. U. poz. 1389).
+2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity rozporządzenia nie obejmuje § 2 rozporządzenia
+Ministra Administracji i Cyfryzacji z dnia 20 sierpnia 2015 r. zmieniającego rozporządzenie w sprawie wzorów informacji
+przekazywanych przez wójta (burmistrza, prezydenta miasta) i wojewodę, trybu zwrotu części wydatków gmin wykonanych w ramach funduszu sołeckiego oraz wzoru wniosku o ten zwrot (Dz. U. poz. 1389), który stanowi:
+„§ 2. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.”.
+Minister Spraw Wewnętrznych i Administracji: wz. P. Szefernaker
+
+Minister Spraw Wewnętrznych i Administracji kieruje działem administracji rządowej – administracja publiczna, na podstawie § 1
+ust. 2 pkt 1 rozporządzenia Prezesa Rady Ministrów z dnia 18 listopada 2019 r. w sprawie szczegółowego zakresu działania Ministra
+Spraw Wewnętrznych i Administracji (Dz. U. poz. 2264).
+
+Dziennik Ustaw
+
+– 2 –
+
+Poz. 453
+Załącznik do obwieszczenia Ministra Spraw Wewnętrznych
+i Administracji z dnia 17 lutego 2023 r. (Dz. U. poz. 453)
+
+ROZPORZĄDZENIE
+MINISTRA ADMINISTRACJI I CYFRYZACJI 1)
+z dnia 8 lipca 2014 r.
+w sprawie wzorów informacji przekazywanych przez wójta (burmistrza, prezydenta miasta) i wojewodę,
+trybu zwrotu części wydatków gmin wykonanych w ramach funduszu sołeckiego oraz wzoru wniosku o ten zwrot
+Na podstawie art. 3 ust. 12 ustawy z dnia 21 lutego 2014 r. o funduszu sołeckim (Dz. U. poz. 301) zarządza się, co następuje:
+§ 1. Rozporządzenie określa:
+
+wzór informacji o wysokości środków przypadających na dane sołectwa oraz o wysokości kwoty bazowej (Kb) przekazywanej właściwemu wojewodzie przez wójta (burmistrza, prezydenta miasta) w roku poprzedzającym rok budżetowy;
+
+wzór informacji zbiorczej o wysokości środków funduszu sołeckiego w gminach oraz o wysokości kwoty bazowej
+(Kb) w poszczególnych gminach przekazywanej przez wojewodę ministrowi właściwemu do spraw administracji publicznej w roku poprzedzającym rok budżetowy;
+
+tryb zwrotu z budżetu państwa części wydatków gmin wykonanych w ramach funduszu sołeckiego, zwanych dalej
+„wydatkami”;
+
+wzór wniosku o zwrot z budżetu państwa części wydatków, zwany dalej „wnioskiem”.
+§ 2. Wzór informacji, o której mowa w § 1 pkt 1, jest określony w załączniku nr 1 do rozporządzenia.
+§ 3. Wzór informacji, o której mowa w § 1 pkt 2, jest określony w załączniku nr 2 do rozporządzenia.
+
+§ 4. 1. Zwrot części wydatków następuje na wniosek wójta (burmistrza, prezydenta miasta) przesłany w postaci elektronicznej.
+2. Wójt (burmistrz, prezydent miasta) przesyła wniosek właściwemu wojewodzie w terminie do dnia 31 maja roku następującego po roku, w którym dokonano wydatków.
+3. We wniosku wójt (burmistrz, prezydent miasta) wykazuje wykonane wydatki według stanu na dzień 31 grudnia roku,
+za który jest przesyłany wniosek.
+4. Właściwy wojewoda sprawdza prawidłowość wniosku pod względem rachunkowym oraz formalnym.
+5. W przypadku stwierdzenia we wniosku braków lub błędów właściwy wojewoda wzywa wójta (burmistrza, prezydenta miasta) do ich usunięcia w terminie 7 dni od dnia doręczenia wezwania. Wezwanie jest przesyłane w postaci papierowej
+lub elektronicznej. W przypadku nieusunięcia braków lub błędów w tym terminie wniosek pozostawia się bez rozpatrzenia.
+6. Zwrot wydatków następuje na rachunek budżetu gminy w terminie do dnia 31 sierpnia roku następującego po roku,
+w którym dokonano wydatków.
+7. Wzór wniosku, o którym mowa w § 1 pkt 4, jest określony w załączniku nr 3 do rozporządzenia.
+§ 5. Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia2), z wyjątkiem § 4, który wchodzi w życie z dniem 1 stycznia 2015 r.3)
+
+Obecnie działem administracji rządowej – administracja publiczna kieruje Minister Spraw Wewnętrznych i Administracji, na podstawie § 1 ust. 2 pkt 1 rozporządzenia Prezesa Rady Ministrów z dnia 18 listopada 2019 r. w sprawie szczegółowego zakresu działania
+Ministra Spraw Wewnętrznych i Administracji (Dz. U. poz. 2264).
+Rozporządzenie zostało ogłoszone w dniu 10 lipca 2014 r.
+Rozporządzenie w zakresie trybu zwrotu części wydatków gmin wykonanych w ramach funduszu sołeckiego było poprzedzone rozporządzeniem Ministra Finansów z dnia 25 stycznia 2010 r. w sprawie trybu zwrotu części wydatków gmin wykonanych w ramach
+funduszu sołeckiego (Dz. U. poz. 106), które na podstawie art. 9 ustawy z dnia 21 lutego 2014 r. o funduszu sołeckim w 2014 r.
+miało zastosowanie do zwrotu części wydatków wykonanych w ramach funduszu sołeckiego w 2013 r.
+
+Liczba mieszkańców danego
+sołectwa (Lm) (4)
+
+Wysokość środków przypadających na dane sołectwo
+
+W brzmieniu ustalonym przez § 1 rozporządzenia Ministra Administracji i Cyfryzacji z dnia 20 sierpnia 2015 r. zmieniającego rozporządzenie w sprawie wzorów informacji
+przekazywanych przez wójta (burmistrza, prezydenta miasta) i wojewodę, trybu zwrotu części wydatków gmin wykonanych w ramach funduszu sołeckiego oraz wzoru
+wniosku o ten zwrot (Dz. U. poz. 1389), które weszło w życie z dniem 30 września 2015 r.
+
+Łącznie
+
+Nazwa sołectwa
+
+Dziennik Ustaw
+
+Adresat
+
+Liczba mieszkańców gminy (3)
+
+Wykonane dochody bieżące (2)
+
+Wysokość Kb (1)
+
+Rok budżetowy
+
+TERYT
+
+Nazwa gminy
+
+Informacja o wysokości środków przypadających na dane sołectwa oraz o wysokości kwoty bazowej (Kb) przekazywanej właściwemu
+wojewodzie przez wójta (burmistrza, prezydenta miasta) w roku poprzedzającym rok budżetowy
+
+WZÓR
+WZÓR
+
+ZałącznikZałącznik
+nr 14) nr 1
+
+Załączniki
+rozporządzenia
+Ministra
+Administracji
+i Cyfryzacji
+z dnia
+8 lipca
+2014 r.
+Załączniki
+do rozporządzenia
+Ministra
+Administracji
+i Cyfryzacji
+z dnia 8r.lipca
+2014
+r. (Dz. U. z 2023 r. poz. 453)
+(Dz. U. z 2023
+poz.
+
+– 3 –
+Poz. 453
+
+Wysokość Kb
+
+(wójt/burmistrz/prezydent miasta)
+
+………………………………………………
+
+Liczba
+Liczba mieszkańców mieszkańców
+sołectw (5)
+gminy (3)
+Wysokość funduszu
+
+(5) Liczba mieszkańców sołectw według stanu na dzień 30 czerwca roku poprzedzającego rok budżetowy, określona na podstawie prowadzonego przez gminę rejestru
+mieszkańców, o którym mowa w przepisach o ewidencji ludności.
+
+(4) Lm - liczba mieszkańców sołectwa według stanu na dzień 30 czerwca roku poprzedzającego rok budżetowy, określona na podstawie prowadzonego przez gminę rejestru
+mieszkańców, o którym mowa w przepisach o ewidencji ludności.
+
+(3) Liczba mieszkańców zamieszkałych na obszarze danej gminy, według stanu na dzień 31 grudnia roku poprzedzającego rok budżetowy o dwa lata, ustalona przez Prezesa
+Głównego Urzędu Statystycznego.
+
+(2) Wykonane dochody bieżące gminy, o których mowa w ustawie o finansach publicznych, za rok poprzedzający rok budżetowy o dwa lata.
+
+Dziennik Ustaw
+
+(1) Kb - kwota bazowa obliczona jako iloraz wykonanych dochodów bieżących danej gminy, o których mowa w przepisach o finansach publicznych, za rok poprzedzający rok
+budżetowy o dwa lata oraz liczby mieszkańców zamieszkałych na obszarze danej gminy, według stanu na dzień 31 grudnia roku poprzedzającego rok budżetowy o dwa lata,
+ustalonej przez Prezesa Głównego Urzędu Statystycznego.
+
+(imię i nazwisko, numer telefonu
+osoby przygotowującej informację)
+
+………………………………………………
+
+(rok, m-c, dzień)
+
+(główny księgowy/skarbnik)
+
+TERYT
+
+………………………
+
+Typ gminy
+
+Liczba sołectw w gminie, które
+będą realizować wydatki
+w ramach funduszu sołeckiego
+
+………………………………………………
+
+Nazwa gminy
+
+Podsumowanie
+
+– 4 –
+Poz. 453
+
+Typ gminy
+
+TERYT
+
+(nr telefonu)
+
+……….…………
+
+(imię i nazwisko osoby
+przygotowującej informację)
+
+…………………………………
+
+Nazwa gminy
+
+(rok, m-c, dzień)
+
+…………………………
+
+Łącznie
+
+(wojewoda)
+
+Liczba
+mieszkańców
+sołectw
+
+………………………
+
+Liczba sołectw w gminie, które
+będą realizować wydatki
+w ramach funduszu sołeckiego
+
+Liczba
+mieszkańców
+gminy
+
+Wysokość Kb (1)
+
+Wysokość funduszu
+
+Dziennik Ustaw
+– 5 –
+
+(1) Kb – kwota bazowa obliczona jako iloraz wykonanych dochodów bieżących danej gminy, o których mowa w przepisach o finansach publicznych, za rok poprzedzający rok budżetowy o dwa
+lata oraz liczby mieszkańców zamieszkałych na obszarze danej gminy, według stanu na dzień 31 grudnia roku poprzedzającego rok budżetowy o dwa lata, ustalonej przez Prezesa Głównego
+Urzędu Statystycznego.
+
+Szczegółowy wykaz
+
+Nazwa województwa
+TERYT
+Rok budżetowy
+Adresat
+
+Informacja zbiorcza o wysokości środków funduszu sołeckiego w gminach oraz o wysokości kwoty bazowej (Kb) w poszczególnych
+gminach przekazywanej przez wojewodę ministrowi właściwemu do spraw administracji publicznej w roku poprzedzającym
+rok budżetowy
+
+WZÓR
+WZÓR
+
+Załącznik
+nr 2 nr 2
+Załącznik
+
+Poz. 453
+
+Dziennik Ustaw
+
+– 6 –
+
+Poz. 453
+
+Załącznik
+nr 3 nr 3
+Załącznik
+WZÓR
+WZÓR
+WNIOSEK O ZWROT Z BUDŻETU PAŃSTWA
+CZĘŚCI WYDATKÓW GMIN W RAMACH FUNDUSZU SOŁECKIEGO
+Nazwa gminy
+TERYT
+Wysokość Kb
+
+Wysokość Kbk
+
+za rok ....................
+Adresat:
+WOJEWODA ...........................
+
+............ zł
+............ zł
+
+Kwota wydatków wykonanych w ramach funduszu sołeckiego według stanu na dzień ............ zł
+31 grudnia roku, za który jest składany wniosek, nie wyższa niż kwota środków przypadających
+na sołectwa obliczona na podstawie art. 3 ust. 1 ustawy z dnia 21 lutego 2014 r.
+o funduszu sołeckim (Dz. U. poz. 301)
+Wysokość zwrotu obliczona zgodnie z art. 3 ust. 8 ustawy z dnia 21 lutego 2014 r.
+o funduszu sołeckim jako procent wykonanych wydatków w ramach funduszu sołeckiego
+
+Kb < Kbk
+
+Kb ≥ Kbk i Kb ≤ 1,2 Kbk
+
+40 %
+30 %
+
+Kb > 1,2 Kbk i Kb ≤ 2,0 Kbk 20 % *)
+
+Kwota zwrotu z tytułu wydatków wykonanych w ramach funduszu sołeckiego (kwotę z lit. C
+należy pomnożyć przez liczbę z lit. D)
+
+............ zł
+
+Niepotrzebne skreślić.
+
+............................................
+(główny księgowy/skarbnik)
+
+.............................
+(rok, mies., dzień)
+
+...................................................
+(wójt/burmistrz/prezydent miasta)
+
+.....................................
+(nr telefonu)
+
+Należy wpisać kwotę bazową (Kb) obliczoną jako iloraz wykonanych dochodów bieżących danej gminy, o których mowa
+
+w przepisach o finansach publicznych, za rok poprzedzający rok budżetowy o dwa lata oraz liczby mieszkańców
+zamieszkałych na obszarze danej gminy, według stanu na dzień 31 grudnia roku poprzedzającego rok budżetowy o dwa lata,
+ustalonej przez Prezesa Głównego Urzędu Statystycznego.
+
+Należy wpisać średnią kwotę bazową w kraju (Kbk) obliczoną na dany rok przez ministra właściwego do spraw finansów
+publicznych i podaną do wiadomości w Biuletynie Informacji Publicznej.

@@ -1,0 +1,274 @@
+ŹRÓDŁO: Dz.U. 2003 poz. 257 (ELI DU/2003/257) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2003/257/text.pdf
+SHA-256 PDF: 677cc28405f0e09207644f3448aaa1abcbf6133a5c47a76aab18f36ac384e5cc
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2003/257; wzory_urzedowe.py sprawdz --online)
+
+Dziennik Ustaw Nr 31
+
+— 2047 —
+
+7. OkreÊlenie rocznej stawki op∏aty za zarzàdzanie
+Êrodkami FRD, wyra˝onej procentowo, pobieranej przez
+uprawniony podmiot zewn´trzny, z tym ˝e Êrodki FRD
+sà obcià˝one tylko jednà op∏atà stanowiàcà wynagrodzenie uprawnionego podmiotu zewn´trznego za powierzenie w zarzàdzanie Êrodków FRD. FRD nie ponosi
+˝adnych dodatkowych kosztów zwiàzanych z powierzeniem w zarzàdzanie, a uprawniony podmiot zewn´trzny
+pokrywa z niej wszelkie koszty zwiàzane z zarzàdzaniem
+Êrodkami FRD ponoszone przez uprawniony podmiot
+zewn´trzny, w tym na rzecz podmiotów trzecich.
+8. OkreÊlenie op∏aty stanowiàcej wynagrodzenie
+uprawnionego podmiotu zewn´trznego w dniu wyceny wartoÊci Êrodków FRD, z tym ˝e op∏ata ta jest naliczana nie rzadziej ni˝ raz w miesiàcu, wed∏ug nast´pujàcego wzoru:
+On = Wn–1 · r · m/365
+gdzie znaczenie poszczególnych symboli jest nast´pujàce:
+On — op∏ata zwiàzana z powierzeniem w zarzàdzanie Êrodków FRD naliczana podczas
+n-tej wyceny tych Êrodków,
+Wn–1 — wartoÊç Êrodków FRD przekazana w zarzàdzanie podmiotowi do dnia (n–1) wyceny
+skorygowana zmianà wartoÊci Êrodków do
+dnia n-tej wyceny w∏àcznie,
+— roczna stawka op∏aty wyra˝ona procentowo,
+— iloÊç dni od dnia (n–1) wyceny do dnia n-tej
+wyceny w∏àcznie (nie w∏àczajàc dnia, w którym dokonana zosta∏a (n–1) wycena).
+
+Poz. 256 i 257
+
+JeÊli wycena wartoÊci Êrodków FRD jest dokonywana cz´Êciej ni˝ raz w miesiàcu, op∏ata pobierana
+jest raz w miesiàcu, jako suma op∏at On naliczonych w danym miesiàcu.
+9. OkreÊlenie ograniczeƒ w zakresie dzia∏alnoÊci
+uprawnionego podmiotu zewn´trznego, powodujàcych obowiàzek uzyskania na okreÊlone dzia∏ania pisemnej zgody organów FRD.
+10. OkreÊlenie okolicznoÊci i terminów, w których
+uprawniony podmiot zewn´trzny lub FRD mogà wypowiedzieç umow´, oraz okreÊlenie zwiàzanych z tym
+praw i obowiàzków stron.
+11. OkreÊlenie okolicznoÊci, za które ponosi odpowiedzialnoÊç uprawniony podmiot zewn´trzny, okolicznoÊci, za które uprawniony podmiot zewn´trzny nie odpowiada, oraz kar umownych za naruszenie postanowieƒ umowy przez uprawniony podmiot zewn´trzny.
+12. Postanowienia koƒcowe, w których nale˝y okreÊliç:
+1) sposób i form´ zmiany umowy;
+2) sposoby i form´ zawiadomieƒ pochodzàcych od
+uprawnionego podmiotu zewn´trznego;
+3) przepisy, które b´dà obowiàzywa∏y w zakresie nieuregulowanym postanowieniami umowy;
+4) klauzul´ arbitra˝owà dotyczàcà rozstrzygania sporów mi´dzy stronami umowy.
+13. Podpisy stron umowy oraz liczba sporzàdzonych egzemplarzy umowy.
+
+ROZPORZÑDZENIE MINISTRA GOSPODARKI, PRACY I POLITYKI SPO¸ECZNEJ1)
+z dnia 30 stycznia 2003 r.
+w sprawie uznawania wzorców jednostek miar za paƒstwowe wzorce jednostek miar
+Na podstawie art. 7 ustawy z dnia 11 maja 2001 r.
+— Prawo o miarach (Dz. U. Nr 63, poz. 636 i Nr 154,
+poz. 1800 oraz z 2002 r. Nr 155, poz. 1286 i Nr 166,
+poz. 1360) zarzàdza si´, co nast´puje:
+Rozdzia∏ 1
+Przepisy ogólne
+§ 1. Rozporzàdzenie okreÊla:
+1) warunki i tryb uznawania wzorców jednostek miar
+za paƒstwowe wzorce jednostek miar;
+
+2) niezb´dnà dokumentacj´ paƒstwowych wzorców
+jednostek miar.
+§ 2. Ilekroç w rozporzàdzeniu jest mowa o „hierarchicznym uk∏adzie sprawdzaƒ”, nale˝y przez to rozumieç nieprzerwany ∏aƒcuch porównaƒ wzorców jednostki miary wed∏ug ich dok∏adnoÊci odnoszàcych si´
+do paƒstwowego wzorca jednostki miary, uwzgl´dniajàcy powiàzanie wzorca z mi´dzynarodowymi wzorcami jednostek miar lub wzorcami w innych krajach,
+przedstawiony w formie dokumentu sk∏adajàcego si´
+z cz´Êci graficznej i opisowej.
+Rozdzia∏ 2
+
+———————
+1) Minister Gospodarki, Pracy i Polityki Spo∏ecznej kieruje
+
+dzia∏em administracji rzàdowej — gospodarka, na podstawie § 1 ust. 2 pkt 1 rozporzàdzenia Prezesa Rady Ministrów
+z dnia 7 stycznia 2003 r. w sprawie szczegó∏owego zakresu
+dzia∏ania Ministra Gospodarki, Pracy i Polityki Spo∏ecznej
+(Dz. U. Nr 1, poz. 5).
+
+Warunki i tryb uznawania wzorców jednostek miar
+za paƒstwowe wzorce jednostek miar
+§ 3. Za paƒstwowe wzorce jednostek miar, zwane
+dalej „wzorcami paƒstwowymi”, uznawane sà wzorce
+legalnych jednostek miar, dla jednostek miar:
+
+Dziennik Ustaw Nr 31
+
+— 2048 —
+
+1) podstawowych;
+2) pochodnych — w dziedzinach, w których sà stosowane przyrzàdy pomiarowe podlegajàce prawnej
+kontroli metrologicznej.
+§ 4. Warunkami uznania wzorca jednostki miary za
+wzorzec paƒstwowy sà:
+1) zapewnienie powszechnego dost´pu do wzorca
+paƒstwowego, dla realizacji hierarchicznego uk∏adu sprawdzaƒ;
+2) ponoszenie kosztów utrzymywania i modernizacji
+wzorca paƒstwowego, w tym kosztów powiàzania
+z wzorcami mi´dzynarodowymi i wzorcami w innych krajach.
+§ 5. 1. Wzorzec jednostki miary uznawany jest za
+wzorzec paƒstwowy przez Prezesa G∏ównego Urz´du
+Miar, zwanego dalej „Prezesem”:
+1) z w∏asnej inicjatywy, w odniesieniu do wzorców
+paƒstwowych przechowywanych i stosowanych
+w G∏ównym Urz´dzie Miar, zwanym dalej „Urz´dem”;
+2) na wniosek kierownika jednostki organizacyjnej lub
+laboratorium spoza administracji miar, w odniesieniu do wzorców paƒstwowych przechowywanych
+i stosowanych w jednostce organizacyjnej poza
+Urz´dem, zwanego dalej „wnioskodawcà”.
+2. Wniosek, o którym mowa w ust. 1 pkt 2, zawiera:
+
+Poz. 257
+
+4) dokumenty okreÊlajàce sposób:
+a) przechowywania i stosowania wzorca paƒstwowego;
+b) prowadzenia dokumentacji wzorca paƒstwowego, a w szczególnoÊci:
+— sposób dokonywania i ewidencjonowania
+zmian zapisów w dokumentacji wzorca paƒstwowego,
+— tryb uzgadniania powy˝szych zmian z Urz´dem,
+— zasady przekazywania dokumentacji do
+Urz´du.
+§ 7. W przypadku braków we wniosku Prezes wzywa wnioskodawc´ do jego uzupe∏nienia, wyznaczajàc
+termin nie krótszy ni˝ 14 dni.
+Rozdzia∏ 3
+Dokumentacja wzorców paƒstwowych
+§ 8. Dokumentacj´ wzorca paƒstwowego stanowi
+Êwiadectwo wzorca paƒstwowego z za∏àcznikami, którymi sà:
+1) ksi´ga wzorca paƒstwowego;
+2) hierarchiczny uk∏ad sprawdzaƒ;
+3) dokumentacja techniczna;
+4) instrukcja obs∏ugi.
+
+1) nazw´, form´ organizacyjnà dzia∏alnoÊci i siedzib´
+wnioskodawcy;
+
+§ 9. 1. Âwiadectwo wzorca paƒstwowego zawiera
+w szczególnoÊci:
+
+2) okreÊlenie wzorca jednostki miary, który ma byç
+uznany za wzorzec paƒstwowy;
+
+1) wskazanie decyzji Prezesa uznajàcej dany wzorzec
+jednostki miary za wzorzec paƒstwowy;
+
+3) wskazanie osoby odpowiedzialnej za wzorzec paƒstwowy, której powierzono nadzór nad utrzymywaniem i udost´pnianiem wzorca, zwanej dalej „osobà odpowiedzialnà”;
+
+2) nazw´ i dane identyfikacyjne uznanego wzorca
+paƒstwowego;
+
+4) wskazanie opiekuna wzorca paƒstwowego, prowadzàcego prace badawcze zwiàzane z wzorcem paƒstwowym, któremu powierzono jego stosowanie,
+przechowywanie i konserwacj´ oraz prowadzenie
+dokumentacji, zwanego dalej „opiekunem”;
+
+4) okreÊlenie miejsca przechowywania i stosowania
+wzorca paƒstwowego;
+
+5) dat´ sporzàdzenia wniosku oraz podpis wnioskodawcy lub osoby przez niego upowa˝nionej.
+
+2. Âwiadectwo wzorca paƒstwowego jest sporzàdzane w Urz´dzie i podpisywane przez Prezesa.
+
+§ 6. Do wniosku, o którym mowa w § 5 ust. 1 pkt 2,
+do∏àcza si´:
+1) dokumenty okreÊlajàce sposób spe∏nienia warunku, o którym mowa w § 4 pkt 1;
+
+3) charakterystyki metrologiczne oraz w razie potrzeby charakterystyki techniczne;
+
+5) nazwy i dane identyfikujàce za∏àczniki do Êwiadectwa, wymienione w § 8.
+
+§ 10. 1. Ksi´ga wzorca paƒstwowego zawiera
+w szczególnoÊci wpisy okreÊlajàce:
+1) osob´ odpowiedzialnà i opiekuna wzorca paƒstwowego;
+
+2) dokumenty potwierdzajàce posiadanie Êrodków finansowych w wysokoÊci pozwalajàcej na spe∏nienie warunku, o którym mowa w § 4 pkt 2;
+
+2) wyniki wyznaczania i sprawdzania charakterystyk
+metrologicznych wzorca paƒstwowego, w tym wyniki porównaƒ mi´dzylaboratoryjnych i mi´dzynarodowych;
+
+3) dokumenty, o których mowa w § 8 pkt 1—4, podpisane przez osob´ odpowiedzialnà;
+
+3) wyniki przeglàdów i wykonywanych zabiegów
+konserwacyjnych;
+
+Dziennik Ustaw Nr 31
+
+— 2049 —
+
+4) stosowanie wzorca paƒstwowego do przekazywania wartoÊci jednostki miary wzorcom jednostki
+miary ni˝szego rz´du zgodnie z hierarchicznym
+uk∏adem sprawdzaƒ;
+5) zmiany w dokumentacji wzorca paƒstwowego.
+
+Poz. 257 i 258
+
+§ 13. Instrukcja obs∏ugi wzorca paƒstwowego zawiera w szczególnoÊci:
+1) procedury pomiarowe wyznaczania charakterystyk
+metrologicznych wzorca paƒstwowego;
+
+2. Wpisy w ksi´dze wzorca paƒstwowego zaopatrzone sà w aktualnà dat´ oraz podpis osoby odpowiedzialnej i opiekuna.
+
+2) procedury pomiarowe przekazywania wartoÊci jednostki miary wzorcom jednostki miary ni˝szego
+rz´du zgodnie z hierarchicznym uk∏adem sprawdzaƒ;
+
+§ 11. Hierarchiczny uk∏ad sprawdzaƒ zawiera
+w szczególnoÊci informacje o:
+
+3) opis warunków przechowywania wzorca paƒstwowego;
+
+1) wzorcach jednostki miary na poszczególnych poziomach ∏aƒcucha porównaƒ;
+
+4) informacje dotyczàce:
+a) prowadzenia prac badawczych i wyznaczania
+lub sprawdzania charakterystyk metrologicznych,
+
+2) przyrzàdach pomiarowych u˝ytkowych;
+3) metodach porównaƒ wzorców jednostek miar
+i przyrzàdów pomiarowych u˝ytkowych;
+
+b) okresowych przeglàdów i zabiegów konserwacyjnych.
+
+4) niepewnoÊci wartoÊci wielkoÊci odtwarzanych
+przez wzorce jednostki miary na poszczególnych
+poziomach ∏aƒcucha porównaƒ.
+
+Rozdzia∏ 4
+
+§ 12. Dokumentacja techniczna wzorca paƒstwowego zawiera opis:
+
+Przepis koƒcowy
+
+1) cz´Êci sk∏adowych wzorca paƒstwowego, wraz
+z ich charakterystykami metrologicznymi i technicznymi;
+
+§ 14. Rozporzàdzenie wchodzi w ˝ycie po up∏ywie
+14 dni od dnia og∏oszenia.
+
+2) zasady dzia∏ania.
+
+Minister Gospodarki, Pracy i Polityki Spo∏ecznej:
+J. Hausner
+
+ROZPORZÑDZENIE MINISTRA GOSPODARKI, PRACY I POLITYKI SPO¸ECZNEJ1)
+z dnia 30 stycznia 2003 r.
+w sprawie terminów zawiadomienia sprzedawcy o stwierdzeniu niezgodnoÊci towaru ˝ywnoÊciowego z umowà
+Na podstawie art. 9 ust. 2 ustawy z dnia 27 lipca
+2002 r. o szczególnych warunkach sprzeda˝y konsumenckiej oraz o zmianie Kodeksu cywilnego (Dz. U.
+Nr 141, poz. 1176) zarzàdza si´, co nast´puje:
+§ 1. 1. Kupujàcy traci uprawnienia z tytu∏u niezgodnoÊci towaru ˝ywnoÊciowego z umowà, je˝eli nie zawiadomi o tym sprzedawcy niezw∏ocznie po stwierdzeniu
+niezgodnoÊci towaru z umowà, jednak nie póêniej ni˝:
+1) w terminie 3 dni od dnia otwarcia opakowania
+w przypadku towaru paczkowanego w rozumieniu
+art. 2 pkt 15 ustawy z dnia 6 wrzeÊnia 2001 r. o towarach paczkowanych (Dz. U. Nr 128, poz. 1409):
+a) oznakowanego terminem przydatnoÊci do spo˝ycia lub datà minimalnej trwa∏oÊci, zgodnie
+z przepisami ustawy z dnia 11 maja 2001 r. o wa———————
+1) Minister Gospodarki, Pracy i Polityki Spo∏ecznej kieruje
+
+dzia∏em administracji rzàdowej — gospodarka, na podstawie § 1 ust. 2 pkt 1 rozporzàdzenia Prezesa Rady Ministrów
+z dnia 7 stycznia 2003 r. w sprawie szczegó∏owego zakresu
+dzia∏ania Ministra Gospodarki, Pracy i Polityki Spo∏ecznej
+(Dz. U. Nr 1, poz. 5).
+
+runkach zdrowotnych ˝ywnoÊci i ˝ywienia
+(Dz. U. Nr 63, poz. 634 i Nr 128, poz. 1408 oraz
+z 2002 r. Nr 135, poz. 1145 i Nr 166, poz. 1362),
+b) dla którego nie okreÊla si´ daty minimalnej trwa∏oÊci albo terminu przydatnoÊci do spo˝ycia;
+2) w terminie 3 dni od dnia sprzeda˝y lub otrzymania
+towaru — w przypadku towaru sprzedawanego luzem, odmierzanego w miejscu zakupu lub dostarczanego do miejsca zamieszkania kupujàcego.
+2. Zawiadomienie o stwierdzeniu niezgodnoÊci
+z umowà powinno nastàpiç nie póêniej ni˝ przed up∏ywem daty minimalnej trwa∏oÊci towaru lub terminu jego przydatnoÊci do spo˝ycia. Warunek ten nie odnosi
+si´ do towarów wymienionych w ust. 1, dla których nie
+zosta∏a ustalona data minimalnej trwa∏oÊci lub termin
+przydatnoÊci do spo˝ycia.
+§ 2. Rozporzàdzenie wchodzi w ˝ycie po up∏ywie
+14 dni od dnia og∏oszenia.
+Minister Gospodarki, Pracy i Polityki Spo∏ecznej:
+J. Hausner

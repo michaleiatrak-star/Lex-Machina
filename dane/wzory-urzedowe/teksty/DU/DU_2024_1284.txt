@@ -1,0 +1,555 @@
+ŹRÓDŁO: Dz.U. 2024 poz. 1284 (ELI DU/2024/1284) - zmiana po t.j.; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2024/1284/text.pdf
+SHA-256 PDF: 42f773af05a2a38ff0c58ef08f42ecd34324f0a490884f398746e08d13305a80
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2024/1284; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 26 sierpnia 2024 r.
+Poz. 1284
+ROZPORZĄDZENIE
+MINISTRA KLIMATU I ŚRODOWISKA 1)
+z dnia 21 sierpnia 2024 r.
+zmieniające rozporządzenie w sprawie wzorów wniosków o wypłatę wyrównania
+i wzoru wniosku o rozliczenie wyrównania
+Na podstawie art. 12d ustawy z dnia 15 września 2022 r. o szczególnych rozwiązaniach w zakresie niektórych źródeł
+ciepła w związku z sytuacją na rynku paliw (Dz. U. z 2023 r. poz. 1772, 1693 i 2760 oraz z 2024 r. poz. 859) zarządza się,
+co następuje:
+§ 1. W rozporządzeniu Ministra Klimatu i Środowiska z dnia 10 marca 2023 r. w sprawie wzorów wniosków o wypłatę
+wyrównania i wzoru wniosku o rozliczenie wyrównania (Dz. U. poz. 2623 oraz z 2024 r. poz. 488) wprowadza się następujące zmiany:
+
+w § 1:
+
+po pkt 1 dodaje się pkt 1a w brzmieniu:
+„1a) 	wypłatę wyrównania, o którym mowa w art. 12aa ust. 1 ustawy, stanowiącego załącznik nr 1a do rozporządzenia;”,
+
+pkt 3 otrzymuje brzmienie:
+„3)	rozliczenie wyrównania, o którym mowa w art. 12a ust. 1 i art. 12aa ust. 1 ustawy, stanowiącego załącznik nr 3
+do rozporządzenia.”;
+
+po załączniku nr 1 do rozporządzenia dodaje się załącznik nr 1a do rozporządzenia w brzmieniu określonym w załączniku nr 1 do niniejszego rozporządzenia;
+
+załącznik nr 3 do rozporządzenia otrzymuje brzmienie określone w załączniku nr 2 do niniejszego rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie po upływie 3 dni od dnia ogłoszenia.
+Minister Klimatu i Środowiska: wz. K. Bolesta
+
+Minister Klimatu i Środowiska kieruje działem administracji rządowej – energia, na podstawie § 1 ust. 2 pkt 1 rozporządzenia Prezesa
+Rady Ministrów z dnia 19 grudnia 2023 r. w sprawie szczegółowego zakresu działania Ministra Klimatu i Środowiska (Dz. U.
+poz. 2726).
+
+Miesiąc i rok, za który jest składany wniosek
+
+Adres poczty elektronicznej przedsiębiorstwa energetycznego
+uprawnionego do otrzymania wyrównania5)
+
+Adres siedziby przedsiębiorstwa energetycznego uprawnionego
+do otrzymania wyrównania
+(ulica, numer domu, numer lokalu, kod pocztowy, miejscowość,
+miasto, kraj)
+
+Dziennik Ustaw
+
+NIP przedsiębiorstwa energetycznego uprawnionego
+do otrzymania wyrównania4)
+
+Oznaczenie przedsiębiorstwa energetycznego uprawnionego
+do otrzymania wyrównania
+(nazwa, pod którą działa przedsiębiorstwo)3)
+
+Oznaczenie podmiotu, do którego jest kierowany wniosek2)
+
+WNIOSEK O WYPŁATĘ WYRÓWNANIA, O KTÓRYM MOWA W ART. 12AA UST. 1 USTAWY Z DNIA 15 WRZEŚNIA 2022 R. O SZCZEGÓLNYCH
+ROZWIĄZANIACH W ZAKRESIE NIEKTÓRYCH ŹRÓDEŁ CIEPŁA W ZWIĄZKU Z SYTUACJĄ NA RYNKU PALIW (Dz. U. z 2023 r. poz. 1772, z późn. zm.),
+zwanej dalej „ustawą”
+
+WNIOSEK O WYPŁATĘ WYRÓWNANIA, O KTÓRYM MOWA W ART. 12AA UST. 1 USTAWY Z DNIA 15 WRZEŚNIA 2022 R.
+O SZCZEGÓLNYCH ROZWIĄZANIACH W ZAKRESIE NIEKTÓRYCH ŹRÓDEŁ CIEPŁA W ZWIĄZKU Z SYTUACJĄ NA RYNKU PALIW1)
+
+WZÓR
+WZÓR
+
+Załącznik
+nr 1 nr 1
+Załącznik
+
+Załączniki do rozporządzenia Ministra Klimatu i Środowiska
+Załączniki do rozporządzenia Ministra Klimatu i Środowiska
+z dnia 21 sierpnia 2024z dnia
+r. (Dz.
+U… poz….)
+21 sierpnia
+2024 r. (Dz. U. poz. 1284)
+
+Poz. 1284
+
+Inne informacje niezbędne do obliczenia i wypłacenia
+wyrównania
+
+tak/nie6)
+
+Dziennik Ustaw
+
+Numer rachunku bankowego albo rachunku w spółdzielczej kasie
+oszczędnościowo-kredytowej, na który ma zostać wypłacone
+wyrównanie
+
+WNIOSKOWANA WYSOKOŚĆ WYRÓWNANIA [zł]
+
+Jestem świadomy odpowiedzialności karnej za złożenie
+fałszywego oświadczenia wynikającej z art. 233 § 6 ustawy z dnia
+6 czerwca 1997 r. – Kodeks karny
+
+Oświadczam, że przedsiębiorstwo energetyczne uprawnione
+do otrzymania wyrównania nie skorzystało ze wsparcia, o którym
+mowa w art. 4 ust. 2 ustawy.
+
+Ilość sprzedanego ciepła dla odbiorców, o których mowa w art. 4
+ust. 1 ustawy, w miesięcznym okresie rozliczeniowym [GJ]
+
+Ilość sprzedanego ciepła ogółem w miesięcznym okresie
+rozliczeniowym [GJ]
+
+Poz. 1284
+
+Nazwa systemu
+ciepłowniczego
+
+[układ:
+DD-MM-RRRR−
+DD-MM-RRRR]
+
+Okres obowiązywania
+taryfy dla ciepła
+w danym
+miesięcznym okresie
+rozliczeniowym
+dla danego systemu
+ciepłowniczego
+
+Średnia stawka opłat
+za usługi przesyłowe
+w danym systemie
+ciepłowniczym,
+obliczona zgodnie
+ze stosowaną taryfą
+dla ciepła
+[zł]
+
+Cena dostawy ciepła
+dla danego systemu
+ciepłowniczego,
+obliczona zgodnie
+ze stosowaną taryfą
+dla ciepła
+[zł/GJ]
+
+Średnia cena
+wytwarzania ciepła
+z rekompensatą
+dla danego systemu
+ciepłowniczego,
+obliczona na podstawie
+algorytmu zawartego
+w obowiązującej
+w danym okresie taryfie
+dla ciepła sprzedawcy
+ciepła albo w ostatniej
+kalkulacji dokonanej
+przez przedsiębiorstwo
+energetyczne
+[zł/GJ]
+
+OŚWIADCZENIE SKŁADAJĄCEGO WNIOSEK
+
+Cena dla danego systemu
+ciepłowniczego, wynikająca
+ze stosowania cen i stawek
+opłat wobec odbiorców,
+o których mowa w art. 4
+ust. 1 ustawy,
+wprowadzonych zgodnie
+z art. 3b ust. 1 pkt 2 albo
+art. 3b ust. 2 pkt 2 ustawy
+[zł/GJ]
+
+Dane dotyczące obliczenia kwoty wyrównania
+Maksymalna cena
+dostawy ciepła
+dla danego systemu
+ciepłowniczego,
+o której mowa w art. 3b
+ust. 1 pkt 1 albo art. 3b
+ust. 2 pkt 1 ustawy
+[zł/GJ]
+
+Średnia cena wytwarzania
+ciepła z rekompensatą
+dla danego systemu
+ciepłowniczego,
+powiększona o średnią
+stawkę opłat za usługi
+przesyłowe w danym
+systemie ciepłowniczym
+zgodnie ze stosowaną taryfą
+dla ciepła
+[zł/GJ]
+
+Ilość sprzedanego
+w danym systemie
+ciepłowniczym ciepła
+odbiorcom, o których
+mowa w art. 4 ust. 1
+ustawy, w danym
+miesięcznym okresie
+rozliczeniowym
+[GJ]
+
+Stawka
+podatku
+od towarów
+i usług
+dla dostaw
+ciepła
+
+Kwota
+wyrównania
+w danym
+miesięcznym
+okresie
+rozliczeniowym
+[zł]
+
+Imię i nazwisko osoby
+reprezentującej przedsiębiorstwo
+energetyczne uprawnione
+do otrzymania wyrównania7)
+
+Miejsce i data złożenia oświadczenia
+
+Podpis
+
+Dziennik Ustaw
+
+Oświadczam, że zostały dokonane rozliczenia z odbiorcami ciepła, o których mowa w art. 4 ust. 1 ustawy, oraz że wszystkie dane zawarte we wniosku są zgodne z prawdą.
+Jestem świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia wynikającej z art. 233 § 6 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny
+
+Poz. 1284
+
+Podpis
+
+We wniosku należy wpisywać tylko liczby z dokładnością do dwóch miejsc po przecinku (z wyłączeniem nazwy, siedziby, adresu poczty elektronicznej, miesiąca, źródła
+ciepła, nazwy sprzedawcy i nazwy załącznika). Nie należy stosować formuł, oznaczeń waluty ani jednostek.
+Zarządca Rozliczeń S.A. albo wójt, burmistrz albo prezydent miasta.
+Zgodnie z danymi ujawnionymi w Krajowym Rejestrze Sądowym (KRS) lub Centralnej Ewidencji i Informacji o Działalności Gospodarczej (CEIDG).
+Należy wpisać tylko cyfry, bez odstępów i znaków specjalnych.
+Należy podać tylko jeden adres e-mail.
+Niepotrzebne skreślić.
+W przypadku gdy oświadczenie jest składane przez pełnomocnika albo prokurenta, a pełnomocnictwo albo prokura nie zostały ujawnione w KRS albo CEIDG, do wniosku
+należy dołączyć prawidłowo poświadczoną za zgodność z oryginałem kopię dokumentu pełnomocnictwa albo prokury.
+
+Miejsce i data złożenia wniosku
+
+Dziennik Ustaw
+
+O b j a ś n i e n i a:
+
+Załączniki do wniosku
+
+Imię i nazwisko osoby
+reprezentującej przedsiębiorstwo
+energetyczne uprawnione
+do otrzymania wyrównania7)
+
+PODPIS SKŁADAJĄCEGO WNIOSEK
+
+Poz. 1284
+
+Załącznik nr 2
+
+6. Okres, za który jest składany wniosek o rozliczenie
+wyrównania, o którym mowa w art. 12a ust. 1
+albo art. 12aa ust. 1 ustawy
+
+5. Adres poczty elektronicznej przedsiębiorstwa
+energetycznego uprawnionego do otrzymania
+wyrównania5)
+
+(ulica, numer domu, numer lokalu, kod pocztowy,
+miejscowość, miasto, kraj)
+
+Dziennik Ustaw
+
+4. Siedziba przedsiębiorstwa energetycznego
+uprawnionego do otrzymania wyrównania
+
+3. NIP przedsiębiorstwa energetycznego uprawnionego
+do otrzymania wyrównania4)
+
+(nazwa, pod którą działa przedsiębiorstwo
+energetyczne)3)
+
+2. Oznaczenie przedsiębiorstwa energetycznego
+uprawnionego do otrzymania wyrównania
+
+WNIOSEK O ROZLICZENIE WYRÓWNANIA, O KTÓRYM MOWA W ART. 12A UST. 1 I ART. 12AA UST. 1 USTAWY Z DNIA 15 WRZEŚNIA 2022 R.
+O SZCZEGÓLNYCH ROZWIĄZANIACH W ZAKRESIE NIEKTÓRYCH ŹRÓDEŁ CIEPŁA W ZWIĄZKU Z SYTUACJĄ NA RYNKU PALIW
+(Dz. U. z 2023 r. poz. 1772, z późn. zm.), zwanej dalej „ustawą”
+1. Oznaczenie podmiotu, do którego jest kierowany
+wniosek o rozliczenie wyrównania, o którym mowa
+w art. 12a ust. 1 albo art. 12aa ust. 1 ustawy2)
+
+WNIOSEK O ROZLICZENIE WYRÓWNANIA, O KTÓRYM MOWA W ART. 12A UST. 1 I ART. 12AA UST. 1 USTAWY Z DNIA 15 WRZEŚNIA 2022 R.
+O SZCZEGÓLNYCH ROZWIĄZANIACH W ZAKRESIE NIEKTÓRYCH ŹRÓDEŁ CIEPŁA W ZWIĄZKU Z SYTUACJĄ NA RYNKU PALIW1)
+
+WZÓRWZÓR
+
+Załącznik nr 2
+
+Poz. 1284
+
+13. Inne informacje niezbędne do wypłacenia
+wyrównania
+
+12. Numer rachunku bankowego albo rachunku
+w spółdzielczej kasie oszczędnościowo-kredytowej,
+na który ma zostać wypłacone wyrównanie
+
+11. OBLICZONE ROZLICZENIE WYRÓWNANIA
+OGÓŁEM [zł]
+Do zwrotu kwoty nadpłaconego wyrównania:
+
+Do wypłaty różnicy na rzecz przedsiębiorstwa energetycznego uprawnionego do otrzymania wyrównania:
+
+Dziennik Ustaw
+
+10. Otrzymana wysokość wyrównania za okres
+rozliczeniowy objęty wnioskiem o rozliczenie
+wyrównania, o którym mowa w art. 12a ust. 1
+albo art. 12aa ust. 1 ustawy [zł]
+
+8. Ilość ciepła sprzedanego odbiorcom, o których
+mowa w art. 4 ust. 1 ustawy, w danym okresie objętym
+wnioskiem o rozliczenie wyrównania, o którym mowa
+w art. 12a ust. 1 albo art. 12aa ust. 1 ustawy [GJ]
+9. Kwota miesięcznych obniżek w danej grupie
+taryfowej wynikająca ze stosowania w rozliczeniach
+z odbiorcami, o których mowa w art. 4 ust. 1 ustawy,
+cen sprzedaży ciepła, mocy cieplnej i nośnika ciepła
+oraz stałych i zmiennych stawek opłat za usługi
+przesyłowe, ustalonych zgodnie z art. 3a albo 3b
+ustawy [zł]
+
+7. Ilość sprzedanego ciepła ogółem w danym okresie
+objętym wnioskiem o rozliczenie wyrównania,
+o którym mowa w art. 12a ust. 1 albo art. 12aa ust. 1
+ustawy [GJ]
+
+Poz. 1284
+
+[układ:
+DD-MM-RRRR–
+DD-MM-RRRR]
+
+Okres obowiązywania
+taryfy dla ciepła lub
+kalkulacji dokonanej
+przez przedsiębiorstwo
+energetyczne
+nieposiadające koncesji
+w danym miesięcznym
+okresie rozliczeniowym
+dla danego systemu
+ciepłowniczego
+
+Nazwa systemu
+ciepłowniczego i nazwa
+grupy taryfowej
+
+Tabela A
+
+CC7)
+
+CCW8)
+
+Wcw9)
+
+CM10)
+
+CMW11)
+
+Wmw12)
+
+CN13)
+
+CNW14)
+
+Wnw15)
+
+SZOP16)
+
+Dane niezbędne do wykonania obliczenia wyrównania6)
+
+Ceny ciepła
+
+SZOPW17)
+
+Wupc18)
+
+SSOP19)
+
+SSOPW20)
+
+Wupm21)
+
+T22)
+
+KMOG23)
+
+Dziennik Ustaw
+Poz. 1284
+
+[układ:
+DD-MM-RRRR–
+DD-MM-RRRR]
+
+SC24)
+
+Okres obowiązywania
+taryfy dla ciepła lub
+kalkulacji dokonanej
+przez przedsiębiorstwo
+energetyczne
+nieposiadające koncesji
+w danym miesięcznym
+okresie rozliczeniowym
+dla danego systemu
+ciepłowniczego
+
+Nazwa systemu
+ciepłowniczego i nazwa
+grupy taryfowej
+
+Tabela B
+
+SCW25)
+
+Wcw9)
+
+SM26)
+
+SMW27)
+
+Wmw12)
+
+SZOP16)
+
+SZOPW17)
+
+Wupc18)
+
+Dane dotyczące obliczenia kwoty rozliczenia wyrównania6)
+
+Stawki opłat
+SSOP19)
+
+SSOPW20)
+
+Wupm21)
+
+T22)
+
+KMOG23)
+
+Dziennik Ustaw
+Poz. 1284
+
+Miejsce i data złożenia oświadczenia
+
+Podpis
+
+Miejsce i data złożenia wniosku
+o rozliczenie wyrównania, o którym
+mowa w art. 12a ust. 1 albo art. 12aa
+ust. 1 ustawy
+Podpis
+
+Dziennik Ustaw
+
+Załączniki do wniosku
+o rozliczenie wyrównania,
+o którym mowa w art. 12a ust. 1
+albo art. 12aa ust. 1 ustawy
+
+Imię i nazwisko osoby
+reprezentującej przedsiębiorstwo
+energetyczne uprawnione
+do otrzymania wyrównania28)
+
+PODPIS SKŁADAJĄCEGO WNIOSEK O ROZLICZENIE WYRÓWNANIA, O KTÓRYM MOWA W ART. 12A UST. 1 ALBO ART. 12AA UST. 1 USTAWY
+
+Imię i nazwisko osoby
+reprezentującej przedsiębiorstwo
+energetyczne uprawnione
+do otrzymania wyrównania28)
+
+Oświadczam, że zostały dokonane rozliczenia z odbiorcami ciepła, o których mowa w art. 4 ust. 1 ustawy, oraz że wszystkie dane zawarte we wniosku są zgodne z prawdą.
+Oświadczam, że przedsiębiorstwo energetyczne uprawnione do otrzymania wyrównania nie skorzystało ze wsparcia, o którym mowa w art. 4 ust. 2 ustawy.
+Jestem świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia wynikającej z art. 233 § 6 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny
+
+OŚWIADCZENIE SKŁADAJĄCEGO WNIOSEK O ROZLICZENIE WYRÓWNANIA, O KTÓRYM MOWA W ART. 12A UST. 1 ALBO ART. 12AA UST. 1 USTAWY
+
+– 10 –
+Poz. 1284
+
+We wniosku należy wpisywać tylko liczby (poza nazwą podmiotu, do którego jest kierowany wniosek, nazwą, pod którą działa przedsiębiorstwo energetyczne, adresem
+siedziby przedsiębiorstwa energetycznego, adresem poczty elektronicznej przedsiębiorstwa energetycznego, okresem, za który jest składany wniosek, oraz innymi
+informacjami niezbędnymi do wypłacenia wyrównania). Nie należy stosować formuł, oznaczeń waluty ani jednostek.
+Zarządca Rozliczeń S.A. albo wójt, burmistrz albo prezydent miasta.
+Zgodnie z danymi ujawnionymi w Krajowym Rejestrze Sądowym (KRS) lub Centralnej Ewidencji i Informacji o Działalności Gospodarczej (CEIDG).
+Należy wpisać tylko cyfry, bez odstępów i znaków specjalnych.
+Należy podać tylko jeden adres e-mail.
+Należy wpisać liczby z dokładnością do dwóch miejsc po przecinku, z wyjątkiem wartości dotyczącej wielkości zamówionej mocy cieplnej, którą wyraża się liczbowo
+z dokładnością do trzech miejsc po przecinku.
+CC – należy wpisać cenę ciepła ze stosowanej w danym miesiącu taryfy dla ciepła [zł/GJ].
+CCW – należy wpisać cenę ciepła przyjętą i wprowadzoną do stosowania w rozliczeniach z odbiorcami, o których mowa w art. 4 ust. 1 ustawy [zł/GJ].
+Wcw – należy wpisać miesięczną ilość sprzedanego ciepła w danej grupie taryfowej odbiorcom, o których mowa w art. 4 ust. 1 ustawy [GJ].
+CM – należy wpisać cenę za zamówioną moc cieplną za rok ze stosowanej w danym miesiącu taryfy dla ciepła [zł/MW].
+CMW – należy wpisać cenę za zamówioną moc cieplną za rok przyjętą i wprowadzoną do stosowania w rozliczeniach z odbiorcami, o których mowa w art. 4 ust. 1 ustawy
+[zł/MW].
+Wmw – należy wpisać miesięczną wielkość zamówionej mocy cieplnej w danej grupie taryfowej przez odbiorców, o których mowa w art. 4 ust. 1 ustawy [MW].
+CN – należy wpisać cenę nośnika ciepła – wody dostarczonej do napełniania sieci ciepłowniczych i instalacji odbiorczych oraz do uzupełnienia ubytków wody poza źródłem
+ciepła lub niezwróconych skroplin ze stosowanej w danym miesiącu taryfy dla ciepła ‒ wyrażoną odpowiednio w złotych za metr sześcienny lub za tonę.
+CNW – należy wpisać cenę nośnika ciepła – wody dostarczonej do napełniania sieci ciepłowniczych i instalacji odbiorczych oraz do uzupełnienia ubytków wody poza
+źródłem ciepła lub niezwróconych skroplin – przyjętą i wprowadzoną do stosowania w rozliczeniach z odbiorcami, o których mowa w art. 4 ust. 1 ustawy – wyrażoną
+odpowiednio w złotych za metr sześcienny lub za tonę.
+Wnw – należy wpisać miesięczną ilość dostarczonego nośnika w danej grupie taryfowej do odbiorców, o których mowa w art. 4 ust. 1 ustawy [m3 lub t].
+SZOP – należy wpisać stawkę opłat zmiennych za usługi przesyłowe ze stosowanej w danym miesiącu taryfy dla ciepła [zł/GJ].
+SZOPW – należy wpisać stawkę opłat zmiennych za usługi przesyłowe przyjętą i wprowadzoną do stosowania w rozliczeniach z odbiorcami, o których mowa w art. 4 ust. 1
+ustawy [zł/GJ].
+Wupc – należy wpisać miesięczną ilość ciepła dostarczonego do odbiorców usług przesyłowych w danej grupie taryfowej, o których mowa w art. 4 ust. 1 ustawy [GJ].
+SSOP – należy wpisać roczną stawkę opłat stałych za usługi przesyłowe ze stosowanej w danym miesiącu taryfy dla ciepła [zł/MW].
+SSOPW – należy wpisać roczną stawkę opłat stałych za usługi przesyłowe przyjętą i wprowadzoną do stosowania w rozliczeniach z odbiorcami, o których mowa w art. 4
+ust. 1 ustawy [zł/MW].
+Wupm – należy wpisać wielkość zamówionej mocy cieplnej przez odbiorców usług przesyłowych w danej grupie taryfowej, o których mowa w art. 4 ust. 1 ustawy [MW].
+T – należy wpisać stawkę podatku od towarów i usług dla dostaw ciepła [%].
+KMOG – należy wpisać kwotę miesięcznej obniżki w danej grupie taryfowej wynikającą ze stosowania w rozliczeniach z odbiorcami, o których mowa w art. 4 ust. 1 ustawy,
+cen sprzedaży ciepła, mocy cieplnej i nośnika ciepła oraz stałych i zmiennych stawek opłat za usługi przesyłowe – ustalonych zgodnie z art. 3a albo art. 3b ustawy [zł].
+
+Obj aśn ien i a:
+
+Dziennik Ustaw
+– 11 –
+Poz. 1284
+
+SC – należy wpisać stawkę opłaty za ciepło ze stosowanej w danym miesiącu taryfy dla ciepła [zł/GJ].
+SCW – należy wpisać stawkę opłaty za ciepło przyjętą i wprowadzoną do stosowania z odbiorcami, o których mowa w art. 4 ust. 1 ustawy [zł/GJ].
+SM – należy wpisać stawkę opłaty miesięcznej za zamówioną moc cieplną ze stosowanej w danym miesiącu taryfy dla ciepła [zł/MW].
+SMW – należy wpisać stawkę opłaty miesięcznej za zamówioną moc cieplną przyjętą i wprowadzoną do stosowania w rozliczeniach z odbiorcami, o których mowa w art. 4
+ust. 1 ustawy [zł/MW].
+W przypadku gdy oświadczenie jest składane przez pełnomocnika albo prokurenta, a pełnomocnictwo albo prokura nie zostały ujawnione w KRS albo CEIDG, do wniosku
+należy dołączyć prawidłowo poświadczoną za zgodność z oryginałem kopię dokumentu pełnomocnictwa albo prokury.
+
+Dziennik Ustaw
+– 12 –
+Poz. 1284

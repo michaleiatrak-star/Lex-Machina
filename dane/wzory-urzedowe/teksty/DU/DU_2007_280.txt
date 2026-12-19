@@ -1,0 +1,166 @@
+ŹRÓDŁO: Dz.U. 2007 poz. 280 (ELI DU/2007/280) - zmiana; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2007/280/text.pdf
+SHA-256 PDF: 2628488f9ad3baf55f96c6e2929eb8d2e7ac5e8dd2122ecf02e263d9753b0d0f
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2007/280; wzory_urzedowe.py sprawdz --online)
+
+Dziennik Ustaw Nr 44
+
+— 2866 —
+
+Poz. 279 i 280
+
+ROZPORZÑDZENIE MINISTRA GOSPODARKI1)
+z dnia 31 stycznia 2007 r.
+w sprawie sposobu pobierania próbek gazu skroplonego (LPG)
+Na podstawie art. 19 pkt 3 ustawy z dnia 25 sierpnia 2006 r. o systemie monitorowania i kontrolowania
+jakoÊci paliw (Dz. U. Nr 169, poz. 1200) zarzàdza si´, co
+nast´puje:
+§ 1. Próbki gazu skroplonego (LPG), zwane dalej
+„próbkami”, pobiera si´ ze zbiornika lub z urzàdzenia
+s∏u˝àcego do dystrybucji paliwa, zwanego dalej „odmierzaczem”.
+§ 2. 1. W przypadku pobierania próbki ze zbiornika,
+jest ona pobierana tylko z fazy ciek∏ej.
+2. Próbka jest pobierana ze zbiornika do pojemnika na próbk´ poprzez lini´ przesy∏owà i nape∏niana do
+80 % (V/V) jego obj´toÊci.
+3. Maksymalna obj´toÊç jednej pobieranej próbki
+wynosi 6,5 l.
+4. Procedur´ pobierania próbek, warunki bezpieczeƒstwa w miejscu ich pobierania, zwiàzane z u˝ytko———————
+
+1) Minister Gospodarki kieruje dzia∏em administracji rzàdo-
+
+wej — gospodarka, na podstawie § 1 ust. 2 pkt 1 rozporzàdzenia Prezesa Rady Ministrów z dnia 18 lipca 2006 r.
+w sprawie szczegó∏owego zakresu dzia∏ania Ministra
+Gospodarki (Dz. U. Nr 131, poz. 909).
+
+waniem pojemników, w których próbki sà przechowywane, oraz podczas ich transportu, rodzaj aparatury
+oraz pojemników stosowanych do pobierania próbek,
+a tak˝e sposób przygotowania pojemników na próbki,
+okreÊla norma PN-EN ISO 4257.
+§ 3. 1. W przypadku pobierania próbki z odmierzacza, jest ona pobierana do pojemnika na próbk´ poprzez lini´ przesy∏owà i nape∏niana do 80 % (V/V) jego
+obj´toÊci.
+2. Maksymalna obj´toÊç jednej pobieranej próbki
+wynosi 6,5 l.
+3. Procedur´ pobierania próbek, warunki bezpieczeƒstwa w miejscu ich pobierania, zwiàzane z u˝ytkowaniem pojemników, w których próbki sà przechowywane, oraz podczas ich transportu, rodzaj wyposa˝enia oraz pojemników stosowanych do pobierania próbek, a tak˝e sposób przygotowania pojemników na
+próbki, okreÊla norma Instytutu Paliw i Energii Odnawialnej ZN/MG/CN18.
+§ 4. Rozporzàdzenie wchodzi w ˝ycie po up∏ywie
+14 dni od dnia og∏oszenia.
+Minister Gospodarki: P. G. Woêniak
+
+ROZPORZÑDZENIE MINISTRA GOSPODARKI1)
+z dnia 27 lutego 2007 r.
+zmieniajàce rozporzàdzenie w sprawie uznawania wzorców jednostek miar za paƒstwowe wzorce
+jednostek miar2)
+Na podstawie art. 7 ustawy z dnia 11 maja 2001 r.
+— Prawo o miarach (Dz. U. z 2004 r. Nr 243, poz. 2441,
+z póên. zm.3)) zarzàdza si´, co nast´puje:
+§ 1. W rozporzàdzeniu Ministra Gospodarki, Pracy
+i Polityki Spo∏ecznej z dnia 30 stycznia 2003 r. w sprawie uznawania wzorców jednostek miar za paƒstwowe wzorce jednostek miar (Dz. U. Nr 31, poz. 257)
+wprowadza si´ nast´pujàce zmiany:
+1) uchyla si´ § 2;
+———————
+
+2) § 3 otrzymuje brzmienie:
+„§ 3. Za paƒstwowy wzorzec jednostki miary, zwany dalej „wzorcem paƒstwowym”, uznawany jest wzorzec legalnej jednostki miary charakteryzujàcy si´ najwy˝szà w kraju jakoÊcià
+metrologicznà oraz powiàzany z mi´dzynarodowym systemem miar, stanowiàcy odniesienie dla innych wzorców.”;
+3) w § 4 pkt 1 otrzymuje brzmienie:
+
+1) Minister Gospodarki kieruje dzia∏em administracji rzàdowej — gospodarka, na podstawie § 1 ust. 2 pkt 1 rozporzàdzenia
+
+Prezesa Rady Ministrów z dnia 18 lipca 2006 r. w sprawie szczegó∏owego zakresu dzia∏ania Ministra Gospodarki (Dz. U.
+Nr 131, poz. 909).
+2) Niniejsze rozporzàdzenie zosta∏o notyfikowane Komisji Europejskiej w dniu 10 paêdziernika 2006 r. pod numerem
+2006/0551/PL, zgodnie z § 4 rozporzàdzenia Rady Ministrów z dnia 23 grudnia 2002 r. w sprawie sposobu funkcjonowania krajowego sytemu notyfikacji norm i aktów prawnych (Dz. U. Nr 239, poz. 2039 oraz z 2004 r. Nr 65, poz. 597), które
+wdra˝a dyrektyw´ 98/34/WE z dnia 22 czerwca 1998 r. ustanawiajàcà procedur´ udzielania informacji w zakresie norm
+i przepisów technicznych (Dz. Urz. WE L 204 z 21.07.1998 r.; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 13, t. 20,
+str. 337, z póên. zm.).
+3) Zmiany tekstu jednolitego wymienionej ustawy zosta∏y og∏oszone w Dz. U. z 2005 r. Nr 163, poz. 1362 i Nr 180, poz. 1494
+oraz z 2006 r. Nr 170, poz. 1217 i Nr 249, poz. 1834.
+
+Dziennik Ustaw Nr 44
+
+— 2867 —
+
+Poz. 280 i 281
+niki prowadzonych prac badawczych lub
+wyniki porównaƒ mi´dzylaboratoryjnych
+i mi´dzynarodowych;”,
+
+„1) zapewnienie powszechnego dost´pu do wzorca paƒstwowego;”;
+4) w § 5 w ust. 1 pkt 1 otrzymuje brzmienie:
+„1) z w∏asnej inicjatywy, w odniesieniu do wzorców jednostek miar przechowywanych i stosowanych w G∏ównym Urz´dzie Miar, zwanym
+dalej „Urz´dem”;”;
+
+b) po pkt 2 dodaje si´ pkt 2a w brzmieniu:
+,,2a) sposób szacowania oraz wartoÊci niepewnoÊci pomiaru charakterystyk metrologicznych wzorca paƒstwowego;”,
+
+5) w § 6 pkt 3 otrzymuje brzmienie:
+„3) dokumenty, o których mowa w § 8 ust. 1
+pkt 1—3, podpisane przez osob´ odpowiedzialnà;”;
+
+c) pkt 4 otrzymuje brzmienie:
+„4) stosowanie wzorca paƒstwowego do przekazywania wartoÊci jednostki miary wzorcom jednostki miary ni˝szego rz´du;”;
+
+6) § 8 otrzymuje brzmienie:
+„§ 8. 1. Dokumentacj´ wzorca paƒstwowego stanowi Êwiadectwo wzorca paƒstwowego
+z za∏àcznikami sporzàdzonymi w j´zyku
+polskim, którymi sà:
+1) ksi´ga wzorca paƒstwowego;
+2) dokumentacja techniczna;
+3) instrukcja obs∏ugi.
+2. Wchodzàce w sk∏ad za∏àczników, o których
+mowa w ust. 1 pkt 2 i 3, nast´pujàce dokumenty:
+1) raporty z wynikami porównaƒ mi´dzynarodowych,
+2) Êwiadectwa wzorcowania wydane przez
+zagraniczne instytucje metrologiczne lub
+zagraniczne laboratoria akredytowane,
+3) instrukcje obs∏ugi przyrzàdów pomiarowych i urzàdzeƒ pomocniczych
+— sporzàdzone w wersjach obcoj´zycznych nie wymagajà t∏umaczenia na j´zyk
+polski.”;
+7) w § 9 w ust. 1 pkt 5 otrzymuje brzmienie:
+„5) nazwy i dane identyfikujàce za∏àczniki do Êwiadectwa, wymienione w § 8 ust. 1.”;
+8) w § 10 w ust. 1:
+a) pkt 2 otrzymuje brzmienie:
+„2) wyniki wyznaczania charakterystyk metrologicznych wzorca paƒstwowego, w tym wy-
+
+9) uchyla si´ § 11;
+10) § 12 otrzymuje brzmienie:
+„§ 12. 1. Dokumentacja techniczna wzorca paƒstwowego zawiera opis:
+1) cz´Êci sk∏adowych wzorca paƒstwowego, wraz z ich charakterystykami
+metrologicznymi i technicznymi;
+2) zasady dzia∏ania.
+2. Dokumentacja techniczna wzorca jednostki miary b´dàcego cia∏em fizycznym
+zawiera wy∏àcznie opis tego wzorca i jego charakterystyki metrologiczne oraz
+techniczne.”;
+11) w § 13:
+a) pkt 2 otrzymuje brzmienie:
+„2) procedury pomiarowe przekazywania wartoÊci jednostki miary wzorcom jednostki
+miary ni˝szego rz´du;”,
+b) pkt 4 otrzymuje brzmienie:
+„4) informacje dotyczàce potrzeby i zakresu
+przeprowadzania okresowych przeglàdów
+i zabiegów konserwacyjnych.”.
+§ 2. Rozporzàdzenie wchodzi w ˝ycie po up∏ywie
+14 dni od dnia og∏oszenia.
+Minister Gospodarki: P. G. Woêniak
+
+ROZPORZÑDZENIE MINISTRA GOSPODARKI1)
+z dnia 28 lutego 2007 r.
+w sprawie metod badania jakoÊci biopaliw ciek∏ych
+Na podstawie art. 26 pkt 2 ustawy z dnia 25 sierpnia 2006 r. o systemie monitorowania i kontrolowania
+jakoÊci paliw (Dz. U. Nr 169, poz. 1200) zarzàdza si´, co
+nast´puje:
+§ 1. Metody badania jakoÊci biopaliw ciek∏ych:
+1) estru stanowiàcego samoistne paliwo,
+———————
+
+2) oleju nap´dowego zawierajàcego 20 % estru
+— w zakresie poszczególnych ich parametrów, okreÊla za∏àcznik do rozporzàdzenia.
+§ 2. Rozporzàdzenie wchodzi w ˝ycie po up∏ywie
+14 dni od dnia og∏oszenia.
+Minister Gospodarki: P. G. Woêniak
+
+1) Minister Gospodarki kieruje dzia∏em administracji rzàdowej — gospodarka, na podstawie § 1 ust. 2 pkt 1 rozporzàdzenia
+
+Prezesa Rady Ministrów z dnia 18 lipca 2006 r. w sprawie szczegó∏owego zakresu dzia∏ania Ministra Gospodarki
+(Dz. U. Nr 131, poz. 909).

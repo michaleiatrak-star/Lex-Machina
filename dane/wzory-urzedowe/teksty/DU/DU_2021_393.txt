@@ -1,0 +1,72 @@
+ŹRÓDŁO: Dz.U. 2021 poz. 393 (ELI DU/2021/393) - tekst jednolity; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2021/393/text.pdf
+SHA-256 PDF: 8c670ccae06ac465fa24e13be0e5f1209f28cf3d86f1bcb39eeaf53eb0f3b6a2
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2021/393; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 3 marca 2021 r.
+Poz. 393
+
+O B WIESZCZENIE
+PREZESA RADY M INISTR Ó W
+z dnia 25 lutego 2021 r.
+w sprawie ogłoszenia jednolitego tekstu rozporządzenia Rady Ministrów w sprawie wzoru kwartalnego
+sprawozdania o wysokości uiszczonej wpłaty na fundusz likwidacyjny
+1. Na podstawie art. 16 ust. 3 ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych
+aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst rozporządzenia Rady Ministrów z dnia 27 grudnia 2011 r. w sprawie wzoru kwartalnego sprawozdania o wysokości uiszczonej
+wpłaty na fundusz likwidacyjny (Dz. U. z 2012 r. poz. 43), z uwzględnieniem zmiany wprowadzonej rozporządzeniem
+Rady Ministrów z dnia 17 września 2019 r. zmieniającym rozporządzenie w sprawie wzoru kwartalnego sprawozdania
+o wysokości uiszczonej wpłaty na fundusz likwidacyjny (Dz. U. poz. 1897).
+2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity rozporządzenia nie obejmuje § 2 rozporządzenia
+Rady Ministrów z dnia 17 września 2019 r. zmieniającego rozporządzenie w sprawie wzoru kwartalnego sprawozdania
+o wysokości uiszczonej wpłaty na fundusz likwidacyjny (Dz. U. poz. 1897), który stanowi:
+„§ 2. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.”.
+Prezes Rady Ministrów: M. Morawiecki
+
+Dziennik Ustaw
+
+Poz. 393
+Załącznik do obwieszczenia Prezesa Rady Ministrów
+z dnia 25 lutego 2021 r. (poz. 393)
+
+RO ZPO RZĄDZENIE
+RADY M INISTRÓ W
+z dnia 27 grudnia 2011 r.
+w sprawie wzoru kwartalnego sprawozdania o wysokości uiszczonej wpłaty na fundusz likwidacyjny
+Na podstawie art. 38d ust. 9 ustawy z dnia 29 listopada 2000 r. ‒ Prawo atomowe (Dz. U. z 2019 r. poz. 1792 oraz
+z 2020 r. poz. 284 i 322) zarządza się, co następuje:
+§ 1. Określa się wzór kwartalnego sprawozdania o wysokości uiszczonej wpłaty na fundusz likwidacyjny, stanowiący
+załącznik do rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia1).
+
+Rozporządzenie zostało ogłoszone w dniu 13 stycznia 2012 r.
+
+Dziennik Ustaw
+
+Poz. 393
+Załącznik do rozporządzenia Rady Ministrów
+z dnia 27 grudnia 2011 r.2)
+
+WZÓR
+…………………………………………..
+
+…………………………...
+
+(nazwa i adres jednostki organizacyjnej)
+
+(miejscowość, data)
+
+KWARTALNE SPRAWOZDANIE
+o wysokości wpłaty na fundusz likwidacyjny uiszczonej za ... kwartał ... roku
+Wyprodukowana w ciągu … kwartału … roku energia elektryczna (MWh)
+Wysokość wpłaty
+Data wpłaty
+
+…......................................................................................................................... .
+(czytelny podpis z podaniem imienia i nazwiska kierownika jednostki organizacyjnej)
+
+W brzmieniu ustalonym przez § 1 rozporządzenia Rady Ministrów z dnia 17 września 2019 r. zmieniającego rozporządzenie w sprawie
+wzoru kwartalnego sprawozdania o wysokości uiszczonej wpłaty na fundusz likwidacyjny (Dz. U. poz. 1897), które weszło w życie
+z dniem 22 października 2019 r.

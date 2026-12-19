@@ -1,0 +1,114 @@
+ŹRÓDŁO: Dz.U. 2023 poz. 1159 (ELI DU/2023/1159) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2023/1159/text.pdf
+SHA-256 PDF: c99bd475d310ee3d7fc357b92db5c2091a76cf27ca94798b263229f79cb99196
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2023/1159; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 21 czerwca 2023 r.
+Poz. 1159
+ROZPORZĄDZENIE
+MINISTRA RODZINY I POLITYKI SPOŁECZNEJ 1)
+z dnia 21 czerwca 2023 r.
+w sprawie wzoru pouczenia rodziców, opiekunów prawnych lub faktycznych dziecka, któremu pracownik socjalny
+zapewnił ochronę w sytuacji zagrożenia życia lub zdrowia dziecka w związku z przemocą domową
+Na podstawie art. 12c ust. 3 ustawy z dnia 29 lipca 2005 r. o przeciwdziałaniu przemocy domowej (Dz. U. z 2021 r.
+poz. 1249 oraz z 2023 r. poz. 289 i 535) zarządza się, co następuje:
+§ 1. Rozporządzenie określa wzór pouczenia rodziców, opiekunów prawnych lub faktycznych dziecka, któremu pracownik socjalny zapewnił ochronę przez umieszczenie u innej niezamieszkującej wspólnie osoby najbliższej w rozumieniu
+art. 115 § 11 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z 2022 r. poz. 1138, z późn. zm.2)), dającej gwarancję
+zapewnienia dziecku bezpieczeństwa i należytej opieki, w rodzinie zastępczej, rodzinnym domu dziecka lub instytucjonalnej pieczy zastępczej, w sytuacji zagrożenia życia lub zdrowia dziecka w związku z przemocą domową.
+§ 2. Wzór pouczenia, o którym mowa w § 1, jest określony w załączniku do rozporządzenia.
+§ 3. Rozporządzenie wchodzi w życie z dniem 22 czerwca 2023 r.
+Minister Rodziny i Polityki Społecznej: M. Maląg
+
+Minister Rodziny i Polityki Społecznej kieruje działem administracji rządowej – zabezpieczenie społeczne, na podstawie § 1 ust. 2
+pkt 2 rozporządzenia Prezesa Rady Ministrów z dnia 6 października 2020 r. w sprawie szczegółowego zakresu działania Ministra
+Rodziny i Polityki Społecznej (Dz. U. z 2022 r. poz. 416).
+Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2022 r. poz. 1726, 1855, 2339 i 2600 oraz z 2023 r.
+poz. 289, 818 i 852.
+
+Dziennik Ustaw
+
+Załącznik do rozporządzenia
+
+Poz. 1159
+
+Ministra Rodziny i Polityki
+z dnia….
+(Dz. U.
+poz. …)
+ZałącznikSpołecznej
+do rozporządzenia
+Ministra
+Rodziny
+i Polityki
+Społecznej z dnia 21 czerwca 2023 r. (Dz. U. poz. 1159)
+
+WZÓR POUCZENIA RODZICÓW, OPIEKUNÓW PRAWNYCH LUB FAKTYCZNYCH DZIECKA,
+
+WZÓR POUCZENIA
+OPIEKUNÓW
+PRAWNYCH
+LUB FAKTYCZNYCH
+KTÓREMU
+PRACOWNIKRODZICÓW,
+SOCJALNY ZAPEWNIŁ
+OCHRONĘ
+W SYTUACJI
+ZAGROŻENIADZIECKA,
+ŻYCIA LUB
+KTÓREMU PRACOWNIK SOCJALNY ZAPEWNIŁ OCHRONĘ W SYTUACJI ZAGROŻENIA ŻYCIA
+ZDROWIA DZIECKA W ZWIĄZKU Z PRZEMOCĄ DOMOWĄ
+LUB ZDROWIA DZIECKA W ZWIĄZKU Z PRZEMOCĄ DOMOWĄ
+
+W razie zagrożenia życia lub zdrowia dziecka w związku z przemocą domową pracownik socjalny zapewnia
+dziecku ochronę przez umieszczenie go u innej niezamieszkującej wspólnie osoby najbliższej w rozumieniu
+art. 115 § 11 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z 2022 r. poz. 1138, z późn. zm.), dającej
+gwarancję zapewnienia dziecku bezpieczeństwa i należytej opieki, w rodzinie zastępczej, rodzinnym domu
+dziecka lub instytucjonalnej pieczy zastępczej (art. 12a ust. 1 ustawy z dnia 29 lipca 2005 r. o przeciwdziałaniu
+przemocy domowej (Dz. U. z 2021 r. poz. 1249, z późn. zm.)).
+
+Pracownik socjalny, który zapewnił ochronę dziecku przez umieszczenie go u innej niezamieszkującej wspólnie
+osoby najbliższej, w rodzinie zastępczej, rodzinnym domu dziecka lub instytucjonalnej pieczy zastępczej
+niezwłocznie, nie później niż w ciągu 24 godzin od zapewnienia ochrony dziecku, o fakcie zawiadamia sąd
+(art. 12a ust. 5 ustawy z dnia 29 lipca 2005 r. o przeciwdziałaniu przemocy domowej).
+
+Na czynności pracownika socjalnego, który zapewnił ochronę dziecku przez umieszczenie go u innej
+niezamieszkującej wspólnie osoby najbliższej, w rodzinie zastępczej, rodzinnym domu dziecka lub
+instytucjonalnej pieczy zastępczej, rodzicom, opiekunom prawnym lub faktycznym dziecka przysługuje
+zażalenie do sądu opiekuńczego w………………………………………….…………………………….…*
+Zażalenie wnosi się w terminie 7 dni od dnia dokonania czynności zapewnienia dziecku ochrony.
+
+Zażalenie, o którym mowa w pkt 3, może być wniesione do sądu bezpośrednio lub za pośrednictwem pracownika
+socjalnego, który zapewnił ochronę dziecku, lub funkcjonariusza Policji.
+Pracownik socjalny lub funkcjonariusz Policji, za których pośrednictwem wniesiono zażalenie, niezwłocznie
+przekazuje je do sądu (art. 12b ust. 2 ustawy z dnia 29 lipca 2005 r. o przeciwdziałaniu przemocy domowej).
+
+Sąd rozpatruje zażalenie niezwłocznie, nie później jednak niż w ciągu 24 godzin od chwili doręczenia zażalenia.
+W razie uznania bezzasadności lub nielegalności zapewnienia dziecku ochrony sąd zarządza natychmiastowe
+przekazanie dziecka rodzicom, opiekunom prawnym lub faktycznym (art. 12b ust. 3 ustawy z dnia 29 lipca 2005 r.
+o przeciwdziałaniu przemocy domowej).
+
+Rodzice, opiekunowie prawni lub faktyczni dziecka mają możliwość uzyskania nieodpłatnej pomocy prawnej.
+Zasady udzielania nieodpłatnej pomocy prawnej, świadczenia nieodpłatnego poradnictwa obywatelskiego,
+a także zasady realizacji zadań z zakresu edukacji prawnej regulują przepisy ustawy z dnia 5 sierpnia 2015 r.
+o nieodpłatnej pomocy prawnej, nieodpłatnym poradnictwie obywatelskim oraz edukacji prawnej (Dz. U. z 2021 r.
+poz. 945). Na nieodpłatną pomoc prawną można zapisać się:
+− telefonicznie – przez specjalny powiatowy numer do zapisów;
+− elektronicznie – pisząc na podany przez powiat adres e-mail lub zapisując się przy pomocy formularza
+dostępnego na stronie https://zapisy-np.ms.gov.pl.
+Lista punktów, w których można skorzystać z nieodpłatnej pomocy prawnej, znajduje się na stronie internetowej
+Ministerstwa Sprawiedliwości: https://zapisy-np.ms.gov.pl/
+Informacje o dostępnych punktach znajdują się także w siedzibach starostw powiatowych, urzędów gmin
+i urzędów miast oraz na ich stronach internetowych.
+Pouczenie otrzymałam/em.
+..........................................................................
+(czytelny podpis rodzica / opiekuna prawnego
+lub faktycznego dziecka)
+Rodzic / opiekun prawny lub faktyczny dziecka
+odmówił podpisania odbioru pouczenia.
+
+przyczyny braku podpisania odbioru pouczenia*
+…………………………………………………
+*Uzupełnia pracownik socjalny.

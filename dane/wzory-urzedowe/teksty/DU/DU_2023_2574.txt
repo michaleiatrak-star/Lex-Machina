@@ -1,0 +1,2066 @@
+ŹRÓDŁO: Dz.U. 2023 poz. 2574 (ELI DU/2023/2574) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2023/2574/text.pdf
+SHA-256 PDF: 179df3402d05a839afce303b83f663a27cc6c6938c1ffc72ade4cd0b81882a98
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2023/2574; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 28 listopada 2023 r.
+Poz. 2574
+ROZPORZĄDZENIE
+MINISTRA KLIMATU I ŚRODOWISKA 1)
+z dnia 23 listopada 2023 r.
+w sprawie sposobu i formy sporządzania wojewódzkiego planu gospodarki odpadami
+oraz wzoru planu inwestycyjnego
+Na podstawie art. 40 ust. 1 ustawy z dnia 14 grudnia 2012 r. o odpadach (Dz. U. z 2023 r. poz. 1587, 1597, 1688, 1852
+i 2029) zarządza się, co następuje:
+§ 1. 1. Wojewódzki plan gospodarki odpadami, zwany dalej „planem”, jest sporządzany w postaci papierowej lub w postaci
+elektronicznej.
+2. Informacje zawarte w planie przedstawia się w formie opisowej i w formie tabel, wskazując źródła danych.
+3. Rozmieszczenie instalacji do przetwarzania odpadów przedstawia się w planie również w formie graficznej na obszarze
+objętym planem w skali umożliwiającej naniesienie lokalizacji tych instalacji.
+4. W formie, o której mowa w ust. 3, przedstawia się rozmieszczenie co najmniej istniejących i planowanych:
+
+instalacji do przetwarzania bioodpadów, w tym instalacji do przetwarzania w procesie tlenowym (kompostownie) oraz
+instalacji do fermentacji;
+
+instalacji do recyklingu następujących frakcji z odpadów komunalnych: tworzyw sztucznych, szkła, papieru, metalu,
+drewna oraz odpadów wielomateriałowych;
+
+sortowni odpadów selektywnie zbieranych, w tym tworzyw sztucznych, szkła, papieru, metalu oraz odpadów wielomateriałowych;
+
+sortowni niesegregowanych (zmieszanych) odpadów komunalnych;
+
+instalacji do termicznego przekształcania odpadów komunalnych oraz odpadów pochodzących z przetworzenia odpadów
+komunalnych;
+
+instalacji do produkcji paliw alternatywnych;
+
+instalacji komunalnych do:
+
+mechaniczno-biologicznego przetwarzania niesegregowanych (zmieszanych) odpadów komunalnych,
+
+składowania odpadów powstających w procesie mechaniczno-biologicznego przetwarzania niesegregowanych
+(zmieszanych) odpadów komunalnych oraz pozostałości z sortowania odpadów komunalnych;
+
+składowisk odpadów innych niż niebezpieczne i obojętne, na których są składowane odpady komunalne i odpady pochodzące z przetworzenia odpadów komunalnych, które nie są instalacjami komunalnymi;
+
+składowisk odpadów innych niż niebezpieczne i obojętne nieprzyjmujących odpadów komunalnych;
+
+Minister Klimatu i Środowiska kieruje działem administracji rządowej – klimat, na podstawie § 1 ust. 2 pkt 2 rozporządzenia Prezesa
+Rady Ministrów z dnia 27 października 2021 r. w sprawie szczegółowego zakresu działania Ministra Klimatu i Środowiska (Dz. U.
+poz. 1949).
+
+Dziennik Ustaw
+
+– 2 –
+
+Poz. 2574
+
+10) składowisk odpadów obojętnych;
+11) instalacji do recyklingu zużytych opon;
+12) stacji demontażu pojazdów wycofanych z eksploatacji;
+13) zakładów przetwarzania zużytego sprzętu elektrycznego i elektronicznego;
+14) zakładów przetwarzania zużytych baterii lub zużytych akumulatorów;
+15) instalacji do regeneracji olejów odpadowych;
+16) spalarni przekształcających termicznie odpady medyczne i weterynaryjne;
+17) spalarni odpadów niebezpiecznych, w tym spalarni odpadów zawierających PCB;
+18) instalacji do unieszkodliwiania PCB (poza spalarniami);
+19) instalacji do unieszkodliwiania przeterminowanych środków ochrony roślin;
+20) składowisk odpadów przyjmujących odpady zawierające azbest;
+21) składowisk odpadów niebezpiecznych.
+5. Przedstawiając w formie, o której mowa w ust. 3, rozmieszczenie instalacji, wskazuje się instalacje do przetwarzania
+odpadów komunalnych.
+§ 2. Plan sporządza się w procesie wieloetapowym i cyklicznie ponawianym, obejmującym:
+
+zaplanowanie procesu sporządzania planu, w tym ewentualne powołanie zespołu opracowującego projekt planu;
+
+ocenę realizacji obowiązującego planu;
+
+określenie aktualnego stanu gospodarki odpadami, z uwzględnieniem podstawowych informacji charakteryzujących
+obszar, dla którego jest sporządzany plan;
+
+ustalenie przewidywanych zmian czynników związanych z gospodarką odpadami;
+
+wybór strategii i zadań w zakresie gospodarki odpadami;
+
+ustalenie długoterminowego programu strategicznego obejmującego okres co najmniej 12 lat;
+
+ustalenie krótkoterminowego planu działań obejmującego okres co najmniej 6 lat;
+
+przeprowadzenie strategicznej oceny oddziaływania na środowisko lub odstąpienie od niej zgodnie z przepisami ustawy
+z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie
+środowiska oraz o ocenach oddziaływania na środowisko (Dz. U. z 2023 r. poz. 1094, z późn. zm.2));
+
+przeprowadzenie procesu konsultacji i opiniowania zgodnie z przepisami ustawy z dnia 14 grudnia 2012 r. o odpadach;
+
+10) uchwalenie planu.
+§ 3. Wzór planu inwestycyjnego jest określony w załączniku do rozporządzenia.
+§ 4. Plany, w tym ich aktualizacje, obowiązujące w dniu wejścia w życie rozporządzenia dostosowuje się do wymogów
+określonych w rozporządzeniu w terminie 3 lat od dnia wejścia w życie rozporządzenia.
+§ 5. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.3)
+Minister Klimatu i Środowiska: A. Moskwa
+
+Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2023 r. poz. 1113, 1501, 1506, 1688, 1719, 1890, 1906
+i 2029.
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Środowiska z dnia 1 lipca 2015 r. w sprawie sposobu i formy
+sporządzania wojewódzkiego planu gospodarki odpadami oraz wzoru planu inwestycyjnego (Dz. U. poz. 1016), które traci moc
+z dniem wejścia w życie niniejszego rozporządzenia zgodnie z art. 18 ust. 2 ustawy z dnia 17 listopada 2021 r. o zmianie ustawy
+o odpadach oraz niektórych innych ustaw (Dz. U. poz. 2151 oraz z 2022 r. poz. 2687).
+
+Dziennik Ustaw
+
+– 3 –
+
+Załącznik do rozporządzenia Poz. 2574
+Ministra Klimatu i Środowiska
+Załącznik do rozporządzenia Ministra Klimatu i Środowiska
+dnia
+23 listopada
+2023
+r.2574)
+(Dz. U.
+zzdnia
+23 listopada
+2023 r. (Dz.
+U. poz.
+poz. …)
+
+WZÓR
+WZÓR
+
+PLAN INWESTYCYJNY
+I. Informacja o istniejącej infrastrukturze służącej zapobieganiu powstawania odpadów
+komunalnych oraz instalacjach, w których są przetwarzane odpady komunalne
+oraz odpady pochodzące z przetworzenia odpadów komunalnych
+TABELA 1. ISTNIEJĄCE PUNKTY SELEKTYWNEGO ZBIERANIA
+ODPADÓW KOMUNALNYCH1)
+WEDŁUG STANU NA DZIEŃ …
+
+Lokalizacja2)
+
+Liczba punktów
+selektywnego
+zbierania odpadów
+komunalnych
+
+SUMA
+
+Liczba punktów
+selektywnego
+zbierania odpadów
+komunalnych,
+w których są
+przyjmowane odpady
+do naprawy w ramach
+przygotowania do
+ponownego
+użycia / jakie rodzaje
+odpadów3), 4), 5)
+
+Liczba punktów
+selektywnego zbierania
+odpadów komunalnych,
+w których są
+przyjmowane rzeczy
+używane niebędące
+odpadem celem
+ponownego użycia4), 6)
+
+Dziennik Ustaw
+
+– 4 –
+
+Poz. 2574
+
+TABELA 2. ISTNIEJĄCA INFRASTRUKTURA SŁUŻĄCA ZAPOBIEGANIU
+POWSTAWANIA ODPADÓW KOMUNALNYCH, INNA NIŻ FUNKCJONUJĄCA
+W RAMACH PUNKTÓW SELEKTYWNEGO ZBIERANIA
+ODPADÓW KOMUNALNYCH7)
+WEDŁUG STANU NA DZIEŃ…
+
+Rodzaj
+infrastruktury8)
+
+Lokalizacja2)
+
+Podmiot prowadzący
+
+Rodzaj
+przyjmowanych
+produktów9)
+
+Lokalizacja2)
+i podmiot
+zarządzający
+
+SUMA
+
+Kody
+przetwarzanych
+odpadów
+komunalnych
+selektywnie
+zebranych3)
+
+Masa
+przetworzonych
+odpadów
+komunalnych
+selektywnie
+zebranych
+[Mg/rok]4)
+
+Moc przerobowa
+[Mg/rok]11)
+Instalacja
+przyjmująca
+Instalacja
+wyłącznie
+przyjmująca
+odpady
+odpady o kodzie
+selektywnie
+20 03 0112), 13)
+zbierane
+
+WEDŁUG STANU NA DZIEŃ …
+
+Wyposażenie14)
+
+TABELA 3. ISTNIEJĄCE SORTOWNIE SELEKTYWNIE ZBIERANYCH ODPADÓW KOMUNALNYCH10)
+
+Dziennik Ustaw
+– 5 –
+Poz. 2574
+
+Dziennik Ustaw
+
+– 6 –
+
+Poz. 2574
+
+TABELA 4. ISTNIEJĄCE INSTALACJE DO PRZETWARZANIA BIOODPADÓW15)
+W PROCESIE FERMENTACJI
+WEDŁUG STANU NA DZIEŃ …
+
+Lokalizacja2)
+i podmiot
+zarządzający
+
+Kody
+przetwarzanych
+odpadów
+komunalnych3)
+
+Masa
+przetworzonych
+odpadów
+komunalnych
+[Mg/rok]4)
+
+przerobowa
+[Mg/rok]11)
+
+Wykorzystanie
+biogazu na cele
+energetyczne16)
+
+SUMA
+
+TABELA 5. ISTNIEJĄCE INSTALACJE DO PRZETWARZANIA
+BIOODPADÓW15) W PROCESIE TLENOWYM (KOMPOSTOWANIE)
+WEDŁUG STANU NA DZIEŃ …
+
+Lokalizacja2)
+i podmiot
+zarządzający
+
+Kody
+przetwarzanych
+odpadów
+komunalnych3)
+
+SUMA
+
+Masa
+przetworzonych
+odpadów
+komunalnych
+[Mg/rok]4)
+
+Moc przerobowa
+[Mg/rok]11)
+
+Lokalizacja2) i podmiot
+zarządzający
+
+Rodzaj instalacji
+
+SUMA
+
+Masa przetworzonych
+odpadów komunalnych
+[Mg/rok]4)
+
+Moc przerobowa
+[Mg/rok]11), 18)
+
+Produkt19)
+
+Dziennik Ustaw
+
+SUMA
+
+SUMA
+
+Rodzaj przetwarzanych
+odpadów17)
+
+WEDŁUG STANU NA DZIEŃ …
+
+TABELA 6. ISTNIEJĄCE INSTALACJE DO RECYKLINGU ODPADÓW
+
+– 7 –
+Poz. 2574
+
+Dziennik
+Ustaw
+
+– 8 –
+
+Poz. 2574
+
+TABELA 7. ISTNIEJĄCE INSTALACJE KOMUNALNE DO MECHANICZNO-BIOLOGICZNEGO PRZETWARZANIA NIESEGREGOWANYCH
+(ZMIESZANYCH) ODPADÓW KOMUNALNYCH
+WEDŁUG STANU NA DZIEŃ …
+Lokalizacja
+i podmiot
+zarządzający
+
+Masa przetworzonych
+niesegregowanych
+(zmieszanych) odpadów
+komunalnych
+[Mg/rok]4)
+
+SUMA
+
+Moc przerobowa
+[Mg/rok]11)
+część mechaniczna
+(dla odpadów
+o kodzie 20 03 01)
+
+część biologiczna
+
+Lokalizacja2)
+i podmiot
+zarządzający
+
+SUMA
+
+Masa
+przetworzonych
+odpadów
+[Mg/rok] 4)
+
+Kody
+przetwarzanych
+odpadów3)
+
+Rodzaj
+instalacji21)
+
+WEDŁUG STANU NA DZIEŃ …
+
+Masa odpadów
+komunalnych oraz
+odpadów pochodzących
+z przetworzenia odpadów
+komunalnych
+dopuszczona do
+przetworzenia w instalacji
+[Mg/rok]11)
+
+Moc przerobowa
+dla wszystkich
+odpadów
+[Mg/rok]11), 18)
+
+ORAZ ODPADÓW POCHODZĄCYCH Z PRZETWORZENIA ODPADÓW KOMUNALNYCH20)
+
+TABELA 8. ISTNIEJĄCE INSTALACJE DO TERMICZNEGO PRZEKSZTAŁCANIA ODPADÓW KOMUNALNYCH
+
+Dziennik Ustaw
+– 9 –
+Poz. 2574
+
+ Ustaw
+Dziennik
+
+– 10 –
+
+Poz. 2574
+
+TABELA 9. ISTNIEJĄCE INSTALACJE KOMUNALNE
+DO SKŁADOWANIA ODPADÓW22)
+WEDŁUG STANU NA DZIEŃ …
+
+Lokalizacja2)
+i podmiot
+zarządzający
+
+Masa składowanych
+odpadów
+[Mg/rok]4), 22)
+
+Pojemność
+całkowita
+składowiska
+[m3]4)
+
+Pojemność
+pozostała
+składowiska
+[m3]4)
+
+SUMA
+
+TABELA 10. ISTNIEJĄCE INNE INSTALACJE DO PRZETWARZANIA
+ODPADÓW KOMUNALNYCH ORAZ ODPADÓW POCHODZĄCYCH
+Z PRZETWORZENIA ODPADÓW KOMUNALNYCH23)
+WEDŁUG STANU NA DZIEŃ …
+
+Rodzaj
+instalacji
+
+Lokalizacja2)
+i podmiot
+zarządzający
+
+Kody
+przetwarzanych
+odpadów
+komunalnych oraz
+odpadów
+pochodzących
+z przetworzenia
+odpadów
+komunalnych3)
+
+SUMA
+
+SUMA
+
+Masa odpadów
+komunalnych oraz
+odpadów
+pochodzących
+z przetworzenia
+odpadów
+komunalnych
+przetworzonych
+w instalacji
+[Mg/rok]4)
+
+Moc przerobowa
+[Mg/rok]11)
+
+ Ustaw
+Dziennik
+
+– 11 –
+
+Poz. 2574
+
+SUMA
+
+Lokalizacja
+
+Planowany
+zakończenia
+rozbudowy
+modernizacji
+
+Planowany
+rozpoczęcia
+rozbudowy
+modernizacji
+
+Czy w punkcie
+selektywnego
+zbierania
+odpadów
+komunalnych
+planuje się
+punkt napraw
+w ramach
+przygotowania
+do ponownego
+użycia, dla
+jakich rodzajów
+odpadów?3), 5)
+
+Czy w punkcie
+selektywnego
+zbierania odpadów
+komunalnych planuje
+się przyjmowanie
+rzeczy używanych
+niebędących
+odpadem celem
+ponownego użycia?6)
+
+Rodzaj planowanej
+inwestycji
+(rozbudowa lub
+modernizacja)
+
+LUB MODERNIZACJI1)
+
+Opis
+przedsięwzięcia,
+w ramach którego
+jest realizowana
+planowana
+inwestycja
+
+Szacowana
+kwota
+dofinansowania
+[tys. zł]
+
+Szacowany
+koszt
+planowanej
+inwestycji ze
+wskazaniem
+źródeł
+finansowania
+[tys. zł] brutto
+
+Jednostka
+realizująca
+planowaną
+inwestycję
+
+TABELA 11. PUNKTY SELEKTYWNEGO ZBIERANIA ODPADÓW KOMUNALNYCH PLANOWANE DO ROZBUDOWY
+
+i ich kosztami
+
+IIA. Infrastruktura planowana do rozbudowy lub modernizacji wraz z harmonogramem realizacji planowanych inwestycji
+
+II. Planowane inwestycje
+
+Dziennik Ustaw
+
+– 12 –
+Poz. 2574
+
+SUMA
+
+Dziennik Ustaw
+
+– 13 –
+
+Poz. 2574
+
+Rodzaj
+infrastruktury8)
+
+Lokalizacja
+
+Przyjmowane
+produkty9)
+
+Rodzaj
+planowanej
+inwestycji
+(rozbudowa
+modernizacja)
+
+SUMA
+
+SUMA
+
+SUMA
+
+Opis
+przedsięwzięcia,
+w ramach
+którego jest
+realizowana
+planowana
+inwestycja
+
+Szacowana kwota
+dofinansowania
+[tys. zł]
+
+Szacowany koszt
+planowanej inwestycji
+ze wskazaniem źródeł
+finansowania
+[tys. zł] brutto
+
+Jednostka
+realizująca
+planowaną
+inwestycję
+
+Dziennik Ustaw
+
+Planowany rok
+zakończenia
+rozbudowy lub
+modernizacji
+
+Planowany rok
+rozpoczęcia
+rozbudowy lub
+modernizacji
+
+PLANOWANA DO ROZBUDOWY LUB MODERNIZACJI7)
+
+INNA NIŻ FUNKCJONUJĄCA W RAMACH PUNKTÓW SELEKTYWNEGO ZBIERANIA ODPADÓW KOMUNALNYCH
+
+TABELA 12. ISTNIEJĄCA INFRASTRUKTURA SŁUŻĄCA ZAPOBIEGANIU POWSTAWANIA ODPADÓW KOMUNALNYCH,
+
+– 14 –
+Poz. 2574
+
+Lokalizacja
+
+przerobowa11), 12)
+[Mg/rok]
+
+Planowany rok
+zakończenia
+rozbudowy lub
+modernizacji
+
+Planowany rok
+rozpoczęcia
+rozbudowy lub
+modernizacji
+
+Kody
+przetwarzanych
+odpadów
+komunalnych
+selektywnie
+zbieranych3)
+
+Rodzaj
+planowanej
+inwestycji
+(rozbudowa lub
+modernizacja)
+
+SUMA
+
+Opis
+przedsięwzięcia,
+w ramach
+którego jest
+realizowana
+planowana
+inwestycja
+
+Szacowana kwota
+dofinansowania
+[tys. zł]
+
+Szacowany koszt
+planowanej
+inwestycji ze
+wskazaniem źródeł
+finansowania
+[tys. zł] brutto
+
+Jednostka
+realizująca
+planowaną
+inwestycję
+
+Dziennik Ustaw
+
+SUMA
+
+Rodzaj
+instalacji24)
+
+Planowane
+rozbudowie
+modernizacji
+moce
+przerobowe
+[Mg/rok]12)
+
+PLANOWANE DO ROZBUDOWY LUB MODERNIZACJI10)
+
+TABELA 13. SORTOWNIE SELEKTYWNIE ZBIERANYCH ODPADÓW KOMUNALNYCH
+
+– 15 –
+Poz. 2574
+
+Istniejące moce
+przerobowe11)
+[Mg/rok]
+
+Planowane po
+rozbudowie
+modernizacji
+moce
+przerobowe
+[Mg/rok]
+
+Planowany rok
+zakończenia
+rozbudowy lub
+modernizacji
+
+Planowany rok
+rozpoczęcia
+rozbudowy
+modernizacji
+
+Kody
+przetwarzanych
+odpadów
+komunalnych3)
+
+Rodzaj
+planowanej
+inwestycji
+(rozbudowa
+modernizacja)
+
+Opis
+przedsięwzięcia,
+w ramach którego
+jest realizowana
+planowana
+inwestycja
+
+PLANOWANE DO ROZBUDOWY LUB MODERNIZACJI
+
+SUMA
+
+Wykorzystanie
+biogazu na cele
+energetyczne16)
+
+Szacowana kwota
+dofinansowania
+[tys. zł]
+
+Szacowany koszt
+planowanej
+inwestycji ze
+wskazaniem
+źródeł
+finansowania
+[tys. zł] brutto
+
+TABELA 14. INSTALACJE DO PRZETWARZANIA BIOODPADÓW15) W PROCESIE FERMENTACJI
+
+Jednostka
+realizująca
+planowaną
+inwestycję
+
+Dziennik Ustaw
+
+SUMA
+
+Lokalizacja
+
+– 16 –
+Poz. 2574
+
+Planowany
+zakończenia
+rozbudowy
+modernizacji
+
+Kody
+przetwarzanych
+odpadów
+komunalnych3)
+
+Rodzaj
+planowanej
+inwestycji
+(rozbudowa
+modernizacja)
+
+SUMA
+
+Opis
+przedsięwzięcia,
+w ramach którego
+jest realizowana
+planowana
+inwestycja
+
+Szacowana
+kwota
+dofinansowania
+[tys. zł]
+
+Szacowany
+koszt
+planowanej
+inwestycji ze
+wskazaniem
+źródeł
+finansowania
+[tys. zł] brutto
+
+Jednostka
+realizująca
+planowaną
+inwestycję
+
+Dziennik Ustaw
+
+SUMA
+
+Lokalizacja2)
+
+Istniejące
+moce
+przerobowe11)
+[Mg/rok]
+
+Planowane po
+rozbudowie
+modernizacji
+moce
+przerobowe
+[Mg/rok]
+
+Planowany
+rozpoczęcia
+rozbudowy
+modernizacji
+
+PLANOWANE DO ROZBUDOWY LUB MODERNIZACJI
+
+TABELA 15. INSTALACJE DO PRZETWARZANIA BIOODPADÓW15) W PROCESIE TLENOWYM (KOMPOSTOWANIE)
+
+– 17 –
+Poz. 2574
+
+Rodzaj
+instalacji
+
+SUMA
+
+SUMA
+
+Planowany
+zakończenia
+rozbudowy
+modernizacji
+
+Rodzaj
+przetwarzanych
+odpadów17)
+
+Produkt19)
+
+Rodzaj
+planowanej
+inwestycji
+(rozbudowa
+modernizacja)
+
+SUMA
+
+SUMA
+
+SUMA
+
+Opis
+przedsięwzięcia,
+w ramach którego
+jest realizowana
+planowana
+inwestycja
+
+Szacowana
+kwota
+dofinansowania
+[tys. zł]
+
+Szacowany koszt
+planowanej
+inwestycji ze
+wskazaniem
+źródeł
+finansowania
+[tys. zł] brutto
+
+Jednostka
+realizująca
+planowaną
+inwestycję
+
+Dziennik Ustaw
+
+SUMA
+
+Lokalizacja2)
+
+Istniejące
+moce
+przerobowe11), 18)
+[Mg/rok]
+
+Planowane po
+rozbudowie lub
+modernizacji
+moce
+przerobowe18)
+[Mg/rok]
+
+Planowany
+rozpoczęcia
+rozbudowy
+modernizacji
+
+TABELA 16. INSTALACJE DO RECYKLINGU ODPADÓW PLANOWANE DO ROZBUDOWY LUB MODERNIZACJI
+
+– 18 –
+Poz. 2574
+
+część
+mechaniczna
+(dla odpadów
+o kodzie
+20 03 01)
+
+część
+biologiczna
+
+Istniejące moce przerobowe
+[Mg/rok]11)
+
+część
+mechaniczna
+(dla odpadów
+o kodzie
+20 03 01)
+
+część
+biologiczna
+
+Planowane po rozbudowie lub
+modernizacji moce
+przerobowe
+[Mg/rok]
+
+Planowany rok
+zakończenia
+rozbudowy lub
+modernizacji
+
+Planowany rok
+rozpoczęcia
+rozbudowy lub
+modernizacji
+
+Rodzaj
+planowanej
+inwestycji
+(rozbudowa lub
+modernizacja)
+
+LUB MODERNIZACJI
+
+SUMA
+
+Opis
+przedsięwzięcia,
+w ramach
+którego jest
+realizowana
+planowana
+inwestycja
+
+Szacowana kwota
+dofinansowania25), 26)
+[tys. zł]
+
+Szacowany koszt
+planowanej inwestycji ze
+wskazaniem źródeł
+finansowania
+[tys. zł] brutto
+
+NIESEGREGOWANYCH (ZMIESZANYCH) ODPADÓW KOMUNALNYCH PLANOWANE DO ROZBUDOWY
+
+TABELA 17. INSTALACJE KOMUNALNE DO MECHANICZNO-BIOLOGICZNEGO PRZETWARZANIA
+
+Jednostka
+realizująca
+planowaną
+inwestycję
+
+Dziennik Ustaw
+
+SUMA
+
+Lokalizacja2)
+
+– 19 –
+Poz. 2574
+
+Istniejące
+moce
+przerobowe11)
+[Mg/rok]
+
+Planowane po
+rozbudowie
+modernizacji
+moce
+przerobowe
+[Mg/rok]
+
+Planowana do
+przetworzenia
+w instalacji
+masa odpadów
+komunalnych
+oraz odpadów
+pochodzących
+z przetworzenia
+odpadów
+komunalnych
+[Mg/rok]
+
+Rodzaj
+instalacji21)
+
+Planowany
+zakończenia
+rozbudowy
+modernizacji
+
+Planowany
+rozpoczęcia
+rozbudowy
+modernizacji
+
+Kody
+przetwarzanych
+odpadów3)
+
+Rodzaj
+planowanej
+inwestycji
+(rozbudowa
+modernizacja)
+
+PLANOWANE DO ROZBUDOWY LUB MODERNIZACJI20)
+
+SUMA
+
+Opis
+przedsięwzięcia,
+w ramach
+którego jest
+realizowana
+planowana
+inwestycja
+
+ORAZ ODPADÓW POCHODZĄCYCH Z PRZETWORZENIA ODPADÓW KOMUNALNYCH
+
+Szacowana kwota
+dofinansowania25), 26)
+[tys. zł]
+
+Szacowany koszt
+planowanej
+inwestycji ze
+wskazaniem
+źródeł
+finansowania
+[tys. zł] brutto
+
+TABELA 18. INSTALACJE DO TERMICZNEGO PRZEKSZTAŁCANIA ODPADÓW KOMUNALNYCH
+
+Jednostka
+realizująca
+planowaną
+inwestycję
+
+Dziennik Ustaw
+
+SUMA
+
+Lokalizacja
+
+– 20 –
+Poz. 2574
+
+Pojemność,
+o jaką planuje się
+rozbudować
+składowisko
+odpadów [m3]
+
+Planowana do
+składowania
+masa
+odpadów22)
+[tys. Mg]
+
+Planowany rok
+zakończenia
+rozbudowy lub
+modernizacji
+
+Rodzaj
+planowanej
+inwestycji
+(rozbudowa lub
+modernizacja)
+
+SUMA
+
+Opis
+przedsięwzięcia,
+w ramach
+którego jest
+realizowana
+planowana
+inwestycja
+
+Szacowana kwota
+dofinansowania26)
+[tys. zł]
+
+Szacowany koszt
+planowanej
+inwestycji ze
+wskazaniem źródeł
+finansowania
+[tys. zł] brutto
+
+Jednostka
+realizująca
+planowaną
+inwestycję
+
+Dziennik Ustaw
+
+SUMA
+
+Lokalizacja2)
+
+Istniejąca
+wolna
+pojemność
+składowiska
+odpadów
+[m3]
+
+Planowany rok
+rozpoczęcia
+rozbudowy lub
+modernizacji
+
+PLANOWANE DO ROZBUDOWY LUB MODERNIZACJI
+
+TABELA 19. INSTALACJE KOMUNALNE DO SKŁADOWANIA ODPADÓW22)
+
+– 21 –
+Poz. 2574
+
+SUMA
+
+SUMA
+
+Planowane po
+rozbudowie
+modernizacji
+moce
+przerobowe
+[Mg/rok]
+
+Planowany rok
+zakończenia
+rozbudowy lub
+modernizacji
+
+Kody
+przetwarzanych
+odpadów
+komunalnych
+oraz odpadów
+pochodzących
+z przetworzenia
+odpadów
+komunalnych3)
+
+Rodzaj
+planowanej
+inwestycji
+(rozbudowa lub
+modernizacja)
+
+SUMA
+
+SUMA
+
+SUMA
+
+Opis
+przedsięwzięcia,
+w ramach
+którego jest
+realizowana
+planowana
+inwestycja
+
+Szacowana kwota
+dofinansowania25), 26)
+[tys. zł]
+
+Szacowany koszt
+planowanej inwestycji ze
+wskazaniem źródeł
+finansowania
+[tys. zł] brutto
+
+Jednostka
+realizująca
+planowaną
+inwestycję
+
+Dziennik Ustaw
+
+SUMA
+
+Lokalizacja2)
+
+Istniejące
+moce
+przerobowe11)
+[Mg/rok]
+
+Planowany rok
+rozpoczęcia
+rozbudowy lub
+modernizacji
+
+Z PRZETWORZENIA ODPADÓW KOMUNALNYCH PLANOWANE DO ROZBUDOWY LUB MODERNIZACJI23)
+
+TABELA 20. INNE INSTALACJE DO PRZETWARZANIA ODPADÓW KOMUNALNYCH ORAZ ODPADÓW POCHODZĄCYCH
+
+Rodzaj
+instalacji
+
+– 22 –
+Poz. 2574
+
+Lokalizacja
+
+SUMA
+
+Czy w punkcie
+selektywnego
+zbierania odpadów
+komunalnych planuje
+się przyjmowanie
+rzeczy używanych
+niebędących
+odpadem celem
+ponownego użycia?6)
+
+SUMA
+
+Opis
+przedsięwzięcia,
+w ramach którego
+jest realizowana
+planowana
+inwestycja
+
+Szacowana kwota
+dofinansowania
+[tys. zł]
+
+Szacowany koszt
+planowanej
+inwestycji ze
+wskazaniem źródeł
+finansowania
+[tys. zł] brutto
+
+Jednostka
+realizująca
+planowaną
+inwestycję
+
+Dziennik Ustaw
+
+Planowany rok
+zakończenia budowy
+
+Planowany rok
+rozpoczęcia budowy
+
+Czy przy punkcie
+selektywnego zbierania
+odpadów komunalnych
+planuje się punkt
+napraw w ramach
+przygotowania do
+ponownego użycia, dla
+jakich rodzajów
+odpadów?3), 5)
+
+TABELA 21. PLANOWANE NOWE PUNKTY SELEKTYWNEGO ZBIERANIA ODPADÓW KOMUNALNYCH1)
+
+IIB. Planowane nowe inwestycje wraz z harmonogramem realizacji planowanych inwestycji i ich kosztami
+
+– 23 –
+Poz. 2574
+
+Rodzaj
+infrastruktury8)
+
+Lokalizacja
+
+Przyjmowane
+produkty9)
+
+SUMA
+
+SUMA
+
+SUMA
+
+Opis
+przedsięwzięcia,
+w ramach
+którego jest
+realizowana
+planowana
+inwestycja
+
+Szacowana kwota dofinansowania
+[tys. zł]
+
+Szacowany koszt planowanej
+inwestycji ze wskazaniem źródeł
+finansowania
+[tys. zł] brutto
+
+Jednostka
+realizująca
+planowaną
+inwestycję
+
+Dziennik Ustaw
+
+Planowany rok
+zakończenia budowy
+
+Planowany rok
+rozpoczęcia budowy
+
+INNA NIŻ FUNKCJONUJĄCA W RAMACH PUNKTÓW SELEKTYWNEGO ZBIERANIA ODPADÓW KOMUNALNYCH7)
+
+TABELA 22. PLANOWANA INFRASTRUKTURA SŁUŻĄCA ZAPOBIEGANIU POWSTAWANIA ODPADÓW KOMUNALNYCH,
+
+– 24 –
+Poz. 2574
+
+Lokalizacja2)
+
+SUMA
+
+Rodzaj
+instalacji24)
+
+Planowane
+moce
+przerobowe
+[Mg/rok]12)
+
+Planowana masa
+odpadów
+komunalnych do
+przetworzenia
+w instalacji
+[Mg/rok]
+
+Planowany rok
+zakończenia
+budowy
+
+Planowany rok
+rozpoczęcia
+budowy
+
+Kody
+przetwarzanych
+odpadów
+komunalnych
+selektywnie
+zbieranych3)
+
+SUMA
+
+Opis
+przedsięwzięcia,
+w ramach
+którego jest
+realizowana
+planowana
+inwestycja
+
+Szacowana kwota
+dofinansowania
+[tys. zł]
+
+Szacowany koszt
+planowanej
+inwestycji ze
+wskazaniem źródeł
+finansowania
+[tys. zł] brutto
+
+Jednostka
+realizująca
+planowaną
+inwestycję
+
+TABELA 23. PLANOWANE NOWE SORTOWNIE SELEKTYWNIE ZBIERANYCH ODPADÓW KOMUNALNYCH10)
+
+Dziennik Ustaw
+– 25 –
+Poz. 2574
+
+Lokalizacja2)
+
+Planowane
+moce
+przerobowe
+[Mg/rok]
+
+Planowana masa
+odpadów
+komunalnych do
+przetworzenia
+w instalacji
+[Mg/rok]
+
+Planowany rok
+zakończenia
+budowy
+
+Planowany rok
+rozpoczęcia
+budowy
+
+Kody
+przetwarzanych
+odpadów
+komunalnych3)
+
+Opis
+przedsięwzięcia,
+w ramach
+którego jest
+realizowana
+planowana
+inwestycja
+
+SUMA
+
+Planowane
+wykorzystanie
+biogazu na cele
+energetyczne16)
+
+Szacowana kwota
+dofinansowania
+[tys. zł]
+
+Szacowany koszt
+planowanej inwestycji
+ze wskazaniem źródeł
+finansowania
+[tys. zł] brutto
+
+Jednostka
+realizująca
+planowaną
+inwestycję
+
+TABELA 24. PLANOWANE NOWE INSTALACJE DO PRZETWARZANIA BIOODPADÓW15) W PROCESIE FERMENTACJI
+
+Dziennik Ustaw
+– 26 –
+Poz. 2574
+
+Lokalizacja2)
+
+Planowane
+moce
+przerobowe
+[Mg/rok]
+
+Planowana masa
+odpadów
+komunalnych do
+przetworzenia
+w instalacji
+[Mg/rok]
+
+Kody
+przetwarzanych
+odpadów
+komunalnych3)
+
+SUMA
+
+Opis
+przedsięwzięcia,
+w ramach
+którego jest
+realizowana
+planowana
+inwestycja
+
+Szacowana kwota
+dofinansowania
+[tys. zł]
+
+Szacowany koszt
+planowanej inwestycji ze
+wskazaniem źródeł
+finansowania
+[tys. zł] brutto
+
+Jednostka
+realizująca
+planowaną
+inwestycję
+
+Dziennik Ustaw
+
+Planowany rok
+zakończenia
+budowy
+
+Planowany rok
+rozpoczęcia
+budowy
+
+(KOMPOSTOWANIE)
+
+TABELA 25. PLANOWANE NOWE INSTALACJE DO PRZETWARZANIA BIOODPADÓW15) W PROCESIE TLENOWYM
+
+– 27 –
+Poz. 2574
+
+Rodzaj
+instalacji
+
+SUMA
+
+SUMA
+
+Planowany rok
+zakończenia
+budowy
+
+Planowany rok
+rozpoczęcia
+budowy
+
+Rodzaj
+przetwarzanych
+odpadów17)
+
+Produkt19)
+
+SUMA
+
+SUMA
+
+SUMA
+
+Opis
+przedsięwzięcia,
+w ramach
+którego jest
+realizowana
+planowana
+inwestycja
+
+Szacowana
+kwota
+dofinansowania
+[tys. zł]
+
+Szacowany
+koszt
+planowanej
+inwestycji ze
+wskazaniem
+źródeł
+finansowania
+[tys. zł] brutto
+
+Jednostka
+realizująca
+planowaną
+inwestycję
+
+Dziennik Ustaw
+
+SUMA
+
+Lokalizacja2)
+
+Planowane
+moce
+przerobowe18)
+[Mg/rok]
+
+Planowana masa
+odpadów
+komunalnych do
+przetworzenia
+w instalacji
+[Mg/rok]
+
+TABELA 26. PLANOWANE NOWE INSTALACJE DO RECYKLINGU ODPADÓW
+
+– 28 –
+Poz. 2574
+
+SUMA
+
+część
+mechaniczna
+(dla odpadów
+o kodzie
+20 03 01)
+
+Lokalizacja2)
+
+Planowany
+zakończenia
+budowy
+
+Planowany
+rozpoczęcia
+budowy
+
+SUMA
+
+Opis
+przedsięwzięcia,
+w ramach
+którego jest
+realizowana
+planowana
+inwestycja
+
+Szacowana kwota
+dofinansowania25), 26), 27)
+[tys. zł]
+
+Szacowany koszt
+planowanej inwestycji ze
+wskazaniem źródeł
+finansowania
+[tys. zł] brutto
+
+Jednostka
+realizująca
+planowaną
+inwestycję
+
+Dziennik Ustaw
+
+część
+biologiczna
+
+Planowane moce przerobowe
+[Mg/rok]
+
+Planowana masa
+niesegregowanych
+(zmieszanych)
+odpadów
+komunalnych do
+przetworzenia
+w instalacji
+[Mg/rok]
+
+NIESEGREGOWANYCH (ZMIESZANYCH) ODPADÓW KOMUNALNYCH
+
+TABELA 27. PLANOWANE NOWE INSTALACJE KOMUNALNE DO MECHANICZNO-BIOLOGICZNEGO PRZETWARZANIA
+
+– 29 –
+Poz. 2574
+
+SUMA
+
+Planowane
+moce
+przerobowe
+[Mg/rok]
+
+Lokalizacja
+
+Planowany rok
+zakończenia budowy
+
+Planowany rok
+rozpoczęcia budowy
+
+Kody
+przetwarzanych
+odpadów3)
+
+Rodzaj
+instalacji21)
+
+SUMA
+
+Opis
+przedsięwzięcia,
+w ramach
+którego jest
+realizowana
+planowana
+inwestycja
+
+Szacowana kwota
+dofinansowania25), 26)
+[tys. zł]
+
+Szacowany koszt
+planowanej inwestycji ze
+wskazaniem źródeł
+finansowania
+[tys. zł] brutto
+
+Jednostka
+realizująca
+planowaną
+inwestycję
+
+Dziennik Ustaw
+
+Planowana do
+przetworzenia
+w instalacji
+masa odpadów
+komunalnych
+oraz odpadów
+pochodzących
+z przetworzenia
+odpadów
+komunalnych
+[Mg/rok]
+
+ORAZ ODPADÓW POCHODZĄCYCH Z PRZETWORZENIA ODPADÓW KOMUNALNYCH20)
+
+TABELA 28. PLANOWANE NOWE INSTALACJE DO TERMICZNEGO PRZEKSZTAŁCANIA ODPADÓW KOMUNALNYCH
+
+– 30 –
+Poz. 2574
+
+Lokalizacja
+
+Planowana
+pojemność
+składowiska
+odpadów
+[m3]
+
+Planowana do
+składowania masa
+odpadów22)
+[tys. Mg]
+
+Planowany rok
+zakończenia
+budowy
+
+Planowany rok
+rozpoczęcia
+budowy
+
+SUMA
+
+Opis
+przedsięwzięcia,
+w ramach
+którego jest
+realizowana
+planowana
+inwestycja
+
+Szacowana kwota
+dofinansowania26), 27)
+[tys. zł]
+
+Szacowany koszt planowanej
+inwestycji ze wskazaniem
+źródeł finansowania
+[tys. zł] brutto
+
+Jednostka
+realizująca
+planowaną
+inwestycję
+
+TABELA 29. PLANOWANE NOWE INSTALACJE KOMUNALNE DO SKŁADOWANIA ODPADÓW22)
+
+Dziennik Ustaw
+– 31 –
+Poz. 2574
+
+SUMA
+
+SUMA
+
+SUMA
+
+Lokalizacja2)
+
+Planowane
+moce
+przerobowe
+[Mg/rok]
+
+Planowany rok
+zakończenia
+budowy
+
+Planowany rok
+rozpoczęcia
+budowy
+
+Kody
+przetwarzanych
+odpadów
+komunalnych oraz
+odpadów
+pochodzących
+z przetworzenia
+odpadów
+komunalnych3)
+
+SUMA
+
+SUMA
+
+SUMA
+
+Opis
+przedsięwzięcia,
+w ramach
+którego jest
+realizowana
+planowana
+inwestycja
+
+Szacowana kwota
+dofinansowania25), 26)
+[tys. zł]
+
+Szacowany koszt
+planowanej
+inwestycji ze
+wskazaniem źródeł
+finansowania
+[tys. zł] brutto
+
+Jednostka
+realizująca
+planowaną
+inwestycję
+
+Dziennik Ustaw
+
+Planowana do
+przetworzenia
+w instalacji masa
+odpadów komunalnych
+oraz odpadów
+pochodzących
+z przetworzenia
+odpadów komunalnych
+[Mg/rok]
+
+ORAZ ODPADÓW POCHODZĄCYCH Z PRZETWORZENIA ODPADÓW KOMUNALNYCH 23)
+
+TABELA 30. PLANOWANE NOWE INNE INSTALACJE DO PRZETWARZANIA ODPADÓW KOMUNALNYCH
+
+Rodzaj
+instalacji
+
+– 32 –
+Poz. 2574
+
+Nazwa składowiska
+odpadów
+
+Planowany
+termin
+zakończenia
+rekultywacji
+
+SUMA
+
+Opis
+przedsięwzięcia,
+w ramach którego
+jest realizowana
+inwestycja
+
+Szacowana kwota
+dofinansowania25), 26)
+[tys. zł]
+
+Jednostka realizująca
+inwestycję
+
+Dziennik Ustaw
+
+SUMA
+
+Lokalizacja2)
+
+Rekultywowana
+powierzchnia
+[ha]
+
+Szacowany koszt
+inwestycji ze
+wskazaniem źródeł
+finansowania
+[tys. zł] brutto
+
+WRAZ Z HARMONOGRAMEM REALIZACJI INWESTYCJI I ICH KOSZTAMI
+
+TABELA 31. INWESTYCJE POLEGAJĄCE NA ZAMKNIĘCIU I REKULTYWACJI SKŁADOWISK ODPADÓW
+
+III. Inwestycje polegające na zamknięciu i rekultywacji składowisk odpadów
+
+– 33 –
+Poz. 2574
+
+Dziennik
+Ustaw
+
+– 34 –
+
+Poz. 2574
+
+Ob j aś n ie ni a:
+Podać z wyłączeniem mobilnego zbierania odpadów i innej nieprofesjonalnej działalności w zakresie zbierania
+odpadów oraz aptek.
+Podać nazwę gminy albo gmin alternatywnych dla lokalizacji inwestycji, a w przypadku instalacji istniejącej
+oraz instalacji planowanej do rozbudowy lub modernizacji oraz składowiska przeznaczonego do rekultywacji
+podać adres.
+Podać zgodnie z rozporządzeniem Ministra Klimatu i Środowiska z dnia 2 stycznia 2020 r. w sprawie katalogu
+odpadów (Dz. U. poz. 10). W przypadku instalacji podać kody odpadów dopuszczone do przetwarzania na
+podstawie decyzji administracyjnych.
+Podać dla roku, dla którego są dostępne najbardziej aktualne dane. W przypadku instalacji należy podać łączną
+masę przetworzonych odpadów, bez wyodrębnienia dla każdego kodu odpadów.
+Przez przygotowanie do ponownego użycia, zgodnie z art. 3 ust. 1 pkt 22 ustawy z dnia 14 grudnia 2012 r.
+o odpadach (Dz. U. z 2023 r. poz. 1587, z późn. zm.), rozumie się odzysk polegający na sprawdzeniu,
+czyszczeniu lub naprawie, w ramach którego produkty lub części produktów, które wcześniej stały się
+odpadami, są przygotowywane do tego, aby mogły być ponownie wykorzystywane bez jakichkolwiek innych
+czynności wstępnego przetwarzania.
+Przez ponowne użycie, zgodnie z art. 3 ust. 1 pkt 18 ustawy z dnia 14 grudnia 2012 r. o odpadach, rozumie się
+działanie polegające na wykorzystywaniu produktów lub części produktów niebędących odpadami ponownie
+do tego samego celu, do którego były przeznaczone.
+Podanie informacji jest fakultatywne.
+Punkty napraw, punkty wymiany rzeczy używanych itp.
+Podać rodzaj przyjmowanych produktów, np. tekstylia, sprzęt elektryczny i elektroniczny, meble, materiały
+i produkty budowlane itp.
+Dotyczy również instalacji przyjmujących niesegregowane (zmieszane) odpady komunalne.
+Podać na podstawie wydanych decyzji administracyjnych.
+Podać moc przerobową dla odpadów selektywnie zbieranych.
+Zgodnie z art. 15 ust. 2 ustawy z dnia 19 lipca 2019 r. o zmianie ustawy o utrzymaniu czystości i porządku
+w gminach oraz niektórych innych ustaw (Dz. U. poz. 1579, z późn. zm.) podmiot prowadzący w dniu
+6 września 2022 r. sortownię odpadów przetwarzającą niesegregowane (zmieszane) odpady komunalne,
+stanowiącą, zgodnie z dotychczasowymi przepisami, regionalną instalację do przetwarzania odpadów
+komunalnych, może przetwarzać niesegregowane (zmieszane) odpady komunalne, nie dłużej niż do dnia
+1 stycznia 2024 r.
+Np. sortery optyczne, możliwość uzdatniania stłuczki szklanej, automatyczne wydzielanie frakcji nieżelaznej.
+Dla odpadów o kodach 15 01 03, 20 01 08, 20 01 38, 20 02 01, 20 03 02.
+Podać odpowiednio: wytwarzanie energii elektrycznej, wytwarzanie energii cieplnej, wytwarzanie chłodu,
+wytwarzanie biometanu, wytwarzanie energii w kogeneracji, inne (podać jakie), brak.
+Podać według rodzajów wytwarzanych odpadów w strumieniu odpadów komunalnych, takich jak: tworzywa
+sztuczne (ze wskazaniem ich poszczególnych rodzajów, np. PS, PET, PP, HDPE, o ile są znane), szkło, papier,
+metal, drewno, odpady wielomateriałowe, zużyte baterie i zużyte akumulatory, zużyty sprzęt elektryczny
+i elektroniczny.
+Podać całkowitą moc przerobową instalacji (uwzględniającą również przetwarzanie odpadów pochodzących
+ze strumienia odpadów innego niż komunalne).
+Podać, jaki produkt powstaje/powstanie z odpadów poddanych recyklingowi.
+Dotyczy odpadów komunalnych, które nie zostały zebrane selektywnie, frakcji energetycznej wytworzonej
+w instalacji do mechaniczno-biologicznego lub mechanicznego przetwarzania niesegregowanych
+(zmieszanych) odpadów komunalnych oraz paliwa alternatywnego wytwarzanego z udziałem odpadów
+komunalnych.
+Podać rodzaj instalacji: spalarnia, współspalarnia. W przypadku współspalarni należy podać typ instalacji, tj.
+cementownia, elektrociepłownia, ciepłownia lub inna, a także jakie odpady, oprócz odpadów komunalnych
+oraz odpadów pochodzących z przetworzenia odpadów komunalnych, są lub będą spalane. Informacje te
+należy wyszczególnić jako osobną kategorię w polu: Kody przetwarzanych odpadów.
+Dotyczy odpadów powstających w procesie mechaniczno-biologicznego przetwarzania niesegregowanych
+(zmieszanych) odpadów komunalnych oraz pozostałości z sortowania odpadów komunalnych.
+Np. instalacje do odzysku, w tym recyklingu odpadów zawierających znaczne ilości surowców
+najistotniejszych z ekonomicznego punktu widzenia, których dostawy są obarczone wysokim ryzykiem
+(surowców krytycznych) (poza instalacjami ujętymi w tabelach 6, 16 i 26), instalacje do produkcji paliwa
+alternatywnego wytwarzanego z udziałem odpadów komunalnych.
+
+Dziennik
+Ustaw
+
+– 35 –
+
+Poz. 2574
+
+Dotyczy następujących rodzajów instalacji: sortownia selektywnie zbieranych odpadów komunalnych,
+instalacja do mechaniczno-biologicznego przetwarzania niesegregowanych (zmieszanych) odpadów
+komunalnych, sortownia niesegregowanych (zmieszanych) odpadów komunalnych i instalacja do produkcji
+paliw lub inna instalacja (podać jaka).
+W wybranych obszarach wsparcie dla tego typu projektów będzie potencjalnie możliwe ze środków krajowych,
+jednak w tym przypadku finansowanie będzie musiało być zgodne z doprecyzowanymi przez akty delegowane
+przyjmowane przez Komisję Europejską ramami przepisów, tworzonymi w obszarze rozporządzenia
+Parlamentu Europejskiego i Rady (UE) 2020/852 z dnia 18 czerwca 2020 r. w sprawie ustanowienia ram
+ułatwiających zrównoważone inwestycje, zmieniające rozporządzenie (UE) 2019/2088 (Dz. Urz. UE L 198
+z 22.06.2020, str. 13, z późn. zm.).
+Wsparcie dla tego typu projektów będzie możliwe ze środków Unii Europejskiej (UE) w odniesieniu do
+inwestycji uwzględnionych w ramach wdrażania perspektywy środków UE na lata 2021–2027
+z uwzględnieniem wyłączeń z zakresu potencjalnego wsparcia z Europejskiego Funduszu Rozwoju
+Regionalnego (EFRR) i Funduszu Spójności w ramach programów operacyjnych w perspektywie finansowej
+UE, o których mowa w art. 7 ust. 1 lit. f i g rozporządzenia Parlamentu Europejskiego i Rady 2021/1058 z dnia
+24 czerwca 2021 r. w sprawie Europejskiego Funduszu Rozwoju Regionalnego i Funduszu Spójności (Dz. Urz.
+UE L 231 z 30.06.2021, str. 60, z późn. zm.).
+Biorąc pod uwagę ustalone na poziomie UE wyłączenia z zakresu wsparcia z EFRR oraz Funduszu Spójności
+w ramach programów operacyjnych w perspektywie finansowej UE na lata 2021–2027, o których mowa
+w art. 7 ust. 1 lit. f i g rozporządzenia Parlamentu Europejskiego i Rady 2021/1058 z dnia 24 czerwca 2021 r.
+w sprawie Europejskiego Funduszu Rozwoju Regionalnego i Funduszu Spójności, wsparcia ze środków UE
+nie powinny uzyskać w Polsce instalacje wykazane w tabeli 27, tj. planowane nowe instalacje komunalne do
+mechaniczno-biologicznego przetwarzania niesegregowanych (zmieszanych) odpadów komunalnych oraz
+instalacje wykazane w tabeli 29, tj. planowane nowe instalacje komunalne do składowania odpadów.

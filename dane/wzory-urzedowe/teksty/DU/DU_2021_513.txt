@@ -1,0 +1,693 @@
+ŹRÓDŁO: Dz.U. 2021 poz. 513 (ELI DU/2021/513) - tekst jednolity; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2021/513/text.pdf
+SHA-256 PDF: 9a92c103cc4f1c96e4ebe7c7aeff1c784520f52adc93b323604ba342deb51b6e
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2021/513; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 22 marca 2021 r.
+Poz. 513
+OBWIESZCZENIE
+MINISTRA ROZWOJU, PRACY I TECHNOLOGII 1)
+z dnia 19 lutego 2021 r.
+w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Infrastruktury i Rozwoju
+w sprawie wzorów protokołów z kontroli systemu ogrzewania lub systemu klimatyzacji
+1. Na podstawie art. 16 ust. 3 ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych
+aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst rozporządzenia Ministra Infrastruktury i Rozwoju z dnia 17 lutego 2015 r. w sprawie wzorów protokołów z kontroli systemu
+ogrzewania lub systemu klimatyzacji (Dz. U. poz. 247), z uwzględnieniem zmian wprowadzonych rozporządzeniem Ministra
+Inwestycji i Rozwoju z dnia 6 września 2019 r. zmieniającym rozporządzenie w sprawie wzorów protokołów z kontroli systemu ogrzewania lub systemu klimatyzacji (Dz. U. poz. 1827).
+2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity rozporządzenia nie obejmuje § 2 i § 3 rozporządzenia Ministra Inwestycji i Rozwoju z dnia 6 września 2019 r. zmieniającego rozporządzenie w sprawie wzorów protokołów z kontroli systemu ogrzewania lub systemu klimatyzacji (Dz. U. poz. 1827), które stanowią:
+„§ 2. Protokoły z kontroli systemu ogrzewania lub systemu klimatyzacji sporządzone przed dniem wejścia w życie
+niniejszego rozporządzenia zachowują ważność do terminu następnej kontroli wskazanej w tych protokołach.
+§ 3. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.”.
+Minister Rozwoju, Pracy i Technologii: J. Gowin
+
+Minister Rozwoju, Pracy i Technologii kieruje działem administracji rządowej – budownictwo, planowanie i zagospodarowanie
+przestrzenne oraz mieszkalnictwo, na podstawie § 1 ust. 2 pkt 1 rozporządzenia Prezesa Rady Ministrów z dnia 6 października
+2020 r. w sprawie szczegółowego zakresu działania Ministra Rozwoju, Pracy i Technologii (Dz. U. poz. 1718).
+
+Dziennik Ustaw
+
+– 2 –
+
+Poz. 513
+Załącznik do obwieszczenia Ministra Rozwoju, Pracy
+i Technologii z dnia 19 lutego 2021 r. (poz. 513)
+
+ROZPORZĄDZENIE
+MINISTRA INFRASTRUKTURY I ROZWOJU 1)
+z dnia 17 lutego 2015 r.
+w sprawie wzorów protokołów z kontroli systemu ogrzewania lub systemu klimatyzacji
+Na podstawie art. 30 ustawy z dnia 29 sierpnia 2014 r. o charakterystyce energetycznej budynków (Dz. U. z 2021 r.
+poz. 497) zarządza się, co następuje:
+§ 1. Określa się wzory:
+
+protokołu z kontroli systemu ogrzewania, o której mowa w art. 23 ust. 1 pkt 1 ustawy z dnia 29 sierpnia 2014 r. o charakterystyce energetycznej budynków, stanowiący załącznik nr 1 do rozporządzenia;
+
+2) 	 protokołu z kontroli systemu klimatyzacji, o której mowa w art. 23 ust. 1 pkt 2 ustawy z dnia 29 sierpnia 2014 r. o charakterystyce energetycznej budynków, stanowiący załącznik nr 2 do rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie z dniem 9 marca 2015 r.
+
+Obecnie działem administracji rządowej – budownictwo, planowanie i zagospodarowanie przestrzenne oraz mieszkalnictwo kieruje
+Minister Rozwoju, Pracy i Technologii, na podstawie § 1 ust. 2 pkt 1 rozporządzenia Prezesa Rady Ministrów z dnia 6 października
+2020 r. w sprawie szczegółowego zakresu działania Ministra Rozwoju, Pracy i Technologii (Dz. U. poz. 1718).
+
+Dziennik Ustaw
+
+– 3 –
+
+Załączniki do rozporządzenia Poz. 513
+Ministra Inwestycji i Rozwoju
+z dnia 6 września 2019 r. (poz.
+Załączniki do rozporządzenia Ministra Infrastruktury
+i ……)
+Rozwoju z dnia 17 lutego 2015 r.
+Załącznik
+Załącznik
+Nr 1 nr 1
+
+Wzór protokołu z kontroli systemu ogrzewania
+WZÓR PROTOKOŁU
+Z KONTROLI SYSTEMU OGRZEWANIA
+PROTOKÓŁ Z KONTROLI SYSTEMU OGRZEWANIA
+Numer protokołu1)
+Dane identyfikacyjne budynku
+Rodzaj budynku2)
+Przeznaczenie budynku3)
+Adres budynku
+Rok oddania budynku do użytkowania
+Powierzchnia całkowita budynku
+Kubatura budynku
+Świadectwo charakterystyki energetycznej budynku
+Dokumentacja techniczna budynku
+Roczne projektowe obciążenie cieplne5)
+
+tak (nr świadectwa w wykazie …………….4))
+brak
+pełna
+częściowa
+brak
+…………….. kWh/rok
+
+Dane identyfikacyjne systemu ogrzewania wraz z oceną sprawności systemu i dostosowania go do potrzeb
+użytkowych budynku
+1. Ogólne informacje dotyczące systemu ogrzewania
+Rok wykonania systemu ogrzewania
+Liczba kotłów podstawowych
+Liczba kotłów rezerwowych
+Całkowita nominalna moc zainstalowanych kotłów
+…………….. kW
+Rodzaj paliwa
+ kolektory słoneczne
+ pompa ciepła
+ kominek
+Alternatywne źródło ciepła
+ piec kaflowy
+ energia elektryczna
+ inne ……………….
+ brak
+Temperatura obliczeniowa: Tz/Tp
+…………….. ºC
+ regularna
+Częstotliwość przeglądów i konserwacji
+ wg potrzeb
+ brak
+2. Kocioł6)
+ ogrzewanie
+Przeznaczenie kotła
+ ogrzewanie i przygotowanie ciepłej wody użytkowej
+Rodzaj paliwa
+Typ, model
+Moc nominalna
+…………….. kW
+Ocena dostosowania systemu do potrzeb użytkowych  zadowalające
+budynku (porównanie mocy nominalnej kotła  niezadowalające
+z wielkością zapotrzebowania na ciepło do  uwagi ………………….
+ogrzewania)
+Rok produkcji kotła
+Sprawność przy mocy nominalnej
+Typ paleniska/palnika
+Zakres zmian mocy kotła
+…………….. kW
+Sposób regulacji wydajności paleniska/palnika
+ wizualnie zadowalający
+Stan izolacji termicznej kotła
+ wizualnie niezadowalający
+ uwagi ………………….
+
+Wygenerowano z centralnego rejestru charakterystyki energetycznej budynków
+
+W brzmieniu ustalonym przez § 1 pkt 1 rozporządzenia Ministra Inwestycji i Rozwoju z dnia 6 września 2019 r. zmieniającego rozporządzenie w sprawie wzorów protokołów z kontroli systemu ogrzewania lub systemu klimatyzacji (Dz. U. poz. 1827), które weszło w życie z dniem 10 października 2019 r.
+
+Dziennik Ustaw
+
+– 4 –
+
+2.1. Pomiar sprawności kotła6) 7)
+Zawartość O2 lub CO2 w spalinach suchych
+Temperatura spalin za kotłem
+Temperatura powietrza doprowadzanego do spalania
+Wilgotność powietrza w pomieszczeniu kotła
+Jawna strata kominowa
+Sprawność obliczona kotła
+Ocena sprawności kotła (porównanie sprawności
+obliczonej z wartościami uzyskiwanymi w najlepszych
+dostępnych na rynku rozwiązaniach)
+3. Przekazywanie ciepła do pomieszczeń
+Sposób przekazywania ciepła w pomieszczeniach
+
+Sposób rozdziału czynnika grzejnego
+
+Typ grzejników
+
+Usytuowanie i zabudowa grzejników
+
+…………….. %
+…………….. ºC
+…………….. ºC
+…………….. % RH
+…………….. %
+…………….. %
+ zadowalająca
+ niezadowalająca
+ uwagi ………………….
+
+4. Regulacja
+Sposób regulacji miejscowej
+
+Zakres regulacji miejscowej
+
+Sposób regulacji w źródle ciepła
+
+Nastawy regulacyjne
+
+Programowanie obniżenia temperatury
+
+Możliwość zmiany parametrów regulacji
+użytkownika
+Instrukcja obsługi urządzeń regulacyjnych
+Regulacja hydrauliczna instalacji
+
+Poz. 513
+
+przez 
+
+grzejniki
+ogrzewanie podłogowe
+ogrzewanie powietrzne
+inne ……………….
+dolny
+górny
+dwururowy
+jednorurowy
+pionowy
+poziomy
+inny ……………….
+brak
+elektryczne bezpośrednie: konwektorowe,
+promiennikowe i podłogowe kablowe
+elektryczne akumulacyjne
+wodne członowe
+wodne płytowe
+inne ……………….
+brak
+przy ścianie zewnętrznej
+przy ścianie wewnętrznej
+grzejniki zabudowane
+nie dotyczy
+zawory termostatyczne
+automatyczna
+inny …………….
+brak
+P-1K
+P-2K
+inny …………….
+brak
+stała nastawa
+regulacja pogodowa
+inny …………….
+brak
+zadowalające
+niezadowalające
+uwagi ………………….
+nocne
+w okresie świątecznym
+inny …………….
+brak
+źródło ciepła: tak
+źródło ciepła: nie
+odbiorniki: tak
+odbiorniki: nie
+sposób regulacji ……………….
+ocena działania ………………..
+brak
+
+Wygenerowano z centralnego rejestru charakterystyki energetycznej budynków
+
+płaszczyznowe,
+
+Dziennik Ustaw
+
+– 5 –
+
+5. Przesył ciepła
+Rodzaj dystrybucji
+Stan powierzchni przewodów
+Szczelność przewodów
+Stan izolacji termicznej przewodów
+Izolacja termiczna
+nieogrzewanych
+
+przewodów
+
+System odpowietrzenia
+
+strefach
+
+Poz. 513
+
+pompowa, typ ……………….., moc …………….. kW
+grawitacyjna
+brak
+wizualnie zadowalający
+wizualnie niezadowalający
+uwagi ………………….
+wizualnie zadowalający
+wizualnie niezadowalający
+uwagi ………………….
+wizualnie zadowalający
+wizualnie niezadowalający
+uwagi ………………….
+uwagi ………………….
+otwarty
+zamknięty
+brak
+
+Zalecenia określające zakres i rodzaj robót budowlano-instalacyjnych, które mają wpływ na poprawę efektywności
+energetycznej systemu ogrzewania
+Zalecenia dla właściciela lub zarządcy budynku
+
+Informacje na temat kontroli systemu ogrzewania
+Data kontroli
+Podstawa prawna kontroli
+Termin następnej kontroli
+Załączniki
+Przeprowadzający kontrolę systemu ogrzewania
+Imię i nazwisko:
+Nr wpisu do wykazu8):
+Data wystawienia protokołu:
+
+Podpis
+
+Osoba zlecająca kontrolę (podpis): …………………………………….
+Objaśnienia
+
+Nr protokołu w wykazie protokołów z kontroli systemu ogrzewania lub systemu klimatyzacji, nadany w systemie teleinformatycznym,
+w którym prowadzony jest centralny rejestr charakterystyki energetycznej budynków, o którym mowa w art. 31 ust. 1 pkt 4 ustawy z dnia
+29 sierpnia 2014 r. o charakterystyce energetycznej budynków (Dz. U. z 2021 r. poz. 497).
+Rodzaj budynku: mieszkalny, zamieszkania zbiorowego, użyteczności publicznej, rekreacji indywidualnej, gospodarczy, produkcyjny,
+magazynowy.
+Należy określić zgodnie z przepisami wydanymi na podstawie art. 7 ust. 2 pkt 1 ustawy z dnia 7 lipca 1994 r. − Prawo budowlane (Dz. U.
+z 2020 r. poz. 1333, z późn. zm.), np. budynek przeznaczony na potrzeby opieki zdrowotnej.
+Nr świadectwa charakterystyki energetycznej w wykazie świadectw charakterystyki energetycznej, nadany w systemie
+teleinformatycznym, w którym prowadzony jest centralny rejestr charakterystyki energetycznej budynków, o którym mowa w art. 31
+ust. 1 pkt 3 ustawy z dnia 29 sierpnia 2014 r. o charakterystyce energetycznej budynków. Numer świadectwa wpisuje się, jeżeli
+świadectwo zostało sporządzone po dniu 8 marca 2015 r.
+Rocznego projektowego obciążenia cieplnego nie podaje się w przypadku braku świadectwa charakterystyki energetycznej lub braku
+projektu budowlanego rozpatrywanego budynku.
+W przypadku występowania w budynku kilku kotłów, tabelę tę należy wypełnić dla każdego kotła oddzielnie.
+Wg załącznika C do Polskiej Normy dotyczącej systemów ogrzewczych w budynkach – inspekcje kotłów i systemów ogrzewczych oraz
+pkt A.1 załącznika A do Polskiej Normy dotyczącej wymagań dotyczących przenośnych przyrządów elektrycznych do pomiaru
+parametrów gazu spalinowego urządzeń grzewczych: wymagania podstawowe i metody badań. Wartości współczynników w zależności
+od rodzaju paliwa przyjmuje się następująco: dla paliw gazowych i płynnych − na podstawie pkt A.1 załącznika A do Polskiej Normy
+dotyczącej wymagań dotyczących przenośnych przyrządów elektrycznych do pomiaru parametrów gazu spalinowego urządzeń
+grzewczych: wymagania podstawowe i metody badań, dla paliw stałych − na podstawie informacji uzyskanej od producenta przyrządu
+pomiarowego. Pomiar przy standardowym obciążeniu cieplnym.
+Wykaz osób uprawnionych do kontroli systemu ogrzewania lub systemu klimatyzacji, o którym mowa w art. 31 ust. 1 pkt 2 ustawy z dnia
+29 sierpnia 2014 r. o charakterystyce energetycznej budynków.
+
+Wygenerowano z centralnego rejestru charakterystyki energetycznej budynków
+
+Dziennik Ustaw
+
+– 6 –
+
+Poz. 513
+Załącznik
+Załącznik
+Nr 2nr 2
+
+WZÓR PROTOKOŁU
+Z KONTROLI
+SYSTEMU
+KLIMATYZACJI
+Wzór protokołu
+z kontroli systemu
+klimatyzacji
+PROTOKÓŁ Z KONTROLI SYSTEMU KLIMATYZACJI
+Numer protokołu1)
+Dane identyfikacyjne budynku
+Rodzaj budynku2)
+Przeznaczenie budynku3)
+Adres budynku
+Rok oddania budynku do użytkowania
+Powierzchnia całkowita budynku
+Kubatura budynku
+Świadectwo charakterystyki energetycznej 
+budynku
+Dokumentacja techniczna budynku
+Obciążenie wewnętrzne budynku
+
+Ochrona przed zyskami słonecznymi
+
+tak (nr świadectwa w wykazie …………….4))
+brak
+pełna
+częściowa
+brak
+liczba osób: …………………
+projektowe obciążenie chłodnicze: ………….. kW
+żaluzje, markizy, zacienienia zewnętrzne
+żaluzje, rolety, elementy wewnętrzne
+szkło pochłaniające
+zacienienia
+inne ………………..
+brak
+
+Dane identyfikacyjne systemu klimatyzacji wraz z oceną sprawności systemu i dostosowania go do potrzeb
+użytkowych budynku5)
+1. Ogólne informacje dotyczące systemu klimatyzacji
+Rok wykonania systemu klimatyzacji
+Liczba systemów chłodzenia
+2. Źródło chłodu
+ sprężarkowe urządzenie chłodnicze
+ absorpcyjne urządzenie chłodnicze
+ split
+Rodzaj źródła chłodu
+ multi split
+ VRF
+ inne ……………….
+Moc nominalna urządzenia chłodniczego
+…………….. kW
+Rzeczywiste obciążenie chłodnicze źródła …………….. kW
+chłodu
+Rodzaj czynnika chłodniczego
+Wskaźnik
+sezonowej
+efektywności
+energetycznej SEER urządzenia chłodniczego
+Znamionowy
+wskaźnik
+efektywności
+energetycznej EER (dotyczy klimatyzatorów
+kanałowych)
+Ocena sprawności źródła chłodu (porównanie  zadowalająca
+wskaźników
+efektywności
+urządzenia  niezadowalająca
+chłodniczego z wartościami uzyskiwanymi  uwagi …………………………..
+w najlepszych dostępnych na rynku
+rozwiązaniach)
+Ocena dostosowania systemu do potrzeb  zadowalające
+użytkowych budynku (porównanie mocy  niezadowalające
+nominalnej
+urządzenia
+chłodniczego  uwagi …………………………..
+z rzeczywistym obciążeniem chłodniczym
+źródła chłodu)
+
+Wygenerowano z centralnego rejestru charakterystyki energetycznej budynków
+
+W brzmieniu ustalonym przez § 1 pkt 2 rozporządzenia, o którym mowa w odnośniku 2.
+
+Dziennik Ustaw
+
+– 7 –
+
+Rodzaj regulacji mocy chłodniczej
+
+Nastawy regulacyjne
+Stan techniczny urządzenia zewnętrznego
+Konserwacja urządzenia
+
+dwupołożeniowa
+skokowa
+ciągła
+inna ……………….
+zadowalające
+niezadowalające
+uwagi ………………….
+wizualnie zadowalający
+wizualnie niezadowalający
+uwagi ………………….
+regularna
+wg potrzeb
+brak
+
+system wodny
+za pomocą czynnika chłodniczego
+
+wizualnie zadowalający
+wizualnie niezadowalający
+uwagi ………………….
+wizualnie zadowalający
+wizualnie niezadowalający
+uwagi ………………….
+wizualnie zadowalający
+wizualnie niezadowalający
+uwagi ………………….
+wizualnie zadowalający
+wizualnie niezadowalający
+uwagi ………………….
+
+3. Rozprowadzanie chłodu
+Rozprowadzanie chłodu
+3.1. Rurociągi
+Stan powierzchni
+Szczelność
+Stan izolacji
+Stan armatury
+3.2. Pompy
+Całkowita moc nominalna
+Sposób eksploatacji
+Stan techniczny
+4. Przekazywanie chłodu do pomieszczeń6)
+Przekazywanie chłodu do pomieszczeń
+4.1. Wentylacja i klimatyzacja6)
+Rodzaj wentylacji
+
+Rodzaj odzyskiwania ciepła
+
+Rodzaj układu automatycznej regulacji
+strumienia powietrza wentylacyjnego
+
+Rodzaj układu automatycznej regulacji mocy
+chłodniczej
+
+………….. kW
+ z regulacją
+ wg potrzeb
+ wizualnie zadowalający
+ wizualnie niezadowalający
+ uwagi ……………………
+
+instalacja wentylacji i klimatyzacji
+klimakonwektory wentylatorowe
+klimatyzatory
+inne …………………………….7)
+
+naturalna
+hybrydowa
+mechaniczna wywiewna
+mechaniczna nawiewna
+mechaniczna nawiewno-wywiewna
+wymiennik obrotowy
+wymiennik krzyżowy
+wymiennik przeciwprądowy
+wymiennik z czynnikiem pośredniczącym
+pompa ciepła
+recyrkulacja
+inny ………………..
+brak
+włącz-wyłącz
+czasowa
+według potrzeb (DCV)
+inny ………………..
+brak
+centralna
+strefowa
+pomieszczeniowa
+inny ………………..
+brak
+
+Wygenerowano z centralnego rejestru charakterystyki energetycznej budynków
+
+Poz. 513
+
+Dziennik Ustaw
+
+– 8 –
+
+Ocena układów automatycznej regulacji
+
+zadowalająca
+niezadowalająca
+uwagi ………………..
+
+Poz. 513
+
+Łączny strumień powietrza wentylacyjnego
+…………… m3/h
+w budynku
+Łączna moc elektryczna silników do napędu
+…………… kW
+wentylatorów w budynku
+Moc właściwa wentylatora – średnia dla
+…………… W/(m3/s)
+budynku
+Ocena mocy właściwej wentylatorów
+ wymaganie spełnione
+(porównanie wartości mocy właściwej
+ wymaganie niespełnione
+z wartością wynikającą z przepisów
+ uwagi ………………….
+techniczno-budowlanych)
+4.1.1. Centrale klimatyzacyjne lub oddzielne urządzenia do uzdatniania powietrza6)
+ wizualnie zadowalający
+Stan techniczny
+ wizualnie niezadowalający
+ uwagi ……………………
+ regularna
+Konserwacja
+ wg potrzeb
+ brak
+ zadowalające
+Ocena działania
+ niezadowalające
+ uwagi ……………………
+4.1.2. Przewody wentylacyjne6)
+ wizualnie zadowalający
+Stan powierzchni
+ wizualnie niezadowalający
+ uwagi ……………………
+ wizualnie zadowalająca
+Szczelność
+ wizualnie niezadowalająca
+ uwagi ………………….
+ wizualnie zadowalający
+Stan izolacji
+ wizualnie niezadowalający
+ uwagi ………………….
+ wizualnie zadowalający
+Stan wyposażenia
+ wizualnie niezadowalający
+ uwagi ………………….
+ bez zastrzeżeń
+ lokalny dyskomfort
+ nieefektywne usuwanie zanieczyszczeń
+Ocena rozdziału powietrza wentylacyjnego
+ nieprawidłowe kierunki przepływu powietrza
+ nie dotyczy
+ inne uwagi ………………..
+4.2. Klimakonwektory wentylatorowe6)
+Liczba
+Moc chłodząca
+……………… kW
+Strumień powietrza wentylacyjnego
+……………… m3/h
+Moc silnika wentylatora
+……………… kW
+Moc właściwa wentylatora
+……………… W/(m3/s)
+ regularna
+Konserwacja
+ wg potrzeb
+ brak
+ zadowalające
+Ocena działania
+ niezadowalające
+ uwagi ………………….
+ brak
+Układ regulacji
+ tak, typ……………………………….
+ zadowalające
+Nastawy regulacyjne
+ niezadowalające
+ uwagi ………………….
+4.3. Klimatyzatory (jednostki wewnętrzne klimatyzatorów typu split, multi split, VRF lub klimatyzatory
+jednoczęściowe)6)
+Liczba
+Moc chłodząca
+……………… kW
+Strumień powietrza wentylacyjnego
+……………… m3/h
+Moc silnika wentylatora
+……………… kW
+Moc właściwa wentylatora
+……………… W/(m3/s)
+Wygenerowano z centralnego rejestru charakterystyki energetycznej budynków
+
+Dziennik Ustaw
+
+– 9 –
+
+Konserwacja
+Ocena działania
+Układ regulacji
+Nastawy regulacyjne
+4.4. Inne6) 7)
+
+Poz. 513
+
+regularna
+wg potrzeb
+brak
+zadowalające
+niezadowalające
+uwagi ………………….
+brak
+tak, typ……………………………….
+zadowalające
+niezadowalające
+uwagi ………………….
+
+Zalecenia określające zakres i rodzaj robót budowlano-instalacyjnych, które mają wpływ na poprawę efektywności
+energetycznej systemu klimatyzacji5)
+Zalecenia dla właściciela lub zarządcy budynku
+
+Informacje na temat kontroli systemu klimatyzacji
+Data kontroli
+Podstawa prawna kontroli
+Termin następnej kontroli
+Załączniki
+Przeprowadzający kontrolę systemu klimatyzacji
+Imię i nazwisko:
+Nr wpisu do wykazu8):
+Data wystawienia protokołu:
+
+Podpis
+
+Osoba zlecająca kontrolę (podpis): …………………………………….
+
+Objaśnienia
+
+Nr protokołu w wykazie protokołów z kontroli systemu ogrzewania lub systemu klimatyzacji, nadany w systemie teleinformatycznym,
+w którym prowadzony jest centralny rejestr charakterystyki energetycznej budynków, o którym mowa w art. 31 ust. 1 pkt 4 ustawy z dnia
+29 sierpnia 2014 r. o charakterystyce energetycznej budynków (Dz. U. z 2021 r. poz. 497).
+Rodzaj budynku: mieszkalny, zamieszkania zbiorowego, użyteczności publicznej, rekreacji indywidualnej, gospodarczy, produkcyjny,
+magazynowy.
+Należy określić zgodnie z przepisami wydanymi na podstawie art. 7 ust. 2 pkt 1 ustawy z dnia 7 lipca 1994 r. − Prawo budowlane (Dz. U.
+z 2020 r. poz. 1333, z późn. zm.), np. budynek przeznaczony na potrzeby opieki zdrowotnej.
+Nr świadectwa charakterystyki energetycznej w wykazie świadectw charakterystyki energetycznej, nadany w systemie
+teleinformatycznym, w którym prowadzony jest centralny rejestr charakterystyki energetycznej budynków, o którym mowa w art. 31
+ust. 1 pkt 3 ustawy z dnia 29 sierpnia 2014 r. o charakterystyce energetycznej budynków. Numer świadectwa wpisuje się, jeżeli
+świadectwo zostało sporządzone po dniu 8 marca 2015 r.
+W przypadku występowania w budynku kilku niezależnych systemów klimatyzacji (tzn. posiadających więcej niż jeden rodzaj źródła
+chłodu lub zasilanych z oddzielnego źródła chłodu), tabelę tę należy wypełnić dla każdego systemu oddzielnie.
+W przypadku wyboru sposobu przekazywania chłodu do pomieszczeń, należy wypełnić tylko te tabele, które dotyczą tego sposobu.
+W przypadku występowania innego niż podano w tabeli rozwiązania przekazywania chłodu do pomieszczeń, należy odpowiednio
+dostosować tabelę do potrzeb kontroli tego systemu.
+Wykaz osób uprawnionych do kontroli systemu ogrzewania lub systemu klimatyzacji, o którym mowa w art. 31 ust. 1 pkt 2 ustawy z dnia
+29 sierpnia 2014 r. o charakterystyce energetycznej budynków.
+
+Wygenerowano z centralnego rejestru charakterystyki energetycznej budynków

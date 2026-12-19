@@ -1,0 +1,260 @@
+ŹRÓDŁO: Dz.U. 2015 poz. 526 (ELI DU/2015/526) - tekst jednolity; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2015/526/text.pdf
+SHA-256 PDF: d358c9f56e31dfbfd06cb909dd394307b322755ebd8de2f6ddddc2d33092bdf1
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2015/526; wzory_urzedowe.py sprawdz --online)
+
+Marek Głuch
+
+DZIENNIK USTAW
+
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 15 kwietnia 2015 r.
+Poz. 526
+
+OBWIESZCZENIE
+Ministra sprawiedliwości
+
+z dnia 26 marca 2015 r.
+
+w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Sprawiedliwości w sprawie określenia wzoru
+oświadczenia o stanie rodzinnym, majątku, dochodach i źródłach utrzymania osoby fizycznej ubiegającej się
+o ustanowienie adwokata lub radcy prawnego
+
+1. Na podstawie art. 16 ust. 3 ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych
+aktów prawnych (Dz. U. z 2011 r. Nr 197, poz. 1172 i Nr 232, poz. 1378) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst rozporządzenia Ministra Sprawiedliwości z dnia 15 kwietnia 2010 r. w sprawie określenia wzoru
+oświadczenia o stanie rodzinnym, majątku, dochodach i źródłach utrzymania osoby fizycznej ubiegającej się o ustanowienie adwokata lub radcy prawnego (Dz. U. Nr 65, poz. 418), z uwzględnieniem zmiany wprowadzonej rozporządzeniem
+Ministra Sprawiedliwości z dnia 26 lutego 2014 r. zmieniającym rozporządzenie w sprawie określenia wzoru oświadczenia
+o stanie rodzinnym, majątku, dochodach i źródłach utrzymania osoby fizycznej ubiegającej się o ustanowienie adwokata lub
+radcy prawnego (Dz. U. poz. 340).
+2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity rozporządzenia nie obejmuje § 2 rozporządzenia
+Ministra Sprawiedliwości z dnia 26 lutego 2014 r. zmieniającego rozporządzenie w sprawie określenia wzoru oświadczenia
+o stanie rodzinnym, majątku, dochodach i źródłach utrzymania osoby fizycznej ubiegającej się o ustanowienie adwokata lub
+radcy prawnego (Dz. U. poz. 340), który stanowi:
+
+„§ 2. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.”.
+Minister Sprawiedliwości: C. Grabarczyk
+
+Dziennik Ustaw
+
+Poz. 526
+
+Załącznik do obwieszczenia Ministra Sprawiedliwości
+z dnia 26 marca 2015 r. (poz. 526)
+
+Rozporządzenie
+ministra sprawiedliwości
+z dnia 15 kwietnia 2010 r.
+
+w sprawie określenia wzoru oświadczenia o stanie rodzinnym, majątku, dochodach i źródłach utrzymania osoby
+fizycznej ubiegającej się o ustanowienie adwokata lub radcy prawnego
+
+Na podstawie art. 1171 § 6 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2014 r.
+poz. 101, z późn. zm.1)) zarządza się, co następuje:
+
+§ 1. Rozporządzenie określa:
+
+wzór oświadczenia o stanie rodzinnym, majątku, dochodach i źródłach utrzymania osoby fizycznej ubiegającej się
+o ustanowienie adwokata lub radcy prawnego, umożliwiający stronie złożenie jednego oświadczenia w razie składania
+wniosku o ustanowienie adwokata lub radcy prawnego wraz z wnioskiem o zwolnienie od kosztów sądowych;
+
+sposób udostępniania wzoru druków tych oświadczeń.
+
+§ 2. Ustala się wzór oświadczenia o stanie rodzinnym, majątku, dochodach i źródłach utrzymania osoby fizycznej ubiegającej się o ustanowienie adwokata lub radcy prawnego, stanowiący załącznik do rozporządzenia.
+§ 3. 1. Wzór druku oświadczenia udostępnia się nieodpłatnie w budynkach:
+sądów rejonowych i ich wydziałach zamiejscowych;
+
+sądów okręgowych oraz ich ośrodkach zamiejscowych i wydziałach zamiejscowych;
+
+sądów apelacyjnych.
+
+2. Wzór druku oświadczenia udostępnia się nieodpłatnie na stronie internetowej www.ms.gov.pl.
+
+§ 4. Rozporządzenie wchodzi w życie z dniem ogłoszenia2).
+
+Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2014 r. poz. 293, 379, 435, 567, 616, 945, 1091, 1161,
+1296, 1585, 1626, 1741 i 1924 oraz z 2015 r. poz. 2, 4 i 218.
+Rozporządzenie zostało ogłoszone w dniu 21 kwietnia 2010 r.
+
+Dziennik Ustaw
+
+Poz. 526
+
+WZÓR
+
+WZÓR
+
+Załącznikdo
+do rozporządzenia
+Ministra Sprawiedliwości
+Załącznik
+rozporządzenia
+z dnia 15 kwietnia 2010 r.3)
+Ministra Sprawiedliwości z dnia
+15 kwietnia 2010 r.3)
+
+OŚWIADCZENIE O STANIE RODZINNYM, MAJĄTKU, DOCHODACH
+I ŹRÓDŁACH UTRZYMANIA
+POUCZENIE
+
+1) Druk należy wypełnić czytelnie, dokonując wpisów bez skreśleń i poprawek.
+2) Każdą rubrykę niezacieniowaną należy wypełnić przez wpisanie odpowiedniej treści.
+3) Jeżeli wniosek o ustanowienie adwokata lub radcy prawnego jest składany wraz z wnioskiem o zwolnienie
+od kosztów sądowych, dołącza się tylko jedno oświadczenie.
+4) Jeżeli oświadczenie nie będzie zawierało wszystkich wymaganych danych, wnioskodawca zostanie
+zobowiązany do poprawienia lub uzupełnienia oświadczenia w terminie tygodniowym od dnia otrzymania
+wezwania. Po bezskutecznym upływie terminu przewodniczący zwraca wniosek o ustanowienie adwokata
+lub radcy prawnego lub wniosek o zwolnienie od kosztów sądowych.
+5) Jeżeli nie jest możliwe wpisanie wszystkich danych w druku, należy umieścić te dane na dodatkowej karcie
+formatu A4, ze wskazaniem uzupełnianej rubryki. Pod dodaną treścią należy złożyć podpis.
+6) Dane w oświadczeniu należy wpisać według stanu istniejącego w dniu jego sporządzenia.
+7) Sąd może zarządzić stosowne dochodzenie, jeżeli na podstawie okoliczności sprawy lub oświadczeń strony
+przeciwnej powziął wątpliwości co do rzeczywistego stanu majątkowego strony domagającej się
+ustanowienia lub zastępowanej przez ustanowionego adwokata lub radcę prawnego bądź strony domagającej
+się zwolnienia od kosztów sądowych lub z niego korzystającej (art. 119¹ ustawy z dnia 17 listopada 1964 r.
+– Kodeks postępowania cywilnego (Dz. U. z 2014 r. poz. 101, z późn. zm.); art. 109 ust. 1 ustawy z dnia
+28 lipca 2005 r. o kosztach sądowych w sprawach cywilnych (Dz. U. z 2014 r. poz. 1025, z późn. zm.)).
+8) Stronę, która uzyskała zwolnienie od kosztów sądowych na skutek świadomego podania nieprawdziwych
+okoliczności, sąd, cofając zwolnienie, skazuje na grzywnę w wysokości do 1000 złotych. Niezależnie od
+obowiązku uiszczenia grzywny strona powinna uiścić wszystkie przepisane opłaty i pokryć obciążające ją
+wydatki. Osobę, która ponownie zgłosiła wniosek o zwolnienie od kosztów sądowych, świadomie podając
+nieprawdziwe okoliczności o stanie rodzinnym, majątku, dochodach i źródłach utrzymania, sąd, odrzucając
+wniosek, skazuje na grzywnę w wysokości do 2000 złotych (art. 111 ustawy z dnia 28 lipca 2005 r.
+o kosztach sądowych w sprawach cywilnych (Dz. U. z 2014 r. poz. 1025, z późn. zm.)).
+9) Stronę, która uzyskała ustanowienie adwokata lub radcy prawnego na skutek świadomego podania
+nieprawdziwych okoliczności, sąd skaże na grzywnę w wysokości do 5000 złotych, niezależnie od jej
+obowiązku uiszczenia wynagrodzenia adwokata lub radcy prawnego (art. 120 § 4 w zw. z art. 163 § 1
+ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2014 r. poz. 101, z późn. zm.)).
+
+1. Sąd, do którego jest składane oświadczenie
+
+(nazwa i siedziba sądu, ewentualnie również właściwy wydział)
+
+2. Sygnatura sprawy
+
+(wpisuje się, gdy oświadczenie jest składane po złożeniu pozwu lub wniosku)
+
+3. Dane osoby składającej wniosek
+
+W brzmieniu ustalonym przez § 1 rozporządzenia Ministra Sprawiedliwości z dnia 26 lutego 2014 r.
+zmieniającego rozporządzenie w sprawie określenia wzoru oświadczenia o stanie rodzinnym, majątku,
+dochodach i źródłach utrzymania osoby fizycznej ubiegającej się o ustanowienie adwokata lub radcy
+prawnego (Dz. U. poz. 340), które weszło w życie z dniem 2 kwietnia 2014 r.
+
+W brzmieniu ustalonym przez § 1 rozporządzenia Ministra Sprawiedliwości z dnia 26 lutego 2014 r. zmieniającego rozporządzenie
+w sprawie określenia wzoru oświadczenia o stanie rodzinnym, majątku, dochodach i źródłach utrzymania osoby fizycznej ubiegającej
+się o ustanowienie adwokata lub radcy prawnego (Dz. U. poz. 340), które weszło w życie z dniem 2 kwietnia 2014 r.
+
+Dziennik Ustaw
+
+Poz. 526
+
+Imię i nazwisko, numer PESEL, a w wypadku przedsiębiorców dodatkowo NIP
+
+(w razie nieposiadania numeru PESEL należy podać imię ojca i imię matki; w razie nieposiadania NIP-u należy
+podać informację o jego braku)
+
+4. Stan rodzinny
+
+(należy wpisać dane osób pozostających we wspólnym gospodarstwie domowym z wnioskodawcą: małżonka
+lub osoby pozostającej we wspólnym pożyciu z wnioskodawcą, wstępnych, zstępnych i osób pozostających
+w stosunku przysposobienia lub pod opieką wnioskodawcy, powinowatych)
+
+Rodzaj stosunku łączącego
+wskazaną osobę
+
+Data urodzenia
+
+z wnioskodawcą
+
+Imię i nazwisko
+
+5. Majątek
+
+(należy wpisać stan majątkowy wnioskodawcy, wskazując jednocześnie tytuł prawny (np. własność, użytkowanie
+wieczyste); jeżeli przedmioty wchodzące w skład majątku są przedmiotem współwłasności lub współużytkowania
+wieczystego, należy w stosunku do każdego z nich podać udział lub zaznaczyć, że wchodzą w skład majątku
+objętego małżeńską wspólnością majątkową)
+
+Nieruchomości
+
+nieruchomość przeznaczona do stałego zamieszkiwania przez wnioskodawcę (nieruchomość
+zabudowana domem mieszkalnym lub mieszkanie)
+
+(należy podać adres, powierzchnię działki, domu, mieszkania w m2 i szacunkową wartość)
+
+nieruchomość rolna
+
+(należy podać adres, powierzchnię w hektarach, szacunkową wartość i sposób rolniczego wykorzystania; jeżeli
+nieruchomość stanowi gospodarstwo rolne, należy wskazać osobno powierzchnię gruntów rolnych i leśnych,
+liczbę budynków, liczbę i rodzaj urządzeń służących do produkcji, liczbę i rodzaj inwentarza żywego)
+
+Dziennik Ustaw
+
+Poz. 526
+
+inne nieruchomości
+
+(należy podać adres, powierzchnię w hektarach lub w m², szacunkową wartość i sposób wykorzystania)
+
+Pozostały majątek
+oszczędności
+
+(należy wpisać wartość nominalną i walutę kwot znajdujących się na rachunkach bankowych oraz posiadanych
+zasobów pieniężnych w gotówce)
+
+papiery wartościowe i inne prawa majątkowe, np. udziały, polisy inwestycyjne, jednostki
+uczestnictwa w funduszach inwestycyjnych, polisolokaty
+
+(należy wpisać rodzaj i wartość nominalną lub szacunkową)
+
+wierzytelności
+
+(w przypadku wierzytelności pieniężnych należy wpisać należność (kwotę pieniężną) przypadającą od innej osoby
+lub osób oraz termin, w jakim powinna być zapłacona; w przypadku wierzytelności niepieniężnych należy podać
+obowiązek niepieniężny, który ma spełnić inna osoba lub osoby, jego wartość szacunkową i termin jego
+spełnienia; należy także podać sposób zabezpieczenia wierzytelności, np. weksel, hipoteka, przewłaszczenie na
+zabezpieczenie)
+
+inne przedmioty wartościowe (ruchomości) o wartości wyższej niż 5000 zł, np. samochody
+i inne pojazdy mechaniczne, maszyny, urządzenia elektroniczne, biżuteria, sprzęt RTV i AGD
+(należy wpisać nazwę, rodzaj/typ, rok produkcji oraz szacunkową wartość każdego przedmiotu odrębnie)
+
+Dziennik Ustaw
+
+Poz. 526
+
+gospodarstwie domowym
+
+6. Dochody i źródła utrzymania wnioskodawcy i osób pozostających we wspólnym
+(należy wpisać odrębnie dla każdej osoby wszystkie dochody i źródła utrzymania np. z tytułu wynagrodzenia
+za pracę, emerytury, renty, działalności wykonywanej osobiście – w tym z wykonania umów cywilnoprawnych,
+pełnienia obowiązków społecznych lub obywatelskich, zasiadania w zarządach, radach nadzorczych i komisjach
+osób prawnych, z praw autorskich, pokrewnych, praw własności przemysłowej oraz innych praw twórcy, z najmu,
+dzierżawy, dywidend, dopłat do produkcji rolniczej i działów specjalnych produkcji rolnej, alimentów)
+
+Dochód miesięczny/roczny
+
+Imię i nazwisko
+
+Z jakiego tytułu
+
+netto
+
+(należy podać wysokość dochodu
+i właściwy okres rozliczeniowy)
+
+7. Zobowiązania i stałe wydatki
+
+(należy wpisać np. kredyty, pożyczki, raty leasingowe, alimenty, czynsze najmu, dzierżawy, koszty ponoszone
+na mieszkanie, opłaty za media, koszty leczenia, rehabilitacji, ubezpieczenia majątku)
+
+Dziennik Ustaw
+
+Poz. 526
+
+10. Podpis wnioskodawcy
+
+9. Miejscowość i data
+
+8. Inne dane, które wnioskodawca uważa za istotne

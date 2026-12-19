@@ -1,0 +1,143 @@
+ŹRÓDŁO: Dz.U. 2015 poz. 674 (ELI DU/2015/674) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2015/674/text.pdf
+SHA-256 PDF: e9c3a0ccda0a51bd37dff3c1d4216217c8b100ec81d7841a8102620e3fa8c3bc
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2015/674; wzory_urzedowe.py sprawdz --online)
+
+Marek Głuch
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 14 maja 2015 r.
+Poz. 674
+
+RO ZP O R ZĄ D ZE N I E
+
+M INI S TR A ZD RO WI A 1)
+z dnia 13 maja 2015 r.
+
+w sprawie wzorów zaświadczeń lekarskich2)
+
+Na podstawie art. 39 ust. 6 ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym (Dz. U. z 2012 r. poz. 1137,
+z późn. zm.3)) zarządza się, co następuje:
+§ 1. Rozporządzenie określa:
+
+wzór zaświadczenia lekarskiego o przeciwwskazaniu do używania pasów bezpieczeństwa;
+
+wzór zaświadczenia lekarskiego o przeciwwskazaniu do przewożenia w foteliku bezpieczeństwa dla dziecka lub
+innym urządzeniu przytrzymującym dla dzieci.
+§ 2. Wzór zaświadczenia lekarskiego, o którym mowa w § 1:
+
+pkt 1, jest określony w załączniku nr 1 do rozporządzenia;
+
+pkt 2, jest określony w załączniku nr 2 do rozporządzenia.
+
+§ 3. Rozporządzenie wchodzi w życie z dniem 15 maja 2015 r.
+
+Minister Zdrowia: B.A. Arłukowicz
+
+Minister Zdrowia kieruje działem administracji rządowej – zdrowie, na podstawie § 1 ust. 2 rozporządzenia Prezesa Rady Ministrów
+z dnia 22 września 2014 r. w sprawie szczegółowego zakresu działania Ministra Zdrowia (Dz. U. poz. 1268).
+Niniejsze rozporządzenie dokonuje w zakresie swojej regulacji wdrożenia dyrektywy Rady 91/671/EWG z dnia 16 grudnia 1991 r.
+odnoszącej się do obowiązkowego stosowania pasów bezpieczeństwa i urządzeń przytrzymujących dla dzieci w pojazdach (Dz. Urz.
+WE L 373 z 31.12.1991, str. 26, z późn. zm.; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 7, t. 1, str. 353, z późn. zm.).
+Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2012 r. poz. 1448, z 2013 r. poz. 700, 991, 1446
+i 1611, z 2014 r. poz. 312, 486, 529, 768, 822 i 970 oraz z 2015 r. poz. 211, 541 i 591.
+
+Dziennik Ustaw
+
+Poz. 674
+
+Załączniki do rozporządzenia Ministra Zdrowia z dnia 13 maja
+2015 r. (poz. 674)
+Załącznik nr 1
+
+WZÓR
+
+………………………….
+(oznaczenie podmiotu
+
+ZAŚWIADCZENIE LEKARSKIE
+o przeciwwskazaniu do używania pasów
+bezpieczeństwa
+nr .........../..........
+(rok)
+
+przeprowadzającego
+badanie lekarskie)
+
+Na podstawie art. 39 ust. 2 pkt 1 ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym (Dz. U.
+z 2012 r. poz. 1137, z późn. zm.)
+u Pani/Pana ................................................................................................................................................................
+(imię i nazwisko)
+
+........................................................................................................................................................................................
+(numer ewidencyjny Powszechnego Elektronicznego Systemu Ewidencji Ludności (PESEL), a w przypadku osoby nieposiadającej numeru PESEL – seria,
+numer i nazwa dokumentu potwierdzającego tożsamość oraz nazwa państwa, które wydało ten dokument)
+
+stwierdzam
+przeciwwskazanie do używania pasów bezpieczeństwa
+
+do dnia …………………………………………..
+
+(data)
+
+(data)
+
+od dnia …………………………………………….
+
+……………………………………………………..
+
+(data wydania zaświadczenia)
+
+(podpis i pieczątka lekarza)
+
+……………………………………………………
+
+Dziennik Ustaw
+
+Poz. 674
+Załącznik nr 2
+
+………………………….
+(oznaczenie podmiotu
+
+WZÓR
+
+ZAŚWIADCZENIE LEKARSKIE
+o przeciwwskazaniu do przewożenia w foteliku
+bezpieczeństwa dla dziecka lub innym
+urządzeniu przytrzymującym dla dzieci
+nr .........../..........
+(rok)
+
+przeprowadzającego
+badanie lekarskie)
+
+Na podstawie art. 39 ust. 4 pkt 4 ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym (Dz. U.
+z 2012 r. poz. 1137, z późn. zm.)
+u dziecka ........................................................................................................................................................................
+(imię i nazwisko)
+
+.........................................................................................................................................................................................
+(numer ewidencyjny Powszechnego Elektronicznego Systemu Ewidencji Ludności (PESEL), a w przypadku osoby nieposiadającej numeru PESEL – seria,
+numer i nazwa dokumentu potwierdzającego tożsamość oraz nazwa państwa, które wydało ten dokument)
+
+stwierdzam
+przeciwwskazanie do przewożenia w foteliku bezpieczeństwa dla dziecka lub innym urządzeniu
+przytrzymującym dla dzieci
+do dnia …………………………………………..
+
+(data)
+
+(data)
+
+od dnia …………………………………………….
+
+……………………………………………………...
+
+(data wydania zaświadczenia)
+
+(podpis i pieczątka lekarza)
+
+……………………………………………………

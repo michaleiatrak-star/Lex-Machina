@@ -1,5 +1,6 @@
 # CHANGELOG — Analizator Umów v1
 
+- 1.65 (2026-12-19): J22: umowy nazwane KC (sprzedaż B2B, dostawa, dzierżawa, użyczenie, komis, przewóz, spedycja, przechowanie, skład, poręczenie, darowizna, dożywocie) — JUR:umowy-j22-kc-umowy-nazwane
 - 1.64 (2026-12-19): Wiersz J20: umowa spółki z o.o., wspólnicy, akcjonariusze, umowa wspólników (SHA)
 - 1.63 (2026-12-16): Migracja PL (E4): normy z narzędzi wykonawczych do prawo-polskie-moduly-v1 (klucze JUR), korekty merytoryczne wg t.j. ELI 2026-12-16
 - 1.62 (2026-12-08): konektory zus, knf, uokik we wtyczce (wzor aplikacji): interpretacje ZUS z BIP (skan jako obrazy stron), KNF/UKNF w pelnym zakresie dat, rejestr klauzul UOKiK z eksportu CSV; przypisanie do dr-02/04/06/15 i analizator-umow-v1

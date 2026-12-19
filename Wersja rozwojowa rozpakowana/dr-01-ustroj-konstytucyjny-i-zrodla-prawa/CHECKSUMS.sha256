@@ -2,7 +2,8 @@
 e9a71336bb3a6cfac58ef206c7de4d00e9ffe8b11452b673fa3716591089a8cb  ./MAPA-AKTOW.md
 e58d4e23ee2edc96c787ad7a77b0346350b0275efab17da3513fbeceb7c75f01  ./MAPA-POKRYCIA.md
 c3c0e8ed344a6c2b92568f11ca27beb5578fe25b56904efede551fb4ca05cd06  ./PORTABILITY-MANIFEST.md
-1c810c754198a8ebaa2970f78f6c47f4c33514921d12cb7538171c41b03d2e0c  ./SKILL.md
+bbc7bde717e6e5d9f269cbc788ed7234edf3d1d4925e776fcb3087552e7fdfec  ./SKILL.md
+9730004ce7d516641b1a5d7d09b7f3da2c282062e363a91c3e45960553a53590  ./WZORY-URZEDOWE.md
 9422acfeb4a236fb0929cb502f7748b182c9c3e8290c93223fe29bafef1e1abb  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
 cea504cf7dc8e0b183612a5aa2caab9b8eabb13345c9697e513309003d8546e8  ./modules/mod-KRS-current-state-COV.md
@@ -21,5 +22,5 @@ a96f240ef5ac8ece37f01f5f26f7ce009ba72e11158a548a919415d7db5b4bc7  ./modules/mod-
 653cea867f9791368aaccd7580ca9b702e44fb948faa3f52f3a68bd30a295e12  ./modules/mod-ustawa-KRS-i-ustroj-wladzy.md
 73ca5f0ae704f68e6fd4c848cb9aeab2adb845197a55e1964eef3a6b0f6ac34a  ./modules/mod-ustawa-SN-sad-najwyzszy.md
 853fddee77b76cbecef8e89e614461e4f0155c0ad2f2f643e68dcc4638b735f1  ./modules/mod-ustawa-partie-polityczne-referendum.md
-19392439efa5d6adc8b3fc90c8797ce245238fdfc98619f293a4ad9f420a002a  ./references/CHANGELOG.md
+4f64f3801750fbdf9b35f5ae424f96e45c59e6f8b62d015447ecee74fb2999b9  ./references/CHANGELOG.md
 83d66e067e25f3c75047ddefba576d0c4b8dfc273374e504015796e0fede41f6  ./references/HISTORIA-ZMIAN-PLIKOW.md

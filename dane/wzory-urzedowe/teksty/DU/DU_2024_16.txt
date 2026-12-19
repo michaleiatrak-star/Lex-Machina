@@ -1,0 +1,472 @@
+ŹRÓDŁO: Dz.U. 2024 poz. 16 (ELI DU/2024/16) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2024/16/text.pdf
+SHA-256 PDF: 26431e9537a37d3d02a6860fdde9dc99e42b3ff2dbd8f2352e34051987e771f2
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2024/16; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 4 stycznia 2024 r.
+Poz. 16
+ROZPORZĄDZENIE
+MINISTRA ZDROWIA 1)
+z dnia 22 grudnia 2023 r.
+w sprawie wzorów dokumentów: Prawo wykonywania zawodu pielęgniarki, Prawo wykonywania zawodu położnej,
+Ograniczone prawo wykonywania zawodu pielęgniarki, Ograniczone prawo wykonywania zawodu położnej
+Na podstawie art. 41 ust. 2 ustawy z dnia 15 lipca 2011 r. o zawodach pielęgniarki i położnej (Dz. U. z 2022 r. poz. 2702
+i 2705 oraz z 2023 r. poz. 185 i 1234) zarządza się, co następuje:
+§ 1. Rozporządzenie określa:
+
+wzory dokumentów: „Prawo wykonywania zawodu pielęgniarki”, „Prawo wykonywania zawodu położnej”, „Ograniczone prawo wykonywania zawodu pielęgniarki” oraz „Ograniczone prawo wykonywania zawodu położnej” wydawanych w postaci spersonalizowanej dwustronnej karty identyfikacyjnej oraz udostępnianych w postaci dokumentu
+mobilnego, o którym mowa w art. 2 pkt 7 ustawy z dnia 26 maja 2023 r. o aplikacji mObywatel (Dz. U. poz. 1234),
+zwanego dalej „dokumentem mobilnym”;
+
+szczegółowe rodzaje zabezpieczenia przed przerobieniem, podrobieniem lub użyciem przez osobę nieuprawnioną.
+
+§ 2. 1. Wzory dokumentów: ,,Prawo wykonywania zawodu pielęgniarki” oraz „Prawo wykonywania zawodu położnej”
+wydawanych w postaci spersonalizowanej dwustronnej karty identyfikacyjnej określa załącznik nr 1 do rozporządzenia.
+2. Wzory dokumentów: ,,Prawo wykonywania zawodu pielęgniarki” oraz „Prawo wykonywania zawodu położnej” udostępnianych w postaci dokumentu mobilnego określa załącznik nr 2 do rozporządzenia.
+§ 3. 1. Wzory dokumentów: ,,Ograniczone prawo wykonywania zawodu pielęgniarki” oraz ,,Ograniczone prawo wykonywania zawodu położnej” wydawanych w postaci spersonalizowanej dwustronnej karty identyfikacyjnej określa załącznik
+nr 3 do rozporządzenia.
+2. Wzory dokumentów: ,,Ograniczone prawo wykonywania zawodu pielęgniarki” oraz ,,Ograniczone prawo wykonywania zawodu położnej” udostępnianych w postaci dokumentu mobilnego określa załącznik nr 4 do rozporządzenia.
+§ 4. Dokumenty, o których mowa w § 1 pkt 1, wydawane w postaci spersonalizowanej dwustronnej karty identyfikacyjnej,
+zawierają elementy zabezpieczające przed przerobieniem, podrobieniem lub użyciem przez osobę nieuprawnioną w postaci:
+
+technik druku: offset i sitodruk;
+
+dwukolorowego tła giloszowego z efektem reliefu wykonanego w technice druku irysowego;
+
+mikrodruków;
+
+zastosowania farby aktywnej w promieniowaniu ultrafioletowym (dwuzakresowej);
+
+zastosowania farby w polu zdjęcia, aktywnej w promieniowaniu ultrafioletowym;
+
+zastosowania farby irydyscentnej nanoszonej techniką sitodruku.
+
+Minister Zdrowia kieruje działem administracji rządowej – zdrowie, na podstawie § 1 ust. 2 rozporządzenia Prezesa Rady Ministrów
+z dnia 18 grudnia 2023 r. w sprawie szczegółowego zakresu działania Ministra Zdrowia (Dz. U. poz. 2704).
+
+Dziennik Ustaw
+
+Poz. 16
+
+§ 5. Dokumenty, o których mowa w § 1 pkt 1, udostępniane w postaci dokumentu mobilnego, zawierają elementy zabezpieczające przed przerobieniem, podrobieniem lub użyciem przez osobę nieuprawnioną w postaci:
+
+hologramu w kształcie odpowiadającym godłu Rzeczypospolitej Polskiej, w którym kolory zmieniają się w wyniku
+działania użytkownika;
+
+ruchomego elementu graficznego prezentującego flagę państwową Rzeczypospolitej Polskiej;
+
+giloszu umieszczonego jako tło, w którym kolory zmieniają się w wyniku działania użytkownika;
+
+kryptograficznej, polegającej na opatrzeniu dokumentu zaawansowaną pieczęcią elektroniczną ministra właściwego
+do spraw informatyzacji pozwalającą na potwierdzenie ważności, integralności, autentyczności i pochodzenia tego
+dokumentu.
+
+§ 6. Dokumenty „Prawo wykonywania zawodu pielęgniarki”, „Prawo wykonywania zawodu położnej”, „Ograniczone
+prawo wykonywania zawodu pielęgniarki” oraz „Ograniczone prawo wykonywania zawodu położnej” wydane przed dniem
+wejścia w życie niniejszego rozporządzenia zachowują ważność.
+§ 7. Traci moc rozporządzenie Ministra Zdrowia z dnia 12 grudnia 2022 r. w sprawie wzorów dokumentów: Prawo
+wykonywania zawodu pielęgniarki, Prawo wykonywania zawodu położnej, Ograniczone prawo wykonywania zawodu pielęgniarki, Ograniczone prawo wykonywania zawodu położnej (Dz. U. poz. 2710).
+§ 8. Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia, z wyjątkiem § 2 ust. 2, § 3 ust. 2 oraz § 5,
+które wchodzą w życie z dniem określonym w komunikacie ministra właściwego do spraw informatyzacji, o którym mowa
+w art. 76 ust. 1 ustawy z dnia 26 maja 2023 r. o aplikacji mObywatel.
+Minister Zdrowia: I. Leszczyna
+
+Dziennik Ustaw
+
+Załącznik nr 1
+
+Poz. 16
+
+Załączniki do rozporządzenia Ministra Zdrowia
+z dnia 22 ZAWODU
+grudnia 2023 r. (Dz. U. z 2024 r. poz. 16)
+WZORY DOKUMENTÓW: ,,PRAWO WYKONYWANIA
+
+Załącznik nr 1
+PIELĘGNIARKI” ORAZ ,,PRAWO WYKONYWANIA ZAWODU POŁOŻNEJ”
+
+WYDAWANYCH
+W POSTACI SPERSONALIZOWANEJ
+DWUSTRONNEJ
+KARTY
+WZORY DOKUMENTÓW:
+,,PRAWO WYKONYWANIA ZAWODU
+PIELĘGNIARKI”
+ORAZ ,,PRAWO WYKONYWANIA ZAWODU POŁOŻNEJ” WYDAWANYCH W POSTACI
+INDENTYFIKACYJNEJ
+SPERSONALIZOWANEJ
+DWUSTRONNEJ KARTY IDENTYFIKACYJNEJ
+
+1. Wzór Prawa wykonywania zawodu pielęgniarki awers:
+
+2. Wzór Prawa wykonywania zawodu pielęgniarki rewers:
+
+Dziennik Ustaw
+
+Poz. 16
+
+3. Wzór Prawo wykonywania zawodu położnej awers:
+
+4. Wzór Prawa wykonywania zawodu położnej rewers:
+
+Opis wzorów:
+1. Dokumenty „Prawo wykonywania zawodu pielęgniarki” oraz „Prawo wykonywania
+zawodu położnej” mają postać spersonalizowanej dwustronnej karty identyfikacyjnej formatu
+ID-1, wykonanej z poliwęglanu.
+2. W dokumentach „Prawo wykonywania zawodu pielęgniarki” oraz „Prawo wykonywania
+zawodu położnej” w warstwie graficznej na stronie pierwszej (awers) umieszcza się:
+
+nazwę dokumentu „Prawo wykonywania zawodu pielęgniarki” albo „Prawo wykonywania
+zawodu położnej” i nazwę dokumentu w języku angielskim;
+
+imię (imiona) i nazwisko pielęgniarki albo położnej;
+
+tytuł zawodowy;
+
+datę uzyskania prawa wykonywania zawodu;
+
+numer prawa wykonywania zawodu;
+
+wizerunek orła ustalony dla godła Rzeczypospolitej Polskiej;
+
+Dziennik Ustaw
+
+Poz. 16
+
+wizerunek twarzy pielęgniarki albo położnej, zgodny z zasadami określonymi w ustawie
+z dnia 6 sierpnia 2010 r. o dowodach osobistych (Dz. U. z 2022 r. poz. 671, z późn. zm.).
+3. W dokumentach „Prawo wykonywania zawodu pielęgniarki” oraz „Prawo wykonywania
+
+zawodu położnej” w warstwie graficznej na stronie drugiej (rewers) umieszcza się:
+
+numer seryjny dokumentu;
+
+organ przyznający prawo wykonywania zawodu;
+
+adnotację o treści odpowiednio: „Prawo wykonywania zawodu jest dokumentem
+uprawniającym do wykonywania zawodu pielęgniarki na terytorium Rzeczypospolitej
+Polskiej” albo „Prawo wykonywania zawodu jest dokumentem uprawniającym do
+wykonywania zawodu położnej na terytorium Rzeczypospolitej Polskiej”;
+
+wpis lub adnotacje urzędowe:
+
+„Weryfikacja
+
+prawa
+
+wykonywania
+
+zawodu
+
+dostępna
+
+stronie:
+
+nipip.pl/weryfikacja-pwz”,
+
+„Dokument uprawnia do wykonywania zawodu pielęgniarki/położnej na terytorium
+Rzeczypospolitej Polskiej na czas określony” – w przypadku przyznania prawa
+wykonywania zawodu na podstawie art. 35 ust. 3 ustawy z dnia 15 lipca 2011 r.
+o zawodach pielęgniarki i położnej (Dz. U. z 2022 r. poz. 2702, z późn. zm.) albo
+
+„Dokument uprawnia do wykonywania zawodu pielęgniarki/położnej na terytorium
+Rzeczypospolitej Polskiej wyłącznie w określonym zakresie czynności zawodowych,
+przez określony czas oraz w określonym miejscu zatrudnienia” – w przypadku
+przyznania prawa wykonywania zawodu na podstawie art. 35a ust. 6 ustawy z dnia
+15 lipca 2011 r. o zawodach pielęgniarki i położnej, albo
+
+„Dokument jest prawem warunkowym uprawniającym do wykonywania zawodu
+pielęgniarki/położnej na terytorium Rzeczypospolitej Polskiej samodzielnie/pod
+nadzorem innej pielęgniarki/położnej” – w przypadku przyznania prawa wykonywania
+zawodu na podstawie art. 35a ust. 18 ustawy z dnia 15 lipca 2011 r. o zawodach
+pielęgniarki i położnej.
+
+Dziennik Ustaw
+
+Załącznik nr 2Poz. 16
+
+WZORY DOKUMENTÓW: ,,PRAWO WYKONYWANIA ZAWODU
+
+Załącznik nr 2
+
+PIELĘGNIARKI”
+ORAZ ,,PRAWO
+ZAWODU
+POŁOŻNEJ”
+WZORY DOKUMENTÓW:
+,,PRAWOWYKONYWANIA
+WYKONYWANIA ZAWODU
+PIELĘGNIARKI”
+ORAZ ,,PRAWO WYKONYWANIA ZAWODU POŁOŻNEJ” UDOSTĘPNIANYCH
+
+UDOSTĘPNIANYCH
+W POSTACI
+DOKUMENTU
+W POSTACI
+DOKUMENTU
+MOBILNEGOMOBILNEGO
+1. Wzór Prawa wykonywania zawodu pielęgniarki:
+
+Dziennik Ustaw
+
+2. Wzór Prawa wykonywania zawodu położnej:
+
+Poz. 16
+
+Dziennik Ustaw
+
+Poz. 16
+
+Opis wzorów:
+1. Dokumenty „Prawo wykonywania zawodu pielęgniarki” oraz „Prawo wykonywania
+zawodu położnej” są udostępniane w postaci dokumentu mobilnego.
+2. W dokumentach „Prawo wykonywania zawodu pielęgniarki” oraz „Prawo wykonywania
+zawodu położnej” w warstwie graficznej umieszcza się:
+
+nazwę dokumentu „Prawo wykonywania zawodu pielęgniarki” albo „Prawo wykonywania
+zawodu położnej” i nazwę dokumentu w języku angielskim;
+
+wizerunek twarzy pielęgniarki albo położnej, zgodny z zasadami określonymi w ustawie
+z dnia 6 sierpnia 2010 r. o dowodach osobistych;
+
+imię (imiona) i nazwisko pielęgniarki albo położnej;
+
+tytuł zawodowy;
+
+numer PWZ;
+
+datę uzyskania PWZ;
+
+organ przyznający PWZ;
+
+adnotację o treści odpowiednio „Prawo wykonywania zawodu jest dokumentem uprawniającym
+do wykonywania zawodu pielęgniarki na terytorium Rzeczypospolitej Polskiej” albo
+„Prawo wykonywania zawodu jest dokumentem uprawniającym do wykonywania
+zawodu położnej na terytorium Rzeczypospolitej Polskiej”;
+
+wpis lub adnotacje urzędowe:
+
+„Weryfikacja
+
+prawa
+
+wykonywania
+
+zawodu
+
+dostępna
+
+stronie:
+
+nipip.pl/weryfikacja-pwz”,
+
+„Dokument uprawnia do wykonywania zawodu pielęgniarki/położnej na terytorium
+Rzeczypospolitej Polskiej na czas określony” – w przypadku przyznania prawa
+wykonywania zawodu na podstawie art. 35 ust. 3 ustawy z dnia 15 lipca 2011 r.
+o zawodach pielęgniarki i położnej albo
+
+„Dokument uprawnia do wykonywania zawodu pielęgniarki/położnej na terytorium
+Rzeczypospolitej Polskiej wyłącznie w określonym zakresie czynności zawodowych,
+przez określony czas oraz w określonym miejscu zatrudnienia” – w przypadku
+przyznania prawa wykonywania zawodu na podstawie art. 35a ust. 6 ustawy z dnia
+15 lipca 2011 r. o zawodach pielęgniarki i położnej, albo
+
+„Dokument jest prawem warunkowym uprawniającym do wykonywania zawodu
+pielęgniarki/położnej na terytorium Rzeczypospolitej Polskiej samodzielnie/pod
+nadzorem innej pielęgniarki/położnej” – w przypadku przyznania prawa wykonywania
+zawodu na podstawie art. 35a ust. 18 ustawy z dnia 15 lipca 2011 r. o zawodach
+pielęgniarki i położnej.
+
+Załącznik nr 3
+
+WZORY DOKUMENTÓW: ,,OGRANICZONE PRAWO WYKONYWANIA ZAWODU
+
+Dziennik Ustaw
+
+PIELĘGNIARKI” ORAZ ,,OGRANICZONE PRAWO WYKONYWANIA ZAWODU
+POŁOŻNEJ” WYDAWANYCH W POSTACI DWUSTRONNEJ KARTY
+
+Poz. 16
+
+Załącznik nr 3
+
+WZORY DOKUMENTÓW: ,,OGRANICZONE PRAWO WYKONYWANIA ZAWODU PIELĘGNIARKI”
+IDENTYFIKACYJNEJ
+ORAZ ,,OGRANICZONE PRAWO WYKONYWANIA ZAWODU POŁOŻNEJ” WYDAWANYCH
+W POSTACI DWUSTRONNEJ KARTY IDENTYFIKACYJNEJ
+
+1. Wzór Ograniczonego prawa wykonywania zawodu pielęgniarki awers:
+
+2. Wzór Ograniczonego prawa wykonywania zawodu pielęgniarki rewers:
+
+Dziennik Ustaw
+
+– –8 10
+
+Poz. 16
+
+3. Wzór Ograniczonego prawa wykonywania zawodu położnej awers:
+
+4. Wzór Ograniczonego prawa wykonywania zawodu położnej rewers:
+
+Opis wzorów:
+1. Dokumenty „Ograniczone prawo wykonywania zawodu pielęgniarki” oraz „Ograniczone
+prawo wykonywania zawodu położnej” mają postać spersonalizowanej dwustronnej karty
+identyfikacyjnej formatu ID-1, wykonanej z poliwęglanu.
+2. W dokumentach „Ograniczone prawo wykonywania zawodu pielęgniarki” oraz
+„Ograniczone prawo wykonywania zawodu położnej” w warstwie graficznej na stronie
+pierwszej (awers) umieszcza się:
+
+nazwę dokumentu „Ograniczone prawo wykonywania zawodu pielęgniarki” albo
+„Ograniczone prawo wykonywania zawodu położnej” i nazwę dokumentu w języku
+angielskim;
+
+imię (imiona) i nazwisko pielęgniarki albo położnej;
+
+tytuł zawodowy;
+
+datę uzyskania ograniczonego prawa wykonywania zawodu;
+
+Dziennik Ustaw
+
+– 11 –
+
+Poz. 16
+
+numer ograniczonego prawa wykonywania zawodu;
+
+wizerunek orła ustalony dla godła Rzeczypospolitej Polskiej;
+
+wizerunek twarzy pielęgniarki albo położnej, zgodny z zasadami określonymi w ustawie
+z dnia 6 sierpnia 2010 r. o dowodach osobistych.
+3. W dokumentach „Ograniczone prawo wykonywania zawodu pielęgniarki” oraz
+
+„Ograniczone prawo wykonywania zawodu położnej” w warstwie graficznej na stronie drugiej
+(rewers) umieszcza się:
+
+numer seryjny dokumentu;
+
+organ przyznający ograniczone prawo wykonywania zawodu;
+
+adnotację o treści odpowiednio: „Ograniczone prawo wykonywania zawodu jest dokumentem
+uprawniającym do wykonywania zawodu pielęgniarki na terytorium Rzeczypospolitej
+Polskiej” albo „Ograniczone prawo wykonywania zawodu jest dokumentem uprawniającym
+do wykonywania zawodu położnej na terytorium Rzeczypospolitej Polskiej”;
+
+wpis lub adnotacje urzędowe:
+
+„Weryfikacja
+
+prawa
+
+wykonywania
+
+zawodu
+
+dostępna
+
+stronie:
+
+nipip.pl/weryfikacja-pwz”,
+
+„Dokument uprawnia do wykonywania zawodu pielęgniarki/położnej na terytorium
+Rzeczypospolitej Polskiej w celu i na czas odbycia stażu adaptacyjnego/kształcenia
+podyplomowego” – w przypadku przyznania ograniczonego prawa wykonywania
+zawodu na podstawie art. 36 ustawy z dnia 15 lipca 2011 r. o zawodach pielęgniarki
+i położnej.
+
+Załącznik nr 4
+
+Dziennik Ustaw
+
+– 12 –
+
+Poz. 16
+
+WZORY DOKUMENTÓW: ,,OGRANICZONE PRAWO WYKONYWANIA ZAWODU
+
+Załącznik nr 4
+
+PIELĘGNIARKI” ORAZ ,,OGRANICZONE PRAWO WYKONYWANIA ZAWODU
+
+WZORY DOKUMENTÓW: ,,OGRANICZONE PRAWO WYKONYWANIA ZAWODU PIELĘGNIARKI”
+POŁOŻNEJ”
+UDOSTĘPNIANYCH
+W POSTACI
+DOKUMENTU
+MOBILNEGO
+ORAZ ,,OGRANICZONE
+PRAWO WYKONYWANIA
+ZAWODU
+POŁOŻNEJ” UDOSTĘPNIANYCH
+W POSTACI DOKUMENTU MOBILNEGO
+
+1. Wzór Ograniczonego prawa wykonywania zawodu pielęgniarki:
+
+– 11 –
+
+Dziennik Ustaw
+
+– 13 –
+
+2. Wzór Ograniczonego prawa wykonywania zawodu położnej:
+
+Poz. 16
+
+– 12 –
+
+Dziennik Ustaw
+
+– 14 –
+
+Poz. 16
+
+Opis wzorów:
+1. Dokumenty „Ograniczone prawo wykonywania zawodu pielęgniarki” oraz „Ograniczone
+prawo wykonywania zawodu położnej” są udostępniane w postaci dokumentu mobilnego.
+2. W dokumentach „Ograniczone prawo wykonywania zawodu pielęgniarki” oraz
+„Ograniczone prawo wykonywania zawodu położnej” w warstwie graficznej umieszcza się:
+
+nazwę dokumentu „Ograniczone prawo wykonywania zawodu pielęgniarki” albo „Ograniczone
+prawo wykonywania zawodu położnej” i nazwę dokumentu w języku angielskim;
+
+wizerunek twarzy pielęgniarki albo położnej, zgodny z zasadami określonymi w ustawie
+z dnia 6 sierpnia 2010 r. o dowodach osobistych;
+
+imię (imiona) i nazwisko pielęgniarki albo położnej;
+
+tytuł zawodowy;
+
+numer ograniczonego PWZ;
+
+datę uzyskania ograniczonego PWZ;
+
+organ przyznający ograniczone PWZ;
+
+adnotację o treści odpowiednio „Ograniczone prawo wykonywania zawodu jest dokumentem
+uprawniającym do wykonywania zawodu pielęgniarki na terytorium Rzeczypospolitej
+Polskiej” albo „Ograniczone prawo wykonywania zawodu jest dokumentem uprawniającym
+do wykonywania zawodu położnej na terytorium Rzeczypospolitej Polskiej”;
+
+wpis lub adnotacje urzędowe:
+a) „Weryfikacja
+
+prawa
+
+wykonywania
+
+zawodu
+
+dostępna
+
+stronie:
+
+nipip.pl/weryfikacja-pwz”,
+b) „Dokument uprawnia do wykonywania zawodu pielęgniarki/położnej na
+terytorium Rzeczypospolitej Polskiej w celu i na czas odbycia stażu
+adaptacyjnego/kształcenia podyplomowego” – w przypadku przyznania ograniczonego
+prawa wykonywania zawodu na podstawie art. 36 ustawy z dnia 15 lipca 2011 r.
+o zawodach pielęgniarki i położnej.

@@ -1,0 +1,531 @@
+ŹRÓDŁO: Dz.U. 2019 poz. 2142 (ELI DU/2019/2142) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2019/2142/text.pdf
+SHA-256 PDF: f2b6e51da4055c3506bebecdc574d885f3c3bdaf2ffb8683ee1cb3fb8f424bc0
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2019/2142; wzory_urzedowe.py sprawdz --online)
+
+Krzysztof Madej
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 6 listopada 2019 r.
+Poz. 2142
+ROZPORZĄDZENIE
+MINISTRA INFRASTRUKTURY 1)
+z dnia 31 października 2019 r.
+w sprawie programów szkolenia i warsztatów dla kontrolujących przeprowadzających szczegółowe drogowe
+kontrole techniczne oraz wzorów zaświadczeń potwierdzających ich ukończenie2)
+Na podstawie art. 129fc ust. 3 ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym (Dz. U. z 2018 r. poz. 1990,
+z późn. zm.3)) zarządza się, co następuje:
+§ 1. Rozporządzenie określa:
+
+program szkolenia dla kontrolujących w zakresie przeprowadzania szczegółowych drogowych kontroli technicznych;
+
+program warsztatów dla kontrolujących przeprowadzających szczegółowe drogowe kontrole techniczne;
+
+wzór zaświadczenia o ukończeniu szkolenia dla kontrolujących w zakresie przeprowadzania szczegółowych drogowych kontroli technicznych;
+
+wzór zaświadczenia o ukończeniu warsztatów dla kontrolujących przeprowadzających szczegółowe drogowe kontrole
+techniczne.
+
+§ 2. Szkolenie dla kontrolujących w zakresie przeprowadzania szczegółowych drogowych kontroli technicznych odbywa się według programu szkolenia, określonego w załączniku nr 1 do rozporządzenia.
+§ 3. Warsztaty dla kontrolujących przeprowadzających szczegółowe drogowe kontrole techniczne odbywają się według
+programu warsztatów określonego w załączniku nr 2 do rozporządzenia.
+§ 4. Wzór zaświadczenia o ukończeniu:
+1) 	 szkolenia dla kontrolujących w zakresie przeprowadzania szczegółowych drogowych kontroli technicznych określa
+załącznik nr 3 do rozporządzenia;
+2) 	 warsztatów dla kontrolujących przeprowadzających szczegółowe drogowe kontrole techniczne określa załącznik nr 4
+do rozporządzenia.
+§ 5. Rozporządzenie wchodzi w życie z dniem 7 listopada 2019 r.
+Minister Infrastruktury: wz. A. Bittel
+
+Minister Infrastruktury kieruje działem administracji rządowej – transport, na podstawie § 1 ust. 2 pkt 3 rozporządzenia Prezesa Rady
+Ministrów z dnia 11 stycznia 2018 r. w sprawie szczegółowego zakresu działania Ministra Infrastruktury (Dz. U. poz. 101 i 176).
+Niniejsze rozporządzenie w zakresie swojej regulacji wdraża dyrektywę Parlamentu Europejskiego i Rady 2014/47/UE z dnia
+3 kwietnia 2014 r. w sprawie drogowej kontroli technicznej dotyczącej zdatności do ruchu drogowego pojazdów użytkowych poruszających się w Unii oraz uchylającą dyrektywę 2000/30/WE (Dz. Urz. UE L 127 z 29.04.2014, str. 134, Dz. Urz. UE L 197
+z 04.07.2014, str. 87 oraz Dz. Urz. UE L 219 z 22.08.2019, str. 77).
+Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2018 r. poz. 2244 i 2322 oraz z 2019 r. poz. 53, 60, 730,
+752, 870, 1123, 1180, 1466, 1501, 1556, 1579, 1818 i 2020.
+
+Dziennik Ustaw
+
+Załączniki do rozporządzenia Ministra
+z dnia 31 października 2019 r. (poz. …..)
+– 2Infrastruktury
+Poz. 2142
+Załączniki do rozporządzenia Ministra Infrastruktury
+z dnia 31 października 2019 r. (poz. 2142)
+
+Załącznik nr 1
+
+Załącznik nr 1
+
+PROGRAM SZKOLENIA DLA KONTROLUJĄCYCH W ZAKRESIE PRZEPROWADZANIA
+SZCZEGÓŁOWYCH DROGOWYCH KONTROLI TECHNICZNYCH
+PROGRAM SZKOLENIA DLA KONTROLUJĄCYCH W ZAKRESIE PRZEPROWADZANIA SZCZEGÓŁOWYCH
+DROGOWYCH KONTROLI TECHNICZNYCH
+Część I – szkolenie podstawowe dotyczące przeprowadzania szczegółowych drogowych kontroli
+technicznych w zakresie sprawdzenia oraz oceny prawidłowości działania poszczególnych zespołów
+i układów pojazdu, w szczególności pod względem bezpieczeństwa jazdy i ochrony środowiska
+1) Zakres szkolenia
+Zakres szkolenia obejmuje zaznajomienie uczestników szkolenia z zakresem szczegółowej drogowej kontroli
+technicznej, zasadami oceny prawidłowości działania poszczególnych zespołów i układów pojazdu, sposobami
+pomiarów, metodami kontroli, urządzeniami i przyrządami do przeprowadzania badań technicznych pojazdu,
+w tym także pojazdu o napędzie elektrycznym i hybrydowym.
+2) Plan nauczania
+
+Liczba godzin lekcyjnych
+wykłady
+teoretyczne
+
+seminarium
+teoretyczno-praktyczne
+
+sprawdzenie
+wiadomości
+
+razem
+
+Wykład wprowadzający w tematykę i technikę
+działania szkolenia.
+
+Zasady BHP wynikające z obowiązujących
+przepisów.
+
+Treść tematu
+
+Szczegółowa analiza przepisów dotyczących
+systemu badań:
+
+– ustawa z dnia 20 czerwca 1997 r. – Prawo
+o ruchu drogowym (Dz. U. z 2018 r. poz. 1990,
+z późn. zm.),
+– akty wykonawcze wydane na podstawie
+ww. ustawy,
+– wymagane wyposażenie mobilnej stacji
+kontroli drogowej i wyznaczonego punktu
+przeprowadzania kontroli drogowej.
+
+Ogólny przedmiot i zakres szczegółowej
+drogowej kontroli technicznej, w tym aplikacje
+informatyczne stosowane przy
+przeprowadzaniu szczegółowej drogowej
+kontroli technicznej.
+
+Dziennik Ustaw
+
+– 3 –
+
+Poz. 2142
+
+Identyfikacja pojazdu, zasady wypełniania
+dokumentów. Umiejętność odczytywania
+danych technicznych pojazdu z tabliczek
+znamionowych, numerów nadwozia,
+oznakowania ogumienia.
+
+Kontrola stanu technicznego ogumienia, tarcz
+kół, układu kierowniczego, podwozia
+(zawieszenia) oraz nadwozia.
+
+Kontrola stanu technicznego układów
+hamulcowych:
+
+– roboczego,
+– postojowego (awaryjnego),
+– badanie skuteczności.
+Kontrola i ocena prawidłowości działania
+świateł:
+– dziennych,
+– mijania,
+
+– drogowych,
+– przeciwmgłowych,
+– cofania.
+Zasady kontroli prawidłowości ustawienia
+świateł.
+
+Kontrola prawidłowości działania świateł
+sygnalizacyjnych oraz pozostałego osprzętu
+elektrycznego.
+
+Kontrola widoczności – pole widzenia, stan
+szyb, lusterka wsteczne lub inne urządzenia
+o funkcji widzenia pośredniego, wycieraczki
+przedniej szyby, spryskiwacze przedniej szyby,
+instalacja odmgławiająca.
+
+Kontrola i ocena działania elementów
+związanych z ochroną środowiska:
+
+– emisja spalin (w tym z wykorzystaniem
+pokładowych systemów diagnostycznych),
+– hałas.
+
+Wypełnianie protokołu drogowej kontroli
+technicznej, podstawowe słownictwo
+techniczne w języku angielskim, niemieckim,
+francuskim.
+
+Dziennik Ustaw
+
+– 4 –
+
+Poz. 2142
+
+Część II – szkolenie specjalistyczne w zakresie szczegółowej drogowej kontroli technicznej autobusu,
+którego dopuszczalna prędkość na autostradzie i drodze ekspresowej wynosi 100 km/h
+1) Zakres szkolenia
+Zakres szkolenia obejmuje zaznajomienie uczestników szkolenia z przedmiotem i kryteriami oceny autobusu,
+którego dopuszczalna prędkość na autostradzie i drodze ekspresowej wynosi 100 km/h.
+2) Plan nauczania
+Liczba godzin lekcyjnych
+wykłady
+teoretyczne
+
+seminarium
+teoretyczno-praktyczne
+
+sprawdzenie
+wiadomości
+
+razem
+
+Wykład wprowadzający w tematykę i technikę
+działania szkolenia.
+
+Zasady i kryteria oceny dodatkowej układów
+hamulcowych, budowa i zasada działania
+urządzenia przeciwblokującego (ABS) oraz
+zwalniacza.
+
+Budowa i zasada działania ogranicznika
+prędkości.
+
+Zasady oceny technicznej siedzeń oraz pasów
+bezpieczeństwa.
+
+Szczegółowa analiza przepisów dotyczących
+zakresu i sposobu przeprowadzania
+szczegółowej drogowej kontroli technicznej
+i sposobu wypełniania protokołu drogowej
+kontroli technicznej.
+
+Treść tematu
+
+Część III – szkolenie specjalistyczne w zakresie przeprowadzania szczegółowej drogowej kontroli
+technicznej pojazdu przeznaczonego do przewozu towarów niebezpiecznych
+1) Zakres szkolenia
+Zakres szkolenia obejmuje zaznajomienie uczestników szkolenia z aktami prawnymi regulującymi wymagania
+techniczne i wyposażenie pojazdów przeznaczonych do przewozu towarów niebezpiecznych.
+2) Plan nauczania
+Liczba godzin lekcyjnych
+
+Treść tematu
+
+Wykład wprowadzający w tematykę i technikę
+działania szkolenia.
+
+wykłady
+teoretyczne
+
+seminarium
+teoretyczno-praktyczne
+
+sprawdzenie
+wiadomości
+
+razem
+
+Dziennik Ustaw
+
+– 5 –
+
+Poz. 2142
+
+Podstawowe pojęcia i definicje dotyczące
+towarów niebezpiecznych i pojazdów
+przeznaczonych do ich przewozu.
+Obowiązujące akty prawne.
+
+Wymagania dotyczące pojazdów
+przeznaczonych do przewozu towarów
+niebezpiecznych, które podlegają dodatkowym
+badaniom technicznym, pojazdów typów FL,
+OX, AT, EX/II, EX/III oraz MEMU
+określonych w postanowieniach umowy
+europejskiej dotyczącej międzynarodowego
+przewozu drogowego towarów
+niebezpiecznych (ADR), sporządzonej
+w Genewie dnia 30 września 1957 r. (wraz ze
+zmianami obowiązującymi od dnia ich wejścia
+w życie w stosunku do Rzeczypospolitej
+Polskiej, ogłoszonymi we właściwy sposób),
+oraz w przepisach o przewozie drogowym
+towarów niebezpiecznych.
+
+Wyposażenie dodatkowe wymagane
+w odniesieniu do poszczególnych rodzajów
+pojazdów.
+
+Oznakowanie pojazdów przewidzianych do
+przewozu towarów niebezpiecznych (tablice,
+nalepki ostrzegawcze).
+
+Tok postępowania przygotowawczego przed
+szczegółową drogową kontrolą techniczną:
+kolejność postępowania, zasady korzystania
+z aktów prawnych.
+
+Proces technologiczny i metody kontroli
+poszczególnych elementów pojazdów
+z punktu widzenia przystosowania pojazdu do
+przewozu towarów niebezpiecznych.
+
+Zasady wypełniania niezbędnych
+dokumentów.
+
+Ćwiczenia praktyczne z zakresu ustalania
+wymaganego zakresu szczegółowej drogowej
+kontroli technicznej i doboru kryteriów oceny
+dla wszystkich typów pojazdów podlegających
+szczegółowej drogowej kontroli technicznej
+(pojazdy typów FL, OX, AT, EX/II, EX/III
+oraz MEMU).
+
+Dziennik Ustaw
+
+– 6 –
+
+Poz. 2142
+
+Część IV – szkolenie specjalistyczne w zakresie przeprowadzania szczegółowej drogowej kontroli
+technicznej pojazdu przystosowanego do zasilania gazem
+1) Zakres szkolenia
+Zakres szkolenia obejmuje zaznajomienie uczestników szkolenia z kryteriami szczegółowej drogowej kontroli
+technicznej pojazdów przystosowanych do zasilania gazem LPG, CNG, LNG, z techniką dokonywania badań
+instalacji gazowych, zasadami wyciągania ostatecznych wniosków ze szczegółowej drogowej kontroli
+technicznej.
+2) Plan nauczania
+Liczba godzin lekcyjnych
+
+Treść tematu
+
+Wykład wprowadzający w tematykę
+i organizację szkolenia.
+
+wykłady
+teoretyczne
+
+seminarium
+teoretyczno-praktyczne
+
+sprawdzenie
+wiadomości
+
+razem
+
+Podstawowe informacje o paliwie
+gazowym LPG, CNG, LNG:
+
+– właściwości fizyczne i chemiczne,
+– właściwości silników spalinowych
+zasilanych gazem.
+
+Przepisy BHP oraz przeciwpożarowe
+obowiązujące podczas badań urządzeń
+zasilanych gazem, organizacja
+stanowiska do kontroli pojazdów
+zasilanych gazem.
+
+Szczegółowa analiza przepisów
+dotyczących pojazdów
+przystosowanych do zasilania gazem.
+
+Identyfikacja elementów instalacji
+gazowej, zadania dozoru technicznego,
+cele homologacji.
+
+Budowa i zasada działania instalacji
+gazowej i jej elementów:
+
+– główne zespoły,
+– zawory,
+– pozostały osprzęt.
+
+Zasady wykonywania szczegółowej
+drogowej kontroli technicznej pojazdu
+z instalacją gazową oraz metody oceny
+skuteczności działania tej instalacji.
+
+Badanie instalacji gazowej i zasady
+wypełniania wymaganych
+dokumentów.
+
+Dziennik Ustaw
+
+– 7 –
+
+Poz. 2142
+Załącznik nr 2
+
+Załącznik nr 2
+PROGRAM WARSZTATÓW DLA KONTROLUJĄCYCH PRZEPROWADZAJĄCYCH
+PROGRAM SZCZEGÓŁOWE
+WARSZTATÓW DLA
+KONTROLUJĄCYCH
+PRZEPROWADZAJĄCYCH
+DROGOWE
+KONTROLE TECHNICZNE
+SZCZEGÓŁOWE DROGOWE KONTROLE TECHNICZNE
+1) Zakres warsztatów
+Zakres warsztatów obejmuje zaznajomienie uczestników warsztatów z bieżącymi zmianami przepisów
+dotyczących badań technicznych, nowymi technologiami badania pojazdów, najnowszymi rozwiązaniami
+technicznymi w zakresie wyposażenia pojazdów w urządzenia podwyższające bezpieczeństwo jazdy i ochronę
+środowiska.
+2) Plan nauczania
+Liczba godzin lekcyjnych
+wykłady
+teoretyczne
+
+seminarium
+teoretyczno-praktyczne
+
+sprawdzenie
+wiadomości
+
+razem
+
+Wykład wprowadzający
+w tematykę i technikę działania
+warsztatów.
+
+Szczegółowa analiza najnowszych
+przepisów dotyczących badań
+pojazdów: ustawy,
+rozporządzenia.
+
+Nowe rozwiązania techniczne
+w konstrukcji pojazdów,
+podwyższające bezpieczeństwo
+jazdy i ochronę środowiska.
+
+Szczegółowa analiza wybranych
+przepisów dotyczących
+przedmiotu, zakresu i sposobu
+przeprowadzania szczegółowej
+drogowej kontroli technicznej.
+
+Nowe technologie badania stanu
+technicznego zespołów i układów
+pojazdów mających wpływ na
+bezpieczeństwo jazdy i ochronę
+środowiska.
+
+Omówienie najczęściej
+pojawiających się problemów
+i błędów spotykanych w trakcie
+przeprowadzania badań
+szczegółowej drogowej kontroli
+technicznej.
+
+Wykład podsumowujący wyniki
+warsztatów.
+
+Treść tematu
+
+Dziennik Ustaw
+
+– 8 –
+
+Załącznik nr
+3 2142
+Poz.
+Załącznik nr 3
+
+Wzór
+
+WZÓR ZAŚWIADCZENIA O UKOŃCZENIU SZKOLENIA DLA KONTROLUJĄCYCH
+o ukończeniu szkoleniaSZCZEGÓŁOWYCH
+dla kontrolujących w
+zakresie przeprowadzania
+szczegółowych
+Wzaświadczenia
+ZAKRESIE PRZEPROWADZANIA
+DROGOWYCH
+KONTROLI TECHNICZNYCH
+drogowych kontroli technicznych
+(format: A4 (210 x 297 mm))
+
+...................................................................
+(oznaczenie jednostki przeprowadzającej szkolenie)
+
+ZAŚWIADCZENIE NR ....
+o ukończeniu szkolenia
+Pan(i) ………………………………………………………………………………………………………....
+numer PESEL1) ………………………………………………………………………………………............
+urodzony(-na) dnia ………………………………………..
+ukończył(a) szkolenie dla kontrolujących
+w zakresie przeprowadzania szczegółowych drogowych kontroli technicznych pojazdów, w tym autobusu,
+którego dopuszczalna prędkość na autostradzie i drodze ekspresowej wynosi 100 km/h, pojazdu
+przeznaczonego do przewozu towarów niebezpiecznych, pojazdu przystosowanego do zasilania gazem
+lub pojazdów kategorii: M2, M3, N2 i N3 i przyczep kategorii O3 i O4 i ciągników kołowych kategorii T5
+użytkowanych na drogach publicznych do wykonywania zarobkowego przewozu rzeczy
+w okresie od dnia ……..……..………..……....… do dnia ……..……..…..…………………
+
+Data wydania zaświadczenia: ..................................
+........................................
+(imię, nazwisko i podpis
+osoby upoważnionej)
+
+W przypadku osoby nieposiadającej numeru PESEL należy wpisać numer i nazwę dokumentu potwierdzającego tożsamość oraz nazwę
+organu, który wydał ten dokument.
+
+Dziennik Ustaw
+
+– 9 –
+
+Załącznik nr 4
+Poz. 2142
+Załącznik nr 4
+
+Wzór
+
+WZÓR ZAŚWIADCZENIA O UKOŃCZENIU WARSZTATÓW DLA KONTROLUJĄCYCH
+zaświadczenia
+o ukończeniu warsztatów
+dla kontrolujących
+przeprowadzających
+drogowe
+PRZEPROWADZAJĄCYCH
+SZCZEGÓŁOWE
+DROGOWE
+KONTROLEszczegółowe
+TECHNICZNE
+kontrole techniczne
+(format: A4 (210 x 297 mm))
+
+...................................................................
+(oznaczenie jednostki przeprowadzającej warsztaty)
+
+ZAŚWIADCZENIE NR ....
+o ukończeniu warsztatów
+
+Pan(i) ………………………………………………………………………………………………………....
+numer PESEL1) ………………………………………………………………………………………............
+urodzony(-na) dnia ………………………………………..
+ukończył(a) warsztaty
+w zakresie przeprowadzania szczegółowych drogowych kontroli technicznych pojazdów, w tym autobusu,
+którego dopuszczalna prędkość na autostradzie i drodze ekspresowej wynosi 100 km/h, pojazdu
+przeznaczonego do przewozu towarów niebezpiecznych, pojazdu przystosowanego do zasilania gazem
+lub pojazdów kategorii: M2, M3, N2 i N3 i przyczep kategorii O3 i O4 i ciągników kołowych kategorii T5
+użytkowanych na drogach publicznych do wykonywania zarobkowego przewozu rzeczy
+w okresie od dnia ……..……..………..……....… do dnia ……..……..…..…………………
+
+Data wydania zaświadczenia: ..................................
+........................................
+(imię, nazwisko i podpis
+osoby upoważnionej)
+
+W przypadku osoby nieposiadającej numeru PESEL należy wpisać numer i nazwę dokumentu potwierdzającego tożsamość oraz nazwę
+organu, który wydał ten dokument.

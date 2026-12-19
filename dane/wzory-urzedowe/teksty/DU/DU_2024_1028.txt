@@ -1,0 +1,141 @@
+ŹRÓDŁO: Dz.U. 2024 poz. 1028 (ELI DU/2024/1028) - zmiana po t.j.; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2024/1028/text.pdf
+SHA-256 PDF: 22a5ebb4b1b985e7a53be367f8f73f007e00b599f6f9179ffcfa2d70e63f8ea0
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2024/1028; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 11 lipca 2024 r.
+Poz. 1028
+ROZPORZĄDZENIE
+MINISTRA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI 1)
+z dnia 10 lipca 2024 r.
+zmieniające rozporządzenie w sprawie wzoru zaświadczenia, wzoru legitymacji weterana-funkcjonariusza
+albo weterana poszkodowanego-funkcjonariusza
+Na podstawie art. 10 ustawy z dnia 19 sierpnia 2011 r. o weteranach działań poza granicami państwa (Dz. U. z 2023 r.
+poz. 2112) zarządza się, co następuje:
+§ 1. W rozporządzeniu Ministra Spraw Wewnętrznych z dnia 29 marca 2012 r. w sprawie wzoru zaświadczenia, wzoru
+legitymacji weterana-funkcjonariusza albo weterana poszkodowanego-funkcjonariusza (Dz. U. z 2017 r. poz. 1594) załączniki nr 2 i 3 do rozporządzenia otrzymują brzmienie określone odpowiednio w załącznikach nr 1 i 2 do niniejszego rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie z dniem 12 lipca 2024 r.
+Minister Spraw Wewnętrznych i Administracji: wz. T. Szymański
+
+Minister Spraw Wewnętrznych i Administracji kieruje działem administracji rządowej – sprawy wewnętrzne, na podstawie § 1 ust. 2
+pkt 2 rozporządzenia Prezesa Rady Ministrów z dnia 16 maja 2024 r. w sprawie szczegółowego zakresu działania Ministra Spraw
+Wewnętrznych i Administracji (Dz. U. poz. 738).
+
+Dziennik Ustaw
+
+Załączniki do rozporządzenia
+– 2 – Ministra Spraw Wewnętrznych
+
+Poz. 1028
+
+i Administracji z dnia 10 lipca 2024 r. (Dz. U. poz.
+Załączniki do rozporządzenia Ministra Spraw Wewnętrznych
+...)
+i Administracji z dnia 10 lipca 2024 r. (Dz. U. poz. 1028)
+Załącznik
+nr 1 nr 1
+Załącznik
+
+LEGITYMACJI
+WETERANA-FUNKCJONARIUSZA
+WZÓRWZÓR
+LEGITYMACJI
+WETERANA-FUNKCJONARIUSZA
+
+awers
+
+rewers
+
+Dziennik Ustaw
+
+Poz. 1028
+
+Opis:
+Legitymacja o wymiarach 53,98 × 85,60 × 0,76 mm, wykonana z PVC w formacie karty ID-1,
+zalaminowana obustronnie folią zabezpieczającą.
+Awers:
+1) dwukolorowe tło giloszowe, wykonane w technice druku irysowego z elementami
+mikrodruku;
+2) elementy graficzne wykonane farbą aktywną w promieniowaniu ultrafioletowym;
+3) w lewym górnym rogu wizerunek orła ustalony dla godła Rzeczypospolitej Polskiej;
+4) napis „RZECZPOSPOLITA POLSKA”;
+5) napis „THE REPUBLIC OF POLAND”;
+6) napis „MINISTERSTWO SPRAW WEWNĘTRZNYCH I ADMINISTRACJI”;
+7) napis „MINISTRY OF INTERIOR AND ADMINISTRATION”;
+8) napis „LEGITYMACJA WETERANA-FUNKCJONARIUSZA”;
+9) napis „OFFICER VETERAN’S IDENTITY CARD”;
+10) napisy „SERIA” i „NR” wraz z miejscami na wpisanie serii i numeru legitymacji;
+11) napis „NAZWISKO / SURNAME” wraz z miejscem na wpisanie nazwiska;
+12) napis „SERIES AND NUMBER”;
+13) napis „IMIĘ / FIRST NAME” wraz z miejscem na wpisanie imienia;
+14) napis „NR PESEL” wraz z miejscem na wpisanie numeru PESEL;
+15) napis „PERSONAL NUMBER”.
+Rewers:
+1) dwukolorowe tło giloszowe, wykonane w technice druku irysowego z elementami
+mikrodruku;
+2) elementy graficzne wykonane farbą aktywną w promieniowaniu ultrafioletowym;
+3) napis „Organ wydający legitymację / Issuing authority:”;
+4) napis „MINISTER SPRAW WEWNĘTRZNYCH I ADMINISTRACJI”;
+5) napis „MINISTER OF INTERIOR AND ADMINISTRATION”;
+6) napisy „data wydania:” oraz „r.” wraz z miejscem na wpisanie daty wydania legitymacji;
+7) napis „date of issue”;
+8) napis „Ważna wraz z dowodem tożsamości”;
+9) napis „Valid together with an ID Card”;
+10) w prawym dolnym rogu grawerowany laserowo element w postaci oznaczenia indywidualnego blankietu dokumentu.
+
+Dziennik Ustaw
+
+Poz. 1028
+Załącznik nr 2
+
+Załącznik nr 2
+
+WZÓR LEGITYMACJI
+WETERANA
+POSZKODOWANEGO-FUNKCJONARIUSZA
+WZÓR LEGITYMACJI
+WETERANA
+POSZKODOWANEGO-FUNKCJONARIUSZA
+awers
+
+rewers
+
+Dziennik Ustaw
+
+Poz. 1028
+
+Opis:
+Legitymacja o wymiarach 53,98 × 85,60 × 0,76 mm, wykonana z PVC w formacie karty ID-1,
+zalaminowana obustronnie folią zabezpieczającą.
+Awers:
+1) dwukolorowe tło giloszowe, wykonane w technice druku irysowego z elementami
+mikrodruku;
+2) elementy graficzne wykonane farbą aktywną w promieniowaniu ultrafioletowym;
+3) w lewym górnym rogu wizerunek orła ustalony dla godła Rzeczypospolitej Polskiej;
+4) napis „RZECZPOSPOLITA POLSKA”;
+5) napis „THE REPUBLIC OF POLAND”;
+6) napis „MINISTERSTWO SPRAW WEWNĘTRZNYCH I ADMINISTRACJI”;
+7) napis „MINISTRY OF INTERIOR AND ADMINISTRATION”;
+8) napis „LEGITYMACJA WETERANA POSZKODOWANEGO-FUNKCJONARIUSZA”;
+9) napis „SUFFERED OFFICER VETERAN’S IDENTITY CARD”;
+10) napisy „SERIA” i „NR” wraz z miejscami na wpisanie serii i numeru legitymacji;
+11) napis „NAZWISKO / SURNAME” wraz z miejscem na wpisanie nazwiska;
+12) napis „SERIES AND NUMBER”;
+13) napis „IMIĘ / FIRST NAME” wraz z miejscem na wpisanie imienia;
+14) napis „NR PESEL” wraz z miejscem na wpisanie numeru PESEL;
+15) napis „PERSONAL NUMBER”.
+Rewers:
+1) dwukolorowe tło giloszowe, wykonane w technice druku irysowego z elementami
+mikrodruku;
+2) elementy graficzne wykonane farbą aktywną w promieniowaniu ultrafioletowym;
+3) napis „Organ wydający legitymację / Issuing authority:”;
+4) napis „MINISTER SPRAW WEWNĘTRZNYCH I ADMINISTRACJI”;
+5) napis „MINISTER OF INTERIOR AND ADMINISTRATION”;
+6) napisy „data wydania:” oraz „r.” wraz z miejscem na wpisanie daty wydania legitymacji;
+7) napis „date of issue”;
+8) napis „Ważna wraz z dowodem tożsamości”;
+9) napis „Valid together with an ID Card”;
+10) w prawym dolnym rogu grawerowany laserowo element w postaci oznaczenia indywidualnego blankietu dokumentu.

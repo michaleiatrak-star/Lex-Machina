@@ -1,0 +1,942 @@
+ŹRÓDŁO: Dz.U. 2019 poz. 1768 (ELI DU/2019/1768) - tekst jednolity; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2019/1768/text.pdf
+SHA-256 PDF: 42163ff3dafdbbbbe8a8df93d8202c7d43cb8510146979ca22b9957ee4c7b10e
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2019/1768; wzory_urzedowe.py sprawdz --online)
+
+Krzysztof Madej
+Data:
+2019.09.16
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 16 września 2019 r.
+Poz. 1768
+OBWIESZCZENIE
+PREZESA RADY MINISTRÓW
+z dnia 26 sierpnia 2019 r.
+w sprawie ogłoszenia jednolitego tekstu rozporządzenia Prezesa Rady Ministrów
+w sprawie sposobu dokumentowania kontroli operacyjnej prowadzonej przez Służbę Kontrwywiadu Wojskowego
+oraz przechowywania i przekazywania wniosków i zarządzeń, przechowywania, przekazywania oraz przetwarzania
+i niszczenia materiałów uzyskanych podczas prowadzenia tej kontroli, a także wzorów druków i rejestrów
+1. Na podstawie art. 16 ust. 3 ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych
+aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst rozporządzenia Prezesa Rady Ministrów z dnia 27 września 2006 r. w sprawie sposobu dokumentowania kontroli operacyjnej
+prowadzonej przez Służbę Kontrwywiadu Wojskowego oraz przechowywania i przekazywania wniosków i zarządzeń,
+przechowywania, przekazywania oraz przetwarzania i niszczenia materiałów uzyskanych podczas prowadzenia tej kontroli,
+a także wzorów druków i rejestrów (Dz. U. poz. 1285), z uwzględnieniem zmiany wprowadzonej rozporządzeniem Prezesa
+Rady Ministrów z dnia 29 stycznia 2019 r. zmieniającym rozporządzenie w sprawie sposobu dokumentowania kontroli
+operacyjnej prowadzonej przez Służbę Kontrwywiadu Wojskowego oraz przechowywania i przekazywania wniosków i zarządzeń, przechowywania, przekazywania oraz przetwarzania i niszczenia materiałów uzyskanych podczas prowadzenia tej
+kontroli, a także wzorów druków i rejestrów (Dz. U. poz. 279).
+2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity rozporządzenia nie obejmuje § 2 rozporządzenia
+Prezesa Rady Ministrów z dnia 29 stycznia 2019 r. zmieniającego rozporządzenie w sprawie sposobu dokumentowania
+kontroli operacyjnej prowadzonej przez Służbę Kontrwywiadu Wojskowego oraz przechowywania i przekazywania wniosków i zarządzeń, przechowywania, przekazywania oraz przetwarzania i niszczenia materiałów uzyskanych podczas prowadzenia tej kontroli, a także wzorów druków i rejestrów (Dz. U. poz. 279), który stanowi:
+„§ 2. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.”.
+Prezes Rady Ministrów: M. Morawiecki
+
+Dziennik Ustaw
+
+Poz. 1768
+Załącznik do obwieszczenia Prezesa Rady Ministrów
+z dnia 26 sierpnia 2019 r. (poz. 1768)
+
+ROZPORZĄDZENIE
+PREZESA RADY MINISTRÓW
+z dnia 27 września 2006 r.
+w sprawie sposobu dokumentowania kontroli operacyjnej prowadzonej przez Służbę Kontrwywiadu Wojskowego
+oraz przechowywania i przekazywania wniosków i zarządzeń, przechowywania, przekazywania oraz przetwarzania
+i niszczenia materiałów uzyskanych podczas prowadzenia tej kontroli, a także wzorów druków i rejestrów
+Na podstawie art. 31 ust. 16 ustawy z dnia 9 czerwca 2006 r. o Służbie Kontrwywiadu Wojskowego oraz Służbie Wywiadu Wojskowego (Dz. U. z 2019 r. poz. 687) zarządza się, co następuje:
+§ 1. 1. Dokumentowanie kontroli operacyjnej prowadzonej przez Służbę Kontrwywiadu Wojskowego, zwaną dalej
+„SKW”, odbywa się w sposób zapewniający ochronę danych identyfikujących żołnierza, funkcjonariusza SKW i osoby
+udzielającej pomocy SKW przy wykonywaniu czynności operacyjno-rozpoznawczych, form i metod wykonywania zadań
+SKW oraz zgromadzonych przez nie informacji, a także ochronę ich urządzeń, obiektów i obszarów.
+2. Dokumentację dotyczącą prowadzenia kontroli operacyjnej sporządza się i oznacza w sposób przewidziany dla materiałów zawierających informacje niejawne stanowiące tajemnicę państwową.
+§ 2. 1. Dokumentację kontroli operacyjnej stanowią:
+
+wniosek Szefa SKW do Wojskowego Sądu Okręgowego w Warszawie, zwanego dalej „Sądem”, o zarządzenie lub
+przedłużenie kontroli operacyjnej;
+
+zgoda Prokuratora Generalnego na złożenie przez Szefa SKW wniosku do Sądu o zarządzenie lub przedłużenie kontroli operacyjnej;
+
+postanowienie Sądu o zarządzeniu lub przedłużeniu kontroli operacyjnej;
+
+zgoda Prokuratora Generalnego na zarządzenie kontroli operacyjnej przez Szefa SKW w przypadkach niecierpiących
+zwłoki;
+
+zarządzenie kontroli operacyjnej przez Szefa SKW w przypadkach niecierpiących zwłoki;
+
+wniosek Szefa SKW do Sądu o udzielenie zgody na kontynuowanie kontroli operacyjnej zarządzonej przez Szefa
+SKW w przypadkach niecierpiących zwłoki;
+
+postanowienie Sądu w sprawie udzielenia zgody na kontynuowanie kontroli operacyjnej zarządzonej przez Szefa
+SKW w przypadkach niecierpiących zwłoki;
+
+informacja Szefa SKW dla Prokuratora Generalnego o wynikach kontroli operacyjnej po jej zakończeniu lub o przebiegu tej kontroli;
+
+zarządzenie Szefa SKW w sprawie zniszczenia materiałów operacyjnych zgromadzonych w trakcie stosowania kontroli operacyjnej, które nie stanowią informacji potwierdzających zaistnienie przestępstwa;
+
+10) protokół komisyjnego zniszczenia materiałów zgromadzonych podczas prowadzenia kontroli operacyjnej.
+2. Wzory druków dokumentów, o których mowa w ust. 1, określają:
+
+załącznik nr 1 do rozporządzenia – wzór druku zawierającego dokumenty, o których mowa w ust. 1 pkt 1–3;
+
+załącznik nr 2 do rozporządzenia – wzór druku zawierającego dokumenty, o których mowa w ust. 1 pkt 4–7;
+
+załącznik nr 3 do rozporządzenia – wzór druku zawierającego dokumenty, o których mowa w ust. 1 pkt 8;
+
+załącznik nr 4 do rozporządzenia – wzór druku zawierającego dokument, o którym mowa w ust. 1 pkt 9;
+
+załącznik nr 5 do rozporządzenia – wzór druku zawierającego dokument, o którym mowa w ust. 1 pkt 10.
+
+Dziennik Ustaw
+
+Poz. 1768
+
+3. Dokumentację kontroli operacyjnej stanowią także:
+
+nośniki, na których zostały utrwalone informacje i dowody uzyskane w wyniku prowadzenia kontroli operacyjnej;
+
+kopie wykonane z nośników, o których mowa w pkt 1;
+
+dokumenty sporządzone na podstawie przetwarzania informacji utrwalonych na nośnikach, o których mowa w pkt 1.
+
+§ 3. 1. Dokumenty, o których mowa w § 2 ust. 1 pkt 1–7, sporządza się w trzech egzemplarzach, a dokumenty wymienione w § 2 ust. 1 pkt 8 sporządza się w dwóch egzemplarzach. Dokument wymieniony w § 2 ust. 1 pkt 9 sporządza się
+w jednym egzemplarzu.
+2. Sąd przechowuje pierwszy egzemplarz dokumentów, o których mowa w § 2 ust. 1 pkt 1–7.
+3. Prokurator Generalny przechowuje drugi egzemplarz dokumentów, o których mowa w § 2 ust. 1 pkt 1–8.
+4. Szef SKW przechowuje trzeci egzemplarz dokumentów, o których mowa w § 2 ust. 1 pkt 1–7, oraz pierwszy egzemplarz dokumentów wymienionych w § 2 ust. 1 pkt 8.
+5. Pozostałą dokumentację kontroli operacyjnej przechowuje się w jednostce (komórce) organizacyjnej SKW prowadzącej sprawę operacyjną, w ramach której stosowano kontrolę operacyjną.
+§ 4. 1. Szef SKW prowadzi rejestry wniosków, zarządzeń, zgód i postanowień dotyczących kontroli operacyjnej.
+2. Rejestry, o których mowa w ust. 1, są prowadzone w postaci ksiąg albo w systemie informatycznym, według wzoru
+określonego w załącznikach nr 6 i 7 do rozporządzenia.
+§ 5. 1. Przekazywanie dokumentacji kontroli operacyjnej odbywa się za pośrednictwem upoważnionego do tego pisemnie przez Szefa SKW żołnierza lub funkcjonariusza SKW, zwanych dalej „upoważnionym żołnierzem SKW”.
+2. Upoważniony żołnierz SKW doręcza wniosek, zarządzenie lub informację Szefa SKW bezpośrednio Prokuratorowi
+Generalnemu oraz sędziemu Sądu, a także, po podjęciu przez Prokuratora Generalnego decyzji, co do zgody i wydaniu postanowienia przez Sąd, osobiście odbiera te dokumenty.
+§ 6. Wszystkie materiały zgromadzone podczas prowadzenia kontroli operacyjnej przez SKW, zawierające dowody
+pozwalające na wszczęcie postępowania karnego lub mające znaczenie dla toczącego się postępowania karnego, Szef SKW
+przekazuje Prokuratorowi Generalnemu za pośrednictwem upoważnionego żołnierza SKW.
+§ 7. Zniszczenie materiałów zgromadzonych podczas prowadzenia kontroli operacyjnej przeprowadza się przez:
+
+usunięcie zapisów informacji utrwalonych na nośnikach, o których mowa w § 2 ust. 3 pkt 1 i 2, w sposób uniemożliwiający odtworzenie treści tych zapisów, a w szczególności danych osobowych. W przypadku gdy usunięcie z nośników utrwalonych na nich zapisów nie jest możliwe, uszkadza się je w sposób uniemożliwiający ich odczytanie albo
+dokonuje się ich fizycznego zniszczenia;
+
+fizyczne zniszczenie dokumentów, o których mowa w § 2 ust. 3 pkt 3.
+
+§ 8. Do przechowywania i przekazywania dokumentacji kontroli operacyjnej, a także przechowywania, przekazywania
+oraz przetwarzania i niszczenia materiałów uzyskanych podczas prowadzenia tej kontroli przez SKW stosuje się przepisy
+o ochronie informacji niejawnych.
+§ 9. Rozporządzenie wchodzi w życie z dniem 1 października 2006 r.1)
+
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Obrony Narodowej z dnia 24 maja 2004 r. w sprawie sposobu
+dokumentowania kontroli operacyjnej prowadzonej przez Wojskowe Służby Informacyjne oraz przechowywania i przekazywania
+wniosków i zarządzeń, a także przechowywania, przekazywania oraz przetwarzania i niszczenia materiałów uzyskanych podczas
+prowadzenia tej kontroli (Dz. U. poz. 1449), które utraciło moc z dniem wejścia w życie niniejszego rozporządzenia.
+
+Dziennik Ustaw
+
+Poz. 1768
+Załączniki
+
+Załączniki do rozporządzenia
+Prezesa Rady Ministrów
+do rozporządzenia
+z dnia 27 września
+2006 Rady
+r. Ministrów
+Prezesa
+z dnia 27 września 2006 r.
+
+Załącznik nr 12)
+
+Załącznik nr 12)
+
+WZÓR
+WZÓR
+
+……..………………………………………..…...
+(klauzula tajności)
+
+………………………………………………
+(sygnatura literowo-cyfrowa)
+
+SŁUŻBA KONTRWYWIADU WOJSKOWEGO
+
+Warszawa, dnia ……………..
+Egz. nr ………
+
+WOJSKOWY SĄD OKRĘGOWY
+w WARSZAWIE
+
+WNIOSEK
+Szefa Służby Kontrwywiadu Wojskowego
+Nr………………z dnia……………………
+Na podstawie art. 31 ust. 1, 6 lub 7*) ustawy z dnia 9 czerwca 2006 r. o Służbie Kontrwywiadu Wojskowego oraz
+Służbie Wywiadu Wojskowego (Dz. U. z 2019 r. poz. 687)
+WNOSZĘ O:
+ZARZĄDZENIE/PRZEDŁUŻENIE*) KONTROLI OPERACYJNEJ
+w sprawie o kryptonimie ……………………… nr ewid. ………………………… prowadzonej przez
+…………………………………………………….................... dotyczącej zadań Służby Kontrwywiadu Wojskowego
+określonych w art. 5 ust. 1 pkt 1, podejrzenia o popełnienie przestępstwa wymienionego w art. 5 ust. 1 pkt 1 lit. …**)
+ustawy o Służbie Kontrwywiadu Wojskowego oraz Służbie Wywiadu Wojskowego, na okres …….. **) tygodni /
+miesięcy*).
+Kontrola operacyjna polegająca na ………………………………………………................................................................
+(rodzaj kontroli operacyjnej określony w art. 31 ust. 4 ustawy)
+
+będzie stosowana wobec ....……………..………………………………………………………………………………..…
+……………………………………………………………………………………………………………………...……….
+(dane osoby, wobec której będzie stosowana kontrola operacyjna, ze wskazaniem miejsca i sposobu przeprowadzenia)
+
+UZASADNIENIE
+(opis sprawy lub przestępstwa, kwalifikacja prawna, wskazanie okoliczności uzasadniających potrzebę stosowania kontroli operacyjnej)
+
+………………………………………………………………………………………………………………………………
+………………………………………………………………………………………………………………………………
+………………………………………………………………………………………………………………………………
+………………………………………………………………………………………………………………………………
+SZEF
+SŁUŻBY KONTRWYWIADU WOJSKOWEGO
+……………………………………………………...
+(podpis)
+
+________________________________________________________________________________________________
+PROKURATOR GENERALNY
+
+Wyrażam zgodę / nie wyrażam zgody*)
+
+………..………………………….
+(podpis)
+
+Warszawa, dnia .................................
+*) Niepotrzebne skreślić.
+**) Wpisać właściwe.
+
+……………………………………………...…….
+(klauzula tajności)
+
+str. 1/2
+
+W2)brzmieniu ustalonym przez § 1 rozporządzenia Prezesa Rady Ministrów z dnia 29 stycznia 2019 r. zmieniającego rozporządzenie
+W brzmieniu ustalonym przez § 1 rozporządzenia Prezesa Rady Ministrów z dnia 29 stycznia 2019 r. zmieniającego rozporządzenie w sprawie
+w sprawie
+sposobu
+dokumentowania
+kontroliprowadzonej
+operacyjnejprzez
+prowadzonej
+przez Służbę
+Kontrwywiadu
+Wojskowego
+oraz przechowywasposobu
+dokumentowania
+kontroli operacyjnej
+Służbę Kontrwywiadu
+Wojskowego
+oraz przechowywania
+i przekazywania
+wniosków i zarządzeń,
+przechowywania,
+przekazywania
+oraz przetwarzania
+i niszczenia
+uzyskanych
+podczas materiałów
+prowadzenia tej
+nia i przekazywania
+wniosków
+i zarządzeń,
+przechowywania,
+przekazywania
+orazmateriałów
+przetwarzania
+i niszczenia
+uzyskanych
+kontroli,
+a także wzorów
+druków i arejestrów
+(Dz. U. poz.
+279), które
+weszło w(Dz.
+życieU.
+z dniem
+28 lutego
+2019weszło
+podczas
+prowadzenia
+tej kontroli,
+także wzorów
+druków
+i rejestrów
+poz. 279),
+które
+w życie z dniem 28 lutego 2019 r.
+
+Dziennik Ustaw
+
+Poz. 1768
+
+……………………………………………...…….
+(klauzula tajności)
+
+………………………………………………
+(sygnatura literowo-cyfrowa)
+
+Sygn. akt ………………..
+
+Egz. nr ………….
+Warszawa, dnia ………………..
+
+POSTANOWIENIE
+Wojskowego Sądu Okręgowego w Warszawie
+Sędzia …………………………………………………………………………………………………………………….…
+przy udziale ............................................................................................ po
+
+rozpoznaniu
+
+wniosku
+
+Szefa
+
+Służby
+
+Kontrwywiadu Wojskowego w przedmiocie zarządzenia / przedłużenia* kontroli operacyjnej na podstawie art. 31
+ust. 1, 3, 6 lub 7*) ustawy z dnia 9 czerwca 2006 r. o Służbie Kontrwywiadu Wojskowego oraz Służbie Wywiadu
+Wojskowego (Dz. U. z 2019 r. poz. 687)
+postanawia
+ZARZĄDZIĆ/PRZEDŁUŻYĆ/ODMÓWIĆ ZARZĄDZENIA/ODMÓWIĆ PRZEDŁUŻENIA*)
+kontrolę(-li) operacyjną(-nej) polegającą(-cej) na
+…………………………………………………………………...………...……………………………………………….
+(rodzaj kontroli operacyjnej określony w art. 31 ust. 4 ustawy)
+
+………………………………………………………………………………………………………………………………
+………………………………………………………………………………………………………………………………
+w sprawie o kryptonimie ……………… nr ewid. ……………… na wniosek Szefa Służby Kontrwywiadu Wojskowego
+na okres …………… tygodni/miesięcy*), wobec ………………………………………………………………...………..
+Uzasadnienie: …………………………………...…………………………………………………………………………
+(w przypadku odmowy zarządzenia lub odmowy przedłużenia kontroli operacyjnej)
+
+………………………………………………………………………………………………………………………………
+………………………………………………………………………………………………………………………………
+………………………………………………………………………………………………………………………………
+………………………………………………………………………………………………………………………………
+………………………………………………………………………………………………………………………………
+………………………………………………………………………………………………………………………………
+………………………………………………………………………………………………………………………………
+………………………………………………………………………………………………………………………………
+………………………………………………………………………………………………………………………………
+SĘDZIA WOJSKOWEGO SĄDU OKRĘGOWEGO
+…………………………………………………………
+(podpis)
+
+_____________
+
+*) Niepotrzebne skreślić.
+
+Wykonano w 3 egz.
+Egz. nr 1 – Wojskowy Sąd Okręgowy w Warszawie
+Egz. nr 2 – Prokurator Generalny
+Egz. nr 3 – Służba Kontrwywiadu Wojskowego
+Wykonał: ………………………..
+
+……………………………………………...…….
+(klauzula tajności)
+
+str. 2/2
+
+Dziennik Ustaw
+
+Poz. 1768
+Załącznik nr 22)
+Załącznik nr 22)
+
+WZÓR
+
+WZÓR
+
+……………………………………………...…….
+(klauzula tajności)
+
+………………………………………………
+(sygnatura literowo-cyfrowa)
+
+Egz. nr ……..
+SŁUŻBA KONTRWYWIADU WOJSKOWEGO
+PROKURATOR GENERALNY
+
+Wnoszę o wyrażenie zgody na zarządzenie kontroli operacyjnej, w okolicznościach i formie czynności, wskazanych poniżej.
+SZEF
+SŁUŻBY KONTRWYWIADU WOJSKOWEGO
+…..…………………………………………………..
+(podpis, data, godzina)
+
+Wyrażam zgodę/nie wyrażam zgody*)
+
+PROKURATOR GENERALNY
+.…..……..………………………
+(podpis, data, godzina)
+
+Warszawa, dnia ................................ godzina: …………
+ZARZĄDZENIE NR ................................
+(nr w rejestrze)
+
+Szefa Służby Kontrwywiadu Wojskowego z dnia ……………………………….
+Na podstawie art. 31 ust. 3 ustawy z dnia 9 czerwca 2006 r. o Służbie Kontrwywiadu Wojskowego oraz Służbie Wywiadu
+Wojskowego (Dz. U. z 2019 r. poz. 687)
+zarządzam:
+przeprowadzenie ……………………………………………………………………………………….……………………………….…
+(rodzaj kontroli operacyjnej określony w art. 31 ust. 4 ustawy)
+
+………………………………………………………………………………………………………………………..……..………
+w sprawie nr ewid. ……………………. kryptonim …………….………………………….…………….……........................….
+prowadzonej przez ………………………………….. dotyczącej podejrzenia o popełnienie przestępstwa wymienionego
+w art. 5 ust. 1 pkt 1 lit. ……. ustawy o Służbie Kontrwywiadu Wojskowego oraz Służbie Wywiadu Wojskowego, na okres
+………………………………………………… tygodni/miesięcy*) począwszy od dnia ………………….... godz. ……….......
+Kontrola operacyjna polegająca na …………………………………………………………………………..………….……..…..
+(rodzaj kontroli operacyjnej określony w art. 31 ust. 4 ustawy)
+
+będzie stosowana wobec ……………………………………………………………………………………………….……….…
+……………………………………………………………………………………………………………………….…………...…
+(dane osoby, wobec której będzie stosowana kontrola operacyjna, ze wskazaniem miejsca i sposobu przeprowadzenia)
+
+UZASADNIENIE
+
+(opis przestępstwa, kwalifikacja prawna, wskazanie okoliczności uzasadniających potrzebę stosowania kontroli operacyjnej,
+podstawy dla twierdzenia, że inne środki będą bezskuteczne lub nieprzydatne)
+
+………………………………………………….…………………………………………………………………………………
+………………………………………………….…………………………………………………………………………………
+………………………………………………….…………………………………………………………………………………
+………………………………………………….…………………………………………………………………………………
+SZEF
+SŁUŻBY KONTRWYWIADU WOJSKOWEGO
+……………………………………………………...
+(podpis)
+
+*) Niepotrzebne skreślić.
+
+……………………………………………...…….
+(klauzula tajności)
+
+str. 1/2
+
+Dziennik Ustaw
+
+Poz. 1768
+
+……………………………………………...…….
+(klauzula tajności)
+
+Egz. nr ……..
+
+Wojskowy Sąd Okręgowy w Warszawie
+Wnoszę o wyrażenie zgody na kontynuowanie zarządzonej przeze mnie kontroli operacyjnej, w okolicznościach i formie
+określonych w treści zarządzenia.
+SZEF
+SŁUŻBY KONTRWYWIADU WOJSKOWEGO
+……………………………………………………...
+(podpis)
+
+_________________________________________________________________________________________________________________
+Sygn. akt ………………
+
+POSTANOWIENIE
+
+Warszawa, dnia ………………...
+
+Wojskowy Sąd Okręgowy w Warszawie
+Sędzia …………………………………………………………….……………………..…………………………………………
+przy udziale …………………………………………… po rozpoznaniu wniosku Szefa Służby Kontrwywiadu Wojskowego
+w przedmiocie kontynuowania kontroli operacyjnej zarządzonej w przypadku niecierpiącym zwłoki na podstawie art. 31 ust. 3
+ustawy z dnia 9 czerwca 2006 r. o Służbie Kontrwywiadu Wojskowego oraz Służbie Wywiadu Wojskowego (Dz. U. z 2019 r.
+poz. 687)
+postanawia
+WYRAZIĆ ZGODĘ/ODMÓWIĆ WYRAŻENIA ZGODY*)
+na kontynuowanie kontroli operacyjnej polegającej na …………………………..………………………………………………..
+……………………………………………………………………………………………….……....……………………………...
+(rodzaj kontroli operacyjnej określony w art. 31 ust. 4 ustawy)
+
+………………………………………………………………………………..…………………………………………………..…
+w sprawie o kryptonimie …..……………...………….………. nr ewid. ………………………………. zarządzonej przez Szefa
+Służby Kontrwywiadu Wojskowego zarządzeniem nr .......................................................... z dnia ………….………..………....
+na okres ..............................................tygodni/miesięcy*), wobec ……………………………………………………………...…
+Uzasadnienie:………………………………………………………………………………………………………………......….
+(w przypadku odmowy zarządzenia lub odmowy przedłużenia kontroli operacyjnej)
+
+………………………………………………………………………………………..………………………….…………..……..
+………………………………………………………………………………………..…………………………………...………..
+………………………………………………………………………………………..…………………………………….…..…..
+………………………………………………………………………………………..……………………………….……..……..
+SĘDZIA WOJSKOWEGO SĄDU OKRĘGOWEGO
+………………………………………………………………..
+(podpis)
+
+______________
+
+*) Niepotrzebne skreślić.
+
+Wykonano w 3 egz.
+Egz. nr 1 – Wojskowy Sąd Okręgowy w Warszawie
+Egz. nr 2 – Prokurator Generalny
+Egz. nr 3 – Służba Kontrwywiadu Wojskowego
+Wykonał: ...............................
+……………………………………………...…….
+(klauzula tajności)
+
+str. 2/2
+
+Dziennik Ustaw
+
+Poz. 1768
+Załącznik nr 32)
+Załącznik nr 32)
+
+WZÓR
+
+WZÓR
+
+……………………………………………...…….
+(klauzula tajności)
+
+………………………………………………
+(sygnatura literowo-cyfrowa)
+
+SŁUŻBA KONTRWYWIADU WOJSKOWEGO
+
+Egz. nr ……..
+
+Warszawa, dnia ……..…………
+PROKURATOR GENERALNY
+Warszawa
+IN FO RM ACJ A
+o w y ni ka c h ko nt ro li o p era cy j nej
+Zgodnie z postanowieniem Wojskowego Sądu Okręgowego w Warszawie z dnia ……………………....
+sygn. akt ………… wydanym po uprzednim udzieleniu zgody przez Prokuratora Generalnego w dniu ……………… na
+wniosek Szefa Służby Kontrwywiadu Wojskowego nr ……. przeprowadzona została kontrola operacyjna w sprawie
+nr ……. kryptonim …………………….. prowadzonej przez ………………………………………………………….……
+(nazwa jednostki (komórki organizacyjnej) Służby Kontrwywiadu Wojskowego)
+
+Kontrolę operacyjną przeprowadzono w celu realizacji zadań Służby Kontrwywiadu Wojskowego określonych w art. 5
+ust. 1 pkt 1 lit. ……..… ustawy z dnia 9 czerwca 2006 r. o Służbie Kontrwywiadu Wojskowego oraz Służbie Wywiadu
+Wojskowego (Dz. U. z 2019 r. poz. 687)
+……………………………………………………………………………………………………………...…………………
+(opis sprawy lub przestępstwa)
+
+……………………………………………………………………………………………………………………...…………
+…………………………………………………………………………………………………………..………………….…
+Dane osoby, wobec której zastosowano kontrolę operacyjną: ..………………………….………………….……………….
+………..…………………………………………………………………………………………………………………….....
+………..…………………………………………………………………………………………………………………….....
+Rodzaj kontroli operacyjnej, okres, miejsce i sposób jej stosowania: …………………………………………………….....
+………..…………………………………………………………………………………………………………………….....
+………..…………………………………………………………………………………………………………………….....
+………..…………………………………………………………………………………………………………………….....
+Opis uzyskanych materiałów oraz ocena skuteczności zastosowania kontroli operacyjnej: …………………………….......
+………..……………………………………………………………………………………………….……………………....
+………..…………………………………………………………………………………………………….………………....
+………..………………………………………………………………………………………………….…………………....
+………..…………………………………………………………………………………………….………………………....
+W wyniku kontroli operacyjnej uzyskano/nie uzyskano*) informacje/informacji*) o przestępstwie określonym w art….kk.
+S ZE F
+S ŁU ŻB Y K O N T R WY W IA DU WO J SK O W E GO
+..……………………………………………………………..
+(podpis)
+
+_______________
+*) Niepotrzebne skreślić.
+
+Wykonano w 2 egz.
+Egz. nr 1 – Służba Kontrwywiadu Wojskowego
+Egz. nr 2 – Prokurator Generalny
+Wykonał: ..............................
+……………………………………………...…….
+(klauzula tajności)
+
+str. 1/1
+
+Dziennik Ustaw
+
+Poz. 1768
+Załącznik nr 42)
+Załącznik nr 42)
+
+WZÓR
+
+WZÓR
+
+……………………………………………...…….
+(klauzula tajności)
+
+………………………………………………
+(sygnatura literowo-cyfrowa)
+
+SŁUŻBA KONTRWYWIADU WOJSKOWEGO
+Egzemplarz pojedynczy
+
+ZARZĄDZENIE NR …….... / ..................................
+(nr rejestru)
+
+(nazwa jednostki (komórki organizacyjnej)
+Służby Kontrwywiadu Wojskowego)
+
+SZEFA SŁUŻBY KONTRWYWIADU WOJSKOWEGO
+z dnia …………………. 20…... r.
+w sprawie protokolarnego, komisyjnego zniszczenia materiałów zgromadzonych podczas stosowania kontroli
+operacyjnej, które nie potwierdzają zaistnienia przestępstwa
+Na podstawie art. 31 ust. 15 ustawy z dnia 9 czerwca 2006 r. o Służbie Kontrwywiadu Wojskowego oraz Służbie Wywiadu
+Wojskowego (Dz. U. z 2019 r. poz. 687) zarządza się, co następuje:
+§ 1. Powołuję komisję do protokolarnego zniszczenia materiałów zgromadzonych podczas stosowania kontroli operacyjnej,
+które nie potwierdzają zaistnienia przestępstwa, w składzie:
+1) przewodniczący komisji …………………………………………………………………………………………………………………..
+(stopień, imię i nazwisko, stanowisko służbowe)
+
+2) członkowie komisji:
+a) …………………………………………………………………………………………..…………………………………………….
+(stopień, imię i nazwisko, stanowisko służbowe)
+
+b) …………………………………………………………………………………………..…………………………………………….
+(stopień, imię i nazwisko, stanowisko służbowe)
+
+c) …………………………………………………………………………………………..…………………………………………….
+(stopień, imię i nazwisko, stanowisko służbowe)
+
+d) …………………………………………………………………………………………..…………………………………………….
+(stopień, imię i nazwisko, stanowisko służbowe)
+
+§ 2. Materiały operacyjne podlegające zniszczeniu uzyskano na podstawie postanowienia Wojskowego Sądu Okręgowego
+w Warszawie sygn. akt ………………………………………………… z dnia ...………………………………….……………….
+
+§ 3. Przewodniczący komisji przedstawi Szefowi Służby Kontrwywiadu, w terminie do dnia ……………………………….....
+do zatwierdzenia „Protokół zniszczenia materiałów zgromadzonych podczas prowadzenia kontroli operacyjnej”, sporządzony
+według wzoru określonego w załączniku nr 5 do rozporządzenia Prezesa Rady Ministrów z dnia 27 września 2006 r. w sprawie
+sposobu dokumentowania kontroli operacyjnej prowadzonej przez Służbę Kontrwywiadu Wojskowego oraz przechowywania
+i przekazywania wniosków i zarządzeń, przechowywania, przekazywania oraz przetwarzania i niszczenia materiałów uzyskanych
+podczas prowadzenia tej kontroli, a także wzorów druków i rejestrów (Dz. U. poz. 1768).
+§ 4. Zarządzenie wchodzi w życie w dniu podpisania.
+
+SZEF
+SŁUŻBY KONTRWYWIADU WOJSKOWEGO
+……………………………………………………………..
+(podpis)
+
+Wykonano w 1 egz. – a/a
+Wykonał: .....................................
+
+……………………………………….
+(klauzula tajności)
+
+str. 1/….
+
+Dziennik Ustaw
+
+– 10 –
+
+Poz. 1768
+2) 52)
+Załącznik
+Załącznik
+nr 5nr
+
+WZÓR
+WZÓR
+……………………………………………...…….
+………………………………………………
+
+(klauzula tajności)
+
+(sygnatura literowo-cyfrowa)
+
+SŁUŻBA KONTRWYWIADU WOJSKOWEGO
+Warszawa, dnia ………………...
+„Zatwierdzam”
+Szef Służby Kontrwywiadu
+Wojskowego
+………………………………...…..
+
+Egzemplarz pojedynczy
+
+(podpis i data)
+
+PROTOKÓŁ
+ZNISZCZENIA MATERIAŁÓW ZGROMADZONYCH PODCZAS PROWADZENIA
+KONTROLI OPERACYJNEJ
+Na podstawie zarządzenia Szefa Służby Kontrwywiadu Wojskowego nr ………………………… z dnia …………..…….………
+w sprawie zniszczenia materiałów operacyjnych zgromadzonych w trakcie kontroli operacyjnej stosowanej na podstawie
+postanowienia Wojskowego Sądu Okręgowego w Warszawie sygn. akt ………………………..…… z dnia ….….……….………….
+komisja w składzie:
+
+……………………………………………………………………………………………………………………. – przewodniczący,
+
+…………………………………………………………………………………………………………………….............................,
+
+…………………………………………………………………………………………………………………….............................,
+
+…………………………………………………………………………………………………………………….............................,
+
+(stopień, imię i nazwisko oraz stanowisko służbowe)
+(stopień, imię i nazwisko oraz stanowisko służbowe)
+(stopień, imię i nazwisko oraz stanowisko służbowe)
+(stopień, imię i nazwisko oraz stanowisko służbowe)
+
+dokonała w dniu ……………………… zniszczenia materiałów zgromadzonych podczas prowadzenia kontroli operacyjnej
+w sprawie o kryptonimie …………………………………………………………………………………………………………………
+nr ewid. ……………………………….. prowadzonej przez ……….………………………………...………………...………………..
+……………………………………………………………………………………………………………………………..……………...
+(nazwa jednostki (komórki organizacyjnej) Służby Kontrwywiadu Wojskowego)
+
+Wykaz zniszczonych materiałów:
+……………………………………………………………………………………………………………………..………………………
+……………………………………………………………………………………………………………………..………………………
+……………………………………………………………………………………………………………………..………………………
+……………………………………………………………………………………………………………………..………………………
+……………………………………………………………………………………………………………………..………………………
+……………………………………………………………………………………………………………………..………………………
+……………………………………………………………………………………………………………………..………………………
+……………………………………………………………………………………………………………………..………………………
+……………………………………………………………………………………………………………………..………………………
+……………………………………………………………………………………………………………………..………………………
+
+Podpisy członków komisji:
+1. ………………………………… 2. ………………………………. 3. ………………………..……..… 4. ……………..…………….
+Wykonano w 1 egz. – a/a
+Wykonał: ……………………
+……………………………………………...…….
+(klauzula tajności)
+
+str. 1/…..
+
+Egzemplarz pojedynczy
+
+Zawiera: ………………... str.
+Rozpoczęto: …………….
+Zakończono: …………....
+
+– 11 –
+
+……………………………………………...…….
+(klauzula tajności)
+
+KATEGORIA arch. ......................................
+
+Dziennik Ustaw
+
+REJESTR
+WNIOSKÓW, ZARZĄDZEŃ SZEFA KONTRWYWIADU WOJSKOWEGO W SPRAWIE KONTROLI
+OPERACYJNEJ ORAZ ZGÓD PROKURATORA GENERALNEGO I POSTANOWIEŃ WOJSKOWEGO
+SĄDU ORĘGOWEGO W WARSZAWIE
+
+(pieczęć nagłówkowa jednostki/komórki organizacyjnej
+Służby Kontrwywiadu Wojskowego)
+
+(sygnatura literowo-cyfrowa)
+
+………………………………………………
+
+(klauzula tajności)
+
+……………………………………………...…….
+
+WZÓR
+WZÓR
+
+Załącznik nr 62) 2)
+Załącznik nr 6
+
+Poz. 1768
+
+Nr i kryptonim
+sprawy
+
+Jednostka/
+komórka
+organizacyjna
+Służby
+Kontrwywiadu
+Wojskowego
+prowadząca
+sprawę
+
+Rodzaj
+wnioskowanej
+kontroli
+operacyjnej
+
+przedłużenie w trybie art. 31 ust. 6
+ustawy o Służbie Kontrwywiadu
+Wojskowego oraz Służbie Wywiadu
+Wojskowego
+
+przedłużenie w trybie art. 31 ust. 7
+ustawy o Służbie Kontrwywiadu
+Wojskowego oraz Służbie Wywiadu
+Wojskowego
+
+o przedłużenie w trybie art. 31
+ust. 6 ustawy o Służbie
+Kontrwywiadu Wojskowego oraz
+Służbie Wywiadu Wojskowego
+
+o przedłużenie w trybie art. 31
+ust. 7 ustawy o Służbie
+Kontrwywiadu Wojskowego
+oraz Służbie Wywiadu
+Wojskowego
+
+Stanowisko
+Prokuratora
+Generalnego
+(data)
+
+Okres
+stosowania
+kontroli
+operacyjnej
+
+str……/…….
+
+Nr pisma
+dot. uzyskanych
+informacji
+w toku stosowania
+kontroli operacyjnej
+
+– 12 –
+
+Nr i data zarządzenia
+Szefa Służby
+Kontrwywiadu
+Wojskowego wydanego
+na podstawie art. 31
+ust. 3 ustawy o Służbie
+Kontrwywiadu
+Wojskowego oraz
+Służbie Wywiadu
+Wojskowego
+przedłużenie w trybie
+art. 31 ust. 6 ustawy
+o Służbie
+Kontrwywiadu
+Wojskowego oraz
+Służbie Wywiadu
+Wojskowego
+przedłużenie w trybie
+art. 31 ust. 7 ustawy
+o Służbie Kontrwywiadu
+Wojskowego oraz
+Służbie Wywiadu
+Wojskowego
+
+Egzemplarz pojedynczy
+
+Dziennik Ustaw
+
+……………………………………………...…….
+(klauzula tajności)
+
+Nr i sygn. akt postanowienia
+Wojskowego Sądu Okręgowego
+wydanego w trybie art. 31 ust. 1
+ustawy o Służbie Kontrwywiadu
+Wojskowego oraz Służbie Wywiadu
+Wojskowego
+
+Nr i data wniosku o zastosowanie
+kontroli operacyjnej w trybie
+art. 31 ust. 1 ustawy o Służbie
+Kontrwywiadu Wojskowego oraz
+Służbie Wywiadu Wojskowego
+
+(klauzula tajności)
+
+……………………………………………...…….
+
+Poz. 1768
+
+Egzemplarz pojedynczy
+
+Zawiera: ………………... str.
+Rozpoczęto: …………….
+Zakończono: ……………
+
+– 13 –
+
+(klauzula tajności)
+
+……………………………………………...…….
+
+KATEGORIA arch. ......................................
+
+Dziennik Ustaw
+
+REJESTR
+ZARZĄDZEŃ SZEFA KONTRWYWIADU WOJSKOWEGO W SPRAWIE ZNISZCZENIA MATERIAŁÓW
+OPERACYJNYCH ZGROMADZONYCH W TRAKCIE STOSOWANIA KONTROLI OPERACYJNEJ,
+KTÓRE NIE STANOWIĄ INFORMACJI POTWIERDZAJĄCYCH
+ZAISTNIENIE PRZESTĘPSTWA
+
+(pieczęć nagłówkowa jednostki/komórki organizacyjnej
+Służby Kontrwywiadu Wojskowego)
+
+(sygnatura literowo-cyfrowa)
+
+………………………………………………
+
+(klauzula tajności)
+
+……………………………………………...…….
+
+WZÓR
+WZÓR
+
+nr 7
+Załącznik nrZałącznik
+
+Poz. 1768
+
+Nr ewidencyjny
+i kryptonim sprawy
+
+Nr postanowienia
+Wojskowego Sądu
+Okręgowego,
+na podstawie którego
+stosowano kontrolę
+operacyjną
+
+Nr i data zarządzenia
+Szefa Służby
+Kontrwywiadu
+Wojskowego wydanego
+na podstawie art. 31
+ust. 15 ustawy o Służbie
+Kontrwywiadu
+Wojskowego oraz
+Służbie Wywiadu
+Wojskowego
+
+str……/…….
+
+– 14 –
+
+(klauzula tajności)
+
+Nr i data protokołu komisyjnego
+zniszczenia materiałów
+operacyjnych
+
+Egzemplarz pojedynczy
+
+Dziennik Ustaw
+
+……………………………………………...…….
+
+Jednostka/komórka
+organizacyjna Służby
+Kontrwywiadu
+Wojskowego
+prowadząca
+sprawę
+
+(klauzula tajności)
+
+……………………………………………...…….
+
+Poz. 1768

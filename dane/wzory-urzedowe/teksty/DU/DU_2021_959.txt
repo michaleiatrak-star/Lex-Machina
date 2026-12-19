@@ -1,0 +1,244 @@
+ŹRÓDŁO: Dz.U. 2021 poz. 959 (ELI DU/2021/959) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2021/959/text.pdf
+SHA-256 PDF: 87092d48536a1854e1ddc0c7e650eabd96bad413c0da2c358283692a113e682e
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2021/959; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 26 maja 2021 r.
+Poz. 959
+ROZPORZĄDZENIE
+MINISTRA FINANSÓW, FUNDUSZY I POLITYKI REGIONALNEJ 1)
+z dnia 18 maja 2021 r.
+w sprawie wzoru dokumentów potwierdzających zapłatę akcyzy od samochodu osobowego
+lub brak obowiązku zapłaty akcyzy od niektórych pojazdów samochodowych oraz wzoru zaświadczenia
+stwierdzającego zwolnienie od akcyzy samochodu osobowego
+Na podstawie art. 113a ustawy z dnia 6 grudnia 2008 r. o podatku akcyzowym (Dz. U. z 2020 r. poz. 722, z późn. zm.2))
+zarządza się, co następuje:
+§ 1. Określa się wzór:
+
+dokumentu potwierdzającego zapłatę akcyzy na terytorium kraju z tytułu:
+
+nabycia wewnątrzwspólnotowego samochodu osobowego niezarejestrowanego wcześniej na terytorium kraju,
+
+dokonania w pojeździe samochodowym, innym niż samochód osobowy, zarejestrowanym na terytorium kraju,
+zmian konstrukcyjnych zmieniających rodzaj tego pojazdu na samochód osobowy,
+
+nabycia lub posiadania samochodu osobowego niezarejestrowanego wcześniej na terytorium kraju, jeżeli nie
+można ustalić podmiotu, który dokonał wcześniejszej czynności podlegającej opodatkowaniu, i nie ustalono, że
+akcyza została zapłacona
+
+– stanowiący załącznik nr 1 do rozporządzenia;
+
+dokumentu potwierdzającego brak obowiązku zapłaty akcyzy na terytorium kraju z tytułu:
+
+nabycia wewnątrzwspólnotowego samochodu osobowego niezarejestrowanego wcześniej na terytorium kraju,
+
+nabycia wewnątrzwspólnotowego samochodu ciężarowego lub specjalnego, o dopuszczalnej masie całkowitej
+nieprzekraczającej 3,5 t,
+
+dokonania w pojeździe zarejestrowanym na terytorium kraju zmian konstrukcyjnych zmieniających rodzaj tego
+pojazdu na samochód ciężarowy lub specjalny, o dopuszczalnej masie całkowitej nieprzekraczającej 3,5 t
+
+– stanowiący załącznik nr 2 do rozporządzenia;
+
+zaświadczenia stwierdzającego zwolnienie od akcyzy samochodu osobowego, stanowiący załącznik nr 3 do rozporządzenia.
+
+Minister Finansów, Funduszy i Polityki Regionalnej kieruje działem administracji rządowej – finanse publiczne, na podstawie § 1
+ust. 2 pkt 2 rozporządzenia Prezesa Rady Ministrów z dnia 6 października 2020 r. w sprawie szczegółowego zakresu działania Ministra Finansów, Funduszy i Polityki Regionalnej (Dz. U. poz. 1719).
+Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2020 r. poz. 1747, 2320 i 2419 oraz z 2021 r. poz. 72,
+255, 694 i 802.
+
+Dziennik Ustaw
+
+Poz. 959
+
+§ 2. Do wydania dokumentów potwierdzających zapłatę akcyzy na terytorium kraju w przypadku samochodów osobowych, w odniesieniu do których obowiązek podatkowy w podatku akcyzowym z tytułu nabycia wewnątrzwspólnotowego
+powstał przed dniem wejścia w życie niniejszego rozporządzenia, stosuje się przepisy dotychczasowe.
+§ 3. Rozporządzenie wchodzi w życie z dniem 1 lipca 2021 r.3)
+Minister Finansów, Funduszy i Polityki Regionalnej: T. Kościński
+
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Finansów z dnia 24 lutego 2009 r. w sprawie wzoru dokumentów potwierdzających zapłatę akcyzy na terytorium kraju od samochodu osobowego nabytego wewnątrzwspólnotowo lub brak
+obowiązku zapłaty tej akcyzy (Dz. U. z 2019 r. poz. 887 i 1954), które traci moc z dniem 1 lipca 2021 r. w związku z wejściem
+w życie ustawy z dnia 30 marca 2021 r. o zmianie ustawy o podatku akcyzowym oraz niektórych innych ustaw (Dz. U. poz. 694).
+
+Dziennik Ustaw
+
+Poz. 959
+
+Załączniki do rozporządzenia Ministra
+Załączniki
+do rozporządzenia
+Ministra
+Finansów, Funduszy
+Finansów,
+Funduszy
+i Polityki
+Regionalnej
+i Polityki Regionalnej z dnia 18 maja 2021 r. (poz. 959)
+z dnia 18 maja 2021 r. (poz. …)
+
+Załącznik nr 1
+
+WZÓR
+
+Załącznik nr 1
+
+WZÓR
+
+Nazwa organu podatkowego
+Dokument potwierdzający zapłatę akcyzy na terytorium kraju
+z tytułu nabycia wewnątrzwspólnotowego samochodu osobowego niezarejestrowanego wcześniej
+na terytorium kraju1
+z tytułu dokonania w pojeździe samochodowym, innym niż samochód osobowy, zarejestrowanym
+na terytorium kraju, zmian konstrukcyjnych zmieniających rodzaj tego pojazdu na samochód
+osobowy1
+z tytułu nabycia lub posiadania samochodu osobowego niezarejestrowanego wcześniej na
+terytorium kraju, jeżeli nie można ustalić podmiotu, który dokonał wcześniejszej czynności
+podlegającej opodatkowaniu, i nie ustalono, że akcyza została zapłacona1
+
+Należy zaznaczyć właściwy kwadrat.
+Dokument wystawiony automatycznie przez system teleinformatyczny
+ministra właściwego do spraw finansów publicznych
+Data i czas wystawienia dokumentu:
+
+Dziennik Ustaw
+
+Poz. 959
+
+Dane identyfikujące samochód
+
+Data
+Wysokość
+zapłaty zapłaconej
+akcyzy
+akcyzy3
+
+Numer
+identyfikacyjny
+VIN albo numer
+nadwozia,
+podwozia lub ramy
+
+Marka,
+model
+
+produkcji
+
+Pojemność
+silnika
+(cm3)
+
+Stan
+techniczny4
+
+Numer systemowy dokumentu: …………………………………..
+
+Kolejne wiersze wypełnia się, w przypadku gdy dokument dotyczy zapłaty akcyzy w odniesieniu do więcej niż jednego
+samochodu osobowego.
+Kolumny 3 nie wypełnia się, w przypadku gdy podmiotem dokonującym nabycia wewnątrzwspólnotowego jest podmiot,
+o którym mowa w art. 109 ust. 3a ustawy z dnia 6 grudnia 2008 r. o podatku akcyzowym (Dz. U. z 2020 r. poz. 722,
+z późn. zm.).
+W kolumnie 8 w przypadku uszkodzonego samochodu osobowego podaje się informację „uszkodzony”, a w przypadku
+gdy samochód osobowy nie posiadał uszkodzeń, podaje się informację „nieuszkodzony”.
+Dokument wystawiony automatycznie przez system teleinformatyczny
+ministra właściwego do spraw finansów publicznych
+Data i czas wystawienia dokumentu:
+
+Dziennik Ustaw
+
+Poz. 959
+
+ZałącznikZałącznik
+nr 2 nr 2
+WZÓR
+WZÓR
+
+Nazwa organu podatkowego
+Dokument potwierdzający brak obowiązku zapłaty akcyzy na terytorium kraju
+z tytułu nabycia wewnątrzwspólnotowego samochodu osobowego niezarejestrowanego wcześniej
+na terytorium kraju1
+z tytułu nabycia wewnątrzwspólnotowego samochodu
+o dopuszczalnej masie całkowitej nieprzekraczającej 3,5 t1
+
+ciężarowego
+
+specjalnego,
+
+z tytułu dokonania w pojeździe zarejestrowanym na terytorium kraju zmian konstrukcyjnych
+zmieniających rodzaj tego pojazdu na samochód ciężarowy lub specjalny, o dopuszczalnej masie
+całkowitej nieprzekraczającej 3,5 t1
+
+Dane identyfikujące samochód
+Lp.2
+
+Numer identyfikacyjny VIN albo
+numer nadwozia, podwozia lub ramy
+
+Marka, model
+
+Rok produkcji
+
+Pojemność silnika
+(cm3)
+
+Numer systemowy dokumentu: …………………………………..
+
+Należy zaznaczyć właściwy kwadrat.
+Kolejne wiersze wypełnia się, w przypadku gdy dokument dotyczy braku obowiązku zapłaty akcyzy
+w odniesieniu do więcej niż jednego pojazdu.
+Dokument wystawiony automatycznie przez system teleinformatyczny
+ministra właściwego do spraw finansów publicznych
+Data i czas wystawienia dokumentu:
+
+Dziennik Ustaw
+
+Poz. 959
+
+ZałącznikZałącznik
+nr 3 nr 3
+WZÓR
+WZÓR
+
+Nazwa organu podatkowego
+Zaświadczenie stwierdzające zwolnienie od akcyzy samochodu osobowego
+Dane podmiotu, na rzecz którego wydaje się zaświadczenie1
+1. Numer PESEL
+2. Nazwisko i pierwsze imię
+3. Adres zamieszkania
+4. Informacja o warunku zwolnienia od akcyzy2
+Dane identyfikujące samochód
+Lp.3
+
+Numer identyfikacyjny VIN
+albo numer nadwozia,
+podwozia lub ramy
+
+Marka, model
+
+produkcji
+
+Pojemność
+silnika
+(cm3)4
+
+silnika
+(kW)5
+
+Numer systemowy zaświadczenia: …………………………………..
+
+Pola 1–3 wypełnia się w przypadku zwolnienia od akcyzy, o którym mowa w art. 110 ust. 1, 2 i 4 oraz
+art. 112 ust. 3 ustawy z dnia 6 grudnia 2008 r. o podatku akcyzowym (Dz. U. z 2020 r. poz. 722, z późn. zm.).
+W przypadku zwolnienia od akcyzy pod warunkiem, o którym mowa w art. 110 ust. 1 pkt 4 lub art. 112
+ust. 1 pkt 5 ustawy z dnia 6 grudnia 2008 r. o podatku akcyzowym, w polu 4 podaje się informację
+„Samochód zwolniony od akcyzy pod warunkiem, że nie zostanie sprzedany, wynajęty lub w jakikolwiek inny
+sposób oddany do użytku osobie trzeciej przez okres 12 miesięcy, licząc od dnia DD.MM.RRRR.”.
+Kolejne wiersze wypełnia się w przypadku zastosowania zwolnienia od akcyzy w odniesieniu do więcej niż
+jednego samochodu.
+W przypadku gdy parametr pojemności silnika nie ma zastosowania, wpisuje się „0”.
+Parametr mocy silnika podaje się w przypadku zwolnienia od akcyzy, o którym mowa w art. 109a ust. 1
+ustawy z dnia 6 grudnia 2008 r. o podatku akcyzowym.
+Dokument wystawiony automatycznie przez system teleinformatyczny
+ministra właściwego do spraw finansów publicznych
+Data i czas wystawienia dokumentu:

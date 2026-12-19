@@ -1,0 +1,128 @@
+ŹRÓDŁO: Dz.U. 2019 poz. 729 (ELI DU/2019/729) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2019/729/text.pdf
+SHA-256 PDF: 8fe309913c7797a4f62fe7565651ae650627d851e3cebbc53a5f384b54c801dc
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2019/729; wzory_urzedowe.py sprawdz --online)
+
+Marek Głuch
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 19 kwietnia 2019 r.
+Poz. 729
+Rozporządzenie
+ministra gospodarki morskiej i żeglugi śródlądowej 1)
+z dnia 15 kwietnia 2019 r.
+w sprawie wzoru rejestru unijnych świadectw zdolności żeglugowej2)
+Na podstawie art. 34 ust. 2 ustawy z dnia 21 grudnia 2000 r. o żegludze śródlądowej (Dz. U. z 2017 r. poz. 2128,
+z 2018 r. poz. 1137 i 1694 oraz z 2019 r. poz. 125 i 642) zarządza się, co następuje:
+§ 1. Rozporządzenie określa wzór rejestru unijnych świadectw zdolności żeglugowej.
+§ 2. Wzór rejestru unijnych świadectw zdolności żeglugowej określa załącznik do rozporządzenia.
+§ 3. Rozporządzenie wchodzi w życie z dniem 20 kwietnia 2019 r.3)
+Minister Gospodarki Morskiej i Żeglugi Śródlądowej: M. Gróbarczyk
+
+Minister Gospodarki Morskiej i Żeglugi Śródlądowej kieruje działem administracji rządowej – żegluga śródlądowa, na podstawie
+§ 1 ust. 2 pkt 4 rozporządzenia Prezesa Rady Ministrów z dnia 13 grudnia 2017 r. w sprawie szczegółowego zakresu działania
+Ministra Gospodarki Morskiej i Żeglugi Śródlądowej (Dz. U. poz. 2324 oraz z 2018 r. poz. 100).
+Niniejsze rozporządzenie dokonuje w zakresie swojej regulacji wdrożenia postanowień dyrektywy Parlamentu Europejskiego i Rady
+(UE) 2016/1629 z dnia 14 września 2016 r. ustanawiającej wymagania techniczne dla statków żeglugi śródlądowej, zmieniającej
+dyrektywę 2009/100/WE i uchylającej dyrektywę 2006/87/WE (Dz. Urz. UE L 252 z 16.09.2016, str. 118 oraz Dz. Urz. UE L 174
+z 10.07.2018, str. 15).
+Zakres spraw uregulowanych w niniejszym rozporządzeniu był poprzednio regulowany w rozporządzeniu Ministra Infrastruktury
+z dnia 2 czerwca 2010 r. w sprawie wspólnotowego świadectwa zdolności żeglugowej (Dz. U. poz. 731), które traci moc z dniem
+wejścia w życie niniejszego rozporządzenia w związku z wejściem w życie ustawy z dnia 15 marca 2019 r. o zmianie ustawy o żegludze śródlądowej, ustawy o organizacji rynku rybnego oraz ustawy o rybołówstwie morskim (Dz. U. poz. 642).
+
+Dziennik Ustaw
+
+Załącznik do rozporządzenia
+Poz. 729
+Ministra Gospodarki Morskiej i Żeglugi Śródlądowej
+Załącznik do rozporządzenia
+Gospodarki
+z dnia 15 Ministra
+kwietnia
+2019 r.Morskiej
+i Żeglugi Śródlądowej z(Dz.
+dnia 15
+2019 r. (poz.
+U.kwietnia
+poz.
+) 729)
+
+REJESTRU
+UNIJNYCH
+ŚWIADECTW ZDOLNOŚCI
+ZDOLNOŚCI ŻEGLUGOWEJ
+WZÓRWZÓR
+REJESTRU
+UNIJNYCH
+ŚWIADECTW
+ŻEGLUGOWEJ
+
+Rejestr unijnych świadectw zdolności żeglugowej
+Organ właściwy ............................................................................
+
+Rejestr świadectw
+
+Rok .......................
+
+dzień
+
+miesiąc
+
+Unijne świadectwa zdolności
+żeglugowej
+
+Nazwa statku
+
+Jednolity europejski
+numer identyfikacyjny
+statku (ENI)
+nazwa
+
+(strona lewa)
+
+adres
+
+Armator statku
+miejsce
+
+Rejestr statków
+
+Strona 2
+
+Rodzaj statku
+
+Dziennik Ustaw
+Poz. 729
+
+Adnotacje dotyczące inspekcji
+technicznych dodatkowych lub
+specjalnych, cofania i anulowania
+świadectwa
+
+* Jeżeli statek nie posiada świadectwa pomiarowego, powinno się oszacować nośność lub wyporność.
+
+symbol
+pomiarowy
+
+Rejony pływania lub odcinek śródlądowej
+drogi wodnej, jeżeli dotyczy
+Świadectwo ważne do
+
+Strona 3
+
+Inne uwagi
+
+Dziennik Ustaw
+
+data
+świadectwa
+pomiarowego
+
+Nośność zgodnie ze świadectwem
+pomiarowym lub wyporność*
+
+(strona prawa)
+
+Poz. 729

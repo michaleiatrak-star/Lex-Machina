@@ -198,6 +198,9 @@ def main():
         ("T52", "T52 WYSOKI — migawka stanu prawnego DR i systemu", "migawka_stanu.py", ["--sprawdz", "--root", str(root)]),
         # 2026-12-16: błędne powiązania aktów w ELI — rejestr korekt (JUR:korekty-eli) poprawny formalnie.
         ("T53", "T53 WYSOKI — korekty błędnych powiązań aktów w ELI", "korekty_eli.py", ["--sprawdz", "--root", str(root)]),
+        # 2026-12-19: wzory urzędowe (JUR:wzory-urzedowe) — rejestry kompletne, kopie zgodne z sumami,
+        # wiek kontroli online (> 31 dni = ostrzeżenie, nie blokada; kontrolę online robi workflow).
+        ("T54", "T54 WYSOKI — wzory urzędowe: rejestry, kopie, aktualność", "wzory_urzedowe.py", ["sprawdz"]),
         ("MOCK", "MOCK — self-test sync_dzu_eli wobec lokalnego mock-ELI", "mock_eli_server_test.py", []),
     ]:
         sekcja(label)
@@ -228,7 +231,7 @@ def main():
     # poza T19b (własne mutacje w pamięci) i T30 (wymaga historii dziennika).
     BLOCKERY = ("T1", "T2", "T6_T7", "T9", "T11", "T12", "T13", "T14", "T17", "T18", "T19", "T19b",
                 "T22", "T23", "T28", "T29", "T30", "T32", "T34", "T35", "T36", "T38", "T39", "T40",
-                "T41", "T42", "T43", "T44", "T45", "T46", "T47", "T48", "T49", "T50", "T51", "T52", "T53", "MOCK")
+                "T41", "T42", "T43", "T44", "T45", "T46", "T47", "T48", "T49", "T50", "T51", "T52", "T53", "T54", "MOCK")
     critical_fail = False
     for key, code in results.items():
         if code == "MANUAL":

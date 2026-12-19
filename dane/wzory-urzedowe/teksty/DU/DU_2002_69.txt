@@ -1,0 +1,101 @@
+ŹRÓDŁO: Dz.U. 2002 poz. 69 (ELI DU/2002/69) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2002/69/text.pdf
+SHA-256 PDF: 3ff8ce65e22b4a8e2999a2790fa8aa815a310816e3cc150960ae933b37e45790
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2002/69; wzory_urzedowe.py sprawdz --online)
+
+Dziennik Ustaw Nr 8
+
+— 482 —
+
+Poz. 69
+
+ROZPORZÑDZENIE MINISTRA INFRASTRUKTURY
+z dnia 11 stycznia 2002 r.
+w sprawie okreÊlenia wzoru i sposobu prowadzenia dziennika pok∏adowego na statkach ˝eglugi Êródlàdowej.
+Na podstawie art. 21 ust. 3 pkt 2 ustawy z dnia
+21 grudnia 2000 r. o ˝egludze Êródlàdowej (Dz. U.
+z 2001 r. Nr 5, poz. 43 i Nr 100, poz. 1085) zarzàdza si´,
+co nast´puje:
+§ 1. 1. Rozporzàdzenie okreÊla wzór i sposób prowadzenia dziennika pok∏adowego na statkach ˝eglugi
+Êródlàdowej.
+2. Przepisów rozporzàdzenia nie stosuje si´ do:
+1) statków Si∏ Zbrojnych Rzeczypospolitej Polskiej,
+Policji i Stra˝y Granicznej,
+2) statków morskich przebywajàcych na Êródlàdowych drogach wodnych,
+3) bezza∏ogowych statków bez nap´du mechanicznego,
+4) promów i ∏odzi przewozowych,
+5) statków u˝ywanych do po∏owu ryb,
+6) statków u˝ywanych wy∏àcznie do uprawiania sportu lub rekreacji.
+§ 2. 1. Ustala si´ wzór dziennika pok∏adowego statku ˝eglugi Êródlàdowej, okreÊlony w za∏àczniku do rozporzàdzenia.
+2. Dziennik pok∏adowy powinien byç oprawiony,
+mieç ponumerowane i przesznurowane strony.
+§ 3. 1. Dziennik pok∏adowy powinien byç zarejestrowany i opatrzony numerem nadanym przez urzàd
+˝eglugi Êródlàdowej w∏aÊciwy dla portu macierzystego
+statku.
+2. Numer dziennika pok∏adowego, nazw´ i numer
+rejestracyjny statku oraz miejsce i dat´ dokonania rejestracji dziennika wpisuje si´ na stronie tytu∏owej dziennika, potwierdzajàc te dane piecz´cià rejestrujàcego
+urz´du ˝eglugi Êródlàdowej oraz podpisem osoby
+uprawnionej.
+§ 4. 1. Pierwszy dziennik pok∏adowy dla statku ˝eglugi Êródlàdowej wystawia urzàd ˝eglugi Êródlàdowej, który wyda∏ statkowi Êwiadectwo zdolnoÊci ˝eglugowej.
+2. Urzàd ˝eglugi Êródlàdowej, wystawiajàc kolejny
+dziennik pok∏adowy, przekazuje do urz´du, który wyda∏ statkowi Êwiadectwo zdolnoÊci ˝eglugowej, informacje o nadanym numerze rejestracyjnym dziennika.
+
+3. Poprzedni dziennik pok∏adowy urzàd, o którym
+mowa w ust. 2, oznacza jako „niewa˝ny” i zwraca kierownikowi statku.
+§ 5. 1. Dziennik pok∏adowy prowadzi osobiÊcie kierownik statku lub kierownik wachty — zmiany, z zastrze˝eniem ust. 2.
+2. Wpisów do dziennika pok∏adowego w rubryce
+„wydarzenia” mogà dokonywaç tak˝e inspektorzy
+urz´du ˝eglugi Êródlàdowej.
+3. Dziennik pok∏adowy prowadzi si´ w j´zyku polskim.
+§ 6. 1. Wpisów do dziennika pok∏adowego dokonuje si´ codziennie od godziny 0000 do godziny 2400. Wpisów nale˝y dokonywaç atramentem lub tuszem (d∏ugopisem), czytelnie i czysto. Zabrania si´ wyskrobywania, wycierania, przerabiania wyrazów lub dopisywania ich do tekstu ju˝ wpisanego.
+2. Poprawki nale˝y wprowadzaç w nast´pujàcy
+sposób: b∏´dny wpis przekreÊla si´ w ca∏oÊci czerwonym atramentem lub czerwonym tuszem (d∏ugopisem) i zamyka w nawias; wpis prawid∏owy umieszcza
+si´ nad przekreÊlonym, przy czym w rubryce „wydarzenia” umieszcza si´ wzmiank´ „poprawione”, wpisujàc
+treÊç poprawki. W przypadku skreÊlenia wpisu umieszcza si´ wzmiank´ „skreÊlone”, podajàc skreÊlone wyrazy. Wzmiank´ kierownik statku potwierdza swoim
+podpisem.
+§ 7. 1. Z chwilà dokonania pierwszego wpisu dziennik pok∏adowy nabiera mocy dokumentu urz´dowego.
+2. Dzienniki pok∏adowe zapisane przechowuje si´
+na statku przez okres 1 roku, liczàc od daty ostatniego
+wpisu.
+§ 8. Kierownik statku jest obowiàzany do przechowywania dziennika pok∏adowego na statku, w sposób
+zabezpieczajàcy przed uszkodzeniem i zagini´ciem,
+a tak˝e do jego okazywania na ka˝de ˝àdanie organów
+administracji ˝eglugi Êródlàdowej.
+§ 9. Rozporzàdzenie wchodzi w ˝ycie po up∏ywie 3
+miesi´cy od dnia og∏oszenia.
+
+Minister Infrastruktury: M. Pol
+
+WZÓR
+
+Za∏àcznik do rozporzàdzenia Ministra Infrastruktury
+z dnia 11 stycznia 2002 r. (poz. 69)
+
+Dziennik Ustaw Nr 8
+— 483 —
+Poz. 69
+
+Dziennik Ustaw Nr 8
+
+— 484 —
+
+Poz. 69
+
+Dziennik Ustaw Nr 8
+
+— 485 —
+
+Poz. 69
+
+Dziennik Ustaw Nr 8
+
+— 486 —
+
+Poz. 69
+
+Dziennik Ustaw Nr 8
+
+— 487 —
+
+Poz. 69

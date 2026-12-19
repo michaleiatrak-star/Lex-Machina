@@ -1,0 +1,272 @@
+ŹRÓDŁO: Dz.U. 2020 poz. 772 (ELI DU/2020/772) - tekst jednolity; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2020/772/text.pdf
+SHA-256 PDF: 19b3952ccacc9137b89b59329500b813f22611991e19d24bcfda9f0ffb2439a1
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2020/772; wzory_urzedowe.py sprawdz --online)
+
+Marek Głuch
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 29 kwietnia 2020 r.
+Poz. 772
+OBWIESZCZENIE
+MINISTRA FINANSÓW
+z dnia 8 kwietnia 2020 r.
+w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Finansów w sprawie wzoru sprawozdania
+o źródłach pozyskanych funduszy na cele inicjatywy ustawodawczej wykonywanej przez obywateli
+oraz szczegółowego zakresu zawartych w nim informacji
+1. Na podstawie art. 16 ust. 3 ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych
+aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst rozporządzenia Ministra Finansów z dnia 27 sierpnia 2001 r. w sprawie wzoru sprawozdania o źródłach pozyskanych funduszy na
+cele inicjatywy ustawodawczej wykonywanej przez obywateli oraz szczegółowego zakresu zawartych w nim informacji
+(Dz. U. poz. 1036), z uwzględnieniem zmiany wprowadzonej rozporządzeniem Ministra Finansów z dnia 13 listopada
+2018 r. zmieniającym rozporządzenie w sprawie wzoru sprawozdania o źródłach pozyskanych funduszy na cele inicjatywy
+ustawodawczej wykonywanej przez obywateli oraz szczegółowego zakresu zawartych w nim informacji (Dz. U. poz. 2217).
+2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity rozporządzenia nie obejmuje § 2 rozporządzenia
+Ministra Finansów z dnia 13 listopada 2018 r. zmieniającego rozporządzenie w sprawie wzoru sprawozdania o źródłach
+pozyskanych funduszy na cele inicjatywy ustawodawczej wykonywanej przez obywateli oraz szczegółowego zakresu zawartych w nim informacji (Dz. U. poz. 2217), który stanowi:
+„§ 2. Rozporządzenie wchodzi w życie po upływie 3 miesięcy od dnia ogłoszenia.”.
+Minister Finansów: T. Kościński
+
+Dziennik Ustaw
+
+Poz. 772
+Załącznik do obwieszczenia Ministra Finansów
+z dnia 8 kwietnia 2020 r. (poz. 772)
+
+ROZPORZĄDZENIE
+MINISTRA FINANSÓW 1)
+z dnia 27 sierpnia 2001 r.
+w sprawie wzoru sprawozdania o źródłach pozyskanych funduszy na cele inicjatywy ustawodawczej
+wykonywanej przez obywateli oraz szczegółowego zakresu zawartych w nim informacji
+Na podstawie art. 17 ust. 3 ustawy z dnia 24 czerwca 1999 r. o wykonywaniu inicjatywy ustawodawczej przez obywateli (Dz. U. z 2018 r. poz. 2120) zarządza się, co następuje:
+§ 1. Ustala się wzór sprawozdania finansowego o źródłach pozyskanych funduszy na cele inicjatywy ustawodawczej,
+stanowiący załącznik do rozporządzenia.
+§ 2. Szczegółowy zakres sprawozdania finansowego obejmuje:
+
+informacje ogólne, które zawierają dane o przychodach i wpływach, na które składają się:
+
+środki pieniężne gromadzone na rachunkach bankowych, w tym pochodzące od osób prawnych, osób fizycznych,
+anonimowych ofiarodawców i innych podmiotów, ze zbiórek publicznych, a także odsetki od środków na rachunkach bankowych, kredyty i pożyczki,
+
+wartość pozyskanych darowizn niepieniężnych, w tym wartość darowizn rzeczowych i wartość usług świadczonych nieodpłatnie na rzecz komitetu,
+
+pozostałe przychody i wpływy;
+
+informacje szczegółowe, które zawierają dane o:
+
+wpłatach od osób prawnych,
+
+wpłatach od osób fizycznych,
+
+wpłatach ze zbiórek publicznych (z podaniem daty i miejsca przeprowadzonej zbiórki),
+
+wpłatach pozostałych,
+
+pozyskanych darowiznach niepieniężnych,
+
+wykonanych na rzecz komitetu nieodpłatnych usługach,
+
+kredytach bankowych i otrzymanych pożyczkach,
+
+nadwyżce i sposobie jej wykorzystania;
+
+wykaz osób fizycznych, które dokonały wpłat;
+
+wykaz osób prawnych, które dokonały wpłat;
+
+wykaz podmiotów, które nieodpłatnie wykonały usługi na rzecz komitetu.
+§ 3. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia2).
+
+Minister Finansów kieruje działem administracji rządowej – finanse publiczne, na podstawie § 1 ust. 2 pkt 2 rozporządzenia Prezesa
+Rady Ministrów z dnia 18 listopada 2019 r. w sprawie szczegółowego zakresu działania Ministra Finansów (Dz. U. poz. 2265).
+Rozporządzenie zostało ogłoszone w dniu 6 września 2001 r.
+
+Dziennik Ustaw
+
+Poz. 772
+Załącznik do rozporządzenia Ministra Finansów
+z dnia 27 sierpnia 2001 r.3)
+
+WZÓR
+SPRAWOZDANIE FINANSOWE
+Komitet inicjatywy ustawodawczej wykonywanej przez obywateli
+.....................................................................................................................................................................................................
+(pełna nazwa komitetu)
+
+.....................................................................................................................................................................................................
+(adres siedziby komitetu)
+
+.....................................................................................................................................................................................................
+.....................................................................................................................................................................................................
+(imię – imiona, nazwisko, adres zamieszkania pełnomocnika komitetu)
+
+W wykonaniu obowiązku nałożonego art. 17 ust. 2 ustawy z dnia 24 czerwca 1999 r. o wykonywaniu inicjatywy ustawodawczej przez obywateli (Dz. U. z 2018 r. poz. 2120) przedkłada się sprawozdanie finansowe o źródłach pozyskanych funduszy na cele inicjatywy ustawodawczej.
+INFORMACJE OGÓLNE
+
+Przychody lub wpływy (suma pozycji I+II+III)
+
+Kwota w zł
+
+Środki pieniężne gromadzone na rachunku bankowym
+
+Pochodzące od osób prawnych
+
+Pochodzące od osób fizycznych
+
+Pochodzące od anonimowych ofiarodawców
+
+Pochodzące od innych podmiotów
+
+Pochodzące ze zbiórek publicznych
+
+Odsetki od środków na rachunkach bankowych
+
+Kredyty i pożyczki
+
+Inne przychody i wpływy
+
+Wartość pozyskanych darowizn niepieniężnych i nieodpłatnie świadczonych usług
+
+Wartość darowizn rzeczowych
+
+Wartość usług świadczonych nieodpłatnie na rzecz komitetu
+
+W brzmieniu ustalonym przez § 1 rozporządzenia Ministra Finansów z dnia 13 listopada 2018 r. zmieniającego rozporządzenie
+w sprawie wzoru sprawozdania o źródłach pozyskanych funduszy na cele inicjatywy ustawodawczej wykonywanej przez obywateli
+oraz szczegółowego zakresu zawartych w nim informacji (Dz. U. poz. 2217), które weszło w życie z dniem 1 marca 2019 r.
+
+Dziennik Ustaw
+
+Poz. 772
+
+III. Pozostałe przychody lub wpływy (niewymienione w pozycji I i II)
+INFORMACJE SZCZEGÓŁOWE
+
+Rachunek bankowy:
+.........................................................................................................................................................
+(nazwa banku, nr rachunku bankowego)
+
+wpłaty
+wypłaty
+stan
+
+wykaz osób prawnych, które dokonały wpłat (nazwa i siedziba osoby prawnej, statystyczny
+numer identyfikacyjny REGON):*
+
+.........................................................................................................................................
+
+.........................................................................................................................................
+
+wykaz osób fizycznych, które dokonały wpłat (imię, nazwisko, adres zamieszkania, obywatelstwo):*
+
+.........................................................................................................................................
+
+........................................................................................................................................
+
+Wpłaty ze zbiórek publicznych
+Dane dotyczące zbiórek publicznych (data i miejsce zbiórki):
+
+..................................................................................................................................................
+
+..................................................................................................................................................
+
+Wykaz wpłat od pozostałych podmiotów (nazwa i adres lub siedziba podmiotu):*
+
+..................................................................................................................................................
+
+.................................................................................................................................................
+
+Wartość pozyskanych darowizn niepieniężnych (wartość pozyskanych darowizn niepieniężnych
+podaje się w wysokości możliwych do uzyskania cen ich sprzedaży netto, nie wyższych od cen
+nabycia lub kosztów wytworzenia pomniejszonych o odpisy amortyzacyjne)
+
+wykaz osób prawnych (nazwa i siedziba osoby prawnej, statystyczny numer identyfikacyjny
+REGON), od których pozyskano darowizny niepieniężne:*
+
+.........................................................................................................................................
+
+.........................................................................................................................................
+
+wykaz osób fizycznych (imię, nazwisko, adres zamieszkania, obywatelstwo), od których
+pozyskano darowizny niepieniężne:*
+
+.........................................................................................................................................
+
+........................................................................................................................................
+
+wykaz innych podmiotów, od których pozyskano darowizny niepieniężne (nazwa i adres
+lub siedziba podmiotu):*
+
+.........................................................................................................................................
+
+........................................................................................................................................
+
+Kwota w zł
+
+Dziennik Ustaw
+
+wykaz osób prawnych (nazwa i siedziba osoby prawnej, statystyczny numer identyfikacyjny
+REGON) świadczących nieodpłatnie usługi na rzecz komitetu:*
+
+.........................................................................................................................................
+
+........................................................................................................................................
+
+wykaz osób fizycznych (imię, nazwisko, adres zamieszkania, obywatelstwo) świadczących
+nieodpłatnie usługi na rzecz komitetu:*
+
+.........................................................................................................................................
+
+........................................................................................................................................
+
+wykaz innych podmiotów świadczących nieodpłatnie usługi na rzecz komitetu (nazwa
+i adres lub siedziba podmiotu):*
+
+.........................................................................................................................................
+
+........................................................................................................................................
+
+Kredyty i pożyczki:
+
+Poz. 772
+
+Wartość świadczonych nieodpłatnie usług na rzecz komitetu (wartość świadczonych usług podaje
+się w wysokości możliwych do uzyskania cen ich sprzedaży netto, nie wyższych od cen nabycia)
+
+kredyty otrzymane
+
+.........................................................................................................................................
+
+........................................................................................................................................
+
+pożyczki otrzymane
+
+.........................................................................................................................................
+
+........................................................................................................................................
+
+Wykaz podmiotów udzielających kredytu lub pożyczki (imię, nazwisko, adres zamieszkania,
+obywatelstwo, nazwa i siedziba osoby prawnej, statystyczny numer identyfikacyjny REGON):*
+
+..................................................................................................................................................
+
+.................................................................................................................................................
+
+Kwota uzyskanej nadwyżki
+
+Wykaz instytucji charytatywnych, którym przekazano nadwyżkę (nazwa, siedziba):*
+
+..................................................................................................................................................
+
+.................................................................................................................................................
+
+W przypadku wykazu zawierającego większą liczbę pozycji należy sporządzić go na oddzielnym arkuszu, który będzie stanowił załącznik odpowiednich punktów do sprawozdania.
+
+..............................................................
+
+.......................................................................................
+
+(miejscowość, data)
+
+(imię i nazwisko oraz podpis pełnomocnika komitetu)

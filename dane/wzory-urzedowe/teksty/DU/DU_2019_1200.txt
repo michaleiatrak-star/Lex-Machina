@@ -1,0 +1,1811 @@
+ŹRÓDŁO: Dz.U. 2019 poz. 1200 (ELI DU/2019/1200) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2019/1200/text.pdf
+SHA-256 PDF: 08aa07c46d7fdf067cd13979fd63815d3396dfa9806d189373c4974a24252015
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2019/1200; wzory_urzedowe.py sprawdz --online)
+
+Krzysztof Madej
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 28 czerwca 2019 r.
+Poz. 1200
+Rozporządzenie
+Ministra Infrastruktury 1)
+z dnia 25 czerwca 2019 r.
+w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców, opłat oraz wzorów dokumentów
+stosowanych w tych sprawach, a także stawek wynagrodzenia członków komisji
+Na podstawie art. 40 ust. 1 ustawy z dnia 5 stycznia 2011 r. o kierujących pojazdami (Dz. U. z 2019 r. poz. 341 i 622)
+zarządza się, co następuje:
+Rozdział 1
+Przepisy ogólne
+§ 1. Rozporządzenie określa:
+
+szczegółowe warunki i zakres egzaminu dla kandydatów na instruktorów i instruktorów oraz kandydatów na wykładowców i wykładowców;
+
+sposób tworzenia i nadawania numeru ewidencyjnego instruktora i wykładowcy;
+
+wzór:
+
+wniosku o wpis do ewidencji:
+– instruktorów,
+– wykładowców,
+
+legitymacji instruktora,
+
+zaświadczenia o wpisie do ewidencji wykładowców,
+
+zaświadczenia o ukończeniu kursu:
+– dla kandydatów na instruktorów lub wykładowców,
+– uzupełniającego dla instruktorów lub wykładowców,
+
+zaświadczenia potwierdzającego uczestnictwo w warsztatach doskonalenia zawodowego dla instruktorów lub
+wykładowców;
+
+wysokość:
+
+stawek wynagrodzenia członków komisji powołanej przez wojewodę,
+
+opłaty za przeprowadzenie egzaminu sprawdzającego kwalifikacje,
+
+opłaty za wpis do ewidencji instruktorów oraz opłaty za wpis do ewidencji wykładowców.
+
+Minister Infrastruktury kieruje działem administracji rządowej – transport, na podstawie § 1 ust. 2 pkt 3 rozporządzenia Prezesa Rady
+Ministrów z dnia 11 stycznia 2018 r. w sprawie szczegółowego zakresu działania Ministra Infrastruktury (Dz. U. poz. 101 i 176).
+
+Dziennik Ustaw
+
+Poz. 1200
+
+§ 2. Ilekroć w rozporządzeniu jest mowa o:
+
+egzaminie – rozumie się przez to egzamin sprawdzający kwalifikacje, o którym mowa w art. 33 ust. 1 pkt 7 ustawy;
+
+komisji – rozumie się przez to komisję egzaminacyjną powołaną przez wojewodę, o której mowa w art. 33 ust. 1 pkt 7
+ustawy, właściwą ze względu na miejsce zamieszkania osoby egzaminowanej;
+
+osobie egzaminowanej – rozumie się przez to osobę przystępującą do egzaminu, o którym mowa w pkt 1;
+
+pozwoleniu – rozumie się przez to pozwolenie na kierowanie tramwajem, o którym mowa w art. 7 ust. 1 pkt 1 ustawy;
+
+ustawie – rozumie się przez to ustawę z dnia 5 stycznia 2011 r. o kierujących pojazdami.
+Rozdział 2
+Egzamin dla kandydatów na instruktorów i instruktorów oraz kandydatów na wykładowców i wykładowców
+
+§ 3. Egzamin, z wyjątkiem egzaminu w zakresie pozwolenia, przeprowadza się dla grupy liczącej nie mniej niż 5 i nie
+więcej niż 40 osób egzaminowanych.
+§ 4. Egzamin przeprowadza się w zakresie prawa jazdy kategorii A, B, B+E, C1, C1+E, C, C+E, D1, D1+E, D, D+E i T
+oraz pozwolenia.
+§ 5. 1. Egzamin przeprowadza się dla osób, które złożyły do starosty wniosek o wpis do ewidencji instruktorów lub
+ewidencji wykładowców i zostały zgłoszone na egzamin na podstawie wniosku starosty do przewodniczącego komisji
+o wyznaczenie terminu egzaminu.
+2. Z wnioskiem starosty przedkłada się listę osób zgłoszonych na egzamin zawierającą następujące dane:
+
+oznaczenie starosty;
+
+imiona i nazwiska osób zgłoszonych na egzamin;
+
+numery PESEL osób zgłoszonych na egzamin, a w przypadku osób nieposiadających numeru PESEL – datę urodzenia,
+a także serię, numer i nazwę dokumentu potwierdzającego tożsamość oraz nazwę państwa, które wydało ten dokument;
+
+numer uprawnień instruktora nauki jazdy lub wykładowcy oraz ich zakres, jeżeli osoba zgłoszona na egzamin posiada
+uprawnienia;
+
+zakres kategorii prawa jazdy oraz pozwolenia, dla których ma być przeprowadzony egzamin;
+
+datę uiszczenia i wysokość wniesionych opłat za przeprowadzenie egzaminu.
+3. Do listy osób zgłoszonych na egzamin dołącza się dowody uiszczenia opłat za egzamin.
+4. Wzór wniosku o wpis do ewidencji instruktorów lub ewidencji wykładowców określa załącznik nr 1 do rozporządzenia.
+§ 6. 1. Egzamin przeprowadza się w terminie i miejscu wyznaczonych przez przewodniczącego komisji.
+
+2. Egzamin przeprowadza się pod warunkiem poinformowania, przez przewodniczącego komisji za pośrednictwem
+właściwego starosty, osób, które złożyły wniosek o wpis do ewidencji instruktorów lub ewidencji wykładowców, o terminie
+i miejscu egzaminu.
+§ 7. 1. Egzamin składa się z:
+
+części pierwszej obejmującej sprawdzenie znajomości następujących przedmiotów:
+
+psychologii,
+
+metodyki nauczania, w szczególności w zakresie znajomości programów szkolenia osób ubiegających się o uprawnienia do kierowania pojazdami,
+
+prawa o ruchu drogowym,
+
+techniki kierowania pojazdem i obsługi pojazdu,
+
+bezpieczeństwa ruchu drogowego,
+
+Dziennik Ustaw
+
+Poz. 1200
+
+techniki i taktyki jazdy, z wyjątkiem egzaminu w zakresie prawa jazdy kategorii T oraz egzaminu w zakresie
+pozwolenia
+
+– w zakresie określonym w § 23 ust. 2 rozporządzenia Ministra Infrastruktury i Budownictwa z dnia 4 marca 2016 r.
+w sprawie szkolenia osób ubiegających się o uprawnienia do kierowania pojazdami, instruktorów i wykładowców
+(Dz. U. z 2018 r. poz. 1885);
+
+części drugiej realizowanej w formie pokazu przeprowadzenia zajęć teoretycznych obejmującej przeprowadzenie jednych wybranych losowo zajęć teoretycznych dla osób ubiegających się o uprawnienia do kierowania pojazdami silnikowymi lub tramwajem, wynikających ze szczegółowego programu szkolenia dla osób ubiegających się o uprawnienia do kierowania pojazdami silnikowymi, motorowerami lub tramwajami, o którym mowa w załączniku nr 1 do rozporządzenia Ministra Infrastruktury i Budownictwa z dnia 4 marca 2016 r. w sprawie szkolenia osób ubiegających się
+o uprawnienia do kierowania pojazdami, instruktorów i wykładowców, w zakresie odpowiedniej kategorii prawa jazdy lub pozwolenia, z uwzględnieniem odpowiednio do wylosowanego tematu zajęć teoretycznych:
+
+przepisów ruchu drogowego,
+
+zarysu budowy i zasad obsługi technicznej pojazdu,
+
+techniki kierowania odpowiednim pojazdem,
+
+zachowania na miejscu wypadku i pomocy przedlekarskiej,
+
+bezpieczeństwa ruchu drogowego;
+
+części trzeciej realizowanej w formie pokazu przeprowadzenia zajęć praktycznych z czterech losowo wybranych zagadnień egzaminacyjnych; pokaz obejmuje dwa zadania egzaminacyjne na placu manewrowym oraz dwa zadania
+egzaminacyjne w ruchu drogowym, polegające na sprawdzeniu umiejętności przeprowadzania zajęć praktycznych dla
+osób ubiegających się o uprawnienie do kierowania pojazdami silnikowymi odpowiedniej kategorii prawa jazdy lub
+tramwajami; zadania egzaminacyjne są określone:
+
+w tabeli nr 1 w załączniku nr 2 do rozporządzenia – dla poszczególnych kategorii prawa jazdy objętych egzaminem,
+
+w tabeli nr 3 w załączniku nr 2 do rozporządzenia – dla egzaminu przeprowadzanego w zakresie pozwolenia.
+
+2. W stosunku do kandydata na:
+
+instruktora lub instruktora, w zakresie prawa jazdy kategorii B+E, C+E i D+E – egzamin składa się z części pierwszej
+i trzeciej;
+
+wykładowcę lub wykładowcy – egzamin składa się z części pierwszej i drugiej;
+
+wykładowcę lub wykładowcy, w zakresie prawa jazdy kategorii B+E, C+E i D+E – egzamin składa się z części pierwszej;
+
+instruktora lub instruktora posiadających uprawnienia wykładowcy w zakresie kategorii prawa jazdy lub pozwolenia
+objętych egzaminem – egzamin składa się z części trzeciej.
+
+3. Warunkiem przystąpienia przez osobę egzaminowaną do kolejnej części egzaminu jest uzyskanie pozytywnego wyniku
+ze wszystkich poprzednich części egzaminu.
+§ 8. 1. Część pierwsza egzaminu jest przeprowadzana w formie testu:
+
+komputerowego – za pomocą komputerowego urządzenia egzaminacyjnego – polegającego na wskazaniu wszystkich
+prawidłowych odpowiedzi w pytaniach ujętych w katalogu pytań, wyświetlanych systemem losowym albo
+
+pisemnego – polegającego na wybraniu wszystkich prawidłowych odpowiedzi w pytaniach ujętych w katalogu pytań
+przygotowanych na test i wpisaniu ich oznaczeń literowych do odpowiednich rubryk imiennego arkusza egzaminacyjnego.
+2. Sala przeznaczona do przeprowadzania części pierwszej egzaminu jest:
+
+oświetlona, ogrzewana i przewietrzana;
+
+oznaczona informacją „Sala egzaminacyjna”;
+
+odizolowana od innych pomieszczeń;
+
+Dziennik Ustaw
+
+Poz. 1200
+
+wyposażona w:
+
+oddzielne miejsce lub stanowisko do pracy komisji,
+
+oddzielne miejsce lub stanowisko dla każdej osoby egzaminowanej,
+
+komputerowe urządzenie egzaminacyjne dla każdej osoby egzaminowanej – w przypadku przeprowadzania
+części pierwszej egzaminu w formie testu komputerowego.
+
+3. W sali, o której mowa w ust. 2, nie mogą znajdować się plansze lub inne przedmioty mogące stanowić pomoc dla
+osoby egzaminowanej.
+§ 9. 1. Część pierwsza egzaminu obejmuje:
+
+20 pytań w zakresie prawa jazdy kategorii A lub B, w tym:
+
+7 pytań o wartości 3 punktów,
+
+6 pytań o wartości 2 punktów,
+
+7 pytań o wartości 1 punktu;
+
+14 pytań w zakresie prawa jazdy kategorii A, B+E, C1, C1+E, C, C+E, D1, D1+E, D, D+E, T lub pozwolenia, w tym:
+
+5 pytań o wartości 3 punktów,
+
+4 pytania o wartości 2 punktów,
+
+5 pytań o wartości 1 punktu.
+
+2. Część pierwsza egzaminu w zakresie prawa jazdy kategorii A w wymiarze, o którym mowa w ust. 1 pkt 1, dotyczy
+osób egzaminowanych dotychczas nieposiadających uprawnień instruktora lub wykładowcy.
+§ 10. Każde pytanie ma trzy odpowiedzi, z których co najmniej jedna jest prawidłowa.
+§ 11. Osoba egzaminowana nie uzyskuje punktów w przypadku, gdy:
+
+nie udzieliła odpowiedzi na pytanie;
+
+odpowiedź udzielona na pytanie jest nieprawidłowa lub niepełna.
+§ 12. Czas trwania części pierwszej egzaminu wynosi:
+
+30 minut – dla prawa jazdy kategorii B oraz prawa jazdy kategorii A w przypadku, o którym mowa w § 9 ust. 2;
+
+20 minut – dla prawa jazdy kategorii A, B+E, C1, C1+E, C, C+E, D1, D1+E, D, D+E, T oraz pozwolenia.
+§ 13. Wynik z części pierwszej egzaminu uznaje się za pozytywny, jeżeli osoba egzaminowana uzyskała co najmniej:
+
+34 z 40 punktów – w zakresie prawa jazdy kategorii B oraz prawa jazdy kategorii A w przypadku, o którym mowa
+w § 9 ust. 2;
+
+23 z 28 punktów – w zakresie prawa jazdy kategorii A, B+E, C1, C1+E, C, C+E, D1, D1+E, D, D+E, T oraz pozwolenia.
+§ 14. 1. Część druga egzaminu jest przeprowadzana w sali:
+
+o powierzchni nie mniejszej niż 25 m2;
+
+wyposażonej w stoliki i miejsca siedzące dla minimum 10 osób oraz przystosowanej do szkolenia;
+
+oświetlonej, ogrzewanej i przewietrzanej;
+
+odizolowanej od innych pomieszczeń;
+
+wyposażonej w pomoce dydaktyczne, obejmujące co najmniej:
+
+tablicę do pisania,
+
+makietę lub programy komputerowe, umożliwiające symulowanie sytuacji na drodze i odpowiadające obowiązującemu stanowi prawnemu,
+
+Dziennik Ustaw
+
+Poz. 1200
+
+tablice poglądowe z zakresu szkolenia, programy komputerowe lub filmy wideo, prezentujące: zasady bezpiecznego
+poruszania się w ruchu drogowym, zasady kierowania pojazdem, podstawowe czynności kontrolno-obsługowe
+i zasady udzielania pierwszej pomocy ofiarom wypadku, odpowiadające obowiązującemu stanowi prawnemu,
+
+przedmioty i urządzenia umożliwiające korzystanie z tych pomocy dydaktycznych;
+
+wyposażonej w cyfrowe urządzenie zobrazowania wielkoformatowego oraz urządzenie komputerowe umożliwiające
+współpracę z tym urządzeniem.
+2. Pokaz przeprowadzenia zajęć teoretycznych nie powinien być krótszy niż 15 minut.
+
+3. Podczas pokazu przeprowadzenia zajęć teoretycznych wykorzystuje się pomoce dydaktyczne, o których mowa
+w ust. 1 pkt 5 i 6.
+4. Ocenie podlega umiejętność prawidłowego przeprowadzenia zajęć teoretycznych wynikających ze szczegółowego
+programu szkolenia dla osób ubiegających się o uprawnienia do kierowania pojazdami silnikowymi, motorowerami lub
+tramwajami, o którym mowa w załączniku nr 1 do rozporządzenia Ministra Infrastruktury i Budownictwa z dnia 4 marca
+2016 r. w sprawie szkolenia osób ubiegających się o uprawnienia do kierowania pojazdami, instruktorów i wykładowców.
+§ 15. Osoba egzaminowana uzyskuje pozytywny wynik z części drugiej egzaminu, jeżeli prawidłowo przeprowadziła
+pokaz zajęć teoretycznych, przy czym za prawidłowe uznaje się przeprowadzenie zajęć w sposób zrozumiały i przystępny,
+a treści dotyczące prezentowanych zagadnień odpowiadają aktualnie obowiązującym przepisom prawa w zakresie, o którym mowa w § 7 ust. 1 pkt 2.
+§ 16. 1. Część trzecia egzaminu odbywa się przy użyciu pojazdu, o którym mowa w art. 24 ustawy.
+2. Ocenie podlega umiejętność prawidłowego przeprowadzenia na placu manewrowym i w ruchu drogowym zajęć praktycznych dla osób ubiegających się o uprawnienie do kierowania pojazdami silnikowymi lub tramwajem w zakresie czterech losowo wybranych zadań egzaminacyjnych określonych:
+
+w tabeli nr 1 w załączniku nr 2 do rozporządzenia – odpowiednio dla poszczególnych kategorii prawa jazdy objętych
+egzaminem – wykonywanych:
+a) na placu manewrowym – dwa zadania oraz
+b) w ruchu drogowym – dwa zadania;
+
+w tabeli nr 3 w załączniku nr 2 do rozporządzenia – dla egzaminu przeprowadzanego w zakresie pozwolenia – wykonywanych:
+a) na placu manewrowym – dwa zadania oraz
+b) w ruchu drogowym – dwa zadania.
+
+3. Przy ocenie zadań wykonywanych na placu manewrowym uwzględnia się treści, o których mowa odpowiednio
+w tabelach nr 2 i 4 w załączniku nr 2 do rozporządzenia.
+4. Zadania egzaminacyjne przeprowadza się według kolejności określonej odpowiednio w tabelach nr 1 i 3 w załączniku
+nr 2 do rozporządzenia, z tym że w zakresie prawa jazdy kategorii A przeprowadza się je w kolejności: poz. 1, 8, 11, 7, 9 i 10.
+5. Kandydat na instruktora lub instruktor uzyskuje:
+
+pozytywny wynik z części trzeciej egzaminu, jeżeli:
+a) zaprezentuje w sposób prawidłowy przeprowadzenie wszystkich zadań egzaminacyjnych,
+b) nie naruszy przepisów ruchu drogowego;
+
+negatywny wynik z trzeciej części egzaminu, jeżeli:
+a) zaprezentuje w sposób nieprawidłowy przeprowadzenie zadania egzaminacyjnego,
+b) naruszy przepisy ruchu drogowego.
+
+§ 17. 1. Pozytywny wynik z egzaminu otrzymuje kandydat na instruktora lub instruktor, który uzyskał pozytywny wynik
+z trzech części egzaminu.
+2. W przypadku egzaminu w zakresie prawa jazdy kategorii B+E, C+E, i D+E pozytywny wynik otrzymuje kandydat na
+instruktora lub instruktor, który uzyskał pozytywny wynik z pierwszej i trzeciej części egzaminu.
+
+Dziennik Ustaw
+
+Poz. 1200
+
+§ 18. 1. Pozytywny wynik z egzaminu otrzymuje kandydat na wykładowcę lub wykładowca, który uzyskał pozytywny
+wynik z pierwszej i drugiej części egzaminu.
+2. W przypadku egzaminu w zakresie prawa jazdy kategorii B+E, C+E i D+E pozytywny wynik otrzymuje kandydat na
+wykładowcę lub wykładowca, który uzyskał pozytywny wynik z pierwszej części egzaminu.
+§ 19. Pozytywny wynik z egzaminu otrzymuje kandydat na instruktora lub instruktor, posiadający uprawnienia wykładowcy w zakresie kategorii prawa jazdy lub pozwolenia objętych egzaminem, który uzyskał pozytywny wynik z trzeciej
+części egzaminu.
+§ 20. 1. Wyniki z egzaminu komisja umieszcza w protokole z egzaminu, który zawiera:
+
+numer protokołu;
+
+imiona i nazwiska osób egzaminowanych;
+
+numery PESEL osób egzaminowanych, a w przypadku osób nieposiadających numeru PESEL – datę urodzenia, a także
+serię, numer i nazwę dokumentu potwierdzającego tożsamość oraz nazwę państwa, które wydało ten dokument;
+
+datę przeprowadzenia egzaminu;
+
+zakres kategorii prawa jazdy, dla których przeprowadzono egzamin lub wskazanie, że egzamin został przeprowadzony
+w zakresie pozwolenia;
+
+wyniki egzaminu;
+
+oznaczenie komisji, która przeprowadziła egzamin, oraz organu, który ją powołał, a także podpis i pieczęć przewodniczącego komisji.
+2. Do protokołu z egzaminu dołącza się uzasadnienie negatywnych wyników uzyskanych z egzaminu.
+Rozdział 3
+Numer ewidencyjny, legitymacja instruktora oraz wzory zaświadczeń
+
+§ 21. Numer ewidencyjny, który nadaje starosta, wpisując kandydata na instruktora do ewidencji instruktorów, składa
+się z sześciu lub siedmiu znaków, przy czym:
+
+pierwsze dwa albo trzy znaki są wyróżnikiem województwa i powiatu ustalonym w przepisach w sprawie rejestracji
+i oznaczania pojazdów;
+
+pozostałe cztery znaki są numerem porządkowym w ewidencji.
+
+§ 22. Numer ewidencyjny, który nadaje starosta, wpisując kandydata na wykładowcę do ewidencji wykładowców, składa
+się z siedmiu lub ośmiu znaków, przy czym:
+
+pierwsze dwa albo trzy znaki są wyróżnikiem województwa i powiatu ustalonym w przepisach w sprawie rejestracji
+i oznaczania pojazdów;
+
+następne cztery znaki są numerem porządkowym w ewidencji;
+
+jako ostatni znak numeru stosuje się literę „W”.
+
+§ 23. Wzór zaświadczenia o ukończeniu kursu dla kandydatów na instruktorów albo wykładowców albo zaświadczenia
+o ukończeniu kursu uzupełniającego dla instruktorów albo wykładowców określa załącznik nr 3 do rozporządzenia.
+§ 24. Wzór legitymacji instruktora określa załącznik nr 4 do rozporządzenia.
+§ 25. Wzór zaświadczenia o wpisie do ewidencji wykładowców określa załącznik nr 5 do rozporządzenia.
+§ 26. Wzór zaświadczenia potwierdzającego uczestnictwo w warsztatach doskonalenia zawodowego dla instruktorów
+lub wykładowców określa załącznik nr 6 do rozporządzenia.
+
+Dziennik Ustaw
+
+Poz. 1200
+
+Rozdział 4
+Opłaty i stawki wynagrodzenia członków komisji
+§ 27. Wysokość opłaty za przeprowadzenie egzaminu określa tabela nr 1 w załączniku nr 7 do rozporządzenia.
+§ 28. Wysokość stawek wynagrodzenia członków komisji określa tabela nr 2 w załączniku nr 7 do rozporządzenia.
+§ 29. Wysokość opłaty za wpis do ewidencji:
+
+instruktorów,
+
+wykładowców
+
+– wynosi 50 zł.
+Rozdział 5
+Przepisy przejściowe i przepis końcowy
+§ 30. Do wniosków o wpis do ewidencji instruktorów lub ewidencji wykładowców, złożonych i nierozpatrzonych przed
+dniem wejścia w życie niniejszego rozporządzenia stosuje się przepisy dotychczasowe.
+§ 31. 1. Wydane na podstawie dotychczasowych przepisów zaświadczenia:
+
+o ukończeniu kursu dla kandydatów na instruktorów albo wykładowców,
+
+o ukończeniu kursu uzupełniającego dla instruktorów albo wykładowców,
+
+o wpisie do ewidencji wykładowców,
+
+potwierdzające uczestnictwo w warsztatach doskonalenia zawodowego dla instruktorów lub wykładowców
+
+– zachowują ważność.
+2. Legitymacje instruktora wydane na podstawie dotychczasowych przepisów zachowują ważność przez okres, na jaki
+zostały wydane.
+§ 32. Do przeprowadzenia egzaminów na podstawie wniosku starosty do przewodniczącego komisji o wyznaczenie
+terminu egzaminu złożonego przed dniem wejścia w życie niniejszego rozporządzenia oraz do przeprowadzenia egzaminów
+wszczętych a niezakończonych stosuje się przepisy niniejszego rozporządzenia.
+§ 33. Rozporządzenie wchodzi w życie z dniem 1 lipca 2019 r.2)
+Minister Infrastruktury: wz. R. Weber
+
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Infrastruktury i Budownictwa z dnia 7 października 2016 r.
+w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców, opłat oraz wzorów dokumentów stosowanych w tych sprawach, a także stawek wynagrodzenia członków komisji (Dz. U. z 2018 r. poz. 661), które zgodnie z art. 53 ustawy z dnia 9 listopada
+2018 r. o zmianie niektórych ustaw w celu wprowadzenia uproszczeń dla przedsiębiorców w prawie podatkowym i gospodarczym
+(Dz. U. poz. 2244) traci moc z dniem wejścia w życie niniejszego rozporządzenia.
+
+czerwca 2019 r. (poz…..)
+Załącznik nr 1
+
+Dziennik Ustaw
+
+Poz. 1200
+
+WZÓR WNIOSKU O WPIS DO EWIDENCJI INSTRUKTORÓW
+EWIDENCJI
+Załączniki do rozporządzenia
+Ministra
+Infrastruktury
+WYKŁADOWCÓW
+
+z dnia 25 czerwca 2019 r. (poz. 1200)
+
+Załącznik nr 1
+
+Wzór wniosku o wpis do ewidencji instruktorów lub EWIDENCJI wykładowców
+1. Kod terytorialny
+
+..................................................., dnia ...................................
+(miejscowość)
+
+(dzień - miesiąc - rok)
+
+2. Data przyjęcia podania
+
+Starosta/Prezydent Miasta ..................................................................................................
+
+.
+
+3. Nr w ewidencji
+
+Ulica Nr budynku ...................
+Kod Pocztowy .. Miejscowość ........................
+
+wypełnia organ wpisujący do ewidencji
+
+Wniosek
+
+o wpis do ewidencji instruktorów/wykładowców
+1. Nr PESEL/nr dokumentu tożsamości
+
+1), 2)
+
+2. Nazwisko
+3. Pierwsze imię
+4. Miejsce urodzenia
+5. Adres zamieszkania
+
+5.1. Kod pocztowy
+
+5.2. Miejscowość
+5.3. Ulica
+5.4. Nr budynku
+
+5.5. Nr mieszk.
+
+6. Posiadam uzyskane w dniu ........................................... uprawnienie instruktora/wykładowcy
+nr ........................................
+w zakresie prawa jazdy kategorii ...................................................................... / pozwolenia
+7. Proszę o wpisanie do ewidencji instruktorów/wykładowców1) :
+1), 3)
+
+a) w zakresie prawa jazdy kategorii ..
+b) pozwolenia
+8. Ja niżej podpisany (-a), oświadczam, że na dzień złożenia wniosku:
+1) podane w pkt 1 – 7 dane są zgodne ze stanem faktycznym
+2) nie mam zatrzymanego prawa jazdy / pozwolenia
+3) zostałem (-am) skreślony (-a) z ewidencji instruktorów/wykładowców w dniu ............................................................. .
+9. Załączniki: .................... (podać liczbę dokumentów):
+
+1) fotografia
+2) orzeczenia lekarskie i psychologiczne
+3) zaświadczenie potwierdzające spełnienie warunku określonego w art. 33 ust. 1 pkt 2 i 3 ustawy z dnia 5 stycznia 2011 r. o kierujących
+pojazdami (Dz. U. z 2019 r. poz. 341, z późn. zm.)
+4) zaświadczenie o niekaralności
+5) zaświadczenie o ukończeniu kursu dla kandydatów na instruktorów/wykładowców/ kursu uzupełniającego dla instruktorów lub wykładowców
+6) dowód uiszczenia opłaty za wpis do ewidencji
+
+.......................................................................
+(podpis osoby wnioskującej)
+
+O b j a ś n i e n i a:
+
+Niepotrzebne skreślić.
+Osoba, która nie posiada numeru PESEL podaje datę urodzenia, serię, numer i nazwę dokumentu potwierdzającego tożsamość oraz nazwę państwa, które wydało dokument.
+Oznaczenie literowe więcej niż jednej kategorii prawa jazdy można wpisać, jeżeli pozostałe dane są identyczne dla każdej z nich.
+Jeżeli jest wymagane.
+
+Załącznik nr 2
+
+Dziennik Ustaw
+
+Poz. 1200
+
+ZADANIA EGZAMINACYJNE STOSOWANE PODCZAS CZĘŚCI TRZECIEJ
+
+Załącznik nr 2
+
+EGZAMINU DLA KANDYDATÓW NA INSTRUKTORÓW I INSTRUKTORÓW
+ORAZ TREŚCI, KTÓRE PODLEGAJĄ OCENIE
+
+Zadania egzaminacyjne stosowane podczas części trzeciej egzaminu dla kandydatów
+na instruktorów i instruktorów oraz treści, które podlegają ocenie
+
+Tabela nr 1
+Poz.
+
+Zadania egzaminacyjne stosowane podczas części trzeciej
+
+Kategorie prawa
+
+egzaminu dla egzaminu przeprowadzanego w zakresie
+
+jazdy
+
+poszczególnych kategorii prawa jazdy
+
+Przygotowanie do jazdy, sprawdzenie stanu technicznego
+
+podstawowych elementów pojazdu odpowiedzialnych
+
+B, B+E,
+
+bezpośrednio za bezpieczeństwo jazdy.
+
+C1, C1+E, C, C+E,
+D1, D1+E, D, D+E,
+
+Ruszanie z miejsca oraz jazda pasem ruchu do przodu i tyłu.
+
+B, B+E,
+C1, C1+E, C, C+E,
+D1, D1+E, D, D+E,
+
+Parkowanie skośne (wjazd przodem – wyjazd tyłem).
+
+B+E,
+C1, C1+E, C, C+E,
+D1, D1+E, D, D+E,
+
+Parkowanie prostopadłe (wjazd przodem – wyjazd tyłem).
+
+B+E,
+C1, C1+E, C, C+E,
+D1, D1+E, D, D+E,
+
+Dziennik Ustaw
+
+– 14 –
+– 10 –
+
+Parkowanie prostopadłe (wjazd tyłem – wyjazd przodem).
+
+Poz. 1200
+
+B+E,
+C1, C1+E, C, C+E,
+D1, D1+E, D, D+E,
+
+Parkowanie równoległe (wjazd tyłem – wyjazd przodem).
+
+C1, C,
+D1, D
+
+Ruszanie z miejsca do przodu na wzniesieniu.
+
+B, B+E,
+C1, C1+E, C, C+E,
+D1, D1+E, D, D+E,
+
+Slalom wolny (jazda pomiędzy 5 bramkami ustawionymi na
+
+placu manewrowym).
+
+Slalom szybki (jazda pomiędzy pachołkami ustawionymi na
+
+placu manewrowym).
+
+Ominięcie przeszkody.
+
+Jazda po łukach w kształcie cyfry osiem.
+
+Wjazd na drogę z obiektu przydrożnego.
+
+B, B+E,
+C1, C1+E, C, C+E,
+D1, D1+E, D, D+E,
+
+Jazda drogami dwukierunkowymi jednojezdniowymi o różnej
+
+liczbie pasów ruchu, posiadającymi odcinki proste i łuki,
+
+B, B+E,
+
+wzniesienia i spadki, obniżone i podwyższone dopuszczalne
+
+C1, C1+E, C, C+E,
+
+prędkości.
+
+D1, D1+E, D, D+E,
+
+Jazda drogami dwukierunkowymi dwujezdniowymi o różnej
+
+liczbie pasów ruchu, posiadającymi odcinki proste i łuki,
+
+B, B+E,
+
+wzniesienia i spadki, obniżone i podwyższone dopuszczalne
+
+C1, C1+E, C, C+E,
+
+prędkości.
+
+D1, D1+E, D, D+E,
+
+Dziennik Ustaw
+
+– 15 –
+– 11 –
+
+Poz. 1200
+
+Jazda drogami jednokierunkowymi o różnej liczbie pasów
+
+ruchu.
+
+B, B+E,
+C1, C1+E, C, C+E,
+D1, D1+E, D, D+E,
+
+Przejazd przez skrzyżowania równorzędne.
+
+B, B+E,
+C1, C1+E, C, C+E,
+D1, D1+E, D, D+E,
+
+Przejazd przez skrzyżowania oznakowane znakami
+
+ustalającymi pierwszeństwo przejazdu (znak A-7, B-20, D-1
+
+B, B+E,
+
+oraz w połączeniu z tabliczkami T-6a i T-6c), określonymi
+
+C1, C1+E, C, C+E,
+
+w przepisach w sprawie znaków i sygnałów drogowych.
+
+D1, D1+E, D, D+E,
+
+Przejazd przez skrzyżowania z sygnalizacją świetlną.
+
+B, B+E,
+C1, C1+E, C, C+E,
+D1, D1+E, D, D+E,
+
+Przejazd przez skrzyżowania, na których ruch odbywa się
+
+wokół wyspy.
+
+B, B+E,
+C1, C1+E, C, C+E,
+D1, D1+E, D, D+E,
+
+Przejazd przez skrzyżowania dwupoziomowe (wjazd i zjazd)*).
+
+B, B+E,
+C1, C1+E, C, C+E,
+D1, D1+E, D, D+E,
+
+– 16 –
+
+Dziennik Ustaw
+
+– 12 –
+
+Poz. 1200
+
+Przejazd przez przejścia dla pieszych.
+
+B, B+E,
+C1, C1+E, C, C+E,
+D1, D1+E, D, D+E,
+
+Wykonanie jednego z następujących manewrów parkowania:
+– prostopadłe – wjazd
+
+przodem – wyjazd
+
+tyłem;
+
+zaparkowaniu musi być możliwość opuszczenia
+pojazdu przez kierowcę i pasażera z obydwu stron
+pojazdu, a pojazd musi być zaparkowany w sposób
+zgodny z przepisami ruchu drogowego (należy
+sprawdzić możliwość opuszczenia pojazdu),
+– skośne – wjazd
+
+przodem – wyjazd
+
+tyłem;
+
+zaparkowaniu musi być możliwość opuszczenia
+pojazdu przez kierowcę i pasażera z obydwu stron
+pojazdu, a pojazd musi być zaparkowany w sposób
+zgodny z przepisami ruchu drogowego (należy
+sprawdzić możliwość opuszczenia pojazdu),
+– równoległe – pomiędzy dwoma pojazdami (manewr
+jest wykonywany, jeżeli jest możliwe wyznaczenie
+miejsca do parkowania) – wjazd tyłem – wyjazd
+przodem; długość miejsca do parkowania pomiędzy
+pojazdami stanowi około dwukrotność długości
+pojazdu egzaminacyjnego; w trakcie wykonywania
+manewru jest możliwa jedna korekta toru jazdy; po
+zaparkowaniu pojazd nie może stwarzać zagrożenia
+dla bezpieczeństwa ruchu drogowego; w przypadku
+gdy pojazd parkuje równolegle do krawężnika,
+w trakcie wykonywania manewru nie może najechać
+na krawężnik.
+
+– 17 –
+
+Dziennik Ustaw
+
+– 13 –
+
+Wykonanie manewru zawracania na drodze jednojezdniowej
+
+Poz. 1200
+
+dwukierunkowej:
+– możliwość wykonania manewru przy wykorzystaniu
+infrastruktury drogowej (bramy, wjazdy, podjazdy,
+zatoczki itp.),
+– zawracanie musi odbyć się przy użyciu biegu
+wstecznego.
+
+Przejazd przez torowisko tramwajowe**) i kolejowe*).
+
+B, B+E,
+C1, C1+E, C, C+E,
+D1, D1+E, D, D+E,
+
+Przejazd przez tunel*).
+
+B, B+E,
+C1, C1+E, C, C+E,
+D1, D1+E, D, D+E,
+
+Przejazd obok przystanku tramwajowego**) i autobusowego.
+
+B, B+E,
+C1, C1+E, C, C+E,
+D1, D1+E, D, D+E,
+
+Wykonanie manewru wyprzedzania.
+
+B, B+E,
+C1, C1+E, C, C+E,
+D1, D1+E, D, D+E,
+
+Wykonanie manewru omijania.
+
+B, B+E,
+C1, C1+E, C, C+E,
+D1, D1+E, D, D+E,
+
+Dziennik Ustaw
+
+– 18 –
+– 14 –
+
+Poz. 1200
+
+Wykonanie manewru wymijania (dla kategorii A przy
+
+prędkości co najmniej 50 km/h).
+
+B, B+E,
+C1, C1+E, C, C+E,
+D1, D1+E, D, D+E,
+
+Wykonanie manewru zmiany pasa ruchu.
+
+B, B+E,
+C1, C1+E, C, C+E,
+D1, D1+E, D, D+E,
+
+Wykonanie manewru zmiany kierunku jazdy w prawo.
+
+B, B+E,
+C1, C1+E, C, C+E,
+D1, D1+E, D, D+E,
+
+Wykonanie manewru zmiany kierunku jazdy w lewo.
+
+B, B+E,
+C1, C1+E, C, C+E,
+D1, D1+E, D, D+E,
+
+Wykonanie manewru zawracania na skrzyżowaniu.
+
+B, B+E,
+C1, C1+E, C, C+E,
+D1, D1+E, D, D+E,
+
+Hamowanie do zatrzymania we wskazanym miejscu (manewr
+
+może być wykonany na placu manewrowym).
+
+B, B+E,
+C1, C1+E, C, C+E,
+D1, D1+E, D, D+E
+
+– 19 –
+
+Dziennik Ustaw
+
+– 15 –
+
+Poz. 1200
+
+Hamowanie wykonywane w sytuacjach awaryjnych:
+
+– w przypadku prawa jazdy kategorii A hamowanie B
+awaryjne musi być wykonane przy prędkości
+minimum 50 km/h przy użyciu przedniego i tylnego
+hamulca motocykla;
+– manewr może być wykonany na placu manewrowym.
+
+Rozprzęganie pojazdu z przyczepą – zadanie realizowane po
+
+B+E,
+
+powrocie na plac manewrowy lub po wykonaniu zadań na
+
+C1+E, C+E,
+
+placu manewrowym – na wykonanie zadania osoba
+
+D1+E, D+E,
+
+egzaminowana ma nie więcej niż 10 minut.
+
+Sposób wykonania czynności podczas rozprzęgania:
+– osoba egzaminowana przekazuje wiedzę o zaciągnięciu
+hamulca postojowego pojazdu silnikowego i unieruchomienie silnika,
+– osoba egzaminowana informuje o zabezpieczeniu
+pojazdu
+
+silnikowego
+
+przyczepy
+
+przed
+
+samoczynnym przemieszczeniem się (użycie klinów
+lub hamulca postojowego przyczepy),
+– osoba egzaminowana przekazuje wiedzę o odłączeniu
+przewodów elektrycznych
+
+i hamulcowych we
+
+właściwej kolejności (zabezpieczenie ich przed
+zabrudzeniem
+
+poprzez
+
+umieszczenie
+
+właściwym miejscu),
+– osoba egzaminowana informuje o wysunięciu podpory,
+jeżeli zaczep przyczepy jest wyposażony w podporę,
+– osoba
+
+egzaminowana
+
+przekazuje
+
+wiedzę
+
+o rozłączeniu pojazdu z przyczepą (odjechanie
+pojazdem),
+– osoba egzaminowana informuje o ustawieniu pojazdu
+obok przyczepy.
+
+– 20 –
+
+Dziennik Ustaw
+
+– 16 –
+
+Poz. 1200
+
+Zmiana biegów właściwa dla energooszczędnej jazdy;
+
+B, B+E,
+
+w zakresie prawa jazdy kategorii В i B+E osoba egzaminowana C1, C1+E, C, C+E,
+informuje o dokonywaniu zmiany biegu na wyższy
+
+D1, D1+E, D, D+E
+
+w momencie, kiedy silnik osiągnie od 1800 do 2600 obrotów
+na minutę, a pierwsze cztery biegi powinny być włączone,
+zanim pojazd osiągnie 50 km/h; w zakresie pozostałych
+kategorii prawa jazdy osoba egzaminowana przekazuje wiedzę
+o utrzymywaniu prędkości obrotowej silnika w zakresie
+zielonego pola pracy oznaczonego na obrotomierzu pojazdu
+egzaminacyjnego.
+
+Korzystanie z momentu obrotowego silnika podczas
+
+B, B+E,
+
+hamowania – stosowanie hamowania silnikiem.
+
+C1, C1+E, C, C+E,
+D1, D1+E, D, D+E
+
+Jeżeli są dostępne. Ocenę dostępności przejazdu przez torowisko kolejowe, skrzyżowanie
+dwupoziomowe lub tunel, położone w odległości większej niż 2,5 km od placu manewrowego miejsca
+przeprowadzenia egzaminu, dokonuje egzaminator, biorąc pod uwagę w szczególności przeciętny czas
+trwania jazdy w ruchu drogowym, ograniczenia w ruchu, natężenie ruchu, zdarzenia drogowe.
+**) Dotyczy miast z komunikacją tramwajową.
+
+Tabela nr 2
+Poz.
+
+Pozycja
+
+Treści, które podlegają ocenie w trakcie wykonywania zadania
+
+zadania
+
+egzaminacyjnego dla egzaminu przeprowadzanego w zakresie
+
+z tabeli nr 1
+
+poszczególnych kategorii prawa jazdy
+
+1) sprawdzenie stanu technicznego podstawowych elementów pojazdów
+zapewniających
+
+bezpieczeństwo
+
+ruchu
+
+drogowego – osoba
+
+egzaminowana musi zaprezentować, że potrafi sprawdzić:
+a) poziom oleju w silniku,
+b) poziom płynu chłodzącego,
+c) poziom płynu hamulcowego,
+d) obecność płynu w zbiorniku spryskiwaczy,
+e) działanie sygnału dźwiękowego,
+f) działanie świateł pozycyjnych,
+g) działanie świateł mijania,
+
+– 21 –
+
+Dziennik Ustaw
+
+– 17 –
+
+Poz. 1200
+
+h) działanie świateł drogowych,
+i) działanie świateł hamowania „STOP”,
+j) działanie świateł cofania,
+k) działanie świateł kierunkowskazów,
+l) działanie świateł awaryjnych,
+m) działanie świateł przeciwmgłowych tylnych
+– jeżeli występuje.
+Sposób wykonania części zadania, o której mowa w pkt 1:
+– osoba egzaminowana przekazuje, że wykonanie czynności
+następuje w czasie nie dłuższym niż 5 minut,
+– osoba egzaminowana co najmniej przekazuje, gdzie i przy
+użyciu jakich przyrządów lub wskaźników sprawdza się
+poziom odpowiednich płynów w pojeździe,
+– w przypadku dokonania sprawdzenia świateł, o których mowa
+w lit. i lub j, osoba egzaminowana musi przekazać wiedzę, że
+można poprosić egzaminatora o potwierdzenie działania
+światła zewnętrznego;
+2) właściwe ustawienie fotela, lusterek, zagłówków i zapięcie pasów
+bezpieczeństwa (jeżeli pojazd jest w nie wyposażony), upewnienie
+się czy drzwi pojazdu są zamknięte.
+Osoba egzaminowana musi w trakcie zajęć przekazać, że:
+– w lewym lusterku kierowca powinien widzieć lewy bok pojazdu
+i lewy obszar przestrzeni za pojazdem,
+– w prawym lusterku kierowca powinien widzieć prawy bok
+pojazdu i prawy obszar przestrzeni za pojazdem,
+– w wewnętrznym lusterku kierowca powinien widzieć przez
+tylną szybę obszar przestrzeni za pojazdem,
+– zagłówki powinny być ustawione blisko za głową na wysokości
+głowy;
+3) dodatkowo dla prawa jazdy kategorii A osoba egzaminowana musi
+w trakcie zajęć przekazać wiedzę o:
+
+– 22 –
+
+Dziennik Ustaw
+
+– 18 –
+
+Poz. 1200
+
+a) wykorzystaniu odpowiedniego stroju ochronnego, takiego jak
+kamizelka, odpowiedni kask ochronny, ochraniacze na kolana
+i łokcie, obuwie pełne, zakrywające stopę, wiązane lub
+zapinane na klamry, rzepy lub zatrzaski lub obuwie typu
+motocyklowego, spodnie z długimi nogawkami, kurtka
+z długimi rękawami zapinana na suwak, guziki lub zatrzaski,
+rękawice zakrywające całe dłonie,
+b) sprawdzeniu stanu łańcucha (w przypadku gdy pojazd jest
+w niego wyposażony),
+c) zdjęciu pojazdu z podpórki i przemieszczeniu go przy
+unieruchomionym silniku,
+d) podparciu pojazdu na podpórce.
+Sposób wykonania części zadania określonego w pkt 3:
+– osoba egzaminowana przekazuje wiedzę o zdjęciu z podpórki
+i przemieszczeniu pojazdu z poz. 1 do poz. 2 w wyznaczonym
+stanowisku przy unieruchomionym silniku,
+– osoba egzaminowana informuje o nienajeżdżaniu na linie
+ograniczające stanowisko,
+– osoba egzaminowana przekazuje wiedzę o maksymalnie
+3 zmianach kierunku ruchu (do tyłu, do przodu, do tyłu);
+4) dodatkowo dla kategorii B+E, C1+E, C+E, D1+E, D+E, T osoba
+egzaminowana przekazuje wiedzę o:
+a) sprawdzeniu mechanizmu sprzęgającego (w tym przewodów
+hamulcowych
+
+elektrycznych),
+
+elementów
+
+przyczepy
+
+związanych z jej załadunkiem, sposobu zabezpieczenia
+ładunku,
+b) tym, że w sytuacji wyjściowej przy sprzęganiu przyczepy
+z pojazdem silnikowym pojazd silnikowy znajduje się obok
+przyczepy, a czas na wykonanie zadania jest nie dłuższy niż
+15 minut.
+
+– 23 –
+
+Dziennik Ustaw
+
+– 19 –
+
+Poz. 1200
+
+Sposób wykonania części zadania określonego w pkt 4 lit. b:
+– osoba egzaminowana przekazuje wiedzę, że należy podjechać
+pojazdem silnikowym przed przyczepę,
+
+odbezpieczenie
+
+(otwarcie)
+
+mechanizmu
+
+sprzęgającego
+
+w pojeździe,
+– osoba egzaminowana informuje, że należy cofnąć pojazdem
+silnikowym w kierunku przyczepy w sposób umożliwiający
+dokonanie sprzęgnięcia,
+– osoba egzaminowana przekazuje wiedzę o regulacji wysokości
+zaczepu przyczepy (w przypadku gdy konstrukcja przyczepy to
+umożliwia),
+– osoba egzaminowana informuje o dokonaniu połączenia
+zaczepu
+
+przyczepy
+
+hakiem
+
+zaczepem
+
+pojazdu
+
+silnikowego oraz zabezpieczeniu przed rozłączeniem,
+– osoba egzaminowana przekazuje wiedzę o podłączeniu do
+pojazdu silnikowego przewodów elektrycznych przyczepy
+(silnik
+
+pojazdu
+
+przyczepy,
+
+wyłączony),
+
+sprawdzeniu
+
+przewodów
+
+działania
+
+świateł
+
+hamulcowych
+przyczepy,
+
+zwolnieniu hamulca postojowego, jeżeli przyczepa jest
+wyposażona w hamulec postojowy;
+5) dodatkowo dla prawa jazdy kategorii D1, D1+E, D, D+E osoba
+egzaminowana
+
+musi
+
+nadwozia,
+
+sprawdzeniu
+
+wymaganego wyposażenia.
+
+trakcie
+
+zajęć
+
+przekazać
+
+wiedzę
+
+drzwi,
+
+wyjść
+
+awaryjnych
+
+oraz
+
+– 24 –
+
+Dziennik Ustaw
+
+– 20 –
+
+Poz. 1200
+
+1) uruchomienie silnika pojazdu;
+2) włączenie świateł odpowiednich do jazdy w ruchu drogowym;
+3) upewnienie się o możliwości jazdy:
+a) wykluczenie prawdopodobieństwa spowodowania zagrożenia
+w ruchu drogowym,
+b) ocena sytuacji wokół pojazdu;
+4) płynne ruszenie:
+a) zwolnienie hamulca postojowego – w przypadku gdy jest
+uruchomiony,
+b) łagodne puszczenie sprzęgła, zwiększenie obrotów silnika;
+5) dla prawa jazdy kategorii B, C1 i C – płynna jazda pasem ruchu do
+przodu i tyłu (w przypadku prawa jazdy kategorii B w trakcie jazdy
+do tyłu obserwacja toru jazdy pojazdu zgodnie z techniką
+kierowania przez tylną szybę pojazdu i lusterka);
+6) dla prawa jazdy kategorii B+E, C1+E, C+E, D1, D1+E, D, D+E i T:
+a) płynna jazda do przodu pasem ruchu,
+b) cofanie po prostej i łuku, z możliwością zatrzymywania się
+i ponawiania jazdy do przodu, w czasie nie dłuższym niż
+5 minut;
+7) nienajeżdżanie kołem na linie wyznaczające zewnętrzne krawędzie
+stanowisk (w przypadku prawa jazdy kategorii B nie dotyczy linii
+wewnętrznych ograniczających i wyznaczających pole zatrzymania
+pojazdu);
+8) nienajeżdżanie na pachołki i tyczki oraz niepotrącanie ich;
+9) zatrzymanie pojazdu przed końcem i początkiem pasa ruchu:
+a) w przypadku prawa jazdy kategorii B w wyznaczonym polu
+zatrzymania pojazdu,
+b) w przypadku pozostałych kategorii w odległości nie większej
+niż 1 m od linii ograniczającej pas.
+W przypadku egzaminu w zakresie prawa jazdy kategorii B+E, C1+E,
+C+E, D1, D1+E, D, D+E i T dopuszcza się jedno opuszczenie miejsca
+kierowcy i pojazdu w czasie wykonywania zadania.
+
+– 25 –
+
+Dziennik Ustaw
+
+– 21 –
+
+Poz. 1200
+
+Właściwe sygnalizowanie zamiaru zmiany kierunku jazdy.
+Sposób wykonania zadania:
+1) osoba egzaminowana przekazuje wiedzę, że pojazd nie może:
+a) wyjechać poza określony obszar wjazdu,
+b) naruszyć (najechać kołem lub wyjechać obrysem pojazdu nad
+linię) linii ograniczających stanowisko,
+c) potrącić pachołków lub tyczek;
+2) osoba egzaminowana informuje, że pozycja pojazdu na stanowisku
+jest wewnątrz stanowiska.
+
+Właściwe sygnalizowanie zamiaru zmiany kierunku jazdy.
+Sposób wykonania zadania:
+1) osoba egzaminowana przekazuje wiedzę, że pojazd nie może:
+a) potrącić pachołków lub tyczek oraz
+b) najechać na krawężnik;
+2) osoba egzaminowana informuje, że pozycja pojazdu na stanowisku
+jest wewnątrz stanowiska.
+
+Osoba egzaminowana informuje, że przy ruszaniu pojazd nie powinien
+cofnąć się więcej niż 0,2 m, a silnik nie powinien zgasnąć. Dodatkowo
+przekazuje, że w trakcie wykonywania tego manewru po zatrzymaniu
+pojazdu na wzniesieniu należy zaciągnąć/uruchomić hamulec postojowy,
+a następnie ruszać do przodu zwalniając go – nie dotyczy prawa jazdy
+kategorii A.
+
+1) upewnienie się o możliwości jazdy:
+a) wykluczenie prawdopodobieństwa spowodowania zagrożenia
+w ruchu drogowym,
+b) ocena sytuacji wokół pojazdu,
+c) płynne ruszenie – łagodne puszczenie sprzęgła, zwiększenie
+obrotów silnika;
+2) dwukrotny przejazd pomiędzy pięcioma bramkami.
+Sposób wykonania zadania:
+– osoba egzaminowana informuje o niepodpieraniu się nogami,
+– osoba egzaminowana przekazuje wiedzę o niepotrącaniu
+pachołków.
+
+– 26 –
+
+Dziennik Ustaw
+
+– 22 –
+
+Poz. 1200
+
+1) upewnienie się o możliwości jazdy:
+a) wykluczenie prawdopodobieństwa spowodowania zagrożenia
+w ruchu drogowym,
+b) ocena sytuacji wokół pojazdu,
+c) płynne ruszenie – łagodne puszczenie sprzęgła, zwiększenie
+obrotów silnika;
+2) przejazd przez
+
+bramkę początkową,
+
+slalom
+
+między trzema
+
+pachołkami i wyjazd przez bramkę końcową.
+Sposób wykonania zadania:
+– osoba egzaminowana informuje, że średnia prędkość przejazdu
+nie może być mniejsza niż 30 km/h,
+– osoba egzaminowana przekazuje wiedzę, że przejazd musi
+odbywać się na 2 lub 3 biegu,
+– osoba egzaminowana informuje o niepodpieraniu się nogami,
+– osoba egzaminowana przekazuje wiedzę o niepotrącaniu
+pachołków.
+
+– 27 –
+
+Dziennik Ustaw
+
+– 23 –
+
+Poz. 1200
+
+1) upewnienie się o możliwości jazdy:
+a) wykluczenie prawdopodobieństwa spowodowania zagrożenia
+w ruchu drogowym,
+b) ocena sytuacji wokół pojazdu,
+c) płynne ruszenie – łagodne puszczenie sprzęgła, zwiększenie
+obrotów silnika;
+2) dwukrotny przejazd pasem ruchu, na którym jest ustawiona
+przeszkoda.
+Sposób wykonania zadania:
+– osoba egzaminowana przekazuje wiedzę, że prędkość najazdu
+mierzona w wyznaczonym miejscu (wyłącznie od strony
+najazdu) nie może być mniejsza niż 50 km/h,
+– osoba egzaminowana przekazuje wiedzę, że przeszkodę omija
+się raz z prawej, raz z lewej strony tak, aby zaprezentować
+umiejętność wykonania przeciwskrętu w prawo i w lewo,
+– osoba egzaminowana informuje o niepodpieraniu się nogami,
+– osoba egzaminowana przekazuje wiedzę o niepotrącaniu
+pachołków.
+
+1) upewnienie się o możliwości jazdy:
+a) wykluczenie prawdopodobieństwa spowodowania zagrożenia
+w ruchu drogowym,
+b) ocena sytuacji wokół pojazdu,
+c) płynne ruszenie – łagodne puszczenie sprzęgła, zwiększenie
+obrotów silnika;
+2) pięciokrotny przejazd po łukach w kształcie cyfry osiem.
+Sposób wykonania zadania:
+– osoba egzaminowana informuje o niepodpieraniu się nogami,
+– osoba egzaminowana przekazuje wiedzę o nienajeżdżaniu na
+linie wyznaczające zadania egzaminacyjne,
+– osoba egzaminowana informuje o niepotrącaniu pachołków.
+
+– 28 –
+
+Dziennik Ustaw
+
+– 24 –
+
+Poz. 1200
+
+Tabela nr 3
+Poz.
+
+Zadania egzaminacyjne stosowane podczas części trzeciej egzaminu dla egzaminu
+przeprowadzanego w zakresie pozwolenia
+
+Załączenie wagonu, sprawdzenia stanu technicznego podstawowych elementów
+pojazdu odpowiedzialnych bezpośrednio za bezpieczeństwo jazdy.
+
+Jazda do przodu i do tyłu (do tyłu – o ile tramwaj wyposażony jest w pulpit do
+cofania).
+
+Dojazd do zwrotnicy i ustawienie jej na pożądany kierunek oraz przejazd.
+
+Jazda awaryjna jednym wagonem lub przy wykorzystaniu jednej z grup silników.
+
+Wjazd na stanowisko postojowe (rozłączenie wagonu).
+
+Dojazd do zwrotnicy i ustawienie jej na pożądany kierunek oraz przejazd.
+
+Przejazd pod izolatorem sekcyjnym.
+
+Włączanie się do ruchu z pętli/zajezdni.
+
+Jazda torowiskiem wydzielonym i niewydzielonym.
+
+Przejazd przez skrzyżowania równorzędne.
+
+Przejazd przez skrzyżowania oznakowane znakami ustalającymi pierwszeństwo
+przejazdu (znak A-7, В-20, D-1 oraz w połączeniu z tabliczkami T-6a i T-6c),
+określonymi w przepisach w sprawie znaków i sygnałów drogowych.
+
+Przejazd przez skrzyżowania z sygnalizacją świetlną.
+
+Przejazd przez skrzyżowania, na których ruch odbywa się wokół wyspy.
+
+Przejazd przez przejścia dla pieszych.
+
+Przejazd przez torowisko tramwajowe*) i kolejowe*).
+
+Przejazd przez tunel*).
+
+Przejazd obok przystanku tramwajowego i autobusowego.
+
+Wykonanie manewru wyprzedzania – jeżeli jest możliwe.
+
+Wykonanie manewru omijania.
+
+Wykonanie manewru wymijania.
+
+Wykonanie manewru zmiany pasa ruchu lub przejazd na skos (przecinanie) jezdni.
+
+Wykonanie manewru zmiany kierunku jazdy w lewo i prawo.
+
+Hamowanie od prędkości co najmniej 35 km/h do zatrzymania we wskazanym przez
+egzaminatora miejscu.
+
+– 29 –
+
+Dziennik Ustaw
+
+– 25 –
+
+Poz. 1200
+
+Jazda energooszczędna.
+
+*) Jeżeli są dostępne. Ocenę dostępności przejazdu przez torowisko kolejowe, skrzyżowanie
+dwupoziomowe lub tunel, położone w odległości większej niż 2,5 km od placu manewrowego miejsca
+przeprowadzenia egzaminu, dokonuje egzaminator, biorąc pod uwagę w szczególności przeciętny czas
+trwania jazdy w ruchu drogowym, ograniczenia w ruchu, natężenie ruchu, zdarzenia drogowe.
+
+Tabela nr 4
+Poz.
+
+Poz. zadania
+
+Treści, które podlegają ocenie w trakcie wykonywania zadania
+
+z tabeli nr 3
+
+egzaminacyjnego dla egzaminu przeprowadzanego w zakresie
+pozwolenia
+
+1) załączenie wagonu;
+2) sprawdzenie stanu technicznego podstawowych elementów
+pojazdów odpowiedzialnych za bezpieczeństwo ruchu drogowego –
+osoba egzaminowana musi zaprezentować, że potrafi sprawdzić
+działanie:
+a) hamulców elektrodynamicznych,
+b) hamulców szynowych,
+c) hamulców postojowych,
+d) sygnału dźwiękowego,
+e) przetwornicy,
+f) pantografu,
+g) piasecznicy,
+h) drzwi, w tym blokady jazdy,
+i) połączenia międzywagonowego,
+j) świateł pozycyjnych,
+k) świateł mijania,
+l) świateł drogowych,
+m) świateł hamowania „STOP”,
+n) świateł cofania,
+o) świateł kierunkowskazów,
+p) świateł awaryjnych,
+r) oświetlenia wnętrza wagonu.
+
+– 30 –
+
+Dziennik Ustaw
+
+– 26 –
+
+Poz. 1200
+
+Sposób wykonania części zadania określonej w pkt 1 i 2:
+– osoba egzaminowana powinna przekazać, że wykonanie
+czynności następuje w czasie nie dłuższym niż 5 minut,
+
+osoba egzaminowana powinna co najmniej wskazać, gdzie
+i przy użyciu jakich przyrządów lub wskaźników sprawdza
+się działanie odpowiedniego elementu;
+
+3) właściwe ustawienie fotela i lusterek.
+
+Osoba egzaminowana powinna przekazać, że należy płynnie ruszać
+i jechać do przodu i do tyłu oraz zatrzymać wagon w określonych
+miejscach, w odległości nie większej niż 0,5 m od pachołka lub tyczki.
+Dodatkowo należy wskazać, że cofanie wykonuje się wyłącznie
+wtedy, gdy tramwaj wyposażony jest w pulpit do cofania lub jest
+dwukierunkowy.
+
+Osoba egzaminowana powinna przekazać wiedzę dotyczącą tego, że:
+1) zatrzymanie wagonu następuje przed zwrotnicą w odległości nie
+mniejszej niż 0,5 m;
+2) należy właściwie ustawić zwrotnicę i odpowiednio najechać na
+iglicę zwrotnic.
+
+Osoba egzaminowana powinna przekazać wiedzę o właściwej
+kolejności wykonywania czynności umożliwiających jazdę jednym
+sprawnym wagonem lub przy wykorzystaniu jednej z grup silników.
+
+Osoba egzaminowana powinna przekazać wiedzę o zatrzymaniu
+wagonu w odpowiednim miejscu na stanowisku postojowym oraz jego
+zabezpieczeniu na okres postoju.
+
+Załącznik nr 3
+
+Dziennik Ustaw
+
+– 27 –
+
+Poz. 1200
+
+WZÓR ZAŚWIADCZENIA O UKOŃCZENIU KURSU DLA KANDYDATÓW NA
+
+Załącznik nr 3
+
+INSTRUKTORÓW ALBO WYKŁADOWCÓW ALBO ZAŚWIADCZENIA O
+
+UKOŃCZENIU KURSU UZUPEŁNIAJACEGO DLA INSTRUKTORÓW ALBO
+
+wzór zaświadczenia o ukończeniu kursu dla kandydatów na instruktorów
+albo wykładowców albo zaświadczenia
+o ukończeniu kursu uzupełniajĄcego
+WYKŁADOWCÓW
+dla instruktorów albo WYKŁADOWCÓW
+
+Układ pionowy, format A5.
+
+Data wydania ............................................
+
+....................................................................................................................
+
+(pieczęć jednostki szkolącej)
+
+Zaświadczenie nr ...........................
+
+o ukończeniu kursu dla kandydatów na instruktorów/wykładowców
+o ukończeniu kursu uzupełniającego dla instruktorów/wykładowców
+
+Pan(i) ....................................................................................................................................................................
+(imię)
+
+nr PESEL/nr dok. tożsamości
+
+(nazwisko)
+
+zarejestrowany(-na) w książce ewidencji osób szkolonych nr .........................................poz...........................................,
+mający(-ca):
+
+prawo jazdy kategorii ............................................... nr ...................................................................................................
+pozwolenie nr .....................................................................................................................................................................
+odbył(-a) kurs / kurs uzupełniający:
+
+Poz.
+
+Kategorie 4)
+
+Data rozpoczęcia Data zakończenia
+
+Pozwolenie 2)
+
+kursu
+
+kursu
+
+Liczba godzin zajęć
+teoretycznych
+
+praktycznych
+
+i został(a) uznany(-na) za przygotowanego(-ną) do złożenia egzaminu przed komisją powołaną przez wojewodę.
+
+........................................................................................................................................
+
+(podpis kierownika jednostki szkolącej)
+Obj a śni e nia:
+1) Wpisać kolejny numer zaświadczenia łamany przez rok jego wydania.
+
+Niepotrzebne skreślić.
+
+3) Osobom, które nie posiadają nadanego numeru PESEL wpisuje się serię, numer i nazwę dokumentu potwierdzającego
+
+tożsamość oraz nazwę państwa które wydało dokument.
+
+Wpisać oznaczenia literowe kategorii prawa jazdy.
+
+– 32 –
+
+Dziennik Ustaw
+
+– 28 –
+
+Poz. 1200
+
+Załącznik
+nr 4
+Załącznik nr 4
+WZÓR LEGITYMACJI INSTRUKTORA
+Wzór legitymacji instruktora
+
+Barwa tła: szara – strony 4, 1, biała – strony 2, 3.
+Barwa napisów: czarna.
+Strony: 4, 1, 2, 3 – format A6.
+Data ważności legitymacji oraz zdjęcie potwierdza się pieczątką okrągłą o średnicy 15 mm,
+która zawiera:
+
+nazwę organu – umieszczoną przy jej obwodzie zewnętrznym i ograniczoną
+obwodem wewnętrznym,
+
+godło Rzeczypospolitej Polskiej – umieszczone wewnątrz obszaru ograniczonego
+obwodem wewnętrznym.
+
+Legitymacja
+instruktora
+
+– 33 –
+
+Dziennik Ustaw
+
+– 29 –
+
+Poz. 1200
+
+...
+(organ wydający)
+
+Legitymacja Nr ..
+
+zdjęcie
+posiadacza
+(3,5 cm x 4,5 cm)
+
+1. Pan(i) ..............................................................................................................
+(imię i nazwisko)
+
+2. Nr PESEL/
+1) 2)
+Nr dok. tożsamości
+3. Jest wpisany(-a) do ewidencji instruktorów pod nr ........................................
+
+i posiada uprawnienia do szkolenia:
+a) kandydatów na kierowców w zakresie prawa jazdy kategorii
+
+........................................
+DATA WAŻNOŚCI
+............................... r.
+
+2) 3)
+
+......
+
+(podpis posiadacza legitymacji)
+
+............................... r.
+
+............................... r.
+
+..,
+
+............................... r.
+
+b) w zakresie pozwolenia .
+
+..
+(miejscowość)
+
+............................... r.
+
+............................... r.
+
+............................... r.
+
+
+(data)
+
+............................... r.
+
+
+
+(podpis i pieczęć organu wydającego)
+
+Objaśnienia:
+
+Nr dokumentu tożsamości można wpisać tylko osobom, które nie mają nadanego numeru PESEL
+Niepotrzebne skreślić
+Wpisać wszystkie posiadane kategorie uprawnień
+
+– 34 –
+
+Dziennik Ustaw
+
+– 30 –
+
+Poz. 1200
+
+Załącznik nr 5
+
+Załącznik nr 5
+
+WZÓR ZAŚWIADCZENIA O WPISIE DO EWIDENCJI WYKŁADOWCÓW
+WZÓR ZAŚWIADCZENIA O WPISIE DO EWIDENCJI WYKŁADOWCÓW
+
+Układ pionowy, format A6.
+
+...
+(organ wydający)
+
+Zaświadczenie
+o wpisie do ewidencji wykładowców
+1. Pan(i) ..............................................................................................................
+(imię i nazwisko)
+
+2. Nr PESEL/
+1) 2)
+Nr dok. tożsamości
+3. Jest wpisany(-a) do ewidencji wykładowców pod nr .......................................
+i posiada uprawnienia do szkolenia:
+a) kandydatów na kierowców w zakresie prawa jazdy kategorii
+
+2) 3)
+
+......
+..,
+b) w zakresie pozwolenia .
+
+..
+(miejscowość)
+
+
+(data)
+
+
+(podpis i pieczęć organu wydającego)
+
+Objaśnienia:
+
+Nr dokumentu tożsamości można wpisać tylko osobom, które nie mają nadanego numeru PESEL
+Niepotrzebne skreślić
+Wpisać wszystkie posiadane kategorie uprawnień
+
+– 35 –
+
+Dziennik Ustaw
+
+– 31 –
+
+Poz. 1200
+
+Załącznik nr 6
+
+Załącznik nr 6
+
+WZÓR ZAŚWIADCZENIA POTWIERDZAJĄCEGO UCZESTNICTWO W
+
+WARSZTATACHPOTWIERDZAJĄCEGO
+DOSKONALENIA ZAWODOWEGO
+INSTRUKTORÓW
+WZÓR ZAŚWIADCZENIA
+UCZESTNICTWO WDLA
+WARSZTATACH
+DOSKONALENIA
+ZAWODOWEGO dla instruktorów lub wykładowców
+WYKŁADOWCÓW
+
+Układ pionowy, format A5.
+
+Data wydania .......................................
+
+....................................................................................................................
+
+(pieczęć jednostki szkolącej)
+
+Zaświadczenie nr ...........................
+
+potwierdzające uczestnictwo w warsztatach doskonalenia zawodowego dla instruktorów/wykładowców
+
+Pan(i) ....................................................................................................................................................................
+(imię)
+
+nr PESEL/ nr dok. tożsamości
+
+(nazwisko)
+
+wpisany(-na) do ewidencji instruktorów/wykładowców pod numerem: ......................................................................
+
+w zakresie następujących uprawnień: ......................................................................................................................
+
+Posiadający(-ca) wydaną legitymację instruktora nauki jazdy numer: .
+uczestniczył(a) w warsztatach doskonalenia zawodowego w terminie od  do .
+
+Oceny sposobu prowadzenia szkolenia dokonał 
+(imię i nazwisko instruktora oceniającego sposób prowadzenia szkolenia)
+
+wpisany do ewidencji instruktorów nauki jazdy pod numerem ..
+
+...........................................................................................................................................
+
+(podpis kierownika jednostki szkolącej)
+Objaśnienia:
+1) Wpisać kolejny numer zaświadczenia łamany przez rok jego wydania.
+2) Niepotrzebne skreślić.
+
+Osobom, które nie posiadają nadanego numeru PESEL wpisuje się serię, numer i nazwę dokumentu potwierdzającego tożsamość.
+
+Wpisać oznaczenia literowe kategorii prawa jazdy.
+
+– 36 –
+
+Dziennik Ustaw
+
+– 32 –
+
+Poz. 1200
+
+Załącznik nr 7
+
+Załącznik nr 7
+
+Tabela nr 1. Wysokość opłaty za przeprowadzenie egzaminu
+Poz.
+
+Zakres egzaminu
+
+Opłata (w zł)
+Część pierwsza
+
+Część druga
+
+Część trzecia
+
+Prawo jazdy kategorii B lub T
+
+Prawo jazdy kategorii A, C1, C1+E,
+
+C, D1, D1+E, D
+
+Prawo jazdy kategorii B+E, C+E, D+E
+
+Pozwolenie
+
+Tabela nr 2. Wysokość stawek wynagrodzenia członków komisji
+Poz.
+
+Pełniona funkcja
+
+Wynagrodzenie za jedną osobę egzaminowaną (w zł)
+Część pierwsza
+
+Część druga
+
+Część trzecia
+
+Przewodniczący komisji
+
+Członek komisji
+
+9,50
+
+9,50
+
+Sekretarz komisji
+
+9,50
+
+9,50

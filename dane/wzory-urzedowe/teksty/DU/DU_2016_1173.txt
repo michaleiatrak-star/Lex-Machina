@@ -1,0 +1,1669 @@
+ŹRÓDŁO: Dz.U. 2016 poz. 1173 (ELI DU/2016/1173) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2016/1173/text.pdf
+SHA-256 PDF: ba5f3e039e268fbe4e9a46e86b8003f00ce15eb4ddda2182ead815a5b864110e
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2016/1173; wzory_urzedowe.py sprawdz --online)
+
+Marek Głuch
+
+DZIENNIK USTAW
+
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 3 sierpnia 2016 r.
+Poz. 1173
+
+ROZPORZĄDZENIE
+MINISTRA ŚRODOWISKA 1)
+
+z dnia 18 lipca 2016 r.
+
+w sprawie określenia wzorów wniosków oraz zgłoszeń związanych z zamkniętym użyciem mikroorganizmów
+genetycznie zmodyfikowanych2)
+Na podstawie art. 15n ustawy z dnia 22 czerwca 2001 r. o mikroorganizmach i organizmach genetycznie zmodyfikowanych (Dz. U. z 2015 r. poz. 806) zarządza się, co następuje:
+§ 1. Wzór wniosku o wydanie zezwolenia na prowadzenie zakładu inżynierii genetycznej, w którym ma być prowadzone
+zamknięte użycie mikroorganizmów genetycznie zmodyfikowanych, został określony w załączniku nr 1 do rozporządzenia.
+
+§ 2. Wzór zgłoszenia prowadzenia zamkniętego użycia mikroorganizmów genetycznie zmodyfikowanych zaliczonych
+do I kategorii został określony w załączniku nr 2 do rozporządzenia.
+§ 3. Wzór zgłoszenia prowadzenia zamkniętego użycia mikroorganizmów genetycznie zmodyfikowanych zaliczonych
+do II kategorii został określony w załączniku nr 3 do rozporządzenia.
+§ 4. Wzór wniosku o wydanie zgody na zamknięte użycie mikroorganizmów genetycznie zmodyfikowanych zaliczonych do II kategorii został określony w załączniku nr 4 do rozporządzenia.
+§ 5. Wzór wniosku o wydanie zgody na zamknięte użycie mikroorganizmów genetycznie zmodyfikowanych zaliczonych do III i IV kategorii został określony w załączniku nr 5 do rozporządzenia.
+
+§ 6. Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia.3)
+
+Minister Środowiska: J. Szyszko
+
+Minister Środowiska kieruje działem administracji rządowej – środowisko, na podstawie § 1 ust. 2 pkt 2 rozporządzenia Prezesa
+Rady Ministrów z dnia 17 listopada 2015 r. w sprawie szczegółowego zakresu działania Ministra Środowiska (Dz. U. poz. 1904
+i 2095).
+Niniejsze rozporządzenie w zakresie swojej regulacji wdraża postanowienia dyrektywy Parlamentu Europejskiego i Rady 2009/41/WE
+z dnia 6 maja 2009 r. w sprawie ograniczonego stosowania mikroorganizmów zmodyfikowanych genetycznie (Dz. Urz. UE L 125
+z 21.05.2009, str. 75).
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Środowiska z dnia 6 czerwca 2002 r. w sprawie określenia
+wzorów wniosków dotyczących zgód i zezwoleń na działania w zakresie organizmów genetycznie zmodyfikowanych (Dz. U.
+poz. 797), które na podstawie art. 1 pkt 24 ustawy z dnia 15 stycznia 2015 r. o zmianie ustawy o organizmach genetycznie zmodyfikowanych oraz niektórych innych ustaw (Dz. U. poz. 277) utraciło moc z dniem 30 marca 2015 r.
+
+Dziennik Ustaw
+
+Poz. 1173
+
+Załączniki do rozporządzenia
+Ministra Środowiska z dnia
+18 do
+lipca
+2016 r...Ministra
+(poz.Środowiska
+...)
+Załączniki
+rozporządzenia
+z dnia 18 lipca 2016 r. (poz. 1173)
+
+Załącznik nr 1
+
+Załącznik nr 1
+
+WZÓR
+WZÓR
+
+WNIOSEK O WYDANIE ZEZWOLENIA NA PROWADZENIE ZAKŁADU INŻYNIERII
+GENETYCZNEJ, W KTÓRYM MA BYĆ PROWADZONE ZAMKNIĘTE UŻYCIE
+MIKROORGANIZMÓW GENETYCZNIE ZMODYFIKOWANYCH (GMM)
+
+Nr wniosku*)
+
+1. Informacje o wnioskodawcy
+
+1.1 Imię i nazwisko oraz adres i miejsce zamieszkania albo
+
+nazwa oraz adres i siedziba wnioskodawcy, a w przypadku
+gdy wnioskodawcą jest osoba fizyczna prowadząca
+działalność gospodarczą, zamiast adresu i miejsca
+
+zamieszkania tej osoby – adres i miejsce wykonywania
+działalności, jeżeli są inne niż adres i miejsce
+zamieszkania tej osoby
+
+1.2 Adres zakładu inżynierii genetycznej
+
+1.3 Imię i nazwisko osoby, która będzie kierować zakładem
+inżynierii genetycznej
+
+1.4 Kwalifikacje zawodowe osoby, która będzie kierować
+zakładem inżynierii genetycznej
+
+2. Informacje o osobie odpowiedzialnej za bezpieczeństwo zamkniętego użycia GMM
+w zakładzie inżynierii genetycznej
+Imię i nazwisko
+
+Kwalifikacje zawodowe
+
+Wypełnia urząd.
+
+Dziennik Ustaw
+
+Poz. 1173
+
+Położenie pracowni i pomieszczeń socjalnych (lokalizacja i
+budynki)
+Typ zakładu inżynierii genetycznej**)
+
+1. Laboratorium □
+
+Opis pomieszczeń zakładu inżynierii genetycznej oraz urządzeń, które będą
+wykorzystywane podczas zamkniętego użycia GMM:
+
+2. Szklarnia □
+
+3. Zwierzętarnia □
+
+4. Fitotron □
+
+Urządzenia występujące w zakładzie inżynierii genetycznej
+Piętro
+
+Wielkość (m2)
+
+Przeznaczenie 1)
+
+Opis urządzenia
+
+Nr pomieszczenia
+
+Objaśnienia: (P) pracownia, (OP) obręb produkcyjny, (C) cieplarnia, (Z) zwierzętarnia, (KK)
+komora klimatyzacyjna, (PI) pracownia izotopowa, (MGO) magazyn ogólny, (MG/GMM)
+magazyn dla mikroorganizmów genetycznie zmodyfikowanych, (I) inkubatornia, (F)
+fermentownia, (PW) pomieszczenie z wirówkami lub na sprzęt, (SW) sala wykładowa lub do
+ćwiczeń, (PS) pomieszczenie na sterylizatory, (In) inne.
+
+4. Informacje o czynnościach planowanych podczas zamkniętego użycia GMM
+(maksymalnie 150 słów)
+
+5. Określenie kategorii zagrożenia planowanego zamkniętego użycia GMM**)
+
+II □
+
+III □ IV □
+
+6. Informacje o wprowadzonych środkach bezpieczeństwa, które będą stosowane podczas
+zamkniętego użycia GMM
+6.1 Wyposażenie
+
+6.2 System pracy
+
+6.3 Środki bezpieczeństwa wymagane podczas
+wykonywania czynności w szklarniach i
+fitotronach
+
+Właściwe zaznaczyć.
+
+Dziennik Ustaw
+
+Poz. 1173
+
+wykonywania czynności w zwierzętarniach
+6.5 Środki bezpieczeństwa wymagane podczas
+wykonywania czynności innych niż
+laboratoryjne
+6.6 Indywidualne środki ochrony, w tym odzież,
+sprzęt ochronny, szczepienia
+
+6.4 Środki bezpieczeństwa wymagane podczas
+
+7. Informacje o rodzaju i postaci odpadów powstających podczas zamkniętego użycia
+GMM oraz o sposobie postępowania z tymi odpadami, w tym miejscu ich przeznaczenia
+7.1 Stosowane procedury postępowania z odpadami
+i ocena ich skuteczności
+7.2 Rodzaj odpadów
+
+7.3 Sposoby inaktywacji próbek i zużytych
+materiałów stałych
+
+7.4 Dezaktywacja GMM w wodzie odpływowej w
+
+szczególności spod pryszniców, w zlewach, w
+szklarniach i zwierzętarniach
+
+7.5 Miejsce przeznaczenia odpadów
+
+..
+(podpis wnioskodawcy)
+
+
+(miejscowość, data)
+
+Dziennik Ustaw
+
+Poz. 1173
+
+Załącznik nr 2
+WZÓR
+WZÓR
+
+Załącznik nr 2
+
+ZGŁOSZENIE PROWADZENIA ZAMKNIĘTEGO UŻYCIA MIKROORGANIZMÓW
+GENETYCZNIE ZMODYFIKOWANYCH (GMM) ZALICZONYCH DO I KATEGORII
+
+Nr zgłoszenia*)
+
+1. Informacje o zgłaszającym planowane zamknięte użycie GMM
+Imię i nazwisko oraz adres i miejsce zamieszkania albo
+
+nazwa oraz adres i siedziba zgłaszającego, a w
+
+przypadku gdy zgłaszającym jest osoba fizyczna
+
+prowadząca działalność gospodarczą, zamiast adresu i
+miejsca zamieszkania tej osoby – adres i miejsce
+
+wykonywania działalności, jeżeli są inne niż adres i
+miejsce zamieszkania tej osoby
+
+Imię i nazwisko osoby, która będzie kierować
+
+zamkniętym użyciem GMM
+
+Kwalifikacje zawodowe osoby, która będzie kierować
+zamkniętym użyciem GMM
+
+2. Informacje o komisjach do spraw bezpieczeństwa biologicznego oraz o osobie
+odpowiedzialnej za bezpieczeństwo zamkniętego użycia GMM
+
+Informacje o komisjach do spraw bezpieczeństwa
+biologicznego, które mogą zostać powołane
+
+Imię i nazwisko osoby odpowiedzialnej za
+
+bezpieczeństwo zamkniętego użycia GMM
+
+Kwalifikacje zawodowe osoby odpowiedzialnej za
+
+bezpieczeństwo zamkniętego użycia GMM
+
+Wypełnia urząd.
+
+Dziennik Ustaw
+
+Poz. 1173
+
+Cel prac zamkniętego użycia GMM
+
+3.1.1 temat
+3.1.2 krótki opis prac (maksymalnie 10 zdań)
+
+Okres prowadzenia prac
+
+4. Charakterystyka typu GMM
+
+3. Opis planowanych prac z wykorzystaniem GMM
+
+A. CHARAKTERYSTYKA WYKORZYSTYWANEGO BIORCY
+Nazwa taksonomiczna (łacińska i polska – jeżeli istnieje)
+
+Inne nazwy (w szczególności nazwa: rodzaju, szczepu,
+linii)
+
+Cechy fenotypowe i genetyczne oraz stabilność
+genetyczna i fenotypowa
+
+Opis technik identyfikacji i detekcji (maksymalnie 5
+zdań)
+Patogenność
+
+Opis wcześniejszych modyfikacji genetycznych
+
+Szczep stosowany w produkcji przemysłowej lub w
+
+badaniach naukowych
+
+Kategoria zagrożenia
+
+B. CHARAKTERYSTYKA WYKORZYSTYWANEGO DAWCY
+
+Nazwa taksonomiczna (łacińska i polska – jeżeli istnieje)
+
+4.10 Inne nazwy (w szczególności nazwa: rodzaju, szczepu,
+linii)
+
+4.11 Stopień pokrewieństwa pomiędzy dawcą i biorcą
+4.12 Patogenność
+
+4.13 Oporność na antybiotyki i możliwość wykorzystania
+
+tych antybiotyków w leczeniu ludzi i zwierząt oraz w
+profilaktyce
+
+Dziennik Ustaw
+
+Poz. 1173
+
+utrzymania się w środowisku
+
+4.14 Informacje dotyczące zdolności do samodzielnego
+4.15 Możliwość przenoszenia materiału genetycznego, w
+szczególności przez koniugację, krzyżowanie,
+rozsiewanie
+4.16 Kategoria zagrożenia
+
+C. CHARAKTERYSTYKA STOSOWANEGO WEKTORA
+4.17
+
+Nazwa i opis
+
+4.17.1 odnośnik do pozycji bibliograficznej zawierającej opis
+konstrukcji wektora (jeżeli jest dostępny)
+
+4.17.2 jeżeli użyty wektor nie jest opisany lub jest
+zmodyfikowany
+stosunku
+konstruktu
+wyjściowego – wektor należy opisać szczegółowo, w
+tym wszystkie jego modyfikacje i ich przewidywane
+skutki
+
+D. CECHY IDENTYFIKUJĄCE GMM
+Nazwa taksonomiczna GMM (łacińska i polska – jeżeli
+
+4.18
+
+istnieje)
+
+4.19
+
+Metody używane do modyfikacji genetycznej
+
+(konstrukcja i wprowadzenie insertu bądź insertów do
+
+biorcy lub usunięcie sekwencji)
+
+4.20
+
+Informacje o uzyskanym GMM
+
+4.20.1 źródło i funkcje kwasu nukleinowego
+
+wykorzystywanego do modyfikacji genetycznej
+
+4.20.2 opis zmienionych cech genetycznych i fenotypowych
+
+4.20.3 stabilność genetyczna i fenotypowa
+
+4.20.4 funkcje nowego białka
+
+4.20.5 przewaga selekcyjna w przypadku niekontrolowanego
+uwolnienia do środowiska
+
+Dziennik Ustaw
+
+Typ działania
+
+4.21.1 badania
+naukowe
+(podstawowe,
+przemysłowe) lub prace rozwojowe
+(opis – maksymalnie 5 zdań)
+4.21.2 produkcja (opis – maksymalnie 5 zdań)
+4.22
+
+Poz. 1173
+
+stosowane,
+
+4.21
+
+Dane o objętości kultur GMM wykorzystywanych
+podczas zamkniętego użycia GMM
+
+Informacje
+wprowadzonych
+środkach
+bezpieczeństwa, które będą stosowane podczas
+zamkniętego użycia GMM
+
+Informacje o rodzaju i postaci odpadów powstających
+podczas zamkniętego użycia GMM oraz o sposobie
+postępowania z tymi odpadami, w tym miejscu ich
+przeznaczenia
+
+7. Opis pomieszczeń zakładu inżynierii genetycznej, w tym urządzeń, które będą
+wykorzystywane podczas zamkniętego użycia GMM
+Pomieszczenia (z numerami)
+Urządzenia
+………………………..
+(podpis zgłaszającego)
+
+…………………………
+(miejscowość, data)
+
+Załącznik do zgłoszenia:
+
+Ocena zagrożenia.
+
+Dziennik Ustaw
+
+Poz. 1173
+
+WZÓR
+WZÓR
+
+Załącznik
+nr 3 nr 3
+Załącznik
+
+ZGŁOSZENIE PROWADZENIA ZAMKNIĘTEGO UŻYCIA MIKROORGANIZMÓW
+GENETYCZNIE ZMODYFIKOWANYCH (GMM) ZALICZONYCH DO II KATEGORII
+
+Nr zgłoszenia*)
+
+1. Informacje o zgłaszającym planowane zamknięte użycie GMM
+1.1 Imię i nazwisko oraz adres i miejsce zamieszkania albo
+
+nazwa oraz adres i siedziba zgłaszającego, a w przypadku
+gdy zgłaszającym jest osoba fizyczna prowadząca
+działalność gospodarczą, zamiast adresu i miejsca
+
+zamieszkania tej osoby – adres i miejsce wykonywania
+działalności, jeżeli są inne niż adres i miejsce
+zamieszkania tej osoby
+
+1.2 Imię i nazwisko osoby, która będzie kierować zamkniętym
+użyciem GMM
+
+1.3 Kwalifikacje zawodowe osoby, która będzie kierować
+zamkniętym użyciem GMM
+
+2. Informacje o komisjach do spraw bezpieczeństwa biologicznego oraz o osobie
+odpowiedzialnej za bezpieczeństwo zamkniętego użycia GMM
+2.1 Informacje o komisjach do spraw bezpieczeństwa
+
+biologicznego, które mogą zostać powołane
+
+2.2 Imię i nazwisko osoby odpowiedzialnej za bezpieczeństwo
+zamkniętego użycia GMM
+
+2.3 Kwalifikacje zawodowe osoby odpowiedzialnej za
+
+bezpieczeństwo zamkniętego użycia GMM
+
+Wypełnia urząd.
+
+Dziennik Ustaw
+
+– 10 –
+
+Poz. 1173
+
+Cel prac zamkniętego użycia GMM
+3.1.1 temat
+3.1.2 krótki opis prac (maksymalnie 10 zdań)
+
+Okres prowadzenia prac
+
+4. Charakterystyka typu GMM
+
+3. Opis planowanych prac z wykorzystaniem GMM
+
+A. CHARAKTERYSTYKA WYKORZYSTYWANEGO BIORCY
+Nazwa taksonomiczna (łacińska i polska – jeżeli istnieje)
+
+Inne nazwy (w szczególności nazwa: rodzaju, szczepu,
+linii)
+
+Cechy fenotypowe i genetyczne oraz stabilność
+genetyczna i fenotypowa
+
+Opis technik identyfikacji i detekcji (maksymalnie 10
+zdań)
+Patogenność
+
+Opis wcześniejszych modyfikacji genetycznych
+
+Szczep stosowany w produkcji przemysłowej lub w
+badaniach naukowych
+
+Kategoria zagrożenia
+
+B. CHARAKTERYSTYKA WYKORZYSTYWANEGO DAWCY
+
+Nazwa taksonomiczna (łacińska i polska – jeżeli istnieje)
+
+4.10 Inne nazwy (w szczególności nazwa: rodzaju, szczepu,
+linii)
+
+4.11 Stopień pokrewieństwa pomiędzy dawcą i biorcą
+4.12 Patogenność
+
+4.13 Oporność na antybiotyki i możliwość wykorzystania
+
+tych antybiotyków w leczeniu ludzi i zwierząt oraz w
+profilaktyce
+
+Dziennik Ustaw
+
+– 11 –
+
+Poz. 1173
+
+utrzymania się w środowisku
+
+4.14 Informacje dotyczące zdolności do samodzielnego
+4.15 Możliwość przenoszenia materiału genetycznego, w
+szczególności przez koniugację, krzyżowanie,
+rozsiewanie
+4.16 Kategoria zagrożenia
+
+C. CHARAKTERYSTYKA STOSOWANEGO WEKTORA
+4.17
+
+Nazwa i opis
+
+4.17.1 odnośnik do pozycji bibliograficznej zawierającej opis
+konstrukcji wektora (jeżeli jest dostępny)
+
+4.17.2 jeżeli użyty wektor nie jest opisany lub jest
+zmodyfikowany w stosunku do konstruktu wyjściowego
+
+– wektor należy opisać szczegółowo, w tym wszystkie
+jego modyfikacje i ich przewidywane skutki
+
+D. CECHY IDENTYFIKUJĄCE GMM
+Nazwa taksonomiczna GMM (łacińska i polska – jeżeli
+
+4.18
+
+istnieje)
+
+4.19
+
+Metody
+
+używane
+
+modyfikacji
+
+genetycznej
+
+(konstrukcja i wprowadzenie insertu bądź insertów do
+
+biorcy lub usunięcie sekwencji)
+
+4.20
+
+Informacje o uzyskanym GMM
+
+4.20.1 źródło
+
+funkcje
+
+kwasu
+
+nukleinowego
+
+wykorzystywanego do modyfikacji genetycznej
+
+4.20.2 opis zmienionych cech genetycznych i fenotypowych
+
+4.20.3 stabilność genetyczna i fenotypowa
+
+4.20.4 funkcje nowego białka
+
+4.20.5 przewaga selekcyjna w przypadku niekontrolowanego
+uwolnienia do środowiska
+
+Dziennik Ustaw
+
+4.21
+
+– 12 –
+
+Poz. 1173
+
+Typ działania
+
+4.22
+
+4.21.1 badania
+naukowe
+(podstawowe,
+stosowane,
+przemysłowe) lub prace rozwojowe (opis –
+maksymalnie 5 zdań)
+4.21.2 produkcja (opis – maksymalnie 5 zdań)
+Dane o objętości kultur GMM wykorzystywanych
+podczas zamkniętego użycia GMM
+
+Informacje
+wprowadzonych
+środkach
+bezpieczeństwa, które będą stosowane podczas
+zamkniętego użycia GMM
+
+Informacje o rodzaju i postaci odpadów powstających
+podczas zamkniętego użycia GMM oraz o sposobie
+postępowania z tymi odpadami, w tym miejscu ich
+przeznaczenia
+
+7. Opis pomieszczeń zakładu inżynierii genetycznej, w tym urządzeń, które będą
+wykorzystywane podczas zamkniętego użycia GMM
+Pomieszczenia (z numerami)
+Urządzenia
+
+Data wydania zezwolenia na prowadzenie zakładu
+inżynierii genetycznej, w którym ma być prowadzone
+zamknięte użycie GMM
+
+………………………….
+(miejscowość, data)
+
+………………………..
+(podpis zgłaszającego)
+
+Załączniki do zgłoszenia:
+1) ocena zagrożenia;
+2) kopie wewnętrznych regulaminów bezpieczeństwa dla osób biorących udział w zamkniętym
+użyciu GMM, ze szczególnym uwzględnieniem środków bezpieczeństwa, które powinny być
+zastosowane w przypadku awarii;
+3) kopie oświadczeń osób biorących udział w zamkniętym użyciu GMM o zapoznaniu się z
+treścią regulaminów bezpieczeństwa, o których mowa w pkt 2;
+4) szczegółowe informacje o sposobach przeciwdziałania skutkom awarii, w tym o środkach
+alarmowych.
+
+Dziennik Ustaw
+
+– 13 –
+
+Poz. 1173
+
+Załącznik nr 4
+
+WZÓR
+WZÓR
+
+Załącznik nr 4
+
+WNIOSEK O WYDANIE ZGODY NA ZAMKNIĘTE UŻYCIE MIKROORGANIZMÓW
+GENETYCZNIE ZMODYFIKOWANYCH (GMM) ZALICZONYCH DO II KATEGORII
+Nr wniosku*)
+
+1. Informacje o wnioskodawcy planowanego zamkniętego użycia GMM
+
+1.1 Imię i nazwisko oraz adres i miejsce zamieszkania albo
+
+nazwa oraz adres i siedziba wnioskodawcy, a w przypadku
+gdy wnioskodawcą jest osoba fizyczna prowadząca
+działalność gospodarczą, zamiast adresu i miejsca
+
+zamieszkania tej osoby – adres i miejsce wykonywania
+działalności, jeżeli są inne niż adres i miejsce
+zamieszkania tej osoby
+
+1.2 Imię i nazwisko osoby, która będzie kierować zamkniętym
+użyciem GMM
+
+1.3 Kwalifikacje zawodowe osoby, która będzie kierować
+zamkniętym użyciem GMM
+
+2. Informacje o komisjach do spraw bezpieczeństwa biologicznego oraz o osobie
+odpowiedzialnej za bezpieczeństwo zamkniętego użycia GMM
+2.1 Informacje o komisjach do spraw bezpieczeństwa
+biologicznego, które mogą zostać powołane
+
+2.2 Imię i nazwisko osoby odpowiedzialnej za bezpieczeństwo
+
+zamkniętego użycia GMM
+
+2.3 Kwalifikacje zawodowe osoby odpowiedzialnej za
+bezpieczeństwo zamkniętego użycia GMM
+
+Wypełnia urząd.
+
+Dziennik Ustaw
+
+– 14 –
+
+Poz. 1173
+
+Cel prac zamkniętego użycia GMM
+3.1.1 temat
+3.1.2 krótki opis prac (maksymalnie 10 zdań)
+4. Charakterystyka typu GMM
+
+3. Opis planowanych prac z wykorzystaniem GMM
+
+A. CHARAKTERYSTYKA BIORCY
+
+Nazwa taksonomiczna (łacińska i polska – jeżeli istnieje)
+
+Inne nazwy (w szczególności nazwa: rodzaju, szczepu,
+
+linii)
+
+Cechy fenotypowe i genetyczne
+
+Stabilność genetyczna i fenotypowa
+
+Opis technik identyfikacji i detekcji: ich czułość,
+
+wiarygodność i specyficzność (maksymalnie 10 zdań)
+
+Opis wcześniejszych modyfikacji genetycznych
+
+Klasyfikacja zagrożenia stosownie do istniejących norm dotyczących ochrony zdrowia
+ludzi lub ochrony środowiska
+
+szczep stosowany w produkcji przemysłowej lub w
+
+4.7.1
+
+badaniach naukowych
+
+4.7.2
+
+kategoria zagrożenia
+
+Patogenność
+
+4.8.1
+
+patogenność, infekcyjność, toksyczność, alergenność,
+wektory patogenności, możliwe wektory, wpływ na
+
+organizmy nieobjęte celowym oddziaływaniem GMM,
+
+możliwość aktywacji wirusów utajonych (prowirusów),
+zdolność do kolonizacji innych organizmów
+
+4.8.2
+
+wykonywane lub możliwe testy oznaczania stopnia
+
+patogenności
+
+Oporność na antybiotyki i możliwość wykorzystania
+tych antybiotyków w leczeniu ludzi i zwierząt oraz w
+profilaktyce
+
+Dziennik Ustaw
+
+4.10
+
+– 15 –
+
+Poz. 1173
+
+Charakterystyka wewnętrznych (natywnych) wektorów
+
+4.10.1 sekwencja (odnośnik do pozycji bibliograficznej
+
+zawierającej opis sekwencji, jeżeli jest dostępny)
+4.10.2 częstość uruchamiania wektora
+4.10.3 swoistość
+4.10.4 obecność genów oporności
+4.11
+
+Opis naturalnego środowiska organizmu
+
+4.12
+
+Informacja o sposobie rozmnażania i ewentualnym
+cyklu infekcyjnym
+
+Informacje dotyczące zdolności do samodzielnego
+
+4.13
+
+utrzymania się w środowisku
+4.14
+
+Możliwość przenoszenia materiału genetycznego, w
+szczególności przez koniugację, krzyżowanie,
+rozsiewanie
+
+B. CHARAKTERYSTYKA DAWCY
+Nazwa taksonomiczna (łacińska i polska – jeżeli
+
+4.15
+
+istnieje)
+
+4.16
+
+Inne nazwy (w szczególności nazwa: rodzaju, szczepu,
+linii)
+
+4.17
+
+Stopień pokrewieństwa pomiędzy dawcą i biorcą
+
+4.18
+
+Patogenność
+
+4.18.1 patogenność, infekcyjność, toksyczność, alergenność,
+wektory patogenów, inne wektory, wpływ na
+organizmy nieobjęte celowym oddziaływaniem GMM,
+możliwość aktywacji wirusów utajonych (prowirusów),
+zdolność do kolonizacji innych organizmów
+4.18.2 wykonywane lub możliwe testy oznaczania stopnia
+
+patogenności
+
+4.19
+
+Oporność na antybiotyki i możliwość wykorzystania
+tych antybiotyków w leczeniu ludzi i zwierząt oraz w
+profilaktyce
+
+Dziennik Ustaw
+
+– 16 –
+
+Poz. 1173
+
+Opis naturalnego środowiska organizmu
+
+4.21
+
+Informacja o sposobie rozmnażania i ewentualnym
+cyklu infekcyjnym
+
+4.22
+
+Informacje dotyczące zdolności do samodzielnego
+utrzymania się w środowisku
+
+4.23
+
+Możliwość przenoszenia materiału genetycznego, w
+szczególności przez koniugację, krzyżowanie,
+rozsiewanie
+
+Pochodzenie subkomórkowe rekombinowanego DNA i
+sposób jego otrzymania
+
+4.25
+
+4.24
+
+4.20
+
+Włączane sekwencje nukleotydowe (insert)
+
+4.25.1 sekwencje kodujące, markery fenotypowe, rodzaj i
+właściwości produktów
+
+4.25.2 sekwencje niekodujące i sekwencyjne sygnały
+
+regulacyjne, ich rodzaj, funkcje i specyficzność,
+szczególnie wpływ na ekspresję i mobilizację
+
+4.25.3 informacja na temat, do jakiego stopnia insert jest
+ograniczony do żądanej funkcji
+
+4.26
+
+Kategoria zagrożenia
+
+C. CHARAKTERYSTYKA WEKTORA
+
+4.28
+
+Nazwa i szczegółowy opis
+
+4.28.1 odnośnik do pozycji bibliograficznej zawierającej opis
+konstrukcji wektora (jeżeli jest dostępny)
+
+4.28.2 jeżeli użyty wektor nie jest opisany lub jest
+
+zmodyfikowany w stosunku do konstruktu wyjściowego
+– wektor należy opisać szczegółowo, w tym wszystkie
+
+jego modyfikacje i ich przewidywane skutki
+
+4.29
+
+Fenotyp (w tym oporność na antybiotyki)
+
+4.30
+
+Częstość mobilizacji wbudowanego wektora lub
+zdolność jego przenoszenia i metody ich badania
+
+Dziennik Ustaw
+
+4.31
+
+– 17 –
+
+Poz. 1173
+
+Informacje o tym, w jakim stopniu wektor jest
+
+ograniczony do DNA wymaganego do spełnienia
+
+planowanych funkcji i jaka część wektora pozostaje w
+4.32
+
+Kategoria zagrożenia
+
+D. CECHY IDENTYFIKUJĄCE GMM
+4.34
+
+Nazwa taksonomiczna mikroorganizmu genetycznie
+
+zmodyfikowanego (łacińska i polska – jeżeli istnieje)
+Informacje związane z modyfikacjami genetycznymi
+
+4.35.1
+
+metody używane do modyfikacji genetycznej
+
+4.35
+
+(konstrukcja i wprowadzenie insertu lub insertów do
+biorcy lub usunięcie sekwencji)
+4.35.2
+
+lokalizacja wewnątrzkomórkowa zmienionej
+(wstawionej lub usuniętej) części kwasu
+
+nukleinowego, ze szczególnym odniesieniem do
+
+jakiejkolwiek znanej szkodliwej sekwencji
+4.35.3
+
+wielkość usuniętego fragmentu i jego funkcje
+
+4.36
+
+Informacje o uzyskanym GMM
+
+4.36.1
+
+źródło i funkcje kwasu nukleinowego
+
+wykorzystywanego do modyfikacji genetycznej
+
+4.36.2
+
+opis zmienionych cech genetycznych i fenotypowych
+
+4.36.3
+
+struktura i liczba kopii każdego wektora lub dodanego
+
+kwasu nukleinowego w GMM
+
+4.36.4
+
+stabilność genetyczna i fenotypowa
+
+4.36.5
+
+charakterystyka i poziom ekspresji nowego materiału
+
+genetycznego, metody i czułość pomiaru
+
+4.36.6
+
+funkcje nowego białka
+
+4.36.7
+
+techniki identyfikacji i detekcji wprowadzonej
+
+sekwencji, wektorów i białka będącego produktem
+
+Dziennik Ustaw
+
+– 18 –
+
+Poz. 1173
+
+wiarygodność
+4.36.8
+
+zmiany zdolności rozmnażania, rozsiewania i
+
+wprowadzonego genu, ich czułość, swoistość i
+
+przetrwania GMM w porównaniu do organizmu
+biorcy
+4.36.9
+
+przewaga selekcyjna w przypadku niekontrolowanego
+uwolnienia do środowiska
+
+4.37
+
+Wcześniejsze zamknięte użycie GMM
+
+4.37.1
+
+termin i skala operacji (dane o objętości
+
+wykorzystywanych kultur GMM, czas rozpoczęcia i
+okres prowadzenia zamkniętego użycia GMM)
+4.37.2
+
+negatywne skutki dla zdrowia człowieka lub dla
+środowiska
+
+4.38
+
+Aspekty zdrowotne
+
+4.38.1
+
+właściwości toksyczne lub alergiczne GMM lub
+produktów ich metabolizmu
+
+produkty stwarzające zagrożenie
+
+4.38.3
+
+porównanie GMM z dawcą, biorcą lub organizmem
+
+4.38.2
+
+rodzicielskim (jeżeli występuje), w odniesieniu do
+patogenności
+
+4.38.4
+
+zdolność do kolonizacji
+
+4.38.5
+
+wywołane dolegliwości i mechanizm patogenności,
+
+włączając inwazyjność i zjadliwość
+zakaźność
+
+4.38.7
+
+dawka infekcyjna
+
+4.38.8
+
+zakres gospodarzy i możliwość ich zmiany
+
+4.38.6
+
+4.38.9
+
+możliwość przeżycia poza organizmem gospodarza
+
+4.38.10 oporność na antybiotyki (antybiogram)
+4.38.11 możliwość leczenia
+
+Dziennik Ustaw
+
+– 19 –
+
+Poz. 1173
+
+Typ działania
+
+4.39.1
+
+4.39.2
+
+badania
+naukowe
+(podstawowe,
+stosowane,
+przemysłowe) lub prace rozwojowe (opis –
+maksymalnie 10 zdań)
+produkcja (opis – maksymalnie 10 zdań)
+
+4.40
+
+Rozmiar działania
+
+4.40.1
+
+dane o objętości kultur GMM wykorzystywanych
+
+4.40.2
+
+przewidywany okres prowadzenia działania
+
+4.41
+
+Prawdopodobieństwo
+
+powstawania
+
+skażonych ścieków
+
+podczas zamkniętego użycia GMM
+
+4.39
+
+aerozoli
+
+Informacje
+wprowadzonych
+środkach
+bezpieczeństwa, które będą stosowane podczas
+zamkniętego użycia GMM
+
+Informacje o rodzaju i postaci odpadów powstających
+podczas zamkniętego użycia GMM oraz o sposobie
+postępowania z tymi odpadami, w tym miejscu ich
+przeznaczenia
+
+7. Opis pomieszczeń zakładu inżynierii genetycznej, w tym urządzeń, które będą
+wykorzystywane podczas zamkniętego użycia GMM
+Pomieszczenia (z numerami)
+Urządzenia
+
+Data wydania zezwolenia na prowadzenie zakładu
+inżynierii genetycznej, w którym ma być prowadzone
+zamknięte użycie GMM
+
+…………………………..
+(podpis wnioskodawcy)
+
+………………………..
+(miejscowość, data)
+
+Dziennik Ustaw
+
+– 20 –
+
+Poz. 1173
+
+Załączniki do wniosku:
+
+1) ocena zagrożenia;
+2) kopie wewnętrznych regulaminów bezpieczeństwa dla osób biorących udział w zamkniętym
+użyciu, ze szczególnym uwzględnieniem środków bezpieczeństwa, które powinny być
+zastosowane w przypadku awarii;
+3) kopie oświadczeń osób biorących udział w zamkniętym użyciu GMM o zapoznaniu się z
+treścią regulaminów bezpieczeństwa, o których mowa w pkt 2;
+4) szczegółowe informacje o sposobach przeciwdziałania skutkom awarii, w tym o środkach
+alarmowych.
+
+Dziennik Ustaw
+
+– 21 –
+
+Poz. 1173
+Załącznik nr 5
+
+WZÓR
+WZÓR
+
+Załącznik nr 5
+
+WNIOSEK O WYDANIE ZGODY NA ZAMKNIĘTE UŻYCIE MIKROORGANIZMÓW
+GENETYCZNIE ZMODYFIKOWANYCH (GMM) ZALICZONYCH DO III i IV
+KATEGORII*)
+
+Nr wniosku**)
+
+1. Informacje o wnioskodawcy planowanego zamkniętego użycia GMM
+1.1 Imię i nazwisko oraz adres i miejsce zamieszkania albo
+
+nazwa oraz adres i siedziba wnioskodawcy, a w przypadku
+gdy wnioskodawcą jest osoba fizyczna prowadząca
+działalność gospodarczą, zamiast adresu i miejsca
+
+zamieszkania tej osoby – adres i miejsce wykonywania
+działalności, jeżeli są inne niż adres i miejsce
+
+zamieszkania tej osoby
+
+1.2 Imię i nazwisko osoby, która będzie kierować zamkniętym
+użyciem GMM
+
+1.3 Kwalifikacje zawodowe osoby, która będzie kierować
+zamkniętym użyciem GMM
+
+2. Informacje o komisjach do spraw bezpieczeństwa biologicznego oraz o osobie
+odpowiedzialnej za bezpieczeństwo zamkniętego użycia GMM
+2.1 Informacje o komisjach do spraw bezpieczeństwa
+biologicznego, które mogą zostać powołane
+
+2.2 Imię i nazwisko osoby odpowiedzialnej za bezpieczeństwo
+
+zamkniętego użycia GMM
+
+2.3 Kwalifikacje zawodowe osoby odpowiedzialnej za
+
+bezpieczeństwo zamkniętego użycia GMM
+
+Niepotrzebne skreślić.
+Wypełnia urząd.
+
+Dziennik Ustaw
+
+– 22 –
+
+Poz. 1173
+
+Cel prac zamkniętego użycia GMM
+3.1.1 temat
+3.1.2 krótki opis prac (maksymalnie 10 zdań)
+4. Charakterystyka typu GMM
+
+3. Opis planowanych prac z wykorzystaniem GMM
+
+A. CHARAKTERYSTYKA BIORCY
+
+Nazwa taksonomiczna (łacińska i polska – jeżeli istnieje)
+
+Inne nazwy (w szczególności nazwa: rodzaju, szczepu,
+
+linii)
+
+Cechy fenotypowe i genetyczne
+
+Stabilność genetyczna i fenotypowa
+
+Opis technik identyfikacji i detekcji: ich czułość,
+
+wiarygodność i specyficzność (maksymalnie 10 zdań)
+
+Opis wcześniejszych modyfikacji genetycznych
+
+Klasyfikacja zagrożenia stosownie do istniejących norm dotyczących ochrony zdrowia
+
+ludzi lub ochrony środowiska
+4.7.1
+
+szczep stosowany w produkcji przemysłowej lub w
+badaniach naukowych
+
+4.7.2
+
+kategoria zagrożenia
+
+Patogenność
+
+4.8.1
+
+patogenność, infekcyjność, toksyczność, alergenność,
+wektory patogenności, możliwe wektory, wpływ na
+
+organizmy nieobjęte celowym oddziaływaniem GMM,
+
+możliwość aktywacji wirusów utajonych (prowirusów),
+zdolność do kolonizacji innych organizmów
+
+4.8.2
+
+wykonywane lub możliwe testy oznaczania stopnia
+
+patogenności
+
+Oporność na antybiotyki i możliwość wykorzystania
+tych antybiotyków w leczeniu ludzi i zwierząt oraz w
+profilaktyce
+
+Dziennik Ustaw
+
+4.10
+
+– 23 –
+
+Poz. 1173
+
+Charakterystyka wewnętrznych (natywnych) wektorów
+
+4.10.1 sekwencja (odnośnik do pozycji bibliograficznej
+
+zawierającej opis sekwencji, jeżeli jest dostępny)
+4.10.2 częstość uruchamiania wektora
+4.10.3 swoistość
+4.10.4 obecność genów oporności
+4.11
+
+Opis naturalnego środowiska organizmu
+
+4.12
+
+Informacja o sposobie rozmnażania i ewentualnym
+cyklu infekcyjnym
+
+Informacje dotyczące zdolności do samodzielnego
+
+4.13
+
+utrzymania się w środowisku
+4.14
+
+Możliwość przenoszenia materiału genetycznego, w
+szczególności przez koniugację, krzyżowanie,
+rozsiewanie
+
+B. CHARAKTERYSTYKA DAWCY
+Nazwa taksonomiczna (łacińska i polska – jeżeli
+
+4.15
+
+istnieje)
+
+4.16
+
+Inne nazwy (w szczególności nazwa: rodzaju, szczepu,
+linii)
+
+4.17
+
+Stopień pokrewieństwa pomiędzy dawcą i biorcą
+
+4.18
+
+Patogenność
+
+4.18.1 patogenność, infekcyjność, toksyczność, alergenność,
+wektory patogenów, inne wektory, wpływ na
+organizmy nieobjęte celowym oddziaływaniem GMM,
+możliwość aktywacji wirusów utajonych (prowirusów),
+zdolność do kolonizacji innych organizmów
+4.18.2 wykonywane lub możliwe testy oznaczania stopnia
+
+patogenności
+
+4.19
+
+Oporność na antybiotyki i możliwość wykorzystania
+tych antybiotyków w leczeniu ludzi i zwierząt oraz w
+profilaktyce
+
+Dziennik Ustaw
+
+– 24 –
+
+Poz. 1173
+
+Opis naturalnego środowiska organizmu
+
+4.21
+
+Informacja o sposobie rozmnażania i ewentualnym
+cyklu infekcyjnym
+
+4.22
+
+Informacje dotyczące zdolności do samodzielnego
+utrzymania się w środowisku
+
+4.23
+
+Możliwość przenoszenia materiału genetycznego, w
+szczególności przez koniugację, krzyżowanie,
+rozsiewanie
+
+Pochodzenie subkomórkowe rekombinowanego DNA i
+sposób jego otrzymania
+
+4.25
+
+4.24
+
+4.20
+
+Włączane sekwencje nukleotydowe (insert)
+
+4.25.1 sekwencje kodujące, markery fenotypowe, rodzaj i
+właściwości produktów
+
+4.25.2 sekwencje niekodujące i sekwencyjne sygnały
+
+regulacyjne, ich rodzaj, funkcje i specyficzność,
+szczególnie wpływ na ekspresję i mobilizację
+
+4.25.3 informacja na temat, do jakiego stopnia insert jest
+ograniczony do żądanej funkcji
+
+4.26
+
+Kategoria zagrożenia
+
+C. CHARAKTERYSTYKA WEKTORA
+
+4.28
+
+Nazwa i szczegółowy opis
+
+4.28.1 odnośnik do pozycji bibliograficznej zawierającej opis
+konstrukcji wektora (jeżeli jest dostępny)
+
+4.28.2 jeżeli użyty wektor nie jest opisany lub jest
+zmodyfikowany w stosunku do konstruktu
+
+wyjściowego – wektor należy opisać szczegółowo, w
+
+tym wszystkie jego modyfikacje i ich przewidywane
+skutki
+
+4.29
+
+Fenotyp (w tym oporność na antybiotyki)
+
+Dziennik Ustaw
+
+4.30
+
+– 25 –
+
+Poz. 1173
+
+Częstość mobilizacji wbudowanego wektora lub
+
+4.31
+
+Informacje o tym, w jakim stopniu wektor jest
+
+zdolność jego przenoszenia i metody ich badania
+
+ograniczony do DNA wymaganego do spełnienia
+
+planowanych funkcji i jaka część wektora pozostaje w
+4.32
+
+Kategoria zagrożenia
+
+D. CECHY IDENTYFIKUJĄCE GMM
+Nazwa taksonomiczna mikroorganizmu genetycznie
+
+4.34
+
+zmodyfikowanego (łacińska i polska – jeżeli istnieje)
+4.35
+
+Informacje związane z modyfikacjami genetycznymi
+
+4.35.1
+
+metody używane do modyfikacji genetycznej
+
+(konstrukcja i wprowadzenie insertu lub insertów do
+biorcy lub usunięcie sekwencji)
+4.35.2
+
+lokalizacja wewnątrzkomórkowa zmienionej
+
+(wstawionej lub usuniętej) części kwasu
+
+nukleinowego, ze szczególnym odniesieniem do
+jakiejkolwiek znanej szkodliwej sekwencji
+
+4.35.3
+
+wielkość usuniętego fragmentu i jego funkcje
+
+4.36
+
+Informacje o uzyskanym GMM
+
+4.36.1
+
+źródło i funkcje kwasu nukleinowego
+
+wykorzystywanego do modyfikacji genetycznej
+
+4.36.2
+
+opis zmienionych cech genetycznych i fenotypowych
+
+4.36.3
+
+struktura i liczba kopii każdego wektora lub dodanego
+
+kwasu nukleinowego w GMM
+
+stabilność genetyczna i fenotypowa
+
+4.36.5
+
+charakterystyka i poziom ekspresji nowego materiału
+
+4.36.4
+
+genetycznego, metody i czułość pomiaru
+
+4.36.6
+
+funkcje nowego białka
+
+Dziennik Ustaw
+
+4.36.7
+
+– 26 –
+
+Poz. 1173
+
+techniki identyfikacji i detekcji wprowadzonej
+
+sekwencji, wektorów i białka będącego produktem
+wprowadzonego genu, ich czułość, swoistość i
+wiarygodność
+4.36.8
+
+zmiany zdolności rozmnażania, rozsiewania i
+
+przetrwania GMM w porównaniu do organizmu
+biorcy
+4.36.9
+
+przewaga selekcyjna w przypadku niekontrolowanego
+uwolnienia do środowiska
+Wcześniejsze zamknięte użycie GMM
+
+4.37.1
+
+termin i skala operacji (dane o objętości
+
+4.37
+
+wykorzystywanych kultur GMM, czas rozpoczęcia i
+okres prowadzenia zamkniętego użycia GMM)
+4.37.2
+
+negatywne skutki dla zdrowia człowieka lub dla
+środowiska
+Aspekty zdrowotne
+
+4.38.1
+
+właściwości toksyczne lub alergiczne GMM lub
+
+4.38
+
+produktów ich metabolizmu
+
+4.38.2
+
+produkty stwarzające zagrożenie
+
+4.38.3
+
+porównanie GMM z dawcą, biorcą lub organizmem
+
+rodzicielskim (jeżeli występuje), w odniesieniu do
+patogenności
+
+4.38.4
+
+zdolność do kolonizacji
+
+4.38.5
+
+wywołane dolegliwości i mechanizm patogenności,
+
+włączając inwazyjność i zjadliwość
+zakaźność
+
+4.38.7
+
+dawka infekcyjna
+
+4.38.8
+
+zakres gospodarzy i możliwość ich zmiany
+
+4.38.9
+
+możliwość przeżycia poza organizmem gospodarza
+
+4.38.6
+
+4.38.10 oporność na antybiotyki (antybiogram)
+
+Dziennik Ustaw
+
+– 27 –
+
+Poz. 1173
+
+4.38.11 możliwość leczenia
+Typ działania
+
+4.39.1
+
+4.39.2
+
+badania
+naukowe
+(podstawowe,
+stosowane,
+przemysłowe) lub prace rozwojowe (opis –
+maksymalnie 10 zdań)
+produkcja (opis – maksymalnie 10 zdań)
+
+4.40
+
+Rozmiar działania
+
+4.40.1
+
+dane o objętości kultur GMM wykorzystywanych
+podczas zamkniętego użycia GMM
+
+4.40.2
+
+przewidywany okres prowadzenia działania
+
+4.41
+
+Prawdopodobieństwo
+
+aerozoli
+
+skażonych ścieków
+
+powstawania
+
+4.39
+
+Informacje
+wprowadzonych
+środkach
+bezpieczeństwa, które będą stosowane podczas
+zamkniętego użycia GMM
+
+Określenie rodzajów środków, które należy podjąć w
+przypadku awarii
+
+Informacje o rodzaju i postaci odpadów powstających
+podczas zamkniętego użycia GMM oraz o sposobie
+postępowania z tymi odpadami, w tym miejscu ich
+przeznaczenia
+
+8. Opis pomieszczeń zakładu inżynierii genetycznej, w tym urządzeń, które będą
+wykorzystywane podczas zamkniętego użycia GMM
+Pomieszczenia (z numerami)
+Urządzenia
+Data wydania zezwolenia na prowadzenie zakładu
+inżynierii genetycznej, w którym ma być prowadzone
+zamknięte użycie GMM
+
+……………………………..
+(podpis wnioskodawcy)
+
+………………………..
+(miejscowość, data)
+
+Dziennik Ustaw
+
+– 28 –
+
+Poz. 1173
+
+Załączniki do wniosku:
+1) ocena zagrożenia,
+2) kopie wewnętrznych regulaminów bezpieczeństwa dla osób biorących udział w zamkniętym
+użyciu GMM, ze szczególnym uwzględnieniem środków bezpieczeństwa, które powinny być
+zastosowane w przypadku awarii,
+3) kopie oświadczeń osób biorących udział w zamkniętym użyciu GMM o zapoznaniu się z
+treścią regulaminów bezpieczeństwa, o których mowa w pkt 2,
+4) szczegółowe informacje o sposobach przeciwdziałania skutkom awarii, w tym o środkach
+alarmowych,
+5) plan postępowania na wypadek awarii.

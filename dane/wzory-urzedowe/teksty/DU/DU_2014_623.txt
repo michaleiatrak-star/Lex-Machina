@@ -1,0 +1,284 @@
+ŹRÓDŁO: Dz.U. 2014 poz. 623 (ELI DU/2014/623) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2014/623/text.pdf
+SHA-256 PDF: 025b5a6aded016a18e6b7caffe5135ffad22e6b96955c7d22b8a17f41aae4109
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2014/623; wzory_urzedowe.py sprawdz --online)
+
+Dokument podpisany
+przez Jarosław Deminet;
+
+DZIENNIK USTAW
+
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 16 maja 2014 r.
+Poz. 623
+
+ROZPORZĄDZENIE
+PREZESA RADY MINISTRÓW
+
+z dnia 8 maja 2014 r.
+
+w sprawie wzoru zgłoszenia zamiaru dokonania przywozu lub transferu wewnątrzunijnego produktów
+podwójnego zastosowania wykorzystywanych w telekomunikacji lub do ochrony informacji1)
+Na podstawie art. 21c ust. 9 ustawy z dnia 29 listopada 2000 r. o obrocie z zagranicą towarami, technologiami i usługami o znaczeniu strategicznym dla bezpieczeństwa państwa, a także dla utrzymania międzynarodowego pokoju i bezpieczeństwa (Dz. U. z 2013 r. poz. 194) zarządza się, co następuje:
+§ 1. 1. Rozporządzenie określa wzór zgłoszenia zamiaru dokonania przywozu lub transferu wewnątrzunijnego produktów podwójnego zastosowania wykorzystywanych w telekomunikacji lub do ochrony informacji.
+
+2. Wzór zgłoszenia, o którym mowa w ust. 1, określa załącznik do rozporządzenia.
+
+§ 2. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.2)
+
+Prezes Rady Ministrów: D. Tusk
+
+Przepisy niniejszego rozporządzenia wdrażają, w zakresie swojej regulacji, postanowienia dyrektywy Parlamentu Europejskiego
+i Rady 2009/43/WE z dnia 6 maja 2009 r. w sprawie uproszczenia warunków transferów produktów związanych z obronnością
+we Wspólnocie (Dz. Urz. UE L 146 z 10.06.2009, str. 1), rozporządzenia Rady (WE) nr 428/2009/WE z dnia 5 maja 2009 r. ustanawiającego wspólnotowy system kontroli wywozu, transferu, pośrednictwa i tranzytu w odniesieniu do produktów podwójnego zastosowania (Dz. Urz. UE L 134 z 29.05.2009, z późn. zm.) oraz Wspólnego Stanowiska Rady 2008/44/WPZiB z dnia 8 grudnia 2008 r.
+określającego wspólne zasady kontroli wywozu technologii wojskowych i sprzętu wojskowego (Dz. Urz. UE L 235 z 13.12.2008).
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Prezesa Rady Ministrów z dnia 15 września 2004 r. w sprawie wzoru
+zgłoszenia zamiaru dokonania importu towaru podwójnego zastosowania (Dz. U. Nr 208, poz. 2119), które utraciło moc na podstawie art. 11 ustawy z dnia 25 maja 2012 r. o zmianie ustawy o obrocie z zagranicą towarami, technologiami i usługami o znaczeniu
+strategicznym dla bezpieczeństwa państwa, a także dla utrzymania międzynarodowego pokoju i bezpieczeństwa oraz niektórych
+innych ustaw (Dz. U. poz. 707).
+
+WWZÓR
+Szef Agencji Bezpieczeństwa Wewnętrznego
+ul. Rakowiecka 2a, 00-993 Warszawa
+http://www.abw.gov.pl
+faks: 22 58 58 765
+Data złożenia zgłoszenia:
+
+Numer zgłoszenia:
+(wypełnia ABW)
+
+(wypełnia ABW)
+
+Załącznik
+Poz. 623
+do rozporządzenia
+Prezesa Rady Ministrów
+Załącznik do rozporządzenia Prezesa Rady Ministrów
+dnia
+z dnia 8 zmaja
+2014 r. (poz. 623)
+(poz. ...)
+
+Dziennik Ustaw
+
+ZGŁOSZENIE
+ZAMIARU DOKONANIA PRZYWOZU LUB TRANSFERU WEWNĄTRZUNIJNEGO
+PRODUKTÓW PODWÓJNEGO ZASTOSOWANIA
+WYKORZYSTYWANYCH W TELEKOMUNIKACJI LUB DO OCHRONY INFORMACJI
+
+Instrukcja
+1. Zgłoszenie należy wypełnić pismem drukowanym lub maszynowym.
+2. Należy zakreślić właściwe kwadraty.
+3. Nie należy stosować skrótów.
+4. W przypadku przywozu lub transferu wewnątrzunijnego na terytorium Rzeczypospolitej Polskiej towarów
+i technologii związanych z ochroną informacji niejawnych należy dołączyć do zgłoszenia kopię koncesji na
+wykonywanie działalności w zakresie obrotu towarami i technologiami o przeznaczeniu wojskowym lub
+policyjnym, o której mowa w ustawie z dnia 22 czerwca 2001 r. o wykonywaniu działalności gospodarczej
+w zakresie wytwarzania i obrotu materiałami wybuchowymi, bronią, amunicją oraz wyrobami i technologią
+o przeznaczeniu wojskowym lub policyjnym (Dz. U. z 2012 r. poz. 1017, z późn. zm.), o ile jest wymagana.
+
+Podmiot zgłaszający
+
+Imię i nazwisko/nazwa (firma)
+
+REGON
+
+Miejscowość/kod
+
+Nr w rejestrze
+przedsiębiorców
+
+Ulica/numer
+
+Nr telefonu/nr faksu
+
+Rodzaj i zakres
+wykonywanej przez
+podmiot zgłaszający
+działalności gospodarczej
+
+Adres poczty
+elektronicznej
+
+Nr koncesji MSW
+
+Wniosek dotyczy
+produktu:
+
+Telekomunikacja
+
+Opis produktu
+
+Kod klasyfikujący produkt1)
+
+Wartość
+całkowita
+
+Poz. 623
+
+Ochrona informacji
+
+Dziennik Ustaw
+
+Ilość
+
+Waluta
+
+Sposób wykorzystania produktu podwójnego zastosowania przez końcowego użytkownika
+
+Czy produkt będzie wykorzystywany do
+przetwarzania informacji niejawnych2)?
+
+(Wypełnić w razie zakreślenia „tak” w rubryce powyżej)
+
+Czy produkt zostanie poddany certyfikacji, o której
+mowa w art. 50 ustawy z dnia 5 sierpnia 2010 r.
+o ochronie informacji niejawnych (Dz. U. Nr 182,
+poz. 1228)?
+
+Produkt będzie wykorzystywany na potrzeby (zaznaczyć odpowiedni sektor działalności):
+Bankowości
+
+Telekomunikacji
+
+Innych usług finansowych
+
+Administracji publicznej
+
+Handlu
+
+Innych działów
+gospodarki
+(wskazać jakich)
+
+Podmiot
+uprawniony
+do odbioru
+produktu
+podwójnego
+zastosowania
+
+Nazwa (firma)
+
+Nr koncesji MSW
+
+imię i nazwisko
+Ulica/numer
+
+Miejscowość
+
+Państwo
+
+Nr telefonu
+
+REGON
+Nr w rejestrze
+przedsiębiorców
+
+Nr faksu
+
+Adres poczty
+elektronicznej
+
+Wg kategorii 5 „Telekomunikacja i ochrona informacji” załącznika nr 1 do rozporządzenia Rady (WE)
+nr 428/2009 z dnia 5 maja 2009 r. ustanawiającego wspólnotowy system kontroli wywozu, transferu,
+pośrednictwa i tranzytu w odniesieniu do produktów podwójnego zastosowania (Dz. Urz. UE L 134, s. 1,
+Wgz kategorii
+5 „Telekomunikacja i ochrona informacji” załącznika nr 1 do rozporządzenia Rady (WE) nr 428/2009 z dnia 5 maja 2009 r.
+późn. zm.).
+ustanawiającego
+wspólnotowy
+kontroli
+wywozu,
+transferu,
+pośrednictwa
+i tranzytu
+w odniesieniu
+do produktów
+W rozumieniu
+art. 2 pktsystem
+5 ustawy
+z dnia
+5 sierpnia
+2010
+r. o ochronie
+informacji
+niejawnych
+(Dz. podwójnego
+U. Nr 182, zastosowania
+(Dz. Urz. UE L 134, s. 1, z późn. zm.).
+poz. 1228).
+W rozumieniu art. 2 pkt 5 ustawy z dnia 5 sierpnia 2010 r. o ochronie informacji niejawnych (Dz. U. Nr 182, poz. 1228).
+
+Dziennik Ustaw
+Końcowy
+użytkownik
+(wypełnić, jeśli
+dane są inne niż
+w pkt 6)
+
+Nazwa (firma)
+
+Nr koncesji MSW
+
+imię i nazwisko
+Ulica/numer
+
+REGON
+
+Miejscowość
+
+Państwo
+
+Nr w rejestrze
+przedsiębiorców
+
+Nr telefonu
+
+Producent
+
+Nazwa (firma)
+
+Ulica/numer
+
+Miejscowość
+
+Państwo
+
+Adres poczty
+elektronicznej
+
+Nr koncesji MSW
+
+REGON
+
+Nr w rejestrze
+przedsiębiorców
+
+Nr faksu
+
+Nr telefonu
+
+Nr faksu
+
+Poz. 623
+
+Adres poczty
+elektronicznej
+
+Kraj końcowego przeznaczenia
+
+Oświadczenie:
+Ja, niżej podpisany, oświadczam, że podejmę niezbędne działania, aby produkt, o którym mowa
+w zgłoszeniu, dotarł do końcowego użytkownika.
+
+Imię, nazwisko, stanowisko
+
+Pieczęć firmowa
+
+Dodatkowe informacje
+
+Podpis
+
+Data

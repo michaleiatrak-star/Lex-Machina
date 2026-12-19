@@ -1,0 +1,310 @@
+ŹRÓDŁO: Dz.U. 2024 poz. 1487 (ELI DU/2024/1487) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2024/1487/text.pdf
+SHA-256 PDF: e08d2ecbebf60f0b76367a6a60fbd4540bf7ad1fc5bfabe1dd8a389125c1f450
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2024/1487; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 7 października 2024 r.
+Poz. 1487
+ROZPORZĄDZENIE
+MINISTRA INFRASTRUKTURY 1)
+z dnia 25 września 2024 r.
+w sprawie wzorów legitymacji służbowych pracowników państwowej służby hydrologiczno-meteorologicznej
+oraz państwowej służby do spraw bezpieczeństwa budowli piętrzących
+Na podstawie art. 383 ust. 6 ustawy z dnia 20 lipca 2017 r. – Prawo wodne (Dz. U. z 2024 r. poz. 1087 i 1089) zarządza
+się, co następuje:
+§ 1. Wzór legitymacji służbowej pracownika:
+
+państwowej służby hydrologiczno-meteorologicznej – określa załącznik nr 1 do rozporządzenia;
+
+państwowej służby do spraw bezpieczeństwa budowli piętrzących – określa załącznik nr 2 do rozporządzenia.
+
+§ 2. Legitymacje służbowe pracowników państwowej służby hydrologiczno-meteorologicznej oraz państwowej służby
+do spraw bezpieczeństwa budowli piętrzących wydane przed dniem wejścia w życie rozporządzenia zachowują ważność.
+§ 3. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.2)
+Minister Infrastruktury: wz. A. Marchewka
+
+Minister Infrastruktury kieruje działem administracji rządowej – gospodarka wodna, na podstawie § 1 ust. 2 pkt 2 rozporządzenia
+Prezesa Rady Ministrów z dnia 18 grudnia 2023 r. w sprawie szczegółowego zakresu działania Ministra Infrastruktury (Dz. U.
+poz. 2725).
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Gospodarki Morskiej i Żeglugi Śródlądowej z dnia 27 czerwca 2019 r. w sprawie wzorów legitymacji służbowych pracowników państwowej służby hydrologiczno-meteorologicznej, państwowej
+służby do spraw bezpieczeństwa budowli piętrzących oraz państwowej służby hydrogeologicznej (Dz. U. poz. 1308), które traci moc
+z dniem wejścia w życie niniejszego rozporządzenia zgodnie z art. 75 ust. 3 ustawy z dnia 16 czerwca 2023 r. o zmianie ustawy –
+Prawo geologiczne i górnicze oraz niektórych innych ustaw (Dz. U. poz. 2029).
+
+Dziennik Ustaw
+
+Załączniki do rozporządzenia
+Poz. 1487
+Ministra Infrastruktury z dnia 25
+września
+2024 r. Ministra Infrastruktury
+Załączniki
+do rozporządzenia
+z (Dz.
+dnia 25U.
+września
+2024 r. (Dz. U. poz. 1487)
+poz.…………)
+
+Załącznik nr 1
+
+Załącznik nr 1
+WZÓR
+SŁUŻBOWEJ
+PRACOWNIKA
+PAŃSTWOWEJ
+SŁUŻBY
+WZÓRLEGITYMACJI
+LEGITYMACJI SŁUŻBOWEJ
+PRACOWNIKA
+PAŃSTWOWEJ
+SŁUŻBY
+HYDROLOGICZNO-METEOROLOGICZNEJ
+
+HYDROLOGICZNO-METEOROLOGICZNEJ
+Strona
+zewnętrzna
+Strona
+zewnętrzna
+
+Okaziciel niniejszej legitymacji, wykonując
+badania, pomiary, obserwacje oraz prace kontrolne
+na potrzeby realizacji przez służby państwowe
+zadań, o których mowa w art. 376 ustawy z dnia
+20 lipca 2017 r. – Prawo wodne (Dz. U. z 2024 r.
+poz. 1087 i 1089), a także prace związane
+z wykonywaniem, obsługą lub utrzymaniem
+urządzeń pomiarowych służb państwowych, jest
+uprawniony do:
+1) wstępu na grunt, do obiektów budowlanych,
+na wody powierzchniowe, dostępu do urządzeń
+wodnych
+zlokalizowanych
+terenie
+nieruchomości oraz dokonywania niezbędnych
+czynności związanych z wykonywanymi
+pracami;
+2) umieszczania
+gruntach,
+obiektach
+budowlanych oraz w wodach powierzchniowych
+urządzeń pomiarowych służb państwowych;
+3) usuwania drzew lub krzewów z obszaru strefy
+ochronnej oraz wykonywania niwelacji terenu.
+Podstawa prawna:
+art. 370 oraz art. 376 w związku z art. 383 ust. 1–4
+ustawy z dnia 20 lipca 2017 r. – Prawo wodne
+
+LEGITYMACJA SŁUŻBOWA
+INSTYTUT METEOROLOGII
+I GOSPODARKI WODNEJ
+– PAŃSTWOWY INSTYTUT
+BADAWCZY
+UL. PODLEŚNA 61
+01-673 WARSZAWA
+
+Strona
+wewnętrzna
+Strona
+wewnętrzna
+
+INSTYTUT METEOROLOGII
+I GOSPODARKI WODNEJ
+– PAŃSTWOWY INSTYTUT BADAWCZY
+Zdjęcie
+45 mm x 35 mm
+
+PAŃSTWOWA SŁUŻBA
+HYDROLOGICZNO-METEOROLOGICZNA
+
+LEGITYMACJA NR …../…...
+(pieczątka okrągła)
+………………………………..
+(podpis posiadacza legitymacji)
+
+……..………………….………..
+(nazwisko, imię)
+………………………………….
+(stanowisko służbowe)
+..…………………….………..…
+(data i miejsce wystawienia)
+
+Dziennik Ustaw
+
+Poz. 1487
+
+Opis:
+Legitymacja służbowa ma formę 4-stronicowego tekturowego dokumentu o wymiarach 105 x 74 mm, gramaturze 200, posiada kolor biały, tekst pisany jest czcionką w kolorze czarnym, styl czcionki – Times New Roman oraz miękką zalaminowaną okładkę.
+Strona zewnętrzna:
+
+Wymienione uprawnienia pracownika służby oraz wskazanie ich podstawy prawnej, pisane małymi literami, czcionką 8.
+
+Logo Instytutu Meteorologii i Gospodarki Wodnej – Państwowego Instytutu Badawczego w kolorze turkusowo-granatowym.
+
+Napis „LEGITYMACJA SŁUŻBOWA” pisany wielkimi literami, pogrubioną czcionką 12.
+
+Napis „INSTYTUT METEOROLOGII I GOSPODARKI WODNEJ – PAŃSTWOWY INSTYTUT BADAWCZY”
+pisany wielkimi literami, pogrubioną czcionką 10.
+
+Napis „UL. PODLEŚNA 61 01-673 WARSZAWA” pisany wielkimi literami, czcionką 10.
+
+Strona wewnętrzna:
+
+Miejsce na zdjęcie posiadacza legitymacji o wymiarach 45 mm x 35 mm.
+
+Napis „(pieczątka okrągła)” pisany małymi literami, czcionką 9.
+
+Miejsce na podpis posiadacza legitymacji.
+
+Napis „(podpis posiadacza legitymacji)” pisany małymi literami, czcionką 9.
+
+Napis „INSTYTUT METEOROLOGII I GOSPODARKI WODNEJ – PAŃSTWOWY INSTYTUT BADAWCZY”
+pisany wielkimi literami, pogrubioną czcionką 10.
+
+Napis „PAŃSTWOWA SŁUŻBA HYDROLOGICZNO-METEOROLOGICZNA” pisany wielkimi literami, pogrubioną czcionką 10.
+
+Napis „LEGITYMACJA NR ...../.......” pisany wielkimi literami, pogrubioną czcionką 12.
+
+Napis „(nazwisko, imię)” pisany małymi literami, czcionką 9.
+
+Napis „(stanowisko służbowe)” pisany małymi literami, czcionką 9.
+
+Napis „(data i miejsce wystawienia)” pisany małymi literami, czcionką 9.
+
+Dziennik Ustaw
+
+Poz. 1487
+Załącznik nrnr
+2 2
+Załącznik
+
+WZÓR
+LEGITYMACJI
+SŁUŻBOWEJ
+PRACOWNIKA
+PAŃSTWOWEJ
+SŁUŻBY
+WZÓR LEGITYMACJI
+SŁUŻBOWEJ
+PRACOWNIKA
+PAŃSTWOWEJ
+SŁUŻBY
+BEZPIECZEŃSTWA
+BUDOWLI
+PIĘTRZĄCYCH
+DOSPRAW
+SPRAW
+BEZPIECZEŃSTWA
+BUDOWLI
+PIĘTRZĄCYCH
+StronaStrona
+zewnętrzna
+zewnętrzna
+
+Okaziciel niniejszej legitymacji, wykonując
+badania, pomiary, obserwacje oraz prace kontrolne
+na potrzeby realizacji przez służby państwowe
+zadań, o których mowa w art. 377 ustawy z dnia
+20 lipca 2017 r. – Prawo wodne (Dz. U. z 2024 r.
+poz. 1087 i 1089), a także prace związane
+z wykonywaniem, obsługą lub utrzymaniem
+urządzeń pomiarowych służb państwowych, jest
+uprawniony do:
+1) wstępu na grunt, do obiektów budowlanych, na
+wody powierzchniowe, dostępu do urządzeń
+wodnych
+zlokalizowanych
+terenie
+nieruchomości oraz dokonywania niezbędnych
+czynności związanych z wykonywanymi pracami;
+2) umieszczania
+gruntach,
+obiektach
+budowlanych oraz w wodach powierzchniowych
+urządzeń pomiarowych służb państwowych;
+3) usuwania drzew lub krzewów z obszaru strefy
+ochronnej oraz wykonywania niwelacji terenu.
+Podstawa prawna:
+art. 370 oraz art. 377 w związku z art. 383 ust. 1–4
+ustawy z dnia 20 lipca 2017 r. – Prawo wodne
+
+LEGITYMACJA SŁUŻBOWA
+INSTYTUT METEOROLOGII
+I GOSPODARKI WODNEJ
+– PAŃSTWOWY INSTYTUT
+BADAWCZY
+UL. PODLEŚNA 61
+01-673 WARSZAWA
+
+StronaStrona
+wewnętrzna
+wewnętrzna
+
+INSTYTUT METEOROLOGII
+I GOSPODARKI WODNEJ
+– PAŃSTWOWY INSTYTUT
+Zdjęcie
+45 mm x 35 mm
+
+BADAWCZY
+PAŃSTWOWA SŁUŻBA DO SPRAW
+BEZPIECZEŃSTWA BUDOWLI
+PIĘTRZĄCYCH
+
+(pieczątka okrągła)
+…………………………………
+(podpis posiadacza legitymacji)
+
+LEGITYMACJA NR …../…...
+………..…………………………
+(nazwisko, imię)
+………………………………….
+(stanowisko służbowe)
+..…………………….………..…
+(data i miejsce wystawienia)
+
+Dziennik Ustaw
+
+Poz. 1487
+
+Opis:
+Legitymacja służbowa ma formę 4-stronicowego tekturowego dokumentu o wymiarach 105 x 74 mm, gramaturze 200, posiada kolor biały, tekst pisany jest czcionką w kolorze czarnym, styl czcionki – Times New Roman oraz miękką zalaminowaną okładkę.
+Strona zewnętrzna:
+
+Wymienione uprawnienia pracownika służby oraz wskazanie ich podstawy prawnej, pisane małymi literami, czcionką 8.
+
+Logo Instytutu Meteorologii Gospodarki Wodnej – Państwowego Instytutu Badawczego w kolorze turkusowo-granatowym.
+
+Napis „LEGITYMACJA SŁUŻBOWA” pisany wielkimi literami, pogrubioną czcionką 12.
+
+Napis „INSTYTUT METEOROLOGII I GOSPODARKI WODNEJ – PAŃSTWOWY INSTYTUT BADAWCZY”
+pisany wielkimi literami, pogrubioną czcionką 10.
+
+Napis „UL. PODLEŚNA 61 01-673 WARSZAWA” pisany wielkimi literami, czcionką 10.
+
+Strona wewnętrzna:
+
+Miejsce na zdjęcie posiadacza legitymacji o wymiarach 45 mm x 35 mm.
+
+Napis „(pieczątka okrągła)” pisany małymi literami, czcionką 9.
+
+Miejsce na podpis posiadacza legitymacji.
+
+Napis „(podpis posiadacza legitymacji)” pisany małymi literami, czcionką 9.
+
+Napis „INSTYTUT METEOROLOGII I GOSPODARKI WODNEJ – PAŃSTWOWY INSTYTUT BADAWCZY”
+pisany wielkimi literami, pogrubioną czcionką 10.
+
+Napis „PAŃSTWOWA SŁUŻBA DO SPRAW BEZPIECZEŃSTWA BUDOWLI PIĘTRZĄCYCH” pisany wielkimi
+literami, pogrubioną czcionką 10.
+
+Napis „LEGITYMACJA NR ...../.......” pisany wielkimi literami, pogrubioną czcionką 12.
+
+Napis „(nazwisko, imię)” pisany małymi literami, czcionką 9.
+
+Napis „(stanowisko służbowe)” pisany małymi literami, czcionką 9.
+
+10. 	 Napis „(data i miejsce wystawienia)” pisany małymi literami, czcionką 9.

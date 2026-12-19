@@ -1,0 +1,289 @@
+ŹRÓDŁO: Dz.U. 2016 poz. 1156 (ELI DU/2016/1156) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2016/1156/text.pdf
+SHA-256 PDF: 07b9213550e98e174aad5cedff771e68d6ff7fb9e257e16ae2350c1880ab8f24
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2016/1156; wzory_urzedowe.py sprawdz --online)
+
+Krzysztof Madej
+Data:
+2016.08.01
+
+DZIENNIK USTAW
+
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 1 sierpnia 2016 r.
+Poz. 1156
+
+ROZPORZĄDZENIE
+MINISTRA NAUKI I SZKOLNICTWA WYŻSZEGO 1)
+z dnia 18 lipca 2016 r.
+
+w sprawie wzoru oświadczenia o zamiarze świadczenia usługi transgranicznej
+na terytorium Rzeczypospolitej Polskiej2)
+
+Na podstawie art. 33 ust. 9 ustawy z dnia 22 grudnia 2015 r. o zasadach uznawania kwalifikacji zawodowych nabytych
+w państwach członkowskich Unii Europejskiej (Dz. U. z 2016 r. poz. 65) zarządza się, co następuje:
+§ 1. Określa się wzór oświadczenia o zamiarze świadczenia usługi transgranicznej na terytorium Rzeczypospolitej Polskiej, stanowiący załącznik do rozporządzenia.
+
+§ 2. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.
+
+Minister Nauki i Szkolnictwa Wyższego: J. Gowin
+
+Minister Nauki i Szkolnictwa Wyższego kieruje działem administracji rządowej – szkolnictwo wyższe, na podstawie § 1 ust. 2 pkt 2
+rozporządzenia Prezesa Rady Ministrów z dnia 17 listopada 2015 r. w sprawie szczegółowego zakresu działania Ministra Nauki
+i Szkolnictwa Wyższego (Dz. U. poz. 1896).
+Niniejsze rozporządzenie w zakresie swojej regulacji wdraża dyrektywę 2005/36/WE Parlamentu Europejskiego i Rady z dnia
+7 września 2005 r. w sprawie uznawania kwalifikacji zawodowych (Dz. Urz. UE L 255 z 30.09.2005, str. 22, Dz. Urz. UE C 3
+z 06.01.2006, str. 12, Dz. Urz. UE L 363 z 20.12.2006, str. 141, Dz. Urz. UE C 165 z 19.07.2007, str. 13 i 18, Dz. Urz. UE L 271
+z 16.10.2007, str. 18, Dz. Urz. UE L 320 z 06.12.2007, str. 3, Dz. Urz. UE L 93 z 04.04.2008, str. 28, Dz. Urz. UE L 205 z 01.08.2008,
+str. 10, Dz. Urz. UE L 311 z 21.11.2008, str. 1, Dz. Urz. UE L 93 z 07.04.2009, str. 11, Dz. Urz. UE L 59 z 04.03.2011, str. 4,
+Dz. Urz. UE L 112 z 24.04.2012, str. 21, Dz. Urz. UE L 180 z 12.07.2012, str. 9, Dz. Urz. UE L 158 z 10.06.2013, str. 368, Dz. Urz.
+UE L 354 z 28.12.2013, str. 132, Dz. Urz. UE L 305 z 24.10.2014, str. 115, Dz. Urz. UE L 177 z 08.07.2015, str. 60 oraz Dz. Urz.
+UE L 134 z 24.05.2016, str. 135).
+
+Dziennik Ustaw
+
+– 2 –
+
+Załącznik do rozporządzenia Ministra
+Nauki i Szkolnictwa Wyższego z dnia Poz. 1156
+18 lipca 2016 r. (poz. …)
+
+Załącznik do rozporządzenia Ministra Nauki i Szkolnictwa
+Wyższego z dnia 18 lipca 2016 r. (poz. 1156)
+
+Wzór
+
+WZÓR
+
+OŚWIADCZENIE
+
+o zamiarze świadczenia usługi transgranicznej na terytorium
+Rzeczypospolitej Polskiej1)
+
+I. Dane usługodawcy
+
+PANI
+
+Imię (imiona): ..............................................................................................................................
+Nazwisko: ....................................................................................................................................
+Nazwisko rodowe: .......................................................................................................................
+
+Obywatelstwo: .............................................................................................................................
+
+Data urodzenia: dzień .......................... miesiąc ................................ rok .................................
+
+Miejsce urodzenia: państwo ........................................ miejscowość .........................................
+Państwo usługodawcy: ................................................................................................................
+Nazwa
+
+zawodu
+
+regulowanego/działalności
+
+regulowanej
+
+wykonywanej
+
+państwie
+
+usługodawcy (w języku państwa usługodawcy i w języku polskim):
+......................................................................................................................................................
+
+Dane do kontaktu w państwie usługodawcy
+
+Adres: ..........................................................................................................................................
+......................................................................................................................................................
+
+Numer telefonu (z numerem kierunkowym państwa i miejscowości):
+......................................................................................................................................................
+
+Wypełnić czytelnie, drukowanymi literami, w języku polskim, jeśli nie wskazano inaczej.
+Zaznaczyć właściwe.
+
+Dziennik Ustaw
+
+– 3 –
+
+Poz. 1156
+
+Faks (z numerem kierunkowym państwa i miejscowości):
+
+......................................................................................................................................................
+
+E-mail: .........................................................................................................................................
+Dane do kontaktu w Rzeczypospolitej Polskiej3)
+
+Adres: ..........................................................................................................................................
+......................................................................................................................................................
+Numer telefonu (z numerem kierunkowym miejscowości):
+
+......................................................................................................................................................
+Faks (z numerem kierunkowym miejscowości):
+
+......................................................................................................................................................
+
+E-mail: .........................................................................................................................................
+
+II. Oświadczenie o zamiarze świadczenia usługi transgranicznej na terytorium
+
+Rzeczypospolitej Polskiej
+
+OŚWIADCZAM, ŻE W ROKU ............................... ZAMIERZAM ŚWIADCZYĆ USŁUGĘ
+TRANSGRANICZNĄ
+
+TERYTORIUM
+
+RZECZYPOSPOLITEJ
+
+POLSKIEJ
+
+W ZAWODZIE REGULOWANYM/DZIAŁALNOŚCI REGULOWANEJ
+
+......................................................................................................................................................
+(nazwa zawodu regulowanego/działalności regulowanej w Rzeczypospolitej Polskiej)
+
+OŚWIADCZENIE SKŁADAM:2)
+PO RAZ PIERWSZY
+PONOWNIE
+
+Wpisać w przypadku, gdy jest możliwe podanie danych do kontaktu na terytorium Rzeczypospolitej Polskiej.
+
+Dziennik Ustaw
+
+– 4 –
+
+Poz. 1156
+
+OŚWIADCZAM,
+
+ODNIESIENIU
+
+STANU
+
+POTWIERDZONEGO
+
+DOKUMENTAMI DOŁĄCZONYMI DO POPRZEDNIEGO OŚWIADCZENIA Z DNIA
+ZASZŁA
+NIE ZASZŁA
+
+.......................................................4)
+
+ISTOTNA ZMIANA STANU POTWIERDZONEGO TYMI DOKUMENTAMI.
+
+III. Informacja
+
+posiadanej
+
+polisie
+
+ubezpieczeniowej
+
+innych
+
+środkach
+
+indywidualnego albo zbiorowego ubezpieczenia
+
+POSIADAM POLISĘ UBEZPIECZENIOWĄ LUB INNY ŚRODEK INDYWIDUALNEGO
+ALBO ZBIOROWEGO UBEZPIECZENIA W ZWIĄZKU Z WYKONYWANIEM
+DANEGO
+
+ZAWODU
+
+REGULOWANEGO/DZIAŁALNOŚCI
+
+WYMAGANE NA TERYTORIUM RZECZYPOSPOLITEJ POLSKIEJ:
+
+REGULOWANEJ,
+
+Nazwa ubezpieczyciela: ……………………..…………………………….………………..…
+
+Numer polisy ubezpieczeniowej lub innego środka indywidualnego albo zbiorowego
+ubezpieczenia: .………………………….……………..………………………………………
+
+NIE DOTYCZY5)
+
+Wpisać datę poprzedniego oświadczenia i zaznaczyć właściwe w przypadku, gdy oświadczenie przedkładane
+jest ponownie. Przez dokumenty dołączone do poprzedniego oświadczenia należy rozumieć także
+dokumenty, które były aktualizowane lub uzupełniane w okresie od daty poprzedniego oświadczenia do daty
+niniejszego oświadczenia.
+Zaznaczyć tylko w przypadku, gdy przepisy regulacyjne nie nakładają obowiązku posiadania polisy
+ubezpieczeniowej lub innego środka indywidualnego albo zbiorowego ubezpieczenia w związku
+z wykonywaniem danego zawodu regulowanego albo działalności regulowanej w Rzeczypospolitej Polskiej.
+
+Dziennik Ustaw
+
+– 5 –
+
+Poz. 1156
+
+1. Dokument potwierdzający obywatelstwo usługodawcy
+
+IV. Wykaz dokumentów dołączonych do oświadczenia6)
+
+2. Zaświadczenie, że usługodawca wykonuje zawód regulowany albo działalność
+regulowaną zgodnie z prawem w państwie usługodawcy oraz że nie obowiązuje go
+zakaz – nawet czasowy – wykonywania tego zawodu albo tej działalności
+3. Dokumenty potwierdzające kwalifikacje zawodowe usługodawcy:7)
+
+1) …………………………………………………………………….……….….
+2) ……………………………………………………………………….………..
+3) …………………………………………………………………….…………..
+4) ……………………………………………………………..………………….
+
+5) ………………………………………………………………………………....
+
+……………………………………………………………………………………
+……………………………………………………………………………………
+
+4. Dokument potwierdzający wykonywanie przez usługodawcę danego zawodu
+regulowanego albo danej działalności regulowanej przez co najmniej rok w okresie
+ostatnich dziesięciu lat albo ukończenie kształcenia regulowanego8)
+
+W przypadku gdy ich dołączenie do oświadczenia może być wymagane przez właściwy organ zgodnie z art. 33
+ust. 4 i 5 ustawy z dnia 22 grudnia 2015 r. o zasadach uznawania kwalifikacji zawodowych nabytych
+w państwach członkowskich Unii Europejskiej (Dz. U. z 2016 r. poz. 65). W przypadku dołączenia do
+oświadczenia dokumentów wymienionych w poz. 2–5 i 7 należy je złożyć w języku polskim albo w innym
+języku wraz z tłumaczeniem na język polski sporządzonym przez tłumacza przysięgłego prowadzącego
+działalność w Rzeczypospolitej Polskiej lub w państwie członkowskim. Wpisać znak „X” w odpowiedniej
+pozycji w wykazie w kolumnie po prawej stronie w przypadku, gdy dany dokument jest dołączony do
+oświadczenia (dotyczy poz. 1–2, 4–7).
+Wpisać nazwę każdego dokumentu potwierdzającego kwalifikacje zawodowe usługodawcy dołączonego do
+oświadczenia (świadectwa, dyplomy, inne dokumenty).
+Dołączenie tego dokumentu może być wymagane przez właściwy organ w przypadku, o którym mowa
+w art. 31 ust. 1 pkt 2 ustawy z dnia 22 grudnia 2015 r. o zasadach uznawania kwalifikacji zawodowych
+nabytych w państwach członkowskich Unii Europejskiej (czyli w przypadku, gdy zawód albo działalność nie
+są regulowane w państwie usługodawcy).
+
+Dziennik Ustaw
+
+– 6 –
+
+Poz. 1156
+
+5. ZAŚWIADCZENIE O BRAKU ZAWIESZENIA PRAWA WYKONYWANIA
+DZIAŁALNOŚCI REGULOWANEJ LUB O NIEKARALNOŚCI9)
+
+6. Oświadczenie potwierdzające znajomość języka polskiego w stopniu niezbędnym do
+wykonywania zawodu regulowanego10)
+7. Zaświadczenie określające charakter, okres i rodzaj wykonywanej działalności
+regulowanej, wydane przez państwo usługodawcy11)
+
+Oświadczam, że informacje zawarte w niniejszym oświadczeniu są prawdziwe.
+
+..............................................................
+
+.........................................................................
+(podpis usługodawcy)
+
+(miejscowość i data)
+
+Dołączenie tego dokumentu może być wymagane przez właściwy organ, jeżeli jest wymagane od obywateli
+polskich zamierzających wykonywać zawód regulowany albo działalność regulowaną związane
+z bezpieczeństwem publicznym, służbą zdrowia albo edukacją osób małoletnich, w tym opieką nad dziećmi
+i wczesną edukacją.
+Dołączenie tego dokumentu może być wymagane przez właściwy organ w przypadku zawodów mających
+wpływ na bezpieczeństwo pacjentów.
+Dołączenie tego dokumentu może być wymagane przez właściwy organ w przypadku działalności
+związanych ze zdrowiem lub bezpieczeństwem publicznym.

@@ -1,0 +1,795 @@
+ŹRÓDŁO: Dz.U. 2023 poz. 729 (ELI DU/2023/729) - zmiana po t.j.; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2023/729/text.pdf
+SHA-256 PDF: 83d9013733221a987c02f6dc4746b9979f8de68b444785fea00f607556fdec93
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2023/729; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 18 kwietnia 2023 r.
+Poz. 729
+ROZPORZĄDZENIE
+MINISTRA ROZWOJU I TECHNOLOGII 1)
+z dnia 14 marca 2023 r.
+zmieniające rozporządzenie w sprawie wzorów protokołów z kontroli systemu ogrzewania lub systemu klimatyzacji2)
+Na podstawie art. 30 ustawy z dnia 29 sierpnia 2014 r. o charakterystyce energetycznej budynków (Dz. U. z 2021 r. poz. 497
+oraz z 2022 r. poz. 2206) zarządza się, co następuje:
+§ 1. W rozporządzeniu Ministra Infrastruktury i Rozwoju z dnia 17 lutego 2015 r. w sprawie wzorów protokołów z kontroli
+systemu ogrzewania lub systemu klimatyzacji (Dz. U. z 2021 r. poz. 513):
+
+załącznik nr 1 do rozporządzenia otrzymuje brzmienie określone w załączniku nr 1 do niniejszego rozporządzenia;
+
+załącznik nr 2 do rozporządzenia otrzymuje brzmienie określone w załączniku nr 2 do niniejszego rozporządzenia.
+
+§ 2. Protokoły z kontroli systemu ogrzewania lub systemu klimatyzacji sporządzone przed dniem wejścia w życie niniejszego rozporządzenia zachowują ważność do dnia następnej kontroli wskazanej w tych protokołach.
+§ 3. Rozporządzenie wchodzi w życie z dniem 28 kwietnia 2023 r.
+Minister Rozwoju i Technologii: W. Buda
+
+Minister Rozwoju i Technologii kieruje działem administracji rządowej – budownictwo, planowanie i zagospodarowanie przestrzenne
+oraz mieszkalnictwo, na podstawie § 1 ust. 2 pkt 1 rozporządzenia Prezesa Rady Ministrów z dnia 15 kwietnia 2022 r. w sprawie
+szczegółowego zakresu działania Ministra Rozwoju i Technologii (Dz. U. poz. 838).
+Niniejsze rozporządzenie w zakresie swojej regulacji wdraża dyrektywę Parlamentu Europejskiego i Rady 2010/31/UE z dnia 19 maja
+2010 r. w sprawie charakterystyki energetycznej budynków (Dz. Urz. UE L 153 z 18.06.2010, str. 13, Dz. Urz. UE L 156 z 19.06.2018,
+str. 75 oraz Dz. Urz. UE L 328 z 21.12.2018, str. 1).
+
+Dziennik Ustaw
+
+Poz. 729
+Załączniki do rozporządzenia Ministra Rozwoju i Technologii
+
+Załączniki do rozporządzenia
+Ministra
+Rozwoju
+z dnia 14 marca 2023
+r. (Dz. U. poz.
+729)
+Technologii z dnia 14 marca 2023 r. (Dz. U. poz. …)
+
+Załącznik nr 1
+
+Załącznik nr 1
+WZÓR
+OGRZEWANIA
+WZÓR PROTOKOŁU
+PROTOKOŁU Z KONTROLI SYSTEMU OGRZEWANIA
+PROTOKÓŁ Z KONTROLI SYSTEMU OGRZEWANIA
+Numer protokołu1)
+Dane identyfikacyjne budynku
+Rodzaj budynku2)
+Przeznaczenie budynku3)
+Adres budynku
+Rok oddania budynku do użytkowania
+Powierzchnia całkowita budynku
+Kubatura budynku
+Świadectwo charakterystyki energetycznej budynku
+
+Dokumentacja techniczna budynku
+
+Dostępna dokumentacja z przeprowadzonej
+kontroli5)
+
+tak (nr świadectwa w wykazie …4))
+brak
+pełna
+częściowa
+brak
+
+Projektowe obciążenie cieplne6)
+
+… kW
+
+Przeznaczenie systemu ogrzewania
+
+ogrzewanie
+ciepła woda użytkowa
+inne …
+
+Dane identyfikacyjne systemu ogrzewania wraz z oceną sprawności systemu i dostosowania go do potrzeb użytkowych
+budynku
+1. Ogólne informacje dotyczące systemu ogrzewania
+Rok wykonania systemu ogrzewania
+Rok montażu źródła ciepła
+Liczba źródeł ciepła podstawowych
+Liczba źródeł ciepła rezerwowych
+Całkowita nominalna moc zainstalowanych źródeł
+ciepła
+Rodzaj systemu ogrzewania
+
+Rodzaje źródeł ciepła występujących w obiekcie
+
+Temperatura obliczeniowa: Tz/Tp
+
+… kW
+
+centralny
+zdecentralizowany
+kocioł
+ rodzaj paliwa
+kominek
+kolektory słoneczne
+panele fotowoltaiczne
+pompa ciepła
+węzeł cieplny
+inne …
+
+… /… ˚C
+
+Częstotliwość przeglądów i konserwacji
+
+Wygenerowano z centralnego rejestru charakterystyki energetycznej budynków
+
+Dziennik Ustaw
+
+2. Kocioł7)
+
+Przeznaczenie kotła
+
+ogrzewanie
+przygotowanie ciepłej wody użytkowej
+ogrzewanie i przygotowanie ciepłej wody użytkowej
+inne …
+
+Rodzaj paliwa
+Typ, model
+… kW
+
+Moc nominalna
+Ocena sprawności i dobrania wielkości źródła ciepła
+do wymogów grzewczych budynku oraz zdolności
+systemów do optymalizacji działania w typowych
+warunkach ich użytkowania lub eksploatacji
+Rok produkcji kotła
+Sprawność przy mocy nominalnej
+Typ paleniska/palnika
+Zakres zmian mocy kotła
+
+… kW
+
+Sposób regulacji wydajności paleniska/palnika
+Stan izolacji termicznej kotła
+2.1. Pomiar sprawności kotła7), 8)
+Zawartość O2 lub CO2 w spalinach suchych
+
+Temperatura spalin za kotłem
+
+… ˚C
+
+Temperatura powietrza doprowadzanego do spalania
+
+… ˚C
+
+Wilgotność powietrza w pomieszczeniu kotła
+
+… % RH
+
+Jawna strata kominowa
+
+Sprawność obliczona kotła
+
+Ocena sprawności i dobrania wielkości źródła ciepła
+do wymogów grzewczych budynku oraz zdolności
+systemów do optymalizacji działania w typowych
+warunkach ich użytkowania lub eksploatacji
+3. Systemy fotowoltaiczne9)
+Rodzaj
+
+monokrystaliczne
+polikrystaliczne
+panele z krzemu amorficznego
+inne …
+
+ogrzewanie
+przygotowanie ciepłej wody użytkowej
+ogrzewanie i przygotowanie ciepłej wody użytkowej
+inne …
+
+Moc nominalna
+Liczba paneli fotowoltaicznych
+Rodzaj instalacji fotowoltaicznej10)
+Przeznaczenie
+Kierunek skierowania paneli
+
+Kąt pochylenia (nachylenia, ustawienia paneli)
+
+Powierzchnia
+
+… m2
+
+Sprawność przy mocy nominalnej
+
+Wygenerowano z centralnego rejestru charakterystyki energetycznej budynków
+
+Poz. 729
+
+Dziennik Ustaw
+
+Pojemność zasobnika
+
+Odpowiednia pojemność zasobnika
+
+uwagi …
+
+uwagi …
+
+Przeznaczenie pompy ciepła
+
+ogrzewanie
+przygotowanie ciepłej wody użytkowej
+ogrzewanie i przygotowanie ciepłej wody użytkowej
+chłodzenie
+inne …
+
+Typ, model
+
+Moc nominalna
+
+… kW
+
+Współczynnik wydajności COP
+
+Współczynnik wydajności sezonowej SCOP
+
+Stan powierzchni przewodów
+Szczelność przewodów
+Stan izolacji termicznej przewodów
+Odpowiednia izolacyjność przewodów
+Ocena dostosowania systemu do potrzeb użytkowych
+budynku (porównanie nominalnej mocy cieplnej
+z wielkością zapotrzebowania)
+4. Pompa ciepła9)
+Dolne źródło11)
+Górne źródło12)
+Czynnik roboczy
+Typ pompy ciepła13)
+Alternatywne źródło ciepła14)
+
+Ocena sprawności i dobrania wielkości źródła ciepła
+do wymogów grzewczych budynku oraz zdolności
+systemów do optymalizacji działania w typowych
+warunkach ich użytkowania lub eksploatacji
+Połączenie systemu z innym źródłem ciepła
+5. Przekazywanie ciepła do pomieszczeń
+Sposób przekazywania ciepła w pomieszczeniach15)
+Sposób rozdziału czynnika grzejnego16)
+Typ grzejników17)
+Usytuowanie i zabudowa grzejników18)
+6. Magazynowanie
+Całkowita pojemność zasobnika
+
+Rodzaj zasobnika ciepła19)
+
+Pojemność zasobnika w przeliczeniu
+
+… l/os
+… l/m2
+… l/kW
+
+Grubość izolacji zasobnika
+
+… mm
+
+Wygenerowano z centralnego rejestru charakterystyki energetycznej budynków
+
+Poz. 729
+
+Dziennik Ustaw
+
+Stan izolacji termicznej zasobnika
+Stan izolacji termicznej przewodów
+rozprowadzających
+7. Regulacja
+Sposób regulacji miejscowej20)
+Zakres regulacji miejscowej21)
+Sposób regulacji strefowej22)
+Sposób regulacji w źródle ciepła23)
+Nastawy regulacyjne24)
+Programowanie obniżenia temperatury25)
+Możliwość zmiany parametrów regulacji przez
+użytkownika
+Instrukcja obsługi urządzeń regulacyjnych
+Sposób równoważenia instalacji ogrzewania26)
+Sposób równoważenia instalacji ciepłej wody
+użytkowej27)
+Ocena działania instalacji ciepłej wody użytkowej
+8. Przesył ciepła
+Rodzaj dystrybucji28)
+Stan powierzchni przewodów
+Szczelność przewodów
+Stan izolacji termicznej przewodów
+Izolacja termiczna przewodów w strefach
+nieogrzewanych
+System odpowietrzenia29)
+9. Wentylacja30)
+
+Rodzaj wentylacji
+
+naturalna
+hybrydowa
+mechaniczna wywiewna
+mechaniczna nawiewna
+mechaniczna nawiewno-wywiewna
+inna …
+brak
+
+Rodzaj odzyskiwania ciepła31)
+Rodzaj układu automatycznej regulacji strumienia
+powietrza wentylacyjnego32)
+Sposób działania wentylacji33)
+
+Ocena układów automatycznej regulacji
+Łączna moc elektryczna silników do napędu
+wentylatorów w budynku
+
+… kW
+
+Wygenerowano z centralnego rejestru charakterystyki energetycznej budynków
+
+Poz. 729
+
+Dziennik Ustaw
+
+Poz. 729
+
+Ocena mocy właściwej wentylatorów (porównanie
+wartości mocy właściwej z wartością wynikającą
+z przepisów techniczno-budowlanych)
+Strumień powietrza nawiewanego
+
+… m3/h
+
+Strumień powietrza wywiewnego
+
+… m3/h
+
+Łączny strumień powietrza wentylacyjnego
+w budynku
+
+… m3/h
+
+Liczba osób w budynku
+
+… kW
+
+Czas użytkowania budynku
+Zalecenia dla właściciela lub zarządcy budynku określające zakres i rodzaj robót budowlano-instalacyjnych, które mają
+wpływ na poprawę efektywności energetycznej systemu ogrzewania, w zakresie na przykład34)
+1) modernizacji lub wymiany źródeł ciepła, analizy
+dostosowania źródeł ciepła do potrzeb
+energetycznych budynku
+2) modernizacji lub wymiany części instalacji
+systemu ogrzewania lub połączonego systemu
+ogrzewania pomieszczeń i wentylacji
+3) zabezpieczeń i czyszczenia instalacji systemu
+ogrzewania oraz połączonego systemu ogrzewania
+pomieszczeń i wentylacji
+4) innych uwag mających wpływ na poprawę
+efektywności energetycznej systemu (w tym
+wskazanie, gdzie można uzyskać szczegółowe
+informacje dotyczące opłacalności ekonomicznej
+zaleceń zawartych w protokole oraz informację
+dotyczącą działań, jakie należy podjąć w celu
+wypełnienia zaleceń)
+5) inne …
+Informacje na temat kontroli systemu ogrzewania
+Data kontroli
+Podstawa prawna kontroli
+Termin następnej kontroli
+Załączniki
+Przeprowadzający kontrolę systemu ogrzewania
+Oświadczenie sporządzającego protokół:
+Oświadczam, że dokument został wygenerowany z centralnego rejestru charakterystyki energetycznej budynków.
+Jednocześnie jestem świadomy(-ma) odpowiedzialności karnej za złożenie fałszywego oświadczenia.
+Sporządzający protokół:
+Imię i nazwisko:
+Nr wpisu do wykazu35):
+Data wystawienia protokołu:
+
+Podpis36)
+
+Osoba zlecająca kontrolę (podpis): …………………………………….
+
+Wygenerowano z centralnego rejestru charakterystyki energetycznej budynków
+
+Dziennik Ustaw
+
+Poz. 729
+
+Objaśnienia
+
+Nr protokołu w wykazie protokołów z kontroli systemu ogrzewania lub systemu klimatyzacji, nadany w systemie teleinformatycznym,
+w którym prowadzony jest centralny rejestr charakterystyki energetycznej budynków, o którym mowa w art. 31 ust. 1 pkt 4 ustawy
+z dnia 29 sierpnia 2014 r. o charakterystyce energetycznej budynków (Dz. U. z 2021 r. poz. 497, z późn. zm.).
+Rodzaj budynku: mieszkalny, zamieszkania zbiorowego, użyteczności publicznej, rekreacji indywidualnej, gospodarczy, produkcyjny,
+magazynowy.
+Należy określić zgodnie z przepisami wydanymi na podstawie art. 7 ust. 2 pkt 1 ustawy z dnia 7 lipca 1994 r.  Prawo budowlane
+(Dz. U. z 2023 r. poz. 682, z późn. zm.), np. budynek przeznaczony na potrzeby opieki zdrowotnej.
+Nr świadectwa charakterystyki energetycznej w wykazie świadectw charakterystyki energetycznej, nadany w systemie teleinformatycznym,
+w którym prowadzony jest centralny rejestr charakterystyki energetycznej budynków, o którym mowa w art. 31 ust. 1 pkt 3 ustawy
+z dnia 29 sierpnia 2014 r. o charakterystyce energetycznej budynków. Numer świadectwa wpisuje się, jeżeli świadectwo zostało
+sporządzone po 8 marca 2015 r.
+Osoba uprawniona do wykonywania protokołu z kontroli systemu ogrzewania lub systemu klimatyzacji jest zobowiązana do
+udokumentowania parametrów scharakteryzowanych w protokole poprzez na przykład fotografię, dokumentację techniczną badanego
+systemu, co pozwoli na dokładną weryfikację badanego systemu przez ministra właściwego do spraw budownictwa, planowania
+i zagospodarowania przestrzennego oraz mieszkalnictwa, zgodnie z art. 36 ust. 1 i 2 ustawy z dnia 29 sierpnia 2014 r. o charakterystyce
+energetycznej budynków.
+Podaje się w przypadku dostępu do świadectwa charakterystyki energetycznej lub projektu budowlanego rozpatrywanego budynku.
+W przypadku występowania w budynku kilku kotłów tabelę tę należy wypełnić dla każdego kotła oddzielnie.
+Wg załącznika C do Polskiej Normy dotyczącej systemów ogrzewczych w budynkach – inspekcje kotłów i systemów ogrzewczych oraz
+pkt A.1 załącznika A do Polskiej Normy dotyczącej wymagań dotyczących przenośnych przyrządów elektrycznych do pomiaru
+parametrów gazu spalinowego urządzeń grzewczych: wymagania podstawowe i metody badań. Wartości współczynników w zależności
+od rodzaju paliwa przyjmuje się następująco: dla paliw gazowych i płynnych  na podstawie pkt A.1 załącznika A do Polskiej Normy
+dotyczącej wymagań dotyczących przenośnych przyrządów elektrycznych do pomiaru parametrów gazu spalinowego urządzeń
+grzewczych: wymagania podstawowe i metody badań, dla paliw stałych  na podstawie informacji uzyskanej od producenta przyrządu
+pomiarowego. Pomiar przy standardowym obciążeniu cieplnym.
+Podaje się w przypadku występowania danego źródła ciepła w rozpatrywanym budynku.
+Rodzaj instalacji fotowoltaicznej: dachowa, naziemna, inne … .
+Dolne źródło: grunt, woda, powietrze, inne … .
+Górne źródło: powietrze, woda, inne … .
+Typ pompy ciepła: absorpcyjna, sprężarkowa, inne … .
+Alternatywne źródło ciepła: brak, kocioł, inne … .
+Sposób przekazywania ciepła w pomieszczeniach: grzejniki, ogrzewanie podłogowe, ogrzewanie powietrzne, ogrzewanie ścienne,
+klimakonwektory, inne … .
+Sposób rozdziału czynnika grzejnego: dolny, górny, dwururowy, jednorurowy, pionowy, poziomy, inne …, brak.
+Typ grzejników: elektryczne bezpośrednie: kontaktowe, płaszczyznowe, promiennikowe i podłogowe kablowe, elektryczne akumulacyjne,
+wodne członowe, wodne płytowe, inne …, brak.
+Usytuowanie i zabudowa grzejników: przy ścianie zewnętrznej, przy ścianie wewnętrznej, grzejniki zabudowane, nie dotyczy.
+Rodzaj zasobnika ciepła: zasobnik c.w.u., zasobnik buforowy, inne …, brak.
+Sposób regulacji miejscowej: zawory termostatyczne, automatyczna, inny …, brak.
+Zakres regulacji miejscowej: P-1K, P-2K, PI, PID, inny …, brak.
+Sposób regulacji strefowej: automatyczna, inny …, brak.
+Sposób regulacji w źródle ciepła: stała nastawa, regulacja pogodowa, inny …, brak.
+Nastawy regulacyjne: zgodna z dokumentacją techniczną, niezgodna z dokumentacją techniczną, uwagi … .
+Programowane obniżenia temperatury: nocne, w okresie świątecznym, inny …, brak.
+Sposób równoważenia instalacji ogrzewania: ręczny, automatyczny, inny …, brak.
+Sposób równoważenia instalacji ciepłej wody użytkowej: ręczny, automatyczny – termiczny, inny …, brak.
+Rodzaj dystrybucji: pompowa, typ …, moc … kW, grawitacyjna, brak.
+System odpowietrzania: otwarty, zamknięty, brak.
+Podaje się w przypadku występowania połączonych systemów ogrzewania i wentylacji.
+Rodzaj odzyskiwania ciepła: wymiennik obrotowy, wymiennik krzyżowy, wymiennik przeciwprądowy, wymiennik z czynnikiem
+pośredniczącym, pompa ciepła, recyrkulacja, inna …, brak.
+Rodzaj układu automatycznej regulacji strumienia powietrza wentylacyjnego: włącz-wyłącz, czasowa, według potrzeb (DCV), inny …,
+brak.
+Sposób działania wentylacji: ciągły, przez całą dobę, ciągły zredukowanie strumienia powietrza w okresie nocnym do wielkości zapewniającej
+20 m3/h na 1 osobę, czasowy, według potrzeb, inny … .
+Wypełnienie jest obowiązkowe, w przypadku braku możliwości realizacji indywidulanych zaleceń konieczne jest szczegółowe uzasadnienie.
+Wykaz osób uprawnionych do kontroli systemu ogrzewania lub systemu klimatyzacji, o którym mowa w art. 31 ust. 1 pkt 2 ustawy
+z dnia 29 sierpnia 2014 r. o charakterystyce energetycznej budynków.
+Zgodnie z art. 28 ust. 3 ustawy z dnia 29 sierpnia 2014 r. o charakterystyce energetycznej budynków.
+
+Wygenerowano z centralnego rejestru charakterystyki energetycznej budynków
+
+Dziennik Ustaw
+
+Poz. 729
+Załącznik nr 2
+
+Załącznik nr 2
+WZÓR
+SYSTEMU KLIMATYZACJI
+KLIMATYZACJI
+WZÓR PROTOKOŁU
+PROTOKOŁU Z
+Z KONTROLI
+KONTROLI SYSTEMU
+PROTOKÓŁ Z KONTROLI SYSTEMU KLIMATYZACJI
+Numer protokołu1)
+Dane identyfikacyjne budynku
+Rodzaj budynku2)
+Przeznaczenie budynku3)
+Adres budynku
+Rok oddania budynku do użytkowania
+Powierzchnia całkowita budynku
+Kubatura budynku
+Świadectwo charakterystyki energetycznej
+budynku
+Dokumentacja techniczna budynku
+
+tak (nr świadectwa w wykazie …4))
+brak
+pełna
+częściowa
+brak
+
+Dostępna dokumentacja z przeprowadzonej
+kontroli5)
+
+Obciążenie wewnętrzne budynku
+
+Roczne zapotrzebowanie na energię użytkową
+do chłodzenia
+
+… kWh/rok
+
+liczba osób: …
+projektowe obciążenie chłodnicze: … kW
+
+Ochrona przed zyskami słonecznymi6)
+Dane identyfikacyjne systemu klimatyzacji wraz z oceną sprawności systemu i dostosowania go do potrzeb użytkowych
+budynku7)
+1. Ogólne informacje dotyczące systemu klimatyzacji
+Rok wykonania systemu
+Liczba systemów chłodzenia
+Liczba systemów wentylacji
+2. Źródło chłodu
+Rodzaje źródeł chłodu8)
+Moc nominalna urządzenia chłodniczego
+
+… kW
+
+Rzeczywiste obciążenie chłodnicze źródła
+chłodu
+
+… kW
+
+Rodzaj czynnika chłodniczego
+Współczynnik sezonowej efektywności
+energetycznej SEER urządzenia chłodniczego
+Znamionowy współczynnik efektywności
+energetycznej EER (dotyczy klimatyzatorów
+kanałowych)
+Ocena sprawności źródła chłodu (porównanie
+współczynników efektywności urządzenia
+chłodniczego z wartościami uzyskiwanymi
+w najlepszych dostępnych na rynku
+rozwiązaniach)
+Ocena sprawności systemu klimatyzacji
+i dobrania jego wielkości do wymogów
+chłodzenia budynku oraz zdolność systemów
+do optymalizacji działania w typowych
+warunkach ich użytkowania lub eksploatacji
+
+Wygenerowano z centralnego rejestru charakterystyki energetycznej budynków
+
+Dziennik Ustaw
+
+Rodzaj regulacji mocy chłodniczej9)
+Nastawy regulacyjne10)
+Stan techniczny urządzenia zewnętrznego
+
+Konserwacja urządzenia
+
+regularna
+wg potrzeb
+brak
+
+system wodny
+za pomocą czynnika chłodniczego
+
+3. Rozprowadzanie chłodu
+Rozprowadzanie chłodu
+Licznik chłodu
+3.1. Rurociągi
+Stan powierzchni
+Szczelność
+Stan izolacji
+Stan armatury
+3.2. Pompy
+Całkowita moc nominalna
+
+… kW
+
+Sposób eksploatacji
+
+z regulacją
+wg potrzeb
+
+naturalna
+hybrydowa
+mechaniczna wywiewna
+mechaniczna nawiewna
+mechaniczna nawiewno-wywiewna
+inna …
+brak
+
+Stan techniczny
+4. Przekazywanie chłodu do pomieszczeń11)
+Przekazywanie chłodu do pomieszczeń12)
+4.1. Wentylacja i klimatyzacja11), 13)
+
+Rodzaj wentylacji
+
+Rodzaj odzyskiwania ciepła14)
+Rodzaj układu automatycznej regulacji
+strumienia powietrza wentylacyjnego15)
+Rodzaj układu automatycznej regulacji mocy
+chłodniczej16)
+
+Ocena układów automatycznej regulacji
+
+Łączny strumień powietrza wentylacyjnego
+w budynku
+Łączna moc elektryczna silników do napędu
+wentylatorów w budynku
+
+… m3/h
+… kW
+
+Wygenerowano z centralnego rejestru charakterystyki energetycznej budynków
+
+Poz. 729
+
+Dziennik Ustaw
+
+– 10 –
+
+Moc właściwa wentylatora – średnia dla
+budynku
+
+Poz. 729
+
+… W/(m3/s)
+
+Ocena mocy właściwej wentylatorów
+(porównanie wartości mocy właściwej
+z wartością wynikającą z przepisów
+techniczno-budowlanych)
+4.1.1. Centrale klimatyzacyjne lub oddzielne urządzenia do uzdatniania powietrza11)
+Stan techniczny
+Konserwacja17)
+
+Ocena działania
+4.1.2. Przewody wentylacyjne11)
+Stan powierzchni
+
+Szczelność
+
+Stan izolacji
+
+Stan wyposażenia
+
+Ocena rozdziału powietrza wentylacyjnego
+4.2. Klimakonwektory wentylatorowe11)
+Liczba
+Moc chłodząca
+
+… kW
+
+Strumień powietrza wentylacyjnego
+
+… m3/h
+
+Moc silnika wentylatora
+
+… kW
+
+Moc właściwa wentylatora
+
+… W/(m3/s)
+
+Konserwacja17)
+Ocena działania
+Układ regulacji18)
+Nastawy regulacyjne10)
+4.3. Klimatyzatory (jednostki wewnętrzne klimatyzatorów typu split, multi split, VRF lub klimatyzatory jednoczęściowe)11)
+Liczba
+Moc chłodząca
+
+… kW
+
+Strumień powietrza wentylacyjnego
+
+… m3/h
+
+Wygenerowano z centralnego rejestru charakterystyki energetycznej budynków
+
+Dziennik Ustaw
+
+– 11 –
+
+Moc silnika wentylatora
+
+… kW
+
+Moc właściwa wentylatora
+
+… W/(m3/s)
+
+Poz. 729
+
+Konserwacja17)
+
+Ocena działania
+
+Układ regulacji
+
+brak
+tak, typ …
+
+Nastawy regulacyjne10)
+4.4. Inne11), 19)
+
+Zalecenia dla właściciela lub zarządcy budynku określające zakres i rodzaj robót budowlano-instalacyjnych, które mają
+wpływ na poprawę efektywności energetycznej systemu klimatyzacji, w zakresie na przykład20)
+1) modernizacji lub wymiany źródeł chłodu,
+analizy dostosowania źródeł chłodu do potrzeb
+energetycznych budynku
+2) modernizacji lub wymiany części instalacji
+systemu klimatyzacji lub połączonego systemu
+klimatyzacji pomieszczeń i wentylacji
+3) zabezpieczeń i czyszczenia instalacji
+systemu klimatyzacji oraz połączonego
+systemu klimatyzacji pomieszczeń i wentylacji
+4) innych uwag mających wpływ na poprawę
+efektywności energetycznej systemu
+klimatyzacji lub połączonego systemu
+klimatyzacji pomieszczeń i wentylacji (w tym
+wskazanie, gdzie można uzyskać szczegółowe
+informacje dotyczące opłacalności
+ekonomicznej zaleceń zawartych w protokole
+oraz informację dotyczącą działań, jakie należy
+podjąć w celu wypełnienia zaleceń)
+5) inne …
+Informacje na temat kontroli systemu klimatyzacji
+Data kontroli
+Podstawa prawna kontroli
+Termin następnej kontroli
+Załączniki
+Przeprowadzający kontrolę systemu klimatyzacji
+Oświadczenie sporządzającego protokół:
+Oświadczam, że dokument został wygenerowany z centralnego rejestru charakterystyki energetycznej budynków.
+Jednocześnie jestem świadomy(-ma) odpowiedzialności karnej za złożenie fałszywego oświadczenia.
+Sporządzający protokół:
+Imię i nazwisko:
+Nr wpisu do wykazu21):
+Data wystawienia protokołu:
+
+Podpis22)
+
+Osoba zlecająca kontrolę (podpis): …………………………………….
+
+Wygenerowano z centralnego rejestru charakterystyki energetycznej budynków
+
+Dziennik Ustaw
+
+– 12 –
+
+Objaśnienia
+
+Poz. 729
+
+Nr protokołu w wykazie protokołów z kontroli systemu ogrzewania lub systemu klimatyzacji, nadany w systemie teleinformatycznym,
+w którym prowadzony jest centralny rejestr charakterystyki energetycznej budynków, o którym mowa w art. 31 ust. 1 pkt 4 ustawy
+z dnia 29 sierpnia 2014 r. o charakterystyce energetycznej budynków (Dz. U. z 2021 r. poz. 497, z późn. zm.).
+Rodzaj budynku: mieszkalny, zamieszkania zbiorowego, użyteczności publicznej, rekreacji indywidualnej, gospodarczy, produkcyjny,
+magazynowy.
+Należy określić zgodnie z przepisami wydanymi na podstawie art. 7 ust. 2 pkt 1 ustawy z dnia 7 lipca 1994 r.  Prawo budowlane (Dz. U.
+z 2023 r. poz. 682, z późn. zm.), np. budynek przeznaczony na potrzeby opieki zdrowotnej.
+Nr świadectwa charakterystyki energetycznej w wykazie świadectw charakterystyki energetycznej, nadany w systemie
+teleinformatycznym, w którym prowadzony jest centralny rejestr charakterystyki energetycznej budynków, o którym mowa w art. 31
+ust. 1 pkt 3 ustawy z dnia 29 sierpnia 2014 r. o charakterystyce energetycznej budynków. Numer świadectwa wpisuje się, jeżeli
+świadectwo zostało sporządzone po 8 marca 2015 r.
+Osoba uprawniona do wykonywania protokołu z kontroli systemu ogrzewania lub systemu klimatyzacji jest zobowiązana do
+udokumentowania parametrów scharakteryzowanych w protokole poprzez na przykład fotografię, dokumentację techniczną badanego
+systemu, co pozwoli na dokładną weryfikację badanego systemu przez ministra właściwego do spraw budownictwa, planowania
+i zagospodarowania przestrzennego oraz mieszkalnictwa, zgodnie z art. 36 ust. 1 i 2 ustawy z dnia 29 sierpnia 2014 r. o charakterystyce
+energetycznej budynków.
+Ochrona przed zyskami słonecznymi: żaluzje, markizy, elementy zewnętrzne, żaluzje rolety, elementy wewnętrzne, szkło pochłaniające,
+zacienienia inne …, brak.
+W przypadku występowania w budynku kilku niezależnych systemów klimatyzacji lub połączonych systemów klimatyzacji i wentylacji
+(tzn. posiadających więcej niż jeden rodzaj źródła chłodu lub zasilanych z oddzielnego źródła chłodu) tabelę tę należy wypełnić dla
+każdego systemu oddzielnie.
+Rodzaj źródeł chłodu: sprężarkowe urządzenie chłodnicze, absorpcyjne urządzenie chłodnicze, split, multi split, VRF, inne … .
+Rodzaj regulacji mocy chłodniczej: dwupołożeniowa, stopniowa, płynna, inna … .
+Nastawy regulacyjne: zgodne z dokumentacją techniczną, niezgodne z dokumentacją techniczną, uwagi.
+W przypadku wyboru sposobu przekazywania chłodu do pomieszczeń należy wypełnić tylko te tabele, które dotyczą tego sposobu.
+Przekazywanie chłodu do pomieszczeń: instalacja wentylacji i klimatyzacji, klimakonwektory wentylatorowe, klimatyzatory, inne … .
+W przypadku występowania w budynku kilku niezależnych systemów klimatyzacji lub połączonych systemów klimatyzacji i wentylacji
+(tzn. posiadających więcej niż jeden rodzaj źródła chłodu lub zasilanych z oddzielnego źródła chłodu) tabelę tę należy wypełnić dla
+każdego systemu oddzielnie.
+Podaje się w przypadku występowania połączonych systemów klimatyzacji i wentylacji.
+Rodzaj odzyskiwania ciepła: wymiennik obrotowy, wymiennik krzyżowy, wymiennik przeciwprądowy, wymiennik z czynnikiem
+pośredniczącym, pompa ciepła, recyrkulacja, inny …, brak.
+Rodzaj układu automatycznej regulacji strumienia powietrza wentylacyjnego: włącz-wyłącz, czasowa, według potrzeb (DCV), inny …,
+brak.
+Rodzaj układu automatycznej regulacji i mocy chłodniczej: centralna, strefowa, pomieszczeniowa, inny …, brak.
+Konserwacja: regularna, wg potrzeb, brak.
+Układ regulacji: on/off, od 0–10 V, brak.
+W przypadku występowania innego niż podano w tabeli rozwiązania przekazywania chłodu do pomieszczeń, należy odpowiednio
+dostosować tabelę do potrzeb kontroli tego systemu.
+Wypełnienie jest obowiązkowe, w przypadku braku możliwości realizacji indywidulanych zaleceń konieczne jest szczegółowe
+uzasadnienie.
+Wykaz osób uprawnionych do kontroli systemu ogrzewania lub systemu klimatyzacji, o którym mowa w art. 31 ust. 1 pkt 2 ustawy
+z dnia 29 sierpnia 2014 r. o charakterystyce energetycznej budynków.
+Zgodnie z art. 28 ust. 3 ustawy z dnia 29 sierpnia 2014 r. o charakterystyce energetycznej budynków.
+
+Wygenerowano z centralnego rejestru charakterystyki energetycznej budynków

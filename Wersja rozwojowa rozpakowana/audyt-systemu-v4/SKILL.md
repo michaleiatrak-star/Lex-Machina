@@ -4,7 +4,7 @@ description: "Audyt jakości, spójności i bezpieczeństwa systemu prawnych ski
 dependencies:
   requires:
     - shared
-version: "6.292"   # zawsze w cudzysłowie (6.10 bez niego = float 6.1)
+version: "6.293"   # zawsze w cudzysłowie (6.10 bez niego = float 6.1)
 type: governance-audit
 compatibility: "host-neutral; file read/write, fresh legal-source lookup and optional archive/UI operations mapped by the runtime adapter"
 entrypoint: SKILL.md
@@ -114,6 +114,7 @@ scripts:
   - scripts/check_nowelizacje.py
   - scripts/migawka_stanu.py
   - scripts/korekty_eli.py
+  - scripts/wzory_urzedowe.py
   - scripts/check_procedowane.py
   - scripts/audit_amendment_scope.py
   - scripts/check_status_podstaw.py
@@ -1364,4 +1365,4 @@ audyt-systemu-v4/                               ← 89 plików (stan 2026-09-09b
 
 ---
 
-*Wersja: 6.292 | Ostatnia aktualizacja: 2026-12-19 (F-246 MOD-PEER-REVIEW 2.1.0). Stopkę aktualizuj razem z polem `version`.*
+*Wersja: 6.293 | Ostatnia aktualizacja: 2026-12-19 (wzory urzędowe: rejestr, T54). Stopkę aktualizuj razem z polem `version`.*

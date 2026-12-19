@@ -1,0 +1,112 @@
+ŹRÓDŁO: Dz.U. 2012 poz. 1157 (ELI DU/2012/1157) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2012/1157/text.pdf
+SHA-256 PDF: 6caddaa47d952bcc6237a06916f0c772a336f4cdaaa633e6123cfa35f57855c5
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2012/1157; wzory_urzedowe.py sprawdz --online)
+
+Elektronicznie
+Grzegorz Paczowski
+
+DZIENNIK USTAW
+
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 24 października 2012 r.
+Poz. 1157
+
+ROZPORZĄDZENIE
+MINISTRA TRANSPORTU, BUDOWNICTWA I GOSPODARKI MORSKIEJ 1)
+
+z dnia 19 października 2012 r.
+
+w sprawie wzoru legitymacji członka Państwowej Komisji Badania Wypadków Morskich
+Na podstawie art. 29 ust. 5 ustawy z dnia 31 sierpnia 2012 r. o Państwowej Komisji Badania Wypadków Morskich
+(Dz. U. poz. 1068) zarządza się, co następuje:
+§ 1. Wzór legitymacji członka Państwowej Komisji Badania Wypadków Morskich określa załącznik do rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie z dniem 27 października 2012 r.
+
+Minister Transportu, Budownictwa i Gospodarki Morskiej: S. Nowak
+
+ inister Transportu, Budownictwa i Gospodarki Morskiej kieruje działem administracji rządowej – gospodarka morska, na podstawie
+§ 1 ust. 2 pkt 2 rozporządzenia Prezesa Rady Ministrów z dnia 18 listopada 2011 r. w sprawie szczegółowego zakresu działania Ministra
+Transportu, Budownictwa i Gospodarki Morskiej (Dz. U. Nr 248, poz. 1494).
+
+------------------------------------.
+
+3,5 x 4,5 cm
+
+photo
+
+zdjęcie
+photo
+zdjęcie
+3,5 x 4,5 cm
+
+------------------------------------------
+
+Podpis posiadacza / Holder’s signature
+
+…………………………………..……………….
+
+Stanowisko / Position
+
+.…………………………………….........
+
+Nazwisko / Last name
+
+………………………………………………...
+
+Imię / Given name
+
+.…………………………………….........
+
+Ważna do / valid until ………………………………
+
+Legitymacja nr / ID No. ………………………….
+
+STATE COMMISSION ON MARITIME ACCIDENT INVESTIGATION
+
+…...……………………………
+
+Prosi się właściwe władze o udzielenie posiadaczowi tego dokumentu wszelkiej pomocy przy
+wykonywaniu jego obowiązków służbowych.
+The competent Authorities are kindly requested to assist the holder of this document
+in performing his / her duties.
+
+Podstawa prawna: art. 29 ust. 3 ustawy z dnia 31 sierpnia 2012 r. o Państwowej Komisji
+Badania Wypadków Morskich (Dz. U. poz. 1068).
+Legal basis: art. 29 item 3 of the Act of 31 August 2012 on the State Commission on Maritime
+Accident Investigation (Journal of Laws item 1068).
+
+Warszawa, dnia …………………………
+
+Minister właściwy do spraw
+gospodarki morskiej
+Minister in charge
+of maritime economy
+
+Posiadacz tego dokumentu jest upoważniony do podejmowania wszelkich czynności
+związanych z badaniem wypadków i incydentów morskich, zgodnie z ustawą z dnia
+31 sierpnia 2012 r. o Państwowej Komisji Badania Wypadków Morskich.
+Holder of this document is authorized to undertake actions as required for investigation
+of maritime accidents, according to the Act of 31 August 2012 on the State Commission
+on Maritime Accident Investigation.
+seal
+
+WZÓR LEGITYMACJI CZŁONKA PAŃSTWOWEJ KOMISJI BADANIA WYPADKÓW MORSKICH
+
+REPUBLIC OF POLAND
+
+RZECZPOSPOLITA POLSKA
+
+Dziennik Ustaw
+
+PAŃSTWOWA KOMISJA BADANIA WYPADKÓW MORSKICH
+
+Poz. 1157
+
+Załącznik do rozporządzenia Ministra Transportu, Budownictwa
+i Gospodarki Morskiej z dnia 19 października 2012 r. (poz. 1157)
+
+Opis: Legitymacja o wymiarach 225 x 85 mm składana w połowie wzdłuż krótszego boku. Wykonana z tektury pokrytej w części zewnętrznej płótnem
+introligatorskim w kolorze granatowym. W części wewnętrznej legitymacji w kolorze białym czarne napisy w językach polskim i angielskim drukowane
+różną czcionką.

@@ -45,11 +45,11 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | Ustawa o nadzorze nad rynkiem finansowym | Dz.U. 2026 poz. 935 t.j. ze zm. | `mod-prawo-bankowe-KNF-BFG` | ✅ aktywny |
 | Ustawa o obligacjach | Dz.U. 2025 poz. 1667 t.j. ze zm. | `mod-ustawa-rynek-kapitalowy-fundusze` | ✅ aktywny |
 | Ustawa o usługach płatniczych | Dz.U. 2026 poz. 623 t.j. ze zm. | `mod-ustawa-uslugi-platnicze` | ✅ aktywny |
-| Ustawa o rachunkowości | Dz.U. 2026 poz. 522 t.j. ze zm. | `mod-ustawa-rachunkowosci` | 🟢/🟡 aktywny |
+| Ustawa o rachunkowości (sprawozdanie finansowe: sporządzenie, podpisanie, odmowa podpisu, zatwierdzenie, złożenie do KRS; księgi rachunkowe, przejście z KPiR na pełne księgi, inwentaryzacja, dowody księgowe, przechowywanie dokumentów, polityka rachunkowości, biuro rachunkowe, kierownik jednostki, badanie przez biegłego rewidenta, przestępstwa art. 77–79) | Dz.U. 2026 poz. 522 t.j. ze zm. | `mod-ustawa-rachunkowosci` | 🟢/🟡 aktywny |
 | Biegli rewidenci i nadzór publiczny | Dz.U. 2025 poz. 1891 t.j. ze zm. | `mod-ustawa-biegli-rewidenci-zawod` | ✅ aktywny |
 | Doradztwo podatkowe | Dz.U. 2026 poz. 1274 t.j. ze zm. | `mod-ustawa-doradcy-podatkowi-zawod` | ✅ aktywny; fresh gate |
 | PKPiR / ewidencje uproszczone | właściwe akty wykonawcze obowiązujące od 2026 r. | `mod-PKPiR-ewidencje-uproszczone` | ✅ aktywny; fresh gate |
-| JPK / księgi elektroniczne / e-sprawozdania | właściwe ustawy i akty wykonawcze | `mod-JPK-ksiegi-elektroniczne-e-sprawozdania` | ✅ aktywny; temporal gate |
+| JPK / księgi elektroniczne / e-sprawozdania (JPK_KR_PD, JPK_CIT, JPK_VAT, termin przesłania ksiąg) | właściwe ustawy i akty wykonawcze | `mod-JPK-ksiegi-elektroniczne-e-sprawozdania` | ✅ aktywny; temporal gate |
 | Kasy rejestrujące (kasy fiskalne, kasy online, fiskalizacja sprzedaży) | właściwe akty wykonawcze MF | `mod-kasy-rejestrujace-fiskalizacja` | ✅ aktywny; fresh gate |
 | Rachunkowość budżetowa JSFP | Dz.U. 2026 poz. 909 t.j. | `mod-rachunkowosc-budzetowa-JSFP` | ✅ aktywny |
 | PKWiU / PKOB / CN | aktualne klasyfikacje statystyczne i okresy przejściowe | `mod-PKWiU-klasyfikacje-statystyczne` | ✅ aktywny; temporal gate |

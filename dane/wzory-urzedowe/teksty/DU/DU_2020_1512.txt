@@ -1,0 +1,172 @@
+ŹRÓDŁO: Dz.U. 2020 poz. 1512 (ELI DU/2020/1512) - tekst jednolity; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2020/1512/text.pdf
+SHA-256 PDF: 0e3140e5e66ce90c56db49074bfaad776dcecdf799c78066a8a434b39784ab5a
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2020/1512; wzory_urzedowe.py sprawdz --online)
+
+Jagoda Wiecheć
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 2 września 2020 r.
+Poz. 1512
+OBWIESZCZENIE
+MINISTRA ROLNICTWA I ROZWOJU WSI
+z dnia 14 sierpnia 2020 r.
+w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Rolnictwa i Rozwoju Wsi
+w sprawie sposobu prowadzenia dokumentacji obrotu detalicznego produktami leczniczymi weterynaryjnymi
+i wzoru tej dokumentacji
+1. Na podstawie art. 16 ust. 3 ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych
+aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst rozporządzenia Ministra Rolnictwa i Rozwoju Wsi z dnia 17 października 2008 r. w sprawie sposobu prowadzenia dokumentacji
+obrotu detalicznego produktami leczniczymi weterynaryjnymi i wzoru tej dokumentacji (Dz. U. poz. 1236), z uwzględnieniem zmian wprowadzonych rozporządzeniem Ministra Rolnictwa i Rozwoju Wsi z dnia 24 lipca 2019 r. zmieniającym
+rozporządzenie w sprawie sposobu prowadzenia dokumentacji obrotu detalicznego produktami leczniczymi weterynaryjnymi i wzoru tej dokumentacji (Dz. U. poz. 1515).
+2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity rozporządzenia nie obejmuje § 2 rozporządzenia
+Ministra Rolnictwa i Rozwoju Wsi z dnia 24 lipca 2019 r. zmieniającego rozporządzenie w sprawie sposobu prowadzenia
+dokumentacji obrotu detalicznego produktami leczniczymi weterynaryjnymi i wzoru tej dokumentacji (Dz. U. poz. 1515),
+który stanowi:
+„§ 2. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.”.
+Minister Rolnictwa i Rozwoju Wsi: J. Ardanowski
+
+Dziennik Ustaw
+
+Poz. 1512
+Załącznik do obwieszczenia Ministra Rolnictwa i Rozwoju
+Wsi z dnia 14 sierpnia 2020 r. (poz. 1512)
+
+ROZPORZĄDZENIE
+MINISTRA ROLNICTWA I ROZWOJU WSI 1)
+z dnia 17 października 2008 r.
+w sprawie sposobu prowadzenia dokumentacji obrotu detalicznego produktami leczniczymi weterynaryjnymi
+i wzoru tej dokumentacji
+Na podstawie art. 69 ust. 5 ustawy z dnia 6 września 2001 r. – Prawo farmaceutyczne (Dz. U. z 2020 r. poz. 944 i 1493)
+zarządza się, co następuje:
+§ 1. Dokumentacja obrotu detalicznego produktami leczniczymi weterynaryjnymi, zwana dalej „dokumentacją”, jest
+prowadzona osobno dla każdego produktu leczniczego weterynaryjnego.
+§ 2. 1. Wprowadzanie danych do dokumentacji jest dokonywane w formie pisemnej, w sposób czytelny, a kolejne wpisy są dokonywane w porządku chronologicznym.
+2.2) Skreślenia i poprawki w dokumentacji lekarz weterynarii, który ich dokonał, potwierdza podpisem oraz wpisuje
+datę wprowadzenia skreślenia i poprawki.
+3. Dokumentacja może być prowadzona w formie elektronicznej, jeżeli jednocześnie sporządza się i przechowuje wydruki tej dokumentacji.
+4. Oprogramowanie, przy pomocy którego jest prowadzona dokumentacja w formie elektronicznej, powinno:
+
+umożliwiać zmianę danych w taki sposób, aby było możliwe zidentyfikowanie czasu jej dokonania i danych osobowych lekarza weterynarii dokonującego poprawek i skreśleń oraz odtworzenie danych sprzed dokonania zmiany;
+
+posiadać zabezpieczenia uniemożliwiające usunięcie poprzednio wprowadzonych danych.
+§ 3. Dokumentacja zawiera:
+
+1)3) nazwę i adres zakładu leczniczego dla zwierząt;
+
+nazwę produktu leczniczego weterynaryjnego;
+
+nazwę podmiotu odpowiedzialnego;
+
+dane dotyczące:
+
+postaci farmaceutycznej,
+
+rodzaju opakowania,
+
+okresu karencji,
+
+kategorii dostępności i stosowania
+
+– produktu leczniczego weterynaryjnego;
+
+informację dotyczącą wystawienia recepty na dany produkt leczniczy weterynaryjny i miejsca jej realizacji;
+
+dane dotyczące przyjęcia produktu leczniczego weterynaryjnego, w tym:
+
+datę zakupu,
+
+Minister Rolnictwa i Rozwoju Wsi kieruje działem administracji rządowej – rolnictwo, na podstawie § 1 ust. 2 pkt 1 rozporządzenia
+Prezesa Rady Ministrów z dnia 18 listopada 2019 r. w sprawie szczegółowego zakresu działania Ministra Rolnictwa i Rozwoju Wsi
+(Dz. U. poz. 2258).
+W brzmieniu ustalonym przez § 1 pkt 1 rozporządzenia Ministra Rolnictwa i Rozwoju Wsi z dnia 24 lipca 2019 r. zmieniającego
+rozporządzenie w sprawie sposobu prowadzenia dokumentacji obrotu detalicznego produktami leczniczymi weterynaryjnymi i wzoru tej dokumentacji (Dz. U. poz. 1515), które weszło w życie z dniem 27 sierpnia 2019 r.
+W brzmieniu ustalonym przez § 1 pkt 2 rozporządzenia, o którym mowa w odnośniku 2.
+
+Dziennik Ustaw
+
+nazwę i adres dostawcy,
+
+liczbę opakowań bezpośrednich,
+
+określenie zawartości opakowania bezpośredniego – ilość,
+
+numer serii,
+
+okres ważności;
+
+Poz. 1512
+
+dane dotyczące zużycia produktu leczniczego weterynaryjnego, w tym:
+
+datę zużycia,
+
+określenie ilości zużytego produktu,
+
+numer pozycji w dokumentacji lekarsko-weterynaryjnej.
+
+§ 4. Określa się wzór dokumentacji obrotu detalicznego produktami leczniczymi weterynaryjnymi stanowiący załącznik
+do rozporządzenia.
+§ 5. Traci moc rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 6 sierpnia 2004 r. w sprawie wzoru dokumentacji obrotu detalicznego produktami leczniczymi weterynaryjnymi (Dz. U. poz. 1893).
+§ 6. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia4).
+
+Rozporządzenie zostało ogłoszone w dniu 10 listopada 2008 r.
+
+Dziennik Ustaw
+
+Poz. 1512
+Załącznik do rozporządzenia Ministra Rolnictwa
+i Rozwoju Wsi z dnia 17 października 2008 r.5)
+
+WZÓR
+DOKUMENTACJA OBROTU DETALICZNEGO PRODUKTAMI LECZNICZYMI WETERYNARYJNYMI
+Nazwa produktu leczniczego weterynaryjnego
+
+Nr karty/rok
+
+Nazwa podmiotu odpowiedzialnego
+Postać farmaceutyczna produktu leczniczego weterynaryjnego
+Nazwa i adres zakładu
+leczniczego dla zwierząt
+
+Rodzaj opakowania produktu leczniczego weterynaryjnego
+Okres karencji produktu leczniczego weterynaryjnego
+Kategoria stosowania produktu leczniczego weterynaryjnego
+Kategoria dostępności produktu leczniczego weterynaryjnego
+Czy wystawiono receptę
+Miejsce realizacji recepty
+Zużycie produktu leczniczego
+weterynaryjnego
+
+Przyjęcie produktu leczniczego weterynaryjnego
+nazwa
+data
+i adres
+zakupu
+dostawcy
+
+liczba
+opakowań
+bezpośrednich
+
+zawartość
+opakowania
+bezpośredniego –
+ilość
+
+serii
+
+okres
+ważności
+
+W brzmieniu ustalonym przez § 1 pkt 3 rozporządzenia, o którym mowa w odnośniku 2.
+
+data
+zużycia
+
+ilość
+
+numer pozycji
+w dokumentacji
+lekarsko-weterynaryjnej

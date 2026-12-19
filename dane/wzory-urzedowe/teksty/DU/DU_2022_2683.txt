@@ -1,0 +1,733 @@
+ŹRÓDŁO: Dz.U. 2022 poz. 2683 (ELI DU/2022/2683) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2022/2683/text.pdf
+SHA-256 PDF: 21897eef159219fefa11c0aa713239fb7489421ef6f472fc4e61577d22848244
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2022/2683; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 20 grudnia 2022 r.
+Poz. 2683
+ROZPORZĄDZENIE
+MINISTRA ZDROWIA 1)
+z dnia 6 grudnia 2022 r.
+w sprawie szczegółowego zakresu audytów klinicznych wewnętrznych oraz audytów klinicznych zewnętrznych
+oraz wzoru raportów z ich przeprowadzenia2)
+Na podstawie art. 33x ustawy z dnia 29 listopada 2000 r. – Prawo atomowe (Dz. U. z 2021 r. poz. 1941 oraz z 2022 r.
+poz. 974) zarządza się, co następuje:
+§ 1. Rozporządzenie określa:
+
+szczegółowy zakres audytów klinicznych wewnętrznych;
+
+szczegółowy zakres audytów klinicznych zewnętrznych;
+
+wzór raportu z przeprowadzonego audytu klinicznego wewnętrznego;
+
+wzór raportu z przeprowadzonego audytu klinicznego zewnętrznego.
+§ 2. Audyty kliniczne wewnętrzne oraz audyty kliniczne zewnętrzne są przeprowadzane w zakresach:
+
+rentgenodiagnostyki;
+
+radiologii zabiegowej;
+
+radioterapii;
+
+medycyny nuklearnej.
+§ 3. 1. Zakres audytów klinicznych wewnętrznych obejmuje:
+
+wskazanie rodzajów szczegółowych medycznych procedur radiologicznych opracowanych w jednostce ochrony zdrowia
+i podlegających sprawdzeniu w ramach audytu, zwanych dalej „procedurami szczegółowymi”, oraz wskazanie liczby
+zastosowań procedur szczegółowych dla każdego ze wskazanych rodzajów;
+
+Minister Zdrowia kieruje działem administracji rządowej – zdrowie, na podstawie § 1 ust. 2 rozporządzenia Prezesa Rady Ministrów
+z dnia 27 sierpnia 2020 r. w sprawie szczegółowego zakresu działania Ministra Zdrowia (Dz. U. z 2021 r. poz. 932).
+Niniejsze rozporządzenie w zakresie swojej regulacji wdraża dyrektywę Rady 2013/59/Euratom z dnia 5 grudnia 2013 r. ustanawiającą podstawowe normy bezpieczeństwa w celu ochrony przed zagrożeniami wynikającymi z narażenia na działanie promieniowania
+jonizującego oraz uchylającą dyrektywy 89/618/Euratom, 90/641/Euratom, 96/29/Euratom, 97/43/Euratom i 2003/122/Euratom
+(Dz. Urz. UE L 13 z 17.01.2014, str. 1, Dz. Urz. UE L 72 z 17.03.2016, str. 69, Dz. Urz. UE L 152 z 11.06.2019, str. 128 oraz
+Dz. Urz. UE L 324 z 13.12.2019, str. 80).
+
+Dziennik Ustaw
+
+– 2 –
+
+Poz. 2683
+
+przegląd procedur szczegółowych, o których mowa w pkt 1, mający na celu sprawdzenie ich poprawności i aktualności,
+z uwzględnieniem:
+
+analizy procedur szczegółowych oraz praktyk ich stosowania, w tym liczby zastosowań procedur szczegółowych
+w podziale na pacjentów dorosłych oraz pacjentów do 16 roku życia – w podziale na płeć,
+
+danych pozwalających ocenić wielkość narażenia pacjentów dorosłych oraz pacjentów do 16 roku życia, w podziale na płeć, oraz porównanie tych wielkości z diagnostycznymi poziomami referencyjnymi określonymi
+w przepisach wydanych na podstawie art. 33g ust. 3 ustawy z dnia 29 listopada 2000 r. – Prawo atomowe, w przypadkach gdy takie poziomy zostały określone;
+
+opis ustaleń dokonanych podczas audytu, w tym zaleceń dla jednostki ochrony zdrowia, jeżeli zostały one wydane.
+
+2. Zakres audytu klinicznego wewnętrznego, o którym mowa w § 2 pkt 1, poza elementami określonymi w ust. 1, obejmuje ponadto:
+
+sprawdzenie analizy zdjęć odrzuconych;
+
+ocenę, czy opisy wyników badań są zgodne z założonymi kryteriami;
+
+sprawdzenie sposobu postępowania z dokumentacją medyczną.
+
+3. Zakres audytu klinicznego wewnętrznego, o którym mowa w § 2 pkt 2, poza elementami określonymi w ust. 1, obejmuje ponadto:
+
+w ramach przeglądu procedur szczegółowych, o którym mowa w ust. 1 pkt 2, sprawdzenie prawidłowości wyboru
+procedury z uwzględnieniem bezwzględnych i względnych przeciwwskazań do jej zastosowania;
+
+analizę zabiegów, w których pojawiły się nieoczekiwane objawy kliniczne będące następstwem zastosowania promieniowania jonizującego;
+
+sprawdzenie sposobu postępowania z dokumentacją medyczną;
+
+określenie liczby procedur, podczas realizacji których sumaryczna wartość kermy w powietrzu w punkcie referencyjnym
+przekroczyła 5 Gy lub nastąpiło przekroczenie 500 Gy·cm2 sumarycznej wartości iloczynu dawka – powierzchnia (DAP).
+
+4. Zakres audytu klinicznego wewnętrznego, o którym mowa w § 2 pkt 3, poza elementami określonymi w ust. 1, obejmuje ponadto:
+
+sprawdzenie prawidłowości skierowań na leczenie i kwalifikacji do radioterapii;
+
+sprawdzenie techniki i sposobu frakcjonowania dawki promieniowania jonizującego;
+
+sprawdzenie poprawności wyznaczenia obszarów geometrycznych (obszarów tarczowych, obszarów narządów
+krytycznych);
+
+sprawdzenie poprawności przeprowadzanych kontroli ułożenia pacjenta;
+
+sprawdzenie dwu- lub trójwymiarowego rozkładu dawki promieniowania jonizującego w planowanej objętości tkanek
+i narządów;
+
+sprawdzenie wykonywania dozymetrii in vivo w uzasadnionych przypadkach;
+
+sprawdzenie prawidłowości zapisów w:
+
+rejestrze eksploatacji,
+
+planie leczenia,
+
+karcie napromieniania;
+
+sprawdzenie realizacji przyjętych w jednostce ochrony zdrowia procedur wzorcowania dawkomierzy;
+
+sprawdzenie wykonywania dozymetrii planów leczenia w technikach dynamicznych – w przypadku radioterapii radykalnej.
+
+5. Zakres audytu klinicznego wewnętrznego, o którym mowa w § 2 pkt 4, poza elementami określonymi w ust. 1, obejmuje ponadto:
+
+sprawdzenie prawidłowości skierowań na badania i leczenie;
+
+ocenę zgodności opisów wyników badań z założonymi kryteriami;
+
+Dziennik Ustaw
+
+– 3 –
+
+Poz. 2683
+
+sprawdzenie jakości uzyskiwanych obrazów scyntygraficznych;
+
+sprawdzenie prawidłowości znakowania produktów radiofarmaceutycznych – jeżeli czynność ta jest przeprowadzana
+w jednostce ochrony zdrowia;
+
+sprawdzenie sposobu postępowania z dokumentacją medyczną.
+§ 4. Zakres audytów klinicznych zewnętrznych obejmuje:
+
+przegląd procedur szczegółowych podlegających sprawdzeniu w ramach audytu klinicznego zewnętrznego, mający na
+celu sprawdzenie ich poprawności i aktualności, ze szczególnym uwzględnieniem procedur, które nie zostały stworzone na podstawie wzorcowych medycznych procedur radiologicznych dla standardowych ekspozycji medycznych;
+
+ocenę spełniania przez jednostkę ochrony zdrowia wymagań prowadzenia działalności określonych w art. 33p ust. 7
+albo w art. 33q ust. 7 ustawy z dnia 29 listopada 2000 r. – Prawo atomowe lub w przepisach wydanych na podstawie
+art. 33p ust. 14 albo art. 33q ust. 13 ustawy z dnia 29 listopada 2000 r. – Prawo atomowe;
+
+ocenę i porównanie z uznanymi standardami innych istotnych z punktu widzenia ochrony radiologicznej pacjenta
+kwestii i zagadnień związanych z działalnością prowadzoną przez jednostkę ochrony zdrowia.
+
+§ 5. 1. Wzór raportu z przeprowadzonego audytu klinicznego wewnętrznego w zakresie rentgenodiagnostyki, w tym
+stomatologii i densytometrii kostnej, oraz radiologii zabiegowej określa załącznik nr 1 do rozporządzenia.
+2. Wzór raportu z przeprowadzonego audytu klinicznego wewnętrznego w zakresie radioterapii określa załącznik nr 2
+do rozporządzenia.
+3. Wzór raportu z przeprowadzonego audytu klinicznego wewnętrznego w zakresie medycyny nuklearnej określa
+załącznik nr 3 do rozporządzenia.
+4. Wzór raportu z przeprowadzonego audytu klinicznego zewnętrznego określa załącznik nr 4 do rozporządzenia.
+§ 6. Audyty kliniczne wewnętrzne oraz audyty kliniczne zewnętrzne rozpoczęte i niezakończone do dnia wejścia w życie
+niniejszego rozporządzenia przeprowadza się zgodnie z dotychczasowymi przepisami.
+§ 7. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.3)
+Minister Zdrowia: A. Niedzielski
+
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Zdrowia z dnia 18 lutego 2011 r. w sprawie warunków bezpiecznego stosowania promieniowania jonizującego dla wszystkich rodzajów ekspozycji medycznej (Dz. U. z 2017 r. poz. 884),
+które utraciło moc z dniem 24 września 2022 r. zgodnie z art. 37 ust. 2 pkt 2 ustawy z dnia 13 czerwca 2019 r. o zmianie ustawy –
+Prawo atomowe oraz ustawy o ochronie przeciwpożarowej (Dz. U. poz. 1593 oraz z 2020 r. poz. 284).
+
+Zgodnie z art. 33v ust. 1 ustawy z dnia 29 listopada 2000 r. – Prawo atomowe (Dz. U. z 2021 r. poz. 1941 oraz z 2022 r. poz. 974) audyt kliniczny wewnętrzny jest przeprowadzany nie rzadziej
+niż co rok.
+
+1.3 OKRES, KTÓREGO DOTYCZY AUDYT1): OD ……………………………….…………………….. DO ……………………………….……………………..
+
+1.2 DATA PRZEPROWADZENIA AUDYTU: OD ……………………………….…………………….. DO ……………………………….……………………..
+
+1.1.f. Numer księgi rejestrowej z Rejestru Podmiotów Wykonujących Działalność Leczniczą: ………………………………………………………..
+
+Dziennik Ustaw
+
+1.1.e. Województwo: ………………………………………………………..
+
+1.1.d. Adres: ………………………………………………………...................................................................
+
+1.1.c. Miejscowość: …………………………………………………………
+
+1.1.b. Kod pocztowy: ………………………………………………………..
+
+1.1.a. Nazwa jednostki: ………………………………………………………………………………………………………………………………………………………………………………
+
+1.1 INFORMACJE O JEDNOSTCE OCHRONY ZDROWIA:
+
+1. DANE OGÓLNE
+
+RAPORT Z PRZEPROWADZONEGO AUDYTU KLINICZNEGO WEWNĘTRZNEGO
+W ZAKRESIE RENTGENODIAGNOSTYKI (W TYM STOMATOLOGII I DENSYTOMETRII KOSTNEJ) ORAZ RADIOLOGII ZABIEGOWEJ
+
+WZÓR
+WZÓR
+
+Załącznik nr 1
+Załącznik nr
+
+Załączniki
+rozporządzenia
+Załączniki
+do do
+rozporządzenia
+Ministra Zdrowia
+z dnia
+grudnia 2022
+2022 r.r.(Dz.
+U. poz.
+Ministra Zdrowia z dnia
+6 6grudnia
+(poz.
+...) 2683)
+
+– 4 –
+Poz. 2683
+
+Radiologia zabiegowa kardiologiczna
+Radiologia zabiegowa neurologiczna
+Radiologia zabiegowa – inne
+Densytometria kostna
+
+Tomografia komputerowa wiązki stożkowej (CBCT)
+
+Mammografia
+
+Radiografia konwencjonalna
+
+Fluoroskopia
+
+4.1. Analiza procedur szczegółowych oraz praktyki ich stosowania z uwzględnieniem zakresu audytu klinicznego wewnętrznego określonego w § 3 ust. 2 albo
+ust. 3 rozporządzenia Ministra Zdrowia z dnia 6 grudnia 2022 r. w sprawie szczegółowego zakresu audytów klinicznych wewnętrznych oraz audytów klinicznych
+zewnętrznych oraz wzoru raportów z ich przeprowadzenia (Dz. U. poz. 2683)
+
+Dziennik Ustaw
+
+4. PRZEGLĄD PROCEDUR SZCZEGÓŁOWYCH PODLEGAJĄCYCH SPRAWDZENIU W RAMACH AUDYTU
+
+3. ZAKRES PRZEDMIOTOWY AUDYTU, W TYM RODZAJ PROCEDUR SZCZEGÓŁOWYCH PODLEGAJĄCYCH SPRAWDZENIU W RAMACH AUDYTU
+
+Tomografia komputerowa
+
+Rentgenodiagnostyka stomatologiczna (bez CBCT)
+
+2. RODZAJ I LICZBA PROCEDUR SZCZEGÓŁOWYCH WYKONYWANYCH W JEDNOSTCE
+
+– 5 –
+Poz. 2683
+
+...)
+
+Procedura szczegółowa
+
+4.2. Liczba zastosowań procedur szczegółowych podlegających audytowi
+
+kobiety
+
+mężczyźni
+
+Pacjenci dorośli
+(powyżej 16 roku życia)
+kobiety
+
+mężczyźni
+
+Pacjenci do 16 roku życia
+
+Dziennik Ustaw
+– 6 –
+Poz. 2683
+
+mężczyźni
+
+10 rok życia
+
+5 rok życia
+
+1 rok życia
+
+noworodek
+
+………………….
+
+Jednostka:
+
+kV/mAs
+
+CTDI
+
+Mierzona
+wielkość:
+
+W radiografii konwencjonalnej przy braku rejestratora dawki podać typowo stosowane parametry ekspozycji wyrażone jako wartość wysokiego napięcia w kilowoltach (kV) i obciążenia
+prądowo-czasowego w miliamperosekundach (mAs).
+
+kobiety
+
+Pacjent dorosły
+(powyżej 16 roku życia)
+
+Pacjent poniżej 16 roku życia
+(K – kobiety, M – mężczyźni)
+
+Dziennik Ustaw
+
+Procedura szczegółowa
+
+Typowa dawka lub wielkość narażenia pacjentów dla określonych kategorii wiekowych
+(wyrażona jako DAP, powierzchniowa dawka wejściowa – D, CTDI, DLP lub kV/mAs2))
+
+4.3. Dane pozwalające określić wielkość narażenia pacjentów w procedurach szczegółowych podlegających audytowi
+
+– 7 –
+Poz. 2683
+
+4.4. Porównanie wielkości narażenia pacjentów w procedurach szczegółowych podlegających audytowi z diagnostycznymi poziomami referencyjnymi
+(w przypadku gdy takie poziomy zostały określone)
+
+Dziennik Ustaw
+– 8 –
+Poz. 2683
+
+Określenie liczby procedur, podczas realizacji których sumaryczna wartość kermy w powietrzu w punkcie
+referencyjnym przekroczyła 5 Gy lub nastąpiło przekroczenie 500 Gycm2 sumarycznej wartości iloczynu
+dawka – powierzchnia (DAP)
+
+Sprawdzenie sposobu postępowania z dokumentacją medyczną
+
+Analiza zabiegów, w których pojawiły się nieoczekiwane objawy kliniczne będące następstwem zastosowania
+promieniowania jonizującego
+
+NIE DOTYCZY
+
+NIE DOTYCZY
+
+Dziennik Ustaw
+
+Sprawdzenie prawidłowości wyboru procedury z uwzględnieniem bezwzględnych i względnych przeciwwskazań do jej
+zastosowania
+
+RADIOLOGIA ZABIEGOWA
+
+Sprawdzenie sposobu postępowania z dokumentacją medyczną
+
+Ocena zgodności opisów wyników badań z założonymi kryteriami
+
+Sprawdzenie analizy zdjęć odrzuconych
+
+RENTGENODIAGNOSTYKA (W TYM STOMATOLOGIA I DENSYTOMETRIA KOSTNA)
+
+5. OPIS USTALEŃ DOKONANYCH PODCZAS AUDYTU KLINICZNEGO, W TYM TAKŻE EWENTUALNE ZALECENIA DOTYCZĄCE ZMIANY PROCEDUR SZCZEGÓŁOWYCH
+LUB WPROWADZENIA NOWYCH PROCEDUR SZCZEGÓŁOWYCH
+
+– 9 –
+Poz. 2683
+
+Podpis osoby przeprowadzającej audyt
+
+Dziennik Ustaw
+
+Imię i nazwisko
+
+6. OSOBY PRZEPROWADZAJĄCE AUDYT
+
+USTALENIA I WNIOSKI
+
+– 10 –
+Poz. 2683
+
+Radiochirurgia stereotaktyczna
+Radioterapia śródoperacyjna
+Inne rodzaje radioterapii
+
+Teleradioterapia – promieniowanie gamma (60Co)
+
+Teleradioterapia – elektrony
+
+Teleradioterapia hadronowa
+
+Zgodnie z art. 33v ust. 1 ustawy z dnia 29 listopada 2000 r. – Prawo atomowe (Dz. U. z 2021 r. poz. 1941 oraz z 2022 r. poz. 974) audyt kliniczny wewnętrzny jest przeprowadzany nie rzadziej
+niż co rok.
+
+Brachyterapia
+
+Teleradioterapia – fotony
+
+2. RODZAJ I LICZBA PROCEDUR SZCZEGÓŁOWYCH WYKONYWANYCH W JEDNOSTCE
+
+1.3 OKRES, KTÓREGO DOTYCZY AUDYT1): OD ……………………………….…………………….. DO ……………………………….……………………..
+
+Dziennik Ustaw
+
+1.2 DATA PRZEPROWADZENIA AUDYTU: OD ……………………………….…………………….. DO ……………………………….……………………..
+
+1.1.f. Numer księgi rejestrowej z Rejestru Podmiotów Wykonujących Działalność Leczniczą: ………………………………………………………..
+
+1.1.e. Województwo: ………………………………………………………..
+
+1.1.d. Adres: ……………………………………………………….................................................
+
+1.1.c. Miejscowość: …………………………………………………………..
+
+1.1.b. Kod pocztowy: ………………………………………………………..
+
+1.1.a. Nazwa jednostki: ………………………………………………………………………………………………………………………………………………………………………………
+
+1.1 INFORMACJE O JEDNOSTCE OCHRONY ZDROWIA:
+
+1. DANE OGÓLNE
+
+RAPORT Z PRZEPROWADZONEGO AUDYTU KLINICZNEGO WEWNĘTRZNEGO
+W ZAKRESIE RADIOTERAPII
+
+WZÓR
+WZÓR
+
+Załącznik nr 2
+Załącznik nr
+
+– 11 –
+Poz. 2683
+
+...)
+
+kobiety
+
+mężczyźni
+
+Pacjenci dorośli
+(powyżej 16 roku życia)
+
+kobiety
+
+mężczyźni
+
+Pacjenci do 16 roku życia
+
+Dziennik Ustaw
+
+Procedura szczegółowa
+
+4.2. Liczba zastosowań procedur szczegółowych podlegających audytowi
+
+4.1. Analiza procedur szczegółowych oraz praktyki ich stosowania z uwzględnieniem zakresu audytu klinicznego wewnętrznego określonego w § 3 ust. 4
+rozporządzenia Ministra Zdrowia z dnia 6 grudnia 2022 r. w sprawie szczegółowego zakresu audytów klinicznych wewnętrznych oraz audytów klinicznych zewnętrznych
+oraz wzoru raportów z ich przeprowadzenia (Dz. U. poz. 2683)
+
+4. PRZEGLĄD PROCEDUR SZCZEGÓŁOWYCH PODLEGAJĄCYCH SPRAWDZENIU W RAMACH AUDYTU
+
+3. ZAKRES PRZEDMIOTOWY AUDYTU, W TYM RODZAJ PROCEDUR SZCZEGÓŁOWYCH PODLEGAJĄCYCH SPRAWDZENIU W RAMACH AUDYTU
+
+– 12 –
+Poz. 2683
+
+kobiety
+
+mężczyźni
+
+Pacjent dorosły
+(powyżej 16 roku życia)
+kobiety
+
+mężczyźni
+
+Pacjent do 16 roku życia
+
+Liczba frakcji
+
+Dziennik Ustaw
+
+Procedura szczegółowa
+
+Typowa dawka frakcyjna dla określonych kategorii wiekowych
+(dawka pochłonięta w obszarze tarczowym wyrażona w Gy)
+
+4.3. Dane pozwalające określić wielkość narażenia pacjentów w procedurach szczegółowych podlegających audytowi
+
+– 13 –
+Poz. 2683
+
+USTALENIA I WNIOSKI
+
+NIE DOTYCZY
+
+Dziennik Ustaw
+
+W przypadku radioterapii radykalnej – sprawdzenie wykonywania dozymetrii planów leczenia w technikach
+dynamicznych
+
+Sprawdzenie realizacji przyjętych w jednostce ochrony zdrowia procedur wzorcowania dawkomierzy
+
+Sprawdzenie prawidłowości zapisów w rejestrze eksploatacji, planie leczenia, karcie napromieniania
+
+Sprawdzenie wykonywania dozymetrii in vivo w uzasadnionych przypadkach
+
+Sprawdzenie dwu- lub trójwymiarowego rozkładu dawki promieniowania jonizującego w planowanej objętości tkanek
+i narządów
+
+Sprawdzenie poprawności przeprowadzanych kontroli ułożenia pacjenta
+
+Sprawdzenie poprawności wyznaczenia obszarów geometrycznych (obszarów tarczowych, obszarów narządów
+krytycznych)
+
+Sprawdzenie techniki i sposobu frakcjonowania dawki promieniowania jonizującego
+
+Sprawdzenie prawidłowości skierowań na leczenie oraz kwalifikacji do radioterapii
+
+5. OPIS USTALEŃ DOKONANYCH PODCZAS AUDYTU KLINICZNEGO, W TYM TAKŻE EWENTUALNE ZALECENIA DOTYCZĄCE ZMIANY PROCEDUR SZCZEGÓŁOWYCH
+LUB WPROWADZENIA NOWYCH PROCEDUR SZCZEGÓŁOWYCH
+
+– 14 –
+Poz. 2683
+
+Imię i nazwisko
+
+6. OSOBY PRZEPROWADZAJĄCE AUDYT
+Podpis osoby przeprowadzającej audyt
+
+Dziennik Ustaw
+– 15 –
+Poz. 2683
+
+Terapia zmian nowotworowych jodem-131
+Terapia – inne radiofarmaceutyki
+
+PET/PET-CT/PET-MRI
+
+Inne metody badań scyntygraficznych
+
+Zgodnie z art. 33v ust. 1 ustawy z dnia 29 listopada 2000 r. – Prawo atomowe (Dz. U. z 2021 r. poz. 1941 oraz z 2022 r. poz. 974) audyt kliniczny wewnętrzny jest przeprowadzany nie rzadziej
+niż co rok.
+
+Terapia łagodnych schorzeń tarczycy jodem-131
+
+SPECT/SPECT-CT
+
+2. RODZAJ I LICZBA PROCEDUR SZCZEGÓŁOWYCH WYKONYWANYCH W JEDNOSTCE
+
+1.3 OKRES, KTÓREGO DOTYCZY AUDYT1): OD ……………………………….…………………….. DO ……………………………….……………………..
+
+Dziennik Ustaw
+
+1.2 DATA PRZEPROWADZENIA AUDYTU: OD ……………………………….…………………….. DO ……………………………….……………………..
+
+1.1.f. Numer księgi rejestrowej z Rejestru Podmiotów Wykonujących Działalność Leczniczą: ………………………………………………………..
+
+1.1.e. Województwo: ………………………………………………………..
+
+1.1.d. Adres: ……………………………………………………….............................................................
+
+1.1.c. Miejscowość: …………………………………………………………..
+
+1.1.b. Kod pocztowy: ………………………………………………………..
+
+1.1.a. Nazwa jednostki: ………………………………………………………………………………………………………………………………………………………………………………
+
+1.1 INFORMACJE O JEDNOSTCE OCHRONY ZDROWIA:
+
+1. DANE OGÓLNE
+
+RAPORT Z PRZEPROWADZONEGO AUDYTU KLINICZNEGO WEWNĘTRZNEGO
+W ZAKRESIE MEDYCYNY NUKLEARNEJ
+
+WZÓR
+WZÓR
+
+Załącznik
+nr 3
+Załącznik nr
+
+– 16 –
+Poz. 2683
+
+...)
+
+Procedura szczegółowa
+kobiety
+
+mężczyźni
+
+Pacjenci dorośli
+(powyżej 16 roku życia)
+
+kobiety
+
+mężczyźni
+
+Pacjenci do 16 roku życia
+
+Dziennik Ustaw
+
+4.2. Liczba wykonanych procedur szczegółowych podlegających audytowi
+
+4.1. Analiza procedur szczegółowych oraz praktyki ich stosowania z uwzględnieniem zakresu audytu klinicznego wewnętrznego określonego w § 3 ust. 5
+rozporządzenia Ministra Zdrowia z dnia 6 grudnia 2022 r. w sprawie szczegółowego zakresu audytów klinicznych wewnętrznych oraz audytów klinicznych zewnętrznych
+oraz wzoru raportów z ich przeprowadzenia (Dz. U. poz. 2683)
+
+4. PRZEGLĄD PROCEDUR SZCZEGÓŁOWYCH PODLEGAJĄCYCH SPRAWDZENIU W RAMACH AUDYTU
+
+3. ZAKRES PRZEDMIOTOWY AUDYTU, W TYM RODZAJ PROCEDUR SZCZEGÓŁOWYCH PODLEGAJĄCYCH SPRAWDZENIU W RAMACH AUDYTU
+
+– 17 –
+Poz. 2683
+
+mężczyźni
+
+10 rok życia
+
+5 rok życia
+
+1 rok życia
+
+Pacjent poniżej 16 roku życia
+(K – kobiety, M – mężczyźni)
+
+noworodek
+
+Rodzaj
+radiofarmaceutyku
+
+4.4. Porównanie wielkości narażenia pacjentów w procedurach szczegółowych podlegających audytowi z diagnostycznymi poziomami referencyjnymi
+(w przypadku gdy takie poziomy zostały określone)
+
+kobiety
+
+Pacjent dorosły
+(powyżej 16 roku życia)
+
+Dziennik Ustaw
+
+Procedura szczegółowa
+
+Typowa aktywność podawana pacjentowi (w przeliczeniu na 1 kg masy ciała)
+
+4.3. Dane pozwalające określić wielkość narażenia pacjentów w procedurach szczegółowych podlegających audytowi
+
+– 18 –
+Poz. 2683
+
+NIE DOTYCZY
+
+Dziennik Ustaw
+
+USTALENIA I WNIOSKI
+
+Sprawdzenie sposobu postępowania z dokumentacją medyczną
+
+Sprawdzenie prawidłowości znakowania produktów radiofarmaceutycznych – jeżeli czynność ta jest przeprowadzana
+w jednostce ochrony zdrowia
+
+Sprawdzenie jakości uzyskiwanych obrazów scyntygraficznych
+
+Ocena zgodności opisów wyników badań z założonymi kryteriami
+
+Sprawdzenie prawidłowości skierowań na badania i leczenie
+
+5. OPIS USTALEŃ DOKONANYCH PODCZAS AUDYTU KLINICZNEGO, W TYM TAKŻE EWENTUALNE ZALECENIA DOTYCZĄCE ZMIANY PROCEDUR SZCZEGÓŁOWYCH
+LUB WPROWADZENIA NOWYCH PROCEDUR SZCZEGÓŁOWYCH
+
+– 19 –
+Poz. 2683
+
+Imię i nazwisko
+
+6. OSOBY PRZEPROWADZAJĄCE AUDYT
+Podpis osoby przeprowadzającej audyt
+
+Dziennik Ustaw
+– 20 –
+Poz. 2683
+
+Dziennik Ustaw
+
+– 21 –
+
+Poz. 2683
+Załącznik nr 4
+
+Załącznik nr 4
+WZÓR
+WZÓR
+
+RAPORT Z AUDYTU KLINICZNEGO ZEWNĘTRZNEGO W ZAKRESIE1):
+
+□ RENTGENODIAGNOSTYKI ORAZ RADIOLOGII ZABIEGOWEJ
+□ RADIOTERAPII
+□ MEDYCYNY NUKLEARNEJ
+1. Termin przeprowadzenia audytu klinicznego zewnętrznego
+
+Audyt został przeprowadzony w terminie od …………………........................... do …………..……….........................
+
+2. Dane ogólne
+INFORMACJE O JEDNOSTCE OCHRONY ZDROWIA:
+2.1. Nazwa jednostki:
+………………………………………………………………………………………………………………………………………
+2.2. Kod pocztowy: ………………………………………………………..
+2.3. Miejscowość: ………………………………………………………..
+2.4. Adres: ………………………………………………………..
+2.5. Województwo: ………………………………………………………..
+2.6. Numer księgi rejestrowej z Rejestru Podmiotów Wykonujących Działalność Leczniczą:
+…………………………………………………………………………………………………
+
+3. Informacja o rodzaju działalności prowadzonej przez jednostkę ochrony zdrowia, w tym wskazanie rodzaju
+procedur szczegółowych wykonywanych w jednostce
+
+Zaznaczyć właściwy zakres i niepotrzebne skreślić.
+
+Dziennik Ustaw
+
+– 22 –
+
+Poz. 2683
+
+4. Zakres przedmiotowy audytu klinicznego zewnętrznego, w tym wskazanie rodzaju procedur szczegółowych
+podlegających sprawdzeniu w ramach audytu oraz wskazanie opracowanych w jednostce ochrony zdrowia
+procedur szczegółowych podlegających sprawdzeniu w ramach audytu2)
+
+5. Przegląd procedur szczegółowych stosowanych w jednostce ochrony zdrowia i podlegających sprawdzeniu
+w ramach audytu z uwzględnieniem zakresu audytu klinicznego zewnętrznego określonego w § 4
+rozporządzenia Ministra Zdrowia z dnia 6 grudnia 2022 r. w sprawie szczegółowego zakresu audytów
+klinicznych wewnętrznych oraz audytów klinicznych zewnętrznych oraz wzoru raportów z ich
+przeprowadzenia (Dz. U. poz. 2683)
+
+6. Opis ustaleń dokonanych podczas audytu w odniesieniu do elementów podlegających ocenie, w tym
+ewentualnych zaleceń dla jednostki ochrony zdrowia
+
+7. Osoba wypełniająca raport – AUDYTOR WIODĄCY
+Imię i nazwisko
+
+Podpis audytora wiodącego
+
+8. Pozostali członkowie zespołu audytorskiego
+Imię i nazwisko
+
+Podpis członka zespołu audytorskiego
+
+W przypadku audytu klinicznego zewnętrznego przeprowadzanego zgodnie z planem przeprowadzenia audytów klinicznych
+zewnętrznych, o którym mowa w art. 33w ust. 8 ustawy z dnia 29 listopada 2000 r. – Prawo atomowe, zakres przedmiotowy
+przeprowadzanego audytu jest zgodny z zakresem określonym w tym planie.

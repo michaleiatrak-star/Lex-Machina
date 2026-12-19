@@ -1,0 +1,2372 @@
+ŹRÓDŁO: Dz.U. 2026 poz. 1676 (ELI DU/2026/1676) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2026/1676/text.pdf
+SHA-256 PDF: a921118b436b6f9eccde197aa8d2eeadf39bb3cbd06b2c76614300b1e2431320
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2026/1676; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 14 grudnia 2026 r.
+Poz. 1676
+ROZPORZĄDZENIE
+RADY MINISTRÓW
+z dnia 3 grudnia 2026 r.
+w sprawie szczegółowego sposobu prowadzenia i aktualizacji rejestru REGON
+oraz wzorów formularzy wniosków i zaświadczeń
+Na podstawie art. 46 ust. 1 ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej (Dz. U. z 2026 r. poz. 851) zarządza
+się, co następuje:
+§ 1. Rozporządzenie określa:
+
+szczegółowy sposób prowadzenia i aktualizacji rejestru REGON;
+
+wzory formularzy:
+
+wniosków o wpis, o zmianę informacji objętych wpisem w rejestrze REGON oraz o skreślenie wpisu z tego rejestru,
+
+zaświadczeń o nadanym numerze identyfikacyjnym REGON.
+
+§ 2. Wniosek o wpis do rejestru REGON jest składany:
+
+w przypadku:
+
+osób prawnych i jednostek organizacyjnych niemających osobowości prawnej nieobjętych wpisem na podstawie
+danych przekazywanych do rejestru REGON z Krajowego Rejestru Sądowego i Rejestru Szkół i Placówek
+Oświatowych,
+
+cech nieobjętych obowiązkiem wpisu do Rejestru Szkół i Placówek Oświatowych
+
+– na formularzu RG-OP „Wniosek o wpis do rejestru REGON, o zmianę cech objętych wpisem, o skreślenie wpisu
+osoby prawnej, jednostki organizacyjnej niemającej osobowości prawnej lub ich jednostki lokalnej”, którego wzór jest
+określony w załączniku nr 1 do rozporządzenia;
+
+w przypadku osób fizycznych prowadzących indywidualne gospodarstwo rolne lub innych osób fizycznych prowadzących działalność na własny rachunek, z wyjątkiem prowadzenia indywidualnego gospodarstwa rolnego na własne
+potrzeby lub działalności polegającej na produkcji wyrobów lub świadczeniu usług na własne potrzeby – na formularzu RG-OF „Wniosek o wpis do rejestru REGON, o zmianę cech objętych wpisem, o skreślenie wpisu osoby fizycznej
+prowadzącej działalność gospodarczą lub jej jednostki lokalnej niepodlegających wpisowi do CEIDG”, którego wzór
+jest określony w załączniku nr 2 do rozporządzenia.
+
+§ 3. 1. Do rejestru REGON są wpisywane jednostki lokalne, o których mowa w art. 42 ust. 4 ustawy z dnia 29 czerwca
+1995 r. o statystyce publicznej, zwanej dalej „ustawą o statystyce publicznej”.
+2. Różne jednostki lokalne zlokalizowane pod tym samym adresem są wpisywane do rejestru REGON, jeżeli samodzielnie sporządzają sprawozdanie finansowe.
+3. Organizacyjne części podmiotów gospodarki narodowej są wpisywane do rejestru REGON, jeżeli są objęte odrębną
+rejestracją prawną.
+
+Dziennik Ustaw
+
+Poz. 1676
+
+4. Zakłady lecznicze podmiotu leczniczego są wpisywane do rejestru REGON, jeżeli są wymienione w przepisach
+o działalności leczniczej.
+§ 4. Wpis jednostki lokalnej, o której mowa w art. 42 ust. 4 ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej,
+do rejestru REGON, zmiana albo skreślenie tego wpisu z rejestru REGON następują na podstawie:
+
+informacji z wniosku RG-OP albo RG-OF złożonego przez podmiot gospodarki narodowej;
+
+informacji z wniosku o wpis do Centralnej Ewidencji i Informacji o Działalności Gospodarczej;
+
+danych przekazanych z Rejestru Szkół i Placówek Oświatowych.
+
+§ 5. Nazwę podmiotu gospodarki narodowej, w tym nazwę skróconą, jeżeli podmiot ją posiada, wpisuje się na podstawie danych odpowiednio z wniosku o wpis do Centralnej Ewidencji i Informacji o Działalności Gospodarczej, danych przekazanych z Krajowego Rejestru Sądowego, danych przekazanych z Rejestru Szkół i Placówek Oświatowych albo na podstawie aktu potwierdzającego powstanie albo podjęcie działalności przez podmiot gospodarki narodowej, a jeżeli nie jest to
+możliwe – przyjmuje się nazwę podaną przez ten podmiot we wniosku RG-OP albo RG-OF.
+§ 6. 1. Adres podmiotu gospodarki narodowej wpisuje się na podstawie danych oraz informacji przekazywanych na
+podstawie przepisów ustawy z dnia 6 marca 2018 r. o Centralnej Ewidencji i Informacji o Działalności Gospodarczej i Punkcie Informacji dla Przedsiębiorcy (Dz. U. z 2026 r. poz. 30, 507 i 734), danych przekazanych z Krajowego Rejestru Sądowego, danych przekazanych z Rejestru Szkół i Placówek Oświatowych albo informacji z wniosku RG-OP albo RG-OF.
+2. Adres wpisuje się, wskazując: województwo, powiat, gminę oraz kod pocztowy, miejscowość, ulicę, numer porządkowy i numer lokalu:
+
+siedziby lub miejsca wykonywania działalności na terytorium Rzeczypospolitej Polskiej,
+
+miejsca zamieszkania osoby fizycznej prowadzącej działalność gospodarczą, a w przypadku osób mających miejsce
+zamieszkania za granicą: kraj, miejscowość, ulicę, numer porządkowy i numer lokalu,
+
+miejsca, do którego należy kierować korespondencję (w tym skrytkę pocztową), a w przypadku miejsca położonego
+za granicą: kraj, miejscowość, ulicę, numer porządkowy i numer lokalu
+
+– oraz dodatkowo opis nietypowego miejsca lokalizacji, jeżeli występuje.
+3. W przypadku adresu siedziby lub miejsca wykonywania działalności wpisuje się odpowiednio:
+
+adres siedziby organu zarządzającego – dla osoby prawnej oraz jednostki organizacyjnej niemającej osobowości
+prawnej;
+
+adres miejsca wykonywania działalności gospodarczej – dla osoby fizycznej prowadzącej działalność gospodarczą,
+jeżeli takie miejsce posiada;
+
+adres podany we wniosku RG-OP – dla wspólnoty mieszkaniowej.
+§ 7. Formę prawną podmiotu gospodarki narodowej wpisuje się jako:
+
+podstawową formę prawną (kod jednoznakowy):
+
+osoba prawna (kod 1),
+
+jednostka organizacyjna niemająca osobowości prawnej (kod 2),
+
+osoba fizyczna prowadząca działalność gospodarczą (kod 9);
+
+szczególną formę prawną (kod trzyznakowy), wskazując, czy podmiot jest zaklasyfikowany do jednej z następujących
+grup:
+
+spółki cywilne prowadzące działalność na podstawie umowy zawartej zgodnie z ustawą z dnia 23 kwietnia
+1964 r. – Kodeks cywilny (Dz. U. z 2026 r. poz. 795) (kod 019),
+
+spółki, o których mowa w przepisach ustaw innych niż ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny
+i ustawa z dnia 15 września 2000 r. – Kodeks spółek handlowych (Dz. U. z 2024 r. poz. 18 i 96 oraz z 2026 r.
+poz. 176, 187, 644 i 1440), lub formy prawne, do których stosuje się przepisy o spółkach (kod 023),
+
+uczelnie (kod 044),
+
+Dziennik Ustaw
+
+Poz. 1676
+
+instytuty naukowe Polskiej Akademii Nauk (kod 045),
+
+fundacje rodzinne (kod 048),
+
+fundusze (kod 049),
+
+Kościół Katolicki (kod 050),
+
+inne kościoły albo związki wyznaniowe (kod 051),
+
+europejskie ugrupowanie współpracy terytorialnej (kod 053),
+
+stowarzyszenia niewpisane do Krajowego Rejestru Sądowego (kod 055),
+
+organizacje społeczne oddzielnie niewymienione niewpisane do Krajowego Rejestru Sądowego (kod 060),
+
+partie polityczne (kod 070),
+
+m) samorządy gospodarcze i zawodowe niewpisane do Krajowego Rejestru Sądowego (kod 076),
+
+przedstawicielstwa zagraniczne (kod 080),
+
+wspólnoty mieszkaniowe (kod 085),
+
+osoby fizyczne prowadzące działalność gospodarczą (kod 099),
+
+proste spółki akcyjne (kod 113),
+
+europejskie zgrupowania interesów gospodarczych (kod 114),
+
+spółki partnerskie (kod 115),
+
+spółki akcyjne (kod 116),
+
+spółki z ograniczoną odpowiedzialnością (kod 117),
+
+spółki jawne (kod 118),
+
+w) spółki komandytowe (kod 120),
+
+spółki komandytowo-akcyjne (kod 121),
+
+spółki europejskie (kod 122),
+
+przedsiębiorstwa państwowe (kod 124),
+
+za) towarzystwa ubezpieczeń wzajemnych (kod 126),
+zb) instytucje gospodarki budżetowej (kod 132),
+zc) związki zawodowe rolników indywidualnych (kod 133),
+zd) towarzystwa reasekuracji wzajemnej (kod 134),
+ze) główne oddziały zagranicznych zakładów reasekuracji (kod 135),
+zf) główne oddziały zagranicznych zakładów ubezpieczeń (kod 136),
+zg) ogólnokrajowe zrzeszenia międzybranżowe (kod 137),
+zh) ogólnokrajowe związki międzybranżowe (kod 138),
+zi) spółdzielnie (kod 140),
+zj) spółdzielnie europejskie (kod 142),
+zk) związki rolników, kółek i organizacji rolniczych (kod 143),
+zl) związki rewizyjne spółdzielni (kod 144),
+zm) związki rolniczych zrzeszeń branżowych (kod 145),
+zn) samodzielne publiczne zakłady opieki zdrowotnej (kod 146),
+zo) cechy rzemieślnicze (kod 147),
+zp) fundacje (kod 148),
+zq) uczniowskie kluby sportowe (kod 150),
+zr) kluby sportowe (kod 151),
+zs) izby rzemieślnicze (kod 152),
+
+Dziennik Ustaw
+
+zt) Związek Rzemiosła Polskiego (kod 154),
+zu) stowarzyszenia (kod 155),
+zv) związki stowarzyszeń (kod 156),
+zw) związki sportowe (kod 158),
+zx) polskie związki sportowe (kod 159),
+zy) inne organizacje społeczne lub zawodowe (kod 160),
+zz) zrzeszenia handlu i usług (kod 163),
+zza) zrzeszenia transportu (kod 164),
+zzb) instytuty badawcze i instytuty działające w ramach Sieci Badawczej Łukasiewicz (kod 165),
+zzc) ogólnokrajowe reprezentacje zrzeszeń handlu i usług (kod 166),
+zzd) ogólnokrajowe reprezentacje zrzeszeń transportu (kod 167),
+zze) inne organizacje podmiotów gospodarczych (kod 168),
+zzf) izby gospodarcze (kod 169),
+zzg) związki zawodowe (kod 172),
+zzh) związki pracodawców (kod 174),
+zzi) federacje/konfederacje związków pracodawców (kod 175),
+zzj) kółka rolnicze (kod 177),
+zzk) rolnicze zrzeszenia branżowe (kod 178),
+zzl) oddziały zagranicznych przedsiębiorców (kod 179),
+zzm) spółdzielcze kasy oszczędnościowo-kredytowe (kod 180),
+zzn) stowarzyszenia ogrodowe (kod 181),
+zzo) związki stowarzyszeń ogrodowych (kod 182),
+zzp) jednostki terenowe stowarzyszeń posiadające osobowość prawną (kod 183),
+zzq) jednostki organizacyjne związków zawodowych posiadające osobowość prawną (kod 184),
+zzr) przedszkola publiczne (kod 381),
+zzs) przedszkola niepubliczne (kod 382),
+zzt) publiczne szkoły podstawowe (kod 383),
+zzu) publiczne szkoły ponadpodstawowe (kod 385),
+zzv) publiczne szkoły artystyczne (kod 387),
+zzw) niepubliczne szkoły podstawowe (kod 388),
+zzx) niepubliczne szkoły ponadpodstawowe (kod 390),
+zzy) niepubliczne szkoły artystyczne (kod 392),
+zzz) publiczne placówki systemu oświaty (kod 393),
+zzza) niepubliczne placówki systemu oświaty (kod 394),
+zzzb) inne publiczne jednostki organizacyjne systemu oświaty (kod 395),
+zzzc) inne niepubliczne jednostki organizacyjne systemu oświaty (kod 396),
+zzzd) zespoły szkół i placówek systemu oświaty (kod 399),
+zzze) organy administracji rządowej (kod 401),
+zzzf) organy kontroli państwowej i ochrony prawa (kod 402),
+zzzg) wspólnoty samorządowe (kod 403),
+zzzh) sądy i trybunały (kod 406),
+zzzi) Skarb Państwa (kod 409),
+
+Poz. 1676
+
+Dziennik Ustaw
+
+Poz. 1676
+
+zzzj) państwowe jednostki organizacyjne (kod 428),
+zzzk) gminne samorządowe jednostki organizacyjne (kod 429),
+zzzl) powiatowe samorządowe jednostki organizacyjne (kod 430),
+zzzm) wojewódzkie samorządowe jednostki organizacyjne (kod 431),
+zzzn) związki metropolitalne (kod 432),
+zzzo) jednostki organizacyjne związków metropolitalnych (kod 433),
+zzzp) inne państwowe lub samorządowe osoby prawne w rozumieniu art. 9 pkt 14 ustawy z dnia 27 sierpnia 2009 r.
+o finansach publicznych (Dz. U. z 2026 r. poz. 1447, 1556 i 1590) (kod 439),
+zzzq) bez szczególnej formy prawnej (kod 999).
+§ 8. Forma własności jest wpisywana na podstawie informacji o procentowym udziale własności:
+
+Skarbu Państwa,
+
+państwowych osób prawnych,
+
+jednostek samorządu terytorialnego lub samorządowych osób prawnych,
+
+krajowych osób fizycznych,
+
+pozostałych krajowych jednostek prywatnych,
+
+osób zagranicznych
+
+– w ogólnej wartości kapitału.
+§ 9. 1. Wykonywaną działalność wpisuje się w postaci wykazu przedmiotów działalności kodowanych według Polskiej
+Klasyfikacji Działalności (PKD) na poziomie podklasy.
+2. Przedmiot działalności wpisuje się odpowiednio – w przypadku:
+
+osób prawnych i jednostek organizacyjnych niemających osobowości prawnej:
+
+wpisanych do rejestru stowarzyszeń, innych organizacji społecznych i zawodowych, fundacji oraz samodzielnych publicznych zakładów opieki zdrowotnej Krajowego Rejestru Sądowego – na podstawie danych przekazywanych z Centralnego Rejestru Podmiotów – Krajowej Ewidencji Podatników,
+
+wpisanych do rejestru stowarzyszeń, innych organizacji społecznych i zawodowych, fundacji oraz samodzielnych publicznych zakładów opieki zdrowotnej, a także do rejestru przedsiębiorców Krajowego Rejestru Sądowego – na podstawie danych przekazywanych z Krajowego Rejestru Sądowego,
+
+wpisanych do rejestru przedsiębiorców Krajowego Rejestru Sądowego – na podstawie danych przekazywanych
+z Krajowego Rejestru Sądowego,
+
+przedszkoli, szkół, placówek i innych jednostek organizacyjnych, o których mowa w art. 2 ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe (Dz. U. z 2026 r. poz. 820, z późn. zm.1)), i ich zespołów – na podstawie danych
+przekazanych z Rejestru Szkół i Placówek Oświatowych,
+
+kościołów i związków wyznaniowych, jednostek i zakładów budżetowych, innych podmiotów i organizacji nieprowadzących działalności gospodarczej – na podstawie określonego w statucie przedmiotu działalności, dla którego zostały utworzone,
+
+pozostałych, niewymienionych w lit. a–e – na podstawie danych wskazanych we wniosku RG-OP i dokumentów,
+o których mowa w art. 42 ust. 6 zdanie drugie ustawy o statystyce publicznej;
+
+osób fizycznych prowadzących działalność gospodarczą odrębnie dla:
+
+działalności wpisanej do Centralnej Ewidencji i Informacji o Działalności Gospodarczej – na podstawie danych
+przekazywanych z Centralnej Ewidencji i Informacji o Działalności Gospodarczej,
+
+działalności rolniczej – na podstawie danych wskazanych we wniosku RG-OF,
+
+pozostałej działalności, niewymienionej w lit. a i b – na podstawie danych wskazanych we wniosku RG-OF i dokumentów, o których mowa w art. 42 ust. 6 zdanie drugie ustawy o statystyce publicznej;
+
+Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2026 r. poz. 904, 982, 1036, 1123, 1527 i 1605.
+
+Dziennik Ustaw
+
+Poz. 1676
+
+jednostek lokalnych – na podstawie:
+
+informacji z wniosku RG-OP albo RG-OF złożonego przez podmiot gospodarki narodowej,
+
+informacji z wniosku o wpis do Centralnej Ewidencji i Informacji o Działalności Gospodarczej,
+
+danych przekazanych z Rejestru Szkół i Placówek Oświatowych.
+
+3. Podmioty, o których mowa w ust. 2, określając przedmiot przeważającej działalności, kierują się zasadami określonymi w rozporządzeniu Rady Ministrów z dnia 18 grudnia 2024 r. w sprawie Polskiej Klasyfikacji Działalności (PKD) (Dz. U.
+poz. 1936).
+§ 10. W przypadku informacji, o których mowa w art. 42 ust. 3 pkt 5 ustawy o statystyce publicznej, wpisuje się odpowiednio daty:
+
+powstania podmiotu – w przypadku:
+
+osób fizycznych wpisanych do Centralnej Ewidencji i Informacji o Działalności Gospodarczej – datę rozpoczęcia
+działalności gospodarczej,
+
+podmiotów podlegających wpisowi do rejestru lub ewidencji – datę wpisu do rejestru lub ewidencji w organie
+rejestrowym lub ewidencyjnym,
+
+pozostałych podmiotów – datę powołania lub rozpoczęcia działalności;
+
+rozpoczęcia działalności – w przypadku:
+
+podmiotów podlegających wpisowi do rejestru lub ewidencji – datę rozpoczęcia działalności wskazaną w rejestrze lub ewidencji, jeżeli występuje,
+
+pozostałych podmiotów – datę dokonania pierwszej czynności w zakresie działalności, dla której prowadzenia
+podmiot został utworzony;
+
+zawieszenia działalności – w przypadku:
+
+osób fizycznych wpisanych do Centralnej Ewidencji i Informacji o Działalności Gospodarczej – datę zawieszenia
+wykonywania działalności gospodarczej wskazaną w Centralnej Ewidencji i Informacji o Działalności Gospodarczej,
+
+podmiotów podlegających wpisowi do Krajowego Rejestru Sądowego – datę zawieszenia wykonywania działalności gospodarczej wskazaną w Krajowym Rejestrze Sądowym,
+
+pozostałych podmiotów – datę, z którą ustaje na czas określony działalność podmiotu;
+
+wznowienia działalności – datę, od której została podjęta przez podmiot działalność uprzednio zawieszona;
+
+zakończenia działalności:
+
+w przypadku:
+– osób fizycznych wpisanych do Centralnej Ewidencji i Informacji o Działalności Gospodarczej – datę zaprzestania wykonywania działalności gospodarczej podaną we wniosku o wpis do Centralnej Ewidencji i Informacji o Działalności Gospodarczej,
+– podmiotów podlegających wpisowi do odpowiedniego rejestru lub ewidencji – datę skreślenia z tego rejestru
+lub z tej ewidencji,
+– pozostałych podmiotów – datę podaną w akcie likwidującym podmiot, albo
+
+datę podaną przez podmiot we wniosku RG-OP albo RG-OF.
+
+§ 11. 1. Numer identyfikacyjny REGON jest nadawany dla każdego podmiotu gospodarki narodowej wpisanego w rejestrze REGON oraz jego jednostki lokalnej.
+2. Numer identyfikacyjny REGON podmiotu gospodarki narodowej skreślonego z rejestru REGON jest przechowywany w zbiorze historycznym i nie jest wykorzystywany do identyfikacji innego podmiotu.
+3. Numer identyfikacyjny REGON podmiotu gospodarki narodowej składa się z dziewięciu cyfr, które nie mogą mieć
+ukrytego lub jawnego charakteru znaczącego, określającego pewne cechy podmiotu, przy czym osiem pierwszych cyfr stanowi liczbę porządkową, a dziewiąta – cyfrę kontrolną.
+
+Dziennik Ustaw
+
+Poz. 1676
+
+4. Numer identyfikacyjny REGON podmiotu gospodarki narodowej pozostaje niezmieniony w czasie istnienia tego
+podmiotu i nie przechodzi na następcę prawnego.
+5. Zmiany cech podmiotu gospodarki narodowej objętych wpisem do rejestru REGON nie powodują nadania nowego
+numeru identyfikacyjnego REGON, z wyjątkiem zmiany szczególnej formy prawnej tego podmiotu, która powoduje:
+
+skreślenie podmiotu z rejestru REGON;
+
+ponowny wpis tego podmiotu do rejestru REGON z nadaniem mu nowego numeru identyfikacyjnego REGON.
+6. Nowy numer identyfikacyjny REGON nie jest nadawany w przypadku:
+
+przekształcenia:
+
+przedsiębiorstwa państwowego w jednoosobową spółkę Skarbu Państwa,
+
+spółki handlowej w inną spółkę handlową,
+
+spółki cywilnej w spółkę handlową,
+
+państwowej jednostki organizacyjnej w samorządową jednostkę organizacyjną,
+
+samorządowej jednostki organizacyjnej w państwową jednostkę organizacyjną,
+
+samorządowej jednostki organizacyjnej w inną samorządową jednostkę organizacyjną,
+
+samodzielnego publicznego zakładu opieki zdrowotnej w spółkę kapitałową,
+
+stowarzyszenia zwykłego w stowarzyszenie,
+
+towarzystwa ubezpieczeń wzajemnych w spółkę akcyjną,
+
+towarzystwa reasekuracji wzajemnej w spółkę akcyjną;
+
+likwidacji i ponownego podjęcia działalności gospodarczej przez osobę fizyczną;
+
+zmiany szczególnej formy prawnej wynikającej ze zmiany kodów szczególnych form prawnych, o których mowa
+w § 7 pkt 2.
+
+7. Numer identyfikacyjny REGON jednostki lokalnej składa się z czternastu cyfr, przy czym pierwszych dziewięć cyfr
+jest tożsame z numerem identyfikacyjnym REGON osoby prawnej, jednostki organizacyjnej niemającej osobowości prawnej lub osoby fizycznej prowadzącej działalność gospodarczą, cztery kolejne cyfry są liczbą porządkową przypisaną jednostce lokalnej, a czternasta cyfra – cyfrą kontrolną.
+§ 12. 1. Wpisy spółek kapitałowych w organizacji, o których mowa w art. 161, art. 300[11] i art. 323 ustawy z dnia
+15 września 2000 r. – Kodeks spółek handlowych, zostają skreślone z rejestru REGON z urzędu w przypadku niewpisania
+ich do Krajowego Rejestru Sądowego po upływie dwóch lat od dnia wpisu do rejestru REGON.
+2. Wpisy fundacji rodzinnych w organizacji, o których mowa w art. 23 ustawy z dnia 26 stycznia 2023 r. o fundacji
+rodzinnej (Dz. U. poz. 326 i 825), zostają skreślone z rejestru REGON z urzędu w przypadku niewpisania ich do rejestru
+fundacji rodzinnych po upływie dwóch lat od dnia wpisu do rejestru REGON.
+§ 13. Rejestr REGON jest prowadzony w sposób zapewniający udostępnianie wyciągów danych zawartych w tym rejestrze, o których mowa w art. 45 ust. 3 ustawy o statystyce publicznej, z niewięcej niż 10 ostatnich stanów rocznych tego
+rejestru.
+§ 14. Przewidywana liczba pracujących jest aktualizowana w rejestrze REGON raz na kwartał na podstawie danych
+przekazywanych z systemów informacyjnych Zakładu Ubezpieczeń Społecznych.
+§ 15. Wzory formularzy zaświadczeń o nadanym numerze identyfikacyjnym REGON, o których mowa w art. 43 ust. 3
+ustawy o statystyce publicznej, są określone w załącznikach nr 3–12 do rozporządzenia.
+§ 16. Wnioski:
+
+RG-OP „Wniosek o wpis do krajowego rejestru urzędowego podmiotów gospodarki narodowej, o zmianę cech objętych wpisem, o skreślenie wpisu osoby prawnej, jednostki organizacyjnej niemającej osobowości prawnej lub ich
+jednostki lokalnej”,
+
+Dziennik Ustaw
+
+Poz. 1676
+
+RG-OF „Wniosek o wpis do krajowego rejestru urzędowego podmiotów gospodarki narodowej, o zmianę cech objętych wpisem, o skreślenie wpisu osoby fizycznej prowadzącej działalność gospodarczą lub jej jednostki lokalnej niepodlegających wpisowi do CEIDG”
+
+– złożone na formularzach zgodnych z wzorami określonymi na podstawie dotychczasowych przepisów i nierozpatrzone
+przed dniem wejścia w życie rozporządzenia, stanowią podstawę wpisu lub odmowy wpisu w rejestrze REGON.
+§ 17. Złożone do urzędów statystycznych przez osoby prawne, jednostki organizacyjne niemające osobowości prawnej
+lub osoby fizyczne prowadzące działalność gospodarczą żądania wydania zaświadczeń o nadanym im i ich jednostkom
+lokalnym numerze identyfikacyjnym, które nie zostały rozpatrzone przed dniem wejścia w życie rozporządzenia, stanowią
+podstawę do wydania tych zaświadczeń na formularzach zgodnych ze wzorami określonymi w załącznikach nr 3–12 do
+rozporządzenia.
+§ 18. Rozporządzenie wchodzi w życie z dniem 17 grudnia 2026 r., z wyjątkiem przepisów § 7 pkt 2 lit. zq i zr, które
+wchodzą w życie z dniem 1 kwietnia 2027 r.2)
+Prezes Rady Ministrów: D. Tusk
+
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Rady Ministrów z dnia 30 listopada 2015 r. w sprawie sposobu i metodologii prowadzenia i aktualizacji krajowego rejestru urzędowego podmiotów gospodarki narodowej, wzorów wniosków, ankiet
+i zaświadczeń (Dz. U. poz. 2009, z 2016 r. poz. 1821, z 2017 r. poz. 1100, z 2019 r. poz. 1110, z 2020 r. poz. 560, z 2023 r. poz. 964
+oraz z 2024 r. poz. 1941), które traci moc z dniem wejścia w życie niniejszego rozporządzenia zgodnie z art. 18 ustawy z dnia
+21 listopada 2025 r. o zmianie ustawy o statystyce publicznej oraz niektórych innych ustaw (Dz. U. poz. 1792).
+
+Dziennik Ustaw
+
+Poz. 1676
+Załączniki do rozporządzenia Rady Ministrów
+z dnia 3 grudnia 2026 r. (Dz. U. poz. 1676)
+
+Załącznik
+Załączniki do rozporządzenia Rady Ministrów z dnia 3 grudnia 2026 r. (Dz.
+U. poz. ) nr 1
+Załącznik nr 1
+WZÓR
+WZÓR
+
+RG-OP
+Wniosek o wpis do rejestru REGON,
+o zmianę cech objętych wpisem, o skreślenie wpisu
+osoby prawnej, jednostki organizacyjnej niemającej osobowości prawnej
+lub ich jednostki lokalnej
+• We wniosku należy podać dane podmiotu, którego wniosek o wpis, zmianę wpisu albo skreślenie dotyczy, lub jego jednostki lokalnej, której
+wniosek dotyczy; numer identyfikacyjny REGON, o ile został nadany.
+• Informacje o podmiocie, tj. osobie prawnej / jednostce organizacyjnej niemającej osobowości prawnej, są oznaczone literą P, informacje
+o jednostce lokalnej ww. podmiotu – literą L.
+• Wniosek należy wypełnić drukowanymi literami, w przypadku pól wyboru należy zaznaczyć właściwe pole.
+
+01. (P) Podstawowa forma prawna podmiotu
+□ 1 – osoba prawna
+
+□ 2 – jednostka organizacyjna niemająca osobowości prawnej
+
+02. (P) Szczególna forma prawna podmiotu
+
+(np. spółka cywilna, wspólnota mieszkaniowa)
+
+03. (P, L) Rodzaj zgłoszenia
+– wpis osoby prawnej lub
+□ 1jednostki
+organizacyjnej niemającej osobowości prawnej
+
+2 – wpis jednostki lokalnej
+3 – zmiana cech objętych wpisem
+4 – skreślenie wpisu
+
+data rozpoczęcia działalności
+
+____-__-__
+
+data rozpoczęcia działalności
+
+____-__-__
+
+data zaistnienia zmiany
+
+____-__-__
+
+data zakończenia działalności
+
+____-__-__
+
+(RRRR–MM– DD)
+
+(RRRR–MM– DD)
+
+(RRRR–MM– DD)
+(RRRR–MM– DD)
+
+_________ _____
+__________
+
+04. (P, L) Numer identyfikacyjny REGON
+05. (P, L) NIP
+06. (P, L) Nazwa
+07. (P) Nazwa skrócona (jeśli istnieje)
+08. (P, L) Adres siedziby
+8.1. Województwo
+
+8.2. Powiat
+
+8.3. Gmina/miasto/ dzielnica
+
+8.4. Miejscowość
+
+8.5. Ulica
+
+8.8. Kod pocztowy
+
+8.9. Opis nietypowego miejsca lokalizacji
+
+__-___
+
+8.6. Numer porządkowy
+
+09. (P, L) Dane kontaktowe
+9.1. Numer telefonu
+
+9.2. Numer faksu
+
+9.3. Adres e-mail
+
+9.4. Adres strony internetowej
+
+□ Rezygnacja z wpisu numeru telefonu
+□ Sprzeciwiam się udostępnieniu ww. danej*
+
+8.7. Numer lokalu
+
+□ Rezygnacja z wpisu numeru faksu
+□ Sprzeciwiam się udostępnieniu ww. danej*
+
+□ Rezygnacja z wpisu adresu email
+□ Sprzeciwiam się udostępnieniu ww. danej*
+
+□ Rezygnacja z wpisu adresu strony internetowej
+□ Sprzeciwiam się udostępnieniu ww. danej*
+
+10. (P, L) Informacje dotyczące gospodarstwa rolnego
+10.1. Powierzchnia ogólna gospodarstwa
+10.2. Powierzchnia użytków rolnych
+………. , …….
+………. , …….
+rolnego
+hektary ary
+hektary ary
+□ Sprzeciwiam się udostępnieniu adresu do doręczeń*
+11. (P) Adres do doręczeń
+11.1. Korespondencję należy
+□ 1 – wymieniony w informacji nr 8.1–8.9
+kierować na adres
+□ 2 – inny lub do skrytki pocztowej; należy wypełnić odpowiednio informacje nr 11.2–11.13
+11.2. Kraj
+
+11.3. Województwo
+
+11.4. Powiat
+
+11.6. Miejscowość
+
+11.7. Ulica
+
+11.10. Kod pocztowy
+
+11.11. Skrytka pocztowa
+
+_ _- _ _ _
+
+11.5. Gmina/miasto/dzielnica
+11.8. Numer porządkowy
+
+11.9. Numer lokalu
+
+11.12. Opis nietypowego miejsca lokalizacji
+11.13. Nazwa podmiotu, na którego adres jest kierowana korespondencja
+*Nie ma zastosowania do podmiotów publicznych i nie dotyczy danych ujawnianych w innych rejestrach, a także danych kontaktowych przekazywanych z CRP KEP, w przypadku gdy podmiot
+wyraził zgodę na ich udostępnienie – art. 45 ust. 1b ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej (Dz. U. z 2026 r. poz. 851).
+
+Dziennik Ustaw
+
+– 10 –
+
+Poz. 1676
+
+12. (P) Adres do doręczeń elektronicznych
+
+□ Sprzeciwiam się udostępnieniu adresu do doręczeń elektronicznych*
+……….……….……….……….……….
+
+13. (P) Sposób powstania podmiotu
+Podmiot powstał
+1 – jako jednostka nowo zorganizowana
+2 – na bazie innych podmiotów; w pozycji a–d należy podać (maksymalnie cztery) numery
+identyfikacyjne REGON (9-cyfrowe) i nazwy podmiotów, na których bazie powstał podmiot
+
+_________
+
+14. (P, L) Rejestracja
+14.1. Podstawa prawna
+działania
+
+_________
+
+_________
+
+_________
+
+1 – rejestracja w organie rejestrowym/ewidencyjnym; należy wypełnić informacje nr 14.2–14.6
+
+2 – powołanie ustawą; należy wypełnić informację nr 14.6
+3 – inna; należy wypełnić informację nr 14.6
+
+14.2. Nazwa rejestru/ewidencji
+
+14.3. Nazwa organu rejestrowego/ewidencyjnego
+14.4. Numer nadany przez organ rejestrowy/ewidencyjny
+
+____-__-__
+
+14.5. Data wpisu do rejestru/ewidencji
+
+14.6. Data powstania podmiotu
+
+(RRRR–MM– DD)
+
+15. (P) Forma własności
+Procentowy udział
+własności w ogólnej
+wartości kapitału
+
+16. (P) Typ jednostki
+prawa budżetowego
+
+(RRRR–MM–DD)
+
+własność
+
+____-__-__
+
+własność
+
+Skarbu Państwa
+
+krajowych osób fizycznych
+
+państwowych osób prawnych
+
+pozostałych krajowych jednostek prywatnych
+
+jednostek samorządu terytorialnego
+lub samorządowych osób prawnych
+
+osób zagranicznych
+
+1 – jednostka budżetowa
+
+2 – samorządowy zakład budżetowy
+
+18. (P) Nazwa organu założycielskiego/nadzorującego
+19. (P, L) Przewidywana liczba pracujących
+
+17. (L) Czy jednostka lokalna samodzielnie □ 1 – tak
+sporządza sprawozdanie finansowe?
+□ 2 – nie
+
+_____
+
+20. (P, L) Kody wykonywanych przedmiotów działalności według Polskiej Klasyfikacji Działalności (PKD)
+
+Po wprowadzeniu nowej klasyfikacji PKD przy składaniu wniosku o zmianę cech objętych wpisem, należy podać wszystkie wykonywane rodzaje działalności według
+nowej klasyfikacji PKD, w tym działalność przeważającą. Aktualna klasyfikacja PKD jest dostępna na stronie https://stat.gov.pl/Klasyfikacje/
+
+Zgłaszam pełny wykaz działalności
+Przedmiot przeważającej działalności
+Pozostałe działalności
+(10 i dalsze w załączniku RG-RD)
+
+____
+
+Liczba załączników RG-RD
+
+_____
+_____
+_____
+_____
+_____
+
+21. (P, L) Data zawieszenia działalności
+
+□ wykreślenie
+
+□ wykreślenie
+
+□ wykreślenie
+
+□ wykreślenie
+
+_________
+
+□ wykreślenie
+□ wykreślenie
+□ wykreślenie
+
+____-__-__
+
+(RRRR–MM–DD)
+
+□ wykreślenie
+
+22. (P, L) Data wznowienia działalności
+
+____-__-__
+23. (P) Sposób likwidacji
+Podmiot został
+zlikwidowany
+
+_____
+_____
+_____
+_____
+
+(RRRR–MM–DD)
+
+1 – całkowicie
+2 – w wyniku podziału, połączenia lub innych przekształceń; w poz. a–d należy podać
+(maksymalnie cztery) numery identyfikacyjne REGON (9-cyfrowe) i nazwy następców prawnych
+
+24. (P) Liczba załączników RG-SC
+
+_________
+
+_________
+
+_________
+
+____
+
+Stan wpisu można potwierdzić na stronie GUS: https://wyszukiwarkaregon.stat.gov.pl/. W przypadku niezgodności danych w rejestrze ze stanem
+faktycznym należy zaktualizować wpis.
+Klauzula informacyjna RODO dot. rejestru REGON: https://bip.stat.gov.pl/rodo/klauzule-informacyjne/rejestr-regon/.
+
+..................................................................................................................................... .......................................
+(imię i nazwisko osoby uprawnionej do zgłoszenia wniosku, numer telefonu)
+
+(data)
+
+.....................................
+(podpis)
+
+Dziennik Ustaw
+
+– 11 –
+
+Poz. 1676
+RG-RD
+
+WYKONYWANA DZIAŁALNOŚĆ
+Załącznik do wniosku RG-OP lub RG-OF
+
+_________
+
+01. Numer identyfikacyjny REGON podmiotu, którego
+zgłoszenie dotyczy (o ile został nadany)
+
+02. Data zaistnienia zmiany (dla odp. 3 w informacji nr 03 wniosku RG-OP
+lub dla odp. 3 w informacji nr 02 wniosku RG-OF)
+
+_____
+
+_ _ _ _- _ _ - _ _
+
+(RRRR–MM–DD)
+cd. informacji nr 20.1 z wniosku RG-OP lub informacji nr 16.1 z wniosku RG-OF Przedmioty działalności według Polskiej Klasyfikacji Działalności
+
+Opis rodzaju działalności
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+Kontynuacja w kolejnym dokumencie RG-RD
+
+Dziennik Ustaw
+
+– 12 –
+
+Poz. 1676
+
+RG-SC
+
+Informacja o wspólnikach spółki cywilnej
+Załącznik do wniosku RG-OP
+
+01. Dane spółki cywilnej
+1.1. Nazwa spółki cywilnej
+1.2. Numer identyfikacyjny REGON spółki
+cywilnej
+
+_________
+
+02. Dane wspólnika spółki cywilnej*: wpis wspólnika 
+2.1. Nazwisko
+
+1.3. Identyfikator
+podatkowy NIP
+
+zmiana danych 
+
+2.2. Imię pierwsze
+
+__________
+
+wykreślenie wspólnika 
+2.3. Imię drugie
+
+2.4. Firma
+2.5. Numer identyfikacyjny REGON _ _ _ _ _ _ _ _ _
+03. Dane wspólnika spółki cywilnej*: wpis wspólnika 
+3.1. Nazwisko
+
+2.6. Numer PESEL _ _ _ _ _ _ _ _ _ _ _
+zmiana danych 
+
+3.2. Imię pierwsze
+
+wykreślenie wspólnika 
+3.3. Imię drugie
+
+3.4. Firma
+3.5. Numer identyfikacyjny REGON _ _ _ _ _ _ _ _ _
+
+3.6. Numer PESEL _ _ _ _ _ _ _ _ _ _ _
+
+*Poszczególne pola dotyczące wspólnika wypełnia się zgodnie z formą prawną wspólnika.
+
+04. Dane wspólnika spółki cywilnej*: wpis wspólnika 
+4.1. Nazwisko
+
+zmiana danych 
+4.2. Imię pierwsze
+
+wykreślenie wspólnika 
+4.3. Imię drugie
+
+4.4. Firma
+4.5. Numer identyfikacyjny REGON _ _ _ _ _ _ _ _ _
+
+4.6. Numer PESEL _ _ _ _ _ _ _ _ _ _ _
+
+05. Dane wspólnika spółki cywilnej*: wpis wspólnika 
+5.1. Nazwisko
+
+zmiana danych 
+5.2. Imię pierwsze
+
+wykreślenie wspólnika 
+5.3. Imię drugie
+
+5.4. Firma
+5.5. Numer identyfikacyjny REGON_ _ _ _ _ _ _ _ _
+06. Dane wspólnika spółki cywilnej*: wpis wspólnika 
+6.1. Nazwisko
+
+5.6. Numer PESEL_ _ _ _ _ _ _ _ _ _ _
+
+zmiana danych 
+6.2. Imię pierwsze
+
+wykreślenie wspólnika 
+6.3. Imię drugie
+
+6.4. Firma
+6.5. Numer identyfikacyjny REGON _ _ _ _ _ _ _ _ _
+
+6.6. Numer PESEL_ _ _ _ _ _ _ _ _ _ _
+
+*Poszczególne pola dotyczące wspólnika wypełnia się zgodnie z formą prawną wspólnika.
+
+..............................................................................................................................
+
+....................................
+
+(imię i nazwisko osoby uprawnionej do zgłoszenia wniosku, numer telefonu)
+
+(data)
+
+.......................................
+(podpis)
+
+Dziennik Ustaw
+
+– 13 –
+
+Poz. 1676
+Załącznik nr 2
+
+WZÓR
+
+Załącznik nr 2
+
+WZÓR
+
+RG-OF
+Wniosek o wpis do rejestru REGON,
+o zmianę cech objętych wpisem, o skreślenie wpisu
+osoby fizycznej prowadzącej działalność gospodarczą lub jej jednostki lokalnej
+niepodlegających wpisowi do CEIDG
+• We wniosku należy podać dane podmiotu, którego wniosek o wpis, zmianę wpisu albo skreślenie dotyczy, lub jego jednostki lokalnej,
+której wniosek dotyczy; numer identyfikacyjny REGON, o ile został nadany.
+• Informacje odnoszące się do osoby fizycznej są oznaczone literą F, dotyczące jednostki lokalnej ww. podmiotu – literą L.
+• Wniosek należy wypełnić drukowanymi literami, w przypadku pól wyboru należy zaznaczyć właściwe pole.
+
+01. (F, L) Wniosek dotyczy działalności:
+□ 1 – rolniczej
+
+□ 2 – zakładu leczniczego podmiotu leczniczego
+
+3 – innej niż wym. w inf. 01.1 i 01.2
+□ komornik □ poseł* □ senator*
+□ poseł do PE* □ pozostałej
+
+02. (F, L) Rodzaj zgłoszenia:
+
+1 – wpis osoby fizycznej prowadzącej działalność gospodarczą
+
+data rozpoczęcia działalności
+
+____-__-__
+
+2 – wpis jednostki lokalnej
+
+data rozpoczęcia działalności
+
+____-__-__
+
+3 – zmiana cech objętych wpisem
+
+data zaistnienia zmiany
+
+____-__-__
+
+4 – skreślenie wpisu
+
+data zakończenia działalności
+
+____-__-__
+
+03. (F, L) Numer identyfikacyjny REGON
+04. (F) NIP
+
+(RRRR–MM–DD)
+
+(RRRR–MM–DD)
+
+(RRRR–MM–DD)
+
+(RRRR–MM–DD)
+
+_________ _____
+__________
+
+05. (F) Dane identyfikacyjne osoby fizycznej prowadzącej działalność gospodarczą
+5.1. Obywatelstwo polskie
+5.2. Numer PESEL (o ile posiada)
+□ tak
+
+___________
+
+□ nie
+
+5.3. Nazwisko
+
+5.4. Imię pierwsze
+
+06. (F) Adres miejsca zamieszkania
+6.1. Kraj
+6.2. Województwo
+
+5.5. Imię drugie
+
+6.3. Powiat
+
+6.4. Gmina/miasto/dzielnica
+
+6.5. Miejscowość
+
+6.6. Ulica
+
+6.9. Kod pocztowy
+
+6.10. Opis nietypowego miejsca zamieszkania
+
+__-___
+
+6.7. Numer porządkowy
+
+6.8. Numer lokalu
+
+07. (F, L) Nazwa
+08. (F) Nazwa skrócona (jeśli istnieje)
+09. (F, L) Adres miejsca wykonywania działalności
+9.1. Województwo
+9.2. Powiat
+
+9.3. Gmina/miasto/dzielnica
+
+9.4. Miejscowość
+
+9.5. Ulica
+
+9.6. Numer porządkowy
+
+9.8. Kod pocztowy
+
+9.9. Opis nietypowego miejsca lokalizacji
+
+__-___
+
+□ Brak adresu miejsca wykonywania działalności
+
+10. (F, L) Dane kontaktowe
+10.1. Numer telefonu
+
+10.2. Numer faksu
+
+10.3. Adres e-mail
+
+10.4. Adres strony internetowej
+
+□ Rezygnacja z wpisu numeru telefonu
+□ Sprzeciwiam się udostępnieniu ww. danej**
+□ Rezygnacja z wpisu adresu email
+□ Sprzeciwiam się udostępnieniu ww. danej**
+
+9.7. Numer lokalu
+
+□ Rezygnacja z wpisu numeru faksu
+□ Sprzeciwiam się udostępnieniu ww. danej**
+□ Rezygnacja z wpisu adresu strony internetowej
+□ Sprzeciwiam się udostępnieniu ww. danej**
+
+* Dotyczy kadencji rozpoczynających się po dniu 31 grudnia 2025 r.
+** Nie ma zastosowania do podmiotów publicznych i nie dotyczy danych ujawnianych w innych rejestrach, a także danych kontaktowych przekazywanych z CRP KEP, w przypadku gdy podmiot
+wyraził zgodę na ich udostępnienie – art. 45 ust. 1b ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej (Dz. U. z 2026 r. poz. 851).
+
+Dziennik Ustaw
+
+– 14 –
+
+11. (F, L) Informacje dotyczące gospodarstwa rolnego
+11.1. Powierzchnia ogólna gospodarstwa rolnego
+………. , …….
+hektary
+
+12. (F) Adres do doręczeń
+12.1. Korespondencję należy
+kierować na adres
+
+12.2. Kraj
+
+Poz. 1676
+
+11.2. Powierzchnia użytków rolnych
+
+………. , …….
+
+hektary
+
+□ Sprzeciwiam się udostępnieniu adresu do doręczeń**
+
+1 – podany w informacji nr 6.1–6.10
+
+2 – podany w informacji nr 9.1–9.9
+
+3 – inny lub do skrytki pocztowej; podany w informacji nr 12.2–12.13
+
+12.3. Województwo
+
+12.4. Powiat
+
+12.6. Miejscowość
+
+12.7. Ulica
+
+12.10. Kod pocztowy
+
+12.11. Skrytka pocztowa
+
+__-___
+
+12.5. Gmina/miasto/dzielnica
+12.8. Numer porządkowy
+
+12.9. Numer lokalu
+
+12.12. Opis nietypowego miejsca lokalizacji
+12.13. Nazwa podmiotu, na którego adres jest kierowana korespondencja
+13. (F) Adres do doręczeń elektronicznych
+
+□ Sprzeciwiam się udostępnieniu adresu do doręczeń elektronicznych**
+……….……….……….……….……….
+14. (F, L) Rejestracja
+14.1. Podstawa prawna
+działania
+
+14.2. Nazwa rejestru/ewidencji
+
+1 – rejestracja w organie rejestrowym/ewidencyjnym; należy wypełnić informacje nr 14.2–14.6
+2 – inna; należy wypełnić informację nr 14.6
+
+14.3. Nazwa organu rejestrowego/ewidencyjnego
+14.4. Numer nadany przez organ rejestrowy/ewidencyjny
+14.5. Data wpisu do rejestru/ewidencji
+15. (F, L) Przewidywana liczba pracujących
+
+14.6. Data powstania podmiotu
+
+____-__-__
+(RRRR–MM–DD)
+
+____-__-__
+(RRRR–MM–DD)
+
+_____
+
+16. (F, L) Kody wykonywanych przedmiotów działalności według Polskiej Klasyfikacji Działalności (PKD)
+
+Po wprowadzeniu nowej klasyfikacji PKD przy składaniu wniosku o zmianę cech objętych wpisem, należy podać wszystkie wykonywane rodzaje działalności według
+nowej klasyfikacji PKD, w tym działalność przeważającą. Aktualna klasyfikacja PKD jest dostępna na stronie https://stat.gov.pl/Klasyfikacje/
+
+Zgłaszam pełny wykaz działalności
+
+_____
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+Przedmiot przeważającej działalności
+
+Pozostałe działalności
+(10 i dalsze w załączniku RG-RD)
+
+Liczba załączników RG-RD
+
+17. (F, L) Data zawieszenia działalności
+
+____
+18. (F, L) Data wznowienia działalności
+
+____-__-__
+
+____-__-__
+
+(RRRR–MM–DD)
+
+(RRRR–MM–DD)
+
+Stan wpisu można potwierdzić na stronie GUS: https://wyszukiwarkaregon.stat.gov.pl/. W przypadku niezgodności danych w rejestrze ze stanem
+faktycznym należy zaktualizować wpis.
+Klauzula informacyjna RODO dot. rejestru REGON: https://bip.stat.gov.pl/rodo/klauzule-informacyjne/rejestr-regon/.
+
+.............................................................................................................................
+(imię i nazwisko osoby uprawnionej do zgłoszenia wniosku, numer telefonu)
+
+......................................
+(data)
+
+............................................
+(podpis)
+
+Dziennik Ustaw
+
+– 15 –
+
+Poz. 1676
+
+RG-RD
+WYKONYWANA DZIAŁALNOŚĆ
+Załącznik do wniosku RG-OP lub RG-OF
+
+01. Numer identyfikacyjny REGON podmiotu, którego zgłoszenie
+dotyczy (o ile został nadany)
+02. Data zaistnienia zmiany (dla odp. 3 w informacji nr 03 wniosku RG-OP
+lub dla odp. 3 w informacji nr 02 wniosku RG-OF)
+
+_________
+
+_____
+
+_ _ _ _- _ _ - _ _
+
+(RRRR–MM–DD)
+cd. informacji nr 20.1 z wniosku RG-OP lub informacji nr 16.1 z wniosku RG-OF Przedmioty działalności według Polskiej Klasyfikacji Działalności
+
+Opis przedmiotu działalności
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+_____
+
+□ wykreślenie
+
+Kontynuacja w kolejnym dokumencie RG-RD
+
+Dziennik Ustaw
+
+– 16 –
+
+Poz. 1676
+Załącznik nr 3
+Załącznik nr 3
+
+WZÓR
+WZÓR
+
+GŁÓWNY URZĄD STATYSTYCZNY, Aleja Niepodległości 208, 00-925 Warszawa
+Podstawa prawna: rozporządzenie Rady Ministrów z dnia 3 grudnia 2026 r. (Dz. U. poz. 1676)
+
+KRAJOWY REJESTR URZĘDOWY PODMIOTÓW GOSPODARKI NARODOWEJ
+URZĄD STATYSTYCZNY W ................................................................................
+adres
+tel.: (XX) XXXXXXX, faks: (XX) XXXXXXX, e-mail: XXXXXX@stat.gov.pl
+
+data: .......................
+
+ZAŚWIADCZENIE
+o numerze identyfikacyjnym REGON
+Zaświadcza się, że osoba prawna / jednostka organizacyjna niemająca osobowości prawnej
+o nazwie: ............................................................................................................................................................................................................................
+i siedzibie w: województwo ..............................................................................................................................................................................
+powiat .......................................................................... gmina.......................................................................................................................................
+adres: ....................................................................................................................................................................................................................................
+
+.......................................................................................................................................................................................................................................
+
+jest wpisana do rejestru REGON i ma nadany następujący numer identyfikacyjny:
+
+999999999
+Do powyższego numeru przypisane są między innymi następujące informacje:
+Szczególna forma prawna: XXX opis
+XXX opis
+Własność:
+Przedmiot przeważającej działalności:
+wg Polskiej Klasyfikacji Działalności (PKD)
+
+XXXXX
+
+opis
+
+Liczba jednostek lokalnych: XXXX
+Zaświadczenia o numerach identyfikacyjnych REGON nadanych jednostkom lokalnym
+są drukowane odrębnie.*
+
+(pieczęć Urzędu Statystycznego)*
+
+..................................................................................
+(podpis Dyrektora Urzędu Statystycznego
+lub osoby upoważnionej)*
+
+Nie dotyczy, jeżeli doręczenia dokonano za pomocą środków komunikacji elektronicznej, o których mowa w ustawie
+z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691).
+
+Dziennik Ustaw
+
+– 17 –
+
+Poz. 1676
+Załącznik nr 4
+Załącznik nr 4
+
+WZÓR
+WZÓR
+
+GŁÓWNY URZĄD STATYSTYCZNY, Aleja Niepodległości 208, 00-925 Warszawa
+Podstawa prawna: rozporządzenie Rady Ministrów z dnia 3 grudnia 2026 r. (Dz. U. poz. 1676)
+
+KRAJOWY REJESTR URZĘDOWY PODMIOTÓW GOSPODARKI NARODOWEJ
+URZĄD STATYSTYCZNY W ................................................................................
+adres
+tel.: (XX) XXXXXXX, faks: (XX) XXXXXXX, e-mail: XXXXXX@stat.gov.pl
+
+data: .......................
+
+ZAŚWIADCZENIE
+
+o numerze identyfikacyjnym REGON
+Zaświadcza się, że Pan/Pani .............................................................................................................................................
+jest wpisany/wpisana do rejestru REGON i ma nadany następujący numer identyfikacyjny:
+
+999999999
+Działalność gospodarcza podlegająca wpisowi do CEIDG jest prowadzona pod nazwą:
+............................................................................................................................. ..............................................................................
+w: województwo ............................................................................................................................. ........................................................
+powiat ........................................................................ gmina..................................................................................................................
+adres: ............................................................................................................................. ..........................................................................
+............................................................................................................................. ...........................................................................
+Przedmiot przeważającej działalności:
+wg Polskiej Klasyfikacji Działalności (PKD)
+XXXXX
+opis
+
+Działalność gospodarcza, która nie jest wpisana do CEIDG, jest prowadzona pod nazwą:
+............................................................................................................................. ..............................................................................
+w: województwo ............................................................................................................................. ........................................................
+powiat ........................................................................ gmina..................................................................................................................
+adres: ............................................................................................................................. ...........................................................................
+............................................................................................................................. .............................................................................
+Przedmiot przeważającej działalności:
+wg Polskiej Klasyfikacji Działalności (PKD)
+XXXXX
+opis
+
+Działalność rolnicza jest prowadzona pod nazwą:
+............................................................................................................................. ..............................................................................
+w: województwo ............................................................................................................................. ........................................................
+powiat ........................................................................ gmina..................................................................................................................
+adres: ............................................................................................................................. .........................................................................
+............................................................................................................................. ..........................................................................
+Przedmiot przeważającej działalności:
+wg Polskiej Klasyfikacji Działalności (PKD)
+XXXXX
+opis
+
+Liczba jednostek lokalnych:
+
+XXXX
+
+Zaświadczenia o numerach identyfikacyjnych REGON nadanych jednostkom lokalnym są drukowane odrębnie. *
+
+(pieczęć Urzędu Statystycznego)*
+
+..................................................................................
+(podpis Dyrektora Urzędu Statystycznego
+lub osoby upoważnionej)*
+
+Nie dotyczy, jeżeli doręczenia dokonano za pomocą środków komunikacji elektronicznej, o których mowa w ustawie
+z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691).
+
+Dziennik Ustaw
+
+– 18 –
+
+Poz. 1676
+Załącznik
+Załącznik
+nr 5 nr 5
+
+WZÓR
+WZÓR
+
+GŁÓWNY URZĄD STATYSTYCZNY, Aleja Niepodległości 208, 00-925 Warszawa
+Podstawa prawna: rozporządzenie Rady Ministrów z dnia 3 grudnia 2026 r. (Dz. U. poz. 1676)
+
+KRAJOWY REJESTR URZĘDOWY PODMIOTÓW GOSPODARKI NARODOWEJ
+URZĄD STATYSTYCZNY W ................................................................................
+adres
+tel.: (XX) XXXXXXX, faks: (XX) XXXXXXX, e-mail: XXXXXX@stat.gov.pl
+
+data: .......................
+
+ZAŚWIADCZENIE
+o numerze identyfikacyjnym REGON
+Zaświadcza się, że Pan/Pani .........................................................................................................................................................................
+jest wpisany/wpisana do rejestru REGON i ma nadany następujący numer identyfikacyjny:
+
+999999999
+1. Działalność gospodarcza podlegająca wpisowi do CEIDG jest prowadzona pod nazwą:
+
+..................................................................................................................................................................................................................................
+
+w: województwo ...................................................................................................................................................................................................
+powiat ................................................................................ gmina ........................................................................................................................
+adres:.............................................................................................................................................................................................................................
+
+...........................................................................................................................................................................................................................
+
+Przedmiot przeważającej działalności:
+
+wg Polskiej Klasyfikacji Działalności (PKD)
+
+XXXXX
+
+opis
+
+2. Działalność gospodarcza, która nie jest wpisana do CEIDG, jest prowadzona pod nazwą:
+
+..................................................................................................................................................................................................................................
+
+w: województwo ...................................................................................................................................................................................................
+powiat ................................................................................ gmina ........................................................................................................................
+adres: ............................................................................................................................................................................................................................
+
+...............................................................................................................................................................................................................................
+
+Przedmiot przeważającej działalności:
+wg Polskiej Klasyfikacji Działalności (PKD)
+
+Liczba jednostek lokalnych:
+
+XXXXX
+
+opis
+
+XXXX
+
+Zaświadczenia o numerach identyfikacyjnych REGON nadanych jednostkom lokalnym są
+drukowane odrębnie.*
+
+(pieczęć Urzędu Statystycznego)*
+
+..................................................................................
+(podpis Dyrektora Urzędu Statystycznego
+lub osoby upoważnionej)*
+
+Nie dotyczy, jeżeli doręczenia dokonano za pomocą środków komunikacji elektronicznej, o których mowa w ustawie
+z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691).
+
+Dziennik Ustaw
+
+– 19 –
+
+Poz. 1676
+Załącznik nr 6
+Załącznik nr 6
+
+WZÓR
+WZÓR
+
+GŁÓWNY URZĄD STATYSTYCZNY, Aleja Niepodległości 208, 00-925 Warszawa
+Podstawa prawna: rozporządzenie Rady Ministrów z dnia 3 grudnia 2026 r. (Dz. U. poz. 1676)
+
+KRAJOWY REJESTR URZĘDOWY PODMIOTÓW GOSPODARKI NARODOWEJ
+URZĄD STATYSTYCZNY W ................................................................................
+adres
+tel.: (XX) XXXXXXX, faks: (XX) XXXXXXX, e-mail: XXXXXX@stat.gov.pl
+
+data: .......................
+
+ZAŚWIADCZENIE
+o numerze identyfikacyjnym REGON
+Zaświadcza się, że Pan/Pani ........................................................................................................................................................................
+jest wpisany/wpisana do rejestru REGON i ma nadany następujący numer identyfikacyjny:
+
+999999999
+1. Działalność gospodarcza podlegająca wpisowi do CEIDG jest prowadzona pod nazwą:
+
+...................................................................................................................................................................................................................................
+
+w: województwo ...................................................................................................................................................................................................
+powiat ................................................................................ gmina ........................................................................................................................
+adres: ............................................................................................................................................................................................................................
+
+...............................................................................................................................................................................................................................
+
+Przedmiot przeważającej działalności:
+wg Polskiej Klasyfikacji Działalności (PKD)
+
+XXXXX
+
+opis
+
+2. Działalność rolnicza jest prowadzona pod nazwą:
+
+....................................................................................................................................................................................................................................
+
+w: województwo ...................................................................................................................................................................................................
+powiat ................................................................................ gmina ........................................................................................................................
+adres: ............................................................................................................................................................................................................................
+
+...............................................................................................................................................................................................................................
+
+Przedmiot przeważającej działalności:
+
+wg Polskiej Klasyfikacji Działalności (PKD)
+
+Liczba jednostek lokalnych:
+
+XXXXX
+
+opis
+
+XXXX
+
+Zaświadczenia o numerach identyfikacyjnych REGON nadanych jednostkom lokalnym są
+drukowane odrębnie.*
+
+(pieczęć Urzędu Statystycznego)*
+
+..................................................................................
+(podpis Dyrektora Urzędu Statystycznego
+lub osoby upoważnionej)*
+
+Nie dotyczy, jeżeli doręczenia dokonano za pomocą środków komunikacji elektronicznej, o których mowa w ustawie
+z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691).
+
+Dziennik Ustaw
+
+– 20 –
+
+Poz. 1676
+Załącznik nr 7
+Załącznik nr 7
+
+WZÓR
+WZÓR
+
+GŁÓWNY URZĄD STATYSTYCZNY, Aleja Niepodległości 208, 00-925 Warszawa
+Podstawa prawna: rozporządzenie Rady Ministrów z dnia 3 grudnia 2026 r. (Dz. U. poz. 1676)
+
+KRAJOWY REJESTR URZĘDOWY PODMIOTÓW GOSPODARKI NARODOWEJ
+URZĄD STATYSTYCZNY W ................................................................................
+adres
+tel.: (XX) XXXXXXX, faks: (XX) XXXXXXX, e-mail: XXXXXX@stat.gov.pl
+
+data: .......................
+
+ZAŚWIADCZENIE
+o numerze identyfikacyjnym REGON
+Zaświadcza się, że Pan/Pani .........................................................................................................................................................................
+jest wpisany/wpisana do rejestru REGON i ma nadany następujący numer identyfikacyjny:
+
+999999999
+Działalność gospodarcza podlegająca wpisowi do CEIDG jest prowadzona pod nazwą:
+
+............................................................................................................................................................................................................................................
+
+w: województwo ...................................................................................................................................................................................................
+powiat ................................................................................ gmina ........................................................................................................................
+adres: ............................................................................................................................................................................................................................
+
+...............................................................................................................................................................................................................................
+
+Przedmiot przeważającej działalności:
+wg Polskiej Klasyfikacji Działalności (PKD)
+
+Liczba jednostek lokalnych:
+
+XXXXX
+
+opis
+
+XXXX
+
+Zaświadczenia o numerach identyfikacyjnych REGON nadanych jednostkom lokalnym są
+drukowane odrębnie.*
+
+(pieczęć Urzędu Statystycznego)*
+
+..................................................................................
+(podpis Dyrektora Urzędu Statystycznego
+lub osoby upoważnionej)*
+
+Nie dotyczy, jeżeli doręczenia dokonano za pomocą środków komunikacji elektronicznej, o których mowa w ustawie
+z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691).
+
+Dziennik Ustaw
+
+– 21 –
+
+Poz. 1676
+Załącznik
+Załącznik
+nr 8 nr 8
+
+WZÓR
+WZÓR
+
+GŁÓWNY URZĄD STATYSTYCZNY, Aleja Niepodległości 208, 00-925 Warszawa
+Podstawa prawna: rozporządzenie Rady Ministrów z dnia 3 grudnia 2026 r. (Dz. U. poz. 1676)
+
+KRAJOWY REJESTR URZĘDOWY PODMIOTÓW GOSPODARKI NARODOWEJ
+URZĄD STATYSTYCZNY W ................................................................................
+adres
+tel.: (XX) XXXXXXX, faks: (XX) XXXXXXX, e-mail: XXXXXX@stat.gov.pl
+
+data: .......................
+
+ZAŚWIADCZENIE
+o numerze identyfikacyjnym REGON
+Zaświadcza się, że Pan/Pani .........................................................................................................................................................................
+jest wpisany/wpisana do rejestru REGON i ma nadany następujący numer identyfikacyjny:
+
+999999999
+Działalność gospodarcza, która nie jest wpisana do CEIDG, jest prowadzona pod nazwą:
+
+............................................................................................................................................................................................................................................
+
+w: województwo ...................................................................................................................................................................................................
+powiat ................................................................................ gmina ........................................................................................................................
+adres: ............................................................................................................................................................................................................................
+
+...............................................................................................................................................................................................................................
+
+Przedmiot przeważającej działalności:
+wg Polskiej Klasyfikacji Działalności (PKD)
+
+Liczba jednostek lokalnych:
+
+XXXXX
+
+opis
+
+XXXX
+
+Zaświadczenia o numerach identyfikacyjnych REGON nadanych jednostkom lokalnym są
+drukowane odrębnie.*
+
+(pieczęć Urzędu Statystycznego)*
+
+..................................................................................
+(podpis Dyrektora Urzędu Statystycznego
+lub osoby upoważnionej)*
+
+Nie dotyczy, jeżeli doręczenia dokonano za pomocą środków komunikacji elektronicznej, o których mowa w ustawie
+z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691).
+
+Dziennik Ustaw
+
+– 22 –
+
+Poz. 1676
+Załącznik nr 9
+Załącznik nr 9
+
+WZÓR
+WZÓR
+
+GŁÓWNY URZĄD STATYSTYCZNY, Aleja Niepodległości 208, 00-925 Warszawa
+Podstawa prawna: rozporządzenie Rady Ministrów z dnia 3 grudnia 2026 r. (Dz. U. poz. 1676)
+
+KRAJOWY REJESTR URZĘDOWY PODMIOTÓW GOSPODARKI NARODOWEJ
+URZĄD STATYSTYCZNY W ................................................................................
+adres
+tel.: (XX) XXXXXXX, faks: (XX) XXXXXXX, e-mail: XXXXXX@stat.gov.pl
+
+data: .......................
+
+ZAŚWIADCZENIE
+o numerze identyfikacyjnym REGON
+Zaświadcza się, że Pan/Pani .........................................................................................................................................................................
+jest wpisany/wpisana do rejestru REGON i ma nadany następujący numer identyfikacyjny:
+
+999999999
+Działalność rolnicza jest prowadzona pod nazwą:
+
+............................................................................................................................................................................................................................................
+
+w: województwo ...................................................................................................................................................................................................
+powiat ................................................................................ gmina ........................................................................................................................
+adres: ............................................................................................................................................................................................................................
+
+...............................................................................................................................................................................................................................
+
+Przedmiot przeważającej działalności:
+
+wg Polskiej Klasyfikacji Działalności (PKD)
+
+Liczba jednostek lokalnych:
+
+XXXXX
+
+opis
+
+XXXX
+
+Zaświadczenia o numerach identyfikacyjnych REGON nadanych jednostkom lokalnym są
+drukowane odrębnie.*
+
+(pieczęć Urzędu Statystycznego)*
+
+..................................................................................
+(podpis Dyrektora Urzędu Statystycznego
+lub osoby upoważnionej)*
+
+Nie dotyczy, jeżeli doręczenia dokonano za pomocą środków komunikacji elektronicznej, o których mowa w ustawie
+z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691).
+
+Dziennik Ustaw
+
+– 23 –
+
+Poz. 1676
+Załącznik
+nr 10
+Załącznik
+nr 10
+
+WZÓR
+WZÓR
+
+GŁÓWNY URZĄD STATYSTYCZNY, Aleja Niepodległości 208, 00-925 Warszawa
+Podstawa prawna: rozporządzenie Rady Ministrów z dnia 3 grudnia 2026 r. (Dz. U. poz. 1676)
+
+KRAJOWY REJESTR URZĘDOWY PODMIOTÓW GOSPODARKI NARODOWEJ
+URZĄD STATYSTYCZNY W ................................................................................
+adres
+tel.: (XX) XXXXXXX, faks: (XX) XXXXXXX, e-mail: XXXXXX@stat.gov.pl
+
+data: .......................
+
+ZAŚWIADCZENIE
+o numerze identyfikacyjnym REGON
+Zaświadcza się, że Pan/Pani .........................................................................................................................................................................
+jest wpisany/wpisana do rejestru REGON i ma nadany następujący numer identyfikacyjny:
+
+999999999
+1. Działalność gospodarcza, która nie jest wpisana do CEIDG, jest prowadzona pod nazwą:
+
+....................................................................................................................................................................................................................................
+
+w: województwo ...................................................................................................................................................................................................
+powiat ................................................................................ gmina ........................................................................................................................
+adres: ............................................................................................................................................................................................................................
+..............................................................................................................................................................................................................................
+
+Przedmiot przeważającej działalności:
+wg Polskiej Klasyfikacji Działalności (PKD)
+
+XXXXX
+
+opis
+
+2. Działalność rolnicza jest prowadzona pod nazwą:
+
+....................................................................................................................................................................................................................................
+
+w: województwo ...................................................................................................................................................................................................
+powiat ................................................................................ gmina ........................................................................................................................
+adres: ............................................................................................................................................................................................................................
+
+...............................................................................................................................................................................................................................
+
+Przedmiot przeważającej działalności:
+
+wg Polskiej Klasyfikacji Działalności (PKD)
+
+Liczba jednostek lokalnych:
+
+XXXXX
+
+opis
+
+XXXX
+
+Zaświadczenia o numerach identyfikacyjnych REGON nadanych jednostkom lokalnym są
+drukowane odrębnie.*
+
+(pieczęć Urzędu Statystycznego)*
+
+..................................................................................
+(podpis Dyrektora Urzędu Statystycznego
+lub osoby upoważnionej)*
+
+Nie dotyczy, jeżeli doręczenia dokonano za pomocą środków komunikacji elektronicznej, o których mowa w ustawie
+z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691).
+
+Dziennik Ustaw
+
+– 24 –
+
+Poz. 1676
+Załącznik nr 11
+Załącznik nr 11
+
+WZÓR
+WZÓR
+
+GŁÓWNY URZĄD STATYSTYCZNY, Aleja Niepodległości 208, 00-925 Warszawa
+Podstawa prawna: rozporządzenie Rady Ministrów z dnia 3 grudnia 2026 r. (Dz. U. poz. 1676)
+
+KRAJOWY REJESTR URZĘDOWY PODMIOTÓW GOSPODARKI NARODOWEJ
+URZĄD STATYSTYCZNY W ................................................................................
+adres
+tel.: (XX) XXXXXXX, faks: (XX) XXXXXXX, e-mail: XXXXXX@stat.gov.pl
+
+data: .......................
+
+ZAŚWIADCZENIE
+o numerze identyfikacyjnym REGON
+Zaświadcza się, że jednostka lokalna
+o nazwie: ........................................................................................................................................................................................................................
+działająca w: województwo ............................................................................................................................................................................
+powiat ................................................................................ gmina ............................................................................................................................
+adres: ................................................................................................................................................................................................................................
+
+.................................................................................................................................................................................................................................................
+
+jest wpisana do rejestru REGON i ma nadany następujący numer identyfikacyjny:
+
+999999999-99999
+w którym 999999999 jest numerem identyfikacyjnym REGON:
+nazwa lub imiona i nazwisko
+adres siedziby / prowadzenia działalności
+kod pocztowy,
+
+a 99999 jest liczbą porządkową jednostki lokalnej utworzonej przez powyższy podmiot.
+Przedmiot przeważającej działalności:
+wg Polskiej Klasyfikacji Działalności (PKD)
+
+(pieczęć Urzędu Statystycznego)*
+
+XXXXX
+
+opis
+
+..................................................................................
+(podpis Dyrektora Urzędu Statystycznego
+lub osoby upoważnionej)*
+
+Nie dotyczy, jeżeli doręczenia dokonano za pomocą środków komunikacji elektronicznej, o których mowa w ustawie
+z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691).
+
+Dziennik Ustaw
+
+– 25 –
+
+Poz. 1676
+Załącznik nr 12
+Załącznik nr 12
+
+WZÓR
+WZÓR
+
+GŁÓWNY URZĄD STATYSTYCZNY, Aleja Niepodległości 208, 00-925 Warszawa
+Podstawa prawna: rozporządzenie Rady Ministrów z dnia 3 grudnia 2026 r. (Dz. U. poz. 1676)
+
+KRAJOWY REJESTR URZĘDOWY PODMIOTÓW GOSPODARKI NARODOWEJ
+data: .......................
+
+URZĄD STATYSTYCZNY W ................................................................................
+adres
+tel.: (XX) XXXXXXX, faks: (XX) XXXXXXX, e-mail: XXXXXX@stat.gov.pl
+
+ZAŚWIADCZENIE
+o numerze identyfikacyjnym REGON
+Zaświadcza się, że numer identyfikacyjny REGON:
+
+999999999 lub
+999999999-99999
+nadany .............................................................................................................................................................................................................................
+(nazwa lub imiona i nazwisko)
+...............................................................................................................................................................................................................................
+
+został skreślony z rejestru REGON z dniem:
+
+......................................
+
+z datą zakończenia działalności:
+
+.......................................
+
+(pieczęć Urzędu Statystycznego)*
+
+..................................................................................
+(podpis Dyrektora Urzędu Statystycznego
+lub osoby upoważnionej)*
+
+Nie dotyczy, jeżeli doręczenia dokonano za pomocą środków komunikacji elektronicznej, o których mowa w ustawie
+z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691).

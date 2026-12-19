@@ -1,0 +1,3625 @@
+ŹRÓDŁO: Dz.U. 2026 poz. 1687 (ELI DU/2026/1687) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2026/1687/text.pdf
+SHA-256 PDF: 0a381e355a38e8244cc20697a1ffa7eee098b6d1a97110de9902cd6f5f9862fe
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2026/1687; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 15 grudnia 2026 r.
+Poz. 1687
+ROZPORZĄDZENIE
+PRZEWODNICZĄCEGO KOMITETU DO SPRAW POŻYTKU PUBLICZNEGO
+z dnia 1 grudnia 2026 r.
+w sprawie wzorów ofert i ramowych wzorów umów dotyczących realizacji zadań publicznych
+oraz wzorów sprawozdań z wykonania tych zadań
+Na podstawie art. 19 ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie (Dz. U.
+z 2025 r. poz. 1338 oraz z 2026 r. poz. 1040) zarządza się, co następuje:
+§ 1. Określa się:
+
+wzór oferty realizacji zadania publicznego oraz oferty wspólnej realizacji zadania publicznego, o których mowa
+w art. 14 ust. 1 i 2 ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie, zwanej
+dalej „ustawą”, stanowiący załącznik nr 1 do rozporządzenia;
+
+wzór oferty realizacji zadania publicznego oraz oferty wspólnej realizacji zadania publicznego, o których mowa
+w art. 14 ust. 1a i 2 ustawy, stanowiący załącznik nr 2 do rozporządzenia;
+
+ramowy wzór umowy o realizację zadania publicznego oraz umowy o realizację zadania publicznego na podstawie
+oferty wspólnej, o których mowa w art. 16 ust. 1 i 6 ustawy, stanowiący załącznik nr 3 do rozporządzenia;
+
+ramowy wzór umowy o realizację zadania publicznego oraz umowy o realizację zadania publicznego na podstawie
+oferty wspólnej, o których mowa w art. 16 ust. 1a i 6 ustawy, stanowiący załącznik nr 4 do rozporządzenia;
+
+wzór sprawozdania z wykonania zadania publicznego, o którym mowa w art. 18 ust. 4 ustawy, stanowiący załącznik nr 5
+do rozporządzenia;
+
+wzór sprawozdania z wykonania zadania publicznego, o którym mowa w art. 18 ust. 5 ustawy, stanowiący załącznik nr 6
+do rozporządzenia.
+§ 2. 1. W przypadku zadania publicznego realizowanego w wyniku:
+
+oferty realizacji zadania publicznego złożonej w trybie otwartego konkursu ofert ogłoszonego przed dniem wejścia
+w życie niniejszego rozporządzenia,
+
+oferty realizacji zadania publicznego realizowanego w trybach, o których mowa w art. 11a–11c ustawy, złożonej
+przed dniem wejścia w życie niniejszego rozporządzenia
+
+– stosuje się przepisy rozporządzenia uchylanego w § 3.
+2. W przypadku zadania publicznego, o którym mowa w art. 19a ust. 1 ustawy, realizowanego w wyniku oferty realizacji
+zadania publicznego złożonej przed dniem wejścia w życie niniejszego rozporządzenia stosuje się załączniki nr 3 i 4 do
+rozporządzenia uchylanego w § 3.
+
+Dziennik Ustaw
+
+Poz. 1687
+
+§ 3. Traci moc rozporządzenie Przewodniczącego Komitetu do spraw Pożytku Publicznego z dnia 24 października
+2018 r. w sprawie wzorów ofert i ramowych wzorów umów dotyczących realizacji zadań publicznych oraz wzorów sprawozdań z wykonania tych zadań (Dz. U. poz. 2057 oraz z 2025 r. poz. 1789).
+§ 4. Rozporządzenie wchodzi w życie z dniem 1 lutego 2027 r.
+Przewodniczący Komitetu do spraw Pożytku Publicznego: z up. A. Porowska
+
+Dziennik Ustaw
+
+Poz. 1687
+Załączniki do rozporządzenia Przewodniczącego Komitetu do spraw
+
+Załączniki do rozporządzenia Przewodniczącego
+Komitetu
+do1 spraw
+Pożytku
+Pożytku Publicznego
+z dnia
+grudnia 2026
+r. (Dz. U. poz. 1687)
+Publicznego z dnia 1 grudnia 2026 r. (Dz. U. poz. …)
+Załącznik nr 1
+Załącznik nr 1
+WZÓR
+WZÓR
+
+OFERTA REALIZACJI ZADANIA PUBLICZNEGO* / OFERTA WSPÓLNA
+REALIZACJI ZADANIA PUBLICZNEGO*, O KTÓREJ MOWA W ART. 14 UST. 1* / 2*
+USTAWY Z DNIA 24 KWIETNIA 2003 R. O DZIAŁALNOŚCI POŻYTKU
+PUBLICZNEGO I O WOLONTARIACIE
+POUCZENIE co do sposobu wypełniania oferty:
+
+Ofertę należy wypełnić wyłącznie w białych pustych polach zgodnie z instrukcjami umieszczonymi
+przy poszczególnych polach lub w objaśnieniach.
+
+W przypadku pola, które nie dotyczy danej oferty, należy wpisać wyrazy „nie dotyczy” lub
+przekreślić pole.
+
+W przypadku treści oznaczonych symbolem gwiazdki „*”, np. „Oferta realizacji zadania
+publicznego* / Oferta wspólna realizacji zadania publicznego*”, należy skreślić niewłaściwą
+odpowiedź i pozostawić odpowiedź właściwą. Przykład: „Oferta realizacji zadania publicznego* /
+Oferta wspólna realizacji zadania publicznego*”.
+
+W przypadku treści, przy których umieszczono pole wyboru, np. „☐ odpłatnie”, należy wybrać
+właściwą odpowiedź przez postawienie znaku „x” w polu wyboru przy właściwej odpowiedzi.
+Przykład: „☒ odpłatnie”.
+
+Do oferty nie załącza się załączników innych niż załączniki wskazane we wzorze oferty realizacji
+zadania publicznego.
+
+Ofertę należy wypełnić zgodnie ze stanem faktycznym na dzień jej złożenia.
+
+Ofertę składa się osobiście albo przesyła:
+
+na adres do doręczeń elektronicznych zlecającego w rozumieniu przepisów ustawy z dnia
+18 listopada 2020 r. o doręczeniach elektronicznych (e-Doręczenia) albo
+
+w formie dokumentu elektronicznego w rozumieniu przepisów ustawy z dnia 17 lutego 2005 r.
+o informatyzacji działalności podmiotów realizujących zadania publiczne, albo
+
+przesyłką poleconą na adres zlecającego nadaną w placówce pocztowej operatora
+wyznaczonego w rozumieniu przepisów ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe.
+
+Podstawowe informacje o złożonej ofercie
+
+1. Organ administracji publicznej,
+do którego jest adresowana oferta
+2. Rodzaj zadania publicznego[1]
+
+Dziennik Ustaw
+
+3. Wskazanie postanowienia
+w statucie lub innym dokumencie
+regulującym działalność oferenta,
+które potwierdza, że rodzaj
+zadania publicznego jest zgodny
+z działalnością statutową oferenta
+
+Dane oferenta[2]
+
+1. Nazwa oferenta
+
+2. Forma prawna oferenta
+
+3. Nazwa rejestru/ewidencji
+
+4. Numer w Krajowym Rejestrze Sądowym* / w innym rejestrze* / w innej ewidencji*
+
+5. Adres siedziby
+
+gmina
+powiat
+województwo
+6. Adres strony internetowej[3], [4]
+
+7. Adres do korespondencji[5]
+
+8. Adres do doręczeń elektronicznych[3]
+
+Poz. 1687
+
+Dziennik Ustaw
+
+Poz. 1687
+
+9. Adres e-mail
+
+10. Numer rachunku bankowego[6]
+
+11. Imię i nazwisko osoby upoważnionej[7] do składania wyjaśnień dotyczących oferty
+
+12. Numer telefonu osoby upoważnionej[7] do składania wyjaśnień dotyczących oferty
+
+13. Adres e-mail osoby upoważnionej[7] do składania wyjaśnień dotyczących oferty
+
+III.
+
+Opis zadania publicznego
+
+1. Tytuł zadania publicznego
+
+2. Termin realizacji zadania
+publicznego
+
+data
+rozpoczęcia
+
+data
+zakończenia
+
+3. Opis zadania publicznego
+3.1. Cel główny / cele główne zadania[8]
+
+3.2. Cel szczegółowy / cele szczegółowe zadania
+
+3.3. Skrócony opis zadania publicznego oraz harmonogramu działań planowanych w ramach zadania
+
+3.4. Miejsce realizacji zadania
+
+Dziennik Ustaw
+
+Poz. 1687
+
+3.5. Grupa odbiorców zadania i liczba odbiorców zadania[9]
+
+4. Uzasadnienie potrzeby realizacji zadania publicznego[10]
+
+5. Plan i harmonogram działań
+Opis działania
+
+Nazwa działania
+
+(w tym planowana
+grupa odbiorców
+działania i miejsce
+realizacji działania)
+
+Planowany termin
+realizacji działania
+(data rozpoczęcia –
+data zakończenia)
+
+Zakres działania
+realizowany przez
+podmiot niebędący
+stroną umowy
+
+6. Opis dostępności planowanego zadania publicznego dla osób ze szczególnymi potrzebami,
+o których mowa w ustawie z dnia 19 lipca 2019 r. o zapewnianiu dostępności osobom
+ze szczególnymi potrzebami[11]
+W polu należy opisać sposób zapewnienia dostępności odpowiedni do charakteru zadania
+i potrzeb jego odbiorców, w szczególności zapewnienia dostępności architektonicznej, cyfrowej
+lub informacyjno-komunikacyjnej albo dostępu alternatywnego.
+
+7. Zakładane rezultaty realizacji zadania publicznego
+
+Nazwa rezultatu
+
+Planowany poziom
+osiągnięcia rezultatu
+
+Sposób monitorowania
+i oceny poziomu osiągnięcia
+rezultatu
+
+Dziennik Ustaw
+
+Poz. 1687
+
+8. Dodatkowe informacje dotyczące zakładanych rezultatów realizacji zadania publicznego[9]
+W polu można opisać w szczególności:
+
+co będzie bezpośrednim efektem realizacji zadania publicznego (materialne produkty lub
+usługi zrealizowane na rzecz uczestników zadania),
+
+jaka zmiana społeczna zostanie osiągnięta w wyniku realizacji zadania publicznego.
+
+9. Opis planowanego wykorzystania środków trwałych, zakupionych z dotacji w ramach
+realizowanego zadania publicznego, po zakończeniu realizacji tego zadania[12]
+W polu należy opisać, w jaki sposób zostaną wykorzystane środki trwałe zakupione w ramach
+realizowanego zadania publicznego.
+
+Charakterystyka oferenta w zakresie mającym znaczenie dla realizacji zadania
+publicznego[2]
+
+1. Informacja o wcześniejszej działalności oferenta, w szczególności w zakresie, którego
+dotyczy zadanie publiczne
+
+2. Opis planowanego sposobu wykonania zadania publicznego i kwalifikacji osób, przy udziale
+których oferent będzie realizował to zadanie
+
+3. Wkład osobowy oferenta, który będzie wykorzystany do realizacji zadania publicznego[13]
+W polu należy opisać w szczególności rodzaj oraz zakres wkładu osobowego, który będzie
+wykorzystany do realizacji zadania publicznego, szacowaną wartość tego wkładu oraz sposób
+dokonania tego oszacowania albo wskazać, że oferent podjął decyzję o zastąpieniu całości lub
+części wkładu osobowego środkami finansowymi własnymi oferenta lub środkami finansowymi
+pochodzącymi z innych źródeł. Oszacowane wartości wkładu powinny odpowiadać kosztom
+realizacji działań wskazanym w części V.1 oferty.
+
+Dziennik Ustaw
+
+Poz. 1687
+
+4. Wkład rzeczowy oferenta, który będzie wykorzystany do realizacji zadania publicznego[13]
+W polu należy opisać w szczególności rodzaj oraz zakres wkładu rzeczowego, który będzie
+wykorzystany do realizacji zadania publicznego, szacowaną wartość tego wkładu oraz sposób
+dokonania tego oszacowania albo wskazać, że oferent podjął decyzję o zastąpieniu całości lub
+części wkładu rzeczowego środkami finansowymi własnymi oferenta lub środkami finansowymi
+pochodzącymi z innych źródeł. Oszacowane wartości wkładu powinny odpowiadać kosztom
+realizacji działań wskazanym w części V.1 oferty.
+
+5. Środki finansowe własne oferenta lub środki finansowe pochodzące z innych źródeł, które
+będą wykorzystane do realizacji zadania publicznego[9]
+W polu należy opisać osobno wysokość środków finansowych własnych oferenta oraz wysokość
+środków finansowych pochodzących z innych źródeł, które będą wykorzystane do realizacji
+zadania publicznego. Oszacowane kwoty powinny odpowiadać kosztom realizacji działań
+wskazanym w części V.1 oferty.
+
+Kalkulacja przewidywanych kosztów realizacji zadania publicznego
+
+V.1. Zestawienie kosztów realizacji zadania publicznego[2]
+Należy skalkulować i wykazać wszystkie koszty realizacji zadania publicznego niezależnie od źródła ich
+finansowania wskazanego w tabeli w części V.2 oferty.
+
+Rodzaj
+kosztu
+
+Rodzaj
+miary
+
+Koszt
+jednostkowy
+[w zł]
+
+Liczba
+jednostek
+
+(tak/nie)
+
+Koszty realizacji działań
+
+Działanie 1
+
+I.1.1
+
+Koszt 1
+
+I.1.2
+
+Koszt 2
+
+Działanie 2
+
+I.2.1
+
+Koszt 1
+
+I.2.2
+
+Koszt 2
+
+Suma kosztów realizacji działań
+
+Koszty administracyjne
+
+II.1
+
+Koszt 1
+
+II.2
+
+Koszt 2
+
+Informacja
+o koszcie
+inwestycyjnym[14]
+
+Wartość
+[w zł]
+razem
+
+rok 1
+
+rok 2[15]
+
+Dziennik Ustaw
+
+Poz. 1687
+
+Suma kosztów administracyjnych
+
+Suma wszystkich kosztów realizacji zadania publicznego
+
+V.2. Źródła finansowania kosztów realizacji zadania publicznego
+
+Wartość
+
+Źródło finansowania kosztów realizacji
+zadania publicznego
+
+[w zł]
+razem
+
+rok 1
+
+rok 2[15]
+
+Suma wszystkich kosztów realizacji zadania
+publicznego
+Planowana dotacja w ramach oferty, w tym:
+
+udział
+[%][16]
+
+udział
+[%][16]
+
+udział
+[%][17]
+
+udział
+[%][17]
+
+udział
+[%][17]
+
+Dotacja na dofinansowanie inwestycji[9]
+
+Wkład własny ogółem, w tym:
+
+[13]
+
+Wkład osobowy
+
+Wkład rzeczowy
+
+3.3a
+
+Środki finansowe własne oferenta lub
+środki finansowe pochodzące z innych
+źródeł, które będą wykorzystane do
+realizacji zadania publicznego[9]
+
+3.3b
+
+Środki finansowe własne oferenta lub
+środki finansowe pochodzące z innych
+źródeł służące realizacji inwestycji[9]
+
+Świadczenia pieniężne od odbiorców
+zadania publicznego[9]
+
+udział
+[%][16]
+
+V.3. Inne informacje, które mogą mieć znaczenie przy ocenie oferty[9]
+Informacje, które mogą mieć znaczenie przy ocenie oferty.
+W polu można wskazać dodatkowe informacje dotyczące finansowania kosztów realizacji zadania
+publicznego, które według oferenta mają znaczenie przy ocenie oferty, w szczególności w zakresie
+omówienia poszczególnych pozycji kosztów wskazanych w części V.1 oferty oraz planowanego
+udziału podmiotów niebędących stroną umowy w realizacji zadania.
+
+Dziennik Ustaw
+
+– 10 –
+
+Poz. 1687
+
+Inne informacje
+
+1. Deklaracja o zamiarze odpłatnego albo nieodpłatnego wykonania zadania publicznego
+odpłatnie* / nieodpłatnie*
+1.1. Pobieranie świadczeń pieniężnych od odbiorców realizowanego zadania publicznego będzie
+odbywać się wyłącznie w ramach odpłatnej działalności pożytku publicznego[9]
+tak* / nie*
+1.2. Dodatkowe informacje dotyczące zasad ponoszenia odpłatności przez odbiorców realizowanego
+zadania publicznego, w tym planowana wartość świadczeń pieniężnych od odbiorców tego
+zadania[18]
+
+2. Działania, które w ramach realizacji zadania publicznego będą wykonywać poszczególni
+oferenci[19]
+
+3. Sposób reprezentacji poszczególnych oferentów wobec organu administracji publicznej,
+do którego jest adresowana oferta[19]
+
+VII.
+
+Oświadczenia[20]
+
+Oświadczam, że:
+1) zadanie publiczne będzie realizowane wyłącznie w zakresie statutowej działalności
+pożytku publicznego oferenta;
+2) dane zawarte w części II oferty są zgodne z danymi zawartymi w:
+Krajowym Rejestrze Sądowym,
+rejestrze wskazanym w ofercie,
+ewidencji wskazanej w ofercie;
+3) informacje podane w ofercie są zgodne ze stanem prawnym i faktycznym aktualnym na
+dzień złożenia oferty;
+4) dane osobowe zawarte w ofercie są przetwarzane i przekazywane zgodnie
+z obowiązującymi przepisami o ochronie danych osobowych, a osobom, których dane
+dotyczą, przekazano wymagane informacje – w przypadku wystąpienia obowiązku
+przekazania tych informacji;
+5) oferent składający niniejszą ofertę:
+jest podatnikiem w rozumieniu przepisów ustawy z dnia 11 marca 2004 r. o podatku
+od towarów i usług,
+
+Dziennik Ustaw
+
+– 11 –
+
+Poz. 1687
+
+nie jest podatnikiem w rozumieniu przepisów ustawy z dnia 11 marca 2004 r.
+o podatku od towarów i usług;
+6) oferent będący podatnikiem w rozumieniu przepisów ustawy z dnia 11 marca 2004 r.
+o podatku od towarów i usług deklaruje, że:[9]
+będzie się ubiegał o obniżenie kwoty lub zwrot różnicy należnego podatku od towarów
+i usług,
+nie będzie się ubiegał o obniżenie kwoty lub zwrot różnicy należnego podatku od
+towarów i usług;
+7) oferent składający niniejszą ofertę:
+zalega z opłacaniem należności z tytułu zobowiązań podatkowych,
+nie zalega z opłacaniem należności z tytułu zobowiązań podatkowych;
+8) oferent składający niniejszą ofertę:
+zalega z opłacaniem należności z tytułu składek na ubezpieczenia społeczne,
+nie zalega z opłacaniem należności z tytułu składek na ubezpieczenia społeczne.
+…………………………………………………
+(data i podpis osoby upoważnionej do składania
+oświadczeń woli w imieniu oferenta)[21]
+
+VIII.
+
+Załączniki[9]
+odpis pełnomocnictwa do reprezentowania oferenta[22]
+zaświadczenie potwierdzające wpis do danego rejestru lub danej ewidencji, które nie
+są dostępne publicznie
+
+Objaśnienia
+
+Wypełnić w przypadku, gdy oferta została złożona w związku z otwartym konkursem ofert
+ogłoszonym przez organ administracji publicznej. Należy wskazać rodzaj zadania,
+o którym mowa w art. 13 ust. 2 pkt 1 ustawy z dnia 24 kwietnia 2003 r. o działalności
+pożytku publicznego i o wolontariacie, wynikający z ogłoszenia otwartego konkursu ofert.
+
+W przypadku kilku oferentów należy wypełnić tabelę odrębnie dla każdego oferenta.
+
+Wypełnić, jeżeli oferent posiada.
+
+W przypadku braku strony internetowej w polu można wskazać adres profilu oferenta
+w mediach społecznościowych.
+
+Wypełnić, gdy adres do korespondencji jest inny niż adres siedziby.
+
+Pole fakultatywne – oferent może uzupełnić informację o numerze rachunku bankowego
+na etapie zawarcia umowy o realizację zadania publicznego.
+
+Dziennik Ustaw
+
+– 12 –
+
+Poz. 1687
+
+W przypadku kilku osób upoważnionych należy podać dane wszystkich osób
+upoważnionych.
+
+W przypadku oferty składanej w otwartym konkursie ofert cel główny zadania publicznego
+wskazany w ofercie musi pozostawać zgodny z celem zadania wskazanym przez organ
+administracji publicznej zlecający realizację zadania w ogłoszeniu tego konkursu.
+
+Jeżeli dotyczy.
+
+[10]
+
+Pole fakultatywne – organ administracji publicznej określa, czy to pole ma zostać
+wypełnione.
+
+[11]
+
+Jeżeli dotyczy. W przypadku braku konieczności zapewnienia dostępności w polu należy
+podać uzasadnienie oceny dokonanej w tym zakresie.
+
+[12]
+
+Pole obowiązkowe w przypadku realizacji zadania publicznego, w którego ramach dotacja
+lub jej część jest przeznaczona na środki trwałe.
+
+[13]
+
+Dotyczy wyłącznie oferty realizacji zadania publicznego zlecanego w formie wspierania
+wykonywania zadań publicznych.
+
+[14]
+
+Zaznaczyć „tak” w przypadku kosztów dotyczących dofinansowania inwestycji
+związanych z realizacją zadania publicznego będącego przedmiotem oferty, o których
+mowa w art. 221 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych.
+
+[15]
+
+Tabelę należy rozszerzyć o kolejne lata w przypadku realizacji zadania publicznego
+w dłuższym okresie.
+
+[16]
+
+W polu należy wskazać procentowy udział kwoty dotacji w sumie wszystkich kosztów
+realizacji zadania publicznego – z dokładnością do dwóch miejsc po przecinku.
+
+[17]
+
+W polu należy wskazać procentowy udział kwoty wkładu własnego w sumie wszystkich
+kosztów realizacji zadania publicznego – z dokładnością do dwóch miejsc po przecinku.
+
+[18]
+
+Wypełnić w przypadku zaznaczenia „odpłatnie” w części VI pkt 1 oferty.
+
+[19]
+
+Wypełnić w przypadku oferty wspólnej.
+
+[20]
+
+W przypadku kilku oferentów każdy oferent składa oświadczenia odrębnie.
+
+[21]
+
+W przypadku oferty sporządzanej w formie dokumentu elektronicznego w rozumieniu
+przepisów ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów
+realizujących zadania publiczne ofertę należy opatrzyć kwalifikowanym podpisem
+elektronicznym, podpisem zaufanym albo podpisem osobistym.
+
+[22]
+
+W przypadku kilku oferentów odpis pełnomocnictwa załącza każdy z nich.
+
+Dziennik Ustaw
+
+– 13 –
+
+Poz. 1687
+Załącznik
+Załącznik
+nr 2 nr 2
+
+WZÓR
+WZÓR
+
+OFERTA REALIZACJI ZADANIA PUBLICZNEGO* / OFERTA WSPÓLNA REALIZACJI
+ZADANIA PUBLICZNEGO*, O KTÓREJ MOWA W ART. 14 UST. 1A* / 2*
+USTAWY Z DNIA 24 KWIETNIA 2003 R. O DZIAŁALNOŚCI POŻYTKU
+PUBLICZNEGO I O WOLONTARIACIE
+POUCZENIE co do sposobu wypełniania oferty:
+
+Ofertę należy wypełnić wyłącznie w białych pustych polach zgodnie z instrukcjami umieszczonymi
+przy poszczególnych polach lub w objaśnieniach.
+
+W przypadku pola, które nie dotyczy danej oferty, należy wpisać wyrazy „nie dotyczy” lub
+przekreślić pole.
+
+W przypadku treści oznaczonych symbolem gwiazdki „*”, np. „Oferta realizacji zadania
+publicznego* / Oferta wspólna realizacji zadania publicznego*”, należy skreślić niewłaściwą
+odpowiedź i pozostawić odpowiedź właściwą. Przykład: „Oferta realizacji zadania publicznego* /
+Oferta wspólna realizacji zadania publicznego*”.
+
+W przypadku treści, przy których umieszczono pole wyboru, np. „☐ odpłatnie”, należy wybrać
+właściwą odpowiedź przez postawienie znaku „x” w polu wyboru przy właściwej odpowiedzi.
+Przykład: „☒ odpłatnie”.
+
+Do oferty nie załącza się załączników innych niż załączniki wskazane we wzorze oferty realizacji
+zadania publicznego.
+
+Ofertę należy wypełnić zgodnie ze stanem faktycznym na dzień jej złożenia.
+
+Ofertę składa się osobiście albo przesyła:
+
+na adres do doręczeń elektronicznych zlecającego w rozumieniu przepisów ustawy z dnia
+18 listopada 2020 r. o doręczeniach elektronicznych (e-Doręczenia) albo
+
+w formie dokumentu elektronicznego w rozumieniu przepisów ustawy z dnia 17 lutego 2005 r.
+o informatyzacji działalności podmiotów realizujących zadania publiczne, albo
+
+przesyłką poleconą na adres zlecającego nadaną w placówce pocztowej operatora
+wyznaczonego w rozumieniu przepisów ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe.
+
+Podstawowe informacje o złożonej ofercie
+
+1. Organ administracji publicznej,
+do którego jest adresowana oferta
+2. Rodzaj zadania publicznego[1]
+
+Dziennik Ustaw
+
+– 14 –
+
+3. Wskazanie postanowienia
+w statucie lub innym dokumencie
+regulującym działalność oferenta,
+które potwierdza, że rodzaj
+zadania publicznego jest zgodny
+z działalnością statutową oferenta
+
+Dane oferenta[2]
+
+1. Nazwa oferenta
+
+2. Forma prawna oferenta
+
+3. Nazwa rejestru/ewidencji
+
+4. Numer w Krajowym Rejestrze Sądowym* / w innym rejestrze* / w innej ewidencji*
+
+5. Adres siedziby
+
+gmina
+powiat
+województwo
+6. Adres strony internetowej[3], [4]
+
+7. Adres do korespondencji[5]
+
+8. Adres do doręczeń elektronicznych[3]
+
+Poz. 1687
+
+Dziennik Ustaw
+
+– 15 –
+
+Poz. 1687
+
+9. Adres e-mail
+
+10. Numer rachunku bankowego[6]
+
+11. Imię i nazwisko osoby upoważnionej[7] do składania wyjaśnień dotyczących oferty
+
+12. Numer telefonu osoby upoważnionej[7] do składania wyjaśnień dotyczących oferty
+
+13. Adres e-mail osoby upoważnionej[7] do składania wyjaśnień dotyczących oferty
+
+III.
+
+Opis zadania publicznego
+
+1. Tytuł zadania publicznego
+
+2. Termin realizacji zadania
+publicznego
+
+data
+rozpoczęcia
+
+data
+zakończenia
+
+3. Opis zadania publicznego
+3.1. Cel główny / cele główne zadania[8]
+
+3.2. Cel szczegółowy / cele szczegółowe zadania
+
+3.3. Skrócony opis zadania publicznego oraz harmonogramu działań planowanych w ramach zadania
+
+3.4. Miejsce realizacji zadania
+
+Dziennik Ustaw
+
+– 16 –
+
+Poz. 1687
+
+3.5. Grupa odbiorców zadania i liczba odbiorców zadania[9]
+
+4. Uzasadnienie potrzeby realizacji zadania publicznego[10]
+
+5. Plan i harmonogram działań
+Opis działania
+
+Nazwa działania
+
+Przeprowadzenie
+konkursu na
+realizatorów projektów
+
+(w tym planowana
+grupa odbiorców
+działania i miejsce
+realizacji działania)
+
+Planowany termin
+realizacji działania
+(data rozpoczęcia –
+data zakończenia)
+
+Zakres działania
+realizowany przez
+podmiot niebędący
+stroną umowy
+
+Ewaluacja realizacji
+zadania publicznego[11]
+
+6. Opis dostępności planowanego zadania publicznego dla osób ze szczególnymi potrzebami,
+o których mowa w ustawie z dnia 19 lipca 2019 r. o zapewnianiu dostępności osobom ze
+szczególnymi potrzebami[12]
+W polu należy opisać sposób zapewnienia dostępności odpowiedni do charakteru zadania
+i potrzeb jego odbiorców, w szczególności zapewnienia dostępności architektonicznej, cyfrowej
+lub informacyjno-komunikacyjnej albo dostępu alternatywnego.
+
+7. Zakładane rezultaty realizacji zadania publicznego
+
+Nazwa rezultatu
+
+Planowany poziom
+osiągnięcia rezultatu
+
+Liczba projektów zleconych
+realizatorom projektów
+
+Sposób monitorowania
+i oceny poziomu osiągnięcia
+rezultatu
+
+Dziennik Ustaw
+
+– 17 –
+
+Poz. 1687
+
+8. Dodatkowe informacje dotyczące zakładanych rezultatów realizacji zadania publicznego[9]
+W polu można opisać w szczególności:
+
+co będzie bezpośrednim efektem realizacji zadania publicznego (materialne produkty lub
+usługi zrealizowane na rzecz uczestników zadania),
+
+jaka zmiana społeczna zostanie osiągnięta w wyniku realizacji zadania publicznego.
+
+9. Opis planowanego wykorzystania środków trwałych, zakupionych z dotacji w ramach
+realizowanego zadania publicznego, po zakończeniu realizacji tego zadania[13]
+W polu należy opisać, w jaki sposób zostaną wykorzystane środki trwałe zakupione w ramach
+realizowanego zadania publicznego.
+
+10. Wybór realizatorów projektów
+10.1. Zasady i tryb przeprowadzenia konkursu na realizatorów projektów, w tym warunki i kryteria
+ich wyboru
+
+10.2. Zasady i sposób monitorowania i oceny projektów zlecanych do realizacji realizatorom
+projektów
+
+Charakterystyka oferenta w zakresie mającym znaczenie dla realizacji zadania
+publicznego[2]
+
+1. Informacja o wcześniejszej działalności oferenta, w szczególności w zakresie, którego
+dotyczy zadanie publiczne
+
+2. Opis planowanego sposobu wykonania zadania publicznego i kwalifikacji osób, przy udziale
+których oferent będzie realizował to zadanie
+
+Dziennik Ustaw
+
+– 18 –
+
+Poz. 1687
+
+3. Wkład osobowy oferenta, który będzie wykorzystany do realizacji zadania publicznego[14]
+W polu należy opisać w szczególności rodzaj oraz zakres wkładu osobowego, który będzie
+wykorzystany do realizacji zadania publicznego, szacowaną wartość tego wkładu oraz sposób
+dokonania tego oszacowania albo wskazać, że oferent podjął decyzję o zastąpieniu całości lub
+części wkładu osobowego środkami finansowymi własnymi oferenta lub środkami finansowymi
+pochodzącymi z innych źródeł. Oszacowane wartości wkładu powinny odpowiadać kosztom
+realizacji działań wskazanym w części V.1 oferty.
+
+4. Wkład rzeczowy oferenta, który będzie wykorzystany do realizacji zadania publicznego[14]
+W polu należy opisać w szczególności rodzaj oraz zakres wkładu rzeczowego, który będzie
+wykorzystany do realizacji zadania publicznego, szacowaną wartość tego wkładu oraz sposób
+dokonania tego oszacowania albo wskazać, że oferent podjął decyzję o zastąpieniu całości lub
+części wkładu rzeczowego środkami finansowymi własnymi oferenta lub środkami finansowymi
+pochodzącymi z innych źródeł. Oszacowane wartości wkładu powinny odpowiadać kosztom
+realizacji działań wskazanym w części V.1 oferty.
+
+5. Środki finansowe własne oferenta lub środki finansowe pochodzące z innych źródeł, które
+będą wykorzystane do realizacji zadania publicznego[9]
+W polu należy opisać osobno wysokość środków finansowych własnych oferenta oraz wysokość
+środków finansowych pochodzących z innych źródeł, które będą wykorzystane do realizacji
+zadania publicznego. Oszacowane kwoty powinny odpowiadać kosztom realizacji działań
+wskazanym w części V.1 oferty.
+
+Kalkulacja przewidywanych kosztów realizacji zadania publicznego
+
+V.1. Zestawienie kosztów realizacji zadania publicznego[2]
+Należy skalkulować i wykazać wszystkie koszty realizacji zadania publicznego niezależnie od źródła ich
+finansowania wskazanego w tabeli w części V.2 oferty.
+
+Rodzaj
+kosztu
+
+Rodzaj
+miary
+
+Koszt
+jednostkowy
+[w zł]
+
+Liczba
+jednostek
+
+Informacja
+o koszcie
+inwestycyjnym[15]
+(tak/nie)
+
+Koszty realizacji działań
+
+Przeprowadzenie konkursu na realizatorów projektów
+
+I.1.1
+
+Koszt 1
+
+I.1.2
+
+Koszt 2
+
+Wartość
+[w zł]
+razem
+
+rok 1
+
+rok 2[16]
+
+Dziennik Ustaw
+
+– 19 –
+
+Działanie 2
+
+I.2.1
+
+Koszt 1
+
+I.2.2
+
+Koszt 2
+
+Poz. 1687
+
+Suma kosztów realizacji działań
+
+Koszty administracyjne
+
+II.1
+
+Koszt 1
+
+II.2
+
+Koszt 2
+
+Suma kosztów administracyjnych
+
+Suma wszystkich kosztów realizacji zadania publicznego
+
+V.2. Źródła finansowania kosztów realizacji zadania publicznego
+
+Źródło finansowania kosztów realizacji zadania
+publicznego
+
+Wartość
+[w zł]
+razem
+
+rok 1
+
+rok 2[16]
+
+Suma wszystkich kosztów realizacji zadania
+publicznego
+Planowana dotacja w ramach oferty, w tym:
+
+udział
+[%][17]
+
+udział
+[%][17]
+
+udział
+[%][18]
+
+udział
+[%][18]
+
+udział
+[%][18]
+
+Dotacja na dofinansowanie inwestycji[9]
+
+Wkład własny ogółem, w tym:
+
+[14]
+
+Wkład osobowy
+
+Wkład rzeczowy
+
+3.3a
+
+Środki finansowe własne oferenta lub
+środki finansowe pochodzące z innych
+źródeł, które będą wykorzystane do
+realizacji zadania publicznego[9]
+
+3.3b
+
+Środki finansowe własne oferenta lub
+środki finansowe pochodzące z innych
+źródeł służące realizacji inwestycji[9]
+
+Świadczenia pieniężne od odbiorców
+zadania publicznego[9], [19]
+
+udział
+[%][17]
+
+Dziennik Ustaw
+
+– 20 –
+
+Poz. 1687
+
+V.3. Inne informacje, które mogą mieć znaczenie przy ocenie oferty[9]
+Informacje, które mogą mieć znaczenie przy ocenie oferty.
+W polu można wskazać dodatkowe informacje dotyczące finansowania kosztów realizacji zadania
+publicznego, które według oferenta mają znaczenie przy ocenie oferty, w szczególności w zakresie
+omówienia poszczególnych pozycji kosztów wskazanych w części V.1 oferty oraz planowanego
+udziału podmiotów niebędących stroną umowy w realizacji zadania.
+
+Inne informacje
+
+1. Deklaracja o zamiarze odpłatnego albo nieodpłatnego wykonania zadania publicznego[19]
+odpłatnie* / nieodpłatnie*
+1.1. Pobieranie świadczeń pieniężnych od odbiorców realizowanego zadania publicznego będzie
+odbywać się wyłącznie w ramach odpłatnej działalności pożytku publicznego[9]
+tak* / nie*
+1.2. Dodatkowe informacje dotyczące zasad ponoszenia odpłatności przez odbiorców realizowanego
+zadania publicznego, w tym planowana wartość świadczeń pieniężnych od odbiorców tego
+zadania[20]
+
+2. Działania, które w ramach realizacji zadania publicznego będą wykonywać poszczególni
+oferenci[21]
+
+3. Sposób reprezentacji poszczególnych oferentów wobec organu administracji publicznej,
+do którego jest adresowana oferta[21]
+
+VII.
+
+Oświadczenia[22]
+
+Oświadczam, że:
+1) zadanie publiczne będzie realizowane wyłącznie w zakresie statutowej działalności
+pożytku publicznego oferenta;
+2) dane zawarte w części II oferty są zgodne z danymi zawartymi w:
+Krajowym Rejestrze Sądowym,
+rejestrze wskazanym w ofercie,
+ewidencji wskazanej w ofercie;
+3) informacje podane w ofercie są zgodne ze stanem prawnym i faktycznym aktualnym na
+dzień złożenia oferty;
+
+Dziennik Ustaw
+
+– 21 –
+
+Poz. 1687
+
+4) dane osobowe zawarte w ofercie są przetwarzane i przekazywane zgodnie
+z obowiązującymi przepisami o ochronie danych osobowych, a osobom, których dane
+dotyczą, przekazano wymagane informacje – w przypadku wystąpienia obowiązku
+przekazania tych informacji;
+5) oferent składający niniejszą ofertę:
+jest podatnikiem w rozumieniu przepisów ustawy z dnia 11 marca 2004 r. o podatku
+od towarów i usług,
+nie jest podatnikiem w rozumieniu przepisów ustawy z dnia 11 marca 2004 r.
+o podatku od towarów i usług;
+6) oferent będący podatnikiem w rozumieniu przepisów ustawy z dnia 11 marca 2004 r.
+o podatku od towarów i usług deklaruje, że:[9]
+będzie się ubiegał o obniżenie kwoty lub zwrot różnicy należnego podatku od towarów
+i usług,
+nie będzie się ubiegał o obniżenie kwoty lub zwrot różnicy należnego podatku od
+towarów i usług;
+7) oferent składający niniejszą ofertę:
+zalega z opłacaniem należności z tytułu zobowiązań podatkowych,
+nie zalega z opłacaniem należności z tytułu zobowiązań podatkowych;
+8) oferent składający niniejszą ofertę:
+zalega z opłacaniem należności z tytułu składek na ubezpieczenia społeczne,
+nie zalega z opłacaniem należności z tytułu składek na ubezpieczenia społeczne.
+…………………………………………………
+(data i podpis osoby upoważnionej do składania
+oświadczeń woli w imieniu oferenta)[23]
+
+Załączniki[9]
+
+VIII.
+
+odpis pełnomocnictwa do reprezentowania oferenta[24]
+zaświadczenie potwierdzające wpis do danego rejestru lub danej ewidencji, które nie
+są dostępne publicznie
+
+Objaśnienia
+
+Wypełnić w przypadku, gdy oferta została złożona w związku z otwartym konkursem ofert
+ogłoszonym przez organ administracji publicznej. Należy wskazać rodzaj zadania,
+o którym mowa w art. 13 ust. 2 pkt 1 ustawy z dnia 24 kwietnia 2003 r. o działalności
+pożytku publicznego i o wolontariacie, wynikający z ogłoszenia otwartego konkursu ofert.
+
+W przypadku kilku oferentów należy wypełnić tabelę odrębnie dla każdego oferenta.
+
+Dziennik Ustaw
+
+– 22 –
+
+Poz. 1687
+
+Wypełnić, jeżeli oferent posiada.
+
+W przypadku braku strony internetowej w polu można wskazać także adres profilu oferenta
+w mediach społecznościowych.
+
+Wypełnić, gdy adres do korespondencji jest inny niż adres siedziby.
+
+Pole fakultatywne – oferent może uzupełnić informację o numerze rachunku bankowego
+na etapie zawarcia umowy o realizację zadania publicznego.
+
+W przypadku kilku osób upoważnionych należy podać dane wszystkich osób
+upoważnionych.
+
+W przypadku oferty składanej w otwartym konkursie ofert cel główny zadania publicznego
+wskazany w ofercie musi pozostawać zgodny z celem zadania wskazanym przez organ
+administracji publicznej zlecający realizację zadania w ogłoszeniu tego konkursu.
+
+Jeżeli dotyczy.
+
+[10]
+
+Pole fakultatywne – organ administracji publicznej określa, czy to pole ma zostać
+wypełnione.
+
+[11]
+
+Wypełnić wyłącznie w przypadku realizacji zadania publicznego o charakterze
+wieloletnim.
+
+[12]
+
+Jeżeli dotyczy. W przypadku braku konieczności zapewnienia dostępności w polu należy
+podać uzasadnienie oceny dokonanej w tym zakresie.
+
+[13]
+
+Pole obowiązkowe w przypadku realizacji zadania publicznego, w którego ramach dotacja
+lub jej część jest przeznaczona na środki trwałe.
+
+[14]
+
+Dotyczy wyłącznie oferty realizacji zadania publicznego zlecanego w formie wspierania
+wykonywania zadań publicznych.
+
+[15]
+
+Zaznaczyć „tak” w przypadku kosztów dotyczących dofinansowania inwestycji
+związanych z realizacją zadania publicznego będącego przedmiotem oferty, o których
+mowa w art. 221 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych.
+
+[16]
+
+Tabelę należy rozszerzyć o kolejne lata w przypadku realizacji zadania publicznego
+w dłuższym okresie.
+
+[17]
+
+W polu należy wskazać procentowy udział kwoty dotacji w sumie wszystkich kosztów
+realizacji zadania publicznego – z dokładnością do dwóch miejsc po przecinku.
+
+[18]
+
+W polu należy wskazać procentowy udział kwoty wkładu własnego w sumie wszystkich
+kosztów realizacji zadania publicznego – z dokładnością do dwóch miejsc po przecinku.
+
+[19]
+
+Dotyczy wyłącznie realizatorów projektów.
+
+[20]
+
+Wypełnić w przypadku zaznaczenia „odpłatnie” w części VI pkt 1 oferty.
+
+[21]
+
+Wypełnić w przypadku oferty wspólnej.
+
+[22]
+
+W przypadku kilku oferentów każdy oferent składa oświadczenia odrębnie.
+
+Dziennik Ustaw
+
+– 23 –
+
+Poz. 1687
+
+[23]
+
+W przypadku oferty sporządzanej w formie dokumentu elektronicznego w rozumieniu
+przepisów ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów
+realizujących zadania publiczne ofertę należy opatrzyć kwalifikowanym podpisem
+elektronicznym, podpisem zaufanym albo podpisem osobistym.
+
+[24]
+
+W przypadku kilku oferentów odpis pełnomocnictwa załącza każdy z nich.
+
+Dziennik Ustaw
+
+– 24 –
+
+Poz. 1687
+Załącznik nr 3
+Załącznik
+nr 3
+
+WZÓR
+
+WZÓR
+POUCZENIE co do sposobu stosowania ramowego wzoru umowy:
+
+W umowie można wprowadzać postanowienia w celu dostosowania jej treści do zlecanego zadania
+publicznego, o ile wprowadzane zmiany nie są sprzeczne z treścią ramowego wzoru umowy, nie
+prowadzą do modyfikacji istoty postanowień umowy oraz nie naruszają praw i obowiązków stron
+umowy wynikających z przepisów ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku
+publicznego i o wolontariacie oraz innych przepisów prawa powszechnie obowiązującego.
+
+Konstruując umowę, należy stosować się do wskazań zawartych w przypisach odnoszących się do
+poszczególnych postanowień ramowego wzoru umowy.
+
+W przypadku treści oznaczonych symbolem gwiazdki „*”, np. „umowa o realizację zadania
+publicznego* / umowa o realizację zadania publicznego na podstawie oferty wspólnej*”, należy
+skreślić niewłaściwą odpowiedź i pozostawić odpowiedź właściwą. Przykład: „umowa o realizację
+zadania publicznego* / umowa o realizację zadania publicznego na podstawie oferty wspólnej*”.
+
+UMOWA O REALIZACJĘ ZADANIA PUBLICZNEGO* / UMOWA O REALIZACJĘ
+ZADANIA PUBLICZNEGO NA PODSTAWIE OFERTY WSPÓLNEJ*, O KTÓREJ
+MOWA W ART. 16 UST. 1* / 6* USTAWY Z DNIA 24 KWIETNIA 2003 R.
+O DZIAŁALNOŚCI POŻYTKU PUBLICZNEGO I O WOLONTARIACIE
+nr …………
+pod tytułem ……………………………………………………………………………………. ,
+zawarta w dniu ……………………………… w ………………….………………………….. ,
+między
+…………………………………………………………………………………………………..,
+z siedzibą w ……………………………………………………………………., zwaną(-nym)
+dalej „Zlecającym”, reprezentowaną(-nym) przez: …………………………………………… ,
+…………………………………………………………………………………………………. ,
+z siedzibą w ……………………, wpisaną(-nym) do ………………………………………….1
+pod numerem …………………….…………, zwaną(-nym)/zwanymi dalej „Realizującym”2,
+reprezentowaną(-nym)/reprezentowanymi przez:
+1. ……………………………………………………………………………………………… ,
+(imię i nazwisko oraz numer PESEL)
+
+2. ……………………………………………………………………………………………… ,
+(imię i nazwisko oraz numer PESEL)
+
+Należy wskazać właściwy rejestr albo właściwą ewidencję, do których jest wpisany Realizujący.
+W przypadku umowy o realizację zadania publicznego na podstawie oferty wspólnej należy wymienić
+wszystkie podmioty zawierające umowę.
+
+Dziennik Ustaw
+
+– 25 –
+
+Poz. 1687
+
+zgodnie z wyciągiem z właściwego rejestru* / wyciągiem z właściwej ewidencji* /
+pełnomocnictwem*, załączonym(i) do niniejszej umowy,
+zwanymi dalej łącznie „Stronami”.
+Przedmiot umowy
+
+Zlecający zleca Realizującemu zgodnie z przepisami ustawy z dnia 24 kwietnia 2003 r.
+o działalności pożytku publicznego i o wolontariacie, zwanej dalej „ustawą”, realizację
+zadania publicznego pod tytułem ……………………………………………………… ,
+zwanego dalej „zadaniem publicznym”, określonego szczegółowo w ofercie realizacji
+zadania publicznego z dnia ……………………………3 złożonej przez Realizującego,
+a Realizujący zobowiązuje się wykonać zadanie publiczne na warunkach określonych
+w niniejszej umowie oraz w ofercie realizacji zadania publicznego w ustalonym
+końcowym brzmieniu, zwanej dalej „ofertą”.
+
+Zlecający przyznaje Realizującemu środki finansowe przeznaczone na realizację zadania
+publicznego, o których mowa w § 3 ust. 1, w formie dotacji w sposób zgodny
+z postanowieniami niniejszej umowy.
+
+Niniejsza umowa jest umową o wsparcie realizacji zadania publicznego* / umową
+o powierzenie realizacji zadania publicznego* w rozumieniu art. 16 ust. 1 ustawy.
+
+Wykonanie umowy nastąpi z dniem zatwierdzenia przez Zlecającego sprawozdania
+końcowego, o którym mowa w § 9 ust. 4.
+
+Załączniki do niniejszej umowy stanowią integralną część umowy.
+Sposób wykonania zadania publicznego
+
+Termin realizacji zadania publicznego ustala się:
+od dnia ………………………………… r.
+do dnia ………………………………… r.
+
+Termin poniesienia wydatków ustala się:
+1) dla środków pochodzących z dotacji:
+od dnia ……………………………. r.
+do dnia ……………………………. r.;
+2) dla innych środków finansowych:
+od dnia ……………………………. r.
+do dnia ……………………………. r.
+
+Należy wskazać datę złożonej pierwotnie oferty realizacji zadnia publicznego.
+
+Dziennik Ustaw
+
+– 26 –
+
+Poz. 1687
+
+Realizujący zobowiązuje się wykonać zadanie publiczne zgodnie z ofertą, w terminie
+określonym w ust. 1.
+
+Realizujący zobowiązuje się wykorzystać środki, o których mowa w § 3 ust. 1 i 6, zgodnie
+z celem, na jaki je uzyskał, i na warunkach określonych w niniejszej umowie. Dopuszcza
+się wydatkowanie uzyskanych przychodów, w tym odsetek bankowych od środków
+przekazanych przez Zlecającego, na realizację zadania publicznego wyłącznie na zasadach
+określonych w umowie. Niewykorzystane przychody, w wysokości niewyższej niż kwota
+dotacji przekazanej na realizację zadania publicznego, Realizujący zwraca Zlecającemu na
+zasadach określonych w § 10.
+
+Wydatkowanie uzyskanych przychodów, w tym odsetek bankowych od środków
+przekazanych przez Zlecającego, z naruszeniem ust. 4 uznaje się za dotację pobraną
+w nadmiernej wysokości.
+
+W ramach realizowanego zadania publicznego Realizujący ma obowiązek* / z uwagi na
+charakter realizowanego zadania publicznego nie ma obowiązku* zapewniania
+dostępności osobom ze szczególnymi potrzebami zgodnie z ustawą z dnia 19 lipca 2019 r.
+o zapewnianiu dostępności osobom ze szczególnymi potrzebami.
+
+Realizujący wypełni obowiązek, o którym mowa w ust. 6, w sposób opisany w ofercie.4
+Finansowanie zadania publicznego
+
+Zlecający zobowiązuje się przekazać na realizację zadania publicznego środki finansowe
+w wysokości ………………… (słownie) ……………………………………. , w tym na
+wydatki inwestycyjne związane z realizacją inwestycji ………………………. (słownie)
+…………………………………….5, w następujący sposób:
+1) w przypadku zadania publicznego realizowanego w roku budżetowym6 – w pełnej
+wysokości w terminie do 30 dni od dnia zawarcia niniejszej umowy* / w transzach:
+a) I transza w terminie do 30 dni od dnia zawarcia niniejszej umowy w wysokości
+…………………… (słownie) …………………………………………… ,
+b) II transza w terminie …………………… w wysokości …………………… (słownie)
+………………………………………………………*;
+
+Postanowienie fakultatywne.
+Wypełnić w przypadku umowy o dofinansowanie inwestycji związanej z realizacją zadania publicznego
+będącego przedmiotem oferty, o której mowa w art. 221 ustawy z dnia 27 sierpnia 2009 r. o finansach
+publicznych.
+Istnieje możliwość przekazania dotacji jednorazowo w pełnej wysokości albo w transzach – należy wybrać,
+czy przekazanie dotacji nastąpi jednorazowo w pełnej wysokości czy w transzach. W przypadku przekazania
+dotacji w transzach należy określić liczbę transz, wysokość środków przekazywanych w ramach każdej transzy
+i termin ich przekazania.
+
+Dziennik Ustaw
+
+– 27 –
+
+Poz. 1687
+
+2) w przypadku zadania publicznego realizowanego w okresie powyżej roku do 5 lat
+budżetowych7, 8:
+a) w ……… r. w terminie do 30 dni od dnia zawarcia niniejszej umowy w wysokości
+…………………… (słownie) ……………………………………… ,
+b) w ……… r. w terminie …………………… w wysokości ……………………….
+(słownie) ………………………………………………… .
+
+Środki, o których mowa w ust. 1, Zlecający przekazuje na rachunek bankowy
+Realizującego o numerze ………………………………………………………………… .
+
+Wysokość dotacji przekazanej w kolejnym roku budżetowym jest uzależniona od
+wysokości środków publicznych zaplanowanych w budżecie dysponenta części
+budżetowej na realizację zadań publicznych przez organizacje pozarządowe lub podmioty
+wymienione w art. 3 ust. 3 ustawy.9
+
+Za dzień przekazania dotacji uznaje się dzień obciążenia rachunku bankowego
+Zlecającego.
+
+Realizujący oświadcza, że jest jedynym posiadaczem rachunku bankowego, o którym
+mowa w ust. 1, i zobowiązuje się do utrzymania tego rachunku niekrócej niż do dnia
+zatwierdzenia przez Zlecającego sprawozdania końcowego, o którym mowa w § 9 ust. 4.
+W przypadku braku możliwości utrzymania rachunku bankowego, o którym mowa
+w ust. 1, Realizujący zobowiązuje się do niezwłocznego poinformowania Zlecającego
+o nowym rachunku bankowym i jego numerze. Zmiana numeru rachunku bankowego nie
+wymaga zmiany umowy.
+
+Realizujący zobowiązuje się przekazać na realizację zadania publicznego10, 11:
+1) wkład osobowy o wartości …………………… (słownie) …………………………... ;
+2) wkład rzeczowy o wartości …………………… (słownie) …………………………. ;
+3) środki finansowe własne lub środki finansowe pochodzące z innych źródeł12
+w wysokości …………………… (słownie) ………………………………………...13.
+
+Całkowity koszt realizacji zadania publicznego stanowi sumę kwot dotacji oraz wartości
+przekazanych wkładu osobowego lub wkładu rzeczowego lub kwot środków finansowych,
+
+Należy wskazać wysokość dotacji przekazywanej w poszczególnych latach realizacji zadania publicznego.
+Istnieje możliwość przekazania dotacji na dany rok w transzach. W przypadku przekazania dotacji w transzach
+należy określić liczbę transz, wysokość środków przekazywanych w ramach każdej transzy i termin ich
+przekazania.
+Postanowienie obligatoryjne w przypadku zadania publicznego realizowanego w okresie powyżej roku do 5 lat
+budżetowych.
+Dotyczy wyłącznie umowy o wsparcie realizacji zadania publicznego.
+W przypadku zadania publicznego realizowanego w okresie powyżej roku do 5 lat budżetowych należy
+wskazać wartość wkładu osobowego lub wkładu rzeczowego lub wysokość środków finansowych
+w poszczególnych latach realizacji zadania publicznego.
+W tym świadczenia pieniężne od odbiorców zadania publicznego – jeżeli dotyczy.
+Dotyczy umowy o wsparcie realizacji zadania publicznego, w przypadku której Zlecający realizację zadania
+publicznego dopuszcza możliwość zastąpienia wkładów osobowych lub rzeczowych tymi środkami, oraz
+umowy o dofinansowanie inwestycji związanej z realizacją zadania publicznego będącego przedmiotem oferty,
+o której mowa w art. 221 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych.
+
+Dziennik Ustaw
+
+– 28 –
+
+Poz. 1687
+
+o których mowa w ust. 6, i wynosi łącznie …………………………………… (słownie)
+…………………………………………… .* /
+Całkowity koszt realizacji zadania publicznego stanowi sumę kwot dotacji oraz wartości
+przekazanych wkładu osobowego lub wkładu rzeczowego lub kwot środków finansowych,
+o których mowa w ust. 6, i wynosi łącznie …………………………… (słownie)
+………………………………………, z tego:
+1) w ……… r. …………………………………… (słownie) …………………………… ;
+2) w ……… r. …………………………………… (słownie) ……………………………*7, 8.
+
+Wartość wkładu osobowego, wartość wkładu rzeczowego i wysokość środków
+finansowych, o których mowa w ust. 6, mogą się zmieniać, o ile nie zmniejszy się wartość
+tych wkładów lub środków w stosunku do wydatkowanej kwoty dotacji.
+
+Naruszenie postanowień ust. 5–8 uważa się za pobranie dotacji w nadmiernej wysokości,
+z zastrzeżeniem że w przypadku naruszenia ust. 8:
+1) dotację pobraną w nadmiernej wysokości stanowi wyłącznie kwota odpowiadająca
+wartości niezapewnionego wkładu własnego (wkładu osobowego lub wkładu
+rzeczowego lub środków finansowych, o których mowa w ust. 6), przy czym nie może
+ona przekroczyć kwoty dotacji przekazanej na realizację zadania publicznego;
+2) w przypadku zadania publicznego realizowanego w okresie powyżej roku do 5 lat
+budżetowych dotację pobraną w nadmiernej wysokości stanowi wyłącznie kwota
+odpowiadająca wartości niezapewnionego wkładu własnego (wkładu osobowego lub
+wkładu rzeczowego lub środków finansowych, o których mowa w ust. 6) w danym
+roku budżetowym, przy czym nie może ona przekroczyć kwoty dotacji przekazanej na
+realizację zadania publicznego w tym roku.
+
+10. Przekazanie kolejnej dotacji nastąpi, z zastrzeżeniem ust. 3, po złożeniu* / zatwierdzeniu*
+sprawozdania częściowego, o którym mowa w § 9 ust. 1 i 2.9
+11. Przekazanie kolejnej transzy dotacji nastąpi po złożeniu* / zatwierdzeniu* sprawozdania
+częściowego, o którym mowa w § 9 ust. 1 i 2.4
+12. Wydatki dokonywane przez Realizującego w ramach realizacji zadania publicznego muszą
+być dokonywane w sposób efektywny, oszczędny i terminowy, z uwzględnieniem
+w szczególności zakresu i wielkości zadania publicznego oraz charakteru prowadzonej
+działalności.
+Wykonanie części zadania publicznego przez podmiot niebędący stroną umowy zgodnie
+z art. 16 ust. 4 ustawy4
+
+Zlecający wyraża zgodę na zlecenie przez Realizującego wykonania określonej części
+zadania publicznego, wskazanej w ust. 2, przez podmiot niebędący stroną umowy.
+
+W ramach realizowanego zadania publicznego Realizujący zleci podmiotowi niebędącemu
+stroną umowy realizację następujących działań:
+
+Dziennik Ustaw
+
+– 29 –
+
+Poz. 1687
+
+1) ……………………………………………………………………………………….. ;
+2) ………………………………………………………………………………………. .
+
+Za działania bądź zaniechania podmiotu niebędącego stroną umowy Realizujący
+odpowiada jak za własne.
+Dokonywanie przesunięć w zakresie ponoszonych wydatków
+
+Dopuszcza się dokonywanie przesunięć między poszczególnymi pozycjami kosztów
+określonymi w kalkulacji przewidywanych kosztów realizacji zadania publicznego –
+w wielkościach i na zasadach określonych przez Zlecającego w ogłoszeniu otwartego
+konkursu ofert lub w innym dokumencie wskazanym w tym ogłoszeniu.* /
+
+Dopuszcza się dokonywanie przesunięć między poszczególnymi pozycjami kosztów
+określonymi w szacunkowej kalkulacji kosztów realizacji zadania publicznego –
+w wysokości do 20 % całkowitego kosztu realizacji tego zadania. Dokonywanie przesunięć
+w wysokości wyższej niż określona w zadaniu pierwszym może nastąpić wyłącznie po
+udzieleniu przez Zlecającego zgody w formie pisemnej.14
+
+Naruszenie postanowienia, o którym mowa w ust. 1, uważa się za pobranie części dotacji
+w nadmiernej wysokości.
+Dokumentacja związana z realizacją zadania publicznego
+
+Realizujący jest zobowiązany do wyodrębnienia dokumentacji finansowo-księgowej
+i ewidencji księgowej zadania publicznego zgodnie z wymaganiami określonymi w art. 16
+ust. 5 ustawy oraz do jej prowadzenia, w zależności od rodzaju prowadzonej ewidencji
+księgowej, zgodnie z zasadami wynikającymi z ustawy z dnia 29 września 1994 r.
+o rachunkowości lub z przepisów regulujących prowadzenie uproszczonej ewidencji
+przychodów i kosztów, o której mowa w art. 10a ustawy* / art. 24 ustawy z dnia
+9 listopada 2018 r. o kołach gospodyń wiejskich*, w sposób umożliwiający identyfikację
+poszczególnych operacji księgowych.
+
+Realizujący zobowiązuje się do przechowywania dokumentacji, w tym dokumentacji
+finansowo-księgowej, związanej z realizacją zadania publicznego przez okres 5 lat, licząc
+od początku roku następującego po roku, w którym Realizujący realizował zadanie
+publiczne.
+
+Niedochowanie warunków, o których mowa w ust. 1 i 2, uznaje się, w zależności od
+zakresu ich naruszenia, za niezrealizowanie części albo całości zadania publicznego, chyba
+że z innych dowodów wynika, że część albo całość zadania publicznego została
+zrealizowana prawidłowo.
+
+Dotyczy wyłącznie zadania publicznego realizowanego w trybie art. 19a ustawy.
+
+Dziennik Ustaw
+
+– 30 –
+
+Poz. 1687
+
+Obowiązki i uprawnienia informacyjne
+
+Realizujący zobowiązuje się do umieszczania logo Zlecającego lub* / i* informacji,
+że zadanie publiczne jest współfinansowane* / finansowane* ze środków otrzymanych od
+Zlecającego, na wszystkich materiałach, w szczególności promocyjnych, informacyjnych,
+szkoleniowych i edukacyjnych, dotyczących realizowanego zadania publicznego oraz na
+zakupionych rzeczach, o ile ich wielkość i przeznaczenie tego nie uniemożliwia,
+proporcjonalnie do wielkości innych oznaczeń, w sposób zapewniający dobrą widoczność.
+
+Logo oraz treść wymaganych informacji Zlecający przekazuje Realizującemu.4
+
+Realizujący upoważnia Zlecającego do rozpowszechniania w dowolnej formie w prasie,
+radiu, telewizji, Internecie oraz innych publikacjach nazwy i adresu Realizującego,
+przedmiotu i celu, na który przyznano środki, informacji o wysokości przyznanych
+środków oraz informacji o złożeniu lub niezłożeniu sprawozdania z wykonania zadania
+publicznego.
+
+Realizujący jest zobowiązany informować Zlecającego na bieżąco, jednak niepóźniej niż
+w terminie 14 dni od daty zaistnienia zmian, w szczególności o:
+1) zmianie adresu siedziby oraz adresów i numerów telefonów osób upoważnionych do
+reprezentacji;
+2) ogłoszeniu likwidacji lub wszczęciu postępowania upadłościowego.
+Kontrola zadania publicznego
+
+Zlecający sprawuje kontrolę prawidłowości wykonywania zadania publicznego przez
+Realizującego, w tym dokonuje oceny realizacji tego zadania, wydatkowania przekazanej
+dotacji oraz wykorzystania wkładu osobowego lub wkładu rzeczowego lub środków
+finansowych, o których mowa w § 3 ust. 6.
+
+Kontrola, o której mowa w ust. 1, może być przeprowadzana:
+1) w trakcie realizacji zadania publicznego oraz
+2) po zakończeniu realizacji zadania publicznego – w okresie niedłuższym niż okres
+przechowywania dokumentacji związanej z realizacją zadania publicznego, o którym
+mowa w § 6 ust. 2.
+
+Czas realizacji czynności kontrolnych nie może przekroczyć 30 dni roboczych od dnia ich
+rozpoczęcia. Zlecający może jednokrotnie przedłużyć czas realizacji czynności
+kontrolnych, informując o tym Realizującego, z podaniem powodów tego przedłużenia.
+
+W ramach kontroli, o której mowa w ust. 1, osoba upoważniona przez Zlecającego do
+przeprowadzenia kontroli, zwana dalej „kontrolującym”, ma prawo w szczególności:
+1) badać dokumenty i inne nośniki informacji związane z realizacją zadania publicznego,
+które mają lub mogą mieć znaczenie dla oceny prawidłowości wykonywania tego
+
+Dziennik Ustaw
+
+– 31 –
+
+Poz. 1687
+
+zadania, oraz zabezpieczać te dokumenty i nośniki, z zachowaniem przepisów
+o tajemnicy prawnie chronionej;
+2) żądać udzielania ustnych lub pisemnych wyjaśnień lub informacji dotyczących
+wykonania zadania publicznego.
+
+Realizujący zobowiązuje się, na żądanie kontrolującego, do dostarczenia lub udostępnienia
+dokumentów i innych nośników informacji oraz udzielenia wyjaśnień lub informacji
+w terminie określonym przez kontrolującego.
+
+Czynności kontrolne wykonuje się w sposób sprawny i w miarę możliwości niezakłócający
+działalności Realizującego.
+
+Kontrola lub poszczególne jej czynności mogą być przeprowadzane przez kontrolującego
+w siedzibie Realizującego, w innym miejscu prowadzenia działalności przez Realizującego
+oraz w miejscu realizacji zadania publicznego lub przechowywania dokumentacji i innych
+nośników informacji związanych z realizacją tego zadania.
+
+Kontrola lub poszczególne jej czynności mogą być przeprowadzane również w siedzibie
+Zlecającego.
+
+Sporządza się protokół przebiegu oględzin oraz przyjęcia ustnych wyjaśnień lub
+oświadczeń, który zawiera oznaczenie czynności, czasu i miejsca jej przeprowadzenia, opis
+przebiegu czynności lub treść wyjaśnień lub oświadczeń, imiona i nazwiska kontrolującego
+i osoby uczestniczącej w czynnościach, a także podpisy tych osób.
+
+10. Po zakończeniu czynności kontrolnych sporządza się projekt informacji pokontrolnej wraz
+z pouczeniem o prawie zgłoszenia umotywowanych zastrzeżeń, który doręcza się
+Realizującemu na adres …………………….…………………………………………….15.
+11. Projekt informacji pokontrolnej zawiera w szczególności:
+1) oznaczenie Realizującego i Zlecającego;
+2) imię i nazwisko kontrolującego;
+3) datę rozpoczęcia i datę zakończenia kontroli;
+4) określenie zakresu kontroli, w tym przedmiotu kontroli, i okresu objętego kontrolą;
+5) ocenę wykonania zadania publicznego, ze wskazaniem ustaleń, na których ocena ta
+została oparta;
+6) zakres, przyczyny i skutki stwierdzonych uchybień lub nieprawidłowości;
+7) pouczenie o prawie i terminie zgłoszenia umotywowanych zastrzeżeń.
+12. Realizujący może zgłosić w terminie 14 dni roboczych od dnia doręczenia mu projektu
+informacji pokontrolnej pisemne umotywowane zastrzeżenia do tego projektu.
+13. Termin na zgłoszenie zastrzeżeń może zostać przedłużony przez Zlecającego na
+uzasadniony wniosek Realizującego, złożony przed upływem tego terminu.
+
+Należy uzupełnić o adres do korespondencji albo adres do doręczeń elektronicznych (e-Doręczenia), albo adres
+e-mail wskazany przez Realizującego w ofercie realizacji zadania publicznego.
+
+Dziennik Ustaw
+
+– 32 –
+
+Poz. 1687
+
+14. Zlecający rozpatruje zastrzeżenia do projektu informacji pokontrolnej. W przypadku
+nieuwzględnienia zastrzeżeń Zlecający przekazuje Realizującemu pisemne stanowisko
+wobec zgłoszonych zastrzeżeń wraz z uzasadnieniem.
+15. W toku rozpatrywania zastrzeżeń Zlecający może podjąć dodatkowe czynności kontrolne,
+w tym zażądać wglądu w dodatkowe dokumenty i inne nośniki informacji lub udzielenia
+dodatkowych wyjaśnień lub informacji, które mają lub mogą mieć znaczenie dla oceny
+prawidłowości wykonywania zadania publicznego, w zakresie uzasadnionym zgłoszonymi
+zastrzeżeniami.
+16. Zlecający sporządza informację pokontrolną, która zawiera ocenę realizacji zadania
+publicznego, ze wskazaniem ustaleń, na których ocena ta została oparta, oraz zakres,
+przyczyny i skutki stwierdzonych uchybień lub nieprawidłowości, a w przypadku
+zgłoszenia zastrzeżeń sporządza wzmiankę o zgłoszonych zastrzeżeniach wraz ze
+wskazaniem sposobu ich rozpatrzenia.
+17. Informację pokontrolną sporządza się w terminie niedłuższym niż 21 dni roboczych.
+Termin ten liczy się od upływu terminu na zgłoszenie zastrzeżeń, a w przypadku zgłoszenia
+zastrzeżeń – od dnia ich rozpatrzenia. Informacja pokontrolna jest niezwłocznie doręczana
+Realizującemu na adres wskazany w ust. 10.
+18. Informacja pokontrolna może zawierać zalecenia pokontrolne do wykonania przez
+Realizującego. Zlecający wyznacza termin, niekrótszy niż 30 dni roboczych, do
+powiadomienia go przez Realizującego o sposobie wykonania zaleceń pokontrolnych.
+19. Realizujący w terminie, o którym mowa w ust. 18, informuje Zlecającego o sposobie
+wykonania zaleceń pokontrolnych lub przyczynach ich niewykonania albo o innym
+sposobie usunięcia uchybień lub nieprawidłowości.
+Obowiązki sprawozdawcze Realizującego
+
+Realizujący składa sprawozdanie częściowe z wykonania zadania publicznego
+sporządzone według wzoru stanowiącego załącznik nr 5 do rozporządzenia
+Przewodniczącego Komitetu do spraw Pożytku Publicznego z dnia 1 grudnia 2026 r.
+w sprawie wzorów ofert i ramowych wzorów umów dotyczących realizacji zadań
+publicznych oraz wzorów sprawozdań z wykonania tych zadań* / wzoru stanowiącego
+załącznik nr 2 do rozporządzenia Przewodniczącego Komitetu do spraw Pożytku
+Publicznego z dnia 1 grudnia 2026 r. w sprawie uproszczonego wzoru oferty i uproszczonego
+wzoru sprawozdania z realizacji zadania publicznego* w terminie(-nach):
+………………………………………… .4, 16
+
+Zlecający może nieczęściej niż raz w roku oraz niewcześniej niż po upływie czterech
+miesięcy od początku realizacji zadania publicznego w danym roku wezwać Realizującego
+do złożenia sprawozdania częściowego z wykonania zadania publicznego sporządzonego
+według wzoru, o którym mowa w ust. 1.
+
+Dotyczy zadania publicznego finansowanego w sposób określony w § 3 ust. 1 pkt 1 lit. a i b oraz pkt 2
+(w transzach).
+
+Dziennik Ustaw
+
+– 33 –
+
+Poz. 1687
+
+Realizujący jest zobowiązany do złożenia sprawozdania, o którym mowa w ust. 2,
+w terminie 30 dni od dnia doręczenia wezwania.
+
+Realizujący składa sprawozdanie końcowe z wykonania zadania publicznego sporządzone
+według wzoru, o którym mowa w ust. 1, w terminie 30 dni od dnia zakończenia realizacji
+zadania publicznego.
+
+Zatwierdzenie sprawozdania i rozliczenie dotacji polega na weryfikacji przez Zlecającego
+rezultatów i działań Realizującego założonych w ofercie.
+
+W przypadku uzasadnionych wątpliwości Zlecający ma prawo żądać, aby Realizujący
+przedstawił w wyznaczonym terminie dodatkowe wyjaśnienia lub informacje oraz dowody
+dotyczące treści sprawozdania. Żądanie to jest wiążące dla Realizującego.
+
+W przypadku niezłożenia sprawozdania częściowego lub sprawozdania końcowego
+z wykonania zadania publicznego w terminach, o których mowa w ust. 1, 3 i 4, Zlecający
+wzywa Realizującego do ich złożenia w terminie 14 dni od dnia otrzymania wezwania.
+
+Niezastosowanie się do wezwania, o którym mowa w ust. 2, 6 lub 7, może być podstawą
+do wypowiedzenia umowy przez Zlecającego zgodnie z § 13.
+
+Niezastosowanie się do wezwania, o którym mowa w ust. 2, 6 lub 7, skutkuje uznaniem
+dotacji albo jej części za wykorzystaną niezgodnie z przeznaczeniem na zasadach,
+o których mowa w ustawie z dnia 27 sierpnia 2009 r. o finansach publicznych.
+
+10. W przypadku, o którym mowa w ust. 9, Zlecający informuje Realizującego o kwocie
+dotacji albo jej części podlegających zwrotowi, biorąc pod uwagę w szczególności dowody
+dotyczące realizacji zadania publicznego przedstawione przez Realizującego, zakres
+działań zrealizowanych w ramach zadania publicznego zgodnie z umową oraz obiektywne
+okoliczności dotyczące przyczyn niezłożenia sprawozdania przez Realizującego.
+11. Informację o kwocie dotacji podlegającej zwrotowi wraz z określeniem przesłanek
+dotyczących ustalenia jej wysokości, o których mowa w ust. 10, przedstawia się
+Realizującemu. Realizujący w terminie 7 dni może złożyć zastrzeżenia do wysokości
+kwoty dotacji podlegającej zwrotowi i przedstawić dodatkowe dowody mające wpływ na
+ustalenie wysokości kwoty dotacji podlegającej zwrotowi. W przypadku nieuwzględnienia
+zastrzeżeń Zlecający przedstawia Realizującemu informację dotyczącą powodów
+nieuwzględnienia tych zastrzeżeń.
+12. Po zakończeniu czynności, o których mowa w ust. 7–11, Zlecający wzywa Realizującego
+do zwrotu dotacji wraz z odsetkami w wysokości określonej jak dla zaległości
+podatkowych, określając termin zwrotu dotacji oraz wskazując numer rachunku
+bankowego, na który należy dokonać zwrotu.
+13. Złożenie sprawozdania końcowego z wykonania zadania publicznego przez Realizującego
+jest równoznaczne z udzieleniem Zlecającemu prawa do rozpowszechniania informacji
+w nim zawartych w sprawozdaniach, materiałach informacyjnych i promocyjnych oraz
+innych dokumentach urzędowych.
+
+Dziennik Ustaw
+
+– 34 –
+
+Poz. 1687
+
+§ 10
+Zwrot środków finansowych
+
+Przyznane środki finansowe dotacji określone w § 3 ust. 1 oraz uzyskane w związku
+z realizacją zadania przychody, w wysokości niewyższej niż kwota dotacji przekazanej na
+realizację zadania publicznego, w tym odsetki bankowe od przekazanej dotacji,
+Realizujący jest zobowiązany wykorzystać w terminie:
+1) 14 dni od dnia zakończenia realizacji zadania publicznego,17* /
+2) 21 dni od dnia zakończenia realizacji zadania publicznego18*
+
+niepóźniej jednak niż do dnia 31 grudnia każdego roku, w którym jest realizowane
+zadanie publiczne.
+
+Niewykorzystaną kwotę dotacji przyznaną na dany rok budżetowy Realizujący jest
+zobowiązany zwrócić:
+1) w terminie 15 dni od dnia zakończenia realizacji zadania publicznego, o którym mowa
+w § 2 ust. 1;17* /
+2) w terminie 30 dni od dnia zakończenia realizacji zadania publicznego, o którym mowa
+w § 2 ust. 1;18* /
+3) odpowiednio do dnia 31 stycznia następnego roku kalendarzowego lub w przypadku,
+gdy termin wykorzystania dotacji jest krótszy niż rok budżetowy, w terminie 15 dni od
+dnia zakończenia realizacji zadania publicznego, o którym mowa w § 2 ust. 119*.
+
+Niewykorzystana kwota dotacji podlega zwrotowi na rachunek bankowy Zlecającego
+o numerze ………………………………………………………………………………… .
+
+Odsetki od niewykorzystanej kwoty dotacji zwróconej po terminie, o którym mowa
+w ust. 2, podlegają zwrotowi w wysokości określonej jak dla zaległości podatkowych na
+rachunek bankowy Zlecającego o numerze ………………………………………………. .
+Odsetki nalicza się, począwszy od dnia następującego po dniu, w którym upłynął termin
+zwrotu niewykorzystanej kwoty dotacji.
+
+Niewykorzystane przychody, w tym odsetki bankowe od przyznanej dotacji, podlegają
+zwrotowi na zasadach określonych w ust. 2–4.
+
+Kwota dotacji:
+1) wykorzystana niezgodnie z przeznaczeniem,
+2) pobrana nienależnie lub w nadmiernej wysokości,
+3) wykorzystana po terminie określonym w umowie
+
+podlega zwrotowi wraz z odsetkami w wysokości określonej jak dla zaległości
+podatkowych, na zasadach określonych w przepisach o finansach publicznych.
+
+Dotyczy zadania publicznego realizowanego w kraju.
+Dotyczy zadania publicznego realizowanego za granicą.
+Dotyczy wyłącznie umowy o realizację zadania publicznego zawieranej przez Zlecającego będącego jednostką
+samorządu terytorialnego.
+
+Dziennik Ustaw
+
+– 35 –
+
+Poz. 1687
+
+§ 11
+Rozwiązanie umowy za porozumieniem Stron
+
+Umowa może być rozwiązana na mocy porozumienia Stron.
+
+W przypadku rozwiązania umowy w trybie określonym w ust. 1 skutki finansowe
+i obowiązek zwrotu środków finansowych w przypadku zaistnienia takiego obowiązku
+Strony określą w porozumieniu.
+§ 12
+Odstąpienie od umowy przez Realizującego
+
+Realizujący może odstąpić od umowy, składając stosowne oświadczenie niepóźniej niż do dnia
+przekazania dotacji, w przypadku:
+1) uprawdopodobnienia wystąpienia okoliczności uniemożliwiających wykonanie niniejszej
+umowy;
+2) gdy Zlecający nie przekaże dotacji w terminie określonym w niniejszej umowie.
+§ 13
+Wypowiedzenie umowy przez Zlecającego
+
+Umowa może być wypowiedziana przez Zlecającego ze skutkiem natychmiastowym
+w przypadku:
+1) wykorzystywania udzielonej dotacji niezgodnie z przeznaczeniem lub pobrania
+w nadmiernej wysokości lub nienależnie, tj. bez podstawy prawnej;
+2) nienależytego wykonywania umowy, w szczególności zmniejszenia zakresu
+rzeczowego realizowanego zadania publicznego;
+3) przekazania przez Realizującego części lub całości dotacji osobie trzeciej w sposób
+niezgodny z niniejszą umową;
+4) nieprzedłożenia przez Realizującego sprawozdania częściowego lub końcowego
+z wykonania zadania publicznego w terminie i na zasadach określonych w niniejszej
+umowie;
+5) odmowy poddania się przez Realizującego kontroli wykonania zadania publicznego
+albo niedoprowadzenia przez Realizującego w terminie określonym przez Zlecającego
+do usunięcia stwierdzonych nieprawidłowości;
+6) stwierdzenia, że oferta realizacji zadania publicznego była nieważna lub została
+złożona przez osoby do tego nieuprawnione.
+
+Zlecający, wypowiadając umowę, wskazuje kwotę dotacji podlegającą zwrotowi w wyniku
+stwierdzenia okoliczności, o których mowa w ust. 1 pkt 1–3, 5 i 6, wraz z odsetkami
+w wysokości określonej jak dla zaległości podatkowych, termin, od którego nalicza się
+odsetki, termin zwrotu oraz numer rachunku bankowego, na który należy dokonać wpłaty.
+
+W przypadku, o którym mowa w ust. 1 pkt 4, postanowienia § 9 ust. 9–12 stosuje się.
+
+Dziennik Ustaw
+
+– 36 –
+
+Poz. 1687
+
+§ 14
+Zakaz zbywania rzeczy zakupionych za środki pochodzące z dotacji
+
+Realizujący zobowiązuje się do niezbywania rzeczy związanych z realizacją zadania
+publicznego zakupionych na swoją rzecz za środki pochodzące z dotacji przez okres 5 lat
+od dnia dokonania ich zakupu.
+
+W uzasadnionych przypadkach Zlecający może wyrazić zgodę na zbycie rzeczy przed
+upływem terminu, o którym mowa w ust. 1, pod warunkiem przeznaczenia przez
+Realizującego środków pozyskanych ze zbycia rzeczy na realizację jego celów
+statutowych.
+§ 15
+Forma składania oświadczeń
+
+Wszelkie zmiany, uzupełnienia i oświadczenia składane w związku z niniejszą umową
+wymagają formy pisemnej pod rygorem nieważności i mogą być dokonywane w zakresie
+niewpływającym na zmianę kryteriów wyboru oferty Realizującego, z zastrzeżeniem
+ust. 2 i 3. Wymóg formy pisemnej uważa się za zachowany także w przypadku dokonania
+takiej zmiany lub uzupełnienia i złożenia oświadczenia w postaci elektronicznej pod
+warunkiem opatrzenia ich kwalifikowanym podpisem elektronicznym, podpisem
+zaufanym albo podpisem osobistym.
+
+Zmiana terminu realizacji określonego w ofercie działania realizowanego w ramach
+zadania publicznego wymaga zawiadomienia w formie dokumentowej Zlecającego
+i uzyskania jego zgody na zmianę w tej samej formie.
+
+Wszelkie wątpliwości związane z realizacją niniejszej umowy będą wyjaśniane w formie
+dokumentowej, w tym za pomocą środków komunikacji elektronicznej.
+§ 16
+Odpowiedzialność wobec osób trzecich
+
+Realizujący ponosi wyłączną odpowiedzialność wobec osób trzecich za szkody powstałe
+w związku z realizacją zadania publicznego.
+
+W zakresie związanym z realizacją zadania publicznego, w tym z gromadzeniem,
+przetwarzaniem i przekazywaniem danych osobowych, a także wprowadzaniem ich do
+systemów informatycznych, Realizujący postępuje zgodnie z postanowieniami
+rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia
+2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych
+osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy
+95/46/WE (ogólnego rozporządzenia o ochronie danych).
+
+Zlecający i Realizujący są odrębnymi administratorami danych osobowych w rozumieniu
+przepisów, o których mowa w ust. 2.
+
+Dziennik Ustaw
+
+– 37 –
+
+Poz. 1687
+
+§ 17
+Postanowienia końcowe
+
+W odniesieniu do niniejszej umowy mają zastosowanie przepisy prawa powszechnie
+obowiązującego, w szczególności przepisy ustawy z dnia 29 września 1994 r.
+o rachunkowości, ustawy z dnia 6 września 2001 r. o dostępie do informacji publicznej,
+ustawy z dnia 17 grudnia 2004 r. o odpowiedzialności za naruszenie dyscypliny finansów
+publicznych, ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych i ustawy z dnia
+7 lipca 1994 r. – Prawo budowlane.
+
+W zakresie nieuregulowanym umową stosuje się odpowiednio przepisy ustawy z dnia
+23 kwietnia 1964 r. – Kodeks cywilny.
+§ 18
+
+Ewentualne spory powstałe w związku z zawarciem i wykonywaniem niniejszej umowy Strony
+będą się starały rozstrzygać polubownie. W przypadku braku porozumienia spór zostanie
+poddany pod rozstrzygnięcie sądu powszechnego właściwego ze względu na siedzibę
+Zlecającego.
+§ 19
+Niniejsza umowa została sporządzona w ……… jednobrzmiących egzemplarzach, z tego
+……… egzemplarz(e) dla Realizującego i ……… egzemplarz(e) dla Zlecającego.20
+Realizujący:
+
+Zlecający:
+
+…………………………………
+
+…………………………………
+
+Załączniki:
+
+Oferta realizacji zadania publicznego w ustalonym końcowym brzmieniu.
+Zaktualizowana kalkulacja przewidywanych kosztów realizacji zadania publicznego
+przedstawionych w ofercie realizacji zadania publicznego w ustalonym końcowym
+brzmieniu.21
+Wydruk komputerowy aktualnych informacji o Realizującym wpisanych do Krajowego
+Rejestru Sądowego* / kopia aktualnego wyciągu z właściwego rejestru* / kopia aktualnego
+wyciągu z właściwej ewidencji*.
+Odpis pełnomocnictwa do reprezentowania Realizującego.22, 23
+
+Nie dotyczy umów zawieranych w postaci elektronicznej.
+Jeżeli dotyczy – w przypadku gdy konieczność zmiany tej kalkulacji wyniknie w toku realizacji umowy.
+Jeżeli dotyczy.
+W przypadku kilku Realizujących odpis pełnomocnictwa załącza każdy z nich.
+
+Dziennik Ustaw
+
+– 38 –
+
+Poz. 1687
+Załącznik
+Załącznik
+nr 4 nr 4
+
+WZÓR
+
+WZÓR
+POUCZENIE co do sposobu stosowania ramowego wzoru umowy:
+
+W umowie można wprowadzać postanowienia w celu dostosowania jej treści do zlecanego zadania
+publicznego, o ile wprowadzane zmiany nie są sprzeczne z treścią ramowego wzoru umowy, nie
+prowadzą do modyfikacji istoty postanowień umowy oraz nie naruszają praw i obowiązków stron
+umowy wynikających z przepisów ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku
+publicznego i o wolontariacie oraz innych przepisów prawa powszechnie obowiązującego.
+
+Konstruując umowę, należy stosować się do wskazań zawartych w przypisach odnoszących się do
+poszczególnych postanowień ramowego wzoru umowy.
+
+W przypadku treści oznaczonych symbolem gwiazdki „*”, np. „umowa o realizację zadania
+publicznego* / umowa o realizację zadania publicznego na podstawie oferty wspólnej*”, należy
+skreślić niewłaściwą odpowiedź i pozostawić odpowiedź właściwą. Przykład: „umowa o realizację
+zadania publicznego* / umowa o realizację zadania publicznego na podstawie oferty wspólnej*”.
+
+UMOWA O REALIZACJĘ ZADANIA PUBLICZNEGO* / UMOWA O REALIZACJĘ
+ZADANIA PUBLICZNEGO NA PODSTAWIE OFERTY WSPÓLNEJ*, O KTÓREJ
+MOWA W ART. 16 UST. 1A */ 6* USTAWY Z DNIA 24 KWIETNIA 2003 R.
+O DZIAŁALNOŚCI POŻYTKU PUBLICZNEGO I O WOLONTARIACIE
+nr ……….
+pod tytułem ……………………………………………………………………………………. ,
+zawarta w dniu ……………………………… w ………………….………………………….. ,
+między
+…………………………………………………………………………………………………. ,
+z siedzibą w …………………………………………………………………… , zwaną(-nym)
+dalej „Zlecającym”, reprezentowaną(-nym) przez: …………………………………………… ,
+…………………………………………………………………………………………………. ,
+z siedzibą w ……………………, wpisaną(-nym) do ………………………………………….1
+pod numerem …………………….………………, zwaną(-nym)/zwanymi dalej „Operatorem
+projektu”2, reprezentowaną(-nym)/reprezentowanymi przez:
+1. ……………………………………………………………………………………………… ,
+(imię i nazwisko oraz numer PESEL)
+
+2. ……………………………………………………………………………………………… ,
+(imię i nazwisko oraz numer PESEL)
+
+Należy wskazać właściwy rejestr albo właściwą ewidencję, do których jest wpisany Operator projektu.
+W przypadku umowy o realizację zadania publicznego na podstawie oferty wspólnej należy wymienić
+wszystkie podmioty zawierające umowę.
+
+Dziennik Ustaw
+
+– 39 –
+
+Poz. 1687
+
+zgodnie z wyciągiem z właściwego rejestru* / wyciągiem z właściwej ewidencji* /
+pełnomocnictwem*, załączonym(i) do niniejszej umowy,
+zwanymi dalej łącznie „Stronami”.
+Przedmiot umowy
+
+Zlecający zleca Operatorowi projektu, zgodnie z przepisami ustawy z dnia 24 kwietnia
+2003 r. o działalności pożytku publicznego i o wolontariacie, zwanej dalej „ustawą”,
+realizację zadania publicznego pod tytułem:
+…………………………………………………………………………………………….. ,
+zwanego dalej „zadaniem publicznym”, określonego szczegółowo w ofercie realizacji
+zadania publicznego z dnia …………………3 złożonej przez Operatora projektu,
+a Operator projektu zobowiązuje się wykonać zadanie publiczne na warunkach
+określonych w niniejszej umowie oraz w ofercie realizacji zadania publicznego
+w ustalonym końcowym brzmieniu, zwanej dalej „ofertą”.
+
+Zlecający przyznaje Operatorowi projektu środki finansowe przeznaczone na realizację
+zadania publicznego, o których mowa w § 3 ust. 1, w formie dotacji, w sposób zgodny
+z postanowieniami niniejszej umowy.
+
+Niniejsza umowa jest umową o wsparcie realizacji zadania publicznego* / umową
+o powierzenie realizacji zadania publicznego* w rozumieniu art. 16 ust. 1 ustawy.
+
+Wykonanie umowy nastąpi z dniem zatwierdzenia przez Zlecającego sprawozdania
+końcowego, o którym mowa w § 9 ust. 4.
+
+Załączniki do niniejszej umowy stanowią integralną część umowy.
+Sposób wykonania zadania publicznego
+
+Termin realizacji zadania publicznego ustala się:
+od dnia ………………………………….. r.
+do dnia ………………………………….. r.
+
+Termin poniesienia wydatków ustala się:
+1) dla środków pochodzących z dotacji:
+od dnia ……………………………. r.
+do dnia ……………………………. r.;
+2) dla innych środków finansowych:
+od dnia ……………………………. r.
+do dnia ……………………………. r.
+
+Należy wskazać datę złożonej pierwotnie oferty realizacji zadnia publicznego.
+
+Dziennik Ustaw
+
+– 40 –
+
+Poz. 1687
+
+Operator projektu zobowiązuje się wykonać zadanie publiczne zgodnie z ofertą, w terminie
+określonym w ust. 1.
+
+Operator projektu zobowiązuje się wykorzystać środki, o których mowa w § 3 ust. 1 i 6,
+zgodnie z celem, na jaki je uzyskał, i na warunkach określonych w niniejszej umowie.
+Dopuszcza się wydatkowanie uzyskanych przychodów, w tym odsetek bankowych od
+środków przekazanych przez Zlecającego, na realizację zadania publicznego wyłącznie na
+zasadach określonych w umowie. Niewykorzystane przychody, w wysokości niewyższej
+niż kwota dotacji przekazanej na realizację zadania publicznego, Operator projektu zwraca
+Zlecającemu na zasadach określonych w § 10.
+
+Wydatkowanie uzyskanych przychodów, w tym odsetek bankowych od środków
+przekazanych przez Zlecającego, z naruszeniem ust. 4 uznaje się za dotację pobraną
+w nadmiernej wysokości.
+
+Operator projektu zobowiązuje się do:
+1) podania do publicznej wiadomości, w szczególności poprzez zamieszczenie na
+własnej stronie internetowej, informacji o naborze na realizatorów projektów;
+2) przeprowadzenia konkursu na realizatorów projektów na zasadach i w trybie
+określonych w ofercie;
+3) podania do publicznej wiadomości, w szczególności poprzez zamieszczenie na
+własnej stronie internetowej, informacji o wyborze realizatorów projektów;
+4) przekazania realizatorom projektów środków finansowych w terminie niedłuższym
+niż 14 dni, licząc od dnia zawarcia z nimi umowy;
+5) monitorowania i oceny realizacji projektów zleconych do realizacji realizatorom
+projektów na zasadach określonych w ofercie;
+6) rozliczenia sprawozdań z realizacji projektów złożonych przez realizatorów projektów
+i ich oceny pod względem celowości i prawidłowości poniesienia wydatków;
+7) niepobierania świadczeń pieniężnych od odbiorców zadania oraz realizatorów
+projektów.
+
+Operator projektu zobowiązuje się, że umowy zawarte między nim a realizatorami
+projektów będą przewidywać w szczególności następujące postanowienia:
+1) przeznaczenie środków finansowych otrzymanych przez realizatorów projektów
+wyłącznie na działalność pożytku publicznego;
+2) zobowiązanie realizatorów projektów do złożenia w terminie określonym w umowach
+zawartych między Operatorem projektu a realizatorami projektów sprawozdania
+z realizacji projektu po zakończeniu jego realizacji;
+3) zobowiązanie realizatorów projektów do poddania się kontroli Zlecającego oraz
+udostępniania mu dokumentacji realizowanych projektów na zasadach określonych
+dla Operatora projektu w § 8;
+
+Dziennik Ustaw
+
+– 41 –
+
+Poz. 1687
+
+4) zobowiązanie realizatorów projektów do przechowywania dokumentacji
+realizowanych projektów na zasadach określonych dla Operatora projektu w § 6.
+
+Maksymalna wysokość środków finansowych przyznanych na realizację projektu nie może
+przekroczyć kwoty ………………… (słownie) …………………………………………. ,
+a minimalna wysokość tych środków – kwoty ……………………………… (słownie)
+………………………………………… .4
+
+Środki finansowe przyznane na realizację projektu nie mogą przekroczyć ………… % jego
+całkowitej wartości. Wymagane jest, aby realizator projektu zapewnił przy realizacji
+projektu środki finansowe w wysokości co najmniej ………… % wartości projektu.4
+
+10. W ramach realizowanego zadania publicznego Operator projektu ma obowiązek* / z uwagi
+na charakter realizowanego zadania publicznego nie ma obowiązku* zapewniania
+dostępności osobom ze szczególnymi potrzebami zgodnie z ustawą z dnia 19 lipca 2019 r.
+o zapewnianiu dostępności osobom ze szczególnymi potrzebami.
+11. Operator projektu wypełni obowiązek, o którym mowa w ust. 10, w sposób opisany
+w ofercie.
+Finansowanie zadania publicznego
+
+Zlecający zobowiązuje się przekazać na realizację zadania publicznego środki finansowe
+w wysokości ………………… (słownie) ……………………………… , w tym na
+wydatki inwestycyjne związane z realizacją inwestycji …………………… (słownie)
+………………………………………5, w następujący sposób:
+1) w przypadku zadania publicznego realizowanego w roku budżetowym6 – w pełnej
+wysokości w terminie do 30 dni od dnia zawarcia niniejszej umowy* / w transzach:
+a) I transza w terminie do 30 dni od dnia zawarcia niniejszej umowy w wysokości
+…………………… (słownie) ………………………………………….. ,
+b) II transza w terminie …………………… w wysokości …………………….. (słownie)
+……………………………………………………*;
+2) w przypadku zadania publicznego realizowanego w okresie powyżej roku do 5 lat
+budżetowych7, 8:
+
+Postanowienie fakultatywne.
+Wypełnić w przypadku umowy o dofinansowanie inwestycji związanej z realizacją zadania publicznego
+będącego przedmiotem oferty, o której mowa w art. 221 ustawy z dnia 27 sierpnia 2009 r. o finansach
+publicznych.
+Istnieje możliwość przekazania dotacji jednorazowo w pełnej wysokości albo w transzach – należy wybrać,
+czy przekazanie dotacji nastąpi jednorazowo w pełnej wysokości czy w transzach. W przypadku przekazania
+dotacji w transzach należy określić liczbę transz, wysokość środków przekazywanych w ramach każdej transzy
+i termin ich przekazania.
+Należy wskazać wysokość dotacji przekazywanej w poszczególnych latach realizacji zadania publicznego.
+Istnieje możliwość przekazania dotacji na dany rok w transzach. W przypadku przekazania dotacji w transzach
+należy określić liczbę transz, wysokość środków przekazywanych w ramach każdej transzy i termin ich
+przekazania.
+
+Dziennik Ustaw
+
+– 42 –
+
+Poz. 1687
+
+a) w ……… r. w terminie do 30 dni od dnia zawarcia niniejszej umowy w wysokości
+…………………… (słownie) ……………………………………… ,
+b) w ……… r. w terminie …………………… w wysokości ……………………….
+(słownie) ……………………………………………… .
+
+Środki, o których mowa w ust. 1, Zlecający przekazuje na rachunek bankowy Operatora
+projektu o numerze ………………………………………………………………………. .
+
+Wysokość dotacji przekazanej w kolejnym roku budżetowym jest uzależniona od
+wysokości środków publicznych zaplanowanych w budżecie dysponenta części
+budżetowej na realizację zadań publicznych przez organizacje pozarządowe lub podmioty
+wymienione w art. 3 ust. 3 ustawy.9
+
+Za dzień przekazania dotacji uznaje się dzień obciążenia rachunku bankowego
+Zlecającego.
+
+Operator projektu oświadcza, że jest jedynym posiadaczem rachunku bankowego,
+o którym mowa w ust. 1, i zobowiązuje się do utrzymania tego rachunku niekrócej niż do
+dnia zatwierdzenia przez Zlecającego sprawozdania końcowego, o którym mowa w § 9
+ust. 4. W przypadku braku możliwości utrzymania rachunku bankowego, o którym mowa
+w ust. 1, Operator projektu zobowiązuje się do niezwłocznego poinformowania
+Zlecającego o nowym rachunku bankowym i jego numerze. Zmiana numeru rachunku
+bankowego nie wymaga zmiany umowy.
+
+Operator projektu zobowiązuje się przekazać na realizację zadania publicznego10, 11:
+1) wkład osobowy o wartości …………………… (słownie) …………………………... ;
+2) wkład rzeczowy o wartości …………………… (słownie) …………………………. ;
+3) środki finansowe własne lub środki finansowe pochodzące z innych źródeł12
+w wysokości …………………… (słownie) ………………………………………...13.
+
+Całkowity koszt realizacji zadania publicznego stanowi sumę kwot dotacji oraz wartości
+przekazanych wkładu osobowego lub wkładu rzeczowego lub kwot środków finansowych,
+o których mowa w ust. 6, i wynosi łącznie ……………………………… (słownie)
+………………………………………………. .* /
+Całkowity koszt realizacji zadania publicznego stanowi sumę kwot dotacji oraz wartości
+przekazanych wkładu osobowego lub wkładu rzeczowego lub kwot środków finansowych,
+
+Postanowienie obligatoryjne w przypadku zadania publicznego realizowanego w okresie powyżej roku do 5 lat
+budżetowych.
+Dotyczy wyłącznie umowy o wsparcie realizacji zadania publicznego.
+W przypadku zadania publicznego realizowanego w okresie powyżej roku do 5 lat budżetowych należy
+wskazać wartość wkładu osobowego lub wkładu rzeczowego lub wysokość środków finansowych
+w poszczególnych latach realizacji zadania publicznego.
+W tym świadczenia pieniężne od odbiorców zadania publicznego – jeżeli dotyczy.
+Dotyczy wyłącznie umowy o wsparcie realizacji zadania publicznego, w przypadku której Zlecający realizację
+zadania publicznego dopuszcza możliwość przekazania tych środków, oraz umowy o dofinansowanie
+inwestycji związanych z realizacją zadania publicznego będącego przedmiotem oferty, o których mowa
+w art. 221 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych.
+
+Dziennik Ustaw
+
+– 43 –
+
+Poz. 1687
+
+o których mowa w ust. 6, i wynosi łącznie …………………………. (słownie)
+……………………………………… , z tego:
+1) w ……… r. …………………………………… (słownie) …………………………… ;
+2) w ……… r. …………………………………… (słownie) …………………………* 7, 8.
+
+Wartość wkładu osobowego, wartość wkładu rzeczowego i wysokość środków
+finansowych, o których mowa w ust. 6, mogą się zmieniać, o ile nie zmniejszy się wartość
+tych wkładów lub środków w stosunku do wydatkowanej kwoty dotacji.
+
+Naruszenie postanowień ust. 5–8 uważa się za pobranie dotacji w nadmiernej wysokości,
+z zastrzeżeniem że w przypadku naruszenia ust. 8:
+1) dotację pobraną w nadmiernej wysokości stanowi wyłącznie kwota odpowiadająca
+wartości niezapewnionego wkładu własnego (wkładu osobowego lub wkładu
+rzeczowego lub środków finansowych, o których mowa w ust. 6), przy czym nie może
+ona przekroczyć kwoty dotacji przekazanej na realizację zadania publicznego;
+2) w przypadku zadania publicznego realizowanego w okresie powyżej roku do 5 lat
+budżetowych dotację pobraną w nadmiernej wysokości stanowi wyłącznie kwota
+odpowiadająca wartości niezapewnionego wkładu własnego (wkładu osobowego lub
+wkładu rzeczowego lub środków finansowych, o których mowa w ust. 6) w danym
+roku budżetowym, przy czym nie może ona przekroczyć kwoty dotacji przekazanej na
+realizację zadania publicznego w tym roku.
+
+10. Przekazanie kolejnej dotacji nastąpi, z zastrzeżeniem ust. 3, po złożeniu* / zatwierdzeniu*
+sprawozdania częściowego, o którym mowa w § 9 ust. 1 i 2.9
+11. Przekazanie kolejnej transzy dotacji nastąpi po złożeniu* / zatwierdzeniu* sprawozdania
+częściowego, o którym mowa w § 9 ust. 1 i 2.4
+12. Wydatki dokonywane przez Operatora projektu w ramach realizacji zadania publicznego
+muszą być dokonywane w sposób efektywny, oszczędny i terminowy, z uwzględnieniem
+w szczególności zakresu i wielkości zadania publicznego oraz charakteru prowadzonej
+działalności.
+Wykonanie części zadania publicznego przez podmiot niebędący stroną umowy zgodnie
+z art. 16 ust. 4 ustawy4
+
+Zlecający wyraża zgodę na zlecenie przez Operatora projektu wykonania określonej części
+zadania publicznego, wskazanej w ust. 2, przez podmiot niebędący stroną umowy.
+
+W ramach realizowanego zadania publicznego Operator projektu zleci podmiotowi
+niebędącemu stroną umowy realizację następujących działań:
+1) ……………………………………………………………………………………….. ;
+2) ……………………………………………………………………………………….. .
+
+Dziennik Ustaw
+
+– 44 –
+
+Poz. 1687
+
+Za działania bądź zaniechania podmiotu niebędącego stroną umowy Operator projektu
+odpowiada jak za własne.
+Dokonywanie przesunięć w zakresie ponoszonych wydatków
+
+Dopuszcza się dokonywanie przesunięć między poszczególnymi pozycjami kosztów
+określonymi w kalkulacji przewidywanych kosztów realizacji zadania publicznego –
+w wielkościach i na zasadach określonych przez Zlecającego w ogłoszeniu otwartego
+konkursu ofert lub w innym dokumencie wskazanym w tym ogłoszeniu.* /
+
+Dopuszcza się dokonywanie przesunięć między poszczególnymi pozycjami kosztów
+określonymi w szacunkowej kalkulacji kosztów realizacji zadania publicznego –
+w wysokości do 20 % całkowitego kosztu realizacji tego zadania. Dokonywanie przesunięć
+w wysokości wyższej niż określona w zadaniu pierwszym może nastąpić wyłącznie po
+udzieleniu przez Zlecającego zgody w formie pisemnej.14
+
+Naruszenie postanowienia, o którym mowa w ust. 1, uważa się za pobranie części dotacji
+w nadmiernej wysokości.
+Dokumentacja związana z realizacją zadania publicznego
+
+Operator projektu jest zobowiązany do wyodrębnienia dokumentacji finansowo-księgowej
+i ewidencji księgowej zadania publicznego zgodnie z wymaganiami określonymi w art. 16
+ust. 5 ustawy oraz do jej prowadzenia, w zależności od rodzaju prowadzonej ewidencji
+księgowej, zgodnie z zasadami wynikającymi z ustawy z dnia 29 września 1994 r.
+o rachunkowości lub z przepisów regulujących prowadzenie uproszczonej ewidencji
+przychodów i kosztów, o której mowa w art. 10a ustawy* / art. 24 ustawy z dnia
+9 listopada 2018 r. o kołach gospodyń wiejskich*, w sposób umożliwiający identyfikację
+poszczególnych operacji księgowych.
+
+Operator projektu zobowiązuje się do przechowywania dokumentacji, w tym dokumentacji
+finansowo-księgowej, związanej z realizacją zadania publicznego przez okres 5 lat, licząc
+od początku roku następującego po roku, w którym Operator projektu realizował zadanie
+publiczne.
+
+Niedochowanie warunków, o których mowa w ust. 1 i 2, uznaje się, w zależności od
+zakresu ich naruszenia, za niezrealizowanie części albo całości zadania publicznego, chyba
+że z innych dowodów wynika, że część albo całość zadania publicznego została
+zrealizowana prawidłowo.
+
+Dotyczy wyłącznie zadania publicznego realizowanego w trybie art. 19a ustawy.
+
+Dziennik Ustaw
+
+– 45 –
+
+Poz. 1687
+
+Obowiązki i uprawnienia informacyjne
+
+Operator projektu zobowiązuje się do informowania, że zadanie publiczne jest
+współfinansowane* / finansowane* ze środków otrzymanych od Zlecającego. Informacja
+na ten temat powinna znaleźć się we wszystkich materiałach, publikacjach, informacjach
+dla mediów, ogłoszeniach oraz wystąpieniach publicznych dotyczących realizowanego
+zadania publicznego.
+
+Operator projektu zobowiązuje się do umieszczania logo Zlecającego lub* / i* informacji,
+że zadanie publiczne jest współfinansowane* / finansowane* ze środków otrzymanych od
+Zlecającego, na wszystkich materiałach, w szczególności promocyjnych, informacyjnych,
+szkoleniowych i edukacyjnych, dotyczących realizowanego zadania publicznego oraz na
+zakupionych rzeczach, o ile ich wielkość i przeznaczenie tego nie uniemożliwia,
+proporcjonalnie do wielkości innych oznaczeń, w sposób zapewniający dobrą widoczność.
+
+Logo oraz treść wymaganych informacji Zlecający przekazuje Operatorowi projektu.4
+
+Operator projektu upoważnia Zlecającego do rozpowszechniania w dowolnej formie
+w prasie, radiu, telewizji, Internecie oraz innych publikacjach nazwy i adresu Operatora
+projektu, przedmiotu i celu, na który przyznano środki, informacji o wysokości
+przyznanych środków oraz informacji o złożeniu lub niezłożeniu sprawozdania
+z wykonania zadania publicznego.
+
+Operator projektu jest zobowiązany informować Zlecającego na bieżąco, jednak niepóźniej
+niż w terminie 14 dni od daty zaistnienia zmian, w szczególności o:
+1) zmianie adresu siedziby oraz adresów i numerów telefonów osób upoważnionych do
+reprezentacji;
+2) ogłoszeniu likwidacji lub wszczęciu postępowania upadłościowego.
+Kontrola zadania publicznego
+
+Zlecający sprawuje kontrolę prawidłowości wykonywania zadania publicznego przez
+Operatora projektu, w tym dokonuje oceny realizacji tego zadania, wydatkowania
+przekazanej dotacji oraz wykorzystania wkładu osobowego lub wkładu rzeczowego lub
+środków finansowych, o których mowa w § 3 ust. 6.
+
+Kontrola, o której mowa w ust. 1, może być przeprowadzana:
+1) w trakcie realizacji zadania publicznego oraz
+2) po zakończeniu realizacji zadania publicznego – w okresie niedłuższym niż okres
+przechowywania dokumentacji związanej z realizacją zadania publicznego, o którym
+mowa w § 6 ust. 2.
+
+Czas realizacji czynności kontrolnych nie może przekroczyć 30 dni roboczych od dnia ich
+rozpoczęcia. Zlecający może jednokrotnie przedłużyć czas realizacji czynności
+kontrolnych, informując o tym Operatora projektu, z podaniem powodów tego
+przedłużenia.
+
+Dziennik Ustaw
+
+– 46 –
+
+Poz. 1687
+
+W ramach kontroli, o której mowa w ust. 1, osoba upoważniona przez Zlecającego do
+przeprowadzenia kontroli, zwana dalej „kontrolującym”, ma prawo w szczególności:
+1) badać dokumenty i inne nośniki informacji związane z realizacją zadania publicznego,
+które mają lub mogą mieć znaczenie dla oceny prawidłowości wykonywania tego
+zadania, oraz zabezpieczać te dokumenty i nośniki, z zachowaniem przepisów
+o tajemnicy prawnie chronionej;
+2) żądać udzielania ustnych lub pisemnych wyjaśnień lub informacji dotyczących
+wykonania zadania publicznego.
+
+Operator projektu zobowiązuje się, na żądanie kontrolującego, do dostarczenia lub
+udostępnienia dokumentów i innych nośników informacji oraz udzielenia wyjaśnień lub
+informacji w terminie określonym przez kontrolującego.
+
+Czynności kontrolne wykonuje się w sposób sprawny i w miarę możliwości niezakłócający
+działalności Operatora projektu.
+
+Kontrola lub poszczególne jej czynności mogą być przeprowadzane przez kontrolującego
+w siedzibie Operatora projektu, w innym miejscu prowadzenia działalności przez
+Operatora projektu oraz w miejscu realizacji zadania publicznego lub przechowywania
+dokumentacji i innych nośników informacji związanych z realizacją tego zadania.
+
+Kontrola lub poszczególne jej czynności mogą być przeprowadzane również w siedzibie
+Zlecającego.
+
+Sporządza się protokół przebiegu oględzin oraz przyjęcia ustnych wyjaśnień lub
+oświadczeń, który zawiera oznaczenie czynności, czasu i miejsca jej przeprowadzenia, opis
+przebiegu czynności lub treść wyjaśnień lub oświadczeń, imiona i nazwiska kontrolującego
+i osoby uczestniczącej w czynnościach, a także podpisy tych osób.
+
+10. Po zakończeniu czynności kontrolnych sporządza się projekt informacji pokontrolnej wraz
+z pouczeniem o prawie zgłoszenia umotywowanych zastrzeżeń, który doręcza się
+Operatorowi projektu na adres …………………….……………………………………..15.
+11. Projekt informacji pokontrolnej zawiera w szczególności:
+1) oznaczenie Operatora projektu i Zlecającego;
+2) imię i nazwisko kontrolującego;
+3) datę rozpoczęcia i datę zakończenia kontroli;
+4) określenie zakresu kontroli, w tym przedmiotu kontroli i okresu objętego kontrolą;
+5) ocenę wykonania zadania publicznego, ze wskazaniem ustaleń, na których ocena ta
+została oparta;
+6) zakres, przyczyny i skutki stwierdzonych uchybień lub nieprawidłowości;
+7) pouczenie o prawie i terminie zgłoszenia umotywowanych zastrzeżeń.
+
+Należy uzupełnić o adres do korespondencji albo adres do doręczeń elektronicznych (e-Doręczenia), albo adres
+e-mail wskazany przez Operatora projektu w ofercie realizacji zadania publicznego.
+
+Dziennik Ustaw
+
+– 47 –
+
+Poz. 1687
+
+12. Operator projektu może zgłosić w terminie 14 dni od dnia doręczenia mu projektu
+informacji pokontrolnej pisemne umotywowane zastrzeżenia do tego projektu.
+13. Termin na zgłoszenie zastrzeżeń może zostać przedłużony przez Zlecającego na
+uzasadniony wniosek Operatora projektu, złożony przed upływem tego terminu.
+14. Zlecający rozpatruje zastrzeżenia do projektu informacji pokontrolnej. W przypadku
+nieuwzględnienia zastrzeżeń Zlecający przekazuje Operatorowi projektu pisemne
+stanowisko wobec zgłoszonych zastrzeżeń wraz z uzasadnieniem.
+15. W toku rozpatrywania zastrzeżeń Zlecający może podjąć dodatkowe czynności kontrolne,
+w tym zażądać wglądu w dodatkowe dokumenty i inne nośniki informacji lub udzielenia
+dodatkowych wyjaśnień lub informacji, które mają lub mogą mieć znaczenie dla oceny
+prawidłowości wykonywania zadania publicznego, w zakresie uzasadnionym zgłoszonymi
+zastrzeżeniami.
+16. Zlecający sporządza informację pokontrolną, która zawiera ocenę realizacji zadania
+publicznego, ze wskazaniem ustaleń, na których ocena ta została oparta, oraz zakres,
+przyczyny i skutki stwierdzonych uchybień lub nieprawidłowości, a w przypadku
+zgłoszenia zastrzeżeń sporządza wzmiankę o zgłoszonych zastrzeżeniach wraz ze
+wskazaniem sposobu ich rozpatrzenia.
+17. Informację pokontrolną sporządza się w terminie niedłuższym niż 21 dni roboczych.
+Termin ten liczy się od upływu terminu na zgłoszenie zastrzeżeń, a w przypadku zgłoszenia
+zastrzeżeń – od dnia ich rozpatrzenia. Informacja pokontrolna jest niezwłocznie doręczana
+Operatorowi projektu na adres wskazany w ust. 10.
+18. Informacja pokontrolna może zawierać zalecenia pokontrolne do wykonania przez
+Operatora projektu. Zlecający wyznacza termin, niekrótszy niż 30 dni roboczych, do
+powiadomienia go przez Operatora projektu o sposobie wykonania zaleceń pokontrolnych.
+19. Operator projektu w terminie, o którym mowa w ust. 18, informuje Zlecającego o sposobie
+wykonania zaleceń pokontrolnych lub przyczynach ich niewykonania albo o innym
+sposobie usunięcia uchybień lub nieprawidłowości.
+Obowiązki sprawozdawcze Operatora projektu
+
+Operator projektu składa sprawozdanie częściowe z wykonania zadania publicznego
+sporządzone według wzoru stanowiącego załącznik nr 6 do rozporządzenia
+Przewodniczącego Komitetu do spraw Pożytku Publicznego z dnia 1 grudnia 2026 r.
+w sprawie wzorów ofert i ramowych wzorów umów dotyczących realizacji zadań
+publicznych oraz wzorów sprawozdań z wykonania tych zadań* / wzoru stanowiącego
+załącznik nr 2 do rozporządzenia Przewodniczącego Komitetu do spraw Pożytku
+Publicznego z dnia 1 grudnia 2026 r. w sprawie uproszczonego wzoru oferty
+i uproszczonego wzoru sprawozdania z realizacji zadania publicznego* w terminie(-nach):
+……………………………………………… .4, 16
+
+Dotyczy zadania publicznego finansowanego w sposób określony w § 3 ust. 1 pkt 1 lit. a i b oraz pkt 2
+(w transzach).
+
+Dziennik Ustaw
+
+– 48 –
+
+Poz. 1687
+
+Zlecający może, nieczęściej niż raz w roku oraz niewcześniej niż po upływie czterech
+miesięcy od początku realizacji zadania publicznego w danym roku, wezwać Operatora
+projektu do złożenia sprawozdania częściowego z wykonania zadania publicznego
+sporządzonego według wzoru, o którym mowa w ust. 1
+
+Operator projektu jest zobowiązany do złożenia sprawozdania, o którym mowa w ust. 2,
+w terminie 30 dni od dnia doręczenia wezwania.
+
+Operator projektu składa sprawozdanie końcowe z wykonania zadania publicznego
+sporządzone według wzoru, o którym mowa w ust. 1, w terminie 30 dni od dnia
+zakończenia realizacji zadania publicznego.
+
+Zatwierdzenie sprawozdania i rozliczenie dotacji polega na weryfikacji przez Zlecającego
+rezultatów i działań Operatora projektu założonych w ofercie.
+
+W przypadku uzasadnionych wątpliwości Zlecający ma prawo żądać, aby Operator
+projektu przedstawił w wyznaczonym terminie dodatkowe wyjaśnienia lub informacje oraz
+dowody dotyczące treści sprawozdania. Żądanie to jest wiążące dla Operatora projektu.
+
+W przypadku niezłożenia sprawozdań częściowego lub końcowego z wykonania zadania
+publicznego w terminach, o których mowa w ust. 1, 3 i 4, Zlecający wzywa Operatora
+projektu do ich złożenia w terminie 14 dni od dnia otrzymania wezwania.
+
+Niezastosowanie się do wezwania, o którym mowa w ust. 2, 6 lub 7, może być podstawą
+do wypowiedzenia umowy przez Zlecającego zgodnie z § 13.
+
+Niezastosowanie się do wezwania, o którym mowa w ust. 2, 6 lub 7, skutkuje uznaniem
+dotacji albo jej części za wykorzystaną niezgodnie z przeznaczeniem na zasadach,
+o których mowa w ustawie z dnia 27 sierpnia 2009 r. o finansach publicznych.
+
+10. W przypadku, o którym mowa w ust. 9, Zlecający informuje Operatora projektu o kwocie
+dotacji albo jej części podlegających zwrotowi, biorąc pod uwagę w szczególności dowody
+dotyczące realizacji zadania publicznego przedstawione przez Operatora projektu, zakres
+działań zrealizowanych w ramach zadania publicznego zgodnie z umową oraz obiektywne
+okoliczności dotyczące przyczyn niezłożenia sprawozdania przez Operatora projektu.
+11. Informację o kwocie dotacji podlegającej zwrotowi wraz z określeniem przesłanek
+dotyczących ustalenia jej wysokości, o których mowa w ust. 10, przedstawia się
+Operatorowi projektu. Operator projektu w terminie 7 dni może złożyć zastrzeżenia do
+wysokości kwoty dotacji podlegającej zwrotowi i przedstawić dodatkowe dowody mające
+wpływ na ustalenie wysokości kwoty dotacji podlegającej zwrotowi. W przypadku
+nieuwzględnienia zastrzeżeń Zlecający przedstawia Operatorowi projektu informację
+dotyczącą powodów nieuwzględnienia tych zastrzeżeń.
+12. Po zakończeniu czynności, o których mowa w ust. 7–11, Zlecający wzywa Operatora
+projektu do zwrotu dotacji wraz z odsetkami w wysokości określonej jak dla zaległości
+podatkowych, określając termin zwrotu dotacji oraz wskazując numer rachunku
+bankowego, na który należy dokonać zwrotu.
+
+Dziennik Ustaw
+
+– 49 –
+
+Poz. 1687
+
+13. Złożenie sprawozdania końcowego z wykonania zadania publicznego przez Operatora
+projektu jest równoznaczne z udzieleniem Zlecającemu prawa do rozpowszechniania
+informacji w nim zawartych w sprawozdaniach, materiałach informacyjnych
+i promocyjnych oraz innych dokumentach urzędowych.
+§ 10
+Zwrot środków finansowych
+
+Przyznane środki finansowe dotacji określone w § 3 ust. 1 oraz uzyskane w związku
+z realizacją zadania przychody, w wysokości niewyższej niż kwota dotacji przekazanej na
+realizację zadania publicznego, w tym odsetki bankowe od przekazanej dotacji, Operator
+projektu jest zobowiązany wykorzystać w terminie:
+1) 14 dni od dnia zakończenia realizacji zadania publicznego,17* /
+2) 21 dni od dnia zakończenia realizacji zadania publicznego18*
+
+niepóźniej jednak niż do dnia 31 grudnia każdego roku, w którym jest realizowane
+zadanie publiczne.
+
+Niewykorzystaną kwotę dotacji przyznaną na dany rok budżetowy Operator projektu jest
+zobowiązany zwrócić:
+1) w terminie 15 dni od dnia zakończenia realizacji zadania publicznego, o którym mowa
+w § 2 ust. 1,17* /
+2) w terminie 30 dni od dnia zakończenia realizacji zadania publicznego, o którym mowa
+w § 2 ust. 1,18* /
+3) odpowiednio do dnia 31 stycznia następnego roku kalendarzowego lub w przypadku,
+gdy termin wykorzystania dotacji jest krótszy niż rok budżetowy, w terminie 15 dni od
+dnia zakończenia realizacji zadania publicznego, o którym mowa w § 2 ust. 119*.
+
+Niewykorzystana kwota dotacji podlega zwrotowi na rachunek bankowy Zlecającego
+o numerze ………………………………………………………………………………… .
+
+Odsetki od niewykorzystanej kwoty dotacji zwróconej po terminie, o którym mowa
+w ust. 2, podlegają zwrotowi w wysokości określonej jak dla zaległości podatkowych na
+rachunek bankowy Zlecającego o numerze ……………………………………………… .
+Odsetki nalicza się, począwszy od dnia następującego po dniu, w którym upłynął termin
+zwrotu niewykorzystanej kwoty dotacji.
+
+Niewykorzystane przychody, w tym odsetki bankowe od przyznanej dotacji, podlegają
+zwrotowi na zasadach określonych w ust. 2–4.
+
+Kwota dotacji:
+1) wykorzystana niezgodnie z przeznaczeniem,
+
+Dotyczy zadania publicznego realizowanego w kraju.
+Dotyczy zadania publicznego realizowanego za granicą.
+Dotyczy umowy o realizację zadania publicznego zawieranej przez Zlecającego będącego jednostką
+samorządu terytorialnego.
+
+Dziennik Ustaw
+
+– 50 –
+
+Poz. 1687
+
+2) pobrana nienależnie lub w nadmiernej wysokości,
+3) wykorzystana po terminie określonym w umowie
+
+podlega zwrotowi wraz z odsetkami w wysokości określonej jak dla zaległości
+podatkowych, na zasadach określonych w przepisach o finansach publicznych.
+§ 11
+Rozwiązanie umowy za porozumieniem Stron
+
+Umowa może być rozwiązana na mocy porozumienia Stron.
+
+W przypadku rozwiązania umowy w trybie określonym w ust. 1 skutki finansowe
+i obowiązek zwrotu środków finansowych w przypadku zaistnienia takiego obowiązku
+Strony określą w porozumieniu.
+§ 12
+Odstąpienie od umowy przez Operatora projektu
+
+Operator projektu może odstąpić od umowy, składając stosowne oświadczenie niepóźniej niż
+do dnia przekazania dotacji, w przypadku:
+1) uprawdopodobnienia wystąpienia okoliczności uniemożliwiających wykonanie niniejszej
+umowy;
+2) gdy Zlecający nie przekaże dotacji w terminie określonym w niniejszej umowie.
+§ 13
+Wypowiedzenie umowy przez Zlecającego
+
+Umowa może być wypowiedziana przez Zlecającego ze skutkiem natychmiastowym
+w przypadku:
+1) wykorzystywania udzielonej dotacji niezgodnie z przeznaczeniem lub pobrania
+w nadmiernej wysokości lub nienależnie, tj. bez podstawy prawnej;
+2) nienależytego wykonywania umowy, w szczególności zmniejszenia zakresu
+rzeczowego realizowanego zadania publicznego;
+3) przekazania przez Operatora projektu części lub całości dotacji osobie trzeciej
+w sposób niezgodny z niniejszą umową;
+4) nieprzedłożenia przez Operatora projektu sprawozdania częściowego lub końcowego
+z wykonania zadania publicznego w terminie i na zasadach określonych w niniejszej
+umowie;
+5) odmowy poddania się przez Operatora projektu kontroli wykonania zadania
+publicznego albo niedoprowadzenia przez Operatora projektu w terminie określonym
+przez Zlecającego do usunięcia stwierdzonych nieprawidłowości;
+
+Dziennik Ustaw
+
+– 51 –
+
+Poz. 1687
+
+6) stwierdzenia, że oferta realizacji zadania publicznego była nieważna lub została
+złożona przez osoby do tego nieuprawnione.
+
+Zlecający, wypowiadając umowę, wskazuje kwotę dotacji podlegającą zwrotowi w wyniku
+stwierdzenia okoliczności, o których mowa w ust. 1 pkt 1–3, 5 i 6, wraz z odsetkami
+w wysokości określonej jak dla zaległości podatkowych, termin, od którego nalicza się
+odsetki, termin zwrotu oraz numer rachunku bankowego, na który należy dokonać wpłaty.
+
+W przypadku, o którym mowa w ust. 1 pkt 4, postanowienia § 9 ust. 9–12 stosuje się.
+§ 14
+Zakaz zbywania rzeczy zakupionych za środki pochodzące z dotacji
+
+Operator projektu zobowiązuje się do niezbywania rzeczy związanych z realizacją zadania
+publicznego zakupionych na swoją rzecz za środki pochodzące z dotacji przez okres 5 lat
+od dnia dokonania ich zakupu.
+
+W uzasadnionych przypadkach Zlecający może wyrazić zgodę na zbycie rzeczy przed
+upływem terminu, o którym mowa w ust. 1, pod warunkiem przeznaczenia przez Operatora
+projektu środków pozyskanych ze zbycia rzeczy na realizację jego celów statutowych.
+§ 15
+Forma składania oświadczeń
+
+Wszelkie zmiany, uzupełnienia i oświadczenia składane w związku z niniejszą umową
+wymagają formy pisemnej pod rygorem nieważności i mogą być dokonywane w zakresie
+niewpływającym na zmianę kryteriów wyboru oferty Operatora projektu, z zastrzeżeniem
+ust. 2 i 3. Wymóg formy pisemnej uważa się za zachowany także w przypadku dokonania
+takiej zmiany lub uzupełnienia i złożenia oświadczenia w postaci elektronicznej pod
+warunkiem opatrzenia ich kwalifikowanym podpisem elektronicznym, podpisem
+zaufanym albo podpisem osobistym.
+
+Zmiana terminu realizacji określonego w ofercie działania realizowanego w ramach
+zadania publicznego wymaga zawiadomienia w formie dokumentowej Zlecającego
+i uzyskania jego zgody na zmianę w tej samej formie.
+
+Wszelkie wątpliwości związane z realizacją niniejszej umowy będą wyjaśniane w formie
+dokumentowej, w tym za pomocą środków komunikacji elektronicznej.
+§ 16
+Odpowiedzialność wobec osób trzecich
+
+Operator projektu ponosi wyłączną odpowiedzialność wobec osób trzecich za szkody
+powstałe w związku z realizacją zadania publicznego.
+
+Dziennik Ustaw
+
+– 52 –
+
+Poz. 1687
+
+W zakresie związanym z realizacją zadania publicznego, w tym z gromadzeniem,
+przetwarzaniem i przekazywaniem danych osobowych, a także wprowadzaniem ich do
+systemów informatycznych, Operator projektu postępuje zgodnie z postanowieniami
+rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia
+2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych
+osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy
+95/46/WE (ogólnego rozporządzenia o ochronie danych).
+
+Zlecający i Operator projektu są odrębnymi administratorami danych osobowych
+w rozumieniu przepisów, o których mowa w ust. 2.
+§ 17
+Postanowienia końcowe
+
+W odniesieniu do niniejszej umowy mają zastosowanie przepisy prawa powszechnie
+obowiązującego, w szczególności przepisy ustawy z dnia 29 września 1994 r.
+o rachunkowości, ustawy z dnia 6 września 2001 r. o dostępie do informacji publicznej,
+ustawy z dnia 17 grudnia 2004 r. o odpowiedzialności za naruszenie dyscypliny finansów
+publicznych, ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych i ustawy z dnia
+7 lipca 1994 r. – Prawo budowlane.
+
+W zakresie nieuregulowanym umową stosuje się odpowiednio przepisy ustawy z dnia
+23 kwietnia 1964 r. – Kodeks cywilny.
+§ 18
+
+Ewentualne spory powstałe w związku z zawarciem i wykonywaniem niniejszej umowy Strony
+będą się starały rozstrzygać polubownie. W przypadku braku porozumienia spór zostanie
+poddany pod rozstrzygnięcie sądu powszechnego właściwego ze względu na siedzibę
+Zlecającego.
+§ 19
+Niniejsza umowa została sporządzona w ……… jednobrzmiących egzemplarzach, z tego
+……… egzemplarz(e) dla Operatora projektu i ……… egzemplarz(e) dla Zlecającego.20
+
+Operator projektu:
+…………………………………
+
+Zlecający:
+…………………………………
+
+Nie dotyczy umów zawieranych w postaci elektronicznej.
+
+Dziennik Ustaw
+
+– 53 –
+
+Poz. 1687
+
+Załączniki:
+
+Oferta realizacji zadania publicznego w ustalonym końcowym brzmieniu.
+Zaktualizowana kalkulacja przewidywanych kosztów realizacji zadania publicznego
+przedstawionych w ofercie realizacji zadania publicznego w ustalonym końcowym
+brzmieniu.21
+Wydruk komputerowy aktualnych informacji o Operatorze projektu wpisanych do
+Krajowego Rejestru Sądowego* / kopia aktualnego wyciągu z właściwego rejestru* / kopia
+aktualnego wyciągu z właściwej ewidencji*.
+Odpis pełnomocnictwa do reprezentowania Operatora projektu.22, 23
+
+Jeżeli dotyczy – w przypadku gdy konieczność zmiany tej kalkulacji wyniknie w toku realizacji umowy.
+Jeżeli dotyczy.
+W przypadku kilku Operatorów projektu odpis pełnomocnictwa załącza każdy z nich.
+
+Dziennik Ustaw
+
+– 54 –
+
+Poz. 1687
+Załącznik
+Załącznik
+nr 5 nr 5
+
+WZÓR
+WZÓR
+
+SPRAWOZDANIE Z WYKONANIA ZADANIA PUBLICZNEGO, O KTÓRYM MOWA
+W ART. 18 UST. 4 USTAWY Z DNIA 24 KWIETNIA 2003 R. O DZIAŁALNOŚCI
+POŻYTKU PUBLICZNEGO I O WOLONTARIACIE
+POUCZENIE co do sposobu wypełniania sprawozdania:
+
+Sprawozdanie należy wypełnić wyłącznie w białych pustych polach zgodnie z instrukcjami
+umieszczonymi przy poszczególnych polach lub w objaśnieniach.
+
+W przypadku pola, które nie dotyczy danego sprawozdania, należy wpisać wyrazy „nie
+dotyczy” lub przekreślić pole.
+
+Sprawozdanie należy wypełnić zgodnie ze stanem faktycznym na dzień jego złożenia.
+
+Do sprawozdania nie załącza się załączników innych niż załączniki wskazane we wzorze
+sprawozdania z wykonania zadania publicznego.
+
+Sprawozdanie częściowe z wykonania zadania publicznego składa się w terminie
+przewidzianym w umowie, a sprawozdanie końcowe z wykonania zadania publicznego –
+w terminie 30 dni od dnia zakończenia realizacji zadania publicznego zgodnie z art. 18
+ust. 1 ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego
+i o wolontariacie.
+
+Sprawozdanie składa się osobiście lub przesyła:
+1) na adres do doręczeń elektronicznych zlecającego w rozumieniu przepisów ustawy
+z dnia 18 listopada 2020 r. o doręczeniach elektronicznych (e-Doręczenia) albo
+2) w formie dokumentu elektronicznego w rozumieniu przepisów ustawy z dnia
+17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania
+publiczne, albo
+3) przesyłką poleconą na adres zlecającego nadaną w polskiej placówce pocztowej
+operatora publicznego w rozumieniu przepisów ustawy z dnia 23 listopada 2012 r. –
+Prawo pocztowe.
+
+Podstawowe informacje dotyczące sprawozdania
+
+1. Organ administracji publicznej, do
+którego jest składane sprawozdanie
+2. Nazwa realizującego[1]
+
+Dziennik Ustaw
+
+– 55 –
+
+Poz. 1687
+
+3. Nazwa właściwego rejestru /
+właściwej ewidencji
+4. Numer we właściwym rejestrze /
+we właściwej ewidencji
+5. Numer umowy
+6. Data zawarcia umowy
+7. Rodzaj sprawozdania i okres,
+za jaki jest składane
+
+Sprawozdanie merytoryczne
+
+1. Tytuł zadania publicznego
+
+2. Termin realizacji zadania
+publicznego
+
+data
+rozpoczęcia
+
+data
+zakończenia
+
+3. Miejsce realizacji zadania
+publicznego
+4. Czy cel główny / cele główne oraz cel szczegółowy / cele szczegółowe zadania publicznego
+został(y) osiągnięty(-te)?
+W polu należy wskazać, czy cele wykonanego zadania publicznego zostały osiągnięte, oraz opisać
+sposób osiągnięcia tych celów.
+
+5. Szczegółowy opis wykonania poszczególnych działań
+Opis
+zrealizowanego
+działania
+
+Nazwa
+działania
+
+(w tym miejsce
+realizacji działania
+oraz grupa
+docelowa
+odbiorców
+działania[2])
+
+Termin
+realizacji
+działania
+
+Zakres
+działania
+zrealizowany
+przez podmiot
+niebędący
+stroną umowy[2]
+
+Odstępstwa od
+zaplanowanego
+działania
+
+Dziennik Ustaw
+
+– 56 –
+
+Poz. 1687
+
+6. Opis osiągniętych rezultatów wykonanego zadania publicznego
+
+Nazwa rezultatu
+
+Planowany poziom
+osiągnięcia
+rezultatu
+
+Poziom osiągnięcia
+rezultatu
+
+(zgodnie z umową)
+
+Sposób
+monitorowania
+i oceny poziomu
+osiągnięcia
+rezultatu
+
+7. Informacja o sposobie zapewnienia dostępności wykonanego zadania publicznego dla osób
+ze szczególnymi potrzebami, o których mowa w ustawie z dnia 19 lipca 2019 r.
+o zapewnianiu dostępności osobom ze szczególnymi potrzebami[2]
+W polu należy opisać sposób zapewnienia dostępności w ramach wykonanego zadania
+publicznego.
+
+8. Dodatkowe informacje dotyczące zrealizowanych działań i osiągniętych rezultatów
+realizacji zadania publicznego istotne według realizującego dla oceny sprawozdania
+z wykonania zadania publicznego
+
+III.
+
+Sprawozdanie z wykonania wydatków
+
+1. Rozliczenie wydatków za rok ………[3], [4], [5]
+
+Rodzaj kosztu
+
+Koszty realizacji działań
+
+Działanie 1
+
+I.1.1
+
+Koszt 1
+
+I.1.2
+
+Koszt 2
+
+Działanie 2
+
+I.2.1
+
+Koszt 1
+
+I.2.2
+
+Koszt 2
+
+Suma kosztów realizacji zadania
+
+Koszty zgodnie
+z umową
+
+Faktycznie
+poniesione wydatki
+
+[w zł]
+
+[w zł]
+
+Dziennik Ustaw
+
+– 57 –
+
+Koszty administracyjne
+
+II.1
+
+Koszt 1
+
+II.2
+
+Koszt 2
+
+Suma kosztów administracyjnych
+
+Suma wszystkich kosztów realizacji zadania
+
+Poz. 1687
+
+Inne przychody ogółem
+
+Wkład osobowy
+
+Wkład rzeczowy
+
+Środki finansowe własne oferenta lub
+środki finansowe pochodzące z innych
+źródeł, które będą wykorzystane do
+realizacji zadania publicznego[2]
+
+Środki finansowe własne oferenta lub
+środki finansowe pochodzące z innych
+źródeł służące realizacji inwestycji[2]
+
+Świadczenia pieniężne od odbiorców
+zadania publicznego[2]
+
+3.3a
+
+3.3b
+
+Wkład własny ogółem, w tym:
+
+Odsetki bankowe od dotacji
+
+Dotacja na dofinansowanie inwestycji[2]
+
+udział
+[%][8]
+
+udział
+[%][7]
+
+koszty zgodnie
+z umową
+
+udział
+[%][8]
+
+udział
+[%][7]
+
+faktycznie
+poniesione
+wydatki
+
+udział
+[%][8]
+
+udział
+[%][7]
+
+koszty zgodnie
+z umową
+
+udział
+[%][8]
+
+udział
+[%][7]
+
+faktycznie
+poniesione
+wydatki
+
+[wartość w zł]
+
+[wartość w zł]
+
+udział
+[%][8]
+
+udział
+[%][7]
+
+koszty zgodnie
+z umową
+
+udział
+[%][8]
+
+udział
+[%][7]
+
+faktycznie
+poniesione
+wydatki
+
+[wartość w zł]
+
+Rok 2[6]
+
+Dziennik Ustaw
+
+Suma wszystkich kosztów realizacji zadania
+publicznego
+
+Kwota dotacji otrzymanej na realizację
+zadania, w tym:
+
+Źródło finansowania kosztów realizacji
+zadania publicznego
+
+Rok 1
+
+Razem
+
+2. Rozliczenie wydatków ze względu na źródło finansowania zadania publicznego
+
+– 58 –
+Poz. 1687
+
+Dziennik Ustaw
+
+– 59 –
+
+Poz. 1687
+
+3. Informacje o innych przychodach uzyskanych w ramach realizacji zadania publicznego[2]
+W polu należy opisać przychody powstałe podczas realizowanego zadania, które nie były
+przewidziane w umowie, inne niż przychody pochodzące od odbiorców zadania, np. pochodzące
+z odsetek bankowych, ze sprzedaży przedmiotów darowizny, z działalności w zakresie
+rehabilitacji społecznej i zawodowej osób niepełnosprawnych lub integracji i reintegracji
+zawodowej i społecznej osób zagrożonych wykluczeniem społecznym, z działalności zarobkowej
+koła gospodyń wiejskich, z dysponowania prawami własności intelektualnej.
+
+4. Informacje o świadczeniach pieniężnych pobranych od odbiorców zadania publicznego
+w związku z realizacją tego zadania[2]
+W polu należy wskazać warunki, na jakich były pobierane świadczenia pieniężne, jaka była
+faktyczna wysokość świadczenia poniesiona przez każdego odbiorcę indywidualnie oraz jaka była
+łączna wartość tych świadczeń.
+
+5. Informacja o wydatkach inwestycyjnych[2]
+Pole należy uzupełnić w przypadku poniesienia wydatków dotyczących dofinansowania
+inwestycji związanych z realizacją zadania publicznego będącego przedmiotem oferty, o których
+mowa w art. 221 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych.
+
+Inne informacje
+
+Informacje, które mogą mieć znaczenie dla oceny realizacji zadania publicznego,
+w szczególności wydatkowania środków w związku z wykonanym zadaniem publicznym[2]
+W polu można wskazać informacje, które według realizującego mają znaczenie dla oceny realizacji
+zadania publicznego, inne niż wskazane w pozostałych częściach sprawozdania, w szczególności
+informacje o odstępstwach wobec zakładanych rezultatów i kalkulacji przewidywanych kosztów
+realizacji zadania publicznego określonych w ofercie realizacji zadania publicznego.
+
+Oświadczenia[10]
+
+Oświadczam, że:
+1) zadanie publiczne zostało zrealizowane wyłącznie w zakresie statutowej działalności
+pożytku publicznego prowadzonej przez realizującego;
+
+Dziennik Ustaw
+
+– 60 –
+
+Poz. 1687
+
+2) informacje zawarte w niniejszym sprawozdaniu są zgodne ze stanem prawnym
+i faktycznym aktualnym na dzień złożenia sprawozdania.
+…………………………………………………………………………
+(data, imię i nazwisko oraz podpis osoby upoważnionej do składania
+oświadczeń woli w imieniu realizującego)[11]
+
+Załączniki[2]
+odpis pełnomocnictwa do reprezentowania realizującego[12], [13]
+
+VII.
+
+Objaśnienia
+
+W przypadku zadania zrealizowanego na podstawie oferty wspólnej należy podać nazwy
+wszystkich realizujących.
+
+Jeżeli dotyczy.
+
+W przypadku zadania zrealizowanego na podstawie oferty wspólnej należy wypełnić
+tabelę odrębnie dla każdego realizującego.
+
+W przypadku zadań o charakterze wieloletnim należy wypełnić tabelę odrębnie dla
+każdego roku.
+
+Pozycje wykazane w tabeli powinny odpowiadać określonym pozycjom wykazanym
+w ofercie realizacji zadania publicznego w ostatecznym końcowym brzmieniu albo
+w zaktualizowanej kalkulacji przewidywanych kosztów realizacji zadania publicznego
+(jeżeli dotyczy), stanowiących załącznik do umowy o realizację zadania publicznego.
+
+Tabelę należy rozszerzyć o kolejne lata w przypadku wykonania zadania publicznego
+w dłuższym okresie.
+
+W polu należy wskazać procentowy udział kwoty dotacji w sumie wszystkich wydatków
+realizacji zadania publicznego – z dokładnością do dwóch miejsc po przecinku.
+
+W polu należy wskazać procentowy udział kwoty wkładu własnego w sumie wszystkich
+wydatków realizacji zadania publicznego – z dokładnością do dwóch miejsc po przecinku.
+
+Dotyczy wyłącznie wykonanego zadania publicznego zleconego w formie wspierania
+wykonywania zadań publicznych.
+
+[10]
+
+W przypadku zadania zrealizowanego na podstawie oferty wspólnej każdy z realizujących
+składa oświadczenia odrębnie.
+
+[11]
+
+W przypadku sprawozdania z wykonania zadania publicznego sporządzanego w formie
+dokumentu elektronicznego w rozumieniu przepisów ustawy z dnia 17 lutego 2005 r.
+o informatyzacji działalności podmiotów realizujących zadania publiczne sprawozdanie
+należy opatrzyć kwalifikowanym podpisem elektronicznym, podpisem zaufanym albo
+podpisem osobistym.
+
+[12]
+
+W przypadku załączenia odpisu pełnomocnictwa należy postawić znak „x” w polu wyboru.
+
+Dziennik Ustaw
+[13]
+
+– 61 –
+
+W przypadku kilku realizujących odpis pełnomocnictwa załącza każdy z nich.
+
+Poz. 1687
+
+Dziennik Ustaw
+
+– 62 –
+
+Poz. 1687
+Załącznik
+Załącznik
+nr 6 nr 6
+
+WZÓR
+WZÓR
+
+SPRAWOZDANIE Z WYKONANIA ZADANIA PUBLICZNEGO, O KTÓRYM MOWA
+W ART. 18 UST. 5 USTAWY Z DNIA 24 KWIETNIA 2003 R. O DZIAŁALNOŚCI
+POŻYTKU PUBLICZNEGO I O WOLONTARIACIE
+POUCZENIE co do sposobu wypełniania sprawozdania:
+
+Sprawozdanie należy wypełnić wyłącznie w białych pustych polach zgodnie z instrukcjami
+umieszczonymi przy poszczególnych polach lub w objaśnieniach.
+
+W przypadku pola, które nie dotyczy danego sprawozdania, należy wpisać wyrazy „nie
+dotyczy” lub przekreślić pole.
+
+Sprawozdanie należy wypełnić zgodnie ze stanem faktycznym na dzień jego złożenia.
+
+Do sprawozdania nie załącza się załączników innych niż załączniki wskazane we wzorze
+sprawozdania z wykonania zadania publicznego.
+
+Sprawozdanie częściowe z wykonania zadania publicznego składa się w terminie
+przewidzianym w umowie, a sprawozdanie końcowe z wykonania zadania publicznego –
+w terminie 30 dni od dnia zakończenia realizacji zadania publicznego zgodnie z art. 18
+ust. 1 ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego
+i o wolontariacie.
+
+Sprawozdanie składa się osobiście lub przesyła:
+1) na adres do doręczeń elektronicznych zlecającego w rozumieniu przepisów ustawy
+z dnia 18 listopada 2020 r. o doręczeniach elektronicznych (e-Doręczenia) albo
+2) w formie dokumentu elektronicznego w rozumieniu przepisów ustawy z dnia
+17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania
+publiczne, albo
+3) przesyłką poleconą na adres zlecającego nadaną w polskiej placówce pocztowej
+operatora publicznego w rozumieniu przepisów ustawy z dnia 23 listopada 2012 r. –
+Prawo pocztowe.
+
+Podstawowe informacje dotyczące sprawozdania
+
+1. Organ administracji publicznej, do
+którego jest składane sprawozdanie
+2. Nazwa operatora projektu[1]
+3. Nazwa właściwego rejestru /
+właściwej ewidencji
+
+Dziennik Ustaw
+
+– 63 –
+
+Poz. 1687
+
+4. Numer we właściwym rejestrze /
+we właściwej ewidencji
+5. Numer umowy
+6. Data zawarcia umowy
+7. Rodzaj sprawozdania i okres,
+za jaki jest składane
+
+Sprawozdanie merytoryczne
+
+1. Tytuł zadania publicznego
+
+2. Termin realizacji zadania
+publicznego
+
+data
+rozpoczęcia
+
+data
+zakończenia
+
+3. Miejsce realizacji zadania
+publicznego
+4. Czy cel główny / cele główne oraz cel szczegółowy / cele szczegółowe zadania publicznego
+został(y) osiągnięty(-te)?
+W polu należy wskazać, czy cele wykonanego zadania publicznego zostały osiągnięte, oraz opisać
+sposób osiągnięcia tych celów.
+
+5. Szczegółowy opis wykonania poszczególnych działań
+Opis
+zrealizowanego
+działania
+
+Nazwa
+działania
+
+Przeprowadzenie
+konkursu na
+realizatorów
+projektów
+
+(w tym miejsce
+realizacji
+działania oraz
+grupa docelowa
+odbiorców
+działania[2])
+
+Termin
+realizacji
+działania
+
+Zakres
+działania
+zrealizowany
+przez podmiot
+niebędący
+stroną
+umowy[2]
+
+Odstępstwa od
+zaplanowanego
+działania
+
+Dziennik Ustaw
+
+– 64 –
+
+Poz. 1687
+
+Ewaluacja
+realizacji
+zadania[3]
+
+6. Opis osiągniętych rezultatów wykonanego zadania publicznego
+
+Nazwa rezultatu
+
+Planowany poziom
+osiągnięcia
+rezultatu
+
+Poziom osiągnięcia
+rezultatu
+
+(zgodnie z umową)
+
+Sposób
+monitorowania
+i oceny poziomu
+osiągnięcia
+rezultatu
+
+Liczba projektów
+zleconych realizatorom
+projektów
+
+7. Informacja o realizatorach projektów i projektach przez nich realizowanych
+
+Nazwa
+realizatora Zakres
+projektu rzeczowy
+wraz
+zrealizoz adresem wanego
+jego
+projektu
+siedziby[4]
+
+Termin
+realizacji
+projektu
+
+Wysokość
+środków
+wykorzysWysokość
+tanych na
+środków
+realizację
+przekazaprojektu
+nych na
+(zgodnie ze
+realizację
+sprawoprojektu
+zdaniem
+z realizacji
+projektu)
+
+Ogółem
+Uwagi
+
+Wysokość
+środków
+wykorzys- Wysokość
+tanych na środków
+Osiągnięrealizację
+zwrócoty(-te)
+projektu
+nych
+rezultat(y)
+zatwieroperatoprojektu
+dzona
+rowi
+przez
+projektu
+operatora
+projektu[5]
+
+Dziennik Ustaw
+
+– 65 –
+
+Poz. 1687
+
+8. Informacja o sposobie zapewnienia dostępności wykonanego zadania publicznego dla osób
+ze szczególnymi potrzebami, o których mowa w ustawie z dnia 19 lipca 2019 r.
+o zapewnianiu dostępności osobom ze szczególnymi potrzebami[2]
+W polu należy opisać sposób zapewnienia dostępności w ramach wykonanego zadania
+publicznego.
+
+9. Dodatkowe informacje dotyczące zrealizowanych działań i osiągniętych rezultatów
+realizacji zadania publicznego istotne według operatora projektu dla oceny sprawozdania
+z wykonania zadania publicznego
+
+III.
+
+Sprawozdanie z wykonania wydatków
+
+1. Rozliczenie wydatków za rok ………[6], [7], [8]
+
+Rodzaj kosztu
+
+Koszty realizacji działań
+
+Przeprowadzenie konkursu na realizatorów projektów
+
+I.1.1
+
+Koszt 1
+
+I.1.2
+
+Koszt 2
+
+Działanie 2
+
+I.2.1
+
+Koszt 1
+
+I.2.2
+
+Koszt 2
+
+Suma kosztów realizacji zadania
+
+Koszty administracyjne
+
+II.1
+
+Koszt 1
+
+II.2
+
+Koszt 2
+
+Suma kosztów administracyjnych
+
+Suma wszystkich kosztów realizacji zadania
+
+Koszty zgodnie
+z umową
+
+Faktycznie
+poniesione wydatki
+
+[w zł]
+
+[w zł]
+
+Inne przychody ogółem
+
+Wkład osobowy
+
+Wkład rzeczowy
+
+Środki finansowe własne oferenta lub
+środki finansowe pochodzące z innych
+źródeł, które będą wykorzystane do
+realizacji zadania publicznego[2]
+
+Środki finansowe własne oferenta lub
+środki finansowe pochodzące z innych
+źródeł służące realizacji inwestycji[2]
+
+Świadczenia pieniężne od odbiorców
+zadania publicznego[2]
+
+3.3a
+
+3.3b
+
+Wkład własny ogółem, w tym:
+
+Odsetki bankowe od dotacji
+
+[12]
+
+Dotacja na dofinansowanie inwestycji[2]
+
+udział
+[%][11]
+
+udział
+[%][10]
+
+koszty zgodnie
+z umową
+
+udział
+[%][11]
+
+udział
+[%][10]
+
+faktycznie
+poniesione
+wydatki
+
+udział
+[%][11]
+
+udział
+[%][10]
+
+koszty zgodnie
+z umową
+
+udział
+[%][11]
+
+udział
+[%][10]
+
+faktycznie
+poniesione
+wydatki
+
+[wartość w zł]
+
+[wartość w zł]
+
+udział
+[%][11]
+
+udział
+[%][10]
+
+koszty zgodnie
+z umową
+
+udział
+[%][11]
+
+udział
+[%][10]
+
+faktycznie
+poniesione
+wydatki
+
+[wartość w zł]
+
+Rok 2[9]
+
+Dziennik Ustaw
+
+Suma wszystkich kosztów realizacji zadania
+publicznego
+
+Kwota dotacji otrzymanej na realizację
+zadania, w tym:
+
+Źródło finansowania kosztów realizacji
+zadania publicznego
+
+Rok 1
+
+Razem
+
+2. Rozliczenie wydatków ze względu na źródło finansowania zadania publicznego
+
+– 66 –
+Poz. 1687
+
+Dziennik Ustaw
+
+– 67 –
+
+Poz. 1687
+
+3. Informacje o innych przychodach uzyskanych w ramach realizacji zadania publicznego[2]
+W polu należy opisać przychody powstałe podczas realizowanego zadania, które nie były
+przewidziane w umowie, inne niż przychody pochodzące od odbiorców zadania, np. pochodzące
+z odsetek bankowych, ze sprzedaży przedmiotów darowizny, z działalności w zakresie
+rehabilitacji społecznej i zawodowej osób niepełnosprawnych lub integracji i reintegracji
+zawodowej i społecznej osób zagrożonych wykluczeniem społecznym, z działalności zarobkowej
+koła gospodyń wiejskich, z dysponowania prawami własności intelektualnej.
+
+4. Informacje o świadczeniach pieniężnych pobranych przez realizatorów projektów od
+odbiorców zadania publicznego w związku z realizacją tego zadania[2]
+W polu należy wskazać warunki, na jakich były pobierane świadczenia pieniężne, jaka była
+faktyczna wysokość świadczenia poniesiona przez każdego odbiorcę indywidualnie oraz jaka była
+łączna wartość tych świadczeń.
+
+5. Informacja o wydatkach inwestycyjnych[2]
+Pole należy uzupełnić w przypadku poniesienia wydatków dotyczących dofinansowania
+inwestycji związanych z realizacją zadania publicznego będącego przedmiotem oferty, o których
+mowa w art. 221 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych.
+
+Inne informacje
+
+Informacje, które mogą mieć znaczenie dla oceny realizacji zadania publicznego,
+w szczególności wydatkowania środków w związku z wykonanym zadaniem publicznym[2]
+W polu można wskazać informacje, które według operatora projektu mają znaczenie dla oceny
+realizacji zadania publicznego, inne niż wskazane w pozostałych częściach sprawozdania,
+w szczególności informacje o odstępstwach wobec zakładanych rezultatów i kalkulacji
+przewidywanych kosztów realizacji zadania publicznego określonych w ofercie realizacji zadania
+publicznego.
+
+Oświadczenia[13]
+
+Oświadczam, że:
+1) zadanie publiczne zostało zrealizowane wyłącznie w zakresie statutowej działalności
+pożytku publicznego prowadzonej przez operatora projektu;
+
+Dziennik Ustaw
+
+– 68 –
+
+Poz. 1687
+
+2) informacje zawarte w niniejszym sprawozdaniu są zgodne ze stanem prawnym
+i faktycznym aktualnym na dzień złożenia sprawozdania.
+…………………………………………………………………………
+(data, imię i nazwisko oraz podpis osoby upoważnionej do składania
+oświadczeń woli w imieniu operatora projektu)[14]
+
+Załączniki[2]
+odpis pełnomocnictwa do reprezentowania operatora projektu[15], [16]
+
+VII.
+
+Objaśnienia
+
+W przypadku zadania zrealizowanego na podstawie oferty wspólnej należy podać nazwy
+wszystkich operatorów projektów.
+
+Jeżeli dotyczy.
+
+Wypełnić wyłącznie w przypadku realizacji zadania publicznego o charakterze
+wieloletnim.
+
+Należy podać adres siedziby ze wskazaniem gminy, powiatu i województwa.
+
+W przypadku rozbieżności pomiędzy kwotami w kolumnach 5 i 6 w polu „Uwagi” należy
+wyjaśnić jej przyczyny.
+
+W przypadku zadania zrealizowanego na podstawie oferty wspólnej należy wypełnić
+tabelę odrębnie dla każdego operatora projektu.
+
+W przypadku zadań o charakterze wieloletnim należy wypełnić tabelę odrębnie dla
+każdego roku.
+
+Pozycje wykazane w tabeli powinny odpowiadać określonym pozycjom wykazanym
+w ofercie realizacji zadania publicznego w ostatecznym końcowym brzmieniu albo
+w zaktualizowanej kalkulacji przewidywanych kosztów realizacji zadania publicznego
+(jeżeli dotyczy), stanowiących załącznik do umowy o realizację zadania publicznego.
+
+Tabelę należy rozszerzyć o kolejne lata w przypadku wykonania zadania publicznego
+w dłuższym okresie.
+
+[10]
+
+W polu należy wskazać procentowy udział kwoty dotacji w sumie wszystkich wydatków
+realizacji zadania publicznego – z dokładnością do dwóch miejsc po przecinku.
+
+[11]
+
+W polu należy wskazać procentowy udział kwoty wkładu własnego w sumie wszystkich
+wydatków realizacji zadania publicznego – z dokładnością do dwóch miejsc po przecinku.
+
+[12]
+
+Dotyczy wyłącznie wykonanego zadania publicznego zleconego w formie wspierania
+wykonywania zadań publicznych.
+
+[13]
+
+W przypadku zadania zrealizowanego na podstawie oferty wspólnej każdy z operatorów
+projektu składa oświadczenia odrębnie.
+
+Dziennik Ustaw
+
+– 69 –
+
+Poz. 1687
+
+[14]
+
+W przypadku sprawozdania z wykonania zadania publicznego sporządzanego w formie
+dokumentu elektronicznego w rozumieniu przepisów ustawy z dnia 17 lutego 2005 r.
+o informatyzacji działalności podmiotów realizujących zadania publiczne sprawozdanie
+należy opatrzyć kwalifikowanym podpisem elektronicznym, podpisem zaufanym albo
+podpisem osobistym.
+
+[15]
+
+W przypadku załączenia odpisu pełnomocnictwa należy postawić znak „x” w polu wyboru.
+
+[16]
+
+W przypadku kilku operatorów projektów odpis pełnomocnictwa załącza każdy z nich.

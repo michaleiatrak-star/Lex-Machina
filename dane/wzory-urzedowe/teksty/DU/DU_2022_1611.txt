@@ -1,0 +1,976 @@
+ŹRÓDŁO: Dz.U. 2022 poz. 1611 (ELI DU/2022/1611) - tekst jednolity; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2022/1611/text.pdf
+SHA-256 PDF: 5d99b74dc528099978e967ce7e440dca0db281b4ce543b4ba015f71a49370411
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2022/1611; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 1 sierpnia 2022 r.
+Poz. 1611
+OBWIESZCZENIE
+MINISTRA RODZINY I POLITYKI SPOŁECZNEJ 1)
+z dnia 5 lipca 2022 r.
+w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Pracy i Polityki Społecznej w sprawie
+wzoru oraz trybu wydawania i zwrotu kart parkingowych
+1. Na podstawie art. 16 ust. 3 ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych
+aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst rozporządzenia Ministra Pracy i Polityki Społecznej z dnia 25 czerwca 2014 r. w sprawie wzoru oraz trybu wydawania i zwrotu
+kart parkingowych (Dz. U. z 2016 r. poz. 1438), z uwzględnieniem zmian wprowadzonych rozporządzeniem Ministra
+Rodziny i Polityki Społecznej z dnia 10 czerwca 2021 r. zmieniającym rozporządzenie w sprawie wzoru oraz trybu wydawania
+i zwrotu kart parkingowych (Dz. U. poz. 1123).
+2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity rozporządzenia nie obejmuje § 2 i § 3 rozporządzenia Ministra Rodziny i Polityki Społecznej z dnia 10 czerwca 2021 r. zmieniającego rozporządzenie w sprawie wzoru
+oraz trybu wydawania i zwrotu kart parkingowych (Dz. U. poz. 1123), które stanowią:
+„§ 2. 1. Wnioski o wydanie karty parkingowej złożone przed dniem wejścia w życie niniejszego rozporządzenia
+rozpatruje się na podstawie przepisów dotychczasowych.
+2. Wnioski o wydanie karty parkingowej złożone przed upływem 90. dnia od dnia odwołania stanu zagrożenia
+epidemicznego lub stanu epidemii, wywołanego wirusem SARS‑CoV‑2, rozpatruje się na podstawie przepisów rozporządzenia zmienianego w § 1, w brzmieniu nadanym niniejszym rozporządzeniem.
+§ 3. Rozporządzenie wchodzi w życie po upływie 7 dni od dnia ogłoszenia.”.
+Minister Rodziny i Polityki Społecznej: M. Maląg
+
+Minister Rodziny i Polityki Społecznej kieruje działem administracji rządowej – zabezpieczenie społeczne, na podstawie § 1 ust. 2
+pkt 2 rozporządzenia Prezesa Rady Ministrów z dnia 6 października 2020 r. w sprawie szczegółowego zakresu działania Ministra
+Rodziny i Polityki Społecznej (Dz. U. z 2022 r. poz. 416).
+
+Dziennik Ustaw
+
+– 2 –
+
+Poz. 1611
+Załącznik do obwieszczenia Ministra Rodziny i Polityki Społecznej
+z dnia 5 lipca 2022 r. (Dz. U. poz. 1611)
+
+ROZPORZĄDZENIE
+MINISTRA PRACY I POLITYKI SPOŁECZNEJ 1)
+z dnia 25 czerwca 2014 r.
+w sprawie wzoru oraz trybu wydawania i zwrotu kart parkingowych
+Na podstawie art. 8 ust. 7 ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym (Dz. U. z 2022 r. poz. 988
+i 1002) zarządza się, co następuje:
+§ 1. Rozporządzenie określa:
+
+wzór oraz tryb wydawania kart parkingowych dla osób, o których mowa w art. 8 ust. 3a pkt 1 i 2 ustawy z dnia
+20 czerwca 1997 r. – Prawo o ruchu drogowym, zwanych dalej „osobami niepełnosprawnymi”;
+
+wzór oraz tryb wydawania kart parkingowych dla placówek, o których mowa w art. 8 ust. 3a pkt 3 ustawy z dnia
+20 czerwca 1997 r. – Prawo o ruchu drogowym, zwanych dalej „placówkami”;
+
+zasady nadawania numerów wydawanym kartom parkingowym;
+
+tryb postępowania w sprawie zwrotu karty parkingowej;
+
+wzór wniosku o wydanie karty parkingowej, zwany dalej „wnioskiem”.
+§ 2. 1. Kartę parkingową wydaje się na wniosek osoby niepełnosprawnej lub placówki.
+
+2. Wniosek osoby niepełnosprawnej składa się do wybranego przewodniczącego powiatowego zespołu do spraw orzekania o niepełnosprawności, zwanego dalej „przewodniczącym zespołu”.
+2a. Wniosek placówki składa się do przewodniczącego zespołu właściwego ze względu na siedzibę placówki.
+3. Osoba niepełnosprawna składa wniosek osobiście, z wyjątkiem:
+
+osoby, która nie ukończyła 18. roku życia, za którą wniosek składają rodzice lub ustanowieni przez sąd opiekunowie
+albo jeden z rodziców lub ustanowionych przez sąd opiekunów;
+
+osoby ubezwłasnowolnionej całkowicie pozostającej pod władzą rodzicielską, za którą wniosek składa jeden z rodziców;
+
+osoby ubezwłasnowolnionej całkowicie niepozostającej pod władzą rodzicielską lub osoby ubezwłasnowolnionej
+częściowo, za którą wniosek składa odpowiednio opiekun lub kurator ustanowiony przez sąd.
+4. Wniosek placówki składa osoba upoważniona do jej reprezentowania.
+
+§ 3. 1. Wniosek jest podpisywany przez wnioskodawcę w obecności przewodniczącego zespołu albo osoby przez niego
+upoważnionej.
+2. W przypadku złożenia wniosku przez osoby określone w § 2 ust. 3 pkt 1–3, podpis składa odpowiednio jeden z rodziców, opiekun lub kurator.
+3. W przypadku braku możliwości złożenia podpisu przewodniczący zespołu albo osoba przez niego upoważniona zamieszcza we wniosku adnotację o braku możliwości złożenia podpisu przez wnioskodawcę.
+
+Obecnie działem administracji rządowej – zabezpieczenie społeczne kieruje Minister Rodziny i Polityki Społecznej, na podstawie
+§ 1 ust. 2 pkt 2 rozporządzenia Prezesa Rady Ministrów z dnia 6 października 2020 r. w sprawie szczegółowego zakresu działania
+Ministra Rodziny i Polityki Społecznej (Dz. U. z 2022 r. poz. 416).
+
+Dziennik Ustaw
+
+– 3 –
+
+Poz. 1611
+
+§ 4. 1. We wniosku, w miejscu oznaczonym jako „wzór podpisu”, osoba niepełnosprawna składa wzór podpisu, z wyjątkiem:
+
+osoby, która nie ukończyła 18. roku życia;
+
+osoby ubezwłasnowolnionej całkowicie lub częściowo;
+
+osoby, która nie ma możliwości złożenia podpisu.
+
+2. W przypadkach, o których mowa w ust. 1 pkt 1–3 oraz w § 2 ust. 4, miejsce oznaczone we wniosku jako „wzór podpisu” pozostawia się niewypełnione.
+3. Wzór wniosku określa załącznik nr 1 do rozporządzenia.
+§ 5. 1. Do wniosku osoby niepełnosprawnej dołącza się:
+
+jedną fotografię o wymiarach 35 mm x 45 mm, odzwierciedlającą aktualny wizerunek osoby, której wniosek dotyczy,
+przedstawiającą tę osobę bez nakrycia głowy i okularów z ciemnymi szkłami;
+
+dowód uiszczenia opłaty za wydanie karty parkingowej;
+
+dowód uiszczenia opłaty ewidencyjnej.
+
+2. Składając wniosek, oświadcza się, że dane podane we wniosku są aktualne i zgodne ze stanem faktycznym. W przypadku złożenia wniosku przez osoby określone w § 2 ust. 3 pkt 1–3, składa się dodatkowo oświadczenie o posiadaniu prawa
+do sprawowania odpowiednio władzy rodzicielskiej, opieki lub kurateli.
+3. Osoba z wrodzonymi lub nabytymi wadami narządu wzroku może dołączyć do wniosku fotografię przedstawiającą ją
+w okularach z ciemnymi szkłami, a osoba nosząca nakrycie głowy zgodnie z zasadami swojego wyznania – fotografię
+przedstawiającą osobę z nakryciem głowy, pod warunkiem że fotografia taka jest zamieszczona w dokumencie potwierdzającym tożsamość tej osoby.
+4. Składając wniosek, przedstawia się do wglądu oryginał prawomocnego orzeczenia o niepełnosprawności, o stopniu
+niepełnosprawności lub o wskazaniach do ulg i uprawnień wraz ze wskazaniem, o którym mowa w art. 6b ust. 3 pkt 9 ustawy
+z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych (Dz. U. z 2021 r.
+poz. 573 i 1981 oraz z 2022 r. poz. 558).
+§ 6. 1. Do wniosku placówki dołącza się:
+
+dowód uiszczenia opłaty za wydanie karty parkingowej;
+
+dowód uiszczenia opłaty ewidencyjnej.
+2. Składając wniosek, wnioskodawca oświadcza o:
+
+posiadaniu upoważnienia do reprezentowania placówki;
+
+prowadzeniu przez placówkę działalności w zakresie opieki, rehabilitacji lub edukacji osób niepełnosprawnych mających znacznie ograniczone możliwości samodzielnego poruszania się i uprawnieniu do uzyskania karty parkingowej;
+
+aktualności i zgodności ze stanem faktycznym danych podanych we wniosku.
+3. Składając wniosek, przedstawia się do wglądu dowód rejestracyjny pojazdu placówki.
+
+§ 7. 1. Przewodniczący zespołu dokonuje weryfikacji danych zawartych we wniosku z danymi dostępnymi w Elektronicznym Krajowym Systemie Monitoringu Orzekania o Niepełnosprawności, o którym mowa w art. 6d ustawy z dnia
+27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych, zwanym dalej „systemem”.
+2. W przypadku braku możliwości potwierdzenia danych zawartych we wniosku z danymi dostępnymi w systemie,
+przewodniczący zespołu występuje o przekazanie informacji w tym zakresie do powiatowego albo wojewódzkiego zespołu
+do spraw orzekania o niepełnosprawności, który wydał orzeczenie o niepełnosprawności, o stopniu niepełnosprawności lub
+o wskazaniach do ulg i uprawnień.
+
+Dziennik Ustaw
+
+– 4 –
+
+Poz. 1611
+
+3. W razie stwierdzenia braków formalnych wniosku przewodniczący zespołu wzywa osobę niepełnosprawną lub placówkę, za zwrotnym potwierdzeniem odbioru, do uzupełnienia wniosku w terminie 7 dni od dnia doręczenia wezwania.
+4. Po bezskutecznym upływie terminu, o którym mowa w ust. 3, wniosek pozostawia się bez rozpoznania.
+§ 8. 1. W przypadku niespełnienia warunków do otrzymania karty parkingowej przewodniczący zespołu, w terminie
+30 dni od dnia złożenia wniosku spełniającego wymogi formalne, informuje w formie pisemnej osobę niepełnosprawną lub
+placówkę o odmowie przyznania karty wraz z uzasadnieniem.
+2. W przypadku spełnienia warunków do otrzymania karty parkingowej przewodniczący zespołu w terminie 30 dni od
+dnia złożenia wniosku spełniającego wymogi formalne informuje osobę niepełnosprawną lub placówkę o terminie i miejscu
+odbioru karty.
+§ 9. Przewodniczący zespołu po uzupełnieniu blankietu karty parkingowej o informacje dotyczące osoby niepełnosprawnej lub placówki, daty ważności karty parkingowej, jej numeru oraz nazwy organu wydającego tę kartę dokonuje zabezpieczenia tej karty poprzez naniesienie hologramu i laminowanie.
+§ 10. 1. Osoba niepełnosprawna odbiera kartę parkingową osobiście po okazaniu dokumentu potwierdzającego tożsamość albo przez osobę upoważnioną po okazaniu przez nią dokumentu potwierdzającego jej tożsamość oraz pisemnego
+upoważnienia do odbioru karty.
+2. Kartę parkingową wydaną:
+
+osobie, która nie ukończyła 18. roku życia, odbiera jeden z rodziców lub ustanowionych przez sąd opiekunów,
+
+osobie ubezwłasnowolnionej całkowicie pozostającej pod władzą rodzicielską odbiera jeden z rodziców,
+
+osobie ubezwłasnowolnionej całkowicie niepozostającej pod władzą rodzicielską lub osobie ubezwłasnowolnionej
+częściowo odbiera odpowiednio opiekun lub kurator ustanowiony przez sąd
+
+– po okazaniu dokumentu potwierdzającego tożsamość i oświadczeniu o prawie do sprawowania odpowiednio władzy
+rodzicielskiej, opieki lub kurateli.
+3. Osoba odbierająca kartę parkingową potwierdza jej odbiór. Przepis § 3 ust. 3 stosuje się odpowiednio.
+§ 11. 1. Osoba upoważniona do reprezentowania placówki odbiera kartę parkingową osobiście po okazaniu dokumentu
+potwierdzającego tożsamość i oświadczeniu o posiadaniu upoważnienia do reprezentowania placówki.
+2. Osoba, o której mowa w ust. 1, potwierdza odbiór karty parkingowej. Przepis § 3 ust. 3 stosuje się odpowiednio.
+§ 12. Informacje dotyczące:
+
+daty otrzymania wniosku przez przewodniczącego zespołu,
+
+pozostawienia wniosku bez rozpoznania,
+
+niespełnienia warunków do otrzymania karty parkingowej,
+
+daty wydania karty parkingowej
+
+– przewodniczący zespołu wprowadza niezwłocznie do systemu.
+§ 13. Wzór karty parkingowej dla osób niepełnosprawnych określa załącznik nr 2 do rozporządzenia.
+§ 14. Wzór karty parkingowej dla placówek określa załącznik nr 3 do rozporządzenia.
+§ 15. 1. Kartom parkingowym dla osób niepełnosprawnych nadawane są w systemie kolejno następujące po sobie
+numery.
+2. Numer karty parkingowej wydanej osobie niepełnosprawnej składa się z dziewięciocyfrowego indywidualnego
+numeru nadanego kolejnej karcie parkingowej, oddzielonego ukośnikiem prawym od czterocyfrowego numeru, oznaczającego
+kod powiatowego zespołu do spraw orzekania o niepełnosprawności, którego przewodniczący wydał kartę parkingową.
+
+Dziennik Ustaw
+
+– 5 –
+
+Poz. 1611
+
+§ 16. 1. Kartom parkingowym dla placówek nadawane są w systemie numery.
+2. Numer karty parkingowej wydanej placówce składa się maksymalnie z czternastu znaków, w tym z jednej cyfry
+w przedziale od 0 do 9 oraz z następującego po niej maksymalnie ośmioznakowego numeru rejestracyjnego pojazdu placówki, oddzielonego ukośnikiem prawym od czterocyfrowego numeru, oznaczającego kod powiatowego zespołu do spraw
+orzekania o niepełnosprawności, którego przewodniczący wydał kartę parkingową.
+§ 17. Przewodniczący zespołu, któremu dokonano zwrotu karty parkingowej, wprowadza niezwłocznie do systemu
+informacje dotyczące numeru karty oraz daty jej otrzymania.
+§ 18. 1. Przewodniczący zespołu dokonuje zniszczenia zwróconej karty parkingowej, w sposób uniemożliwiający odczytanie informacji o jej posiadaczu.
+2. Informacje o numerze karty parkingowej oraz o dacie jej zniszczenia przewodniczący zespołu wprowadza niezwłocznie
+do systemu.
+§ 18a.2) 1. Do upływu 90. dnia od dnia odwołania stanu zagrożenia epidemicznego lub stanu epidemii, wywołanego
+wirusem SARS‑CoV‑2, wniosek o wydanie karty parkingowej osobie niepełnosprawnej lub osobie upoważnionej do reprezentowania placówki może zostać złożony z wyłączeniem obowiązku jej osobistego stawiennictwa, w tym w szczególności
+za pośrednictwem operatora pocztowego w rozumieniu ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe (Dz. U.
+z 2022 r. poz. 896).
+2. Do wniosków złożonych z wyłączeniem obowiązku osobistego stawiennictwa, w tym w szczególności za pośrednictwem operatora pocztowego, nie stosuje się przepisów § 3 ust. 1 i 3, § 5 ust. 4 i § 6 ust. 3.
+3. W przypadku braku możliwości złożenia przez wnioskodawcę podpisu na wniosku o wydanie karty parkingowej,
+złożonego z wyłączeniem obowiązku osobistego stawiennictwa, w tym w szczególności za pośrednictwem operatora pocztowego, wnioskodawca czyni na wniosku tuszowy odcisk palca, a obok tego odcisku osoba przez niego upoważniona wypisuje jej imię i nazwisko oraz składa swój podpis.
+4. Wzór wniosku, o którym mowa w ust. 1, określa załącznik nr 4 do rozporządzenia.
+5. Do wniosku, o którym mowa w ust. 1, złożonego z wyłączeniem obowiązku osobistego stawiennictwa, w tym
+w szczególności za pośrednictwem operatora pocztowego, załącza się odpowiednio kopię oryginału prawomocnego orzeczenia o niepełnosprawności, o stopniu niepełnosprawności lub o wskazaniach do ulg i uprawnień wraz ze wskazaniem,
+o którym mowa w art. 6b ust. 3 pkt 9 ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych, albo kopię dowodu rejestracyjnego pojazdu placówki.
+6. Karta parkingowa, za zgodą osoby niepełnosprawnej lub osoby upoważnionej do reprezentowania placówki, która
+złożyła wniosek o wydanie karty parkingowej, o którym mowa w ust. 1, może zostać doręczona osobie niepełnosprawnej
+lub placówce za pośrednictwem operatora pocztowego w rozumieniu ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe,
+za zwrotnym potwierdzeniem odbioru. Przepisów § 10 i § 11 nie stosuje się.
+7. Karta parkingowa, która utraciła ważność, może zostać zwrócona przez osobę niepełnosprawną lub osobę upoważnioną do reprezentowania placówki do przewodniczącego powiatowego zespołu do spraw orzekania o niepełnosprawności,
+który wydał kartę, po odwołaniu stanu zagrożenia epidemicznego lub stanu epidemii, wywołanego wirusem SARS‑CoV‑2.
+Przepisy § 17 i § 18 stosuje się odpowiednio.
+§ 19. Rozporządzenie wchodzi w życie z dniem 1 lipca 2014 r., z wyjątkiem § 5 ust. 1 pkt 3 oraz § 6 ust. 1 pkt 2, które
+wchodzą w życie z dniem 4 stycznia 2016 r.3)
+
+Dodany przez § 1 pkt 1 rozporządzenia Ministra Rodziny i Polityki Społecznej z dnia 10 czerwca 2021 r. zmieniającego rozporządzenie
+w sprawie wzoru oraz trybu wydawania i zwrotu kart parkingowych (Dz. U. poz. 1123), które weszło w życie z dniem 1 lipca 2021 r.
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Infrastruktury z dnia 30 marca 2004 r. w sprawie wzorów kart
+parkingowych dla osób niepełnosprawnych i placówek zajmujących się opieką, rehabilitacją lub edukacją tych osób (Dz. U.
+poz. 616), które utraciło moc z dniem 1 lipca 2014 r. w związku z wejściem w życie ustawy z dnia 23 października 2013 r. o zmianie
+ustawy – Prawo o ruchu drogowym oraz niektórych innych ustaw (Dz. U. poz. 1446 oraz z 2014 r. poz. 486).
+
+Dziennik Ustaw
+
+– 6 –
+
+Poz. 1611
+Załączniki do rozporządzenia Ministra Pracy i Polityki Społecznej
+rozporządzenia
+Ministra
+z dnia Załączniki
+25 czerwca do
+2014
+r. (Dz. U. z 2022
+r. poz.Pracy
+1611) i Polityki
+Społecznej z dnia 25 czerwca 2014 r.
+
+Załącznik nr 1
+
+Załącznik nr 1
+
+WZÓR
+
+WZÓR
+WYPEŁNIA ORGAN
+Numer wniosku:
+Data wpływu wniosku:
+
+Wniosek o wydanie karty parkingowej
+WYPEŁNIA WNIOSKODAWCA
+1. Nazwa organu1
+
+I. CZĘŚĆ A
+
+DANE WNIOSKODAWCY
+2. Imię
+
+3. Nazwisko
+
+4. Numer PESEL3
+
+5. Numer i data wydania orzeczenia potwierdzającego niepełnosprawność
+
+ADRES DO KORESPONDENCJI
+6. Miejscowość
+
+7. Kod pocztowy
+
+9. Ulica
+
+10. Nr domu/Nr lokalu
+
+8. Poczta4
+
+DANE OSOBY SKŁADAJĄCEJ WNIOSEK5
+11. Imię
+
+12. Nazwisko
+
+13. Numer PESEL3
+ADRES DO KORESPONDENCJI
+14. Miejscowość
+
+15. Kod pocztowy
+
+17. Ulica
+
+18. Nr domu/Nr lokalu
+
+16. Poczta4
+
+DOKUMENTY DOŁĄCZONE DO WNIOSKU6
+19. Fotografia o wymiarach 35 mm x 45 mm
+
+20. Dowód uiszczenia opłaty za wydanie karty parkingowej i opłaty ewidencyjnej7
+
+OŚWIADCZENIA8
+21. Oświadczam, że:
+1) sprawuję władzę rodzicielską nad osobą niepełnosprawną, która jest uprawniona do uzyskania karty parkingowej
+2) sprawuję opiekę nad osobą niepełnosprawną, która jest uprawniona do uzyskania karty parkingowej
+3) sprawuję kuratelę nad osobą niepełnosprawną, która jest uprawniona do uzyskania karty parkingowej
+4) dane podane we wniosku są aktualne i zgodne ze stanem faktycznym
+UPOWAŻNIENIE9
+22. Upoważniam Pana/PaniąͳͲ ……………………………………………. posiadającego/posiadającąͳͲ numer PESEL …………..………….…...…….͵
+Ǥ
+
+……………………………………………………
+(data i podpis wnioskodawcy albo rodzica, opiekuna lub kuratora
+albo adnotacja o braku możliwości złożenia podpisu)11
+
+Dziennik Ustaw
+
+– 7 –
+
+Poz. 1611
+
+II. CZĘŚĆ B
+
+DANE PLACÓWKI ZAJMUJĄCEJ SIĘ OPIEKĄ, REHABILITACJĄ LUB EDUKACJĄ OSÓB NIEPEŁNOSPRAWNYCH
+MAJĄCYCH ZNACZNIE OGRANICZONE MOŻLIWOŚCI SAMODZIELNEGO PORUSZANIA SIĘ
+24. Nazwa
+25. Numer KRS
+
+26. Numer REGON
+
+27. Numer rejestracyjny pojazdu placówki
+
+28. Marka i model pojazdu placówki
+
+ADRES SIEDZIBY
+29. Miejscowość
+
+30. Kod pocztowy
+
+32. Ulica
+
+33. Nr domu/Nr lokalu
+
+31. Poczta4
+
+DANE OSOBY SKŁADAJĄCEJ WNIOSEK
+34. Imię
+
+35. Nazwisko
+
+36. Numer PESEL3
+ADRES DO KORESPONDENCJI
+37. Miejscowość
+
+38. Kod pocztowy
+
+40. Ulica
+
+41. Nr domu/Nr lokalu
+
+39. Poczta4
+
+DOKUMENT DOŁĄCZONY DO WNIOSKU6
+42. Dowód uiszczenia opłaty za wydanie karty parkingowej i opłaty ewidencyjnej7
+OŚWIADCZENIA6
+43. Oświadczam, że:
+1) posiadam upoważnienie do reprezentowania placówki uprawnionej do uzyskania karty parkingowej
+2) placówka prowadzi działalność w zakresie opieki, rehabilitacji lub edukacji osób niepełnosprawnych mających znacznie
+ograniczone możliwości samodzielnego poruszania się i jest uprawniona do uzyskania karty parkingowej
+3) dane podane we wniosku są aktualne i zgodne ze stanem faktycznym
+……………………………………………………
+(data i podpis osoby upoważnionej do reprezentowania placówki
+albo adnotacja o braku możliwości złożenia podpisu)11
+
+III. CZĘŚĆ C – ODBIÓR KARTY
+Potwierdzenie odbioru karty parkingowej
+45. Kartę parkingową numer:
+46. Oświadczam, że6:
+1) posiadam upoważnienie do reprezentowania placówki
+uprawnionej do uzyskania karty parkingowej
+2) sprawuję władzę rodzicielską, opiekę lub kuratelę nad osobą
+niepełnosprawną uprawnioną do uzyskania karty parkingowej
+
+otrzymałem/otrzymałam10
+
+……………………………………………………
+(data i podpis wnioskodawcy lub osoby przez niego upoważnionej
+albo rodzica, opiekuna lub kuratora, albo osoby upoważnionej do
+reprezentowania placówki albo adnotacja o braku możliwości
+złożenia podpisu)
+
+Dziennik Ustaw
+
+– 8 –
+
+Poz. 1611
+
+IV. CZĘŚĆ D – WZÓR PODPISU I ZDJĘCIE
+
+miejsce na fotografię
+35 mm x 45 mm
+WZÓR PODPISU13
+
+Przewodniczący powiatowego zespołu do spraw orzekania o niepełnosprawności, do którego składa się wniosek.
+Część A wypełnia się w przypadku, gdy wniosek dotyczy osoby niepełnosprawnej.
+
+W przypadku nieposiadania numeru PESEL – seria i numer dokumentu potwierdzającego tożsamość.
+Należy wypełnić, o ile nazwa poczty jest inna niż nazwa miejscowości.
+Wypełnia się w przypadku, gdy wniosek składany jest przez rodzica, opiekuna lub kuratora osoby niepełnosprawnej.
+
+Właściwe zaznaczyć, wstawiając znak „X”.
+Dowód uiszczenia opłaty ewidencyjnej dołączany jest do wniosku od dnia 4 stycznia 2016 r.
+
+Właściwe zaznaczyć, wstawiając znak „X”; oświadczenia wskazane w pkt 1–3 są składane w przypadku, gdy wniosek o wydanie karty parkingowej
+jest składany przez rodzica, opiekuna lub kuratora osoby niepełnosprawnej.
+Wypełnia się w przypadku odbioru karty parkingowej przez osobę upoważnioną.
+Niewłaściwe skreślić.
+Należy podpisać wniosek w obecności przewodniczącego zespołu albo osoby przez niego upoważnionej.
+
+Część B wypełnia się w przypadku, gdy wniosek dotyczy placówki.
+W przypadku gdy wniosek dotyczy osoby, która nie ukończyła 18. roku życia, osoby ubezwłasnowolnionej całkowicie lub częściowo lub osoby, która nie ma
+możliwości złożenia podpisu, albo placówki – pole pozostawia się niewypełnione.
+
+Dziennik Ustaw
+
+– 9 –
+
+Poz. 1611
+Załącznik nr 2
+
+WZÓR KARTY PARKINGOWEJ DLA OSÓB NIEPEŁNOSPRAWNYCH
+Awers
+
+Awers
+Awers
+
+WZÓR KARTY PARKINGOWEJ DLA OSÓB NIEPEŁNOSPRAWNYCH
+WZÓR KARTY PARKINGOWEJ DLA OSÓB NIEPEŁNOSPRAWNYCH
+
+Załącznik nr
+Załącznik nr
+
+Rewers
+Rewers
+
+Rewers
+
+Uwagi:
+Uwagi:
+prostokąt o wymiarach 106 mm x 148 mm, zadrukowany dwustronnie i laminowany dwustronnie folią;
+prostokąt
+o wymiarach
+106apla
+mm w
+x 148
+mm,jasnoniebieskim
+zadrukowany dwustronnie
+laminowany
+dwustronnie folią;
+kolorystyka
+– dwustronna
+kolorze
+(Pantone nri291),
+z wyjątkiem:
+
+kolorystyka
+– dwustronna
+apla xw70
+kolorze
+(Pantone
+nr 291),
+a) pola o wymiarach
+10 mm
+mm, jasnoniebieskim
+którego krawędzie
+usytuowane
+są zwwyjątkiem:
+odległości 3 mm od lewej krawęd
+a) karty
+pola oi 3wymiarach
+10 mm
+x 70 mm,
+krawędzie
+usytuowane są w odległości 3 mm od lewej krawęd
+mm od górnej
+krawędzi
+karty,którego
+w kolorze
+białym (awers),
+
+mm od górnej
+krawędzi
+karty,którego
+w kolorze
+białym (awers),
+b) karty
+pola oi 3wymiarach
+10 mm
+x 70 mm,
+krawędzie
+usytuowane są w odległości 3 mm od lewej krawęd
+mm od górnej
+krawędzi
+karty,
+w kolorze
+białymusytuowane
+(awers), są w odległości 3 mm od lewej krawęd
+b) karty
+pola oi 16
+wymiarach
+10 mm
+x 70 mm,
+którego
+krawędzie
+
+Dziennik Ustaw
+
+– 10 –
+
+Poz. 1611
+
+Uwagi:
+1)	 prostokąt o wymiarach 106 mm x 148 mm, zadrukowany dwustronnie i laminowany dwustronnie folią;
+
+kolorystyka – dwustronna apla w kolorze jasnoniebieskim (Pantone nr 291), z wyjątkiem:
+
+pola o wymiarach 10 mm x 70 mm, którego krawędzie usytuowane są w odległości 3 mm od lewej krawędzi karty
+i 3 mm od górnej krawędzi karty, w kolorze białym (awers),
+
+pola o wymiarach 10 mm x 70 mm, którego krawędzie usytuowane są w odległości 3 mm od lewej krawędzi karty
+i 16 mm od górnej krawędzi karty, w kolorze białym (awers),
+
+pola o wymiarach 25 mm x 70 mm, którego krawędzie usytuowane są w odległości 3 mm od lewej krawędzi  karty
+i 29 mm od górnej krawędzi karty, w kolorze białym (awers),
+
+pola o wymiarach 40 mm x 40 mm, którego krawędzie usytuowane są w odległości 3 mm od lewej krawędzi karty
+i 57 mm od górnej krawędzi karty, w kolorze ciemnoniebieskim (Pantone nr 293), zawierającego symbol wózka
+inwalidzkiego w kolorze białym (awers),
+
+pierścienia dwunastu gwiazdek symbolizujących Unię Europejską w kolorze białym otaczających litery „PL”,
+których środek znajduje się w odległości 42 mm od prawej krawędzi karty i 57 mm od górnej krawędzi karty
+(awers),
+
+pola o wymiarach 10 mm x 55 mm, którego krawędzie usytuowane są w odległości 13,5 mm od lewej krawędzi karty
+i 5 mm od górnej krawędzi karty, w kolorze białym (rewers),
+
+pola o wymiarach 10 mm x 55 mm, którego krawędzie usytuowane są w odległości 13,5 mm od lewej krawędzi karty
+i 18 mm od górnej krawędzi karty, w kolorze białym (rewers),
+
+pola o wymiarach 45 mm x 35 mm, którego krawędzie usytuowane są w odległości 13,5 mm od lewej krawędzi karty
+i 35 mm od górnej krawędzi karty, przedstawiającego fotografię posiadacza (rewers),
+
+pola o wymiarach 15 mm x 55 mm, którego krawędzie usytuowane są w odległości 13,5 mm od lewej krawędzi karty
+i 85 mm od górnej krawędzi karty;
+
+tekst w kolorze czarnym (czcionka Arial, rozmiar 10), z wyjątkiem:
+
+przetłumaczonych na języki obce nazw „karta parkingowa”,
+
+zwrotów „Wzór Unii Europejskiej”, „Data ważności:”, „Nr:”, „Organ wydający:”, „Imię:”, „Nazwisko:”,
+„Podpis:” – czcionka Arial, rozmiar 8;
+
+treści wpisywanych w pola „Data ważności” i „Nr” – czcionka Arial, rozmiar 16;
+
+zabezpieczenie – hologram przedstawiający symbol wózka inwalidzkiego o wymiarach 15 mm x 15 mm, którego
+krawędzie usytuowane są w odległości 58 mm od lewej krawędzi karty i 68 mm od górnej krawędzi karty (awers).
+
+Dziennik Ustaw
+
+– 11 –
+
+Poz. 1611
+Załącznik nr 3
+
+WZÓR KARTY PARKINGOWEJ DLA PLACÓWEK
+Awers
+
+WZÓR KARTY PARKINGOWEJ DLA PLACÓWEK
+
+Awers
+
+Załącznik n
+
+Załącznik n
+
+WZÓR KARTY PARKINGOWEJ DLA PLACÓWEK
+
+Awers
+
+Rewers
+Rewers
+
+Rewers
+
+Uwagi:
+
+prostokąt o wymiarach 106 mm x 148 mm, zadrukowany dwustronnie i laminowany dwustronnie folią;
+
+2) w akolorystyka
+– dwustronna apla w kolorze jasnoniebieskim (Pantone nr 291), z wyjątkiem:
+a) pola oo wymiarach
+krawędzie
+usytuowane
+są w odległości
+3 mmfolią;
+od lewej kraw
+1) prostokąt
+wymiarach 10
+106mm
+mmxx 70
+148mm,
+mm,którego
+zadrukowany
+dwustronnie
+i laminowany
+dwustronnie
+
+karty i 3 –mm
+od górnejapla
+krawędzi
+karty,jasnoniebieskim
+w kolorze białym
+(awers),
+kolorystyka
+dwustronna
+w kolorze
+(Pantone
+nr 291), z wyjątkiem:
+pola
+wymiarach
+którego
+krawędzie
+usytuowane
+kraw
+a) pola o wymiarach 10 mm x 70 mm, którego krawędzie usytuowane są
+są w
+w odległości
+odległości 33 mm
+mm od
+od lewej
+lewej kraw
+karty ii 316mm
+mmododgórnej
+górnejkrawędzi
+krawędzikarty,
+karty,wwkolorze
+kolorzebiałym
+białym(awers),
+(awers),
+karty
+
+Dziennik Ustaw
+
+– 12 –
+
+Poz. 1611
+
+Uwagi:
+
+prostokąt o wymiarach 106 mm x 148 mm, zadrukowany dwustronnie i laminowany dwustronnie folią;
+
+kolorystyka – dwustronna apla w kolorze jasnoniebieskim (Pantone nr 291), z wyjątkiem:
+
+pola o wymiarach 10 mm x 70 mm, którego krawędzie usytuowane są w odległości 3 mm od lewej krawędzi karty
+i 3 mm od górnej krawędzi karty, w kolorze białym (awers),
+
+pola o wymiarach 10 mm x 70 mm, którego krawędzie usytuowane są w odległości 3 mm od lewej krawędzi karty
+i 16 mm od górnej krawędzi karty, w kolorze białym (awers),
+
+pola o wymiarach 25 mm x 70 mm, którego krawędzie usytuowane są w odległości 3 mm od lewej krawędzi karty
+i 29 mm od górnej krawędzi karty, w kolorze białym (awers),
+
+pola o wymiarach 40 mm x 40 mm, którego krawędzie usytuowane są w odległości 3 mm od lewej krawędzi karty
+i 57 mm od górnej krawędzi karty, w kolorze ciemnoniebieskim (Pantone nr 293), zawierającego symbol wózka
+inwalidzkiego w kolorze białym (awers),
+
+liter „PL”, których środek znajduje się w odległości 42 mm od prawej krawędzi karty i 57 mm od górnej krawędzi
+karty (awers),
+
+pola o wymiarach 10 mm x 120 mm, którego krawędzie usytuowane są w odległości 15 mm od lewej krawędzi
+karty i 5 mm od górnej krawędzi karty, w kolorze białym (rewers),
+
+pola o wymiarach 10 mm x 120 mm, którego krawędzie usytuowane są w odległości 15 mm od lewej krawędzi
+karty i 20 mm od górnej krawędzi karty, w kolorze białym (rewers),
+
+pola o wymiarach 10 mm x 70 mm, którego krawędzie usytuowane są w odległości 15 mm od lewej krawędzi
+karty i 35 mm od górnej krawędzi karty, w kolorze białym (rewers),
+
+pola o wymiarach 10 mm x 70 mm, którego krawędzie usytuowane są w odległości 15 mm od lewej krawędzi
+karty i 50 mm od górnej krawędzi karty, w kolorze białym (rewers);
+
+tekst w kolorze czarnym (czcionka Arial, rozmiar 10), z wyjątkiem:
+
+zwrotów „Data ważności:”, „Nr:”, „Organ wydający:”, „Nazwa placówki:”, „Adres:”, „Marka i model pojazdu:”,
+„Nr rejestracyjny pojazdu:”– czcionka Arial, rozmiar 8,
+
+treści wpisywanych w pola „Data ważności” i „Nr” – czcionka Arial, rozmiar 16;
+
+zabezpieczenie – hologram przedstawiający symbol wózka inwalidzkiego o wymiarach 15 mm x 15 mm, którego
+krawędzie usytuowane są w odległości 58 mm od lewej krawędzi karty i 68 mm od górnej krawędzi karty (awers).
+
+Dziennik Ustaw
+
+– 13 –
+
+Poz. 1611
+Załącznik nr 44)
+
+WZÓR
+WZÓR
+
+WZÓR
+
+WYPEŁNIA ORGAN
+WYPEŁNIA ORGAN
+
+Numer wniosku:
+Numer wniosku:
+Data wpływu wniosku:
+Data wpływu wniosku:
+
+Wniosek o wydanie karty parkingowej
+
+Wniosek
+wydanie
+karty
+(wniosek obowiązuje
+do o
+upływu
+90. dnia
+od dniaparkingowej
+odwołania stanu zagrożenia
+(wniosek
+obowiązuje
+upływu
+90. dnia
+od dnia odwołania
+stanu zagrożenia
+epidemicznego
+lub do
+stanu
+epidemii,
+wywołanego
+wirusem SARS-CoV-2)
+epidemicznego lub stanu epidemii, wywołanego wirusem SARS-CoV-2)
+WYPEŁNIA WNIOSKODAWCA
+WYPEŁNIA WNIOSKODAWCA
+
+1. Nazwa organu
+1. Nazwa organu2 1
+
+I. CZĘŚĆ A
+I. CZĘŚĆ A
+
+DANE WNIOSKODAWCY
+DANE
+2. ImięWNIOSKODAWCY
+2. Imię
+4. Numer PESEL3
+4. Numer PESEL3
+6. Adres e‑mail (o ile posiada)
+6. Adres e‑mail (o ile posiada)
+ADRES DO KORESPONDENCJI
+ADRES
+DO KORESPONDENCJI
+8. Miejscowość
+8. Miejscowość
+11. Ulica
+11. Ulica
+DANE OSOBY SKŁADAJĄCEJ WNIOSEK5
+DANE OSOBY SKŁADAJĄCEJ WNIOSEK5
+13. Imię
+13. Imię
+15. Numer PESEL3
+15. Numer PESEL3
+16. Adres e‑mail (o ile posiada)
+16. Adres e‑mail (o ile posiada)
+ADRES DO KORESPONDENCJI
+ADRES
+DO KORESPONDENCJI
+18. Miejscowość
+
+3. Nazwisko
+3. Nazwisko
+5. Numer i data wydania orzeczenia potwierdzającego niepełnosprawność
+5. Numer i data wydania orzeczenia potwierdzającego niepełnosprawność
+7. Numer telefonu (o ile posiada)
+7. Numer telefonu (o ile posiada)
+9. Kod pocztowy
+9. Kod pocztowy
+12. Nr domu / nr lokalu
+12. Nr domu / nr lokalu
+
+10. Poczta4
+10. Poczta4
+
+14. Nazwisko
+14. Nazwisko
+17. Numer telefonu (o ile posiada)
+17. Numer telefonu (o ile posiada)
+
+19. Kod pocztowy
+20. Poczta4
+18. Miejscowość
+19. Kod pocztowy
+20. Poczta4
+21. Ulica
+22. Nr domu / nr lokalu
+21. Ulica
+22. Nr domu / nr lokalu
+DOKUMENTY DOŁĄCZONE DO WNIOSKU6
+DOKUMENTY DOŁĄCZONE DO WNIOSKU6
+23. Fotografia o wymiarach 35 mm x 45 mm
+24. Dowód uiszczenia opłaty za wydanie karty parkingowej i opłaty ewidencyjnej 7
+23. Fotografia o wymiarach 35 mm x 45 mm
+24. Dowód uiszczenia opłaty za wydanie karty parkingowej i opłaty ewidencyjnej 7
+OŚWIADCZENIA8
+OŚWIADCZENIA8
+25. Oświadczam, że:
+25. Oświadczam, że:
+1) sprawuję władzę rodzicielską nad osobą niepełnosprawną, która jest uprawniona do uzyskania karty parkingowej
+1) sprawuję władzę rodzicielską nad osobą niepełnosprawną, która jest uprawniona do uzyskania karty parkingowej
+2) sprawuję opiekę nad osobą niepełnosprawną, która jest uprawniona do uzyskania karty parkingowej
+2) sprawuję opiekę nad osobą niepełnosprawną, która jest uprawniona do uzyskania karty parkingowej
+3) sprawuję kuratelę nad osobą niepełnosprawną, która jest uprawniona do uzyskania karty parkingowej
+3) sprawuję kuratelę nad osobą niepełnosprawną, która jest uprawniona do uzyskania karty parkingowej
+4) dane podane we wniosku są aktualne i zgodne ze stanem faktycznym
+4) dane podane we wniosku są aktualne i zgodne ze stanem faktycznym
+5) zwrócę kartę parkingową, która utraciła ważność, po odwołaniu stanu zagrożenia epidemicznego lub stanu epidemii, wywołanego
+SARS‑CoV‑2
+5) wirusem
+zwrócę kartę
+parkingową, która utraciła ważność, po odwołaniu stanu zagrożenia epidemicznego lub stanu epidemii, wywołanego
+wirusem SARS‑CoV‑2
+
+Dodany przez § 1 pkt 2 rozporządzenia, o którym mowa w odnośniku 2.
+
+Dziennik Ustaw
+
+– 14 –
+
+Poz. 1611
+
+UPOWAŻNIENIE9
+26. Upoważniam Pana/Panią10 ……………………………………………. posiadającego/posiadającą10 numer PESEL………...……….……...3
+do odbioru w moim imieniu karty parkingowej.
+………………………………………………………………………………………………………………………………………………….
+(data i podpis wnioskodawcy lub osoby przez niego upoważnionej albo rodzica, opiekuna lub kuratora albo adnotacja o braku możliwości
+złożenia podpisu w przypadku składania wniosku w siedzibie zespołu, albo tuszowy odcisk palca wnioskodawcy niemającego możliwości
+złożenia podpisu, obok którego osoba upoważniona wpisuje jej imię i nazwisko i składa swój podpis, w przypadku składania wniosku
+z wyłączeniem obowiązku osobistego stawiennictwa, w tym w szczególności za pośrednictwem operatora pocztowego)11
+
+II. CZĘŚĆ B
+
+DANE PLACÓWKI ZAJMUJĄCEJ SIĘ OPIEKĄ, REHABILITACJĄ LUB EDUKACJĄ OSÓB NIEPEŁNOSPRAWNYCH
+MAJĄCYCH ZNACZNIE OGRANICZONE MOŻLIWOŚCI SAMODZIELNEGO PORUSZANIA SIĘ
+28. Nazwa
+29. Numer KRS
+
+30. Numer REGON
+
+31. Numer rejestracyjny pojazdu placówki
+
+32. Marka i model pojazdu placówki
+
+ADRES SIEDZIBY
+33. Miejscowość
+
+34. Kod pocztowy
+
+36. Ulica
+
+37. Nr domu / nr lokalu
+
+35. Poczta4
+
+DANE OSOBY SKŁADAJĄCEJ WNIOSEK
+38. Imię
+40. Numer PESEL
+
+39. Nazwisko
+
+41. Adres e‑mail (o ile posiada)
+
+42. Numer telefonu (o ile posiada)
+
+ADRES DO KORESPONDENCJI
+43. Miejscowość
+
+44. Kod pocztowy
+
+46. Ulica
+
+47. Nr domu / nr lokalu
+
+45. Poczta4
+
+DOKUMENT DOŁĄCZONY DO WNIOSKU6
+48. Dowód uiszczenia opłaty za wydanie karty parkingowej i opłaty ewidencyjnej 7
+OŚWIADCZENIA6
+49. Oświadczam, że:
+1) posiadam upoważnienie do reprezentowania placówki uprawnionej do uzyskania karty parkingowej
+2) placówka prowadzi działalność w zakresie opieki, rehabilitacji lub edukacji osób niepełnosprawnych mających znacznie ograniczone
+możliwości samodzielnego poruszania się i jest uprawniona do uzyskania karty parkingowej
+3) dane podane we wniosku są aktualne i zgodne ze stanem faktycznym
+4) zwrócę kartę parkingową, która utraciła ważność, po odwołaniu stanu zagrożenia epidemicznego lub stanu epidemii, wywołanego wirusem
+SARS‑CoV‑2
+…………………………………………………………………………………………………………………………………………………
+(data i podpis wnioskodawcy lub osoby przez niego upoważnionej albo rodzica, opiekuna lub kuratora albo adnotacja o braku możliwości
+złożenia podpisu w przypadku składania wniosku w siedzibie zespołu, albo tuszowy odcisk palca wnioskodawcy niemającego możliwości
+złożenia podpisu, obok którego osoba upoważniona wpisuje jej imię i nazwisko i składa swój podpis, w przypadku składania wniosku
+z wyłączeniem obowiązku osobistego stawiennictwa, w tym w szczególności za pośrednictwem operatora pocztowego)11
+
+Dziennik Ustaw
+
+– 15 –
+
+Poz. 1611
+
+III. CZĘŚĆ C – ODBIÓR KARTY
+Potwierdzenie odbioru karty parkingowej 13
+51. Kartę parkingową numer:
+
+otrzymałem/otrzymałam10
+
+52. Oświadczam, że6:
+1) posiadam upoważnienie do reprezentowania placówki uprawnionej
+do uzyskania karty parkingowej
+2) sprawuję władzę rodzicielską, opiekę lub kuratelę nad osobą
+niepełnosprawną uprawnioną do uzyskania karty parkingowej
+………………………………………………………………………………………………………………………………………………..
+(data i podpis wnioskodawcy lub osoby przez niego upoważnionej albo rodzica, opiekuna lub kuratora albo adnotacja o braku możliwości
+złożenia podpisu w przypadku składania wniosku w siedzibie zespołu)11
+
+54. Wyrażam zgodę na przesłanie karty za pośrednictwem operatora
+pocztowego6
+
+55. Nie wyrażam zgody na przesłanie karty za
+pośrednictwem operatora pocztowego6
+
+………………………………………………………………………………………………………………………………………………….
+(data i podpis wnioskodawcy lub osoby przez niego upoważnionej albo rodzica, opiekuna lub kuratora albo adnotacja o braku możliwości
+złożenia podpisu w przypadku składania wniosku w siedzibie zespołu, albo tuszowy odcisk palca wnioskodawcy niemającego możliwości
+złożenia podpisu, obok którego osoba upoważniona wpisuje jej imię i nazwisko i składa swój podpis, w przypadku składania wniosku
+z wyłączeniem obowiązku osobistego stawiennictwa, w tym w szczególności za pośrednictwem operatora pocztowego)11
+
+IV. CZĘŚĆ D – WZÓR PODPISU I ZDJĘCIE
+
+miejsce na fotografię
+35 mm x 45 mm
+WZÓR PODPISU14
+
+Przewodniczący powiatowego zespołu do spraw orzekania o niepełnosprawności, do którego składa się wniosek.
+Część A wypełnia się w przypadku, gdy wniosek dotyczy osoby niepełnosprawnej.
+W przypadku nieposiadania numeru PESEL – seria i numer dokumentu potwierdzającego tożsamość.
+Należy wypełnić, o ile nazwa poczty jest inna niż nazwa miejscowości.
+Wypełnia się w przypadku, gdy wniosek składany jest przez rodzica, opiekuna lub kuratora osoby niepełnosprawnej.
+Właściwe zaznaczyć, wstawiając znak „X”.
+Przepisy określające wysokość opłaty ewidencyjnej stosuje się z dniem wdrożenia rozwiązań technicznych umożliwiających funkcjonowanie centralnej
+ewidencji.
+Właściwe zaznaczyć, wstawiając znak „X”; oświadczenia wskazane w pkt 1–3 są składane w przypadku, gdy wniosek o wydanie karty parkingowej jest
+składany przez rodzica, opiekuna lub kuratora osoby niepełnosprawnej.
+Wypełnia się w przypadku osobistego odbioru karty parkingowej przez osobę upoważnioną.
+Niewłaściwe skreślić.
+W przypadku osobistego składania wniosku należy podpisać wniosek w obecności przewodniczącego zespołu albo osoby przez niego upoważnionej.
+Część B wypełnia się w przypadku, gdy wniosek dotyczy placówki.
+Wypełnia się w przypadku osobistego odbioru karty.
+W przypadku gdy wniosek dotyczy osoby, która nie ukończyła 18. roku życia, osoby ubezwłasnowolnionej całkowicie lub częściowo lub osoby, która nie
+ma możliwości złożenia podpisu, albo placówki – pole pozostawia się niewypełnione.

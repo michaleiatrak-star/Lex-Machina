@@ -1,0 +1,610 @@
+ŹRÓDŁO: Dz.U. 2026 poz. 1674 (ELI DU/2026/1674) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2026/1674/text.pdf
+SHA-256 PDF: da78d533eefdcdf83f79d540661c7ac62f0e7443d1aad65624ea22e89c49b887
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2026/1674; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 14 grudnia 2026 r.
+Poz. 1674
+ROZPORZĄDZENIE
+PRZEWODNICZĄCEGO KOMITETU DO SPRAW POŻYTKU PUBLICZNEGO
+z dnia 1 grudnia 2026 r.
+w sprawie uproszczonego wzoru oferty i uproszczonego wzoru sprawozdania z realizacji zadania publicznego
+Na podstawie art. 19a ust. 7d ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie
+(Dz. U. z 2025 r. poz. 1338 oraz z 2026 r. poz. 1040) zarządza się, co następuje:
+§ 1. Określa się:
+
+uproszczony wzór oferty realizacji zadania publicznego, o którym mowa w art. 19a ust. 7a ustawy z dnia 24 kwietnia
+2003 r. o działalności pożytku publicznego i o wolontariacie, zwanej dalej „ustawą”, stanowiący załącznik nr 1 do
+rozporządzenia;
+
+uproszczony wzór sprawozdania z realizacji zadania publicznego, o którym mowa w art. 19a ust. 7a ustawy, stanowiący załącznik nr 2 do rozporządzenia.
+
+§ 2. W przypadku zadania publicznego, o którym mowa w art. 19a ust. 1 ustawy, realizowanego w wyniku oferty złożonej przed dniem wejścia w życie niniejszego rozporządzenia stosuje się przepisy rozporządzenia uchylanego w § 3.
+§ 3. Traci moc rozporządzenie Przewodniczącego Komitetu do spraw Pożytku Publicznego z dnia 24 października
+2018 r. w sprawie uproszczonego wzoru oferty i uproszczonego wzoru sprawozdania z realizacji zadania publicznego
+(Dz. U. poz. 2055).
+§ 4. Rozporządzenie wchodzi w życie z dniem 1 lutego 2027 r.
+Przewodniczący Komitetu do spraw Pożytku Publicznego: z up. A. Porowska
+
+Dziennik Ustaw
+
+Załączniki do rozporządzenia
+Przewodniczącego Komitetu
+do spraw Pożytku Publicznego
+Poz. 1674
+z dnia 1 grudnia 2026 r. (Dz. U.
+poz.do…)
+Załączniki
+rozporządzenia Przewodniczącego Komitetu do spraw
+Pożytku Publicznego z dnia 1 grudnia 2026 r. (Dz. U. poz. 1674)
+
+Załącznik nr 1
+
+WZÓR
+
+Załącznik nr 1
+
+WZÓR
+
+UPROSZCZONA OFERTA REALIZACJI ZADANIA PUBLICZNEGO
+UPROSZCZONA OFERTA REALIZACJI ZADANIA PUBLICZNEGO
+
+POUCZENIE co do sposobu wypełniania oferty:
+
+Ofertę należy wypełnić wyłącznie w białych pustych polach zgodnie z instrukcjami umieszczonymi
+przy poszczególnych polach lub w objaśnieniach.
+
+W przypadku pola, które nie dotyczy danej oferty, należy wpisać wyrazy „nie dotyczy” lub
+przekreślić pole.
+
+W przypadku treści, przy których umieszczono pole wyboru, np. „ powierzenie”, należy wybrać
+właściwą odpowiedź przez postawienie znaku „x” w polu wyboru przy właściwej odpowiedzi.
+Przykład: „ powierzenie”.
+
+Do oferty nie załącza się załączników innych niż załączniki wskazane we wzorze uproszczonej oferty
+realizacji zadania publicznego.
+
+Ofertę należy wypełnić zgodnie ze stanem faktycznym na dzień jej złożenia.
+
+Ofertę składa się osobiście albo przesyła:
+
+na adres do doręczeń elektronicznych zlecającego w rozumieniu przepisów ustawy z dnia
+18 listopada 2020 r. o doręczeniach elektronicznych (e-Doręczenia) albo
+
+w formie dokumentu elektronicznego w rozumieniu przepisów ustawy z dnia 17 lutego 2005 r.
+o informatyzacji działalności podmiotów realizujących zadania publiczne, albo
+
+przesyłką poleconą na adres zlecającego nadaną w placówce pocztowej operatora
+wyznaczonego w rozumieniu przepisów ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe.
+
+Podstawowe informacje o złożonej ofercie
+
+1. Organ administracji publicznej,
+do którego jest adresowana oferta
+2. Rodzaj zadania publicznego[1]
+3. Wskazanie postanowienia
+w statucie lub innym dokumencie
+regulującym działalność oferenta,
+które potwierdza, że rodzaj
+zadania publicznego jest zgodny
+z działalnością statutową oferenta
+
+Dziennik Ustaw
+
+4. Forma zlecania realizacji zadania
+publicznego
+
+Poz. 1674
+
+powierzenie wykonywania zadania publicznego
+wspieranie wykonywania zadania publicznego
+
+II. Dane oferenta[2]
+1. Nazwa oferenta
+
+2. Forma prawna oferenta
+
+3. Nazwa rejestru/ewidencji
+
+4. Numer w Krajowym Rejestrze Sądowym / w innym rejestrze / w innej ewidencji
+
+5. Adres siedziby
+
+6. Adres strony internetowej[3], [4]
+
+7. Adres do korespondencji[5]
+
+8. Adres do doręczeń elektronicznych[3]
+
+9. Adres e-mail
+
+10. Numer rachunku bankowego[6]
+
+11. Imię i nazwisko osoby upoważnionej[7] do składania wyjaśnień dotyczących oferty
+
+Dziennik Ustaw
+
+Poz. 1674
+
+12. Numer telefonu osoby upoważnionej[7] do składania wyjaśnień dotyczących oferty
+
+13. Adres e-mail osoby upoważnionej[7] do składania wyjaśnień dotyczących oferty
+
+III. Zakres rzeczowy zadania publicznego
+1. Tytuł zadania publicznego
+
+2. Termin realizacji zadania
+publicznego
+
+data
+rozpoczęcia
+
+data
+zakończenia
+
+3. Opis zadania publicznego
+3.1. Cel realizacji zadania
+
+3.2. Uzasadnienie potrzeby realizacji zadania
+
+3.3. Miejsce realizacji zadania
+
+3.4. Skrócony opis oraz harmonogram działań planowanych w ramach zadania
+
+3.5. Grupa odbiorców zadania i liczba odbiorców zadania[8]
+
+3.6. Inne informacje dotyczące zadania[8]
+
+3.7. Zakres działań realizowanych w ramach zadania przez podmiot niebędący stroną umowy[8]
+
+Dziennik Ustaw
+
+Poz. 1674
+
+4. Zakładane rezultaty realizacji zadania publicznego
+
+Nazwa rezultatu
+
+Planowany poziom
+osiągnięcia rezultatu
+
+Sposób monitorowania
+i oceny poziomu osiągnięcia
+rezultatu
+
+5. Opis dostępności planowanego zadania publicznego dla osób ze szczególnymi potrzebami,
+o których mowa w ustawie z dnia 19 lipca 2019 r. o zapewnianiu dostępności osobom
+ze szczególnymi potrzebami[9]
+W polu należy opisać sposób zapewnienia dostępności odpowiedni do charakteru zadania i potrzeb
+jego odbiorców, w szczególności zapewnienia dostępności architektonicznej, cyfrowej lub
+informacyjno-komunikacyjnej albo dostępu alternatywnego.
+
+6. Informacja o wcześniejszej działalności oferenta, w szczególności mającej znaczenie dla
+realizacji zadania publicznego[2]
+
+7. Wkład osobowy lub wkład rzeczowy, który będzie wykorzystany do realizacji zadania
+publicznego[10]
+W polu należy opisać w szczególności rodzaj oraz zakres wkładu osobowego lub wkładu
+rzeczowego, który będzie wykorzystany do realizacji zadania publicznego, szacowaną wartość tych
+wkładów oraz sposób dokonania tego oszacowania.
+
+8. Środki finansowe własne oferenta lub środki finansowe pochodzące z innych źródeł, które
+będą wykorzystane do realizacji zadania publicznego[11]
+W polu należy opisać osobno wysokość środków finansowych własnych oferenta oraz wysokość
+środków finansowych pochodzących z innych źródeł, które będą wykorzystane do realizacji zadania
+publicznego.
+
+Dziennik Ustaw
+
+Poz. 1674
+
+Szacunkowa kalkulacja kosztów realizacji zadania publicznego
+
+Wnioskowana kwota dotacji (w zł)
+
+Zestawienie kosztów realizacji zadania publicznego[2]
+
+Rodzaj kosztu
+
+Koszt 1
+
+Koszt 2
+
+Suma wszystkich kosztów
+realizacji zadania
+publicznego
+
+Wartość ogółem
+
+Z dotacji
+
+Z innych źródeł[12]
+
+(w zł)
+
+(w zł)
+
+(w zł)
+
+udział
+(%)[13]
+
+udział
+(%)[14]
+
+Inne informacje, które mogą mieć znaczenie przy ocenie oferty
+
+1. Informacje dotyczące przewidywanych kosztów realizacji zadania publicznego, które mogą
+mieć znaczenie przy ocenie oferty
+W polu należy wskazać w szczególności deklarację o zamiarze odpłatnego lub nieodpłatnego
+wykonania zadania publicznego.
+
+2. Działania, które w ramach realizacji zadania publicznego będą wykonywać poszczególni
+oferenci[15]
+
+3. Sposób reprezentacji poszczególnych oferentów wobec organu administracji publicznej,
+do którego jest adresowana oferta[15]
+
+VI. Oświadczenia[16]
+Oświadczam, że:
+1) zadanie publiczne będzie realizowane wyłącznie w zakresie statutowej działalności pożytku
+publicznego oferenta;
+2) pobieranie świadczeń pieniężnych od odbiorców zadania będzie odbywać się wyłącznie
+w ramach odpłatnej działalności pożytku publicznego[7];
+
+Dziennik Ustaw
+
+Poz. 1674
+
+3) dane zawarte w części II oferty są zgodne z danymi zawartymi w:
+Krajowym Rejestrze Sądowym,
+rejestrze wskazanym w ofercie,
+ewidencji wskazanej w ofercie;
+4) informacje podane w ofercie są zgodne ze stanem prawnym i faktycznym aktualnym na
+dzień złożenia oferty;
+5) dane osobowe zawarte w ofercie są przetwarzane i przekazywane zgodnie z obowiązującymi
+przepisami o ochronie danych osobowych, a osobom, których dane dotyczą, przekazano
+wymagane informacje – w przypadku wystąpienia obowiązku przekazania tych informacji;
+6) oferent składający niniejszą ofertę:
+jest podatnikiem w rozumieniu przepisów ustawy z dnia 11 marca 2004 r. o podatku od
+towarów i usług,
+nie jest podatnikiem w rozumieniu przepisów ustawy z dnia 11 marca 2004 r. o podatku
+od towarów i usług;
+7) oferent będący podatnikiem w rozumieniu przepisów ustawy z dnia 11 marca 2004 r.
+o podatku od towarów i usług deklaruje, że:[8]
+będzie się ubiegał o obniżenie kwoty lub zwrot różnicy należnego podatku od towarów
+i usług,
+nie będzie się ubiegał o obniżenie kwoty lub zwrot różnicy należnego podatku od
+towarów i usług;
+8) oferent składający niniejszą ofertę:
+zalega z opłacaniem należności z tytułu zobowiązań podatkowych,
+nie zalega z opłacaniem należności z tytułu zobowiązań podatkowych;
+9) oferent składający niniejszą ofertę:
+zalega z opłacaniem należności z tytułu składek na ubezpieczenia społeczne,
+nie zalega z opłacaniem należności z tytułu składek na ubezpieczenia społeczne.
+…………………………………………………………
+(data, imię i nazwisko oraz podpis osoby upoważnionej do
+składania oświadczeń woli w imieniu oferenta)[17]
+
+VII. Załączniki[8]
+odpis pełnomocnictwa do reprezentowania oferenta[18]
+zaświadczenie potwierdzające wpis do danego rejestru lub danej ewidencji, które nie są
+dostępne publicznie
+
+Dziennik Ustaw
+
+Poz. 1674
+
+VIII. Objaśnienia
+
+Należy wskazać rodzaj zadania, które zawiera się w zakresie zadań określonych w art. 4
+ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie.
+
+W przypadku kilku oferentów należy wypełnić odrębnie dla każdego oferenta.
+
+Wypełnić, jeżeli oferent posiada.
+
+W przypadku braku strony internetowej w polu można wskazać adres profilu oferenta
+w mediach społecznościowych.
+
+Wypełnić, gdy adres do korespondencji jest inny niż adres siedziby.
+
+Pole fakultatywne – oferent może uzupełnić informację o numerze rachunku bankowego na
+etapie zawarcia umowy o realizację zadania publicznego.
+
+W przypadku kilku osób upoważnionych należy podać dane wszystkich osób
+upoważnionych.
+
+Jeżeli dotyczy.
+
+Jeżeli dotyczy. W przypadku braku konieczności zapewnienia dostępności w polu należy
+podać uzasadnienie oceny dokonanej w tym zakresie.
+
+[10]
+
+Wypełnić, gdy w części I w pkt 4 oferty zaznaczono „wspieranie wykonywania zadania
+publicznego”.
+
+[11]
+
+Wypełnić, gdy oferent podjął decyzję o zastąpieniu całości lub części wkładu osobowego
+lub rzeczowego środkami finansowymi własnymi oferenta lub środkami finansowymi
+pochodzącymi z innych źródeł.
+
+[12]
+
+W polu należy wskazać wartość środków innych niż dotacja, które będą wykorzystane do
+realizacji zadania publicznego.
+
+[13]
+
+W polu należy wskazać procentowy udział kwoty dotacji w sumie wszystkich kosztów
+realizacji zadania publicznego – z dokładnością do dwóch miejsc po przecinku.
+
+[14]
+
+W polu należy wskazać procentowy udział kwoty środków innych niż dotacja w sumie
+wszystkich kosztów realizacji zadania publicznego – z dokładnością do dwóch miejsc po
+przecinku.
+
+[15]
+
+Wypełnić w przypadku oferty wspólnej.
+
+[16]
+
+W przypadku kilku oferentów każdy oferent składa oświadczenia odrębnie.
+
+[17]
+
+W przypadku oferty sporządzanej w formie dokumentu elektronicznego w rozumieniu
+przepisów ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów
+realizujących zadania publiczne ofertę należy opatrzyć kwalifikowanym podpisem
+elektronicznym, podpisem zaufanym albo podpisem osobistym.
+
+[18]
+
+W przypadku kilku oferentów odpis pełnomocnictwa załącza każdy z nich.
+
+Dziennik Ustaw
+
+Poz. 1674
+
+Załącznik nr 2
+
+WZÓR
+
+Załącznik nr 2
+
+WZÓR
+
+UPROSZCZONE SPRAWOZDANIE Z REALIZACJI ZADANIA PUBLICZNEGO
+UPROSZCZONE SPRAWOZDANIE Z REALIZACJI ZADANIA PUBLICZNEGO
+
+POUCZENIE co do sposobu wypełniania sprawozdania:
+
+Sprawozdanie należy wypełnić wyłącznie w białych pustych polach zgodnie z instrukcjami
+umieszczonymi przy poszczególnych polach lub w objaśnieniach.
+
+Sprawozdanie należy wypełnić zgodnie ze stanem faktycznym na dzień jego złożenia.
+
+Do sprawozdania nie załącza się załączników innych niż załączniki wskazane we wzorze
+uproszczonego sprawozdania z realizacji zadania publicznego.
+
+Sprawozdanie częściowe z wykonania zadania publicznego składa się w terminie
+przewidzianym w umowie, a sprawozdanie końcowe z wykonania zadania publicznego
+w terminie 30 dni od dnia zakończenia realizacji zadania publicznego zgodnie z art. 18
+ust. 1 ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego
+i o wolontariacie.
+
+Sprawozdanie składa się osobiście albo przesyła:
+1) na adres do doręczeń elektronicznych zlecającego w rozumieniu przepisów ustawy
+z dnia 18 listopada 2020 r. o doręczeniach elektronicznych (e-Doręczenia) albo
+2) w formie dokumentu elektronicznego w rozumieniu przepisów ustawy z dnia
+17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania
+publiczne, albo
+3) przesyłką poleconą na adres zlecającego nadaną w placówce pocztowej operatora
+wyznaczonego w rozumieniu przepisów ustawy z dnia 23 listopada 2012 r. – Prawo
+pocztowe.
+
+Podstawowe informacje dotyczące sprawozdania
+
+1. Organ administracji publicznej,
+do którego jest składane
+sprawozdanie
+2. Nazwa realizującego[1]
+3. Numer umowy
+4. Data zawarcia umowy
+
+Dziennik Ustaw
+
+– 10 –
+
+Poz. 1674
+
+Opis wykonania zadania publicznego
+
+1. Tytuł zadania publicznego
+
+2. Termin wykonania zadania
+publicznego
+
+data
+rozpoczęcia
+
+data
+zakończenia
+
+3. Opis wykonanego zadania publicznego
+3.1. Osiągnięty cel realizacji zadania
+
+3.2. Miejsce realizacji zadania
+
+3.3. Skrócony opis działań zrealizowanych w ramach zadania
+
+3.4. Grupa odbiorców zadania i liczba odbiorców zadania[2]
+
+3.5. Zakres działań zrealizowanych w ramach zadania przez podmiot niebędący stroną umowy[2]
+
+4. Opis osiągniętych rezultatów wykonanego zadania publicznego
+
+Nazwa rezultatu
+
+Planowany poziom
+osiągnięcia
+rezultatu
+(zgodnie z umową)
+
+Rzeczywisty poziom
+osiągnięcia
+rezultatu
+
+Sposób
+monitorowania
+i oceny poziomu
+osiągnięcia
+rezultatu
+
+Dziennik Ustaw
+
+– 11 –
+
+Poz. 1674
+
+5. Informacja o sposobie zapewnienia dostępności wykonanego zadania publicznego dla osób
+ze szczególnymi potrzebami, o których mowa w ustawie z dnia 19 lipca 2019 r.
+o zapewnianiu dostępności osobom ze szczególnymi potrzebami[2]
+W polu należy opisać sposób zapewnienia dostępności w ramach wykonanego zadania
+publicznego.
+
+III.
+
+Sprawozdanie z wykonania wydatków
+Zestawienie wydatków wykonanego zadania publicznego[3], [4]
+
+Rodzaj
+wydatku
+
+Wydatek 1
+
+Wydatek 2
+
+Suma wszystkich
+wydatków realizacji
+zadania
+
+Koszty zgodnie z umową
+
+Faktycznie poniesione wydatki
+
+(w zł)
+
+(w zł)
+
+wartość
+ogółem
+
+z dotacji
+
+udział
+(%)[6]
+
+z innych
+źródeł[2], [5]
+
+wartość
+ogółem
+
+z dotacji
+
+udział
+
+udział
+
+(%)[7]
+
+(%)[6]
+
+z innych
+źródeł[2], [5]
+
+udział
+(%)[7]
+
+Wkład osobowy i/lub wkład rzeczowy i/lub środki finansowe własne lub środki finansowe
+pochodzące z innych źródeł wykorzystane do realizacji zadania zgodnie z umową
+
+Inne informacje, które mogą mieć znaczenie dla oceny realizacji zadania publicznego,
+w szczególności wydatkowania środków w związku z wykonanym zadaniem publicznym[2]
+W polu można wskazać informacje, które według realizującego mają znaczenie dla oceny
+realizacji zadania publicznego, inne niż wskazane w pozostałych częściach sprawozdania,
+w szczególności informacje o odstępstwach od zakładanych rezultatów i szacunkowej kalkulacji
+kosztów realizacji zadania publicznego określonych w ofercie realizacji zadania publicznego
+oraz o świadczeniach pieniężnych pobranych od odbiorców zadania publicznego w związku
+z jego realizacją.
+
+Dziennik Ustaw
+
+– 12 –
+
+Poz. 1674
+
+Oświadczenia[8]
+
+Oświadczam, że:
+1) zadanie publiczne zostało zrealizowane wyłącznie w zakresie statutowej działalności
+pożytku publicznego prowadzonej przez realizującego;
+2) wszystkie informacje podane w niniejszym sprawozdaniu są zgodne ze stanem prawnym
+i faktycznym aktualnym na dzień złożenia sprawozdania.
+…………………………………………………………………………
+(data, imię i nazwisko oraz podpis osoby upoważnionej do składania
+oświadczeń woli w imieniu realizującego)[9]
+
+Załączniki[2]
+
+odpis pełnomocnictwa do reprezentowania realizującego[10], [11]
+
+Objaśnienia
+
+W przypadku zadania publicznego zrealizowanego na podstawie oferty wspólnej należy
+podać nazwy wszystkich realizujących.
+
+Jeżeli dotyczy.
+
+W przypadku zadania publicznego zrealizowanego na podstawie oferty wspólnej należy
+wypełnić tabelę odrębnie dla każdego realizującego.
+
+Pozycje wykazane w tabeli jako wydatek powinny odpowiadać określonym kosztom
+wykazanym w ofercie realizacji zadania publicznego w ostatecznym końcowym brzmieniu
+albo w zaktualizowanej szacunkowej kalkulacji kosztów realizacji zadania publicznego
+(jeżeli dotyczy), stanowiących załącznik do umowy o realizację zadania publicznego.
+
+W polu należy wskazać wartość środków innych niż dotacja, które zostały wykorzystane
+w ramach realizacji zadania publicznego.
+
+W polu należy wskazać procentowy udział kwoty dotacji w sumie wszystkich wydatków
+realizacji zadania publicznego – z dokładnością do dwóch miejsc po przecinku.
+
+W polu należy wskazać procentowy udział kwoty środków innych niż dotacja w sumie
+wszystkich wydatków realizacji zadania publicznego – z dokładnością do dwóch miejsc po
+przecinku.
+
+W przypadku zadania publicznego zrealizowanego na podstawie oferty wspólnej każdy
+z realizujących składa oświadczenia odrębnie.
+
+W przypadku sprawozdania sporządzanego w formie dokumentu elektronicznego
+w rozumieniu przepisów ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności
+podmiotów realizujących zadania publiczne sprawozdanie należy opatrzyć
+kwalifikowanym podpisem elektronicznym, podpisem zaufanym albo podpisem
+osobistym.
+
+[10]
+
+W przypadku załączenia odpisu pełnomocnictwa należy postawić znak „x” w polu wyboru.
+
+[11]
+
+W przypadku kilku realizujących odpis pełnomocnictwa załącza każdy z nich.

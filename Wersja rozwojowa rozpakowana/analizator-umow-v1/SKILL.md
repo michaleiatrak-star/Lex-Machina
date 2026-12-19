@@ -1,6 +1,6 @@
 ---
 name: analizator-umow-v1
-version: "1.64"
+version: "1.65"
 type: executive-umowy
 status: production
 description: "Analiza, redakcja, negocjacje i generowanie umów oraz dokumentów korporacyjnych, HR i RODO: ryzyka klauzul, B2B/B2C, praca, najem, IT/SaaS, IP, founders, finansowanie i PZP."
@@ -225,6 +225,13 @@ ST-INIT: zainicjuj podzbiór REJESTRU właściwy dla wykrytego trybu:
 | Ubezpieczenia: OWU/polisy majątkowe i życiowe poza B2C (mienie firmy, OC, D&O, cargo, UFK/IBIP, grupowe) | **J10** | `view JUR:umowy-j10-ubezpieczenia` |
 | Founders' agreement, umowa spółki/statut (akt założycielski), umowa spółki z o.o., umowa spółki cywilnej, wspólnicy, wspólników, akcjonariusze, umowa wspólników (SHA), regulamin zarządu/RN/rady dyrektorów/walnego | **J20** | `view JUR:umowy-fa-founders-dokumenty-zalozycielskie` |
 | RODO: polityka prywatności, klauzule informacyjne, RCP/RCO, PBI, upoważnienia, IOD, naruszenia, archiwizacja/retencja, regulamin pracy/wynagradzania/ZFŚS/monitoringu | **J21** | `view JUR:umowy-j21-rodo-archiwizacja-regulaminy` |
+| Sprzedaż między przedsiębiorcami, dostawa towarów lub komponentów dla producenta, zastrzeżenie własności, sprzedaż na raty, prawo pierwokupu, odkup, zamiana | **J22** | `view JUR:umowy-j22-kc-umowy-nazwane` |
+| Dzierżawa, poddzierżawa, wydzierżawienie | **J22** | `view JUR:umowy-j22-kc-umowy-nazwane` |
+| Użyczenie, bezpłatne używanie | **J22** | `view JUR:umowy-j22-kc-umowy-nazwane` |
+| Komis samochodowy, przewoźnik, spedycja, spedytor, logistyka, transport towarów, przechowanie, magazyn, przedsiębiorca składowy | **J22** | `view JUR:umowy-j22-kc-umowy-nazwane` |
+| Poręczenie, poręczyciel | **J22** | `view JUR:umowy-j22-kc-umowy-nazwane` |
+| Darowizna, darczyńca, obdarowany | **J22** | `view JUR:umowy-j22-kc-umowy-nazwane` |
+| Dożywocie, dożywotnik | **J22** | `view JUR:umowy-j22-kc-umowy-nazwane` |
 | Transakcje M&A (SPA / SHA / LOI) | **MA** | `view JUR:umowy-ma-transakcje` |
 | Routing wielotypowy / niejasny | **J0** | `view JUR:umowy-j0-routing` |
 

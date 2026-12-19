@@ -1,0 +1,151 @@
+ŹRÓDŁO: Dz.U. 2015 poz. 1790 (ELI DU/2015/1790) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2015/1790/text.pdf
+SHA-256 PDF: 524dcee90efc012dd990c090231a3118ff6533dc0063acbed85a81e1621e9832
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2015/1790; wzory_urzedowe.py sprawdz --online)
+
+Dokument podpisany
+przez Marek Głuch
+
+DZIENNIK USTAW
+
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 4 listopada 2015 r.
+Poz. 1790
+
+ROZPORZĄDZENIE
+MINISTRA KULTURY I DZIEDZICTWA NARODOWEGO 1)
+
+z dnia 22 października 2015 r.
+
+w sprawie wzoru wniosku o wpis do wykazu utworów niedostępnych w obrocie handlowym
+Na podstawie art. 3511 ust. 6 ustawy z dnia 4 lutego 1994 r. o prawie autorskim i prawach pokrewnych (Dz. U. z 2006 r.
+Nr 90, poz. 631, z późn. zm.2)) zarządza się, co następuje:
+§ 1. Określa się wzór wniosku o wpis do wykazu utworów niedostępnych w obrocie handlowym, stanowiący załącznik
+do rozporządzenia.
+
+§ 2. Rozporządzenie wchodzi w życie z dniem 20 listopada 2015 r.
+
+Minister Kultury i Dziedzictwa Narodowego: M. Omilanowska
+
+Minister Kultury i Dziedzictwa Narodowego kieruje działem administracji rządowej – kultura i ochrona dziedzictwa narodowego, na
+podstawie § 1 ust. 2 rozporządzenia Prezesa Rady Ministrów z dnia 22 września 2014 r. w sprawie szczegółowego zakresu działania
+Ministra Kultury i Dziedzictwa Narodowego (Dz. U. poz. 1258).
+Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2006 r. Nr 94, poz. 658 i Nr 121, poz. 843, z 2007 r.
+Nr 99, poz. 662 i Nr 181, poz. 1293, z 2009 r. Nr 157, poz. 1241, z 2010 r. Nr 152, poz. 1016 oraz z 2015 r. poz. 932, 994 i 1639.
+
+Załącznik do rozporządzenia
+Ministra Kultury i DziedzictwaPoz. 1790
+Narodowego
+Załącznik
+Ministra
+Kultury
+z dnia do
+22rozporządzenia
+października
+2015
+r. i Dziedzictwa
+Narodowego z dnia 22 października 2015 r. (poz. 1790)
+(poz….)
+
+– 2 –
+
+WZÓR
+WZÓR
+WNIOSEK
+
+Dziennik Ustaw
+
+O WPIS DO WYKAZU UTWORÓW NIEDOSTĘPNYCH W OBROCIE
+HANDLOWYM
+………………………….
+(nazwa wnioskodawcy)
+………………………….
+(adres do korespondencji)
+
+………………………….
+
+………………………………………..
+(miejscowość i data)
+
+Minister Kultury i Dziedzictwa Narodowego
+
+Niniejszym wnoszę o wpis do wykazu utworów niedostępnych w obrocie handlowym
+
+następującego utworu:
+
+Tytuł utworu
+
+……………………………………………………………………..
+……………………………………………………………………..
+……………………………………………………………………..
+
+Autorstwo
+
+Twórcą utworu jest ………..……………………….………….
+
+……………………………………………………………………..
+Współtwórcami utworu są ………….…………………..……..
+
+……………………………………………………………………..
+……………………………………………………………………..
+Twórca występuje pod pseudonimem
+
+……………………………………………………………………..
+Twórca zachował anonimowość
+.......................................................................................................
+(właściwe zaznaczyć i uzupełnić)
+
+III.
+
+Wydawca utworu
+
+– 3 –
+
+Poz. 1790
+
+Dziennik Ustaw
+
+Imię lub nazwisko/nazwa ……………………………...….………
+
+……………………………………………………………………..
+Adres miejsca zamieszkania/siedziby (jeżeli jest znany)
+
+.……………...………..…................................................................
+……………………………………………………………………..
+
+Data pierwszej
+
+publikacji utworu na
+Polskiej
+
+Informacja o
+
+sprzeciwach i
+oświadczeniach
+
+……………………………………………………………………..
+
+terytorium Rzeczypospolitej
+
+Uprawniony zgłosił sprzeciw, o którym mowa w art. 3510 ust. 3 ustawy z dnia
+4 lutego 1994 r. o prawie autorskim i prawach pokrewnych (Dz. U. z 2006 r. Nr
+90, poz. 631, z późn. zm.)
+
+Uprawniony cofnął sprzeciw, o którym mowa powyżej
+
+Uprawniony złożył oświadczenie, o którym mowa w art. 3510 ust. 4 ustawy z
+dnia 4 lutego 1994 r. o prawie autorskim i prawach pokrewnych, wywołujące
+
+skutek od dnia …………………...……..
+
+Uprawniony cofnął oświadczenie, o którym mowa powyżej
+Uprawniony nie zgłosił sprzeciwu ani nie złożył oświadczenia,
+
+o których mowa powyżej
+
+(właściwe zaznaczyć i uzupełnić)
+
+……………………………………
+……………………………………
+(podpis wnioskodawcy/pełnomocnika)

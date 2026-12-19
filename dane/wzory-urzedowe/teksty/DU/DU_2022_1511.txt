@@ -1,0 +1,323 @@
+ŹRÓDŁO: Dz.U. 2022 poz. 1511 (ELI DU/2022/1511) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2022/1511/text.pdf
+SHA-256 PDF: 484d00f8828c20e70918317427b9f9ad8a939cc2015286de885b6f9d07e4e9a9
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2022/1511; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 19 lipca 2022 r.
+Poz. 1511
+ROZPORZĄDZENIE
+MINISTRA KLIMATU I ŚRODOWISKA 1)
+z dnia 1 lipca 2022 r.
+w sprawie wzorów zgłoszeń do Ewidencji Infrastruktury Paliw Alternatywnych
+Na podstawie art. 42 ust. 11 ustawy z dnia 11 stycznia 2018 r. o elektromobilności i paliwach alternatywnych (Dz. U.
+z 2022 r. poz. 1083 i 1260) zarządza się, co następuje:
+§ 1. Określa się wzór zgłoszenia do Ewidencji Infrastruktury Paliw Alternatywnych dokonywanego przez operatora:
+
+ogólnodostępnej stacji ładowania, stanowiący załącznik nr 1 do rozporządzenia;
+
+stacji gazu ziemnego, stanowiący załącznik nr 2 do rozporządzenia;
+
+stacji wodoru świadczącego usługę tankowania wodoru, stanowiący załącznik nr 3 do rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.2)
+Minister Klimatu i Środowiska: A. Moskwa
+
+Minister Klimatu i Środowiska kieruje działem administracji rządowej – energia, na podstawie § 1 ust. 2 pkt 1 rozporządzenia
+Prezesa Rady Ministrów z dnia 27 października 2021 r. w sprawie szczegółowego zakresu działania Ministra Klimatu i Środowiska
+(Dz. U. poz. 1949).
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Energii z dnia 10 grudnia 2018 r. w sprawie wzorów zgłoszeń
+dokonywanych do Ewidencji Infrastruktury Paliw Alternatywnych przez operatora ogólnodostępnej stacji ładowania oraz operatora
+stacji gazu ziemnego (Dz. U. poz. 2514), które traci moc z dniem wejścia w życie niniejszego rozporządzenia zgodnie z art. 37 ust. 2
+ustawy z dnia 2 grudnia 2021 r. o zmianie ustawy o elektromobilności i paliwach alternatywnych oraz niektórych innych ustaw
+(Dz. U. poz. 2269).
+
+Dziennik Ustaw
+
+Załączniki do rozporządzenia
+Ministra Klimatu i Środowiska z
+dnia 1 lipca 2022 r. (poz. …) Poz. 1511
+Załączniki do rozporządzenia Ministra Klimatu
+Załącznik
+1r. (poz. 1511)
+i Środowiska
+z dnia 1 lipcanr
+2022
+
+Załącznik nr 1
+
+WWZÓR
+Z G Ł O S Z E N I E D O E W I D E N C J I I N F R A S T R U K T U RY PA L I W
+A LT E R N AT Y W N Y C H
+D O K O N Y WA N E P R Z E Z O P E R AT O R A O G Ó L N O D O S T Ę P N E J
+S TA C J I Ł A D O WA N I A
+Podstawa prawna: art. 42 ust. 5 ustawy z dnia 11 stycznia 2018 r. o elektromobilności
+i paliwach alternatywnych.
+Zgłaszający: operator ogólnodostępnej stacji ładowania.
+Termin złożenia zgłoszenia: najpóźniej w dniu złożenia wniosku o przeprowadzenie
+badania technicznego, o którym mowa w art. 16 ust. 1 ustawy z dnia 11 stycznia 2018 r.
+o elektromobilności i paliwach alternatywnych, poprzedzającego oddanie do eksploatacji
+ogólnodostępnej stacji ładowania oraz każdorazowo w przypadku zmiany danych, a także
+zakończenia świadczenia na danej stacji usługi ładowania.
+W przypadku gdy jest zgłaszana więcej niż jedna stacja ładowania, należy załączyć
+wypełniony formularz w części II dla każdej stacji.
+Organ, do którego składa się zgłoszenie: Prezes Urzędu Dozoru Technicznego.
+CZĘŚĆ I. OZNACZENIE OPERATORA OGÓLNODOSTĘPNEJ STACJI ŁADOWANIA
+1. Firma (imię i nazwisko albo nazwa)
+2. Adres miejsca zamieszkania albo siedziby oraz dane teleadresowe
+2.1. ulica
+
+2.2. numer budynku
+
+2.3. numer lokalu
+
+2.5. kod pocztowy
+
+2.6. poczta
+
+2.7. województwo
+
+2.8. telefon
+2.9. e-mail
+
+2.4. miejscowość
+
+Dziennik Ustaw
+
+Poz. 1511
+
+3. Adres do korespondencji (w przypadku gdy jest inny niż w pkt 2)
+3.1. ulica
+
+3.2. numer budynku
+
+3.3. numer lokalu
+
+3.5. kod pocztowy
+
+3.6. poczta
+
+3.7. województwo
+
+3.4. miejscowość
+
+CZĘŚĆ II. DANE OGÓLNODOSTĘPNEJ STACJI ŁADOWANIA
+4. Rodzaj infrastruktury1)
+5. Współrzędne ogólnodostępnej stacji ładowania2)
+5.1. szerokość geograficzna
+
+5.2. długość geograficzna
+
+6. Data rozpoczęcia świadczenia usługi ładowania / wprowadzenia zmian objętych tym
+zgłoszeniem / zakończenia świadczenia na danej stacji usługi3)
+6.1. data rozpoczęcia
+
+6.2. data wprowadzenia zmian
+
+6.3. data zakończenia
+
+7. Data złożenia zgłoszenia
+8. Podpis osoby uprawnionej do złożenia zgłoszenia
+Objaśnienia:
+
+Wpisuje się, czy ogólnodostępna stacja ładowania obejmuje punkty ładowania o normalnej mocy
+czy punkty ładowania o dużej mocy, oraz podaje się liczbę punktów ładowania i typ złączy.
+
+Wpisuje się szerokość i długość geograficzną zgodnie ze standardem WGS84.
+
+Wpisuje się:
+1) planowaną datę rozpoczęcia świadczenia usługi ładowania na danej stacji – w przypadku
+pierwszego zgłoszenia;
+2) daty poszczególnych zmian objętych zgłoszeniem – w przypadku zgłoszenia dotyczącego
+wprowadzenia zmian;
+3) datę zakończenia świadczenia usługi ładowania na danej stacji – w przypadku zgłoszenia
+dotyczącego zakończenia świadczenia usługi.
+
+Dziennik Ustaw
+
+Poz. 1511
+Załącznik nr 2
+Załącznik
+nr 2
+
+WWZÓR
+Z G Ł O S Z E N I E D O E W I D E N C J I I N F R A S T R U K T U RY PA L I W
+A LT E R N AT Y W N Y C H
+D O K O N Y WA N E P R Z E Z O P E R AT O R A S T A C J I G A Z U
+ZIEMNEGO
+Podstawa prawna: art. 42 ust. 5 ustawy z dnia 11 stycznia 2018 r. o elektromobilności
+i paliwach alternatywnych.
+Zgłaszający: operator stacji gazu ziemnego.
+Termin złożenia zgłoszenia: najpóźniej w dniu złożenia wniosku o przeprowadzenie
+badania technicznego, o którym mowa w art. 27 ust. 1 ustawy z dnia 11 stycznia 2018 r.
+o elektromobilności i paliwach alternatywnych, poprzedzającego oddanie do eksploatacji
+stacji gazu ziemnego oraz każdorazowo w przypadku zmiany danych, a także zakończenia
+świadczenia na danej stacji usługi tankowania gazu ziemnego.
+W przypadku gdy jest zgłaszana więcej niż jedna stacja gazu ziemnego, należy załączyć
+wypełniony formularz w części II dla każdej stacji.
+Organ, do którego składa się zgłoszenie: Prezes Urzędu Dozoru Technicznego.
+CZĘŚĆ I. OZNACZENIE OPERATORA STACJI GAZU ZIEMNEGO
+1. Firma (imię i nazwisko albo nazwa)
+2. Adres miejsca zamieszkania albo siedziby oraz dane teleadresowe
+2.1. ulica
+
+2.2. numer budynku
+
+2.5. kod pocztowy 2.6. poczta
+
+2.3. numer lokalu
+
+2.4. miejscowość
+
+2.7. województwo
+
+2.8. telefon
+2.9. e-mail
+3. Adres do korespondencji (w przypadku gdy jest inny niż w pkt 2)
+3.1. ulica
+
+3.2. numer budynku
+
+3.5. kod pocztowy 3.6. poczta
+
+3.3. numer lokalu
+3.7. województwo
+
+3.4. miejscowość
+
+Dziennik Ustaw
+
+Poz. 1511
+
+CZĘŚĆ II. DANE STACJI GAZU ZIEMNEGO
+4. Rodzaj obsługiwanej infrastruktury1)
+5. Współrzędne stacji sprężonego gazu ziemnego (CNG)2)
+5.1. szerokość geograficzna
+
+5.2. długość geograficzna
+
+6. Współrzędne stacji skroplonego gazu ziemnego (LNG)2)
+6.1. szerokość geograficzna
+
+6.2. długość geograficzna
+
+7. Data rozpoczęcia świadczenia usługi tankowania / wprowadzenia zmian objętych tym
+zgłoszeniem / zakończenia świadczenia na danej stacji usługi3)
+7.1. data rozpoczęcia
+
+7.2. data wprowadzenia zmian
+
+7.3. data zakończenia
+
+8. Data złożenia zgłoszenia
+9. Podpis osoby uprawnionej do złożenia zgłoszenia
+Objaśnienia:
+
+Wpisuje się typ gazu (CNG, LNG lub obydwa), liczbę punktów tankowania (w przypadku obydwu
+typów gazów należy podać tę liczbę dla każdego osobno).
+
+Wpisuje się współrzędne stacji gazu ziemnego zgodnie ze standardem WGS84.
+
+Wpisuje się:
+1) planowaną datę rozpoczęcia świadczenia usługi tankowania gazu ziemnego na danej stacji –
+w przypadku pierwszego zgłoszenia;
+2) daty poszczególnych zmian objętych zgłoszeniem – w przypadku zgłoszenia dotyczącego
+wprowadzenia zmian;
+3) datę zakończenia świadczenia usługi tankowania gazu ziemnego na danej stacji – w przypadku
+zgłoszenia dotyczącego zakończenia świadczenia usługi.
+
+Dziennik Ustaw
+
+Poz. 1511
+
+Załącznik nr 3
+
+Załącznik nr 3
+
+WWZÓR
+Z G Ł O S Z E N I E D O E W I D E N C J I I N F R A S T R U K T U RY PA L I W
+A LT E R N AT Y W N Y C H
+D O K O N Y WA N E P R Z E Z O P E R AT O R A S T A C J I W O D O R U
+Ś W I A D C Z Ą C E G O U S Ł U G Ę TA N K O WA N I A W O D O R U
+Podstawa prawna: art. 42 ust. 5 ustawy z dnia 11 stycznia 2018 r. o elektromobilności
+i paliwach alternatywnych.
+Zgłaszający: operator stacji wodoru świadczący usługę tankowania wodoru.
+Termin złożenia zgłoszenia: najpóźniej w dniu złożenia wniosku o przeprowadzenie
+badania technicznego, o którym mowa w art. 29c ust. 1 ustawy z dnia 11 stycznia 2018 r.
+o elektromobilności i paliwach alternatywnych, poprzedzającego oddanie do eksploatacji
+stacji wodoru oraz każdorazowo w przypadku zmiany tych danych, a także zakończenia
+świadczenia na danej stacji usługi tankowania wodoru.
+W przypadku gdy jest zgłaszana więcej niż jedna stacja wodoru, należy załączyć
+wypełniony formularz w części II dla każdej stacji.
+Organ, do którego składa się zgłoszenie: Prezes Urzędu Dozoru Technicznego.
+CZĘŚĆ I. OZNACZENIE OPERATORA STACJI WODORU ŚWIADCZĄCEGO
+USŁUGĘ TANKOWANIA WODORU
+1. Firma (imię i nazwisko albo nazwa)
+2. Adres miejsca zamieszkania albo siedziby oraz dane teleadresowe
+2.1. ulica
+
+2.2. numer budynku
+
+2.3. numer lokalu
+
+2.5. kod pocztowy
+
+2.6. poczta
+
+2.7. województwo
+
+2.4. miejscowość
+
+2.8. telefon
+2.9. e-mail
+3. Adres do korespondencji (w przypadku gdy jest inny niż w pkt 2)
+3.1. ulica
+
+3.2. numer budynku
+
+3.3. numer lokalu
+
+3.5. kod pocztowy
+
+3.6. poczta
+
+3.7. województwo
+
+3.4. miejscowość
+
+Dziennik Ustaw
+
+Poz. 1511
+
+CZĘŚĆ II. DANE STACJI WODORU
+4. Rodzaj infrastruktury1)
+5. Współrzędne stacji wodoru2)
+5.1. szerokość geograficzna
+
+5.2. długość geograficzna
+
+6. Data rozpoczęcia świadczenia usługi tankowania / wprowadzenia zmian objętych tym
+zgłoszeniem / zakończenia świadczenia na danej stacji usługi3)
+6.1. data rozpoczęcia
+
+6.2. data wprowadzenia zmian
+
+6.3. data zakończenia
+
+7. Data złożenia zgłoszenia
+8. Podpis osoby uprawnionej do złożenia zgłoszenia
+Objaśnienia:
+
+Wpisuje się liczbę punktów tankowania oraz wartość ciśnienia, jakie stacja wodoru generuje na
+wyjściu dystrybutora do tankowania.
+
+Wpisuje się szerokość i długość geograficzną zgodnie ze standardem WGS84.
+
+Wpisuje się:
+1) planowaną datę rozpoczęcia świadczenia usługi tankowania wodoru na danej stacji –
+w przypadku pierwszego zgłoszenia;
+2) daty poszczególnych zmian objętych zgłoszeniem – w przypadku zgłoszenia dotyczącego
+wprowadzenia zmian;
+3) datę zakończenia świadczenia usługi tankowania wodoru na danej stacji – w przypadku
+zgłoszenia dotyczącego zakończenia świadczenia usługi.

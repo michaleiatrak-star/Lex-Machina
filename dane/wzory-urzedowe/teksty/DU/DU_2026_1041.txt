@@ -1,0 +1,598 @@
+ŹRÓDŁO: Dz.U. 2026 poz. 1041 (ELI DU/2026/1041) - zmiana; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2026/1041/text.pdf
+SHA-256 PDF: db62900f53e805716fa68824b5abf857b75add2b8f0c16038f123e11995a27d0
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2026/1041; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 4 sierpnia 2026 r.
+Poz. 1041
+ROZPORZĄDZENIE
+MINISTRA ROLNICTWA I ROZWOJU WSI 1)
+z dnia 29 lipca 2026 r.
+zmieniające rozporządzenie w sprawie metod pobierania i okresu przechowywania prób materiału siewnego,
+oceny tego materiału, wzoru protokołu pobierania prób materiału siewnego oraz sporządzania dokumentacji
+dotyczącej oceny tego materiału
+Na podstawie art. 51 ustawy z dnia 9 listopada 2012 r. o nasiennictwie (Dz. U. z 2021 r. poz. 129 oraz z 2025 r. poz. 1709)
+zarządza się, co następuje:
+§ 1. W rozporządzeniu Ministra Rolnictwa i Rozwoju Wsi z dnia 20 listopada 2014 r. w sprawie metod pobierania
+i okresu przechowywania prób materiału siewnego, oceny tego materiału, wzoru protokołu pobierania prób materiału siewnego oraz sporządzania dokumentacji dotyczącej oceny tego materiału (Dz. U. poz. 1795, z 2020 r. poz. 1702, z 2022 r. poz. 798
+oraz z 2023 r. poz. 688) wprowadza się następujące zmiany:
+
+w § 15:
+
+w ust. 1 skreśla się wyrazy „ , następnie wycina się z nich i wysadza oczka”,
+
+uchyla się ust. 2,
+
+ust. 3 otrzymuje brzmienie:
+„3. Jeżeli do oceny weryfikacyjnej dostarczono do laboratorium próbę bulw sadzeniaków ziemniaka, której
+stan uniemożliwia pobranie materiału do badań, pobiera się nową próbę bulw sadzeniaków ziemniaka.”;
+
+§ 17 otrzymuje brzmienie:
+„§ 17. Aby dokonać oceny weryfikacyjnej sadzeniaków ziemniaka na materiale pobranym z bulw sadzeniaków
+ziemniaka, przeprowadza się test molekularny multiplex Real-time RT-PCR.”;
+
+załącznik nr 6 do rozporządzenia otrzymuje brzmienie określone w załączniku nr 1 do niniejszego rozporządzenia;
+
+w załączniku nr 8 do rozporządzenia część II otrzymuje brzmienie określone w załączniku nr 2 do niniejszego rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie z dniem 1 lutego 2027 r.
+Minister Rolnictwa i Rozwoju Wsi: wz. M. Gromadzka
+
+Minister Rolnictwa i Rozwoju Wsi kieruje działem administracji rządowej – rolnictwo, na podstawie § 1 ust. 2 pkt 1 rozporządzenia
+Prezesa Rady Ministrów z dnia 25 lipca 2025 r. w sprawie szczegółowego zakresu działania Ministra Rolnictwa i Rozwoju Wsi
+(Dz. U. poz. 1000).
+
+Dziennik Ustaw
+
+Załączniki do rozporządzenia
+Ministra Rolnictwa i Rozwoju Wsi
+z dnia 29 lipca 2026 r. (Dz. U. Poz. 1041
+poz. …)
+Załączniki do rozporządzenia Ministra Rolnictwa i Rozwoju
+Wsi z dnia 29 lipca 2026 r. (Dz.
+U. poz. 1041)
+Załącznik
+nr 1
+
+Załącznik nr 1
+
+SZCZEGÓŁOWY OPIS METODY OCENY WERYFIKACYJNEJ SADZENIAKÓW
+SZCZEGÓŁOWY OPIS METODY OCENY WERYFIKACYJNEJ SADZENIAKÓW ZIEMNIAKA
+ZIEMNIAKA
+1. Test molekularny multiplex Real-time RT-PCR, zwany dalej „testem molekularnym”,
+stosuje się do diagnostyki wirusów mogących spowodować znaczną obniżkę plonów, w tym
+do wirusa:
+
+liściozwoju ziemniaka (PLRV);
+
+A ziemniaka (PVA);
+
+M ziemniaka (PVM);
+
+S ziemniaka (PVS);
+
+X ziemniaka (PVX);
+
+Y ziemniaka (PVY).
+2. Test molekularny przeprowadza się:
+
+na próbach bulw sadzeniaków ziemniaka pobranych z plantacji nasiennej zakwalifikowanych
+w ocenie polowej;
+
+we wszystkich próbach odwoławczych oraz w próbach kontrolnych.
+3. Test molekularny dla próby bulw sadzeniaków ziemniaka o wielkości n × 240 bulw,
+
+gdzie „n” oznacza wielokrotność, wykonuje się w następujący sposób:
+
+z każdej n × 240 bulw z części przystolonowej wycina się niewielki fragment tkanki,
+zwany dalej „skrawkiem”, a następnie pobrane skrawki grupuje się w sposób losowy
+w n × 15 podpróbek pierwotnych po 16 skrawków każda;
+
+uzyskane skrawki poddaje się maceracji i procesowi rozpadu komórek roślinnych (lizie)
+w buforze ekstrakcyjnym, a powstały lizat podpróbek pierwotnych wykorzystuje się
+bezpośrednio do dalszej analizy albo łączy w podpróbki wtórne;
+
+łączenie podpróbek pierwotnych w podpróbki wtórne odbywa się przez zmieszanie
+równych objętości części lizatu uzyskanego z trzech podpróbek pierwotnych; pozostałą
+część lizatu każdej podpróbki pierwotnej zachowuje się tak, aby możliwe było
+przeprowadzenie analizy w przypadku konieczności wykonania badania z wykorzystaniem
+podpróbek pierwotnych;
+
+Dziennik Ustaw
+
+Poz. 1041
+
+w przypadku wykrycia wirusa w co najmniej jednej analizowanej podpróbce wtórnej
+podpróbki pierwotne poddaje się badaniu w kierunku wszystkich wirusów objętych
+badaniem;
+
+w przypadku niewykrycia wirusów w podpróbkach wtórnych analizę kończy się
+i wykonuje szacowanie poziomu porażenia wirusami;
+
+w przypadku przeprowadzenia analizy podpróbek pierwotnych wynik tej analizy uznaje
+się za końcowy wynik badania, a bulwy sadzeniaków ziemniaka po wycięciu skrawków
+przechowuje się co najmniej do uzyskania wyników oceny weryfikacyjnej.
+4. Pobrany materiał przechowuje się w postaci:
+
+skrawków w temperaturze poniżej –20 °C do czasu rozpoczęcia analizy;
+
+lizatu w temperaturze ok. 4 °C niedłużej niż przez 7 dni lub dłużej w temperaturze poniżej
+–20 °C.
+5. Szacowanie poziomu porażenia wirusem wykonuje się z wykorzystaniem programu
+
+statystycznego – SeedCalc8, udostępnionego przez Międzynarodowy Związek Oceny Nasion
+(International Seed Testing Association – ISTA, www.seedtest.org), przy użyciu którego
+oblicza się poziom porażenia na podstawie całkowitej liczby:
+
+przebadanych bulw sadzeniaków ziemniaka;
+
+analizowanych podpróbek (pierwotnych lub wtórnych);
+
+podpróbek (pierwotnych lub wtórnych), w których został wykryty badany wirus.
+6. Wyliczenia porażenia wirusami ogółem (w %) dokonuje się przez zsumowanie
+
+procentowych wyników analiz każdego wykrytego wirusa.
+
+Dziennik Ustaw
+
+Poz. 1041
+Załącznik nr 2
+
+Załącznik nr 2
+II. Pobieranie prób bulw sadzeniaków ziemniaka do oceny weryfikacyjnej
+1. Próba bulw sadzeniaków ziemniaka do oceny weryfikacyjnej musi być reprezentatywna
+dla całej ocenianej plantacji.
+2. Próby bulw sadzeniaków ziemniaka do oceny weryfikacyjnej pobiera się:
+1) z plantacji nasiennej o całkowicie zaschniętych lub zniszczonych częściach zielonych
+roślin przed ich wykopaniem – między 10. a 20. dniem po zabiegu niszczenia naci lub
+2) z plantacji nasiennych, kopców i przechowalni, jeżeli:
+a) próba pobrana z plantacji uległa zniszczeniu,
+
+b) właściciel partii sadzeniaków ziemniaka nie zgadza się z wynikiem oceny weryfikacyjnej
+i złożył wniosek o dokonanie ponownej oceny weryfikacyjnej.
+3. Próby bulw sadzeniaków ziemniaka do oceny weryfikacyjnej pobiera się do dostarczonych
+przez wnioskodawcę opakowań czystych i o odpowiedniej wytrzymałości.
+4. Próby bulw sadzeniaków ziemniaka z plantacji nasiennej pobiera się z uwzględnieniem
+przebiegu wegetacji i warunków pogodowych oraz:
+1) według ustalonego przez wnioskodawcę z wojewódzkim inspektorem ochrony roślin
+i nasiennictwa harmonogramu terminów wczesności poszczególnych odmian:
+a) wczesnych – niewcześniej niż 10 lipca,
+b) średniowczesnych – niewcześniej niż 1 sierpnia,
+c) późnych – niewcześniej niż 20 sierpnia;
+2) z wyznaczeniem na plantacji nasiennej miejsc, z których mają być pobrane próby
+częściowe, w taki sposób, aby otrzymana z nich próba średnia była reprezentatywna
+dla całej plantacji, z uwzględnieniem pasów brzeżnych, zagłębień i wzniesień (rys. 1).
+
+Dziennik Ustaw
+
+Poz. 1041
+
+Rys. 1
+
+5. Próbę częściową stanowi 10 bulw dla materiału pochodzącego z plantacji uznanej po ocenie
+polowej za plantację sadzeniaków ziemniaka kategorii przedbazowe, bazowe lub kwalifikowane,
+pobranych spod 10 kolejnych roślin z jednej redliny lub spod 5 kolejnych roślin z dwóch
+sąsiednich redlin.
+6. Próba średnia z plantacji do 10 ha powstaje po zmieszaniu prób częściowych i zawiera
+240 bulw po zmieszaniu 24 prób częściowych – w przypadku plantacji uznanej po ocenie
+polowej za plantację sadzeniaków ziemniaka kategorii przedbazowe, bazowe lub kwalifikowane.
+7. Dla plantacji o wielkości n × 10 ha próbę średnią stanowi odpowiednio n × 240 bulw, gdzie
+„n” oznacza wielokrotność, z wyłączeniem przypadku, gdy powierzchnia plantacji nie
+przekracza 10 ha o więcej niż 10 %, gdy pobiera się próbę średnią zgodnie z zasadą określoną
+dla plantacji o powierzchni 10 ha.
+8. Sposób pobierania prób bulw sadzeniaków ziemniaka w przechowalni ze skrzyń albo
+pojemników jest następujący:
+1) próbę średnią o wielkości określonej w ust. 6 i 7 pobiera się według schematu
+określonego w tabelach 1 i 2;
+2) jeżeli podczas pobierania próby według schematu określonego w tabelach 1 i 2 nie
+powstanie próba średnia o wymaganej liczbie bulw sadzeniaków ziemniaka, to losowo
+pobiera się z tych samych skrzyń albo pojemników kolejne bulwy sadzeniaków
+ziemniaka, jednak niewięcej niż 1 bulwę ze skrzyni albo pojemnika;
+
+Dziennik Ustaw
+
+Poz. 1041
+
+3) określoną w tabelach 1 i 2 liczbę skrzyń albo pojemników wybiera się spośród skrzyń
+albo pojemników, w których przechowuje się zbiór z ocenianej plantacji;
+4) jeżeli pobierana próba bulw sadzeniaków ziemniaka odnosi się do zbioru plantacji
+o wielkości n × 10 ha, gdzie „n” oznacza wielokrotność, to liczbę skrzyń albo
+pojemników, z których pobiera się próby częściowe, zwiększa się n-krotnie;
+5) podczas pobierania prób częściowych skrzynie albo pojemniki wybiera się losowo.
+9. Sposób pobierania prób bulw sadzeniaków ziemniaka w przechowalni z boksów jest
+następujący:
+1) próbę średnią o wielkości 240 bulw pobiera się według schematu określonego w tabeli 3;
+2) zależnie od liczby boksów, w których przechowuje się zbiór z ocenianej plantacji,
+wyznacza się losowo określoną w tabeli 3 liczbę boksów, z których będą pobierane
+próby częściowe;
+3) w wybranych boksach wyznacza się losowo punkty pobierania prób częściowych,
+których liczba jest określona w tabeli 3;
+4) w wyznaczonych miejscach, z całej głębokości boksu, pobiera się losowo bulwy
+sadzeniaków ziemniaka próby częściowej, których liczba jest określona w tabeli 3.
+10. Sposób pobierania prób bulw sadzeniaków ziemniaka z kopców i pryzm w przechowalni jest
+następujący:
+1) próbę średnią o wielkości określonej w ust. 6 i 7 pobiera się według schematu
+określonego na rys. 2;
+Rys. 2
+
+Dziennik Ustaw
+
+Poz. 1041
+
+2) kopce i pryzmy, w których przechowuje się zbiór z ocenianej plantacji, dzieli się na
+odcinki o długości 1,5 m na prostym odcinku kalenicy, z pominięciem skosów
+czołowych;
+3) po losowo wyznaczonej stronie kopca lub pryzmy u podstawy, pośrodku i w górnej
+części wyznacza się losowo miejsca, z których pobiera się próbę częściową.
+11. Próby bulw sadzeniaków ziemniaka nie pobiera się, jeżeli jej pobranie w sposób określony
+w ust. 4–10 jest niemożliwe.
+12. Sposób pobierania prób kontrolnych bulw sadzeniaków ziemniaka w obrocie jest
+następujący:
+1) dla wszystkich kategorii sadzeniaków ziemniaka pobiera się po 240 bulw;
+2) z sadzeniaków ziemniaka w opakowaniach:
+a) netto do 50 kg próbę częściową pobiera się z co piątego opakowania, jednak co
+najmniej z trzech opakowań,
+b) większych niż 50 kg, w tym typu big-bag, próbę częściową pobiera się z co
+drugiego opakowania, jednak co najmniej z dwóch opakowań;
+3) wielkość próby częściowej pobieranej z pojedynczego opakowania oblicza się na
+podstawie liczby opakowań, z których pobiera się próby.
+13. Próbę kontrolną bulw sadzeniaków ziemniaka pobiera się na wniosek nabywcy (rolnika)
+sadzeniaków ziemniaka z opakowań otwieranych w obecności kontrolującego. Wielkość
+próby kontrolnej wynosi 240 bulw sadzeniaków ziemniaka.
+
+liczba skrzyń
+albo pojemników
+
+szt.
+
+Wielkość zbioru z 1 ha
+
+15,0
+
+17,5
+
+20,0
+
+22,5
+
+25,0
+
+27,5
+
+30,0
+
+32,5
+
+35,0
+
+37,5
+
+40,0
+
+42,5
+
+45,0
+
+47,5
+
+50,0
+
+liczba bulw
+z jednej skrzyni
+albo pojemnika
+
+liczba skrzyń albo
+pojemników
+
+szt.
+
+liczba bulw
+z jednej skrzyni albo
+pojemnika
+
+szt.
+
+liczba skrzyń albo
+pojemników
+
+szt.
+
+liczba bulw
+z jednej skrzyni albo
+pojemnika
+
+szt.
+
+szt.
+
+liczba skrzyń albo
+pojemników
+
+liczba bulw
+z jednej skrzyni albo
+pojemnika
+
+szt.
+
+szt.
+
+liczba bulw
+z jednej skrzyni albo
+pojemnika
+
+szt.
+
+3,0 ha
+
+szt.
+
+liczba bulw
+z jednej skrzyni albo
+pojemnika
+
+szt.
+
+3,5 ha
+
+szt.
+
+liczba bulw
+z jednej skrzyni albo
+pojemnika
+
+szt.
+
+4,0 ha
+
+szt.
+
+liczba bulw
+z jednej skrzyni albo
+pojemnika
+
+szt.
+
+4,5 ha
+
+szt.
+
+liczba bulw
+z jednej skrzyni albo
+pojemnika
+
+szt.
+
+5,0 ha
+
+szt.
+
+szt.
+
+Dziennik Ustaw
+
+szt.
+
+liczba skrzyń albo
+pojemników
+
+2,5 ha
+liczba skrzyń albo
+pojemników
+
+2,0 ha
+liczba skrzyń albo
+pojemników
+
+1,5 ha
+liczba skrzyń albo
+pojemników
+
+1,0 ha
+liczba skrzyń albo
+pojemników
+
+0,5 ha
+liczba skrzyń albo
+pojemników
+
+Wielkość ocenianej plantacji
+
+liczba bulw
+z jednej skrzyni albo
+pojemnika
+
+Tabela 1
+Schemat obliczania liczby bulw sadzeniaków ziemniaka (próba częściowa), które pobiera się z jednej skrzyni albo pojemnika o masie netto
+0,9 tony, 1,2 tony oraz 1,5 tony dla kategorii przedbazowe – unijna klasa PBTC i PB, dla kategorii bazowe – unijna klasa S, SE i E
+i dla kategorii kwalifikowane – unijna klasa A oraz B
+
+Poz. 1041
+
+liczba skrzyń
+albo pojemników
+
+szt.
+
+Wielkość zbioru z 1 ha
+
+15,0
+
+17,5
+
+20,0
+
+22,5
+
+25,0
+
+27,5
+
+30,0
+
+32,5
+
+35,0
+
+37,5
+
+40,0
+
+42,5
+
+45,0
+
+47,5
+
+50,0
+
+liczba bulw
+z jednej skrzyni
+albo pojemnika
+
+liczba skrzyń albo
+pojemników
+
+szt.
+
+liczba bulw
+z jednej skrzyni albo
+pojemnika
+
+szt.
+
+liczba skrzyń albo
+pojemników
+
+szt.
+
+liczba bulw
+z jednej skrzyni albo
+pojemnika
+
+szt.
+
+szt.
+
+liczba skrzyń albo
+pojemników
+
+liczba bulw
+z jednej skrzyni albo
+pojemnika
+
+szt.
+
+szt.
+
+liczba bulw
+z jednej skrzyni albo
+pojemnika
+
+szt.
+
+szt.
+
+szt.
+
+3,5 ha
+
+szt.
+
+liczba bulw
+z jednej skrzyni albo
+pojemnika
+
+szt.
+
+4,0 ha
+
+szt.
+
+liczba bulw
+z jednej skrzyni albo
+pojemnika
+
+szt.
+
+4,5 ha
+
+szt.
+
+liczba bulw
+z jednej skrzyni albo
+pojemnika
+
+szt.
+
+5,0 ha
+
+szt.
+
+szt.
+
+Dziennik Ustaw
+
+szt.
+
+liczba skrzyń albo
+pojemników
+
+3,0 ha
+liczba bulw
+z jednej skrzyni albo
+pojemnika
+
+Wielkość ocenianej plantacji
+
+liczba skrzyń albo
+pojemników
+
+2,5 ha
+liczba skrzyń albo
+pojemników
+
+2,0 ha
+liczba skrzyń albo
+pojemników
+
+1,5 ha
+liczba skrzyń albo
+pojemników
+
+1,0 ha
+liczba skrzyń albo
+pojemników
+
+0,5 ha
+
+liczba bulw
+z jednej skrzyni albo
+pojemnika
+
+Tabela 2
+Schemat obliczania liczby bulw sadzeniaków ziemniaka (próba częściowa), które pobiera się z jednej skrzyni albo pojemnika o masie netto
+3 ton dla kategorii przedbazowe – unijna klasa PBTC i PB, dla kategorii bazowe – unijna klasa S, SE i E i dla kategorii kwalifikowane –
+unijna klasa A oraz B
+
+Poz. 1041
+
+Liczba boksów, z których pobiera
+się próby częściowe
+Liczba punktów pobierania prób
+częściowych z jednego boksu
+Liczba bulw w próbie częściowej
+
+Liczba boksów, w których przechowuje się zbiór z ocenianej plantacji
+
+powyżej
+
+Schemat obliczania liczby punktów pobierania bulw sadzeniaków ziemniaka (próba częściowa) i liczby tych bulw w próbie częściowej, które
+pobiera się z materiału przechowywanego w boksach o powierzchni 20–30 m2 i wysokości 1–3 m.
+
+Tabela 3
+
+Dziennik Ustaw
+– 10 –
+Poz. 1041

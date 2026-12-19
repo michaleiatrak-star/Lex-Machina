@@ -1,0 +1,384 @@
+ŹRÓDŁO: Dz.U. 2017 poz. 821 (ELI DU/2017/821) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2017/821/text.pdf
+SHA-256 PDF: 253f90f38ee9b7cf5e3c058643c9c8088251774259d23a4aae30ccfa041452bb
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2017/821; wzory_urzedowe.py sprawdz --online)
+
+Krzysztof Madej
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 21 kwietnia 2017 r.
+Poz. 821
+ROZPORZĄDZENIE
+MINISTRA ROZWOJU I FINANSÓW 1)
+z dnia 12 kwietnia 2017 r.
+w sprawie wzorów treści gwarancji bankowych i ubezpieczeniowych, poręczenia oraz upoważnienia
+do wyłącznego dysponowania lokatą, składanych jako zabezpieczenie majątkowe w związku z udzielaniem
+koncesji na wytwarzanie paliw ciekłych oraz koncesji na obrót paliwami ciekłymi z zagranicą
+Na podstawie art. 38g ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne (Dz. U. z 2017 r. poz. 220 i 791) zarządza się, co następuje:
+§ 1. Określa się wzór treści:
+
+gwarancji bankowej i ubezpieczeniowej, stanowiący załącznik nr 1 do rozporządzenia;
+
+poręczenia banku, stanowiący załącznik nr 2 do rozporządzenia;
+
+upoważnienia do wyłącznego dysponowania środkami pieniężnymi zgromadzonymi na rachunku lokaty terminowej,
+stanowiący załącznik nr 3 do rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.
+Minister Rozwoju i Finansów: wz. W. Janczyk
+
+Minister Rozwoju i Finansów kieruje działem administracji rządowej – finanse publiczne, na podstawie § 1 ust. 2 pkt 2 rozporządzenia Prezesa Rady Ministrów z dnia 30 września 2016 r. w sprawie szczegółowego zakresu działania Ministra Rozwoju i Finansów
+(Dz. U. poz. 1595).
+
+Dziennik Ustaw
+
+Poz. 821
+Załączniki do
+rozporządzenia
+Ministra
+Rozwoju
+Załączniki
+do rozporządzenia
+Ministra
+Rozwoju
+dnia 12 kwietnia
+r. (poz. 821)
+i Finansów zi Finansów
+dnia 12 zkwietnia
+2017 r.2017
+(poz.)
+Załącznik nr 1
+
+Załącznik nr 1
+
+WZÓR
+WZÓR
+
+GWARANCJA BANKOWA/UBEZPIECZENIOWA1)
+nr …………
+udzielona w dniu ………… w …………………...
+
+Gwarant: ………………………………………………… z siedzibą w …………………….,
+przy ul. …………………………., ….. - …… ……………….., wpisany do rejestru
+przedsiębiorców w Sądzie Rejonowym w …………………………………………………..
+Wydział Gospodarczy Krajowego Rejestru Sądowego pod numerem KRS ………………..,
+NIP …………………., reprezentowany przez:
+1) ………………………………………………..… - ……………………………………….
+(imię i nazwisko osoby reprezentującej gwaranta)
+
+(tytuł reprezentacji)
+
+2) ……………………………..…………………… - ……………………………………….
+(imię i nazwisko osoby reprezentującej gwaranta)
+
+(tytuł reprezentacji)
+
+Podmiot zlecający udzielenie gwarancji, zwany dalej „Zleceniodawcą”2):
+………………………………………………………………………………………………..3)
+zamieszkały/z siedzibą1) w ………………………………………………………………….,
+przy ul. …………………………., ….. - …… ……………….., wpisany do rejestru
+przedsiębiorców w Sądzie Rejonowym w ……………………………………………..
+Wydział Gospodarczy Krajowego Rejestru Sądowego pod numerem KRS ………………..,
+NIP …………………., reprezentowany przez:
+1) …………………………………………………. numer PESEL/seria i numer dokumentu
+stwierdzającego tożsamość1) ……………………………. - ..…………………………...…...
+2) ………………………………………………… numer PESEL/seria i numer dokumentu
+stwierdzającego tożsamość1) ……………………………. - ..…………………………...…...
+
+Beneficjent Gwarancji: ……………………………… w …………………………....,
+zwany dalej „Beneficjentem”4).
+
+Niewłaściwe skreślić.
+Podmiot ubiegający się o udzielenie koncesji na wytwarzanie paliw ciekłych lub koncesji na obrót paliwami ciekłymi z zagranicą albo wykonujący
+działalność gospodarczą w zakresie wytwarzania paliw ciekłych lub obrotu paliwami ciekłymi z zagranicą na podstawie posiadanej koncesji.
+Należy podać imię, nazwisko, firmę lub nazwę przedsiębiorcy.
+Należy wpisać nazwę organu właściwego w sprawie złożenia zabezpieczenia w formie gwarancji.
+
+Dziennik Ustaw
+
+Poz. 821
+
+§ 1.
+Niniejsza gwarancja stanowi zabezpieczenie majątkowe, o którym mowa w art. 38a ust. 1 ustawy
+z dnia 10 kwietnia 1997 r. – Prawo energetyczne (Dz. U. z 2017 r. poz. 220 i 791), zwanej dalej
+„ustawą”, i jest udzielana w celu zabezpieczenia, wraz z odsetkami za zwłokę, należności
+związanych z wykonywaniem działalności gospodarczej w zakresie ………………………………
+………………………..……………………………………………………………………….....…5),
+których obowiązek zapłaty powstał lub może powstać w okresie6):
+1) od dnia rozpoczęcia wykonywania działalności we wskazanym wyżej zakresie
+do dnia ……………………..7) albo
+2) od dnia …………………. do dnia ………….8), albo
+3) prowadzenia działalności gospodarczej we wskazanym wyżej zakresie9)
+– z zastrzeżeniem art. 38d ust. 1 lub 2 ustawy.
+§ 2.
+Gwarant zobowiązuje się do zapłacenia, bezwarunkowo i nieodwołalnie, na każde wezwanie
+Beneficjenta, wraz z odsetkami za zwłokę, kwoty do maksymalnej wysokości ……………. zł
+(słownie: ………………złotych), stanowiącej sumę gwarancyjną z tytułu należności, o których
+mowa w § 1, do uiszczenia której jest zobowiązany Zleceniodawca.
+§ 3.
+Kwota wskazana w § 2 stanowi górną granicę odpowiedzialności Gwaranta (suma gwarancyjna).
+§ 4.
+Odpowiedzialność Gwaranta z tytułu niniejszej gwarancji wygasa z dniem, w którym należności,
+o których mowa w § 1, wygasną lub nie będą mogły już powstać, z zastrzeżeniem art. 38d ust. 1
+lub 2 ustawy.
+§ 5.
+1. Gwarant dokona zapłaty, na pisemne wezwanie Beneficjenta10) doręczone za potwierdzeniem
+odbioru na adres siedziby Gwaranta, w terminie 7 dni od dnia doręczenia wezwania, na rachunek
+bankowy wskazany w tym wezwaniu.
+2. Wezwanie, o którym mowa w ust. 1, powinno także zawierać oświadczenie Beneficjenta, że
+jego roszczenie o zapłatę kwoty należności, o której mowa w § 1, stało się wymagalne.
+
+Należy wpisać odpowiednio: „wytwarzania paliw ciekłych”, „obrotu paliwami ciekłymi z zagranicą”.
+Wybrać jedną z poniższych opcji. Pozostałe skreślić.
+Okres nie krótszy niż 12 miesięcy od dnia rozpoczęcia działalności gospodarczej. Datę należy wpisać w formacie (dd.miesiąc-słownie.rrrr).
+Okres nie krótszy niż 12 miesięcy. Daty należy wpisać w formacie (dd.miesiąc-słownie.rrrr).
+Gwarancja udzielona na czas nieoznaczony.
+W przypadku gdy wezwanie jest podpisane przez osobę upoważnioną przez Beneficjenta do wezwania powinna zostać załączona uwierzytelniona
+urzędowo kopia tego upoważnienia.
+
+Dziennik Ustaw
+
+Poz. 821
+
+§ 6.
+Każda płatność z niniejszej gwarancji zmniejsza odpowiedzialność Gwaranta z tytułu tej
+gwarancji, o zapłaconą kwotę.
+Do gwarancji bankowej/ubezpieczeniowej należy załączyć:
+1) kopie pełnomocnictw dla osób udzielających gwarancję, poświadczone za zgodność
+z oryginałem przez osobę uprawnioną do dokonywania tych czynności, w przypadku gdy
+Gwarant jest zastępowany przez pełnomocnika;
+2) karty wzorów podpisów osób podpisujących gwarancję (oryginały lub kopie poświadczone za
+zgodność z oryginałem przez osobę uprawnioną do dokonywania tych czynności).
+W imieniu Zleceniodawcy
+
+W imieniu Gwaranta
+
+……………………………….
+
+……………………………….
+
+Dziennik Ustaw
+
+Załącznik nr 2
+Poz. 821
+
+WZÓR
+
+Załącznik nr 2
+
+WZÓR
+
+.......................................
+(miejscowość, data)
+
+Poręczenie banku nr ……………
+
+Poręczyciel:………………………………………….. z siedzibą w……..……………..,
+przy ul. …………………………., ….. - …… ……………….., wpisany do rejestru
+przedsiębiorców w Sądzie Rejonowym w ……...……………………………..………..
+Wydział Gospodarczy Krajowego Rejestru Sądowego pod numerem KRS …………..,
+NIP …………………., reprezentowany przez:
+1) ………………………………....………..…. - ...……………………………………..
+(imię i nazwisko osoby reprezentującej poręczyciela)
+
+(tytuł reprezentacji)
+
+2) …………………………..…………………. - ...………………………...…………..,
+(imię i nazwisko osoby reprezentującej poręczyciela)
+
+zwany dalej „Bankiem”, działając na zlecenie:
+
+(tytuł reprezentacji)
+
+Podmiotu zlecającego udzielenie poręczenia bankowego, zwanego dalej
+„Zleceniodawcą”1):
+…………………………………………………………………………………………..2)
+zamieszkały/z siedzibą3) w …………………………………………………………….,
+przy ul. …………………………., ….. - …… ……………….., wpisany do rejestru
+przedsiębiorców w Sądzie Rejonowym w ……………………………………………..
+Wydział
+Gospodarczy
+Krajowego
+Rejestru
+Sądowego
+numerem
+KRS ……………….., NIP …………………., reprezentowany przez:
+1) …………………………………………….numer PESEL/seria i numer dokumentu
+stwierdzającego tożsamość3) ……………..………………. - ……………………...…...
+2) ……………………………………numer PESEL/seria i numer dokumentu
+stwierdzającego tożsamość3) ……………………………... - ……………………...…...
+
+udziela niniejszym solidarnego poręczenia za zobowiązania pieniężne Zleceniodawcy wobec
+……………………………..…….…………… w ……….…………….....……, zwanego dalej
+„Beneficjentem”4).
+Nasze poręczenie obejmuje zobowiązania pieniężne Zleceniodawcy z tytułu powstałych lub
+mogących powstać należności, o których mowa w art. 38a ust. 1 ustawy z dnia 10 kwietnia
+1997 r. − Prawo energetyczne (Dz. U. z 2017 r. poz. 220 i 791), zwanej dalej „ustawą”, i jest
+udzielane w celu zabezpieczenia należności związanych z wykonywaniem działalności
+gospodarczej w zakresie …….…………………………………………………….…………..
+
+Podmiot ubiegający się o udzielenie koncesji na wytwarzanie paliw ciekłych lub koncesji na obrót paliwami ciekłymi z zagranicą albo
+wykonujący działalność gospodarczą w zakresie wytwarzania paliw ciekłych lub obrotu paliwami ciekłymi z zagranicą na podstawie
+posiadanej koncesji.
+Należy podać imię, nazwisko, firmę lub nazwę przedsiębiorcy.
+Niewłaściwe skreślić.
+Należy wpisać nazwę organu właściwego w sprawie złożenia zabezpieczenia w formie poręczenia.
+
+Dziennik Ustaw
+
+Poz. 821
+
+……………………………..……………………………………..…5), do wysokości kwoty:
+……………………………. zł
+(słownie: …………………………………….. złotych).
+Oświadczamy, że zobowiązanie Banku wynikające z niniejszego poręczenia wykonamy
+niezwłocznie po otrzymaniu od Beneficjenta pisemnego zawiadomienia stwierdzającego, że
+Zleceniodawca nie wywiązał się ze swoich zobowiązań z tytułu powstałych należności,
+o których mowa w art. 38a ust. 1 ustawy, których obowiązek zapłaty powstał lub może
+powstać w okresie6):
+1) od dnia rozpoczęcia wykonywania działalności we wskazanym wyżej zakresie
+do dnia ……………………..7) albo
+2) od dnia …………………….. do dnia ………….8), albo
+3) prowadzenia działalności gospodarczej we wskazanym wyżej zakresie
+− z zastrzeżeniem art. 38d ust. 1 lub 2 ustawy.
+W imieniu Zleceniodawcy
+
+W imieniu Banku
+
+…………………………..
+
+……………………………
+
+Należy wpisać odpowiednio: „wytwarzania paliw ciekłych”, „obrotu paliwami ciekłymi z zagranicą”.
+Wybrać jedną z poniższych opcji. Pozostałe skreślić.
+Okres nie krótszy niż 12 miesięcy od dnia rozpoczęcia działalności gospodarczej. Datę należy wpisać w formacie (dd.miesiąc-słownie.rrrr).
+Okres nie krótszy niż 12 miesięcy. Daty należy wpisać w formacie (dd.miesiąc-słownie.rrrr).
+
+Dziennik Ustaw
+
+Poz. 821
+Załącznik nr 3
+Załącznik nr 3
+
+WZÓR
+WZÓR
+
+UPOWAŻNIENIE
+DO WYŁĄCZNEGO DYSPONOWANIA ŚRODKAMI PIENIĘŻNYMI
+ZGROMADZONYMI NA RACHUNKU LOKATY TERMINOWEJ
+Podmiot udzielający upoważnienia do dysponowania środkami pieniężnymi zgromadzonymi
+na rachunku lokaty terminowej1): …………………..…………………………………….…….
+zamieszkały/z siedzibą2) w ……………………….…………………………………………...,
+przy ul. …………………………., ….. - …… ……………….., wpisany do rejestru
+przedsiębiorców w Sądzie Rejonowym w ………………………………………….. Wydział
+Gospodarczy Krajowego Rejestru Sądowego pod numerem KRS ………………..,
+NIP …………………., reprezentowany przez:
+
+……………….........................……………… numer PESEL/seria i numer dokumentu
+
+stwierdzającego tożsamość2) ………………………..…. - …………………..……...……...…..
+
+…………..…………………................……… numer PESEL/seria i numer dokumentu
+
+stwierdzającego tożsamość2) …………………………….. - ……………………………...…...,
+zwany dalej „Przedsiębiorcą”.
+Przedsiębiorca upoważnia nieodwołalnie ……………………………..3) w …………………,
+zwanego dalej „Uprawnionym”, do wyłącznego dysponowania środkami pieniężnymi
+zgromadzonymi na rachunku lokaty terminowej nr …………...…….……………..………….,
+prowadzonym przez bank/spółdzielczą kasę oszczędnościowo-kredytową2) ……..……....……
+…………………………………………………………………………………………………..,
+(nazwa i adres siedziby oddziału banku/spółdzielczej kasy oszczędnościowo-kredytowej)
+
+do wysokości składanego zabezpieczenia majątkowego w kwocie:
+…………………………………… zł
+(słownie: …………………………………………………… złotych)
+jako
+
+zabezpieczenie
+
+powstałych
+
+mogących
+
+powstać
+
+należności
+
+związanych
+
+w wykonywaną działalnością gospodarczą w zakresie………………………………………….
+……………………………………………………………………………..4), o których mowa
+w art. 38a ust. 1 ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne (Dz. U. z 2017 r.
+
+Podmiot ubiegający się o udzielenie koncesji na obrót paliwami ciekłymi z zagranicą lub koncesji na obrót paliwami ciekłymi z zagranicą
+albo wykonujący działalność gospodarczą w zakresie wytwarzania paliw ciekłych lub obrotu paliwami ciekłymi z zagranicą na podstawie
+posiadanej koncesji.
+Niewłaściwe skreślić.
+Należy wpisać nazwę organu właściwego w sprawie złożenia zabezpieczenia w formie upoważnienia.
+Należy wpisać odpowiednio: „wytwarzania paliw ciekłych”, „obrotu paliwami ciekłymi z zagranicą”.
+
+Dziennik Ustaw
+
+Poz. 821
+
+poz. 220 i 791), zwanej dalej „ustawą”, których obowiązek zapłaty powstał lub może
+powstać w okresie5):
+1) od dnia rozpoczęcia wykonywania działalności we wskazanym wyżej zakresie
+do dnia ………………………..6) albo
+2) od dnia …………………. do dnia ………….7), albo
+3) prowadzenia działalności gospodarczej we wskazanym wyżej zakresie
+− z zastrzeżeniem art. 38d ust. 1 lub 2 ustawy.
+
+Przedsiębiorca wyraża zgodę na przelanie środków z wyżej wskazanego rachunku lokaty
+terminowej, po złożeniu przez Uprawnionego dyspozycji obciążenia tego rachunku, podaniu
+kwoty przelewu, numeru rachunku bankowego, na który należy przelać kwotę z rachunku
+lokaty terminowej oraz wskazaniu, że dotyczy zobowiązań z tytułu należności, o których
+mowa w art. 38a ust. 1 ustawy.
+Uprawniony może także złożyć oświadczenie o zwolnieniu w całości lub części blokady
+rachunku lokaty terminowej.
+Pełnomocnictwo niniejsze nie może być odwołane ani zmienione bez zgody Uprawnionego.
+Przedsiębiorca zobowiązuje się nie ustanawiać innych pełnomocników upoważnionych do
+dysponowania
+
+rachunkiem
+
+lokaty
+
+terminowej
+
+czasu
+
+wygaśnięcia
+
+niniejszego
+
+pełnomocnictwa.
+…………………………………………
+(pieczęć firmowa i podpisy osób
+upoważnionych w imieniu Przedsiębiorcy)
+
+Wypełnia bank/spółdzielcza kasa oszczędnościowo-kredytowa:
+1. Potwierdzamy otwarcie rachunku lokaty terminowej nr …………………………………
+na kwotę ………………………… zł (słownie: …………………………………. złotych).
+2. Potwierdzamy założenie blokady środków w wysokości ……………………… zł
+(słownie: …………..……………...……….. złotych) na rachunku lokaty terminowej
+nr ….……………………….............................................................................................
+
+Wybrać jedną z poniższych opcji. Pozostałe skreślić.
+Okres nie krótszy niż 12 miesięcy od dnia rozpoczęcia działalności gospodarczej. Datę należy wpisać w formacie (dd.miesiąc-słownie.rrrr).
+Okres nie krótszy niż 12 miesięcy. Daty należy wpisać w formacie (dd.miesiąc-słownie.rrrr).
+
+Dziennik Ustaw
+
+Poz. 821
+
+3. Zobowiązujemy się do niezwłocznego poinformowania Uprawnionego o każdym
+zdarzeniu mającym wpływ na wysokość środków zgromadzonych na lokacie terminowej
+nr ……………………………...………………………………………………………….…
+4. Przekazujemy poświadczone za zgodność z oryginałem przez osobę uprawnioną do tej
+czynności kopie pełnomocnictw osób działających w imieniu banku/spółdzielczej kasy
+oszczędnościowo-kredytowej.
+
+…………………………………………………………………………………….…
+(pieczęć i podpisy osób reprezentujących bank/spółdzielczą kasę oszczędnościowo-kredytową)

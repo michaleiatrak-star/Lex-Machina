@@ -1,0 +1,195 @@
+ŹRÓDŁO: Dz.U. 2012 poz. 226 (ELI DU/2012/226) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2012/226/text.pdf
+SHA-256 PDF: 0bed2907ecadb30f742c8aa78acedf19f9bf4d748f72b3f670bae103d5bcd44c
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2012/226; wzory_urzedowe.py sprawdz --online)
+
+Elektronicznie podpisany przez
+Jaroslaw Deminet
+
+DZIENNIK USTAW
+
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 29 lutego 2012 r.
+Pozycja 226
+
+ROZPORZĄDZENIE
+MINISTRA OBRONY NARODOWEJ
+z dnia 17 lutego 2012 r.
+
+w sprawie wzoru legitymacji członka Komisji Badania Wypadków Lotniczych Lotnictwa Państwowego
+oraz upoważnienia dla osób korzystających z uprawnień członka Komisji Badania Wypadków Lotniczych
+Lotnictwa Państwowego
+
+Na podstawie art. 140 ust. 2f ustawy z dnia 3 lipca 2002 r. – Prawo lotnicze (Dz. U. z 2006 r. Nr 100, poz. 696, z późn.
+zm.1)) zarządza się, co następuje:
+
+§ 1. Wzór legitymacji członka Komisji Badania Wypadków Lotniczych Lotnictwa Państwowego jest określony w załączniku nr 1 do rozporządzenia.
+§ 2. Wzór upoważnienia dla osób korzystających z uprawnień członka Komisji Badania Wypadków Lotniczych Lotnictwa Państwowego jest określony w załączniku nr 2 do rozporządzenia.
+§ 3. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.
+
+Minister Obrony Narodowej: T. Siemoniak
+
+ miany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2006 r. Nr 104, poz. 708 i 711, Nr 141, poz. 1008, Nr 170,
+poz. 1217 i Nr 249, poz. 1829, z 2007 r. Nr 50, poz. 331 i Nr 82, poz. 558, z 2008 r. Nr 97, poz. 625, Nr 144, poz. 901, Nr 177, poz. 1095,
+Nr 180, poz. 1113 i Nr 227, poz. 1505, z 2009 r. Nr 18, poz. 97 i Nr 42, poz. 340, z 2010 r. Nr 47, poz. 278 i Nr 182, poz. 1228 oraz
+z 2011 r. Nr 80, poz. 432, Nr 106, poz. 622, Nr 170, poz. 1015, Nr 171, poz. 1016 i Nr 240, poz. 1429.
+
+Podpis posiadacza/Holder’s Signature
+
+..............................................................................
+
+Imię/Name
+
+..............................................................................
+
+Nazwisko/Surname
+
+..............................................................................
+
+investigation
+
+Prosi się właściwe władze o udzielenie posiadaczowi tego dokumentu wszelkiej pomocy przy
+wykonywaniu jego obowiązków służbowych.
+The competent Authorities are requested to provide the holder of this document with all possible help.
+
+Legal basis: Art. 136 of the Aviation Act of 3 July 2002 (Journal of Laws 2006 No. 100, item 696)
+
+......................................................
+
+MINISTER OF NATIONAL DEFENCE
+
+MINISTER OBRONY NARODOWEJ
+
+Podstawa prawna art. 136 ustawy z dnia 3 lipca 2002 r. – Prawo lotnicze
+(Dz. U. z 2006 r. Nr 100, poz. 696, z późn. zm.)
+
+Warszawa, ............................... r.
+
+m. p.
+
+O p i s : Legitymacja o wymiarach 210 x 75 mm składana w połowie wzdłuż krótszego boku. Wykonana z tektury pokrytej w części zewnętrznej płótnem introligatorskim w kolorze niebieskim.
+W części wewnętrznej koloru białego napisy w kolorze czarnym w językach polskim i angielskim, drukowane różną czcionką.
+
+3,5 x 4,5 cm
+
+Zdjęcie
+
+Legitymacja nr .........................
+ID No.
+
+THE STATE AVIATION AIR ACCIDENT INVESTIGATION BOARD
+
+The holder of this document is authorized to undertake any actions as required for
+of the Republic of Poland State Aviation aircraft accidents and incidents.
+
+Posiadacz tego dokumentu jest upoważniony do podejmowania wszelkich czynności
+związanych z badaniem wypadków i incydentów lotniczych wszystkich statków
+powietrznych lotnictwa państwowego Rzeczypospolitej Polskiej.
+
+MINISTRY OF NATIONAL DEFENCE
+
+MINISTERSTWO OBRONY NARODOWEJ
+
+REPUBLIC OF POLAND
+
+RZECZPOSPOLITA POLSKA
+
+Załącznik nr 1
+
+Dziennik Ustaw
+
+KOMISJA BADANIA WYPADKÓW LOTNICZYCH
+LOTNICTWA PAŃSTWOWEGO na rok ……….
+
+WZÓR
+
+Załączniki do rozporządzenia
+Ministra Obrony Narodowej
+Załączniki do rozporządzenia Ministra Obrony Narodowej
+z dnia
+2012
+(poz.
+) r. (poz. 226)
+z dnia 17 lutego 2012
+Załącznik nr 1
+
+Poz. 226
+
+Nr /No
+
+investigation
+
+......................................................
+
+CHAIRMAN
+OF THE STATE AVIATION
+AIR ACCIDENT INVESTIGATION BOARD
+
+The competent Authorities are requested to provide the holder of this document with all possible help.
+
+Prosi się właściwe władze o udzielenie posiadaczowi tego dokumentu wszelkiej pomocy
+przy wykonywaniu jego obowiązków służbowych.
+
+Legal basis: Art. 136 of the Aviation Act of 3 July 2002 (Journal of Laws 2006 No. 100, item 696)
+
+Podstawa prawna art. 136 ustawy z dnia 3 lipca 2002 r. – Prawo lotnicze
+(Dz. U. z 2006 r. Nr 100, poz. 696, z późn. zm.)
+
+Poznań, ............................... r.
+
+m. p.
+
+PRZEWODNICZĄCY
+Komisji Badania Wypadków Lotniczych
+Lotnictwa Państwowego
+
+The holder of this document is authorized to undertake any actions as required for
+of the Republic of Poland State Aviation aircraft accidents and incidents.
+
+O p i s : Legitymacja o wymiarach 210 x 75 mm składana w połowie wzdłuż krótszego boku. Wykonana z kartonu w kolorze białym. W części wewnętrznej legitymacji napisy w kolorze
+czarnym w językach polskim i angielskim, drukowane różną czcionką.
+
+Podpis posiadacza/Holder’s Signature
+
+...........................................................................................
+
+Dowód tożsamości/ID
+
+...........................................................................................
+
+Nazwisko/Surname
+
+...........................................................................................
+
+Imię/Name
+
+THE STATE AVIATION AIR ACCIDENT INVESTIGATION BOARD
+
+KOMISJA BADANIA WYPADKÓW LOTNICZYCH
+LOTNICTWA PAŃSTWOWEGO na rok ……….
+
+Posiadacz tego dokumentu jest upoważniony do podejmowania wszelkich czynności
+związanych z badaniem wypadków i incydentów lotniczych wszystkich statków
+powietrznych lotnictwa państwowego Rzeczypospolitej Polskiej.
+
+MINISTRY OF NATIONAL DEFENCE
+
+MINISTERSTWO OBRONY NARODOWEJ
+
+Dziennik Ustaw
+
+Upoważnienie nr .........................
+Authorization No.
+
+REPUBLIC OF POLAND
+
+RZECZPOSPOLITA POLSKA
+
+Załącznik nr 2
+
+WZÓR
+
+Załącznik nr 2
+
+Poz. 226

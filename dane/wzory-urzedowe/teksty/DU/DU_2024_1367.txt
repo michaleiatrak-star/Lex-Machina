@@ -1,0 +1,2393 @@
+ŹRÓDŁO: Dz.U. 2024 poz. 1367 (ELI DU/2024/1367) - tekst jednolity; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2024/1367/text.pdf
+SHA-256 PDF: d00a267c5a5e33c1c5fe3d5db39b8acf5cddee8db64cd3f7e89de47dc1961fe5
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2024/1367; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 16 września 2024 r.
+Poz. 1367
+OBWIESZCZENIE
+MINISTRA FINANSÓW 1)
+z dnia 4 września 2024 r.
+w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Finansów, Funduszy i Polityki Regionalnej
+w sprawie wzorów formularzy zgłoszeń identyfikacyjnych i zgłoszeń aktualizacyjnych oraz zgłoszeń w zakresie
+danych uzupełniających
+1. Na podstawie art. 16 ust. 3 ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych
+aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst rozporządzenia Ministra Finansów, Funduszy i Polityki Regionalnej z dnia 19 lipca 2021 r. w sprawie wzorów formularzy zgłoszeń identyfikacyjnych i zgłoszeń aktualizacyjnych oraz zgłoszeń w zakresie danych uzupełniających (Dz. U. poz. 1404),
+z uwzględnieniem zmian wprowadzonych:
+
+rozporządzeniem Ministra Finansów z dnia 20 grudnia 2022 r. zmieniającym rozporządzenie w sprawie wzorów formularzy zgłoszeń identyfikacyjnych i zgłoszeń aktualizacyjnych oraz zgłoszeń w zakresie danych uzupełniających
+(Dz. U. poz. 2785);
+rozporządzeniem Ministra Finansów z dnia 16 maja 2023 r. zmieniającym rozporządzenie w sprawie wzorów formularzy
+zgłoszeń identyfikacyjnych i zgłoszeń aktualizacyjnych oraz zgłoszeń w zakresie danych uzupełniających (Dz. U. poz. 962).
+2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity rozporządzenia nie obejmuje:
+
+§ 2 i § 3 rozporządzenia Ministra Finansów z dnia 20 grudnia 2022 r. zmieniającego rozporządzenie w sprawie wzorów
+formularzy zgłoszeń identyfikacyjnych i zgłoszeń aktualizacyjnych oraz zgłoszeń w zakresie danych uzupełniających
+(Dz. U. poz. 2785), które stanowią:
+„§ 2. Wzór formularza:
+1)	NIP-2 określony w rozporządzeniu zmienianym w § 1, w brzmieniu dotychczasowym, może być stosowany
+przez osoby prawne lub jednostki organizacyjne niemające osobowości prawnej, będące podatnikami lub płatnikami, z wyjątkiem grup VAT,
+2)	NIP-8 określony w rozporządzeniu zmienianym w § 1, w brzmieniu dotychczasowym, może być stosowany
+– do dnia 30 czerwca 2023 r.
+§ 3. Rozporządzenie wchodzi w życie z dniem 1 stycznia 2023 r.”;
+
+§ 2 i § 3 rozporządzenia Ministra Finansów z dnia 16 maja 2023 r. zmieniającego rozporządzenie w sprawie wzorów
+formularzy zgłoszeń identyfikacyjnych i zgłoszeń aktualizacyjnych oraz zgłoszeń w zakresie danych uzupełniających
+(Dz. U. poz. 962), które stanowią:
+„§ 2. Wzór formularza NIP-2 określony w załączniku nr 1 do rozporządzenia zmienianego w § 1, w brzmieniu
+dotychczasowym, może być stosowany przez osoby prawne inne niż fundacje rodzinne lub jednostki organizacyjne
+niemające osobowości prawnej, będące podatnikami lub płatnikami, do dnia 30 września 2023 r.
+§ 3. Rozporządzenie wchodzi w życie z dniem 22 maja 2023 r.”.
+Minister Finansów: A. Domański
+
+Minister Finansów kieruje działem administracji rządowej – finanse publiczne, na podstawie § 1 ust. 2 pkt 2 rozporządzenia Prezesa
+Rady Ministrów z dnia 18 grudnia 2023 r. w sprawie szczegółowego zakresu działania Ministra Finansów (Dz. U. poz. 2710).
+
+Dziennik Ustaw
+
+Poz. 1367
+Załącznik do obwieszczenia Ministra Finansów
+z dnia 4 września 2024 r. (Dz. U. poz. 1367)
+
+ROZPORZĄDZENIE
+MINISTRA FINANSÓW, FUNDUSZY I POLITYKI REGIONALNEJ 1)
+z dnia 19 lipca 2021 r.
+w sprawie wzorów formularzy zgłoszeń identyfikacyjnych i zgłoszeń aktualizacyjnych oraz zgłoszeń w zakresie
+danych uzupełniających
+Na podstawie art. 5 ust. 5 ustawy z dnia 13 października 1995 r. o zasadach ewidencji i identyfikacji podatników i płatników (Dz. U. z 2024 r. poz. 375) zarządza się, co następuje:
+§ 1. Określa się wzory formularzy:
+
+zgłoszenia identyfikacyjnego/zgłoszenia aktualizacyjnego osoby prawnej lub jednostki organizacyjnej niemającej
+osobowości prawnej, będącej podatnikiem lub płatnikiem (NIP-2), stanowiący załącznik nr 1 do rozporządzenia;
+
+zgłoszenia identyfikacyjnego/zgłoszenia aktualizacyjnego osoby fizycznej będącej podatnikiem lub płatnikiem (NIP-7),
+stanowiący załącznik nr 2 do rozporządzenia;
+
+zgłoszenia aktualizacyjnego osoby fizycznej będącej podatnikiem (ZAP-3), stanowiący załącznik nr 3 do rozporządzenia;
+
+zgłoszenia identyfikacyjnego/zgłoszenia aktualizacyjnego w zakresie danych uzupełniających (NIP-8), stanowiący
+załącznik nr 4 do rozporządzenia.
+
+§ 2. Wzory formularzy określone w rozporządzeniu Ministra Finansów z dnia 27 grudnia 2018 r. w sprawie wzorów
+formularzy zgłoszeń identyfikacyjnych i zgłoszeń aktualizacyjnych oraz zgłoszeń w zakresie danych uzupełniających
+(Dz. U. poz. 2496) mogą być stosowane nie dłużej niż do dnia 31 grudnia 2021 r.
+§ 3. Rozporządzenie wchodzi w życie z dniem 1 września 2021 r.2)
+
+Na dzień ogłoszenia obwieszczenia w Dzienniku Ustaw Rzeczypospolitej Polskiej działem administracji rządowej – finanse publiczne
+kieruje Minister Finansów, na podstawie § 1 ust. 2 pkt 2 rozporządzenia Prezesa Rady Ministrów z dnia 18 grudnia 2023 r. w sprawie
+szczegółowego zakresu działania Ministra Finansów (Dz. U. poz. 2710).
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Finansów z dnia 27 grudnia 2018 r. w sprawie wzorów formularzy zgłoszeń identyfikacyjnych i zgłoszeń aktualizacyjnych oraz zgłoszeń w zakresie danych uzupełniających (Dz. U. poz. 2496),
+które utraciło moc z dniem wejścia w życie niniejszego rozporządzenia zgodnie z art. 13 ustawy z dnia 12 kwietnia 2019 r. o zmianie
+ustawy o podatku od towarów i usług oraz niektórych innych ustaw (Dz. U. poz. 1018, 1520 i 1751).
+
+Dziennik Ustaw
+
+Poz. 1367
+Załączniki do rozporządzenia Ministra Finansów, Funduszy i Polityki
+Regionalnej z dnia 19 lipca 2021 r. (Dz. U. z 2024 r. poz. 1367)
+
+Załączniki do rozporządzenia Ministra Finansów, Funduszy i Polityki Regionalnej z dnia 19 lipca 2021 r. (Dz. U. z 2024 r.
+poz.
+Załącznik
+nr 13)
+Załącznik nr 13)
+
+CRP KEP
+
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIAĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+1. Identyfikator podatkowy NIP1)
+
+2. Numer dokumentu
+
+3. Status
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+NIP-2
+
+ZGŁOSZENIE IDENTYFIKACYJNE / ZGŁOSZENIE AKTUALIZACYJNE1)
+OSOBY PRAWNEJ LUB JEDNOSTKI ORGANIZACYJNEJ NIEMAJĄCEJ
+OSOBOWOŚCI PRAWNEJ, BĘDĄCEJ PODATNIKIEM LUB PŁATNIKIEM
+
+Formularz przeznaczony dla osób prawnych i jednostek organizacyjnych niemających osobowości prawnej będących podatnikiem lub płatnikiem
+podatków, lub płatnikiem składek na ubezpieczenia społeczne lub ubezpieczenia zdrowotne z wyjątkiem podmiotów wpisanych do Krajowego
+Rejestru Sądowego, dla których przeznaczony jest formularz NIP-8. Formularz NIP-2 przeznaczony jest również do dokonania zgłoszenia
+identyfikacyjnego przez podmioty, którym nie nadano NIP, wpisane do KRS przed grudniem 2014 r.
+Ustawa z dnia 13 października 1995 r. o zasadach ewidencji i identyfikacji podatników i płatników (Dz. U. z 2024 r.
+Podstawa prawna:
+poz. 375), zwana dalej „ustawą”.
+Zgodnie z art. 6, 7 i 9 ustawy.
+Termin składania:
+Miejsce składania:
+Zgłoszenie składa się do naczelnika urzędu skarbowego właściwego w rozumieniu art. 4 ustawy.
+
+A. CEL I MIEJSCE ZŁOŻENIA ZGŁOSZENIA
+
+W poz. 4 zaznaczyć właściwy kwadrat: kwadrat nr 1 - gdy formularz jest składany jako zgłoszenie identyfikacyjne w celu nadania NIP, kwadrat nr 2 - gdy formularz jest
+składany jako zgłoszenie aktualizacyjne (w przypadku zmiany danych objętych zgłoszeniem, tzn. zmiany danych składającego lub zmiany naczelnika urzędu skarbowego
+właściwego w sprawach ewidencji, lub zaistnienia nowych okoliczności). W zgłoszeniu aktualizacyjnym wystarczy wypełnić części: A, B.1., B.5., E, F oraz inne, gdy
+nastąpiła zmiana danych. Zgłoszenie należy wypełnić w sposób kompletny, wszystkie nazwy podać w dokładnym brzmieniu.
+4. Przeznaczenie formularza (zaznaczyć właściwy kwadrat):
+
+1. zgłoszenie identyfikacyjne
+5. Naczelnik urzędu skarbowego, do którego jest adresowane zgłoszenie
+
+❑ 2. zgłoszenie aktualizacyjne
+
+B. DANE SKŁADAJĄCEGO
+
+Jeżeli składający zgłasza zmianę nazwy, REGON lub danych o rejestracji (część B.3.) – zaznaczyć właściwy kwadrat (poz. 7, 10, 18).
+
+B.1. DANE IDENTYFIKACYJNE
+7. Zmiana w poz. 6
+
+6. Nazwa pełna
+8. Nazwa skrócona
+
+10. Zmiana w poz. 9
+
+9. Numer identyfikacyjny REGON
+
+B.2. INFORMACJA O NUMERACH IDENTYFIKACYJNYCH UZYSKANYCH W INNYCH KRAJACH
+
+Wypełnić tylko wówczas, gdy składający uzyskał numery służące identyfikacji dla celów podatkowych lub ubezpieczeń społecznych w innych
+krajach. W przypadku braku miejsca na wpisanie dalszych informacji, sporządzić listę tych informacji odpowiednio, zgodnie z zakresem danych
+określonych w części B.2. (poz. 11-13). Formularz składany za pomocą środków komunikacji elektronicznej obejmuje listę.
+11. Kraj
+
+❑ 1. numer aktualny
+
+12. Numer
+
+❑ 2. numer nieaktualny
+
+13. Powód zgłoszenia (zaznaczyć właściwy kwadrat):
+
+B.3. DANE O REJESTRACJI
+
+Dotyczy podmiotów ustawowo obowiązanych do rejestracji. Wskazać dane o obowiązującej podmiot rejestracji.
+14. Nazwa organu prowadzącego rejestr
+
+15. Nazwa rejestru
+
+16. Data rejestracji lub zmiany (dzień - miesiąc - rok)
+
+18. Zmiana w części B.3.
+
+17. Numer w rejestrze
+
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+B.4. DATY DOTYCZĄCE DZIAŁALNOŚCI Daty dotyczące statusu płatnika podatku dochodowego od osób fizycznych
+(kwadrat nr 5 i 6) wypełnia tylko jednostka z zaznaczonym w poz. 86 kwadratem nr 2.
+19. Rodzaj daty (zaznaczyć właściwy kwadrat):
+
+❑ 1. rozpoczęcie działalności ❑ 3. zawieszenie działalności ❑ 5. uzyskanie statusu płatnika
+❑ 2. ustanie bytu prawnego ❑ 4. wznowienie działalności ❑ 6. utrata statusu płatnika
+
+B.5. ADRES SIEDZIBY
+
+20. Data (dzień - miesiąc - rok)
+
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+Adres do doręczeń2), o ile nie wskazano na adres miejsca prowadzenia działalności (poz. 48) albo skrytki pocztowej (poz. 36).
+21. Kraj
+
+22. Województwo
+
+23. Powiat
+
+24. Gmina
+
+25. Ulica
+
+26. Nr domu
+
+28. Kod pocztowy
+
+29. Miejscowość
+
+27. Nr lokalu
+
+B.6. DANE KONTAKTOWE
+
+Podanie informacji w części B.6. nie jest obowiązkowe. Wpisane niżej dane aktualizują poprzedni stan danych.
+30. Telefon
+32. Faks
+
+33. Rezygnacja z faksu
+
+B.6.1. ADRES SKRYTKI POCZTOWEJ
+
+Podanie informacji o skrytce pocztowej nie jest obowiązkowe.
+36. Adres do doręczeń2)
+37. Kraj
+
+38. Województwo
+
+❑ 1. tak
+
+34. E-mail
+
+❑ 2. nie
+
+31. Rezygnacja z telefonu
+35. Rezygnacja z e-mail
+
+39. Powiat
+
+NIP-2(15)
+
+W brzmieniu ustalonym przez § 1 rozporządzenia Ministra Finansów z dnia 16 maja 2023 r. zmieniającego rozporządzenie w sprawie wzorów formularzy zgłoszeń identyfikacyjnych i zgłoszeń aktualizacyjnych oraz zgłoszeń w zakresie danych uzupełniających
+(Dz. U. poz. 962), które weszło w życie z dniem 22 maja 2023 r.
+
+Dziennik Ustaw
+CRP KEP
+
+Poz. 1367
+
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIAĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+40. Gmina
+
+41. Ulica
+
+42. Nr domu
+
+44. Kod pocztowy
+
+45. Miejscowość
+
+46. Numer skrytki pocztowej
+
+47. Rezygnacja
+
+43. Nr lokalu
+
+B.7. ADRESY MIEJSC PROWADZENIA DZIAŁALNOŚCI W zgłoszeniu identyfikacyjnym podać adresy wszystkich
+
+miejsc prowadzenia działalności (również hurtowni, magazynów, składów), a w zgłoszeniu aktualizacyjnym stosownie do okoliczności i zmian.
+W przypadku braku miejsca na wpisanie dalszych adresów sporządzić listę adresów tych miejsc odpowiednio, zgodnie z zakresem części B.7.
+(poz. 49-59). Formularz składany za pomocą środków komunikacji elektronicznej obejmuje listę. W przypadku adresu nietypowego (np. sklep
+w przejściu podziemnym, działalność na terenie kraju) dane adresowe podać z możliwą dokładnością.
+48. Adres do doręczeń2)
+50. Kraj
+
+❑ 1. tak
+
+❑ 2. nie
+
+❑ 1. prowadzenie działalności pod tym adresem ❑ 2. zakończenie działalności pod tym adresem
+
+49. Powód zgłoszenia adresu (zaznaczyć właściwy kwadrat)
+
+51. Województwo
+
+53. Gmina
+
+54. Ulica
+
+57. Kod pocztowy
+
+58. Miejscowość
+
+52. Powiat
+
+55. Nr domu
+
+56. Nr lokalu
+
+59. Określenie opisowe adresu nietypowego
+
+B.8. INFORMACJA O DOKUMENTACJI RACHUNKOWEJ
+60. Prowadzenie dokumentacji rachunkowej (zaznaczyć właściwy kwadrat):
+
+❑ 1. w biurze rachunkowym lub przez inny podmiot
+
+❑ 2. we własnym zakresie
+
+B.8.1. BIURO RACHUNKOWE lub inny podmiot prowadzący dokumentację rachunkową
+
+Należy wypełnić tylko wówczas, gdy dokumentacja jest prowadzona w imieniu składającego przez inny niż składający podmiot / biuro.
+* - dotyczy podmiotu niebędącego osobą fizyczną ** - dotyczy podmiotu będącego osobą fizyczną
+61. Identyfikator podatkowy NIP
+
+62. Nazwa pełna * / Nazwisko i imię **
+
+B.8.2. ADRES MIEJSCA PRZECHOWYWANIA DOKUMENTACJI RACHUNKOWEJ
+63. Kraj
+
+64. Województwo
+
+66. Gmina
+
+67. Ulica
+
+70. Kod pocztowy
+
+71. Miejscowość
+
+65. Powiat
+68. Nr domu
+
+69. Nr lokalu
+
+C. INFORMACJE DOTYCZĄCE RACHUNKÓW BANKOWYCH LUB RACHUNKÓW W SKOK
+
+Należy wskazywać rachunki3), których posiadaczem jest składający. Poz. 72-73, 76-77 i 81-82 wypełniać wyłącznie dla rachunków zagranicznych.
+
+C.1. RACHUNEK DO ZWROTU PODATKU LUB NADPŁATY
+72. Kraj siedziby banku (oddziału)
+
+73. Kod SWIFT
+
+74. Waluta, w której prowadzony jest rachunek
+└────┴────┴────┘
+
+75. Pełny numer rachunku
+
+Numer IBAN: └────┴───⏊───┴───┴───┴───⏊───┴───┴───┴───⏊───┴───┴───┴───⏊───┴───┴───┴───⏊───┴───┴───┴───⏊───┴───┴───┴───┘
+
+C.2. POZOSTAŁE RACHUNKI ZWIĄZANE Z PROWADZONĄ DZIAŁALNOŚCIĄ
+
+W przypadku braku miejsca na wpisanie wszystkich rachunków sporządzić listę tych rachunków odpowiednio, zgodnie z zakresem danych
+określonych w części C.2. (poz. 76-80). Formularz składany za pomocą środków komunikacji elektronicznej obejmuje listę.
+76. Kraj siedziby banku (oddziału)
+
+77. Kod SWIFT
+
+78. Waluta, w której prowadzony jest rachunek
+└────┴────┴────┘
+
+80. Likwidacja rachunku
+
+79. Pełny numer rachunku
+
+Numer IBAN:└────┴───⏊───┴───┴───┴───⏊───┴───┴───┴───⏊───┴───┴───┴───⏊───┴───┴───┴───⏊───┴───┴───┴───⏊───┴───┴───┴───┘
+
+C.3. RACHUNEK JEDNOSTKI SAMORZĄDU TERYTORIALNEGO WŁAŚCIWY DO ODPROWADZENIA
+
+ŚRODKÓW POBRANYCH PRZEZ URZĘDY SKARBOWE NA PODSTAWIE ODRĘBNYCH PRZEPISÓW Informacja może być
+
+realizacją obowiązku określonego w ustawie z dnia 13 listopada 2003 r. o dochodach jednostek samorządu terytorialnego (Dz. U. z 2024 r. poz. 356).
+81. Kraj siedziby banku (oddziału)
+
+82. Kod SWIFT
+
+83. Waluta, w której prowadzony jest rachunek
+└────┴────┴────┘
+
+84. Pełny numer rachunku
+
+Numer IBAN:└────┴───⏊───┴───┴───┴───⏊───┴───┴───┴───⏊───┴───┴───┴───⏊───┴───┴───┴───⏊───┴───┴───┴───⏊───┴───┴───┴───┘
+
+85. Likwidacja rachunku
+
+D. FORMA ORGANIZACYJNO-PRAWNA, POWIĄZANIA, DODATKOWE INFORMACJE
+86. Forma organizacyjna (zaznaczyć właściwy kwadrat):
+1. podmiot mający
+2. wyodrębniona jednostka
+wyodrębnione jednostki
+wewnętrzna podlegająca
+wewnętrzne - jednostka
+obowiązkowi
+macierzysta
+ewidencyjnemu
+87. Podstawowa forma prawna (zaznaczyć właściwy kwadrat):
+
+NIP-2(15)
+
+❑ 1. osoba prawna
+
+podmiot niebędący
+❑ 3. wyodrębnioną
+jednostką
+wewnętrzną i niemający
+takich jednostek
+
+4. podatkowa
+grupa
+kapitałowa4)
+
+❑ 5. grupa
+
+❑ 2. jednostka organizacyjna niemająca osobowości prawnej
+
+Dziennik Ustaw
+
+CRP KEP
+
+Poz. 1367
+
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIAĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+88. Szczególna forma prawna (zaznaczyć jeden właściwy kwadrat):
+
+❑ spółki cywilne prowadzące działalność na podstawie umowy zawartej zgodnie
+z Kodeksem cywilnym (kod 019)
+
+❑ spółki przewidziane w przepisach innych ustaw niż Kodeks spółek handlowych i Kodeks
+cywilny lub formy prawne, do których stosuje się przepisy o spółkach (kod 023)
+
+❑ uczelnie (kod 044)
+❑ fundacje rodzinne (kod 048)
+❑ fundusze (kod 049)
+❑ Kościół Katolicki (kod 050)
+❑ inne kościoły lub związki wyznaniowe (kod 051)
+❑ europejskie ugrupowanie współpracy terytorialnej (kod 053)
+❑ stowarzyszenia niewpisane do KRS (kod 055)
+❑ organizacje społeczne oddzielnie niewymienione niewpisane do KRS (kod 060)
+❑ partie polityczne (kod 070)
+❑ samorządy gospodarcze i zawodowe niewpisane do KRS, w tym koła gospodyń
+wiejskich (kod 076)
+
+❑ przedstawicielstwa zagraniczne (kod 080)
+❑ wspólnoty mieszkaniowe (kod 085)
+❑ przedszkola publiczne (kod 381)
+❑ przedszkola niepubliczne (kod 382)
+❑ podstawowe szkoły publiczne (kod 383)
+❑ gimnazja publiczne (kod 384)
+❑ publiczne szkoły ponadpodstawowe (kod 385)
+❑ ponadgimnazjalne szkoły publiczne (kod 386)
+❑ publiczne szkoły artystyczne (kod 387)
+
+❑ podstawowe szkoły niepubliczne (kod 388)
+❑ gimnazja niepubliczne (kod 389)
+❑ niepubliczne szkoły ponadpodstawowe (kod 390)
+❑ ponadgimnazjalne szkoły niepubliczne (kod 391)
+❑ niepubliczne szkoły artystyczne (kod 392)
+❑ publiczne placówki systemu oświaty (kod 393)
+❑ niepubliczne placówki systemu oświaty (kod 394)
+❑ inne publiczne jednostki organizacyjne systemu oświaty (kod 395)
+❑ inne niepubliczne jednostki organizacyjne systemu oświaty
+(kod 396)
+
+❑ publiczne zespoły szkół i placówek systemu oświaty (kod 397)
+❑ niepubliczne zespoły szkół i placówek systemu oświaty (kod 398)
+❑ organy władzy administracji rządowej (kod 401)
+❑ organy kontroli państwowej i ochrony prawa (kod 402)
+❑ wspólnoty samorządowe (kod 403)
+❑ sądy i trybunały (kod 406)
+❑ Skarb Państwa (kod 409)
+❑ państwowe jednostki organizacyjne (kod 428)
+❑ gminne samorządowe jednostki organizacyjne (kod 429)
+❑ powiatowe samorządowe jednostki organizacyjne (kod 430)
+❑ wojewódzkie samorządowe jednostki organizacyjne (kod 431)
+❑ inne państwowe lub samorządowe osoby prawne w rozumieniu
+art. 9 pkt 14 ustawy o finansach publicznych (kod 439)
+
+❑ bez szczególnej formy prawnej (kod 999)
+
+89. Poniżej można wskazać formę prawną podmiotu „w organizacji” lub podmiotu wpisanego do Krajowego Rejestru Sądowego przed dniem 1 grudnia
+2014 r., któremu nie nadano NIP (art. 8 ust. 1 ustawy z dnia 26 czerwca 2014 r. o zmianie ustawy o Krajowym Rejestrze Sądowym oraz o zmianie niektórych
+innych ustaw – Dz. U. poz. 1161):
+
+D.1. DANE JEDNOSTKI MACIERZYSTEJ
+
+Wypełnia tylko wyodrębniona jednostka wewnętrzna (zaznaczony w poz. 86 kwadrat nr 2).
+91. Numer identyfikacyjny REGON
+
+90. Identyfikator podatkowy NIP
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+92. Nazwa pełna
+
+D.2. DANE WYODRĘBNIONEJ JEDNOSTKI WEWNĘTRZNEJ Wypełnia tylko jednostka macierzysta (zaznaczony
+
+w poz. 86 kwadrat nr 1). W przypadku braku miejsca na wpisanie dalszych informacji sporządzić listę tych informacji odpowiednio, zgodnie
+z zakresem danych określonych w części D.2. (poz. 93-106). Formularz składany za pomocą środków komunikacji elektronicznej obejmuje listę.
+
+❑ 1. utworzenie (rejestracja)
+
+93. Powód zgłoszenia jednostki (zaznaczyć właściwy kwadrat):
+94. Nazwa pełna
+
+❑ 2. zmiana danych
+
+❑ 3. likwidacja (wyrejestrowanie)
+
+95. Nazwa skrócona
+96. Identyfikator podatkowy NIP
+98. Kraj
+
+97. Numer identyfikacyjny REGON
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+99. Województwo
+
+101. Gmina
+
+102. Ulica
+
+105. Kod pocztowy
+
+106. Miejscowość
+
+100. Powiat
+103. Nr domu
+
+104. Nr lokalu
+
+D.3. DANE JEDNOSTKI ORGANIZACYJNEJ JEDNOSTKI SAMORZĄDU TERYTORIALNEGO
+
+Wypełnia wyłącznie jednostka samorządu terytorialnego w związku ze scentralizowanym rozliczaniem VAT6). W przypadku braku miejsca na wpisanie
+dalszych informacji sporządzić listę tych informacji odpowiednio, zgodnie z zakresem danych określonych w części D.3. (poz. 107-110). Formularz
+składany za pomocą środków komunikacji elektronicznej obejmuje listę.
+
+❑ 1. utworzenie (zgłoszenie)
+
+107. Powód zgłoszenia jednostki (zaznaczyć właściwy kwadrat):
+108. Nazwa pełna
+
+109. Identyfikator podatkowy NIP
+
+❑ 2. zmiana danych
+
+❑ 3. likwidacja (wyrejestrowanie)
+
+110. Numer identyfikacyjny REGON
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+D.4. DANE WSPÓLNIKA SPÓŁKI OSOBOWEJ / SPÓŁKI TWORZĄCEJ PODATKOWĄ GRUPĘ
+└────┴────┴────┴────┴───4) W imieniu podatkowej grupy kapitałowej zgłoszenia
+KAPITAŁOWĄ
+/ CZŁONKA
+GRUPY
+dokonuje wskazana w umowie
+spółka reprezentująca
+grupę. VAT
+
+Poz.
+tylko
+w przypadku
+zaznaczenia
+w poz.grupy
+86 kwadratu
+5) W111-117
+imieniu wypełnić
+grupy VAT
+zgłoszenia
+dokonuje
+przedstawiciel
+VAT. nr 4 lub nr 5 albo w przypadku składania informacji o wspólniku spółki. W przypadku
+braku
+miejsca
+na wpisanie
+dalszych
+sporządzić
+listę tych
+informacji
+odpowiednio, zgodnie z zakresem danych określonych w części D.4. (poz. 111-117).
+6) Ustawa
+z dnia
+5 września
+2016 r.informacji
+o szczególnych
+zasadach
+rozliczeń
+podatku
+Formularz
+składany
+za pomocą
+komunikacji
+elektronicznej
+listę.
+od towarów
+i usług
+oraz środków
+dokonywania
+zwrotu
+środków obejmuje
+publicznych
+dotyczy
+podmiotu
+niebędącego
+osobą
+fizyczną
+przeznaczonych
+na ** - dotyczy tylko wspólnika będącego osobą fizyczną
+111.
+Powód złożenia
+informacji
+(zaznaczyć
+właściwyśrodków
+kwadrat):pochodzących z 112. Data wystąpienia okoliczności wskazanej w poz. 111 (dzień - miesiąc -rok)
+realizację
+projektów
+finansowanych
+z udziałem
+budżetu 1.
+Unii
+Europejskiej
+lub oddo państw
+członkowskich
+zgłoszenie
+przystąpienia
+spółki / podatkowej
+grupy Europejskiego
+kapitałowej
+Porozumienia
+/ grupy VAT
+o Wolnym Handlu przez jednostki samorządu terytorialnego (Dz. U. z 2018 r.
+poz. 280).2. wystąpienie ze spółki / podatkowej grupy kapitałowej
+
+❑ 3. zmiana danych
+
+─┴────┴────┴────┴────┴────┘
+
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+NIP-2(15)
+
+Dziennik Ustaw
+CRP KEP
+
+Poz. 1367
+
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIAĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+113. Rodzaj podmiotu (zaznaczyć właściwy kwadrat):
+
+114. Forma uczestnictwa - kwadraty nr 1 i 2 dot. podatkowej grupy kapitałowej,
+kwadraty nr 3 i 4 dot. grupy VAT (zaznaczyć właściwy kwadrat):
+
+❑ 1. spółka / wspólnik niebędący osobą fizyczną
+❑ 2. osoba fizyczna
+❑ 3. oddział podatnika nieposiadającego siedziby na terytorium kraju
+
+❑ 1. spółka dominująca ❑ 3. przedstawiciel grupy VAT
+❑ 2. spółka zależna ❑ 4. członek grupy VAT
+
+(dotyczy grupy VAT)
+115. Nazwa pełna * / Nazwisko, pierwsze imię, data urodzenia **
+
+117. Numer identyfikacyjny REGON, a w przypadku oddziału (zaznaczony
+w poz. 113 kwadrat nr 3) – numer KRS *
+
+116. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić)
+└────┴────┴────┴────┴────┴────┴────┴─── ┴────┴────┴────┘
+
+D.5. DODATKOWE INFORMACJE
+
+118. Rodzaj przeważającej działalności (w przypadku rozpoczynających - planowanej) według Polskiej
+Klasyfikacji Działalności (PKD)7).
+
+D.5.1. STATUS SZCZEGÓLNY (Zaznaczyć właściwy kwadrat)
+
+❑ status aktualny ❑ 2.utrata statusu
+
+120. Bank lub inna instytucja finansowa
+
+119. Kod PKD
+└────┴────┘–└────┴────┘–└────┘
+
+❑ status aktualny ❑ 2.utrata statusu
+
+121. Zakład pracy chronionej
+
+❑ status aktualny ❑ 2.utrata statusu
+
+122. Jednoosobowa spółka Skarbu Państwa (samorządu terytorialnego)
+
+❑ status aktualny ❑ 2.utrata statusu
+
+123. Zakład aktywności zawodowej
+
+124. Podmiot należący do kategorii podmiotów o istotnym znaczeniu gospodarczym lub społecznym, w odniesieniu do którego zadania są wykonywane
+przez naczelnika urzędu skarbowego innego niż właściwy miejscowo
+
+❑ status aktualny ❑ 2.utrata statusu
+
+E. INFORMACJA O ZAŁĄCZNIKACH
+
+W poz. 125 wskazać dołączone listy. Składając formularz za pomocą środków komunikacji elektronicznej, pominąć poz. 125. W poz. 126
+zaznaczyć dołączone dokumenty albo ich uwierzytelnione lub poświadczone urzędowo kopie (art. 5 ust. 4a i art. 9 ust. 6 pkt 1 ustawy).
+125. Lista, o której mowa w części: (zaznaczyć właściwe kwadraty):
+
+❑ B.2. ❑ B.7. ❑ C.2. ❑ D.2. ❑ D.3. ❑ D.4.
+
+126. Dołączone dokumenty (zaznaczyć właściwy kwadrat):
+
+❑ 1. pełnomocnictwo ❑ 2. postanowienie sądu o ustanowieniu kuratora
+
+F. DANE I PODPISY OSÓB REPREZENTUJĄCYCH SKŁADAJĄCEGO (spośród uprawnionych do
+
+reprezentowania składającego). W poz. 130, 134 i 138 wskazać funkcję osoby uprawnionej do reprezentowania składającego, wynikającą ze
+sposobu reprezentacji, np. dyrektor, członek zarządu, wspólnik, prokurent, pełnomocnik, kurator sądowy, syndyk.
+127. Data wypełnienia formularza (dzień – miesiąc – rok)
+128. Imię
+
+129. Nazwisko
+
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+130. Podpis osoby reprezentującej składającego
+
+1 131. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić)
+132. Imię
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+133. Nazwisko
+
+134. Podpis osoby reprezentującej składającego
+
+2 135. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić)
+136. Imię
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+137. Nazwisko
+
+138. Podpis osoby reprezentującej składającego
+
+3 139. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić)
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+G. ADNOTACJE URZĘDU SKARBOWEGO (część nie jest wypełniana w przypadku zgłoszenia w postaci elektronicznej)
+140. Uwagi urzędu skarbowego
+141. Identyfikator przyjmującego formularz
+143. Data rejestracji w systemie (dzień - miesiąc - rok)
+
+142. Podpis przyjmującego formularz
+144. Identyfikator rejestrującego formularz w systemie 145. Podpis rejestrującego formularz w systemie
+
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+Objaśnienia
+1) Formularz może być składany w charakterze zgłoszenia identyfikacyjnego albo aktualizacyjnego. NIP składającego (poz. 1) należy podać tylko w zgłoszeniu aktualizacyjnym.
+2) Doręczanie następuje zgodnie z przepisami ustawy z dnia 29 sierpnia 1997 r. - Ordynacja podatkowa (Dz. U. z 2023 r. poz. 2383, z późn. zm.) na adres siedziby, o ile nie
+wskazano na adres miejsca prowadzenia działalności (poz. 48) albo skrytki pocztowej (poz. 36).
+3) Z wyjątkiem rachunku VAT w rozumieniu art. 2 pkt 37 ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług (Dz. U. z 2024 r. poz. 361, z późn. zm.).
+4) W imieniu podatkowej grupy kapitałowej zgłoszenia dokonuje wskazana w umowie spółka reprezentująca grupę.
+5) W imieniu grupy VAT zgłoszenia dokonuje przedstawiciel grupy VAT.
+6) Ustawa z dnia 5 września 2016 r. o szczególnych zasadach rozliczeń podatku od towarów i usług oraz dokonywania zwrotu środków publicznych przeznaczonych na realizację
+projektów finansowanych z udziałem środków pochodzących z budżetu Unii Europejskiej lub od państw członkowskich Europejskiego Porozumienia o Wolnym Handlu
+przez jednostki samorządu terytorialnego (Dz. U. z 2018 r. poz. 280).
+7) Klasyfikacja PKD jest dostępna na stronie internetowej Głównego Urzędu Statystycznego www.stat.gov.pl.
+
+Pouczenie
+Za wykroczenie skarbowe dotyczące obowiązków, o których mowa w art. 81 ustawy z dnia 10 września 1999 r. Kodeks karny skarbowy (Dz. U. z 2024 r. poz. 628,
+z późn. zm.), grozi kara grzywny.
+
+NIP-2(15)
+
+Dziennik Ustaw
+
+Poz. 1367
+Załącznik nr 2
+
+Załącznik nr 2
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY. WYPEŁNIAĆ NA MASZYNIE, KOMPUTEROWO LUB RĘCZNIE
+DUŻYMI, nr 2
+Załącznik
+
+CRP KEP
+CRP KEP
+
+DRUKOWANYMI
+LITERAMI,
+CZARNYM LUB
+NIEBIESKIM
+KOLOREM URZĄD SKARBOWY. WYPEŁNIAĆ NA MASZYNIE, KOMPUTEROWO LUB RĘCZNIE DUŻYMI,
+POLA
+JASNE WYPEŁNIA
+SKŁADAJĄCY,
+POLA
+CIEMNE WYPEŁNIA
+.DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+1. Identyfikator podatkowy NIP1)
+1. Identyfikator podatkowy NIP1)
+
+2. Numer dokumentu
+2. Numer dokumentu
+
+3. Status
+3. Status
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+NIP-7
+NIP-7
+
+ZGŁOSZENIE IDENTYFIKACYJNE
+ZGŁOSZENIE
+IDENTYFIKACYJNE // ZGŁOSZENIE
+ZGŁOSZENIE AKTUALIZACYJNE
+AKTUALIZACYJNE1)
+OSOBY FIZYCZNEJ
+FIZYCZNEJ BĘDĄCEJ
+BĘDĄCEJ PODATNIKIEM
+PODATNIKIEM LUB
+LUB PŁATNIKIEM
+PŁATNIKIEM
+OSOBY
+
+Formularz przeznaczony dla osób niebędących przedsiębiorcami lub niepodlegających rejestracji w CEIDG:
+Formularz
+przeznaczony
+dla osób działalność
+niebędących
+przedsiębiorcami
+lub niepodlegających rejestracji w CEIDG:
+- prowadzących
+samodzielnie
+gospodarczą
+-- prowadzących
+działalność
+gospodarczą
+podlegających samodzielnie
+zarejestrowaniu
+jako podatnicy
+podatkulub
+od towarów i usług lub będących zarejestrowanymi podatnikami podatku
+- podlegających
+zarejestrowaniu
+jako podatnicy podatku od towarów i usług lub będących zarejestrowanymi podatnikami podatku
+od towarów i usług,
+od towarów
+i usług, lub
+- będących
+płatnikami
+podatków, lub
+-- będących
+płatnikami
+podatków,
+będących płatnikami składek na ubezpieczenia
+społeczne oraz ubezpieczenie zdrowotne, lub
+-- będących
+płatnikami
+składek
+naPESEL,
+ubezpieczenia
+społeczne oraz ubezpieczenie zdrowotne, lub
+niemających
+nadanego
+numeru
+-- niemających
+nadanego
+numeru
+PESEL,
+wykonujących działalność, o której mowa w art. 5 ust. 1 ustawy z dnia 6 marca 2018 r. - Prawo przedsiębiorców (Dz. U. z 2024 r. poz. 236,
+- wykonujących
+z późn. zm.). działalność, o której mowa w art. 5 ust. 1 ustawy z dnia 6 marca 2018 r. - Prawo przedsiębiorców (Dz. U. z 2024 r. poz. 236).
+
+Podstawa prawna:
+prawna:
+Termin składania:
+składania:
+Miejsce składania:
+składania:
+
+Ustawa z dnia 13 października 1995 r. o zasadach ewidencji i identyfikacji podatników
+podatników ii płatników
+płatników (Dz.
+(Dz. U.
+U. zz 2024
+2024r.r. poz.
+poz.375),
+375),
+zwana dalej „ustawą”.
+Zgodnie z art. 6, 7 i 9 ustawy.
+ustawy.
+Zgłoszenie składa się do
+do naczelnika
+naczelnika urzędu
+urzędu skarbowego
+skarbowego właściwego
+właściwegowwrozumieniu
+rozumieniuart.
+art.44ustawy.
+ustawy.
+
+A. CEL I MIEJSCE ZŁOŻENIA ZGŁOSZENIA
+
+Jeżeli w poz. 4 nie zaznaczono kwadratu nr 1, 2 lub 6 pominąć cześć C i D.2. W poz. 5 zaznaczyć kwadrat nr 1: gdy formularz jest składany
+aktualizacyjne,
+jako zgłoszenie identyfikacyjne, w celu nadania NIP albo kwadrat nr 2: gdy formularz jest składany jako zgłoszenie aktualizacyjne,
+w przypadku zmiany danych objętych zgłoszeniem, tzn. zmiany danych składającego lub zmiany naczelnika urzędu skarbowego właściwego
+w sprawach ewidencji, lub zaistnienia nowych okoliczności. W przypadku zgłoszenia aktualizacyjnego wystarczy wypełnić poz. 1 oraz części
+A, B.1. (poz. 8, 10, 18 i 29), B.3., E, F, a także inne pozycje, gdy dane się zmieniły.
+
+❑ 1.1. osoba
+osoba prowadząca
+prowadząca działalność
+działalność gospodarczą
+gospodarczą,,
+osoba
+podlegająca
+zarejestrowaniu
+ododtowarów
+i usług,
+❑ 2. osoba podlegająca zarejestrowaniujako
+jakopodatnik
+podatnikpodatku
+podatkuod
+odtowarów
+towarówi iusług
+usługlub
+lubbędąca
+będącazarejestrowanym
+zarejestrowanympodatnikiem
+podatnikiempodatku
+podatku
+towarów
+i usług,
+❑ 3.3. płatnik
+płatnik podatków,
+podatków,
+❑ 4.4. płatnik
+płatnik składek
+składek na
+na ubezpieczenia
+ubezpieczenia społeczne
+społeczne lub
+lub ubezpieczenie
+ubezpieczeniezdrowotne,
+zdrowotne,
+❑ 55.. podatnik
+niemający
+nadanego
+numeru
+PESEL,
+podatnik niemający nadanego numeru PESEL,
+❑ 6. osoba wykonująca działalność nierejestrową, o której
+której mowa
+mowa w
+w art.
+art.55ust.
+ust.11ustawy
+ustawy--Prawo
+Prawoprzedsiębiorców.
+przedsiębiorców.
+
+4. Status
+Status ewidencyjny
+ewidencyjny (zaznaczyć
+(zaznaczyć właściwy
+właściwy kwadrat
+kwadrat lub
+lub kwadraty):
+kwadraty):
+
+❑ 2.2. zgłoszenie
+aktualizacyjne
+zgłoszenie aktualizacyjne
+
+5. Przeznaczenie
+Przeznaczenie formularza
+formularza (zaznaczyć
+(zaznaczyć właściwy
+właściwykwadrat):
+kwadrat):
+
+1.. zgłoszenie
+identyfikacyjne
+zgłoszenie identyfikacyjne
+6. Naczelnik urzędu skarbowego, do
+do którego
+którego jest
+jestadresowane
+adresowanezgłoszenie
+zgłoszenie
+
+B. DANE SKŁADAJĄCEGO
+SKŁADAJĄCEGO
+DANE IDENTYFIKACYJNE
+IDENTYFIKACYJNE– –wwprzypadku
+przypadkuosób
+osóbfizycznych
+fizycznychobjętych
+objętychrejestrem
+rejestremPESEL
+PESELźródłem
+źródłemich
+ich danych
+danych jest
+jest rejestr PESEL,
+B.1. DANE
+poniżej –– w
+w celu
+celu prawidłowej
+prawidłowej identyfikacji
+identyfikacji –– należy
+należy wypełnić jedynie poz. 7, 8, 10. W przypadku osób niemających nadanego numeru
+a poniżej
+PESEL (w poz. 4 zaznaczony kwadrat nr 5) dla wskazania zmiany danych należy zaznaczyć odpowiedni kwadrat.
+
+7. Numer PESEL 2)
+
+10. Pierwsze imię
+imię
+
+11. Zmiana
+Zmiana
+
+14. Imię ojca
+ojca
+
+15. Zmiana
+Zmiana
+
+18. Data urodzenia (dzień – miesiąc
+miesiąc –– rok)
+rok)
+
+w poz. 14
+19. Zmiana
+Zmiana
+
+w poz. 10
+
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+❑ 2.2. mężczyzna
+mężczyzna
+
+22. Płeć
+Płeć (zaznaczyć
+(zaznaczyć właściwy
+właściwy kwadrat):
+kwadrat):
+
+❑ 1.1. kobieta
+kobieta
+
+9. Zmiana
+Zmiana
+
+8. Nazwisko
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+25. Rodzaj dokumentu stwierdzającego
+stwierdzającego tożsamość
+tożsamość
+
+12. Drugie imię
+imię
+
+w poz.
+poz.88
+13. Zmiana
+Zmiana
+
+16. Imię matki
+
+w poz. 12
+17. Zmiana
+Zmiana
+
+20. Miejsce (miejscowość) urodzenia
+urodzenia
+
+w poz. 16
+21. Zmiana
+Zmiana
+
+w poz. 18
+23. Nazwisko rodowe (według aktu
+aktu urodzenia)
+urodzenia)
+26. Zmiana
+Zmiana
+
+w poz. 20
+Zmiana
+24. Zmiana
+
+27. Seria i numer dokumentu
+dokumentu stwierdzającego
+stwierdzającego tożsamość
+tożsamość
+
+w poz.
+poz. 23
+28. Zmiana
+Zmiana
+
+w poz. 25
+29. Obywatelstwo (należy
+(należy podać
+podać wszystkie
+wszystkieobywatelstwa
+obywatelstwaposiadane
+posiadanewwdniu
+dniuskładania
+składaniazgłoszenia)
+zgłoszenia)
+
+w poz. 27
+
+B.2. INFORMACJA
+INFORMACJA O
+O NUMERACH
+NUMERACH IDENTYFIKACYJNYCH
+IDENTYFIKACYJNYCHUZYSKANYCH
+UZYSKANYCHW
+WINNYCH
+INNYCHKRAJACH
+KRAJACH
+
+Wypełnić tylko
+tylko wówczas,
+Wypełnić
+wówczas, gdy składający
+składający uzyskał
+uzyskał numery
+numery służące
+służące identyfikacji
+identyfikacji dla celów
+celów podatkowych
+podatkowych lub
+lub ubezpieczeń
+ubezpieczeń społecznych
+społecznych w innych
+krajach. W przypadku
+przypadku braku
+braku miejsca
+miejsca na wpisanie
+listę tych informacji
+zgodnie z zakresem danych
+krajach.
+wpisanie dalszych informacji
+informacji sporządzić
+sporządzić listę
+informacji odpowiednio,
+odpowiednio, zgodnie
+określonych w
+w części
+części B.2.
+B.2.(poz.
+(poz.30-32).
+30-32).Formularz
+Formularzskładany
+składanyza
+zapomocą
+pomocąśrodków
+środkówkomunikacji
+komunikacjielektronicznej
+elektronicznejobejmuje
+obejmujelistę.
+listę.
+określonych
+
+30. Kraj
+
+31. Numer
+
+❑ 1.1. numer
+numer aktualny
+aktualny
+
+❑ 2.2. numer
+nieaktualny
+numer nieaktualny
+
+32. Powód
+Powód zgłoszenia
+zgłoszenia (zaznaczyć
+(zaznaczyć właściwy
+właściwy kwadrat):
+kwadrat):
+
+1) Formularz może być składany w charakterze zgłoszenia identyfikacyjnego lub zgłoszenia aktualizacyjnego. NIP składającego (poz. 1) należy podać
+być składany w charakterze zgłoszenia identyfikacyjnego lub zgłoszenia aktualizacyjnego. NIP składającego (poz. 1) należy podać
+
+tylko w zgłoszeniu aktualizacyjnym.
+
+2) Numer PESEL należy wypełnić w przypadku zgłoszenia identyfikacyjnego lub pierwszego zgłoszenia po uzyskaniu numeru PESEL.
+PESEL należy wypełnić w przypadku zgłoszenia identyfikacyjnego lub pierwszego zgłoszenia po uzyskaniu numeru PESEL.
+
+NIP-7
+NIP-7
+
+Dziennik Ustaw
+CRP KEP
+
+Poz. 1367
+
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY. WYPEŁNIAĆ NA MASZYNIE, KOMPUTEROWO LUB RĘCZNIE DUŻYMI,
+DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+B.3. ADRES MIEJSCA ZAMIESZKANIA
+33. Kraj
+
+34. Województwo
+
+36. Gmina
+
+37. Ulica
+
+40. Kod pocztowy
+
+41. Miejscowość
+
+35. Powiat
+38. Nr domu
+
+39. Nr lokalu
+
+B.4. DANE KONTAKTOWE
+
+Podanie informacji w części B.4. nie jest obowiązkowe. Wpisane niżej dane aktualizują poprzedni stan danych.
+
+43. Rezygnacja z telefonu
+
+42. Telefon
+
+44. Faks
+
+45. Rezygnacja z faksu
+
+B.4.1. ADRES DO DORĘCZEŃ
+
+46. E-mail
+
+47. Rezygnacja z e-mail
+
+Należy wypełnić tylko wówczas, gdy adres do doręczeń jest inny niż adres miejsca zamieszkania (w części B.3.).
+
+❑ 1. tak
+
+48. Adres do doręczeń3)
+49. Kraj
+
+50. Województwo
+
+52. Gmina
+
+53. Ulica
+
+56. Kod pocztowy
+
+57. Miejscowość
+
+❑ 2. nie
+
+51. Powiat
+54. Nr domu
+
+55. Nr lokalu
+
+58. Utrata aktualności ostatnio wskazanego adresu do doręczeń, innego niż adres w części B.3.
+
+B.4.2. ADRES SKRYTKI POCZTOWEJ
+
+Podanie informacji o skrytce pocztowej nie jest obowiązkowe.
+
+❑ 1. tak
+
+59. Adres do doręczeń3)
+60. Kraj
+
+61. Województwo
+
+63. Gmina
+
+64. Ulica
+
+67. Kod pocztowy
+
+68. Miejscowość
+
+❑ 2. nie
+
+62. Powiat
+65. Nr domu
+
+69. Numer skrytki pocztowej
+
+70. Rezygnacja
+
+66. Nr lokalu
+
+C. DANE DOTYCZĄCE PROWADZONEJ SAMODZIELNIE DZIAŁALNOŚCI GOSPODARCZEJ
+(w zakresie zgodnym z opisem przeznaczenia formularza)
+
+C.1. DATY DOTYCZĄCE PROWADZONEJ DZIAŁALNOŚCI, NUMER IDENTYFIKACYJNY
+REGON, RODZAJ DZIAŁALNOŚCI, STATUS SZCZEGÓLNY
+71. Rodzaj daty (zaznaczyć właściwy kwadrat):
+
+❑ 1. rozpoczęcie działalności
+
+73. Numer identyfikacyjny REGON
+
+❑ 2. zakończenie działalności
+
+72. Data (dzień – miesiąc – rok)
+
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+74. Rodzaj przeważającej działalności (należy podać rodzaj przeważającej działalności gospodarczej, w przypadku
+rozpoczynających – rodzaj planowanej działalności, według Polskiej Klasyfikacji Działalności (PKD))4)
+
+75. Kod PKD
+└────┴────┘- └────┴────┘ - └────┘
+
+76. Status szczególny działalności (zaznaczyć właściwe kwadraty):
+
+❑ 1. prowadzi zakład pracy chronionej ❑ 2. nie prowadzi zakładu pracy chronionej ❑ 3. przedsiębiorca zagraniczny
+
+C.2. DANE WYNIKAJĄCE Z WPISU DO EWIDENCJI LUB REJESTRU
+77. Nazwa pełna
+
+78. Nazwa organu prowadzącego ewidencję lub rejestr
+79. Nazwa ewidencji lub rejestru
+80. Data rejestracji lub data zmiany (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+81. Numer w ewidencji lub w rejestrze
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+3) Doręczanie następuje zgodnie z przepisami ustawy z dnia 29 sierpnia 1997 r. - Ordynacja podatkowa (Dz. U. z 2023 r. poz. 2383, z późn. zm.)
+
+na adres miejsca zamieszkania, o ile nie wskazano na adres do doręczeń (poz. 48) albo skrytki pocztowej (poz. 59).
+
+4) Rodzaj przeważającej działalności ustala się zgodnie z § 9 ust. 2 rozporządzenia Rady Ministrów z dnia 30 listopada 2015 r. w sprawie sposobu
+
+i metodologii prowadzenia i aktualizacji krajowego rejestru urzędowego podmiotów gospodarki narodowej, wzorów wniosków, ankiet
+i zaświadczeń (Dz. U. poz. 2009, z późn. zm.). Klasyfikacja PKD dostępna jest na stronie internetowej Głównego Urzędu Statystycznego
+www.stat.gov.pl.
+
+NIP-7
+
+Dziennik Ustaw
+CRP KEP
+
+Poz. 1367
+
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY. WYPEŁNIAĆ NA MASZYNIE, KOMPUTEROWO LUB RĘCZNIE DUŻYMI,
+DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+C.3. ADRESY MIEJSC WYKONYWANIA DZIAŁALNOŚCI
+
+C.3.1. ADRES STAŁEGO MIEJSCA WYKONYWANIA DZIAŁALNOŚCI
+
+Jeżeli nie jest możliwe wskazanie adresu stałego miejsca wykonywania działalności, należy podać adres miejsca zamieszkania.
+82. Kraj
+
+83. Województwo
+
+85. Gmina
+
+86. Ulica
+
+89. Kod pocztowy
+
+90. Miejscowość
+
+84. Powiat
+87. Nr domu
+
+88. Nr lokalu
+
+C.3.2. ADRESY POZOSTAŁYCH MIEJSC WYKONYWANIA DZIAŁALNOŚCI
+
+W zgłoszeniu identyfikacyjnym podać adresy wszystkich miejsc wykonywania działalności (również hurtowni, magazynów, składów), a w zgłoszeniu
+aktualizacyjnym stosownie do okoliczności i zmian. W przypadku braku miejsca na wpisanie dalszych adresów należy sporządzić listę adresów tych
+miejsc odpowiednio, zgodnie z zakresem części C.3.2. (poz. 91-101). Formularz składany za pomocą środków komunikacji elektronicznej obejmuje listę.
+W przypadku adresu nietypowego (np. sklep w przejściu podziemnym, działalność na terenie kraju) dane adresowe podać z możliwą dokładnością.
+
+❑ 1. prowadzenie działalności pod tym adresem
+
+91. Powód zgłoszenia adresu (zaznaczyć właściwy kwadrat):
+92. Kraj
+
+93. Województwo
+
+95. Gmina
+
+96. Ulica
+
+99. Kod pocztowy
+
+100. Miejscowość
+
+❑ 2. zakończenie działalności pod tym adresem
+94. Powiat
+
+97. Nr domu
+
+98. Nr lokalu
+
+101. Określenie opisowe adresu nietypowego
+
+❑1. prowadzenie działalności pod tym adresem
+
+91. Powód zgłoszenia adresu (zaznaczyć właściwy kwadrat):
+92. Kraj
+
+93. Województwo
+
+95. Gmina
+
+96. Ulica
+
+99. Kod pocztowy
+
+100. Miejscowość
+
+❑ 2. zakończenie działalności pod tym adresem
+94. Powiat
+
+97. Nr domu
+
+98. Nr lokalu
+
+101. Określenie opisowe adresu nietypowego
+
+❑1. prowadzenie działalności pod tym adresem
+
+91. Powód zgłoszenia adresu (zaznaczyć właściwy kwadrat):
+92. Kraj
+
+93. Województwo
+
+95. Gmina
+
+96. Ulica
+
+99. Kod pocztowy
+
+100. Miejscowość
+
+❑ 2. zakończenie działalności pod tym adresem
+94. Powiat
+
+97. Nr domu
+
+98. Nr lokalu
+
+101. Określenie opisowe adresu nietypowego
+
+C.4. INFORMACJA O DOKUMENTACJI RACHUNKOWEJ
+102. Prowadzenie dokumentacji rachunkowej (zaznaczyć właściwy kwadrat):
+
+❑ 1. w biurze rachunkowym lub przez inny podmiot
+
+❑ 2. we własnym zakresie
+
+C.4.1. BIURO RACHUNKOWE lub inny podmiot prowadzący dokumentację rachunkową
+
+Należy wypełnić tylko wówczas, gdy dokumentacja jest prowadzona w imieniu składającego przez inny niż składający podmiot/biuro.
+*- dotyczy podmiotu niebędącego osobą fizyczną
+**- dotyczy podmiotu będącego osobą fizyczną
+
+103. Identyfikator podatkowy NIP
+
+104. Nazwa pełna */ Nazwisko i imię **
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+C.4.2. ADRES MIEJSCA PRZECHOWYWANIA DOKUMENTACJI RACHUNKOWEJ
+105. Kraj
+
+106. Województwo
+
+108. Gmina
+
+109. Ulica
+
+112. Kod pocztowy
+
+113. Miejscowość
+
+107. Powiat
+110. Nr domu
+
+111. Nr lokalu
+
+NIP-7
+
+Dziennik Ustaw
+CRP KEP
+
+– 10 –
+
+Poz. 1367
+
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY. WYPEŁNIAĆ NA MASZYNIE, KOMPUTEROWO LUB RĘCZNIE DUŻYMI,
+DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+D. INFORMACJE DOTYCZĄCE RACHUNKÓW BANKOWYCH LUB RACHUNKÓW W SKOK
+Poz. 114-115, 120-121 i 124-125 wypełniać wyłącznie dla rachunków zagranicznych.
+
+D.1. RACHUNEK OSOBISTY - DO ZWROTU PODATKU LUB NADPŁATY
+
+Podanie informacji o rachunku (poz. 114-118) nie jest obowiązkowe, jeżeli składający nie wybiera tej formy zwrotu podatku lub nadpłaty. Na
+wskazany rachunek będą dokonywane ewentualne zwroty nadpłaty lub podatku. Można podać jedynie taki rachunek, którego posiadaczem
+lub współposiadaczem jest składający. Wpisane niżej dane dotyczące rachunku aktualizują poprzedni stan danych. W przypadku zgłoszenia
+aktualizacyjnego, jeżeli dane zawarte w części D.1. nie zmieniły się, to część D.1. formularza nie musi być wypełniona. Zaznaczenie
+kwadratu w poz. 119 oznacza rezygnację przez składającego z otrzymywania ewentualnego zwrotu nadpłaty lub podatku na rachunek
+osobisty (również z powodu likwidacji rachunku).
+
+114. Kraj siedziby banku (oddziału)
+
+115. Kod SWIFT
+
+116. Waluta, w której prowadzony jest rachunek
+└────┴────┴────┘
+
+117. Posiadacz rachunku (należy wskazać imię i nazwisko posiadacza, a w przypadku gdy jest to rachunek wspólny – imiona i nazwiska wszystkich współposiadaczy):
+
+119. Rezygnacja
+
+118. Pełny numer rachunku
+
+Numer IBAN: └────┴───⏊───┴───┴───┴───⏊───┴───┴───┴───⏊───┴───┴───┴───⏊───┴───┴───┴───⏊───┴───┴───┴───⏊───┴───┴───┴───┘
+
+D.2. RACHUNKI ZWIĄZANE
+Z PROWADZONĄ DZIAŁALNOŚCIĄ
+
+Należy wskazywać rachunki , których posiadaczem jest składający. W przypadku braku miejsca na wpisanie wszystkich rachunków
+sporządzić
+listę
+tych
+rachunków
+odpowiednio,
+zgodnie
+zakresem
+danych
+określonych
+części
+D.2.2.
+(poz. 124-128). Formularz składany za pomocą środków komunikacji elektronicznej obejmuje listę.
+
+D.2.1. RACHUNEK DO ZWROTU PODATKU LUB NADPŁATY
+120. Kraj siedziby banku (oddziału)
+
+121. Kod SWIFT
+
+122. Waluta, w której prowadzony jest rachunek
+└────┴────┴────┘
+
+123. Pełny numer rachunku
+
+Numer IBAN: └────┴───⏊───┴───┴───┴───⏊───┴───┴───┴───⏊───┴───┴───┴───⏊───┴───┴───┴───⏊───┴───┴───┴───⏊───┴───┴───┴───┘
+
+D.2.2. POZOSTAŁE RACHUNKI ZWIĄZANE Z PROWADZONĄ DZIAŁALNOŚCIĄ
+124. Kraj siedziby banku (oddziału)
+
+125. Kod SWIFT
+
+126. Waluta, w której prowadzony jest rachunek
+
+127. Pełny numer rachunku (w przypadku rachunku zagranicznego numer rachunku powinien zawierać kod SWIFT)
+
+└────┴────┴────┘
+
+128. Likwidacja rachunku
+
+Numer IBAN: └────┴───⏊───┴───┴───┴───⏊───┴───┴───┴───⏊───┴───┴───┴───⏊───┴───┴───┴───⏊───┴───┴───┴───⏊───┴───┴───┴───┘
+
+E. INFORMACJA O ZAŁĄCZNIKACH
+
+W poz. 129 wskazać dołączone listy. Składając formularz za pomocą środków komunikacji elektronicznej pominąć poz. 129. W poz. 130
+zaznaczyć dołączone dokumenty albo ich uwierzytelnione lub poświadczone urzędowo kopie (art. 5 ust. 4a i art. 9 ust. 6 pkt 1 ustawy).
+129. Lista, o której mowa w części: (zaznaczyć właściwe kwadraty):
+
+❑ B.2. ❑ C.3.2. ❑ D.2.
+
+130. Dołączone dokumenty (zaznaczyć właściwy kwadrat):
+
+❑ 1. pełnomocnictwo ❑2. postanowienie sądu o ustanowieniu kuratora
+
+F. PODPIS SKŁADAJĄCEGO / DANE I PODPIS OSOBY REPREZENTUJĄCEJ SKŁADAJĄCEGO
+Poz. 131-134 wypełnia wyłącznie osoba reprezentująca składającego, tj. osoba posiadająca pełnomocnictwo albo postanowienie sądu.
+131. Imię
+
+132. Nazwisko
+
+133. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić)
+134. Adres do korespondencji
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+135. Data wypełnienia zgłoszenia (dzień - miesiąc - rok)
+
+136. Podpis składającego / osoby reprezentującej składającego (niepotrzebne skreślić)
+
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+G. ADNOTACJE URZĘDU SKARBOWEGO
+137. Uwagi urzędu skarbowego
+
+138. Identyfikator przyjmującego formularz
+140. Data rejestracji w systemie (dzień - miesiąc - rok)
+
+139. Podpis przyjmującego formularz
+141. Identyfikator rejestrującego formularz w systemie
+
+142. Podpis rejestrującego formularz w systemie
+
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+5) Z wyjątkiem rachunku VAT w rozumieniu art. 2 pkt 37 ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług (Dz. U. z 2024 r. poz. 361,
+
+z późn. zm.).
+
+Pouczenie
+
+Za wykroczenie skarbowe dotyczące obowiązków, o których mowa w art. 81 Kodeksu karnego skarbowego, grozi kara grzywny.
+
+NIP-7
+
+Dziennik Ustaw
+
+– 11 –
+
+Poz. 1367
+Załącznik nr 3
+
+Załącznik nr 3
+
+CRP KEP
+
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY. WYPEŁNIAĆ NA MASZYNIE, KOMPUTEROWO LUB RĘCZNIE DUŻYMI,
+DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+1. Identyfikator podatkowy numer PESEL
+
+2. Numer dokumentu
+
+3. Status
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+ZAP-3
+
+ZGŁOSZENIE AKTUALIZACYJNE OSOBY FIZYCZNEJ BĘDĄCEJ PODATNIKIEM
+
+Formularz przeznaczony dla osoby fizycznej, spełniającej łącznie poniższe kryteria:
+- ma nadany numer PESEL,
+- nie prowadzi działalności gospodarczej,
+- nie jest zarejestrowanym podatnikiem podatku od towarów i usług,
+- nie jest płatnikiem podatków,
+- nie jest płatnikiem składek na ubezpieczenia społeczne oraz ubezpieczenie zdrowotne.
+Formularz służy do zgłoszenia: aktualnego adresu miejsca zamieszkania (część B.2.), danych kontaktowych (część B.3.) oraz informacji dotyczących
+rachunku osobistego (część B.4.).
+Podstawa prawna:
+
+Ustawa z dnia 13 października 1995 r. o zasadach ewidencji i identyfikacji podatników i płatników (Dz. U. z 2024 r.
+poz. 375), zgodnie z art. 9 ust. 1d.
+
+A. MIEJSCE ZŁOŻENIA ZGŁOSZENIA
+4. Naczelnik urzędu skarbowego, do którego jest adresowane zgłoszenie
+
+B. DANE SKŁADAJĄCEGO
+B.1. DANE IDENTYFIKACYJNE Poz. 7-9 należy wypełnić tylko w przypadku dokonujących pierwszego zgłoszenia ZAP-3:
+- poz. 7 i 8 dotyczą osób, które przed uzyskaniem numeru PESEL miały status podatnika,
+- poz. 9 dotyczy osób, które przed uzyskaniem numeru PESEL miały nadany identyfikator podatkowy NIP.
+
+5. Nazwisko
+
+6. Pierwsze imię
+
+7. Imię ojca
+
+8. Imię matki
+
+9. Identyfikator podatkowy NIP
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+B.2. ADRES MIEJSCA ZAMIESZKANIA
+10. Kraj
+
+11. Województwo
+
+13. Gmina
+
+14. Ulica
+
+17. Kod pocztowy
+
+18. Miejscowość
+
+12. Powiat
+15. Nr domu
+
+16. Nr lokalu
+
+B.3. DANE KONTAKTOWE
+
+Podanie informacji w części B.3. nie jest obowiązkowe. Wpisane niżej dane aktualizują poprzedni stan danych.
+
+20. Rezygnacja z telefonu
+
+19. Telefon
+21. Faks
+
+22. Rezygnacja z faksu
+
+B.3.1. ADRES DO DORĘCZEŃ
+
+23. E-mail
+
+24. Rezygnacja z e-mail
+
+Należy wypełnić tylko wówczas, gdy adres do doręczeń jest inny niż adres miejsca zamieszkania (w części B.2.).
+25. Adres do doręczeń1)
+26. Kraj
+
+27. Województwo
+
+29. Gmina
+
+30. Ulica
+
+33. Kod pocztowy
+
+34. Miejscowość
+
+❑ 1. tak
+
+❑ 2. nie
+
+28. Powiat
+31. Nr domu
+
+32. Nr lokalu
+
+35. Utrata aktualności ostatnio wskazanego adresu do doręczeń, innego niż adres w części B.2.
+
+B.3.2. ADRES SKRYTKI POCZTOWEJ
+
+Podanie informacji o skrytce pocztowej nie jest obowiązkowe.
+36. Adres do doręczeń1)
+37. Kraj
+
+38. Województwo
+
+40. Gmina
+
+41. Ulica
+
+44. Kod pocztowy
+
+45. Miejscowość
+
+❑ 1. tak
+
+❑ 2. nie
+
+39. Powiat
+42. Nr domu
+
+46. Numer skrytki pocztowej
+
+47. Rezygnacja
+
+43. Nr lokalu
+
+ZAP-3
+
+Dziennik Ustaw
+
+– 12 –
+
+CRP KEP
+
+Poz. 1367
+
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY. WYPEŁNIAĆ NA MASZYNIE, KOMPUTEROWO LUB RĘCZNIE DUŻYMI,
+DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+B.4. RACHUNEK OSOBISTY - DO ZWROTU PODATKU LUB NADPŁATY
+Podanie informacji o rachunku bankowym lub rachunku w spółdzielczej kasie oszczędnościowo–kredytowej (poz. 48-52) nie jest
+obowiązkowe, jeżeli składający nie wybiera tej formy zwrotu podatku lub nadpłaty. Na wskazany rachunek będą dokonywane ewentualne
+zwroty nadpłaty lub podatku. Można podać jedynie taki rachunek, którego posiadaczem lub współposiadaczem jest składający. Wpisane
+niżej dane dotyczące rachunku aktualizują poprzedni stan danych. Zaznaczenie kwadratu w poz. 53 oznacza rezygnację przez składającego
+z otrzymywania ewentualnego zwrotu nadpłaty lub podatku na rachunek osobisty (również z powodu likwidacji rachunku).
+48. Kraj siedziby banku (oddziału) (wypełnić wyłącznie dla rachunku zagranicznego)
+49. Kod SWIFT (wypełnić wyłącznie dla rachunku zagranicznego)
+
+50. Waluta, w której prowadzony jest rachunek
+└────┴────┴────┘
+
+51. Posiadacz rachunku (należy wskazać imię i nazwisko posiadacza, a w przypadku gdy jest to rachunek wspólny – imiona i nazwiska wszystkich współposiadaczy):
+
+53. Rezygnacja
+
+52. Pełny numer rachunku
+Numer IBAN: └────┴───⏊───┴───┴───┴───⏊───┴───┴───┴───⏊───┴───┴───┴───⏊───┴───┴───┴───⏊───┴───┴───┴───⏊───┴───┴───┴───┘
+
+C. PODPIS SKŁADAJĄCEGO / DANE I PODPIS OSOBY REPREZENTUJĄCEJ SKŁADAJĄCEGO
+Osobą reprezentującą składającego może być jedynie osoba uprawniona do reprezentowania, np. opiekun prawny, kurator, pełnomocnik
+określony w pełnomocnictwie. Poz. 54-57 wypełnić jedynie w przypadku osoby reprezentującej składającego.
+54. Imię
+
+55. Nazwisko
+
+56. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić)
+57. Adres do korespondencji
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+59. Podpis składającego / osoby reprezentującej składającego (niepotrzebne skreślić)
+
+58. Data wypełnienia zgłoszenia (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+D. ADNOTACJE URZĘDU SKARBOWEGO (część nie jest wypełniana w przypadku zgłoszenia w postaci elektronicznej)
+60. Uwagi urzędu skarbowego
+
+61. Identyfikator przyjmującego formularz
+63. Data rejestracji w systemie (dzień - miesiąc - rok)
+
+62. Podpis przyjmującego formularz
+64. Identyfikator rejestrującego formularz w systemie
+
+65. Podpis rejestrującego formularz w systemie
+
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+Doręczanie następuje zgodnie z przepisami ustawy z dnia 29 sierpnia 1997 r. - Ordynacja podatkowa (Dz. U. z 2023 r. poz. 2383, z późn. zm.) na adres miejsca zamieszkania, o ile nie
+wskazano na adres do doręczeń (poz. 25) albo skrytki pocztowej (poz. 36).
+
+ZAP-3
+
+Dziennik Ustaw
+
+– 13 –
+
+Poz. 1367
+Załącznik nr 44)
+
+Załącznik nr 44)
+
+CRP KEP
+
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY. WYPEŁNIAĆ NA MASZYNIE, KOMPUTEROWO LUB RĘCZNIE DUŻYMI,
+DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+1. Identyfikator podatkowy NIP
+
+2. Numer dokumentu
+
+3. Status
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+NIP-8
+
+ZGŁOSZENIE IDENTYFIKACYJNE / ZGŁOSZENIE AKTUALIZACYJNE
+W ZAKRESIE DANYCH UZUPEŁNIAJĄCYCH1)
+
+Formularz przeznaczony dla podmiotów wpisanych do Krajowego Rejestru Sądowego (z wyłączeniem rejestru dłużników niewypłacalnych).
+Formularz służy zgłaszaniu i aktualizacji danych nieobjętych wpisem do Krajowego Rejestru Sądowego.
+Podstawa prawna:
+Ustawa z dnia 13 października 1995 r. o zasadach ewidencji i identyfikacji podatników i płatników (Dz. U. z 2024 r.
+poz. 375), zwana dalej „ustawą”,
+ustawa z dnia 29 czerwca 1995 r. o statystyce publicznej (Dz. U. z 2023 r. poz. 773, z późn. zm.),
+ustawa z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych (Dz. U. z 2024 r. poz. 497, z późn. zm.).
+Termin składania:
+Zgodnie z art. 5 ust. 2c i art. 9 ust. 1 ustawy oraz art. 43 ust. 5c i art. 44 ust. 2 ustawy o systemie ubezpieczeń
+społecznych i art. 42 ust. 6a ustawy o statystyce publicznej.
+Miejsce składania:
+
+Zgłoszenie składa się do naczelnika urzędu skarbowego właściwego w rozumieniu art. 4 ustawy.
+
+A. CEL I MIEJSCE ZŁOŻENIA ZGŁOSZENIA
+
+Podmioty, dla których przeznaczony jest formularz dokonują zgłoszenia i aktualizacji danych uzupełniających, o których mowa w ustawie
+oraz określonych w:
+− ustawie z dnia 29 czerwca 1995 r. o statystyce publicznej,
+− ustawie z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych.
+W poz. 4 zaznaczyć właściwy kwadrat: kwadrat nr 1 - gdy formularz jest składany jako zgłoszenie identyfikacyjne w zakresie danych
+uzupełniających, kwadrat nr 2 - gdy formularz jest składany jako zgłoszenie aktualizacyjne w zakresie danych uzupełniających. Zgłoszenie
+aktualizacyjne w zakresie danych uzupełniających jest składane w przypadku zmiany danych objętych zgłoszeniem, tzn. zmiany da nych
+składającego lub zmiany naczelnika urzędu skarbowego właściwego w sprawach ewidencji, lub zaistnienia nowych okoliczności.
+Zgłoszenie wypełnić w sposób kompletny, wszystkie nazwy podać w dokładnym brzmieniu.
+
+❑ 1. zgłoszenie identyfikacyjne w zakresie danych uzupełniających ❑ 2. zgłoszenie aktualizacyjne w zakresie danych uzupełniających
+
+4. Przeznaczenie formularza (zaznaczyć właściwy kwadrat):
+
+5. Naczelnik urzędu skarbowego, do którego jest adresowane zgłoszenie
+
+❑ 3. zgłoszenie aktualizacyjne związane z przejściem NIP na następcę prawnego
+
+B. DANE SKŁADAJĄCEGO
+B.1. DANE IDENTYFIKACYJNE
+6. Nazwa pełna
+
+7. Nazwa skrócona
+8. Numer podmiotu w Krajowym Rejestrze Sądowym
+
+9. Numer identyfikacyjny REGON
+
+B.2. INFORMACJA O NUMERACH IDENTYFIKACYJNYCH UZYSKANYCH W INNYCH KRAJACH
+
+Wypełnić tylko wówczas, gdy składający uzyskał numery służące identyfikacji dla celów podatkowych lub ubezpieczeń społecznych w innych
+krajach. W przypadku braku miejsca na wpisanie dalszych informacji sporządzić listę tych informacji odpowiednio, zgodnie z zakresem danych
+określonych w części B.2. (poz. 10-12). Formularz składany za pomocą środków komunikacji elektronicznej obejmuje listę.
+
+10. Kraj
+
+❑ 1. numer aktualny ❑ 2. numer nieaktualny
+
+11. Numer
+
+12. Powód zgłoszenia (zaznaczyć właściwy kwadrat):
+
+B.3. DANE KONTAKTOWE Wpisane niżej dane aktualizują poprzedni stan danych.
+
+Informacje podane w poz. 14, 16 i 18 podlegają udostępnieniu z rejestru REGON za zgodą składającego wyrażoną w poz. 13.
+
+13. Zgoda na udostępnienie danych z rejestru REGON
+16. Faks
+
+❑ 1. tak ❑ 2. nie
+
+17. Rezygnacja z faksu
+
+B.3.1. ADRES SKRYTKI POCZTOWEJ
+
+Podanie informacji o skrytce pocztowej nie jest obowiązkowe.
+20. Adres do doręczeń2)
+21. Kraj
+
+15. Rezygnacja z telefonu
+
+14. Telefon
+
+22. Województwo
+
+24. Gmina
+
+25. Ulica
+
+28. Kod pocztowy
+
+29. Miejscowość
+
+❑ 1. tak
+
+18. E-mail
+
+❑ 2. nie
+
+19. Rezygnacja z e-mail
+
+23. Powiat
+26. Nr domu
+
+30. Numer skrytki pocztowej
+
+31. Rezygnacja
+
+Formularz może być składany w charakterze zgłoszenia identyfikacyjnego albo zgłoszenia aktualizacyjnego w celu wskazania lub aktualizacji danych uzupełniających.
+Doręczanie następuje zgodnie z przepisami ustawy z dnia 29 sierpnia 1997 r. - Ordynacja podatkowa (Dz. U. z 2023 r. poz. 2383, z późn. zm.) na adres siedziby, o ile nie wskazano na adres miejsca
+prowadzenia działalności (poz. 32) albo skrytki pocztowej (poz. 20).
+
+4) Ze zmianą wprowadzoną przez § 1 pkt 2 rozporządzenia Ministra Finansów z dnia 20 grudnia 2022 r. zmieniającego rozporządzenie w sprawie wzorów formularzy zgłoszeń
+identyfikacyjnych i zgłoszeń aktualizacyjnych oraz zgłoszeń w zakresie danych uzupełniających (Dz. U. poz. 2785), które weszło w życie z dniem 1 stycznia 2023 r.
+
+27. Nr lokalu
+
+NIP-8
+
+Ze zmianą wprowadzoną przez § 1 pkt 2 rozporządzenia Ministra Finansów z dnia 20 grudnia 2022 r. zmieniającego rozporządzenie
+w sprawie wzorów formularzy zgłoszeń identyfikacyjnych i zgłoszeń aktualizacyjnych oraz zgłoszeń w zakresie danych uzupełniających (Dz. U. poz. 2785), które weszło w życie z dniem 1 stycznia 2023 r.
+
+Dziennik Ustaw
+
+– 14 –
+
+CRP KEP
+
+Poz. 1367
+
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY. WYPEŁNIAĆ NA MASZYNIE, KOMPUTEROWO LUB RĘCZNIE DUŻYMI,
+DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+B.4. ADRESY MIEJSC PROWADZENIA DZIAŁALNOŚCI
+
+W zgłoszeniu identyfikacyjnym w zakresie danych uzupełniających należy podać adresy wszystkich miejsc prowadzenia działalności (również
+hurtowni, magazynów, składów), a w zgłoszeniu aktualizacyjnym w zakresie danych uzupełniających stosownie do okoliczności i zmian.
+W przypadku braku miejsca na wpisanie dalszych adresów sporządzić listę adresów tych miejsc odpowiednio, zgodnie z zakresem części B.4.
+(poz. 33-43). Formularz składany za pomocą środków komunikacji elektronicznej obejmuje listę. W przypadku adresu nietypowego (np. sklep
+w przejściu podziemnym, działalność na terenie kraju) dane adresowe podać z możliwą dokładnością.
+
+32. Adres do doręczeń2)
+
+❑ 1. tak
+
+❑ 1. prowadzenie działalności pod tym adresem
+
+33. Powód zgłoszenia adresu (zaznaczyć właściwy kwadrat):
+34. Kraj
+
+35. Województwo
+
+37. Gmina
+
+38. Ulica
+
+41. Kod pocztowy
+
+42. Miejscowość
+
+❑ 2. nie
+
+❑ 2. zakończenie działalności pod tym adresem
+36. Powiat
+
+39. Nr domu
+
+40. Nr lokalu
+
+43. Określenie opisowe adresu nietypowego
+
+B.5. INFORMACJA O DOKUMENTACJI RACHUNKOWEJ
+44. Prowadzenie dokumentacji rachunkowej (zaznaczyć właściwy kwadrat):
+
+❑ 1. w biurze rachunkowym lub przez inny podmiot
+
+❑ 2. we własnym zakresie
+
+B.5.1. BIURO RACHUNKOWE lub inny podmiot prowadzący dokumentację rachunkową
+
+Należy wypełnić tylko wówczas, gdy dokumentacja jest prowadzona w imieniu składającego przez inny niż składający podmiot/biuro.
+* - dotyczy podmiotu niebędącego osobą fizyczną ** - dotyczy podmiotu będącego osobą fizyczną
+
+45. Identyfikator podatkowy NIP
+
+46. Nazwa pełna* / Nazwisko i imię **
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+B.5.2. ADRES MIEJSCA PRZECHOWYWANIA DOKUMENTACJI RACHUNKOWEJ
+47. Kraj
+
+48. Województwo
+
+50. Gmina
+
+51. Ulica
+
+54. Kod pocztowy
+
+55. Miejscowość
+
+49. Powiat
+52. Nr domu
+
+53. Nr lokalu
+
+C. INFORMACJE DOTYCZĄCE
+RACHUNKÓW BANKOWYCH LUB W SKOK
+
+Należy wskazywać rachunki , których posiadaczem jest składający. Poz. 56-57, 60-61 i 65-66 wypełniać wyłącznie dla rachunków zagranicznych.
+
+C.1. RACHUNKI ZWIĄZANE Z PROWADZONĄ DZIAŁALNOŚCIĄ
+
+W przypadku braku miejsca na wpisanie wszystkich rachunków należy sporządzić listę tych rachunków odpowiednio, zgodnie z zakresem
+danych określonych w części C.1.2. (poz. 60-64). Formularz składany za pomocą środków komunikacji elektronicznej obejmuje listę.
+
+C.1.1. RACHUNEK DO ZWROTU PODATKU LUB NADPŁATY
+56. Kraj siedziby banku (oddziału)
+
+57. Kod SWIFT
+
+58. Waluta, w której prowadzony jest rachunek
+└────┴────┴────┘
+
+59. Pełny numer rachunku
+
+Numer IBAN: └────┴───⏊───┴───┴───┴───⏊───┴───┴───┴───⏊───┴───┴───┴───⏊───┴───┴───┴───⏊───┴───┴───┴───⏊───┴───┴───┴───┘
+
+C.1.2. POZOSTAŁE RACHUNKI ZWIĄZANE Z PROWADZONĄ DZIAŁALNOŚCIĄ
+60. Kraj siedziby banku (oddziału)
+
+61. Kod SWIFT
+
+62. Waluta, w której prowadzony jest rachunek
+└────┴────┴────┘
+
+63. Pełny numer rachunku
+
+Numer IBAN:└────┴───⏊───┴───┴───┴───⏊───┴───┴───┴───⏊───┴───┴───┴───⏊───┴───┴───┴───⏊───┴───┴───┴───⏊───┴───┴───┴───┘
+
+64. Likwidacja rachunku
+
+C.2. RACHUNEK WŁAŚCIWY DO PRZEKAZANIA 1,5% PODATKU NA RZECZ ORGANIZACJI POŻYTKU PUBLICZNEGO
+Informacja jest realizacją obowiązku określonego w ustawie z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie
+(Dz. U. z 2023 r. poz. 571, z późn. zm.) i dotyczy wyłącznie podmiotu posiadającego status OPP.
+65. Kraj siedziby banku (oddziału)
+68. Pełny numer rachunku
+
+66. Kod SWIFT
+
+67. Waluta, w której prowadzony jest rachunek
+└────┴────┴────┘
+
+Numer IBAN:└────┴───⏊───┴───┴───┴───⏊───┴───┴───┴───⏊───┴───┴───┴───⏊───┴───┴───┴───⏊───┴───┴───┴───⏊───┴───┴───┴───┘
+
+Z wyjątkiem rachunku VAT w rozumieniu art. 2 pkt 37 ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług (Dz. U. z 2024 r. poz. 361, z późn. zm.).
+
+NIP-8
+
+Dziennik Ustaw
+
+– 15 –
+
+CRP KEP
+
+Poz. 1367
+
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY. WYPEŁNIAĆ NA MASZYNIE, KOMPUTEROWO LUB RĘCZNIE DUŻYMI,
+DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+D. FORMA ORGANIZACYJNA, POWIĄZANE PODMIOTY I DODATKOWE INFORMACJE
+69. Forma organizacyjna (zaznaczyć właściwy kwadrat)
+
+mający wyodrębnione jednostki
+❑ 1. podmiot
+wewnętrzne podlegające obowiązkowi
+ewidencyjnemu - jednostka macierzysta
+
+wyodrębniona jednostka
+❑ 2. wewnętrzna
+podlegająca
+
+obowiązkowi ewidencyjnemu
+
+niebędący wyodrębnioną
+❑ 3. podmiot
+jednostką wewnętrzną i niemający
+takich jednostek
+
+D.1. DANE JEDNOSTKI MACIERZYSTEJ
+
+Wypełnia tylko wyodrębniona jednostka wewnętrzna (zaznaczony w poz. 69 kwadrat nr 2). Poz. 70-72 wypełnić tylko w przypadku
+składania informacji o jednostce macierzystej w celu uzupełniania jej identyfikatora podatkowego NIP.
+
+70. Identyfikator podatkowy NIP
+
+71. Numer identyfikacyjny REGON
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+72. Nazwa pełna
+
+D.2. DANE WYODRĘBNIONEJ JEDNOSTKI WEWNĘTRZNEJ
+
+Wypełnia tylko jednostka macierzysta (zaznaczony w poz. 69 kwadrat nr 1). Poz. 73-75 wypełnić tylko w przypadku składania informacji
+o jednostce wewnętrznej w celu uzupełniania jej identyfikatora podatkowego NIP. W przypadku braku miejsca na wpisanie dalszych
+informacji należy sporządzić listę tych informacji odpowiednio, zgodnie z zakresem danych określonych w części D.2. (poz. 73-75). Formularz
+składany za pomocą środków komunikacji elektronicznej obejmuje listę.
+
+73. Identyfikator podatkowy NIP
+
+74. Numer identyfikacyjny REGON
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+75. Nazwa pełna
+
+D.3. DANE WSPÓLNIKÓW SPÓŁKI OSOBOWEJ WPISANEJ DO KRS
+
+Wypełnić w przypadku składania informacji o wspólniku w celu uzupełniania jego identyfikatora podatkowego NIP. W przypadku braku
+miejsca na wpisanie dalszych informacji należy sporządzić listę tych informacji odpowiednio, zgodnie z zakresem danych określonych
+w części D.3. (poz. 76-79). Formularz składany za pomocą środków komunikacji elektronicznej obejmuje listę.
+
+* - dotyczy podmiotu niebędącego osobą fizyczną
+
+** - dotyczy wspólnika będącego osobą fizyczną
+
+76. Rodzaj podmiotu (zaznaczyć właściwy kwadrat):
+
+❑ 1. wspólnik niebędący osobą fizyczną ❑ 2. osoba fizyczna
+
+77. Nazwa pełna * / Nazwisko, pierwsze imię, data urodzenia **
+78. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić)
+
+79. Numer identyfikacyjny REGON *
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+76. Rodzaj podmiotu (zaznaczyć właściwy kwadrat):
+
+❑ 1. wspólnik niebędący osobą fizyczną ❑ 2. osoba fizyczna
+
+77. Nazwa pełna * / Nazwisko, pierwsze imię, data urodzenia **
+78. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić)
+
+79. Numer identyfikacyjny REGON *
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+D.4. DODATKOWE INFORMACJE
+
+80. Płatnik składek na ubezpieczenia społeczne w rozumieniu ustawy
+o systemie ubezpieczeń społecznych (zaznaczyć właściwy kwadrat):
+
+❑ 1. tak
+
+❑ 2. nie
+
+81. Data powstania obowiązku opłacania składek (dzień – miesiąc – rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+82. Wyrejestrowanie z ubezpieczenia ostatniej osoby, za którą płatnik ma obowiązek składania dokumentów ubezpieczeniowych (dzień – miesiąc – rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+83. Przeważający rodzaj działalności statutowej (według Polskiej Klasyfikacji Działalności - PKD). Dotyczy podmiotu podlegającego
+wpisowi do rejestru stowarzyszeń, innych organizacji społecznych i zawodowych, fundacji oraz samodzielnych publicznych
+zakładów opieki zdrowotnej4).
+
+84. Kod PKD
+
+85. Status szczególny (we właściwych kwadratach należy wpisać znak „+”, a w przypadku utraty statusu znak „-”):
+
+❑ 1. bank lub inna instytucja finansowa
+❑ 2. zakład pracy chronionej
+
+└────┴────┘ └────┴────┘
+
+- └────┘
+
+❑ 3. zakład aktywności zawodowej
+❑ 4. podmiot należący do kategorii podmiotów o istotnym znaczeniu gospodarczym
+lub społecznym, w odniesieniu do którego zadania są wykonywane
+przez naczelnika urzędu skarbowego innego niż właściwy miejscowo
+
+4) Dla organizacji członkowskich pięcioznakowy kod podklasy PKD należy wybrać z zakresu działu 94 (obejmującego działalność organizacji członkowskich). Klasyfikacja PKD jest dostępna na stronie
+internetowej Głównego Urzędu Statystycznego www.stat.gov.pl.
+
+NIP-8
+
+Dziennik Ustaw
+
+– 16 –
+
+CRP KEP
+
+Poz. 1367
+
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY. WYPEŁNIAĆ NA MASZYNIE, KOMPUTEROWO LUB RĘCZNIE DUŻYMI,
+DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+86. Procentowy udział własności w ogólnej wartości kapitału
+Jeżeli podmiot należy do jednego właściciela lub właścicieli reprezentujących ten sam rodzaj
+własności należy podać we właściwej kratce liczbę 100. W przypadku własności mieszanej
+suma udziałów musi równać się 100.
+
+87. Powierzchnia ogólna gospodarstwa rolnego5)
+hektary
+
+88. Powierzchnia użytków rolnych6)
+
+własność:
+
+Skarbu Państwa
+
+hektary
+
+89. Przewidywana liczba pracujących7)
+
+państwowych osób prawnych
+jednostek samorządu terytorialnego lub samorządowych osób prawnych
+
+90. Adres strony internetowej8)
+
+krajowych osób fizycznych
+pozostałych krajowych jednostek prywatnych
+osób zagranicznych
+
+E. INFORMACJA O ZAŁĄCZNIKACH
+
+W poz. 91 wskazać dołączone listy. Składając formularz za pomocą środków komunikacji elektronicznej pominąć poz. 91. W poz. 92 zaznaczyć
+dołączone dokumenty albo ich uwierzytelnione lub poświadczone urzędowo kopie (art. 5 ust. 4a i art. 9 ust. 6 pkt 1 ustawy).
+91. Lista, o której mowa w części: (zaznaczyć właściwe kwadraty):
+
+❑ B.2. ❑ B.4. ❑ C.1. ❑ D.2. ❑ D.3.
+
+92. Dołączone dokumenty (zaznaczyć właściwy kwadrat):
+
+❑ 1. pełnomocnictwo ❑ 2. postanowienie sądu o ustanowieniu kuratora
+
+F. DANE I PODPISY OSÓB REPREZENTUJĄCYCH SKŁADAJĄCEGO (spośród uprawnionych do
+
+reprezentowania składającego). W poz. 96, 100, 104 i 108 wskazać funkcję osoby uprawnionej do reprezentowania składającego, wynikającą ze sposobu
+reprezentacji, np. dyrektor, członek zarządu, wspólnik, prokurent, pełnomocnik, kurator sądowy, syndyk.
+93. Data wypełnienia formularza (dzień – miesiąc – rok)
+
+94. Imię
+
+95. Nazwisko
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+99. Nazwisko
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+103. Nazwisko
+
+104. Podpis osoby reprezentującej składającego
+
+105. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić)
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+106. Imię
+
+100. Podpis osoby reprezentującej składającego
+
+101. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić)
+102. Imię
+
+96. Podpis osoby reprezentującej składającego
+
+97. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić)
+98. Imię
+
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+107. Nazwisko
+
+108. Podpis osoby reprezentującej składającego
+
+109. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić)
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+G. ADNOTACJE URZĘDU SKARBOWEGO (część nie jest wypełniana w przypadku zgłoszenia w postaci elektronicznej)
+110. Uwagi urzędu skarbowego
+
+111. Identyfikator przyjmującego formularz
+113. Data rejestracji w systemie (dzień - miesiąc - rok)
+
+112. Podpis przyjmującego formularz
+114. Identyfikator rejestrującego formularz
+w systemie
+
+115. Podpis rejestrującego formularz w systemie
+
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+Powierzchnia ogólna gospodarstwa rolnego to powierzchnia użytków rolnych, lasów i gruntów leśnych, pozostałych gruntów (np. pod zabudowaniami, ogrodami ozdobnymi, wodami śródlądowymi).
+Powierzchnia użytków rolnych to powierzchnia sklasyfikowana w ewidencji gruntów i budynków jako użytki rolne.
+Liczba pracujących to liczba osób wykonujących pracę przynoszącą im zarobek w formie wynagrodzenia lub dochód bez względu na miejsce i czas jej trwania.
+Podanie adresu oznacza zgodę na jego udostępnienie w rejestrze REGON.
+
+Pouczenie
+
+Za wykroczenie skarbowe dotyczące obowiązków, o których mowa w art. 81 Kodeksu karnego skarbowego, grozi kara grzywny.
+
+NIP-8

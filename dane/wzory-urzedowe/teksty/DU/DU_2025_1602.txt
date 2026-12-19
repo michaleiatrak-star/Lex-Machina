@@ -1,0 +1,102 @@
+ŹRÓDŁO: Dz.U. 2025 poz. 1602 (ELI DU/2025/1602) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2025/1602/text.pdf
+SHA-256 PDF: 12cce307601befb1b0351692ddc4e1c987edb5e44bc04c7472f8800af8f9daf4
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2025/1602; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 24 listopada 2025 r.
+Poz. 1602
+ROZPORZĄDZENIE
+MINISTRA OBRONY NARODOWEJ
+z dnia 18 listopada 2025 r.
+w sprawie wzoru oraz formy wniosku o wypłatę zryczałtowanego zwrotu kosztów dojazdu do miejscowości,
+w której funkcjonariusz Służby Kontrwywiadu Wojskowego albo Służby Wywiadu Wojskowego pełni służbę
+Na podstawie art. 67 ust. 11 ustawy z dnia 9 czerwca 2006 r. o służbie funkcjonariuszy Służby Kontrwywiadu Wojskowego oraz Służby Wywiadu Wojskowego (Dz. U. z 2025 r. poz. 694, 718 i 1366) zarządza się, co następuje:
+§ 1. Wzór wniosku o wypłatę zryczałtowanego zwrotu kosztów dojazdu do miejscowości, w której funkcjonariusz Służby
+Kontrwywiadu Wojskowego albo Służby Wywiadu Wojskowego pełni służbę, jest określony w załączniku do rozporządzenia.
+§ 2. Funkcjonariusz Służby Kontrwywiadu Wojskowego albo Służby Wywiadu Wojskowego składa wniosek, o którym
+mowa w § 1, w formie pisemnej w postaci papierowej opatrzonej własnoręcznym podpisem.
+§ 3. Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia.
+Minister Obrony Narodowej: z up. P. Bejda
+
+Dziennik Ustaw
+
+Poz. 1602
+Załącznik –do2 –rozporządzenia Ministra Obrony Narodowej
+z dnia 18 listopada 2025 r. (Dz. U.
+Załącznik do rozporządzenia Ministra Obrony Narodowej
+…..)
+z dnia 18 listopada 2025 r. (Dz. U.poz.
+poz. 1602)
+
+WZÓR
+WZÓR
+
+...............................................................................
+(imię (imiona) i nazwisko funkcjonariusza)
+
+..................................................................
+(miejscowość i data)
+
+................................................................................
+(jednostka organizacyjna Służby Kontrwywiadu
+Wojskowego / Służby Wywiadu Wojskowego*,
+w której funkcjonariusz pełni służbę)
+................................................................................
+(miejscowość, w której funkcjonariusz pełni
+służbę)
+................................................................................
+(adres zamieszkania funkcjonariusza)
+................................................................................
+(numer telefonu kontaktowego funkcjonariusza)
+
+SZEF
+SŁUŻBY KONTRWYWIADU WOJSKOWEGO /
+SŁUŻBY WYWIADU WOJSKOWEGO*
+
+WNIOSEK
+o wypłatę zryczałtowanego zwrotu kosztów dojazdu do miejscowości, w której
+funkcjonariusz Służby Kontrwywiadu Wojskowego / Służby Wywiadu Wojskowego*
+pełni służbę
+Na podstawie art. 67 ust. 2 ustawy z dnia 9 czerwca 2006 r. o służbie funkcjonariuszy Służby
+Kontrwywiadu Wojskowego oraz Służby Wywiadu Wojskowego (Dz. U. z 2025 r. poz. 694,
+z późn. zm.) wnoszę o wypłatę zryczałtowanego zwrotu kosztów dojazdu do miejscowości,
+w której pełnię służbę.
+Najkrótsza odległość drogą publiczną od granic administracyjnych miejscowości, w której
+zamieszkuję, do granic administracyjnych miejscowości, w której pełnię służbę, wynosi
+............ km.
+
+Dziennik Ustaw
+
+Poz. 1602
+
+Zryczałtowany zwrot kosztów dojazdu do miejscowości, w której pełnię służbę, należy
+wypłacić:
+□ w formie gotówkowej albo
+□ w formie bezgotówkowej – na numer rachunku bankowego lub innego rachunku płatniczego:
+...................................................................................................................................................
+(numer rachunku)
+
+.......................................................................
+(podpis funkcjonariusza)
+
+Akceptuję / Nie akceptuję*
+...............................................................
+Szef
+Służby Kontrwywiadu Wojskowego /
+Służby Wywiadu Wojskowego*
+
+OŚWIADCZENIE
+Jestem świadomy(-ma) odpowiedzialności karnej za złożenie fałszywego oświadczenia.
+
+............................................................
+
+.......................................................................
+
+(miejscowość i data)
+
+(podpis funkcjonariusza)
+
+* Niewłaściwe skreślić.

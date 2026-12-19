@@ -1,0 +1,163 @@
+ŹRÓDŁO: Dz.U. 2018 poz. 365 (ELI DU/2018/365) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2018/365/text.pdf
+SHA-256 PDF: 29a45d5d363f16a36d9174d0d4915588725c55891c20a6036d76aac6a8fbf59e
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2018/365; wzory_urzedowe.py sprawdz --online)
+
+Krzysztof Madej
+Data:
+2018.02.13
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 13 lutego 2018 r.
+Poz. 365
+ROZPORZĄDZENIE
+MINISTRA SPRAWIEDLIWOŚCI
+z dnia 8 lutego 2018 r.
+w sprawie określenia wzoru formularza powiadomienia państwa członkowskiego Unii Europejskiej
+o kontroli i utrwalaniu treści rozmów telefonicznych, które będą, są lub były prowadzone na jego terytorium
+bez pomocy technicznej z jego strony1)
+Na podstawie art. 589zd § 4 ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego (Dz. U. z 2017 r. poz. 1904
+i 2405 oraz z 2018 r. poz. 5, 106, 138 i 201) zarządza się, co następuje:
+§ 1. Określa się wzór formularza powiadomienia o kontroli i utrwalaniu treści rozmów telefonicznych, który stanowi
+załącznik do rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia.
+Minister Sprawiedliwości: Z. Ziobro
+
+Niniejsze rozporządzenie dokonuje w zakresie swojej regulacji wdrożenia dyrektywy Parlamentu Europejskiego i Rady 2014/41/UE
+z dnia 3 kwietnia 2014 r. w sprawie europejskiego nakazu dochodzeniowego w sprawach karnych (Dz. Urz. UE L 130 z 01.05.2014,
+str. 1–36).
+
+Załącznik do rozporządzenia
+
+Dziennik Ustaw
+
+Ministra Sprawiedliwości z dnia 8Poz. 365
+lutego
+2018 r. (poz. )
+Załącznik do rozporządzenia Ministra Sprawiedliwości
+z dnia 8 lutego 2018 r. (poz. 365)
+
+WZÓR
+WZÓR
+
+POWIADOMIENIE
+Niniejszy formularz służy do powiadomienia państwa członkowskiego o operacji kontroli
+i utrwalania treści rozmów telefonicznych, która będzie, jest lub była prowadzona na jego
+terytorium bez pomocy technicznej z jego strony. Niniejszym
+
+powiadamia się
+
+………………………. (powiadamiane państwo członkowskie) o operacji
+
+kontroli
+
+i utrwalania treści rozmów telefonicznych.
+A.1) WŁAŚCIWY ORGAN
+Urzędowa nazwa właściwego organu przechwytującego państwa członkowskiego:
+…………………………………………………………………………………………………..
+Imię i nazwisko przedstawiciela: ..…..…………………………………………………………
+Zajmowane stanowisko (tytuł/stopień):
+…………………………………………………………………………………………………...
+Adres: …………………………………………………………………………………………...
+…………………………………………………………………………………………………..
+…………………………………………………………………………………………………..
+Numer telefonu: (nr kierunkowy państwa) (nr kierunkowy miejscowości) ……………………
+Numer faksu: (nr kierunkowy państwa) (nr kierunkowy miejscowości) ……………………….
+Adres poczty elektronicznej: ……………………………………………………………………
+Sygnatura sprawy: ………………………………………………………………………………
+Data wydania: ………………………………………………………………………………......
+Języki, w których można się kontaktować z ww. organem: ……………………………………
+…………………………………………………………………………………………………...
+
+Organ, z którym należy się kontaktować w dalszej korespondencji z państwem wydającym.
+
+Dziennik Ustaw
+
+Poz. 365
+
+B. INFORMACJE DOTYCZĄCE KONROLI I UTRWALANIA TREŚCI ROZMÓW
+TELEFONICZNYCH
+I. Aktualna sytuacja:
+Niniejsze powiadomienie jest dokonywane (proszę zaznaczyć odpowiednie pole):
+
+przed kontrolą i utrwalaniem treści rozmów telefonicznych
+
+w trakcie kontroli i utrwalania treści rozmów telefonicznych
+
+po kontroli i utrwaleniu treści rozmów telefonicznych
+
+II. (Przewidywany) okres kontroli i utrwalania treści rozmów telefonicznych (o ile
+wiadomy organowi wydającemu): ………………..., począwszy od ...........................
+………………………………………………………………………………………...
+III. Cel kontroli i utrwalania treści rozmów telefonicznych: (numer telefonu, numer IP
+lub adres poczty elektronicznej) ..................................................................................
+………………………………………………………………………………………...
+IV. Tożsamość osób, których dotyczy operacja
+Proszę podać wszelkie znane informacje o tożsamości osoby fizycznej (osób
+fizycznych) lub osoby prawnej (osób prawnych), wobec której (których) toczy się
+(toczą się) lub może (mogą) się toczyć postępowanie(-nia):
+1) Osoba fizyczna
+Nazwisko: …………………………………….…………………………………
+Imię (imiona): ………………………………………………...…………………
+Inne nazwisko(-ka) (jeżeli dotyczy): ..…………………………………………..
+Pseudonimy (jeżeli dotyczy): …………………………………………………...
+Płeć: ……………………………………………………………….…………….
+Obywatelstwo: ……………………………………………………….………….
+Numer identyfikacyjny lub numer ubezpieczenia społecznego: …………….….
+Data urodzenia: ………………………………………………………………….
+Miejsce urodzenia: ………………………………………………………………
+
+Dziennik Ustaw
+
+Poz. 365
+
+Miejsce pobytu lub znany adres (jeżeli aktualny adres nie jest znany, proszę
+podać ostatni znany adres): …….……………………………………………….
+…………………………………………………………………………………...
+...............................................................................................................................
+Języki zrozumiałe dla danej osoby: ….………………………………………….
+
+2) Osoba prawna
+Nazwa: ....................................................................................................................
+Forma prawna: ……………………………………………………………………
+Nazwa skrócona, nazwa powszechnie używana lub nazwa handlowa (jeżeli
+dotyczy): ………………………………………………………………………….
+Siedziba: .................................................................................................................
+Numer nadany przy rejestracji: …………………………………………………..
+Adres siedziby: …………………………………………………………………...
+Imię i nazwisko oraz dane kontaktowe przedstawiciela osoby prawnej: ...………
+…………………………………………………………………………………….
+V. Informacje dotyczące celu kontroli i utrwalania treści rozmów telefonicznych:
+Proszę podać wszelkie konieczne informacje, w tym opis sprawy, kwalifikację
+prawną przestępstwa oraz przepis ustawy/kodeksu mający zastosowanie, tak aby
+powiadamiany organ mógł ocenić następujące elementy:
+
+czy kontrola i utrwalanie treści rozmów telefonicznych byłaby dozwolona
+w podobnej sprawie krajowej oraz czy uzyskany materiał może zostać
+wykorzystany w postępowaniu sądowym
+
+jeżeli kontrola i utrwalenie treści rozmów telefonicznych już nastąpiło − czy
+materiał może zostać wykorzystany w postępowaniu sądowym
+
+……………………………………………………………………………………….
+……………………………………………………………………………………….
+……………………………………………………………………………………….
+……………………………………………………………………………………….
+……………………………………………………………………………………….
+………………………………………………………………………………………..
+
+Dziennik Ustaw
+
+Poz. 365
+
+………………………………………………………………………………………..
+………………………………………………………………………………..……....
+………………………………………………………………………………………..
+Uwaga: Sprzeciw wobec kontroli i utrwalania treści rozmów telefonicznych lub
+wykorzystania już utrwalonego materiału należy zgłosić nie później niż 96 godzin
+od otrzymania niniejszego powiadomienia.
+C. PODPIS I DATA
+Podpis: …………………………………………………………………………………
+Pieczęć urzędowa (jeżeli dostępna):

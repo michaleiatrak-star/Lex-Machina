@@ -1,0 +1,48 @@
+ŹRÓDŁO: Dz.U. 2017 poz. 2068 (ELI DU/2017/2068) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2017/2068/text.pdf
+SHA-256 PDF: 13907a875a4b16dd6c75888411191e3709d51604ffa9055fddf4a4a4a73ecacb
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2017/2068; wzory_urzedowe.py sprawdz --online)
+
+Marek Głuch
+Data:
+2017.11.08
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 8 listopada 2017 r.
+Poz. 2068
+ROZPORZĄDZENIE
+MINISTRA CYFRYZACJI 1)
+z dnia 31 października 2017 r.
+w sprawie wzoru wniosku o udostępnienie albo przekazanie danych z centralnej ewidencji pojazdów
+Na podstawie art. 80cf ust. 1 ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym (Dz. U. z 2017 r. poz. 1260
+i 1926) zarządza się, co następuje:
+§ 1. Rozporządzenie określa wzór wniosku o udostępnienie albo przekazanie danych z centralnej ewidencji pojazdów,
+o którym mowa w art. 80c ust. 5, art. 80cc ust. 2, art. 80cd ust. 2 i art. 80ce ust. 2 ustawy z dnia 20 czerwca 1997 r. – Prawo
+o ruchu drogowym, stanowiący załącznik do rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie z dniem 13 listopada 2017 r.2)
+Minister Cyfryzacji: A. Streżyńska
+
+Minister Cyfryzacji kieruje działem administracji rządowej – informatyzacja, na podstawie § 1 ust. 2 rozporządzenia Prezesa Rady
+Ministrów z dnia 17 listopada 2015 r. w sprawie szczegółowego zakresu działania Ministra Cyfryzacji (Dz. U. poz. 1910 i 2090).
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Cyfryzacji z dnia 20 lipca 2016 r. w sprawie wzoru wniosku
+o udostępnienie danych z centralnej ewidencji pojazdów (Dz. U. poz. 1148 i 2090), które traci moc z dniem 13 listopada 2017 r.
+w związku z art. 3 pkt 1 lit. e tiret czwarte ustawy z dnia 15 września 2017 r. o zmianie ustawy – Prawo o ruchu drogowym oraz
+niektórych innych ustaw (Dz. U. poz. 1926).
+
+Dziennik Ustaw
+
+– 2 –
+
+Poz. 2068
+Załącznik do rozporządzenia Ministra Cyfryzacji
+z dnia 31 października 2017 r. (poz. 2068)
+
+WZÓR
+
+Dziennik Ustaw
+
+– 3 –
+
+Poz. 2068

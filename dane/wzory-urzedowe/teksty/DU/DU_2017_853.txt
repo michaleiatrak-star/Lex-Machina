@@ -1,0 +1,1407 @@
+ŹRÓDŁO: Dz.U. 2017 poz. 853 (ELI DU/2017/853) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2017/853/text.pdf
+SHA-256 PDF: 5f89a1990f65b4aa6a62345f9a32be3ec9ceb06f40c1d4795d44adc9d5fc224d
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2017/853; wzory_urzedowe.py sprawdz --online)
+
+Krzysztof Madej
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 27 kwietnia 2017 r.
+Poz. 853
+ROZPORZĄDZENIE
+MINISTRA Rozwoju i FINANSÓW 1)
+z dnia 25 kwietnia 2017 r.
+w sprawie wzorów deklaracji podatkowej dla podatku od gier
+Na podstawie art. 76 ustawy z dnia 19 listopada 2009 r. o grach hazardowych (Dz. U. z 2016 r. poz. 471, 1948 i 2260
+oraz z 2017 r. poz. 88 i 379) zarządza się, co następuje:
+§ 1. Określa się wzory deklaracji podatkowej dla podatku od gier:
+
+POG-5 – deklaracja dla podatku od gier przeznaczona dla wszystkich podatników podatku od gier z wyłączeniem
+podatników w pokerze rozgrywanym w formie turnieju gry pokera, stanowiąca załącznik nr 1 do rozporządzenia;
+
+POG-5/A – załącznik do deklaracji dla podatku od gier POG-5 przeznaczony dla podatników prowadzących kasyna
+gry, salony gry bingo pieniężne oraz urządzających zakłady wzajemne i loterie audioteksowe, stanowiący załącznik
+nr 2 do rozporządzenia;
+
+POG-5/C – załącznik do deklaracji dla podatku od gier POG-5 przeznaczony dla podatników urządzających gry objęte monopolem państwa, stanowiący załącznik nr 3 do rozporządzenia;
+
+POG-5/D – załącznik do deklaracji dla podatku od gier POG-5 przeznaczony dla podatników urządzających grę bingo
+fantowe i loterię fantową, inne niż urządzane przez sieć Internet, stanowiący załącznik nr 4 do rozporządzenia;
+
+POG-P – deklaracja dla podatku od gier przeznaczona dla płatników podatku od gier urządzających turniej gry pokera,
+stanowiąca załącznik nr 5 do rozporządzenia.
+§ 2. Wzory, o których mowa w § 1, stosuje się począwszy od rozliczenia podatku od gier za kwiecień 2017 r.
+
+§ 3. Traci moc rozporządzenie Ministra Finansów z dnia 27 stycznia 2010 r. w sprawie wzorów deklaracji podatkowej
+dla podatku od gier (Dz. U. z 2014 r. poz. 1089).
+§ 4. Rozporządzenie wchodzi w życie z dniem 1 maja 2017 r.
+Minister Rozwoju i Finansów: wz. W. Janczyk
+
+Minister Rozwoju i Finansów kieruje działem administracji rządowej – finanse publiczne, na podstawie § 1 ust. 2 pkt 2 rozporządzenia
+Prezesa Rady Ministrów z dnia 30 września 2016 r. w sprawie szczegółowego zakresu działania Ministra Rozwoju i Finansów (Dz. U.
+poz. 1595).
+
+Dziennik Ustaw
+
+2017 r. (poz.
+
+Załacznik nr 1
+
+2017 r. (poz.
+
+Załacznik nr 1
+
+Poz. 853
+
+Załączniki do rozporządzenia Ministra Rozwoju
+i Finansów z dnia 25 kwietnia 2017 r. (poz. 853)
+
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA ORGAN. WYPEŁNIĆ NA MASZYNIE, KOMPUTEROWO LUB RĘCZNIE, DUŻYMI,
+DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+1. Identyfikator Podatkowy NIP/ numer PESEL (niepotrzebne skreslić) podatnika
+
+2. Nr dokumentu
+
+3. Status
+
+1. Identyfikator Podatkowy NIP/ numer PESEL (niepotrzebne skreslić) podatnika
+
+2. Nr dokumentu
+
+3. Status
+
+Załącznik nr 1
+
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA ORGAN. WYPEŁNIĆ NA MASZYNIE, KOMPUTEROWO LUB RĘCZNIE, DUŻYMI,
+DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+POG-5
+
+DEKLARACJA DLA PODATKU OD GIER
+DEKLARACJA
+PODATKU OD GIER
+4. Miesiąc
+5. Rok
+
+POG-5
+
+4. Miesiąc
+
+5. Rok
+
+Deklaracja jest przeznaczona dla wszystkich podatników podatku od gier z wyłączeniem podatników w pokerze rozgrywanym w
+formie turnieju gry pokera.
+Podstawa
+Art. 75 ust. 1 ustawy
+z dnia 19 podatników
+listopada 2009
+r. o grach
+(Dz. U. z 2016
+r. poz. 471,
+z późn. zm.),
+zwanej dalej
+Deklaracja jest przeznaczona
+dla wszystkich
+podatku
+odhazardowych
+gier z wyłączeniem
+podatników
+w pokerze
+rozgrywanym
+prawna:
+formie turnieju gry „ustawą”.
+pokera.
+Podatnicy podatku od gier, zwani dalej „podatnikami”, z wyłączeniem podatników w pokerze rozgrywanym w formie turnieju gry
+Składający:
+Podstawa
+Art. 75 ust. 1 ustawy z dnia 19 listopada 2009 r. o grach hazardowych (Dz. U. z 2016 r. poz. 471, z późn. zm.), zwanej dalej
+pokera.
+prawna:
+„ustawą”.
+Termin składania:
+10 dnia podatku
+miesiącaodnastępującego
+po „podatnikami”,
+miesiącu, którego
+dotyczy rozliczenie
+(art. w
+75pokerze
+ust. 1 ustawy).
+Podatnicy
+gier, zwani dalej
+z wyłączeniem
+podatników
+rozgrywanym w formie turnieju gry
+Miejsce
+Składający:
+Naczelnik
+urzędu skarbowego właściwy zgodnie z art. 77 ustawy, zwany dalej „organem”.
+pokera.
+składania:
+Termin składania:
+Do 10 dnia miesiąca następującego po miesiącu, którego dotyczy rozliczenie (art. 75 ust. 1 ustawy).
+Miejsce
+MIEJSCE I Naczelnik
+CEL SKŁADANIA
+DEKLARACJI
+urzędu skarbowego
+właściwy zgodnie z art. 77 ustawy, zwany dalej „organem”.
+składania:
+6. Organ, do którego jest składana deklaracja
+
+A. MIEJSCE I CEL SKŁADANIA DEKLARACJI
+7. Cel złożenia formularza (zaznaczyć właściwy kwadrat):
+6. Organ, do którego jest składana deklaracja
+1. złożenie deklaracji
+
+2. korekta deklaracji 1)
+
+7. Cel złożenia formularza (zaznaczyć właściwy kwadrat):
+B. DANE
+PODATNIKA
+
+1) podmiotów będących osobami fizycznymi
+2. korekta deklaracji
+** - dotyczy
+
+1. złożenie deklaracji
+* - dotyczy podmiotów niebędących osobami fizycznymi
+
+B. DANE PODATNIKA
+B.1.* DANE
+IDENTYFIKACYJNE
+- dotyczy podmiotów
+niebędących osobami fizycznymi
+
+** - dotyczy podmiotów będących osobami fizycznymi
+
+8. Rodzaj podatnika (zaznaczyć właściwy kwadrat):
+
+1. podatnik niebędący osobą fizyczną
+B.1. DANE IDENTYFIKACYJNE
+
+ 2. osoba fizyczna
+
+9. Nazwa pełna * / Nazwisko, pierwsze imię, data urodzenia **
+8. Rodzaj podatnika (zaznaczyć właściwy kwadrat):
+
+ 2. osoba fizyczna
+
+1. podatnik niebędący osobą fizyczną
+REGON
+9. Nazwa
+pełna
+* / Nazwisko, pierwsze imię, data urodzenia **
+
+REGON * SIEDZIBY * / ADRES ZAMIESZKANIA LUB MIEJSCA WYKONYWANIA
+B.2.10.ADRES
+DZIAŁALNOŚCI OBJĘTEJ ZEZWOLENIEM **
+B.2.
+SIEDZIBY 12.
+* /Województwo
+ADRES ZAMIESZKANIA LUB MIEJSCA13.WYKONYWANIA
+11. ADRES
+Kraj
+Powiat
+DZIAŁALNOŚCI OBJĘTEJ ZEZWOLENIEM **
+14. Gmina
+11. Kraj
+
+15. Ulica
+12. Województwo
+
+18. Miejscowość
+14. Gmina
+
+15. Ulica
+
+13. Powiat
+
+Miejscowość
+C. 18.
+INFORMACJE
+O ZAŁĄCZNIKACH
+
+19. Kod pocztowy
+
+20. Poczta
+
+19. Kod pocztowy
+
+20. Poczta
+
+16. Nr domu
+
+17. Nr lokalu
+
+16. Nr domu
+
+17. Nr lokalu
+
+W poz. 21-23 należy podać liczbę dołączonych załączników.
+
+POG-5/A
+C. INFORMACJE
+O ZAŁĄCZNIKACH
+
+POG-5/C
+
+W poz. 21-23 należy podać liczbę dołączonych załączników.
+
+POG-5/A
+
+POG-5/D
+
+POG-5/C
+
+POG-5/D
+
+POG-5(2)
+
+POG-5(2)
+
+Dziennik Ustaw
+
+Poz. 853
+
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA ORGAN. WYPEŁNIĆ NA MASZYNIE, KOMPUTEROWO LUB RĘCZNIE, DUŻYMI,
+DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA ORGAN. WYPEŁNIĆ NA MASZYNIE, KOMPUTEROWO LUB RĘCZNIE, DUŻYMI,
+
+DRUKOWANYMI
+LITERAMI, CZARNYM
+LUBGIER
+NIEBIESKIM KOLOREM.
+D. ZESTAWIENIE
+PODATKU
+
+D. ZESTAWIENIE PODATKU
+OD GIER
+Załącznik
+POG-5/A
+
+Zbiorcze zestawienie podatku
+
+Załącznik
+
+Należy wpisać sumę kwot podatku z poz. 54 poszczególnych załączników
+
+POG-5/A
+POG-5/C
+
+POG-5/C
+POG-5/D
+
+Należy wpisać sumę kwot podatku z poz. 54 poszczególnych załączników
+Należy wpisać kwotę podatku z poz. 53 załącznika
+
+Należy
+podatku
+z poz.z 53
+załącznika
+Należy wpisać
+wpisać kwotę
+sumę kwot
+podatku
+poz.
+18 poszczególnych załączników
+POG-5/D
+Razem
+
+Należy
+wpisać
+sumę
+z poz. 18 poszczególnych załączników
+Suma kwot
+z poz.
+odkwot
+24 dopodatku
+Razem
+
+E. ROZLICZENIE
+OD GIER
+Suma kwot z poz. od 24PODATKU
+do 26
+
+Zbiorcze zestawienie podatku
+
+Nadpłata wpłat dziennych za poprzedni okres rozliczeniowy
+E. ROZLICZENIE
+PODATKU OD GIER
+
+Kwota z poz. 31 deklaracji złożonej za poprzedni okres lub wynikająca z decyzji
+Nadpłata
+wpłat dziennych
+poprzedni
+okres
+rozliczeniowy
+Wpłaty dzienne
+podatku odzagier
+liczbowych
+dokonane
+za okres, którego dotyczy deklaracja (tylko dla
+załącznika
+POG-5/C)
+Kwota
+z poz.
+31 deklaracji złożonej za poprzedni okres lub wynikająca z decyzji
+Należy wpisać kwotę z poz. 10 załącznika POG-5/C
+Wpłaty dzienne podatku od gier liczbowych dokonane za okres, którego dotyczy deklaracja (tylko dla
+Podatek do
+zapłaty
+załącznika
+POG-5/C)
+Należy
+wpisać
+kwotę
+z poz.odjąć
+10 załącznika
+POG-5/C
+Od kwoty
+z poz.
+27 należy
+sumę kwot
+z poz. 28 i 29. Jeżeli różnica jest liczbą ujemną, należy wpisać 0
+
+Podatek
+zapłaty
+Nadpłatado
+wpłat
+dziennych do rozliczenia w następnym okresie rozliczeniowym
+z poz. z27
+należy
+sumę
+kwotkwotę
+z poz.z 28
+i 29.
+Od kwoty
+sumy kwoty
+poz.
+28 i odjąć
+29 należy
+odjąć
+poz.
+27.Jeżeli
+Jeżeliróżnica
+różnicajest
+jestliczbą
+liczbąujemną,
+ujemną,należy
+należywpisać
+wpisać00
+Nadpłata wpłat dziennych do rozliczenia w następnym okresie rozliczeniowym
+
+F. PODPIS
+PODATNIKA
+PEŁNOMOCNIKA
+Od sumy kwoty
+z poz. 28 i 29 należyLUB
+odjąć kwotę
+z poz. 27. Jeżeli różnica jest liczbą ujemną, należy wpisać 0
+32. Nazwisko PODATNIKA LUB PEŁNOMOCNIKA
+F. PODPIS
+
+34. Nazwisko
+Telefon kontaktowy (pole nieobowiązkowe)
+
+33. Imię
+
+33. Adres
+Imię e-mail (pole nieobowiązkowe)
+
+kontaktowydeklaracji
+(pole nieobowiązkowe)
+36. Telefon
+Data sporządzenia
+(dzień - miesiąc - rok)
+
+Adres
+e-mail (pole nieobowiązkowe)
+37. Podpis podatnika
+pełnomocnika
+
+36. Data sporządzenia
+deklaracji
+- (dzień - miesiąc - rok)
+
+37. Podpis podatnika lub pełnomocnika
+
+G. ADNOTACJE ORGANU
+38. Uwagi organu
+
+G. ADNOTACJE ORGANU
+38. Uwagi organu
+
+39. Identyfikator przyjmującego formularz
+
+40. Podpis przyjmującego formularz
+
+39. Identyfikator przyjmującego formularz
+
+40. Podpis przyjmującego formularz
+
+Objaśnienie
+Zgodnie z art. 81 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2017 r. poz. 201, z późn. zm).
+
+Objaśnienie
+Pouczenia
+Zgodnie z art. 81 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa
+(Dz. U. z 2017 r. poz. 201, z późn. zm).
+W przypadku niewpłacenia w obowiązującym terminie kwoty z poz. 30 lub wpłacenia jej w niepełnej wysokości niniejsza deklaracja stanowi
+podstawę do wystawienia tytułu wykonawczego, zgodnie z przepisami
+ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym
+Pouczenia
+w administracji
+(Dz. U. z 2016wr.obowiązującym
+poz. 599, z późn.
+zm.). kwoty z poz. 30 lub wpłacenia jej w niepełnej wysokości niniejsza deklaracja stanowi
+przypadku niewpłacenia
+terminie
+Za podaniedo
+nieprawdy
+lub zatajenie
+prawdy i przez tozgodnie
+narażenie
+na uszczuplenie
+grozi17odpowiedzialność
+w Kodeksie
+karnym
+podstawę
+wystawienia
+tytułu wykonawczego,
+z podatku
+przepisami
+ustawy z dnia
+czerwca 1966 r.przewidziana
+o postępowaniu
+egzekucyjnym
+skarbowym.
+administracji (Dz. U. z 2016 r. poz. 599, z późn. zm.).
+
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie podatku na uszczuplenie grozi odpowiedzialność przewidziana w Kodeksie karnym
+skarbowym.
+
+POG-5(2)
+
+POG-5(2)
+
+Dziennik Ustaw
+
+Poz. 853
+Załącznik nr 2
+
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA ORGAN. WYPEŁNIĆ NA MASZYNIE, KOMPUTEROWO LUB RĘCZNIE, DUŻYMI,
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA ORGAN. WYPEŁNIĆ NA MASZYNIE, KOMPUTEROWO LUB RĘCZNIE, DUŻYMI,
+DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+1. Identyfiktor Podatkowy NIP podatnika
+1. Identyfiktor Podatkowy NIP podatnika
+
+2. Nr dokumentu
+2. Nr dokumentu
+
+3. Status
+3. Status
+
+POG-5/A
+POG-5/A
+
+4. Numer załącznika
+4. Numer załącznika
+
+ZAŁĄCZNIKDO
+DODEKLARACJI
+DEKLARACJIDLA
+DLAPODATKU
+PODATKUOD
+ODGIER
+GIERPOG-5
+POG-5
+ZAŁĄCZNIK
+5. Miesiąc
+5. Miesiąc
+
+6. Rok
+6. Rok
+
+Załącznikjest
+jestprzeznaczony
+przeznaczonydla
+dlapodatników
+podatnikówpodatku
+podatkuododgier
+gierprowadzących
+prowadzącychkasyna
+kasynagry,
+gry,salony
+salonygry
+grybingo
+bingopieniężne
+pieniężneoraz
+oraz
+Załącznik
+urządzających
+zakłady
+wzajemne
+loterie
+audioteksowe.
+urządzających zakłady wzajemne i loterie audioteksowe.
+
+DANEIDENTYFIKACYJNE
+IDENTYFIKACYJNEPODATNIKA
+PODATNIKA
+A.A.DANE
+7. Nazwa pełna
+7. Nazwa pełna
+8. REGON
+8. REGON
+
+DANEOOZEZWOLENIU/KONCESJI
+ZEZWOLENIU/KONCESJIWWprzypadku
+przypadkugdy
+gdyw wramach
+ramachwłaściwości
+właściwościmiejscowej
+miejscowejjednego
+jednegonaczelnika
+naczelnikaurzędu
+urzędu
+B.B.DANE
+skarbowego
+podatnik
+posiada
+więcej
+jedno
+zezwolenie/koncesję,
+podatnik
+powinien
+złożyć
+tyle
+załączników,
+zezwoleń/koncesji
+posiada.
+skarbowego
+podatnik
+posiada
+więcej
+niżniż
+jedno
+zezwolenie/koncesję,
+podatnik
+powinien
+złożyć
+tyle
+załączników,
+ileile
+zezwoleń/koncesji
+posiada.
+9. Numer zezwolenia/koncesji
+9. Numer zezwolenia/koncesji
+
+10. Data wydania zezwolenia/koncesji (dzień - miesiąc - rok)
+10. Data wydania zezwolenia/koncesji (dzień - miesiąc - rok)
+
+11. Organ wydający zezwolenie/koncesję
+11. Organ wydający zezwolenie/koncesję
+
+OBLICZENIEWYSOKOŚCI
+WYSOKOŚCIPODATKU
+PODATKUOD
+ODGIER
+GIER
+C.C.OBLICZENIE
+
+Podstawa
+Podstawa
+opodatkowania
+opodatkowania
+
+Rodzajgry
+gryhazardowej
+hazardowej
+Rodzaj
+Gry cylindryczne w
+Gry cylindryczne w
+kasynie
+kasynie
+
+Gry na automatach w
+Gry na automatach w
+kasynie
+kasynie
+
+Kasynagry
+Kasyna
+
+Salony gry
+C.5 Salony gry
+bingopieniężne
+pieniężne
+bingo
+
+Gry w karty z wyłączeniem
+Gry w karty z wyłączeniem
+pokera rozgrywanego w
+pokera rozgrywanego w
+formie turnieju gry pokera
+formie turnieju gry pokera
+Gra w kości
+Gra w kości
+Gra bingo pieniężne
+Gra bingo pieniężne
+
+Stawkapodatku
+podatku
+Stawka
+
+Wysokośćpodatku
+podatku
+Wysokość
+
+Należy podać kolejny numer załącznika.
+Należy
+podać kolejny numer załącznika.
+W przypadku gdy suma wypłaconych lub uzyskanych wygranych jest wyższa niż suma wpłaconych stawek, w kolumnie Podstawa opodatkowania należy wpisać 0.
+W przypadku gdy suma wypłaconych lub uzyskanych wygranych jest wyższa niż suma wpłaconych stawek, w kolumnie Podstawa opodatkowania należy wpisać 0.
+
+POG-5/A
+POG-5/A
+
+Dziennik Ustaw
+
+C.10
+C.10
+C.11
+
+Poz. 853
+
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA ORGAN. WYPEŁNIĆ NA MASZYNIE, KOMPUTEROWO LUB RĘCZNIE, DUŻYMI,
+DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+POLA
+JASNE WYPEŁNIA
+PODATNIK, POLA CIEMNE WYPEŁNIA
+ORGAN. WYPEŁNIĆ NA MASZYNIE,
+KOMPUTEROWO LUB RĘCZNIE,
+29. DUŻYMI,
+Odgadywanie
+wyników
+DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+współzawodnictwa ludzi
+wyników
+– Odgadywanie
+zakłady urządzane
+w punktach
+współzawodnictwa
+ludzi
+przyjmowania
+zakładów
+wzajemnych
+– zakłady urządzane w punktach
+Odgadywanie
+wyników
+przyjmowania zakładów wzajemnych
+współzawodnictwa ludzi
+wyników
+- Odgadywanie
+zakłady urządzane
+przez sieć Internet
+współzawodnictwa ludzi
+Odgadywanie
+wynikówprzez sieć Internet
+- zakłady urządzane
+współzawodnictwa zwierząt
+Odgadywanie
+wyników
+– zakłady urządzane
+w punktach
+współzawodnictwa
+zwierząt
+przyjmowania
+zakładów
+wzajemnych
+– zakłady urządzane w punktach
+Odgadywanie wyników
+przyjmowania zakładów wzajemnych
+Zakłady współzawodnictwa zwierząt
+Odgadywanie
+wyników
+- zakłady
+urządzane
+przez sieć Internet
+wzajemne
+Zakłady współzawodnictwa zwierząt
+Zdarzenia
+wirtualne
+wzajemne - zakłady urządzane przez sieć Internet
+– zakłady urządzane w punktach
+Zdarzenia wirtualne
+przyjmowania
+zakładów wzajemnych
+– zakłady urządzane w punktach
+przyjmowania
+zakładów wzajemnych
+Zdarzenia
+wirtualne
+
+C.11
+C.12
+C.12
+C.13
+
+% 38.
+
+% 41.
+
+- zakłady urządzane przez sieć Internet
+Zdarzenia wirtualne
+Pozostałe
+zakładów
+wzajemnych
+- zakładyrodzaje
+urządzane
+przez sieć
+Internet 45.
+– zakłady urządzane w punktach
+Pozostałe rodzaje
+zakładów
+wzajemnych 45.
+przyjmowania
+zakładów
+wzajemnych
+– zakłady urządzane w punktach
+Pozostałe
+rodzaje
+zakładów
+wzajemnych
+przyjmowania
+zakładów
+wzajemnych
+- zakłady urządzane przez sieć Internet
+Pozostałe rodzaje zakładów wzajemnych
+- zakłady urządzane przez sieć Internet 51.
+
+% 44.
+% 44.
+
+C.13
+C.14 Loterie audioteksowe
+
+% 32.
+
+% 35.
+
+% 47.
+% 47.
+% 50.
+% 50.
+
+% 53.
+% 53.
+
+Suma kwot podatku z wierszy od C.1 do C.14. Kwotę tę należy przenieść do poz. 24 deklaracji POG-5
+
+Loterie audioteksowe
+C.14 Razem
+
+Razem
+
+Suma kwot podatku z wierszy od C.1 do C.14. Kwotę tę należy przenieść do poz. 24 deklaracji POG-5
+
+POG-5A(2)
+POG-5A(2)
+
+% 54.
+
+Dziennik Ustaw
+
+Poz. 853
+Załącznik nr 3
+Załącznik nr 3
+
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA ORGAN. WYPEŁNIĆ NA MASZYNIE, KOMPUTEROWO LUB RĘCZNIE, DUŻYMI,
+DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+Załącznik nr 3
+
+1. Identyfiktor Podatkowy NIP
+podatnika
+2. Nr dokumentu
+3. DUŻYMI,
+Status
+POLA
+JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA ORGAN. WYPEŁNIĆ
+NA MASZYNIE, KOMPUTEROWO LUB RĘCZNIE,
+DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+1. Identyfiktor Podatkowy NIP podatnika
+
+2. Nr dokumentu
+
+3. Status
+
+POG-5/C
+POG-5/C
+ZAŁĄCZNIK DO DEKLARACJI DLA PODATKU OD GIER POG-5
+ZAŁĄCZNIK DO DEKLARACJIzaDLA PODATKU OD GIER POG-5
+4. Miesiąc
+
+5. Rok
+
+4. Miesiąc
+
+5. Rok
+
+Załącznik jest przeznaczony dla podatników podatku od gier urządzających gry objęte monopolem państwa.
+Załącznik
+jestIDENTYFIKACYJNE
+przeznaczony dla podatników
+podatku od gier urządzających gry objęte monopolem państwa.
+DANE
+PODATNIKA
+6. Nazwa pełna
+
+A. DANE IDENTYFIKACYJNE PODATNIKA
+6. Nazwa pełna
+7. REGON
+7. REGON
+
+B. DANE O REALIZACJI MONOPOLU PAŃSTWA
+8. Dane o utworzeniu jednoosobowej spółki Skarbu Państwa - art. 5 ust. 2
+
+9. Data utworzenia (dzień - miesiąc - rok)
+
+B.ustawy
+DANE O REALIZACJI MONOPOLU PAŃSTWA
+8. Dane o utworzeniu jednoosobowej spółki Skarbu Państwa - art. 5 ust. 2
+ustawy
+
+9. Data utworzenia (dzień - miesiąc - rok)
+
+C. WYSOKOŚĆ WPŁAT DZIENNYCH PODATKU OD GIER LICZBOWYCH
+
+Wpłaty dzienne podatku od gier liczbowych dokonane za okres, którego dotyczy deklaracja
+
+C. WYSOKOŚĆ
+WPŁAT DZIENNYCH PODATKU OD GIER LICZBOWYCH
+Kwotę tę należy przenieść do poz. 29 deklaracji POG-5
+Wpłaty dzienne podatku od gier liczbowych dokonane za okres, którego dotyczy deklaracja
+
+Podstawa
+
+Rodzaj gry hazardowej
+Gry liczbowe
+
+Gry inne niż
+urządzane
+przez
+sieć niż
+Gry inne
+Internet
+urządzane
+przez sieć
+Internet
+
+Gry liczbowe
+Loterie
+pieniężne
+Loterie
+pieniężne
+telebingo
+natelebingo
+automatach
+(w salonach gier)1)
+
+Gry na automatach
+(wliczbowe
+salonach gier)
+
+Gry liczbowe
+Loterie
+pieniężne
+
+D.10
+D.10
+
+Gry urządzane
+przez sieć
+Internet
+Gry urządzane
+przez sieć
+Internet
+
+Loterie
+pieniężne
+telebingo
+telebingo 1)
+cylindryczne
+Gry odpowiadające
+Gry cylindryczne
+zasadom
+gier na
+automatach1)
+Gry odpowiadające
+w karty gier
+zasadom
+automatach
+Gry w karty 1)
+
+Podstawa
+opodatkowania
+
+Stawka podatku
+
+14.11.
+
+15.12.
+
+17.14.
+
+18.15.
+
+20.17.
+
+21.18.
+
+23.20.
+
+24.21.
+
+26.23.
+
+27.24.
+
+29.26.
+
+30.27.
+
+32.29.
+
+33.30.
+
+35.32.
+
+36.33.
+
+38.35.
+
+39.36.
+
+D. OBLICZENIE
+WYSOKOŚCI
+OD GIER
+Kwotę tę należy przenieść
+do poz. 29 deklaracjiPODATKU
+POG-5
+
+D. OBLICZENIE
+WYSOKOŚCI
+PODATKU
+OD GIER
+Rodzaj gry
+hazardowej
+opodatkowania
+
+Wysokość podatku
+
+Stawka podatku
+
+Wysokość podatku zł
+
+16.13.
+19.16.
+22.19.
+25.22.
+28.25.
+31.28.
+34.31.
+37.34.
+40.37.
+
+POG-5/C(2)
+
+POG-5/C(2)
+
+Dziennik Ustaw
+
+Poz. 853
+
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD CELNY. WYPEŁNIĆ NA MASZYNIE, KOMPUTEROWO LUB RĘCZNIE, DUŻYMI,
+DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+D.11
+
+Gra w kości
+
+Loterie
+fantowe
+w kości
+
+D.12
+D.14
+
+bingo
+fantowe
+bingo
+pieniężne
+
+Razem
+
+Suma kwot podatku z Loterie
+wierszy fantowe
+od D.1 do D.14. Kwotę tę należy przenieść do poz. 25 deklaracji POG-5
+
+D.13
+D.11
+
+D.13
+
+45. NA MASZYNIE, KOMPUTEROWO LUB RĘCZNIE,
+44. WYPEŁNIA URZĄD CELNY. WYPEŁNIĆ
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE
+DUŻYMI,
+bingo pieniężne
+DRUKOWANYMIGra
+LITERAMI,
+CZARNYM LUB NIEBIESKIM KOLOREM.
+
+D.12
+
+D.14
+
+Gra bingolub
+fantowe
+W przypadku gdy suma wypłaconych
+uzyskanych wygranych jest wyższa niż suma wpłaconych stawek, w kolumnie Podstawa opodatkowania należy wpisać 0.
+
+Razem
+
+Suma kwot podatku z wierszy od D.1 do D.14. Kwotę tę należy przenieść do poz. 25 deklaracji POG-5
+
+W przypadku gdy suma wypłaconych lub uzyskanych wygranych jest wyższa niż suma wpłaconych stawek, w kolumnie Podstawa opodatkowania należy wpisać 0.
+
+POG-5/C(2)
+
+POG-5/C(2)
+
+Dziennik Ustaw
+
+Poz. 853
+Załącznik
+Załączniknrnr
+Załącznik nr 4
+
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA ORGAN. WYPEŁNIĆ NA MASZYNIE, KOMPUTEROWO LUB RĘCZNIE, DUŻYMI,
+DRUKOWANYMI
+LITERAMI,
+CZARNYM
+LUBCIEMNE
+NIEBIESKIM
+KOLOREM.
+POLA
+JASNE WYPEŁNIA
+PODATNIK,
+POLA
+WYPEŁNIA
+ORGAN. WYPEŁNIĆ NA MASZYNIE, KOMPUTEROWO LUB RĘCZNIE, DUŻYMI,
+DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+1. Identyfikator Podatkowy NIP / numer PESEL (niepotrzebne skreslić) podatnika
+1. Identyfikator Podatkowy NIP / numer PESEL (niepotrzebne skreslić) podatnika
+
+2. Nr dokumentu
+2. Nr dokumentu
+
+3. Status
+3. Status
+
+POG-5/D
+POG-5/D
+
+4. Numer załącznika
+4. Numer załącznika
+
+ZAŁĄCZNIK DO DEKLARACJI DLA PODATKU OD GIER POG-5
+ZAŁĄCZNIK DO DEKLARACJI DLA PODATKU OD GIER POG-5
+5. Miesiąc
+5. Miesiąc
+
+6. Rok
+6. Rok
+
+Załącznik jest przeznaczony dla podatników podatku od gier urządzających grę bingo fantowe i loterię fantową, inne niż urządzane przez sieć Internet.
+Załącznik jest przeznaczony dla podatników podatku od gier urządzających grę bingo fantowe i loterię fantową, inne niż urządzane przez sieć Internet.
+
+A. DANE IDENTYFIKACYJNE PODATNIKA
+A. DANE
+IDENTYFIKACYJNE
+PODATNIKA
+* - dotyczy
+podmiotu niebędącego osobą
+fizyczną
+
+** - dotyczy podmiotu będącego osobą fizyczną
+** - dotyczy podmiotu będącego osobą fizyczną
+
+7. Nazwa
+pełna *podmiotu
+/ Nazwisko,
+pierwsze imię,
+data urodzenia
+* - dotyczy
+niebędącego
+osobą
+fizyczną **
+7. Nazwa pełna * / Nazwisko, pierwsze imię, data urodzenia **
+
+8. REGON *
+8. REGON *
+
+B. DANE O ZEZWOLENIU
+B. DANE
+O ZEZWOLENIU
+W przypadku
+gdy w ramach właściwości miejscowej jednego naczelnika urzędu skarbowego podatnik posiada więcej niż jedno zezwolenie,
+przypadku
+gdy w
+ramach
+podatnik
+powinien
+złożyć
+tyle właściwości
+załączników,miejscowej
+ile zezwoleńjednego
+posiadanaczelnika urzędu skarbowego podatnik posiada więcej niż jedno zezwolenie,
+podatnik powinien złożyć tyle załączników, ile zezwoleń posiada
+9. Numer zezwolenia
+9. Numer zezwolenia
+
+10. Data wydania zezwolenia (dzień - miesiąc - rok)
+10. Data wydania zezwolenia (dzień - miesiąc - rok)
+
+11. Organ wydający zezwolenie
+11. Organ wydający zezwolenie
+
+C. OBLICZENIE WYSOKOŚCI PODATKU OD GIER
+C. OBLICZENIE WYSOKOŚCI PODATKU OD GIER
+Podstawa
+Podstawa
+opodatkowania
+opodatkowania
+
+Rodzaj gry hazardowej
+Rodzaj gry hazardowej
+Gra bingo fantowe
+Gra bingo fantowe
+
+Loteria fantowa
+Loteria fantowa
+Razem
+Suma kwot z poz. 14 i 17.
+Razem
+Kwotękwot
+z poz.
+18 należy
+przenieść do poz. 26 deklaracji POG-5
+Suma
+z poz.
+14 i 17.
+Kwotę z poz. 18 należy przenieść do poz. 26 deklaracji POG-5
+
+Wysokość podatku
+Wysokość podatku
+
+Stawka
+Stawka
+podatku
+podatku
+
+Należy podać kolejny numer załącznika.
+Należy podać kolejny numer załącznika.
+
+POG-5/D(2)
+POG-5/D(2)
+
+Dziennik Ustaw
+
+Poz. 853
+Załącznik nr 5
+
+POLA JASNE WYPEŁNIA PŁATNIK, POLA CIEMNE WYPEŁNIA ORGAN. WYPEŁNIAĆ NA MASZYNIE, KOMPUTEROWO LUB RĘCZNIE, DUŻYMI,
+DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+2. Nr dokumentu
+
+1. Identyfikator Podatkowy NIP płatnika
+
+3. Status
+
+POG-P
+DEKLARACJA DLA PODATKU OD GIER
+
+4. Miesiąc
+
+5. Rok
+
+Deklaracja jest przeznaczona dla płatników podatku od gier urządzających turniej gry pokera.
+Podstawa prawna:
+
+Art. 75 ust. 6 ustawy z dnia 19 listopada 2009 r. o grach hazardowych (Dz. U. z 2016 r. poz. 471, z późn. zm.), zwanej dalej
+„ustawą”.
+
+Składający:
+
+Płatnik podatku od gier urządzający turniej gry pokera.
+
+Termin składania:
+
+Do 20 dnia miesiąca następującego po miesiącu, którego dotyczy rozliczenie (art. 75 ust. 6 ustawy).
+
+Miejsce składania:
+
+Naczelnik urzędu skarbowego właściwy zgodnie z art. 77 ustawy, zwany dalej „organem”.
+
+A. MIEJSCE I CEL SKŁADANIA DEKLARACJI
+6. Organ, do którego jest składana deklaracja
+7. Cel złożenia formularza (zaznaczyć właściwy kwadrat):
+
+1. złożenie deklaracji
+
+2. korekta deklaracji 1)
+
+B. DANE PŁATNIKA
+B.1. DANE IDENTYFIKACYJNE
+8. Nazwa pełna
+
+9. REGON
+
+B.2. ADRES SIEDZIBY
+10. Kraj
+
+11. Województwo
+
+13. Gmina
+
+12. Powiat
+
+14. Ulica
+
+15. Nr domu
+
+17. Miejscowość
+
+18. Kod pocztowy
+
+16. Nr lokalu
+
+19. Poczta
+
+C. OBLICZENIE WYSOKOŚCI PODATKU OD GIER
+Podstawa opodatkowania
+
+Stawka podatku
+
+Wysokość podatku
+
+Kwota potrąconego wynagrodzenia z tytułu terminowego wpłacenia podatku - zgodnie z art. 28 ustawy z
+dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2017 r. poz. 201, z późn. zm.)
+
+Podatek do zapłaty
+
+Od kwoty z poz. 22 należy odjąć kwotę z poz. 23
+
+D. PODPIS OSOBY ODPOWIEDZIALNEJ ZA OBLICZENIE I POBRANIE PODATKU LUB
+PEŁNOMOCNIKA PŁATNIKA
+25. Nazwisko
+
+26. Imię
+
+27. Telefon kontaktowy (pole nieobowiązkowe)
+
+28. Adres e-mail (pole nieobowiązkowe)
+
+29. Data sporządzenia deklaracji (dzień - miesiąc - rok)
+
+30. Podpis osoby odpowiedzialnej za obliczenie i pobranie podatku lub
+pełnomocnika płatnika
+
+POG-P
+
+Dziennik Ustaw
+
+– 10 –
+
+Poz. 853
+
+POLA JASNE WYPEŁNIA PŁATNIK, POLA CIEMNE WYPEŁNIA ORGAN. WYPEŁNIAĆ NA MASZYNIE, KOMPUTEROWO LUB RĘCZNIE, DUŻYMI,
+POLA JASNE WYPEŁNIA PŁATNIK, POLA CIEMNE WYPEŁNIA ORGAN. WYPEŁNIAĆ NA MASZYNIE, KOMPUTEROWO LUB RĘCZNIE, DUŻYMI,
+DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+E. ADNOTACJE
+ADNOTACJE ORGANU
+ORGANU
+31. Uwagi organu
+31. Uwagi organu
+
+32. Identyfikator przyjmującego formularz
+32. Identyfikator przyjmującego formularz
+
+33. Podpis przyjmującego formularz
+33. Podpis przyjmującego formularz
+
+Objaśnienie
+Objaśnienie
+
+Zgodnie z art. 81 ustawy z dnia 29 sierpnia 1997 r. - Ordynacja podatkowa (Dz. U. z 2017 r. poz. 201, z późn. zm.).
+Zgodnie z art. 81 ustawy z dnia 29 sierpnia 1997 r. - Ordynacja podatkowa (Dz. U. z 2017 r. poz. 201, z późn. zm.).
+
+Pouczenia
+
+Pouczenia
+W przypadku niewpłacenia w obowiązującym terminie kwoty z poz. 24
+lub wpłacenia jej w niepełnej wysokości, niniejsza deklaracja stanowi podstawę
+W przypadku
+w obowiązującym
+terminie
+kwoty z poz.
+24 lub
+wpłacenia
+jej w niepełnej
+niniejsza
+deklaracja stanowi
+podstawę
+wystawienianiewpłacenia
+tytułu wykonawczego,
+zgodnie
+z przepisami
+ustawy
+z dnia
+17 czerwca
+1966 r. wysokości,
+o postępowaniu
+egzekucyjnym
+w administracji
+wystawienia
+tytułu
+wykonawczego,
+zgodnie
+przepisami
+ustawy
+z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji
+(Dz. U. z 2016 r. poz. 599, z późn. zm.).
+(Dz.
+U. z 2016obowiązkom
+r. poz. 599, zpłatnika
+późn. zm.).
+uchybienie
+grozi odpowiedzialność przewidziana w Kodeksie karnym skarbowym.
+Za uchybienie obowiązkom płatnika grozi odpowiedzialność przewidziana w Kodeksie karnym skarbowym.
+
+POG-P
+POG-P

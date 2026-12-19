@@ -1,0 +1,457 @@
+ŹRÓDŁO: Dz.U. 2017 poz. 97 (ELI DU/2017/97) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2017/97/text.pdf
+SHA-256 PDF: 1dbb923961d7c2e0dada72205f7543dd3071f7de82f84f66b6723cd7baeae31d
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2017/97; wzory_urzedowe.py sprawdz --online)
+
+Marek Głuch
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 16 stycznia 2017 r.
+Poz. 97
+ROZPORZĄDZENIE
+MINISTRA RODZINY, PRACY I POLITYKI SPOŁECZNEJ 1)
+z dnia 30 grudnia 2016 r.
+w sprawie określenia wzoru sprawozdania centrum integracji społecznej
+Na podstawie art. 5 ust. 6 ustawy z dnia 13 czerwca 2003 r. o zatrudnieniu socjalnym (Dz. U. z 2016 r. poz. 1828) zarządza się, co następuje:
+§ 1. Rozporządzenie określa wzór sprawozdania centrum integracji społecznej zawierającego dane dotyczące:
+
+liczby pracowników zatrudnionych w okresie sprawozdawczym;
+
+liczby uczestników, z uwzględnieniem podziału na grupy osób, o których mowa w art. 1 ust. 2 ustawy z dnia 13 czerwca 2003 r. o zatrudnieniu socjalnym;
+
+liczby uczestników usamodzielnionych ekonomicznie;
+
+liczby uczestników objętych reintegracją zawodową i społeczną;
+
+usług kierowanych do uczestników w ramach reintegracji zawodowej i społecznej;
+
+wykonania planu finansowego za poprzedni rok, z uwzględnieniem przyznanych dotacji, wypłaconych świadczeń
+integracyjnych i premii motywacyjnych;
+
+preliminarza wydatków i przychodów na rok bieżący.
+§ 2. Określa się wzór sprawozdania centrum integracji społecznej, który stanowi załącznik do rozporządzenia.
+§ 3. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.2)
+Minister Rodziny, Pracy i Polityki Społecznej: E. Rafalska
+
+Minister Rodziny, Pracy i Polityki Społecznej kieruje działem administracji rządowej – zabezpieczenie społeczne, na podstawie § 1
+ust. 2 pkt 2 rozporządzenia Prezesa Rady Ministrów z dnia 17 listopada 2015 r. w sprawie szczegółowego zakresu działania Ministra
+Rodziny, Pracy i Polityki Społecznej (Dz. U. poz. 1905).
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Pracy i Polityki Społecznej z dnia 9 października 2007 r.
+w sprawie określenia wzoru sprawozdania przedstawianego przez centrum integracji społecznej (Dz. U. poz. 1421), które utraciło
+moc na podstawie art. 1 pkt 3 lit. b ustawy z dnia 5 sierpnia 2015 r. o zmianie ustawy o zatrudnieniu socjalnym oraz niektórych
+innych ustaw (Dz. U. poz. 1567) z dniem 24 października 2015 r.
+
+Załącznik do rozporządzenia Ministra Rodziny,
+Pracy i Polityki Społecznej z dnia 30 grudnia2016 r.
+Poz. 97
+(poz. .........)
+
+Dziennik Ustaw
+
+WZÓR
+
+Załącznik do rozporządzenia Ministra Rodziny, Pracy
+i Polityki Społecznej z dnia 30 grudnia 2016 r. (poz. 97)
+
+WZÓR
+
+SPRAWOZDANIE
+CENTRUM INTEGRACJI SPOŁECZNEJ ZA ROK ...................
+CZĘŚĆ I. DANE OGÓLNE
+
+NAZWA
+
+REGON
+
+ADRES
+
+NAZWA INSTYTUCJI TWORZĄCEJ
+CENTRUM
+
+(ulica, kod pocztowy, miejscowość, dane
+kontaktowe służbowe – telefon, faks, e-mail)
+
+1) Jednostka samorządu terytorialnego
+2) Organizacja pozarządowa
+3) Kościelna osoba prawna
+
+4) Spółdzielnia socjalna założona przez
+osoby prawne
+DATA PRZYZNANIA STATUSU
+CENTRUM
+
+(data wydania przez wojewodę decyzji
+administracyjnej o przyznaniu statusu po raz
+pierwszy)
+
+Data przyznania statusu po raz kolejny
+Data przyznania statusu po raz kolejny
+DATA ROZPOCZĘCIA DZIAŁALNOŚCI
+FORMA PRAWNA, W JAKIEJ
+UTWORZONO CENTRUM
+
+(dotyczy tylko Centrów tworzonych przez
+jednostki samorządu terytorialnego)
+
+Jednostka budżetowa
+
+Samorządowy zakład budżetowy
+
+Dziennik Ustaw
+
+Poz. 97
+
+CZĘŚĆ II. ROZLICZENIE OTRZYMANYCH DOTACJI
+1. OTRZYMANE DOTACJE
+Wyszczególnienie
+
+Kwota otrzymana
+Kwota wydatkowana
+(w tys. zł)
+(w tys. zł)
+w roku sprawozdawczym
+
+Dotacje ogółem
+
+w tym:
+
+z tego:
+
+z budżetu gminy
+na pierwsze wyposażenie
+na działalność
+
+w tym:
+
+z tego:
+
+z budżetu województwa
+na pierwsze wyposażenie
+na działalność
+
+inne
+2. WYKORZYSTANIE DOTACJI
+Wyszczególnienie
+
+Wydatkowana kwota
+(w tys. zł)
+
+Wykorzystanie dotacji (ogółem)
+na pierwsze wyposażenie Centrum
+
+przystosowanie do potrzeb uczestników zajęć
+w Centrum pomieszczeń przeznaczonych na
+reintegrację zawodową i społeczną
+wyposażenie pomieszczeń oraz przygotowanie
+stanowisk pracy, w tym zakup maszyn i urządzeń
+niezbędnych do prowadzenia działalności, o której
+mowa w art. 9 ustawy1)
+zakup surowców, materiałów i narzędzi niezbędnych
+do rozpoczęcia działalności
+na okres pierwszych 3 miesięcy działalności Centrum
+
+w tym:
+
+w tym:
+
+(dotyczy tylko nowo utworzonego Centrum)
+
+(dotyczy tylko nowo utworzonego Centrum)
+
+na bieżącą działalność Centrum
+
+Ustawa z dnia 13 czerwca 2003 r. o zatrudnieniu socjalnym (Dz. U. z 2016 r. poz. 1828).
+
+Dziennik Ustaw
+
+Poz. 97
+
+CZĘŚĆ III. LICZBA PRACOWNIKÓW ZATRUDNIONYCH W CENTRUM
+W OKRESIE SPRAWOZDAWCZYM
+Wyszczególnienie
+
+Liczba osób ogółem
+
+Nawiązanie zatrudnienia
+
+Ustanie zatrudnienia
+
+Przeciętne zatrudnienie
+
+Pracownicy zatrudnieni w pełnym wymiarze czasu pracy
+
+w tym:
+
+pracownik socjalny
+
+instruktor zawodu
+
+pracownicy odpowiedzialni za dany rodzaj
+działalności, o którym mowa w art. 9 ustawy1)
+
+w tym:
+
+Pracownicy zatrudnieni w niepełnym wymiarze czasu pracy
+
+pracownik socjalny
+
+instruktor zawodu
+
+w tym:
+
+w tym:
+
+osoby prowadzące reintegrację zawodową
+i społeczną, zaliczające się do kadry Centrum
+psycholog
+terapeuta
+doradca zawodowy
+pośrednik pracy
+
+pracownicy odpowiedzialni za dany rodzaj
+działalności, o którym mowa w art. 9 ustawy1)
+osoby prowadzące reintegrację zawodową
+i społeczną, zaliczające się do kadry Centrum
+psycholog
+terapeuta
+doradca zawodowy
+pośrednik pracy
+
+Dziennik Ustaw
+
+Poz. 97
+
+Inna kadra Centrum (wymienić jaka):
+Osoby skierowane do pracy w Centrum przez powiatowy
+urząd pracy na podstawie art. 16 ust. 1 pkt 1 lit. b ustawy1)
+
+CZĘŚĆ IV. LICZBA UCZESTNIKÓW OBJĘTYCH REINTEGRACJĄ ZAWODOWĄ
+I SPOŁECZNĄ ORAZ USAMODZIELNIONYCH EKONOMICZNIE
+1. Struktura uczestników
+Liczba osób, które
+
+Wyszczególnienie
+
+rozpoczęły
+zajęcia
+
+Uczestnicy zajęć (ogółem)
+
+Osoby bezdomne realizujące
+indywidualny program wychodzenia
+z bezdomności
+
+Osoby uzależnione od alkoholu
+
+Osoby uzależnione od narkotyków lub
+innych środków odurzających
+
+Osoby chore psychicznie
+
+Osoby długotrwale bezrobotne
+
+Osoby zwalniane z zakładów karnych,
+mające trudności w integracji ze
+środowiskiem
+Uchodźcy realizujący indywidualny
+program integracji
+
+Osoby niepełnosprawne
+
+Inni
+
+uczestniczyły
+w zajęciach
+
+ukończyły
+zajęcia
+
+Dziennik Ustaw
+
+Poz. 97
+
+2. Liczba uczestników korzystających z usług reintegracji zawodowej i społecznej
+Liczba osób, które
+
+Wyszczególnienie
+
+rozpoczęły
+
+Korzystający z usług (ogółem)
+
+w tym:
+
+Warsztaty zawodowe w ramach
+działalności wytwórczej, handlowej lub
+usługowej prowadzonej przez Centrum,
+o której mowa w art. 9 ustawy1)
+warsztat nr 1........................................
+...............................................................
+warsztat nr 2........................................
+...............................................................
+warsztat nr 3........................................
+...............................................................
+warsztat nr 4........................................
+...............................................................
+Korzystanie z przekazywanych przez
+Centrum propozycji ofert pracy
+
+Zajęcia z zakresu prowadzenia
+samodzielnej działalności gospodarczej,
+w tym w formie spółdzielni socjalnej
+Inne zajęcia z zakresu reintegracji
+zawodowej
+
+Zajęcia terapeutyczne
+
+Grupy wsparcia oraz grupy samopomocy
+
+Korzystanie z indywidualnego
+poradnictwa psychologicznego
+lub terapeutycznego
+
+Grupy edukacyjne
+
+Inne usługi w zakresie reintegracji
+społecznej
+
+2.10
+
+Szkolenia zawodowe prowadzone przez
+podmiot zewnętrzny
+
+uczestniczyły
+
+ukończyły
+
+Dziennik Ustaw
+
+Poz. 97
+
+3. Liczba osób, które pozytywnie zakończyły uczestnictwo w Centrum
+
+usamodzielnionych ekonomicznie
+Wyszczególnienie
+
+Liczba osób
+
+Uczestnicy Centrum skierowani do pracy u pracodawcy
+w ramach zatrudnienia wspieranego
+(art. 16 ust. 1 pkt 1 lit. a ustawy1))
+Uczestnicy Centrum zatrudnieni u pracodawcy bez
+zatrudnienia wspieranego
+Uczestnicy Centrum skierowani do pracy w Centrum
+(art. 16 ust. 1 pkt 1 lit. b ustawy1))
+Uczestnicy Centrum, którzy podjęli samodzielną
+działalność gospodarczą
+Uczestnicy Centrum, którzy podjęli działalność
+gospodarczą w formie spółdzielni socjalnej
+(art. 16 ust. 1a ustawy1))
+Uczestnicy skierowani do odbycia stażu zawodowego na
+podstawie ustawy z dnia 20 kwietnia 2004 r. o promocji
+zatrudnienia i instytucjach rynku pracy2)
+Uczestnicy Centrum, którzy nabyli prawo do świadczeń
+emerytalnych lub rentowych
+
+CZĘŚĆ V. WYKONANIE PLANU FINANSOWEGO I PRELIMINARZ WYDATKÓW
+I PRZYCHODÓW
+1. PRZYCHODY W ROKU SPRAWOZDAWCZYM ORAZ PLAN PRZYCHODÓW NA
+ROK BIEŻĄCY
+Przychody w roku
+Plan przychodów
+Wyszczególnienie
+sprawozdawczym
+w roku bieżącym
+(w tys. zł)
+(w tys. zł)
+Przychody ogółem
+z budżetu gminy
+z budżetu województwa
+z Funduszu Pracy
+
+z własnej działalności
+z innych źródeł
+
+z jakich:
+
+w tym środki:
+
+z Unii Europejskiej
+
+Dz. U. z 2016 r. poz. 645, z późn. zm.
+
+Dziennik Ustaw
+
+2. WYDATKI W ROKU SPRAWOZDAWCZYM ORAZ PLAN WYDATKÓW NA ROK
+BIEŻĄCY
+Plan wydatków
+Wydatki w roku
+w roku bieżącym
+Wyszczególnienie
+sprawozdawczym
+w tys. zł
+w tys. zł
+Wydatki ogółem
+świadczenia integracyjne i motywacyjna
+premia integracyjna
+zakup materiałów, energii i usług
+najem lokalu i remonty pomieszczeń
+użytkowanych przez Centrum
+podatki opłacane przez Centrum
+wynagrodzenia pracowników Centrum
+i pochodne od tych wynagrodzeń
+koszt realizacji reintegracji zawodowej
+i społecznej oraz niezbędnej obsługi
+działalności Centrum w tym zakresie
+szkolenia pracowników i kadry Centrum
+związane z działalnością Centrum
+posiłki dla uczestników
+
+inne wydatki związane z działalnością
+Centrum
+wydatki rzeczowo-administracyjne
+zakup materiałów i wyposażenia
+zakup żywności
+zakup pomocy naukowych,
+dydaktycznych i książek
+zakup energii
+w tym:
+
+z tego:
+
+wydatki na ubezpieczenie mienia Centrum
+
+zakup usług remontowych
+zakup pozostałych usług
+ubezpieczenia i inne opłaty
+podróże służbowe krajowe
+i zagraniczne
+inne
+
+Poz. 97
+
+Dziennik Ustaw
+
+Poz. 97
+
+środki na finansowanie inwestycji
+
+w tym:
+
+wydatki inwestycyjne
+wydatki na zakupy inwestycyjne
+inne
+
+inne
+
+CZĘŚĆ VI. INFORMACJE O ZMIANIE DANYCH ZAWARTYCH WE WNIOSKU
+O NADANIE STATUSU CENTRUM, O KTÓRYM MOWA W ART. 4 USTAWY1)
+
+Wyszczególnienie
+
+Opis zmiany
+
+Data zaistnienia
+zmiany

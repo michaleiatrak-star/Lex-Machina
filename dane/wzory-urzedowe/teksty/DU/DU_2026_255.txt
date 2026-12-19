@@ -1,0 +1,164 @@
+ŹRÓDŁO: Dz.U. 2026 poz. 255 (ELI DU/2026/255) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2026/255/text.pdf
+SHA-256 PDF: 6f8b4df8e076bc23dbbb2e85750c208521878f33ca59b3f9709579f4e9f46761
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2026/255; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 3 marca 2026 r.
+Poz. 255
+ROZPORZĄDZENIE
+MINISTRA FINANSÓW I GOSPODARKI 1)
+z dnia 17 lutego 2026 r.
+w sprawie określenia wzoru formularza wniosku o pozwolenie na budowę
+Na podstawie art. 33 ust. 2d ustawy z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U. z 2025 r. poz. 418, 1080, 1535,
+1673 i 1847) zarządza się, co następuje:
+§ 1. Określa się wzór formularza wniosku o pozwolenie na budowę, w tym w formie dokumentu elektronicznego w rozumieniu ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U.
+z 2025 r. poz. 1703 oraz z 2026 r. poz. 160), stanowiący załącznik do rozporządzenia.
+§ 2. Formularz wniosku o pozwolenie na budowę, w tym w formie dokumentu elektronicznego w rozumieniu ustawy
+z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne, określony w załączniku
+do rozporządzenia stosuje się do wniosków o pozwolenie na budowę składanych od dnia wejścia w życie rozporządzenia.
+§ 3. Traci moc rozporządzenie Ministra Rozwoju, Pracy i Technologii z dnia 26 lutego 2021 r. w sprawie określenia
+wzoru formularza wniosku o pozwolenie na budowę (Dz. U. poz. 410).
+§ 4. Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia.
+Minister Finansów i Gospodarki: wz. M. Jaros
+
+Minister Finansów i Gospodarki kieruje działem administracji rządowej – budownictwo, planowanie i zagospodarowanie przestrzenne oraz mieszkalnictwo, na podstawie § 1 ust. 2 pkt 1 rozporządzenia Prezesa Rady Ministrów z dnia 25 lipca 2025 r. w sprawie
+szczegółowego zakresu działania Ministra Finansów i Gospodarki (Dz. U. poz. 997).
+
+Dziennik Ustaw
+
+Poz. 255
+
+Załącznik do rozporządzenia Ministra Finansów
+do rozporządzenia
+i Gospodarki
+i GospodarkiZałącznik
+z dnia 17
+lutego 2026 r.Ministra
+(Dz. U.Finansów
+poz. …)
+z dnia 17 lutego 2026 r. (Dz. U. poz. 255)
+
+WZÓR
+
+WZÓR
+
+WNIOSEK
+o pozwolenie na budowę
+(PB-1)
+
+Podstawa prawna: art. 28 ust. 1 w zw. z art. 32 i art. 33 ust. 2 i 2c ustawy z dnia 7 lipca 1994 r. – Prawo
+budowlane (Dz. U. z 2025 r. poz. 418, 1080, 1535, 1673 i 1847).
+
+1. ORGAN ADMINISTRACJI ARCHITEKTONICZNO-BUDOWLANEJ
+Nazwa:
+
+2.1. DANE INWESTORA1)
+Imię i nazwisko lub nazwa:
+Kraj:
+Województwo:
+Powiat:
+Gmina:
+Ulica:
+Nr domu:
+Nr lokalu:
+Miejscowość:
+Kod pocztowy:
+E-mail (nieobowiązkowo):
+Nr tel. (nieobowiązkowo):
+
+2.2. DANE INWESTORA (DO KORESPONDENCJI)1)
+Wypełnia się, jeżeli adres do korespondencji inwestora jest inny niż wskazany w pkt 2.1.
+
+Kraj:
+Województwo:
+Powiat:
+Gmina:
+Ulica:
+Nr domu:
+Nr lokalu:
+Miejscowość:
+Kod pocztowy:
+Adres do doręczeń elektronicznych2):
+
+3. DANE PEŁNOMOCNIKA / PEŁNOMOCNIKA DO DORĘCZEŃ1)
+Wypełnia się, jeżeli inwestor działa przez pełnomocnika.
+
+☐ pełnomocnik
+
+☐ pełnomocnik do doręczeń
+
+Dziennik Ustaw
+
+Imię i nazwisko:
+Kraj:
+Województwo:
+Powiat:
+Gmina:
+Ulica:
+Nr domu:
+Nr lokalu:
+Miejscowość:
+Kod pocztowy:
+Adres do doręczeń elektronicznych2):
+E-mail (nieobowiązkowo):
+Nr tel. (nieobowiązkowo):
+
+4. RODZAJ ZAMIERZENIA BUDOWLANEGO
+
+Należy wskazać właściwe. Jeżeli zamierzenie obejmuje kilka rodzajów robót budowlanych, należy wskazać wszystkie
+właściwe.
+
+☐ Budowa nowego obiektu budowlanego.
+☐ Rozbudowa istniejącego obiektu budowlanego.
+☐ Nadbudowa istniejącego obiektu budowlanego.
+☐ Odbudowa obiektu budowlanego.
+☐ Wykonanie robót budowlanych innych niż wymienione.
+
+5. NAZWA ZAMIERZENIA BUDOWLANEGO3
+
+6. DANE NIERUCHOMOŚCI (MIEJSCE WYKONYWANIA ROBÓT BUDOWLANYCH)1)
+Województwo:
+Powiat:
+Gmina:
+Ulica:
+Nr domu:
+Miejscowość:
+Kod pocztowy:
+Identyfikator działki ewidencyjnej4):
+
+7. ZAŁĄCZNIKI
+☐ Oświadczenie o posiadanym prawie do dysponowania nieruchomością na cele budowlane.
+☐ Pełnomocnictwo do reprezentowania inwestora (opłacone zgodnie z ustawą z dnia 16 listopada
+2006 r. o opłacie skarbowej (Dz. U. z 2025 r. poz. 1154, 1795 i 1847)) – jeżeli inwestor działa przez
+pełnomocnika.
+☐ Potwierdzenie uiszczenia opłaty skarbowej – jeżeli obowiązek uiszczenia takiej opłaty wynika
+z ustawy z dnia 16 listopada 2006 r. o opłacie skarbowej.
+☐ Projekt zagospodarowania działki lub terenu oraz projekt architektoniczno-budowlany (w postaci
+papierowej w 3 egzemplarzach albo w postaci elektronicznej).
+☐ Decyzja o warunkach zabudowy i zagospodarowania terenu – jeżeli jest ona wymagana zgodnie
+z przepisami o planowaniu i zagospodarowaniu przestrzennym 5).
+☐ Inne (wymagane przepisami prawa):
+
+Poz. 255
+
+Dziennik Ustaw
+
+8. PODPIS INWESTORA (PEŁNOMOCNIKA) I DATA PODPISU
+Podpis powinien być czytelny. Podpis i datę podpisu umieszcza się w przypadku składania wniosku w postaci papierowej.
+
+……………………………………………………………………………………………………………
+W przypadku większej liczby inwestorów, pełnomocników lub nieruchomości dane kolejnych inwestorów, pełnomocników lub
+nieruchomości dodaje się w formularzu albo zamieszcza na osobnych stronach i dołącza do formularza.
+W przypadku określonym w art. 147 ust. 1 ustawy z dnia 18 listopada 2020 r. o doręczeniach elektronicznych (Dz. U. z 2026 r.
+poz. 3) w razie braku adresu do doręczeń elektronicznych wskazuje się adres skrzynki ePUAP. Możliwość doręczania
+korespondencji na skrzynkę ePUAP obowiązuje do dnia określonego w tym przepisie.
+Nazwa powinna w sposób ogólny określać zamierzenie budowlane, np. „Zespół budynków jednorodzinnych wraz
+z infrastrukturą”.
+W przypadku formularza w postaci papierowej zamiast identyfikatora działki ewidencyjnej można wskazać jednostkę
+ewidencyjną, obręb ewidencyjny i numer działki ewidencyjnej oraz arkusz mapy, jeżeli występuje.
+Zamiast oryginału można dołączyć kopię dokumentu.
+
+Poz. 255

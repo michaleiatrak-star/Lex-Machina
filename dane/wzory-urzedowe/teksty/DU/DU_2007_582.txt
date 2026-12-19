@@ -1,0 +1,210 @@
+ŹRÓDŁO: Dz.U. 2007 poz. 582 (ELI DU/2007/582) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2007/582/text.pdf
+SHA-256 PDF: 7a8bc41e6861a30b0c45b8d06933c8ad7f2bdea2867a26e71fb12886c68e23ef
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2007/582; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 18 maja 2007 r.
+
+Nr 87
+
+TREÂå:
+Poz.:
+ROZPORZÑDZENIA:
+582 — Ministra Gospodarki z dnia 24 kwietnia 2007 r. w sprawie organów uprawnionych do
+wydawania odbiorcom upowa˝nieƒ do zakupu paliw oraz wzorów tych upowa˝nieƒ
+. 5345
+583 — Ministra Nauki i Szkolnictwa Wy˝szego z dnia 27 kwietnia 2007 r. w sprawie zawierania
+przez Bank Gospodarstwa Krajowego z bankami umów okreÊlajàcych zasady korzystania
+ze Êrodków Funduszu Po˝yczek i Kredytów Studenckich . . . . . . . . . . 5352
+584 — Ministra Spraw Wewn´trznych i Administracji z dnia 3 kwietnia 2007 r. zmieniajàce rozporzàdzenie w sprawie wzorów odznak policyjnych oraz szczegó∏owych zasad i trybu ich
+nadawania policjantom
+. . . . . . . . . . . . . . . . . . . 5353
+585 — Ministra Spraw Wewn´trznych i Administracji z dnia 24 kwietnia 2007 r. w sprawie wzoru
+zgody przewozowej
+. . . . . . . . . . . . . . . . . . . . 5357
+586 — Ministra Spraw Wewn´trznych i Administracji z dnia 24 kwietnia 2007 r. w sprawie wzoru
+uprzedniej zgody przewozowej
+. . . . . . . . . . . . . . . . . 5360
+
+ROZPORZÑDZENIE MINISTRA GOSPODARKI1)
+z dnia 24 kwietnia 2007 r.
+w sprawie organów uprawnionych do wydawania odbiorcom upowa˝nieƒ do zakupu paliw
+oraz wzorów tych upowa˝nieƒ
+Na podstawie art. 46 ustawy z dnia 16 lutego
+2007 r. o zapasach ropy naftowej, produktów naftowych i gazu ziemnego oraz zasadach post´powania
+w sytuacjach zagro˝enia bezpieczeƒstwa paliwowego
+paƒstwa i zak∏óceƒ na rynku naftowym (Dz. U. Nr 52,
+poz. 343) zarzàdza si´, co nast´puje:
+§ 1. Rozporzàdzenie okreÊla:
+1) organy uprawnione do wydawania odbiorcom
+upowa˝nieƒ do zakupu paliw, o których mowa
+w art. 41 ust. 1 pkt 1 ustawy z dnia 16 lutego
+2007 r. o zapasach ropy naftowej, produktów naftowych i gazu ziemnego oraz zasadach post´powania w sytuacjach zagro˝enia bezpieczeƒstwa
+paliwowego paƒstwa i zak∏óceƒ na rynku naftowym, zwanej dalej „ustawà”;
+2) wzory upowa˝nieƒ do:
+———————
+
+1) Minister Gospodarki kieruje dzia∏em administracji rzàdo-
+
+wej — gospodarka, na podstawie § 1 ust. 2 pkt 1 rozporzàdzenia Prezesa Rady Ministrów z dnia 18 lipca 2006 r.
+w sprawie szczegó∏owego zakresu dzia∏ania Ministra
+Gospodarki (Dz. U. Nr 131, poz. 909).
+
+a) zakupu okreÊlonej iloÊci paliw, o których mowa
+w art. 41 ust. 1 pkt 1 ustawy,
+b) przeprowadzania kontroli przestrzegania ograniczeƒ, o których mowa w art. 40 ust. 1 i 41
+ust. 1 ustawy.
+§ 2. Organem uprawnionym do wydawania upowa˝nieƒ, o których mowa w art. 41 ust. 1 pkt 1 ustawy,
+jest wojewoda.
+§ 3. 1. Wzory upowa˝nieƒ do zakupu okreÊlonej
+iloÊci paliw s∏u˝àcych do nap´du pojazdów samochodowych okreÊla za∏àcznik nr 1 do rozporzàdzenia.
+2. Wzór upowa˝nienia do zakupu okreÊlonej iloÊci
+paliw grzewczych okreÊla za∏àcznik nr 2 do rozporzàdzenia.
+3. Wzór upowa˝nienia do przeprowadzania kontroli przestrzegania ograniczeƒ okreÊla za∏àcznik nr 3 do
+rozporzàdzenia.
+§ 4. Rozporzàdzenie wchodzi w ˝ycie po up∏ywie
+14 dni od dnia og∏oszenia.
+Minister Gospodarki: P. G. Woêniak
+
+Dziennik Ustaw Nr 87
+
+— 5346 —
+
+Poz. 582
+Za∏àczniki do rozporzàdzenia Ministra Gospodarki
+z dnia 24 kwietnia 2007 r. (poz. 582)
+
+Za∏àcznik nr 1
+
+WZORY UPOWA˚NIE¡ DO ZAKUPU OKREÂLONEJ ILOÂCI PALIW S¸U˚ÑCYCH
+DO NAP¢DU POJAZDÓW SAMOCHODOWYCH
+
+Opis:
+1. Blankiet o wymiarach 100 mm na 60 mm wykonany z bia∏ego papieru, dwustronnie zadrukowany siatkà
+giloszowà, zabezpieczony znakiem wodnym lub hologramem.
+2. Ârodek o wymiarach 80 mm na 40 mm w kolorze ˝ó∏tym zawierajàcy nast´pujàce dane:
+1) rodzaj paliwa;
+2) numer rejestracyjny pojazdu;
+3) imi´, nazwisko i adres w∏aÊciciela pojazdu;
+4) oznaczenie daty wa˝noÊci upowa˝nienia.
+3. Napisy na stronie:
+1) „BENZYNA” wykonany pogrubionym krojem Times New Roman o wielkoÊci 12 pkt, w kolorze czarnym;
+2) „Nr rej.” wykonany krojem Times New Roman o wielkoÊci 12 pkt, w kolorze czarnym;
+3) „Imi´” wykonany krojem Times New Roman o wielkoÊci 12 pkt, w kolorze czarnym;
+4) „Nazwisko” wykonany krojem Times New Roman o wielkoÊci 12 pkt, w kolorze czarnym;
+5) „Adres” wykonany krojem Times New Roman o wielkoÊci 12 pkt, w kolorze czarnym;
+6) „Wa˝ne do” wykonany krojem Times New Roman o wielkoÊci 10 pkt, w kolorze czarnym;
+7) „.... litrów” wykonany pogrubionym krojem Times New Roman o wielkoÊci 12 pkt, w kolorze czarnym;
+8) „Nr rej.” na kuponie do odcinania wykonany pogrubionym krojem Times New Roman o wielkoÊci 10 pkt,
+w kolorze czarnym.
+4. Wokó∏ ˝ó∏tego Êrodka 8 prostokàtów w kolorze pomaraƒczowym stanowiàcych kupony do odcinania na stacji paliw — ka˝dy upowa˝nia do zakupu okreÊlonej iloÊci paliwa (w litrach) i zawiera nr rejestracyjny pojazdu.
+5. IloÊç paliwa na poszczególnych kuponach zostanie okreÊlona w przypadku wprowadzenia ograniczeƒ majàcych na celu zmniejszenie zu˝ycia paliw przez odbiorców, na podstawie art. 41 ust. 1 pkt 1 ustawy —
+w drodze rozporzàdzenia Rady Ministrów w sprawie ograniczeƒ w sprzeda˝y paliw przez sprzeda˝ tych
+paliw na podstawie wydanych odbiorcom pisemnych upowa˝nieƒ do zakupu okreÊlonej iloÊci paliw,
+w okreÊlonym czasie.
+
+Dziennik Ustaw Nr 87
+
+— 5347 —
+
+Poz. 582
+
+Opis:
+1. Blankiet o wymiarach 100 mm na 60 mm wykonany z bia∏ego papieru, dwustronnie zadrukowany siatkà
+giloszowà, zabezpieczony znakiem wodnym lub hologramem.
+2. Ârodek o wymiarach 60 mm na 40 mm w kolorze zielonym zawierajàcy nast´pujàce dane:
+1) rodzaj paliwa;
+2) numer rejestracyjny pojazdu;
+3) imi´, nazwisko i adres w∏aÊciciela pojazdu;
+4) oznaczenie daty wa˝noÊci upowa˝nienia.
+3. Napisy na stronie:
+1) „OLEJ NAP¢DOWY” wykonany pogrubionym krojem Times New Roman o wielkoÊci 12 pkt, w kolorze
+czarnym;
+2) „Nr rej.” wykonany krojem Times New Roman o wielkoÊci 12 pkt, w kolorze czarnym;
+3) „Imi´” wykonany krojem Times New Roman o wielkoÊci 12 pkt, w kolorze czarnym;
+4) „Nazwisko” wykonany krojem Times New Roman o wielkoÊci 12 pkt, w kolorze czarnym;
+5) „Adres” wykonany krojem Times New Roman o wielkoÊci 12 pkt, w kolorze czarnym;
+6) „Wa˝ne do” wykonany krojem Times New Roman o wielkoÊci 10 pkt, w kolorze czarnym;
+7) „.... litrów” wykonany pogrubionym krojem Times New Roman o wielkoÊci 12 pkt, w kolorze czarnym;
+8) „Nr rej.” na kuponie do odcinania wykonany pogrubionym krojem Times New Roman o wielkoÊci 10 pkt,
+w kolorze czarnym.
+4. Wokó∏ zielonego Êrodka 8 prostokàtów w kolorze ˝ó∏tym stanowiàcych kupony do odcinania na stacji paliw —
+ka˝dy upowa˝nia do zakupu okreÊlonej iloÊci paliwa (w litrach) i zawiera nr rejestracyjny pojazdu.
+5. IloÊç paliwa na poszczególnych kuponach zostanie okreÊlona w przypadku wprowadzenia ograniczeƒ majàcych na celu zmniejszenie zu˝ycia paliw przez odbiorców, na podstawie art. 41 ust. 1 pkt 1 ustawy —
+w drodze rozporzàdzenia Rady Ministrów w sprawie ograniczeƒ w sprzeda˝y paliw przez sprzeda˝ tych paliw na podstawie wydanych odbiorcom pisemnych upowa˝nieƒ do zakupu okreÊlonej iloÊci paliw, w okreÊlonym czasie.
+
+Dziennik Ustaw Nr 87
+
+— 5348 —
+
+Poz. 582
+
+Opis:
+1. Blankiet o wymiarach 100 mm na 60 mm wykonany z bia∏ego papieru, dwustronnie zadrukowany siatkà
+giloszowà, zabezpieczony znakiem wodnym lub hologramem.
+2. Ârodek o wymiarach 60 mm na 40 mm w kolorze bia∏ym zawierajàcy nast´pujàce dane:
+1) rodzaj paliwa;
+2) numer rejestracyjny pojazdu;
+3) imi´, nazwisko i adres w∏aÊciciela pojazdu;
+4) oznaczenie daty wa˝noÊci upowa˝nienia.
+3. Napisy na stronie:
+1) „GAZ P¸YNNY (LPG)” wykonany pogrubionym krojem Times New Roman o wielkoÊci 12 pkt, w kolorze
+czarnym;
+2) „Nr rej.” wykonany krojem Times New Roman o wielkoÊci 12 pkt, w kolorze czarnym;
+3) „Imi´” wykonany krojem Times New Roman o wielkoÊci 12 pkt, w kolorze czarnym;
+4) „Nazwisko” wykonany krojem Times New Roman o wielkoÊci 12 pkt, w kolorze czarnym;
+5) „Adres” wykonany krojem Times New Roman o wielkoÊci 12 pkt, w kolorze czarnym;
+6) „Wa˝ne do” wykonany krojem Times New Roman o wielkoÊci 10 pkt, w kolorze czarnym;
+7) „.... litrów” wykonany pogrubionym krojem Times New Roman o wielkoÊci 12 pkt, w kolorze czarnym;
+8) „Nr rej.” na kuponie do odcinania wykonany pogrubionym krojem Times New Roman o wielkoÊci 10 pkt,
+w kolorze czarnym.
+4. Wokó∏ bia∏ego Êrodka 8 prostokàtów w kolorze niebieskim stanowiàcych kupony do odcinania na stacji paliw — ka˝dy upowa˝nia do zakupu okreÊlonej iloÊci paliwa (w litrach) i zawiera nr rejestracyjny pojazdu.
+5. IloÊç paliwa na poszczególnych kuponach zostanie okreÊlona w przypadku wprowadzenia ograniczeƒ majàcych na celu zmniejszenie zu˝ycia paliw przez odbiorców, na podstawie art. 41 ust. 1 pkt 1 ustawy —
+w drodze rozporzàdzenia Rady Ministrów w sprawie ograniczeƒ w sprzeda˝y paliw przez sprzeda˝ tych paliw na podstawie wydanych odbiorcom pisemnych upowa˝nieƒ do zakupu okreÊlonej iloÊci paliw, w okreÊlonym czasie.
+
+Dziennik Ustaw Nr 87
+
+— 5349 —
+
+Poz. 582
+Za∏àcznik nr 2
+
+WZÓR UPOWA˚NIENIA DO ZAKUPU OKREÂLONEJ ILOÂCI PALIW GRZEWCZYCH
+
+Opis:
+1. Blankiet o wymiarach 100 mm na 60 mm wykonany z bia∏ego papieru, dwustronnie zadrukowany siatkà
+giloszowà, zabezpieczony znakiem wodnym lub hologramem.
+2. Ârodek o wymiarach 60 mm na 40 mm w kolorze szarym zawierajàcy nast´pujàce dane:
+1) rodzaj paliwa;
+2) imi´, nazwisko i adres osoby fizycznej lub firmy;
+3) oznaczenie daty wa˝noÊci upowa˝nienia.
+3. Napisy na stronie:
+1) „OLEJE OPA¸OWE” wykonany pogrubionym krojem Times New Roman o wielkoÊci 12 pkt, w kolorze
+czarnym;
+2) „Nazwisko/Firma” wykonany krojem Times New Roman o wielkoÊci 12 pkt, w kolorze czarnym;
+3) „Imi´” wykonany krojem Times New Roman o wielkoÊci 12 pkt, w kolorze czarnym;
+4) „Adres” wykonany krojem Times New Roman o wielkoÊci 12 pkt, w kolorze czarnym;
+5) „Wa˝ne do” wykonany krojem Times New Roman o wielkoÊci 10 pkt, w kolorze czarnym;
+6) „.... litrów” wykonany pogrubionym krojem Times New Roman o wielkoÊci 12 pkt, w kolorze czarnym.
+4. Wokó∏ szarego Êrodka 8 prostokàtów w kolorze zielonym stanowiàcych kupony do odcinania na stacji paliw — ka˝dy upowa˝nia do zakupu okreÊlonej iloÊci paliwa (w litrach).
+5. IloÊç paliwa na poszczególnych kuponach zostanie okreÊlona w przypadku wprowadzenia ograniczeƒ majàcych na celu zmniejszenie zu˝ycia paliw przez odbiorców, na podstawie art. 41 ust. 1 pkt 1 ustawy —
+w drodze rozporzàdzenia Rady Ministrów w sprawie ograniczeƒ w sprzeda˝y paliw przez sprzeda˝ tych paliw na podstawie wydanych odbiorcom pisemnych upowa˝nieƒ do zakupu okreÊlonej iloÊci paliw, w okreÊlonym czasie.
+
+Dziennik Ustaw Nr 87
+
+— 5350 —
+
+Poz. 582
+Za∏àcznik nr 3
+
+WZÓR UPOWA˚NIENIA DO PRZEPROWADZANIA KONTROLI PRZESTRZEGANIA OGRANICZE¡
+
+Dziennik Ustaw Nr 87
+Rewers upowa˝nienia
+
+— 5351 —
+
+Poz. 582

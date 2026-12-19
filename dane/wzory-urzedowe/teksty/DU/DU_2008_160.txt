@@ -1,0 +1,130 @@
+ŹRÓDŁO: Dz.U. 2008 poz. 160 (ELI DU/2008/160) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2008/160/text.pdf
+SHA-256 PDF: 2b9bc17f76fb7a2f21fc793ca4847e7f1a92736cef6ca427fdca5506df8d2633
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2008/160; wzory_urzedowe.py sprawdz --online)
+
+Dziennik Ustaw Nr 27
+
+— 1776 —
+
+Poz. 159 i 160
+Za∏àcznik do rozporzàdzenia Ministra Pracy i Polityki
+Spo∏ecznej z dnia 5 lutego 2008 r. (poz. 159)
+
+W¸AÂCIWOÂå MIEJSCOWA, SIEDZIBY ORAZ OBSZARY DZIA¸ANIA BIUR TERENOWYCH
+FUNDUSZU GWARANTOWANYCH ÂWIADCZE¡ PRACOWNICZYCH
+1) Biuro Terenowe Funduszu Gwarantowanych
+Âwiadczeƒ Pracowniczych we Wroc∏awiu — z siedzibà we Wroc∏awiu — obejmuje sprawy z terenu
+województwa dolnoÊlàskiego,
+
+9) Biuro Terenowe Funduszu Gwarantowanych
+Âwiadczeƒ Pracowniczych w Rzeszowie — z siedzibà w Rzeszowie — obejmuje sprawy z terenu
+województwa podkarpackiego,
+
+2) Biuro Terenowe Funduszu Gwarantowanych
+Âwiadczeƒ Pracowniczych w Bydgoszczy — z siedzibà w Bydgoszczy — obejmuje sprawy z terenu
+województwa kujawsko-pomorskiego,
+
+10) Biuro Terenowe Funduszu Gwarantowanych
+Âwiadczeƒ Pracowniczych w Bia∏ymstoku — z siedzibà w Bia∏ymstoku — obejmuje sprawy z terenu
+województwa podlaskiego,
+
+3) Biuro Terenowe Funduszu Gwarantowanych
+Âwiadczeƒ Pracowniczych w Lublinie — z siedzibà
+w Lublinie — obejmuje sprawy z terenu województwa lubelskiego,
+
+11) Biuro Terenowe Funduszu Gwarantowanych
+Âwiadczeƒ Pracowniczych w Gdaƒsku — z siedzibà w Gdaƒsku — obejmuje sprawy z terenu województwa pomorskiego,
+
+4) Biuro Terenowe Funduszu Gwarantowanych
+Âwiadczeƒ Pracowniczych w Zielonej Górze —
+z siedzibà w Zielonej Górze — obejmuje sprawy
+z terenu województwa lubuskiego,
+
+12) Biuro Terenowe Funduszu Gwarantowanych
+Âwiadczeƒ Pracowniczych w Katowicach — z siedzibà w Katowicach — obejmuje sprawy z terenu
+województwa Êlàskiego,
+
+5) Biuro Terenowe Funduszu Gwarantowanych
+Âwiadczeƒ Pracowniczych w ¸odzi — z siedzibà
+w ¸odzi — obejmuje sprawy z terenu województwa ∏ódzkiego,
+
+13) Biuro Terenowe Funduszu Gwarantowanych
+Âwiadczeƒ Pracowniczych w Kielcach — z siedzibà w Kielcach — obejmuje sprawy z terenu województwa Êwi´tokrzyskiego,
+
+6) Biuro Terenowe Funduszu Gwarantowanych
+Âwiadczeƒ Pracowniczych w Krakowie — z siedzibà w Krakowie — obejmuje sprawy z terenu województwa ma∏opolskiego,
+
+14) Biuro Terenowe Funduszu Gwarantowanych
+Âwiadczeƒ Pracowniczych w Olsztynie — z siedzibà w Olsztynie — obejmuje sprawy z terenu województwa warmiƒsko-mazurskiego,
+
+7) Biuro Terenowe Funduszu Gwarantowanych
+Âwiadczeƒ Pracowniczych w Warszawie — z siedzibà w Warszawie — obejmuje sprawy z terenu
+województwa mazowieckiego,
+
+15) Biuro Terenowe Funduszu Gwarantowanych
+Âwiadczeƒ Pracowniczych w Poznaniu — z siedzibà w Poznaniu — obejmuje sprawy z terenu województwa wielkopolskiego,
+
+8) Biuro Terenowe Funduszu Gwarantowanych
+Âwiadczeƒ Pracowniczych w Opolu — z siedzibà
+w Opolu — obejmuje sprawy z terenu województwa opolskiego,
+
+16) Biuro Terenowe Funduszu Gwarantowanych
+Âwiadczeƒ Pracowniczych w Szczecinie — z siedzibà w Szczecinie — obejmuje sprawy z terenu
+województwa zachodniopomorskiego.
+
+ROZPORZÑDZENIE MINISTRA ÂRODOWISKA1)
+z dnia 1 lutego 2008 r.
+w sprawie wzoru rejestru instalacji, którym udzielono zezwolenia wst´pnego, oraz sposobu jego udost´pniania
+Na podstawie art. 15 ust. 2 ustawy z dnia 29 czerwca 2007 r. o mi´dzynarodowym przemieszczaniu odpadów (Dz. U. Nr 124, poz. 859) zarzàdza si´, co nast´puje:
+———————
+
+1) Minister Ârodowiska kieruje dzia∏em administracji rzàdo-
+
+wej — Êrodowisko, na podstawie § 1 ust. 2 pkt 2 rozporzàdzenia Prezesa Rady Ministrów z dnia 16 listopada 2007 r.
+w sprawie szczegó∏owego zakresu dzia∏ania Ministra Ârodowiska (Dz. U. Nr 216, poz. 1606).
+
+§ 1. OkreÊla si´ wzór rejestru instalacji, którym
+udzielono zezwolenia wst´pnego, stanowiàcy za∏àcznik do rozporzàdzenia.
+§ 2. Rejestr, o którym mowa w § 1, udost´pnia si´
+przez jego zamieszczenie na stronie internetowej
+G∏ównego Inspektoratu Ochrony Ârodowiska.
+§ 3. Rozporzàdzenie wchodzi w ˝ycie po up∏ywie
+14 dni od dnia og∏oszenia.
+Minister Ârodowiska: w z. S. Gaw∏owski
+
+Nazwa i adres instalacji, w której
+prowadzony jest proces odzysku
+
+Rodzaj odpadów1)
+obj´tych zezwoleniem wst´pnym
+
+IloÊç odpadów
+obj´tych
+zezwoleniem
+wst´pnym
+[w Mg/rok]
+
+Data wa˝noÊci
+zezwolenia
+wst´pnego
+
+mieszczania odpadów (Dz. Urz. UE L 190 z 12.07.2006, str. 1).
+
+1) Kod odpadów zgodnie z za∏àcznikiem III, IV lub IVA do rozporzàdzenia WE nr 1013/2006 Parlamentu Europejskiego i Rady z dnia 14 czerwca 2006 r. w sprawie prze-
+
+———————
+
+Nr rejestracji
+
+REJESTR INSTALACJI, KTÓRYM UDZIELONO ZEZWOLENIA WST¢PNEGO
+
+WZÓR
+
+Za∏àcznik do rozporzàdzenia Ministra Ârodowiska
+z dnia 1 lutego 2008 r. (poz. 160)
+
+Dziennik Ustaw Nr 27
+— 1777 —
+Poz. 160

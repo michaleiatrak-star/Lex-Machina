@@ -1,0 +1,132 @@
+ŹRÓDŁO: Dz.U. 2017 poz. 1661 (ELI DU/2017/1661) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2017/1661/text.pdf
+SHA-256 PDF: 3f3b73058fc40a24234d6b6436cfe3e36f89bebac870f853f15a9ab89eecd92c
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2017/1661; wzory_urzedowe.py sprawdz --online)
+
+Krzysztof Madej
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 31 sierpnia 2017 r.
+Poz. 1661
+ROZPORZĄDZENIE
+MINISTRA ROLNICTWA I ROZWOJU WSI 1)
+z dnia 25 sierpnia 2017 r.
+w sprawie wzoru upoważnienia do wykonywania czynności kontrolnych, w ramach kontroli podmiotów
+uczestniczących w mechanizmach administrowanych przez Agencję Restrukturyzacji
+i Modernizacji Rolnictwa
+Na podstawie art. 20 ust. 9 ustawy z dnia 11 marca 2004 r. o organizacji niektórych rynków rolnych (Dz. U. z 2017 r.
+poz. 1006 i 1503) zarządza się, co następuje:
+§ 1. Określa się wzór upoważnienia do wykonywania czynności kontrolnych, w ramach kontroli, o których mowa
+w art. 20 ust. 1 ustawy z dnia 11 marca 2004 r. o organizacji niektórych rynków rolnych, stanowiący załącznik do rozporządzenia.
+§ 2. Traci moc rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 30 kwietnia 2004 r. w sprawie wzoru upoważnienia do wykonywania czynności sprawdzających (Dz. U. poz. 1172).
+§ 3. Rozporządzenie wchodzi w życie z dniem 1 września 2017 r.
+Minister Rolnictwa i Rozwoju Wsi: K. Jurgiel
+
+Minister Rolnictwa i Rozwoju Wsi kieruje działem administracji rządowej – rynki rolne, na podstawie § 1 ust. 2 pkt 3 rozporządzenia
+Prezesa Rady Ministrów z dnia 17 listopada 2015 r. w sprawie szczegółowego zakresu działania Ministra Rolnictwa i Rozwoju Wsi
+(Dz. U. poz. 1906).
+
+Dziennik Ustaw
+
+– 2 –
+
+Poz. 1661
+Załącznik do rozporządzenia Ministra Rolnictwa i Rozwoju Wsi
+
+Załącznik
+dosierpnia
+rozporządzenia
+z dnia 25
+2017 r. (poz. 1661)
+Ministra Rolnictwa i Rozwoju Wsi
+z dnia 25 sierpnia 2017 r.(poz. )
+
+WZÓR
+
+WZÓR
+Awers
+
+AWERS
+LOGO
+Agencji
+Restrukturyzacji
+i Modernizacji
+Rolnictwa
+
+Agencja Restrukturyzacji
+fotografia
+
+i Modernizacji Rolnictwa
+
+24x18 mm
+
+UPOWAŻNIENIE nr 
+DO WYKONYWANIA
+CZYNNOŚCI KONTROLNYCH
+
+Na podstawie art. 20 ust. 2 ustawy z dnia 11 marca 2004 r. o organizacji niektórych rynków rolnych
+(Dz. U. z 2017 r. poz. 1006, z późn. zm.) upoważniam Panią/Pana
+
+.....................................................................................................................................................
+(imię i nazwisko)
+
+legitymującą(-cego) się dowodem osobistym seria .................... , numer .............................................. ,
+zatrudnioną(-nego) w
+................................................................................................................................................................
+(nazwa komórki organizacyjnej Agencji Restrukturyzacji i Modernizacji Rolnictwa lub jednostki organizacyjnej, o której mowa w art. 21 ust. 1 tej ustawy)
+
+do wykonywania czynności kontrolnych, w ramach kontroli, o których mowa w art. 20 ust. 1 tej ustawy.
+Zakres i miejsce wykonywania czynności kontrolnych, w ramach kontroli, o których mowa w art. 20
+ust. 1 tej ustawy:
+................................................................................................................................................................
+................................................................................................................................................................
+Upoważnienie jest ważne od dnia wystawienia do dnia ........................................................................ .
+
+........................................................
+(pieczęć imienna i podpis
+Prezesa Agencji Restrukturyzacji
+i Modernizacji Rolnictwa)
+
+Wystawiono:
+Miejscowość: ..................................., data: ................................
+
+Dziennik Ustaw
+
+– 3 –
+
+Poz. 1661
+
+REWERS
+Rewers
+
+Informacja:
+Zgodnie z art. 20 ust. 5 ustawy z dnia 11 marca 2004 r. o organizacji niektórych rynków rolnych osoby
+upoważnione do wykonywania czynności kontrolnych, w ramach kontroli, o których mowa w art. 20 ust. 1
+tej ustawy, mają prawo do:
+1) wstępu do obiektów i pomieszczeń należących do przedsiębiorców, w szczególności do
+pomieszczeń produkcyjnych i magazynowych;
+2) wstępu na teren gospodarstwa rolnego;
+3) żądania pisemnych lub ustnych informacji związanych z przedmiotem czynności kontrolnych;
+4) wglądu do dokumentów związanych z przedmiotem czynności kontrolnych, sporządzania z nich
+odpisów, wyciągów lub kopii oraz zabezpieczania tych dokumentów;
+5) sporządzania dokumentacji fotograficznej z przeprowadzonych czynności kontrolnych;
+6) pobierania do badań próbek produktów rolnych i żywnościowych oraz innych produktów
+zawierających w swoim składzie produkty rolne i żywnościowe.
+
+Opis techniczny:
+
+Opis techniczny:
+1) upoważnienie ma formę kartki papieru zalaminowanej folią zabezpieczającą;
+1) upoważnienie ma formę kartki papieru zalaminowanej folią zabezpieczającą;
+2) wymiary
+minimalne:
+szerokość
+177 mm,
+wysokość 88 mm.
+2) wymiary
+minimalne:
+szerokość 177
+mm, wysokość
+88 mm.

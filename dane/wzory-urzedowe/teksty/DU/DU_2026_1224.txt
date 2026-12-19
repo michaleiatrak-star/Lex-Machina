@@ -1,0 +1,8528 @@
+ŹRÓDŁO: Dz.U. 2026 poz. 1224 (ELI DU/2026/1224) - zmiana po t.j.; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2026/1224/text.pdf
+SHA-256 PDF: 792280d63f8314f6f4a2c3384d09d8ca1e10ce78511e81f7e9d10bf8b9637d15
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2026/1224; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 18 września 2026 r.
+Poz. 1224
+ROZPORZĄDZENIE
+MINISTRA FINANSÓW I GOSPODARKI 1)
+z dnia 10 września 2026 r.
+zmieniające rozporządzenie w sprawie wzorów deklaracji podatkowych w sprawie podatku akcyzowego
+oraz deklaracji w sprawie przedpłaty podatku akcyzowego
+Na podstawie art. 26 ust. 1 i art. 106 ust. 4 pkt 1 ustawy z dnia 6 grudnia 2008 r. o podatku akcyzowym (Dz. U. z 2026 r.
+poz. 412, 414, 846 i 1206) zarządza się, co następuje:
+§ 1. W rozporządzeniu Ministra Finansów z dnia 17 grudnia 2021 r. w sprawie wzorów deklaracji podatkowych w sprawie
+podatku akcyzowego oraz deklaracji w sprawie przedpłaty podatku akcyzowego (Dz. U. z 2024 r. poz. 1082 oraz z 2025 r.
+poz. 698) wprowadza się następujące zmiany:
+
+załączniki nr 1–5 do rozporządzenia otrzymują brzmienie określone w załącznikach nr 1–5 do niniejszego rozporządzenia;
+
+załącznik nr 7 do rozporządzenia otrzymuje brzmienie określone w załączniku nr 6 do niniejszego rozporządzenia;
+
+załączniki nr 9–11 do rozporządzenia otrzymują brzmienie określone w załącznikach nr 7–9 do niniejszego rozporządzenia;
+
+załączniki nr 13–18 do rozporządzenia otrzymują brzmienie określone w załącznikach nr 10–18 do niniejszego rozporządzenia;
+
+załącznik nr 20 do rozporządzenia otrzymuje brzmienie określone w załączniku nr 19 do niniejszego rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie z dniem 1 października 2026 r.
+Minister Finansów i Gospodarki: wz. J. Neneman
+
+Minister Finansów i Gospodarki kieruje działem administracji rządowej – finanse publiczne, na podstawie § 1 ust. 2 pkt 3 rozporządzenia Prezesa Rady Ministrów z dnia 25 lipca 2025 r. w sprawie szczegółowego zakresu działania Ministra Finansów i Gospodarki
+(Dz. U. poz. 997).
+
+Dziennik Ustaw
+
+Poz. 1224
+
+Załączniki do rozporządzenia Ministra Finansów i Gospodarki
+z dnia
+10 września 2026
+r. (Dz. Finansów
+U. poz. 1224)
+Załączniki do
+rozporządzenia
+Ministra
+i Gospodarki
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY.
+
+1. Identyfikator podatkowy NIP/numer PESEL(niepotrzebne skreślić) podatnika
+
+z dnia 10 września 2026 r. (Dz. U. poz. …)
+Załącznik
+Załącznik
+nr 1nr 1
+Składanie w postaci elektronicznej: www.puesc.gov.pl
+
+2. Nr dokumentu
+
+3. Status
+
+AKC−4/AKC−4zo(niepotrzebne skreślić), 1)
+DEKLARACJA W SPRAWIE PODATKU AKCYZOWEGO
+4. Miesiąc
+
+5. Rok
+
+Podstawa prawna:
+
+Art. 21 ust. 1 pkt 1, art. 24 ust. 1 pkt 2 i 3, art. 24b ust. 1 pkt 2 i 3 oraz art. 106 ust. 1 pkt 1 ustawy z dnia 6 grudnia 2008 r. o podatku akcyzowym,
+zwanej dalej „ustawą”.
+
+Termin składania:
+
+Do 25. dnia miesiąca następującego po miesiącu, w którym powstał obowiązek podatkowy; w przypadku energii elektrycznej – zgodnie z art. 24
+ust. 1 pkt 2 i 3 ustawy; w przypadku wyrobów gazowych – zgodnie z art. 24b ust.1 pkt 2 i 3 ustawy.
+
+Miejsce składania:
+
+Urząd skarbowy, przy pomocy którego wykonuje swoje zadania naczelnik urzędu skarbowego właściwy ze względu na miejsce wykonywania
+czynności lub wystąpienia stanów faktycznych, podlegających opodatkowaniu podatkiem akcyzowym; jeżeli czynności podlegające opodatkowaniu
+są wykonywane lub stany faktyczne podlegające opodatkowaniu występują na obszarze właściwości miejscowej dwóch lub więcej naczelników
+urzędów skarbowych – zgodnie z art. 14 ust. 4–4f ustawy; jeżeli właściwym organem podatkowym jest Naczelnik Trzeciego Urzędu Skarbowego
+Warszawa-Śródmieście w Warszawie, to miejscem składania jest Trzeci Urząd Skarbowy Warszawa-Śródmieście w Warszawie.
+
+A. WŁAŚCIWY ORGAN I CEL SKŁADANIA DEKLARACJI
+6. Naczelnik urzędu skarbowego
+7. Cel złożenia formularza (zaznaczyć właściwy kwadrat):
+
+❑ 1. złożenie deklaracji
+
+❑ 2. korekta deklaracji2)
+
+B. DANE PODATNIKA
+B.1. DANE IDENTYFIKACYJNE
+8. Rodzaj podatnika (zaznaczyć właściwy kwadrat):
+
+❑ 1. podatnik niebędący osobą fizyczną
+
+9. Nazwa pełna3) /Nazwisko, pierwsze imię4)
+
+❑ 2. osoba fizyczna
+
+B.2. ADRES SIEDZIBY3) / ADRES ZAMIESZKANIA4)
+10. Kraj
+
+11. Województwo
+
+12. Powiat
+
+13. Gmina
+
+14. Ulica
+
+15. Nr domu
+
+17. Miejscowość
+
+16. Nr lokalu
+
+18. Kod pocztowy
+
+C. ZESTAWIENIE PODATKU AKCYZOWEGO WEDŁUG GRUP WYROBÓW
+Ogółem podatek akcyzowy od alkoholu etylowego
+Kwota z poz. 14 formularza/formularzy nr 1, 2, 3 .... AKC-4/A.
+
+Ogółem podatek akcyzowy od wina, napojów fermentowanych i wyrobów pośrednich
+Kwota z poz. 14 formularza/formularzy nr 1, 2, 3 ... AKC-4/B.
+
+Ogółem podatek akcyzowy od piwa
+Kwota z poz. 14 formularza/formularzy nr 1, 2, 3 ... AKC-4/C.
+
+AKC-4/AKC-4zo(11)
+
+Dziennik Ustaw
+
+Poz. 1224
+
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY.
+
+Składanie w postaci elektronicznej: www.puesc.gov.pl
+
+Ogółem podatek akcyzowy od paliw silnikowych (z wyłączeniem gazu)
+Kwota z poz. 14 formularza/formularzy nr 1, 2, 3 ... AKC-4/D.
+
+Ogółem podatek akcyzowy od samochodów osobowych
+Kwota z poz. 13 formularza AKC-4/E.
+
+Ogółem podatek akcyzowy od wyrobów tytoniowych
+Kwota z poz. 14 formularza/formularzy nr 1, 2, 3 ... AKC-4/F.
+
+Ogółem podatek akcyzowy od energii elektrycznej
+Kwota z poz. 12 formularza AKC-4/H.
+
+Ogółem podatek akcyzowy od paliw opałowych (z wyłączeniem wyrobów węglowych i wyrobów gazowych)
+Kwota z poz. 14 formularza/formularzy nr 1, 2, 3 ... AKC-4/I.
+
+Ogółem podatek akcyzowy od gazu do napędu silników spalinowych
+Kwota z poz. 14 formularza/formularzy nr 1, 2, 3 ... AKC-4/J.
+
+Ogółem podatek akcyzowy od preparatów smarowych, olejów smarowych i pozostałych olejów
+Kwota z poz. 13 formularza/formularzy nr 1, 2, 3 ... AKC-4/K.
+
+Ogółem podatek akcyzowy od wyrobów gazowych (z wyłączeniem gazu do napędu silników spalinowych)
+Kwota z poz. 14 formularza AKC-4/L.
+
+Ogółem podatek akcyzowy od płynu do papierosów elektronicznych
+Kwota z poz. 13 formularza/formularzy nr 1, 2, 3 ... AKC-4/M.
+
+Ogółem podatek akcyzowy od wyrobów nowatorskich
+Kwota z poz. 13 formularza/formularzy nr 1, 2, 3 ... AKC-4/N.
+
+Ogółem podatek akcyzowy od saszetek nikotynowych
+Kwota z poz. 13 formularza/formularzy nr 1, 2, 3 ... AKC-4/O.
+
+Ogółem podatek akcyzowy od innych wyrobów nikotynowych
+Kwota z poz. 13 formularza/formularzy nr 1, 2, 3 ... AKC-4/P.
+
+Ogółem podatek akcyzowy od urządzeń do waporyzacji
+Kwota z poz. 13 formularza/formularzy nr 1, 2, 3 ... AKC-4/R.
+
+Razem podatek akcyzowy
+Suma kwot z poz. od 19 do 34.
+
+D. ROZLICZENIE PODATKU AKCYZOWEGO
+Kwota stanowiąca wartość podatkowych znaków akcyzy
+Suma kwot z poz. 15 formularza/formularzy AKC-4/A, AKC-4/B i AKC-4/F oraz z poz. 14 formularza/formularzy
+AKC-4/M, AKC-4/N, AKC-4/O, AKC-4/P i AKC-4/R.
+
+Wpłaty dzienne
+Suma kwot z poz. 176 formularza AKC-4/A, AKC-4/B i AKC-4/F, z poz. 175 formularza AKC-4/C, AKC-4/D,
+AKC-4/I, AKC-4/J, AKC-4/M, AKC-4/N, AKC-4/O, AKC-4/P i AKC-4/R oraz z poz. 174 formularza AKC-4/K.
+
+Dokonana przedpłata podatku akcyzowego
+Suma kwot z poz. 21 deklaracji AKC-PA (A), AKC-PA (B), AKC-PA (C), AKC-PA (D), AKC-PA (F),
+AKC-PA (I), AKC-PA (J), AKC-PA (K), AKC-PA (M), AKC-PA (N), AKC-PA (O), AKC-PA (P) i AKC-PA (R)
+złożonej/złożonych za miesiąc, którego niniejsza deklaracja dotyczy.
+
+E. WYSOKOŚĆ PODATKU AKCYZOWEGO PRZYPADAJĄCEGO DO ZAPŁATY
+Nadwyżka wpłat do rozliczenia z poprzedniej deklaracji
+
+w tym nadwyżka
+przedpłaty
+
+Podatek do zapłaty
+Od kwoty z poz. 35 należy odjąć sumę kwot z poz. 36, 37, 38 i 39. Jeżeli różnica jest liczbą
+ujemną, należy wpisać 0.
+Nadwyżka wpłat do rozliczenia
+Od sumy kwot z poz. 36, 37, 38 i 39 należy odjąć kwotę z poz. 35. Jeżeli różnica jest liczbą
+ujemną, należy wpisać 0.
+
+AKC-4/AKC-4zo(11)
+
+w tym nadwyżka
+przedpłaty
+
+Dziennik Ustaw
+
+Poz. 1224
+
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY.
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY.
+
+Składanie w postaci elektronicznej: www.puesc.gov.pl
+
+: www.puesc.gov.pl
+
+F. INFORMACJA O ZAŁĄCZNIKACH
+
+W każdej z poniższych pozycji należy podać liczbę dołączonych formularzy o podanym symbolu.
+
+AKC-4/A
+
+AKC-4/J
+
+AKC-4/B
+
+AKC-4/K
+
+AKC-4/C
+
+AKC-4/L
+
+AKC-4/D
+
+AKC-4/M
+
+AKC-4/E
+
+AKC-4/N
+
+AKC-4/F
+
+AKC-4/H
+
+AKC-4/O
+
+AKC-4/P
+
+AKC-4/I
+
+AKC-4/R
+
+G. PODPIS PODATNIKA LUB OSOBY REPREZENTUJĄCEJ PODATNIKA
+60. Imię
+
+61. Nazwisko
+
+62. Podpis podatnika lub osoby reprezentującej podatnika
+
+63. Identyfikator podatkowy NIP/numer PESEL(niepotrzebne skreślić) osoby składającej podpis
+
+64. Data wypełnienia deklaracji (dzień – miesiąc – rok)
+
+65. Numer telefonu lub adres e-mail podatnika lub osoby reprezentującej podatnika (pozycja nieobowiązkowa)
+
+H. ADNOTACJE URZĘDU SKARBOWEGO5)
+66. Uwagi urzędu skarbowego
+
+67. Identyfikator przyjmującego formularz
+
+68. Podpis przyjmującego formularz
+
+Objaśnienia
+Jeżeli deklaracja jest składana przez zarejestrowanego odbiorcę w związku z nabyciem wewnątrzwspólnotowym wyrobów akcyzowych,
+należy przekreślić wyrazy AKC-4; w pozostałych przypadkach należy przekreślić wyrazy AKC-4zo.
+Zgodnie z art. 81 albo art. 81b § 1a ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa. W przypadku korekty, o której mowa w art. 81
+§ 2b (tj. gdy z korekty deklaracji wynika nadpłata w wysokości większej niż 10 000 zł) albo art. 81b § 1a ustawy z dnia 29 sierpnia 1997 r. –
+Ordynacja podatkowa, korektę składa się wraz z uzasadnieniem przyczyn korekty.
+Dotyczy podatników niebędących osobami fizycznymi.
+Dotyczy podatników będących osobami fizycznymi.
+Część H nie jest wypełniana w przypadku otrzymania przez urząd skarbowy deklaracji za pomocą środków komunikacji elektronicznej.
+
+W deklaracji AKC-4/AKC-4zo oraz w formularzach stanowiących załączniki do deklaracji AKC-4/AKC-4zo podstawy opodatkowania (wyrażone
+kwotowo) i kwoty podatków zaokrągla się do pełnych złotych w ten sposób, że końcówki kwot wynoszące mniej niż 50 groszy pomija się,
+a końcówki kwot wynoszące 50 i więcej groszy podwyższa się do pełnych złotych – zgodnie z art. 63 § 1 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja
+podatkowa.
+Pouczenia
+W przypadku niewpłacenia w obowiązującym terminie podatku z poz. 41 lub wpłacenia go w niepełnej wysokości niniejsza deklaracja stanowi
+podstawę do wystawienia tytułu wykonawczego zgodnie z przepisami ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji.
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie podatku na uszczuplenie grozi odpowiedzialność przewidziana w Kodeksie karnym
+skarbowym.
+
+AKC-4/AKC-4zo(11)
+
+Dziennik Ustaw
+
+Poz. 1224
+Załącznik
+nrnr
+Załącznik
+
+1. Identyfikator podatkowy NIP/numer PESEL(niepotrzebne skreślić) podatnika
+
+AKC−4/A
+PODATEK AKCYZOWY OD ALKOHOLU ETYLOWEGO
+
+2. Miesiąc
+
+3. Rok
+
+Załącznik do deklaracji AKC-4 lub AKC-4zo.
+
+A. DANE IDENTYFIKACYJNE PODATNIKA
+
+dotyczy podatników niebędących osobami fizycznymi
+dotyczy podatników będących osobami fizycznymi
+4. Rodzaj podatnika (zaznaczyć właściwy kwadrat):
+
+❑ 1. podatnik niebędący osobą fizyczną
+
+5. Nazwa pełna1) / Nazwisko, pierwsze imię2)
+
+❑ 2. osoba fizyczna
+
+B. DANE O SKŁADZIE PODATKOWYM I O ZAREJESTROWANYM ODBIORCY
+B.1. NUMER AKCYZOWY I ADRES SKŁADU PODATKOWEGO
+Numer akcyzowy składu
+(poz. 6 wypełnia podatnik prowadzący skład)
+
+Numer akcyzowy składu
+(poz. 7 wypełnia podatnik będący właścicielem wyrobów akcyzowych,
+korzystający z cudzego składu)
+
+8. Adres składu
+
+B.2. NUMER AKCYZOWY ZAREJESTROWANEGO ODBIORCY
+9. Numer akcyzowy zarejestrowanego odbiorcy (wypełnić w przypadku, gdy niniejszy formularz stanowi załącznik do formularza głównego AKC-4zo)
+
+C. OBLICZENIE WYSOKOŚCI PODATKU AKCYZOWEGO
+Razem obliczony podatek
+Suma kwot z poz. 277 formularzy AKC-4/A.
+
+Zwolnienia
+
+Obniżenia
+
+Razem zwolnienia i obniżenia
+Suma kwot z poz. 11 i 12 nie może przekroczyć kwoty z poz. 10.
+
+Ogółem podatek
+Od kwoty z poz. 10 należy odjąć kwotę z poz. 13.
+
+D. ROZLICZENIE PODATKU AKCYZOWEGO
+
+Kwota stanowiąca wartość podatkowych znaków akcyzy
+
+Przedpłata podatku akcyzowego
+Suma kwot z poz. 20 i 21 deklaracji AKC-PA (A) złożonej za miesiąc, którego niniejsza deklaracja dotyczy.
+
+Podatek należny
+Od kwoty z poz. 14 należy odjąć sumę kwot z poz. 15 i 16; jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+
+Nadwyżka (Nadwyżka przedpłaty – w przypadku produkcji poza składem podatkowym)
+Od sumy kwot z poz. 15 i 16 należy odjąć kwotę z poz. 14; jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+
+AKC-4/A(9)
+
+Dziennik Ustaw
+
+Poz. 1224
+
+E. INFORMACJA O WPŁATACH DZIENNYCH
+
+Data powstania
+obowiązku
+podatkowego
+
+Podatek akcyzowy z dnia
+powstania obowiązku
+podatkowego
+(pomniejszony
+o przysługujące
+zwolnienia i obniżenia)
+
+100.
+
+104.
+
+105.
+
+109.
+
+110.
+
+114.
+
+115.
+
+119.
+
+120.
+
+124.
+
+125.
+
+129.
+
+130.
+
+134.
+
+135.
+
+139.
+
+140.
+
+AKC-4/A(9)
+
+Data dokonania wpłaty
+dziennej
+
+Nadwyżka wpłat
+z poprzedniej deklaracji
+zaliczona na poczet wpłat
+dziennych
+
+101.
+
+102.
+
+106.
+
+107.
+
+111.
+
+112.
+
+116.
+
+117.
+
+121.
+
+122.
+
+126.
+
+127.
+
+131.
+
+132.
+
+136.
+
+137.
+
+141.
+
+142.
+
+Dokonana wpłata dzienna
+
+103.
+108.
+113.
+118.
+123.
+128.
+133.
+138.
+143.
+
+Dziennik Ustaw
+144.
+
+145.
+
+149.
+
+150.
+
+154.
+
+155.
+
+159.
+
+160.
+
+164.
+
+165.
+
+169.
+
+170.
+
+Razem należne wpłaty
+dzienne (suma kwot z
+kolumny c)
+
+174.
+
+146.
+
+Poz. 1224
+
+147.
+
+151.
+
+152.
+
+156.
+
+157.
+
+161.
+
+162.
+
+166.
+
+167.
+
+171.
+
+172.
+
+Razem nadwyżka wpłat
+z poprzedniej
+deklaracji zaliczona na
+poczet wpłat
+dziennych (suma kwot z
+kolumny e)
+
+175.
+
+148.
+
+153.
+
+158.
+
+163.
+
+168.
+
+173.
+Razem dokonane
+wpłaty dzienne
+(suma kwot
+z kolumny f)
+
+176.
+
+Objaśnienia
+Dla każdego składu podatkowego formularz AKC-4/A należy wypełnić oddzielnie, dodając w systemie kolejne formularze (część E należy wypełnić
+tylko w formularzu dodanym jako pierwszy – dla alkoholu etylowego wykazanego we wszystkich składach łącznie).
+Dla każdego miejsca odbioru wyrobów akcyzowych przez zarejestrowanego odbiorcę formularz AKC-4/A należy wypełnić oddzielnie, dodając w
+systemie kolejne formularze (część E należy wypełnić tylko w formularzu dodanym jako pierwszy – dla alkoholu etylowego wykazanego we wszystkich
+miejscach odbioru łącznie).
+Części B i E formularza nie wypełnia podatnik, który jest obowiązany do dokonania przedpłaty podatku akcyzowego zgodnie z art. 22 ust. 1 ustawy z
+dnia 6 grudnia 2008 r. o podatku akcyzowym.
+
+AKC-4/A(9)
+
+208.
+
+214.
+
+220.
+
+226.
+
+232.
+
+238.
+
+244.
+
+250.
+
+256.
+
+262.
+
+268.
+
+207.
+
+213.
+
+219.
+
+225.
+
+231.
+
+237.
+
+243.
+
+249.
+
+255.
+
+261.
+
+267.
+
+269.
+
+263.
+
+257.
+
+251.
+
+245.
+
+239.
+
+233.
+
+227.
+
+221.
+
+215.
+
+209.
+
+203.
+
+274.
+
+270.
+
+264.
+
+258.
+
+252.
+
+246.
+
+240.
+
+234.
+
+228.
+
+222.
+
+216.
+
+210.
+
+204.
+
+198.
+
+192.
+
+186.
+
+180.
+
+Stawka podatku
+
+277.
+
+275.
+
+271.
+
+265.
+
+259.
+
+253.
+
+247.
+
+241.
+
+235.
+
+229.
+
+223.
+
+217.
+
+211.
+
+205.
+
+199.
+
+193.
+
+187.
+
+181.
+
+Podatek akcyzowy
+
+272.
+
+266.
+
+260.
+
+254.
+
+248.
+
+242.
+
+236.
+
+230.
+
+224.
+
+218.
+
+212.
+
+206.
+
+200.
+
+194.
+
+188.
+
+182.
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+Zwolnienie od podatku
+akcyzowego
+(zaznaczyć właściwy kwadrat)
+
+AKC-4/A(9)
+
+W przypadku wykazywania ubytków wyrobów akcyzowych (przekraczających normy dopuszczalnych ubytków) lub całkowitego zniszczenia wyrobów, w kolumnie „b”, obok nazwy grupy wyrobów należy wpisać odpowiednio: „ubytki” albo „całkowite
+zniszczenie”.
+
+276.
+
+202.
+
+201.
+
+197.
+
+Razem
+
+196.
+
+195.
+
+191.
+
+185.
+
+179.
+
+Ilość wyrobów w hektolitrach 100% vol.
+alkoholu etylowego
+(z dokładnością do dwóch miejsc
+po przecinku)
+
+273.
+
+190.
+
+189.
+
+Ośmiocyfrowy kod CN
+
+Dziennik Ustaw
+
+Sprzedaż na eksport
+
+184.
+
+178.
+
+183.
+
+177.
+
+Nazwa grupy wyrobów, dla których
+ustalono odrębne stawki podatku3)
+
+F. OBLICZENIE WYSOKOŚCI PODATKU AKCYZOWEGO OD POSZCZEGÓLNYCH WYROBÓW
+
+Poz. 1224
+
+Dziennik Ustaw
+
+Poz. 1224
+Załącznik
+nr nr
+3 3
+Załącznik
+
+1. Identyfikator podatkowy NIP/numer PESEL(niepotrzebne skreślić) podatnika
+
+AKC−4/B
+PODATEK AKCYZOWY OD WINA, NAPOJÓW FERMENTOWANYCH I WYROBÓW
+POŚREDNICH
+2. Miesiąc
+
+3. Rok
+
+Załącznik do deklaracji AKC-4 lub AKC-4zo.
+
+A. DANE IDENTYFIKACYJNE PODATNIKA
+
+dotyczy podatników niebędących osobami fizycznymi
+
+dotyczy podatników będących osobami fizycznymi
+
+4. Rodzaj podatnika (zaznaczyć właściwy kwadrat):
+
+❑ 1. podatnik niebędący osobą fizyczną
+
+❑ 2. osoba fizyczna
+
+5. Nazwa pełna1) / Nazwisko, pierwsze imię2)
+
+B. DANE O SKŁADZIE PODATKOWYM I O ZAREJESTROWANYM ODBIORCY
+B.1. NUMER AKCYZOWY I ADRES SKŁADU PODATKOWEGO
+Numer akcyzowy składu
+(poz. 6 wypełnia podatnik prowadzący skład)
+
+Numer akcyzowy składu
+(poz. 7 wypełnia podatnik będący właścicielem wyrobów akcyzowych,
+korzystający z cudzego składu)
+
+8. Adres składu
+
+B.2. NUMER AKCYZOWY ZAREJESTROWANEGO ODBIORCY
+9. Numer akcyzowy zarejestrowanego odbiorcy (wypełnić w przypadku, gdy niniejszy formularz stanowi załącznik do formularza głównego AKC-4zo)
+
+C. OBLICZENIE WYSOKOŚCI PODATKU AKCYZOWEGO
+Razem obliczony podatek
+Suma kwot z poz. 277 formularzy AKC-4/B.
+
+Zwolnienia
+
+Obniżenia
+
+Razem zwolnienia i obniżenia
+Suma kwot z poz. 11 i 12 nie może przekroczyć kwoty z poz. 10.
+
+Ogółem podatek
+Od kwoty z poz. 10 należy odjąć kwotę z poz. 13.
+
+D. ROZLICZENIE PODATKU AKCYZOWEGO
+
+Kwota stanowiąca wartość podatkowych znaków akcyzy
+
+Przedpłata podatku akcyzowego
+Suma kwot z poz. 20 i 21 deklaracji AKC-PA (B) złożonej za miesiąc, którego niniejsza deklaracja dotyczy.
+
+Podatek należny
+Od kwoty z poz. 14 należy odjąć sumę kwot z poz. 15 i 16; jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+
+Nadwyżka (Nadwyżka przedpłaty – w przypadku produkcji poza składem podatkowym)
+Od sumy kwot z poz. 15 i 16 należy odjąć kwotę z poz. 14; jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+
+AKC-4/B(9)
+
+Dziennik Ustaw
+
+– 10 –
+
+Poz. 1224
+
+E. INFORMACJA O WPŁATACH DZIENNYCH
+
+Data powstania
+obowiązku
+podatkowego
+
+Podatek akcyzowy z dnia
+powstania obowiązku
+podatkowego (pomniejszony
+o przysługujące zwolnienia
+i obniżenia)
+
+100.
+
+104.
+
+105.
+
+109.
+
+110.
+
+114.
+
+115.
+
+119.
+
+120.
+
+124.
+
+125.
+
+129.
+
+130.
+
+134.
+
+135.
+
+139.
+
+140.
+
+AKC-4/B(9)
+
+Data dokonania wpłaty
+dziennej
+
+Nadwyżka wpłat
+z poprzedniej deklaracji
+zaliczona na poczet
+wpłat dziennych
+
+101.
+
+102.
+
+106.
+
+107.
+
+111.
+
+112.
+
+116.
+
+117.
+
+121.
+
+122.
+
+126.
+
+127.
+
+131.
+
+132.
+
+136.
+
+137.
+
+141.
+
+142.
+
+Dokonana wpłata dzienna
+
+103.
+108.
+113.
+118.
+123.
+128.
+133.
+138.
+143.
+
+Dziennik Ustaw
+144.
+
+– 11 –
+145.
+
+149.
+
+150.
+
+154.
+
+155.
+
+159.
+
+160.
+
+164.
+
+165.
+
+169.
+
+170.
+
+Razem należne wpłaty
+dzienne (suma kwot z
+kolumny c)
+
+174.
+
+146.
+
+Poz. 1224
+147.
+
+151.
+
+152.
+
+156.
+
+157.
+
+161.
+
+162.
+
+166.
+
+167.
+
+171.
+
+172.
+
+Razem nadwyżka wpłat
+z poprzedniej
+deklaracji zaliczona na
+poczet wpłat
+dziennych (suma kwot z
+kolumny e)
+
+175.
+
+148.
+
+153.
+
+158.
+
+163.
+
+168.
+
+173.
+Razem dokonane
+wpłaty dzienne
+(suma kwot z
+kolumny f)
+
+176.
+
+Objaśnienia
+Dla każdego składu podatkowego formularz AKC-4/B należy wypełnić oddzielnie, dodając w systemie kolejne formularze (część E należy wypełnić
+tylko w formularzu dodanym jako pierwszy – dla wina, napojów fermentowanych i wyrobów pośrednich wykazanych we wszystkich składach
+łącznie).
+Dla każdego miejsca odbioru wyrobów akcyzowych przez zarejestrowanego odbiorcę formularz AKC-4/B należy wypełnić oddzielnie, dodając
+w systemie kolejne formularze (część E należy wypełnić tylko w formularzu dodanym jako pierwszy – dla wina, napojów fermentowanych i wyrobów
+pośrednich wykazanych we wszystkich miejscach odbioru łącznie).
+Części B i E formularza nie wypełnia podatnik, który jest obowiązany do dokonania przedpłaty podatku akcyzowego zgodnie z art. 22 ust. 1 ustawy z
+dnia 6 grudnia 2008 r. o podatku akcyzowym.
+
+AKC-4/B(9)
+
+208.
+
+214.
+
+220.
+
+226.
+
+232.
+
+238.
+
+244.
+
+250.
+
+256.
+
+262.
+
+268.
+
+207.
+
+213.
+
+219.
+
+225.
+
+231.
+
+237.
+
+243.
+
+249.
+
+255.
+
+261.
+
+267.
+
+269.
+
+263.
+
+257.
+
+251.
+
+245.
+
+239.
+
+233.
+
+227.
+
+221.
+
+215.
+
+209.
+
+203.
+
+274.
+
+270.
+
+264.
+
+258.
+
+252.
+
+246.
+
+240.
+
+234.
+
+228.
+
+222.
+
+216.
+
+210.
+
+204.
+
+198.
+
+192.
+
+186.
+
+180.
+
+Stawka podatku
+
+277.
+
+275.
+
+271.
+
+265.
+
+259.
+
+253.
+
+247.
+
+241.
+
+235.
+
+229.
+
+223.
+
+217.
+
+211.
+
+205.
+
+199.
+
+193.
+
+187.
+
+181.
+
+Podatek akcyzowy
+
+272.
+
+266.
+
+260.
+
+254.
+
+248.
+
+242.
+
+236.
+
+230.
+
+224.
+
+218.
+
+212.
+
+206.
+
+200.
+
+194.
+
+188.
+
+182.
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+Zwolnienie od podatku akcyzowego
+(zaznaczyć właściwy kwadrat)
+
+– 12 –
+
+AKC-4/B(9)
+
+W przypadku wykazywania ubytków wyrobów akcyzowych (przekraczających normy dopuszczalnych ubytków) lub całkowitego zniszczenia wyrobów, w kolumnie „b”, obok nazwy grupy wyrobów należy wpisać odpowiednio: „ubytki” albo „całkowite
+zniszczenie”.
+
+276.
+
+202.
+
+201.
+
+197.
+
+Razem
+
+196.
+
+195.
+
+191.
+
+185.
+
+179.
+
+Ilość wyrobów w hektolitrach
+(z dokładnością do dwóch miejsc
+po przecinku)
+
+273.
+
+190.
+
+189.
+
+Ośmiocyfrowy kod CN
+
+Dziennik Ustaw
+
+Sprzedaż na eksport
+
+184.
+
+178.
+
+183.
+
+177.
+
+Nazwa grupy wyrobów, dla których
+ustalono odrębne stawki podatku3)
+
+F. OBLICZENIE WYSOKOŚCI PODATKU AKCYZOWEGO OD POSZCZEGÓLNYCH WYROBÓW
+
+Poz. 1224
+
+Dziennik Ustaw
+
+– 13 –
+
+Poz. 1224
+Załącznik
+Załącznik
+nr nr
+4 4
+
+1. Identyfikator podatkowy NIP/numer PESEL(niepotrzebne skreślić) podatnika
+
+AKC−4/C
+PODATEK AKCYZOWY OD PIWA
+
+2. Miesiąc
+
+3. Rok
+
+Załącznik do deklaracji AKC-4 lub AKC-4zo.
+
+A. DANE IDENTYFIKACYJNE PODATNIKA
+
+dotyczy podatników niebędących osobami fizycznymi
+
+dotyczy podatników będących osobami fizycznymi
+
+4. Rodzaj podatnika (zaznaczyć właściwy kwadrat):
+
+❑ 1. podatnik niebędący osobą fizyczną
+
+❑ 2. osoba fizyczna
+
+5. Nazwa pełna1) / Nazwisko, pierwsze imię2)
+
+B. DANE O SKŁADZIE PODATKOWYM I O ZAREJESTROWANYM ODBIORCY
+B.1. NUMER AKCYZOWY I ADRES SKŁADU PODATKOWEGO
+Numer akcyzowy składu
+(poz. 6 wypełnia podatnik prowadzący skład)
+
+Numer akcyzowy składu
+(poz. 7 wypełnia podatnik będący właścicielem wyrobów akcyzowych,
+korzystający z cudzego składu)
+
+8. Adres składu
+
+B.2. NUMER AKCYZOWY ZAREJESTROWANEGO ODBIORCY
+
+9. Numer akcyzowy zarejestrowanego odbiorcy (wypełnić w przypadku, gdy niniejszy formularz stanowi załącznik do formularza głównego AKC-4zo)
+
+C. OBLICZENIE WYSOKOŚCI PODATKU AKCYZOWEGO
+Razem obliczony podatek
+Suma kwot z poz. 276 formularzy AKC-4/C.
+
+Zwolnienia
+
+Obniżenia
+
+Razem zwolnienia i obniżenia
+Suma kwot z poz. 11 i 12 nie może przekroczyć kwoty z poz. 10.
+
+Ogółem podatek
+Od kwoty z poz. 10 należy odjąć kwotę z poz. 13.
+
+D. ROZLICZENIE PODATKU AKCYZOWEGO
+Przedpłata podatku akcyzowego
+Suma kwot z poz. 20 i 21 deklaracji AKC-PA (C) złożonej za miesiąc, którego niniejsza deklaracja
+dotyczy.
+
+Podatek należny
+Od kwoty z poz. 14 należy odjąć kwotę z poz. 15; jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+
+Nadwyżka przedpłaty
+Od kwoty z poz. 15 należy odjąć kwotę z poz. 14; jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+
+AKC-4/C(9)
+
+Dziennik Ustaw
+
+– 14 –
+
+Poz. 1224
+
+E. INFORMACJA O WPŁATACH DZIENNYCH
+Data powstania
+obowiązku
+podatkowego
+
+Podatek akcyzowy
+z dnia powstania
+obowiązku
+podatkowego
+(pomniejszony
+o przysługujące
+zwolnienia i obniżenia)
+
+103.
+
+104.
+
+108.
+
+109.
+
+113.
+
+114.
+
+118.
+
+119.
+
+123.
+
+124.
+
+128.
+
+129.
+
+133.
+
+134.
+
+AKC-4/C(9)
+
+Data dokonania wpłaty
+dziennej
+
+Nadwyżka wpłat
+z poprzedniej deklaracji
+zaliczona na poczet
+wpłat dziennych
+
+100.
+
+101.
+
+105.
+
+106.
+
+110.
+
+111.
+
+115.
+
+116.
+
+120.
+
+121.
+
+125.
+
+126.
+
+130.
+
+131.
+
+135.
+
+136.
+
+Dokonana wpłata dzienna
+
+102.
+107.
+112.
+117.
+122.
+127.
+132.
+137.
+
+Dziennik Ustaw
+
+– 15 –
+
+138.
+
+139.
+
+143.
+
+144.
+
+148.
+
+149.
+
+153.
+
+154.
+
+158.
+
+159.
+
+163.
+
+164.
+
+168.
+
+169.
+
+Razem należne wpłaty
+dzienne (suma kwot z kolumny
+
+173.
+
+Poz. 1224
+
+140.
+
+141.
+
+145.
+
+146.
+
+150.
+
+151.
+
+155.
+
+156.
+
+160.
+
+161.
+
+165.
+
+166.
+
+170.
+
+171.
+
+Razem nadwyżka wpłat z
+poprzedniej
+deklaracji zaliczona na
+poczet wpłat dziennych
+(suma kwot z kolumny e)
+
+174.
+
+142.
+
+147.
+
+152.
+
+157.
+
+162.
+
+167.
+
+172.
+Razem dokonane
+wpłaty dzienne
+(suma kwot z
+kolumny f)
+
+175.
+
+Objaśnienia
+Dla każdego składu podatkowego formularz AKC-4/C należy wypełnić oddzielnie, dodając w systemie kolejne formularze (część E należy wypełnić
+tylko w formularzu dodanym jako pierwszy – dla piwa wykazanego we wszystkich składach łącznie).
+Dla każdego miejsca odbioru wyrobów akcyzowych przez zarejestrowanego odbiorcę formularz AKC-4/C należy wypełnić oddzielnie, dodając
+w systemie kolejne formularze (część E należy wypełnić tylko w formularzu dodanym jako pierwszy – dla piwa wykazanego we wszystkich miejscach
+odbioru łącznie).
+Części B i E formularza nie wypełnia podatnik, który jest obowiązany do dokonania przedpłaty podatku akcyzowego zgodnie z art. 22 ust. 1 ustawy z
+dnia 6 grudnia 2008 r. o podatku akcyzowym.
+
+AKC-4/C(9)
+
+207.
+
+213.
+
+219.
+
+225.
+
+231.
+
+237.
+
+243.
+
+249.
+
+255.
+
+261.
+
+267.
+
+206.
+
+212.
+
+218.
+
+224.
+
+230.
+
+236.
+
+242.
+
+248.
+
+254.
+
+260.
+
+266.
+
+268.
+
+262.
+
+256.
+
+250.
+
+244.
+
+238.
+
+232.
+
+226.
+
+220.
+
+214.
+
+208.
+
+202.
+
+273.
+
+269.
+
+263.
+
+257.
+
+251.
+
+245.
+
+239.
+
+233.
+
+227.
+
+221.
+
+215.
+
+209.
+
+203.
+
+197.
+
+191.
+
+185.
+
+179.
+
+Stawka podatku
+
+276.
+
+274.
+
+270.
+
+264.
+
+258.
+
+252.
+
+246.
+
+240.
+
+234.
+
+228.
+
+222.
+
+216.
+
+210.
+
+204.
+
+198.
+
+192.
+
+186.
+
+180.
+
+Podatek akcyzowy
+
+271.
+
+265.
+
+259.
+
+253.
+
+247.
+
+241.
+
+235.
+
+229.
+
+223.
+
+217.
+
+211.
+
+205.
+
+199.
+
+193.
+
+187.
+
+181.
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+Zwolnienie od podatku
+akcyzowego
+(zaznaczyć właściwy kwadrat)
+
+AKC-4/C(9)
+
+W przypadku wykazywania ubytków wyrobów akcyzowych (przekraczających normy dopuszczalnych ubytków) lub całkowitego zniszczenia wyrobów, w kolumnie „b”, obok nazwy grupy wyrobów należy wpisać odpowiednio: „ubytki” albo „całkowite
+zniszczenie”.
+Z dokładnością do dwóch miejsc po przecinku.
+
+275.
+
+201.
+
+200.
+
+196.
+
+Razem
+
+195.
+
+194.
+
+190.
+
+184.
+
+178.
+
+Ilość wyrobów w hektolitrach x stopień
+Plato (% m/m ekstraktu brzeczki
+podstawowej)4)
+
+272.
+
+189.
+
+188.
+
+Ośmiocyfrowy kod CN
+
+Dziennik Ustaw
+
+Sprzedaż na eksport
+
+183.
+
+177.
+
+182.
+
+176.
+
+Nazwa grupy wyrobów, dla których
+ustalono odrębne stawki podatku3)
+
+F. OBLICZENIE WYSOKOŚCI PODATKU AKCYZOWEGO OD POSZCZEGÓLNYCH WYROBÓW
+
+– 16 –
+Poz. 1224
+
+Dziennik Ustaw
+
+– 17 –
+
+Poz. 1224
+Załącznik
+Załącznik
+nr nr
+5 5
+
+1. Identyfikator podatkowy NIP/numer PESEL(niepotrzebne skreślić) podatnika
+
+AKC−4/D
+PODATEK AKCYZOWY OD PALIW SILNIKOWYCH
+(z wyłączeniem gazu)
+
+2. Miesiąc
+
+3. Rok
+
+Załącznik do deklaracji AKC-4 lub AKC-4zo.
+
+A. DANE IDENTYFIKACYJNE PODATNIKA
+
+dotyczy podatników niebędących osobami fizycznymi
+dotyczy podatników będących osobami fizycznymi
+4. Rodzaj podatnika (zaznaczyć właściwy kwadrat):
+
+❑ 1. podatnik niebędący osobą fizyczną
+
+❑ 2. osoba fizyczna
+
+5. Nazwa pełna1) / Nazwisko, pierwsze imię2)
+
+B. DANE O SKŁADZIE PODATKOWYM I O ZAREJESTROWANYM ODBIORCY
+B.1. NUMER AKCYZOWY I ADRES SKŁADU PODATKOWEGO
+Numer akcyzowy składu
+(poz. 6 wypełnia podatnik prowadzący skład)
+
+Numer akcyzowy składu
+(poz. 7 wypełnia podatnik będący właścicielem wyrobów akcyzowych,
+korzystający z cudzego składu)
+
+8. Adres składu
+
+B.2. NUMER AKCYZOWY ZAREJESTROWANEGO ODBIORCY
+
+9. Numer akcyzowy zarejestrowanego odbiorcy (wypełnić w przypadku, gdy niniejszy formularz stanowi załącznik do formularza głównego AKC-4zo)
+
+C. OBLICZENIE WYSOKOŚCI PODATKU AKCYZOWEGO
+Razem obliczony podatek
+Suma kwot z poz. 276 formularzy AKC-4/D.
+
+Zwolnienia
+
+Obniżenia
+
+Razem zwolnienia i obniżenia
+Suma kwot z poz. 11 i 12 nie może przekroczyć kwoty z poz. 10.
+
+Ogółem podatek
+Od kwoty z poz. 10 należy odjąć kwotę z poz. 13.
+
+D. ROZLICZENIE PODATKU AKCYZOWEGO
+
+Przedpłata podatku akcyzowego
+Suma kwot z poz. 20 i 21 deklaracji AKC-PA (D) złożonej za miesiąc, którego niniejsza deklaracja
+dotyczy.
+
+Podatek należny
+Od kwoty z poz. 14 należy odjąć kwotę z poz. 15; jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+
+Nadwyżka przedpłaty
+Od kwoty z poz. 15 należy odjąć kwotę z poz. 14; jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+
+AKC-4/D(10)
+
+Dziennik Ustaw
+
+– 18 –
+
+E. INFORMACJA O WPŁATACH DZIENNYCH
+
+Data powstania
+obowiązku
+podatkowego
+
+Podatek akcyzowy z dnia powstania
+obowiązku podatkowego
+(pomniejszony o przysługujące
+zwolnienia i obniżenia)
+
+103.
+
+104.
+
+108.
+
+109.
+
+113.
+
+114.
+
+118.
+
+119.
+
+123.
+
+124.
+
+128.
+
+129.
+
+133.
+
+134.
+
+138.
+
+139.
+
+AKC-4/D(10)
+
+Data dokonania wpłaty
+dziennej
+
+Poz. 1224
+
+Nadwyżka wpłat
+z poprzedniej deklaracji
+zaliczona na poczet wpłat
+dziennych
+
+100.
+
+101.
+
+105.
+
+106.
+
+110.
+
+111.
+
+115.
+
+116.
+
+120.
+
+121.
+
+125.
+
+126.
+
+130.
+
+131.
+
+135.
+
+136.
+
+140.
+
+141.
+
+Dokonana wpłata dzienna
+
+102.
+107.
+112.
+117.
+122.
+127.
+132.
+137.
+142.
+
+Dziennik Ustaw
+143.
+
+– 19 –
+144.
+
+148.
+
+149.
+
+153.
+
+154.
+
+158.
+
+159.
+
+163.
+
+164.
+
+168.
+
+169.
+
+Razem należne wpłaty
+dzienne (suma kwot z
+kolumny c)
+
+173.
+
+145.
+
+Poz. 1224
+
+146.
+
+150.
+
+151.
+
+155.
+
+156.
+
+160.
+
+161.
+
+165.
+
+166.
+
+170.
+
+171.
+
+Razem nadwyżka wpłat
+z poprzedniej
+deklaracji zaliczona na
+poczet wpłat
+dziennych (suma kwot z
+kolumny e)
+
+174.
+
+147.
+
+152.
+
+157.
+
+162.
+
+167.
+
+172.
+Razem dokonane
+wpłaty dzienne
+(suma kwot
+z kolumny f)
+
+175.
+
+Objaśnienia
+Dla każdego składu podatkowego formularz AKC-4/D należy wypełnić oddzielnie, dodając w systemie kolejne formularze (część E należy wypełnić
+tylko w formularzu dodanym jako pierwszy – dla paliwa wykazanego we wszystkich składach łącznie).
+Dla każdego miejsca odbioru wyrobów akcyzowych przez zarejestrowanego odbiorcę formularz AKC-4/D należy wypełnić oddzielnie, dodając
+w systemie kolejne formularze (część E należy wypełnić tylko w formularzu dodanym jako pierwszy – dla paliwa wykazanego we wszystkich miejscach
+odbioru łącznie).
+Części B i E formularza nie wypełnia podatnik, który jest obowiązany do dokonania przedpłaty podatku akcyzowego zgodnie z art. 22 ust. 1 ustawy z
+dnia 6 grudnia 2008 r. o podatku akcyzowym.
+
+AKC-4/D(10)
+
+207.
+
+213.
+
+219.
+
+225.
+
+231.
+
+237.
+
+243.
+
+249.
+
+255.
+
+261.
+
+267.
+
+206.
+
+212.
+
+218.
+
+224.
+
+230.
+
+236.
+
+242.
+
+248.
+
+254.
+
+260.
+
+266.
+
+268.
+
+262.
+
+256.
+
+250.
+
+244.
+
+238.
+
+232.
+
+226.
+
+220.
+
+214.
+
+208.
+
+202.
+
+273.
+
+269.
+
+263.
+
+257.
+
+251.
+
+245.
+
+239.
+
+233.
+
+227.
+
+221.
+
+215.
+
+209.
+
+203.
+
+197.
+
+191.
+
+185.
+
+179.
+
+Stawka podatku
+
+276.
+
+274.
+
+270.
+
+264.
+
+258.
+
+252.
+
+246.
+
+240.
+
+234.
+
+228.
+
+222.
+
+216.
+
+210.
+
+204.
+
+198.
+
+192.
+
+186.
+
+180.
+
+Podatek akcyzowy
+
+271.
+
+265.
+
+259.
+
+253.
+
+247.
+
+241.
+
+235.
+
+229.
+
+223.
+
+217.
+
+211.
+
+205.
+
+199.
+
+193.
+
+187.
+
+181.
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+Zwolnienie od podatku
+akcyzowego
+(zaznaczyć właściwy
+kwadrat)
+
+– 20 –
+
+AKC-4/D(10)
+
+W przypadku wykazywania ubytków wyrobów akcyzowych (przekraczających normy dopuszczalnych ubytków) lub całkowitego zniszczenia wyrobów, w kolumnie „b”, obok nazwy grupy wyrobów należy wpisać odpowiednio: „ubytki” albo „całkowite
+zniszczenie”.
+
+275.
+
+201.
+
+200.
+
+196.
+
+Razem
+
+195.
+
+194.
+
+190.
+
+184.
+
+178.
+
+272.
+
+189.
+
+188.
+
+Ilość wyrobów w tysiącach litrów
+(z dokładnością do trzech miejsc
+po przecinku)
+
+Sprzedaż na eksport
+
+183.
+
+182.
+
+177.
+
+Ośmiocyfrowy kod CN
+
+Dziennik Ustaw
+
+176.
+
+Nazwa grupy wyrobów, dla których ustalono
+odrębne stawki podatku3)
+
+F. OBLICZENIE WYSOKOŚCI PODATKU AKCYZOWEGO OD POSZCZEGÓLNYCH WYROBÓW
+
+Poz. 1224
+
+Dziennik Ustaw
+
+– 21 –
+
+Poz. 1224
+Załącznik
+nr 6nr 6
+Załącznik
+
+1. Identyfikator podatkowy NIP/numer PESEL(niepotrzebne skreślić) podatnika
+
+AKC−4/F
+PODATEK AKCYZOWY OD WYROBÓW TYTONIOWYCH
+
+2. Miesiąc
+
+3. Rok
+
+Załącznik do deklaracji AKC-4 lub AKC-4zo.
+
+A. DANE IDENTYFIKACYJNE PODATNIKA
+
+dotyczy podatników niebędących osobami fizycznymi
+
+dotyczy podatników będących osobami fizycznymi
+
+4. Rodzaj podatnika (zaznaczyć właściwy kwadrat):
+
+❑ 1. podatnik niebędący osobą fizyczną
+
+5. Nazwa pełna1) / Nazwisko, pierwsze imię2)
+
+❑ 2. osoba fizyczna
+
+B. DANE O SKŁADZIE PODATKOWYM I O ZAREJESTROWANYM ODBIORCY
+B.1. NUMER AKCYZOWY I ADRES SKŁADU PODATKOWEGO
+Numer akcyzowy składu
+(poz. 6 wypełnia podatnik prowadzący skład)
+
+Numer akcyzowy składu
+(poz. 7 wypełnia podatnik będący właścicielem wyrobów akcyzowych,
+korzystający z cudzego składu)
+
+8. Adres składu
+
+B.2. NUMER AKCYZOWY ZAREJESTROWANEGO ODBIORCY
+
+9. Numer akcyzowy zarejestrowanego odbiorcy (wypełnić w przypadku, gdy niniejszy formularz stanowi załącznik do formularza głównego AKC-4zo)
+
+C. OBLICZENIE WYSOKOŚCI PODATKU AKCYZOWEGO
+Razem obliczony podatek
+Suma kwot z poz. 266 formularzy AKC-4/F.
+
+Zwolnienia
+
+Obniżenia
+
+Razem zwolnienia i obniżenia
+Suma kwot z poz. 11 i 12 kwota nie może przekroczyć kwoty z poz. 10.
+
+Ogółem podatek
+Od kwoty z poz. 10 należy odjąć kwotę z poz. 13.
+
+D. ROZLICZENIE PODATKU AKCYZOWEGO
+
+Kwota stanowiąca wartość podatkowych znaków akcyzy
+
+Przedpłata podatku akcyzowego
+Suma kwot z poz. 20 i 21 deklaracji AKC-PA (F) złożonej za miesiąc, którego niniejsza deklaracja dotyczy.
+
+Podatek należny
+Od kwoty z poz. 14 należy odjąć sumę kwot z poz. 15 i 16; jeżeli różnica jest liczbą ujemną, należy wpisać
+
+Nadwyżka (Nadwyżka przedpłaty – w przypadku produkcji poza składem podatkowym)
+Od sumy kwot z poz. 15 i 16 należy odjąć kwotę z poz. 14; jeżeli różnica jest liczbą ujemną, należy wpisać
+
+AKC-4/F(9)
+
+Dziennik Ustaw
+
+– 22 –
+
+Poz. 1224
+
+E. INFORMACJA O WPŁATACH DZIENNYCH
+Data powstania
+obowiązku
+podatkowego
+
+Podatek akcyzowy z dnia
+powstania obowiązku
+podatkowego
+(pomniejszony
+o przysługujące
+zwolnienia i obniżenia)
+
+100.
+
+104.
+
+105.
+
+109.
+
+110.
+
+114.
+
+115.
+
+119.
+
+120.
+
+124.
+
+125.
+
+129.
+
+130.
+
+134.
+
+135.
+
+139.
+
+140.
+
+AKC-4/F(9)
+
+Data dokonania
+wpłaty dziennej
+
+Nadwyżka wpłat
+z poprzedniej deklaracji
+zaliczona na poczet
+wpłat dziennych
+
+101.
+
+102.
+
+106.
+
+107.
+
+111.
+
+112.
+
+116.
+
+117.
+
+121.
+
+122.
+
+126.
+
+127.
+
+131.
+
+132.
+
+136.
+
+137.
+
+141.
+
+142.
+
+Dokonana wpłata dzienna
+
+103.
+108.
+113.
+118.
+123.
+128.
+133.
+138.
+143.
+
+Dziennik Ustaw
+144.
+
+– 23 –
+145.
+
+149.
+
+150.
+
+154.
+
+155.
+
+159.
+
+160.
+
+164.
+
+165.
+
+169.
+
+170.
+
+Razem należne wpłaty
+dzienne (suma kwot z
+kolumny c)
+
+174.
+
+146.
+
+Poz. 1224
+
+147.
+
+151.
+
+152.
+
+156.
+
+157.
+
+161.
+
+162.
+
+166.
+
+167.
+
+171.
+
+172.
+
+Razem nadwyżka wpłat
+z poprzedniej
+deklaracji zaliczona na
+poczet wpłat
+dziennych (suma kwot z
+kolumny e)
+
+175.
+
+148.
+
+153.
+
+158.
+
+163.
+
+168.
+
+173.
+Razem dokonane
+wpłaty dzienne
+(suma kwot
+z kolumny f)
+
+176.
+
+Objaśnienia
+Dla każdego składu podatkowego formularz AKC-4/F należy wypełnić oddzielnie, dodając w systemie kolejne formularze (część E należy wypełnić
+tylko w formularzu dodanym jako pierwszy – dla wyrobów tytoniowych wykazanych we wszystkich składach łącznie).
+Dla każdego miejsca odbioru wyrobów akcyzowych przez zarejestrowanego odbiorcę formularz AKC-4/F należy wypełnić oddzielnie, dodając w
+systemie kolejne formularze (część E należy wypełnić tylko w formularzu dodanym jako pierwszy – dla wyrobów tytoniowych wykazanych we
+wszystkich miejscach odbioru łącznie).
+Części B i E formularza nie wypełnia podatnik, który jest obowiązany do dokonania przedpłaty podatku akcyzowego zgodnie z art. 22 ust. 1 ustawy z
+dnia 6 grudnia 2008 r. o podatku akcyzowym.
+
+AKC-4/F(9)
+
+213.
+
+220.
+
+227.
+
+234.
+
+241.
+
+248.
+
+255.
+
+212.
+
+219.
+
+226.
+
+233.
+
+240.
+
+247.
+
+254.
+
+256.
+
+249.
+
+242.
+
+235.
+
+228.
+
+221.
+
+214.
+
+207.
+
+262.
+
+257.
+
+250.
+
+243.
+
+236.
+
+229.
+
+222.
+
+215.
+
+208.
+
+201.
+
+194.
+
+187.
+
+Ilość wyrobów w tysiącach sztuk
+(z dokładnością do trzech miejsc po
+przecinku), w kg (z dokładnością do dwóch
+miejsc po przecinku)
+180.
+
+263b.
+
+263a.
+
+258b.
+
+258a.
+
+251b.
+
+251a.
+
+244b.
+
+244a.
+
+237b.
+
+237a.
+
+230b.
+
+230a.
+
+223b.
+
+223a.
+
+216b.
+
+216a.
+
+209b.
+
+209a.
+
+202b.
+
+202a.
+
+195b.
+
+195a.
+
+188b.
+
+188a.
+
+181b.
+
+181a.
+
+Stawki podatku4)
+
+266.
+
+264.
+
+259.
+
+252.
+
+245.
+
+238.
+
+231.
+
+224.
+
+217.
+
+210.
+
+203.
+
+196.
+
+189.
+
+182.
+
+Łączny podatek akcyzowy
+
+260. ❑ tak / ❑ nie
+
+253. ❑ tak / ❑ nie
+
+246. ❑ tak / ❑ nie
+
+239. ❑ tak / ❑ nie
+
+232. ❑ tak / ❑ nie
+
+225. ❑ tak / ❑ nie
+
+218. ❑ tak / ❑ nie
+
+211. ❑ tak / ❑ nie
+
+204. ❑ tak / ❑ nie
+
+197. ❑ tak / ❑ nie
+
+190. ❑ tak / ❑ nie
+
+183. ❑ tak / ❑ nie
+
+Zwolnienie od podatku
+akcyzowego
+(zaznaczyć właściwy
+kwadrat)
+
+AKC-4/F(9)
+
+W przypadku wykazywania ubytków wyrobów akcyzowych (przekraczających normy dopuszczalnych ubytków) lub całkowitego zniszczenia wyrobów, w kolumnie „b”, obok nazwy grupy wyrobów należy wpisać odpowiednio: „ubytki” albo „całkowite
+zniszczenie”.
+W poz. oznaczonych numerem z literą „a” należy wpisać stawkę procentową, w poz. oznaczonych numerem z literą „b” należy wpisać stawkę kwotową.
+
+265.
+
+206.
+
+205.
+
+200.
+
+Razem
+
+199.
+
+198.
+
+193.
+
+186.
+
+179.
+
+261.
+
+192.
+
+191.
+
+Wartość wg maksymalnej ceny
+detalicznej
+
+Sprzedaż na eksport
+
+185.
+
+184.
+
+178.
+
+Ośmiocyfrowy kod CN
+
+Dziennik Ustaw
+
+177.
+
+Nazwa grupy wyrobów, dla których
+ustalono odrębne stawki podatku3)
+
+F. OBLICZENIE WYSOKOŚCI PODATKU AKCYZOWEGO OD POSZCZEGÓLNYCH WYROBÓW
+
+– 24 –
+Poz. 1224
+
+Dziennik Ustaw
+
+– 25 –
+
+Poz. 1224
+Załącznik
+Załącznik
+nrnr
+
+1. Identyfikator podatkowy NIP/numer PESEL(niepotrzebne skreślić) podatnika
+
+AKC−4/I
+PODATEK AKCYZOWY OD PALIW OPAŁOWYCH
+(z wyłączeniem wyrobów węglowych i wyrobów gazowych)
+
+2. Miesiąc
+
+3. Rok
+
+Załącznik do deklaracji AKC-4 lub AKC-4zo.
+
+A. DANE IDENTYFIKACYJNE PODATNIKA
+
+dotyczy podatników niebędących osobami fizycznymi
+dotyczy podatników będących osobami fizycznymi
+4. Rodzaj podatnika (zaznaczyć właściwy kwadrat):
+
+❑ 1. podatnik niebędący osobą fizyczną
+
+❑ 2. osoba fizyczna
+
+5. Nazwa pełna1) / Nazwisko, pierwsze imię2)
+
+B. DANE O SKŁADZIE PODATKOWYM I O ZAREJESTROWANYM ODBIORCY
+B.1. NUMER AKCYZOWY I ADRES SKŁADU PODATKOWEGO
+Numer akcyzowy składu
+(poz. 6 wypełnia podatnik prowadzący skład)
+
+Numer akcyzowy składu
+(poz. 7 wypełnia podatnik będący właścicielem wyrobów akcyzowych,
+korzystający z cudzego składu)
+
+8. Adres składu
+
+B.2. NUMER AKCYZOWY ZAREJESTROWANEGO ODBIORCY
+
+9. Numer akcyzowy zarejestrowanego odbiorcy (wypełnić w przypadku, gdy niniejszy formularz stanowi załącznik do formularza głównego AKC-4zo)
+
+C. OBLICZENIE WYSOKOŚCI PODATKU AKCYZOWEGO
+Razem obliczony podatek
+Suma kwot z poz. 312 formularzy AKC-4/I.
+
+Zwolnienia
+
+Obniżenia
+
+Razem zwolnienia i obniżenia
+Suma kwot z poz. 11 i 12 nie może przekroczyć kwoty z poz. 10.
+
+Ogółem podatek
+Od kwoty z poz. 10 należy odjąć kwotę z poz. 13.
+
+D. ROZLICZENIE PODATKU AKCYZOWEGO
+
+Przedpłata podatku akcyzowego
+Suma kwot z poz. 20 i 21 deklaracji AKC-PA (I) złożonej za miesiąc, którego niniejsza deklaracja
+dotyczy.
+
+Podatek należny
+Od kwoty z poz. 14 należy odjąć kwotę z poz. 15; jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+
+Nadwyżka przedpłaty
+Od kwoty z poz. 15 należy odjąć kwotę z poz. 14; jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+
+AKC-4/I(9)
+
+Dziennik Ustaw
+
+– 26 –
+
+Poz. 1224
+
+E. INFORMACJA O WPŁATACH DZIENNYCH
+
+Data powstania
+obowiązku
+podatkowego
+
+Podatek akcyzowy z dnia
+powstania obowiązku
+podatkowego
+(pomniejszony o przysługujące
+zwolnienia i obniżenia)
+
+103.
+
+104.
+
+108.
+
+109.
+
+113.
+
+114.
+
+118.
+
+119.
+
+123.
+
+124.
+
+128.
+
+129.
+
+133.
+
+134.
+
+138.
+
+139.
+
+AKC-4/I(9)
+
+Data dokonania wpłaty
+dziennej
+
+Nadwyżka wpłat
+z poprzedniej deklaracji
+zaliczona na poczet
+wpłat dziennych
+
+100.
+
+101.
+
+105.
+
+106.
+
+110.
+
+111.
+
+115.
+
+116.
+
+120.
+
+121.
+
+125.
+
+126.
+
+130.
+
+131.
+
+135.
+
+136.
+
+140.
+
+141.
+
+Dokonana wpłata dzienna
+
+102.
+107.
+112.
+117.
+122.
+127.
+132.
+137.
+142.
+
+Dziennik Ustaw
+143.
+
+– 27 –
+144.
+
+148.
+
+149.
+
+153.
+
+154.
+
+158.
+
+159.
+
+163.
+
+164.
+
+168.
+
+169.
+
+Razem należne wpłaty
+dzienne (suma kwot z
+kolumny c)
+
+173.
+
+145.
+
+Poz. 1224
+
+146.
+
+150.
+
+151.
+
+155.
+
+156.
+
+160.
+
+161.
+
+165.
+
+166.
+
+170.
+
+171.
+
+Razem nadwyżka wpłat
+z poprzedniej
+deklaracji zaliczona na
+poczet wpłat
+dziennych (suma kwot z
+kolumny e)
+
+174.
+
+147.
+
+152.
+
+157.
+
+162.
+
+167.
+
+172.
+Razem dokonane
+wpłaty dzienne
+(suma kwot
+z kolumny f)
+
+175.
+
+Objaśnienia
+Dla każdego składu podatkowego formularz AKC-4/I należy wypełnić oddzielnie, dodając w systemie kolejne formularze (część E należy wypełnić
+tylko w formularzu dodanym jako pierwszy – dla paliw opałowych wykazanych we wszystkich składach łącznie).
+Dla każdego miejsca odbioru wyrobów akcyzowych przez zarejestrowanego odbiorcę formularz AKC-4/I należy wypełnić oddzielnie, dodając w systemie
+kolejne formularze (część E należy wypełnić tylko w formularzu dodanym jako pierwszy – dla paliw opałowych wykazanych we wszystkich miejscach
+odbioru łącznie).
+Części B i E formularza nie wypełnia podatnik, który jest obowiązany do dokonania przedpłaty podatku akcyzowego zgodnie z art. 22 ust. 1 ustawy z
+dnia 6 grudnia 2008 r. o podatku akcyzowym.
+
+AKC-4/I(9)
+
+217.
+
+225.
+
+233.
+
+241.
+
+249.
+
+257.
+
+265.
+
+273.
+
+281.
+
+289.
+
+297.
+
+216.
+
+224.
+
+232.
+
+240.
+
+248.
+
+256.
+
+264.
+
+272.
+
+280.
+
+288.
+
+296.
+
+298.
+
+290.
+
+282.
+
+274.
+
+266.
+
+258.
+
+250.
+
+242.
+
+234.
+
+226.
+
+218.
+
+210.
+
+310.
+
+305.
+
+299.
+
+291.
+
+283.
+
+275.
+
+267.
+
+259.
+
+251.
+
+243.
+
+235.
+
+227.
+
+219.
+
+211.
+
+203.
+
+195.
+
+187.
+
+179.
+
+311.
+
+306.
+
+300.
+
+292.
+
+284.
+
+276.
+
+268.
+
+260.
+
+252.
+
+244.
+
+236.
+
+228.
+
+220.
+
+212.
+
+204.
+
+196.
+
+188.
+
+180.
+
+307.
+
+301.
+
+293.
+
+285.
+
+277.
+
+269.
+
+261.
+
+253.
+
+245.
+
+237.
+
+229.
+
+221.
+
+213.
+
+205.
+
+197.
+
+189.
+
+181.
+
+Stawka podatku
+
+312.
+
+308.
+
+302.
+
+294.
+
+286.
+
+278.
+
+270.
+
+262.
+
+254.
+
+246.
+
+238.
+
+230.
+
+222.
+
+214.
+
+206.
+
+198.
+
+190.
+
+182.
+
+Podatek akcyzowy
+
+303. ❑ tak / ❑ nie
+
+295. ❑ tak / ❑ nie
+
+287. ❑ tak / ❑ nie
+
+279. ❑ tak / ❑ nie
+
+271. ❑ tak / ❑ nie
+
+263. ❑ tak / ❑ nie
+
+255. ❑ tak / ❑ nie
+
+247. ❑ tak / ❑ nie
+
+239. ❑ tak / ❑ nie
+
+231. ❑ tak / ❑ nie
+
+223. ❑ tak / ❑ nie
+
+215. ❑ tak / ❑ nie
+
+207. ❑ tak / ❑ nie
+
+199. ❑ tak / ❑ nie
+
+191. ❑ tak / ❑ nie
+
+183. ❑ tak / ❑ nie
+
+Zwolnienie od podatku
+akcyzowego
+(zaznaczyć właściwy
+kwadrat)
+
+AKC-4/I(9)
+
+W przypadku wykazywania ubytków wyrobów akcyzowych (przekraczających normy dopuszczalnych ubytków) lub całkowitego zniszczenia wyrobów, w kolumnie „b”, obok nazwy grupy wyrobów należy wpisać odpowiednio: „ubytki” albo „całkowite
+zniszczenie”.
+Jeżeli stawka podatku akcyzowego została określona w zł/1000 litrów, należy wypełnić poz. w kolumnie „d”; jeżeli stawka podatku akcyzowego została określona w zł/1000 kilogramów, należy wypełnić poz. w kolumnie „e”; jeżeli stawka podatku
+akcyzowego została określona w zł/GJ, należy wypełnić poz. w kolumnie „f”.
+
+309.
+
+209.
+
+208.
+
+202.
+
+Razem
+
+201.
+
+200.
+
+194.
+
+186.
+
+178.
+
+304.
+
+193.
+
+192.
+
+Ilość wyrobów4) w tysiącach litrów, w tysiącach kilogramów lub w GJ
+wynikająca z wartości opałowej
+(z dokładnością do trzech miejsc po przecinku)
+
+Sprzedaż na eksport
+
+185.
+
+184.
+
+177.
+
+Ośmiocyfrowy kod CN
+
+Dziennik Ustaw
+
+176.
+
+Nazwa grupy wyrobów, dla których
+ustalono odrębne stawki
+podatkowe3)
+
+F. OBLICZENIE WYSOKOŚCI PODATKU AKCYZOWEGO OD POSZCZEGÓLNYCH WYROBÓW
+
+– 28 –
+Poz. 1224
+
+Dziennik Ustaw
+
+– 29 –
+
+Poz. 1224
+Załącznik
+Załącznik
+nr nr
+8 8
+
+1. Identyfikator podatkowy NIP/numer PESEL(niepotrzebne skreślić) podatnika
+
+AKC−4/J
+PODATEK AKCYZOWY OD GAZU DO NAPĘDU SILNIKÓW SPALINOWYCH
+
+2. Miesiąc
+
+3. Rok
+
+Załącznik do deklaracji AKC-4 lub AKC-4zo.
+
+A. DANE IDENTYFIKACYJNE PODATNIKA
+
+dotyczy podatników niebędących osobami fizycznymi
+dotyczy podatników będących osobami fizycznymi
+4. Rodzaj podatnika (zaznaczyć właściwy kwadrat):
+
+❑ 1. podatnik niebędący osobą fizyczną
+
+❑ 2. osoba fizyczna
+
+5. Nazwa pełna1) / Nazwisko, pierwsze imię2)
+
+B. DANE O SKŁADZIE PODATKOWYM I O ZAREJESTROWANYM ODBIORCY
+B.1. NUMER AKCYZOWY I ADRES SKŁADU PODATKOWEGO
+Numer akcyzowy składu
+(poz. 6 wypełnia podatnik prowadzący skład)
+
+Numer akcyzowy składu
+(poz. 7 wypełnia podatnik będący właścicielem wyrobów akcyzowych,
+korzystający z cudzego składu)
+
+8. Adres składu
+
+B.2. NUMER AKCYZOWY ZAREJESTROWANEGO ODBIORCY
+
+9. Numer akcyzowy zarejestrowanego odbiorcy (wypełnić w przypadku, gdy niniejszy formularz stanowi załącznik do formularza głównego AKC-4zo)
+
+C. OBLICZENIE WYSOKOŚCI PODATKU AKCYZOWEGO
+Razem obliczony podatek
+Suma kwot z poz. 294 formularzy AKC-4/J.
+
+Zwolnienia
+
+Obniżenia
+
+Razem zwolnienia i obniżenia
+Suma kwot z poz. 11 i 12 nie może przekroczyć kwoty z poz. 10.
+
+Ogółem podatek
+Od kwoty z poz. 10 należy odjąć kwotę z poz. 13.
+
+D. ROZLICZENIE PODATKU AKCYZOWEGO
+
+Przedpłata podatku akcyzowego
+Suma kwot z poz. 20 i 21 deklaracji AKC-PA (J) złożonej za miesiąc, którego niniejsza deklaracja
+dotyczy.
+Podatek należny
+Od kwoty z poz. 14 należy odjąć kwotę z poz. 15; jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+
+Nadwyżka przedpłaty
+Od kwoty z poz. 15 należy odjąć kwotę z poz. 14; jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+
+AKC-4/J(9)
+
+Dziennik Ustaw
+
+– 30 –
+
+Poz. 1224
+
+E. INFORMACJA O WPŁATACH DZIENNYCH
+
+Podatek akcyzowy z dnia
+powstania obowiązku
+podatkowego
+(pomniejszony
+o przysługujące
+zwolnienia i obniżenia)
+
+103.
+
+104.
+
+108.
+
+109.
+
+113.
+
+114.
+
+118.
+
+119.
+
+123.
+
+124.
+
+128.
+
+129.
+
+133.
+
+134.
+
+138.
+
+139.
+
+Data powstania
+obowiązku
+podatkowego
+
+AKC-4/J(9)
+
+Data dokonania wpłaty
+dziennej
+
+Nadwyżka wpłat
+z poprzedniej deklaracji
+zaliczona na poczet wpłat
+dziennych
+
+Dokonana wpłata dzienna
+
+100.
+
+101.
+
+105.
+
+106.
+
+110.
+
+111.
+
+115.
+
+116.
+
+120.
+
+121.
+
+125.
+
+126.
+
+130.
+
+131.
+
+135.
+
+136.
+
+140.
+
+141.
+
+102.
+107.
+112.
+117.
+122.
+127.
+132.
+137.
+142.
+
+Dziennik Ustaw
+143.
+
+– 31 –
+144.
+
+148.
+
+149.
+
+153.
+
+154.
+
+158.
+
+159.
+
+163.
+
+164.
+
+168.
+
+169.
+
+Razem należne wpłaty
+dzienne (suma kwot z
+kolumny c)
+
+173.
+
+145.
+
+Poz. 1224
+
+146.
+
+150.
+
+151.
+
+155.
+
+156.
+
+160.
+
+161.
+
+165.
+
+166.
+
+170.
+
+171.
+
+Razem nadwyżka wpłat
+z poprzedniej
+deklaracji zaliczona na
+poczet wpłat
+dziennych (suma kwot z
+kolumny e)
+
+174.
+
+147.
+
+152.
+
+157.
+
+162.
+
+167.
+
+172.
+Razem dokonane
+wpłaty dzienne
+(suma kwot
+z kolumny f)
+
+175.
+
+Objaśnienia
+Dla każdego składu podatkowego formularz AKC-4/J należy wypełnić oddzielnie, dodając w systemie kolejne formularze (część E należy wypełnić
+tylko w formularzu dodanym jako pierwszy – dla gazu wykazanego we wszystkich składach łącznie).
+Dla każdego miejsca odbioru wyrobów akcyzowych przez zarejestrowanego odbiorcę formularz AKC-4/J należy wypełnić oddzielnie, dodając w
+systemie kolejne formularze (część E należy wypełnić tylko w formularzu dodanym jako pierwszy – dla gazu wykazanego we wszystkich miejscach
+odbioru łącznie).
+Składając deklarację za pomocą środków komunikacji elektronicznej dla wyrobów gazowych przeznaczonych do napędu silników spalinowych, dla
+których nie stosuje się procedury zawieszenia poboru akcyzy, w systemie wypełnia się oddzielny formularz AKC-4/J. W tym przypadku części B i E
+formularza nie wypełnia się.
+Części B i E formularza nie wypełnia podatnik, który jest obowiązany do dokonania przedpłaty podatku akcyzowego zgodnie z art. 22 ust. 1 ustawy z
+dnia 6 grudnia 2008 r. o podatku akcyzowym.
+
+AKC-4/J(9)
+
+212.
+
+219.
+
+226.
+
+233.
+
+240.
+
+247.
+
+254.
+
+261.
+
+268.
+
+275.
+
+282.
+
+211.
+
+218.
+
+225.
+
+232.
+
+239.
+
+246.
+
+253.
+
+260.
+
+267.
+
+274.
+
+281.
+
+283.
+
+276.
+
+269.
+
+262.
+
+255.
+
+248.
+
+241.
+
+234.
+
+227.
+
+220.
+
+213.
+
+206.
+
+293.
+
+289.
+
+284.
+
+277.
+
+270.
+
+263.
+
+256.
+
+249.
+
+242.
+
+235.
+
+228.
+
+221.
+
+214.
+
+207.
+
+200.
+
+193.
+
+186.
+
+179.
+
+290.
+
+285.
+
+278.
+
+271.
+
+264.
+
+257.
+
+250.
+
+243.
+
+236.
+
+229.
+
+222.
+
+215.
+
+208.
+
+201.
+
+194.
+
+187.
+
+180.
+
+Stawka podatku
+
+294.
+
+291.
+
+286.
+
+279.
+
+272.
+
+265.
+
+258.
+
+251.
+
+244.
+
+237.
+
+230.
+
+223.
+
+216.
+
+209.
+
+202.
+
+195.
+
+188.
+
+181.
+
+Podatek akcyzowy
+
+287.
+
+280.
+
+273.
+
+266.
+
+259.
+
+252.
+
+245.
+
+238.
+
+231.
+
+224.
+
+217.
+
+210.
+
+203.
+
+196.
+
+189.
+
+182.
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+Zwolnienie od podatku
+akcyzowego
+(zaznaczyć właściwy
+kwadrat)
+
+AKC-4/J(9)
+
+W przypadku wykazywania ubytków wyrobów akcyzowych (przekraczających normy dopuszczalnych ubytków) lub całkowitego zniszczenia wyrobów, w kolumnie „b”, obok nazwy grupy wyrobów należy wpisać odpowiednio: „ubytki” albo „całkowite
+zniszczenie”.
+Jeżeli stawka podatku akcyzowego została określona w zł/1000 kilogramów, należy wypełnić pola w kolumnie „d”, natomiast jeżeli stawka podatku akcyzowego została określona w zł/GJ, należy wypełnić pola w kolumnie „e”.
+
+292.
+
+205.
+
+204.
+
+199.
+
+Razem
+
+198.
+
+197.
+
+192.
+
+185.
+
+178.
+
+288.
+
+191.
+
+190.
+
+Ilość wyrobów
+w tysiącach kilogramów lub ilość GJ wynikająca
+z wartości opałowej4)
+(z dokładnością do trzech miejsc po przecinku)
+
+Sprzedaż na eksport
+
+184.
+
+183.
+
+177.
+
+Ośmiocyfrowy kod CN
+
+Dziennik Ustaw
+
+176.
+
+Nazwa grupy wyrobów, dla których
+ustalono odrębne stawki podatku3)
+
+F. OBLICZENIE WYSOKOŚCI PODATKU AKCYZOWEGO OD POSZCZEGÓLNYCH WYROBÓW
+
+– 32 –
+Poz. 1224
+
+Dziennik Ustaw
+
+– 33 –
+
+Poz. 1224
+Załącznik
+nr nr
+9 9
+Załącznik
+
+1. Identyfikator podatkowy NIP/numer PESEL(niepotrzebne skreślić) podatnika
+
+AKC−4/K
+PODATEK AKCYZOWY OD PREPARATÓW SMAROWYCH, OLEJÓW SMAROWYCH
+I POZOSTAŁYCH OLEJÓW
+
+2. Miesiąc
+
+3. Rok
+
+Załącznik do deklaracji AKC-4.
+
+A. DANE IDENTYFIKACYJNE PODATNIKA
+
+dotyczy podatników niebędących osobami fizycznymi
+dotyczy podatników będących osobami fizycznymi
+4. Rodzaj podatnika (zaznaczyć właściwy kwadrat):
+
+❑ 1. podatnik niebędący osobą fizyczną
+
+❑ 2. osoba fizyczna
+
+5. Nazwa pełna1) / Nazwisko, pierwsze imię2)
+
+B. DANE O SKŁADZIE PODATKOWYM
+Numer akcyzowy składu
+(poz. 6 wypełnia podatnik prowadzący skład)
+
+Numer akcyzowy składu
+(poz. 7 wypełnia podatnik będący właścicielem wyrobów akcyzowych,
+korzystający z cudzego składu)
+
+8. Adres składu
+
+C. OBLICZENIE WYSOKOŚCI PODATKU AKCYZOWEGO
+Razem obliczony podatek
+Suma kwot z poz. 275 formularzy AKC-4/K.
+
+Zwolnienia
+
+Obniżenia
+
+Razem zwolnienia i obniżenia
+Suma kwot z poz. 10 i 11 nie może przekroczyć kwoty z poz. 9.
+
+Ogółem podatek
+Od kwoty z poz. 9 należy odjąć kwotę z poz. 12.
+
+D. ROZLICZENIE PODATKU AKCYZOWEGO
+Przedpłata podatku akcyzowego
+Suma kwot z poz. 20 i 21 deklaracji AKC-PA (K) złożonej za miesiąc, którego niniejsza deklaracja
+dotyczy.
+
+Podatek należny
+Od kwoty z poz. 13 należy odjąć kwotę z poz. 14; jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+
+Nadwyżka przedpłaty
+Od kwoty z poz. 14 należy odjąć kwotę z poz. 13; jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+
+AKC-4/K(10)
+
+Dziennik Ustaw
+
+– 34 –
+
+Poz. 1224
+
+E. INFORMACJA O WPŁATACH DZIENNYCH
+
+Data powstania
+obowiązku
+podatkowego
+
+Podatek akcyzowy z dnia
+powstania obowiązku
+podatkowego
+(pomniejszony
+o przysługujące
+zwolnienia i obniżenia)
+
+102.
+
+103.
+
+107.
+
+108.
+
+112.
+
+113.
+
+117.
+
+118.
+
+122.
+
+123.
+
+127.
+
+128.
+
+132.
+
+133.
+
+137.
+
+138.
+
+AKC-4/K(10)
+
+Data dokonania wpłaty
+dziennej
+
+Nadwyżka wpłat
+z poprzedniej deklaracji
+zaliczona na poczet wpłat
+dziennych
+
+100.
+
+104.
+
+105.
+
+109.
+
+110.
+
+114.
+
+115.
+
+119.
+
+120.
+
+124.
+
+125.
+
+129.
+
+130.
+
+134.
+
+135.
+
+139.
+
+140.
+
+Dokonana wpłata dzienna
+
+101.
+106.
+111.
+116.
+121.
+126.
+131.
+136.
+141.
+
+Dziennik Ustaw
+
+– 35 –
+
+142.
+
+143.
+
+147.
+
+148.
+
+152.
+
+153.
+
+157.
+
+158.
+
+162.
+
+163.
+
+167.
+
+168.
+
+Razem należne wpłaty
+dzienne (suma kwot z
+kolumny c)
+
+172.
+
+144.
+
+145.
+
+149.
+
+150.
+
+154.
+
+155.
+
+159.
+
+160.
+
+164.
+
+165.
+
+169.
+
+170.
+
+Razem nadwyżka wpłat
+z poprzedniej
+deklaracji zaliczona na
+poczet wpłat
+dziennych (suma kwot z
+kolumny e)
+
+173.
+
+Poz. 1224
+146.
+
+151.
+
+156.
+
+161.
+
+166.
+
+171.
+Razem dokonane
+wpłaty dzienne
+(suma kwot
+z kolumny f)
+
+174.
+
+Objaśnienia
+Dla każdego składu podatkowego formularz AKC-4/K należy wypełnić oddzielnie, dodając w systemie kolejne formularze (część E należy wypełnić
+tylko w formularzu dodanym jako pierwszy – dla preparatów smarowych, olejów smarowych i pozostałych olejów wykazanych we wszystkich składach
+łącznie).
+Części B i E formularza nie wypełnia podatnik, który jest obowiązany do dokonania przedpłaty podatku akcyzowego zgodnie z art. 22 ust. 1 ustawy z
+dnia 6 grudnia 2008 r. o podatku akcyzowym.
+
+AKC-4/K(10)
+
+206.
+
+212.
+
+218.
+
+224.
+
+230.
+
+236.
+
+242.
+
+248.
+
+254.
+
+260.
+
+266.
+
+205.
+
+211.
+
+217.
+
+223.
+
+229.
+
+235.
+
+241.
+
+247.
+
+253.
+
+259.
+
+265.
+
+267.
+
+261.
+
+255.
+
+249.
+
+243.
+
+237.
+
+231.
+
+225.
+
+219.
+
+213.
+
+207.
+
+201.
+
+272.
+
+268.
+
+262.
+
+256.
+
+250.
+
+244.
+
+238.
+
+232.
+
+226.
+
+220.
+
+214.
+
+208.
+
+202.
+
+196.
+
+190.
+
+184.
+
+178.
+
+Stawka podatku
+
+275.
+
+273.
+
+269.
+
+263.
+
+257.
+
+251.
+
+245.
+
+239.
+
+233.
+
+227.
+
+221.
+
+215.
+
+209.
+
+203.
+
+197.
+
+191.
+
+185.
+
+179.
+
+Podatek akcyzowy
+
+270.
+
+264.
+
+258.
+
+252.
+
+246.
+
+240.
+
+234.
+
+228.
+
+222.
+
+216.
+
+210.
+
+204.
+
+198.
+
+192.
+
+186.
+
+180.
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+Zwolnienie od podatku
+akcyzowego
+(zaznaczyć właściwy
+kwadrat)
+
+– 36 –
+
+AKC-4/K(10)
+
+W przypadku wykazywania ubytków wyrobów akcyzowych (przekraczających normy dopuszczalnych ubytków) lub całkowitego zniszczenia wyrobów, w kolumnie „b”, obok nazwy grupy wyrobów należy wpisać odpowiednio: „ubytki” albo „całkowite
+zniszczenie”.
+
+274.
+
+200.
+
+199.
+
+195.
+
+Razem
+
+194.
+
+193.
+
+189.
+
+183.
+
+177.
+
+271.
+
+188.
+
+187.
+
+Ilość wyrobów
+w tysiącach litrów (z dokładnością do
+trzech miejsc po przecinku)
+
+Sprzedaż na eksport
+
+182.
+
+181.
+
+176.
+
+Ośmiocyfrowy kod CN
+
+Dziennik Ustaw
+
+175.
+
+Nazwa grupy wyrobów, dla których ustalono
+odrębne stawki podatku3)
+
+F. OBLICZENIE WYSOKOŚCI PODATKU AKCYZOWEGO OD POSZCZEGÓLNYCH WYROBÓW
+
+Poz. 1224
+
+Dziennik Ustaw
+
+– 37 –
+
+Poz. 1224
+Załącznik
+Załącznik
+nr nr
+10 10
+
+1. Identyfikator podatkowy NIP/numer PESEL(niepotrzebne skreślić) podatnika
+
+AKC−4/M
+PODATEK AKCYZOWY OD PŁYNU DO PAPIEROSÓW ELEKTRONICZNYCH
+2. Miesiąc
+
+3. Rok
+
+Załącznik do deklaracji AKC-4.
+
+A. DANE IDENTYFIKACYJNE PODATNIKA
+
+dotyczy podatników niebędących osobami fizycznymi
+dotyczy podatników będących osobami fizycznymi
+4. Rodzaj podatnika (zaznaczyć właściwy kwadrat):
+
+❑ 1. podatnik niebędący osobą fizyczną
+
+5. Nazwa pełna1) / Nazwisko, pierwsze imię2)
+
+❑ 2. osoba fizyczna
+
+B. DANE O SKŁADZIE PODATKOWYM
+Numer akcyzowy składu
+(poz. 6 wypełnia podatnik prowadzący skład)
+
+Numer akcyzowy składu
+(poz. 7 wypełnia podatnik będący właścicielem wyrobów akcyzowych,
+korzystający z cudzego składu)
+
+8. Adres składu
+
+C. OBLICZENIE WYSOKOŚCI PODATKU AKCYZOWEGO
+Razem obliczony podatek
+Suma kwot z poz. 306 formularzy AKC-4/M.
+
+Zwolnienia
+
+Obniżenia
+
+Razem zwolnienia i obniżenia
+Suma kwot z poz. 10 i 11 nie może przekroczyć kwoty z poz. 9.
+
+Ogółem podatek
+Od kwoty z poz. 9 należy odjąć kwotę z poz. 12.
+
+D. ROZLICZENIE PODATKU AKCYZOWEGO
+Kwota stanowiąca wartość podatkowych znaków akcyzy
+
+Przedpłata podatku akcyzowego
+Suma kwot z poz. 20 i 21 deklaracji AKC-PA (M) złożonej za miesiąc, którego niniejsza deklaracja dotyczy.
+
+Podatek należny
+Od kwoty z poz. 13 należy odjąć sumę kwot z poz. 14 i 15; jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+
+Nadwyżka (Nadwyżka przedpłaty – w przypadku produkcji poza składem podatkowym)
+Od sumy kwot z poz. 14 i 15 należy odjąć kwotę z poz. 13; jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+
+AKC-4/M(4)
+
+Dziennik Ustaw
+
+– 38 –
+
+Poz. 1224
+
+E. INFORMACJA O WPŁATACH DZIENNYCH
+
+Data powstania
+obowiązku
+podatkowego
+
+Podatek akcyzowy z dnia
+powstania obowiązku
+podatkowego
+(pomniejszony
+o przysługujące
+zwolnienia i obniżenia)
+
+103.
+
+104.
+
+108.
+
+109.
+
+113.
+
+114.
+
+118.
+
+119.
+
+123.
+
+124.
+
+128.
+
+129.
+
+133.
+
+134.
+
+138.
+
+139.
+
+AKC-4/M(4)
+
+Nadwyżka wpłat
+z poprzedniej deklaracji
+zaliczona na poczet wpłat
+dziennych
+
+Data dokonania wpłaty
+dziennej
+
+100.
+
+101.
+
+105.
+
+106.
+
+110.
+
+111.
+
+115.
+
+116.
+
+120.
+
+121.
+
+125.
+
+126.
+
+130.
+
+131.
+
+135.
+
+136.
+
+140.
+
+141.
+
+Dokonana wpłata dzienna
+
+102.
+107.
+112.
+117.
+122.
+127.
+132.
+137.
+142.
+
+Dziennik Ustaw
+
+– 39 –
+
+143.
+
+144.
+
+148.
+
+149.
+
+153.
+
+154.
+
+158.
+
+159.
+
+163.
+
+164.
+
+168.
+
+169.
+
+Razem należne wpłaty
+dzienne (suma kwot
+z kolumny c)
+
+173.
+
+145.
+
+146.
+
+150.
+
+151.
+
+155.
+
+156.
+
+160.
+
+161.
+
+165.
+
+166.
+
+170.
+
+171.
+
+Razem nadwyżka wpłat
+z poprzedniej
+deklaracji zaliczona na
+poczet wpłat
+dziennych (suma kwot
+z kolumny e)
+
+174.
+
+Poz. 1224
+147.
+
+152.
+
+157.
+
+162.
+
+167.
+
+172.
+Razem dokonane
+wpłaty dzienne
+(suma kwot
+z kolumny f)
+
+175.
+
+Objaśnienia
+Dla każdego składu podatkowego formularz AKC-4/M należy wypełnić oddzielnie, dodając w systemie kolejne formularze (część E należy wypełnić
+tylko w formularzu dodanym jako pierwszy – dla płynu do papierosów elektronicznych wykazanych we wszystkich składach łącznie).
+Części B i E formularza nie wypełnia podatnik, który jest obowiązany do dokonania przedpłaty podatku akcyzowego zgodnie z art. 22 ust. 1 ustawy z
+dnia 6 grudnia 2008 r. o podatku akcyzowym.
+
+AKC-4/M(4)
+
+193.
+
+201.
+
+209.
+
+217.
+
+225.
+
+233.
+
+241.
+
+249.
+
+257.
+
+265.
+
+273.
+
+281.
+
+289.
+
+297.
+
+192.
+
+200.
+
+208.
+
+216.
+
+224.
+
+232.
+
+240.
+
+248.
+
+256.
+
+264.
+
+272.
+
+280.
+
+288.
+
+296.
+
+304.
+
+298.
+
+290.
+
+282.
+
+274.
+
+266.
+
+258.
+
+250.
+
+242.
+
+234.
+
+226.
+
+218.
+
+210.
+
+202.
+
+194.
+
+186.
+
+178.
+
+299. ❑ tak / ❑ nie
+
+291. ❑ tak / ❑ nie
+
+283. ❑ tak / ❑ nie
+
+275. ❑ tak / ❑ nie
+
+267. ❑ tak / ❑ nie
+
+259. ❑ tak / ❑ nie
+
+251. ❑ tak / ❑ nie
+
+243. ❑ tak / ❑ nie
+
+235. ❑ tak / ❑ nie
+
+227. ❑ tak / ❑ nie
+
+219. ❑ tak / ❑ nie
+
+211. ❑ tak / ❑ nie
+
+203. ❑ tak / ❑ nie
+
+195. ❑ tak / ❑ nie
+
+187. ❑ tak / ❑ nie
+
+179. ❑ tak / ❑ nie
+
+253.
+
+252.
+
+305.
+
+300.
+
+292.
+
+284.
+
+276.
+
+268.
+
+301.
+
+293.
+
+285.
+
+277.
+
+269.
+
+261.
+
+245.
+
+244.
+
+260.
+
+237.
+
+229.
+
+228.
+236.
+
+221.
+
+213.
+
+212.
+220.
+
+205.
+
+204.
+
+197.
+
+196.
+
+181.
+189.
+
+188.
+
+180.
+
+Stawka podatku
+
+306.
+
+302.
+
+294.
+
+286.
+
+278.
+
+270.
+
+262.
+
+254.
+
+246.
+
+238.
+
+230.
+
+222.
+
+214.
+
+206.
+
+198.
+
+190.
+
+182.
+
+Podatek akcyzowy5)
+
+303. ❑ tak / ❑ nie
+
+295. ❑ tak / ❑ nie
+
+287. ❑ tak / ❑ nie
+
+279. ❑ tak / ❑ nie
+
+271. ❑ tak / ❑ nie
+
+263. ❑ tak / ❑ nie
+
+255. ❑ tak / ❑ nie
+
+247. ❑ tak / ❑ nie
+
+239. ❑ tak / ❑ nie
+
+231. ❑ tak / ❑ nie
+
+223. ❑ tak / ❑ nie
+
+215. ❑ tak / ❑ nie
+
+207. ❑ tak / ❑ nie
+
+199. ❑ tak / ❑ nie
+
+191. ❑ tak / ❑ nie
+
+183. ❑ tak / ❑ nie
+
+Zwolnienie od podatku
+akcyzowego
+(zaznaczyć właściwy
+kwadrat)
+
+– 40 –
+
+AKC-4/M(4)
+
+W przypadku wykazywania ubytków wyrobów akcyzowych (przekraczających normy dopuszczalnych ubytków) lub całkowitego zniszczenia wyrobów akcyzowych w kolumnie „b”, obok nazwy grupy wyrobów
+należy wpisać odpowiednio: „ubytki” albo „całkowite zniszczenie”.
+Pole wypełnia się w przypadku zaznaczenia kwadratu „TAK”, w kolumnie „e” „Płyn do papierosów elektronicznych zawarty w jednorazowym papierosie elektronicznym”.
+W przypadku zaznaczenia kwadratu „TAK” w kolumnie „e” „Płyn do papierosów elektronicznych zawarty w jednorazowym papierosie elektronicznym” podatek akcyzowy od płynu do papierosów elektronicznych
+zawartego w jednorazowym papierosie elektronicznym, obliczony według stawki wykazanej w kolumnie „g” „Stawka podatku”, powiększa się o kwotę, o której mowa w art. 99b ust. 4a ustawy.
+
+185.
+
+184.
+
+177.
+
+Ośmiocyfrowy
+kod CN
+
+Liczba jednorazowych
+papierosów
+elektronicznych
+zawierających płyn
+do papierosów
+elektronicznych4)
+w sztukach
+
+Dziennik Ustaw
+
+Razem
+
+176.
+
+Nazwa grupy wyrobów, dla których
+ustalono odrębne stawki podatku3)
+
+Ilość wyrobów w mililitrach
+(z dokładnością do jednego
+miejsca po przecinku)
+
+Płyn do papierosów
+elektronicznych
+zawarty w
+jednorazowym
+papierosie
+elektronicznym
+(zaznaczyć właściwy
+kwadrat)
+
+F. OBLICZENIE WYSOKOŚCI PODATKU AKCYZOWEGO OD PŁYNU DO PAPIEROSÓW ELEKTRONICZNYCH
+
+Poz. 1224
+
+Dziennik Ustaw
+
+– 41 –
+
+Poz. 1224
+Załącznik
+nr 11
+Załącznik
+nr 11
+
+1. Identyfikator podatkowy NIP/numer PESEL(niepotrzebne skreślić) podatnika
+
+AKC−4/N
+PODATEK AKCYZOWY OD WYROBÓW NOWATORSKICH
+
+2. Miesiąc
+
+3. Rok
+
+Załącznik do deklaracji AKC-4.
+
+A. DANE IDENTYFIKACYJNE PODATNIKA
+
+dotyczy podatników niebędących osobami fizycznymi
+dotyczy podatników będących osobami fizycznymi
+4. Rodzaj podatnika (zaznaczyć właściwy kwadrat):
+
+❑ 1. podatnik niebędący osobą fizyczną
+
+5. Nazwa pełna1) / Nazwisko, pierwsze imię2)
+
+❑ 2. osoba fizyczna
+
+B. DANE O SKŁADZIE PODATKOWYM
+Numer akcyzowy składu
+(poz. 6 wypełnia podatnik prowadzący skład)
+
+Numer akcyzowy składu
+(poz. 7 wypełnia podatnik będący właścicielem wyrobów akcyzowych,
+korzystający z cudzego składu)
+
+8. Adres składu
+
+C. OBLICZENIE WYSOKOŚCI PODATKU AKCYZOWEGO
+Razem obliczony podatek
+Suma kwot z poz. 265 formularzy AKC-4/N.
+
+Zwolnienia
+
+Obniżenia
+
+Razem zwolnienia i obniżenia
+Suma kwot z poz. 10 i 11 nie może przekroczyć kwoty z poz. 9.
+
+Ogółem podatek
+Od kwoty z poz. 9 należy odjąć kwotę z poz. 12.
+
+D. ROZLICZENIE PODATKU AKCYZOWEGO
+Kwota stanowiąca wartość podatkowych znaków akcyzy
+
+Przedpłata podatku akcyzowego
+Suma kwot z poz. 20 i 21 deklaracji AKC-PA (N) złożonej za miesiąc, którego niniejsza deklaracja
+dotyczy.
+
+Podatek należny
+Od kwoty z poz. 13 należy odjąć sumę kwot z poz. 14 i 15; jeżeli różnica jest liczbą ujemną, należy
+wpisać 0.
+
+Nadwyżka (Nadwyżka przedpłaty – w przypadku produkcji poza składem podatkowym)
+Od sumy kwot z poz. 14 i 15 należy odjąć kwotę z poz. 13; jeżeli różnica jest liczbą ujemną, należy
+wpisać 0.
+
+AKC-4/N(3)
+
+Dziennik Ustaw
+
+– 42 –
+
+Poz. 1224
+
+E. INFORMACJA O WPŁATACH DZIENNYCH
+
+Data powstania
+obowiązku
+podatkowego
+
+Podatek akcyzowy z dnia
+powstania obowiązku
+podatkowego (pomniejszony
+o przysługujące zwolnienia
+i obniżenia)
+
+103.
+
+104.
+
+108.
+
+109.
+
+113.
+
+114.
+
+118.
+
+119.
+
+123.
+
+124.
+
+128.
+
+129.
+
+133.
+
+134.
+
+138.
+
+139.
+
+AKC-4/N(3)
+
+Data dokonania wpłaty
+dziennej
+
+Nadwyżka wpłat
+z poprzedniej deklaracji
+zaliczona na poczet wpłat
+dziennych
+
+100.
+
+101.
+
+105.
+
+106.
+
+110.
+
+111.
+
+115.
+
+116.
+
+120.
+
+121.
+
+125.
+
+126.
+
+130.
+
+131.
+
+135.
+
+136.
+
+140.
+
+141.
+
+Dokonana wpłata dzienna
+
+102.
+107.
+112.
+117.
+122.
+127.
+132.
+137.
+142.
+
+Dziennik Ustaw
+
+– 43 –
+
+143.
+
+144.
+
+148.
+
+149.
+
+153.
+
+154.
+
+158.
+
+159.
+
+163.
+
+164.
+
+168.
+
+169.
+
+Razem należne wpłaty
+dzienne (suma kwot z
+kolumny c)
+
+173.
+
+Poz. 1224
+
+145.
+
+146.
+
+150.
+
+151.
+
+155.
+
+156.
+
+160.
+
+161.
+
+165.
+
+166.
+
+170.
+
+171.
+
+Razem nadwyżka wpłat z
+poprzedniej
+deklaracji zaliczona na
+poczet wpłat dziennych
+(suma kwot z kolumny e)
+
+174.
+
+147.
+
+152.
+
+157.
+
+162.
+
+167.
+
+172.
+Razem
+dokonane
+wpłaty
+dzienne
+(suma kwot z
+kolumny f)
+
+175.
+
+Objaśnienia
+Dla każdego składu podatkowego formularz AKC-4/N należy wypełnić oddzielnie, dodając w systemie kolejne formularze (część E należy wypełnić
+tylko w formularzu dodanym jako pierwszy – dla wyrobów nowatorskich wykazanych dla wszystkich składów łącznie).
+Części B i E formularza nie wypełnia podatnik, który jest obowiązany do dokonania przedpłaty podatku akcyzowego zgodnie z art. 22 ust. 1 ustawy z
+dnia 6 grudnia 2008 r. o podatku akcyzowym.
+
+AKC-4/N(3)
+
+191.
+
+198.
+
+205.
+
+212.
+
+219.
+
+226.
+
+233.
+
+240.
+
+247.
+
+254.
+
+190.
+
+197.
+
+204.
+
+211.
+
+218.
+
+225.
+
+232.
+
+239.
+
+246.
+
+253.
+260.
+
+255.
+
+248.
+
+241.
+
+234.
+
+227.
+
+220.
+
+213.
+
+206.
+
+199.
+
+192.
+
+185.
+
+264.
+
+261.
+
+256.
+
+249.
+
+242.
+
+235.
+
+228.
+
+221.
+
+214.
+
+207.
+
+200.
+
+193.
+
+186.
+
+179.
+
+Ilość wyrobów w kg
+(z dokładnością do trzech
+miejsc po przecinku)
+
+262b.
+
+262a.
+
+257b.
+
+257a.
+
+250b.
+
+250a.
+
+243b.
+
+243a.
+
+236b.
+
+236a.
+
+229b.
+
+229a.
+
+222b.
+
+222a.
+
+215b.
+
+215a.
+
+208b.
+
+208a.
+
+201b.
+
+201a.
+
+194b.
+
+194a.
+
+187b.
+
+187a.
+
+180b.
+
+180a.
+
+Stawka podatku4)
+
+265.
+
+263.
+
+258.
+
+251.
+
+244.
+
+237.
+
+230.
+
+223.
+
+216.
+
+209.
+
+202.
+
+195.
+
+188.
+
+181.
+
+Łączny podatek akcyzowy
+
+259. ❑ tak / ❑ nie
+
+252. ❑ tak / ❑ nie
+
+245. ❑ tak / ❑ nie
+
+238. ❑ tak / ❑ nie
+
+231. ❑ tak / ❑ nie
+
+224. ❑ tak / ❑ nie
+
+217. ❑ tak / ❑ nie
+
+210. ❑ tak / ❑ nie
+
+203. ❑ tak / ❑ nie
+
+196. ❑ tak / ❑ nie
+
+189. ❑ tak / ❑ nie
+
+182. ❑ tak / ❑ nie
+
+Zwolnienie od podatku
+akcyzowego
+(zaznaczyć właściwy
+kwadrat)
+
+– 44 –
+
+AKC-4/N(3)
+
+W przypadku wykazywania ubytków wyrobów akcyzowych (przekraczających normy dopuszczalnych ubytków) lub całkowitego zniszczenia wyrobów, w kolumnie „b”, obok nazwy grupy wyrobów należy wpisać odpowiednio: „ubytki” albo
+„całkowite zniszczenie”.
+W poz. oznaczonych numerem z literą „a” należy wpisać stawkę procentową, a w poz. oznaczonych numerem z literą „b” należy wpisać stawkę kwotową.
+
+Razem
+
+Średnia ważona detaliczna
+cena sprzedaży tytoniu
+do palenia obowiązująca
+w danym roku
+kalendarzowym
+178.
+
+Dziennik Ustaw
+
+Sprzedaż na eksport
+
+184.
+
+177.
+
+Ośmiocyfrowy kod
+
+183.
+
+176.
+
+Nazwa grupy wyrobów, dla których
+ustalono odrębne stawki podatku3)
+
+F. OBLICZENIE WYSOKOŚCI PODATKU AKCYZOWEGO OD POSZCZEGÓLNYCH WYROBÓW
+
+Poz. 1224
+
+Dziennik Ustaw
+
+– 45 –
+
+Poz. 1224
+Załącznik
+Załącznik
+nrnr
+1212
+
+1. Identyfikator podatkowy NIP/numer PESEL(niepotrzebne skreślić) podatnika
+
+AKC−4/O
+PODATEK AKCYZOWY OD SASZETEK NIKOTYNOWYCH
+
+2. Miesiąc
+
+3. Rok
+
+Załącznik do deklaracji AKC-4.
+
+A. DANE IDENTYFIKACYJNE PODATNIKA
+
+dotyczy podatników niebędących osobami fizycznymi
+dotyczy podatników będących osobami fizycznymi
+4. Rodzaj podatnika (zaznaczyć właściwy kwadrat):
+
+❑ 1. podatnik niebędący osobą fizyczną
+
+5. Nazwa pełna1) / Nazwisko, pierwsze imię2)
+
+❑ 2. osoba fizyczna
+
+B. DANE O SKŁADZIE PODATKOWYM
+Numer akcyzowy składu
+(poz. 6 wypełnia podatnik prowadzący skład)
+
+Numer akcyzowy składu
+(poz. 7 wypełnia podatnik będący właścicielem wyrobów akcyzowych,
+korzystający z cudzego składu)
+
+8. Adres składu
+
+C. OBLICZENIE WYSOKOŚCI PODATKU AKCYZOWEGO
+Razem obliczony podatek
+Suma kwot z poz. 261 formularzy AKC-4/O.
+
+Zwolnienia
+
+Obniżenia
+
+Razem zwolnienia i obniżenia
+Suma kwot z poz. 10 i 11 nie może przekroczyć kwoty z poz. 9.
+
+Ogółem podatek
+Od kwoty z poz. 9 należy odjąć kwotę z poz. 12.
+
+D. ROZLICZENIE PODATKU AKCYZOWEGO
+Kwota stanowiąca wartość podatkowych znaków akcyzy
+
+Przedpłata podatku akcyzowego
+Suma kwot z poz. 20 i 21 deklaracji AKC-PA (O) złożonej za miesiąc, którego niniejsza deklaracja
+dotyczy.
+
+Podatek należny
+Od kwoty z poz. 13 należy odjąć sumę kwot z poz. 14 i 15; jeżeli różnica jest liczbą ujemną, należy
+wpisać 0.
+
+Nadwyżka (Nadwyżka przedpłaty – w przypadku produkcji poza składem podatkowym)
+Od sumy kwot z poz. 14 i 15 należy odjąć kwotę z poz. 13; jeżeli różnica jest liczbą ujemną, należy
+wpisać 0.
+
+AKC-4/O(2)
+
+Dziennik Ustaw
+
+– 46 –
+
+Poz. 1224
+
+E. INFORMACJA O WPŁATACH DZIENNYCH
+
+Data powstania
+obowiązku
+podatkowego
+
+Podatek akcyzowy z dnia
+powstania obowiązku
+podatkowego (pomniejszony
+o przysługujące zwolnienia
+i obniżenia)
+
+103.
+
+104.
+
+108.
+
+109.
+
+113.
+
+114.
+
+118.
+
+119.
+
+123.
+
+124.
+
+128.
+
+129.
+
+133.
+
+134.
+
+138.
+
+139.
+
+AKC-4/O(2)
+
+Data dokonania wpłaty
+dziennej
+
+Nadwyżka wpłat
+z poprzedniej deklaracji
+zaliczona na poczet wpłat
+dziennych
+
+100.
+
+101.
+
+105.
+
+106.
+
+110.
+
+111.
+
+115.
+
+116.
+
+120.
+
+121.
+
+125.
+
+126.
+
+130.
+
+131.
+
+135.
+
+136.
+
+140.
+
+141.
+
+Dokonana wpłata dzienna
+
+102.
+107.
+
+112.
+117.
+122.
+127.
+132.
+137.
+142.
+
+Dziennik Ustaw
+
+– 47 –
+
+143.
+
+144.
+
+148.
+
+149.
+
+153.
+
+154.
+
+158.
+
+159.
+
+163.
+
+164.
+
+168.
+
+169.
+
+Razem należne wpłaty
+dzienne (suma kwot
+z kolumny c)
+
+173.
+
+145.
+
+146.
+
+150.
+
+151.
+
+155.
+
+156.
+
+160.
+
+161.
+
+165.
+
+166.
+
+170.
+
+171.
+
+Razem nadwyżka wpłat
+z poprzedniej
+deklaracji zaliczona na
+poczet wpłat
+dziennych (suma kwot
+z kolumny e)
+
+174.
+
+Poz. 1224
+147.
+
+152.
+
+157.
+
+162.
+
+167.
+
+172.
+Razem dokonane
+wpłaty dzienne
+(suma kwot
+z kolumny f)
+
+175.
+
+Objaśnienia
+Dla każdego składu podatkowego formularz AKC-4/O należy wypełnić oddzielnie, dodając w systemie kolejne formularze (część E należy wypełnić
+tylko w formularzu dodanym jako pierwszy – dla saszetek nikotynowych wykazanych dla wszystkich składów łącznie).
+Części B i E formularza nie wypełnia podatnik, który jest obowiązany do dokonania przedpłaty podatku akcyzowego zgodnie z art. 22 ust. 1 ustawy z
+dnia 6 grudnia 2008 r. o podatku akcyzowym.
+
+AKC-4/O(2)
+
+189.
+
+195.
+
+201.
+
+207.
+
+213.
+
+219.
+
+225.
+
+231.
+
+237.
+
+243.
+
+249.
+
+255.
+
+188.
+
+194.
+
+200.
+
+206.
+
+212.
+
+218.
+
+224.
+
+230.
+
+236.
+
+242.
+
+248.
+
+254.
+
+260.
+
+256.
+
+250.
+
+244.
+
+238.
+
+232.
+
+226.
+
+220.
+
+214.
+
+208.
+
+202.
+
+196.
+
+190.
+
+184.
+
+Ilość wyrobów w kg
+(z dokładnością do trzech
+miejsc po przecinku)
+178.
+
+257.
+
+251.
+
+245.
+
+239.
+
+233.
+
+227.
+
+221.
+
+215.
+
+209.
+
+203.
+
+197.
+
+191.
+
+185.
+
+179.
+
+Stawka podatku
+
+261.
+
+258.
+
+252.
+
+246.
+
+240.
+
+234.
+
+228.
+
+222.
+
+216.
+
+210.
+
+204.
+
+198.
+
+192.
+
+186.
+
+180.
+
+Podatek akcyzowy
+
+259. ❑ tak / ❑ nie
+
+253. ❑ tak / ❑ nie
+
+247. ❑ tak / ❑ nie
+
+241. ❑ tak / ❑ nie
+
+235. ❑ tak / ❑ nie
+
+229. ❑ tak / ❑ nie
+
+223. ❑ tak / ❑ nie
+
+217. ❑ tak / ❑ nie
+
+211. ❑ tak / ❑ nie
+
+205. ❑ tak / ❑ nie
+
+199. ❑ tak / ❑ nie
+
+193. ❑ tak / ❑ nie
+
+187. ❑ tak / ❑ nie
+
+181. ❑ tak / ❑ nie
+
+Zwolnienie od podatku akcyzowego
+(zaznaczyć właściwy kwadrat)
+
+– 48 –
+
+AKC-4/O(2)
+
+W przypadku wykazywania ubytków wyrobów akcyzowych (przekraczających normy dopuszczalnych ubytków) lub całkowitego zniszczenia wyrobów akcyzowych w kolumnie „b”, obok nazwy grupy wyrobów należy wpisać odpowiednio: „ubytki”
+albo „całkowite zniszczenie”.
+
+183.
+
+182.
+
+177.
+
+Ośmiocyfrowy kod CN
+
+Dziennik Ustaw
+
+Razem
+
+176.
+
+Nazwa grupy wyrobów, dla których
+ustalono odrębne stawki podatku3)
+
+F. OBLICZENIE WYSOKOŚCI PODATKU AKCYZOWEGO OD POSZCZEGÓLNYCH WYROBÓW
+
+Poz. 1224
+
+Dziennik Ustaw
+
+– 49 –
+
+Poz. 1224
+Załącznik
+nr 13
+Załącznik
+nr 13
+
+1. Identyfikator podatkowy NIP/numer PESEL(niepotrzebne skreślić) podatnika
+
+AKC−4/P
+PODATEK AKCYZOWY OD INNYCH WYROBÓW NIKOTYNOWYCH
+
+2. Miesiąc
+
+3. Rok
+
+Załącznik do deklaracji AKC-4.
+
+A. DANE IDENTYFIKACYJNE PODATNIKA
+
+dotyczy podatników niebędących osobami fizycznymi
+dotyczy podatników będących osobami fizycznymi
+4. Rodzaj podatnika (zaznaczyć właściwy kwadrat):
+
+❑ 1. podatnik niebędący osobą fizyczną
+
+5. Nazwa pełna1) / Nazwisko, pierwsze imię2)
+
+❑ 2. osoba fizyczna
+
+B. DANE O SKŁADZIE PODATKOWYM
+Numer akcyzowy składu
+(poz. 6 wypełnia podatnik prowadzący skład)
+
+Numer akcyzowy składu
+(poz. 7 wypełnia podatnik będący właścicielem wyrobów akcyzowych,
+korzystający z cudzego składu)
+
+8. Adres składu
+
+C. OBLICZENIE WYSOKOŚCI PODATKU AKCYZOWEGO
+Razem obliczony podatek
+Suma kwot z poz. 261 formularzy AKC-4/P.
+
+Zwolnienia
+
+Obniżenia
+
+Razem zwolnienia i obniżenia
+Suma kwot z poz. 10 i 11 nie może przekroczyć kwoty z poz. 9.
+
+Ogółem podatek
+Od kwoty z poz. 9 należy odjąć kwotę z poz. 12.
+
+D. ROZLICZENIE PODATKU AKCYZOWEGO
+Kwota stanowiąca wartość podatkowych znaków akcyzy
+
+Przedpłata podatku akcyzowego
+Suma kwot z poz. 20 i 21 deklaracji AKC-PA (P) złożonej za miesiąc, którego niniejsza deklaracja
+dotyczy.
+
+Podatek należny
+Od kwoty z poz. 13 należy odjąć sumę kwot z poz. 14 i 15; jeżeli różnica jest liczbą ujemną, należy
+wpisać 0.
+
+Nadwyżka (Nadwyżka przedpłaty – w przypadku produkcji poza składem podatkowym)
+Od sumy kwot z poz. 14 i 15 należy odjąć kwotę z poz. 13; jeżeli różnica jest liczbą ujemną, należy
+wpisać 0.
+
+AKC-4/P(2)
+
+Dziennik Ustaw
+
+– 50 –
+
+Poz. 1224
+
+E. INFORMACJA O WPŁATACH DZIENNYCH
+
+Data powstania
+obowiązku
+podatkowego
+
+Podatek akcyzowy z dnia
+powstania obowiązku
+podatkowego (pomniejszony
+o przysługujące zwolnienia
+i obniżenia)
+
+103.
+
+104.
+
+108.
+
+109.
+
+113.
+
+114.
+
+118.
+
+119.
+
+123.
+
+124.
+
+128.
+
+129.
+
+133.
+
+134.
+
+138.
+
+139.
+
+AKC-4/P(2)
+
+Data dokonania wpłaty
+dziennej
+
+Nadwyżka wpłat
+z poprzedniej deklaracji
+zaliczona na poczet wpłat
+dziennych
+
+100.
+
+101.
+
+105.
+
+106.
+
+110.
+
+111.
+
+115.
+
+116.
+
+120.
+
+121.
+
+125.
+
+126.
+
+130.
+
+131.
+
+135.
+
+136.
+
+140.
+
+141.
+
+Dokonana wpłata dzienna
+
+102.
+107.
+
+112.
+117.
+122.
+127.
+132.
+137.
+142.
+
+Dziennik Ustaw
+
+– 51 –
+
+143.
+
+144.
+
+148.
+
+149.
+
+153.
+
+154.
+
+158.
+
+159.
+
+163.
+
+164.
+
+168.
+
+169.
+
+Razem należne wpłaty
+dzienne (suma kwot
+z kolumny c)
+
+173.
+
+145.
+
+146.
+
+150.
+
+151.
+
+155.
+
+156.
+
+160.
+
+161.
+
+165.
+
+166.
+
+170.
+
+171.
+
+Razem nadwyżka wpłat
+z poprzedniej
+deklaracji zaliczona na
+poczet wpłat
+dziennych (suma kwot
+z kolumny e)
+
+174.
+
+Poz. 1224
+147.
+
+152.
+
+157.
+
+162.
+
+167.
+
+172.
+Razem dokonane
+wpłaty dzienne
+(suma kwot
+z kolumny f)
+
+175.
+
+Objaśnienia
+Dla każdego składu podatkowego formularz AKC-4/P należy wypełnić oddzielnie, dodając w systemie kolejne formularze (część E należy wypełnić
+tylko w formularzu dodanym jako pierwszy – dla innych wyrobów nikotynowych wykazanych dla wszystkich składów łącznie).
+Części B i E formularza nie wypełnia podatnik, który jest obowiązany do dokonania przedpłaty podatku akcyzowego zgodnie z art. 22 ust. 1 ustawy z
+dnia 6 grudnia 2008 r. o podatku akcyzowym.
+
+AKC-4/P(2)
+
+189.
+
+195.
+
+201.
+
+207.
+
+213.
+
+219.
+
+225.
+
+231.
+
+237.
+
+243.
+
+249.
+
+255.
+
+188.
+
+194.
+
+200.
+
+206.
+
+212.
+
+218.
+
+224.
+
+230.
+
+236.
+
+242.
+
+248.
+
+254.
+
+260.
+
+256.
+
+250.
+
+244.
+
+238.
+
+232.
+
+226.
+
+220.
+
+214.
+
+208.
+
+202.
+
+196.
+
+190.
+
+184.
+
+Ilość wyrobów w kg
+(z dokładnością do trzech
+miejsc po przecinku)
+178.
+
+257.
+
+251.
+
+245.
+
+239.
+
+233.
+
+227.
+
+221.
+
+215.
+
+209.
+
+203.
+
+197.
+
+191.
+
+185.
+
+179.
+
+Stawka podatku
+
+261.
+
+258.
+
+252.
+
+246.
+
+240.
+
+234.
+
+228.
+
+222.
+
+216.
+
+210.
+
+204.
+
+198.
+
+192.
+
+186.
+
+180.
+
+Podatek akcyzowy
+
+259. ❑ tak / ❑ nie
+
+253. ❑ tak / ❑ nie
+
+247. ❑ tak / ❑ nie
+
+241. ❑ tak / ❑ nie
+
+235. ❑ tak / ❑ nie
+
+229. ❑ tak / ❑ nie
+
+223. ❑ tak / ❑ nie
+
+217. ❑ tak / ❑ nie
+
+211. ❑ tak / ❑ nie
+
+205. ❑ tak / ❑ nie
+
+199. ❑ tak / ❑ nie
+
+193. ❑ tak / ❑ nie
+
+187. ❑ tak / ❑ nie
+
+181. ❑ tak / ❑ nie
+
+Zwolnienie od podatku akcyzowego
+(zaznaczyć właściwy kwadrat)
+
+AKC-4/P(2)
+
+W przypadku wykazywania ubytków wyrobów akcyzowych (przekraczających normy dopuszczalnych ubytków) lub całkowitego zniszczenia wyrobów akcyzowych w kolumnie „b”, obok nazwy grupy wyrobów należy wpisać odpowiednio: „ubytki”
+albo „całkowite zniszczenie”.
+
+183.
+
+182.
+
+177.
+
+Ośmiocyfrowy kod CN
+
+Dziennik Ustaw
+
+Razem
+
+176.
+
+Nazwa grupy wyrobów, dla których
+ustalono odrębne stawki podatku3)
+
+F. OBLICZENIE WYSOKOŚCI PODATKU AKCYZOWEGO OD POSZCZEGÓLNYCH WYROBÓW
+
+– 52 –
+Poz. 1224
+
+Dziennik Ustaw
+
+– 53 –
+
+Poz. 1224
+Załącznik
+Załącznik
+nr nr
+14 14
+
+1. Identyfikator podatkowy NIP/numer PESEL(niepotrzebne skreślić) podatnika
+
+AKC−4/R
+PODATEK AKCYZOWY OD URZĄDZEŃ DO WAPORYZACJI
+
+2. Miesiąc
+
+3. Rok
+
+Załącznik do deklaracji AKC-4.
+
+A. DANE IDENTYFIKACYJNE PODATNIKA
+
+dotyczy podatników niebędących osobami fizycznymi
+dotyczy podatników będących osobami fizycznymi
+4. Rodzaj podatnika (zaznaczyć właściwy kwadrat):
+
+❑ 1. podatnik niebędący osobą fizyczną
+
+5. Nazwa pełna1) / Nazwisko, pierwsze imię2)
+
+❑ 2. osoba fizyczna
+
+B. DANE O SKŁADZIE PODATKOWYM
+Numer akcyzowy składu
+(poz. 6 wypełnia podatnik prowadzący skład)
+
+Numer akcyzowy składu
+(poz. 7 wypełnia podatnik będący właścicielem wyrobów akcyzowych,
+korzystający z cudzego składu)
+
+8. Adres składu
+
+C. OBLICZENIE WYSOKOŚCI PODATKU AKCYZOWEGO
+Razem obliczony podatek
+Suma kwot z poz. 261 formularzy AKC-4/R.
+
+Zwolnienia
+
+Obniżenia
+
+Razem zwolnienia i obniżenia
+Suma kwot z poz. 10 i 11 nie może przekroczyć kwoty z poz. 9.
+
+Ogółem podatek
+Od kwoty z poz. 9 należy odjąć kwotę z poz. 12.
+
+D. ROZLICZENIE PODATKU AKCYZOWEGO
+Kwota stanowiąca wartość podatkowych znaków akcyzy
+
+Przedpłata podatku akcyzowego
+Suma kwot z poz. 20 i 21 deklaracji AKC-PA (R) złożonej za miesiąc, którego niniejsza deklaracja
+dotyczy.
+
+Podatek należny
+Od kwoty z poz. 13 należy odjąć sumę kwot z poz. 14 i 15; jeżeli różnica jest liczbą ujemną, należy
+wpisać 0.
+
+Nadwyżka (Nadwyżka przedpłaty – w przypadku produkcji poza składem podatkowym)
+Od sumy kwot z poz. 14 i 15 należy odjąć kwotę z poz. 13; jeżeli różnica jest liczbą ujemną, należy
+wpisać 0.
+
+AKC-4/R(2)
+
+Dziennik Ustaw
+
+– 54 –
+
+Poz. 1224
+
+E. INFORMACJA O WPŁATACH DZIENNYCH
+
+Data powstania
+obowiązku
+podatkowego
+
+Podatek akcyzowy z dnia
+powstania obowiązku
+podatkowego (pomniejszony
+o przysługujące zwolnienia
+i obniżenia)
+
+103.
+
+104.
+
+108.
+
+109.
+
+113.
+
+114.
+
+118.
+
+119.
+
+123.
+
+124.
+
+128.
+
+129.
+
+133.
+
+134.
+
+138.
+
+139.
+
+AKC-4/R(2)
+
+Data dokonania wpłaty
+dziennej
+
+Nadwyżka wpłat
+z poprzedniej deklaracji
+zaliczona na poczet wpłat
+dziennych
+
+100.
+
+101.
+
+105.
+
+106.
+
+110.
+
+111.
+
+115.
+
+116.
+
+120.
+
+121.
+
+125.
+
+126.
+
+130.
+
+131.
+
+135.
+
+136.
+
+140.
+
+141.
+
+Dokonana wpłata dzienna
+
+102.
+107.
+112.
+117.
+122.
+127.
+132.
+137.
+142.
+
+Dziennik Ustaw
+143.
+
+– 55 –
+144.
+
+148.
+
+149.
+
+153.
+
+154.
+
+158.
+
+159.
+
+163.
+
+164.
+
+168.
+
+169.
+
+Razem należne wpłaty
+dzienne (suma kwot
+z kolumny c)
+
+173.
+
+145.
+
+Poz. 1224
+146.
+
+150.
+
+151.
+
+155.
+
+156.
+
+160.
+
+161.
+
+165.
+
+166.
+
+170.
+
+171.
+
+Razem nadwyżka wpłat
+z poprzedniej
+deklaracji zaliczona na
+poczet wpłat dziennych
+(suma kwot z kolumny e)
+
+174.
+
+147.
+
+152.
+
+157.
+
+162.
+
+167.
+
+172.
+Razem
+dokonane
+wpłaty
+dzienne (suma
+kwot z kolumny f)
+
+175.
+
+Objaśnienia
+Dla każdego składu podatkowego formularz AKC-4/R należy wypełnić oddzielnie, dodając w systemie kolejne formularze (część E należy wypełnić
+tylko w formularzu dodanym jako pierwszy – dla urządzeń do waporyzacji wykazanych dla wszystkich składów łącznie).
+Części B i E formularza nie wypełnia podatnik, który jest obowiązany do dokonania przedpłaty podatku akcyzowego zgodnie z art. 22 ust. 1 ustawy z
+dnia 6 grudnia 2008 r. o podatku akcyzowym.
+
+AKC-4/R(2)
+
+189.
+
+195.
+
+201.
+
+207.
+
+213.
+
+219.
+
+225.
+
+231.
+
+237.
+
+243.
+
+249.
+
+255.
+
+188.
+
+194.
+
+200.
+
+206.
+
+212.
+
+218.
+
+224.
+
+230.
+
+236.
+
+242.
+
+248.
+
+254.
+
+260.
+
+256.
+
+250.
+
+244.
+
+238.
+
+232.
+
+226.
+
+220.
+
+214.
+
+208.
+
+202.
+
+196.
+
+190.
+
+184.
+
+178.
+
+Liczba wyrobów
+w sztukach
+
+257.
+
+251.
+
+245.
+
+239.
+
+233.
+
+227.
+
+221.
+
+215.
+
+209.
+
+203.
+
+197.
+
+191.
+
+185.
+
+179.
+
+Stawka podatku
+
+261.
+
+258.
+
+252.
+
+246.
+
+240.
+
+234.
+
+228.
+
+222.
+
+216.
+
+210.
+
+204.
+
+198.
+
+192.
+
+186.
+
+180.
+
+Podatek akcyzowy
+
+259. ❑ tak / ❑ nie
+
+253. ❑ tak / ❑ nie
+
+247. ❑ tak / ❑ nie
+
+241. ❑ tak / ❑ nie
+
+235. ❑ tak / ❑ nie
+
+229. ❑ tak / ❑ nie
+
+223. ❑ tak / ❑ nie
+
+217. ❑ tak / ❑ nie
+
+211. ❑ tak / ❑ nie
+
+205. ❑ tak / ❑ nie
+
+199. ❑ tak / ❑ nie
+
+193. ❑ tak / ❑ nie
+
+187. ❑ tak / ❑ nie
+
+181. ❑ tak / ❑ nie
+
+AKC-4/R(2)
+
+Zwolnienie od podatku akcyzowego
+(zaznaczyć właściwy kwadrat)
+
+W przypadku wykazywania ubytków wyrobów akcyzowych lub całkowitego zniszczenia wyrobów akcyzowych w kolumnie „b”, obok nazwy grupy wyrobów należy wpisać odpowiednio: „ubytki” albo „całkowite zniszczenie”.
+Należy wskazać jeden z następujących rodzajów urządzeń do waporyzacji: wielorazowe papierosy elektroniczne, podgrzewacze albo urządzenia wielofunkcyjne.
+
+183.
+
+182.
+
+177.
+
+Ośmiocyfrowy kod CN
+
+Dziennik Ustaw
+
+Razem
+
+176.
+
+Rodzaj urządzenia do waporyzacji3), 4)
+
+F. OBLICZENIE WYSOKOŚCI PODATKU AKCYZOWEGO OD POSZCZEGÓLNYCH WYROBÓW
+
+– 56 –
+Poz. 1224
+
+Dziennik Ustaw
+
+– 57 –
+
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY.
+
+1. Identyfikator podatkowy NIP/numer PESEL(niepotrzebne skreślić) podatnika
+
+Poz. 1224
+Załącznik
+nr 15
+Załącznik
+nr 15
+Składanie w postaci elektronicznej: www.puesc.gov.pl
+
+2. Nr dokumentu
+
+3. Status
+
+AKC−WW/AKC−WWn(niepotrzebne skreślić), 1)
+DEKLARACJA W SPRAWIE PODATKU AKCYZOWEGO OD WYROBÓW WĘGLOWYCH
+4. Kwartał/Miesiąc (niepotrzebne
+
+skreślić)
+
+5. Rok
+
+Podstawa prawna:
+
+Art. 21a ust. 1 pkt 1 i przepisy wydane na podstawie art. 26 ust. 2 pkt 2 ustawy z dnia 6 grudnia 2008 r. o podatku akcyzowym.
+
+Termin składania:
+
+Do 25. dnia przypadającego w drugim miesiącu od kwartału/miesiąca, w którym powstał obowiązek podatkowy.
+
+Miejsce składania:
+
+Urząd skarbowy, przy pomocy którego wykonuje swoje zadania naczelnik urzędu skarbowego właściwy ze względu na miejsce
+wykonywania czynności lub wystąpienia stanów faktycznych, podlegających opodatkowaniu podatkiem akcyzowym; jeżeli czynności
+podlegające opodatkowaniu są wykonywane lub stany faktyczne podlegające opodatkowaniu występują na obszarze właściwości
+miejscowej dwóch lub więcej naczelników urzędów skarbowych – zgodnie z art. 14 ust. 4–4f ustawy z dnia 6 grudnia 2008 r. o podatku
+akcyzowym; jeżeli właściwym organem podatkowym jest Naczelnik Trzeciego Urzędu Skarbowego Warszawa-Śródmieście w Warszawie,
+to miejscem składania jest Trzeci Urząd Skarbowy Warszawa-Śródmieście w Warszawie.
+
+A. WŁAŚCIWY ORGAN I CEL SKŁADANIA DEKLARACJI
+6. Naczelnik urzędu skarbowego
+
+7. Cel złożenia formularza (zaznaczyć właściwy kwadrat):
+
+❑ 1. złożenie deklaracji
+
+❑ 2. korekta deklaracji2)
+
+B. DANE PODATNIKA
+B.1. DANE IDENTYFIKACYJNE
+8. Rodzaj podatnika (zaznaczyć właściwy kwadrat):
+
+❑ 1. podatnik niebędący osobą fizyczną
+
+❑ 2. osoba fizyczna
+
+9. Nazwa pełna3) / Nazwisko, pierwsze imię4)
+
+B.2. ADRES SIEDZIBY3) / ADRES ZAMIESZKANIA4)
+10. Kraj
+
+11. Województwo
+
+13. Gmina
+
+14. Ulica
+
+17. Miejscowość
+
+12. Powiat
+
+15. Nr domu
+
+16. Nr
+lokalu
+
+18. Kod pocztowy
+
+AKC−WW/AKC−WWn(2)
+
+104.
+
+110.
+
+116.
+
+103.
+
+109.
+
+115.
+
+121.
+
+117.
+
+111.
+
+105.
+
+Ilość wyrobów w GJ wynikająca z wartości opałowej
+(z dokładnością do trzech miejsc po przecinku)
+
+118.
+
+112.
+
+106.
+
+100.
+
+Stawka podatku
+
+122.
+
+119.
+
+113.
+
+107.
+
+101.
+
+Podatek akcyzowy6)
+
+120. ❑ tak / ❑ nie
+
+114. ❑ tak / ❑ nie
+
+108. ❑ tak / ❑ nie
+
+102. ❑ tak / ❑ nie
+
+96. ❑ tak / ❑ nie
+
+90. ❑ tak / ❑ nie
+
+84. ❑ tak / ❑ nie
+
+78. ❑ tak / ❑ nie
+
+72. ❑ tak / ❑ nie
+
+66. ❑ tak / ❑ nie
+
+60. ❑ tak / ❑ nie
+
+54. ❑ tak / ❑ nie
+
+48. ❑ tak / ❑ nie
+
+42. ❑ tak / ❑ nie
+
+36. ❑ tak / ❑ nie
+
+30. ❑ tak / ❑ nie
+
+24. ❑ tak / ❑ nie
+
+Zwolnienie od podatku
+akcyzowego
+(zaznaczyć właściwy
+kwadrat)
+
+– 58 –
+
+AKC−WW/AKC−WWn(2)
+
+Pozycja CN
+
+Składanie w postaci elektronicznej: www.puesc.gov.pl
+
+Dziennik Ustaw
+
+Razem:
+
+Nazwa grupy wyrobów, dla których ustalono
+odrębne stawki podatku5)
+
+C. OBLICZENIE WYSOKOŚCI PODATKU AKCYZOWEGO OD POSZCZEGÓLNYCH WYROBÓW
+
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY.
+
+Poz. 1224
+
+Dziennik Ustaw
+
+– 59 –
+
+Poz. 1224
+
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY.
+
+Składanie w postaci elektronicznej: www.puesc.gov.pl
+
+D. WYSOKOŚĆ PODATKU AKCYZOWEGO
+Podatek akcyzowy
+Kwota z poz. 122.
+
+123.
+
+Zwolnienia
+
+124.
+
+Obniżenia
+
+125.
+
+Razem zwolnienia i obniżenia
+Suma kwot z poz. 124 i 125 nie może przekroczyć kwoty z poz. 123.
+
+126.
+
+127.
+
+Podatek akcyzowy do zapłaty
+Od kwoty wykazanej w poz. 123 należy odjąć kwotę wykazaną w poz. 126.
+
+E. PODPIS PODATNIKA LUB OSOBY REPREZENTUJĄCEJ PODATNIKA
+128. Imię
+
+129. Nazwisko
+
+130. Podpis podatnika lub osoby reprezentującej podatnika
+
+131. Identyfikator podatkowy NIP/numer PESEL(niepotrzebne skreślić) osoby składającej podpis
+
+132. Data wypełnienia deklaracji (dzień – miesiąc – rok)
+
+133. Numer telefonu i adres e-mail podatnika lub osoby reprezentującej podatnika (pozycja nieobowiązkowa)
+
+F. ADNOTACJE URZĘDU SKARBOWEGO7)
+134. Uwagi urzędu skarbowego
+
+135. Identyfikator przyjmującego formularz
+
+136. Podpis przyjmującego formularz
+
+Objaśnienia
+
+Jeżeli deklaracja jest składana w związku z nabyciem wewnątrzwspólnotowym wyrobów węglowych, należy przekreślić AKC-WW; w pozostałych przypadkach
+należy przekreślić AKC-WWn.
+Zgodnie z art. 81 albo art. 81b § 1a ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa. W przypadku korekty, o której mowa w art. 81 § 2b (tj. gdy z
+korekty deklaracji wynika nadpłata w wysokości większej niż 10 000 zł) albo art. 81b § 1a ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa, korektę
+składa się wraz z uzasadnieniem przyczyn korekty.
+Dotyczy podatników niebędących osobami fizycznymi.
+Dotyczy podatników będących osobami fizycznymi.
+W przypadku wykazywania ubytków wyrobów akcyzowych (przekraczających normy dopuszczalnych ubytków) lub całkowitego zniszczenia wyrobów
+akcyzowych w kolumnie „b”, obok nazwy grupy wyrobów, należy wpisać odpowiednio: „ubytki” albo „całkowite zniszczenie”.
+Kwoty podatków zaokrągla się do pełnych złotych w ten sposób, że końcówki kwot wynoszące mniej niż 50 groszy pomija się, a końcówki kwot wynoszące 50
+i więcej groszy podwyższa się do pełnych złotych – zgodnie z art. 63 § 1 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa.
+Część F nie jest wypełniana w przypadku otrzymania przez urząd skarbowy deklaracji za pomocą środków komunikacji elektronicznej.
+
+Pouczenia
+W przypadku niewpłacenia w obowiązującym terminie podatku z poz. 127 lub wpłacenia go w niepełnej wysokości niniejsza deklaracja stanowi podstawę
+do wystawienia tytułu wykonawczego zgodnie z przepisami ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji.
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie podatku na uszczuplenie grozi odpowiedzialność przewidziana w Kodeksie karnym skarbowym.
+
+AKC−WW/AKC−WWn(2)
+
+Dziennik Ustaw
+
+– 60 –
+
+Poz. 1224
+Załącznik
+nr 16
+Załącznik
+nr 16
+
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY.
+
+Składanie w postaci elektronicznej: www.puesc.gov.pl
+
+1. Identyfikator podatkowy NIP/numer PESEL(niepotrzebne skreślić) podatnika
+
+2. Nr dokumentu
+
+3. Status
+
+AKC−EN
+DEKLARACJA W SPRAWIE PODATKU AKCYZOWEGO OD NABYCIA
+WEWNĄTRZWSPÓLNOTOWEGO ENERGII ELEKTRYCZNEJ
+4. Miesiąc
+
+5. Rok
+
+Podstawa prawna:
+
+Art. 24 ust. 1 pkt 1 ustawy z dnia 6 grudnia 2008 r. o podatku akcyzowym, zwanej dalej „ustawą”.
+
+Termin składania:
+
+Do 25. dnia miesiąca następującego po miesiącu, w którym upłynął termin płatności wynikający z faktury, a jeżeli termin ten nie został określony
+– po miesiącu, w którym wystawiono fakturę.
+
+---- składania:
+Miejsce
+
+Urząd skarbowy, przy pomocy którego wykonuje swoje zadania naczelnik urzędu skarbowego właściwy ze względu na miejsce wykonywania
+czynności lub wystąpienia stanów faktycznych, podlegających opodatkowaniu podatkiem akcyzowym; jeżeli czynności podlegające
+opodatkowaniu są wykonywane lub stany faktyczne podlegające opodatkowaniu występują na obszarze właściwości miejscowej dwóch
+lub więcej naczelników urzędów skarbowych – zgodnie z art. 14 ust. 4–4f ustawy; jeżeli właściwym organem podatkowym jest Naczelnik
+Trzeciego Urzędu Skarbowego Warszawa-Śródmieście w Warszawie, to miejscem składania jest Trzeci Urząd Skarbowy Warszawa-Śródmieście w Warszawie.
+
+A. WŁAŚCIWY ORGAN I CEL SKŁADANIA DEKLARACJI
+6. Naczelnik urzędu skarbowego
+7. Cel złożenia formularza (zaznaczyć właściwy kwadrat): ❑ 1. złożenie deklaracji
+
+❑ 2. korekta deklaracji1)
+
+B. DANE PODATNIKA
+B.1. DANE IDENTYFIKACYJNE
+8. Rodzaj podatnika (zaznaczyć właściwy kwadrat): ❑ 1. podatnik niebędący osobą fizyczną
+
+❑ 2. osoba fizyczna
+
+9. Nazwa pełna2) / Nazwisko, pierwsze imię3)
+
+B.2. ADRES SIEDZIBY2) / ADRES ZAMIESZKANIA3)
+10. Kraj
+
+11. Województwo
+
+13. Gmina
+
+12. Powiat
+
+14. Ulica
+
+15. Nr domu
+
+17. Miejscowość
+
+16. Nr lokalu
+
+18. Kod pocztowy
+
+C. OBLICZENIE WYSOKOŚCI PODATKU AKCYZOWEGO
+Ośmiocyfrowy kod CN
+
+Razem:
+Zwolnienia
+Suma kwot z pól 32, 34, 36, 38 i 40.
+
+Stawka podatku
+akcyzowego
+(w zł/MWh)
+
+Ilość energii elektrycznej
+w MWh
+(z dokładnością do trzech
+miejsc po przecinku)
+
+Podatek akcyzowy4)
+
+Zwolnienie od podatku
+akcyzowego
+(zaznaczyć właściwy kwadrat)
+
+❑ tak / ❑ nie
+❑ tak / ❑ nie
+
+AKC-EN(10)
+
+Dziennik Ustaw
+
+– 61 –
+
+Poz. 1224
+
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY.
+
+Składanie w postaci elektronicznej: www.puesc.gov.pl
+
+zwolnienie od podatku akcyzowego energii elektrycznej na podstawie art. 30 ust. 7a
+pkt 1 ustawy
+
+Ilość wykorzystanej w ten sposób energii elektrycznej w MWh
+(z dokładnością do trzech miejsc po przecinku)
+
+zwolnienie od podatku akcyzowego energii elektrycznej na podstawie art. 30 ust. 7a
+pkt 2 ustawy
+
+Ilość wykorzystanej w ten sposób energii elektrycznej w MWh
+(z dokładnością do trzech miejsc po przecinku)
+
+zwolnienie od podatku akcyzowego energii elektrycznej na podstawie art. 30 ust. 7a
+pkt 3 ustawy
+
+Ilość wykorzystanej w ten sposób energii elektrycznej w MWh
+(z dokładnością do trzech miejsc po przecinku)
+
+zwolnienie od podatku akcyzowego energii elektrycznej na podstawie art. 30 ust. 7a
+pkt 4 ustawy
+
+Ilość wykorzystanej w ten sposób energii elektrycznej w MWh
+(z dokładnością do trzech miejsc po przecinku)
+
+pozostałe zwolnienia od podatku akcyzowego energii elektrycznej
+
+Obniżenia
+
+Razem zwolnienia i obniżenia
+Suma kwot z poz. 31 i 41 nie może przekroczyć kwoty z poz. 30.
+
+Podatek akcyzowy do zapłaty4)
+Od kwoty wykazanej w poz. 30 należy odjąć kwotę z poz. 42.
+
+D. PODPIS PODATNIKA LUB OSOBY REPREZENTUJĄCEJ PODATNIKA
+44. Imię
+
+45. Nazwisko
+
+46. Podpis podatnika lub osoby reprezentującej podatnika
+47. Identyfikator podatkowy NIP/numer PESEL(niepotrzebne skreślić) osoby składającej podpis
+
+48. Data wypełnienia deklaracji (dzień – miesiąc – rok)
+
+49. Numer telefonu i adres e-mail podatnika lub osoby reprezentującej podatnika (pozycja nieobowiązkowa)
+
+E. ADNOTACJE URZĘDU SKARBOWEGO5)
+50. Uwagi urzędu skarbowego
+
+51. Identyfikator przyjmującego formularz
+
+52. Podpis przyjmującego formularz
+
+Objaśnienia
+Zgodnie z art. 81 albo art. 81b § 1a ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa. W przypadku korekty, o której mowa w art. 81
+§ 2b (tj. gdy z korekty deklaracji wynika nadpłata w wysokości większej niż 10 000 zł) albo art. 81b § 1a ustawy z dnia 29 sierpnia 1997 r. –
+Ordynacja podatkowa, korektę składa się wraz z uzasadnieniem przyczyn korekty.
+Dotyczy podatników niebędących osobami fizycznymi.
+Dotyczy podatników będących osobami fizycznymi.
+Kwoty podatków zaokrągla się do pełnych złotych w ten sposób, że końcówki kwot wynoszące mniej niż 50 groszy pomija się,
+a końcówki kwot wynoszące 50 i więcej groszy podwyższa się do pełnych złotych – zgodnie z art. 63 § 1 ustawy z dnia 29 sierpnia 1997 r. –
+Ordynacja podatkowa.
+Część E nie jest wypełniana w przypadku otrzymania przez urząd skarbowy deklaracji za pomocą środków komunikacji elektronicznej.
+
+Pouczenia
+W przypadku niewpłacenia w obowiązującym terminie podatku z poz. 43 lub wpłacenia go w niepełnej wysokości niniejsza deklaracja stanowi
+podstawę do wystawienia tytułu wykonawczego zgodnie z przepisami ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym
+w administracji.
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie podatku na uszczuplenie grozi odpowiedzialność przewidziana w Kodeksie karnym
+skarbowym.
+
+AKC-EN(10)
+
+Dziennik Ustaw
+
+– 62 –
+
+Poz. 1224
+Załącznik
+nr 17
+Załącznik
+nr 17
+
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY.
+
+1. Identyfikator podatkowy NIP/numer PESEL
+
+(niepotrzebne skreślić)
+
+Składanie w postaci elektronicznej: www.puesc.gov.pl
+
+podatnika
+
+2. Nr dokumentu
+
+3. Status
+
+AKC−ST/AKC−STn (niepotrzebne skreślić), 1)
+DEKLARACJA W SPRAWIE PODATKU AKCYZOWEGO OD SUSZU TYTONIOWEGO
+
+4. Miesiąc
+
+5. Rok
+
+Podstawa prawna:
+
+Art. 24a ustawy z dnia 6 grudnia 2008 r. o podatku akcyzowym.
+
+Termin składania:
+
+Do 25. dnia miesiąca następującego po miesiącu, w którym powstał obowiązek podatkowy.
+
+------Miejsce składania:
+
+Urząd skarbowy, przy pomocy którego wykonuje swoje zadania naczelnik urzędu skarbowego właściwy ze względu na miejsce wykonywania
+czynności lub wystąpienia stanów faktycznych, podlegających opodatkowaniu podatkiem akcyzowym; jeżeli czynności podlegające
+opodatkowaniu są wykonywane lub stany faktyczne podlegające opodatkowaniu występują na obszarze właściwości miejscowej dwóch
+lub więcej naczelników urzędów skarbowych – zgodnie z art. 14 ust. 4–4f ustawy z dnia 6 grudnia 2008 r. o podatku akcyzowym; jeżeli
+właściwym organem podatkowym jest Naczelnik Trzeciego Urzędu Skarbowego Warszawa-Śródmieście w Warszawie, to miejscem
+składania jest Trzeci Urząd Skarbowy Warszawa-Śródmieście w Warszawie.
+
+A. WŁAŚCIWY ORGAN I CEL SKŁADANIA DEKLARACJI
+6. Naczelnik urzędu skarbowego
+7. Cel złożenia formularza (zaznaczyć właściwy kwadrat): ❑ 1. złożenie deklaracji
+
+❑ 2. korekta deklaracji2)
+
+B. DANE PODATNIKA
+B.1. DANE IDENTYFIKACYJNE
+8. Rodzaj podatnika (zaznaczyć właściwy kwadrat): ❑ 1. podatnik niebędący osobą fizyczną
+
+❑ 2. osoba fizyczna
+
+9. Nazwa pełna3) / Nazwisko, pierwsze imię4)
+
+B.2. ADRES SIEDZIBY3) / ADRES ZAMIESZKANIA4)
+10. Kraj
+
+11. Województwo
+
+12. Powiat
+
+13. Gmina
+
+14. Ulica
+
+15. Nr domu
+
+17. Miejscowość
+
+16. Nr lokalu
+
+18. Kod pocztowy
+
+C. OBLICZENIE WYSOKOŚCI PODATKU AKCYZOWEGO OD SUSZU TYTONIOWEGO
+
+Stawka podatku
+akcyzowego
+(w zł/kg)
+
+Pozycja CN
+
+Ilość suszu tytoniowego
+(w kg z dokładnością do
+dwóch miejsc po przecinku)
+
+Zwolnienie od podatku
+akcyzowego
+(zaznaczyć właściwy
+kwadrat)
+
+Podatek akcyzowy5)
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+. ❑ tak / ❑ nie
+
+AKC-ST/AKC-STn(7)
+
+Dziennik Ustaw
+
+– 63 –
+
+Poz. 1224
+
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY.
+
+Razem:
+
+Składanie w postaci elektronicznej: www.puesc.gov.pl
+
+Zwolnienia
+
+Obniżenia
+
+Razem zwolnienia i obniżenia
+Suma kwot z poz. 41 i 42 nie może przekroczyć kwoty z poz. 40.
+
+Kwota stanowiąca wartość podatkowych znaków akcyzy
+
+Podatek akcyzowy do zapłaty5)
+Od kwoty wykazanej w poz. 40 należy odjąć sumę kwot z poz. 43 i 44.
+
+D. PODPIS PODATNIKA LUB OSOBY REPREZENTUJĄCEJ PODATNIKA
+46. Imię
+
+47. Nazwisko
+
+48. Podpis podatnika lub osoby reprezentującej podatnika
+
+49. Identyfikator podatkowy NIP/numer PESEL(niepotrzebne skreślić) osoby składającej podpis
+
+50. Data wypełnienia deklaracji (dzień – miesiąc – rok)
+
+51. Numer telefonu i adres e-mail podatnika lub osoby reprezentującej podatnika (pozycja nieobowiązkowa)
+
+E. ADNOTACJE URZĘDU SKARBOWEGO6)
+52. Uwagi urzędu skarbowego
+
+53. Identyfikator przyjmującego formularz
+
+54. Podpis przyjmującego formularz
+
+Objaśnienia
+Jeżeli deklaracja jest składana w związku z nabyciem wewnątrzwspólnotowym suszu tytoniowego, należy przekreślić AKC-ST;
+w pozostałych przypadkach należy przekreślić AKC-STn.
+Zgodnie z art. 81 albo art. 81b § 1a ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa. W przypadku korekty, o której mowa
+w art. 81 § 2b (tj. gdy z korekty deklaracji wynika nadpłata w wysokości większej niż 10 000 zł) albo art. 81b § 1a ustawy z dnia
+29 sierpnia 1997 r. – Ordynacja podatkowa, korektę składa się wraz z uzasadnieniem przyczyn korekty.
+Dotyczy podatników niebędących osobami fizycznymi.
+Dotyczy podatników będących osobami fizycznymi.
+Kwoty podatków zaokrągla się do pełnych złotych w ten sposób, że końcówki kwot wynoszące mniej niż 50 groszy pomija się,
+a końcówki kwot wynoszące 50 i więcej groszy podwyższa się do pełnych złotych – zgodnie z art. 63 § 1 ustawy z dnia 29 sierpnia
+1997 r. – Ordynacja podatkowa.
+Część E nie jest wypełniana w przypadku otrzymania przez urząd skarbowy deklaracji za pomocą środków komunikacji elektronicznej.
+Pouczenia
+
+W przypadku niewpłacenia w obowiązującym terminie podatku z poz. 45 lub wpłacenia go w niepełnej wysokości niniejsza deklaracja stanowi
+podstawę do wystawienia tytułu wykonawczego zgodnie z przepisami ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym
+w administracji.
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie podatku na uszczuplenie grozi odpowiedzialność przewidziana w Kodeksie
+karnym skarbowym.
+
+AKC-ST/AKC-STn(7)
+
+Dziennik Ustaw
+
+– 64 –
+
+Poz. 1224
+Załącznik
+nr 18
+Załącznik
+nr 18
+
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY.
+
+1. Identyfikator podatkowy NIP/numer PESEL(niepotrzebne skreślić) podatnika
+
+Składanie w postaci elektronicznej: www.puesc.gov.pl
+
+2. Nr dokumentu
+
+3. Status
+
+AKC−WG
+DEKLARACJA W SPRAWIE PODATKU AKCYZOWEGO OD NABYCIA
+WEWNĄTRZWSPÓLNOTOWEGO WYROBÓW GAZOWYCH
+(z wyłączeniem gazu do napędu silników spalinowych)
+4. Miesiąc
+
+5. Rok
+
+Podstawa prawna:
+
+Art. 24b ust. 1 pkt 1 ustawy z dnia 6 grudnia 2008 r. o podatku akcyzowym, zwanej dalej „ustawą”.
+
+Termin składania:
+
+Do 25. dnia miesiąca następującego po miesiącu, w którym upłynął termin płatności wynikający z faktury, a jeżeli termin ten nie został
+określony – po miesiącu, w którym wystawiono fakturę.
+
+Miejsce składania:
+
+Urząd skarbowy, przy pomocy którego wykonuje swoje zadania naczelnik urzędu skarbowego właściwy ze względu na miejsce
+wykonywania czynności lub wystąpienia stanów faktycznych, podlegających opodatkowaniu podatkiem akcyzowym; jeżeli czynności
+podlegające opodatkowaniu są wykonywane lub stany faktyczne podlegające opodatkowaniu występują na obszarze właściwości
+miejscowej dwóch lub więcej naczelników urzędów skarbowych – zgodnie z art. 14 ust. 4–4f ustawy; jeżeli właściwym organem
+podatkowym jest Naczelnik Trzeciego Urzędu Skarbowego Warszawa-Śródmieście w Warszawie, to miejscem składania jest Trzeci
+Urząd Skarbowy Warszawa-Śródmieście w Warszawie.
+
+A. WŁAŚCIWY ORGAN I CEL SKŁADANIA DEKLARACJI
+6. Naczelnik urzędu skarbowego
+7. Cel złożenia formularza (zaznaczyć właściwy kwadrat): ❑
+
+1. złożenie deklaracji
+
+2. korekta deklaracji1)
+
+B. DANE PODATNIKA
+B.1. DANE IDENTYFIKACYJNE
+8. Rodzaj podatnika (zaznaczyć właściwy kwadrat):
+
+❑ 1. podatnik niebędący osobą fizyczną
+
+❑ 2. osoba fizyczna
+
+9. Nazwa pełna2) / Nazwisko, pierwsze imię3)
+
+B.2. ADRES SIEDZIBY2) / ADRES ZAMIESZKANIA3)
+10. Kraj
+
+13. Gmina
+
+17. Miejscowość
+
+11. Województwo
+
+14. Ulica
+
+12. Powiat
+
+15. Nr domu
+
+16. Nr lokalu
+
+18. Kod pocztowy
+
+AKC-WG(7)
+
+104.
+
+111.
+
+118.
+
+103.
+
+110.
+
+117.
+
+124.
+
+119.
+
+112.
+
+105.
+
+125.
+
+120.
+
+113.
+
+106.
+
+Ilość wyrobów w tysiącach kilogramów
+lub w GJ wynikająca z wartości opałowej4)
+(z dokładnością do trzech miejsc po przecinku)
+
+121.
+
+114.
+
+107.
+
+100.
+
+Stawka podatku
+
+126.
+
+122.
+
+115.
+
+108.
+
+101.
+
+Podatek akcyzowy5)
+
+123.
+
+116.
+
+109.
+
+102.
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+❑ tak / ❑ nie
+
+Zwolnienie od podatku
+akcyzowego
+(zaznaczyć właściwy kwadrat)
+
+– 65 –
+
+AKC-WG(7)
+
+Ośmiocyfrowy kod CN
+
+Składanie w postaci elektronicznej: www.puesc.gov.pl
+
+Dziennik Ustaw
+
+Razem:
+
+Nazwa grupy wyrobów, dla których
+ustalono odrębne stawki podatku
+
+C. OBLICZENIE WYSOKOŚCI PODATKU AKCYZOWEGO OD POSZCZEGÓLNYCH WYROBÓW
+
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY.
+
+Poz. 1224
+
+Dziennik Ustaw
+
+– 66 –
+
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY.
+
+Poz. 1224
+Składanie w postaci elektronicznej: www.puesc.gov.pl
+
+D. WYSOKOŚĆ PODATKU AKCYZOWEGO
+Razem obliczony podatek akcyzowy
+Kwota z poz. 126.
+
+127.
+
+Zwolnienia
+Suma kwot z poz. 129-132.
+
+128.
+
+zwolnienie od podatku akcyzowego wyrobów gazowych
+na podstawie art. 31b ust. 1 pkt 3 ustawy6)
+
+129.
+
+zwolnienie od podatku akcyzowego wyrobów gazowych
+na podstawie art. 31b ust. 1 pkt 3a ustawy6)
+
+130.
+
+zwolnienie od podatku akcyzowego wyrobów gazowych
+na podstawie art. 31b ust. 1 pkt 3b ustawy6)
+
+131.
+
+pozostałe zwolnienia od podatku akcyzowego wyrobów
+gazowych
+
+132.
+
+Obniżenia
+
+133.
+
+Razem zwolnienia i obniżenia
+Suma kwot z poz. 128 i 133 nie może przekroczyć kwoty z poz. 127.
+
+134.
+
+Podatek akcyzowy do zapłaty5)
+Od kwoty z poz. 127 należy odjąć kwotę wykazaną w poz. 134.
+
+135.
+
+E. PODPIS PODATNIKA LUB OSOBY REPREZENTUJĄCEJ PODATNIKA
+136. Imię
+
+137. Nazwisko
+
+138. Podpis podatnika lub osoby reprezentującej podatnika
+139. Identyfikator podatkowy NIP/numer PESEL(niepotrzebne skreślić) osoby składającej podpis
+
+140. Data wypełnienia deklaracji (dzień – miesiąc – rok)
+
+141. Numer telefonu i adres e-mail podatnika lub osoby reprezentującej podatnika (pozycja nieobowiązkowa)
+
+F. ADNOTACJE URZĘDU SKARBOWEGO7)
+142. Uwagi urzędu skarbowego
+
+143. Identyfikator przyjmującego formularz
+
+144. Podpis przyjmującego formularz
+
+Objaśnienia
+Zgodnie z art. 81 albo art. 81b § 1a ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa. W przypadku korekty, o której mowa w art. 81
+§ 2b (tj. gdy z korekty deklaracji wynika nadpłata w wysokości większej niż 10 000 zł) albo art. 81b § 1a ustawy z dnia 29 sierpnia 1997 r. –
+Ordynacja podatkowa, korektę składa się wraz z uzasadnieniem przyczyn korekty.
+Dotyczy podatników niebędących osobami fizycznymi.
+Dotyczy podatników będących osobami fizycznymi.
+Jeżeli stawka podatku akcyzowego została określona w zł/1000 kilogramów, należy wypełnić pola w kolumnie „d”, natomiast jeżeli stawka
+podatku akcyzowego została określona w zł/GJ, należy wypełnić pola w kolumnie „e”.
+Kwoty podatków zaokrągla się do pełnych złotych w ten sposób, że końcówki kwot wynoszące mniej niż 50 groszy pomija się, a końcówki
+kwot wynoszące 50 i więcej groszy podwyższa się do pełnych złotych – zgodnie z art. 63 § 1 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja
+podatkowa.
+Do możliwości korzystania ze zwolnienia mają zastosowanie warunki określone w art. 163c ustawy.
+Część F nie jest wypełniana w przypadku otrzymania przez urząd skarbowy deklaracji za pomocą środków komunikacji elektronicznej.
+
+Pouczenia
+W przypadku niewpłacenia w obowiązującym terminie podatku z poz. 135 lub wpłacenia go w niepełnej wysokości niniejsza deklaracja stanowi
+podstawę do wystawienia tytułu wykonawczego zgodnie z przepisami ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym
+w administracji.
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie podatku na uszczuplenie grozi odpowiedzialność przewidziana w Kodeksie
+karnym skarbowym.
+
+AKC-WG(7)
+
+Dziennik Ustaw
+
+– 67 –
+
+Poz. 1224
+Załącznik
+nr 19
+Załącznik
+nr 19
+
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY.
+
+Składanie w postaci elektronicznej: www.puesc.gov.pl
+
+1. Identyfikator podatkowy NIP podatnika
+
+2. Nr dokumentu
+
+3. Status
+
+AKC−PA (.....)1)
+DEKLARACJA W SPRAWIE PRZEDPŁATY PODATKU AKCYZOWEGO
+4. Miesiąc 2)
+
+5. Rok 2)
+
+Podstawa prawna:
+
+Art. 22 ust. 1 pkt 1 ustawy z dnia 6 grudnia 2008 r. o podatku akcyzowym.
+
+Termin składania:
+
+Do ostatniego dnia miesiąca poprzedzającego miesiąc, w którym wyroby akcyzowe zostaną wyprodukowane.
+
+Miejsce składania:
+
+Urząd skarbowy, przy pomocy którego wykonuje swoje zadania naczelnik urzędu skarbowego właściwy ze względu na miejsce wykonywania
+czynności lub wystąpienia stanów faktycznych, podlegających opodatkowaniu podatkiem akcyzowym; jeżeli czynności podlegające
+opodatkowaniu są wykonywane lub stany faktyczne podlegające opodatkowaniu występują na obszarze właściwości miejscowej dwóch
+lub więcej naczelników urzędów skarbowych – zgodnie z art. 14 ust. 4–4f ustawy z dnia 6 grudnia 2008 r. o podatku akcyzowym; jeżeli właściwym
+organem podatkowym jest Naczelnik Trzeciego Urzędu Skarbowego Warszawa-Śródmieście w Warszawie, to miejscem składania jest Trzeci
+Urząd Skarbowy Warszawa-Śródmieście w Warszawie.
+
+A. WŁAŚCIWY ORGAN I CEL SKŁADANIA DEKLARACJI
+6. Naczelnik urzędu skarbowego
+7. Cel złożenia formularza (zaznaczyć właściwy kwadrat): ❑ 1. złożenie deklaracji
+
+❑ 2. korekta deklaracji3)
+
+B. DANE PODATNIKA
+B.1. DANE IDENTYFIKACYJNE
+8. Rodzaj podatnika (zaznaczyć właściwy kwadrat):
+
+❑ 1. podatnik niebędący osobą fizyczną ❑ 2. osoba fizyczna
+9. Nazwa pełna4) / Nazwisko, pierwsze imię5)
+
+B.2. ADRES SIEDZIBY4) / ADRES ZAMIESZKANIA5)
+10. Kraj
+
+13. Gmina
+
+11. Województwo
+
+14. Ulica
+
+12. Powiat
+
+15. Nr domu
+
+17. Miejscowość
+
+16. Nr lokalu
+
+18. Kod pocztowy
+
+C. WYSOKOŚĆ PRZEDPŁATY PODATKU AKCYZOWEGO
+Obliczona przedpłata podatku akcyzowego
+Kwota z poz. 122.
+
+Nadwyżka przedpłaty podatku akcyzowego
+Nadwyżka przedpłaty wykazana w ostatniej złożonej deklaracji podatkowej.
+
+Przedpłata podatku akcyzowego do zapłaty
+Od kwoty z poz. 19 należy odjąć kwotę z poz. 20; jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+
+AKC-PA(10)
+
+104.
+
+113.
+
+103.
+
+112.
+
+114.
+
+105.
+
+Podstawa
+obliczenia
+przedpłaty 8),9)
+
+115.
+
+106.
+
+116.
+
+107.
+
+100.
+
+109.
+
+118.
+
+45. ❑ tak / ❑ nie
+54. ❑ tak / ❑ nie
+63. ❑ tak / ❑ nie
+72. ❑ tak / ❑ nie
+81. ❑ tak / ❑ nie
+90. ❑ tak / ❑ nie
+99. ❑ tak / ❑ nie
+108. ❑ tak / ❑ nie
+117. ❑ tak / ❑ nie
+
+121.
+
+36. ❑ tak / ❑ nie
+
+27. ❑ tak / ❑ nie
+
+Liczba
+jednorazowych
+papierosów
+elektronicznych
+zawierających płyn do
+papierosów
+elektronicznych10),11)
+
+Płyn do papierosów
+elektronicznych
+zawarty
+w jednorazowym
+papierosie
+elektronicznym
+(zaznaczyć
+właściwy kwadrat)
+
+119b.
+
+119a.
+
+110b.
+
+110a.
+
+101b.
+
+101a.
+
+92b.
+
+92a.
+
+83b.
+
+83a.
+
+74b.
+
+74a.
+
+65b.
+
+65a.
+
+56b.
+
+56a.
+
+47b.
+
+47a.
+
+38b.
+
+38a.
+
+29b.
+
+29a.
+
+Stawka podatku12)
+
+122.
+
+120.
+
+111.
+
+102.
+
+Przedpłata podatku
+akcyzowego 6),13)
+
+– 68 –
+
+AKC-PA(10)
+
+Ośmiocyfrowy
+kod CN
+
+Średnia ważona
+detaliczna cena
+sprzedaży tytoniu
+do palenia
+obowiązująca
+w danym roku
+kalendarzowym
+(dotyczy wyrobów
+nowatorskich)
+
+Składanie w postaci elektronicznej: www.puesc.gov.pl
+
+Dziennik Ustaw
+
+Razem:
+
+Nazwa grupy wyrobów, dla których
+ustalono odrębne stawki podatku7)
+
+Wartość wg
+maksymalnej ceny
+detalicznej
+(dotyczy
+papierosów
+i tytoniu do
+palenia)
+
+D. OBLICZENIE WYSOKOŚCI PRZEDPŁATY PODATKU AKCYZOWEGO
+
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY.
+
+Poz. 1224
+
+Dziennik Ustaw
+
+– 69 –
+
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY.
+
+Poz. 1224
+Składanie w postaci elektronicznej: www.puesc.gov.pl
+
+E. PODPIS PODATNIKA LUB OSOBY REPREZENTUJĄCEJ PODATNIKA
+123. Imię
+
+124. Nazwisko
+
+125. Podpis podatnika lub osoby reprezentującej podatnika
+126. Identyfikator podatkowy NIP/numer PESEL(niepotrzebne skreślić) osoby składającej podpis
+
+127. Data wypełnienia deklaracji (dzień – miesiąc – rok)
+
+128. Numer telefonu lub adres e-mail podatnika lub osoby reprezentującej podatnika (pozycja nieobowiązkowa)
+
+Objaśnienia
+Dla każdej grupy wyrobów akcyzowych należy złożyć oddzielną deklarację AKC-PA, wybierając z listy na formularzu odpowiednio literę:
+A, B, C, D, F, I, J, K, M, N, O, P lub R (przykładowo jeżeli przedpłata będzie dotyczyła produkcji piwa i zostanie uwzględniona
+w deklaracji AKC-4/C, w miejsce kropek należy wpisać literę C, natomiast jeżeli przedpłata będzie dotyczyła produkcji paliw silnikowych
+i zostanie uwzględniona w deklaracji AKC-4/D, w miejsce kropek należy wpisać literę D).
+Należy wpisać miesiąc (i rok), w którym wyroby akcyzowe zostaną wyprodukowane.
+Zgodnie z art. 81 albo art. 81b § 1a ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa. W przypadku korekty, o której mowa
+w art. 81 § 2b (tj. gdy z korekty deklaracji wynika nadpłata w wysokości większej niż 10 000 zł) albo art. 81b § 1a ustawy z dnia
+29 sierpnia 1997 r. – Ordynacja podatkowa, korektę składa się wraz z uzasadnieniem przyczyn korekty.
+Dotyczy podatników niebędących osobami fizycznymi.
+Dotyczy podatników będących osobami fizycznymi.
+Kwoty przedpłat podatku akcyzowego zaokrągla się do pełnych złotych w ten sposób, że końcówki kwot wynoszące mniej niż 50 groszy
+pomija się, a końcówki kwot wynoszące 50 i więcej groszy podwyższa się do pełnych złotych – zgodnie z art. 63 § 1 ustawy z dnia
+29 sierpnia 1997 r. – Ordynacja podatkowa.
+W przypadku urządzeń do waporyzacji w danym wierszu należy wskazać jeden z następujących rodzajów tych urządzeń: wielorazowe
+papierosy elektroniczne, podgrzewacze albo urządzenia wielofunkcyjne.
+Ilość wyrobów w mililitrach, w hektolitrach, w hektolitrach 100% vol. alkoholu etylowego, w hektolitrach x stopień Plato (% m/m ekstraktu
+brzeczki podstawowej), w kg, w tys. litrów, w tys. kilogramów, w tys. sztuk, w GJ, przy czym w przypadku mililitrów ilość zaokrągla
+się z dokładnością do jednego miejsca po przecinku, w przypadku hektolitrów i kilogramów (z wyłączeniem wyrobów nowatorskich,
+saszetek nikotynowych i innych wyrobów nikotynowych) ilość zaokrągla się z dokładnością do dwóch miejsc po przecinku, a w przypadku
+tysięcy litrów, kilogramów wyrobów nowatorskich, saszetek nikotynowych i innych wyrobów nikotynowych, tysięcy kilogramów, tysięcy
+sztuk i GJ ilość zaokrągla się z dokładnością do trzech miejsc po przecinku.
+Liczbę urządzeń do waporyzacji wykazuje się jako liczbę całkowitą.
+Pole wypełnia się w przypadku zaznaczenia kwadratu „TAK” w kolumnie „g” „Płyn do papierosów elektronicznych zawarty
+w jednorazowym papierosie elektronicznym”.
+Liczbę jednorazowych papierosów elektronicznych zawierających płyn do papierosów elektronicznych wykazuje się jako liczbę całkowitą.
+W polach oznaczonych numerem z literą „a” należy wpisać stawkę procentową, w polach oznaczonych numerem z literą „b” należy wpisać
+stawkę kwotową.
+W przypadku zaznaczenia kwadratu „TAK” w kolumnie „g” „Płyn do papierosów elektronicznych zawarty w jednorazowym papierosie
+elektronicznym” przedpłatę podatku akcyzowego od płynu do papierosów elektronicznych zawartego w jednorazowym papierosie
+elektronicznym, obliczoną według stawki wykazanej w kolumnie „i” „Stawka podatku”, powiększa się o kwotę, o której mowa w art. 99b
+ust. 4a ustawy.
+
+Pouczenia
+W przypadku niewpłacenia w obowiązującym terminie przedpłaty z poz. 21 lub wpłacenia jej w niepełnej wysokości niniejsza deklaracja stanowi
+podstawę do wystawienia tytułu wykonawczego zgodnie z przepisami ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym
+w administracji.
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie podatku na uszczuplenie grozi odpowiedzialność przewidziana w Kodeksie
+karnym skarbowym.
+
+AKC-PA(10)

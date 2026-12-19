@@ -1,0 +1,400 @@
+ŹRÓDŁO: Dz.U. 2022 poz. 2701 (ELI DU/2022/2701) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2022/2701/text.pdf
+SHA-256 PDF: dc6a975c5c554f7977e6025707ff3f85071ca0ae49d6cce35b21ad024fe5df45
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2022/2701; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 21 grudnia 2022 r.
+Poz. 2701
+ROZPORZĄDZENIE
+MINISTRA SPRAWIEDLIWOŚCI
+z dnia 9 grudnia 2022 r.
+w sprawie szczegółowego sposobu przeprowadzania kontroli skazanych, tymczasowo aresztowanych, miejsc
+i przedmiotów oraz określenia wzorów protokołów tych kontroli
+Na podstawie art. 223n ustawy z dnia 6 czerwca 1997 r. – Kodeks karny wykonawczy (Dz. U. z 2021 r. poz. 53, z późn. zm.1))
+zarządza się, co następuje:
+§ 1. Rozporządzenie określa:
+
+szczegółowy sposób przeprowadzania kontroli:
+
+pobieżnej,
+
+osobistej,
+
+cel i innych pomieszczeń w oddziałach mieszkalnych,
+
+pomieszczeń poza oddziałami mieszkalnymi,
+
+paczek, przedmiotów i bagaży,
+
+pojazdów, którymi są przewożeni skazani lub tymczasowo aresztowani do i z miejsca pracy poza zakładem karnym
+lub aresztem śledczym,
+
+miejsca pracy skazanych lub tymczasowo aresztowanych poza terenem zakładu karnego lub aresztu śledczego,
+
+generalnej;
+
+wzory protokołów kontroli, o których mowa w pkt 1.
+
+§ 2. Ilekroć w niniejszym rozporządzeniu jest mowa o osobie kontrolowanej, należy przez to rozumieć osobę, o której
+mowa w art. 242 § 11a ustawy z dnia 6 czerwca 1997 r. – Kodeks karny wykonawczy.
+§ 3. Funkcjonariusz Służby Więziennej, zwany dalej „funkcjonariuszem”, i pracownik Służby Więziennej, zwany dalej
+„pracownikiem”, w postępowaniu z osobą kontrolowaną powinni zachować ostrożność, mając na uwadze możliwość agresji
+z jej strony, a także możliwość zachowania się przez tę osobę w sposób godzący w porządek lub bezpieczeństwo w zakładzie karnym lub areszcie śledczym.
+§ 4. Przed rozpoczęciem kontroli, o których mowa w § 1 pkt 1, funkcjonariusza wyposaża się w rękawiczki ochronne
+i w ręczny wykrywacz metalu lub można wyposażyć go w inne środki techniczne przeznaczone do wykrywania przedmiotów
+niedozwolonych lub substancji psychoaktywnych oraz w środki służące do sprawdzenia biochemicznego, lub umożliwia
+mu się wykorzystanie psa służbowego wytresowanego do wyszukiwania przedmiotów niedozwolonych lub substancji psychoaktywnych, jeżeli środki te lub pies służbowy są na wyposażeniu zakładu karnego lub aresztu śledczego.
+
+Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2021 r. poz. 472, 1236 i 2054 oraz z 2022 r. poz. 22,
+655, 1855 i 2600.
+
+Dziennik Ustaw
+
+Poz. 2701
+
+§ 5. 1. Po rozpoczęciu kontroli pobieżnej lub kontroli osobistej funkcjonariusz wydaje osobie kontrolowanej polecenie
+wydania posiadanych przy sobie przedmiotów do kontroli.
+2. Po przeprowadzeniu kontroli przedmiotów przekazanych przez osobę kontrolowaną funkcjonariusz poleca jej okazać
+zawartość kieszeni i całkowicie opróżnić kieszenie w celu upewnienia się, że osoba kontrolowana przekazała do kontroli
+wszystkie posiadane przy sobie przedmioty.
+§ 6. Jeżeli względy organizacyjne na to pozwalają, kontrolę pobieżną przeprowadza więcej niż jeden funkcjonariusz,
+a kontrolę osobistą więcej niż dwóch funkcjonariuszy. Jeżeli kontrola pobieżna jest przeprowadzana przez więcej niż jednego funkcjonariusza, a kontrola osobista przez więcej niż dwóch funkcjonariuszy, jeden z nich wydaje osobie kontrolowanej
+polecenia i dokonuje kontroli, a pozostali ubezpieczają tego funkcjonariusza.
+§ 7. Kontrolę pobieżną przeprowadza się poza celą lub innym pomieszczeniem po wyjściu z nich osoby kontrolowanej
+i zamknięciu drzwi celi lub pomieszczenia, z którego osoba kontrolowana wyszła, chyba że w tej celi lub w tym pomieszczeniu nie ma innych osób – wówczas kontrolę można przeprowadzić w tej celi lub w tym pomieszczeniu.
+§ 8. Podczas kontroli pobieżnej funkcjonariusz sprawdza wzrokowo twarz i inne odsłonięte części ciała osoby kontrolowanej, w szczególności w celu ujawnienia obrażeń ciała, nowych tatuaży lub sprawdzenia wielkości źrenic.
+§ 9. Podczas kontroli pobieżnej funkcjonariusz poleca osobie kontrolowanej przyjęcie postawy stojącej przodem do
+ściany i oparcie o ścianę wyprostowanych rąk, następnie sprawdza osobę kontrolowaną za pomocą posiadanych środków,
+po czym przystępuje do manualnego sprawdzenia osoby kontrolowanej.
+§ 10. 1. Pomieszczenie, w którym przeprowadza się kontrolę osobistą, wyposaża się w matę podłogową, prześcieradło
+jednorazowe, krzesło, stolik lub ławkę, wieszak, woreczki z zapięciem strunowym oraz w miarę możliwości w urządzenie
+do prześwietlania bagażu.
+2. Sprzęt kwaterunkowy w pomieszczeniu, o którym mowa w ust. 1, powinien być przymocowany na trwałe do ściany
+lub podłoża.
+3. Kontrola osobista może być również przeprowadzona w innym pomieszczeniu niż określone w ust. 1 lub innym miejscu,
+które w trakcie przeprowadzania kontroli powinny być wyposażone w matę podłogową.
+§ 11. Przystępując do kontroli osobistej funkcjonariusz przeprowadza czynności, o których mowa w § 5 i § 8–9, a następnie poleca osobie kontrolowanej zdjęcie odzieży z górnej albo dolnej części ciała i obuwia, zwracając uwagę, aby osoba
+kontrolowana pozostawała podczas kontroli osobistej częściowo ubrana.
+§ 12. 1. Podczas kontroli osobistej funkcjonariusz sprawdza przy użyciu posiadanych środków technicznych przekazane
+części odzieży w kolejności zdejmowania, w miarę możliwości także urządzeniem do prześwietlania bagażu, następnie
+sprawdza je manualnie i po sprawdzeniu odkłada na stolik lub wieszak.
+2. Przed sprawdzeniem pozostałej części odzieży funkcjonariusz umożliwia osobie kontrolowanej włożenie odzieży już
+sprawdzonej.
+§ 13. Po zdjęciu odzieży lub obuwia, o których mowa w § 11, funkcjonariusz sprawdza wzrokowo lub manualnie osobę
+kontrolowaną oraz dokonuje oględzin miejsc intymnych bez ich dotykania.
+§ 14. Podczas kontroli osobistej funkcjonariusz może wydawać polecenia, które mają na celu szczegółowe sprawdzenie
+części ciała, w tym umożliwienie oględzin miejsc intymnych osoby kontrolowanej bez ich dotykania.
+§ 15. 1. Kontrolę cel i innych pomieszczeń w oddziałach mieszkalnych przeprowadza się w następujący sposób:
+
+wyznaczony funkcjonariusz lub pracownik opracowuje plan kontroli cel i innych pomieszczeń, który jest zatwierdzany
+przez dyrektora zakładu karnego lub aresztu śledczego;
+
+przy opracowaniu planu, o którym mowa w pkt 1, należy w szczególności:
+
+zachować zróżnicowaną częstotliwość kontroli,
+
+objąć kontrolą wszystkie pomieszczenia, w których przebywają osadzeni bez dozoru funkcjonariusza,
+
+zachować zwiększoną częstotliwość kontroli w celach i innych pomieszczeniach, których ściany stanowią część
+ogrodzenia ochronnego zakładu karnego lub aresztu śledczego;
+
+Dziennik Ustaw
+
+Poz. 2701
+
+podczas kontroli funkcjonariusz lub pracownik zwraca w szczególności uwagę na:
+
+stan zabezpieczeń techniczno-ochronnych,
+
+stan podłóg, ścian i stropów,
+
+stan i miejsce usytuowania sprzętu kwaterunkowego,
+
+ilość odzieży i obuwia,
+
+stan, ilość i rodzaj posiadanych przez osadzonych przedmiotów,
+
+stan, ilość i rodzaj narzędzi wydanych osadzonym do użytku,
+
+stan zagrożenia pożarowego;
+
+funkcjonariusz lub pracownik ma prawo zatrzymać znajdujące się w celi przedmioty, celem ustalenia zasadności ich
+posiadania lub poddania ich szczegółowej kontroli;
+
+pomieszczenia, w których osadzeni przebywają czasowo, poddaje się kontroli przed ich przybyciem i po ich wyjściu.
+
+2. Kontrola cel i innych pomieszczeń w oddziałach mieszkalnych może być przeprowadzona na polecenie dyrektora
+zakładu karnego lub aresztu śledczego także poza planem, o którym mowa w ust. 1 pkt 1.
+§ 16. Kontrolę pomieszczeń poza oddziałami mieszkalnymi, w których przebywają osadzeni, przeprowadza się przed
+ich przybyciem lub po ich wyjściu, stosując odpowiednio § 15 ust. 1 pkt 3.
+§ 17. 1. Kontrolę paczek, przedmiotów i bagaży przeprowadza się z zachowaniem zasad higieny, w miarę możliwości
+w sposób niepozbawiający ich walorów użytkowych.
+2. Opakowanie paczki można wydać osadzonemu po jej skontrolowaniu.
+§ 18. 1. Kontrolę pojazdów, którymi są przewożeni skazani lub tymczasowo aresztowani do i z miejsca pracy poza zakładem karnym lub aresztem śledczym, przeprowadza się po opuszczeniu pojazdu przez wszystkie osoby.
+2. Rozładunek i załadunek pojazdu na terenie zakładu karnego lub aresztu śledczego odbywa się pod nadzorem funkcjonariusza lub pracownika.
+§ 19. Wzór protokołu kontroli, o których mowa w § 1 pkt 1 lit. a–f, jest określony w załączniku nr 1 do rozporządzenia.
+§ 20. 1. Dyrektor zakładu karnego lub aresztu śledczego ustala plan kontroli miejsc pracy skazanych lub tymczasowo
+aresztowanych poza terenem zakładu karnego lub aresztu śledczego oraz wyznacza funkcjonariuszy i pracowników do jego
+realizacji.
+2. Kontrola miejsca pracy skazanych lub tymczasowo aresztowanych poza terenem zakładu karnego lub aresztu śledczego może być przeprowadzona na polecenie dyrektora zakładu karnego lub aresztu śledczego także poza planem, o którym mowa w ust. 1.
+3. Podczas kontroli miejsca pracy skazanych lub tymczasowo aresztowanych poza terenem zakładu karnego lub aresztu
+śledczego wyznaczony funkcjonariusz lub pracownik zwraca w szczególności uwagę na:
+
+stan, ilość i rodzaj narzędzi, maszyn i urządzeń, którymi posługują się osoby kontrolowane;
+
+obiekty i pomieszczenia, w których pracują osoby kontrolowane;
+
+szafki i schowki oraz pojazdy, których używają lub które wykorzystują osoby kontrolowane.
+
+4. Wzór protokołu kontroli miejsca pracy poza terenem zakładu karnego lub aresztu śledczego jest określony w załączniku nr 2 do rozporządzenia.
+§ 21. 1. W kontroli generalnej biorą udział wszyscy funkcjonariusze, a także pracownicy, którzy mają taki obowiązek
+zawarty w zakresie obowiązków.
+2. Dyrektor zakładu karnego lub aresztu śledczego w uzasadnionych przypadkach może zwolnić funkcjonariusza lub
+pracownika z udziału w kontroli generalnej.
+
+Dziennik Ustaw
+
+Poz. 2701
+
+3. Podczas kontroli generalnej ruch osób kontrolowanych ogranicza się do niezbędnych potrzeb.
+4. Do kontroli generalnej stosuje się odpowiednio § 6–7, § 10–14, § 15 ust. 1 pkt 3 i 4 oraz § 16.
+5. Wzór protokołu kontroli generalnej jest określony w załączniku nr 3 do rozporządzenia.
+§ 22. 1. Protokół kontroli, o których mowa w § 1 pkt 1 lit. a–g, sporządza funkcjonariusz lub, w przypadku kontroli,
+o których mowa w § 1 pkt 1 lit. c–g, pracownik.
+2. Protokół kontroli, o której mowa w § 1 pkt 1 lit. h, sporządza funkcjonariusz kierujący kontrolą.
+§ 23. Rozporządzenie wchodzi w życie z dniem 1 stycznia 2023 r.
+Minister Sprawiedliwości: Z. Ziobro
+
+Dziennik Ustaw
+
+Załączniki do rozporządzenia Poz. 2701
+Ministra
+ZałącznikiSprawiedliwości
+do rozporządzenia Ministra Sprawiedliwości
+z dnia99 grudnia
+20222022
+r. (Dz. r.
+U. poz.
+z dnia
+grudnia
+(Dz.2701)
+poz. .........)
+Załącznik nr 1
+
+Załącznik nr 1
+WZÓR
+
+WZÓR
+Protokół kontroli ……………..……………………….. przeprowadzonej w dniu …………....
+(wpisać rodzaj kontroli)
+
+w ………………………………………………………………………………….…………….
+(nazwa zakładu karnego lub aresztu śledczego)
+
+1. Podstawa prawna i faktyczna podjęcia kontroli:
+…………………………………………………………………………………………………..
+.………………………………………….………………………………………………………
+…………………………………………………………………………………………………..
+….………….……………………………………………………………………………………
+2. Data i godzina rozpoczęcia i zakończenia kontroli:
+…………………………………………………………………………………………………..
+……………………………………..……………………………………………………………
+3. Imię, nazwisko i imię ojca osoby kontrolowanej / numer celi / numer pomieszczenia lub
+jego nazwa / nazwa paczki, przedmiotu lub bagażu / numer rejestracyjny pojazdu:
+…………………………………………………………………………………………………..
+…………………………………………………………………………………………………..
+4. Numer(y) służbowy(-we) funkcjonariusza(-szy) SW lub numer(y) legitymacji służbowej(-wych) pracownika(-ków) SW:
+…………………………………………………………………………………………………..
+…………………………………………………………………………………………………..
+.………………………………………….………………………………………………………
+…………………………………………………………………………………………………..
+….………….……………………………………………………………………………………
+5. Opis przebiegu kontroli:
+…………………………………………………………………………………………………..
+…………………………………………………………………………………………………..
+.………………………………………….………………………………………………………
+
+Dziennik Ustaw
+
+–– 26 ––
+
+Poz. 2701
+
+…………………………………………………………………………………………………..
+…………………………………………………………………………………………………..
+…………………………………………………………………………………………………..
+….………….……………………………………………………………………………………
+6. Wyniki kontroli, a w wypadku ujawnionych przedmiotów niedozwolonych lub substancji
+psychoaktywnych wskazanie ujawnionych przedmiotów lub substancji, ich opis oraz
+wskazanie miejsca ich ujawnienia:
+…………………………………………………………………………………………………..
+…………………………………………………………………………………………………..
+.………………………………………….………………………………………………………
+…………………………………………………………………………………………………..
+…………………………………………………………………………………………………..
+…………………………………………………………………………………………………..
+….………….……………………………………………………………………………………
+.………………………………………….………………………………………………………
+…………………………………………………………………………………………………..
+….………….……………………………………………………………………………………
+7. Informacja o pouczeniu osoby kontrolowanej o jej prawach:
+…………………………………………………………………………………………………..
+.………………………………………….………………………………………………………
+…………………………………………………………………………………………………..
+….………….……………………………………………………………………………………
+8. Podpis(y) funkcjonariusza(-szy) lub pracownika(-ków) SW:
+…………………………………………………………………………………………………
+…………………………………………………………………………………………………
+…………………………………………………………………………………………………
+…………………………………………………………………………………………………
+…………………………………………………………………………………………………
+…………………………………………………………………………………………………
+
+Dziennik Ustaw
+
+Poz. 2701
+Załącznik nr 2
+
+Załącznik nr 2
+WZÓR
+WZÓR
+Protokół kontroli miejsca pracy poza terenem zakładu karnego lub aresztu śledczego
+……………………………………………..……………………………………………..……..
+……………………………………………..……………………………………………..……..
+(nazwa zakładu karnego lub aresztu śledczego)
+
+przeprowadzonej w dniu …………………………………………………………………….....
+w ………………………………………………………………………………………………..
+(nazwa i adres miejsca pracy)
+
+1. Podstawa prawna i faktyczna podjęcia kontroli:
+……………………………………………..……………………………………………..……..
+……………………………………………..……………………………………………..……..
+……………………………………………..……………………………………………..……..
+2. Godzina rozpoczęcia i zakończenia kontroli: ………………………………………………..
+3. Numer(y) służbowy(-we) funkcjonariusza(-szy) SW lub numer(y) legitymacji służbowej(-wych) pracownika(-ków) SW przeprowadzającego(-cych) kontrolę lub obecnego(-nych)
+podczas kontroli:
+……………………………………………..……………………………………………..……..
+……………………………………………..……………………………………………..……..
+……………………………………………..……………………………………………..……..
+……………………………………………..……………………………………………..……..
+……………………………………………..……………………………………………..……..
+4. Liczba osób kontrolowanych:
+……………………………………………..……………………………………………..……..
+5. Imię i nazwisko przedstawiciela podmiotu zatrudniającego:
+……………………………………………..……………………………………………..……..
+6. Informacje dotyczące: obiektów, pomieszczeń, szafek i schowków, a także narzędzi,
+maszyn, urządzeń, pojazdów i innych przedmiotów, które poddano kontroli:
+……………………………………………..……………………………………………..……..
+……………………………………………..……………………………………………..……..
+……………………………………………..……………………………………………..……..
+……………………………………………..……………………………………………..……..
+
+Dziennik Ustaw
+
+–– 84 ––
+
+Poz. 2701
+
+……………………………………………..……………………………………………..……..
+……………………………………………..……………………………………………..……..
+……………………………………………..……………………………………………..……..
+……………………………………………..……………………………………………..……..
+……………………………………………..……………………………………………..……..
+7. Opis przebiegu kontroli:
+……………………………………………..……………………………………………..……..
+……………………………………………..……………………………………………..……..
+……………………………………………..……………………………………………..……..
+……………………………………………..……………………………………………..……..
+……………………………………………..……………………………………………..……..
+……………………………………………..……………………………………………..……..
+……………………………………………..……………………………………………..……..
+……………………………………………..……………………………………………..……..
+8. Wyniki kontroli:
+……………………………………………..……………………………………………..……..
+……………………………………………..……………………………………………..……..
+……………………………………………..……………………………………………..……..
+……………………………………………..……………………………………………..……..
+……………………………………………..……………………………………………..……..
+……………………………………………..……………………………………………..……..
+……………………………………………..……………………………………………..……..
+……………………………………………..……………………………………………..……..
+……………………………………………..……………………………………………..……..
+……………………………………………..……………………………………………..……..
+9. Podpis(y) funkcjonariusza(-szy) lub pracownika(-ków) SW:
+……………………………………………..……………………………………………..……..
+……………………………………………..……………………………………………..……..
+……………………………………………..……………………………………………..……..
+……………………………………………..……………………………………………..……..
+
+Dziennik Ustaw
+
+Poz. 2701
+
+WZÓR
+
+Załącznik nr 3
+
+Załącznik nr 3
+
+WZÓR
+Protokół kontroli generalnej przeprowadzonej w dniu ……………………………….….……..
+w …………………………………………………………………………………….…………..
+(nazwa zakładu karnego lub aresztu śledczego)
+
+1. Podstawa prawna i faktyczna podjęcia kontroli:
+……………………………………………..……………………………………………..……..
+……………………………………………..……………………………………………..……..
+……………………………………………..……………………………………………..……..
+2. Godzina rozpoczęcia i zakończenia kontroli:
+……………………………………………..……………………………………………..……..
+……………………………………………..……………………………………………..……..
+……………………………………………..……………………………………………..……..
+3. Liczba osób kontrolowanych: ………………………………………………………………..
+4. Informacje dotyczące: miejsc, rejonów, oddziałów, pomieszczeń objętych kontrolą:
+……………………………………………..……………………………………………..……..
+……………………………………………..……………………………………………..……..
+……………………………………………..……………………………………………..……..
+……………………………………………..……………………………………………..……..
+……………………………………………..……………………………………………..……..
+……………………………………………..……………………………………………..……..
+……………………………………………..……………………………………………..……..
+……………………………………………..……………………………………………..……..
+……………………………………………..……………………………………………..……..
+……………………………………………..……………………………………………..……..
+5. Opis przebiegu kontroli:
+……………………………………………..……………………………………………..……..
+……………………………………………..……………………………………………..……..
+……………………………………………..……………………………………………..……..
+……………………………………………..……………………………………………..……..
+……………………………………………..……………………………………………..……..
+……………………………………………..……………………………………………..……..
+……………………………………………..……………………………………………..……..
+……………………………………………..……………………………………………..……..
+
+Dziennik Ustaw
+
+– 10 –
+
+Poz. 2701
+
+6. Wyniki kontroli:
+……………………………………………..……………………………………………..……..
+……………………………………………..……………………………………………..……..
+……………………………………………..……………………………………………..……..
+……………………………………………..……………………………………………..……..
+……………………………………………..……………………………………………..……..
+……………………………………………..……………………………………………..……..
+……………………………………………..……………………………………………..……..
+……………………………………………..……………………………………………..……..
+……………………………………………..……………………………………………..……..
+……………………………………………..……………………………………………..……..
+……………………………………………..……………………………………………..……..
+……………………………………………..……………………………………………..……..
+……………………………………………..……………………………………………..……..
+……………………………………………..……………………………………………..……..
+7. Podpis funkcjonariusza SW kierującego kontrolą generalną:
+……………………………………………..……………………………………………..……..

@@ -1,0 +1,247 @@
+ŹRÓDŁO: Dz.U. 2018 poz. 590 (ELI DU/2018/590) - tekst jednolity; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2018/590/text.pdf
+SHA-256 PDF: 6b7d848ea062b1edd51a6f452c8490209afa068265a696249f4e75355384dda5
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2018/590; wzory_urzedowe.py sprawdz --online)
+
+Krzysztof Madej
+Data:
+2018.03.21
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 21 marca 2018 r.
+Poz. 590
+OBWIESZCZENIE
+MINISTRA FINANSÓW
+z dnia 8 marca 2018 r.
+w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Finansów w sprawie wzoru certyfikatu
+weryfikacji dostawy oraz sposobu ewidencjonowania wydanych certyfikatów
+1. Na podstawie art. 16 ust. 3 ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych
+aktów prawnych (Dz. U. z 2017 r. poz. 1523) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst rozporządzenia Ministra Finansów z dnia 1 lipca 2013 r. w sprawie wzoru certyfikatu weryfikacji dostawy oraz sposobu ewidencjonowania wydanych certyfikatów (Dz. U. poz. 774), z uwzględnieniem zmian wprowadzonych rozporządzeniem Ministra
+Rozwoju i Finansów z dnia 17 lutego 2017 r. zmieniającym rozporządzenie w sprawie wzoru certyfikatu weryfikacji dostawy oraz sposobu ewidencjonowania wydanych certyfikatów (Dz. U. poz. 346).
+2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity rozporządzenia nie obejmuje § 2 rozporządzenia
+Ministra Rozwoju i Finansów z dnia 17 lutego 2017 r. zmieniającego rozporządzenie w sprawie wzoru certyfikatu weryfikacji dostawy oraz sposobu ewidencjonowania wydanych certyfikatów (Dz. U. poz. 346), który stanowi:
+„§ 2. Rozporządzenie wchodzi w życie z dniem 1 marca 2017 r.”.
+Minister Finansów: T. Czerwińska
+
+Dziennik Ustaw
+
+Poz. 590
+Załącznik do obwieszczenia Ministra Finansów
+z dnia 8 marca 2018 r. (poz. 590)
+
+ROZPORZĄDZENIE
+MINISTRA FINANSÓW 1)
+z dnia 1 lipca 2013 r.
+w sprawie wzoru certyfikatu weryfikacji dostawy oraz sposobu ewidencjonowania wydanych certyfikatów
+Na podstawie art. 24 ust. 5 ustawy z dnia 29 listopada 2000 r. o obrocie z zagranicą towarami, technologiami i usługami
+o znaczeniu strategicznym dla bezpieczeństwa państwa, a także dla utrzymania międzynarodowego pokoju i bezpieczeństwa (Dz. U. z 2017 r. poz. 1050) zarządza się, co następuje:
+§ 1. Określa się wzór certyfikatu weryfikacji dostawy, stanowiący załącznik do rozporządzenia.
+§ 2. Ewidencję wydanych certyfikatów weryfikacji dostawy, zwaną dalej ,,ewidencją”, prowadzi naczelnik urzędu celno-skarbowego2), w którym może być dokonywany wywóz, przywóz lub tranzyt towarów o znaczeniu strategicznym.
+§ 3. 1. Podstawą wpisów do ewidencji są dane zawarte w certyfikatach weryfikacji dostawy.
+2. Każdy wpis do ewidencji oznacza się numerem ewidencyjnym wynikającym z kolejności wpisów oraz zaopatruje
+w datę dokonania wpisu i podpis osoby prowadzącej ewidencję.
+§ 4. Ewidencja zawiera następujące dane:
+
+numer ewidencyjny;
+
+numer certyfikatu importowego;
+
+nazwę importera lub odbiorcy, jego siedzibę i adres;
+
+nazwę eksportera lub dostawcy, jego siedzibę i adres;
+
+nazwę i opis towaru o znaczeniu strategicznym;
+
+numer kontrolny towaru;
+
+ilość i wartość towaru;
+
+opis ostatecznego wykorzystania towaru;
+
+numer zgłoszenia celnego;
+
+10) numer listu przewozowego lub innego dokumentu potwierdzającego przywóz lub transfer wewnątrzunijny towaru
+o znaczeniu strategicznym;
+11) datę wydania certyfikatu weryfikacji dostawy;
+12) datę dokonania wpisu;
+13) podpis osoby prowadzącej ewidencję.
+§ 5. 1. Wpis do ewidencji powinien być trwały oraz wyraźny i nie może być wymazywany ani w inny sposób usuwany.
+2. Poprawki powinny być dokonywane w sposób czytelny.
+3. Na końcu wpisu sporządza się adnotację o treści poprawki, jej dacie i podstawie, ze szczególnym wskazaniem miejsca dokonanej poprawki, oraz opatruje adnotację podpisem.
+
+Minister Finansów kieruje działem administracji rządowej – finanse publiczne, na podstawie § 1 ust. 2 pkt 2 rozporządzenia Prezesa
+Rady Ministrów z dnia 10 stycznia 2018 r. w sprawie szczegółowego zakresu działania Ministra Finansów (Dz. U. poz. 92).
+Ze zmianą wprowadzoną przez § 1 pkt 1 rozporządzenia Ministra Rozwoju i Finansów z dnia 17 lutego 2017 r. zmieniającego rozporządzenie w sprawie wzoru certyfikatu weryfikacji dostawy oraz sposobu ewidencjonowania wydanych certyfikatów (Dz. U.
+poz. 346), które weszło w życie z dniem 1 marca 2017 r.
+
+Dziennik Ustaw
+
+Poz. 590
+
+§ 6. 1. Ewidencja może być prowadzona w formie papierowej lub w formie elektronicznej.
+2. Ewidencja prowadzona w formie elektronicznej powinna umożliwiać:
+
+wgląd w treść dokonywanych wpisów;
+
+ochronę przechowywanych danych przed zniekształceniem, utratą lub nieuprawnioną modyfikacją;
+
+identyfikację osoby dokonującej wpisu;
+
+dokonywanie poprawek wpisu oraz sporządzanie adnotacji, o których mowa w § 5 ust. 3;
+
+uzyskanie czytelnego wydruku wpisów w porządku chronologicznym.
+§ 7. Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia3).4)
+
+Rozporządzenie zostało ogłoszone w dniu 4 lipca 2013 r.
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Gospodarki i Pracy z dnia 1 października 2004 r. w sprawie
+wzoru certyfikatu weryfikacji dostawy oraz sposobu ewidencjonowania wydanych certyfikatów (Dz. U. poz. 2431), które utraciło
+moc z dniem wejścia w życie niniejszego rozporządzenia na podstawie art. 11 ustawy z dnia 25 maja 2012 r. o zmianie ustawy
+o obrocie z zagranicą towarami, technologiami i usługami o znaczeniu strategicznym dla bezpieczeństwa państwa, a także dla utrzymania międzynarodowego pokoju i bezpieczeństwa oraz niektórych innych ustaw (Dz. U. poz. 707).
+
+Dziennik Ustaw
+
+Załącznik do rozporządzenia Ministra Finansów
+Poz. 590
+z dnia 1 lipca 2013 r.5)
+
+WZÓR
+
+Załącznik do rozporządzenia Ministra Finansów
+z dnia 1 lipca 2013 r.5)
+
+WZÓR
+Data złożenia wniosku1)
+
+Rzeczpospolita Polska
+
+Date of application
+
+Republic of Poland
+
+Nr ewidencyjny1)
+
+Naczelnik Urzędu Celno-Skarbowego w
+
+Number
+
+Head of Customs and Tax Office in
+
+CERTYFIKAT WERYFIKACJI DOSTAWY
+DELIVERY VERIFICATION CERTIFICATE
+Podstawa prawna: art. 24 ust. 1 ustawy z dnia 29 listopada 2000 r. o obrocie z zagranicą towarami, technologiami i usługami o znaczeniu
+strategicznym dla bezpieczeństwa państwa, a także dla utrzymania międzynarodowego pokoju i bezpieczeństwa (Dz. U. z 2017 r.
+poz. 1050)
+
+Numer Certyfikatu Importowego
+
+Numer zgłoszenia celnego
+
+Number of customs declaration
+
+Number of Import Certificate
+
+Numer listu przewozowego lub innego dokumentu potwierdzającego przywóz lub transfer wewnątrzunijny
+towarów o znaczeniu strategicznym
+Number of bill of lading or other document confirming import or intra-union transfers of goods of strategic importance
+
+Eksporter/Dostawca (siedziba i adres)
+
+Importer/Odbiorca (siedziba i adres)
+
+Exporter/Supplier (seat and address)
+
+Importer/Recipient (seat and address)
+
+Nazwa i opis towarów o znaczeniu strategicznym2)
+
+Numer kontrolny
+
+Name and description of goods of strategic importance
+
+Control number
+
+Ilość
+
+Quantity
+
+Wartość
+Value
+
+Opis ostatecznego wykorzystania towarów o znaczeniu strategicznym2)
+
+Description of end-use of goods of strategic importance
+
+Liczba załączników1)
+Number of attachments
+Potwierdzenie: Potwierdza się, że importer/odbiorca przedstawił wiarygodne dowody, że powyżej wyszczególnione towary
+o znaczeniu strategicznym zostały wprowadzone na terytorium Rzeczypospolitej Polskiej zgodnie z obowiązującymi przepisami prawa.
+Certification: This is to certify that the importer/recipient has produced evidence that the goods of strategic importance specified
+above have been delivered into territory of the Republic of Poland pursuant to applicable regulations.
+
+pieczęć urzędu celno-skarbowego
+customs and tax office stamp date
+
+data
+date
+
+podpis naczelnika
+urzędu celno-skarbowego
+
+signature of head of customs and tax office
+
+Wypełnia organ celny (filled in by customs office).
+
+Dodatkowe miejsce na opis przewidziane w załączniku (additional space for the description predicted in attachment).
+
+5) W brzmieniu ustalonym przez § 1 pkt 2 rozporządzenia, o którym mowa w odnośniku 2.
+
+W brzmieniu ustalonym przez § 1 pkt 2 rozporządzenia, o którym mowa w odnośniku 2.
+
+Dziennik Ustaw
+
+Poz. 590
+
+Nr ewidencyjny1)
+
+Numer zgłoszenia celnego
+
+Number
+
+Number of customs declaration
+
+Załącznik nr ......... do CERTYFIKATU WERYFIKACJI DOSTAWY1)
+Attachment No ……..to DELIVERY VERIFICATION CERTIFICATE
+
+Nazwa i opis towarów o znaczeniu strategicznym
+
+Numer kontrolny
+
+Name and description of goods of strategic importance
+
+Control number
+
+Ilość
+
+Quantity
+
+Wartość
+Value
+
+Opis ostatecznego wykorzystania towarów o znaczeniu strategicznym
+
+Description of end-use of goods of strategic importance
+
+pieczęć urzędu celno-skarbowego
+
+data
+
+podpis naczelnika
+urzędu celno-skarbowego
+
+customs and tax office stamp
+
+date
+
+signature of head of customs and tax office

@@ -1,0 +1,129 @@
+ŹRÓDŁO: Dz.U. 2004 poz. 2264 (ELI DU/2004/2264) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2004/2264/text.pdf
+SHA-256 PDF: 3e30feb9cfcdf3e9bea56430aa8f15aeb2574fe71ab7cae48b6fc21c8816c140
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2004/2264; wzory_urzedowe.py sprawdz --online)
+
+Dziennik Ustaw Nr 223
+
+— 15832 —
+
+§ 6. 1. Komendanci stra˝y ochrony kolei, zapewniajàc koordynacj´ wspólnych przedsi´wzi´ç, o których mowa w § 3 ust. 2, § 4 ust. 1 pkt 2—6 i § 5 ust. 1 pkt 3—6,
+mogà wyznaczaç koordynatorów odpowiedzialnych za
+prawid∏owe prowadzenie tych przedsi´wzi´ç.
+2. Koordynatorzy informujà komendantów stra˝y
+ochrony kolei oraz odpowiednio komendantów jednostek terenowych Policji, Stra˝y Granicznej, wojewódzkich inspektorów Transportu Drogowego o przeszkodach w prowadzeniu wspólnych przedsi´wzi´ç oraz
+sporzàdzajà raporty z ich realizacji.
+3. Komendanci stra˝y ochrony kolei mogà zawieraç porozumienia, uwzgl´dniajàc zasady koordynacji,
+o których mowa w ust. 1 i 2.
+
+Poz. 2262, 2263 i 2264
+
+§ 7. Rozporzàdzenie wchodzi w ˝ycie po up∏ywie
+14 dni od dnia og∏oszenia.3)
+Minister Infrastruktury: K. Opawski
+——————
+3) Niniejsze rozporzàdzenie by∏o poprzedzone rozporzàdzeniem Ministra Transportu i Gospodarki Morskiej z dnia
+12 maja 1999 r. w sprawie szczegó∏owych zasad wspó∏dzia∏ania stra˝y ochrony kolei z Policjà i Stra˝à Granicznà
+(Dz. U. Nr 47, poz. 477), które zgodnie z art. 76 ust. 2 pkt 1
+ustawy z dnia 28 marca 2003 r. o transporcie kolejowym
+(Dz. U. Nr 86, poz. 789, Nr 170, poz. 1652 i Nr 203,
+poz. 1966 oraz z 2004 r. Nr 92, poz. 883, Nr 96, poz. 959,
+Nr 97, poz. 962 i Nr 173, poz. 1808) utraci∏o moc z dniem
+uzyskania przez Rzeczpospolità Polskà cz∏onkostwa w Unii
+Europejskiej.
+
+2263
+ROZPORZÑDZENIE MINISTRA INFRASTRUKTURY1)
+z dnia 30 wrzeÊnia 2004 r.
+w sprawie wysokoÊci wynagrodzenia za udzia∏ w pracach Rady Us∏ug Pocztowych
+Na podstawie art. 197 ust. 8 ustawy z dnia 16 lipca
+2004 r. — Prawo telekomunikacyjne (Dz. U. Nr 171,
+poz. 1800) zarzàdza si´, co nast´puje:
+§ 1. WysokoÊç miesi´cznego wynagrodzenia
+cz∏onków Rady Us∏ug Pocztowych, zwanej dalej „Radà”, za udzia∏ w jej pracach wynosi:
+
+1) dla przewodniczàcego Rady — 1 570 z∏;
+2) dla pozosta∏ych cz∏onków Rady — 1 120 z∏.
+§ 2. Rozporzàdzenie wchodzi w ˝ycie po up∏ywie
+14 dni od dnia og∏oszenia.2)
+Minister Infrastruktury: K. Opawski
+
+——————
+1) Minister Infrastruktury kieruje dzia∏em administracji rzàdowej — ∏àcznoÊç, na podstawie § 1 ust. 2 pkt 3 rozporzàdzenia
+Prezesa Rady Ministrów z dnia 11 czerwca 2004 r. w sprawie szczegó∏owego zakresu dzia∏ania Ministra Infrastruktury
+(Dz. U. Nr 134, poz. 1429).
+2) Niniejsze rozporzàdzenie by∏o poprzedzone rozporzàdzeniem Ministra Infrastruktury z dnia 26 listopada 2002 r. w sprawie wysokoÊci wynagrodzenia za udzia∏ w posiedzeniach Rady Us∏ug Pocztowych (Dz. U. Nr 198, poz. 1670), które na
+podstawie art. 223 ustawy z dnia 16 lipca 2004 r. — Prawo telekomunikacyjne (Dz. U. Nr 171, poz. 1800) traci moc z dniem
+wejÊcia w ˝ycie niniejszego rozporzàdzenia.
+
+2264
+ROZPORZÑDZENIE MINISTRA INFRASTRUKTURY1)
+z dnia 1 paêdziernika 2004 r.
+w sprawie wzorów dokumentów wymaganych dla wykonywania dzia∏alnoÊci gospodarczej
+w zakresie prowadzenia stacji kontroli pojazdów
+Na podstawie art. 84a ust. 1 pkt 1a ustawy z dnia
+20 czerwca 1997 r. — Prawo o ruchu drogowym (Dz. U.
+
+z 2003 r. Nr 58, poz. 515, z póên. zm.2)) zarzàdza si´, co
+nast´puje:
+
+——————
+1) Minister Infrastruktury kieruje dzia∏em administracji rzàdowej — transport, na podstawie § 1 ust. 2 pkt 4 rozporzàdzenia
+Prezesa Rady Ministrów z dnia 11 czerwca 2004 r. w sprawie szczegó∏owego zakresu dzia∏ania Ministra Infrastruktury
+(Dz. U. Nr 134, poz. 1429).
+2) Zmiany tekstu jednolitego wymienionej ustawy zosta∏y og∏oszone w Dz. U. z 2003 r. Nr 124, poz. 1152, Nr 130, poz. 1190,
+Nr 137, poz. 1302, Nr 149, poz. 1451 i 1452, Nr 162, poz. 1568, Nr 200, poz. 1953 i Nr 210, poz. 2036 oraz z 2004 r. Nr 29,
+poz. 257, Nr 54, poz. 535, Nr 92, poz. 884, Nr 121, poz. 1264 i Nr 173, poz. 1808.
+
+Dziennik Ustaw Nr 223
+
+— 15833 —
+
+§ 1. Rozporzàdzenie okreÊla:
+
+Poz. 2264
+
+1) wzór wniosku o wpis do rejestru przedsi´biorców
+prowadzàcych stacj´ kontroli pojazdów;
+
+§ 3. Wzór zaÊwiadczenia potwierdzajàcego wpis
+przedsi´biorcy do rejestru przedsi´biorców prowadzàcych stacje kontroli pojazdów okreÊla za∏àcznik nr 2 do
+rozporzàdzenia.
+
+2) wzór zaÊwiadczenia potwierdzajàcego wpis przedsi´biorcy do rejestru, o którym mowa w pkt 1.
+
+§ 4. Rozporzàdzenie wchodzi w ˝ycie po up∏ywie
+14 dni od dnia og∏oszenia.
+
+§ 2. Wzór wniosku o wpis do rejestru przedsi´biorców prowadzàcych stacje kontroli pojazdów okreÊla
+za∏àcznik nr 1 do rozporzàdzenia.
+
+Minister Infrastruktury: K. Opawski
+
+Dziennik Ustaw Nr 223
+
+— 15834 —
+
+Poz. 2264
+Za∏àczniki do rozporzàdzenia Ministra Infrastruktury
+z dnia 1 paêdziernika 2004 r. (poz. 2264)
+
+Za∏àcznik nr 1
+
+WZÓR
+
+Dziennik Ustaw Nr 223
+
+— 15835 —
+
+Poz. 2264
+Za∏àcznik nr 2
+
+WZÓR
+
+Dziennik Ustaw Nr 223
+
+— 15836 —
+
+Poz. 2264

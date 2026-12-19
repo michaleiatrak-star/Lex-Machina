@@ -1,0 +1,152 @@
+ŹRÓDŁO: Dz.U. 2025 poz. 655 (ELI DU/2025/655) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2025/655/text.pdf
+SHA-256 PDF: f4714e822a5a12e3dca0303f117c09563850f0d80e1a6d1268b39b46a910b897
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2025/655; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 20 maja 2025 r.
+Poz. 655
+ROZPORZĄDZENIE
+MINISTRA SPRAWIEDLIWOŚCI
+z dnia 14 maja 2025 r.
+w sprawie określenia wzoru identyfikatora komornika sądowego
+Na podstawie art. 29 ust. 4 ustawy z dnia 22 marca 2018 r. o komornikach sądowych (Dz. U. z 2024 r. poz. 1458) zarządza się, co następuje:
+§ 1. Identyfikator komornika sądowego jest wydawany w formie:
+
+karty plastikowej, której wzór jest określony w załączniku nr 1 do rozporządzenia;
+
+dokumentu mobilnego, o którym mowa w art. 2 pkt 7 ustawy z dnia 26 maja 2023 r. o aplikacji mObywatel (Dz. U.
+z 2024 r. poz. 1275 i 1717), którego wzór wizualizacji na ekranie urządzenia mobilnego jest określony w załączniku nr 2
+do rozporządzenia.
+
+§ 2. Wzór identyfikatora, o którym mowa w § 1, stosuje się odpowiednio do asesorów komorniczych i aplikantów komorniczych.
+§ 3. Identyfikator komornika sądowego wydany na podstawie przepisów dotychczasowych zachowuje ważność do czasu
+wydania nowego identyfikatora w którejkolwiek z form, o których mowa w § 1, nie dłużej jednak niż do dnia 31 grudnia
+2025 r.
+§ 4. Traci moc rozporządzenie Ministra Sprawiedliwości z dnia 30 listopada 2018 r. w sprawie określenia wzoru identyfikatora komornika sądowego (Dz. U. poz. 2336).
+§ 5. Rozporządzenie wchodzi w życie po upływie 3 miesięcy od dnia ogłoszenia.
+Minister Sprawiedliwości: A. Bodnar
+
+Dziennik Ustaw
+
+Poz. 655
+
+Załączniki do rozporządzenia
+Ministra Sprawiedliwości
+Załączniki do rozporządzenia Ministra Sprawiedliwości
+z dnia 14 maja 2025
+(Dz.
+poz.
+…) U. poz. 655)
+z dnia 14 maja 2025
+r. (Dz.
+Załącznik nr 1
+
+Załącznik nr 1
+WZÓR
+IDENTYFIKATORA KOMORNIKA
+KOMORNIKA SĄDOWEGO
+WZÓR
+IDENTYFIKATORA
+SĄDOWEGO
+awers
+
+rewers
+
+Op i s w zo ru id en ty f ik a to r a :
+1) format dokumentu: dwustronna karta w formacie ID-1;
+2) podłoże: tworzywo sztuczne – poliwęglan;
+3) awers:
+a) napisy w kolorze czarnym naniesione techniką grawerowania laserowego:
+– „KRAJOWA RADA KOMORNICZA W WARSZAWIE”,
+– „RZECZPOSPOLITA POLSKA”,
+– „Pełniona funkcja”,
+– „Nazwisko”,
+– „Imię (imiona)”,
+– „przy Sądzie Rejonowym”,
+– „Kancelaria Komornicza nr”,
+– „nr”,
+b) z lewej strony pole do umieszczenia zdjęcia posiadacza identyfikatora, które:
+– nanosi się techniką grawerowania laserowego,
+– jest zgodne z wymogami dla fotografii dołączanej do wniosku o wydanie dowodu osobistego, które są
+określone w ustawie z dnia 6 sierpnia 2010 r. o dowodach osobistych (Dz. U. z 2022 r. poz. 671, z późn. zm.),
+– zajmuje 70–80 % pola zdjęciowego.
+
+Dziennik Ustaw
+
+Poz. 655
+
+Szc zeg ó ło wy o p is zab ez p iecz eń p r z ed fa ł szer s tw em :
+1) awers:
+a) tło reliefowe z wielokrotnie powtórzonymi literami „KRK”, wykonane techniką druku irysowego,
+b) mikrodruki pozytywowe w tle giloszowym o zmiennej wysokości znaków, zawierające wielokrotnie
+powtórzony tekst „KRAJOWA RADA KOMORNICZA”,
+c) mikrodruki pozytywowe w tle giloszowym, zawierające wielokrotnie powtórzone litery „KRK”,
+d) mikrodruki pozytywowe w polu zdjęcia, zawierające wielokrotnie powtórzony tekst „KRAJOWA RADA
+KOMORNICZA”,
+e) mikrodruk pozytywowo-negatywowy w formie linii, zawierający wielokrotnie powtórzony tekst „KRAJOWA
+RADA KOMORNICZA”,
+f) dwukolorowe tło giloszowe wykonane techniką druku irysowego,
+g) element graficzny wykonany farbą optycznie zmienną,
+h) numeracja blankietu naniesiona techniką grawerowania laserowego,
+i) element graficzny wykonany farbą aktywną w promieniowaniu ultrafioletowym;
+2) rewers:
+a) tło reliefowe z wielokrotnie powtórzonymi literami „KRK”, wykonane techniką druku irysowego,
+b) mikrodruki pozytywowe w tle giloszowym o zmiennej wysokości znaków, zawierające wielokrotnie
+powtórzony tekst „KRAJOWA RADA KOMORNICZA”,
+c) mikrodruki pozytywowe w tle giloszowym, zawierające wielokrotnie powtórzone litery „KRK”,
+d) dwukolorowe tło giloszowe wykonane techniką druku irysowego, zawierające wielokrotnie powtórzony tekst
+„KRAJOWA RADA KOMORNICZA”,
+e) element graficzny wykonany farbą aktywną w promieniowaniu ultrafioletowym.
+
+Dziennik Ustaw
+
+Poz. 655
+Załącznik nr 2
+Załącznik
+nr 2
+
+WZÓR
+WIZUALIZACJI
+MOBILNEGO
+IDENTYFIKATORA
+WZÓR
+WIZUALIZACJINA
+NAEKRANIE
+EKRANIE URZĄDZENIA
+URZĄDZENIA MOBILNEGO
+IDENTYFIKATORA
+KOMORNIKA
+SĄDOWEGOWYDAWANEGO
+WYDAWANEGO W FORMIE
+MOBILNEGO
+KOMORNIKA
+SĄDOWEGO
+FORMIEDOKUMENTU
+DOKUMENTU
+MOBILNEGO
+
+Wizu al iza cj a id en ty f ik a t o r a n a ek r an ie u rz ąd zen i a m o b iln eg o z aw iera n a s tęp u j ące e lem en ty :
+1) napisy:
+a) w kolorze czarnym – „Krajowa Rada Komornicza w Warszawie”,
+b) w kolorze białym:
+– „Imię (imiona)”,
+– „Nazwisko”,
+
+Dziennik Ustaw
+
+Poz. 655
+
+– „Pełniona funkcja”,
+– „Numer identyfikatora”,
+– „przy Sądzie Rejonowym”,
+– „Kancelaria Komornicza nr”;
+2) w lewym górnym rogu miejsce na zdjęcie posiadacza identyfikatora zgodne z wymogami dla fotografii dołączanej
+do wniosku o wydanie dowodu osobistego, które są określone w ustawie z dnia 6 sierpnia 2010 r. o dowodach
+osobistych (Dz. U. z 2022 r. poz. 671, z późn. zm.).
+Szc zeg ó ło wy o p is zab ez p iecz eń p r z ed fa ł szer s tw em :
+1) element dynamiczny (animowana flaga) – ruchomy element graficzny prezentujący biało-czerwoną flagę;
+2) hologram – element graficzny o zmiennej kolorystyce, uzależnionej od kąta pochylenia urządzenia mobilnego,
+w kształcie odpowiadającym godłu Rzeczypospolitej Polskiej wraz z napisem „Rzeczpospolita Polska”.

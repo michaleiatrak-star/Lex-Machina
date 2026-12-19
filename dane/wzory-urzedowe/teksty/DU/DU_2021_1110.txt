@@ -1,0 +1,845 @@
+ŹRÓDŁO: Dz.U. 2021 poz. 1110 (ELI DU/2021/1110) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2021/1110/text.pdf
+SHA-256 PDF: e6fab364e8bfa6f9d533d1b45c66e72132580bdfaedd036f2accda59364b0cc2
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2021/1110; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 22 czerwca 2021 r.
+Poz. 1110
+ROZPORZĄDZENIE
+MINISTRA FINANSÓW, FUNDUSZY I POLITYKI REGIONALNEJ 1)
+z dnia 9 czerwca 2021 r.
+w sprawie wzoru deklaracji uproszczonej w sprawie podatku akcyzowego od samochodów osobowych
+Na podstawie art. 106 ust. 4 pkt 2 ustawy z dnia 6 grudnia 2008 r. o podatku akcyzowym (Dz. U. z 2020 r. poz. 722,
+z późn. zm.2)) zarządza się, co następuje:
+§ 1. Określa się wzór deklaracji uproszczonej w sprawie podatku akcyzowego od samochodów osobowych (AKC-US),
+stanowiący załącznik do rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie z dniem 1 lipca 2021 r.3)
+Minister Finansów, Funduszy i Polityki Regionalnej: wz. S. Skuza
+
+Minister Finansów, Funduszy i Polityki Regionalnej kieruje działem administracji rządowej – finanse publiczne, na podstawie § 1
+ust. 2 pkt 2 rozporządzenia Prezesa Rady Ministrów z dnia 6 października 2020 r. w sprawie szczegółowego zakresu działania Ministra
+Finansów, Funduszy i Polityki Regionalnej (Dz. U. poz. 1719).
+Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2020 r. poz. 1747, 2320 i 2419 oraz z 2021 r. poz. 72,
+255, 694, 802 i 1093.
+Zakres spraw uregulowany w niniejszym rozporządzeniu był poprzednio uregulowany rozporządzeniem Ministra Finansów z dnia
+24 stycznia 2018 r. w sprawie wzorów deklaracji uproszczonej dla podatku akcyzowego od nabycia wewnątrzwspólnotowego
+(Dz. U. poz. 267 oraz z 2019 r. poz. 2320), które traci moc z dniem wejścia w życie niniejszego rozporządzenia zgodnie z art. 35
+ust. 1 ustawy z dnia 30 marca 2021 r. o zmianie ustawy o podatku akcyzowym oraz niektórych innych ustaw (Dz. U. poz. 694).
+
+Dziennik Ustaw
+
+Poz. 1110
+Załącznik do rozporządzenia Ministra Finansów, Funduszy
+i Polityki Regionalnej z dnia 9 czerwca 2021 r. (poz. 1110)
+
+Załącznik do rozporządzenia Ministra Finansów, Funduszy i Polityki Regionalnej z dnia 9 czerwca 2021 r. (poz. …)
+Załącznik do rozporządzenia Ministra Finansów, Funduszy i Polityki Regionalnej z dnia 9 czerwca 2021 r. (poz. …)
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY.
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY.
+Składanie w postaci elektronicznej: www.puesc.gov.pl
+Składanie w postaci elektronicznej: www.puesc.gov.pl
+(niepotrzebne skreślić)
+1. Identyfikator
+Identyfikator podatkowy
+podatkowy NIP
+NIP // numer
+numer PESEL
+PESEL(niepotrzebne skreślić) podatnika
+podatnika1)
+
+AKC-US
+AKC-US
+
+2. Nr
+Nr dokumentu
+dokumentu
+
+3. Status
+Status
+
+DEKLARACJA
+DEKLARACJA UPROSZCZONA
+UPROSZCZONA W
+W SPRAWIE
+SPRAWIE
+PODATKU
+AKCYZOWEGO
+SAMOCHODÓW
+PODATKU AKCYZOWEGO OD SAMOCHODÓW OSOBOWYCH
+OSOBOWYCH
+
+4. Numer
+Numer formularza
+formularza
+
+Podstawa
+Podstawa prawna:
+prawna:
+Termin
+Termin składania:
+składania:
+
+Art.
+Art. 106
+106 ust.
+ust. 2,
+2, ust.
+ust. 3b
+3b pkt
+pkt 1
+1 ii ust.
+ust. 3c
+3c pkt
+pkt 1
+1 ustawy
+ustawy zz dnia
+dnia 6
+6 grudnia
+grudnia 2008
+2008 r.
+r. o
+o podatku
+podatku akcyzowym
+akcyzowym (Dz.
+(Dz. U.
+U. zz 2020
+2020 r.
+r. poz.
+poz. 722,
+722, zz późn.
+późn.
+zm.),
+zwanej dalej
+dalej „ustawą”.
+„ustawą”.
+zm.), zwanej
+
+do 14
+14 dni,
+dni, licząc
+licząc od
+od dnia
+dnia powstania
+powstania obowiązku
+obowiązku podatkowego,
+podatkowego, ale
+ale nie
+nie później
+później niż
+niż w
+w dniu
+dniu rejestracji
+rejestracji samochodu
+samochodu osobowego
+osobowego na
+terytorium
+terytorium kraju
+kraju zgodnie
+zgodnie zz przepisami
+przepisami o
+o ruchu
+ruchu drogowym
+drogowym –
+w przypadkach,
+przypadkach, o
+o których
+których mowa
+mowa w
+w art.
+art. 100
+100 ust.
+ust. 1
+1 pkt
+pkt 2
+2 oraz
+oraz art.
+art. 100
+ust.
+ustawy;
+ust. 1a pkt 2 ustawy;
+do 14
+14 dni,
+dni, licząc
+licząc od
+od dnia
+dnia powstania
+powstania obowiązku
+obowiązku podatkowego,
+podatkowego, ale
+ale nie
+nie później
+później niż
+niż w
+w dniu
+dniu złożenia
+złożenia zawiadomienia
+zawiadomienia zgodnie
+zgodnie
+zz przepisami
+przepisami o
+o ruchu
+ruchu drogowym
+drogowym o
+o dokonaniu
+dokonaniu w
+w pojeździe
+pojeździe samochodowym,
+samochodowym, innym
+innym niż
+niż samochód
+samochód osobowy,
+osobowy, zarejestrowanym
+zarejestrowanym na
+terytorium
+kraju,
+zmian
+konstrukcyjnych
+zmieniających
+rodzaj
+tego
+pojazdu
+samochód
+osobowy
+dniu
+sprzedaży
+tego
+terytorium kraju, zmian konstrukcyjnych zmieniających rodzaj tego pojazdu na samochód osobowy lub w dniu sprzedaży tego
+samochodu
+osobowego,
+jeżeli
+jego
+sprzedaż
+odbyła
+przed
+dniem
+złożenia
+tego
+zawiadomienia
+przypadku,
+którym
+samochodu osobowego, jeżeli jego sprzedaż odbyła się przed dniem złożenia tego zawiadomienia – w przypadku, o którym
+mowa
+ustawy.
+mowa w
+w art.
+art. 100
+100 ust.
+ust. 1a
+1a pkt
+pkt 1
+1 ustawy.
+
+Miejsce
+Miejsce składania:
+składania:
+
+Urząd
+Urząd skarbowy,
+skarbowy, przy
+przy pomocy
+pomocy którego
+którego wykonuje
+wykonuje swoje
+swoje zadania
+zadania naczelnik
+naczelnik urzędu
+urzędu skarbowego
+skarbowego właściwy
+właściwy ze
+ze względu
+względu na
+na miejsce
+miejsce
+wykonywania
+wykonywania czynności
+czynności lub
+lub wystąpienia
+wystąpienia stanów
+stanów faktycznych
+faktycznych podlegających
+podlegających opodatkowaniu
+opodatkowaniu podatkiem
+podatkiem akcyzowym;
+akcyzowym; jeżeli
+jeżeli czynności
+czynności
+podlegające
+opodatkowaniu
+wykonywane
+stany
+faktyczne
+podlegające
+opodatkowaniu
+występują
+obszarze
+właściwości
+podlegające opodatkowaniu są wykonywane lub stany faktyczne podlegające opodatkowaniu występują na obszarze właściwości
+miejscowej dwóch
+dwóch lub
+lub więcej
+więcej naczelników
+naczelników urzędów
+urzędów skarbowych
+skarbowych –
+miejscowej
+– zgodnie
+zgodnie zz art.
+art. 14
+14 ust.
+ust. 4–4f
+4–4f ustawy;
+ustawy; jeżeli
+jeżeli właściwym
+właściwym organem
+organem
+podatkowym jest
+jest Naczelnik
+Naczelnik Trzeciego
+Trzeciego Urzędu
+Urzędu Skarbowego
+Skarbowego Warszawa-Śródmieście
+Warszawa-Śródmieście w
+podatkowym
+w Warszawie,
+Warszawie, to
+to miejscem
+miejscem składania
+składania jest
+jest Trzeci
+Trzeci
+Urząd
+Skarbowy
+Warszawa-Śródmieście
+Warszawie.
+Urząd Skarbowy Warszawa-Śródmieście w Warszawie.
+
+A. WŁAŚCIWY
+WŁAŚCIWY ORGAN
+ORGAN II CEL
+CEL SKŁADANIA
+SKŁADANIA DEKLARACJI
+DEKLARACJI
+5. Naczelnik
+Naczelnik urzędu
+urzędu skarbowego
+skarbowego
+6. Cel
+Cel złożenia
+złożenia formularza
+formularza (zaznaczyć
+(zaznaczyć właściwy
+właściwy kwadrat):
+kwadrat):
+
+❑ 1.
+1. złożenie
+złożenie deklaracji
+deklaracji
+
+2. korekta
+korekta deklaracji
+deklaracji3)
+❑ 2.
+
+7. Określenie
+Określenie przedmiotu
+przedmiotu opodatkowania
+opodatkowania (zaznaczyć
+(zaznaczyć właściwy
+właściwy kwadrat):
+kwadrat):
+W jednej
+jednej deklaracji
+deklaracji może
+może zostać
+zostać wskazany
+wskazany tylko
+tylko jeden
+jeden rodzaj
+rodzaj przedmiotu
+przedmiotu opodatkowania.
+opodatkowania.
+
+1. nabycie
+nabycie wewnątrzwspólnotowe
+wewnątrzwspólnotowe samochodu
+samochodu osobowego,
+osobowego, o
+o którym
+którym mowa
+mowa w
+w art.
+art. 100
+100 ust.
+ust. 1
+1 pkt
+pkt 2
+2 ustawy
+ustawy
+
+2. zmiana
+zmiana konstrukcyjna
+konstrukcyjna zmieniająca
+zmieniająca rodzaj
+rodzaj pojazdu
+pojazdu na
+na samochód
+samochód osobowy,
+osobowy, o
+o której
+której mowa
+mowa w
+w art.
+art. 100
+100 ust.
+ust. 1a
+1a pkt
+pkt 1
+1 ustawy
+ustawy
+
+3. nabycie
+nabycie lub
+lub posiadanie
+posiadanie samochodu
+samochodu osobowego,
+osobowego, o
+o których
+których mowa
+mowa w
+w art.
+art. 100
+100 ust.
+ust. 1a
+1a pkt
+pkt 2
+2 ustawy
+ustawy
+
+B. DANE
+DANE PODATNIKA
+PODATNIKA
+B.1.
+B.1. DANE
+DANE IDENTYFIKACYJNE
+IDENTYFIKACYJNE PODATNIKA
+PODATNIKA
+8. Rodzaj
+Rodzaj podatnika
+podatnika (zaznaczyć
+(zaznaczyć właściwy
+właściwy kwadrat):
+kwadrat):
+
+❑ 1.
+1. podatnik
+podatnik niebędący
+niebędący osobą
+osobą fizyczną
+fizyczną
+
+❑ 2.
+2. osoba
+osoba fizyczna
+fizyczna
+
+9. Nazwa
+Nazwa pełna
+pełna // Nazwisko,
+Nazwisko, pierwsze
+pierwsze imię
+imię
+
+(zaznaczyć właściwy
+10. Status
+Status podatnika
+podatnika (zaznaczyć
+właściwy kwadrat):
+kwadrat):
+W jednej
+jednej deklaracji
+deklaracji może
+może zostać
+zostać wskazany
+wskazany tylko
+tylko jeden
+jeden status
+status podatnika.
+podatnika. Wskazany
+Wskazany status
+status odnosi
+odnosi się
+się do
+do wszystkich
+wszystkich wykazanych
+wykazanych samochodów
+samochodów
+osobowych.
+osobowych.
+
+1. współwłaściciel
+współwłaściciel (W
+(W przypadku
+przypadku gdy
+gdy samochody
+samochody osobowe
+osobowe są
+są przedmiotem
+przedmiotem współwłasności
+współwłasności dwóch
+dwóch lub
+lub więcej
+więcej podatników,
+podatników, składa
+składa się
+się jedną
+jedną
+deklarację.
+deklarację. Deklaracja
+Deklaracja obejmuje
+obejmuje całkowity
+całkowity podatek
+podatek akcyzowy
+akcyzowy do
+do zapłaty
+zapłaty zgodnie
+zgodnie z
+z art.
+art. 106
+106 ust.
+ust. 3f
+3f ustawy.)
+ustawy.)
+2. podmiot,
+podmiot, o
+o którym
+którym mowa
+mowa w
+w art.
+art. 109
+109 ust.
+ust. 3a
+3a ustawy
+ustawy
+
+inny (np.
+(np. osoba
+osoba fizyczna
+fizyczna będąca
+będąca jedynym
+jedynym właścicielem)
+właścicielem)
+3. inny
+
+AKC-US
+AKC-US(1)
+
+Dziennik Ustaw
+
+Poz. 1110
+
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY.
+
+Składanie w postaci elektronicznej: www.puesc.gov.pl
+
+B.2. ADRES SIEDZIBY4) / ADRES ZAMIESZKANIA5) PODATNIKA
+11. Kraj
+
+12. Województwo
+
+13. Powiat
+
+14. Gmina
+16. Nr domu
+
+15. Ulica
+17. Nr lokalu
+
+18. Miejscowość
+
+19. Kod pocztowy
+
+B.3. DANE POZOSTAŁYCH PODATNIKÓW BĘDĄCYCH WSPÓŁWŁAŚCICIELAMI6)
+20. Liczba pozostałych podatników będących współwłaścicielami (poza podatnikiem, o którym mowa w części B.1)
+
+B.3.1. DANE PODATNIKA BĘDĄCEGO WSPÓŁWŁAŚCICIELEM (1)
+21. Nazwa pełna4) / Nazwisko, pierwsze imię5)
+
+23. Kraj
+
+24. Województwo
+
+25. Powiat
+
+26. Gmina
+28. Nr domu
+
+22. Identyfikator podatkowy NIP / numer
+(niepotrzebne skreślić)
+PESEL
+podatnika
+
+27. Ulica
+29. Nr lokalu
+
+30. Miejscowość
+
+31. Kod pocztowy
+
+B.3.2. DANE PODATNIKA BĘDĄCEGO WSPÓŁWŁAŚCICIELEM (2)
+21. Nazwa pełna4) / Nazwisko, pierwsze imię5)
+
+23. Kraj
+
+24. Województwo
+
+25. Powiat
+
+26. Gmina
+28. Nr domu
+
+22. Identyfikator podatkowy NIP / numer
+PESEL(niepotrzebne skreślić) podatnika1)
+
+27. Ulica
+29. Nr lokalu
+
+30. Miejscowość
+
+31. Kod pocztowy
+
+B.3.3. DANE PODATNIKA BĘDĄCEGO WSPÓŁWŁAŚCICIELEM (3)
+
+21. Nazwa pełna / Nazwisko, pierwsze imię
+
+23. Kraj
+
+24. Województwo
+
+26. Gmina
+28. Nr domu
+
+22. Identyfikator podatkowy NIP / numer
+PESEL(niepotrzebne skreślić) podatnika1)
+
+25. Powiat
+27. Ulica
+
+29. Nr lokalu
+
+30. Miejscowość
+
+31. Kod pocztowy
+
+C. WYSOKOŚĆ PODATKU AKCYZOWEGO
+Podatek akcyzowy z poz. 53
+
+Zwolnienia i obniżenia
+
+Podatek akcyzowy do zapłaty
+Kwota z poz. 32 pomniejszona o kwotę z poz. 33. Jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+
+AKC-US(1)
+
+Dziennik Ustaw
+
+Poz. 1110
+
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY.
+
+Składanie w postaci elektronicznej: www.puesc.gov.pl
+
+D. OBLICZENIE WYSOKOŚCI PODATKU OD SAMOCHODÓW OSOBOWYCH
+D.1. PODATEK AKCYZOWY OD SAMOCHODU OSOBOWEGO (1)
+Dane pojazdu
+35. Stan:
+nowy / używany
+
+36. Marka:
+
+37. Model:
+
+(niepotrzebne skreślić)
+
+38. Rok produkcji:
+
+(niepotrzebne skreślić)
+
+39. Numer VIN / nadwozia / podwozia / ramy
+
+41. Pojemność silnika8) w cm3:
+
+40. Moc silnika w kW:
+
+42. Przebieg w km9):
+
+43. Rodzaj skrzyni biegów:
+manualna / automatyczna (niepotrzebne skreślić)
+
+44. Sposób napędu (w przypadku wielu sposobów napędu zaznaczyć wszystkie sposoby napędu, np. benzyna i gaz do napędu):
+
+hybrydowy typu plug-in
+
+/ hybrydowy inny niż typu plug-in
+
+/ olej napędowy / benzyna / energia elektryczna / gaz do napędu / wodór / inny
+
+(niepotrzebne skreślić)
+
+45. Stan techniczny:
+nieuszkodzony / uszkodzony z opinią rzeczoznawcy12) / uszkodzony bez opinii rzeczoznawcy12) (niepotrzebne skreślić)
+46. Rodzaj nadwozia:
+kombi / sedan / hatchback 3 drzwi / hatchback 5 drzwi / inny ……......................………………………………..…………….……… (wskazać jaki) (niepotrzebne skreślić)
+47. Dowód własności:
+umowa sprzedaży / faktura o numerze …………………………………..………………....…………………………...……………...……..……. / inny (niepotrzebne skreślić)
+48. Tytuł zwolnienia (pole wypełnia się wyłącznie w przypadku samochodu osobowego zwolnionego z podatku akcyzowego):
+
+mienie przesiedlenia / samochód elektryczny lub napędzany wodorem / samochód specjalistyczny / samochód hybrydowy typu plug-in
+przywożony z terytorium UE nabyty w drodze powrotnej z terytorium państwa trzeciego15) / pozostałe16) (niepotrzebne skreślić)
+Data powstania obowiązku podatkowego
+(dzień – miesiąc – rok)
+
+Podstawa opodatkowania
+
+Stawka
+podatku
+
+/ samochód
+
+Podatek akcyzowy
+(iloczyn podstawy opodatkowania i stawki podatku)
+
+D.2. PODATEK AKCYZOWY OD SAMOCHODU OSOBOWEGO (2)
+Dane pojazdu
+35. Stan:
+
+36. Marka:
+
+nowy / używany (niepotrzebne skreślić)
+38. Rok produkcji:
+
+39. Numer VIN / nadwozia / podwozia / ramy
+
+41. Pojemność silnika8) w cm3:
+
+37. Model:
+
+(niepotrzebne skreślić)
+
+40. Moc silnika w kW:
+
+42. Przebieg w km9):
+
+43. Rodzaj skrzyni biegów:
+manualna / automatyczna (niepotrzebne skreślić)
+
+44. Sposób napędu (w przypadku wielu sposobów napędu zaznaczyć wszystkie sposoby napędu, np. benzyna i gaz do napędu):
+hybrydowy typu plug-in10) / hybrydowy inny niż typu plug-in11) / olej napędowy / benzyna / energia elektryczna / gaz do napędu / wodór / inny (niepotrzebne skreślić)
+45. Stan techniczny:
+nieuszkodzony / uszkodzony z opinią rzeczoznawcy12) / uszkodzony bez opinii rzeczoznawcy12) (niepotrzebne skreślić)
+46. Rodzaj nadwozia:
+kombi / sedan / hatchback 3 drzwi / hatchback 5 drzwi / inny …….………..……………….…………………...……………..….……… (wskazać jaki)
+
+(niepotrzebne skreślić)
+
+47. Dowód własności:
+umowa sprzedaży / faktura o numerze …………………………………..………………………….…………………………………..……..……… / inny (niepotrzebne skreślić)
+48. Tytuł zwolnienia (pole wypełnia się wyłącznie w przypadku samochodu osobowego zwolnionego z podatku akcyzowego):
+mienie przesiedlenia / samochód elektryczny lub napędzany wodorem13) / samochód specjalistyczny / samochód hybrydowy typu plug-in14) / samochód
+przywożony z terytorium UE nabyty w drodze powrotnej z terytorium państwa trzeciego15) / pozostałe16) (niepotrzebne skreślić)
+Data powstania obowiązku podatkowego
+(dzień – miesiąc – rok)
+
+Podstawa opodatkowania
+
+Stawka
+podatku
+
+Podatek akcyzowy
+(iloczyn podstawy opodatkowania i stawki podatku)
+
+Razem podatek akcyzowy (suma wszystkich pól 52):
+
+AKC-US(1)
+
+Dziennik Ustaw
+
+Poz. 1110
+
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY.
+
+Składanie w postaci elektronicznej: www.puesc.gov.pl
+
+E. OŚWIADCZENIE O ODPOWIEDZIALNOŚCI KARNEJ18)
+54. Oświadczenie
+
+Świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia oświadczam, że zostałem upoważniony przez pozostałych
+współwłaścicieli do złożenia tej deklaracji.
+
+F. PODPIS PODATNIKA LUB OSOBY REPREZENTUJĄCEJ PODATNIKA
+55. Imię
+
+56. Nazwisko
+(niepotrzebne skreślić)
+
+57. Identyfikator podatkowy NIP / numer PESEL
+
+osoby reprezentującej podatnika
+
+58. Data wypełnienia (dzień – miesiąc – rok)
+
+59. Podpis podatnika lub osoby reprezentującej podatnika
+
+60. Numer telefonu lub adres e-mail podatnika lub osoby reprezentującej podatnika
+
+G. ADNOTACJE URZĘDU SKARBOWEGO19)
+61. Uwagi urzędu skarbowego
+
+62. Identyfikator przyjmującego formularz
+
+63. Podpis przyjmującego formularz
+
+Objaśnienia
+
+Numer PESEL należy podać w przypadku osób fizycznych objętych rejestrem PESEL nieprowadzących działalności gospodarczej lub
+niebędących zarejestrowanymi podatnikami podatku od towarów i usług.
+W przypadku gdy deklaracja jest składana w postaci papierowej, a samochody osobowe w niej wykazane są przedmiotem
+współwłasności więcej niż czterech współwłaścicieli, należy wypełnić kolejny formularz deklaracji AKC-US i wskazać jego numer w ogólnej
+liczbie składanych formularzy. W takim przypadku części C i D wypełnia się tylko w formularzu nr 1. W przypadku deklaracji składanych za
+pomocą środków komunikacji elektronicznej wszystkich współwłaścicieli wskazuje się w jednym formularzu.
+Zgodnie z art. 81 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2020 r. poz. 1325, z późn. zm.).
+Dotyczy podatników niebędących osobami fizycznymi.
+Dotyczy podatników będących osobami fizycznymi.
+Część należy wypełnić w przypadku zaznaczenia kwadratu nr 1 w poz. 10 (po zapoznaniu się z objaśnieniem nr 2).
+Podstawy opodatkowania (wyrażone kwotowo) i kwoty podatków zaokrągla się do pełnych złotych w ten sposób, że końcówki kwot
+wynoszące mniej niż 50 groszy pomija się, a końcówki kwot wynoszące 50 i więcej groszy podwyższa się do pełnych złotych – zgodnie
+z art. 63 § 1 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa.
+W przypadku gdy ten parametr nie ma zastosowania, należy wpisać 0.
+Przebieg pojazdu zaokrągla się z dokładnością do 1000 km w ten sposób, że ostatnie trzy cyfry wynoszące 500 i więcej kilometrów
+zaokrągla się w górę do pełnego tysiąca, zaś ostatnie trzy cyfry wynoszące poniżej 500 kilometrów zaokrągla się w dół do pełnego
+tysiąca.
+Dotyczy samochodów osobowych o napędzie spalinowo-elektrycznym, w którym energia elektryczna jest akumulowana przez podłączenie
+do zewnętrznego źródła zasilania.
+Dotyczy samochodów osobowych o napędzie spalinowo-elektrycznym, w którym energia elektryczna jest akumulowana w inny sposób niż
+przez podłączenie do zewnętrznego źródła zasilania.
+Zgodnie z przepisami ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym (Dz. U. z 2021 r. poz. 450, z późn. zm.).
+Zwolnienie dla samochodów osobowych stanowiących pojazd elektryczny i pojazd napędzany wodorem, zgodnie z art. 109a ustawy.
+Zwolnienie dla samochodów osobowych stanowiących pojazd hybrydowy o pojemności silnika spalinowego nie większej niż 2000 centymetrów
+sześciennych, zgodnie z art. 163a ustawy.
+Zwolnienie dla samochodów osobowych, o którym mowa w art. 112 ust. 3 ustawy.
+Np. zwolnienie dla samochodów osobowych, o którym mowa w art. 110 ust. 4 ustawy.
+Datę powstania obowiązku podatkowego określa się odpowiednio na podstawie art. 101 ust. 2 i 4a ustawy.
+Oświadczenie dotyczy przypadku, gdy zaznaczono kwadrat nr 1 w poz. 10.
+Część nie jest wypełniana w przypadku otrzymania przez urząd skarbowy dokumentu w postaci elektronicznej.
+Pouczenia
+
+W przypadku niewpłacenia w obowiązującym terminie podatku z poz. 34 lub wpłacenia go w niepełnej wysokości niniejsza deklaracja stanowi
+podstawę do wystawienia tytułu wykonawczego zgodnie z przepisami ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym
+w administracji (Dz. U. z 2020 r. poz. 1427, z późn. zm.).
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie podatku na uszczuplenie grozi odpowiedzialność przewidziana w Kodeksie
+karnym skarbowym.
+
+AKC-US(1)

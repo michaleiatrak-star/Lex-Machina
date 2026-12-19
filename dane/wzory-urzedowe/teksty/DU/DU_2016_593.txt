@@ -1,0 +1,257 @@
+ŹRÓDŁO: Dz.U. 2016 poz. 593 (ELI DU/2016/593) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2016/593/text.pdf
+SHA-256 PDF: 8fe0a8b6f01f5bdb9a4a3b1d32f764fbc1d58ea774f108924b846e8cc629e54e
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2016/593; wzory_urzedowe.py sprawdz --online)
+
+Marek Głuch
+
+DZIENNIK USTAW
+
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 28 kwietnia 2016 r.
+Poz. 593
+
+ROZPORZĄDZENIE
+MINISTRA ROLNICTWA I ROZWOJU WSI 1)
+
+z dnia 18 kwietnia 2016 r.
+
+w sprawie sposobu rozliczania przez zakłady ubezpieczeń dotacji, wzoru dokumentu, na którym dokonuje się jej
+rozliczenia, oraz trybu składania i wzoru sprawozdania
+Na podstawie art. 10b ust. 5 ustawy z dnia 7 lipca 2005 r. o ubezpieczeniach upraw rolnych i zwierząt gospodarskich (Dz. U. z 2015 r. poz. 577, 892 i 1844) zarządza się, co następuje:
+§ 1. Rozporządzenie określa:
+
+sposób rozliczania przez zakłady ubezpieczeń dotacji celowej na pokrycie części odszkodowań wypłaconych producentom rolnym z tytułu szkód spowodowanych przez suszę, zwanej dalej „dotacją”, oraz wzór dokumentu, na którym
+dokonuje się jej rozliczenia;
+
+tryb składania i wzór sprawozdania rzeczowo-finansowego z realizacji wypłat producentom rolnym odszkodowań
+z tytułu szkód spowodowanych przez suszę.
+
+§ 2. Zakład ubezpieczeń przekazuje ministrowi właściwemu do spraw rolnictwa, w terminie do dnia 25 stycznia roku
+następującego po roku, w którym zakład otrzymał dotację:
+
+rozliczenie dotacji, którego wzór jest określony w załączniku nr 1 do rozporządzenia;
+sprawozdanie rzeczowo-finansowe, o którym mowa w § 1 pkt 2, którego wzór jest określony w załączniku nr 2 do
+rozporządzenia.
+
+§ 3. Zwrotu dotacji, o którym mowa w art. 11 ust. 1 ustawy z dnia 7 lipca 2005 r. o ubezpieczeniach upraw rolnych
+i zwierząt gospodarskich, zakład ubezpieczeń dokonuje na rachunek bankowy:
+
+dochodów Ministerstwa Rolnictwa i Rozwoju Wsi, jeżeli zwrot nastąpi w roku następującym po roku, w którym dotacja została przekazana.
+
+wydatków Ministerstwa Rolnictwa i Rozwoju Wsi, jeżeli zwrot nastąpi w roku, w którym dotacja została przekazana;
+
+§ 4. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.2)
+
+Minister Rolnictwa i Rozwoju Wsi: K. Jurgiel
+
+Minister Rolnictwa i Rozwoju Wsi kieruje działem administracji rządowej – rolnictwo, na podstawie § 1 ust. 2 pkt 1 rozporządzenia
+Prezesa Rady Ministrów z dnia 17 listopada 2015 r. w sprawie szczegółowego zakresu działania Ministra Rolnictwa i Rozwoju Wsi
+(Dz. U. poz. 1906).
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Rolnictwa i Rozwoju Wsi z dnia 8 lipca 2009 r. w sprawie
+sposobu rozliczania przez zakłady ubezpieczeń dotacji oraz zakresu i trybu składania sprawozdań (Dz. U. poz. 986), które na podstawie art. 2 ustawy z dnia 24 kwietnia 2015 r. o zmianie ustawy o ubezpieczeniach upraw rolnych i zwierząt gospodarskich
+(Dz. U. poz. 892) utraciło moc z dniem 11 kwietnia 2016 r.
+
+Dziennik Ustaw
+
+Poz. 593
+Załączniki do rozporządzenia Ministra Rolnictwa
+
+i Rozwoju
+z dnia 18 kwietnia
+r. (poz. 593)
+Załączniki do rozporządzenia Ministra Rolnictwa i Rozwoju Wsi
+z dnia Wsi
+18 kwietnia
+2016 r.2016
+(poz….)
+
+WZÓR
+
+WZÓR
+……………......…………….
+(nazwa zakładu ubezpieczeń,
+siedziba i adres)
+
+Załącznik
+Załącznik
+nr 1nr 1
+
+ROZLICZENIE DOTACJI CELOWEJ NA POKRYCIE CZĘŚCI
+
+ODSZKODOWAŃ WYPŁACONYCH PRODUCENTOM ROLNYM
+Z TYTUŁU SZKÓD SPOWODOWANYCH PRZEZ SUSZĘ
+
+ZA OKRES OD DNIA ……………… DO DNIA ………………….
+
+Wyszczególnienie
+
+Wartość
+
+Kwota odszkodowań z tytułu szkód spowodowanych przez suszę,
+wypłaconych producentom rolnym w okresie sprawozdawczym
+
+Kwota stanowiąca 90% sumy składek uiszczonych w danym roku
+kalendarzowym z tytułu zawarcia z producentami rolnymi umów
+ubezpieczenia upraw rolnych oraz umów ubezpieczenia obowiązkowego
+tych upraw od ryzyka wystąpienia szkód spowodowanych przez suszę
+
+Kwota dotacji otrzymana przez zakład ubezpieczeń w okresie
+sprawozdawczym
+
+Kwota dotacji wykorzystana przez zakład ubezpieczeń w okresie
+sprawozdawczym
+
+Kwota dotacji zwrócona stosownie do art. 11 ust. 1 ustawy z dnia 7 lipca
+2005 r. o ubezpieczeniach upraw rolnych i zwierząt gospodarskich
+(Dz. U. z 2015 r. poz. 577, z późn. zm.)
+
+Rozliczenie sporządził:
+
+......................................................
+(imię i nazwisko, data i podpis)
+
+................................................................
+(data i podpis głównego księgowego)
+
+.........................................................................................................................
+(data i podpis osoby/osób upoważnionej/upoważnionych
+do składania oświadczeń woli w imieniu zakładu ubezpieczeń)
+
+Dziennik Ustaw
+
+––3 2– –
+
+Poz. 593
+Załącznik nr 2
+
+Załącznik nr 2
+
+WZÓR
+……………......…………….
+(nazwa zakładu ubezpieczeń,
+siedziba i adres)
+
+WZÓR
+
+SPRAWOZDANIE RZECZOWO-FINANSOWE Z REALIZACJI WYPŁAT
+PRODUCENTOM ROLNYM ODSZKODOWAŃ Z TYTUŁU SZKÓD
+SPOWODOWANYCH PRZEZ SUSZĘ
+
+Część I. Informacje ogólne
+
+ZA OKRES OD DNIA ……………… DO DNIA ………………….
+
+Informacja o liczbie umów zawartych w okresie sprawozdawczym z producentami rolnymi od
+ryzyka wystąpienia szkód spowodowanych przez suszę oraz powierzchni upraw rolnych
+objętej ochroną ubezpieczeniową, w podziale na grupy upraw określone w art. 3 ust. 1 pkt 1
+ustawy z dnia 7 lipca 2005 r. o ubezpieczeniach upraw rolnych i zwierząt gospodarskich
+
+(Dz. U. z 2015 r. poz. 577, z późn. zm.) i w podziale na województwa:
+
+Województwo
+
+Grupa upraw
+
+Powierzchnia
+[ha]
+
+Liczba umów
+[szt.]
+
+Informacja o wysokości szkód w uprawach rolnych spowodowanych przez suszę, wyrażonej
+kwotowo, w podziale na grupy upraw określone w art. 3 ust. 1 pkt 1 ustawy z dnia 7 lipca
+2005 r. o ubezpieczeniach upraw rolnych i zwierząt gospodarskich i w podziale na
+
+województwa:
+
+Województwo
+
+Grupa upraw
+
+Kwota w zł
+
+––34 ––
+
+Dziennik Ustaw
+
+Poz. 593
+
+suszę, w podziale na województwa:
+
+Województwo
+
+Informacja o powierzchni upraw rolnych, na których wystąpiły szkody spowodowane przez
+
+Powierzchnia upraw rolnych [ha]
+
+Informacja o liczbie producentów rolnych, którym zostały wypłacone odszkodowania,
+w tym ze środków dotacji, w podziale na województwa:
+Województwo
+
+Liczba producentów rolnych
+
+Część II. Sprawozdanie finansowe
+
+Łączna suma ubezpieczenia upraw rolnych z tytułu ryzyka wystąpienia szkód
+spowodowanych przez suszę w okresie sprawozdawczym, wyrażona kwotowo: ..............
+Kwota odszkodowań wypłaconych przez zakład ubezpieczeń producentom rolnym
+
+z tytułu szkód spowodowanych przez suszę: ......................................................................
+
+Rozliczenie dotacji otrzymanej przez zakład ubezpieczeń, w tym kwota dotacji:
+
+ustalona za okres sprawozdawczy stosownie do przepisów art. 10a ust. 2 ustawy
+
+z dnia 7 lipca 2005 r. o ubezpieczeniach upraw rolnych i zwierząt gospodarskich: ...
+......................................................................................................................................
+
+przekazana w okresie sprawozdawczym w wysokości: ..............................................
+
+zwrócona przez zakład ubezpieczeń w okresie sprawozdawczym: .............................
+
+Część III. Dodatkowe informacje
+
+Przyczyny niepełnego wykorzystania przez zakład ubezpieczeń otrzymanej dotacji: ........
+
+..............................................................................................................................................
+
+Wskazanie województw o największej i województw o najmniejszej liczbie zawartych
+
+z producentami rolnymi umów ubezpieczenia upraw rolnych od ryzyka wystąpienia
+szkód spowodowanych przez suszę:
+
+województwa o największej liczbie zawartych umów ubezpieczenia: .......................
+
+województwa o najmniejszej liczbie zawartych umów ubezpieczenia: ......................
+
+Dziennik Ustaw
+
+Poz. 593
+
+Wskazanie średniej stawki taryfowej ubezpieczenia upraw od ryzyka suszy wyrażonej
+
+– –45––
+
+kwotowo, w podziale na grupy upraw określone w art. 3 ust. 1 pkt 1 ustawy z dnia
+
+7 lipca 2005 r. o ubezpieczeniach upraw rolnych i zwierząt gospodarskich i w podziale
+na województwa:
+
+Sporządził:
+
+Województwo
+
+Średnia stawka taryfowa
+
+....................................................................
+(imię i nazwisko, data i podpis)
+
+.....................................................................................................................................................................................
+(podpis lub podpisy osób upoważnionych do składania oświadczeń woli w imieniu zakładu ubezpieczeń
+wraz z pieczątką imienną i pieczęcią nagłówkową zakładu ubezpieczeń)
+
+Poświadczenie złożenia sprawozdania
+
+Adnotacje urzędowe

@@ -1,0 +1,328 @@
+ŹRÓDŁO: Dz.U. 2023 poz. 2770 (ELI DU/2023/2770) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2023/2770/text.pdf
+SHA-256 PDF: b387c0085ca09f2c24d8c2b7f016bb170ce80cefdfb7237d03d28e3e4f46e18b
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2023/2770; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 27 grudnia 2023 r.
+Poz. 2770
+ROZPORZĄDZENIE
+MINISTRA KLIMATU I ŚRODOWISKA 1)
+z dnia 11 grudnia 2023 r.
+w sprawie wzoru sprawozdania wytwórcy energii w małej instalacji oraz sprawozdania wytwórcy biogazu
+lub biometanu
+Na podstawie art. 9 ust. 2 ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii (Dz. U. z 2023 r. poz. 1436,
+1597, 1681 i 1762) zarządza się, co następuje:
+§ 1. Wzór sprawozdania wytwórcy:
+
+energii w małej instalacji jest określony w załączniku nr 1 do rozporządzenia;
+
+biogazu lub biometanu jest określony w załączniku nr 2 do rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie z dniem 1 stycznia 2024 r.2)
+Minister Klimatu i Środowiska: A. Łukaszewska-Trzeciakowska
+
+Minister Klimatu i Środowiska kieruje działem administracji rządowej – klimat, na podstawie § 1 ust. 2 pkt 2 rozporządzenia Prezesa
+Rady Ministrów z dnia 28 listopada 2023 r. w sprawie szczegółowego zakresu działania Ministra Klimatu i Środowiska (Dz. U.
+poz. 2594).
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Klimatu i Środowiska z dnia 23 grudnia 2022 r. w sprawie
+wzoru sprawozdania półrocznego wytwórcy energii w małej instalacji (Dz. U. poz. 2809), które traci moc z dniem 1 stycznia 2024 r.
+zgodnie z art. 47 pkt 1 ustawy z dnia 17 sierpnia 2023 r. o zmianie ustawy o odnawialnych źródłach energii oraz niektórych innych
+ustaw (Dz. U. poz. 1762).
+
+Dziennik Ustaw
+
+Załączniki do rozporządzenia
+Ministra Klimatu i Środowiska
+Poz. 2770
+z dnia11 grudnia 2023 r.
+(Dz. U.Załączniki
+poz. …)
+do rozporządzenia Ministra Klimatu i Środowiska
+z dnia 11 grudnia 2023 r. (Dz. U. poz. 2770)
+
+Załącznik nr 1
+
+Załącznik nr 1
+
+WZÓR
+
+WZÓR
+
+SPRAWOZDANIE WYTWÓRCY ENERGII W MAŁEJ INSTALACJI
+Sprawozdanie wytwórcy wykonującego działalność gospodarczą w zakresie wytwarzania energii
+elektrycznej z odnawialnych źródeł energii w małej instalacji, zwanego dalej „wytwórcą energii w małej
+instalacji”, za … półrocze 20... r.1), 2)
+Numer identyfikacyjny wytwórcy w rejestrze
+wytwórców
+wykonujących
+działalność
+gospodarczą w zakresie małych instalacji, zwanym
+dalej „rejestrem wytwórców energii
+w małej instalacji”
+Numer identyfikacyjny małej instalacji w rejestrze
+wytwórców energii w małej instalacji
+Siedziba wytwórcy energii w małej instalacji
+
+Opis małej instalacji
+
+Numer identyfikacji podatkowej (NIP) wytwórcy
+energii w małej instalacji
+Lokalizacja3)
+Rodzaj4)
+Moc zainstalowana elektryczna
+z dokładnością do 0,001 [MW]
+Moc osiągalna cieplna w skojarzeniu
+z dokładnością do 0,001 [MW]5)
+Numer identyfikacyjny małej
+instalacji generowany przez
+internetową platformę aukcyjną6)
+
+1. Łączna ilość energii elektrycznej [MWh]
+wytworzonej z odnawialnych źródeł
+energii w małej instalacji, w tym
+w okresie rozruchu technologicznego7)
+
+sprzedanej sprzedawcy, o którym
+mowa w art. 40 ust. 1a ustawy
+z dnia 20 lutego 2015 r.
+o odnawialnych źródłach energii
+(Dz. U. z 2023 r. poz. 1436,
+z późn. zm.), wytworzonej
+z odnawialnych źródeł energii
+w małej instalacji i wprowadzonej
+do sieci dystrybucyjnej8)
+
+sprzedanej odbiorcom
+końcowym8)
+
+Dziennik Ustaw
+
+Poz. 2770
+
+2. Łączna ilość zużytych paliw do wytwarzania energii elektrycznej w małej instalacji oraz rodzaj tych paliw
+
+Rodzaj paliwa
+
+Zużycie surowca10)
+[m3]
+
+Miejsce i data sporządzenia sprawozdania
+
+Podpis wytwórcy energii w małej instalacji albo
+osoby uprawnionej do reprezentacji tego
+wytwórcy11)
+Imię i nazwisko
+Stanowisko lub funkcja
+
+Obj aśn ien ia:
+
+Należy wpisać okres (I albo II półrocze oraz rok), za jaki jest składane sprawozdanie.
+Dla każdej małej instalacji należy złożyć odrębne sprawozdanie.
+Należy podać lokalizację małej instalacji – województwo, powiat, gmina, miejscowość, ulica, nr działki
+i obrębu.
+Należy podać kod literowy odpowiadający danemu rodzajowi małej instalacji wykorzystującej do
+wytwarzania energii elektrycznej:
+– hydroenergię – „WO”,
+– energię wiatru – „WI”,
+– energię geotermalną – „GE”,
+– energię promieniowania słonecznego – „PV”,
+– biogaz inny niż biogaz rolniczy – „BG”,
+– biomasę – „BM”,
+– mieszanki biopłynów z innymi paliwami – „BP”.
+Jeżeli dotyczy.
+O ile został nadany.
+W rozumieniu art. 2 pkt 30 ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii.
+W przypadku braku sprzedaży należy wpisać „0”.
+Należy podać rodzaj paliwa zgodnie z kodem i nazwą paliwa:
+Biogaz ze składowisk odpadów
+Biopaliwa stałe – węgiel drzewny
+Biogaz z oczyszczalni ścieków
+Biopaliwa stałe – pelety i brykiety drzewne
+Biogaz rolniczy
+Biopaliwa stałe – uprawy energetyczne z wyłączeniem
+surowców spożywczych i paszowych
+Biogaz z procesów termicznych
+Biopaliwa stałe – uprawy energetyczne – surowce
+spożywcze i paszowe
+Biogaz pozostały
+Biopaliwa stałe – odpady z rolnictwa
+Biopaliwa stałe – drewno opałowe
+Biopaliwa stałe – odpady zwierzęce
+Biopaliwa stałe – gałęzie i wierzchołki drzew 083
+Biopaliwa stałe – frakcje organiczne stałych odpadów
+komunalnych
+Biopaliwa stałe – pniaki
+Biopaliwa stałe – biomasa odpadowa pochodząca
+z przemysłu
+Biopaliwa stałe – przemysłowe drewno 183
+Biopaliwa stałe – osady ściekowe
+okrągłe
+
+Dziennik Ustaw
+
+Biopaliwa stałe – kora
+Biopaliwa stałe – wióry, trociny, zrębki
+Biopaliwa stałe – drewno pokonsumpcyjne
+wykorzystywane
+bezpośrednio
+wytwarzania energii
+
+Poz. 2770
+Biopaliwa stałe – ług powarzelny i olej talowy surowy
+Biopaliwa ciekłe (biopłyny) do celów energetycznych
+
+W przypadku paliw stałych należy podać zużycie w tonach, w przypadku paliw ciekłych i gazowych – w m3.
+W przypadku podpisania sprawozdania przez osobę uprawnioną do reprezentacji wytwórcy energii w małej
+instalacji do sprawozdania należy dołączyć pełnomocnictwo wraz z dowodem uiszczenia opłaty skarbowej za
+jego udzielenie.
+
+Dziennik Ustaw
+
+Poz. 2770
+Załącznik nr 2
+
+Załącznik nr 2
+
+WZÓR
+
+WZÓR
+
+SPRAWOZDANIE WYTWÓRCY BIOGAZU LUB BIOMETANU
+Sprawozdanie wytwórcy wykonującego działalność gospodarczą w zakresie biogazu lub biometanu,
+zwanego dalej „wytwórcą biogazu lub biometanu”, za … półrocze 20... r.1), 2)
+Numer wytwórcy biogazu lub biometanu
+w rejestrze wytwórców wykonujących działalność
+gospodarczą w zakresie biogazu lub biometanu,
+zwanym dalej „rejestrem wytwórców biogazu”
+Numer identyfikacyjny instalacji w rejestrze
+wytwórców biogazu
+Rodzaj wykonywanej działalności gospodarczej3)
+
+wytwarzanie biogazu na potrzeby
+wytwarzania biometanu
+
+wytwarzanie biometanu z biogazu
+
+Siedziba wytwórcy biogazu lub biometanu
+Numer identyfikacji podatkowej (NIP) wytwórcy
+biogazu lub biometanu
+1. Informacje o działalności gospodarczej polegającej na wytwarzaniu biogazu na potrzeby wytwarzania
+biometanu4)
+Lokalizacja instalacji odnawialnego źródła
+energii służącej do wytwarzania biogazu na
+potrzeby wytwarzania biometanu5)
+Numer
+identyfikacyjny
+małej
+instalacji
+generowany przez internetową platformę
+aukcyjną6)
+Ilość biogazu wytworzonego na potrzeby
+wytwarzania biometanu [m3]7)
+
+w tym [m3]:
+biometanu wytworzonego
+z biogazu
+biogazu sprzedanego na
+potrzeby wytwarzania
+biometanu
+biogazu wykorzystanego
+w inny sposób
+
+2. Ilość surowców zużytych do wytworzenia biogazu na potrzeby wytwarzania biometanu oraz rodzaj tych
+surowców
+Rodzaj surowca
+
+Ilość8)
+[m3]
+
+Dziennik Ustaw
+
+Poz. 2770
+
+3. Informacje o działalności gospodarczej polegającej na wytwarzaniu biometanu z biogazu4)
+Lokalizacja instalacji
+odnawialnego źródła energii
+służącej do wytwarzania
+biometanu z biogazu5)
+Numer identyfikacyjny małej
+instalacji generowany przez
+internetową platformę
+aukcyjną6)
+Ilość biometanu
+wytworzonego z biogazu
+[m3]9)
+
+w tym ilość biometanu [m3]10)
+wprowadzonego do sieci
+gazowej
+transportowanego
+w postaci sprężonej
+lub skroplonej środkami
+transportu innymi niż
+sieci gazowe
+wykorzystanego do
+tankowania pojazdów
+silnikowych bez
+konieczności jego
+transportu
+sprzedanego w celu
+wykorzystania go do
+realizacji obowiązku,
+o którym mowa w art. 23
+ust. 1 ustawy z dnia
+25 sierpnia 2006 r.
+o biokomponentach
+i biopaliwach ciekłych
+(Dz. U. z 2022 r. poz. 403,
+z późn. zm.), wraz ze
+wskazaniem udziału
+surowców wymienionych
+w części A w załączniku
+nr 1 do tej ustawy
+zużytych do jego
+wytworzenia
+
+przy czym, do wytworzenia wskazanej
+powyżej ilości biometanu zużyto:
+rodzaj surowca
+
+zużycie
+surowca
+
+Dziennik Ustaw
+
+Poz. 2770
+
+4. Ilość surowców zużytych do wytworzenia biometanu z biogazu oraz rodzaj tych surowców
+Ilość
+
+Rodzaj surowca
+
+[m ]
+
+Miejsce i data sporządzenia sprawozdania
+
+Podpis wytwórcy biogazu lub biometanu albo osoby
+uprawnionej do reprezentacji wytwórcy11)
+Imię i nazwisko
+Stanowisko lub funkcja
+
+Obj aśn ien ia:
+
+Należy wpisać okres (I albo II półrocze oraz rok), za jaki jest składane sprawozdanie.
+Dla każdej instalacji należy złożyć odrębne sprawozdanie.
+Należy zaznaczyć znakiem X rodzaj wykonywanej działalności gospodarczej w kolumnie po prawej stronie.
+Należy wypełnić w przypadku wykonywania wskazanej działalności gospodarczej.
+Należy podać: województwo, powiat, gmina, miejscowość, ulica, nr działki i obrębu.
+O ile został nadany.
+Należy podać łączną ilość biogazu w kolumnie po prawej stronie.
+W przypadku surowców stałych należy podać ilość w tonach, w przypadku surowców ciekłych i biogazu –
+w m3.
+Należy podać łączną ilość biometanu w kolumnie po prawej stronie.
+Należy wypełnić rubryki dotyczące dokonywanych czynności, w pozostałych wpisać „0”.
+W przypadku podpisania sprawozdania przez osobę uprawnioną do reprezentacji wytwórcy biogazu lub
+biometanu do sprawozdania należy dołączyć pełnomocnictwo wraz z dowodem uiszczenia opłaty skarbowej
+za jego udzielenie.

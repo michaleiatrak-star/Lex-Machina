@@ -1,0 +1,357 @@
+ŹRÓDŁO: Dz.U. 2022 poz. 2765 (ELI DU/2022/2765) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2022/2765/text.pdf
+SHA-256 PDF: d15e9d5ca1800362ecd1cde9f89d58646627f2d336a2dc2644b817715a840c5a
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2022/2765; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 27 grudnia 2022 r.
+Poz. 2765
+ROZPORZĄDZENIE
+MINISTRA ROZWOJU I TECHNOLOGII 1)
+z dnia 21 grudnia 2022 r.
+w sprawie wzoru sprawozdania potwierdzającego wykonanie obowiązku ograniczenia emisji gazów cieplarnianych
+lub poprawy efektywności energetycznej
+Na podstawie art. 12b ust. 5 ustawy z dnia 19 lipca 2019 r. o systemie rekompensat dla sektorów i podsektorów energochłonnych (Dz. U. z 2022 r. poz. 1312, 1477 i 2088) zarządza się, co następuje:
+§ 1. Rozporządzenie określa wzór sprawozdania potwierdzającego wykonanie obowiązku ograniczenia emisji gazów
+cieplarnianych lub poprawy efektywności energetycznej, o którym mowa w art. 12a ust. 1 ustawy z dnia 19 lipca 2019 r.
+o systemie rekompensat dla sektorów i podsektorów energochłonnych.
+§ 2. Wzór sprawozdania, o którym mowa w § 1, stanowi załącznik do rozporządzenia.
+§ 3. Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia.
+Minister Rozwoju i Technologii: W. Buda
+
+Minister Rozwoju i Technologii kieruje działem administracji rządowej – gospodarka, na podstawie § 1 ust. 2 pkt 2 rozporządzenia
+Prezesa Rady Ministrów z dnia 15 kwietnia 2022 r. w sprawie szczegółowego zakresu działania Ministra Rozwoju i Technologii
+(Dz. U. poz. 838).
+
+Dziennik Ustaw
+
+WZÓR
+WZÓR
+
+Załącznik do rozporządzenia
+Ministra Rozwoju i Technologii
+Poz. 2765
+z dnia 21 grudnia 2022 r. (Dz. U.
+poz. …)
+
+Załącznik do rozporządzenia Ministra Rozwoju i Technologii
+z dnia 21 grudnia 2022 r. (Dz. U. poz. 2765)
+
+Załącznik do rozporządzenia
+Ministra Rozwoju i Technologii
+z dnia 21 grudnia 2022 r. (Dz. U.
+poz. …)
+
+SPRAWOZDANIE POTWIERDZAJĄCE WYKONANIE OBOWIĄZKU
+OGRANICZENIA EMISJI GAZÓW CIEPLARNIANYCH LUB POPRAWY
+WZÓR
+EFEKTYWNOŚCI ENERGETYCZNEJ, O KTÓRYM MOWA W ART. 12A UST. 1
+USTAWY Z DNIA 19 LIPCA 2019 R. O SYSTEMIE REKOMPENSAT
+DLA SEKTORÓW
+I PODSEKTORÓW
+ENERGOCHŁONNYCH
+SPRAWOZDANIE
+POTWIERDZAJĄCE
+WYKONANIE
+OBOWIĄZKU
+w odniesieniu
+do rekompensat
+przyznanych za rok …..
+OGRANICZENIA
+EMISJI
+GAZÓW CIEPLARNIANYCH
+LUB POPRAWY
+EFEKTYWNOŚCI ENERGETYCZNEJ, O KTÓRYM MOWA W ART. 12A UST. 1
+USTAWY Z DNIA 19 LIPCA 2019 R. O SYSTEMIE REKOMPENSAT
+Na podstawie art. 12b ust. 3 pkt 1 ustawy z dnia 19 lipca 2019 r. o systemie rekompensat
+DLA SEKTORÓW I PODSEKTORÓW ENERGOCHŁONNYCH
+dla sektorów i podsektorów energochłonnych (Dz. U. z 2022 r. poz. 1312, z późn. zm.) ja/my,
+w odniesieniu do rekompensat przyznanych za rok …..
+niżej podpisany(-na)/podpisani1):
+Na podstawie art. 12b ust. 3 pkt 1 ustawy z dnia 19 lipca 2019 r. o systemie rekompensat
+.....................................................................................................................................................,
+dla sektorów i podsektorów energochłonnych (Dz. U. z 2022 r. poz. 1312, z późn. zm.) ja/my,
+do reprezentowania przedsiębiorcy:
+będąc uprawnionym(-ną)/uprawnionymi
+niżej podpisany(-na)/podpisani :
+.....................................................................................................................................................,
+(oznaczenie przedsiębiorcy, jego siedziby lub miejsca zamieszkania, numer identyfikacji podatkowej)
+
+.....................................................................................................................................................,
+informuję(-jemy) o realizowaniu/zrealizowaniu1) obowiązku, o którym mowa w art. 12a
+będąc uprawnionym(-ną)/uprawnionymi1) do reprezentowania przedsiębiorcy:
+ust. 1 ustawy z dnia 19 lipca 2019 r. o systemie rekompensat dla sektorów i podsektorów
+.....................................................................................................................................................,
+energochłonnych, zwanej dalej „ustawą”, w następujący sposób2):
+(oznaczenie przedsiębiorcy, jego siedziby lub miejsca zamieszkania, numer identyfikacji podatkowej)
+
+informuję(-jemy) o realizowaniu/zrealizowaniu1) obowiązku, o którym mowa w art. 12a
+ust. 1 ustawy z dnia 19 lipca 2019 r. o systemie rekompensat dla sektorów i podsektorów
+energochłonnych, zwanej dalej „ustawą”, w następujący sposób2):
+
+Niepotrzebne skreślić.
+Zaznaczyć właściwe. Należy wypełnić tylko część, która dotyczy wybranego sposobu realizacji obowiązku,
+o którym mowa w art. 12a ust. 1 ustawy.
+
+Niepotrzebne skreślić.
+Zaznaczyć właściwe. Należy wypełnić tylko część, która dotyczy wybranego sposobu realizacji obowiązku,
+o którym mowa w art. 12a ust. 1 ustawy.
+
+Dziennik Ustaw
+
+Poz. 2765
+
+A. zrealizowanie przedsięwzięć służących poprawie efektywności energetycznej
+w rozumieniu art. 2 pkt 12 ustawy z dnia 20 maja 2016 r. o efektywności energetycznej
+(Dz. U. z 2021 r. poz. 2166) wskazanych w ostatnim na dzień złożenia wniosku
+o przyznanie rekompensat audycie energetycznym przedsiębiorstwa, o którym mowa
+w rozdziale 5 tej ustawy, dla których okres zwrotu nakładów nie przekracza 3 lat (art. 12a
+ust. 2 pkt 1 ustawy).
+
+Opis realizacji obowiązku:
+
+Opis
+
+planowanych
+
+realizacji/realizowanych/zrealizowanych1)
+
+przedsięwzięć
+
+(przedsięwzięcia) służących poprawie efektywności energetycznej, wskazanych w audycie
+energetycznym przedsiębiorstwa, o którym mowa w rozdziale 5 ustawy z dnia 20 maja 2016 r.
+o efektywności energetycznej:
+…………………………………………………………………………………………………
+…………………………………………………………………………………………………
+…………………………………………………………………………………………
+2. Termin planowanego rozpoczęcia/rozpoczęcia1) realizacji przedsięwzięć (przedsięwzięcia)
+służących poprawie efektywności energetycznej:
+…………………………………………………………………………………………
+3. Termin planowanego zakończenia/zakończenia1) realizacji przedsięwzięć (przedsięwzięcia)
+służących poprawie efektywności energetycznej:
+…………………………………………………………………………………………
+4. Okres zwrotu nakładów, wyrażony w latach kalendarzowych, dla zrealizowanych
+przedsięwzięć (przedsięwzięcia) służących poprawie efektywności energetycznej:
+……………………………………………………………………………………
+
+Załączniki:
+
+Audyt energetyczny przedsiębiorstwa, o którym mowa w rozdziale 5 ustawy z dnia
+20 maja 2016 r. o efektywności energetycznej, aktualny na dzień złożenia wniosku
+o przyznanie rekompensat za rok, którego dotyczy niniejsze sprawozdanie.
+
+Dziennik Ustaw
+
+Poz. 2765
+
+W przypadku gdy przedsięwzięcie służące poprawie efektywności energetycznej zostało
+zakończone
+
+̶ dokumenty potwierdzające zakończenie realizacji przedsięwzięcia
+
+służącego poprawie efektywności energetycznej wskazanego w audycie energetycznym
+przedsiębiorstwa aktualnym na dzień złożenia wniosku o przyznanie rekompensat za rok,
+którego dotyczy niniejsze sprawozdanie, w szczególności protokoły sprawdzenia
+technicznego, dopuszczenia i przyjęcia do eksploatacji odpowiednich urządzeń
+i instalacji.
+
+W przypadku gdy w audycie energetycznym przedsiębiorstwa nie został wskazany okres
+zwrotu nakładów z poszczególnych przedsięwzięć służących poprawie efektywności
+energetycznej
+
+informacja
+
+osoby
+
+uprawnionej
+
+przeprowadzania
+
+audytu
+
+energetycznego przedsiębiorstwa o tym okresie.
+
+W przypadku gdy audyt energetyczny przedsiębiorstwa przedłożony wraz ze
+sprawozdaniem za rok poprzedni jest aktualny ̶ oświadczenie przedsiębiorcy w tym
+zakresie.
+
+Dziennik Ustaw
+
+Poz. 2765
+
+ B. z audytu energetycznego przedsiębiorstwa, o którym mowa w rozdziale 5 ustawy z dnia
+20 maja 2016 r. o efektywności energetycznej, wynika, że nie ma przedsięwzięć, dla których
+okres zwrotu nakładów nie przekracza 3 lat (art. 12a ust. 4 ustawy).
+Załączniki:
+
+Audyt energetyczny przedsiębiorstwa, o którym mowa w rozdziale 5 ustawy z dnia
+20 maja 2016 r. o efektywności energetycznej, aktualny na dzień złożenia wniosku
+o przyznanie rekompensat za rok, którego dotyczy niniejsze sprawozdanie.
+
+W przypadku gdy w audycie energetycznym przedsiębiorstwa nie został wskazany okres
+zwrotu nakładów z poszczególnych przedsięwzięć służących poprawie efektywności
+energetycznej
+
+informacja
+
+osoby
+
+uprawnionej
+
+przeprowadzania
+
+audytu
+
+energetycznego przedsiębiorstwa o tym okresie.
+
+W przypadku gdy audyt energetyczny przedsiębiorstwa przedłożony wraz ze
+sprawozdaniem za rok poprzedni jest aktualny ̶ oświadczenie przedsiębiorcy w tym
+zakresie.
+
+Dziennik Ustaw
+
+Poz. 2765
+
+C. uzyskanie potwierdzenia umorzenia gwarancji pochodzenia, o którym mowa
+w art. 124a ust. 4 ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii
+(Dz. U. z 2022 r. poz. 1378, z późn. zm.), na rzecz przedsiębiorcy, dokonanego nie
+wcześniej niż w roku kalendarzowym, którego dotyczy niniejsze sprawozdanie (art. 12a
+ust. 2 pkt 2 w zw. z art. 12a ust. 5 pkt 1 ustawy)
+wytworzenie przez przedsiębiorcę energii elektrycznej z odnawialnych źródeł energii
+w rozumieniu art. 2 pkt 22 ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach
+energii w roku kalendarzowym, którego dotyczy niniejsze sprawozdanie, w instalacjach
+odnawialnego źródła energii w rozumieniu art. 2 pkt 13 tej ustawy i zużycie tej energii
+elektrycznej na własne potrzeby (art. 12a ust. 2 pkt 2 w zw. z art. 12a ust. 5 pkt 2 ustawy).
+
+Opis realizacji obowiązku:
+1. Łączny wolumen energii elektrycznej objęty obowiązkiem, o którym mowa w art. 12a ust. 1
+ustawy:
+…………… MWh.
+2. Wykaz umorzonych gwarancji pochodzenia:
+
+Numer
+gwarancji Liczba MWh
+pochodzenia
+
+Data umorzenia
+
+3. Łączny wolumen energii elektrycznej wytworzonej z odnawialnych źródeł energii i zużytej
+na własne potrzeby oraz opis sposobu wytworzenia i wyliczenia tej ilości:
+…………………………………………………………………………………………………
+…………………………………………………………………………………………………
+…………………………………………………………………………………………
+
+Dziennik Ustaw
+
+Poz. 2765
+
+4. Łączny wolumen energii elektrycznej objętej potwierdzeniem umorzenia gwarancji
+pochodzenia lub wytworzonej z odnawialnych źródeł energii elektrycznej i zużytej na własne
+potrzeby:
+…………… MWh.
+5. Inne informacje:
+…………………………………………………………………………………………………..
+Załączniki:
+
+Potwierdzenie umorzenia gwarancji pochodzenia, o którym mowa w art. 124a ust. 4
+ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii, dokonanego nie
+wcześniej niż w roku kalendarzowym, którego dotyczy niniejsze sprawozdanie.
+
+Dokumenty potwierdzające ilość energii elektrycznej wytworzonej przez przedsiębiorcę
+w instalacjach odnawialnego źródła energii w roku kalendarzowym, którego dotyczy
+niniejsze sprawozdanie, i zużycie energii elektrycznej na własne potrzeby.
+
+Dziennik Ustaw
+
+Poz. 2765
+
+D. poniesienie nakładów finansowych, w wysokości nie mniejszej niż 50% wartości
+rekompensat uzyskanych za dany rok kalendarzowy, na przedsięwzięcia mające na celu
+D. poniesienie nakładów finansowych, w wysokości nie mniejszej niż 50% wartości
+ograniczenie emisji gazów cieplarnianych w rozumieniu art. 3 pkt 4 i 5 ustawy z dnia
+rekompensat uzyskanych za dany rok kalendarzowy, na przedsięwzięcia mające na celu
+12 czerwca 2015 r. o systemie handlu uprawnieniami do emisji gazów cieplarnianych
+ograniczenie emisji gazów cieplarnianych w rozumieniu art. 3 pkt 4 i 5 ustawy z dnia
+(Dz. U. z 2022 r. poz. 1092, z późn. zm.) z instalacji w rozumieniu art. 3 pkt 7 tej ustawy,
+12 czerwca 2015 r. o systemie handlu uprawnieniami do emisji gazów cieplarnianych
+wobec której przedsiębiorca jest prowadzącym instalację w rozumieniu art. 3 pkt 16 tej
+(Dz. U. z 2022 r. poz. 1092, z późn. zm.) z instalacji w rozumieniu art. 3 pkt 7 tej ustawy,
+ustawy, poniżej mającego zastosowanie wskaźnika emisyjności, o którym mowa
+wobec której przedsiębiorca jest prowadzącym instalację
+w rozumieniu art. 3 pkt 16 tej
+w rozporządzeniu wykonawczym (UE) 2021/4473), oraz poniżej przypisanej do tego
+ustawy, poniżej mającego zastosowanie wskaźnika emisyjności, o którym mowa
+wskaźnika średniej wartości 10% najbardziej wydajnych instalacji w 2016 i 2017 r.
+w rozporządzeniu wykonawczym (UE) 2021/4473), oraz poniżej przypisanej
+do tego
+wskazanej w załączniku do rozporządzenia wykonawczego (UE) 2021/4473) (art. 12a
+wskaźnika średniej wartości 10% najbardziej wydajnych instalacji w 2016 i 2017 r.
+ust. 2 pkt 3 ustawy).
+wskazanej w załączniku do rozporządzenia wykonawczego (UE) 2021/4473) (art. 12a
+
+ust. 2 pkt 3 ustawy).
+Opis realizacji obowiązku:
+1. Opis realizowanych/zrealizowanych1) przedsięwzięć (przedsięwzięcia) mających na celu
+Opis realizacji obowiązku:
+ograniczenie emisji gazów cieplarnianych z instalacji:
+1. Opis realizowanych/zrealizowanych1) przedsięwzięć (przedsięwzięcia) mających na celu
+…………………………………………………………………………………………………
+ograniczenie
+emisji gazów cieplarnianych z instalacji:
+…………………………………………………………………………………………………
+…………………………………………………………………………………………………
+…………………………………………………………………………………………………
+…………………………………………………………………………………………………
+2. Wykaz nazw (Nazwa) instalacji wraz z przyporządkowanym niepowtarzalnym
+identyfikatorem, których(-rej) dotyczą przedsięwzięcia (przedsięwzięcie):
+2. Wykaz nazw (Nazwa) instalacji wraz z przyporządkowanym niepowtarzalnym
+…………………………………………………………………………………………………
+identyfikatorem, których(-rej) dotyczą przedsięwzięcia (przedsięwzięcie):
+…………………………………………………………………………………………………..
+…………………………………………………………………………………………………
+………………………………………………………………………………………………….
+…………………………………………………………………………………………………..
+………………………………………………………………………………………………….
+3. Wysokość nakładów finansowych poniesionych na przedsięwzięcia (przedsięwzięcie)
+mające na celu ograniczenie emisji gazów cieplarnianych z instalacji:
+3. Wysokość nakładów finansowych poniesionych na przedsięwzięcia (przedsięwzięcie)
+…………………………………………………………………………. zł.
+mające na celu ograniczenie emisji gazów cieplarnianych z instalacji:
+…………………………………………………………………………. zł.
+
+Rozporządzenie wykonawcze Komisji (UE) 2021/447 z dnia 12 marca 2021 r. określające zmienione wartości
+wskaźników emisyjności na potrzeby przydziału bezpłatnych uprawnień do emisji na lata 2021–2025 zgodnie
+z art. 10a ust. 2 dyrektywy 2003/87/WE Parlamentu Europejskiego i Rady (Dz. Urz. UE L 87 z 15.03.2021,
+Rozporządzenie
+wykonawcze Komisji (UE) 2021/447 z dnia 12 marca 2021 r. określające zmienione wartości
+str. 29).
+wskaźników emisyjności na potrzeby przydziału bezpłatnych uprawnień do emisji na lata 2021–2025 zgodnie
+z art. 10a ust. 2 dyrektywy 2003/87/WE Parlamentu Europejskiego i Rady (Dz. Urz. UE L 87 z 15.03.2021,
+str. 29).
+
+Dziennik Ustaw
+
+Poz. 2765
+
+4. Mający zastosowanie wskaźnik emisyjności, o którym mowa w rozporządzeniu
+wykonawczym (UE) 2021/4473):
+……. [tCO2e/tonę] / [tCO2e/TJ]
+5. Wskazanie faktycznego wskaźnika emisyjności określonego dla tych samych procesów
+i emisji (granice systemowe), osiągniętego/możliwego do osiągnięcia1) w wyniku realizacji
+przedsięwzięć (przedsięwzięcia):
+……..[tCO2e/tonę] / [tCO2e/TJ]
+
+Załączniki:
+
+Dokumenty potwierdzające poniesienie nakładów na realizację przedsięwzięć
+(przedsięwzięcia) mających na celu ograniczenie emisji gazów cieplarnianych z instalacji.
+
+Dokumenty potwierdzające obniżenie lub potencjał obniżenia wskaźnika emisyjności
+w wyniku realizacji przedsięwzięć (przedsięwzięcia) mających(-cego) na celu
+ograniczenie emisji gazów cieplarnianych z instalacji, wobec której przedsiębiorca jest
+prowadzącym.
+
+......................................................................
+(podpis(y) osoby (osób) uprawnionej(-nych) do reprezentowania przedsiębiorcy)

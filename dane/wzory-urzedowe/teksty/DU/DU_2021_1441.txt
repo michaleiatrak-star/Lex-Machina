@@ -1,0 +1,257 @@
+ŹRÓDŁO: Dz.U. 2021 poz. 1441 (ELI DU/2021/1441) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2021/1441/text.pdf
+SHA-256 PDF: 94e240a78cba8074774afd3533d422149810f23388402bd5383b202b2a7a1ccd
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2021/1441; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 10 sierpnia 2021 r.
+Poz. 1441
+ROZPORZĄDZENIE
+MINISTRA INFRASTRUKTURY 1)
+z dnia 28 lipca 2021 r.
+w sprawie wzoru legitymacji służbowej inspektorów Inspekcji Transportu Drogowego
+Na podstawie art. 69 ust. 4 ustawy z dnia 6 września 2001 r. o transporcie drogowym (Dz. U. z 2021 r. poz. 919 i 1005)
+zarządza się, co następuje:
+§ 1. Rozporządzenie określa wzór legitymacji służbowej inspektora Inspekcji Transportu Drogowego, zwanego dalej
+„inspektorem”, szczegółowy sposób postępowania z tą legitymacją, w tym sposób jej wydawania, używania i przechowywania, a także przypadki, w których podlega ona wymianie i zwrotowi.
+§ 2. 1. Inspektor, na okres zatrudnienia w Inspekcji Transportu Drogowego, otrzymuje legitymację służbową, zwaną
+dalej „legitymacją”.
+2. Legitymację wydaje Główny Inspektor Transportu Drogowego, zwany dalej „Głównym Inspektorem”.
+3. Legitymację wydaje się inspektorowi za pośrednictwem właściwego dla miejsca zatrudnienia wojewódzkiego
+inspektora transportu drogowego lub kierującego komórką organizacyjną Głównego Inspektoratu Transportu Drogowego
+właściwą do spraw nadzoru inspekcyjnego.
+4. Wręczenie legitymacji następuje za pokwitowaniem odbioru.
+5. Legitymacja jest ważna przez okres czterech lat, tj. od dnia 1 lipca roku wydania do dnia 30 czerwca roku upływu
+ważności, z zastrzeżeniem że legitymacje wydane po dniu 1 lipca roku wydania są ważne przez okres odpowiednio krótszy.
+6. Wzór legitymacji jest określony w załączniku do rozporządzenia.
+§ 3. Okazanie legitymacji następuje w sposób umożliwiający odczytanie umieszczonych w niej danych.
+§ 4. Legitymacji nie wolno:
+
+odstępować innej osobie;
+
+wywozić za granicę, chyba że zgodę na wywóz legitymacji wyrazi Główny Inspektor lub działający z jego upoważnienia wojewódzki inspektor transportu drogowego;
+
+przesyłać pocztą, z zastrzeżeniem przesyłek przyjmowanych za pokwitowaniem przyjęcia i doręczanych za pokwitowaniem odbioru, przemieszczanych i doręczanych przez operatora w sposób zabezpieczający przed utratą, ubytkiem
+zawartości lub uszkodzeniem przesyłki.
+
+Minister Infrastruktury kieruje działem administracji rządowej – transport, na podstawie § 1 ust. 2 pkt 2 rozporządzenia Prezesa Rady
+Ministrów z dnia 18 listopada 2019 r. w sprawie szczegółowego zakresu działania Ministra Infrastruktury (Dz. U. z 2021 r. poz. 937).
+
+Dziennik Ustaw
+
+Poz. 1441
+
+§ 5. 1. Legitymacja podlega wymianie w przypadku:
+
+zmiany wskazanego w legitymacji inspektoratu transportu drogowego, w którym jest zatrudniony inspektor;
+
+zmiany umieszczonego w legitymacji imienia lub nazwiska inspektora;
+
+uszkodzenia lub zniszczenia legitymacji w stopniu utrudniającym lub uniemożliwiającym odczytanie umieszczonych
+w niej danych;
+
+upływu terminu ważności legitymacji.
+
+2. W przypadkach, o których mowa w ust. 1 pkt 1–3, legitymacja podlega wymianie w terminie 30 dni od dnia złożenia
+wniosku o wymianę legitymacji za pośrednictwem wojewódzkiego inspektora transportu drogowego lub kierującego komórką organizacyjną Głównego Inspektoratu Transportu Drogowego właściwą do spraw nadzoru inspekcyjnego.
+3. Do czasu wymiany legitymacji inspektor posługuje się legitymacją dotychczasową, z zastrzeżeniem że nie może on
+się posługiwać legitymacją podlegającą wymianie w przypadkach, o których mowa w ust. 1 pkt 3 i 4.
+4. W przypadku utraty, zniszczenia lub uszkodzenia legitymacji inspektor jest obowiązany niezwłocznie zawiadomić
+o tym fakcie Głównego Inspektora za pośrednictwem wojewódzkiego inspektora transportu drogowego lub kierującego
+komórką organizacyjną Głównego Inspektoratu Transportu Drogowego właściwą do spraw nadzoru inspekcyjnego.
+§ 6. 1. Inspektor jest obowiązany zdeponować legitymację u wojewódzkiego inspektora transportu drogowego lub kierującego komórką organizacyjną Głównego Inspektoratu Transportu Drogowego właściwą do spraw nadzoru inspekcyjnego
+w przypadku:
+
+wyjazdu za granicę i nieuzyskania zgody na jej wywóz;
+
+uzyskania urlopu bezpłatnego lub wychowawczego;
+
+zawieszenia w czynnościach służbowych;
+
+usprawiedliwionej nieobecności w pracy trwającej ponad 3 miesiące.
+
+2. Inspektor za pośrednictwem właściwego dla miejsca zatrudnienia wojewódzkiego inspektora transportu drogowego
+lub kierującego komórką organizacyjną Głównego Inspektoratu Transportu Drogowego właściwą do spraw nadzoru inspekcyjnego zwraca legitymację Głównemu Inspektorowi w przypadku ustania stosunku pracy. Jeżeli stosunek pracy ustał na
+skutek zgonu inspektora, legitymację zwraca członek jego rodziny lub przełożony.
+§ 7. 1. Inspektor jest obowiązany dbać o należyty stan legitymacji, a także chronić ją przed utratą lub zniszczeniem.
+2. Po zakończeniu wykonywania obowiązków służbowych legitymacja powinna być przechowywana w miejscu należycie zabezpieczonym.
+§ 8. Do legitymacji inspektorów powołanych na stanowisko wojewódzkiego inspektora transportu drogowego lub jego
+zastępcy stosuje się odpowiednio przepisy § 2 ust. 2 i 4–6, § 3–7 oraz § 9.
+§ 9. Do wniosków o wymianę legitymacji, złożonych i nierozpatrzonych przed dniem wejścia w życie niniejszego rozporządzenia, stosuje się przepisy niniejszego rozporządzenia.
+§ 10. Traci moc rozporządzenie Ministra Transportu, Budownictwa i Gospodarki Morskiej z dnia 10 kwietnia 2012 r.
+w sprawie wzoru legitymacji służbowej inspektorów Inspekcji Transportu Drogowego (Dz. U. poz. 401).
+§ 11. Rozporządzenie wchodzi w życie z dniem 1 stycznia 2022 r.
+Minister Infrastruktury: A. Adamczyk
+
+Dziennik Ustaw
+
+Załącznik do rozporządzenia
+Ministra Infrastruktury z dniaPoz. 1441
+……….. (poz. …….)
+Załącznik do rozporządzenia Ministra Infrastruktury
+
+WZÓR LEGITYMACJI SŁUŻBOWEJz dnia 28 lipca 2021 r. (poz. 1441)
+
+INSPEKCJI
+TRANSPORTU
+DROGOWEGO
+WZÓRINSPEKTORA
+LEGITYMACJI SŁUŻBOWEJ
+INSPEKTORA
+INSPEKCJI
+TRANSPORTU DROGOWEGO
+strona 1
+
+Dziennik Ustaw
+
+strona 2
+
+strona 3
+
+Poz. 1441
+
+Dziennik Ustaw
+
+Poz. 1441
+
+strona 4
+
+Opis:
+1) legitymacja o wymiarach 65 mm x 190 mm, drukowana na papierze:
+a) niewykazującym luminescencji w promieniowaniu ultrafioletowym (UV),
+b) z bieżącym znakiem wodnym,
+c) zawierającym rozmieszczone nieregularnie włókna aktywne w promieniowaniu UV,
+włókna widoczne w świetle dziennym oraz włókna widoczne w świetle dziennym
+i aktywne w promieniowaniu UV,
+d) posiadającym zabezpieczenia chemiczne przed próbami usuwania lub zmiany
+zapisów;
+2) strona 1: dwukolorowe tło giloszowe w kolorze jasnozielonym płynnie przechodzącym
+w jasnobrązowy, wykonane w technice druku irysowego, mikrotekst, element wykonany
+farbą aktywną wyłącznie w promieniowaniu ultrafioletowym – technika druku offset;
+3) strona 2: dwukolorowe tło giloszowe w kolorze jasnozielonym płynnie przechodzącym
+w jasnobrązowy, wykonane w technice druku irysowego z efektem tła reliefowego,
+mikrotekst, element wykonany farbą aktywną wyłącznie w promieniowaniu
+ultrafioletowym. W obszarze pola zdjęciowego nieutrudniające weryfikacji wizerunku
+twarzy linie giloszowe i mikrodruki widoczne w świetle widzialnym – technika druku
+offset. Elementy wykonane farbą optycznie zmienną (OVI®) – technika druku sitodruk;
+
+Dziennik Ustaw
+
+Poz. 1441
+
+4) strona 3: dwukolorowe tło giloszowe w kolorze jasnozielonym płynnie przechodzącym
+w jasnobrązowy, wykonane w technice druku irysowego z efektem tła reliefowego,
+mikrotekst, element wykonany farbą aktywną wyłącznie w promieniowaniu
+ultrafioletowym – technika druku offset. Oznaczenie indywidualne (numeracja) –
+wykonane techniką druku typograficznego z zastosowaniem farby specjalnej, aktywnej
+w promieniowaniu ultrafioletowym. Miejsce odsłaniające bieżący znak wodny;
+5) strona 4: dwukolorowe tło giloszowe w kolorze jasnozielonym płynnie przechodzącym
+w jasnobrązowy, wykonane w technice druku irysowego, element wykonany farbą
+aktywną wyłącznie w promieniowaniu ultrafioletowym – technika druku offset;
+6) legitymacja składana wzdłuż krawędzi poziomej; strony 1 i 4 łączą się górnymi
+krawędziami, krawędź dolna strony 2 łączy się z górną krawędzią strony 3;
+7) legitymacja zabezpieczona nadrukami niewidocznymi w świetle dziennym, aktywnymi
+w promieniowaniu UV, zawierającymi grafiki przedstawiające znak Inspekcji Transportu
+Drogowego, napis „INSPEKCJA TRANSPORTU DROGOWEGO”, uproszczoną mapę
+Rzeczypospolitej Polskiej oraz konturową mapę Rzeczypospolitej Polskiej z
+zaznaczonymi granicami województw;
+8) po personalizacji legitymacja w całości dwustronnie laminowana folią zabezpieczającą;
+9) legitymacja noszona w zabezpieczającej okładce wykonanej ze skóry lub materiału
+skóropodobnego w kolorze czarnym, bez nadruków.
+
+Strona 1 legitymacji:
+1) centralnie umiejscowiony wizerunek orła ustalony dla godła Rzeczypospolitej Polskiej na
+tle biało-czerwonego pasa z elementami mikrotekstu o treści „INSPEKCJA
+TRANSPORTU DROGOWEGO”, biegnącego prostopadle do górnej i dolnej krawędzi
+strony;
+2) napisy drukowane w kolorze czarnym:
+a) w górnej części – „RZECZPOSPOLITA POLSKA”,
+b) w dolnej części – „INSPEKCJA TRANSPORTU DROGOWEGO”.
+
+Strona 2 legitymacji:
+1) w górnej części na środku napis „INSPEKCJA TRANSPORTU DROGOWEGO”
+drukowany farbą optycznie zmienną OVI®;
+2) poniżej napisu określonego w pkt 1:
+a) po lewej stronie miejsce na nanoszoną w procesie personalizacji fotografię o
+wymiarach 24 mm x 31 mm przedstawiającą kolorowy wizerunek twarzy inspektora,
+w obszarze pola zdjęciowego nieutrudniające weryfikacji wizerunku twarzy linie
+giloszowe i mikrodruki widoczne w świetle dziennym,
+b) po prawej stronie napis drukowany w kolorze czarnym odpowiednio:
+„WOJEWÓDZKI INSPEKTORAT TRANSPORTU DROGOWEGO” albo
+„GŁÓWNY INSPEKTORAT TRANSPORTU DROGOWEGO”;
+3) po prawej stronie fotografii, poniżej napisu określonego w pkt 2 lit. b, znak Inspekcji
+Transportu Drogowego drukowany farbą optycznie zmienną OVI®;
+4) po prawej stronie fotografii, poniżej znaku Inspekcji Transportu Drogowego, nanoszony
+w procesie personalizacji napis drukowany w kolorze czarnym określający nazwę
+województwa właściwego ze względu na miejsce zatrudnienia inspektora, a w przypadku
+Głównego Inspektoratu Transportu Drogowego odpowiednio nazwę statutowej komórki
+
+Dziennik Ustaw
+
+Poz. 1441
+
+organizacyjnej Głównego Inspektoratu Transportu Drogowego, w której zatrudniony jest
+inspektor;
+5) po lewej stronie poniżej fotografii miejsca na nanoszone w procesie personalizacji dane
+drukowane w kolorze czarnym, określające:
+a) imię,
+b) nazwisko,
+c) stanowisko służbowe inspektora;
+6) po lewej stronie, poniżej danych określonych w pkt 5, drukowany w kolorze czarnym
+napis „nr służbowy”;
+7) po prawej stronie napisu określonego w pkt 6 miejsce na nanoszony w procesie
+personalizacji w kolorze czarnym numer służbowy inspektora, który jest numerem
+niepowtarzalnym, składającym się z wyrażonego cyframi rzymskimi lub literami „GITD”
+wyróżnika oraz czterocyfrowego indywidualnego numeru identyfikacyjnego;
+8) po lewej stronie, poniżej napisu określonego w pkt 6, napis „legitymacja służbowa”
+drukowany w kolorze czarnym;
+9) po lewej stronie, poniżej napisu określonego w pkt 8, napisy drukowane w kolorze
+czarnym:
+a) „nr”,
+b) „ważna do dnia”;
+10) po prawej stronie każdego z napisów określonych w pkt 9 miejsca na nanoszone w
+procesie personalizacji w kolorze czarnym dane określające odpowiednio:
+a) numer legitymacji służbowej inspektora, który jest numerem niepowtarzalnym,
+składającym się z jednoliterowego oznaczenia serii oraz sześciu cyfr,
+b) datę ważności legitymacji służbowej inspektora;
+11) w dolnej części po prawej stronie miejsce na odwzorowanie pieczęci okrągłej organu
+wydającego legitymację służbową.
+
+Strona 3 legitymacji:
+1) w górnej części na środku oznaczenie indywidualne, numeracja typograficzna widoczna
+w świetle dziennym oraz aktywna w promieniowaniu UV;
+2) pod numeracją drukowane w kolorze czarnym napisy:
+
+„Osoba, na którą jest wystawiona legitymacja, podczas i w związku z pełnieniem
+obowiązków służbowych korzysta z ochrony przewidzianej w Kodeksie karnym
+dla funkcjonariuszy publicznych.”
+„Osoba, na którą jest wystawiona legitymacja, podczas i w związku z pełnieniem
+obowiązków służbowych ma prawo:
+– żądać niezbędnej pomocy od instytucji państwowych oraz organów administracji
+rządowej i samorządu terytorialnego, które w zakresie swojego działania obowiązane
+są nieodpłatnie udzielić żądanej pomocy w granicach obowiązujących przepisów
+prawa;
+
+Dziennik Ustaw
+
+Poz. 1441
+
+– zwracać się do przedsiębiorców, jednostek organizacyjnych i organizacji
+społecznych, a w nagłych wypadkach również do każdej osoby o udzielenie
+niezbędnej pomocy w granicach obowiązujących przepisów prawa.”;
+3) w dolnej części na środku miejsce odsłonięcia bieżącego znaku wodnego;
+4) biało-czerwony pas biegnący po przekątnej od lewego dolnego do prawego górnego rogu
+strony z elementami mikrotekstu o treści „INSPEKCJA TRANSPORTU
+DROGOWEGO”.
+
+Strona 4 legitymacji:
+1) napisy drukowane w kolorze czarnym:
+
+„Legitymacja stanowi własność Inspekcji Transportu Drogowego.”
+„W przypadku znalezienia legitymacji należy ją zwrócić w najbliższej jednostce
+Inspekcji Transportu Drogowego lub przekazać Policji.”
+„Nieuprawnione posiadanie legitymacji podlega odpowiedzialności karnej.”;
+2) w tle centralnie umiejscowiona konturowa mapa Rzeczypospolitej Polskiej z
+zaznaczonymi granicami województw w kolorze ciemnozielonym.

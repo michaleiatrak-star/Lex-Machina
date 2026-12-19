@@ -1,0 +1,491 @@
+ŹRÓDŁO: Dz.U. 2020 poz. 879 (ELI DU/2020/879) - zmiana; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2020/879/text.pdf
+SHA-256 PDF: c02df5518814fb2804a369183a9659b00823df9b0b6b08d86795e06e85083d89
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2020/879; wzory_urzedowe.py sprawdz --online)
+
+Marek Głuch
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 18 maja 2020 r.
+Poz. 879
+ROZPORZĄDZENIE
+MINISTRA ROZWOJU 1)
+z dnia 29 kwietnia 2020 r.
+zmieniające rozporządzenie w sprawie szczegółowego zakresu i form audytu energetycznego
+oraz części audytu remontowego, wzorów kart audytów, a także algorytmu oceny opłacalności
+przedsięwzięcia termomodernizacyjnego
+Na podstawie art. 18 ust. 1 ustawy z dnia 21 listopada 2008 r. o wspieraniu termomodernizacji i remontów (Dz. U.
+z 2020 r. poz. 22, 284 i 412) zarządza się, co następuje:
+§ 1. W rozporządzeniu Ministra Infrastruktury z dnia 17 marca 2009 r. w sprawie szczegółowego zakresu i form audytu
+energetycznego oraz części audytu remontowego, wzorów kart audytów, a także algorytmu oceny opłacalności przedsię­
+wzięcia termomodernizacyjnego (Dz. U. poz. 346 oraz z 2015 r. poz. 1606) wprowadza się następujące zmiany:
+
+w § 6 pkt 4 otrzymuje brzmienie:
+„4) czwarty polegający na wyborze optymalnego wariantu przedsięwzięcia termomodernizacyjnego, pierwszego
+z kolejnych wariantów, dla którego wartości w kolumnach 5–7 tabeli części 4 załącznika nr 1 do rozporządzenia
+spełniają odpowiednio wymagania ustawy określone w art. 3 ust. 1 – kolumna 5, art. 5 – kolumna 7, oraz wartość
+w kolumnie 6 tabeli spełnia wymaganie nieprzekroczenia przez inwestora wielkości środków własnych, o któ­
+rych mowa w § 5 pkt 3.”;
+
+w § 8 pkt 5 otrzymuje brzmienie:
+„5) piąty polegający na wyborze, według metody opisanej w części 4 załącznika nr 2 do rozporządzenia, optymalne­
+go wariantu przedsięwzięcia termomodernizacyjnego, pierwszego z kolejnych wariantów, dla którego wartości
+w kolumnach 4, 6 i 7 tabeli części 5 załącznika nr 2 do rozporządzenia spełniają wymagania ustawy określone
+w art. 2 pkt 2 lit. b, c lub d – kolumna 4, art. 4 – kolumna 6 i 7, oraz wartość w kolumnie 6 tabeli, która spełnia
+wymaganie nieprzekroczenia deklarowanych przez inwestora środków własnych, o których mowa w § 7 pkt 3.”;
+
+w § 10 pkt 6 otrzymuje brzmienie:
+„6) szósty polegający na wyborze, według metody opisanej w części 5 załącznika nr 3 do rozporządzenia, optymal­
+nego wariantu przedsięwzięcia termomodernizacyjnego, pierwszego z kolejnych wariantów, dla którego warto­
+ści w kolumnach 4, 6 i 7 tabeli części 5 załącznika nr 3 do rozporządzenia spełniają wymagania ustawy określo­
+ne w art. 2 pkt 2 lit. b – kolumna 4, art. 4 – kolumna 6 i 7, oraz wartość w kolumnie 6 tabeli, która spełnia
+wymaganie nieprzekroczenia deklarowanych przez inwestora środków własnych, o których mowa w § 9 pkt 3.”;
+
+Minister Rozwoju kieruje działem administracji rządowej – budownictwo, planowanie i zagospodarowanie przestrzenne oraz miesz­
+kalnictwo, na podstawie § 1 ust. 2 pkt 1 rozporządzenia Prezesa Rady Ministrów z dnia 18 listopada 2019 r. w sprawie szczegółowe­
+go zakresu działania Ministra Rozwoju (Dz. U. poz. 2261).
+
+Dziennik Ustaw
+
+Poz. 879
+
+w załączniku nr 1 do rozporządzenia:
+
+w części 1 tabela 2 otrzymuje brzmienie:
+
+„TABELA 2. KARTA AUDYTU ENERGETYCZNEGO BUDYNKU1)
+1. Dane ogólne
+
+Stan przed
+termomodernizacją
+
+Stan po
+termomodernizacji
+
+Konstrukcja/technologia budynku
+Liczba kondygnacji
+Kubatura części ogrzewanej [m3]
+Powierzchnia użytkowa budynku [m2]
+Powierzchnia użytkowa lokali mieszkalnych [m2]
+Udział powierzchni użytkowej lokali mieszkalnych
+w całkowitej powierzchni użytkowej budynku [%]
+Liczba lokali mieszkalnych
+Liczba osób użytkujących budynek
+Sposób przygotowania ciepłej wody użytkowej
+Rodzaj systemu grzewczego budynku
+Współczynnik A/V [1/m]
+Inne dane charakteryzujące budynek
+
+2. Współczynniki przenikania ciepła przez przegrody budowlane [W/(m2×K)]
+
+Ściany zewnętrzne
+Dach/stropodach/strop
+pod nieogrzewanymi poddaszami lub nad przejazdami
+Strop nad piwnicą
+Podłoga na gruncie w pomieszczeniach ogrzewanych
+Okna, drzwi balkonowe
+Drzwi zewnętrzne/bramy
+Inne
+
+3. Sprawności składowe systemu grzewczego i współczynniki uwzględniające przerwy w ogrzewaniu
+
+Sprawność wytwarzania [-]
+Sprawność przesyłu [-]
+Sprawność regulacji i wykorzystania [-]
+Sprawność akumulacji [-]
+Uwzględnienie przerw na ogrzewanie w okresie
+tygodnia [-]
+Uwzględnienie przerw na ogrzewanie w ciągu doby [-]
+
+4. Sprawności składowe systemu przygotowania ciepłej wody użytkowej
+
+Sprawność wytwarzania [-]
+Sprawność przesyłu [-]
+Sprawność regulacji i wykorzystania [-]
+Sprawność akumulacji [-]
+
+5. Charakterystyka systemu wentylacji
+
+Rodzaj wentylacji (naturalna, mechaniczna, inna)
+Sposób doprowadzenia i odprowadzenia powietrza
+Strumień powietrza zewnętrznego [m3/h]
+Krotność wymian powietrza [1/h]
+
+Dziennik Ustaw
+
+Poz. 879
+
+6. Charakterystyka energetyczna budynku
+
+10.2)
+
+Obliczeniowa moc cieplna systemu grzewczego [kW]
+Obliczeniowa moc cieplna potrzebna do przygotowania
+ciepłej wody użytkowej [kW]
+Roczne zapotrzebowanie na ciepło do ogrzewania
+budynku (bez uwzględnienia sprawności systemu
+grzewczego i przerw w ogrzewaniu) [GJ/rok]
+Roczne obliczeniowe zużycie energii do ogrzewania
+budynku (z uwzględnieniem sprawności systemu
+grzewczego i przerw w ogrzewaniu) [GJ/rok]
+Roczne obliczeniowe zużycie energii do przygotowania
+ciepłej wody użytkowej [GJ/rok]
+Zmierzone zużycie ciepła na ogrzewanie przeliczone na
+warunki sezonu standardowego (służące weryfikacji
+przyjętych składowych danych obliczeniowych bilansu
+ciepła) [GJ/rok]
+Zmierzone zużycie ciepła na przygotowanie ciepłej
+wody użytkowej (służące weryfikacji przyjętych
+składowych danych obliczeniowych bilansu ciepła)
+[GJ/rok]
+Wskaźnik rocznego zapotrzebowania na ciepło
+do ogrzewania budynku (bez uwzględnienia sprawności
+systemu grzewczego i przerw w ogrzewaniu)
+[kWh/(m2×rok)]
+Wskaźnik rocznego zapotrzebowania na ciepło
+do ogrzewania budynku (z uwzględnieniem sprawności
+systemu grzewczego i przerw w ogrzewaniu)
+[kWh/(m2×rok)]
+Udział odnawialnych źródeł energii [%]
+
+7. Koszty jednostkowe (obowiązujące w dniu sporządzania audytu)
+
+Koszt za 1 GJ ciepła do ogrzewania budynku3) [zł/GJ]
+Koszt 1 MW mocy zamówionej na ogrzewanie na
+miesiąc4) [zł/(MW m-c)]
+Koszt przygotowania 1 m3 ciepłej wody użytkowej3)
+[zł/m3]
+Koszt 1 MW mocy zamówionej na przygotowanie
+ciepłej wody użytkowej na miesiąc4) [zł/(MW m-c)]
+Miesięczny koszt ogrzewania 1 m2 powierzchni
+użytkowej [zł/(m2 m-c)]
+Miesięczna opłata abonamentowa [zł/m-c]
+Inne [zł]
+
+8. Charakterystyka ekonomiczna optymalnego wariantu przedsięwzięcia termomodernizacyjnego
+Planowana
+kwota
+kredytu [zł]
+Planowane
+koszty
+całkowite
+[zł]
+Roczna
+oszczędność
+kosztów
+energii
+[zł/rok]
+
+Roczne zmniejszenie
+zapotrzebowania
+na energię [%]
+Premia
+termomodernizacyjna
+[zł]
+
+Dziennik Ustaw
+
+Poz. 879
+
+9. Inne
+Wraz z realizacją przedsięwzięcia termomodernizacyjnego w budynku ZOSTANIE / NIE ZOSTANIE5) zainstalowana
+mikroinstalacja odnawialnego źródła energii o mocy maksymalnej ……. kW.
+Z audytu energetycznego WYNIKA / NIE WYNIKA5), że po zrealizowaniu przedsięwzięcia termomodernizacyjnego
+elementy budynku poddane temu przedsięwzięciu termomodernizacyjnemu będą spełniać stosowane od dnia 31 grudnia
+2020 r. wymagania, o których mowa w art. 5a ust. 2 ustawy.
+Dla budynku składającego się z części o różnych funkcjach użytkowych należy podać wszystkie dane oddzielnie dla
+każdej części budynku.
+UOZE [%] obliczany zgodnie z rozporządzeniem dotyczącym sporządzania świadectw, jako udział odnawialnych źródeł
+energii w rocznym zapotrzebowaniu na energię końcową dostarczaną do budynku dla systemu grzewczego oraz dla
+systemu przygotowania ciepłej wody użytkowej.
+Opłata zmienna związana z dystrybucją i przesyłem jednostki energii.
+Stała opłata miesięczna związana z dystrybucją i przesyłem energii.
+Niepotrzebne skreślić.
+
+w części 3 pkt 4.2 otrzymuje brzmienie:
+„4.2. Pierwszy z kolejnych wariantów, dla którego wartość w kolumnie 5 tabeli część 4 załącznika nr 1 do rozpo­
+rządzenia spełnia wymagania ustawy określone w art. 3 ust. 1 ustawy, a wysokość premii jest określona
+zgodnie z art. 5 ustawy, oraz wartości w kolumnie 6 tabeli część 4 załącznika nr 1 do rozporządzenia nie
+przekraczają zadeklarowanych przez inwestora wielkości środków własnych i kwoty kredytu, o których
+mowa w § 5 pkt 3, uznaje się jako optymalny. W przypadku gdy żaden z wariantów nie spełnia wymogów
+określonych w art. 3 ust. 1 ustawy inwestycja nie kwalifikuje się do otrzymania premii termomodernizacyjnej.”,
+
+część 4 otrzymuje brzmienie:
+
+Wariant przedsięwzięcia termomodernizacyjnego
+
+Roczne oszczędności
+kosztów energii
+
+[zł/rok]
+
+Planowane koszty
+całkowite
+
+[zł]
+
+[zł, %]
+
+Minimalna kwota
+kredytu*)
+
+[zł]
+
+Premia
+termomodernizacyjna
+
+„część 4
+
+Wariantem optymalnym jest pierwszy z kolejnych wariantów spełniający art. 3 ustawy, a wysokość premii termomodernizacyjnej oblicza się zgodnie z art. 5 ustawy.”;
+
+Zestaw wszystkich ulepszeń termomodernizacyjnych
+wymienionych w tabeli 1 części 2 i wybranego
+wariantu optymalnego przedsięwzięcia
+termomodernizacyjnego poprawiającego sprawność
+systemu grzewczego określonego w tabeli 2 tej części
+2. Zestaw jak pod lp. 1 bez ulepszenia z tabeli 1 części 2
+o najwyższym wskaźniku prostego czasu zwrotu
+nakładów (SPBT)
+3. Zestaw jak pod lp. 2 bez ulepszenia z tabeli 1 części 2
+o kolejnym najwyższym wskaźniku prostego czasu
+zwrotu nakładów (SPBT)
+n-1 Przedsięwzięcie o najmniejszej wartości prostego czasu
+zwrotu nakładów (SPBT) z tabeli 1 części 2 i wybrany
+wariant optymalny przedsięwzięcia
+termomodernizacyjnego poprawiający sprawność
+systemu grzewczego określony w tabeli 2 części 2
+Optymalny wariant przedsięwzięcia
+termomodernizacyjnego poprawiający sprawność
+systemu grzewczego określony w tabeli 2 części 2
+* Minimalna kwota kredytu obliczona jako 50% kosztów przedsięwzięcia termomodernizacyjnego, zgodnie z art. 3 ust. 2 ustawy.
+
+Procentowa
+oszczędność
+zapotrzebowania
+na energię
+(z uwzględnieniem
+sprawności
+całkowitej)
+
+TABELA. DOKUMENTACJA WYBORU OPTYMALNEGO WARIANTU PRZEDSIĘWZIĘCIA TERMOMODERNIZACYJNEGO BUDYNKU
+
+Dziennik Ustaw
+Poz. 879
+
+część 5 otrzymuje brzmienie:
+
+Wariant przedsięwzięcia termomodernizacyjnego
+
+Wariant o najniższym najwyższym prostym czasie
+zwrotu nakładów SPBT
+Wariant o wyższym prostym czasie zwrotu nakładów
+(SPBT)
+
+[zł/ rok]
+
+[zł]
+
+Procentowy efekt
+energetyczny*)
+w energii całkowitej
+
+Efekt
+Ekonomiczny**)
+
+Planowane koszty
+całkowite
+
+[zł, %]
+
+Planowana kwota
+środków
+własnych i kwota
+kredytu
+
+[zł]
+
+Premia
+termomodernizacyjna
+
+Wariantem optymalnym jest pierwszy z kolejnych wariantów spełniający art. 3 ustawy, a wysokość premii termomodernizacyjnej oblicza się zgodnie z art. 5 ustawy.”;
+
+Wariant o najwyższym prostym czasie zwrotu
+nakładów (SPBT)
+* Dla przedsięwzięć polegających na przyłączeniu do scentralizowanego źródła ciepła, związanych z likwidacją kotłowni, wpisać procentową wartość zmniejszenia kosztów
+zakupu ciepła (oszczędności roczne) obliczonych zgodnie z częścią 3 załącznika nr 2 do rozporządzenia, w przypadku zaś zamiany źródła na niekonwencjonalne – wpisać NK.
+** Minimalny efekt ekonomiczny jest to efekt wybrany spośród efektów obliczonych dla poszczególnych lat spłaty kredytu, określony w tabeli 1 części 3 załącznika nr 2 do
+rozporządzenia, zł/rok.
+
+„część 5
+
+„2. Następnie sprawdza się spełnienie warunków określonych w art. 3 ustawy dotyczących oszczędności energii oraz zgodnie z art. 5 ustawy określa się wysokość premii
+termomodernizacyjnej dla przyjętych wysokości środków własnych. Postępowanie powtarza się aż do znalezienia pierwszego wariantu spełniającego wszystkie wa­
+runki ustawy.”,
+
+w części 4 pkt 2 otrzymuje brzmienie:
+
+TABELA. DOKUMENTACJA WYBORU OPTYMALNEGO WARIANTU PRZEDSIĘWZIĘCIA TERMOMODERNIZACYJNEGO LOKALNEGO ŹRÓDŁA CIEPŁA
+
+w załączniku nr 2 do rozporządzenia:
+
+Dziennik Ustaw
+Poz. 879
+
+tabela otrzymuje brzmienie:
+
+„2. Następnie sprawdza się spełnienie warunków ustawy określonych w art. 3 ustawy dotyczących oszczędności energii oraz zgodnie z art. 5 ustawy określa się wysokość
+premii termomodernizacyjnej dla przyjętych wysokości środków własnych. Postępowanie powtarza się aż do znalezienia pierwszego wariantu spełniającego wszyst­
+kie warunki ustawy.”,
+
+pkt 2 otrzymuje brzmienie:
+
+w załączniku nr 3 do rozporządzenia w części 5:
+
+Zestaw wszystkich ulepszeń termomodernizacyjnych
+wymienionych w tabeli 1 w części 4
+Zestaw jak pod lp. 1 bez ulepszenia z tabeli jw.
+o najwyższym wskaźniku prostego czasu zwrotu
+nakładów (SPBT)
+Zestaw jak pod lp. 2 bez ulepszenia z tabeli jw.
+o kolejnym najwyższym wskaźniku prostego czasu
+zwrotu nakładów (SPBT)
+
+[zł/ rok]
+
+[zł]
+
+Efekt
+ekonomiczny**)
+
+[zł,%]
+
+Planowana kwota
+środków własnych
+i kwota kredytu
+
+[zł]
+
+Premia
+termomodernizacyjna
+
+Wariantem optymalnym jest pierwszy z kolejnych wariantów spełniający art. 3 ustawy, a wysokość premii termomodernizacyjnej oblicza się zgodnie z art. 5 ustawy.”;
+
+Ulepszenia o najmniejszej wartości prostego czasu
+zwrotu nakładów (SPBT) z tabeli jw.
+* Efekt energetyczny przedsięwzięcia termomodernizacyjnego liczony jest jako suma efektów ulepszeń termomodernizacyjnych wymienionych w danym wierszu określonych
+w tabeli 1 części 4 załącznika nr 3 do rozporządzenia odniesiona do całkowitych strat ciepła sieci dla stanu wyjściowego, wyrażony w procentach.
+** Efekt ekonomiczny wynikający z zastosowania wariantu przedsięwzięcia termomodernizacyjnego.
+
+Wariant przedsięwzięcia termomodernizacyjnego
+
+Procentowy efekt
+energetyczny*)
+w energii
+całkowitej
+
+Planowane koszty
+całkowite
+
+„TABELA. DOKUMENTACJA WYBORU OPTYMALNEGO WARIANTU PRZEDSIĘWZIĘCIA TERMOMODERNIZACYJNEGO W LOKALNEJ SIECI CIEPŁOWNICZEJ
+
+Dziennik Ustaw
+Poz. 879
+
+Dziennik Ustaw
+
+Poz. 879
+
+w załączniku nr 4 do rozporządzenia tabela 2 otrzymuje brzmienie:
+
+„TABELA 2. KARTA AUDYTU REMONTOWEGO
+Dane podstawowe
+
+Data rozpoczęcia użytkowania budynku
+
+Dokument stanowiący podstawę określenia ww. daty
+
+Powierzchnia użytkowa budynku [m2]
+
+Powierzchnia użytkowa lokali mieszkalnych [m2]
+
+Udział powierzchni użytkowej lokali mieszkalnych w całkowitej
+powierzchni użytkowej budynku [%]
+
+Liczba lokali mieszkalnych
+Liczba osób użytkujących budynek
+Przewidywany wskaźnik kosztu przedsięwzięcia remontowego [-]
+
+9.*)
+
+EP – wskaźnik rocznego zapotrzebowania na nieodnawialną energię
+pierwotną [kWh/(m2∙rok)]
+
+Przed
+remontem
+
+Po remoncie
+
+10.*)
+
+EK – wskaźnik rocznego zapotrzebowania na energię końcową [kWh/(m2∙rok)]
+
+Przed
+remontem
+
+Po remoncie
+
+Budynek jest wpisany do rejestru zabytków lub znajduje się na obszarze
+wpisanym do rejestru zabytków
+
+TAK/NIE**)
+
+Z audytu remontowego wynika, że po zrealizowaniu przedsięwzięcia
+remontowego elementy budynku poddane temu przedsięwzięciu
+remontowemu będą spełniały stosowane od dnia 31 grudnia 2020 r.
+wymagania, o których mowa w art. 9a ust. 1 pkt 4 ustawy***)
+Przed realizacją przedsięwzięcia remontowego / W ramach przedsięwzięcia
+remontowego w budynku**) spełniony jest warunek, o którym mowa
+w art. 9a ust. 1 ustawy:
+
+TAK/NIE**)
+
+– pkt 5 lit. a
+
+TAK/NIE**)
+
+– pkt 5 lit. b
+
+TAK/NIE**)
+
+– pkt 5 lit. c
+
+TAK/NIE**)
+
+Dotychczasowe roboty remontowe
+Omówienie
+
+Ocena
+
+Budynek był przedmiotem przedsięwzięcia remontowego w związku,
+z którym przekazano premię remontową
+
+Dziennik Ustaw
+
+Poz. 879
+
+W efekcie przeprowadzonych wcześniej przedsięwzięć remontowych
+osiągnięto oszczędność zapotrzebowania na energię co najmniej 25%
+Budynek był przedmiotem przedsięwzięcia termomodernizacyjnego
+w związku, z którym przekazano premię termomodernizacyjną
+Budynek w stanie istniejącym spełnia wymagania oszczędności energii
+określone w przepisach wydanych na podstawie art. 7 ust. 2 pkt 1 ustawy
+z dnia 7 lipca 1994 r. – Prawo budowlane
+* Nie dotyczy przypadku 1 i 4 z części II.
+**) Niepotrzebne skreślić.
+***) Jeżeli z audytu remontowego wynika, że nie jest możliwe spełnienie tego warunku, to w przypadku budynku,
+o którym mowa w art. 9a ust. 2 ustawy, audytor załącza do karty audytu remontowego potwierdzające to
+oświadczenie wraz z uzasadnieniem.
+§ 2. Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia.
+Minister Rozwoju: J. Emilewicz

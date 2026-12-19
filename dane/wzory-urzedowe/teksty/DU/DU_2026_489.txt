@@ -1,0 +1,1730 @@
+ŹRÓDŁO: Dz.U. 2026 poz. 489 (ELI DU/2026/489) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2026/489/text.pdf
+SHA-256 PDF: 05990e3be0bbd963ee7982ed569fb54d14bc7be5e8fa0d77b5a5affd0e359510
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2026/489; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 9 kwietnia 2026 r.
+Poz. 489
+ROZPORZĄDZENIE
+MINISTRA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI 1)
+z dnia 27 marca 2026 r.
+w sprawie wzoru formularza wniosku o udzielenie ochrony międzynarodowej
+Na podstawie art. 26 ust. 7 ustawy z dnia 13 czerwca 2003 r. o udzielaniu cudzoziemcom ochrony na terytorium Rzeczypospolitej Polskiej (Dz. U. z 2025 r. poz. 223, 389, 619, 621 i 1794 oraz z 2026 r. poz. 203) zarządza się, co następuje:
+§ 1. Rozporządzenie określa wzór formularza wniosku o udzielenie ochrony międzynarodowej.
+§ 2. Wzór formularza wniosku, o którym mowa w § 1, jest określony w załączniku do rozporządzenia.
+§ 3. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.2)
+Minister Spraw Wewnętrznych i Administracji: wz. C. Mroczek
+
+Minister Spraw Wewnętrznych i Administracji kieruje działem administracji rządowej – sprawy wewnętrzne, na podstawie § 1 ust. 2
+pkt 2 rozporządzenia Prezesa Rady Ministrów z dnia 25 lipca 2025 r. w sprawie szczegółowego zakresu działania Ministra Spraw
+Wewnętrznych i Administracji (Dz. U. poz. 999).
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Spraw Wewnętrznych z dnia 4 listopada 2015 r. w sprawie
+wzoru formularza wniosku o udzielenie ochrony międzynarodowej (Dz. U. poz. 1859), które traci moc z dniem wejścia w życie
+niniejszego rozporządzenia zgodnie z art. 18 ust. 3 ustawy z dnia 21 listopada 2025 r. o zmianie ustawy o cudzoziemcach oraz niektórych innych ustaw (Dz. U. poz. 1794).
+
+Dziennik Ustaw
+
+Poz. 489
+Załącznik
+do rozporządzenia
+Ministra Ministra
+Spraw Wewnętrznych
+Załącznik
+do rozporządzenia
+i Administracji
+z dnia 27 marca
+2026 r. (Dz. U. poz. 489)
+Spraw Wewnętrznych
+i Administracji
+
+z dnia 27 marca 2026 r. (Dz. U. poz. …)
+
+WZÓR
+FORMULARZA
+WNIOSKU O
+O UDZIELENIE
+UDZIELENIE OCHRONY
+MIĘDZYNARODOWEJ
+WZÓR
+FORMULARZA
+WNIOSKU
+OCHRONY
+MIĘDZYNARODOWEJ
+...........................................................................
+rok / year / год
+
+.....................................................................................
+pieczęć organu przyjmującego wniosek
+stamp of the authority accepting the application
+печать органа принимающего заявку
+
+miesiąc / month
+/ месяц
+
+dzień / day /
+день
+
+miejsce i data złożenia wniosku
+place and date of submission of the application
+место и дата составления заявки
+
+Przed wypełnieniem wniosku proszę
+zapoznać się z pouczeniem na stronach 23 i 24
+
+Fotografia wnioskodawcy
+Photo of the applicant
+
+Prior to filling the application in, please read the
+instruction on page 23 and 24
+Перед заполнением заявки прошу ознакомиться с
+инструкцией на странице 23 и 24
+
+Фотография заявителя
+
+(4,5 cm × 3,5 cm)
+
+Fotografia małżonka,
+w imieniu którego
+wnioskodawca występuje
+Photo of the applicant’s spouse
+on behalf of whom he/she is
+acting
+Фотография супруга (и), от
+имени которого (ой)
+выступает заявитель
+
+(4,5 cm × 3,5 cm)
+
+Miejsce na fotografie małoletnich dzieci, w imieniu których wnioskodawca występuje
+Place for photos of the minor children on behalf of whom the applicant is acting
+Место для фотографий несовершеннолетних детей, от имени которых выступает заявитель
+
+WNIOSEK O UDZIELENIE OCHRONY MIĘDZYNARODOWEJ
+APPLICATION FOR INTERNATIONAL PROTECTION
+ЗАЯВКА НА ПРЕДОСТАВЛЕНИЕ МЕЖДУНАРОДНОЙ ЗАЩИТЫ
+do Szefa Urzędu do Spraw Cudzoziemców
+to the Head of the Office for Foreigners
+Главе Управления по делам Иностранцев
+Wnoszę o udzielenie ochrony międzynarodowej zgodnie z ustawą z dnia 13 czerwca 2003 r. o udzielaniu
+cudzoziemcom ochrony na terytorium Rzeczypospolitej Polskiej (Dz. U. z 2025 r. poz. 223, z późn. zm.).
+I am applying for international protection under the Act of 13 June 2003 on granting protection to foreigners
+within the territory of the Republic of Poland (Journal of Laws 2025 item 223, with later amendments).
+Подаю заявку на предоставление международной защиты на основании закона от 13 июня 2003 г.
+о предоставлении иностранцам защиты на территории Республики Польша (З.В. 2025 г. поз. 223, с посл.
+измен.).
+...........................................................................................
+
+podpis wnioskodawcy
+applicant’s signature
+подпись заявителя
+
+Dziennik Ustaw
+
+Poz. 489
+
+Niniejszy wniosek składam także w imieniu / I am submitting this application also on behalf of / Даннyю заявку
+подаю также от имени:
+a) małżonka(-ki) / my spouse / супруга(и):
+................................................................................................................................................................................................
+b) małoletnich dzieci / my minor children / несовершеннолетних детей:
+................................................................................................................................................................................................
+............................................................................................................................................................................................. ...
+................................................................................................................................................................................................
+
+............................................................................................
+
+podpis wnioskodawcy
+applicant’s signature
+подпись заявителя
+
+Oświadczam, że wyrażam zgodę na to, by niniejszy wniosek został złożony także w imieniu moim oraz moich
+małoletnich dzieci. Zostałem(-łam) poinformowany(-na), że mogę wystąpić z odrębnym wnioskiem
+o udzielenie ochrony międzynarodowej.
+I declare that I agree for this application to be submitted also on behalf of me as well as of my minor children.
+I am aware that I may submit a separate application for international protection.
+Я заявляю, что я согласен с этим, чтобы данная заявка была подана также от моего имени и от имени моих
+несовершеннолетних детей. Я был(а) проинформирован(а), что я могу подать отдельнyю заявку
+о предоставлении международной защиты.
+…….....................................................................................
+
+podpis małżonka wnioskodawcy
+applicant’s spouse’s signature
+подпись супруга(и) заявителя
+
+W imieniu małoletniego bez opieki wnoszę o udzielenie ochrony międzynarodowej zgodnie z ustawą
+z dnia 13 czerwca 2003 r. o udzielaniu cudzoziemcom ochrony na terytorium Rzeczypospolitej Polskiej
+(Dz. U. z 2025 r. poz. 223, z późn. zm.).
+
+On behalf of the unaccompanied minor I am applying for international protection under the Act of 13 June
+2003 on granting protection to foreigners within the territory of the Republic of Poland (Journal of Laws
+2025 item 223, with later amendments).
+От имени несовершеннолетнего без сопровождения подаю заявку о предоставлении международной
+защиты на основании закона от 13 июня 2003 г. о предоставлении иностранцам защиты на территории
+Республики Польша (З.В. 2025 г. поз. 223, с посл. измен.).
+..........................................................................................................
+
+podpis kuratora/przedstawiciela organizacji
+międzynarodowej lub pozarządowej
+signature of the guardian/representative of an
+international or non-governmental organisation
+подпись опекуна/представителя международной
+или oбщественнoй организации
+
+Dziennik Ustaw
+
+Poz. 489
+
+CZĘŚĆ I / PART I / ЧАСТЬ I
+DANE I INFORMACJE DOTYCZĄCE WNIOSKODAWCY, OSÓB, W IMIENIU KTÓRYCH
+WNIOSKODAWCA WYSTĘPUJE, ORAZ KURATORA/PRZEDSTAWICIELA ORGANIZACJI
+MIĘDZYNARODOWEJ LUB POZARZĄDOWEJ, KTÓRY SKŁADA WNIOSEK W IMIENIU
+MAŁOLETNIEGO BEZ OPIEKI / DATA AND INFORMATION CONCERNING THE APPLICANT AND THE PERSONS
+
+ON BEHALF OF WHOM THE APPLICANT IS ACTING AND THE GUARDIAN/REPRESENTATIVE OF AN INTERNATIONAL
+OR NON-GOVERNMENTAL ORGANISATION WHO IS SUBMITTING THE APPLICATION ON BEHALF OF THE
+UNACCOMPANIED MINOR / ДАННЫЕ И ИНФОРМАЦИЯ КАСАЮЩИЕСЯ ЗАЯВИТЕЛЯ, ЛИЦ, ОТ ИМЕНИ КОТОРЫХ
+ВЫСТУПАЕТ ЗАЯВИТЕЛЬ И ОПЕКУНА/ПРЕДСТАВИТЕЛЯ OБЩЕСТВЕННОЙ ИЛИ МЕЖДУНАРОДНОЙ ОРГАНИЗАЦИИ,
+КОТОРЫЙ ПОДАЕТ ЗАЯВКУ ОТ ИМЕНИ НЕСОВЕРШЕННОЛЕТНЕГО БЕЗ СОПРОВОЖДЕНИЯ
+
+DANE I INFORMACJE DOTYCZĄCE WNIOSKODAWCY / APPLICANT'S DATA AND INFORMATION / ДАННЫЕ
+И ИНФОРМАЦИЯ КАСАЮЩИЕСЯ ЗАЯВИТЕЛЯ
+
+Imię (imiona) i nazwisko w języku ojczystym / Name (names) and surname in the mother tongue / Имя (имена) и фамилия на
+родном языке
+............................................................................................................................. ........................................................................................
+
+Nazwisko / Surname / Фамилия
+
+Nazwisko rodowe / Family name / Родовая
+фамилия
+
+Imię (imiona) / Name (names) / Имя (имена)
+
+Inne używane poprzednio nazwiska / Other previously used surnames / Другие, ранее используемые фамилии
+............................................................................................................................. ........................................................................................
+........................................................................................................................................................................ .............................................
+
+Imię ojca / Father's name / Имя отца
+
+Imię i nazwisko rodowe matki / Mother's name
+and maiden name / Имя и девичья фамилия
+матери
+
+Data urodzenia lub wiek / Date of birth or age /
+Дата рождения или возраст
+
+rok / year / год
+
+miesiąc / month
+/ месяц
+
+dzień / day /
+день
+
+.................... lat / years / лет
+
+Płeć / Sex / Пол
+
+kobieta / woman /
+женщина
+
+10. Miejsce urodzenia / Place of birth / Место
+рождения
+a) kraj / country / страна
+b) region (prowincja) / region (province) /
+область (провинция)
+c) miejscowość / town (city) / населенный пункт
+11. Rysopis / Description / Словесный портрет
+
+a) wzrost / height / pост
+b) kolor oczu / colour of eyes / цвет глаз
+c) znaki szczególne / special marks / oсобые
+приметы
+12. Obywatelstwo (obywatelstwa) / Citizenship
+(citizenships) / Гражданство (гражданства)
+
+13. Narodowość / Nationality / Национальность
+
+mężczyzna / man / мужчина
+
+Dziennik Ustaw
+
+Poz. 489
+
+14. Rasa lub pochodzenie etniczne / Race or ethnic
+origin / Раса или этническое происхождение
+15. Przynależność wyznaniowa / Religious
+affiliation / Религиозная принадлежность
+16. Stan cywilny / Marital status / Семейное
+положение
+
+panna / kawaler
+single person
+незамужняя / холост
+rozwiedziona / rozwiedziony
+divorced
+разведена / разведен
+w separacji
+in separation
+раздельное проживание
+
+mężatka / żonaty
+married
+замужем / женат
+wdowa / wdowiec
+widow / widower
+вдова / вдовец
+
+17. Kraj pochodzenia / Country of origin / Страна
+происхождения
+18. Adres w kraju pochodzenia / Address in the country of origin / Адрес в стране происхождения
+a) kraj / country / cтрана
+
+b) województwo / obwód /
+prowincja / stan /
+voivodeship / district /
+province / state /
+воеводство / oбласть /
+провинция / штат
+c) powiat / region / dystrykt /
+hrabstwo / county / region /
+district / borough / повят /
+регион / район / округ
+
+d) gmina / municipality /
+гмина
+e) miejscowość / city /
+населенный пункт
+f) ulica / street / улица
+g) numer domu / house
+number / номер дома
+
+h) numer mieszkania /
+apartment number /
+номер квартиры
+
+i) kod pocztowy / postal code
+/ почтовый индекс
+j) okres / period / период
+
+od / from / c
+do / to / до
+
+19. Adres w kraju poprzedniego zamieszkania (jeżeli kraj poprzedniego zamieszkania jest inny niż kraj pochodzenia) / Address in
+the country of previous residence (if the previous country of residence is different from the country of origin) / Адрес в стране
+предыдущего проживания (если страна предыдущего проживания другая чем страна происхождения)
+a) kraj / country / cтрана
+
+Dziennik Ustaw
+
+Poz. 489
+
+b) województwo / obwód /
+prowincja / stan /
+voivodeship / district /
+province / state /
+воеводство / oбласть /
+провинция / штат
+c) powiat / region / dystrykt /
+hrabstwo / county / region /
+district / borough / повят /
+регион / район / округ
+
+d) gmina / municipality /
+гмина
+e) miejscowość / city /
+населенный пункт
+f) ulica / street / улица
+g) numer domu / house
+number / номер дома
+
+h) numer mieszkania /
+apartment number /
+номер квартиры
+
+i) kod pocztowy / postal code
+/ почтовый индекс
+20. Wykształcenie / Education / Образование
+Jakie ma Pan(i) wykształcenie? / What is your
+education level? / Какое у Вас oбразование?
+
+wyższe / university
+level / высшее
+
+podstawowe /
+primary / начальнoe
+
+średnie /
+secondary / среднее
+
+brak / none /
+oтсутствует
+
+Ile lat pobierał(a) Pan(i) naukę? / How many
+years did you attend school? / Сколько лет Вы
+училсись?
+21. Ostatnie miejsce pracy w kraju pochodzenia / Last place of employment in the country of origin / Последнее место работы
+в стране происхождения
+a) miejscowość / place / населенный пункт
+b) nazwa zakładu pracy / name of the employer /
+название места работы
+c) okres zatrudnienia / period of employment /
+период трудоустройства
+
+od / from / c
+do / to / до
+
+22. Czy odbył(a) Pan(i) służbę wojskową w kraju pochodzenia? / Did you serve in the military in the country of origin? / Проходили
+ли Вы военную службу в стране происхождения?
+(zaznaczyć znakiem „X” odpowiednią rubrykę) / (tick the appropriate box with “X”) / (обозначить знаком «X» соответствующую графу)
+tak / yes / да
+
+Proszę podać okres i miejsce służby oraz nazwę jednostki / Please state the period and place of the military service and the name
+of the military unit / Прошу указать период и место службы, а также название части:
+.............................................................................................................................. .....................................................................................
+
+nie / no / нет
+
+Dziennik Ustaw
+
+Poz. 489
+
+23. Znajomość języków / Knowledge of languages /
+Знание языков
+a) ojczysty / mother tongue / родной
+b) inne (dotyczy języków, w których wnioskodawca jest w stanie swobodnie się porozumieć) / other (applies to the languages, in
+which the applicant is able to communicate naturally) / другие (имеются в виду языки, на которых заявитель может свободно
+общаться)
+............................................................................................................................. ........................................................................................
+24. W jakim języku (językach) chciał(a)by Pan(i), aby przeprowadzono przesłuchanie w postępowaniu o udzielenie ochrony
+międzynarodowej? / In which language(s) would you like to be interveiewed in the proceedings concerning international protection? /
+На каком языке (языках) хотели бы Вы чтобы проводить собеседование о предоставлении международной защиты?
+
+B. DANE KURATORA/PRZEDSTAWICIELA ORGANIZACJI MIĘDZYNARODOWEJ LUB POZARZĄDOWEJ, KTÓRY
+SKŁADA WNIOSEK W IMIENIU MAŁOLETNIEGO BEZ OPIEKI / DATA ON GUARDIAN/REPRESENTATIVE OF AN
+INTERNATIONAL OR NON-GOVERNMENTAL ORGANISATION WHO IS SUBMITTING THE APPLICATION ON BEHALF
+OF THE UNACCOMPANIED MINOR / ДАННЫЕ ОПЕКУНА/ПРЕДСТАВИТЕЛЯ МЕЖДУНАРОДНОЙ ИЛИ
+OБЩЕСТВЕННОЙ ОРГАНИЗАЦИИ, КОТОРЫЙ ПОДАЕТ ЗАЯВКУ ОТ ИМЕНИ НЕСОВЕРШЕННОЛЕТНЕГО БЕЗ
+СОПРОВОЖДЕНИЯ
+1. Nazwisko / Surname / Фамилия
+2. Imię (imiona) / Name (names) / Имя (имена)
+3. Nazwa reprezentowanej organizacji / The name
+of the organisation you represent / Название
+представляющей организации
+4. Data i sygnatura orzeczenia sądu o ustanowieniu kuratora / Date and file number of the court decision on the appointment of
+a guardian / Дата и номер решения суда о назначении опекуна
+............................................................................................................................. .............................................................................................
+5. Adres do korespondencji / Mailing address / Адрес для переписки
+a) miejscowość / town (city) / населенный пункт
+b) ulica / street / улица
+c) numer domu / house number / номер дома
+d) numer mieszkania / apartment number / номер
+квартиры
+e) kod pocztowy / postal code / почтовый индекс
+
+C. DANE DOTYCZĄCE OSÓB, W IMIENIU KTÓRYCH WNIOSKODAWCA WYSTĘPUJE / DATA ON THE PERSONS
+ON BEHALF OF WHOM THE APPLICANT IS ACTING / ДАННЫЕ, КАСАЮЩИЕСЯ ЛИЦ, ОТ ИМЕНИ КОТОРЫХ
+ВЫСТУПАЕТ ЗАЯВИТЕЛЬ
+
+Dane dotyczące małżonka wnioskodawcy / Data on the applicant's spouse / Данные, касающиеся супруга(и) заявителя
+
+żona / wife /
+жена
+
+mąż / husband /
+
+b) imię (imiona) i nazwisko w języku ojczystym / name (names) and surname in the mother tongue / имя (имена) и фамилия
+на родном языке
+......................................................................................................................................................................................................................................
+
+Dziennik Ustaw
+
+Poz. 489
+
+nazwisko / surname / фамилия
+
+nazwisko rodowe / family name / родовая
+фамилия
+
+imię (imiona) / name (names) / имя (имена)
+
+inne używane poprzednio nazwiska / other previously used surnames / другие, ранее используемые фамилии
+............................................................................................................................. ................................................................................
+................................................................................................................................................................................ .............................
+
+imię ojca / father’s name / имя отца
+
+imię i nazwisko rodowe matki / mother’s
+name and maiden name / имя и девичья
+фамилия матери
+
+data urodzenia lub wiek / date of birth or
+age / дата рождения или возраст
+
+rok / year / год
+
+miesiąc / month
+/ месяц
+
+dzień / day /
+день
+
+.................... lat / years / лет
+
+miejsce urodzenia / place of birth / место рождения
+– kraj / country / страна
+– region (prowincja) / region (province) /
+область (провинция)
+– miejscowość / town(city) / населенный
+пункт
+
+rysopis / description / cловесный портрет
+
+– wzrost / height / pост
+– kolor oczu / colour of eyes / цвет глаз
+– znaki szczególne / special marks / особые
+приметы
+
+obywatelstwo (obywatelstwa) / citizenship
+(citizenships) / гражданство (гражданства)
+
+m) narodowość / nationality / национальность
+
+rasa lub pochodzenie etniczne / race or ethnic origin / раса или этническое происхождение
+............................................................................................................................. ................................................................................
+
+kraj pochodzenia / country of origin /
+страна происхождения
+
+przynależność wyznaniowa / religious
+affiliation / религиозная принадлежность
+
+q) adres w kraju pochodzenia / address in the country of origin / aдрес в стране происхождения
+− kraj / country / cтрана
+− województwo / obwód /
+prowincja / stan /
+voivodeship / district /
+province / state /
+воеводство / oбласть /
+провинция / штат
+
+Dziennik Ustaw
+
+Poz. 489
+
+− powiat / region /
+dystrykt / hrabstwo /
+county / region / district /
+borough / повят /
+регион / район / округ
+− gmina / municipality /
+гмина
+− miejscowość / city /
+населенный пункт
+− ulica / street / улица
+− numer domu / house
+number / номер дома
+
+− numer mieszkania /
+apartment number /
+номер квартиры
+
+− kod pocztowy / postal
+code / почтовый индекс
+− okres / period / период
+
+od / from / c
+do / to / до
+
+adres w kraju poprzedniego zamieszkania (jeżeli kraj poprzedniego zamieszkania jest inny niż kraj pochodzenia) /
+address in the previous country of residence (if the previous country of residence is different from the country of origin) / aдрес
+в стране предыдущего проживания (если страна предыдущего проживания другая чем страна происхождения)
+− kraj / country / cтрана
+− województwo /
+obwód prowincja /
+stan / voivodeship /
+district / province /
+state / воеводство /
+oбласть / провинция /
+штат
+− powiat / region /
+dystrykt / hrabstwo /
+county / region /
+district / borough /
+повят / регион /
+район / округ
+− gmina / municipality /
+гмина
+− miejscowość / city /
+населенный пункт
+− ulica / street / улица
+− numer domu / house
+number / номер дома
+
+− numer mieszkania /
+apartment number /
+номер квартиры
+
+− kod pocztowy / postal
+code / почтовый
+индекс
+
+Dziennik Ustaw
+
+– 10 –
+
+Poz. 489
+
+posiadane dokumenty potwierdzające tożsamość / documents of identity / имеющиеся документы, удостоверяющие
+личность
+............................................................................................................................. ................................................................................
+................................................................................................................................................................................ .............................
+
+znajomość języków / knowledge of languages / знание языков
+– ojczysty / mother tongue / pодной
+– inne (dotyczy języków, w których małżonek wnioskodawcy jest w stanie swobodnie się porozumieć) / others (it applies
+to the languages in which the applicant’s spouse is able to communicate naturally) / другие (касается языков, на которых
+супруг(а) заявителя может свободно общаться)
+...................................................................................................................................................................................................... .......
+............................................................................................................................ .................................................................................
+
+Dane małoletnich dzieci, w imieniu których wnioskodawca występuje / Data on the minor children on behalf of whom the applicant
+is acting / Данные о несовершеннолетних детях от имени которых выступает заявитель
+Imię (imiona) /
+Name (names) /
+Имя (имена)
+
+Nazwisko / Surname /
+Фамилия
+
+Data urodzenia /
+Date of birth /
+Дата рождения
+
+Płeć /
+Sex /
+
+Imiona rodziców – nie dotyczy wniosku
+obejmującego oboje rodziców / Names of the
+parents – it does not apply to an application
+covering both parents / Имена родителей – не
+касается заявления, которое включает обеих
+родителей
+
+CZĘŚĆ II / PART II / ЧАСТЬ II
+A. INFORMACJE DOTYCZĄCE WYJAZDU WNIOSKODAWCY I OSÓB, W IMIENIU KTÓRYCH WNIOSKODAWCA
+WYSTĘPUJE, Z KRAJU POCHODZENIA / INFORMATION CONCERNING THE DEPARTURE FROM THE COUNTRY OF
+ORIGIN BY THE APPLICANT AND THE PERSONS ON BEHALF OF WHOM THE APPLICANT IS ACTING / ИНФОРМАЦИЯ
+КАСАЮЩАЯСЯ ВЫЕЗДА ЗАЯВИТЕЛЯ И ЛИЦ, ОТ ИМЕНИ КОТОРЫХ ВЫСТУПАЕТ ЗАЯВИТЕЛЬ, ИЗ СТРАНЫ
+ПРОИСХОЖДЕНИЯ
+
+Data wyjazdu / Date of departure / Дата выезда
+
+Sposób wyjazdu / Method of departure / Способ выезда
+
+Nazwa miejsca przekroczenia granicy kraju pochodzenia / Name of the place of crossing the border of the country of origin / Название
+места пересечения границы страны происхождения
+
+rok / year / год
+
+legalny /
+
+legal /
+легальный
+
+miesiąc / month
+/ месяц
+
+dzień / day /
+день
+
+nielegalny /
+illegal /
+нелегальный
+
+............................................................................................................................. ................................................................................................
+............................................................................................................................. ................................................................................................
+
+Środek transportu użyty do przekroczenia granicy kraju pochodzenia / Mean of transportation used to cross the border of the country
+of origin / Транспортное средство, которое было использовано для пересечения границы страны происхождения
+............................................................................................................................. ................................................................................................
+................................................................................................................................................................ .............................................................
+................................................................................................................................................................................. ............................................
+
+Dziennik Ustaw
+
+– 11 –
+
+Poz. 489
+
+Dokument uprawniający do przekroczenia granicy kraju pochodzenia / Document entitling to cross the border the country of origin /
+Документ, дающий право пересечения границы страны происхождения
+............................................................................................................................. ................................................................................................
+............................................................................................................................. ................................................................................................
+.............................................................................................................................................................................................................................
+
+Jeżeli wystąpiły jakiekolwiek problemy z przekroczeniem granicy kraju pochodzenia, proszę podać szczegóły / If there were any
+problems while crossing the border of the country of origin, please provide details / Если произошли какие-либо проблемы при
+пересечении границы страны происхождения, укажите подробности
+............................................................................................................................. ................................................................................................
+............................................................................................................................. ................................................................................................
+............................................................................................................................................................................. ................................................
+
+Czy osoby trzecie odebrały Panu(-ni) lub osobom, w imieniu których Pan(i) występuje, dokumenty tożsamości? / Has anyone taken
+identity documents from you or from the persons on behalf of whom you are acting? / Изъяли ли третьи лица документы,
+удостоверяющие личность, у Вас или лиц от имени которых Вы выступаетe?
+(zaznaczyć znakiem „X” odpowiednią rubrykę) / (tick the appropriate box with “X”) / (обозначить знаком «X» соответствующую графу)
+tak / yes / да
+
+Proszę opisać, w jakiej sytuacji zostały odebrane dokumenty tożsamości, komu, przez kogo i w jakim celu / Please describe the
+situation, when the identity documents were taken, from whom and by whom they were taken and for what purpose / Прошу описать, при
+каких обстоятельствах были изъяты документы, удостоверяющие личность, кем они были изъяты и с какой целью
+............................................................................................................................. ................................................................................................
+................................................................................................................................................................ .............................................................
+................................................................................................................................................................................................... ..........................
+......................................................................................................... ....................................................................................................................
+............................................................................................................................. ................................................................................................
+nie / no / нет
+
+Czy w okresie ostatnich 5 lat Pan(i) lub osoby, w imieniu których Pan(i) występuje, wyjeżdżał(a)/wyjeżdżały z kraju pochodzenia?
+/ Did you or any persons on behalf of whom you are acting leave the country of origin within the last 5 years? / Выезжали ли Вы или лица
+от имени которых Вы выступаетe из страны происхождения в течение последних 5 лет?
+(zaznaczyć znakiem „X” odpowiednią rubrykę) / (tick the appropriate box with “X”) / (обозначить знаком «X» соответствующую графу)
+tak / yes / да
+
+Proszę podać, kto wyjeżdżał, kiedy, na jak długo, do jakiego kraju, w jakim celu / Please state who left, for how long, to which country
+and for what purpose / Прошу указать кто выезжал, когда, на какой период, в какую страну и с какой целью.
+............................................................................................................................. ................................................................................................
+................................................................................................................................................................ .............................................................
+.............................................................................................................................................................................................................................
+
+nie / no / нет
+
+Dziennik Ustaw
+
+– 12 –
+
+Poz. 489
+
+Czy zostały Panu(-ni) lub osobom, w imieniu których Pan(i) występuje, wydane przez organy innych państw wizy lub zezwolenia
+na pobyt? / Did authorities of any other country issue visas or residence permits to you or to the persons on behalf of whom you are
+acting? / Были ли выданы Вам или лицам от имени которых Вы выступаетe визы или разрешения на пребывание, органами других
+государств?
+(zaznaczyć znakiem „X” odpowiednią rubrykę) / (tick the appropriate box with “X”) / (обозначить знаком «X» соответствующую графу)
+tak / yes / да
+
+Proszę podać, komu zostały wydane, kiedy, przez kogo, oraz wskazać nazwę dokumentu / Please state, who they were issued for,
+when, by whom and what document it was / Прошу указать кому были выданы, когда, кем, а также указать название документа
+............................................................................................................................. .............................................................................................
+............................................................................................................................. .............................................................................................
+nie / no / нет
+
+B. INFORMACJE DOTYCZĄCE WJAZDU WNIOSKODAWCY I OSÓB, W IMIENIU KTÓRYCH WNIOSKODAWCA
+WYSTĘPUJE, NA TERYTORIUM RZECZYPOSPOLITEJ POLSKIEJ ORAZ ICH POBYTU NA TYM TERYTORIUM,
+PRZED ZŁOŻENIEM WNIOSKU / INFORMATION CONCERNING THE ENTRY AND STAY OF THE APPLICANT AND THE
+PERSONS ON BEHALF OF WHOM THE APPLICANT IS ACTING ON THE TERRITORY OF THE REPUBLIC OF POLAND PRIOR
+TO SUBMISSION OF THE APPLICATION / ИНФОРМАЦИЯ КАСАЮЩАЯСЯ ВЪЕЗДА ЗАЯВИТЕЛЯ И ЛИЦ ОТ ИМЕНИ
+КОТОРЫХ ЗАЯВИТЕЛЬ ВЫСТУПАЕТ НА ТЕРРИТОРИЮ РЕСПУБЛИКИ ПОЛЬША И ИХ ПРЕБЫВАНИЯ НА ЭТОЙ
+ТЕРРИТОРИИ ДО ПОДАЧИ ЗАЯВКИ
+
+Informacje dotyczące ostatniego wjazdu na terytorium Rzeczypospolitej Polskiej / Information concerning the last entry on the
+territory of the Republic of Poland / Информация касающаяся последнего въезда на территорию Республики Польша
+a) kraj ostatniego pobytu po wyjeździe z kraju pochodzenia, z uwzględnieniem charakteru i celu pobytu / country of the last stay
+after leaving the country of origin, including the nature and purpose of the stay / страна последнего пребывания после выезда из
+страны происхождения, с указанием характера и цели пребывания
+............................................................................................................................. ........................................................................................
+............................................................................................................................. ........................................................................................
+.....................................................................................................................................................................................................................
+b) kraje tranzytu / transit countries / транзитные страны
+............................................................................................................................. ........................................................................................
+............................................................................................................................. ........................................................................................
+.....................................................................................................................................................................................................................
+c) środki transportu użyte do podróży do Rzeczypospolitej Polskiej / means of transportation used during the journey to the Republic
+of Poland / транспортные средства, использованные для поездки в Республику Польша
+............................................................................................................................. ........................................................................................
+............................................................................................................................. ........................................................................................
+.....................................................................................................................................................................................................................
+d) data wjazdu / date of entry / дата въезда
+
+rok / year / год
+
+miesiąc / month
+/ месяц
+
+dzień / day /
+день
+
+e) miejsce wjazdu / place of entry / место въезда
+f) sposób wjazdu / method of entry / способ въезда
+
+legalny / legal /
+легальный
+
+nielegalny / illegal / нелегальный
+
+Dziennik Ustaw
+
+– 13 –
+
+Poz. 489
+
+g) dokument uprawniający do wjazdu na terytorium Rzeczypospolitej Polskiej / document entitling to the entry on the territory of
+the Republic of Poland / документ, дающий право на въезд на территорию Республики Польша
+............................................................................................................................. ........................................................................................
+........................................................................................................................................................................ .............................................
+.....................................................................................................................................................................................................................
+
+Informacje dotyczące pobytu na terytorium Rzeczypospolitej Polskiej / Information concerning the stay on the territory of the Republic
+of Poland / Информация касающаяся пребывания на территории Республики Польша
+a) Czy w okresie ostatnich 5 lat Pan(i) lub osoby, w imieniu których Pan(i) występuje, przebywał(a)/przebywały na terytorium
+Rzeczypospolitej Polskiej? / Have you or has any person on behalf of whom you are acting stayed on the territory of the Republic
+of Poland within the last 5 years? / Пребывали ли Вы или лица от имени которых Вы выступаетe в течение последних 5 лет на
+территории Республики Польша?
+(zaznaczyć znakiem „X” odpowiednią rubrykę) / (tick the appropriate box with “X”) / (обозначить знаком «X» соответствующую графу)
+
+tak / yes / да
+
+Proszę podać okres i cel pobytu w odniesieniu do każdej osoby, której dotyczy wniosek / Please state the period and the purpose
+of stay for each person included in this application / Укажите период и цель пребывания каждого лица, которого касается данное
+заявление
+............................................................................................................................. .......................................................................................
+......................................................................................................................................................................... ...........................................
+....................................................................................................................................................................................................................
+nie / no / нет
+
+b) Czy kiedykolwiek wydano wobec Pana(-ni) decyzję zobowiązującą do powrotu do kraju pochodzenia z terytorium
+Rzeczypospolitej Polskiej lub innego kraju Unii Europejskiej? / Have you ever been issued any decisions on imposing the return
+obligation from the territory of the Republic of Poland or any other European Union Member State? / Было ли вынесено когда-либо
+в отношении Вас решение, предписывающее возвращение в страну происхождения с территории Республики Польша или из
+другой страны Европейского Союза?
+(zaznaczyć znakiem „X” odpowiednią rubrykę) / (tick the appropriate box with “X”) / (обозначить знаком «X» соответствующую графу)
+tak / yes / да
+
+nie / no / нет
+
+c) Czy aktualny pobyt na terytorium Rzeczypospolitej Polskiej Pana(-ni) i osób, w imieniu których Pan(i) występuje, jest legalny?
+/ Is your current stay on the territory of the Republic of Poland or the current stay of the persons on behalf of whom you are acting
+legal? / Является ли Ваше пребывание и лиц от имени которых Вы выступаетe в настоящий момент на территории Республики
+Польша легальным?
+(zaznaczyć znakiem „X” odpowiednią rubrykę) / (tick the appropriate box with “X”) / (обозначить знаком «X» соответствующую графу)
+
+tak / yes / да
+
+Proszę podać podstawę pobytu (wiza, zezwolenie na pobyt czasowy, zgoda na pobyt ze względów humanitarnych, zgoda na
+pobyt tolerowany, inna podstawa pobytu) w odniesieniu do każdej osoby, której dotyczy wniosek / Please specify the basis of
+the stay (visa, temporary residence permit, permission to stay for humanitarian reasons, tolerated stay permit, other) for each person
+included in this application / Укажите основания пребывания (виза, разрешение на временное пребывание, согласие на
+пребывание по гуманитарным соображениям, согласие на допустимое пребывание, прочие) для каждого лица, которого
+касается данное заявление.
+............................................................................................................................. .......................................................................................
+............................................................................................................................. .......................................................................................
+nie / no / нет
+
+Dziennik Ustaw
+
+– 14 –
+
+Poz. 489
+
+Proszę podać dzień, od którego pobyt na terytorium Rzeczypospolitej Polskiej jest nielegalny, w odniesieniu do każdej osoby,
+której dotyczy wniosek / Please state the date as of which the stay on the territory of the Republic of Poland is illegal for each person
+included in this application / Укажите день, начиная с которого пребывание на территории Республики Польша считается
+нелегальным для каждого лица, которого касается данное заявление.
+............................................................................................................................. .......................................................................................
+............................................................................................................................. .......................................................................................
+d) Aktualne lub deklarowane miejsce pobytu na terytorium Rzeczypospolitej Polskiej / The current or declared place of residence
+on the territory of the Republic of Poland / Актуальное или декларируемое место жительства на территории Республики
+Польша
+
+ośrodek recepcyjny w ………………………………….…………. / reception centre in …………………………… /
+центр приема в …………………………………………………
+
+strzeżony ośrodek dla cudzoziemców w …………………………………..…………………….….. / guarded centre for
+foreigners in ………….…..…………………………………………………….… / oхраняемый пункт для иностранцев
+в ………………………………………………..…….
+
+areszt dla cudzoziemców w ……………………………………………………………. / detention centre for foreigners
+in …….…..……………………………………… / арест для иностранцев в ………...…………………………………
+
+inne miejsce pobytu / other place of residence / другое место пребывания
+
+miejscowość / town (city) / населенный пункт
+ulica / street / yлица
+numer domu / house number / номер дома
+numer mieszkania / apartment number / номер
+квартиры
+
+kod pocztowy / postal code / почтовый индекс
+
+Określenie miejsca pobytu (mieszkanie prywatne, hotel, dom studencki) / Type of the place of residence (private apartment, hotel,
+student's hostel) / Определение места проживания (частная квартира, гостиница, студенческое общежитие)
+
+– adres do korespondencji, jeżeli jest inny niż wyżej wymieniony / mailing address (if other than mentioned above) / aдрес для
+переписки (если отличается от указанного выше)
+miejscowość / town (city) / населенный пункт
+ulica / street / улица
+numer domu / house number / номер дома
+numer mieszkania / apartment number / номер
+квартиры
+
+kod pocztowy / postal code / почтовый индекс
+
+Dokumenty potwierdzające tożsamość, wydane przez władze Rzeczypospolitej Polskiej / Identity documents issued by the authorities
+of the Republic of Poland / Документы, удостоверяющие личность, выданные властями Республики Польша
+a) karta pobytu / residence card / вид на
+жительство
+– seria / series / серия
+
+Dziennik Ustaw
+
+– 15 –
+
+Poz. 489
+
+– numer / number / номер
+– data wydania / date of issue / дата выдачи
+– data upływu ważności / expiry date / дата
+истечения срока действия
+
+rok / year / год
+
+rok / year / год
+
+miesiąc / month
+/ месяц
+miesiąc / month
+/ месяц
+
+dzień / day /
+день
+dzień / day /
+день
+
+– organ wydający / issuing authority /
+орган выдачи документa
+
+b) inne dokumenty potwierdzające tożsamość / other documents confirming the identity / другие документы, удостоверяющие
+личность
+............................................................................................................................. ................................................................................
+c) nie wydano / not issued / не выдан
+
+CZĘŚĆ III / PART III / ЧАСТЬ III
+INFORMACJE DOTYCZĄCE STANU ZDROWIA WNIOSKODAWCY I OSÓB, W IMIENIU KTÓRYCH WNIOSKODAWCA
+WYSTĘPUJE, ORAZ DOZNANEJ PRZEZ NICH PRZEMOCY / INFORMATION CONCERNING HEALTH CONDITION AND
+VIOLENCE SUFFERED BY THE APPLICANT AND THE PERSONS ON BEHALF OF WHOM THE APPLICANT IS ACTING /
+ИНФОРМАЦИЯ, КАСАЮЩАЯСЯ СОСТОЯНИЯ ЗДОРОВЬЯ ЗАЯВИТЕЛЯ И ЛИЦ ОТ ИМЕНИ КОТОРЫХ ВЫСТУПАЕТ
+ЗАЯВИТЕЛЬ, А ТАКЖЕ ПЕРЕНЕСЕННОМ НАСИЛИЕ
+
+Czy Pan(i) lub osoba, w imieniu której Pan(i) występuje, ma jakieś problemy ze zdrowiem? / Do you or any person on behalf of
+whom you are acting have any health related problems? / Имеете ли Вы или лицo от имени которого Вы выступаетe какие-либо
+проблемы со здоровьем?
+(zaznaczyć znakiem „X” odpowiednią rubrykę) / (tick the appropriate box with “X”) / (обозначить знаком «X» соответствующую графу)
+tak / yes / да
+
+Proszę wskazać tę osobę i określić, jaki ma problem ze zdrowiem / Please indicate that person and describe what health problem he/she
+has / Укажите лицо и определите какя у него/нее проблема со здоровьем
+............................................................................................................................. ..............................................................................................
+.................................................................................................................................................................. .........................................................
+nie / no / нет
+
+Czy Pan(i) lub osoba, w imieniu której Pan(i) występuje, jest osobą niepełnosprawną? / Are you or is any person on behalf of whom
+you are acting disabled? / Являетесь ли Вы или лицo от имени которого Вы выступаетe инвалидом?
+(zaznaczyć znakiem „X” odpowiednią rubrykę) / (tick the appropriate box with “X”) / (обозначить знаком «X» соответствующую графу)
+
+tak / yes / да
+
+Proszę wskazać tę osobę, określić rodzaj niepełnosprawności oraz jej stopień / Please indicate that person and define the type and
+level of disability / Укажите лицо, вид и степень инвалидности
+............................................................................................................................. ............................................................................................
+.................................................................................................................................................................... .....................................................
+nie / no / нет
+
+Dziennik Ustaw
+
+– 16 –
+
+Poz. 489
+
+Czy Pani lub osoba, w imieniu której Pan(i) występuje, jest w ciąży? / Are you or is any person on behalf of whom you are acting
+pregnant? / Являетесь Вы или лицо, от имени которого Вы выступаете, в состоянии беременности?
+(zaznaczyć znakiem „X” odpowiednią rubrykę) / (tick the appropriate box with “X”) / (обозначить знаком «X» соответствующую графу)
+tak / yes / да
+
+Proszę wskazać kto / Please state who / Прошу указать кто
+…………………………………………………………………………………………………………………………………………………
+nie / no / нет
+
+Czy Pan(i) lub osoba, w imieniu której Pan(i) występuje, kiedykolwiek doświadczył(a) przemocy fizycznej, w tym seksualnej,
+a także ze względu na płeć, orientację seksualną i tożsamość płciową? / Have you or has any person on behalf of whom you are acting
+ever experienced physical violence, including acts of sexual violence, as well as caused by gender, sexual orientation or gender identity? /
+Применялось ли по отношению к Вам или лицу от имени которого Вы выступаетe физическое насилие, в том числе сексуальное,
+а также по причине половой принадлежности, сексуальной ориентации и половой идентичности?
+(zaznaczyć znakiem „X” odpowiednią rubrykę) / (tick the appropriate box with “X”) / (обозначить знаком «X» соответствующую графу)
+tak / yes / да
+
+Proszę wskazać kto i podać okoliczności związane z doświadczoną przemocą (kto był sprawcą/sprawcami przemocy, kiedy i gdzie
+miało to miejsce, jakie były powody poddania przemocy oraz inne istotne okoliczności) / Please state who it was and describe all the
+circumstances related to the experienced violence (who the perpetrator/perpetrators was/were, when and where it happened, what the reason
+of the violence was and any other relevant facts) / Прошу указать по отношениу к кому и описать подробности, связанные
+с испытанным насилием (кто совершил насилие, когда и где это произошло, причины насилия, а также другие существенные
+обстоятельства)
+............................................................................................................................. ................................................................................................
+............................................................................................................................. ................................................................................................
+............................................................................................................................. ................................................................................................
+............................................................................................................................. ................................................................................................
+............................................................................................................................. ................................................................................................
+............................................................................................................................. ................................................................................................
+nie / no / нет
+
+Czy Pan(i) lub osoba, w imieniu której Pan(i) występuje, kiedykolwiek doświadczył(a) przemocy psychicznej, w tym seksualnej,
+a także ze względu na płeć, orientację seksualną i tożsamość płciową? Czy kiedykolwiek znalazł(a) się Pan(i) w sytuacji, która
+zagrażała życiu lub zdrowiu Pana(-ni) lub osób Panu(-ni) bliskich? / Have you or has any person on behalf of whom you are acting
+ever experienced psychological violence, including acts of sexual violence, as well as caused by gender, sexual orientation or gender
+identity? Have you or has anyone who is close to you experienced a life- or health-threatening event? / Применялось ли по отношению
+к Вам или лицу от имени которого Вы выступаетe психическое насилие, в том числе сексуальное, по причине половой
+принадлежности, сексуальной ориентации и половой идентичности? Пребывали ли Вы когда-либо в ситуации, угрожающей
+Вашей жизни и здоровью или Ваших близких?
+(zaznaczyć znakiem „X” odpowiednią rubrykę) / (tick the appropriate box with “X”) / (обозначить знаком «X» соответствующую графу)
+tak / yes / да
+
+Dziennik Ustaw
+
+– 17 –
+
+Poz. 489
+
+Proszę wskazać kto i podać okoliczności związane z doświadczoną przemocą (kto był sprawcą/sprawcami przemocy, kiedy i gdzie
+miało to miejsce, jakie były powody poddania przemocy oraz inne istotne okoliczności) / Please state who it was and describe all the
+circumstances related to the experienced violence (who the perpetrator/perpetrators was/were, when and where it happened, what the
+reason of the violence was and any other relevant facts) / Прошу указать по отношениу к кому и описать подробности, связанные
+с испытанным насилием (кто совершил насилие, когда и где это произошло, причины насилия, а также другие существенные
+обстоятельства)
+............................................................................................................................. ...............................................................................................
+................................................................................................................................................................. ...........................................................
+..................................................................................................................................................................................................... .......................
+............................................................................................................ ................................................................................................................
+............................................................................................................................. ...............................................................................................
+............................................................................................................................. ...............................................................................................
+nie / no / нет
+
+CZĘŚĆ IV / PART IV / ЧАСТЬ IV
+POWODY UBIEGANIA SIĘ PRZEZ WNIOSKODAWCĘ LUB OSOBY, W IMIENIU KTÓRYCH WNIOSKODAWCA
+WYSTĘPUJE, O UDZIELENIE OCHRONY MIĘDZYNARODOWEJ / REASONS FOR APPLYING FOR INTERNATIONAL
+PROTECTION BY THE APPLICANT AND THE PERSONS ON BEHALF OF WHOM THE APPLICANT IS ACTING / ПРИЧИНЫ
+ХОДАТАЙСТВА ЗАЯВИТЕЛЯ ИЛИ ЛИЦA ОТ ИМЕНИ КОТОРОГО ВЫСТУПАЕТ ЗАЯВИТЕЛЬ О ПРЕДОСТАВЛЕНИЕ
+МЕЖДУНАРОДНОЙ ЗАЩИТЫ
+
+Proszę podać, wykorzystując dowolną liczbę dodatkowych arkuszy, powody ubiegania się o udzielenie ochrony międzynarodowej.
+Proszę podać wszelkie istotne informacje dotyczące m.in. rasy, narodowości lub pochodzenia etnicznego, wyznania, przynależności
+do określonej grupy społecznej lub przekonań politycznych Pana(-ni) oraz osób, w imieniu których Pan(i) występuje / Please state,
+using any number of additional sheets, reasons for applying for international protection. Please provide all the important information
+concerning, inter alia, race, nationality or ethnic background, religion, membership in the particular social group or political views of
+yourself and the persons on behalf of whom you are acting / Укажите, используя произвольное количество дополнительных листов
+бумаги, причины ходатайства о предоставление международной защиты. Предоставьте каждую существенную информацию,
+а именно касающуюся в том числе расы, национальности или этнического происхождения, вероисповедания, принадлежности
+к определенной социальной группе, политических убеждений лиц, охваченных заявлением
+............................................................................................................................. ...............................................................................................
+................................................................................................................................................................. ...........................................................
+..................................................................................................................................................................................................... .......................
+............................................................................................................ ................................................................................................................
+............................................................................................................................. ...............................................................................................
+............................................................................................................................. ...............................................................................................
+............................................................................................................................. ...............................................................................................
+............................................................................................................................. ...............................................................................................
+............................................................................................................................................................. ...............................................................
+................................................................................................................................................................................................. ...........................
+........................................................................................................ ....................................................................................................................
+............................................................................................................................. ...............................................................................................
+............................................................................................................................. ...............................................................................................
+
+Dziennik Ustaw
+
+– 18 –
+
+Poz. 489
+
+............................................................................................................................. ...............................................................................................
+................................................................................................................................................................. ...........................................................
+..................................................................................................................................................................................................... .......................
+............................................................................................................ ................................................................................................................
+............................................................................................................................. ...............................................................................................
+............................................................................................................................. ...............................................................................................
+............................................................................................................................. ...............................................................................................
+
+Czy Pan(i) lub osoby, w imieniu których Pan(i) występuje, obawia/obawiają się powrotu do kraju pochodzenia? / Are you or any
+person on behalf of whom you are acting afraid of returning to the country of origin? / Опасаетесь ли Вы или лицa от имени которых
+выступаетe возвращения в страну происхождения?
+(zaznaczyć znakiem „X” odpowiednią rubrykę) / (tick the appropriate box with “X”) / (обозначить знаком «X» соответствующую графу)
+tak / yes / да
+
+Proszę wskazać, kto, kogo i czego się obawia / Please state who is afraid of whom and what / Прошу указать кто, кого и чего опасается
+............................................................................................................................. ...............................................................................................
+................................................................................................................................................................. ...........................................................
+..................................................................................................................................................................................................... .......................
+............................................................................................................ ................................................................................................................
+............................................................................................................................. ...............................................................................................
+nie / no / нет
+
+Czy władze Pana(-ni) kraju pochodzenia są w stanie udzielić Panu(-ni) lub osobom, w imieniu których Pan(i) występuje, ochrony
+w razie powrotu do kraju pochodzenia? / Are the authorities of your country of origin capable of protecting you or the persons on behalf
+of whom you are acting in case of returning to the country of orgin? / Способны ли власти страны Вашего происхождения предоставить
+защиту Вам или лицам от имени которых выступаетe в случае возвращения в страну происхождения?
+(zaznaczyć znakiem „X” odpowiednią rubrykę) / (tick the appropriate box with “X”) / (обозначить знаком «X» соответствующую графу)
+
+tak / yes / да
+
+nie / no / нет
+
+Proszę uzasadnić swoją odpowiedź / Please explain / Прошу обосновать свой ответ
+............................................................................................................................. ...............................................................................................
+................................................................................................................................................................. ...........................................................
+..................................................................................................................................................................................................... .......................
+............................................................................................................ ................................................................................................................
+............................................................................................................................. ...............................................................................................
+
+Czy istniała lub nadal istnieje możliwość znalezienia schronienia w innej części kraju pochodzenia? / Was there or is there still
+a chance to find protection in another part of your country of origin? / Существовала ли или существует возможность найти убежище
+в другой части Вашей страны происхождения?
+(zaznaczyć znakiem „X” odpowiednią rubrykę) / (tick the appropriate box with “X”) / (обозначить знаком «X» соответствующую графу)
+tak / yes / да
+
+nie / no / нет
+
+Dziennik Ustaw
+
+– 19 –
+
+Poz. 489
+
+Proszę uzasadnić swoją odpowiedź / Please explain / Обоснуйте свой ответ
+............................................................................................................................. ...............................................................................................
+................................................................................................................................................................. ...........................................................
+..................................................................................................................................................................................................... .......................
+............................................................................................................ ................................................................................................................
+............................................................................................................................. ...............................................................................................
+............................................................................................................................. ...............................................................................................
+............................................................................................................................. ...............................................................................................
+............................................................................................................................. ...............................................................................................
+
+Czy Pan(i) lub członek Pana(-ni) rodziny był(a) kiedykolwiek zatrzymany(-na) lub aresztowany(-na) w jakimkolwiek innym kraju
+niż Rzeczpospolita Polska? / Have you or has any member of your family ever been detained or arrested in any country other than the
+Republic of Poland? / Были ли Вы или член Вашей семьи когда-либо задержаны или арестованы в какой-либо другой стране, кроме
+Республики Польша?
+(zaznaczyć znakiem „X” odpowiednią rubrykę) / (tick the appropriate box with “X”) / (обозначить знаком «X» соответствующую графу)
+tak / yes / да
+
+Proszę wskazać organ prowadzący postępowanie, przyczynę wszczęcia postępowania, treść wydanego orzeczenia oraz to, wobec
+kogo zapadło i czy zostało wykonane / Please indicate the authority conducting the proceedings, the reason for the proceedings, the content
+of the judgment, to whom it was passed and if it has been executed / Укажите орган, занимающийся делом, причины заведения дела,
+содержание решения, а также по отношению к кому было принято и было ли исполнено
+............................................................................................................................. ...............................................................................................
+................................................................................................................................................................. ...........................................................
+..................................................................................................................................................................................................... .......................
+............................................................................................................ ................................................................................................................
+............................................................................................................................. ...............................................................................................
+............................................................................................................................. ...............................................................................................
+nie / no / нет
+
+nie wiem / i don’t know / я не знаю
+
+Czy wobec Pana(-ni) lub członka Pana(-ni) rodziny byłо kiedykolwiek prowadzone postępowanie karne w jakimkolwiek innym
+kraju niż Rzeczpospolita Polska? / Have you or has any member of your family ever had any criminal proceedings pending in any
+country other than the Republic of Poland? / Было ли когда-либо в отношении Вас или членa Вашей семьи открыто уголовное
+производство в какой-либо иной стране, кроме Республики Польша?
+(zaznaczyć znakiem „X” odpowiednią rubrykę) / (tick the appropriate box with “X”) / (обозначить знаком «X» соответствующую графу)
+tak / yes / да
+
+Dziennik Ustaw
+
+– 20 –
+
+Poz. 489
+
+Proszę wskazać organ prowadzący postępowanie, przyczynę wszczęcia postępowania, treść wydanego orzeczenia oraz to, wobec
+kogo zapadło i czy zostało wykonane / Please indicate the authority conducting the proceedings, the reason for the proceedings, the
+content of the judgment, to whom it was passed and if it has been executed / Укажите орган, занимающийся делом, причины заведения
+дела, содержание решения, а также по отношению к кому было принято и было ли исполнено
+............................................................................................................................. ...............................................................................................
+................................................................................................................................................................. ...........................................................
+..................................................................................................................................................................................................... .......................
+............................................................................................................ ................................................................................................................
+............................................................................................................................. ...............................................................................................
+nie / no / нет
+
+nie wiem / i don’t know / я не знаю
+
+Czy Pan(i) lub członek Pana(-ni) rodziny był(a) kiedykolwiek skazany(-na) wyrokiem sądu w jakimkolwiek innym kraju niż
+Rzeczpospolita Polska? / Have you or has any member of your family ever been sentenced by court in any country other than the Republic
+of Poland? / Были ли Вы или член Вашей семьи осуждены приговором суда в какой-либо другой стране, кроме Республики
+Польша?
+(zaznaczyć znakiem „X” odpowiednią rubrykę) / (tick the appropriate box with “X”) / (обозначить знаком «X» соответствующую графу)
+
+tak / yes / да
+
+Proszę wskazać organ prowadzący postępowanie, przyczynę wszczęcia postępowania, treść wydanego orzeczenia oraz to, wobec
+kogo zapadło i czy zostało wykonane / Please indicate the authority conducting the proceedings, the reason for the proceedings, the
+content of the judgment, to whom it was passed and if it has been executed / Укажите орган, занимающийся делом, причины заведения
+дела, содержание решения, а также по отношению к кому было принято и было ли исполнено
+............................................................................................................................. ...............................................................................................
+................................................................................................................................................................. ...........................................................
+..................................................................................................................................................................................................... .......................
+............................................................................................................ ................................................................................................................
+nie / no / нет
+
+nie wiem / i don’t know / я не знаю
+
+Czy Pan(i) lub członek Pana(-ni) rodziny należał(a) kiedykolwiek do jakiejkolwiek organizacji lub ugrupowania w Pana(-ni) kraju
+pochodzenia, takich jak organizacje lub partie polityczne lub związki zawodowe, lub był(a) powiązany(-na) z taką organizacją lub
+ugrupowaniem? / Have you or has any member of your family ever belonged to any organisation or group in your country of origin, for
+example a political organisation or party or a trade union or have you ever been associated with such an organisation or group? /
+Принадлежали ли Вы или кто-нибудь из членов Вашей семьи когда-либо к какой-либо организации или обществу в стране
+Вашего происхождения, таким как: политические организации или партии либо профсоюзы, - либо имели ли Вы или кто-нибудь
+из членов Вашей семьи когда-либо отношение к подобного рода организациям и обществам?
+(zaznaczyć znakiem „X” odpowiednią rubrykę) / (tick the appropriate box with “X”) / (обозначить знаком «X» соответствующую графу)
+tak / yes / да
+
+nie / no / нет
+
+Dziennik Ustaw
+
+– 21 –
+
+Poz. 489
+
+Jeżeli tak, proszę dla każdej ze wskazanych osób wypełnić poniższą tabelę / If so, please fill in the table below for each person
+concerned / Если да, то прошу для каждого из указанных лиц заполнить ниже приведенную таблицу.
+Imię i nazwisko
+osoby / Name and
+surname of that
+person / Имя и
+фамилия лица
+
+Stopień
+pokrewieństwa
+z wnioskodawcą /
+Degree of kinship
+with the
+applicant /
+Степень родства
+с заявителем
+
+Okres
+działalności
+(od – do) /
+Period of
+activity (from –
+to) / Период
+деятельности
+(с – до)
+
+Nazwa organizacji (nazwa
+oryginalna oraz skrót tej
+nazwy) / Name of the
+organisation (original name and
+its abbreviation) / Название
+организации (полное
+название, а также сокращение
+этого названия)
+
+Rodzaj
+organizacji /
+Type of the
+organisation /
+организации
+
+Sprawowana
+funkcja /
+Function held /
+Выполняемая
+функция
+
+Czy Pan(i) lub członek Pana(-ni) rodziny nadal działa w jakiejkolwiek organizacji lub ugrupowaniu w Pana(-ni) kraju
+pochodzenia, takich jak organizacje lub partie polityczne lub związki zawodowe, lub w inny sposób jest powiązany(-na) z taką
+organizacją lub ugrupowaniem? / Are you or is any member of your family still active in any organisation or group in your country of
+origin, for example a political organization or party or a trade union, or are you or is any member of your family in any other way associated
+with such an organisation or group? / Принимаете все еще участие Вы или член Вашей семьи в какoй-либо организации или
+обществe в стране Вашего происхождения, таким как: политические организации или партии либо профсоюзы, - либо имеeтe ли
+Вы или кто-нибудь из членов Вашей семьи когда-либо отношение к подобного рода организациям и обществам?
+tak / yes / да
+
+nie / no / нет
+
+Proszę wskazać, kogo dotyczy odpowiedź / Please indicate the person concerned / Прошу указать кого касается ответ
+………………………………………………………………………………………………………………………………………………………
+
+CZĘŚĆ V / PART V / ЧАСТЬ V
+INNE INFORMACJE / OTHER INFORMATION / ДРУГАЯ ИНФОРМАЦИЯ
+1. Czy kiedykolwiek wobec Pana(-ni) lub osób, w imieniu których Pan(i) występuje, było prowadzone postępowanie karne
+w Rzeczypospolitej Polskiej? / Have you or has any person on behalf of whom you are acting ever had any criminal proceedings pending
+in the Republic of Poland? / Было ли когда-либо в отношении Вас или лиц от имени которых выступаетe заведено уголовное дело
+в Республике Польша?
+(zaznaczyć znakiem „X” odpowiednią rubrykę) / (tick the appropriate box with “X”) / (обозначить знаком «X» соответствующую графу)
+tak / yes / да
+
+Proszę wskazać organ prowadzący postępowanie, przyczynę wszczęcia postępowania, treść wydanego orzeczenia oraz to, wobec
+kogo zapadło i czy zostało wykonane / Please indicate the authority conducting the proceedings, the reason for the proceedings, the content
+of the judgment, to whom it was passed and if it has been executed / Укажите орган, занимающийся делом, причины заведения дела,
+содержание решения, а также по отношению к кому было принято и было ли исполнено
+............................................................................................................................. ...............................................................................................
+................................................................................................................................................................. ...........................................................
+..................................................................................................................................................................................................... .......................
+............................................................................................................ ................................................................................................................
+............................................................................................................................. ...............................................................................................
+nie / no / нет
+
+Dziennik Ustaw
+
+– 22 –
+
+Poz. 489
+
+2. Czy Pan(i) lub członek Pana(-ni) rodziny* ubiegał(a) się wcześniej o udzielenie ochrony międzynarodowej w Rzeczypospolitej
+Polskiej lub w innym kraju? / Have you or has any memeber of your family* ever applied for international protection in the Republic of
+Poland or in any other country? / Ходатайствовали ли ранее Вы или член Вашей семьи* о предоставление международной защиты
+в Республике Польша или в другой стране?
+(zaznaczyć znakiem „X” odpowiednią rubrykę) / (tick the appropriate box with “X”) / (обозначить знаком «X» соответствующую графу)
+tak / yes / да
+
+Proszę wskazać, kogo dotyczy odpowiedź, i podać następujące informacje / Please indicate, who it was and provide the following
+information / Прошу указать кого касается ответ и предоставить следующую информацию
+…………………………………………………………………………………………………………………………………………………
+…………………………………………………………………………………………………………………………………………………
+
+Kraj /
+Country /
+Страна
+
+Rok /
+Year /
+
+Rodzaj decyzji (pozytywna, negatywna, brak
+decyzji) / Type of the decision (positive,
+negative, no decision) / Вид решения
+(положительное, отрицательное, отсутствие
+решения)
+
+Czy po wydaniu decyzji ostatecznej Pan(i) lub członek
+Pana(-ni) rodziny powrócił do kraju pochodzenia? /
+Did you or any memeber of your family return to the
+country of origin after the final decision had been issued? /
+После выдачи окончательного решения
+вернулись ли Вы или член Вашей семьи в страну
+происхождения?
+
+nie / no / нет
+* Zobacz pkt 5 pouczenia / See point 5 of the instruction / Cмoтри пункт 5 инструкции.
+
+Czy ktokolwiek z członków Pana(-ni) rodziny*, w tym krewnych**, w przypadku małoletniego bez opieki, przebywa na terytorium
+Rzeczypospolitej Polskiej lub innego państwa członkowskiego Unii Europejskiej? / Does any member of your family*, including
+relatives**, in case of an unnaccompanied minor, reside on the territory of the Republic of Poland or any other European Union Member
+State? / Находится ли кто-либо из членов Вашей семьи*, в том числе родственников** в случае несовершеннолетнего без
+попечительства, на территории Республики Польша или другой страны-члена Европейского Союза?
+(zaznaczyć znakiem „X” odpowiednią rubrykę) / (tick the appropriate box with “X”) / (обозначить знаком «X» соответствующую графу)
+
+tak / yes / да
+
+nie / no / нет
+
+Proszę podać ich dane / Please provide their data / Предоставьте их данные
+Imię (imiona) /
+Name (names /
+Имя (имена)
+
+Nazwisko /
+Surname /
+Фамилия
+
+Data i miejsce
+urodzenia / Date and
+place of birth / Дата
+и место рождения
+
+Stopień
+pokrewieństwa /
+Degree of kinship /
+Степень родства
+
+* Zobacz pkt 5 pouczenia / See point 5 of the instruction / Cмoтри пункт 5 инструкции.
+** Zobacz pkt 6 pouczenia / See point 6 of the instruction / Cмoтри пункт 6 инструкции.
+
+Adres miejsca
+zamieszkania /
+Residence address /
+Адрес проживания
+
+Tytuł prawny do
+pobytu / Legal title to
+stay / Юридическая
+основа для пребывания
+
+Dziennik Ustaw
+
+– 23 –
+
+Poz. 489
+
+WZÓR PODPISU / SIGNATURE SPECIMEN / ОБРАЗЕЦ ПОДПИСИ
+
+podpis wnioskodawcy / applicant’s signature / подпись заявителя
+Podpis nie może wychodzić poza ramki.
+The signature may not exceed the box.
+Подпись не должна выходить за границы рамки.
+
+……………………………………………………….
+
+data i podpis wnioskodawcy
+date and applicant’s signature
+дата и подпись заявителя
+
+……………………………………………………….
+
+……………………………………………………….
+
+stanowisko służbowe, imię, nazwisko oraz podpis osoby
+przyjmującej wniosek
+position, name, surname and signature of the person accepting the
+application
+должность, имя, фамилия и подпись лица, принимающего
+заявку
+
+imię i nazwisko oraz podpis tłumacza
+name, surname and the signature of the interpreter
+имя и фамилия, а также подпись переводчика
+
+Dziennik Ustaw
+
+– 24 –
+
+Poz. 489
+
+POUCZENIE / INSTRUCTION / ИНСТРУКЦИЯ
+
+Wyrażenie zgody przez małżonka na złożenie wniosku w jego imieniu jest równoznaczne z udzieleniem wnioskodawcy pełnomocnictwa, w tym także
+do działania w imieniu dzieci małżonka. / Giving permission by the applicant’s spouse to submit an application on behalf of him/her is considered as granting
+a power of attorney, also to represent the spouse’s underage children. / Выражение супругом(ой) согласия на подачу заявления от его (ее) имени является
+равносильным уполномочению заявителя действовать, в том числе от имени детей супруга(и).
+Wniosek wypełnia się w języku polskim. / The application should be filled in in Polish. / Заявку заполняется на польском языке.
+Kwestionariusz należy wypełnić czytelnie, drukowanymi literami wpisywanymi w odpowiednie kratki. / The application should be filled in legibly, in
+printed letters written into appropriate boxes. / Анкету необходимо заполнить разборчиво, печатными буквами, вписанными в соответствующие
+клетки.
+Należy wypełnić wszystkie wymagane rubryki. Szef Urzędu do Spraw Cudzoziemców pozostawia bez rozpoznania wniosek, który nie zawiera imienia
+i nazwiska wnioskodawcy lub określenia kraju pochodzenia, a braków tych nie można usunąć w wyniku czynności podjętych na podstawie innych
+przepisów. / All required fields should be filled in. The Head of the Office for Foreigners disregards any application that does not contain the name and
+surname of the applicant or the country of origin, and these deficiencies cannot be removed as a result of actions taken on the basis of other
+regulations. / Следует заполнить все обязательные графы. Главa Управления по делам Иностранцев оставляет без рассмотрения заявление,
+в котором не указаны имя и фамилия заявителя или страна происхождения, недостатки этой информации нельзя устранить в результате действий
+предпринятых на основании других положений.
+W części V w pkt 2 i 3 formularza członek rodziny oznacza, zgodnie z art. 2 lit. g rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 604/2013
+z dnia 26 czerwca 2013 r. w sprawie ustanowienia kryteriów i mechanizmów ustalania państwa członkowskiego odpowiedzialnego za rozpatrzenie
+wniosku o udzielenie ochrony międzynarodowej złożonego w jednym z państw członkowskich przez obywatela państwa trzeciego lub bezpaństwowca
+(wersja przekształcona), następujących członków rodziny wnioskodawcy, którzy przebywają na terytorium państw członkowskich: małżonka
+wnioskodawcy lub jego partnera stanu wolnego, z którym pozostaje on w stałym związku, w przypadku gdy zgodnie z prawem lub praktyką
+zainteresowanego państwa członkowskiego związki niemałżeńskie są traktowane w sposób porównywalny z małżeństwami na mocy przepisów tego
+państwa członkowskiego odnoszących się do obywateli państw trzecich; małoletnie dzieci pochodzące ze związków, o których mowa powyżej, lub
+małoletnie dzieci wnioskodawcy, pod warunkiem że nie pozostają w związku małżeńskim, oraz bez względu na to, czy urodziły się one w związku
+małżeńskim czy poza nim lub czy zostały przysposobione zgodnie z przepisami prawa krajowego; jeżeli wnioskodawca jest małoletnim i nie pozostaje
+w związku małżeńskim – ojciec, matka lub inna dorosła osoba odpowiedzialna za wnioskodawcę z mocy prawa lub zgodnie z praktyką państwa
+członkowskiego, w którym ta dorosła osoba przebywa; jeżeli beneficjent ochrony międzynarodowej jest małoletnim i nie pozostaje w związku
+małżeńskim – ojciec, matka lub inna dorosła osoba odpowiedzialna za niego z mocy prawa lub zgodnie z praktyką krajową państwa członkowskiego,
+w którym przebywa beneficjent ochrony międzynarodowej – pod warunkiem że rodzina istniała już w kraju pochodzenia. / In Part V, item no 2 and 3
+of the application, family member means, according to the art. 2 g of the Regulation (EU) No 604/2013 of the European Parliament and of the Council of
+26 June 2013 establishing the criteria and mechanisms for determining the Member State responsible for examining an application for international protection
+lodged in one of the Member States by a third-country national or a stateless person (recast), the following members of the applicant’s family who are present
+on the territory of the Member States: the spouse of the applicant or his or her unmarried partner in a stable relationship, where the law or practice of the
+Member State concerned treats unmarried couples in a way comparable to married couples under its law relating to third country nationals; the minor children
+of couples referred to in the first indent or of the applicant on condition that they are unmarried and regardless of whether they were born in or out of wedlock
+or adopted as defined under national law; when the applicant is a minor and unmarried, the father, mother or another adult responsible for the applicant,
+whether by law or by the practice of the Member State where the adult is present; when the beneficiary of international protection is a minor and unmarried,
+the father, mother or another adult responsible for him or her whether by law or by practice of the Member State where the beneficiary is present – insofar as
+the family already existed in the country of origin. / В пунктах 2 и 3 части V формуляра член семьи обозначает, согласно со статьей 2 «g» постановления
+(EC) № 604/2013 Европейского Парламента и Совета от 26 июня 2013 года по делу установления критерий и механизмов определения государствачлена, ответственного за рассмотрение заявления на предоставление международной защиты, поданного в одном из государств-членов
+гражданином третьего государства или лицом без гражданства (преработанный текст), следующих членов семьи заявителя, которые находятся на
+территории государств-членов ЕС: супруга(и) заявителя или его партнера (сожителя) не состоящего в браке, с которым находится в постоянных
+отношениях, в случае если согласно законодательству или практике заинтересованного государства-члена незарегистрированные семейные
+отношения трактуются наравне с зарегистрированными семейными отношениями в соответствии с законодательством государства-члена по
+отношению к гражданам третьих государств; несовершеннолетние дети из упомянутых выше семейных отношений или несовершеннолетние дети
+заявителя при условии, что не остаются в зарегистрированном браке, а также без значения родились ли они в зарегистрированном браке или нет,
+или были приспособлены в соответствии с государственным законодательством; если заявитель является несовершеннолетним лицом и не остается
+в зарегистрированном браке - отец, мать или другой взрослый, ответственный за заявителя в соответствии с законом или практикой государствачлена, в котором этой взрослый пребывает; если получатель международной защиты является несовершеннолетним и не остается в
+зарегистрированном браке - отец, мать или другой взрослый, ответственный за заявителя в соответствии с законом или практикой государствачлена, в котором пребывает получатель международной защиты– при условии, что семья существовала уже в стране происхождения.
+W części V w pkt 3 formularza krewny oznacza, zgodnie z art. 2 lit. h rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 604/2013 z dnia
+26 czerwca 2013 r. w sprawie ustanowienia kryteriów i mechanizmów ustalania państwa członkowskiego odpowiedzialnego za rozpatrzenie wniosku
+o udzielenie ochrony międzynarodowej złożonego w jednym z państw członkowskich przez obywatela państwa trzeciego lub bezpaństwowca (wersja
+przekształcona), dorosłego wstępnego wnioskodawcy trzeciego stopnia w linii bocznej lub wstępnego wnioskodawcy drugiego stopnia w linii prostej,
+który przebywa na terytorium państw członkowskich, niezależnie od tego, czy wnioskodawca urodził się w małżeństwie czy poza małżeństwem lub
+czy został adoptowany. / In Part V, item no 3 of application, relative means, according to the art. 2 h of the Regulation (EU) No 604/2013 of the European
+Parliament and of the Council of 26 June 2013 establishing the criteria and mechanisms for determining the Member State responsible for examining an
+application for international protection lodged in one of the Member States by a third-country national or a stateless person (recast), the applicant’s adult aunt
+or uncle or grandparent who is present in the territory of a Member State, regardless of whether the applicant was born in or out of wedlock or adopted.
+/ В пункте 3 части V формуляра родственник обозначает, согласно со статьей 2 «h» постановления (EC) № 604/2013 Европейского Парламента и
+Совета от 26 июня 2013 года по делу установления критерий и механизмов определения государства-члена, ответственного за рассмотрение
+заявления на предоставление международной защиты, поданного в одном из государств-членов гражданином третьего государства или лицом без
+гражданства (преработанный текст), взрослого восходящего заявителя третьей степени по боковой линии или восходящего заявителя второй
+степени по простой линии, который пребывает на территории государств-членов, вне зависимости родился ли заявитель в зарегистрированном
+браке или нет, или был усыновлен.
+W przypadku braku dokumentu podróży lub jakiegokolwiek innego dokumentu stwierdzającego tożsamość należy wpisać słowo „brak”. / In case of
+lack of the travel document or any other document verifying identity, the word „none” should be entered. / В случае отсутствия проездного документа или
+какого-либо другого документа, удостоверяющего личность, следует вписать слово «отсутствует».
+Jeżeli w jakiejkolwiek rubryce formularza jest zbyt mało miejsca na wpisanie wymaganych informacji, dalsze informacje, wraz ze wskazaniem
+rubryki/rubryk, której/których dotyczą, należy podać na osobnym arkuszu formatu A4 i dołączyć do wniosku jako załącznik. Na każdej dodatkowej
+karcie pod przedstawionymi informacjami należy złożyć podpis. / If there is not enough space to fill in any section of the application form, you can continue
+on a separate sheet of A4 paper. The additional information should contain an indication of the appriopriate section/sections concerned and should be enclosed
+with the application as an attachment. Please sign under the information provided on each additional sheet of paper. / Если в какой-либо графе формуляра
+недостаточно места для вписания необходимой информации, то дополнительную информацию с указанием графы/граф, которой/который она
+касается, следует представить на отдельном листе формата А4 и приложить к заявлению. Внизу каждого дополнительного листа с информацией
+следует поставить подпись.
+
+Dziennik Ustaw
+
+– 25 –
+
+Poz. 489
+
+Jeżeli wnioskodawca składa wniosek o udzielenie ochrony międzynarodowej również w imieniu innych osób, dane i informacje wymagane w części II
+w sekcji A w pkt 1–6 i w sekcji B w pkt 1 i 2 w lit. d i w pkt 3 oraz w części IV w pkt 1 i 4 formularza należy wskazać oddzielnie dla każdej osoby,
+której wniosek dotyczy, chyba że te dane i informacje są tożsame dla wszystkich. / If the applicant submits an application for international protection also
+on behalf of other persons, the data and information required in Part II in Section A, point 1–6 and in section B, point 1, 2d and 3, and in Part IV, point 1 and
+4 of the form should be provided separately for each person included in this application, unless that data and information is the same for everyone. / Если
+заявитель ходатайствует также от имени других лиц о предоставление международной защиты, данные и информация обязательны в части II в
+секции A в пунктах 1–6 и в секции B в пунктах 1, 2 «d» и пункте 3, а также в части IV в пунктах 1 и 4 формуляра следует указать отдельно для
+каждого лица, охваченного заявлением, если только эти данные и информация не являются одинаковыми для всех.
+Do niniejszego wniosku jako dowód można dołączyć wszystko, co może przyczynić się do wyjaśnienia sprawy, a nie jest sprzeczne z prawem.
+W szczególności dowodem mogą być dokumenty, zeznania świadków, opinie biegłych oraz protokoły oględzin. / Anything that may contribute to solving
+the case and is not against the law can be enclosed to this applications as an evidence. In particular, the evidence may be documents, testimonies of witnesses,
+experts’ opinions and minutes of inspections. / До настоящего заявления можно приложить все, что может помочь в выяснении дела и не противоречит
+законодательству. В особенности, доказательствами могут быть документы, показания свидетелей, экспертизы, а также протоколы осмотрa.
+
+ADNOTACJE URZĘDOWE / OFFICIAL NOTES / СЛУЖЕБНЫЕ АННОТАЦИИ
+Numer systemowy osoby
+System number of the person
+Системный номер лица
+Numer systemowy wniosku
+System number of the application
+Системный номер заявки
+Numer EURODAC
+EURODAC Number
+Номер EURODAC
+
+Czy wniosek został przyjęty / Was the application accepted / Принята ли заявка
+– po przekazaniu w trybie określonym w rozporządzeniu Parlamentu Europejskiego i Rady (UE) nr 604/2013 z dnia 26 czerwca 2013 r.
+w sprawie ustanowienia kryteriów i mechanizmów ustalania państwa członkowskiego odpowiedzialnego za rozpatrzenie wniosku
+o udzielenie ochrony międzynarodowej złożonego w jednym z państw członkowskich przez obywatela państwa trzeciego lub
+bezpaństwowca (wersja przekształcona) / after the transfer according to the regulation (UE) No 604/2013 of the European Parliament and
+of the Council of 26 June 2013 establishing the criteria and mechanisms for determining the Member State responsible for examining an
+application for international protection lodged in one of the Member States by a third-country national or a stateless person (recast) / после
+передачи в порядке согласно постановлению (EC) № 604/2013 Европейского Парламента и Совета от 26 июня 2013 года по делу
+установления критерий и механизмов определения государства-члена, ответственного за рассмотрение заявления на предоставление
+международной защиты, поданного в одном из государств-членов гражданином третьего государства или лицом без гражданства
+(преработанный текст)
+tak / yes / да
+
+nie / no / нет
+
+– po przekazaniu w trybie readmisji / after the transfer on the basis of readmission / после передачи на основе «readmission»
+tak / yes / да
+
+nie / no / нет
+
+Czy wnioskodawca lub osoby, w imieniu których wnioskodawca występuje, mogą kwalifikować się jako: / May the applicant or the
+persons on behalf of whom the applicant is acting be qualified as: / Может ли быть заявитель или лица от имени которых заявитель
+выступает квалифицированы как:
+1) ofiara handlu ludźmi / a victim of trafficking in human beings / жертва торговли людьми
+tak / yes / да
+
+Proszę wskazać, kogo dotyczy informacja / Please indicate the person concerned / Укажите кого касается информация
+…………………………………………………………………………………………………………………………………………………
+nie / no / нет
+
+2) osoba poddana torturom / a person subjected to torture / лицо, подвергнутое пыткам
+tak / yes / да
+
+Proszę wskazać, kogo dotyczy informacja / Please indicate the person concerned / Укажите кого касается информация
+………………………………………………………………………………………………………………………………………………..
+nie / no / нет
+
+Dziennik Ustaw
+
+– 26 –
+
+Poz. 489
+
+Przyjęto do depozytu następujący dokument podróży / The following travel document was taken to deposit / Принят в депозит следующий
+проездной документ
+Imię (imiona) i nazwisko posiadacza dokumentu
+/ Name (names) and surname of the document’s
+holder / Имя (имена) и фамилия владелцa
+документа.
+Nazwa dokumentu / Name of the document /
+Название документа
+Seria / Series / Серия
+Numer / Number / Номер
+
+Data wydania / Date of issue / Дата выдачи
+Data upływu ważności / Expiry date / Дата
+истечения срока действия
+
+rok / year / год
+
+miesiąc / month
+/ месяц
+
+rok / year / год
+
+miesiąc / month
+/ месяц
+
+dzień / day /
+день
+
+dzień / day /
+день
+
+Organ wydający / Issuing authority /
+Oрган выдачи документa
+
+Liczba osób wpisanych do dokumentu podróży
+(razem z wnioskodawcą) / Number of persons
+entered into the travel document (including the
+applicant) / Количество лиц вписанных
+в проездной документ (в том числе заявитель)
+Data, imię, nazwisko, stanowisko służbowe oraz podpis osoby upoważnionej do przyjęcia dokumentu podróży do depozytu / Date, name,
+surname, position and signature of the person authorised to accept the travel document in deposit / Дата, имя, фамилия, должность и подпись
+лица, уполномоченного принять в депозит проездной документ.
+
+rok / year / год
+
+miesiąc / month
+/ месяц
+
+dzień / day /
+день
+
+..............................................................................
+podpis / signature / подпись
+Wydane wnioskodawcy tymczasowe zaświadczenie tożsamości cudzoziemca / Foreigner’s temporary ID document issued to the applicant
+/ Выданное заявителю временное удостоверение личности иностранца
+Seria / Series / Серия
+Numer / Number / Номер
+Data wydania / Date of issue / Дата выдачи
+Data upływu ważności / Expiry date / Дата
+истечения срока действия
+
+rok / year / год
+
+miesiąc / month
+/ месяц
+
+rok / year / год
+
+miesiąc / month
+/ месяц
+
+dzień / day /
+день
+dzień / day /
+день
+
+Organ wydający / Issuing authority /
+Oрган выдачи документa
+Data i podpis osoby odbierającej tymczasowe zaświadczenie tożsamości cudzoziemca / Date and signature of the person collecting
+foreigner’s temporary ID document / Дата и подпись лица, получающего временное удостоверение личности иностранца
+rok / year / год
+
+miesiąc / month
+/ месяц
+
+dzień / day /
+день
+
+..............................................................................
+podpis / signature / подпись
+
+Dziennik Ustaw
+
+– 27 –
+
+Poz. 489
+
+Wydane małżonkowi wnioskodawcy tymczasowe zaświadczenie tożsamości cudzoziemca (jeżeli wniosek dotyczy małżonka)
+/ Foreigner’s temporary ID document issued to the applicant's spouse (if the application concerns the spouse) / Быданное супругу(е)
+заявителя временное удостоверение личности иностранца (если заявка касается супруга(и))
+Seria / Series / Серия
+Numer / Number / Номер
+Data wydania / Date of issue / Дата выдачи
+Data upływu ważności / Expiry date / Дата
+истечения срока действия
+
+rok / year / год
+
+miesiąc / month
+/ месяц
+
+rok / year / год
+
+miesiąc / month
+/ месяц
+
+dzień / day /
+день
+dzień / day /
+день
+
+Organ wydający / Issuing authority /
+Oрган выдачи документa
+Data i podpis osoby odbierającej tymczasowe zaświadczenie tożsamości cudzoziemca / Date and signature of the person collecting
+foreigner’s temporary ID document / Дата и подпись лица, получающего временное удостоверение личности иностранца
+
+rok / year / год
+
+miesiąc / month
+/ месяц
+
+dzień / day /
+день
+
+..............................................................................
+podpis / signature / подпись
+
+Wydane małoletniemu dziecku wnioskodawcy tymczasowe zaświadczenie tożsamości cudzoziemca (jeżeli wniosek dotyczy
+małoletniego dziecka) / Foreigner’s temporary ID document issued to the applicant's minor child (if the application concerns the minor
+child) / Временное удостоверение личность иностранца, выданное несовершеннолетнему ребенку заявителя (если заявка касается
+несовершеннолетнего ребенка)
+Seria / Series / Серия
+Numer / Number / Номер
+Data wydania / Date of issue / Дата выдачи
+Data upływu ważności / Expiry date / Дата
+истечения срока действия
+
+rok / year / год
+
+miesiąc / month
+/ месяц
+
+rok / year / год
+
+miesiąc / month
+/ месяц
+
+dzień / day /
+день
+dzień / day /
+день
+
+Organ wydający / Issuing authority /
+Oрган выдачи документa
+Data i podpis osoby odbierającej tymczasowe zaświadczenie tożsamości cudzoziemca / Date and signature of the person collecting
+foreigner’s temporary ID document / Дата и подпись лица, получающего временное удостоверение личности иностранца
+
+rok / year / год
+
+miesiąc / month
+/ месяц
+
+dzień / day /
+день
+
+..............................................................................
+podpis / signature / подпись

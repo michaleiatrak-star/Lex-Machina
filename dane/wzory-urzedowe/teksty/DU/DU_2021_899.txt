@@ -1,0 +1,1122 @@
+ŹRÓDŁO: Dz.U. 2021 poz. 899 (ELI DU/2021/899) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2021/899/text.pdf
+SHA-256 PDF: 7031cf4cedc6a7f6377e9053394d191494a84cc0f7754a8ff4aacf97ae333385
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2021/899; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 14 maja 2021 r.
+Poz. 899
+ROZPORZĄDZENIE
+MINISTRA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI 1)
+z dnia 10 maja 2021 r.
+w sprawie zakresu informacji zamieszczanych w karcie oceny pracy, karcie oceny kompetencji
+i karcie samooceny oraz wzorów tych kart
+Na podstawie art. 16c ust. 8 ustawy z dnia 22 listopada 2013 r. o systemie powiadamiania ratunkowego (Dz. U. z 2021 r.
+poz. 268) zarządza się, co następuje:
+§ 1. Rozporządzenie określa:
+
+zakres informacji zamieszczanych w karcie oceny pracy operatora numerów alarmowych, starszego operatora numerów alarmowych, koordynatora oraz koordynatora-trenera oraz wzór tej karty;
+
+zakres informacji zamieszczanych w karcie oceny kompetencji koordynatora oraz koordynatora-trenera oraz wzór tej
+karty;
+
+zakres informacji zamieszczanych w karcie samooceny osób, o których mowa w pkt 1, oraz wzór tej karty.
+§ 2. 1. Karta oceny pracy osób, o których mowa w § 1 pkt 1, zawiera:
+
+informację o średniej liczbie obsłużonych zgłoszeń alarmowych;
+
+informację o średnim czasie obsługi zasadnych zgłoszeń alarmowych w drodze połączeń telefonicznych do numerów
+alarmowych;
+
+informację o średnim czasie obsługi fałszywych zgłoszeń alarmowych (głuchych lub niezasadnych) w drodze połączeń telefonicznych do numerów alarmowych;
+
+informację o średnim czasie odbioru przydzielonych do osoby ocenianej zgłoszeń alarmowych;
+
+informację o średniej liczbie karnych wylogowań, rozumianych jako wylogowania z systemu teleinformatycznego
+spowodowane przekroczeniem limitu czasu odbioru przydzielonego połączenia alarmowego;
+
+informację o średnim czasie przerwy w odbiorze zgłoszeń alarmowych (parametr liczony tylko dla grupy operatorów
+i starszych operatorów);
+
+ocenę opisową kierownika centrum lub zastępcy kierownika centrum;
+
+ocenę zgodności obsługi zgłoszeń alarmowych z obowiązującymi procedurami i wytycznymi w tym zakresie, opracowywaną na podstawie odsłuchu rzeczywistych, losowo wybranych zgłoszeń alarmowych osoby ocenianej.
+
+2. Informacje, o których mowa w ust. 1 pkt 1–5, są porównywane odpowiednio do średniej centrum, w którym pracuje
+osoba oceniana.
+
+Minister Spraw Wewnętrznych i Administracji kieruje działem administracji rządowej – administracja publiczna, na podstawie § 1
+ust. 2 pkt 1 rozporządzenia Prezesa Rady Ministrów z dnia 18 listopada 2019 r. w sprawie szczegółowego zakresu działania Ministra
+Spraw Wewnętrznych i Administracji (Dz. U. poz. 2264).
+
+Dziennik Ustaw
+
+Poz. 899
+
+3. Średnią wylicza się osobno dla operatorów numerów alarmowych, starszych operatorów numerów alarmowych,
+koordynatorów i koordynatorów-trenerów.
+4. Średnią, o której mowa w ust. 1 pkt 1–5, wylicza się z całego okresu ocenianego.
+5. W przypadku gdy co najmniej trzy z danych statystycznych, o których mowa w ust. 1 pkt 2–5, są wyższe lub niższe
+od średnich statystycznych centrum osoby ocenianej o ponad 15%, ocena końcowa ulega obniżeniu bądź podwyższeniu
+o 10%.
+6. W przypadku gdy ocena po podwyższeniu przekracza 100%, przyznaje się ocenę maksymalną 100%.
+7. W przypadku dokonywania oceny po raz pierwszy nie uwzględnia się informacji, o której mowa w ust. 1 pkt 6.
+8. Wzór karty oceny pracy jest określony w załączniku nr 1 do rozporządzenia.
+§ 3. 1. Karta oceny kompetencji koordynatora lub koordynatora-trenera zawiera:
+
+ocenę obsługi zgłoszeń alarmowych w zakresie:
+
+komunikatywności:
+– dostosowanie poziomu komunikacji do rozmówcy,
+– skuteczność w pozyskiwaniu informacji,
+– asertywność,
+
+zarządzania emocjami:
+– zarządzanie emocjami własnymi,
+– zarządzanie emocjami zgłaszającego,
+
+oceny poszczególnych zgłoszeń/zdarzeń, opracowywaną na podstawie odsłuchu rzeczywistych, losowo wybranych zgłoszeń alarmowych osoby ocenianej;
+
+ocenę kompetencji miękkich w zakresie:
+
+sumienności,
+
+umiejętności pracy w zespole,
+
+zdolności komunikacyjnych,
+
+decyzyjności,
+
+przekazywania wiedzy.
+
+2. Ocena kompetencji miękkich w zakresie, o którym mowa w ust. 1 pkt 2 lit. e, dotyczy kompetencji koordynatora-trenera.
+3. Wzór karty oceny kompetencji jest określony w załączniku nr 2 do rozporządzenia.
+§ 4. 1. Karta samooceny osób, o których mowa w § 1 pkt 1, zawiera ocenę zgodności obsługi zgłoszeń alarmowych
+z obowiązującymi procedurami i wytycznymi w tym zakresie, opracowywaną na podstawie odsłuchu rzeczywistych, losowo wybranych własnych zgłoszeń alarmowych osoby ocenianej.
+2. Wzór karty samooceny jest określony w załączniku nr 3 do rozporządzenia.
+§ 5. Karta oceny pracy, karta oceny kompetencji oraz karta samooceny są sporządzane przy wykorzystaniu systemu teleinformatycznego umożliwiającego co najmniej losowy wybór zgłoszeń do oceny.
+§ 6. Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia.
+Minister Spraw Wewnętrznych i Administracji: M. Kamiński
+
+Dziennik Ustaw
+
+Poz. 899
+
+Załączniki do rozporządzenia Ministra Spraw
+Załączniki do rozporządzenia Ministra Spraw Wewnętrznych
+Wewnętrznych
+Administracji
+i Administracji z dniai 10
+maja 2021 r. (poz. 899)
+z dnia 10 maja 2021 r. (poz. …)
+Załącznik nr 1
+
+Załącznik nr 1
+
+WZÓR
+
+WZÓR
+KARTA OCENY PRACY
+
+Imię i nazwisko ocenianego: …………………………………………………………
+……………………………..…………………..
+okres objęty oceną (data od-do)
+
+I. STATYSTYKA OBSŁUGI ZGŁOSZEŃ ALARMOWYCH
+Parametr
+Średnia liczba
+obsłużonych
+zgłoszeń
+alarmowych
+Średni czas obsługi
+zasadnych zgłoszeń
+alarmowych
+w drodze połączeń
+telefonicznych do
+numerów
+alarmowych
+Średni czas obsługi
+fałszywych zgłoszeń
+alarmowych
+(głuchych lub
+niezasadnych)
+w drodze połączeń
+telefonicznych do
+numerów
+alarmowych
+Średni czas odbioru
+przydzielonych do
+osoby ocenianej
+zgłoszeń
+alarmowych
+
+Średnia
+ocenianego
+
+Średnia centrum
+
+Różnica (%)
+
+Dziennik Ustaw
+
+– 2––4 –
+
+Średnia liczba
+karnych wylogowań
+Średni czas przerwy
+w odbiorze zgłoszeń
+alarmowych*
+Ocena opisowa
+kierownika/zastępcy
+
+* Parametr nie jest liczony przy dokonywaniu oceny po raz pierwszy.
+
+Poz. 899
+
+Przedstawienie się zgodnie
+z procedurą
+Pytanie o imię i nazwisko
+zgłaszającego/Potwierdzenie
+Uzyskanie/potwierdzenie
+numeru kontaktowego do
+osoby zgłaszającej
+Czas obsługi zgłoszenia
+adekwatny do rodzaju
+zgłoszenia i osoby
+zgłaszającej (kreowanie
+rozmowy na wysokim
+poziomie, pozwalającym na
+maksymalne zebranie
+informacji)
+Poinformowanie
+zgłaszającego o przyjęciu lub
+nieprzyjęciu zgłoszenia
+Zadbanie o bezpieczeństwo
+zgłaszającego (w tym ew.
+elementy instruktażu
+
+Procedura
+
+Identyfikator ZG/ZD
+
+Dziennik Ustaw
+
+Nr wylosowanego zgłoszenia (ZG)/zdarzenia (ZD) zakwalifikowanego do oceny
+
+II. OCENA ZGODNOŚCI OBSŁUGI ZGŁOSZEŃ ALARMOWYCH Z OBOWIĄZUJĄCYMI PROCEDURAMI I WYTYCZNYMI W TYM ZAKRESIE
+
+Poz. 899
+
+Przekazanie zgłoszenia do
+właściwych podmiotów
+ratowniczych
+Zaznaczenie w systemie
+i powiadomienie właściwych
+
+Wprowadzenie w polu opisu
+niezbędnych danych dla
+podmiotów ratowniczych
+Wybór właściwej
+kategorii/podkategorii
+zgłoszenia/zdarzenia
+Czytelny opis zdarzenia
+
+Dziennik Ustaw
+
+Opis i służby
+
+Uzupełnienie adresu
+zgodnie z danymi
+przekazanymi przez
+zgłaszającego. Uzupełnienie
+pola: numer drogi i kilometr,
+obiekt (w przypadkach gdy
+dane te budzą wątpliwości)
+Pytanie/potwierdzenie
+województwa, powiatu,
+gminy, miejscowości
+Oznaczenie zdarzenia na
+mapie, określenie
+współrzędnych miejsca
+zdarzenia
+
+Lokalizacja
+
+z pierwszej pomocy,
+informacja)
+
+Poz. 899
+
+Uwagi:
+
+służb pomocniczych lub
+poinstruowanie
+zgłaszającego o konieczności
+podjęcia dalszego działania,
+np. udania się na
+komendę/komisariat Policji
+Zadanie pytań z katalogu
+zdarzeń (adekwatnych do
+charakteru zdarzenia)
+Ocena poszczególnych
+zgłoszeń/zdarzeń
+
+Ocena końcowa
+
+Dziennik Ustaw
+
+Imię i nazwisko
+dokonującego oceny
+
+Poz. 899
+
+Dostosowanie
+poziomu komunikacji
+do rozmówcy
+
+Skuteczność
+w pozyskiwaniu
+informacji
+Asertywność
+
+Procedura
+
+Identyfikator ZG/ZD
+
+Komunikatywność:
+
+Identyfikator zgłoszenia (ZG) / Identyfikator zdarzenia (ZD) wylosowanego do oceny
+
+data sporządzenia oceny
+
+…………….…………………………….
+
+Dziennik Ustaw
+
+I. OBSŁUGA ZGŁOSZEŃ ALARMOWYCH
+
+okres objęty oceną (data od-do)
+
+……………………………..…………………..
+
+stanowisko (koordynator/koordynator-trener)
+
+…………………………………..………………
+
+imię i nazwisko ocenianego
+
+…………………………………………………..
+
+KARTA OCENY KOMPETENCJI
+
+WZÓR
+WZÓR
+
+Załącznik nr 2
+
+Załącznik nr 2
+
+Poz. 899
+
+Imię i nazwisko
+opiniującego
+
+Ocena końcowa*
+
+Dziennik Ustaw
+
+* Ocena pozytywna lub ocena negatywna.
+
+Zarządzanie emocjami
+zgłaszającego
+Ocena poszczególnych
+zgłoszeń/zdarzeń*
+Uwagi:
+
+Zarządzanie emocjami
+własnymi
+
+Zarządzanie emocjami:
+
+Poz. 899
+
+Łatwość odnajdywania się
+w grupie osób. Gotowość
+do współdziałania.
+Umiejętność
+rozwiązywania konfliktów
+
+UMIEJĘTNOŚĆ PRACY
+W ZESPOLE:
+
+Zdarza mu się nie
+przychodzić
+punktualnie do
+pracy, reaguje,
+gdy zwraca się
+mu uwagę na
+nieprzestrzeganie
+ogólnie
+przyjętych zasad
+i czasu pracy,
+stosuje się do
+czasu przerw
+głównie wtedy,
+gdy widzi to
+przełożony, raczej
+stosuje standardy
+obsługi zgłoszeń,
+nie zawsze dba
+o dokładność
+w wypełnianiu
+powierzonych
+zadań.
+Raczej nie
+wchodzi w bliższe
+relacje w grupie,
+ale nie
+odseparowuje się,
+zdarza mu się
+zaburzać
+pozytywną
+atmosferę oraz
+
+Często nie
+przychodzi
+punktualnie do
+pracy, wcześniej
+wychodzi, nie
+stosuje się do
+wyznaczonego
+czasu przerw, nie
+stosuje standardów
+obsługi zgłoszeń,
+nie dba
+o dokładność
+w wypełnianiu
+powierzonych
+zadań.
+
+Wycofuje się
+i odseparowuje od
+grupy, zaburza
+pozytywną
+atmosferę oraz
+współpracę, kieruje
+się własnymi
+racjami, nie
+dopuszczając
+
+Popełnia błędy (2)
+
+Brak zachowań (1)
+
+Nie wchodzi
+w konflikty,
+utrzymuje
+poprawne
+kontakty
+z różnymi
+osobami w CPR,
+nie odseparowuje
+się od grupy,
+
+Jest punktualny,
+przestrzega czasu
+pracy, sam
+pilnuje, żeby nie
+przekraczać czasu
+przerw, stosuje
+standardy obsługi
+zgłoszeń, dba o
+dokładność
+w wypełnianiu
+powierzonych
+zadań.
+
+Realizuje zadania
+samodzielnie (3)
+
+Utrzymuje poprawne
+kontakty z różnymi
+osobami w CPR, nie
+odseparowuje się od
+grupy, adekwatnie
+reaguje w sytuacjach
+kryzysowych, słucha
+opinii innych
+i wykorzystuje to przy
+
+Jest punktualny,
+przestrzega czasu
+pracy, sam pilnuje,
+żeby nie przekraczać
+czasu przerw, stosuje
+standardy obsługi
+zgłoszeń, dba
+o dokładność
+w wypełnianiu
+powierzonych zadań,
+w sytuacjach trudnych
+stara się dostosować
+czas pracy do potrzeb,
+pomaga innym, jeśli
+zostanie poproszony.
+
+Realizuje trudne
+zadania, wspiera i uczy
+innych (4)
+
+Dba o dobrą atmosferę w pracy,
+adekwatnie reaguje w sytuacjach
+kryzysowych, słucha opinii innych
+i wykorzystuje to przy rozwiązywaniu
+pojawiających się konfliktów, tworzy
+warunki do wymiany opinii i zdań, jest
+obiektywny, proponuje formy
+rozwiązania problemów.
+
+Jest punktualny, przestrzega czasu
+pracy, sam pilnuje, żeby nie przekraczać
+czasu przerw, stosuje standardy obsługi
+zgłoszeń, dba o dokładność
+w wypełnianiu powierzonych zadań, sam
+proponuje pomoc innym, jeśli widzi, że
+jej potrzebują, nie wychodzi na przerwę,
+jeśli widzi, że zbyt mało osób będzie
+pracować w danym momencie, pilnuje
+ciągłości pracy.
+
+Wdraża nowe rozwiązania
+usprawniające pracę (5)
+
+Dziennik Ustaw
+
+SUMIENNOŚĆ:
+
+Wykazywanie się
+starannością, dokładnością
+i terminowością
+w działaniu. Wykonywanie
+zadań bez zbędnej zwłoki
+w określonych przez
+przełożonego bądź
+przepisami ramach
+czasowych. Dbanie
+o rzetelność
+i profesjonalność
+wykonywanych prac.
+Określanie priorytetów
+i planowanie własnej
+pracy.
+
+Wskaźnik/kompetencja
+(skala ocen)
+
+II. KOMPETENCJE MIĘKKIE
+
+– 10 –
+Poz. 899
+
+rozwiązywaniu
+pojawiających się
+konfliktów, stara się
+zachować
+obiektywizm.
+
+Aktywnie słucha
+wypowiedzi rozmówcy,
+jego wypowiedzi są
+jasne i zrozumiałe,
+dostosowuje sposób
+mówienia do
+rozmówcy, łatwo
+wchodzi w kontakty
+z innymi osobami
+w CPR, przekazuje
+ważne informacje
+współpracownikom.
+
+słucha opinii
+innych,
+adekwatnie
+reaguje
+w sytuacjach
+kryzysowych, nie
+eskaluje
+pojawiających się
+konfliktów,
+w sporach stara
+się być neutralny,
+ale zdarza się, że
+kieruje się swoimi
+sympatiami.
+Słucha
+wypowiedzi
+rozmówcy, jego
+wypowiedzi są
+jasne
+i zrozumiałe,
+dostosowuje
+sposób mówienia
+do rozmówcy, bez
+większych
+problemów
+wchodzi
+w kontakty
+z innymi osobami
+w CPR, przekazuje
+ważne informacje
+współpracownikom.
+
+współpracę,
+kieruje się
+własnymi racjami,
+nie dopuszczając
+innych rozwiązań
+i opinii, utrzymuje
+poprawne relacje
+z innymi osobami
+w CPR.
+
+Nie zawsze słucha
+wypowiedzi
+rozmówcy, jego
+wypowiedzi nie
+zawsze są
+zrozumiałe,
+czasem
+dostosowuje
+sposób mówienia
+do rozmówcy,
+próbuje wchodzić
+w kontakt
+z innymi osobami
+w CPR, nie zawsze
+dzieli się ważnymi
+informacjami ze
+współpracownikami.
+
+innych rozwiązań
+i opinii, nie
+utrzymuje dobrych
+relacji z innymi
+osobami w CPR.
+
+Nie słucha
+wypowiedzi
+rozmówcy, jego
+wypowiedzi są
+niespójne i nie
+zawsze zrozumiałe,
+nie dostosowuje
+sposobu mówienia
+do rozmówcy, nie
+wchodzi łatwo
+w kontakty z innymi
+osobami w CPR,
+zachowuje ważne
+informacje dla
+siebie.
+
+Aktywnie słucha wypowiedzi rozmówcy,
+jego wypowiedzi są jasne i zrozumiałe,
+z łatwością dostosowuje sposób
+mówienia do rozmówcy, łatwo wchodzi
+w kontakty z innymi osobami w CPR, dba
+o to, żeby ważne informacje docierały
+do współpracowników.
+
+Dziennik Ustaw
+
+Łatwość w nawiązywaniu
+kontaktu z innymi
+osobami. Umiejętność
+wypowiadania się w sposób
+logiczny, rzeczowy
+i zrozumiały. Dbanie
+o jasność i klarowność
+swoich wypowiedzi.
+Dostosowywanie sposobu
+i narzędzi komunikacji do
+odbiorcy. Wykazywanie się
+umiejętnością aktywnego
+słuchania oraz pozyskiwania
+i dzielenia się informacjami
+z innymi. Wspieranie
+efektywnego przepływu
+informacji w CPR.
+
+ZDOLNOŚCI
+KOMUNIKACYJNE:
+
+przez wpływanie na innych
+swoją postawą, przykładem
+i autorytetem. Kierowanie
+się interesem zespołu.
+Traktowanie innych
+z szacunkiem niezależnie
+od ich pozycji. Zrozumienie
+racji innych i uwzględnianie
+opinii innych oraz
+dostrzeganie i docenianie
+ich pracy. Oferowanie
+wsparcia i niezbędnej
+pomocy innym.
+
+– 11 –
+Poz. 899
+
+Łatwość w przekazywaniu
+posiadanej wiedzy.
+Umiejętność
+przekazywania wiedzy
+w dostosowanej do
+odbiorcy formie i sposobie
+
+PRZEKAZYWANIE WIEDZY:
+
+Umiejętność
+podejmowania trafnych
+decyzji w odpowiednim
+czasie. Otwarte
+opowiadanie się za
+konkretnymi
+działaniami/kierunkami
+działania. Poszukiwanie
+kluczowych informacji
+potrzebnych do
+podejmowania decyzji.
+Umiejętność podjęcia
+trafnych decyzji w sytuacji
+braku pełnych danych.
+Zgłaszanie propozycji
+rozwiązań i podejmowanie
+działań zaradczych.
+Odwaga i stanowczość
+w podejmowaniu decyzji,
+także tych niepopularnych.
+
+DECYZYJNOŚĆ:
+
+Zauważa i przewiduje możliwość
+wystąpienia problemów i reaguje na nie
+adekwatnie, szuka przyczyn problemów
+i zwykle potrafi je trafnie wskazać,
+poszukuje rozwiązań sytuacji trudnych,
+potrafi podejmować samodzielne
+decyzje, bierze odpowiedzialność za
+podjęte decyzje, podejmuje się nowych
+proponowanych zadań, podejmuje
+samodzielne inicjatywy usprawniające
+pracę CPR.
+
+Aktywnie poszerza wiedzę we własnym
+zakresie, korzysta z oferowanych
+możliwości rozwoju, samodzielnie
+wyszukuje szkolenia, poszukuje nowych
+rozwiązań i bardziej skutecznych metod
+pracy, sam wypracowuje efektywniejsze
+sposoby pracy, jest otwarty i cierpliwy
+w kontakcie z osobami, którym
+
+Zauważa pojawiające
+się problemy i reaguje
+na nie adekwatnie,
+szuka przyczyn
+problemów i zwykle
+potrafi je trafnie
+wskazać, potrafi
+podejmować
+samodzielne decyzje,
+bierze
+odpowiedzialność za
+podjęte decyzje,
+podejmuje się nowych
+proponowanych zadań,
+angażuje się w sprawy
+CPR.
+
+Aktywnie poszerza
+wiedzę we własnym
+zakresie oraz korzysta
+z oferowanych
+możliwości rozwoju,
+poszukuje nowych
+rozwiązań i bardziej
+skutecznych metod
+
+Zauważa
+pojawiające się
+problemy
+i reaguje na nie
+adekwatnie,
+szuka przyczyn
+problemów,
+często potrafi je
+trafnie wskazać,
+potrafi
+podejmować
+samodzielne
+decyzje,
+podejmuje się
+nowych
+proponowanych
+zadań, angażuje
+się w sprawy CPR.
+
+Poszerza wiedzę
+we własnym
+zakresie oraz
+korzysta
+z oferowanych
+możliwości
+rozwoju,
+poszukuje
+
+Stara się nie
+zauważać
+pojawiających się
+problemów i nie
+bierze pod uwagę
+konsekwencji,
+jakie się z tym
+wiążą, choć
+zwykle potrafi
+określić ich
+przyczyny, często
+działa zależnie
+od osób
+podejmujących
+decyzje, czasami
+ignoruje decyzje
+przełożonych,
+niechętnie
+podejmuje się
+nowych zadań,
+czasem angażuje
+się w sprawy CPR,
+jeśli widzi, że
+przyniesie mu to
+korzyści.
+Niechętnie
+poszerza wiedzę
+we własnym
+zakresie, rzadko
+korzysta
+z możliwości
+rozwoju
+oferowanych
+
+Ignoruje
+pojawiające się
+problemy i nie
+bierze pod uwagę
+konsekwencji, jakie
+się z tym wiążą, nie
+potrafi trafnie
+określić przyczyn
+pojawiających się
+problemów, działa
+całkowicie zależnie
+od osób
+podejmujących
+decyzje lub
+ignoruje decyzje
+przełożonych,
+niechętnie
+podejmuje się
+nowych zadań, nie
+angażuje się
+w sprawy CPR.
+
+Nie poszerza
+wiedzy we własnym
+zakresie, unika
+możliwości rozwoju
+oferowanych przez
+przełożonego
+i współpracowników, pomimo
+
+Dziennik Ustaw
+
+– 10 –
+
+– 12 –
+Poz. 899
+
+przekazu. Dążenie do
+rozwoju zawodowego
+przez wykorzystywanie
+dostępnych możliwości.
+Cierpliwość w kontakcie
+z osobami, którym
+przekazuje wiedzę.
+Kreatywność
+i innowacyjność
+w przygotowaniu
+odpowiedniej formy
+materiałów szkoleniowych.
+Poszukiwanie nowych,
+bardziej efektywnych
+sposobów realizacji zdań
+oraz otwartość na
+stosowanie nowych,
+niestandardowych
+rozwiązań.
+
+istnienia nowych,
+bardziej
+efektywnych
+rozwiązań,
+pozostaje przy
+starych metodach
+pracy, bywa
+niecierpliwy
+w kontakcie
+z osobami, którym
+przekazuje wiedzę,
+nie umie
+dostosować formy
+przekazu do
+odbiorcy.
+
+przez
+przełożonego
+i współpracowników, czasami
+stosuje nowe,
+bardziej
+efektywne
+rozwiązania, choć
+woli stosować
+sprawdzone stare
+metody pracy,
+bywa niecierpliwy
+w kontakcie
+z osobami,
+którym
+przekazuje
+wiedzę, nie
+zawsze umie
+dostosować
+formę przekazu
+do odbiorcy.
+
+nowych
+rozwiązań
+i bardziej
+skutecznych
+metod pracy, jest
+otwarty
+i cierpliwy
+w kontakcie
+z osobami,
+którym
+przekazuje
+wiedzę, umie
+dostosować
+formę przekazu
+do odbiorcy.
+
+– 11 –
+pracy, sam
+wypracowuje
+efektywniejsze
+sposoby pracy, jest
+otwarty i cierpliwy
+w kontakcie z osobami,
+którym przekazuje
+wiedzę, umie
+dostosować formę
+przekazu do odbiorcy.
+
+przekazuje wiedzę, umie dostosować
+formę przekazu do odbiorcy,
+przygotowuje ciekawe materiały
+szkoleniowe, motywuje i wspiera
+w zdobywaniu wiedzy.
+
+Dziennik Ustaw
+– 13 –
+Poz. 899
+
+Zdolności komunikacyjne
+
+Decyzyjność
+
+Umiejętność pracy w zespole
+
+Zdolności komunikacyjne
+
+Decyzyjność
+
+Przekazywanie wiedzy
+
+** Niepotrzebne skreślić.
+
+data
+
+…………………………..…….……………
+
+podpis ocenianego
+
+………………………………………………………………………
+
+……………………………………………………………………….…………….……………………………………………………………….
+
+……………………………………………………………………….…………….……………………………………………………………….
+
+……………………………………………………………………….…………….……………………………………………………………….
+
+Uzyskany poziom kompetencji
+
+Uzyskany poziom kompetencji
+
+Dziennik Ustaw
+
+Zapoznałem się z oceną kompetencji i nie wnoszę uwag / wnoszę uwagi**.
+
+Oczekiwany poziom kompetencji
+
+Sumienność
+
+Oceniana kompetencja
+
+Umiejętność pracy w zespole
+
+Ocena poziomu kompetencji: koordynator-trener
+
+Oczekiwany poziom kompetencji
+
+Sumienność
+
+Oceniana kompetencja
+
+Ocena poziomu kompetencji: koordynator
+
+– 12 –
+
+– 14 –
+Poz. 899
+
+Przedstawienie się zgodnie
+z procedurą
+Pytanie o imię i nazwisko
+zgłaszającego/Potwierdzenie
+Uzyskanie/potwierdzenie
+numeru kontaktowego do
+osoby zgłaszającej
+Czas obsługi zgłoszenia
+adekwatny do rodzaju
+zgłoszenia i osoby
+zgłaszającej (kreowanie
+rozmowy na wysokim
+poziomie, pozwalającym na
+maksymalne zebranie
+informacji)
+
+Załącznik nr 3
+
+Załącznik nr 3
+
+Dziennik Ustaw
+
+Procedura
+
+Identyfikator ZG/ZD
+
+Nr wylosowanego zgłoszenia (ZG)/zdarzenia (ZD) zakwalifikowanego do oceny
+
+OCENA ZGODNOŚCI OBSŁUGI ZGŁOSZEŃ ALARMOWYCH Z OBOWIĄZUJĄCYMI PROCEDURAMI I WYTYCZNYMI W TYM ZAKRESIE
+
+okres objęty oceną (data od-do)
+
+……………………………..…………………..
+
+KARTA SAMOOCENY
+
+WZÓR
+WZÓR
+
+– 13 –
+
+– 15 –
+Poz. 899
+
+Wprowadzenie w polu opisu
+niezbędnych danych dla
+podmiotów ratowniczych
+Wybór właściwej
+kategorii/podkategorii
+zgłoszenia/zdarzenia
+
+Dziennik Ustaw
+
+Opis i służby
+
+Uzupełnienie adresu
+zgodnie z danymi
+przekazanymi przez
+zgłaszającego. Uzupełnienie
+pola: numer drogi i kilometr,
+obiekt (w przypadkach gdy
+dane te budzą wątpliwości)
+Pytanie/potwierdzenie
+województwa, powiatu,
+gminy, miejscowości
+Oznaczenie zdarzenia na
+mapie, określenie
+współrzędnych miejsca
+zdarzenia
+
+Lokalizacja
+
+Poinformowanie
+zgłaszającego o przyjęciu lub
+nieprzyjęciu zgłoszenia
+Zadbanie o bezpieczeństwo
+zgłaszającego (w tym ew.
+elementy instruktażu
+z pierwszej pomocy,
+informacja)
+
+– 14 –
+
+– 16 –
+Poz. 899
+
+Imię i nazwisko
+dokonującego
+samooceny
+
+Ocena końcowa
+
+Dziennik Ustaw
+
+Uwagi:
+
+Przekazanie zgłoszenia do
+właściwych podmiotów
+ratowniczych
+Zaznaczenie w systemie
+i powiadomienie właściwych
+służb pomocniczych lub
+poinstruowanie
+zgłaszającego o konieczności
+podjęcia dalszego działania,
+np. udania się na
+komendę/komisariat Policji
+Zadanie pytań z katalogu
+zdarzeń (adekwatnych do
+charakteru zdarzenia)
+Ocena poszczególnych
+zgłoszeń/zdarzeń
+
+Czytelny opis zdarzenia
+
+– 15 –
+
+– 17 –
+Poz. 899

@@ -1,0 +1,106 @@
+ŹRÓDŁO: Dz.U. 2003 poz. 1130 (ELI DU/2003/1130) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2003/1130/text.pdf
+SHA-256 PDF: d81fa4e1e570c0e2f5a8ec80b6eea12604e281b5ee5f08b0e98df4bae85e7947
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2003/1130; wzory_urzedowe.py sprawdz --online)
+
+Dziennik Ustaw Nr 120
+
+— 7878 —
+
+Poz. 1130
+
+1130
+ROZPORZÑDZENIE MINISTRA INFRASTRUKTURY1)
+z dnia 23 czerwca 2003 r.
+w sprawie wzoru i sposobu prowadzenia ewidencji rozpoczynanych i oddawanych do u˝ytkowania obiektów
+budowlanych
+Na podstawie art. 84 ust. 5 ustawy z dnia 7 lipca
+1994 r. — Prawo budowlane (Dz. U. z 2000 r. Nr 106,
+poz. 1126, z póên. zm.2)) zarzàdza si´, co nast´puje:
+§ 1. OkreÊla si´ wzór ewidencji rozpoczynanych
+i oddawanych do u˝ytkowania obiektów budowlanych:
+1) budynków, stanowiàcy za∏àcznik nr 1 do rozporzàdzenia;
+2) budowli, stanowiàcy za∏àcznik nr 2 do rozporzàdzenia;
+3) dróg, stanowiàcy za∏àcznik nr 3 do rozporzàdzenia;
+4) obiektów mostowych, stanowiàcy za∏àcznik nr 4 do
+rozporzàdzenia;
+———————
+1) Minister Infrastruktury kieruje dzia∏em administracji rzàdo-
+
+wej — budownictwo, gospodarka przestrzenna i mieszkaniowa, na podstawie § 1 ust. 2 pkt 1 rozporzàdzenia Prezesa Rady Ministrów z dnia 29 marca 2002 r. w sprawie szczegó∏owego zakresu dzia∏ania Ministra Infrastruktury (Dz. U.
+Nr 32, poz. 302 oraz z 2003 r. Nr 19, poz. 165).
+2) Zmiany tekstu jednolitego wymienionej ustawy zosta∏y
+og∏oszone w Dz. U. z 2000 r. Nr 109, poz. 1157 i Nr 120,
+poz. 1268, z 2001 r. Nr 5, poz. 42, Nr 100, poz. 1085, Nr 110,
+poz. 1190, Nr 115, poz. 1229, Nr 129, poz. 1439 i Nr 154,
+poz. 1800, z 2002 r. Nr 74, poz. 676 oraz z 2003 r. Nr 80,
+poz. 718.
+
+5) rurociàgów, przewodów, linii i sieci, stanowiàcy za∏àcznik nr 5 do rozporzàdzenia;
+6) innych obiektów budowlanych, niewymienionych
+w pkt 1—5, stanowiàcy za∏àcznik nr 6 do rozporzàdzenia.
+§ 2. 1. Ewidencj´ prowadzi si´ w formie ksi´gi.
+2. Ksi´ga powinna mieç format A-4 i byç wykonana
+w sposób trwa∏y.
+3. Ksi´ga powinna mieç strony ponumerowane
+oraz zabezpieczone w sposób chroniàcy przed ich usuni´ciem lub wymianà.
+§ 3. 1. Wpisy do ksi´gi powinny byç dokonywane
+w dniu wystàpienia zdarzenia lub w dniu powzi´cia
+wiadomoÊci o wystàpieniu zdarzenia, dla którego jest
+wymagane dokonanie odpowiedniego wpisu.
+2. Sprostowania b∏´dów we wpisach dokonuje si´
+przez przekreÊlenie wyrazów pojedynczà linià oraz
+umieszczenie daty i czytelnego podpisu osoby dokonujàcej zmiany.
+§ 4. Rozporzàdzenie wchodzi w ˝ycie z dniem 11 lipca 2003 r.
+Minister Infrastruktury: w z. A. Pi∏at
+
+WZÓR EWIDENCJI OBIEKTÓW BUDOWLANYCH ROZPOCZYNANYCH I ODDAWANYCH DO U˚YTKOWANIA
+
+Za∏àcznik nr 1
+
+Za∏àczniki do rozporzàdzenia Ministra Infrastruktury z dnia 23 czerwca 2003 r. (poz. 1130)
+
+Dziennik Ustaw Nr 120
+— 7879 —
+Poz. 1130
+
+WZÓR EWIDENCJI OBIEKTÓW BUDOWLANYCH ROZPOCZYNANYCH I ODDAWANYCH DO U˚YTKOWANIA
+
+Za∏àcznik nr 2
+
+Dziennik Ustaw Nr 120
+— 7880 —
+Poz. 1130
+
+WZÓR EWIDENCJI OBIEKTÓW BUDOWLANYCH ROZPOCZYNANYCH I ODDAWANYCH DO U˚YTKOWANIA
+
+Za∏àcznik nr 3
+
+Dziennik Ustaw Nr 120
+— 7881 —
+Poz. 1130
+
+WZÓR EWIDENCJI OBIEKTÓW BUDOWLANYCH ROZPOCZYNANYCH I ODDAWANYCH DO U˚YTKOWANIA
+
+Za∏àcznik nr 4
+
+Dziennik Ustaw Nr 120
+— 7882 —
+Poz. 1130
+
+WZÓR EWIDENCJI OBIEKTÓW BUDOWLANYCH ROZPOCZYNANYCH I ODDAWANYCH DO U˚YTKOWANIA
+
+Za∏àcznik nr 5
+
+Dziennik Ustaw Nr 120
+— 7883 —
+Poz. 1130
+
+WZÓR EWIDENCJI OBIEKTÓW BUDOWLANYCH ROZPOCZYNANYCH I ODDAWANYCH DO U˚YTKOWANIA
+
+Za∏àcznik nr 6
+
+Dziennik Ustaw Nr 120
+— 7884 —
+Poz. 1130

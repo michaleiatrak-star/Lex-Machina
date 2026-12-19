@@ -1,0 +1,1544 @@
+ŹRÓDŁO: Dz.U. 2025 poz. 1177 (ELI DU/2025/1177) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2025/1177/text.pdf
+SHA-256 PDF: e14d367e502b6ba31212c59eb69caa851908e06ed642004a4a1d96636c6bd163
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2025/1177; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 26 sierpnia 2025 r.
+Poz. 1177
+ROZPORZĄDZENIE
+PREZESA RADY MINISTRÓW
+z dnia 20 sierpnia 2025 r.
+w sprawie sposobu dokumentowania usunięcia lub blokady dostępności określonych danych informatycznych
+lub usług teleinformatycznych w systemie teleinformatycznym oraz przechowywania i przekazywania postanowień,
+pisemnych zgód, zarządzeń i wniosków, a także wzorów stosowanych druków i rejestrów
+Na podstawie art. 32c ust. 16 ustawy z dnia 24 maja 2002 r. o Agencji Bezpieczeństwa Wewnętrznego oraz Agencji
+Wywiadu (Dz. U. z 2025 r. poz. 902) zarządza się, co następuje:
+§ 1. Rozporządzenie określa:
+
+sposób dokumentowania prowadzonych przez Agencję Bezpieczeństwa Wewnętrznego, zwaną dalej „ABW”, usunięcia
+lub blokady dostępności, o których mowa w art. 32c ust. 1 i 6 ustawy z dnia 24 maja 2002 r. o Agencji Bezpieczeństwa
+Wewnętrznego oraz Agencji Wywiadu, zwanych dalej odpowiednio „usunięciem” lub „blokadą dostępności”;
+
+sposób przechowywania i przekazywania postanowień, pisemnych zgód, zarządzeń i wniosków;
+
+wzory stosowanych druków i rejestrów.
+§ 2. 1. Dokumentację usunięcia lub blokady dostępności stanowią:
+
+wniosek Szefa ABW do Sądu Okręgowego w Warszawie, zwanego dalej „Sądem”, o zarządzenie usunięcia;
+
+pisemna zgoda Pierwszego Zastępcy Prokuratora Generalnego Prokuratora Krajowego, zwanego dalej „Prokuratorem
+Krajowym”, na wystąpienie przez Szefa ABW do Sądu z wnioskiem o zarządzenie usunięcia;
+
+postanowienie Sądu w sprawie zarządzenia usunięcia;
+
+wniosek Szefa ABW do Sądu o zarządzenie lub przedłużenie blokady dostępności;
+
+pisemna zgoda Prokuratora Krajowego na wystąpienie przez Szefa ABW do Sądu z wnioskiem o zarządzenie lub
+przedłużenie blokady dostępności;
+
+postanowienie Sądu w sprawie zarządzenia lub przedłużenia blokady dostępności;
+
+wniosek Szefa ABW do Prokuratora Krajowego o wyrażenie zgody na zarządzenie blokady dostępności w przypadkach
+niecierpiących zwłoki;
+
+pisemna zgoda Prokuratora Krajowego na zarządzenie przez Szefa ABW blokady dostępności w przypadkach niecierpiących zwłoki;
+
+zarządzenie przez Szefa ABW blokady dostępności w przypadkach niecierpiących zwłoki;
+
+10) wniosek Szefa ABW do Sądu w sprawie zatwierdzenia zarządzenia przez Szefa ABW blokady dostępności w przypadkach niecierpiących zwłoki;
+11) postanowienie Sądu w sprawie zatwierdzenia zarządzenia przez Szefa ABW blokady dostępności w przypadkach niecierpiących zwłoki;
+
+Dziennik Ustaw
+
+Poz. 1177
+
+12) zażalenie Szefa ABW lub Prokuratora Krajowego na postanowienie Sądu w sprawie usunięcia lub blokady dostępności;
+13) zawiadomienie ministra właściwego do spraw informatyzacji o zarządzeniu usunięcia;
+14) zawiadomienie ministra właściwego do spraw informatyzacji o zarządzeniu blokady dostępności.
+2. Dokumenty, o których mowa w ust. 1:
+
+pkt 1–3, sporządza się według wzoru określonego w załączniku nr 1 do rozporządzenia;
+
+pkt 4–6, sporządza się według wzoru określonego w załączniku nr 2 do rozporządzenia;
+
+pkt 7–11, sporządza się według wzoru określonego w załączniku nr 3 do rozporządzenia;
+
+pkt 13, sporządza się według wzoru określonego w załączniku nr 4 do rozporządzenia;
+
+pkt 14, sporządza się według wzoru określonego w załączniku nr 5 do rozporządzenia.
+
+§ 3. 1. Dokumentacja usunięcia lub blokady dostępności jest przekazywana za pośrednictwem funkcjonariusza ABW
+posiadającego pisemne upoważnienie udzielone przez Szefa ABW lub upoważnionego przez niego funkcjonariusza ABW.
+2. Funkcjonariusz ABW, o którym mowa w ust. 1, doręcza wniosek Szefa ABW Prokuratorowi Krajowemu z zachowaniem przepisów o ochronie informacji niejawnych, a po wydaniu postanowienia przez Sąd osobiście odbiera te dokumenty.
+§ 4. 1. Wzór rejestru zarządzeń i wniosków, o których mowa w § 2 ust. 1 pkt 1, 4, 7, 9 i 10, prowadzonego przez Szefa
+ABW określa załącznik nr 6 do rozporządzenia.
+2. Wzór rejestru pisemnych zgód, o których mowa w § 2 ust. 1 pkt 2, 5 i 8, prowadzonego przez Prokuratora Krajowego
+określa załącznik nr 7 do rozporządzenia.
+3. Wzór rejestru postanowień, o których mowa w § 2 ust. 1 pkt 3, 6 i 11, prowadzonego przez Sąd określa załącznik nr 8
+do rozporządzenia.
+§ 5. 1. Dokumenty, o których mowa w § 2 ust. 1:
+
+pkt 1–11, sporządza się w trzech egzemplarzach;
+
+pkt 13 i 14, sporządza się w dwóch egzemplarzach.
+2. Sąd przechowuje pierwszy egzemplarz dokumentów, o których mowa w § 2 ust. 1 pkt 1–11.
+3. Prokurator Krajowy przechowuje drugi egzemplarz dokumentów, o których mowa w § 2 ust. 1 pkt 1–11.
+
+4. Minister właściwy do spraw informatyzacji przechowuje pierwszy egzemplarz dokumentów, o których mowa w § 2
+ust. 1 pkt 13 i 14.
+5. Pozostałą dokumentację usunięcia lub blokady dostępności przechowuje się w ABW.
+6. Dokumenty, o których mowa w ust. 1–5, przechowuje się w sposób określony w przepisach dotyczących ochrony
+informacji niejawnych.
+§ 6. Dokumentację usunięcia lub blokady dostępności przechowuje jednostka organizacyjna ABW, która wnioskowała
+o usunięcie albo stosowała tę blokadę, w sposób określony w przepisach dotyczących ochrony informacji niejawnych.
+§ 7. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.1)
+Prezes Rady Ministrów: D. Tusk
+
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Prezesa Rady Ministrów z dnia 18 lipca 2016 r. w sprawie sposobu
+dokumentowania blokady dostępności określonych danych informatycznych lub usług teleinformatycznych w systemie teleinformatycznym oraz przechowywania i przekazywania postanowień, pisemnych zgód, zarządzeń i wniosków (Dz. U. poz. 1056), które traci
+moc z dniem wejścia w życie niniejszego rozporządzenia, zgodnie z art. 4 ustawy z dnia 18 października 2024 r. o zmianie ustawy
+o działaniach antyterrorystycznych i ustawy o Agencji Bezpieczeństwa Wewnętrznego oraz Agencji Wywiadu (Dz. U. poz. 1684).
+
+Dziennik Ustaw
+
+Poz. 1177
+
+Załączniki Załączniki
+do rozporządzenia
+do rozporządzenia Prezesa Rady Ministrów
+z dniaMinistrów
+20 sierpnia 2025 r. (Dz. U. poz. 1177)
+Prezesa Rady
+z dnia …
+Załącznik nr 1
+(Dz. U. poz. …)
+Załącznik nr 1
+
+WZÓR
+
+WZÓR
+………………………………………..
+………………………………
+
+(klauzula tajności po wypełnieniu)
+
+……………………………
+
+(sygnatura literowo-cyfrowa)
+
+(miejscowość, data)
+
+………………………………
+(pieczątka nagłówkowa)
+
+Egz. nr ____
+
+SĄD OKRĘGOWY
+W WARSZAWIE
+WNIOSEK NR ......................
+(nr w rejestrze)
+
+Na podstawie art. 32c ust. 1 ustawy z dnia 24 maja 2002 r. o Agencji Bezpieczeństwa
+Wewnętrznego oraz Agencji Wywiadu (Dz. U. z 2025 r. poz. 902) wnoszę o
+ZARZĄDZENIE
+usunięcia przez ……………………………………………………………………………………..
+(nazwa usługodawcy świadczącego usługi drogą elektroniczną)
+
+w systemie teleinformatycznym określonych:
+− danych informatycznych mających związek ze zdarzeniem o charakterze terrorystycznym
+lub uprawdopodabniającym popełnienie przestępstwa szpiegostwa*)
+− usług teleinformatycznych służących lub wykorzystywanych do spowodowania zdarzenia
+o charakterze terrorystycznym lub uprawdopodabniającego popełnienie przestępstwa
+szpiegostwa*)
+w sprawie ………………………………………………………………………………………….
+(numer sprawy i jej kryptonim, jeżeli został jej nadany)
+
+prowadzonej przez …………………………………………………………...…….……………...,
+(nazwa jednostki organizacyjnej ABW)
+
+polegającej na ..……………………………………………………………………………………,
+(szczegółowe określenie rodzaju danych informatycznych lub usług teleinformatycznych mających podlegać usunięciu)
+
+wobec ………………………………………………………………………………………………
+(dane pozwalające na jednoznaczne określenie podmiotu lub przedmiotu, wobec którego będzie zastosowane usunięcie)
+
+w sposób …………………………………………………………………………………………....
+(sposób usunięcia)
+
+w celu ………………………………………………………………………………………………
+(cel usunięcia)
+
+*) Niepotrzebne skreślić.
+
+………………………………………..
+(klauzula tajności po wypełnieniu)
+
+numer strony/liczba stron
+
+Dziennik Ustaw
+
+Poz. 1177
+
+………………………………………..
+(klauzula tajności po wypełnieniu)
+
+……………………………
+
+Egz. nr ____
+
+(sygnatura literowo-cyfrowa)
+
+UZASADNIENIE: ………………………………………………………………………………
+……………………………………………………………………………………………………...
+(opis zdarzenia, w miarę możliwości jego kwalifikacja prawna, okoliczności uzasadniające potrzebę usunięcia)
+
+KIEROWNIK JEDNOSTKI
+ORGANIZACYJNEJ ABW Z SIEDZIBĄ
+W WARSZAWIE
+
+SZEF
+AGENCJI BEZPIECZEŃSTWA
+WEWNĘTRZNEGO
+
+............................................................
+
+.....................................................
+
+(data, podpis, pieczątka imienna)
+
+(data, podpis, pieczątka imienna)
+
+DYREKTOR DELEGATURY ABW
+............................................................
+(data, podpis, pieczątka imienna)
+
+Na podstawie art. 32c ust. 1 ustawy z dnia 24 maja 2002 r. o Agencji Bezpieczeństwa
+Wewnętrznego oraz Agencji Wywiadu (Dz. U. z 2025 r. poz. 902) postanawiam
+WYRAZIĆ ZGODĘ / NIE WYRAZIĆ ZGODY*)
+na wystąpienie przez Szefa Agencji Bezpieczeństwa Wewnętrznego do Sądu Okręgowego
+w Warszawie z wnioskiem o zarządzenie usunięcia przez …………………………………...……
+(nazwa usługodawcy świadczącego usługi drogą elektroniczną)
+
+w systemie teleinformatycznym określonych:
+− danych informatycznych mających związek ze zdarzeniem o charakterze terrorystycznym
+lub uprawdopodabniającym popełnienie przestępstwa szpiegostwa*)
+− usług teleinformatycznych służących lub wykorzystywanych do spowodowania zdarzenia
+o charakterze terrorystycznym lub uprawdopodabniającego popełnienie przestępstwa
+szpiegostwa*)
+w sprawie ..........................................................................................................................................
+(numer sprawy i jej kryptonim, jeżeli został jej nadany)
+
+wobec ................................................................................................................................................
+(dane pozwalające na jednoznaczne określenie podmiotu lub przedmiotu, wobec którego będzie zastosowane usunięcie)
+
+na podstawie, w sposób i w okolicznościach określonych we wniosku Szefa Agencji
+Bezpieczeństwa Wewnętrznego z dnia ………….. r. o nr ………………………………………..
+UZASADNIENIE: ……………………………………………………………………………….
+(w przypadku odmowy wyrażenia zgody)
+
+……………………………………………………………………………………………………..
+PIERWSZY ZASTĘPCA
+PROKURATORA GENERALNEGO
+PROKURATOR KRAJOWY
+.....................................................
+
+.....................................................
+
+(data, podpis, pieczątka imienna)
+
+(miejscowość, data, godzina)
+
+*) Niepotrzebne skreślić.
+………………………………………..
+(klauzula tajności po wypełnieniu)
+
+numer strony/liczba stron
+
+Dziennik Ustaw
+
+Poz. 1177
+
+………………………………………..
+……………………………
+
+(klauzula tajności po wypełnieniu)
+
+…………………………………
+
+(sygnatura literowo-cyfrowa)
+
+(miejscowość, data)
+
+sygn. akt …………………….
+………………………………
+(nr wniosku)
+
+Egz. nr ____
+
+POSTANOWIENIE
+dnia ……………………………….
+Sąd Okręgowy w Warszawie w składzie:
+Sędzia ………………………………………………………………………………………………
+z udziałem ………………………………………………………………………………………….
+po rozpoznaniu wniosku Szefa Agencji Bezpieczeństwa Wewnętrznego z dnia …………… r.
+o nr ………. w przedmiocie zarządzenia usunięcia na podstawie art. 32c ust. 1 ustawy
+z dnia 24 maja 2002 r. o Agencji Bezpieczeństwa Wewnętrznego oraz Agencji Wywiadu (Dz. U.
+z 2025 r. poz. 902) postanawia
+ZARZĄDZIĆ / ODMÓWIĆ ZARZĄDZENIA*)
+Usunięcie(-ia) przez ……………………………………………………………………………….…
+(nazwa usługodawcy świadczącego usługi drogą elektroniczną)
+
+w systemie teleinformatycznym określonych:
+− danych informatycznych mających związek ze zdarzeniem o charakterze terrorystycznym
+lub uprawdopodabniającym popełnienie przestępstwa szpiegostwa*)
+− usług teleinformatycznych służących lub wykorzystywanych do spowodowania zdarzenia
+o charakterze terrorystycznym lub uprawdopodabniającego popełnienie przestępstwa
+szpiegostwa*)
+wobec …………………………………………………………………………………….…….…..
+(dane pozwalające na jednoznaczne określenie podmiotu lub przedmiotu, wobec którego będzie zastosowane usunięcie)
+
+w sprawie …………………………………………………………………………………….…….
+(numer sprawy i jej kryptonim, jeżeli został jej nadany)
+
+w celu ………………………………………………………………………………………………
+(cel usunięcia)
+
+UZASADNIENIE: . ………………………………………………………………………………
+SĘDZIA SĄDU OKRĘGOWEGO
+W WARSZAWIE
+………………………………
+(podpis i pieczątka imienna)
+
+*) Niepotrzebne skreślić.
+Wykonano w 3 egz.:
+Egz. nr 1 – Sąd Okręgowy w Warszawie
+Egz. nr 2 – Pierwszy Zastępca Prokuratora Generalnego Prokurator Krajowy
+Egz. nr 3 – ABW
+Wykonał:
+
+...............................................
+(klauzula tajności po wypełnieniu)
+
+numer strony/liczba stron
+
+Dziennik Ustaw
+
+Poz. 1177
+Załącznik nr 2
+
+Załącznik nr 2
+WZÓR
+
+WZÓR
+………………………………………..
+………………………………
+
+(klauzula tajności po wypełnieniu)
+
+……………………………
+
+(sygnatura literowo-cyfrowa)
+
+(miejscowość, data)
+
+………………………………
+(pieczątka nagłówkowa)
+
+Egz. nr ____
+
+SĄD OKRĘGOWY
+W WARSZAWIE
+WNIOSEK NR ......................
+(nr w rejestrze)
+
+Na podstawie art. 32c ust. 1 / ust. 9*) ustawy z dnia 24 maja 2002 r. o Agencji
+Bezpieczeństwa Wewnętrznego oraz Agencji Wywiadu (Dz. U. z 2025 r. poz. 902) wnoszę o
+ZARZĄDZENIE / PRZEDŁUŻENIE*)
+zablokowania przez ………………………………………………………………………………..
+(nazwa usługodawcy świadczącego usługi drogą elektroniczną / przedsiębiorcy telekomunikacyjnego)*)
+
+dostępności w systemie teleinformatycznym określonych:
+− danych informatycznych mających związek ze zdarzeniem o charakterze terrorystycznym
+lub uprawdopodabniającym popełnienie przestępstwa szpiegostwa*)
+− usług teleinformatycznych służących lub wykorzystywanych do spowodowania zdarzenia
+o charakterze terrorystycznym lub uprawdopodabniającego popełnienie przestępstwa
+szpiegostwa*)
+w sprawie …………………………………………………………………………………………..
+(numer sprawy i jej kryptonim, jeżeli został jej nadany)
+
+prowadzonej przez ………………………………………………………………………………..,
+(nazwa jednostki organizacyjnej ABW)
+
+polegającej na ..……………………………………………………………………………………,
+(szczegółowe określenie rodzaju danych informatycznych lub usług teleinformatycznych mających podlegać blokadzie dostępności)
+
+na okres …………………………………………………………………………………………….
+(czas stosowania blokady dostępności)
+
+wobec ………………………………………………………………………………………………
+(dane pozwalające na jednoznaczne określenie podmiotu lub przedmiotu, wobec którego będzie zastosowana blokada dostępności)
+
+w sposób ………………………………………………………………………………………………….....
+(sposób stosowania blokady dostępności)
+
+w celu …………………………………………………………………………………………………..……
+(cel zastosowania blokady dostępności)
+
+*) Niepotrzebne skreślić.
+………………………………………..
+(klauzula tajności po wypełnieniu)
+
+numer strony/liczba stron
+
+Dziennik Ustaw
+
+Poz. 1177
+
+………………………………………..
+(klauzula tajności po wypełnieniu)
+
+……………………………….
+(sygnatura literowo-cyfrowa)
+
+Egz. nr ____
+
+UZASADNIENIE: ………………………………………………………………………………
+……………………………………………………………………………………………………...
+(opis zdarzenia, w miarę możliwości jego kwalifikacja prawna, okoliczności uzasadniające potrzebę blokady dostępności)
+
+KIEROWNIK JEDNOSTKI
+ORGANIZACYJNEJ ABW Z SIEDZIBĄ
+W WARSZAWIE
+
+SZEF
+AGENCJI BEZPIECZEŃSTWA
+WEWNĘTRZNEGO
+
+............................................................
+
+.....................................................
+
+(data, podpis, pieczątka imienna)
+
+(data, podpis, pieczątka imienna)
+
+DYREKTOR DELEGATURY ABW
+............................................................
+(data, podpis, pieczątka imienna)
+
+Na podstawie art. 32c ust. 1 / ust. 9*) ustawy z dnia 24 maja 2002 r. o Agencji
+Bezpieczeństwa Wewnętrznego oraz Agencji Wywiadu (Dz. U. z 2025 r. poz. 902) postanawiam
+WYRAZIĆ ZGODĘ / NIE WYRAZIĆ ZGODY*)
+na wystąpienie przez Szefa Agencji Bezpieczeństwa Wewnętrznego do Sądu Okręgowego
+w Warszawie z wnioskiem o zarządzenie/przedłużenie*) zablokowania przez ……………………
+(nazwa usługodawcy świadczącego usługi drogą elektroniczną / przedsiębiorcy telekomunikacyjnego) *)
+
+dostępności w systemie teleinformatycznym określonych:
+− danych informatycznych mających związek ze zdarzeniem o charakterze terrorystycznym
+lub uprawdopodabniającym popełnienie przestępstwa szpiegostwa*)
+− usług teleinformatycznych służących lub wykorzystywanych do spowodowania zdarzenia
+o charakterze terrorystycznym lub uprawdopodabniającego popełnienie przestępstwa
+szpiegostwa*)
+w sprawie ..........................................................................................................................................
+(numer sprawy i jej kryptonim, jeżeli został jej nadany)
+
+wobec ................................................................................................................................................
+(dane pozwalające na jednoznaczne określenie podmiotu lub przedmiotu, wobec którego będzie zastosowana blokada dostępności)
+
+na podstawie, w sposób i w okolicznościach określonych we wniosku Szefa Agencji
+Bezpieczeństwa Wewnętrznego z dnia …………. r. o nr …………… na okres ………….............
+UZASADNIENIE: …………………………………………………………………………………
+(w przypadku odmowy wyrażenia zgody)
+
+……………………………………………………………………………………………………...
+PIERWSZY ZASTĘPCA
+PROKURATORA GENERALNEGO
+PROKURATOR KRAJOWY
+.....................................................
+
+.....................................................
+
+(data, podpis, pieczątka imienna)
+
+(miejscowość, data, godzina)
+
+*) Niepotrzebne skreślić.
+………………………………………..
+(klauzula tajności po wypełnieniu)
+
+numer strony/liczba stron
+
+Dziennik Ustaw
+
+Poz. 1177
+
+………………………………………..
+……………………………
+
+(klauzula tajności po wypełnieniu)
+
+…………………………………
+
+(sygnatura literowo-cyfrowa)
+
+(miejscowość, data)
+
+sygn. akt …………………….
+………………………………
+(nr wniosku)
+
+Egz. nr ____
+
+POSTANOWIENIE
+dnia ……………………………….
+
+Sąd Okręgowy w Warszawie w składzie:
+Sędzia ………………………………………………………………………………………….…..
+z udziałem: …………………………………………………………………………………………
+po rozpoznaniu wniosku Szefa Agencji Bezpieczeństwa Wewnętrznego z dnia …………… r.
+o nr ………. w przedmiocie zarządzenia/przedłużenia*) blokady dostępności na podstawie
+art. 32c ust. 1 / ust. 9*) ustawy z dnia 24 maja 2002 r. o Agencji Bezpieczeństwa Wewnętrznego
+oraz Agencji Wywiadu (Dz. U. z 2025 r. poz. 902) postanawia
+ZARZĄDZIĆ / PRZEDŁUŻYĆ / ODMÓWIĆ ZARZĄDZENIA / PRZEDŁUŻENIA*)
+Zablokowanie(-ia) przez …………………………………………………………………………
+(nazwa usługodawcy świadczącego usługi drogą elektroniczną / przedsiębiorcy telekomunikacyjnego)*)
+
+dostępności w systemie teleinformatycznym określonych:
+− danych informatycznych mających związek ze zdarzeniem o charakterze terrorystycznym
+lub uprawdopodabniającym popełnienie przestępstwa szpiegostwa*)
+− usług teleinformatycznych służących lub wykorzystywanych do spowodowania zdarzenia
+o charakterze terrorystycznym lub uprawdopodabniającego popełnienie przestępstwa
+szpiegostwa*)
+na okres ……………………………………………………………………………………….……
+(czas stosowania blokady dostępności)
+
+wobec ………………………………………………………………………………………………
+(dane pozwalające na jednoznaczne określenie podmiotu lub przedmiotu, wobec którego będzie stosowana blokada dostępności)
+
+w sprawie …………………………………………………………………………………………..
+(numer sprawy i jej kryptonim, jeżeli został jej nadany)
+
+w celu ………………………………………………………………………………………………
+(cel zastosowanej blokady dostępności)
+
+UZASADNIENIE: . ………………………………………………………………………………
+SĘDZIA SĄDU OKRĘGOWEGO
+W WARSZAWIE
+………………………………
+(podpis i pieczątka imienna)
+
+*) Niepotrzebne skreślić.
+Wykonano w 3 egz.:
+Egz. nr 1 – Sąd Okręgowy w Warszawie
+Egz. nr 2 – Pierwszy Zastępca Prokuratora Generalnego Prokurator Krajowy
+Egz. nr 3 – ABW
+Wykonał:
+
+………………………………………..
+(klauzula tajności po wypełnieniu)
+
+numer strony/liczba stron
+
+Dziennik Ustaw
+
+Poz. 1177
+Załącznik nr 3
+
+Załącznik nr 3
+Załącznik nr 3
+
+WZÓR
+WZÓR
+
+………………………………………..
+………………………………
+(sygnatura literowo-cyfrowa)
+
+………………………………
+(sygnatura literowo-cyfrowa)
+………………………………
+
+WZÓR
+(klauzula tajności
+po wypełnieniu)
+
+………………………………………..
+(klauzula tajności po wypełnieniu)
+
+……………………………
+(miejscowość, data)
+
+……………………………
+(miejscowość, data)
+
+(pieczątka nagłówkowa)
+
+Egz. nr ____
+
+………………………………
+(pieczątka nagłówkowa)
+
+Egz. nr ____
+
+PIERWSZY ZASTĘPCA
+PROKURATORA
+GENERALNEGO
+PIERWSZY ZASTĘPCA
+PROKURATOR
+PROKURATORAKRAJOWY
+GENERALNEGO
+PROKURATOR KRAJOWY
+
+WNIOSEK NR ......................
+(nr w rejestrze)
+
+WNIOSEK NR ......................
+(nr w rejestrze)
+Na podstawie art. 32c ust. 6 ustawy z dnia 24 maja 2002 r. o Agencji Bezpieczeństwa
+Wewnętrznego
+oraz Agencji
+(Dz. U.
+2025
+poz. 902)
+Na podstawie
+art. 32cWywiadu
+ust. 6 ustawy
+z zdnia
+24r.maja
+2002wnoszę
+r. o Agencji
+Bezpieczeństwa
+
+Wewnętrznego oraz Agencji
+Wywiadu (Dz.
+U. z 2025
+r. poz. 902) wnoszę o
+WYRAŻENIE
+ZGODY
+NA ZARZĄDZENIE
+
+WYRAŻENIE ZGODY NA ZARZĄDZENIE
+zablokowania przez ………………………………………………………………………………...
+(nazwa usługodawcy świadczącego usługi drogą elektroniczną / przedsiębiorcy telekomunikacyjnego) *)
+
+zablokowania przez ………………………………………………………………………………...
+usługodawcy świadczącego
+usługi drogą elektroniczną / przedsiębiorcy telekomunikacyjnego) *)
+dostępności w systemie(nazwa
+teleinformatycznym
+określonych:
+danych informatycznych
+mających związek
+ze zdarzeniem o charakterze terrorystycznym
+dostępności
+w systemie teleinformatycznym
+określonych:
+uprawdopodabniającym
+popełnienie
+przestępstwa
+szpiegostwa*
+− lub
+danych
+informatycznych mających
+związek
+ze zdarzeniem
+o charakterze terrorystycznym
+− usług
+teleinformatycznych służących
+wykorzystywanych
+do )spowodowania zdarzenia
+lub uprawdopodabniającym
+popełnienielub
+przestępstwa
+szpiegostwa*
+charakterze
+terrorystycznym
+lub lub
+uprawdopodabniającego
+przestępstwa
+− ousług
+teleinformatycznych
+służących
+wykorzystywanych do popełnienie
+spowodowania
+zdarzenia
+szpiegostwa*
+o charakterze terrorystycznym lub uprawdopodabniającego popełnienie przestępstwa
+szpiegostwa*
+w przypadkach
+niecierpiących zwłoki w sprawie ………………………………………………….
+(numer sprawy i jej kryptonim, jeżeli został jej nadany)
+
+w przypadkach niecierpiących zwłoki w sprawie ………………………………………………….
+(numer sprawy i jej kryptonim, jeżeli został jej nadany)
+prowadzonej przez ………………………………………………………………………………..,
+(nazwa jednostki organizacyjnej ABW)
+
+prowadzonej przez ………………………………………………………………………………..,
+(nazwa jednostki organizacyjnej ABW)
+polegającej na ……………………………………………………………………………….….…,
+(szczegółowe określenie rodzaju danych informatycznych lub usług teleinformatycznych mających podlegać blokadzie dostępności)
+
+polegającej na ……………………………………………………………………………….….…,
+określenie rodzaju danych informatycznych lub usług teleinformatycznych mających podlegać blokadzie dostępności)
+na okres(szczegółowe
+……………………………………………………………………………….….………..
+(czas stosowania blokady dostępności)
+
+na okres ……………………………………………………………………………….….………..
+(czas stosowania blokady dostępności)
+wobec …………………………………………………………………………………….….…….
+(dane pozwalające na jednoznaczne określenie podmiotu lub przedmiotu, wobec którego będzie zastosowana blokada dostępności)
+
+wobec …………………………………………………………………………………….….…….
+(dane pozwalające
+na jednoznaczne określenie podmiotu lub przedmiotu, wobec którego będzie zastosowana blokada dostępności)
+w sposób
+……………………………………………………………………………….….……….
+(sposób stosowania blokady dostępności)
+
+w sposób ……………………………………………………………………………….….……….
+(sposób stosowania blokady dostępności)
+w celu ……………………………………………………………………………….….…………..
+(cel zastosowania blokady dostępności)
+
+w celu ……………………………………………………………………………….….…………..
+(cel zastosowania blokady dostępności)
+
+………………………………………..
+(klauzula tajności po wypełnieniu)
+
+………………………………………..
+(klauzula tajności po wypełnieniu)
+
+numer strony/liczba stron
+numer strony/liczba stron
+
+Dziennik Ustaw
+
+– 10 –
+
+Poz. 1177
+
+………………………………………..
+(klauzula tajności po wypełnieniu)
+
+……………………………
+
+Egz. nr ____
+
+(sygnatura literowo-cyfrowa)
+
+UZASADNIENIE: ………………………………………………………………………………
+……………………………………………………………………………………………………...
+(opis zdarzenia, w miarę możliwości jego kwalifikacja prawna, okoliczności uzasadniające potrzebę blokady dostępności)
+
+KIEROWNIK JEDNOSTKI
+ORGANIZACYJNEJ ABW Z SIEDZIBĄ
+W WARSZAWIE
+
+SZEF
+AGENCJI BEZPIECZEŃSTWA
+WEWNĘTRZNEGO
+
+............................................................
+
+.....................................................
+
+(data, podpis, pieczątka imienna)
+
+(data, podpis, pieczątka imienna)
+
+DYREKTOR DELEGATURY ABW
+............................................................
+(data, podpis, pieczątka imienna)
+
+Na podstawie art. 32c ust. 6 ustawy z dnia 24 maja 2002 r. o Agencji Bezpieczeństwa
+Wewnętrznego oraz Agencji Wywiadu (Dz. U. z 2025 r. poz. 902) postanawiam
+WYRAZIĆ ZGODĘ / NIE WYRAZIĆ ZGODY*)
+na zarządzenie przez Szefa Agencji Bezpieczeństwa Wewnętrznego zablokowania przez ………
+……………………………………………………………………………………………………..
+(nazwa usługodawcy świadczącego usługi drogą elektroniczną / przedsiębiorcy telekomunikacyjnego) *)
+
+dostępności w systemie teleinformatycznym określonych:
+− danych informatycznych mających związek ze zdarzeniem o charakterze terrorystycznym
+lub uprawdopodabniającym popełnienie przestępstwa szpiegostwa*)
+− usług teleinformatycznych służących lub wykorzystywanych do spowodowania zdarzenia
+o charakterze terrorystycznym lub uprawdopodabniającego popełnienie przestępstwa
+szpiegostwa*)
+w przypadkach niecierpiących zwłoki w sprawie ............................................................................
+(numer sprawy i jej kryptonim, jeżeli został jej nadany)
+
+wobec ................................................................................................................................................
+(dane pozwalające na jednoznaczne określenie podmiotu lub przedmiotu, wobec którego stosowana będzie blokada dostępności)
+
+na podstawie, w sposób i w okolicznościach określonych we wniosku Szefa Agencji
+Bezpieczeństwa Wewnętrznego z dnia ……………………. r. o nr ………………………………
+UZASADNIENIE: …………………………………………………………………………………
+(w przypadku odmowy wyrażenia zgody)
+
+……………………………………………………………………………………………………...
+PIERWSZY ZASTĘPCA
+PROKURATORA GENERALNEGO
+PROKURATOR KRAJOWY
+.....................................................
+
+.....................................................
+
+(data, godzina, podpis, pieczątka imienna)
+
+(miejscowość, data, godzina)
+
+*) Niepotrzebne skreślić.
+………………………………………..
+(klauzula tajności po wypełnieniu)
+
+numer strony/liczba stron
+
+Dziennik Ustaw
+
+– 11 –
+
+Poz. 1177
+
+………………………………………..
+………………………………
+
+(klauzula tajności po wypełnieniu)
+
+…………………………………
+
+(sygnatura literowo-cyfrowa)
+
+(miejscowość, data)
+
+………………………………
+(pieczątka nagłówkowa)
+
+Egz. nr ____
+
+ZARZĄDZENIE NR ...............................
+
+(nr zgodny z numerem wniosku)
+
+Na podstawie art. 32c ust. 6 ustawy z dnia 24 maja 2002 r. o Agencji Bezpieczeństwa
+Wewnętrznego oraz Agencji Wywiadu (Dz. U. z 2025 r. poz. 902)
+ZARZĄDZAM
+blokadę dostępności, począwszy od dnia ………………………, godz. …………………………,
+w sprawie …………………….…………………………………, wobec …………………………
+……………………………………………………………………………………………………...
+na podstawie, w sposób i w okolicznościach określonych we wniosku Szefa Agencji
+Bezpieczeństwa Wewnętrznego z dnia ……………… o nr ………………. oraz w pisemnej
+zgodzie Pierwszego Zastępcy Prokuratora Generalnego Prokuratora Krajowego z dnia …………
+SZEF
+AGENCJI BEZPIECZEŃSTWA
+WEWNĘTRZNEGO
+.....................................................
+
+(data, godzina – jeżeli jest inna niż w zarządzeniu,
+podpis, pieczątka imienna)
+
+………………………………….
+(klauzula tajności po wypełnieniu)
+
+numer strony/liczba stron
+
+Dziennik Ustaw
+
+– 12 –
+
+Poz. 1177
+
+………………………………………..
+………………………………
+
+(klauzula tajności po wypełnieniu)
+
+…………………………………
+
+(sygnatura literowo-cyfrowa)
+
+(miejscowość, data)
+
+………………………………
+(pieczątka nagłówkowa)
+
+Egz. nr ____
+
+SĄD OKRĘGOWY
+W WARSZAWIE
+WNIOSEK NR ....................
+(nr w rejestrze)
+
+Na podstawie art. 32c ust. 6 ustawy z dnia 24 maja 2002 r. o Agencji Bezpieczeństwa
+Wewnętrznego oraz Agencji Wywiadu (Dz. U. z 2025 r. poz. 902) wnoszę o
+ZATWIERDZENIE
+zarządzenia nr ………… Szefa Agencji Bezpieczeństwa Wewnętrznego z dnia ………...….… r.
+w przedmiocie zablokowania przez …...…………………………………………………………..
+(nazwa usługodawcy świadczącego usługi drogą elektroniczną / przedsiębiorcy telekomunikacyjnego) *)
+
+dostępności w systemie teleinformatycznym określonych:
+− danych informatycznych mających związek ze zdarzeniem o charakterze terrorystycznym
+lub uprawdopodabniającym popełnienie przestępstwa szpiegostwa*)
+− usług teleinformatycznych służących lub wykorzystywanych do spowodowania zdarzenia
+o charakterze terrorystycznym lub uprawdopodabniającego popełnienie przestępstwa
+szpiegostwa*)
+w przypadkach niecierpiących zwłoki w sprawie ...............................................................................
+
+(numer sprawy i jej kryptonim, jeżeli został jej nadany)
+
+prowadzonej przez .............................................................................................................................,
+(nazwa jednostki organizacyjnej ABW)
+
+polegającej na ....................................................................................................................................,
+(szczegółowe określenie rodzaju danych informatycznych lub usług teleinformatycznych mających podlegać blokadzie dostępności)
+
+na okres ...............................................................................................................................................
+(czas stosowania blokady dostępności)
+
+wobec ..................................................................................................................................................
+(dane pozwalające na jednoznaczne określenie podmiotu lub przedmiotu, wobec którego będzie zastosowana blokada dostępności)
+
+w sposób ..............................................................................................................................................
+(sposób stosowania blokady dostępności)
+
+w celu ..................................................................................................................................................
+(cel zastosowania blokady dostępności)
+
+*) Niepotrzebne skreślić.
+………………………………….
+(klauzula tajności po wypełnieniu)
+
+numer strony/liczba stron
+
+Dziennik Ustaw
+
+– 13 –
+
+Poz. 1177
+
+………………………………………..
+(klauzula tajności po wypełnieniu)
+
+……………………………
+
+Egz. nr ____
+
+(sygnatura literowo-cyfrowa)
+
+UZASADNIENIE: ……………………………………………………………………………….
+
+………………………………………………………………………………………………………………………….
+………………………………………………………………………………………………………………………….
+………………………………………………………………………………………………………………………….
+………………………………………………………………………………………………………………………….
+(opis zdarzenia, w miarę możliwości jego kwalifikacja prawna, okoliczności uzasadniające potrzebę blokady dostępności)
+
+KIEROWNIK JEDNOSTKI
+ORGANIZACYJNEJ ABW Z SIEDZIBĄ
+W WARSZAWIE
+
+SZEF
+AGENCJI BEZPIECZEŃSTWA
+WEWNĘTRZNEGO
+
+............................................................
+
+.....................................................
+
+(data, podpis, pieczątka imienna)
+
+(data, podpis, pieczątka imienna)
+
+DYREKTOR DELEGATURY ABW
+............................................................
+(data, podpis, pieczątka imienna)
+
+………………………………………..
+(klauzula tajności po wypełnieniu)
+
+numer strony/liczba stron
+
+Dziennik Ustaw
+
+– 14 –
+
+Poz. 1177
+
+………………………………………..
+……………………………
+
+(klauzula tajności po wypełnieniu)
+
+(sygnatura literowo-cyfrowa)
+
+…………………………………
+(miejscowość, data)
+
+sygn. akt …………………….
+………………………………
+(nr wniosku)
+
+Egz. nr ____
+
+POSTANOWIENIE
+dnia ………………………………...
+Sąd Okręgowy w Warszawie w składzie:
+Sędzia
+……………………………………………………………………………………..…………….
+z udziałem: ………………………………………………………………………………………
+po rozpoznaniu wniosku Szefa Agencji Bezpieczeństwa Wewnętrznego z dnia …………… r.
+o nr ………. w przedmiocie zatwierdzenia zarządzenia przez Szefa Agencji Bezpieczeństwa
+Wewnętrznego blokady dostępności zastosowanej w przypadkach niecierpiących zwłoki na
+podstawie art. 32c ust. 6 ustawy z dnia 24 maja 2002 r. o Agencji Bezpieczeństwa Wewnętrznego
+oraz Agencji Wywiadu (Dz. U. z 2025 r. poz. 902) postanawia
+ZATWIERDZIĆ / ODMÓWIĆ ZATWIERDZENIA*)
+zarządzenie(-ia) przez Szefa Agencji Bezpieczeństwa Wewnętrznego zablokowania przez
+………………………………………………………………………………..…………..………...
+(nazwa usługodawcy świadczącego usługi drogą elektroniczną / przedsiębiorcy telekomunikacyjnego) *)
+
+dostępności w systemie teleinformatycznym określonych:
+− danych informatycznych mających związek ze zdarzeniem o charakterze terrorystycznym
+lub uprawdopodabniającym popełnienie przestępstwa szpiegostwa*)
+− usług teleinformatycznych służących lub wykorzystywanych do spowodowania zdarzenia
+o charakterze terrorystycznym lub uprawdopodabniającego popełnienie przestępstwa
+szpiegostwa*)
+w przypadkach niecierpiących zwłoki w sprawie ………………………………………………..
+(numer sprawy i jej kryptonim, jeżeli został jej nadany)
+
+na okres ……………………………………………………………………………………..….
+(czas stosowania blokady dostępności)
+
+wobec ……………………………………………………………………………………………
+…………………………………………………………………………………………………....
+(dane pozwalające na jednoznaczne określenie podmiotu lub przedmiotu, wobec którego będzie zastosowana blokada dostępności)
+
+w sprawie ………………………………………………………………………………………..
+(numer sprawy i jej kryptonim, jeżeli został jej nadany)
+
+w celu ………………………………………………………………………………………..…..
+(cel zastosowania blokady dostępności)
+
+………………………………………..
+(klauzula tajności po wypełnieniu)
+
+numer strony/liczba stron
+
+Dziennik Ustaw
+
+– 15 –
+
+Poz. 1177
+
+………………………………………..
+(klauzula tajności po wypełnieniu)
+
+……………………………
+
+Egz. nr ____
+
+(sygnatura literowo-cyfrowa)
+
+UZASADNIENIE: ..........................................................................................................................
+...........................................................................................................................................................
+...........................................................................................................................................................
+...........................................................................................................................................................
+...........................................................................................................................................................
+
+SĘDZIA SĄDU OKRĘGOWEGO
+W WARSZAWIE
+.....................................
+(podpis i pieczątka imienna)
+
+Wykonano w 3 egz.:
+Egz. nr 1 – Sąd Okręgowy w Warszawie
+Egz. nr 2 – Pierwszy Zastępca Prokuratora Generalnego Prokurator Krajowy
+Egz. nr 3 – ABW
+Wykonał: ...............................................
+
+………………………………………..
+(klauzula tajności po wypełnieniu)
+
+numer strony/liczba stron
+
+Dziennik Ustaw
+
+– 16 –
+
+Poz. 1177
+Załącznik nr 4
+
+Załącznik nr 4
+Załącznik nr 4
+
+WZÓR
+WZÓR
+
+………………………………………..
+
+WZÓR
+(klauzula tajności
+po wypełnieniu)
+
+………………………………
+
+…………………………………
+
+………………………………………..
+
+(sygnatura literowo-cyfrowa)
+
+(miejscowość, data)
+
+(klauzula tajności po wypełnieniu)
+
+………………………………
+
+…………………………………
+
+(sygnatura literowo-cyfrowa)
+
+(miejscowość, data)
+
+………………………………
+(pieczątka nagłówkowa)
+
+………………………………
+
+Egz. nr ____
+
+(pieczątka nagłówkowa)
+
+Egz. nr ____
+
+MINISTER _________________________________
+MINISTER _________________________________
+Na podstawie art. 32c ust. 15 ustawy z dnia 24 maja 2002 r. o Agencji Bezpieczeństwa
+Wewnętrznego
+oraz art.Agencji
+U. maja
+z 2025
+poz. 902)
+informuję,
+Na podstawie
+32c ust. Wywiadu
+15 ustawy z(Dz.
+dnia 24
+2002 r.r.o Agencji
+Bezpieczeństwa
+zgodnie z:
+Wewnętrznego
+oraz Agencji Wywiadu (Dz. U. z 2025 r. poz. 902) informuję,
+postanowieniem
+Sądu Okręgowego w Warszawie z dnia ………….. r., sygn. akt …….….…*);
+że zgodnie
+nr ………...
+Szefa Agencji
+Bezpieczeństwa
+Wewnętrznego
+z dnia
+r.*);)
+1. zarządzeniem
+postanowieniem
+Sądu Okręgowego
+w Warszawie
+z dnia …………..
+r., sygn.
+akt …………
+…….….…*
+……………..………………………………………………………………………………………
+2. zarządzeniem nr ………... Szefa Agencji Bezpieczeństwa Wewnętrznego z dnia ………… r.*)
+(nazwa usługodawcy świadczącego usługi drogą elektroniczną)
+
+……………..………………………………………………………………………………………
+usunął w systemie teleinformatycznym
+określone:
+(nazwa usługodawcy
+świadczącego usługi drogą elektroniczną)
+− dane
+informatyczne
+mające związek
+ze zdarzeniem o charakterze terrorystycznym
+usunął
+w systemie
+teleinformatycznym
+określone:
+popełnienie
+szpiegostwa*
+− lub
+daneuprawdopodabniającym
+informatyczne mające
+związek przestępstwa
+ze zdarzeniem
+o charakterze
+terrorystycznym
+− lub
+usługi
+teleinformatyczne służące
+lubprzestępstwa
+wykorzystywane
+do spowodowania
+zdarzenia
+uprawdopodabniającym
+popełnienie
+szpiegostwa*
+charakterze
+terrorystycznym
+popełnienie przestępstwa
+− ousługi
+teleinformatyczne
+służącelublubuprawdopodabniającego
+wykorzystywane do spowodowania
+zdarzenia
+oszpiegostwa*
+charakterze. terrorystycznym lub uprawdopodabniającego popełnienie przestępstwa
+Jednocześnie
+szpiegostwa*).informuję, że usunięcie polegało na …………………..…………………...
+………………………………………………………………………………………………...……
+Jednocześnie informuję, że usunięcie polegało na …………………..…………………...
+.……………………………………………………………………………………………………..
+………………………………………………………………………………………………...……
+.……………………………………………………………………………………………………..
+.……………………………………………………………………………………………………..
+.……………………………………………………………………………………………………..
+SZEF
+AGENCJI BEZPIECZEŃSTWA
+SZEF
+WEWNĘTRZNEGO
+AGENCJI
+BEZPIECZEŃSTWA
+WEWNĘTRZNEGO
+………………………………….
+(data, podpis, pieczątka imienna)
+
+………………………………….
+(data, podpis, pieczątka imienna)
+
+Wykonano w 2 egz.:
+Egz. nr 1 – ……………………………
+Wykonano
+2 egz.:
+Egz. nr 2 – w
+Egz. nr 1 –………………………………..
+……………………………
+Wykonał:
+Egz. nr 2 – ABW
+Wykonał:
+………………………………..
+*) Niepotrzebne
+skreślić.
+
+*) Niepotrzebne skreślić.
+
+……………………………………….
+(klauzula tajności po wypełnieniu)
+……………………………………….
+(klauzula tajności po wypełnieniu)
+
+numer strony/liczba stron
+numer strony/liczba stron
+
+Dziennik Ustaw
+
+– 17 –
+
+Poz. 1177
+Załącznik nr 5
+
+Załącznik nr 5
+WZÓR
+WZÓR
+
+………………………………………..
+………………………………
+
+(klauzula tajności po wypełnieniu)
+
+(sygnatura literowo-cyfrowa)
+
+…………………………………
+(miejscowość, data)
+
+………………………………
+(pieczątka nagłówkowa)
+
+Egz. nr ____
+
+MINISTER __________________________________
+Na podstawie art. 32c ust. 15 ustawy z dnia 24 maja 2002 r. o Agencji Bezpieczeństwa
+Wewnętrznego oraz Agencji Wywiadu (Dz. U. z 2025 r. poz. 902) informuję, że zgodnie z:
+1. postanowieniem Sądu Okręgowego w Warszawie z dnia ………… r., sygn. akt …….………*);
+2. zarządzeniem nr ………... Szefa Agencji Bezpieczeństwa Wewnętrznego z dnia …………. r.*)
+……………..……………………………………………………………………………………
+(nazwa usługodawcy świadczącego usługi drogą elektroniczną / przedsiębiorcy telekomunikacyjnego)*)
+
+zablokował dostępność w systemie teleinformatycznym określonych:
+− danych informatycznych mających związek ze zdarzeniem o charakterze terrorystycznym
+lub uprawdopodabniającym popełnienie przestępstwa szpiegostwa*),
+− usług teleinformatycznych służących lub wykorzystywanych do spowodowania zdarzenia
+o charakterze terrorystycznym lub uprawdopodabniającego popełnienie przestępstwa
+szpiegostwa*).
+Jednocześnie informuję, że blokada dostępności polegała na …………………...
+………………………………………………………………………………………………...……
+……………………………………………………………………………………………………...
+i była stosowana wobec ……………………………………………………………………………
+……………………………………………………………………………..……………………….
+SZEF
+AGENCJI BEZPIECZEŃSTWA
+WEWNĘTRZNEGO
+………………………………….
+(data, podpis, pieczątka imienna)
+
+Wykonano w 2 egz.:
+Egz. nr 1 – ……………………………
+Egz. nr 2 – ABW
+Wykonał: ………………………………..
+
+*) Niepotrzebne skreślić.
+……………………………………….
+(klauzula tajności po wypełnieniu)
+
+numer strony/liczba stron
+
+Dziennik Ustaw
+
+– 18 –
+
+Poz. 1177
+Załącznik nr 6
+
+Załącznik nr 6
+WZÓR
+
+WZÓR
+………………………………………..
+(klauzula tajności po wypełnieniu)
+
+………………………………
+(sygnatura literowo-cyfrowa)
+
+…………………………………
+(miejscowość, data)
+
+………………………………
+(pieczątka nagłówkowa)
+
+Egz. nr ____
+
+REJESTR
+ZARZĄDZEŃ I WNIOSKÓW SZEFA ABW
+W PRZEDMIOCIE USUNIĘCIA LUB BLOKADY DOSTĘPNOŚCI W SYSTEMACH
+TELEINFORMATYCZNYCH OKREŚLONYCH DANYCH INFORMATYCZNYCH
+LUB USŁUG TELEINFORMATYCZNYCH
+Zawiera .......................... kart
+Założono …..............................
+(dzień, miesiąc, rok)
+
+Zakończono .............................
+(dzień, miesiąc, rok)
+
+Numer
+wniosku(-ków)
+Szefa ABW
+
+Numer
+zarządzenia
+Szefa ABW
+
+Kryptonim
+sprawy
+
+Rodzaj danych
+informatycznych lub
+usług
+teleinformatycznych
+podlegających
+usunięciu lub
+zablokowaniu
+
+Imię i nazwisko
+Pierwszego
+Zastępcy
+Prokuratora
+Generalnego
+Prokuratora
+Krajowego oraz
+informacja o jego
+rozstrzygnięciu
+
+……………………………………….
+(klauzula tajności po wypełnieniu)
+
+Rodzaj i data
+wydania
+postanowienia
+przez Sąd
+Okręgowy
+w Warszawie
+
+Data usunięcia /
+okres, na który
+zarządzono blokadę
+dostępności, data jej
+rozpoczęcia,
+przedłużenia
+i zakończenia
+oraz godzina jej
+zarządzenia
+(w przypadkach
+określonych
+w art. 36c ust. 6
+ustawy)
+
+Inne
+dane
+
+numer strony/liczba stron
+
+Dziennik Ustaw
+
+– 19 –
+
+Poz. 1177
+Załącznik nr 7
+
+Załącznik nr 7
+
+WZÓR
+
+WZÓR
+………………………………………..
+(klauzula tajności po wypełnieniu)
+
+………………………………
+
+…………………………………
+
+(sygnatura literowo-cyfrowa)
+
+(miejscowość, data)
+
+………………………………
+(pieczątka nagłówkowa)
+
+Egz. nr ____
+
+REJESTR
+PISEMNYCH ZGÓD PIERWSZEGO ZASTĘPCY PROKURATORA GENERALNEGO
+PROKURATORA KRAJOWEGO W PRZEDMIOCIE USUNIĘCIA LUB BLOKADY
+DOSTĘPNOŚCI W SYSTEMACH TELEINFORMATYCZNYCH OKREŚLONYCH
+DANYCH INFORMATYCZNYCH LUB USŁUG TELEINFORMATYCZNYCH
+Zawiera .......................... kart
+Założono …..............................
+(dzień, miesiąc, rok)
+
+Zakończono .............................
+(dzień, miesiąc, rok)
+
+Określenie
+organu
+wnioskującego
+o wyrażenie
+zgody
+
+Nr zarządzenia
+lub wniosku
+
+Imię, nazwisko
+Pierwszego Zastępcy
+Prokuratora
+Generalnego
+Prokuratora Krajowego
+
+Rodzaj
+rozstrzygnięcia
+i data jego
+wydania
+
+……………………………………….
+(klauzula tajności po wypełnieniu)
+
+Data
+usunięcia /
+okres, na
+który
+zarządzono
+blokadę
+dostępności
+
+Inne dane
+mające
+związek
+z wpisem
+do rejestru
+
+numer strony/liczba stron
+
+Dziennik Ustaw
+
+– 20 –
+
+Poz. 1177
+Załącznik nr 8
+
+Załącznik nr 8
+WZÓR
+
+WZÓR
+………………………………………..
+(klauzula tajności po wypełnieniu)
+
+………………………………
+(sygnatura literowo-cyfrowa)
+
+…………………………………
+(miejscowość, data)
+
+………………………………
+(pieczątka nagłówkowa)
+
+Egz. nr ____
+
+REJESTR
+POSTANOWIEŃ SĄDU OKRĘGOWEGO W WARSZAWIE
+W PRZEDMIOCIE USUNIĘCIA LUB BLOKADY DOSTĘPNOŚCI W SYSTEMACH
+TELEINFORMATYCZNYCH OKREŚLONYCH DANYCH INFORMATYCZNYCH
+LUB USŁUG TELEINFORMATYCZNYCH
+Zawiera .......................... kart
+Założono …..............................
+(dzień, miesiąc, rok)
+
+Zakończono .............................
+(dzień, miesiąc, rok)
+
+Określenie organu
+wnioskującego
+o wydanie
+postanowienia
+
+Nr wniosku
+
+Rodzaj i data
+wydania
+postanowienia
+
+Data usunięcia / okres, na który
+wnioskuje się o wyrażenie zgody na
+blokadę dostępności / przedłużenie
+blokady dostępności / zatwierdzenie
+blokady dostępności w przypadkach
+niecierpiących zwłoki
+
+Inne dane
+mające
+związek
+z wpisem
+do rejestru
+
+numer strony/liczba stron
+
+……………………………………….
+(klauzula tajności po wypełnieniu)

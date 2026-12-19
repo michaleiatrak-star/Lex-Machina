@@ -1,0 +1,264 @@
+ŹRÓDŁO: Dz.U. 2022 poz. 223 (ELI DU/2022/223) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2022/223/text.pdf
+SHA-256 PDF: 9c09c77346ac49aa94c9d741c01a8b74f31599d82af2e2734603121cd3314007
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2022/223; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 31 stycznia 2022 r.
+Poz. 223
+ROZPORZĄDZENIE
+MINISTRA RODZINY I POLITYKI SPOŁECZNEJ 1)
+z dnia 23 stycznia 2022 r.
+w sprawie trybu uznawania zdarzenia powstałego w okresie ubezpieczenia wypadkowego za wypadek przy pracy,
+kwalifikacji prawnej zdarzenia, wzoru karty wypadku i terminu jej sporządzenia
+Na podstawie art. 5 ust. 4 ustawy z dnia 30 października 2002 r. o ubezpieczeniu społecznym z tytułu wypadków przy
+pracy i chorób zawodowych (Dz. U. z 2019 r. poz. 1205 oraz z 2021 r. poz. 1621 i 1834) zarządza się, co następuje:
+§ 1. Rozporządzenie stosuje się do zdarzeń wymienionych w art. 3 ust. 3 i art. 3a ustawy z dnia 30 października 2002 r.
+o ubezpieczeniu społecznym z tytułu wypadków przy pracy i chorób zawodowych, zwanej dalej „ustawą”, które nastąpiły
+w okresie ubezpieczenia wypadkowego osób niebędących pracownikami.
+§ 2. 1. Osoby, o których mowa w § 1, zwane dalej „poszkodowanymi”, zawiadamiają o wypadku odpowiednie podmioty
+wymienione w art. 5 ust. 1 i 1a ustawy.
+2. Poszkodowani, w stosunku do których, zgodnie z ustawą, ustalenia okoliczności i przyczyn wypadku przy pracy dokonuje Zakład Ubezpieczeń Społecznych, zwany dalej „Zakładem”, zawiadamiają o wypadku terenową jednostkę organizacyjną Zakładu, właściwą ze względu na siedzibę prowadzenia działalności albo miejsce sprawowania opieki określone
+w umowie uaktywniającej, o której mowa w ustawie z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3 (Dz. U.
+z 2021 r. poz. 75, 952, 1901 i 2207).
+§ 3. 1. Zdarzenie wymienione w art. 3 ust. 3 i art. 3a ustawy, zwane dalej „zdarzeniem”, uznaje się za wypadek przy
+pracy na podstawie ustalenia jego okoliczności i przyczyn, w szczególności przez:
+
+zabezpieczenie miejsca wypadku w sposób pozwalający odtworzyć jego okoliczności;
+
+dokonanie oględzin miejsca wypadku, stanu technicznego maszyn i innych urządzeń technicznych, stanu urządzeń
+ochronnych oraz zbadanie warunków wykonywania pracy i  innych okoliczności, które mogły mieć wpływ na powstanie wypadku;
+
+wysłuchanie wyjaśnień poszkodowanego, jeżeli stan jego zdrowia na to pozwala;
+
+zebranie informacji dotyczących wypadku od świadków wypadku;
+
+zebranie innych dowodów dotyczących wypadku, uznanych za niezbędne.
+
+2. Kwalifikacji prawnej zdarzenia dokonują podmioty wymienione w art. 5 ust. 1 i 1a ustawy, zgodnie z art. 3 ust. 3–6
+i art. 3a ustawy.
+3. Stwierdzenie, że zdarzenie nie jest wypadkiem przy pracy, wymaga uzasadnienia i  wskazania dowodów stanowiących podstawę takiego stwierdzenia.
+
+Minister Rodziny i Polityki Społecznej kieruje działem administracji rządowej – zabezpieczenie społeczne, na podstawie § 1 ust. 2
+pkt 2 rozporządzenia Prezesa Rady Ministrów z dnia 6 października 2020 r. w sprawie szczegółowego zakresu działania Ministra
+Rodziny i Polityki Społecznej (Dz. U. poz. 1723 oraz z 2021 r. poz. 1473).
+
+Dziennik Ustaw
+
+Poz. 223
+
+§ 4. 1. Po ustaleniu okoliczności i przyczyn wypadku – nie później niż w terminie 14 dni od dnia uzyskania zawiadomienia o wypadku – podmioty wymienione w art. 5 ust. 1 i 1a ustawy sporządzają kartę wypadku, której wzór jest określony
+w załączniku do rozporządzenia.
+2. Poszkodowany lub uprawniony do jednorazowego odszkodowania członek jego rodziny może zgłosić uwagi i zastrzeżenia do ustaleń zawartych w karcie wypadku, o czym zostają pouczeni przez podmiot sporządzający kartę wypadku.
+3. Do karty wypadku dołącza się zapis wyjaśnień poszkodowanego i informacji uzyskanych od świadków wypadku,
+a także inne dokumenty zebrane w czasie ustalania okoliczności i przyczyn wypadku, w szczególności dokumenty sporządzone z oględzin miejsca wypadku, inne dowody dotyczące wypadku uznane za niezbędne do ustalenia okoliczności i przyczyn wypadku, a także uwagi i zastrzeżenia do ustaleń zawartych w karcie wypadku zgłoszone przez poszkodowanego lub
+uprawnionego członka rodziny.
+4. Kartę wypadku sporządza się w 3 egzemplarzach: pierwszy egzemplarz otrzymuje poszkodowany albo uprawniony
+członek rodziny, drugi egzemplarz pozostaje u podmiotu ustalającego okoliczności i przyczyny wypadku, trzeci egzemplarz
+jest przekazywany do Zakładu, jeżeli zdarzenie zostało uznane za wypadek przy pracy.
+§ 5. Niezwłocznie po otrzymaniu zawiadomienia o wypadku podmioty obowiązane do ustalenia okoliczności i przyczyn
+wypadku, o których mowa w art. 5 ust. 1 pkt 1–7 i 10–14 albo ust. 1a ustawy, powiadamiają pisemnie właściwą terenową
+jednostkę organizacyjną Zakładu o wszczęciu postępowania dotyczącego ustalenia okoliczności i przyczyn wypadku przy
+pracy. W postępowaniu tym może uczestniczyć przedstawiciel Zakładu.
+§ 6. W przypadku zdarzeń wymienionych w art. 3 ust. 3 i art. 3a ustawy z dnia 30 października 2002 r. o ubezpieczeniu
+społecznym z tytułu wypadków przy pracy i chorób zawodowych (Dz. U. z 2019 r. poz. 1205 oraz z 2021 r. poz. 1621
+i 1834), zaistniałych przed dniem wejścia w życie rozporządzenia, w stosunku do których przed tym dniem nie sporządzono
+karty wypadku, sporządza się ją zgodnie ze wzorem określonym w załączniku do rozporządzenia.
+§ 7. Rozporządzenie wchodzi w życie z dniem 1 lutego 2022 r.2)
+Minister Rodziny i Polityki Społecznej: M. Maląg
+
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Pracy i Polityki Społecznej z dnia 19 grudnia 2002 r. w sprawie trybu uznawania zdarzenia powstałego w okresie ubezpieczenia wypadkowego za wypadek przy pracy, kwalifikacji prawnej
+zdarzenia, wzoru karty wypadku i terminu jej sporządzenia (Dz. U. z 2013 r. poz. 1618), które utraciło moc z dniem wejścia w życie
+niniejszego rozporządzenia zgodnie z art. 17 ust. 4 ustawy z dnia 17 września 2021 r. o zmianie ustawy o wynagrodzeniu osób zajmujących kierownicze stanowiska państwowe oraz niektórych innych ustaw (Dz. U. poz. 1834).
+
+Dziennik Ustaw
+
+Poz. 223
+Załącznik do rozporządzenia Ministra Rodziny i Polityki
+
+Załącznik do
+rozporządzenia
+Ministra2022
+Rodziny
+Polityki
+Społecznej
+z dnia 23 stycznia
+r. (poz.i223)
+Społecznej z dnia 23 stycznia 2022 r. (poz. ….)
+
+WZÓR
+WZÓR
+Nazwa i adres podmiotu
+sporządzającego kartę wypadku
+
+KARTA WYPADKU
+
+DANE IDENTYFIKACYJNE PŁATNIKA SKŁADEK1)
+
+Imię i nazwisko lub nazwa .....................................................................................................
+
+Adres siedziby ........................................................................................................................
+
+NIP ....................................... REGON ................................ PESEL .....................................
+Dokument tożsamości (dowód osobisty lub paszport)
+
+..........................................................................................................................................................
+rodzaj dokumentu
+
+seria
+
+numer
+
+DANE IDENTYFIKACYJNE POSZKODOWANEGO
+
+Imię i nazwisko poszkodowanego ..........................................................................................
+
+PESEL .....................................................................................................................................
+Dokument tożsamości (dowód osobisty lub paszport)
+
+...........................................................................................................................................................
+rodzaj dokumentu
+
+seria
+
+numer
+
+Data i miejsce urodzenia ........................................................................................................
+
+Adres zamieszkania ................................................................................................................
+
+Tytuł ubezpieczenia wypadkowego (wymienić numer pozycji i pełny tytuł ubezpieczenia
+społecznego, zgodnie z art. 3 ust. 3 albo art. 3a ustawy z dnia 30 października 2002 r.
+o ubezpieczeniu społecznym z tytułu wypadków przy pracy i chorób zawodowych (Dz. U.
+z 2019 r. poz. 1205, z późn. zm.))
+
+...........................................................................................................................................................
+...........................................................................................................................................................
+
+Nie wypełniają podmioty niebędące płatnikami składek na ubezpieczenie wypadkowe.
+
+Dziennik Ustaw
+
+Poz. 223
+
+III. INFORMACJE O WYPADKU
+
+Data zgłoszenia oraz imię i nazwisko osoby zgłaszającej wypadek
+
+...........................................................................................................................................................
+...........................................................................................................................................................
+
+Informacje dotyczące okoliczności, przyczyn, czasu i miejsca wypadku, rodzaju
+i umiejscowienia urazu
+
+...........................................................................................................................................................
+...........................................................................................................................................................
+...........................................................................................................................................................
+...........................................................................................................................................................
+...........................................................................................................................................................
+...........................................................................................................................................................
+
+Świadkowie wypadku:
+
+1) ......................................................................................................................................................
+2) ......................................................................................................................................................
+imię i nazwisko
+
+miejsce zamieszkania
+
+Wypadek jest / nie jest2) wypadkiem przy pracy określonym w art. 3 ust. 3 pkt .....3) / albo
+art. 3a4) ustawy z dnia 30 października 2002 r. o ubezpieczeniu społecznym z tytułu
+wypadków przy pracy i chorób zawodowych (uzasadnić i wskazać dowody, jeżeli zdarzenia
+nie uznano za wypadek przy pracy)
+
+...........................................................................................................................................................
+...........................................................................................................................................................
+...........................................................................................................................................................
+...........................................................................................................................................................
+...........................................................................................................................................................
+...........................................................................................................................................................
+
+Niepotrzebne skreślić.
+Wpisać odpowiedni punkt z art. 3 ust. 3 ustawy z dnia 30 października 2002 r. o ubezpieczeniu społecznym z tytułu wypadków
+przy pracy i chorób zawodowych.
+Niepotrzebne skreślić.
+
+Dziennik Ustaw
+
+Poz. 223
+
+Stwierdzono, że wyłączną przyczyną wypadku było udowodnione naruszenie przez
+poszkodowanego przepisów dotyczących ochrony życia i zdrowia, spowodowane przez
+niego umyślnie lub wskutek rażącego niedbalstwa (wskazać dowody)
+
+...........................................................................................................................................................
+...........................................................................................................................................................
+...........................................................................................................................................................
+...........................................................................................................................................................
+...........................................................................................................................................................
+...........................................................................................................................................................
+
+Stwierdzono, że poszkodowany, będąc w stanie nietrzeźwości lub pod wpływem środków
+odurzających lub substancji psychotropowych, przyczynił się w znacznym stopniu do
+spowodowania wypadku (wskazać dowody, a w przypadku odmowy przez poszkodowanego
+poddania się badaniu na zawartość tych substancji w organizmie – zamieścić informację
+o tym fakcie)
+
+...........................................................................................................................................................
+...........................................................................................................................................................
+...........................................................................................................................................................
+...........................................................................................................................................................
+...........................................................................................................................................................
+...........................................................................................................................................................
+
+IV. POZOSTAŁE INFORMACJE
+
+Poszkodowanego (członka rodziny) zapoznano z treścią karty wypadku i pouczono
+o prawie zgłaszania uwag i zastrzeżeń do ustaleń zawartych w karcie wypadku
+
+...........................................................................................................................................................
+imię i nazwisko poszkodowanego (członka rodziny)
+
+data
+
+podpis
+
+Kartę wypadku sporządzono w dniu .......................................................................................
+
+1) .......................................................................................................................................................
+nazwa podmiotu obowiązanego
+do sporządzenia karty wypadku
+
+2) .....................................................................................................................................................
+imię i nazwisko sporządzającego kartę
+wypadku
+
+podpis
+
+Dziennik Ustaw
+
+Poz. 223
+
+Przeszkody i trudności uniemożliwiające sporządzenie karty wypadku w wymaganym
+terminie 14 dni
+...........................................................................................................................................................
+...........................................................................................................................................................
+...........................................................................................................................................................
+...........................................................................................................................................................
+...........................................................................................................................................................
+...........................................................................................................................................................
+
+Kartę wypadku odebrano w dniu .............................................................................................
+
+Załączniki:
+
+podpis uprawnionego
+
+...........................................................................................................................................................
+...........................................................................................................................................................
+...........................................................................................................................................................
+...........................................................................................................................................................
+...........................................................................................................................................................
+...........................................................................................................................................................

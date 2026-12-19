@@ -1,0 +1,186 @@
+ŹRÓDŁO: Dz.U. 2024 poz. 1474 (ELI DU/2024/1474) - tekst jednolity; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2024/1474/text.pdf
+SHA-256 PDF: 7ca3b1e62c254edd42e4a3ea7f84483ccffe887760523a6b029c57f5ca323a82
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2024/1474; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 4 października 2024 r.
+Poz. 1474
+OBWIESZCZENIE
+MINISTRA SPRAWIEDLIWOŚCI
+z dnia 22 września 2024 r.
+w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Sprawiedliwości w sprawie sposobu postępowania
+z dokumentami złożonymi radom gmin przy zgłaszaniu kandydatów na ławników oraz wzoru karty zgłoszenia
+1. Na podstawie art. 16 ust. 3 ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych
+aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst rozporządzenia Ministra Sprawiedliwości z dnia 9 czerwca 2011 r. w sprawie sposobu postępowania z dokumentami złożonymi
+radom gmin przy zgłaszaniu kandydatów na ławników oraz wzoru karty zgłoszenia (Dz. U. poz. 693), z uwzględnieniem
+zmiany wprowadzonej rozporządzeniem Ministra Sprawiedliwości z dnia 11 października 2022 r. zmieniającym rozporządzenie w sprawie sposobu postępowania z dokumentami złożonymi radom gmin przy zgłaszaniu kandydatów na ławników
+oraz wzoru karty zgłoszenia (Dz. U. poz. 2155).
+2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity rozporządzenia nie obejmuje § 2 rozporządzenia
+Ministra Sprawiedliwości z dnia 11 października 2022 r. zmieniającego rozporządzenie w sprawie sposobu postępowania
+z dokumentami złożonymi radom gmin przy zgłaszaniu kandydatów na ławników oraz wzoru karty zgłoszenia (Dz. U.
+poz. 2155), który stanowi:
+„§ 2. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.”.
+Minister Sprawiedliwości: A. Bodnar
+
+Dziennik Ustaw
+
+Poz. 1474
+Załącznik do obwieszczenia Ministra Sprawiedliwości
+z dnia 22 września 2024 r. (Dz. U. poz. 1474)
+
+ROZPORZĄDZENIE
+MINISTRA SPRAWIEDLIWOŚCI
+z dnia 9 czerwca 2011 r.
+w sprawie sposobu postępowania z dokumentami złożonymi radom gmin przy zgłaszaniu kandydatów na ławników
+oraz wzoru karty zgłoszenia
+Na podstawie art. 162 § 11 ustawy z dnia 27 lipca 2001 r. – Prawo o ustroju sądów powszechnych (Dz. U. z 2024 r.
+poz. 334) zarządza się, co następuje:
+§ 1. Rozporządzenie określa sposób postępowania z dokumentami złożonymi radom gmin przy zgłaszaniu kandydatów
+na ławników, wzór karty zgłoszenia oraz sposób jego udostępniania.
+§ 2. 1. Zgłoszenia kandydatów na ławników dokonuje się na karcie zgłoszenia, zwanej dalej „kartą”, do której załącza się
+dokumenty, o których mowa w art. 162 § 2–4 ustawy z dnia 27 lipca 2001 r. – Prawo o ustroju sądów powszechnych, zwanej
+dalej „ustawą”.
+2. Wzór karty określa załącznik do rozporządzenia.
+§ 3. 1. Wzór karty udostępnia się nieodpłatnie w siedzibach organów gmin.
+2. Wzór karty jest dostępny także w Biuletynie Informacji Publicznej na stronie podmiotowej Ministra Sprawiedliwości.
+§ 4. Po przeprowadzeniu wyborów rada gminy przesyła niezwłocznie właściwemu sądowi karty kandydatów, którzy
+zostali wybrani ławnikami, wraz z załączonymi do nich dokumentami oraz informacje o wybranych ławnikach uzyskane od
+komendanta wojewódzkiego Policji albo od Komendanta Stołecznego Policji na podstawie art. 162 § 9 ustawy.
+§ 5. 1. Kartę wraz z dokumentami, o których mowa w art. 162 § 2–4 ustawy, podmiot zgłaszający kandydata na ławnika
+lub kandydat, który nie został wybrany na ławnika, odbiera w terminie 60 dni od dnia przeprowadzenia wyborów.
+2. W przypadku nieodebrania dokumentów, o których mowa w ust. 1, podlegają one zniszczeniu przez komisję powołaną przez radę gminy w terminie 30 dni po upływie terminu, o którym mowa w ust. 1.
+§ 6. Rozporządzenie wchodzi w życie z dniem 14 czerwca 2011 r.1)
+
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Sprawiedliwości z dnia 15 marca 2006 r. w sprawie szczegółowego trybu zgłaszania radom gmin kandydatów na ławników oraz wzoru karty zgłoszenia (Dz. U. poz. 370), które utraciło moc
+z dniem 14 czerwca 2011 r. w związku z wejściem w życie ustawy z dnia 15 kwietnia 2011 r. o zmianie ustawy – Prawo o ustroju
+sądów powszechnych (Dz. U. poz. 627).
+
+Dziennik Ustaw
+
+Poz. 1474
+Załącznik do rozporządzenia Ministra Sprawiedliwości
+z dnia 9 czerwca 2011 r. (Dz. U. z 2024 r. poz. 1474)2)
+
+WZÓR
+
+Załącznik do rozporządzenia Ministra Sprawiedliwości
+z dnia 11 października 2022 r. (Dz. U. poz. …….)
+
+WZÓR
+
+KARTA ZGŁOSZENIA KANDYDATA NA ŁAWNIKA*
+A. Właściwa rada gminy1, do której następuje zgłoszenie kandydata na ławnika**:
+…………………………………………………………………………………………………………………………………
+B. Dane kandydata na ławnika**
+1 Imię (imiona) i nazwisko
+2 Nazwiska używane poprzednio
+3 Obywatelstwo
+4 Numer PESEL
+5 Miejsce zamieszkania, ze wskazaniem, od ilu lat kandydat mieszka
+na terenie gminy
+6 Adres do korespondencji i dane kontaktowe (numer telefonu
+kontaktowego, numer telefonu w miejscu pracy i ewentualnie adres
+e-mail)
+7 Wykształcenie wyższe tytuł zawodowy i nazwa kierunku studiów
+lub wykształcenie średnie lub średnie branżowe i nazwa zawodu
+(np. technik budownictwa)
+8 Status zawodowy (np. pracownik, przedsiębiorca, emeryt,
+bezrobotny) oraz wskazanie, od ilu lat (miesięcy) kandydat w nim
+pozostaje
+9 Miejsce pracy lub prowadzonej działalności, ze wskazaniem, od ilu
+lat kandydat jest zatrudniony lub prowadzi działalność gospodarczą
+na terenie gminy
+10 Doświadczenie w pracy
+w organizacjach społecznych)
+
+społecznej
+
+(np.
+
+członkostwo
+
+11 Motywy kandydowania na ławnika
+12 Informacja o pełnieniu funkcji ławnika w poprzednich kadencjach
+13 Wskazanie sądu, do orzekania w którym proponowany jest
+kandydat
+
+Sąd Rejonowy/Okręgowy………………….
+(niepotrzebne skreślić)
+
+14 Informacja, czy zgłaszany kandydat jest proponowany do
+orzekania w sprawach z zakresu prawa pracy, wraz ze zwięzłym
+uzasadnieniem potwierdzającym szczególną znajomość spraw
+pracowniczych***
+
+Wyrażam zgodę na kandydowanie i potwierdzam prawdziwość powyższych danych zawartych w karcie zgłoszenia własnoręcznym
+podpisem.
+………………………………….
+(miejscowość i data wypełnienia)
+
+........................................................................
+(czytelny podpis kandydata na ławnika)
+
+Zgodnie z art. 158 § 1 pkt 4 ustawy z dnia 27 lipca 2001 r. – Prawo o ustroju sądów powszechnych (Dz. U. z 2024 r. poz. 334).
+
+W brzmieniu ustalonym przez § 1 rozporządzenia Ministra Sprawiedliwości z dnia 11 października 2022 r. zmieniającego rozporządzenie w sprawie sposobu postępowania z dokumentami złożonymi radom gmin przy zgłaszaniu kandydatów na ławników oraz
+wzoru karty zgłoszenia (Dz. U. poz. 2155), które weszło w życie z dniem 5 listopada 2022 r.
+
+Dziennik Ustaw
+
+Poz. 1474
+
+C. Dane podmiotu zgłaszającego kandydata na ławnika****
+
+Nazwa podmiotu i oznaczenie siedziby*****
+
+Imię i nazwisko osoby zgłaszającej kandydata, uprawnionej do
+reprezentacji
+
+Podpis osoby zgłaszającej kandydata, uprawnionej do reprezentacji
+
+Nazwa i numer rejestru lub ewidencji, do których podmiot jest
+wpisany
+
+Dane teleadresowe do korespondencji: adres (jeżeli jest inny niż
+adres siedziby), telefon kontaktowy i adres e-mail
+
+......................................................
+(miejscowość i data wypełnienia)
+
+….……….............................................................................
+(czytelny podpis prezesa sądu albo osoby reprezentującej podmiot
+określony w art. 162 § 1 ustawy z dnia 27 lipca 2001 r. – Prawo
+o ustroju sądów powszechnych, uprawnionej do zgłoszenia
+kandydata lub osoby, której nazwisko zostało umieszczone jako
+pierwsze na liście osób określonej w art. 162 § 4 tej ustawy)
+
+POUCZENIE:
+Zgłoszenie, które wpłynęło do rady gminy po upływie terminu określonego w art. 162 § 1 ustawy z dnia 27 lipca 2001 r. – Prawo
+o ustroju sądów powszechnych, lub niespełniające wymagań formalnych, o których mowa w art. 162 § 2–5 ustawy z dnia 27 lipca 2001 r. –
+Prawo o ustroju sądów powszechnych i rozporządzeniu Ministra Sprawiedliwości z dnia 9 czerwca 2011 r. w sprawie sposobu postępowania
+z dokumentami złożonymi radom gmin przy zgłaszaniu kandydatów na ławników oraz wzoru karty zgłoszenia (Dz. U. z 2024 r. poz. 1474),
+pozostawia się bez dalszego biegu. Termin do zgłoszenia kandydata nie podlega przywróceniu.
+Kartę zgłoszenia wraz z załącznikami (informacja z Krajowego Rejestru Karnego; oświadczenie kandydata, że nie jest prowadzone
+przeciwko niemu postępowanie o przestępstwo ścigane z oskarżenia publicznego lub przestępstwo skarbowe; oświadczenie kandydata, że
+nie jest lub nie był pozbawiony władzy rodzicielskiej, a także że władza rodzicielska nie została mu ograniczona ani zawieszona;
+zaświadczenie lekarskie o stanie zdrowia stwierdzające brak przeciwwskazań do wykonywania funkcji ławnika; dwa zdjęcia; aktualny odpis
+z Krajowego Rejestru Sądowego albo odpis lub zaświadczenie potwierdzające wpis do innego właściwego rejestru lub ewidencji; lista osób
+zgłaszających kandydata) podmiot zgłaszający kandydata na ławnika lub kandydat, który nie został wybrany na ławnika, powinien odebrać
+w nieprzekraczalnym terminie 60 dni od dnia przeprowadzenia wyborów. W przypadku nieodebrania dokumentów w terminie wyżej wskazanym
+dokumentacja zostanie zniszczona w terminie 30 dni.
+W razie zaistnienia jakichkolwiek zmian (z wyjątkiem zmian w rubrykach B9–B11) ławnik powinien je zgłosić do oddziału administracyjnego
+sądu do orzekania, w którym został wybrany.
+
+OBJAŚNIENIA:
+****
+
+Kartę zgłoszenia należy wypełnić dużymi drukowanymi literami, czarnym lub niebieskim kolorem.
+Wypełnia kandydat.
+W razie braku miejsca w rubryce można dołączyć odrębną kartę.
+Wypełnia podmiot zgłaszający; w przypadku zgłoszeń dokonywanych przez co najmniej 50 obywateli mających czynne prawo
+wyborcze rubrykę 1 i 4 należy przekreślić, zaś część C powinna zostać uzupełniona danymi osoby, której nazwisko zostało umieszczone
+jako pierwsze na liście osób, o której mowa w art. 162 § 4 ustawy z dnia 27 lipca 2001 r. – Prawo o ustroju sądów powszechnych.
+***** Prezes sądu wypełnia w części C wyłącznie rubrykę 1.

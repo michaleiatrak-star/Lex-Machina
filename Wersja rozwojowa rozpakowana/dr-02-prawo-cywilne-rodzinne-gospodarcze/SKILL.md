@@ -1,6 +1,6 @@
 ---
 name: dr-02-prawo-cywilne-rodzinne-gospodarcze
-version: "3.151"
+version: "3.152"
 description: "Prawo cywilne, rodzinne i gospodarcze: KC, KPC, spadki, rodzina, spółki, upadłość, restrukturyzacja, windykacja i odpowiedzialność kontraktowa/deliktowa."
 dependencies:
   requires:
@@ -123,7 +123,7 @@ Przy sprawach z tej dziedziny rozważ doładowanie (`view`) definicji:
 - BAS-W35 Nakaz zapłaty: sprzeciw vs zarzuty vs EPU (różne terminy/skutki)
 
 <!-- lex:wykonuje-aplikacja: REJESTR-MODULOW -->
-## Moduły (94 łącznie — rejestracja w SKILL.md; głębokość w MAPA-POKRYCIA)
+## Moduły (95 łącznie — rejestracja w SKILL.md; głębokość w MAPA-POKRYCIA)
 
   [✓] OK    mod-KC-current-state-COV
   [✓] OK    mod-KPC-current-state-COV
@@ -149,6 +149,8 @@ Przy sprawach z tej dziedziny rozważ doładowanie (`view`) definicji:
               (kaucja przy najmie zwykłym i okazjonalnym)
   [✓] NOWY  mod-KC-zlecenie-uslugi
               (umowa zlecenia i usług, art. 734–751 KC: wynagrodzenie, zastępca, wypowiedzenie, przedawnienie, klauzule)
+  [✓] NOWY  mod-KC-umowy-nazwane
+              (umowy nazwane KC, 4 części w kc-umowy-nazwane/: sprzedaż B2B, rękojmia, dostawa, zamiana, dzierżawa, użyczenie, rachunek bankowy, komis, przewóz, spedycja, przechowanie, skład, poręczenie, darowizna, renta, dożywocie, ugoda)
 ```
 
 **KOREKTA LICZNIKA 2026-08-14d:** poprzednia wartość („43” przy 42 modułach na dysku) była ZAWYŻONA O 1 JUŻ PRZED dodaniem mod-KPC-nieproces-czesc-ogolna — wykryte przy mechanicznej kontroli dysk/checklista. Po dodaniu nowego modułu rzeczywisty stan to 43 moduły i 43 wpisy [✓], zero modułów-widm.
@@ -655,6 +657,7 @@ view dr-02-prawo-cywilne-rodzinne-gospodarcze/MAPA-AKTOW.md
 ```
 
 Akt bez wiersza w mapie: katalog wszystkich obowiązujących tekstów jednolitych dziedziny w konwencji modułów (t.j., zmiany po t.j., moduły) — `dr-02-prawo-cywilne-rodzinne-gospodarcze/KATALOG-TJ.md`. Brzmienie przepisu zawsze z ELI.
+Wzory urzędowe dziedziny (rozporządzenia ze wzorami, formularze urzędów; przed użyciem sprawdź aktualność — `JUR:wzory-urzedowe`) — `dr-02-prawo-cywilne-rodzinne-gospodarcze/WZORY-URZEDOWE.md`.
 
 ## Mapa pokrycia treściowego (planowanie rozwoju skilla)
 

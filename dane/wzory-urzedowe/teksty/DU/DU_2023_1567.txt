@@ -1,0 +1,300 @@
+ŹRÓDŁO: Dz.U. 2023 poz. 1567 (ELI DU/2023/1567) - tekst jednolity; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2023/1567/text.pdf
+SHA-256 PDF: 53f60344cff6c3ab4f1437ca803c931faabbfbce1b333c81312a46c32b5f8b19
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2023/1567; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 9 sierpnia 2023 r.
+Poz. 1567
+OBWIESZCZENIE
+MINISTRA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI 1)
+z dnia 11 lipca 2023 r.
+w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Spraw Wewnętrznych w sprawie wzoru
+rocznego zestawienia zbiorczego przyczyn przebywania funkcjonariuszy Straży Granicznej
+na zwolnieniach lekarskich
+1. Na podstawie art. 16 ust. 3 ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych
+aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst rozporządzenia Ministra Spraw Wewnętrznych z dnia 29 maja 2014 r. w sprawie wzoru rocznego zestawienia zbiorczego przyczyn przebywania funkcjonariuszy Straży Granicznej na zwolnieniach lekarskich (Dz. U. z 2016 r. poz. 1042), z uwzględnieniem zmian wprowadzonych:
+
+rozporządzeniem Ministra Spraw Wewnętrznych i Administracji z dnia 10 marca 2021 r. zmieniającym rozporządzenie w sprawie wzoru rocznego zestawienia zbiorczego przyczyn przebywania funkcjonariuszy Straży Granicznej na
+zwolnieniach lekarskich (Dz. U. poz. 483);
+
+rozporządzeniem Ministra Spraw Wewnętrznych i Administracji z dnia 7 listopada 2022 r. zmieniającym rozporządzenie w sprawie wzoru rocznego zestawienia zbiorczego przyczyn przebywania funkcjonariuszy Straży Granicznej
+na zwolnieniach lekarskich (Dz. U. poz. 2459).
+2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity rozporządzenia nie obejmuje:
+
+§ 2 i § 3 rozporządzenia Ministra Spraw Wewnętrznych i Administracji z dnia 10 marca 2021 r. zmieniającego rozporządzenie w sprawie wzoru rocznego zestawienia zbiorczego przyczyn przebywania funkcjonariuszy Straży Granicznej na zwolnieniach lekarskich (Dz. U. poz. 483), które stanowią:
+„§ 2. Do rocznego zestawienia zbiorczego przyczyn przebywania funkcjonariuszy Straży Granicznej na zwolnieniach lekarskich w 2020 r. przepisy rozporządzenia, o którym mowa w § 1, w brzmieniu nadanym niniejszym rozporządzeniem stosuje się od dnia 5 września 2020 r.
+§ 3. Rozporządzenie wchodzi w życie po upływie 7 dni od dnia ogłoszenia.”;
+
+§ 2 rozporządzenia Ministra Spraw Wewnętrznych i Administracji z dnia 7 listopada 2022 r. zmieniającego rozporządzenie w sprawie wzoru rocznego zestawienia zbiorczego przyczyn przebywania funkcjonariuszy Straży Granicznej
+na zwolnieniach lekarskich (Dz. U. poz. 2459), który stanowi:
+„§ 2. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.”.
+Minister Spraw Wewnętrznych i Administracji: wz. M. Wąsik
+
+Minister Spraw Wewnętrznych i Administracji kieruje działem administracji rządowej – sprawy wewnętrzne, na podstawie § 1 ust. 2
+pkt 2 rozporządzenia Prezesa Rady Ministrów z dnia 18 listopada 2019 r. w sprawie szczegółowego zakresu działania Ministra
+Spraw Wewnętrznych i Administracji (Dz. U. poz. 2264).
+
+Dziennik Ustaw
+
+– 2 –
+
+Poz. 1567
+Załącznik do obwieszczenia Ministra Spraw Wewnętrznych
+i Administracji z dnia 11 lipca 2023 r. (Dz. U. poz. 1567)
+
+ROZPORZĄDZENIE
+MINISTRA SPRAW WEWNĘTRZNYCH 1)
+z dnia 29 maja 2014 r.
+w sprawie wzoru rocznego zestawienia zbiorczego przyczyn przebywania funkcjonariuszy Straży Granicznej
+na zwolnieniach lekarskich
+Na podstawie art. 125i ust. 3 ustawy z dnia 12 października 1990 r. o Straży Granicznej (Dz. U. z 2023 r. poz. 1080,
+1088 i 1489) zarządza się, co następuje:
+§ 1. Wzór rocznego zestawienia zbiorczego przyczyn przebywania funkcjonariuszy Straży Granicznej na zwolnieniach
+lekarskich określa załącznik do rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie z dniem 1 czerwca 2014 r.
+
+Obecnie działem administracji rządowej – sprawy wewnętrzne kieruje Minister Spraw Wewnętrznych i Administracji, na podstawie
+§ 1 ust. 2 pkt 2 rozporządzenia Prezesa Rady Ministrów z dnia 18 listopada 2019 r. w sprawie szczegółowego zakresu działania
+Ministra Spraw Wewnętrznych i Administracji (Dz. U. poz. 2264).
+
+Dziennik Ustaw
+
+Załącznik do rozporządzenia
+Poz. 1567
+Ministra Spraw Wewnętrznych
+zZałącznik
+dnia 29
+2014 r.Ministra
+(Dz. Spraw
+U. z Wewnętrznych
+do maja
+rozporządzenia
+dnia
+maja
+2014
+(Dz.
+2023
+r. poz. 1567)2)
+2023 r. poz. ….)
+
+– 3 –
+
+WZÓR
+WZÓR
+
+ROCZNE ZESTAWIENIE ZBIORCZE PRZYCZYN PRZEBYWANIA
+FUNKCJONARIUSZY STRAŻY GRANICZNEJ NA ZWOLNIENIACH
+LEKARSKICH
+W ........................ ROKU
+Tabela nr 1
+Przeciętny stan osobowy funkcjonariuszy Straży Granicznej
+w danym roku kalendarzowym1)
+
+Tabela nr 2
+
+Liczba dni
+udzielonych
+zwolnień
+lekarskich
+ogółem
+
+choroba funkcjonariusza, w tym niemożność
+wykonywania zajęć służbowych z przyczyn
+określonych w art. 6 ust. 2 ustawy z dnia
+25 czerwca 1999 r. o świadczeniach pieniężnych
+z ubezpieczenia społecznego w razie choroby
+i macierzyństwa (Dz. U. z 2022 r. poz. 1732,
+2140 i 2476 oraz z 2023 r. poz. 641)
+– art. 125b ust. 2 pkt 1 ustawy z dnia
+12 października 1990 r. o Straży Granicznej,
+zwanej dalej „ustawą o Straży Granicznej”
+
+Średnia liczba dni
+przebywania
+funkcjonariuszy
+Straży Granicznej
+na zwolnieniu
+lekarskim2)
+
+Średnia roczna
+liczba godzin
+niewykonywania
+obowiązków przez
+funkcjonariuszy
+Straży Granicznej3)
+
+oddanie krwi lub jej składników w jednostkach
+organizacyjnych publicznej służby krwi lub
+okresowe badanie lekarskie dawców krwi
+– art. 125b ust. 2 pkt 2 ustawy o Straży
+Granicznej
+
+Przyczyny przebywania funkcjonariuszy
+Straży Granicznej na zwolnieniu lekarskim lub
+okoliczności ich przebywania na tym
+zwolnieniu
+
+Ze zmianami wprowadzonymi przez § 1 rozporządzenia Ministra Spraw Wewnętrznych i Administracji z dnia
+10 marca 2021 r. zmieniającego rozporządzenie w sprawie wzoru rocznego zestawienia zbiorczego przyczyn
+przebywania funkcjonariuszy Straży Granicznej na zwolnieniach lekarskich (Dz. U. poz. 483), które weszło
+w życie z dniem 25 marca 2021 r., oraz przez § 1 rozporządzenia Ministra Spraw Wewnętrznych
+i Administracji z dnia 7 listopada 2022 r. zmieniającego rozporządzenie w sprawie wzoru rocznego
+zestawienia zbiorczego przyczyn przebywania funkcjonariuszy Straży Granicznej na zwolnieniach lekarskich
+(Dz. U. poz. 2459), które weszło w życie z dniem 15 grudnia 2022 r.
+
+Ze zmianami wprowadzonymi przez § 1 rozporządzenia Ministra Spraw Wewnętrznych i Administracji z dnia 10 marca 2021 r.
+zmieniającego rozporządzenie w sprawie wzoru rocznego zestawienia zbiorczego przyczyn przebywania funkcjonariuszy Straży
+Granicznej na zwolnieniach lekarskich (Dz. U. poz. 483), które weszło w życie z dniem 25 marca 2021 r., oraz przez § 1 rozporządzenia Ministra Spraw Wewnętrznych i Administracji z dnia 7 listopada 2022 r. zmieniającego rozporządzenie w sprawie wzoru
+rocznego zestawienia zbiorczego przyczyn przebywania funkcjonariuszy Straży Granicznej na zwolnieniach lekarskich (Dz. U.
+poz. 2459), które weszło w życie z dniem 15 grudnia 2022 r.
+
+Dziennik Ustaw
+
+konieczność osobistego sprawowania opieki nad
+chorym dzieckiem własnym lub małżonka
+funkcjonariusza, dzieckiem przysposobionym,
+dzieckiem przyjętym na wychowanie
+i utrzymanie, do ukończenia przez nie 14. roku
+życia
+– art. 125b ust. 2 pkt 3 ustawy o Straży
+Granicznej
+
+konieczność osobistego sprawowania opieki nad
+chorym członkiem rodziny
+– art. 125b ust. 2 pkt 4 ustawy o Straży
+Granicznej
+
+konieczność osobistego sprawowania opieki nad
+dzieckiem własnym lub małżonka
+funkcjonariusza, dzieckiem przysposobionym,
+dzieckiem przyjętym na wychowanie
+i utrzymanie, do ukończenia przez nie 8. roku
+życia
+– art. 125b ust. 2 pkt 5 ustawy o Straży
+Granicznej
+
+wypadek pozostający w związku z pełnieniem
+służby
+– art. 125b ust. 5 pkt 1 ustawy o Straży
+Granicznej
+
+choroba powstała w związku ze szczególnymi
+właściwościami lub warunkami służby
+– art. 125b ust. 5 pkt 2 ustawy o Straży
+Granicznej
+
+wypadek w drodze do miejsca pełnienia służby
+lub w drodze powrotnej ze służby
+– art. 125b ust. 5 pkt 3 ustawy o Straży
+Granicznej
+
+choroba przypadająca w czasie ciąży
+– art. 125b ust. 5 pkt 4 ustawy o Straży
+Granicznej
+
+poddanie się niezbędnym badaniom lekarskim
+przewidzianym dla kandydatów na dawców
+komórek, tkanek i narządów oraz poddanie się
+zabiegowi pobrania komórek, tkanek i narządów
+– art. 125b ust. 5 pkt 5 ustawy o Straży
+Granicznej
+
+przebywanie na obserwacji w podmiocie
+leczniczym w wyniku skierowania przez komisję
+lekarską
+– art. 125b ust. 5 pkt 7 ustawy o Straży
+Granicznej
+
+stwierdzenie zakażenia lub zachorowania na
+chorobę, o której mowa w przepisach
+o zapobieganiu oraz zwalczaniu zakażeń i chorób
+
+– 4 –
+
+Poz. 1567
+
+Dziennik Ustaw
+
+– 5 –
+
+Poz. 1567
+
+zakaźnych u ludzi, przy czym stwierdzone
+zakażenie lub zachorowanie powstało w związku
+z wykonywaniem zadań służbowych w okresie
+ogłoszenia stanu zagrożenia epidemicznego lub
+stanu epidemii z powodu tej choroby
+– art. 125b ust. 5 pkt 8 ustawy o Straży
+Granicznej
+RAZEM (lp. 1–10b)
+ŚREDNIA (lp. 1–10b)
+
+przyczyny wskazane w punktach 1–10 tabeli, o ile
+zaistniały podczas oddelegowania
+funkcjonariusza do pełnienia służby poza
+granicami państwa w kontyngencie Straży
+Granicznej, o którym mowa w art. 147c
+pkt 1–3a ustawy o Straży Granicznej
+– art. 125b ust. 6 pkt 1 ustawy o Straży
+Granicznej
+
+okoliczności zaistniałe w wyniku popełnienia
+przez inną osobę umyślnego czynu zabronionego
+w związku z wykonywaniem przez
+funkcjonariusza czynności służbowych,
+stwierdzonego orzeczeniem wydanym przez
+uprawniony organ
+– art. 125b ust. 6 pkt 2 ustawy o Straży
+Granicznej
+
+czyny o charakterze bohaterskim dokonane
+w szczególnie niebezpiecznych warunkach,
+z wykazaniem wyjątkowej odwagi, z narażeniem
+życia lub zdrowia, w obronie prawa,
+nienaruszalności granic państwowych, życia,
+mienia lub bezpieczeństwa obywateli
+– art. 125b ust. 6 pkt 3 ustawy o Straży
+Granicznej
+
+––––––
+––––––
+
+podleganie obowiązkowej kwarantannie, izolacji
+lub izolacji w warunkach domowych, o których
+mowa w przepisach o zapobieganiu oraz
+zwalczaniu zakażeń i chorób zakaźnych u ludzi,
+jeżeli podleganie tej kwarantannie lub izolacji
+powstało w związku z wykonywaniem zadań
+służbowych w okresie ogłoszenia stanu
+zagrożenia epidemicznego lub stanu epidemii
+z powodu tej choroby
+– art. 125b ust. 6 pkt 4 ustawy o Straży
+Granicznej
+
+RAZEM (lp. 11–14)
+ŚREDNIA (lp. 11–14)
+
+––––––
+––––––
+
+Dziennik Ustaw
+
+– 6 –
+
+Poz. 1567
+
+Przeciętny stan osobowy funkcjonariuszy Straży Granicznej w danym roku kalendarzowym rozumiany jako
+średnia arytmetyczna stanów osobowych funkcjonariuszy z poszczególnych miesięcy roku, wykazywany
+w sprawozdawczości budżetowej o zatrudnieniu i wynagrodzeniach za okres od początku roku do końca
+IV kwartału danego roku kalendarzowego.
+Średnia liczba dni przebywania funkcjonariuszy Straży Granicznej na zwolnieniu lekarskim rozumiana jako
+iloraz liczby dni zwolnień lekarskich udzielonych funkcjonariuszom Straży Granicznej przez przeciętny stan
+osobowy funkcjonariuszy Straży Granicznej w danym roku kalendarzowym.
+Średnia roczna liczba godzin niewykonywania obowiązków przez funkcjonariuszy Straży Granicznej
+rozumiana jako iloraz czasu służby, od której funkcjonariusze Straży Granicznej zostali zwolnieni na
+podstawie udzielonych im zwolnień lekarskich – wyrażonego w godzinach obowiązującego czasu służby –
+przez przeciętny stan osobowy funkcjonariuszy Straży Granicznej w danym roku kalendarzowym wskazany
+w tabeli nr 1.

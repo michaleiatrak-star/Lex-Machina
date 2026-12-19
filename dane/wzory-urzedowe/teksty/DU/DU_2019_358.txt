@@ -1,0 +1,248 @@
+ŹRÓDŁO: Dz.U. 2019 poz. 358 (ELI DU/2019/358) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2019/358/text.pdf
+SHA-256 PDF: e6a5c9ca1824c5e787fe3fed5bf63cf39ab4f5bc5b9d0d387a47647867f3c7ed
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2019/358; wzory_urzedowe.py sprawdz --online)
+
+Krzysztof
+Madej
+Data:
+2019.02.25
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 25 lutego 2019 r.
+Poz. 358
+ROZPORZĄDZENIE
+MINISTRA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI 1)
+z dnia 19 lutego 2019 r.
+w sprawie wzoru protokołu z kontroli osobistej oraz wzoru protokołu przeglądania zawartości bagaży
+lub sprawdzania ładunków w portach i na dworcach oraz w środkach komunikacji lotniczej, drogowej, kolejowej
+i wodnej
+Na podstawie art. 11ac ustawy z dnia 12 października 1990 r. o Straży Granicznej (Dz. U. z 2019 r. poz. 147, 125 i 235)
+zarządza się, co następuje:
+§ 1. Wzór protokołu:
+
+z kontroli osobistej jest określony w załączniku nr 1 do rozporządzenia;
+
+przeglądania zawartości bagaży lub sprawdzania ładunków w portach i na dworcach oraz w środkach komunikacji
+lotniczej, drogowej, kolejowej i wodnej jest określony w załączniku nr 2 do rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie po upływie 3 dni od dnia ogłoszenia.
+Minister Spraw Wewnętrznych i Administracji: wz. K. Kozłowski
+
+Minister Spraw Wewnętrznych i Administracji kieruje działem administracji rządowej – sprawy wewnętrzne, na podstawie § 1 ust. 2
+pkt 2 rozporządzenia Prezesa Rady Ministrów z dnia 10 stycznia 2018 r. w sprawie szczegółowego zakresu działania Ministra Spraw
+Wewnętrznych i Administracji (Dz. U. poz. 97 i 225).
+
+Dziennik Ustaw
+
+Poz. 358
+Załączniki do rozporządzenia
+Załączniki
+do rozporządzenia
+Ministra Spraw Wewnętrznych
+Ministra Spraw
+Wewnętrznych
+i Administracji
+i Administracji z dnia 19 lutego 2019 r. (poz. 358)
+z dnia 19 lutego 2019 r. (poz. ……...)
+Załącznik nr 1
+
+Załącznik nr 1
+
+WZÓR
+WZÓR
+
+PROTOKÓŁ Z KONTROLI OSOBISTEJ
+Data i godzina rozpoczęcia czynności
+
+(miejsce dokonania kontroli osobistej)
+
+(stopień, imię i nazwisko funkcjonariusza Straży Granicznej dokonującego kontroli osobistej)
+
+(nazwa jednostki organizacyjnej Straży Granicznej)
+
+na podstawie art. 11 ust. 1 pkt 2 lit.
+ustawy z dnia 12 października 1990 r. o Straży
+Granicznej (Dz. U. z 2019 r. poz. 147, 125 i 235) dokonał(a), w obecności: osoby wskazanej
+przez osobę poddaną kontroli osobistej, osoby przybranej przez funkcjonariusza Straży
+Granicznej*
+(charakter udziału, imię i nazwisko, numer PESEL lub data urodzenia, rodzaj, seria i nr dokumentu, na podstawie którego ustalono tożsamość osoby
+uczestniczącej/osób uczestniczących w kontroli osobistej)
+
+kontroli osobistej
+
+(imię i nazwisko osoby poddanej kontroli osobistej)
+
+numer PESEL
+
+posiadającego(-ej) obywatelstwo
+
+zam.
+Tożsamość osoby poddanej kontroli osobistej ustalono na podstawie:
+(nazwa, seria i numer, data wydania dokumentu, nazwa organu wydającego dokument)
+
+Rysopis:
+
+(w przypadku braku dokumentu, na podstawie którego można ustalić tożsamość)
+
+Przyczyna dokonania kontroli osobistej:
+
+Przebieg kontroli osobistej:
+
+(zakres przeprowadzenia kontroli osobistej, w miarę potrzeby opis innych okoliczności dotyczących przebiegu kontroli osobistej)
+
+______________
+
+* Niepotrzebne skreślić.
+
+Dziennik Ustaw
+
+Poz. 358
+
+W wyniku dokonanej kontroli osobistej nie znaleziono żadnych przedmiotów/znaleziono
+następujące przedmioty*:
+(spis znalezionych i odebranych przedmiotów oraz w miarę potrzeby ich opis)
+
+W związku ze znalezieniem przedmiotów podjęto następujące czynności:
+
+Oświadczenia i wnioski osoby poddanej kontroli osobistej:
+
+(wpisać ewentualne zastrzeżenia co do sposobu
+
+przeprowadzenia kontroli osobistej oraz oświadczenie dotyczące przedmiotów, jeżeli zostały znalezione w trakcie czynności)
+
+Oświadczenia i wnioski osób uczestniczących w kontroli osobistej:
+Omówienie poprawek i skreśleń:
+Zostałem(-łam) poinformowany(-na) o przysługującym mi na podstawie art. 11aa ust. 13
+ustawy z dnia 12 października 1990 r. o Straży Granicznej prawie do wniesienia zażalenia do
+Sądu Rejonowego w
+w terminie 7 dni od
+daty przeprowadzenia czynności w celu zbadania zasadności, legalności oraz prawidłowości
+jej dokonania. Zażalenie wnosi się za pośrednictwem jednostki organizacyjnej Straży
+Granicznej właściwej według miejsca dokonania kontroli osobistej.
+……………………………………………………
+(podpis osoby poddanej kontroli osobistej)
+
+Data i godzina zakończenia czynności
+
+Protokół osobiście odczytałem(-łam)/został mi odczytany*.
+……………………………………………………
+
+……………………………………………………
+
+(podpis funkcjonariusza)
+
+(podpis osoby poddanej kontroli osobistej)
+
+Podpisy osób uczestniczących w kontroli osobistej:
+1. …………………………………………… 2. …………………………………………… 3. ……………………………………………
+Kopię niniejszego protokołu otrzymałem(-łam):
+
+______________
+
+* Niepotrzebne skreślić.
+
+……………………………………………………
+(podpis osoby poddanej kontroli osobistej)
+
+Dziennik Ustaw
+
+Poz. 358
+Załącznik nr 2
+
+Załącznik nr 2
+
+WZÓR
+WZÓR
+PROTOKÓŁ
+przeglądania zawartości bagaży/sprawdzania ładunków*
+
+w portach i na dworcach oraz w środkach komunikacji lotniczej, drogowej, kolejowej i wodnej
+
+Data i godzina rozpoczęcia czynności
+
+(miejsce dokonania czynności)
+(stopień, imię i nazwisko funkcjonariusza Straży Granicznej dokonującego czynności)
+
+(nazwa jednostki organizacyjnej Straży Granicznej)
+
+na podstawie art. 11 ust. 1 pkt 2 lit.
+ustawy z dnia 12 października 1990 r. o Straży
+Granicznej (Dz. U. z 2019 r. poz. 147, 125 i 235) dokonał(a), w obecności: osoby
+posiadającej bagaż lub przewożącej ładunek/przedstawiciela przewoźnika, spedytora lub
+agenta morskiego, funkcjonariusza Służby Celno-Skarbowej*
+(charakter udziału, imię i nazwisko, numer PESEL lub data urodzenia, rodzaj, seria i nr dokumentu, na podstawie którego ustalono tożsamość osoby
+uczestniczącej/osób uczestniczących w czynności)
+
+przeglądania zawartości bagaży/sprawdzania ładunków*:
+
+należących do/przewożonych przez*:
+
+Przyczyna dokonania przeglądania zawartości bagaży/sprawdzania ładunków*:
+
+Przebieg przeglądania zawartości bagaży/sprawdzania ładunków*:
+
+(forma i zakres przeprowadzenia
+
+czynności, użycie urządzeń, sprzętu lub wykorzystanie psa służbowego, opis innych okoliczności dotyczących przebiegu czynności)
+
+W wyniku dokonanej czynności nie znaleziono żadnych przedmiotów/znaleziono
+następujące przedmioty*:
+(spis znalezionych i odebranych przedmiotów oraz w miarę potrzeby ich opis)
+
+______________
+* Niepotrzebne skreślić.
+
+Dziennik Ustaw
+
+Poz. 358
+
+W związku ze znalezieniem przedmiotów podjęto następujące czynności:
+
+Oświadczenia i wnioski osoby, w obecności której dokonano przeglądania zawartości
+bagaży/sprawdzania ładunków*:
+(wpisać ewentualne zastrzeżenia co do sposobu przeglądania
+
+zawartości bagażu lub sprawdzenia ładunku oraz oświadczenie dotyczące przedmiotów, jeżeli zostały znalezione w trakcie czynności)
+
+Oświadczenia i wnioski funkcjonariusza Służby Celno-Skarbowej, w obecności którego
+dokonano sprawdzenia ładunków*:
+
+Omówienie poprawek i skreśleń:
+Zostałem(-łam) poinformowany(-na) o przysługującym mi na podstawie art. 11ab ust. 12
+ustawy z dnia 12 października 1990 r. o Straży Granicznej prawie do wniesienia zażalenia do
+Sądu Rejonowego w
+w terminie 7 dni od
+daty przeprowadzenia czynności w celu zbadania zasadności, legalności oraz prawidłowości
+jej dokonania. Zażalenie wnosi się za pośrednictwem jednostki organizacyjnej Straży
+Granicznej właściwej według miejsca dokonania czynności.
+.……………………………………………………………………………
+(podpis osoby posiadającej bagaż, przewożącej ładunek albo przedstawiciela
+przewoźnika, spedytora lub agenta morskiego)
+
+Data i godzina zakończenia czynności
+
+Protokół osobiście odczytałem(-łam)/został mi odczytany*.
+……………………………………………………
+
+……………………………………………………………………
+
+(podpis funkcjonariusza)
+
+(podpis osoby posiadającej bagaż, przewożącej ładunek albo
+
+przedstawiciela przewoźnika, spedytora lub agenta morskiego)
+
+Podpis funkcjonariusza Służby Celno-Skarbowej, jeżeli uczestniczył w czynności:
+……………………………………………………
+(stopień, imię i nazwisko funkcjonariusza)
+
+Kopię niniejszego protokołu otrzymałem(-łam):
+
+……………………………………………………………………………
+(podpis osoby posiadającej bagaż, przewożącej ładunek albo przedstawiciela
+przewoźnika, spedytora lub agenta morskiego)
+
+______________
+* Niepotrzebne skreślić.

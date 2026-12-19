@@ -1,0 +1,48 @@
+ŹRÓDŁO: Dz.U. 2026 poz. 1721 (ELI DU/2026/1721) - zmiana; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2026/1721/text.pdf
+SHA-256 PDF: e3706a69c647a1318da9b7dfef22801c2c7b7ac7a1d39761f8c90132e5885ee2
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2026/1721; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 17 grudnia 2026 r.
+Poz. 1721
+
+RO ZPO RZ ĄD Z E N I E
+M IN I S TR A F IN AN SÓ W I G O SPO DA RK I 1)
+z dnia 10 grudnia 2026 r.
+zmieniające rozporządzenie w sprawie zakresu informacji zawartych w rocznym sprawozdaniu o udzielonych
+zamówieniach, jego wzoru, sposobu przekazywania oraz sposobu i trybu jego korygowania
+Na podstawie art. 82 ust. 4 ustawy z dnia 11 września 2019 r. – Prawo zamówień publicznych (Dz. U. z 2026 r. poz. 793,
+1347 i 1542) zarządza się, co następuje:
+§ 1. W rozporządzeniu Ministra Rozwoju i Technologii z dnia 20 grudnia 2021 r. w sprawie zakresu informacji zawartych w rocznym sprawozdaniu o udzielonych zamówieniach, jego wzoru, sposobu przekazywania oraz sposobu i trybu jego
+korygowania (Dz. U. poz. 2463) wprowadza się następujące zmiany:
+
+w § 1 w ust. 1 w pkt 10 wyrazy „130 000 złotych” zastępuje się wyrazami „kwota określona w art. 2 ust. 1 pkt 1
+ustawy”;
+
+w załączniku do rozporządzenia:
+
+w części VIII. Zamówienia udzielone z wyłączeniem stosowania przepisów ustawy:
+– uchyla się lp. 20,
+– w lp. 24 w kolumnie „Wyłączenie stosowania przepisów ustawy” skreśla się wyrazy „pkt 1”,
+– uchyla się lp. 25‒29,
+
+b) w części IX. Zamówienia klasyczne o wartości mniejszej niż 130 000 złotych oraz zamówienia sektorowe i zamówienia w dziedzinach obronności i bezpieczeństwa o wartości mniejszej niż progi unijne:
+– w nazwie części wyrazy „130 000 złotych” zastępuje się wyrazami „kwota określona w art. 2 ust. 1 pkt 1
+ustawy”,
+– w lp. 1 wyrazy „130 000 złotych” zastępuje się wyrazami „kwota określona w art. 2 ust. 1 pkt 1 ustawy”,
+
+w objaśnieniach w odnośniku nr 15 wyrazy „130 000 złotych” zastępuje się wyrazami „określona w art. 2 ust. 1
+pkt 1 ustawy”.
+
+§ 2. 1. Do sporządzenia rocznego sprawozdania o udzielonych zamówieniach za rok 2026 oraz korekty takiego sprawozdania stosuje się przepisy rozporządzenia zmienianego w § 1 w brzmieniu nadanym niniejszym rozporządzeniem.
+2. Do sporządzenia rocznego sprawozdania o udzielonych zamówieniach za rok 2025 i za lata wcześniejsze oraz
+korekty takiego sprawozdania stosuje się przepisy rozporządzenia zmienianego w § 1 w brzmieniu dotychczasowym.
+§ 3. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.
+Minister Finansów i Gospodarki: wz. M. Jaros
+
+Minister Finansów i Gospodarki kieruje działem administracji rządowej – gospodarka, na podstawie § 1 ust. 2 pkt 4 rozporządzenia
+Prezesa Rady Ministrów z dnia 25 lipca 2025 r. w sprawie szczegółowego zakresu działania Ministra Finansów i Gospodarki (Dz. U.
+poz. 997).

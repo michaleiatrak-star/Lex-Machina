@@ -1,0 +1,373 @@
+ŹRÓDŁO: Dz.U. 2013 poz. 1628 (ELI DU/2013/1628) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2013/1628/text.pdf
+SHA-256 PDF: 3273cdeebc89602fed5d16c93a7a319e816d89b75a6ca27f17b541b5f9b2fb20
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2013/1628; wzory_urzedowe.py sprawdz --online)
+
+Elektronicznie
+Grzegorz Paczowski
+
+DZIENNIK USTAW
+
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 23 grudnia 2013 r.
+Poz. 1628
+
+ROZPORZĄDZENIE
+MINISTRA SPRAW WEWNĘTRZNYCH 1)
+
+z dnia 16 grudnia 2013 r.
+
+w sprawie wzoru wniosku o wpis na listę kwalifikowanych pracowników ochrony fizycznej,
+wzoru wniosku o wpis na listę kwalifikowanych pracowników zabezpieczenia technicznego
+oraz wzoru zaświadczenia o wpisie na te listy
+Na podstawie art. 29 ust. 11 ustawy z dnia 22 sierpnia 1997 r. o ochronie osób i mienia (Dz. U. z 2005 r. Nr 145,
+poz. 1221, z późn. zm.2)) zarządza się, co następuje:
+§ 1. Określa się:
+
+1)	wzór wniosku o wpis na listę kwalifikowanych pracowników ochrony fizycznej, który stanowi załącznik nr 1 do rozporządzenia;
+2)	wzór wniosku o wpis na listę kwalifikowanych pracowników zabezpieczenia technicznego, który stanowi załącznik
+nr 2 do rozporządzenia;
+3)	wzór zaświadczenia o wpisie na listę kwalifikowanych pracowników ochrony fizycznej, który stanowi załącznik nr 3
+do rozporządzenia;
+4)	wzór zaświadczenia o wpisie na listę kwalifikowanych pracowników zabezpieczenia technicznego, który stanowi
+załącznik nr 4 do rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie z dniem 1 stycznia 2014 r.
+
+Minister Spraw Wewnętrznych: wz. P. Stachańczyk
+
+Minister Spraw Wewnętrznych kieruje działem administracji rządowej – sprawy wewnętrzne, na podstawie § 1 ust. 2 rozporządzenia
+Prezesa Rady Ministrów z dnia 18 listopada 2011 r. w sprawie szczegółowego zakresu działania Ministra Spraw Wewnętrznych
+(Dz. U. Nr 248, poz. 1491).
+Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2006 r. Nr 104, poz. 708, z 2008 r. Nr 171, poz. 1055
+i Nr 180, poz. 1112, z 2009 r. Nr 98, poz. 817, z 2010 r. Nr 47, poz. 278, Nr 182, poz. 1228 i Nr 229, poz. 1496, z 2011 r. Nr 106,
+poz. 622, Nr 170, poz. 1015 i Nr 171, poz. 1016, z 2012 r. poz. 908 oraz z 2013 r. poz. 628 i 829.
+
+Dziennik Ustaw
+
+– 2 –
+
+Załączniki do rozporządzenia
+Ministra Spraw Wewnętrznych
+z dnia …. (poz. …)
+Załącznik nr 1
+
+Poz. 1628
+
+Załączniki do rozporządzenia Ministra Spraw Wewnętrznych
+z dnia 16 grudnia 2013 r. (poz. 1628)
+
+WZÓR WNIOSKU O WPIS NA LISTĘ KWALIFIKOWANYCH PRACOWNIKÓW
+Załącznik nr 1
+OCHRONY FIZYCZNEJ
+WZÓR WNIOSKU O WPIS NA LISTĘ KWALIFIKOWANYCH PRACOWNIKÓW OCHRONY FIZYCZNEJ
+
+…………………………………..
+(miejscowość, data)
+
+Komendant Wojewódzki/Stołeczny* Policji
+w ……………………………………………..
+
+Wnoszę o dokonanie wpisu na listę kwalifikowanych pracowników ochrony fizycznej
+
+I. Dane wnioskodawcy**:
+
+Nazwisko
+
+………………………………………………………………………………………….
+Imię (imiona)
+
+………………………………………………………………………………………….
+
+Imię ojca
+
+……………………………………….
+
+Data urodzenia (dzień-miesiąc-rok)
+
+………………………………………….
+
+……………………………………….
+
+Miejsce urodzenia
+………………………………………….
+
+Obywatelstwo
+…………………………………………..
+
+Pełnione funkcje (informacja o pełnieniu funkcji członka organu zarządzającego, prokurenta
+lub pełnomocnika ustanowionego do kierowania działalnością koncesjonowaną lub
+prowadzeniu koncesjonowanej działalności gospodarczej jako przedsiębiorca indywidualny lub
+wspólnik osobowej spółki handlowej, ze wskazaniem pełnionej funkcji oraz numeru koncesji):
+
+Nr PESEL (jeżeli osoba, której wpis
+dotyczy, go posiada)
+
+Imię matki
+
+……………………………………………………………………………………………
+……………………………………………………………………………………………
+……………………………………………………………………………………………
+…………………………………………………………………………………………...
+
+Dziennik Ustaw
+
+Poz. 1628
+
+Adres zamieszkania (województwo, gmina – dzielnica, miejscowość, kod pocztowy, poczta,
+ulica, nr domu, nr lokalu) ………………………………………………………………..
+
+– 3 –
+
+……………………………………………………………………………………………
+……………………………………………………………………………………………
+Dane opcjonalne – adres do korespondencji, jeżeli jest inny niż adres zamieszkania
+(województwo, gmina – dzielnica, miejscowość, kod pocztowy, poczta, ulica, nr domu,
+nr lokalu), nr telefonu, adres poczty elektronicznej………………………………………….
+
+……………………………………………………………………………………………
+……………………………………………………………………………………………
+
+….…….…………………………………..
+(czytelny podpis wnioskodawcy)
+
+II. Objaśnienia:
+
+* Niepotrzebne skreślić.
+** Wniosek należy wypełnić czytelnie, drukowanymi literami.
+
+III. Pouczenie:
+
+1. Do wniosku dołącza się:
+
+1) świadectwo ukończenia gimnazjum albo ośmioklasowej szkoły podstawowej albo
+siedmioklasowej szkoły podstawowej;
+2) oświadczenie wnioskodawcy:
+a) o posiadaniu pełnej zdolności do czynności prawnych,
+b) o niekaralności za przestępstwa umyślne oraz nietoczeniu się przeciwko
+wnioskodawcy postępowania karnego o takie przestępstwa;
+3) orzeczenie lekarskie, o którym mowa w art. 26 ust. 3 pkt 7 ustawy z dnia 22 sierpnia
+1997 r. o ochronie osób i mienia (Dz. U. z 2005 r. Nr 145, poz. 1221, z późn. zm.);
+4) orzeczenie psychologiczne, o którym mowa w art. 26 ust. 3 pkt 7 ustawy z dnia
+22 sierpnia 1997 r. o ochronie osób i mienia;
+5) dokument potwierdzający przygotowanie teoretyczne i praktyczne w zakresie
+wyszkolenia strzeleckiego, samoobrony, technik interwencyjnych oraz znajomość
+przepisów prawa związanych z wykonywaniem ochrony osób i mienia;
+6) pozytywną decyzję w sprawie uznania kwalifikacji w zawodzie – pracownik ochrony
+fizycznej, nabytych w państwach członkowskich Unii Europejskiej (dokument załącza
+osoba, która nabyła kwalifikacje w trybie określonym w ustawie z dnia 18 marca
+2008 r. o zasadach uznawania kwalifikacji zawodowych nabytych w państwach
+członkowskich Unii Europejskiej (Dz. U. Nr 63, poz. 394)).
+
+2. Kwalifikowany pracownik ochrony fizycznej jest obowiązany do zawiadomienia
+właściwego komendanta wojewódzkiego (Komendanta Stołecznego) Policji o zmianie
+danych objętych wpisem w terminie 14 dni od dnia jej powstania.
+
+Załącznik nr 2
+
+Dziennik Ustaw
+
+– 4 –
+
+Poz. 1628
+
+WZÓR WNIOSKU O WPIS NA LISTĘ KWALIFIKOWANYCH PRACOWNIKÓW
+Załącznik nr 2
+ZABEZPIECZENIA TECHNICZNEGO
+
+WZÓR WNIOSKU O WPIS NA LISTĘ KWALIFIKOWANYCH PRACOWNIKÓW
+ZABEZPIECZENIA TECHNICZNEGO
+
+…………………………………..
+(miejscowość, data)
+
+Komendant Wojewódzki/Stołeczny* Policji
+w ……………………………………………..
+
+Wnoszę o dokonanie wpisu na listę kwalifikowanych pracowników zabezpieczenia
+technicznego.
+
+I. Dane wnioskodawcy**:
+
+Nazwisko
+
+…………………………………………………………………………………………..
+
+Imię (imiona)
+
+…………………………………………………………………………………………..
+
+Imię ojca
+
+……………………………………..
+
+Data urodzenia (dzień-miesiąc-rok)
+
+………………………………………….
+
+……………………………………..
+Nr PESEL(jeżeli osoba, której wpis
+dotyczy, go posiada)
+
+Imię matki
+
+Miejsce urodzenia
+………………………………………….
+
+Obywatelstwo
+…………………………………………..
+
+Pełnione funkcje (informacja o pełnieniu funkcji członka organu zarządzającego, prokurenta
+lub pełnomocnika ustanowionego do kierowania działalnością koncesjonowaną lub
+prowadzeniu koncesjonowanej działalności gospodarczej jako przedsiębiorca indywidualny lub
+wspólnik osobowej spółki handlowej, ze wskazaniem pełnionej funkcji oraz numeru koncesji):
+
+……………………………………………………………………………………………
+……………………………………………………………………………………………
+……………………………………………………………………………………………
+…………………………………………………………………………………………...
+
+Dziennik Ustaw
+
+Poz. 1628
+
+Adres zamieszkania (województwo, gmina – dzielnica, miejscowość, kod pocztowy, poczta,
+ulica, nr domu, nr lokalu) ………………………………………………………………….
+
+– 5 –
+
+……………………………………………………………………………………………
+
+Dane opcjonalne – adres do korespondencji, jeżeli jest inny niż adres zamieszkania
+(województwo, gmina – dzielnica, miejscowość, kod pocztowy, poczta, ulica, nr domu,
+nr lokalu), nr telefonu, adres poczty elektronicznej: ……………………………………
+
+…………………………………………………………………………………………….
+……………………………………………………………………………………………
+
+….…….…………………………………..
+
+II. Objaśnienia:
+
+(czytelny podpis wnioskodawcy)
+
+* Niepotrzebne skreślić.
+** Wniosek należy wypełnić czytelnie, drukowanymi literami.
+
+III. Pouczenie:
+Do wniosku dołącza się:
+
+1) dokument potwierdzający wykształcenie, o którym mowa w art. 27 ust. 2 pkt 4 ustawy
+z dnia 22 sierpnia 1997 r. o ochronie osób i mienia (Dz. U. z 2005 r. Nr 145, poz. 1221,
+z późn. zm.);
+2) oświadczenie wnioskodawcy:
+a) o posiadaniu pełnej zdolności do czynności prawnych,
+b) o niekaralności za przestępstwa umyślne oraz nietoczeniu się przeciwko
+wnioskodawcy postępowania karnego o takie przestępstwa;
+3) orzeczenie lekarskie, o którym mowa w art. 27 ust. 2 pkt 3 ustawy z dnia 22 sierpnia
+1997 r. o ochronie osób i mienia;
+4) pozytywną decyzję w sprawie uznania kwalifikacji w zawodzie – pracownik ochrony
+zabezpieczenia technicznego, nabytych w państwach członkowskich Unii Europejskiej
+(dokument załącza osoba, która nabyła kwalifikacje w trybie określonym w ustawie
+z dnia 18 marca 2008 r. o zasadach uznawania kwalifikacji zawodowych nabytych
+w państwach członkowskich Unii Europejskiej (Dz. U. Nr 63, poz. 394)).
+
+2. Kwalifikowany pracownik ochrony zabezpieczenia technicznego jest obowiązany
+do zawiadomienia właściwego komendanta wojewódzkiego (Komendanta Stołecznego)
+Policji o zmianie danych objętych wpisem w terminie 14 dni od dnia jej powstania.
+
+Dziennik Ustaw
+
+Załącznik nr 3
+
+– 6 –
+
+Poz. 1628
+
+Załącznik nr 3
+
+WZÓR ZAŚWIADCZENIA O WPISIE NA LISTĘ KWALIFIKOWANYCH
+PRACOWNIKÓW
+OCHRONY
+WZÓR ZAŚWIADCZENIA
+O WPISIE
+NA LISTĘFIZYCZNEJ
+KWALIFIKOWANYCH
+PRACOWNIKÓW OCHRONY FIZYCZNEJ
+
+……………………………………..
+
+……………………………..
+
+(organ wydający zaświadczenie)
+
+(miejscowość i data)
+
+ZAŚWIADCZENIE NR …………*
+
+Zaświadcza się, że Pan(i) ............................................................................................................
+(imię, nazwisko)
+
+…………………………………………………………………………………………………...
+(numer PESEL, o ile został nadany)
+
+……………...............................................…………....................................................................
+(data urodzenia dla osób nieposiadających numeru PESEL )
+
+zamieszkały(-ła)
+.............................................................................................................................
+
+został(a) wpisany(-na) na listę kwalifikowanych pracowników ochrony fizycznej.
+
+pieczęć okrągła organu
+
+pieczątka i podpis
+wystawiającego zaświadczenie
+
+* Numer zaświadczenia zgodny z numerem porządkowym wpisu na liście kwalifikowanych pracowników
+ochrony fizycznej.
+
+Załącznik nr 4
+Dziennik Ustaw
+
+– 7 –
+
+Poz. 1628
+
+WZÓR ZAŚWIADCZENIA O WPISIE NA LISTĘ KWALIFIKOWANYCH Załącznik nr 4
+PRACOWNIKÓW ZABEZPIECZENIA TECHNICZNEGO
+
+WZÓR ZAŚWIADCZENIA O WPISIE NA LISTĘ KWALIFIKOWANYCH PRACOWNIKÓW
+ZABEZPIECZENIA TECHNICZNEGO
+
+……………………………………..
+
+……………………………..
+
+(organ wydający zaświadczenie)
+
+(miejscowość i data)
+
+ZAŚWIADCZENIE NR …………*
+
+Zaświadcza się, że Pan(i) ............................................................................................................
+(imię, nazwisko)
+
+…………………………………………………………………………………………………...
+(numer PESEL, o ile został nadany)
+
+……………...............................................…………....................................................................
+(data urodzenia dla osób nieposiadających numeru PESEL)
+
+zamieszkały(-ła)
+.............................................................................................................................
+
+został(a) wpisany(-na) na listę kwalifikowanych pracowników zabezpieczenia technicznego.
+
+pieczęć okrągła organu
+
+pieczątka i podpis
+wystawiającego zaświadczenie
+
+* Numer zaświadczenia zgodny z numerem porządkowym wpisu na liście kwalifikowanych pracowników
+zabezpieczenia technicznego.

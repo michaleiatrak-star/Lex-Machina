@@ -1,0 +1,244 @@
+ŹRÓDŁO: Dz.U. 2015 poz. 2055 (ELI DU/2015/2055) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2015/2055/text.pdf
+SHA-256 PDF: 374d7b3ab3475fc405a4315f7b9b9c6aaba42055c21b607b30ad23b8665b0403
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2015/2055; wzory_urzedowe.py sprawdz --online)
+
+Dokument podpisany
+przez Marek Głuch
+
+DZIENNIK USTAW
+
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 7 grudnia 2015 r.
+Poz. 2055
+
+ROZPORZĄDZENIE
+MINISTRA ŚRODOWISKA 1)
+
+z dnia 6 listopada 2015 r.
+
+w sprawie wzoru wniosku o udzielenie autoryzacji oraz wzorów wniosków o wpis do rejestru
+Na podstawie art. 9 ust. 8 ustawy z dnia 15 maja 2015 r. o substancjach zubożających warstwę ozonową oraz o niektórych fluorowanych gazach cieplarnianych (Dz. U. poz. 881) zarządza się, co następuje:
+§ 1. Określa się:
+
+wzór wniosku o udzielenie autoryzacji na przechowywanie halonów do zastosowań krytycznych, o której mowa
+w art. 8 ustawy z dnia 15 maja 2015 r. o substancjach zubożających warstwę ozonową oraz o niektórych fluorowanych
+gazach cieplarnianych, zwanej dalej ,,ustawą”, który stanowi załącznik nr 1 do rozporządzenia;
+
+wzór wniosku o wpis do rejestru, o którym mowa w art. 7 ust. 1 ustawy, dla przedsiębiorstw produkujących, stosujących lub wprowadzających na terytorium Rzeczypospolitej Polskiej nowe substancje, który stanowi załącznik nr 2 do
+rozporządzenia;
+
+wzór wniosku o wpis do rejestru, o którym mowa w art. 7 ust. 1 ustawy, dla przedsiębiorstw stosujących substancje
+kontrolowane w charakterze substratów oraz przedsiębiorstw prowadzących niszczenie substancji kontrolowanych,
+który stanowi załącznik nr 3 do rozporządzenia.
+
+§ 2. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.
+
+Minister Środowiska: M.H. Grabowski
+
+Minister Środowiska kieruje działem administracji rządowej – środowisko, na podstawie § 1 ust. 2 pkt 2 rozporządzenia Prezesa
+Rady Ministrów z dnia 22 września 2014 r. w sprawie szczegółowego zakresu działania Ministra Środowiska (Dz. U. poz. 1267).
+
+Dziennik Ustaw
+
+Załączniki do rozporządzenia
+Poz. 2055
+Ministra Środowiska
+z dniaZałączniki
+6 listopada
+2015 r..Ministra
+. . . . .Środowiska
+do rozporządzenia
+z dnia 6 listopada 2015 r. (poz. 2055)
+(poz. …)
+
+Załącznik nr 1
+
+Załącznik nr 1
+
+WZÓR
+
+WZÓR
+
+WNIOSEK O UDZIELENIE AUTORYZACJI NA PRZECHOWYWANIE HALONÓW
+DO ZASTOSOWAŃ KRYTYCZNYCH
+
+Województwo
+Kod pocztowy
+
+Oznaczenie siedziby i adres1)
+Miejscowość
+Ulica
+domu
+
+lokalu
+
+Numer telefonu, adres poczty
+elektronicznej lub adres
+strony internetowej2)
+2. Data sporządzenia
+wniosku
+3. Podpis3)
+
+1. Dane wnioskodawcy
+
+Nazwa wnioskodawcy
+
+W przypadku osoby fizycznej prowadzącej działalność gospodarczą – adres wykonywania działalności.
+O ile posiada.
+Pole to wypełnia się w przypadku gdy wniosek jest składany w postaci papierowej. Wniosek podpisuje osoba
+upoważniona do reprezentowania podmiotu niebędącego osobą fizyczną zgodnie z wpisem do Krajowego
+Rejestru Sądowego lub osoba fizyczna prowadząca działalność gospodarczą.
+
+Dziennik Ustaw
+
+Poz. 2055
+
+WZÓR
+
+WZÓR
+
+Załącznik
+Załącznik
+nr 2 nr 2
+
+WNIOSEK O WPIS DO REJESTRU DLA PRZEDSIĘBIORSTW
+
+PRODUKUJĄCYCH, STOSUJĄCYCH LUB WPROWADZAJĄCYCH NA
+
+TERYTORIUM RZECZYPOSPOLITEJ POLSKIEJ NOWE SUBSTANCJE
+
+Województwo
+Kod pocztowy
+Numer telefonu, adres
+poczty elektronicznej lub
+adres strony internetowej2)
+2.1. Produkcja
+nowych substancji
+
+Oznaczenie siedziby i adres1)
+Miejscowość
+Ulica
+
+domu
+
+lokalu
+
+Nazwa wnioskodawcy
+
+1. Dane wnioskodawcy
+
+2. Działalność wnioskodawcy3):
+2.2. Stosowanie nowych
+substancji
+
+2.3. Wprowadzanie
+nowych substancji
+na terytorium
+Rzeczypospolitej
+Polskiej
+
+3. Nazwa chemiczna nowej
+substancji4)
+4. Rodzaj zastosowania nowej substancji5):
+4.1. Substrat
+4.2. Zastosowanie
+laboratoryjne i analityczne
+5. Data sporządzenia
+wniosku
+
+W przypadku osoby fizycznej prowadzącej działalność gospodarczą – adres wykonywania działalności.
+O ile posiada.
+Należy odpowiednio zaznaczyć.
+Jeżeli przedsiębiorstwo produkuje, stosuje lub wprowadza na terytorium Rzeczypospolitej Polskiej więcej
+niż jedną nową substancję, należy podać nazwy chemiczne wszystkich nowych substancji.
+Należy odpowiednio zaznaczyć.
+
+Dziennik Ustaw
+
+Poz. 2055
+
+WZÓR
+
+WZÓR
+
+Załącznik nr 3
+Załącznik
+nr 3
+
+WNIOSEK O WPIS DO REJESTRU DLA PRZEDSIĘBIORSTW STOSUJĄCYCH
+SUBSTANCJE KONTROLOWANE W CHARAKTERZE SUBSTRATÓW ORAZ
+PRZEDSIĘBIORSTW PROWADZĄCYCH NISZCZENIE SUBSTANCJI
+KONTROLOWANYCH
+
+Województwo
+Kod pocztowy
+Numer telefonu, adres
+poczty elektronicznej lub
+adres strony internetowej2)
+
+Oznaczenie siedziby i adres1)
+Miejscowość
+Ulica
+domu
+
+lokalu
+
+Nazwa wnioskodawcy
+
+1. Dane wnioskodawcy
+
+2. Działalność wnioskodawcy:
+2.1. Stosowanie
+2.2. Prowadzenie
+substancji
+niszczenia substancji
+kontrolowanych w
+kontrolowanych4)
+charakterze
+substratów3)
+3. Nazwa chemiczna substancji
+kontrolowanej stosowanej jako
+substrat
+4. Skrócony opis procesu5)
+5. Nazwa chemiczna produktu
+otrzymywanego w procesie, w
+wyniku transformacji substancji
+kontrolowanej6)
+6. Wielkość emisji substancji kontrolowanej w procesie, w którym jest stosowana
+w charakterze substratu6):
+6.1. kg/rok
+6.2. % ilości
+
+W przypadku osoby fizycznej prowadzącej działalność gospodarczą – adres wykonywania działalności.
+O ile posiada.
+Należy zaznaczyć, gdy przedsiębiorstwo stosuje substancje kontrolowane w charakterze substratów zgodnie
+z art. 7 rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 1005/2009 z dnia 16 września 2009 r.
+w sprawie substancji zubożających warstwę ozonową (Dz. Urz. UE L 286 z 31.10.2009, str. 1, z późn. zm.).
+Należy zaznaczyć, gdy przedsiębiorstwo prowadzi niszczenie substancji kontrolowanych zgodnie z art. 22
+i załącznikiem VII do rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 1005/2009 z dnia
+16 września 2009 r. w sprawie substancji zubożających warstwę ozonową.
+Należy opisać w skrócie opis technologii niszczenia (maks. 3000 znaków): proces, w którym substancja
+kontrolowana jest stosowana w charakterze substratu z określeniem reakcji chemicznych zachodzących
+w tym procesie, lub proces, w którym substancja kontrolowana jest poddawana niszczeniu. W przypadku
+procesu, w którym substancja kontrolowana jest poddawana niszczeniu, należy w opisie podać nazwę
+technologii niszczenia zgodnie z załącznikiem VII do rozporządzenia Parlamentu Europejskiego i Rady
+(WE) nr 1005/2009 z dnia 16 września 2009 r. w sprawie substancji zubożających warstwę ozonową.
+Wypełnia się wyłącznie w przypadku gdy substancja kontrolowana jest stosowana w charakterze substratu.
+
+Poz. 2055
+
+substancji
+kontrolowanej
+wyemitowanej w
+procesie w ciągu
+roku w stosunku do
+ilości tej substancji
+wprowadzonej do
+procesu w ciągu roku
+
+7. Data sporządzenia
+wniosku
+
+Dziennik Ustaw

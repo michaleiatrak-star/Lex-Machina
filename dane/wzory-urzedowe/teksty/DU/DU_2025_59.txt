@@ -1,0 +1,815 @@
+ŹRÓDŁO: Dz.U. 2025 poz. 59 (ELI DU/2025/59) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2025/59/text.pdf
+SHA-256 PDF: a8fec7281193b860dca24bf1c116a300fd00151e41388d32f6a37b27dbc422e6
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2025/59; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 20 stycznia 2025 r.
+Poz. 59
+ROZPORZĄDZENIE
+MINISTRA SPRAWIEDLIWOŚCI
+z dnia 13 stycznia 2025 r.
+w sprawie określenia wzorów informacji o przebiegu, sposobie i warunkach przesłuchania
+dla osób przesłuchiwanych w trybie określonym w art. 185a–185c k.p.k. oraz art. 185e k.p.k.
+Na podstawie art. 185f § 3 ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego (Dz. U. z 2025 r. poz. 46)
+zarządza się, co następuje:
+§ 1. Rozporządzenie określa:
+
+wzór informacji o przebiegu, sposobie i warunkach przesłuchania dla pokrzywdzonego przesłuchiwanego w trybie
+określonym w art. 185a k.p.k.;
+
+wzór informacji o przebiegu, sposobie i warunkach przesłuchania dla świadka przesłuchiwanego w trybie określonym
+w art. 185b k.p.k.;
+
+wzór informacji o przebiegu, sposobie i warunkach przesłuchania dla pokrzywdzonego przesłuchiwanego w trybie
+określonym w art. 185c k.p.k.;
+
+wzór informacji o przebiegu, sposobie i warunkach przesłuchania dla świadka przesłuchiwanego w trybie określonym
+w art. 185e k.p.k.
+
+§ 2. Wzór informacji o przebiegu, sposobie i warunkach przesłuchania dla pokrzywdzonego przesłuchiwanego w trybie
+określonym w art. 185a k.p.k. jest określony w załączniku nr 1 do rozporządzenia.
+§ 3. Wzór informacji o przebiegu, sposobie i warunkach przesłuchania dla świadka przesłuchiwanego w trybie określonym
+w art. 185b k.p.k. jest określony w załączniku nr 2 do rozporządzenia.
+§ 4. Wzór informacji o przebiegu, sposobie i warunkach przesłuchania dla pokrzywdzonego przesłuchiwanego w trybie
+określonym w art. 185c k.p.k. jest określony w załączniku nr 3 do rozporządzenia.
+§ 5. Wzór informacji o przebiegu, sposobie i warunkach przesłuchania dla świadka przesłuchiwanego w trybie określonym
+w art. 185e k.p.k. jest określony w załączniku nr 4 do rozporządzenia.
+§ 6. Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia.
+Minister Sprawiedliwości: A. Bodnar
+
+Załączniki do rozporządzenia
+r. 59
+– 2 – Ministra Sprawiedliwości z dnia 13 stycznia 2025 Poz.
+(Dz. U. poz. ...)
+
+Dziennik Ustaw
+
+Załączniki do rozporządzenia Ministra Sprawiedliwości
+z dnia 13 stycznia 2025 r. (Dz.
+U. poz. 59)nr 1
+Załącznik
+
+Załącznik nr 1
+
+tZÓR
+WZÓR
+/ŶĨŽƌŵĂĐũĂo przebiegu, sposobie i warunkach przesłuchania dla
+pokrzywdzonego przesłuchiwanego w trybie określonym w art. 185a k.p.k.
+Ta informacja została opracowana, aby wyjaśnićŝ, jak będzie przebiegać dǁŽũĞ
+przesłuchanie. Znajdziesz tu także informacje oƐƉŽƐŽďŝĞŝǁĂƌƵŶŬĂĐŚ͕ǁũĂŬŝĐŚ
+się ono odbędzie͘
+Przesłuchanie, na które jesteśǁĞǌǁĂŶǇ͕ŶĂǌǇǁĂŶĞũĞƐƚƉƌǌǇũĂǌŶǇŵƚƌǇďĞŵ
+przesłuchania. 
+Podczas przesłuchania sędzia będzie z Tobą rozmawiać o:
+▪ ŬŽŶŬƌĞƚŶĞũŽƐŽďŝĞ͖
+
+▪ ǌĚĂƌǌĞŶŝĂĐŚǌdwoim udziałem, widzianǇĐŚƉƌǌĞǌŝĞďŝĞůƵďƚĂŬŝĐŚ͕
+o których ktoś i powiedział͘
+Twoje zeznania są ważne dla rozstrzygnięcia sprawy, dlatego wezwano Cię
+ŶĂprzesłuchanie. 
+1. Zasady przesłuchania
+Prawo przewiduje, że w przesłuchaniu weźmiesz udział tylko raz͘Może jednak
+zdarzyć się wyjątek. Weźmiesz udział ǁprzesłuchaniu ponownie, gdy:
+▪ ƉŽũĂǁŝąsię istotne okoliczności, które trzeba wyjaśnić͖
+▪ o ponowne przesłuchanie Cię ƉŽƉƌŽƐŝƉŽĚĞũƌǌĂŶǇĂůďŽoskarżony, który
+nie miał obrońcy podczas Twojego pierwszego przesłuchania͘
+Decyzję ŽƚǇŵ͕czy przesłuchać Cię ponownie͕podejmie sędzia. 
+
+Dziennik Ustaw
+
+Poz. 59
+
+2. Miejsce przesłuchania
+Twoje przesłuchanie odbędzie się w specjalnie przygotowanym pomieszczeniu,
+które nazywa się ƉƌǌǇũĂǌŶǇŵƉŽŬŽũĞŵƉrzesłuchań.Przyjazny pokój
+przesłuchań składa się z pokoju przesłuchań i pokoju technicznego.
+Wokój ƉrzesłuchańŶŝĞũĞƐƚƐĂůąƌŽǌƉƌĂǁ, którą być może znasz z filmu lub
+programu w telewizji. To specjalne pomieszczenie, urządzone w taki sposób,
+aby zapewnić ŝpoczucie bezpieczeństwa oraz spokoju. Mogą tam być krzesła,
+fotele lub kanapa, stolik, obrazki na ścianach. 
+
+Przesłuchanie jest nagrywane, dlatego w pokoju przesłuchań są kamery
+imikrofony͘Jeśli sprawa będzie rozpoznawana przez sąd, zamiast wzywać Cię
+do sądu, w sądzie zostanie odtworzone nagranie z Twojego przesłuchania.
+Kamery i mikrofony są w pokoju przesłuchań także dlatego, że przesłuchanie
+oglądają inne osoby. Nie widzisz ich jednak, ponieważ są w innym
+pomieszczeniu.
+Jeśli Twoje przesłuchanie ma się odbyćw sądziei chcesz zobaczyć na zdjęciach,
+jak wygląda pokój przesłuchań, wejdź na stronę ŝnternetową sądu i znajdź
+zakładkę„Przyjazny Ɖokój Ɖrzesłuchań”. 
+
+Dziennik Ustaw
+
+Poz. 59
+
+3. Osoby obecne podczas przesłuchania
+WŽĚĐǌĂƐTwojego przesłuchania w ƉŽŬŽũƵprzesłuchań razem z Tobą będzie͗
+▪ sędzia–prowadzi przesłuchanie i rozmawia z Tobą, żeby ustalić, cosię
+wydarzyło͖
+▪ biegły ƉƐǇĐŚŽůŽŐ–ƚo osoba, która dba o Twoje samopoczucie. Psycholog
+może także zadawać Ci pytania oraz pomoże Ci zrozumieć pytania, które
+mogą być zbyt trudne. Możesz się do niego zwrócić, gdy nie ǌƌŽǌƵŵŝĞƐǌ
+pytania lub gdy będziesz potrzebować przerwy.Biegły psycholog
+powinien być osobą płci, którą wskażesz, chyba że będzie to niemożliwe,
+ďŽutrudni postępowanie.
+Podczas Twojego przesłuchania w pokoju przesłuchań razem z Tobą może być:
+▪ dǁójƉƌǌĞĚƐƚĂǁŝĐŝĞůƵƐƚĂǁŽǁǇ(na przykład mama albo tata)͖
+▪ ŽƐŽďĂ͕pod której stałą pieczą pozostajesz,
+która się Tobą faktycznie opiekuje͕jeśli ƚĞũ
+ƉŝĞĐǌǇŶŝĞƐƉƌĂǁƵũe żadŶĞǌƌŽĚǌŝĐów͖
+▪ wskazana przez Ciebie osoba dorosła, której
+ƵĨĂƐǌ͘Jeśli chcesz, aby osoba ta była razem
+z Tobą, musisz powiedzieć o tym sędziemu
+przed przesłuchaniem. 
+To sędzia zadecyduje͕czy ktoś może Ci
+towarzyszyć podczas przesłuchania. Najpierw sędzia ŵƵƐŝũĞĚŶĂŬupewnić się,
+żenie będziesz mieć blokady w obecności tej ŽƐŽďǇ͕ĂďǇmówić o ǁƐǌǇƐƚŬŝĐŚ
+szczegółach, lub obaw o jej opinię o Tobie.
+
+Dziennik Ustaw
+
+Poz. 59
+
+Podczas Twojego przesłuchania w pokoju technicznym mogą przebywać:
+▪ ƉƌŽƚŽŬŽůĂŶƚ–będzie zapisywał Twoje zeznania͖
+▪ ƉƌŽŬƵƌĂƚŽƌ͖
+▪ obrońca podejrzanegoĂůďŽoskarżonego͖
+▪ Twój prawnik (pełnomocnik) –
+adwokat lub radca prawny, który broni
+dǁŽŝĐŚƉƌĂǁ͖
+▪ Twój reprezentant–adwokat lub radca prawny, który broni
+Twoich praw, kiedy nie mogą reprezentować Cię Twoi rodzice͘
+Jeśli osoby te będą chciały Cię o coś zapytać, poproszą sędziego͕
+żeby zadał Ci pytanie. SamĞnie mogą tego zrobić. 
+Podczas Twojego przesłuchania nie może być obecny podejrzany
+ĂůďŽoskarżony, czyli osoba, o której mówisz.
+4. Przebieg przesłuchania
+Na początku przesłuchania sędzia zapyta Cię, jak
+masz na imię, jak się nazywasz, ile masz lat, czym
+się zajmujesz, czy kiedykolwiek zdarzyło Ci się mieć
+sprawę w sądzie o złożenie fałszywego zeznania lub
+nieprawdziwego oskarżenia kogoś o popełnienie
+przestępstwa. Sędzia musi o to zapytać, ponieważ
+takie jest prawo. Sędzia zapyta Cię także, kim jest
+dla Ciebie podejrzany albo oskarżony.
+
+Dziennik Ustaw
+
+WŽƵĐǌĞŶŝĂ
+Przed rozpoczęciem przesłuchania sędzia pouczy Cię o Twoich uprawnieniach
+ŝobowiązkach. Wysłuchaj tego uważnie. Jeśli czegoś nie zrozumiesz, powiedz
+ŽƚǇŵ͘
+Przesłuchanie
+Sędzia poprosi Cię, aby opowiedziećǁƐǌǇƐƚŬŽ͕co pamiętasz o ŬŽŶŬƌĞƚŶǇĐŚ
+ŽƐŽďŝĞ͕ǌĚĂƌǌĞŶŝƵ͕ƐǇƚƵĂĐũŝ͘Potem mogą Ci być zadawane pytania, które
+dotyczą Twoich doświadczeń lub ƚĞŐŽ͕ĐŽwidziałeślub słyszałeś͘Pytania są
+ƉŽto, aby dobrze zrozumieć͕co się stało, wszystko dokładnie wyjaśnićůƵďcoś
+uzupełnić ĐǌǇsprawdzić.
+Pamiętaj o kilku zasadach:
+1. Jeśli nie znasz odpowiedzi na pytanie, powiedz
+otym sędziemu.
+2. Jeśli czegoś nie wiesz albo nie rozumiesz, poproś
+owyjaśnienie.
+3. Jeśli pomylisz się lub o czymś zapomnisz, możesz
+poprawić się i powiedzieć to jeszcze raz.
+4. Jeśli źle się czujesz albo jesteś zmęczony i potrzebujesz przerwy, możesz
+oto poprosić.
+
+Poz. 59
+
+Dziennik Ustaw
+
+Poz. 59
+
+Załącznik
+nr 2 nr 2
+Załącznik
+
+WZÓR
+
+WZÓR
+
+Informacja o przebiegu, sposobie i warunkach przesłuchania dla świadka
+przesłuchiwanego w trybie określonym w art. 185b k.p.k.
+Ta informacja została opracowana, aby wyjaśnićŝ, jak będzie przebiegać
+dǁŽũĞprzesłuchanie. Znajdziesz tu także informacje oƐƉŽƐŽďŝĞŝǁĂƌƵŶŬĂĐŚ͕
+ǁũĂŬŝĐŚsię ono odbędzie͘
+Przesłuchanie, na które jesteś ǁĞǌǁĂŶǇ͕ŶĂǌǇǁĂŶĞũĞƐƚƉƌǌǇũĂǌŶǇŵƚƌǇďĞŵ
+przesłuchania. 
+Podczas przesłuchania sędzia będzie z Tobą rozmawiać o:
+▪ ŬŽŶŬƌĞƚŶĞũŽƐŽďŝĞ͖
+▪ ǌĚĂƌǌĞŶŝĂĐŚz Twoim udziałem, widzianǇĐŚƉƌǌĞǌŝĞďŝĞůƵďƚĂŬŝĐŚ͕
+o których ktoś i powiedział͘
+/͘Jesteś świadkiem i nie masz ukończonych 15 lat
+Twoje zeznania są ważne dla rozstrzygnięcia sprawy, dlatego wezwano Cię
+ŶĂprzesłuchanie. 
+ϭ͘Zasady przesłuchĂŶŝĂ
+Prawo przewiduje, że w przesłuchaniu weźmiesz udział tylko raz͘Może jednak
+zdarzyć się wyjątek. Weźmiesz udział ǁprzesłuchaniu ponownie, ŐĚǇ͗
+▪ ƉŽũĂǁŝąsię istotne okoliczności, które trzeba wyjaśnić;
+▪ o ponowne przesłuchanie CięƉŽƉƌŽƐŝƉŽĚĞũƌǌĂŶǇĂůďŽoskarżony, który
+nie miał obrońcy podczas Twojego pierwszego przesłuchania͘
+Decyzję ŽƚǇŵ͕czy przesłuchać Cię ponownie͕podejmie sędzia. 
+
+Dziennik Ustaw
+
+Poz. 59
+
+Ϯ͘Miejsce przesłuchania 
+Jeśli nie masz ukończonych 15 lat, Twoje przesłuchanie odbędzie się
+ǁspecjalnie przygotowanym pomieszczeniu, które nazywa się ƉƌǌǇũĂǌŶǇŵ
+ƉŽŬŽũĞŵƉrzesłuchań.Przyjazny pokój przesłuchań składa się z pokoju
+przesłuchań i pokoju technicznego.
+Pokój ƉrzesłuchańŶŝĞũĞƐƚƐĂůąƌŽǌƉƌĂǁ͕którą być może znasz z filmu lub
+ƉƌŽŐƌĂŵƵǁƚĞůĞǁŝǌũŝ. To specjalne pomieszczenie, urządzone w taki sposób,
+aby zapewnić Ci poczucie bezpieczeństwaoraz spokoju. Mogą tam być krzesła,
+fotele lub kanapa, stolik, obrazki na ścianach. 
+
+Przesłuchanie jest nagrywane͕ĚůĂƚĞŐŽǁƉŽŬŽũƵƉrzesłuchań są kamery
+ŝŵŝŬƌŽĨŽŶǇ͘Jeśli sprawa będzie rozpoznawana przez sąd, zamiast wzywać Cię
+do sądu, w sądzieǌŽƐƚĂŶŝĞŽĚƚǁŽƌǌŽŶĞŶĂŐƌĂŶŝĞǌTwojego przesłuchania. 
+Kamery i mikrofony są w ƉŽŬŽũƵƉrzesłuchań także dlatego, że przesłuchanie
+oglądają inne osoby.EŝĞǁŝĚǌŝƐǌŝĐŚũĞĚŶĂŬ͕ponieważsą w innym
+ƉŽŵŝĞƐǌĐǌĞŶŝƵ͘
+Jeśli Twoje przesłuchanie ma się odbyćw sądziei chcesz zobaczyć na zdjęciach,
+jak wygląda pokój przesłuchań, wejdź na stronę ŝnternetową sądu i znajdź
+zakładkę„Przyjazny Ɖokój Ɖrzesłuchań”. 
+
+Dziennik Ustaw
+
+Poz. 59
+
+ϯ͘Osoby obecne podczas przesłuchania
+WŽĚĐǌĂƐTwojego przesłuchania w ƉŽŬŽũƵprzesłuchań razem z Tobą będzie͗
+▪ sędzia –prowadzi przesłuchanie ŝrozmawia z Tobą, żeby ustalić͕ĐŽ
+się wydarzyłŽ͖
+▪ biegły psycholog –to osoba, która dba o Twoje samopoczucie.
+Psycholog może także zadawać Ci pytania oraz pomoże Ci zrozumieć
+pytania, które mogą być zbyt trudne. Możesz się do niegozwrócić,
+gdy nie zrozumiesz pytania lub gdy będziesz potrzebować przerwy.
+Biegły psycholog powinien być osobą płci, którą wskażesz, chyba że
+będzie to niemożliwe, bo utrudni postępowanie.
+Podczas Twojego przesłuchania w pokoju przesłuchań razem z Tobą może być:
+▪ dǁójƉƌǌĞĚƐƚĂǁŝĐŝĞůƵƐƚĂǁŽǁǇ(na przykład mama albo tata)͖
+▪ ŽƐŽďĂ͕pod której stałą pieczą pozostajesz,
+która się Tobą faktycznie opiekuje͕jeśli tej
+opieki nie sprawuje żadŶĞz rodziców͖
+▪ ǁƐŬĂǌĂŶĂƉƌǌĞǌŝĞďŝĞŽƐŽďĂ͕której ufasz.
+Jeśli chcesz, aby osoba ta była razem
+ǌTobą, musisz powiedzieć ŽƚǇŵ
+sędziemu przed przesłuchaniem. 
+To sędzia zadecyduje͕czy ktoś może Ci towarzyszyć podczas przesłuchania.
+Najpierw sędzia musi jednak upewnić się, że nie będziesz mieć blokady
+ǁobecności tej osoby, aby mówić o wszystkich szczegółach, lub obaw o jej
+opinię o Tobie.
+
+Dziennik Ustaw
+
+– 10 –
+
+Poz. 59
+
+Podczas Twojego przesłuchania w pokoju tecŚŶŝĐǌŶǇŵ
+mogą przebywać͗
+▪ ƉƌŽƚŽŬŽůĂŶƚ–będzie zapisywał Twoje zeznania; 
+▪ ƉƌŽŬƵƌĂƚŽƌ͖
+▪ obrońca podejrzanego albo oskarżonego͖
+▪ Twój prawnik (pełnomocnik)–ĂĚǁŽŬĂƚůƵďƌĂĚĐĂƉƌĂǁŶǇ͕
+który broni Twoich praw͘
+Jeśli osoby te będą chciały Cię o coś zapytać,
+poproszą sędziego͕żeby zadał Ci pytanie. SamĞ
+nie mogą tego zrobić. 
+Podczas Twojego przesłuchania nie może być obecny podejrzany
+ĂůďŽoskarżony, czyli osoba, o której mówisz.
+II. Jesteś świadkiem i masz ukończone 15 lat
+ĂƐĂĚǇprzesłuchania
+Jeśli ŵĂƐǌϭϱ–ϭϴlat, gdy trzeba Cię chronić, możesz złożyć zeznania
+ǌĂpośrednictwem połączenia na odległość. Jest to tak zwana
+ǁŝĚĞŽŬŽŶĨĞƌĞŶĐũĂ͘
+Ten specjalny tryb przesłuchania jest
+ƐƚŽƐŽǁĂŶǇǁŽďĞĐŝĞďŝĞǁƚĞĚǇ͕ ŐĚǇ
+ǌĂĐŚŽĚǌŝuzasadniona obawa, że
+bezpośrednia obecność oskarżonego
+ƉƌǌǇdǁŽŝŵprzesłuchaniu mogłaby Cię
+krępowaćlub wywierać negatywny wpływ na Twój ƐƚĂŶƉƐǇĐŚŝĐǌŶǇ͘
+WŽĚĐǌĂƐǁŝĚĞŽŬŽŶĨĞƌĞŶĐũŝďędzieszǁƉŽŵŝĞƐǌĐǌĞŶŝƵǌdostępĞŵĚŽŵŽŶŝƚŽƌĂ͕
+ŬĂŵĞƌǇŝŵŝŬƌŽĨŽŶƵ͘
+
+Dziennik Ustaw
+
+– 11 –
+
+Poz. 59
+
+W postępowaniu przygotowawczym w tym pomieszczeniu będzie z Tobą
+aplikant prokuratorski, asystent prokuratora lub urzędnik zatrudniony
+ǁƉƌŽŬƵƌĂƚƵƌǌĞ͘
+tpostępowaniu przed sądemǁtym pomieszczeniu będzie z Tobą ĂƉůŝŬĂŶƚ
+sędziowski, referendarz sądowy, asystent sędziego lub urzędnik zatrudniony
+ǁsądzie.Sędzia będzie na sali rozpraw.
+
+Dziennik Ustaw
+
+– 12 –
+
+///. Przebieg przesłuchania
+Na początku przesłuchania sędzia zapyta
+Cię, jak masz na imię, jak się nazywasz, ile
+ŵĂƐǌůĂƚ͕ĐǌǇŬŝĞĚǇŬŽůǁŝĞŬzdarzyło Ci się
+mieć sprawę w sądzie o złożenie
+fałszywego zeznania lub nieprawdziwego
+oskarżenia kogoś o popełnienie
+przestępstwa͘Sędzia musi o to zapytać,
+ponieważƚĂŬŝĞũĞƐƚƉƌĂǁŽ͘Sędzia zapyta
+Cię także͕ŬŝŵũĞƐƚĚůĂŝĞďŝĞƉŽĚĞũƌǌĂŶǇĂůďŽoskarżony.
+WŽƵĐǌĞŶŝĂ
+Przed rozpoczęciem przesłuchania sędzia pouczy Cię ŽdǁŽŝĐŚƵƉƌĂǁŶŝĞŶŝĂĐŚ
+ŝobowiązkach. Wysłuchajtego uważnie. Jeśli czegoś nie zrozumiesz, powiedz
+ŽƚǇŵ͘
+Przesłuchanie
+Sędzia poprosi Cię, aby opowiedzieć ǁƐǌǇƐƚŬŽ͕co pamiętasz o ŬŽŶŬƌĞƚŶǇĐŚ
+ŽƐŽďŝĞ͕ǌĚĂƌǌĞŶŝƵ͕ƐǇƚƵĂĐũŝ͘Potem mogą Ci być zadawane pytania, które
+dotyczą ƚĞŐŽ͕ĐŽǁŝĚǌŝĂłeślub słyszałeś͘Pytania są po to, aby dobrze
+zrozumieć͕co się stało, wszystko dokładnie wyjaśnićůƵďcoś uzupełnić
+ĐǌǇsprawdzić.
+Pamiętaj o kilku zasadach:
+ϭ͘ Jeśli ŶŝĞǌŶĂƐǌŽĚƉŽǁŝĞĚǌŝŶĂƉǇƚĂŶŝĞ͕
+powiedz o tym sędziemu͘
+Ϯ͘ Jeśli czegoś nie wiesz albo nie ƌŽǌƵŵŝĞƐǌ͕
+ƉŽƉƌŽśo wyjaśnienie͘
+
+Poz. 59
+
+Dziennik Ustaw
+
+– 13 –
+
+ϯ͘ Jeśli pomylisz się lub o czymś zapomnisz, możesz poprawić się
+ŝpowiedzieć to jeszcze raz͘
+ϰ͘ Jeśli źle się czujeszalbo jesteś zmęczonyŝƉŽƚƌǌĞďƵũĞƐǌƉƌǌĞƌǁǇ͕
+możeszo to poprosić.
+
+Poz. 59
+
+Dziennik Ustaw
+
+– 14 –
+
+Poz. 59
+Załącznik nr
+Załącznik
+nr3 3
+
+WZÓR
+
+Załącznik nr 3
+
+WZÓR
+WZÓR
+
+/ŶĨŽƌŵĂĐũĂo przebiegu, sposobie i warunkach przesłuchania dla pokrzywdzonego
+/ŶĨŽƌŵĂĐũĂoprzesłuchiwanego
+przebiegu, sposobie
+i warunkach
+przesłuchania
+dlak.p.k.
+pokrzywdzonego
+w trybie
+określonym
+w art. 185c
+przesłuchiwanego w trybie określonym w art. 185c k.p.k.
+Ta informacja została opracowana, aby wyjaśnićŝ͕ũĂŬbędzie przebiegaćdǁŽũĞ
+informacja została
+opracowana,
+aby wyjaśnićŝ͕ũĂŬbędzie przebiegaćdǁŽũĞ
+przesłuchanie.
+Znajdziesz
+tu także ŝŶĨŽƌŵĂĐũĞŽƐƉŽƐŽďŝĞŝǁĂƌƵŶŬĂĐŚ͕ǁũĂŬŝĐŚ
+przesłuchanie.
+Znajdziesz
+tu także ŝŶĨŽƌŵĂĐũĞŽƐƉŽƐŽďŝĞŝǁĂƌƵŶŬĂĐŚ͕ǁũĂŬŝĐŚ
+ono odbędzie͘
+się ono odbędzie͘ 
+Przesłuchanie, na które jesteśǁĞǌǁĂŶǇ͕ŶĂǌǇǁĂŶĞũĞƐƚƉƌǌǇũĂǌŶǇŵƚƌǇďĞŵ
+Przesłuchanie, na które jesteśǁĞǌǁĂŶǇ͕ŶĂǌǇǁĂŶĞũĞƐƚƉƌǌǇũĂǌŶǇŵƚƌǇďĞŵ
+przesłuchania͘
+przesłuchania͘
+1. Zasady przesłuchania
+1. Zasady przesłuchania
+dǁŽũĞǌĞǌŶĂŶŝĂsą ważnedla rozstrzygnięcia sprawy, dlatego wezwano Cię
+dǁŽũĞǌĞǌŶĂŶŝĂsą
+ŶĂprzesłuchanie. ważnedla rozstrzygnięcia sprawy, dlatego wezwano Cię
+ŶĂprzesłuchanie.
+Prawo przewiduje, że w przesłuchaniu weźmiesz udział tylko raz͘Może jednak
+Prawo
+w przesłuchaniu
+weźmiesz udziałponownie,
+tylko raz͘Może
+zdarzyćprzewiduje,
+się wyjątek.żeWeźmiesz
+udział ǁprzesłuchaniu
+gdy: jednak
+zdarzyć się wyjątek. Weźmiesz udział ǁprzesłuchaniu ponownie, gdy:
+▪ ƉŽũĂǁŝąsię istotne okoliczności, które trzeba wyjaśnić;
+okoliczności,
+które trzeba wyjaśnić;
+▪▪ ƉŽũĂǁŝąsię
+o ponowne istotne
+przesłuchanie
+CięƉŽƉƌŽƐŝƉŽĚĞũƌǌĂŶǇĂůďŽoskarżony,
+który
+▪ o
+ponowne
+przesłuchanie
+CięƉŽƉƌŽƐŝƉŽĚĞũƌǌĂŶǇĂůďŽoskarżony,
+który
+miał obrońcy
+podczas Twojego
+pierwszego przesłuchania͘
+nieŽƚǇŵ͕czy
+miał obrońcy
+podczasCię
+Twojego
+pierwszego przesłuchania͘
+Decyzję
+przesłuchać
+ponownie͕podejmie
+sędzia. 
+Decyzję ŽƚǇŵ͕czy przesłuchać Cię ponownie͕podejmie sędzia. 
+2. Miejsce przesłuchania
+2. Miejsce przesłuchania
+Twoje przesłuchanie odbędzie się w specjalnie przygotowanym pomieszczeniu,
+Twoje
+przesłuchanie
+odbędzie się w specjalnie przygotowanym
+pomieszczeniu,
+którenazywa
+się ƉƌǌǇũĂǌŶǇŵƉŽŬŽũĞŵƉrzesłuchań.Przyjazny
+pokój
+którenazywaskłada
+się ƉƌǌǇũĂǌŶǇŵƉŽŬŽũĞŵƉrzesłuchań.Przyjazny
+pokój
+przesłuchań
+się z pokoju przesłuchań i pokoju technicznego.
+przesłuchań składa się z pokoju przesłuchań i pokoju technicznego.
+Pokój Ɖrzesłuchań jest urządzony w taki sposób, aby zapewnić Ci poczucie
+Pokój Ɖrzesłuchań
+jestspokoju.
+urządzony
+bezpieczeństwa
+oraz
+ w taki sposób, aby zapewnić Ci poczucie
+bezpieczeństwa oraz spokoju. 
+
+Dziennik Ustaw
+
+– 15 –
+
+Poz. 59
+
+Przesłuchanie jest nagrywane͕ĚůĂƚĞŐŽǁƉŽŬŽũƵƉrzesłuchań są kamery
+ŝŵŝŬƌŽĨŽŶǇ͘Jeśli sprawa będzie rozpoznawana przez sąd, zamiast wzywać Cię
+do sądu, w sądzieǌŽƐƚĂŶŝĞŽĚƚǁŽƌǌŽŶĞŶĂŐƌĂŶŝĞǌdǁŽũĞŐŽprzesłuchania͘
+Kamery i mikrofony są w ƉŽŬŽũƵƉrzesłuchań także dlatego, że przesłuchanie
+oglądają inne osoby. EŝĞǁŝĚǌŝƐǌŝĐŚũĞĚŶĂŬ͕ponieważsąŽŶĞǁŝŶŶǇŵ
+ƉŽŵŝĞƐǌĐǌĞŶŝƵ͘
+Jeśli dwoje przesłuchanie ma się odbyćw sądziei chcesz zobaczyć na zdjęciach,
+jak wygląda pokój przesłuchań, wejdź na stronę ŝnternetową sądu i znajdź
+zakładkę„Przyjazny Ɖokój Ɖrzesłuchań”. 
+3. Osoby obecne podczas przesłuchania 
+Podczas przesłuchania w pokoju przesłuchań są obecni:
+▪ sędzia–prowadzi przesłuchanie,żeby ustalić͕co się wydarzyło;
+▪ biegły ƉƐǇĐŚŽůŽŐ–to osoba, któraĚďĂo Twoje samopoczucie. Możesz
+się do niego zwrócić, gdy nie zrozumiesz pytania lub gdy będziesz
+
+Dziennik Ustaw
+
+– 16 –
+
+Poz. 59
+
+potrzebować przerwy.Biegły psycholog powinien być osobą płci, którą
+wskażesz, chyba że będzie to niemożliwe, bo utrudni postępowanie.
+Podczas Twojego przesłuchania w pokoju przesłuchań razem z Tobą może być:
+▪ Twój przedstawiciel ustawowy;ƌŽĚǌŝĐĂůďŽŽƉŝĞŬƵŶͿ͖
+▪ ŽƐŽďĂ͕ƉŽĚktórĞũstałą pieczą pozostajesz,
+która się dobąĨĂŬƚǇĐǌŶŝĞŽƉŝĞŬƵũĞ͖
+▪ dorosła osoba, której ufasz i przy której
+będziesz czuć się bezpiecznie. Jeśli chcesz,
+aby osoba ta była razem z Tobą, musisz
+powiedzieć o tym sędziemu ƉƌǌĞĚ
+przesłuchaniem. 
+To sęĚǌŝĂǌĂĚĞĐǇĚƵũĞ͕czy ktoś może Ci towarzyszyć podczas przesłuchania.
+Najpierw sędzia musi jednak upewnić się, że nie będziesz mieć blokady
+ǁobecności tej osoby, aby mówić o wszystkich szczegółach, lub obaw o jej
+opinięŽdŽďŝĞ͘
+Podczas Twojego przesłuchania w pokoju techŶŝĐǌŶǇŵmogą
+przebywać͗
+▪ ƉƌŽƚŽŬŽůĂŶƚ–będzie zapisywał Twoje zeznania͖
+▪ ƉƌŽŬƵƌĂƚŽƌ͖
+▪ obrońca ƉŽĚĞũƌǌĂŶĞŐŽĂůďŽoskarżonego–ĂĚǁŽŬĂƚůƵďƌĂĚĐĂƉƌĂǁŶǇ͖
+▪ Twój pełnomocnik–adwokat lub radca prawny, który
+ďƌŽŶŝdǁŽŝĐŚƉƌĂǁ͖
+▪ Twój reprezentant –adwokat lub radca prawny, który
+broni Twoich praw, gdy nie masz 18 lat, a żadŶĞ
+
+Dziennik Ustaw
+
+– 17 –
+
+Poz. 59
+
+ǌrodziców nie może Cię reprezentować. Dzieje się ƚĂŬǁƐǇƚƵĂĐũŝ͕ŐĚǇ
+ũĞĚŶŽǌƌŽĚǌŝĐówůƵďŽďŽũĞƌŽĚǌŝĐĞmogli Cię skrzywdzić.
+Jeśli osoby te będą chciały Cię o coś zapytać, poproszą sędziego, żeďǇ
+zadał Ci pytanie. SamĞnie mogą tego zrobić. 
+Podczas Twojego przesłuchania nie może być obecny podejrzany
+albo oskarżony, czyli osoba, o której mówisz.
+4. Przebieg przesłuchania
+Na początku przesłuchania sędzia zapyta Cię, jak
+masz na imię, jak się nazywasz, ile masz lat, czym
+się zajmujesz, czy kiedykolwiek zdarzyło Ci się mieć
+sprawę w sądzie o złożenie fałszywego zeznania
+lub nieprawdziwego oskarżenia kogoś
+Žpopełnienie przestępstwa. Sędzia musi o to
+zapytać, ponieważtakie jest prawo. Sędzia zapyta Cię także͕ŬŝŵũĞƐƚĚůĂŝĞďŝĞ
+ƉŽĚĞũƌǌĂŶǇĂůďŽoskarżony.
+WŽƵĐǌĞŶŝĞ
+Przed rozpoczęciem przesłuchania sędzia pouczy Cię o Twoich uprawnieniach
+ŝobowiązkach. Wysłuchaj tego uważnie. Jeśli czegoś nie zrozumiesz, powiedz
+ŽƚǇŵ͘
+
+Dziennik Ustaw
+
+– 18 –
+
+Przesłuchanie
+Sędzia poprosi Cię, abyśŽƉŽǁŝĞĚǌŝałǁƐǌǇƐƚŬŽ͕co pamiętasz o ŬŽŶŬƌĞƚŶǇĐŚ
+ŽƐŽďŝĞ͕ǌĚĂƌǌĞŶŝƵ͕ƐǇƚƵĂĐũŝ͘Potem mogą Ci być zadawane pytania, które
+dotyczą Twoich doświadczeń lub ƚĞŐŽ͕ĐŽǁŝĚǌŝĂłeślub słyszałeś͘Pytania są po
+to, aby dobrze zrozumieć͕co się stało, wszystko dokładnie wyjaśnićůƵďcoś
+uzupełnić ĐǌǇsprawdzić.
+Pamiętaj o kilku zasadach:
+ϭ͘ Jeśli nie znasz odpowiedzi na pytanie,
+Ɖowiedz o tym sędziemu. 
+Ϯ͘ Jeśli czegoś nie wiesz albo nie
+rozumiesz, poproś o wyjaśnienie.
+ϯ͘ Jeśli pomylisz się lub o czymś
+zapomnisz, możesz poprawić się
+ŝpowiedzieć to jeszcze raz.
+ϰ͘ Jeśli źle się czujeszalbo jesteś zmęczony ŝƉŽƚƌǌĞďƵũĞƐǌƉƌǌĞƌǁǇ͕możesz
+o to poprosić.
+
+Poz. 59
+
+Dziennik Ustaw
+
+– 19 –
+
+WZÓR
+WZÓR
+WZÓR
+
+Poz. 59
+Załącznik
+Załącznik
+nr 4 nr 4
+Załącznik nr 4
+
+Informacja o przebiegu, sposobie i warunkach przesłuchania dla świadka
+Informacja o przebiegu, sposobie i warunkach przesłuchania dla świadka
+przesłuchiwanego w trybie określonym w art. 185e k.p.k. 
+przesłuchiwanego w trybie określonym w art. 185e k.p.k. 
+Minister Sprawiedliwości wydał rozporządzenie
+Minister Sprawiedliwości
+wydał
+izałącznik
+do rozporządzenia.
+ rozporządzenie
+izałączniknazywa
+do rozporządzenia.
+ o przebiegu,
+Załącznik
+się „Informacja
+Załącznik
+się „Informacja
+o przebiegu,
+sposobie inazywa
+warunkach
+przesłuchania
+dla świadka
+sposobie
+i warunkach
+przesłuchania
+dla świadka
+przesłuchiwanego
+w trybie
+określonym
+przesłuchiwanego
+wart.185e k.p.k.”.w trybie określonym
+wart.185e k.p.k.”. 
+
+Rozporządzenie znajdziesz w Dzienniku Ustaw
+Rozporządzenie
+znajdziesz w Dzienniku Ustaw
+ZǌĞĐǌǇƉŽƐƉŽůŝƚĞũWŽůƐŬŝĞũ͘
+ZǌĞĐǌǇƉŽƐƉŽůŝƚĞũWŽůƐŬŝĞũ͘
+Dziennik Ustaw Rzeczypospolitej Polskiej
+Dziennik
+Rzeczypospolitej Polskiej
+znajdzieszUstaw
+w Internecie.
+znajdziesz w Internecie.
+
+Artykuł 185e kodeksu postępowania karnego
+Artykuł
+opisuje:185e kodeksu postępowania karnego
+opisuje:
+• jak przesłuchiwać świadka, który ma
+• szczególne
+jak przesłuchiwać
+świadka,
+który ma
+potrzeby
+szczególne potrzeby 
+
+-1-1-
+
+Dziennik Ustaw
+
+– 20 –
+
+i gdy zwykłe przesłuchanie takiego świadka,
+na przykład na sali rozpraw, 
+• byłoby niedobre dla stanu psychicznego
+świadka,
+• byłoby trudne do przeprowadzenia.
+Zasady przesłuchania
+Świadek jest przesłuchiwany tylko wtedy, gdy
+jego zeznania mogą być ważne dla sprawy.
+Zeznania są ważne, gdy mogą pomóc ustalić,
+cosię wydarzyło, czy ktoś popełnił przestępstwo. 
+Na przykład świadek wie, kto pobił inną osobę,
+ukradł pieniądze innej osobie.
+Przesłuchanie powinno być tylko 1 raz͘
+Czasem są wyjątki i wtedy sąd może jeszcze raz
+przesłuchaćświadka. 
+• Na przykład w czasie postępowania mogą
+pojawić się nowe informacjeŝƚƌǌĞďĂ
+ponownie przesłuchać świadka, żeby coś
+ustalić, coś wyjaśnić͘
+
+• Prośbę o ponowne przesłuchanie może
+złożyć też oskarżony, jeśli nie miał
+prawnika (obrońcy) w czasie, gdy świadka
+przesłuchiwano pierwszy raz.
+Zawsze to sędzia decyduje, czy przesłuchiwać
+świadka jeszcze raz.
+
+Poz. 59
+
+Dziennik Ustaw
+
+– 21 –
+
+Miejsce przesłuchania 
+Przesłuchanie odbywa się w specjalnym pokoju.
+To przyjazny pokój przesłuchań. 
+Przyjazny pokój przesłuchań składa się z:
+• pokoju przesłuchań i 
+• pokoju technicznego.
+Przyjazny pokój przesłuchań może być w sądzie
+albo w innym miejscu, na przykład w siedzibie
+fundacji lub stowarzyszenia.
+
+Przesłuchanie może się też odbyć w miejscu,
+które będzie wygodniejsze dla świadka,
+naprzykład w warsztacie terapii zajęciowej.
+
+W pokoju przesłuchań mogą znajdować się
+krzesła, fotele lub kanapa oraz stolik i obrazki.
+Jeśli chcesz, możesz zobaczyć pokój w sądzie
+przed przesłuchaniem. 
+Niektóre sądy mają zdjęcia swoich pokoi
+nastronach internetowych. Są one w zakładce
+„Przyjazny pokój przesłuchań”.
+Przesłuchanie musi być nagrane, dlatego
+wpokoju przesłuchań są kamera i mikrofony. 
+Dzięki temu:
+• nagranie będzie można obejrzeć na
+rozprawie;
+• świadek nie musi iść do sądu.
+
+Poz. 59
+
+Dziennik Ustaw
+
+– 22 –
+
+Osoby obecne podczas przesłuchania
+Podczas przesłuchania w pokoju przesłuchań są
+obecni:
+• sędzia. Sędzia prowadzi przesłuchanie.
+Rozmawia ze świadkiem, żeby ustalić,
+cosię wydarzało, co świadek wie.
+• biegły psycholog. Biegły to specjalista.
+Biegły dba, żeby świadek dobrze się czuł.
+Biegły psycholog też może zadawać pytania. 
+Może wyjaśnić świadkowi pytanie, gdy świadek
+go nie rozumie.
+Masz prawo poprosić:
+• aby biegły psycholog był kobietą albo 
+• aby biegły psycholog był mężczyzną.
+Decyzję podejmie sąd.
+Są osoby, które nie mówią lub mają trudności
+wmówieniu. Z taką osobą trzeba porozumiewać
+się tak, jak ona tego potrzebuje. 
+Wtedy przy przesłuchaniu może być biegły, który
+wie, jak się porozumieć ze świadkiem. To biegły
+od komunikacji wspomagającej i alternatywnej.
+
+Podczas przesłuchania w pokoju przesłuchań
+mogą być też inne osoby. Na przykład: 
+• rodzic, 
+• opiekun świadka.
+To są przedstawiciele ustawowi. To znaczy 
+reprezentują ̨ świadka. Dbają o jego sprawy.
+
+Poz. 59
+
+Dziennik Ustaw
+
+– 23 –
+
+Świadek może też poprosić͕żeby była z nim
+ǁpokoju przesłuchań inna bliska, pełnoletnia
+ŽƐŽďĂ͘Na przykład przyjaciel, terapeuta. 
+Jeśli chcesz, żeby była z Tobą jakaś osoba, musisz
+o tym powiedzieć sędziemu͕zanim zacznie się
+przesłuchanie.
+
+Sędzia decyduje, czy te osoby mogą być
+wpokoju przesłuchań. 
+
+Pokój techniczny 
+W pokoju technicznym są ŽƐŽďǇ͕które mogą
+oglądaćprzesłuchanie.Są to͗
+• ƉƌŽƚŽŬŽůĂŶƚ͘dŽŽƐŽďĂ͕która pisze
+protokół przesłuchania͘
+• ƉƌŽŬƵƌĂƚŽƌ. Prowadzi postępowanie
+ƉƌǌǇŐŽƚŽǁĂǁĐǌĞ͘hƐƚĂůĂ͕czy popełniŽŶŽ
+przestępstwo, kto popełnił przestępstwo͘
+
+W pokoju technicznym może też byćTwój
+pełnomocnikŽƌĂǌobrońca oskarżonego͘Mogą
+nimi być aĚǁŽŬĂƚůƵďƌĂĚĐĂƉƌĂǁŶǇ͕ĐǌǇůŝ
+ƉƌĂǁŶŝĐǇ͘
+
+Poz. 59
+
+Dziennik Ustaw
+
+– 24 –
+
+Osoby, które są w pokoju technicznym͕
+nie mogą wejść do pokoju przesłuchań. 
+Jeśli chcą zadać pytanie świadkowi, to mówią
+ƚŽpytanie sędziemu. Sędzia ma słuchawki.
+WƌǌĞǌsłuchawki słyszy͕co mówią do niego
+osoby, które są w pokoju technicznǇŵ͘
+Sędzia zadaje pytanie świadkowi.
+
+Oskarżony nie jest obecny podczas tego
+przesłuchania. Nie będzie go ani wƉŽŬŽũƵ
+przesłuchań͕ĂŶŝǁƉŽŬŽũƵƚĞĐŚŶŝĐǌŶǇŵ͘
+
+Pouczenie o prawach i obowiązkach świadka
+
+Przed przesłuchaniem sędzia tłumaczy
+świadkowi jego prawa i obowiązŬŝ͘
+
+Przesłuchanie
+Podczas przesłuchania świadek opowiada
+wszystko, co wie, co pamięta o jakiejś osobie,
+zdarzeniu.
+Jak świadek skończy opowiadać, mogą mu być
+zadawane pytania.
+
+Poz. 59
+
+Dziennik Ustaw
+
+– 25 –
+
+Świadek ma prawo powiedzieć sędziemu, że:
+• nie zna odpowiedzi na pytanie, czegoś nie
+wie albo nie rozumie, 
+• pomylił się i chce się poprawić, o czymś
+zapomniał i chce to powiedzieć, 
+• źle się czuje albo jest zmęczony
+ipotrzebuje przerwy.
+
+Poz. 59

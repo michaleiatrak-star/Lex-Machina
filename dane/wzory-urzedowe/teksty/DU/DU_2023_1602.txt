@@ -1,0 +1,714 @@
+ŹRÓDŁO: Dz.U. 2023 poz. 1602 (ELI DU/2023/1602) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2023/1602/text.pdf
+SHA-256 PDF: ebeedc0c0e1f26c5e6540f9742fbc19cc409180dbc4315384af51fcdd1c6cbfe
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2023/1602; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 11 sierpnia 2023 r.
+Poz. 1602
+ROZPORZĄDZENIE
+MINISTRA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI 1)
+z dnia 18 lipca 2023 r.
+w sprawie wzorów rejestrów zawierających dane dotyczące realizacji prawa do rekompensaty
+z tytułu pozostawienia nieruchomości poza obecnymi granicami Rzeczypospolitej Polskiej
+Na podstawie art. 19 ust. 7 ustawy z dnia 8 lipca 2005 r. o realizacji prawa do rekompensaty z tytułu pozostawienia
+nieruchomości poza obecnymi granicami Rzeczypospolitej Polskiej (Dz. U. z 2017 r. poz. 2097) zarządza się, co następuje:
+§ 1. Rozporządzenie określa wzory rejestrów wojewódzkiego i centralnego, zawierających dane dotyczące realizacji
+prawa do rekompensaty.
+§ 2. Wzór rejestru wojewódzkiego jest określony w załączniku nr 1 do rozporządzenia.
+§ 3. Wzór rejestru centralnego jest określony w załączniku nr 2 do rozporządzenia.
+§ 4. Ilekroć w rozporządzeniu jest mowa o:
+
+ustawie – należy przez to rozumieć ustawę z dnia 8 lipca 2005 r. o realizacji prawa do rekompensaty z tytułu pozostawienia nieruchomości poza obecnymi granicami Rzeczypospolitej Polskiej;
+
+pozostawionych nieruchomościach – należy przez to rozumieć nieruchomości pozostawione poza obecnymi granicami
+Rzeczypospolitej Polskiej w związku z wojną rozpoczętą w 1939 r., o których mowa w art. 1 ustawy.
+
+§ 5. Traci moc rozporządzenie Ministra Skarbu Państwa z dnia 7 grudnia 2005 r. w sprawie wzorów rejestrów zawierających dane dotyczące realizacji prawa do rekompensaty z tytułu pozostawienia nieruchomości poza obecnymi granicami
+Rzeczypospolitej Polskiej (Dz. U. poz. 2101 oraz z 2015 r. poz. 2133).
+§ 6. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.
+Minister Spraw Wewnętrznych i Administracji: wz. P. Szefernaker
+
+Minister Spraw Wewnętrznych i Administracji kieruje działem administracji rządowej – administracja publiczna, na podstawie § 1
+ust. 2 pkt 1 rozporządzenia Prezesa Rady Ministrów z dnia 18 listopada 2019 r. w sprawie szczegółowego zakresu działania Ministra
+Spraw Wewnętrznych i Administracji (Dz. U. poz. 2264).
+
+Numer pozycji
+rejestrowej1)
+
+WZÓR
+
+oświadczenie, udziały we wskazaniu
+
+WZÓR
+REJESTR WOJEWÓDZKI
+Województwo ......
+Dane dotyczące właściciela lub
+Dane dotyczące spadkobierców właściciela lub
+współwłaścicieli pozostawionych
+współwłaścicieli pozostawionych nieruchomości
+nieruchomości
+1) imię i nazwisko;
+1) imię i nazwisko;
+2) imię ojca;
+2) imię ojca;
+3) numer PESEL albo numer paszportu, dowodu 3) numer PESEL albo numer paszportu, dowodu osobistego lub
+osobistego
+innego
+dokumentu innego dokumentu potwierdzającego tożsamość – w przypadku
+potwierdzającego tożsamość w przypadku, gdy gdy numer PESEL nie został nadany;
+4) adres zamieszkania i adres do korespondencji2);
+numer PESEL nie został nadany;
+4) adres zamieszkania, w tym:
+5) prawomocne postanowienie o stwierdzeniu nabycia spadku
+a) adres zamieszkania w dniu 1 września 1939 r., albo zarejestrowany akt poświadczenia dziedziczenia, albo
+b) pierwszy adres zamieszkania po przybyciu na europejskie poświadczenie spadkowe – data jego wydania lub
+sporządzenia, numer lub sygnatura akt, wskazanie podmiotu
+obecne terytorium Rzeczypospolitej Polskiej,
+2) wydającego dokument oraz określenie udziału w spadku;
+c) adres zamieszkania i adres do korespondencji ;
+5) data złożenia oświadczenia, imię i nazwisko 6) data złożenia oświadczenia, imię i nazwisko osoby
+osoby wskazanej w przypadku wskazania przez wskazanej w przypadku wskazania przez pozostałych
+pozostałych współwłaścicieli osoby uprawnionej spadkobierców osoby uprawnionej do rekompensaty, organ,
+do rekompensaty, organ, przed którym złożono przed którym złożono oświadczenie, udziały we wskazaniu
+
+Załącznik nr 1
+Załącznik
+nr 1
+
+Załączniki
+do rozporządzenia
+Ministra
+Spraw
+Załączniki
+do rozporządzenia
+Ministra
+SprawWewnętrznych
+Wewnętrznych
+i Administracji z dnia
+18 lipca 2023
+poz.
+1602)
+i Administracji
+z dniar.18(Dz.
+lipcaU.
+2023
+r.(poz.
+…..)
+
+Dziennik Ustaw
+Poz. 1602
+
+Rodzaj i powierzchnia pozostawionych
+nieruchomości
+
+1) obecna nazwa
+a) nieruchomości gruntowe niezabudowane,
+państwa, na obszarze
+b) nieruchomości gruntowe zabudowane,
+którego są położone
+c) nieruchomości budynkowe,
+pozostawione
+d) nieruchomości lokalowe
+nieruchomości;
+Powierzchnia nieruchomości wyrażona
+2) nazwa województwa w metrach kwadratowych dla każdego rodzaju
+Rzeczypospolitej
+nieruchomości
+Polskiej, obowiązująca
+w dniu 1 września
+1939 r., na obszarze
+którego położona była
+pozostawiona
+nieruchomość;
+3) nazwa miejscowości
+obowiązująca w dniu
+1 września 1939 r.,
+w której położona była
+pozostawiona
+nieruchomość
+
+Miejsce położenia
+pozostawionych
+nieruchomości
+
+Osoby uprawnione
+z decyzji, które zamierzają
+skorzystać z prawa do
+rekompensaty
+1) rodzaj nieruchomości;
+2) pierwsze imię;
+3) drugie imię;
+4) nazwisko;
+5) numer PESEL;
+6) wielkość nieruchomości na
+uprawnionego w metrach
+kwadratowych
+
+Wartość pozostawionych
+nieruchomości
+potwierdzona decyzją lub
+zaświadczeniem
+1) wartość pozostawionych
+nieruchomości;
+2) nazwa województwa lub
+miasta przyjętego przez
+rzeczoznawcę majątkowego
+za porównywalne przy
+ustaleniu wartości rynkowej
+nieruchomości
+pozostawionych
+
+Dziennik Ustaw
+Poz. 1602
+
+Decyzje
+Dowody będące podstawą
+Informacje o postępowaniu administracyjnym i przed sądami
+(zaświadczenia)
+potwierdzenia prawa do
+administracyjnymi3)
+potwierdzające prawo
+rekompensaty
+do rekompensaty,
+wydane na podstawie
+dowody
+odrębnych przepisów, dokumenty
+postępowanie przed sądami
+z zeznań
+I instancja
+II instancja
+oraz decyzje, o których urzędowe
+administracyjnymi
+świadków
+mowa w art. 5 ust. 3
+ustawy
+1) nazwa organu, który 1) rodzaj
+Oświadczenie 1) decyzja lub
+1) odwołanie lub zażalenie: 1) skarga do sądu
+wydał decyzję
+dokumentu; co najmniej
+postanowienie, o a) data wydania decyzji lub administracyjnego:
+(zaświadczenie);
+którym mowa w postanowienia,
+a) data wydania wyroku,
+2) oznaczenie dwóch
+2) data wydania decyzji dokumentu; świadków, o art. 7 ust. 1 i 2
+b) sygnatura akt,
+b) oznaczenie decyzji lub
+którym mowa ustawy:
+(zaświadczenia);
+3) data
+postanowienia,
+c) rozstrzygnięcie;
+w art. 6 ust. 5 a) data wydania c) rozstrzygnięcie;
+3) numer lub sygnatura wydania
+2) skarga kasacyjna do
+decyzji (zaświadczenia); dokumentu; ustawy (liczba decyzji lub
+2) wznowienie postępowania: Naczelnego Sądu
+świadków,
+postanowienia,
+4) data, w której decyzja 4) nazwa
+Administracyjnego:
+a) data wydania decyzji,
+data/daty
+oznaczenie
+stała się ostateczna;
+organu, który
+a) data wydania wyroku,
+b) oznaczenie decyzji,
+złożenia
+decyzji
+wydał
+5) rodzaj dokumentu
+b) sygnatura akt,
+c) rozstrzygnięcie;
+oświadczenia, postanowienia,
+dokument
+(decyzja lub
+c) rozstrzygnięcie
+nazwa organu) c) rozstrzygnięcie 3) stwierdzenie nieważności
+zaświadczenie);
+decyzji:
+w decyzji lub
+6) dane osoby/osób
+a) data wydania decyzji,
+postanowieniu;
+uprawnionej(-nych):
+b) oznaczenie decyzji,
+2) wznowienie
+a) imię i nazwisko,
+c) rozstrzygnięcie
+postępowania:
+b) imię ojca,
+
+Dziennik Ustaw
+Poz. 1602
+
+a) data wydania
+decyzji,
+b) oznaczenie
+decyzji,
+c) rozstrzygnięcie;
+3) stwierdzenie
+nieważności
+decyzji:
+a) data wydania
+decyzji,
+b) oznaczenie
+decyzji,
+c) rozstrzygnięcie
+
+Dziennik Ustaw
+
+Rodzaj i wielkość uprawnień przypadających na każdą osobę uprawnioną
+1) dane osoby/osób uprawnionej(-nych):
+a) imię i nazwisko,
+b) imię ojca,
+c) numer PESEL albo numer paszportu, dowodu osobistego lub innego dokumentu potwierdzającego tożsamość – w przypadku gdy numer
+PESEL nie został nadany,
+d) adres zamieszkania i adres do korespondencji2);
+2) zaliczenie wartości nieruchomości pozostawionych poza obecnymi granicami Rzeczypospolitej Polskiej na poczet:
+a) ceny sprzedaży nieruchomości stanowiących własność Skarbu Państwa albo
+b) ceny sprzedaży prawa użytkowania wieczystego przysługującego Skarbowi Państwa, albo
+
+c) numer PESEL albo
+numer paszportu,
+dowodu osobistego lub
+innego dokumentu
+potwierdzającego
+tożsamość – w
+przypadku gdy numer
+PESEL nie został
+nadany,
+d) adres zamieszkania i
+adres do
+korespondencji2);
+7) wybrana forma
+realizacji prawa do
+rekompensaty, zgodnie z
+art. 13 ust. 1 ustawy
+
+Poz. 1602
+
+c) opłat z tytułu użytkowania wieczystego nieruchomości gruntowych stanowiących własność Skarbu Państwa i ceny sprzedaży położonych
+na nich budynków oraz innych urządzeń lub lokali, albo
+d) opłaty za przekształcenie prawa użytkowania wieczystego w prawo własności nieruchomości stanowiących własność Skarbu Państwa, o
+którym mowa w przepisach odrębnych, albo
+3) świadczenie pieniężne, o którym mowa w art. 13 ust. 1 pkt 2 ustawy;
+4) wysokość świadczenia pieniężnego
+Stan realizacji prawa do rekompensaty
+Stan realizacji prawa do rekompensaty
+Stan realizacji prawa do rekompensaty od dnia 7 października 2005 r.
+przed dniem 7 października 2005 r.3)
+1) data realizacji prawa do rekompensaty,
+1) data realizacji prawa do rekompensaty, imię, nazwisko notariusza, jego siedziba oraz
+imię, nazwisko notariusza, jego siedziba oraz oznaczenie aktu notarialnego;
+oznaczenie aktu notarialnego;
+2) czynność prawna będąca podstawą do realizacji prawa do rekompensaty4);
+2) czynność prawna będąca podstawą do 3) oznaczenie nieruchomości nabytej w ramach realizacji prawa do rekompensaty5);
+realizacji prawa do rekompensaty4);
+4) rodzaj nabytego prawa (własność, użytkowanie wieczyste);
+3) oznaczenie nieruchomości nabytej w 5) cena nieruchomości nabytej w ramach realizacji prawa do rekompensaty6);
+ramach realizacji prawa do rekompensaty5); 6) nazwa organu (podmiotu) zbywającego nieruchomość;
+4) rodzaj nabytego prawa (własność, 7) powierzchnia nieruchomości nabytej w ramach realizacji prawa do rekompensaty;
+użytkowanie wieczyste);
+8) rodzaj nieruchomości nabytej w ramach realizacji prawa do rekompensaty (gruntowa,
+5) cena nieruchomości nabytej w ramach budynkowa, lokalowa);
+realizacji prawa do rekompensaty6);
+9) wysokość wypłaconego świadczenia pieniężnego oraz wysokość waloryzacji
+6) nazwa organu (podmiotu) zbywającego
+nieruchomość;
+7) powierzchnia nieruchomości nabytej w
+ramach realizacji prawa do rekompensaty;
+
+Dziennik Ustaw
+Poz. 1602
+
+8) rodzaj nieruchomości nabytej w ramach
+realizacji prawa do rekompensaty (gruntowa,
+budynkowa, lokalowa)
+Dane dotyczące każdej osoby uprawnionej, na rzecz której Bank Gospodarstwa Krajowego dokonuje wypłaty świadczenia
+pieniężnego, o którym mowa w art. 13 ust. 1 pkt 2 ustawy
+1) wartość pozostawionych nieruchomości przypadająca na osobę uprawnioną;
+2) numer pozycji rejestrowej w rejestrze wojewódzkim;
+3) imię i nazwisko;
+4) numer PESEL albo numer paszportu, dowodu osobistego lub innego dokumentu potwierdzającego tożsamość – w przypadku gdy numer
+PESEL nie został nadany;
+5) adres zamieszkania i adres do korespondencji2);
+6) forma realizacji świadczenia pieniężnego: przelew albo wypłata gotówki;
+7) numer rachunku bankowego osoby uprawnionej7);
+8) nazwa organu, który wydał decyzję (zaświadczenie);
+9) data wydania decyzji (zaświadczenia);
+10) numer lub sygnatura decyzji (zaświadczenia);
+11) rodzaj dokumentu (decyzja lub zaświadczenie);
+12) wysokość świadczenia pieniężnego;
+13) powierzchnia pozostawionej nieruchomości na uprawnionego w metrach kwadratowych, w tym:
+a) nieruchomości gruntowe niezabudowane,
+b) nieruchomości gruntowe zabudowane,
+c) nieruchomości budynkowe,
+d) nieruchomości lokalowe;
+14) statystyczny kod porównywalnego województwa znajdującego się na obecnym terytorium Rzeczypospolitej Polskiej przypisany
+nieruchomości
+
+Dziennik Ustaw
+Poz. 1602
+
+Od 1 do nieskończoności / identyfikator jednostki podziału terytorialnego kraju, o którym mowa w rozporządzeniu Rady Ministrów z dnia
+15 grudnia 1998 r. w sprawie szczegółowych zasad prowadzenia, stosowania i udostępniania krajowego rejestru urzędowego podziału
+terytorialnego kraju oraz związanych z tym obowiązków organów administracji rządowej i jednostek samorządu terytorialnego (Dz. U. poz. 1031,
+z późn. zm.).
+Adres zamieszkania jest rozumiany jako adres zameldowania w celu identyfikacji tożsamości osoby uprawnionej z tożsamością osoby
+zgłaszającej się po odbiór świadczenia pieniężnego w Banku Gospodarstwa Krajowego. Wskazanie adresu do korespondencji jest dobrowolne,
+jednak w razie braku wskazania przyjmuje się, że korespondencja w sprawie odbioru świadczenia pieniężnego będzie kierowana na adres
+zameldowania.
+Wypełnia się w stosunku do osób wymienionych w kolumnie 2 lub 3.
+Pojęcie obejmuje wszystkie formy uprawnień zabużańskich.
+Położenie nieruchomości, adres nieruchomości, numer księgi wieczystej, rodzaj nieruchomości lub oznaczenie geodezyjne nieruchomości.
+Z podziałem na wartość pozostawionych nieruchomości i waloryzację.
+W przypadku wyboru świadczenia pieniężnego wypłacanego w formie przelewu.
+
+Dziennik Ustaw
+Poz. 1602
+
+Numer pozycji
+rejestrowej1)
+
+WZÓR
+
+Dane dotyczące właściciela lub
+Dane dotyczące spadkobierców właściciela lub współwłaścicieli
+współwłaścicieli pozostawionych
+pozostawionych nieruchomości
+nieruchomości
+1) imię i nazwisko;
+1) imię i nazwisko;
+2) imię ojca;
+2) imię ojca;
+3) numer PESEL albo numer paszportu,
+3) numer PESEL albo numer paszportu, dowodu osobistego lub
+dowodu osobistego lub innego dokumentu
+innego dokumentu potwierdzającego tożsamość – w przypadku
+potwierdzającego tożsamość w przypadku, gdy gdy numer PESEL nie został nadany;
+numer PESEL nie został nadany;
+4) adres zamieszkania i adres do korespondencji2);
+4) adres zamieszkania, w tym:
+5) prawomocne postanowienie o stwierdzeniu nabycia spadku albo
+a) adres zamieszkania w dniu 1 września
+zarejestrowany akt poświadczenia dziedziczenia albo europejskie
+1939 r.,
+poświadczenie spadkowe – data jego wydania lub sporządzenia,
+b) pierwszy adres zamieszkania po przybyciu numer lub sygnatura akt, wskazanie podmiotu wydającego
+na obecne terytorium Rzeczypospolitej Polskiej, dokument oraz określenie udziału w spadku;
+c) adres zamieszkania i adres do
+6) data złożenia oświadczenia, imię i nazwisko osoby wskazanej w
+korespondencji2);
+przypadku wskazania przez pozostałych spadkobierców osoby
+5) data złożenia oświadczenia, imię i nazwisko uprawnionej do rekompensaty, organ, przed którym złożono
+osoby wskazanej w przypadku wskazania przez oświadczenie, udziały we wskazaniu
+pozostałych współwłaścicieli osoby
+uprawnionej do rekompensaty, organ, przed
+którym złożono oświadczenie, udziały we
+wskazaniu
+
+WZÓR
+REJESTR CENTRALNY
+
+Załącznik nr 2
+
+Załącznik nr 2
+
+Dziennik Ustaw
+Poz. 1602
+
+Miejsce położenia
+Rodzaj i powierzchnia
+Wartość pozostawionych
+pozostawionych
+pozostawionych
+nieruchomości potwierdzona
+nieruchomości
+nieruchomości
+decyzją lub zaświadczeniem
+1) obecna nazwa
+1) wartość pozostawionych
+a) nieruchomości gruntowe
+państwa, na obszarze
+nieruchomości;
+niezabudowane,
+którego są położone
+2) nazwa województwa lub miasta
+b) nieruchomości gruntowe
+pozostawione
+przyjętego przez rzeczoznawcę
+zabudowane,
+nieruchomości;
+majątkowego za porównywalne
+c) nieruchomości budynkowe,
+2) nazwa województwa d) nieruchomości lokalowe
+przy ustaleniu wartości rynkowej
+Rzeczypospolitej
+Powierzchnia
+nieruchomości nieruchomości pozostawionych
+Polskiej, obowiązująca wyrażona
+metrach
+w dniu 1 września
+kwadratowych
+każdego
+1939 r., na obszarze
+rodzaju nieruchomości
+którego położona była
+pozostawiona
+nieruchomość;
+3) nazwa miejscowości,
+obowiązująca w dniu
+1 września 1939 r., w
+której położona była
+pozostawiona
+nieruchomość
+1) rodzaj nieruchomości;
+2) pierwsze imię;
+3) drugie imię;
+4) nazwisko;
+5) numer PESEL;
+6) wielkość nieruchomości na uprawnionego
+w metrach kwadratowych
+
+Osoby uprawnione z decyzji, które
+zamierzają skorzystać z prawa do
+rekompensaty
+
+Dziennik Ustaw
+– 10 –
+Poz. 1602
+
+I instancja
+
+II instancja
+
+postępowanie przed sądami
+administracyjnymi
+
+Informacje o postępowaniu administracyjnym i przed sądami
+administracyjnymi3)
+
+Dziennik Ustaw
+
+1) nazwa organu, który 1) rodzaj
+Oświadczenie co 1) decyzja lub
+1) odwołanie lub 1) skarga do sądu administracyjnego:
+wydał decyzję
+dokumentu; najmniej dwóch postanowienie, o zażalenie:
+a) data wydania wyroku,
+którym mowa w a) data wydania b) sygnatura akt,
+(zaświadczenie);
+2) oznaczenie świadków, o
+2) data wydania decyzji dokumentu; którym mowa w art. 7 ust. 1 i 2
+decyzji lub
+c) rozstrzygnięcie;
+art.
+ust.
+ustawy:
+(zaświadczenia);
+postanowienia,
+3) data
+2) skarga kasacyjna do Naczelnego Sądu
+ustawy
+(liczba
+data
+wydania
+3) numer lub sygnatura wydania
+b) oznaczenie
+Administracyjnego:
+świadków,
+decyzji
+decyzji (zaświadczenia); dokumentu;
+decyzji lub
+a) data wydania wyroku,
+data/daty
+złożenia
+postanowienia,
+postanowienia,
+4) data, w której decyzja 4) nazwa
+b) sygnatura akt,
+b) oznaczenie
+stała się ostateczna;
+organu, który oświadczenia,
+c) rozstrzygnięcie; c) rozstrzygnięcie
+nazwa organu)
+decyzji lub
+wydał
+5) rodzaj dokumentu
+2) wznowienie
+postanowienia,
+dokument
+postępowania:
+(decyzja lub
+c) rozstrzygnięcie a) data wydania
+zaświadczenie);
+w decyzji lub
+decyzji,
+6) dane osoby/osób
+postanowieniu;
+uprawnionej(-nych):
+b) oznaczenie
+wznowienie
+decyzji,
+a) imię i nazwisko,
+postępowania:
+b) imię ojca,
+c) rozstrzygnięcie;
+
+Decyzje
+Dowody będące podstawą
+(zaświadczenia)
+potwierdzenia prawa do
+potwierdzające prawo
+rekompensaty
+do rekompensaty,
+wydane na podstawie
+odrębnych przepisów,
+oraz decyzje, o których dokumenty dowody z zeznań
+urzędowe
+świadków
+mowa w art. 5 ust. 3
+ustawy
+
+– 11 –
+Poz. 1602
+
+a) data wydania 3) stwierdzenie
+decyzji,
+nieważności
+decyzji:
+b) oznaczenie
+decyzji,
+a) data wydania
+c) rozstrzygnięcie; decyzji,
+b) oznaczenie
+3) stwierdzenie
+decyzji,
+nieważności
+decyzji:
+c) rozstrzygnięcie
+a) data wydania
+decyzji,
+b) oznaczenie
+decyzji,
+c) rozstrzygnięcie
+
+Dziennik Ustaw
+
+Rodzaj i wielkość uprawnień przypadających na każdą osobę uprawnioną
+1) dane osoby/osób uprawnionej(-nych):
+a) imię i nazwisko,
+b) imię ojca,
+c) numer PESEL albo numer paszportu, dowodu osobistego lub innego dokumentu potwierdzającego tożsamość – w przypadku gdy numer
+PESEL nie został nadany,
+d) adres zamieszkania i adres do korespondencji2);
+2) zaliczenie wartości nieruchomości pozostawionych poza obecnymi granicami Rzeczypospolitej Polskiej na poczet:
+a) ceny sprzedaży nieruchomości stanowiących własność Skarbu Państwa albo
+
+c) numer PESEL albo
+numer paszportu,
+dowodu osobistego lub
+innego dokumentu
+potwierdzającego
+tożsamość – w
+przypadku gdy numer
+PESEL nie został
+nadany,
+d) adres zamieszkania i
+adres do
+korespondencji2);
+7) wybrana forma
+realizacji prawa do
+rekompensaty, zgodnie z
+art. 13 ust. 1 ustawy
+
+– 12 –
+Poz. 1602
+
+b) ceny sprzedaży prawa użytkowania wieczystego przysługującego Skarbowi Państwa, albo
+c) opłat z tytułu użytkowania wieczystego nieruchomości gruntowych stanowiących własność Skarbu Państwa i ceny sprzedaży położonych
+na nich budynków oraz innych urządzeń lub lokali, albo
+d) opłaty za przekształcenie prawa użytkowania wieczystego w prawo własności nieruchomości stanowiących własność Skarbu Państwa, o
+którym mowa w przepisach odrębnych, albo
+3) świadczenie pieniężne, o którym mowa w art. 13 ust. 1 pkt 2 ustawy;
+4) wysokość świadczenia pieniężnego
+Stan realizacji prawa do rekompensaty
+Stan realizacji prawa do rekompensaty przed dniem
+Stan realizacji prawa do rekompensaty od dnia 7 października 2005 r.
+7 października 2005 r.3)
+1) data realizacji prawa do rekompensaty, imię, nazwisko notariusza, jego
+1) data realizacji prawa do rekompensaty, imię, nazwisko
+notariusza, jego siedziba oraz oznaczenie aktu notarialnego; siedziba oraz oznaczenie aktu notarialnego;
+2) czynność prawna będąca podstawą do realizacji prawa do 2) czynność prawna będąca podstawą do realizacji prawa do rekompensaty4);
+rekompensaty4);
+3) oznaczenie nieruchomości nabytej w ramach realizacji prawa do
+3) oznaczenie nieruchomości nabytej w ramach realizacji prawa rekompensaty5);
+do rekompensaty5);
+4) rodzaj nabytego prawa (własność, użytkowanie wieczyste);
+4) rodzaj nabytego prawa (własność, użytkowanie wieczyste); 5) cena nieruchomości nabytej w ramach realizacji prawa do rekompensaty6);
+5) cena nieruchomości nabytej w ramach realizacji prawa do 6) nazwa organu (podmiotu) zbywającego nieruchomość;
+rekompensaty6);
+7) powierzchnia nieruchomości nabytej w ramach realizacji prawa do
+6) nazwa organu (podmiotu) zbywającego nieruchomość;
+rekompensaty;
+7) powierzchnia nieruchomości nabytej w ramach realizacji 8) rodzaj nieruchomości nabytej w ramach realizacji prawa do rekompensaty
+prawa do rekompensaty;
+(gruntowa, budynkowa, lokalowa);
+8) rodzaj nieruchomości nabytej w ramach realizacji prawa do 9) wysokość wypłaconego świadczenia pieniężnego oraz wysokość
+rekompensaty (gruntowa, budynkowa, lokalowa)
+waloryzacji
+
+Dziennik Ustaw
+– 13 –
+Poz. 1602
+
+Dane dotyczące każdej osoby uprawnionej, na rzecz której Bank Gospodarstwa Krajowego dokonuje wypłaty świadczenia
+pieniężnego, o którym mowa w art. 13 ust. 1 pkt 2 ustawy
+1) wartość pozostawionych nieruchomości przypadająca na osobę uprawnioną;
+2) numer pozycji rejestrowej w rejestrze centralnym / numer pozycji rejestrowej w rejestrze wojewódzkim;
+3) imię i nazwisko;
+4) numer PESEL albo numer paszportu, dowodu osobistego lub innego dokumentu potwierdzającego tożsamość – w przypadku gdy numer
+PESEL nie został nadany;
+5) adres zamieszkania i adres do korespondencji2);
+6) forma realizacji świadczenia pieniężnego: przelew albo wypłata gotówki;
+7) numer rachunku bankowego osoby uprawnionej7);
+8) nazwa organu, który wydał decyzję (zaświadczenie);
+9) data wydania decyzji (zaświadczenia);
+10) numer lub sygnatura decyzji (zaświadczenia);
+11) rodzaj dokumentu (decyzja lub zaświadczenie);
+12) wysokość świadczenia pieniężnego;
+13) powierzchnia pozostawionej nieruchomości na uprawnionego w metrach kwadratowych, w tym:
+a) nieruchomości gruntowe niezabudowane,
+b) nieruchomości gruntowe zabudowane,
+c) nieruchomości budynkowe,
+d) nieruchomości lokalowe;
+14) statystyczny kod porównywalnego województwa znajdującego się na obecnym terytorium Rzeczypospolitej Polskiej przypisany
+nieruchomości
+
+Dziennik Ustaw
+– 14 –
+Poz. 1602
+
+Od 1 do nieskończoności / identyfikator jednostki podziału terytorialnego kraju, o którym mowa w rozporządzeniu Rady Ministrów z dnia
+15 grudnia 1998 r. w sprawie szczegółowych zasad prowadzenia, stosowania i udostępniania krajowego rejestru urzędowego podziału
+terytorialnego kraju oraz związanych z tym obowiązków organów administracji rządowej i jednostek samorządu terytorialnego (Dz. U. poz. 1031,
+z późn. zm.).
+Adres zamieszkania jest rozumiany jako adres zameldowania w celu identyfikacji tożsamości osoby uprawnionej z tożsamością osoby
+zgłaszającej się po odbiór świadczenia pieniężnego w Banku Gospodarstwa Krajowego. Wskazanie adresu do korespondencji jest dobrowolne,
+jednak w razie braku wskazania przyjmuje się, że korespondencja w sprawie odbioru świadczenia pieniężnego będzie kierowana na adres
+zameldowania.
+Wypełnia się w stosunku do osób wymienionych w kolumnie 2 lub 3.
+Pojęcie obejmuje wszystkie formy uprawnień zabużańskich.
+Położenie nieruchomości, adres nieruchomości, numer księgi wieczystej, rodzaj nieruchomości lub oznaczenie geodezyjne nieruchomości.
+Z podziałem na wartość pozostawionych nieruchomości i waloryzację.
+W przypadku wyboru świadczenia pieniężnego wypłacanego w formie przelewu.
+
+Dziennik Ustaw
+– 15 –
+Poz. 1602

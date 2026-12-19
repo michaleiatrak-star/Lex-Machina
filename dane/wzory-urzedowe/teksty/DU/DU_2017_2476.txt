@@ -1,0 +1,427 @@
+ŹRÓDŁO: Dz.U. 2017 poz. 2476 (ELI DU/2017/2476) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2017/2476/text.pdf
+SHA-256 PDF: fe9afbc3a7c06d1910fed327a4730ecb448d5feb7fe30aaea65916fa299b8329
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2017/2476; wzory_urzedowe.py sprawdz --online)
+
+Krzysztof Madej
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 29 grudnia 2017 r.
+Poz. 2476
+ROZPORZĄDZENIE
+MINISTRA ZDROWIA 1)
+z dnia 22 grudnia 2017 r.
+w sprawie wzoru programu polityki zdrowotnej, wzoru raportu końcowego z realizacji programu polityki
+zdrowotnej oraz sposobu sporządzenia projektu programu polityki zdrowotnej i raportu końcowego
+z realizacji programu polityki zdrowotnej
+Na podstawie art. 48a ust. 16 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze
+środków publicznych (Dz. U. z 2017 r. poz. 1938, 2110, 2217, 2361 i 2434) zarządza się, co następuje:
+§ 1. 1. Wzór programu polityki zdrowotnej wraz z opisem sposobu sporządzenia projektu programu polityki zdrowotnej
+określa załącznik nr 1 do rozporządzenia.
+2. Wzór raportu końcowego z realizacji programu polityki zdrowotnej wraz z opisem sposobu jego sporządzenia określa
+załącznik nr 2 do rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia.
+Minister Zdrowia: K. Radziwiłł
+
+Minister Zdrowia kieruje działem administracji rządowej – zdrowie, na podstawie § 1 ust. 2 rozporządzenia Prezesa Rady Ministrów
+z dnia 13 grudnia 2017 r. w sprawie szczegółowego zakresu działania Ministra Zdrowia (Dz. U. poz. 2328).
+
+Dziennik Ustaw
+
+Załączniki do rozporządzenia Poz. 2476
+Ministra Zdrowia z dnia 22
+rozporządzenia
+grudniaZałączniki
+2017 r.do(poz.
+….) Ministra Zdrowia
+z dnia 22 grudnia 2017 r. (poz. 2476)
+
+Załącznik
+nr 1 nr 1
+Załącznik
+Wzór
+WZÓR
+PROGRAM POLITYKI ZDROWOTNEJ
+STRONA TYTUŁOWA
+
+AKCEPTUJĘ
+……………………..
+data, oznaczenie1) oraz podpis osoby
+zatwierdzającej program polityki
+zdrowotnej do realizacji oraz wskazanie
+podstawy akceptacji, jeżeli dotyczy
+
+[Oznaczenie2) lub logotyp podmiotu opracowującego program polityki zdrowotnej]
+
+[Nazwa programu polityki zdrowotnej]3)
+[okres realizacji programu polityki zdrowotnej]
+
+[podstawa prawna opracowania programu polityki zdrowotnej]4)
+
+[Miejscowość, rok opracowania programu polityki zdrowotnej]
+
+Oznaczenie obejmuje imię i nazwisko oraz stanowisko służbowe.
+
+Należy podać nazwę podmiotu, na obszarze działania którego będzie realizowany program polityki zdrowotnej, a w przypadku
+
+programów polityki zdrowotnej ministra wskazanie organu wraz z danymi kontaktowymi (adres podmiotu, numer telefonu, numer faksu
+oraz adres skrzynki elektronicznej).
+
+Tytuł korespondujący z treścią programu polityki zdrowotnej dopasowany do zdefiniowanych celów oraz działań zaplanowanych
+
+w ramach programu polityki zdrowotnej.
+
+Należy wskazać przepisy ustawy, na podstawie których został opracowany projekt programu polityki zdrowotnej (art. 48 ust. 1 ustawy z
+
+dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (Dz. U. z 2017 r. poz. 1938, 2110, 2217,
+2361 i 2434) lub rekomendację, o której mowa w art. 48aa ust. 5 lub 6 tej ustawy, z podaniem numeru i nazwy rekomendacji.
+
+Dziennik Ustaw
+
+Poz. 2476
+
+KOLEJNE STRONY PROGRAMU POLITYKI ZDROWOTNEJ
+[Nagłówek strony]5)
+I. Opis choroby lub problemu zdrowotnego i uzasadnienie wprowadzenia programu
+polityki zdrowotnej
+I.1. Opis problemu zdrowotnego
+I.2. Dane epidemiologiczne
+I.3. Opis obecnego postępowania
+
+II. Cele programu polityki zdrowotnej i mierniki efektywności jego realizacji
+II.1. Cel główny
+II.2. Cele szczegółowe
+II.3. Mierniki efektywności realizacji programu polityki zdrowotnej
+
+III. Charakterystyka populacji docelowej oraz charakterystyka interwencji, jakie są
+planowane w ramach programu polityki zdrowotnej
+III.1. Populacja docelowa
+III.2. Kryteria kwalifikacji do udziału w programie polityki zdrowotnej oraz kryteria wyłączenia z
+programu polityki zdrowotnej
+III.3. Planowane interwencje
+III.4. Sposób udzielania świadczeń zdrowotnych w ramach programu polityki zdrowotnej
+III.5. Sposób zakończenia udziału w programie polityki zdrowotnej
+
+IV. Organizacja programu polityki zdrowotnej
+IV.1. Etapy programu polityki zdrowotnej i działania podejmowane w ramach etapów
+IV.2. Warunki realizacji programu polityki zdrowotnej dotyczące personelu, wyposażenia i
+warunków lokalowych
+
+V. Sposób monitorowania i ewaluacji programu polityki zdrowotnej
+V.1. Monitorowanie
+V.2. Ewaluacja
+
+VI. Budżet programu polityki zdrowotnej
+
+W nagłówku każdej strony należy umieścić nazwę programu polityki zdrowotnej wraz z okresem jego realizacji.
+
+Dziennik Ustaw
+
+Poz. 2476
+
+VI.1. Koszty jednostkowe
+VI.2. Koszty całkowite
+VI.3. Źródła finansowania
+
+VII. Bibliografia
+[stopka strony]6)
+
+Sposób sporządzenia programu polityki zdrowotnej:
+I. Opis choroby lub problemu zdrowotnego i uzasadnienie wprowadzenia programu
+polityki zdrowotnej
+1. Należy: zdefiniować problem zdrowotny, w sposób krótki i zwięzły opisać poszczególne
+jednostki chorobowe, których dotyczyć będzie program polityki zdrowotnej, opisać sytuację
+lokalną oraz uzasadnić podjęcie działań we wskazanym problemie zdrowotnym.
+2. Dane epidemiologiczne wskazane w programie polityki zdrowotnej powinny być możliwie
+jak najbardziej aktualne i opierać się przede wszystkim na dostępnych danych
+(ogólnokrajowych danych epidemiologicznych, danych wojewódzkich, powiatowych lub
+gminnych, w zależności od działań przewidzianych w ramach realizacji programu polityki
+zdrowotnej). Dane epidemiologiczne powinny uzasadniać realizację programu polityki
+zdrowotnej.
+3. Należy wskazać na podstawie obowiązujących aktów prawnych oraz wytycznych lub
+rekomendacji klinicznych, np. lekarskich towarzystw naukowych, w jaki sposób są
+prowadzone działania w obrębie zdefiniowanego problemu zdrowotnego w Rzeczypospolitej
+Polskiej.
+4. Jeżeli program oparto na rekomendacji Prezesa Agencji Oceny Technologii Medycznych i
+Taryfikacji w sprawie zalecanych technologii medycznych, działań przeprowadzanych w
+ramach programów polityki zdrowotnej oraz warunków realizacji tych programów
+dotyczących danej choroby lub danego problemu zdrowotnego (z odniesieniem do numeru i
+daty rekomendacji) należy uzasadnić jej wybór i zastosowanie w danym programie polityki
+zdrowotnej.
+II. Cele programu polityki zdrowotnej i mierniki efektywności jego realizacji
+
+1. Należy określić jeden najważniejszy cel, do którego należy dążyć podczas trwania programu
+polityki zdrowotnej. Cel należy sformułować tak, aby był to oczekiwany i docelowy stan po
+realizacji programu polityki zdrowotnej. Cel główny powinien być mierzalny i możliwy do
+
+W stopce każdej strony należy podać numer strony/ liczbę stron.
+
+Dziennik Ustaw
+
+Poz. 2476
+
+osiągnięcia w okresie realizacji programu polityki zdrowotnej.
+2. Należy wskazać cele szczegółowe, które mogą odnosić się do skutków zastosowania danych
+interwencji w określonej populacji. Cele szczegółowe mają stanowić uzupełnienie celu
+głównego. Cele szczegółowe powinny być mierzalne i możliwe do osiągnięcia w okresie
+realizacji programu polityki zdrowotnej. Osiągnięcie celów szczegółowych jest elementem
+warunkującym osiągnięcie celu głównego.
+3. Należy określić mierniki, które umożliwiają obiektywną i precyzyjną ocenę stopnia realizacji
+celów programu polityki zdrowotnej. Mierniki powinny być istotnym odzwierciedleniem
+zdarzeń lub faktów występujących w danym programie polityki zdrowotnej oraz powinny być
+wyrażone w odpowiednich jednostkach miary. Mierniki muszą dotyczyć rezultatów, nie zaś
+podjętych działań. Wartości mierników powinny być określane według stanu przed realizacją
+programu polityki zdrowotnej i po jego realizacji.
+III. Charakterystyka populacji docelowej oraz interwencji
+
+1. Należy określić wielkość populacji docelowej w danym rejonie (np. województwo, powiat,
+gmina) oraz wskazać liczebność populacji, która zostanie włączona do programu polityki
+zdrowotnej przy zachowaniu równego dostępu do działań oferowanych w ramach programu
+polityki zdrowotnej dla wszystkich uczestników.
+2. Kwalifikacja do udziału w programie polityki zdrowotnej musi opierać się o jasne
+i przejrzyste dla wszystkich (ustalone przed wdrożeniem programu polityki zdrowotnej)
+kryteria kwalifikacji. Kryteria kwalifikacji powinny stanowić opis poszczególnych cech
+charakterystycznych dla danej populacji. Należy także określić kryteria wyłączenia
+z programu polityki zdrowotnej (np. przeciwwskazania lekarskie do wykonania szczepienia
+lub wiek poniżej albo powyżej określonego pułapu). Należy określić, w jaki sposób
+zaplanowano informowanie o programie polityki zdrowotnej. Należy wskazać możliwie
+wszystkie sposoby i formy dotarcia do potencjalnych uczestników programu polityki
+zdrowotnej.
+3. Należy wskazać wszystkie interwencje (działania), jakie będą realizowane w ramach
+programu polityki zdrowotnej, w tym zarówno świadczenia zdrowotne (diagnostyczne i
+terapeutyczne), jak i działania edukacyjne. Program polityki zdrowotnej może obejmować
+jedną lub więcej interwencji, które mogą wzajemnie się uzupełniać i łączyć lub też być
+niezależne. Należy przedstawić jasny i szczegółowy opis poszczególnych interwencji oraz
+wskazać czy i w jakim zakresie planowane interwencje mieszczą się w katalogu świadczeń
+gwarantowanych. Interwencje muszą być działaniami o udowodnionej skuteczności
+i bezpieczeństwie lub wynikać z aktualnej wiedzy medycznej. Opis interwencji należy
+przygotować w oparciu o dowody naukowe lub rekomendacje, wytyczne, np. lekarskich
+
+Dziennik Ustaw
+
+Poz. 2476
+
+towarzystw naukowych. Piśmiennictwo powinno uzasadniać prowadzenie poszczególnych
+działań w określonej populacji. Należy wskazać, czy i w jaki sposób program polityki
+zdrowotnej jest spójny merytorycznie i organizacyjnie ze świadczeniami gwarantowanymi
+objętymi programami realizowanymi przez ministrów lub Narodowy Fundusz Zdrowia.
+4. Należy określić, na jakich warunkach przewidziane interwencje w ramach programu polityki
+zdrowotnej będą dostępne dla uczestników. Należy określić (jeżeli jest to możliwe) czas,
+miejsce oraz rodzaj udzielanych świadczeń w ramach programu polityki zdrowotnej. Należy
+dokładnie określić zakres udzielanych świadczeń opieki zdrowotnej. Jeżeli są to świadczenia
+cykliczne, to należy także określić ich częstotliwość oraz czas trwania. W przypadku
+zaplanowania kilku interwencji istotne jest wykazanie zależności między nimi. Należy
+również określić warunki przechodzenia uczestnika pomiędzy poszczególnymi etapami
+programu polityki zdrowotnej zawierającymi różne interwencje (np. określenie przedziałów
+referencyjnych badań, które warunkują przejście do kolejnego etapu).
+5. Należy wskazać sposób zakończenia udziału w programie polityki zdrowotnej. Zasadne jest,
+aby zakończenie udziału w programie polityki zdrowotnej wiązało się z przekazaniem
+uczestnikom zaleceń dalszego postępowania. Powinna być zachowana ciągłość prowadzenia
+diagnostyki wykrytych zmian lub podjęcie dalszego leczenia wykrytych schorzeń w ramach
+programu polityki zdrowotnej lub koordynacja działań już poza programem.
+IV. Organizacja programu polityki zdrowotnej
+
+1. Należy określić poszczególne części składowe programu polityki zdrowotnej począwszy, np.
+od opisu sposobu wykonania programu polityki zdrowotnej, przez wybór realizatora
+programu polityki zdrowotnej, prowadzenie akcji promocyjno-informacyjnej, a kończąc na
+działaniach ewaluacyjnych; należy przedstawić podział na etapy programu polityki
+zdrowotnej, np. etap akcji edukacyjnej, lub etapy prowadzenia badania z określeniem
+czynności, jakie będą wykonywane w poszczególnych etapach i kogo będą dotyczyć, np. w
+formie harmonogramu.
+2. Należy określić jakie kompetencje powinien posiadać realizator programu polityki zdrowotnej
+oraz, o ile to możliwe, wymagania w zakresie zasobów kadrowych, zapewniające prawidłową
+realizację programu polityki zdrowotnej. Należy określić warunki realizacji programu polityki
+zdrowotnej dotyczące personelu, wyposażenia i warunków lokalowych wraz z określeniem, o
+ile to możliwe, wymagań w zakresie zasobów rzeczowych, zapewniających prawidłową
+realizację programu polityki zdrowotnej. Należy opisać doświadczenie w przeprowadzaniu
+działań o podobnym charakterze. Personel realizujący działania w ramach programu polityki
+zdrowotnej powinien być odpowiednio przeszkolony w celu zapewnienia wysokiej jakości
+interwencji (działań) planowanych w ramach programu polityki zdrowotnej.
+
+Dziennik Ustaw
+
+Poz. 2476
+
+V. Sposób monitorowania i ewaluacji programu polityki zdrowotnej
+
+1. Monitorowanie programu polityki zdrowotnej należy zakończyć wraz z końcem realizacji
+programu polityki zdrowotnej. Monitorowanie powinno być prowadzone na bieżąco, np.
+przez tworzenie raportów okresowych. Monitorowanie powinno się składać z oceny
+zgłaszalności do programu polityki zdrowotnej, w tym, np. określenia: liczby (odsetka)
+uczestników programu polityki zdrowotnej, liczby osób, które nie zostały objęte programem
+polityki zdrowotnej z powodów zdrowotnych lub z innych powodów, oceny jakości
+świadczeń zdrowotnych w programie polityki zdrowotnej. Jest wskazane przygotowanie
+ankiety satysfakcji z udziału w programie polityki zdrowotnej Ocena jakości może być
+przeprowadzana np. przez zewnętrznego eksperta w danej dziedzinie.
+2. Ewaluację należy rozpocząć po zakończeniu realizacji programu polityki zdrowotnej.
+Ewaluacja opiera się na porównaniu stanu sprzed wprowadzenia działań w ramach programu
+polityki zdrowotnej i stanu po jego zakończeniu, z wykorzystaniem co najmniej
+zdefiniowanych wcześniej mierników efektywności odpowiadających celom programu
+polityki zdrowotnej.
+VI. Budżet programu polityki zdrowotnej
+
+1. Należy określić szacowane koszty jednostkowe w przeliczeniu na pojedynczego uczestnika
+programu polityki zdrowotnej, w przypadku gdy każdemu oferowany będzie dokładnie ten
+sam zakres interwencji (usług, świadczeń zdrowotnych). W złożonych programach polityki
+zdrowotnej zakładających wieloetapowość interwencji, należy podzielić koszty na
+poszczególne usługi i świadczenia zdrowotne oferowane w ramach programu polityki
+zdrowotnej.
+2. Należy wskazać całkowity koszt programu polityki zdrowotnej do poniesienia w związku
+z jego realizacją. Planowane nakłady należy przedstawić w układzie tabelarycznym.
+W przypadku programów polityki zdrowotnej wieloletnich, należy wskazać łączny koszt
+realizacji programu polityki zdrowotnej za cały okres jego realizacji oraz w podziale na
+poszczególne lata (uwzględniając tym samym podział kosztów na poszczególne lata realizacji
+programu polityki zdrowotnej, z uwzględnieniem wydatków bieżących i majątkowych (jeżeli
+dotyczy)), w zależności od źródła finansowania. Budżet programu polityki zdrowotnej
+powinien uwzględniać wszystkie koszty poszczególnych składowych (tj. m. in. koszty
+interwencji, wynagrodzeń, wynajmu pomieszczeń, działań edukacyjnych, promocji i
+informacji).
+3. Należy wymienić wszystkie źródła finansowania programu polityki zdrowotnej. Należy
+wskazać organ lub jednostkę, która będzie finansować program polityki zdrowotnej.
+W przypadku gdy finansowanie realizacji programu polityki zdrowotnej opierać się będzie o
+
+Dziennik Ustaw
+
+Poz. 2476
+
+kilka źródeł finansowania, należy określić, jaki udział będzie mieć finansowanie pochodzące z
+innego źródła niż budżet podmiotu, który opracował ten program.
+VII. Bibliografia
+1. Należy wymienić publikacje, które posłużyły do przygotowania programu polityki
+zdrowotnej, w szczególności zawierające dane epidemiologiczne podawane w programie
+polityki zdrowotnej i uzasadniające wybór problemu zdrowotnego.
+
+Dziennik Ustaw
+
+– 9 –– 9 –
+
+Poz. 2476
+
+Załącznik nr
+Załącznik
+nr 2
+WZÓR
+Wzór
+
+RAPORT KOŃCOWY
+Z REALIZACJI PROGRAMU POLITYKI ZDROWOTNEJ
+
+Data wpływu :……………………………………….
+Sygn. akt: ……………………………………..
+wypełnia Agencja Oceny Technologii Medycznych
+i Taryfikacji
+
+………………………………………………….
+oznaczenie podmiotu składającego raport końcowy z realizacji
+programu polityki zdrowotnej
+
+Raport końcowy
+z realizacji programu polityki zdrowotnej
+
+Nazwa programu polityki zdrowotnej:
+
+Przewidziany w programie polityki zdrowotnej okres jego realizacji:
+
+Faktyczny okres realizacji programu polityki zdrowotnej:
+
+Opis sposobu osiągnięcia celów programu polityki zdrowotnej:1)
+Charakterystyka interwencji realizowanych w ramach programu polityki zdrowotnej:2)
+Wyniki monitorowania i ewaluacji programu polityki zdrowotnej:3)
+
+Należy opisać, czy założony cel główny oraz cele szczegółowe zostały osiągnięte oraz w jakim stopniu nastąpiła realizacja
+
+poszczególnych celów ze wskazaniem przyczyn, dla których niemożliwa była ewentualna pełna realizacja. Opis stopnia realizacji celów
+powinien uwzględniać informacje na temat wartości mierników efektywności realizacji programu polityki zdrowotnej.
+
+Należy wymienić wszystkie wdrożone interwencje w danej populacji docelowej programu polityki zdrowotnej.
+
+W zakresie monitorowania, w przypadku programów polityki zdrowotnej, których realizację rozpoczęto w dniu 30 listopada 2017 r. lub
+
+po tym dniu, należy wskazać liczbę osób zakwalifikowanych do udziału w programie polityki zdrowotnej, a także liczbę osób, które nie
+zostały objęte działaniami programu polityki zdrowotnej z przyczyn zdrowotnych lub z innych powodów (ze wskazaniem tych powodów),
+liczbę osób, które z własnej woli zrezygnowały w trakcie realizacji programu polityki zdrowotnej. W przypadku programów, których
+realizację rozpoczęto przed dniem 30 listopada 2017 r., dane wskazane w zdaniu poprzedzającym należy podać, o ile są dostępne. Należy
+opisać wyniki przeprowadzonej oceny jakości, w tym przedstawić zbiorcze wyniki, np. wyrażony w procentach stosunek opinii
+pozytywnych do wszystkich wypełnionych przez uczestników programu polityki zdrowotnej ankiet satysfakcji z udziału w programie
+polityki zdrowotnej. W przypadku programów polityki zdrowotnej, dla których okres realizacji został określony na czas dłuższy niż jeden
+rok, powinno się przedstawić wyniki monitorowania z podziałem na poszczególne lata realizacji.
+W zakresie ewaluacji należy ustosunkować się do efektów zdrowotnych uzyskanych i utrzymujących się po zakończeniu programu polityki
+zdrowotnej, m. in. na podstawie wcześniej określonych mierników efektywności odpowiadających celom programu polityki zdrowotnej.
+W zależności od charakteru programu polityki zdrowotnej należy przedstawić rezultaty możliwe do oceny w momencie składania raportu
+końcowego z realizacji programu polityki zdrowotnej (krótko- i długoterminowe).
+
+Dziennik Ustaw
+
+– 10 –
+
+Poz. 2476
+
+– 10 –
+
+Koszty realizacji programu polityki zrowotnej:4)
+Rok realizacji programu polityki zdrowotnej: ………………..
+Źródło finansowania5)
+Wydatki bieżące
+Cały okres realizacji programu polityki zdrowotnej
+Źródło finansowania5)
+Wydatki bieżące
+Koszty jednostkowe realizacji programu polityki zdrowotnej:6)
+Informacje o problemach, które wystąpiły w trakcie realizacji
+programu polityki zdrowotnej:5),7)
+Problem 1:
+Problem 2:
+Problem 3:
+
+………………………………………………...
+Miejscowość
+
+Wydatki majątkowe
+
+Wydatki majątkowe
+
+Opis podjętych działań modyfikujących:8)
+Działanie modyfikujące:
+Działanie modyfikujące:
+Działanie modyfikujące:
+
+…………………………………………
+Data sporządzenia raportu końcowego
+z realizacji programu polityki
+zdrowotnej
+
+………………………………………….
+oznaczenie i podpis osoby
+sporządzającej raport końcowy z
+realizacji programu polityki
+zdrowotnej9)
+
+………………………………………...
+Data akceptacji raportu końcowego z
+realizacji programu polityki zdrowotnej
+
+………………………………………..
+oznaczenie i podpis osoby
+akceptującej raport końcowy z realizacji
+programu polityki zdrowotnej9)
+
+W przypadku realizacji programu polityki zdrowotnej w raporcie końcowym z realizacji programu polityki zdrowotnej należy przedstawić
+
+informację dla każdego kalendarzowego roku realizacji programu polityki zdrowotnej.
+
+Odpowiednio rozszerzyć w przypadku większej liczby źródeł finansowania albo problemów.
+
+Należy przedstawić poniesione koszty jednostkowe w przeliczeniu na pojedynczego uczestnika programu polityki zdrowotnej, tam gdzie
+
+każdemu oferowany był dokładnie ten sam zakres interwencji. W programach złożonych, zakładających wieloetapowość interwencji, należy
+przedstawić koszty w rozbiciu na poszczególne świadczenia zdrowotne, które oferowane były w ramach programu polityki zdrowotnej.
+
+Należy opisać trudności, które zostały zweryfikowane w trakcie realizacji programu polityki zdrowotnej oraz sposoby, w jaki zostały
+
+rozwiązane. Należy opisać krytyczne aspekty, przez które planowane interwencje w ramach programu polityki zdrowotnej lub część tych
+interwencji nie mogły być zrealizowane.
+
+Wypełnić odpowiednio albo wpisać „nie podejmowano”.
+
+Oznaczenie powinno zawierać imię i nazwisko oraz stanowisko służbowe.

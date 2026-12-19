@@ -1,0 +1,1073 @@
+ŹRÓDŁO: Dz.U. 2019 poz. 2377 (ELI DU/2019/2377) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2019/2377/text.pdf
+SHA-256 PDF: 743140617ae21374068e4fa56bd0eff05096725cdb0774f1b7ecc01c70c84467
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2019/2377; wzory_urzedowe.py sprawdz --online)
+
+Marek Głuch
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 10 grudnia 2019 r.
+Poz. 2377
+ROZPORZĄDZENIE
+MINISTRA INFRASTRUKTURY 1)
+z dnia 5 grudnia 2019 r.
+w sprawie wzorów zezwolenia na wykonywanie zawodu przewoźnika drogowego i wzorów licencji
+na wykonywanie transportu drogowego oraz wypisów z tych dokumentów
+Na podstawie art. 17 ust. 1 ustawy z dnia 6 września 2001 r. o transporcie drogowym (Dz. U. z 2019 r. poz. 2140) zarządza się, co następuje:
+§ 1. Rozporządzenie określa:
+
+wzór i opis zezwolenia na wykonywanie zawodu przewoźnika drogowego oraz wypisu z tego zezwolenia;
+
+wzór i opis licencji na wykonywanie krajowego transportu drogowego w zakresie przewozu osób samochodem osobowym oraz wypisu z tej licencji;
+
+wzór i opis licencji na wykonywanie krajowego transportu drogowego w zakresie przewozu osób pojazdem samochodowym przeznaczonym konstrukcyjnie do przewozu powyżej 7 i nie więcej niż 9 osób łącznie z kierowcą oraz wypisu
+z tej licencji;
+
+wzór i opis licencji na wykonywanie krajowego transportu drogowego w zakresie przewozu osób taksówką oraz wypisu z tej licencji;
+
+wzór i opis licencji na wykonywanie transportu drogowego w zakresie pośrednictwa przy przewozie rzeczy;
+
+wzór i opis licencji na wykonywanie transportu drogowego w zakresie pośrednictwa przy przewozie osób;
+
+rodzaje zabezpieczeń licencji wspólnotowej.
+
+§ 2. Wzór zezwolenia na wykonywanie zawodu przewoźnika drogowego określa się w załączniku nr 1 do rozporządzenia.
+§ 3. Określa się następujące wzory licencji:
+
+na wykonywanie krajowego transportu drogowego w zakresie przewozu osób samochodem osobowym – w załączniku nr 2 do rozporządzenia;
+
+na wykonywanie krajowego transportu drogowego w zakresie przewozu osób pojazdem samochodowym przeznaczonym konstrukcyjnie do przewozu powyżej 7 i nie więcej niż 9 osób łącznie z kierowcą – w załączniku nr 3 do rozporządzenia;
+
+na wykonywanie krajowego transportu drogowego w zakresie przewozu osób taksówką – w załączniku nr 4 do rozporządzenia;
+
+Minister Infrastruktury kieruje działem administracji rządowej – transport, na podstawie § 1 ust. 2 pkt 2 rozporządzenia Prezesa Rady
+Ministrów z dnia 18 listopada 2019 r. w sprawie szczegółowego zakresu działania Ministra Infrastruktury (Dz. U. poz. 2257).
+
+Dziennik Ustaw
+
+Poz. 2377
+
+na wykonywanie transportu drogowego w zakresie pośrednictwa przy przewozie rzeczy – w załączniku nr 5 do rozporządzenia;
+
+na wykonywanie transportu drogowego w zakresie pośrednictwa przy przewozie osób – w załączniku nr 6 do rozporządzenia.
+§ 4. Określa się następujące wzory wypisów:
+
+z zezwolenia na wykonywanie zawodu przewoźnika drogowego – w załączniku nr 7 do rozporządzenia;
+
+z licencji na wykonywanie krajowego transportu drogowego w zakresie przewozu osób samochodem osobowym –
+w załączniku nr 8 do rozporządzenia;
+
+z licencji na wykonywanie krajowego transportu drogowego w zakresie przewozu osób pojazdem samochodowym
+przeznaczonym konstrukcyjnie do przewozu powyżej 7 i nie więcej niż 9 osób łącznie z kierowcą – w załączniku nr 9
+do rozporządzenia;
+
+z licencji na wykonywanie krajowego transportu drogowego w zakresie przewozu osób taksówką – w załączniku nr 10
+do rozporządzenia.
+§ 5. Licencja wspólnotowa jest zabezpieczona przez:
+
+włókna aktywne w świetle ultrafioletowym;
+
+mikrodruk;
+
+podwójną numerację: numer seryjny i numer wydania;
+
+wzór tła z drukowanym drobnym giloszem i drukiem irysowym.
+
+§ 6. 1. Zezwolenia na wykonywanie zawodu przewoźnika drogowego i wypisy z tych zezwoleń, wydane zgodnie z wzorami określonymi w dotychczasowych przepisach, zachowują ważność.
+2. Licencje na wykonywanie krajowego transportu drogowego w zakresie przewozu osób samochodem osobowym
+i wypisy z tych licencji, licencje na wykonywanie krajowego transportu drogowego w zakresie przewozu osób pojazdem
+samochodowym przeznaczonym konstrukcyjnie do przewozu powyżej 7 i nie więcej niż 9 osób łącznie z kierowcą i wypisy
+z tych licencji oraz licencje na wykonywanie transportu drogowego w zakresie pośrednictwa przy przewozie rzeczy wydane
+zgodnie z wzorami określonymi w dotychczasowych przepisach zachowują ważność do czasu ich wygaśnięcia.
+3. Zezwolenia na wykonywanie zawodu przewoźnika drogowego i wypisy z tych zezwoleń, licencje na wykonywanie
+krajowego transportu drogowego w zakresie przewozu osób samochodem osobowym i wypisy z tych licencji, licencje na
+wykonywanie krajowego transportu drogowego w zakresie przewozu osób pojazdem samochodowym przeznaczonym konstrukcyjnie do przewozu powyżej 7 i nie więcej niż 9 osób łącznie z kierowcą i wypisy z tych licencji, licencje na wykonywanie transportu drogowego w zakresie pośrednictwa przy przewozie rzeczy wydrukowane zgodnie z wzorami określonymi
+w dotychczasowych przepisach mogą być nadal wydawane, jednak nie dłużej niż do dnia 31 grudnia 2020 r.
+§ 7. Rozporządzenie wchodzi w życie z dniem 1 stycznia 2020 r.2)
+Minister Infrastruktury: wz. R. Weber
+
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Transportu, Budownictwa i Gospodarki Morskiej z dnia
+18 czerwca 2013 r. w sprawie wzorów zezwolenia na wykonywanie zawodu przewoźnika drogowego i wzorów licencji na wykonywanie transportu drogowego oraz wypisów z tych dokumentów (Dz. U. poz. 713 oraz z 2018 r. poz. 1584), które traci moc z dniem
+wejścia w życie niniejszego rozporządzenia.
+
+Dziennik Ustaw
+
+Poz. 2377
+Załączniki do
+rozporządzenia
+Ministra
+Załączniki do rozporządzenia
+Ministra
+Infrastruktury
+z dnia
+5 grudnia
+2019
+zInfrastruktury
+dnia 5 grudnia 2019
+r. (poz.
+2377)
+r. (poz. ……)
+
+Załącznik nr 1
+
+WZÓR
+WZÓR
+
+(wizerunek orła ustalony
+dla godła państwa)
+
+Załącznik nr 1
+
+(format A-4)
+(strona przednia)
+
+RZECZPOSPOLITA POLSKA (PL)
+
+(nazwa i adres organu
+udzielającego zezwolenia)
+
+ZEZWOLENIE NR ……..
+na wykonywanie zawodu przewoźnika drogowego
+
+Na podstawie art. 7 ust. 2 ustawy z dnia 6 września 2001 r. o transporcie drogowym
+(…………………………………………………………………………………………….1))
+udzielam zezwolenia na wykonywanie zawodu przewoźnika drogowego osób/rzeczy2) dla:
+imię i nazwisko albo nazwa przedsiębiorcy:
+siedziba i adres przedsiębiorcy
+albo miejsce zamieszkania przedsiębiorcy3):
+numer identyfikacji podatkowej (NIP):
+Niniejsze zezwolenie jest ważne na czas nieoznaczony.
+Udzielono dnia: ………………… r.
+Pouczenie4)
+Od niniejszej decyzji stronie przysługuje odwołanie do organu administracji publicznej wyższego stopnia, za pośrednictwem organu, który
+wydał decyzję, w terminie 14 dni od dnia doręczenia decyzji (art. 127 § 1 i 2, art. 129 § 1 i 2 k.p.a.). W trakcie biegu terminu
+do wniesienia odwołania strona może zrzec się prawa do jego wniesienia. Z dniem doręczenia tutejszemu organowi administracji
+publicznej oświadczenia o zrzeczeniu się prawa do wniesienia odwołania przez stronę decyzja staje się ostateczna i prawomocna.
+W tej sytuacji strona traci również prawo zaskarżenia decyzji do wojewódzkiego sądu administracyjnego.
+Pouczenie5)
+Stronie niezadowolonej z niniejszej decyzji przysługuje prawo zwrócenia się z wnioskiem o ponowne rozpatrzenie sprawy do Głównego
+Inspektora Transportu Drogowego w terminie 14 dni od dnia doręczenia decyzji ( art. 127 § 3 k.p.a.). Niewniesienie wniosku o ponowne
+rozpatrzenie sprawy nie zamyka stronie drogi do wniesienia skargi do sądu administracyjnego. Skargę do Wojewódzkiego Sądu
+Administracyjnego w Warszawie należy wnieść za pośrednictwem tutejszego organu administracji publicznej w terminie 30 dni od dnia
+doręczenia decyzji. Wpis od skargi na niniejszą decyzję jest stały i wynosi 200 zł. Strona może wystąpić do sądu z wnioskiem
+o zwolnienie od kosztów sądowych albo przyznanie prawa pomocy.
+W trakcie biegu terminu do wniesienia wniosku o ponowne rozpatrzenie sprawy strona może zrzec się prawa do jego wniesienia. Z dniem
+doręczenia tutejszemu organowi administracji publicznej oświadczenia o zrzeczeniu się prawa do wniesienia wniosku o ponowne
+rozpatrzenie sprawy przez stronę decyzja staje się ostateczna i prawomocna. W takim przypadku strona traci również prawo zaskarżenia
+decyzji do Wojewódzkiego Sądu Administracyjnego w Warszawie.
+
+…………………………
+
+Seria …… nr ………
+
+(pieczęć okrągła z wizerunkiem
+orła ustalonym dla godła państwa)
+
+(podpis i pieczęć organu
+udzielającego zezwolenia)
+
+Wpisać miejsce publikacji ustawy.
+Niepotrzebne skreślić.
+Wpisać miejsce zamieszkania przedsiębiorcy, o ile miejsce to jest tożsame z miejscem prowadzenia działalności gospodarczej.
+Stosuje się w przypadku, gdy zezwolenie na wykonywanie zawodu przewoźnika drogowego jest wydawane przez starostę
+właściwego dla siedziby przedsiębiorcy.
+Stosuje się w przypadku, gdy zezwolenie na wykonywanie zawodu przewoźnika drogowego jest wydawane przez Głównego
+Inspektora Transportu Drogowego.
+
+Dziennik Ustaw
+
+Poz. 2377
+
+(strona tylna)
+
+OBJAŚNIENIA
+1. Zezwolenie na wykonywanie zawodu przewoźnika drogowego uprawnia do wykonywania
+przewozów wyłącznie na terytorium Rzeczypospolitej Polskiej zgodnie z rodzajem
+przewozów w nim określonych.
+2. Zezwolenie na wykonywanie zawodu przewoźnika drogowego zawiesza się lub cofa, jeżeli
+właściwy organ stwierdzi, że jego posiadacz nie spełnia już co najmniej jednego
+z wymogów określonych w art. 3 rozporządzenia Parlamentu Europejskiego i Rady (WE)
+nr 1071/2009 z dnia 21 października 2009 r. ustanawiającego wspólne zasady dotyczące
+warunków wykonywania zawodu przewoźnika drogowego i uchylającego dyrektywę Rady
+96/26/WE (Dz. Urz. UE L 300 z 14.11.2009, str. 51–71).
+3. Przewoźnik drogowy jest obowiązany zgłaszać na piśmie lub w postaci dokumentu
+elektronicznego organowi, który udzielił zezwolenia na wykonywanie zawodu
+przewoźnika drogowego, wszelkie zmiany danych, o których mowa w art. 7a ustawy z dnia
+6 września 2001 r. o transporcie drogowym, nie później niż w terminie 28 dni od dnia ich
+powstania.
+Jeżeli zmiany obejmują dane zawarte w zezwoleniu na wykonywanie zawodu przewoźnika
+drogowego, przewoźnik jest obowiązany wystąpić z wnioskiem o zmianę treści
+zezwolenia.
+4. Zezwolenie na wykonywanie zawodu przewoźnika drogowego
+nie uprawnia do
+wykonywania:
+1) krajowego transportu drogowego w zakresie przewozu osób pojazdem samochodowym
+przeznaczonym konstrukcyjnie do przewozu powyżej 7 i nie więcej niż 9 osób łącznie
+z kierowcą;
+2) krajowego transportu drogowego w zakresie przewozu osób samochodem osobowym;
+3) krajowego transportu drogowego w zakresie przewozu osób taksówką;
+4) transportu drogowego w zakresie pośrednictwa przy przewozie rzeczy;
+5) transportu drogowego w zakresie pośrednictwa przy przewozie osób.
+Opis blankietu zezwolenia:
+– kolor tła giloszowego utworzony przez linie krzywe o zmiennej grubości tworzące wzory
+nieregularne, wykonany z zastosowaniem druku irysowego, utrzymany w tonacji
+różowo-fioletowej, ramka giloszowa,
+– mikrodruk pozytywowo-negatywowy z napisem „RZECZPOSPOLITA POLSKA”,
+– świecące włókna w kolorach żółtym i niebieskim rozmieszczone nieregularnie, widoczne
+tylko w świetle UV,
+– suche tłoczenie wizerunku orła ustalonego dla godła państwa w lewej górnej części
+blankietu,
+– napisy w kolorze czarnym,
+– znak wodny, przeznaczony wyłącznie do produkcji podłoża papierniczego dla
+wykonawcy blankietów, zabezpieczony chemicznie przed próbami zmian zapisów
+w dokumencie,
+– znacznik (marker) umożliwiający jednoznaczną identyfikację autentyczności dokumentu
+w trakcie badań nieniszczących,
+– seria i numer blankietu zezwolenia (niepowtarzalny i ciągły) wykonane techniką
+typograficzną farbą koloru czerwonego aktywną w świetle UV na pomarańczowo.
+
+Dziennik Ustaw
+
+Poz. 2377
+Załącznik
+Załącznik
+nr 2 nr 2
+
+WZÓR
+
+WZÓR
+
+(format A-4)
+(strona przednia)
+(wizerunek orła ustalony
+dla godła państwa)
+
+RZECZPOSPOLITA POLSKA (PL)
+
+(nazwa i adres organu
+udzielającego licencji)
+
+LICENCJA NR …….
+na wykonywanie krajowego transportu drogowego w zakresie przewozu
+osób samochodem osobowym
+Na podstawie art. 7 ust. 4 pkt 2 ustawy z dnia 6 września 2001 r. o transporcie drogowym
+(…………………………………………………………………………………………….1))
+udzielam licencji na wykonywanie krajowego transportu drogowego w zakresie przewozu
+osób samochodem osobowym dla:
+imię i nazwisko albo nazwa przedsiębiorcy:
+siedziba i adres przedsiębiorcy
+albo miejsce zamieszkania przedsiębiorcy2):
+numer identyfikacji podatkowej (NIP):
+Niniejsza licencja jest ważna do:
+Udzielono dnia: …………………. r.
+
+Pouczenie
+Od niniejszej decyzji stronie przysługuje odwołanie do organu administracji publicznej wyższego stopnia,
+za pośrednictwem organu, który wydał decyzję, w terminie 14 dni od dnia doręczenia decyzji (art. 127 § 1 i 2,
+art. 129 § 1 i 2 k.p.a.). W trakcie biegu terminu do wniesienia odwołania strona może zrzec się prawa do jego
+wniesienia. Z dniem doręczenia tutejszemu organowi administracji publicznej oświadczenia o zrzeczeniu się
+prawa do wniesienia odwołania przez stronę decyzja staje się ostateczna i prawomocna.
+W takim przypadku strona traci również prawo zaskarżenia decyzji do wojewódzkiego sądu
+administracyjnego.
+
+…………………………
+(podpis i pieczęć organu
+udzielającego licencji)
+
+Seria …… nr ………
+
+(pieczęć okrągła z wizerunkiem
+orła ustalonym dla godła państwa)
+
+Wpisać miejsce publikacji ustawy.
+Wpisać miejsce zamieszkania przedsiębiorcy, o ile miejsce to jest tożsame z miejscem prowadzenia działalności
+gospodarczej.
+
+Dziennik Ustaw
+
+Poz. 2377
+
+(strona tylna)
+
+OBJAŚNIENIA
+1. Licencja na wykonywanie krajowego transportu drogowego w zakresie przewozu osób
+samochodem osobowym uprawnia do wykonywania przewozów wyłącznie na terytorium
+Rzeczypospolitej Polskiej.
+2. Przewoźnik drogowy jest obowiązany zgłaszać na piśmie lub w postaci dokumentu
+elektronicznego organowi, który udzielił licencji na wykonywanie krajowego transportu
+drogowego w zakresie przewozu osób samochodem osobowym, wszelkie zmiany danych,
+o których mowa w art. 8 ustawy z dnia 6 września 2001 r. o transporcie drogowym, nie później
+niż w terminie 28 dni od dnia ich powstania.
+Jeżeli zmiany obejmują dane zawarte w licencji, przewoźnik jest obowiązany wystąpić
+z wnioskiem o zmianę treści licencji.
+3. Licencja na wykonywanie krajowego transportu drogowego w zakresie przewozu osób
+samochodem osobowym nie uprawnia do wykonywania krajowego transportu drogowego
+w zakresie przewozu osób taksówką lub do wykonywania krajowego transportu drogowego
+w zakresie przewozu osób pojazdem samochodowym przeznaczonym konstrukcyjnie do
+przewozu powyżej 7 i nie więcej niż 9 osób łącznie z kierowcą.
+
+Opis blankietu licencji:
+– kolor tła giloszowego utworzony przez linie krzywe o zmiennej grubości tworzące wzory
+nieregularne, wykonany z zastosowaniem druku irysowego, utrzymany w tonacji
+żółto-pomarańczowej, ramka giloszowa,
+– mikrodruk pozytywowo-negatywowy z napisem „RZECZPOSPOLITA POLSKA”,
+– świecące włókna w kolorach żółtym i niebieskim rozmieszczone nieregularnie, widoczne
+tylko w świetle UV,
+– suche tłoczenie wizerunku orła ustalonego dla godła państwa w lewej górnej części
+blankietu,
+– napisy w kolorze czarnym,
+– znak wodny, przeznaczony wyłącznie do produkcji podłoża papierniczego dla
+wykonawcy blankietów, zabezpieczony chemicznie przed próbami zmian zapisów
+w dokumencie,
+– znacznik (marker) umożliwiający jednoznaczną identyfikację autentyczności dokumentu
+w trakcie badań nieniszczących,
+– seria i numer blankietu licencji (niepowtarzalny i ciągły) wykonane techniką
+typograficzną farbą koloru czerwonego aktywną w świetle UV na pomarańczowo.
+
+Dziennik Ustaw
+
+Poz. 2377
+
+Załącznik nr 3 Załącznik nr 3
+WZÓR
+WZÓR
+
+(format A-4)
+(strona przednia)
+(wizerunek orła ustalony
+dla godła państwa)
+
+RZECZPOSPOLITA POLSKA (PL)
+
+(nazwa i adres organu
+udzielającego licencji)
+
+LICENCJA NR …….
+
+na wykonywanie krajowego transportu drogowego w zakresie przewozu osób
+pojazdem samochodowym przeznaczonym konstrukcyjnie do przewozu
+powyżej 7 i nie więcej niż 9 osób łącznie z kierowcą
+Na podstawie art. 7 ust. 4 pkt 2 ustawy z dnia 6 września 2001 r. o transporcie drogowym
+(…………………………………………………………………………………………….1))
+udzielam licencji na wykonywanie krajowego transportu drogowego w zakresie przewozu
+osób pojazdem samochodowym przeznaczonym konstrukcyjnie do przewozu powyżej
+7 i nie więcej niż 9 osób łącznie z kierowcą dla:
+imię i nazwisko albo nazwa przedsiębiorcy:
+siedziba i adres przedsiębiorcy
+albo miejsce zamieszkania przedsiębiorcy2):
+numer identyfikacji podatkowej (NIP):
+Niniejsza licencja jest ważna do:
+Udzielono dnia: …………………. r.
+
+Pouczenie:
+Od niniejszej decyzji stronie przysługuje odwołanie do organu administracji publicznej wyższego stopnia,
+za pośrednictwem organu, który wydał decyzję, w terminie 14 dni od dnia doręczenia decyzji (art. 127 § 1 i 2,
+art. 129 § 1 i 2 k.p.a.). W trakcie biegu terminu do wniesienia odwołania strona może zrzec się prawa do jego
+wniesienia. Z dniem doręczenia tutejszemu organowi administracji publicznej oświadczenia o zrzeczeniu się
+prawa do wniesienia odwołania przez stronę decyzja staje się ostateczna i prawomocna. W takim przypadku
+strona traci również prawo zaskarżenia decyzji do wojewódzkiego sądu administracyjnego.
+
+…………………………
+(podpis i pieczęć organu
+udzielającego licencji)
+
+Seria …… nr ………
+
+(pieczęć okrągła z wizerunkiem
+orła ustalonym dla godła państwa)
+
+Wpisać miejsce publikacji ustawy.
+Wpisać miejsce zamieszkania przedsiębiorcy, o ile miejsce to jest tożsame z miejscem prowadzenia działalności
+gospodarczej.
+
+Dziennik Ustaw
+
+Poz. 2377
+
+(strona tylna)
+
+OBJAŚNIENIA
+1. Licencja na wykonywanie krajowego transportu drogowego w zakresie przewozu osób
+pojazdem samochodowym przeznaczonym konstrukcyjnie do przewozu powyżej 7 i nie więcej
+niż 9 osób łącznie z kierowcą uprawnia do wykonywania przewozów wyłącznie na terytorium
+Rzeczypospolitej Polskiej.
+2. Przewoźnik drogowy jest obowiązany zgłaszać na piśmie lub w postaci dokumentu
+elektronicznego organowi, który udzielił licencji na wykonywanie krajowego transportu
+drogowego w zakresie przewozu osób pojazdem samochodowym przeznaczonym konstrukcyjnie
+do przewozu powyżej 7 i nie więcej niż 9 osób łącznie z kierowcą, wszelkie zmiany danych,
+o których mowa w art. 8 ustawy z dnia 6 września 2001 r. o transporcie drogowym, nie później
+niż w terminie 28 dni od dnia ich powstania.
+Jeżeli zmiany obejmują dane zawarte w licencji, przewoźnik jest obowiązany wystąpić
+z wnioskiem o zmianę treści licencji.
+3. Licencja na wykonywanie krajowego transportu drogowego w zakresie przewozu osób
+pojazdem samochodowym przeznaczonym konstrukcyjnie do przewozu powyżej 7 i nie więcej
+niż 9 osób łącznie z kierowcą nie uprawnia do wykonywania krajowego transportu drogowego
+w zakresie przewozu osób taksówką lub krajowego transportu drogowego w zakresie przewozu
+osób samochodem osobowym przeznaczonym konstrukcyjnie do przewozu nie więcej niż 7 osób
+łącznie z kierowcą.
+
+Opis blankietu licencji:
+– kolor tła giloszowego utworzony przez linie krzywe o zmiennej grubości tworzące wzory
+nieregularne, wykonany z zastosowaniem druku irysowego, utrzymany w tonacji
+beżowo-brązowej, ramka giloszowa,
+– mikrodruk pozytywowo-negatywowy z napisem „RZECZPOSPOLITA POLSKA”,
+– świecące włókna w kolorach żółtym i niebieskim rozmieszczone nieregularnie, widoczne
+tylko w świetle UV,
+– suche tłoczenie wizerunku orła ustalonego dla godła państwa w lewej górnej części
+blankietu,
+– napisy w kolorze czarnym,
+– znak wodny, przeznaczony wyłącznie do produkcji podłoża papierniczego dla
+wykonawcy blankietów, zabezpieczony chemicznie przed próbami zmian zapisów
+w dokumencie,
+– znacznik (marker) umożliwiający jednoznaczną identyfikację autentyczności dokumentu
+w trakcie badań nieniszczących,
+– seria i numer blankietu licencji (niepowtarzalny i ciągły) wykonane techniką
+typograficzną farbą koloru czerwonego aktywną w świetle UV na pomarańczowo.
+
+Dziennik Ustaw
+
+Poz. 2377
+Załącznik
+Załącznik
+nr 4 nr 4
+
+WZÓR
+
+WZÓR
+
+(format A-5)
+(strona przednia)
+(wizerunek orła ustalony
+dla godła państwa)
+
+RZECZPOSPOLITA POLSKA (PL)
+
+(nazwa i adres organu
+udzielającego licencji)
+
+LICENCJA NR ……..
+na wykonywanie krajowego transportu drogowego w zakresie przewozu
+osób taksówką
+
+Na podstawie art. 7 ust. 4 pkt 3 ustawy z dnia 6 września 2001 r. o transporcie drogowym
+(…………………………………………………………………………………………….1))
+udzielam licencji na wykonywanie krajowego transportu drogowego w zakresie przewozu
+osób taksówką dla:
+imię i nazwisko albo nazwa przedsiębiorcy:
+siedziba i adres przedsiębiorcy
+albo miejsce zamieszkania przedsiębiorcy2):
+numer identyfikacji podatkowej (NIP):
+obszar prowadzenia przewozów:
+Niniejsza licencja jest ważna do:
+Udzielono dnia: …………………. r.
+
+Pouczenie:
+Od niniejszej decyzji stronie przysługuje odwołanie do organu administracji publicznej wyższego stopnia,
+za pośrednictwem organu, który wydał decyzję, w terminie 14 dni od dnia doręczenia decyzji (art. 127 § 1 i 2,
+art. 129 § 1 i 2 k.p.a.). W trakcie biegu terminu do wniesienia odwołania strona może zrzec się prawa do jego
+wniesienia. Z dniem doręczenia tutejszemu organowi administracji publicznej oświadczenia o zrzeczeniu się
+prawa do wniesienia odwołania przez stronę decyzja staje się ostateczna i prawomocna. W takim przypadku
+strona traci również prawo zaskarżenia decyzji do wojewódzkiego sądu administracyjnego.
+
+…………………………
+
+Seria …… nr ………
+
+(pieczęć okrągła z wizerunkiem
+orła ustalonym dla godła państwa)
+
+(podpis i pieczęć organu
+udzielającego licencji)
+
+Wpisać miejsce publikacji ustawy.
+Wpisać miejsce zamieszkania przedsiębiorcy, o ile miejsce to jest tożsame z miejscem prowadzenia działalności
+gospodarczej.
+
+Dziennik Ustaw
+
+– 10 –
+
+Poz. 2377
+
+(strona tylna)
+
+OBJAŚNIENIA
+1. Licencja na wykonywanie krajowego transportu drogowego w zakresie przewozu osób
+taksówką uprawnia do wykonywania przewozów wyłącznie na obszarze określonym w licencji.
+Dopuszcza się wykonywanie przewozu z obszaru określonego w licencji poza ten obszar, lecz
+bez prawa świadczenia usług przewozowych poza obszarem określonym w tej licencji,
+z wyjątkiem przewozu wykonywanego w drodze powrotnej lub w przypadku złożenia
+zamówienia przez klienta z innego obszaru.
+2. Przedsiębiorca jest obowiązany zgłaszać na piśmie lub w postaci dokumentu elektronicznego
+organowi, który udzielił licencji na wykonywanie krajowego transportu drogowego w zakresie
+przewozu osób taksówką, wszelkie zmiany danych, o których mowa w art. 8 ustawy z dnia
+6 września 2001 r. o transporcie drogowym, nie później niż w terminie 28 dni od dnia ich
+powstania.
+Jeżeli zmiany obejmują dane zawarte w licencji, przedsiębiorca jest obowiązany wystąpić
+z wnioskiem o zmianę treści licencji.
+
+Opis blankietu licencji:
+– kolor tła giloszowego utworzony przez linie krzywe o zmiennej grubości tworzące wzory
+nieregularne, wykonany z zastosowaniem druku irysowego, utrzymany w tonacji
+beżowo-zielonej, ramka giloszowa,
+– mikrodruk pozytywowo-negatywowy z napisem „RZECZPOSPOLITA POLSKA”,
+– świecące włókna w kolorach żółtym i niebieskim rozmieszczone nieregularnie, widoczne
+tylko w świetle UV,
+– suche tłoczenie wizerunku orła ustalonego dla godła państwa w lewej górnej części
+blankietu,
+– napisy w kolorze czarnym,
+– znak wodny, przeznaczony wyłącznie do produkcji podłoża papierniczego dla
+wykonawcy blankietów, zabezpieczony chemicznie przed próbami zmian zapisów
+w dokumencie,
+– znacznik (marker) umożliwiający jednoznaczną identyfikację autentyczności dokumentu
+w trakcie badań nieniszczących,
+– seria i numer blankietu licencji (niepowtarzalny i ciągły) wykonane techniką
+typograficzną farbą koloru czerwonego aktywną w świetle UV na pomarańczowo.
+
+Dziennik Ustaw
+
+– 11 –
+
+Poz. 2377
+
+Załącznik nr 5
+
+Załącznik nr 5
+
+WZÓR
+
+WZÓR
+
+(format A-4)
+(strona przednia)
+(wizerunek orła ustalony
+dla godła państwa)
+
+RZECZPOSPOLITA POLSKA (PL)
+
+(nazwa i adres organu
+udzielającego licencji)
+
+LICENCJA NR ………
+na wykonywanie transportu drogowego w zakresie pośrednictwa
+przy przewozie rzeczy
+
+Na podstawie art. 7 ust. 4 pkt 2 ustawy z dnia 6 września 2001 r. o transporcie drogowym
+(…………………………………………………………………………………………….1))
+udzielam licencji na wykonywanie transportu drogowego w zakresie pośrednictwa przy
+przewozie rzeczy dla:
+imię i nazwisko albo nazwa przedsiębiorcy:
+siedziba i adres przedsiębiorcy
+albo miejsce zamieszkania przedsiębiorcy2):
+numer identyfikacji podatkowej (NIP):
+Niniejsza licencja jest ważna do:
+Udzielono dnia: …………………. r.
+
+Pouczenie:
+Od niniejszej decyzji stronie przysługuje odwołanie do organu administracji publicznej wyższego stopnia,
+za pośrednictwem organu, który wydał decyzję, w terminie 14 dni od dnia doręczenia decyzji (art. 127 § 1 i 2,
+art. 129 § 1 i 2 k.p.a.). W trakcie biegu terminu do wniesienia odwołania strona może zrzec się prawa do jego
+wniesienia. Z dniem doręczenia tutejszemu organowi administracji publicznej oświadczenia o zrzeczeniu się
+prawa do wniesienia odwołania przez stronę decyzja staje się ostateczna i prawomocna. W takim przypadku
+strona traci również prawo zaskarżenia decyzji do wojewódzkiego sądu administracyjnego.
+
+………………………………
+(podpis i pieczęć organu
+udzielającego licencji)
+
+Seria …… nr ………
+
+(pieczęć okrągła z wizerunkiem
+orła ustalonym dla godła państwa)
+
+Wpisać miejsce publikacji ustawy.
+Wpisać miejsce zamieszkania przedsiębiorcy, o ile miejsce to jest tożsame z miejscem prowadzenia działalności
+gospodarczej.
+
+Dziennik Ustaw
+
+– 12 –
+
+Poz. 2377
+
+(strona tylna)
+
+OBJAŚNIENIA
+1. Licencja na wykonywanie transportu drogowego w zakresie
+przewozie rzeczy nie uprawnia do wykonywania przewozów drogowych.
+
+pośrednictwa
+
+przy
+
+2. Przedsiębiorca jest obowiązany zgłaszać na piśmie lub w postaci dokumentu elektronicznego
+organowi, który udzielił licencji na wykonywanie transportu drogowego w zakresie
+pośrednictwa przy przewozie rzeczy, wszelkie zmiany danych, o których mowa w art. 8 ustawy
+z dnia 6 września 2001 r. o transporcie drogowym, nie później niż w terminie 28 dni od dnia ich
+powstania.
+Jeżeli zmiany obejmują dane zawarte w licencji, przedsiębiorca jest obowiązany wystąpić
+z wnioskiem o zmianę treści licencji.
+3. Licencja na wykonywanie transportu drogowego w zakresie pośrednictwa przy przewozie
+rzeczy obejmuje pośrednictwo w przewozach krajowych i międzynarodowych.
+
+Opis blankietu licencji:
+– kolor tła giloszowego utworzony przez linie krzywe o zmiennej grubości tworzące wzory
+nieregularne, wykonany z zastosowaniem druku irysowego, utrzymany w tonacji
+beżowo-niebieskiej, ramka giloszowa,
+– mikrodruk pozytywowo-negatywowy z napisem „RZECZPOSPOLITA POLSKA”,
+– świecące włókna w kolorach żółtym i niebieskim rozmieszczone nieregularnie, widoczne
+tylko w świetle UV,
+– suche tłoczenie wizerunku orła ustalonego dla godła państwa w lewej górnej części
+blankietu,
+– napisy w kolorze czarnym,
+– znak wodny, przeznaczony wyłącznie do produkcji podłoża papierniczego dla
+wykonawcy blankietów, zabezpieczony chemicznie przed próbami zmian zapisów
+w dokumencie,
+– znacznik (marker) umożliwiający jednoznaczną identyfikację autentyczności dokumentu
+w trakcie badań nieniszczących,
+– seria i numer blankietu licencji (niepowtarzalny i ciągły) wykonane techniką
+typograficzną farbą koloru czerwonego aktywną w świetle UV na pomarańczowo.
+
+Dziennik Ustaw
+
+– 13 –
+
+Poz. 2377
+
+Załącznik nr 6Załącznik nr 6
+WZÓR
+
+WZÓR
+
+(format A-4)
+(strona przednia)
+(wizerunek orła ustalony
+dla godła państwa)
+
+RZECZPOSPOLITA POLSKA (PL)
+
+(nazwa i adres organu
+udzielającego licencji)
+
+LICENCJA NR ………
+na wykonywanie transportu drogowego w zakresie pośrednictwa
+przy przewozie osób
+
+Na podstawie art. 7 ust. 4 pkt 4 ustawy z dnia 6 września 2001 r. o transporcie drogowym
+(…………………………………………………………………………………………….1))
+udzielam licencji na wykonywanie transportu drogowego w zakresie pośrednictwa przy
+przewozie osób dla:
+imię i nazwisko albo nazwa przedsiębiorcy:
+siedziba i adres przedsiębiorcy
+albo miejsce zamieszkania przedsiębiorcy2):
+numer identyfikacji podatkowej (NIP):
+Niniejsza licencja jest ważna do:
+Udzielono dnia: …………………. r.
+
+Pouczenie:
+
+Stronie niezadowolonej z niniejszej decyzji przysługuje prawo zwrócenia się z wnioskiem o ponowne rozpatrzenie sprawy do Głównego
+Inspektora Transportu Drogowego w terminie 14 dni od dnia doręczenia decyzji (art. 127 § 3 k.p.a.). Niewniesienie wniosku o ponowne
+rozpatrzenie sprawy nie zamyka stronie drogi do wniesienia skargi do sądu administracyjnego. Skargę do Wojewódzkiego Sądu
+Administracyjnego w Warszawie należy wnieść za pośrednictwem tutejszego organu w terminie 30 dni od dnia doręczenia decyzji. Wpis
+od skargi na niniejszą decyzję jest stały i wynosi 200 zł. Strona może wystąpić do sądu z wnioskiem o zwolnienie od kosztów sądowych
+albo przyznanie prawa pomocy.
+W trakcie biegu terminu do wniesienia wniosku o ponowne rozpatrzenie sprawy strona może zrzec się prawa do jego wniesienia. Z dniem
+doręczenia tutejszemu organowi administracji publicznej oświadczenia o zrzeczeniu się prawa do wniesienia wniosku o ponowne
+rozpatrzenie sprawy przez stronę decyzja staje się ostateczna i prawomocna. W takim przypadku strona traci również prawo zaskarżenia
+decyzji do Wojewódzkiego Sądu Administracyjnego w Warszawie.
+
+……………………………
+(podpis i pieczęć organu
+udzielającego licencji)
+
+Seria …… nr ………
+
+(pieczęć okrągła z wizerunkiem
+orła ustalonym dla godła państwa)
+
+Wpisać miejsce publikacji ustawy.
+Wpisać miejsce zamieszkania przedsiębiorcy, o ile miejsce to jest tożsame z miejscem prowadzenia działalności
+gospodarczej.
+
+Dziennik Ustaw
+
+– 14 –
+
+Poz. 2377
+
+(strona tylna)
+
+OBJAŚNIENIA
+1. Licencja na wykonywanie transportu drogowego w zakresie
+przewozie osób nie uprawnia do wykonywania przewozów drogowych.
+
+pośrednictwa
+
+przy
+
+2. Przedsiębiorca jest obowiązany zgłaszać na piśmie lub w postaci dokumentu elektronicznego
+organowi, który udzielił licencji na wykonywanie transportu drogowego w zakresie
+pośrednictwa przy przewozie osób, wszelkie zmiany danych, o których mowa w art. 8 ustawy
+z dnia 6 września 2001 r. o transporcie drogowym, nie później niż w terminie 28 dni od dnia ich
+powstania.
+Jeżeli zmiany obejmują dane zawarte w licencji, przedsiębiorca jest obowiązany wystąpić
+z wnioskiem o zmianę treści licencji.
+3. Licencja na wykonywanie transportu drogowego w zakresie pośrednictwa przy przewozie
+osób obejmuje pośrednictwo w przewozach krajowych.
+
+Opis blankietu licencji:
+– kolor tła giloszowego utworzony przez linie krzywe o zmiennej grubości tworzące wzory
+nieregularne, wykonany z zastosowaniem druku irysowego, utrzymany w tonacji
+beżowo-czerwonej, ramka giloszowa,
+– mikrodruk pozytywowo-negatywowy z napisem „RZECZPOSPOLITA POLSKA”,
+– świecące włókna w kolorach żółtym i niebieskim rozmieszczone nieregularnie, widoczne
+tylko w świetle UV,
+– suche tłoczenie wizerunku orła ustalonego dla godła państwa w lewej górnej części
+blankietu,
+– napisy w kolorze czarnym,
+– znak wodny, przeznaczony wyłącznie do produkcji podłoża papierniczego dla
+wykonawcy blankietów, zabezpieczony chemicznie przed próbami zmian zapisów
+w dokumencie,
+– znacznik (marker) umożliwiający jednoznaczną identyfikację autentyczności dokumentu
+w trakcie badań nieniszczących,
+– seria i numer blankietu licencji (niepowtarzalny i ciągły) wykonane techniką
+typograficzną farbą koloru czerwonego aktywną w świetle UV na pomarańczowo.
+
+Dziennik Ustaw
+
+– 15 –
+
+Poz. 2377
+
+Załącznik nr 7Załącznik nr 7
+WZÓR
+
+WZÓR
+
+(format A-5)
+(strona przednia)
+
+(wizerunek orła ustalony
+dla godła państwa)
+
+(nazwa i adres organu
+udzielającego zezwolenia)
+
+RZECZPOSPOLITA POLSKA (PL)
+
+WYPIS NR ……
+Z ZEZWOLENIA NR …….
+
+na wykonywanie zawodu przewoźnika drogowego
+Na podstawie art. 11 ust. 2 ustawy z dnia 6 września 2001 r. o transporcie drogowym
+(…………………………………………………………………………………………….1))
+wydaje się wypis z zezwolenia na wykonywanie zawodu przewoźnika drogowego
+osób/rzeczy2) udzielonego na czas nieoznaczony dla:
+imię i nazwisko albo nazwa przedsiębiorcy:
+siedziba i adres przedsiębiorcy
+albo miejsce zamieszkania przedsiębiorcy3):
+numer identyfikacji podatkowej (NIP):
+Data wystawienia wypisu: ……………. r.
+
+…………………………
+(podpis i pieczęć organu
+udzielającego zezwolenia)
+
+Seria …… nr ………
+
+(pieczęć okrągła z wizerunkiem
+orła ustalonym dla godła państwa)
+
+Wpisać miejsce publikacji ustawy.
+Niepotrzebne skreślić.
+Wpisać miejsce zamieszkania przedsiębiorcy, o ile miejsce to jest tożsame z miejscem prowadzenia działalności
+gospodarczej.
+
+Dziennik Ustaw
+
+– 16 –
+
+Poz. 2377
+
+(strona tylna)
+OBJAŚNIENIA
+
+Kierowca pojazdu samochodowego jest obowiązany mieć przy sobie i okazywać niniejszy
+wypis z zezwolenia na wykonywanie zawodu przewoźnika drogowego osób/rzeczy na
+żądanie uprawnionego organu kontroli.
+
+Opis blankietu wypisu z zezwolenia:
+– kolor tła giloszowego utworzony przez linie krzywe o zmiennej grubości tworzące wzory
+nieregularne, wykonany z zastosowaniem druku irysowego, utrzymany w tonacji
+jasnofioletowej, ramka giloszowa,
+– mikrodruk pozytywowo-negatywowy z napisem „RZECZPOSPOLITA POLSKA”,
+– świecące włókna w kolorach żółtym i niebieskim rozmieszczone nieregularnie, widoczne
+tylko w świetle UV,
+– suche tłoczenie wizerunku orła ustalonego dla godła państwa w lewej górnej części
+blankietu,
+– napisy w kolorze czarnym,
+– znak wodny, przeznaczony wyłącznie do produkcji podłoża papierniczego dla
+wykonawcy blankietów, zabezpieczony chemicznie przed próbami zmian zapisów
+w dokumencie,
+– znacznik (marker) umożliwiający jednoznaczną identyfikację autentyczności dokumentu
+w trakcie badań nieniszczących,
+– seria i numer blankietu wypisu z zezwolenia (niepowtarzalny i ciągły) wykonane
+techniką typograficzną farbą koloru czerwonego aktywną w świetle UV na
+pomarańczowo.
+
+Dziennik Ustaw
+
+– 17 –
+
+Poz. 2377
+Załącznik nr 8
+
+Załącznik nr 8
+WZÓR
+
+WZÓR
+
+(format A-5)
+(strona przednia)
+
+(wizerunek orła ustalony
+dla godła państwa)
+
+RZECZPOSPOLITA POLSKA (PL)
+
+(nazwa i adres organu
+udzielającego licencji)
+
+WYPIS NR …..
+Z LICENCJI NR …….
+
+na wykonywanie krajowego transportu drogowego w zakresie przewozu osób
+samochodem osobowym
+Na podstawie art. 11 ust. 4 ustawy z dnia 6 września 2001 r. o transporcie drogowym
+(…………………………………………………………………………………………….1))
+wydaje się wypis z licencji na wykonywanie krajowego transportu drogowego w zakresie
+przewozu osób samochodem osobowym ważnej do …………… r. dla:
+imię i nazwisko albo nazwa przedsiębiorcy:
+siedziba i adres przedsiębiorcy
+albo miejsce zamieszkania przedsiębiorcy2):
+numer identyfikacji podatkowej (NIP):
+numer rejestracyjny pojazdu:
+Data wystawienia wypisu: ………………… r.
+
+…………………………
+(podpis i pieczęć organu
+udzielającego licencji)
+
+Seria …… nr ………
+
+(pieczęć okrągła z wizerunkiem
+orła ustalonym dla godła państwa)
+
+Wpisać miejsce publikacji ustawy.
+Wpisać miejsce zamieszkania przedsiębiorcy, o ile miejsce to jest tożsame z miejscem prowadzenia działalności
+gospodarczej.
+
+Dziennik Ustaw
+
+– 18 –
+
+Poz. 2377
+
+(strona tylna)
+
+OBJAŚNIENIA
+Kierowca samochodu osobowego wskazanego w wypisie jest obowiązany mieć przy sobie
+i okazywać niniejszy wypis z licencji na wykonywanie krajowego transportu drogowego
+w zakresie przewozu osób samochodem osobowym na żądanie uprawnionego organu
+kontroli.
+
+Opis blankietu wypisu z licencji:
+– kolor tła giloszowego utworzony przez linie krzywe o zmiennej grubości tworzące wzory
+nieregularne, wykonany z zastosowaniem druku irysowego, utrzymany w tonacji
+jasnopomarańczowej, ramka giloszowa,
+– mikrodruk pozytywowo-negatywowy z napisem „RZECZPOSPOLITA POLSKA”,
+– świecące włókna w kolorach żółtym i niebieskim rozmieszczone nieregularnie, widoczne
+tylko w świetle UV,
+– suche tłoczenie wizerunku orła ustalonego dla godła państwa w lewej górnej części
+blankietu,
+– napisy w kolorze czarnym,
+– znak wodny, przeznaczony wyłącznie do produkcji podłoża papierniczego dla
+wykonawcy blankietów, zabezpieczony chemicznie przed próbami zmian zapisów
+w dokumencie,
+– znacznik (marker) umożliwiający jednoznaczną identyfikację autentyczności dokumentu
+w trakcie badań nieniszczących,
+– seria i numer blankietu wypisu z licencji (niepowtarzalny i ciągły) wykonane techniką
+typograficzną farbą koloru czerwonego aktywną w świetle UV na pomarańczowo.
+
+Dziennik Ustaw
+
+– 19 –
+
+Poz. 2377
+
+Załącznik nr 9 Załącznik nr 9
+WZÓR
+
+WZÓR
+
+(format A-5)
+(strona przednia)
+
+(wizerunek orła ustalony
+dla godła państwa)
+
+RZECZPOSPOLITA POLSKA (PL)
+
+(nazwa i adres organu
+udzielającego licencji)
+
+WYPIS NR …….
+Z LICENCJI NR …….
+
+na wykonywanie krajowego transportu drogowego w zakresie przewozu osób
+pojazdem samochodowym przeznaczonym konstrukcyjnie do przewozu
+powyżej 7 i nie więcej niż 9 osób łącznie z kierowcą
+Na podstawie art. 11 ust. 4 ustawy z dnia 6 września 2001 r. o transporcie drogowym
+(…………………………………………………………………………………………….1))
+wydaje się wypis z licencji na wykonywanie krajowego transportu drogowego w zakresie
+przewozu osób pojazdem samochodowym przeznaczonym konstrukcyjnie do przewozu
+powyżej 7 i nie więcej niż 9 osób łącznie z kierowcą ważnej do ………..… r. dla:
+imię i nazwisko albo nazwa przedsiębiorcy:
+siedziba i adres przedsiębiorcy
+albo miejsce zamieszkania przedsiębiorcy2):
+numer identyfikacji podatkowej (NIP):
+numer rejestracyjny pojazdu:
+Data wystawienia wypisu: ………………… r.
+
+…………………………
+(podpis i pieczęć organu
+udzielającego licencji)
+
+Seria …… nr ………
+
+(pieczęć okrągła z wizerunkiem
+orła ustalonym dla godła państwa)
+
+Wpisać miejsce publikacji ustawy.
+Wpisać miejsce zamieszkania przedsiębiorcy, o ile miejsce to jest tożsame z miejscem prowadzenia działalności
+gospodarczej.
+
+Dziennik Ustaw
+
+– 20 –
+
+Poz. 2377
+
+(strona tylna)
+
+OBJAŚNIENIA
+Kierowca pojazdu samochodowego wskazanego w wypisie jest obowiązany mieć przy sobie
+i okazywać niniejszy wypis z licencji na wykonywanie krajowego transportu drogowego
+w zakresie przewozu osób pojazdem samochodowym przeznaczonym konstrukcyjnie do
+przewozu powyżej 7 i nie więcej niż 9 osób łącznie z kierowcą na żądanie uprawnionego
+organu kontroli.
+
+Opis blankietu wypisu z licencji:
+– kolor tła giloszowego utworzony przez linie krzywe o zmiennej grubości tworzące wzory
+nieregularne, wykonany z zastosowaniem druku irysowego, utrzymany w tonacji
+jasnobrązowej, ramka giloszowa,
+– mikrodruk pozytywowo-negatywowy z napisem „RZECZPOSPOLITA POLSKA”,
+– świecące włókna w kolorach żółtym i niebieskim rozmieszczone nieregularnie, widoczne
+tylko w świetle UV,
+– suche tłoczenie wizerunku orła ustalonego dla godła państwa w lewej górnej części
+blankietu,
+– napisy w kolorze czarnym,
+– znak wodny, przeznaczony wyłącznie do produkcji podłoża papierniczego dla
+wykonawcy blankietów, zabezpieczony chemicznie przed próbami zmian zapisów
+w dokumencie,
+– znacznik (marker) umożliwiający jednoznaczną identyfikację autentyczności dokumentu
+w trakcie badań nieniszczących,
+– seria i numer blankietu wypisu z licencji (niepowtarzalny i ciągły) wykonane techniką
+typograficzną farbą koloru czerwonego aktywną w świetle UV na pomarańczowo.
+
+Dziennik Ustaw
+
+– 21 –
+
+Poz. 2377
+
+Załącznik Załącznik
+nr 10 nr 10
+WZÓR
+
+WZÓR
+
+(format A-5)
+(strona przednia)
+
+(wizerunek orła ustalony
+dla godła państwa)
+
+RZECZPOSPOLITA POLSKA (PL)
+
+(nazwa i adres organu
+udzielającego licencji)
+
+WYPIS NR …..
+Z LICENCJI NR …….
+
+na wykonywanie krajowego transportu drogowego w zakresie przewozu osób
+taksówką
+Na podstawie art. 11 ust. 4 ustawy z dnia 6 września 2001 r. o transporcie drogowym
+(…………………………………………………………………………………………….1))
+wydaje się wypis z licencji na wykonywanie krajowego transportu drogowego w zakresie
+przewozu osób taksówką ważnej do ……………. r. dla:
+imię i nazwisko albo nazwa przedsiębiorcy:
+siedziba i adres przedsiębiorcy
+albo miejsce zamieszkania przedsiębiorcy2):
+numer identyfikacji podatkowej (NIP):
+obszar prowadzenia przewozów:
+numer rejestracyjny pojazdu:
+Data wystawienia wypisu: ………………… r.
+
+…………………………
+(podpis i pieczęć organu
+udzielającego licencji)
+
+Seria …… nr ………
+
+(pieczęć okrągła z wizerunkiem
+orła ustalonym dla godła państwa)
+
+Wpisać miejsce publikacji ustawy.
+Wpisać miejsce zamieszkania przedsiębiorcy, o ile miejsce to jest tożsame z miejscem prowadzenia działalności
+gospodarczej.
+
+Dziennik Ustaw
+
+– 22 –
+
+Poz. 2377
+
+(strona tylna)
+
+OBJAŚNIENIA
+Kierowca pojazdu samochodowego wskazanego w wypisie jest obowiązany mieć przy sobie
+i okazywać niniejszy wypis z licencji na wykonywanie krajowego transportu drogowego
+w zakresie przewozu osób taksówką na żądanie uprawnionego organu kontroli.
+
+Opis blankietu wypisu z licencji:
+– kolor tła giloszowego utworzony przez linie krzywe o zmiennej grubości tworzące wzory
+nieregularne, wykonany z zastosowaniem druku irysowego, utrzymany w tonacji
+jasnozielonej, ramka giloszowa,
+– mikrodruk pozytywowo-negatywowy z napisem „RZECZPOSPOLITA POLSKA”,
+– świecące włókna w kolorach żółtym i niebieskim rozmieszczone nieregularnie, widoczne
+tylko w świetle UV,
+– suche tłoczenie wizerunku orła ustalonego dla godła państwa w lewej górnej części
+blankietu,
+– napisy w kolorze czarnym,
+– znak wodny, przeznaczony wyłącznie do produkcji podłoża papierniczego dla
+wykonawcy blankietów, zabezpieczony chemicznie przed próbami zmian zapisów
+w dokumencie,
+– znacznik (marker) umożliwiający jednoznaczną identyfikację autentyczności dokumentu
+w trakcie badań nieniszczących,
+– seria i numer blankietu wypisu z licencji (niepowtarzalny i ciągły) wykonane techniką
+typograficzną farbą koloru czerwonego aktywną w świetle UV na pomarańczowo.

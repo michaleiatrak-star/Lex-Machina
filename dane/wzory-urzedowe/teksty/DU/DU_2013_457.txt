@@ -1,0 +1,96 @@
+ŹRÓDŁO: Dz.U. 2013 poz. 457 (ELI DU/2013/457) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2013/457/text.pdf
+SHA-256 PDF: a536418278643f832d0c096f7a80402da2442fa49c45fe701167a1242cd0aec9
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2013/457; wzory_urzedowe.py sprawdz --online)
+
+Elektronicznie
+Grzegorz Paczowski
+
+DZIENNIK USTAW
+
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 15 kwietnia 2013 r.
+Poz. 457
+
+ROZPORZĄDZENIE
+MINISTRA ROLNICTWA I ROZWOJU WSI 1)
+
+z dnia 27 marca 2013 r.
+
+w sprawie terminów składania oraz wzoru wniosku o wydanie zgody na wprowadzenie do obrotu mieszanki
+dla ochrony środowiska2)
+Na podstawie art. 106 ust. 7 ustawy z dnia 9 listopada 2012 r. o nasiennictwie (Dz. U. poz. 1512) zarządza się, co następuje:
+§ 1. Wniosek o wydanie zgody na wprowadzenie do obrotu mieszanki dla ochrony środowiska składa się w terminie:
+1) do dnia 15 sierpnia – w przypadku mieszanki dla ochrony środowiska przeznaczonej do siewu w sezonie jesiennym;
+
+2) do dnia 15 stycznia – w przypadku mieszanki dla ochrony środowiska przeznaczonej do siewu w sezonie wiosennym.
+§ 2. Wzór wniosku o wydanie zgody na wprowadzenie do obrotu mieszanki dla ochrony środowiska jest określony
+w załączniku do rozporządzenia.
+§ 3. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.
+
+Minister Rolnictwa i Rozwoju Wsi: wz. T. Nalewajk
+
+Minister Rolnictwa i Rozwoju Wsi kieruje działem administracji rządowej – rolnictwo, na podstawie § 1 ust. 2 pkt 1 rozporządzenia
+Prezesa Rady Ministrów z dnia 18 listopada 2011 r. w sprawie szczegółowego zakresu działania Ministra Rolnictwa i Rozwoju Wsi
+(Dz. U. Nr 248, poz. 1486).
+Przepisy niniejszego rozporządzenia wdrażają postanowienia:
+– dyrektywy Komisji 2010/60/UE z dnia 30 sierpnia 2010 r. przewidującej pewne odstępstwa dotyczące wprowadzania do obrotu
+mieszanek materiału siewnego roślin pastewnych przeznaczonych do wykorzystania w ramach ochrony środowiska naturalnego
+(Dz. Urz. UE L 228 z 31.08.2010, str. 10),
+– dyrektywy Rady 66/401/EWG z dnia 14 czerwca 1966 r. w sprawie obrotu materiałem siewnym roślin pastewnych (Dz. Urz. WE
+L 125 z 11.07.1966, str. 2298, z późn. zm.; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 3, t. 1, str. 55, z późn. zm.).
+
+Dziennik Ustaw
+
+Poz. 457
+
+WZÓR
+
+Załącznik do rozporządzenia Ministra Rolnictwa i Rozwoju
+Wsi z dnia 27 marca 2013 r. (poz. 457)
+
+imię i nazwisko oraz adres i miejsce zamieszkania albo nazwa oraz adres i siedziba prowadzącego obrót1)
+
+Minister Rolnictwa
+i Rozwoju Wsi
+
+WNIOSEK
+
+Na podstawie art. 106 ust. 2 ustawy z dnia 9 listopada 2012 r. o nasiennictwie (Dz. U. poz. 1512) zwracam się z prośbą
+o wydanie zgody na wprowadzenie do obrotu do dnia .......................................... na obszarze ................................................
+następującej mieszanki dla ochrony środowiska:
+
+Określenie rodzaju mieszanki
+
+Mieszanka dla ochrony środowiska
+zbierana bezpośrednio/uprawiana
+mieszanka dla ochrony środowiska2)
+
+Procentowy skład wagowy poszczególnych składników mieszanki
+dla ochrony środowiska, z podaniem gatunków
+
+Zdolność kiełkowania poszczególnych składników mieszanki
+dla ochrony środowiska objętych przepisami ustawy z dnia 9 listopada
+2012 r. o nasiennictwie – w przypadku uprawianych mieszanek
+dla ochrony środowiska
+
+Proponowana do wprowadzenia do obrotu ilość mieszanki dla ochrony
+środowiska (w kg)
+Region pochodzenia mieszanki dla ochrony środowiska3)
+Obszar źródłowy
+
+Miejsce zbioru, a w przypadku uprawianej mieszanki dla ochrony
+środowiska – dodatkowo miejsca rozmnożenia
+Termin i sposób zbioru mieszanki zbieranej bezpośrednio
+Rodzaj siedliska występującego w miejscu zbioru
+
+Rok zbioru mieszanki dla ochrony środowiska
+
+Miejscowość i data
+
+Podpis wnioskodawcy
+
+W przypadku gdy prowadzącym obrót jest osoba fizyczna prowadząca działalność gospodarczą, zamiast adresu i miejsca zamieszkania tej osoby należy podać miejsce i adres wykonywania działalności, jeżeli są inne niż adres i miejsce zamieszkania tej osoby.
+Niepotrzebne skreślić.
+Położenie regionu należy określić zgodnie z granicami jednostek zasadniczego trójstopniowego podziału terytorialnego państwa.

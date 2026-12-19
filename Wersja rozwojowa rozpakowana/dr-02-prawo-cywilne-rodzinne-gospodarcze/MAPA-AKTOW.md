@@ -15,6 +15,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | KC — zobowiązania / odpowiedzialność; przedawnienie roszczeń (faktura, cena, należność), odsetki za opóźnienie, odpowiedzialność deliktowa (wyrządzenie szkody, zniszczenie rzeczy, zalanie mieszkania przez sąsiada, odszkodowanie), kara umowna, bezpodstawne wzbogacenie, umowa pożyczki (zwrot pożyczki, pożyczka bez umowy na piśmie, pożyczyłem pieniądze) | `mod-KC-cywilne-zobowiazania-odpowiedzialnosc` | ✅ aktywny; fresh gate |
 | KC — konsumenckie; rękojmia i niezgodność towaru z umową (wada, odstąpienie od umowy, samochód używany z cofniętym licznikiem) | `mod-KC-konsumenckie` | ✅ aktywny; fresh gate |
 | KC — zlecenie i umowy o świadczenie usług (art. 734–751) | `mod-KC-zlecenie-uslugi` | ✅ aktywny; fresh gate |
+| KC — umowy nazwane: sprzedaż między przedsiębiorcami, rękojmia między przedsiębiorcami (kontrahent), dostawa, zamiana, dzierżawa, użyczenie, rachunek bankowy, komis, przewóz, przewoźnik, przesyłka, spedycja, spedytor, ładunek, przechowanie, hotel, rzeczy wniesione, skład, komisant, poręczenie, darowizna, odwołanie darowizny, niewdzięczność, użyczyłem, renta, dożywocie, ugoda | `mod-KC-umowy-nazwane` | ✅ aktywny; fresh gate (dodane 2026-12-19) |
 | KC — spadki, część główna | `mod-KC-spadki` | ✅ aktywny |
 | KC — zachowek / dział / rozrządzenia | `mod-KC-spadki-zachowek-dzial-rozrzadzenia` | ✅ aktywny |
 | KC — długi spadkowe / umowy / transgraniczne | `mod-KC-spadki-dlugi-umowy-transgraniczne` | ✅ aktywny; fresh gate UE |

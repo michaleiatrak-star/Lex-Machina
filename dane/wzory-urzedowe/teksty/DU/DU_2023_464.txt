@@ -1,0 +1,293 @@
+ŹRÓDŁO: Dz.U. 2023 poz. 464 (ELI DU/2023/464) - tekst jednolity; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2023/464/text.pdf
+SHA-256 PDF: 04dcda9f5802c25dc462768dbcce400feb17b29d2904188869a20e06a21375c8
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2023/464; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 10 marca 2023 r.
+Poz. 464
+OBWIESZCZENIE
+MINISTRA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI 1)
+z dnia 13 lutego 2023 r.
+w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Spraw Wewnętrznych
+w sprawie wzoru rocznego zestawienia zbiorczego przyczyn przebywania strażaków na zwolnieniach lekarskich
+1. Na podstawie art. 16 ust. 3 ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych
+aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst rozporządzenia Ministra Spraw Wewnętrznych z dnia 29 maja 2014 r. w sprawie wzoru rocznego zestawienia zbiorczego przyczyn przebywania strażaków na zwolnieniach lekarskich (Dz. U. z 2016 r. poz. 1467), z uwzględnieniem zmian wprowadzonych rozporządzeniem Ministra Spraw Wewnętrznych i Administracji z dnia 10 marca 2021 r. zmieniającym rozporządzenie w sprawie wzoru rocznego zestawienia zbiorczego przyczyn przebywania strażaków na zwolnieniach lekarskich
+(Dz. U. poz. 471).
+2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity rozporządzenia nie obejmuje § 2 i § 3 rozporządzenia Ministra Spraw Wewnętrznych i Administracji z dnia 10 marca 2021 r. zmieniającego rozporządzenie w sprawie
+wzoru rocznego zestawienia zbiorczego przyczyn przebywania strażaków na zwolnieniach lekarskich (Dz. U. poz. 471),
+które stanowią:
+„§ 2. Do rocznego zestawienia zbiorczego przyczyn przebywania strażaków na zwolnieniach lekarskich w 2020 r.
+przepisy rozporządzenia, o którym mowa w § 1, w brzmieniu nadanym niniejszym rozporządzeniem stosuje się od
+dnia 5 września 2020 r.
+§ 3. Rozporządzenie wchodzi w życie po upływie 7 dni od dnia ogłoszenia.”.
+Minister Spraw Wewnętrznych i Administracji: M. Kamiński
+
+Minister Spraw Wewnętrznych i Administracji kieruje działem administracji rządowej – sprawy wewnętrzne, na podstawie § 1 ust. 2
+pkt 2 rozporządzenia Prezesa Rady Ministrów z dnia 18 listopada 2019 r. w sprawie szczegółowego zakresu działania Ministra
+Spraw Wewnętrznych i Administracji (Dz. U. poz. 2264).
+
+Dziennik Ustaw
+
+– 2 –
+
+Poz. 464
+Załącznik do obwieszczenia Ministra Spraw Wewnętrznych
+i Administracji z dnia 13 lutego 2023 r. (Dz. U. poz. 464)
+
+ROZPORZĄDZENIE
+MINISTRA SPRAW WEWNĘTRZNYCH 1)
+z dnia 29 maja 2014 r.
+w sprawie wzoru rocznego zestawienia zbiorczego przyczyn przebywania strażaków na zwolnieniach lekarskich
+Na podstawie art. 105i ust. 3 ustawy z dnia 24 sierpnia 1991 r. o Państwowej Straży Pożarnej (Dz. U. z 2022 r. poz. 1969
+oraz z 2023 r. poz. 240 i 347) zarządza się, co następuje:
+§ 1. Wzór rocznego zestawienia zbiorczego przyczyn przebywania strażaków na zwolnieniach lekarskich określa
+załącznik do rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie z dniem 1 czerwca 2014 r.
+
+Obecnie działem administracji rządowej – sprawy wewnętrzne kieruje Minister Spraw Wewnętrznych i Administracji, na podstawie
+§ 1 ust. 2 pkt 2 rozporządzenia Prezesa Rady Ministrów z dnia 18 listopada 2019 r. w sprawie szczegółowego zakresu działania
+Ministra Spraw Wewnętrznych i Administracji (Dz. U. poz. 2264).
+
+Dziennik Ustaw
+
+– 3 –
+
+Załącznik do rozporządzenia Ministra Spraw
+Wewnętrznych z dnia 29 maja 2014 r. (Dz. U.
+Poz. 464
+z 2023 r. poz. …)2)
+Załącznik do rozporządzenia Ministra Spraw Wewnętrznych
+z dnia 29 maja 2014 r. (Dz. U. z 2023 r. poz. 464)2)
+
+WZÓR
+WZÓR
+ROCZNE ZESTAWIENIE ZBIORCZE PRZYCZYN PRZEBYWANIA STRAŻAKÓW
+NA ZWOLNIENIACH LEKARSKICH
+W ........................ ROKU
+
+Tabela nr 1
+
+Przeciętny stan osobowy strażaków w danym roku
+kalendarzowym1)
+
+Tabela nr 2
+
+Przyczyny przebywania strażaków na
+zwolnieniu lekarskim lub okoliczności
+ich przebywania na tym zwolnieniu
+choroba strażaka, w tym niemożność
+wykonywania zajęć służbowych z przyczyn
+określonych w art. 6 ust. 2 ustawy z dnia
+25 czerwca 1999 r. o świadczeniach
+pieniężnych z ubezpieczenia społecznego
+w razie choroby i macierzyństwa (Dz. U.
+z 2022 r. poz. 1732, 2140 i 2476)
+
+Liczba dni
+udzielonych
+zwolnień
+lekarskich
+ogółem
+
+Średnia liczba
+dni przebywania
+strażaków na
+zwolnieniu
+lekarskim2)
+
+Średnia roczna
+liczba godzin
+niewykonywania
+obowiązków
+przez strażaków3)
+
+− art. 105b ust. 2 pkt 1 ustawy z dnia
+24 sierpnia 1991 r. o Państwowej Straży
+Pożarnej, zwanej dalej „ustawą
+o Państwowej Straży Pożarnej”
+
+Ze zmianami wprowadzonymi przez § 1 rozporządzenia Ministra Spraw Wewnętrznych i Administracji z dnia
+10 marca 2021 r. zmieniającego rozporządzenie w sprawie wzoru rocznego zestawienia zbiorczego przyczyn
+przebywania strażaków na zwolnieniach lekarskich (Dz. U. poz. 471), które weszło w życie z dniem 24 marca
+2021 r.
+
+Ze zmianami wprowadzonymi przez § 1 rozporządzenia Ministra Spraw Wewnętrznych i Administracji z dnia 10 marca 2021 r.
+zmieniającego rozporządzenie w sprawie wzoru rocznego zestawienia zbiorczego przyczyn przebywania strażaków na zwolnieniach
+lekarskich (Dz. U. poz. 471), które weszło w życie z dniem 24 marca 2021 r.
+
+Dziennik Ustaw
+
+– 4 –
+
+Poz. 464
+
+oddanie krwi lub jej składników
+w jednostkach organizacyjnych
+publicznej służby krwi lub okresowe
+badanie lekarskie dawców krwi
+− art. 105b ust. 2 pkt 2 ustawy
+o Państwowej Straży Pożarnej
+konieczność osobistego sprawowania
+opieki nad chorym dzieckiem własnym
+lub małżonka strażaka, dzieckiem
+przysposobionym, dzieckiem obcym
+przyjętym na wychowanie i utrzymanie, do
+ukończenia przez nie 14. roku życia3)
+
+− art. 105b ust. 2 pkt 3 ustawy
+o Państwowej Straży Pożarnej
+
+konieczność osobistego sprawowania opieki
+nad chorym członkiem rodziny
+− art. 105b ust. 2 pkt 4 ustawy
+o Państwowej Straży Pożarnej
+
+konieczność osobistego sprawowania opieki
+nad dzieckiem własnym lub małżonka
+strażaka, dzieckiem przysposobionym,
+dzieckiem obcym przyjętym na wychowanie
+i utrzymanie, do ukończenia przez nie 8. roku
+życia4)
+− art. 105b ust. 2 pkt 5 ustawy
+o Państwowej Straży Pożarnej
+wypadek pozostający w związku
+z pełnieniem służby
+
+− art. 105b ust. 5 pkt 1 ustawy
+o Państwowej Straży Pożarnej
+choroba powstała w związku ze
+szczególnymi właściwościami lub
+warunkami służby
+
+− art. 105b ust. 5 pkt 2 ustawy
+o Państwowej Straży Pożarnej
+
+Obecnie: dzieckiem przyjętym na wychowanie i utrzymanie, do ukończenia przez nie 14. roku życia, na podstawie
+art. 7 pkt 1 ustawy z dnia 15 maja 2015 r. o zmianie ustawy o świadczeniach pieniężnych z ubezpieczenia
+społecznego w razie choroby i macierzyństwa oraz niektórych innych ustaw (Dz. U. poz. 1066), która weszła
+w życie z dniem 1 stycznia 2016 r.; wszedł w życie z dniem 14 sierpnia 2015 r.
+Obecnie: dzieckiem przyjętym na wychowanie i utrzymanie, do ukończenia przez nie 8. roku życia, na podstawie
+Obecnie:
+przyjętym
+na wychowanie
+i utrzymanie,
+art. 7dzieckiem
+pkt 1 ustawy,
+o której
+mowa w odnośniku
+3. do ukończenia przez nie 14. roku życia, na podstawie art. 7 pkt 1 ustawy
+
+z dnia 15 maja 2015 r. o zmianie ustawy o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa
+oraz niektórych innych ustaw (Dz. U. poz. 1066), która weszła w życie z dniem 1 stycznia 2016 r.; wszedł w życie z dniem 14 sierpnia 2015 r.
+Obecnie: dzieckiem przyjętym na wychowanie i utrzymanie, do ukończenia przez nie 8. roku życia, na podstawie art. 7 pkt 1 ustawy,
+o której mowa w odnośniku 3.
+
+Dziennik Ustaw
+
+– 5 –
+
+Poz. 464
+
+wypadek w drodze do miejsca pełnienia
+służby lub w drodze powrotnej ze służby
+− art. 105b ust. 5 pkt 3 ustawy
+o Państwowej Straży Pożarnej
+choroba przypadająca w czasie ciąży
+− art. 105b ust. 5 pkt 4 ustawy
+o Państwowej Straży Pożarnej
+poddanie się niezbędnym badaniom
+lekarskim przewidzianym dla kandydatów na
+dawców komórek, tkanek i narządów oraz
+poddanie się zabiegowi pobrania komórek,
+tkanek i narządów
+− art. 105b ust. 5 pkt 5 ustawy
+o Państwowej Straży Pożarnej
+przebywanie na obserwacji w podmiocie
+leczniczym w wyniku skierowania przez
+komisję lekarską
+
+− art. 105b ust. 5 pkt 7 ustawy
+o Państwowej Straży Pożarnej
+stwierdzenie zakażenia lub zachorowania
+na chorobę, o której mowa w przepisach
+o zapobieganiu oraz zwalczaniu zakażeń
+i chorób zakaźnych u ludzi, przy czym
+stwierdzone zakażenie lub zachorowanie
+powstało w związku z wykonywaniem
+zadań służbowych w okresie ogłoszenia
+stanu zagrożenia epidemicznego lub stanu
+epidemii z powodu tej choroby
+– art. 105b ust. 5 pkt 8 ustawy
+o Państwowej Straży Pożarnej
+RAZEM (lp. 1–10b)
+ŚREDNIA (lp. 1–10b)
+
+przyczyny wskazane w punktach 1–10 tabeli,
+o ile zaistniały podczas oddelegowania
+strażaka do realizacji zadania poza granicami
+państwa w grupie ratowniczej, o której mowa
+w art. 49b ust. 1 pkt 1 ustawy o Państwowej
+Straży Pożarnej
+– art. 105b ust. 6 pkt 1 ustawy
+o Państwowej Straży Pożarnej
+
+––––––
+––––––
+
+Dziennik Ustaw
+
+– 6 –
+
+Poz. 464
+
+okoliczności zaistniałe w wyniku
+popełnienia przez inną osobę umyślnego
+czynu zabronionego w związku
+z wykonywaniem przez strażaka
+czynności służbowych, stwierdzonego
+orzeczeniem wydanym przez uprawniony
+organ
+− art. 105b ust. 6 pkt 2 ustawy
+o Państwowej Straży Pożarnej
+czyny o charakterze bohaterskim
+dokonane w szczególnie niebezpiecznych
+warunkach, z wykazaniem wyjątkowej
+odwagi, z narażeniem życia lub zdrowia,
+w obronie prawa, nienaruszalności granic
+państwowych, życia, mienia lub
+bezpieczeństwa obywateli
+− art. 105b ust. 6 pkt 3 ustawy
+o Państwowej Straży Pożarnej
+podleganie obowiązkowej kwarantannie,
+izolacji lub izolacji w warunkach
+domowych, o których mowa w przepisach
+o zapobieganiu oraz zwalczaniu zakażeń
+i chorób zakaźnych u ludzi, jeżeli
+podleganie tej kwarantannie lub izolacji
+powstało w związku z wykonywaniem
+zadań służbowych w okresie ogłoszenia
+stanu zagrożenia epidemicznego lub stanu
+epidemii z powodu tej choroby
+– art. 105b ust. 6 pkt 4 ustawy
+o Państwowej Straży Pożarnej
+
+RAZEM (lp. 11–14)
+ŚREDNIA (lp. 11–14)
+
+––––––
+––––––
+
+Przeciętny stan osobowy strażaków w danym roku kalendarzowym rozumiany jako średnia arytmetyczna
+stanów osobowych strażaków z poszczególnych miesięcy roku, wykazywany w sprawozdawczości
+budżetowej o zatrudnieniu i wynagrodzeniach za okres od początku roku do końca IV kwartału danego roku
+kalendarzowego.
+Średnia liczba dni przebywania strażaków na zwolnieniu lekarskim rozumiana jako iloraz liczby dni
+zwolnień lekarskich udzielonych strażakom przez przeciętny stan osobowy strażaków w danym roku
+kalendarzowym.
+Średnia roczna liczba godzin niewykonywania obowiązków przez strażaków rozumiana jako iloraz czasu
+służby, od której strażacy zostali zwolnieni na podstawie udzielonych im zwolnień lekarskich – wyrażonego
+w godzinach obowiązującego czasu służby – przez przeciętny stan osobowy strażaków w danym roku
+kalendarzowym wskazany w tabeli nr 1.

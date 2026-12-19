@@ -1,5 +1,6 @@
 # CHANGELOG — dr-04-prawo-pracy-zus-swiadczenia
 
+- 3.84 (2026-12-19): WZORY-URZEDOWE.md dziedziny: wzory z rozporządzeń (rejestr JUR:wzory-urzedowe, ELI), czytane przez indeks prawa aplikacji z codzienną kontrolą zmian; odesłanie w SKILL.md
 - 3.83 (2026-12-19): MAPA-AKTOW typowe sprawy: podleganie ubezpieczeniom z umowy zlecenia (odwołanie od decyzji ZUS), orzeczenie o stopniu niepełnosprawności
 - 3.82 (2026-12-19): MAPA-AKTOW: wiersz KP o rozwiązaniu umowy — konkretna i rzeczywista przyczyna wypowiedzenia (np. utrata zaufania) — dobór modułu przez aplikację; bez zmian treści prawa
 - 3.81 (2026-12-18): Nowelizacja 2026/1713: SUS [OD 2027-12-17] art. 24 ust. 6a, 50; FUS [OD 2027-09-17] art. 139 ust. 1 pkt 2ca (potrącenie zaległych składek zdrowotnych); nagłówki 18 modułów, katalog t.j.; migawka zamknięta

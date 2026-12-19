@@ -1,0 +1,437 @@
+ŹRÓDŁO: Dz.U. 2015 poz. 1677 (ELI DU/2015/1677) - zmiana po t.j.; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2015/1677/text.pdf
+SHA-256 PDF: c62bcaa08828d463a5d91b9cc377770647a913ea210576f14c16c7afd77c6168
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2015/1677; wzory_urzedowe.py sprawdz --online)
+
+Dokument podpisany
+przez Marek Głuch
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 23 października 2015 r.
+Poz. 1677
+
+RO ZP O R ZĄ D ZE N I E
+RA DY M I NI S TR Ó W
+
+z dnia 21 października 2015 r.
+
+zmieniające rozporządzenie w sprawie realizacji przez Agencję Rynku Rolnego zadań związanych z ustanowieniem
+dalszych tymczasowych nadzwyczajnych środków wsparcia dla producentów niektórych owoców i warzyw
+w związku z zakazem ich przywozu z Unii Europejskiej do Federacji Rosyjskiej
+
+Na podstawie art. 12a ust. 1 ustawy z dnia 11 marca 2004 r. o Agencji Rynku Rolnego i organizacji niektórych rynków rolnych (Dz. U. z 2012 r. poz. 633, z późn. zm.1)) zarządza się, co następuje:
+
+§ 1. W rozporządzeniu Rady Ministrów z dnia 23 października 2014 r. w sprawie realizacji przez Agencję Rynku
+Rolnego zadań związanych z ustanowieniem dalszych tymczasowych nadzwyczajnych środków wsparcia dla producentów
+niektórych owoców i warzyw w związku z zakazem ich przywozu z Unii Europejskiej do Federacji Rosyjskiej (Dz. U.
+poz. 1468 oraz z 2015 r. poz. 209) wprowadza się następujące zmiany:
+w § 4:
+
+ust. 2 otrzymuje brzmienie:
+
+„2. Wsparcie jest udzielane za przeprowadzenie operacji wycofania z rynku produktów w okresie,
+o którym mowa w art. 1 ust. 3 lit. c rozporządzenia nr 1031/2014, jeżeli zostały spełnione warunki w nim określone.”,
+
+b) w ust. 6 pkt 1 i 2 otrzymują brzmienie:
+
+20 000 ton – w przypadku podmiotu, o którym mowa w ust. 1 pkt 1, albo
+
+500 ton – w przypadku podmiotu, o którym mowa w ust. 1 pkt 2”;
+
+w § 5:
+
+ust. 1 otrzymuje brzmienie:
+
+„1. Maksymalna ilość produktów, która może zostać objęta operacjami, za które może przysługiwać
+wsparcie, wynosi w przypadku produktów, o których mowa w art. 1 ust. 2:
+lit. a, b, d, f oraz g rozporządzenia nr 1031/2014 – 31 500 ton;
+
+lit. c, e, h oraz l rozporządzenia nr 1031/2014 – 3000 ton;
+
+lit. i oraz j rozporządzenia nr 1031/2014 – 296 200 ton;
+
+lit. k oraz m rozporządzenia nr 1031/2014 – 1750 ton;
+
+lit. s rozporządzenia nr 1031/2014 – 1900 ton.”,
+
+b) w ust. 2 pkt 2 otrzymuje brzmienie:
+
+wysokości współczynnika przydziału stosowanego w odniesieniu do ilości produktów wynikających
+z powiadomień złożonych w tym dniu oraz w okresie ostatnich pięciu dni poprzedzających ten dzień.”,
+
+Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2012 r. poz. 1512, z 2014 r. poz. 1146 oraz z 2015 r.
+poz. 1419.
+
+Dziennik Ustaw
+
+Poz. 1677
+
+ust. 4 i 5 otrzymują brzmienie:
+
+„4. Współczynnik przydziału, o którym mowa w ust. 2 pkt 2, stanowi iloraz różnicy między ilością,
+o której mowa w ust. 1, a sumą ilości produktów wynikających z powiadomień złożonych przed piątym dniem
+poprzedzającym dzień, o którym mowa w ust. 2, oraz sumy ilości produktów wynikających z powiadomień złożonych w tym dniu oraz w okresie ostatnich pięciu dni poprzedzających ten dzień.
+
+5. Do objęcia operacją kwalifikuje się ilość produktów wynikająca z powiadomienia, przy czym
+w przypadku operacji objętej powiadomieniem złożonym w dniu, o którym mowa w ust. 2, albo w okresie ostatnich pięciu dni poprzedzających ten dzień do objęcia tą operacją kwalifikuje się ilość produktów stanowiąca iloczyn ilości produktów wynikającej z tego powiadomienia oraz współczynnika przydziału, o którym mowa
+w ust. 2 pkt 2.”,
+d) uchyla się ust. 6–9;
+
+po § 5 dodaje się § 5a–5c w brzmieniu:
+
+„§ 5a. 1. Jeżeli informacja, o której mowa w § 5 ust. 2, zostanie podana do publicznej wiadomości do dnia
+4 stycznia 2016 r., a ilość produktów objęta operacjami przeprowadzonymi do tego dnia okaże się mniejsza niż ilość
+tych produktów kwalifikująca się do objęcia operacjami zaplanowanymi do przeprowadzenia do tego dnia, Prezes
+Agencji w dniu 11 stycznia 2016 r. poda do publicznej wiadomości na stronie internetowej Agencji informację o:
+
+ilości tych produktów, jaka pozostała do wykorzystania w ramach limitu określonego w § 5 ust. 1, stanowiącej
+różnicę między ilością produktów kwalifikującą się do objęcia operacjami zaplanowanymi do przeprowadzenia
+do dnia 4 stycznia 2016 r. a ilością produktów objętą operacjami przeprowadzonymi do tego dnia;
+
+możliwości złożenia przez podmioty, o których mowa w § 4 ust. 1, dodatkowych powiadomień dotyczących
+operacji obejmujących te produkty.
+
+2. Podmiot, o którym mowa w § 4 ust. 1, składa powiadomienie, o którym mowa w ust. 1 pkt 2, do dyrektora
+oddziału terenowego Agencji właściwego ze względu na miejsce zamieszkania albo siedzibę tego podmiotu, nie później niż 7 dni przed dniem planowanego przeprowadzenia tej operacji. Przepisy § 4 ust. 4–9 stosuje się odpowiednio.
+
+3. W dniu, w którym suma ilości produktów wynikających z powiadomień, o których mowa w ust. 1 pkt 2,
+przekroczy ilość podaną do publicznej wiadomości na podstawie ust. 1 pkt 1, Prezes Agencji poda do publicznej
+wiadomości na stronie internetowej Agencji informację o:
+
+zakończeniu przyjmowania powiadomień, o których mowa w ust. 1 pkt 2;
+
+wysokości współczynnika przydziału stosowanego w odniesieniu do ilości produktów wynikających
+z powiadomień, o których mowa w ust. 1 pkt 2, złożonych w tym dniu oraz w okresie ostatnich pięciu dni poprzedzających ten dzień.
+
+4. Powiadomienie, o którym mowa w ust. 1 pkt 2, złożone po dniu, o którym mowa w ust. 3, nie podlega rozpatrzeniu i nie jest uwzględniane przy udzielaniu wsparcia.
+
+5. Współczynnik przydziału, o którym mowa w ust. 3 pkt 2, stanowi iloraz różnicy między ilością, o której
+mowa w ust. 1 pkt 1, a sumą ilości produktów wynikających z powiadomień, o których mowa w ust. 1 pkt 2, złożonych przed piątym dniem poprzedzającym dzień, o którym mowa w ust. 3, oraz sumy ilości produktów wynikających
+z powiadomień, o których mowa w ust. 1 pkt 2, złożonych w tym dniu oraz w okresie ostatnich pięciu dni poprzedzających ten dzień.
+
+6. Do objęcia operacją kwalifikuje się ilość produktów wynikająca z powiadomienia, o którym mowa w ust. 1
+pkt 2, przy czym w przypadku operacji objętej tym powiadomieniem złożonym w dniu, o którym mowa w ust. 3, albo w okresie ostatnich pięciu dni poprzedzających ten dzień do objęcia tą operacją kwalifikuje się ilość produktów
+stanowiąca iloczyn ilości produktów wynikającej z tego powiadomienia oraz współczynnika przydziału, o którym
+mowa w ust. 3 pkt 2.
+
+§ 5b. 1. Jeżeli informacja, o której mowa w § 5 ust. 2, zostanie podana do publicznej wiadomości w terminie od
+dnia 5 stycznia 2016 r. do dnia 22 kwietnia 2016 r. albo informacja, o której mowa w § 5a ust. 3, zostanie podana do
+publicznej wiadomości do dnia 22 kwietnia 2016 r., a ilość produktów objęta operacjami przeprowadzonymi do dnia
+22 kwietnia 2016 r. okaże się mniejsza niż ilość tych produktów kwalifikująca się do objęcia operacjami zaplanowanymi do przeprowadzenia do tego dnia, Prezes Agencji w dniu 29 kwietnia 2016 r. poda do publicznej wiadomości
+na stronie internetowej Agencji informację o:
+
+ilości tych produktów, jaka pozostała do wykorzystania w ramach limitu określonego w § 5 ust. 1, stanowiącej
+różnicę między ilością produktów kwalifikującą się do objęcia operacjami zaplanowanymi do przeprowadzenia
+do dnia 22 kwietnia 2016 r. a ilością produktów objętą operacjami przeprowadzonymi do tego dnia;
+
+Dziennik Ustaw
+
+Poz. 1677
+
+możliwości złożenia przez podmioty, o których mowa w § 4 ust. 1, dodatkowych powiadomień dotyczących
+operacji obejmujących te produkty.
+
+2. Podmiot, o którym mowa w § 4 ust. 1, składa powiadomienie, o którym mowa w ust. 1 pkt 2, do dyrektora
+oddziału terenowego Agencji właściwego ze względu na miejsce zamieszkania albo siedzibę tego podmiotu, nie później niż 7 dni przed dniem planowanego przeprowadzenia tej operacji. Przepisy § 4 ust. 4–9 stosuje się odpowiednio.
+
+3. W dniu, w którym suma ilości produktów wynikających z powiadomień, o których mowa w ust. 1 pkt 2,
+przekroczy ilość podaną do publicznej wiadomości na podstawie ust. 1 pkt 1, Prezes Agencji poda do publicznej
+wiadomości na stronie internetowej Agencji informację o:
+
+zakończeniu przyjmowania powiadomień, o których mowa w ust. 1 pkt 2;
+
+wysokości współczynnika przydziału stosowanego w odniesieniu do ilości produktów wynikających
+z powiadomień, o których mowa w ust. 1 pkt 2, złożonych w tym dniu oraz w okresie ostatnich pięciu dni poprzedzających ten dzień.
+
+4. Powiadomienie, o którym mowa w ust. 1 pkt 2, złożone po dniu, o którym mowa w ust. 3, nie podlega rozpatrzeniu i nie jest uwzględniane przy udzielaniu wsparcia.
+
+5. Współczynnik przydziału, o którym mowa w ust. 3 pkt 2, stanowi iloraz różnicy między ilością, o której
+mowa w ust. 1 pkt 1, a sumą ilości produktów wynikających z powiadomień, o których mowa w ust. 1 pkt 2, złożonych przed piątym dniem poprzedzającym dzień, o którym mowa w ust. 3, oraz sumy ilości produktów wynikających
+z powiadomień, o których mowa w ust. 1 pkt 2, złożonych w tym dniu oraz w okresie ostatnich pięciu dni poprzedzających ten dzień.
+
+6. Do objęcia operacją kwalifikuje się ilość produktów wynikająca z powiadomienia, o którym mowa w ust. 1
+pkt 2, przy czym w przypadku operacji objętej tym powiadomieniem złożonym w dniu, o którym mowa w ust. 3, albo w okresie ostatnich pięciu dni poprzedzających ten dzień do objęcia tą operacją kwalifikuje się ilość produktów
+stanowiąca iloczyn ilości produktów wynikającej z tego powiadomienia oraz współczynnika przydziału, o którym
+mowa w ust. 3 pkt 2.
+§ 5c. Współczynniki przydziału, o których mowa w § 5 ust. 2 pkt 2, § 5a ust. 3 pkt 2 oraz § 5b ust. 3 pkt 2, zaokrągla się do drugiej cyfry po przecinku:
+
+w dół – jeżeli trzecia cyfra po przecinku jest mniejsza niż 5 albo
+
+w górę – jeżeli trzecia cyfra po przecinku należy do przedziału od 5 do 9.”;
+
+w § 6 w ust. 1 wprowadzenie do wyliczenia otrzymuje brzmienie:
+
+„Operacja wycofania z rynku produktów polega na przekazaniu tych produktów jednostce organizacyjnej lub osobie
+fizycznej, których rejestr prowadzi Prezes Agencji na podstawie art. 12 ust. 5 ustawy z dnia 19 grudnia 2003 r.
+o organizacji rynków owoców i warzyw oraz rynku chmielu (Dz. U. z 2011 r. Nr 145, poz. 868, z późn. zm.2)) lub
+art. 24 ust. 1 ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii (Dz. U. poz. 478), z tym że
+w przypadku operacji wycofania z rynku produktów w celu innym niż bezpłatna dystrybucja, o której mowa w art. 34
+ust. 4 rozporządzenia nr 1308/2013, produkty te mogą być przekazane wyłącznie:”;
+
+w § 8 ust. 2 otrzymuje brzmienie:
+
+„2. Przy obliczaniu wysokości wsparcia uwzględnia się ilość produktów objętych operacją, nie większą jednak
+niż ilość produktów kwalifikująca się do objęcia tą operacją zgodnie odpowiednio z § 5 ust. 5, § 5a ust. 6 albo § 5b
+ust. 6.”;
+
+§ 10 otrzymuje brzmienie:
+
+„§ 10. Środki z tytułu wsparcia wypłaca Agencja, w terminie określonym w art. 11 lit. c rozporządzenia
+nr 1031/2014.”;
+
+załącznik nr 1 do rozporządzenia otrzymuje brzmienie określone w załączniku nr 1 do niniejszego rozporządzenia;
+
+załącznik nr 3 do rozporządzenia otrzymuje brzmienie określone w załączniku nr 2 do niniejszego rozporządzenia.
+
+§ 2. Do wsparcia za operacje wycofania z rynku, o którym mowa w art. 33 ust. 3 akapit pierwszy lit. f rozporządzenia
+Parlamentu Europejskiego i Rady (UE) nr 1308/2013 z dnia 17 grudnia 2013 r. ustanawiającego wspólną organizację rynków produktów rolnych oraz uchylającego rozporządzenia Rady (EWG) nr 922/72, (EWG) nr 234/79, (WE) nr 1037/2001
+i (WE) nr 1234/2007 (Dz. Urz. UE L 347 z 20.12.2013, str. 671, z późn. zm.), przeprowadzone w okresie, o którym mowa
+
+Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2012 r. poz. 243 i 1258, z 2014 r. poz. 1662 oraz
+z 2015 r. poz. 308 i 1419.
+
+Dziennik Ustaw
+
+Poz. 1677
+
+w art. 1 ust. 3 lit. b rozporządzenia delegowanego Komisji (UE) nr 1031/2014 z dnia 29 września 2014 r. ustanawiającego
+dalsze tymczasowe nadzwyczajne środki wsparcia producentów niektórych owoców i warzyw (Dz. Urz. UE L 284
+z 30.09.2014, str. 22, z późn. zm.), stosuje się przepisy dotychczasowe.
+§ 3. Rozporządzenie wchodzi w życie po upływie 7 dni od dnia ogłoszenia.
+
+Prezes Rady Ministrów: E. Kopacz
+
+Dziennik Ustaw
+
+Poz. 1677
+
+Załączniki do rozporządzenia Rady Ministrów z dnia
+21 października 2015 r. (poz. 1677)
+
+Załącznik nr 1
+
+MAKSYMALNE PLONY UZYSKIWANE Z UPRAW OWOCÓW I WARZYW OBJĘTYCH WSPARCIEM
+
+Produkt
+
+1 pomidory kod CN 0702 00 00; pod osłonami
+
+Maksymalny
+plon w dt/ha
+
+3 300
+
+2 pomidory kod CN 0702 00 00; w gruncie
+
+3 marchew kod CN 0706 10 00;
+
+4 kapusta kod CN 0704 90 10;
+
+5 papryka słodka kod CN 0709 60 10; pod osłonami
+
+1 100
+
+6 papryka słodka kod CN 0709 60 10; w gruncie
+
+7 kalafior kod CN 0704 10 00;
+
+8 brokuły kod CN 0704 10 00;
+
+9 ogórki kod CN 0707 00 05; pod osłonami
+
+2 700
+
+10 ogórki kod CN 0707 00 05; w gruncie
+
+11 korniszony kod CN 0707 00 90;
+
+12 pieczarki kod CN 0709 51 00;
+13 jabłka kod CN 0808 10;
+14 gruszki kod CN 0808 30;
+15 śliwki kod CN 0809 40;
+
+16 maliny i jeżyny kod CN 0810 20;
+
+15 500
+
+18 porzeczki białe kod CN 0810 30;
+
+19 porzeczki czerwone kod CN 0810 30;
+
+20 agrest kod CN 0810 30;
+
+21 pozostałe owoce z rodzaju Vaccinium kod CN 0810 40;
+
+22 winogrona kod CN 0806 10 10;
+
+23 brzoskwinie kod CN 0809 30
+
+17 porzeczki czarne kod CN 0810 30;
+
+Dziennik Ustaw
+
+Poz. 1677
+Załącznik nr 2
+
+Produkt
+
+MAKSYMALNY POZIOM WSPARCIA W PRZELICZENIU NA 1 HA UPRAW, Z KTÓRYCH POCHODZĄ
+PRODUKTY OBJĘTE OPERACJĄ WYCOFANIA Z RYNKU
+Maksymalny poziom
+wsparcia na 1 ha
+w odniesieniu do operacji
+wycofania z rynku
+produktów
+z przeznaczeniem na
+bezpłatną dystrybucję
+(w euro)
+
+Maksymalny poziom
+wsparcia na 1 ha
+w odniesieniu do operacji
+wycofania z rynku
+produktów
+z przeznaczeniem na cele
+inne niż bezpłatna
+dystrybucja (w euro)
+
+pomidory kod CN 0702 00 00; pod osłonami
+
+90 585,00
+
+60 390,00
+
+pomidory kod CN 0702 00 00; w gruncie
+
+11 638,80
+
+7 759,20
+
+marchew kod CN 0706 10 00;
+
+7 391,37
+
+4 927,58
+
+kapusta kod CN 0704 90 10;
+
+4 270,35
+
+2 851,80
+
+papryka słodka kod CN 0709 60 10; pod osłonami
+
+48 840,00
+
+33 000,00
+
+papryka słodka kod CN 0709 60 10; w gruncie
+
+19 980,00
+
+13 500,00
+
+kalafior kod CN 0704 10 00;
+
+5 522,88
+
+3 703,04
+
+brokuły kod CN 0704 10 00;
+
+5 522,88
+
+3 703,04
+
+ogórki kod CN 0707 00 05; pod osłonami
+
+64 800,00
+
+43 200,00
+
+ogórki kod CN 0707 00 05; w gruncie
+
+6 744,00
+
+4 496,00
+
+korniszony kod CN 0707 00 90;
+
+6 744,00
+
+4 496,00
+
+pieczarki kod CN 0709 51 00;
+
+681 845,00
+
+454 615,00
+
+jabłka kod CN 0808 10;
+
+5 195,88
+
+4 045,32
+
+gruszki kod CN 0808 30;
+
+2 718,90
+
+1 812,60
+
+śliwki kod CN 0809 40;
+
+3 060,00
+
+1 836,00
+
+maliny i jeżyny kod CN 0810 20;
+
+854,92
+
+569,50
+
+porzeczki czarne kod CN 0810 30;
+
+867,68
+
+578,00
+
+porzeczki białe kod CN 0810 30;
+
+944,24
+
+629,00
+
+porzeczki czerwone kod CN 0810 30;
+
+944,24
+
+629,00
+
+agrest kod CN 0810 30;
+
+1 148,40
+
+765,00
+
+pozostałe owoce z rodzaju Vaccinium
+kod CN 0810 40;
+
+370,04
+
+246,50
+
+winogrona kod CN 0806 10 10;
+
+1 566,40
+
+1 044,40
+
+brzoskwinie kod CN 0809 30
+
+5 380,00
+
+5 380,00

@@ -1,0 +1,321 @@
+ŹRÓDŁO: Dz.U. 2023 poz. 1819 (ELI DU/2023/1819) - tekst jednolity; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2023/1819/text.pdf
+SHA-256 PDF: 3888e16887870ead57dd73083ff3a8bed62616d46dd818be097e0e879f6bb4e4
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2023/1819; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 7 września 2023 r.
+Poz. 1819
+OBWIESZCZENIE
+MINISTRA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI 1)
+z dnia 8 sierpnia 2023 r.
+w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Spraw Wewnętrznych w sprawie wzoru
+rocznego zestawienia zbiorczego przyczyn przebywania policjantów na zwolnieniach lekarskich
+1. Na podstawie art. 16 ust. 3 ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych
+aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst rozporządzenia Ministra Spraw Wewnętrznych z dnia 29 maja 2014 r. w sprawie wzoru rocznego zestawienia zbiorczego przyczyn przebywania policjantów na zwolnieniach lekarskich (Dz. U. z 2016 r. poz. 1064), z uwzględnieniem zmian wprowadzonych rozporządzeniem Ministra Spraw Wewnętrznych i Administracji z dnia 10 marca 2021 r. zmieniającym rozporządzenie w sprawie wzoru rocznego zestawienia zbiorczego przyczyn przebywania policjantów na zwolnieniach lekarskich
+(Dz. U. poz. 465).
+2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity rozporządzenia nie obejmuje § 2 i § 3 rozporządzenia Ministra Spraw Wewnętrznych i Administracji z dnia 10 marca 2021 r. zmieniającego rozporządzenie w sprawie
+wzoru rocznego zestawienia zbiorczego przyczyn przebywania policjantów na zwolnieniach lekarskich (Dz. U. poz. 465),
+które stanowią:
+„§ 2. Do rocznego zestawienia zbiorczego przyczyn przebywania policjantów na zwolnieniach lekarskich w 2020 r.
+przepisy rozporządzenia, o którym mowa w § 1, w brzmieniu nadanym niniejszym rozporządzeniem stosuje się od dnia
+5 września 2020 r.
+§ 3. Rozporządzenie wchodzi w życie po upływie 7 dni od dnia ogłoszenia.”.
+Minister Spraw Wewnętrznych i Administracji: wz. M. Wąsik
+
+Minister Spraw Wewnętrznych i Administracji kieruje działem administracji rządowej – sprawy wewnętrzne, na podstawie § 1 ust. 2
+pkt 2 rozporządzenia Prezesa Rady Ministrów z dnia 18 listopada 2019 r. w sprawie szczegółowego zakresu działania Ministra
+Spraw Wewnętrznych i Administracji (Dz. U. poz. 2264).
+
+Dziennik Ustaw
+
+Poz. 1819
+Załącznik do obwieszczenia Ministra Spraw Wewnętrznych
+i Administracji z dnia 8 sierpnia 2023 r. (Dz. U. poz. 1819)
+
+ROZPORZĄDZENIE
+MINISTRA SPRAW WEWNĘTRZNYCH 1)
+z dnia 29 maja 2014 r.
+w sprawie wzoru rocznego zestawienia zbiorczego przyczyn przebywania policjantów na zwolnieniach lekarskich
+Na podstawie art. 121i ust. 3 ustawy z dnia 6 kwietnia 1990 r. o Policji (Dz. U. z 2023 r. poz. 171, z późn. zm.2)) zarządza się, co następuje:
+§ 1. Wzór rocznego zestawienia zbiorczego przyczyn przebywania policjantów na zwolnieniach lekarskich określa załącznik do rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie z dniem 1 czerwca 2014 r.
+
+Obecnie działem administracji rządowej – sprawy wewnętrzne kieruje Minister Spraw Wewnętrznych i Administracji, na podstawie
+§ 1 ust. 2 pkt 2 rozporządzenia Prezesa Rady Ministrów z dnia 18 listopada 2019 r. w sprawie szczegółowego zakresu działania
+Ministra Spraw Wewnętrznych i Administracji (Dz. U. poz. 2264).
+Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2022 r. poz. 2600 oraz z 2023 r. poz. 185, 240, 289,
+347, 535, 641 i 1088.
+
+Dziennik Ustaw
+
+Poz. 1819
+
+Załącznik do rozporządzenia Ministra Spraw Wewnętrznych
+z dnia 29 maja 2014 r. (Dz. U. z 2023 r. poz. 1819)3)
+
+Załącznik do rozporządzenia Ministra Spraw Wewnętrznych
+z dnia 29 maja 2014 r. (Dz. U. z 2023 r. poz. …)3)
+
+WZÓR
+WZÓR
+
+ROCZNE
+ZESTAWIENIE
+PRZYCZYNPRZEBYWANIA
+PRZEBYWANIA
+ROCZNE
+ZESTAWIENIEZBIORCZE
+ZBIORCZE PRZYCZYN
+POLICJANTÓW
+ZWOLNIENIACH
+LEKARSKICH
+........................
+ROKU
+POLICJANTÓW NA ZWOLNIENIACH LEKARSKICH W ........................
+ROKU
+Tabela nr 1
+Przeciętny stan
+kalendarzowym1)
+
+osobowy
+
+policjantów
+
+danym
+
+roku
+
+Tabela nr 2
+Przyczyny przebywania policjantów na
+zwolnieniu lekarskim lub okoliczności ich
+przebywania na tym zwolnieniu
+
+choroba policjanta, w tym niemożność
+wykonywania zajęć służbowych z przyczyn
+określonych w art. 6 ust. 2 ustawy z dnia
+25 czerwca 1999 r. o świadczeniach
+pieniężnych z ubezpieczenia społecznego
+w razie choroby i macierzyństwa (Dz. U.
+z 2022 r. poz. 1732, 2140 i 2476 oraz
+z 2023 r. poz. 641)
+
+Średnia liczba dni
+przebywania
+policjantów na
+zwolnieniu
+lekarskim2)
+
+Średnia roczna
+liczba godzin
+niewykonywania
+obowiązków przez
+policjantów3)
+
+– art. 121b ust. 2 pkt 1 ustawy z dnia
+6 kwietnia 1990 r. o Policji, zwanej dalej
+„ustawą o Policji”
+oddanie krwi lub jej składników w jednostkach
+organizacyjnych publicznej służby krwi lub
+okresowe badanie lekarskie dawców krwi
+– art. 121b ust. 2 pkt 2 ustawy o Policji
+konieczność osobistego sprawowania opieki
+nad chorym dzieckiem własnym lub małżonka
+policjanta, dzieckiem przysposobionym,
+dzieckiem obcym przyjętym na wychowanie
+i utrzymanie, do ukończenia przez nie 14. roku
+życia4)
+– art. 121b ust. 2 pkt 3 ustawy o Policji
+
+Ze zmianami wprowadzonymi przez § 1 rozporządzenia Ministra Spraw Wewnętrznych i Administracji z dnia
+10 marca
+2021 r. zmieniającego
+w sprawie
+wzoru
+rocznego zestawienia
+zbiorczego
+Ze zmianami
+wprowadzonymi
+przez § 1 rozporządzenie
+rozporządzenia Ministra
+Spraw
+Wewnętrznych
+i Administracji
+z dnia przyczyn
+10 marca 2021 r.
+przebywania policjantów na zwolnieniach lekarskich (Dz. U. poz. 465), które weszło w życie z dniem 23 marca
+zmieniającego rozporządzenie w sprawie wzoru rocznego zestawienia zbiorczego przyczyn przebywania policjantów na zwolnie2021 r.
+niach
+4) lekarskich (Dz. U. poz. 465), które weszło w życie z dniem 23 marca 2021 r.
+Obecnie: dzieckiem przyjętym na wychowanie i utrzymanie, do ukończenia przez nie 14. roku życia, na podstawie
+Obecnie: dzieckiem przyjętym na wychowanie i utrzymanie, do ukończenia przez nie 14. roku życia, na podstawie art. 4 pkt 1 ustawy
+art. 4 pkt 1 ustawy z dnia 15 maja 2015 r. o zmianie ustawy o świadczeniach pieniężnych z ubezpieczenia
+z dnia 15
+maja 2015 r.worazie
+zmianie
+ustawyi macierzyństwa
+o świadczeniachoraz
+pieniężnych
+z ubezpieczenia
+społecznego
+w razie
+choroby
+macierzyństwa
+społecznego
+choroby
+niektórych
+innych ustaw
+(Dz. U. poz.
+1066),
+która i weszła
+oraz niektórych
+innych
+ustaw
+(Dz.
+poz.
+1066),
+która
+weszła
+życie
+dniem
+stycznia
+2016
+wszedł
+życie
+dniem
+14 sierpw życie z dniem 1 stycznia 2016 r.; wszedł w życie z dniem 14 sierpnia 2015 r.
+nia 2015 r.
+
+Liczba dni
+udzielonych
+zwolnień
+lekarskich
+ogółem
+
+Dziennik Ustaw
+
+Poz. 1819
+
+konieczność osobistego sprawowania opieki
+nad chorym członkiem rodziny
+– art. 121b ust. 2 pkt 4 ustawy o Policji
+
+konieczność osobistego sprawowania opieki
+nad dzieckiem własnym lub małżonka
+policjanta, dzieckiem przysposobionym,
+dzieckiem obcym przyjętym na wychowanie
+i utrzymanie, do ukończenia przez nie 8. roku
+życia5)
+– art. 121b ust. 2 pkt 5 ustawy o Policji
+wypadek pozostający w związku z pełnieniem
+służby
+
+– art. 121b ust. 5 pkt 1 ustawy o Policji
+choroba powstała w związku ze szczególnymi
+właściwościami lub warunkami służby
+
+– art. 121b ust. 5 pkt 2 ustawy o Policji
+wypadek w drodze do miejsca pełnienia służby
+lub w drodze powrotnej ze służby
+
+– art. 121b ust. 5 pkt 3 ustawy o Policji
+
+choroba przypadająca w czasie ciąży
+– art. 121b ust. 5 pkt 4 ustawy o Policji
+poddanie się niezbędnym badaniom lekarskim
+przewidzianym dla kandydatów na dawców
+komórek, tkanek i narządów oraz poddanie się
+zabiegowi pobrania komórek, tkanek
+i narządów
+
+– art. 121b ust. 5 pkt 5 ustawy o Policji
+przebywanie na obserwacji w podmiocie
+leczniczym w wyniku skierowania przez
+komisję lekarską
+– art. 121b ust. 5 pkt 7 ustawy o Policji
+stwierdzenie zakażenia lub zachorowania na
+chorobę, o której mowa w przepisach
+o zapobieganiu oraz zwalczaniu zakażeń
+i chorób zakaźnych u ludzi, przy czym
+stwierdzone zakażenie lub zachorowanie
+powstało w związku z wykonywaniem
+zadań służbowych w okresie ogłoszenia
+stanu zagrożenia epidemicznego lub stanu
+epidemii z powodu tej choroby
+– art. 121b ust. 5 pkt 8 ustawy o Policji
+RAZEM (lp. 1–10b)
+ŚREDNIA (lp. 1–10b)
+
+––––––
+
+Obecnie: dzieckiem przyjętym na wychowanie i utrzymanie, do ukończenia przez nie 8. roku życia, na podstawie
+art.dzieckiem
+4 pkt 1 ustawy,
+o której
+mowa w odnośniku
+4. do ukończenia przez nie 8. roku życia, na podstawie art. 4 pkt 1 ustawy,
+Obecnie:
+przyjętym
+na wychowanie
+i utrzymanie,
+
+––––––
+
+o której mowa w odnośniku 4.
+
+Dziennik Ustaw
+
+Poz. 1819
+
+przyczyny wskazane w punktach 1–10 tabeli,
+o ile zaistniały podczas oddelegowania
+policjanta do pełnienia służby poza granicami
+państwa w kontyngencie policyjnym, o którym
+mowa w art. 145a ust. 1 pkt 1–3 ustawy
+o Policji
+– art. 121b ust. 6 pkt 1 ustawy o Policji
+okoliczności zaistniałe w wyniku popełnienia
+przez inną osobę umyślnego czynu
+zabronionego w związku z wykonywaniem
+przez policjanta czynności służbowych,
+stwierdzonego orzeczeniem wydanym przez
+uprawniony organ
+– art. 121b ust. 6 pkt 2 ustawy o Policji
+czyny o charakterze bohaterskim dokonane
+w szczególnie niebezpiecznych warunkach,
+z wykazaniem wyjątkowej odwagi,
+z narażeniem życia lub zdrowia, w obronie
+prawa, nienaruszalności granic państwowych,
+życia, mienia lub bezpieczeństwa obywateli
+– art. 121b ust. 6 pkt 3 ustawy o Policji
+
+podleganie obowiązkowej kwarantannie,
+izolacji lub izolacji w warunkach domowych,
+o których mowa w przepisach o zapobieganiu
+oraz zwalczaniu zakażeń i chorób zakaźnych
+u ludzi, jeżeli podleganie tej kwarantannie lub
+izolacji powstało w związku z wykonywaniem
+zadań służbowych w okresie ogłoszenia stanu
+zagrożenia epidemicznego lub stanu epidemii
+z powodu tej choroby
+– art. 121b ust. 6 pkt 4 ustawy o Policji
+
+RAZEM (lp. 11–14)
+ŚREDNIA (lp. 11–14)
+
+––––––
+––––––
+
+_____________________________
+
+Przeciętny stan osobowy policjantów w danym roku kalendarzowym rozumiany jako średnia arytmetyczna stanów
+osobowych policjantów z poszczególnych miesięcy roku, wykazywany w sprawozdawczości budżetowej o zatrudnieniu
+i wynagrodzeniach za okres od początku roku do końca IV kwartału danego roku kalendarzowego.
+Średnia liczba dni przebywania policjantów na zwolnieniu lekarskim rozumiana jako iloraz liczby dni zwolnień
+lekarskich udzielonych policjantom przez przeciętny stan osobowy policjantów w danym roku kalendarzowym.
+Średnia roczna liczba godzin niewykonywania obowiązków przez policjantów rozumiana jako iloraz czasu służby, od
+której policjanci zostali zwolnieni na podstawie udzielonych im zwolnień lekarskich – wyrażonego w godzinach
+obowiązującego czasu służby – przez przeciętny stan osobowy policjantów w danym roku kalendarzowym wskazany
+w tabeli nr 1.

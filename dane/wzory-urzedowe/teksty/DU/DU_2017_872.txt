@@ -1,0 +1,160 @@
+ŹRÓDŁO: Dz.U. 2017 poz. 872 (ELI DU/2017/872) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2017/872/text.pdf
+SHA-256 PDF: 3662938d83db879fd1dea62f5b78e5f3dac40a91a5bdffb4777fbe8039733ab2
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2017/872; wzory_urzedowe.py sprawdz --online)
+
+Marek Głuch
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 28 kwietnia 2017 r.
+Poz. 872
+ROZPORZĄDZENIE
+MINISTRA ZDROWIA 1)
+z dnia 27 kwietnia 2017 r.
+w sprawie wzoru świadectwa uzyskania pozwolenia na wykonywanie działalności przywozowej2)
+Na podstawie art. 26 ust. 13 ustawy z dnia 1 lipca 2005 r. o pobieraniu, przechowywaniu i przeszczepianiu komórek,
+tkanek i narządów (Dz. U. z 2015 r. poz. 793, 1893 i 1991 oraz z 2017 r. poz. 767 i 798) zarządza się, co następuje:
+§ 1. Określa się wzór świadectwa uzyskania pozwolenia na wykonywanie działalności przywozowej, stanowiący załącznik do rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia.
+Minister Zdrowia: K. Radziwiłł
+
+Minister Zdrowia kieruje działem administracji rządowej – zdrowie, na podstawie § 1 ust. 2 rozporządzenia Prezesa Rady Ministrów
+z dnia 17 listopada 2015 r. w sprawie szczegółowego zakresu działania Ministra Zdrowia (Dz. U. poz. 1908).
+Niniejsze rozporządzenie w zakresie swojej regulacji wdraża dyrektywę Komisji (UE) 2015/566 z dnia 8 kwietnia 2015 r. w sprawie
+wykonania dyrektywy 2004/23/WE w odniesieniu do procedur weryfikacji równorzędnych norm jakości i bezpieczeństwa przywożonych tkanek i komórek (Dz. Urz. UE L 93 z 09.04.2015, str. 56).
+
+Dziennik Ustaw
+
+Poz. 872
+
+Załącznik do rozporządzenia
+Załącznik do rozporządzenia Ministra Zdrowia
+Ministraz dnia
+Zdrowia
+z dnia
+27 kwietnia
+2017 r. 27
+(poz. 872)
+kwietnia 2017 r. (poz. …)
+WZÓR
+WZÓR
+
+ŚWIADECTWO UZYSKANIA POZWOLENIA NA WYKONYWANIE
+DZIAŁALNOŚCI PRZYWOZOWEJ NR …..
+1. Dane banku tkanek i komórek prowadzącego działalność przywozową
+
+Nazwa (firma)
+
+Europejski kod banku
+tkanek i komórek
+
+Adres siedziby
+
+Adres miejsca odbioru
+tkanek lub komórek*
+
+Numer telefonu
+
+Adres poczty
+elektronicznej
+
+Adres strony
+internetowej
+
+2. Zakres działalności przywozowej
+
+Warunki, którym
+podlega przywóz****
+
+Przechowywanie
+
+Konserwowanie
+
+Nazwa przywożonych
+tkanek lub komórek
+
+Przetwarzanie
+
+Czynności podejmowane
+przez dostawcę z państwa
+trzeciego lub
+podwykonawcę**
+
+Testowanie
+
+Rodzaj przywożonych
+tkanek lub komórek
+
+Pobieranie
+
+Status pozwolenia***
+
+Dziennik Ustaw
+
+Państwo trzecie, w
+którym dokonano
+pobrania
+
+Państwo trzecie, w
+którym dokonano
+czynności innych niż
+pobranie
+
+Nazwa dostawcy i
+państwo trzecie, z
+którego ma nastąpić
+przywóz
+
+Państwo członkowskie
+Unii Europejskiej, w
+którym ma nastąpić
+dystrybucja****
+
+3. Pozwolenie Ministra Zdrowia
+
+Numer pozwolenia
+
+Podstawa prawna
+wydania pozwolenia
+
+Data wygaśnięcia
+pozwolenia
+
+Liczba pozwoleń
+udzielonych
+dotychczas bankowi
+tkanek i komórek
+
+Nazwa organu
+udzielającego
+pozwolenia
+
+Imię i nazwisko
+urzędnika
+odpowiedzialnego za
+wydanie pozwolenia
+
+Data wydania
+pozwolenia
+
+Poz. 872
+
+Dziennik Ustaw
+
+Pieczęć organu
+wydającego
+pozwolenie i podpis
+urzędnika
+odpowiedzialnego za
+wydanie pozwolenia
+
+* Jeżeli różni się od adresu siedziby banku tkanek i komórek.
+** Stosuje się następujące oznaczenia: dla dostawcy z państwa trzeciego: DP3, dla
+podwykonawcy dostawcy z państwa trzeciego: PW.
+*** Stosuje się następujące oznaczenia: G - pozwolenie przyznane, S - pozwolenie
+zawieszone, R - pozwolenie odwołane, C - zaprzestanie działalności przywozowej.
+**** Jeżeli dotyczy.
+
+Poz. 872

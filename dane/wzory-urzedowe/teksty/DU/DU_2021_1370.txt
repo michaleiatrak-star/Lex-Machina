@@ -1,0 +1,771 @@
+ŹRÓDŁO: Dz.U. 2021 poz. 1370 (ELI DU/2021/1370) - tekst jednolity; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2021/1370/text.pdf
+SHA-256 PDF: ebd9d44d8e3809091f6185e7fe67a43557c924d38ab8ed82a5e63c1bf0feb5ee
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2021/1370; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 27 lipca 2021 r.
+Poz. 1370
+OBWIESZCZENIE
+Prezesa Rady Ministrów
+z dnia 16 lipca 2021 r.
+w sprawie ogłoszenia jednolitego tekstu rozporządzenia Prezesa Rady Ministrów w sprawie wzoru kwestionariusza
+osobowego oraz szczegółowych zasad i trybu przeprowadzania postępowania kwalifikacyjnego wobec kandydatów
+do służby w Agencji Wywiadu
+1. Na podstawie art. 16 ust. 3 ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych
+aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst rozporządzenia Prezesa Rady Ministrów z dnia 24 kwietnia 2003 r. w sprawie wzoru kwestionariusza osobowego oraz szczegółowych zasad i trybu przeprowadzania postępowania kwalifikacyjnego wobec kandydatów do służby w Agencji Wywiadu
+(Dz. U. z 2014 r. poz. 445), z uwzględnieniem zmian wprowadzonych rozporządzeniem Prezesa Rady Ministrów z dnia
+15 czerwca 2020 r. zmieniającym rozporządzenie w sprawie wzoru kwestionariusza osobowego oraz szczegółowych zasad
+i trybu przeprowadzania postępowania kwalifikacyjnego wobec kandydatów do służby w Agencji Wywiadu (Dz. U.
+poz. 1144).
+2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity rozporządzenia nie obejmuje § 2 rozporządzenia
+Prezesa Rady Ministrów z dnia 15 czerwca 2020 r. zmieniającego rozporządzenie w sprawie wzoru kwestionariusza osobowego oraz szczegółowych zasad i trybu przeprowadzania postępowania kwalifikacyjnego wobec kandydatów do służby
+w Agencji Wywiadu (Dz. U. poz. 1144), który stanowi:
+„§ 2. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.”.
+Prezes Rady Ministrów: M. Morawiecki
+
+Dziennik Ustaw
+
+Poz. 1370
+Załącznik do obwieszczenia Prezesa Rady Ministrów
+z dnia 16 lipca 2021 r. (poz. 1370)
+
+Rozporządzenie
+PRezesa Rady Ministrów
+z dnia 24 kwietnia 2003 r.
+w sprawie wzoru kwestionariusza osobowego oraz szczegółowych zasad i trybu przeprowadzania postępowania
+kwalifikacyjnego wobec kandydatów do służby w Agencji Wywiadu
+Na podstawie art. 46 ust. 3 ustawy z dnia 24 maja 2002 r. o Agencji Bezpieczeństwa Wewnętrznego oraz Agencji Wywiadu
+(Dz. U. z 2020 r. poz. 27 i 2320) zarządza się, co następuje:
+§ 1. Ilekroć w rozporządzeniu jest mowa o:
+
+„AW” – rozumie się przez to Agencję Wywiadu;
+
+„ustawie” – rozumie się przez to ustawę z dnia 24 maja 2002 r. o Agencji Bezpieczeństwa Wewnętrznego oraz Agencji
+Wywiadu;
+
+„ustawie o ochronie informacji niejawnych” – rozumie się przez to ustawę z dnia 5 sierpnia 2010 r. o ochronie informacji
+niejawnych (Dz. U. z 2019 r. poz. 742);
+
+„postępowaniu sprawdzającym” – rozumie się przez to postępowanie sprawdzające, przeprowadzane na podstawie
+ustawy o ochronie informacji niejawnych.
+
+§ 2. 1. Postępowanie kwalifikacyjne ma na celu ustalenie, czy kandydat spełnia określone w ustawie warunki do pełnienia
+służby w AW.
+2. Postępowanie kwalifikacyjne jest prowadzone z uwzględnieniem przepisów o ochronie informacji niejawnych.
+3. Postępowanie sprawdzające w stosunku do kandydata, mające na celu ustalenie, czy kandydat daje rękojmię zachowania tajemnicy w rozumieniu ustawy o ochronie informacji niejawnych, przeprowadza Pełnomocnik Ochrony AW.
+§ 3. 1. Postępowanie kwalifikacyjne rozpoczyna się przyjęciem przez jednostkę organizacyjną AW właściwą w sprawach
+kadr pisemnego podania o przyjęcie do służby w AW.
+2. W razie konieczności zapewnienia szczególnej ochrony danych osobowych kandydata do służby w AW, Szef AW lub
+upoważniony przez niego funkcjonariusz może wyznaczyć inną jednostkę organizacyjną AW niż określona w ust. 1 do
+przyjęcia podania, o którym mowa w ust. 1, oraz prowadzenia postępowania kwalifikacyjnego.
+3. W przypadku niespełniania przez kandydata wymogów określonych w ustawie kierownik jednostki organizacyjnej AW,
+o której mowa w ust. 1 albo ust. 2, może odmówić poddania kandydata postępowaniu kwalifikacyjnemu albo postępowanie
+takie przerwać w każdym czasie bez podania przyczyn.
+§ 4. 1. Kandydat, którego zawiadomiono o przyjęciu jego podania, dostarcza jednostce organizacyjnej AW, o której
+mowa w § 3 ust. 1 albo ust. 2, następujące dokumenty:
+
+wypełniony kwestionariusz osobowy wraz z 3 aktualnymi fotografiami;
+
+własnoręcznie napisany życiorys;
+
+świadectwa pracy lub służby z poprzednich miejsc pracy lub służby;
+
+dokumenty potwierdzające posiadane wykształcenie i kwalifikacje zawodowe, w tym specjalistyczne;
+
+książeczkę wojskową;
+
+wypełnioną ankietę bezpieczeństwa osobowego, określoną w przepisach ustawy o ochronie informacji niejawnych;
+
+inne dokumenty, w szczególności potwierdzające jego umiejętności i osiągnięcia zawodowe.
+2. Wzór kwestionariusza osobowego, o którym mowa w ust. 1 pkt 1, określa załącznik do rozporządzenia.
+
+Dziennik Ustaw
+
+Poz. 1370
+
+§ 5. 1. Funkcjonariusz pełniący służbę w jednostce organizacyjnej, o której mowa w § 3 ust. 1 albo ust. 2, przeprowadza
+z kandydatem rozmowę kwalifikacyjną w celu ustalenia przydatności kandydata do służby w AW, motywacji do jej podjęcia
+oraz poznania jego cech osobowych.
+2. Ocenę stopnia przydatności kandydata do służby w AW zamieszcza się w kwestionariuszu osobowym, o którym mowa
+w § 4 ust. 1 pkt 1.
+3. Przed rozpoczęciem rozmowy, o której mowa w ust. 1, kandydat okazuje, na żądanie, dowód osobisty.
+§ 6. 1. W toku postępowania kwalifikacyjnego kandydat podlega badaniom psychologicznym oraz lekarskim mającym
+na celu ustalenie jego zdolności fizycznej i psychicznej do służby w AW.
+2. Ustalenie zdolności fizycznej i psychicznej kandydata do służby w AW następuje na podstawie orzeczenia lekarskiego
+wydanego przez komisję lekarską podległą Szefowi AW zgodnie z przepisami o zasadach oceny zdolności fizycznej i psychicznej do służby w AW, trybie orzekania o tej zdolności oraz właściwości i trybie postępowania komisji lekarskich w tych
+sprawach.
+§ 7. 1. Kandydat, który ubiega się o przyjęcie do służby w AW na stanowisko wymagające szczególnych umiejętności
+lub predyspozycji, może być poddany:
+
+testowi sprawności fizycznej;
+
+badaniu psychofizjologicznemu;
+
+badaniu psychologicznemu;
+
+innym badaniom i czynnościom mającym na celu sprawdzenie przydatności kandydata do służby na takim stanowisku.
+
+2. Kierownik jednostki organizacyjnej, o której mowa w § 3 ust. 1 albo ust. 2, decyduje o poddaniu kandydata do służby
+w AW testowi, badaniom lub czynnościom określonym w ust. 1.
+§ 8. Negatywny wynik albo niepoddanie się któremukolwiek z przewidzianych w postępowaniu kwalifikacyjnym badań
+lub czynności może spowodować odstąpienie od prowadzenia dalszego postępowania kwalifikacyjnego.
+§ 9. 1. Postępowanie kwalifikacyjne kończy się oceną predyspozycji kandydata do służby w AW.
+2. Przy ostatecznej ocenie predyspozycji kandydata do służby w AW bierze się pod uwagę w szczególności:
+
+wiek kandydata;
+
+poziom lub kierunek jego wykształcenia;
+
+znajomość języków obcych;
+
+umiejętność obsługi komputera;
+
+posiadanie uprawnień do prowadzenia pojazdów mechanicznych.
+
+3. Końcową ocenę predyspozycji kandydata do służby w Agencji Wywiadu zamieszcza się w kwestionariuszu osobowym,
+o którym mowa w § 4 ust. 1 pkt 1.
+§ 10. Kandydata, wobec którego przeprowadzone postępowanie kwalifikacyjne zakończyło się:
+
+pozytywną oceną predyspozycji do służby w AW i którego zamierza się przyjąć do służby w AW – zawiadamia się
+o możliwości przyjęcia do służby w AW;
+
+2)1) pozytywną oceną predyspozycji do służby w AW i którego nie zamierza się przyjąć do służby w AW albo negatywną
+oceną predyspozycji do służby w AW – zawiadamia się o odmowie przyjęcia do służby w AW.
+§ 11. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia2).3)
+
+W brzmieniu ustalonym przez § 1 pkt 1 rozporządzenia Prezesa Rady Ministrów z dnia 15 czerwca 2020 r. zmieniającego rozporządzenie
+w sprawie wzoru kwestionariusza osobowego oraz szczegółowych zasad i trybu przeprowadzania postępowania kwalifikacyjnego
+wobec kandydatów do służby w Agencji Wywiadu (Dz. U. poz. 1144), które weszło w życie z dniem 15 lipca 2020 r.
+Rozporządzenie zostało ogłoszone w dniu 17 maja 2003 r.
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Prezesa Rady Ministrów z dnia 12 listopada 2001 r. w sprawie wzoru
+kwestionariusza osobowego oraz szczegółowych zasad i trybu przeprowadzania postępowania kwalifikacyjnego wobec kandydatów
+do służby w Urzędzie Ochrony Państwa (Dz. U. poz. 1486), zachowanym w mocy na podstawie art. 232 ustawy z dnia 24 maja
+2002 r. o Agencji Bezpieczeństwa Wewnętrznego oraz Agencji Wywiadu (Dz. U. poz. 676).
+
+Dziennik Ustaw
+
+Poz. 1370
+Załącznik
+
+Załącznik
+Załącznik
+do rozporządzenia Prezesa Rady Ministrów
+do rozporządzenia
+z dniaZałącznik
+kwietnia
+r.4)
+rozporządzenia
+Prezesa Rady2003
+Ministrów
+
+do rozporządzenia
+WZÓR
+Prezesa
+Ministrów
+z dnia 24Rady
+kwietnia
+2003 r.4)
+WZÓR
+Prezesa
+Rady
+Ministrów
+dnia
+kwietnia
+2003 r.4)
+WZÓR
+WZÓR
+……………………………………………………. z dnia 24 kwietnia 2003 r.4)
+…………………………………………………….
+(odpowiednia klauzula tajności – po wypełnieniu)
+…………………………………………………….
+(odpowiednia klauzula tajności – po wypełnieniu)
+(odpowiednia klauzula tajności – po wypełnieniu)
+
+AW-……………………………
+AW-……………………………
+AW-……………………………
+
+………………………………………
+………………………………………
+(pieczęć jednostki organizacyjnej Agencji Wywiadu)
+………………………………………
+(pieczęć
+jednostki organizacyjnej Agencji Wywiadu)
+(pieczęć jednostki organizacyjnej Agencji Wywiadu)
+
+Uwaga!
+Uwaga!
+Uwaga!
+
+Egzemplarz pojedynczy
+Egzemplarz pojedynczy
+Egzemplarz pojedynczy
+
+Przed wypełnieniem kwestionariusza należy przeczytać go w całości i zapoznać się z treścią
+Przed wypełnieniem kwestionariusza należy przeczytać go w całości i zapoznać się z treścią
+pouczenia
+na stronie kwestionariusza
+Przed
+wypełnieniem
+należy przeczytać go w całości i zapoznać się z treścią
+pouczenia
+na stronie 5.
+przypadku
+braku
+miejsca
+w rubrykach informacje należy podać na dodatkowym arkuszu
+pouczenia
+stronie
+W przypadku braku miejsca w rubrykach informacje należy podać na dodatkowym arkuszu
+formatu
+A-4, który
+do wypełnionego
+kwestionariusza.
+przypadku
+brakudołącza
+miejscasię
+w rubrykach
+informacje
+należy podać na dodatkowym arkuszu
+formatu
+A-4, który
+dołącza
+do wypełnionego
+kwestionariusza.
+formatu A-4, który dołącza się do wypełnionego kwestionariusza.
+
+KWEStIONarIUSZ OSOBOWy
+KWEStIONarIUSZ OSOBOWy
+kandydata
+do służby w Agencji
+Wywiadu
+KWEStIONarIUSZ
+OSOBOWy
+kandydata
+do służby w Agencji
+Wywiadu
+kandydata do służby w Agencji Wywiadu
+
+Dane osobowe:
+Dane osobowe:
+Nazwisko
+i imię (imiona)
+Dane
+osobowe:
+Nazwisko
+i imię (imiona)
+Imiona
+rodziców,
+nazwisko panieńskie
+Nazwisko
+i imię (imiona)
+Imiona
+rodziców,
+nazwisko panieńskie
+matki
+Imiona
+matki rodziców, nazwisko panieńskie
+Nazwisko
+rodowe
+matki
+Nazwisko rodowe
+Data
+miejsce
+urodzenia
+Nazwisko
+rodowe
+Data i miejsce
+urodzenia
+Stan
+cywilny
+Data cywilny
+i miejsce urodzenia
+Stan
+Obywatelstwo
+Stan cywilny
+Obywatelstwo
+posiada/posiadała/posiadał Pani/Pan
+Obywatelstwo
+posiada/posiadała/posiadał
+inne
+obywatelstwo?
+(jakie, kiedy) Pani/Pan
+posiada/posiadała/posiadał
+inne obywatelstwo?
+(jakie, kiedy) Pani/Pan
+Narodowość
+inne
+obywatelstwo?
+(jakie, kiedy)
+Narodowość
+Adres
+zameldowania na pobyt stały
+Narodowość
+Adres zameldowania na pobyt stały
+Adres
+zamieszkania
+korespondencji)
+Adres
+zameldowania(do
+na pobyt
+stały
+Adres zamieszkania
+korespondencji)
+Numer
+telefonu
+kontaktowego
+Adres
+zamieszkania
+korespondencji)
+Numer telefonu kontaktowego
+Numer
+jeżeli został nadany
+Numer PESEL
+telefonu––kontaktowego
+Numer
+PESEL
+jeżeli został nadany
+jeżeli
+został
+nadany
+Numer
+PESEL
+– jeżeli
+został nadany
+– jeżeli
+został
+nadany
+Odznaczenia
+jeżeli
+został
+nadany
+………………………………………………………………………………………………………………………….
+Odznaczenia
+………………………………………………………………………………………………………………………….
+iOdznaczenia
+odznaki:
+i odznaki:
+………………………………………………………………………………………………………………………….
+i odznaki:
+Wykształcenie
+i doświadczenie zawodowe kandydata:
+Wykształcenie i doświadczenie zawodowe kandydata:
+Wykształcenie
+podać zawodowe
+wszystkie …………………………………………………………………………………………………………
+Wykształcenie
+i (proszę
+doświadczenie
+Wykształcenie
+(proszę
+podać wszystkiekandydata:
+…………………………………………………………………………………………………………
+ukończone
+szkoły
+ponadpodstawowe
+Wykształcenie
+(proszę ponadpodstawowe
+podać wszystkie …………………………………………………………………………………………………………
+ukończone
+szkoły
+…………………………………………………………………………………………………………
+iukończone
+wyższe, ich
+nazwy,
+kierunek,
+…………………………………………………………………………………………………………
+szkoły
+ponadpodstawowe
+irozpoczęcia
+wyższe, iich
+nazwy,
+kierunek,
+ukończenia
+nauki,
+tryb
+nauki
+i wyższe, iich
+nazwy, nauki,
+kierunek,
+rok …………………………………………………………………………………………………………
+rozpoczęcia
+ukończenia
+tryb nauki
+–rozpoczęcia
+dzienne, zaoczne,
+wieczorowe)
+i ukończenia
+nauki, tryb nauki …………………………………………………………………………………………………………
+– dzienne, zaoczne,
+wieczorowe)
+…………………………………………………………………………………………………………
+…………………………………………………………………………………………………………
+– dzienne, zaoczne, wieczorowe)
+…………………………………………………………………………………………………………
+…………………………………………………………………………………………………………
+…………………………………………………………………………………………………………
+…………………………………………………………………………………………………………
+…………………………………………………………………………………………………………
+…………………………………………………………………………………………………………
+…………………………………………………………………………………………………………
+…………………………………………………………………………………………………………
+…………………………………………………………………………………………………………
+
+(odpowiednia klauzula tajności)
+(odpowiednia klauzula tajności)
+––––––––––––
+(odpowiednia klauzula tajności)
+––––––––––––
+W brzmieniu ustalonym przez § 1 pkt 2 rozporządzenia, o którym mowa w odnośniku 1.
+––––––––––––
+W brzmieniu ustalonym przez § 1 pkt 2 rozporządzenia, o którym mowa w odnośniku 1.
+W brzmieniu ustalonym przez § 1 pkt 2 rozporządzenia, o którym mowa w odnośniku 1.
+W brzmieniu ustalonym przez § 1 pkt 2 rozporządzenia, o którym mowa w odnośniku 1.
+
+Strona 1/6
+Strona 1/6
+Strona 1/6
+
+Dziennik Ustaw
+
+AW-……………………….
+
+Poz. 1370
+
+………………………………......
+(odpowiednia klauzula tajności)
+
+Egzemplarz pojedynczy
+
+Stopień bądź tytuł naukowy, tytuł …………………………………………………………………………………………………………
+zawodowy
+Specjalizacja według wykształcenia (krótki …………………………………………………………………………………………………………
+opis)
+Tematy prac dyplomowych (krótki opis)
+…………………………………………………………………………………………………………
+Osiągnięcia i wyróżnienia naukowe, w tym …………………………………………………………………………………………………………
+z okresu nauki (wyniki w olimpiadach …………………………………………………………………………………………………………
+przedmiotowych, konkursach itp.)
+
+…………………………………………………………………………………………………………
+
+Czy kiedykolwiek zrezygnowała/zrezygnował …………………………………………………………………………………………………………
+Pani/Pan z nauki w szkole/na uczelni lub …………………………………………………………………………………………………………
+została/został z niej usunięta(-ty)?
+
+…………………………………………………………………………………………………………
+
+Czy kontynuuje Pani/Pan naukę? (proszę …………………………………………………………………………………………………………
+podać nazwę szkoły/uczelni, kierunek, tryb …………………………………………………………………………………………………………
+nauki i planowany rok ukończenia)
+…………………………………………………………………………………………………………
+…………………………………………………………………………………………………………
+
+Dodatkowe ukończone szkolenia i kursy …………………………………………………………………………………………………………
+(zakres tematyczny)
+…………………………………………………………………………………………………………
+Znajomość języków obcych (proszę …………………………………………………………………………………………………………
+określić, w jakim stopniu, kiedy i gdzie …………………………………………………………………………………………………………
+nabyto tę znajomość)
+
+…………………………………………………………………………………………………………
+
+Dodatkowe kwalifikacje specjalistyczne, …………………………………………………………………………………………………………
+uprawnienia, licencje, świadectwa oraz rok …………………………………………………………………………………………………………
+ich uzyskania
+
+…………………………………………………………………………………………………………
+
+Umiejętności obsługi komputera (bazy …………………………………………………………………………………………………………
+danych, edytory tekstów, inne programy …………………………………………………………………………………………………………
+użytkowe)
+
+Zainteresowania pozazawodowe
+
+…………………………………………………………………………………………………………
+
+Osiągnięcia i wyróżnienia sportowe
+
+…………………………………………………………………………………………………………
+
+Stosunek do powszechnego obowiązku
+obrony Rzeczypospolitej Polskiej (proszę
+zakreślić właściwą odpowiedź):
+1. Przeniesiony do rezerwy*:
+
+2. Odbyłem zasadniczą służbę wojskową*:
+
+3. Seria, numer i data wydania książeczki wojskowej
+4. Kategoria zdolności do czynnej służby wojskowej
+
+* – dotyczy tylko mężczyzn
+
+(odpowiednia klauzula tajności)
+
+Strona 2/6
+
+Dziennik Ustaw
+
+AW-……………………….
+
+Poz. 1370
+
+………………………………......
+(odpowiednia klauzula tajności)
+
+Egzemplarz pojedynczy
+
+Miejsca pracy lub służby, inne źródła utrzymania, w tym także za granicą (proszę podać również okresy
+równorzędne z zatrudnieniem, np.: pobytu w wojsku, otrzymywania zasiłku itp.):
+Stanowisko,
+Okres
+Nazwa i adres
+ogólny zakres
+Przyczyna zmiany miejsca pracy
+od – do
+zakładu pracy
+obowiązków
+………………………………………………………… …………………………. ……………………………………………….……………
+………………………………………………………… …………………………. ………………………………….…………………………
+………………………………………………………… …………………………. …………………………….………………………………
+………………………………………………………… …………………………. ……………………………….……………………………
+………………………………………………………… …………………………. …………………………….………………………………
+………………………………………………………… …………………………. ……………………………….……………………………
+
+Czy kiedykolwiek
+……………………………………………………………………………………………………………………………
+została/został Pani/Pan
+zwolniona(-ny) dyscyplinarnie ……………………………………………………………………………………………………………………………
+lub porzuciła/porzucił pracę? ……………………………………………………………………………………………………………………………
+(proszę podać powody)
+Dotychczasowe miejsca zamieszkania:
+Rodzaj zameldowania albo jego brak
+Okres
+Adresy
+(pobyt stały, pobyt czasowy,
+od – do
+bez zameldowania)
+……………………………………………………………………………….…………………………………………………………………..
+……………………………………………………………………………….…………………………………………………………………..
+……………………………………………………………………………….…………………………………………………………………..
+……………………………………………………………………………….…………………………………………………………………..
+
+Czy przebywała/przebywał Pani/Pan
+za granicą? Proszę podać nazwę
+kraju, termin pobytu oraz określić
+charakter wyjazdu
+(w kwestionariuszu proszę tylko
+zakreślić właściwą odpowiedź)
+Czy w trakcie pobytu za granicą
+była/był Pani/Pan indagowana(-ny)
+przez tamtejsze władze policyjne,
+imigracyjne, skarbowe, celne lub
+inne? (proszę podać, w jakiej formie
+i na jaki temat)
+Czy utrzymuje Pani/Pan kontakty
+z cudzoziemcami lub obywatelami
+Rzeczypospolitej Polskiej
+przebywającymi za granicą? Proszę
+podać charakter i formę kontaktów
+(w kwestionariuszu proszę tylko
+zakreślić właściwą odpowiedź)
+
+(szczegóły proszę podać na
+dodatkowym arkuszu)
+
+(szczegóły proszę podać na
+dodatkowym arkuszu)
+
+(odpowiednia klauzula tajności)
+
+Strona 3/6
+
+Dziennik Ustaw
+
+AW-……………………….
+
+Poz. 1370
+
+………………………………......
+(odpowiednia klauzula tajności)
+
+Egzemplarz pojedynczy
+
+Czy służyła/służył Pani/Pan lub
+ubiegała/ubiegał się o przyjęcie do
+służby w Agencji Wywiadu,
+Agencji Bezpieczeństwa
+Wewnętrznego, Służbie Wywiadu
+Wojskowego, Służbie
+Kontrwywiadu Wojskowego,
+Centralnym Biurze
+Antykorupcyjnym, Siłach Zbrojnych
+Rzeczypospolitej Polskiej,
+Żandarmerii Wojskowej, Policji,
+Straży Granicznej, Służbie
+Więziennej, Służbie Celnej, Służbie
+Celno-Skarbowej, Biurze Ochrony
+Rządu, Służbie Ochrony Państwa,
+Straży Marszałkowskiej,
+Państwowej Straży Pożarnej, UOP,
+WSI, MO, SB lub innych
+służbach/formacjach? (proszę podać
+kiedy, gdzie oraz powód
+zwolnienia)
+Czy posiada Pani/Pan ważne
+poświadczenia bezpieczeństwa
+(proszę podać organ wydający,
+termin ważności oraz najwyższą
+klauzulę tajności informacji, do
+dostępu do których upoważnia
+poświadczenie)?
+Przez kogo została/został Pani/Pan
+skierowana(-ny) lub polecona(-ny)
+do służby w Agencji Wywiadu (kto
+może udzielić Pani/Panu referencji)?
+Kto został przez Panią/Pana
+poinformowany o fakcie ubiegania
+się o przyjęcie do służby w Agencji
+Wywiadu?
+Dane osobowe:
+1) rodziców i rodzeństwa, współmałżonka/współmałżonki (w tym konkubenta(-biny)) oraz jego/jej rodziców
+i rodzeństwa;
+2) dzieci (w tym dzieci współmałżonka/współmałżonki (konkubenta(-biny)), przysposobione lub wzięte na
+wychowanie w ramach rodziny zastępczej), współmałżonków rodzeństwa własnego i rodzeństwa
+współmałżonka/współmałżonki (konkubenta(-biny)) oraz osób wspólnie z Panią/Panem zamieszkujących
+Adres zameldowania
+Stopień
+Imię
+Data i miejsce
+Ostatnie miejsce pracy
+na pobyt stały oraz
+pokrewieństwa
+i nazwisko
+urodzenia
+adres zamieszkania
+………………………… ………………………………….. …………………………………………… ……………………………………..
+………………………… ………………………………….. …………………………………………… ……………………………………..
+………………………… ………………………………….. …………………………………………… ……………………………………..
+………………………… ………………………………….. …………………………………………… ……………………………………..
+………………………… ………………………………….. …………………………………………… ……………………………………..
+………………………… ………………………………….. …………………………………………… ……………………………………..
+
+(odpowiednia klauzula tajności)
+
+Strona 4/6
+
+Dziennik Ustaw
+AW-……………………….
+
+Poz. 1370
+
+………………………………......
+(odpowiednia klauzula tajności)
+
+Egzemplarz pojedynczy
+
+Czy któryś z wymienionych w pkt. 14 członków rodziny
+przebywał za granicą? Proszę podać kto, nazwę kraju,
+termin pobytu oraz określić charakter wyjazdu (szczegóły proszę podać na
+dodatkowym arkuszu)
+(w kwestionariuszu proszę tylko zakreślić właściwą
+odpowiedź)
+Czy któryś z wymienionych w pkt. 14 członków rodziny
+utrzymuje kontakt z cudzoziemcami lub obywatelami
+Rzeczypospolitej Polskiej przebywającymi za granicą?
+(szczegóły proszę podać na
+Proszę podać kto oraz określić charakter i formę
+dodatkowym arkuszu)
+kontaktów (w kwestionariuszu proszę tylko zakreślić
+właściwą odpowiedź)
+Proszę podać trzy osoby, które mogą udzielić Pani/Panu rekomendacji, znające Panią/Pana przynajmniej 2 lata (nie
+mogą to być członkowie rodziny wymienieni w pkt. 14 oraz osoby, które obsługują Pani/Pana interesy majątkowe
+lub z którymi z racji wykonywanego przez nie zawodu łączą Panią/Pana stosunki szczególnego zaufania):
+Adres zameldowania na pobyt
+Nazwisko i imię, data urodzenia
+stały, adres zamieszkania oraz
+Miejsce pracy
+lub numer PESEL
+numer lub numery telefonów
+kontaktowych
+……………………………………………………. ………………………………………………………………. ……………………………………………….…….
+……………………………………………………. ………………………………………………………………. ……………………………………………….…….
+……………………………………………………. ………………………………………………………………. ……………………………………………….…….
+
+Pouczenie
+
+1. Kwestionariusz osobowy kandydata do służby w Agencji Wywiadu nie podlega zwrotowi.
+2. Podanie niepełnych danych może być powodem przedłużenia postępowania kwalifikacyjnego.
+3. Podanie nieprawdziwych danych lub zatajenie prawdziwych danych stanowi podstawę odmowy przyjęcia
+
+do służby w Agencji Wywiadu.
+
+4. Oświadczam, że zostałam(-łem) pouczona(-ny) o zasadach postępowania kwalifikacyjnego w celu przyjęcia do
+
+służby w Agencji Wywiadu.
+
+5. Prawdziwość danych podanych w kwestionariuszu osobowym potwierdzam własnoręcznym podpisem.
+
+……………………………………
+
+…………………………………….....
+
+(miejscowość i data wypełnienia)
+
+(podpis kandydata)
+
+Kwestionariusz osobowy przyjął i sprawdził na podstawie dowodu osobistego: seria ……….. numer ……………...
+wydanego przez ……………………………………………………………….. w dniu ……………………………...
+
+……………………………………
+(miejscowość i data wypełnienia)
+
+.…………………………………….....................................................
+(stopień, imię i nazwisko funkcjonariusza przyjmującego kwestionariusz)
+
+(odpowiednia klauzula tajności)
+
+Strona 5/6
+
+Dziennik Ustaw
+AW-……………………….
+
+Poz. 1370
+
+………………………………......
+(odpowiednia klauzula tajności)
+
+Egzemplarz pojedynczy
+
+Końcowa ocena predyspozycji kandydata do służby w Agencji Wywiadu (po przeprowadzonym postępowaniu
+kwalifikacyjnym):
+…………………………………………………………………………………………………………………………
+…………………………………………………………………………………………………………………………
+…………………………………………………………………………………………………………………………
+…………………………………………………………………………………………………………………………
+…………………………………………………………………………………………………………………………
+…………………………………………………………………………………………………………………………
+………………………………………
+
+…..…………………………………………………….
+
+(miejscowość i data wypełnienia)
+
+(pieczęć i podpis kierownika jednostki organizacyjnej
+prowadzącej postępowanie kwalifikacyjne)
+
+Uwagi (propozycje dotyczące etatu):
+
+……………..……………………………………………
+(pieczęć i podpis kierownika jednostki organizacyjnej)
+
+Wykonano w egzemplarzu pojedynczym – materiały opracowania kadrowego
+
+Wykonał: ……………………………….
+
+(odpowiednia klauzula tajności)
+
+Strona 6/6

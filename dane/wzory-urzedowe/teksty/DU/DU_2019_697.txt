@@ -1,0 +1,90 @@
+ŹRÓDŁO: Dz.U. 2019 poz. 697 (ELI DU/2019/697) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2019/697/text.pdf
+SHA-256 PDF: 70548b61c39b9158ebbc9f9cc1026e587f8436c1bcf26ee019bbc24029cc3ff9
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2019/697; wzory_urzedowe.py sprawdz --online)
+
+Marek Głuch
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 15 kwietnia 2019 r.
+Poz. 697
+ROZPORZĄDZENIE
+Rady Ministrów
+z dnia 20 marca 2019 r.
+w sprawie wzoru legitymacji służbowej pracownika Urzędu Ochrony Danych Osobowych
+Na podstawie art. 47 ustawy z dnia 10 maja 2018 r. o ochronie danych osobowych (Dz. U. poz. 1000 i 1669) zarządza się,
+co następuje:
+§ 1. Legitymacja służbowa pracownika Urzędu Ochrony Danych Osobowych zawiera następujący zakres danych: numer
+legitymacji, imię i nazwisko pracownika, datę ważności legitymacji, fotografię pracownika, podpis wystawcy, podpis posiadacza, hologram oraz stanowisko służbowe.
+§ 2. Wzór legitymacji służbowej pracownika Urzędu Ochrony Danych Osobowych określa załącznik do rozporządzenia.
+§ 3. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.1)
+Prezes Rady Ministrów: M. Morawiecki
+
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Spraw Wewnętrznych i Administracji z dnia 22 kwietnia
+2004 r. w sprawie wzorów imiennego upoważnienia i legitymacji służbowej inspektora Biura Generalnego Inspektora Ochrony Danych Osobowych (Dz. U. poz. 923 oraz z 2011 r. poz. 601), które traci moc z dniem wejścia w życie niniejszego rozporządzenia na
+podstawie art. 165 ustawy z dnia 10 maja 2018 r. o ochronie danych osobowych (Dz. U. poz. 1000 i 1669).
+
+Dziennik Ustaw
+
+Poz. 697
+Załącznik do rozporządzenia Rady Ministrów
+z dnia 20 marca 2019 r. (poz. 697)
+
+WZÓR LEGITYMACJi SŁUŻBOWej PRACOWNIKA URZĘDU OCHRONY DANYCH OSOBOWYCH
+Opis:
+Awers legitymacji:
+– legitymacja koloru niebieskiego (RGB 0, 185, 250; CMYK 67, 9, 0, 0),
+– napisy w kolorze czarnym: „RZECZPOSPOLITA POLSKA”, „Urząd Ochrony Danych Osobowych”,
+– napis „Numer legitymacji”,
+– wizerunek Orła Białego na czerwonej tarczy herbowej według wzoru ustalonego dla godła Rzeczypospolitej Polskiej.
+
+RZECZPOSPOLITA
+POLSKA
+
+Urząd Ochrony Danych Osobowych
+Numer legitymacji
+
+Dziennik Ustaw
+
+Poz. 697
+
+Rewers legitymacji:
+– legitymacja koloru niebieskiego (RGB 0, 185, 250; CMYK 67, 9, 0, 0),
+– napisy w kolorze czarnym: „LEGITYMACJA SŁUŻBOWA Pracownika”, „data ważności legitymacji”, „Nazwisko”,
+„Imię”, „Stanowisko służbowe”, „podpis wystawcy”, „podpis posiadacza”, „miejsce na fotografię”, „miejsce na pieczęć
+Urzędu Ochrony Danych Osobowych”,
+– w prawym dolnym rogu hologram godła państwowego.
+
+LEGITYMACJA SŁUŻBOWA
+Pracownika
+
+data ważności legitymacji
+
+Miejsce
+na fotografię
+
+(podpis wystawcy)
+
+Miejsce
+na pieczęć
+
+Podpis posiadacza
+
+Nazwisko
+
+Imię
+
+Stanowisko służbowe
+
+Wymiary legitymacji:
+– wysokość legitymacji 100 mm,
+– szerokość legitymacji 75 mm,
+– wysokość fotografii 45 mm,
+– szerokość fotografii 35 mm.
+Rodzaj papieru i zabezpieczeń:
+– gramatura papieru 200,
+– papier kredowany dwustronnie – matowy,
+– hologram godła państwowego,
+– w miejscach wpisu nazwiska i imienia nadruk cienkich linii zabezpieczających.

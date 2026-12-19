@@ -1,0 +1,764 @@
+ŹRÓDŁO: Dz.U. 2018 poz. 2326 (ELI DU/2018/2326) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2018/2326/text.pdf
+SHA-256 PDF: e85c674dacf21a8b1a77b79eb97084d7b65cc2a42c013a05ecca223c4afc6964
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2018/2326; wzory_urzedowe.py sprawdz --online)
+
+Marek Głuch
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 13 grudnia 2018 r.
+Poz. 2326
+ROZPORZĄDZENIE
+MINISTRA ŚRODOWISKA 1)
+z dnia 3 grudnia 2018 r.
+w sprawie wzorów formularzy sprawozdań w zakresie sprzętu elektrycznego i elektronicznego
+oraz zużytego sprzętu za rok 2018
+Na podstawie art. 237e ust. 2 ustawy z dnia 14 grudnia 2012 r. o odpadach (Dz. U. z 2018 r. poz. 992, 1000, 1479, 1544,
+1564 i 1592) zarządza się, co następuje:
+§ 1. Wzory formularzy sprawozdań w zakresie sprzętu elektrycznego i elektronicznego oraz zużytego sprzętu za rok
+2018 określa załącznik do rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.
+Minister Środowiska: H. Kowalczyk
+
+Minister Środowiska kieruje działem administracji rządowej – środowisko, na podstawie § 1 ust. 2 rozporządzenia Prezesa Rady
+Ministrów z dnia 10 stycznia 2018 r. w sprawie szczegółowego zakresu działania Ministra Środowiska (Dz. U. poz. 96).
+
+Załącznik do rozporządzenia Ministra Środowiska
+z dnia 3 grudnia 2018 r. (poz. ….)
+
+Dziennik Ustaw
+
+Poz. 2326
+
+Załącznik do rozporządzenia Ministra Środowiska
+z dnia 3 grudnia 2018 r. (poz. 2326)
+
+WZORY
+WZORY FORMULARZY
+SPRAWOZDAŃ
+W ZAKRESIE
+SPRZĘTU ELEKTRYCZNEGO
+I ELEKTRONICZNEGO
+FORMULARZY
+SPRAWOZDAŃ
+W ZAKRESIE
+SPRZĘTU ELEKTRYCZNEGO
+ORAZ ZUŻYTEGO
+ZA ROK
+2018
+I ELEKTRONICZNEGO
+ORAZ SPRZĘTU
+ZUŻYTEGO
+SPRZĘTU
+ZA ROK 2018
+ADRESAT
+GŁÓWNY INSPEKTOR OCHRONY ŚRODOWISKA
+1. Dane podmiotu obowiązanego do złożenia sprawozdań1)
+Imię i nazwisko lub nazwa
+Nr rejestrowy2)
+NIP, o ile został nadany
+Adres zamieszkania lub siedziby
+Województwo
+
+Powiat
+
+Gmina
+
+Miejscowość
+
+Ulica
+
+Kod pocztowy
+
+Nr domu
+
+Nr lokalu
+
+Dane organizacji odzysku sprzętu elektrycznego i elektronicznego3)
+Nazwa
+Nr rejestrowy2)
+Adres siedziby organizacji odzysku sprzętu elektrycznego i elektronicznego3)
+Województwo
+
+Powiat
+
+Gmina
+
+Miejscowość
+
+Ulica
+
+Kod pocztowy
+
+Nr domu
+
+Nr lokalu
+
+Adres do korespondencji – jeżeli jest inny niż adres zamieszkania lub siedziby4)
+Województwo
+
+Powiat
+
+Gmina
+
+Miejscowość
+
+Ulica
+
+Kod pocztowy
+
+Nr domu
+
+Nr lokalu
+
+2. Rodzaj podmiotu
+I. Wprowadzający sprzęt
+II. Autoryzowany przedstawiciel
+III. Organizacja odzysku sprzętu elektrycznego i elektronicznego5)
+IV. Zbierający zużyty sprzęt
+V. Prowadzący zakład przetwarzania
+VI. Prowadzący działalność w zakresie recyklingu
+VII. Prowadzący działalność w zakresie innych niż recykling procesów odzysku
+3. Dane osoby sporządzającej sprawozdania
+Imię
+Nazwisko
+Telefon służbowy
+E-mail
+służbowy
+Podpis osoby upoważnionej do
+reprezentacji podmiotu
+
+Data
+[DD/MM/RRRR]
+
+Dziennik Ustaw
+
+Poz. 2326
+
+Objaśnienia:
+Należy podać dane podmiotu, którego dotyczy obowiązek sprawozdawczy, o którym mowa w art. 237e ustawy z dnia
+14 grudnia 2012 r. o odpadach (Dz. U. z 2018 r. poz. 992, z późn. zm.).
+Należy podać numer rejestrowy, o którym mowa w art. 54 ustawy z dnia 14 grudnia 2012 r. o odpadach.
+Należy podać w przypadku, gdy wprowadzający sprzęt lub autoryzowany przedstawiciel wykonują za pośrednictwem
+organizacji odzysku sprzętu elektrycznego i elektronicznego obowiązki określone ustawą z dnia 11 września 2015 r.
+o zużytym sprzęcie elektrycznym i elektronicznym (Dz. U. z 2018 r. poz. 1466, z późn. zm.).
+Jeżeli sprawozdania sporządza organizacja odzysku sprzętu elektrycznego i elektronicznego, należy podać adres do
+korespondencji dotyczący tej organizacji.
+Jeżeli sprawozdania sporządza organizacja odzysku sprzętu elektrycznego i elektronicznego, należy zaznaczyć również
+pole dotyczące wprowadzającego sprzęt lub autoryzowanego przedstawiciela, dla którego wykonuje obowiązki, zgodnie
+z art. 74 ust. 6 ustawy z dnia 14 grudnia 2012 r. o odpadach. Informacje te składa oddzielnie za każdego wprowadzającego
+sprzęt i autoryzowanego przedstawiciela.
+
+Numer i nazwa grupy sprzętu2)
+
+Numer i nazwa grupy sprzętu2)
+
+Masa sprzętu3)
+[kg]
+
+Masa sprzętu3)
+[kg]
+
+Dziennik Ustaw
+
+Objaśnienia:
+Sporządza wprowadzający sprzęt w rozumieniu art. 4 pkt 20 ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym albo organizacja odzysku sprzętu
+elektrycznego i elektronicznego, w przypadku gdy za jej pośrednictwem są realizowane obowiązki wprowadzającego sprzęt lub autoryzowanego przedstawiciela, o którym mowa w art. 26
+ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym. Jeżeli sprawozdanie sporządza organizacja odzysku sprzętu elektrycznego i elektronicznego,
+informacje te składa oddzielnie za każdego wprowadzającego sprzęt i autoryzowanego przedstawiciela, dla którego wykonuje obowiązki, zgodnie z art. 74 ust. 6 ustawy z dnia 14 grudnia
+2012 r. o odpadach. W przypadku autoryzowanego przedstawiciela do sprawozdania dołącza się wykaz wprowadzających sprzęt, o którym mowa w art. 25 ust. 3 ustawy z dnia 11 września
+2015 r. o zużytym sprzęcie elektrycznym i elektronicznym.
+Należy podać zgodnie z załącznikiem nr 1 do ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym.
+W przypadku gdy masa jest mniejsza niż 1 kg, należy podać masę w zaokrągleniu do 1 kg.
+
+2. Dane dotyczące wprowadzonego do obrotu sprzętu innego niż przeznaczony dla gospodarstw domowych
+
+1. Dane dotyczące wprowadzonego do obrotu sprzętu przeznaczonego dla gospodarstw domowych
+
+Tabela 1. Informacja o masie sprzętu wprowadzonego do obrotu, z podziałem na grupy sprzętu1)
+
+Dotyczy:
+I. Wprowadzającego sprzęt
+II. Autoryzowanego przedstawiciela
+III. Organizacji odzysku sprzętu elektrycznego i elektronicznego
+
+A. SPRAWOZDANIE, O KTÓRYM MOWA W ART. 73 UST. 1 USTAWY Z DNIA 14 GRUDNIA 2012 R. O ODPADACH
+
+Poz. 2326
+
+Masa zużytego
+sprzętu poddanego
+demontażowi3)
+
+Masa zużytego
+sprzętu
+przygotowanego
+do ponownego
+użycia3)
+[kg]
+
+Masa odpadów
+powstałych ze
+zużytego sprzętu
+przygotowanych do
+ponownego użycia3)
+
+Masa odpadów
+Masa odpadów
+Masa odpadów powstałych ze
+powstałych ze
+powstałych ze
+zużytego sprzętu poddanych
+zużytego sprzętu
+zużytego sprzętu
+innemu niż recykling procesowi
+poddanych
+poddanych
+odzysku3)
+recyklingowi
+unieszkodliwianiu3)
+
+Dziennik Ustaw
+
+Objaśnienia:
+Sporządza wprowadzający sprzęt w rozumieniu art. 4 pkt 20 ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym albo organizacja odzysku sprzętu
+elektrycznego i elektronicznego, w przypadku gdy za jej pośrednictwem są realizowane obowiązki wprowadzającego sprzęt lub autoryzowanego przedstawiciela, o którym mowa w art. 26
+ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym. Jeżeli sprawozdanie sporządza organizacja odzysku sprzętu elektrycznego i elektronicznego,
+informacje te składa oddzielnie za każdego wprowadzającego sprzęt i autoryzowanego przedstawiciela, dla którego wykonuje obowiązki, zgodnie z art. 74 ust. 6 ustawy z dnia 14 grudnia
+2012 r. o odpadach.
+Należy podać zgodnie z załącznikiem nr 1 do ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym.
+W przypadku gdy masa odpadów jest mniejsza niż 1 kg, należy podać masę w zaokrągleniu do 1 kg.
+
+Dane o zużytym sprzęcie
+Numer
+i nazwa grupy
+sprzętu,
+Masa zużytego sprzętu zebranego3)
+Lp. z którego
+powstał
+zużyty
+sprzęt2)
+
+Tabela 2. Informacja o masie zużytego sprzętu zebranego, masie zużytego sprzętu poddanego demontażowi oraz masie odpadów powstałych ze zużytego sprzętu
+poddanych recyklingowi, innym niż recykling procesom odzysku oraz unieszkodliwianiu1)
+
+Poz. 2326
+
+Masa odpadów powstałych ze zużytego sprzętu
+poddanych recyklingowi3)
+[kg]
+
+Masa odpadów powstałych ze zużytego sprzętu
+poddanych innym niż recykling procesom
+odzysku3)
+[kg]
+
+Masa odpadów powstałych ze zużytego sprzętu
+poddanych recyklingowi3)
+[kg]
+
+Masa odpadów powstałych ze zużytego sprzętu
+poddanych innym niż recykling procesom
+odzysku3)
+[kg]
+
+Masa odpadów powstałych ze zużytego
+sprzętu poddanych unieszkodliwianiu3)
+[kg]
+
+Masa odpadów powstałych ze zużytego
+sprzętu poddanych unieszkodliwianiu3)
+[kg]
+
+Dziennik Ustaw
+
+Objaśnienia:
+Sporządza wprowadzający sprzęt w rozumieniu art. 4 pkt 20 ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym albo organizacja odzysku sprzętu
+elektrycznego i elektronicznego, w przypadku gdy za jej pośrednictwem są realizowane obowiązki wprowadzającego sprzęt lub autoryzowanego przedstawiciela, o którym mowa w art. 26
+ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym. Jeżeli sprawozdanie sporządza organizacja odzysku sprzętu elektrycznego i elektronicznego,
+informacje te składa oddzielnie za każdego wprowadzającego sprzęt i autoryzowanego przedstawiciela, dla którego wykonuje obowiązki, zgodnie z art. 74 ust. 6 ustawy z dnia 14 grudnia
+2012 r. o odpadach.
+Należy podać zgodnie z załącznikiem nr 1 do ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym.
+W przypadku gdy masa odpadów jest mniejsza niż 1 kg, należy podać masę w zaokrągleniu do 1 kg.
+
+Numer i nazwa grupy sprzętu,
+z którego powstał zużyty sprzęt2)
+
+2. Masa odpadów powstałych ze zużytego sprzętu wywieziona w celu przetworzenia poza UE
+
+Numer i nazwa grupy sprzętu,
+z którego powstał zużyty sprzęt2)
+
+1. Masa odpadów powstałych ze zużytego sprzętu wywieziona w celu przetworzenia na terytorium innego państwa członkowskiego UE
+
+Tabela 3. Informacja o masie odpadów powstałych ze zużytego sprzętu wywiezionych z terytorium kraju w celu poddania ich recyklingowi, innym niż recykling
+procesom odzysku oraz unieszkodliwianiu1)
+
+Poz. 2326
+
+Numer i nazwa grupy sprzętu, z którego powstał zużyty sprzęt2)
+
+Numer i nazwa grupy sprzętu, z którego powstał zużyty sprzęt2)
+
+Osiągnięty poziom odzysku3), 5)
+
+Dziennik Ustaw
+
+Objaśnienia:
+Sporządza wprowadzający sprzęt w rozumieniu art. 4 pkt 20 ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym albo organizacja odzysku sprzętu
+elektrycznego i elektronicznego, w przypadku gdy za jej pośrednictwem są realizowane obowiązki wprowadzającego sprzęt lub autoryzowanego przedstawiciela, o którym mowa w art. 26
+ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym. Jeżeli sprawozdanie sporządza organizacja odzysku sprzętu elektrycznego i elektronicznego,
+informacje te składa oddzielnie za każdego wprowadzającego sprzęt i autoryzowanego przedstawiciela, dla którego wykonuje obowiązki, zgodnie z art. 74 ust. 6 ustawy z dnia 14 grudnia
+2012 r. o odpadach.
+Należy podać zgodnie z załącznikiem nr 1 do ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym.
+Należy podać z dokładnością do 1%.
+Należy obliczyć zgodnie z załącznikiem nr 3 do ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym.
+Należy obliczyć zgodnie z załącznikiem nr 4 do ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym.
+
+Osiągnięty poziom przygotowania
+do ponownego użycia i recyklingu3), 5)
+
+Osiągnięty poziom zbierania zużytego sprzętu3), 4)
+
+2. Dane o osiągniętym poziomie odzysku oraz poziomie przygotowania do ponownego użycia i recyklingu zużytego sprzętu
+
+1. Dane o osiągniętym minimalnym rocznym poziomie zbierania zużytego sprzętu
+
+Tabela 4. Informacja o osiągniętym minimalnym rocznym poziomie zbierania zużytego sprzętu, poziomie odzysku oraz poziomie przygotowania do ponownego
+użycia i recyklingu zużytego sprzętu1)
+
+Poz. 2326
+
+odzysku
+
+odzysku
+
+przygotowania do
+ponownego użycia
+i recyklingu
+
+Wysokość należnej opłaty
+produktowej z tytułu
+nieosiągnięcia wymaganego
+poziomu odzysku5), 7)
+[zł]
+
+Wysokość należnej opłaty
+produktowej z tytułu nieosiągnięcia
+wymaganego poziomu przygotowania
+do ponownego użycia i recyklingu5), 7)
+[zł]
+
+Objaśnienia:
+Sporządza wprowadzający sprzęt w rozumieniu art. 4 pkt 20 ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym albo organizacja odzysku sprzętu
+elektrycznego i elektronicznego, w przypadku gdy za jej pośrednictwem są realizowane obowiązki wprowadzającego sprzęt lub autoryzowanego przedstawiciela, o którym mowa w art. 26
+ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym. Jeżeli sprawozdanie sporządza organizacja odzysku sprzętu elektrycznego i elektronicznego,
+informacje te składa oddzielnie za każdego wprowadzającego sprzęt i autoryzowanego przedstawiciela, dla którego wykonuje obowiązki, zgodnie z art. 74 ust. 6 ustawy z dnia 14 grudnia
+2012 r. o odpadach.
+Należy podać zgodnie z załącznikiem nr 1 do ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym.
+Należy podać z dokładnością do 1%.
+Należy obliczyć zgodnie z załącznikiem nr 3 do ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym.
+Należy podać zgodnie z art. 73 ust. 2 ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym.
+Należy podać zgodnie z art. 20 ust. 1 ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym.
+Należy podać z dokładnością do pełnych złotych, zaokrągloną zgodnie z art. 63 § 1 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2018 r. poz. 800, z późn. zm.).
+Należy podać sumę należnych opłat produktowych z tytułu nieosiągnięcia wymaganego minimalnego poziomu zbierania.
+Należy obliczyć zgodnie z załącznikiem nr 4 do ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym.
+Należy podać zgodnie z art. 21 ust. 2 ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym.
+Należy podać sumę należnych opłat produktowych z tytułu nieosiągnięcia wymaganego poziomu odzysku lub poziomu przygotowania do ponownego użycia i recyklingu.
+Należy podać sumę należnych opłat produktowych z tytułu nieosiągnięcia wymaganego minimalnego poziomu zbierania, poziomu odzysku oraz poziomu przygotowania do ponownego
+użycia i recyklingu z punktu 1 i 2 tabeli.
+
+przygotowania do
+ponownego użycia
+i recyklingu
+
+Wymagany poziom3), 10) [%]
+
+Dziennik Ustaw
+
+Należna opłata produktowa7), 11) [zł]
+Suma należnej opłaty produktowej7), 12) [zł]
+
+Numer i nazwa grupy
+sprzętu2)
+
+Osiągnięty poziom3),9) [%]
+
+Należna opłata produktowa7), 8) [zł]
+2. Wysokość należnej opłaty produktowej w przypadku nieosiągnięcia wymaganego poziomu odzysku lub poziomu przygotowania do ponownego użycia i recyklingu zużytego sprzętu
+
+1. Wysokość należnej opłaty produktowej w przypadku nieosiągnięcia wymaganego minimalnego rocznego poziomu zbierania zużytego sprzętu
+Numer i nazwa grupy
+Osiągnięty poziom zbierania3), 4), 5)
+Wymagany minimalny poziom zbierania3), 6)
+Wysokość należnej opłaty produktowej5), 7) [zł]
+sprzętu
+
+Tabela 5. Informacja o wysokości należnej opłaty produktowej, obliczonej oddzielnie, dla poszczególnych grup sprzętu – w przypadku nieosiągnięcia wymaganego
+minimalnego rocznego poziomu zbierania zużytego sprzętu, poziomu odzysku lub poziomu przygotowania do ponownego użycia i recyklingu zużytego sprzętu1)
+
+Poz. 2326
+
+Zdolność przetwórcza zakładu przetwarzania6) [Mg/rok]
+Okres, na jaki zawarto umowę z prowadzącym zakład przetwarzania7)
+
+WYKAZ ZAKŁADÓW PRZETWARZANIA
+Dane prowadzącego zakład przetwarzania2), 3)
+Imię i nazwisko lub nazwa podmiotu
+Adres zamieszkania lub siedziby
+Województwo
+Powiat
+Gmina
+Miejscowość
+Ulica
+Kod pocztowy
+Nr domu
+Nr lokalu
+NIP, o ile został nadany
+Nr rejestrowy4)
+Informacje o zakładzie przetwarzania
+Adres zakładu przetwarzania
+Gmina
+Województwo
+Powiat
+Miejscowość
+Ulica
+Kod pocztowy
+Nr domu
+Nr lokalu
+Lp. Numer i nazwa grupy sprzętu, z którego powstał przyjmowany przez prowadzącego zakład przetwarzania zużyty sprzęt5)
+
+Dziennik Ustaw
+
+Objaśnienia:
+Sporządza wprowadzający sprzęt w rozumieniu art. 4 pkt 20 ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym albo organizacja odzysku sprzętu
+elektrycznego i elektronicznego, w przypadku gdy za jej pośrednictwem są realizowane obowiązki wprowadzającego sprzęt lub autoryzowanego przedstawiciela, o którym mowa w art. 26
+ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym. Jeżeli sprawozdanie sporządza organizacja odzysku sprzętu elektrycznego i elektronicznego,
+dopuszcza się sporządzenie zbiorczej tabeli obejmującej informacje za każdego wprowadzającego sprzęt i autoryzowanego przedstawiciela, dla których wykonuje obowiązki, zgodnie
+z art. 74 ust. 6 ustawy z dnia 14 grudnia 2012 r. o odpadach.
+Tabelę sporządza się tyle razy, ilu jest prowadzących zakłady przetwarzania, z którymi zawarł umowę wprowadzający sprzęt lub autoryzowany przedstawiciel.
+Dotyczy adresu zamieszkania lub siedziby, pod którym jest zarejestrowana lub prowadzona dana działalność gospodarcza.
+Należy podać numer rejestrowy, o którym mowa w art. 54 ustawy z dnia 14 grudnia 2012 r. o odpadach.
+Należy podać zgodnie z załącznikiem nr 1 do ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym.
+Należy podać zdolność przetwórczą w zakresie zużytego sprzętu określoną w decyzji, o której mowa w art. 41 ustawy z dnia 14 grudnia 2012 r. o odpadach, dla danego zakładu
+przetwarzania.
+Należy podać format daty DD/MM/RRRR – DD/MM/RRRR. W przypadku braku terminu obowiązywania umowy należy wpisać 00/00/0000.
+
+Tabela 6. Wykaz zakładów przetwarzania, z których prowadzącymi wprowadzający sprzęt lub autoryzowany przedstawiciel ma zawartą umowę, o której mowa
+w art. 23 ust. 1 ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym1)
+
+Poz. 2326
+
+Minimalna wysokość środków, jakie
+powinny zostać przeznaczone na
+publiczne kampanie edukacyjne2), 3), 4)
+[zł]
+
+Wysokość środków przeznaczonych na publiczne kampanie
+edukacyjne2)
+[zł]
+przekazana na odrębny rachunek
+we własnym zakresie
+bankowy właściwego urzędu
+marszałkowskiego
+Sposób przeprowadzenia
+publicznych kampanii
+edukacyjnych5)
+
+Dziennik Ustaw
+
+Objaśnienia:
+Sporządza wprowadzający sprzęt w rozumieniu art. 4 pkt 20 ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym albo organizacja odzysku sprzętu
+elektrycznego i elektronicznego, w przypadku gdy za jej pośrednictwem jest realizowany obowiązek w zakresie prowadzenia publicznych kampanii edukacyjnych wprowadzającego sprzęt
+lub autoryzowanego przedstawiciela, o którym mowa w art. 26 ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym. Jeżeli sprawozdanie sporządza
+organizacja odzysku sprzętu elektrycznego i elektronicznego, informacje te składa oddzielnie za każdego wprowadzającego sprzęt i autoryzowanego przedstawiciela, dla których wykonuje
+obowiązki, zgodnie z art. 74 ust. 6 ustawy z dnia 14 grudnia 2012 r. o odpadach. Dopuszcza się sporządzenie zbiorczej tabeli obejmującej informacje za każdego wprowadzającego sprzęt
+i autoryzowanego przedstawiciela, dla których wykonuje obowiązki, zgodnie z art. 74 ust. 6 ustawy z dnia 14 grudnia 2012 r. o odpadach.
+Należy podać z dokładnością do pełnych złotych, zaokrąglonych zgodnie z art. 63 § 1 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa.
+Pola nie wypełnia się, jeżeli obowiązek prowadzenia publicznych kampanii edukacyjnych został wykonany za pośrednictwem organizacji odzysku w ramach art. 62 ustawy z dnia
+11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym.
+Należy wskazać zgodnie z art. 15 ust. 3 i 4 ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym.
+Opis sposobu przeprowadzenia publicznych kampanii edukacyjnych, np. kampanie w środkach masowego przekazu, ulotki i broszury informacyjne, plakaty, konkursy, konferencje.
+
+Wysokość osiągniętego przychodu
+netto z tytułu wprowadzania do
+obrotu sprzętu elektrycznego
+i elektronicznego2), 3)
+[zł]
+
+Tabela 7. Informacja o przeprowadzonych publicznych kampaniach edukacyjnych wraz ze wskazaniem wysokości środków przeznaczonych na ten cel lub
+wysokości należnych środków, o których mowa w art. 15 ust. 3 pkt 2 ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym1)
+
+– 10 –
+Poz. 2326
+
+Objaśnienia:
+Sporządza organizacja odzysku sprzętu elektrycznego i elektronicznego, o której mowa w rozdziale 8 ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym
+i elektronicznym. Przez wprowadzających rozumie się również autoryzowanych przedstawicieli, o których mowa w art. 26 tej ustawy.
+Należy podać indywidualny numer rejestrowy, o którym mowa w art. 54 ustawy z dnia 14 grudnia 2012 r. o odpadach.
+
+Lp. Dane o przedsiębiorcach
+Imię i nazwisko lub nazwa podmiotu
+NIP, o ile został nadany
+Nr rejestrowy2)
+
+Tabela 8. Wykaz przedsiębiorców, w odniesieniu do których organizacja odzysku sprzętu elektrycznego i elektronicznego wykonywała obowiązki określone
+w ustawie z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym1)
+
+– 10 –
+
+Dziennik Ustaw
+– 11 –
+Poz. 2326
+
+Nazwa podmiotu/instytucji/firmy
+
+Województwo
+
+Powiat
+
+Gmina
+
+Miejscowość
+
+Kod pocztowy
+
+Ulica
+
+Objaśnienie:
+Dotyczy punktów zbierania, o których mowa w art. 45 ust. 1 pkt 2 ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym.
+
+Nr domu
+
+Dziennik Ustaw
+
+Tabela 2. Informacja o adresach punktów zbierania zużytego sprzętu elektrycznego i elektronicznego1)
+Nr lokalu
+
+Masa zużytego sprzętu przekazanego do
+prowadzącego zakład przetwarzania3)
+[kg]
+
+Objaśnienia:
+Sporządza zbierający zużyty sprzęt w rozumieniu art. 4 pkt 23 ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym.
+Należy podać zgodnie z załącznikiem nr 1 do ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym.
+W przypadku gdy masa odpadów jest mniejsza niż 1 kg, należy podać masę w zaokrągleniu do 1 kg.
+Zużyty sprzęt pochodzący z gospodarstw domowych w rozumieniu art. 4 pkt 25 ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym.
+
+Masa zebranego zużytego sprzętu3)
+Numer i nazwa grupy sprzętu,
+pochodzącego z innych źródeł niż gospodarstwa
+z którego powstał zebrany zużyty pochodzącego z gospodarstw domowych4)
+domowe
+sprzęt
+[kg]
+[kg]
+
+Tabela 1. Informacja o masie zużytego sprzętu elektrycznego i elektronicznego, zebranego i przekazanego do prowadzącego zakład przetwarzania zużytego
+sprzętu
+
+Dotyczy:
+IV. Zbierającego zużyty sprzęt1)
+
+B. SPRAWOZDANIE, O KTÓRYM MOWA W ART. 75 UST. 1 USTAWY Z DNIA 14 GRUDNIA 2012 R. O ODPADACH
+
+– 11 –
+
+– 12 –
+Poz. 2326
+
+Powiat
+Ulica
+Nr lokalu
+
+Numer i nazwa grupy sprzętu, z którego powstał zużyty sprzęt3)
+
+Numer i nazwa grupy sprzętu, z którego powstał zużyty sprzęt3)
+
+Masa zużytego sprzętu przygotowanego
+do ponownego użycia4)
+[kg]
+
+Masa zużytego sprzętu przyjętego przez
+prowadzącego zakład przetwarzania4)
+[kg]
+
+Kod odpadów
+
+Rodzaj odpadów
+
+Masa przekazanych
+odpadów4)
+[kg]
+
+Masa odpadów powstałych ze
+Oznaczenie zastosowanego zużytego sprzętu poddanych
+procesu recyklingu5)
+recyklingowi4)
+[kg]
+
+4. Kod, rodzaj i masa odpadów powstałych ze zużytego sprzętu, przekazanych prowadzącemu działalność w zakresie innych niż recykling procesów odzysku6)
+Masa odpadów powstałych ze
+Masa przekazanych
+Oznaczenie innego niż
+zużytego sprzętu poddanych
+Numer i nazwa grupy sprzętu, z którego
+Kod odpadów7)
+Rodzaj odpadów7)
+odpadów4)
+recykling zastosowanego innym niż recykling procesom
+powstał zużyty sprzęt
+[kg]
+procesu odzysku5)
+odzysku4)
+[kg]
+
+Numer i nazwa grupy sprzętu, z którego
+powstał zużyty sprzęt3)
+
+Procesy przetwarzania zastosowane w zakładzie
+przetwarzania5)
+
+Procesy przetwarzania zastosowane w zakładzie
+przetwarzania5)
+
+Gmina
+Kod pocztowy
+
+Dziennik Ustaw
+
+3. Kod, rodzaj i masa odpadów powstałych ze zużytego sprzętu, przekazanych prowadzącemu działalność w zakresie recyklingu6)
+
+2. Masa zużytego sprzętu przygotowanego do ponownego użycia6)
+
+1. Masa zużytego sprzętu przyjętego przez prowadzącego zakład przetwarzania
+
+Lp. Adres zakładu przetwarzania2)
+Województwo
+Miejscowość
+Nr domu
+
+Informacja o masie przetworzonego zużytego sprzętu
+
+V. Prowadzącego zakład przetwarzania1)
+
+Dotyczy:
+
+– 12 –
+
+– 13 –
+Poz. 2326
+
+Procesy przetwarzania zastosowane w zakładzie
+przetwarzania5)
+
+Objaśnienia:
+Sporządza prowadzący zakład przetwarzania zużytego sprzętu w rozumieniu art. 4 pkt 7 ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym.
+Należy wskazać adresy wszystkich prowadzonych zakładów przetwarzania.
+Należy podać zgodnie z załącznikiem nr 1 do ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym.
+W przypadku gdy masa odpadów jest mniejsza niż 1 kg, należy podać masę w zaokrągleniu do 1 kg.
+Należy podać symbol procesu odzysku zgodnie z załącznikiem nr 1 do ustawy z dnia 14 grudnia 2012 r. o odpadach. Dla każdego procesu odzysku należy podać symbol w osobnym
+wierszu obok masy odpadów przekazanych do danego procesu.
+Należy podać dane w odniesieniu do zużytego sprzętu wskazanego w pkt 1 tabeli.
+Należy podać zgodnie z rozporządzeniem Ministra Środowiska z dnia 9 grudnia 2014 r. w sprawie katalogu odpadów (Dz. U. poz. 1923).
+
+unieszkodliwienie
+[kg]
+
+Dziennik Ustaw
+
+8. Kod, rodzaj i masa odpadów powstałych ze zużytego sprzętu wywiezionych z terytorium kraju poza terytorium UE6)
+Cel wywozu i masa odpadów4)
+Kod odpadów
+Rodzaj odpadów
+recykling
+inny niż recykling proces odzysku
+[kg]
+[kg]
+
+7. Kod, rodzaj i masa odpadów powstałych ze zużytego sprzętu wywiezionych z terytorium kraju na terytorium innego państwa członkowskiego UE6)
+Cel wywozu i masa odpadów4)
+Kod odpadów
+Rodzaj odpadów
+recykling
+inny niż recykling proces odzysku
+unieszkodliwienie
+[kg]
+[kg]
+[kg]
+
+6. Kod, rodzaj i masa odpadów powstałych ze zużytego sprzętu przygotowanych do ponownego użycia6)
+Masa odpadów powstałych ze zużytego sprzętu
+Kod odpadów7)
+Rodzaj odpadów7)
+przygotowanych do ponownego użycia4)
+[kg]
+
+5. Kod, rodzaj i masa odpadów powstałych ze zużytego sprzętu, przekazanych prowadzącemu działalność w zakresie unieszkodliwiania6)
+Masa przekazanych odpadów4)
+Procesy przetwarzania zastosowane w zakładzie
+Kod odpadów7)
+Rodzaj odpadów7)
+[kg]
+przetwarzania5)
+
+– 13 –
+
+– 14 –
+Poz. 2326
+
+Kod odpadów2)
+
+Masa odpadów powstałych ze zużytego sprzętu przyjętych
+do recyklingu3)
+[kg]
+Masa odpadów powstałych ze zużytego sprzętu poddanych recyklingowi3)
+[kg]
+
+Rodzaj odpadów2)
+
+Masa odpadów powstałych ze zużytego sprzętu przyjętych do
+innych niż recykling procesów odzysku3)
+[kg]
+
+Masa odpadów powstałych ze zużytego sprzętu
+poddanych innym niż recykling procesom odzysku3)
+[kg]
+
+Objaśnienia:
+Sporządza prowadzący działalność w zakresie innych niż recykling procesów odzysku, o którym mowa w rozdziale 7 ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym
+i elektronicznym.
+Należy podać zgodnie z rozporządzeniem Ministra Środowiska z dnia 9 grudnia 2014 r. w sprawie katalogu odpadów.
+W przypadku gdy masa odpadów jest mniejsza niż 1 kg, należy podać masę w zaokrągleniu do 1 kg.
+Należy podać symbol procesu odzysku zgodnie z załącznikiem nr 1 do ustawy z dnia 14 grudnia 2012 r. o odpadach (R1-R9).
+
+Kod odpadów2)
+
+Dziennik Ustaw
+
+Dotyczy:
+VII. Prowadzącego działalność w zakresie innych niż recykling procesów odzysku1)
+Informacja o kodzie i masie odpadów powstałych ze zużytego sprzętu przyjętych oraz poddanych innym niż recykling procesom odzysku
+
+Proces
+odzysku4)
+
+Proces
+recyklingu4)
+
+Objaśnienia:
+Sporządza prowadzący działalność w zakresie recyklingu, o którym mowa w rozdziale 7 ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym.
+Należy podać zgodnie z rozporządzeniem Ministra Środowiska z dnia 9 grudnia 2014 r. w sprawie katalogu odpadów.
+W przypadku gdy masa odpadów jest mniejsza niż 1 kg, należy podać masę w zaokrągleniu do 1 kg.
+Należy podać symbol procesu recyklingu zgodnie z załącznikiem nr 1 do ustawy z dnia 14 grudnia 2012 r. o odpadach (R2-R9).
+
+Dotyczy:
+VI. Prowadzącego działalność w zakresie recyklingu1)
+Informacja o kodzie i masie odpadów powstałych ze zużytego sprzętu przyjętych oraz poddanych recyklingowi
+
+– 14 –
+
+– 15 –
+Poz. 2326

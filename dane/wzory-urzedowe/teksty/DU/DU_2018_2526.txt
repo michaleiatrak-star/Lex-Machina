@@ -1,0 +1,1091 @@
+ŹRÓDŁO: Dz.U. 2018 poz. 2526 (ELI DU/2018/2526) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2018/2526/text.pdf
+SHA-256 PDF: 8074a06475c7e2dcebc35b3ce517fd29aaa742a3f19acb88c9f9237f7672e7cc
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2018/2526; wzory_urzedowe.py sprawdz --online)
+
+Krzysztof Madej
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 31 grudnia 2018 r.
+Poz. 2526
+ROZPORZĄDZENIE
+MINISTRA ŚRODOWISKA 1)
+z dnia 13 grudnia 2018 r.
+w sprawie wzoru formularza sprawozdania o produktach w opakowaniach,
+opakowaniach i o gospodarowaniu odpadami opakowaniowymi za rok 2018
+Na podstawie art. 237b ust. 6 ustawy z dnia 14 grudnia 2012 r. o odpadach (Dz. U. z 2018 r. poz. 992, 1000, 1479, 1544,
+1564 i 1592) zarządza się, co następuje:
+§ 1. Rozporządzenie określa wzór formularza sprawozdania o produktach w opakowaniach, opakowaniach i o gospodarowaniu odpadami opakowaniowymi za rok 2018 składanego przez przedsiębiorców, o których mowa w art. 45 ust. 1 ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi (Dz. U. z 2018 r. poz. 150, 650
+i 1479).
+§ 2. Wzór formularza, o którym mowa w § 1, określa załącznik do rozporządzenia.
+§ 3. Traci moc rozporządzenie Ministra Środowiska z dnia 10 lutego 2016 r. w sprawie wzoru formularza sprawozdania
+za rok 2015 i za rok 2016 (Dz. U. poz. 182).
+§ 4. Rozporządzenie wchodzi w życie z dniem 1 stycznia 2019 r.
+Minister Środowiska: H. Kowalczyk
+
+Minister Środowiska kieruje działem administracji rządowej – środowisko, na podstawie § 1 ust. 2 rozporządzenia Prezesa Rady
+Ministrów z dnia 10 stycznia 2018 r. w sprawie szczegółowego zakresu działania Ministra Środowiska (Dz. U. poz. 96).
+
+Dziennik Ustaw
+
+Załącznik do rozporządzenia
+Ministra Środowiska z dnia 13 Poz. 2526
+grudnia 2018 r. (poz. …)
+Załącznik do rozporządzenia Ministra Środowiska
+z dnia 13 grudnia 2018 r. (poz. 2526)
+
+WZÓR
+Wzór
+ROCZNE SPRAWOZDANIE O PRODUKTACH
+W OPAKOWANIACH,
+OPAKOWANIACH
+O GOSPODAROWANIU
+ODPADAMI
+OPAKOWANIOWYMI ZA
+roczneI sprawozdanie
+o produktach
+w opakowaniach,
+2018
+opakowaniach i o gospodarowaniu odpadami opakowaniowymi Za rok 2018
+Dane identyfikujące podmiot składający sprawozdanie
+MARSZAŁEK WOJEWÓDZTWA
+Adresat
+Rok kalendarzowy
+………………………………………….
+1. Podmiot składający sprawozdanie1)
+Imię i nazwisko lub nazwa podmiotu
+Adres zamieszkania lub siedziby
+Nr rejestrowy2)
+REGON3)
+NIP3)
+2. Rodzaj podmiotu
+Wytwarzający opakowania, o którym mowa w przepisach ustawy z dnia 13 czerwca 2013 r.
+o gospodarce opakowaniami i odpadami opakowaniowymi (Dz. U. z 2018 r. poz. 150, 650
+i 1479)
+Importujący opakowania lub dokonujący wewnątrzwspólnotowego nabycia opakowań, o którym
+mowa w przepisach ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami
+opakowaniowymi
+Eksportujący opakowania, eksportujący produkty w opakowaniach, dokonujący
+wewnątrzwspólnotowej dostawy opakowań lub dokonujący wewnątrzwspólnotowej dostawy
+produktów w opakowaniach, o którym mowa w przepisach ustawy z dnia 13 czerwca 2013 r.
+o gospodarce opakowaniami i odpadami opakowaniowymi
+Wprowadzający produkty w opakowaniach, o którym mowa w przepisach ustawy z dnia
+13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi
+Organizacja odzysku opakowań, o której mowa w przepisach ustawy z dnia 13 czerwca 2013 r.
+o gospodarce opakowaniami i odpadami opakowaniowymi
+3. Dane osoby sporządzającej
+Imię i nazwisko
+Nazwa podmiotu5)
+Telefon służbowy
+E-mail służbowy
+Data [DD/MM/RRRR]
+Nr rejestrowy2)
+Podpis osoby upoważnionej do reprezentowania podmiotu
+
+Objaśnienia:
+Należy wypełnić niezależnie od rodzaju prowadzonej działalności wymagającej składania sprawozdania.
+Numer rejestrowy, o którym mowa w art. 54 ust. 1 ustawy z dnia 14 grudnia 2012 r. o odpadach (Dz. U. z 2018 r. poz. 992, z późn. zm.).
+O ile został nadany.
+Należy zaznaczyć odpowiedni kwadrat symbolem X.
+Wypełnia się wyłącznie w przypadku, gdy sprawozdanie sporządza i składa organizacja samorządu gospodarczego, o której mowa
+w art. 25 ust. 1 ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi, zgodnie z art. 45a tej
+ustawy.
+
+Dziennik Ustaw
+
+Tabela 1. Masa wytworzonych opakowań1)
+Masa wytworzonych opakowań2)
+Rodzaj materiału,
+z jakiego zostało
+wykonane
+opakowanie
+
+jednorazowych
+
+wielokrotnego
+użytku
+[Mg]
+
+Tworzywa sztuczne
+Metale – ogółem
+w tym:
+aluminium5)
+stal, w tym blacha
+stalowa, oraz
+pozostałe metale5)
+Papier i tektura
+Szkło
+Drewno
+Inne – ogółem
+w tym:
+wielomateriałowe
+Razem:
+
+ogółem
+
+Informacja o przekroczonych
+maksymalnych sumach zawartości ołowiu,
+kadmu, rtęci i chromu sześciowartościowego
+w opakowaniu3)
+masa opakowań,
+w których
+najwyższa
+przekroczono
+rzeczywista wartość
+maksymalną sumę
+sumy zawartości
+zawartości2)
+[mg/kg]
+[Mg]
+
+Poz. 2526
+Informacja o toksyczności lub zagrożeniach
+ze strony materiałów opakowaniowych lub
+składników stosowanych do produkcji
+opakowań
+masa opakowań,
+w których występuje
+toksyczność lub
+zagrożenia2)
+[Mg]
+
+klasa zagrożenia4)
+
+Objaśnienia:
+Wypełnia wytwarzający opakowania albo organizacja odzysku opakowań. W przypadku organizacji odzysku opakowań sporządzana jest
+zbiorcza tabela obejmująca dane wszystkich podmiotów, które zleciły organizacji odzysku opakowań wykonanie obowiązku
+sprawozdawczego.
+Należy podać z dokładnością do trzeciego miejsca po przecinku. W przypadku gdy masa jest mniejsza niż 1 kg, należy podać 0,001 Mg.
+Maksymalna zawartość ołowiu, kadmu, rtęci i chromu sześciowartościowego w opakowaniu została określona w art. 11 ust. 1 pkt 2
+ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi.
+Należy podać wszystkie klasy zagrożeń, które wystąpiły w materiałach opakowaniowych lub składnikach stosowanych do produkcji
+opakowań, zgodnie z rozporządzeniem Parlamentu Europejskiego i Rady (WE) nr 1272/2008 z dnia 16 grudnia 2008 r. w sprawie
+klasyfikacji, oznakowania i pakowania substancji i mieszanin, zmieniającym i uchylającym dyrektywy 67/548/EWG i 1999/45/WE oraz
+zmieniającym rozporządzenie (WE) nr 1907/2006 (Dz. Urz. UE L 353 z 31.12.2008, str. 1, z późn. zm.).
+Nie dotyczy małych i średnich przedsiębiorców.
+Uwaga:
+W tabeli podaje się dane dotyczące wyłącznie pustych opakowań.
+
+Dziennik Ustaw
+
+Tabela 2. Masa przywiezionych z zagranicy opakowań1)
+Masa przywiezionych z zagranicy opakowań2)
+Rodzaj materiału,
+z jakiego zostało
+wykonane
+opakowanie
+
+jednorazowych
+
+wielokrotnego
+użytku
+[Mg]
+
+Tworzywa sztuczne
+Metale – ogółem
+w tym:
+aluminium5)
+stal, w tym blacha
+stalowa, oraz
+pozostałe metale 5)
+Papier i tektura
+Szkło
+Drewno
+Inne – ogółem
+w tym:
+wielomateriałowe
+Razem:
+
+ogółem
+
+Poz. 2526
+
+Informacja o przekroczonych
+Informacja o toksyczności lub zagrożeniach
+maksymalnych sumach zawartości ołowiu,
+ze strony materiałów opakowaniowych lub
+kadmu, rtęci i chromu sześciowartościowego
+składników stosowanych do produkcji
+w opakowaniu
+opakowań
+masa opakowań,
+masa opakowań,
+w których
+najwyższa
+w których występuje
+przekroczono
+rzeczywista wartość
+toksyczność lub
+klasa zagrożenia4)
+maksymalną sumę
+sumy zawartości
+zagrożenia2)
+zawartości
+[mg/kg]
+[Mg]
+[Mg]
+
+Objaśnienia:
+Wypełnia dokonujący wewnątrzwspólnotowego nabycia opakowań oraz importujący opakowania albo organizacja odzysku opakowań.
+W przypadku organizacji odzysku opakowań sporządzana jest zbiorcza tabela obejmująca dane wszystkich podmiotów, które zleciły
+organizacji odzysku opakowań wykonanie obowiązku sprawozdawczego.
+Należy podać z dokładnością do trzeciego miejsca po przecinku. W przypadku gdy masa jest mniejsza niż 1 kg, należy podać 0,001 Mg.
+Maksymalna zawartość ołowiu, kadmu, rtęci i chromu sześciowartościowego w opakowaniu została określona w art. 11 ust. 1 pkt 2
+ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi.
+Należy podać wszystkie klasy zagrożeń, które wystąpiły w materiałach opakowaniowych lub składnikach stosowanych do produkcji
+opakowań, zgodnie z rozporządzeniem Parlamentu Europejskiego i Rady (WE) nr 1272/2008 z dnia 16 grudnia 2008 r. w sprawie
+klasyfikacji, oznakowania i pakowania substancji i mieszanin, zmieniającym i uchylającym dyrektywy 67/548/EWG i 1999/45/WE oraz
+zmieniającym rozporządzenie (WE) nr 1907/2006 (Dz. Urz. UE L 353 z 31.12.2008, str. 1, z późn. zm.).
+Nie dotyczy małych i średnich przedsiębiorców.
+Uwaga:
+W tabeli podaje się dane dotyczące wyłącznie pustych opakowań.
+
+Dziennik Ustaw
+
+Poz. 2526
+
+Tabela 3. Masa wywiezionych za granicę opakowań1)
+Rodzaj materiału,
+z jakiego zostało
+wykonane opakowanie
+
+Masa wywiezionych za granicę opakowań2)
+jednorazowych
+
+wielokrotnego użytku
+
+ogółem
+
+[Mg]
+
+Tworzywa sztuczne
+Metale – ogółem
+w tym:
+aluminium3)
+stal, w tym blacha
+stalowa, oraz pozostałe
+metale3)
+Papier i tektura
+Szkło
+Drewno
+Inne – ogółem
+w tym:
+wielomateriałowe
+Razem:
+Objaśnienia:
+Wypełnia dokonujący wewnątrzwspólnotowej dostawy opakowań, dokonujący wewnątrzwspólnotowej dostawy produktów
+w opakowaniach oraz eksportujący opakowania lub produkty w opakowaniach albo organizacja odzysku opakowań. W przypadku
+organizacji odzysku opakowań sporządzana jest zbiorcza tabela obejmująca dane wszystkich podmiotów, które zleciły organizacji
+odzysku opakowań wykonanie obowiązku sprawozdawczego.
+Należy podać z dokładnością do trzeciego miejsca po przecinku. W przypadku gdy masa jest mniejsza niż 1 kg, należy podać 0,001 Mg.
+Nie dotyczy małych i średnich przedsiębiorców.
+Uwaga:
+W tabeli podaje się dane dotyczące wyłącznie pustych opakowań oraz opakowań, w których wywieziono za granicę produkty.
+
+Dziennik Ustaw
+
+Poz. 2526
+
+Osiągnięty
+poziom12)
+[%]:
+
+Wymagany
+poziom
+[%]:
+
+Masa odpadów Masa wprowadzonych
+poddanych4)
+do obrotu opakowań4)
+[Mg]:
+[Mg]:
+
+Aluminium
+
+Stal, w tym blacha
+stalowa, oraz
+pozostałe metale
+
+Papier i tektura
+
+Szkło
+
+Drewno
+
+Pozostałe3)
+
+Rodzaj opakowania, z którego powstał odpad
+
+Tworzywa
+sztuczne
+
+Tabela 4.1. Informacja o masie opakowań, w których zostały wprowadzone do obrotu produkty, masie poddanych odzyskowi
+i recyklingowi odpadów opakowaniowych oraz osiągniętych poziomach odzysku i recyklingu odpadów opakowaniowych1), 2)
+
+w danym roku kalendarzowym
+podlegających
+obowiązkowi
+w roku poprzedzającym dany rok kalendarzowy6)
+odzysku ogółem
+i recyklingu ogółem stanowiąca podstawę do obliczenia osiągniętego poziomu
+podlegających
+obowiązkowi
+recyklingu8)
+odzyskowi:
+
+w danym roku kalendarzowym
+w roku poprzedzającym dany rok kalendarzowy6)
+stanowiąca podstawę do obliczenia osiągniętego poziomu7)
+ogółem9)
+w tym pochodzących z gospodarstw domowych
+ogółem9)
+
+recyklingowi:
+
+według rodzaju materiału9)
+w tym pochodzących z gospodarstw domowych
+odzysku ogółem10)
+ogółem10)
+
+recyklingu:
+
+według rodzaju materiału10)
+w tym pochodzących z gospodarstw domowych11)
+odzysku ogółem13)
+ogółem13)
+
+recyklingu:
+
+według rodzaju materiału13)
+w tym pochodzących z gospodarstw domowych11),14)
+
+Objaśnienia:
+Wypełnia wprowadzający produkty w opakowaniach, z wyłączeniem wprowadzającego produkty w opakowaniach wielomateriałowych oraz
+wprowadzającego środki niebezpieczne w opakowaniach, albo organizacja odzysku opakowań. W przypadku organizacji odzysku opakowań
+sporządzana jest zbiorcza tabela obejmująca dane wszystkich podmiotów, które zleciły tej organizacji wykonanie obowiązku, o którym mowa
+w art. 17 ust. 1 ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi.
+W przypadku przedsiębiorcy wprowadzającego produkty w opakowaniach, który skorzystał ze zwolnienia, o którym mowa w art. 6 ust. 3
+ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi, należy wypełnić pozycje w tabeli dotyczące
+masy wprowadzonych do obrotu opakowań, podlegających obowiązkowi odzysku ogółem i recyklingu ogółem oraz podlegających
+obowiązkowi recyklingu, w danym roku kalendarzowym.
+Należy podać opakowania inne niż w pozycjach 1–6 oraz inne niż opakowania wielomateriałowe i opakowania środków niebezpiecznych.
+Należy podać z dokładnością do trzeciego miejsca po przecinku. W przypadku gdy masa jest mniejsza niż 1 kg, należy podać 0,001 Mg.
+Należy podać łączną masę dla wszystkich rodzajów opakowań. W pozycjach tych nie uwzględnia się opakowań, o których mowa w art. 6 ust. 1
+i 2 ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi.
+Nie wypełnia wprowadzający produkty w opakowaniach, o którym mowa w art. 20 ust. 3 ustawy z dnia 13 czerwca 2013 r. o gospodarce
+opakowaniami i odpadami opakowaniowymi.
+Należy uwzględnić masy wprowadzonych do obrotu opakowań w poprzednim roku kalendarzowym oraz, w przypadku wprowadzającego
+produkty w opakowaniach, o którym mowa w art. 20 ust. 3 ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami
+opakowaniowymi, w danym roku kalendarzowym.
+Należy podać masę opakowań z podziałem na poszczególne rodzaje. W pozycjach tych nie uwzględnia się opakowań, o których mowa w art. 6
+ust. 1 i 2 ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi.
+Należy podać masę odpadów opakowaniowych przekazanych w danym roku kalendarzowym do odzysku lub recyklingu, potwierdzoną
+odpowiednio dokumentem DPO, DPR, EDPO albo EDPR. Dane te obejmują również odpady opakowaniowe poddane procesowi odzysku lub
+recyklingu we własnym zakresie, których masa została ustalona na podstawie ilościowej i jakościowej ewidencji odpadów prowadzonej przez
+przedsiębiorcę przetwarzającego odpady.
+Należy podać poziom odzysku lub recyklingu zgodnie z załącznikiem nr 1 do ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami
+i odpadami opakowaniowymi. W przypadku samodzielnego wykonywania obowiązku określonego w art. 17 ust. 1 ustawy z dnia 13 czerwca
+2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi należy podać odpowiednio poziom odzysku i recyklingu w zależności
+od sposobu samodzielnej realizacji tych obowiązków, czyli zgodnie z poziomami określonymi w załączniku nr 1 do tej ustawy, albo 100%.
+Dotyczy tylko organizacji odzysku opakowań.
+Należy podać z dokładnością do 0,01%.
+Należy obliczyć zgodnie z art. 20 ust. 2 albo 3 ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi.
+Należy wyliczyć na podstawie masy odpadów opakowaniowych danego rodzaju pochodzących z gospodarstw domowych poddanych w danym
+roku kalendarzowym recyklingowi w stosunku do masy odpadów opakowaniowych poddanych w danym roku kalendarzowym recyklingowi
+według rodzaju materiału.
+
+Uwaga:
+Pozycje dotyczące odzysku lub recyklingu ogółem odpadów opakowaniowych należy wypełnić wyłącznie w odniesieniu do łącznej masy
+wszystkich rodzajów opakowań wprowadzonych do obrotu przez danego przedsiębiorcę i łącznej masy odpadów opakowaniowych, w tym
+pochodzących z gospodarstw domowych, poddanych odzyskowi lub recyklingowi.
+
+Masa wprowadzonych do
+obrotu
+opakowań4) [Mg]:
+
+Masa odpadów poddanych4)
+[Mg]:
+
+Wymagany
+poziom [%]:
+
+recyklingu:
+
+odzysku:
+
+recyklingu:
+
+odzysku:
+
+recyklingowi:
+
+odzyskowi:
+
+według rodzaju materiału11), 15)
+
+ogółem9)
+
+według rodzaju materiału11), 12), 15)
+
+ogółem9)
+
+według rodzaju materiału13)
+
+ogółem9)
+
+według rodzaju materiału12), 13)
+
+ogółem9)
+
+w tym pochodzących z gospodarstw domowych
+
+według rodzaju materiału10), 11)
+
+ogółem9), 10)
+
+w tym pochodzących z gospodarstw domowych12)
+
+według rodzaju materiału10), 11), 12)
+
+ogółem9), 10)
+
+stanowiąca podstawę do obliczenia osiągniętych poziomów8)
+
+w roku poprzedzającym dany rok kalendarzowy7)
+
+w danym roku kalendarzowym
+
+Dziennik Ustaw
+
+Osiągnięty
+poziom14) [%]:
+
+podlegających
+obowiązkowi
+odzysku lub
+recyklingu6)
+
+Tabela 4.2. Informacja o masie opakowań wielomateriałowych, w których zostały wprowadzone do obrotu produkty, masie poddanych odzyskowi i recyklingowi odpadów po opakowaniach
+wielomateriałowych oraz osiągniętych poziomach odzysku i recyklingu odpadów po tych opakowaniach1), 2)
+Stal, w tym
+Tworzywa
+blacha stalowa,
+Aluminium
+Papier i tektura
+Szkło
+Drewno
+Pozostałe3)
+sztuczne
+oraz pozostałe
+Rodzaj opakowania, z którego powstał odpad
+metale
+podlegających
+w danym roku kalendarzowym
+obowiązkowi
+odzysku
+w roku poprzedzającym dany rok kalendarzowy7)
+ogółem
+i recyklingu
+stanowiąca podstawę do obliczenia osiągniętego poziomu8)
+ogółem5)
+
+Poz. 2526
+
+Dziennik Ustaw
+
+Uwaga:
+Pozycje dotyczące odzysku lub recyklingu ogółem odpadów opakowaniowych wielomateriałowych należy wypełnić wyłącznie w odniesieniu do łącznej masy wszystkich rodzajów opakowań wielomateriałowych
+wprowadzonych do obrotu przez danego przedsiębiorcę i łącznej masy odpadów po opakowaniach wielomateriałowych poddanych odzyskowi lub recyklingowi.
+
+Objaśnienia:
+Wypełnia wprowadzający produkty w opakowaniach wielomateriałowych albo, w przypadku zawarcia porozumienia, o którym mowa w art. 25 ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami
+i odpadami opakowaniowymi, organizacja samorządu gospodarczego.
+W przypadku przedsiębiorcy wprowadzającego produkty w opakowaniach wielomateriałowych, który skorzystał ze zwolnienia, o którym mowa w art. 6 ust. 3 ustawy z dnia 13 czerwca 2013 r. o gospodarce
+opakowaniami i odpadami opakowaniowymi, należy wypełnić pozycje w tabeli dotyczące masy wprowadzonych do obrotu opakowań, podlegających obowiązkowi odzysku ogółem i recyklingu ogółem oraz
+podlegających obowiązkowi recyklingu, w danym roku kalendarzowym.
+Należy podać opakowania inne niż w pozycjach 1 – 6, z wyłączeniem opakowań wielomateriałowych środków niebezpiecznych.
+Należy podać z dokładnością do trzeciego miejsca po przecinku. W przypadku gdy masa jest mniejsza niż 1 kg, należy podać 0,001 Mg.
+Wypełnia wyłącznie wprowadzający produkty w opakowaniach wielomateriałowych w przypadku samodzielnego wykonywania obowiązku określonego w art. 17 ust. 1 ustawy z dnia 13 czerwca 2013 r.
+o gospodarce opakowaniami i odpadami opakowaniowymi.
+Należy podać masę opakowań wielomateriałowych z podziałem na poszczególne ich rodzaje (według rodzaju materiału przeważającego). W pozycjach tych nie uwzględnia się opakowań, o których mowa w art. 6
+ust. 1 i 2 ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi. W przypadku samodzielnego wykonania obowiązku określonego w art. 17 ust. 1 ustawy z dnia 13 czerwca
+2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi podana masa dotyczy wyłącznie opakowań podlegających obowiązkowi recyklingu.
+Nie wypełnia wprowadzający produkty w opakowaniach, o którym mowa w art. 20 ust. 3 ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi.
+Należy uwzględnić masy wprowadzonych do obrotu opakowań w poprzednim roku kalendarzowym oraz, w przypadku wprowadzającego produkty w opakowaniach, o którym mowa w art. 20 ust. 3 ustawy z dnia
+13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi, w danym roku kalendarzowym.
+Wypełnia wyłącznie wprowadzający produkty w opakowaniach wielomateriałowych w przypadku samodzielnego wykonywania obowiązku określonego w art. 17 ust. 1 ustawy z dnia 13 czerwca 2013 r.
+o gospodarce opakowaniami i odpadami opakowaniowymi. Należy podać odpowiednio poziom odzysku i recyklingu w zależności od sposobu samodzielnej realizacji tych obowiązków, czyli zgodnie z poziomami
+określonymi w załączniku nr 1 do ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi, albo 100%.
+Należy podać masę odpadów opakowaniowych wielomateriałowych przekazanych w danym roku kalendarzowym do odzysku lub recyklingu, potwierdzoną odpowiednio dokumentem DPO, DPR, EDPO albo
+EDPR. Dane te obejmują również odpady opakowaniowe wielomateriałowe poddane procesowi odzysku lub recyklingu we własnym zakresie, których masa została ustalona na podstawie ilościowej i jakościowej
+ewidencji odpadów prowadzonej przez przedsiębiorcę przetwarzającego odpady.
+W przypadku opakowań wielomateriałowych możliwe jest rozliczenie dowolnym odpadem opakowaniowym wielomateriałowym z zachowaniem poziomu określonego dla danego wprowadzonego do obrotu
+rodzaju opakowania wielomateriałowego (według rodzaju materiału przeważającego).
+W przypadku samodzielnego wykonywania obowiązku określonego w art. 17 ust. 1 ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi wprowadzający produkty
+w opakowaniach wielomateriałowych nie wypełnia tej pozycji.
+W przypadku samodzielnego wykonywania obowiązku określonego w art. 17 ust. 1 ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi należy podać odpowiednio poziom
+odzysku i recyklingu w zależności od sposobu realizacji tych obowiązków, czyli zgodnie z załącznikiem nr 1 do tej ustawy, albo 100%. W przypadku zawartego porozumienia, o którym mowa w art. 25 ustawy
+z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi, należy podać poziom odzysku lub recyklingu określony w tym porozumieniu.
+Należy podać z dokładnością do 0,01%.
+Należy obliczyć zgodnie z art. 20 ust. 2 albo 3 ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi.
+
+Poz. 2526
+
+recyklingowi:
+
+odzyskowi:
+
+podlegających
+obowiązkowi
+odzysku
+i recyklingu7)
+
+recyklingu według rodzaju materiału13)
+
+odzysku według rodzaju materiału13)
+
+recyklingu według rodzaju materiału11)
+
+odzysku według rodzaju materiału11)
+
+w tym pochodzących z gospodarstw domowych
+
+według rodzaju materiału10)
+
+w tym pochodzących z gospodarstw domowych
+
+według rodzaju materiału10)
+
+stanowiąca podstawę do obliczenia osiągniętych poziomów9)
+
+w roku poprzedzającym dany rok kalendarzowy8)
+
+w danym roku kalendarzowym
+
+ Opakowania środków niebezpiecznych będących środkami ochrony roślin4)
+
+Aluminium
+
+Tworzywa
+sztuczne
+
+Stal, w tym
+blacha stalowa,
+oraz pozostałe
+metale
+
+Papier i tektura
+
+Szkło
+
+Drewno
+
+Pozostałe5)
+
+Objaśnienia:
+Wypełnia wprowadzający produkty będące środkami niebezpiecznymi albo, w przypadku zawarcia porozumienia, o którym mowa w art. 25 ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami
+i odpadami opakowaniowymi, organizacja samorządu gospodarczego.
+W przypadku przedsiębiorcy wprowadzającego do obrotu środki niebezpieczne, który skorzystał ze zwolnienia, o którym mowa w art. 6 ust. 3 ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami
+i odpadami opakowaniowymi, należy wypełnić pozycję w tabeli dotyczącą masy wprowadzonych do obrotu opakowań podlegających obowiązkowi odzysku i recyklingu w danym roku kalendarzowym.
+Tabelę należy wypełnić oddzielnie dla opakowań po środkach niebezpiecznych oraz dla opakowań po środkach niebezpiecznych będących środkami ochrony roślin.
+Należy zaznaczyć kwadrat symbolem X, jeżeli tabela dotyczy opakowań środków niebezpiecznych będących środkami ochrony roślin.
+
+Osiągnięty
+poziom12)
+[%]:
+
+Dziennik Ustaw
+
+Wymagany
+poziom
+[%]:
+
+Masa odpadów
+poddanych6) [Mg]:
+
+Masa
+wprowadzonych
+do obrotu
+opakowań6) [Mg]:
+
+Rodzaj opakowania,
+z którego powstał
+odpad
+
+Tabela 4.3. Informacja o masie opakowań, w których zostały wprowadzone do obrotu środki niebezpieczne, masie poddanych odzyskowi i recyklingowi odpadów opakowaniowych po środkach
+niebezpiecznych oraz osiągniętych poziomach odzysku i recyklingu odpadów po tych opakowaniach1), 2), 3)
+
+Poz. 2526
+
+Dziennik Ustaw
+– 10 –
+
+Należy podać opakowania inne niż w pozycjach 1–6, z wyłączeniem opakowań wielomateriałowych.
+Należy podać z dokładnością do trzeciego miejsca po przecinku. W przypadku gdy masa jest mniejsza niż 1 kg, należy podać 0,001 Mg.
+Należy podać masę opakowań z podziałem na poszczególne ich rodzaje. W pozycjach tych nie uwzględnia się opakowań, o których mowa w art. 6 ust. 1 i 2 ustawy z dnia 13 czerwca 2013 r. o gospodarce
+opakowaniami i odpadami opakowaniowymi.
+Nie wypełnia wprowadzający produkty w opakowaniach, o którym mowa w art. 20 ust. 3 ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi.
+Należy uwzględnić masy wprowadzonych do obrotu opakowań w poprzednim roku kalendarzowym oraz, w przypadku wprowadzającego produkty w opakowaniach, o którym mowa w art. 20 ust. 3 ustawy z dnia
+13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi, w danym roku kalendarzowym.
+Należy podać masę odpadów opakowaniowych przekazanych w danym roku kalendarzowym do odzysku lub recyklingu, potwierdzoną odpowiednio dokumentem DPO, DPR, EDPO albo EDPR. Dane te obejmują
+również odpady opakowaniowe poddane procesowi odzysku lub recyklingu we własnym zakresie, których masa została ustalona na podstawie ilościowej i jakościowej ewidencji odpadów prowadzonej przez
+przedsiębiorcę przetwarzającego odpady.
+W przypadku zawartego porozumienia, o którym mowa w art. 25 ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi, należy podać poziom odzysku lub recyklingu
+określony w tym porozumieniu. W przypadku samodzielnego wykonywania obowiązku określonego w art. 17 ust. 1 ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi
+należy podać poziom odzysku i recyklingu zgodnie z art. 18 ust. 4a tej ustawy.
+Należy podać z dokładnością do 0,01%.
+Należy obliczyć zgodnie z art. 20 ust. 2 albo 3 ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi. Rozliczenie obowiązku z zakresu uzyskania odpowiedniego poziomu
+odzysku i recyklingu dla danego rodzaju materiału, w którym dokonano wprowadzenia do obrotu produktu w opakowaniu, może być wykonane dowolnym rodzajem opakowania po środku niebezpiecznym.
+
+Poz. 2526
+
+recyklingowi:
+
+odzyskowi:
+
+podlegających
+obowiązkowi
+odzysku
+i recyklingu7)
+
+recyklingu według rodzaju materiału13)
+
+odzysku według rodzaju materiału13)
+
+recyklingu według rodzaju materiału11)
+
+odzysku według rodzaju materiału11)
+
+w tym pochodzących z gospodarstw domowych
+
+według rodzaju materiału10)
+
+w tym pochodzących z gospodarstw domowych
+
+według rodzaju materiału10)
+
+stanowiąca podstawę do obliczenia osiągniętych poziomów9)
+
+w roku poprzedzającym dany rok kalendarzowy8)
+
+w danym roku kalendarzowym
+
+ Opakowania wielomateriałowe środków niebezpiecznych będących
+środkami ochrony roślin4)
+
+Aluminium
+
+Tworzywa
+sztuczne
+
+Stal, w tym
+blacha stalowa,
+oraz pozostałe
+metale
+
+Papier i tektura
+
+Szkło
+
+Drewno
+
+Pozostałe5)
+
+– 11 –
+
+Objaśnienia:
+Wypełnia wprowadzający produkty będące środkami niebezpiecznymi, w opakowaniach wielomateriałowych, albo, w przypadku zawarcia porozumienia, o którym mowa w art. 25 ustawy z dnia 13 czerwca 2013 r.
+o gospodarce opakowaniami i odpadami opakowaniowymi, organizacja samorządu gospodarczego.
+W przypadku przedsiębiorcy wprowadzającego środki niebezpieczne w opakowaniach wielomateriałowych, który skorzystał ze zwolnienia, o którym mowa w art. 6 ust. 3 ustawy z dnia 13 czerwca 2013 r.
+o gospodarce opakowaniami i odpadami opakowaniowymi, należy wypełnić pozycję w tabeli dotyczącą masy wprowadzonych do obrotu opakowań podlegających obowiązkowi odzysku i recyklingu w danym roku
+kalendarzowym.
+
+Osiągnięty
+poziom12)
+[%]:
+
+Dziennik Ustaw
+
+Wymagany
+poziom
+[%]:
+
+Masa odpadów
+poddanych6) [Mg]:
+
+Masa
+wprowadzonych
+do obrotu
+opakowań6) [Mg]:
+
+Rodzaj
+opakowania,
+z którego powstał
+odpad
+
+Tabela 4.4. Informacja o masie opakowań wielomateriałowych, w których zostały wprowadzone do obrotu środki niebezpieczne, masie poddanych odzyskowi i recyklingowi odpadów po tych opakowaniach
+oraz osiągniętych poziomach odzysku i recyklingu odpadów po tych opakowaniach1), 2), 3)
+
+Poz. 2526
+
+Dziennik Ustaw
+– 12 –
+
+Tabelę należy wypełnić oddzielnie dla opakowań wielomateriałowych po środkach niebezpiecznych oraz dla opakowań wielomateriałowych po środkach niebezpiecznych będących środkami ochrony roślin.
+Należy zaznaczyć kwadrat symbolem X, jeżeli tabela dotyczy opakowań wielomateriałowych środków niebezpiecznych będących środkami ochrony roślin.
+Należy podać opakowania inne niż w pozycjach 1–6.
+Należy podać z dokładnością do trzeciego miejsca po przecinku. W przypadku gdy masa jest mniejsza niż 1 kg, należy podać 0,001 Mg.
+Należy podać masę opakowań z podziałem na poszczególne rodzaje. W pozycjach tych nie uwzględnia się opakowań, o których mowa w art. 6 ust. 1 i 2 ustawy z dnia 13 czerwca 2013 r. o gospodarce
+opakowaniami i odpadami opakowaniowymi.
+Nie wypełnia wprowadzający produkty w opakowaniach, o którym mowa w art. 20 ust. 3 ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi.
+Należy uwzględnić masy wprowadzonych do obrotu opakowań w poprzednim roku kalendarzowym oraz, w przypadku wprowadzającego produkty w opakowaniach, o którym mowa w art. 20 ust. 3 ustawy z dnia
+13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi, w danym roku kalendarzowym.
+Należy podać masę odpadów opakowaniowych przekazanych w danym roku kalendarzowym do odzysku lub recyklingu, potwierdzoną odpowiednio dokumentem DPO, DPR, EDPO albo EDPR. Dane te obejmują
+również odpady opakowaniowe poddane procesowi odzysku lub recyklingu we własnym zakresie, których masa została ustalona na podstawie ilościowej i jakościowej ewidencji odpadów prowadzonej przez
+przedsiębiorcę przetwarzającego odpady.
+W przypadku zawartego porozumienia, o którym mowa w art. 25 ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi, należy podać poziom odzysku lub recyklingu
+określony w tym porozumieniu. W przypadku samodzielnego wykonywania obowiązku określonego w art. 17 ust. 1 ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi
+należy podać poziom odzysku i recyklingu zgodnie z art. 18 ust. 4a tej ustawy.
+Należy podać z dokładnością do 0,01%.
+Należy obliczyć zgodnie z art. 20 ust. 2 albo 3 ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi. Rozliczenie obowiązku z zakresu uzyskania odpowiedniego poziomu
+odzysku i recyklingu dla danego rodzaju materiału, w którym dokonano wprowadzenia do obrotu produktu w opakowaniu, może być wykonane dowolnym rodzajem opakowania po środku niebezpiecznym.
+
+Poz. 2526
+
+Dziennik Ustaw
+
+Objaśnienia:
+Wypełnia wprowadzający produkty w opakowaniach, w tym w opakowaniach wielomateriałowych, a także środki niebezpieczne w opakowaniach, organizacja odzysku opakowań albo, w przypadku zawarcia
+porozumienia, o którym mowa w art. 25 ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi, organizacja samorządu gospodarczego. W przypadku organizacji odzysku
+opakowań jest sporządzana zbiorcza tabela obejmująca dane wszystkich podmiotów, które zleciły organizacji odzysku opakowań wykonanie obowiązku, o którym mowa w art. 17 ust. 1 ustawy z dnia 13 czerwca
+2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi.
+Nie wypełnia przedsiębiorca, który skorzystał ze zwolnienia, o którym mowa w art. 6 ust. 3 ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi.
+W przypadku opakowań po środkach niebezpiecznych należy uwzględnić te opakowania według rodzaju materiału, z którego zostały wykonane.
+Należy podać z dokładnością do trzeciego miejsca po przecinku. W przypadku gdy masa jest mniejsza niż 1 kg, należy podać 0,001 Mg.
+Należy podać masę odpadów opakowaniowych potwierdzoną odpowiednio dokumentem DPO, DPR albo masę ustaloną na podstawie prowadzonej ilościowej i jakościowej ewidencji odpadów, w przypadku
+odzysku i recyklingu odpadów opakowaniowych dokonywanych we własnym zakresie.
+Dane dotyczące recyklingu materiału obejmują wyłącznie recykling, w wyniku którego powstaje produkt wykonany z tego samego rodzaju materiału, z którego powstał odpad przekazany do recyklingu.
+Dane obejmują wszystkie procesy odzysku będące recyklingiem, w tym recykling organiczny, z wyjątkiem recyklingu materiału.
+Dane obejmują sumę danych z kolumn 2 i 3.
+Dane obejmują odpady przekazane do termicznego przekształcania w celu odzysku energii.
+Dane obejmują odpady przekazane do termicznego przekształcania, którego głównym celem jest unieszkodliwienie odpadów, a dodatkowym efektem jest odzysk energii.
+Dane obejmują wszystkie procesy odzysku, z wyłączeniem recyklingu i odzysku energii.
+Dane obejmują sumę danych z kolumn 5, 6 i 7.
+Dane obejmują sumę danych z kolumn 4 i 8.
+Należy podać masę bez podziału na rodzaj materiału przeważającego w opakowaniu wielomateriałowym.
+
+Tabela 5.1. Informacja o masie i rodzaju odpadów opakowaniowych poddanych odzyskowi w kraju, w tym termicznemu przekształcaniu w spalarniach i współspalarniach odpadów z odzyskiem energii1), 2)
+Odpady poddane odzyskowi, w tym termicznemu przekształcaniu z odzyskiem energii w wyniku4), 5)
+termicznego
+termicznego
+przekształcania
+przekształcania
+Odpady poddane
+odpadów we
+odpadów
+łącznego odzysku
+recyklingu
+innych metod
+łącznego
+innego procesu
+odzyskowi13)
+Rodzaj opakowania, z którego powstał odpad3)
+współspalarniach
+w spalarniach
+z wyłączeniem
+materiału6)
+recyklingu7)
+recyklingu8)
+odzysku11)
+odpadów
+odpadów
+recyklingu
+z odzyskiem
+z odzyskiem
+energii9)
+energii10)
+[Mg]
+opakowania z tworzyw sztucznych
+opakowania z metali – ogółem
+w tym:
+opakowania z aluminium
+opakowania ze stali, w tym blachy stalowej,
+oraz z pozostałych metali
+opakowania z papieru i tektury
+opakowania ze szkła
+opakowania z drewna
+opakowania wielomateriałowe14)
+pozostałe opakowania
+Razem:
+
+– 13 –
+Poz. 2526
+
+Uwaga:
+Łączna masa odpadów poddanych odzyskowi podana w kolumnie 9 w tabelach 5.1 i 5.2 musi odpowiadać masie odpadów poddanych łącznie odzyskowi ogółem podanej w tabeli 4.1 oraz odzyskowi podanej w tabelach 4.2,
+4.3 i 4.4 tego sprawozdania.
+
+Dziennik Ustaw
+
+Objaśnienia:
+Wypełnia wprowadzający produkty w opakowaniach, w tym w opakowaniach wielomateriałowych, a także środki niebezpieczne w opakowaniach, organizacja odzysku opakowań albo, w przypadku zawarcia
+porozumienia, o którym mowa w art. 25 ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi, organizacja samorządu gospodarczego. W przypadku organizacji odzysku
+opakowań jest sporządzana zbiorcza tabela obejmująca dane wszystkich podmiotów, które zleciły organizacji odzysku opakowań wykonanie obowiązku, o którym mowa w art. 17 ust. 1 ustawy z dnia 13 czerwca
+2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi.
+Nie wypełnia przedsiębiorca, który skorzystał ze zwolnienia, o którym mowa w art. 6 ust. 3 ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi.
+W przypadku opakowań po środkach niebezpiecznych należy uwzględnić te opakowania według rodzaju materiału, z którego zostały wykonane.
+Należy podać z dokładnością do trzeciego miejsca po przecinku. W przypadku gdy masa jest mniejsza niż 1 kg, należy podać 0,001 Mg.
+Należy podać masę odpadów opakowaniowych potwierdzoną odpowiednio dokumentem EDPO albo EDPR.
+Dane dotyczące recyklingu materiału obejmują wyłącznie recykling, w wyniku którego powstaje produkt wykonany z tego samego rodzaju materiału, z którego powstał odpad przekazany do recyklingu.
+Dane obejmują wszystkie procesy odzysku będące recyklingiem, w tym recykling organiczny, z wyjątkiem recyklingu materiału.
+Dane obejmują sumę danych z kolumn 2 i 3.
+Dane obejmują odpady przekazane do termicznego przekształcania w celu odzysku energii.
+Dane obejmują odpady przekazane do termicznego przekształcania, którego głównym celem jest unieszkodliwienie odpadów, a dodatkowym efektem jest odzysk energii.
+Dane obejmują wszystkie procesy odzysku, z wyłączeniem recyklingu i odzysku energii.
+Dane obejmują sumę danych z kolumn 5, 6 i 7.
+Dane obejmują sumę danych z kolumn 4 i 8.
+Należy podać masę bez podziału na rodzaj materiału przeważającego w opakowaniu wielomateriałowym.
+
+Tabela 5.2. Informacja o masie i rodzaju odpadów opakowaniowych poddanych odzyskowi poza terytorium kraju, w tym termicznemu przekształcaniu w spalarniach i współspalarniach odpadów
+z odzyskiem energii1), 2)
+Odpady poddane odzyskowi, w tym termicznemu przekształcaniu z odzyskiem energii w wyniku4), 5)
+termicznego
+termicznego
+przekształcania
+przekształcania
+Odpady poddane
+odpadów we
+odpadów
+łącznego odzysku
+recyklingu
+innych metod
+łącznego
+innego procesu
+odzyskowi13)
+Rodzaj opakowania, z którego powstał odpad3)
+współspalarniach
+w spalarniach
+z wyłączeniem
+materiału6)
+recyklingu7)
+recyklingu8)
+odzysku11)
+odpadów
+odpadów
+recyklingu
+z odzyskiem
+z odzyskiem
+energii9)
+energii10)
+[Mg]
+opakowania z tworzyw sztucznych
+opakowania z metali – ogółem
+w tym:
+opakowania z aluminium
+opakowania ze stali, w tym blachy stalowej,
+oraz z pozostałych metali
+opakowania z papieru i tektury
+opakowania ze szkła
+opakowania z drewna
+opakowania wielomateriałowe14)
+pozostałe opakowania
+Razem:
+
+– 14 –
+Poz. 2526
+
+Dziennik Ustaw
+
+– 15 –
+
+Poz. 2526
+
+Tabela 6. Informacja o wysokości należnej opłaty produktowej1), 2)
+Wysokość należnej opłaty produktowej [zł]:
+
+Rodzaj opakowania,
+z którego powstał odpad3)
+
+odzysku
+
+recyklingu ogółem
+
+recyklingu
+
+recyklingu odpadów
+opakowaniowych
+pochodzących
+z gospodarstw
+domowych7)
+
+Łączna opłata produktowa8)
+Objaśnienia:
+Wypełnia wprowadzający produkty w opakowaniach, organizacja odzysku opakowań albo, w przypadku zawarcia porozumienia,
+o którym mowa w art. 25 ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi, organizacja
+samorządu gospodarczego. W przypadku organizacji odzysku opakowań sporządzana jest zbiorcza tabela obejmująca dane wszystkich
+podmiotów, które zleciły organizacji odzysku opakowań wykonanie obowiązku, o którym mowa w art. 17 ust. 1 ustawy z dnia
+13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi.
+W przypadku przedsiębiorcy, który skorzystał ze zwolnienia, o którym mowa w art. 6 ust. 3 ustawy z dnia 13 czerwca 2013 r.
+o gospodarce opakowaniami i odpadami opakowaniowymi, wysokość należnej opłaty produktowej stanowi pomoc de minimis obliczoną
+zgodnie z art. 7 ust. 2 tej ustawy.
+Należy podać zgodnie z rodzajami opakowań określonymi w załączniku nr 1 do ustawy z dnia 13 czerwca 2013 r. o gospodarce
+opakowaniami i odpadami opakowaniowymi. Należy podać tylko te rodzaje opakowań, które zostały przez przedsiębiorcę wprowadzone
+do obrotu, w kolejności ustalonej w załączniku nr 1 do ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami
+opakowaniowymi, dla których nie uzyskano wymaganych poziomów obliczonych zgodnie z art. 20 ust. 2 albo 3 tej ustawy.
+Należy obliczyć zgodnie z wzorem określonym w ust. 2 załącznika nr 2 do ustawy z dnia 13 czerwca 2013 r. o gospodarce
+opakowaniami i odpadami opakowaniowymi. Opłatę oblicza się w odniesieniu do łącznej masy wszystkich opakowań wprowadzonych
+przez przedsiębiorcę do obrotu bez podziału na poszczególne ich rodzaje.
+Należy obliczyć zgodnie z wzorem określonym w ust. 3 załącznika nr 2 do ustawy z dnia 13 czerwca 2013 r. o gospodarce
+opakowaniami i odpadami opakowaniowymi. Opłatę oblicza się w odniesieniu do łącznej masy wszystkich opakowań wprowadzonych
+przez przedsiębiorcę do obrotu bez podziału na poszczególne ich rodzaje.
+Należy obliczyć zgodnie z ust. 1 załącznika nr 2 do ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami
+opakowaniowymi, z podziałem na poszczególne rodzaje opakowań, z których powstał odpad.
+Należy obliczyć zgodnie z ust. 4 załącznika nr 2 do ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami
+opakowaniowymi, z podziałem na poszczególne rodzaje opakowań, z których powstał odpad. Dotyczy tylko organizacji odzysku
+opakowań.
+Należną opłatę produktową należy podać z dokładnością do pełnych złotych, zaokrągloną zgodnie z ustawą z dnia 29 sierpnia 1997 r. –
+Ordynacja podatkowa (Dz. U. z 2018 r. poz. 800, z późn. zm.). Należy podać sumę należnej opłaty produktowej obliczonej łącznie dla
+odzysku, recyklingu, recyklingu ogółem oraz recyklingu odpadów opakowaniowych pochodzących z gospodarstw domowych.
+Tabela 7.1. Informacja o sposobie wykonania przez wprowadzającego produkty w opakowaniach obowiązku prowadzenia
+publicznych kampanii edukacyjnych i poniesione na ten cel koszty1)
+Minimalna wysokość środków,
+Wysokość środków przeznaczonych na publiczne
+które należy przeznaczyć
+Sposób wykorzystania środków
+kampanie edukacyjne [zł]
+na publiczne kampanie
+przeznaczonych na publiczne
+przekazanych na rachunek
+edukacyjne2)
+kampanie edukacyjne3)
+we własnym zakresie
+marszałka
+województwa
+[zł]
+
+Objaśnienia:
+Wypełnia wprowadzający produkty w opakowaniach, który samodzielnie wykonuje obowiązek prowadzenia publicznych kampanii
+edukacyjnych, o którym mowa w art. 19 ust. 1 ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami
+opakowaniowymi.
+Należy podać zgodnie z art. 19 ust. 4 ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi.
+Należy opisać przeprowadzone publiczne kampanie edukacyjne. W przypadku przekazania środków na rachunek marszałka
+województwa pozycji tej nie wypełnia się.
+Tabela 7.2. Informacja o sposobie wykonania obowiązku prowadzenia publicznych kampanii edukacyjnych i poniesione na ten cel
+koszty1)
+
+Minimalna wysokość środków, które należy
+przeznaczyć na publiczne kampanie
+edukacyjne2) [zł]
+
+Wysokość środków przeznaczonych na
+publiczne kampanie edukacyjne [zł]
+
+Sposób wykorzystania środków
+przeznaczonych na publiczne
+kampanie edukacyjne3)
+
+Objaśnienia:
+Wypełnia organizacja odzysku opakowań, która sporządza zbiorczą tabelę obejmującą dane wszystkich podmiotów, które zleciły
+organizacji odzysku opakowań wykonanie obowiązku prowadzenia publicznych kampanii edukacyjnych na podstawie art. 19 ust. 3
+ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi.
+Zgodnie z art. 31 ust. 1 pkt 1 ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi.
+Należy opisać przeprowadzone publiczne kampanie edukacyjne.
+
+Dziennik Ustaw
+
+– 16 –
+
+Poz. 2526
+
+Tabela 8. Wykaz przedsiębiorców, od których organizacja odzysku opakowań przejęła obowiązek określony w art. 17 ust. 1 ustawy
+z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi
+Wykaz przedsiębiorców
+Rodzaj sprawozdania
+Dane przedsiębiorcy, od którego organizacja odzysku opakowań przejęła obowiązki określone w art. 17
+ust. 1 ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi1)
+Imię i nazwisko lub nazwa
+Nr rejestrowy5)
+REGON6)
+Imię i nazwisko lub nazwa
+Nr rejestrowy5)
+REGON6)
+NIP6)
+Objaśnienia:
+Należy podać oddzielnie dane wszystkich przedsiębiorców, od których organizacja odzysku opakowań przejęła obowiązek określony
+w art. 17 ust. 1 ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi.
+Należy zaznaczyć kwadrat symbolem X, w przypadku sporządzania przez organizację odzysku opakowań sprawozdań w zakresie
+informacji o:
+1) masie opakowań, w których zostały wprowadzone do obrotu produkty, z podziałem na poszczególne ich rodzaje;
+2) masie poddanych odzyskowi i recyklingowi odpadów opakowaniowych, z podziałem na poszczególne ich rodzaje oraz
+z uwzględnieniem podziału na odpady pochodzące z gospodarstw domowych i z innych źródeł niż gospodarstwa domowe, a także
+według sposobu ich odzysku i recyklingu;
+3) osiągniętych poziomach odzysku i recyklingu odpadów opakowaniowych, z podziałem na poszczególne ich rodzaje;
+4) wysokości należnej opłaty produktowej, obliczonej oddzielnie, z podziałem na poszczególne rodzaje opakowań – w przypadku
+nieosiągnięcia wymaganego poziomu odzysku lub recyklingu.
+Należy zaznaczyć kwadrat symbolem X, w przypadku sporządzania przez organizację odzysku opakowań sprawozdań w zakresie
+informacji o:
+1) masie wytworzonych i przywiezionych z zagranicy opakowań według rodzajów materiałów, z jakich zostały wykonane, w tym o:
+a) opakowaniach wielokrotnego użytku,
+b) przestrzeganiu ograniczeń wynikających z art. 11 ust. 1 pkt 2 ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami
+i odpadami opakowaniowymi,
+c) toksyczności lub zagrożeniach ze strony materiałów opakowaniowych lub składników stosowanych do produkcji opakowań;
+2) masie wywiezionych za granicę opakowań, według rodzajów materiałów, z jakich zostały wykonane, z wyszczególnieniem
+opakowań wielokrotnego użytku – w przypadku przedsiębiorcy, który eksportuje lub dokonuje wewnątrzwspólnotowej dostawy
+opakowań lub produktów w opakowaniach.
+Należy zaznaczyć kwadrat symbolem X, w przypadku sporządzania przez organizację odzysku opakowań sprawozdań w zakresie
+informacji o sposobie wykonania obowiązku prowadzenia publicznych kampanii edukacyjnych.
+Numer rejestrowy, o którym mowa w art. 54 ust. 1 ustawy z dnia 14 grudnia 2012 r. o odpadach.
+O ile został nadany.
+Tabela 9. Wykaz posiadaczy odpadów, którym organizacja odzysku opakowań zleciła w roku kalendarzowym, którego dotyczy
+sprawozdanie, wykonanie czynności określonych w art. 17 ust. 7 ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami
+i odpadami opakowaniowymi
+Wykaz posiadaczy odpadów
+Lp. Dane posiadacza odpadów, wykonującego czynności zlecone przez organizację odzysku opakowań1)
+Imię i nazwisko lub nazwa
+Adres zamieszkania lub siedziby
+Nr rejestrowy2)
+REGON3)
+NIP3)
+Lp. Rodzaje odpadów opakowaniowych, w odniesieniu do których posiadaczowi odpadów zostało zlecone wykonanie czynności
+Kod odpadów4)
+Rodzaj odpadów4)
+zbieranie
+
+Kod odpadów4)
+
+Czynności zlecone posiadaczowi odpadów5)
+transport
+recykling
+inny niż recykling proces odzysku
+Rodzaj odpadów4)
+
+Czynności zlecone posiadaczowi odpadów5)
+transport
+recykling
+od [DD/MM/RRRR]
+Okres, na który zawarto umowę z posiadaczem odpadów6)
+zbieranie
+
+inny niż recykling proces odzysku
+do [DD/MM/RRRR]
+
+Objaśnienia:
+Należy podać oddzielnie dane wszystkich przedsiębiorców, którym organizacja odzysku opakowań zleciła w roku kalendarzowym,
+którego dotyczy sprawozdanie, wykonanie czynności określonych w art. 17 ust. 7 ustawy z dnia 13 czerwca 2013 r. o gospodarce
+opakowaniami i odpadami opakowaniowymi.
+Numer rejestrowy, o którym mowa w art. 54 ust. 1 ustawy z dnia 14 grudnia 2012 r. o odpadach.
+
+Dziennik Ustaw
+
+– 17 –
+
+Poz. 2526
+
+O ile został nadany.
+Należy podać zgodnie z katalogiem odpadów określonym w przepisach wydanych na podstawie art. 4 ust. 3 ustawy z dnia 14 grudnia 2012 r.
+o odpadach.
+Należy zaznaczyć odpowiedni kwadrat symbolem X.
+Należy wypełnić w przypadku zawarcia umowy pomiędzy organizacją odzysku opakowań a posiadaczem odpadów wykonującym
+poszczególne czynności w zakresie gospodarowania odpadami opakowaniowymi.

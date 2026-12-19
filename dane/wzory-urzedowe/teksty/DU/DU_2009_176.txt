@@ -1,0 +1,42 @@
+ŹRÓDŁO: Dz.U. 2009 poz. 176 (ELI DU/2009/176) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2009/176/text.pdf
+SHA-256 PDF: cdf87ad35d628124c8a502813f9b473e77ddd4c1f34239e6d849d8a07310272e
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2009/176; wzory_urzedowe.py sprawdz --online)
+
+Dziennik Ustaw Nr 28
+
+— 2586 —
+
+Poz. 176
+
+ROZPORZÑDZENIE MINISTRA INFRASTRUKTURY1)
+z dnia 26 stycznia 2009 r.
+w sprawie wzoru dokumentu identyfikacyjnego oficera ochrony obiektu portowego (PFSO)
+Na podstawie art. 53 ust. 2 ustawy z dnia 4 wrzeÊnia 2008 r. o ochronie ˝eglugi i portów morskich
+(Dz. U. Nr 171, poz. 1055) zarzàdza si´, co nast´puje:
+———————
+1) Minister Infrastruktury kieruje dzia∏em administracji rzà-
+
+dowej — gospodarka morska, na podstawie § 1 ust. 2
+pkt 2 rozporzàdzenia Prezesa Rady Ministrów z dnia
+16 listopada 2007 r. w sprawie szczegó∏owego zakresu
+dzia∏ania Ministra Infrastruktury (Dz. U. Nr 216, poz. 1594).
+
+§ 1. Rozporzàdzenie okreÊla wzór dokumentu
+identyfikacyjnego oficera ochrony obiektu portowego
+(PFSO), stanowiàcy za∏àcznik do rozporzàdzenia.
+§ 2. Rozporzàdzenie wchodzi w ˝ycie po up∏ywie
+14 dni od dnia og∏oszenia.
+Minister Infrastruktury: C. Grabarczyk
+
+Za∏àcznik do rozporzàdzenia Ministra Infrastruktury
+z dnia 26 stycznia 2009 r. (poz. 176)
+
+WZÓR
+
+Opis dokumentu identyfikacyjnego PFSO:
+— wymiary dokumentu: szerokoÊç 10 cm, wysokoÊç 7 cm
+— wymiary fotografii: szerokoÊç 2,5 cm, wysokoÊç 3,5 cm
+— t∏o dokumentu koloru bia∏ego
+— napisy w kolorze czarnym

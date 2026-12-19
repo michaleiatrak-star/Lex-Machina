@@ -1,0 +1,265 @@
+ŹRÓDŁO: Dz.U. 2026 poz. 1038 (ELI DU/2026/1038) - tekst jednolity; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2026/1038/text.pdf
+SHA-256 PDF: 6b5e068a4cca0264e9c610a15e2a58f9911a43d1112aa3734a0ff00d14fe3209
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2026/1038; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 3 sierpnia 2026 r.
+Poz. 1038
+OBWIESZCZENIE
+MINISTRA CYFRYZACJI 1)
+z dnia 24 lipca 2026 r.
+w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Cyfryzacji w sprawie wzoru legitymacji służbowej
+pracownika Urzędu Komunikacji Elektronicznej
+1. Na podstawie art. 16 ust. 3 ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych
+aktów prawnych (Dz. U. z 2019 r. poz. 1461 oraz z 2026 r. poz. 912) ogłasza się w załączniku do niniejszego obwieszczenia
+jednolity tekst rozporządzenia Ministra Cyfryzacji z dnia 22 maja 2025 r. w sprawie wzoru legitymacji służbowej pracownika
+Urzędu Komunikacji Elektronicznej (Dz. U. poz. 687), z uwzględnieniem zmian wprowadzonych rozporządzeniem Ministra
+Cyfryzacji z dnia 31 marca 2026 r. zmieniającym rozporządzenie w sprawie wzoru legitymacji służbowej pracownika Urzędu
+Komunikacji Elektronicznej (Dz. U. poz. 481).
+2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity rozporządzenia nie obejmuje § 2 rozporządzenia
+Ministra Cyfryzacji z dnia 31 marca 2026 r. zmieniającego rozporządzenie w sprawie wzoru legitymacji służbowej pracownika
+Urzędu Komunikacji Elektronicznej (Dz. U. poz. 481), który stanowi:
+„§ 2. Rozporządzenie wchodzi w życie z dniem 28 maja 2026 r.”.
+Minister Cyfryzacji: K. Gawkowski
+
+Minister Cyfryzacji kieruje działem administracji rządowej – informatyzacja, na podstawie § 1 ust. 2 rozporządzenia Prezesa Rady
+Ministrów z dnia 18 grudnia 2023 r. w sprawie szczegółowego zakresu działania Ministra Cyfryzacji (Dz. U. poz. 2720).
+
+Dziennik Ustaw
+
+– 2 –
+
+Poz. 1038
+Załącznik do obwieszczenia Ministra Cyfryzacji
+z dnia 24 lipca 2026 r. (Dz. U. poz. 1038)
+
+ROZPORZĄDZENIE
+MINISTRA CYFRYZACJI 1)
+z dnia 22 maja 2025 r.
+w sprawie wzoru legitymacji służbowej pracownika Urzędu Komunikacji Elektronicznej
+Na podstawie art. 432 ust. 2 ustawy z dnia 12 lipca 2024 r. – Prawo komunikacji elektronicznej (Dz. U. poz. 1221,
+z 2025 r. poz. 637 i 820 oraz z 2026 r. poz. 252 i 815) zarządza się, co następuje:
+§ 1. Określa się wzór legitymacji służbowej pracownika Urzędu Komunikacji Elektronicznej oraz opis tego wzoru,
+stanowiące załącznik do rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie po upływie 12 miesięcy od dnia ogłoszenia2).3)
+
+Na dzień ogłoszenia obwieszczenia w Dzienniku Ustaw Rzeczypospolitej Polskiej działem administracji rządowej ‒ informatyzacja
+kieruje Minister Cyfryzacji, na podstawie § 1 ust. 2 rozporządzenia Prezesa Rady Ministrów z dnia 18 grudnia 2023 r. w sprawie
+szczegółowego zakresu działania Ministra Cyfryzacji (Dz. U. poz. 2720).
+Rozporządzenie zostało ogłoszone w dniu 27 maja 2025 r.
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Transportu z dnia 20 września 2006 r. w sprawie wzoru legitymacji służbowej pracownika Urzędu Komunikacji Elektronicznej (Dz. U. poz. 1245), które utraciło moc z dniem wejścia w życie
+niniejszego rozporządzenia zgodnie z art. 104 pkt 30 ustawy z dnia 12 lipca 2024 r. – Przepisy wprowadzające ustawę – Prawo
+komunikacji elektronicznej (Dz. U. poz. 1222).
+
+Załącznik
+Załącznik
+do rozporządzenia
+do rozporządzenia
+Ministra
+Ministra
+Cyfryzacji
+Cyfryzacji
+z dnia z22dnia
+maja
+222025
+majar.2025
+(Dz.r.U.(Dz.
+z 2026
+U. zr.2026
+poz.…)
+r. poz.…)
+
+Dziennik Ustaw
+
+– 3 –
+
+Poz. 1038
+Załącznik do rozporządzenia Ministra Cyfryzacji
+
+WZÓRWZÓR
+LEGITYMACJI
+LEGITYMACJI
+SŁUŻBOWEJ
+SŁUŻBOWEJ
+PRACOWNIKA
+PRACOWNIKA
+URZĘDU
+KOMUNIKACJI
+KOMUNIKACJI
+zURZĘDU
+dnia 22
+maja 2025
+r. (Dz. U. z 2026 r. poz. 1038)4)
+ELEKTRONICZNEJ
+ELEKTRONICZNEJ
+WZÓR LEGITYMACJI SŁUŻBOWEJ PRACOWNIKA URZĘDU KOMUNIKACJI ELEKTRONICZNEJ
+awers awers
+awers
+
+rewersrewers
+rewers
+
+Opis:
+1)Opis:
+legitymacja:
+Opis:
+
+wydrukowana na papierze zabezpieczonym chemicznie, ciemnym w świetle ultrafioletowym, ze znakiem wodnym
+
+legitymacja:
+legitymacja:
+dwutonowym
+oraz włókienkami aktywnymi w świetle ultrafioletowym i widzialnym,
+
+wydrukowana
+a) wydrukowana
+na papierze
+zabezpieczonym
+zabezpieczonym
+chemicznie,
+chemicznie,
+ciemnym
+ciemnym
+w świetle
+w świetle
+b) a)o wymiarach
+100 mm ×na70 papierze
+
+zalaminowana
+w folię zabezpieczającą;
+ultrafioletowym,
+ultrafioletowym,
+ze znakiem
+ze znakiem
+wodnym
+wodnym
+dwutonowym
+dwutonowym
+oraz włókienkami
+oraz włókienkami
+aktywnymi
+aktywnymi
+
+awers:
+
+w świetle
+w świetle
+ultrafioletowym
+ultrafioletowym
+i widzialnym,
+i widzialnym,
+
+gilosz wykonany techniką offsetową z elementami mikrodruku i rysu w kolorach fioletowo-niebiesko-fioletob)wymo b)
+o wymiarach
+100 mm
+x 70
+mmmm,
+x 70 mm,
+iwymiarach
+poddruk
+w kolorach
+pomarańczowym
+i zielonym,
+
+b) c)wizerunek
+ustalony
+dla godła
+Rzeczypospolitej
+Polskiej,
+zalaminowana
+c) orła
+zalaminowana
+w folię
+wzabezpieczającą;
+folię
+zabezpieczającą;
+
+napisy w kolorze czarnym:
+– „RZECZPOSPOLITA POLSKA”,
+4)– „URZĄD KOMUNIKACJI ELEKTRONICZNEJ”,
+Ze zmianami
+Ze zmianami
+wprowadzonymi
+wprowadzonymi
+przez §przez
+1 rozporządzenia
+§ 1 rozporządzenia
+MinistraMinistra
+Cyfryzacji
+Cyfryzacji
+z dnia z31dnia
+marca
+31 2026
+marcar. 2026 r.
+– zmieniającego
+„NAZWISKO”,
+zmieniającego
+rozporządzenie
+rozporządzenie
+w sprawie
+w sprawie
+wzoru legitymacji
+wzoru legitymacji
+służbowej
+służbowej
+pracownika
+pracownika
+Urzędu Urzędu
+Komunikacji
+Komunikacji
+Elektronicznej
+Elektronicznej
+(Dz.
+(Dz.
+poz.
+481),
+poz.
+które
+481),
+weszło
+które
+weszło
+życie
+dniem
+życie
+dniem
+maja
+2026
+maja
+2026
+– „IMIĘ”,
+
+napis „UKE” wykonany farbą optycznie zmienną w technice sitodrukowej, między umieszczonymi powyżej
+i poniżej dwoma elementami graficznymi wykonanymi przez wybranie gilosza w kształcie odpowiadającym napisowi „UKE”, znajdujący się na wysokości wizerunku twarzy pracownika Urzędu Komunikacji Elektronicznej,
+
+Ze zmianami wprowadzonymi przez § 1 rozporządzenia Ministra Cyfryzacji z dnia 31 marca 2026 r. zmieniającego rozporządzenie
+w sprawie wzoru legitymacji służbowej pracownika Urzędu Komunikacji Elektronicznej (Dz. U. poz. 481), które weszło w życie
+z dniem 28 maja 2026 r.
+
+Dziennik Ustaw
+
+– 4 –
+
+Poz. 1038
+
+miejsce na wizerunek twarzy pracownika Urzędu Komunikacji Elektronicznej, o wymiarach 35 mm × 25 mm,
+
+znaki widoczne w świetle UV;
+
+rewers:
+
+gilosz w kolorze fioletowym wykonany techniką offsetową,
+
+napisy w kolorze czarnym:
+– „LEGITYMACJA SŁUŻBOWA PRACOWNIKA UKE”,
+– „Numer”,
+– „Data wystawienia”,
+– „mp.”,
+– „Podpis wystawcy”,
+
+miejsce na wpisanie numeru legitymacji na białym polu,
+
+miejsce na pieczątkę.

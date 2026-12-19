@@ -1,0 +1,672 @@
+ŹRÓDŁO: Dz.U. 2015 poz. 1606 (ELI DU/2015/1606) - zmiana; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2015/1606/text.pdf
+SHA-256 PDF: a81ddde1ac5bc47bfd5c9af2930641c5651a9df7787e60b10e911a91fd3b19f2
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2015/1606; wzory_urzedowe.py sprawdz --online)
+
+Marek Głuch
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 13 października 2015 r.
+Poz. 1606
+
+RO ZP O R ZĄ D ZE N I E
+
+M INI S TR A INF RA S T R UK TU RY I RO ZW O J U 1)
+z dnia 3 września 2015 r.
+
+zmieniające rozporządzenie w sprawie szczegółowego zakresu i form audytu energetycznego
+oraz części audytu remontowego, wzorów kart audytów, a także algorytmu oceny opłacalności
+przedsięwzięcia termomodernizacyjnego
+
+Na podstawie art. 18 ust. 1 ustawy z dnia 21 listopada 2008 r. o wspieraniu termomodernizacji i remontów (Dz. U.
+z 2014 r. poz. 712) zarządza się, co następuje:
+
+§ 1. W rozporządzeniu Ministra Infrastruktury z dnia 17 marca 2009 r. w sprawie szczegółowego zakresu i form audytu energetycznego oraz części audytu remontowego, wzorów kart audytów, a także algorytmu oceny opłacalności przedsięwzięcia termomodernizacyjnego (Dz. U. Nr 43, poz. 346) wprowadza się następujące zmiany:
+
+w § 2:
+pkt 2 otrzymuje brzmienie:
+
+rozporządzeniu dotyczącym sporządzania świadectw – rozumie się przez to przepisy wydane na podstawie
+art. 15 ustawy z dnia 29 sierpnia 2014 r. o charakterystyce energetycznej budynków (Dz. U. poz. 1200 oraz
+z 2015 r. poz. 151);”,
+
+b) po pkt 2 dodaje się pkt 2a w brzmieniu:
+
+„2a) przepisach techniczno-budowlanych – rozumie się przez to przepisy wydane na podstawie art. 7 ust. 2
+pkt 1 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U. z 2013 r. poz. 1409, z późn. zm.2));”;
+
+w § 5 pkt 6 otrzymuje brzmienie:
+
+zestawienia wskazanych rodzajów ulepszeń oraz przedsięwzięć wykonanych zgodnie z algorytmem oceny
+opłacalności i poddanych optymalizacji;”;
+
+w § 12 pkt 5 otrzymuje brzmienie:
+
+określenia wskaźnika rocznego obliczeniowego zapotrzebowania na energię końcową (ciepło) oraz wskaźnika
+rocznego zapotrzebowania na nieodnawialną energię pierwotną zgodnie z rozporządzeniem dotyczącym sporządzania świadectw.”;
+
+Minister Infrastruktury i Rozwoju kieruje działem administracji rządowej – budownictwo, lokalne planowanie i zagospodarowanie
+przestrzenne oraz mieszkalnictwo, na podstawie § 1 ust. 2 pkt 1 rozporządzenia Prezesa Rady Ministrów z dnia 22 września 2014 r.
+w sprawie szczegółowego zakresu działania Ministra Infrastruktury i Rozwoju (Dz. U. poz. 1257).
+Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2014 r. poz. 40, 768, 822, 1133 i 1200 oraz z 2015 r.
+poz. 151, 200, 443, 528, 774, 1165, 1265 i 1549.
+
+Dziennik Ustaw
+
+Poz. 1606
+
+w załączniku nr 1 do rozporządzenia:
+
+w części 1 tabela 2 otrzymuje brzmienie:
+
+„TABELA 2. KARTA AUDYTU ENERGETYCZNEGO BUDYNKU1)
+1. Dane ogólne
+
+Konstrukcja/technologia budynku
+
+Liczba kondygnacji
+
+Kubatura części ogrzewanej [m3]
+
+Powierzchnia netto budynku [m2]
+
+Powierzchnia ogrzewana części mieszkalnej [m2]
+
+Powierzchnia ogrzewana lokali użytkowych oraz innych
+pomieszczeń niemieszkalnych [m2]
+
+Liczba lokali mieszkalnych
+
+Liczba osób użytkujących budynek
+
+Sposób przygotowania ciepłej wody użytkowej
+
+Rodzaj systemu grzewczego budynku
+
+Współczynnik A/V [1/m]
+
+Inne dane charakteryzujące budynek
+
+Stan przed
+termomodernizacją
+
+Stan po
+termomodernizacji
+
+2. Współczynniki przenikania ciepła przez przegrody budowlane [W/(m2⋅K)]
+Ściany zewnętrzne
+
+Dach/stropodach/strop pod nieogrzewanymi poddaszami
+lub nad przejazdami
+
+Strop nad piwnicą
+
+Podłoga na gruncie w pomieszczeniach ogrzewanych
+
+Okna, drzwi balkonowe
+
+Drzwi zewnętrzne/bramy
+
+Inne
+
+3. Sprawności składowe systemu grzewczego i współczynniki uwzględniające przerwy w ogrzewaniu
+Sprawność wytwarzania [-]
+
+Sprawność przesyłu [-]
+
+Sprawność regulacji i wykorzystania [-]
+
+Sprawność akumulacji [-]
+
+Uwzględnienie przerw na ogrzewanie w okresie tygodnia [-]
+
+Uwzględnienie przerw na ogrzewanie w ciągu doby [-]
+
+4. Sprawności składowe systemu przygotowania ciepłej wody użytkowej
+
+Sprawność wytwarzania [-]
+
+Sprawność przesyłu [-]
+
+Sprawność regulacji i wykorzystania [-]
+
+Sprawność akumulacji [-]
+
+5. Charakterystyka systemu wentylacji
+
+Rodzaj wentylacji (naturalna, mechaniczna, inna)
+
+Sposób doprowadzenia i odprowadzenia powietrza
+
+Dziennik Ustaw
+
+Strumień powietrza zewnętrznego [m3/h]
+
+Krotność wymian powietrza [1/h]
+
+Poz. 1606
+
+6. Charakterystyka energetyczna budynku
+
+Obliczeniowa moc cieplna systemu grzewczego [kW]
+
+Obliczeniowa moc cieplna potrzebna do przygotowania
+ciepłej wody użytkowej [kW]
+
+Roczne zapotrzebowanie na ciepło do ogrzewania budynku
+(bez uwzględnienia sprawności systemu grzewczego
+i przerw w ogrzewaniu) [GJ/rok]
+
+Roczne obliczeniowe zużycie energii do ogrzewania
+budynku (z uwzględnieniem sprawności systemu
+grzewczego i przerw w ogrzewaniu) [GJ/rok]
+
+Roczne obliczeniowe zużycie energii do przygotowania
+ciepłej wody użytkowej [GJ/rok]
+
+Zmierzone zużycie ciepła na ogrzewanie przeliczone na
+warunki sezonu standardowego (służące weryfikacji
+przyjętych składowych danych obliczeniowych bilansu
+ciepła) [GJ/rok]
+
+Zmierzone zużycie ciepła na przygotowanie ciepłej wody
+użytkowej (służące weryfikacji przyjętych składowych
+danych obliczeniowych bilansu ciepła) [GJ/rok]
+
+Wskaźnik rocznego zapotrzebowania na ciepło do
+ogrzewania budynku (bez uwzględnienia sprawności
+systemu grzewczego i przerw w ogrzewaniu)
+[kWh/(m2⋅rok)]
+
+Wskaźnik rocznego zapotrzebowania na ciepło do
+ogrzewania budynku (z uwzględnieniem sprawności
+systemu grzewczego i przerw w ogrzewaniu)
+[kWh/(m2⋅rok)]
+
+10.2)
+
+Udział odnawialnych źródeł energii [%]
+
+7. Opłaty jednostkowe (obowiązujące w dniu sporządzania audytu)
+Koszt za 1 GJ ciepła do ogrzewania budynku3) [zł/GJ]
+
+Koszt 1 MW mocy zamówionej na ogrzewanie na miesiąc4)
+[zł/(MW m-c)]
+
+Koszt przygotowania 1 m3 ciepłej wody użytkowej3) [zł/m3]
+
+Koszt 1 MW mocy zamówionej na przygotowanie ciepłej
+wody użytkowej na miesiąc4) [zł/(MW m-c)]
+
+Miesięczny koszt ogrzewania 1 m2 powierzchni użytkowej
+[zł/(m2 m-c)]
+
+Miesięczna opłata abonamentowa [zł/m-c]
+
+Inne [zł]
+
+8. Charakterystyka ekonomiczna optymalnego wariantu przedsięwzięcia termomodernizacyjnego
+Planowana
+kwota
+kredytu [zł]
+
+Roczne zmniejszenie
+zapotrzebowania
+na energię [%]
+
+Planowane
+koszty
+całkowite
+[zł]
+
+Premia
+termomodernizacyjna
+[zł]
+
+Roczna
+oszczędność
+kosztów
+energii
+[zł/rok]
+
+Poz. 1606
+
+Dziennik Ustaw
+
+Dla budynku składającego się z części o różnych funkcjach użytkowych należy podać wszystkie dane oddzielnie dla
+każdej części budynku.
+
+UOZE [%] obliczany zgodnie z rozporządzeniem dotyczącym sporządzania świadectw, jako udział odnawialnych źródeł
+energii w rocznym zapotrzebowaniu na energię końcową dostarczaną do budynku dla systemu grzewczego oraz dla systemu przygotowania ciepłej wody użytkowej.
+
+Opłata zmienna związana z dystrybucją i przesyłem jednostki energii.
+
+Stała opłata miesięczna związana z dystrybucją i przesyłem energii.
+b) w części 3 w pkt 1.1:
+
+− wzór (3) dotyczący wartości rocznego zapotrzebowania na ciepło na pokrycie strat przenikania ciepła
+Q , Q oraz objaśnienie otrzymują brzmienie:
+„Q ,Q
+
+gdzie:
+
+= 8,64 ∙ 10
+
+∙ Sd ∙ A ∙ U , [GJ/rok] (3)
+
+Uc –
+
+wartość współczynnika przenikania ciepła przegrody budowlanej przed i po termomodernizacji,
+W/(m2⋅K), przy czym maksymalna wartość współczynnika przenikania ciepła po termomodernizacji jest przyjmowana zgodnie z przepisami techniczno-budowlanymi,
+
+powierzchnia całkowita izolowanej przegrody przed i po termomodernizacji, m2,
+
+Sd –
+
+liczba stopniodni, obliczona zgodnie ze wzorem (4), dzień⋅K/rok.”,
+
+− wzór (4) dotyczący liczby stopniodni Sd oraz objaśnienie otrzymują brzmienie:
+
+− t m !Ld m , [dzień⋅K/rok]
+
+„ Sd = ∑%& t
+
+gdzie:
+two –
+
+temperatura obliczeniowa wewnętrzna w ogrzewanych pomieszczeniach, określona zgodnie
+z przepisami techniczno-budowlanymi, °C,
+
+te m – średnia wieloletnia temperatura miesiąca m, przyjęta zgodnie z danymi klimatycznymi dla danej
+lokalizacji, a w przypadku stropów nad nieogrzewanymi piwnicami lub pod nieogrzewanymi
+poddaszami – temperatura wynikająca z obliczeń bilansu cieplnego budynku, °C,
+Ld m – liczba dni ogrzewania w miesiącu m, podana w tabeli 1 lub przyjęta zgodnie z danymi klimatycznymi i charakterystyką budynku dla danej lokalizacji,
+
+Lg –
+
+liczba miesięcy ogrzewania w ciągu roku.”,
+
+– wzór (5) dotyczący wartości zapotrzebowania na moc cieplną na pokrycie strat przez przenikanie q , q
+przed i po wykonaniu ulepszenia termomodernizacyjnego oraz objaśnienie otrzymują brzmienie:
+„ q ,q
+
+= 10 ) ∙ A ∙ t
+
+− t*
+
+∙ U , [MW] (5)
+
+gdzie:
+two –
+
+tzo –
+
+obliczeniowa temperatura powietrza zewnętrznego dla danej strefy klimatycznej, określona
+zgodnie z Polską Normą dotyczącą temperatur obliczeniowych zewnętrznych, °C,
+
+A –
+
+jak we wzorze (3),
+
+Uc –
+
+jak we wzorze (4),
+
+jak we wzorze (3).”,
+
+w części 3 w pkt 1.2:
+
+– wzór (8) dotyczący wartości rocznego zapotrzebowania na ciepło Q , Q , w przypadku gdy doprowadzanie
+powietrza wentylacyjnego nie odbywa się przez nawiewniki okienne lub ścienne, okna lub drzwi, oraz objaśnienie otrzymują brzmienie:
+„ Q , Q = 8,64 ∙ 10
+
+∙ Sd ∙ A01 ∙ U + Q 345 , [GJ/rok] (8)
+
+Dziennik Ustaw
+
+Poz. 1606
+
+gdzie:
+Sd –
+
+jak we wzorze (4),
+współczynnik przenikania ciepła okna lub drzwi przed i po termomodernizacji, W/(m2⋅K), przy
+czym przed termomodernizacją − w przypadku okien lub drzwi przewidzianych do wymiany
+przyjęty z dokumentacji technicznej lub Polskiej Normy i powiększony o nie więcej niż 20%
+w zależności od oceny stanu technicznego okna lub drzwi, a w przypadku wymienionych okien
+lub drzwi przyjęty na podstawie deklaracji właściwości użytkowych lub aprobaty technicznej;
+po termomodernizacji wartość ta nie może być wyższa niż wartość określona zgodnie
+z przepisami techniczno-budowlanymi,
+
+AOk –
+
+powierzchnia całkowita okien lub drzwi przed i po termomodernizacji, m2,
+
+Qinf –
+
+U –
+
+roczne zapotrzebowanie na ciepło na ogrzanie niepożądanego strumienia powietrza napływającego przez nieszczelności okien i drzwi, obliczane zgodnie ze wzorem (12), GJ/rok.”,
+
+– wzór (9) dotyczący wartości rocznego zapotrzebowania na ciepło Q , Q , w przypadku gdy doprowadzanie
+powietrza wentylacyjnego odbywa się przez nawiewniki ścienne, okna lub drzwi, oraz objaśnienie otrzymują
+brzmienie:
+„ Q , Q = 8,64 ∙ Sd ∙ A01 ∙ U + 2,94 ∙ c< ∙ c ∙ V4 % ∙ Sd ∙ 10 , [GJ/rok] (9)
+gdzie:
+Sd –
+
+jak we wzorze (4),
+
+jak we wzorze (8),
+
+A01 –
+
+jak we wzorze (8),
+
+c< –
+
+współczynnik korekcyjny zgodnie z tabelą 2,
+
+V4 % – strumień powietrza zewnętrznego odniesiony do warunków projektowych dla wentylacji naturalnej; w przypadku braku danych należy przyjąć minimalny strumień objętości powietrza wentylacyjnego wyznaczony według Polskiej Normy dotyczącej wentylacji w budynkach mieszkalnych zamieszkania zbiorowego i użyteczności publicznej lub zgodnie z przepisami rozporządzenia dotyczącego sporządzania świadectw, m3/h,
+
+c –
+
+współczynnik korekcyjny zgodnie z tabelą 2.”,
+
+– wzór (11) dotyczący wartości zapotrzebowania na moc cieplną q , q , w przypadku gdy doprowadzanie powietrza wentylacyjnego odbywa się przez nawiewniki okienne lub ścienne, okna lub drzwi, oraz objaśnienie
+otrzymują brzmienie:
+„ q , q = 10 ) ∙ A01 ∙ t
+
+− t*
+
+∙ U + 3,4 ∙ 10 ? ∙ V @A ∙ t
+
+− t * , [MW] (11)
+
+gdzie:
+
+– jak we wzorze (4),
+
+t* –
+
+jak we wzorze (5),
+
+jak we wzorze (8),
+
+A01 – jak we wzorze (8),
+
+V @A – strumień powietrza zewnętrznego odniesiony do warunków obliczeniowych dla instalacji
+ogrzewczych; w przypadku braku danych należy przyjąć minimalny strumień objętości powietrza wentylacyjnego wyznaczony według Polskiej Normy dotyczącej wentylacji w budynkach
+mieszkalnych, zamieszkania zbiorowego i użyteczności publicznej lub zgodnie z przepisami
+rozporządzenia dotyczącego sporządzania świadectw, pomnożony przez współczynnik korekcyjny c% zgodnie z tabelą 2, m3/h.”,
+
+d) w części 3 w pkt 2:
+
+− wzór (16) dotyczący wartości rocznej oszczędności kosztów energii ΔO<C
+otrzymują brzmienie:
+„ΔO<C = Dx ∙ Q C ∙
+
+−x ∙Q C ∙
+
+n-tego źródła oraz objaśnienie
+
+K + 12 ∙ y ∙ q C ∙ O % − y ∙ q C ∙ O %
+
++12 Ab − Ab , [zł/rok] (16)
+
+Dziennik Ustaw
+
+Poz. 1606
+
+gdzie:
+
+x , x – udział n-tego źródła w zapotrzebowaniu na ciepło przed i po wykonaniu wariantu przedsięwzięcia termomodernizacyjnego,
+Q0cw, Q1cw – zapotrzebowanie na ciepło przed i po wykonaniu wariantu przedsięwzięcia termomodernizacyjnego, określone przez audytora na podstawie analizy i prognozy zużycia ciepła – GJ/rok;
+obliczone zgodnie z rozporządzeniem dotyczącym sporządzania świadectw,
+O0z, O1z – jak we wzorze (2),
+
+y0, y1 – udział n-tego źródła w zapotrzebowaniu na moc cieplną przed i po wykonaniu wariantu przedsięwzięcia termomodernizacyjnego,
+
+– całkowita sprawność systemu przygotowania ciepłej wody użytkowej przed i po termomodernizacji, obliczana zgodnie ze wzorem (16a),
+
+q0cw, q1cw – zapotrzebowanie na moc cieplną na potrzeby przygotowania ciepłej wody użytkowej przed
+i po wykonaniu wariantu przedsięwzięcia termomodernizacyjnego, określone na podstawie analizy i prognozy zużycia lub obliczone dla zapotrzebowania na ciepłą wodę przyjętego zgodnie
+z Polską Normą dotyczącą wymagań projektowania instalacji wodociągowych, MW,
+O0m, O1m – jak we wzorze (2),
+
+Ab0, Ab1 – jak we wzorze (2).”,
+
+− po objaśnieniach do wzoru (16) dodaje się wzór (16a) dotyczący całkowitej sprawności systemu przygotowania ciepłej wody użytkowej η , η wraz z wprowadzeniem oraz objaśnieniem w brzmieniu:
+„Całkowitą sprawność systemu przygotowania ciepłej wody użytkowej η
+
+gdzie:
+
+= ηO ∙ ηP ∙ η
+
+∙ ηQ , [-] (16a)
+
+oblicza się ze wzoru:
+
+ηO – sprawność wytwarzania ciepła, przyjmowana zgodnie z przepisami rozporządzenia dotyczącego
+sporządzania świadectw lub z dokumentacji technicznej,
+
+ηP – sprawność przesyłu ciepła w instalacji ciepłej wody, przyjmowana zgodnie z przepisami rozporządzenia dotyczącego sporządzania świadectw,
+
+ηQ – sprawność akumulacji ciepła w systemie przygotowania ciepłej wody użytkowej, przyjmowana
+zgodnie z przepisami rozporządzenia dotyczącego sporządzania świadectw,
+
+w części 3 w pkt 3:
+
+– wzór (18) dotyczący wartości rocznej oszczędności kosztów energii ΔO<C n-tego źródła oraz objaśnienie
+otrzymują brzmienie:
+„ΔO<C = x ∙ wS ∙ wP ∙ Q C ∙ O * /η − x ∙ wS ∙ wP ∙ Q C ∙ O * /η
+
++ 12 ∙ y ∙ q % ∙ O % − y ∙ q % ∙
+
+O % + 12 Ab − Ab , [zł/rok] (18)
+
+gdzie:
+
+x , x – udział n-tego źródła w zapotrzebowaniu na ciepło przed i po wykonaniu wariantu przedsięwzięcia termomodernizacyjnego,
+
+Q0co, Q1co – zapotrzebowanie budynku na ciepło przed termomodernizacją – GJ/rok; obliczone zgodnie
+z Polską Normą według metody dotyczącej obliczania zapotrzebowania na ciepło
+do ogrzewania, z uwzględnieniem współczynników korekcyjnych zgodnie z tabelą 2, lub rozporządzeniem dotyczącym sporządzania świadectw, lub indywidualnie na podstawie dokumentacji
+technicznej lub pomiarów,
+
+– sprawność wykorzystania ciepła, przyjmowana zgodnie z przepisami rozporządzenia dotyczącego sporządzania świadectw.”,
+
+η , η – całkowita sprawność systemu grzewczego przed i po modernizacji, obliczana zgodnie ze wzorem (19),
+wS , wS – współczynniki uwzględniające przerwy w ogrzewaniu w okresie tygodnia przyjmuje się
+zgodnie z tabelą 4,
+
+wP , wP – współczynniki uwzględniające przerwy w ogrzewaniu w okresie doby przyjmuje się zgodnie
+z tabelą 5,
+O0z, O1z – jak we wzorze (2),
+
+Dziennik Ustaw
+
+Poz. 1606
+
+O0m, O1m – jak we wzorze (2),
+
+y0, y1 – udział n-tego źródła w zapotrzebowaniu na moc cieplną przed i po wykonaniu modernizacji,
+
+q0m, q1m – zapotrzebowanie budynku na moc cieplną przed i po zastosowaniu wariantu przedsięwzięcia
+termomodernizacyjnego poprawiającego sprawność całkowitą systemu grzewczego budynku,
+określone zgodnie z Polską Normą lub projektem technicznym instalacji ogrzewania, MW,
+Ab0, Ab1 – jak we wzorze (2).”,
+
+− wzór (19) dotyczący całkowitej sprawności systemu grzewczego η , η oraz objaśnienie otrzymuje brzmienie:
+„η , η = ηO ∙ ηP ∙ η ∙ ηQ , [-] (19)
+
+gdzie:
+
+ηO –
+
+sprawność wytwarzania ciepła określana zgodnie z Polskimi Normami dotyczącymi kotłów
+grzewczych, wodnych, niskotemperaturowych, gazowych oraz kotłów grzewczych stalowych
+o mocy grzewczej do 50 kW lub przyjmowana zgodnie z przepisami rozporządzenia dotyczącego sporządzania świadectw lub z dokumentacji technicznej,
+
+ηP –
+
+sprawność przesyłu ciepła określana zgodnie z Polską Normą dotyczącą izolacji cieplnej rurociągów, armatury i urządzeń lub przyjmowana zgodnie z przepisami rozporządzenia dotyczącego sporządzania świadectw lub z dokumentacji technicznej,
+
+η –
+
+sprawność regulacji i wykorzystania systemu grzewczego przyjmowana zgodnie z przepisami
+rozporządzenia dotyczącego sporządzania świadectw lub z dokumentacji technicznej,
+
+ηQ –
+
+sprawność akumulacji ciepła przyjmowana zgodnie z przepisami rozporządzenia dotyczącego
+sporządzania świadectw lub z dokumentacji technicznej.”,
+
+w części 3 w pkt 4.1 wzór (20) dotyczący kwoty rocznych oszczędności ∆O< przewidzianej do uzyskania w wyniku realizacji przedsięwzięcia oraz objaśnienie otrzymują brzmienie:
+„∆O< = wS ∙ wP ∙ Q C ∙ O C /η + Q C /η
+
+∙O %− q %+q C
+
+∙ O * + 12 ∙
+
+∙ O % ! + 12 Ab − Ab , [zł/rok] (20)
+
+q %+q C
+
+∙ O * − wS ∙ wP ∙ Q C /η + Q C /η
+
+gdzie:
+
+η , η – jak we wzorze (19),
+
+– jak we wzorze (16a),
+
+Q0co – jak we wzorze (18),
+
+Q1co – zapotrzebowanie budynku na ciepło po termomodernizacji – GJ/rok, obliczone zgodnie z Polską
+Normą dotyczącą obliczania zapotrzebowania na ciepło do ogrzewania, zgodnie ze wzorem (18)
+z uwzględnieniem współczynników korekcyjnych wg tabeli 2, lub zgodnie z rozporządzeniem
+dotyczącym sporządzania świadectw, lub indywidualnie na podstawie dokumentacji technicznej
+lub pomiarów,
+Q0cw, Q1cw – jak we wzorze (16),
+
+wS , wS – jak we wzorze (18),
+
+wP , wP – jak we wzorze (18),
+
+q0cw, q1cw – jak we wzorze (16),
+
+q0m, q1m – jak we wzorze (18),
+O0z, O1z – jak we wzorze (2),
+O0m, O1m – jak we wzorze (2),”;
+
+Dziennik Ustaw
+
+Poz. 1606
+
+w załączniku nr 4 do rozporządzenia:
+
+tabela 2 otrzymuje brzmienie:
+
+„TABELA 2. KARTA AUDYTU REMONTOWEGO
+Dane podstawowe
+
+Data rozpoczęcia użytkowania budynku
+
+Dokument stanowiący podstawę określenia ww. daty
+
+Powierzchnia użytkowa budynku [m2]
+
+Powierzchnia użytkowa lokali mieszkalnych [m2]
+
+Udział powierzchni użytkowej lokali mieszkalnych w całkowitej
+powierzchni użytkowej budynku [%]
+
+Przewidywany wskaźnik kosztu przedsięwzięcia
+remontowego
+
+7.1)
+
+EP – wskaźnik rocznego zapotrzebowania na nieodnawialną energię
+pierwotną [kWh/(m2⋅rok)]
+
+Przed
+remontem
+
+Po remoncie
+
+8.1)
+
+EK – wskaźnik rocznego zapotrzebowania na energię końcową
+[kWh/(m2⋅rok)]
+
+Przed
+remontem
+
+Po remoncie
+
+9.1), 2)
+
+Udział odnawialnych źródeł energii [%]
+
+Przed
+remontem
+
+Po remoncie
+
+Dotychczasowe roboty remontowe
+Omówienie
+
+Budynek był przedmiotem przedsięwzięcia remontowego, w związku
+z którym przekazano premię remontową
+
+W efekcie przeprowadzonych wcześniej przedsięwzięć remontowych
+osiągnięto oszczędność zapotrzebowania na energię co najmniej 25%
+
+Budynek był przedmiotem przedsięwzięcia termomodernizacyjnego,
+w związku z którym przekazano premię termomodernizacyjną
+
+Budynek w stanie istniejącym spełnia wymagania oszczędności energii określone w przepisach techniczno-budowlanych
+
+Nie dotyczy przypadku 1 i 4 z części II.
+
+Ocena
+
+UOZE [%] obliczany zgodnie z rozporządzeniem dotyczącym sporządzania świadectw, jako udział odnawialnych
+źródeł energii w rocznym zapotrzebowaniu na energię końcową dostarczaną do budynku dla systemu grzewczego oraz
+dla systemu przygotowania ciepłej wody użytkowej.
+
+Dziennik Ustaw
+
+Poz. 1606
+
+b) tabela 3 otrzymuje brzmienie:
+
+„TABELA 3. ZESTAW ULEPSZEŃ WCHODZĄCYCH W ZAKRES PRZEDSIĘWZIĘCIA REMONTOWEGO
+NIEZBĘDNYCH DO SPEŁNIENIA WARUNKU DOTYCZĄCEGO ZMNIEJSZENIA ROCZNEGO ZAPOTRZEBOWANIA NA CIEPŁO I OCENA UZYSKANYCH OSZCZĘDNOŚCI ENERGII
+Zakres prac niezbędnych do spełnienia warunku dotyczącego zmniejszenia rocznego zapotrzebowania na ciepło
+
+Rodzaj prac (ulepszeń) zmniejszających roczne
+zapotrzebowanie na ciepło
+
+Istniejące roczne zapotrzebowanie na ciepło [kWh/rok]
+
+Roczne zapotrzebowanie na ciepło po ulepszeniu remontowym
+[kWh/rok]
+% oszczędności energii w stosunku do stanu istniejącego
+
+EP – wskaźnik rocznego zapotrzebowania na nieodnawialną
+energię pierwotną [kWh/(m2⋅rok)]
+
+EK – wskaźnik rocznego zapotrzebowania na energię końcową
+[kWh/m2⋅rok]
+Przewidywany wskaźnik kosztu przedsięwzięcia remontowego
+
+§ 2. Do audytu, który został złożony w banku kredytującym wraz z wnioskiem o przyznanie premii przed dniem
+wejścia w życie niniejszego rozporządzenia, stosuje się przepisy dotychczasowe.
+
+§ 3. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.
+
+Minister Infrastruktury i Rozwoju: M. Wasiak

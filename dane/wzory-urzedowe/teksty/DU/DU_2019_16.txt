@@ -1,0 +1,145 @@
+ŹRÓDŁO: Dz.U. 2019 poz. 16 (ELI DU/2019/16) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2019/16/text.pdf
+SHA-256 PDF: 149c1997c9b02ec72e5143fc89dd4b9b7d9c50310af2f9439c6d295e22e8d860
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2019/16; wzory_urzedowe.py sprawdz --online)
+
+Marek Głuch
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 4 stycznia 2019 r.
+Poz. 16
+ROZPORZĄDZENIE
+MINISTRA INFRASTRUKTURY 1)
+z dnia 20 grudnia 2018 r.
+w sprawie określenia wzoru formularza do przekazywania danych dotyczących kontroli mas pojazdów
+lub zespołów pojazdów
+Na podstawie art. 90a ust. 5 ustawy z dnia 6 września 2001 r. o transporcie drogowym (Dz. U. z 2017 r. poz. 2200,
+z późn. zm.2)) zarządza się, co następuje:
+§ 1. Określa się wzór formularza do przekazywania przez organy, o których mowa w art. 90a ust. 2b ustawy z dnia
+6 września 2001 r. o transporcie drogowym, danych dotyczących kontroli mas pojazdów lub zespołów pojazdów do Głównego Inspektora Transportu Drogowego albo przez Głównego Inspektora Transportu Drogowego do Komisji Europejskiej,
+stanowiący załącznik do rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia.
+Minister Infrastruktury: A. Adamczyk
+
+Minister Infrastruktury kieruje działem administracji rządowej – transport, na podstawie § 1 ust. 2 pkt 3 rozporządzenia Prezesa Rady
+Ministrów z dnia 11 stycznia 2018 r. w sprawie szczegółowego zakresu działania Ministra Infrastruktury (Dz. U. poz. 101 i 176).
+Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2018 r. poz. 12, 79, 138, 650, 1039, 1480, 1481, 1544,
+1592, 1629 i 2245.
+
+liczba
+przeprowadzonych
+kontroli pojazdów
+
+liczba pojazdów,
+w których
+wykryto
+przeciążenia
+
+liczba
+przeprowadzonych
+kontroli pojazdów
+
+N34)
+
+Zespół pojazdów5)
+
+RAZEM
+
+(data i podpis osoby uprawnionej)
+
+……………………………………...………
+
+Pojazdy zaprojektowane i wykonane do przewozu osób, mające więcej niż osiem miejsc oprócz siedzenia kierowcy i maksymalną masę całkowitą nieprzekraczającą 5 ton.
+Pojazdy zaprojektowane i wykonane do przewozu osób, mające więcej niż osiem miejsc oprócz siedzenia kierowcy i maksymalną masę całkowitą przekraczającą 5 ton.
+Pojazdy zaprojektowane i wykonane do przewozu ładunków i mające maksymalną masę całkowitą przekraczającą 3,5 tony, ale nieprzekraczającą 12 ton.
+Pojazdy zaprojektowane i wykonane do przewozu ładunków i mające maksymalną masę całkowitą przekraczającą 12 ton.
+Pojazdy kategorii N2 i N3 wraz z przyczepami kategorii O3 i O4, złączone ze sobą w celu poruszania się po drodze jako całość.
+W przypadku kontroli pojazdów lub zespołów pojazdów zarejestrowanych w państwach członkowskich Unii Europejskiej – wymienić poszczególne państwa w osobnych wierszach, rozpoczynając od
+Rzeczypospolitej Polskiej, pozostałe państwa zamieścić w kolejności alfabetycznej.
+W przypadku kontroli pojazdów lub zespołów pojazdów zarejestrowanych w państwach trzecich (innych niż państwa członkowskie Unii Europejskiej) – wymienić poszczególne państwa w osobnych wierszach,
+zamieszczając je w kolejności alfabetycznej.
+
+adres e-mail: ………………….
+
+telefon: ………………….
+
+Dane kontaktowe:
+
+RAZEM
+
+Państwa trzecie7)
+
+liczba pojazdów,
+w których wykryto
+przeciążenia
+
+(nazwa)
+
+Dziennik Ustaw
+
+Państwa członkowskie
+Unii Europejskiej6)
+
+Państwo, w którym pojazd
+jest zarejestrowany
+
+liczba
+przeprowadzonych
+kontroli pojazdów
+
+liczba pojazdów,
+w których wykryto
+przeciążenia
+
+Kategoria pojazdu
+M32)
+N23)
+liczba
+przeprowadzonych
+kontroli pojazdów
+
+liczba
+przeprowadzonych
+kontroli zespołów
+pojazdów
+
+Formularz za okres sprawozdawczy od …………..… do ……..………
+
+liczba pojazdów,
+w których wykryto
+przeciążenia
+
+Adresat: ...............................................
+
+liczba zespołów
+pojazdów,
+w których wykryto
+przeciążenia
+
+(nazwa)
+
+liczba
+przeprowadzonych
+kontroli pojazdów
+i zespołów
+pojazdów
+
+Organ przekazujący: …………………………………..…
+
+FORMULARZ DO PRZEKAZYWANIA DANYCH
+DOTYCZĄCYCH KONTROLI MAS POJAZDÓW LUB ZESPOŁÓW POJAZDÓW
+
+liczba pojazdów
+i zespołów
+pojazdów,
+w których wykryto
+przeciążenia
+
+WZÓR
+
+Załącznik do rozporządzenia Ministra Infrastruktury
+z dnia 20 grudnia 2018 r. (poz. 16)
+
+Poz. 16

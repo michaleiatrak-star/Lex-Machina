@@ -1,0 +1,146 @@
+ŹRÓDŁO: Dz.U. 2026 poz. 337 (ELI DU/2026/337) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2026/337/text.pdf
+SHA-256 PDF: de4bbdb72b3b8c6c04cf96a45d05aaa62961936643fff668d31593dec4b08ca8
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2026/337; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 13 marca 2026 r.
+Poz. 337
+ROZPORZĄDZENIE
+MINISTRA ROLNICTWA I ROZWOJU WSI 1)
+z dnia 11 marca 2026 r.
+w sprawie wzoru zaświadczenia o zaszczepieniu psa przeciwko wściekliźnie
+oraz wzoru i sposobu prowadzenia wykazu posiadaczy psów zaszczepionych przeciwko wściekliźnie
+Na podstawie art. 44 ust. 10 pkt 2 ustawy z dnia 21 listopada 2025 r. o zdrowiu zwierząt (Dz. U. poz. 1795) zarządza się,
+co następuje:
+§ 1. Wzór zaświadczenia o zaszczepieniu psa przeciwko wściekliźnie jest określony w załączniku nr 1 do rozporządzenia.
+§ 2. Wzór wykazu posiadaczy psów zaszczepionych przeciwko wściekliźnie jest określony w załączniku nr 2 do rozporządzenia.
+§ 3. 1. Wykaz, o którym mowa w § 2, prowadzi się w sposób czytelny w formie pisemnej w postaci papierowej albo
+elektronicznej.
+2. W przypadku prowadzenia wykazu, o którym mowa w § 2, w postaci:
+
+papierowej – lekarz weterynarii, który prowadzi ten wykaz, dokonuje zmiany informacji zawartej w tym wykazie
+w sposób umożliwiający wskazanie zakresu tej zmiany, potwierdza swoim podpisem dokonanie zmiany oraz podaje
+datę jej dokonania;
+
+elektronicznej – lekarz weterynarii, który prowadzi ten wykaz, dokonuje zmiany informacji zawartej w tym wykazie
+w sposób umożliwiający wskazanie zakresu tej zmiany oraz osoby jej dokonującej, a także podaje datę dokonania tej
+zmiany.
+§ 4. Rozporządzenie wchodzi w życie z dniem 18 marca 2026 r.2)
+Minister Rolnictwa i Rozwoju Wsi: S. Krajewski
+
+Minister Rolnictwa i Rozwoju Wsi kieruje działem administracji rządowej – rolnictwo, na podstawie § 1 ust. 2 pkt 1 rozporządzenia
+Prezesa Rady Ministrów z dnia 25 lipca 2025 r. w sprawie szczegółowego zakresu działania Ministra Rolnictwa i Rozwoju Wsi
+(Dz. U. poz. 1000).
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Rolnictwa i Rozwoju Wsi z dnia 28 czerwca 2004 r. w sprawie
+wzoru i szczegółowego sposobu prowadzenia rejestru psów zaszczepionych przeciwko wściekliźnie oraz wzoru zaświadczenia
+o szczepieniu psa przeciwko wściekliźnie (Dz. U. poz. 1672), które traci moc z dniem 18 marca 2026 r. w związku z wejściem
+w życie ustawy z dnia 21 listopada 2025 r. o zdrowiu zwierząt (Dz. U. poz. 1795).
+
+Dziennik Ustaw
+
+Załączniki do rozporządzenia
+Poz. 337
+Ministra Rolnictwa i Rozwoju Wsi
+z dnia 11 marca 2026 r. (Dz. U.
+Załączniki do rozporządzenia Ministra Rolnictwa i Rozwoju
+z dnia
+11 marca 2026 r. (Dz. U. poz. 337)
+poz.
+Załącznik
+Załącznik
+nr 1 nr 1
+
+WZÓR
+WZÓR
+
+ZAŚWIADCZENIE O ZASZCZEPIENIU PSA PRZECIWKO WŚCIEKLIŹNIE
+NR ..............................
+(zgodny z liczbą porządkową w wykazie posiadaczy psów zaszczepionych przeciwko wściekliźnie)
+
+Imię i nazwisko albo nazwa posiadacza zaszczepionego psa: ...............................................................
+Adres posiadacza zaszczepionego psa: ..................................................................................................
+Opis zaszczepionego psa: .......................................................................................................................
+Nazwa: .........................................................................................................................................
+Rasa: .............................................................................................................................................
+Płeć: ..............................................................................................................................................
+Wiek lub data urodzenia: .............................................................................................................
+Maść: ............................................................................................................................................
+Znaki szczególne: .........................................................................................................................
+Numer wszczepionego transpondera albo numer tatuażu1): ...................................................................
+Data i godzina odczytu transpondera1): ..................................................................................................
+Data i godzina wszczepienia transpondera2): ..........................................................................................
+Data i godzina zaszczepienia psa przeciwko wściekliźnie: ....................................................................
+Nazwa, numer serii i data ważności szczepionki: ..................................................................................
+Termin następnego szczepienia: .............................................................................................................
+
+.....................................................
+(miejscowość i data wystawienia zaświadczenia)
+
+....................................................
+
+Jeżeli pies został oznakowany.
+Jeżeli szczepienie psa zostało poprzedzone wszczepieniem transpondera.
+
+(pieczątka i podpis lekarza weterynarii)
+
+Dziennik Ustaw
+
+Poz. 337
+
+ZałącznikZałącznik
+nr 2 nr 2
+WZÓR
+WZÓR
+WYKAZ POSIADACZY PSÓW ZASZCZEPIONYCH PRZECIWKO WŚCIEKLIŹNIE
+Nazwa i adres zakładu leczniczego dla zwierząt: ...........................................................................
+Imię i nazwisko lekarza weterynarii prowadzącego wykaz: ..................................................................
+Data rozpoczęcia prowadzenia wykazu: ................................................................................................
+Data zakończenia prowadzenia wykazu: ................................................................................................
+
+Imię, nazwisko,
+miejsce
+zamieszkania
+i adres albo
+nazwa, siedziba
+i adres posiadacza
+zaszczepionego
+
+Opis
+zaszczepionego
+psa1)
+
+Numer
+wszczepionego
+transpondera
+albo numer
+tatuażu2)
+
+Data i godzina
+odczytu
+transpondera lub
+tatuażu2) albo data
+i godzina
+wszczepienia
+transpondera3)
+
+Data i godzina
+zaszczepienia
+
+Nazwa, numer
+serii i data
+ważności
+szczepionki
+
+......................................................................................
+(pieczątka i podpis lekarza weterynarii prowadzącego wykaz4) albo
+imię i nazwisko oraz numer prawa wykonywania zawodu
+lekarza weterynarii prowadzącego wykaz5))
+
+Opis zaszczepionego psa: nazwa, rasa, płeć, wiek lub data urodzenia, maść i znaki szczególne.
+Jeżeli pies został oznakowany.
+Jeżeli szczepienie psa zostało poprzedzone wszczepieniem transpondera.
+W przypadku prowadzenia wykazu w postaci papierowej.
+W przypadku prowadzenia wykazu w postaci elektronicznej.

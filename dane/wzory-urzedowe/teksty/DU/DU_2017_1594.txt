@@ -1,0 +1,431 @@
+ŹRÓDŁO: Dz.U. 2017 poz. 1594 (ELI DU/2017/1594) - tekst jednolity; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2017/1594/text.pdf
+SHA-256 PDF: 49bf78dc333af7b4fabb819490517862a783252ad97d021a4db7938ee790ee6c
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2017/1594; wzory_urzedowe.py sprawdz --online)
+
+Marek Głuch
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 25 sierpnia 2017 r.
+Poz. 1594
+OBWIESZCZENIE
+ministra spraw wewnętrznych i administracji 1)
+z dnia 31 lipca 2017 r.
+w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Spraw Wewnętrznych
+w sprawie wzoru zaświadczenia, wzoru legitymacji weterana-funkcjonariusza
+albo weterana poszkodowanego-funkcjonariusza
+1. Na podstawie art. 16 ust. 3 ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych aktów
+prawnych (Dz. U. z 2017 r. poz. 1523) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst rozporządzenia
+Ministra Spraw Wewnętrznych z dnia 29 marca 2012 r. w sprawie wzoru zaświadczenia, wzoru legitymacji weterana-funkcjonariusza albo weterana poszkodowanego-funkcjonariusza (Dz. U. z 2013 r. poz. 1470), z uwzględnieniem zmian wprowadzonych rozporządzeniem Ministra Spraw Wewnętrznych i Administracji z dnia 19 kwietnia 2016 r. zmieniającym rozporządzenie w sprawie wzoru zaświadczenia, wzoru legitymacji weterana-funkcjonariusza albo weterana poszkodowanego-funkcjonariusza (Dz. U. poz. 581).
+2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity rozporządzenia nie obejmuje § 2 rozporządzenia
+Ministra Spraw Wewnętrznych i Administracji z dnia 19 kwietnia 2016 r. zmieniającego rozporządzenie w sprawie wzoru
+zaświadczenia, wzoru legitymacji weterana-funkcjonariusza albo weterana poszkodowanego-funkcjonariusza (Dz. U.
+poz. 581), który stanowi:
+„§ 2. Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia.”.
+Minister Spraw Wewnętrznych i Administracji: M. Błaszczak
+
+Minister Spraw Wewnętrznych i Administracji kieruje działem administracji rządowej – sprawy wewnętrzne, na podstawie § 1 ust. 2
+pkt 2 rozporządzenia Prezesa Rady Ministrów z dnia 17 listopada 2015 r. w sprawie szczegółowego zakresu działania Ministra
+Spraw Wewnętrznych i Administracji (Dz. U. poz. 1897 i 2088 oraz z 2017 r. poz. 1140).
+
+Dziennik Ustaw
+
+– 2 –
+
+Poz. 1594
+Załącznik do obwieszczenia Ministra Spraw Wewnętrznych
+i Administracji z dnia 31 lipca 2017 r. (poz. 1594)
+
+ROZPORZĄDZENIE
+MINISTRA SPRAW WEWNĘTRZNYCH 1)
+z dnia 29 marca 2012 r.
+w sprawie wzoru zaświadczenia, wzoru legitymacji weterana-funkcjonariusza
+albo weterana poszkodowanego-funkcjonariusza
+Na podstawie art. 10 ustawy z dnia 19 sierpnia 2011 r. o weteranach działań poza granicami państwa (Dz. U. poz. 1203
+oraz z 2017 r. poz. 60) zarządza się, co następuje:
+§ 1. Rozporządzenie określa:
+
+wzór zaświadczenia, o którym mowa w art. 7 ust. 1 pkt 2 ustawy z dnia 19 sierpnia 2011 r. o weteranach działań poza
+granicami państwa, zwanej dalej „ustawą”;
+
+wzór legitymacji weterana-funkcjonariusza oraz wzór legitymacji weterana poszkodowanego-funkcjonariusza oraz
+tryb wydawania, wymiany oraz zwrotu tych legitymacji;
+
+przypadki, w których weteran-funkcjonariusz i weteran poszkodowany-funkcjonariusz może dokonać wymiany posiadanej legitymacji.
+
+§ 2. 1. Zaświadczenie, o którym mowa w § 1 pkt 1, wydaje się na wniosek funkcjonariusza ubiegającego się o przyznanie
+statusu weterana-funkcjonariusza lub weterana poszkodowanego-funkcjonariusza.
+2. Wzór zaświadczenia jest określony w załączniku nr 1 do rozporządzenia.
+§ 3. 1. Minister właściwy do spraw wewnętrznych po wydaniu decyzji o przyznaniu statusu weterana-funkcjonariusza
+lub weterana poszkodowanego-funkcjonariusza wydaje w terminie, o którym mowa w art. 9 ust. 2 ustawy, odpowiednio
+legitymację weterana-funkcjonariusza albo weterana poszkodowanego-funkcjonariusza.
+2. Wzór legitymacji weterana-funkcjonariusza jest określony w załączniku nr 2 do rozporządzenia.
+3. Wzór legitymacji weterana poszkodowanego-funkcjonariusza jest określony w załączniku nr 3 do rozporządzenia.
+§ 4. 1. Legitymacja weterana-funkcjonariusza albo weterana poszkodowanego-funkcjonariusza, zwana dalej „legitymacją”,
+podlega wymianie w przypadku zniszczenia, uszkodzenia, a także konieczności zmiany danych w niej zawartych.
+2. Legitymację wymienia się na wniosek osoby uprawnionej, w terminie 30 dni od dnia złożenia wniosku.
+3. Wniosek powinien zawierać oświadczenie o zniszczeniu, uszkodzeniu lub o zmianie danych zawartych w legitymacji.
+4. W przypadku wymiany legitymacji osoba uprawniona zwraca dotychczasową legitymację, która podlega anulowaniu.
+§ 5. 1. W przypadku utraty legitymacji minister właściwy do spraw wewnętrznych wydaje nową legitymację na wniosek
+osoby uprawnionej, w terminie 30 dni od dnia złożenia wniosku.
+2. Wniosek powinien zawierać oświadczenie o utracie legitymacji.
+3. W przypadku odzyskania utraconej legitymacji osoba uprawniona zwraca dotychczasową legitymację, która podlega
+anulowaniu.
+
+Obecnie działem administracji rządowej – sprawy wewnętrzne kieruje Minister Spraw Wewnętrznych i Administracji, na podstawie
+§ 1 ust. 2 pkt 2 rozporządzenia Prezesa Rady Ministrów z dnia 17 listopada 2015 r. w sprawie szczegółowego zakresu działania Ministra Spraw Wewnętrznych i Administracji (Dz. U. poz. 1897 i 2088 oraz z 2017 r. poz. 1140).
+
+Dziennik Ustaw
+
+– 3 –
+
+Poz. 1594
+
+§ 6.2) Rejestr wydanych zaświadczeń, o których mowa w § 1 pkt 1, oraz legitymacji prowadzi komórka właściwa w sprawach osobowych urzędu obsługującego ministra właściwego do spraw wewnętrznych.
+§ 7. Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia3).
+
+W brzmieniu ustalonym przez § 1 pkt 1 rozporządzenia Ministra Spraw Wewnętrznych i Administracji z dnia 19 kwietnia 2016 r.
+zmieniającego rozporządzenie w sprawie wzoru zaświadczenia, wzoru legitymacji weterana-funkcjonariusza albo weterana poszkodowanego-funkcjonariusza (Dz. U. poz. 581), które weszło w życie z dniem 28 kwietnia 2016 r.
+Rozporządzenie zostało ogłoszone w dniu 5 kwietnia 2012 r.
+
+Dziennik Ustaw
+
+– 4 –
+
+Poz. 1594
+Załączniki do rozporządzenia Ministra Spraw
+Wewnętrznych z dnia 29 marca 2012 r.
+
+Załącznik nr 1
+
+WZÓR
+...................................................
+(miejscowość, data)
+
+...................................................
+(nazwa organu wydającego)
+
+Nr .......................
+
+ZAŚWIADCZENIE
+Na podstawie art. 217 § 1 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2017 r.
+poz. 1257), w związku z art. 7 ust. 1 pkt 2 ustawy z dnia 19 sierpnia 2011 r. o weteranach działań poza granicami państwa
+(Dz. U. poz. 1203 oraz z 2017 r. poz. 60), oraz dokumentów ewidencyjnych, przedłożonych dokumentów i innych dowodów*)
+stwierdza się, że:
+Pan/i ............................................................................................................................................................................................
+(imię i nazwisko, numer PESEL)
+
+uczestniczył/a w działaniach poza granicami państwa ...............................................................................................................
+.....................................................................................................................................................................................................
+(nazwa i rodzaj działania poza granicami państwa)
+
+od ............................................................................................. do .............................................................................................
+(dzień, miesiąc, rok)                                                                                          (dzień, miesiąc, rok)
+
+i zajmował/a stanowisko .............................................................................................................................................................
+(nazwa zajmowanego stanowiska służbowego
+lub pełniona funkcja podczas udziału w działaniach poza granicami państwa)
+
+.......................................................................
+(stopień, imię i nazwisko)
+
+Niepotrzebne skreślić.
+
+Załączniki do rozporządzenia Ministra Spraw
+Załączniki do i Administracji
+rozporządzeniaz dnia
+Ministra
+Spraw
+Wewnętrznych
+19 kwietnia
+Wewnętrznych
+2016
+r. (poz. …) i Administracji z dnia 19 kwietnia
+2016 r. (poz. …)
+
+Dziennik Ustaw
+
+Załącznik nr 1Poz. 1594
+Załącznik nr 1
+
+– 5 –
+
+WZÓR LEGITYMACJI WETERANA-FUNKCJONARIUSZA
+WZÓR LEGITYMACJI WETERANA-FUNKCJONARIUSZA
+graficzny
+WZÓR LEGITYMACJIWzór
+WETERANA-FUNKCJONARIUSZA
+Wzór graficzny
+Wzórstr.
+graficzny
+str. 1
+str. 1
+
+RZECZPOSPOLITA POLSKA
+THE REPUBLIC OF POLAND
+RZECZPOSPOLITA
+POLSKA
+MINISTERSTWO
+SPRAW
+THE REPUBLIC
+OFWEWNĘTRZNYCH
+POLAND
+I ADMINISTRACJI
+MINISTERSTWO
+SPRAW WEWNĘTRZNYCH
+OF INTERIOR
+IMINISTRY
+ADMINISTRACJI
+AND ADMINISTRATION
+MINISTRY
+OF INTERIOR
+AND ADMINISTRATION
+
+LEGITYMACJA WETERANALEGITYMACJA
+WETERANA-FUNKCJONARIUSZA
+OFFICER
+VETERAN’S IDENTITY CARD
+-FUNKCJONARIUSZA
+OFFICER VETERAN’S IDENTITY CARD
+
+xxxxxxxxxxxxxxxxxxx
+NAZWISKO
+/ SURNAME
+xxxxxxxxxxxxxxxxxxx
+xxxxxxxxxxxxxxxxx
+NAZWISKO / SURNAME
+IMIĘ
+/ FIRST NAME
+xxxxxxxxxxxxxxxxx
+IMIĘ PESEL
+/ FIRST NAME
+xxxxxxxxxxx
+PERSONAL
+NUMBER
+NR PESEL
+xxxxxxxxxxx
+
+SERIA xxx NR xxxxx
+SERIES
+SERIAAND
+xxxNUMBER
+NR xxxxx
+SERIES AND NUMBER
+
+PERSONAL NUMBER
+
+str. 2
+str. 2
+
+str. 2
+
+Organ wydający legitymację / Issuing authority:
+
+Organ wydający
+legitymację
+/ Issuing authority:
+MINISTER
+SPRAW
+WEWNĘTRZNYCH
+MINISTER
+SPRAW WEWNĘTRZNYCH
+I ADMINISTRACJI
+OF INTERIOR
+IMINISTER
+ADMINISTRACJI
+AND ADMINISTRATION
+MINISTER OF INTERIOR
+AND ADMINISTRATION
+
+data wydania: xx.xx.xxxx r.
+date
+issue xx.xx.xxxx r.
+data of
+wydania:
+date of issue
+Ważna wraz z dowodem tożsamości
+Validwraz
+together
+with an tożsamości
+ID Card
+Ważna
+z dowodem
+Valid together with an ID Card
+
+W brzmieniu ustalonym przez § 1 pkt 2 rozporządzenia, o którym mowa w odnośniku 2.
+
+Załącznik nr 24)
+
+Dziennik Ustaw
+
+– 6 –
+
+Poz. 1594
+
+Opis:
+Legitymacja w postaci karty wykonanej z PVC w formacie według standardu ISO 7810 ID-1: 53,98 x 85,6 x 0,76 mm.
+Awers legitymacji:
+1. Tło w kolorze zielono-żółtym cieniowanym.
+2. W lewym górnym rogu wizerunek orła według wzoru ustalonego dla godła Rzeczypospolitej Polskiej, w kolorze srebrnym.
+3. Napisy w kolorze czarnym:
+− po prawej stronie wizerunku orła: „RZECZPOSPOLITA POLSKA”, poniżej „THE REPUBLIC OF POLAND”, poniżej „MINISTERSTWO SPRAW WEWNĘTRZNYCH i ADMINISTRACJI”, poniżej „MINISTRY OF INTERIOR
+AND ADMINISTRATION”,
+− centralnie: „LEGITYMACJA WETERANA-FUNKCJONARIUSZA”, poniżej „OFFICER VETERAN’S IDENTITY
+CARD”,
+− poniżej po lewej stronie miejsce na dokonanie wpisu nazwiska, a po prawej stronie „SERIA” i „NR” legitymacji oraz
+miejsce na dokonanie wpisu serii i numeru, poniżej po lewej stronie „NAZWISKO / SURNAME”, po prawej stronie
+„SERIES AND NUMBER”, poniżej po lewej stronie miejsce na dokonanie wpisu imienia, poniżej „IMIĘ / FIRST
+NAME”,
+− poniżej „NR PESEL” oraz miejsce na dokonanie wpisu numeru PESEL, poniżej „PERSONAL NUMBER”.
+Rewers legitymacji:
+1. Tło legitymacji w kolorze zielono-żółtym cieniowanym.
+2. Napisy w kolorze czarnym:
+− w górnej części z lewej strony: „Organ wydający legitymację / Issuing authority:”, poniżej „MINISTER SPRAW
+WEWNĘTRZNYCH I ADMINISTRACJI”, poniżej „MINISTER OF INTERIOR AND ADMINISTRATION”,
+− poniżej po lewej stronie „data wydania:”, miejsce na dokonanie wpisu daty wydania oraz „r.”, poniżej „date of issue”,
+− poniżej centralnie „Ważna wraz z dowodem tożsamości”, poniżej „Valid together with an ID Card”.
+
+Dziennik Ustaw
+
+– 7 –
+
+Załącznik nr 2
+Załącznik nr 2 Poz. 1594
+Załącznik nr 34)
+
+WZÓR LEGITYMACJI WETERANA POSZKODOWANEGO-FUNKCJONARIUSZA
+WZÓR LEGITYMACJI WETERANA POSZKODOWANEGO-FUNKCJONARIUSZA
+Wzór graficzny
+WZÓR LEGITYMACJI WETERANA
+POSZKODOWANEGO-FUNKCJONARIUSZA
+Wzór
+graficzny
+Wzórstr.
+graficzny
+str. 1
+
+str. 1
+RZECZPOSPOLITA POLSKA
+THE REPUBLIC OF POLAND
+RZECZPOSPOLITA
+POLSKA
+THE REPUBLIC
+OFWEWNĘTRZNYCH
+POLAND
+MINISTERSTWO
+SPRAW
+MINISTERSTWO
+SPRAW WEWNĘTRZNYCH
+I ADMINISTRACJI
+OF INTERIOR
+IMINISTRY
+ADMINISTRACJI
+AND ADMINISTRATION
+MINISTRY
+OF INTERIOR
+AND ADMINISTRATION
+
+LEGITYMACJA
+LEGITYMACJA
+WETERANA
+POSZKODOWANEGOWETERANA
+POSZKODOWANEGO-FUNKCJONARIUSZA
+SUFFERED
+OFFICER VETERAN’S IDENTITY CARD
+-FUNKCJONARIUSZA
+
+SUFFERED OFFICER VETERAN’S IDENTITY
+CARD
+xxxxxxxxxxxxxxxxxxx
+SERIA
+xxx NR xxxxx
+NAZWISKO / SURNAME
+SERIES AND
+xxxxxxxxxxxxxxxxxxx
+SERIA
+xxxNUMBER
+NR xxxxx
+NAZWISKO
+SURNAME
+SERIES
+NUMBER
+xxxxxxxxxxxxxxxxx
+IMIĘ / FIRST NAME
+xxxxxxxxxxxxxxxxx
+IMIĘ / FIRST NAME
+NR PESEL xxxxxxxxxxx
+PERSONAL
+NUMBER
+PESEL
+xxxxxxxxxxx
+PERSONAL NUMBER
+
+str. 2
+
+str.
+str.22
+
+Organ wydający legitymację / Issuing authority:
+
+Organ wydający
+legitymację
+/ Issuing authority:
+MINISTER
+SPRAW
+WEWNĘTRZNYCH
+MINISTER
+SPRAW WEWNĘTRZNYCH
+I ADMINISTRACJI
+MINISTER
+OF INTERIOR
+I ADMINISTRACJI
+AND ADMINISTRATION
+MINISTER
+OF INTERIOR
+AND ADMINISTRATION
+
+data wydania: xx.xx.xxxx r.
+data
+date wydania:
+of issue xx.xx.xxxx r.
+date of issue
+Ważna wraz z dowodem tożsamości
+Ważna
+z dowodem
+Validwraz
+together
+with an tożsamości
+ID Card
+Valid together with an ID Card
+
+Dziennik Ustaw
+
+– 8 –
+
+Poz. 1594
+
+Opis:
+Legitymacja w postaci karty wykonanej z PVC w formacie według standardu ISO 7810 ID-1: 53,98 x 85,6 x 0,76 mm.
+Awers legitymacji:
+1. Tło w kolorze zielono-żółtym cieniowanym.
+2. W lewym górnym rogu wizerunek orła według wzoru ustalonego dla godła Rzeczypospolitej Polskiej, w kolorze srebrnym.
+3. Napisy w kolorze czarnym:
+− po prawej stronie wizerunku orła: „RZECZPOSPOLITA POLSKA”, poniżej „THE REPUBLIC OF POLAND”, poniżej
+„MINISTERSTWO SPRAW WEWNĘTRZNYCH i ADMINISTRACJI”, poniżej „MINISTRY OF INTERIOR AND
+ADMINISTRATION”,
+− centralnie: „LEGITYMACJA WETERANA POSZKODOWANEGO-FUNKCJONARIUSZA”, poniżej „SUFFERED
+OFFICER VETERAN’S IDENTITY CARD”,
+− poniżej po lewej stronie miejsce na dokonanie wpisu nazwiska, a po prawej stronie „SERIA” i „NR” legitymacji oraz
+miejsce na dokonanie wpisu serii i numeru, poniżej po lewej stronie „NAZWISKO / SURNAME”, po prawej stronie
+„SERIES AND NUMBER”, poniżej po lewej stronie miejsce na dokonanie wpisu imienia, poniżej „IMIĘ / FIRST
+NAME”,
+− poniżej „NR PESEL” oraz miejsce na dokonanie wpisu numeru PESEL, poniżej „PERSONAL NUMBER”.
+Rewers legitymacji:
+1. Tło legitymacji w kolorze zielono-żółtym cieniowanym.
+2. Napisy w kolorze czarnym:
+− w górnej części z lewej strony: „Organ wydający legitymację / Issuing authority:”, poniżej „MINISTER SPRAW
+WEWNĘTRZNYCH I ADMINISTRACJI”, poniżej „MINISTER OF INTERIOR AND ADMINISTRATION”,
+− poniżej po lewej stronie „data wydania:”, miejsce na dokonanie wpisu daty wydania oraz „r.”, poniżej „date of issue”,
+− poniżej centralnie „Ważna wraz z dowodem tożsamości”, poniżej „Valid together with an ID Card”.

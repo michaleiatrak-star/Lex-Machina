@@ -1,0 +1,74 @@
+ŹRÓDŁO: Dz.U. 2015 poz. 762 (ELI DU/2015/762) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2015/762/text.pdf
+SHA-256 PDF: b9eda40a8ec93c0157c3b97e29f24c534350b07997916c00a363cc57db6b5e5e
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2015/762; wzory_urzedowe.py sprawdz --online)
+
+Marek Głuch
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 8 czerwca 2015 r.
+Poz. 762
+
+RO ZP O R ZĄ D ZE N I E
+
+M INI S TR A SP R AW I E DL I WO ŚC I
+z dnia 20 maja 2015 r.
+
+w sprawie określenia wzoru pouczenia o uprawnieniach zatrzymanego w sprawie o wykroczenie
+
+Na podstawie art. 46 § 7 ustawy z dnia 24 sierpnia 2001 r. – Kodeks postępowania w sprawach o wykroczenia
+(Dz. U. z 2013 r. poz. 395, z późn. zm.1)) zarządza się, co następuje:
+
+§ 1. Określa się wzór pouczenia o uprawnieniach zatrzymanego w sprawie o wykroczenie, stanowiący załącznik do
+rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie z dniem 1 lipca 2015 r.
+
+Minister Sprawiedliwości: B. Budka
+
+Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2013 r. poz. 765 i 1247, z 2014 r. poz. 486, 579, 786
+i 969 oraz z 2015 r. poz. 21 i 396.
+
+Dziennik Ustaw
+
+Poz. 762
+
+Załącznik do rozporządzenia Ministra Sprawiedliwości
+z dnia 20 maja 2015 r. (poz. 762)
+
+WZÓR
+
+POUCZENIE O UPRAWNIENIACH ZATRZYMANEGO W SPRAWIE O WYKROCZENIE
+Zatrzymanemu w sprawie o wykroczenie przysługują wymienione poniżej uprawnienia:
+
+1. Prawo do informacji o przyczynie zatrzymania i do bycia wysłuchanym (art. 46 § 11)).
+2. Prawo do złożenia lub odmowy złożenia oświadczenia w swojej sprawie (art. 46 § 2).
+
+3. Prawo do kontaktu z adwokatem lub radcą prawnym i bezpośredniej z nim rozmowy (art. 46 § 4).
+
+4. Jeżeli zatrzymany nie zna wystarczająco języka polskiego – prawo do korzystania z bezpłatnej pomocy tłumacza
+(art. 20 § 3, art. 72 § 1 k.p.k.).
+5. Prawo do otrzymania odpisu protokołu zatrzymania (art. 46 § 2).
+
+6. Prawo do żądania zawiadomienia wskazanej osoby najbliższej, a także pracodawcy, o zatrzymaniu (art. 46 § 3).
+
+7. Jeżeli zatrzymany nie jest obywatelem polskim – prawo do kontaktu z urzędem konsularnym lub
+z przedstawicielstwem dyplomatycznym państwa, którego jest obywatelem. Jeżeli nie posiada żadnego obywatelstwa –
+prawo do kontaktu z przedstawicielem państwa, w którym zatrzymany mieszka na stałe (art. 46 § 3, art. 612 § 2 k.p.k.).
+Jeżeli przewiduje to umowa konsularna między Polską a państwem, którego zatrzymany jest obywatelem, właściwy urząd
+konsularny lub przedstawicielstwo dyplomatyczne zostaną poinformowane o zatrzymaniu również bez jego prośby.
+8. Prawo do wniesienia do sądu zażalenia na zatrzymanie w terminie 7 dni od dnia zatrzymania. W zażaleniu można
+się domagać zbadania zasadności, legalności oraz prawidłowości zatrzymania (art. 47 § 1 i 2, art. 108).
+
+9. Prawo do natychmiastowego zwolnienia, jeżeli przyczyny zatrzymania przestały istnieć, albo po upływie
+24 godzin, a w wypadku wszczęcia sprawy w postępowaniu przyspieszonym – po upływie 48 godzin od chwili zatrzymania (art. 46 § 5 i 6).
+
+10. Dostęp do niezbędnej pomocy medycznej.
+
+„Potwierdzam otrzymanie pouczenia”
+---------------------------------------------(data, podpis)
+
+Jeżeli nie wskazano innej podstawy prawnej, przepisy w nawiasach oznaczają odpowiednie artykuły ustawy z dnia 24 sierpnia
+2001 r. – Kodeks postępowania w sprawach o wykroczenia (Dz. U. z 2013 r. poz. 395, z późn. zm.). Skrót „k.p.k.” oznacza ustawę
+z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego (Dz. U. Nr 89, poz. 555, z późn. zm.).

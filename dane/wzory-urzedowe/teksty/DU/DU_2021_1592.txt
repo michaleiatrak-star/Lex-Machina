@@ -1,0 +1,325 @@
+ŹRÓDŁO: Dz.U. 2021 poz. 1592 (ELI DU/2021/1592) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2021/1592/text.pdf
+SHA-256 PDF: 420bd699c517beec9969ae2bb25262e3072326ecaab830d768d5ee61934d1e7b
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2021/1592; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 30 sierpnia 2021 r.
+Poz. 1592
+ROZPORZĄDZENIE
+MINISTRA ZDROWIA 1)
+z dnia 27 sierpnia 2021 r.
+w sprawie szczegółowego wzoru zamówienia indywidualnego na produkty krwiopochodne,
+rekombinowane koncentraty czynników krzepnięcia oraz desmopresynę
+Na podstawie art. 27 ust. 5 ustawy z dnia 22 sierpnia 1997 r. o publicznej służbie krwi (Dz. U. z 2020 r. poz. 1777 oraz
+z 2021 r. poz. 159) zarządza się, co następuje:
+§ 1. Wzór zamówienia indywidualnego na produkty krwiopochodne, z wyłączeniem immunoglobuliny anty-RhD,
+rekombinowane koncentraty czynników krzepnięcia oraz desmopresynę jest określony w załączniku do rozporządzenia.
+§ 2. Zamówienia indywidualne na produkty krwiopochodne, z wyłączeniem immunoglobuliny anty-RhD, rekombinowane koncentraty czynników krzepnięcia oraz desmopresynę wystawione przed dniem wejścia w życie niniejszego rozporządzenia zachowują ważność.
+§ 3. Traci moc rozporządzenie Ministra Zdrowia z dnia 13 grudnia 2018 r. w sprawie szczegółowego wzoru zamówienia
+indywidualnego na produkty krwiopochodne, rekombinowane koncentraty czynników krzepnięcia oraz desmopresynę
+(Dz. U. poz. 2414).
+§ 4. Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia.
+Minister Zdrowia: wz. W. Kraska
+
+Minister Zdrowia kieruje działem administracji rządowej – zdrowie, na podstawie § 1 ust. 2 rozporządzenia Prezesa Rady Ministrów
+z dnia 27 sierpnia 2020 r. w sprawie szczegółowego zakresu działania Ministra Zdrowia (Dz. U. z 2021 r. poz. 932).
+
+Dziennik Ustaw
+
+Poz. 1592
+Załącznik do rozporządzenia Ministra Zdrowia
+z dnia 27 sierpnia 2021 r. (poz. 1592)
+
+WZÓR
+ZAMÓWIENIE INDYWIDUALNE NA PRODUKTY KRWIOPOCHODNE, Z WYŁĄCZENIEM IMMUNOGLOBULINY
+ANTY-RHD, REKOMBINOWANE KONCENTRATY CZYNNIKÓW KRZEPNIĘCIA ORAZ DESMOPRESYNĘ1)
+
+…………………………
+
+oznaczenie podmiotu leczniczego
+
+Imię i nazwisko pacjenta: …………………………………………………………………
+Numer PESEL pacjenta2): ………………………………………………………………...
+Data urodzenia pacjenta (dd-mm-rrrr):
+Karta postępowania wystawiona
+
+ -  -   
+
+przez ośrodek leczenia hemofilii
+
+termin następnej aktualizacji karty:
+
+i pokrewnych skaz krwotocznych:
+
+ -  -   
+
+Rodzaj skazy krwotocznej oraz postać:
+hemofilia A
+
+ciężka
+
+umiarkowana
+
+łagodna
+
+hemofilia B
+
+ciężka
+
+umiarkowana
+
+łagodna
+
+typ 1
+
+typ 2
+
+typ 3
+
+nabyta hemofilia A
+choroba von Willebranda
+nabyty zespół von Willebranda
+niedobory fibrynogenu
+niedobór protrombiny
+niedobór czynnika V
+niedobór czynnika VII (hypoprokonwertynemia)
+niedobór czynnika X
+niedobór czynnika XI
+niedobór czynnika XIII
+złożony niedobór czynnika V i czynnika VIII
+
+Wydruk zamówienia indywidualnego wypełnionego w internetowym systemie zleceń na koncentraty czynników krzepnięcia i desmopresynę może zawierać wyłącznie pola zaznaczone przez lekarza określające rodzaj skazy krwotocznej i rodzaj produktu leczniczego wybranego przez lekarza wraz ze wskazaniem do jego podania.
+W przypadku braku numeru PESEL należy podać rodzaj i numer dokumentu stwierdzającego tożsamość.
+
+W przypadku braku numeru PESEL należy podać rodzaj i numer dokumentu stwierdzającego tożsamość.
+
+Dziennik Ustaw
+
+Poz. 1592
+
+złożony wrodzony niedobór czynnika II, czynnika VII, czynnika IX i czynnika X
+obecność inhibitora fibrynogenu, czynnika II, V, VII, X, XI lub XIII (allo- lub
+autoprzeciwciał)
+trombastenia Glanzmanna
+zespół Bernarda-Souliera
+inne wrodzone trombocytopatie
+nosicielka hemofilii A i B z graniczną aktywnością czynnika VIII lub IX oraz
+dodatnim wywiadem krwotocznym
+graniczna aktywność czynnika von Willebranda oraz dodatni wywiad krwotoczny
+inne*
+* podać jakie: …………………………………………………………
+Obecność inhibitora:
+niskie maksymalne miano
+
+wysokie maksymalne miano
+
+(do 5 jednostek Bethesda włącznie)
+
+(powyżej 5 jednostek Bethesda)
+
+w trakcie diagnostyki
+Zalecana ilość czynnika krzepnięcia / desmopresyny: ……………….
+(określona na podstawie masy ciała pacjenta, która wynosi ….…… kg)
+koncentrat czynnika VIII
+koncentrat rekombinowanego czynnika VIII
+koncentrat czynnika IX
+koncentrat rekombinowanego czynnika IX
+koncentrat czynnika VIII zawierający czynnik von Willebranda
+koncentrat aktywowanych czynników zespołu aPCC
+koncentrat czynników zespołu protrombiny PCC
+koncentrat czynnika VII
+
+Dziennik Ustaw
+
+Poz. 1592
+
+desmopresyna dożylna
+desmopresyna donosowa
+koncentrat rekombinowanego czynnika VIIa
+koncentrat fibrynogenu
+koncentrat czynnika XIII
+koncentrat wieprzowego rekombinowanego czynnika VIII (rpFVIII)
+Wskazania do wydania koncentratów czynników krzepnięcia oraz desmopresyny
+1. Koncentrat czynnika VIII
+leczenie domowe – krwawienia
+leczenie domowe – profilaktyka
+leczenie domowe – program ITI
+leczenie ambulatoryjne
+leczenie szpitalne
+2. Koncentrat rekombinowanego czynnika VIII3)
+leczenie domowe – krwawienia
+leczenie domowe – profilaktyka
+leczenie domowe – program ITI
+leczenie ambulatoryjne
+leczenie szpitalne
+3. Koncentrat czynnika IX
+leczenie domowe – krwawienia
+leczenie domowe – profilaktyka
+leczenie domowe – program ITI
+leczenie ambulatoryjne
+leczenie szpitalne
+
+Do leczenia krwawień u pacjentów z hemofilią A, którzy nie otrzymywali wcześniej koncentratu
+osoczopochodnego czynnika VIII, w przypadku osób dorosłych są wymagane weryfikacja przez lekarza z
+ośrodka leczenia hemofilii i pokrewnych skaz krwotocznych oraz wydanie opinii i ostateczna kwalifikacja
+przez Radę Programu, o której mowa w programie polityki zdrowotnej dotyczącym leczenia hemofilii i
+skaz krwotocznych
+przyjętym
+przez nie
+ministra
+właściwego
+do spraw
+zdrowia
+na podstawie art.
+48 VIII,
+Dopokrewnych
+leczenia krwawień
+u pacjentów z hemofilią
+A, którzy
+otrzymywali
+wcześniej
+koncentratu
+osoczopochodnego
+czynnika
+ust. 1 ustawy
+z dnia 27są sierpnia
+r. o świadczeniach
+finansowanych
+środków
+w przypadku
+osób dorosłych
+wymagane2004
+weryfikacja
+przez lekarza z opieki
+ośrodkazdrowotnej
+leczenia hemofilii
+i pokrewnychzeskaz
+krwotocznych
+oraz
+wydanie opinii
+Radęzm.).
+Programu, o której mowa w programie polityki zdrowotnej dotyczącym
+publicznych
+(Dz.i ostateczna
+U. z 2021 kwalifikacja
+r. poz. 1285,przez
+z późn.
+
+leczenia hemofilii i pokrewnych skaz krwotocznych przyjętym przez ministra właściwego do spraw zdrowia na podstawie art. 48 ust. 1
+ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (Dz. U. z 2021 r.
+poz. 1285, z późn. zm.).
+
+Dziennik Ustaw
+
+Poz. 1592
+
+4. Koncentrat rekombinowanego czynnika IX4)
+leczenie domowe – krwawienia
+leczenie domowe – profilaktyka
+leczenie domowe – program ITI
+leczenie ambulatoryjne
+leczenie szpitalne
+5. Koncentrat czynnika VIII zawierający czynnik von Willebranda, zarejestrowany ze
+wskazaniem do leczenia choroby von Willebranda
+leczenie domowe – krwawienia
+leczenie domowe – profilaktyka
+leczenie domowe – program ITI
+leczenie ambulatoryjne
+leczenie szpitalne
+6. Koncentrat czynników zespołu protrombiny (PCC)
+leczenie domowe – krwawienia
+leczenie domowe – profilaktyka
+leczenie ambulatoryjne
+leczenie szpitalne
+7. Koncentrat aktywowanych czynników zespołu protrombiny (aPCC)
+leczenie domowe – krwawienia
+leczenie domowe – profilaktyka
+leczenie ambulatoryjne
+leczenie szpitalne
+
+Do leczenia krwawień u pacjentów z hemofilią B, którzy nie otrzymywali wcześniej koncentratu
+osoczopochodnego czynnika IX, w przypadku osób dorosłych są wymagane weryfikacja przez lekarza z
+ośrodka leczenia hemofilii i pokrewnych skaz krwotocznych oraz wydanie opinii i ostateczna kwalifikacja
+przez Radę Programu, o której mowa w programie polityki zdrowotnej dotyczącym leczenia hemofilii i
+pokrewnych skaz krwotocznych przyjętym przez ministra właściwego do spraw zdrowia na podstawie art. 48
+1 ustawy
+z dnia
+27 sierpnia
+2004 r.B,októrzy
+świadczeniach
+opieki
+zdrowotnej
+finansowanych
+ze środków
+Doust.
+leczenia
+krwawień
+u pacjentów
+z hemofilią
+nie otrzymywali
+wcześniej
+koncentratu
+osoczopochodnego
+czynnika IX,
+w publicznych.
+przypadku osób dorosłych są wymagane weryfikacja przez lekarza z ośrodka leczenia hemofilii i pokrewnych skaz krwotocznych
+
+oraz wydanie opinii i ostateczna kwalifikacja przez Radę Programu, o której mowa w programie polityki zdrowotnej dotyczącym
+leczenia hemofilii i pokrewnych skaz krwotocznych przyjętym przez ministra właściwego do spraw zdrowia na podstawie art. 48
+ust. 1 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych.
+
+Dziennik Ustaw
+
+8. Koncentrat rekombinowanego czynnika VIIa
+leczenie domowe – krwawienia
+leczenie domowe – profilaktyka
+leczenie ambulatoryjne
+leczenie szpitalne
+9. Koncentrat czynnika VII
+leczenie domowe – krwawienia
+leczenie domowe – profilaktyka
+leczenie ambulatoryjne
+leczenie szpitalne
+10. Koncentrat fibrynogenu
+leczenie domowe – krwawienia
+leczenie domowe – profilaktyka
+leczenie ambulatoryjne
+leczenie szpitalne
+11. Koncentrat czynnika XIII
+leczenie domowe – krwawienia
+leczenie domowe – profilaktyka
+leczenie ambulatoryjne
+leczenie szpitalne
+12. Desmopresyna dożylna
+leczenie domowe – krwawienia
+leczenie domowe – profilaktyka
+leczenie ambulatoryjne
+leczenie szpitalne
+13. Desmopresyna donosowa
+leczenie domowe – krwawienia
+leczenie domowe – profilaktyka
+leczenie ambulatoryjne
+leczenie szpitalne
+
+Poz. 1592
+
+Dziennik Ustaw
+
+Poz. 1592
+
+14. Wieprzowy rekombinowany czynnik VIII (rpFVIII)
+leczenie domowe – krwawienia
+leczenie domowe – profilaktyka
+leczenie ambulatoryjne
+leczenie szpitalne
+
+........................................................
+data
+
+…………………………………………
+oznaczenie5) i podpis lekarza
+
+Oznaczenie zawiera: imię, nazwisko, tytuł zawodowy, numer prawa wykonywania zawodu oraz specjalizację, jeżeli dotyczy.

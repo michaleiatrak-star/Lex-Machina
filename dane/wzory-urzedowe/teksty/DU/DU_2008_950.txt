@@ -1,0 +1,103 @@
+ŹRÓDŁO: Dz.U. 2008 poz. 950 (ELI DU/2008/950) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2008/950/text.pdf
+SHA-256 PDF: a76e98bfb2260cca1687ecf5b0554d83cddb60a583751f45e13d47d5b8c9e296
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2008/950; wzory_urzedowe.py sprawdz --online)
+
+Dziennik Ustaw Nr 152
+
+— 8222 —
+
+Poz. 950
+
+ROZPORZÑDZENIE MINISTRA FINANSÓW1)
+z dnia 20 sierpnia 2008 r.
+w sprawie okreÊlenia wzoru wniosku o umorzenie zaleg∏oÊci podatkowej oraz o zwrot
+podatku dochodowego od osób fizycznych i oÊwiadczenia potwierdzajàcego uzyskanie
+przychodów z pracy oraz zap∏at´ podatku za granicà
+Na podstawie art. 3 ust. 5 i art. 4 ust. 3 ustawy
+z dnia 25 lipca 2008 r. o szczególnych rozwiàzaniach
+dla podatników uzyskujàcych niektóre przychody poza terytorium Rzeczypospolitej Polskiej (Dz. U. Nr 143,
+poz. 894) zarzàdza si´, co nast´puje:
+§ 1. OkreÊla si´ wzór:
+1) wniosku o umorzenie zaleg∏oÊci podatkowej oraz
+o zwrot podatku dochodowego od osób fizycz———————
+1) Minister Finansów kieruje dzia∏em administracji rzàdowej
+
+— finanse publiczne, na podstawie § 1 ust. 2 pkt 2 rozporzàdzenia Prezesa Rady Ministrów z dnia 16 listopada
+2007 r. w sprawie szczegó∏owego zakresu dzia∏ania Ministra Finansów (Dz. U. Nr 216, poz. 1592).
+
+nych za rok podatkowy wraz z objaÊnieniami co
+do sposobu wype∏nienia, terminu i miejsca sk∏adania — stanowiàcy za∏àcznik nr 1 do rozporzàdzenia;
+2) oÊwiadczenia potwierdzajàcego uzyskanie przychodów z pracy oraz zap∏at´ podatku za granicà
+wraz z objaÊnieniami co do sposobu wype∏nienia
+i z∏o˝enia — stanowiàcy za∏àcznik nr 2 do rozporzàdzenia.
+§ 2. Rozporzàdzenie wchodzi w ˝ycie z dniem
+og∏oszenia.
+Minister Finansów: J. Vincent-Rostowski
+
+Dziennik Ustaw Nr 152
+
+— 8223 —
+
+Poz. 950
+Za∏àczniki do rozporzàdzenia Ministra Finansów
+z dnia 20 sierpnia 2008 r. (poz. 950)
+
+Za∏àcznik nr 1
+
+Dziennik Ustaw Nr 152
+
+— 8224 —
+
+Poz. 950
+
+Dziennik Ustaw Nr 152
+
+— 8225 —
+
+Poz. 950
+
+Dziennik Ustaw Nr 152
+
+— 8226 —
+
+Poz. 950
+
+Dziennik Ustaw Nr 152
+
+— 8227 —
+
+Poz. 950
+Za∏àcznik nr 2
+
+— 8228 —
+
+Egzemplarze bie˝àce oraz archiwalne mo˝na nabywaç:
+— w Wydziale Wydawnictw i Poligrafii Centrum Obs∏ugi Kancelarii Prezesa Rady Ministrów, ul. Powsiƒska 69/71,
+02-903 Warszawa, tel. 0-22 694-67-52 — na podstawie nades∏anego zamówienia (wy∏àcznie sprzeda˝ wysy∏kowa);
+— w punktach sprzeda˝y Dziennika Ustaw i Monitora Polskiego w Warszawie (sprzeda˝ wy∏àcznie za gotówk´):
+— ul. Powsiƒska 73, tel. 0-22 694-62-96
+— al. Szucha 2/4, tel. 0-22 629-61-73
+Reklamacje z powodu niedor´czenia poszczególnych numerów zg∏aszaç nale˝y na piÊmie do Wydzia∏u Wydawnictw i Poligrafii
+Centrum Obs∏ugi Kancelarii Prezesa Rady Ministrów, ul. Powsiƒska 69/71, 02-903 Warszawa,
+do 15 dni po otrzymaniu nast´pnego numeru
+O wszelkich zmianach nazwy lub adresu prenumeratora prosimy niezw∏ocznie informowaç na piÊmie Wydzia∏ Wydawnictw i Poligrafii
+Centrum Obs∏ugi Kancelarii Prezesa Rady Ministrów
+Dziennik Ustaw i Monitor Polski dost´pne sà w wersji informacyjnej w Internecie pod adresem www.cokprm.gov.pl i www.rcl.gov.pl
+
+Wydawca: Kancelaria Prezesa Rady Ministrów
+Redakcja: Rzàdowe Centrum Legislacji — Departament Dziennika Ustaw i Monitora Polskiego
+Al. Ujazdowskie 1/3, 00-583 Warszawa, tel. 0-22 622-66-56
+Sk∏ad, druk i kolporta˝: Wydzia∏ Wydawnictw i Poligrafii Centrum Obs∏ugi Kancelarii Prezesa Rady Ministrów
+ul. Powsiƒska 69/71, 02-903 Warszawa, tel. 0-22 694-67-52; faks 0-22 694-62-06
+Bezp∏atna infolinia: 0-800-287-581 (czynna w godz. 730–1530)
+www.cokprm.gov.pl
+e-mail: dziust@cokprm.gov.pl, wydawnictwa@cokprm.gov.pl
+T∏oczono z polecenia Prezesa Rady Ministrów w Wydziale Wydawnictw i Poligrafii Centrum Obs∏ugi Kancelarii Prezesa Rady Ministrów,
+ul. Powsiƒska 69/71, 02-903 Warszawa
+Zam. 1540/W/C/2008
+
+ISSN 0867-3411
+
+Cena 1,00 z∏ (w tym 7 % VAT)

@@ -1,0 +1,562 @@
+ŹRÓDŁO: Dz.U. 2016 poz. 962 (ELI DU/2016/962) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2016/962/text.pdf
+SHA-256 PDF: 6a6d25254d336901b24b539c6d4cc67d44a08a44eb8f2d6ea8235870fd210c17
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2016/962; wzory_urzedowe.py sprawdz --online)
+
+Marek Głuch
+
+DZIENNIK USTAW
+
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 1 lipca 2016 r.
+Poz. 962
+
+ROZPORZĄDZENIE
+MINISTRA ŚRODOWISKA 1)
+
+z dnia 20 czerwca 2016 r.
+
+w sprawie wzoru wniosku o wydanie zezwolenia na prowadzenie zakładu inżynierii genetycznej, w którym ma być
+prowadzone zamknięte użycie GMO, oraz wzoru wniosku o wydanie zgody na zamknięte użycie GMO
+Na podstawie art. 22 ustawy z dnia 22 czerwca 2001 r. o mikroorganizmach i organizmach genetycznie zmodyfikowanych (Dz. U. z 2015 r. poz. 806) zarządza się, co następuje:
+§ 1. Wzór wniosku o wydanie zezwolenia na prowadzenie zakładu inżynierii genetycznej, w którym ma być prowadzone zamknięte użycie GMO, jest określony w załączniku nr 1 do rozporządzenia.
+
+§ 2. Wzór wniosku o wydanie zgody na zamknięte użycie GMO jest określony w załączniku nr 2 do rozporządzenia.
+
+§ 3. Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia.2)
+
+Minister Środowiska: J. Szyszko
+
+Minister Środowiska kieruje działem administracji rządowej – środowisko, na podstawie § 1 ust. 2 pkt 2 rozporządzenia Prezesa
+Rady Ministrów z dnia 17 listopada 2015 r. w sprawie szczegółowego zakresu działania Ministra Środowiska (Dz. U. poz. 1904
+i 2095).
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Środowiska z dnia 6 czerwca 2002 r. w sprawie określenia
+wzorów wniosków dotyczących zgód i zezwoleń na działania w zakresie organizmów genetycznie zmodyfikowanych (Dz. U.
+poz. 797), które utraciło moc z dniem 30 marca 2015 r. w związku z wejściem w życie ustawy z dnia 15 stycznia 2015 r. o zmianie
+ustawy o organizmach genetycznie zmodyfikowanych oraz niektórych innych ustaw (Dz. U. poz. 277).
+
+Dziennik Ustaw
+
+Załączniki do rozporządzenia
+Poz. 962
+Ministra Środowiska z dnia
+20 czerwca 2016 r.
+Załączniki do rozporządzenia Ministra Środowiska
+z dnia 20 czerwca 2016 r. (poz.(poz.
+962) ...)
+
+WZÓR
+
+WZÓR
+
+Załącznik
+Załącznik
+nr 1 nr 1
+
+WNIOSEK O WYDANIE ZEZWOLENIA NA PROWADZENIE ZAKŁADU INŻYNIERII
+GENETYCZNEJ, W KTÓRYM MA BYĆ PROWADZONE ZAMKNIĘTE UŻYCIE GMO
+
+Nr wniosku w rejestrze
+(wypełnia urząd)
+
+1. Informacje o wnioskodawcy i osobie, która będzie kierować zakładem inżynierii
+genetycznej
+1.1 Imię i nazwisko oraz adres i miejsce zamieszkania albo
+
+nazwa oraz adres i siedziba wnioskodawcy, a w przypadku
+gdy wnioskodawcą jest osoba fizyczna prowadząca
+działalność gospodarczą, zamiast adresu i miejsca
+
+zamieszkania tej osoby – adres i miejsce wykonywania
+
+działalności, jeżeli są inne niż adres i miejsce
+zamieszkania tej osoby
+
+1.2 Adres zakładu inżynierii genetycznej
+
+1.3 Imię i nazwisko osoby, która będzie kierować zakładem
+inżynierii genetycznej
+
+1.4 Kwalifikacje zawodowe osoby, która będzie kierować
+zakładem inżynierii genetycznej
+
+2. Informacje o osobie odpowiedzialnej za bezpieczeństwo zamkniętego użycia GMO
+w zakładzie inżynierii genetycznej
+Imię i nazwisko
+
+Kwalifikacje zawodowe
+
+Dziennik Ustaw
+
+Poz. 962
+
+Położenie pracowni i pomieszczeń socjalnych (lokalizacja
+i budynki)
+Typ zakładu inżynierii genetycznej *)
+
+1. Laboratorium □
+
+2. Szklarnia □
+
+3. Zwierzętarnia □
+
+Urządzenia do prac w ramach zakładu inżynierii genetycznej
+Piętro
+
+Wielkość (m2)
+
+Przeznaczenie 1)
+
+Opis urządzeń
+
+Nr pomieszczenia
+
+3. Opis pomieszczeń zakładu inżynierii genetycznej oraz urządzeń, które będą
+wykorzystywane podczas zamkniętego użycia GMO:
+
+Możliwe dane: (P) pracownia, (OP) obręb produkcyjny, (C) cieplarnia, (Z) zwierzętarnia, (KK)
+komora klimatyzacyjna, (PI) pracownia izotopowa, (MGO) magazyn ogólny, (MG/GMO) magazyn dla
+GMO, (I) inkubatornia, (F) fermentownia, (PW) pomieszczenie z wirówkami/na sprzęt, (SW) sala
+wykładowa/do ćwiczeń, (PS) pomieszczenie na sterylizatory, (In) inne.
+
+4. Informacje o czynnościach planowanych podczas zamkniętego użycia GMO
+
+5. Określenie kategorii zagrożenia planowanego zamkniętego użycia GMO *)
+
+II □
+
+6. Informacje o wprowadzonych środkach bezpieczeństwa, które będą stosowane podczas
+zamkniętego użycia GMO
+6.1 Wyposażenie
+
+6.2 System pracy
+
+6.3 Środki bezpieczeństwa wymagane podczas
+wykonywania czynności w szklarniach
+i fitotronach
+
+6.4 Środki bezpieczeństwa wymagane podczas
+
+wykonywania czynności w pomieszczeniach dla
+zwierząt
+
+Dziennik Ustaw
+
+Poz. 962
+
+wykonywania czynności innych niż
+laboratoryjne
+6.6 Indywidualne środki ochrony (odzież,
+indywidualny sprzęt ochronny, szczepienia,
+inne)
+
+6.5 Środki bezpieczeństwa wymagane podczas
+
+7. Informacje o rodzaju i postaci odpadów powstających podczas zamkniętego użycia
+GMO oraz o sposobie postępowania z tymi odpadami, w tym miejscu ich przeznaczenia
+7.1 Stosowane procedury i ocena ich skuteczności
+
+materiałów stałych
+
+7.2 Rodzaj odpadów
+7.3 Sposoby inaktywacji próbek i zużytych
+7.4 Dezaktywacja wody odpływowej,
+
+w szczególności spod pryszniców, w zlewach,
+w szklarniach i zwierzętarniach
+
+7.5 Miejsce przeznaczenia odpadów
+
+………………………………………..
+(podpis wnioskodawcy)
+
+………………………….
+(miejscowość, data)
+
+_________________
+Właściwe zaznaczyć.
+
+Załącznik nr 2
+
+Dziennik Ustaw
+
+Poz. 962
+
+WZÓR
+WZÓR
+
+Załącznik nr 2
+
+WNIOSEK O WYDANIE ZGODY NA ZAMKNIĘTE UŻYCIE GMO
+
+Nr wniosku w rejestrze
+(wypełnia urząd)
+
+1. Informacje o wnioskodawcy ubiegającym się o wydanie zgody na zamknięte użycie GMO
+1.1 Imię i nazwisko oraz adres i miejsce zamieszkania albo
+
+nazwa oraz adres i siedziba wnioskodawcy, a w przypadku
+gdy wnioskodawcą jest osoba fizyczna prowadząca
+
+działalność gospodarczą, zamiast adresu i miejsca
+
+zamieszkania tej osoby – adres i miejsce wykonywania
+jeżeli
+
+inne
+
+adres
+
+miejsce
+
+działalności,
+
+zamieszkania tej osoby
+
+1.2 Imiona i nazwiska osób, które będą kierować zamkniętym
+użyciem GMO
+
+1.3 Kwalifikacje zawodowe osób, które będą kierować
+zamkniętym użyciem GMO
+
+2. Informacje o osobie odpowiedzialnej za bezpieczeństwo zamkniętego użycia GMO
+2.1 Imię i nazwisko osoby odpowiedzialnej za bezpieczeństwo
+
+zamkniętego użycia GMO
+
+2.2 Kwalifikacje
+
+zawodowe
+
+osoby
+
+odpowiedzialnej
+
+bezpieczeństwo zamkniętego użycia GMO
+
+Dziennik Ustaw
+
+Poz. 962
+
+3. Opis prac z wykorzystaniem GMO
+Cel prac z wykorzystaniem GMO i krótkie streszczenie (maksymalnie 15 zdań)
+
+3.1.1 cel prac
+3.1.2 streszczenie
+4. Charakterystyka typu GMO
+
+A. CHARAKTERYSTYKA WYKORZYSTYWANEGO BIORCY
+Nazwa taksonomiczna (łacińska i polska – jeżeli istnieje)
+
+Inne nazwy (w szczególności nazwa: potoczna, linii,
+hodowlana)
+
+Cechy fenotypowe i genetyczne
+
+Patogenność
+
+4.4.1
+
+patogenność, infekcyjność, toksyczność, alergenność,
+
+wpływ na organizmy nieobjęte celowym oddziaływaniem
+
+wykonywane lub możliwe testy oznaczania stopnia
+
+4.4.2
+
+patogenności
+
+Oporność na antybiotyki i możliwość wykorzystania tych
+
+antybiotyków w leczeniu ludzi i zwierząt oraz
+w profilaktyce
+
+Opis naturalnego środowiska organizmu
+
+Informacja o sposobie rozmnażania
+
+Informacje dotyczące zdolności do samodzielnego
+
+utrzymania się w środowisku
+
+Możliwość przenoszenia materiału genetycznego,
+w szczególności krzyżowanie, rozsiewanie
+
+Opis wcześniejszych modyfikacji genetycznych
+
+4.11
+
+Klasyfikacja zagrożenia stosownie do istniejących norm dotyczących ochrony zdrowia ludzi
+
+4.10
+
+lub ochrony środowiska
+
+Dziennik Ustaw
+
+Poz. 962
+
+skalę lub skalę laboratoryjną
+4.11.2 kategoria zagrożenia
+
+4.11.1 organizm stosowany w produkcji przemysłowej na dużą
+
+B. CHARAKTERYSTYKA WYKORZYSTYWANEGO DAWCY
+Nazwa taksonomiczna (łacińska i polska – jeżeli istnieje)
+
+4.13
+
+Nazwa potoczna
+
+4.14
+
+Inne nazwy (w szczególności nazwa: zwyczajowa, szczepu,
+linii, hodowlana)
+
+4.15
+
+Patogenność
+
+4.12
+
+4.15.1 patogenność, infekcyjność, toksyczność, alergenność,
+
+wektory patogenów, inne wektory, wpływ na organizmy
+nieobjęte celowym oddziaływaniem GMO, możliwość
+aktywacji wirusów utajonych (prowirusów)
+
+4.15.2 wykonywane lub możliwe testy oznaczania stopnia
+patogenności
+
+Oporność na antybiotyki i możliwość wykorzystania tych
+
+4.16
+
+antybiotyków w leczeniu ludzi i zwierząt oraz
+w profilaktyce
+
+4.17
+
+Opis naturalnego środowiska organizmu
+
+4.18
+
+Informacja o sposobie rozmnażania i ewentualnym cyklu
+
+infekcyjnym
+
+4.19
+
+Informacje dotyczące zdolności do samodzielnego
+
+utrzymania się w środowisku
+
+4.20
+
+Możliwość przenoszenia materiału genetycznego,
+
+w szczególności koniugacja, krzyżowanie, rozsiewanie
+
+4.21
+
+Pochodzenie subkomórkowe rekombinowanego DNA
+
+i sposób jego otrzymania
+
+4.22
+Włączane sekwencje nukleotydowe (insert)
+4.22.1 sekwencje kodujące, markery fenotypowe, rodzaj
+i właściwości produktów
+
+Dziennik Ustaw
+
+Poz. 962
+
+4.22.2 sekwencje niekodujące i sekwencyjne sygnały regulacyjne,
+ekspresję i mobilizację
+
+ich rodzaj, funkcje i specyficzność, szczególnie wpływ na
+4.22.3 informacja na temat, do jakiego stopnia insert jest
+ograniczony do żądanej funkcji
+4.23
+
+Kategoria zagrożenia
+
+C. CHARAKTERYSTYKA STOSOWANEGO WEKTORA
+Nazwa i szczegółowy opis
+
+4.24
+
+4.24.1 odnośnik do pozycji bibliograficznej zawierającej opis
+konstrukcji wektora (jeżeli jest dostępny)
+
+4.24.2 jeżeli użyty wektor nie jest opisany lub jest zmodyfikowany
+w stosunku do konstruktu wyjściowego, opis szczegółowy
+tego wektora, w tym wszystkich modyfikacji i ich
+przewidywanych skutków
+
+Fenotyp, w tym oporność na antybiotyki
+
+4.26
+
+Częstość mobilizacji wbudowanego wektora lub zdolność
+
+4.25
+
+jego przenoszenia i metody ich badania
+
+4.27
+
+Informacje o tym, w jakim stopniu wektor jest ograniczony
+do DNA wymaganego do spełnienia planowanych funkcji
+i jaka część wektora pozostaje w GMO
+
+D. ŹRÓDŁO I FUNKCJE KWASU NUKLEINOWEGO UŻYWANEGO
+DO MODYFIKACJI GENETYCZNEJ
+
+4.28
+
+Opis zmienionych cech genetycznych i fenotypowych GMO
+
+4.29
+
+Struktura i liczba kopii każdego wektora lub dodanego
+
+kwasu nukleinowego w GMO
+
+4.30
+
+Stabilność genetyczna i fenotypowa
+
+Dziennik Ustaw
+
+Poz. 962
+
+Charakterystyka i poziom ekspresji nowego materiału
+genetycznego, metody i czułość pomiaru
+
+4.31
+
+4.32
+
+Funkcje nowego białka
+
+4.33
+
+Techniki identyfikacji i detekcji wprowadzonej sekwencji,
+wektorów i białka będącego produktem wprowadzonego
+genu, ich czułość, swoistość i wiarygodność
+
+4.34
+
+Zmiany zdolności rozmnażania, rozsiewania i przetrwania
+GMO w porównaniu do organizmu biorcy
+
+Przewaga selekcyjna w przypadku niekontrolowanego
+uwolnienia do środowiska
+
+4.35
+
+E. CECHY IDENTYFIKUJĄCE GMO
+4.36
+
+Nazwa taksonomiczna GMO (łacińska i polska – jeżeli
+istnieje)
+
+Informacje związane z modyfikacjami genetycznymi
+
+4.37.1
+
+metody używane do modyfikacji genetycznej
+
+4.37
+
+(konstrukcja i wprowadzenie insertu lub insertów do
+biorcy lub usunięcie sekwencji)
+
+4.37.2
+
+lokalizacja wewnątrzkomórkowa zmienionej
+
+(wstawionej lub usuniętej) części kwasu nukleinowego,
+ze szczególnym odniesieniem do jakiejkolwiek znanej
+szkodliwej sekwencji
+
+4.37.3
+4.38
+
+4.38.1
+
+wielkość usuniętego fragmentu i jego funkcje
+
+Typ działania
+
+badania naukowe (podstawowe, stosowane,
+przemysłowe) lub prace rozwojowe
+produkcja
+
+4.38.2
+
+Dziennik Ustaw
+
+– 10 –
+
+Poz. 962
+
+F. DANE O LICZBIE GMO WYKORZYSTYWANYCH PODCZAS ZAMKNIĘTEGO
+UŻYCIA GMO
+4.39
+
+Wcześniejsze zamknięte użycie GMO
+
+4.39.1 przewidywany czas trwania i skala działania
+4.39.2 maksymalna liczba lub masa roślin lub zwierząt
+
+wykorzystywanych podczas zamkniętego użycia GMO
+
+4.39.3 negatywne skutki dla zdrowia człowieka lub dla środowiska
+4.40
+
+Aspekty zdrowotne
+
+4.40.1 właściwości toksyczne lub alergiczne GMO
+
+4.40.2 porównanie GMO z biorcą lub organizmem rodzicielskim
+(jeżeli występuje), w odniesieniu do patogenności
+
+4.40.3 wywołane dolegliwości i mechanizm patogenności
+4.40.4 zakaźność
+
+4.40.5 oporność na antybiotyki (antybiogram)
+
+4.40.6 możliwość leczenia
+
+5. Opis środków bezpieczeństwa, które będą stosowane podczas zamkniętego użycia GMO
+
+6. Informacje o rodzaju i postaci odpadów powstających podczas zamkniętego użycia
+GMO oraz o sposobie postępowania z tymi odpadami, w tym miejscu ich przeznaczenia
+
+7. Opis pomieszczeń zakładu inżynierii genetycznej, w tym urządzeń, które będą
+wykorzystywane podczas zamkniętego użycia GMO
+Pomieszczenia (wraz z numerami)
+Urządzenia
+
+Dziennik Ustaw
+
+– 11 –
+
+Poz. 962
+
+8. Data wydania zezwolenia na prowadzenie zakładu inżynierii genetycznej, w którym ma
+być prowadzone zamknięte użycie GMO
+
+………………………………………..
+(podpis wnioskodawcy)
+
+………………………………
+(miejscowość, data)
+
+Załącznik do wniosku:
+Ocena zagrożenia.

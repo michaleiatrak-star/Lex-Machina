@@ -1,0 +1,418 @@
+ŹRÓDŁO: Dz.U. 2020 poz. 896 (ELI DU/2020/896) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2020/896/text.pdf
+SHA-256 PDF: cfa21218f41a5efb2d619584b4cf9d3bf048cdd2132e595c1ba77965d76e2db8
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2020/896; wzory_urzedowe.py sprawdz --online)
+
+Marek Głuch
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 20 maja 2020 r.
+Poz. 896
+ROZPORZĄDZENIE
+MINISTRA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI 1)
+z dnia 13 maja 2020 r.
+w sprawie wzoru zgody przewozowej i uprzedniej zgody przewozowej
+Na podstawie art. 82 ustawy z dnia 13 czerwca 2019 r. o wykonywaniu działalności gospodarczej w zakresie wytwarzania i obrotu materiałami wybuchowymi, bronią, amunicją oraz wyrobami i technologią o przeznaczeniu wojskowym lub
+policyjnym (Dz. U. poz. 1214 i 1495 oraz z 2020 r. poz. 148) zarządza się, co następuje:
+§ 1. Określa się:
+
+wzór zgody przewozowej, który jest określony w załączniku nr 1 do rozporządzenia;
+
+wzór uprzedniej zgody przewozowej, który jest określony w załączniku nr 2 do rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.2)
+Minister Spraw Wewnętrznych i Administracji: wz. M. Wąsik
+
+Minister Spraw Wewnętrznych i Administracji kieruje działem administracji rządowej – sprawy wewnętrzne, na podstawie § 1 ust. 2
+pkt 2 rozporządzenia Prezesa Rady Ministrów z dnia 18 listopada 2019 r. w sprawie szczegółowego zakresu działania Ministra
+Spraw Wewnętrznych i Administracji (Dz. U. poz. 2264).
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Spraw Wewnętrznych i Administracji z dnia 24 kwietnia
+2007 r. w sprawie wzoru zgody przewozowej (Dz. U. poz. 585) oraz rozporządzeniem Ministra Spraw Wewnętrznych i Administracji z dnia 24 kwietnia 2007 r. w sprawie wzoru uprzedniej zgody przewozowej (Dz. U. poz. 586), które na podstawie art. 170
+pkt 8 ustawy z dnia 13 czerwca 2019 r. o wykonywaniu działalności gospodarczej w zakresie wytwarzania i obrotu materiałami
+wybuchowymi, bronią, amunicją oraz wyrobami i technologią o przeznaczeniu wojskowym lub policyjnym (Dz. U. poz. 1214 i 1495
+oraz z 2020 r. poz. 148) tracą moc z dniem wejścia w życie niniejszego rozporządzenia.
+
+Dziennik Ustaw
+
+Poz. 896
+Załączniki do rozporządzenia
+do rozporządzenia
+Ministra Spraw Wewnętrznych
+Ministra Załączniki
+Spraw Wewnętrznych
+i Administracji
+i Administracji z dnia 13 maja 2020 r. (poz. 896)
+z dnia 13 maja 2020 r. (poz. …)
+
+Załącznik
+nr 1 nr 1
+Załącznik
+WzórZgODy
+zgody przewozowej
+WZóR
+PRZeWOZOWej
+ZGODA PRZEWOZOWA NA KAŻDORAZOWE PRZEMIESZCZANIE STRZELECKIEJ
+BRONI PALNEJ, ISTOTNYCH CZĘŚCI I AMUNICJI DO STRZELECKIEJ BRONI PALNEJ
+(CONSENT TO TRANSFER SMALL FIREARMS, ESSENTIAL COMPONENTS
+AND AMMUNITION FOR SMALL FIREARMS)
+art. 11 i art. 10 ust. 1 dyrektywy 91/477/EWG oraz art. 12 dyrektywy 2014/28/UE
+(Article 11 and Article 10(1) of Directive 91/477/EEC and Article 12 of Directive 2014/28/EU)
+1. Państwo początkowe transakcji
+(Initial country of transaction)
+
+3. Zbywca – przedsiębiorca
+(Seller) (entrepreneur)
+
+□osoba fizyczna □osoba prawna
+(natural person) (legal person)
+
+2. Państwo docelowe transakcji
+(Target country of transaction)
+
+4. Nabywca – przedsiębiorca
+(Purchaser) (entrepreneur)
+
+□osoba fizyczna □osoba prawna
+(natural person) (legal person)
+
+Nazwisko (Surname):
+
+Nazwisko (Surname):
+
+Imię/imiona (First name(s)):
+
+Imię/imiona (First name(s)):
+
+Firma/nazwa przedsiębiorcy (Company name):
+
+Firma/nazwa przedsiębiorcy (Company name):
+
+Siedziba (Registered office):
+
+Siedziba (Registered office):
+
+Adres/adres miejsca stałego pobytu
+
+Adres/adres miejsca stałego pobytu
+
+(Address/address of permanent residence):
+
+(Address/address of permanent residence):
+
+Numer telefonu (Telephone number):
+
+Numer telefonu (Telephone number):
+
+Numer telefaksu (Fax number):
+
+Numer telefaksu (Fax number):
+
+5. Adres, na który strzelecka broń palna / istotne części / amunicja ma być dostarczona
+(The address to which the small firearm / essential component / ammunition is to be delivered):
+
+6. Osoba uprawniona do przekazania broni
+(A person authorised to hand over the weapon):
+
+7. Osoba uprawniona do przyjęcia broni
+(A person authorised to receive the weapon):
+
+8. Dane techniczne pozwalające na jednoznaczną identyfikację strzeleckiej broni palnej, istotnych części albo amunicji
+(Data making it possible to identify the small firearms, essential components, ammunition for small firearms)
+Załącznik:
+(Annex)
+
+□TAK
+
+(YES)
+
+□NIE
+
+(NO)
+
+Dziennik Ustaw
+(No.)
+
+Kategoria/
+podkategoria
+(Category/
+subcategory)
+
+(Type)
+
+Marka/model
+(Make/model)
+
+Kaliber
+(Calibre)
+
+Nr seryjny
+(Serial No.)
+
+Poz. 896
+
+CIP cecha
+(CIP proof)
+TAK (YES)
+NIE (NO)
+
+Liczba/ilość
+(quantity)
+
+9. Uprzednia zgoda państwa docelowego transakcji (Prior consent of the target country of transaction)
+
+□Nie jest wymagana dla strzeleckiej broni palnej nr
+
+□Uzyskana (kopia w załączeniu) dla strzeleckiej broni palnej nr
+
+10. Szczegóły wysyłki (Details of consignment)
+
+11. Poświadczenie przez państwo początkowe transakcji
+spełnienia koniecznych wymagań
+(Certification of the initial country of transaction attesting the
+fulfillment of necessary requirements)
+
+(Not required for small firearm(s) No(s)):
+Wskazanie podstawy
+(References to the basis):
+
+(Obtained (copy attached) for small firearm(s) No(s)):
+Ważna do
+(Valid until):
+
+Środek transportu (Means of transport):
+Przewoźnik (Carrier):
+
+Data (Date):
+
+Data wysyłki (Date of departure):
+
+Podpis (Signature):
+
+Przewidywana data dostarczenia (Estimated date of delivery):
+
+Nazwa organu (Name of the authority):
+
+Państwa członkowskie tranzytu (Member States of transit):
+
+Data ważności zgody przewozowej (Consent expiration date):
+
+12. Oświadczam, że nie są mi znane specjalne warunki lub ograniczenia dotyczące dalszej sprzedaży towarów wymienionych
+w dokumencie
+(I declare that I am not aware of any special conditions or restrictions regarding the further sale of the goods mentioned in the
+document)
+……………………………………….……………………………
+podpis zbywcy (signature of the seller)
+WYSYŁKA (CONSIGNMENT)
+13. Decyzja o zwolnieniu z każdorazowego poświadczenia zgody 14. Poświadczenie zgody przewozowej przez przedsiębiorcę
+przewozowej
+posiadającego decyzję o zwolnieniu z każdorazowego
+(Decision on the exemption of certification of the transfer consent) poświadczenia zgody przewozowej
+(Certification of the transfer consent by an entrepreneur holding
+a decision on the exemption of certification of the transfer consent)
+Data (Date):
+Data (Date):
+Nr decyzji (Decision number):
+Czas ważności decyzji (Validity period of a decision):
+
+Podpis (Signature):
+Firma przedsiębiorcy (Company name):
+
+Dziennik Ustaw
+
+Poz. 896
+
+ZAŁĄCZNIK DO ZGODY PRZEWOZOWEJ NA KAŻDORAZOWE PRZEMIESZCZANIE STRZELECKIEJ
+BRONI PALNEJ, ISTOTNYCH CZĘŚCI I AMUNICJI DO STRZELECKIEJ BRONI PALNEJ
+(ANNEX TO THE CONSENT TO TRANSFER SMALL FIREARMS, ESSENTIAL COMPONENTS
+AND AMMUNITION FOR SMALL FIREARMS)
+(No.)
+
+Kategoria/
+podkategoria
+(Category/
+subcategory)
+
+(Type)
+
+Marka/model
+(Make/model)
+
+Kaliber
+(Calibre)
+
+Nr seryjny
+(Serial No.)
+
+CIP cecha
+(CIP proof)
+TAK (YES)
+NIE (NO)
+
+Liczba/ilość
+(quantity)
+
+Dziennik Ustaw
+
+Poz. 896
+
+Załącznik
+nr 2 nr 2
+Załącznik
+Wzór
+uprzedniej zgody
+przewozowej
+WZóR
+UPRZeDNiej
+ZgODy
+PRZeWOZOWej
+UPRZEDNIA ZGODA PRZEWOZOWA NA KAŻDORAZOWE PRZEMIESZCZANIE
+STRZELECKIEJ BRONI PALNEJ, ISTOTNYCH CZĘŚCI I AMUNICJI
+DO STRZELECKIEJ BRONI PALNEJ
+(PRIOR CONSENT TO TRANSFER SMALL FIREARMS, ESSENTIAL COMPONENTS
+AND AMMUNITION FOR SMALL FIREARMS)
+art. 11 i art. 10 ust. 1 dyrektywy 91/477/EWG oraz art. 12 dyrektywy 2014/28/UE
+(Article 11 and Article 10(1) of Directive 91/477/EEC and Article 12 of Directive 2014/28/EU)
+1. Państwo początkowe transakcji
+(Initial country of transaction)
+
+3. Zbywca – przedsiębiorca
+(Seller) (entrepreneur)
+
+2. Państwo docelowe transakcji
+(Target country of transaction)
+
+□osoba fizyczna □osoba prawna
+(natural person) (legal person)
+
+4. Nabywca – przedsiębiorca
+(Purchaser) (entrepreneur)
+
+□osoba fizyczna □osoba prawna
+(natural person) (legal person)
+
+Nazwisko (Surname):
+
+Nazwisko (Surname):
+
+Imię/imiona (First name(s)):
+
+Imię/imiona (First name(s)):
+
+Firma/nazwa przedsiębiorcy (Company name):
+
+Firma/nazwa przedsiębiorcy (Company name):
+
+Siedziba (Registered office):
+
+Siedziba (Registered office):
+
+Adres/adres miejsca stałego pobytu
+
+Adres/adres miejsca stałego pobytu
+
+(Address/address of permanent residence):
+
+(Address/address of permanent residence):
+
+Numer telefonu (Telephone number):
+
+Numer telefonu (Telephone number):
+
+Numer telefaksu (Fax number):
+
+Numer telefaksu (Fax number):
+
+5. Adres, na który strzelecka broń palna / istotne części / amunicja ma być dostarczona
+(The address to which the small firearm / essential component / ammunition is to be delivered):
+
+6. Dane techniczne pozwalające na jednoznaczną identyfikację strzeleckiej broni palnej, istotnych części albo amunicji
+(Data making it possible to identify the small firearms, essential components, ammunition for small firearms)
+Załącznik:
+(Annex)
+(No.)
+
+Kategoria/
+podkategoria
+(Category/
+subcategory)
+
+(Type)
+
+Marka/model
+(Make/model)
+
+Kaliber
+(Calibre)
+
+Nr seryjny
+(Serial No.)
+
+CIP cecha
+(CIP proof)
+
+□TAK
+
+□TAK (YES) □NIE (NO)
+
+(YES)
+
+□NIE
+
+(NO)
+
+Liczba/ilość
+(quantity)
+
+7. Oświadczam, że nie są mi znane specjalne warunki lub ograniczenia dotyczące dalszej sprzedaży towarów wymienionych
+w dokumencie
+(I declare that I am not aware of any special conditions or restrictions regarding the further sale of the goods mentioned in the
+document)
+…………………………………………………………………….
+podpis nabywcy (signature of the purchaser)
+
+Dziennik Ustaw
+
+8. Poświadczenie przez państwo docelowe transakcji spełnienia 9. Dodatkowe informacje (Additional information):
+koniecznych wymagań
+(Certification of the target country of transaction attesting the
+fulfillment of necessary requirements)
+Data (Date):
+Podpis (Signature):
+Nazwa organu (Name of the authority):
+
+Poz. 896
+
+Dziennik Ustaw
+
+Poz. 896
+
+ZAŁĄCZNIK DO UPRZEDNIEJ ZGODY PRZEWOZOWEJ NA KAŻDORAZOWE PRZEMIESZCZANIE
+STRZELECKIEJ BRONI PALNEJ, ISTOTNYCH CZĘŚCI I AMUNICJI DO STRZELECKIEJ BRONI PALNEJ
+(ANNEX TO THE PRIOR CONSENT TO TRANSFER SMALL FIREARMS, ESSENTIAL COMPONENTS
+AND AMMUNITION FOR SMALL FIREARMS)
+(No.)
+
+Kategoria/
+podkategoria
+(Category/
+subcategory)
+
+(Type)
+
+Marka/model
+(Make/model)
+
+Kaliber
+(Calibre)
+
+Nr seryjny
+(Serial No.)
+
+CIP cecha
+(CIP proof)
+
+□TAK (YES) □NIE (NO)
+
+Liczba/ilość
+(quantity)

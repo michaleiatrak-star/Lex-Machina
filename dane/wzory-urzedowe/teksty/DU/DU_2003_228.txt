@@ -1,0 +1,77 @@
+ŹRÓDŁO: Dz.U. 2003 poz. 228 (ELI DU/2003/228) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2003/228/text.pdf
+SHA-256 PDF: 98361216fd1afea8e5d42e034cfccc81c99e4fc8da076d30223c7c2d35459d80
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2003/228; wzory_urzedowe.py sprawdz --online)
+
+Dziennik Ustaw Nr 26
+
+— 1741 —
+
+Poz. 228 i 229
+
+ROZPORZÑDZENIE MINISTRA ROLNICTWA I ROZWOJU WSI1)
+z dnia 12 lutego 2003 r.
+w sprawie dokumentów potwierdzajàcych dokonanie wwozu towaru do kraju przeznaczenia oraz wzoru formularza, na którym sk∏ada si´ oÊwiadczenie o wywozie danego towaru w okreÊlonej iloÊci
+Na podstawie art. 23 ust. 3 ustawy z dnia 26 wrzeÊnia 2002 r. o administrowaniu obrotem towarami z zagranicà, o zmianie ustawy — Kodeks celny oraz o zmianie innych ustaw (Dz. U. Nr 188, poz. 1572) zarzàdza si´,
+co nast´puje:
+§ 1. Rozporzàdzenie dotyczy dokumentów potwierdzajàcych dokonanie wwozu do kraju przeznaczenia
+i wywozu towarów, w stosunku do których eksporter
+ubiega si´ o uzyskanie dop∏aty do wywozu.
+§ 2. 1. Dokumentem potwierdzajàcym dokonanie
+wwozu towaru do kraju przeznaczenia jest kserokopia
+formularza Jednolitego Dokumentu Administracyjnego (formularz SAD), okreÊlajàcego odbiorc´ towaru
+w kraju przeznaczenia, potwierdzona za zgodnoÊç
+z orygina∏em przez urzàd celny danego kraju urz´dowà
+piecz´cià.
+2. W przypadku gdy krajem przeznaczenia towaru
+jest paƒstwo nieb´dàce stronà Konwencji o uproszcze———————
+
+niu formalnoÊci w obrocie towarowym (SAD), sporzàdzonej w Interlaken dnia 20 maja 1987 r. (Dz. U.
+z 1998 r. Nr 46, poz. 288), dokumentem potwierdzajàcym dokonanie wwozu towaru do kraju przeznaczenia
+jest kserokopia deklaracji celnej wystawionej w kraju
+przeznaczenia, potwierdzona za zgodnoÊç z orygina∏em przez urzàd celny danego kraju urz´dowà piecz´cià.
+§ 3. 1. Wzór formularza karty 1A formularza SAD,
+na którym sk∏ada si´ oÊwiadczenie o wywozie danego
+towaru w okreÊlonej iloÊci, jest okreÊlony w rozporzàdzeniu Ministra Finansów z dnia 7 wrzeÊnia 2001 r.
+w sprawie deklaracji skróconych i zg∏oszeƒ celnych
+(Dz. U. Nr 117, poz. 1250 i Nr 152, poz. 1726 oraz
+z 2002 r. Nr 43, poz. 381 i Nr 230, poz. 1928).
+2. Kserokopi´ formularza, o którym mowa w ust. 1,
+przedstawia si´ w urz´dzie celnym.
+§ 4. Rozporzàdzenie wchodzi w ˝ycie z dniem og∏oszenia.
+
+1) Minister Rolnictwa i Rozwoju Wsi kieruje dzia∏em admini-
+
+stracji rzàdowej — rynki rolne, na podstawie § 1 ust. 2 pkt 3
+rozporzàdzenia Prezesa Rady Ministrów z dnia 29 marca
+2002 r. w sprawie szczegó∏owego zakresu dzia∏ania Ministra Rolnictwa i Rozwoju Wsi (Dz. U. Nr 32, poz. 305).
+
+Minister Rolnictwa i Rozwoju Wsi: J. Kalinowski
+
+ROZPORZÑDZENIE MINISTRA SPRAW WEWN¢TRZNYCH I ADMINISTRACJI1)
+z dnia 16 stycznia 2003 r.
+w sprawie wykazu chorób funkcjonariuszy Policji, Stra˝y Granicznej, Biura Ochrony Rzàdu i Paƒstwowej Stra˝y Po˝arnej powsta∏ych w zwiàzku ze szczególnymi w∏aÊciwoÊciami lub warunkami s∏u˝by oraz chorób i schorzeƒ, które istnia∏y przed przyj´ciem do s∏u˝by, lecz uleg∏y pogorszeniu lub ujawni∏y si´ w czasie trwania
+s∏u˝by na okreÊlonych stanowiskach
+Na podstawie art. 20 ust. 4 ustawy z dnia 18 lutego
+1994 r. o zaopatrzeniu emerytalnym funkcjonariuszy
+Policji, Agencji Bezpieczeƒstwa Wewn´trznego, Agencji Wywiadu, Stra˝y Granicznej, Biura Ochrony Rzàdu,
+
+Paƒstwowej Stra˝y Po˝arnej i S∏u˝by Wi´ziennej oraz
+ich rodzin (Dz. U. Nr 53, poz. 214, z 1995 r. Nr 4, poz. 17,
+z 1997 r. Nr 28, poz. 153, z 1998 r. Nr 162, poz. 1118,
+z 2000 r. Nr 122, poz. 1313, z 2001 r. Nr 27, poz. 298
+i Nr 81, poz. 877 oraz z 2002 r. Nr 74, poz. 676) zarzàdza
+si´, co nast´puje:
+
+———————
+
+§ 1. Wykaz chorób funkcjonariuszy Policji, Stra˝y
+Granicznej, Biura Ochrony Rzàdu i Paƒstwowej Stra˝y
+Po˝arnej powsta∏ych w zwiàzku ze szczególnymi w∏aÊciwoÊciami lub warunkami s∏u˝by oraz chorób i schorzeƒ, które istnia∏y przed przyj´ciem do s∏u˝by, lecz uleg∏y pogorszeniu lub ujawni∏y si´ w czasie trwania s∏u˝-
+
+1) Minister Spraw Wewn´trznych i Administracji kieruje dzia-
+
+∏em administracji rzàdowej — sprawy wewn´trzne, na
+podstawie § 1 ust. 2 pkt 2 rozporzàdzenia Prezesa Rady Ministrów z dnia 14 marca 2002 r. w sprawie szczegó∏owego
+zakresu dzia∏ania Ministra Spraw Wewn´trznych i Administracji (Dz. U. Nr 35, poz. 325 i Nr 58, poz. 533).

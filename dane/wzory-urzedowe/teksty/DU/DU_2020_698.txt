@@ -1,0 +1,4605 @@
+ŹRÓDŁO: Dz.U. 2020 poz. 698 (ELI DU/2020/698) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2020/698/text.pdf
+SHA-256 PDF: 88296a47ce21e26182a4051eb9d51a8ab99befe78268c6d0c4353c3c5cd4bf50
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2020/698; wzory_urzedowe.py sprawdz --online)
+
+Marek Głuch
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 19 kwietnia 2020 r.
+Poz. 698
+ROZPORZĄDZENIE
+MINISTRA CYFRYZACJI 1)
+z dnia 18 kwietnia 2020 r.
+w sprawie wzorów dokumentów wydawanych z zakresu rejestracji stanu cywilnego
+Na podstawie art. 33 ustawy z dnia 28 listopada 2014 r. – Prawo o aktach stanu cywilnego (Dz. U. z 2020 r. poz. 463 i 695)
+zarządza się, co następuje:
+§ 1. Określa się wzór:
+
+odpisu zupełnego aktu urodzenia w postaci papierowej, stanowiący załącznik nr 1 do rozporządzenia;
+
+odpisu zupełnego aktu urodzenia w formie dokumentu elektronicznego, w jego zwizualizowanej postaci, stanowiący
+załącznik nr 2 do rozporządzenia;
+
+odpisu zupełnego aktu małżeństwa w postaci papierowej, stanowiący załącznik nr 3 do rozporządzenia;
+
+odpisu zupełnego aktu małżeństwa w formie dokumentu elektronicznego, w jego zwizualizowanej postaci, stanowiący
+załącznik nr 4 do rozporządzenia;
+
+odpisu zupełnego aktu zgonu w postaci papierowej, stanowiący załącznik nr 5 do rozporządzenia;
+
+odpisu zupełnego aktu zgonu w formie dokumentu elektronicznego, w jego zwizualizowanej postaci, stanowiący załącznik nr 6 do rozporządzenia;
+
+odpisu zupełnego aktu zgonu osoby o nieustalonej tożsamości w postaci papierowej, stanowiący załącznik nr 7 do
+rozporządzenia;
+
+odpisu zupełnego aktu zgonu osoby o nieustalonej tożsamości w formie dokumentu elektronicznego, w jego zwizualizowanej postaci, stanowiący załącznik nr 8 do rozporządzenia;
+
+odpisu skróconego aktu urodzenia w postaci papierowej, stanowiący załącznik nr 9 do rozporządzenia;
+
+10) odpisu skróconego aktu urodzenia w formie dokumentu elektronicznego, w jego zwizualizowanej postaci, stanowiący
+załącznik nr 10 do rozporządzenia;
+11) odpisu skróconego aktu urodzenia dziecka, które urodziło się martwe, w postaci papierowej, stanowiący załącznik nr 11
+do rozporządzenia;
+12) odpisu skróconego aktu urodzenia dziecka, które urodziło się martwe, w formie dokumentu elektronicznego, w jego
+zwizualizowanej postaci, stanowiący załącznik nr 12 do rozporządzenia;
+13) odpisu skróconego aktu małżeństwa w postaci papierowej, stanowiący załącznik nr 13 do rozporządzenia;
+14) odpisu skróconego aktu małżeństwa w formie dokumentu elektronicznego, w jego zwizualizowanej postaci, stanowiący
+załącznik nr 14 do rozporządzenia;
+15) odpisu skróconego aktu zgonu w postaci papierowej, stanowiący załącznik nr 15 do rozporządzenia;
+
+Minister Cyfryzacji kieruje działem administracji rządowej – informatyzacja, na podstawie § 1 ust. 2 rozporządzenia Prezesa Rady
+Ministrów z dnia 18 listopada 2019 r. w sprawie szczegółowego zakresu działania Ministra Cyfryzacji (Dz. U. poz. 2270).
+
+Dziennik Ustaw
+
+Poz. 698
+
+16) odpisu skróconego aktu zgonu w formie dokumentu elektronicznego, w jego zwizualizowanej postaci, stanowiący
+załącznik nr 16 do rozporządzenia;
+17) protokołu zgłoszenia urodzenia, stanowiący załącznik nr 17 do rozporządzenia;
+18) protokołu uznania ojcostwa, stanowiący załącznik nr 18 do rozporządzenia;
+19) protokołu przyjęcia oświadczeń o wstąpieniu w związek małżeński, stanowiący załącznik nr 19 do rozporządzenia;
+20) protokołu przyjęcia oświadczenia rozwiedzionego małżonka o powrocie do nazwiska noszonego przed zawarciem
+małżeństwa, stanowiący załącznik nr 20 do rozporządzenia;
+21) protokołu zgłoszenia zgonu, stanowiący załącznik nr 21 do rozporządzenia;
+22) protokołu przyjęcia oświadczeń, o których mowa w art. 88 § 3 Kodeksu rodzinnego i opiekuńczego, stanowiący załącznik nr 22 do rozporządzenia;
+23) protokołu przyjęcia oświadczeń małżonków, że dziecko będzie nosiło takie samo nazwisko, jakie nosi albo nosiłoby
+ich wspólne dziecko, stanowiący załącznik nr 23 do rozporządzenia;
+24) protokołu przyjęcia oświadczenia o zmianie imienia lub imion, stanowiący załącznik nr 24 do rozporządzenia;
+25) zaświadczenia potwierdzającego uznanie ojcostwa, stanowiący załącznik nr 25 do rozporządzenia;
+26) zaświadczenia stwierdzającego brak okoliczności wyłączających zawarcie małżeństwa, stanowiący załącznik nr 26 do
+rozporządzenia;
+27) zaświadczenia stwierdzającego, że oświadczenia o wstąpieniu w związek małżeński zostały złożone w obecności
+duchownego, stanowiący załącznik nr 27 do rozporządzenia;
+28) zaświadczenia stwierdzającego, że zgodnie z prawem polskim można zawrzeć małżeństwo, stanowiący załącznik nr 28
+do rozporządzenia;
+29) zaświadczenia o zamieszczonych lub niezamieszczonych w rejestrze stanu cywilnego danych dotyczących wskazanej
+osoby w postaci papierowej, stanowiący załącznik nr 29 do rozporządzenia;
+30) zaświadczenia o zamieszczonych lub niezamieszczonych w rejestrze stanu cywilnego danych dotyczących wskazanej
+osoby w formie dokumentu elektronicznego, w jego zwizualizowanej postaci, stanowiący załącznik nr 30 do rozporządzenia;
+31) wniosku o wydanie zaświadczenia o stanie cywilnym w postaci papierowej, stanowiący załącznik nr 31 do rozporządzenia;
+32) wniosku o wydanie zaświadczenia o stanie cywilnym w formie dokumentu elektronicznego, w jego zwizualizowanej
+postaci, stanowiący załącznik nr 32 do rozporządzenia;
+33) zaświadczenia o stanie cywilnym w postaci papierowej, stanowiący załącznik nr 33 do rozporządzenia;
+34) zaświadczenia o stanie cywilnym w formie dokumentu elektronicznego, w jego zwizualizowanej postaci, stanowiący
+załącznik nr 34 do rozporządzenia;
+35) zapewnienia o braku okoliczności wyłączających zawarcie małżeństwa, stanowiący załącznik nr 35 do rozporządzenia.
+§ 2. Odpis zupełny aktu stanu cywilnego, o którym mowa w § 1 pkt 1, 3, 5 i 7, odpis skrócony aktu stanu cywilnego,
+o którym mowa w § 1 pkt 9, 11, 13 i 15, oraz zaświadczenie, o którym mowa w § 1 pkt 28 i 33, zawierają indywidualne
+oznaczenie blankietu składające się z dwóch liter oraz siedmiu cyfr.
+§ 3. Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia.2)
+Minister Cyfryzacji: M. Zagórski
+
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Spraw Wewnętrznych z dnia 29 stycznia 2015 r. w sprawie
+wzorów dokumentów wydawanych z zakresu rejestracji stanu cywilnego (Dz. U. poz. 194 i 1751 oraz z 2017 r. poz. 2341), które
+traci moc z dniem wejścia w życie niniejszego rozporządzenia, w związku z wejściem w życie art. 9 ustawy z dnia 16 października
+2019 r. o zmianie ustawy o informatyzacji działalności podmiotów realizujących zadania publiczne oraz niektórych innych ustaw
+(Dz. U. poz. 2294 oraz z 2020 r. poz. 695).
+
+Dziennik Ustaw
+
+Poz. 698
+Załączniki do rozporządzenia Ministra Cyfryzacji
+z dnia 18 kwietnia 2020 r. (poz. 698)
+
+Załącznik nr 1
+
+Załączniki do rozporządzenia Ministra Cyfryzacji
+z dnia ...................2020 r. (poz. ............................. )
+
+WZÓR
+WZÓR
+
+Załącznik nr 1
+
+USC/OZ/1
+
+Województwo
+Urząd Stanu Cywilnego
+Oznaczenie aktu:
+Data sporządzenia:
+
+Miejsce sporządzenia:
+
+Odpis zupełny aktu urodzenia
+
+Dane dziecka
+Imię pierwsze
+Imię drugie
+Imiona kolejne
+Nazwisko
+Płeć
+Data urodzenia
+Miejsce urodzenia
+Kraj urodzenia
+
+2. Dane rodziców
+Ojciec
+
+Matka
+
+Imię (imiona)
+Nazwisko
+Nazwisko rodowe
+Data urodzenia
+Miejsce urodzenia
+
+3. Imię i nazwisko osoby, która zgłosiła urodzenie
+Imię
+Nazwisko
+
+4. Imię i nazwisko biegłego, jeżeli brał udział w czynności
+Imię
+Nazwisko
+
+5. Imię i nazwisko tłumacza, jeżeli brał udział w czynności
+Imię
+Nazwisko
+
+6. Imię i nazwisko kierownika urzędu stanu cywilnego, który zarejestrował urodzenie dziecka
+Imię
+Nazwisko
+
+Odpis zupełny aktu urodzenia
+
+strona
+
+Dziennik Ustaw
+
+Wzmianki dodatkowe
+
+Adnotacje
+
+Informacje o odpisie
+
+Odpis jest zgodny z treścią aktu urodzenia.
+Miejsce sporządzenia odpisu
+Data sporządzenia odpisu
+
+Poz. 698
+
+10. Pieczęcie i podpis
+Własnoręczny podpis osoby wydającej odpis
+i pieczęć z imieniem, nazwiskiem i stanowiskiem
+służbowym.
+
+Opłata skarbowa
+
+Pieczęć urzędowa
+
+Odpis zupełny aktu urodzenia
+
+strona
+
+Dziennik Ustaw
+
+Poz. 698
+
+Opis zabezpieczeń przed fałszerstwem blankietu odpisu zupełnego aktu urodzenia
+Odpis zupełny aktu urodzenia ma formę dwustronicowego dokumentu formatu A4 o wymiarach 210
+mm x 297 mm. Wydawany jest na blankiecie utrzymanym w różowej kolorystyce wykonanym na
+papierze:
+
+ze znakiem wodnym;
+niewykazującym luminescencji w promieniowaniu ultrafioletowym;
+posiadającym włókna zabezpieczające widoczne w promieniowaniu ultrafioletowym;
+posiadającym drobny pyłek wykazujący luminescencję w promieniowaniu ultrafioletowym.
+
+Ponadto w blankiecie odpisu zupełnego aktu urodzenia umieszczono następujące zabezpieczenia:
+
+tło giloszowe wykonane w technice druku irysowego;
+druk reliefowy;
+mikrodruki;
+elementy graficzne wykonane farbą aktywną w promieniowaniu ultrafioletowym;
+element graficzny wykonany farbą zmienną optycznie;
+element graficzny wykonany farbą irydyscentną;
+element graficzny zawierający efekt kątowy;
+element graficzny wykonany techniką suchego tłoczenia;
+oznaczenie indywidualne składające się z dwóch liter i siedmiu liczb.
+
+Dziennik Ustaw
+
+Poz. 698
+Załącznik nr 2
+
+WZÓR
+
+Załącznik nr 2
+
+WZÓR
+
+&"ņ,ņƐ;
+
+!;1rovroѴb|-
+oѴvh)of;ॕ7|o
+&u.7"|-mbѴm;]o
+m-1;mb;-h|Ĺ
+-|-vrou.7;mb-Ĺ
+
+b;fv1;vrou.7;mb-Ĺ
+
+7rbvr;jm-h|uo7;mbƐĺ
+
+-m;7b;1hlb<rb;uv;
+lb<7u]b;
+lbom-hoѴ;fm;
+-bvho
+
+-|-uo7;mbb;fv1;uo7;mbu-fuo7;mb-
+
+-m;uo7b1ॕ
+ f1b;1
+lb<Őblbom-ő
+-bvho
+-bvhouo7o;
+-|-uo7;mbb;fv1;uo7;mb-
+
+-|h-
+
+ƒĺ lb<bm-bvhoovo0ķh|ॕu-]jovbj-uo7;mb;
+lb<
+-bvho
+
+Ɠĺ lb<bm-bvho0b;]j;]oķf;৵;Ѵb0u-j7b-j1mmoঋ1b
+lb<
+-bvho
+
+Ɣĺ lb<bm-bvho|jl-1-ķf;৵;Ѵb0u-j7b-j1mmoঋ1b
+lb<
+-bvho
+
+ѵĺ lb<bm-bvhohb;uombh-u<7v|-m1bѴm;]oķh|ॕu-u;f;v|uo-juo7;mb;7b;1hlb<
+-bvho
+
+7rbvr;jm-h|uo7;mb-
+
+v|uom-
+
+Dziennik Ustaw
+
+Poz. 698
+
+ƕĺ )lb-mhb7o7-|ho;
+Ѷĺ 7mo|-1f;
+Ɩĺ m=oul-1f;oo7rbvb;
+
+7rbvf;v|]o7m|u;ঋ1b.-h|uo7;mb-ĺ
+
+b;fv1;vrou.7;mb-o7rbv
+-|-vrou.7;mb-o7rbv
+rj-|-vh-u0o-
+
+ƐƏĺ Kwalifikowany po7rbvelektroniczny ovo07-f.1;fo7rbv albo kwalifikowana pieczęć elektroniczna
+ministra właściwego do spraw informatyzacji
+
+7rbvr;jm-h|uo7;mb-
+
+v|uom-
+
+Dziennik Ustaw
+
+Poz. 698
+Załącznik nr 3
+
+WZÓR
+WZÓR
+
+Załącznik nr 3
+
+USC/OZ/2
+
+Województwo
+Urząd Stanu Cywilnego
+Oznaczenie aktu:
+Data sporządzenia:
+
+Miejsce sporządzenia:
+
+Odpis zupełny aktu małżeństwa
+1. Dane osób, które zawarły małżeństwo
+Mężczyzna
+
+Kobieta
+
+Imię pierwsze
+Imię drugie
+Imiona kolejne
+Nazwisko
+
+Nazwisko rodowe
+
+Stan cywilny
+Data urodzenia
+Miejsce urodzenia
+
+2. Data i miejsce zawarcia małżeństwa
+Data
+Miejsce
+
+Dane rodziców
+Imię (imiona)
+Nazwisko
+Nazwisko rodowe
+
+Ojciec mężczyzny
+
+Ojciec kobiety
+
+Matka mężczyzny
+
+Matka kobiety
+
+Imię (imiona)
+Nazwisko
+Nazwisko rodowe
+
+4. Nazwiska małżonków po zawarciu małżeństwa
+Mężczyzny
+Kobiety
+
+5. Nazwisko dzieci zrodzonych z tego małżeństwa
+Dzieci
+
+Odpis zupełny aktu małżeństwa
+
+strona
+
+Dziennik Ustaw
+
+Poz. 698
+
+6. Imiona i nazwiska świadków
+Pierwszy świadek
+
+Drugi świadek
+
+Imię (imiona)
+Nazwisko
+
+7. Imię i nazwisko biegłego, jeżeli brał udział w czynności
+Imię
+Nazwisko
+
+8. Imię i nazwisko tłumacza, jeżeli brał udział w czynności
+Imię
+Nazwisko
+
+9. Imię i nazwisko kierownika urzędu stanu cywilnego, który zarejestrował małżeństwo
+Imię
+Nazwisko
+
+10. Oświadczenia osób, które zawarły małżeństwo
+Osoby wymienione w punkcie 1 złożyły zgodne oświadczenia
+o wstąpieniu w związek małżeński.
+
+Wzmianki dodatkowe
+
+Adnotacje
+
+Informacje o odpisie
+
+Odpis jest zgodny z treścią aktu małżeństwa.
+Miejsce sporządzenia odpisu
+Data sporządzenia odpisu
+Opłata skarbowa
+
+14. Pieczęcie i podpis
+Własnoręczny podpis osoby wydającej odpis
+i pieczęć z imieniem, nazwiskiem i stanowiskiem
+służbowym.
+
+Pieczęć urzędowa
+
+Odpis zupełny aktu małżeństwa
+
+strona
+
+Dziennik Ustaw
+
+– 10 –
+
+Poz. 698
+
+Opis zabezpieczeń przed fałszerstwem blankietu odpisu zupełnego aktu małżeństwa
+Odpis zupełny aktu małżeństwa ma formę dwustronicowego dokumentu formatu A4 o wymiarach
+210 mm x 297 mm. Wydawany jest na blankiecie utrzymanym w różowej kolorystyce wykonanym na
+papierze:
+
+ze znakiem wodnym;
+niewykazującym luminescencji w promieniowaniu ultrafioletowym;
+posiadającym włókna zabezpieczające widoczne w promieniowaniu ultrafioletowym;
+posiadającym drobny pyłek wykazujący luminescencję w promieniowaniu ultrafioletowym.
+
+Ponadto w blankiecie odpisu zupełnego aktu małżeństwa umieszczono następujące zabezpieczenia:
+
+tło giloszowe wykonane w technice druku irysowego;
+druk reliefowy;
+mikrodruki;
+elementy graficzne wykonane farbą aktywną w promieniowaniu ultrafioletowym;
+element graficzny wykonany farbą zmienną optycznie;
+element graficzny wykonany farbą irydyscentną;
+element graficzny zawierający efekt kątowy;
+element graficzny wykonany techniką suchego tłoczenia;
+oznaczenie indywidualne składające się z dwóch liter i siedmiu liczb.
+
+Dziennik Ustaw
+
+– 11 –
+
+Poz. 698
+Załącznik nr 4
+
+WZÓR
+
+Załącznik nr 4
+
+WZÓR
+
+U"ņ,ņƑ;
+
+!;1rovroѴb|-
+oѴvh)of;ॕ7|o
+&u.7"|-mbѴm;]o
+m-1;mb;-h|Ĺ
+-|-vrou.7;mb-Ĺ
+
+b;fv1;vrou.7;mb-Ĺ
+
+7rbvr;jm-h|l-j৵;ॉv|Ɛĺ
+
+ -m;ovॕ0ķh|ॕu;--ujl-j৵;ॉv|o
+lb<rb;uv;
+
+<৵1m-
+
+o0b;|-
+
+lb<7u]b;
+lbom-hoѴ;fm;
+-bvho
+-bvhouo7o;
+"|-m1bѴm
+-|-uo7;mbb;fv1;uo7;mb-
+
+ -|-blb;fv1;--u1b-l-j৵;ॉv|-|b;fv1;
+
+ -m;uo7b1ॕ
+
+f1b;1l<৵1m
+
+f1b;1ho0b;|
+
+-|h-l<৵1m
+
+-|h-ho0b;|
+
+lb<Őblbom-ő
+-bvho
+-bvhouo7o;
+lb<Őblbom-ő
+-bvho
+-bvhouo7o;
+
+-bvh-l-j৵omhॕro--u1bl-j৵;ॉv|<৵1m
+o0b;|
+
+-bvho7b;1buo7om1_|;]ol-j৵;ॉv|b;1b
+
+7rbvr;jm-h|l-j৵;ॉv|-
+
+v|uom-
+
+Dziennik Ustaw
+
+– 12 –
+
+Poz. 698
+
+lbom-bm-bvh-ঋb-7hॕ
+lb<Őblbom-ő
+-bvho
+
+b;uvঋb-7;h
+
+u]bঋb-7;h
+
+lb<bm-bvho0b;]j;]oķf;৵;Ѵb0u-j7b-j1mmoঋ1b
+lb<
+-bvho
+
+lb<bm-bvho|jl-1-ķf;৵;Ѵb0u-j7b-j1mmoঋ1b
+lb<
+-bvho
+
+lb<bm-bvhohb;uombh-u<7v|-m1bѴm;]oķh|ॕu-u;f;v|uo-jl-j৵;ॉv|o
+lb<
+-bvho
+
+ঋb-71;mb-ovॕ0ķh|ॕu;--ujl-j৵;ॉv|o
+vo0lb;mbom;rmh1b;Ɛjo৵j]o7m;oঋb-71;mbov|.rb;mbb.;hl-j৵;ॉvhbĺ
+
+)lb-mhb7o7-|ho;
+
+7mo|-1f;
+
+m=oul-1f;oo7rbvb;
+
+7rbvf;v|]o7m|u;ঋ1b.-h|l-j৵;ॉv|-ĺ
+
+b;fv1;vrou.7;mb-o7rbv
+-|-vrou.7;mb-o7rbv
+rj-|-vh-u0o-
+
+Kwalifikowany podpis elektroniczny osoby wydającej odpis albo kwalifikowana pieczęć elektroniczna
+ministra właściwego do spraw informatyzacji
+
+7rbvr;jm-h|l-j৵;ॉv|-
+
+v|uom-
+
+Dziennik Ustaw
+
+– 13 –
+
+Poz. 698
+Załącznik nr 5
+
+WZÓR
+WZÓR
+
+Załącznik nr 5
+
+USC/OZ/3
+
+Województwo
+Urząd Stanu Cywilnego
+Oznaczenie aktu:
+Data sporządzenia:
+
+Miejsce sporządzenia:
+
+Odpis zupełny aktu zgonu
+1. Dane osoby zmarłej
+Imię pierwsze
+Imię drugie
+Imiona kolejne
+Nazwisko
+Nazwisko rodowe
+Stan cywilny
+Data urodzenia
+Miejsce urodzenia
+
+2. Czas i miejsce zgonu / znalezienia zwłok
+Data zgonu
+Godzina zgonu
+Miejsce zgonu
+Data znalezienia zwłok
+Godzina znalezienia zwłok
+Miejsce znalezienia zwłok
+
+3. Dane małżonka osoby zmarłej
+Imię (imiona)
+Nazwisko
+Nazwisko rodowe
+
+4. Dane rodziców osoby zmarłej
+Ojciec
+
+Matka
+
+Imię (imiona)
+Nazwisko
+Nazwisko rodowe
+
+5. Dane podmiotu, który zgłosił zgon
+Imię
+Nazwisko
+Nazwa podmiotu
+
+Odpis zupełny aktu zgonu
+
+strona
+
+Dziennik Ustaw
+
+– 14 –
+
+Poz. 698
+
+6. Imię i nazwisko biegłego, jeżeli brał udział w czynności
+Imię
+Nazwisko
+
+7. Imię i nazwisko tłumacza, jeżeli brał udział w czynności
+Imię
+Nazwisko
+
+8. Imię i nazwisko kierownika urzędu stanu cywilnego, który zarejestrował zgon
+Imię
+Nazwisko
+
+Wzmianki dodatkowe
+
+Adnotacje
+
+Informacje o odpisie
+
+Odpis jest zgodny z treścią aktu zgonu.
+Miejsce sporządzenia odpisu
+Data sporządzenia odpisu
+
+12. Pieczęcie i podpis
+Własnoręczny podpis osoby wydającej odpis
+i pieczęć z imieniem, nazwiskiem i stanowiskiem
+służbowym.
+
+Opłata skarbowa
+Pieczęć urzędowa
+
+Odpis zupełny aktu zgonu
+
+strona
+
+Dziennik Ustaw
+
+– 15 –
+
+Poz. 698
+
+Opis zabezpieczeń przed fałszerstwem blankietu odpisu zupełnego aktu zgonu
+Odpis zupełny aktu zgonu ma formę dwustronicowego dokumentu formatu A4 o wymiarach 210 mm
+x 297 mm. Wydawany jest na blankiecie utrzymanym w różowej kolorystyce wykonanym na papierze:
+
+ze znakiem wodnym;
+niewykazującym luminescencji w promieniowaniu ultrafioletowym;
+posiadającym włókna zabezpieczające widoczne w promieniowaniu ultrafioletowym;
+posiadającym drobny pyłek wykazujący luminescencję w promieniowaniu ultrafioletowym.
+
+Ponadto w blankiecie odpisu zupełnego aktu zgonu umieszczono następujące zabezpieczenia:
+
+tło giloszowe wykonane w technice druku irysowego;
+druk reliefowy;
+mikrodruki;
+elementy graficzne wykonane farbą aktywną w promieniowaniu ultrafioletowym;
+element graficzny wykonany farbą zmienną optycznie;
+element graficzny wykonany farbą irydyscentną;
+element graficzny zawierający efekt kątowy;
+element graficzny wykonany techniką suchego tłoczenia;
+oznaczenie indywidualne składające się z dwóch liter i siedmiu liczb.
+
+Dziennik Ustaw
+
+– 16 –
+
+Poz. 698
+Załącznik nr 6
+
+WZÓR
+
+Załącznik nr 6
+
+WZÓR
+
+&"ņ,ņƒ;
+
+!;1rovroѴb|-
+oѴvh)of;ॕ7|o
+&u.7"|-mbѴm;]o
+m-1;mb;-h|Ĺ
+-|-vrou.7;mb-Ĺ
+
+b;fv1;vrou.7;mb-Ĺ
+
+7rbvr;jm-h|]om
+
+ -m;ovo0l-uj;f
+lb<rb;uv;
+lb<7u]b;
+lbom-hoѴ;fm;
+-bvho
+-bvhouo7o;
+"|-m1bѴm
+-|-uo7;mbb;fv1;uo7;mb-
+
+-vblb;fv1;]omņm-Ѵ;b;mb-joh
+-|-]om
+o7bm-]om
+b;fv1;]om
+-|-m-Ѵ;b;mb-joh
+o7bm-m-Ѵ;b;mb-joh
+b;fv1;m-Ѵ;b;mb-joh
+
+ -m;l-j৵omh-ovo0l-uj;f
+lb<Őblbom-ő
+-bvho
+-bvhouo7o;
+
+-m;uo7b1ॕovo0l-uj;f
+ f1b;1
+lb<Őblbom-ő
+-bvho
+-bvhouo7o;
+
+-|h-
+
+ -m;ro7lbo|ķh|ॕu]jovbj]om
+lb<
+-bvho
+--ro7lbo|
+
+7rbvr;jm-h|]om
+
+v|uom-
+
+Dziennik Ustaw
+
+– 17 –
+
+Poz. 698
+
+lb<bm-bvho0b;]j;]oķf;৵;Ѵb0u-j7b-j1mmoঋ1b
+lb<
+-bvho
+
+lb<bm-bvho|jl-1-ķf;৵;Ѵb0u-j7b-j1mmoঋ1b
+lb<
+-bvho
+
+lb<bm-bvhohb;uombh-u<7v|-m1bѴm;]oķh|ॕu-u;f;v|uo-j]om
+lb<
+-bvho
+
+)lb-mhb7o7-|ho;
+
+7mo|-1f;
+
+m=oul-1f;oo7rbvb;
+
+7rbvf;v|]o7m|u;ঋ1b.-h|]omĺ
+
+b;fv1;vrou.7;mb-o7rbv
+-|-vrou.7;mb-o7rbv
+rj-|-vh-u0o-
+
+ƐƑĺ Kwalifikowany po7rbvelektroniczny ovo07-f.1;fo7rbv albo kwalifikowana pieczęć elektroniczna
+ministra właściwego do spraw informatyzacji
+
+7rbvr;jm-h|]om
+
+v|uom-
+
+Dziennik Ustaw
+
+– 18 –
+
+Poz. 698
+Załącznik nr 7
+
+WZÓR
+WZÓR
+
+Załącznik nr 7
+
+USC/OZ/4
+
+Województwo
+Urząd Stanu Cywilnego
+Oznaczenie aktu:
+Data sporządzenia:
+
+Miejsce sporządzenia:
+
+Odpis zupełny aktu zgonu osoby o nieustalonej tożsamości
+1. Czas i miejsce zgonu / znalezienia zwłok
+Data zgonu
+Godzina zgonu
+Miejsce zgonu
+Data znalezienia zwłok
+Godzina znalezienia zwłok
+Miejsce znalezienia zwłok
+Okoliczności znalezienia
+zwłok
+
+2. Opis osoby zmarłej
+Płeć
+Przypuszczalny wiek
+Opis zewnętrznego wyglądu
+zwłok
+Opis odzieży oraz innych
+przedmiotów znalezionych
+przy osobie zmarłej
+
+Oznaczenie jednostki Policji lub wskazanie prokuratora w przypadku dokonania zawiadomienia
+o znalezieniu zwłok w stanie lub w okolicznościach uniemożliwiających ich identyﬁkację lub
+oznaczenie podmiotu leczniczego lub jednostki organizacyjnej pomocy społecznej
+Oznaczenie podmiotu
+
+4. Imię i nazwisko kierownika urzędu stanu cywilnego, który zarejestrował zgon
+Imię
+Nazwisko
+
+Wzmianki dodatkowe
+
+Adnotacje
+
+Odpis zupełny aktu zgonu osoby o nieustalonej tożsamości
+
+strona
+
+Dziennik Ustaw
+
+– 19 –
+
+Informacje o odpisie
+
+Odpis jest zgodny z treścią aktu zgonu.
+Miejsce sporządzenia odpisu
+Data sporządzenia odpisu
+
+Poz. 698
+
+8. Pieczęcie i podpis
+Własnoręczny podpis osoby wydającej odpis
+i pieczęć z imieniem, nazwiskiem i stanowiskiem
+służbowym.
+
+Opłata skarbowa
+
+Pieczęć urzędowa
+
+Odpis zupełny aktu zgonu osoby o nieustalonej tożsamości
+
+strona
+
+Dziennik Ustaw
+
+– 20 –
+
+Poz. 698
+
+Opis zabezpieczeń przed fałszerstwem blankietu odpisu zupełnego aktu zgonu osoby o nieustalonej
+tożsamości
+Odpis zupełny aktu zgonu osoby o nieustalonej tożsamości ma formę dwustronicowego dokumentu
+formatu A4 o wymiarach 210 mm x 297 mm. Wydawany jest na blankiecie utrzymanym w różowej
+kolorystyce wykonanym na papierze:
+
+ze znakiem wodnym;
+niewykazującym luminescencji w promieniowaniu ultrafioletowym;
+posiadającym włókna zabezpieczające widoczne w promieniowaniu ultrafioletowym;
+posiadającym drobny pyłek wykazujący luminescencję w promieniowaniu ultrafioletowym.
+
+Ponadto w blankiecie odpisu zupełnego aktu zgonu osoby o nieustalonej tożsamości umieszczono
+następujące zabezpieczenia:
+
+tło giloszowe wykonane w technice druku irysowego;
+druk reliefowy;
+mikrodruki;
+elementy graficzne wykonane farbą aktywną w promieniowaniu ultrafioletowym;
+element graficzny wykonany farbą zmienną optycznie;
+element graficzny wykonany farbą irydyscentną;
+element graficzny zawierający efekt kątowy;
+element graficzny wykonany techniką suchego tłoczenia;
+oznaczenie indywidualne składające się z dwóch liter i siedmiu liczb.
+
+Dziennik Ustaw
+
+– 21 –
+
+Poz. 698
+Załącznik nr 8
+
+WZÓR
+WZÓR
+
+Rzeczpospolita Polska
+
+Załącznik nr 8
+
+USC/OZ/4e
+
+Województwo
+Urząd Stanu Cywilnego
+Oznaczenie aktu:
+Data sporządzenia:
+
+Miejsce sporządzenia:
+
+Odpis zupełny aktu zgonu osoby o nieustalonej tożsamości
+1. Czas i miejsce zgonu / znalezienia zwłok
+Data zgonu
+Godzina zgonu
+Miejsce zgonu
+Data znalezienia zwłok
+Godzina znalezienia zwłok
+Miejsce znalezienia zwłok
+Okoliczności znalezienia
+zwłok
+
+2. Opis osoby zmarłej
+Płeć
+Przypuszczalny wiek
+Opis zewnętrznego wyglądu
+zwłok
+Opis odzieży oraz innych
+przedmiotów znalezionych
+przy osobie zmarłej
+
+Oznaczenie jednostki Policji lub wskazanie prokuratora w przypadku dokonania zawiadomienia
+o znalezieniu zwłok w stanie lub w okolicznościach uniemożliwiających ich identyfikację lub
+oznaczenie podmiotu leczniczego lub jednostki organizacyjnej pomocy społecznej
+Oznaczenie podmiotu
+
+4. Imię i nazwisko kierownika urzędu stanu cywilnego, który zarejestrował zgon
+Imię
+Nazwisko
+
+Wzmianki dodatkowe
+
+Adnotacje
+
+Odpis zupełny aktu zgonu osoby o nieustalonej tożsamości
+
+strona
+
+Dziennik Ustaw
+
+– 22 –
+
+Poz. 698
+
+Informacje o odpisie
+Odpis jest zgodny z treścią aktu zgonu.
+Miejsce sporządzenia odpisu
+Data sporządzenia odpisu
+Opłata skarbowa
+
+8. Kwalifikowany podpis elektroniczny osoby wydającej odpis albo kwalifikowana pieczęć elektroniczna
+ministra właściwego do spraw informatyzacji
+
+Odpis zupełny aktu zgonu osoby o nieustalonej tożsamości
+
+strona
+
+Dziennik Ustaw
+
+– 23 –
+
+Poz. 698
+Załącznik nr 9
+
+WZÓR
+WZÓR
+
+Załącznik nr 9
+
+USC/OS/1
+
+Województwo
+Urząd Stanu Cywilnego
+
+Odpis skrócony aktu urodzenia
+
+Dane dziecka
+Imię pierwsze
+Imię drugie
+Imiona kolejne
+Nazwisko
+Płeć
+Data urodzenia
+Miejsce urodzenia
+Kraj urodzenia
+
+Dane rodziców
+Ojciec
+
+Matka
+
+Imię (imiona)
+Nazwisko rodowe
+
+Informacje o odpisie
+
+Odpis jest zgodny z treścią aktu urodzenia o oznaczeniu:
+Miejsce sporządzenia odpisu
+Data sporządzenia odpisu
+
+4. Pieczęcie i podpis
+Własnoręczny podpis osoby wydającej odpis
+i pieczęć z imieniem, nazwiskiem i stanowiskiem
+służbowym.
+
+Opłata skarbowa
+
+Pieczęć urzędowa
+
+Odpis skrócony aktu urodzenia
+
+strona
+
+Dziennik Ustaw
+
+– 24 –
+
+Poz. 698
+
+Opis zabezpieczeń przed fałszerstwem blankietu odpisu skróconego aktu urodzenia
+Odpis skrócony aktu urodzenia ma formę dwustronicowego dokumentu formatu A4 o wymiarach 210
+mm x 297 mm. Wydawany jest na blankiecie utrzymanym w różowej kolorystyce wykonanym na
+papierze:
+
+ze znakiem wodnym;
+niewykazującym luminescencji w promieniowaniu ultrafioletowym;
+posiadającym włókna zabezpieczające widoczne w promieniowaniu ultrafioletowym;
+posiadającym drobny pyłek wykazujący luminescencję w promieniowaniu ultrafioletowym.
+
+Ponadto w blankiecie odpisu skróconego aktu urodzenia umieszczono następujące zabezpieczenia:
+
+tło giloszowe wykonane w technice druku irysowego;
+druk reliefowy;
+mikrodruki;
+elementy graficzne wykonane farbą aktywną w promieniowaniu ultrafioletowym;
+element graficzny wykonany farbą zmienną optycznie;
+element graficzny wykonany farbą irydyscentną;
+element graficzny zawierający efekt kątowy;
+element graficzny wykonany techniką suchego tłoczenia;
+oznaczenie indywidualne składające się z dwóch liter i siedmiu liczb.
+
+Dziennik Ustaw
+
+– 25 –
+
+Poz. 698
+Załącznik nr 10
+
+WZÓR
+WZÓR
+
+Załącznik nr 10
+
+Rzeczpospolita Polska
+
+USC/OS/1e
+
+Województwo
+Urząd Stanu Cywilnego
+
+Odpis skrócony aktu urodzenia
+1. Dane dziecka
+Imię pierwsze
+Imię drugie
+Imiona kolejne
+Nazwisko
+Płeć
+Data urodzenia
+Miejsce urodzenia
+Kraj urodzenia
+
+2. Dane rodziców
+Ojciec
+
+Matka
+
+Imię (imiona)
+Nazwisko rodowe
+
+3. Informacje o odpisie
+Odpis jest zgodny z treścią aktu urodzenia o oznaczeniu:
+Miejsce sporządzenia odpisu
+Data sporządzenia odpisu
+Opłata skarbowa
+
+4. Kwalifikowany podpis elektroniczny osoby wydającej odpis albo kwalifikowana pieczęć elektroniczna
+ministra właściwego do spraw informatyzacji
+
+Odpis skrócony aktu urodzenia
+
+strona
+
+Dziennik Ustaw
+
+– 26 –
+
+Poz. 698
+Załącznik nr 11
+
+WZÓR
+
+WZÓR
+
+Załącznik nr 11
+
+USC/OS/4
+
+Województwo
+Urząd Stanu Cywilnego
+
+Odpis skrócony aktu urodzenia dziecka, które urodziło się martwe
+
+Dane dziecka
+Imię pierwsze
+Imię drugie
+Imiona kolejne
+Nazwisko
+Płeć
+Data urodzenia
+Miejsce urodzenia
+Kraj urodzenia
+
+Dane rodziców
+Ojciec
+
+Matka
+
+Imię (imiona)
+Nazwisko rodowe
+
+Adnotacja o martwym urodzeniu
+
+Informacje o odpisie
+
+Odpis jest zgodny z treścią aktu urodzenia o oznaczeniu:
+Miejsce sporządzenia odpisu
+Data sporządzenia odpisu
+Opłata skarbowa
+
+5. Pieczęcie i podpis
+Własnoręczny podpis osoby wydającej odpis
+i pieczęć z imieniem, nazwiskiem i stanowiskiem
+służbowym.
+
+Pieczęć urzędowa
+
+Odpis skrócony aktu urodzenia dziecka, które urodziło się martwe
+
+strona
+
+Dziennik Ustaw
+
+– 27 –
+
+Poz. 698
+
+Opis zabezpieczeń przed fałszerstwem blankietu odpisu skróconego aktu urodzenia dziecka, które
+urodziło się martwe
+Odpis skrócony aktu urodzenia dziecka, które urodziło się martwe ma formę dwustronicowego
+dokumentu formatu A4 o wymiarach 210 mm x 297 mm. Wydawany jest na blankiecie utrzymanym
+w różowej kolorystyce wykonanym na papierze:
+
+ze znakiem wodnym;
+niewykazującym luminescencji w promieniowaniu ultrafioletowym;
+posiadającym włókna zabezpieczające widoczne w promieniowaniu ultrafioletowym;
+posiadającym drobny pyłek wykazujący luminescencję w promieniowaniu ultrafioletowym.
+
+Ponadto w blankiecie odpisu skróconego aktu urodzenia dziecka, które urodziło się martwe
+umieszczono następujące zabezpieczenia:
+
+tło giloszowe wykonane w technice druku irysowego;
+druk reliefowy;
+mikrodruki;
+elementy graficzne wykonane farbą aktywną w promieniowaniu ultrafioletowym;
+element graficzny wykonany farbą zmienną optycznie;
+element graficzny wykonany farbą irydyscentną;
+element graficzny zawierający efekt kątowy;
+element graficzny wykonany techniką suchego tłoczenia;
+oznaczenie indywidualne składające się z dwóch liter i siedmiu liczb.
+
+Dziennik Ustaw
+
+– 28 –
+
+Poz. 698
+Załącznik nr 12
+
+WZÓR
+
+Załącznik nr 12
+
+WZÓR
+
+&"ņ"ņƓ;
+
+!;1rovroѴb|-
+oѴvh)of;ॕ7|o
+&u.7"|-mbѴm;]o
+
+7rbvvhuॕ1om-h|uo7;mb-7b;1h-ķh|ॕu;uo7bjovb<l-u|;
+
+-m;7b;1hlb<rb;uv;
+lb<7u]b;
+lbom-hoѴ;fm;
+-bvho
+
+-|-uo7;mbb;fv1;uo7;mbu-fuo7;mb-
+
+-m;uo7b1ॕ
+
+f1b;1
+
+-|h-
+
+lb<Őblbom-ő
+-bvhouo7o;
+
+ƒĺ 7mo|-1f-ol-u|luo7;mb
+
+Ɠĺ m=oul-1f;oo7rbvb;
+
+7rbvf;v|]o7m|u;ঋ1b.-h|uo7;mb-oom-1;mbĹ
+
+b;fv1;vrou.7;mb-o7rbv
+-|-vrou.7;mb-o7rbv
+rj-|-vh-u0o-
+
+Ɣĺ Kwalifikowany po7rbvelektroniczny ovo07-f.1;fo7rbv albo kwalifikowana pieczęć elektroniczna
+ministra właściwego do spraw informatyzacji
+
+7rbvvhuॕ1om-h|uo7;mb-7b;1h-ķh|ॕu;uo7bjovb<l-u|;
+
+v|uom-
+
+Ɛ ņƐ
+
+Dziennik Ustaw
+
+– 29 –
+
+Poz. 698
+Załącznik nr 13
+
+WZÓR
+
+WZÓR
+
+Załącznik nr 13
+
+USC/OS/2
+
+Województwo
+Urząd Stanu Cywilnego
+
+Odpis skrócony aktu małżeństwa
+1. Dane osób, które zawarły małżeństwo
+Mężczyzna
+
+Kobieta
+
+Imię pierwsze
+Imię drugie
+Imiona kolejne
+Nazwisko
+
+Nazwisko rodowe
+
+Data urodzenia
+Miejsce urodzenia
+
+2. Data i miejsce zawarcia małżeństwa
+Data
+Miejsce
+
+Dane rodziców
+Ojciec mężczyzny
+
+Ojciec kobiety
+
+Matka mężczyzny
+
+Matka kobiety
+
+Imię (imiona)
+Nazwisko rodowe
+Imię (imiona)
+Nazwisko rodowe
+
+4. Nazwiska małżonków po zawarciu małżeństwa
+Mężczyzny
+Kobiety
+
+5. Nazwisko dzieci zrodzonych z tego małżeństwa
+Dzieci
+
+6. Aktualnie noszone nazwisko, jeżeli jest inne niż po zawarciu małżeństwa
+Mężczyzny
+Kobiety
+
+Odpis skrócony aktu małżeństwa
+
+strona
+
+Dziennik Ustaw
+
+– 30 –
+
+Poz. 698
+
+Adnotacja o ustaniu małżeństwa, jego unieważnieniu, ustaleniu nieistnienia małżeństwa,
+o separacji, o zniesieniu separacji, oznaczenie sądu oraz sygnatura akt sprawy oraz data
+uprawomocnienia się orzeczenia, oznaczenie aktu zgonu
+
+Informacje o odpisie
+
+Odpis jest zgodny z treścią aktu małżeństwa o oznaczeniu:
+Miejsce sporządzenia odpisu
+Data sporządzenia odpisu
+
+9. Pieczęcie i podpis
+Własnoręczny podpis osoby wydającej odpis
+i pieczęć z imieniem, nazwiskiem i stanowiskiem
+służbowym.
+
+Opłata skarbowa
+
+Pieczęć urzędowa
+
+Odpis skrócony aktu małżeństwa
+
+strona
+
+Dziennik Ustaw
+
+– 31 –
+
+Poz. 698
+
+Opis zabezpieczeń przed fałszerstwem blankietu odpisu skróconego aktu małżeństwa
+Odpis skrócony aktu małżeństwa ma formę dwustronicowego dokumentu formatu A4 o wymiarach
+210 mm x 297 mm. Wydawany jest na blankiecie utrzymanym w różowej kolorystyce wykonanym na
+papierze:
+
+ze znakiem wodnym;
+niewykazującym luminescencji w promieniowaniu ultrafioletowym;
+posiadającym włókna zabezpieczające widoczne w promieniowaniu ultrafioletowym;
+posiadającym drobny pyłek wykazujący luminescencję w promieniowaniu ultrafioletowym.
+
+Ponadto w blankiecie odpisu skróconego aktu małżeństwa umieszczono następujące zabezpieczenia:
+
+tło giloszowe wykonane w technice druku irysowego;
+druk reliefowy;
+mikrodruki;
+elementy graficzne wykonane farbą aktywną w promieniowaniu ultrafioletowym;
+element graficzny wykonany farbą zmienną optycznie;
+element graficzny wykonany farbą irydyscentną;
+element graficzny zawierający efekt kątowy;
+element graficzny wykonany techniką suchego tłoczenia;
+oznaczenie indywidualne składające się z dwóch liter i siedmiu liczb.
+
+Dziennik Ustaw
+
+– 32 –
+
+Poz. 698
+Załącznik nr 14
+
+WZÓR
+WZÓR
+
+Załącznik nr 14
+
+&"ņ"ņƑ;
+
+!;1rovroѴb|-
+oѴvh)of;ॕ7|o
+&u.7"|-mbѴm;]o
+
+7rbvvhuॕ1om-h|l-j৵;ॉv|Ɛĺ
+
+-m;ovॕ0ķh|ॕu;--ujl-j৵;ॉv|o
+lb<rb;uv;
+
+<৵1m-
+
+o0b;|-
+
+lb<7u]b;
+lbom-hoѴ;fm;
+-bvho
+
+-bvhouo7o;
+
+-|-uo7;mbb;fv1;uo7;mb-
+
+-|-blb;fv1;--u1b-l-j৵;ॉv|-|b;fv1;
+
+
+
+-m;uo7b1ॕ
+lb<Őblbom-ő
+-bvhouo7o;
+lb<Őblbom-ő
+-bvhouo7o;
+
+f1b;1l<৵1m
+
+f1b;1ho0b;|
+
+-|h-l<৵1m
+
+-|h-ho0b;|
+
+Ɠĺ -bvh-l-j৵omhॕro--u1bl-j৵;ॉv|<৵1m
+o0b;|
+
+Ɣĺ -bvho7b;1buo7om1_|;]ol-j৵;ॉv|b;1b
+
+ѵĺ h|-Ѵmb;movom;m-bvhoķf;৵;Ѵbf;v|bmm;mb৵ro--u1bl-j৵;ॉv|<৵1m
+o0b;|
+
+7rbvvhuॕ1om-h|l-j৵;ॉv|-
+
+v|uom-
+
+Dziennik Ustaw
+
+– 33 –
+
+Poz. 698
+
+ƕĺ 7mo|-1f-ov|-mbl-j৵;ॉv|-ķf;]omb;-৵mb;mbķv|-Ѵ;mbmb;bv|mb;mb-l-j৵;ॉv|-,
+o v;r-u-1fbķomb;vb;mbv;r-u-1fbķom-1;mb;v.7ou-v]m-|u--h|vru-ou-7-|ru-olo1mb;mb-vb<ou;1;mb-ķom-1;mb;-h|]om
+
+Ѷĺ m=oul-1f;oo7rbvb;
+
+7rbvf;v|]o7m|u;ঋ1b.-h|l-j৵;ॉv|-oom-1;mbĹ
+
+b;fv1;vrou.7;mb-o7rbv
+-|-vrou.7;mb-o7rbv
+rj-|-vh-u0o-
+
+Ɩĺ Kwalifikowany po7rbvelektroniczny ovo07-f.1;fo7rbv albo kwalifikowana pieczęć elektroniczna
+ministra właściwego do spraw informatyzacji
+
+7rbvvhuॕ1om-h|l-j৵;ॉv|-
+
+v|uom-
+
+Dziennik Ustaw
+
+– 34 –
+
+Poz. 698
+Załącznik nr 15
+
+WZÓR
+WZÓR
+
+Załącznik nr 15
+
+USC/OS/3
+
+Województwo
+Urząd Stanu Cywilnego
+
+Odpis skrócony aktu zgonu
+1. Dane osoby zmarłej
+Imię pierwsze
+Imię drugie
+Imiona kolejne
+Nazwisko
+Nazwisko rodowe
+Stan cywilny
+Data urodzenia
+Miejsce urodzenia
+
+2. Czas i miejsce zgonu / znalezienia zwłok
+Data zgonu
+Godzina zgonu
+Miejsce zgonu
+Data znalezienia zwłok
+Godzina znalezienia zwłok
+Miejsce znalezienia zwłok
+
+3. Dane małżonka osoby zmarłej
+Imię (imiona)
+Nazwisko
+Nazwisko rodowe
+
+4. Dane rodziców osoby zmarłej
+Ojciec
+
+Matka
+
+Imię (imiona)
+Nazwisko rodowe
+
+Informacje o odpisie
+
+Odpis jest zgodny z treścią aktu zgonu o oznaczeniu:
+Miejsce sporządzenia odpisu
+Data sporządzenia odpisu
+
+6. Pieczęcie i podpis
+Własnoręczny podpis osoby wydającej odpis
+i pieczęć z imieniem, nazwiskiem i stanowiskiem
+służbowym.
+
+Opłata skarbowa
+
+Pieczęć urzędowa
+
+Odpis skrócony aktu zgonu
+
+strona
+
+Dziennik Ustaw
+
+– 35 –
+
+Poz. 698
+
+Opis zabezpieczeń przed fałszerstwem blankietu odpisu skróconego aktu zgonu
+Odpis skrócony aktu zgonu ma formę dwustronicowego dokumentu formatu A4 o wymiarach 210
+mm x 297 mm. Wydawany jest na blankiecie utrzymanym w różowej kolorystyce wykonanym na
+papierze:
+
+ze znakiem wodnym;
+niewykazującym luminescencji w promieniowaniu ultrafioletowym;
+posiadającym włókna zabezpieczające widoczne w promieniowaniu ultrafioletowym;
+posiadającym drobny pyłek wykazujący luminescencję w promieniowaniu ultrafioletowym.
+
+Ponadto w blankiecie odpisu skróconego aktu zgonu umieszczono następujące zabezpieczenia:
+
+tło giloszowe wykonane w technice druku irysowego;
+druk reliefowy;
+mikrodruki;
+elementy graficzne wykonane farbą aktywną w promieniowaniu ultrafioletowym;
+element graficzny wykonany farbą zmienną optycznie;
+element graficzny wykonany farbą irydyscentną;
+element graficzny zawierający efekt kątowy;
+element graficzny wykonany techniką suchego tłoczenia;
+oznaczenie indywidualne składające się z dwóch liter i siedmiu liczb.
+
+Dziennik Ustaw
+
+– 36 –
+
+Poz. 698
+Załącznik nr 16
+
+WZÓR
+
+WZÓR
+
+Załącznik nr 16
+
+b Rzeczpospolita Polska
+
+USC/OS/3e
+
+Województwo
+Urząd Stanu Cywilnego
+
+Odpis skrócony aktu zgonu
+1. Dane osoby zmarłej
+Imię pierwsze
+Imię drugie
+Imiona kolejne
+Nazwisko
+Nazwisko rodowe
+Stan cywilny
+Data urodzenia
+Miejsce urodzenia
+
+2. Czas i miejsce zgonu / znalezienia zwłok
+Data zgonu
+Godzina zgonu
+Miejsce zgonu
+Data znalezienia zwłok
+Godzina znalezienia zwłok
+Miejsce znalezienia zwłok
+
+3. Dane małżonka osoby zmarłej
+Imię (imiona)
+Nazwisko
+Nazwisko rodowe
+
+4. Dane rodziców osoby zmarłej
+Ojciec
+
+Matka
+
+Imię (imiona)
+Nazwisko rodowe
+
+5. Informacje o odpisie
+Odpis jest zgodny z treścią aktu zgonu o oznaczeniu:
+Miejsce sporządzenia odpisu
+Data sporządzenia odpisu
+Opłata skarbowa
+
+6. Kwalifikowany podpis elektroniczny osoby wydającej odpis albo kwalifikowana pieczęć elektroniczna
+ministra właściwego do spraw informatyzacji
+
+Odpis skrócony aktu zgonu
+
+strona
+
+1 /1
+
+Dziennik Ustaw
+
+– 37 –
+
+Poz. 698
+Załącznik nr 17
+
+WZÓR
+
+Rzeczpospolita
+Polska
+
+WZÓR
+
+Załącznik nr 17
+
+USC/P/7
+
+Oznaczenie organu, który przyjął
+zgłoszenie urodzenia dziecka
+
+Protokół zgłoszenia urodzenia
+1. Imię i nazwisko kierownika urzędu stanu cywilnego, który przyjął zgłoszenie urodzenia dziecka
+Imię
+Nazwisko
+
+Data i miejsce zgłoszenia
+Data
+Miejsce
+
+Dane osoby, która zgłosiła urodzenie dziecka
+Imię
+Nazwisko
+Dokument tożsamości
+Nazwa
+Seria i numer
+Wydany przez
+Adres do korespondencji
+Ulica, numer domu, numer
+lokalu
+Kod pocztowy
+Miejscowość
+
+Oświadczenie o imionach dziecka
+Osoba, która zgłasza urodzenie dziecka, oświadcza, że dla dziecka wybrano imiona:
+Imię pierwsze
+Imię drugie
+
+Dane dziecka i rodziców
+Dziecko
+Nazwisko
+Data urodzenia
+Miejsce urodzenia
+Obywatelstwo
+Rodzice
+Matka
+
+Ojciec
+
+Nazwisko
+Nazwisko rodowe
+Imię (imiona)
+Imię ojca, jeżeli nie ustalono
+
+ojcostwa
+Data urodzenia
+Miejsce urodzenia
+Obywatelstwo
+
+Numer PESEL,
+jeżeli został nadany
+
+Protokół zgłoszenia urodzenia
+
+strona
+
+Dziennik Ustaw
+
+– 38 –
+
+Poz. 698
+
+Informacje o aktach stanu cywilnego rodziców dziecka
+Rodzice dziecka:
+są małżeństwem
+Oznaczenie aktu małżeństwa
+Miejsce sporządzenia aktu
+nie są małżeństwem
+Akt urodzenia ojca
+
+Akt urodzenia matki
+
+Oznaczenie aktu urodzenia
+Miejsce sporządzenia aktu
+
+7. Informacja o udziale biegłego, jeżeli brał udział w czynności
+Biegły złożył oświadczenie o sumiennym i bezstronnym wykonaniu zadania.
+Imię
+Nazwisko
+
+8. Informacja o udziale tłumacza, jeżeli brał udział w czynności
+Tłumacz złożył oświadczenie o sumiennym i bezstronnym wykonaniu zadania.
+Imię
+Nazwisko
+
+Podpisy i pieczęcie
+Po odczytaniu protokół podpisali:
+Własnoręczny czytelny podpis osoby,
+która zgłosiła urodzenie dziecka
+Własnoręczny czytelny podpis biegłego,
+jeżeli brał udział w czynności
+Własnoręczny czytelny podpis tłumacza,
+jeżeli brał udział w czynności
+
+Własnoręczny podpis kierownika
+urzędu stanu cywilnego i pieczęć z imieniem,
+nazwiskiem i stanowiskiem służbowym
+
+Pieczęć urzędowa
+
+Protokół zgłoszenia urodzenia
+
+strona
+
+2/ 2
+
+Dziennik Ustaw
+
+– 39 –
+
+Poz. 698
+Załącznik nr 18
+
+WZÓR
+WZÓR
+Rzeczpospolita
+Polska
+
+Oznaczenie organu, który przyjął
+oświadczenie
+
+Załącznik nr 18
+
+USC/P/6
+
+Protokół uznania ojcostwa
+CZĘŚĆ I. Oświadczenie mężczyzny
+1. Data i miejsce złożenia oświadczenia oraz imię i nazwisko kierownika urzędu stanu cywilnego albo
+konsula Rzeczypospolitej Polskiej, który je przyjął
+Data
+Miejsce
+Imię
+Nazwisko
+
+2. Dane mężczyzny
+Imię pierwsze
+Imię drugie
+Imiona kolejne
+Nazwisko
+Nazwisko rodowe
+Data urodzenia
+Miejsce urodzenia
+Numer PESEL, jeżeli
+został nadany
+Dokument tożsamości
+Nazwa
+Seria i numer
+Wydany przez
+Adres do korespondencji
+Ulica, numer domu,
+numer lokalu
+Kod pocztowy
+Miejscowość
+
+3. Oświadczenie mężczyzny
+Mężczyzna został pouczony o:
+- różnicy między uznaniem ojcostwa a przysposobieniem,
+- przepisach dotyczących praw i obowiązków wynikających z uznania ojcostwa,
+- przepisach dotyczących nazwiska dziecka.
+Mężczyzna oświadcza, że nie jest mu wiadomo, aby doszło wcześniej do uznania ojcostwa
+lub odmowy uznania ojcostwa oraz aby toczyła się w sądzie sprawa o ustalenie ojcostwa
+dziecka, którego dotyczy uznanie.
+
+Mężczyzna oświadczył, że jest ojcem dziecka:
+poczętego, lecz nieurodzonego
+urodzonego, dla którego nie sporządzono aktu urodzenia
+Płeć
+Data urodzenia
+Miejsce urodzenia
+
+Protokół uznania ojcostwa
+
+strona
+
+Dziennik Ustaw
+
+– 40 –
+
+Poz. 698
+
+urodzonego, dla którego sporządzono akt urodzenia
+zmarłego. O śmierci dziecka mężczyzna dowiedział się dnia:
+Imię pierwsze
+Imię drugie
+Imiona kolejne
+Nazwisko
+Płeć
+Data urodzenia
+Miejsce urodzenia
+Numer PESEL, jeżeli został nadany
+Oznaczenie aktu urodzenia
+Oznaczenie urzędu stanu cywilnego,
+w którym sporządzono akt urodzenia
+Data zgonu
+Oznaczenie aktu zgonu
+Oznaczenie urzędu stanu cywilnego,
+w którym sporządzono akt zgonu
+Podstawa prawna: art. 73 § 1 ustawy z dnia 25 lutego 1964 r. - Kodeks rodzinny i opiekuńczy.
+Organ przyjmujący oświadczenie nie ma wątpliwości co do pochodzenia dziecka oraz
+dopuszczalności uznania ojcostwa.
+
+Mężczyzna oświadczył, że matką dziecka jest:
+Imię pierwsze
+Imię drugie
+Imiona kolejne
+Nazwisko
+Data urodzenia
+Miejsce urodzenia
+Mężczyzna oświadczył, że dziecko będzie nosiło nazwisko:
+
+5. Informacja o udziale tłumacza,
+jeżeli brał udział w czynności
+
+4. Informacja o udziale biegłego,
+jeżeli brał udział w czynności
+Biegły złożył oświadczenie o sumiennym
+
+Tłumacz złożył oświadczenie o sumiennym
+
+i bezstronnym wykonaniu zadania.
+
+i bezstronnym wykonaniu zadania.
+
+Imię
+
+Imię
+
+Nazwisko
+
+Nazwisko
+
+6. Podpisy i pieczęcie
+Po odczytaniu protokół podpisali:
+
+Własnoręczny czytelny podpis mężczyzny
+Własnoręczny czytelny podpis biegłego, jeżeli
+brał udział w czynności
+Własnoręczny czytelny podpis tłumacza,
+jeżeli brał udział w czynności
+Własnoręczny podpis kierownika urzędu stanu cywilnego
+albo konsula Rzeczypospolitej Polskiej i pieczęć z imieniem,
+nazwiskiem i stanowiskiem służbowym
+
+Protokół uznania ojcostwa
+
+Pieczęć urzędowa
+
+strona
+
+Dziennik Ustaw
+
+– 41 –
+
+Rzeczpospolita
+Polska
+
+Oznaczenie organu, który przyjął
+oświadczenie
+
+Poz. 698
+USC/P/6
+
+Protokół uznania ojcostwa
+CZĘŚĆ lI. Oświadczenie matki dziecka
+1. Data i miejsce złożenia oświadczenia oraz imię i nazwisko kierownika urzędu stanu cywilnego albo
+konsula Rzeczypospolitej Polskiej, który je przyjął
+Data
+Miejsce
+Imię
+Nazwisko
+
+Dane matki dziecka
+Imię pierwsze
+Imię drugie
+Imiona kolejne
+Nazwisko
+Nazwisko rodowe
+Data urodzenia
+Miejsce urodzenia
+Numer PESEL, jeżeli
+został nadany
+Dokument tożsamości
+Nazwa
+Seria i numer
+Wydany przez
+Adres do korespondencji
+Ulica, numer domu,
+numer lokalu
+Kod pocztowy
+Miejscowość
+
+3. Oświadczenie matki dziecka
+Matka dziecka została pouczona o:
+- różnicy między uznaniem ojcostwa a przysposobieniem,
+- przepisach dotyczących praw i obowiązków wynikających z uznania ojcostwa,
+- przepisach dotyczących nazwiska dziecka.
+Matka dziecka oświadcza, że nie doszło wcześniej do uznania ojcostwa lub odmowy uznania ojcostwa
+oraz że nie toczy się w sądzie sprawa o ustalenie ojcostwa dziecka, którego dotyczy uznanie.
+Matka dziecka
+poczętego, lecz nieurodzonego
+urodzonego, dla którego nie sporządzono aktu urodzenia
+Płeć
+Data urodzenia
+Miejsce urodzenia
+
+Protokół uznania ojcostwa
+
+strona
+
+Dziennik Ustaw
+
+– 42 –
+
+Poz. 698
+
+urodzonego, dla którego sporządzono akt urodzenia
+zmarłego
+Imię pierwsze
+Imię drugie
+Imiona kolejne
+Nazwisko
+Płeć
+Data urodzenia
+Miejsce urodzenia
+Numer PESEL, jeżeli został nadany
+Oznaczenie aktu urodzenia
+Oznaczenie urzędu stanu cywilnego,
+w którym sporządzono akt urodzenia
+Data zgonu
+Oznaczenie aktu zgonu
+Oznaczenie urzędu stanu cywilnego,
+w którym sporządzono akt zgonu
+potwierdziła, że ojcem dziecka jest:
+Imię pierwsze
+Imię drugie
+Imiona kolejne
+Nazwisko
+Data urodzenia
+Miejsce urodzenia
+Podstawa prawna: art. 73 § 1 ustawy z dnia 25 lutego 1964 r. - Kodeks rodzinny i opiekuńczy.
+Organ przyjmujący oświadczenie nie ma wątpliwości co do pochodzenia dziecka oraz
+dopuszczalności uznania ojcostwa.
+Matka dziecka oświadczyła, że dziecko będzie nosiło nazwisko:
+
+4. Informacja o udziale biegłego,
+jeżeli brał udział w czynności
+
+5. Informacja o udziale tłumacza,
+jeżeli brał udział w czynności
+
+Biegły złożył oświadczenie o sumiennym
+
+Tłumacz złożył oświadczenie o sumiennym
+
+i bezstronnym wykonaniu zadania.
+
+i bezstronnym wykonaniu zadania.
+
+Imię
+
+Imię
+
+Nazwisko
+
+Nazwisko
+
+6. Podpisy i pieczęcie
+Po odczytaniu protokół podpisali:
+Własnoręczny czytelny podpis matki dziecka
+Własnoręczny czytelny podpis biegłego,
+jeżeli brał udział w czynności
+Własnoręczny czytelny podpis tłumacza,
+jeżeli brał udział w czynności
+Własnoręczny podpis kierownika urzędu stanu cywilnego
+albo konsula Rzeczypospolitej Polskiej i pieczęć z imieniem,
+nazwiskiem i stanowiskiem służbowym
+
+Protokół uznania ojcostwa
+
+Pieczęć urzędowa
+
+strona
+
+Dziennik Ustaw
+
+– 43 –
+
+Poz. 698
+
+Oznaczenie organu, który przyjął
+oświadczenie
+
+Rzeczpospolita
+Polska
+
+USC/P/6
+
+Protokół uznania ojcostwa
+CZĘŚĆ IlI. Adnotacja w sprawie złożonych oświadczeń oraz nazwiska dziecka w razie
+braku zgodnych oświadczeń obojga rodziców
+1. Informacja o złożonych oświadczeniach
+Stwierdzam, że oświadczenie
+mężczyzny
+matki dziecka
+konieczne do uznania ojcostwa zostało przyjęte przed urodzeniem dziecka.
+
+2. Informacja o braku zgodnych oświadczeń rodziców
+Rodzice nie złożyli zgodnych oświadczeń o nazwisku dziecka.
+Dlatego dziecko nosi nazwisko:
+Podstawa prawna: art. 89 § 1 ustawy z dnia 25 lutego 1964 r. - Kodeks rodzinny i opiekuńczy.
+
+3. Informacja o zgodzie lub braku zgody dziecka, które ukończyło 13 lat, na zmianę nazwiska
+Stwierdzam, że dziecko wyraziło zgodę na zmianę nazwiska
+Wyrażam zgodę na zmianę mojego nazwiska (dotyczy dziecka, które ukończyło 13 lat).
+Data
+
+dd-mm-rrrr
+Własnoręczny czytelny podpis dziecka,
+które ukończyło 13 lat
+Stwierdzam, że dziecko nie wyraziło zgody na zmianę nazwiska
+
+4. Informacja o udziale biegłego,
+jeżeli brał udział w czynności
+
+5. Informacja o udziale tłumacza,
+jeżeli brał udział w czynności
+
+Biegły złożył oświadczenie o sumiennym
+i bezstronnym wykonaniu zadania.
+Imię
+
+Imię
+
+Nazwisko
+
+Nazwisko
+
+Tłumacz złożył oświadczenie o
+sumiennym i bezstronnym wykonaniu
+zadania.
+
+6. Imię i nazwisko kierownika urzędu stanu cywilnego albo konsula Rzeczypospolitej Polskiej, który
+przyjął oświadczenie
+Imię
+Nazwisko
+
+Protokół uznania ojcostwa
+
+strona
+
+Dziennik Ustaw
+
+– 44 –
+
+Poz. 698
+
+7. Podpisy i pieczęcie
+Po odczytaniu protokół podpisali:
+Własnoręczny czytelny podpis biegłego,
+jeżeli brał udział w czynności
+Własnoręczny czytelny podpis tłumacza,
+jeżeli brał udział w czynności
+Własnoręczny podpis kierownika urzędu stanu cywilnego
+albo konsula Rzeczypospolitej Polskiej i pieczęć z imieniem,
+nazwiskiem i stanowiskiem służbowym
+
+Pieczęć urzędowa
+
+Protokół uznania ojcostwa
+
+strona
+
+Dziennik Ustaw
+
+– 45 –
+Oznaczenie organu, który przyjął
+oświadczenie
+
+Rzeczpospolita
+Polska
+
+Poz. 698
+USC/P/6
+
+Protokół uznania ojcostwa
+CZĘŚĆ IV. Uznanie ojcostwa, o którym mowa w art. 751 § 1 ustawy z dnia 25 lutego 1964 r.
+- Kodeks rodzinny i opiekuńczy
+Oświadczenie mężczyzny
+1. Data i miejsce złożenia oświadczenia oraz imię i nazwisko kierownika urzędu stanu cywilnego, który je przyjął
+Data
+Miejsce
+Imię
+Nazwisko
+
+2. Dane mężczyzny
+Imię pierwsze
+Imię drugie
+Imiona kolejne
+Nazwisko
+Nazwisko rodowe
+Data urodzenia
+Miejsce urodzenia
+Numer PESEL, jeżeli
+został nadany
+Dokument tożsamości
+Nazwa
+Seria i numer
+Wydany przez
+Adres do korespondencji
+Ulica, numer domu,
+numer lokalu
+Kod pocztowy
+Miejscowość
+
+3. Oświadczenie mężczyzny
+Mężczyzna został pouczony o:
+- różnicy między uznaniem ojcostwa a przysposobieniem,
+- przepisach dotyczących praw i obowiązków wynikających z uznania ojcostwa,
+- przepisach dotyczących nazwiska dziecka.
+Mężczyzna oświadcza, że będzie ojcem dziecka, które urodzi się w następstwie procedury
+medycznie wspomaganej prokreacji. Oświadczenie składa przed przeniesieniem do organizmu
+kobiety komórek rozrodczych pochodzących od anonimowego dawcy albo zarodka powstałego
+z komórek rozrodczych pochodzących od anonimowego dawcy albo z dawstwa zarodka.
+
+Protokół uznania ojcostwa
+
+strona
+
+Dziennik Ustaw
+
+– 46 –
+
+Poz. 698
+
+Matką dziecka będzie:
+Imię pierwsze
+Imię drugie
+Imiona kolejne
+Nazwisko
+Data urodzenia
+Miejsce urodzenia
+Podstawa prawna: art. 751 § 1 ustawy z dnia 25 lutego 1964 r. - Kodeks rodzinny i opiekuńczy.
+
+Mężczyzna oświadczył, że dziecko będzie nosiło nazwisko:
+
+4. Informacja o udziale biegłego,
+jeżeli brał udział w czynności
+
+5. Informacja o udziale tłumacza,
+jeżeli brał udział w czynności
+
+Biegły złożył oświadczenie o sumiennym
+
+Tłumacz złożył oświadczenie o sumiennym
+
+i bezstronnym wykonaniu zadania.
+
+i bezstronnym wykonaniu zadania.
+
+Imię
+
+Imię
+
+Nazwisko
+
+Nazwisko
+
+6. Podpisy i pieczęcie
+Po odczytaniu protokół podpisali:
+Własnoręczny czytelny podpis mężczyzny
+Własnoręczny czytelny podpis biegłego,
+jeżeli brał udział w czynności
+Własnoręczny czytelny podpis tłumacza,
+jeżeli brał udział w czynności
+Własnoręczny podpis kierownika urzędu stanu cywilnego
+i pieczęć z imieniem, nazwiskiem i stanowiskiem służbowym
+
+Protokół uznania ojcostwa
+
+Pieczęć urzędowa
+
+strona
+
+Dziennik Ustaw
+
+– 47 –
+Rzeczpospolita
+Polska
+
+Oznaczenie organu, który przyjął
+oświadczenie
+
+Poz. 698
+USC/P/6
+
+Protokół uznania ojcostwa
+CZĘŚĆ IV. Uznanie ojcostwa, o którym mowa w art. 751 § 1 ustawy z dnia 25 lutego 1964 r.
+- Kodeks rodzinny i opiekuńczy
+Oświadczenie kobiety
+1. Data i miejsce złożenia oświadczenia oraz imię i nazwisko kierownika usc, który je przyjął
+Data
+Miejsce
+Imię
+Nazwisko
+
+Dane kobiety
+Imię pierwsze
+Imię drugie
+Imiona kolejne
+Nazwisko
+Nazwisko rodowe
+Data urodzenia
+Miejsce urodzenia
+Numer PESEL,
+jeżeli został nadany
+Dokument tożsamości
+Nazwa
+Seria i numer
+Wydany przez
+Adres do korespondencji
+Ulica, numer domu,
+numer lokalu
+Kod pocztowy
+Miejscowość
+
+3. Oświadczenie kobiety
+Kobieta została pouczona o:
+- różnicy między uznaniem ojcostwa a przysposobieniem,
+- przepisach dotyczących praw i obowiązków wynikających z uznania ojcostwa,
+- przepisach dotyczących nazwiska dziecka.
+Kobieta potwierdziła, że ojcem dziecka, które urodzi się w następstwie procedury
+medycznie wspomaganej prokreacji, będzie:
+Imię pierwsze
+Imię drugie
+Imiona kolejne
+Nazwisko
+Data urodzenia
+Miejsce urodzenia
+
+Protokół uznania ojcostwa
+
+strona
+
+Dziennik Ustaw
+
+– 48 –
+
+Poz. 698
+
+Podstawa prawna: art. 751 § 1 ustawy z dnia 25 lutego 1964 r. - Kodeks rodzinny i opiekuńczy.
+
+Kobieta oświadczyła, że dziecko będzie nosiło nazwisko:
+
+4. Informacja o udziale biegłego,
+
+5. Informacja o udziale tłumacza,
+
+jeżeli brał udział w czynności
+
+jeżeli brał udział w czynności
+
+Biegły złożył oświadczenie o sumiennym
+i bezstronnym wykonaniu zadania.
+
+Tłumacz złożył oświadczenie o sumiennym
+i bezstronnym wykonaniu zadania.
+
+Imię
+
+Imię
+
+Nazwisko
+
+Nazwisko
+
+6. Podpisy i pieczęcie
+Po odczytaniu protokół podpisali:
+Własnoręczny czytelny podpis kobiety
+Własnoręczny czytelny podpis biegłego, jeżeli
+brał udział w czynności
+Własnoręczny czytelny podpis tłumacza, jeżeli
+brał udział w czynności
+Własnoręczny podpis kierownika urzędu stanu cywilnego
+i pieczęć z imieniem, nazwiskiem i stanowiskiem służbowym
+Pieczęć urzędowa
+
+Protokół uznania ojcostwa
+
+strona
+
+Dziennik Ustaw
+
+– 49 –
+Rzeczpospolita
+Polska
+
+Oznaczenie organu, który przyjął
+oświadczenie
+
+Poz. 698
+USC/P/6
+
+Protokół uznania ojcostwa
+CZĘŚĆ IV. Uznanie ojcostwa, o którym mowa w art. 751 § 1 ustawy z dnia 25 lutego 1964 r.
+- Kodeks rodzinny i opiekuńczy
+Adnotacje urzędowe
+1. Informacja o braku zgodnych oświadczeń w sprawie nazwiska dziecka
+Mężczyzna i kobieta nie złożyli zgodnych oświadczeń o nazwisku dziecka.
+Dlatego dziecko będzie nosiło nazwisko:
+Podstawa prawna: art. 89 § 1 ustawy z dnia 25 lutego 1964 r. - Kodeks rodzinny i opiekuńczy.
+
+2. Podpisy i pieczęcie
+Własnoręczny podpis kierownika urzędu stanu cywilnego
+i pieczęć z imieniem, nazwiskiem i stanowiskiem służbowym
+Pieczęć urzędowa
+
+Protokół uznania ojcostwa
+
+strona
+
+Dziennik Ustaw
+
+– 50 –
+
+Poz. 698
+Załącznik nr 19
+
+WZÓR WZÓR
+
+Rzeczpospolita
+Polska
+
+Załącznik nr 19
+
+Oznaczenie organu, przed którym
+zawarto małżeństwo
+
+USC/P/4
+
+Protokół przyjęcia oświadczeń o wstąpieniu w związek małżeński
+1. Data i miejsce zawarcia małżeństwa
+Data
+Miejsce
+w urzędzie stanu cywilnego
+poza urzędem stanu cywilnego
+w polskim urzędzie konsularnym lub placówce dyplomatycznej
+
+2. Dane osób, które zawierają związek małżeński
+Mężczyzna
+
+Kobieta
+
+Ojciec mężczyzny
+
+Ojciec kobiety
+
+Matka mężczyzny
+
+Matka kobiety
+
+Imię pierwsze
+Imię drugie
+Imiona kolejne
+Nazwisko
+Nazwisko rodowe
+Stan cywilny
+Data urodzenia
+Miejsce urodzenia
+
+Rodzice
+Imię (imiona)
+Nazwisko
+Nazwisko rodowe
+Imię (imiona)
+Nazwisko
+Nazwisko rodowe
+
+4. Oświadczenia o nazwiskach, które małżonkowie będą nosili po zawarciu małżeństwa
+Osoby, które wstępują w związek małżeński oświadczyły, że po zawarciu małżeństwa będą nosiły
+nazwiska:
+Mężczyzna
+Kobieta
+
+5. Oświadczenia o nazwisku, które będą nosiły dzieci zrodzone z małżeństwa
+Dzieci zrodzone z tego małżeństwa będą nosiły nazwisko:
+
+6. Dane świadków
+Świadek 1
+
+Świadek 2
+
+Imię (imiona)
+Nazwisko
+
+Protokół przyjęcia oświadczeń o wstąpieniu w związek małżeński
+
+strona
+
+Dziennik Ustaw
+
+– 51 –
+
+Poz. 698
+
+7. Informacja o udziale biegłego, jeżeli brał udział w czynności
+Biegły złożył oświadczenie o sumiennym i bezstronnym wykonaniu zadania.
+Imię
+Nazwisko
+
+8. Informacja o udziale tłumacza, jeżeli brał udział w czynności
+Tłumacz złożył oświadczenie o sumiennym i bezstronnym wykonaniu zadania.
+Imię
+Nazwisko
+
+9. Imię i nazwisko kierownika urzędu stanu cywilnego albo konsula Rzeczypospolitej Polskiej,
+przyjmującego oświadczenia o wstąpieniu w związek małżeński
+Imię
+Nazwisko
+
+10. Adnotacje
+Protokół i załączone dokumenty stanowią podstawę do sporządzenia aktu małżeństwa przez
+kierownika urzędu stanu cywilnego
+
+11. Podpisy i pieczęcie
+Po odczytaniu protokół podpisali:
+
+Własnoręczny czytelny podpis kobiety
+
+Własnoręczny czytelny podpis mężczyzny
+
+Własnoręczny czytelny podpis świadka 1
+
+Własnoręczny czytelny podpis świadka 2
+
+Własnoręczny czytelny podpispełnomocnika,
+jeżeli brał udział w czynności
+Własnoręczny czytelny podpis biegłego,
+jeżeli brał udział w czynności
+
+Własnoręczny czytelny podpis tłumacza,
+jeżeli brał udział w czynności
+Własnoręczny podpis kierownika urzędu stanu cywilnego
+albo konsula Rzeczypospolitej Polskiej i pieczęć z imieniem,
+nazwiskiem i stanowiskiem służbowym
+
+Pieczęć urzędowa
+
+Protokół przyjęcia oświadczeń o wstąpieniu w związek małżeński
+
+strona
+
+2/ 2
+
+Dziennik Ustaw
+
+– 52 –
+
+Poz. 698
+Załącznik nr 20
+
+WZÓR
+
+Rzeczpospolita
+Polska
+
+WZÓR
+
+Oznaczenie organu, który przyjął
+oświadczenie
+
+Załącznik nr 20
+
+USC/P/2
+
+Protokół przyjęcia oświadczenia rozwiedzionego małżonka o powrocie do
+nazwiska noszonego przed zawarciem małżeństwa
+1. Data i miejsce złożenia oświadczenia
+Data
+Miejsce
+
+2. Dane rozwiedzionego małżonka
+Imię pierwsze
+Imię drugie
+Imiona kolejne
+Nazwisko
+Nazwisko rodowe
+Data urodzenia
+Miejsce urodzenia
+Numer PESEL,
+jeżeli został nadany
+
+3. Oświadczenie rozwiedzionego małżonka
+Osoba, która złożyła oświadczenie, oświadczyła, że powraca do noszonego przed zawarciem
+małżeństwa nazwiska:
+Podstawa prawna: art. 59 ustawy z dnia 25 lutego 1964 r. - Kodeks rodzinny i opiekuńczy.
+
+4. Akt małżeństwa
+Oznaczenie aktu małżeństwa
+Miejsce sporządzenia aktu
+małżeństwa
+
+Informacje o rozwodzie
+Wyżej wymieniona osoba oświadczyła, że małżeństwo zostało rozwiązane przez rozwód.
+Oznaczenie sądu
+Sygnatura akt
+Data uprawomocnienia
+orzeczenia
+
+6. Informacja o udziale biegłego, jeżeli brał udział w czynności
+Biegły złożył oświadczenie o sumiennym i bezstronnym wykonaniu zadania.
+Imię
+Nazwisko
+
+7. Informacja o udziale tłumacza, jeżeli brał udział w czynności
+Tłumacz złożył oświadczenie o sumiennym i bezstronnym wykonaniu zadania.
+Imię
+Nazwisko
+
+Protokół przyjęcia oświadczenia rozwiedzionego małżonka o powrocie do nazwiska
+noszonego przed zawarciem małżeństwa
+
+strona
+
+Dziennik Ustaw
+
+– 53 –
+
+Poz. 698
+
+8. Imię i nazwisko kierownika urzędu stanu cywilnego albo konsula Rzeczypospolitej Polskiej, który przyjął oświadczenie
+Imię
+Nazwisko
+
+9. Adnotacja o opłacie skarbowej
+
+10. Podpisy i pieczęcie
+Po odczytaniu protokół podpisali:
+Własnoręczny czytelny podpis
+rozwiedzionego małżonka
+Własnoręczny czytelny podpis biegłego,
+jeżeli brał udział w czynności
+Własnoręczny czytelny podpis tłumacza,
+jeżeli brał udział w czynności
+Własnoręczny podpis kierownika urzędu stanu
+cywilnego albo konsula Rzeczypospolitej Polskiej
+i pieczęć z imieniem, nazwiskiem
+i stanowiskiem służbowym
+Pieczęć urzędowa
+
+Protokół przyjęcia oświadczenia rozwiedzionego małżonka o powrocie do nazwiska
+noszonego przed zawarciem małżeństwa
+
+strona
+
+2/ 2
+
+Dziennik Ustaw
+
+– 54 –
+
+Poz. 698
+Załącznik nr 21
+
+WZÓR
+WZÓR
+
+Rzeczpospolita
+Polska
+
+Załącznik nr 21
+
+USC/P/8
+
+Oznaczenie organu, który przyjął
+zgłoszenie zgonu
+
+Protokół zgłoszenia zgonu
+1. Imię i nazwisko kierownika urzędu stanu cywilnego, który przyjął zgłoszenie zgonu
+Imię
+Nazwisko
+
+2. Data i miejsce zgłoszenia
+Data
+Miejsce
+
+3. Czas i miejsce zgonu / znalezienia zwłok
+Data zgonu
+Godzina zgonu
+Miejsce zgonu
+Data znalezienia zwłok
+Godzina znalezienia zwłok
+Miejsce znalezienia zwłok
+
+4. Dane zgłaszającego zgon
+Imię (imiona)
+Nazwisko
+Nazwa podmiotu
+
+5. Dane osoby zmarłej
+Osoba zmarła
+Imię pierwsze
+Imię drugie
+Imiona kolejne
+Nazwisko
+Nazwisko rodowe
+Stan cywilny
+Data urodzenia
+Miejsce urodzenia
+Obywatelstwo
+Numer PESEL
+Rodzice osoby zmarłej
+Ojciec
+
+Matka
+
+Imię (imiona)
+Nazwisko
+Nazwisko rodowe
+Dane rodziców uzupełniane w przypadku zgonu dziecka poniżej roku życia
+Rok zawarcia związku
+małżeńskiego
+Data urodzenia matki
+
+Protokół zgłoszenia zgonu
+
+strona
+
+Dziennik Ustaw
+
+– 55 –
+
+Poz. 698
+
+Małżonek osoby zmarłej, jeżeli w chwili śmierci osoba pozostawała w związku małżeńskim
+Imię (imiona)
+Nazwisko
+Nazwisko rodowe
+Numer PESEL
+
+6. Informacja o udziale biegłego, jeżeli brał udział w czynności
+Biegły złożył oświadczenie o sumiennym i bezstronnym wykonaniu zadania.
+Imię
+Nazwisko
+
+7. Informacja o udziale tłumacza, jeżeli brał udział w czynności
+Tłumacz złożył oświadczenie o sumiennym i bezstronnym wykonaniu zadania.
+Imię
+Nazwisko
+
+8. Podpisy i pieczęcie
+Po odczytaniu protokół podpisali:
+Własnoręczny czytelny podpis
+zgłaszającego zgon
+Własnoręczny czytelny podpis biegłego,
+jeżeli brał udział w czynności
+Własnoręczny czytelny podpis tłumacza,
+jeżeli brał udział w czynności
+
+Własnoręczny podpis kierownika urzędu stanu cywilnego
+i pieczęć z imieniem, nazwiskiem i stanowiskiem służbowym
+
+Pieczęć urzędowa
+
+Protokół zgłoszenia zgonu
+
+strona
+
+Dziennik Ustaw
+
+– 56 –
+
+Poz. 698
+Załącznik nr 22
+
+WZÓR
+WZÓR
+
+Rzeczpospolita
+Polska
+
+Załącznik nr 22
+
+Oznaczenie organu, który przyjął
+oświadczenia
+
+USC/P/5
+
+Protokół przyjęcia oświadczeń, o których mowa w art. 88 § 3
+Kodeksu rodzinnego i opiekuńczego
+1. Imię i nazwisko kierownika urzędu stanu cywilnego, który przyjął oświadczenia
+Imię
+Nazwisko
+
+2. Data i miejsce przyjęcia oświadczeń
+Data
+Miejsce
+
+Dane rodziców
+Ojciec
+
+Matka
+
+Imię pierwsze
+Imię drugie
+Imiona kolejne
+Nazwisko
+Nazwisko rodowe
+Data urodzenia
+Miejsce urodzenia
+Numer PESEL, jeżeli
+został nadany
+Adres do korespondencji
+Ulica, numer domu, numer
+lokalu
+Kod pocztowy
+Miejscowość
+
+4. Akt małżeństwa
+Miejsce sporządzenia aktu
+Oznaczenie aktu
+
+5. Oświadczenie rodziców
+Rodzice oświadczyli, że:
+zmieniają wskazane przez nich nazwisko dziecka, które zamieszczone jest
+w akcie małżeństwa:
+nie złożyli zgodnych oświadczeń w sprawie nazwiska dziecka.
+Dla pierwszego wspólnego dziecka wybierają zatem nazwisko:
+Płeć
+Data urodzenia
+Miejsce urodzenia
+Podstawa prawna: art. 88 § 3 ustawy z dnia 25 lutego 1964 r. - Kodeks rodzinny i opiekuńczy.
+
+Protokół jest podstawą dołączenia wzmianki dodatkowej do aktu małżeństwa rodziców.
+
+Protokół przyjęcia oświadczeń, o których mowa w art. 88 § 3
+Kodeksu rodzinnego i opiekuńczego
+
+strona
+
+Dziennik Ustaw
+
+– 57 –
+
+Poz. 698
+
+6. Adnotacja o opłacie skarbowej
+
+7. Informacja o udziale biegłego, jeżeli brał udział w czynności
+Biegły złożył oświadczenie o sumiennym i bezstronnym wykonaniu zadania.
+Imię
+Nazwisko
+
+8. Informacja o udziale tłumacza, jeżeli brał udział w czynności
+Tłumacz złożył oświadczenie o sumiennym i bezstronnym wykonaniu zadania.
+Imię
+Nazwisko
+
+9. Podpisy i pieczęcie
+Po odczytaniu protokół podpisali:
+Własnoręczny czytelny podpis ojca dziecka
+
+Własnoręczny czytelny podpis matki dziecka
+Własnoręczny czytelny podpis biegłego,
+jeżeli brał udział w czynności
+Własnoręczny czytelny podpis tłumacza,
+jeżeli brał udział w czynności
+
+Własnoręczny podpis kierownika urzędu stanu cywilnego
+i pieczęć z imieniem, nazwiskiem i stanowiskiem służbowym
+
+Pieczęć urzędowa
+
+Protokół przyjęcia oświadczeń, o których mowa w art. 88 § 3
+Kodeksu rodzinnego i opiekuńczego
+
+strona
+
+Dziennik Ustaw
+
+– 58 –
+
+Poz. 698
+Załącznik nr 23
+
+WZÓR
+
+WZÓR
+
+Rzeczpospolita
+Polska
+
+Załącznik nr 23
+
+Oznaczenie organu, który przyjął
+oświadczenia
+
+USC/P/3
+
+Protokół przyjęcia oświadczeń małżonków, że dziecko będzie nosiło takie
+samo nazwisko, jakie nosi albo nosiłoby ich wspólne dziecko
+1. Data i miejsce przyjęcia oświadczeń
+Data
+Miejsce
+
+2. Dane małżonków
+Rodzic dziecka
+
+Małżonek
+
+Imię pierwsze
+Imię drugie
+Imiona kolejne
+Nazwisko
+Nazwisko rodowe
+Data urodzenia
+Miejsce urodzenia
+Numer PESEL rodzica
+dziecka, jeżeli został nadany
+Adres do korespondencji
+Ulica, numer domu, numer
+lokalu
+Kod pocztowy
+Miejscowość
+
+3. Akt małżeństwa
+Miejsce sporządzenia aktu
+Oznaczenie aktu
+
+Dane dziecka, któremu nadano nazwisko
+Imię pierwsze
+Imię drugie
+Imiona kolejne
+Nazwisko
+Numer PESEL, jeżeli
+został nadany
+Miejsce sporządzenia aktu
+urodzenia
+Oznaczenie aktu urodzenia
+
+5. Oświadczenia małżonków
+Małżonkowie zgodnie oświadczyli, że dziecku
+kobiety
+mężczyzny
+nadają nazwisko, które nosi albo nosiłoby ich wspólne dziecko:
+Podstawa prawna: art. 90 ustawy z dnia 25 lutego 1964 r. - Kodeks rodzinny i opiekuńczy..
+
+Protokół przyjęcia oświadczeń małżonków, że dziecko będzie nosiło takie samo
+nazwisko, jakie nosi albo nosiłoby ich wspólne dziecko
+
+strona
+
+Dziennik Ustaw
+
+– 59 –
+
+Poz. 698
+
+6. Informacja o udziale biegłego, jeżeli brał udział w czynności
+Biegły złożył oświadczenie o sumiennym i bezstronnym wykonaniu zadania.
+Imię
+Nazwisko
+
+7. Informacja o udziale tłumacza, jeżeli brał udział w czynności
+Tłumacz złożył oświadczenie o sumiennym i bezstronnym wykonaniu zadania.
+Imię
+Nazwisko
+
+8. Imię i nazwisko kierownika urzędu stanu cywilnego albo konsula Rzeczypospolitej Polskiej,
+który przyjął oświadczenia
+Imię
+Nazwisko
+
+Informacja o dopuszczalności nadania dziecku nazwiska, jakie nosi albo
+nosiłoby wspólne dziecko małżonków
+Dopuszczam nadanie dziecku nazwiska.
+Podstawa prawna: art. 90 ustawy z dnia 25 lutego 1964 r. - Kodeks rodzinny i opiekuńczy.
+
+10. Informacja o zgodzie lub braku zgody dziecka, które ukończyło 13 lat, na zmianę nazwiska
+Stwierdzam, że dziecko zgodziło się na zmianę nazwiska
+
+Wyrażam zgodę na zmianę mojego nazwiska (dotyczy dziecka, które ukończyło 13 lat).
+Data
+
+dd-mm-rrrr
+Własnoręczny czytelny podpis dziecka,
+które ukończyło 13 lat
+
+Stwierdzam, że dziecko nie zgodziło się na zmianę nazwiska
+
+11. Podpisy i pieczęcie
+Po odczytaniu protokół podpisali:
+Własnoręczny czytelny podpis rodzica dziecka
+Własnoręczny czytelny podpis małżonka rodzica
+Własnoręczny czytelny podpis biegłego,
+jeżeli brał udział w czynności
+Własnoręczny czytelny podpis tłumacza,
+jeżeli brał udział w czynności
+Własnoręczny podpis kierownika urzędu stanu cywilnego
+albo konsula Rzeczypospolitej Polskiej i pieczęć
+z imieniem,nazwiskiem i stanowiskiem służbowym
+Pieczęć urzędowa
+
+Protokół przyjęcia oświadczeń małżonków, że dziecko będzie nosiło takie
+samo nazwisko, jakie nosi albo nosiłoby ich wspólne dziecko
+
+strona
+
+Dziennik Ustaw
+
+– 60 –
+
+Poz. 698
+Załącznik nr 24
+
+WZÓR
+
+WZÓR
+
+Rzeczpospolita
+Polska
+
+Załącznik nr 24
+
+Oznaczenie organu, który przyjął
+oświadczenie
+
+USC/P/1
+
+Protokół przyjęcia oświadczenia o zmianie imienia lub imion
+1. Data i miejsce przyjęcia oświadczeń rodziców dziecka
+Data
+Miejsce
+
+Rodzice dziecka
+Ojciec
+
+Matka
+
+Imię pierwsze
+Imię drugie
+Imiona kolejne
+Nazwisko
+Nazwisko rodowe
+Data urodzenia
+Miejsce urodzenia
+Numer PESEL, jeżeli
+został nadany
+Adres do korespondencji
+Ulica, numer domu, numer
+lokalu
+Kod pocztowy
+Miejscowość
+
+3. Oświadczenia rodziców dziecka
+Rodzice dziecka zgodnie oświadczyli, że dziecku:
+Imię (imiona)
+Nazwisko
+Numer PESEL, jeżeli
+został nadany
+zmieniają imię (imiona) wpisane do aktu urodzenia dziecka w chwili jego sporządzenia na:
+Imię pierwsze
+Imię drugie
+Podstawa prawna: art. 70 ustawy z dnia 28 listopada 2014 r. - Prawo o aktach stanu cywilnego.
+Protokół jest podstawą dołączenia wzmianki dodatkowej do aktu urodzenia dziecka.
+
+Dane aktu urodzenia dziecka
+Miejsce sporządzenia aktu
+urodzenia
+Oznaczenie aktu urodzenia
+
+5. Informacja o udziale biegłego, jeżeli brał udział w czynności
+Biegły złożył oświadczenie o sumiennym i bezstronnym wykonaniu zadania.
+Imię
+Nazwisko
+
+Protokół przyjęcia oświadczenia o zmianie imienia lub imion
+
+strona
+
+Dziennik Ustaw
+
+– 61 –
+
+Poz. 698
+
+6. Informacja o udziale tłumacza, jeżeli brał udział w czynności
+Tłumacz złożył oświadczenie o sumiennym i bezstronnym wykonaniu zadania.
+Imię
+Nazwisko
+
+7. Imię i nazwisko kierownika urzędu stanu cywilnego albo konsula Rzeczypospolitej Polskiej, który przyjął
+oświadczenie
+Imię
+Nazwisko
+
+8. Adnotacja o opłacie skarbowej
+
+9. Podpisy i pieczęcie
+Po odczytaniu protokół podpisali:
+Własnoręczny czytelny podpis matki
+
+Własnoręczny czytelny podpis ojca
+
+Własnoręczny czytelny podpis biegłego,
+jeżeli brał udział w czynności
+Własnoręczny czytelny podpis tłumacza,
+jeżeli brał udział w czynności
+Własnoręczny podpis kierownika urzędu stanu cywilnego
+albo konsula Rzeczypospolitej Polskiej i pieczęć
+z imieniem, nazwiskiem i stanowiskiem służbowym
+
+Pieczęć urzędowa
+
+Protokół przyjęcia oświadczenia o zmianie imienia lub imion
+
+strona
+
+Dziennik Ustaw
+
+– 62 –
+
+Poz. 698
+Załącznik nr 25
+
+WZÓR
+
+Załącznik nr 25
+
+WZÓR
+
+Rzeczpospolita
+Polska
+
+USC/Z/5
+
+Data wydania zaświadczenia:
+Miejsce wydania zaświadczenia:
+Oznaczenie organu wydającego zaświadczenie
+
+Zaświadczenie potwierdzające uznanie ojcostwa
+1. Treść zaświadczenia i podstawa prawna
+Niżej wymienione osoby złożyły oświadczenia konieczne do uznania ojcostwa:
+dziecka nieurodzonego
+dziecka urodzonego
+po śmierci dziecka
+Podstawa prawna: art. 63 ust. 9 i 10 ustawy z dnia 28 listopada 2014 r.
+— Prawo o aktach stanu cywilnego.
+
+Dane rodziców
+Ojciec
+
+Matka
+
+Imię pierwsze
+Imię drugie
+Imiona kolejne
+Nazwisko
+Nazwisko rodowe
+Data urodzenia
+Miejsce urodzenia
+3. Data i miejsce przyjęcia oświadczeń, które są konieczne do uznania ojcostwa
+Ojciec
+
+Matka
+
+Data
+Miejsce
+4. Dane dziecka
+Imię pierwsze
+Imię drugie
+Imiona kolejne
+Nazwisko
+
+Zaświadczenie potwierdzające uznanie ojcostwa
+
+strona
+
+Dziennik Ustaw
+
+– 63 –
+
+Poz. 698
+
+Płeć
+Data urodzenia
+Miejsce urodzenia
+Oznaczenie aktu
+urodzenia
+Oznaczenie urzędu stanu
+cywilnego, w którym
+sporządzono akt
+urodzenia
+Oznaczenie aktu zgonu
+Oznaczenie urzędu stanu
+cywilnego, w którym
+sporządzono akt zgonu
+Nazwisko dziecka po
+uznaniu ojcostwa
+
+Imię i nazwisko kierownika urzędu stanu cywilnego albo konsula
+Rzeczypospolitej Polskiej, który wydał zaświadczenie
+Imię
+Nazwisko
+
+6. Pieczęcie i podpis
+Własnoręczny podpis kierownika urzędu stanu
+cywilnego albo konsula Rzeczypospolitej Polskiej
+i pieczęć z imieniem, nazwiskiem i stanowiskiem
+służbowym
+
+Pieczęć urzędowa
+
+Zaświadczenie potwierdzające uznanie ojcostwa
+
+strona
+
+Dziennik Ustaw
+
+– 64 –
+
+Poz. 698
+Załącznik nr 26
+
+WZÓR
+WZÓR
+
+Rzeczpospolita
+Polska
+
+Załącznik nr 26
+
+Data wydania zaświadczenia:
+
+USC/Z/3
+
+Miejsce wydania zaświadczenia:
+
+Oznaczenie organu wydającego zaświadczenie
+
+Zaświadczenie stwierdzające brak okoliczności wyłączających zawarcie
+małżeństwa
+1. Treść zaświadczenia i podstawa prawna
+Pomiędzy niżej wymienionymi osobami nie zachodzą okoliczności, które według
+prawa polskiego wyłączałyby zawarcie małżeństwa.
+Dokument wydaje się w celu zawarcia małżeństwa w Rzeczypospolitej Polskiej
+przed duchownym w sposób określony w art. 1 § 2 i 3 ustawy z dnia 25 lutego
+1964 r. - Kodeks rodzinny i opiekuńczy.
+Podstawa prawna: art. 41 ustawy z dnia 25 lutego 1964 r. - Kodeks rodzinny
+i opiekuńczy.
+2. Dane osób, które zamierzają zawrzeć małżeństwo
+Mężczyzna
+
+Kobieta
+
+Imię pierwsze
+Imię drugie
+Imiona kolejne
+Nazwisko
+Nazwisko rodowe
+Stan cywilny
+Data urodzenia
+Miejsce urodzenia
+3. Dane rodziców osób, które zamierzają zawrzeć małżeństwo
+Ojciec mężczyzny
+
+Ojciec kobiety
+
+Imię (imiona)
+Nazwisko
+Nazwisko rodowe
+
+Zaświadczenie stwierdzające brak okoliczności wyłączających zawarcie małżeństwa
+
+strona
+
+Dziennik Ustaw
+
+– 65 –
+Matka mężczyzny
+
+Poz. 698
+Matka kobiety
+
+Imię (imiona)
+Nazwisko
+Nazwisko rodowe
+4. Oświadczenia osób, które zamierzają zawrzeć małżeństwo w sprawie nazwisk
+Osoby, o których mowa w punkcie 2, oświadczyły,
+że po zawarciu małżeństwa będą nosiły nazwiska:
+Kobieta
+Mężczyzna
+Dzieci zrodzone z tego małżeństwa będą nosiły nazwisko:
+
+Data złożenia oświadczenia przez kobietę:
+Data złożenia oświadczenia przez mężczyznę:
+
+5. Termin ważności zaświadczenia
+
+6. Pieczęcie i podpis
+
+Zaświadczenie jest ważne do dnia:
+
+Własnoręczny podpis kierownika urzędu stanu
+cywilnego i pieczęć z imieniem, nazwiskiem
+i stanowiskiem służbowym.
+
+Pieczęć urzędowa
+
+Zaświadczenie stwierdzające brak okoliczności wyłączających zawarcie małżeństwa
+
+strona
+
+Dziennik Ustaw
+
+– 66 –
+
+Poz. 698
+Załącznik nr 27
+
+WZÓR
+
+Załącznik nr 27
+
+WZÓR
+
+..................................................... ............................................................................................................................................... ...............................................................
+.........................................................................................................................................................................................................................................................
+...................................................................
+.............................................
+Data
+
+Miejscowość
+
+Numer
+
+Zaświadczenie stwierdzające, że oświadczenia o wstąpieniu w związek
+małżeński zostały złożone w obecności duchownego
+Niniejszym potwierdzam, że w dniu ............................................................................................................................................... przede mną
+data zawarcia małżeństwa
+
+......................................
+
+..................................................................................................................................................................................................................................................................
+imię (imiona), nazwisko, stanowisko duchownego, który przyjął oświadczenia
+
+w ............................................................................................................................................................................................................................................................
+miejsce zawarcia małżeństwa
+
+..................................................................................................................................................................................................................................................................
+pełna nazwa i adres jednostki organizacyjnej kościoła lub związku wyznaniowego
+
+..................................................................................................................................................................................................................................................................
+..................................................................................................................................................................................................................................................................
+imię (imiona), nazwisko mężczyzny zawierającego małżeństwo
+
+..................................................................................................................................................................................................................................................................
+imię (imiona), nazwisko kobiety zawierającej małżeństwo
+
+zawarli małżeństwo podlegające prawu ...................................................................................................................................................................
+nazwa kościoła lub związku wyznaniowego
+
+zgodnie oświadczając wolę jednoczesnego zawarcia małżeństwa podlegające prawu polskiemu.
+Świadkami zawartego małżeństwa byli:
+...................................................................................................................................................................................................................................................................
+Imię (imiona) i nazwisko
+
+...................................................................................................................................................................................................................................................................
+Imię (imiona) i nazwisko
+
+Własnoręczne czytelne podpisy osób zawierających małżeństwo, świadków oraz duchownego,
+przed którym zostało zawarte małżeństwo:
+
+Mężczyzna
+
+Świadek 1
+
+Kobieta
+
+Świadek 2
+
+Duchowny
+
+Zawarcie małżeństwa zarejestrowano w księdze
+małżeństw pod poz.
+
+.............................................................................................................................
+
+Niniejsze zaświadczenie stanowi podstawę do
+sporządzenia aktu małżeństwa przez kierownika
+urzędu stanu cywilnego w
+
+..............................................................................................................................
+
+Pieczęć kościoła lub związku wyznaniowego
+
+Imię (imiona), nazwisko i własnoręczny czytelny podpis duchownego
+upoważnionego do sporządzania zaświadczeń, stanowisko
+
+..............................................
+
+Dziennik Ustaw
+
+– 67 –
+
+Poz. 698
+Załącznik nr 28
+
+WZÓR
+
+WZÓR
+
+Załącznik nr 28
+
+USC/Z/4
+
+Data wydania zaświadczenia:
+Miejsce wydania zaświadczenia:
+Oznaczenie organu wydającego zaświadczenie
+
+Zaświadczenie stwierdzające, że zgodnie z prawem polskim
+można zawrzeć małżeństwo
+1. Treść zaświadczenia i podstawa prawna
+Niżej wymieniona osoba zamierzająca zawrzeć małżeństwo poza granicami
+Rzeczypospolitej Polskiej może zgodnie z prawem polskim zawrzeć małżeństwo.
+Podstawa prawna: art. 83 ustawy z dnia 28 listopada 2014 r. — Prawo o aktach
+stanu cywilnego.
+
+2. Dane osoby, która zamierza zawrzeć małżeństwo
+Imię pierwsze
+Imię drugie
+Imiona kolejne
+Nazwisko
+Nazwisko rodowe
+Płeć
+Stan cywilny
+Data urodzenia
+Miejsce urodzenia
+Obywatelstwo
+
+3. Imiona i nazwiska rodziców osoby, która zamierza zawrzeć małżeństwo
+Ojciec
+
+Matka
+
+Imię (imiona)
+Nazwisko
+Nazwisko rodowe
+
+4. Dane drugiej osoby, która ma zawrzeć małżeństwo
+Imię pierwsze
+Imię drugie
+Imiona kolejne
+Nazwisko
+Nazwisko rodowe
+Płeć
+Data urodzenia
+Miejsce urodzenia
+Obywatelstwo
+
+Zaświadczenie stwierdzające, że zgodnie z prawem polskim można
+zawrzeć małżeństwo
+
+strona
+
+Dziennik Ustaw
+
+– 68 –
+
+5. Termin ważności zaświadczenia
+Zaświadczenie jest ważne do dnia:
+
+Poz. 698
+
+7. Pieczęcie i podpis
+Własnoręczny podpis kierownika urzędu stanu
+cywilnego albo konsula Rzeczypospolitej Polskiej
+
+6. Adnotacja o opłacie skarbowej
+
+i pieczęć z imieniem, nazwiskiem i stanowiskiem
+służbowym.
+
+Pieczęć urzędowa
+
+Zaświadczenie stwierdzające, że zgodnie z prawem polskim można
+zawrzeć małżeństwo
+
+strona
+
+Dziennik Ustaw
+
+– 69 –
+
+Poz. 698
+
+Opis zabezpieczeń przed fałszerstwem blankietu zaświadczenia stwierdzającego, że zgodnie z
+prawem polskim można zawrzeć małżeństwo
+Zaświadczenie stwierdzające, że zgodnie z prawem polskim można zawrzeć małżeństwo ma formę
+dwustronicowego dokumentu formatu A4 o wymiarach 210 mm x 297 mm. Wydawany jest na
+blankiecie utrzymanym w niebieskiej kolorystyce wykonanym na papierze:
+
+ze znakiem wodnym;
+niewykazującym luminescencji w promieniowaniu ultrafioletowym;
+posiadającym włókna zabezpieczające widoczne w promieniowaniu ultrafioletowym;
+posiadającym drobny pyłek wykazujący luminescencję w promieniowaniu ultrafioletowym.
+
+Ponadto w blankiecie zaświadczenia stwierdzającego, że zgodnie z prawem polskim można zawrzeć
+małżeństwo umieszczono następujące zabezpieczenia:
+
+tło giloszowe wykonane w technice druku irysowego;
+druk reliefowy;
+mikrodruki;
+elementy graficzne wykonane farbą aktywną w promieniowaniu ultrafioletowym;
+element graficzny wykonany farbą zmienną optycznie;
+element graficzny wykonany farbą irydyscentną;
+element graficzny zawierający efekt kątowy;
+element graficzny wykonany techniką suchego tłoczenia;
+oznaczenie indywidualne składające się z dwóch liter i siedmiu liczb.
+
+Dziennik Ustaw
+
+– 70 –
+
+Poz. 698
+Załącznik nr 29
+
+WZÓR
+
+Rzeczpospolita
+Polska
+
+WZÓR
+
+Data wydania zaświadczenia:
+Miejsce wydania zaświadczenia:
+
+Załącznik nr 29
+
+USC/Z/1
+
+Oznaczenie organu wydającego zaświadczenie
+
+Zaświadczenie o zamieszczonych lub niezamieszczonych w rejestrze stanu
+cywilnego danych dotyczących wskazanej osoby
+
+Dane osoby, której dotyczy zaświadczenie
+Imię pierwsze
+Imię drugie
+Imiona kolejne
+Nazwisko
+
+Informacja o aktach stanu cywilnego wskazanej osoby
+
+Dla osoby, której dotyczy zaświadczenie, w rejestrze stanu cywilnego:
+został sporządzony akt
+w zakresie danych wskazanych przez wnioskodawcę, nie został sporządzony akt
+urodzenia
+Informacje o akcie urodzenia
+Oznaczenie aktu
+Imię pierwsze
+Imię drugie
+Imiona kolejne
+Nazwisko
+Data urodzenia
+Miejsce urodzenia
+małżeństwa
+Informacje o akcie małżeństwa
+Oznaczenie aktu
+Data zawarcia
+małżeństwa
+Miejsce zawarcia
+małżeństwa
+Zaświadczenie o zamieszczonych lub niezamieszczonych w rejestrze stanu cywilnego
+danych dotyczących wskazanej osoby
+
+strona
+
+Dziennik Ustaw
+
+– 71 –
+Mężczyzna
+
+Poz. 698
+Kobieta
+
+Imię pierwsze
+Imię drugie
+Imiona kolejne
+Nazwisko
+zgonu
+Informacje o akcie zgonu
+Oznaczenie aktu
+Imię pierwsze
+Imię drugie
+Imiona kolejne
+Nazwisko
+Data zgonu
+Miejsce zgonu
+
+Informacja o danych dotyczących wskazanej osoby lub o przypiskach przy akcie, zamieszczonych lub
+niezamieszczonych w rejestrze stanu cywilnego
+Akt urodzenia
+Dane niezamieszczone
+w akcie
+Dane zamieszczone
+przy akcie
+Dane niezamieszczone
+przy akcie
+Przypiski
+zamieszczone przy akcie
+
+Przypiski niezamieszczone
+przy akcie
+Akt małżeństwa
+Dane niezamieszczone
+w akcie
+Dane zamieszczone
+przy akcie
+Dane niezamieszczone
+przy akcie
+Przypiski
+zamieszczone przy akcie
+Przypiski niezamieszczone
+przy akcie
+Akt zgonu
+Zaświadczenie o zamieszczonych lub niezamieszczonych w rejestrze stanu cywilnego
+danych dotyczących wskazanej osoby
+
+strona
+
+Dziennik Ustaw
+
+– 72 –
+
+Poz. 698
+
+Akt zgonu
+Dane niezamieszczone
+w akcie
+Dane zamieszczone
+przy akcie
+Dane niezamieszczone
+przy akcie
+Przypiski zamieszczone
+przy akcie
+Przypiski niezamieszczone
+przy akcie
+4. Imię i nazwisko wnioskodawcy
+Imię (imiona)
+Nazwisko
+5. Informacje o zaświadczeniu
+
+6. Pieczęcie i podpis
+
+Podstawa prawna
+
+Własnoręczny podpis osoby wydającej zaświadczenie
+
+Podstawa prawna: art. 44 ust. 1 pkt 2 ustawy z dnia 28 listopada 2014 r.
+— Prawo o aktach stanu cywilnego.
+
+służbowym.
+
+i pieczęć z imieniem, nazwiskiem i stanowiskiem
+
+Termin ważności zaświadczenia
+Zaświadczenie jest ważne do dnia:
+Adnotacja o opłacie skarbowej
+
+Pieczęć urzędowa
+
+Zaświadczenie o zamieszczonych lub niezamieszczonych w rejestrze stanu cywilnego
+danych dotyczących wskazanej osoby
+
+strona
+
+Dziennik Ustaw
+
+– 73 –
+
+Poz. 698
+Załącznik nr 30
+
+WZÓR
+
+Rzeczpospolita
+Polska
+
+WZÓR
+
+Załącznik nr 30
+
+USC/Z/1e
+
+Data wydania zaświadczenia:
+Miejsce wydania zaświadczenia:
+
+Zaświadczenie o zamieszczonych lub niezamieszczonych w rejestrze stanu
+cywilnego danych dotyczących wskazanej osoby
+
+Dane osoby, której dotyczy zaświadczenie
+Imię pierwsze
+Imię drugie
+Imiona kolejne
+Nazwisko
+
+Informacja o aktach stanu cywilnego wskazanej osoby
+
+Dla osoby, której dotyczy zaświadczenie, w rejestrze stanu cywilnego:
+został sporządzony akt
+w zakresie danych wskazanych przez wnioskodawcę nie został sporządzony akt
+urodzenia
+Informacje o akcie urodzenia
+Oznaczenie aktu
+Imię pierwsze
+Imię drugie
+Imiona kolejne
+Nazwisko
+Data urodzenia
+Miejsce urodzenia
+małżeństwa
+Informacje o akcie małżeństwa
+Oznaczenie aktu
+Data zawarcia
+małżeństwa
+Miejsce zawarcia
+małżeństwa
+Mężczyzna
+
+Kobieta
+
+Imię pierwsze
+Imię drugie
+
+Zaświadczenie o zamieszczonych lub niezamieszczonych w rejestrze stanu cywilnego
+danych dotyczących wskazanej osoby
+
+strona
+
+Dziennik Ustaw
+
+– 74 –
+
+Poz. 698
+
+Imiona kolejne
+Nazwisko
+zgonu
+Informacje o akcie zgonu
+Oznaczenie aktu
+Imię pierwsze
+Imię drugie
+Imiona kolejne
+Nazwisko
+Data zgonu
+Miejsce zgonu
+
+Informacja o danych dotyczących wskazanej osoby lub o przypiskach przy akcie, zamieszczonych lub
+niezamieszczonych w rejestrze stanu cywilnego
+Akt urodzenia
+Dane niezamieszczone
+w akcie
+Dane zamieszczone
+przy akcie
+Dane niezamieszczone
+przy akcie
+Przypiski zamieszczone
+przy akcie
+
+Przypiski niezamieszczone
+przy akcie
+Akt małżeństwa
+Dane niezamieszczone
+w akcie
+Dane zamieszczone
+przy akcie
+Dane niezamieszczone
+przy akcie
+Przypiski zamieszczone
+przy akcie
+Przypiski niezamieszczone
+przy akcie
+
+Zaświadczenie o zamieszczonych lub niezamieszczonych w rejestrze stanu cywilnego
+danych dotyczących wskazanej osoby
+
+strona
+
+Dziennik Ustaw
+
+– 75 –
+
+Poz. 698
+
+Akt zgonu
+Dane niezamieszczone
+w akcie
+Dane zamieszczone
+przy akcie
+Dane niezamieszczone
+przy akcie
+Przypiski zamieszczone
+przy akcie
+Przypiski niezamieszczone
+przy akcie
+4. Imię i nazwisko wnioskodawcy
+Imię (imiona)
+Nazwisko
+5. Informacje o zaświadczeniu
+Podstawa prawna
+Podstawa prawna: art. 44 ust. 1 pkt 2 ustawy z dnia 28 listopada 2014 r. – Prawo
+o aktach stanu cywilnego .
+Termin ważności zaświadczenia
+Zaświadczenie jest ważne do dnia:
+Adnotacja o opłacie skarbowej
+
+Podpis
+Dokument został opatrzony kwalifikowanym podpisem elektronicznym.
+
+Zaświadczenie o zamieszczonych lub niezamieszczonych w rejestrze stanu cywilnego
+danych dotyczących wskazanej osoby
+
+strona
+
+Dziennik Ustaw
+
+– 76 –
+
+Poz. 698
+Załącznik nr 31
+
+WZÓR
+WZÓR
+Rzeczpospolita
+Polska
+
+Załącznik nr 31
+USC/W/11
+
+Oznaczenie organu, do którego
+kierowany jest wniosek
+
+Wniosek o wydanie zaświadczenia o stanie cywilnym
+Instrukcja wypełniania w trzech krokach
+
+WYPEŁNIAJ WIELKIMI LITERAMI
+
+Pole wyboru zaznaczaj
+
+Wypełniaj kolorem czarnym lub niebieskim
+
+Dane wnioskodawcy, treść wniosku i oświadczenie
+Imię (imiona)
+Nazwisko
+Numer PESEL,
+jeżeli został nadany
+Adres do korespondencji
+Ulica
+Numer domu
+Kod pocztowy
+
+Numer lokalu
+
+Miejscowość
+
+Numer telefonu
+Adres poczty
+elektronicznej
+
+Numer nie jest obowiązkowy, ale ułatwi kontakt w sprawie wydania zaświadczenia.
+
+Adres poczty elektronicznej nie jest obowiązkowy, ale ułatwi kontakt w sprawie wydania zaświadczenia.
+
+Wyrażam zgodę na przekazanie do rejestru danych kontaktowych imienia, nazwiska, numeru PESEL
+oraz:
+numeru telefonu komórkowego
+
+adresu poczty elektronicznej
+
+Jeśli wyrażasz zgodę na przekazanie danych, zaznacz co najmniej jedno pole wyboru.
+
+Zgodę możesz wyrazić jedynie, jeśli składasz wniosek w swoim imieniu.
+Przekazanie danych do rejestru danych kontaktowych nie jest obowiązkowe. Mogą one umożliwić innym
+podmiotom (np. urzędom) szybki kontakt z tobą celem sprawnego załatwienia sprawy i poinformowania cię
+o działaniach, jakie te podmioty podejmują w twoich sprawach. Zgodę możesz wycofać w każdej chwili.
+
+Wniosek o wydanie zaświadczenia o stanie cywilnym
+
+strona
+
+Dziennik Ustaw
+
+– 77 –
+
+Poz. 698
+
+Składam wniosek o wydanie zaświadczenia o moim stanie cywilnym, to jest:
+panna/kawaler
+zamężna/żonaty
+rozwiedziona/rozwiedziony
+wdowa/wdowiec
+Pouczenie
+Zgodnie z art. 233 § 1 w związku z § 6 ustawy z dnia 6 czerwca 1997 r. - Kodeks
+karny: Kto, składając zeznanie mające służyć za dowód w postępowaniu
+sądowym lub w innym postępowaniu prowadzonym na podstawie ustawy,
+zeznaje nieprawdę lub zataja prawdę, podlega karze pozbawienia wolności
+od 6 miesięcy do lat 8.
+Oświadczam, że nie istnieją okoliczności mające wpływ na stan cywilny,
+nieodzwierciedlone w rejestrze stanu cywilnego.
+
+Sposób odbioru zaświadczenia
+Chcę odebrać dokument:
+osobiście na piśmie
+pocztą na piśmie
+w formie dokumentu elektronicznego
+
+Załączniki
+dowód należnej opłaty skarbowej lub uwierzytelniona kopia dowodu zapłaty
+inny (jaki)
+
+Miejsce i data sporządzenia
+Data
+
+dd-mm-rrrr
+
+Miejscowość
+
+Podpis
+Własnoręczny czytelny
+podpis osoby, która
+składa wniosek
+
+Adnotacje urzędowe (wypełnia urzędnik)
+
+Wniosek o wydanie zaświadczenia o stanie cywilnym
+
+strona
+
+Dziennik Ustaw
+
+– 78 –
+
+Poz. 698
+Załącznik nr 32
+
+WZÓR
+WZÓR
+
+Załącznik nr 32
+
+Rzeczpospolita
+Polska
+
+USC/W/11e
+
+Wniosek o wydanie zaświadczenia o stanie cywilnym
+
+Dane wnioskodawcy, treść wniosku i oświadczenie
+Uwaga! To jest wniosek elektroniczny. Nie drukuj go. Wyślij przez Internet.
+Imię (imiona)
+Nazwisko
+Numer PESEL,
+jeżeli został nadany
+Adres do korespondencji
+Ulica
+Numer domu
+Kod pocztowy
+
+Numer lokalu
+
+Miejscowość
+
+Numer telefonu
+Adres poczty
+elektronicznej
+
+Numer nie jest obowiązkowy, ale ułatwi kontakt w sprawie wydania zaświadczenia.
+
+Adres poczty elektronicznej nie jest obowiązkowy, ale ułatwi kontakt w sprawie wydania zaświadczenia.
+
+Wyrażam zgodę na przekazanie do rejestru danych kontaktowych imienia, nazwiska, numeru PESEL
+oraz:
+numeru telefonu komórkowego
+
+adresu poczty elektronicznej
+
+Jeśli wyrażasz zgodę na przekazanie danych, zaznacz co najmniej jedno pole wyboru.
+
+Zgodę możesz wyrazić jedynie, jeśli składasz wniosek w swoim imieniu.
+Przekazanie danych do rejestru danych kontaktowych nie jest obowiązkowe. Mogą one umożliwić innym
+podmiotom (np. urzędom) szybki kontakt z tobą celem sprawnego załatwienia sprawy i poinformowania cię
+o działaniach, jakie te podmioty podejmują w twoich sprawach. Zgodę możesz wycofać w każdej chwili.
+
+Wniosek o wydanie zaświadczenia o stanie cywilnym
+
+strona
+
+Dziennik Ustaw
+
+– 79 –
+
+Poz. 698
+
+Składam wniosek o wydanie zaświadczenia o moim stanie cywilnym, to jest:
+panna/kawaler
+zamężna/żonaty
+rozwiedziona/rozwiedziony
+wdowa/wdowiec
+Pouczenie
+Zgodnie z art. 233 § 1 w związku z § 6 ustawy z dnia 6 czerwca 1997 r. – Kodeks
+karny: Kto, składając zeznanie mające służyć za dowód w postępowaniu
+sądowym lub w innym postępowaniu prowadzonym na podstawie ustawy,
+zeznaje nieprawdę lub zataja prawdę, podlega karze pozbawienia wolności od 6
+miesięcy do lat 8.
+Oświadczam, że nie istnieją okoliczności mające wpływ na stan cywilny,
+nieodzwierciedlone w rejestrze stanu cywilnego.
+
+Sposób odbioru zaświadczenia
+Chcę odebrać dokument:
+osobiście na piśmie
+pocztą na piśmie
+w formie dokumentu elektronicznego
+
+Załączniki
+dowód należnej opłaty skarbowej lub uwierzytelniona kopia dowodu zapłaty
+inny (jaki)
+
+Podpis
+Opatrz dokument kwalifikowanym podpisem elektronicznym, podpisem
+osobistym albo podpisem zaufanym.
+
+Wniosek o wydanie zaświadczenia o stanie cywilnym
+
+strona
+
+Dziennik Ustaw
+
+– 80 –
+
+Poz. 698
+Załącznik nr 33
+
+WZÓR
+
+Załącznik nr 33
+
+WZÓR
+
+USC/Z/7
+
+Data wydania zaświadczenia:
+Miejsce wydania zaświadczenia:
+Oznaczenie organu wydającego zaświadczenie
+
+Zaświadczenie o stanie cywilnym
+1. Treść zaświadczenia i podstawa prawna
+Zaświadczam stan cywilny niżej wymienionej osoby.
+Podstawa prawna: art. 44 ust. 1 pkt 3 ustawy z dnia 28 listopada 2014 r. — Prawo o aktach
+stanu cywilnego.
+
+2. Dane osoby, której dotyczy zaświadczenie
+Imię pierwsze
+Imię drugie
+Imiona kolejne
+Nazwisko
+Nazwisko rodowe
+Płeć
+Stan cywilny
+Data urodzenia
+Miejsce urodzenia
+
+Dane rodziców
+Ojciec
+
+Matka
+
+Imię (imiona)
+Nazwisko rodowe
+
+4. Termin ważności zaświadczenia
+Zaświadczenie jest ważne do dnia:
+
+5. Adnotacja o opłacie skarbowej
+
+6. Pieczęcie i podpis
+Własnoręczny podpis kierownika urzędu stanu
+cywilnego i pieczęć z imieniem, nazwiskiem
+i stanowiskiem służbowym
+
+Pieczęć urzędowa
+
+Zaświadczenie o stanie cywilnym
+
+strona
+
+Dziennik Ustaw
+
+– 81 –
+
+Poz. 698
+
+Opis zabezpieczeń przed fałszerstwem blankietu zaświadczenia o stanie cywilnym
+Zaświadczenie o stanie cywilnym ma formę dwustronicowego dokumentu formatu A4 o wymiarach
+210 mm x 297 mm. Wydawany jest na blankiecie utrzymanym w niebieskiej kolorystyce wykonanym
+na papierze:
+
+ze znakiem wodnym;
+niewykazującym luminescencji w promieniowaniu ultrafioletowym;
+posiadającym włókna zabezpieczające widoczne w promieniowaniu ultrafioletowym;
+posiadającym drobny pyłek wykazujący luminescencję w promieniowaniu ultrafioletowym.
+
+Ponadto w blankiecie zaświadczenia o stanie cywilnym umieszczono następujące zabezpieczenia:
+
+tło giloszowe wykonane w technice druku irysowego;
+druk reliefowy;
+mikrodruki;
+elementy graficzne wykonane farbą aktywną w promieniowaniu ultrafioletowym;
+element graficzny wykonany farbą zmienną optycznie;
+element graficzny wykonany farbą irydyscentną;
+element graficzny zawierający efekt kątowy;
+element graficzny wykonany techniką suchego tłoczenia;
+oznaczenie indywidualne składające się z dwóch liter i siedmiu liczb.
+
+Dziennik Ustaw
+
+– 82 –
+
+Poz. 698
+Załącznik nr 34
+
+WZÓRWZÓR
+
+Załącznik nr 34
+
+b Rzeczpospolita Polska
+
+USC/Z/7e
+
+Data wydania zaświadczenia:
+Miejsce wydania zaświadczenia:
+
+Zaświadczenie o stanie cywilnym
+1. Treść zaświadczenia i podstawa prawna
+Zaświadczam stan cywilny niżej wymienionej osoby.
+Podstawa prawna: art. 44 ust. 1 pkt 3 ustawy z dnia 28 listopada 2014 r. – Prawo o aktach
+stanu cywilnego.
+
+2. Dane osoby, której dotyczy zaświadczenie
+Imię pierwsze
+Imię drugie
+Imiona kolejne
+Nazwisko
+Nazwisko rodowe
+Płeć
+Stan cywilny
+Data urodzenia
+Miejsce urodzenia
+
+3. Dane rodziców
+Ojciec
+
+Matka
+
+Imię (imiona)
+Nazwisko rodowe
+
+4. Termin ważności zaświadczenia
+Zaświadczenie jest ważne do dnia:
+
+5. Adnotacja o opłacie skarbowej
+
+6. Podpis
+Dokument został opatrzony kwalifikowanym podpisem elektronicznym.
+
+Zaświadczenie o stanie cywilnym
+
+strona
+
+1 /1
+
+Dziennik Ustaw
+
+– 83 –
+
+Poz. 698
+Załącznik nr 35
+
+WZÓR
+WZÓR
+Rzeczpospolita
+Polska
+
+Załącznik nr 35
+
+Oznaczenie organu, przyjmującego
+zapewnienie
+
+USC/ZP/1
+
+Zapewnienie o braku okoliczności wyłączających zawarcie małżeństwa
+CZĘŚĆ I. Wypełnia kobieta, która zamierza zawrzeć małżeństwo
+Instrukcja wypełniania w trzech krokach
+
+WYPEŁNIAJ WIELKIMI LITERAMI
+
+Pole wyboru zaznaczaj
+Wypełniaj kolorem czarnym lub niebieskim
+
+Dane kobiety
+Numer PESEL,
+jeżeli został nadany
+Imię pierwsze
+Imię drugie
+Imiona kolejne
+Nazwisko
+Nazwisko rodowe
+Miejsce urodzenia
+Data urodzenia
+
+dd-mm-rrrr
+
+Stan cywilny
+
+panna
+rozwiedziona
+wdowa
+
+Obywatelstwo
+
+polskie
+inne (wpisz jakie)
+Adres do korespondencji
+
+Ulica
+Numer domu
+Kod pocztowy
+
+Numer lokalu
+
+Miejscowość
+
+Zapewnienie o braku okoliczności wyłączających zawarcie małżeństwa
+
+strona
+
+Dziennik Ustaw
+
+– 84 –
+
+Poz. 698
+
+Dokument tożsamości
+Nazwa dokumentu
+
+dowód osobisty
+paszport
+inny (wpisz jaki)
+
+Seria i numer
+Wydany przez
+Ojciec kobiety
+Imię (imiona)
+Nazwisko
+Nazwisko rodowe
+Matka kobiety
+Imię (imiona)
+Nazwisko
+Nazwisko rodowe
+Poprzedni związek małżeński
+Uzupełnij, jeżeli zawierałaś już związek małżeński.
+
+Miejsce zawarcia
+małżeństwa
+
+Dane mężczyzny, z którym kobieta zamierza zawrzeć małżeństwo
+Numer PESEL,
+jeżeli został nadany
+Imię (imiona)
+Nazwisko
+Nazwisko rodowe
+
+3. Oświadczenie o nazwiskach, które będą nosić kobieta i dzieci
+Uzupełnij, jeżeli małżeństwo będzie zawarte przed duchownym w sposób określony
+w art. 1 § 2 i 3 ustawy z dnia 25 lutego 1964 r. – Kodeks rodzinny i opiekuńczy.
+
+Oświadczam, że:
+po zawarciu małżeństwa będę nosić nazwisko/nazwiska:
+Kobieta
+a dzieci zrodzone z tego małżeństwa będą nosić nazwisko:
+Dzieci
+
+Zapewnienie o braku okoliczności wyłączających zawarcie małżeństwa
+
+strona
+
+Dziennik Ustaw
+
+– 85 –
+
+Poz. 698
+
+Zapewnienie
+Zapewniam, że nie zachodzą określone w art. 10–15 ustawy z dnia
+25 lutego 1964 r. – Kodeks rodzinny i opiekuńczy przeszkody do zawarcia
+małżeństwa, w szczególności:
+nie jestem w związku małżeńskim;
+mężczyzna, z którym zamierzam zawrzeć małżeństwo, nie jest moim krewnym
+w linii prostej (np. ojcem, dziadkiem, synem, wnukiem), bratem, bratem
+przyrodnim, powinowatym w linii prostej (np. teściem, pasierbem, ojczymem);
+nie znam innych przeszkód, z powodu których nie możemy zawrzeć związku
+małżeńskiego.
+Podstawa prawna: art. 10–15 ustawy z dnia 25 lutego 1964 r. – Kodeks rodzinny
+i opiekuńczy.
+
+Oświadczenie o wspólnych dzieciach osób, które zamierzają zawrzeć małżeństwo
+Oświadczam, że:
+
+nie mam dzieci z osobą, z którą zamierzam zawrzeć związek małżeński
+mam dzieci z osobą, z którą zamierzam zawrzeć związek małżeński
+
+Oznaczenie i miejsce
+sporządzenia aktu
+urodzenia każdego
+dziecka
+Informacje o akcie urodzenia każdego dziecka oddzielaj przecinkami.
+
+Oświadczenie i podpis
+Pouczenie
+Zgodnie z art. 233 § 1 w związku z § 6 ustawy z dnia 6 czerwca 1997 r. - Kodeks
+karny: Kto, składając zeznanie mające służyć za dowód w postępowaniu
+sądowym lub w innym postępowaniu prowadzonym na podstawie ustawy,
+zeznaje nieprawdę lub zataja prawdę, podlega karze pozbawienia wolności
+od 6 miesięcy do lat 8.
+Oświadczam, że powyższe dane są prawdziwe, co potwierdzam własnoręcznym
+podpisem.
+Miejscowość
+Data
+
+dd-mm-rrrr
+
+Własnoręczny czytelny
+podpis kobiety
+
+Zapewnienie o braku okoliczności wyłączających zawarcie małżeństwa
+
+strona
+
+Dziennik Ustaw
+
+– 86 –
+
+Poz. 698
+
+Wypełnia kierownik urzędu stanu cywilnego albo konsul Rzeczypospolitej Polskiej
+Data i miejsce złożenia zapewnienia
+Miejscowość
+Data
+
+Wyznaczona data zawarcia małżeństwa
+Data
+
+Adnotacja
+Prawdziwość zapewniania złożonego przez osobę zamierzającą zawrzeć
+małżeństwo została zweryfikowana na podstawie:
+aktu urodzenia
+innego dokumentu
+(wpisz jakiego)
+Termin ważności zapewnienia
+Zapewnienie jest ważne do dnia:
+Podpis i pieczęć kierownika urzędu stanu cywilnego albo konsula
+Rzeczypospolitej Polskiej, który przyjął zapewnienie
+Własnoręczny podpis kierownika urzędu stanu cywilnego albo konsula Rzeczypospolitej Polskiej i pieczęć z imieniem, nazwiskiem
+i stanowiskiem służbowym
+
+Pieczęć urzędowa
+
+Zapewnienie o braku okoliczności wyłączających zawarcie małżeństwa
+
+strona
+
+Dziennik Ustaw
+
+– 87 –
+
+Rzeczpospolita
+Polska
+
+Poz. 698
+
+Oznaczenie organu, przyjmującego
+zapewnienie
+
+USC/ZP/1
+
+Zapewnienie o braku okoliczności wyłączających zawarcie małżeństwa
+CZĘŚĆ II. Wypełnia mężczyzna, który zamierza zawrzeć małżeństwo
+Instrukcja wypełniania w trzech krokach
+
+WYPEŁNIAJ WIELKIMI LITERAMI
+
+Pole wyboru zaznaczaj
+Wypełniaj kolorem czarnym lub niebieskim
+
+Dane mężczyzny
+Numer PESEL,
+jeżeli został nadany
+Imię pierwsze
+Imię drugie
+Imiona kolejne
+Nazwisko
+Nazwisko rodowe
+Miejsce urodzenia
+Data urodzenia
+
+dd-mm-rrrr
+
+Stan cywilny
+
+kawaler
+rozwiedziony
+wdowiec
+
+Obywatelstwo
+
+polskie
+inne (wpisz jakie)
+Adres do korespondencji
+
+Ulica
+Numer domu
+Kod pocztowy
+
+Numer lokalu
+
+Miejscowość
+
+Zapewnienie o braku okoliczności wyłączających zawarcie małżeństwa
+
+strona
+
+Dziennik Ustaw
+
+– 88 –
+
+Poz. 698
+
+Dokument tożsamości
+Nazwa dokumentu
+
+dowód osobisty
+paszport
+inny (wpisz jaki)
+
+Seria i numer
+Wydany przez
+Ojciec mężczyzny
+Imię (imiona)
+Nazwisko
+Nazwisko rodowe
+Matka mężczyzny
+Imię (imiona)
+Nazwisko
+Nazwisko rodowe
+Poprzedni związek małżeński
+Uzupełnij, jeżeli zawierałeś już związek małżeński.
+
+Miejsce zawarcia
+małżeństwa
+
+Dane kobiety, z którą mężczyzna zamierza zawrzeć małżeństwo
+Numer PESEL,
+jeżeli został nadany
+Imię (imiona)
+Nazwisko
+Nazwisko rodowe
+
+3. Oświadczenie o nazwiskach, które będą nosić mężczyzna i dzieci
+Uzupełnij, jeżeli małżeństwo będzie zawarte przed duchownym w sposób określony
+w art. 1 § 2 i 3 ustawy z dnia 25 lutego 1964 r. – Kodeks rodzinny i opiekuńczy.
+
+Oświadczam, że:
+po zawarciu małżeństwa będę nosić nazwisko/nazwiska:
+Mężczyzna
+a dzieci zrodzone z tego małżeństwa będą nosić nazwisko:
+Dzieci
+
+Zapewnienie o braku okoliczności wyłączających zawarcie małżeństwa
+
+strona
+
+Dziennik Ustaw
+
+– 89 –
+
+Poz. 698
+
+Zapewnienie
+Zapewniam, że nie zachodzą określone w art. 10–15 ustawy z dnia
+25 lutego 1964 r. – Kodeks rodzinny i opiekuńczy przeszkody do zawarcia
+małżeństwa, w szczególności:
+nie jestem w związku małżeńskim;
+kobieta, z którą zamierzam zawrzeć małżeństwo, nie jest moją krewną w linii
+prostej (np. matką, babką, córką, wnuczką), siostrą, siostrą przyrodnią,
+powinowatą w linii prostej (np. teściową, pasierbicą, macochą);
+nie znam innych przeszkód, z powodu których nie możemy zawrzeć związku
+małżeńskiego.
+Podstawa prawna: art. 10–15 ustawy z dnia 25 lutego 1964 r. – Kodeks rodzinny
+i opiekuńczy.
+
+Oświadczenie o wspólnych dzieciach osób, które zamierzają zawrzeć małżeństwo
+Oświadczam, że:
+
+nie mam dzieci z osobą, z którą zamierzam zawrzeć związek małżeński
+mam dzieci z osobą, z którą zamierzam zawrzeć związek małżeński
+
+Oznaczenie i miejsce
+sporządzenia aktu
+urodzenia każdego
+dziecka
+Informacje o akcie urodzenia każdego dziecka oddzielaj przecinkami.
+
+Oświadczenie i podpis
+Pouczenie
+Zgodnie z art. 233 § 1 w związku z § 6 ustawy z dnia 6 czerwca 1997 r. - Kodeks
+karny: Kto, składając zeznanie mające służyć za dowód w postępowaniu
+sądowym lub w innym postępowaniu prowadzonym na podstawie ustawy,
+zeznaje nieprawdę lub zataja prawdę, podlega karze pozbawienia wolności
+od 6 miesięcy do lat 8.
+Oświadczam, że powyższe dane są prawdziwe, co potwierdzam własnoręcznym
+podpisem.
+Miejscowość
+Data
+
+dd-mm-rrrr
+
+Własnoręczny czytelny
+podpis mężczyzny
+
+Zapewnienie o braku okoliczności wyłączających zawarcie małżeństwa
+
+strona
+
+Dziennik Ustaw
+
+– 90 –
+
+Poz. 698
+
+Wypełnia kierownik urzędu stanu cywilnego albo konsul Rzeczypospolitej Polskiej
+Data i miejsce złożenia zapewnienia
+Miejscowość
+Data
+
+Wyznaczona data zawarcia małżeństwa
+Data
+
+Adnotacja
+Prawdziwość zapewniania złożonego przez osobę zamierzającą zawrzeć
+małżeństwo została zweryfikowana na podstawie:
+aktu urodzenia
+innego dokumentu
+(wpisz jakiego)
+Termin ważności zapewnienia
+Zapewnienie jest ważne do dnia:
+Podpis i pieczęć kierownika urzędu stanu cywilnego albo konsula
+Rzeczypospolitej Polskiej, który przyjął zapewnienie
+Własnoręczny podpis kierownika urzędu stanu cywilnego albo konsula Rzeczypospolitej Polskiej i pieczęć z imieniem, nazwiskiem
+i stanowiskiem służbowym
+
+Pieczęć urzędowa
+
+Zapewnienie o braku okoliczności wyłączających zawarcie małżeństwa
+
+strona
+
+Dziennik Ustaw
+
+– 91 –
+
+Poz. 698
+
+Dane statystyczne
+Kobieta, która zamierza zawrzeć małżeństwo
+Wypełnienie nie jest obowiązkowe
+
+Wykształcenie
+
+podstawowe
+gimnazjalne
+zasadnicze zawodowe
+zasadnicze branżowe
+średnie
+średnie branżowe
+wyższe
+
+Adres
+adres zamieszkania jest taki sam jak adres do korespondencji
+inny (wpisz nazwę gminy)
+Rodzaj pobytu
+
+pobyt stały
+pobyt czasowy
+Zaznacz miejsce zamieszkania
+
+wieś
+miasto
+Na terenie gminy
+zamieszkuję od
+
+rrrr
+
+Mężczyzna, który zamierza zawrzeć małżeństwo
+Wypełnienie nie jest obowiązkowe
+
+Wykształcenie
+
+podstawowe
+gimnazjalne
+zasadnicze zawodowe
+zasadnicze branżowe
+średnie
+średnie branżowe
+wyższe
+
+Adres
+
+adres zamieszkania jest taki sam jak adres do korespondencji
+inny (wpisz nazwę gminy)
+
+Rodzaj pobytu
+
+pobyt stały
+pobyt czasowy
+Zaznacz miejsce zamieszkania
+
+wieś
+miasto
+Na terenie gminy
+zamieszkuję od
+
+rrrr
+
+Zapewnienie o braku okoliczności wyłączających zawarcie małżeństwa
+
+strona

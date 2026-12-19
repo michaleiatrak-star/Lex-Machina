@@ -1,0 +1,156 @@
+ŹRÓDŁO: Dz.U. 2017 poz. 792 (ELI DU/2017/792) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2017/792/text.pdf
+SHA-256 PDF: 7dff0c5181eb7068018f4b08c1d5bc6a3e343246c0d90cf829521b5ae59e40b6
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2017/792; wzory_urzedowe.py sprawdz --online)
+
+Marek Głuch
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 18 kwietnia 2017 r.
+Poz. 792
+ROZPORZĄDZENIE
+MINISTRA ROZWOJU I FINANSÓW 1)
+z dnia 10 kwietnia 2017 r.
+w sprawie wzoru wniosku o wydanie decyzji, o której mowa w art. 2 ust. 6 ustawy o grach hazardowych
+Na podstawie art. 2 ust. 7b ustawy z dnia 19 listopada 2009 r. o grach hazardowych (Dz. U. z 2016 r. poz. 471, 1948
+i 2260 oraz z 2017 r. poz. 88 i 379) zarządza się, co następuje:
+§ 1. Określa się wzór wniosku o wydanie decyzji, o której mowa w art. 2 ust. 6 ustawy z dnia 19 listopada 2009 r.
+o grach hazardowych, stanowiący załącznik do rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia.
+Minister Rozwoju i Finansów: wz. W. Janczyk
+
+Minister Rozwoju i Finansów kieruje działem administracji rządowej – finanse publiczne, na podstawie § 1 ust. 2 pkt 2 rozporządzenia
+Prezesa Rady Ministrów z dnia 30 września 2016 r. w sprawie szczegółowego zakresu działania Ministra Rozwoju i Finansów (Dz. U.
+poz. 1595).
+
+Dziennik Ustaw
+
+– 2 –
+
+Poz. 792
+Załącznik do rozporządzenia Ministra Rozwoju
+i Finansów z dnia 10 kwietnia 2017 r. (poz. 792)
+Załącznik do rozporządzenia Ministra Rozwoju i Finansów z dnia ……….. … (Dz. U………..).
+
+WNIOSEK O WYDANIE DECYZJI, O KTÓREJ MOWA W ART. 2 UST. 6 USTAWY
+Z DNIA 19 LISTOPADA 2009 R. O GRACH HAZARDOWYCH
+Podstawa prawna:
+
+Art. 2 ust. 6 ustawy z dnia 19 listopada 2009 r. o grach hazardowych (Dz. U. z 2016 r. poz. 471
+z późn. zm.), zwanej dalej „ustawą”.
+Minister właściwy do spraw finansów publicznych.
+
+Organ, do którego należy złożyć wniosek:
+
+A. MIEJSCE ZŁOŻENIA WNIOSKU
+1. Miejsce złożenia wniosku
+URZĄD OBSŁUGUJĄCY MINISTRA WŁAŚCIWEGO DO SPRAW FINANSÓW PUBLICZNYCH
+
+B. DANE IDENTYFIKACYJNE SKŁADAJĄCEGO WNIOSEK
+2. Nazwa podmiotu / Imię, nazwisko
+3. Kraj
+
+4. Województwo
+
+6. Gmina
+
+5. Powiat
+
+7. Ulica
+
+10. Miejscowość
+
+8. Nr domu
+11. Kod pocztowy
+
+9. Nr lokalu
+
+12. Poczta
+
+C. DODATKOWE INFORMACJE DOTYCZĄCE PRZEDSIĘWZIĘCIA
+C.1. Czy przedsięwzięcie było przedmiotem kontroli lub czynności procesowych przeprowadzonych
+przez organy Krajowej Administracji Skarbowej?1)
+
+❑ 1. tak
+
+❑ 2. nie
+
+C.2. Czy gry przedstawione we wniosku będą urządzane na automatach?1)
+
+❑ 1. tak
+
+❑ 2. nie
+
+C.3. Czy gry przedstawione we wniosku będą urządzane przez sieć Internet?1)
+
+❑ 1. tak
+
+❑ 2. nie
+
+D. INFORMACJE O ZAŁĄCZNIKACH
+16. Liczba dołączonych załączników
+└────┴────┘
+
+E. PODPIS WNIOSKODAWCY / PEŁNOMOCNIKA
+17. Imię
+
+18. Nazwisko
+
+19. Data wypełnienia wniosku (dzień - miesiąc – rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+20. Podpis osoby uprawnionej lub upoważnionej do podpisania wniosku
+
+1) Zaznaczyć właściwy kwadrat
+Objaśnienia
+1. Zgodnie z art. 2 ust. 7 ustawy należy przedłożyć:
+1) badania techniczne danego automatu, przeprowadzone przez jednostkę badającą upoważnioną do badań technicznych automatów i urządzeń do gier – w przypadku gry
+na automatach;
+2) opinię potwierdzającą zasady i prawidłowość oprogramowania do urządzania gier przez sieć Internet – w przypadku gier urządzanych przez tę sieć.
+2. Zgodnie z art. 68 ust. 1 pkt 6 ustawy rozpatrzenie wniosku o wydanie decyzji, o której mowa w art. 2 ust. 6 ustawy, podlega opłacie w wysokości określonej w art. 69 ust. 1 pkt 7
+ustawy.
+
+WGH(1)
+
+Dziennik Ustaw
+
+– 3 –
+
+Poz. 792
+
+WGH/Z
+ZAŁĄCZNIK DO WNIOSKU O WYDANIE DECYZJI, O KTÓREJ MOWA W ART. 2 UST. 6
+USTAWY Z DNIA 19 LISTOPADA 2009 R. O GRACH HAZARDOWYCH
+
+Nr załącznika
+└────┴────┘
+
+/ └────┴────┘
+
+Załącznik do wniosku WGH.
+
+A. DANE IDENTYFIKACYJNE SKŁADAJĄCEGO WNIOSEK
+1. Nazwa podmiotu / Imię, nazwisko
+
+B. PRZEDSIĘWZIĘCIE
+B.1. OPIS PRZEDSIĘWZIĘCIA
+
+B.2. ZASADY URZĄDZANIA PRZEDSIĘWZIĘCIA
+
+WGH/Z(1)
+
+Dziennik Ustaw
+
+– 4 –
+
+Poz. 792
+
+B.3. SPOSÓB WYŁANIANIA ZWYCIĘZCÓW
+
+B.4. PRZEWIDYWANE NAGRODY
+
+C. OCENA SKŁADAJĄCEGO WNIOSEK
+
+WGH/Z(1)

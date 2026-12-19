@@ -1,0 +1,289 @@
+ŹRÓDŁO: Dz.U. 2026 poz. 1636 (ELI DU/2026/1636) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2026/1636/text.pdf
+SHA-256 PDF: d1abdd7595cffef8a43b8507b9f77ea7cf448042d3189978a7b5aa8f9e999c5c
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2026/1636; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 7 grudnia 2026 r.
+Poz. 1636
+ROZPORZĄDZENIE
+MINISTRA FINANSÓW I GOSPODARKI 1)
+z dnia 27 listopada 2026 r.
+w sprawie wzorów deklaracji o podatku od towarów i usług od podmiotów innych niż zarejestrowane
+jako podatnicy VAT czynni
+Na podstawie art. 99 ust. 14 ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług (Dz. U. z 2026 r. poz. 1263,
+1270, 1446, 1509 i 1556) zarządza się, co następuje:
+§ 1. Określa się wzór:
+
+deklaracji o podatku od towarów i usług (VAT-8), o której mowa w art. 99 ust. 8 ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług, wraz z objaśnieniami, stanowiący załącznik nr 1 do rozporządzenia;
+
+deklaracji o podatku od towarów i usług (VAT-9M), o której mowa w art. 99 ust. 9 ustawy z dnia 11 marca 2004 r.
+o podatku od towarów i usług, wraz z objaśnieniami, stanowiący załącznik nr 2 do rozporządzenia.
+
+§ 2. Do rozliczeń podatku od towarów i usług za okresy rozliczeniowe przypadające przed dniem wejścia w życie niniejszego rozporządzenia stosuje się przepisy dotychczasowe.
+§ 3. Traci moc rozporządzenie Ministra Finansów z dnia 27 stycznia 2025 r. w sprawie wzorów deklaracji o podatku od
+towarów i usług od podmiotów innych niż zarejestrowane jako podatnicy VAT czynni (Dz. U. poz. 131).
+§ 4. Rozporządzenie wchodzi w życie z dniem 1 stycznia 2027 r.
+Minister Finansów i Gospodarki: wz. J. Neneman
+
+Minister Finansów i Gospodarki kieruje działem administracji rządowej ‒ finanse publiczne, na podstawie § 1 ust. 2 pkt 3 rozporządzenia Prezesa Rady Ministrów z dnia 25 lipca 2025 r. w sprawie szczegółowego zakresu działania Ministra Finansów i Gospodarki
+(Dz. U. poz. 997).
+
+Dziennik Ustaw
+
+Poz. 1636
+Załączniki do rozporządzenia Ministra Finansów i Gospodarki
+z dnia 27 listopada 2026 r. (Dz. U. poz. 1636)
+
+Załącznik
+Załączniki do rozporządzenia Ministra Finansów i Gospodarki z dnia ………….…. (poz. ………….) Załącznik
+nr 1 nr 1
+Deklaracja jest składana wyłącznie za pomocą środków komunikacji elektronicznej.
+
+1. Identyfikator podatkowy NIP podatnika
+
+www.podatki.gov.pl
+
+2. Nr dokumentu
+
+3. Status
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+VAT-8
+
+Deklaracja o podatku od towarów i usług
+
+Podstawa prawna:
+Składający:
+
+Termin składania:
+Miejsce składania:
+
+4. Miesiąc
+
+5. Rok
+
+└────┴────┴────┴────┘
+
+└────┴────┘
+
+Art. 99 ust. 8 ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług, zwanej dalej ustawą”.
+Podatnicy, o których mowa w art. 15 ustawy, inni niż zarejestrowani jako podatnicy VAT czynni, oraz osoby prawne
+niebędące podatnikami w rozumieniu art. 15 ustawy - zarejestrowani jako podatnicy VAT UE, którzy zadeklarowali w zgłoszeniu
+rejestracyjnym VAT-R, że będą dokonywać wewnątrzwspólnotowych nabyć towarów.
+Do 25. dnia miesiąca, następującego po każdym kolejnym miesiącu.
+Urząd skarbowy właściwy ze względu na adres siedziby podatnika, jeżeli podatnik jest osobą prawną lub jednostką organizacyjną
+niemającą osobowości prawnej, lub urząd skarbowy ze względu na miejsce zamieszkania, jeżeli podatnik jest osobą fizyczną.
+
+A. Miejsce i cel składania deklaracji
+7. Cel złożenia formularza (zaznaczyć właściwy kwadrat):
+
+6. Urząd, do którego jest adresowana deklaracja1)
+
+❑ 1. złożenie deklaracji
+
+B. Dane identyfikacyjne podatnika
+
+* - dotyczy podmiotów niebędących osobami fizycznymi
+
+❑ 2. korekta deklaracji
+
+** - dotyczy podmiotów będących osobami fizycznymi
+
+8. Rodzaj podatnika (zaznaczyć właściwy kwadrat):
+
+❑ 2. osoba fizyczna
+
+1. podatnik niebędący osobą fizyczną
+9. Nazwa pełna * / Nazwisko, pierwsze imię, data urodzenia **
+
+C. Rozliczenie podatku należnego
+Wszystkie kwoty wykazuje się w pełnych złotych.
+
+Podstawa opodatkowania w zł
+
+Wewnątrzwspólnotowe nabycie towarów
+
+Import usług z wyłączeniem usług nabywanych od podatników podatku od wartości
+dodanej, do których stosuje się art. 28b ustawy
+
+Import usług nabywanych od podatników podatku od wartości dodanej, do
+których stosuje się art. 28b ustawy
+
+Dostawa towarów, dla których podatnikiem jest nabywca zgodnie z art. 17 ust. 1
+pkt 5 ustawy (wypełnia nabywca)
+
+Świadczenie usług, dla których podatnikiem jest nabywca zgodnie z art. 17 ust. 1
+pkt 8 ustawy (wypełnia nabywca)3)
+
+Podatek od wewnątrzwspólnotowego nabycia towarów, o których mowa w art. 103 ust. 5aa ustawy, podlegający wpłacie w terminach, o
+których mowa w art. 103 ust. 5a i 5ac ustawy
+
+Nadwyżka wpłat do rozliczenia z poprzedniego miesiąca
+
+Podatek podlegający wpłacie do urzędu skarbowego
+
+Podatek należny w zł
+
+Od sumy kwot z poz. 11, 13, 15, 17 i 19 należy odjąć sumę kwot z poz. 20 i 21 . Jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+Nadwyżka wpłat do rozliczenia
+
+Od sumy kwot z poz. 20 i 21 należy odjąć sumę kwot z poz. 11, 13, 15, 17 i 19. Jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+
+D. Informacje dodatkowe
+24. Podatnik korzysta z obniżenia zobowiązania podatkowego, o którym mowa w art. 108d ustawy
+
+❑ 1. tak
+
+E. Dane kontaktowe podatnika lub osoby reprezentującej podatnika
+25. Imię
+
+26. Nazwisko
+
+27. Adres e-mail (pole nieobowiązkowe)
+
+28. Telefon kontaktowy (pole nieobowiązkowe)
+
+29. Data wypełnienia (dzień – miesiąc – rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+Objaśnienia
+
+1) Przez urząd, do którego jest adresowana deklaracja, rozumie się urząd skarbowy, przy pomocy którego właściwy dla podatnika naczelnik urzędu skarbowego wykonuje swoje zadania.
+2) Zgodnie z art. 81 albo art. 81b § 1a ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa. W przypadku korekty, o której mowa w art. 81 § 2b (tj. gdy z korekty deklaracji wynika
+nadpłata w wysokości większej niż 10 000 zł) albo art. 81b § 1a ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa, korektę składa się wraz z uzasadnieniem przyczyn korekty.
+3) Przepis w brzmieniu obowiązującym przed dniem 1 listopada 2019 r. dotyczy rozliczeń w okresie przejściowym, zgodnie z art. 10 ustawy z dnia 9 sierpnia 2019 r. o zmianie ustawy o
+podatku od towarów i usług oraz niektórych innych ustaw (Dz. U. poz. 1751, z późn. zm.). W przypadku wystąpienia w okresie rozliczeniowym dostawy, o której mowa w art. 3 ust. 1
+ustawy z dnia 9 kwietnia 2015 r. o zmianie ustawy o podatku od towarów i usług oraz ustawy – Prawo zamówień publicznych (Dz. U. poz. 605), w poz. 18 i 19 dokonuje się również
+rozliczenia tej dostawy.
+
+Pouczenia
+W przypadku niewpłacenia w obowiązujących terminach podatku z poz. 22 lub wpłacenia go w niepełnej wysokości niniejsza deklaracja stanowi podstawę do wystawienia tytułu
+wykonawczego zgodnie z art. 3a § 1 pkt 1 ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji. Niniejsza deklaracja stanowi podstawę do wystawienia tytułu
+wykonawczego również na członka grupy VAT zgodnie z art. 3b § 2 pkt 1 ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji.
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie podatku na uszczuplenie grozi odpowiedzialność przewidziana w Kodeksie karnym skarbowym.
+
+VAT-8 (13)
+
+Dziennik Ustaw
+
+Poz. 1636
+Załącznik nr 2
+
+Załącznik nr 2
+Deklaracja jest składana wyłącznie za pomocą środków komunikacji elektronicznej.
+
+www.podatki.gov.pl
+
+2. Nr dokumentu
+
+1. Identyfikator podatkowy NIP podatnika
+
+3. Status
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+VAT-9M
+
+Deklaracja o podatku od towarów i usług
+
+Podstawa prawna:
+Składający:
+Termin składania:
+Miejsce składania:
+
+4. Miesiąc
+
+5. Rok
+
+└────┴────┘
+
+└────┴────┴────┴────┘
+
+Art. 99 ust. 9 ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług, zwanej dalej ustawą”.
+Podatnicy niemający obowiązku składania deklaracji, o których mowa w art. 99 ust. 1-3 lub 8 ustawy, dokonujący importu usług lub
+nabycia towarów oraz usług, dla których są podatnikami.
+Do 25. dnia miesiąca, następującego po miesiącu, w którym powstał obowiązek podatkowy.
+Urząd skarbowy właściwy ze względu na adres siedziby podatnika, jeżeli podatnik jest osobą prawną lub jednostką organizacyjną
+niemającą osobowości prawnej, lub urząd skarbowy ze względu na miejsce zamieszkania, jeżeli podatnik jest osobą fizyczną.
+
+A. Miejsce i cel składania deklaracji
+7. Cel złożenia formularza (zaznaczyć właściwy kwadrat):
+
+6. Urząd, do którego jest adresowana deklaracja1)
+
+❑ 1. złożenie deklaracji
+
+B. Dane identyfikacyjne podatnika
+
+* - dotyczy podmiotów niebędących osobami fizycznymi
+
+❑ 2. korekta deklaracji
+
+** - dotyczy podmiotów będących osobami fizycznymi
+
+8. Rodzaj podatnika (zaznaczyć właściwy kwadrat):
+
+❑ 2. osoba fizyczna
+
+1. podatnik niebędący osobą fizyczną
+9. Nazwa pełna * / Nazwisko, pierwsze imię, data urodzenia **
+
+C. Rozliczenie podatku należnego
+Wszystkie kwoty wykazuje się w pełnych złotych.
+
+Podstawa opodatkowania w zł
+
+Podatek należny w zł
+
+Import usług z wyłączeniem usług nabywanych od podatników podatku od wartości
+dodanej, do których stosuje się art. 28b ustawy
+
+Import usług nabywanych od podatników podatku od wartości dodanej, do
+których stosuje się art. 28b ustawy
+
+Dostawa towarów, dla których podatnikiem jest nabywca zgodnie z art. 17 ust. 1
+pkt 5 ustawy (wypełnia nabywca)
+
+Świadczenie usług, dla których podatnikiem jest nabywca zgodnie z art. 17 ust. 1
+pkt 8 ustawy (wypełnia nabywca)3)
+
+Podatek należny podlegający wpłacie do urzędu skarbowego
+
+Należy wpisać sumę kwot z poz. 11, 13, 15 i 17.
+
+D. Informacje dodatkowe
+19. Podatnik korzysta z obniżenia zobowiązania podatkowego, o którym mowa w art. 108d ustawy
+
+❑ tak
+
+E. Dane kontaktowe podatnika lub osoby reprezentującej podatnika
+20. Imię
+
+21. Nazwisko
+
+22. Adres e-mail (pole nieobowiązkowe)
+
+23. Telefon kontaktowy (pole nieobowiązkowe)
+
+24. Data wypełnienia (dzień – miesiąc – rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+Objaśnienia
+1) Przez urząd, do którego jest adresowana deklaracja, rozumie się urząd skarbowy, przy pomocy którego właściwy dla podatnika naczelnik urzędu skarbowego wykonuje swoje zadania.
+2) Zgodnie z art. 81 albo art. 81b § 1a ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa. W przypadku korekty, o której mowa w art. 81 § 2b (tj. gdy z korekty deklaracji wynika
+nadpłata w wysokości większej niż 10 000 zł) albo art. 81b § 1a ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa, korektę składa się wraz z uzasadnieniem przyczyn korekty.
+3) Przepis w brzmieniu obowiązującym przed dniem 1 listopada 2019 r. dotyczy rozliczeń w okresie przejściowym, zgodnie z art. 10 ustawy z dnia 9 sierpnia 2019 r. o zmianie ustawy o podatku od
+towarów i usług oraz niektórych innych ustaw (Dz. U. poz. 1751, z późn. zm.). W przypadku wystąpienia w okresie rozliczeniowym dostawy, o której mowa w art. 3 ust. 1 ustawy z dnia 9
+kwietnia 2015 r. o zmianie ustawy o podatku od towarów i usług oraz ustawy – Prawo zamówień publicznych (Dz. U. poz. 605), w poz. 16 i 17 dokonuje się również rozliczenia tej dostawy.
+
+Pouczenia
+W przypadku niewpłacenia w obowiązującym terminie podatku z poz. 18 lub wpłacenia go w niepełnej wysokości niniejsza deklarac ja stanowi podstawę do wystawienia tytułu
+wykonawczego zgodnie z art. 3a § 1 pkt 1 ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji. Niniejsza deklaracja stanowi podstawę do wystawienia tytułu
+wykonawczego również na członka grupy VAT zgodnie z art. 3b § 2 pkt 1 ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji.
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie podatku na uszczuplenie grozi odpowiedzialność przewidziana w Kodeksie karnym skarbowym.
+
+VAT-9M(12)

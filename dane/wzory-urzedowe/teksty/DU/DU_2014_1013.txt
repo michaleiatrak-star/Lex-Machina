@@ -1,0 +1,197 @@
+ŹRÓDŁO: Dz.U. 2014 poz. 1013 (ELI DU/2014/1013) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2014/1013/text.pdf
+SHA-256 PDF: 924f3685e29fc8fd00ed9a352245c32e9e593bd5f008381aa3286112aceb43f7
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2014/1013; wzory_urzedowe.py sprawdz --online)
+
+Marek Głuch
+
+DZIENNIK USTAW
+
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 31 lipca 2014 r.
+Poz. 1013
+
+ROZPORZĄDZENIE
+MINISTRA SPRAW WEWNĘTRZNYCH 1)
+
+z dnia 23 lipca 2014 r.
+
+w sprawie wzoru karty daktyloskopijnej, na której pobiera się od cudzoziemca odciski
+linii papilarnych w przypadku zobowiązania cudzoziemca do powrotu oraz gdy cudzoziemiec
+przekroczył granicę wbrew przepisom prawa
+Na podstawie art. 394 ust. 6 ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach (Dz. U. poz. 1650 oraz z 2014 r. poz. 463
+i 1004) zarządza się, co następuje:
+§ 1. 1. Rozporządzenie określa wzór karty daktyloskopijnej, na której pobiera się od cudzoziemca odciski linii papilarnych na podstawie:
+
+art. 35 ust. 2 ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach, zwanej dalej „ustawą” – w przypadku cudzoziemca
+zatrzymanego w związku z przekroczeniem granicy wbrew przepisom prawa;
+
+art. 324 pkt 1 ustawy – w przypadku cudzoziemca, któremu wydano decyzję o zobowiązaniu cudzoziemca do powrotu;
+art. 394 ust. 3 ustawy – w przypadku cudzoziemca zatrzymanego, wobec którego zachodzą okoliczności uzasadniające
+wydanie decyzji o zobowiązaniu cudzoziemca do powrotu albo który uchyla się od wykonania obowiązków określonych w tej decyzji, albo nie wywiązuje się z obowiązków określonych w postanowieniu o zastosowaniu wobec niego
+środków, o których mowa w art. 398 ust. 3 ustawy.
+
+2. Wzór karty daktyloskopijnej stanowi załącznik do rozporządzenia.
+
+§ 2. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.2)
+
+Minister Spraw Wewnętrznych: wz. P. Stachańczyk
+
+Minister Spraw Wewnętrznych kieruje działem administracji rządowej – sprawy wewnętrzne, na podstawie § 1 ust. 2 rozporządzenia
+Prezesa Rady Ministrów z dnia 18 listopada 2011 r. w sprawie szczegółowego zakresu działania Ministra Spraw Wewnętrznych
+(Dz. U. Nr 248, poz. 1491).
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Spraw Wewnętrznych i Administracji z dnia 7 września
+2005 r. w sprawie wzoru karty daktyloskopijnej, na której pobiera się odciski linii papilarnych od cudzoziemca (Dz. U. Nr 186,
+poz. 1558), które traci moc z dniem wejścia w życie niniejszego rozporządzenia na podstawie art. 520 pkt 1 ustawy z dnia 12 grudnia
+2013 r. o cudzoziemcach (Dz. U. poz. 1650 oraz z 2014 r. poz. 463 i 1004).
+
+Załącznik do rozporządzenia
+Ministra Spraw Wewnętrznych
+z dnia ………………(poz.
+Poz.
+1013
+
+Dziennik Ustaw
+
+– 2 –
+WZÓR
+
+WZÓR
+KARTA DAKTYLOSKOPIJNA CUDZOZIEMCA
+Data (r, m, d)
+urodzenia
+
+Imię (imiona)
+
+Imię ojca
+
+Kraj i miejsce urodzenia
+Obywatelstwo
+
+Narodowość
+
+Miejsce zamieszkania
+w kraju pochodzenia
+
+Data (r, m, d) i miejsce
+wydania decyzji/
+złożenia wniosku/zatrzymania*
+
+Data (r, m, d) i powód
+daktyloskopowania**
+
+NAZWA I SIEDZIBA JEDNOSTKI
+DOKONUJĄCEJ
+DAKTYLOSKOPOWANIA
+LUB JEJ BARCODE
+
+40 mm
+
+3. środkowy palec
+
+4. serdeczny palec
+
+5. mały palec
+
+40 mm
+
+40 mm
+
+40 mm
+
+50 mm
+
+2. wskazujący palec
+
+6. wielki palec
+
+7. wskazujący palec
+
+8. środkowy palec
+
+9. serdeczny palec
+
+40 mm
+
+1. wielki palec
+
+NUMER AFIS LUB
+BARCODE AFIS
+
+10. mały palec
+
+40 mm
+
+Imię matki
+
+Miejsce zamieszkania na terytorium
+Rzeczypospolitej Polskiej
+
+sprawy
+
+ODCISKI KONTROLNE
+
+75 mm
+
+Jednoczesny odcisk wielkich palców
+LEWY
+
+PRAWY
+
+30 mm
+
+30 mm
+
+PRAWA RĘKA – jednoczesny odcisk czterech palców
+
+75 mm
+
+Wpisać numer identyfikacyjny osoby daktyloskopującej
+
+210 mm
+
+75 mm
+
+LEWA RĘKA – jednoczesny odcisk czterech palców
+
+297 mm
+
+Nazwiska poprzednie
+
+Numer
+EURODAC
+
+205 mm
+
+Znak
+sprawy
+
+155 mm
+
+Nazwisko rodowe
+
+Płeć
+(M, K)
+
+105 mm
+
+Nazwisko
+
+Załącznik do rozporządzenia Ministra Spraw Wewnętrznych
+z dnia 23 lipca 2014 r. (poz. 1013)
+
+Dziennik Ustaw
+
+– 3 –
+
+Poz. 1013
+
+POUCZENIE
+
+* Niewłaściwe skreślić.
+**	W rubryce należy podać podstawę prawną daktyloskopowania zgodnie z ustawą z dnia 12 grudnia 2013 r. o cudzoziemcach:
+1) art. 35 ust. 2 – zatrzymanie w związku z przekroczeniem granicy wbrew przepisom prawa,
+2) art. 324 pkt 1 – wydanie decyzji o zobowiązaniu cudzoziemca do powrotu,
+3)	art. 394 ust. 3 – zatrzymanie w związku z okolicznościami uzasadniającymi wydanie decyzji o zobowiązaniu cudzoziemca do powrotu
+– oraz podkreślić ją w POUCZENIU.

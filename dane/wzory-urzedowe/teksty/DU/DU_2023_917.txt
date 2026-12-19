@@ -1,0 +1,1074 @@
+ŹRÓDŁO: Dz.U. 2023 poz. 917 (ELI DU/2023/917) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2023/917/text.pdf
+SHA-256 PDF: 6586944a3d1edbc314d48d0b82c1ac5003ef7df6e99d33b4f6f5f0b0a23c4ba9
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2023/917; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 15 maja 2023 r.
+Poz. 917
+ROZPORZĄDZENIE
+MINISTRA INFRASTRUKTURY 1)
+z dnia 10 maja 2023 r.
+w sprawie określenia wzoru formularza do przekazywania danych dotyczących przeprowadzonych kontroli stanu
+technicznego pojazdów2)
+Na podstawie art. 90a ust. 3 ustawy z dnia 6 września 2001 r. o transporcie drogowym (Dz. U. z 2022 r. poz. 2201 oraz
+z 2023 r. poz. 760) zarządza się, co następuje:
+§ 1. Określa się wzór formularza do przekazywania danych dotyczących przeprowadzonych kontroli stanu technicznego
+pojazdów, stanowiący załącznik do rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia.3)
+Minister Infrastruktury: A. Adamczyk
+
+Minister Infrastruktury kieruje działem administracji rządowej – transport, na podstawie § 1 ust. 2 pkt 2 rozporządzenia Prezesa Rady
+Ministrów z dnia 18 listopada 2019 r. w sprawie szczegółowego zakresu działania Ministra Infrastruktury (Dz. U. z 2021 r. poz. 937).
+Niniejsze rozporządzenie w zakresie swojej regulacji wdraża dyrektywę Parlamentu Europejskiego i Rady 2014/47/UE z dnia
+3 kwietnia 2014 r. w sprawie drogowej kontroli technicznej dotyczącej zdatności do ruchu drogowego pojazdów użytkowych poruszających się w Unii oraz uchylającą dyrektywę 2000/30/WE (Dz. Urz. UE L 127 z 29.04.2014, str. 134, Dz. Urz. UE L 197
+z 04.07.2014, str. 87, Dz. Urz. UE L 219 z 22.08.2019, str. 77 oraz Dz. Urz. UE L 342 z 27.09.2021, str. 45).
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Infrastruktury z dnia 19 września 2019 r. w sprawie określenia
+wzoru formularza do przekazywania danych dotyczących przeprowadzonych kontroli stanu technicznego pojazdów (Dz. U. poz. 1825),
+które utraciło moc z dniem 2 marca 2023 r. zgodnie z art. 13 ust. 2 ustawy z dnia 26 stycznia 2022 r. o zmianie ustawy o transporcie
+drogowym, ustawy o czasie pracy kierowców oraz niektórych innych ustaw (Dz. U. poz. 209).
+
+Liczba
+skontrolowanych
+pojazdów
+
+Państwo
+rejestracji
+
+Cypr
+
+Włochy
+
+Chorwacja
+
+Francja
+
+Hiszpania
+
+Grecja
+
+Irlandia
+
+Estonia
+
+Niemcy
+
+Dania
+
+Republika
+Czeska
+
+Liczba
+pojazdów,
+w których
+wykryto
+usterki 1)
+
+Liczba
+skontrolowanych pojazdów
+
+Liczba
+pojazdów,
+w których
+wykryto
+usterki1)
+
+Liczba
+skontrolowanych pojazdów
+
+Polska
+
+Liczba pojazdów,
+w których
+wykryto
+usterki1)
+Liczba
+skontrolowanych pojazdów
+
+Liczba pojazdów,
+w których
+wykryto
+usterki1)
+
+Okres sprawozdawczy
+
+Liczba
+skontrolowanych pojazdów
+
+rok [X]
+
+Liczba
+pojazdów,
+w których
+wykryto
+usterki1)
+
+Liczba
+skontrolowanych pojazdów
+
+rok [X+1]
+
+Liczba
+pojazdów,
+w których wykryto
+usterki1)
+Liczba
+skontrolowanych pojazdów
+
+Liczba
+pojazdów,
+w których
+wykryto
+usterki1)
+
+Liczba
+skontrolowanych pojazdów
+
+Liczba
+pojazdów,
+w których
+wykryto
+usterki1)
+
+Pozostałe kategorie
+(fakultatywnie)
+
+Liczba
+skontrolowanych pojazdów
+
+Liczba
+pojazdów,
+w których
+wykryto
+usterki1)
+
+Razem
+
+Dziennik Ustaw
+
+Bułgaria
+
+Belgia
+
+Kategoria
+pojazdu:
+
+Państwo członkowskie składające
+sprawozdanie:
+
+Tabela zbiorcza
+wstępnych i szczegółowych drogowych kontroli technicznych pojazdów
+
+FORMULARZ
+PRZEPROWADZONYCHKONTROLI
+KONTROLISTANU
+STANUTECHNICZNEGO
+TECHNICZNEGO
+POJAZDÓW
+FORMULARZDO
+DOPRZEKAZYWANIA
+PRZEKAZYWANIADANYCH
+DANYCHDOTYCZĄCYCH
+DOTYCZĄCYCH PRZEPROWADZONYCH
+POJAZDÓW
+
+WZÓR
+WZÓR
+
+Załącznik
+do rozporządzenia
+Ministra
+Infrastruktury
+Załącznik
+do rozporządzenia
+Ministra
+Infrastruktury
+z dnia 10 maja z2023
+(Dz.
+U. poz.
+dniar.10
+maja
+2023917)
+r. (poz. …)
+
+Poz. 917
+
+Liczba
+skontrolowanych
+pojazdów
+
+Państwo
+rejestracji
+
+Andora
+
+Albania
+
+Zjednoczone
+Królestwo
+
+Szwecja
+
+Finlandia
+
+Słowacja
+
+Słowenia
+
+Rumunia
+
+Portugalia
+
+Liczba
+pojazdów,
+w których
+wykryto
+usterki 1)
+
+Liczba
+skontrolowanych pojazdów
+
+Liczba
+pojazdów,
+w których
+wykryto
+usterki1)
+Liczba
+skontrolowanych pojazdów
+
+Liczba
+pojazdów,
+w których
+wykryto
+usterki1)
+Liczba
+skontrolowanych pojazdów
+
+Liczba
+pojazdów,
+w których
+wykryto
+usterki1)
+Liczba
+skontrolowanych pojazdów
+
+Liczba
+pojazdów,
+w których
+wykryto
+usterki1)
+Liczba
+skontrolowanych pojazdów
+
+Liczba
+pojazdów,
+w których
+wykryto
+usterki1)
+Liczba
+skontrolowanych pojazdów
+
+Liczba
+pojazdów,
+w których
+wykryto
+usterki1)
+Liczba
+skontrolowanych pojazdów
+
+Liczba
+pojazdów,
+w których
+wykryto
+usterki1)
+
+Pozostałe kategorie
+(fakultatywnie)
+
+Liczba
+skontrolowanych pojazdów
+
+Liczba
+pojazdów,
+w których
+wykryto
+usterki1)
+
+Razem
+
+Dziennik Ustaw
+
+Polska
+
+Austria
+
+Niderlandy
+
+Malta
+
+Węgry
+
+Luksemburg
+
+Litwa
+
+Łotwa
+
+Kategoria
+pojazdu:
+
+Poz. 917
+
+Liczba
+skontrolowanych
+pojazdów
+
+Państwo
+rejestracji
+
+Turcja
+
+Tadżykistan
+
+Szwajcaria
+
+Serbia
+
+San Marino
+
+Federacja
+Rosyjska
+
+Republika
+Mołdawii
+
+Norwegia
+
+Liczba
+pojazdów,
+w których
+wykryto
+usterki 1)
+
+Liczba
+skontrolowanych pojazdów
+
+Liczba
+pojazdów,
+w których
+wykryto
+usterki1)
+Liczba
+skontrolowanych pojazdów
+
+Liczba
+pojazdów,
+w których
+wykryto
+usterki1)
+Liczba
+skontrolowanych pojazdów
+
+Liczba
+pojazdów,
+w których
+wykryto
+usterki1)
+Liczba
+skontrolowanych pojazdów
+
+Liczba
+pojazdów,
+w których
+wykryto
+usterki1)
+Liczba
+skontrolowanych pojazdów
+
+Liczba
+pojazdów,
+w których
+wykryto
+usterki1)
+Liczba
+skontrolowanych pojazdów
+
+Liczba
+pojazdów,
+w których
+wykryto
+usterki1)
+Liczba
+skontrolowanych pojazdów
+
+Liczba
+pojazdów,
+w których
+wykryto
+usterki1)
+
+Pozostałe kategorie
+(fakultatywnie)
+
+Liczba
+skontrolowanych pojazdów
+
+Liczba
+pojazdów,
+w których
+wykryto
+usterki1)
+
+Razem
+
+Dziennik Ustaw
+
+Czarnogóra
+
+Monako
+
+Liechtenstein
+
+Kazachstan
+
+Gruzja
+
+Bośnia
+i Hercegowina
+
+Białoruś
+
+Azerbejdżan
+
+Armenia
+
+Kategoria
+pojazdu:
+
+Poz. 917
+
+Liczba
+skontrolowanych
+pojazdów
+
+Państwo
+rejestracji
+
+Liczba
+pojazdów,
+w których
+wykryto
+usterki 1)
+
+Liczba
+skontrolowanych pojazdów
+
+Liczba pojazdów,
+w których
+wykryto
+usterki1)
+Liczba
+skontrolowanych pojazdów
+
+Liczba pojazdów,
+w których
+wykryto
+usterki1)
+
+Liczba
+skontrolowanych
+pojazdów
+
+Liczba pojazdów,
+w których
+wykryto
+usterki1)
+
+Liczba
+skontrolowanych
+pojazdów
+
+Liczba pojazdów,
+w których
+wykryto
+usterki1)
+
+Liczba
+skontrolowanych
+pojazdów
+
+Liczba
+pojazdów,
+w których
+wykryto
+usterki1)
+Liczba
+skontrolowanych pojazdów
+
+Liczba
+pojazdów,
+w których
+wykryto
+usterki1)
+
+Pojazdy wykazujące poważne lub niebezpieczne usterki, zgodnie z przepisami wydanymi na podstawie art. 131 ust. 1 ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym (Dz. U. z 2022 r. poz. 988, z późn. zm.).
+
+Była
+Jugosłowiańska
+Republika
+Macedonii
+Państwa trzecie
+(należy je
+wymienić)
+
+Uzbekistan
+
+Ukraina
+
+Turkmenistan
+
+Kategoria
+pojazdu:
+
+Liczba
+skontrolowanych pojazdów
+
+Liczba pojazdów,
+w których
+wykryto
+usterki1)
+
+Pozostałe kategorie
+(fakultatywnie)
+
+Liczba
+skontrolowanych pojazdów
+
+Razem
+
+Liczba
+pojazdów,
+w których
+wykryto
+usterki1)
+
+Dziennik Ustaw
+Poz. 917
+
+Skontrolowano
+
+Wykryto
+usterki
+
+Skontrolowano
+
+Wykryto
+usterki
+
+Liczba
+pojazdów,
+w których
+wykryto
+usterki1)
+
+Skontrolowano
+
+Liczba
+skontrolowanych
+pojazdów
+
+Wykryto
+usterki
+
+Liczba
+pojazdów,
+w których
+wykryto
+usterki1)
+
+Skontrolowano
+
+Liczba
+skontrolowanych
+pojazdów
+
+Liczba
+skontrolowanych
+pojazdów
+
+01/rok [X]
+
+Wykryto
+usterki
+Skontrolowano
+
+Szczegóły usterek
+
+Liczba
+pojazdów,
+w których
+wykryto
+usterki1)
+
+OKRES:
+
+Wykryto
+usterki
+
+Liczba
+pojazdów,
+w których
+wykryto
+usterki1)
+
+Skontrolowano
+
+Liczba
+skontrolowanych
+pojazdów
+
+12/rok [X+1]
+
+Wykryto
+usterki
+
+Liczba
+pojazdów,
+w których
+wykryto
+usterki1)
+
+Skontrolowano
+
+Liczba
+skontrolowanych
+pojazdów
+
+Wykryto
+usterki
+
+Liczba
+pojazdów,
+w których
+wykryto
+usterki1)
+
+Skontrolowano
+
+Liczba
+skontrolowanych
+pojazdów
+
+Razem
+
+Wykryto
+usterki
+
+Skontrolowano
+
+Liczba
+pojazLiczba
+dów,
+skontrolowanych
+w których
+pojazdów
+wykryto
+usterki1)
+
+Pozostałe kategorie
+(fakultatywnie)
+
+Wykryto
+usterki
+
+Liczba
+pojazdów,
+w których
+wykryto
+usterki1)
+
+(5) Osie, koła,
+opony,
+zawieszenie
+
+(4) Urządzenia oświetlenia i elementy
+układu elektrycznego
+
+(3) Widoczność
+
+(2) Układ
+kierowniczy
+
+(1) Układ
+hamulcowy
+
+Liczba
+skontrolowanych
+pojazdów
+
+Liczba
+pojazdów,
+w których
+wykryto
+usterki1)
+
+Liczba
+skontrolowanych
+pojazdów
+
+Polska
+
+Dziennik Ustaw
+
+(0) Identyfikacja pojazdu
+
+Kategoria
+pojazdu:
+
+Nazwa państwa rejestracji pojazdu
+
+Państwo rejestracji:
+
+Nazwa państwa członkowskiego składającego sprawozdanie
+
+Państwo członkowskie składające sprawozdanie:
+
+Wyniki szczegółowych drogowych kontroli technicznych pojazdów
+
+Poz. 917
+
+Wykryto
+usterki
+
+Skontrolowano
+
+Skontrolowano
+
+Liczba
+skontrolowanych
+pojazdów
+
+Wykryto
+usterki
+
+Liczba
+pojazdów,
+w których
+wykryto
+usterki1)
+
+Skontrolowano
+
+Liczba
+skontrolowanych
+pojazdów
+
+Wykryto
+usterki
+
+Liczba pojazdów,
+w których
+wykryto
+usterki1)
+Liczba
+skontrolowanych
+pojazdów
+
+Wykryto
+usterki
+Skontrolowano
+
+Szczegóły usterek
+
+Liczba
+pojazdów,
+w których
+wykryto
+usterki1)
+
+Wykryto
+usterki
+
+Liczba
+pojazdów,
+w których
+wykryto
+usterki1)
+
+Szczegóły usterek (dodatkowe informacje)
+
+Skontrolowano
+
+Liczba
+skontrolowanych
+pojazdów
+
+Skontrolowano
+
+Liczba
+skontrolowanych
+pojazdów
+
+Wykryto
+usterki
+
+Liczba
+pojazdów,
+w których
+wykryto
+usterki1)
+
+Skontrolowano
+
+Liczba
+skontrolowanych
+pojazdów
+
+Wykryto
+usterki
+
+Liczba
+pojazdów,
+w których
+wykryto
+usterki1)
+
+Skontrolowano
+
+Liczba
+skontrolowanych
+pojazdów
+
+Wykryto
+usterki
+
+Liczba
+pojazdów,
+w których
+wykryto
+usterki1)
+
+Pozostałe kategorie
+(fakultatywnie)
+
+Skontrolowano
+
+Liczba
+skontrolowanych
+pojazdów
+
+Wykryto
+usterki
+
+Liczba
+pojazdów,
+w których
+wykryto
+usterki1)
+
+Razem
+
+2.1.2
+
+2.1.1
+
+1.1.2
+
+1.1.1
+
+(10) Zabezpieczenie ładunku
+
+(9) Badania
+dodatkowe dla
+pojazdów
+kategorii M2 lub
+
+Liczba
+pojazdów,
+w których
+wykryto
+usterki1)
+
+Liczba
+skontrolowanych
+pojazdów
+
+Dziennik Ustaw
+
+(8) Uciążliwość,
+w tym emisja
+spalin oraz
+wycieki płynów
+eksploatacyjnych
+
+(7) Inne wyposażenie, w tym
+tachograf
+i ogranicznik
+prędkości
+
+(6) Podwozie
+i elementy
+przymocowane
+do podwozia
+
+Kategoria
+pojazdu:
+
+Poz. 917
+
+Wykryto
+usterki
+
+Skontrolowano
+
+Skontrolowano
+
+Liczba
+skontrolowanych
+pojazdów
+
+Wykryto
+usterki
+
+Liczba
+pojazdów,
+w których
+wykryto
+usterki1)
+
+Skontrolowano
+
+Liczba
+skontrolowanych
+pojazdów
+
+Wykryto
+usterki
+
+Liczba pojazdów,
+w których
+wykryto
+usterki1)
+
+Skontrolowano
+
+Liczba
+skontrolowanych
+pojazdów
+
+Liczba
+skontrolowanych
+pojazdów
+
+Wykryto
+usterki
+Skontrolowano
+
+Szczegóły usterek
+
+Liczba
+pojazdów,
+w których
+wykryto
+usterki1)
+
+Wykryto
+usterki
+
+Liczba
+pojazdów,
+w których
+wykryto
+usterki1)
+
+Skontrolowano
+
+Liczba
+skontrolowanych
+pojazdów
+
+Wykryto
+usterki
+
+Liczba
+pojazdów,
+w których
+wykryto
+usterki1)
+
+Skontrolowano
+
+Liczba
+skontrolowanych
+pojazdów
+
+Wykryto
+usterki
+
+Liczba
+pojazdów,
+w których
+wykryto
+usterki1)
+
+Pojazdy wykazujące poważne lub niebezpieczne usterki, zgodnie z przepisami wydanymi na podstawie art. 131 ust. 1 ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym (Dz. U. z 2022 r. poz. 988, z późn. zm.).
+
+Liczba
+pojazdów,
+w których
+wykryto
+usterki1)
+
+Liczba
+skontrolowanych
+pojazdów
+
+Skontrolowano
+
+Liczba
+skontrolowanych
+pojazdów
+
+Wykryto
+usterki
+
+Liczba
+pojazdów,
+w których
+wykryto
+usterki1)
+
+Pozostałe kategorie
+(fakultatywnie)
+
+Skontrolowano
+
+Liczba
+skontrolowanych
+pojazdów
+
+Wykryto
+usterki
+
+Liczba
+pojazdów,
+w których
+wykryto
+usterki1)
+
+Razem
+
+Dziennik Ustaw
+
+Ogólna liczba
+wykrytych
+usterek
+
+20.6.2
+
+Kategoria
+pojazdu:
+
+Poz. 917

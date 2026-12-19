@@ -1,0 +1,102 @@
+ŹRÓDŁO: Dz.U. 2011 poz. 152 (ELI DU/2011/152) - zmiana; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2011/152/text.pdf
+SHA-256 PDF: 40a54185032877588941cbae1dea871038476113e79919a50e9cd62f0c7398cc
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2011/152; wzory_urzedowe.py sprawdz --online)
+
+Dziennik Ustaw Nr 30
+
+Elektronicznie
+Grzegorz Paczowski
+
+— 2391 —
+
+Poz. 152
+
+ROZPORZĄDZENIE PREZYDENTA RZECZYPOSPOLITEJ POLSKIEJ
+z dnia 2 lutego 2011 r.
+
+zmieniające rozporządzenie w sprawie szczegółowego trybu postępowania w sprawach o nadanie orderów
+i odznaczeń oraz wzorów odpowiednich dokumentów
+Na podstawie art. 9 ust. 1 pkt 2 ustawy z dnia
+16 października 1992 r. o orderach i odznaczeniach
+(Dz. U. Nr 90, poz. 450, z późn. zm.1)) zarządza się, co
+następuje:
+
+1) w § 2 ust. 3 otrzymuje brzmienie:
+
+§ 1. W rozporządzeniu Prezydenta Rzeczypospolitej Polskiej z dnia 15 grudnia 2004 r. w sprawie szczegółowego trybu postępowania w sprawach o nadanie
+orderów i odznaczeń oraz wzorów odpowiednich dokumentów (Dz. U. Nr 277, poz. 2743, z 2007 r. Nr 151,
+poz. 1076 oraz z 2010 r. Nr 36, poz. 198) wprowadza
+się następujące zmiany:
+
+Wzór wniosku o nadanie Medalu za Długoletnie Pożycie Małżeńskie określa załącznik nr 2
+do rozporządzenia. Wzór wniosku wykazu —
+o nadanie odznaczenia wojskowego o charakterze pamiątkowym mającego w nazwie wyraz
+„Gwiazda” określa załącznik nr 2a do rozporządzenia. Wzór wniosku o nadanie Krzyża Wolności i Solidarności określa załącznik nr 2b do
+rozporządzenia.”;
+
+„3. Wniosek o nadanie orderu lub odznaczenia
+składa się na formularzu urzędowym, którego
+wzór określa załącznik nr 1 do rozporządzenia.
+
+2) po załączniku nr 2a do rozporządzenia dodaje się
+załącznik nr 2b do rozporządzenia w brzmieniu
+określonym w załączniku do niniejszego rozporządzenia.
+
+§ 2. Rozporządzenie wchodzi w życie po upływie
+14 dni od dnia ogłoszenia.
+
+1) Zmiany wymienionej ustawy zostały ogłoszone w Dz. U.
+
+Prezydent Rzeczypospolitej Polskiej:
+B. Komorowski
+
+Prezes Rady Ministrów:
+D. Tusk
+
+z 1999 r. Nr 101, poz. 1177, z 2000 r. Nr 62, poz. 718,
+z 2002 r. Nr 74, poz. 676, z 2006 r. Nr 104, poz. 708 i 711
+i Nr 194, poz. 1432, z 2007 r. Nr 25, poz. 162 i Nr 123,
+poz. 848, z 2009 r. Nr 168, poz. 1323 oraz z 2010 r. Nr 155,
+poz. 1041.
+
+Dziennik Ustaw Nr 30
+
+— 2392 —
+
+Poz. 152
+
+Załącznik do rozporządzenia Prezydenta Rzeczypospolitej
+Polskiej z dnia 2 lutego 2011 r. (poz. 152)
+
+WNIOSEK O NADANIE ODZNACZENIA „KRZYŻ WOLNOŚCI I SOLIDARNOŚCI”
+
+— 2393 —
+
+Poz. 152
+
+Dziennik Ustaw Nr 30
+
+— 2394 —
+
+— 2395 —
+
+— 2396 —
+
+Wydawca: Kancelaria Prezesa Rady Ministrów
+Redakcja: Rządowe Centrum Legislacji — Departament Dziennika Ustaw i Monitora Polskiego
+al. J. Ch. Szucha 2/4, 00-582 Warszawa, tel. 22 622-66-56
+Skład, druk i kolportaż: Centrum Usług Wspólnych — Wydział Wydawnictw i Poligraﬁi,
+ul. Powsińska 69/71, 02-903 Warszawa, tel. 22 694-67-52; faks 22 694-60-48
+Bezpłatna infolinia: 800 287 581 (czynna w godz. 730–1530)
+www.wydawnictwa.cuw.gov.pl
+e-mail: wydawnictwa@cuw.gov.pl
+Tłoczono z polecenia Prezesa Rady Ministrów w Centrum Usług Wspólnych — Wydział Wydawnictw i Poligraﬁi,
+ul. Powsińska 69/71, 02-903 Warszawa
+
+Zam. 465/W/C/2011
+
+ISSN 0867-3411
+
+Cena 8,10 zł (w tym VAT)

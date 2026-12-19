@@ -1,0 +1,255 @@
+ŹRÓDŁO: Dz.U. 2021 poz. 500 (ELI DU/2021/500) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2021/500/text.pdf
+SHA-256 PDF: 91246b089b14e4dbfd3f970590cb93e6f9b42c668509b35a919c7df2c6bb105b
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2021/500; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 18 marca 2021 r.
+Poz. 500
+ROZPORZĄDZENIE
+PRZEWODNICZĄCEGO KOMITETU DO SPRAW POŻYTKU PUBLICZNEGO
+z dnia 15 marca 2021 r.
+w sprawie wzoru informacji o wykorzystaniu środków pochodzących z opłaty za marnowanie żywności
+oraz wzoru sprawozdania o sposobie zagospodarowania otrzymanej żywności
+Na podstawie art. 7 ust. 3 ustawy z dnia 19 lipca 2019 r. o przeciwdziałaniu marnowaniu żywności (Dz. U. z 2020 r.
+poz. 1645) zarządza się, co następuje:
+§ 1. Określa się wzór informacji o wykorzystaniu środków pochodzących z opłaty za marnowanie żywności, stanowiący
+załącznik nr 1 do rozporządzenia.
+§ 2. Określa się wzór sprawozdania o sposobie zagospodarowania otrzymanej żywności, stanowiący załącznik nr 2 do
+rozporządzenia.
+§ 3. Rozporządzenie wchodzi w życie z dniem ogłoszenia.
+Przewodniczący Komitetu do spraw Pożytku Publicznego: P. Gliński
+
+Dziennik Ustaw
+
+Poz. 500
+Załączniki do rozporządzenia
+Przewodniczącego
+Komitetu do spraw Pożytku Publicznego
+Załączniki do rozporządzenia Przewodniczącego Komitetu do spraw
+z dnia
+15 15
+marca
+r. (poz.
+(poz.500)
+…….)
+Pożytku Publicznego
+z dnia
+marca2021
+2021 r.
+Załącznik
+Załącznik
+nr 1 nr 1
+
+WZÓR
+WZÓR
+
+INFORMACJA O WYKORZYSTANIU ŚRODKÓW POCHODZĄCYCH Z OPŁATY
+ZA MARNOWANIE ŻYWNOŚCI ZA ……….. ROK
+
+Adresat informacji1)
+
+Dane organizacji pozarządowej2) składającej informację
+
+Nazwa organizacji
+
+Adres siedziby
+i dane kontaktowe
+
+Kraj
+
+Województwo
+
+Powiat
+
+Gmina
+
+Ulica
+
+Nr domu
+
+Nr lokalu
+
+Miejscowość
+
+Kod pocztowy
+
+Poczta
+
+Nr telefonu
+
+Nr faksu
+
+E-mail
+
+Strona www
+
+Data uzyskania statusu organizacji pożytku
+publicznego3)
+
+Numer REGON4)
+
+Numer KRS5)
+
+III. Informacja o przekazaniu należnej opłaty na rzecz organizacji pozarządowej, w tym jej wysokości
+oraz terminie wniesienia, a także o umowie6)
+
+IV. Informacja o wykorzystaniu przez organizację pozarządową środków pochodzących z opłaty,
+w tym o wysokości środków przeznaczonych przez organizację pozarządową na pokrycie kosztów
+administracyjnych7)
+
+Dziennik Ustaw
+
+Poz. 500
+
+Dane osoby składającej informację8)
+
+Imię
+
+Nazwisko
+
+Data
+
+Podpis
+
+O b j a ś n i e n i a:
+
+Sprzedawca żywności, o którym mowa w art. 5 ust. 7 ustawy z dnia 19 lipca 2019 r. o przeciwdziałaniu
+marnowaniu żywności (Dz. U. z 2020 r. poz. 1645).
+
+Organizacja pozarządowa, o której mowa w art. 2 pkt 2 ustawy z dnia 19 lipca 2019 r. o przeciwdziałaniu marnowaniu żywności.
+
+Jeżeli posiada.
+
+Jeżeli posiada.
+
+Jeżeli posiada.
+
+Umowa, o której mowa w art. 3 ust. 1 ustawy z dnia 19 lipca 2019 r. o przeciwdziałaniu marnowaniu
+żywności.
+
+Z dokładnością do dwóch miejsc po przecinku.
+
+Imię i nazwisko osoby/osób upoważnionych do składania oświadczeń woli w imieniu organizacji
+pozarządowej.
+
+Dziennik Ustaw
+
+Poz. 500
+Załącznik
+Załącznik
+nr 2 nr 2
+
+WZÓR
+WZÓR
+SPRAWOZDANIE O SPOSOBIE ZAGOSPODAROWANIA OTRZYMANEJ ŻYWNOŚCI
+ZA ……….. ROK
+
+Adresat
+
+Główny Inspektor Ochrony Środowiska
+
+Dane organizacji pozarządowej składającej sprawozdanie
+
+Nazwa organizacji
+
+Adres siedziby
+i dane kontaktowe
+
+Kraj
+
+Województwo
+
+Powiat
+
+Gmina
+
+Ulica
+
+Nr domu
+
+Nr lokalu
+
+Miejscowość
+
+Kod pocztowy
+
+Poczta
+
+Nr telefonu
+
+Nr faksu
+
+E-mail
+
+Strona www
+
+Data uzyskania statusu organizacji pożytku
+publicznego1)
+
+Numer REGON2)
+
+Numer KRS3)
+
+III. Informacja o sposobie zagospodarowania przez organizację pozarządową otrzymanej żywności
+
+IV. Informacje szczegółowe dotyczące otrzymanej przez organizację pozarządową żywności
+1. Masa żywności otrzymanej przez
+organizację od sprzedawców
+żywności (kg)
+2. Masa żywności przekazanej przez
+organizację na rzecz
+potrzebujących (kg)
+
+Dziennik Ustaw
+
+Poz. 500
+
+3. Wykaz sprzedawców żywności, od których organizacja otrzymała żywność
+Imię i nazwisko4) /
+nazwa sprzedawcy
+
+Kod pocztowy
+i miejscowość
+
+Ulica
+nr domu /
+nr lokalu
+
+nr NIP5)
+
+nr KRS6)
+
+nr REGON7)
+
+Dane osoby składającej informację8)
+
+Imię
+
+Nazwisko
+
+Data
+
+Podpis
+
+O b j a ś n i e n i a:
+
+Jeżeli posiada.
+
+Jeżeli posiada.
+
+Jeżeli posiada.
+
+W przypadku osoby fizycznej. W przypadku prowadzenia działalności w ramach zarządu sukcesyjnego
+przedsiębiorstwem osoby fizycznej należy wpisać dane dotyczące działalności z dodatkowym oznaczeniem „w spadku”.
+
+Jeżeli posiada. W przypadku prowadzenia działalności w ramach zarządu sukcesyjnego przedsiębiorstwem osoby fizycznej należy wpisać nr NIP zmarłego przedsiębiorcy.
+
+Jeżeli posiada.
+
+Jeżeli posiada.
+
+Imię i nazwisko osoby/osób upoważnionych do składania oświadczeń woli w imieniu organizacji
+pozarządowej.

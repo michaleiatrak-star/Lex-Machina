@@ -1,0 +1,279 @@
+ŹRÓDŁO: Dz.U. 2017 poz. 1613 (ELI DU/2017/1613) - zmiana; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2017/1613/text.pdf
+SHA-256 PDF: 0a5a9a8d43414288c7ce6b979010dc97ba80f32b8bf1409eac187283b74005cb
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2017/1613; wzory_urzedowe.py sprawdz --online)
+
+Krzysztof Madej
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 29 sierpnia 2017 r.
+Poz. 1613
+
+RO ZP O RZĄDZENIE
+M INISTRA EDUK ACJ I NARO DO WEJ 1)
+z dnia 11 sierpnia 2017 r.
+zmieniające rozporządzenie w sprawie szczegółowego zakresu danych gromadzonych w bazach danych
+oświatowych, zakresu danych identyfikujących podmioty prowadzące bazy danych oświatowych,
+terminów przekazywania danych między bazami danych oświatowych
+oraz wzorów wydruków zestawień zbiorczych
+Na podstawie art. 115 ust. 1 ustawy z dnia 15 kwietnia 2011 r. o systemie informacji oświatowej (Dz. U. z 2016 r.
+poz. 1927 i 1984 oraz z 2017 r. poz. 60, 777, 949 i 1428) zarządza się, co następuje:
+§ 1. W rozporządzeniu Ministra Edukacji Narodowej z dnia 9 sierpnia 2012 r. w sprawie szczegółowego zakresu danych gromadzonych w bazach danych oświatowych, zakresu danych identyfikujących podmioty prowadzące bazy danych
+oświatowych, terminów przekazywania danych między bazami danych oświatowych oraz wzorów wydruków zestawień
+zbiorczych (Dz. U. poz. 957 oraz z 2014 r. poz. 1149) wprowadza się następujące zmiany:
+
+w § 1:
+
+pkt 2 otrzymuje brzmienie:
+
+ustawie o systemie oświaty – należy przez to rozumieć ustawę z dnia 7 września 1991 r. o systemie oświaty
+(Dz. U. z 2016 r. poz. 1943, z późn. zm.2));”,
+
+b) po pkt 2 dodaje się pkt 2a w brzmieniu:
+„2a) ustawie – Prawo oświatowe – należy przez to rozumieć ustawę z dnia 14 grudnia 2016 r. – Prawo oświatowe (Dz. U. z 2017 r. poz. 59 i 949);”,
+
+w pkt 3 wyrazy „(Dz. U. z 2006 r. Nr 97, poz. 674, z późn. zm.3))ˮ zastępuje się wyrazami „(Dz. U. z 2017 r.
+poz. 1189);”,
+
+d) w pkt 4 wyrazy „(Dz. U. z 2012 r. poz. 591)” zastępuje się wyrazami „(Dz. U. z 2016 r. poz. 1068 oraz z 2017 r.
+poz. 60)”;
+
+uchyla się § 2–4;
+
+w § 6:
+
+w pkt 1:
+– uchyla się lit. f, j oraz k,
+
+Minister Edukacji Narodowej kieruje działem administracji rządowej – oświata i wychowanie, na podstawie § 1 ust. 2 rozporządzenia
+Prezesa Rady Ministrów z dnia 17 listopada 2015 r. w sprawie szczegółowego zakresu działania Ministra Edukacji Narodowej
+(Dz. U. poz. 1903).
+Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2016 r. poz. 1954, 1985 i 2169 oraz z 2017 r. poz. 60,
+949 i 1292.
+
+Dziennik Ustaw
+
+Poz. 1613
+
+– w lit. l:
+– – wprowadzenie do wyliczenia otrzymuje brzmienie:
+„specjalnych potrzeb edukacyjnych, wynikających z orzeczeń, o których mowa w art. 127 ust. 10 ustawy
+– Prawo oświatowe:”,
+– – w tiret piąte, tiret szóste i tiret siódme wyrazy „z upośledzeniem umysłowym” zastępuje się wyrazami
+„z niepełnosprawnością intelektualną”,
+– – uchyla się tiret trzynaste i tiret czternaste,
+– w lit. n w tiret szóste wyrazy „dzieci z upośledzeniem umysłowym z niepełnosprawnościami sprzężonymi”
+zastępuje się wyrazami „dzieci i młodzież z niepełnosprawnościami sprzężonymi, z których jedną z niepełnosprawności jest niepełnosprawność intelektualna”,
+– w lit. p w tiret siódme wyrazy „z upośledzeniem umysłowym z niepełnosprawnościami sprzężonymi” zastępuje
+się wyrazami „z niepełnosprawnościami sprzężonymi, z których jedną z niepełnosprawności jest niepełnosprawność intelektualna”,
+– w lit. t:
+– – we wprowadzeniu do wyliczenia skreśla się wyrazy „i gimnazjów”,
+– – tiret drugie otrzymuje brzmienie:
+
+uczniów klas V–VIII szkoły podstawowej, zamieszkałych w odległości od 4 km do 5 km od szkoły,”,
+
+b) w pkt 2:
+– lit. c otrzymuje brzmienie:
+„c) indywidualnie nauczanych, w tym uczniów posiadających orzeczenie wydane z uwagi na stan zdrowia
+znacznie utrudniający uczęszczanie do szkoły, z wyszczególnieniem liczby uczniów posiadających orzeczenie o potrzebie kształcenia specjalnego,”,
+– w lit. f średnik zastępuje się przecinkiem i dodaje się lit. g w brzmieniu:
+„g) według formy odbywania dokształcania teoretycznego;”,
+
+w pkt 3:
+– po lit. c dodaje się lit. ca w brzmieniu:
+„ca) socjoterapeutycznych,”,
+– po lit. d dodaje się lit. da w brzmieniu:
+„da) rozwijających umiejętności uczenia się,”,
+– lit. e otrzymuje brzmienie:
+„e) specjalistycznych:
+– korekcyjno-kompensacyjnych,
+– logopedycznych,
+– rozwijających kompetencje emocjonalno-społeczne,
+– innych o charakterze terapeutycznym,”,
+– w lit. n wyrazy „art. 94a ust. 4 i 4b ustawy o systemie oświaty” zastępuje się wyrazami „art. 165 ust. 7 i 9
+ustawy – Prawo oświatowe”,
+– w lit. o wyrazy „art. 94a ust. 4c ustawy o systemie oświaty” zastępuje się wyrazami „art. 165 ust. 10 ustawy –
+Prawo oświatowe”,
+– w lit. p wyrazy „art. 94a ust. 5 ustawy o systemie oświaty” zastępuje się wyrazami „art. 165 ust. 15 ustawy –
+Prawo oświatowe”,
+
+d) w pkt 5 uchyla się lit. d, h oraz i;
+
+w § 7:
+
+w pkt 4 we wprowadzeniu do wyliczenia wyrazy „art. 14a ust. 4 oraz art. 17 ust. 3 i 3a ustawy o systemie oświaty”
+zastępuje się wyrazami „art. 32 ust. 6 oraz art. 39 ust. 3 i 4 ustawy – Prawo oświatowe”,
+
+Dziennik Ustaw
+
+Poz. 1613
+
+b) w pkt 5 w lit. b:
+– w tiret trzecie skreśla się wyrazy „ , w tym psychoterapii”,
+– po tiret siedemnaste dodaje się tiret osiemnaste w brzmieniu:
+„– psychoterapii,”,
+
+w pkt 6:
+– w lit. a w tiret szóste i tiret siódme wyrazy „z upośledzeniem umysłowym” zastępuje się wyrazami „z niepełnosprawnością intelektualną”,
+– w lit. h w:
+– – tiret dziewiątym wyraz „gimnazjum” zastępuje się wyrazami „szkoły podstawowej”,
+– – tiret dziesiątym wyrazy „szkoły ponadgimnazjalnej” zastępuje się wyrazami „szkoły ponadpodstawowej”,
+– – tiret piętnastym wyrazy „art. 16 ust. 10 pkt 2 lit. a ustawy o systemie oświaty” zastępuje się wyrazami
+„art. 37 ust. 2 pkt 2 lit. a ustawy – Prawo oświatowe”,
+
+d) w pkt 7 w lit. f wyrazy „(Dz. U. poz. 1650 oraz z 2014 r. poz. 463 i 1004)” zastępuje się wyrazami „(Dz. U.
+z 2016 r. poz. 1990, 1948 i 2066 oraz z 2017 r. poz. 60, 858 i 1543)”,
+
+w pkt 12 skreśla się wyrazy „lub motorowerową”;
+
+w § 9:
+
+w pkt 4:
+– w lit. a:
+– – w tiret pierwsze wyrazy „art. 7 ust. 1a–1d ustawy o systemie oświaty” zastępuje się wyrazami „art. 15
+ust. 1–6 ustawy – Prawo oświatowe”,
+– – po tiret drugie dodaje się tiret od trzeciego do ósmego w brzmieniu:
+„– zatrudnienia na podstawie art. 16 ustawy – Prawo oświatowe,
+– zatrudnienia na podstawie Karty
+art. 10 ust. 9 Karty Nauczyciela,
+
+Nauczyciela,
+
+z wyjątkiem
+
+zatrudnienia
+
+podstawie
+
+– zatrudnienia na podstawie ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2016 r.
+poz. 1666, 2138 i 2255 oraz z 2017 r. poz. 60 i 962),
+– zatrudnienia na podstawie ustawy z dnia 16 września 1982 r. o pracownikach urzędów państwowych
+(Dz. U. z 2016 r. poz. 1511, 2074 i 2261),
+– zatrudnienia na podstawie ustawy z dnia 21 listopada 2008 r. o służbie cywilnej (Dz. U. z 2016 r.
+poz. 1345, 1605, 1807, 1948 i 2260 oraz z 2017 r. poz. 379),
+– zatrudnienia na podstawie art. 62 ust. 2 ustawy – Prawo oświatowe,”,
+– lit. b otrzymuje brzmienie:
+„b) umowa o pracę na czas nieokreślony, z wyszczególnieniem:
+– zatrudnienia na podstawie art. 15 ust. 1–6 ustawy – Prawo oświatowe,
+– zatrudnienia na podstawie art. 10 ust. 9 Karty Nauczyciela,
+– zatrudnienia na podstawie art. 16 ustawy – Prawo oświatowe,
+– zatrudnienia na podstawie Karty Nauczyciela, z wyjątkiem zatrudnienia na podstawie art. 10 ust. 9
+Karty Nauczyciela,
+– zatrudnienia na podstawie ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy,
+– zatrudnienia na podstawie ustawy z dnia 16 września 1982 r. o pracownikach urzędów państwowych,
+– zatrudnienia na podstawie ustawy z dnia 21 listopada 2008 r. o służbie cywilnej,
+– zatrudnienia na podstawie art. 62 ust. 2 ustawy – Prawo oświatowe,”,
+b) w pkt 12 w lit. f wyrazy „art. 7 ust. 1a–1d ustawy o systemie oświaty” zastępuje się wyrazami „art. 15 ust. 1–6
+ustawy – Prawo oświatowe”,
+
+Dziennik Ustaw
+
+Poz. 1613
+
+pkt 18 otrzymuje brzmienie:
+„18) kwalifikacje do zajmowania stanowiska nauczyciela w:
+
+przedszkolach i klasach I–III szkół podstawowych,
+
+b) klasach IV–VIII szkół podstawowych,
+
+placówkach doskonalenia nauczycieli, poradniach psychologiczno-pedagogicznych, bibliotekach
+pedagogicznych, kolegiach pracowników służb społecznych, liceach ogólnokształcących, technikach,
+branżowych szkołach I stopnia, branżowych szkołach II stopnia, szkołach policealnych, placówkach
+oświatowo-wychowawczych oraz placówkach zapewniających opiekę i wychowanie uczniom
+w okresie pobierania nauki poza miejscem stałego zamieszkania,
+
+d) placówkach kształcenia ustawicznego, placówkach kształcenia praktycznego oraz ośrodkach dokształcania i doskonalenia zawodowego;”,
+d) w pkt 19 lit. c oraz d otrzymują brzmienie:
+„c) wszystkich typach szkół i placówek oświatowych oraz kolegiach pracowników służb społecznych,
+
+przedszkolach specjalnych, oddziałach specjalnych w przedszkolach ogólnodostępnych, szkołach specjalnych i oddziałach specjalnych w szkołach ogólnodostępnych;”,
+
+w pkt 20 lit. a otrzymuje brzmienie:
+„a) z niepełnosprawnością intelektualną,”,
+
+w pkt 21:
+– w lit. i oraz j wyrazy „upośledzonych umysłowo” zastępuje się wyrazami „z niepełnosprawnością intelektualną”,
+– uchyla się lit. k oraz p,
+– po lit. p średnik zastępuje się przecinkiem i dodaje się lit. q–y w brzmieniu:
+„q) teoretycznych przedmiotów zawodowych w szkołach prowadzących kształcenie zawodowe,
+
+przedmiotów uzupełniających w liceach ogólnokształcących i technikach,
+
+przyrody jako przedmiotu uzupełniającego w liceach ogólnokształcących i technikach,
+
+historii i społeczeństwa jako przedmiotu uzupełniającego w liceach ogólnokształcących i technikach,
+
+wychowawcy w szkolnych schroniskach młodzieżowych,
+
+pedagoga w przedszkolach, szkołach i placówkach,
+
+terapeuty w przedszkolach, szkołach i placówkach,
+
+zajęć rewalidacyjnych,
+
+zajęć resocjalizacyjnych lub socjoterapeutycznych;”;
+
+w § 12 w pkt 1 w lit. f wyrazy „art. 7 ust. 1a ustawy o systemie oświaty” zastępuje się wyrazami „art. 15 ust. 2 ustawy
+– Prawo oświatowe”;
+
+w § 14 w pkt 1:
+
+w lit. a wyraz „ponadgimnazjalnej” zastępuje się wyrazem „ponadpodstawowej”,
+
+b) w lit. b wyrazy „art. 16 ust. 5a pkt 2 ustawy o systemie oświaty, w brzmieniu obowiązującym do dnia 31 sierpnia
+2012 r.” zastępuje się wyrazami „art. 36 ust. 12 i ust. 16 pkt 2 ustawy – Prawo oświatowe”,
+
+uchyla się lit. c,
+
+d) lit. d otrzymuje brzmienie:
+„d) przez realizację przygotowania zawodowego u pracodawcy, o którym mowa w art. 36 ust. 9 pkt 2 ustawy –
+Prawo oświatowe,”,
+
+w lit. e wyrazy „upośledzeniem umysłowym” zastępuje się wyrazami „niepełnosprawnością intelektualną”,
+
+w lit. f wyrazy „młodzież z upośledzeniem umysłowym z niepełnosprawnościami sprzężonymi” zastępuje się wyrazami „dzieci i młodzież z niepełnosprawnościami sprzężonymi, z których jedną z niepełnosprawności jest niepełnosprawność intelektualna”,
+
+g) lit. h otrzymuje brzmienie:
+„h) przez uczęszczanie do szkoły wyższej, zgodnie z art. 36 ust. 12 ustawy – Prawo oświatowe,”;
+
+Dziennik Ustaw
+
+Poz. 1613
+
+w § 15 w ust. 1 w pkt 11:
+
+w lit. a wyrazy „art. 58 ust. 3 ustawy o systemie oświaty” zastępuje się wyrazami „art. 88 ust. 4 ustawy – Prawo
+oświatowe”,
+
+b) w lit. b wyrazy „art. 82 ust. 1 i 1a ustawy o systemie oświaty” zastępuje się wyrazami „art. 168 ust. 1 i 2 ustawy –
+Prawo oświatowe”;
+
+w § 17 w ust. 1 i 4 wyrazy „2013–2016” zastępuje się wyrazami „2013–2017”;
+
+10) w § 18 w pkt 1 wyrazy „2012–2016” zastępuje się wyrazami „2012–2017”;
+11) uchyla się odnośnik nr 3.
+§ 2. W roku szkolnym 2017/2018 zbiór danych, o którym mowa w § 11 pkt 1 rozporządzenia zmienianego w § 1,
+zawiera także dane o liczbie nauczycieli, z którymi w danym roku kalendarzowym rozwiązano lub planowane jest rozwiązanie stosunku pracy z przyczyn określonych w art. 225 ustawy z dnia 14 grudnia 2016 r. – Przepisy wprowadzające ustawę – Prawo oświatowe (Dz. U. z 2017 r. poz. 60 i 949).
+§ 3. 1. Przepisy § 6 pkt 1 lit. t wprowadzenie do wyliczenia i tiret drugie oraz § 9 pkt 18 lit. b rozporządzenia zmienianego w § 1, w brzmieniu dotychczasowym, stosuje się do dotychczasowego gimnazjum oraz klas dotychczasowego
+gimnazjum prowadzonych w szkołach innego typu, do czasu zakończenia kształcenia w tych szkołach i klasach.
+2. Przepisy § 7 pkt 6 lit. h tiret dziesiąte, § 9 pkt 18 lit. b i c oraz § 14 pkt 1 lit. a rozporządzenia zmienianego w § 1,
+w brzmieniu dotychczasowym, stosuje się odpowiednio do:
+
+klas dotychczasowej zasadniczej szkoły zawodowej prowadzonych w branżowych szkołach I stopnia,
+
+dotychczasowego trzyletniego liceum ogólnokształcącego,
+
+dotychczasowego czteroletniego technikum,
+
+klas dotychczasowego trzyletniego liceum ogólnokształcącego prowadzonych w czteroletnich liceach ogólnokształcących,
+
+klas dotychczasowego czteroletniego technikum prowadzonych w pięcioletnich technikach
+
+– do czasu zakończenia kształcenia w tych szkołach i klasach.
+3. Przepisy § 9 pkt 21 lit. r–t rozporządzenia zmienianego w § 1, w brzmieniu nadanym niniejszym rozporządzeniem,
+stosuje się do klas i szkół, o których mowa w ust. 2, do czasu zakończenia kształcenia w tych szkołach i klasach.
+§ 4. Rozporządzenie wchodzi w życie z dniem 1 września 2017 r.
+Minister Edukacji Narodowej: wz. M. Kopeć

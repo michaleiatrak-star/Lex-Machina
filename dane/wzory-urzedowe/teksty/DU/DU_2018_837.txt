@@ -1,0 +1,157 @@
+ŹRÓDŁO: Dz.U. 2018 poz. 837 (ELI DU/2018/837) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2018/837/text.pdf
+SHA-256 PDF: e2ca86571471e05e356b94065a7503b917672c3c851f097650724b6405a69fe9
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2018/837; wzory_urzedowe.py sprawdz --online)
+
+Marek Głuch
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 7 maja 2018 r.
+Poz. 837
+ROZPORZĄDZENIE
+MINISTRA FINANSÓW 1)
+z dnia 27 kwietnia 2018 r.
+w sprawie wzoru skróconej deklaracji dla podatku od towarów i usług w zakresie usług taksówek osobowych
+opodatkowanych w formie ryczałtu
+Na podstawie art. 114 ust. 5 ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług (Dz. U. z 2017 r. poz. 1221
+i 2491 oraz z 2018 r. poz. 62, 86 i 650) zarządza się, co następuje:
+§ 1. Określa się wzór skróconej deklaracji dla podatku od towarów i usług w zakresie usług taksówek osobowych opodatkowanych w formie ryczałtu (VAT-12), stanowiący załącznik do rozporządzenia.
+§ 2. Wzór deklaracji, o którym mowa w § 1, stosuje się począwszy od rozliczenia za lipiec 2018 r.
+§ 3. Wzór skróconej deklaracji dla podatku od towarów i usług w zakresie usług taksówek osobowych opodatkowanych
+w formie ryczałtu, określony w rozporządzeniu uchylanym w § 4, może być stosowany nie dłużej niż do rozliczenia za grudzień 2018 r.
+§ 4. Traci moc rozporządzenie Ministra Finansów z dnia 16 grudnia 2015 r. w sprawie wzoru skróconej deklaracji dla
+podatku od towarów i usług w zakresie usług taksówek osobowych opodatkowanych w formie ryczałtu (Dz. U. poz. 2258).
+§ 5. Rozporządzenie wchodzi w życie z dniem 1 lipca 2018 r.
+Minister Finansów: T. Czerwińska
+
+Minister Finansów kieruje działem administracji rządowej ‒ finanse publiczne, na podstawie § 1 ust. 2 pkt 2 rozporządzenia Prezesa
+Rady Ministrów z dnia 10 stycznia 2018 r. w sprawie szczegółowego zakresu działania Ministra Finansów (Dz. U. poz. 92).
+
+Dziennik Ustaw
+
+Poz. 837
+Załącznik do rozporządzenia Ministra Finansów
+
+z dnia
+27 kwietnia
+(poz.r.837)
+Załącznik do rozporządzenia Ministra
+Finansów
+z dnia 2018 r.2018
+(poz.
+
+POLTAX
+
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ NA MASZYNIE, KOMPUTEROWO LUB RĘCZNIE, DUŻYMI, DRUKOWANYMI
+LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.portalpodatkowy.mf.gov.pl
+
+2. Nr dokumentu
+
+1. Identyfikator podatkowy NIP podatnika
+
+3. Status
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+VAT-12
+
+SKRÓCONA DEKLARACJA DLA PODATKU OD TOWARÓW I USŁUG W ZAKRESIE
+USŁUG TAKSÓWEK OSOBOWYCH OPODATKOWANYCH W FORMIE RYCZAŁTU
+4. Miesiąc
+
+Podstawa prawna:
+Składający:
+Termin składania:
+Miejsce składania:
+
+5. Rok
+└────┴────┴────┴────┘
+
+└────┴────┘
+
+Art. 114 ust. 3 ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług (Dz. U. z 2017 r. poz. 1221, z późn. zm.), zwanej
+dalej „ustawą”.
+Podatnicy świadczący usługi taksówek osobowych, którzy wybrali opodatkowanie w formie ryczałtu.
+Do 25. dnia miesiąca następującego po każdym kolejnym miesiącu.
+Urząd skarbowy właściwy ze względu na adres siedziby podatnika, jeżeli podatnik jest osobą prawną lub jednostką
+organizacyjną niemającą osobowości prawnej, lub urząd skarbowy ze względu na miejsce zamieszkania, jeżeli podatnik jest
+osobą fizyczną.
+
+A. MIEJSCE I CEL SKŁADANIA DEKLARACJI
+7. Cel złożenia formularza (zaznaczyć właściwy kwadrat):
+
+6. Urząd skarbowy, do którego adresowana jest deklaracja 1)
+
+1. złożenie deklaracji
+
+B. DANE IDENTYFIKACYJNE PODATNIKA
+* - dotyczy podmiotów niebędących osobami fizycznymi
+
+2. korekta deklaracji 2)
+
+** - dotyczy podmiotów będących osobami fizycznymi
+
+8. Rodzaj podatnika (zaznaczyć właściwy kwadrat):
+
+ 2. osoba fizyczna
+
+1. podatnik niebędący osobą fizyczną
+9. Nazwa pełna * / Nazwisko, pierwsze imię, data urodzenia **
+
+C. ŚWIADCZENIE USŁUG TAKSÓWEK OSOBOWYCH
+Wszystkie kwoty wykazuje się w pełnych złotych.
+Wartość świadczonych usług i kwota zryczałtowanego podatku
+
+Podstawa opodatkowania
+w zł
+
+Podatek należny
+w zł
+
+D. OBLICZENIE WYSOKOŚCI ZOBOWIĄZANIA PODATKOWEGO (w zł)
+Kwota wydatkowana na zakup kas rejestrujących, do odliczenia w danym okresie rozliczeniowym
+
+Wykazana kwota nie może być wyższa od kwoty z poz. 11.
+Kwota podatku podlegająca wpłacie do urzędu skarbowego
+
+Od kwoty z poz. 11 należy odjąć kwotę z poz. 12.
+
+E. INFORMACJE DODATKOWE
+
+14. Podatnik korzysta z obniżenia zobowiązania podatkowego, o którym mowa w art. 108d ustawy
+
+ tak
+
+F. PODPIS PODATNIKA LUB OSOBY REPREZENTUJĄCEJ PODATNIKA
+17. Podpis podatnika lub osoby reprezentującej
+podatnika
+
+15. Imię
+
+16. Nazwisko
+
+18. Telefon kontaktowy
+
+19. Data wypełnienia (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+G. ADNOTACJE URZĘDU SKARBOWEGO
+20. Uwagi urzędu skarbowego
+
+21. Identyfikator przyjmującego formularz
+
+22. Podpis przyjmującego formularz
+
+1) Przez urząd, do którego adresowana jest deklaracja rozumie się urząd skarbowy, przy pomocy którego właściwy dla podatnika naczelnik urzędu skarbowego wykonuje
+swoje zadania.
+2) Zgodnie z art. 81 ustawy z dnia 29 sierpnia 1997 r. - Ordynacja podatkowa (Dz. U. z 2018 r. poz. 800, z późn. zm.).
+
+Pouczenia
+W wypadku niewpłacenia w obowiązującym terminie kwoty z poz. 13 lub wpłacenia jej w niepełnej wysokości, niniejsza deklaracja stanowi podstawę do wystawienia tytułu
+wykonawczego zgodnie z przepisami ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2017 r. poz. 1201, z późn. zm.).
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie podatku na uszczuplenie grozi odpowiedzialność przewidziana w Kodeksie karnym skarbowym.
+
+VAT-12(4)

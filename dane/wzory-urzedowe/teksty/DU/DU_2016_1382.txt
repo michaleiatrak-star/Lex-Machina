@@ -1,0 +1,354 @@
+ŹRÓDŁO: Dz.U. 2016 poz. 1382 (ELI DU/2016/1382) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2016/1382/text.pdf
+SHA-256 PDF: 9684c384d96de29ac712b588998abe00527ba52ecb0fd9a3e5cd5cdb04b6d111
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2016/1382; wzory_urzedowe.py sprawdz --online)
+
+Marek Głuch
+
+DZIENNIK USTAW
+
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 1 września 2016 r.
+Poz. 1382
+
+ROZPORZĄDZENIE
+MINISTRA SPRAW ZAGRANICZNYCH 1)
+
+z dnia 26 sierpnia 2016 r.
+
+w sprawie wzoru wniosku o przyznanie lub przedłużenie ważności Karty Polaka oraz wzoru Karty Polaka
+Na podstawie art. 22 ustawy z dnia 7 września 2007 r. o Karcie Polaka (Dz. U. z 2014 r. poz. 1187, z 2015 r. poz. 1274
+oraz z 2016 r. poz. 753) zarządza się, co następuje:
+§ 1. Określa się wzór:
+
+wniosku o przyznanie lub przedłużenie ważności Karty Polaka, stanowiący załącznik nr 1 do rozporządzenia;
+
+Karty Polaka, stanowiący załącznik nr 2 do rozporządzenia.
+
+§ 2. Rozporządzenie wchodzi w życie z dniem 2 września 2016 r.2)
+
+Minister Spraw Zagranicznych: W. Waszczykowski
+
+Minister Spraw Zagranicznych kieruje działem administracji rządowej – sprawy zagraniczne, na podstawie § 1 ust. 2 pkt 1 rozporządzenia Prezesa Rady Ministrów z dnia 17 listopada 2015 r. w sprawie szczegółowego zakresu działania Ministra Spraw Zagranicznych (Dz. U. poz. 1899 oraz z 2016 r. poz. 131).
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Rady Ministrów z dnia 4 marca 2008 r. w sprawie określenia wzoru
+wniosku o przyznanie Karty Polaka oraz wzoru Karty Polaka (Dz. U. poz. 282), które na podstawie art. 8 ust. 1 ustawy z dnia 13 maja
+2016 r. o zmianie ustawy o Karcie Polaka oraz niektórych innych ustaw (Dz. U. poz. 753) traci moc z dniem wejścia w życie niniejszego rozporządzenia.
+
+Załączniki do rozporządzenia
+Ministra Spraw Zagranicznych Poz. 1382
+z dnia 26 sierpnia 2016 r. (poz.
+Załączniki do rozporządzenia Ministra Spraw Zagranicznych
+… ...)
+z dnia 26 sierpnia 2016 r. (poz. 1382)
+
+Dziennik Ustaw
+
+Załącznik nr Załącznik
+nr 1
+
+WZÓR WNIOSKU O PRZYZNANIE LUB PRZEDŁUŻENIE WAŻNOŚCI
+WZÓR WNIOSKU O PRZYZNANIE
+LUB PRZEDŁUŻENIE WAŻNOŚCI
+KARTY POLAKA
+KARTY POLAKA
+
+Adnotacje urzędowe
+
+Numer wniosku
+
+nazwa urzędu przyjmującego wniosek
+
+Sygn. akt
+
+WNIOSEK
+
+podpis i pieczęć osoby przyjmującej wniosek
+
+Cel składania wniosku:
+
+Data złożenia wniosku
+
+przedłużenie ważności
+Karty Polaka
+
+przyznanie Karty Polaka
+
+o przyznanie lub przedłużenie ważności Karty Polaka
+
+zmiana danych posiadacza
+Karty Polaka
+
+wydanie duplikatu Karty Polaka
+
+dzień
+
+miesiąc
+
+UWAGA: Pola w rubrykach należy wypełniać czytelnie pismem drukowanym, w języku polskim.
+
+A. Dane osoby ubiegającej się o przyznanie lub przedłużenie ważności Karty Polaka (wypełnić także w przypadku
+występowania z wnioskiem o wydanie duplikatu lub zmianę danych. W przypadku występowania z wnioskiem o
+przyznanie Karty Polaka dla małoletniego wpisać dane małoletniego)
+Nazwisko – zgodnie z dokumentem tożsamości
+
+Imię – zgodnie z dokumentem tożsamości
+
+Wnioskuję o zapisanie w języku polskim imienia i nazwiska na Karcie Polaka.
+
+Nazwisko – w języku polskim
+
+Imię – w języku polskim
+
+Data urodzenia
+
+dzień
+
+miesiąc
+
+Miejsce urodzenia
+
+Obywatelstwo
+
+Płeć
+
+kobieta
+
+mężczyzna
+
+Narodowość
+
+B. Adres zamieszkania
+
+Jednostka podziału administracyjnego – rodzaj
+
+Jednostka podziału administracyjnego – nazwa
+
+Kod pocztowy
+
+Miejscowość
+
+Ulica
+
+Numer domu i numer lokalu
+
+Poz. 1382
+
+Dziennik Ustaw
+
+Państwo
+
+C. Dokument tożsamości osoby ubiegającej się o przyznanie Karty Polaka (w przypadku wniosku o przyznanie Karty
+Polaka dla małoletniego wpisać dane dotyczące dokumentu dziecka)
+
+Nazwa dokumentu
+
+Seria i numer dokumentu
+
+Data wydania dokumentu
+dzień
+
+miesiąc
+
+Data ważności dokumentu
+
+dzień
+
+miesiąc
+
+Pierwsza osoba
+
+D. Dane przodków osoby ubiegającej się o przyznanie Karty Polaka (nie dotyczy wniosku o przedłużenie ważności Karty
+Polaka, wydanie duplikatu oraz o zmianę danych). W przypadku wniosku o przyznanie Karty Polaka dla małoletniego
+wpisać dane rodziców
+Nazwisko, imiona
+
+Obywatelstwo
+
+Nazwa dokumentu tożsamości (wypełnić tylko w przypadku
+występowania z wnioskiem o przyznanie Karty Polaka dla
+małoletniego)
+
+Pokrewieństwo
+
+babcia
+
+prababcia
+
+ojciec
+
+dziadek
+
+pradziadek
+
+Narodowość (w przypadku występowania z wnioskiem o przyznanie Karty
+Polaka dla małoletniego wpisać numer Karty Polaka rodzica)
+
+Seria i numer dokumentu tożsamości (wypełnić tylko w przypadku
+występowania z wnioskiem o przyznanie Karty Polaka dla małoletniego)
+
+matka
+
+Druga osoba
+
+Pokrewieństwo
+
+matka
+
+babcia
+
+prababcia
+
+ojciec
+
+dziadek
+
+pradziadek
+
+Nazwisko, imiona
+
+Obywatelstwo
+
+Narodowość (w przypadku występowania z wnioskiem o przyznanie Karty
+Polaka dla małoletniego wpisać numer Karty Polaka rodzica)
+
+Nazwa dokumentu tożsamości (wypełnić tylko w przypadku
+wniosku o przyznanie Karty Polaka dla małoletniego)
+
+Seria i numer dokumentu tożsamości (wypełnić tylko w przypadku wniosku
+o przyznanie Karty Polaka dla małoletniego)
+
+E. Zaświadczenie organizacji polskiej lub polonijnej (nie dotyczy wniosku o przyznanie Karty Polaka dla małoletniego,
+wniosku o przedłużenie ważności Karty Polaka, o wydanie duplikatu oraz o zmianę danych)
+Do wniosku załączono zaświadczenie
+
+F. Poświadczenie znajomości języka polskiego (nie dotyczy wniosku o przedłużenie ważności Karty Polaka, wydanie
+duplikatu oraz o zmianę danych)
+
+Do wniosku załączono poświadczenie znajomości języka polskiego wydane na podstawie przepisów ustawy o języku polskim, świadectwo
+ukończenia szkoły lub studiów w Rzeczypospolitej Polskiej lub świadectwa ukończenia szkoły za granicą z wykładowym językiem polskim
+
+G. Oświadczenia osoby składającej wniosek:
+
+Świadom(a) odpowiedzialności karnej za składanie fałszywych zeznań zgodnie z art. 233 § 1 ustawy z dnia
+6 czerwca 1997 r. – Kodeks karny (Dz. U. z 2016 r. poz. 1137), w związku z art. 2 ust. 1 pkt 4 i art. 2 ust. 4
+ustawy z dnia 7 września 2007 r. o Karcie Polaka (Dz. U. z 2014 r. poz. 1187, z późn. zm.), oświadczam, że:
+1. ja lub moi wstępni nie repatriowali się lub nie zostali repatriowani z terytorium Rzeczypospolitej Polskiej albo
+
+Dziennik Ustaw
+
+Poz. 1382
+
+Polskiej Rzeczypospolitej Ludowej, na podstawie umów repatriacyjnych zawartych w latach 1944–1957 przez
+Rzeczpospolitą Polską albo przez Polską Rzeczpospolitą Ludową z Białoruską Socjalistyczną Republiką
+Radziecką, Ukraińską Socjalistyczną Republiką Radziecką, Litewską Socjalistyczną Republiką Radziecką
+i Związkiem Socjalistycznych Republik Radzieckich, do jednego z państw będących stroną tych umów;
+2. nie posiadam /małoletni nie posiada ** obywatelstwa polskiego albo zezwolenia na pobyt stały na terytorium
+Rzeczypospolitej Polskiej.
+H. Podpis osoby składającej wniosek o przyznanie Karty Polaka lub podpis osoby małoletniej w wieku od 13 do 18 lat
+– w przypadku wniosku o przyznanie Karty Polaka dla małoletniego
+Prawdziwość danych zawartych we wniosku potwierdzam własnoręcznym podpisem
+Wyrażam zgodę na przyznanie mi Karty Polaka
+(dotyczy małoletnich powyżej 16. roku życia)
+
+Miejscowość i data
+
+Podpis (podpis dziecka w przypadku wniosku o przyznanie Karty
+Polaka dla małoletniego powyżej 13. roku życia)
+NIE WYKRACZAĆ POZA RAMKĘ
+
+miejsce na
+fotografię*
+
+I. Podpisy rodziców lub przedstawicieli ustawowych małoletniego (złożone w obecności konsula)
+
+Na podstawie art. 16 ust. 1 pkt 2 ustawy z dnia
+7 września 2007 r. o Karcie Polaka (Dz. U. z 2014 r.
+poz. 1187, z późn. zm.) wyrażam zgodę na przyznanie
+mojemu dziecku Karty Polaka.
+
+Na podstawie art. 16 ust. 1 pkt 1 ustawy z dnia
+7 września 2007 r. o Karcie Polaka (Dz. U. z 2014 r.
+poz. 1187, z późn. zm.) wnioskuję/wnioskujemy**
+przyznanie
+Karty
+Polaka
+małoletniemu
+wymienionemu w części „A” wniosku.
+Prawdziwość danych zawartych we wniosku
+potwierdzam własnoręcznym podpisem/potwierdzamy
+własnoręcznymi podpisami**
+
+Podpis rodziców posiadających Kartę Polaka
+lub przedstawiciela ustawowego
+
+Liczba załączników /
+liczba kartek
+
+Podpis rodzica nieposiadającego Karty Polaka
+
+Uwagi
+
+Adnotacje urzędowe
+
+* Wyraźna fotografia o wymiarach 35 x 45 mm wykonana w ciągu ostatnich 6 miesięcy
+na jednolitym jasnym tle z zachowaniem równomiernego oświetlenia twarzy, bez nakrycia
+głowy i okularów z ciemnymi szkłami.
+** Niewłaściwe skreślić.
+
+Dziennik Ustaw
+
+Poz. 1382
+
+Załącznik nr 2
+
+Załącznik nr 2
+
+WZÓR KARTY POLAKA
+
+Rewers:
+
+AWERS:
+Awers:
+
+WZÓR KARTY POLAKA
+
+O b j a ś n i e n i e: Karta Polaka jest spersonalizowaną przy użyciu wielkich liter kartą identyfikacyjną
+o wymiarach 54 x 85 mm, wykonaną z tworzywa sztucznego, mającą elementy zabezpieczające dokument przed
+Objaśnienie:
+Polaka jest spersonalizowaną
+użyciu
+wielkich
+liter kartą
+identyfikacyjną
+o wymiarach
+54 × 85 mm,
+podrobieniem Karta
+i sfałszowaniem,
+zawierającą na przy
+awersie
+dane
+osobowe,
+zdjęcie
+i podpis posiadacza,
+termin
+wykonaną
+tworzywa
+sztucznego,
+mającąa elementy
+zabezpieczające
+dokument
+przed podrobieniem
+sfałszowaniem,
+zaważności zoraz
+sześciocyfrowy
+numer,
+na rewersie
+oznaczenie organu
+wydającego
+dokument ioraz
+numer
+wierającą
+na awersie dane osobowe, zdjęcie i podpis posiadacza, termin ważności oraz sześciocyfrowy numer, a na rewersie
+ewidencyjny.
+oznaczenie organu wydającego dokument oraz numer ewidencyjny.

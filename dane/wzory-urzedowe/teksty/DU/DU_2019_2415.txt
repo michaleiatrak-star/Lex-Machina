@@ -1,0 +1,65 @@
+ŹRÓDŁO: Dz.U. 2019 poz. 2415 (ELI DU/2019/2415) - zmiana; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2019/2415/text.pdf
+SHA-256 PDF: d4653ff8e351cfb15f59ac9bb88091f7afb308a898471d9efed710e0b07625b6
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2019/2415; wzory_urzedowe.py sprawdz --online)
+
+Marek Głuch
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 17 grudnia 2019 r.
+Poz. 2415
+
+RO ZP O RZĄDZENIE
+M INISTRA RO LNICTWA I RO ZWO J U WSI 1)
+z dnia 12 grudnia 2019 r.
+zmieniające rozporządzenie w sprawie szczegółowych zasad i trybu przyznawania nagrody rocznej
+osobom kierującym niektórymi podmiotami prawnymi oraz wzoru wniosku o przyznanie nagrody rocznej
+Na podstawie art. 10 ust. 8 ustawy z dnia 3 marca 2000 r. o wynagradzaniu osób kierujących niektórymi podmiotami
+prawnymi (Dz. U. z 2019 r. poz. 2136) zarządza się, co następuje:
+§ 1. W rozporządzeniu Ministra Rolnictwa i Rozwoju Wsi z dnia 23 sierpnia 2001 r. w sprawie szczegółowych zasad
+i trybu przyznawania nagrody rocznej osobom kierującym niektórymi podmiotami prawnymi oraz wzoru wniosku o przyznanie nagrody rocznej (Dz. U. poz. 1060) wprowadza się następujące zmiany:
+
+w § 2 w pkt 1 wyrazy „9, 12 i 13 ustawy” zastępuje się wyrazami „9 i 12 ustawy”;
+
+w § 3 w ust. 1:
+
+pkt 1 i 2 otrzymują brzmienie:
+
+osiągnął dodatni wynik finansowy albo zmniejszył stratę netto,
+
+uzyskał zatwierdzenie sprawozdania finansowego za rok obrotowy – w przypadku podmiotów, o których
+mowa w art. 1 pkt 2, 8 i 9 ustawy,”,
+
+b) po pkt 2 dodaje się pkt 2a w brzmieniu:
+„2a) przekazał sprawozdanie finansowe za rok obrotowy w terminie określonym w przepisach o finansach publicznych – w przypadku podmiotów, o których mowa w art. 1 pkt 12 ustawy,”;
+
+w § 4 uchyla się pkt 3;
+
+w § 5:
+
+w ust. 1 w pkt 12 lit. b otrzymuje brzmienie:
+„b) dokument zatwierdzający sprawozdanie finansowe podmiotu za rok obrotowy – w przypadku podmiotów,
+o których mowa w art. 1 pkt 2, 8 i 9 ustawy,”,
+
+b) ust. 2 otrzymuje brzmienie:
+„2. Organ wnioskujący składa wniosek o przyznanie nagrody rocznej:
+
+w terminie trzech miesięcy od dnia zatwierdzenia sprawozdania finansowego podmiotu za dany rok obrotowy – w przypadku podmiotów, o których mowa w art. 1 pkt 2, 8 i 9 ustawy,
+
+do dnia 31 października roku następującego po roku, którego dotyczy wniosek – w przypadku podmiotów,
+o których mowa w art. 1 pkt 12 ustawy.”.
+
+Minister Rolnictwa i Rozwoju Wsi kieruje działami administracji rządowej – rolnictwo, rozwój wsi i rynki rolne, na podstawie § 1
+ust. 2 rozporządzenia Prezesa Rady Ministrów z dnia 18 listopada 2019 r. w sprawie szczegółowego zakresu działania Ministra
+Rolnictwa i Rozwoju Wsi (Dz. U. poz. 2258).
+
+Dziennik Ustaw
+
+Poz. 2415
+
+§ 2. Do przyznania nagrody rocznej za rok 2018 stosuje się przepisy rozporządzenia zmienianego w § 1 w brzmieniu
+nadanym niniejszym rozporządzeniem.
+§ 3. Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia.
+Minister Rolnictwa i Rozwoju Wsi: J. Ardanowski

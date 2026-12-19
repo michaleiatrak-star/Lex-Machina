@@ -1,5 +1,6 @@
 # CHANGELOG — prawo-polskie-v2
 
+- 6.176 (2026-12-19): JURYSDYKCJA: JUR:umowy-j22-kc-umowy-nazwane, JUR:wzory-urzedowe; flash: rachunkowość i sprawozdania finansowe (DR-06), KKS księgi (DR-03), umowy nazwane KC (DR-02); ROUTING-MAP: mod-KC-umowy-nazwane
 - 6.175 (2026-12-19): Routing spraw firm i podatków: DR-02 — CEIDG, działalność gospodarcza, zawieszenie/wznowienie działalności, kontrola przedsiębiorcy; DR-03 — czynny żal, fikcyjne/puste faktury, KKS; DR-06 — Krajowy System e-Faktur, PCC od pożyczki, nadpłata, beneficjent rzeczywisty, CRBR
 - 6.174 (2026-12-19): Routing typowych spraw rejestrowych i nieletnich (MS 2024: KW 4,6 mln, KRS 0,77 mln, nieletni 65 tys.): księdze/księgi wieczystej, wpis do KRS (Krajowy Rejestr Sądowy, S24), nieletni (demoralizacja, MOW, zakład poprawczy) — Krajowa Rada Sądownictwa bez zmian w DR-01
 - 6.173 (2026-12-19): Routing typowych spraw: DR-02 — komornik zajął wynagrodzenie/konto; DR-04 — orzeczenie o stopniu niepełnosprawności

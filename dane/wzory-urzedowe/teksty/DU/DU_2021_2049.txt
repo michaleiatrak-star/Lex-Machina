@@ -1,0 +1,75 @@
+ŹRÓDŁO: Dz.U. 2021 poz. 2049 (ELI DU/2021/2049) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2021/2049/text.pdf
+SHA-256 PDF: 8e9a0f2dbca2b0cd8673709e30e1b706f06bfb33e003e32e44b7cfd92a4aa119
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2021/2049; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 15 listopada 2021 r.
+Poz. 2049
+
+RO ZPO RZĄDZENIE
+M INISTRA SPRAWIEDLIW O ŚCI
+z dnia 8 listopada 2021 r.
+w sprawie wzoru i sposobu prowadzenia ewidencji partii politycznych oraz szczegółowych zasad wydawania
+odpisów i wyciągów z ewidencji i statutów tych partii
+Na podstawie art. 23 ustawy z dnia 27 czerwca 1997 r. o partiach politycznych (Dz. U. z 2018 r. poz. 580 oraz
+z 2021 r. poz. 1407) zarządza się, co następuje:
+§ 1. Dla każdej partii politycznej prowadzi się oddzielnie akta ewidencyjne, które obejmują akta postępowania
+w sprawie wpisu partii politycznej do ewidencji partii politycznych, zwanej dalej „ewidencją”, dokumenty stanowiące
+podstawę dokonania wpisu oraz inne dokumenty składane przez partię wpisaną do ewidencji.
+§ 2. Dokumenty dotyczące zgłoszenia partii politycznej do ewidencji oraz ewentualnych zmian w ewidencji wpisuje
+się do wykazu ewidencji. Kolejny numer wpisu w wykazie odpowiada sygnaturze akt ewidencyjnych.
+§ 3. 1. Ewidencję prowadzi się w księdze ewidencji partii politycznych, która składa się z następujących rubryk:
+
+rubryka pierwsza – liczba porządkowa wpisu;
+
+rubryka druga – data zgłoszenia partii politycznej do ewidencji;
+
+rubryka trzecia – nazwa, skrót nazwy oraz adres siedziby partii politycznej;
+
+rubryka czwarta – wzorzec symbolu graficznego partii politycznej;
+
+rubryka piąta – imiona, nazwiska i adresy zamieszkania osób wchodzących w skład organów uprawnionych zgodnie
+ze statutem do reprezentowania partii politycznej na zewnątrz oraz do zaciągania zobowiązań majątkowych;
+
+rubryka szósta – imiona, nazwiska i adresy zamieszkania osób zgłaszających partię polityczną do ewidencji;
+
+rubryka siódma – data wydania orzeczenia w przedmiocie wpisu partii politycznej do ewidencji;
+
+rubryka ósma – data, sygnatura i sentencja orzeczenia Trybunału Konstytucyjnego dotyczącego partii politycznej;
+
+rubryka dziewiąta – wzmianka o podjęciu przez partię polityczną uchwały o samorozwiązaniu oraz imię i nazwisko
+wyznaczonego likwidatora;
+
+10) rubryka dziesiąta – data wykreślenia partii politycznej z ewidencji;
+11) rubryka jedenasta – uwagi.
+2. Księga ewidencji powinna być oprawiona, a karty w niej – ponumerowane. Liczbę kart poświadcza się na ostatniej
+stronie. Wykreślenie partii politycznej z ewidencji zaznacza się znakiem „L”.
+§ 4. 1. Podstawę postanowienia zarządzającego wpis do ewidencji stanowią, z zastrzeżeniem ust. 4, wyłącznie dokumenty złożone do akt ewidencyjnych. W postanowieniu zarządzającym wpis do ewidencji określa się dosłowną treść wpisu
+oraz rubrykę księgi ewidencji, w której wpis ma być dokonany.
+2. W treści wpisu można powołać się na dokument złożony do akt ewidencyjnych. Dokument ten uważa się wówczas
+za objęty treścią wpisu.
+
+Dziennik Ustaw
+
+Poz. 2049
+
+3. Przepisy dotyczące wpisu stosuje się odpowiednio do zmiany lub wykreślenia wpisu.
+4. Wpisów określonych w § 3 ust. 1, w rubrykach: siódmej, ósmej, dziesiątej i jedenastej – dokonuje się z urzędu.
+§ 5. Dla księgi ewidencji oraz wykazu, o którym mowa w § 2, prowadzi się jeden skorowidz alfabetyczny, w którym
+zamieszcza się nazwę partii politycznej, jej numer ewidencyjny według pierwszej rubryki księgi ewidencji i sygnaturę akt
+ewidencyjnych.
+§ 6. 1. Sąd wydaje uwierzytelniony odpis lub wyciąg z ewidencji bądź statutu partii politycznej niezwłocznie, nie dłużej jednak niż w terminie 3 dni roboczych od dnia złożenia pisemnego wniosku wskazującego partię polityczną oraz dokument, którego ma być wydany odpis lub z którego ma być wydany wyciąg.
+2. Odpis lub wyciąg, o których mowa w ust. 1, wydaje się po uiszczeniu należnej opłaty przez wnioskodawcę, chyba
+że został on zwolniony z ponoszenia takiej opłaty.
+3. O wydaniu odpisu lub wyciągu z ewidencji bądź statutu partii politycznej czyni się odpowiednią wzmiankę
+w aktach ewidencyjnych partii, której te dokumenty dotyczą.
+§ 7. Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia, z mocą od dnia 5 września 2021 r.1)
+Minister Sprawiedliwości: Z. Ziobro
+
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Sprawiedliwości z dnia 22 lutego 2006 r. w sprawie wzoru
+i sposobu prowadzenia ewidencji partii politycznych oraz szczegółowych zasad wydawania odpisów i wyciągów z ewidencji
+i statutów tych partii (Dz. U. poz. 235), które utraciło moc z dniem 5 września 2021 r. na podstawie art. 2 ustawy z dnia 24 czerwca
+2021 r. o zmianie ustawy o partiach politycznych (Dz. U. poz. 1407).

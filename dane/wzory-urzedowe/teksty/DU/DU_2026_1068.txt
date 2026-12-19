@@ -1,0 +1,1638 @@
+ŹRÓDŁO: Dz.U. 2026 poz. 1068 (ELI DU/2026/1068) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2026/1068/text.pdf
+SHA-256 PDF: 743b1918a1c379f04b26acd602039135d3e2bebd827429cee930c6e8c314e92d
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2026/1068; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 7 sierpnia 2026 r.
+Poz. 1068
+ROZPORZĄDZENIE
+MINISTRA FINANSÓW I GOSPODARKI 1)
+z dnia 28 lipca 2026 r.
+w sprawie wzorów wniosków o udostępnienie materiałów państwowego zasobu geodezyjnego i kartograficznego,
+licencji i Dokumentu Obliczenia Opłaty, a także sposobu wydawania licencji
+Na podstawie art. 40g ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne (Dz. U. z 2024 r. poz. 1151
+i 1824 oraz z 2025 r. poz. 1019, 1542 i 1792) zarządza się, co następuje:
+§ 1. Rozporządzenie określa:
+
+wzór wniosku o udostępnienie materiałów centralnego zasobu geodezyjnego i kartograficznego, stanowiący załącznik nr 1
+do rozporządzenia;
+
+wzór wniosku o udostępnienie materiałów wojewódzkiego zasobu geodezyjnego i kartograficznego, stanowiący załącznik nr 2 do rozporządzenia;
+
+wzór wniosku o udostępnienie materiałów powiatowego zasobu geodezyjnego i kartograficznego, stanowiący załącznik nr 3 do rozporządzenia;
+
+wzór wniosku o wydanie wypisu lub wyrysu z operatu ewidencyjnego, stanowiący załącznik nr 4 do rozporządzenia;
+
+sposób wydawania licencji oraz wzór licencji określającej zakres uprawnień licencjobiorcy do wykorzystywania udostępnionych materiałów państwowego zasobu geodezyjnego i kartograficznego, stanowiący załącznik nr 5 do rozporządzenia;
+
+wzór Dokumentu Obliczenia Opłaty, stanowiący załącznik nr 6 do rozporządzenia.
+
+§ 2. 1. Licencja jest wydawana w odniesieniu do pojedynczego udostępnianego zbioru danych lub innego materiału
+państwowego zasobu geodezyjnego i kartograficznego, zwanych dalej „materiałami zasobu”, lub wielu materiałów zasobu
+objętych jednym wnioskiem o udostępnienie materiałów zasobu, jeżeli zakres uprawnień do korzystania z każdego z tych
+materiałów jest jednakowy.
+2. Licencja otrzymuje numer składający się z 3 członów oddzielonych znakiem podkreślenia, z których:
+
+pierwszy człon jest ciągiem znaków określających oznaczenie kancelaryjne wniosku o udostępnienie materiału zasobu;
+
+drugi człon jest identyfikatorem TERYT jednostki podziału terytorialnego kraju, która należy do właściwości miejscowej
+organu udzielającego licencji; w przypadku licencji wydawanych przez Głównego Geodetę Kraju treścią drugiego
+członu numeru licencji są litery PL zamiast identyfikatora TERYT;
+
+trzeci człon określa oznaczenie zakresu uprawnień do wykorzystywania udostępnionych materiałów zasobu, odpowiednio:
+a) N – dla licencji udzielanej w przypadku udostępnienia materiałów zasobu w postaci elektronicznej w celach
+i podmiotom, o których mowa w art. 40a ust. 2 pkt 2 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne, zwanej dalej „ustawą”,
+b) P – dla licencji udzielanej w przypadku udostępnienia materiałów zasobu na podstawie przepisów wymienionych
+w art. 40a ust. 2 pkt 4 ustawy,
+
+Minister Finansów i Gospodarki kieruje działem administracji rządowej – budownictwo, planowanie i zagospodarowanie przestrzenne oraz mieszkalnictwo, na podstawie § 1 ust. 2 pkt 1 rozporządzenia Prezesa Rady Ministrów z dnia 25 lipca 2025 r. w sprawie
+szczegółowego zakresu działania Ministra Finansów i Gospodarki (Dz. U. poz. 997).
+
+Dziennik Ustaw
+
+Poz. 1068
+
+G0 – dla licencji udzielanej w przypadku pierwszego udostępnienia zbiorów danych dotyczących sieci uzbrojenia
+terenu, o którym mowa w art. 40a ust. 2 pkt 5 ustawy,
+
+G1 – dla licencji udzielanej w przypadku każdego kolejnego udostępnienia zbiorów danych dotyczących sieci
+uzbrojenia terenu, o którym mowa w art. 40a ust. 2 pkt 5 ustawy,
+
+CL1 – dla licencji udzielanej w przypadku udostępnienia materiałów zasobu podmiotowi dla jego potrzeb własnych
+niezwiązanych z działalnością gospodarczą, bez prawa publikacji w sieci Internet,
+
+CL2 – dla licencji udzielanej w przypadku udostępnienia materiałów zasobu podmiotowi dla dowolnych potrzeb.
+
+§ 3. Rozporządzenie wchodzi w życie z dniem 14 sierpnia 2026 r.2)
+Minister Finansów i Gospodarki: wz. M. Jaros
+
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Rozwoju z dnia 28 lipca 2020 r. w sprawie wzorów wniosków
+o udostępnienie materiałów państwowego zasobu geodezyjnego i kartograficznego, licencji i Dokumentu Obliczenia Opłaty, a także
+sposobu wydawania licencji (Dz. U. poz. 1322 oraz z 2023 r. poz. 1135), które zgodnie z art. 3 ustawy z dnia 26 września 2025 r.
+o zmianie ustawy – Prawo geodezyjne i kartograficzne (Dz. U. poz. 1542) traci moc z dniem wejścia w życie niniejszego rozporządzenia.
+
+Dziennik Ustaw
+
+Poz. 1068
+Załączniki do rozporządzenia Ministra Finansów i Gospodarki
+z dnia 28 lipca 2026 r. (Dz. U. poz. 1068)
+
+WZÓR
+WZÓR
+
+Załączniki do rozporządzenia Ministra Finansów i Gospodarki
+Załącznik nr 1
+z dnia .... 2026 r. (poz. ...)
+Załącznik nr 1
+
+Wniosek o udostępnienie materiałów centralnego zasobu geodezyjnego i kartograficznego
+1. Wnioskodawca
+
+2. Data
+
+Formularz
+
+Imię i nazwisko / Nazwa: ..................................................................
+
+3. Adresat wniosku – nazwa i adres organu lub jednostki organizacyjnej,
+która w imieniu organu prowadzi państwowy zasób geodezyjny
+i kartograficzny
+
+Adres: …........................................................................................
+4. Dane kontaktowe wnioskodawcy (nr telefonu / adres
+poczty elektronicznej / adres do doręczeń elektronicznych1)*
+
+5. Oznaczenie wniosku nadane przez wnioskodawcę*
+
+6. Oznaczenie kancelaryjne wniosku nadane przez adresata wniosku
+Pole wypełnia adresat wniosku
+
+7. Określenie materiałów będących przedmiotem wniosku
+
+q Standardowe opracowania kartograficzne3
+
+q Fotogrametryczne zdjęcia lotnicze5
+
+q Niestandardowe opracowania topograficzne4
+
+q Zbiór danych bazy K-GESUT6
+
+q Kartograficzne opracowania tematyczne4
+
+q Inne materiały7 ……………………………………………………..
+
+q Kartograficzne opracowania specjalne4
+8. Cel pobrania materiałów8
+8a. Udostępnienie odpłatne
+
+Współczynnik CL
+
+q dla potrzeb własnych niezwiązanych z działalnością gospodarczą, bez prawa publikacji w sieci Internet
+
+q dla dowolnych potrzeb
+
+8b. Udostępnienie nieodpłatne w postaci elektronicznej
+q na cele edukacyjne jednostkom organizacyjnym wchodzącym w skład systemu oświaty9, uczelniom10, podmiotom pożytku publicznego11
+q w celu prowadzenia badań naukowych / prac rozwojowych12
+q w celu realizacji ustawowych zadań w zakresie ochrony bezpieczeństwa wewnętrznego państwa i jego porządku konstytucyjnego – służbom
+specjalnym13
+
+q w celu realizacji zadań w zakresie obronności państwa – Ministrowi Obrony Narodowej
+9. Osoba wyznaczona do kontaktu ze strony wnioskodawcy*
+Imię i nazwisko: …………………………………........……..
+
+E-mail: ……………………...........………….……….
+
+10. Sposób udostępnienia materiałów**:
+q odbiór osobisty
+q usługa sieciowa udostępniania14
+q wysyłka pod wskazany adres:
+q udostępnienie inną usługą sieciową15 GUGiK16
+q jak w nagłówku
+q inny: ………...…………
+
+q wysyłka na wskazany adres e-mail17
+q inny sposób odbioru:
+
+Telefon: ………...........….
+
+q udostępnienie materiałów na nośniku danych
+
+elektronicznych dostarczonym przez wnioskodawcę19
+
+…....................................
+
+11. Dodatkowe wyjaśnienia i uwagi wnioskodawcy*
+
+12. Imię i nazwisko oraz podpis wnioskodawcy
+
+Dziennik Ustaw
+
+Poz. 1068
+
+Przypisy:
+1. Adres do doręczeń elektronicznych w rozumieniu art. 2 pkt 1 ustawy z dnia 18 listopada 2020 r. o doręczeniach elektronicznych (Dz. U. z 2026 r. poz. 3, z późn. zm.).
+2. Informacje o aktualnie dostępnych materiałach centralnego zasobu geodezyjnego i kartograficznego udostępnia organ prowadzący ten zasób.
+3. Szczegóły wniosku o udostępnienie standardowych opracowań kartograficznych są zawarte w formularzu C1.
+4. Szczegóły wniosku o udostępnienie kartograficznych opracowań tematycznych, specjalnych i niestandardowych opracowań topograficznych są zawarte w formularzu C2.
+5. Szczegóły wniosku o udostępnienie fotogrametrycznych zdjęć lotniczych są zawarte w formularzu C3.
+6. Szczegóły wniosku o udostępnienie zbioru danych bazy K-GESUT są zawarte w formularzu C4.
+7. Szczegóły wniosku o udostępnienie innych materiałów są zawarte w formularzu C5.
+8. Dopuszczalne jest wskazanie tylko jednego celu.
+9. Dotyczy jednostek organizacyjnych wchodzących w skład systemu oświaty, o którym mowa w ustawie z dnia 14 grudnia 2016 r. – Prawo oświatowe (Dz. U. z 2026 r. poz. 820, z późn. zm.).
+10. Dotyczy uczelni w rozumieniu ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce (Dz. U. z 2024 r. poz. 1571, z późn. zm.).
+11. Dotyczy podmiotów, o których mowa w art. 3 ust. 2 i 3 ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie (Dz. U. z 2025 r. poz. 1338).
+12. Dotyczy:
+1) podmiotów, o których mowa w art. 7 ust. 1 pkt 1, 2 i 4–7 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce, oraz innych podmiotów posiadających siedzibę na
+terytorium Rzeczypospolitej Polskiej, będących organizacjami prowadzącymi badania i upowszechniającymi wiedzę w rozumieniu art. 2 pkt 83 rozporządzenia Komisji (UE) nr 651/2014
+z dnia 17 czerwca 2014 r. uznającego niektóre rodzaje pomocy za zgodne z rynkiem wewnętrznym w zastosowaniu art. 107 i 108 Traktatu (Dz. Urz. UE L 187 z 26.06.2014, str. 1, z późn.
+zm.);
+2) podmiotów, o których mowa w art. 3 ust. 2 i 3 ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie.
+13. Dotyczy służb specjalnych w rozumieniu art. 11 ustawy z dnia 24 maja 2002 r. o Agencji Bezpieczeństwa Wewnętrznego oraz Agencji Wywiadu (Dz. U. z 2026 r. poz. 937, z późn. zm.).
+14. Dotyczy wniosków składanych przez usługę sieciową udostępniania.
+15. Np. FTP, FTPS, SFTP, chmura i inne.
+16. Głównego Urzędu Geodezji i Kartografii.
+17. Dotyczy danych o rozmiarze do 25 MB.
+18. Np. w e-usługa portalu wnioskodawcy.
+19. Dotyczy tylko przypadków, gdy wybrano odbiór osobisty lub wysyłkę pod wskazany adres.
+20. Podpis własnoręczny; w przypadku składania wniosku w postaci elektronicznej: kwalifikowany podpis elektroniczny, podpis osobisty albo podpis zaufany; w przypadku składania wniosku
+za pomocą systemu teleinformatycznego, o którym mowa w przepisach wydanych na podstawie art. 40 ust. 8 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne (Dz. U.
+z 2024 r. poz. 1151, z późn. zm.), identyfikator umożliwiający weryfikację wnioskodawcy w tym systemie.
+* Informacja nieobowiązkowa.
+** Przy odbiorze osobistym lub wysyłce pod wskazany adres, gdy łączna wielkość udostępnianych danych elektronicznych nie przekracza 4 GB, koszt nośnika jest już uwzględniony w opłacie.
+W przypadku danych od 4 GB do 20 GB pobiera się opłatę ryczałtową w wysokości 5 zł za użycie nośników danych elektronicznych, chyba że wnioskodawca dostarczy taki nośnik danych.
+Dane powyżej 20 GB mogą być udostępniane po dostarczeniu przez wnioskodawcę odpowiedniego nośnika danych elektronicznych.
+Wyjaśnienia:
+1. W formularzu można nie uwzględniać oznaczeń kolorystycznych.
+2. Pola formularza można rozszerzać w zależności od potrzeb. Do formularza papierowego można dołączyć załączniki zawierające informacje, których nie można było zamieścić w formularzu.
+
+Dziennik Ustaw
+
+Poz. 1068
+Formularz
+
+1. Szczegóły wniosku o udostępnienie standardowych opracowań kartograficznych
+Mapa topograficzna w skali:
+q 1:25 000, PL-UTM
+q 1:50 000, PL-UTM
+q 1:100 000, PL-UTM
+
+Mapa ogólnogeograficzna w skali: Postać mapy:
+q 1:250 000, PL-UTM
+q wektorowa
+q 1:500 000, PL-LCC
+q rastrowa, w formacie:
+q 1:100 000, PL-LCC
+q GeoTIFF
+q innym: ……..
+
+q drukowana:
+q ploterowy wydruk kolorowy
+q ploterowy wydruk czarno-biały
+q druk poligraficzny
+3. Dane szczegółowe dotyczące obszaru objętego wnioskiem
+
+2. Dane identyfikujące obszar objęty wnioskiem
+q jednostki podziału terytorialnego
+kraju lub podziału dla celów EGiB1
+q godło arkusza mapy
+q współrzędne wielokąta (poligonu)
+w układzie współrzędnych:
+
+q obszar określony w załączniku:
+q graficznym
+q wektorowym, w układzie
+współrzędnych:
+
+q PL-2000
+
+q PL-2000
+
+q PL-1992
+
+q PL-1992
+
+innym ………………………
+
+innym …………………
+
+4. Dodatkowe wyjaśnienia i uwagi wnioskodawcy:
+
+5. Imię i nazwisko oraz podpis wnioskodawcy3
+
+Przypisy:
+1. Ewidencji gruntów i budynków.
+2. Inny układ współrzędnych dopuszczony przez organ prowadzący centralny zasób geodezyjny i kartograficzny.
+3. Podpis własnoręczny; w przypadku składania wniosku w postaci elektronicznej: kwalifikowany podpis elektroniczny, podpis osobisty albo podpis zaufany; w przypadku składania
+wniosku za pomocą systemu teleinformatycznego, o którym mowa w przepisach wydanych na podstawie art. 40 ust. 8 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne
+i kartograficzne, identyfikator umożliwiający weryfikację wnioskodawcy w tym systemie.
+Wyjaśnienia:
+1. W formularzu można nie uwzględniać oznaczeń kolorystycznych.
+2. Pola formularza można rozszerzać w zależności od potrzeb. Do formularza papierowego można dołączyć załączniki zawierające informacje, których nie można było zamieścić
+w formularzu.
+
+Dziennik Ustaw
+
+Poz. 1068
+Formularz
+
+1. Szczegóły wniosku o udostępnienie kartograficznych opracowań tematycznych, specjalnych i niestandardowych opracowań
+topograficznych
+Kartograficzne opracowania
+Niestandardowe opracowania
+Postać mapy:
+tematyczne:
+topograficzne:
+q w skali 1:10 000, PL-1942
+q mapa sozologiczna, PL-1942
+q wektorowa
+q w skali 1:10 000, PL-1992
+q mapa sozologiczna, PL-1992
+q rastrowa, w formacie:
+q w skali 1:10 000, 1965
+q mapa hydrograficzna, PL-1942
+q GeoTIFF
+q w skali 1:25 000, 1965
+q mapa hydrograficzna, 1965
+q innym: ……..
+q w skali 1:50 000, 1965
+q mapa hydrograficzna, PL-1992
+q w skali 1:50 000, PL-1942
+q mapa glebowo-rolnicza
+q drukowana:
+q w skali 1:50 000, PL-1992
+q inne: ……………………
+q ploterowy wydruk kolorowy
+q w skali 1:50 000, PL-UTM
+q ploterowy wydruk czarno-biały
+q w skali 1:100 000, GUGiK80
+q druk poligraficzny
+q inne: ………………………
+Kartograficzne opracowania specjalne:
+q mapy tyflologiczne
+
+Postać mapy:
+q elektroniczna (udostępnienie nieodpłatne)
+q drukowana
+
+2. Dane identyfikujące obszar objęty wnioskiem
+
+3. Dane szczegółowe dotyczące obszaru objętego wnioskiem
+
+q jednostki podziału terytorialnego kraju
+q obszar określony w załączniku:
+lub podziału dla celów EGiB
+q godło arkusza mapy
+q graficznym
+q współrzędne wielokąta (poligonu)
+q wektorowym, w układzie
+w układzie współrzędnych:
+współrzędnych:
+q PL-2000
+
+q PL-2000
+
+q PL-1992
+q innym2 ………………………
+
+q PL-1992
+q innym2 ………………
+
+4. Dodatkowe wyjaśnienia i uwagi wnioskodawcy:
+
+5. Imię i nazwisko oraz podpis wnioskodawcy
+
+Przypisy:
+1. Ewidencji gruntów i budynków.
+2. Inny układ współrzędnych dopuszczony przez organ prowadzący centralny zasób geodezyjny i kartograficzny.
+3. Podpis własnoręczny; w przypadku składania wniosku w postaci elektronicznej: kwalifikowany podpis elektroniczny, podpis osobisty albo podpis zaufany; w przypadku składania
+wniosku za pomocą systemu teleinformatycznego, o którym mowa w przepisach wydanych na podstawie art. 40 ust. 8 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne
+i kartograficzne, identyfikator umożliwiający weryfikację wnioskodawcy w tym systemie.
+Wyjaśnienia:
+1. W formularzu można nie uwzględniać oznaczeń kolorystycznych.
+2. Pola formularza można rozszerzać w zależności od potrzeb. Do formularza papierowego można dołączyć załączniki zawierające informacje, których nie można było zamieścić
+w formularzu.
+
+Dziennik Ustaw
+
+Poz. 1068
+
+1. Szczegóły wniosku o udostępnienie fotogrametrycznych zdjęć lotniczych (postać elektroniczna w formacie TIFF)
+Kompozycja barwna: Wykonane w roku/latach:
+……………………………….
+q RGB/BW
+q CIR
+
+Wybór zdjęć w pokryciu:
+q pojedynczym
+q stereoskopowym
+
+2. Dane identyfikujące obszar objęty wnioskiem
+q jednostki podziału terytorialnego
+kraju lub podziału dla celów EGiB
+q obszar określony w załączniku:
+q graficznym
+q godło arkusza mapy
+q współrzędne wielokąta (poligonu)
+q wektorowym, w układzie
+współrzędnych:
+w układzie współrzędnych:
+q PL-2000
+q PL-2000
+q PL-1992
+q PL-1992
+q innym2 …………………………….
+q innym2 …………………
+
+Formularz
+
+q aerotriangulacja
+
+3. Dane szczegółowe dotyczące obszaru objętego wnioskiem
+
+4. Dodatkowe wyjaśnienia i uwagi wnioskodawcy:
+
+5. Imię i nazwisko oraz podpis wnioskodawcy3
+
+Przypisy:
+1. Ewidencji gruntów i budynków.
+2. Inny układ współrzędnych dopuszczony przez organ prowadzący centralny zasób geodezyjny i kartograficzny.
+3. Podpis własnoręczny; w przypadku składania wniosku w postaci elektronicznej: kwalifikowany podpis elektroniczny, podpis osobisty albo podpis zaufany; w przypadku składania
+wniosku za pomocą systemu teleinformatycznego, o którym mowa w przepisach wydanych na podstawie art. 40 ust. 8 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne
+i kartograficzne, identyfikator umożliwiający weryfikację wnioskodawcy w tym systemie.
+Wyjaśnienia:
+1. W formularzu można nie uwzględniać oznaczeń kolorystycznych.
+2. Pola formularza można rozszerzać w zależności od potrzeb. Do formularza papierowego można dołączyć załączniki zawierające informacje, których nie można było zamieścić
+w formularzu.
+
+Dziennik Ustaw
+
+Poz. 1068
+
+1. Szczegóły wniosku o udostępnienie zbioru danych bazy K-GESUT (w postaci elektronicznej)
+
+Formularz
+
+1a. Dane identyfikujące obszar objęty wnioskiem
+1b. Dane szczegółowe dotyczące obszaru objętego wnioskiem
+q jednostki podziału terytorialnego
+q obszar określony w załączniku:
+kraju lub podziału dla celów EGiB1
+q graficznym
+q godło arkusza mapy
+q współrzędne wielokąta (poligonu)
+q wektorowym, w układzie
+współrzędnych:
+w układzie współrzędnych:
+q PL-2000
+q PL-2000
+q PL-1992
+q PL-1992
+q innym2 …………………………….
+q innym2 ………………
+
+2. Dodatkowe wyjaśnienia i uwagi wnioskodawcy:
+
+3. Imię i nazwisko oraz podpis wnioskodawcy3
+
+Przypisy:
+1. Ewidencji gruntów i budynków.
+2. Inny układ współrzędnych dopuszczony przez organ prowadzący centralny zasób geodezyjny i kartograficzny.
+3. Podpis własnoręczny; w przypadku składania wniosku w postaci elektronicznej: kwalifikowany podpis elektroniczny, podpis osobisty albo podpis zaufany; w przypadku składania
+wniosku za pomocą systemu teleinformatycznego, o którym mowa w przepisach wydanych na podstawie art. 40 ust. 8 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne
+i kartograficzne, identyfikator umożliwiający weryfikację wnioskodawcy w tym systemie.
+Wyjaśnienia:
+1. W formularzu można nie uwzględniać oznaczeń kolorystycznych.
+2. Pola formularza można rozszerzać w zależności od potrzeb. Do formularza papierowego można dołączyć załączniki zawierające informacje, których nie można było zamieścić
+w formularzu.
+
+Dziennik Ustaw
+
+Poz. 1068
+Formularz
+
+1. Szczegóły wniosku o udostępnienie innych materiałów
+
+q Dokument wchodzący w skład operatu technicznego
+q Inne niewymienione ……………………………………………..
+
+2. Dane identyfikujące obszar objęty wnioskiem
+q jednostki podziału terytorialnego
+q obszar określony w załączniku:
+kraju lub podziału dla celów EGiB1
+q godło arkusza mapy
+q graficznym
+q wektorowym, w układzie
+q współrzędne wielokąta (poligonu)
+współrzędnych:
+w układzie współrzędnych:
+q PL-2000
+q PL-2000
+q PL-1992
+q PL-1992
+q innym2 …………………………….
+q innym2 …………….……
+
+Postać:
+q elektroniczna
+q drukowana
+Liczba egzemplarzy: ……
+3. Dane szczegółowe dotyczące obszaru objętego wnioskiem
+
+4. Dodatkowe wyjaśnienia i uwagi wnioskodawcy:
+
+5. Imię i nazwisko oraz podpis wnioskodawcy
+
+Przypisy:
+1. Ewidencji gruntów i budynków.
+2. Inny układ współrzędnych dopuszczony przez organ prowadzący centralny zasób geodezyjny i kartograficzny.
+3. Podpis własnoręczny; w przypadku składania wniosku w postaci elektronicznej: kwalifikowany podpis elektroniczny, podpis osobisty albo podpis zaufany; w przypadku składania
+wniosku za pomocą systemu teleinformatycznego, o którym mowa w przepisach wydanych na podstawie art. 40 ust. 8 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne
+i kartograficzne, identyfikator umożliwiający weryfikację wnioskodawcy w tym systemie.
+Wyjaśnienia:
+1. W formularzu można nie uwzględniać oznaczeń kolorystycznych.
+2. Pola formularza można rozszerzać w zależności od potrzeb. Do formularza papierowego można dołączyć załączniki zawierające informacje, których nie można było zamieścić
+w formularzu.
+
+Dziennik Ustaw
+
+– 10 –
+
+Poz. 1068
+Załącznik nr 2
+Załącznik nr 2
+
+WZÓR
+WZÓR
+Wniosek o udostępnienie materiałów wojewódzkiego zasobu geodezyjnego i kartograficznego
+1. Wnioskodawca
+
+2. Data
+
+Imię i nazwisko / Nazwa: ...............................................................
+Adres: …........................................................................................
+
+Formularz
+
+3. Adresat wniosku – nazwa i adres organu lub jednostki
+organizacyjnej, która w imieniu organu prowadzi państwowy
+zasób geodezyjny i kartograficzny
+
+4. Dane kontaktowe wnioskodawcy (nr telefonu / adres poczty
+elektronicznej / adres do doręczeń elektronicznych1)*
+
+5. Oznaczenie wniosku nadane przez wnioskodawcę*
+
+6. Oznaczenie kancelaryjne wniosku nadane przez adresata wniosku
+Pole wypełnia adresat wniosku
+
+7. Określenie materiałów i obszaru będących przedmiotem wniosku2
+Niestandardowe opracowania
+Standardowe opracowania kartograficzne:
+topograficzne:
+q mapa topograficzna w skali 1:10 000, PL-UTM
+q w skali 1:10 000, PL-1942
+q w skali 1:10 000, PL-1992
+q w skali 1:10 000, 1965
+Kartograficzne opracowania tematyczne:
+q mapa sozologiczna, PL-1942
+q w skali 1:25 000, PL-1942
+q mapa sozologiczna, PL-1992
+q w skali 1:25 000, 1965
+q mapa hydrograficzna, PL-1942
+q w skali 1:50 000, 1965
+q mapa hydrograficzna, 1965
+q w skali 1:50 000, PL-1942
+q mapa hydrograficzna, PL-1992
+q w skali 1:50 000, PL-1992
+q mapa glebowo-rolnicza:
+q w skali 1:50 000, PL-UTM
+q w skali 1:5000
+q w skali 1:100 000, PL-1942
+q w skali 1:25 000
+q w skali 1:100 000, GUGiK80
+q inne: …………………………………
+q inne: ………………………………..
+Inne materiały:
+q Dokument wchodzący w skład operatu technicznego
+q Inne niewymienione …………………………………………………………………………………
+
+Dane identyfikujące obszar wniosku:
+q jednostki podziału terytorialnego kraju
+lub podziału dla celów EGiB3
+q godło arkusza mapy
+q współrzędne wielokąta (poligonu)
+w układzie współrzędnych:
+q PL-1992
+q innym4 …………………………….
+q obszar określony w załączniku:
+q graficznym
+q wektorowym
+w układzie współrzędnych:
+q PL-1992
+q innym4 ……………………….
+
+Dane szczegółowe dotyczące innych materiałów, obszaru objętego wnioskiem oraz liczby zamawianych egzemplarzy:
+
+8. Cel pobrania materiałów
+8a. Udostępnienie odpłatne
+
+Współczynnik CL
+
+q dla potrzeb własnych niezwiązanych z działalnością gospodarczą, bez prawa publikacji w sieci Internet
+q dla dowolnych potrzeb
+8b. Udostępnienie nieodpłatne w postaci elektronicznej
+
+q na cele edukacyjne jednostkom organizacyjnym wchodzącym w skład systemu oświaty6, uczelniom7, podmiotom pożytku publicznego8
+q w celu prowadzenia badań naukowych / prac rozwojowych9
+q w celu realizacji ustawowych zadań w zakresie ochrony bezpieczeństwa wewnętrznego państwa i jego porządku konstytucyjnego –
+służbom specjalnym
+
+q w celu realizacji zadań w zakresie obronności państwa – Ministrowi Obrony Narodowej
+9. Osoba wyznaczona do kontaktu ze strony wnioskodawcy*
+Imię i nazwisko: …………………..........………………….
+10. Forma i sposób** udostępnienia materiałów
+q wektorowa
+q rastrowa, w formacie:
+q GeoTIFF
+q innym: ……..
+q drukowana:
+q ploterowy wydruk kolorowy
+q ploterowy wydruk czarno-biały
+q druk poligraficzny
+
+E-mail: …………………....…………......…………….
+
+odbiór osobisty
+wysyłka pod wskazany adres:
+q jak w nagłówku
+q inny: …………….………………….
+
+q usługa sieciowa udostępniania
+q udostępnienie inną usługą sieciową12 organu13
+q wysyłka na wskazany adres e-mail
+q inny sposób odbioru: ….................................
+
+Telefon: ……………….......….
+
+q udostępnienie materiałów na nośniku danych
+elektronicznych dostarczonym przez
+wnioskodawcę15
+
+Dziennik Ustaw
+
+– 11 –
+
+Poz. 1068
+
+11. Dodatkowe wyjaśnienia i uwagi wnioskodawcy*
+
+12. Imię i nazwisko oraz podpis wnioskodawcy
+
+Przypisy:
+1. Adres do doręczeń elektronicznych w rozumieniu art. 2 pkt 1 ustawy z dnia 18 listopada 2020 r. o doręczeniach elektronicznych (Dz. U. z 2026 r. poz. 3, z późn. zm.).
+2. Informacje o aktualnie dostępnych materiałach wojewódzkiego zasobu geodezyjnego i kartograficznego udostępnia organ prowadzący ten zasób.
+3. Ewidencji gruntów i budynków.
+4. Inny układ współrzędnych dopuszczony przez organ prowadzący wojewódzki zasób geodezyjny i kartograficzny.
+5. Dopuszczalne jest wskazanie tylko jednego celu.
+
+6. Dotyczy jednostek organizacyjnych wchodzących w skład systemu oświaty, o którym mowa w ustawie z dnia 14 grudnia 2016 r. – Prawo oświatowe (Dz. U. z 2026 r.
+poz. 820, z późn. zm.).
+7. Dotyczy uczelni w rozumieniu ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce (Dz. U. z 2024 r. poz. 1571, z późn. zm.).
+8. Dotyczy podmiotów, o których mowa w art. 3 ust. 2 i 3 ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie (Dz. U. z 2025 r. poz. 1338).
+9. Dotyczy:
+1) podmiotów, o których mowa w art. 7 ust. 1 pkt 1, 2 i 4–7 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce, oraz innych podmiotów posiadających
+siedzibę na terytorium Rzeczypospolitej Polskiej, będących organizacjami prowadzącymi badania i upowszechniającymi wiedzę w rozumieniu art. 2 pkt 83 rozporządzenia
+Komisji (UE) nr 651/2014 z dnia 17 czerwca 2014 r. uznającego niektóre rodzaje pomocy za zgodne z rynkiem wewnętrznym w zastosowaniu art. 107 i 108 Traktatu (Dz. Urz.
+UE L 187 z 26.06.2014, str. 1, z późn. zm.);
+2) podmiotów, o których mowa w art. 3 ust. 2 i 3 ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie.
+10. Dotyczy służb specjalnych w rozumieniu art. 11 ustawy z dnia 24 maja 2002 r. o Agencji Bezpieczeństwa Wewnętrznego oraz Agencji Wywiadu (Dz. U. z 2026 r. poz. 937, z późn. zm.).
+11. Dotyczy wniosków składanych przez usługę sieciową udostępniania.
+12. Np. FTP, FTPS, SFTP, chmura i inne.
+13. Lub jednostki organizacyjnej, która w imieniu organu prowadzi państwowy zasób geodezyjny i kartograficzny.
+14. Np. w e-usługa portalu wnioskodawcy.
+15. Dotyczy tylko przypadków, gdy wybrano odbiór osobisty lub wysyłkę pod wskazany adres.
+16. Podpis własnoręczny; w przypadku składania wniosku w postaci elektronicznej: kwalifikowany podpis elektroniczny, podpis osobisty albo podpis zaufany; w przypadku
+składania wniosku za pomocą systemu teleinformatycznego, o którym mowa w przepisach wydanych na podstawie art. 40 ust. 8 ustawy z dnia 17 maja 1989 r. – Prawo
+geodezyjne i kartograficzne (Dz. U. z 2024 r. poz. 1151, z późn. zm.), identyfikator umożliwiający weryfikację wnioskodawcy w tym systemie.
+* Informacja nieobowiązkowa.
+** Przy odbiorze osobistym lub wysyłce pod wskazany adres, gdy łączna wielkość udostępnianych danych elektronicznych nie przekracza 4 GB, koszt nośnika jest już
+uwzględniony w opłacie. W przypadku danych od 4 GB do 20 GB pobiera się opłatę ryczałtową w wysokości 5 zł za użycie nośników danych elektronicznych, chyba że
+wnioskodawca dostarczy taki nośnik danych. Dane powyżej 20 GB mogą być udostępniane po dostarczeniu przez wnioskodawcę odpowiedniego nośnika danych
+elektronicznych.
+Wyjaśnienia:
+1. W formularzu można nie uwzględniać oznaczeń kolorystycznych.
+2. Pola formularza można rozszerzać w zależności od potrzeb. Do formularza papierowego można dołączyć załączniki zawierające informacje, których nie można było
+zamieścić w formularzu.
+
+Dziennik Ustaw
+
+– 12 –
+
+Poz. 1068
+Załącznik nr 3
+Załącznik nr 3
+
+WZÓR
+WZÓR
+Wniosek o udostępnienie materiałów powiatowego zasobu geodezyjnego i kartograficznego
+1. Wnioskodawca
+
+2. Data
+
+Imię i nazwisko / Nazwa: .........................................................
+Adres: …..................................................................................
+
+Formularz
+
+3. Adresat wniosku – nazwa i adres organu lub jednostki organizacyjnej,
+która w imieniu organu prowadzi państwowy zasób geodezyjny
+i kartograficzny
+
+4. Dane kontaktowe wnioskodawcy (nr telefonu / adres
+poczty elektronicznej / adres do doręczeń elektronicznych )*
+
+5. Oznaczenie wniosku nadane przez wnioskodawcę*
+
+6. Oznaczenie kancelaryjne wniosku nadane przez adresata wniosku
+Pole wypełnia adresat wniosku
+
+7. Określenie materiałów będących przedmiotem wniosku2
+q Mapa zasadnicza lub mapa ewidencji gruntów i budynków3
+q Baza danych ewidencji gruntów i budynków (EGiB)
+
+q Raporty tworzone na podstawie bazy danych EGiB7
+
+q Inne materiały8
+
+q Baza danych geodezyjnej ewidencji sieci uzbrojenia terenu (GESUT)
+q Baza danych obiektów topograficznych o szczegółowości zapewniającej
+tworzenie standardowych opracowań kartograficznych w skalach
+1:500 – 1:5000 (BDOT500)6
+8. Cel pobrania materiałów9
+
+Współczynnik
+
+8a. Udostępnienie odpłatne
+q dla potrzeb własnych niezwiązanych z działalnością gospodarczą, bez prawa publikacji w sieci Internet
+q dla dowolnych potrzeb
+
+q w celu kolejnego udostępnienia zbiorów danych dotyczących sieci uzbrojenia terenu podmiotowi władającemu siecią
+uzbrojenia terenu10
+8b. Udostępnienie nieodpłatne w postaci elektronicznej
+
+q na cele edukacyjne jednostkom organizacyjnym wchodzącym w skład systemu oświaty11, uczelniom12, podmiotom pożytku publicznego13
+q w celu prowadzenia badań naukowych / prac rozwojowych14
+q w celu realizacji ustawowych zadań w zakresie ochrony bezpieczeństwa wewnętrznego państwa i jego porządku konstytucyjnego – służbom
+specjalnym15
+
+q w celu realizacji zadań w zakresie obronności państwa – Ministrowi Obrony Narodowej
+q w celu pierwszego udostępnienia zbiorów danych dotyczących sieci uzbrojenia terenu podmiotowi władającemu siecią uzbrojenia terenu10
+9. Osoba wyznaczona do kontaktu ze strony wnioskodawcy*
+Imię i nazwisko: ……………………............……….
+10. Sposób udostępnienia materiałów**
+q odbiór osobisty
+q wysyłka pod wskazany adres:
+q jak w nagłówku
+q inny: …………………..………….
+
+E-mail: ………………….................……………….
+
+Telefon: ………………..……….
+
+q udostępnienie materiałów na
+q usługa sieciowa udostępniania16
+nośniku danych elektronicznych
+q udostępnienie inną usługą sieciową17 organu18
+dostarczonym przez
+q wysyłka na wskazany adres e-mail
+wnioskodawcę20
+q inny sposób odbioru:19 …....................................
+
+11. Dodatkowe wyjaśnienia i uwagi wnioskodawcy*
+
+12. Imię i nazwisko oraz podpis wnioskodawcy21
+
+Dziennik Ustaw
+
+– 13 –
+
+Poz. 1068
+
+Przypisy:
+1. Adres do doręczeń elektronicznych w rozumieniu art. 2 pkt 1 ustawy z dnia 18 listopada 2020 r. o doręczeniach elektronicznych (Dz. U. z 2026 r. poz. 3, z późn. zm.).
+2. Informacje o aktualnie dostępnych materiałach powiatowego zasobu geodezyjnego i kartograficznego udostępnia organ prowadzący ten zasób.
+3. Szczegóły wniosku o udostępnienie mapy zasadniczej lub mapy ewidencji gruntów i budynków są zawarte w formularzu P1.
+4. Szczegóły wniosku o udostępnienie zbioru danych bazy danych ewidencji gruntów i budynków (EGiB) są zawarte w formularzu P2.
+5. Szczegóły wniosku o udostępnienie zbioru danych bazy danych geodezyjnej ewidencji sieci uzbrojenia terenu (GESUT) są zawarte w formularzu P3.
+6. Szczegóły wniosku o udostępnienie zbioru danych bazy danych obiektów topograficznych o szczegółowości zapewniającej tworzenie standardowych opracowań
+kartograficznych w skalach 1:500 – 1:5000 (BDOT500) są zawarte w formularzu P4.
+7. Szczegóły wniosku o udostępnienie raportów tworzonych na podstawie bazy danych EGiB są zawarte w formularzu P5.
+8. Szczegóły wniosku o udostępnienie innych materiałów są zawarte w formularzu P6.
+9. Dopuszczalne jest wskazanie tylko jednego celu.
+10. Zgodnie z art. 40a ust. 2 pkt 5 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne (Dz. U. z 2024 r. poz. 1151, z późn. zm.).
+11. Dotyczy jednostek organizacyjnych wchodzących w skład systemu oświaty, o którym mowa w ustawie z dnia 14 grudnia 2016 r. – Prawo oświatowe (Dz. U. z 2026 r. poz. 820,
+z późn. zm.).
+12. Dotyczy uczelni w rozumieniu ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce (Dz. U. z 2024 r. poz. 1571, z późn. zm.).
+13. Dotyczy podmiotów, o których mowa w art. 3 ust. 2 i 3 ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie (Dz. U. z 2025 r. poz. 1338).
+14. Dotyczy:
+1) podmiotów, o których mowa w art. 7 ust. 1 pkt 1, 2 i 4–7 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce, oraz innych podmiotów posiadających
+siedzibę na terytorium Rzeczypospolitej Polskiej, będących organizacjami prowadzącymi badania i upowszechniającymi wiedzę w rozumieniu art. 2 pkt 83 rozporządzenia
+Komisji (UE) nr 651/2014 z dnia 17 czerwca 2014 r. uznającego niektóre rodzaje pomocy za zgodne z rynkiem wewnętrznym w zastosowaniu art. 107 i 108 Traktatu (Dz. Urz.
+UE L 187 z 26.06.2014, str. 1, z późn. zm.);
+2) podmiotów, o których mowa w art. 3 ust. 2 i 3 ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie.
+15. Dotyczy służb specjalnych w rozumieniu art. 11 ustawy z dnia 24 maja 2002 r. o Agencji Bezpieczeństwa Wewnętrznego oraz Agencji Wywiadu (Dz. U. z 2026 r. poz. 937, z późn. zm.).
+16. Dotyczy wniosków składanych przez usługę sieciową udostępniania.
+17. Np. FTP, FTPS, SFTP, chmura i inne.
+18. Lub jednostki organizacyjnej, która w imieniu organu prowadzi państwowy zasób geodezyjny i kartograficzny.
+19. Np. w e-usługa portalu wnioskodawcy.
+20. Dotyczy tylko przypadków, gdy wybrano odbiór osobisty lub wysyłkę pod wskazany adres.
+21. Podpis własnoręczny; w przypadku składania wniosku w postaci elektronicznej: kwalifikowany podpis elektroniczny, podpis osobisty albo podpis zaufany; w przypadku składania
+wniosku za pomocą systemu teleinformatycznego, o którym mowa w przepisach wydanych na podstawie art. 40 ust. 8 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne
+i kartograficzne, identyfikator umożliwiający weryfikację wnioskodawcy w tym systemie.
+* Informacja nieobowiązkowa.
+** Przy odbiorze osobistym lub wysyłce pod wskazany adres, gdy łączna wielkość udostępnianych danych elektronicznych nie przekracza 4 GB, koszt nośnika jest już
+uwzględniony w opłacie. W przypadku danych od 4 GB do 20 GB pobiera się opłatę ryczałtową w wysokości 5 zł za użycie nośników danych elektronicznych, chyba że
+wnioskodawca dostarczy taki nośnik danych. Dane powyżej 20 GB mogą być udostępniane po dostarczeniu przez wnioskodawcę odpowiedniego nośnika danych
+elektronicznych.
+Wyjaśnienia:
+1. W formularzu można nie uwzględniać oznaczeń kolorystycznych.
+2. Pola formularza można rozszerzać w zależności od potrzeb. Do formularza papierowego można dołączyć załączniki zawierające informacje, których nie można było zamieścić
+w formularzu.
+
+Dziennik Ustaw
+
+– 14 –
+
+Poz. 1068
+Formularz
+
+1. Szczegóły wniosku o udostępnienie mapy zasadniczej lub mapy ewidencji gruntów i budynków
+Mapa:
+q zasadnicza
+q ewidencji gruntów i budynków
+
+Postać:
+q wektorowa
+q rastrowa
+q drukowana
+Liczba egzemplarzy: …
+
+Skala:
+q 1:500
+q 1:1000
+q 1:2000
+q 1:5000
+
+2. Dane identyfikujące obszar objęty wnioskiem
+q jednostki podziału terytorialnego
+kraju lub podziału dla celów EGiB
+q godło arkusza mapy
+q współrzędne wielokąta (poligonu)
+w układzie współrzędnych:
+
+Dotyczy postaci drukowanej:
+Format wydruku:
+Kolorystyka wydruku:
+q A4
+q czarno-biała
+q A3
+q kolorowa
+q A2
+q A1
+q A0
+3. Dane szczegółowe określające położenie obszaru objętego
+wnioskiem
+
+q obszar określony w załączniku:
+q graficznym
+q wektorowym, w układzie współrzędnych:
+q PL-2000
+
+q PL-2000
+
+q innym …………………………….
+
+q innym …………………………….
+
+4. Dodatkowe wyjaśnienia i uwagi wnioskodawcy:
+
+5. Imię i nazwisko oraz podpis wnioskodawcy
+
+Przypisy:
+1. Podstawowa skala mapy zasadniczej to 1:500. Część obiektów może nie być widoczna na mapach w innych skalach.
+2. Ewidencji gruntów i budynków.
+3. Inny układ współrzędnych dopuszczony przez organ prowadzący powiatowy zasób geodezyjny i kartograficzny.
+4. Podpis własnoręczny; w przypadku składania wniosku w postaci elektronicznej: kwalifikowany podpis elektroniczny, podpis osobisty albo podpis zaufany; w przypadku składania wniosku za pomocą systemu
+teleinformatycznego, o którym mowa w przepisach wydanych na podstawie art. 40 ust. 8 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne, identyfikator umożliwiający weryfikację
+wnioskodawcy w tym systemie.
+Wyjaśnienia:
+1. W formularzu można nie uwzględniać oznaczeń kolorystycznych.
+2. Pola formularza można rozszerzać w zależności od potrzeb. Do formularza papierowego można dołączyć załączniki zawierające informacje, których nie można było zamieścić w formularzu.
+
+Dziennik Ustaw
+
+– 15 –
+
+Poz. 1068
+Formularz
+
+1. Szczegóły wniosku o udostępnienie zbioru danych bazy danych ewidencji gruntów i budynków (EGiB) (w postaci elektronicznej)
+Zbiór danych EGiB [ha]
+q pełny zbiór danych (przedmiotowe i podmiotowe)1
+q dane przedmiotowe (geometryczne i opisowe)
+q dane przedmiotowe (tylko geometryczne)
+q dane przedmiotowe (tylko opisowe)1
+
+Wybrane obiekty zbioru danych EGiB [liczba obiektów]
+q podmioty wykazane w EGiB1
+q działki ewidencyjne:
+q pełna informacja1
+q lokale1
+q punkty graniczne
+q tylko dane opisowe1
+q tylko dane geometryczne
+q kontury użytków gruntowych
+q budynki:
+q kontury klasyfikacyjne
+q pełna informacja1
+q inne obiekty EGiB
+q tylko dane opisowe
+q tylko dane geometryczne
+
+2. Uzasadnienie wniosku o udostępnienie zbioru danych bazy danych ewidencji gruntów i budynków zawierającego dane podmiotów, o których mowa w art. 20
+ust. 2 pkt 1 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne, lub numer księgi wieczystej2
+Wnioskodawca:
+q jest właścicielem, osobą lub jednostką organizacyjną władającą gruntami, budynkami lub lokalami, których dotyczy wniosek
+q jest organem administracji publicznej albo podmiotem niebędącym organem administracji publicznej, realizującym zadania publiczne związane z gruntami, budynkami lub
+lokalami, których dotyczy wniosek
+q jest operatorem sieci w rozumieniu ustawy z dnia 7 maja 2010 r. o wspieraniu rozwoju usług i sieci telekomunikacyjnych (Dz. U. z 2026 r. poz. 562, z późn. zm.)
+q jest operatorem systemu przesyłowego, systemu dystrybucyjnego oraz systemu połączonego w rozumieniu ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne
+(Dz. U. z 2026 r. poz. 43, z późn. zm.)
+q jest sądem prowadzącym postępowanie, dla którego potrzebne jest uzyskanie wnioskowanych dokumentów
+q ma interes prawny w dostępie do danych objętych wnioskiem,
+
+wynikający z : ……………………………………………………..............................................................
+w związku z4: ……………………………………………………...............................................................
+
+4. Dane szczegółowe określające położenie obszaru objętego
+wnioskiem
+
+3. Dane identyfikujące obszar objęty wnioskiem
+q jednostki podziału terytorialnego
+kraju lub podziału dla celów EGiB
+
+q obszar określony w załączniku:
+
+q współrzędne wielokąta (poligonu)
+w układzie współrzędnych:
+q PL-2000
+
+q innym …………………………….
+
+q graficznym
+q wektorowym, w układzie współrzędnych:
+PL-2000
+innym ……………………………
+
+5. Dodatkowe wyjaśnienia i uwagi wnioskodawcy:
+
+6. Imię i nazwisko oraz podpis wnioskodawcy
+
+Przypisy:
+1. Materiały zawierają lub mogą zawierać dane osobowe. Aby je pozyskać należy wypełnić pozycję nr 2. Informacje o budynkach i lokalach zawierają dane osobowe (numer księgi wieczystej) tylko w przypadku gdy
+obiekty te stanowią odrębny przedmiot własności.
+2. Adres w rozumieniu art. 2 pkt 1 ustawy z dnia 18 listopada 2020 r. o doręczeniach elektronicznych (Dz. U. z 2026 r. poz. 3, z późn. zm.).
+3. Należy podać nazwę aktu prawnego, oznaczenie publikatora tego aktu oraz oznaczenie jednostki redakcyjnej tego aktu.
+4. Należy wskazać okoliczności faktyczne będące przesłankami zastosowania ww. przepisu prawa materialnego.
+5. Ewidencji gruntów i budynków.
+6. Inny układ współrzędnych dopuszczony przez organ prowadzący powiatowy zasób geodezyjny i kartograficzny.
+7. Podpis własnoręczny; w przypadku składania wniosku w postaci elektronicznej: kwalifikowany podpis elektroniczny, podpis osobisty albo podpis zaufany; w przypadku składania wniosku za pomocą systemu
+teleinformatycznego, o którym mowa w przepisach wydanych na podstawie art. 40 ust. 8 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne, identyfikator umożliwiający weryfikację wnioskodawcy
+w tym systemie.
+Wyjaśnienia:
+1. W formularzu można nie uwzględniać oznaczeń kolorystycznych.
+2. Pola formularza można rozszerzać w zależności od potrzeb. Do formularza papierowego można dołączyć załączniki zawierające informacje, których nie można było zamieścić w formularzu.
+
+Dziennik Ustaw
+
+– 16 –
+
+Poz. 1068
+Formularz
+
+1. Szczegóły wniosku o udostępnienie zbioru danych bazy danych geodezyjnej ewidencji sieci uzbrojenia terenu (GESUT) (w postaci elektronicznej)
+q Pełny zbiór danych
+
+2. Dane identyfikujące obszar objęty wnioskiem
+q jednostki podziału terytorialnego kraju
+lub podziału dla celów EGiB1
+q współrzędne wielokąta (poligonu)
+w układzie współrzędnych:
+q PL-2000
+
+q innym …………………………….
+
+q Wybrany zbiór danych GESUT (klasa obiektów):
+q sieć wodociągowa
+q sieć telekomunikacyjna
+q sieć specjalna
+q sieć kanalizacyjna
+q sieć niezidentyfikowana
+q sieć elektroenergetyczna
+q urządzenia towarzyszące liniowe
+q sieć gazowa
+q inne urządzenia towarzyszące
+q sieć ciepłownicza
+3. Dane szczegółowe określające położenie obszaru objętego
+wnioskiem
+
+q obszar określony w załączniku:
+q graficznym
+q wektorowym, w układzie współrzędnych:
+q PL-2000
+
+q innym …………………………….
+
+4. Dodatkowe wyjaśnienia i uwagi wnioskodawcy:
+
+5. Imię i nazwisko oraz podpis wnioskodawcy
+
+Przypisy:
+1. Ewidencji gruntów i budynków.
+2. Inny układ współrzędnych dopuszczony przez organ prowadzący powiatowy zasób geodezyjny i kartograficzny.
+3. Podpis własnoręczny; w przypadku składania wniosku w postaci elektronicznej: kwalifikowany podpis elektroniczny, podpis osobisty albo podpis zaufany; w przypadku składania wniosku za pomocą systemu
+teleinformatycznego, o którym mowa w przepisach wydanych na podstawie art. 40 ust. 8 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne, identyfikator umożliwiający weryfikację wnioskodawcy
+w tym systemie.
+Wyjaśnienia:
+1. W formularzu można nie uwzględniać oznaczeń kolorystycznych.
+2. Pola formularza można rozszerzać w zależności od potrzeb. Do formularza papierowego można dołączyć załączniki zawierające informacje, których nie można było zamieścić w formularzu.
+
+Dziennik Ustaw
+
+– 17 –
+
+Poz. 1068
+
+1. Szczegóły wniosku o udostępnienie zbioru danych bazy danych obiektów topograficznych o szczegółowości zapewniającej tworzenie
+standardowych opracowań kartograficznych w skalach 1:500 – 1:5000 (BDOT500) (w postaci elektronicznej)
+q Pełny zbiór danych
+
+q PL-2000
+
+q innym …………………………….
+
+q Wybrany zbiór danych BDOT500 (kategoria):
+q budynki niewykazane w ewidencji gruntów i budynków
+oraz obiekty budowlane trwale związane z budynkiem
+
+q zagospodarowanie terenu
+
+q budowle
+
+q sport i rekreacja
+
+q ogrodzenia
+
+q wody
+
+q komunikacja
+2. Dane identyfikujące obszar objęty wnioskiem
+q jednostki podziału terytorialnego kraju
+lub podziału dla celów EGiB
+q współrzędne wielokąta (poligonu)
+w układzie współrzędnych:
+
+Formularz
+
+q rzeźba terenu
+3. Dane szczegółowe określające położenie obszaru objętego wnioskiem
+
+q obszar określony w załączniku:
+q graficznym
+q wektorowym, w układzie współrzędnych:
+q PL-2000
+
+q innym …………………………….
+
+4. Dodatkowe wyjaśnienia i uwagi wnioskodawcy:
+
+5. Imię i nazwisko oraz podpis wnioskodawcy
+
+Przypisy:
+1. Ewidencji gruntów i budynków.
+2. Inny układ współrzędnych dopuszczony przez organ prowadzący powiatowy zasób geodezyjny i kartograficzny.
+3. Podpis własnoręczny; w przypadku składania wniosku w postaci elektronicznej: kwalifikowany podpis elektroniczny, podpis osobisty albo podpis zaufany; w przypadku składania wniosku za pomocą systemu
+teleinformatycznego, o którym mowa w przepisach wydanych na podstawie art. 40 ust. 8 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne, identyfikator umożliwiający weryfikację wnioskodawcy
+w tym systemie.
+Wyjaśnienia:
+1. W formularzu można nie uwzględniać oznaczeń kolorystycznych.
+2. Pola formularza można rozszerzać w zależności od potrzeb. Do formularza papierowego można dołączyć załączniki zawierające informacje, których nie można było zamieścić w formularzu.
+
+Dziennik Ustaw
+
+– 18 –
+
+1. Szczegóły wniosku o udostępnienie raportów tworzonych na podstawie bazy danych EGiB
+
+Poz. 1068
+Formularz
+
+Kopia rejestru:
+Kopia kartoteki:
+Wykaz (skorowidz):
+Postać:
+q działek ewidencyjnych
+q elektroniczna
+q gruntów:
+q budynków2
+1, 2
+q podmiotów EGiB
+q drukowana
+q lokali
+q w pełnym zakresie
+q bez danych osobowych
+q budynków2
+q lokali2
+2. Uzasadnienie wniosku o udostępnienie zbioru danych bazy danych ewidencji gruntów i budynków zawierającego dane podmiotów, o których mowa w art. 20
+ust. 2 pkt 1 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne, lub numer księgi wieczystej
+
+Wnioskodawca:
+q jest właścicielem, osobą lub jednostką organizacyjną władającą gruntami, budynkami lub lokalami, których dotyczy wniosek
+q jest organem administracji publicznej albo podmiotem niebędącym organem administracji publicznej, realizującym zadania publiczne związane z gruntami, budynkami lub
+lokalami, których dotyczy wniosek
+q jest operatorem sieci w rozumieniu ustawy z dnia 7 maja 2010 r. o wspieraniu rozwoju usług i sieci telekomunikacyjnych (Dz. U. z 2026 r. poz. 562, z późn. zm.)
+q jest operatorem systemu przesyłowego, systemu dystrybucyjnego oraz systemu połączonego w rozumieniu ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne
+(Dz. U. z 2026 r. poz. 43, z późn. zm.)
+q jest sądem prowadzącym postępowanie, dla którego potrzebne jest uzyskanie wnioskowanych dokumentów
+q ma interes prawny w dostępie do danych objętych wnioskiem,
+
+wynikający z : ……………………………………………………..............................................................
+w związku z : ……………………………………………………...............................................................
+3. Dane identyfikujące obszar objęty wnioskiem
+q jednostki podziału terytorialnego kraju
+
+q jednostki podziału kraju dla celów EGiB (jednostki ewid., obręby ewid.)
+
+Dane szczegółowe określające położenie obszaru objętego wnioskiem:
+
+4. Dodatkowe wyjaśnienia i uwagi wnioskodawcy:
+
+5. Imię i nazwisko oraz podpis wnioskodawcy
+
+Przypisy:
+1. Ewidencji gruntów i budynków.
+2. Raporty zawierają lub mogą zawierać dane osobowe. Aby je pozyskać należy wypełnić pozycję nr 2. Kartoteki budynków i kartoteki lokali zawierają dane osobowe (numer księgi wieczystej) tylko w przypadku gdy
+odpowiednio budynki lub lokale wykazane w tych kartotekach stanowią odrębny przedmiot własności.
+3. Wypełnienie tej pozycji jest obowiązkowe tylko w przypadku wyboru raportów z pozycji nr 1, przy których jest zamieszczony przypis nr 2.
+4. Należy podać nazwę aktu prawnego, oznaczenie publikatora tego aktu oraz oznaczenie jednostki redakcyjnej tego aktu.
+5. Należy wskazać okoliczności faktyczne będące przesłankami zastosowania ww. przepisu prawa materialnego.
+6. Podpis własnoręczny; w przypadku składania wniosku w postaci elektronicznej: kwalifikowany podpis elektroniczny, podpis osobisty albo podpis zaufany; w przypadku składania wniosku za pomocą systemu
+teleinformatycznego, o którym mowa w przepisach wydanych na podstawie art. 40 ust. 8 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne, identyfikator umożliwiający weryfikację wnioskodawcy
+w tym systemie.
+Wyjaśnienia:
+1. W formularzu można nie uwzględniać oznaczeń kolorystycznych.
+2. Szczegóły wniosku o udostępnienie mapy zasadniczej lub mapy ewidencji gruntów i budynków są zawarte w formularzu P1.
+
+Dziennik Ustaw
+
+– 19 –
+
+Poz. 1068
+Formularz
+
+1. Szczegóły wniosku o udostępnienie innych materiałów
+q Dokument wchodzący w skład operatu technicznego
+q Inne niewymienione …………………………………….
+
+2. Dane identyfikujące obszar objęty wnioskiem
+q jednostki podziału terytorialnego kraju
+lub podziału dla celów EGiB1
+
+q współrzędne wielokąta (poligonu)
+w układzie współrzędnych:
+q PL-2000
+
+q innym …………………………….
+
+Postać:
+q elektroniczna
+q drukowana
+Liczba egzemplarzy: ……
+
+3. Dane szczegółowe określające położenie obszaru objętego wnioskiem
+q obszar określony w załączniku:
+q graficznym
+q wektorowym, w układzie współrzędnych:
+q PL-2000
+
+q innym …………………………….
+
+4. Dodatkowe wyjaśnienia i uwagi wnioskodawcy
+
+5. Imię i nazwisko oraz podpis wnioskodawcy
+
+Przypisy:
+1. Ewidencji gruntów i budynków.
+2. Inny układ współrzędnych dopuszczony przez organ prowadzący powiatowy zasób geodezyjny i kartograficzny.
+3. Podpis własnoręczny; w przypadku składania wniosku w postaci elektronicznej: kwalifikowany podpis elektroniczny, podpis osobisty albo podpis zaufany; w przypadku składania wniosku za pomocą systemu
+teleinformatycznego, o którym mowa w przepisach wydanych na podstawie art. 40 ust. 8 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne, identyfikator umożliwiający weryfikację
+wnioskodawcy w tym systemie.
+Wyjaśnienia:
+1. W formularz można nie uwzględniać oznaczeń kolorystycznych.
+2. Pola formularza można rozszerzać w zależności od potrzeb. Do formularza papierowego można dołączyć załączniki zawierające informacje, których nie można było zamieścić w formularzu.
+
+Dziennik Ustaw
+
+– 20 –
+
+Poz. 1068
+Załącznik nr 4
+Załącznik nr 4
+
+WZÓR
+WZÓR
+Wniosek o wydanie wypisu lub wyrysu z operatu ewidencyjnego
+2. Data
+
+1. Wnioskodawca
+Imię i nazwisko / Nazwa: ........................................................
+Adres: ….................................................................................
+
+Formularz
+
+EGiB
+
+3. Adresat wniosku – nazwa i adres organu lub jednostki organizacyjnej,
+która w imieniu organu prowadzi państwowy zasób geodezyjny
+i kartograficzny
+
+4. PESEL lub REGON wnioskodawcy
+
+5. Dane kontaktowe wnioskodawcy (nr telefonu / adres
+poczty elektronicznej / adres do doręczeń
+elektronicznych )*
+
+7. Oznaczenie kancelaryjne wniosku nadane przez adresata wniosku
+6. Oznaczenie wniosku nadane przez wnioskodawcę*
+Pole wypełnia adresat wniosku
+8. Przedmiot wniosku
+q Wypis z rejestru gruntów3, 4
+
+q Wypis z rejestru gruntów4 oraz wyrys z mapy ewidencyjnej3, 5
+q Wyrys z mapy ewidencyjnej5
+q Uproszczony wypis z rejestru gruntów3, 6
+q Wypis z rejestru gruntów bez danych osobowych7
+9. Dane identyfikujące nieruchomość, której dotyczy wniosek
+powiat: …............................................................................
+gmina: …............................................................................
+obręb ewidencyjny: ….........................................................
+lub adres nieruchomości: …...............................................
+
+q Wypis z kartoteki budynków3, 8
+q Wypis z kartoteki lokali3, 9
+q Wypis z rejestru budynków3, 10
+q Wypis z rejestru lokali3, 11
+q Wypis z wykazu działek ewidencyjnych12
+q Wypis z wykazu podmiotów3, 13
+
+nr jednostki rejestrowej: ….................................................................
+lub nr działek ewidencyjnych: ….........................................................
+lub nr budynków: ….............................................................................
+lub nr lokali: ….....................................................................................
+lub nr księgi wieczystej: ….................................................................
+
+10. Uzasadnienie wniosku o wydanie wypisu z ewidencji gruntów i budynków zawierającego dane podmiotów, o których mowa w art. 20
+ust. 2 pkt 1 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne (Dz. U. z 2024 r. poz. 1151, z późn. zm.), lub numer
+księgi wieczystej14
+Wnioskodawca:
+q jest właścicielem, osobą lub jednostką organizacyjną władającą gruntami, budynkami lub lokalami, których dotyczy
+wniosek
+q jest organem administracji publicznej albo podmiotem niebędącym organem administracji publicznej, realizującym
+zadania publiczne związane z gruntami, budynkami lub lokalami, których dotyczy wniosek
+q jest operatorem sieci w rozumieniu ustawy z dnia 7 maja 2010 r. o wspieraniu rozwoju usług i sieci
+telekomunikacyjnych (Dz. U. z 2026 r. poz. 562, z późn. zm.)
+q jest operatorem systemu przesyłowego, systemu dystrybucyjnego oraz systemu połączonego w rozumieniu ustawy
+z dnia 10 kwietnia 1997 r. – Prawo energetyczne (Dz. U. z 2026 r. poz. 43, z późn. zm.)
+q jest sądem prowadzącym postępowanie, dla którego potrzebne jest uzyskanie wnioskowanych dokumentów
+q ma interes prawny w dostępie do danych objętych wnioskiem,
+wynikający z15: ……………………………………………………..............................................................
+w związku z16: ……………………………………………………...............................................................
+
+11. Osoba wyznaczona do kontaktów ze strony wnioskodawcy*
+Imię i nazwisko: ….................................................... e-mail: …........................................................ telefon: …..................
+12. Postać dokumentów będących przedmiotem wniosku i sposób ich udostępnienia
+q postać papierowa
+Sposób odbioru:
+
+q postać elektroniczna
+
+qodbiór osobisty w siedzibie organu
+wysyłka pod adres: q jak w nagłówku
+q inny: …...............................................................................................
+…...............................................................................................
+q inny sposób odbioru: ….........................................................................................................
+
+Dziennik Ustaw
+
+– 21 –
+
+Poz. 1068
+
+13. Dodatkowe wyjaśnienia i uwagi wnioskodawcy
+
+14. Imię i nazwisko oraz podpis wnioskodawcy
+
+Przypisy:
+1. Dane wymagane, jeżeli wnioskodawca jest właścicielem lub władającym nieruchomością, do której odnosi się wniosek o wydanie wypisu o pełnej treści. Dla
+podmiotów z innych państw – nazwa i identyfikator równoważnego dokumentu.
+2. Adres do doręczeń elektronicznych w rozumieniu art. 2 pkt 1 ustawy z dnia 18 listopada 2020 r. o doręczeniach elektronicznych (Dz. U. z 2026 r. poz. 3, z późn.
+zm.).
+3. Wypisy zawierają lub mogą zawierać dane osobowe. Aby je pozyskać należy wypełnić pozycję nr 10. Wypisy z kartoteki budynków i wypisy z kartoteki lokali
+zawierają dane osobowe (numer księgi wieczystej) tylko w przypadku gdy odpowiednio budynki lub lokale wykazane w tych wypisach stanowią odrębny
+przedmiot własności.
+4. Wypis z rejestru gruntów jest dokumentem zawierającym informacje opisowe o działkach ewidencyjnych położonych w granicach jednego obrębu ewidencyjnego
+i wchodzących w skład jednej jednostki rejestrowej gruntów. Zawiera informacje o podmiotach, które tymi działkami władają. Jest przeznaczony do dokonywania
+wpisu w księdze wieczystej.
+5. Wyrys z mapy ewidencyjnej jest dokumentem, którego treścią jest odpowiedni fragment mapy ewidencyjnej przedstawiający działki ewidencyjne, wchodzące
+w skład jednej jednostki rejestrowej gruntów, w powiązaniu z działkami sąsiednimi, a także inne obiekty związane z tymi działkami, jeżeli są treścią tego
+fragmentu mapy ewidencyjnej, takie jak: budynki, kontury użytków gruntowych, kontury klasyfikacyjne. Jest przeznaczony do dokonywania wpisu w księdze
+wieczystej w powiązaniu z odpowiednim wypisem z operatu ewidencyjnego.
+6. Uproszczony wypis z rejestru gruntów jest dokumentem zawierającym informacje opisowe o wybranych działkach ewidencyjnych, a także o podmiotach, które
+tymi działkami władają. Nie zawiera adnotacji dotyczących jakości danych ewidencyjnych oraz klauzuli upoważniającej do oznaczania nieruchomości w księdze
+wieczystej. Nie jest przeznaczony do dokonywania wpisu w księdze wieczystej.
+7. Wypis z rejestru gruntów bez danych osobowych jest dokumentem zawierającym informacje opisowe o działkach ewidencyjnych położonych w granicach
+jednego obrębu ewidencyjnego i wchodzących w skład jednej jednostki rejestrowej gruntów. Nie zawiera informacji
+o podmiotach, które władają tymi działkami, oraz danych osobowych. Nie jest przeznaczony do dokonywania wpisu w księdze wieczystej.
+8. Wypis z kartoteki budynków jest dokumentem zawierającym informacje opisowe o budynkach położonych w granicach jednego obrębu ewidencyjnego na
+działkach ewidencyjnych wchodzących w skład jednej jednostki rejestrowej gruntów. Nie zawiera danych o podmiotach, które władają tymi budynkami. Jest
+przeznaczony do dokonywania wpisu w księdze wieczystej.
+9. Wypis z kartoteki lokali jest dokumentem zawierającym informacje opisowe o samodzielnych lokalach znajdujących się w jednym budynku. Nie zawiera informacji
+o podmiotach, które władają tymi lokalami. Jest przeznaczony do dokonywania wpisu w księdze wieczystej.
+10. Wypis z rejestru budynków jest dokumentem zawierającym informacje opisowe o budynkach stanowiących od gruntu odrębny przedmiot własności i położonych
+w granicach jednego obrębu ewidencyjnego na działkach ewidencyjnych wchodzących w skład jednej jednostki rejestrowej gruntów, a także o właścicielu
+(współwłaścicielach) tych budynków. Jest przeznaczony do dokonywania wpisu w księdze wieczystej.
+11. Wypis z rejestru lokali jest dokumentem zawierającym informacje opisowe o lokalu stanowiącym odrębną nieruchomość, a także o właścicielu
+(współwłaścicielach) tego lokalu. Jest przeznaczony do dokonywania wpisu w księdze wieczystej.
+12. Wypis z wykazu działek ewidencyjnych jest dokumentem zawierającym numery wybranych działek ewidencyjnych w kolejności wzrastającej, położonych
+w granicach jednego obrębu ewidencyjnego oraz numery jednostek rejestrowych gruntów, do których przyporządkowane zostały te działki. Nie jest przeznaczony
+do dokonywania wpisu w księdze wieczystej.
+13. Wypis z wykazu podmiotów jest dokumentem zawierającym dane określające w kolejności alfabetycznej wybrane osoby, jednostki organizacyjne lub organy,
+ujawnione w ewidencji gruntów i budynków jako podmioty władające gruntami, budynkami lub lokalami, oraz oznaczenia jednostek rejestrowych gruntów,
+jednostek rejestrowych budynków, jednostek rejestrowych lokali oraz pozycji kartoteki budynków i kartoteki lokali, związanych z poszczególnymi osobami,
+jednostkami organizacyjnymi lub organami. Nie jest przeznaczony do dokonywania wpisu w księdze wieczystej.
+14. Wypełnienie tej pozycji jest obowiązkowe tylko w przypadku wyboru wypisów z pozycji nr 8, przy których jest zamieszczony przypis nr 3.
+15. Należy podać nazwę aktu prawnego, oznaczenie publikatora tego aktu oraz oznaczenie jednostki redakcyjnej tego aktu.
+16. Należy wskazać okoliczności faktyczne będące przesłankami zastosowania ww. przepisu prawa materialnego.
+17. Podpis własnoręczny; w przypadku składania wniosku w postaci elektronicznej: kwalifikowany podpis elektroniczny, podpis osobisty albo podpis zaufany;
+w przypadku składania wniosku za pomocą systemu teleinformatycznego, o którym mowa w przepisach wydanych na podstawie art. 40 ust. 8 ustawy z dnia
+17 maja 1989 r. – Prawo geodezyjne i kartograficzne, identyfikator umożliwiający weryfikację wnioskodawcy w tym systemie.
+* Informacja nieobowiązkowa.
+Wyjaśnienia:
+1. W formularzu można nie uwzględniać oznaczeń kolorystycznych.
+2. Pola formularza można rozszerzać w zależności od potrzeb. Do formularza papierowego można dołączyć załączniki zawierające informacje, których nie można
+było zamieścić w formularzu.
+3. Szczegółowy zakres informacji, które są treścią wypisów z operatu ewidencyjnego oraz wyrysu z mapy ewidencyjnej, określają przepisy wydane na podstawie
+art. 26 ust. 2 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne.
+
+Dziennik Ustaw
+
+– 22 –
+
+Poz. 1068
+
+Załącznik nr 5
+Załącznik nr 5
+WZÓR LICENCJI OKREŚLAJĄCEJ ZAKRES UPRAWNIEŃ LICENCJOBIORCY DO WYKORZYSTYWANIA
+UDOSTĘPNIONYCH MATERIAŁÓW PAŃSTWOWEGO ZASOBU GEODEZYJNEGO I KARTOGRAFICZNEGO
+
+WZÓR LICENCJI OKREŚLAJĄCEJ ZAKRES UPRAWNIEŃ LICENCJOBIORCY DO WYKORZYSTYWANIA
+UDOSTĘPNIONYCH MATERIAŁÓW PAŃSTWOWEGO ZASOBU GEODEZYJNEGO I KARTOGRAFICZNEGO
+……………………….………..................
+(miejscowość, data)
+
+Licencja nr ………………………….
+
+1. Nazwa organu wydającego licencję: …………………….……………………...…………….……..
+2. Licencjobiorca: …..………………………..………..………………………………………………..
+(imię i nazwisko / nazwa)
+
+……...………………………………………………………………………………………………...
+(adres zamieszkania / siedziby)
+
+3. Informacje o materiałach państwowego zasobu geodezyjnego i kartograficznego, których dotyczy licencja:
+
+Nazwa materiału
+państwowego zasobu
+geodezyjnego
+i kartograficznego
+
+Identyfikator materiału
+państwowego zasobu
+geodezyjnego
+i kartograficznego
+
+Data
+wykonania
+kopii
+
+Określenie obszaru / obiektu,
+do którego odnosi się licencja1)
+
+4. Niniejsza licencja upoważnia licencjobiorcę wymienionego w pkt 2 lub podmioty ustanowione przez tego licencjobiorcę
+do wykorzystywania materiałów państwowego zasobu geodezyjnego i kartograficznego2) wyszczególnionych w pkt 3
+…..…………………………………………………………………………………………………………………………..
+………………………………………………………………………………………………………………………………
+5. Nie narusza licencji udostępnianie materiałów państwowego zasobu geodezyjnego i kartograficznego przez
+licencjobiorcę innym podmiotom dla realizacji celu i w granicach uprawnień określonych w pkt 4.
+
+…………………….……………..………………
+(podpis organu lub upoważnionej osoby3))
+
+POUCZENIE
+Zgodnie z art. 48a ust. 1 ustawy z dnia 17 maja 1989 r. − Prawo geodezyjne i kartograficzne (Dz. U. z 2024 r. poz. 1151, z późn. zm.) kto
+wykorzystuje materiały państwowego zasobu geodezyjnego i kartograficznego bez wymaganej licencji lub niezgodnie z warunkami
+licencji lub udostępnia je wbrew postanowieniom licencji osobom trzecim, podlega karze pieniężnej w wysokości dziesięciokrotności
+opłaty za udostępnienie tych materiałów.
+Identyfikator licencji5)
+
+Potwierdzenie autentyczności licencji4)
+
+Adres strony internetowej umożliwiającej przeprowadzenie
+weryfikacji autentyczności licencji
+Data, godzina, minuta i sekunda, w której nastąpiło wygenerowanie
+licencji z systemu teleinformatycznego
+Sposób weryfikacji autentyczności licencji
+Zgodnie z art. 40c ust. 4 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne licencja wystawiona w postaci
+elektronicznej i generowana z systemu teleinformatycznego w sposób umożliwiający jej wydruk nie wymaga podpisu ani pieczęci.
+
+Określenie obszaru / obiektu może nastąpić przez wskazanie: jednostek podziału terytorialnego kraju lub podziału kraju dla celów EGiB (jednostki
+ewidencyjne, obręby ewidencyjne, działki ewidencyjne), wykazu godeł mapy, współrzędnych poligonu.
+Cel lub zakres upoważnienia do wykorzystywania udostępnionych materiałów państwowego zasobu geodezyjnego i kartograficznego należy wybrać
+według listy stanowiącej załącznik do wzoru niniejszej licencji.
+Licencja wystawiona w postaci elektronicznej i generowana z systemu teleinformatycznego w sposób umożliwiający jej wydruk nie wymaga podpisu ani
+pieczęci.
+Potwierdzenie autentyczności licencji wystawiane jest dla licencji generowanych w postaci elektronicznej z systemu teleinformatycznego w sposób
+umożliwiający jego wydruk.
+Niepowtarzalny identyfikator umożliwiający weryfikację autentyczności licencji.
+
+Dziennik Ustaw
+
+– 23 –
+
+Poz. 1068
+Załącznik do wzoru licencji
+
+Lista celów lub zakresów upoważnień do wykorzystywania udostępnionych materiałów państwowego zasobu
+geodezyjnego i kartograficznego:
+1) „dla dowolnych potrzeb”;
+2) „dla potrzeb własnych niezwiązanych z działalnością gospodarczą, bez prawa publikacji w sieci Internet”;
+3) „w celach edukacyjnych jednostkom organizacyjnym wchodzącym w skład systemu oświaty, uczelniom, podmiotom
+pożytku publicznego”;
+4) „w celu prowadzenia badań naukowych / prac rozwojowych”;
+5) „w celu realizacji zadania publicznego”;
+6) „w celu realizacji zadań ustawowych w zakresie ochrony bezpieczeństwa wewnętrznego państwa i jego porządku
+konstytucyjnego”;
+7) „w celu realizacji zadań w zakresie obronności państwa”;
+8) „w przypadku pierwszego udostępnienia zbiorów danych dotyczących sieci uzbrojenia terenu, o którym mowa w art.
+40a ust. 2 pkt 5 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne”;
+9) „w przypadku każdego kolejnego udostępnienia zbiorów danych dotyczących sieci uzbrojenia terenu, o którym mowa
+w art. 40a ust. 2 pkt 5 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne”.
+
+Dziennik Ustaw
+
+– 24 –
+
+Poz. 1068
+Załącznik
+nr6 6
+Załącznik nr
+
+WZÓR
+WZÓR
+
+Część dotycząca wniosków, o których mowa w art. 40e ust. 1 pkt 2 lit. a, b, e oraz f ustawy1
+
+Dokument Obliczenia Opłaty
+1. Nazwa i adres organu lub jednostki organizacyjnej, która w imieniu organu
+prowadzi państwowy zasób geodezyjny i kartograficzny
+
+2. Data wystawienia Dokumentu Obliczenia Opłaty
+
+3. Identyfikator wniosku2
+4. Data wniosku2
+5. Imię i nazwisko / nazwa wnioskodawcy
+
+6. Opłata za udostępnienie materiałów państwowego zasobu geodezyjnego i kartograficznego
+Nr tabeli oraz lp.
+według
+załącznika do
+ustawy1
+
+Nazwa
+materiału
+zasobu /
+nazwa
+czynności
+
+Współczynnik korygujący (LR)
+Stawka podstawowa (Sp)
+
+Jednostka rozliczeniowa
+
+Liczba jednostek
+rozliczeniowych
+(Ljr)
+
+wartość LR dla
+określonego
+przedziału Ljr
+
+wartość Ljr w
+określonym
+przedziale
+
+Pozostałe
+współczynniki
+korygujące
+
+Wysokość opłaty
+
+Dla większej liczby materiałów zasobu należy dodać kolejne wiersze o treści jak w wierszach o lp. 1, 2.
+
+RAZEM
+
+7. Opłata za inne czynności
+
+q Opłata za użycie nośników danych elektronicznych zgodnie z ust. 11 załącznika do ustawy1
+q Opłata za wysłanie udostępnionych materiałów zasobu pod wskazany adres zgodnie z ust. 14 załącznika do ustawy1
+OGÓŁEM (poz. 6 + poz. 7)
+8. Suma należnych opłat po zaokrągleniu do pełnych dziesiątek groszy zgodnie z ust. 15 załącznika do ustawy1
+
+Słownie:
+
+9. Dodatkowe informacje3
+
+10. Podpis organu lub upoważnionej osoby4
+
+Potwierdzenie autentyczności Dokumentu Obliczenia Opłaty5
+Identyfikator Dokumentu Obliczenia Opłaty6
+Adres strony internetowej umożliwiającej przeprowadzenie weryfikacji autentyczności
+Dokumentu Obliczenia Opłaty
+Data, godzina, minuta i sekunda, w której nastąpiło wygenerowanie Dokumentu Obliczenia
+Opłaty z systemu teleinformatycznego
+Sposób weryfikacji autentyczności Dokumentu Obliczenia Opłaty
+Zgodnie z art. 40e ust. 2 ustawy1 Dokument Obliczenia Opłaty wystawiony w postaci elektronicznej i generowany z systemu teleinformatycznego w sposób umożliwiający jego wydruk nie wymaga
+podpisu ani pieczęci
+
+Przypisy:
+1. Ustawa z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne (Dz. U. z 2024 r. poz. 1151, z późn. zm.).
+2. Dotyczy wniosków, o których mowa w art. 40e ust. 1 pkt 2 lit. a, b, e oraz f ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne.
+3. W polu można wpisać dodatkowe informacje dotyczące w szczególności sposobów wniesienia opłaty, w tym nr konta bankowego.
+4. Dokument Obliczenia Opłaty wystawiony w postaci elektronicznej i generowany z systemu teleinformatycznego w sposób umożliwiający jego wydruk nie wymaga podpisu ani pieczęci.
+5. Potwierdzenie autentyczności wystawiane jest dla Dokumentów Obliczenia Opłaty generowanych w postaci elektronicznej z systemu teleinformatycznego w sposób umożliwiający jego wydruk.
+6. Niepowtarzalny identyfikator umożliwiający weryfikację autentyczności Dokumentu Obliczenia Opłaty.
+
+Wyjaśnienia:
+1. W formularzu można nie uwzględniać oznaczeń kolorystycznych.
+2. Pola formularza można rozszerzać w zależności od potrzeb. Do formularza papierowego można dołączyć załączniki zawierające informacje, których nie można było zamieścić w formularzu.
+
+Dziennik Ustaw
+
+– 25 –
+
+Poz. 1068
+Część dotycząca zgłoszenia prac geodezyjnych lub jego uzupełnienia
+
+WZÓR
+Dokument Obliczenia Opłaty
+
+(w związku ze zgłoszeniem prac geodezyjnych lub jego uzupełnieniem)
+1. Nazwa i adres organu lub jednostki organizacyjnej, która w imieniu organu
+prowadzi państwowy zasób geodezyjny i kartograficzny
+
+2. Data wystawienia Dokumentu Obliczenia Opłaty
+
+3. Identyfikator zgłoszenia prac geodezyjnych
+
+4. Data zgłoszenia prac geodezyjnych / uzupełnienia zgłoszenia prac geodezyjnych
+5. Imię i nazwisko / nazwa wykonawcy prac geodezyjnych zgodnie z art. 11 ust. 1 ustawy1
+
+6. Opłata za udostępnienie materiałów państwowego zasobu geodezyjnego i kartograficznego dotyczących:
+
+q zgłoszenia prac geodezyjnych
+Należna opłata zryczałtowana
+zgodnie z tabelą nr 16a załącznika do ustawy1
+
+Powierzchnia obszaru zgłoszenia
+
+q uzupełnienia zgłoszenia prac geodezyjnych
+Powierzchnia obszaru zgłoszenia
+po zmianie
+
+Należna opłata zryczałtowana
+zgodnie z tabelą nr 16a załącznika do ustawy1
+
+Dotychczas pobrana opłata
+zryczałtowana
+
+Należna dopłata
+zgodnie z ust. 1b załącznika do ustawy1
+
+7. Opłata za inne czynności
+
+q Opłata za przygotowanie kopii materiału zasobu w formie wydruku zgodnie z ust. 1d załącznika do ustawy1
+Nr tabeli oraz lp.
+według
+załącznika do
+ustawy1
+
+Stawka podstawowa (Sp)
+
+Jednostka rozliczeniowa
+
+Liczba jednostek rozliczeniowych
+
+Współczynniki
+korygujące
+
+Wysokość opłaty
+
+16.1
+
+karta formatu A4
+
+q Opłata za użycie nośników danych elektronicznych zgodnie z ust. 11 załącznika do ustawy1
+q Opłata za wysłanie udostępnionych materiałów pod wskazany adres zgodnie z ust. 14 załącznika do ustawy1
+OGÓŁEM (poz. 6 + poz. 7)
+8. Suma należnych opłat po zaokrągleniu do pełnych dziesiątek groszy zgodnie z ust. 15 załącznika do ustawy1
+
+Słownie:
+
+9. Dodatkowe informacje2
+
+10. Podpis organu lub upoważnionej osoby3
+
+10. Potwierdzenie autentyczności Dokumentu Obliczenia Opłaty4
+Identyfikator Dokumentu Obliczenia Opłaty5
+Adres strony internetowej umożliwiającej przeprowadzenie weryfikacji autentyczności
+Dokumentu Obliczenia Opłaty
+Data, godzina, minuta i sekunda, w której nastąpiło wygenerowanie Dokumentu Obliczenia
+Opłaty z systemu teleinformatycznego
+Sposób weryfikacji autentyczności Dokumentu Obliczenia Opłaty
+Zgodnie z art. 40e ust. 2 ustawy1 Dokument Obliczenia Opłaty wystawiony w postaci elektronicznej i generowany z systemu teleinformatycznego w sposób umożliwiający jego wydruk nie wymaga
+podpisu ani pieczęci
+
+Przypisy:
+1. Ustawa z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne (Dz. U. z 2024 r. poz. 1151, z późn. zm.).
+2. W polu można wpisać dodatkowe informacje dotyczące w szczególności sposobów wniesienia opłaty, w tym nr konta bankowego.
+3. Dokument Obliczenia Opłaty wystawiony w postaci elektronicznej i generowany z systemu teleinformatycznego w sposób umożliwiający jego wydruk nie wymaga podpisu ani pieczęci.
+4. Potwierdzenie autentyczności wystawiane jest dla Dokumentów Obliczenia Opłaty generowanych w postaci elektronicznej z systemu teleinformatycznego w sposób umożliwiający jego wydruk.
+5. Niepowtarzalny identyfikator umożliwiający weryfikację autentyczności Dokumentu Obliczenia Opłaty.
+
+Wyjaśnienia:
+1. W formularzu można nie uwzględniać oznaczeń kolorystycznych.
+2. Pola formularza można rozszerzać w zależności od potrzeb. Do formularza papierowego można dołączyć załączniki zawierające informacje, których nie można było zamieścić w formularzu.

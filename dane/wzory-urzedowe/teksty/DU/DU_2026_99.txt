@@ -1,0 +1,2091 @@
+ŹRÓDŁO: Dz.U. 2026 poz. 99 (ELI DU/2026/99) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2026/99/text.pdf
+SHA-256 PDF: f5e25fb17317e16b4c9a918fb20571eae9c4811a7004c4dced702d5a8677d6bf
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2026/99; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 29 stycznia 2026 r.
+Poz. 99
+ROZPORZĄDZENIE
+MINISTRA AKTYWÓW PAŃSTWOWYCH 1)
+z dnia 26 stycznia 2026 r.
+w sprawie wzoru formularza służącego do przedkładania Prezesowi Urzędu Komunikacji Elektronicznej
+sprawozdania z działalności pocztowej oraz wzorów oświadczeń
+Na podstawie art. 43 ust. 7 ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe (Dz. U. z 2025 r. poz. 366, 820 i 1456)
+zarządza się, co następuje:
+§ 1. Rozporządzenie określa wzór formularza służącego do przedkładania Prezesowi Urzędu Komunikacji Elektronicznej sprawozdania z działalności pocztowej, zwanego dalej „formularzem”, wraz z objaśnieniami co do sposobu jego wypełnienia, oraz wzory oświadczeń, o których mowa w art. 43 ust. 5a i 5b ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe,
+zwanej dalej „ustawą”.
+§ 2. 1. Określa się wzór formularza składającego się z następujących części:
+
+„Formularz 00. Sprawozdanie z działalności pocztowej – informacja o operatorze pocztowym i jego zasobach”;
+
+„Formularz 01. Sprawozdanie z działalności pocztowej – usługi powszechne”;
+
+„Formularz 02. Sprawozdanie z działalności pocztowej – usługi wchodzące w zakres usług powszechnych”;
+
+„Formularz 03. Sprawozdanie z działalności pocztowej – przesyłki kurierskie”;
+
+„Formularz 04. Sprawozdanie z działalności pocztowej – inne usługi pocztowe”;
+
+„Formularz 05. Sprawozdanie z działalności pocztowej – dostęp do elementów infrastruktury pocztowej”.
+2. Wzór formularza, o którym mowa w ust. 1, określa załącznik nr 1 do rozporządzenia.
+
+§ 3. 1. Część formularza, o której mowa w § 2 ust. 1 pkt 1, wypełnia operator pocztowy, o którym mowa w art. 43 ust. 1
+ustawy.
+2. Części formularza, o których mowa w § 2 ust. 1 pkt 2 i 6, wypełnia operator wyznaczony i przedkłada jako załącznik
+do części formularza, o której mowa w § 2 ust. 1 pkt 1.
+3. Części formularza, o których mowa w § 2 ust. 1 pkt 3–5, operator pocztowy, o którym mowa w art. 43 ust. 1 ustawy,
+wypełnia odpowiednio do rodzaju wykonywanej działalności pocztowej i przedkłada jako załącznik do części formularza,
+o której mowa w § 2 ust. 1 pkt 1.
+§ 4. 1. Określa się wzór oświadczenia o niewykonywaniu działalności pocztowej.
+2. Wzór oświadczenia, o którym mowa w ust. 1, określa załącznik nr 2 do rozporządzenia.
+
+Minister Aktywów Państwowych kieruje działem administracji rządowej – łączność, na podstawie § 1 ust. 2 pkt 2 rozporządzenia
+Prezesa Rady Ministrów z dnia 25 lipca 2025 r. w sprawie szczegółowego zakresu działania Ministra Aktywów Państwowych
+(Dz. U. poz. 994).
+
+Dziennik Ustaw
+
+Poz. 99
+
+§ 5. 1. Określa się wzór oświadczenia o niepodleganiu obowiązkowi przedkładania sprawozdania z działalności pocztowej.
+2. Wzór oświadczenia, o którym mowa w ust. 1, określa załącznik nr 3 do rozporządzenia.
+§ 6. Rozporządzenie wchodzi w życie z dniem 1 lutego 2026 r.2)
+Minister Aktywów Państwowych: W. Balczun
+
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Administracji i Cyfryzacji z dnia 26 listopada 2013 r. w sprawie wzoru formularza służącego do przedkładania Prezesowi Urzędu Komunikacji Elektronicznej sprawozdania z działalności pocztowej (Dz. U. poz. 1489), które traci moc z dniem wejścia w życie niniejszego rozporządzenia zgodnie z art. 4 ustawy z dnia
+12 września 2025 r. o zmianie ustawy – Prawo pocztowe (Dz. U. poz. 1456).
+
+Ulica
+
+Nr posesji
+
+Nr lokalu
+
+00.01.4.3
+
+00.01.4.4
+
+00.01.4.5
+
+00.01.4.6
+
+Kraj
+
+Lokalny
+
+00.02.2
+
+00.02.3
+
+00.02.4
+
+RAZEM
+
+dolnośląskim
+
+kujawsko-pomorskim
+
+00.04.1.2
+
+w tym w:
+
+Gminy miejskie
+
+Gminy wiejskie
+
+Własne placówki pocztowe
+
+Jaki?
+
+Ogółem
+
+Gminy miejskie
+
+Gminy
+miejsko-wiejskie
+
+Gminy wiejskie
+
+Placówki pocztowe agentów pocztowych
+
+Ogółem
+
+00.04.1.1
+
+00.04.1
+
+00.04
+Placówki pocztowe
+Operator wyznaczony
+
+00.03.1
+
+Gminy
+miejsko-wiejskie
+
+Inny
+
+00.02.4.4
+
+Miasto
+
+00.02.4.3
+
+Liczba etatów
+
+Powiat
+
+00.02.4.2
+
+00.03
+
+Województwo
+
+00.02.4.1
+
+Średnioroczne zatrudnienie
+
+Zagranica
+
+Kraj i zagranica
+
+00.02.1
+
+Rzeczywisty obszar wykonywanej działalności pocztowej
+
+Kod pocztowy
+
+00.01.4.2
+
+Dziennik Ustaw
+
+00.02
+
+Firma
+
+Miejscowość
+
+00.01.4.1
+
+Przynależność do grupy kapitałowej (firma, siedziba i adres jednostki dominującej)
+
+Adres e-mail
+
+00.01.3.3
+
+00.01.4
+
+Nr telefonu
+
+Imię i nazwisko
+
+00.01.3.2
+
+Osoba upoważniona do kontaktów z Urzędem Komunikacji Elektronicznej
+
+Numer w rejestrze operatorów pocztowych
+
+Firma
+
+Operator pocztowy
+
+00.01.3.1
+
+00.01.3
+
+00.01.2
+
+00.01.1
+
+00.01
+
+Formularz 00.
+Sprawozdanie z działalności pocztowej – informacja o operatorze pocztowym i jego zasobach
+Rok objęty sprawozdaniem: .................................
+
+Załączniki do rozporządzenia Ministra Aktywów Państwowych z dnia …………... (Dz. U. poz….)
+Załącznik nr 1
+Załącznik nr 1
+WZÓR
+
+Załączniki do rozporządzenia Ministra Aktywów Państwowych
+z dnia 26 stycznia 2026 r. (Dz. U. poz. 99)
+
+Poz. 99
+
+00.04.1.16
+
+00.04.2.16
+
+automatów do pocztowej obsługi klientów
+
+00.05.2
+
+Uwagi
+
+nadawczych skrzynek pocztowych
+
+00.05.1
+
+00.06
+
+Gminy wiejskie
+
+Własne placówki pocztowe
+
+Gminy miejskie
+i miejsko-wiejskie
+
+Liczba (szt.)
+
+Nadawcze skrzynki pocztowe oraz automaty do pocztowej obsługi klientów
+
+wielkopolskim
+
+zachodniopomorskim
+
+00.04.2.15
+
+00.05
+
+świętokrzyskim
+
+warmińsko-mazurskim
+
+00.04.2.14
+
+śląskim
+
+00.04.2.13
+
+pomorskim
+
+00.04.2.12
+
+podkarpackim
+
+00.04.2.9
+
+00.04.2.11
+
+opolskim
+
+00.04.2.8
+
+podlaskim
+
+mazowieckim
+
+00.04.2.7
+
+00.04.2.10
+
+łódzkim
+
+małopolskim
+
+lubuskim
+
+00.04.2.4
+
+00.04.2.6
+
+lubelskim
+
+00.04.2.3
+
+Ogółem
+
+Gminy wiejskie
+
+Placówki pocztowe agentów pocztowych
+Gminy miejskie
+i miejsko-wiejskie
+
+Ogółem
+
+Dziennik Ustaw
+
+00.04.2.5
+
+dolnośląskim
+
+kujawsko-pomorskim
+
+00.04.2.2
+
+w tym w:
+
+00.04.2.1
+
+00.04.2
+
+RAZEM
+
+wielkopolskim
+
+zachodniopomorskim
+
+00.04.1.15
+
+Pozostali operatorzy pocztowi
+
+świętokrzyskim
+
+warmińsko-mazurskim
+
+00.04.1.14
+
+śląskim
+
+00.04.1.13
+
+pomorskim
+
+00.04.1.12
+
+podkarpackim
+
+00.04.1.9
+
+00.04.1.11
+
+opolskim
+
+00.04.1.8
+
+podlaskim
+
+mazowieckim
+
+00.04.1.7
+
+00.04.1.10
+
+łódzkim
+
+małopolskim
+
+00.04.1.6
+
+lubuskim
+
+00.04.1.4
+
+00.04.1.5
+
+lubelskim
+
+00.04.1.3
+
+Poz. 99
+
+Placówki pocztowe
+
+Własne placówki pocztowe
+
+Placówki pocztowe agentów pocztowych
+
+00.04
+
+Uwagi
+
+Średnioroczne zatrudnienie
+
+00.03
+
+00.06
+
+Jednostki organizacyjne przedsiębiorców pośredniczących na rzecz operatora pocztowego w zawieraniu z nadawcami umów o świadczenie usług pocztowych lub zawierających je w imieniu operatora pocztowego.
+
+Rzeczywisty obszar wykonywania działalności pocztowej
+
+00.02
+
+Nadawcze skrzynki pocztowe oraz automaty do pocztowej obsługi
+klientów
+
+Jednostki organizacyjne operatora pocztowego lub inne wyodrębnione i oznaczone przez operatora pocztowego miejsca, w których można zawrzeć umowę o świadczenie usługi pocztowej lub odebrać przesyłkę
+pocztową lub kwotę pieniężną określoną w przekazie pocztowym.
+
+Przynależność do grupy kapitałowej (firma, siedziba i adres jednostki
+dominującej)
+
+00.01.4
+
+Inne informacje dotyczące działalności pocztowej w okresie sprawozdawczym. Jeśli dotyczą konkretnego pola formularza, wskazuje się jego numer.
+
+Uwzględnia się własne nadawcze skrzynki pocztowe oraz automaty do pocztowej obsługi klientów.
+
+Określone w przeliczeniu na pełne etaty, obliczone zgodnie z przepisami regulującymi prowadzenie działalności gospodarczej na terytorium Rzeczypospolitej Polskiej.
+
+Wpisuje się „1” w jednej wybranej spośród poz. 12 – 15. W przypadku wyboru poz. 15, wpisuje się „1” w jednej wybranej spośród poz. 16 – 19. W przypadku wyboru poz. 19, wpisuje się nazwę obszaru w poz. 20.
+
+Dane jednostki dominującej zgodne z wpisem do właściwego rejestru przedsiębiorców Krajowego Rejestru Sądowego.
+
+Dane osoby upoważnionej do kontaktów z Urzędem Komunikacji Elektronicznej.
+
+Dziennik Ustaw
+
+00.05
+
+Jednostki organizacyjne operatora pocztowego lub agenta pocztowego, w których można zawrzeć umowę o świadczenie usługi pocztowej lub które doręczają adresatom przesyłki pocztowe lub kwoty pieniężne określone
+w przekazach pocztowych, albo inne wyodrębnione i oznaczone przez operatora pocztowego miejsca, w których można zawrzeć umowę o świadczenie usługi pocztowej lub odebrać przesyłkę pocztową lub kwotę
+pieniężną określoną w przekazie pocztowym. Kwalifikacji gmin na gminy miejskie, miejsko-wiejskie i wiejskie dokonuje się zgodnie z rozporządzeniem Rady Ministrów z dnia 15 grudnia 1998 r. w sprawie szczegółowych
+zasad prowadzenia, stosowania i udostępniania krajowego rejestru urzędowego podziału terytorialnego kraju oraz związanych z tym obowiązków organów administracji rządowej i jednostek samorządu terytorialnego (Dz.
+U. poz. 1031, z późn. zm.).
+
+Osoba upoważniona do kontaktów z Urzędem Komunikacji
+Elektronicznej
+
+Numer zgodny z uzyskanym wpisem do rejestru operatorów pocztowych prowadzonego przez Prezesa UKE.
+
+00.01.3
+
+Opis
+
+Numer w rejestrze operatorów pocztowych
+
+Nazwa zgodna z wpisem do właściwego rejestru albo ewidencji przedsiębiorców.
+
+00.01.2
+
+Wskaźnik
+
+Firma
+
+Termin przedłożenia sprawozdania z działalności pocztowej w poprzednim roku – do dnia 31 marca.
+Do formularza 00 dołącza się odpowiednie formularze 01, 02, 03, 04, 05.
+Formularze wypełnia się czytelnie, rzetelnie i prawidłowo pod względem merytorycznym i formalnorachunkowym.
+W formularzach podaje się dane według stanu na dzień 31 grudnia roku objętego sprawozdaniem.
+Jeżeli pole formularza nie dotyczy wykonywanej przez operatora pocztowego działalności, wpisuje się w to pole: „nd.”.
+Jeżeli pole dotyczy prowadzonej przez operatora pocztowego działalności, a brak jest dokładnych danych, podaje się dane szacunkowe i wyjaśnienie w polu „Uwagi”. W przypadku gdy dane szacunkowe nie są możliwe do uzyskania –
+wpisuje się w to pole: „b.d.” i wyjaśnienie w polu „Uwagi”.
+
+Objaśnienia sposobu wypełniania
+
+Data i podpis albo podpisy w przypadku reprezentacji wieloosobowej
+
+00.01.1
+
+Liczba załączników
+
+Poz. 99
+
+Uwagi
+
+Liczba załączników
+
+Data i podpis albo podpisy w przypadku reprezentacji wieloosobowej
+
+00.06
+
+Data i podpis przedsiębiorcy albo pełnomocnika upoważnionego do prowadzenia spraw przedsiębiorcy na podstawie wpisu do rejestru przedsiębiorców w Krajowym Rejestrze Sądowym, Centralnej Ewidencji i Informacji
+o Działalności Gospodarczej lub pełnomocnictwa. W przypadku działania przez pełnomocnika, upoważnionego do prowadzenia spraw przedsiębiorcy wyłącznie w pełnomocnictwie, załącza się oryginał pełnomocnictwa
+lub urzędowo poświadczony odpis pełnomocnictwa wraz z dowodem uiszczenia opłaty skarbowej wymaganej przepisami o opłacie skarbowej.
+
+Podaje się liczbę dokumentów załączonych do formularza 00.
+
+Inne informacje dotyczące działalności pocztowej w okresie sprawozdawczym. Jeśli dotyczą konkretnego pola formularza, wskazuje się jego numer.
+
+Dziennik Ustaw
+Poz. 99
+
+paczki pocztowe
+paczki pocztowe z zadeklarowaną wartością
+potwierdzenia odbioru przesyłki rejestrowanej
+
+01.01.1.6
+
+01.01.1.7
+
+przesyłki dla ociemniałych
+paczki pocztowe
+paczki pocztowe z zadeklarowaną wartością
+potwierdzenia odbioru przesyłki rejestrowanej
+
+01.02.1.4
+
+01.02.1.5
+
+01.02.1.6
+
+01.02.1.7
+
+przesyłki listowe nierejestrowane
+przesyłki polecone
+przesyłki listowe z zadeklarowaną wartością
+przesyłki dla ociemniałych
+paczki pocztowe
+paczki pocztowe z zadeklarowaną wartością
+
+01.02.2.1
+
+01.02.2.2
+
+01.02.2.3
+
+01.02.2.4
+
+01.02.2.5
+
+01.02.2.6
+
+w tym:
+
+RAZEM
+
+przesyłki listowe z zadeklarowaną wartością
+
+01.02.1.3
+
+Przesyłki pocztowe nadesłane z zagranicy
+
+przesyłki polecone
+
+01.02.2
+
+przesyłki listowe nierejestrowane
+
+01.02.1.2
+
+w tym:
+
+RAZEM
+
+Liczba (szt.)
+
+Liczba (szt.)
+
+Liczba (szt.)
+
+Przychody (PLN)
+
+Przychody (PLN)
+
+Przychody (PLN)
+
+0,00
+
+0,00
+
+0,00
+
+Dziennik Ustaw
+
+01.02.1.1
+
+01.02.1
+
+przesyłki dla ociemniałych
+
+01.01.1.4
+
+01.01.1.5
+
+Przesyłki pocztowe nadane za granicę
+
+przesyłki listowe z zadeklarowaną wartością
+
+01.01.1.3
+
+01.02
+
+przesyłki polecone
+
+przesyłki listowe nierejestrowane
+
+w tym:
+
+RAZEM
+
+01.01.1.1
+
+Obrót zagraniczny
+
+Obrót krajowy
+
+01.01.1.2
+
+01.01.1
+
+01.01
+
+Formularz 01.
+Sprawozdanie z działalności pocztowej – usługi powszechne
+Rok objęty sprawozdaniem: .................................
+
+Poz. 99
+
+utrata paczki pocztowej
+utrata przesyłki z zadeklarowaną wartością
+ubytek zawartości przesyłki poleconej
+
+ubytek zawartości paczki pocztowej
+ubytek zawartości przesyłki z zadeklarowaną wartością
+uszkodzenie przesyłki poleconej
+
+uszkodzenie paczki pocztowej
+uszkodzenie zawartości przesyłki z zadeklarowaną wartością
+
+01.03.1.4
+
+01.03.1.5
+
+01.03.1.7
+
+01.03.1.8
+
+utrata paczki pocztowej
+utrata przesyłki z zadeklarowaną wartością
+ubytek zawartości przesyłki poleconej
+
+ubytek zawartości paczki pocztowej
+ubytek zawartości przesyłki z zadeklarowaną wartością
+uszkodzenie przesyłki poleconej
+
+uszkodzenie paczki pocztowej
+uszkodzenie zawartości przesyłki z zadeklarowaną wartością
+
+01.03.2.2
+
+01.03.2.4
+
+01.03.2.5
+
+01.03.2.7
+
+01.03.2.8
+
+Wysokość (PLN)
+
+zwrócenie przesyłki rejestrowanej z uwagi na nieprawidłowo wskazany powód
+inne
+
+01.03.2.13
+
+01.03.2.14
+
+Uwagi
+
+zwrócenie przesyłki rejestrowanej niezgodnie z terminem
+
+01.04
+
+nieprawidłowe wypełnienie dokumentu potwierdzającego odbiór przesyłki rejestrowanej
+
+01.03.2.11
+
+01.03.2.12
+
+doręczenie przesyłki listowej rejestrowanej najszybszej kategorii w terminie późniejszym niż w 4 dniu
+po dniu nadania
+
+01.03.2.10
+
+01.03.2.9
+
+01.03.2.6
+
+01.03.2.3
+
+utrata przesyłki poleconej
+
+01.03.2.1
+
+w tym:
+
+RAZEM
+
+Wypłacone odszkodowania
+
+inne
+
+01.03.1.14
+
+Odrzucone
+
+0,00
+
+Dziennik Ustaw
+
+01.03.2
+
+zwrócenie przesyłki rejestrowanej z uwagi na nieprawidłowo wskazany powód
+
+01.03.1.13
+
+zwrócenie przesyłki rejestrowanej niezgodnie z terminem
+
+nieprawidłowe wypełnienie dokumentu potwierdzającego odbiór przesyłki rejestrowanej
+
+01.03.1.12
+
+01.03.1.11
+
+doręczenie przesyłki listowej rejestrowanej najszybszej kategorii
+w terminie późniejszym niż w 4 dniu po dniu nadania
+
+Liczba (szt.)
+
+Uwzględnione
+
+01.03.1.10
+
+01.03.1.9
+
+01.03.1.6
+
+01.03.1.3
+
+utrata przesyłki poleconej
+
+01.03.1.2
+
+w tym:
+
+RAZEM
+
+Złożone reklamacje
+
+Złożone reklamacje, sposób ich rozpatrzenia oraz wypłacone odszkodowania
+
+01.03.1.1
+
+01.03.1
+
+01.03
+
+Poz. 99
+
+Wskaźnik
+
+Przesyłki dla ociemniałych
+
+Przesyłki listowe z zadeklarowaną wartością
+
+Przesyłki polecone
+
+Przesyłki listowe nierejestrowane
+
+Przychody
+
+Opis
+
+Przesyłki pocztowe z korespondencją lub druki, o masie do 7000 g, w których informacja jest utrwalona pismem wypukłym lub na innym nośniku dostępnym do odczytu przez
+niewidomych lub ociemniałych, nadaną w sposób umożliwiający sprawdzenie zawartości, realizowane w ramach obowiązku świadczenia usług powszechnych.
+
+Przesyłki listowe rejestrowane (przyjęte za pokwitowaniem przyjęcia i doręczane za pokwitowaniem odbioru), za których utratę, ubytek zawartości lub uszkodzenie operator
+pocztowy ponosi odpowiedzialność do wysokości wartości przesyłki podanej przez nadawcę, o wadze do 2000 g i wymiarach określonych w art. 45 ust. 1 pkt 1 lit. a ustawy,
+realizowane w ramach obowiązku świadczenia usług powszechnych.
+
+Przesyłki listowe rejestrowane (przyjęte za pokwitowaniem przyjęcia i doręczane za pokwitowaniem odbioru), przemieszczane i doręczane w sposób zabezpieczający je
+przed utratą, ubytkiem zawartości lub uszkodzeniem, o wadze do 2000 g i wymiarach określonych w art. 45 ust. 1 pkt 1 lit. a ustawy, realizowane w ramach obowiązku
+świadczenia usług powszechnych.
+
+Przesyłki listowe (przesyłki z korespondencją lub druki, z wyłączeniem przesyłek reklamowych), o wadze do 2000 g i wymiarach określonych w art. 45 ust. 1 pkt 1 lit. a
+ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe (Dz. U. z 2025 r. poz. 366, z późn. zm.) (dalej "ustawa"), niebędące przesyłkami rejestrowanymi, realizowane w
+ramach obowiązku świadczenia usług powszechnych.
+
+Uzyskane w okresie sprawozdawczym przychody netto obejmujące kwoty należne z tytułu sprzedaży usług, skorygowane o należne dopłaty i udzielone rabaty oraz
+bonifikaty.
+
+01.02.1.4
+
+01.01.1.4
+
+01.02.2.3
+
+01.02.1.3
+
+01.01.1.3
+
+01.02.2.2
+
+01.02.1.2
+
+01.01.1.2
+
+01.02.2.1
+
+01.02.1.1
+
+01.01.1.1
+
+01.02
+
+Termin przedłożenia sprawozdania z działalności pocztowej w poprzednim roku – do dnia 31 marca.
+Do formularza 00 dołącza się odpowiednie formularze 01, 02, 03, 04, 05.
+Formularze wypełnia się czytelnie, rzetelnie i prawidłowo pod względem merytorycznym i formalnorachunkowym.
+W formularzach podaje się dane według stanu na dzień 31 grudnia roku objętego sprawozdaniem.
+Jeżeli pole formularza nie dotyczy wykonywanej przez operatora pocztowego działalności, wpisuje się w to pole: „nd.”.
+Jeżeli pole dotyczy prowadzonej przez operatora pocztowego działalności, a brak jest dokładnych danych, podaje się dane szacunkowe i wyjaśnienie w polu „Uwagi”. W przypadku gdy dane szacunkowe
+nie są możliwe do uzyskania, wpisuje się w to pole: „b.d.” i wyjaśnienie w polu „Uwagi”.
+
+Objaśnienia sposobu wypełniania
+
+Dziennik Ustaw
+
+01.01
+
+Data i podpis albo podpisy w przypadku reprezentacji wieloosobowej
+
+Poz. 99
+
+Dokumenty potwierdzające odbiór przesyłek rejestrowanych (przyjętych za pokwitowaniem przyjęcia i doręczanych za pokwitowaniem odbioru), realizowanych w ramach
+obowiązku świadczenia usług powszechnych.
+
+Uwzględnia się reklamacje dotyczące usług powszechnych według stanu istniejącego na dzień 31 grudnia danego roku. Przy wartości odszkodowań uwzględnia się odsetki,
+o których mowa w art. 88 ust. 5 ustawy.
+
+Inne informacje dotyczące sprzedaży usług powszechnych w ujęciu ilościowym i wartościowym w okresie sprawozdawczym. Jeśli dotyczą konkretnego pola formularza,
+wskazuje się jego numer.
+
+Data i podpis przedsiębiorcy albo pełnomocnika upoważnionego do prowadzenia spraw przedsiębiorcy na podstawie wpisu do rejestru przedsiębiorców w Krajowym
+Rejestrze Sądowym, Centralnej Ewidencji i Informacji o Działalności Gospodarczej lub pełnomocnictwa. W przypadku działania przez pełnomocnika, upoważnionego do
+prowadzenia spraw przedsiębiorcy wyłącznie w pełnomocnictwie, załącza się oryginał pełnomocnictwa lub urzędowo poświadczony odpis pełnomocnictwa wraz z dowodem
+uiszczenia opłaty skarbowej wymaganej przepisami o opłacie skarbowej.
+
+Paczki pocztowe
+
+Paczki pocztowe z zadeklarowaną wartością
+
+Potwierdzenia odbioru przesyłki rejestrowanej
+
+Złożone reklamacje, sposób ich rozpatrzenia oraz wypłacone
+odszkodowania
+
+Uwagi
+
+Data i podpis albo podpisy w przypadku reprezentacji wieloosobowej
+
+01.02.1.5
+01.02.2.5
+
+01.02.1.6
+01.02.2.6
+
+01.01.1.7
+
+01.03
+
+01.04
+
+01.02.1.7
+
+Paczki pocztowe z zadeklarowaną wartością
+
+01.01.1.6
+
+Paczki pocztowe o masie do 20 000 g i wymiarach określonych w art. 45 ust. 1 pkt 1 lit. c ustawy, za których utratę, ubytek zawartości lub uszkodzenie operator pocztowy
+ponosi odpowiedzialność do wysokości wartości przesyłki podanej przez nadawcę, realizowane w ramach obowiązku świadczenia usług powszechnych, w tym w ramach
+obowiązków wynikających z międzynarodowych przepisów pocztowych, o których mowa w art. 3 pkt. 7 ustawy.
+
+Przesyłki rejestrowane, niebędące przesyłkami listowymi, o masie do 20 000 g i wymiarach określonych w art. 45 ust. 1 pkt 1 lit. c ustawy, realizowane w ramach obowiązku
+świadczenia usług powszechnych, w tym w ramach obowiązków wynikających z międzynarodowych przepisów pocztowych, o których mowa w art. 3 pkt. 7 ustawy.
+
+Paczki pocztowe o masie do 10 000 g i wymiarach określonych w art. 45 ust. 1 pkt 1 lit. c ustawy, za których utratę, ubytek zawartości lub uszkodzenie operator pocztowy
+ponosi odpowiedzialność do wysokości wartości przesyłki podanej przez nadawcę, realizowane w ramach obowiązku świadczenia usług powszechnych.
+
+Paczki pocztowe
+
+Przesyłki rejestrowane, niebędące przesyłkami listowymi, o masie do 10 000 g i wymiarach określonych w art. 45 ust. 1 pkt 1 lit. c ustawy, realizowane w ramach obowiązku
+świadczenia usług powszechnych.
+
+Przesyłki pocztowe z korespondencją lub druki, o masie do 7000 g, w których informacja jest utrwalona pismem wypukłym lub na innym nośniku dostępnym do odczytu przez
+niewidomych lub ociemniałych, nadaną w sposób umożliwiający sprawdzenie zawartości, realizowane w ramach obowiązku świadczenia usług powszechnych.
+
+01.01.1.5
+
+01.02.2.4
+
+Przesyłki dla ociemniałych
+
+Dziennik Ustaw
+– 10 –
+Poz. 99
+
+potwierdzenia odbioru przesyłki rejestrowanej
+
+02.01.1.4
+
+02.02.1.4
+
+utrata przesyłki pocztowej
+ubytek zawartości przesyłki pocztowej
+
+02.03.1.2
+
+w tym:
+
+RAZEM
+
+Złożone reklamacje
+
+02.03.1.1
+
+02.03.1
+
+Złożone reklamacje, sposób ich rozpatrzenia oraz wypłacone odszkodowania
+
+paczki pocztowe
+
+02.02.2.3
+
+02.03
+
+przesyłki listowe
+przesyłki dla ociemniałych
+
+02.02.2.1
+
+02.02.2.2
+
+w tym:
+
+RAZEM
+
+paczki pocztowe
+potwierdzenia odbioru przesyłki rejestrowanej
+
+02.02.1.3
+
+Przesyłki pocztowe nadesłane z zagranicy – przyjęte na granicy
+
+Uwzględnione
+
+Liczba (szt.)
+
+Liczba (szt.)
+
+Liczba (szt.)
+
+Odrzucone
+
+Przychody (PLN)
+
+Przychody (PLN)
+
+Przychody (PLN)
+
+0,00
+
+0,00
+
+0,00
+
+Dziennik Ustaw
+
+02.02.2
+
+przesyłki listowe
+przesyłki dla ociemniałych
+
+02.02.1.1
+
+w tym:
+
+RAZEM
+
+02.02.1.2
+
+02.02.1
+
+paczki pocztowe
+
+02.01.1.3
+
+Przesyłki pocztowe nadane za granicę – przyjęte od nadawców
+
+02.02
+
+przesyłki listowe
+
+przesyłki dla ociemniałych
+
+w tym:
+
+RAZEM
+
+02.01.1.2
+
+Obrót zagraniczny
+
+Obrót krajowy – przesyłki pocztowe przyjęte od nadawców
+
+02.01.1.1
+
+02.01.1.
+
+02.01
+
+Formularz 02.
+Sprawozdanie z działalności pocztowej – usługi wchodzące w zakres usług powszechnych
+Rok objęty sprawozdaniem: .................................
+
+– 11 –
+Poz. 99
+
+uszkodzenie przesyłki pocztowej
+
+opóźnienie w doręczeniu przesyłki pocztowej w stosunku do gwarantowanego terminu doręczenia
+
+nieprawidłowe wypełnienie dokumentu potwierdzającego odbiór przesyłki rejestrowanej
+
+02.03.1.5
+
+uszkodzenie przesyłki pocztowej
+
+opóźnienie w doręczeniu przesyłki pocztowej w stosunku do gwarantowanego terminu doręczenia
+
+nieprawidłowe wypełnienie dokumentu potwierdzającego odbiór przesyłki rejestrowanej
+
+02.03.2.3
+
+02.03.2.4
+
+02.03.2.5
+
+Liczba (szt.)
+
+Wysokość (PLN)
+
+– 12 –
+
+Termin przedłożenia sprawozdania z działalności pocztowej w poprzednim roku – do dnia 31 marca.
+
+Objaśnienia sposobu wypełniania
+
+Data i podpis albo podpisy w przypadku reprezentacji wieloosobowej
+
+inne
+
+02.03.2.8
+
+0,00
+
+Dziennik Ustaw
+
+02.04
+
+zwrócenie przesyłki rejestrowanej niezgodnie z terminem
+
+zwrócenie przesyłki rejestrowanej z uwagi na nieprawidłowo wskazany powód
+
+02.03.2.7
+
+02.03.2.6
+
+Uwagi
+
+utrata przesyłki pocztowej
+ubytek zawartości przesyłki pocztowej
+
+02.03.2.2
+
+02.03.2.1
+
+w tym:
+
+RAZEM
+
+Wypłacone odszkodowania
+
+inne
+
+02.03.1.8
+
+02.03.2
+
+zwrócenie przesyłki rejestrowanej niezgodnie z terminem
+
+zwrócenie przesyłki rejestrowanej z uwagi na nieprawidłowo wskazany powód
+
+02.03.1.6
+
+02.03.1.7
+
+02.03.1.4
+
+02.03.1.3
+
+Poz. 99
+
+Potwierdzenia odbioru przesyłki rejestrowanej
+
+Opis
+
+Uwzględnia się reklamacje dotyczące usług wchodzących w zakres usług powszechnych według stanu istniejącego na dzień 31 grudnia danego roku. Przy wartości
+odszkodowań uwzględnia się odsetki, o których mowa w art. 88 ust. 5 ustawy.
+
+Inne informacje dotyczące sprzedaży usług wchodzących w zakres usług powszechnych w ujęciu ilościowym i wartościowym w okresie sprawozdawczym. Jeśli dotyczą
+konkretnego pola formularza, wskazuje się jego numer.
+
+Data i podpis przedsiębiorcy albo pełnomocnika upoważnionego do prowadzenia spraw przedsiębiorcy na podstawie wpisu do rejestru przedsiębiorców w Krajowym
+Rejestrze Sądowym, Centralnej Ewidencji i Informacji o Działalności Gospodarczej lub pełnomocnictwa. W przypadku działania przez pełnomocnika, upoważnionego do
+prowadzenia spraw przedsiębiorcy wyłącznie w pełnomocnictwie, załącza się oryginał pełnomocnictwa lub urzędowo poświadczony odpis pełnomocnictwa wraz z dowodem
+uiszczenia opłaty skarbowej wymaganej przepisami o opłacie skarbowej.
+
+Złożone reklamacje, sposób ich rozpatrzenia oraz wypłacone
+odszkodowania
+
+Uwagi
+
+Data i podpis albo podpisy w przypadku reprezentacji wieloosobowej
+
+02.04
+
+Dokumenty potwierdzające odbiór przesyłek rejestrowanych (przyjętych za pokwitowaniem przyjęcia i doręczanych za pokwitowaniem odbioru).
+
+Przesyłki rejestrowane nadesłane z zagranicy, niebędące przesyłkami listowymi, o masie do 20 000 g i wymiarach określonych w art. 45 ust. 1 pkt 1 lit. c ustawy, w tym
+paczki pocztowe z zadeklarowaną wartością, czyli paczki pocztowe, za których utratę, ubytek zawartości lub uszkodzenie operator pocztowy ponosi odpowiedzialność do
+wysokości wartości przesyłki podanej przez nadawcę.
+
+Przesyłki rejestrowane, niebędące przesyłkami listowymi, o masie do 10 000 g i wymiarach określonych w art. 45 ust. 1 pkt 1 lit. c ustawy, w tym paczki pocztowe z
+zadeklarowaną wartością, czyli paczki pocztowe, za których utratę, ubytek zawartości lub uszkodzenie operator pocztowy ponosi odpowiedzialność do wysokości wartości
+przesyłki podanej przez nadawcę.
+
+Przesyłki pocztowe z korespondencją lub druki, o masie do 7000 g, w których informacja jest utrwalona pismem wypukłym lub na innym nośniku dostępnym do odczytu przez
+niewidomych lub ociemniałych, nadaną w sposób umożliwiający sprawdzenie zawartości.
+
+Przesyłki z korespondencją lub druki, z wyłączeniem przesyłek reklamowych, o wadze do 2000 g i wymiarach określonych w art. 45 ust. 1 pkt 1 lit. a ustawy, w tym:
+1) przesyłki polecone, czyli przesyłki listowe rejestrowane (przyjęte za pokwitowaniem przyjęcia i doręczane za pokwitowaniem odbioru), przemieszczane i doręczane w
+sposób zabezpieczający je przed utratą, ubytkiem zawartości lub uszkodzeniem,
+2) przesyłki listowe z zadeklarowaną wartością, czyli przesyłki listowe rejestrowane (przyjęte za pokwitowaniem przyjęcia i doręczane za pokwitowaniem odbioru), za których
+utratę, ubytek zawartości lub uszkodzenie operator pocztowy ponosi odpowiedzialność do wysokości wartości przesyłki podanej przez nadawcę.
+
+Uzyskane w okresie sprawozdawczym przychody netto obejmujące kwoty należne z tytułu sprzedaży usług, bez należnego podatku od towarów i usług (VAT), skorygowane
+o należne dopłaty i udzielone rabaty oraz bonifikaty.
+
+02.03
+
+02.02.1.4
+
+02.01.1.4
+
+Wskaźnik
+
+Paczki pocztowe
+
+Paczki pocztowe
+
+Przesyłki dla ociemniałych
+
+Przesyłki listowe
+
+Przychody
+
+02.02.2.3
+
+02.02.1.3
+
+02.01.1.3
+
+Dziennik Ustaw
+
+02.02.2.2
+
+02.02.1.2
+
+02.01.1.2
+
+02.02.2.1
+
+02.02.1.1
+
+02.01.1.1
+
+02.02
+
+02.01
+
+Do formularza 00 dołącza się odpowiednie formularze 01, 02, 03, 04, 05.
+Formularze wypełnia się czytelnie, rzetelnie i prawidłowo pod względem merytorycznym i formalnorachunkowym.
+W formularzach podaje się dane według stanu na dzień 31 grudnia roku objętego sprawozdaniem.
+Jeżeli pole formularza nie dotyczy wykonywanej przez operatora pocztowego działalności, wpisuje się w to pole: „nd.”.
+Jeżeli pole dotyczy prowadzonej przez operatora pocztowego działalności, a brak jest dokładnych danych, podaje się dane szacunkowe i wyjaśnienie w polu „Uwagi”. W przypadku gdy dane szacunkowe
+nie są możliwe do uzyskania, wpisuje się w to pole: „b.d.” i wyjaśnienie w polu „Uwagi”.
+
+– 13 –
+Poz. 99
+
+inne
+
+03.02.1.8
+
+Wysokość (PLN)
+
+uszkodzenie przesyłki kurierskiej
+opóźnienie w doręczeniu przesyłki kurierskiej w stosunku do gwarantowanego terminu doręczenia
+
+nieprawidłowe wypełnienie dokumentu potwierdzającego odbiór przesyłki kurierskiej
+zwrócenie przesyłki kurierskiej niezgodnie z terminem
+
+zwrócenie przesyłki kurierskiej z uwagi na nieprawidłowo wskazany powód
+inne
+
+03.02.2.3
+
+03.02.2.5
+
+03.02.2.6
+
+03.02.2.7
+
+03.02.2.8
+
+03.02.2.4
+
+utrata przesyłki kurierskiej
+ubytek zawartości przesyłki kurierskiej
+
+03.02.2.2
+
+w tym:
+
+RAZEM
+
+03.02.2.1
+
+03.02.2
+
+zwrócenie przesyłki kurierskiej z uwagi na nieprawidłowo wskazany powód
+
+03.02.1.7
+
+Wypłacone odszkodowania
+
+zwrócenie przesyłki kurierskiej niezgodnie z terminem
+
+03.02.1.6
+
+nieprawidłowe wypełnienie dokumentu potwierdzającego odbiór przesyłki kurierskiej
+
+03.02.1.5
+
+Odrzucone
+
+0,00
+
+Przychody (PLN)
+0,00
+
+Dziennik Ustaw
+
+03.02.1.4
+
+uszkodzenie przesyłki kurierskiej
+opóźnienie w doręczeniu przesyłki kurierskiej w stosunku do gwarantowanego terminu doręczenia
+
+03.02.1.3
+
+utrata przesyłki kurierskiej
+ubytek zawartości przesyłki kurierskiej
+
+Liczba (szt.)
+
+Uwzględnione
+
+03.02.1.2
+
+w tym:
+
+RAZEM
+
+Złożone reklamacje
+
+Liczba (szt.)
+
+03.02.1.1
+
+03.02.1
+
+Złożone reklamacje, sposób ich rozpatrzenia oraz wypłacone odszkodowania
+
+przesyłki kurierskie nadesłane z zagranicy – przyjęte na granicy
+
+03.01.1.3
+
+03.02
+
+obrót krajowy – przesyłki kurierskie przyjęte od nadawców
+
+przesyłki kurierskie nadane za granicę – przyjęte od nadawców
+
+w tym:
+
+RAZEM
+
+03.01.1.2
+
+Obrót krajowy i zagraniczny
+
+03.01.1.1
+
+03.01.1
+
+03.01
+
+Formularz 03.
+Sprawozdanie z działalności pocztowej – przesyłki kurierskie
+Rok objęty sprawozdaniem: .................................
+
+– 14 –
+Poz. 99
+
+Objaśnienia sposobu wypełniania
+
+Data i podpis albo podpisy w przypadku reprezentacji wieloosobowej
+
+Uzyskane w okresie sprawozdawczym przychody netto obejmujące kwoty należne z tytułu sprzedaży usług, bez należnego podatku od towarów i usług (VAT), skorygowane
+o należne dopłaty i udzielone rabaty oraz bonifikaty.
+
+Uwzględnia się reklamacje dotyczące przesyłek kurierskich według stanu istniejącego na dzień 31 grudnia danego roku. Przy wartości odszkodowań uwzględnia się odsetki,
+o których mowa w art. 88 ust. 5 ustawy.
+
+Przychody
+
+Złożone reklamacje, sposób ich rozpatrzenia oraz wypłacone
+odszkodowania
+
+03.02
+
+Przesyłka kurierska - przesyłka listowa będąca przesyłką rejestrowaną lub paczką pocztową, przyjmowaną, sortowaną, przemieszczaną i doręczaną w sposób łącznie
+zapewniający:
+a) rejestrację dnia i godziny nadania przesyłki pocztowej,
+b) śledzenie przesyłki pocztowej od momentu nadania do momentu doręczenia,
+c) doręczenie przesyłki pocztowej w gwarantowanym terminie określonym w regulaminie świadczenia usług pocztowych lub w umowach o świadczenie usług pocztowych,
+d) doręczenie przesyłki pocztowej adresatowi lub osobie uprawnionej do odbioru w miejscu określonym przez nadawcę lub uzgodnionym z adresatem, w sposób
+zapewniający rejestrację dnia i godziny doręczenia przesyłki pocztowej.
+
+Opis
+
+03.01
+
+Wskaźnik
+
+Przesyłki kurierskie
+
+Termin przedłożenia sprawozdania z działalności pocztowej w poprzednim roku – do dnia 31 marca.
+Do formularza 00 dołącza się odpowiednie formularze 01, 02, 03, 04, 05.
+Formularze wypełnia się czytelnie, rzetelnie i prawidłowo pod względem merytorycznym i formalnorachunkowym.
+W formularzach podaje się dane według stanu na dzień 31 grudnia roku objętego sprawozdaniem.
+Jeżeli pole formularza nie dotyczy wykonywanej przez operatora pocztowego działalności, wpisuje się w to pole: „nd.”.
+Jeżeli pole dotyczy prowadzonej przez operatora pocztowego działalności, a brak jest dokładnych danych, podaje się dane szacunkowe i wyjaśnienie w polu „Uwagi”. W przypadku gdy dane szacunkowe
+nie są możliwe do uzyskania, wpisuje się w to pole: „b.d.” i wyjaśnienie w polu„Uwagi”.
+
+Uwagi
+
+Dziennik Ustaw
+
+03.03
+
+– 15 –
+Poz. 99
+
+Uwzględnia się reklamacje dotyczące przesyłek kurierskich według stanu istniejącego na dzień 31 grudnia danego roku. Przy wartości odszkodowań uwzględnia się odsetki,
+o których mowa w art. 88 ust. 5 ustawy.
+
+Inne informacje dotyczące sprzedaży przesyłek kurierskich w ujęciu ilościowym i wartościowym w okresie sprawozdawczym. Jeśli dotyczą konkretnego pola formularza,
+wskazuje się jego numer.
+
+Data i podpis przedsiębiorcy albo pełnomocnika upoważnionego do prowadzenia spraw przedsiębiorcy na podstawie wpisu do rejestru przedsiębiorców w Krajowym
+Rejestrze Sądowym, Centralnej Ewidencji i Informacji o Działalności Gospodarczej lub pełnomocnictwa. W przypadku działania przez pełnomocnika, upoważnionego do
+prowadzenia spraw przedsiębiorcy wyłącznie w pełnomocnictwie, załącza się oryginał pełnomocnictwa lub urzędowo poświadczony odpis pełnomocnictwa wraz z dowodem
+uiszczenia opłaty skarbowej wymaganej przepisami o opłacie skarbowej.
+
+Złożone reklamacje, sposób ich rozpatrzenia oraz wypłacone
+odszkodowania
+
+Uwagi
+
+Data i podpis albo podpisy w przypadku reprezentacji wieloosobowej
+
+03.02
+
+03.03
+
+Dziennik Ustaw
+– 16 –
+Poz. 99
+
+przekazy pocztowe
+przesyłki reklamowe
+
+druki bezadresowe
+przesyłki pocztowe przesłane przy wykorzystaniu środków komunikacji elektronicznej
+
+04.01.1.5
+
+04.01.1.6
+
+przesyłki reklamowe
+druki bezadresowe
+
+przesyłki pocztowe przesłane przy wykorzystaniu środków komunikacji elektronicznej
+
+04.02.1.5
+
+04.02.1.6
+
+04.02.1.7
+
+Przesyłki pocztowe nadesłane z zagranicy – przyjęte na granicy
+
+prowadzenie punktów wymiany korespondencji
+
+przekazy pocztowe
+
+04.02.2
+
+potwierdzenia odbioru przesyłki rejestrowanej
+
+04.02.1.3
+
+04.02.1.4
+
+przesyłki listowe
+paczki pocztowe
+
+04.02.1.1
+
+w tym:
+
+RAZEM
+
+04.02.1.2
+
+04.02.1
+
+Przesyłki pocztowe nadane za granicę – przyjęte od nadawców
+
+prowadzenie punktów wymiany korespondencji
+
+04.01.3
+
+Liczba (szt.)
+
+Liczba
+
+Liczba (szt.)
+
+Liczba
+
+Liczba (szt.)
+
+Przychody (PLN)
+
+Przychody (PLN)
+
+Przychody (PLN)
+
+Przychody (PLN)
+
+Przychody (PLN)
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+Dziennik Ustaw
+
+04.02
+
+przyjęcie zgłoszenia o zmianie adresu
+
+04.01.2
+
+Obrót zagraniczny
+
+potwierdzenia odbioru przesyłki rejestrowanej
+
+04.01.1.3
+
+04.01.1.4
+
+04.01.1.7
+
+przesyłki listowe
+paczki pocztowe
+
+w tym:
+
+RAZEM
+
+04.01.1.1
+
+Obrót krajowy – przesyłki pocztowe przyjęte od nadawców
+
+04.01.1.2
+
+04.01.1
+
+04.01
+
+Formularz 04.
+Sprawozdanie z działalności pocztowej – inne usługi pocztowe
+Rok objęty sprawozdaniem: .................................
+
+– 17 –
+Poz. 99
+
+uszkodzenie przesyłki pocztowej
+
+opóźnienie w doręczeniu przesyłki pocztowej w stosunku do gwarantowanego terminu doręczenia
+
+nieprawidłowe wypełnienie dokumentu potwierdzającego odbiór przesyłki rejestrowanej
+
+04.03.1.3
+
+04.03.1.4
+
+zwrócenie przesyłki rejestrowanej niezgodnie z terminem
+
+zwrócenie przesyłki rejestrowanej z uwagi na nieprawidłowo wskazany powód
+
+niedoręczenie przez operatora wyznaczonego kwoty pieniężnej określonej w przekazie pocztowym,
+o którym mowa w art. 15 ust. 1 pkt 3 ustawy
+
+04.03.2.8
+
+nieprawidłowe wypełnienie dokumentu potwierdzającego odbiór przesyłki rejestrowanej
+
+04.03.2.5
+
+04.03.2.6
+
+04.03.2.7
+
+uszkodzenie przesyłki pocztowej
+
+opóźnienie w doręczeniu przesyłki pocztowej w stosunku do gwarantowanego terminu doręczenia
+
+04.03.2.3
+
+04.03.2.4
+
+utrata przesyłki pocztowej
+ubytek zawartości przesyłki pocztowej
+
+04.03.2.1
+
+04.03.2.2
+
+w tym:
+
+RAZEM
+
+Wypłacone odszkodowania
+
+inne
+
+04.03.1.9
+
+04.03.2
+
+niedoręczenie przez operatora wyznaczonego kwoty pieniężnej określonej w przekazie pocztowym,
+o którym mowa w art. 15 ust. 1 pkt 3 ustawy
+
+04.03.1.8
+
+zwrócenie przesyłki rejestrowanej niezgodnie z terminem
+
+zwrócenie przesyłki rejestrowanej z uwagi na nieprawidłowo wskazany powód
+
+04.03.1.6
+
+04.03.1.7
+
+Liczba (szt.)
+
+Uwzględnione
+
+Liczba
+
+Odrzucone
+
+Wysokość (PLN)
+
+0,00
+
+Przychody (PLN)
+0,00
+
+0,00
+
+Dziennik Ustaw
+
+04.03.1.5
+
+utrata przesyłki pocztowej
+ubytek zawartości przesyłki pocztowej
+
+04.03.1.1
+
+w tym:
+
+RAZEM
+
+Złożone reklamacje
+
+Złożone reklamacje, sposób ich rozpatrzenia oraz wypłacone odszkodowania
+
+prowadzenie punktów wymiany korespondencji
+
+04.03.1.2
+
+04.03.1
+
+04.03
+
+04.02.4
+
+druki bezadresowe
+
+przesyłki pocztowe przesłane przy wykorzystaniu środków komunikacji elektronicznej
+
+04.02.3.5
+
+04.02.3.6
+
+przekazy pocztowe
+przesyłki reklamowe
+
+04.02.3.3
+
+04.02.3.4
+
+przesyłki listowe
+paczki pocztowe
+
+04.02.3.1
+
+w tym:
+
+RAZEM
+
+04.02.3.2
+
+04.02.3
+
+– 18 –
+Poz. 99
+
+Objaśnienia sposobu wypełniania
+
+Data i podpis albo podpisy w przypadku reprezentacji wieloosobowej
+
+04.02.3.1
+
+04.02.1.1
+
+04.01.1.1
+
+04.02
+
+Przesyłki listowe
+
+Przychody
+
+Wskaźnik
+
+Przesyłki z korespondencją lub druki z wyłączeniem przesyłek reklamowych, o wadze do 2000 g i wymiarach większych od określonych w art. 45 ust. 1 pkt 1 lit. a ustawy, a
+także o wadze powyżej 2000 g, w tym:
+1) przesyłki polecone, czyli przesyłki listowe rejestrowane (przyjęte za pokwitowaniem przyjęcia i doręczane za pokwitowaniem odbioru), przemieszczane i doręczane w
+sposób zabezpieczający je przed utratą, ubytkiem zawartości lub uszkodzeniem,
+2) przesyłki listowe z zadeklarowaną wartością, czyli przesyłki listowe rejestrowane (przyjęte za pokwitowaniem przyjęcia i doręczane za pokwitowaniem odbioru), za których
+utratę, ubytek zawartości lub uszkodzenie operator pocztowy ponosi odpowiedzialność do wysokości wartości przesyłki podanej przez nadawcę.
+
+Uzyskane w okresie sprawozdawczym przychody netto obejmujące kwoty należne z tytułu sprzedaży usług, bez należnego podatku od towarów i usług (VAT), skorygowane
+o należne dopłaty i udzielone rabaty oraz bonifikaty.
+
+Opis
+
+Termin przedłożenia sprawozdania z działalności pocztowej w poprzednim roku – do dnia 31 marca.
+Do formularza 00 dołącza się odpowiednie formularze 01, 02, 03, 04, 05.
+Formularze wypełnia się czytelnie, rzetelnie i prawidłowo pod względem merytorycznym i formalnorachunkowym.
+W formularzach podaje się dane według stanu na dzień 31 grudnia roku objętego sprawozdaniem.
+Jeżeli pole formularza nie dotyczy wykonywanej przez operatora pocztowego działalności, wpisuje się w to pole: „nd.”.
+Jeżeli pole dotyczy prowadzonej przez operatora pocztowego działalności, a brak jest dokładnych danych, podaje się dane szacunkowe i wyjaśnienie w polu „Uwagi”. W przypadku gdy dane szacunkowe
+nie są możliwe do uzyskania, wpisuje się w to pole: „b.d.” i wyjaśnienie w polu „Uwagi”.
+
+Uwagi
+
+inne
+
+Dziennik Ustaw
+
+04.01
+
+04.04
+
+04.03.2.9
+
+– 19 –
+Poz. 99
+
+Uwzględnia się reklamacje dotyczące innych usług pocztowych według stanu istniejącego na dzień 31 grudnia danego roku. Przy wartości odszkodowań uwzględnia się
+odsetki, o których mowa w art. 88 ust. 5 ustawy.
+
+Uwzględnia się reklamacje dotyczące niedoręczonych przez operatora wyznaczonego przekazów pocztowych ze świadczeniami z ubezpieczeń społecznych, w tym
+emerytalnymi i rentowymi, świadczeniami z pomocy społecznej, a także przekazów pocztowych na tereny wiejskie.
+
+Inne informacje dotyczące sprzedaży innych usług pocztowych w ujęciu ilościowym i wartościowym w okresie sprawozdawczym. Jeśli dotyczą konkretnego pola formularza,
+wskazuje się jego numer.
+
+Data i podpis przedsiębiorcy albo pełnomocnika upoważnionego do prowadzenia spraw przedsiębiorcy na podstawie wpisu do rejestru przedsiębiorców w Krajowym
+Rejestrze Sądowym, Centralnej Ewidencji i Informacji o Działalności Gospodarczej lub pełnomocnictwa. W przypadku działania przez pełnomocnika, upoważnionego do
+prowadzenia spraw przedsiębiorcy wyłącznie w pełnomocnictwie, załącza się oryginał pełnomocnictwa lub urzędowo poświadczony odpis pełnomocnictwa wraz z dowodem
+uiszczenia opłaty skarbowej wymaganej przepisami o opłacie skarbowej.
+
+Złożone reklamacje, sposób ich rozpatrzenia oraz wypłacone
+odszkodowania
+
+Niedoręczenie przez operatora wyznaczonego kwoty pieniężnej
+określonej w przekazie pocztowym, o którym mowa w art. 15 ust. 1 pkt
+3 ustawy
+
+Uwagi
+
+Data i podpis albo podpisy w przypadku reprezentacji wieloosobowej
+
+04.03
+
+04.03.1.8
+
+04.04
+
+Przesyłki rejestrowane, niebędące przesyłkami listowymi, o masie do 20 000 g i wymiarach większych od określonych w art. 45 ust. 1 pkt 1 lit. c ustawy i mniejszych od
+określonych w art. 3 pkt 14 ustawy, w tym paczki pocztowe z zadeklarowaną wartością, czyli paczki pocztowe, za których utratę, ubytek zawartości lub uszkodzenie operator
+pocztowy ponosi odpowiedzialność do wysokości wartości przesyłki podanej przez nadawcę.
+
+Prowadzone punkty wymiany korespondencji umożliwiające przyjmowanie i wymianę korespondencji między podmiotami korzystającymi z obsługi tych punktów.
+
+Paczki pocztowe
+
+Prowadzenie punktów wymiany korespondencji
+
+04.02.3.2
+
+04.02.4
+
+04.02.2
+
+Nieopatrzone oznaczeniem adresata i adresem informacje pisemne lub graficzne, zwielokrotnione za pomocą technik drukarskich lub podobnych, utrwalone na papierze
+albo innym materiale używanym w drukarstwie, w tym książki, katalogi, dzienniki lub czasopisma.
+
+Druki bezadresowe
+
+Przesyłki pocztowe przesłane przy wykorzystaniu środków komunikacji Przesłane przesyłki pocztowe przy wykorzystaniu środków komunikacji elektronicznej, które na etapie przyjmowania, przemieszczania lub doręczania przekazu
+elektronicznej
+informacyjnego przyjęły fizyczną formę przesyłki listowej.
+
+Przesyłki pocztowe nierejestrowane zawierające wyłącznie materiał reklamowy, marketingowy lub promocyjny, wysyłane jednorazowo do co najmniej 50 adresatów, z
+identyczną zawartością i identyczną treścią, różniące się jedynie oznaczeniem adresata, adresem lub innymi danymi zmiennymi niezmieniającymi treści przekazywanej
+informacji.
+
+Przesyłki reklamowe
+
+Polecenia doręczenia adresatowi określonej kwoty pieniężnej przez operatora pocztowego.
+
+Dokumenty potwierdzające odbiór przesyłek rejestrowanych (przyjętych za pokwitowaniem przyjęcia i doręczanych za pokwitowaniem odbioru).
+
+Potwierdzenia odbioru przesyłki rejestrowanej
+
+Przekazy pocztowe
+
+Przesyłki rejestrowane, niebędące przesyłkami listowymi, o masie do 10 000 g i wymiarach większych od określonych w art. 45 ust. 1 pkt 1 lit. c ustawy i mniejszych od
+określonych w art. 3 pkt 14 ustawy, a także o masie powyżej 10 000 g do 20 000 g i wymiarach określonych w art. 3 pkt 14 ustawy, w tym paczki pocztowe z zadeklarowaną
+wartością, czyli paczki pocztowe, za których utratę, ubytek zawartości lub uszkodzenie operator pocztowy ponosi odpowiedzialność do wysokości wartości przesyłki podanej
+przez nadawcę.
+
+Paczki pocztowe
+
+Dziennik Ustaw
+
+04.01.3
+
+04.02.3.6
+
+04.02.1.7
+
+04.01.1.7
+
+04.02.3.5
+
+04.02.1.6
+
+04.01.1.6
+
+04.02.3.4
+
+04.02.1.5
+
+04.01.1.5
+
+04.02.3.3
+
+04.02.1.4
+
+04.01.1.4
+
+04.02.1.3
+
+04.01.1.3
+
+04.02.1.2
+
+04.01.1.2
+
+– 20 –
+Poz. 99
+
+Umowy o dostęp do elementów infrastruktury pocztowej
+
+05.02
+
+05.02.1.3
+
+05.02.3.3
+
+skrytki pocztowe
+
+własne oddawcze skrzynki pocztowe
+
+system kodów pocztowych identyfikujących obszary doręczeń
+
+baza informacji o zmianie adresu w celu przekierowania przesyłek
+pocztowych
+
+05.02.4.2
+
+05.02.4.3
+
+05.02.4.4
+
+w tym:
+
+RAZEM
+
+05.02.4.1
+
+05.02.4
+
+Przedmiot umów obowiązujących na dzień 31 grudnia
+
+system kodów pocztowych identyfikujących obszary doręczeń
+baza informacji o zmianie adresu w celu przekierowania przesyłek
+pocztowych
+
+05.02.3.2
+
+05.02.3.4
+
+skrytki pocztowe
+
+własne oddawcze skrzynki pocztowe
+
+05.02.3.1
+
+w tym:
+
+RAZEM
+
+Przedmiot umów zawartych
+
+Liczba umów
+
+Liczba umów
+
+Przychody (PLN)
+
+Przychody (PLN)
+
+0,00
+
+0,00
+
+Dziennik Ustaw
+
+05.02.3
+
+Przychody z umów
+
+obowiązujących na dzień 31 grudnia
+
+05.02.1.2
+
+05.02.2
+
+zawartych
+rozwiązanych
+
+05.02.1.1
+
+Liczba umów:
+
+Baza informacji o zmianie adresu w celu przekierowania przesyłek
+pocztowych
+
+05.01.4
+
+System kodów pocztowych identyfikujących obszary doręczeń
+
+05.01.3
+
+Skrytki pocztowe (liczba)
+
+Własne oddawcze skrzynki pocztowe (liczba)
+
+05.01.2
+
+Posiadane elementy infrastruktury pocztowej
+
+05.01.1
+
+05.01
+
+Formularz 05.
+Sprawozdanie z działalności pocztowej – dostęp do elementów infrastruktury pocztowej
+Rok objęty sprawozdaniem: .................................
+
+– 21 –
+Poz. 99
+
+Objaśnienia sposobu wypełniania
+
+Data i podpis albo podpisy w przypadku reprezentacji wieloosobowej
+
+Przychody
+
+Umowy o dostęp do elementów infrastruktury pocztowej
+
+05.02
+
+Wskaźnik
+
+Posiadane elementy infrastruktury pocztowej
+
+Uzyskane w okresie sprawozdawczym przychody netto obejmujące kwoty należne z tytułu opłat za dostęp do elementów infrastruktury, bez należnego podatku od towarów i
+usług (VAT), skorygowane o należne dopłaty i udzielone rabaty oraz bonifikaty.
+
+Umowy zawarte i rozwiązane w okresie sprawozdawczym przez operatora wyznaczonego z innymi operatorami pocztowymi oraz umowy obowiązujące na dzień 31 grudnia
+roku sprawozdawczego (w tym także zawarte przed okresem objętym sprawozdaniem), których przedmiotem jest dostęp do elementów infrastruktury pocztowej określonych
+w art. 66 ust. 1 ustawy, posiadanych przez operatora wyznaczonego.
+
+Wpisuje się cyfrę „1” w przypadku posiadania danego elementu infrastruktury albo cyfrę „0” w przypadku jego nieposiadania.
+
+Opis
+
+Termin przedłożenia sprawozdania z działalności pocztowej w poprzednim roku – do dnia 31 marca.
+Do formularza 00 dołącza się odpowiednie formularze 01, 02, 03, 04, 05.
+Formularze wypełnia się czytelnie, rzetelnie i prawidłowo pod względem merytorycznym i formalnorachunkowym.
+W formularzach podaje się dane według stanu na dzień 31 grudnia roku objętego sprawozdaniem.
+Jeżeli pole formularza nie dotyczy wykonywanej przez operatora pocztowego działalności, wpisuje się w to pole: „nd.”.
+Jeżeli pole dotyczy prowadzonej przez operatora pocztowego działalności, a brak jest dokładnych danych, podaje się dane szacunkowe i wyjaśnienie w polu „Uwagi”. W przypadku gdy dane szacunkowe
+nie są możliwe do uzyskania, wpisuje się w to pole: „b.d.” i wyjaśnienie w polu „Uwagi”.
+
+Uwagi
+
+Dziennik Ustaw
+
+05.01.3
+05.01.4
+
+05.03
+
+– 22 –
+Poz. 99
+
+Inne informacje dotyczące dostępu do elementów infrastruktury pocztowej w okresie sprawozdawczym. Jeśli dotyczą konkretnego pola formularza, wskazuje się jego numer.
+Data i podpis przedsiębiorcy albo pełnomocnika upoważnionego do prowadzenia spraw przedsiębiorcy na podstawie wpisu do rejestru przedsiębiorców w Krajowym
+Rejestrze Sądowym, Centralnej Ewidencji i Informacji o Działalności Gospodarczej lub pełnomocnictwa. W przypadku działania przez pełnomocnika, upoważnionego do
+prowadzenia spraw przedsiębiorcy wyłącznie w pełnomocnictwie, załącza się oryginał pełnomocnictwa lub urzędowo poświadczony odpis pełnomocnictwa wraz z dowodem
+uiszczenia opłaty skarbowej wymaganej przepisami o opłacie skarbowej.
+
+Uwagi
+
+Data i podpis albo podpisy w przypadku reprezentacji wieloosobowej
+
+05.03
+
+Dziennik Ustaw
+– 23 –
+Poz. 99
+
+Załącznik nr 2
+
+Dziennik Ustaw
+
+– 24 –
+
+Poz. 99
+
+WZÓR
+
+Załącznik nr 2
+
+WZÓR
+
+…………………………………………………….…………..….
+(firma operatora pocztowego)
+
+………………………………………………………………….…
+(numer wpisu do Rejestru Operatorów Pocztowych)
+
+Prezes
+Urzędu Komunikacji Elektronicznej
+
+Oświadczenie o niewykonywaniu działalności pocztowej
+
+Oświadczam, że operator pocztowy …………………………………………… nie wykonywał działalności pocztowej
+w ………………………… roku.
+
+…………………………
+(data)
+
+………………………………………………………………………………………..….
+(podpis albo podpisy w przypadku reprezentacji wieloosobowej)
+
+Załącznik nr 3
+
+Dziennik Ustaw
+
+– 25 –
+
+Poz. 99
+Załącznik nr 3
+
+WZÓR
+WZÓR
+
+…………………………………………………….…………..….
+(firma operatora pocztowego)
+
+………………………………………………………………….…
+(numer wpisu do Rejestru Operatorów Pocztowych)
+
+Prezes
+Urzędu Komunikacji Elektronicznej
+
+Oświadczenie o niepodleganiu obowiązkowi przedkładania sprawozdania z działalności pocztowej
+
+Oświadczam, że przychody operatora pocztowego ……………………………………….. z tytułu wykonywania
+działalności pocztowej w …………….. roku były niższe niż czterysta tysięcy złotych. W związku z tym
+operator pocztowy nie podlega obowiązkowi przedkładania Prezesowi Urzędu Komunikacji
+Elektronicznej sprawozdania z działalności pocztowej za ……………….. rok.
+
+…………………………
+(data)
+
+………………………………………………………………………………………..….
+(podpis albo podpisy w przypadku reprezentacji wieloosobowej)

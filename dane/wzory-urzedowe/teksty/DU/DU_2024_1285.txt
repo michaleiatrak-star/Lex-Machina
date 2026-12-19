@@ -1,0 +1,86 @@
+ŹRÓDŁO: Dz.U. 2024 poz. 1285 (ELI DU/2024/1285) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2024/1285/text.pdf
+SHA-256 PDF: 0d08298314f47edb9df15b845af20059cac912eb8bb411ef1946731252ad271d
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2024/1285; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 26 sierpnia 2024 r.
+Poz. 1285
+ROZPORZĄDZENIE
+MINISTRA ROLNICTWA I ROZWOJU WSI 1)
+z dnia 9 sierpnia 2024 r.
+w sprawie wzoru legitymacji służbowej pracownika Inspekcji Weterynaryjnej
+Na podstawie art. 19 ust. 2a ustawy z dnia 29 stycznia 2004 r. o Inspekcji Weterynaryjnej (Dz. U. z 2024 r. poz. 12)
+zarządza się, co następuje:
+§ 1. Rozporządzenie określa:
+
+wzór legitymacji służbowej pracownika Inspekcji Weterynaryjnej;
+
+rodzaje zabezpieczeń legitymacji służbowej pracownika Inspekcji Weterynaryjnej przed przerobieniem lub podrobieniem.
+
+§ 2. Wzór legitymacji służbowej pracownika Inspekcji Weterynaryjnej oraz rodzaje zabezpieczeń tej legitymacji przed
+przerobieniem lub podrobieniem są określone w załączniku do rozporządzenia.
+§ 3. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.
+Minister Rolnictwa i Rozwoju Wsi: C. Siekierski
+
+Minister Rolnictwa i Rozwoju Wsi kieruje działem administracji rządowej – rolnictwo, na podstawie § 1 ust. 2 pkt 1 rozporządzenia
+Prezesa Rady Ministrów z dnia 18 grudnia 2023 r. w sprawie szczegółowego zakresu działania Ministra Rolnictwa i Rozwoju Wsi
+(Dz. U. poz. 2706).
+
+Dziennik Ustaw
+
+Załącznik do rozporządzenia
+Ministra Rola i Rozwoju Wsi z
+dnia 9 sieria 2024 r. (Dz. U.
+poz. …..)
+Poz. 1285
+
+WZÓR LEGITYMACJI SŁUŻBOWEJ PRACOWNIKA
+INSPEKCJI
+Załącznik do rozporządzenia
+Ministra Rolnictwa i Rozwoju Wsi
+z dnia 9 sierpnia 2024 r. (Dz. U. poz. 1285)
+
+WETERYNARYJNEJ ORAZ RODZAJE ZABEZPIECZEŃ
+
+TEJ LEGITYMACJI PRZED PRZEROBIENIEM LUB PODROBIENIEM
+WZÓR LEGITYMACJI SŁUŻBOWEJ PRACOWNIKA INSPEKCJI WETERYNARYJNEJ
+ORAZ RODZAJE ZABEZPIECZEŃ TEJ LEGITYMACJI PRZED PRZEROBIENIEM LUB PODROBIENIEM
+
+Awers
+
+awers
+
+Rewers
+
+rewers
+
+Legitymacja ma formę prostokątnej karty o wymiarach 86x54 mm, wykonanej
+na podłożu z tworzywa sztucznego.
+
+Dziennik Ustaw
+
+Poz. 1285
+
+Legitymacja ma formę prostokątnej karty o wymiarach 86 × 54 mm, wykonanej na podłożu z tworzywa sztucznego.
+Legitymację zabezpiecza się przed przerobieniem lub podrobieniem przez zastosowanie:
+
+podłoża niewykazującego luminescencji w promieniowaniu ultrafioletowym, umożliwiającego trwałe naniesienie szaty
+graficznej, danych personalnych, identyfikacyjnych oraz elementów zabezpieczających;
+
+następujących zabezpieczeń w druku, na każdej ze stron legitymacji:
+
+poddruku wypełniającego całą powierzchnię danej strony,
+
+tła giloszowego wykonanego drukiem offsetowym,
+
+mikrodruku,
+
+nadruku wykonanego farbą aktywną w promieniowaniu ultrafioletowym;
+
+indywidualnego numeru blankietu legitymacji naniesionego na rewersie legitymacji, w sposób trwały zintegrowanego
+z podłożem;
+
+obustronnej laminacji folią zabezpieczającą niewykazującą luminescencji w promieniowaniu ultrafioletowym.

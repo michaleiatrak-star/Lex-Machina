@@ -1,0 +1,74 @@
+ŹRÓDŁO: Dz.U. 2005 poz. 2073 (ELI DU/2005/2073) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2005/2073/text.pdf
+SHA-256 PDF: f488dce12d88f68a2b4811386e878cbcec2984b34d125d8c1215ecbde90f6011
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2005/2073; wzory_urzedowe.py sprawdz --online)
+
+Dziennik Ustaw Nr 244
+
+— 16005 —
+
+Poz. 2072 i 2073
+
+2072
+ROZPORZÑDZENIE MINISTRA SPRAWIEDLIWOÂCI
+z dnia 6 grudnia 2005 r.
+w sprawie wysokoÊci op∏aty za udzia∏ w egzaminie radcowskim
+Na podstawie art. 363 ust. 2 ustawy z dnia 6 lipca
+1982 r. o radcach prawnych (Dz. U. z 2002 r. Nr 123,
+poz. 1059, z póên. zm.1)) zarzàdza si´, co nast´puje:
+§ 1. Op∏ata za udzia∏ w egzaminie radcowskim jest
+równa wysokoÊci minimalnego wynagrodzenia za
+———————
+1) Zmiany
+
+tekstu jednolitego wymienionej ustawy zosta∏y
+og∏oszone w Dz. U. z 2002 r. Nr 126, poz. 1069 i Nr 153,
+poz. 1271, z 2003 r. Nr 124, poz. 1152, z 2004 r. Nr 34,
+poz. 303, Nr 62, poz. 577 i Nr 202, poz. 2067 oraz z 2005 r.
+Nr 163, poz. 1361 i Nr 169, poz. 1417.
+
+prac´, ustalanego na podstawie przepisów ustawy
+z dnia 10 paêdziernika 2002 r. o minimalnym wynagrodzeniu za prac´ (Dz. U. Nr 200, poz. 1679, z 2004 r.
+Nr 240, poz. 2407 oraz z 2005 r. Nr 157, poz. 1314),
+obowiàzujàcego w roku przeprowadzenia egzaminu.
+§ 2. Rozporzàdzenie wchodzi w ˝ycie z dniem
+1 stycznia 2006 r.
+
+Minister SprawiedliwoÊci: Z. Ziobro
+
+2073
+ROZPORZÑDZENIE MINISTRA SPRAWIEDLIWOÂCI
+z dnia 6 grudnia 2005 r.
+w sprawie okreÊlenia wzoru i sposobu udost´pniania urz´dowego formularza wniosku
+o przyznanie prawa pomocy oraz okreÊlenia wzoru urz´dowego formularza przekazania wniosku
+o przyznanie prawa pomocy
+Na podstawie art. 32 ustawy z dnia 17 grudnia
+2004 r. o prawie pomocy w post´powaniu w sprawach
+cywilnych prowadzonym w paƒstwach cz∏onkowskich
+Unii Europejskiej (Dz. U. z 2005 r. Nr 10, poz. 67) zarzàdza si´, co nast´puje:
+§ 1. Wzór urz´dowego formularza wniosku o przyznanie prawa pomocy okreÊla za∏àcznik do decyzji Komisji nr 2004/844/WE z dnia 9 listopada 2004 r. ustanawiajàcej wzór formularza wniosku o pomoc prawnà
+zgodnie z dyrektywà Rady 2003/8/WE w celu usprawnienia dost´pu do wymiaru sprawiedliwoÊci w sporach transgranicznych poprzez ustanowienie minimum wspólnych zasad odnoszàcych si´ do pomocy
+prawnej w sporach o tym charakterze (Dz. Urz.
+UE L 365 z 10.12.2004, str. 27).
+§ 2. Wzór urz´dowego formularza przekazania
+wniosku o przyznanie prawa pomocy okreÊla za∏àcznik
+do decyzji Komisji nr 2005/630/WE z dnia 26 sierpnia
+2005 r. ustanawiajàcej wzór formularza przekazania
+wniosku o pomoc prawnà zgodnie z dyrektywà Rady
+2003/8/WE (Dz. Urz. UE L 225 z 31.08.2005, str. 23).
+§ 3. 1. Urz´dowe formularze wniosku o przyznanie
+prawa pomocy, tak˝e w innych j´zykach urz´dowych
+
+Unii Europejskiej, udost´pnia si´ nieodp∏atnie w budynkach sàdów rejonowych i ich wydzia∏ów zamiejscowych oraz w budynkach sàdów okr´gowych, ich
+oÊrodków zamiejscowych i wydzia∏ów zamiejscowych, ∏àcznie z informacjà o j´zyku lub j´zykach, w jakich mo˝na z∏o˝yç wniosek w poszczególnych paƒstwach cz∏onkowskich Unii Europejskiej.
+2. Ministerstwo SprawiedliwoÊci nieodp∏atnie
+udost´pnia wzory urz´dowych formularzy za poÊrednictwem Internetu, na stronach oznaczonych
+www.ms.gov.pl, ∏àcznie z informacjà, o której mowa
+w ust. 1.
+§ 4. Traci moc rozporzàdzenie Ministra SprawiedliwoÊci z dnia 7 czerwca 2005 r. w sprawie okreÊlenia
+wzoru i sposobu udost´pniania urz´dowego formularza wniosku o przyznanie prawa pomocy oraz okreÊlenia wzoru urz´dowego formularza przekazania wniosku o przyznanie prawa pomocy (Dz. U. Nr 105,
+poz. 883).
+§ 5. Rozporzàdzenie wchodzi w ˝ycie po up∏ywie
+14 dni od dnia og∏oszenia.
+Minister SprawiedliwoÊci: Z. Ziobro

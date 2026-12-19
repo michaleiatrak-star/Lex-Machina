@@ -1,0 +1,108 @@
+ŹRÓDŁO: Dz.U. 2026 poz. 703 (ELI DU/2026/703) - zmiana; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2026/703/text.pdf
+SHA-256 PDF: 6e77b8d06a95db5ef7c2b7054d4a794cba89e8af06474fba77b37aa1c73e5ae5
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2026/703; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 29 maja 2026 r.
+Poz. 703
+
+RO ZPO RZ ĄD Z E N I E
+M IN I S TR A SPO R T U I TU RY S T YK I 1)
+z dnia 21 maja 2026 r.
+zmieniające rozporządzenie w sprawie wzorów umowy o turystyczny rachunek powierniczy, formularzy gwarancji
+bankowej, gwarancji ubezpieczeniowej oraz umowy ubezpieczenia na rzecz podróżnych
+Na podstawie art. 12 ust. 3 ustawy z dnia 24 listopada 2017 r. o imprezach turystycznych i powiązanych usługach
+turystycznych (Dz. U. z 2023 r. poz. 2211 oraz z 2025 r. poz. 1806) zarządza się, co następuje:
+§ 1. W rozporządzeniu Ministra Sportu i Turystyki z dnia 27 grudnia 2017 r. w sprawie wzorów umowy o turystyczny
+rachunek powierniczy, formularzy gwarancji bankowej, gwarancji ubezpieczeniowej oraz umowy ubezpieczenia na rzecz
+podróżnych (Dz. U. poz. 2497) wprowadza się następujące zmiany:
+
+w załączniku nr 2 do rozporządzenia:
+
+po § 1 dodaje się § 1a w brzmieniu:
+„§ 1a.
+1. Zleceniodawca zapewnia zabezpieczenie finansowe, o którym mowa w art. 7 ust. 2 pkt 1 ustawy z dnia 24 listopada
+2017 r. o imprezach turystycznych i powiązanych usługach turystycznych (Dz. U. z 2023 r. poz. 2211 oraz z 2025 r.
+poz. 1806), zwanej dalej „ustawą”, przez zawarcie wyłącznie niniejszej gwarancji (należy zaznaczyć właściwą odpowiedź):
+
+tak;
+
+nie.
+
+2. Gwarant jest podmiotem właściwym do przyjmowania zgłoszeń od podróżnych i jako ten podmiot jest obowiązany do obsługi zgłoszonych roszczeń, w tym do dokonywania wypłat, do wysokości własnej sumy gwarancyjnej
+oraz w imieniu pozostałych podmiotów udzielających gwarancji ubezpieczeniowej albo gwarancji bankowej, ze
+środków przez nich przekazanych zgodnie z wyliczeniem proporcjonalnego do wysokości udzielonego zabezpieczenia udziału w kwotach należnych podróżnym, do łącznej wysokości wszystkich gwarancji udzielonych na ten
+sam okres (należy zaznaczyć właściwą odpowiedź):
+
+tak;
+
+nie;
+
+nie dotyczy – w ust. 1 zaznaczono odpowiedź „tak”.”,
+
+b) w § 2 w pkt 1 skreśla się wyrazy „z dnia 24 listopada 2017 r. o imprezach turystycznych i powiązanych usługach
+turystycznych (Dz. U. poz. 2361), zwanej dalej „ustawą” ”,
+
+w § 6:
+– po ust. 2 dodaje się ust. 2a w brzmieniu:
+„2a. W przypadku, o którym mowa w art. 7 ust. 2a ustawy, Marszałek Województwa lub upoważniona przez
+niego jednostka kieruje wydawaną dyspozycję do podmiotu właściwego do przyjmowania zgłoszeń od podróżnych, o którym mowa w art. 16 ust. 2 ustawy, informując o tym podmioty, które udzieliły pozostałych gwarancji ubezpieczeniowych albo gwarancji bankowych.”,
+
+Minister Sportu i Turystyki kieruje działem administracji rządowej – turystyka, na podstawie § 1 ust. 2 pkt 2 rozporządzenia Prezesa
+Rady Ministrów z dnia 25 lipca 2025 r. w sprawie szczegółowego zakresu działania Ministra Sportu i Turystyki (Dz. U. poz. 1002).
+
+Dziennik Ustaw
+
+Poz. 703
+
+– w ust. 5 po wyrazach „lub faksem” dodaje się wyrazy „ , z zastrzeżeniem art. 15 ust. 3 ustawy”,
+– ust. 6 otrzymuje brzmienie:
+„6. Marszałek Województwa przedstawia Gwarantowi pisemne rozliczenie otrzymanej zaliczki w terminie
+60 dni od dnia otrzymania wypłaty, pod rygorem obowiązku zwrotu zaliczki. W przypadku, o którym mowa
+w art. 7 ust. 2a ustawy, Marszałek Województwa przedstawia rozliczenie Gwarantowi, o którym mowa
+w art. 16 ust. 2 ustawy.”,
+d) w § 7 w ust. 3 po wyrazach „odpowiada Gwarant” dodaje się wyrazy „ , z zastrzeżeniem art. 16 ust. 2 ustawy”;
+
+w załączniku nr 3 do rozporządzenia:
+
+po § 1 dodaje się § 1a w brzmieniu:
+„§ 1a.
+1. Zleceniodawca zapewnia zabezpieczenie finansowe, o którym mowa w art. 7 ust. 2 pkt 1 ustawy z dnia 24 listopada 2017 r. o imprezach turystycznych i powiązanych usługach turystycznych (Dz. U. z 2023 r. poz. 2211
+oraz z 2025 r. poz. 1806), zwanej dalej „ustawą”, przez zawarcie wyłącznie niniejszej gwarancji (należy zaznaczyć
+właściwą odpowiedź):
+
+tak;
+
+nie.
+
+2. Gwarant jest podmiotem właściwym do przyjmowania zgłoszeń od podróżnych i jako ten podmiot jest obowiązany do obsługi zgłoszonych roszczeń, w tym do dokonywania wypłat, do wysokości własnej sumy gwarancyjnej
+oraz w imieniu pozostałych podmiotów udzielających gwarancji ubezpieczeniowej albo gwarancji bankowej, ze
+środków przez nich przekazanych zgodnie z wyliczeniem proporcjonalnego do wysokości udzielonego zabezpieczenia udziału w kwotach należnych podróżnym, do łącznej wysokości wszystkich gwarancji udzielonych na ten
+sam okres (należy zaznaczyć właściwą odpowiedź):
+
+tak;
+
+nie;
+
+nie dotyczy – w ust. 1 zaznaczono odpowiedź „tak”.”,
+
+b) w § 2 w pkt 1 skreśla się wyrazy „z dnia 24 listopada 2017 r. o imprezach turystycznych i powiązanych usługach
+turystycznych (Dz. U. poz. 2361), zwanej dalej „ustawą” ”,
+
+w § 6:
+– dodaje się ust. 2a w brzmieniu:
+„2a. W przypadku, o którym mowa w art. 7 ust. 2a ustawy, Marszałek Województwa lub upoważniona przez
+niego jednostka kieruje wydawaną dyspozycję do podmiotu właściwego do przyjmowania zgłoszeń od podróżnych, o którym mowa w art. 16 ust. 2 ustawy, informując o tym podmioty, które udzieliły pozostałych gwarancji ubezpieczeniowych albo gwarancji bankowych.”,
+– w ust. 5 po wyrazach „lub faksem” dodaje się wyrazy „ , z zastrzeżeniem art. 15 ust. 3 ustawy”,
+– ust. 6 otrzymuje brzmienie:
+„6. Marszałek Województwa przedstawia Gwarantowi pisemne rozliczenie otrzymanej zaliczki w terminie
+60 dni od dnia otrzymania wypłaty, pod rygorem obowiązku zwrotu zaliczki. W przypadku, o którym mowa
+w art. 7 ust. 2a ustawy, Marszałek Województwa przedstawia rozliczenie Gwarantowi, o którym mowa w art. 16
+ust. 2 ustawy.”,
+
+d) w § 7 w ust. 3 po wyrazach „odpowiada Gwarant” dodaje się wyrazy „ , z zastrzeżeniem art. 16 ust. 2 ustawy”.
+§ 2. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.
+Minister Sportu i Turystyki: J. Rutnicki

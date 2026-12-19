@@ -2,7 +2,8 @@
 c4fa534899ef47adc5d8e4887a36b8e16eb7f38bd143a78a38d47a67e72879ce  ./MAPA-AKTOW.md
 afc080fa6c163b25960985dc80c541245402958855d3ac853835e9640037f01d  ./MAPA-POKRYCIA.md
 433b720250fe97d5e9dd1f0db7ce7a1bb464a4de16c6e9b8fe4fc16e2396a083  ./PORTABILITY-MANIFEST.md
-d74a77d735047d68f7e4c8aeea9cf4f8d8848485a8cd4c950fe1da8c3da3b081  ./SKILL.md
+1354c505f586a90a95c1b4586c96fb2317b8c6c189b40d9948bc6d0dbdd30d55  ./SKILL.md
+7d24a1d6540ce63c6676c7272b080109c262e1ac2cbbaa846762af7b711d56f4  ./WZORY-URZEDOWE.md
 674c95294d72b9adf311234a798c639d004bd5e0fdcaacbcd912be772e223a2e  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
 4951c0e482da9d7ae2829af36689b2fae77f8d4ebec382a23b6a28914ccb2775  ./modules/mod-EKPC-ETPC-prawa-czlowieka.md
@@ -17,4 +18,4 @@ fd8216a2df0d70708f10cff273536db203cceb31af9f3d046f9db4bf92bd6102  ./modules/mod-
 658a01b92a120f45839b5d6ba6fd7d71a10d3f29af96908e3154141cab2e5067  ./modules/mod-konwencje-wiedenskie-dyplomatyczne-konsularne.md
 58644b5161392ef0e3b47e8dd42d6ef4a57229d81f372d03f98528c93d78938c  ./modules/mod-maly-ruch-graniczny.md
 f2240767817550124f310ba508e3e7930bee8311affe78322439ba72c6c45433  ./modules/mod-rejestr-zrodla-prawa-lifecycle.md
-75dbe2f4a516d232b34e85bbf5160223f2d01b8986b9dd2d0d36b5ab980ecbaa  ./references/CHANGELOG.md
+1712bb8b0f7402039b80d2ff365d7393223972d21fced3568c2f9711039424fb  ./references/CHANGELOG.md

@@ -1,0 +1,121 @@
+ŹRÓDŁO: Dz.U. 2008 poz. 180 (ELI DU/2008/180) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2008/180/text.pdf
+SHA-256 PDF: 9ff4b84fbace66d3d6ae733d9fdf414630a98b90be6d49a435d8235893f891bd
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2008/180; wzory_urzedowe.py sprawdz --online)
+
+Dziennik Ustaw Nr 30
+
+— 1869 —
+
+2. Og∏oszenie, o którym mowa w ust. 1, zawiera
+w szczególnoÊci:
+1) oznaczenie terminu, miejsca i przedmiotu przetargu lub konkursu;
+2) list´ ofert zakwalifikowanych oraz niezakwalifikowanych do oceny w etapie II;
+3) kolejnoÊç ofert wraz z ich ocenà punktowà.
+3. Og∏oszenie, o którym mowa w ust. 1, koƒczy
+przetarg lub konkurs.
+Rozdzia∏ 8
+
+Poz. 179 i 180
+
+5. Wadium wniesione przez uczestnika przetargu,
+który nie spe∏ni∏ warunków uczestnictwa w przetargu
+lub nie osiàgnà∏ minimum kwalifikacyjnego, je˝eli
+zosta∏o okreÊlone w dokumentacji, podlega zwrotowi
+w terminie 14 dni od dnia og∏oszenia wyników przetargu albo uznania go za nierozstrzygni´ty.
+6. Wadium zwraca si´ na rachunek bankowy wskazany przez uczestnika przetargu.
+7. Wadium zwraca si´ wraz z odsetkami wynikajàcymi z umowy rachunku bankowego, na którym by∏o
+ono przechowywane, pomniejszone o koszty prowadzenia rachunku oraz prowizji bankowej za przelew
+wadium.
+
+Wadium
+
+Rozdzia∏ 9
+
+§ 26. 1. Uczestnik przetargu wnosi wadium na rachunek bankowy UKE podany w og∏oszeniu o przetargu.
+
+Przepisy przejÊciowe i koƒcowe
+
+2. Kopi´ dowodu wp∏aty wadium do∏àcza si´ do
+oferty.
+3. Wadium wniesione przez uczestnika przetargu,
+którego oferta zosta∏a zwrócona bez otwierania, zwraca
+si´ w terminie 7 dni roboczych od dnia zwrotu oferty.
+
+§ 27. Do spraw wszcz´tych i niezakoƒczonych stosuje si´ przepisy niniejszego rozporzàdzenia.
+§ 28. Rozporzàdzenie wchodzi w ˝ycie z dniem
+28 lutego 2008 r.3)
+Minister Infrastruktury: C. Grabarczyk
+———————
+
+3) Niniejsze rozporzàdzenie by∏o poprzedzone rozporzàdze-
+
+niem Ministra Transportu z dnia 30 stycznia 2007 r. w sprawie przetargu oraz konkursu na rezerwacj´ cz´stotliwoÊci
+lub zasobów orbitalnych (Dz. U. Nr 19, poz. 114), które
+zgodnie z art. 4 ustawy z dnia 12 stycznia 2007 r. o zmianie ustawy — Prawo telekomunikacyjne (Dz. U. Nr 23,
+poz. 137) traci moc z dniem wejÊcia w ˝ycie niniejszego
+rozporzàdzenia.
+
+4. Wadium wniesione przez uczestnika przetargu,
+który spe∏ni∏ warunki uczestnictwa w przetargu oraz
+osiàgnà∏ minimum kwalifikacyjne, je˝eli zosta∏o okreÊlone w dokumentacji, podlega zwrotowi w terminie
+14 dni od dnia dor´czenia decyzji o dokonaniu rezerwacji cz´stotliwoÊci dla podmiotu wy∏onionego.
+
+ROZPORZÑDZENIE MINISTRA PRACY I POLITYKI SPO¸ECZNEJ1)
+z dnia 12 lutego 2008 r.
+w sprawie wzoru i sposobu przekazywania przez wojewod´ zbiorczych informacji pó∏rocznych dotyczàcych
+wydanych decyzji oraz stanu zatrudnienia w zak∏adach pracy chronionej i zak∏adach aktywnoÊci zawodowej
+Na podstawie art. 30 ust. 8 ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i spo∏ecznej oraz
+zatrudnianiu osób niepe∏nosprawnych (Dz. U. z 2008 r.
+Nr 14, poz. 92) zarzàdza si´, co nast´puje:
+§ 1. 1. OkreÊla si´ wzór zbiorczej informacji pó∏rocznej dotyczàcej wydanych decyzji, o których mowa
+w art. 30 ust. 1—3 ustawy z dnia 27 sierpnia 1997 r.
+o rehabilitacji zawodowej i spo∏ecznej oraz zatrudnianiu osób niepe∏nosprawnych, oraz stanu zatrudnienia
+w zak∏adach pracy chronionej i zak∏adach aktywnoÊci
+zawodowej, o symbolu INF-ZPCh-ZAZ, stanowiàcy za∏àcznik do rozporzàdzenia.
+———————
+
+1) Minister Pracy i Polityki Spo∏ecznej kieruje dzia∏em admi-
+
+nistracji rzàdowej — zabezpieczenie spo∏eczne, na podstawie § 1 ust. 2 pkt 2 rozporzàdzenia Prezesa Rady Ministrów z dnia 16 listopada 2007 r. w sprawie szczegó∏owego zakresu dzia∏ania Ministra Pracy i Polityki Spo∏ecznej
+(Dz. U. Nr 216, poz. 1598).
+
+2. Informacja, o której mowa w ust. 1, jest przekazywana w formie dokumentu pisemnego i elektronicznego (na informatycznym noÊniku danych lub za pomocà Êrodków komunikacji elektronicznej), odr´bnie
+dla zak∏adów pracy chronionej i dla zak∏adów aktywnoÊci zawodowej.
+§ 2. Rozporzàdzenie wchodzi w ˝ycie po up∏ywie
+14 dni od dnia og∏oszenia.2)
+Minister Pracy i Polityki Spo∏ecznej: J. Fedak
+———————
+
+2) Niniejsze
+
+rozporzàdzenie by∏o poprzedzone rozporzàdzeniem Ministra Polityki Spo∏ecznej z dnia 11 paêdziernika
+2005 r. w sprawie wzoru i sposobu przekazywania przez wojewod´ informacji dotyczàcych wydanych decyzji oraz stanu
+zatrudnienia w zak∏adach pracy chronionej (Dz. U. Nr 212,
+poz. 1773), które na mocy art. 20 ustawy z dnia 15 czerwca
+2007 r. o zmianie ustawy o rehabilitacji zawodowej i spo∏ecznej oraz zatrudnianiu osób niepe∏nosprawnych oraz o zmianie niektórych innych ustaw (Dz. U. Nr 115, poz. 791) traci
+moc z dniem wejÊcia w ˝ycie niniejszego rozporzàdzenia.
+
+Dziennik Ustaw Nr 30
+
+— 1870 —
+
+Poz. 180
+Za∏àcznik do rozporzàdzenia Ministra Pracy
+i Polityki Spo∏ecznej z dnia 12 lutego 2008 r.
+(poz. 180)
+
+WZÓR
+
+Dziennik Ustaw Nr 30
+
+— 1871 —
+
+Poz. 180
+
+Dziennik Ustaw Nr 30
+
+— 1872 —
+
+Poz. 180

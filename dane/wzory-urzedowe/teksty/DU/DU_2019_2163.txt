@@ -1,0 +1,187 @@
+ŹRÓDŁO: Dz.U. 2019 poz. 2163 (ELI DU/2019/2163) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2019/2163/text.pdf
+SHA-256 PDF: fb78762f0caab28417fef07dddb54349790b8bda6ba8903ea48134457a2bec93
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2019/2163; wzory_urzedowe.py sprawdz --online)
+
+Krzysztof Madej
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 8 listopada 2019 r.
+Poz. 2163
+ROZPORZĄDZENIE
+MINISTRA PRZEDSIĘBIORCZOŚCI I TECHNOLOGII 1)
+z dnia 21 października 2019 r.
+w sprawie wzoru wniosku o wydanie pozwolenia na nabywanie, przechowywanie,
+używanie materiałów wybuchowych przeznaczonych do użytku cywilnego lub wytwarzanie
+materiałów wybuchowych metodą in situ
+Na podstawie art. 14 ust. 5 ustawy z dnia 21 czerwca 2002 r. o materiałach wybuchowych przeznaczonych do użytku
+cywilnego (Dz. U. z 2019 r. poz. 45, 55, 60 i 1214) zarządza się, co następuje:
+§ 1. Określa się wzór wniosku o wydanie pozwolenia na nabywanie, przechowywanie, używanie materiałów wybuchowych przeznaczonych do użytku cywilnego lub wytwarzanie materiałów wybuchowych metodą in situ, stanowiący załącznik do rozporządzenia.
+§ 2. Traci moc rozporządzenie Ministra Rozwoju z dnia 17 sierpnia 2016 r. w sprawie wzoru wniosku o wydanie pozwolenia na nabywanie, przechowywanie, używanie materiałów wybuchowych przeznaczonych do użytku cywilnego lub
+wytwarzanie materiałów wybuchowych metodą in situ (Dz. U. poz. 1346).
+§ 3. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.
+Minister Przedsiębiorczości i Technologii: J. Emilewicz
+
+Minister Przedsiębiorczości i Technologii kieruje działem administracji rządowej – gospodarka, na podstawie § 1 ust. 2 rozporządzenia Prezesa Rady Ministrów z dnia 10 stycznia 2018 r. w sprawie szczegółowego zakresu działania Ministra Przedsiębiorczości
+i Technologii (Dz. U. poz. 93).
+
+Dziennik Ustaw
+
+– 2 –
+
+Poz. 2163
+
+WZÓR
+
+Załącznik
+do rozporządzenia
+i Technologii
+z dnia 21 października 2019 r. (poz. 2163)
+Ministra Przedsiębiorczości i Technologii
+z dnia 21 października 2019 r. (poz…..)
+
+Załącznik do rozporządzenia Ministra Przedsiębiorczości
+
+WZÓR
+
+WNIOSEK
+o wydanie pozwolenia na nabywanie, przechowywanie, używanie materiałów
+wybuchowych przeznaczonych do użytku cywilnego lub wytwarzanie materiałów
+wybuchowych metodą in situ
+I. Oznaczenie przedmiotu wniosku1)
+ Nabywanie
+ Przechowywanie
+ Używanie
+ Wytwarzanie metodą in situ
+II. Oznaczenie wnioskodawcy
+1. Forma prawna wnioskodawcy1)
+ Przedsiębiorca – będący osobą fizyczną
+ Jednostka naukowa
+ Przedsiębiorca inny niż osoba fizyczna, podać jaki:
+…………………………………………………………………………………..………………
+…………………………………………………………………………………..………………
+2. Nazwa wnioskodawcy
+…………………………………………………………………………………..………………
+…………………………………………………………………………………..………………
+3. Numer w rejestrze przedsiębiorców w Krajowym Rejestrze Sądowym (o ile przedsiębiorca
+taki numer posiada) …………………………………………………………………………
+4. Numer identyfikacji podatkowej (NIP) ...…………………………………………………...
+III. Siedziba lub miejsce zamieszkania wnioskodawcy
+1. Województwo .………………………………………………………………………………
+2. Miejscowość .……………………………………………………...………………………...
+3. Kod pocztowy .…………………...………………………………………………………….
+4. Ulica i numer domu lub numer lokalu .……………………………………………………...
+5. Dane kontaktowe wnioskodawcy: numer telefonu, numer faksu, e-mail
+…………………………………………………………………………………..………………
+
+Dziennik Ustaw
+
+– 3 –
+
+Poz. 2163
+
+IV. Dane osobowe przedsiębiorcy będącego osobą fizyczną, w przypadku jednostki
+naukowej lub przedsiębiorcy innego niż osoba fizyczna – dane osobowe członków
+organu zarządzającego, prokurentów i pełnomocników2)
+1. Imiona ……………………………………………………………………………………….
+2. Nazwisko ……………………………………………………………………………………
+3. Data urodzenia (rok – miesiąc – dzień) ……………………………………………………..
+4. Miejsce urodzenia …………………………………………………………………………...
+5. Obywatelstwo ……………………………………………………………………………….
+6. Numer PESEL (w przypadku osoby posiadającej obywatelstwo polskie)
+…………………………………………………………………………………..………………
+7. Seria i numer paszportu (w przypadku osoby posiadającej obywatelstwo innego państwa)
+…………………………………………………………………………………..………………
+8. Adres miejsca zamieszkania (w przypadku osoby posiadającej obywatelstwo innego
+państwa) ……………………………………………………………………………………..
+…………………………………………………………………………………..………………
+V. Cel nabycia materiałów wybuchowych przeznaczonych do użytku cywilnego i zakres
+prac, do jakich będą one używane3)
+…………………………………………………………………………………..………………
+…………………………………………………………………………………..………………
+…………………………………………………………………………………..………………
+…………………………………………………………………………………..………………
+VI. Warunki i miejsce przechowywania materiałów wybuchowych przeznaczonych do
+użytku cywilnego1)
+ Istniejące obiekty do przechowywania materiałów4)
+…………………………………………………………………………………..………………
+…………………………………………………………………………………..………………
+…………………………………………………………………………………..………………
+…………………………………………………………………………………..………………
+ Brak obiektów do przechowywania materiałów5)
+…………………………………………………………………………………..………………
+…………………………………………………………………………………..………………
+…………………………………………………………………………………..………………
+…………………………………………………………………………………..………………
+
+Dziennik Ustaw
+
+– 4 –
+
+Poz. 2163
+
+VII. Określenie rodzaju i ilości materiałów wybuchowych przeznaczonych do użytku
+cywilnego, jakie mogą być nabywane lub przechowywane w okresie roku
+
+Numer UN6)
+
+klasyfikacyjny
+
+Nazwa handlowa6)
+
+Ilość7)
+
+(…)8)
+VIII. Określenie rodzaju i ilości wytwarzanych materiałów wybuchowych metodą in situ
+
+Numer UN6)
+
+klasyfikacyjny
+
+Nazwa handlowa6)
+
+Ilość7)
+
+(…)8)
+
+------------------------------------(data)
+
+-------------------------------------------(czytelny podpis wnioskodawcy
+lub osoby upoważnionej 9))
+
+Ob j aś n ie ni a:
+
+Właściwe zaznaczyć.
+W przypadku więcej niż jednej osoby wymagane dane osobowe każdej z nich należy sporządzić na
+oddzielnych kopiach stron części IV wniosku. W przypadku wniosku składanego w postaci dokumentu
+elektronicznego nie ma wymogu wykonywania kopii. Wymagane dane osobowe należy podać, wobec każdej
+z osób, poprzez rozszerzenie formatu aplikacji, powtórzenie i wypełnienie informacji z części IV wniosku.
+Należy określić dokładny cel nabycia oraz zakres prac, do jakich będą używane wymienione we wniosku
+pod nazwą handlową materiały wybuchowe przeznaczone do użytku cywilnego, do których organ wydający
+pozwolenie określi szczegółowe warunki bezpieczeństwa przy prowadzeniu tych prac.
+Należy określić warunki i miejsce przechowywania materiałów wybuchowych przeznaczonych do użytku
+cywilnego, zgodnie z obowiązującymi w tym zakresie przepisami.
+W przypadku ubiegania się o pozwolenie na nabywanie materiałów wybuchowych przeznaczonych do
+użytku cywilnego bez prawa magazynowania wnioskodawca dołącza oświadczenie o nieposiadaniu
+obiektów do ich przechowywania.
+Należy określić rodzaj materiałów wybuchowych przeznaczonych do użytku cywilnego lub materiałów
+wybuchowych wytwarzanych metodą in situ przez podanie ich nazw handlowych i numerów
+rozpoznawczych UN ustalonych przez Organizację Narodów Zjednoczonych oraz kodów klasyfikacyjnych,
+określonych w załączniku A do Umowy europejskiej dotyczącej międzynarodowego przewozu drogowego
+towarów niebezpiecznych (ADR), sporządzonej w Genewie dnia 30 września 1957 r. (Dz. U. z 2019 r.
+poz. 769).
+
+Dziennik Ustaw
+
+– 5 –
+
+Poz. 2163
+
+Należy określić jednostkę miary.
+W przypadku większej ilości materiałów wybuchowych przeznaczonych do użytku cywilnego lub
+materiałów wybuchowych wytwarzanych metodą in situ należy dodać kolejne wiersze.
+Wymóg czytelnego podpisu dotyczy wniosku składanego w postaci papierowej – wniosek składany za
+pośrednictwem środków komunikacji elektronicznej może być złożony po opatrzeniu kwalifikowanym
+podpisem elektronicznym, podpisem zaufanym lub podpisem osobistym.

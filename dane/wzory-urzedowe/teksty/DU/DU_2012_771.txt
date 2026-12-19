@@ -1,0 +1,275 @@
+ŹRÓDŁO: Dz.U. 2012 poz. 771 (ELI DU/2012/771) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2012/771/text.pdf
+SHA-256 PDF: 278361b9718c06b0e4665d7e9160fbfd1be92fec2d484d0a4af0204926b1f855
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2012/771; wzory_urzedowe.py sprawdz --online)
+
+Elektronicznie
+Grzegorz Paczowski
+
+DZIENNIK USTAW
+
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 6 lipca 2012 r.
+Poz. 771
+
+ROZPORZĄDZENIE
+MINISTRA OBRONY NARODOWEJ
+
+z dnia 21 czerwca 2012 r.
+
+w sprawie wzoru i opisu pozwolenia wojskowego, a także trybu jego wydawania
+Na podstawie art. 20 ust. 3 ustawy z dnia 5 stycznia 2011 r. o kierujących pojazdami (Dz. U. Nr 30, poz. 151, z późn.
+zm.1)) zarządza się, co następuje:
+
+§ 1. 1. Pozwolenie wojskowe, zwane dalej „pozwoleniem”, wydaje się żołnierzowi zasadniczej służby wojskowej i żołnierzowi służby kandydackiej, zwanym dalej „żołnierzem” – na podstawie złożonego przez niego wniosku – który uzyskał
+uprawnienie do kierowania pojazdem w wyniku odbycia szkolenia w jednostce wojskowej prowadzącej szkolenie kierowców, zdania z wynikiem pozytywnym egzaminu państwowego oraz spełniającemu wymagania określone w art. 11 ust. 7
+ustawy z dnia 5 stycznia 2011 r. o kierujących pojazdami.
+2. Żołnierz ubiegający się o wymianę wojskowego dokumentu stwierdzającego uprawnienia do kierowania pojazdem na
+prawo jazdy odpowiedniej kategorii, za pośrednictwem dowódcy jednostki wojskowej prowadzącej szkolenie kierowców,
+może złożyć wniosek, według wzoru wraz z załącznikami określonymi w przepisach w sprawie wydawania uprawnień do
+kierowania pojazdami, do starosty właściwego ze względu na miejsce swojego zamieszkania.
+3. Po otrzymaniu dokumentów, o których mowa w ust. 2, dowódca jednostki prowadzącej szkolenie kierowców przesyła je wraz z aktami ewidencyjnymi żołnierza do właściwego starosty, w terminie 7 dni od dnia ich otrzymania.
+§ 2. Wzór i opis pozwolenia wojskowego do kierowania pojazdem Sił Zbrojnych Rzeczypospolitej Polskiej lub pobranym w ramach świadczeń na rzecz obrony określa załącznik do rozporządzenia.
+§ 3. Rozporządzenie wchodzi w życie z dniem 19 stycznia 2013 r.2)
+
+Minister Obrony Narodowej: T. Siemoniak
+
+ miany wymienionej ustawy zostały ogłoszone w Dz. U. z 2011 r. Nr 92, poz. 530, Nr 106, poz. 622, Nr 205, poz. 1210, Nr 227,
+poz. 1367 i Nr 244, poz. 1454 oraz z 2012 r. poz. 113.
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Obrony Narodowej z dnia 20 marca 2002 r. w sprawie wzoru
+i opisu dokumentu stwierdzającego uprawnienie do kierowania pojazdem przez żołnierza zasadniczej służby wojskowej (Dz. U. Nr 37,
+poz. 342 oraz z 2004 r. Nr 180, poz. 1862), które traci moc z dniem wejścia w życie niniejszego rozporządzenia na podstawie art. 137
+ustawy z dnia 5 stycznia 2011 r. o kierujących pojazdami (Dz. U. Nr 30, poz. 151, Nr 92, poz. 530, Nr 106, poz. 622, Nr 205, poz. 1210,
+Nr 227, poz. 1367 i Nr 244, poz. 1454 oraz z 2012 r. poz. 113).
+
+Dziennik Ustaw
+
+Poz. 771
+
+do rozporządzenia
+Ministra Obrony
+Załącznik do rozporządzeniaZałącznik
+Ministra
+Obrony Narodowej
+Narodowej
+z dnia 21 czerwca 2012 r. (poz.
+) z dnia 21 czerwca 2012 r. (poz. 771)
+
+WZÓR
+DOKIEROWANIA
+KIEROWANIAPOJAZDEM
+POJAZDEMSIŁ
+SIŁZBROJNYCH
+ZBROJNYCH
+WZÓRI IOPIS
+OPISPOZWOLENIA
+POZWOLENIA WOJSKOWEGO
+WOJSKOWEGO DO
+RZECZYPOSPOLITEJ
+POLSKIEJ
+POBRANYM
+RAMACH
+ŚWIADCZEŃ
+RZECZYPOSPOLITEJ POLSKIEJ LUB POBRANYM W RAMACH ŚWIADCZEŃ NA RZECZRZECZ
+OBRONY
+OBRONY
+KATEGORIE, NA KTÓRE POZWOLENIE JEST WAŻNE
+
+Ministerstwo Obrony Narodowej
+
+POZWOLENIE WOJSKOWE
+NR .....................
+
+Data wydania
+
+Odcisk pieczęci
+
+1. Nazwisko .......................................................................
+2. Imię/imiona .................................................................
+3. Imiona rodziców ...........................................................
+4. Adres zamieszkania:
+miejscowość ..................................................................
+ulica ...............................................................................
+nr budynku .................... nr lokalu .................................
+
+Kat.
+
+5. Organ wydający
+
+Miejsce na fotografię 45 x 35 mm
+
+(imienna pieczęć oraz podpis osoby
+upoważnionej)
+
+.................................
+6. (podpis posiadacza)
+
+7. Okres ważności:
+
+8. Adnotacje urzędowe:
+
+POUCZENIE:
+
+..............................................
+…….......................................
+..............................................
+…….......................................
+…...........................................
+…….......................................
+
+Niezapełnione rubryki przekreślić linią koloru czerwonego.
+
+AWERS
+REWERS
+REWERS
+AWERS
+Opis Opis
+wzoru
+wolenia
+wojskowego:
+wzoru pozwolenia wojskowego:
+Format
+(układ pionowy).
+1. Format1.A7
+(układ A7
+pionowy).
+Tekst
+znaki
+graficzne są barwy czarnej.
+2. Tekst i znaki graficzne są barwy czarnej.
+3. Zafoliowanie obustronne – po wypełnieniu.
+3. Zafoliowanie
+obustronnestronie
+– po wypełnieniu.
+4. Na pierwszej
+umieszcza się:
+1) godło
+4. Na pierwszej
+stronie państwowe;
+umieszcza się:
+2) wyrazy o treściach:
+1) godło państwowe;
+a) w jednym wierszu – „Ministerstwo Obrony Narodowej”,
+2) wyrazy o treściach:
+b) w dwóch wierszach – „POZWOLENIE WOJSKOWE NR......”,
+c) wierszu
+linia ciągła
+o długościObrony
+68 mm,Narodowej”,
+a) w jednym
+– „Ministerstwo
+d) w siedmiu wierszach – „1. Nazwisko..., 2. Imię/imiona..., 3. Imiona rodziców...,
+b) w dwóch wierszach
+„POZWOLENIE
+WOJSKOWE
+......”,
+4. Adres–zamieszkania:
+miejscowość
+....,
+ulica
+...., nr budynku ...., nr lokalu ....”,
+c) linię ciągłą
+68 mm,
+e) owdługości
+dziewięciu
+wierszach – „5. Organ wydający ...., (imienna pieczęć oraz podpis osoby
+upoważnionej)”,
+d) w siedmiu wierszach
+– „1. Nazwisko ..., 2. Imię/imiona ..., 3. Imiona rodziców ..., 4. Adres zamieszkania: miejscof)
+w dwóch
+wierszach
+............”,
+(podpis posiadacza)”;
+wość ...., ulica
+...., nr budynku
+....,–„6.
+nr lokalu
+3) ramkę o wymiarze 45 x 35 mm, a w niej wyrazy o treści: „Miejsce na fotografię 45 x 35 mm”;
+e) w dziewięciu
+wierszach
+– „5. Organ
+...., (imienna
+pieczęć
+oraz
+podpis
+upoważnionej)”,
+4) symbol
+„mp.” wpisany
+w wydający
+okrąg o średnicy
+15 mm,
+który
+jest
+liniąosoby
+przerywaną.
+Na drugiej
+stronie
+umieszcza
+f) w5.dwóch
+wierszach
+–„6. ........
+(podpissię:
+posiadacza)”;
+jednym
+wierszu
+wyrazy
+o treścio –treści:
+„KATEGORIE,
+NA KTÓRE
+POZWOLENIE
+JEST
+3) ramkę o wymiarze 45 × 35 mm, a w niej wyrazy
+„Miejsce na fotografię
+45 × 35
+mm”;
+WAŻNE”;
+4) symbol2)
+„mp.”
+wpisany
+w okrąg o70
+średnicy
+15 mm,
+który jest linią
+przerywaną.
+kolumny i siedem wierszy. Kolumny
+tabelę
+o wymiarach
+x 70 mm,
+podzieloną
+na trzy
+tabeliumieszcza
+dzielą sięsię:
+5. Na drugiej stronie
+a) pierwsza – siedem pól o wymiarach 10 x 10 mm każde, w których umieszcza się
+1) w jednym wierszu wyrazy o treści – „KATEGORIE, NA KTÓRE POZWOLENIE JEST WAŻNE”;
+wyrazy o treści odpowiednio „Kat.”, „B”, „C”, „C+E”, „D”,
+2) tabelę o wymiarach
+70 mm, podzieloną
+na trzy kolumny
+i siedem
+wierszy.wKolumny
+tabeli umieszcza
+dzielą się na:się
+b) druga70–×siedem
+pól o wymiarach
+10 x 25
+mm każde,
+pierwszym
+wyrazypól
+o treści
+„Data wydania”,
+a) pierwsza – siedem
+o wymiarach
+10 × 10 mm każde, w których umieszcza się wyrazy o treści odpowiednio
+„Kat.”, „B”, „C”, „C+E”, „D”,
+
+Dziennik Ustaw
+
+Poz. 771
+
+b) druga – siedem pól o wymiarach 10 × 25 mm każde, w pierwszym umieszcza się wyrazy o treści „Data wydania”,
+c) trzecia – siedem pól o wymiarach 10 × 35 mm każde, w pierwszym umieszcza się wyrazy o treści „Odcisk pieczęci”, w drugim, trzecim, czwartym, piątym, szóstym i siódmym – symbol „mp.”;
+3) w jednym wierszu – „7. Okres ważności:”;
+4) w jednym wierszu – „8. Adnotacje urzędowe:”;
+5) w dwóch wierszach – „POUCZENIE: Niezapełnione rubryki przekreślić linią koloru czerwonego.”.

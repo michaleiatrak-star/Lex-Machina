@@ -1,0 +1,58 @@
+ŹRÓDŁO: Dz.U. 1999 poz. 893 (ELI DU/1999/893) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/1999/893/text.pdf
+SHA-256 PDF: 4449cea4c55bd0adff24a623dff1a330537cc32f1f2e8b03c2eef8951b8695be
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/1999/893; wzory_urzedowe.py sprawdz --online)
+
+Dziennik Ustaw Nr 79
+
+Poz. 893
+
+4274-
+
+ROZPORZĄDZENIE PREZESA RADY MINISTRÓW
+
+z dnia 28 września 1999 r.
+w sprawie ustalenia wzoru wykazu obywateli, którzy udzielają poparcia projektowi ustawy stanowiącej
+przedmiot inicjatywy ustawodawczej.
+
+Na podstawie art. 9 ust. 4 ustawy z dnia 24 czerwca 1999 r. o wykonywaniu inicjatywy ustawodawczej
+przez obywateli (Dz. U. Nr 62, poz. 688) zarządza się, co
+
+2. Wzór wykazu określa załącznik do rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie po upływie
+14 dni od dnia ogłoszenia.
+
+następuje:
+
+§ 1. 1. Ustala się wzór wykazu obywateli, którzy
+udzielają
+
+poparcia projektowi ustawy
+przedmiot inicjatywy ustawodawczej.
+
+stanowiącej
+
+Prezes Rady Ministrów: J. Buzek
+Załącznik do rozporządzenia Prezesa Rady Ministrów
+z dnia 28 września 1999 r. (poz. 893)
+
+(nazwa komitetu inicjatywy ustawodawczej)
+
+Wykaz obywateli, którzy udzielają poparcia projektowi ustawy
+
+(tytuł projektu ustawy)
+
+Imię (imiona)
+
+i nazwisko
+
+Adres zamieszkania
+(miejscowość, ulica,
+
+nr domu, nr lokalu)
+
+Nr ewidencyjny
+PESEL
+
+Podpis

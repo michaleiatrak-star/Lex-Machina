@@ -1,5 +1,8 @@
 # CHANGELOG — prawo-polskie-moduly-v1
 
+## 1.2 (2026-12-19)
+- mod-J22-kc-umowy-nazwane (checklista redakcji umów nazwanych KC, t.j. 2026/795); wzory-urzedowe: WZORY-URZEDOWE.md i rejestr DU.json (796 wzorów z rozporządzeń, proweniencja PDF/ELI, odcisk zmian)
+
 ## 1.1 (2026-12-18)
 - W-6: KPK 2026/1600 w mocy od 2026-12-18 — znaczniki [OD] zamienione w PRAWO-PL-WALIDACJA, przesłuchanie świadków, SZABLONY-PODSTAWY (zmienione artykuły poza zakresem tych plików)
 

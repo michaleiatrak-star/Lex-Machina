@@ -1,0 +1,1003 @@
+ŹRÓDŁO: Dz.U. 2014 poz. 61 (ELI DU/2014/61) - tekst jednolity; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2014/61/text.pdf
+SHA-256 PDF: b2f74c7c01b1ed299d49c9d373212b3f0e0a08bae7934c13b234b357d6612296
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2014/61; wzory_urzedowe.py sprawdz --online)
+
+Dokument podpisany
+przez Jarosław Deminet;
+
+DZIENNIK USTAW
+
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 13 stycznia 2014 r.
+Poz. 61
+
+OBWIESZCZENIE
+
+PREZESA RADY MINISTRÓW
+
+z dnia 30 września 2013 r.
+
+w sprawie ogłoszenia jednolitego tekstu rozporządzenia Prezesa Rady Ministrów
+w sprawie wzoru kwestionariusza osobowego oraz szczegółowych zasad i trybu przeprowadzania
+postępowania kwalifikacyjnego wobec kandydatów do służby w Agencji Bezpieczeństwa Wewnętrznego
+1. Na podstawie art. 16 ust. 3 ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych
+aktów prawnych (Dz. U. z 2011 r. Nr 197, poz. 1172 i Nr 232, poz. 1378) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst rozporządzenia Prezesa Rady Ministrów z dnia 29 listopada 2002 r. w sprawie wzoru kwestionariusza
+osobowego oraz szczegółowych zasad i trybu przeprowadzania postępowania kwalifikacyjnego wobec kandydatów do służby w Agencji Bezpieczeństwa Wewnętrznego (Dz. U. Nr 207, poz. 1756), z uwzględnieniem zmian wprowadzonych:
+
+rozporządzeniem Prezesa Rady Ministrów z dnia 4 października 2007 r. zmieniającym rozporządzenie w sprawie
+wzoru kwestionariusza osobowego oraz szczegółowych zasad i trybu przeprowadzania postępowania kwalifikacyjnego wobec kandydatów do służby w Agencji Bezpieczeństwa Wewnętrznego (Dz. U. Nr 192, poz. 1387);
+
+rozporządzeniem Prezesa Rady Ministrów z dnia 21 października 2010 r. zmieniającym rozporządzenie w sprawie
+wzoru kwestionariusza osobowego oraz szczegółowych zasad i trybu przeprowadzania postępowania kwalifikacyjnego wobec kandydatów do służby w Agencji Bezpieczeństwa Wewnętrznego (Dz. U. Nr 201, poz. 1328);
+rozporządzeniem Prezesa Rady Ministrów z dnia 3 grudnia 2012 r. zmieniającym rozporządzenie w sprawie wzoru
+kwestionariusza osobowego oraz szczegółowych zasad i trybu przeprowadzania postępowania kwalifikacyjnego
+wobec kandydatów do służby w Agencji Bezpieczeństwa Wewnętrznego (Dz. U. poz. 1393).
+
+2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity rozporządzenia nie obejmuje:
+
+§ 2 rozporządzenia Prezesa Rady Ministrów z dnia 4 października 2007 r. zmieniającego rozporządzenie w sprawie
+wzoru kwestionariusza osobowego oraz szczegółowych zasad i trybu przeprowadzania postępowania kwalifikacyjnego
+wobec kandydatów do służby w Agencji Bezpieczeństwa Wewnętrznego (Dz. U. Nr 192, poz. 1387), który stanowi:
+„§ 2. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.”;
+
+§ 2 i § 3 rozporządzenia Prezesa Rady Ministrów z dnia 21 października 2010 r. zmieniającego rozporządzenie w sprawie
+wzoru kwestionariusza osobowego oraz szczegółowych zasad i trybu przeprowadzania postępowania kwalifikacyjnego
+wobec kandydatów do służby w Agencji Bezpieczeństwa Wewnętrznego (Dz. U. Nr 201, poz. 1328), które stanowią:
+
+„§ 2. Do postępowania kwalifikacyjnego rozpoczętego i niezakończonego do dnia wejścia w życie niniejszego
+rozporządzenia stosuje się przepisy dotychczasowe.
+§ 3. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.”;
+
+§ 2 i § 3 rozporządzenia Prezesa Rady Ministrów z dnia 3 grudnia 2012 r. zmieniającego rozporządzenie w sprawie
+wzoru kwestionariusza osobowego oraz szczegółowych zasad i trybu przeprowadzania postępowania kwalifikacyjnego wobec kandydatów do służby w Agencji Bezpieczeństwa Wewnętrznego (Dz. U. poz. 1393), które stanowią:
+„§ 2. W sprawach dotyczących postępowania kwalifikacyjnego rozpoczętych i niezakończonych do dnia wejścia
+w życie rozporządzenia stosuje się przepisy dotychczasowe.
+§ 3. Rozporządzenie wchodzi w życie po upływie 7 dni od dnia ogłoszenia.”.
+Prezes Rady Ministrów: D. Tusk
+
+Dziennik Ustaw
+
+– 2 –
+
+Poz. 61
+
+Załącznik do obwieszczenia Prezesa Rady Ministrów
+z dnia 30 września 2013 r. (poz. 61)
+
+ROZPORZĄDZENIE
+
+PREZESA RADY MINISTRÓW
+z dnia 29 listopada 2002 r.
+
+w sprawie wzoru kwestionariusza osobowego oraz szczegółowych zasad i trybu przeprowadzania
+postępowania kwalifikacyjnego wobec kandydatów do służby w Agencji Bezpieczeństwa Wewnętrznego
+
+Na podstawie art. 46 ust. 3 ustawy z dnia 24 maja 2002 r. o Agencji Bezpieczeństwa Wewnętrznego oraz Agencji
+Wywiadu (Dz. U. z 2010 r. Nr 29, poz. 154, z późn. zm.1)) zarządza się, co następuje:
+
+§ 1. Ilekroć w rozporządzeniu jest mowa o:
+
+„ustawie” – rozumie się przez to ustawę z dnia 24 maja 2002 r. o Agencji Bezpieczeństwa Wewnętrznego oraz Agencji Wywiadu;
+
+2)2) „komórce kadrowej” – rozumie się przez to komórkę właściwą w sprawach naboru w jednostce organizacyjnej właściwej w sprawach kadrowych, w Centralnym Ośrodku Szkolenia Agencji Bezpieczeństwa Wewnętrznego lub w delegaturze Agencji Bezpieczeństwa Wewnętrznego;
+3)3) „ustawie o ochronie informacji niejawnych” – rozumie się przez to ustawę z dnia 5 sierpnia 2010 r. o ochronie informacji niejawnych (Dz. U. Nr 182, poz. 1228);
+„postępowaniu sprawdzającym” – rozumie się przez to postępowanie sprawdzające, przeprowadzane na podstawie
+ustawy o ochronie informacji niejawnych.
+
+§ 2. 1. Postępowanie kwalifikacyjne ma na celu ustalenie, czy kandydat spełnia określone w ustawie warunki do pełnienia służby w Agencji Bezpieczeństwa Wewnętrznego.
+2. Postępowanie kwalifikacyjne prowadzi kierownik komórki kadrowej, z uwzględnieniem przepisów ustawy o ochronie informacji niejawnych, z zastrzeżeniem ust. 3.
+3. Postępowanie sprawdzające prowadzi pełnomocnik ochrony w Agencji Bezpieczeństwa Wewnętrznego.
+§ 3. 1. Postępowanie kwalifikacyjne rozpoczyna przyjęcie przez komórkę kadrową pisemnego podania o przyjęcie do
+służby w Agencji Bezpieczeństwa Wewnętrznego.
+2. Kierownik komórki kadrowej może odmówić poddania kandydata postępowaniu kwalifikacyjnemu lub postępowanie
+takie przerwać w każdym czasie, bez podania kandydatowi przyczyny, w przypadku niespełnienia przez kandydata wymogów wynikających z przepisów ustawy.
+§ 4. Kandydat, którego zawiadomiono o przyjęciu jego podania, dostarcza komórce kadrowej następujące dokumenty:
+wypełniony kwestionariusz osobowy, którego wzór określa załącznik do rozporządzenia, wraz z 3 aktualnymi fotografiami;
+
+Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2010 r. Nr 182, poz. 1228 i Nr 238, poz. 1578, z 2011 r.
+Nr 53, poz. 273, Nr 84, poz. 455, Nr 117, poz. 677 i Nr 230, poz. 1371, z 2012 r. poz. 627 i 908 oraz z 2013 r. poz. 628, 675, 1247
+i 1351.
+W brzmieniu ustalonym przez § 1 rozporządzenia Prezesa Rady Ministrów z dnia 4 października 2007 r. zmieniającego rozporządzenie w sprawie wzoru kwestionariusza osobowego oraz szczegółowych zasad i trybu przeprowadzania postępowania kwalifikacyjnego wobec kandydatów do służby w Agencji Bezpieczeństwa Wewnętrznego (Dz. U. Nr 192, poz. 1387), które weszło w życie
+z dniem 3 listopada 2007 r.
+W brzmieniu ustalonym przez § 1 pkt 1 rozporządzenia Prezesa Rady Ministrów z dnia 3 grudnia 2012 r. zmieniającego rozporządzenie w sprawie wzoru kwestionariusza osobowego oraz szczegółowych zasad i trybu przeprowadzania postępowania kwalifikacyjnego wobec kandydatów do służby w Agencji Bezpieczeństwa Wewnętrznego (Dz. U. poz. 1393), które weszło w życie z dniem
+20 grudnia 2012 r.
+
+Dziennik Ustaw
+
+– 3 –
+
+Poz. 61
+
+własnoręcznie napisany życiorys;
+
+świadectwa pracy lub służby z poprzednich miejsc pracy lub służby;
+
+dokumenty potwierdzające posiadane wykształcenie i kwalifikacje zawodowe, w tym specjalistyczne;
+
+wypełnioną ankietę bezpieczeństwa osobowego, określoną w przepisach ustawy o ochronie informacji niejawnych;
+
+inne dokumenty, w szczególności potwierdzające jego umiejętności i osiągnięcia zawodowe.
+
+§ 5. 1. Postępowanie kwalifikacyjne obejmuje następujące etapy:
+
+1)4) rozmowę kwalifikacyjną przeprowadzoną przez funkcjonariusza komórki kadrowej z kandydatem w celu ustalenia
+jego przydatności do służby w Agencji Bezpieczeństwa Wewnętrznego oraz motywacji do jej podjęcia; wstępna ocena
+przydatności kandydata do służby w Agencji Bezpieczeństwa Wewnętrznego jest przedstawiana w formie pisemnej
+notatki służbowej z rozmowy z kandydatem sporządzonej przez funkcjonariusza prowadzącego rozmowę;
+
+2)5) badanie psychologiczne kandydata mające na celu uzyskanie opinii psychologicznej co do zdolności psychicznej do
+służby w Agencji Bezpieczeństwa Wewnętrznego;
+
+sprawdzenie w ewidencjach, rejestrach i kartotekach prawdziwości danych zawartych w kwestionariuszu osobowym;
+
+przeprowadzenie wywiadu w miejscu zamieszkania i pracy kandydata oraz uzyskanie opinii od osób polecających
+kandydata;
+
+uzyskanie orzeczenia właściwej komisji lekarskiej podległej Szefowi Agencji Bezpieczeństwa Wewnętrznego, ustalającego zdolność fizyczną i psychiczną do służby w Agencji Bezpieczeństwa Wewnętrznego;
+
+6)6) egzamin sprawności fizycznej kandydata;
+
+6a)7) badania kandydata ubiegającego się o przyjęcie do służby w Agencji Bezpieczeństwa Wewnętrznego na stanowisko
+wymagające szczególnych umiejętności lub predyspozycji, mające na celu sprawdzenie przydatności do służby na takim stanowisku:
+
+badanie psychofizjologiczne,
+
+badanie psychotechniczne,
+
+czynności mające na celu sprawdzenie szczególnych umiejętności lub predyspozycji kandydata;
+
+przeprowadzenie odpowiedniego postępowania sprawdzającego, mającego na celu ustalenie, czy kandydat daje rękojmię zachowania tajemnicy.
+
+2. Przed rozpoczęciem rozmowy, o której mowa w ust. 1 pkt 1, kandydat jest obowiązany, na żądanie, okazać dowód
+osobisty.
+3. Czynności, o których mowa w ust. 1 pkt 3–7, mogą być realizowane niezależnie od siebie.
+
+§ 6.8) 1. Niepoddanie się badaniom i czynnościom, o których mowa w § 5 ust. 1, powoduje odstąpienie od prowadzenia
+postępowania kwalifikacyjnego.
+2. Odstępuje się od prowadzenia postępowania kwalifikacyjnego w przypadku, gdy kandydat uzyskał orzeczenie właściwej komisji lekarskiej o niezdolności do służby lub nie daje rękojmi zachowania tajemnicy stosownie do wymogów określonych w ustawie o ochronie informacji niejawnych.
+
+W brzmieniu ustalonym przez § 1 pkt 2 rozporządzenia, o którym mowa w odnośniku 3.
+W brzmieniu ustalonym przez § 1 pkt 1 lit. a rozporządzenia Prezesa Rady Ministrów z dnia 21 października 2010 r. zmieniającego
+rozporządzenie w sprawie wzoru kwestionariusza osobowego oraz szczegółowych zasad i trybu przeprowadzania postępowania
+kwalifikacyjnego wobec kandydatów do służby w Agencji Bezpieczeństwa Wewnętrznego (Dz. U. Nr 201, poz. 1328), które weszło
+w życie z dniem 13 listopada 2010 r.
+W brzmieniu ustalonym przez § 1 pkt 1 lit. b rozporządzenia, o którym mowa w odnośniku 5.
+Dodany przez § 1 pkt 1 lit. c rozporządzenia, o którym mowa w odnośniku 5.
+W brzmieniu ustalonym przez § 1 pkt 2 rozporządzenia, o którym mowa w odnośniku 5.
+
+Dziennik Ustaw
+
+– 4 –
+
+Poz. 61
+
+3. Negatywny wynik badań i czynności, o których mowa w § 5 ust. 1 pkt 1–4, 6 oraz 6a, może spowodować odstąpienie
+od prowadzenia postępowania kwalifikacyjnego.
+4. W przypadku, o którym mowa w ust. 3, kierownik komórki kadrowej wydaje zgodę na prowadzenie postępowania
+kwalifikacyjnego, jeżeli znajduje to uzasadnienie w potrzebach kadrowych służby. Przepis § 7 ust. 3 stosuje się odpowiednio.
+§ 7. 1.9) Postępowanie kwalifikacyjne kończy się końcową oceną przydatności kandydata do służby w Agencji Bezpieczeństwa Wewnętrznego, umieszczaną w kwestionariuszu osobowym, dokonaną przez funkcjonariusza prowadzącego postępowanie kwalifikacyjne i przez kierownika komórki kadrowej.
+2. Przy ostatecznej ocenie predyspozycji kandydata do służby w Agencji Bezpieczeństwa Wewnętrznego bierze się pod
+uwagę w szczególności:
+wiek kandydata;
+
+poziom lub kierunek jego wykształcenia;
+
+znajomość języków obcych;
+
+umiejętność obsługi programów komputerowych.
+
+3. Ocena, o której mowa w ust. 1, jest zatwierdzana przez kierownika jednostki organizacyjnej, w której jest prowadzone postępowanie kwalifikacyjne.
+§ 8. 1. Kandydata, wobec którego przeprowadzone postępowanie kwalifikacyjne zakończyło się pozytywną oceną predyspozycji do służby w Agencji Bezpieczeństwa Wewnętrznego, zawiadamia się o możliwości przyjęcia do służby w Agencji Bezpieczeństwa Wewnętrznego.
+
+2. Kandydata, wobec którego przeprowadzone postępowanie kwalifikacyjne zakończyło się negatywną oceną predyspozycji do służby w Agencji Bezpieczeństwa Wewnętrznego, zawiadamia się pisemnie o odmowie przyjęcia do służby
+w Agencji Bezpieczeństwa Wewnętrznego.
+
+§ 9. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia10).11)
+
+W brzmieniu ustalonym przez § 1 pkt 3 rozporządzenia, o którym mowa w odnośniku 3.
+Rozporządzenie zostało ogłoszone w dniu 11 grudnia 2002 r.
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Prezesa Rady Ministrów z dnia 12 listopada 2001 r. w sprawie wzoru
+kwestionariusza osobowego oraz szczegółowych zasad i trybu przeprowadzania postępowania kwalifikacyjnego wobec kandydatów
+do służby w Urzędzie Ochrony Państwa (Dz. U. Nr 133, poz. 1486) zachowanym w mocy na podstawie art. 232 ustawy z dnia
+24 maja 2002 r. o Agencji Bezpieczeństwa Wewnętrznego oraz Agencji Wywiadu (Dz. U. Nr 74, poz. 676).
+
+Dziennik Ustaw
+
+– 5 –
+
+Poz. 61
+Załącznik do rozporządzenia Prezesa Rady Ministrów
+z dnia 29 listopada 2002 r.12)
+
+WWZÓR
+
+Załącznik do rozporządzenia
+Prezesa Rady Ministrów
+z dnia 29 listopada 2002 r.12)
+
+(odpowiednia klauzula tajności)
+
+………………..………...
+
+(po wypełnieniu)
+
+(pieczęć jednostki organizacyjnej)
+
+L.dz. …………………………
+
+Egzemplarz pojedynczy
+
+Uwaga!
+1) W przypadku braku miejsca w kwestionariuszu osobowym
+można składać informacje na dodatkowym arkuszu.
+2) Przed wypełnieniem należy przeczytać cały kwestionariusz
+osobowy i zapoznać się z pouczeniem na str. 8
+
+KWESTIONARIUSZ OSOBOWY
+
+kandydata do służby w Agencji Bezpieczeństwa Wewnętrznego
+
+Dane osobowe
+Nazwisko i imię (imiona)
+Imiona rodziców, nazwisko
+panieńskie matki
+Nazwisko rodowe
+
+Data i miejsce urodzenia
+Stan cywilny
+
+Narodowość
+
+Obywatelstwo
+
+Czy posiadał(a) Pan(i) inne
+obywatelstwo? (jakie, od kiedy)
+Czy używał(a) Pan(i) innego nazwiska
+lub pseudonimu? (jakiego, kiedy)
+Adres stałego zameldowania
+
+Adres zamieszkania
+(do korespondencji)
+Telefony kontaktowe
+Numer PESEL
+
+___________________________
+
+(odpowiednia klauzula tajności)
+(po wypełnieniu)
+
+W brzmieniu ustalonym przez § 1 pkt 4 rozporządzenia, o którym mowa w odnośniku 3.
+
+W brzmieniu ustalonym przez § 1 pkt 4 rozporządzenia, o którym mowa w odnośniku 3.
+
+Dziennik Ustaw
+
+– 6 –
+(odpowiednia klauzula tajności)
+(po wypełnieniu)
+
+Nazwa oraz adres organizacji bądź stowarzyszenia
+
+Pełnione funkcje
+
+Egzemplarz pojedynczy
+
+Przynależność do partii politycznych, organizacji społecznych i związkowych, w tym
+do korporacji gospodarczych i zawodowych oraz stowarzyszeń (krajowych i zagranicznych),
+w przeszłości i obecnie:
+Okres od – do
+
+L.dz. …………………………
+
+Poz. 61
+
+Odznaczenia
+i odznaki
+
+…………………………………………………………………..…………………………………………………
+
+Wykształcenie i kwalifikacje kandydata:
+
+…………………………………………………………………….………………………………………………………………
+
+(nazwa szkoły/uczelni, kierunek, rok rozpoczęcia i zakończenia, tryb nauki, adres)
+
+……………………………………………………………………………………………………………………………………
+
+…………………………………………………………………………………………………………………………………….
+
+…………………………………………………………………….………………………………………………………………
+(nazwa szkoły/uczelni, kierunek, rok rozpoczęcia i zakończenia, tryb nauki, adres)
+
+Wykształcenie
+(proszę podać
+ukończone szkoły
+ponadpodstawowe
+i wyższe)
+
+……………………………………………………………………………………………………………………………………
+……………………………………………………………………………………………………………………………………
+
+…………………………………………………………………….………………………………………………………………
+(nazwa szkoły/uczelni, kierunek, rok rozpoczęcia i zakończenia, tryb nauki, adres)
+
+……………………………………………………………………………………………………………………………………
+……………………………………………………………………………………………………………………………………
+
+…………………………………………………………………….………………………………………………………………
+(nazwa szkoły/uczelni, kierunek, rok rozpoczęcia i zakończenia, tryb nauki, adres)
+
+……………………………………………………………………………………………………………………………………
+
+……………………………………………………………………………………………………………………………………
+
+……………………………………………………………………….……………..……………
+
+Czy obecnie kontynuuje Pan(i) naukę?
+
+(nazwa szkoły/uczelni, kierunek, tryb nauki, planowany rok ukończenia)
+
+..………………………………………………………………………………….………………
+……………………………………………………………………………...……………………
+
+(odpowiednia klauzula tajności)
+(po wypełnieniu)
+
+Dziennik Ustaw
+
+– 7 –
+
+Poz. 61
+
+L.dz. …………………………
+
+(odpowiednia klauzula tajności)
+(po wypełnieniu)
+
+Egzemplarz pojedynczy
+
+...………………………………………………………………………………….….…………
+
+Stopień naukowy, tytuł zawodowy
+
+……………………………………………………………………………………..…………...
+
+Specjalizacja według wykształcenia
+(krótki opis)
+
+...………………………………………………………………………………….….…………
+……………………………………………………………………………………..…………..
+
+...………………………………………………………………………………….……….……
+
+Tematy prac dyplomowych
+
+……………………………………………………………………………………..…………...
+
+Osiągnięcia i wyróżnienia z okresu
+nauki (wyniki w olimpiadach przedmiotowych, konkursach, zawodach
+sportowych itp.)
+
+...………………………………………………………………………………….………..……
+……………………………………………………………………………………..…………...
+
+kiedykolwiek
+zrezygnował(a)
+Pan(i) z nauki w szkole/uczelni
+lub został(a) z niej usunięty(-ta)?
+Dodatkowe
+ukończone
+szkolenia
+i kursy (zakres tematyczny)
+
+……………………………………………………………………………………..…………...
+
+…………………………………………………………………………...……..………………
+………………………………………………………………………………………………….
+
+Znajomość języków obcych (proszę
+podać poziom zaawansowania, nazwę
+posiadanego dyplomu lub certyfikatu)
+
+...………………………………………………………………………..………….……………
+
+Dodatkowe
+kwalifikacje
+specjalistyczne,
+uprawnienia,
+licencje,
+świadectwa (proszę podać rok ich
+uzyskania)
+
+Umiejętność obsługi komputera (bazy
+danych, edytory tekstów i inne
+programy użytkowe)
+
+Zainteresowania pozazawodowe
+
+…………………………………………………………...………………………………………
+….………………………………………………………………………………………………
+
+…………………………………………………………………………………………………
+…………………………………………………………………………………………………
+
+…………………………………………………………………………...……………..………
+……………………………………………………………………………………………….…
+
+………...……………………………………………………………………..…………..…..…
+……………………………………………………………………………………..……………
+
+(odpowiednia klauzula tajności)
+(po wypełnieniu)
+
+Dziennik Ustaw
+
+– 8 –
+
+(odpowiednia klauzula tajności)
+(po wypełnieniu)
+
+L.dz. …………………………
+
+Poz. 61
+
+Egzemplarz pojedynczy
+
+Powszechny obowiązek obrony Rzeczypospolitej Polskiej i służba wojskowa:
+
+Przynależność ewidencyjna do WKU:
+
+Seria, numer i data wydania książeczki wojskowej:
+Kategoria zdrowia:
+
+Służba wojskowa*
+
+Stopień wojskowy:
+Numer rozkazu i data nadania:
+Okres pełnienia służby:
+
+Stosunek
+powszechnego
+obowiązku obrony Rzeczypospolitej
+Polskiej (proszę zakreślić właściwą
+odpowiedź):
+a) nie podlega (proszę podać
+powód)
+…………………………………..
+b) przeniesiony do rezerwy
+po odbyciu zasadniczej służby
+wojskowej
+c) przeniesiony do rezerwy bez
+odbycia
+zasadniczej
+służby
+wojskowej
+d) inne
+………………………………….………………...
+
+Ewentualny powód odroczenia służby
+wojskowej:
+…………………………………………………...….…..
+
+Kary:
+
+Nagrody:
+
+.………………………….………………………..
+
+…………………………….............................................
+
+Jednostka wojskowa lub rodzaj formacji:
+
+Zajmowane stanowiska:
+
+Odbyte kursy i szkolenia:
+
+* Wypełnia się w przypadku jej odbycia.
+
+Miejsca pracy lub służby, inne źródła utrzymania, także za granicą (proszę podać również okresy
+równorzędne z zatrudnieniem, np.: pobyt w wojsku, okres otrzymywania zasiłku itp.):
+Okres od – do Nazwa i dokładny adres zakładu pracy
+
+Zajmowane stanowisko
+
+Przyczyna zmiany
+miejsca pracy
+
+...……………………………………………...…………
+
+……………………………….……
+
+…………………….…………...
+
+...………………………………………………...………
+
+……………………………….……
+
+…………………….…………...
+
+...………………………………………………...………
+
+……………………………….……
+
+…………………….…………...
+
+...………………………………………………...………
+
+……………………………….……
+
+…………………….…………...
+
+...………………………………………………...………
+
+……………………………….……
+
+…………………….…………...
+
+(odpowiednia klauzula tajności)
+(po wypełnieniu)
+
+Dziennik Ustaw
+
+– 9 –
+
+(odpowiednia klauzula tajności)
+(po wypełnieniu)
+
+Czy kiedykolwiek został(a) Pan(i)
+zwolniony(-na) dyscyplinarnie lub
+porzucił(a) pracę? (proszę podać
+powody)
+Czy toczyło się/toczy się w stosunku
+Pana(-ni)
+postępowanie
+dyscyplinarne lub wyjaśniające?
+
+Egzemplarz pojedynczy
+
+……………………………………………………………………………………………………
+……………………………………………………………………………………………………
+……………………………………………………………………………………………………
+……………………………………………………………………………………………………
+……………………………………………………………………………………………………
+………………………………………………………………………………………………….
+
+Dotychczasowe miejsca zamieszkania:
+Okres od – do
+
+L.dz. …………………………
+
+Poz. 61
+
+Charakter zamieszkania
+(stały, czasowy, bez meldunku)
+
+Adresy
+
+…………………………………..……………………...……
+
+………………………………………………………………….…
+
+…………………………………..……………………...……
+
+………………………………………………………………….…
+
+…………………………………..……………………...……
+
+………………………………………………………………….…
+
+…………………………………..……………………...……
+
+………………………………………………………………….…
+
+…………………………………..……………………...……
+
+………………………………………………………………….…
+
+kraju, termin pobytu oraz
+określić charakter wyjazdu)
+
+Czy w trakcie pobytu za granicą był(a) Pan(i)
+indagowany(-na) przez tamtejsze władze (policyjne,
+imigracyjne, skarbowe, celne, inne) – w jakiej
+formie i na jaki temat?
+
+Czy kiedykolwiek był(a) Pan(i) karany(-na)
+w postępowaniu sądowym, administracyjnym, ……………………………………………………………………………..……
+skarbowym? (za co, kiedy, proszę podać rodzaj …………………………………………………….……………………..…….
+…………….…………………………………………………….……….….…
+kary)
+Czy toczyło się/toczy się w stosunku do Pana(-ni) ……………….…………………………………………………………………
+takie postępowanie?
+Czy przebywał(a) Pan(i) za granicą?
+(proszę podać na
+(proszę zakreślić właściwą odpowiedź)
+dodatkowym arkuszu nazwę
+…………………………………………………………………………………
+…………………………………………………………………………………
+………………………..........……………………………………………..……
+…………………………………………………………………………………
+
+(odpowiednia klauzula tajności)
+(po wypełnieniu)
+
+Dziennik Ustaw
+
+– 10 –
+
+Czy utrzymuje Pan(i) kontakty z cudzoziemcami
+lub Polakami przebywającymi za granicą?
+(proszę zakreślić właściwą odpowiedź)
+
+(proszę podać na
+dodatkowym arkuszu dane
+osobowe, charakter i formę
+kontaktów)
+
+Czy służył(a) lub ubiegał(a) się Pan(i) o przyjęcie
+służby
+Agencji
+Bezpieczeństwa
+Wewnętrznego, Agencji Wywiadu, Centralnym
+Biurze Antykorupcyjnym, Policji, Biurze Ochrony
+Rządu, Straży Granicznej, Państwowej Straży
+Pożarnej,
+Żandarmerii
+Wojskowej,
+Siłach ……………………………………………………………………..….……..…
+Zbrojnych Rzeczypospolitej Polskiej, Służbie ………………………..………………………………........…..………………
+Kontrwywiadu Wojskowego, Służbie Wywiadu …………………………....………………………..……………….…….……
+Wojskowego, Służbie Więziennej lub Służbie ………………………...………..………………………………………………
+Celnej,
+Milicji
+Obywatelskiej,
+Służbie
+Bezpieczeństwa, Urzędzie Ochrony Państwa,
+Wojskowych Służbach Informacyjnych? (kiedy,
+gdzie, proszę podać powód zwolnienia lub odmowy
+przyjęcia)
+Przez kogo został(a) Pan(i)
+skierowany(-na) lub polecony(-na) …………………………………………...……………….…………………………….…………….........
+do służby w Agencji
+Bezpieczeństwa Wewnętrznego?
+Proszę podać motywy ubiegania
+……………………………………………………………………………………………………………
+się o przyjęcie do służby w
+……………………………………………………………………………………………………………
+Agencji
+Bezpieczeństwa
+……………………………………………………………………………………………………………
+Wewnętrznego
+
+Egzemplarz pojedynczy
+
+(odpowiednia klauzula tajności)
+(po wypełnieniu)
+
+L.dz. …………………………
+
+Poz. 61
+
+…….........…………………………………….….…….………………………………..…….………….
+
+Jakie umiejętności opanował(a)
+Pan(i) w stopniu bardzo dobrym?
+
+…..………………………….…..………………………………………….….….……………………….
+……………….….…….……………….…………………………….………………………………..….
+….……………..………………………….…..………………………………………….….….…………
+…………………………………………………………………………………………………………….
+
+……………………………………………...………………………………………………..……………
+…………………………………..………………………………………………..……………………….
+…………………………..………………………………………………..………………………………..
+.....................................................................................................................................................................
+
+Dane osobowe:
+1) rodziców i rodzeństwa, współmałżonka lub konkubenta (konkubiny) oraz jego (jej) rodziców
+i rodzeństwa
+2) dzieci (w tym dzieci współmałżonka lub konkubenta (konkubiny), przysposobione lub wzięte
+na wychowanie w ramach rodziny zastępczej), dane współmałżonków rodzeństwa własnego
+i współmałżonka lub konkubenta (konkubiny) oraz innych osób wspólnie zamieszkujących
+z Panem(-nią)
+
+Proszę podać liczbę dni czasowej
+niezdolności do pracy lub służby
+stwierdzonej zaświadczeniem
+lekarskim w ubiegłym roku
+
+(odpowiednia klauzula tajności)
+(po wypełnieniu)
+
+Dziennik Ustaw
+
+– 11 –
+
+(odpowiednia klauzula tajności)
+(po wypełnieniu)
+
+L.dz. …………………………
+
+Stopień
+pokrewieństwa
+
+Poz. 61
+
+Egzemplarz pojedynczy
+
+Nazwisko i imię
+
+………………………………
+
+Miejsce pracy, adres,
+zajmowane stanowisko
+(ostatnie)
+
+Adres
+zamieszkania
+
+……………………………………………….……..
+
+........…………………
+
+…………………….......……………………………………………….……..
+……………………………………………….……..
+
+........…………………
+
+……………………………………………….……..
+
+........…………………
+
+…………………….......……………………………………………….……..
+……………………………………………….……..
+
+........…………………
+
+……………………………………………….……..
+
+........…………………
+
+…………………….......……………………………………………….……..
+……………………………………………….……..
+
+........…………………
+
+……………………………………………….……..
+
+........…………………
+
+…………………….......……………………………………………….……..
+……………………………………………….……..
+
+........…………………
+
+………………………………
+
+……………………………………………….……..
+
+…………………….......……………………………………………….……..
+……………………………………………….……..
+
+........…………………
+
+……………………………………………….……..
+
+........…………………
+
+…………………….......……………………………………………….……..
+……………………………………………….……..
+
+........…………………
+
+……………………………………………….……..
+
+........…………………
+
+…………………….......……………………………………………….……..
+……………………………………………….……..
+
+........…………………
+
+………………………………
+
+………………………………
+
+………………………………
+
+Czy ktoś z wymienionych w pkt 17 członków
+(proszę podać na
+rodziny był karany w postępowaniu sądowym?
+dodatkowym arkuszu rodzaj
+(proszę zakreślić właściwą odpowiedź)
+
+........………………
+
+........…………………
+
+………………………………
+
+........…………………
+
+………………………………
+
+Data
+i miejsce
+urodzenia
+
+........…………………
+
+........…………………
+
+........…………………
+
+........…………………
+
+........…………………
+
+kary, kiedy i za co)
+
+(odpowiednia klauzula tajności)
+(po wypełnieniu)
+
+Dziennik Ustaw
+
+– 12 –
+(odpowiednia klauzula tajności)
+(po wypełnieniu)
+
+L.dz. …………………………
+
+Poz. 61
+
+Egzemplarz pojedynczy
+
+Czy ktoś z wymienionych w pkt 17 członków
+rodziny przebywał za granicą?
+(proszę zakreślić właściwą odpowiedź)
+
+Czy ktoś z wymienionych w pkt 17 członków
+rodziny utrzymuje kontakty z cudzoziemcami lub
+Polakami przebywającymi za granicą?
+(proszę zakreślić właściwą odpowiedź)
+
+Proszę podać trzy osoby, które mogą udzielić Panu(-ni) rekomendacji, znające Pana(-nią) przynajmniej
+2 lata (nie mogą to być członkowie rodziny wymienieni w pkt 17 oraz osoby,
+które obsługują Pana(-ni) interesy majątkowe lub z którymi z racji wykonywanego przez nie zawodu
+łączą Pana(-nią) stosunki szczególnego zaufania):
+
+(proszę podać na
+dodatkowym arkuszu osobę,
+nazwę kraju, termin pobytu
+oraz określić charakter
+wyjazdu)
+
+(proszę podać na
+dodatkowym arkuszu dane
+osobowe, charakter i formę
+kontaktów)
+
+Miejsce pracy, telefon
+
+Dokładny, aktualny adres
+zamieszkania, numer
+telefonu
+
+……………………………………………………
+
+………………………………………………………………
+
+…………………………………………………..
+
+……………………………………………………………….
+
+Nazwisko i imię
+Numer PESEL
+
+……………………………………………………
+
+………………………………………………………………
+
+…………………………………………………..
+
+……………………………………………………………….
+
+……………………………………………………
+
+………………………………………………………………
+
+…………………………………………………..
+
+……………………………………………………………….
+
+22. Pouczenie:
+1) Kwestionariusz osobowy kandydata do służby w Agencji Bezpieczeństwa Wewnętrznego nie podlega
+zwrotowi.
+2) Podanie niepełnych danych może być powodem przedłużenia postępowania kwalifikacyjnego.
+3) Podanie nieprawdziwych danych lub zatajenie prawdziwych danych stanowi podstawę odmowy przyjęcia do
+służby w Agencji Bezpieczeństwa Wewnętrznego.
+4) Stosownie do art. 23 ust. 1 pkt 1 ustawy z dnia 29 sierpnia 1997 r. o ochronie danych osobowych (Dz. U.
+z 2002 r. Nr 101, poz. 926, z późn. zm.) oświadczam, że wyrażam zgodę na przetwarzanie moich danych
+osobowych zawartych w niniejszym kwestionariuszu osobowym i oświadczam, że zostałem(-łam)
+pouczony(-na) o zasadach postępowania kwalifikacyjnego celem przyjęcia do służby w Agencji
+Bezpieczeństwa Wewnętrznego.
+5) Prawdziwość danych podanych w kwestionariuszu osobowym potwierdzam własnoręcznym podpisem.
+………………………………………………
+(miejscowość i data wypełnienia)
+
+…………………………………………….…….
+(podpis kandydata)
+
+(odpowiednia klauzula tajności)
+(po wypełnieniu)
+
+L.dz. …………………………
+
+– 13 –
+
+Poz. 61
+
+(odpowiednia klauzula tajności)
+(po wypełnieniu)
+
+Dziennik Ustaw
+
+Egzemplarz pojedynczy
+
+23. Kwestionariusz osobowy przyjął i sprawdził na podstawie dowodu osobistego numer ………………………………..
+wydanego przez ……………………………………………………………….…………………… w dniu ……………………………………….……
+data ważności dowodu osobistego …………………………………………..………
+……………………………………………………….
+(miejscowość i data wypełnienia)
+
+………………………………………………………………………………………
+(stopień, imię i nazwisko funkcjonariusza przyjmującego kwestionariusz)
+
+24. Końcowa ocena przydatności kandydata do służby w Agencji Bezpieczeństwa Wewnętrznego na podstawie
+informacji zawartych w kwestionariuszu osobowym i załączonej dokumentacji:
+……………………………………………………………………………………………………………………………………………………………….……………….….
+
+………………………………………………………………………………………………………………………………………………………….……………….…….….
+
+………………………………………………………………………………………………………………………………………………………….………………….….….
+………………………………………………………………………………………
+(pieczęć i podpis funkcjonariusza prowadzącego postępowanie kwalifikacyjne)
+
+………………………………………….
+(miejscowość i data)
+
+25. Końcowa ocena przydatności kandydata do służby w Agencji Bezpieczeństwa Wewnętrznego, po
+przeprowadzonym postępowaniu kwalifikacyjnym:
+……………………………………………………………………………………………………………………………………………………......………..………….…….
+………………………………………………………………………………………………………………………………………………………………...…………..…….
+…………………………………………………………………………………………………………………………………………….....………………..…………..…….
+……………………………………………………………………………………………………………………………………………………………….…………...….….
+…………………………………………
+(miejscowość i data)
+
+……….………………………………………………………..…………
+(pieczęć i podpis kierownika komórki kadrowej)
+
+26. Stanowisko kierownika jednostki organizacyjnej, w której jest prowadzone postępowanie kwalifikacyjne:
+………………………………………………………………………………………………………………………………………………………………………..…………
+………………………………………………………………………………………………………………………………………………………….…………….………....
+………………………………………………………………………………………………………………………………………………………………………..…………
+………………………………………………………………………………………………………………………………………………………….…………….………....
+
+…………………………………………
+
+……….………………………………………………………………………
+
+(miejscowość i data)
+
+(pieczęć i podpis kierownika jednostki organizacyjnej)
+
+27. Uwagi (propozycje etatowe)
+
+Wykonano w egzemplarzu pojedynczym – materiały opracowania kadrowego
+Wykonał: ………………………………………………………………………
+
+(odpowiednia klauzula tajności)
+(po wypełnieniu)

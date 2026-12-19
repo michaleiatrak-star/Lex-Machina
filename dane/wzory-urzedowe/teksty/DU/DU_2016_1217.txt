@@ -1,0 +1,704 @@
+ŹRÓDŁO: Dz.U. 2016 poz. 1217 (ELI DU/2016/1217) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2016/1217/text.pdf
+SHA-256 PDF: a42c329a86ab822b63f176784d7d7136d6d3e98e5c2f31d3bf95cd6684e5466e
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2016/1217; wzory_urzedowe.py sprawdz --online)
+
+Krzysztof Madej
+
+DZIENNIK USTAW
+
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 11 sierpnia 2016 r.
+Poz. 1217
+
+ROZPORZĄDZENIE
+MINISTRA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI 1)
+z dnia 21 lipca 2016 r.
+
+w sprawie wzoru wniosku o udzielenie lub zmianę koncesji na wykonywanie działalności gospodarczej
+w zakresie usług ochrony osób i mienia
+
+Na podstawie art. 17 ust. 8 ustawy z dnia 22 sierpnia 1997 r. o ochronie osób i mienia (Dz. U. z 2014 r. poz. 1099,
+z 2015 r. poz. 1505 oraz z 2016 r. poz. 65 i 904) zarządza się, co następuje:
+§ 1. 1. Określa się wzór wniosku o udzielenie lub zmianę koncesji na wykonywanie działalności gospodarczej w zakresie
+usług ochrony osób i mienia, składanego do organu koncesyjnego przez przedsiębiorcę.
+
+2. Wzór wniosku jest określony w załączniku do rozporządzenia.
+
+§ 2. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.2)
+
+Minister Spraw Wewnętrznych i Administracji: M. Błaszczak
+
+Minister Spraw Wewnętrznych i Administracji kieruje działem administracji rządowej – sprawy wewnętrzne, na podstawie § 1 ust. 2
+pkt 2 rozporządzenia Prezesa Rady Ministrów z dnia 17 listopada 2015 r. w sprawie szczegółowego zakresu działania Ministra
+Spraw Wewnętrznych i Administracji (Dz. U. poz. 1897 i 2088).
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Spraw Wewnętrznych z dnia 6 grudnia 2013 r. w sprawie
+wzoru wniosku o udzielenie lub zmianę koncesji na wykonywanie działalności gospodarczej w zakresie usług ochrony osób i mienia
+(Dz. U. poz. 1566), które na podstawie art. 37 ust. 2 ustawy z dnia 5 sierpnia 2015 r. o zmianie ustaw regulujących warunki dostępu
+do wykonywania niektórych zawodów (Dz. U. poz. 1505) traci moc z dniem wejścia w życie niniejszego rozporządzenia.
+
+Dziennik Ustaw
+
+– 2 –
+
+Poz. 1217
+
+Załącznik Załącznik do rozporządzenia Ministra Spraw Wewnętrznych
+i Administracji
+z dniaWewnętrznych
+21 lipca 2016 r. (poz. 1217)
+do rozporządzenia
+Ministra Spraw
+i Administracji z dnia 21 lipca2016 r. (poz. …...)
+
+WZÓR WNIOSKU
+O UDZIELENIE
+ZMIANĘ
+WYKONYWANIE
+DZIAŁALNOŚCI
+WZÓR WNIOSKU
+O UDZIELENIE
+ZMIANĘKONCESJI
+KONCESJI NA
+WYKONYWANIE
+DZIAŁALNOŚCI
+GOSPODARCZEJ
+ZAKRESIE
+OCHRONY
+OSÓB
+I MIENIA
+GOSPODARCZEJ
+ZAKRESIE USŁUG
+USŁUG OCHRONY
+OSÓB
+I MIENIA
+
+WNIOSEK
+
+O UDZIELENIE (CZĘŚĆ A) LUB ZMIANĘ (CZĘŚĆ B) KONCESJI
+NA WYKONYWANIE DZIAŁALNOŚCI GOSPODARCZEJ W ZAKRESIE
+USŁUG OCHRONY OSÓB I MIENIA
+POUCZENIE:
+
+1. Wniosek należy wypełnić pismem drukowanym.
+2. Składając wniosek o udzielenie koncesji, przedsiębiorca wypełnia wszystkie rubryki w części oznaczonej
+literą A oraz ostatnią stronę wniosku, na której składa podpis (str. 10 formularza wniosku).
+3. Składając wniosek o zmianę koncesji, przedsiębiorca wypełnia:
+1) rubryki w części oznaczonej literą B dotyczące firmy przedsiębiorcy, numeru identyfikacji podatkowej
+(NIP), numeru w Rejestrze Przedsiębiorców Krajowego Rejestru Sądowego (KRS) – w przypadku
+przedsiębiorcy innego niż osoba fizyczna oraz odnoszące się do danych zawartych w koncesji
+podlegających zmianie;
+2) ostatnią stronę wniosku, na której składa podpis (str. 10 formularza wniosku).
+4. Załączniki do wniosku należy złożyć w oryginale, poświadczonych kopiach lub poświadczonych
+tłumaczeniach, zgodnie z art. 17 ust. 1a ustawy z dnia 22 sierpnia 1997 r. o ochronie osób i mienia.
+5. Informacja o wysokości opłaty skarbowej za udzielenie lub zmianę koncesji oraz numer konta,
+na który należy wnieść opłatę, są udostępnione na stronie internetowej Ministerstwa Spraw Wewnętrznych
+i Administracji www.mswia.gov.pl. Do wniosku należy dołączyć oryginał dowodu wniesienia należnej opłaty
+skarbowej. Dokument wygenerowany elektronicznie potwierdzający dokonanie zapłaty należnej opłaty
+skarbowej nie wymaga stempla i podpisu.
+
+O UDZIELENIE KONCESJI
+
+O ZMIANĘ KONCESJI Z DNIA
+
+CZĘŚĆ A – DOTYCZY UDZIELENIA KONCESJI
+
+I. PRZEDSIĘBIORCA
+
+FORMA PRAWNA PRZEDSIĘBIORCY
+
+PRZEDSIĘBIORCA BĘDĄCY OSOBĄ FIZYCZNĄ WPISANY DO CENTRALNEJ
+EWIDENCJI I INFORMACJI O DZIAŁALNOŚCI GOSPODARCZEJ
+
+PRZEDSIĘBIORCA INNY NIŻ OSOBA FIZYCZNA WPISANY DO REJESTRU
+PRZEDSIĘBIORCÓW KRAJOWEGO REJESTRU SĄDOWEGO
+
+Właściwe zaznaczyć „X” i wypełnić.
+
+Dziennik Ustaw
+
+Poz. 1217
+
+PRZEDSIĘBIORCA BĘDĄCY OSOBĄ FIZYCZNĄ
+
+CENTRALNEJ
+
+EWIDENCJI
+
+FIRMA PRZEDSIĘBIORCY ZGODNA Z WPISEM
+I INFORMACJI O DZIAŁALNOŚCI GOSPODARCZEJ
+
+– 3 –
+
+NUMER IDENTYFIKACJI PODATKOWEJ
+
+ADRES ZAMIESZKANIA
+1. WOJEWÓDZTWO
+2. MIEJSCOWOŚĆ
+3. POCZTA
+4. ULICA
+
+NR DOMU
+
+NR LOKALU
+
+PRZEDSIĘBIORCA INNY NIŻ OSOBA FIZYCZNA
+
+FIRMA PRZEDSIĘBIORCY ZGODNA Z WPISEM DO REJESTRU PRZEDSIĘBIORCÓW
+KRAJOWEGO REJESTRU SĄDOWEGO
+
+NUMER IDENTYFIKACJI PODATKOWEJ
+
+NUMER W REJESTRZE PRZEDSIĘBIORCÓW KRAJOWEGO REJESTRU SĄDOWEGO
+
+KOD POCZTOWY
+
+SIEDZIBA I ADRES
+
+1. WOJEWÓDZTWO
+2. MIEJSCOWOŚĆ
+
+KOD POCZTOWY
+
+3. POCZTA
+4. ULICA
+
+NR DOMU
+
+NR LOKALU
+
+Dziennik Ustaw
+
+– 4 –
+
+Poz. 1217
+
+II. ZAKRES I FORMY WNIOSKOWANEJ DZIAŁALNOŚCI GOSPODARCZEJ
+
+ZAKRES:
+USŁUGI OCHRONY OSÓB I MIENIA
+FORMY:
+
+BEZPOŚREDNIA OCHRONA FIZYCZNA
+
+ZABEZPIECZENIE TECHNICZNE
+
+III. DATA ROZPOCZĘCIA WYKONYWANIA DZIAŁALNOŚCI GOSPODARCZEJ
+OBJĘTEJ KONCESJĄ
+DZIEŃ
+
+MIESIĄC
+
+DATA DORĘCZENIA KONCESJI
+
+IV. ADRESY MIEJSC WYKONYWANIA DZIAŁALNOŚCI GOSPODARCZEJ OBJĘTEJ
+WNIOSKIEM, W TYM PRZECHOWYWANIA DOKUMENTACJI, O KTÓREJ
+MOWA W ART. 19 UST. 1 PKT 2 I 3 USTAWY Z DNIA 22 SIERPNIA 1997 R.
+O OCHRONIE OSÓB I MIENIA
+JEDNO
+
+WIELE
+
+podać liczbę
+
+1. WOJEWÓDZTWO
+2. MIEJSCOWOŚĆ
+
+KOD POCZTOWY
+
+3. POCZTA
+4. ULICA
+
+NR DOMU
+
+NR LOKALU
+
+V. INFORMACJE O POSIADANYCH KONCESJACH, ZEZWOLENIACH
+LUB WPISACH DO REJESTRU DZIAŁALNOŚCI REGULOWANEJ
+
+Jeżeli dotyczy wielu miejsc, podać ich adresy w załączniku do wniosku lub wpisując je w pkt IV, wykonać kopie
+strony 3 w liczbie odpowiadającej faktycznej liczbie miejsc wykonywania działalności.
+
+Właściwe zaznaczyć „X” i wypełnić.
+
+Dziennik Ustaw
+
+– 5 –
+
+Poz. 1217
+
+VI. DANE PRZEDSIĘBIORCY BĘDĄCEGO OSOBĄ FIZYCZNĄ, OSÓB UPRAWNIONYCH
+LUB WCHODZĄCYCH W SKŁAD ORGANU UPRAWNIONEGO DO
+REPREZENTOWANIA PRZEDSIĘBIORCY, PROKURENTÓW ORAZ
+PEŁNOMOCNIKA USTANOWIONEGO W CELU KIEROWANIA
+DZIAŁALNOŚCIĄ OKREŚLONĄ W KONCESJI 2
+
+właściciel; wspólnik spółki jawnej; komplementariusz, prezes zarządu komplementariusza, wiceprezes
+zarządu komplementariusza, członek zarządu komplementariusza, prokurent komplementariusza; prezes
+zarządu; wiceprezes zarządu; członek zarządu; prokurent; pełnomocnik ustanowiony w celu kierowania
+działalnością określoną w koncesji
+1. IMIĘ/IMIONA
+2. NAZWISKO
+3. DATA URODZENIA
+DZIEŃ
+
+4. MIEJSCE URODZENIA
+
+MIESIĄC
+
+5. OBYWATELSTWO
+
+6. NR PESEL – o ile został nadany
+
+7. SERIA I NUMER PASZPORTU albo innego dokumentu stwierdzającego tożsamość
+OKREŚLENIE RODZAJU DOKUMENTU
+
+SERIA I NUMER DOKUMENTU
+
+ADRES ZAMIESZKANIA – pobyt stały
+1. WOJEWÓDZTWO
+
+2. MIEJSCOWOŚĆ
+
+KOD POCZTOWY
+
+3. POCZTA
+4. ULICA
+
+5. NUMER TELEFONU
+
+NR DOMU
+
+NR LOKALU
+
+Jeżeli dotyczy wielu osób, należy wykonać kopie stron 4 i 5 oraz wypełnić je dla każdej osoby oddzielnie.
+Właściwe podkreślić.
+
+Dane nieobowiązkowe.
+
+Dziennik Ustaw
+
+– 6 –
+
+Poz. 1217
+
+ADRES ZAMIESZKANIA – pobyt czasowy
+
+2. MIEJSCOWOŚĆ
+
+KOD POCZTOWY
+
+3. POCZTA
+
+4. ULICA
+
+NR DOMU
+
+5. NUMER TELEFONU
+
+WPISANY NA LISTĘ:
+
+NR LOKALU
+
+KWALIFIKOWANYCH PRACOWNIKÓW OCHRONY FIZYCZNEJ
+
+1. WOJEWÓDZTWO
+
+PRZEZ KOMENDANTA WOJEWÓDZKIEGO W:/STOŁECZNEGO**** POLICJI
+
+DATA WPISU
+
+MIESIĄC
+
+DZIEŃ
+
+KWALIFIKOWANYCH PRACOWNIKÓW ZABEZPIECZENIA TECHNICZNEGO
+
+PRZEZ KOMENDANTA WOJEWÓDZKIEGO W:/STOŁECZNEGO**** POLICJI
+
+DATA WPISU
+
+DZIEŃ
+
+****
+
+MIESIĄC
+
+Właściwe zaznaczyć „X” i wypełnić.
+Dane nieobowiązkowe.
+
+Niepotrzebne skreślić.
+
+– 7 –
+
+CZĘŚĆ B – DOTYCZY ZMIANY KONCESJI Z DNIA
+
+I. PRZEDSIĘBIORCA
+
+Poz. 1217
+
+Dziennik Ustaw
+
+FIRMA PRZEDSIĘBIORCY ZGODNA Z WPISEM DO CENTRALNEJ EWIDENCJI
+I INFORMACJI O DZIAŁALNOŚCI GOSPODARCZEJ LUB Z WPISEM DO REJESTRU
+PRZEDSIĘBIORCÓW KRAJOWEGO REJESTRU SĄDOWEGO
+
+NUMER IDENTYFIKACJI PODATKOWEJ
+
+NUMER W REJESTRZE PRZEDSIĘBIORCÓW KRAJOWEGO REJESTRU SĄDOWEGO
+(w przypadku przedsiębiorcy innego niż osoba fizyczna)
+
+ZMIANA OZNACZENIA PRZEDSIĘBIORCY
+
+II. ADRES ZAMIESZKANIA ALBO SIEDZIBA I ADRES
+
+(w przypadku przedsiębiorcy będącego osobą fizyczną)
+
+ZMIANA DANYCH DOTYCZĄCYCH ADRESU ZAMIESZKANIA
+
+ZMIANA DANYCH DOTYCZĄCYCH SIEDZIBY I ADRESU
+(w przypadku przedsiębiorcy innego niż osoba fizyczna)
+
+Dziennik Ustaw
+
+– 8 –
+
+Poz. 1217
+
+III. ZAKRES I FORMY DZIAŁALNOŚCI GOSPODARCZEJ OBJĘTEJ KONCESJĄ
+
+ZMIANY ZAKRESU I FORM DZIAŁALNOŚCI OBJĘTEJ KONCESJĄ
+
+IV. ADRESY MIEJSC WYKONYWANIA DZIAŁALNOŚCI GOSPODARCZEJ
+OBJĘTEJ KONCESJĄ, W TYM PRZECHOWYWANIA DOKUMENTACJI
+
+DOPISANIE ADRESU
+
+1. WOJEWÓDZTWO
+
+KOD POCZTOWY
+
+2. MIEJSCOWOŚĆ
+
+3. POCZTA
+
+4. ULICA
+
+WYKREŚLENIE ADRESU
+
+NR LOKALU
+
+NR DOMU
+
+1. WOJEWÓDZTWO
+
+2. MIEJSCOWOŚĆ
+
+KOD POCZTOWY
+
+3. POCZTA
+
+4. ULICA
+
+NR DOMU
+
+NR LOKALU
+
+Jeżeli dotyczy wielu miejsc, podać ich adresy w załączniku do wniosku lub wpisując je w pkt IV, wykonać kopie
+strony 7 w liczbie odpowiadającej faktycznej liczbie zgłaszanych zmian miejsc wykonywania działalności.
+Właściwe zaznaczyć „X” i wypełnić.
+
+Dziennik Ustaw
+
+– 9 –
+
+Poz. 1217
+
+V. DANE PRZEDSIĘBIORCY BĘDĄCEGO OSOBĄ FIZYCZNĄ, OSÓB UPRAWNIONYCH
+LUB WCHODZĄCYCH W SKŁAD ORGANU UPRAWNIONEGO DO
+REPREZENTOWANIA PRZEDSIĘBIORCY, PROKURENTÓW
+ORAZ PEŁNOMOCNIKA USTANOWIONEGO W CELU KIEROWANIA
+DZIAŁALNOŚCIĄ OKREŚLONĄ W KONCESJI 2
+
+właściciel; wspólnik spółki jawnej; komplementariusz, prezes zarządu komplementariusza, wiceprezes
+zarządu komplementariusza, członek zarządu komplementariusza, prokurent komplementariusza; prezes
+zarządu; wiceprezes zarządu; członek zarządu; prokurent; likwidator, syndyk masy upadłości;
+pełnomocnik ustanowiony w celu kierowania działalnością określoną w koncesji
+
+DOPISANIE
+
+WYKREŚLENIE
+
+ZMIANA FUNKCJI LUB INNYCH DANYCH ZAWARTYCH W PKT V
+
+1. IMIĘ/IMIONA
+2. NAZWISKO
+3. DATA URODZENIA
+DZIEŃ
+
+MIESIĄC
+
+5. OBYWATELSTWO
+
+4. MIEJSCE URODZENIA
+
+6. NR PESEL – o ile został nadany
+
+7. SERIA I NUMER PASZPORTU albo innego dokumentu stwierdzającego tożsamość
+SERIA I NUMER DOKUMENTU
+
+OKREŚLENIE RODZAJU DOKUMENTU
+
+ADRES ZAMIESZKANIA – pobyt stały
+1. WOJEWÓDZTWO
+2. MIEJSCOWOŚĆ
+
+KOD POCZTOWY
+
+3. POCZTA
+
+Jeżeli dotyczy wielu osób, należy wykonać kopie stron 8 i 9 oraz wypełnić je dla każdej osoby oddzielnie.
+
+Właściwe zaznaczyć „X” i wypełnić.
+Właściwe podkreślić.
+
+Dziennik Ustaw
+
+– 10 –
+
+NR DOMU
+
+5. NUMER TELEFONU
+
+NR LOKALU
+
+4. ULICA
+
+Poz. 1217
+
+ADRES ZAMIESZKANIA – pobyt czasowy
+1. WOJEWÓDZTWO
+
+2. MIEJSCOWOŚĆ
+
+KOD POCZTOWY
+
+3. POCZTA
+
+4. ULICA
+
+NR DOMU
+
+5. NUMER TELEFONU
+
+WPISANY NA LISTĘ:
+
+NR LOKALU
+
+KWALIFIKOWANYCH PRACOWNIKÓW OCHRONY FIZYCZNEJ
+
+PRZEZ KOMENDANTA WOJEWÓDZKIEGO W:/STOŁECZNEGO**** POLICJI
+
+DATA WPISU
+DZIEŃ
+
+MIESIĄC
+
+KWALIFIKOWANYCH PRACOWNIKÓW ZABEZPIECZENIA TECHNICZNEGO
+
+PRZEZ KOMENDANTA WOJEWÓDZKIEGO W:/STOŁECZNEGO**** POLICJI
+
+DATA WPISU
+
+DZIEŃ
+
+****
+
+MIESIĄC
+
+Właściwe zaznaczyć „X” i wypełnić.
+
+Dane nieobowiązkowe.
+
+Niepotrzebne skreślić.
+
+Dziennik Ustaw
+
+– 11 –
+
+DODATKOWE DANE PRZEDSIĘBIORCY
+
+Poz. 1217
+
+DODATKOWE DANE PRZEDSIĘBIORCY
+NUMER TELEFONU, NUMER FAKSU, ADRES POCZTY ELEKTRONICZNEJ
+
+NUMER TELEFONU, NUMER FAKSU, ADRES POCZTY ELEKTRONICZNEJ
+
+WYKAZ ZAŁĄCZNIKÓW, KTÓRE NALEŻY DOŁĄCZYĆ DO WNIOSKU
+*****
+O UDZIELENIE
+LUB ZMIANĘ
+KONCESJI
+: WNIOSKU
+WYKAZ ZAŁĄCZNIKÓW,
+KTÓRE
+NALEŻY
+DOŁĄCZYĆ DO
+*****
+
+O UDZIELENIE LUB ZMIANĘ KONCESJI
+zaświadczenie o wpisie na listę kwalifikowanych pracowników ochrony fizycznej lub
+kwalifikowanych
+technicznego;pracowników ochrony fizycznej lub
+zaświadczenie opracowników
+wpisie na zabezpieczenia
+listę kwalifikowanych
+oświadczenie o niekaralności
+przedsiębiorcy
+oraz
+osób, o których mowa w art. 17 ust. 3 pkt 6 ustawy
+kwalifikowanych
+pracowników
+zabezpieczenia
+technicznego;
+z dnia 22 sierpnia
+1997 r.przedsiębiorcy
+o ochronie osób
+i mienia,
+obywateli
+Unii
+oświadczenie
+o niekaralności
+oraz osób,
+o których
+mowapaństw
+w art. 17członkowskich
+ust. 3 pkt 6 ustawy
+Europejskiej,
+państw członkowskich
+Europejskiego
+o Wolnym
+Handlu
+(EFTA) – stron
+z dnia 22 sierpnia
+1997 r. o ochronie
+osób i Porozumienia
+mienia, obywateli
+państw
+członkowskich
+Unii
+umowy o Europejskim
+Obszarze Gospodarczym
+orazPorozumienia
+obywateli państw
+niebędących
+Europejskiej,
+państw członkowskich
+Europejskiego
+o Wolnym
+Handlustronami
+(EFTA) umowy
+– stron
+o Europejskim
+Obszarze
+Gospodarczym,
+które oraz
+mogąobywateli
+korzystaćpaństw
+ze swobody
+przedsiębiorczości
+umowy
+o Europejskim
+Obszarze
+Gospodarczym
+niebędących
+stronami umowy
+podstawie
+umów
+zawartych
+przez
+państwa
+Wspólnotą
+Europejską
+państwami
+o Europejskim Obszarze Gospodarczym, które mogą korzystać ze swobody przedsiębiorczości na
+członkowskimi.
+składa tesiępaństwa
+pod rygorem
+odpowiedzialności
+składanie
+podstawie
+umówOświadczenie
+zawartych przez
+ze Wspólnotą
+Europejskąkarnej
+i jejza państwami
+fałszywych
+zeznań.
+Składający
+oświadczenie
+jest
+obowiązany
+zawarcia
+klauzuli
+członkowskimi. Oświadczenie składa się pod rygorem odpowiedzialności karnej za składanie
+następującej
+treści:
+„Jestem
+świadomy
+odpowiedzialności
+karnej
+złożenie
+fałszywego
+fałszywych zeznań. Składający oświadczenie jest obowiązany do zawarcia w nim klauzuli
+oświadczenia”.
+Klauzula
+ta zastępuje
+pouczenie
+organu o odpowiedzialności
+karnej zafałszywego
+składanie
+następującej treści:
+„Jestem
+świadomy
+odpowiedzialności
+karnej za złożenie
+fałszywych
+zeznań;
+oświadczenia”. Klauzula ta zastępuje pouczenie organu o odpowiedzialności karnej za składanie
+poświadczone
+tłumaczenie zaświadczenia o niekaralności przedsiębiorcy oraz osób innych niż
+fałszywych zeznań;
+wymienione
+poświadczone tłumaczenie
+zaświadczenia o niekaralności przedsiębiorcy oraz osób innych niż
+
+wymienione w pkt 2.
+
+MIEJSCOWOŚĆ
+
+DATA (dzień, miesiąc, rok)
+
+MIEJSCOWOŚĆ
+
+DATA (dzień, miesiąc, rok)
+
+Prawdziwość danych zawartych we wniosku potwierdzam:
+
+Prawdziwość danych zawartych we wniosku potwierdzam:
+
+(imię i nazwisko oraz podpis (podpisy) osoby (osób) uprawnionej (uprawnionych) do reprezentowania przedsiębiorcy)
+(imię i nazwisko oraz podpis (podpisy) osoby (osób) uprawnionej (uprawnionych) do reprezentowania przedsiębiorcy)
+
+*****
+*****
+
+Dane nieobowiązkowe.
+
+W odpowiednim
+kwadracie wpisać liczbę załączonych dokumentów.
+Dane
+nieobowiązkowe.
+W odpowiednim kwadracie wpisać liczbę załączonych dokumentów.

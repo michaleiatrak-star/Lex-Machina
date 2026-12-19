@@ -1,0 +1,64 @@
+ŹRÓDŁO: Dz.U. 2022 poz. 1119 (ELI DU/2022/1119) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2022/1119/text.pdf
+SHA-256 PDF: 28c41a6fd766388ce461be0686f37e729d6fa1eecfa2a5dd80168d841fbd32ac
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2022/1119; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 26 maja 2022 r.
+Poz. 1119
+
+R O ZP O R ZĄ D ZEN I E
+M I N I S TR A F I N A N S Ó W 1)
+z dnia 23 maja 2022 r.
+w sprawie wzoru rejestru umów zawartych przez partię polityczną
+Na podstawie art. 27a ust. 10 ustawy z dnia 27 czerwca 1997 r. o partiach politycznych (Dz. U. z 2022 r. poz. 372)
+zarządza się, co następuje:
+§ 1. Określa się wzór rejestru umów, o którym mowa w art. 27a ust. 1 ustawy z dnia 27 czerwca 1997 r. o partiach
+politycznych, stanowiący załącznik do rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie z dniem 1 lipca 2022 r.
+Minister Finansów: M. Rzeczkowska
+
+Minister Finansów kieruje działem administracji rządowej ‒ finanse publiczne, na podstawie § 1 ust. 2 pkt 2 rozporządzenia Prezesa
+Rady Ministrów z dnia 29 kwietnia 2022 r. w sprawie szczegółowego zakresu działania Ministra Finansów (Dz. U. poz. 939).
+
+Dziennik Ustaw
+
+Poz. 1119
+Załącznik do rozporządzenia Ministra Finansów
+z dnia 23 maja 2022 r. (poz. 1119)
+
+WZÓR
+REJESTR UMÓW ZAWARTYCH PRZEZ PARTIĘ POLITYCZNĄ
+
+Partia polityczna:
+...................................................................................................................................................................................................
+(pełna nazwa partii politycznej)
+
+Okres
+Oznaczenie
+Data
+Miejsce obowiązywania Oznaczenie
+PrzedWartość
+Tryb Dodatkowe
+Numer
+przedstawiLp.
+zawarcia zawarcia
+stron
+miot
+przedmiotu
+zawarcia
+inforumowy**
+umowy*
+cieli stron
+umowy** umowy
+umowy
+umowy umowy
+umowy macje***
+umowy
+
+O ile taki nadano.
+** Datę należy wpisać cyframi w formacie rok-miesiąc-dzień (np. 2021-05-07).
+*** W kolumnie „Dodatkowe informacje” wpisuje się informacje o uzupełnieniu lub zmianie umowy, rozwiązaniu za zgodą stron
+umowy oraz informacje o odstąpieniu od umowy, jej wypowiedzeniu lub wygaśnięciu.

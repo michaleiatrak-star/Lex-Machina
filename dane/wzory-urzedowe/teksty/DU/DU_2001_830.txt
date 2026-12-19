@@ -1,0 +1,79 @@
+ŹRÓDŁO: Dz.U. 2001 poz. 830 (ELI DU/2001/830) - zmiana; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2001/830/text.pdf
+SHA-256 PDF: facd146b17632e20b498ccabdad8157144d357d033b21528ba2241df1b951b95
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2001/830; wzory_urzedowe.py sprawdz --online)
+
+Dziennik Ustaw Nr 77
+
+— 5782 —
+
+Poz. 830 i 831
+
+ROZPORZÑDZENIE MINISTRA SPRAWIEDLIWOÂCI
+z dnia 16 lipca 2001 r.
+zmieniajàce rozporzàdzenie w sprawie sposobu prowadzenia rejestru funduszy emerytalnych, wzoru tego
+rejestru oraz szczegó∏owego trybu post´powania w sprawach o wpis do rejestru funduszy emerytalnych.
+Na podstawie art. 21 ust. 3 ustawy z dnia 28 sierpnia 1997 r. o organizacji i funkcjonowaniu funduszy
+emerytalnych (Dz. U. Nr 139, poz. 934, z 1998 r. Nr 98,
+poz. 610, Nr 106, poz. 668 i Nr 162, poz. 1118, z 1999 r.
+Nr 110, poz. 1256, z 2000 r. Nr 60, poz. 702 oraz z 2001 r.
+Nr 8, poz. 64) zarzàdza si´, co nast´puje:
+§ 1. W rozporzàdzeniu Ministra SprawiedliwoÊci
+z dnia 22 maja 1998 r. w sprawie sposobu prowadzenia
+rejestru funduszy emerytalnych, wzoru tego rejestru
+oraz szczegó∏owego trybu post´powania w sprawach
+
+o wpis do rejestru funduszy emerytalnych (Dz. U.
+Nr 69, poz. 456) w § 3 pkt 6 otrzymuje brzmienie:
+„6) rubryka szósta — wzmianka o statucie oraz jego
+zmianach, ze wskazaniem tych zmian i daty ich
+wejÊcia w ˝ycie,”.
+§ 2. Rozporzàdzenie wchodzi w ˝ycie po up∏ywie
+14 dni od dnia og∏oszenia.
+Minister SprawiedliwoÊci: S. Iwanicki
+
+ROZPORZÑDZENIE MINISTRA TRANSPORTU I GOSPODARKI MORSKIEJ
+z dnia 10 lipca 2001 r.
+w sprawie okreÊlenia siedzib i terytorialnego zakresu dzia∏ania dyrektorów urz´dów ˝eglugi Êródlàdowej.
+
+Na podstawie art. 8 ust. 3 ustawy z dnia 21 grudnia
+2000 r. o ˝egludze Êródlàdowej (Dz. U. z 2001 r. Nr 5,
+poz. 43) zarzàdza si´, co nast´puje:
+
+— rzeka Brda od po∏àczenia z Kana∏em Bydgoskim w miejscowoÊci Czy˝kówko do ujÊcia do
+rzeki Wis∏y,
+
+§ 1. OkreÊla si´ miasta: Bydgoszcz, Gdaƒsk, Gi˝ycko, K´dzierzyn-Koêle, Kraków, Szczecin, Warszawa
+i Wroc∏aw, jako siedziby urz´dów ˝eglugi Êródlàdowej.
+
+— Kana∏ Âlesiƒski wraz z jeziorem Gop∏o,
+
+§ 2. Ustala si´ nast´pujàcy terytorialny zakres dzia∏ania dyrektorów urz´dów ˝eglugi Êródlàdowej:
+1) dyrektora Urz´du ˚eglugi Âródlàdowej w Bydgoszczy:
+a) Êródlàdowe drogi wodne:
+— rzeka Wis∏a od km 719,9 (Silno) do ujÊcia rzeki Wdy,
+— Kana∏ Bydgoski,
+— rzeka Noteç Górna od jeziora Gop∏o do po∏àczenia z Kana∏em Górnonoteckim,
+
+— rzeka Warta od Kana∏u Âlesiƒskiego do ujÊcia
+rzeki Noteci,
+b) wody Êródlàdowe, inne ni˝ Êródlàdowe drogi
+wodne, w granicach województw: kujawsko-pomorskiego i wielkopolskiego — w zakresie,
+o którym mowa w art. 1 ust. 3 ustawy z dnia
+21 grudnia 2000 r. o ˝egludze Êródlàdowej,
+2) dyrektora Urz´du ˚eglugi Âródlàdowej w Gdaƒsku:
+a) Êródlàdowe drogi wodne:
+— rzeka Wis∏a od ujÊcia rzeki Wdy do granicy
+morskich wód wewn´trznych,
+
+— Kana∏ Górnonotecki,
+
+— rzeka Wis∏a Gdaƒska (Wis∏a Martwa) od rzeki
+Wis∏y w Przegalinie do granicy morskich wód
+wewn´trznych,
+
+— rzeka Noteç Dolna od po∏àczenia z Kana∏em
+Bydgoskim do ujÊcia do rzeki Warty,
+
+— rzeka Nogat od rzeki Wis∏y do ujÊcia do Zalewu WiÊlanego,

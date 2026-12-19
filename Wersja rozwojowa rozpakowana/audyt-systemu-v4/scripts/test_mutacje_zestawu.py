@@ -106,6 +106,8 @@ MUTACJE = [
      lambda R: _sub(R / "dr-02-prawo-cywilne-rodzinne-gospodarcze/MAPA-AKTOW.md", "**Zamknięcie stanu:** ", "**Zamknięcie stanu:** 1999-")),
     ("T53", "korekty_eli.py", lambda R: ["--sprawdz", "--root", R], "korekta ELI bez dowodu z tekstu aktu",
      lambda R: _sub(R / "prawo-polskie-v2/krajowe/shared/KOREKTY-ELI.md", "| 2027-01-01 | § 1:", "| 2027-01-01 | x |")),
+    ("T54", "wzory_urzedowe.py", lambda R: ["sprawdz"], "wpis rejestru wzorów bez daty kontroli",
+     lambda R: _sub(R / "prawo-polskie-moduly-v1/krajowe/wzory-urzedowe/rejestr/DU.json", '"sprawdzono": "', '"sprawdzono_x": "')),
     ("T29", "check_oplaty_mapa.py", lambda R: ["--katalog", R], "brak satelity TABELE-OPLAT",
      lambda R: (R / "prawo-polskie-v2/krajowe/shared/oplaty/05-sprawy-karne.md").unlink()),
     ("T34", "check_archiwa_repo.py", lambda R: ["--repo-root", R], "drzewo różne od paczki ZIP",

@@ -1,0 +1,5287 @@
+ŹRÓDŁO: Dz.U. 2021 poz. 1173 (ELI DU/2021/1173) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2021/1173/text.pdf
+SHA-256 PDF: 6654de59c8b60cc6314419fccd0c60a9ea8bcc4a8ddceff3847c6b12851678c0
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2021/1173; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 30 czerwca 2021 r.
+Poz. 1173
+ROZPORZĄDZENIE
+MINISTRA SPRAWIEDLIWOŚCI
+z dnia 23 czerwca 2021 r.
+w sprawie określenia wzorów urzędowych formularzy wniosków o wpis do Krajowego Rejestru Sądowego
+oraz sposobu i miejsca ich udostępniania
+Na podstawie art. 19 ust. 11 ustawy z dnia 20 sierpnia 1997 r. o Krajowym Rejestrze Sądowym (Dz. U. z 2021 r.
+poz. 112 oraz z 2020 r. poz. 2320) zarządza się, co następuje:
+§ 1. Ustala się następujące wzory urzędowych formularzy:
+
+wzór formularza wniosku o rejestrację podmiotu w Krajowym Rejestrze Sądowym – fundacja, stowarzyszenie, inna
+organizacja społeczna lub zawodowa, oznaczonego symbolem KRS-W20, stanowiący załącznik nr 1 do rozporządzenia;
+
+wzór formularza wniosku o rejestrację podmiotu w rejestrze stowarzyszeń, innych organizacji społecznych i zawodowych, fundacji oraz samodzielnych publicznych zakładów opieki zdrowotnej – samodzielny publiczny zakład opieki
+zdrowotnej, oznaczonego symbolem KRS-W22, stanowiący załącznik nr 2 do rozporządzenia;
+
+wzór formularza wniosku o zmianę danych podmiotu w Krajowym Rejestrze Sądowym – fundacja, stowarzyszenie,
+inna organizacja społeczna lub zawodowa, oznaczonego symbolem KRS-Z20, stanowiący załącznik nr 3 do rozporządzenia;
+
+wzór formularza wniosku o zmianę danych podmiotu w rejestrze stowarzyszeń, innych organizacji społecznych i zawodowych, fundacji oraz samodzielnych publicznych zakładów opieki zdrowotnej – samodzielny publiczny zakład
+opieki zdrowotnej, oznaczonego symbolem KRS-Z22, stanowiący załącznik nr 4 do rozporządzenia;
+
+wzór formularza wniosku o zmianę wpisu w Krajowym Rejestrze Sądowym – zaległość podatkowa, celna, na rzecz
+ZUS, oznaczonego symbolem KRS-Z40, stanowiący załącznik nr 5 do rozporządzenia;
+
+wzór formularza wniosku o zmianę wpisu w Krajowym Rejestrze Sądowym – wierzytelność, oznaczonego symbolem
+KRS-Z41, stanowiący załącznik nr 6 do rozporządzenia;
+
+wzór formularza wniosku o zmianę wpisu w Krajowym Rejestrze Sądowym – wierzyciel – zmiana, oznaczonego symbolem KRS-Z42, stanowiący załącznik nr 7 do rozporządzenia;
+
+wzór formularza wniosku o zmianę wpisu w Krajowym Rejestrze Sądowym – likwidacja, rozwiązanie/unieważnienie,
+oznaczonego symbolem KRS-Z61, stanowiący załącznik nr 8 do rozporządzenia;
+
+wzór formularza wniosku o zmianę wpisu w Krajowym Rejestrze Sądowym – zarząd komisaryczny, zarząd przymusowy, przedstawiciel do prowadzenia bieżących spraw stowarzyszenia, oznaczonego symbolem KRS-Z63, stanowiący załącznik nr 9 do rozporządzenia;
+
+10) wzór formularza wniosku o wykreślenie podmiotu z Krajowego Rejestru Sądowego, oznaczonego symbolem KRS-X2,
+stanowiący załącznik nr 10 do rozporządzenia;
+11) wzór formularza załącznika do wniosku o rejestrację podmiotu w rejestrze stowarzyszeń, innych organizacji społecznych i zawodowych, fundacji oraz samodzielnych publicznych zakładów opieki zdrowotnej – oddziały, terenowe jednostki organizacyjne, oznaczonego symbolem KRS-WA, stanowiący załącznik nr 11 do rozporządzenia;
+
+Dziennik Ustaw
+
+Poz. 1173
+
+12) wzór formularza załącznika do wniosku o rejestrację podmiotu w rejestrze stowarzyszeń, innych organizacji społecznych i zawodowych, fundacji oraz samodzielnych publicznych zakładów opieki zdrowotnej – założyciele, oznaczonego symbolem KRS-WF, stanowiący załącznik nr 12 do rozporządzenia;
+13) wzór formularza załącznika do wniosku o rejestrację podmiotu w rejestrze stowarzyszeń, innych organizacji społecznych i zawodowych, fundacji oraz samodzielnych publicznych zakładów opieki zdrowotnej – sposób powstania podmiotu, oznaczonego symbolem KRS-WH, stanowiący załącznik nr 13 do rozporządzenia;
+14) wzór formularza załącznika do wniosku o rejestrację lub o zmianę danych podmiotu w rejestrze stowarzyszeń, innych
+organizacji społecznych i zawodowych, fundacji oraz samodzielnych publicznych zakładów opieki zdrowotnej –
+organy podmiotu, oznaczonego symbolem KRS-WK, stanowiący załącznik nr 14 do rozporządzenia;
+15) wzór formularza załącznika do wniosku o zmianę danych w Krajowym Rejestrze Sądowym – zmiana – oddziały, terenowe jednostki organizacyjne, oznaczonego symbolem KRS-ZA, stanowiący załącznik nr 15 do rozporządzenia;
+16) wzór formularza załącznika do wniosku o zmianę danych w Krajowym Rejestrze Sądowym – zmiana – organy podmiotu, oznaczonego symbolem KRS-ZK, stanowiący załącznik nr 16 do rozporządzenia;
+17) wzór formularza załącznika do wniosku o zmianę danych w Krajowym Rejestrze Sądowym – zmiana – połączenie,
+podział, przekształcenie, oznaczonego symbolem KRS-ZS, stanowiący załącznik nr 17 do rozporządzenia;
+18) wzór formularza załącznika do wniosku o zmianę danych w Krajowym Rejestrze Sądowym – numer identyfikacyjny
+REGON, NIP, oznaczonego symbolem KRS-ZY, stanowiący załącznik nr 18 do rozporządzenia;
+19) wzór formularza załącznika do wniosku o zmianę wpisu w Krajowym Rejestrze Sądowym – wierzyciele, oznaczonego
+symbolem KRS-ZP, stanowiący załącznik nr 19 do rozporządzenia;
+20) wzór formularza załącznika do wniosku o zmianę wpisu w Krajowym Rejestrze Sądowym – likwidator, zarządca,
+oznaczonego symbolem KRS-ZR, stanowiący załącznik nr 20 do rozporządzenia;
+21) wzór formularza wniosku o rejestrację podmiotu w rejestrze stowarzyszeń, innych organizacji społecznych i zawodowych, fundacji oraz samodzielnych publicznych zakładów opieki zdrowotnej – organizacja pożytku publicznego,
+oznaczonego symbolem KRS-W21, stanowiący załącznik nr 21 do rozporządzenia;
+22) wzór formularza wniosku o zmianę danych podmiotu w rejestrze stowarzyszeń, innych organizacji społecznych i zawodowych, fundacji oraz samodzielnych publicznych zakładów opieki zdrowotnej – organizacja pożytku publicznego, oznaczonego symbolem KRS-Z21, stanowiący załącznik nr 22 do rozporządzenia;
+23) wzór formularza załącznika do wniosku o rejestrację lub o zmianę danych podmiotu w Krajowym Rejestrze Sądowym – działalność pożytku publicznego, oznaczonego symbolem KRS-W-OPP, stanowiący załącznik nr 23 do rozporządzenia;
+24) wzór formularza załącznika do wniosku o zmianę danych podmiotu w Krajowym Rejestrze Sądowym – zmiana – działalność pożytku publicznego, oznaczonego symbolem KRS-Z-OPP, stanowiący załącznik nr 24 do rozporządzenia.
+§ 2. Formularze, o których mowa w § 1, są drukowane w kolorze czarnym oraz w kolorze szarym o odcieniu oznaczonym symbolem PANTONE Warm Gray 5 C".
+§ 3. 1. Urzędowe formularze wymienione w § 1 są udostępniane w siedzibach sądów gospodarczych oraz w centrali
+Centralnej Informacji Krajowego Rejestru Sądowego.
+2. Urzędowe formularze o symbolach KRS-Z40, KRS-Z41, KRS-Z42, KRS-Z61, KRS-X2, KRS-WA, KRS-WH,
+KRS-WK, KRS-ZA, KRS-ZK, KRS-ZS, KRS-ZY, KRS-ZP i KRS-ZR są udostępniane także w gminach.
+§ 4. 1. Urzędowe formularze są udostępniane zainteresowanym za pośrednictwem wyznaczonych pracowników lub
+przez wyłożenie w siedzibach podmiotów wymienionych w § 3.
+2. Dopuszcza się zgłaszanie wniosków w postępowaniu rejestrowym na wydrukach urzędowych formularzy udostępnionych za pośrednictwem Internetu w Biuletynie Informacji Publicznej na stronie podmiotowej Ministra Sprawiedliwości.
+Przepisu § 2 nie stosuje się.
+§ 5. Rozporządzenie wchodzi w życie z dniem 1 lipca 2021 r.
+Minister Sprawiedliwości: Z. Ziobro
+
+Dziennik Ustaw
+
+KRS-W20
+
+WZÓR
+WZÓR
+
+Sygnatura akt (wypełnia sąd)
+
+Poz. 1173
+Załączniki do rozporządzenia Ministra Sprawiedliwości
+z dnia 23 czerwca 2021 r. (poz. 1173)
+Załączniki do rozporządzenia Ministra Sprawiedliwości
+Załącznik nr 1
+z dnia 23 czerwca 2021 r. (poz. ……….)
+Załącznik nr 1
+
+Wniosek o rejestrację podmiotu
+w Krajowym Rejestrze Sądowym
+
+Krajowy
+Rejestr
+Sądowy
+
+FUNDACJA, STOWARZYSZENIE,
+INNA ORGANIZACJA SPOŁECZNA LUB ZAWODOWA
+
+Formularz należy wypełnić w języku polskim, czytelnie, na maszynie, komputerowo lub ręcznie, wielkimi drukowanymi literami.
+Wnioskodawca wypełnia pola jasne.
+We wszystkich wypełnianych polach, w których występuje możliwość wyboru, należy wstawić X w jednym odpowiednim kwadracie.
+Wszystkie pola, w których nie będą wpisane odpowiednie informacje, należy przekreślić.
+Wniosek składa się do sądu rejonowego (sądu gospodarczego) właściwego ze względu na siedzibę podmiotu, którego wpis
+dotyczy. Wniosek można złożyć w biurze podawczym właściwego sądu lub nadać w urzędzie pocztowym na adres sądu.
+ Wniosek złożony z naruszeniem przepisu art. 19 ust. 3 ustawy z dnia 20 sierpnia 1997 r. o Krajowym Rejestrze Sądowym lub
+nieprawidłowo wypełniony podlega zwróceniu, bez wzywania do uzupełnienia braków.
+Miejsce na notatki sądu
+Data wpływu (wypełnia sąd)
+
+SĄD, DO KTÓREGO JEST SKŁADANY WNIOSEK
+
+Nazwa sądu
+
+Sąd Rejonowy
+SIEDZIBA PODMIOTU, KTÓREGO DOTYCZY WPIS
+
+Województwo
+
+Powiat
+
+Gmina
+
+Miejscowość
+
+OKREŚLENIE REJESTRACJI
+
+Rejestracja dotyczy:
+
+Nowego podmiotu
+
+Część A
+
+Podmiotu uprzednio zarejestrowanego
+(przerejestrowanie)1)
+
+DANE WNIOSKODAWCY LUB PODMIOTU UZUPEŁNIAJĄCEGO DANE
+
+Wnioskodawca:
+1. Komitet założycielski
+
+Podmiot, którego dotyczy wpis
+
+Inny wnioskodawca
+
+Pola o numerach 8 i 9 należy wypełnić tylko wówczas, gdy w polu o numerze 7 zaznaczono „Inny wnioskodawca”.
+W pozostałych przypadkach pola te należy przekreślić.
+
+Nazwa/firma lub nazwa organu, lub nazwisko
+
+Imię
+
+DANE ADRESATA KORESPONDENCJI
+A.2.1 Oznaczenie adresata korespondencji
+
+Nazwa/firma lub nazwa organu, lub nazwisko
+
+Imię
+
+Dotyczy podmiotów, które uzyskały uprzednio wpis w innym rejestrze albo ewidencji.
+
+KRS-W20
+
+Dziennik Ustaw
+
+Poz. 1173
+
+A.2.2 Adres do korespondencji
+
+Ulica
+
+Kod pocztowy
+
+13. Nr domu
+
+14. Nr lokalu
+
+Poczta
+
+Miejscowość
+
+Kraj
+
+Miejscowość
+
+Kraj
+
+DANE PEŁNOMOCNIKA PROCESOWEGO
+A.3.1 Oznaczenie pełnomocnika
+
+Nazwa/firma lub nazwisko
+
+Imię
+
+A.3.2 Adres pełnomocnika
+
+Ulica
+
+Kod pocztowy
+
+22. Nr domu
+
+23. Nr lokalu
+
+Poczta
+
+Część B
+Wnoszę o dokonanie wpisu zgodnie z informacjami zamieszczonymi
+we wniosku i załącznikach:
+
+DANE PODMIOTU
+
+Nazwa
+
+Oznaczenie formy prawnej lub rodzaju organizacji
+
+Fundacja
+
+Inny podmiot (organizacja)
+
+Jaki (jaka)?
+W przypadku zaznaczenia
+w „Objaśnieniach” na str. 5.
+
+kwadratu
+
+należy
+
+przy
+
+wpisać
+
+odpowiedni
+
+rodzaj
+
+organizacji
+
+zgodny
+
+wykazem
+
+Część C
+
+DANE O NIP I NUMERZE IDENTYFIKACYJNYM REGON
+Pola o numerach 30 i 31 należy wypełnić, jeżeli podmiot posiada NIP i/lub numer identyfikacyjny REGON. W przypadku gdy podmiot nie
+posiada odpowiednich numerów, pola te należy przekreślić.
+
+Numer identyfikacyjny REGON
+
+DANE O WCZEŚNIEJSZEJ REJESTRACJI PODMIOTU
+Pola o numerach od 32 do 34 dotyczą wyłącznie podmiotu uprzednio zarejestrowanego. W przypadku zgłoszenia nowego
+podmiotu pola te należy przekreślić.
+
+Nazwa sądu prowadzącego rejestr albo organu prowadzącego ewidencję
+
+Nazwa rejestru albo ewidencji
+
+Numer w rejestrze albo w ewidencji
+
+KRS-W20
+
+Dziennik Ustaw
+
+Poz. 1173
+
+SIEDZIBA I ADRES PODMIOTU
+
+Województwo
+
+Powiat
+
+Gmina
+
+Miejscowość
+
+Ulica
+
+Kod pocztowy
+
+Adres poczty elektronicznej
+
+Adres strony internetowej
+
+40. Nr domu
+
+41. Nr lokalu
+
+Poczta
+
+INFORMACJA O STATUCIE PODMIOTU
+Dla podmiotu uprzednio zarejestrowanego należy podać informację o statucie stanowiącym podstawę dokonania wpisu
+do odpowiedniego rejestru oraz o zmianach statutu podmiotu dotychczas niezarejestrowanych.
+46. Data sporządzenia statutu (dzień–miesiąc–rok) oraz dla podmiotu uprzednio zarejestrowanego – w przypadku zmiany statutu –
+numery zmienionych, dodanych, usuniętych paragrafów (innych jednostek redakcyjnych)
+
+INFORMACJA O CZASIE, NA JAKI JEST UTWORZONY PODMIOT
+
+Podmiot jest utworzony na czas:
+
+Oznaczony, jaki?
+Nieoznaczony
+
+ORGAN SPRAWUJĄCY NADZÓR (organ samorządowy, organ administracji państwowej albo właściwy
+minister)
+Pole numer 48 należy wypełnić, jeżeli podmiot ma organ nadzoru w postaci organu samorządowego, organu administracji państwowej albo
+właściwego ministra. W przeciwnym wypadku pole to należy przekreślić.
+
+Nazwa organu
+
+CEL DZIAŁANIA PODMIOTU
+
+Cel działania
+
+KRS-W20
+
+Dziennik Ustaw
+
+Poz. 1173
+
+Część D
+
+INFORMACJA O ZAŁĄCZNIKACH:
+
+Jeśli podmiot posiada oddziały / terenowe jednostki organizacyjne, należy wypełnić załącznik KRS-WA Oddziały, terenowe
+jednostki organizacyjne.
+Jeśli podmiot powstał przez połączenie lub podział innych podmiotów, należy wypełnić załącznik KRS-WH Sposób powstania
+podmiotu.
+W celu wpisania informacji o osobach wchodzących w skład komitetu założycielskiego lub osób zakładających organizację należy
+wypełnić załącznik KRS-WF Założyciele.
+W celu wpisania informacji na temat organu uprawnionego do reprezentacji podmiotu i osób wchodzących w jego skład oraz
+sposobu reprezentacji należy wypełnić załącznik KRS-WK Organy podmiotu.
+W celu wpisania informacji na temat organu nadzoru i osób wchodzących w jego skład należy wypełnić załącznik KRS-WK Organy
+podmiotu.
+
+D.1.1 Lista załączonych formularzy uzupełniających
+
+Symbol i nazwa załącznika
+
+KRS-WA Oddziały, terenowe jednostki organizacyjne
+
+KRS-WH Sposób powstania podmiotu
+
+KRS-WF Założyciele
+
+KRS-WK Organy podmiotu
+
+Liczba załączników
+
+D.1.2 Lista załączonych dokumentów
+
+Nazwa załączonego dokumentu
+
+Statut
+
+Protokół
+
+Uchwała o powołaniu organizacji
+
+Lista założycieli
+
+Uchwała o wyborze komitetu założycielskiego
+
+Uchwała o wyborze organów
+
+Oświadczenie o ustanowieniu fundacji (akt fundacyjny)
+
+Liczba
+egzemplarzy
+
+Określenie formy dokumentu:
+
+(należy wstawić znak X w odpowiednim polu)
+
+papierowa
+
+elektroniczna
+
+KRS-W20
+
+Dziennik Ustaw
+
+Poz. 1173
+
+OSOBY SKŁADAJĄCE WNIOSEK
+Imię i nazwisko
+
+Data
+
+Podpis
+
+Miejsce na naklejenie znaków opłaty sądowej, potwierdzenie opłaty lub potwierdzenie przelewu
+
+Objaśnienia:
+Wykaz rodzajów organizacji
+
+Stowarzyszenie
+
+15. Zrzeszenie transportu
+
+Jednostka terenowa stowarzyszenia posiadająca osobowość
+prawną
+
+16. Ogólnokrajowa reprezentacja zrzeszeń handlu i usług
+
+Związek stowarzyszeń
+
+17. Ogólnokrajowa reprezentacja zrzeszeń transportu
+
+Stowarzyszenie ogrodowe
+
+18. Inna organizacja przedsiębiorców
+
+Związek stowarzyszeń ogrodowych
+
+19. Izba gospodarcza
+
+Kółko rolnicze
+
+20. Związek zawodowy
+
+Rolnicze zrzeszenie branżowe
+
+21. Jednostka organizacyjna związku zawodowego posiadająca
+osobowość prawną
+
+Związek rolników, kółek i organizacji rolniczych
+
+22. Ogólnokrajowy związek międzybranżowy
+
+Związek rolniczych zrzeszeń branżowych
+
+10. Związek zawodowy rolników indywidualnych
+
+23. Ogólnokrajowe zrzeszenie międzybranżowe
+24. Związek pracodawców
+
+11. Cech rzemieślniczy
+
+25. Federacja lub konfederacja związków pracodawców
+
+12. Izba rzemieślnicza
+
+26. Związek sportowy
+
+13. Związek Rzemiosła Polskiego
+
+27 Polski związek sportowy
+
+14. Zrzeszenie handlu i usług
+
+28. Inna organizacja społeczna lub zawodowa
+
+KRS-W20
+
+Dziennik Ustaw
+
+Poz. 1173
+Załącznik nr 2
+
+KRS-W22
+
+Sygnatura akt (wypełnia sąd)
+
+Załącznik nr 2
+
+Wniosek o rejestrację podmiotu
+w rejestrze stowarzyszeń, innych organizacji społecznych
+i zawodowych, fundacji oraz samodzielnych publicznych
+zakładów opieki zdrowotnej
+
+Krajowy
+Rejestr
+Sądowy
+
+WZÓR
+WZÓR
+
+SAMODZIELNY PUBLICZNY
+ZAKŁAD OPIEKI ZDROWOTNEJ
+
+Formularz należy wypełnić w języku polskim, czytelnie, na maszynie, komputerowo lub ręcznie, wielkimi drukowanymi literami.
+Wnioskodawca wypełnia pola jasne.
+We wszystkich wypełnianych polach, w których występuje możliwość wyboru, należy wstawić X w jednym odpowiednim kwadracie.
+Wszystkie pola, w których nie będą wpisane odpowiednie informacje, należy przekreślić.
+Wniosek składa się do sądu rejonowego (sądu gospodarczego) właściwego ze względu na siedzibę podmiotu, którego wpis dotyczy.
+Wniosek można złożyć w biurze podawczym właściwego sądu lub nadać w urzędzie pocztowym na adres sądu.
+Wniosek złożony z naruszeniem przepisu art. 19 ust. 3 ustawy z dnia 20 sierpnia 1997 r. o Krajowym Rejestrze Sądowym lub
+nieprawidłowo wypełniony podlega zwróceniu, bez wzywania do uzupełnienia braków.
+Miejsce na notatki sądu
+
+Data wpływu (wypełnia sąd)
+
+SĄD, DO KTÓREGO JEST SKŁADANY WNIOSEK
+
+Nazwa sądu
+
+Sąd Rejonowy
+SIEDZIBA PODMIOTU, KTÓREGO DOTYCZY WPIS
+
+Województwo
+
+Powiat
+
+Gmina
+
+Miejscowość
+
+Część A
+
+DANE WNIOSKODAWCY LUB PODMIOTU UZUPEŁNIAJĄCEGO DANE
+
+Wnioskodawca:
+
+Podmiot, którego dotyczy wpis
+
+Inny wnioskodawca
+
+Pola o numerach 7 i 8 należy wypełnić tylko wówczas, gdy w polu o numerze 6 zaznaczono „Inny wnioskodawca”.
+W pozostałych przypadkach pola te należy przekreślić.
+
+Nazwa/firma lub nazwa organu, lub nazwisko
+
+Imię
+
+DANE ADRESATA KORESPONDENCJI
+A.2.1 Oznaczenie adresata korespondencji
+
+Nazwa/firma lub nazwa organu, lub nazwisko
+
+10. Imię
+A.2.2 Adres do korespondencji
+11. Ulica
+
+15. Kod pocztowy
+
+12. Nr domu
+
+16. Poczta
+
+13. Nr lokalu
+
+14. Miejscowość
+
+17. Kraj
+
+KRS-W22
+
+Dziennik Ustaw
+
+Poz. 1173
+
+DANE PEŁNOMOCNIKA PROCESOWEGO
+A.3.1 Oznaczenie pełnomocnika
+18. Nazwa/firma lub nazwisko
+
+19. Imię
+
+A.3.2 Adres pełnomocnika
+21. Nr domu
+
+20. Ulica
+
+24. Kod pocztowy
+
+22. Nr lokalu
+
+25. Poczta
+
+23. Miejscowość
+
+26. Kraj
+
+Część B
+Wnoszę o dokonanie wpisu zgodnie z informacjami zamieszczonymi
+we wniosku i załącznikach:
+
+DANE PODMIOTU
+27. Nazwa
+
+28. Oznaczenie formy prawnej:
+
+Samodzielny publiczny zakład opieki zdrowotnej
+
+Część C
+
+DANE O NIP I NUMERZE IDENTYFIKACYJNYM REGON
+Pola o numerach 29 i 30 należy wypełnić, jeżeli podmiot posiada NIP i/lub numer identyfikacyjny REGON. W przypadku gdy
+podmiot nie posiada odpowiednich numerów, pola te należy przekreślić.
+
+29. NIP
+
+30. Numer identyfikacyjny REGON
+
+SIEDZIBA I ADRES PODMIOTU
+31. Województwo
+
+32. Powiat
+
+33. Gmina
+
+34. Miejscowość
+36. Nr domu
+
+35. Ulica
+38. Kod pocztowy
+
+37. Nr lokalu
+
+39. Poczta
+
+40. Adres poczty elektronicznej
+41. Adres strony internetowej
+
+KRS-W22
+
+Dziennik Ustaw
+
+– 10 –
+
+Poz. 1173
+
+INFORMACJA O STATUCIE PODMIOTU
+42. Data sporządzenia statutu (dzień–miesiąc–rok)
+
+INFORMACJA O CZASIE, NA JAKI JEST UTWORZONY PODMIOT
+43. Podmiot jest utworzony na czas:
+1. Oznaczony, jaki?
+2. Nieoznaczony
+
+PODMIOT, KTÓRY UTWORZYŁ SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ
+44. Nazwa podmiotu
+
+45. Numer KRS
+
+46. Numer identyfikacyjny REGON
+
+ORGAN SPRAWUJĄCY NADZÓR (organ samorządowy, organ administracji państwowej, właściwy minister, państwowa
+uczelnia medyczna lub państwowa uczelnia prowadząca działalność dydaktyczną i badawczą w dziedzinie nauk medycznych)
+47. Nazwa organu
+
+ORGAN UPRAWNIONY DO REPREZENTACJI PODMIOTU PODLEGAJĄCEGO REJESTRACJI
+48. Nazwa organu:
+
+Kierownik samodzielnego publicznego zakładu opieki zdrowotnej
+49. Nazwisko lub pierwszy człon nazwiska złożonego
+
+50. Drugi człon nazwiska złożonego
+
+51. Pierwsze imię
+
+52. Drugie imię
+
+53. Numer PESEL
+54. Kwalifikacje kierownika samodzielnego publicznego zakładu opieki zdrowotnej
+
+KRS-W22
+
+Dziennik Ustaw
+
+– 11 –
+
+Poz. 1173
+
+CEL DZIAŁANIA PODMIOTU
+55. Cel działania
+
+INFORMACJA O DNIU KOŃCZĄCYM ROK OBROTOWY
+56. Dzień kończący pierwszy rok obrotowy, za który należy złożyć sprawozdanie finansowe (dzień–miesiąc–rok):
+
+Część D
+
+INFORMACJA O ZAŁĄCZNIKACH:
+
+D.1.1
+
+Jeśli podmiot posiada terenowe jednostki organizacyjne, należy wypełnić załącznik KRS-WA Oddziały, terenowe jednostki
+organizacyjne.
+Jeśli samodzielny publiczny zakład opieki zdrowotnej powstał w wyniku połączenia lub przekształcenia, należy wypełnić załącznik
+KRS-WH Sposób powstania podmiotu.
+Jeśli została powołana rada społeczna, to w celu wpisania informacji o osobach wchodzących w jej skład należy wypełnić
+załącznik KRS-WK Organy podmiotu.
+Lista załączonych formularzy uzupełniających
+
+Symbol i nazwa załącznika
+
+KRS-WA Oddziały, terenowe jednostki organizacyjne
+
+KRS-WH Sposób powstania podmiotu
+
+KRS-WK Organy podmiotu
+
+Liczba załączników
+
+D.1.2 Lista załączonych dokumentów
+
+Nazwa załączonego dokumentu
+
+Statut
+
+Odpis z rejestru podmiotów wykonujących działalność leczniczą
+prowadzonego przez wojewodę
+
+Liczba
+egzemplarzy
+
+Określenie formy dokumentu:
+
+(należy wstawić znak X w odpowiednim polu)
+
+papierowa
+
+elektroniczna
+
+KRS-W22
+
+Dziennik Ustaw
+
+– 12 –
+
+Poz. 1173
+
+OSOBY SKŁADAJĄCE WNIOSEK
+Imię i nazwisko
+
+Data
+
+Podpis
+
+Miejsce na naklejenie znaków opłaty sądowej, potwierdzenie opłaty lub potwierdzenie przelewu
+
+KRS-W22
+
+Dziennik Ustaw
+
+– 13 –
+
+Poz. 1173
+Załącznik nr 3
+
+Sygnatura akt (wypełnia sąd)
+
+KRS-Z20
+
+Załącznik nr 3
+
+Wniosek o zmianę danych podmiotu
+w Krajowym Rejestrze Sądowym
+
+Krajowy
+Rejestr
+Sądowy
+
+WZÓR
+WZÓR
+
+FUNDACJA,
+STOWARZYSZENIE,
+INNA ORGANIZACJA SPOŁECZNA LUB ZAWODOWA
+
+Formularz należy wypełnić w języku polskim, czytelnie, na maszynie, komputerowo lub ręcznie, wielkimi drukowanymi literami.
+Wnioskodawca wypełnia pola jasne.
+We wszystkich wypełnianych polach, w których występuje możliwość wyboru, należy wstawić X w jednym odpowiednim kwadracie.
+Wszystkie pola, w których nie będą wpisane odpowiednie informacje, należy przekreślić.
+Wniosek składa się do sądu rejonowego (sądu gospodarczego) właściwego ze względu na siedzibę podmiotu, którego wpis dotyczy.
+Wniosek można złożyć w biurze podawczym właściwego sądu lub nadać w urzędzie pocztowym na adres sądu.
+Wniosek złożony z naruszeniem przepisu art. 19 ust. 3 ustawy z dnia 20 sierpnia 1997 r. o Krajowym Rejestrze Sądowym lub
+nieprawidłowo wypełniony podlega zwróceniu, bez wzywania do uzupełnienia braków.
+Miejsce na notatki sądu
+Data wpływu (wypełnia sąd)
+
+SĄD, DO KTÓREGO JEST SKŁADANY WNIOSEK
+
+Nazwa sądu
+
+Sąd Rejonowy
+SIEDZIBA PODMIOTU, KTÓREGO DOTYCZY WPIS
+
+Województwo
+
+Powiat
+
+Gmina
+
+Miejscowość
+
+Część A
+
+DANE PODMIOTU, KTÓREGO DOTYCZY WPIS
+
+Numer KRS
+
+Oznaczenie formy prawnej lub rodzaju organizacji:
+
+Fundacja
+
+Inny podmiot (organizacja)
+jaki (jaka)?
+
+W przypadku zaznaczenia kwadratu 2 należy przy nim wpisać odpowiedni rodzaj organizacji ujawniony w Krajowym Rejestrze
+Sądowym.
+
+Nazwa
+
+(Dotyczy tylko podmiotów wpisanych do rejestru przedsiębiorców).
+
+10. Numer identyfikacyjny REGON
+
+Część B
+
+DANE WNIOSKODAWCY
+
+Wnioskodawca:
+
+Podmiot, którego dotyczy wpis
+
+Inny wnioskodawca
+KRS-Z20
+
+Dziennik Ustaw
+
+– 14 –
+
+Poz. 1173
+
+Pola o numerach 12 i 13 należy wypełnić tylko wówczas, gdy w polu oznaczonym numerem 11 zaznaczono „Inny wnioskodawca”.
+W pozostałych przypadkach pola te należy przekreślić.
+
+Nazwa/firma lub nazwisko
+
+Imię
+
+DANE ADRESATA KORESPONDENCJI
+B.2.1 Oznaczenie adresata korespondencji
+
+Nazwa/firma lub nazwisko
+
+Imię
+
+B.2.2 Adres do korespondencji
+
+Ulica
+
+Kod pocztowy
+
+Nr domu
+
+Nr lokalu
+
+Poczta
+
+Miejscowość
+
+Kraj
+
+Miejscowość
+
+Kraj
+
+DANE PEŁNOMOCNIKA PROCESOWEGO
+B.3.1 Oznaczenie pełnomocnika
+
+Nazwa/firma lub nazwisko
+
+Imię
+
+B.3.2 Adres pełnomocnika
+
+Ulica
+
+Kod pocztowy
+
+Poczta
+
+Nr domu
+
+Nr lokalu
+
+Część C
+Wnoszę o dokonanie wpisu zgodnie z informacjami zamieszczonymi
+we wniosku i załącznikach:
+
+Wszystkie informacje o podmiocie, które uległy zmianie, należy wpisać w odpowiednim polu, podając ich aktualną treść.
+Jeśli któraś z informacji nie uległa zmianie, to pole przeznaczone na jej wpisanie należy przekreślić, a jeśli jest to pole, w którym
+występuje możliwość wyboru odpowiedzi, należy zaznaczyć odpowiedź „BEZ ZMIAN”.
+
+ZMIANA NAZWY PODMIOTU
+
+Nowa nazwa
+
+KRS-Z20
+
+Dziennik Ustaw
+
+– 15 –
+
+Poz. 1173
+
+ZMIANA SIEDZIBY I/LUB ADRESU PODMIOTU
+
+W przypadku zmiany siedziby podmiotu należy wypełnić pola oznaczone numerami od 33 do 41.
+W przypadku zmiany adresu bez zmiany siedziby należy wypełnić pola oznaczone numerami od 37 do 41.
+
+Województwo
+
+Powiat
+
+Gmina
+
+Miejscowość
+
+Ulica
+
+Kod pocztowy
+
+Nr domu
+
+Nr lokalu
+
+Poczta
+
+ZMIANA ADRESU STRONY INTERNETOWEJ I/LUB ADRESU POCZTY ELEKTRONICZNEJ
+
+Nowy adres strony internetowej
+
+Nowy adres poczty elektronicznej
+
+ZMIANA STATUTU
+
+Data zmiany statutu (dzień–miesiąc–rok) oraz numery zmienionych, dodanych, usuniętych paragrafów (innych jednostek
+redakcyjnych)
+
+ZMIANA INFORMACJI O CZASIE, NA JAKI JEST UTWORZONY PODMIOT
+
+Podmiot jest utworzony na czas:
+1. Oznaczony, jaki?
+2. Nieoznaczony
+3. Bez zmian
+
+ZMIANA ORGANU SPRAWUJĄCEGO NADZÓR (organ samorządowy, organ administracji państwowej albo
+
+właściwy minister)
+
+Nowa nazwa organu
+
+ZMIANA CELU DZIAŁANIA PODMIOTU
+
+Nowy cel działania
+
+KRS-Z20
+
+Dziennik Ustaw
+
+– 16 –
+
+Poz. 1173
+
+cd. Nowego celu działania
+
+Część D
+
+INFORMACJA O ZAŁĄCZNIKACH:
+
+1. W celu wpisania nowej jednostki terenowej lub nowego oddziału lub wykreślenia jednostki terenowej lub oddziału, lub zmiany
+informacji o jednostce terenowej lub oddziale podmiotu należy wypełnić załącznik KRS-ZA Zmiana – oddziały, terenowe jednostki
+organizacyjne.
+2. W celu wpisania organu nadzoru należy wypełnić załącznik KRS-WK Organy podmiotu.
+W celu wykreślenia organu uprawnionego do reprezentacji lub organu nadzoru, zmiany jego składu lub zmiany danych osób wchodzących
+w jego skład, lub zmiany sposobu reprezentacji należy wypełnić załącznik KRS-ZK Zmiana – organy podmiotu.
+3. W celu wpisania informacji o połączeniu lub podziale podmiotu należy wypełnić załącznik KRS-ZS Zmiana – połączenie, podział,
+przekształcenie.
+4. W celu wpisania informacji (jeśli wcześniej nie była zgłaszana) o posiadanym przez podmiot numerze identyfikacyjnym REGON lub NIP
+należy wypełnić załącznik KRS-ZY Numer identyfikacyjny REGON, NIP.
+5. W celu wpisania statusu organizacji pożytku publicznego należy wypełnić załącznik KRS-W-OPP Działalność pożytku publicznego.
+6. W celu zmiany danych dotyczących statusu organizacji pożytku publicznego należy wypełnić załącznik KRS-Z-OPP Zmiana –
+działalność pożytku publicznego.
+D.1.1 Lista załączonych formularzy uzupełniających
+
+Nazwa załącznika
+
+KRS-ZA Zmiana – oddziały, terenowe jednostki organizacyjne
+
+KRS-WK Organy podmiotu
+
+KRS-ZK Zmiana – organy podmiotu
+
+KRS-ZS Zmiana – połączenie, podział, przekształcenie
+
+KRS-ZY Numer identyfikacyjny REGON, NIP
+
+KRS-W-OPP Działalność pożytku publicznego
+
+KRS-Z-OPP Zmiana – działalność pożytku publicznego
+
+Liczba załączników
+
+D.1.2 Lista załączonych dokumentów
+
+Nazwa załączonego dokumentu
+
+Liczba
+egzemplarzy
+
+Określenie formy dokumentu:
+
+(należy wstawić znak X w odpowiednim
+polu)
+
+papierowa
+
+elektroniczna
+
+KRS-Z20
+
+Dziennik Ustaw
+
+– 17 –
+
+Poz. 1173
+
+OSOBY SKŁADAJĄCE WNIOSEK
+Imię i nazwisko
+
+Data
+
+Podpis
+
+Miejsce na naklejenie znaków opłaty sądowej, potwierdzenie opłaty lub potwierdzenie przelewu
+
+KRS-Z20
+
+Dziennik Ustaw
+
+– 18 –
+
+Poz. 1173
+Załącznik nr 4
+
+KRS-Z22
+
+Sygnatura akt (wypełnia sąd)
+
+WZÓR
+WZÓR
+
+Wniosek o zmianę danych podmiotu
+w rejestrze stowarzyszeń, innych organizacji
+społecznych i zawodowych, fundacji oraz samodzielnych
+publicznych zakładów opieki zdrowotnej
+
+Krajowy
+Rejestr
+Sądowy
+
+Załącznik nr 4
+
+SAMODZIELNY PUBLICZNY
+ZAKŁAD OPIEKI ZDROWOTNEJ
+
+Formularz należy wypełnić w języku polskim, czytelnie, na maszynie, komputerowo lub ręcznie, wielkimi drukowanymi literami.
+Wnioskodawca wypełnia pola jasne.
+We wszystkich wypełnianych polach, w których występuje możliwość wyboru, należy wstawić X w jednym odpowiednim kwadracie.
+Wszystkie pola, w których nie będą wpisane odpowiednie informacje, należy przekreślić.
+Wniosek składa się do sądu rejonowego (sądu gospodarczego) właściwego ze względu na siedzibę podmiotu, którego wpis dotyczy.
+Wniosek można złożyć w biurze podawczym właściwego sądu lub nadać w urzędzie pocztowym na adres sądu.
+Wniosek złożony z naruszeniem przepisu art. 19 ust. 3 ustawy z dnia 20 sierpnia 1997 r. o Krajowym Rejestrze Sądowym lub
+nieprawidłowo wypełniony podlega zwróceniu, bez wzywania do uzupełnienia braków.
+Miejsce na notatki sądu
+Data wpływu (wypełnia sąd)
+
+SĄD, DO KTÓREGO JEST SKŁADANY WNIOSEK
+
+Nazwa sądu
+
+Sąd Rejonowy
+SIEDZIBA PODMIOTU, KTÓREGO DOTYCZY WPIS
+
+Województwo
+
+Powiat
+
+Gmina
+
+Miejscowość
+
+Część A
+
+DANE PODMIOTU, KTÓREGO DOTYCZY WPIS
+
+Numer KRS
+
+Oznaczenie formy prawnej:
+
+Samodzielny publiczny zakład opieki zdrowotnej
+
+Nazwa
+
+Numer identyfikacyjny REGON
+
+Część B
+
+DANE WNIOSKODAWCY
+
+Wnioskodawca:
+
+Podmiot, którego dotyczy wpis
+
+Inny wnioskodawca
+
+Pola o numerach 11 i 12 należy wypełnić tylko wówczas, gdy w polu o numerze 10 zaznaczono „Inny wnioskodawca”. W pozostałych
+przypadkach pola te należy przekreślić.
+
+KRS-Z22 1/5
+
+Dziennik Ustaw
+
+– 19 –
+
+Nazwa/firma lub nazwisko
+
+Imię
+
+Poz. 1173
+
+DANE ADRESATA KORESPONDENCJI
+B.2.1 Oznaczenie adresata korespondencji
+
+Nazwa/firma lub nazwisko
+
+Imię
+
+B.2.2 Adres do korespondencji
+
+Ulica
+
+Kod pocztowy
+
+Nr domu
+
+Nr lokalu
+
+Poczta
+
+Miejscowość
+
+Kraj
+
+Miejscowość
+
+Kraj
+
+DANE PEŁNOMOCNIKA PROCESOWEGO
+B.3.1 Oznaczenie pełnomocnika
+
+Nazwa/firma lub nazwisko
+
+Imię
+
+B.3.2 Adres pełnomocnika
+
+Ulica
+
+Kod pocztowy
+
+Nr domu
+
+Nr lokalu
+
+Poczta
+
+Część C
+Wnoszę o dokonanie wpisu zgodnie z informacjami zamieszczonymi
+we wniosku i załącznikach:
+
+Wszystkie informacje o podmiocie, które uległy zmianie, należy wpisać w odpowiednim polu, podając ich aktualną treść.
+Jeśli któraś z informacji nie uległa zmianie, to pole przeznaczone na jej wpisanie należy przekreślić, a jeśli jest to pole, w którym
+występuje możliwość wyboru odpowiedzi, należy zaznaczyć odpowiedź „BEZ ZMIAN”.
+
+ZMIANA NAZWY PODMIOTU
+
+Nowa nazwa
+
+ZMIANA SIEDZIBY I/LUB ADRESU PODMIOTU
+
+W przypadku zmiany siedziby podmiotu należy wypełnić pola oznaczone numerami od 32 do 40.
+W przypadku zmiany adresu bez zmiany siedziby należy wypełnić pola oznaczone numerami od 36 do 40.
+
+Województwo
+
+Powiat
+
+Gmina
+
+Miejscowość
+
+Ulica
+
+Kod pocztowy
+
+Nr domu
+
+Nr lokalu
+
+Poczta
+
+KRS-Z22 2/5
+
+Dziennik Ustaw
+
+– 20 –
+
+Poz. 1173
+
+ZMIANA ADRESU STRONY INTERNETOWEJ I/LUB ADRESU POCZTY ELEKTRONICZNEJ
+
+Nowy adres strony internetowej
+
+Nowy adres poczty elektronicznej
+
+ZMIANA STATUTU
+
+Data zmiany statutu (dzień–miesiąc–rok) oraz numery zmienionych, dodanych, usuniętych paragrafów (innych jednostek
+redakcyjnych)
+
+ZMIANA INFORMACJI O CZASIE, NA JAKI JEST UTWORZONY PODMIOT
+
+Podmiot jest utworzony na czas:
+1. Oznaczony, jaki?
+2. Nieoznaczony
+3. Bez zmian
+
+ZMIANA ORGANU SPRAWUJĄCEGO NADZÓR (organ samorządowy, organ administracji państwowej,
+
+właściwy minister, państwowa uczelnia medyczna lub państwowa uczelnia prowadząca działalność dydaktyczną
+i badawczą w dziedzinie nauk medycznych)
+
+Nazwa nowego organu
+
+ZMIANA INFORMACJI O KIEROWNIKU SAMODZIELNEGO PUBLICZNEGO ZAKŁADU OPIEKI
+ZDROWOTNEJ
+
+Wpis dotyczy:
+
+Wykreślenia jednego i wpisania nowego
+kierownika
+
+Wykreślenia kierownika
+
+Zmiany danych kierownika
+
+Wpisania nowego kierownika
+
+W przypadku zaznaczenia kwadratu 1 należy w polach oznaczonych numerami od 47 do 51 wpisać dane osoby wykreślanej, a w polach
+oznaczonych numerami od 52 do 57 dane nowej osoby.
+W przypadku zaznaczenia kwadratu 2 należy w polach oznaczonych numerami od 47 do 51 wpisać dane dotychczasowe identyfikujące
+osobę, a w polach oznaczonych numerami od 52 do 57 tylko te dane, które uległy zmianie, pozostałe pola przekreślając. Przy czym:
+• jeśli zmiana dotyczy nazwiska dwuczłonowego, należy wpisać oba jego człony,
+• w przypadku zmiany jednego z imion należy wpisać oba imiona.
+W przypadku zaznaczenia kwadratu 3 należy wypełnić pola oznaczone numerami od 47 do 51, a pola oznaczone numerami od 52 do 57
+przekreślić.
+W przypadku zaznaczenia kwadratu 4 należy wypełnić pola oznaczone numerami od 52 do 57, a pola oznaczone numerami od 47 do 51
+przekreślić.
+
+Dane kierownika, którego dotyczy zmiana lub wykreślenie
+47. Nazwisko lub pierwszy człon nazwiska złożonego
+
+48. Drugi człon nazwiska złożonego
+
+49. Pierwsze imię
+
+50. Drugie imię
+
+51. Numer PESEL
+Dane nowego kierownika lub nowe dane kierownika w przypadku zmiany danych
+52. Nazwisko lub pierwszy człon nazwiska złożonego
+
+53. Drugi człon nazwiska złożonego
+
+54. Pierwsze imię
+
+55. Drugie imię
+
+56. Numer PESEL
+
+KRS-Z22 3/5
+
+Dziennik Ustaw
+
+Poz. 1173
+
+Kwalifikacje kierownika samodzielnego publicznego zakładu opieki zdrowotnej
+
+ZMIANA CELU DZIAŁANIA PODMIOTU
+
+– 21 –
+
+Nowy cel działania
+
+ZMIANA INFORMACJI O DNIU KOŃCZĄCYM ROK OBROTOWY
+
+Dzień kończący pierwszy rok obrotowy, za który należy złożyć sprawozdanie finansowe (dzień–miesiąc–rok):
+
+Część D
+
+INFORMACJA O ZAŁĄCZNIKACH:
+
+1. W celu wpisania nowej jednostki terenowej lub wykreślenia jednostki terenowej, lub zmiany informacji o jednostce terenowej podmiotu
+należy wypełnić załącznik KRS-ZA Zmiana – oddziały, terenowe jednostki organizacyjne.
+2. W celu wpisania rady społecznej będącej organem nadzoru należy wypełnić załącznik KRS-WK Organy podmiotu.
+3. W celu wykreślenia rady społecznej, zmiany jej składu lub zmiany danych osób wchodzących w jej skład należy wypełnić załącznik KRSZK Zmiana – organy podmiotu.
+4. W celu wpisania informacji o połączeniu samodzielnego publicznego zakładu opieki zdrowotnej z innym podmiotem należy wypełnić
+załącznik KRS-ZS Zmiana – połączenie, podział, przekształcenie.
+5. W celu wpisania informacji (jeśli wcześniej nie była zgłaszana) o posiadanym przez podmiot numerze REGON należy wypełnić
+załącznik KRS-ZY Numer identyfikacyjny REGON, NIP.
+D.1.1 Lista załączonych formularzy uzupełniających
+
+Nazwa załącznika
+
+KRS-ZA Zmiana – oddziały, terenowe jednostki organizacyjne
+
+KRS-WK Organy podmiotu
+
+KRS-ZK Zmiana – organy podmiotu
+
+KRS-ZS Zmiana – połączenie, podział, przekształcenie
+
+KRS-ZY Numer identyfikacyjny REGON, NIP
+
+Liczba załączników
+
+KRS-Z22 4/5
+
+Dziennik Ustaw
+
+– 22 –
+
+Poz. 1173
+
+D.1.2 Lista załączonych dokumentów
+
+Liczba
+egzemplarzy
+
+Nazwa załączonego dokumentu
+
+Określenie formy dokumentu:
+
+(należy wstawić znak X w odpowiednim
+polu)
+
+papierowa
+
+elektroniczna
+
+OSOBY SKŁADAJĄCE WNIOSEK
+Imię i nazwisko
+
+Data
+
+Podpis
+
+Miejsce na naklejenie znaków opłaty sądowej, potwierdzenie opłaty lub potwierdzenie przelewu
+
+KRS-Z22 5/5
+
+Dziennik Ustaw
+
+– 23 –
+
+Poz. 1173
+Załącznik nr 5
+
+WZÓR
+WZÓR
+KRS-Z40
+
+Sygnatura akt (wypełnia sąd)
+
+Wniosek o zmianę wpisu
+w Krajowym Rejestrze Sądowym
+
+Krajowy
+Rejestr
+Sądowy
+
+Załącznik nr 5
+
+ZALEGŁOŚĆ
+PODATKOWA, CELNA, NA RZECZ ZUS
+
+Formularz należy wypełnić w języku polskim, czytelnie, na maszynie, komputerowo lub ręcznie, wielkimi drukowanymi literami.
+Wnioskodawca wypełnia pola jasne.
+We wszystkich wypełnianych polach, w których występuje możliwość wyboru, należy wstawić X w jednym odpowiednim kwadracie.
+Wszystkie pola, w których nie będą wpisane odpowiednie informacje, należy przekreślić.
+Wniosek składa się do sądu rejonowego (sądu gospodarczego) właściwego ze względu na siedzibę lub miejsce zamieszkania
+podmiotu, którego wpis dotyczy. Wniosek można złożyć w biurze podawczym właściwego sądu lub nadać w urzędzie pocztowym na
+adres sądu.
+Wniosek złożony z naruszeniem przepisu art. 19 ust. 3 ustawy z dnia 20 sierpnia 1997 r. o Krajowym Rejestrze Sądowym lub
+nieprawidłowo wypełniony podlega zwróceniu, bez wzywania do uzupełnienia braków.
+
+Miejsce na notatki sądu
+
+Data wpływu (wypełnia sąd)
+
+SĄD, DO KTÓREGO JEST SKŁADANY WNIOSEK
+
+Nazwa sądu
+
+Sąd Rejonowy
+
+SIEDZIBA LUB MIEJSCE ZAMIESZKANIA PODMIOTU, KTÓREGO DOTYCZY WPIS
+
+Województwo
+
+Powiat
+
+Gmina
+
+Miejscowość
+
+Część A
+
+DANE PODMIOTU, KTÓREGO DOTYCZY WPIS
+
+Numer KRS
+
+Oznaczenie formy prawnej:
+(Należy wpisać właściwą formę prawną podmiotu ujawnioną w Krajowym Rejestrze Sądowym).
+
+Nazwa/firma
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+Numer identyfikacyjny REGON
+
+Część B
+
+OZNACZENIE WNIOSKODAWCY
+
+Nazwa/firma lub nazwa organu, lub nazwisko
+
+Imię
+
+KRS-Z40
+
+Dziennik Ustaw
+
+– 24 –
+
+Poz. 1173
+
+DANE ADRESATA KORESPONDENCJI
+
+B.2.1 Oznaczenie adresata korespondencji
+
+Nazwa/firma lub nazwa organu, lub nazwisko
+
+Imię
+
+B.2.2 Adres do korespondencji
+
+Ulica
+
+Kod pocztowy
+
+Nr domu
+
+Nr lokalu
+
+Poczta
+
+Miejscowość
+
+Kraj
+
+Miejscowość
+
+Kraj
+
+DANE PEŁNOMOCNIKA PROCESOWEGO
+B.3.1 Oznaczenie pełnomocnika
+
+Nazwa/firma lub nazwisko
+
+Imię
+
+B.3.2 Adres pełnomocnika
+
+Ulica
+
+Kod pocztowy
+
+Nr domu
+
+Nr lokalu
+
+Poczta
+
+Część C
+Wnoszę o dokonanie wpisu zgodnie z informacjami zamieszczonymi
+we wniosku:
+
+OKREŚLENIE CHARAKTERU ZALEGŁOŚCI/NALEŻNOŚCI
+
+Charakter zaległości/należności:
+1. na rzecz ZUS
+
+2. podatkowa
+
+3. celna
+
+ZGŁOSZENIE ZALEGŁOŚCI/NALEŻNOŚCI
+C.2.1 Zgłoszenie 1.
+
+Oznaczenie organu wystawiającego tytuł wykonawczy
+
+Numer tytułu wykonawczego
+
+Wysokość zaległości/należności
+
+Data wszczęcia egzekucji (dzień–miesiąc–rok)
+
+└─┴─┘ └─┴─┘ └─┴─┴─┴─┘
+
+Waluta
+
+Słownie
+
+Oświadczenie
+
+Oświadczam, że należność/zaległość nie została uregulowana/uiszczona
+w terminie 60 dni od daty wszczęcia egzekucji.
+
+Podpis osoby upoważnionej
+
+C.2.2 Zgłoszenie 2.
+
+Oznaczenie organu wystawiającego tytuł wykonawczy
+
+Numer tytułu wykonawczego
+
+Wysokość zaległości/należności
+
+Data wszczęcia egzekucji (dzień–miesiąc–rok)
+
+└─┴─┘ └─┴─┘ └─┴─┴─┴─┘
+
+Waluta
+
+Słownie
+
+Oświadczenie
+
+Oświadczam, że należność/zaległość nie została uregulowana/uiszczona
+w terminie 60 dni od daty wszczęcia egzekucji.
+
+Podpis osoby upoważnionej
+
+KRS-Z40
+
+Dziennik Ustaw
+
+– 25 –
+
+Poz. 1173
+
+C.2.3 Zgłoszenie 3.
+
+Oznaczenie organu wystawiającego tytuł wykonawczy:
+
+Numer tytułu wykonawczego
+
+Wysokość zaległości/należności
+
+Data wszczęcia egzekucji (dzień–miesiąc–rok)
+
+└─┴─┘ └─┴─┘ └─┴─┴─┴─┘
+
+Waluta
+
+Słownie
+
+Oświadczenie
+
+Oświadczam, że należność/zaległość nie została uregulowana/uiszczona
+w terminie 60 dni od daty wszczęcia egzekucji.
+
+Podpis osoby upoważnionej
+
+ZGŁOSZENIE WYKREŚLENIA ZALEGŁOŚCI/NALEŻNOŚCI
+C.3.1 Zgłoszenie 1.
+
+Numer tytułu wykonawczego
+
+Data wszczęcia egzekucji (dzień–miesiąc–rok)
+
+└─┴─┘ └─┴─┘ └─┴─┴─┴─┘
+C.3.2 Zgłoszenie 2.
+
+Numer tytułu wykonawczego
+
+Data wszczęcia egzekucji (dzień–miesiąc–rok)
+
+└─┴─┘ └─┴─┘ └─┴─┴─┴─┘
+C.3.3 Zgłoszenie 3.
+
+Numer tytułu wykonawczego
+
+Data wszczęcia egzekucji (dzień–miesiąc–rok)
+
+└─┴─┘ └─┴─┘ └─┴─┴─┴─┘
+
+ZGŁOSZENIE ZAKOŃCZENIA EGZEKUCJI
+Części C.4 nie należy wypełniać, jeśli dla danego tytułu wykonawczego wypełniono część C.3.
+
+C.4.1 Zgłoszenie 1.
+Wskazanie zaległości/należności, w stosunku do której zakończono egzekucję
+
+Numer tytułu wykonawczego
+
+Data wszczęcia egzekucji (dzień–miesiąc–rok)
+
+└─┴─┘ └─┴─┘ └─┴─┴─┴─┘
+Dane dotyczące zakończenia egzekucji
+
+Sposób zakończenia egzekucji
+
+Nazwa organu wydającego prawomocne orzeczenie o zakończeniu egzekucji
+
+Data orzeczenia (dzień–miesiąc–rok)
+
+└─┴─┘ └─┴─┘ └─┴─┴─┴─┘
+
+C.4.2 Zgłoszenie 2.
+Wskazanie zaległości/należności, w stosunku do której zakończono egzekucję
+
+Numer tytułu wykonawczego
+
+Data wszczęcia egzekucji (dzień–miesiąc–rok)
+
+└─┴─┘ └─┴─┘ └─┴─┴─┴─┘
+Dane dotyczące zakończenia egzekucji
+
+Sposób zakończenia egzekucji
+
+Nazwa organu wydającego prawomocne orzeczenie o zakończeniu egzekucji
+
+Data orzeczenia (dzień–miesiąc–rok)
+
+└─┴─┘ └─┴─┘ └─┴─┴─┴─┘
+KRS-Z40
+
+Dziennik Ustaw
+
+– 26 –
+
+Poz. 1173
+
+C.4.3 Zgłoszenie 3.
+Wskazanie zaległości/należności, w stosunku do której zakończono egzekucję
+
+Numer tytułu wykonawczego
+
+Data wszczęcia egzekucji (dzień–miesiąc–rok)
+
+└─┴─┘ └─┴─┘ └─┴─┴─┴─┘
+Dane dotyczące zakończenia egzekucji
+
+Sposób zakończenia egzekucji
+
+Nazwa organu wydającego prawomocne orzeczenie o zakończeniu egzekucji
+
+Data orzeczenia (dzień–miesiąc–rok)
+
+└─┴─┘ └─┴─┘ └─┴─┴─┴─┘
+
+Część D
+
+INFORMACJA O ZAŁĄCZNIKACH:
+
+Lista załączonych dokumentów
+Lp. Nazwa załączonego dokumentu
+
+Liczba
+egzemplarzy
+
+Określenie formy dokumentu:
+
+(należy wstawić znak X w odpowiednim
+polu)
+
+papierowa
+
+elektroniczna
+
+OSOBY SKŁADAJĄCE WNIOSEK
+Imię i nazwisko
+
+Data
+
+Podpis
+
+KRS-Z40
+
+Dziennik Ustaw
+
+– 27 –
+
+Poz. 1173
+Załącznik nr 6
+
+KRS-Z41
+
+Sygnatura akt (wypełnia sąd)
+
+Załącznik nr 6
+
+Wniosek o zmianę wpisu
+w Krajowym Rejestrze Sądowym
+
+Krajowy
+Rejestr
+Sądowy
+
+WZÓR
+WZÓR
+
+WIERZYTELNOŚĆ
+
+Formularz należy wypełnić w języku polskim, czytelnie, na maszynie, komputerowo lub ręcznie, wielkimi drukowanymi literami.
+Wnioskodawca wypełnia pola jasne.
+We wszystkich wypełnianych polach, w których występuje możliwość wyboru, należy wstawić X w jednym odpowiednim kwadracie.
+Wszystkie pola, w których nie będą wpisane odpowiednie informacje, należy przekreślić.
+Wniosek składa się do sądu rejonowego (sądu gospodarczego) właściwego ze względu na siedzibę lub miejsce zamieszkania
+podmiotu, którego wpis dotyczy. Wniosek można złożyć w biurze podawczym właściwego sądu lub nadać w urzędzie pocztowym na
+adres sądu.
+Wniosek złożony z naruszeniem przepisu art. 19 ust. 3 ustawy z dnia 20 sierpnia 1997 r. o Krajowym Rejestrze Sądowym lub
+nieprawidłowo wypełniony podlega zwróceniu, bez wzywania do uzupełnienia braków.
+Miejsce na notatki sądu
+
+Data wpływu (wypełnia sąd)
+
+SĄD, DO KTÓREGO JEST SKŁADANY WNIOSEK
+
+Nazwa sądu
+
+Sąd Rejonowy
+SIEDZIBA LUB MIEJSCE ZAMIESZKANIA PODMIOTU, KTÓREGO DOTYCZY WPIS
+
+Województwo
+
+Powiat
+
+Gmina
+
+Miejscowość
+
+Część A
+
+DANE PODMIOTU, KTÓREGO DOTYCZY WPIS
+
+Numer KRS
+
+Oznaczenie formy prawnej:
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+(Należy wpisać właściwą formę prawną podmiotu ujawnioną w Krajowym Rejestrze Sądowym)
+
+Nazwa/firma
+
+9. NIP
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+10. Numer identyfikacyjny REGON
+
+Część B
+
+OZNACZENIE WNIOSKODAWCY
+11. Wnioskodawca:
+1. Podmiot, którego dotyczy wpis
+
+2. Inny wnioskodawca
+
+KRS-Z41
+
+Dziennik Ustaw
+
+– 28 –
+
+Poz. 1173
+
+Pola o numerach 12 i 13 należy wypełnić tylko wówczas, gdy w polu o numerze 11 zaznaczono „Inny wnioskodawca”. W pozostałych
+przypadkach pola te należy przekreślić.
+
+12. Nazwa/firma lub nazwa organu, lub nazwisko
+
+13. Imię
+
+DANE ADRESATA KORESPONDENCJI
+B.2.1 Oznaczenie adresata korespondencji
+14. Nazwa/firma lub nazwa organu, lub nazwisko
+
+15. Imię
+
+B.2.2 Adres do korespondencji
+16. Ulica
+
+17. Nr domu
+
+20. Kod pocztowy
+
+18. Nr lokalu
+
+21. Poczta
+
+19. Miejscowość
+
+22. Kraj
+
+DANE PEŁNOMOCNIKA PROCESOWEGO
+B.3.1 Oznaczenie pełnomocnika
+23. Nazwa/firma lub nazwisko
+
+24. Imię
+
+B.3.2 Adres pełnomocnika
+25. Ulica
+
+26. Nr domu
+
+29. Kod pocztowy
+
+27. Nr lokalu
+
+30. Poczta
+
+28. Miejscowość
+
+31. Kraj
+
+Część C
+Wnoszę o dokonanie wpisu zgodnie z informacjami zamieszczonymi
+we wniosku i załącznikach:
+
+Jeśli zgłoszenie dotyczy wpisania nowej wierzytelności, należy wypełnić pola w części C.1, a pola w części C.2 przekreślić.
+Jeśli zgłoszenie dotyczy wykreślenia wierzytelności, należy wypełnić pola w części C.2, a pola w części C.1 przekreślić.
+
+ZGŁOSZENIE WIERZYTELNOŚCI
+32. Nazwa organu wydającego tytuł wykonawczy lub w przypadku tytułu egzekucyjnego niepochodzącego od sądu – nazwa sądu
+nadającego klauzulę wykonalności
+
+33. Sygnatura sprawy
+
+34. Data wydania tytułu wykonawczego lub nadania klauzuli wykonalności
+(dzień–miesiąc–rok)
+
+└─┴─┘ └─┴─┘ └─┴─┴─┴─┘
+35. Kwota wierzytelności w przypadku wierzytelności pieniężnej lub opis wierzytelności
+
+KRS-Z41
+
+Dziennik Ustaw
+
+– 29 –
+
+Poz. 1173
+
+cd. opisu wierzytelności
+
+36. Czy wierzytelność wynika z zobowiązania solidarnego?
+
+C.1.1 Dane wierzyciela
+
+(Jeśli istnieje potrzeba wpisania więcej niż jednego wierzyciela wierzytelności solidarnej, należy dołączyć wypełniony dla pozostałych
+wierzycieli załącznik KRS-ZP Wierzyciele).
+
+Czy wierzyciel jest osobą fizyczną?
+
+(Jeśli zaznaczono odpowiedź „TAK”, pola o numerach 43 i 44 w części C.1.1 należy przekreślić).
+
+38. Nazwa / firma / nazwisko lub pierwszy człon nazwiska
+złożonego
+
+39. Drugi człon nazwiska złożonego
+
+40. Pierwsze imię
+
+41. Drugie imię
+
+42. Numer PESEL
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘
+└─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+43. Numer KRS
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┘
+44. Numer identyfikacyjny REGON
+
+WYKREŚLENIE WIERZYTELNOŚCI
+Wskazanie wierzytelności wpisanej do rejestru, która podlega wykreśleniu
+45. Sygnatura sprawy
+
+46. Data wydania tytułu wykonawczego lub nadania klauzuli wykonalności
+(dzień–miesiąc–rok)
+
+└─┴─┘ └─┴─┘ └─┴─┴─┴─┘
+
+Część D
+
+INFORMACJA O ZAŁĄCZNIKACH:
+Jeśli istnieje potrzeba wpisania do rejestru więcej niż jednego wierzyciela, wówczas należy wypełnić załącznik KRS-ZP Wierzyciele.
+
+D.1.1 Lista załączonych formularzy uzupełniających
+
+Nazwa załącznika
+
+KRS-ZP Wierzyciele
+
+Liczba załączników
+
+D.1.2 Lista załączonych dokumentów
+Lp. Nazwa załączonego dokumentu
+
+Liczba
+egzemplarzy
+
+Określenie formy dokumentu:
+
+(należy wstawić znak X w odpowiednim
+polu)
+
+papierowa
+
+elektroniczna
+
+KRS-Z41
+
+Dziennik Ustaw
+
+– 30 –
+
+Poz. 1173
+
+OSOBY SKŁADAJĄCE WNIOSEK
+Imię i nazwisko
+
+Data
+
+Podpis
+
+Miejsce na naklejenie znaków opłaty sądowej, potwierdzenie opłaty lub potwierdzenie przelewu
+
+KRS-Z41
+
+Dziennik Ustaw
+
+– 31 –
+
+Poz. 1173
+Załącznik nr 7
+
+KRS-Z42
+
+Sygnatura akt (wypełnia sąd)
+
+Załącznik nr 7
+
+Wniosek o zmianę wpisu
+w Krajowym Rejestrze Sądowym
+
+Krajowy
+Rejestr
+Sądowy
+
+WZÓR
+WZÓR
+
+WIERZYCIEL – ZMIANA
+
+Formularz należy wypełnić w języku polskim, czytelnie, na maszynie, komputerowo lub ręcznie, wielkimi drukowanymi literami.
+Wnioskodawca wypełnia pola jasne.
+We wszystkich wypełnianych polach, w których występuje możliwość wyboru, należy wstawić X w jednym odpowiednim kwadracie.
+Wszystkie pola, w których nie będą wpisane odpowiednie informacje, należy przekreślić.
+Wniosek składa się do sądu rejonowego (sądu gospodarczego) właściwego ze względu na siedzibę lub miejsce zamieszkania
+podmiotu, którego wpis dotyczy. Wniosek można złożyć w biurze podawczym właściwego sądu lub nadać w urzędzie pocztowym na
+adres sądu.
+Wniosek złożony z naruszeniem przepisu art. 19 ust. 3 ustawy z dnia 20 sierpnia 1997 r. o Krajowym Rejestrze Sądowym lub
+nieprawidłowo wypełniony podlega zwróceniu, bez wzywania do uzupełnienia braków.
+Miejsce na notatki sądu
+
+Data wpływu (wypełnia sąd)
+
+SĄD, DO KTÓREGO JEST SKŁADANY WNIOSEK
+
+Nazwa sądu
+
+Sąd Rejonowy
+
+SIEDZIBA PODMIOTU, KTÓREGO DOTYCZY WPIS
+
+Województwo
+
+Powiat
+
+Gmina
+
+Miejscowość
+
+Część A
+
+DANE PODMIOTU, KTÓREGO DOTYCZY WPIS
+
+Numer KRS
+
+Nazwa/firma
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+(Dotyczy tylko podmiotów wpisanych do rejestru przedsiębiorców).
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+9. Numer identyfikacyjny REGON
+
+Część B
+
+OZNACZENIE WNIOSKODAWCY
+
+Nazwa/firma lub nazwa organu, lub nazwisko
+
+Imię
+
+KRS-Z42
+
+Dziennik Ustaw
+
+– 32 –
+
+Poz. 1173
+
+DANE ADRESATA KORESPONDENCJI
+B.2.1 Oznaczenie adresata korespondencji
+
+Nazwa/firma lub nazwa organu, lub nazwisko
+
+Imię
+
+B.2.2 Adres do korespondencji
+
+Ulica
+
+Kod pocztowy
+
+Nr domu
+
+Nr lokalu
+
+Poczta
+
+Miejscowość
+
+Kraj
+
+Miejscowość
+
+Kraj
+
+DANE PEŁNOMOCNIKA PROCESOWEGO
+B.3.1 Oznaczenie pełnomocnika
+21. Nazwa/firma lub nazwisko
+
+22. Imię
+
+B.3.2 Adres pełnomocnika
+
+Ulica
+
+Kod pocztowy
+
+Nr domu
+
+Nr lokalu
+
+Poczta
+
+Część C
+Wnoszę o dokonanie wpisu zgodnie z informacjami zamieszczonymi
+we wniosku:
+
+WSKAZANIE WIERZYTELNOŚCI, PRZY KTÓREJ NALEŻY WPISAĆ ZMIANĘ DANYCH
+DOTYCZĄCYCH WIERZYCIELA
+
+Sygnatura sprawy
+
+Data wydania tytułu wykonawczego (dzień–miesiąc–rok)
+
+└─┴─┘ └─┴─┘ └─┴─┴─┴─┘
+
+DANE WIERZYCIELA
+
+Wpis dotyczy:
+
+Wykreślenia jednego i wpisania nowego
+wierzyciela
+
+Wykreślenia wierzyciela
+
+Zmiany danych wierzyciela
+
+Wpisania nowego wierzyciela
+
+W przypadku zaznaczenia kwadratu 1 należy w polach oznaczonych numerami od 33 do 40 wpisać dane osoby wykreślanej, a w polach
+oznaczonych numerami od 41 do 48 dane nowej osoby.
+W przypadku zaznaczenia kwadratu 2 należy w polach oznaczonych numerami od 33 do 40 wpisać dane dotychczasowe identyfikujące
+osobę, a w polach oznaczonych numerami od 42 do 45 tylko te dane, które uległy zmianie, przy czym:
+ jeśli zmiana dotyczy nazwiska dwuczłonowego, należy wpisać oba jego człony,
+ w przypadku zmiany jednego z imion, należy wpisać oba imiona.
+Pozostałe pola należy przekreślić.
+W przypadku zaznaczenia kwadratu 3 należy wypełnić pola oznaczone numerami od 33 do 40, a pozostałe pola przekreślić.
+W przypadku zaznaczenia kwadratu 4 należy wypełnić pola oznaczone od 41 do 48, a pozostałe pola przekreślić.
+
+C.2.1 Dane wierzyciela wykreślanego lub wierzyciela, którego dotyczy zmiana danych
+
+Czy wierzyciel jest osobą fizyczną?
+(Jeśli zaznaczono odpowiedź „TAK”, pola o numerach 39 i 40 należy przekreślić).
+
+KRS-Z42
+
+Dziennik Ustaw
+
+– 33 –
+
+Poz. 1173
+
+34. Nazwa / firma / nazwisko lub pierwszy człon nazwiska
+złożonego
+
+35. Drugi człon nazwiska złożonego
+
+36. Pierwsze imię
+
+37. Drugie imię
+
+38. Numer PESEL
+
+Numer KRS
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘
+└─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+40. Numer identyfikacyjny REGON
+
+C.2.2 Dane nowego wierzyciela lub nowe dane wierzyciela w przypadku zmiany danych
+
+(W przypadku gdy wpis dotyczy zmiany danych wierzyciela, pole numer 41 należy przekreślić).
+
+Czy osoba, której dotyczy wpis, jest osobą fizyczną?
+(Jeśli zaznaczono odpowiedź „TAK”, pola o numerach 47 i 48 należy przekreślić).
+
+Nazwa / firma / nazwisko lub pierwszy człon nazwiska
+
+Drugi człon nazwiska złożonego
+
+Pierwsze imię
+
+Drugie imię
+
+Numer PESEL
+
+47. Numer KRS
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘
+└─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+48. Numer identyfikacyjny REGON
+
+Część D
+
+INFORMACJA O ZAŁĄCZNIKACH:
+
+Lista załączonych dokumentów
+Lp. Nazwa załączonego dokumentu
+
+Liczba
+egzemplarzy
+
+Określenie formy dokumentu:
+
+(należy wstawić znak X w odpowiednim
+polu)
+
+papierowa
+
+elektroniczna
+
+OSOBY SKŁADAJĄCE WNIOSEK
+Imię i nazwisko
+
+Data
+
+Podpis
+
+Miejsce na naklejenie znaków opłaty sądowej, potwierdzenie opłaty lub potwierdzenie przelewu
+
+KRS-Z42
+
+Dziennik Ustaw
+
+– 34 –
+
+Poz. 1173
+Załącznik nr 8
+Załącznik nr 8
+
+WZÓR
+WZÓR
+Sygnatura akt (wypełnia sąd)
+
+KRS-Z61
+
+Wniosek o zmianę wpisu
+w Krajowym Rejestrze Sądowym
+
+Krajowy
+Rejestr
+Sądowy
+
+LIKWIDACJA,
+ROZWIĄZANIE / UNIEWAŻNIENIE
+
+Formularz należy wypełnić w języku polskim, czytelnie, na maszynie, komputerowo lub ręcznie, wielkimi drukowanymi literami.
+Wnioskodawca wypełnia pola jasne.
+We wszystkich wypełnianych polach, w których występuje możliwość wyboru, należy wstawić X w jednym odpowiednim kwadracie.
+Wszystkie pola, w których nie będą wpisane odpowiednie informacje, należy przekreślić.
+Wniosek składa się do sądu rejonowego (sądu gospodarczego) właściwego ze względu na siedzibę podmiotu, którego wpis dotyczy.
+Wniosek można złożyć w biurze podawczym właściwego sądu lub nadać w urzędzie pocztowym na adres sądu.
+Wniosek złożony z naruszeniem przepisu art. 19 ust. 3 ustawy z dnia 20 sierpnia 1997 r. o Krajowym Rejestrze Sądowym lub
+nieprawidłowo wypełniony podlega zwróceniu, bez wzywania do uzupełnienia braków.
+Miejsce na notatki sądu
+
+Data wpływu (wypełnia sąd)
+
+SĄD, DO KTÓREGO JEST SKŁADANY WNIOSEK
+
+Nazwa sądu
+
+Sąd Rejonowy
+SIEDZIBA PODMIOTU, KTÓREGO DOTYCZY WPIS
+
+Województwo
+
+Powiat
+
+Gmina
+
+Miejscowość
+
+Część A
+
+DANE PODMIOTU, KTÓREGO DOTYCZY WPIS
+
+Numer KRS
+
+Oznaczenie formy prawnej
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+(Należy wpisać właściwą formę prawną podmiotu ujawnioną w Krajowym Rejestrze Sądowym).
+
+Nazwa/firma podmiotu
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+(Dotyczy tylko podmiotów wpisanych do rejestru przedsiębiorców).
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+Numer identyfikacyjny REGON
+
+Część B
+
+DANE WNIOSKODAWCY
+11. Wnioskodawca:
+1. Podmiot, którego dotyczy wpis
+
+2. Inny wnioskodawca
+
+KRS-Z61
+
+Dziennik Ustaw
+
+– 35 –
+
+Poz. 1173
+
+Pola o numerach 12 i 13 należy wypełnić tylko wówczas, gdy w polu o numerze 11 zaznaczono „Inny wnioskodawca”. W pozostałych
+przypadkach pola te należy przekreślić.
+
+Nazwa/firma lub nazwa organu, lub nazwisko
+
+Imię
+
+DANE ADRESATA KORESPONDENCJI
+B.2.1 Oznaczenie adresata korespondencji
+
+Nazwa/firma lub nazwa organu, lub nazwisko
+
+Imię
+
+B.2.2 Adres do korespondencji
+
+Ulica
+
+Kod pocztowy
+
+Nr domu
+
+Nr lokalu
+
+Poczta
+
+Miejscowość
+
+Kraj
+
+Miejscowość
+
+Kraj
+
+DANE PEŁNOMOCNIKA PROCESOWEGO
+B.3.1 Oznaczenie pełnomocnika
+
+Nazwa/firma lub nazwisko
+
+Imię
+
+B.3.2 Adres pełnomocnika
+
+Ulica
+
+Kod pocztowy
+
+Poczta
+
+Nr domu
+
+Nr lokalu
+
+Część C
+Wnoszę o dokonanie wpisu zgodnie z informacjami zamieszczonymi
+we wniosku i załącznikach:
+
+Jeśli zgłoszenie dotyczy otwarcia likwidacji w wyniku rozwiązania/unieważnienia, należy wypełnić części C.1 oraz C.2, a części C.3 i C.4
+przekreślić.
+Jeśli zgłoszenie dotyczy otwarcia likwidacji z innej przyczyny, należy wypełnić część C.2, a części C.1, C.3 i C.4 przekreślić.
+Jeśli zgłoszenie dotyczy uchylenia likwidacji, należy wypełnić część C.4, a części C.1, C.2 i C.3 przekreślić.
+Jeśli zgłoszenie dotyczy zmiany informacji o sposobie reprezentacji podmiotu przez likwidatorów i/lub zmiany informacji o likwidatorach, należy
+wypełnić część C.3, a części C.1, C.2 i C.4 przekreślić.
+
+ROZWIĄZANIE / UNIEWAŻNIENIE
+
+Wpis dotyczy:
+1. Rozwiązania
+
+2. Unieważnienia
+
+33. Przyczyna rozwiązania/unieważnienia oraz
+– nazwa sądu prowadzącego postępowanie, data wydania prawomocnego orzeczenia oraz sygnatura akt lub
+– organ podejmujący uchwałę, data podjęcia uchwały oraz numer uchwały, lub
+– jeśli uchwała jest w postaci aktu notarialnego – oznaczenie notariusza i kancelarii notarialnej, data sporządzenia aktu oraz numer
+repertorium, lub
+– nazwa organu wydającego decyzję, data wydania decyzji oraz jej numer
+
+└─┴─┘ └─┴─┘ └─┴─┴─┴─┘
+dzień
+
+miesiąc
+
+KRS-Z61
+
+Dziennik Ustaw
+
+– 36 –
+
+Poz. 1173
+
+cd. pola 33
+
+OTWARCIE LIKWIDACJI
+34. Data orzeczenia, nazwa sądu prowadzącego postępowanie, sygnatura akt lub data podjęcia uchwały/decyzji oraz organ
+podejmujący uchwałę/decyzję i numer uchwały/decyzji lub – jeśli uchwała jest w postaci aktu notarialnego – data sporządzenia aktu,
+oznaczenie notariusza i kancelarii notarialnej oraz numer repertorium
+
+└─┴─┘ └─┴─┘ └─┴─┴─┴─┘
+dzień
+
+miesiąc
+
+35. Sposób reprezentacji podmiotu przez likwidatorów
+
+36. Nazwa/firma podmiotu po otwarciu likwidacji
+
+37. Czy wykreślić z rejestru informację o zarządzie komisarycznym / zarządzie przymusowym,
+przedstawicielu ustanowionym do prowadzenia bieżących spraw stowarzyszenia?
+
+(Odpowiedź „TAK” należy zaznaczyć, jeśli przed otwarciem likwidacji podmiot był reprezentowany
+przez zarządcę komisarycznego, zarządcę przymusowego. W przypadku zaznaczenia odpowiedzi „NIE” pola
+oznaczone numerami 38 i 39 należy przekreślić).
+
+38. Numer wpisu w rejestrze dotyczący
+ustanowienia zarządu
+
+39. Data dokonania wpisu dotycząca ustanowienia zarządu
+(dzień–miesiąc–rok)
+
+└─┴─┘ └─┴─┘ └─┴─┴─┴─┘
+(Informacje o likwidatorach należy wpisać w załączniku KRS-ZR Likwidator, zarządca).
+
+ZMIANA INFORMACJI O LIKWIDATORACH xz
+I/LUB SPOSOBIE REPREZENTACJI PODMIOTU
+PRZEZ LIKWIDATORÓW
+
+(Jeśli zmianie uległa tylko informacja o likwidatorze, należy wypełnić załącznik KRS-ZR, a pole oznaczone numerem 42 należy przekreślić).
+
+40. Numer wpisu w rejestrze dotyczący otwarcia
+likwidacji
+
+41. Data dokonania wpisu dotycząca otwarcia likwidacji
+(dzień–miesiąc–rok)
+
+└─┴─┘ └─┴─┘ └─┴─┴─┴─┘
+42. Nowy sposób reprezentacji podmiotu przez likwidatorów
+
+KRS-Z61
+
+Dziennik Ustaw
+
+– 37 –
+
+Poz. 1173
+
+ZAKOŃCZENIE / UCHYLENIE LIKWIDACJI
+43. Numer wpisu w rejestrze dotyczący otwarcia
+likwidacji w KRS
+
+44. Data dokonania wpisu dotycząca otwarcia likwidacji
+(dzień–miesiąc–rok)
+
+└─┴─┘ └─┴─┘ └─┴─┴─┴─┘
+45. Sposób zakończenia likwidacji oraz
+– data uchylenia likwidacji (dzień–miesiąc–rok) oraz organ podejmujący uchwałę i numer uchwały lub
+– jeśli uchwała jest w postaci aktu notarialnego – data sporządzenia aktu, oznaczenie notariusza i kancelarii notarialnej oraz numer
+repertorium lub nazwa sądu i sygnatura sprawy
+
+46. Nazwa/firma podmiotu po zakończeniu likwidacji
+
+Część D
+
+INFORMACJA O ZAŁĄCZNIKACH:
+
+D.1.1
+
+Jeśli wniosek dotyczy otwarcia likwidacji, należy wypełnić załącznik:
+– KRS-ZR Likwidator, zarządca w celu wpisania informacji o likwidatorach,
+– KRS-ZK Zmiana – organy podmiotu w celu wykreślenia organu reprezentacji i osób wchodzących w jego skład oraz sposobu
+reprezentacji.
+W celu wpisania zmiany danych likwidatora/likwidatorów należy wypełnić załącznik KRS-ZR Likwidator, zarządca.
+Jeśli wniosek dotyczy uchylenia likwidacji, należy wypełnić załącznik:
+– KRS-WK Organy podmiotu w celu wpisania informacji o nowo powołanym organie reprezentacji oraz o sposobie reprezentacji,
+– KRS-ZR Likwidator, zarządca w celu wykreślenia likwidatorów.
+W celu wpisania informacji (jeśli wcześniej nie była zgłaszana) o posiadanym przez spółkę numerze REGON lub o NIP
+należy wypełnić załącznik KRS-ZY Numer identyfikacyjny REGON, NIP.
+
+Lista załączonych formularzy uzupełniających
+
+Nazwa załącznika
+
+KRS-ZR Likwidator, zarządca
+
+KRS-ZY Numer identyfikacyjny REGON, NIP
+
+KRS-WK Organy podmiotu
+
+KRS-ZK Zmiana – organy podmiotu
+
+Liczba załączników
+
+D.1.2 Lista załączonych dokumentów
+Lp. Nazwa załączonego dokumentu
+
+Liczba
+egzemplarzy
+
+Określenie formy dokumentu:
+(należy wstawić znak X w odpowiednim
+polu)
+
+papierowa
+
+elektroniczna
+
+KRS-Z61
+
+Dziennik Ustaw
+
+– 38 –
+
+Poz. 1173
+
+OSOBY SKŁADAJĄCE WNIOSEK
+Imię i nazwisko
+
+Data
+
+Podpis
+
+Miejsce na naklejenie znaków opłaty sądowej, potwierdzenie opłaty lub potwierdzenie przelewu
+
+KRS-Z61 5/5
+
+Dziennik Ustaw
+
+– 39 –
+
+Poz. 1173
+Załącznik nr 9
+
+Sygnatura akt (wypełnia sąd)
+
+KRS-Z63
+
+Załącznik nr 9
+
+Wniosek o zmianę wpisu
+w Krajowym Rejestrze Sądowym
+
+Krajowy
+Rejestr
+Sądowy
+
+WZÓR
+WZÓR
+
+ZARZĄD KOMISARYCZNY, ZARZĄD PRZYMUSOWY,
+PRZEDSTAWICIEL DO PROWADZENIA BIEŻĄCYCH SPRAW
+STOWARZYSZENIA
+
+Formularz należy wypełnić w języku polskim, czytelnie, na maszynie, komputerowo lub ręcznie, wielkimi drukowanymi literami.
+Wnioskodawca wypełnia pola jasne.
+We wszystkich wypełnianych polach, w których występuje możliwość wyboru, należy wstawić X w jednym odpowiednim kwadracie.
+Wszystkie pola, w których nie będą wpisane odpowiednie informacje, należy przekreślić.
+Wniosek składa się do sądu rejonowego (sądu gospodarczego) właściwego ze względu na siedzibę podmiotu, którego wpis
+dotyczy. Wniosek można złożyć w biurze podawczym właściwego sądu lub nadać w urzędzie pocztowym na adres sądu.
+Wniosek złożony z naruszeniem przepisu art. 19 ust. 3 ustawy z dnia 20 sierpnia 1997 r. o Krajowym Rejestrze Sądowym lub
+nieprawidłowo wypełniony podlega zwróceniu, bez wzywania do uzupełnienia braków.
+
+Miejsce na notatki sądu
+
+Data wpływu (wypełnia sąd)
+
+SĄD, DO KTÓREGO JEST SKŁADANY WNIOSEK
+
+Nazwa sądu
+
+Sąd Rejonowy
+SIEDZIBA PODMIOTU, KTÓREGO DOTYCZY WPIS
+
+Województwo
+
+Powiat
+
+Gmina
+
+Miejscowość
+
+Część A
+
+DANE PODMIOTU, KTÓREGO DOTYCZY WPIS
+
+Numer KRS
+
+Oznaczenie formy prawnej
+
+Nazwa/firma podmiotu
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+(Należy wpisać właściwą formę prawną podmiotu ujawnioną w Krajowym Rejestrze Sądowym).
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┘
+10. Numer identyfikacyjny REGON
+
+Część B
+
+DANE WNIOSKODAWCY
+
+Wnioskodawca:
+1. Podmiot, którego dotyczy wpis
+
+2. Inny wnioskodawca
+KRS-Z63
+
+Dziennik Ustaw
+
+– 40 –
+
+Poz. 1173
+
+Pola o numerach 12 i 13 należy wypełnić tylko wówczas, gdy w polu 11 zaznaczono „Inny wnioskodawca”. W pozostałych przypadkach pola te
+należy przekreślić.
+
+Nazwa/firma lub nazwa organu, lub nazwisko
+
+Imię
+
+DANE ADRESATA KORESPONDENCJI
+B.2.1 Oznaczenie adresata korespondencji
+Nazwa/firma lub nazwa organu, lub nazwisko
+
+Imię
+
+B.2.2 Adres do korespondencji
+16. Ulica
+
+pocztowy
+
+17. Nr domu 18. Nr lokalu
+
+Poczta
+
+Miejscowość
+
+Kraj
+
+Miejscowość
+
+Kraj
+
+DANE PEŁNOMOCNIKA PROCESOWEGO
+B.3.1 Oznaczenie pełnomocnika
+
+Nazwa/firma lub nazwisko
+
+Imię
+
+B.3.2 Adres pełnomocnika
+25. Ulica
+
+Kod pocztowy
+
+26. Nr domu 27. Nr lokalu
+
+Poczta
+
+Część C
+Wnoszę o dokonanie wpisu zgodnie z informacjami zamieszczonymi
+we wniosku i załącznikach:
+
+Jeśli zgłoszenie dotyczy ustanowienia zarządu komisarycznego lub zarządu przymusowego, lub przedstawiciela do prowadzenia bieżących spraw
+stowarzyszenia, należy wypełnić części C.1 i C.2, a części C.3 i C.4 przekreślić.
+Jeśli zgłoszenie dotyczy zmiany czasu, na jaki ustanowiono zarząd komisaryczny lub przymusowy, lub ustanowiono przedstawiciela do prowadzenia
+bieżących spraw stowarzyszenia i/lub zmiany informacji o zarządcy, należy odpowiednio wypełnić części C.2 i C.3, a części C.1 i C.4 przekreślić.
+Jeśli zgłoszenie dotyczy wykreślenia zarządu komisarycznego lub zarządu przymusowego, lub przedstawiciela ustanowionego do prowadzenia
+bieżących spraw stowarzyszenia, należy wypełnić część C.4, a pozostałe części przekreślić.
+
+USTANOWIENIE ZARZĄDU KOMISARYCZNEGO, ZARZĄDU PRZYMUSOWEGO LUB
+PRZEDSTAWICIELA DO PROWADZENIA BIEŻĄCYCH SPRAW STOWARZYSZENIA
+
+Czas, na jaki zarząd został ustanowiony
+
+Rodzaj zarządu (zarząd komisaryczny / zarząd przymusowy / przedstawiciel do prowadzenia bieżących spraw
+stowarzyszenia)
+
+KRS-Z63
+
+Dziennik Ustaw
+
+– 41 –
+
+Poz. 1173
+
+34. Sposób reprezentacji podmiotu przez zarządcę lub przedstawiciela
+
+DANE ZARZĄDCY LUB PRZEDSTAWICIELA
+
+Jeśli zgłoszenie dotyczy wpisania zarządcy lub przedstawiciela jednocześnie z wpisaniem informacji o ustanowieniu zarządu
+komisarycznego, zarządu przymusowego, przedstawiciela do prowadzenia bieżących spraw stowarzyszenia, pola o numerach 35 i
+36 należy przekreślić.
+Jeśli osób pełniących funkcję zarządcy jest więcej niż jedna, należy wówczas informacje o pozostałych wpisać na załączniku KRS-ZR
+„Likwidator, zarządca”.
+
+Numer wpisu w rejestrze dotyczący
+ustanowienia zarządu
+
+Data dokonania wpisu dotycząca ustanowienia zarządu
+(dzień–miesiąc–rok)
+
+└─┴─┘ └─┴─┘ └─┴─┴─┴─┘
+
+Wpis dotyczy:
+1. Wykreślenia jednej i wpisania nowej osoby
+
+3. Wykreślenia osoby
+
+2. Zmiany danych osoby
+
+4. Wpisania nowej osoby
+
+W przypadku zaznaczenia kwadratu 1 należy w polach oznaczonych numerami od 38 do 45 wpisać dane osoby, która jest wykreślana, a w
+polach od 46 do 53 dane nowej osoby.
+W przypadku zaznaczenia kwadratu 2 należy w polach oznaczonych numerami od 38 do 45 wpisać dotychczasowe dane identyfikujące
+osobę, a w polach oznaczonych numerami od 47 do 50 te dane, które uległy zmianie, przy czym:
+ jeśli zmiana dotyczy nazwiska dwuczłonowego, należy wpisać oba jego człony,
+ w przypadku zmiany jednego z imion należy wpisać oba imiona.
+
+W przypadku zaznaczenia kwadratu 3 należy wypełnić pola oznaczone numerami od 38 do 45, a pola oznaczone numerami od 46 do 53
+przekreślić.
+
+W przypadku zaznaczenia kwadratu 4 należy wypełnić pola oznaczone numerami od 46 do 53, a pola oznaczone numerami od 38 do 45
+przekreślić.
+
+Dane osoby, której dotyczy zmiana lub wykreślenie
+
+Czy zarządca jest osobą fizyczną?
+
+Nazwa / firma / nazwisko lub pierwszy człon nazwiska
+złożonego
+
+Drugi człon nazwiska złożonego
+
+Pierwsze imię
+
+Drugie imię
+
+Numer PESEL
+
+Numer KRS
+
+(Jeśli zaznaczono odpowiedź „TAK”, pola o numerach 44 i 45 należy przekreślić).
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘
+└─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+45. Numer identyfikacyjny REGON
+
+Dane nowej osoby lub nowe dane osoby, której dotyczy zmiana
+(Jeśli wpis dotyczy osoby, której dane uległy zmianie, pole oznaczone numerem 46 należy przekreślić).
+
+Czy zarządca jest osobą fizyczną?
+
+(Jeśli zaznaczono odpowiedź „TAK”, pola o numerach 52 i 53 należy przekreślić).
+
+47. Nazwa / firma / nazwisko lub pierwszy człon nazwiska
+złożonego
+
+48. Drugi człon nazwiska złożonego
+
+49. Pierwsze imię
+
+50. Drugie imię
+
+Numer PESEL
+
+Numer KRS
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+Numer identyfikacyjny REGON
+
+KRS-Z63
+
+Dziennik Ustaw
+
+– 42 –
+
+Poz. 1173
+
+ZMIANA CZASU, NA JAKI ZARZĄD ZOSTAŁ USTANOWIONY
+
+(Jeśli wpis dotyczy łącznej zmiany czasu oraz zmiany informacji o zarządcy lub przedstawicielu, pola oznaczone numerami 54 i 55
+należy przekreślić).
+
+Numer wpisu w rejestrze dotyczący
+ustanowienia zarządu
+
+Data dokonania wpisu dotycząca ustanowienia zarządu
+(dzień–miesiąc–rok)
+
+└─┴─┘ └─┴─┘ └─┴─┴─┴─┘
+
+Nowy czas
+
+WYKREŚLENIE INFORMACJI O ZARZĄDZIE KOMISARYCZNYM, ZARZĄDZIE
+PRZYMUSOWYM LUB O PRZEDSTAWICIELU DO PROWADZENIA BIEŻĄCYCH SPRAW
+STOWARZYSZENIA
+
+Numer wpisu w rejestrze dotyczący
+ustanowienia zarządu
+
+Data dokonania wpisu dotycząca ustanowienia zarządu
+(dzień–miesiąc–rok)
+
+└─┴─┘ └─┴─┘ └─┴─┴─┴─┘
+
+Część D
+
+INFORMACJA O ZAŁĄCZNIKACH:
+
+Jeśli wniosek dotyczy ustanowienia zarządu komisarycznego lub zarządu przymusowego, lub przedstawiciela do prowadzenia
+bieżących spraw stowarzyszenia, w celu wykreślenia dotychczasowego organu reprezentacji należy wypełnić załącznik KRS-ZK
+Zmiana – organy podmiotu.
+Jeśli wniosek dotyczy wykreślenia informacji o zarządzie komisarycznym lub o zarządzie przymusowym, lub o przedstawicielu
+ustanowionym do prowadzenia bieżących spraw stowarzyszenia, w celu wpisania informacji o powołanym organie reprezentacji
+należy wypełnić załącznik KRS-WK Organy podmiotu.
+Jeśli istnieje potrzeba wpisania informacji o większej liczbie osób pełniących funkcję zarządcy, należy wypełnić załącznik KRSZR Likwidator, zarządca.
+W celu wpisania informacji (jeśli wcześniej nie była zgłaszana) o posiadanym przez podmiot numerze REGON, należy wypełnić
+załącznik KRS-ZY Numer identyfikacyjny REGON, NIP.
+
+D.1.1 Lista załączonych formularzy uzupełniających
+
+Nazwa załącznika
+
+KRS-ZK Zmiana – organy podmiotu
+KRS-WK Organy podmiotu
+KRS-ZR Likwidator, zarządca
+KRS-ZY Numer identyfikacyjny REGON, NIP
+
+Liczba załączników
+
+D.1.2 Lista załączonych dokumentów
+Liczba
+egzemplarzy
+
+Lp. Nazwa załączonego dokumentu
+
+Określenie formy dokumentu:
+(należy wstawić znak X w odpowiednim
+polu)
+
+papierowa
+
+elektroniczna
+
+OSOBY SKŁADAJĄCE WNIOSEK
+Imię i nazwisko
+
+Data
+
+Podpis
+
+Miejsce na naklejenie znaków opłaty sądowej, potwierdzenie opłaty lub potwierdzenie przelewu
+KRS-Z63
+
+Dziennik Ustaw
+
+– 43 –
+
+Poz. 1173
+Załącznik nr 10
+Załącznik nr 10
+
+WZÓR
+WZÓR
+KRS-X2
+
+Sygnatura akt (wypełnia sąd)
+
+Krajowy
+Rejestr
+Sądowy
+
+Wniosek o wykreślenie podmiotu
+z Krajowego Rejestru Sądowego
+
+Formularz należy wypełnić w języku polskim, czytelnie, na maszynie, komputerowo lub ręcznie, wielkimi drukowanymi literami.
+Wnioskodawca wypełnia pola jasne.
+We wszystkich wypełnianych polach, w których występuje możliwość wyboru, należy wstawić X w jednym odpowiednim kwadracie.
+Wszystkie pola, w których nie będą wpisane odpowiednie informacje, należy przekreślić.
+Wniosek składa się do sądu rejonowego (sądu gospodarczego) właściwego ze względu na siedzibę podmiotu, którego wpis dotyczy.
+Wniosek można złożyć w biurze podawczym właściwego sądu lub nadać w urzędzie pocztowym na adres sądu.
+Wniosek złożony z naruszeniem przepisu art. 19 ust. 3 ustawy z dnia 20 sierpnia 1997 r. o Krajowym Rejestrze Sądowym lub
+nieprawidłowo wypełniony podlega zwróceniu, bez wzywania do uzupełnienia braków.
+
+Wzmianka o nieprawomocności
+(art. 20 ust. 2 ustawy o KRS)
+Miejsce na notatki sądu
+
+Podpis sędziego
+
+Data wpływu (wypełnia sąd)
+
+SĄD, DO KTÓREGO JEST KIEROWANY WNIOSEK
+
+Nazwa sądu
+
+Sąd Rejonowy
+SIEDZIBA PODMIOTU, KTÓREGO DOTYCZY WPIS
+
+Województwo
+
+Powiat
+
+Gmina
+
+Miejscowość
+
+Część A
+
+DANE PODMIOTU, KTÓREGO DOTYCZY WPIS
+
+Numer KRS
+
+Oznaczenie formy prawnej
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+(Należy wpisać właściwą formę prawną podmiotu ujawnioną w Krajowym Rejestrze Sądowym).
+
+Nazwa/firma podmiotu
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┘
+10. Numer identyfikacyjny REGON
+
+Część B
+
+DANE WNIOSKODAWCY
+11. Wnioskodawca:
+1. Podmiot, którego dotyczy wpis
+
+2. Inny wnioskodawca
+
+KRS-X2
+
+Dziennik Ustaw
+
+– 44 –
+
+Poz. 1173
+
+Pola o numerach 12 i 13 należy wypełnić tylko wówczas, gdy w polu o numerze 11 zaznaczono „Inny wnioskodawca”. W pozostałych
+przypadkach pola te należy przekreślić.
+
+12. Nazwa/firma lub nazwa organu, lub nazwisko
+
+13. Imię
+
+DANE ADRESATA KORESPONDENCJI
+B.2.1 Oznaczenie adresata korespondencji
+14. Nazwa/firma lub nazwa organu, lub nazwisko
+
+15. Imię
+B.2.2 Adres do korespondencji
+16. Ulica
+
+20. Kod pocztowy
+
+17. Nr domu 18. Nr lokalu
+
+19. Miejscowość
+
+22. Kraj
+
+21. Poczta
+
+DANE PEŁNOMOCNIKA PROCESOWEGO
+B.3.1 Oznaczenie pełnomocnika
+
+Nazwa/firma lub nazwisko
+
+Imię
+
+B.3.2 Adres pełnomocnika
+25. Ulica
+
+29. Kod pocztowy
+
+26. Nr domu 27. Nr lokalu
+
+30. Poczta
+
+28. Miejscowość
+
+31. Kraj
+
+Część C
+Wnoszę o wykreślenie podmiotu z Krajowego Rejestru Sądowego:
+
+WYKREŚLENIE W WYNIKU ZAKOŃCZENIA LIKWIDACJI
+32. Numer wpisu w rejestrze dotyczący otwarcia
+likwidacji
+
+Data dokonania wpisu dotycząca otwarcia likwidacji
+(dzień–miesiąc–rok)
+
+└─┴─┘ └─┴─┘ └─┴─┴─┴─┘
+
+34. Data zakończenia likwidacji (dzień–miesiąc–rok) oraz informacja o sposobie zakończenia likwidacji
+
+└─┴─┘ └─┴─┘ └─┴─┴─┴─┘
+
+WYKREŚLENIE W WYNIKU PODZIAŁU / POŁĄCZENIA
+
+Wykreślenie w wyniku połączenia lub podziału
+
+(Jeśli zaznaczono odpowiedź „TAK”, należy wypełnić załącznik KRS-ZS Zmiana – połączenie, podział,
+przekształcenie).
+
+KRS-X2
+
+Dziennik Ustaw
+
+– 45 –
+
+Poz. 1173
+
+WYKREŚLENIE W WYNIKU DECYZJI O WYKREŚLENIU
+
+(Dotyczy wyłącznie publicznego zakładu opieki zdrowotnej oraz kolumny transportu sanitarnego).
+
+36. Nazwa organu wydającego decyzję o wykreśleniu
+
+37. Numer decyzji o wykreśleniu
+
+38. Data decyzji (dzień–miesiąc–rok)
+
+└─┴─┘ └─┴─┘ └─┴─┴─┴─┘
+
+WYKREŚLENIE W WYNIKU ROZWIĄZANIA / UNIEWAŻNIENIA
+
+Wpis dotyczy:
+1. Rozwiązania
+
+2. Unieważnienia
+
+Przyczyna rozwiązania/unieważnienia, czyli:
+– informacja o uchwale, data podjęcia uchwały oraz numer uchwały lub
+– nazwa sądu prowadzącego postępowanie, data wydania prawomocnego orzeczenia oraz sygnatura akt, lub
+– jeśli uchwała jest w postaci aktu notarialnego – oznaczenie notariusza i kancelarii notarialnej, data sporządzenia aktu oraz
+numer repertorium, lub
+– nazwa organu wydającego decyzję, data wydania decyzji oraz jej numer
+
+└─┴─┘ └─┴─┘ └─┴─┴─┴─┘
+dzień
+
+miesiąc
+
+Część D
+D.1 INFORMACJA O ZAŁĄCZNIKACH:
+Jeśli wykreślenie podmiotu następuje w wyniku podziału lub połączenia, należy wypełnić załącznik KRS-ZS Zmiana – połączenie, podział,
+przekształcenie.
+
+D.1.1 Lista załączonych formularzy uzupełniających
+
+Nazwa załącznika
+
+Liczba załączników
+
+1 KRS-ZS Zmiana – połączenie, podział, przekształcenie
+
+KRS-X2
+
+Dziennik Ustaw
+
+– 46 –
+
+Poz. 1173
+
+D.1.2 Lista załączonych dokumentów
+
+Liczba
+egzemplarzy
+
+Nazwa załączonego dokumentu
+
+Określenie formy dokumentu:
+(należy wstawić znak X w odpowiednim polu)
+papierowa
+
+elektroniczna
+
+OSOBY SKŁADAJĄCE WNIOSEK
+
+Imię i nazwisko
+
+Data
+
+Podpis
+
+Miejsce na naklejenie znaków opłaty sądowej, potwierdzenie opłaty lub potwierdzenie przelewu
+
+KRS-X2
+
+Dziennik Ustaw
+
+– 47 –
+
+Poz. 1173
+Załącznik nr 11
+
+WZÓR
+WZÓR
+
+Załącznik nr 11
+
+KRS-WA
+
+ODDZIAŁY, TERENOWE JEDNOSTKI ORGANIZACYJNE
+
+Krajowy
+Rejestr
+Sądowy
+
+Załącznik do wniosku o rejestrację podmiotu
+w rejestrze stowarzyszeń, innych organizacji społecznych
+i zawodowych, fundacji oraz samodzielnych publicznych
+zakładów opieki zdrowotnej
+
+DANE PODMIOTU (zgodne z podanymi we wniosku)
+Nazwa/firma
+
+Jeśli podmiot posiada więcej niż cztery oddziały / terenowe jednostki organizacyjne, informacje o pozostałych należy wpisać w kolejnych egzemplarzach
+załącznika KRS-WA Oddziały, terenowe jednostki organizacyjne.
+
+Część I
+
+DANE ODDZIAŁU / TERENOWEJ JEDNOSTKI ORGANIZACYJNEJ
+
+Nazwa/firma
+
+Siedziba i adres
+
+Kraj
+
+Województwo
+
+Powiat
+
+Gmina
+
+Miejscowość
+
+Ulica
+
+10. Kod pocztowy
+
+Nr domu
+
+Nr lokalu
+
+Nr domu
+
+Nr lokalu
+
+11. Poczta
+
+DANE ODDZIAŁU / TERENOWEJ JEDNOSTKI ORGANIZACYJNEJ
+
+Nazwa/firma
+
+Siedziba i adres
+
+Kraj
+
+Województwo
+
+Powiat
+
+Gmina
+
+Miejscowość
+
+Ulica
+
+10. Kod pocztowy
+
+11. Poczta
+
+KRS-WA
+
+Dziennik Ustaw
+
+– 48 –
+
+Poz. 1173
+
+DANE ODDZIAŁU / TERENOWEJ JEDNOSTKI ORGANIZACYJNEJ
+
+Nazwa/firma
+
+Siedziba i adres
+
+Kraj
+
+Województwo
+
+Powiat
+
+Gmina
+
+Miejscowość
+
+Ulica
+
+10. Kod pocztowy
+
+Nr domu
+
+Nr lokalu
+
+Nr domu
+
+Nr lokalu
+
+11. Poczta
+
+DANE ODDZIAŁU / TERENOWEJ JEDNOSTKI ORGANIZACYJNEJ
+
+Nazwa/firma
+
+Siedziba i adres
+
+Kraj
+
+Województwo
+
+Powiat
+
+Gmina
+
+Miejscowość
+
+Ulica
+
+10. Kod pocztowy
+
+11. Poczta
+
+Część II
+II.1
+
+PODPISY OSÓB SKŁADAJĄCYCH WNIOSEK
+
+KRS-WA
+
+Dziennik Ustaw
+
+– 49 –
+
+Poz. 1173
+Załącznik nr 12
+
+WZÓR
+WZÓR
+
+Załącznik nr 12
+
+KRS-WF
+
+ZAŁOŻYCIELE
+
+Krajowy
+Rejestr
+Sądowy
+
+Załącznik do wniosku o rejestrację podmiotu
+w rejestrze stowarzyszeń, innych organizacji
+społecznych i zawodowych, fundacji oraz samodzielnych
+publicznych zakładów opieki zdrowotnej
+
+DANE PODMIOTU (zgodne z podanymi we wniosku)
+Nazwa/firma
+
+Jeśli osób wchodzących w skład komitetu założycielskiego lub osób zakładających organizację jest więcej niż pięć, informacje o pozostałych
+należy wpisać w kolejnych egzemplarzach załącznika KRS-WF Założyciele.
+Osoby wchodzące w skład komitetu założycielskiego zgłasza się tylko wówczas, gdy nie został powołany organ reprezentacji.
+
+Część I
+
+DANE ZAŁOŻYCIELA
+1. Czy osoba wchodząca w skład komitetu założycielskiego lub zakładająca organizację jest
+osobą fizyczną?
+Jeśli zaznaczono odpowiedź „TAK”, pola o numerach 7 i 8 należy przekreślić.
+
+2. Nazwa / firma / nazwisko lub pierwszy człon nazwiska
+złożonego
+
+3. Drugi człon nazwiska złożonego
+
+4. Pierwsze imię
+
+5. Drugie imię
+
+6. Numer PESEL
+
+7. Numer KRS
+
+8. Numer identyfikacyjny REGON
+
+DANE ZAŁOŻYCIELA
+1. Czy osoba wchodząca w skład komitetu założycielskiego lub zakładająca organizację jest
+osobą fizyczną?
+Jeśli zaznaczono odpowiedź „TAK”, pola o numerach 7 i 8 należy przekreślić.
+
+2. Nazwa / firma / nazwisko lub pierwszy człon nazwiska
+złożonego
+
+3. Drugi człon nazwiska złożonego
+
+4. Pierwsze imię
+
+5. Drugie imię
+
+6. Numer PESEL
+
+7. Numer KRS
+
+8. Numer identyfikacyjny REGON
+
+DANE ZAŁOŻYCIELA
+1. Czy osoba wchodząca w skład komitetu założycielskiego lub zakładająca organizację jest
+osobą fizyczną?
+Jeśli zaznaczono odpowiedź „TAK”, pola o numerach 7 i 8 należy przekreślić.
+
+2. Nazwa / firma / nazwisko lub pierwszy człon nazwiska
+złożonego
+
+3. Drugi człon nazwiska złożonego
+
+KRS-WF 1/2
+
+Dziennik Ustaw
+
+– 50 –
+
+4. Pierwsze imię
+
+Poz. 1173
+5. Drugie imię
+
+6. Numer PESEL
+
+7. Numer KRS
+
+8. Numer identyfikacyjny REGON
+
+DANE ZAŁOŻYCIELA
+1. Czy osoba wchodząca w skład komitetu założycielskiego lub zakładająca organizację jest
+osobą fizyczną?
+Jeśli zaznaczono odpowiedź „TAK”, pola o numerach 7 i 8 należy przekreślić.
+
+2. Nazwa / firma / nazwisko lub pierwszy człon nazwiska
+złożonego
+
+3. Drugi człon nazwiska złożonego
+
+4. Pierwsze imię
+
+5. Drugie imię
+
+6. Numer PESEL
+
+7. Numer KRS
+
+8. Numer identyfikacyjny REGON
+
+DANE ZAŁOŻYCIELA
+1. Czy osoba wchodząca w skład komitetu założycielskiego lub zakładająca organizację jest
+osobą fizyczną?
+Jeśli zaznaczono odpowiedź „TAK”, pola o numerach 7 i 8 należy przekreślić.
+
+2. Nazwa / firma / nazwisko lub pierwszy człon nazwiska
+złożonego
+
+3. Drugi człon nazwiska złożonego
+
+4. Pierwsze imię
+
+5. Drugie imię
+
+6. Numer PESEL
+
+7. Numer KRS
+
+8. Numer identyfikacyjny REGON
+
+Część II
+II.1
+
+PODPISY OSÓB SKŁADAJĄCYCH WNIOSEK
+
+KRS-WF 2/2
+
+Dziennik Ustaw
+
+– 51 –
+
+Poz. 1173
+Załącznik
+nr 13
+Załącznik
+nr 13
+
+WZÓR
+WZÓR
+KRS-WH
+
+SPOSÓB POWSTANIA PODMIOTU
+
+Krajowy
+
+Załącznik do wniosku o rejestrację podmiotu
+w rejestrze stowarzyszeń, innych organizacji społecznych
+i zawodowych, fundacji oraz samodzielnych publicznych
+zakładów opieki zdrowotnej
+
+Rejestr
+Sądowy
+
+DANE PODMIOTU (zgodne z podanymi we wniosku)
+Nazwa/firma
+
+SPOSÓB POWSTANIA PODMIOTU
+1. Podmiot powstał w wyniku:
+
+Połączenia
+
+Podziału
+
+Przekształcenia
+
+2. Opis sposobu powstania podmiotu, data podjęcia uchwały (oświadczenia o przekształceniu) oraz organ podejmujący
+uchwałę o połączeniu, podziale lub przekształceniu.
+
+1. Jeśli podmiot powstał w wyniku przekształcenia lub podziału innego podmiotu, należy wypełnić część I.2, a pozostałe części
+przekreślić.
+2. Jeśli podmiot powstał w wyniku połączenia lub wydzielenia części innych podmiotów, należy w częściach I.2, I.3, I.4 wpisać dane
+tych podmiotów. Jeśli podmiotów, z których powstał podmiot rejestrowy, jest więcej niż trzy, wówczas ich dane należy wpisać w
+kolejnym egzemplarzu załącznika KRS-WH Sposób powstania podmiotu, przekreślając jednocześnie część I.1.
+
+KRS-WH
+
+Dziennik Ustaw
+
+– 52 –
+
+Poz. 1173
+
+DANE PODMIOTU, Z KTÓREGO POWSTAŁ PODMIOT REJESTROWY
+
+1. Podmiot:
+1. Wpisany w Krajowym Rejestrze Sądowym
+
+2. Wpisany w innym rejestrze albo ewidencji
+
+W przypadku zaznaczenia kwadratu nr 1 należy wypełnić pola: 2, 3, 4, 5, 9, 10
+
+W przypadku zaznaczenia kwadratu nr 2 należy wypełnić pola: 2, 3, 4, 6, 7, 8, 9, 10
+
+2. Kraj
+3. Nazwa/firma
+4. Oznaczenie formy prawnej
+5. Numer KRS
+6. Nazwa rejestru albo ewidencji, w których podmiot jest zarejestrowany
+7. Numer w rejestrze albo w ewidencji
+8. Nazwa sądu prowadzącego rejestr albo organu prowadzącego ewidencję
+9. Numer identyfikacyjny REGON
+10. NIP
+
+DANE PODMIOTU, Z KTÓREGO POWSTAŁ PODMIOT REJESTROWY
+
+1. Podmiot:
+1. Wpisany w Krajowym Rejestrze Sądowym
+
+2. Wpisany w innym rejestrze albo ewidencji
+
+W przypadku zaznaczenia kwadratu nr 1 należy wypełnić pola: 2, 3, 4, 5, 9, 10
+
+W przypadku zaznaczenia kwadratu nr 2 należy wypełnić pola: 2, 3, 4, 6, 7, 8, 9, 10
+
+2. Kraj
+3. Nazwa/firma
+4. Oznaczenie formy prawnej
+5. Numer KRS
+6. Nazwa rejestru albo ewidencji, w których podmiot jest zarejestrowany
+7. Numer w rejestrze albo w ewidencji
+8. Nazwa sądu prowadzącego rejestr albo organu prowadzącego ewidencję
+9. Numer identyfikacyjny REGON
+10. NIP
+
+KRS-WH
+
+Dziennik Ustaw
+
+– 53 –
+
+Poz. 1173
+
+DANE PODMIOTU, Z KTÓREGO POWSTAŁ PODMIOT REJESTROWY
+
+1. Podmiot:
+1. Wpisany w Krajowym Rejestrze Sądowym
+
+2. Wpisany w innym rejestrze albo ewidencji
+
+W przypadku zaznaczenia kwadratu nr 1 należy wypełnić pola: 2, 3, 4, 5, 9, 10
+
+W przypadku zaznaczenia kwadratu nr 2 należy wypełnić pola: 2, 3, 4, 6, 7, 8, 9, 10
+
+2. Kraj
+
+3. Nazwa/firma
+4. Oznaczenie formy prawnej
+5. Numer KRS
+6. Nazwa rejestru albo ewidencji, w których podmiot jest zarejestrowany
+7. Numer w rejestrze albo w ewidencji
+
+Nazwa sądu prowadzącego rejestr albo organu prowadzącego ewidencję
+
+9. Numer identyfikacyjny REGON
+10. NIP
+
+I.5 PODPISY OSÓB SKŁADAJĄCYCH WNIOSEK
+
+KRS-WH
+
+Dziennik Ustaw
+
+– 54 –
+
+Poz. 1173
+Załącznik nr 14
+
+WZÓR
+WZÓR
+
+Załącznik nr 14
+
+KRS-WK
+
+ORGANY PODMIOTU
+
+Krajowy
+Rejestr
+Sądowy
+
+Załącznik do wniosku o rejestrację
+lub o zmianę danych podmiotu w rejestrze stowarzyszeń, innych
+organizacji społecznych i zawodowych, fundacji oraz
+samodzielnych publicznych zakładów opieki zdrowotnej
+
+DANE PODMIOTU (zgodne z podanymi we wniosku)
+Nazwa/firma
+
+Jeśli
+skład
+organu
+wchodzą
+więcej
+dwie
+osoby,
+informacje
+nich
+należy wpisać w kolejnych egzemplarzach załącznika KRS-WK Organy podmiotu.
+W przypadku gdy wpis dotyczy organu reprezentacji, informację o sposobie reprezentacji należy wpisać tylko w pierwszym
+egzemplarzu załącznika, a w pozostałych pole oznaczone numerem 3 należy przekreślić.
+
+Część I
+I.1 OKREŚLENIE ORGANU PODMIOTU
+Dla samodzielnego publicznego zakładu opieki zdrowotnej, w celu wpisania osób wchodzących w skład rady społecznej, należy w
+polu oznaczonym numerem 1 zaznaczyć kwadrat 2 „Organu nadzoru”, w polu oznaczonym numerem 2 wpisać wyrażenie „rada
+społeczna”.
+1. Zgłoszenie dotyczy:
+Organu uprawnionego do
+1. reprezentacji podmiotu
+2. Organu nadzoru
+W przypadku zaznaczenia kwadratu 2 pole oznaczone numerem 3 w części I.2 należy przekreślić.
+2. Nazwa organu
+
+INFORMACJA O SPOSOBIE REPREZENTACJI PODMIOTU
+(Informacja obejmuje sposób reprezentowania podmiotu przez zarząd, jeżeli został powołany).
+3. Sposób reprezentacji
+
+KRS-WK
+
+Dziennik Ustaw
+
+– 55 –
+
+Poz. 1173
+
+Część II
+II.1
+
+DANE OSOBY WCHODZĄCEJ W SKŁAD ORGANU
+1. Nazwisko lub pierwszy człon nazwiska
+złożonego
+
+2. Drugi człon nazwiska złożonego
+
+3. Pierwsze imię
+
+4. Drugie imię
+
+5. Numer PESEL
+
+Informacje dotyczące osoby wchodzącej w skład organu reprezentacji
+
+(W przypadku osób wchodzących w skład organu nadzoru pola oznaczone numerami od 6 do 8 należy przekreślić).
+
+6. Funkcja osoby w organie reprezentacji
+
+7. Czy osoba wchodząca w skład organu reprezentacji jest zawieszona?
+
+8. Data, do jakiej osoba została zawieszona (dzień–miesiąc–rok)
+
+II.2
+
+DANE OSOBY WCHODZĄCEJ W SKŁAD ORGANU
+1. Nazwisko lub pierwszy człon nazwiska
+złożonego
+
+2. Drugi człon nazwiska złożonego
+
+3. Pierwsze imię
+
+4. Drugie imię
+
+5. Numer PESEL
+
+Informacje dotyczące osoby wchodzącej w skład organu reprezentacji
+
+(W przypadku osób wchodzących w skład organu nadzoru pola oznaczone numerami od 6 do 8 należy przekreślić).
+
+6. Funkcja osoby w organie reprezentacji
+
+7. Czy osoba wchodząca w skład organu reprezentacji jest zawieszona?1)
+
+8. Data, do jakiej osoba została zawieszona (dzień–miesiąc–rok)
+
+Część III
+III.1
+
+PODPISY OSÓB SKŁADAJĄCYCH WNIOSEK
+
+Dotyczy podmiotów, dla których przepisy dopuszczają zawieszenie osoby wchodzącej w skład organu reprezentacji.
+
+KRS-WK
+
+Dziennik Ustaw
+
+– 56 –
+
+Poz. 1173
+Załącznik nr 15
+
+WZÓR
+WZÓR
+KRS-ZA
+
+Załącznik nr 15
+
+ZMIANA – ODDZIAŁY, TERENOWE JEDNOSTKI
+ORGANIZACYJNE
+
+Krajowy
+Rejestr
+Sądowy
+
+Załącznik do wniosku o zmianę
+w Krajowym Rejestrze Sądowym
+
+DANE PODMIOTU (zgodne z podanymi we wniosku)
+Nazwa/firma
+
+Część I
+
+DANE ODDZIAŁU / TERENOWEJ JEDNOSTKI ORGANIZACYJNEJ
+
+Wpis dotyczy:
+
+Wykreślenia jednego i wpisania nowego oddziału
+
+Wykreślenia oddziału
+
+Zmiany danych oddziału
+
+Wpisania nowego oddziału
+
+W przypadku zaznaczenia kwadratu 1 należy w polach oznaczonych numerami od 2 do 7 wpisać dane dotyczące oddziału wykreślanego, a
+w polach od 8 do 18 wpisać dane dotyczące nowego oddziału.
+W przypadku zaznaczenia kwadratu 2 należy w polach oznaczonych numerami od 2 do 7 wpisać dane dotychczasowe identyfikujące oddział,
+a w polach oznaczonych numerami od 8 do 18 tylko te dane, które uległy zmianie, pozostałe pola przekreślając, przy czym:
+ jeśli zmiana dotyczy adresu, należy wypełnić pola od 14 do 18,
+ jeśli zmiana dotyczy siedziby, należy wypełnić pola od 9 do 18.
+W przypadku zaznaczenia kwadratu 3 należy wypełnić pola oznaczone numerami od 2 do 7, a pola od 8 do 18 przekreślić.
+W przypadku zaznaczenia kwadratu 4 należy wypełnić pola oznaczone numerami od 8 do 18, a pola od 2 do 7 przekreślić.
+
+Dane oddziału / terenowej jednostki organizacyjnej, których dotyczy zmiana lub wykreślenie
+
+Nazwa/firma
+
+Kraj
+
+Województwo (stan, departament)
+
+Powiat
+
+Gmina
+
+Miejscowość
+
+Nowy oddział / terenowa jednostka organizacyjna lub nowe dane w przypadku zmiany danych
+
+Nazwa/firma
+
+Kraj
+
+10. Województwo (stan, departament)
+
+11. Powiat
+
+12. Gmina
+
+13. Miejscowość
+14. Ulica
+
+17. Kod pocztowy
+
+15. Nr domu
+
+16. Nr lokalu
+
+18. Poczta
+
+KRS-ZA 1/2
+
+Dziennik Ustaw
+
+– 57 –
+
+Poz. 1173
+
+DANE ODDZIAŁU / TERENOWEJ JEDNOSTKI ORGANIZACYJNEJ
+
+Wpis dotyczy:
+
+Wykreślenia jednego i wpisania nowego oddziału
+
+Wykreślenia oddziału
+
+Zmiany danych oddziału
+
+Wpisania nowego oddziału
+
+W przypadku zaznaczenia kwadratu 1 należy w polach oznaczonych numerami od 2 do 7 wpisać dane dotyczące oddziału wykreślanego, a w polach
+od 8 do 18 wpisać dane dotyczące nowego oddziału.
+W przypadku zaznaczenia kwadratu 2 należy w polach oznaczonych numerami od 2 do 7 wpisać dane dotychczasowe identyfikujące oddział,
+a w polach oznaczonych numerami od 8 do 18 tylko te dane, które uległy zmianie, pozostałe pola przekreślając. Przy czym:
+ jeśli zmiana dotyczy adresu, należy wypełnić pola od 14 do 18,
+ jeśli zmiana dotyczy siedziby, należy wypełnić pola od 9 do 18.
+W przypadku zaznaczenia kwadratu 3 należy wypełnić pola oznaczone numerami od 2 do 7, a pola od 8 do 18 przekreślić.
+W przypadku zaznaczenia kwadratu 4 należy wypełnić pola oznaczone numerami od 8 do 18, a pola od 2 do 7 przekreślić.
+
+Dane oddziału / terenowej jednostki organizacyjnej, których dotyczy zmiana lub wykreślenie
+
+Nazwa/firma
+
+Kraj
+
+Województwo (stan, departament)
+
+Powiat
+
+Gmina
+
+Miejscowość
+
+Nowy oddział / terenowa jednostka organizacyjna lub nowe dane w przypadku zmiany danych
+
+Nazwa/firma
+
+Kraj
+
+10. Województwo (stan, departament)
+
+11. Powiat
+
+12. Gmina
+
+13. Miejscowość
+14. Ulica
+
+17. Kod pocztowy
+
+15. Nr domu
+
+16. Nr lokalu
+
+18. Poczta
+
+Część II
+II.1
+
+PODPISY OSÓB SKŁADAJĄCYCH WNIOSEK
+
+KRS-ZA 2/2
+
+Dziennik Ustaw
+
+– 58 –
+
+Poz. 1173
+Załącznik nr 16
+Załącznik nr 16
+
+WZÓR
+WZÓR
+KRS-ZK
+
+ZMIANA – ORGANY PODMIOTU
+
+Krajowy
+Rejestr
+Sądowy
+
+Załącznik do wniosku o zmianę danych
+w Krajowym Rejestrze Sądowym
+
+DANE PODMIOTU (zgodne z podanymi we wniosku)
+Nazwa/firma
+
+Jeśli osób, dla których należy dokonać odpowiedniego wpisu, jest więcej niż jedna, informacje o nich należy wpisać w kolejnych egzemplarzach
+załącznika KRS-ZK Zmiana – organy podmiotu, przekreślając w nich pole w części I.2 oraz pole oznaczone numerem 4 w części II.2.
+
+Część I
+
+OKREŚLENIE ORGANU
+1. Zgłoszenie dotyczy:
+2. Organu nadzoru
+
+1. Organu uprawnionego do
+reprezentacji podmiotu
+
+W przypadku zaznaczenia kwadratu 1, w części I.2 można zaznaczyć jeden z kwadratów 1, 2, 4 lub 5.
+W przypadku zaznaczenia kwadratu 2, w części I.2 można zaznaczyć kwadrat 1 lub 3.
+
+OKREŚLENIE RODZAJU WPISU
+2. Wpis dotyczy:
+
+Zmiany informacji o osobach wchodzących
+
+Wykreślenia organu nadzoru
+
+Wykreślenia sposobu reprezentacji łącznie z organem
+uprawnionym do reprezentacji podmiotu
+
+Zmiany informacji o sposobie reprezentacji
+
+w skład organu
+
+Zmiany sposobu reprezentacji łącznie ze zmianą
+informacji o osobach wchodzących w skład
+organu uprawnionego do reprezentacji podmiotu
+
+W przypadku zaznaczenia kwadratu 1 należy wypełnić pole oznaczone numerem 3 w części II oraz odpowiednie pola w części III.
+W przypadku zaznaczenia kwadratu 2 należy wypełnić pola oznaczone numerem 3 i 4 w części II oraz odpowiednie pola w części III.
+W przypadku zaznaczenia kwadratu 3 lub 4 należy wypełnić pole oznaczone numerem 3 w części II. Pola w pozostałych częściach załącznika
+należy przekreślić.
+W przypadku zaznaczenia kwadratu 5 należy wypełnić tylko pole oznaczone numerem 4 w części II.
+
+UWAGA!
+Wszystkie pola, w których nie będą wpisane dane, należy przekreślić.
+
+Część II
+II.1 DANE ORGANU
+3. Nazwa organu
+
+II.2 ZMIANA SPOSOBU REPREZENTACJI
+4. Nowy sposób reprezentacji podmiotu
+
+KRS-ZK
+
+Dziennik Ustaw
+
+– 59 –
+
+Poz. 1173
+
+Część III
+III.1 DANE OSOBY WCHODZĄCEJ W SKŁAD ORGANU
+
+Wpis dotyczy:
+
+Wykreślenia jednej i wpisania nowej osoby
+
+Wykreślenia osoby
+
+Zmiany danych osoby
+
+Wpisania nowej osoby
+
+W przypadku zaznaczenia kwadratu 1 należy w polach oznaczonych numerami od 2 do 6 wpisać dane osoby, która jest wykreślana,
+a w polach oznaczonych numerami od 7 do 11 i od 12 do 14 dane nowej osoby.
+W przypadku zaznaczenia kwadratu 2 należy w polach oznaczonych numerami od 2 do 6 wpisać dotychczasowe dane identyfikujące
+osobę, a w polach oznaczonych numerami od 7 do 11 i od 12 do 14 te dane, które uległy zmianie, przy czym:
+ jeśli zmiana dotyczy nazwiska dwuczłonowego, należy wpisać oba jego człony,
+ w przypadku zmiany jednego z imion należy wpisać oba imiona.
+W przypadku zaznaczenia kwadratu 3 należy wypełnić pola oznaczone numerami od 2 do 6, a pola od 7 do 11 i od 12 do 14 przekreślić.
+W przypadku zaznaczenia kwadratu 4 należy wypełnić pola oznaczone numerami od 7 do 11 i od 12 do 14, a pola od 2 do 6 przekreślić.
+
+Dane osoby, której dotyczy zmiana lub wykreślenie
+2. Nazwa / firma / nazwisko lub pierwszy człon nazwiska
+złożonego
+
+Drugi człon nazwiska złożonego
+
+Pierwsze imię
+
+Drugie imię
+
+Numer PESEL
+
+Dane nowej osoby lub nowe dane osoby, której dotyczy zmiana
+7. Nazwa / firma / nazwisko lub pierwszy człon nazwiska
+złożonego
+
+10. Drugie imię
+
+Pierwsze imię
+
+Drugi człon nazwiska złożonego
+
+11. Numer PESEL
+
+Informacje dotyczące osoby wchodzącej w skład organu reprezentacji
+
+(W przypadku osób wchodzących w skład organu nadzoru pola oznaczone numerami od 12 do 14 należy przekreślić).
+
+12. Funkcja osoby w organie reprezentacji
+
+13. Czy osoba wchodząca w skład organu reprezentacji jest
+
+zawieszona?
+
+(Odpowiedź „BEZ ZMIAN” nie dotyczy nowej osoby).
+
+14. Data, do jakiej osoba została zawieszona (dzień–miesiąc–rok)
+
+BEZ ZMIAN
+
+└─┴─┘ └─┴─┘ └─┴─┴─┴─┘
+
+Część IV
+IV.1 PODPISY OSÓB SKŁADAJĄCYCH WNIOSEK
+
+Dotyczy podmiotów, dla których przepisy dopuszczają zawieszenie osoby wchodzącej w skład organu reprezentacji .
+
+KRS-ZK
+
+Dziennik Ustaw
+
+– 60 –
+
+Poz. 1173
+Załącznik nr 17
+Załącznik nr 17
+
+WZÓR
+WZÓR
+KRS-ZS
+
+ZMIANA – POŁĄCZENIE, PODZIAŁ, PRZEKSZTAŁCENIE
+
+Krajowy
+Rejestr
+Sądowy
+
+Załącznik do wniosku o zmianę danych
+w Krajowym Rejestrze Sądowym
+
+DANE PODMIOTU (zgodne z podanymi we wniosku)
+Nazwa/firma
+
+Jeśli podmiotów, o których informacje powinny być wpisane w części II lub III załącznika, jest więcej niż dwa, wówczas należy informacje o pozostałych
+podmiotach wpisać w kolejnych egzemplarzach załącznika KRS-ZS Zmiana – połączenie, podział, przekształcenie. W kolejnych egzemplarzach załącznika
+należy przekreślić część I.
+
+Część I
+
+OKREŚLENIE RODZAJU WPISU
+1. Wpis informacji o:
+
+Połączeniu
+
+Podziale
+
+Przekształceniu
+
+2. Opis sposobu połączenia, podziału lub przekształcenia
+
+Część II
+DANE PODMIOTÓW POWSTAŁYCH W WYNIKU POŁĄCZENIA, PODZIAŁU LUB PRZEKSZTAŁCENIA
+ALBO DANE PODMIOTÓW PRZEJMUJĄCYCH PODMIOT REJESTROWY
+(Wszystkie pola, w których nie będą wpisane dane, należy przekreślić.)
+
+II.1
+
+DANE PODMIOTU
+1. Nazwa/firma podmiotu
+II.1.1 Czy podmiot jest zarejestrowany w Krajowym Rejestrze Sądowym?
+(W przypadku zaznaczenia odpowiedzi „TAK” należy wypełnić pola oznaczone numerami 2 i 6.
+W przypadku zaznaczenia odpowiedzi „NIE” należy wypełnić pola oznaczone numerami od 3 do 6).
+
+2. Numer KRS
+3. Nazwa rejestru albo ewidencji, w których podmiot jest
+zarejestrowany
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+4. Numer w rejestrze albo w ewidencji
+
+5. Nazwa sądu prowadzącego rejestr albo organu prowadzącego ewidencję
+
+6. Numer identyfikacyjny REGON
+
+II.2
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+DANE PODMIOTU
+1. Nazwa/firma podmiotu
+
+KRS-ZS
+
+Dziennik Ustaw
+
+– 61 –
+
+Poz. 1173
+
+II.2.1 Czy podmiot jest zarejestrowany w Krajowym Rejestrze Sądowym?
+(W przypadku zaznaczenia odpowiedzi „TAK” należy wypełnić pola oznaczone numerami 2 i 6.
+W przypadku zaznaczenia odpowiedzi „NIE” należy wypełnić pola oznaczone numerami od 3 do 6).
+
+2. Numer KRS
+3. Nazwa rejestru albo ewidencji, w których podmiot jest
+zarejestrowany
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+4. Numer w rejestrze albo w ewidencji
+
+5. Nazwa sądu prowadzącego rejestr albo organu prowadzącego ewidencję
+
+6. Numer identyfikacyjny REGON
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+Część III
+DANE PODMIOTÓW, KTÓRYCH MAJĄTEK JEST PRZEJMOWANY W WYNIKU POŁĄCZENIA LUB
+PODZIAŁU
+(Wszystkie pola, w których nie będą wpisane dane, należy przekreślić).
+
+III.1
+
+DANE PODMIOTU
+1. Nazwa/firma podmiotu
+III.1.1 Czy podmiot jest zarejestrowany w Krajowym Rejestrze Sądowym?
+(W przypadku zaznaczenia odpowiedzi „TAK” należy wypełnić pola oznaczone numerami 2 i 6.
+W przypadku zaznaczenia odpowiedzi „NIE” należy wypełnić pola oznaczone numerami od 3 do 6).
+
+2. Numer KRS
+3. Nazwa rejestru albo ewidencji, w których podmiot jest
+zarejestrowany
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+4. Numer w rejestrze albo w ewidencji
+
+5. Nazwa sądu prowadzącego rejestr albo organu prowadzącego ewidencję
+
+6. Numer identyfikacyjny REGON
+
+III.2
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+DANE PODMIOTU
+1. Nazwa/firma podmiotu
+III.2.1 Czy podmiot jest zarejestrowany w Krajowym Rejestrze Sądowym?
+(W przypadku zaznaczenia odpowiedzi „TAK” należy wypełnić pola oznaczone numerami 2 i 6.
+W przypadku zaznaczenia odpowiedzi „NIE” należy wypełnić pola oznaczone numerami od 3 do 6).
+
+2. Numer KRS
+3. Nazwa rejestru albo ewidencji, w których podmiot jest
+zarejestrowany
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+4. Numer w rejestrze albo w ewidencji
+
+5. Nazwa sądu prowadzącego rejestr albo organu prowadzącego ewidencję
+
+6. Numer identyfikacyjny REGON
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+Część IV
+IV.1
+
+PODPISY OSÓB SKŁADAJĄCYCH WNIOSEK
+
+KRS-ZS
+
+Dziennik Ustaw
+
+– 62 –
+
+Poz. 1173
+Załącznik nr 18
+
+WZÓR
+WZÓR
+
+Załącznik nr 18
+
+KRS-ZY
+
+NUMER IDENTYFIKACYJNY REGON,
+
+Krajowy
+Rejestr
+Sądowy
+
+Załącznik do wniosku o zmianę danych
+w Krajowym Rejestrze Sądowym
+
+DANE PODMIOTU (zgodne z podanymi we wniosku)
+Nazwa / firma / nazwisko i imię
+
+Część I
+
+WPISANIE NUMERU IDENTYFIKACYJNEGO REGON
+1. Numer identyfikacyjny REGON
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+WPISANIE NIP
+2. NIP
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+Część II
+II.1
+
+PODPISY OSÓB SKŁADAJĄCYCH WNIOSEK
+
+KRS-ZY
+
+Dziennik Ustaw
+
+– 63 –
+
+Poz. 1173
+Załącznik nr 19
+
+WZÓR
+
+Załącznik nr 19
+
+WZÓR
+KRS-ZP
+
+WIERZYCIELE
+
+Krajowy
+Rejestr
+Sądowy
+
+Załącznik do wniosku o zmianę wpisu
+w Krajowym Rejestrze Sądowym
+
+DANE PODMIOTU (zgodne z podanymi we wniosku)
+Nazwa / firma / nazwisko i imię
+
+IDENTYFIKACJA WIERZYTELNOŚCI
+Sygnatura sprawy
+
+(Zgodna z podaną we wniosku KRS-Z41 w polu numer 33).
+
+Jeśli istnieje potrzeba wpisania jeszcze więcej niż pięciu wierzycieli, informacje o pozostałych należy wpisać w kolejnych egzemplarzach
+załącznika KRS-ZP Wierzyciele.
+
+Część I
+
+DANE WIERZYCIELA
+1. Czy wierzyciel jest osobą fizyczną?
+
+(Jeśli zaznaczono odpowiedź „TAK”, pola o numerach 7 i 8 należy przekreślić).
+
+2. Nazwa / firma / nazwisko lub pierwszy człon nazwiska
+złożonego
+
+3. Drugi człon nazwiska złożonego
+
+4. Pierwsze imię
+
+5. Drugie imię
+
+6. Numer PESEL
+
+7. Numer KRS
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘
+└─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+8. Numer identyfikacyjny REGON
+
+DANE WIERZYCIELA
+1. Czy wierzyciel jest osobą fizyczną?
+
+(Jeśli zaznaczono odpowiedź „TAK”, pola o numerach 7 i 8 należy przekreślić).
+
+2. Nazwa / firma / nazwisko lub pierwszy człon nazwiska
+złożonego
+
+3. Drugi człon nazwiska złożonego
+
+4. Pierwsze imię
+
+5. Drugie imię
+
+6. Numer PESEL
+
+7. Numer KRS
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘
+└─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+8. Numer identyfikacyjny REGON
+
+DANE WIERZYCIELA
+1. Czy wierzyciel jest osobą fizyczną?
+
+(Jeśli zaznaczono odpowiedź „TAK”, pola o numerach 7 i 8 należy przekreślić).
+
+KRS-ZP
+
+Dziennik Ustaw
+
+– 64 –
+
+2. Nazwa / firma / nazwisko lub pierwszy człon nazwiska
+złożonego
+
+3. Drugi człon nazwiska złożonego
+
+4. Pierwsze imię
+
+5. Drugie imię
+
+6. Numer PESEL
+
+7. Numer KRS
+
+Poz. 1173
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘
+└─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+8. Numer identyfikacyjny REGON
+
+DANE WIERZYCIELA
+1. Czy wierzyciel jest osobą fizyczną?
+
+(Jeśli zaznaczono odpowiedź „TAK”, pola o numerach 7 i 8 należy przekreślić).
+
+2. Nazwa / firma / nazwisko lub pierwszy człon nazwiska
+złożonego
+
+3. Drugi człon nazwiska złożonego
+
+4. Pierwsze imię
+
+5. Drugie imię
+
+6. Numer PESEL
+
+7. Numer KRS
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘
+└─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+8. Numer identyfikacyjny REGON
+
+DANE WIERZYCIELA
+1. Czy wierzyciel jest osobą fizyczną?
+
+(Jeśli zaznaczono odpowiedź „TAK”, pola o numerach 7 i 8 należy przekreślić).
+
+2. Nazwa / firma / nazwisko lub pierwszy człon nazwiska
+złożonego
+
+3. Drugi człon nazwiska złożonego
+
+4. Pierwsze imię
+
+5. Drugie imię
+
+6. Numer PESEL
+
+7. Numer KRS
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘
+└─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+8. Numer identyfikacyjny REGON
+
+Część II
+II.1
+
+PODPISY OSÓB SKŁADAJĄCYCH WNIOSEK
+
+KRS-ZP
+
+Dziennik Ustaw
+
+– 65 –
+
+Poz. 1173
+Załącznik nr 20
+Załącznik nr 20
+
+WZÓR
+WZÓR
+
+KRS-ZR
+
+LIKWIDATOR, ZARZĄDCA
+
+Krajowy
+Rejestr
+Sądowy
+
+Załącznik do wniosku o zmianę wpisu
+w Krajowym Rejestrze Sądowym
+
+DANE PODMIOTU (zgodne z podanymi we wniosku)
+Nazwa/firma
+
+Jeśli osób, których dane uległy zmianie, jest więcej niż jedna, informacje o pozostałych należy wpisać w kolejnych egzemplarzach załącznika
+KRS-ZR Likwidator, zarządca.
+
+Część I
+
+OKREŚLENIE OSOBY, KTÓREJ DOTYCZY WPIS
+
+– Kwadrat numer 1 należy zaznaczyć, gdy niniejszy formularz jest załącznikiem do wniosku KRS-Z61.
+– Kwadrat numer 2 należy zaznaczyć, gdy niniejszy formularz jest załącznikiem do wniosku KRS-Z63.
+
+1. Zgłoszenie dotyczy:
+
+LIKWIDATORA
+
+ZARZĄDCY
+
+OKREŚLENIE RODZAJU WPISU
+– Kwadrat numer 1 należy zaznaczyć, gdy niniejszy formularz jest załącznikiem do części C.2 lub C.3 wniosku KRS-Z61 lub do części C.2 wniosku KRSZ63.
+– Kwadrat numer 2 należy zaznaczyć, gdy niniejszy formularz jest załącznikiem do części C.4 wniosku KRS-Z61.
+
+2. Wpis dotyczy:
+Zmiany informacji o osobie likwidatora, zarządcy
+
+Wykreślenia wszystkich likwidatorów, zarządców
+
+W przypadku zaznaczenia kwadratu 1 należy wypełnić odpowiednie pola w części II.
+W przypadku zaznaczenia kwadratu 2 należy przekreślić pola w części II.
+
+Część II
+II.1
+
+DANE LIKWIDATORA, ZARZĄDCY
+3. Wpis dotyczy:
+
+Wykreślenia jednej i wpisania nowej osoby
+
+Wykreślenia osoby
+
+Zmiany danych osoby
+
+Wpisania nowej osoby
+
+W przypadku zaznaczenia kwadratu 1 należy w polach oznaczonych numerami od 4 do 11 wpisać dane osoby, która jest wykreślana, a w polach
+od 12 do 19 dane nowej osoby.
+W przypadku zaznaczenia kwadratu 2 należy w polach oznaczonych numerami od 4 do 11 wpisać dotychczasowe dane identyfikujące
+osobę, a w polach oznaczonych numerami od 13 do 16 te dane, które uległy zmianie, przy czym:
+ jeśli zmiana dotyczy nazwiska dwuczłonowego, należy wpisać oba jego człony,
+ w przypadku zmiany jednego z imion należy wpisać oba imiona.
+W przypadku zaznaczenia kwadratu 3 należy wypełnić pola oznaczone numerami od 4 do 11, a pola od 12 do 19 przekreślić.
+W przypadku zaznaczenia kwadratu 4 należy wypełnić pola oznaczone numerami od 12 do 19, a pola od 4 do 11 przekreślić.
+
+Dane osoby, której dotyczy zmiana lub wykreślenie
+4. Czy osoba, której dotyczy wpis, jest osobą fizyczną?
+
+KRS-ZR
+
+(Jeśli zaznaczono odpowiedź „TAK”, pola o numerach 10 i 11 należy przekreślić).
+
+5. Nazwa / firma / nazwisko lub pierwszy człon nazwiska
+złożonego
+
+6. Drugi człon nazwiska złożonego
+
+7. Pierwsze imię
+
+8. Drugie imię
+
+Dziennik Ustaw
+
+– 66 –
+
+9. Numer PESEL
+
+Poz. 1173
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘
+└─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+11. Numer identyfikacyjny REGON
+10. Numer KRS
+Dane nowej osoby lub nowe dane osoby, której dotyczy zmiana
+(Jeśli wpis dotyczy osoby, której dane uległy zmianie, pole oznaczone numerem 12 należy przekreślić).
+
+12. Czy osoba, której dotyczy wpis, jest osobą fizyczną?
+
+(Jeśli zaznaczono odpowiedź „TAK”, pola o numerach 18 i 19 należy przekreślić).
+
+13. Nazwa / firma / nazwisko lub pierwszy człon nazwiska
+złożonego
+
+14. Drugi człon nazwiska złożonego
+
+15. Pierwsze imię
+
+16. Drugie imię
+
+17. Numer PESEL
+
+18. Numer KRS
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘
+└─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+19. Numer identyfikacyjny REGON
+
+Część III
+III.1
+
+PODPISY OSÓB SKŁADAJĄCYCH WNIOSEK
+
+KRS-ZR
+
+Dziennik Ustaw
+
+– 67 –
+
+Poz. 1173
+Załącznik nr 21
+
+KRS-W21
+
+Sygnatura akt (wypełnia sąd)
+
+WZÓR
+WZÓR
+
+Wniosek o rejestrację podmiotu
+w rejestrze stowarzyszeń, innych organizacji społecznych
+i zawodowych, fundacji oraz samodzielnych publicznych
+zakładów opieki zdrowotnej
+
+Krajowy
+Rejestr
+Sądowy
+
+Załącznik nr 21
+
+ORGANIZACJA POŻYTKU PUBLICZNEGO
+
+WNIOSEK DOTYCZY WYŁĄCZNIE ORGANIZACJI POŻYTKU PUBLICZNEGO, KTÓRA NIE MA Z INNEGO
+TYTUŁU OBOWIĄZKU DOKONANIA WPISU DO KRAJOWEGO REJESTRU SĄDOWEGO.
+Formularz należy wypełnić w języku polskim, czytelnie, na maszynie, komputerowo lub ręcznie, wielkimi drukowanymi literami.
+Wnioskodawca wypełnia pola jasne.
+We wszystkich wypełnianych polach, w których występuje możliwość wyboru, należy wstawić X w jednym odpowiednim kwadracie.
+Wszystkie pola, w których nie będą wpisane odpowiednie informacje, należy przekreślić.
+Wniosek składa się do sądu rejonowego (sądu gospodarczego) właściwego ze względu na siedzibę podmiotu, którego wpis dotyczy.
+Wniosek można złożyć w biurze podawczym właściwego sądu lub nadać w urzędzie pocztowym na adres sądu.
+Wniosek złożony z naruszeniem przepisu art. 19 ust. 3 ustawy z dnia 20 sierpnia 1997 r. o Krajowym Rejestrze Sądowym lub
+nieprawidłowo wypełniony podlega zwróceniu, bez wzywania do uzupełnienia braków.
+Miejsce na notatki sądu
+Data wpływu (wypełnia sąd)
+
+SĄD, DO KTÓREGO JEST SKŁADANY WNIOSEK
+1. Nazwa sądu
+
+Sąd Rejonowy
+SIEDZIBA PODMIOTU, KTÓREGO DOTYCZY WPIS
+2. Województwo
+
+3. Powiat
+
+4. Gmina
+
+5. Miejscowość
+
+Część A
+
+DANE WNIOSKODAWCY LUB PODMIOTU UZUPEŁNIAJĄCEGO DANE
+
+Wnioskodawca:
+
+Komitet założycielski
+
+2. Podmiot, którego dotyczy wpis
+
+Inny wnioskodawca
+
+Pola o numerach 7 i 8 należy wypełnić tylko wówczas, gdy w polu o numerze 6 zaznaczono „Inny wnioskodawca”.
+W pozostałych przypadkach pola te należy przekreślić.
+
+Nazwa/firma lub nazwa organu, lub nazwisko
+
+Imię
+
+DANE ADRESATA KORESPONDENCJI
+A.2.1 Oznaczenie adresata korespondencji
+
+Nazwa/firma lub nazwa organu, lub nazwisko
+
+10. Imię
+
+KRS-W21 1/5
+
+Dziennik Ustaw
+
+– 68 –
+
+Poz. 1173
+
+A.2.2 Adres do korespondencji
+11. Ulica
+
+12. Nr domu
+
+15. Kod pocztowy
+
+13. Nr lokalu
+
+16. Poczta
+
+14. Miejscowość
+
+17. Kraj
+
+DANE PEŁNOMOCNIKA PROCESOWEGO
+A.3.1 Oznaczenie pełnomocnika
+18. Nazwa/firma lub nazwisko
+
+19. Imię
+
+A.3.2 Adres pełnomocnika
+21. Nr domu
+
+20. Ulica
+
+24. Kod pocztowy
+
+22. Nr lokalu
+
+25. Poczta
+
+23. Miejscowość
+
+26. Kraj
+
+Część B
+Wnoszę o dokonanie wpisu zgodnie z informacjami zamieszczonymi
+we wniosku i załącznikach:
+
+DANE PODMIOTU
+27. Nazwa
+
+28. Oznaczenie rodzaju organizacji
+
+1. Nieposiadająca osobowości prawnej organizacja pożytku publicznego
+2. Inna osoba prawna będąca organizacją pożytku publicznego
+3. Kościelna osoba prawna będąca organizacją pożytku publicznego
+
+Nieposiadająca osobowości prawnej instytucja kościelna będąca organizacją pożytku
+publicznego
+
+Część C
+
+DANE O NIP I NUMERZE IDENTYFIKACYJNYM REGON
+Pola o numerach 31 i 32 należy wypełnić, jeżeli podmiot posiada NIP i/lub numer identyfikacyjny REGON. W innym przypadku pola te należy
+przekreślić.
+Pola o numerach 29 i/lub 30 należy wypełnić, jeżeli podmiot nie wypełnia pól 31 i/lub 32.
+
+29. Podmiot nie wystąpił o NIP
+
+30. Podmiot nie wystąpił o numer identyfikacyjny REGON
+
+31. NIP
+
+32. Numer identyfikacyjny REGON
+
+KRS-W21
+
+Dziennik Ustaw
+
+– 69 –
+
+Poz. 1173
+
+DANE O WCZEŚNIEJSZEJ REJESTRACJI PODMIOTU
+Pola o numerach od 33 do 35 dotyczą wyłącznie podmiotu uprzednio zarejestrowanego. W przypadku zgłoszenia nowego
+podmiotu pola te należy przekreślić.
+
+33. Nazwa organu prowadzącego rejestr
+
+34. Nazwa rejestru
+
+35. Numer w rejestrze
+
+SIEDZIBA I ADRES PODMIOTU
+36. Województwo
+
+38. Gmina
+
+37. Powiat
+
+39. Miejscowość
+
+40. Ulica
+
+43. Kod pocztowy
+
+41. Nr domu
+
+42. Nr lokalu
+
+44. Poczta
+
+45. Adres strony elektronicznej
+
+46. Adres poczty internetowej
+
+INFORMACJA O STATUCIE PODMIOTU LUB INNYM AKCIE, NA PODSTAWIE KTÓREGO PODMIOT
+DZIAŁA
+47. Data sporządzenia statutu (dzień–miesiąc–rok)
+
+INFORMACJA O CZASIE, NA JAKI JEST UTWORZONY PODMIOT
+48. Podmiot jest utworzony na czas:
+
+1. Oznaczony, jaki?
+2. Nieoznaczony
+
+ORGAN SPRAWUJĄCY NADZÓR (organ samorządowy, organ administracji państwowej, właściwy minister lub
+inny)
+49. Nazwa organu
+
+KRS-W21
+
+Dziennik Ustaw
+
+– 70 –
+
+Poz. 1173
+
+CEL DZIAŁANIA PODMIOTU
+50. Cel działania
+
+Część D
+
+INFORMACJA O ZAŁĄCZNIKACH:
+
+Jeśli podmiot posiada oddziały / terenowe jednostki organizacyjne, należy wypełnić załącznik KRS-WA Oddziały, terenowe
+jednostki organizacyjne.
+Jeśli podmiot powstał przez połączenie lub podział innych podmiotów, należy wypełnić załącznik KRS-WH Sposób powstania
+podmiotu.
+W celu wpisania informacji o osobach wchodzących w skład komitetu założycielskiego lub osób zakładających organizację należy
+wypełnić załącznik KRS-WF Założyciele.
+W celu wpisania informacji na temat organu uprawnionego do reprezentacji podmiotu i osób wchodzących w jego skład oraz
+sposobu reprezentacji należy wypełnić załącznik KRS-WK Organy podmiotu.
+W celu wpisania informacji na temat organu kontroli lub nadzoru oraz osób wchodzących w jego skład należy wypełnić załącznik
+KRS-WK Organy podmiotu.
+W celu wpisania informacji o prowadzonej przez organizację działalności odpłatnej i nieodpłatnej należy wypełnić załącznik
+KRS-W-OPP Działalność pożytku publicznego.
+
+D.1.1 Lista załączonych formularzy uzupełniających
+
+Symbol i nazwa załącznika
+
+KRS-WA Oddziały, terenowe jednostki organizacyjne
+
+KRS-WH Sposób powstania podmiotu
+
+KRS-WF Założyciele
+
+KRS-WK Organy podmiotu
+
+KRS-W-OPP Działalność pożytku publicznego
+
+Liczba załączników
+
+KRS-W21
+
+Dziennik Ustaw
+
+– 71 –
+
+Poz. 1173
+
+D.1.2 Lista załączonych dokumentów
+
+Liczba
+egzemplarzy
+
+Nazwa załączonego dokumentu
+
+Określenie formy dokumentu:
+(należy wstawić znak X w odpowiednim
+polu)
+
+papierowa
+
+elektroniczna
+
+Statut lub inny dokument, na podstawie którego podmiot działa
+
+OSOBY SKŁADAJĄCE WNIOSEK
+Imię i nazwisko
+
+Data
+
+Podpis
+
+Miejsce na naklejenie znaków opłaty sądowej, potwierdzenie opłaty lub potwierdzenie przelewu
+
+KRS-W21
+
+Dziennik Ustaw
+
+– 72 –
+
+Poz. 1173
+Załącznik nr 22
+
+KRS-Z21
+
+Sygnatura akt (wypełnia sąd)
+
+Krajowy
+Rejestr
+Sądowy
+
+Załącznik nr 22
+
+WZÓR
+WZÓR
+
+Wniosek o zmianę danych podmiotu
+w rejestrze stowarzyszeń, innych organizacji
+społecznych i zawodowych, fundacji oraz samodzielnych
+publicznych zakładów opieki zdrowotnej
+ORGANIZACJA POŻYTKU PUBLICZNEGO
+
+WNIOSEK DOTYCZY WYŁĄCZNIE ORGANIZACJI POŻYTKU PUBLICZNEGO, KTÓRA NIE MA Z INNEGO
+TYTUŁU OBOWIĄZKU DOKONANIA WPISU DO KRAJOWEGO REJESTRU SĄDOWEGO.
+Formularz należy wypełnić w języku polskim, czytelnie, na maszynie, komputerowo lub ręcznie, wielkimi drukowanymi literami.
+Wnioskodawca wypełnia pola jasne.
+We wszystkich wypełnianych polach, w których występuje możliwość wyboru, należy wstawić X w jednym odpowiednim kwadracie.
+Wszystkie pola, w których nie będą wpisane odpowiednie informacje, należy przekreślić.
+Wniosek składa się do sądu rejonowego (sądu gospodarczego) właściwego ze względu na siedzibę podmiotu, którego wpis dotyczy.
+Wniosek można złożyć w biurze podawczym właściwego sądu lub nadać w urzędzie pocztowym na adres sądu.
+Wniosek złożony z naruszeniem przepisu art. 19 ust. 3 ustawy z dnia 20 sierpnia 1997 r. o Krajowym Rejestrze Sądowym lub
+nieprawidłowo wypełniony podlega zwróceniu, bez wzywania do uzupełnienia braków.
+Miejsce na notatki sądu
+Data wpływu (wypełnia sąd)
+
+SĄD, DO KTÓREGO JEST SKŁADANY WNIOSEK
+
+Nazwa sądu
+
+Sąd Rejonowy
+SIEDZIBA PODMIOTU, KTÓREGO DOTYCZY WPIS
+
+Województwo
+
+Powiat
+
+Gmina
+
+Miejscowość
+
+Część A
+
+DANE PODMIOTU, KTÓREGO DOTYCZY WPIS
+
+Numer KRS
+
+Oznaczenie rodzaju organizacji
+
+1. Nieposiadająca osobowości prawnej organizacja pożytku publicznego
+2. Inna osoba prawna będąca organizacją pożytku publicznego
+3. Kościelna osoba prawna będąca organizacją pożytku publicznego
+4. Nieposiadająca osobowości prawnej instytucja kościelna będąca organizacją pożytku publicznego
+
+Nazwa
+
+Numer identyfikacyjny REGON
+
+KRS-Z21
+
+Dziennik Ustaw
+
+– 73 –
+
+Poz. 1173
+
+Część B
+
+DANE WNIOSKODAWCY
+10. Wnioskodawca:
+
+Podmiot, którego dotyczy wpis
+
+Inny wnioskodawca
+
+Pola o numerach 11 i 12 należy wypełnić tylko wówczas, gdy w polu 10 zaznaczono „Inny wnioskodawca”. W pozostałych przypadkach pola te
+należy przekreślić.
+
+11. Nazwa/firma lub nazwisko
+
+12. Imię
+
+DANE ADRESATA KORESPONDENCJI
+B.2.1 Oznaczenie adresata korespondencji
+13. Nazwa/firma lub nazwisko
+
+14. Imię
+
+B.2.2 Adres do korespondencji
+15. Ulica
+
+16. Nr domu
+
+19. Kod pocztowy
+
+17. Nr lokalu
+
+20. Poczta
+
+18. Miejscowość
+
+21. Kraj
+
+DANE PEŁNOMOCNIKA PROCESOWEGO
+B.3.1 Oznaczenie pełnomocnika
+22. Nazwa/firma lub nazwisko
+
+23. Imię
+
+B.3.2 Adres pełnomocnika
+24. Ulica
+
+25. Nr domu
+
+28. Kod pocztowy
+
+29. Poczta
+
+26. Nr lokalu
+
+27. Miejscowość
+
+30. Kraj
+
+Część C
+Wnoszę o dokonanie wpisu zgodnie z informacjami zamieszczonymi
+we wniosku i załącznikach:
+
+Wszystkie informacje o podmiocie, które uległy zmianie, należy wpisać w odpowiednim polu, podając ich aktualną treść.
+Jeśli któraś z informacji nie uległa zmianie, to pole przeznaczone na jej wpisanie należy przekreślić, a jeśli jest to pole, w którym występuje
+możliwość wyboru odpowiedzi, należy zaznaczyć odpowiedź „BEZ ZMIAN”.
+
+ZMIANA NAZWY PODMIOTU
+31. Nowa nazwa
+
+KRS-Z21
+
+Dziennik Ustaw
+
+– 74 –
+
+Poz. 1173
+
+ZMIANA SIEDZIBY I/LUB ADRESU PODMIOTU
+
+W przypadku zmiany siedziby podmiotu należy wypełnić pola oznaczone numerami od 32 do 40.
+W przypadku zmiany adresu bez zmiany siedziby należy wypełnić pola oznaczone numerami od 36 do 40.
+
+32. Województwo
+
+33. Powiat
+
+34. Gmina
+
+35. Miejscowość
+
+37. Nr domu
+
+36. Ulica
+
+39. Kod pocztowy
+
+38. Nr lokalu
+
+40. Poczta
+
+ZMIANA ADRESU STRONY INTERNETOWEJ I/LUB ADRESU POCZTY ELEKTRONICZNEJ
+41. Nowy adres strony internetowej
+
+42. Nowy adres poczty elektronicznej
+
+ZMIANA STATUTU
+43. Data zmiany statutu (dzień–miesiąc–rok) oraz numery zmienionych, dodanych, usuniętych paragrafów (innych jednostek
+redakcyjnych)
+
+ZMIANA INFORMACJI O CZASIE, NA JAKI JEST UTWORZONY PODMIOT
+44. Podmiot jest utworzony na czas:
+1. Oznaczony, jaki ?
+2. Nieoznaczony
+3. Bez zmian
+
+ZMIANA ORGANU SPRAWUJĄCEGO NADZÓR (organ samorządowy, organ administracji państwowej,
+właściwy minister lub inny)
+45. Nowa nazwa organu
+
+ZMIANA CELU DZIAŁANIA PODMIOTU
+46. Nowy cel działania
+
+KRS-Z21
+
+Dziennik Ustaw
+
+– 75 –
+
+Poz. 1173
+
+cd. Nowego celu działania
+
+Część D
+
+INFORMACJA O ZAŁĄCZNIKACH:
+
+1. W celu wpisania nowej jednostki terenowej lub nowego oddziału lub wykreślenia jednostki terenowej lub oddziału, lub zmiany informacji
+o jednostce terenowej lub oddziale podmiotu należy wypełnić załącznik KRS-ZA Zmiana – oddziały, terenowe jednostki
+organizacyjne.
+2. W celu wpisania organu nadzoru należy wypełnić załącznik KRS-WK Organy podmiotu. W celu wykreślenia organu uprawnionego do
+reprezentacji lub organu nadzoru, zmiany jego składu lub zmiany danych osób wchodzących w jego skład, lub zmiany sposobu
+reprezentacji należy wypełnić załącznik KRS-ZK Zmiana – organy podmiotu.
+3. Jeśli zmianie uległa prowadzona działalność pożytku publicznego, należy wypełnić załącznik KRS-Z-OPP Zmiana – działalność pożytku
+publicznego.
+4. W celu wpisania informacji (jeśli wcześniej nie była zgłaszana) o posiadanym przez podmiot numerze REGON należy wypełnić
+załącznik KRS-ZY Numer identyfikacyjny REGON, NIP.
+D.1.1 Lista załączonych formularzy uzupełniających
+
+Nazwa załącznika
+
+Liczba załączników
+
+1 KRS-ZA Zmiana – oddziały, terenowe jednostki organizacyjne
+2 KRS-WK Organy podmiotu
+3 KRS-ZK Zmiana – organy podmiotu
+4 KRS-Z-OPP Zmiana – działalność pożytku publicznego
+5 KRS-ZY Numer identyfikacyjny REGON, NIP
+D.1.2 Lista załączonych dokumentów
+
+Nazwa załączonego dokumentu
+
+Liczba
+egzemplarzy
+
+Określenie formy dokumentu:
+
+(należy wstawić znak X w odpowiednim polu)
+
+papierowa
+
+elektroniczna
+
+OSOBY SKŁADAJĄCE WNIOSEK
+Imię i nazwisko
+
+Data
+
+Podpis
+
+Miejsce na naklejenie znaków opłaty sądowej, potwierdzenie opłaty lub potwierdzenie przelewu
+KRS-Z21
+
+Dziennik Ustaw
+
+– 76 –
+
+Poz. 1173
+Załącznik nr 23
+
+WZÓR
+WZÓR
+
+Załącznik nr 23
+
+KRS-W-OPP
+
+DZIAŁALNOŚĆ
+POŻYTKU PUBLICZNEGO
+
+Krajowy
+Rejestr
+Sądowy
+
+Załącznik do wniosku o rejestrację lub zmianę danych
+podmiotu
+w Krajowym Rejestrze Sądowym
+
+DANE PODMIOTU (zgodne z podanymi we wniosku)
+Nazwa / firma / nazwisko i imię
+
+Jeśli opis rodzajów działalności nie mieści się na dwóch stronach załącznika, wówczas należy wypełnić kolejne egzemplarze załącznika KRS-W-OPP Działalność
+pożytku publicznego.
+
+Część I
+
+OPIS DZIAŁALNOŚCI WEDŁUG POLSKIEJ KLASYFIKACJI DZIAŁALNOŚCI (PKD)
+
+działalność
+jest
+odpłatna?
+
+Kod PKD
+
+Opis przedmiotu działalności
+
+└─┴─┘•└─┴─┘•└─┘
+
+└─┴─┘•└─┴─┘•└─┘
+
+└─┴─┘•└─┴─┘•└─┘
+
+└─┴─┘•└─┴─┘•└─┘
+
+└─┴─┘•└─┴─┘•└─┘
+
+└─┴─┘•└─┴─┘•└─┘
+
+└─┴─┘•└─┴─┘•└─┘
+
+KRS-W-OPP
+
+Dziennik Ustaw
+działalność
+jest
+odpłatna?
+
+– 77 –
+
+Kod PKD
+
+Poz. 1173
+
+Opis przedmiotu działalności
+
+└─┴─┘•└─┴─┘•└─┘
+
+└─┴─┘•└─┴─┘•└─┘
+
+└─┴─┘•└─┴─┘•└─┘
+
+└─┴─┘•└─┴─┘•└─┘
+
+└─┴─┘•└─┴─┘•└─┘
+
+└─┴─┘•└─┴─┘•└─┘
+
+└─┴─┘•└─┴─┘•└─┘
+
+└─┴─┘•└─┴─┘•└─┘
+
+└─┴─┘•└─┴─┘•└─┘
+
+└─┴─┘•└─┴─┘•└─┘
+
+Część II
+II.1
+
+PODPISY OSÓB SKŁADAJĄCYCH WNIOSEK
+
+KRS-W-OPP
+
+Dziennik Ustaw
+
+– 78 –
+
+Poz. 1173
+Załącznik nr 24
+Załącznik nr 24
+
+WZÓR
+WZÓR
+
+KRS-Z-OPP
+
+ZMIANA –
+DZIAŁALNOŚĆ POŻYTKU PUBLICZNEGO
+
+Krajowy
+Rejestr
+Sądowy
+
+Załącznik do wniosku o zmianę danych podmiotu
+w Krajowym Rejestrze Sądowym
+
+DANE PODMIOTU (zgodne z podanymi we wniosku)
+Nazwa / firma / nazwisko i imię
+
+Jeśli opis rodzajów działalności nie mieści się na dwóch stronach załącznika, wówczas należy wypełnić kolejne egzemplarze załącznika KRS-Z-OPP
+Zmiana – działalność pożytku publicznego.
+
+Część I
+
+OKREŚLENIE RODZAJU WPISU
+1. Wpis dotyczy:
+
+Wykreślenia informacji o posiadaniu statusu organizacji pożytku publicznego
+(Nie dotyczy podmiotów, dla których utrata statusu organizacji pożytku publicznego skutkuje wykreśleniem z KRS).
+
+Zmiany informacji o prowadzonej działalności pożytku publicznego
+
+Jeśli utrata statusu organizacji pożytku publicznego skutkuje wykreśleniem podmiotu z KRS, należy wypełnić wniosek KRS-X2.
+W przypadku zaznaczenia kwadratu nr 1 nie należy wypełniać części II.
+W przypadku zaznaczenia kwadratu nr 2 należy odpowiednio wypełnić pola w części II.
+
+Część II
+II.1
+
+OKREŚLENIE SPOSOBU ZMIANY INFORMACJI O PRZEDMIOCIE DZIAŁALNOŚCI
+2. Wpis informacji polega na:
+
+II.2
+
+W przypadku zaznaczenia kwadratu nr 1 należy w części II.2 wpisać aktualny opis rodzaju działalności, zaznaczając jednocześnie kwadraty w kolumnie
+„Wpis”.
+W przypadku zaznaczenia kwadratu nr 2 należy podać każdy wykreślany rodzaj działalności, zaznaczając kwadraty w kolumnie „Wykreślenie”,
+i wpisać nowy rodzaj działalności, zaznaczając kwadrat w kolumnie „Wpis”.
+
+OPIS PRZEDMIOTU DZIAŁALNOŚCI WEDŁUG POLSKIEJ KLASYFIKACJI DZIAŁALNOŚCI (PKD)
+
+działalność
+jest
+odpłatna?
+
+Wykreśleniu tylko niektórych rodzajów działalności
+i/lub dopisaniu nowych
+
+Kod PKD
+
+Opis działalności
+
+Wykreślenie
+
+Wpis
+
+Wykreśleniu całej dotychczasowej treści
+informacji o przedmiocie działalności i wpisaniu
+nowego przedmiotu działalności
+
+└─┴─┘•└─┴─┘•└─┘
+
+└─┴─┘•└─┴─┘•└─┘
+
+KRS-Z-OPP
+
+Kod PKD
+
+Poz. 1173
+
+Opis działalności
+
+Wykreślenie
+
+działalność
+jest
+odpłatna?
+
+– 79 –
+
+Wpis
+
+Dziennik Ustaw
+
+└─┴─┘•└─┴─┘•└─┘
+
+└─┴─┘•└─┴─┘•└─┘
+
+└─┴─┘•└─┴─┘•└─┘
+
+└─┴─┘•└─┴─┘•└─┘
+
+└─┴─┘•└─┴─┘•└─┘
+
+└─┴─┘•└─┴─┘•└─┘
+
+└─┴─┘•└─┴─┘•└─┘
+
+└─┴─┘•└─┴─┘•└─┘
+
+└─┴─┘•└─┴─┘•└─┘
+
+Część III
+III.1
+
+PODPISY OSÓB SKŁADAJĄCYCH WNIOSEK
+
+KRS-Z-OPP

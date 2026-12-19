@@ -1,0 +1,172 @@
+ŹRÓDŁO: Dz.U. 2019 poz. 1583 (ELI DU/2019/1583) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2019/1583/text.pdf
+SHA-256 PDF: 0e1f4be55bf914907cefcc8139fed52091897faf5301515866742b74271cf559
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2019/1583; wzory_urzedowe.py sprawdz --online)
+
+Krzysztof Madej
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 22 sierpnia 2019 r.
+Poz. 1583
+ROZPORZĄDZENIE
+MINISTRA EDUKACJI NARODOWEJ 1)
+z dnia 12 sierpnia 2019 r.
+w sprawie wzoru zaświadczenia o odbyciu stażu uczniowskiego
+Na podstawie art. 121a ust. 26 ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe (Dz. U. z 2019 r. poz. 1148, 1078
+i 1287) zarządza się, co następuje:
+§ 1. Określa się wzór zaświadczenia o odbyciu stażu uczniowskiego, o którym mowa w art. 121a ust. 24 ustawy z dnia
+14 grudnia 2016 r. – Prawo oświatowe, stanowiący załącznik do rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie z dniem 1 września 2019 r.
+Minister Edukacji Narodowej: D. Piontkowski
+
+Minister Edukacji Narodowej kieruje działem administracji rządowej – oświata i wychowanie, na podstawie § 1 ust. 2 rozporządzenia
+Prezesa Rady Ministrów z dnia 6 czerwca 2019 r. w  sprawie szczegółowego zakresu działania Ministra Edukacji Narodowej (Dz. U.
+poz. 1055).
+
+Dziennik Ustaw
+
+Poz. 1583
+Załącznik
+do rozporządzenia
+Załącznik
+do rozporządzenia
+Ministra Edukacji
+Narodowej
+z dnia
+12 sierpniaNarodowej
+2019 r. (poz. 1583)
+Ministra
+Edukacji
+z dnia 12 sierpnia 2019 r.
+(poz. …)
+
+WZÓR
+WZÓR
+..........................................................................
+(nazwa podmiotu przyjmującego na staż uczniowski)
+
+ZAŚWIADCZENIE
+o odbyciu stażu uczniowskiego
+
+Zaświadcza się, że Pan/Pani ...................................................................................................................................................
+(imię/imiona i nazwisko)
+
+...........................................
+
+...........................................
+(numer PESEL1))
+
+(data urodzenia)
+
+odbył(a) staż uczniowski w zawodzie2) ...................................................................................................................................
+.................................................................................................................................................................................................
+(nazwa i symbol cyfrowy zawodu)
+
+w dniach ..................................................................................................... w łącznym wymiarze .............................. godzin
+prowadzony przez ..................................................................................................................................................................
+.................................................................................................................................................................................................
+(nazwa i adres podmiotu przyjmującego na staż uczniowski)
+
+Zaświadczenie wydano na podstawie art. 121a ust. 24 ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe (Dz. U.
+z 2019 r. poz. 1148, z późn. zm.).
+
+...............................................................................
+(miejscowość, data wydania zaświadczenia)
+
+......................................................................................
+(imię i nazwisko oraz podpis osoby reprezentującej podmiot
+przyjmujący na staż uczniowski)
+
+_____________________________
+
+W przypadku osoby, która nie posiada numeru PESEL, należy wpisać nazwę i numer dokumentu potwierdzającego tożsamość.
+Wpisać nazwę i symbol cyfrowy zawodu zgodnie z klasyfikacją zawodów szkolnictwa branżowego stanowiącą załącznik nr 2 do rozporządzenia
+Ministra Edukacji Narodowej z dnia 15 lutego 2019 r. w sprawie ogólnych celów i zadań kształcenia w zawodach szkolnictwa branżowego oraz
+klasyfikacji zawodów szkolnictwa branżowego (Dz. U. poz. 316).
+
+Dziennik Ustaw
+
+Okres
+odbywania
+stażu
+uczniowskiego
+
+Stanowisko
+pracy
+
+Poz. 1583
+
+Rodzaj realizowanych
+zadań
+
+Nabyte umiejętności
+i kompetencje w ramach
+kwalifikacji wyodrębnionej
+w zawodzie
+
+……………………..
+(symbol i nazwa kwalifikacji3))
+
+od .…….
+do ……..
+łączna liczba
+godzin
+
+………….
+Okres
+odbywania
+stażu
+uczniowskiego
+
+Stanowisko
+pracy
+
+Rodzaj realizowanych
+zadań
+
+Nabyte umiejętności
+i kompetencje w ramach
+kwalifikacji wyodrębnionej
+w zawodzie
+
+……………………..
+(symbol i nazwa kwalifikacji3))
+
+od .…….
+do ……..
+łączna liczba
+godzin
+
+………….
+Okres
+odbywania
+stażu
+uczniowskiego
+
+Stanowisko
+pracy
+
+Rodzaj realizowanych
+zadań
+
+Inne nabyte umiejętności
+i kompetencje
+
+od .…….
+do ……..
+łączna liczba
+godzin
+
+………….
+
+...............................................................................
+(imię i nazwisko oraz podpis osoby reprezentującej
+podmiot przyjmujący na staż uczniowski)
+
+_____________________________
+
+Wpisać symbol i nazwę kwalifikacji wyodrębnionej w zawodzie, w którym był realizowany staż uczniowski, zgodnie z klasyfikacją zawodów
+szkolnictwa branżowego stanowiącą załącznik nr 2 do rozporządzenia Ministra Edukacji Narodowej z dnia 15 lutego 2019 r. w sprawie ogólnych
+celów i zadań kształcenia w zawodach szkolnictwa branżowego oraz klasyfikacji zawodów szkolnictwa branżowego.

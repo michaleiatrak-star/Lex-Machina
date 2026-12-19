@@ -1,0 +1,418 @@
+ŹRÓDŁO: Dz.U. 1997 poz. 114 (ELI DU/1997/114) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/1997/114/text.pdf
+SHA-256 PDF: e2fb138c42854affcc6fc4d2d6a64a38b8736634d22f90fbc9ce3253b917a83a
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/1997/114; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITE J POLSKIEJ
+
+Nr 22
+
+Warszawa, dnia 7 marca 1997 r .
+TRESĆ:
+
+Poz.:
+ROZPOR Z ĄDZENIE RADY MINI S TRÓW
+114 -
+
+z dnia 4 lutego 1997 r. w sprawie określenia wzoru kwestionariusza przedsiębiorstwa panstwowego przeznaczonego do komercjali zacji oraz wykazu dokumentów niezbędnych
+do sporządzenia aktu komercjalizacji .
+
+ROZPORZ Ą DZENIA :
+
+115 116 -
+
+Prezesa Rady Ministrów z dnia 4 marca 1997 r. w sprawie nadania statutu Ministerstwu
+Rolnictwa i Gospodarki Zywnośc i owej
+Ministra Finansów z dnia 28 lutego 1997 r. zmieniające rozporządzenie w sprawie klasyfi kacji dochodów i wydatków budżetowych oraz i nnych przychodów i rozchodów
+
+ROZPORZĄDZENIE RADY MINISTRÓW
+
+z dn ia 4 lutego 1997 r.
+
+w sprawie o kre ś leni a w zoru kwestionariusza prz edsiębi o rstwa p a ń st woweg o p rzezn aczonego
+do komercjalizacji oraz wykazu dokumentów niezbędnyc h do s porzą dze nia aktu kom ercj alizacji.
+Na po d stawie art. 4 usl. 6 ustawy z dnia 30 sierpnia
+1996 r. o komercj al izacji i prywatyzac ji prze d s i ęb i o rstw
+państwowyc h (Dz. U. Nr 118, poz . 56 1 i Nr 156,
+poz. 775) zarządza s i ę, co nast ępuje :
+
+§ 2. Ustala się wykaz dokumentów n iezbędnyc h do
+spo r ządze n ia
+
+aktu komercjal izacji, sta n owiący załącz­
+nik nr 2 do rozporządzenia .
+
+§ 1. Określa się wzór kwestionari usza prze d się bi or ­
+
+§ 3. Roz porządzenie wchodzi w życie po upływie
+14 dni od dn ia ogłoszenia.
+
+stwa pa ń stwowego przeznaczonego do kom ercja lizacji, st a nowiący załąc zn ik nr 1 do r ozporządze n ia.
+
+Prezes Rady Minist rów: W Cimoszewicz
+Zalączniki do rozpo rząd zenia Rady Ministrów
+
+z dnia 4 lutego 1997 r. (poz. 114)
+Z a łącz ni k nr 1
+
+Mi nister Skarbu Pa ń stwa
+00-950 Warszawa, ul. Krucza 36
+
+KWESTIONARIU SZ PRZEDSIĘ B IORSTWA PAŃSTWOWEGO PRZEZNACZONEGO
+DO KO MER CJALIZACJI
+
+Proponowane dane do statutu spółki
+
+, . Fi rm a spółki
+2. Skrót firmy
+3. Przed m iot przedsiębiorstwa spółk i (zgod n ie z Eu r opejską Klasy f i k acją
+Dzia ł a łn ości)
+
+Dziennik Ustaw Nr 22
+
+886-
+
+II. Wybrane inf o rmac j e o przedsiębiorstw i e
+
+11.Nazwa przeds ; ęb;orstwa
+
+2. Siedz iba
+adres
+telefon
+teleks
+faks
+
+3. P r zedsięb i o rstwo o szczególnym znaczen iu dla gospodarki (TAKJN IE)
+
+14. Ban k przeds;ę b; orstwa
+
+15. Nume r identyfikacyjny REGON
+6. Dane o pracownikach
+Liczba uprawnionych pracowników zgodn ie z art. 2 pkt 5 ustawy z dnia 30 sierpn ia
+1996 r. o komercjalizacj i i prywatyzacj i p rzedsiębiorstw panstwowych
+według stan u na dzien
+wtym:
+liczba osób, o których mowa wart. 2 pkt 5 lit. a) tej ustawy
+liczba osób, o których mowa wart. 2 pkt 5 lit. b) tej ust awy
+
+liczba osób, o których m owa wa rt. 2 pkt 5 lit. c) t ej ustawy
+
+zw i ązk i zawodowe d ziałające w p rze d s i ęb i orstwie
+
+Poz. 11 4
+
+Dziennik Ustaw Nr 22
+
+887 -
+
+Poz. 114
+
+III. Sytuacja prawno·organizacyjna przedsiębiorstwa
+
+budynki i budowle (%)
+
+1. Stan praw ny nieruchomości
+
+grunty (%)
+
+własność:
+użytkowanie wieczyste:
+dzierżawa od innych podm iotów:
+
+nie uregu ł owany:
+zgłoszone roszczenia osób trzecich:
+
+2. Udział w spółkach
+firma
+
+kapitał akcyj n y/z akładowy
+
+liczba i wa rt ość nomina ł na
+posiadanych akcji/udziałów
+
+3. Wykorzystanie ma j ątku przedsiębiorstwa przez inne podmioty (%)
+
+4. Ograniczone prawa rzeczowe ustan owione na majątku przedsiębiorstwa'
+
+5. Znane są roszczen ia osób fizycznych i prawnych do majątku przedsiębiorstwa,
+w tym roszczenia byłych w łaś cicieli ł ub ich spadkobierców'
+
+6. Udzielone przez przedsiębio r stwo poręczenia lub gwa rancje'
+
+7. Tytuły egzekucyjne do majątku przedsiębiorstwa 1
+1 Jeśli TAK _ niezbędne jest sporządzenie ich opisu i załączenie go do kwestionariusza.
+
+8. Krótka charakterystyka struktury organizacyjnej przedsię biorstwa
+(jednozakładowe czy wielozak łado we)
+Nazwa zakład u
+
+Lokalizacja
+
+Dziennik Ust aw Nr 22
+
+888-
+
+Poz. 114
+
+9. Opłaty za gospodarcze korzysta nie ze środowiska w raz z ich specyfikacją
+
+lO. Kary za zanieczyszczenie środowiska (TAK/N IE)2
+2 Jeśli TAK _ niezbędne jest sporządzenie informacji zawierającej specyfikację (wysokość oraz tytuł) płaconych kar w roku bieżącym
+i poprzednim oraz załączenie jej do kweslionariusza.
+
+IV. Sytuacja ekonomiczno-finansowa
+1. Wie l kość f unduszy własnych przedsiębiorstwa wed ług stan u na ostatni dzień miesiąca poprzedzającego
+z łożenie wniosku o komercjalizację (po d ać, jaki to m i esiąc):
+
+fundu sz z ałożycielski
+
+fu ndusz p rzedsiębiors twa
+
+fundusz rezerwowy z aktualizacj i wyce ny
+
+nie podzielony wynik f inansowy (zysk lub strata)
+
+pozosta ł e f undusze rezerwowe (pod ać jaki e)
+
+Razem:
+
+2. Wartość rzeczowego majątku t rwałego (środków t rwałych) w tys. zł, wed ł ug stan u na:
+a) ostatni dzień roku poprzedzającego złożen i e wniosku
+b) ost atni dzień miesiąca poprzedzającego złożen i e wniosku
+w następującym układzi e:
+
+Wyszczególnienie
+
+Wa rt ość
+
+brutto
+
+Wartość netto
+
+Umorzenie
+
+..........................
+
+. .........................
+
+Ogółem rzeczowy majątek trwa ły
+
+w tym :
+
+grunty własne
+budynki i budowle
+maszyny i urządzenia techniczne
+środki transportu
+pozostałe środki trwałe
+
+inwestycje rozpoczęte
+
+3. Udział podstawowych asortym entów wyrobów lub/i u sług w sp rzedaży ogółem za:
+a) ost atn i pe łn y rok obrotowy (podać, jaki to rok)
+bl ostatn i okres bie żącego roku obrotowego (podać, jaki to okres)
+w następującym układzie:
+Nazwa asortymentu
+
+Ra zem
+
+Udział wartościowy (w tys. zł)
+
+Udzia ł procentowy
+
+100%
+
+Dziennik Ustaw Nr 22
+
+Poz. 114
+
+889 -
+
+4. Ud ział eksportu w sp r zedaży ogółem w ostatnich dwóch latach obrotowych (w %):
+
+za ostatni rok (po d ać, jaki to rok)
+
+za przedostatni rok (podać, jaki to rok) . .................. %
+
+. .................... 0/0
+
+5. Wartość obiektów socjalnych oraz domów mieszka lnych w tys. zl według sta nu na ostatni dz i eń miesiąca
+poprzedzającego złoże n ie w niosku:
+
+wa rtość brutto
+
+wa rt ość netto
+
+umorzenie
+
+6. Informacja o planowanym nieodpłatnym przekaza niu m ienia.
+7. Zobowiąz ania do planowania i rea lizacji zadań na rzecz obrony i bezpiec zeństwa pa ń stwa (TAK/NIE)
+
+Załącznik nr 2
+
+WYKAZ DOKUMENTÓW NIEZBĘDNYCH DO SPORZĄDZENIA AKTU KOMERCJALI ZACJI
+l. Komercjalizacja na wniose k organu
+
+z ało­
+
+ży c i els kieg o:
+
+1) wn iosek organu założycielskiego skierowany do
+Ministra Skarbu Pa ństwa,
+2) zarządzenie o utworzeniu przedsiębiorstwa pań ­
+stwowego,
+3) zaśw i adczenie o nada niu numeru identy f ikacyjnego rejestru REGON ,
+4) aktu alny wyciąg z rejestru przedsiębio r stw pań ­
+stwowych,
+5) kopie decyzji u w łaszczeniowych oraz kopie
+umów kupna-s przedaży i dzierżawy nieruchomości,
+
+6) bi lans oraz rachun ek zysków i strat za ostatnie
+dwa lata obrotowe, wraz z opinią bieg ł ego rewidenta, je śl i spra wozdan ia finan sowe za te lata
+były badane przez biegłych rewidentów,
+7) sprawozdanie F-Ol na ostatni dz i eń miesiąca poprzedza jącego datę z ł oże nia wn iosku,
+8) sprawozdan ie z p rzepływu środków pieniężnych
+(cash-fl owl wed łu g za łączn ika nr 8 do ustawy
+z dnia 29 września 1994 r. o ra chun ko wośc i (Dz.
+U. Nr 121, poz. 59 1) za ostatnie dwa lata obrotowe oraz na ostatn i dzi e ń miesiąca poprzedzają ­
+cego złoże ni e wn iosku,
+9) kwestionariusz osobowy dyrektora przedsię ­
+biorstwa pań stwowego oraz oświadczenie dyrektora o nieuczeslniczeniu we władzac h spó ł ek
+konkurencyjnych,
+10) propozycja skład u za rządu spółki, przedstawiona przez dyrekto ra przedsiębiorstwa państwo ­
+wego, wraz z oświadcze niami o nieuczestniczeniu we wład zac h spółek,
+11 ) lista przedstawicieli pracowników do rady nadzorczej spółk i , wraz z uchwałą ogólnego zebrania pracowników (delegat ów) w sprawie wybo-
+
+ru przedstawicieli pracowników do rady nadzorczej ; w przypadku p r zeds i ębio r stw przemysłu
+rolno -s pożywczego lista ta, oprócz przedstawiciela pracown ików, powinna zawie rać także
+przedstawiciela roln ików lub rybaków do rady
+nadzorczej,
+12) zawiadom ienie dyrektora i rady pracowniczej
+o zam iarze komercjali zacji przedsiębiorstwa
+państwowego , wystosowane przez organ za ł o­
+życielski,
+
+13) opinia rady pracowniczej zgodn ie z art. 25 usl. 2
+ustawy o samorząd zie za łogi p r zeds i ębiorstwa
+państwowego,
+
+14) opin ia Urzędu Ochrony Konkurencji i Konsu mentów w ' przypadku, gdy wartość rocznej
+sprzedaży towarów w roku kalendarzowym pop r zedzającym rok zg ł osze n ia zamiaru przekształ ­
+cen ia przekracza 5 mln ECU,
+15) projekt określający gru py uprawn ionych pracowników w rozu m ieniu art. 2 pkt 5 ustawy
+z dnia 30 sierpni a 1996 r. o komercja lizacji i prywatyzacj i przeds i ębiorstw państwowyc h (Dz. U.
+Nr 11 8, poz. 561 i Nr 156, poz. 775) oraz procentowe zasady podziału akcji ud ost ępnionyc h nieodpła tnie pomiędzy poszczególne grupy uprawni onych pracowników, przedstawiony przez
+ogóln e zebra nie pracowni ków (delegatów) .
+2. Komercjalizacja
+
+wn i osek
+
+przeds i ębiorstwa państwowego
+
+dyrekto ra
+i rady pra -
+
+cowniczej:
+1) wniosek dyrektora przedsiębiorstwa państwo­
+wego,
+2) uc hwa ł a rady pracowniczej. popierająca wn iosek,
+3) opinia organu założycielskiego,
+4) dokumenty wymie nione w ust 1, z wyjątk iem
+pkt 1.
+
+Dziennik Ustaw Nr 22
+
+Poz.114i115
+
+890-
+
+2) przedstawiony w formie zapisu elektronicznego
+
+3. Komercjalizacja
+inicjatywy
+Ministra
+Ska rb u Państwa :
+1) pisemne stanowisko org anu założycielsk i ego
+wobec za miaru komercjalizacji,
+2) dokumenty wymien ione w ust 1, z wyjątkiem
+pkt 1.
+4. Komercjalizacja z konwersją wie r zyte l n ośc i:
+1) dokumenty wymienion e w ust. 1, z wyją tkiem
+pkt 1,
+
+spis wierzycieli, ze wskazaniem imi on, nazwisk
+lub fi rm, adresów, oraz wykaz w i erzytelności
+i terminów ich pł atności, wraz z należ n ym i odsetkam i na liczonym i do dnia 31 grudnia 1995 r.,
+wym i eniający o dręb n ie wierzyte ln ości
+
+konwer-
+
+towalne, częściowo umarzal ne oraz in ne.
+
+ROZPORZĄDZENIE PREZESA RADY MINISTRÓW
+
+z dnia 4 marca 1997 r.
+w sprawie nadania statutu Ministerstwu Rolnictwa i Gospodarki Żywnościowej .
+
+Na podstawie art. 39 ust. 5 ust awy z dnia 8 sierpn ia
+1996 r. o organ izacj i i trybie pracy Rady Ministrów oraz
+o zakresie działania ministrów (Dz. U. Nr 106, poz. 492
+i Nr 156, poz. 775) zarządza się, co następuje:
+§ 1. Ministerstwu Rol ni ctwa i Gospodarki Żywno-
+
+ściowe j nadaje się statut stanow i ący załącznik do rozporządzenia.
+
+§ 2. Rozporządzenie wchodzi w życie z dn iem og ł oszenia.
+Prezes Rady Ministrów: W. Cimoszewicz
+
+Załącznik do rozpo rządzenia Prezesa Rady Ministrów
+z dnia 4 marca 1997 r. (pOl. 115)
+
+STATUT M INI STERSTWA ROLNICTWA I GOSPODARKI ŻYWNOŚCIOWEJ
+§ 1. Ministerstwo Rolnictwa i Gospodarki Żywno­
+śc i owej ,
+
+zwane da lej "M ini sterstwem", jest urzędem
+ad min istracji rządowej obsługującym Mi nistra Rolnictwa i Gospodarki Żywnościowej , zwanego dalej " Mini strem", dz i ałającym pod jego bezpośrednim kierownictwem.
+§ 2. 1. Ministerstwem kieruje Minister przy pomocy
+
+sekretarza stanu, podsekretarzy stanu, dyrektora genera lnego oraz dyrektorów kom órek organizacyjnych
+wymie nionych w § 4 ust. 1.
+2. Zakres czy nn ośc i osób wym ien ionych w ust. 1,
+z wy ł ączen i em dy rektora generalnego , ustala Minister,
+z zastrzeże niem art. 37 ust. 2 ustawy z dnia 8 sierpnia
+1996 r. o organizacji i trybie pracy Rady Ministrów oraz
+o zakresie działan ia m in istrów (Dz. U. Nr 106, poz. 492
+i Nr 156, poz. 775), zwanej da lej "ustawą".
+3. Minister może upoważn i ć osoby, o których mowa w ust. 1, a ta kże innych pracowników Ministerstwa
+do podejm owa nia decyzji, w okreś l o nych sprawach,
+w jego im ieniu.
+§ 3. Minister może two rzyć komisje, rady i zespoły,
+
+jako organy pomocnicze lub opiniodawczo-doradcze
+o charakterze stałym lub dorażnym, o kreślając ce l powo ł a n ia, nazwę, zakres zadań, sk ł ad i tryb pracy tych
+organów, z zastrzeżen i em art. 7 ust. 4 pkt 5 ustawy.
+
+§ 4. 1. W skł ad Mi niste rstwa wc h odzą następujące
+komórki orga nizacyj ne:
+
+1) Gabinet Polityczny Ministra,
+2) Biuro Kadr, Szkolenia i Organizacji, a w jego ramach w szczególności :
+a) Wydział do Spraw Kadr, Szkole ni a i Odznaczeń,
+b) Wydzia ł Prezyd ial ny,
+cI Wydział Organ izacji Ministerstwa i Jednostek
+Nadzorowanych,
+d) Wydział Informatyki,
+e) Wydział Kontrol i, Ska rg i Wn iosków,
+
+fi wyodrębn i one sta nowisko do spraw za m ówień
+publicznych ,
+3) Departament Bud żetu i Finansów,
+4) Departament Integ racji Europejskiej i Współpracy
+z Zagra n icą,
+5) Departa m ent Polityki Rolnej i Regiona lizacji,
+6) Departament Produkcji Rolniczej,
+7) Departament Przetwórstwa Rolno-Spożywczego
+i Przekształceń Własnościowyc h ,
+8) Departa m ent Rynku Rolnego,

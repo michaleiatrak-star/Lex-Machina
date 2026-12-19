@@ -1,0 +1,287 @@
+ŹRÓDŁO: Dz.U. 2019 poz. 680 (ELI DU/2019/680) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2019/680/text.pdf
+SHA-256 PDF: fb6c3d0bf8cfc4ccc901c7102595f717804cb20eaee02199019c038fa369abb1
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2019/680; wzory_urzedowe.py sprawdz --online)
+
+Marek Głuch
+Data:
+2019.04.11
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 11 kwietnia 2019 r.
+Poz. 680
+ROZPORZĄDZENIE
+MINISTRA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI 1)
+z dnia 21 marca 2019 r.
+w sprawie wzoru wniosku o umieszczenie cudzoziemca w strzeżonym ośrodku albo o zastosowanie wobec niego
+aresztu dla cudzoziemców oraz wzoru wniosku o przedłużenie okresu pobytu cudzoziemca w strzeżonym ośrodku
+albo areszcie
+Na podstawie art. 401 ust. 7 ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach (Dz. U. z 2018 r. poz. 2094 i 2399 oraz
+z 2019 r. poz. 577 i 622) zarządza się, co następuje:
+§ 1. Wzór wniosku o:
+
+umieszczenie cudzoziemca w strzeżonym ośrodku albo o zastosowanie wobec niego aresztu dla cudzoziemców jest
+określony w załączniku nr 1 do rozporządzenia;
+
+przedłużenie okresu pobytu cudzoziemca w strzeżonym ośrodku albo areszcie dla cudzoziemców jest określony w załączniku nr 2 do rozporządzenia.
+
+§ 2. Wnioski, o których mowa w § 1, złożone przed dniem wejścia w życie rozporządzenia według dotychczasowych
+wzorów zachowują ważność.
+§ 3. Traci moc rozporządzenie Ministra Spraw Wewnętrznych z dnia 23 kwietnia 2014 r. w sprawie wzoru wniosku
+o umieszczenie cudzoziemca w strzeżonym ośrodku albo o zastosowanie wobec niego aresztu dla cudzoziemców oraz wzoru wniosku o przedłużenie okresu pobytu cudzoziemca w tym ośrodku albo areszcie (Dz. U. poz. 533).
+§ 4. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.
+Minister Spraw Wewnętrznych i Administracji: wz. K. Kozłowski
+
+Minister Spraw Wewnętrznych i Administracji kieruje działem administracji rządowej – sprawy wewnętrzne, na podstawie § 1 ust. 2
+pkt 2 rozporządzenia Prezesa Rady Ministrów z dnia 10 stycznia 2018 r. w sprawie szczegółowego zakresu działania Ministra Spraw
+Wewnętrznych i Administracji (Dz. U. poz. 97 i 225).
+
+Dziennik Ustaw
+
+– 2 –
+
+Poz. 680
+Załączniki do rozporządzenia Ministra
+Spraw
+Wewnętrznych
+i Administracji
+Załączniki
+do rozporządzenia
+Ministra Spraw Wewnętrznych
+i Administracji
+z dnia
+21 r.(Dz.
+marca 2019
+r. (poz.
+680)
+z dnia
+21 marca
+2019
+U. poz.
+Załącznik
+Załącznik
+nr 1 nr 1
+
+WZÓR
+WZÓR
+……………………………
+
+……………….….., dnia ……….………..
+
+(nazwa organu Straży Granicznej)
+
+(miejscowość)
+
+(data)
+
+egz. nr ….
+………..…… / ..…………
+
+(numer wniosku)*
+
+(rok)
+
+SĄD REJONOWY
+w .....................................
+WNIOSEK
+O UMIESZCZENIE CUDZOZIEMCA W STRZEŻONYM OŚRODKU/
+O ZASTOSOWANIE ARESZTU DLA CUDZOZIEMCÓW∗∗
+Na podstawie art. 401 ust. 2 w związku z art. 398a pkt …. i art. 398 ust. 1 pkt ….***/
+Na podstawie art. 401 ust. 2 w związku z art. 399 ust. 1 i art. 398a pkt …. i art. 398 ust. 1
+pkt …. ***/** ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach (Dz. U. z 2018 r. poz. 2094,
+z późn. zm.)
+wnoszę
+o umieszczenie w strzeżonym ośrodku/zastosowanie aresztu dla cudzoziemców**
+.......................................................................................................................................................
+(imię/imiona i nazwisko)
+
+.......................................................................................................................................................
+(płeć)
+
+.......................................................................................................................................................
+(imiona rodziców)
+
+.......................................................................................................................................................
+(data/miejsce/państwo urodzenia)
+
+Wpisać numer wniosku o umieszczenie cudzoziemca w strzeżonym ośrodku/o zastosowanie aresztu dla
+cudzoziemców w danym roku kalendarzowym.
+Niepotrzebne skreślić.
+Wypełnić w przypadku umieszczenia cudzoziemca w strzeżonym ośrodku/zastosowania aresztu dla
+cudzoziemców na podstawie art. 398a pkt 4.
+
+Dziennik Ustaw
+
+– 3 –
+
+Poz. 680
+
+.......................................................................................................................................................
+(obywatelstwo)
+
+.......................................................................................................................................................
+(dotychczasowe miejsce zamieszkania na terytorium Rzeczypospolitej Polskiej)
+
+.......................................................................................................................................................
+(stałe miejsce zamieszkania za granicą)
+
+wraz z **** ……………………………………………………………………………………….
+(imię/imiona i nazwisko małoletniego pozostającego pod opieką)
+
+…………………………………………………………………………………………………...
+(płeć małoletniego pozostającego pod opieką)
+
+.......................................................................................................................................................
+(imiona rodziców małoletniego pozostającego pod opieką)
+
+.......................................................................................................................................................
+(data/miejsce/państwo urodzenia małoletniego pozostającego pod opieką)
+
+na okres ........................................................................................................................................
+
+UZASADNIENIE
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+
+…………………………………………..
+Otrzymują:
+
+****
+
+(imię i nazwisko, stanowisko służbowe,
+podpis osoby upoważnionej)
+
+Wypełnić dane małoletniego w przypadku wniosku o umieszczenie cudzoziemca w strzeżonym ośrodku.
+
+Dziennik Ustaw
+
+– 4 –
+
+Załącznik nr 2
+
+Poz. 680
+
+Załącznik nr 2
+
+WZÓR
+WZÓR
+
+……………………………
+
+……………….….., dnia ……………..
+
+(nazwa organu Straży Granicznej)
+
+(miejscowość)
+
+(data)
+
+egz. nr….
+…………………….
+(sygnatura postanowienia)∗
+
+………...…… / …..……
+(numer wniosku) **
+
+(rok)
+
+SĄD REJONOWY
+w .....................................
+
+WNIOSEK
+O PRZEDŁUŻENIE OKRESU POBYTU CUDZOZIEMCA
+W STRZEŻONYM OŚRODKU/ARESZCIE DLA CUDZOZIEMCÓW***
+
+Na podstawie art. 403 ust. 7 w związku z art. 403 ust. …. pkt …. lit. … **** ustawy z dnia
+12 grudnia 2013 r. o cudzoziemcach (Dz. U. z 2018 r. poz. 2094, z późn. zm.)
+
+wnoszę
+o przedłużenie okresu pobytu w strzeżonym ośrodku/areszcie dla cudzoziemców***
+.......................................................................................................................................................
+(imię/imiona i nazwisko)
+
+.......................................................................................................................................................
+(płeć)
+
+Wpisać sygnaturę postanowienia o umieszczeniu cudzoziemca w strzeżonym ośrodku/areszcie dla
+cudzoziemców, o przedłużeniu okresu pobytu cudzoziemca w strzeżonym ośrodku/areszcie dla
+cudzoziemców – w przypadku kolejnego wniosku.
+Wpisać numer wniosku o przedłużenie okresu pobytu cudzoziemca w strzeżonym ośrodku/areszcie dla
+cudzoziemców w danym roku kalendarzowym.
+Niepotrzebne skreślić.
+****
+Wpisać odpowiednio ust. 2 pkt 1 lit. a, b albo c albo pkt 2 lit. a, b albo c, albo ust. 2a pkt 1, 2 albo 3, albo
+ust. 3a pkt 1 albo 2.
+
+Dziennik Ustaw
+
+– 5 –
+
+Poz. 680
+
+.......................................................................................................................................................
+(imiona rodziców)
+
+.......................................................................................................................................................
+(data/miejsce/państwo urodzenia)
+
+.......................................................................................................................................................
+(obywatelstwo)
+
+wraz z*****………………………………………………………………………………..……...
+(imię/imiona i nazwisko małoletniego pozostającego pod opieką)
+
+…………………………………………………………………………………………………...
+(płeć małoletniego pozostającego pod opieką)
+
+.......................................................................................................................................................
+(imiona rodziców małoletniego pozostającego pod opieką)
+
+.......................................................................................................................................................
+(data/miejsce/państwo urodzenia małoletniego pozostającego pod opieką)
+
+na okres ........................................................................................................................................
+UZASADNIENIE
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+.......................................................................................................................................................
+......................................................................................................................................................
+
+….……………………………..………..
+Otrzymują:
+
+*****
+
+(imię i nazwisko, stanowisko służbowe,
+podpis osoby upoważnionej)
+
+Wypełnić dane małoletniego w przypadku wniosku o przedłużenie okresu pobytu cudzoziemca
+w strzeżonym ośrodku.

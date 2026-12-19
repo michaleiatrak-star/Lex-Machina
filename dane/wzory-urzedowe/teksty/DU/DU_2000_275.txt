@@ -1,0 +1,96 @@
+ŹRÓDŁO: Dz.U. 2000 poz. 275 (ELI DU/2000/275) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2000/275/text.pdf
+SHA-256 PDF: da984e0be71dba16f532b7b97625e714a07b74a096478ff027f413ccde9b5ef6
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2000/275; wzory_urzedowe.py sprawdz --online)
+
+Dziennik Ustaw Nr 22
+
+— 1344 —
+
+1) minister w∏aÊciwy do spraw gospodarki — w odniesieniu do przedsi´biorstw i spó∏ek, wymienionych
+pod poz. 1, 2, 23—25, 27 i 28 za∏àcznika,
+2) minister w∏aÊciwy do spraw instytucji finansowych — w odniesieniu do przedsi´biorstw i spó∏ek, wymienionych pod poz. 20, 21, 26 i 29 za∏àcznika,
+3) minister w∏aÊciwy do spraw ∏àcznoÊci — w odniesieniu do przedsi´biorstwa wymienionego pod
+poz. 22 za∏àcznika,
+4) minister w∏aÊciwy do spraw Êrodowiska — w odniesieniu do przedsi´biorstwa wymienionego pod
+poz. 3 za∏àcznika,
+
+Poz. 274 i 275
+
+5) Minister Obrony Narodowej — w odniesieniu do
+przedsi´biorstw wymienionych pod poz. 4—19 za∏àcznika.
+§ 3. Traci moc rozporzàdzenie Rady Ministrów
+z dnia 30 czerwca 1998 r. w sprawie okreÊlenia przedsi´biorstw paƒstwowych oraz jednoosobowych spó∏ek
+Skarbu Paƒstwa o szczególnym znaczeniu dla gospodarki paƒstwa (Dz. U. Nr 88, poz. 556).
+§ 4. Rozporzàdzenie wchodzi w ˝ycie po up∏ywie
+14 dni od dnia og∏oszenia.
+Prezes Rady Ministrów: J. Buzek
+Za∏àcznik do rozporzàdzenia Rady Ministrów z dnia 2 marca 2000 r. (poz. 274)
+
+WYKAZ PRZEDSI¢BIORSTW PA¡STWOWYCH ORAZ JEDNOOSOBOWYCH SPÓ¸EK SKARBU PA¡STWA
+O SZCZEGÓLNYM ZNACZENIU DLA GOSPODARKI PA¡STWA
+1. Centralna Stacja Ratownictwa Górniczego w Bytomiu,
+2. Przedsi´biorstwo Eksploatacji Rurociàgów Naftowych „Przyjaêƒ” S.A. w P∏ocku,
+3. Biuro Urzàdzania Lasu i Geodezji LeÊnej w Warszawie,
+4. Wojskowa Drukarnia w ¸odzi,
+5. Wojskowe Biuro Studiów Projektów Budowlanych
+i Lotniskowych w Warszawie,
+6. Wojskowe Centralne Biuro Konstrukcyjno-Technologiczne w Warszawie,
+7. Wojskowe Zak∏ady Elektroniczne w Zielonce,
+8. Wojskowe Zak∏ady Graficzne w Warszawie,
+9. Wojskowe Zak∏ady In˝ynieryjne w D´blinie,
+10. Wojskowe Zak∏ady Kartograficzne w Warszawie,
+11. Wojskowe Zak∏ady Lotnicze Nr 1 w ¸odzi,
+12. Wojskowe Zak∏ady Lotnicze Nr 2 w Bydgoszczy,
+13. Wojskowe Zak∏ady ¸àcznoÊci Nr 1 w Zegrzu,
+14. Wojskowe Zak∏ady ¸àcznoÊci Nr 2 w Czernicy Wroc∏awskiej,
+15. Wojskowe Zak∏ady Mechaniczne w Siemianowicach Âlàskich,
+
+16. Wojskowe Zak∏ady Motoryzacyjne Nr 5 w Poznaniu,
+17. Wojskowe Zak∏ady Lotnicze Nr 4 w Warszawie,
+18. Wojskowe Zak∏ady Uzbrojenia Nr 2 w Grudziàdzu,
+19. Stocznia Marynarki Wojennej w Gdyni,
+20. Bank Gospodarstwa Krajowego,
+21. Powszechna Kasa Oszcz´dnoÊci Bank Polski S.A.
+w Warszawie,
+22. Biuro Studiów i Projektów ¸àcznoÊci w Warszawie,
+23. Polskie Sieci Elektroenergetyczne S.A. w Warszawie,
+24. Polskie Górnictwo Naftowe i Gazownictwo S.A.
+w Warszawie,
+25. Nafta Polska S.A. w Warszawie,
+26. Polska Wytwórnia Papierów WartoÊciowych S.A.
+w Warszawie,
+27. Agencja Rozwoju Przemys∏u S.A. w Warszawie,
+28. Paƒstwowa Agencja Inwestycji Zagranicznych S.A.
+w Warszawie,
+29. Totalizator Sportowy Sp. z o.o.
+
+ROZPORZÑDZENIE RADY MINISTRÓW
+z dnia 15 marca 2000 r.
+w sprawie wzoru wykazu nieruchomoÊci i mieszkaƒ do narodowego spisu powszechnego ludnoÊci
+i mieszkaƒ.
+Na podstawie art. 13 ust. 2 ustawy z dnia 2 grudnia
+1999 r. o narodowym spisie powszechnym ludnoÊci
+i mieszkaƒ w 2001 r. (Dz. U. z 2000 r. Nr 1, poz. 1) zarzàdza si´, co nast´puje:
+§ 1. Ustala si´ wzór wykazu nieruchomoÊci i mieszkaƒ do narodowego spisu powszechnego ludnoÊci
+
+i mieszkaƒ, stanowiàcy za∏àcznik do rozporzàdzenia.
+§ 2. Rozporzàdzenie wchodzi w ˝ycie po up∏ywie
+14 dni od dnia og∏oszenia.
+Prezes Rady Ministrów: J. Buzek
+
+Za∏àcznik do rozporzàdzenia Rady Ministrów
+z dnia 15 marca 2000 r. (poz. 275)
+
+Dziennik Ustaw Nr 22
+— 1345 —
+Poz. 275
+
+strona 2
+
+Dziennik Ustaw Nr 22
+
+— 1346 —
+
+Poz. 275

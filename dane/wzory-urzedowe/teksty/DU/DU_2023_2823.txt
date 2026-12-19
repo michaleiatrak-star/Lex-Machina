@@ -1,0 +1,268 @@
+ŹRÓDŁO: Dz.U. 2023 poz. 2823 (ELI DU/2023/2823) - zmiana; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2023/2823/text.pdf
+SHA-256 PDF: 0bf493b61fc7132f874c1e9ba39a1c7afbd55e32b958c2a1ebe8c181fae36f7a
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2023/2823; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 29 grudnia 2023 r.
+Poz. 2823
+ROZPORZĄDZENIE
+MINISTRA KLIMATU I ŚRODOWISKA 1)
+z dnia 29 grudnia 2023 r.
+zmieniające rozporządzenie w sprawie wzorów oświadczeń składanych przez odbiorców ciepła niebędących
+gospodarstwami domowymi w celu skorzystania ze szczególnych rozwiązań w związku z sytuacją na rynku paliw
+Na podstawie art. 9 ustawy z dnia 15 września 2022 r. o szczególnych rozwiązaniach w zakresie niektórych źródeł ciepła
+w związku z sytuacją na rynku paliw (Dz. U. z 2023 r. poz. 1772, 1693 i 2760) zarządza się, co następuje:
+§ 1. W rozporządzeniu Ministra Klimatu i Środowiska z dnia 17 lutego 2023 r. w sprawie wzorów oświadczeń składanych przez odbiorców ciepła niebędących gospodarstwami domowymi w celu skorzystania ze szczególnych rozwiązań
+w związku z sytuacją na rynku paliw (Dz. U. poz. 327) załącznik nr 2 do rozporządzenia otrzymuje brzmienie określone
+w załączniku do niniejszego rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie z dniem 31 grudnia 2023 r.
+Minister Klimatu i Środowiska: P. Hennig-Kloska
+
+Minister Klimatu i Środowiska kieruje działem administracji rządowej – energia, na podstawie § 1 ust. 2 pkt 1 rozporządzenia Prezesa
+Rady Ministrów z dnia 19 grudnia 2023 r. w sprawie szczegółowego zakresu działania Ministra Klimatu i Środowiska (Dz. U.
+poz. 2726).
+
+Dziennik Ustaw
+
+Załącznik do rozporządzenia
+Ministra Klimatu i Środowiska
+z dnia 29 grudnia 2023 r. (poz.
+
+Poz. 2823
+
+Załącznik do rozporządzenia Ministra Klimatu i Środowiska
+Załącznik
+nr2823)
+z dnia 29 grudnia 2023
+r. (Dz. U. poz.
+
+WZÓR
+WZÓR
+
+OŚWIADCZENIE ODBIORCY CIEPŁA, O KTÓRYM MOWA W ART. 6 UST. 1
+USTAWY Z DNIA 15 WRZEŚNIA 2022 R. O SZCZEGÓLNYCH ROZWIĄZANIACH
+W ZAKRESIE NIEKTÓRYCH ŹRÓDEŁ CIEPŁA W ZWIĄZKU Z SYTUACJĄ NA
+RYNKU PALIW1)
+Na podstawie art. 6 ust. 1 ustawy z dnia 15 września 2022 r. o szczególnych rozwiązaniach
+w zakresie niektórych źródeł ciepła w związku z sytuacją na rynku paliw (Dz. U. z 2023 r.
+poz. 1772, z późn. zm.), zwanej dalej „ustawą”, oświadczam, że
+…………………………………………………………………………………………………
+…………………………………………………………………………………………………
+…………………………………………………………………………………………………
+…………………………………………………………………………………………………
+…………………………………………………………………………………………………
+…………………………………………………………………………………………………:
+(dane odbiorcy ciepła2))
+
+spełnia warunki pozwalające uznać go za:3)
+
+podmiot udzielający świadczeń opieki zdrowotnej finansowanych ze środków
+publicznych, w zakresie, w jakim zużywa ciepło na potrzeby udzielania tych
+świadczeń,
+
+jednostkę organizacyjną pomocy społecznej w rozumieniu art. 6 pkt 5 ustawy z dnia
+12 marca 2004 r. o pomocy społecznej (Dz. U. z 2023 r. poz. 901, z późn. zm.),
+w zakresie, w jakim zużywa ciepło na potrzeby świadczenia pomocy społecznej,
+
+noclegownię albo ogrzewalnię, o których mowa w art. 48a ust. 3 albo 4 ustawy
+z dnia 12 marca 2004 r. o pomocy społecznej, w zakresie, w jakim zużywają ciepło
+na potrzeby podstawowej działalności,
+
+Dziennik Ustaw
+
+jednostkę organizacyjną wspierania rodziny i systemu pieczy zastępczej
+w rozumieniu art. 2 ust. 3 ustawy z dnia 9 czerwca 2011 r. o wspieraniu rodziny
+i systemie pieczy zastępczej (Dz. U. z 2023 r. poz. 1426, z późn. zm.), w zakresie,
+w jakim zużywa ciepło na potrzeby podstawowej działalności,
+
+podmiot systemu oświaty, o którym mowa w art. 2 ustawy z dnia 14 grudnia 2016 r. –
+Prawo oświatowe (Dz. U. z 2023 r. poz. 900, z późn. zm.), w zakresie, w jakim
+zużywa ciepło na potrzeby podstawowej działalności,
+
+podmiot tworzący system szkolnictwa wyższego i nauki, o którym mowa w art. 7
+ust. 1 pkt 1–7 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce
+(Dz. U. z 2023 r. poz. 742, z późn. zm.), w zakresie, w jakim zużywa ciepło na
+potrzeby podstawowej działalności,
+
+podmiot prowadzący żłobek lub klub dziecięcy, a także dziennego opiekuna,
+o których mowa w art. 2 ust. 1 ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi
+w wieku do lat 3 (Dz. U. z 2023 r. poz. 204, z późn. zm.), w zakresie, w jakim
+zużywają ciepło na potrzeby podstawowej działalności,
+
+kościół lub inny związek wyznaniowy, o których mowa w art. 2 pkt 1 ustawy z dnia
+17 maja 1989 r. o gwarancjach wolności sumienia i wyznania (Dz. U. z 2023 r. poz. 265),
+w zakresie, w jakim zużywają ciepło na potrzeby działalności niegospodarczej,
+
+podmiot prowadzący działalność kulturalną w rozumieniu art. 1 ust. 1 ustawy z dnia
+25 października 1991 r. o organizowaniu i prowadzeniu działalności kulturalnej
+(Dz. U. z 2020 r. poz. 194, z późn. zm.), w zakresie, w jakim zużywa ciepło na
+potrzeby tej działalności,
+
+podmiot prowadzący działalność archiwalną, o której mowa w art. 22 ustawy z dnia
+14 lipca 1983 r. o narodowym zasobie archiwalnym i archiwach (Dz. U. z 2020 r.
+poz. 164), w zakresie, w jakim zużywa ciepło na potrzeby tej działalności,
+
+ochotniczą straż pożarną w rozumieniu art. 1 ust. 1 ustawy z dnia 17 grudnia 2021 r.
+o ochotniczych strażach pożarnych (Dz. U. z 2023 r. poz. 194, z późn. zm.),
+w zakresie, w jakim zużywa ciepło na potrzeby realizacji zadań określonych w tej
+ustawie,
+
+placówkę zapewniającą całodobową opiekę osobom niepełnosprawnym, przewlekle
+chorym lub osobom w podeszłym wieku, o której mowa w art. 67 i art. 69 ustawy
+z dnia 12 marca 2004 r. o pomocy społecznej, w zakresie, w jakim zużywa ciepło na
+potrzeby podstawowej działalności,
+
+Poz. 2823
+
+Dziennik Ustaw
+
+m) rodzinny dom pomocy, o którym mowa w art. 52 ust. 2 ustawy z dnia 12 marca 2004 r.
+o pomocy społecznej, albo mieszkanie treningowe lub mieszkanie wspomagane4),
+o których mowa w art. 53 tej ustawy, w zakresie, w jakim zużywają ciepło na
+potrzeby podstawowej działalności,
+
+centrum integracji społecznej, o którym mowa w art. 3 ustawy z dnia 13 czerwca
+2003 r. o zatrudnieniu socjalnym (Dz. U. z 2022 r. poz. 2241), w zakresie, w jakim
+zużywa ciepło na potrzeby podstawowej działalności,
+
+klub integracji społecznej, o którym mowa w art. 18 ustawy z dnia 13 czerwca 2003 r.
+o zatrudnieniu socjalnym, w zakresie, w jakim zużywa ciepło na potrzeby
+podstawowej działalności,
+
+warsztat terapii zajęciowej w rozumieniu art. 10a ust. 1 ustawy z dnia 27 sierpnia
+1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób
+niepełnosprawnych (Dz. U. z 2023 r. poz. 100, z późn. zm.) albo zakład aktywności
+zawodowej, o którym mowa w art. 29 ust. 1 tej ustawy, w zakresie, w jakim zużywają
+ciepło na potrzeby podstawowej działalności,
+
+organizację pozarządową w rozumieniu art. 3 ust. 2 ustawy z dnia 24 kwietnia 2003 r.
+o działalności pożytku publicznego i o wolontariacie (Dz. U. z 2023 r. poz. 571) albo
+podmiot, o którym mowa w art. 3 ust. 3 tej ustawy, w zakresie, w jakim zużywają
+ciepło na potrzeby działalności pożytku publicznego,
+
+spółdzielnię socjalną w rozumieniu art. 2 ustawy z dnia 27 kwietnia 2006 r.
+o spółdzielniach socjalnych (Dz. U. z 2023 r. poz. 802), w zakresie, w jakim zużywa
+ciepło na potrzeby podstawowej działalności,
+
+związek zawodowy, o którym mowa w ustawie z dnia 23 maja 1991 r. o związkach
+zawodowych (Dz. U. z 2022 r. poz. 854), w zakresie, w jakim zużywa ciepło na
+potrzeby podstawowej działalności,
+
+jednostkę organizacyjną publicznej służby krwi, o której mowa w art. 4 ust. 3 pkt 2−4
+ustawy z dnia 22 sierpnia 1997 r. o publicznej służbie krwi (Dz. U. z 2023 r. poz. 318,
+z późn. zm.), w zakresie, w jakim zużywa ciepło na potrzeby podstawowej działalności,
+
+podmiot realizujący na rzecz jednostki samorządu terytorialnego zadania i usługi,
+w tym usługi świadczone w ogólnym interesie gospodarczym, z zakresu kultury
+fizycznej w rozumieniu art. 2 ust. 2 ustawy z dnia 25 czerwca 2010 r. o sporcie
+(Dz. U. z 2023 r. poz. 2048), w zakresie, w jakim zużywa ciepło na potrzeby tej
+działalności;
+
+Poz. 2823
+
+–– 45 ––
+
+Dziennik Ustaw
+
+Poz. 2823
+
+w chwili składania oświadczenia ma zawartą ze sprzedawcą ciepła umowę sprzedaży
+ciepła / nie ma zawartej ze sprzedawcą ciepła umowy sprzedaży ciepła3);
+
+na potrzeby, o których mowa w kolumnie VII w częściach 1–3 poniższej tabeli, będzie
+zużywać szacowaną na podstawie następujących danych ilość ciepła:
+
+Adres
+odbiorcy
+ciepła
+
+Nr umowy
+sprzedaży
+ciepła,
+o ile
+posiada
+
+Adresy
+Oznaczenie
+zasilanych
+punktu
+budynków pomiarowego lub
+nr licznika
+
+Data
+zmiany
+wielkości
+szacowanego
+udziału5)
+
+Szacowana ilość
+ciepła dostarczanego na potrzeby6), 7):
+
+część 1
+
+część 2
+
+część 38)
+
+podmiotów,
+o których
+mowa
+w art. 4
+ust. 1 pkt 4
+ustawy
+
+gospodarstw
+domowych
+w lokalach
+mieszkalnych i na
+potrzeby
+części
+wspólnych
+budynków
+wielolokalowych
+
+inne niż
+określone
+w części 1
+i części 2
+
+Jestem świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia
+wynikającej z art. 233 § 6 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny.
+………………………. …………….
+Miejscowość
+
+Data
+
+……………………………………………..
+Podpis9)
+
+Dziennik Ustaw
+
+O b j a ś n i e n i a:
+Niniejsze oświadczenie jest składane sprzedawcy ciepła, z którym odbiorca ciepła zawiera albo ma zawartą
+umowę sprzedaży ciepła.
+Należy podać: nazwę firmy, pod którą działa odbiorca ciepła, adres siedziby odbiorcy ciepła oraz, o ile je
+posiada: adres e-mail, numer telefonu odbiorcy ciepła, numer identyfikacji podatkowej (NIP) i numer
+REGON.
+Właściwe podkreślić.
+Zgodnie z art. 10 pkt 5 ustawy z dnia 28 lipca 2023 r. o zmianie ustawy o pomocy społecznej oraz
+niektórych innych ustaw (Dz. U. poz. 1693) dotyczy także mieszkania chronionego prowadzonego w dniu
+wejścia w życie tej ustawy, która co do zasady weszła w życie z dniem 1 listopada 2023 r., do dnia jego
+przekształcenia w mieszkanie treningowe lub mieszkanie wspomagane, nie dłużej jednak niż przez okres
+6 miesięcy od dnia 1 listopada 2023 r.
+W przypadku braku zmiany wielkości szacowanego udziału należy wpisać datę początkową
+obowiązywania możliwości stosowania średniej ceny wytwarzania ciepła z rekompensatą.
+Określenie szacowanej ilości ciepła jest dokonywane przez odbiorcę zgodnie z zasadami określonymi
+w art. 45a ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne (Dz. U. z 2022 r. poz. 1385, z późn.
+zm.) lub z uwzględnieniem powierzchni lokali mieszkalnych i użytkowych, charakteru prowadzonej w nich
+działalności oraz posiadanych danych historycznych.
+Udział procentowy szacowanej ilości ciepła pobranego z danego punktu pomiarowego.
+Szacowana w tej części ilość i udział dostarczanego ciepła dotyczy ciepła dostarczanego na potrzeby
+jednostek lub podmiotów, które nie mają umowy zawartej bezpośrednio ze sprzedawcą ciepła.
+Należy złożyć podpis własnoręczny, kwalifikowany podpis elektroniczny, podpis zaufany albo podpis
+osobisty osoby uprawnionej do reprezentowania podmiotów składających oświadczenie.
+
+Poz. 2823

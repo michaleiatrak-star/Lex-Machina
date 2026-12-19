@@ -1,0 +1,226 @@
+ŹRÓDŁO: Dz.U. 2019 poz. 885 (ELI DU/2019/885) - tekst jednolity; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2019/885/text.pdf
+SHA-256 PDF: 20f7768c792dbaf31709374bbfe3adc6b644429127257d5ad19a9c51c4663b39
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2019/885; wzory_urzedowe.py sprawdz --online)
+
+Krzysztof Madej
+Data:
+2019.05.13
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 13 maja 2019 r.
+Poz. 885
+OBWIESZCZENIE
+MINISTRA ZDROWIA
+z dnia 23 kwietnia 2019 r.
+w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Zdrowia w sprawie szczegółowych zasad
+i trybu przyznawania nagrody rocznej osobom kierującym niektórymi podmiotami prawnymi
+oraz wzoru wniosku o przyznanie nagrody rocznej
+1. Na podstawie art. 16 ust. 3 ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych
+aktów prawnych (Dz. U. z 2017 r. poz. 1523 oraz z 2018 r. poz. 2243) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst rozporządzenia Ministra Zdrowia z dnia 29 czerwca 2005 r. w sprawie szczegółowych zasad i trybu przyznawania nagrody rocznej osobom kierującym niektórymi podmiotami prawnymi oraz wzoru wniosku o przyznanie nagrody rocznej (Dz. U. poz. 1125), z uwzględnieniem zmian wprowadzonych rozporządzeniem Ministra Zdrowia z dnia 4 sierpnia 2017 r. zmieniającym rozporządzenie w sprawie szczegółowych zasad i trybu przyznawania nagrody rocznej osobom
+kierującym niektórymi podmiotami prawnymi oraz wzoru wniosku o przyznanie nagrody rocznej (Dz. U. poz. 1563).
+2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity rozporządzenia nie obejmuje § 2 i § 3 rozporządzenia Ministra Zdrowia z dnia 4 sierpnia 2017 r. zmieniającego rozporządzenie w sprawie szczegółowych zasad i trybu
+przyznawania nagrody rocznej osobom kierującym niektórymi podmiotami prawnymi oraz wzoru wniosku o przyznanie
+nagrody rocznej (Dz. U. poz. 1563), które stanowią:
+„§ 2. W sprawach dotyczących przyznania nagrody rocznej osobom kierującym niektórymi podmiotami prawnymi, rozpatrywanych, a niezakończonych przed dniem wejścia w życie niniejszego rozporządzenia, stosuje się przepisy
+rozporządzenia zmienianego w § 1, w brzmieniu nadanym niniejszym rozporządzeniem.
+§ 3. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.”.
+Minister Zdrowia: wz. J. Szczurek-Żelazko
+
+Dziennik Ustaw
+
+Poz. 885
+Załącznik do obwieszczenia Ministra Zdrowia
+z dnia 23 kwietnia 2019 r. (poz. 885)
+
+ROZPORZĄDZENIE
+MINISTRA ZDROWIA 1)
+z dnia 29 czerwca 2005 r.
+w sprawie szczegółowych zasad i trybu przyznawania nagrody rocznej osobom kierującym niektórymi
+podmiotami prawnymi oraz wzoru wniosku o przyznanie nagrody rocznej
+Na podstawie art. 10 ust. 8 ustawy z dnia 3 marca 2000 r. o wynagradzaniu osób kierujących niektórymi podmiotami
+prawnymi (Dz. U. z 2018 r. poz. 1252 i 2215 oraz z 2019 r. poz. 492 i 534) zarządza się, co następuje:
+§ 1. Rozporządzenie określa:
+1)2) szczegółowe zasady i tryb przyznawania nagrody rocznej osobom, o których mowa w art. 2 pkt 1, 2, 4 i 10 ustawy
+z dnia 3 marca 2000 r. o wynagradzaniu osób kierujących niektórymi podmiotami prawnymi, zwanej dalej „ustawą”,
+zatrudnionym w podmiotach, dla których minister właściwy do spraw zdrowia jest organem założycielskim, nadzorującym lub organem, który utworzył dany podmiot;
+
+wzór wniosku statutowego organu nadzorczego o przyznanie nagrody rocznej kierownikom podmiotów, o których
+mowa w art. 1 pkt 2 ustawy.
+§ 2. Użyte w rozporządzeniu określenia oznaczają:
+
+1)3) podmiot – jednostkę organizacyjną wymienioną w art. 1 pkt 2, 8, 9, 12 i 16 ustawy;
+
+uprawniony – osobę, o której mowa w § 1 pkt 1;
+
+rok obrotowy – rok obrotowy w rozumieniu przepisów ustawy z dnia 29 września 1994 r. o rachunkowości (Dz. U.
+z 2019 r. poz. 351), poprzedzający rok, w którym przyznaje się nagrodę roczną.
+
+§ 3. 1. Przy przyznawaniu nagrody rocznej, organ lub osoba właściwa do przyznania nagrody rocznej, dokonuje oceny
+podmiotu z uwzględnieniem specyfikacji zadań w zakresie ochrony zdrowia wykonywanych przez te podmioty.
+2. Nagroda roczna może być przyznana uprawnionemu, jeżeli podmiot, który udziela świadczeń zdrowotnych:
+
+efektywnie realizował zadania i cele statutowe;
+
+planowo realizował zadania, inne niż określone w pkt 1, nałożone na podmiot w danym roku obrotowym;
+
+uzyskał zatwierdzenie sprawozdania finansowego za rok obrotowy lub złożył w terminie określonym w odrębnych
+przepisach prawidłowo sporządzone sprawozdanie finansowe.
+3. Nagroda roczna może być przyznana uprawnionemu, jeżeli podmiot, który nie udziela świadczeń zdrowotnych:
+
+poprawił wyniki finansowe, w szczególności poprzez zmniejszenie straty, wzrost zysku, obniżenie poziomu kosztów
+działalności, poprawę płynności finansowej;
+
+efektywnie realizował zadania i cele statutowe;
+
+planowo realizował zadania, inne niż określone w pkt 2, nałożone na podmiot w danym roku obrotowym;
+
+uzyskał zatwierdzenie sprawozdania finansowego za rok obrotowy lub złożył w terminie określonym w odrębnych
+przepisach prawidłowo sporządzone sprawozdanie finansowe.
+
+Minister Zdrowia kieruje działem administracji rządowej – zdrowie, na podstawie § 1 ust. 2 rozporządzenia Prezesa Rady Ministrów
+z dnia 10 stycznia 2018 r. w sprawie szczegółowego zakresu działania Ministra Zdrowia (Dz. U. poz. 95).
+W brzmieniu ustalonym przez § 1 pkt 1 rozporządzenia Ministra Zdrowia z dnia 4 sierpnia 2017 r. zmieniającego rozporządzenie
+w sprawie szczegółowych zasad i trybu przyznawania nagrody rocznej osobom kierującym niektórymi podmiotami prawnymi oraz
+wzoru wniosku o przyznanie nagrody rocznej (Dz. U. poz. 1563), które weszło w życie z dniem 6 września 2017 r.
+W brzmieniu ustalonym przez § 1 pkt 2 lit. a rozporządzenia, o którym mowa w odnośniku 2.
+
+Dziennik Ustaw
+
+Poz. 885
+
+4. Przepisu ust. 3 pkt 1 nie stosuje się do jednostek budżetowych.
+5. Nagroda roczna może być przyznana w przypadku, gdy nie spowoduje to pogorszenia sytuacji finansowej podmiotu.
+6. (uchylony).4)
+7. Nagroda roczna może być przyznana jedynie uprawnionemu, który zajmował stanowisko albo pełnił funkcję przez
+cały rok obrotowy i w tym okresie nie naruszył obowiązków pracowniczych, dyscypliny finansów publicznych, albo z którym nie rozwiązano umowy o pracę bez wypowiedzenia z jego winy lub nie rozwiązano umowy o zarządzanie, albo którego
+nie odwołano z zajmowanego stanowiska albo pełnionej funkcji z przyczyn stanowiących podstawę rozwiązania umowy
+o pracę bez wypowiedzenia z winy pracownika.
+8. W przypadku zmiany formy organizacyjno-prawnej podmiotu, związanej w szczególności z połączeniem lub podziałem albo zmianą formy zarzadzania nim, wypłata nagrody rocznej za zakończony rok obrotowy może nastąpić, o ile uprawniony zajmował stanowisko albo pełnił funkcję zarówno przed, jak i po zmianie formy organizacyjno-prawnej podmiotu.
+§ 4.5) Organem lub osobą właściwą do przyznania nagrody rocznej jest:
+
+dla kierowników podmiotów, o których mowa w § 1 pkt 1 – minister właściwy do spraw zdrowia;
+
+dla zastępców kierowników i głównych księgowych – osoba właściwa dla nich w sprawach czynności z zakresu prawa
+pracy.
+§ 5. 1. Nagroda roczna przyznawana jest na wniosek, z zastrzeżeniem ust. 2.
+2.6) Nie wymaga wniosku przyznanie nagrody rocznej zastępcom kierowników i głównym księgowym.
+
+§ 6. 1. Przyznanie nagrody rocznej kierownikom podmiotów, o których mowa w art. 1 pkt 2 ustawy, wymaga złożenia
+wniosku, którego wzór określa załącznik do rozporządzenia.
+2. Wniosek, o którym mowa w ust. 1, zawiera:
+
+datę wniosku;
+
+nazwę podmiotu i jego siedzibę;
+
+wskazanie wnioskodawcy;
+
+oznaczenie adresata wniosku;
+
+imię (imiona) i nazwisko uprawnionego;
+
+stanowisko zajmowane przez uprawnionego wraz z zakresem pełnionych obowiązków;
+
+datę rozpoczęcia pracy w podmiocie;
+
+datę powierzenia zajmowanego stanowiska;
+
+wysokość przeciętnego wynagrodzenia uprawnionego za okres wnioskowany;
+
+10) proponowaną wysokość nagrody rocznej wraz z uzasadnieniem jej wysokości;
+11) przesłanki przyznania nagrody rocznej wraz z uzasadnieniem;
+12) opis wpływu wypłaty nagrody rocznej na sytuację finansową podmiotu;
+13) załączniki do wniosku, o których mowa w ust. 3;
+14) podpis wnioskodawcy.
+3. Do wniosku należy dołączyć załączniki, o ile nie są w posiadaniu organu lub osoby właściwej do przyznania nagrody
+rocznej, a w szczególności:
+
+sprawozdanie finansowe podmiotu za rok obrotowy;
+
+dokument zatwierdzający sprawozdanie finansowe podmiotu;
+
+Przez § 1 pkt 3 rozporządzenia, o którym mowa w odnośniku 2.
+W brzmieniu ustalonym przez § 1 pkt 4 rozporządzenia, o którym mowa w odnośniku 2.
+W brzmieniu ustalonym przez § 1 pkt 5 rozporządzenia, o którym mowa w odnośniku 2.
+
+Dziennik Ustaw
+
+Poz. 885
+
+3)7) oświadczenie o braku istnienia okoliczności skutkujących pogorszeniem sytuacji finansowej podmiotu, w przypadku
+przyznania nagrody rocznej;
+nio:
+
+uchwałę właściwego organu w sprawie przyznania uprawnionemu nagrody rocznej.
+§ 7.8) Z wnioskiem o przyznanie nagrody rocznej dla uprawnionych, o których mowa w § 1 pkt 1, występują odpowied-
+
+dla kierowników podmiotów, o których mowa w art. 1 pkt 2, 8 i 12 ustawy – dyrektor właściwego merytorycznie departamentu urzędu obsługującego ministra właściwego do spraw zdrowia;
+
+dla kierowników podmiotów, o których mowa w art. 1 pkt 9 ustawy – rada naukowa;
+
+dla kierowników podmiotów, o których mowa w art. 1 pkt 16 ustawy – rada społeczna podmiotu, a w przypadku jej
+braku – dyrektor właściwego merytorycznie departamentu urzędu obsługującego ministra właściwego do spraw zdrowia
+
+– w terminie 6 miesięcy od dnia zatwierdzenia sprawozdania finansowego podmiotu za rok obrotowy lub złożenia prawidłowo sporządzonego sprawozdania finansowego przez podmiot.
+§ 8. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia9).
+
+W brzmieniu ustalonym przez § 1 pkt 6 rozporządzenia, o którym mowa w odnośniku 2.
+W brzmieniu ustalonym przez § 1 pkt 7 rozporządzenia, o którym mowa w odnośniku 2.
+Rozporządzenie zostało ogłoszone w dniu 20 lipca 2005 r.
+
+Dziennik Ustaw
+
+Poz. 885
+Załącznik do rozporządzenia Ministra Zdrowia
+z dnia 29 czerwca 2005 r.
+
+WZÓR
+Wniosek o przyznanie nagrody rocznej za rok …
+.....................................................
+..................................................................
+
+(miejscowość, data)
+
+..................................................................
+(nazwa i siedziba podmiotu)
+
+..................................................................
+..................................................................
+(wnioskodawca)
+
+.....................................................
+(adresat wniosku)
+
+1. Imię (imiona) i nazwisko uprawnionego ................................................................................................................................
+2. Stanowisko zajmowane przez uprawnionego wraz z zakresem pełnionych obowiązków .....................................................
+..................................................................................................................................................................................................
+..................................................................................................................................................................................................
+3. Data rozpoczęcia pracy w podmiocie .....................................................................................................................................
+4. Data powierzenia zajmowanego stanowiska ..........................................................................................................................
+5. Wysokość przeciętnego wynagrodzenia uprawnionego za okres wnioskowany ...................................................................
+..................................................................................................................................................................................................
+6. Proponowana wysokość nagrody rocznej wraz z uzasadnieniem jej wysokości ...................................................................
+..................................................................................................................................................................................................
+..................................................................................................................................................................................................
+..................................................................................................................................................................................................
+7. Przesłanki przyznania nagrody rocznej wraz z uzasadnieniem ..............................................................................................
+..................................................................................................................................................................................................
+..................................................................................................................................................................................................
+
+Dziennik Ustaw
+
+Poz. 885
+
+8. Opis wpływu wypłaty nagrody rocznej na sytuację finansową podmiotu .............................................................................
+..................................................................................................................................................................................................
+..................................................................................................................................................................................................
+..................................................................................................................................................................................................
+9. Załączniki do wniosku (zgodnie z § 6 ust. 3 rozporządzenia): ...............................................................................................
+..................................................................................................................................................................................................
+..................................................................................................................................................................................................
+
+.....................................................
+(podpis wnioskodawcy)

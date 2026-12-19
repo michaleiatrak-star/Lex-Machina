@@ -1,0 +1,115 @@
+ŹRÓDŁO: Dz.U. 2016 poz. 1072 (ELI DU/2016/1072) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2016/1072/text.pdf
+SHA-256 PDF: 53878c9d7284bc8e71dd657aaaf95d81944812ff46159138851191b454f08e69
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2016/1072; wzory_urzedowe.py sprawdz --online)
+
+Marek Głuch
+
+DZIENNIK USTAW
+
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 21 lipca 2016 r.
+Poz. 1072
+
+ROZPORZĄDZENIE
+MINISTRA INFRASTRUKTURY I BUDOWNICTWA 1)
+
+z dnia 8 lipca 2016 r.
+
+w sprawie wymagań funkcjonalnych i wymogów technicznych blokady alkoholowej oraz wzoru dokumentu
+potwierdzającego kalibrację blokady alkoholowej2)
+Na podstawie art. 66 ust. 1g ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym (Dz. U. z 2012 r. poz. 1137,
+z późn. zm.3)) zarządza się, co następuje:
+§ 1. Blokada alkoholowa powinna spełniać wymagania funkcjonalne  i wymogi techniczne zgodne z aktualnym poziomem wiedzy inżynierskiej. Aktualny poziom wiedzy inżynierskiej jest opisany w następujących normach przenoszących
+zharmonizowane normy europejskie:
+
+Polskiej Normie PN-EN 50436-1: Blokady alkoholowe. Metody badania i wymagania dotyczące parametrów. Część 1:
+Urządzenia przeciwdziałające prowadzeniu pojazdów przez nietrzeźwych kierowców;
+
+Polskiej Normie PN-EN 50436-2: Blokady alkoholowe. Metody badania i wymagania dotyczące parametrów. Część 2:
+Urządzenia podstawowego zapobiegania mające ustnik i mierzące zawartość alkoholu w wydychanym powietrzu.
+
+§ 2. Wzór dokumentu potwierdzającego kalibrację blokady alkoholowej określa załącznik do rozporządzenia.
+§ 3. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.
+
+Minister Infrastruktury i Budownictwa: A. Adamczyk
+
+Minister Infrastruktury i Budownictwa kieruje działem administracji rządowej – transport, na podstawie § 1 ust. 2 pkt 3 rozporządzenia Prezesa Rady Ministrów z dnia 17 listopada 2015 r. w sprawie szczegółowego zakresu działania Ministra Infrastruktury i Budownictwa (Dz. U. poz. 1907 i 2094).
+Niniejsze rozporządzenie zostało notyfikowane Komisji Europejskiej w dniu 11 marca 2016 r., pod numerem 2016/123/PL, zgodnie
+z § 4 rozporządzenia Rady Ministrów z dnia 23 grudnia 2002 r. w sprawie sposobu funkcjonowania krajowego systemu notyfikacji
+norm i aktów prawnych (Dz. U. poz. 2039 oraz z 2004 r. poz. 597), które wdraża dyrektywę (UE) 2015/1535 Parlamentu Europejskiego i Rady z dnia 9 września  2015 r. ustanawiającą procedurę udzielania informacji w dziedzinie przepisów technicznych oraz
+zasad dotyczących usług społeczeństwa informacyjnego (ujednolicenie) (Dz. Urz. UE L 241 z 17.09.2015, str. 1).
+Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2012 r. poz. 1448, z 2013 r. poz. 700, 991, 1446 i 1611,
+z 2014 r. poz. 312, 486, 529, 768, 822 i 970, z 2015 r. poz. 211, 541, 591, 933, 1038, 1045, 1273, 1326, 1335, 1359, 1649, 1830,
+1844, 1893, 2183 i 2281 oraz z 2016 r. poz. 266 i 352.
+
+Załącznik do rozporządzenia
+Ministra Infrastruktury i Budownictwa
+Poz. 1072
+
+Dziennik Ustaw
+
+zZałącznik
+dnia 8 lipca
+2016 r. (poz. ……)
+do rozporządzenia Ministra Infrastruktury
+WZÓR
+WZÓR
+
+i Budownictwa z dnia 8 lipca 2016 r. (poz. 1072)
+
+Dokument potwierdzający kalibrację blokady alkoholowej1)
+
+(nazwa producenta lub jego upoważnionego przedstawiciela wykonującego kalibrację)
+
+Właściciel pojazdu
+
+(imię i nazwisko lub nazwa
+właściciela pojazdu)
+………………………........
+
+Data kalibracji
+Producent
+urządzenia
+
+Typ urządzenia
+
+……………………………
+
+Numer dokumentu
+
+……………………………
+
+Numer seryjny
+urządzenia
+
+(adres właściciela pojazdu)
+
+Data ważności
+kalibracji od dnia
+wystawienia
+
+……………………………
+……………………………
+
+……………………………
+
+Numer VIN albo
+numer nadwozia,
+podwozia lub ramy
+pojazdu
+
+Przyrząd spełnia wymagania/nie spełnia wymagań2) § 1 rozporządzenia Ministra Infrastruktury
+i Budownictwa z dnia 8 lipca 2016 r. w sprawie wymagań funkcjonalnych i wymogów
+technicznych blokady alkoholowej oraz wzoru dokumentu potwierdzającego kalibrację blokady
+alkoholowej (Dz. U. poz. 1072)
+
+…………………… ………………………………….. …………………………………….
+(miejscowość, data) (imię i nazwisko, stanowisko osoby
+(podpis)
+wykonującej kalibrację)
+
+Dokument powinien być sporządzony na papierze z zabezpieczeniem w postaci kolorowej grafiki lub znaku
+wodnego, odpowiadającym znakowi producenta urządzenia lub jego upoważnionego przedstawiciela.
+Niepotrzebne skreślić.

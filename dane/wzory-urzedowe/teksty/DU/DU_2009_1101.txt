@@ -1,0 +1,93 @@
+ŹRÓDŁO: Dz.U. 2009 poz. 1101 (ELI DU/2009/1101) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2009/1101/text.pdf
+SHA-256 PDF: 2561c9ce04db3938212600a6d4ab41dac8f482ffd2fddfddc6207be1cfdb7031
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2009/1101; wzory_urzedowe.py sprawdz --online)
+
+Dziennik Ustaw Nr 133
+
+Mariusz
+Lachowski
+2009.08.21
+14:12:32
++02'00'
+
+— 9721 —
+
+Poz. 1101
+
+1101
+ROZPORZÑDZENIE MINISTRA ZDROWIA1)
+z dnia 18 sierpnia 2009 r.
+
+———————
+1) Minister Zdrowia kieruje dzia∏em administracji rzàdowej
+
+§ 2. Wzór wniosku w sprawie zmiany poziomu lub
+sposobu finansowania Êwiadczenia gwarantowanego
+lub warunków jego realizacji jest okreÊlony w za∏àczniku nr 2 do rozporzàdzenia.
+§ 3. Rozporzàdzenie wchodzi w ˝ycie z dniem
+31 sierpnia 2009 r.
+Minister Zdrowia: w z. J. Szulc
+
+— zdrowie, na podstawie § 1 ust. 2 rozporzàdzenia Prezesa Rady Ministrów z dnia 16 listopada 2007 r. w sprawie
+szczegó∏owego zakresu dzia∏ania Ministra Zdrowia (Dz. U.
+Nr 216, poz. 1607).
+2) Zmiany tekstu jednolitego wymienionej ustawy zosta∏y
+og∏oszone w Dz. U. z 2008 r. Nr 216, poz. 1367, Nr 225,
+poz. 1486, Nr 227, poz. 1505, Nr 234, poz. 1570 i Nr 237,
+poz. 1654 oraz z 2009 r. Nr 6, poz. 33, Nr 22, poz. 120, Nr 26,
+poz. 157, Nr 38, poz. 299, Nr 92, poz. 753, Nr 97, poz. 800,
+Nr 98, poz. 817, Nr 111, poz. 918 i Nr 118, poz. 989.
+
+§ 1. Wzór wniosku w sprawie usuni´cia Êwiadczenia opieki zdrowotnej z wykazu Êwiadczeƒ gwarantowanych jest okreÊlony w za∏àczniku nr 1 do rozporzàdzenia.
+
+Na podstawie art. 31k ustawy z dnia 27 sierpnia
+2004 r. o Êwiadczeniach opieki zdrowotnej finansowanych ze Êrodków publicznych (Dz. U. z 2008 r. Nr 164,
+poz. 1027, z póên. zm.2)) zarzàdza si´, co nast´puje:
+
+w sprawie wzorów wniosków w sprawie usuni´cia danego Êwiadczenia opieki zdrowotnej z wykazu
+Êwiadczeƒ gwarantowanych lub zmiany poziomu lub sposobu finansowania Êwiadczenia gwarantowanego
+lub warunków jego realizacji
+
+Dziennik Ustaw Nr 133
+
+— 9722 —
+
+Poz. 1101
+Za∏àczniki do rozporzàdzenia Ministra Zdrowia
+z dnia 18 sierpnia 2009 r. (poz. 1101)
+
+Za∏àcznik nr 1
+
+WZÓR
+
+— 9723 —
+
+Poz. 1101
+
+Dziennik Ustaw Nr 133
+
+ObjaÊnienia:
+* Wype∏nia Agencja Oceny Technologii Medycznych.
+** Podmiot, o którym mowa w art. 31e ust. 2 ustawy z dnia 27 sierpnia 2004 r. o Êwiadczeniach opieki zdrowotnej finansowanych ze Êrodków publicznych (Dz. U. z 2008 r. Nr 164, poz. 1027, z póên. zm.).
+
+Dziennik Ustaw Nr 133
+
+— 9724 —
+
+Poz. 1101
+Za∏àcznik nr 2
+
+WZÓR
+
+— 9725 —
+
+Poz. 1101
+
+Dziennik Ustaw Nr 133
+
+ObjaÊnienia:
+* Wype∏nia Agencja Oceny Technologii Medycznych.
+** Niepotrzebne skreÊliç.
+*** Podmiot, o którym mowa w art. 31e ust. 2 ustawy z dnia 27 sierpnia 2004 r. o Êwiadczeniach opieki zdrowotnej finansowanych ze Êrodków publicznych (Dz. U. z 2008 r. Nr 164, poz. 1027, z póên. zm.).

@@ -1,0 +1,248 @@
+ŹRÓDŁO: Dz.U. 2023 poz. 247 (ELI DU/2023/247) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2023/247/text.pdf
+SHA-256 PDF: 4549d9520e4b6407accff2676836f3c8a59d8999eccb2ad9224e8bb0282e1823
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2023/247; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 7 lutego 2023 r.
+Poz. 247
+ROZPORZĄDZENIE
+MINISTRA INFRASTRUKTURY 1)
+z dnia 1 lutego 2023 r.
+w sprawie określenia wzoru informacji w sprawie opłaty paliwowej
+Na podstawie art. 37o ust. 4 ustawy z dnia 27 października 1994 r. o autostradach płatnych oraz o Krajowym Funduszu
+Drogowym (Dz. U. z 2022 r. poz. 2483 i 2707) zarządza się, co następuje:
+§ 1. Określa się wzór informacji w sprawie opłaty paliwowej, stanowiący załącznik do rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie z dniem 13 lutego 2023 r.2)
+Minister Infrastruktury: A. Adamczyk
+
+Minister Infrastruktury kieruje działem administracji rządowej – transport, na podstawie § 1 ust. 2 pkt 2 rozporządzenia Prezesa Rady
+Ministrów z dnia 18 listopada 2019 r. w sprawie szczegółowego zakresu działania Ministra Infrastruktury (Dz. U. z 2021 r. poz. 937).
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Infrastruktury z dnia 30 lipca 2021 r. w sprawie określenia
+wzoru informacji dotyczącej opłaty paliwowej (Dz. U. poz. 1490), które traci moc z dniem 13 lutego 2023 r. w związku z wejściem
+w życie art. 3 ustawy z dnia 9 grudnia 2021 r. o zmianie ustawy o podatku akcyzowym oraz niektórych innych ustaw (Dz. U.
+poz. 2427 oraz z 2022 r. poz. 2707).
+
+Dziennik Ustaw
+
+Poz. 247
+Załącznik do rozporządzenia Ministra Infrastruktury
+z dnia 1 lutego 2023 r. (Dz. U. poz. 247)
+
+WZÓR
+WZÓR
+
+Załącznik do rozporządzenia Ministra Infrastruktury
+z dnia 1 lutego 2023 r. (poz.
+
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA ORGAN. WYPEŁNIAĆ NA MASZYNIE, KOMPUTEROWO LUB RĘCZNIE, DUŻYMI, DRUKOWANYMI LITERAMI,
+CZARNYM LUB NIEBIESKIM KOLOREM.
+
+1. Identyfikator podatkowy NIP / numer PESEL(niepotrzebne skreślić) składającego1)
+
+2. Nr dokumentu
+
+3. Status
+
+OPAL
+INFORMACJA W SPRAWIE OPŁATY PALIWOWEJ
+
+4. Miesiąc
+
+5. Rok
+
+Podstawa prawna:
+
+Art. 37o ust. 1 ustawy z dnia 27 października 1994 r. o autostradach płatnych oraz o Krajowym Funduszu Drogowym (Dz. U. z 2022 r.
+poz. 2483, z późn. zm.).
+
+Termin składania:
+
+a) do 25. dnia miesiąca następującego po miesiącu, w którym powstał obowiązek zapłaty – w przypadku producenta paliw silnikowych
+lub gazu, podmiotu dokonującego nabycia wewnątrzwspólnotowego w rozumieniu przepisów o podatku akcyzowym paliw silnikowych
+lub gazu oraz innego podmiotu podlegającego na podstawie przepisów o podatku akcyzowym obowiązkowi podatkowemu w zakresie
+podatku akcyzowego od paliw silnikowych lub gazu z innego tytułu niż import,
+b) 10 dni od dnia powstania obowiązku zapłaty – w przypadku uprawnionego odbiorcy dokonującego nabycia wewnątrzwspólnotowego
+wyrobów akcyzowych poza procedurą zawieszenia poboru akcyzy w rozumieniu przepisów o podatku akcyzowym,
+c) określony dla należności celnych – w przypadku importera paliw silnikowych lub gazu oraz innego podmiotu podlegającego na
+podstawie przepisów o podatku akcyzowym obowiązkowi podatkowemu w zakresie podatku akcyzowego od paliw silnikowych lub gazu
+z tytułu importu.
+
+Miejsce składania:
+
+a) urząd skarbowy, przy pomocy którego wykonuje swoje zadania naczelnik urzędu skarbowego właściwy miejscowo w sprawach
+podatku akcyzowego – w przypadku producenta paliw silnikowych lub gazu, podmiotu dokonującego nabycia wewnątrzwspólnotowego
+w rozumieniu przepisów o podatku akcyzowym paliw silnikowych lub gazu, uprawnionego odbiorcy dokonującego nabycia
+wewnątrzwspólnotowego wyrobów akcyzowych poza procedurą zawieszenia poboru akcyzy w rozumieniu przepisów o podatku
+akcyzowym oraz innego podmiotu podlegającego na podstawie przepisów o podatku akcyzowym obowiązkowi podatkowemu w zakresie
+podatku akcyzowego od paliw silnikowych lub gazu z innego tytułu niż import,
+b) urząd celno-skarbowy, przy pomocy którego wykonuje swoje zadania naczelnik urzędu celno-skarbowego właściwy ze względu na
+miejsce powstania długu celnego – w przypadku importera paliw silnikowych lub gazu oraz innego podmiotu podlegającego na podstawie
+przepisów o podatku akcyzowym obowiązkowi podatkowemu w zakresie podatku akcyzowego od paliw silnikowych lub gazu z tytułu
+importu.
+
+A. WŁAŚCIWY ORGAN I CEL SKŁADANIA INFORMACJI
+6. Naczelnik urzędu skarbowego/celno-skarbowego (niepotrzebne skreślić):
+7. Cel złożenia formularza (zaznaczyć właściwy kwadrat):
+
+❑1. złożenie informacji
+
+❑ 2. korekta informacji
+
+B. DANE SKŁADAJĄCEGO
+
+B.1. DANE IDENTYFIKACYJNE
+8. Rodzaj składającego (zaznaczyć właściwy kwadrat):
+
+❑1. składający niebędący osobą fizyczną ❑ 2. osoba fizyczna
+
+9. Nazwa pełna2) / Nazwisko, pierwsze imię3)
+
+B.2. ADRES SIEDZIBY2) / ADRES ZAMIESZKANIA3)
+10. Kraj
+
+11. Województwo
+
+13. Gmina
+
+14. Ulica
+
+12. Powiat
+15. Nr domu
+
+17. Miejscowość
+
+16. Nr lokalu
+
+18. Kod pocztowy
+
+C. WYSOKOŚĆ OPŁATY PALIWOWEJ
+Opłata paliwowa do zapłaty
+
+Kwota z poz. 116
+
+OPAL(2)
+
+101.
+
+109.
+
+100.
+
+108.
+
+110.
+
+102.
+
+Ośmiocyfrowy kod CN
+
+111.
+
+103.
+
+Podstawa obliczenia
+wysokości opłaty
+paliwowej5)
+
+112.
+
+104.
+
+Stawka opłaty paliwowej
+
+116.
+
+113.
+
+105.
+
+Opłata paliwowa6)
+
+114.
+
+106.
+
+Numer e-SAD7)
+
+115.
+
+107.
+
+Numer GRN8)
+
+OPAL(2)
+
+Data powstania obowiązku
+zapłaty opłaty paliwowej4)
+
+Nazwa wyrobów
+podlegających opłacie
+paliwowej
+
+Dziennik Ustaw
+
+Razem:
+
+D. OBLICZENIE WYSOKOŚCI OPŁATY PALIWOWEJ
+
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA ORGAN. WYPEŁNIAĆ NA MASZYNIE, KOMPUTEROWO LUB RĘCZNIE, DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+Poz. 247
+
+Dziennik Ustaw
+
+Poz. 247
+
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA ORGAN. WYPEŁNIAĆ NA MASZYNIE, KOMPUTEROWO LUB RĘCZNIE, DUŻYMI, DRUKOWANYMI LITERAMI,
+CZARNYM LUB NIEBIESKIM KOLOREM
+
+E. PODPIS SKŁADAJĄCEGO LUB OSOBY REPREZENTUJĄCEJ SKŁADAJĄCEGO
+117. Imię
+
+118. Nazwisko
+
+119. Podpis składającego lub osoby reprezentującej składającego
+120. Data wypełnienia informacji (dzień – miesiąc – rok)
+
+121. Numer telefonu i adres e-mail składającego lub osoby reprezentującej składającego (pole nieobowiązkowe)
+
+F. ADNOTACJE ORGANU
+
+W przypadku informacji złożonej w postaci elektronicznej wypełnienie pól 122, 123 i 124 jest nieobowiązkowe.
+122. Uwagi organu
+
+123. Identyfikator przyjmującego formularz
+
+124. Podpis przyjmującego formularz
+
+Objaśnienia
+Numer PESEL należy podać w przypadku składającego będącego osobą fizyczną objętą rejestrem PESEL nieprowadzącą działalności
+gospodarczej lub niebędącą zarejestrowanym podatnikiem podatku od towarów i usług.
+Dotyczy składających niebędących osobami fizycznymi.
+Dotyczy składających będących osobami fizycznymi.
+Datę powstania obowiązku zapłaty opłaty paliwowej wpisuje uprawniony odbiorca dokonujący nabycia wewnątrzwspólnotowego
+wyrobów akcyzowych poza procedurą zawieszenia poboru akcyzy w rozumieniu przepisów o podatku akcyzowym.
+Podstawę obliczenia wysokości opłaty paliwowej podaje się w tysiącach litrów albo tysiącach kilogramów, z dokładnością do trzech
+miejsc po przecinku.
+Kwoty opłaty paliwowej zaokrągla się do pełnych złotych w ten sposób, że końcówki kwot wynoszące mniej niż 50 groszy pomija się,
+a końcówki kwot wynoszące 50 i więcej groszy podwyższa się do pełnych złotych – zgodnie z art. 63 § 1 ustawy z dnia 29 sierpnia
+1997 r. – Ordynacja podatkowa (Dz. U. z 2022 r. poz. 2651, z późn. zm.).
+Należy wpisać numer referencyjny nadany przez system EMCS PL2 dla elektronicznego uproszczonego dokumentu administracyjnego
+(e-SAD). Kolumnę wypełnia się w przypadku nabycia wewnątrzwspólnotowego wyrobów akcyzowych wymienionych w załączniku nr 2
+do ustawy z dnia 6 grudnia 2008 r. o podatku akcyzowym (Dz. U. z 2022 r. poz. 143, z późn. zm.), objętych stawką podatku akcyzowego
+inną niż stawka zerowa przez uprawnionego odbiorcę, z wyłączeniem nabycia wewnątrzwspólnotowego dokonywanego na podstawie
+dokumentu zastępującego e-SAD.
+Należy wpisać unikalny numer referencyjny zabezpieczenia akcyzowego nadany w systemie OSOZ 2. Kolumnę wypełnia się
+w przypadku nabycia wewnątrzwspólnotowego wyrobów akcyzowych wymienionych w załączniku nr 2 do ustawy z dnia 6 grudnia 2008 r.
+o podatku akcyzowym, objętych stawką podatku akcyzowego inną niż stawka zerowa przez uprawnionego odbiorcę, z wyłączeniem
+nabycia wewnątrzwspólnotowego dokonywanego na podstawie dokumentu zastępującego e-SAD.
+
+Pouczenie
+W przypadku niewpłacenia w obowiązującym terminie opłaty z poz. 19 lub wpłacenia jej w niepełnej wysokości niniejsza informacja stanowi
+podstawę do wystawienia tytułu wykonawczego zgodnie z przepisami ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym
+w administracji (Dz. U. z 2022 r. poz. 479, z późn. zm.).
+
+OPAL(2)

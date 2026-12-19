@@ -1,0 +1,659 @@
+ŹRÓDŁO: Dz.U. 2015 poz. 70 (ELI DU/2015/70) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2015/70/text.pdf
+SHA-256 PDF: 1383bd57c4163d4e2cd48410b5f78cd590cd7d395506a8b0bb5f7dfb280fe740
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2015/70; wzory_urzedowe.py sprawdz --online)
+
+Marek Głuch
+
+DZIENNIK USTAW
+
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 14 stycznia 2015 r.
+Poz. 70
+
+ROZPORZĄDZENIE
+MINISTRA SPRAWIEDLIWOŚCI
+
+z dnia 14 stycznia 2015 r.
+
+w sprawie określenia wzorców dotyczących spółki komandytowej udostępnionych w systemie teleinformatycznym
+Na podstawie art. 1061 § 5 ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych (Dz. U. z 2013 r. poz. 1030,
+z późn. zm.1)), zarządza się, co następuje:
+§ 1. 1. Ustala się następujące wzorce dotyczące spółki komandytowej udostępnione w systemie teleinformatycznym:
+wzorzec umowy spółki komandytowej, zwany dalej „wzorcem umowy”, stanowiący załącznik nr 1 do rozporządzenia;
+
+wzorzec uchwały zmieniającej umowę spółki komandytowej, stanowiący załącznik nr 2 do rozporządzenia;
+
+wzorzec uchwały o powołaniu pełnomocnika spółki z ograniczoną odpowiedzialnością do zawarcia z członkiem zarządu umowy spółki komandytowej przy wykorzystaniu wzorca umowy, stanowiący załącznik nr 3 do rozporządzenia;
+
+wzorzec uchwały o powołaniu pełnomocnika spółki akcyjnej do zawarcia z członkiem zarządu umowy spółki komandytowej przy wykorzystaniu wzorca umowy, stanowiący załącznik nr 4 do rozporządzenia;
+wzorzec uchwały o ustanowieniu prokury przez spółkę komandytową, stanowiący załącznik nr 5 do rozporządzenia;
+wzorzec uchwały o rozwiązaniu spółki komandytowej, stanowiący załącznik nr 6 do rozporządzenia;
+
+wzorzec umowy o przeniesieniu praw i obowiązków w spółce komandytowej, stanowiący załącznik nr 7 do rozporządzenia.
+
+2. Ilekroć w rozporządzeniu jest mowa o systemie teleinformatycznym, rozumie się przez to system teleinformatyczny
+w rozumieniu art. 2 pkt 3 ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną (Dz. U. z 2013 r. poz. 1422)
+służący do obsługi zawiązania i dokonywania innych czynności dotyczących spółki komandytowej, której umowę zawarto
+się przy wykorzystaniu wzorca umowy udostępnionego w systemie teleinformatycznym oraz złożenia wniosku o wpis do
+Krajowego Rejestru Sądowego dotyczący takiej spółki.
+
+§ 2. Jeżeli wzorzec umowy przewiduje warianty treści poszczególnych postanowień, należy dokonać wyboru poszczególnych wariantów, oznaczając wybrany wariant w systemie teleinformatycznym.
+§ 3. Osoby wskazywane we wzorcach oznacza się:
+
+jeżeli są osobami fizycznymi – imieniem i nazwiskiem oraz numerem PESEL, a jeżeli nie posiadają numeru PESEL
+numerem paszportu ze wskazaniem kraju wystawienia paszportu, a także miejscem zamieszkania i adresem;
+
+jeżeli są osobami prawnymi lub jednostkami organizacyjnymi nieposiadającymi osobowości prawnej – firmą bądź
+nazwą, numerem w Krajowym Rejestrze Sądowym, a jeżeli podmiot nie jest zarejestrowany w Krajowym Rejestrze
+Sądowym – numerem we właściwym rejestrze, z nazwą rejestru i określeniem organu prowadzącego rejestr, jeżeli
+rejestr prowadzony jest za granicą – wskazaniem kraju, w którym jest prowadzony, a także siedzibą i adresem.
+
+Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2014 r. poz. 265 i 1161 oraz z 2015 r. poz. 4.
+
+Dziennik Ustaw
+
+Poz. 70
+
+§ 4. Wskazana we wzorcu umowy liczba osób jest przykładowa, a liczba wspólników nie jest limitowana wzorcem
+umowy.
+§ 5. Określając siedzibę spółki, należy wskazać miejscowość na terytorium Rzeczypospolitej Polskiej w oparciu o dane
+z systemu teleinformatycznego pobrane z krajowego rejestru urzędowego podziału terytorialnego kraju TERYT.
+§ 6. Określając rok obrotowy, należy określić datę końcową pierwszego roku obrotowego zgodnie z art. 3 ust. 1 pkt 9
+ustawy z dnia 29 września 1994 r. o rachunkowości (Dz. U. z 2013 r. poz. 330, z późn. zm.2)), przy czym data ta nie może
+być późniejsza niż 18 miesięcy od dnia zawiązania spółki.
+
+§ 7. Określając przedmiot działalności spółki, wspólnicy posługują się systematyką Polskiej Klasyfikacji Działalności
+według słownika tej klasyfikacji zamieszczonego w systemie teleinformatycznym.
+§ 8. 1. Wartość wkładów wnoszonych do spółki przez każdego wspólnika oraz sumę komandytową, do wysokości której ograniczona zostaje odpowiedzialność komandytariusza, określa się liczbami arabskimi oraz słownie.
+
+2. Czas trwania spółki w przypadku wariantu B w § 8 wzorca umowy oznacza się liczbami arabskimi.
+
+§ 9. Umowa spółki zawarta przy wykorzystaniu wzorca umowy podlega zmianom w zakresie postanowień przewidzianych we wzorcu określonym w załączniku nr 2, w tym w zakresie możliwości wyboru innego wariantu postanowienia
+umownego, z wyjątkiem postanowień § 1 i 15 ust. 2 wzorca umowy.
+§ 10. Po podpisaniu dokumentu sporządzonego przy wykorzystaniu wzorca, w dokumencie pochodzącym z systemu
+teleinformatycznego umieszczana jest informacja o osobie podpisującej wraz z oznaczeniem rodzaju podpisu.
+§ 11. Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia, z wyjątkiem § 1 ust. 1 pkt 2, 6 i 7 oraz
+§ 9, które wchodzą w życie z dniem 1 kwietnia 2016 r.
+
+Minister Sprawiedliwości: C. Grabarczyk
+
+Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2013 r. poz. 613, z 2014 r. poz. 768 i 1100 oraz
+z 2015 r. poz. 4.
+
+Załączniki do rozporządzenia Ministra Sprawiedliwości
+
+Dziennik Ustaw
+
+z dnia
+
+stycznia 2015 r. (poz.
+
+Poz. 70
+
+Załączniki do rozporządzenia Ministra Sprawiedliwości
+z dnia 14 stycznia 2015 r. (poz. 70)
+
+Załącznik nr 1
+
+Załącznik nr 1
+
+WZORZEC UMOWY SPÓŁKI KOMANDYTOWEJ
+WZORZEC UMOWY SPÓŁKI KOMANDYTOWEJ
+
+Umowa spółki komandytowej
+z dnia …….
+
+Stawający:
+1) ………………………………………………………………………………………………………,
+2) ……………………………………………………………………………………………………….,
+3) ………………………………………………………………………………………………………...,
+oświadczają, że na podstawie niniejszej umowy zawiązują spółkę komandytową, zwaną dalej
+„Spółką”.
+Firma Spółki brzmi: ……………………………………………………………... spółka komandytowa.
+
+Siedzibą Spółki jest: ……………………………………………………………………………………...
+
+Przedmiotem działalności Spółki jest:
+1) (PKD …………….) …………………………………………………………………………………..
+2) (PKD …………….) …………………………………………………………………………………..
+3) (PKD …………….) …………………………………………………………………………………..
+1. Wspólnikami odpowiadającymi za zobowiązania Spółki bez ograniczenia (komplementariuszami)
+1) …………………………………………………………………………………………………,
+2) …………………………………………………………………………………………………,
+3) ………………………………………………………………………………………………….
+
+2. Komandytariuszem jest / komandytariuszami są:
+1) …………………………………………………………………………………………………,
+2) …………………………………………………………………………………………………,
+3) ………………………………………………………………………………………………….
+
+Dziennik Ustaw
+
+Poz. 70
+
+1. Suma komandytowa, do wysokości której ogranicza się odpowiedzialność komandytariusza,
+wynosi:
+1) dla………………kwotę:…………zł
+(słownie:.…………………………………………….….),
+2) dla………………kwotę:………….zł
+(słownie:…………………………………………….….),
+3) dla………………kwotę:………….zł
+(słownie:………………………………………….…….).
+2. Wkłady objęte sumą komandytową zostały wniesione w całości.
+
+Wspólnicy zobowiązują się do wniesienia następujących wkładów pieniężnych o wartości:
+………....... zł (słownie:……………………………………………………………….) w ten sposób,
+1) wspólnik……………………………………..wnosi wkład w wysokości:……………….zł
+(słownie:…………………………………………………………………………..);
+2) wspólnik…………………………………….wnosi
+wkład
+wysokości:………………zł
+(słownie:……………………………………………………………………….….);
+3) wspólnik……………………………………..wnosi
+wkład
+wysokości:………………zł
+(słownie:…………………………………………………….……………………..).
+
+Wariant A
+1. Czas trwania Spółki jest nieograniczony.
+2. Każdemu wspólnikowi przysługuje prawo do wypowiedzenia umowy Spółki na sześć miesięcy
+przed końcem roku obrotowego.
+3. W razie śmierci wspólnika, ogłoszenia upadłości wspólnika lub wystąpienia wspólnika ze Spółki,
+Spółka nie ulega rozwiązaniu.
+Wariant B
+Spółkę zawiera się na czas oznaczony: do dnia ………………………………
+
+Uprawnionymi do reprezentowania Spółki są komplementariusze:
+1) …………………………………………………………………………………………………….…,
+2) ………………………………………………………………………………………………….……,
+3) …...…………………………………………………………………………………………………..,
+z których każdy może samodzielnie działać w imieniu Spółki.
+
+Wariant A
+
+§ 10
+
+Do prowadzenia spraw Spółki uprawnieni są wspólnicy, którzy mają prawo jej reprezentacji.
+
+Wariant B
+Do prowadzenia spraw Spółki uprawnieni są następujący wspólnicy:
+1) ……………………………………………………………………………………….……….…,
+
+Dziennik Ustaw
+
+Poz. 70
+
+§ 11
+
+2) ………………………………………………………………………………………………..…,
+3) …………………………………………………………………………………………………...
+
+Wariant A
+Każdy wspólnik jest uprawniony do równego udziału w zyskach Spółki.
+
+Wariant B
+Wspólnicy uczestniczą w zysku Spółki w sposób następujący:
+1) ………………………………………………………...w udziale………………………..%,
+2) ………………………………………………………...w udziale………………………..%,
+3) …………………………………………………….......w udziale……………...………...%.
+§ 12
+Wariant A
+Każdy wspólnik jest zobowiązany do równego uczestniczenia w stratach Spółki.
+
+Wariant B
+W stratach uczestniczą w częściach równych wyłącznie:
+1)…………………………………………………………………………………………………
+2)…………………………………………………………………………………………………
+
+Wariant C
+Każdy wspólnik jest zobowiązany do uczestniczenia w stratach Spółki stosownie do posiadanego
+udziału w zyskach Spółki.
+§ 13
+Wariant A
+Ogół praw i obowiązków wspólnika nie może być przeniesiony na inną osobę.
+Wariant B
+Ogół praw i obowiązków wspólnika może być przeniesiony na inną osobę.
+
+Wariant C
+Ogół praw i obowiązków wspólnika może być przeniesiony na inną osobę. Przeniesienie ogółu praw
+i obowiązków na inną osobę nie wymaga pisemnej zgody wszystkich pozostałych wspólników.
+§ 14
+
+Wariant A
+Zmiana umowy spółki wymaga zgody wszystkich wspólników wyrażonej w uchwale wspólników
+o zmianie umowy.
+Wariant B
+Zmiana umowy spółki wymaga uchwały wspólników podjętej z udziałem wszystkich wspólników. Do
+zmiany umowy nie jest jednak wymagana zgoda wszystkich wspólników, a uchwała może być podjęta
+bezwzględną większością głosów.
+§ 15
+
+Dziennik Ustaw
+
+Poz. 70
+
+Podpisy wspólników:
+1) …………………..
+2) …………………..
+3) …………………..
+
+1. Rokiem obrotowym jest rok kalendarzowy z zastrzeżeniem ust. 2.
+2. Pierwszy rok obrotowy kończy się w dniu 31 grudnia ………roku.
+
+Dziennik Ustaw
+
+Poz. 70
+
+Załącznik nr 2
+
+Załącznik nr 2
+
+WZORZEC UCHWAŁY ZMIENIAJĄCEJ UMOWĘ SPÓŁKI KOMANDYTOWEJ
+WZORZEC UCHWAŁY ZMIENIAJĄCEJ UMOWĘ SPÓŁKI KOMANDYTOWEJ
+
+Uchwała nr……….z dnia ……….
+
+Stawający:
+1) …………………………………………………………………………………………………...……,
+2) …………………………………………………………………………………………...……………,
+3) …………………………………………………………………………………………..……………..
+postanawiają zmienić treść umowy spółki z dnia …… w ten sposób, że:
+- § … otrzymuje brzmienie: „………………….”,
+- § … otrzymuje brzmienie: „………………….”.
+Uchwała została przyjęta jednogłośnie / za uchwałą oddano……...głosów za, …..….. głosów przeciw.
+Podpisy wspólników:
+1) …………………..
+2) …………………..
+3) …………………..
+
+Uchwała nr……….z dnia……….
+
+W związku z dokonanymi zmianami umowy spółki wspólnicy przyjmują tekst jednolity umowy
+spółki, który otrzymuje brzmienie:
+
+Umowa spółki komandytowej
+z dnia …….
+
+Stawający:
+1) ……………………………………………………………………………………………………...…,
+2) ………………………………………………………………………………………………….……..,
+3) …………………………………………………………………………………………………………
+oświadczają, że na podstawie niniejszej umowy zawiązują spółkę komandytową, zwaną dalej
+„Spółką”.
+
+Firma Spółki brzmi: ………………………………………………………………spółka komandytowa.
+
+Dziennik Ustaw
+
+Poz. 70
+
+Siedzibą Spółki jest: ……………………………………………………………………………………
+
+Przedmiotem działalności Spółki jest:
+1) (PKD …………….) …………………………………………………………………………………..
+2) (PKD …………….) …………………………………………………………………………………..
+3) (PKD …………….) …………………………………………………………………………………..
+
+1. Na podstawie umowy spółki z dnia…………wspólnikami odpowiadającymi za zobowiązania
+Spółki bez ograniczenia (komplementariuszami) są:
+1) ……………………………………………………………………………………………….….,
+2) ……………………………………………………………………………………………….….,
+3) ………………………………………………………………………………………………..….
+2. Na podstawie umowy spółki z dnia …………komandytariuszem jest / komandytariuszami są:
+
+1) ……………………………………………………………………………………………….…,
+2) …………………………………………………………………………………………….……,
+3) …………………………………………………………………………………….…………….
+
+3. Na podstawie uchwały zmieniającej umowę spółki z dnia………..wspólnikami odpowiadającymi za
+zobowiązania Spółki bez ograniczenia (komplementariuszami) są:
+1) …………………………………………………………………………………………………..,
+2) ………………………………………………………………………………………………..…,
+3) …………………………………………………………………………………………………...
+
+4. Na podstawie uchwały zmieniającej umowę spółki z dnia ………. komandytariuszem jest /
+komandytariuszami są:
+
+1) …………………………………………………………………………………………………….,
+2)………………………………………………………………………………………………..……,
+3)……………………………………………………………………………………………………...
+
+1. Na podstawie umowy spółki z dnia………… suma komandytowa, do wysokości której ogranicza
+się odpowiedzialność komandytariusza, wynosi:
+1. dla…………………………………kwotę:……...zł (słownie:.………………………………..),
+2. dla………………………………….kwotę:……...zł (słownie:………………………………..),
+3. dla………………………………….kwotę:……...zł (słownie:.……………………….………).
+2. Na podstawie uchwały zmieniającej umowę spółki z dnia………… suma komandytowa, do
+wysokości której ogranicza się odpowiedzialność komandytariusza, wynosi:
+1) dla ………………………………….kwotę:……..zł (słownie:………………………………...),
+
+Dziennik Ustaw
+
+Poz. 70
+
+2) dla …………………………………..kwotę:……..zł (słownie:………………………………..),
+3) dla …………………………………...kwotę:……..zł (słownie:……………………………….).
+3. Wkłady objęte sumą komandytową zostały wniesione w całości.
+
+1. Na podstawie umowy spółki z dnia……….. wspólnicy zobowiązali się do wniesienia następujących
+wkładów pieniężnych o wartości: ……………zł (słownie:………………………….) w ten sposób, że:
+1) wspólnik …………………………………..wnosi wkład w wysokości:………………...zł
+(słownie:………………………………………………………………………….),
+2) wspólnik …………………………………...wnosi wkład w wysokości:………………..zł
+(słownie:………………………………………………………………………….),
+3) wspólnik …………………………………….wnosi wkład w wysokości:……………….zł
+(słownie:…………………………………………………………………………...).
+2. Na podstawie uchwały zmieniającej umowę spółki z dnia…………, wspólnicy zobowiązują się do
+wniesienia
+następujących
+wkładów
+pieniężnych
+wartości:…………zł
+(słownie:…………………………………………………………………………….) w ten sposób, że:
+wspólnik ……………………………..……wnosi wkład w wysokości:……………..zł
+(słownie: …………………………………………………………………………………),
+wspólnik …………………………………...wnosi wkład w wysokości:…………...zł
+(słownie: ………………………………………………………………………………….),
+wspólnik …………………………………….wnosi wkład w wysokości:…………..zł
+(słownie: ………………………………………………………………………………….).
+
+Wariant A
+
+1. Czas trwania Spółki jest nieograniczony.
+2. Każdemu wspólnikowi przysługuje prawo do wypowiedzenia umowy Spółki na sześć miesięcy
+przed końcem roku obrotowego.
+3. W razie śmierci wspólnika, ogłoszenia upadłości wspólnika lub wystąpienia wspólnika ze Spółki,
+Spółka nie ulega rozwiązaniu.
+Wariant B
+
+Spółkę zawiera się na czas oznaczony do dnia ………..
+
+Uprawnionymi do reprezentowania Spółki są komplementariusze:
+
+1) …………………………………………………………………………………………………….…,
+2) ………………………………………………………………………………………………….……,
+3) ……………………………………………………………………………………………………....,
+z których każdy może samodzielnie działać w imieniu Spółki.
+
+Dziennik Ustaw
+
+– 10 –
+
+Poz. 70
+
+Wariant A
+
+§ 10
+
+Do prowadzenia spraw Spółki uprawnieni są wspólnicy, którzy mają prawo jej reprezentacji.
+Wariant B
+Do prowadzenia spraw Spółki uprawnieni są:
+
+1) …………………………………………………………………………………………………….…,
+2) ………………………………………………………………………………………………….……,
+3) ………………………………………………………………………………………………………..
+
+Wariant A
+
+§ 11
+
+Każdy wspólnik jest uprawniony do równego udziału w zyskach Spółki.
+Wariant B
+
+Wspólnicy uczestniczą w zysku Spółki w sposób następujący:
+1) …………………………………………………………w udziale……………………..%,
+2) ……………………………………,……………………w udziale…………………….%,
+3) ………………………………………………………….w udziale…………………….%.
+
+§ 12
+
+Wariant A
+
+Każdy wspólnik jest zobowiązany do równego uczestniczenia w stratach Spółki.
+Wariant B
+
+W stratach uczestniczą w częściach równych wyłącznie:
+1)………………………………………………………………………………………………,
+2)……………………………………………………………………………………………….
+
+Wariant C
+
+Każdy wspólnik jest zobowiązany do uczestniczenia w stratach Spółki stosownie do posiadanego
+udziału w zyskach Spółki.
+
+Dziennik Ustaw
+
+– 11 –
+
+Poz. 70
+
+§ 13
+
+Wariant A
+
+Ogół praw i obowiązków wspólnika nie może być przeniesiony na inną osobę.
+Wariant B
+
+Ogół praw i obowiązków wspólnika może być przeniesiony na inną osobę.
+Wariant C
+
+Ogół praw i obowiązków wspólnika może być przeniesiony na inną osobę. Przeniesienie ogółu praw
+i obowiązków na inną osobę nie wymaga pisemnej zgody wszystkich pozostałych wspólników.
+
+§ 14
+
+Wariant A
+
+Zmiana umowy spółki wymaga zgody wszystkich wspólników wyrażonej w uchwale wspólników
+o zmianie umowy.
+Wariant B
+
+Zmiana umowy spółki wymaga uchwały wspólników podjętej z udziałem wszystkich wspólników. Do
+zmiany umowy nie jest jednak wymagana zgoda wszystkich wspólników, a uchwała może być podjęta
+bezwzględną większością głosów.
+
+§ 15
+
+1. Rokiem obrotowym jest rok kalendarzowy z zastrzeżeniem ust. 2.
+
+2. Pierwszy rok obrotowy kończy się w dniu 31 grudnia ………..roku.
+
+Podpisy wspólników:
+1) …………………..
+2) …………………..
+3) …………………..
+
+Dziennik Ustaw
+
+– 12 –
+
+Załącznik nr 3
+
+Poz. 70
+
+Załącznik nr 3
+
+WZORZEC UCHWAŁY O POWOŁANIU PEŁNOMOCNIKA SPÓŁKI Z
+OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ DO ZAWARCIA Z CZŁONKIEM
+WZORZEC UCHWAŁY O POWOŁANIU PEŁNOMOCNIKA SPÓŁKI Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ
+ZARZĄDU
+UMOWY
+SPÓŁKI KOMANDYTOWEJ
+PRZYKOMANDYTOWEJ
+WYKORZYSTANIU
+DO ZAWARCIA
+Z CZŁONKIEM
+ZARZĄDU UMOWY SPÓŁKI
+PRZY WYKORZYSTANIU
+WZORCA UMOWY
+WZORCA UMOWY
+
+Uchwała nr………. z dnia……….
+
+Zgromadzenie wspólników spółki ………………………………………………………,
+zwanej dalej „Spółką”, działając na podstawie art. 210 § 11 Kodeksu spółek handlowych,
+postanawia ustanowić
+1)………………………………………………………………………………………………...
+2)………………………………………………………………………………………………...
+pełnomocnikiem
+pełnomocnikami
+Spółki
+zawarcia
+umowy
+spółki
+…………………………………………………………………………………………………
+z członkiem / członkami zarządu Spółki
+1)………………………………………………………………………………………….……
+2)………………………………………………………………………………………………..
+
+Pełnomocnik jest uprawniony do samodzielnego kształtowania treści umowy, kierując się
+interesem Spółki / Pełnomocnicy są uprawnieni do samodzielnego kształtowania treści
+umowy, kierując się interesem Spółki.
+
+Uchwała wchodzi w życie z dniem podjęcia.
+
+Uchwała została podjęta jednogłośnie / za uchwałą oddano … głosów za, … głosów przeciw.
+
+Podpis Przewodniczącego Zgromadzenia wspólników:
+
+Dziennik Ustaw
+
+– 13 –
+
+Załącznik nr 4
+
+Poz. 70
+
+Załącznik nr 4
+
+WZORZEC UCHWAŁY O POWOŁANIU PEŁNOMOCNIKA SPÓŁKI AKCYJNEJ
+ZAWARCIA Z CZŁONKIEM ZARZĄDU UMOWY SPÓŁKI
+WZORZEC UCHWAŁY O POWOŁANIU PEŁNOMOCNIKA SPÓŁKI AKCYJNEJ
+KOMANDYTOWEJ
+PRZY WYKORZYSTANIU
+WZORCA
+UMOWY
+DO ZAWARCIA Z CZŁONKIEM
+ZARZĄDU UMOWY SPÓŁKI
+KOMANDYTOWEJ
+PRZY WYKORZYSTANIU WZORCA UMOWY
+
+Uchwała nr………. z dnia……….
+
+Walne
+Zgromadzenie
+spółki…………………………………………………………….,
+zwanej dalej „Spółką”, działając na podstawie art. 379 § 11 Kodeksu spółek handlowych,
+postanawia ustanowić
+1)………………………………………………………………………………………………...
+2)………………………………………………………………………………………………...
+pełnomocnikiem
+pełnomocnikami
+Spółki
+zawarcia
+umowy
+spółki
+…………………………………………………………………………………………………...
+z członkiem / członkami) zarządu Spółki
+1)………………………………………………………………………………………………...
+2)………………………………………………………………………………………………...
+
+Pełnomocnik jest uprawniony do samodzielnego kształtowania treści umowy, kierując się
+interesem Spółki / Pełnomocnicy są uprawnieni do samodzielnego kształtowania treści
+umowy, kierując się interesem Spółki
+
+Uchwała wchodzi w życie z dniem podjęcia.
+
+Uchwała została podjęta jednogłośnie / za uchwała oddano… głosów za, … głosów przeciw.
+
+Podpis Przewodniczącego Walnego Zgromadzenia
+
+Dziennik Ustaw
+
+– 14 –
+
+załącznik nr 5
+
+Poz. 70
+
+Załącznik nr 5
+
+WZORZEC
+
+UCHWAŁY O USTANOWIENIU PROKURY PRZEZ SPÓŁKĘ KOMANDYTOWĄ
+WZORZEC UCHWAŁY O USTANOWIENIU PROKURY PRZEZ SPÓŁKĘ KOMANDYTOWĄ
+
+Uchwała nr……….z dnia……….
+
+Podpisy wspólników:
+1)…………………
+2)…………………
+3)…………………
+
+Wspólnicy prowadzący sprawy spółki …………………………………………………………..
+ustanawiają prokurentem spółki następujące osoby:
+1) ………………………………………………, rodzaj prokury: (oddzielna / łączna / oddziałowa)
+2)……………………………………………....., rodzaj prokury: (oddzielna / łączna / oddziałowa)
+
+Dziennik Ustaw
+
+– 15 –
+
+Załącznik nr 6
+
+Poz. 70
+
+WZORZEC UCHWAŁY WSPÓLNIKÓW O ROZWIĄZANIU SPÓŁKI Załącznik nr 6
+
+KOMANDYTOWEJ
+
+WZORZEC UCHWAŁY WSPÓLNIKÓW O ROZWIĄZANIU SPÓŁKI KOMANDYTOWEJ
+
+Uchwała nr……….z dnia……….
+
+Na podstawie art. 58 pkt 2 w zw. z art. 103 Kodeksu spółek handlowych wspólnicy spółki
+…………………………………………………………………………., zwanej dalej „Spółką”
+postanawiają podjąć uchwałę o rozwiązaniu Spółki z dniem ……………………………….….
+
+Wariant A
+Likwidatorami są wszyscy wspólnicy.
+
+Wariant B
+Na likwidatorów powołuje się następujące osoby:
+1)………………………………………………………………………………………………
+2)……………………………………………………………………………………………….
+
+Uchwała wchodzi w życie z dniem podjęcia.
+
+Podpisy wspólników:
+1)…………………
+2)…………………
+3)…………………
+
+Dziennik Ustaw
+
+Załącznik nr 7
+
+– 16 –
+
+Poz. 70
+
+Załącznik nr 7
+WZORZEC UMOWY O PRZENIESIENIU PRAW I OBOWIĄZKÓW W SPÓŁCE
+KOMANDYTOWEJ
+
+WZORZEC UMOWY O PRZENIESIENIU PRAW I OBOWIĄZKÓW W SPÓŁCE KOMANDYTOWEJ
+
+Zbywca ………………………………………………………………………………………….
+oświadcza, że zbywa należące do niego prawa i obowiązki w spółce komandytowej
+…………………………………………………………………………………………………..
+za cenę ............... (słownie:……………………………………………………………………)
+nabywca
+…………………………………………………………………………….
+oświadcza, że nabywa te prawa i obowiązki za wskazaną cenę.
+
+Podpisy:
+Zbywca………………………………..
+Nabywca………………………………

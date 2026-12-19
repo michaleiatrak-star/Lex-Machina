@@ -1,0 +1,1949 @@
+ŹRÓDŁO: Dz.U. 2011 poz. 1427 (ELI DU/2011/1427) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2011/1427/text.pdf
+SHA-256 PDF: fd2c2cb56f73970a3da663d0bf1ee184f62da8e4ade9a27b84809ca9d5e40014
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2011/1427; wzory_urzedowe.py sprawdz --online)
+
+Dziennik Ustaw Nr 239
+
+Elektronicznie
+Grzegorz Paczowski
+
+— 13862 —
+
+Poz. 1427
+
+1427
+ROZPORZĄDZENIE MINISTRA FINANSÓW1)
+z dnia 25 października 2011 r.
+
+w sprawie określenia wzorów informacji o środkach zgromadzonych przez oszczędzającego
+na indywidualnym koncie emerytalnym i na indywidualnym koncie zabezpieczenia emerytalnego
+oraz terminu i trybu ich przekazywania
+Na podstawie art. 21 ust. 5 ustawy z dnia 20 kwietnia 2004 r. o indywidualnych kontach emerytalnych
+oraz indywidualnych kontach zabezpieczenia emerytalnego (Dz. U. Nr 116, poz. 1205, z późn. zm.2)) zarządza się, co następuje:
+
+§ 1. 1. Rozporządzenie określa wzory informacji,
+o których mowa w art. 21 ust. 2 ustawy z dnia 20 kwietnia 2004 r. o indywidualnych kontach emerytalnych
+oraz indywidualnych kontach zabezpieczenia emerytalnego, oraz termin i tryb ich przekazywania.
+
+konta emerytalne oraz instytucje finansowe prowadzące indywidualne konta zabezpieczenia emerytalnego do innej instytucji finansowej albo do zarządzającego programem emerytalnym przesyłką poleconą
+albo przez doręczenie za potwierdzeniem odbioru
+i oznaczeniem daty, nie później niż 14 dni od dnia dokonania wypłaty transferowej.
+2. Za datę przekazania informacji uznaje się datę
+nadania przesyłki, o której mowa w ust. 1.
+
+2. Wzory informacji stanowią załączniki nr 1—11
+do rozporządzenia.
+
+§ 3. Rozporządzenie wchodzi w życie z dniem
+1 stycznia 2012 r.3)
+
+§ 2. 1. Informacje, o których mowa w § 1, są przekazywane, wraz z dokonaniem wypłaty transferowej,
+przez instytucje finansowe prowadzące indywidualne
+
+Minister Finansów: wz. L. Kotecki
+
+1) Minister Finansów kieruje działem administracji rządowej
+
+niem Ministra Finansów z dnia 31 grudnia 2010 r. w sprawie określenia wzoru informacji o środkach zgromadzonych przez oszczędzającego na indywidualnym koncie
+emerytalnym oraz terminu i trybu jej przekazywania
+(Dz. U. z 2011 r. Nr 13, poz. 61), które traci moc z dniem
+wejścia w życie niniejszego rozporządzenia, w związku
+z wejściem w życie ustawy z dnia 25 marca 2011 r. o zmianie niektórych ustaw związanych z funkcjonowaniem
+systemu ubezpieczeń społecznych (Dz. U. Nr 75, poz. 398
+i Nr 199, poz. 1175).
+
+— finanse publiczne, na podstawie § 1 ust. 2 pkt 2 rozporządzenia Prezesa Rady Ministrów z dnia 16 listopada
+2007 r. w sprawie szczegółowego zakresu działania Ministra Finansów (Dz. U. Nr 216, poz. 1592).
+2) Zmiany wymienionej ustawy zostały ogłoszone w Dz. U.
+z 2005 r. Nr 183, poz. 1538, z 2006 r. Nr 157, poz. 1119,
+z 2008 r. Nr 220, poz. 1432, z 2009 r. Nr 165, poz. 1316,
+z 2010 r. Nr 18, poz. 98 i Nr 257, poz. 1724 oraz z 2011 r.
+Nr 75, poz. 398 i Nr 171, poz. 1016.
+
+3) Niniejsze rozporządzenie było poprzedzone rozporządze-
+
+Dziennik Ustaw Nr 239
+
+— 13863 —
+
+Poz. 1427
+
+Załączniki do rozporządzenia Ministra Finansów
+z dnia 25 października 2011 r. (poz. 1427)
+
+WZÓR
+
+Załącznik nr 1
+
+— 13864 —
+
+Poz. 1427
+
+Dziennik Ustaw Nr 239
+
+Dziennik Ustaw Nr 239
+
+— 13865 —
+
+Poz. 1427
+Załącznik nr 2
+
+WZÓR
+
+1. Numer Identyfikacji Podatkowej instytucji wystawiającej informacjĊ
+|___|___|___|___|___|___|___|___|___|___|
+
+IKE-2/A
+
+,1)250$&-$2:3â$7$&+1$,1'<:,'8$/1(.2172(0(5<7$/1(
+W KAĩ'<052.8.$/(1'$5=2:<0
+
+1U]Dãącznika
+
+|___|___|/|___|___|
+
+=Dãącznik do informacji IKE-2
+
+$'$1(,'(17<),.$&<-1(26=&=ĉ'=$-ĄCEGO
+3. Identyfikator podatkowy (NIP albo numer PESEL)
+
+4. Nazwisko
+
+NIP |___|___|___|___|___|___|___|___|___|___|
+Numer PESEL |___|___|___|___|___|___|___|___|___|___|___|
+5. Pierwsze imiĊ
+6. Data urodzenia (dzieĔ-miesiąc-rok)
+
+|___|___|-|___|___|-|___|___|___|___|
+
+%,1)250$&-$2:3â$7$&+:.$ĩ'<052.8.$/(1'$5=2:<0
+
+6XPDZSãDW
+w danym roku kalendarzowym
+zãJU
+
+Nazwa instytucji finansowej przyjmująFHMZSãDWĊ
+
+|___|___|___|___|
+
+|___|___|___|___|
+
+|___|___|___|___|
+|___|___|___|___|
+
+|___|___|___|___|
+
+|___|___|___|___|
+
+|___|___|___|___|
+
+|___|___|___|___|
+
+|___|___|___|___|
+
+|___|___|___|___|
+
+|___|___|___|___|
+
+|___|___|___|___|
+
+|___|___|___|___|
+
+|___|___|___|___|
+
+|___|___|___|___|
+
+|___|___|___|___|
+
+|___|___|___|___|
+
+|___|___|___|___|
+
+|___|___|___|___|
+
+1) NaleĪy podaüNROHMQ\QXPHU]DãąF]QLNDZRJyOQHMOLF]ELHVNãDGDQ\FK]DãąF]QLNyZ,.($
+2) W przypadku oszczĊdzająFHJRPDMąFHJRPLHMVFH]DPLHV]NDQLD]DJUDQLFą naleĪy podaüQXPHUVãXĪąF\LGHQW\ILNDFMLGODFHOyZSRGDWNRZ\FK
+lub ubezpieczeĔVSRãHF]Q\FKZLQQ\PSDĔVWZLH]JRGQLH]DUWXVWXVWDZ\]GQLDSDĨG]LHUQLND
+
+UR]DVDGDFKHZLGHQFMLLLGHQW\ILNDcji
+SRGDWQLNyZLSãDWQLNyZ ']8]U1U
+SR]]SyĨn. zm.).
+
+IKE-2/A(2)
+
+Dziennik Ustaw Nr 239
+
+— 13866 —
+
+6XPDZSãDW
+w danym roku kalendarzowym
+zãJU
+
+Nazwa instytucji finansowej przyjmująFHMZSãDWĊ
+
+Poz. 1427
+
+|___|___|___|___|
+
+|___|___|___|___|
+|___|___|___|___|
+
+|___|___|___|___|
+
+|___|___|___|___|
+
+|___|___|___|___|
+
+|___|___|___|___|
+100.
+
+101.
+
+102.
+
+104.
+
+105.
+
+107.
+
+108.
+
+|___|___|___|___|
+106.
+
+|___|___|___|___|
+103.
+
+|___|___|___|___|
+
+|___|___|___|___|
+
+|___|___|___|___|
+
+|___|___|___|___|
+
+|___|___|___|___|
+
+|___|___|___|___|
+109.
+|___|___|___|___|
+112.
+
+110.
+113.
+
+|___|___|___|___|
+115.
+
+116.
+
+|___|___|___|___|
+118.
+
+119.
+
+|___|___|___|___|
+121.
+
+122.
+
+114.
+
+117.
+
+120.
+
+123.
+
+|___|___|___|___|
+124.
+
+111.
+
+125.
+
+|___|___|___|___|
+127.
+
+128.
+
+|___|___|___|___|
+130.
+
+131.
+
+|___|___|___|___|
+133.
+
+134.
+
+|___|___|___|___|
+139.
+
+140.
+
+|___|___|___|___|
+142.
+
+143.
+
+135.
+
+138.
+
+IKE-2/A(2)
+
+132.
+
+137.
+
+|___|___|___|___|
+5$=(0
+NaleĪy podaü sumĊ
+ZSãDW]NROXPQ\E
+
+129.
+
+|___|___|___|___|
+136.
+
+|___|___|___|___|
+145.
+
+126.
+
+141.
+
+144.
+
+146.
+
+147.
+
+148.
+
+Dziennik Ustaw Nr 239
+
+— 13867 —
+
+Poz. 1427
+Załącznik nr 3
+
+WZÓR
+
+1. Numer Identyfikacji Podatkowej instytucji wystawiającej informacjĊ
+|___|___|___|___|___|___|___|___|___|___|
+
+IKE-2/B
+
+,1)250$&-$235=<-ĉ7<&+:<3â$7$&+75$16)(52:<&+
+1$,1'<:,'8$/1(.2172(0(5<7$/1(
+
+1U]Dãącznika
+
+|___|___|/|___|___|
+
+=Dãącznik do informacji IKE-2
+
+$'$1(,'(17<),.$&<-1(26=&=ĉ'=$-ĄCEGO
+
+3. Identyfikator podatkowy (NIP albo numer PESEL)
+
+4. Nazwisko
+
+NIP |___|___|___|___|___|___|___|___|___|___|
+5. Pierwsze imiĊ
+
+Numer PESEL |___|___|___|___|___|___|___|___|___|___|___|
+6. Data urodzenia (dzieĔ-miesiąc-rok)
+
+|___|___|-|___|___|-|___|___|___|___|
+
+%,1)250$&-$235=<-ĉ7<&+:<3â$7$&+75$16)(52:<&+
+
+'DWDSU]\MĊFLDZ\SãDW\WUDQVIHURZHM
+(dzieĔ-miesiąc-rok)
+
+:W\P
+
+WysokoĞü przyjĊWHMZ\SãDW\
+WUDQVIHURZHMURG]DMLOLF]ED
+SDSLHUyZZDUWRĞFLRZ\FK
+
+:\VRNRĞüSU]HQLHVLRQ\FKZSãDW
+
+]ãJU
+
+|___|___|-|___|___|-|___|___|___|___|
+
+11. Nazwa instytucji finansowej dokonująFHMZ\SãDW\WUDQVIHURZHM
+
+
+
+
+
+|___|___|-|___|___|-|___|___|___|___|
+
+16. Nazwa instytucji finansowej dokonująFHMZ\SãDW\WUDQVIHURZHM
+
+
+
+
+
+
+
+
+
+|___|___|-|___|___|-|___|___|___|___|
+
+26. Nazwa instytucji finansowej dokonująFHMZ\SãDW\WUDQVIHURZHM
+
+
+
+
+
+
+
+
+
+|___|___|-|___|___|-|___|___|___|___|
+
+21. Nazwa instytucji finansowej dokonująFHMZ\SãDW\WUDQVIHURZHM
+
+]ãJU
+
+6XPDVNãDGHN
+SRGVWDZRZ\FK
+]ãJU
+
+|___|___|-|___|___|-|___|___|___|___|
+
+31. Nazwa instytucji finansowej dokonująFHMZ\SãDW\WUDQVIHURZHM
+
+1) NaleĪy podaüNROHMQ\QXPHU]DãąF]QLNDZRJyOQHMOLF]ELHVNãDGDQ\FK]DãąF]QLNyZ,.(%
+2) W przypadku oszczĊdzająFHJRPDMąFHJRPLHMVFH]DPLHV]NDQLD]DJUDQLFą naleĪy podaüQXPHUVãXĪąF\LGHQW\ILNDFMLGODFHOyZSRGDWNRZ\FK
+lub ubezpieczeĔVSRãHF]Q\FKZLQQ\PSDĔVWZLH]JRGQLH]DUWXVWXVWDZ\]GQLDSDĨG]LHUQLND
+
+UR]DVDGDFKHZLGHQFMLLLGHQW\ILNDcji
+SRGDWQLNyZLSãDWQLNyZ ']8]U1U
+SR]]SyĨn. zm.).
+3) Podaje siĊ datĊZSã\ZXSU]\MPRZDQHMZ\SãDW\WUDQVIHURZHM
+ :SU]\SDGNXZ\SãDW\WUDQVIHURZHM],.(OXESURJUDPXHPHU\WDOQHJRRVRE\]PDUãHMSRGDMHVLĊ informacjĊ dotyczącą wysokoĞFLZ\SãDW\WUDQVIHURZHM
+],.(]PDUãHJRRV]F]ĊdzająFHJROXE]SURJUDPXHPHU\WDOQHJR]PDUãHJRXF]HVWQLNa. Rodzaj i liczbĊSDSLHUyZZDUWRĞFLRZ\FK]JURPDG]RQ\FK
+w podmiocie prowadząF\PG]LDãDOQRĞü maklerską wpisuje siĊZSU]\SDGNXWUDQVIHUXSDSLHUyZZDUWRĞFLRZ\FK
+ :SU]\SDGNXWUDQVIHUXVNãDGHNSRGVWDZRZ\FKZQLHVLRQ\FKXSU]HGQLRSU]H]SUDFRGDZFĊGRSURJUDPXHPHU\WDOQHJRZSLVXMHVLĊ]DUyZQRZDUWRĞü
+SU]HQLHVLRQ\FKZSãDWQD,.(MDNUyZQLHĪ sumĊVNãDGHNSRGVWDZRZ\FKZSãDFRQ\FKGRSURJUDPXHPHU\WDOQHJRZSRV]F]HJyOQ\FKODWDFK
+ :SU]\SDGNXJG\Z\SãDWDWUDQVIHURZDMHVWGRNRQ\ZDQD]SURJUDPXHPHU\WDOQHJRZSR]\FMLWHMSRdaje siĊ dane zarządzająFHJRLSUDFRGDZF\
+prowadząFHJRSURJUDPHPHU\WDOQ\
+
+IKE-2/B(2)
+
+Dziennik Ustaw Nr 239
+
+— 13868 —
+
+:W\P
+
+WysokoĞü przyjĊWHMZ\SãDW\
+WUDQVIHURZHMURG]DMLOLF]ED
+SDSLHUyZZDUWRĞFLRZ\FK
+
+'DWDSU]\MĊFLDZ\SãDW\WUDQVIHURZHM
+(dzieĔ-miesiąc-rok)
+
+Poz. 1427
+
+:\VRNRĞüSU]HQLHVLRQ\FKZSãDW
+
+]ãJU
+
+]ãJU
+
+6XPDVNãDGHN
+SRGVWDZRZ\FK
+]ãJU
+
+|___|___|-|___|___|-|___|___|___|___|
+
+36. Nazwa instytucji finansowej dokonująFHMZ\SãDW\WUDQVIHURZHM
+
+
+
+
+
+|___|___|-|___|___|-|___|___|___|___|
+
+41. Nazwa instytucji finansowej dokonująFHMZ\SãDW\WUDQVIHURZHM
+
+
+
+
+
+|___|___|-|___|___|-|___|___|___|___|
+
+46. Nazwa instytucji finansowej dokonująFHMZ\SãDW\WUDQVIHURZHM
+
+
+
+
+
+|___|___|-|___|___|-|___|___|___|___|
+
+51. Nazwa instytucji finansowej dokonująFHMZ\SãDW\WUDQVIHURZHM
+
+
+
+
+
+
+
+
+
+|___|___|-|___|___|-|___|___|___|___|
+
+61. Nazwa instytucji finansowej dokonująFHMZ\SãDW\WUDQVIHURZHM
+
+
+
+
+
+
+
+
+
+|___|___|-|___|___|-|___|___|___|___|
+
+56. Nazwa instytucji finansowej dokonująFHMZ\SãDW\WUDQVIHURZHM
+
+|___|___|-|___|___|-|___|___|___|___|
+
+66. Nazwa instytucji finansowej dokonująFHMZ\SãDW\WUDQVIHURZHM
+
+5$=(0
+NaleĪy podaü sumĊ przyjĊW\FKZ\SãDW
+WUDQVIHURZ\FK]NROXPQ\E
+
+IKE-2/B(2)
+
+
+
+Dziennik Ustaw Nr 239
+
+— 13869 —
+
+Poz. 1427
+Załącznik nr 4
+
+WZÓR
+
+1. Numer Identyfikacji Podatkowej instytucji wystawiającej informacjĊ
+|___|___|___|___|___|___|___|___|___|___|
+
+IKE-2/C
+
+,1)250$&-$2'2.21$1<&+:<3â$7$&+75$16)(52:<&+
+=,1'<:,'8$/1(*2.217$(0(5<7$/1(*2
+
+1U]Dãącznika
+
+|___|___|/|___|___|
+
+=Dãącznik do informacji IKE-2
+
+$'$1(,'(17<),.$&<-1(26=&=ĉ'=$-ĄCEGO
+
+3. Identyfikator podatkowy (NIP albo numer PESEL)
+
+4. Nazwisko
+
+NIP |___|___|___|___|___|___|___|___|___|___|
+5. Pierwsze imiĊ
+
+Numer PESEL |___|___|___|___|___|___|___|___|___|___|___|
+6. Data urodzenia (dzieĔ-miesiąc-rok)
+
+|___|___|-|___|___|-|___|___|___|___|
+
+%,1)250$&-$2'2.21$1<&+:<3â$7$&+75$16)(52:<&+
+'DWDGRNRQDQLDZ\SãDW\WUDQVIHURZHM
+(dzieĔ-miesiąc-rok)
+
+:W\P
+
+WysokoĞüGRNRQDQHMZ\SãDW\
+WUDQVIHURZHMURG]DMLOLF]ED
+SDSLHUyZZDUWRĞFLRZ\FK
+
+:\VRNRĞüSU]HQRV]RQ\FKZSãDW
+
+]ãJU
+
+
+
+
+
+|___|___|-|___|___|-|___|___|___|___|
+
+
+1D]ZDLQVW\WXFMLILQDQVRZHMGRNWyUHMMHVWGRNRQ\ZDQDZ\SãDWDWUDQVIHURZD
+
+
+
+|___|___|-|___|___|-|___|___|___|___|
+
+
+1D]ZDLQVW\WXFMLILQDQVRZHMGRNWyUHMMHVWGRNRQ\ZDQDZ\SãDWDWUDQVIHURZD
+
+
+
+|___|___|-|___|___|-|___|___|___|___|
+
+
+1D]ZDLQVW\WXFMLILQDQVRZHMGRNWyUHMMHVWGRNRQ\ZDQDZ\SãDWDWUDQVIHURZD
+
+|___|___|-|___|___|-|___|___|___|___|
+
+
+1D]ZDLQVW\WXFMLILQDQVRZHMGRNWyUHMMHVWGRNRQ\ZDQDZ\SãDWDWUDQVIHURZD
+
+]ãJU
+
+6XPDVNãDGHN
+SRGVWDZRZ\FK
+]ãJU
+
+|___|___|-|___|___|-|___|___|___|___|
+
+
+1D]ZDLQVW\WXFMLILQDQVRZHMGRNWyUHMMHVWGRNRQ\ZDQDZ\SãDWDWUDQVIHURZD
+
+
+
+1) NaleĪy podaüNROHMQ\QXPHU]DãąF]QLNDZRJyOQHMOLF]ELHVNãDGDQ\FK]DãąF]QLNyZ,.(&
+2) W przypadku oszczĊdzająFHJRPDMąFHJRPLHMVFH]DPLHV]NDQLD]DJUDQLFą naleĪy podaüQXPHUVãXĪąF\LGHQW\ILNDFMLGODFHOyZSRGDWNRZ\FK
+lub ubezpieczeĔVSRãHF]Q\FKZLQQ\PSDĔVWZLH]JRGQLH]DUWXVWXVWDZ\]GQLDSDĨG]LHUQLND
+
+UR]DVDGDFKHZLGHQFMLLLGHQW\ILNDcji
+SRGDWQLNyZLSãDWQLNyZ ']8]U1U
+SR]]SyĨn. zm.).
+ :SU]\SDGNXZ\SãDW\WUDQVIHURZHM],.(OXESURJUDPXHPHU\WDOQHJRRVRE\]PDUãHMSRGDMHVLĊ informacjĊ dotyczącą wysokoĞFLZ\SãDW\WUDQVIHURZHM
+],.(]PDUãHJRRV]F]ĊdzająFHJROXE]SURJUDPXHPHU\WDOQHJR]PDUãHJRXF]HVWQLNa. Rodzaj i liczbĊSDSLHUyZZDUWRĞFLRZ\FK]JURPDG]RQ\FK
+w podmiocie prowadząF\PG]LDãDOQRĞü maklerską wpisuje siĊZSU]\SDGNXWUDQVIHUXSDSLHUyZZDUWRĞFLRZ\FK
+ :SU]\SDGNXWUDQVIHUXVNãDGHNSRGVWDZRZ\FKZQLHVLRQ\FKXSU]HGQLRSU]H]SUDFRGDZFĊGRSURJUDPXHPHU\WDOQHJRZSLVXMHVLĊ]DUyZQRZDUWRĞü
+SU]HQLHVLRQ\FKZSãDWQD,.(MDNUyZQLHĪ sumĊVNãDGHNSRGVWDZRZ\FKZSãDFRQ\FKGRSURJUDPXHPHU\WDOQHJRZSRV]F]HJyOQ\FKODWDFK
+ :SU]\SDGNXJG\Z\SãDWDWUDQVIHURZDMHVWGRNRQ\ZDQDGRSURJUDPXHPHU\WDOQHJRZSR]\FMLWHMSodaje siĊ dane zarządzająFHJRLSUDFRGDZF\
+prowadząFHJRSURJUDPHPHU\WDOQ\
+
+IKE-2/C(2)
+
+Dziennik Ustaw Nr 239
+
+— 13870 —
+
+:W\P
+
+WysokoĞüGRNRQDQHMZ\SãDW\
+WUDQVIHURZHMURG]DMLOLF]ED
+SDSLHUyZZDUWRĞFLRZ\FK
+
+'DWDGRNRQDQLDZ\SãDW\WUDQVIHURZHM
+(dzieĔ-miesiąc-rok)
+
+Poz. 1427
+
+:\VRNRĞüSU]HQRV]RQ\FKZSãDW
+
+]ãJU
+
+]ãJU
+
+6XPDVNãDGHN
+SRGVWDZRZ\FK
+]ãJU
+
+|___|___|-|___|___|-|___|___|___|___|
+
+
+1D]ZDLQVW\WXFMLILQDQVRZHMGRNWyUHMMHVWGRNRQ\ZDQDZ\SãDWDWUDQVIHURZD
+
+
+
+|___|___|-|___|___|-|___|___|___|___|
+
+
+1D]ZDLQVW\WXFMLILQDQVRZHMGRNWyUHMMHVWGRNRQ\ZDQDZ\SãDWDWUDQVIHURZD
+
+
+
+|___|___|-|___|___|-|___|___|___|___|
+
+
+1D]ZDLQVW\WXFMLILQDQVRZHMGRNWyUHMMHVWGRNRQ\ZDQDZ\SãDWDWUDQVIHURZD
+
+
+
+|___|___|-|___|___|-|___|___|___|___|
+
+
+1D]ZDLQVW\WXFMLILQDQVRZHMGRNWyUHMMHVWGRNRQ\ZDQDZ\SãDWDWUDQVIHURZD
+
+
+
+|___|___|-|___|___|-|___|___|___|___|
+
+
+1D]ZDLQVW\WXFMLILQDQVRZHMGRNWyUHMMHVWGRNRQ\ZDQDZ\SãDWDWUDQVIHURZD
+
+
+
+|___|___|-|___|___|-|___|___|___|___|
+
+
+1D]ZDLQVW\WXFMLILQDQVRZHMGRNWyUHMMHVWGRNRQ\ZDQDZ\SãDWDWUDQVIHURZD
+
+
+
+|___|___|-|___|___|-|___|___|___|___|
+
+
+1D]ZDLQVW\WXFMLILQDQVRZHMGRNWyUHMMHVWGRNRQ\ZDQDZ\SãDWDWUDQVIHURZD
+
+5$=(0
+NaleĪy podaü sumĊGRNRQDQ\FKZ\SãDW
+WUDQVIHURZ\FK]NROXPQ\E
+
+IKE-2/C(2)
+
+
+
+
+
+Dziennik Ustaw Nr 239
+
+— 13871 —
+
+Poz. 1427
+Załącznik nr 5
+
+WZÓR
+
+1. Numer Identyfikacji Podatkowej instytucji wystawiającej informacjĊ
+|___|___|___|___|___|___|___|___|___|___|
+
+,.('
+
+,1)250$&-$2'2.21$1<&+&=ĉĝ&,2:<&+=:527$&+
+=,1'<:,'8$/1(*2.217$(0(5<7$/1(*2
+
+1U]Dãącznika
+
+|___|___|/|___|___|
+
+=Dãącznik do informacji IKE-2
+
+$'$1(,'(17<),.$&<-1(26=&=ĉ'=$-ĄCEGO
+3. Identyfikator podatkowy (NIP albo numer PESEL)
+
+4. Nazwisko
+
+NIP |___|___|___|___|___|___|___|___|___|___|
+5. Pierwsze imiĊ
+
+Numer PESEL |___|___|___|___|___|___|___|___|___|___|___|
+6. Data urodzenia (dzieĔ-miesiąc-rok)
+
+|___|___|-|___|___|-|___|___|___|___|
+
+%,1)250$&-$2'2.21$1<&+&=ĉĝ&,2:<&+=:527$&+
+'DWDGRNRQDQLD
+F]ĊĞFLRZHJR]ZURWX
+(dzieĔ-miesiąc-rok)
+
+:DUWRĞüUR]OLF]RQ\FK
+ZSãDWSU]\GDQ\P
+F]ĊĞFLRZ\P]ZURFLH
+]ãJU
+
+:\VRNRĞüGRNRQDQHJR
+F]ĊĞFLRZHJR]ZURWX
+
+1D]ZDLQVW\WXFMLILQDQVRZHMGRNRQXMąFHM
+F]ĊĞFLRZHJR]ZURWX
+
+]ãJU
+
+|___|___|-|___|___|-|___|___|___|___|
+
+
+
+
+
+|___|___|-|___|___|-|___|___|___|___|
+
+
+
+
+
+|___|___|-|___|___|-|___|___|___|___|
+
+
+
+
+
+|___|___|-|___|___|-|___|___|___|___|
+
+
+
+
+
+|___|___|-|___|___|-|___|___|___|___|
+
+
+
+
+
+|___|___|-|___|___|-|___|___|___|___|
+
+
+
+
+
+|___|___|-|___|___|-|___|___|___|___|
+
+
+
+
+
+|___|___|-|___|___|-|___|___|___|___|
+
+
+
+
+
+|___|___|-|___|___|-|___|___|___|___|
+
+
+
+
+
+|___|___|-|___|___|-|___|___|___|___|
+
+
+
+
+
+
+
+
+
+|___|___|-|___|___|-|___|___|___|___|
+
+
+
+
+
+|___|___|-|___|___|-|___|___|___|___|
+
+
+
+
+
+|___|___|-|___|___|-|___|___|___|___|
+
+
+
+
+
+|___|___|-|___|___|-|___|___|___|___|
+
+
+
+
+
+|___|___|-|___|___|-|___|___|___|___|
+
+
+
+
+
+|___|___|-|___|___|-|___|___|___|___|
+
+
+
+
+
+|___|___|-|___|___|-|___|___|___|___|
+
+
+
+
+
+|___|___|-|___|___|-|___|___|___|___|
+
+1) NaleĪy podaüNROHMQ\QXPHU]DãąF]QLNDZRJyOQHMOLF]ELHVNãDGDQ\FK]DãąF]QLNyZ,.('
+2) W przypadku oszczĊdzająFHJRPDMąFHJRPLHMVFH]DPLHV]NDQLD]DJUDQLFą naleĪy podaüQXPHUVãXĪąF\LGHQW\ILNDFMLGODFHOyZSRGDWNRZ\FK
+lub ubezpieczeĔVSRãHF]Q\FKZLQQ\PSDĔVWZLH]JRGQLH]DUWXVWXVWDZ\]GQLDSDĨG]LHUQLND
+
+UR]DVDGDFKHZLGHQFMLLLGHQW\ILNDcji
+SRGDWQLNyZLSãDWQLNyZ ']8]U1U
+SR]]SyĨn. zm.).
+3) Kwota bĊdąca podstawąGRREOLF]HQLDGRFKRGXSU]\GDQ\PF]ĊĞFLRZ\P]ZURFLHZ\OLF]RQDMDNRLORF]\QNZRW\F]ĊĞFLRZHJR]ZURWXRUD]ZVNDĨnika
+stanowiąFHJRLORUD]VXP\ZSãDWQD,.(GRZDUWRĞci ĞURGNyZ]JURPDG]RQ\FKQDW\PNRQFLHSU]\GDQ\PF]ĊĞciowym zwrocie.
+
+IKE-'(2)
+
+Dziennik Ustaw Nr 239
+
+— 13872 —
+
+:DUWRĞüUR]OLF]RQ\FK
+ZSãDWSU]\GDQ\P
+F]ĊĞFLRZ\P]ZURFLH
+]ãJU
+
+:\VRNRĞüGRNRQDQHJR
+F]ĊĞFLRZHJR]ZURWX
+
+1D]ZDLQVW\WXFMLILQDQVRZHMGRNRQXMąFHM
+F]ĊĞFLRZHJR]ZURWX
+
+'DWDGRNRQDQLD
+F]ĊĞFLRZHJR]ZURWX
+(dzieĔ-miesiąc-rok)
+
+Poz. 1427
+
+]ãJU
+
+|___|___|-|___|___|-|___|___|___|___|
+
+
+
+
+
+|___|___|-|___|___|-|___|___|___|___|
+
+
+
+
+
+|___|___|-|___|___|-|___|___|___|___|
+
+
+
+
+
+|___|___|-|___|___|-|___|___|___|___|
+
+
+
+
+
+|___|___|-|___|___|-|___|___|___|___|
+
+
+100.
+
+
+101.
+
+102.
+
+|___|___|-|___|___|-|___|___|___|___|
+103.
+
+
+104.
+
+
+105.
+
+106.
+
+|___|___|-|___|___|-|___|___|___|___|
+107.
+
+
+108.
+
+
+109.
+
+110.
+
+|___|___|-|___|___|-|___|___|___|___|
+111.
+
+
+112.
+
+
+113.
+
+114.
+
+|___|___|-|___|___|-|___|___|___|___|
+115.
+
+
+116.
+
+
+117.
+
+118.
+
+|___|___|-|___|___|-|___|___|___|___|
+119.
+
+
+120.
+
+
+121.
+
+122.
+
+|___|___|-|___|___|-|___|___|___|___|
+123.
+
+
+124.
+
+
+125.
+
+126.
+
+|___|___|-|___|___|-|___|___|___|___|
+127.
+
+
+128.
+
+
+129.
+
+130.
+
+|___|___|-|___|___|-|___|___|___|___|
+131.
+
+
+132.
+
+
+133.
+
+134.
+
+|___|___|-|___|___|-|___|___|___|___|
+135.
+
+
+136.
+
+
+137.
+
+138.
+
+|___|___|-|___|___|-|___|___|___|___|
+139.
+
+
+140.
+
+
+141.
+
+142.
+
+|___|___|-|___|___|-|___|___|___|___|
+143.
+
+
+144.
+
+
+145.
+
+146.
+
+|___|___|-|___|___|-|___|___|___|___|
+147.
+
+
+148.
+
+
+149.
+
+150.
+
+|___|___|-|___|___|-|___|___|___|___|
+151.
+
+
+152.
+
+
+153.
+
+154.
+
+|___|___|-|___|___|-|___|___|___|___|
+155.
+
+
+156.
+
+
+157.
+
+158.
+
+
+160.
+
+
+161.
+
+162.
+
+|___|___|-|___|___|-|___|___|___|___|
+163.
+
+
+164.
+
+
+165.
+
+166.
+
+|___|___|-|___|___|-|___|___|___|___|
+167.
+
+
+168.
+
+
+169.
+
+170.
+
+|___|___|-|___|___|-|___|___|___|___|
+171.
+
+
+172.
+
+
+173.
+
+174.
+
+|___|___|-|___|___|-|___|___|___|___|
+175.
+
+
+176.
+
+
+177.
+
+178.
+
+|___|___|-|___|___|-|___|___|___|___|
+179.
+
+
+180.
+
+
+181.
+
+182.
+
+|___|___|-|___|___|-|___|___|___|___|
+5$=(0
+NaleĪy podaü sumĊGRNRQDQ\FK
+czĊĞFLRZ\FK]ZURWyZ]NROXPQ\F
+
+
+
+
+183.
+
+|___|___|-|___|___|-|___|___|___|___|
+159.
+
+IKE-'(2)
+
+
+
+Dziennik Ustaw Nr 239
+
+— 13873 —
+
+Poz. 1427
+Załącznik nr 6
+
+WZÓR
+
+1. Numer Identyfikacji Podatkowej instytucji wystawiającej informacjĊ
+|___|___|___|___|___|___|___|___|___|___|
+
+IKE-2/E
+,1)250$&-$2,1'<:,'8$/1<0.21&,((0(5<7$/1<026=&=ĉ'=$-ĄCEGO
+
+1U]Dãącznika
+
+|___|___|/|___|___|
+
+=Dãącznik do informacji IKE-2
+
+$'$1(,'(17<),.$&<-1(26=&=ĉ'=$-ĄCEGO
+
+3. Identyfikator podatkowy (NIP albo numer PESEL)
+
+4. Nazwisko
+
+NIP |___|___|___|___|___|___|___|___|___|___|
+Numer PESEL |___|___|___|___|___|___|___|___|___|___|___|
+5. Pierwsze imiĊ
+6. Data urodzenia (dzieĔ-miesiąc-rok)
+
+|___|___|-|___|___|-|___|___|___|___|
+
+%'$1(,'(17<),.8-Ą&(,1'<:,'8$/1(.2172(0(5<7$/1(
+%'$1(,'(17<),.$&<-1(,$'5(6,167<78&-,),1$162:(%'$1(,'(17<),.$&<-1(
+1D]ZDSHãQD
+1D]ZDVNUyFRQD
+9. Identyfikator REGON
+
+|___|___|___|___|___|___|___|___|___|___|___|___|___|___|
+
+%$'5(66,('=,%<
+10. Kraj
+
+:RMHZyG]WZR
+
+13. Gmina
+
+8OLFD
+
+18. Kod pocztowy
+
+15. Nr domu
+
+16. Nr lokalu
+
+28. Nr domu
+
+29. Nr lokalu
+
+19. Poczta
+
+0LHMVFRZRĞü
+
+12. Powiat
+
+%'$1(,'(17<),.$&<-1(,$'5(6,167<78&-,),1$162:(%'$1(,'(17<),.$&<-1(
+1D]ZDSHãQD
+
+1D]ZDVNUyFRQD
+
+22. Identyfikator REGON
+
+|___|___|___|___|___|___|___|___|___|___|___|___|___|___|
+
+%$'5(66,('=,%<
+
+:RMHZyG]WZR
+
+25. Powiat
+
+23. Kraj
+26. Gmina
+
+0LHMVFRZRĞü
+
+8OLFD
+
+31. Kod pocztowy
+
+32. Poczta
+
+%2=1$&=(1,(,.(26=&=ĉ'=$-Ą&(*2
+
+1) NaleĪy podaüNROHMQ\QXPHU]DãąF]QLNDZRJyOQHMOLF]ELHVNãDGDQ\FK]DãąF]QLNyZ,.((
+2) W przypadku oszczĊdzająFHJRPDMąFHJRPLHMVFH]DPLHV]NDQLD]DJUDQLFą naleĪy podaüQXPHUVãXĪąF\LGHQW\ILNDFMLGODFHOyZSRGDWNRZ\FK
+lub ubezpieczeĔVSRãHF]Q\FKZLQQ\PSDĔVWZLH]JRGQLH]DUWXVWXVWDZ\]GQLDSDĨG]LHUQLND
+
+UR]DVDGDFKHZLGHQFMLLLGHQW\ILNDcji
+SRGDWQLNyZLSãDWQLNyZ ']8]U1U
+SR]]SyĨn. zm.).
+
+IKE-2/E(2)
+
+Dziennik Ustaw Nr 239
+
+— 13874 —
+
+Załącznik nr 7
+
+WZÓR
+
+Poz. 1427
+
+Dziennik Ustaw Nr 239
+
+— 13875 —
+
+Poz. 1427
+
+''$1(2:3â$7$&+ 25$=W<3â$7$&+75$16)(52:<&+
+
+6XPDZSãDWRJyãHPZRNUHVLHRV]F]ĊG]DQLD
+
+NaleĪy wpisaü sumĊZV]\VWNLFKSR]Å5$=(0µ]]DãąF]QLNyZ,.=($
+6XPDSU]\MĊW\FKZ\SãDWWUDQVIHURZ\FKRJyãHPZRNUHVLHRV]F]ĊG]DQLD
+
+NaleĪy wpisaü sumĊZV]\VWNLFKSR]Å5$=(0µ]]DãąF]QLNyZ,.=(%
+6XPDGRNRQDQ\FKZ\SãDWWUDQVIHURZ\FKRJyãHPZRNUHVLHRV]F]ĊG]DQLD
+
+'DWDSLHUZV]HMZSãDW\OXEGDWDSU]\MĊFLDSLHUZV]HMZ\SãDW\WUDQVIHURZHM (dzieĔ-miesiąc-rok)
+
+|___|___|-|___|___|-|___|___|___|___|
+
+]ãJU
+]ãJU
+
+NaleĪy wpisaü sumĊZV]\VWNLFKSR]Å5$=(0µ]]DãąF]QLNyZ,.=(&
+7\WXãZ\SãDW\WUDQVIHURZHM
+$NWXDOQDZDUWRĞü ĞURGNyZSRFKRG]ąF\FK]ZSãDWQD,.=(
+
+]ãJU
+
+]ãJU
+
+('$1(262%<2'32:,('=,$/1(-=$6325=Ą'=(1,(,1)250$&-,
+50. ImiĊ
+
+51. Nazwisko
+
+)XQNFMD
+
+53. Data sporządzenia informacji (dzieĔ-miesiąc-rok)
+
+|___|___|-|___|___|-|___|___|___|___|
+
+54. Podpis
+
+F. ,1)250$&-(2=$âĄ&=1,.$&+
+
+W poz. 55-58 podaü liczbĊGRãąF]RQ\FK]DãąF]QLNyZ
+,.=($
+,.=(%
+
+,.=(&
+
+ :\SHãQLDVLĊZSU]\SDGNXJG\SRGVWDZąGRNRQDQLDZ\SãDW\WUDQVIHURZHMMHVWDUWXVW ustawy.
+6) Podaje siĊ wartoĞü ĞURGNyZSRFKRG]ąF\FK]ZSãDWQD,.=(QDG]LHĔ sporządzenia informacji.
+
+IK=E-2(1)
+
+IKZE-2/D
+
+Dziennik Ustaw Nr 239
+
+— 13876 —
+
+Załącznik nr 8
+
+WZÓR
+
+Poz. 1427
+
+Dziennik Ustaw Nr 239
+
+6XPDZSãDW
+w danym roku kalendarzowym
+]ãJU
+
+Poz. 1427
+
+Nazwa instytucji finansowej przyjmująFHMZSãDWĊ
+
+— 13877 —
+
+|___|___|___|___|
+
+|___|___|___|___|
+
+|___|___|___|___|
+
+|___|___|___|___|
+
+|___|___|___|___|
+
+|___|___|___|___|
+
+|___|___|___|___|
+100.
+
+|___|___|___|___|
+
+|___|___|___|___|
+
+|___|___|___|___|
+
+|___|___|___|___|
+
+|___|___|___|___|
+
+101.
+
+|___|___|___|___|
+103.
+
+104.
+
+|___|___|___|___|
+106.
+
+107.
+
+102.
+
+105.
+
+108.
+
+|___|___|___|___|
+109.
+|___|___|___|___|
+112.
+
+110.
+113.
+
+|___|___|___|___|
+115.
+
+116.
+
+|___|___|___|___|
+118.
+
+119.
+
+|___|___|___|___|
+121.
+
+111.
+
+114.
+
+117.
+
+120.
+
+122.
+125.
+
+|___|___|___|___|
+127.
+
+128.
+
+123.
+
+|___|___|___|___|
+124.
+
+|___|___|___|___|
+130.
+
+131.
+134.
+
+|___|___|___|___|
+136.
+
+137.
+
+|___|___|___|___|
+139.
+
+140.
+
+|___|___|___|___|
+5$=(0
+NaleĪy podaü sumĊ
+ZSãDW]NROXPQ\E
+
+IK=E-2/A(1)
+
+132.
+
+135.
+
+138.
+
+|___|___|___|___|
+145.
+
+129.
+
+|___|___|___|___|
+133.
+
+|___|___|___|___|
+142.
+
+126.
+
+141.
+
+143.
+
+144.
+
+146.
+
+147.
+
+148.
+
+Dziennik Ustaw Nr 239
+
+— 13878 —
+
+Poz. 1427
+Załącznik nr 9
+
+WZÓR
+
+1. Numer Identyfikacji Podatkowej instytucji wystawiającej informacjĊ
+|___|___|___|___|___|___|___|___|___|___|
+
+,.=(%
+
+,1)250$&-$235=<-ĉ7<&+:<3â$7$&+75$16)(52:<&+
+1$,1'<:,'8$/1(.2172=$%(=3,(&=(1,$(0(5<7$/1(*2
+
+1U]Dãącznika
+
+|___|___|/|___|___|
+
+=Dãącznik do informacji IKE-2
+
+$'$1(,'(17<),.$&<-1(26=&=ĉ'=$-ĄCEGO
+
+3. Identyfikator podatkowy (NIP albo numer PESEL)
+
+4. Nazwisko
+
+NIP |___|___|___|___|___|___|___|___|___|___|
+5. Pierwsze imiĊ
+
+Numer PESEL |___|___|___|___|___|___|___|___|___|___|___|
+6. Data urodzenia (dzieĔ-miesiąc-rok)
+
+|___|___|-|___|___|-|___|___|___|___|
+
+%,1)250$&-$235=<-ĉ7<&+:<3â$7$&+75$16)(52:<&+
+
+'DWDSU]\MĊFLDZ\SãDW\WUDQVIHURZHM
+(dzieĔ-miesiąc-rok)
+
+|___|___|-|___|___|-|___|___|___|___|
+
+|___|___|-|___|___|-|___|___|___|___|
+
+
+
+
+
+|___|___|-|___|___|-|___|___|___|___|
+
+
+
+|___|___|-|___|___|-|___|___|___|___|
+
+
+
+Nazwa instytucji finansowej dokonująFHMZ\SãDW\WUDQVIHURZHM
+
+WysokoĞü przyjĊWHMZ\SãDW\
+WUDQVIHURZHMURG]DMLOLF]ED
+SDSLHUyZZDUWRĞFLRZ\FK
+]ãJU
+
+|___|___|-|___|___|-|___|___|___|___|
+
+
+
+|___|___|-|___|___|-|___|___|___|___|
+
+
+
+|___|___|-|___|___|-|___|___|___|___|
+
+
+
+|___|___|-|___|___|-|___|___|___|___|
+
+
+
+1) NaleĪy podaüNROHMQ\QXPHU]DãąF]QLNDZRJyOQHMOLF]ELHVNãDGDQ\FK]DãąF]QLNyZ,.=(%
+2) W przypadku oszczĊdzająFHJRPDMąFHJRPLHMVFH]DPLHV]NDQLD]DJUDQLFą naleĪy podaüQXPHUVãXĪąF\LGHQW\ILNDFMLGODFHOyZSRGDWNRZ\FK
+lub ubezpieczeĔVSRãHF]Q\FKZLQQ\PSDĔVWZLH]JRGQLH]DUWXVWXVWDZ\]GQLDSDĨG]LHUQLND
+
+UR]DVDGDFKHZLGHQFMLLLGHQW\ILNDcji
+SRGDWQLNyZLSãDWQLNyZ ']8]U1U
+SR]]SyĨn. zm.).
+3) Podaje siĊ datĊZSã\ZXSU]\MPRZDQHMZ\SãDW\WUDQVIHURZHM
+ :SU]\SDGNXZ\SãDW\WUDQVIHURZHM],.=(RVRE\]PDUãHMSRGDMHVLĊ informacjĊ dotyczącą wysokoĞFLZ\SãDW\WUDQVIHURZHM],.=(]PDUãHJR
+oszczĊdzająFHJR5RG]DMLOLF]EĊSDSLHUyZZDUWRĞFLRZ\FK]JURPDG]RQ\FKZSRGPLRFLHSURZDG]ąF\PG]LDãDOQRĞü maklerską wpisuje siĊ
+ZSU]\SDGNXWUDQVIHUXSDSLHUyZZDUWRĞFLRZ\FK
+
+IK=E-2/B(1)
+
+Dziennik Ustaw Nr 239
+
+— 13879 —
+
+WysokoĞü przyjĊWHMZ\SãDW\
+WUDQVIHURZHMURG]DMLOLF]ED
+SDSLHUyZZDUWRĞFLRZ\FK
+]ãJU
+
+|___|___|-|___|___|-|___|___|___|___|
+
+|___|___|-|___|___|-|___|___|___|___|
+
+
+
+
+
+|___|___|-|___|___|-|___|___|___|___|
+
+
+
+|___|___|-|___|___|-|___|___|___|___|
+
+
+
+|___|___|-|___|___|-|___|___|___|___|
+
+
+
+Nazwa instytucji finansowej dokonująFHMZ\SãDW\WUDQVIHURZHM
+
+'DWDSU]\MĊFLDZ\SãDW\WUDQVIHURZHM
+(dzieĔ-miesiąc-rok)
+
+Poz. 1427
+
+|___|___|-|___|___|-|___|___|___|___|
+
+
+
+|___|___|-|___|___|-|___|___|___|___|
+
+
+
+
+
+|___|___|-|___|___|-|___|___|___|___|
+
+|___|___|-|___|___|-|___|___|___|___|
+
+
+
+|___|___|-|___|___|-|___|___|___|___|
+
+
+
+|___|___|-|___|___|-|___|___|___|___|
+5$=(0
+NaleĪy podaü sumĊ przyjĊW\FKZ\SãDW
+WUDQVIHURZ\FK]NROXPQ\E
+
+IK=E-2/B(1)
+
+
+
+
+Dziennik Ustaw Nr 239
+
+— 13880 —
+
+Poz. 1427
+Załącznik nr 10
+
+WZÓR
+
+1. Numer Identyfikacji Podatkowej instytucji wystawiającej informacjĊ
+|___|___|___|___|___|___|___|___|___|___|
+
+,.=(&
+
+,1)250$&-$2'2.21$1<&+:<3â$7$&+75$16)(52:<&+
+=,1'<:,'8$/1(*2.217$=$%(=3,(&=(1,$(0(5<7$/1(*2
+
+1U]Dãącznika
+
+|___|___|/|___|___|
+
+=Dãącznik do informacji IKE-2
+
+$'$1(,'(17<),.$&<-1(26=&=ĉ'=$-ĄCEGO
+
+3. Identyfikator podatkowy (NIP albo numer PESEL)
+
+4. Nazwisko
+
+NIP |___|___|___|___|___|___|___|___|___|___|
+5. Pierwsze imiĊ
+
+Numer PESEL |___|___|___|___|___|___|___|___|___|___|___|
+6. Data urodzenia (dzieĔ-miesiąc-rok)
+
+|___|___|-|___|___|-|___|___|___|___|
+
+%,1)250$&-$2'2.21$1<&+:<3â$7$&+75$16)(52:<&+
+'DWDGRNRQDQLDZ\SãDW\WUDQVIHURZHM
+(dzieĔ-miesiąc-rok)
+
+|___|___|-|___|___|-|___|___|___|___|
+
+|___|___|-|___|___|-|___|___|___|___|
+
+
+
+
+
+|___|___|-|___|___|-|___|___|___|___|
+
+
+
+|___|___|-|___|___|-|___|___|___|___|
+
+
+
+1D]ZDLQVW\WXFMLILQDQVRZHMGRNWyUHMMHVWGRNRQ\Zana
+Z\SãDWDWUDQVIHURZD
+
+WysokoĞüGRNRQDQHMZ\SãDW\
+WUDQVIHURZHMURG]DMLOLF]ED
+SDSLHUyZZDUWRĞFLRZ\FK
+]ãJU
+
+|___|___|-|___|___|-|___|___|___|___|
+
+
+
+|___|___|-|___|___|-|___|___|___|___|
+
+
+
+|___|___|-|___|___|-|___|___|___|___|
+
+
+
+|___|___|-|___|___|-|___|___|___|___|
+
+
+
+1) NaleĪy podaüNROHMQ\QXPHU]DãąF]QLNDZRJyOQHMOLF]ELHVNãDGDQ\FK]DãąF]QLNyZ,.=(&
+2) W przypadku oszczĊdzająFHJRPDMąFHJRPLHMVFH]DPLHV]NDQLD]DJUDQLFą naleĪy podaüQXPHUVãXĪąF\LGHQW\ILNDFMLGODFHOyZSRGDWNRZ\FK
+lub ubezpieczeĔVSRãHF]Q\FKZLQQ\PSDĔVWZLH]JRGQLH]DUWXVWXVWDZ\]GQLDSDĨG]LHUQLND
+
+UR]DVDGDFKHZLGHQFMLLLGHQW\ILNDcji
+SRGDWQLNyZLSãDWQLNyZ ']8]U1U
+SR]]SyĨn. zm.).
+3) Rodzaj i liczbĊSDSLHUyZZDUWRĞFLRZ\FK]JURPDG]RQ\FKZSRGPLRFLHSURZDG]ąF\PG]LDãDOQRĞü maklerską wpisuje siĊ w przypadku transferu
+SDSLHUyZZDUWRĞFLRZ\FK
+
+IK=E-2/C(1)
+
+Dziennik Ustaw Nr 239
+
+— 13881 —
+
+WysokoĞü przyjĊWHMZ\SãDW\
+WUDQVIHURZHMURG]DMLOLF]ED
+SDSLHUyZZDUWRĞFLRZ\FK
+]ãJU
+
+|___|___|-|___|___|-|___|___|___|___|
+
+|___|___|-|___|___|-|___|___|___|___|
+
+
+
+
+
+|___|___|-|___|___|-|___|___|___|___|
+
+
+
+|___|___|-|___|___|-|___|___|___|___|
+
+
+
+|___|___|-|___|___|-|___|___|___|___|
+
+
+
+1D]ZDLQVW\WXFMLILQDQVRZHMGRNWyUHMMHVWGRNRQ\Zana
+Z\SãDWDWUDQVIHURZD
+
+'DWDSU]\MĊFLDZ\SãDW\WUDQVIHURZHM
+(dzieĔ-miesiąc-rok)
+
+Poz. 1427
+
+|___|___|-|___|___|-|___|___|___|___|
+
+
+
+|___|___|-|___|___|-|___|___|___|___|
+
+
+
+
+
+|___|___|-|___|___|-|___|___|___|___|
+
+|___|___|-|___|___|-|___|___|___|___|
+
+
+
+|___|___|-|___|___|-|___|___|___|___|
+
+
+
+|___|___|-|___|___|-|___|___|___|___|
+5$=(0
+NaleĪy podaü sumĊ przyjĊW\FKZ\SãDW
+WUDQVIHURZ\FK]NROXPQ\E
+
+IK=E-2/C(1)
+
+
+
+
+Dziennik Ustaw Nr 239
+
+— 13882 —
+
+Poz. 1427
+Załącznik nr 11
+
+WZÓR
+
+1. Numer Identyfikacji Podatkowej instytucji wystawiającej informacjĊ
+|___|___|___|___|___|___|___|___|___|___|
+
+,.=('
+,1)250$&-$2,1'<:,'8$/1<0.21&,(=$%(=3,(&=(1,$(0(5<7$/1(*2
+26=&=ĉ'=$-ĄCEGO
+
+1U]Dãącznika
+
+|___|___|/|___|___|
+
+=Dãącznik do informacji IKZE-2
+
+$'$1(,'(17<),.$&<-1(26=&=ĉ'=$-ĄCEGO
+
+3. Identyfikator podatkowy (NIP albo numer PESEL)
+
+4. Nazwisko
+
+NIP |___|___|___|___|___|___|___|___|___|___|
+Numer PESEL |___|___|___|___|___|___|___|___|___|___|___|
+5. Pierwsze imiĊ
+6. Data urodzenia (dzieĔ-miesiąc-rok)
+
+|___|___|-|___|___|-|___|___|___|___|
+
+%'$1(,'(17<),.8-Ą&(,1'<:,'8$/1(.2172=$%(=3,(&=(1,$(0(5<7$/1(GO
+%'$1(,'(17<),.$&<-1(,$'5(6,167<78&-,),1$162:(%'$1(,'(17<),.$&<-1(
+1D]ZDSHãQD
+1D]ZDVNUyFRQD
+9. Identyfikator REGON
+
+|___|___|___|___|___|___|___|___|___|___|___|___|___|___|
+
+%$'5(66,('=,%<
+10. Kraj
+
+:RMHZyG]WZR
+
+13. Gmina
+
+18. Kod pocztowy
+
+15. Nr domu
+
+16. Nr lokalu
+
+28. Nr domu
+
+29. Nr lokalu
+
+19. Poczta
+
+0LHMVFRZRĞü
+
+8OLFD
+
+12. Powiat
+
+%'$1(,'(17<),.$&<-1(,$'5(6,167<78&-,),1$162:(%'$1(,'(17<),.$&<-1(
+1D]ZDSHãQD
+
+1D]ZDVNUyFRQD
+
+22. Identyfikator REGON
+
+|___|___|___|___|___|___|___|___|___|___|___|___|___|___|
+
+%$'5(66,('=,%<
+
+:RMHZyG]WZR
+
+25. Powiat
+
+23. Kraj
+26. Gmina
+
+0LHMVFRZRĞü
+
+8OLFD
+
+31. Kod pocztowy
+
+32. Poczta
+
+%2=1$&=(1,(,.=(26=&=ĉ'=$-Ą&(*2
+
+1) NaleĪy podaüNROHMQ\QXPHU]DãąF]QLNDZRJyOQHMOLF]ELHVNãDGDQ\FK]DãąF]QLNyZ,.=('
+2) W przypadku oszczĊdzająFHJRPDMąFHJRPLHMVFH]DPLHV]NDQLD]DJUDQLFą naleĪy podaüQXPHUVãXĪąF\LGHQW\ILNDFMLGODFHOyZSRGDWNRZ\FK
+lub ubezpieczeĔVSRãHF]Q\FKZLQQ\PSDĔVWZLH]JRGQLH]DUWXVWXVWDZ\]GQLDSaĨG]LHUQLND
+
+UR]DVDGDFKHZLGHQFMLLLGHQW\ILNDcji
+SRGDWQLNyZLSãDWQLNyZ ']8]U1U
+SR]]SyĨn. zm.).
+
+IK=E-2/'(1)

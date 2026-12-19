@@ -1,0 +1,731 @@
+ŹRÓDŁO: Dz.U. 2017 poz. 243 (ELI DU/2017/243) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2017/243/text.pdf
+SHA-256 PDF: 76d7cb9683718c506b9d35e085254c14cd0cb81b0f575bb7c3a405bed8926575
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2017/243; wzory_urzedowe.py sprawdz --online)
+
+Marek Głuch
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 10 lutego 2017 r.
+Poz. 243
+ROZPORZĄDZENIE
+MINISTRA Gospodarki morskiej i Żeglugi Śródlądowej 1)
+z dnia 25 stycznia 2017 r.
+w sprawie wzorów certyfikatów rozpoczęcia i zakończenia budowy oraz przebudowy statku
+Na podstawie art. 4 ust. 8 ustawy z dnia 6 lipca 2016 r. o aktywizacji przemysłu okrętowego i przemysłów komplementarnych (Dz. U. poz. 1206 i 1948) zarządza się, co następuje:
+§ 1. Rozporządzenie określa wzór:
+
+certyfikatu rozpoczęcia budowy statku wydawanego przez dyrektora urzędu morskiego, stanowiący załącznik nr 1 do
+rozporządzenia;
+
+certyfikatu rozpoczęcia przebudowy statku wydawanego przez dyrektora urzędu morskiego, stanowiący załącznik
+nr 2 do rozporządzenia;
+
+certyfikatu zakończenia budowy statku wydawanego przez dyrektora urzędu morskiego, stanowiący załącznik nr 3 do
+rozporządzenia;
+
+certyfikatu zakończenia przebudowy statku wydawanego przez dyrektora urzędu morskiego, stanowiący załącznik
+nr 4 do rozporządzenia;
+
+certyfikatu rozpoczęcia budowy statku wydawanego przez dyrektora urzędu żeglugi śródlądowej, stanowiący załącznik nr 5 do rozporządzenia;
+
+certyfikatu rozpoczęcia przebudowy statku wydawanego przez dyrektora urzędu żeglugi śródlądowej, stanowiący załącznik nr 6 do rozporządzenia;
+
+certyfikatu zakończenia budowy statku wydawanego przez dyrektora urzędu żeglugi śródlądowej, stanowiący załącznik nr 7 do rozporządzenia;
+
+certyfikatu zakończenia przebudowy statku wydawanego przez dyrektora urzędu żeglugi śródlądowej, stanowiący
+załącznik nr 8 do rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia.
+Minister Gospodarki Morskiej i Żeglugi Śródlądowej: M. Gróbarczyk
+
+Minister Gospodarki Morskiej i Żeglugi Śródlądowej kieruje działem administracji rządowej – gospodarka morska, na podstawie § 1
+ust. 2 pkt 1 rozporządzenia Prezesa Rady Ministrów z dnia 17 listopada 2015 r. w sprawie szczegółowego zakresu działania Ministra
+Gospodarki Morskiej i Żeglugi Śródlądowej (Dz. U. poz. 1909 i 2091).
+
+Dziennik Ustaw
+
+Załączniki do rozporządzenia Ministra
+Gospodarki Morskiej
+i Żeglugi Śródlądowej
+z dnia 25 stycznia 2017 r.
+(poz. ……..)
+
+Poz. 243
+
+Załączniki do rozporządzenia Ministra Gospodarki Morskiej
+i Żeglugi Śródlądowej z dnia 25 stycznia 2017 r. (poz. 243)
+
+Załącznik nr 1
+
+Wzór
+
+Załącznik nr 1
+
+Wzór
+
+CERTYFIKAT ROZPOCZĘCIA BUDOWY STATKU
+WYDANY PRZEZ DYREKTORA URZĘDU MORSKIEGO
+nr Certyfikatu: …………………………..
+na podstawie art. 4 ust. 1 pkt 1 ustawy z dnia 6 lipca 2016 r. o aktywizacji przemysłu okrętowego i przemysłów
+komplementarnych (Dz. U. poz. 1206, z późn. zm.).
+Dane przedsiębiorcy okrętowego:*
+1. Pełna nazwa:
+…………………………………………………………………………………………………………………………………….
+2. Imię i nazwisko, PESEL:
+…………………………………………………………………………………………………………………………………….
+3. Adres siedziby/zamieszkania: …………………………………………………………………………………………………
+4. NIP/ Numer uzyskany w innym niż Rzeczpospolita Polska państwie służący do celów identyfikacji podatkowej (w przypadku
+przedsiębiorcy zagranicznego): …………………………………………..................……………………………………………
+5. REGON: ……………………………………………………………………………………………………………………….
+6. KRS: …………………………………………………………………………………………………………………………...
+Dane zamawiającego (podmiotu zlecającego budowę statku):
+Pełna nazwa i adres siedziby:
+…………………………………………………………………………………………………………………………………….
+…………………………………………………………………………………………………………………………………….
+Informacje dotyczące umowy na budowę statku:
+1. Data i miejsce zawarcia umowy: …………………………………………….………………………………………………...
+2. Numer umowy: ………………………………………………………………………………………………………………...
+3. Strony umowy: ………………………………………………………………………………………………………………...
+4. Do umowy dołączona została lista dostawców, poddostawców, wykonawców, podwykonawców (Makers List).
+TAK/NIE**
+*Wypełnić właściwe.
+** Niepotrzebne skreślić.
+
+Dziennik Ustaw
+
+Poz. 243
+
+Dane osoby składającej wniosek w imieniu przedsiębiorcy okrętowego:
+1. Imię i nazwisko: ……………………………………………………………………………………………………………….
+2. Rodzaj i numer dokumentu tożsamości: ……………………………………………………………………….........................
+Informacje dotyczące budowy statku:
+Instytucja klasyfikacyjna sprawująca nadzór
+nad budową statku
+Rodzaj i przeznaczenie statku
+Data rozpoczęcia budowy statku (zgodnie
+z umową)
+Kary umowne – wysokość i sposób
+naliczania (zgodnie z umową)
+Data dostawy statku (zgodnie z umową)
+
+………………………………..
+
+……………………………………………………
+
+data i miejsce wydania
+
+podpis osoby uprawnionej wydającej Certyfikat
+
+Dziennik Ustaw
+
+Poz. 243
+
+ZałącznikZałącznik
+nr 2 nr 2
+
+Wzór
+Wzór
+
+CERTYFIKAT ROZPOCZĘCIA PRZEBUDOWY STATKU
+WYDANY PRZEZ DYREKTORA URZĘDU MORSKIEGO
+
+nr Certyfikatu: …………………………..
+na podstawie art. 4 ust. 1 pkt 1 ustawy z dnia 6 lipca 2016 r. o aktywizacji przemysłu okrętowego i przemysłów
+komplementarnych (Dz. U. poz. 1206, z późn. zm.).
+Dane przedsiębiorcy okrętowego:*
+1. Pełna nazwa:
+…………………………………………………………………………………………………………………………………….
+2. Imię i nazwisko, PESEL:
+…………………………………………………………………………………………………………………………………….
+3. Adres siedziby/zamieszkania: …………………………………………………………………………………………………
+4. NIP/ Numer uzyskany w innym niż Rzeczpospolita Polska państwie służący do celów identyfikacji podatkowej (w przypadku
+przedsiębiorcy zagranicznego): ………………………………..................………………………………………………………
+5. REGON: ……………………………………………………………………………………………………………………….
+6. KRS: …………………………………………………………………………………………………………………………...
+Dane zamawiającego (podmiotu zlecającego przebudowę statku):
+Pełna nazwa i adres siedziby: …………………………………………………………………………………………………….
+…………………………………………………………………………………………………………………………………….
+Informacje dotyczące umowy na przebudowę statku:
+1. Data i miejsce zawarcia umowy: ……………………………………………………………………………………………...
+2. Numer umowy: ………………………………………………………………………………………………………………...
+3. Strony umowy: ………………………………………………………………………………………………………………...
+4. Do umowy dołączona została lista dostawców, poddostawców, wykonawców, podwykonawców (Makers List).
+TAK/NIE**
+Dane osoby składającej wniosek w imieniu przedsiębiorcy okrętowego:
+1. Imię i nazwisko: ……………………………………………………………………………………………………………….
+2. Rodzaj i numer dokumentu tożsamości: ……………………………………………………………………….........................
+* Wypełnić właściwe.
+** Niepotrzebne skreślić.
+
+Dziennik Ustaw
+
+Poz. 243
+
+Informacje dotyczące statku i jego przebudowy:
+Instytucja klasyfikacyjna sprawująca
+nadzór nad przebudową statku
+Rodzaj i przeznaczenie statku
+Nazwa statku
+Sygnał rozpoznawczy statku
+Port rejestracji statku
+Pojemność brutto statku
+Numer IMO statku
+Imię i nazwisko/Nazwa oraz adres
+właściciela statku
+Numer identyfikacyjny właściciela
+statku nadany przez IMO
+Data rozpoczęcia przebudowy statku
+(zgodnie z umową)
+Kary umowne – wysokość i sposób
+naliczania (zgodnie z umową)
+Data dostawy statku (zgodnie z
+umową)
+Wartość przebudowy statku brutto
+(zgodnie z umową)
+Cel przebudowy statku (art. 2 ust. 1
+pkt 3 ustawy z dnia 6 lipca 2016 r.
+o aktywizacji przemysłu okrętowego
+i przemysłów komplementarnych)
+
+☐zmiana przeznaczenia statku (powodująca zmiany w certyfikacie
+bezpieczeństwa)
+☐zmiana źródła napędu
+☐inny (wartość całkowita wynosząca co najmniej równowartość w złotych
+kwoty 5 000 000 euro)
+
+………………………………..
+
+……………………………………………………
+
+data i miejsce wydania
+
+podpis osoby uprawnionej wydającej Certyfikat
+
+Dziennik Ustaw
+
+Poz. 243
+
+ZałącznikZałącznik
+nr 3 nr 3
+Wzór
+Wzór
+
+CERTYFIKAT ZAKOŃCZENIA BUDOWY STATKU WYDANY PRZEZ
+DYREKTORA URZĘDU MORSKIEGO
+nr Certyfikatu: …………………………..
+na podstawie art. 4 ust. 1 pkt 1 ustawy z dnia 6 lipca 2016 r. o aktywizacji przemysłu okrętowego i przemysłów
+komplementarnych (Dz. U. poz. 1206, z późn. zm.).
+Dane przedsiębiorcy okrętowego:*
+1. Pełna nazwa:
+…………………………………………………………………………………………………………………………………….
+2. Imię i nazwisko, PESEL:
+…………………………………………………………………………………………………………………………………….
+3. Adres siedziby/zamieszkania: …………………………………………………………………………………………………
+4. NIP/ Numer uzyskany w innym niż Rzeczpospolita Polska państwie służący do celów identyfikacji podatkowej (w przypadku
+przedsiębiorcy zagranicznego): ……………..................……………………………………………………………………........
+5. REGON: ……………………………………………………………………………………………………………………….
+6. KRS: …………………………………………………………………………………………………………………………...
+Dane zamawiającego (podmiotu zlecającego budowę statku):
+Pełna nazwa i adres siedziby: …………………………………………………………………………………………………….
+…………………………………………………………………………………………………………………………………….
+Informacje dotyczące umowy na budowę statku:
+1. Data i miejsce zawarcia umowy: ……………………………………………………………………………………………...
+2. Numer umowy: ………………………………………………………………………………………………………………...
+3. Strony umowy: ………………………………………………………………………………………………………………...
+4. Do umowy dołączona została lista dostawców, poddostawców, wykonawców, podwykonawców (Makers List).
+TAK/NIE**
+Dane osoby składającej wniosek w imieniu przedsiębiorcy okrętowego:
+1. Imię i nazwisko: ……………………………………………………………………………………………………………….
+2. Rodzaj i numer dokumentu tożsamości: ……………………………………………………………………….........................
+* Wypełnić właściwe.
+**Niepotrzebne skreślić.
+
+Dziennik Ustaw
+
+Poz. 243
+
+Informacje na temat dokumentów uznanej organizacji:
+Instytucja wydająca
+
+Rodzaj dokumentu
+
+Data wystawienia
+
+Numer dokumentu
+
+Informacje dotyczące statku i jego budowy:
+Instytucja klasyfikacyjna sprawująca
+nadzór nad budową statku
+Rodzaj i przeznaczenie statku
+Nazwa statku
+Sygnał rozpoznawczy statku
+Port rejestracji statku
+Pojemność brutto statku
+Numer IMO statku
+Imię i nazwisko/Nazwa oraz adres
+właściciela statku
+Numer identyfikacyjny właściciela
+statku nadany przez IMO
+Data rozpoczęcia budowy statku
+(zgodnie z umową)
+Data dostawy statku (zgodnie
+z umową)
+Wartość budowy statku brutto
+(rzeczywista)
+Numer faktury (faktur VAT)
+dotyczącej realizacji umowy na
+budowę/przebudowę statku
+Numer Certyfikatu rozpoczęcia
+budowy statku
+
+………………………………..
+
+……………………………………………………
+
+data i miejsce wydania
+
+podpis osoby uprawnionej wydającej Certyfikat
+
+Dziennik Ustaw
+
+Poz. 243
+Załącznik nr 4
+
+Wzór
+Wzór
+
+Załącznik nr 4
+
+CERTYFIKAT ZAKOŃCZENIA PRZEBUDOWY STATKU
+WYDANY PRZEZ DYREKTORA URZĘDU MORSKIEGO
+nr Certyfikatu: …………………………..
+
+na podstawie art. 4 ust. 1 pkt 1 ustawy z dnia 6 lipca 2016 r. o aktywizacji przemysłu okrętowego i przemysłów
+komplementarnych (Dz. U. poz. 1206, z późn. zm.).
+Dane przedsiębiorcy okrętowego:*
+1. Pełna nazwa:
+…………………………………………………………………………………………………………………………………….
+2. Imię i nazwisko, PESEL:
+…………………………………………………………………………………………………………………………………….
+3. Adres siedziby/zamieszkania: …………………………………………………………………………………………………
+4. NIP/ Numer uzyskany w innym niż Rzeczpospolita Polska państwie służący do celów identyfikacji podatkowej (w przypadku
+przedsiębiorcy zagranicznego): ……………………………………..................……………………………………………........
+5. REGON: ……………………………………………………………………………………………………………………….
+6. KRS: …………………………………………………………………………………………………………………………
+Dane zamawiającego (podmiotu zlecającego przebudowę statku):
+Pełna nazwa i adres siedziby: …………………………………………………………………………………………………….
+……………………………………………………………………………………………………………………….....................
+Informacje dotyczące umowy na przebudowę statku:
+1. Data i miejsce zawarcia umowy: ……………………………………………………………………………………………...
+2. Numer umowy: ………………………………………………………………………………………………………………...
+3. Strony umowy: ………………………………………………………………………………………………………………...
+4. Do umowy dołączona została lista dostawców, poddostawców, wykonawców, podwykonawców (Makers List).
+TAK/NIE**
+Dane osoby składającej wniosek w imieniu przedsiębiorcy okrętowego:
+1. Imię i nazwisko: ……………………………………………………………………………………………………………….
+2. Rodzaj i numer dokumentu tożsamości: ……………………………………………………………………….........................
+
+* Wypełnić właściwe.
+**Niepotrzebne skreślić.
+
+Dziennik Ustaw
+
+Poz. 243
+
+Informacje na temat dokumentów uznanej organizacji:
+Instytucja wydająca
+
+Rodzaj dokumentu
+
+Data wystawienia
+
+Numer dokumentu
+
+Informacje dotyczące statku i jego przebudowy:
+Instytucja klasyfikacyjna sprawująca
+nadzór nad przebudową statku
+Rodzaj i przeznaczenie statku
+Nazwa statku
+Sygnał rozpoznawczy statku
+Port rejestracji statku
+Pojemność brutto statku
+Numer IMO statku
+Imię i nazwisko/Nazwa oraz adres
+właściciela statku
+Numer identyfikacyjny właściciela
+statku nadany przez IMO
+Data rozpoczęcia przebudowy statku
+(zgodnie z umową)
+Data dostawy statku (zgodnie
+z umową)
+Wartość przebudowy statku brutto
+(rzeczywista)
+Numer faktury (faktur VAT)
+dotyczącej realizacji umowy na
+budowę/przebudowę statku
+Cel przebudowy statku (art. 2 ust. 1
+pkt 3 ustawy z dnia 6 lipca 2016 r.
+o aktywizacji przemysłu okrętowego
+i przemysłów komplementarnych)
+Numer Certyfikatu rozpoczęcia
+przebudowy statku
+
+☐zmiana przeznaczenia statku (powodująca zmiany w certyfikacie
+bezpieczeństwa)
+☐zmiana źródła napędu
+☐inny (wartość całkowita wynosząca najmniej równowartość w złotych kwoty
+5 000 000 euro)
+
+………………………………..
+
+……………………………………………………
+
+data i miejsce wydania
+
+podpis osoby uprawnionej wydającej Certyfikat
+
+Dziennik Ustaw
+
+– 10 –
+
+Poz. 243
+Załącznik nr 5
+
+Wzór
+Wzór
+
+Załącznik nr 5
+
+CERTYFIKAT ROZPOCZĘCIA BUDOWY STATKU
+WYDANY PRZEZ DYREKTORA URZĘDU ŻEGLUGI ŚRÓDLĄDOWEJ
+nr Certyfikatu: …………………………..
+na podstawie art. 4 ust. 1 pkt 2 ustawy z dnia 6 lipca 2016 r. o aktywizacji przemysłu okrętowego i przemysłów
+komplementarnych (Dz. U. poz. 1206, z późn. zm.).
+Dane przedsiębiorcy okrętowego:*
+1. Pełna nazwa:
+…………………………………………………………………………………………………………………………………….
+2. Imię i nazwisko, PESEL:
+…………………………………………………………………………………………………………………………………….
+3. Adres siedziby/zamieszkania: …………………………………………………………………………………………………
+4. NIP/ Numer uzyskany w innym niż Rzeczpospolita Polska państwie służący do celów identyfikacji podatkowej (w przypadku
+przedsiębiorcy zagranicznego):
+…………………………………………………………………………………………………………………………………….
+5. REGON: ……………………………………………………………………………………………………………………….
+6. KRS: …………………………………………………………………………………………………………………………...
+Dane zamawiającego (podmiotu zlecającego budowę statku):
+Pełna nazwa i adres siedziby: …………………………………………………………………………………………………....
+…………………………………………………………………………………………………………………………………….
+Informacje dotyczące umowy na budowę statku:
+1. Data i miejsce zawarcia umowy: ……………………………………………………………………………………………...
+2. Numer umowy: ………………………………………………………………………………………………………………...
+3. Strony umowy: ………………………………………………………………………………………………………………...
+4. Do umowy dołączona została lista dostawców, poddostawców, wykonawców, podwykonawców (Makers List).
+TAK/NIE**
+Dane osoby składającej wniosek w imieniu przedsiębiorcy okrętowego:
+1. Imię i nazwisko: ……………………………………………………………………………………………………………….
+2. Rodzaj i numer dokumentu tożsamości: ……………………………………………………………………….........................
+* Wypełnić właściwe.
+** Niepotrzebne skreślić.
+
+Dziennik Ustaw
+
+– 11 –
+
+Poz. 243
+
+Informacje dotyczące budowy statku:
+Instytucja klasyfikacyjna sprawująca nadzór
+nad budową statku
+Rodzaj i przeznaczenie statku (zgodnie
+z umową)
+Data rozpoczęcia budowy statku (zgodnie
+z umową)
+Kary umowne – wysokość i sposób
+naliczania (zgodnie z umową)
+Data dostawy statku (zgodnie z umową)
+
+………………………………..
+
+……………………………………………………
+
+data i miejsce wydania
+
+podpis osoby uprawnionej wydającej Certyfikat
+
+Dziennik Ustaw
+
+– 12 –
+
+Poz. 243
+
+ZałącznikZałącznik
+nr 6 nr 6
+
+Wzór
+Wzór
+
+CERTYFIKAT ROZPOCZĘCIA PRZEBUDOWY STATKU
+WYDANY PRZEZ DYREKTORA URZĘDU ŻEGLUGI ŚRÓDLĄDOWEJ
+nr Certyfikatu: …………………………..
+
+na podstawie art. 4 ust. 1 pkt 2 ustawy z dnia 6 lipca 2016 r. o aktywizacji przemysłu okrętowego i przemysłów
+komplementarnych (Dz. U. poz. 1206, z późn. zm.).
+Dane przedsiębiorcy okrętowego:*
+1. Pełna nazwa:
+…………………………………………………………………………………………………………………………………….
+2. Imię i nazwisko, PESEL:
+…………………………………………………………………………………………………………………………………….
+3. Adres siedziby/zamieszkania: …………………………………………………………………………………………………
+4. NIP/ Numer uzyskany w innym niż Rzeczpospolita Polska państwie służący do celów identyfikacji podatkowej (w przypadku
+przedsiębiorcy zagranicznego): …........................………………………………………………………………………………..
+5. REGON: ……………………………………………………………………………………………………………………….
+6. KRS: …………………………………………………………………………………………………………………………..
+Dane zamawiającego (podmiotu zlecającego przebudowę statku):
+Pełna nazwa i adres siedziby: …………………………………………………………………………………………………….
+…………………………………………………………………………………………………………………………………….
+Informacje dotyczące umowy na przebudowę statku:
+1. Data i miejsce zawarcia umowy: ……………………………………………………………………………………………...
+2. Numer umowy: ………………………………………………………………………………………………………………...
+3. Strony umowy: ………………………………………………………………………………………………………………
+4. Do umowy dołączona została lista dostawców, poddostawców, wykonawców, podwykonawców (Makers List).
+TAK/NIE**
+Dane osoby składającej wniosek w imieniu przedsiębiorcy okrętowego:
+1. Imię i nazwisko: ……………………………………………………………………………………………………………….
+2. Rodzaj i numer dokumentu tożsamości: ……………………………………………………………………….........................
+* Wypełnić właściwe.
+** Niepotrzebne skreślić.
+
+Dziennik Ustaw
+
+– 13 –
+
+Poz. 243
+
+Informacje dotyczące statku i jego przebudowy:
+Instytucja klasyfikacyjna sprawująca
+nadzór nad przebudową statku
+Rodzaj i przeznaczenie statku
+Numer rejestracyjny statku
+Port macierzysty statku
+Wyporność [m3], nośność [t], liczba
+pasażerów
+Jednolity europejski numer
+identyfikacyjny statku
+Imię i nazwisko/Nazwa oraz adres
+właściciela statku
+Data rozpoczęcia przebudowy statku
+(zgodnie z umową)
+Kary umowne – wysokość i sposób
+naliczania (zgodnie z umową)
+Data dostawy statku (zgodnie
+z umową)
+Wartość przebudowy statku brutto
+(zgodnie z umową)
+Cel przebudowy statku (art. 2 ust. 1
+pkt 3 ustawy z dnia 6 lipca 2016 r.
+o aktywizacji przemysłu okrętowego
+i przemysłów komplementarnych)
+
+………………………………..
+data i miejsce wydania
+
+☐zmiana przeznaczenia statku (powodująca zmiany w certyfikacie
+bezpieczeństwa)
+☐zmiana źródła napędu
+☐inny (wartość całkowita wynosząca co najmniej równowartość w złotych
+kwoty 5 000 000 euro)
+
+……………………………………………………
+podpis osoby uprawnionej wydającej Certyfikat
+
+Dziennik Ustaw
+
+– 14 –
+
+Poz. 243
+Załącznik nr 7
+
+Wzór
+Wzór
+
+Załącznik nr 7
+
+CERTYFIKAT ZAKOŃCZENIA BUDOWY STATKU
+WYDANY PRZEZ DYREKTORA URZĘDU ŻEGLUGI ŚRÓDLĄDOWEJ
+nr Certyfikatu: …………………………..
+na podstawie art. 4 ust. 1 pkt 2 ustawy z dnia 6 lipca 2016 r. o aktywizacji przemysłu okrętowego i przemysłów
+komplementarnych (Dz. U. poz. 1206, z późn. zm.).
+Dane przedsiębiorcy okrętowego:*
+1. Pełna nazwa:
+…………………………………………………………………………………………………………………………………….
+2. Imię i nazwisko, PESEL:
+…………………………………………………………………………………………………………………………………….
+3. Adres siedziby/zamieszkania: …………………………………………………………………………………………………
+4. NIP/ Numer uzyskany w innym niż Rzeczpospolita Polska państwie służący do celów identyfikacji podatkowej (w przypadku
+przedsiębiorcy zagranicznego): ………………………………………………………………………………………..................
+5. REGON: ……………………………………………………………………………………………………………………….
+6. KRS: …………………………………………………………………………………………………………………………...
+Dane zamawiającego (podmiotu zlecającego budowę statku):
+Pełna nazwa i adres siedziby:
+…………………………………………………………………………………………………….................................................
+…………………………………………………………………………………………………………………..………………
+Informacje dotyczące umowy na budowę statku:
+1. Data i miejsce zawarcia umowy: ……………………………………………………………………………………………...
+2. Numer umowy: ………………………………………………………………………………………………………………...
+3. Strony umowy: ………………………………………………………………………………………………………………...
+4. Do umowy dołączona została lista dostawców, poddostawców, wykonawców, podwykonawców (Makers List).
+TAK/NIE**
+Dane osoby składającej wniosek w imieniu przedsiębiorcy okrętowego:
+1. Imię i nazwisko: ……………………………………………………………………………………………………………….
+2. Rodzaj i numer dokumentu tożsamości: ……………………………………………………………………….........................
+
+* Wypełnić właściwe.
+** Niepotrzebne skreślić.
+
+Dziennik Ustaw
+
+– 15 –
+
+Poz. 243
+
+Informacje na temat dokumentów uznanej organizacji:
+Instytucja wydająca
+
+Rodzaj dokumentu
+
+Data wystawienia
+
+Numer dokumentu
+
+Informacje dotyczące statku i jego budowy:
+Instytucja klasyfikacyjna sprawująca
+nadzór nad budową statku
+Rodzaj i przeznaczenie statku
+Numer rejestracyjny statku
+Port macierzysty statku
+Wyporność [m3] i nośność [t], liczba
+pasażerów
+Jednolity europejski numer
+identyfikacyjny statku
+Imię i nazwisko/Nazwa oraz adres
+właściciela statku
+Data rozpoczęcia budowy statku
+(zgodnie z umową)
+Data dostawy statku (zgodnie
+z umową)
+Wartość budowy statku brutto
+(rzeczywista)
+Numer faktury (faktur VAT)
+dotyczącej realizacji umowy na
+budowę/przebudowę statku
+Numer Certyfikatu rozpoczęcia
+budowy statku
+
+………………………………..
+
+……………………………………………………
+
+data i miejsce wydania
+
+podpis osoby uprawnionej wydającej Certyfikat
+
+Dziennik Ustaw
+
+– 16 –
+
+Poz. 243
+Załącznik nr 8
+
+Wzór
+Wzór
+
+Załącznik nr 8
+
+CERTYFIKAT ZAKOŃCZENIA PRZEBUDOWY STATKU
+WYDANY PRZEZ DYREKTORA URZĘDU ŻEGLUGI ŚRÓDLĄDOWEJ
+nr Certyfikatu: …………………………..
+na podstawie art. 4 ust. 1 pkt 2 ustawy z dnia 6 lipca 2016 r. o aktywizacji przemysłu okrętowego i przemysłów
+komplementarnych (Dz. U. poz. 1206, z późn. zm. ).
+Dane przedsiębiorcy okrętowego:*
+1. Pełna nazwa:
+…………………………………………………………………………………………………………………………………….
+2. Imię i nazwisko, PESEL:
+…………………………………………………………………………………………………………………………………….
+3. Adres siedziby/zamieszkania: …………………………………………………………………………………………………
+4. NIP/Numer uzyskany w innym niż Rzeczpospolita Polska państwie służący do celów identyfikacji podatkowej (w przypadku
+przedsiębiorcy zagranicznego): …………….................………………………………………………………………………….
+5. REGON: ……………………………………………………………………………………………………………………….
+6. KRS: …………………………………………………………………………………………………………………………...
+Dane zamawiającego (podmiotu zlecającego przebudowę statku):
+Pełna nazwa i adres siedziby: …………………………………………………………………………….....................................
+…………………………………………………………………………………………………………………………………….
+Informacje dotyczące umowy na przebudowę statku:
+1. Data i miejsce zawarcia umowy: ……………………………………………………………………………………………...
+2. Numer umowy: ………………………………………………………………………………………………………………...
+3. Strony umowy: ………………………………………………………………………………………………………………
+4. Do umowy dołączona została lista dostawców, poddostawców, wykonawców, podwykonawców (Makers List).
+TAK/NIE**
+Dane osoby składającej wniosek w imieniu przedsiębiorcy okrętowego:
+1. Imię i nazwisko: ……………………………………………………………………………………………………………….
+2. Rodzaj i numer dokumentu tożsamości: ……………………………………………………………………….........................
+* Wypełnić właściwe.
+** Niepotrzebne skreślić.
+
+Dziennik Ustaw
+
+– 17 –
+
+Poz. 243
+
+Informacje na temat dokumentów uznanej organizacji:
+Instytucja wydająca
+
+Rodzaj dokumentu
+
+Data wystawienia
+
+Numer dokumentu
+
+Informacje dotyczące statku i jego przebudowy:
+Instytucja klasyfikacyjna sprawująca
+nadzór nad przebudową statku
+Rodzaj i przeznaczenie statku
+Numer rejestracyjny statku
+Port macierzysty statku
+Wyporność [m3] i nośność [t], liczba
+pasażerów
+Jednolity europejski numer
+identyfikacyjny statku
+Imię i nazwisko/Nazwa oraz adres
+właściciela statku
+Data rozpoczęcia przebudowy statku
+(zgodnie z umową)
+Data dostawy statku (zgodnie
+z umową)
+Wartość przebudowy statku brutto
+(rzeczywista)
+Numer faktury(faktur VAT)
+dotyczącej realizacji umowy na
+budowę/przebudowę statku
+Cel przebudowy statku (art. 2 ust. 1
+pkt 3 ustawy z dnia 6 lipca 2016 r.
+o aktywizacji przemysłu okrętowego
+i przemysłów komplementarnych)
+Numer Certyfikatu rozpoczęcia
+przebudowy statku
+
+☐zmiana przeznaczenia statku (powodująca zmiany w certyfikacie
+bezpieczeństwa)
+☐zmiana źródła napędu
+☐inny (wartość całkowita wynosząca co najmniej równowartość w złotych
+kwoty 5 000 000 euro)
+
+………………………………..
+
+……………………………………………………
+
+data i miejsce wydania
+
+podpis osoby uprawnionej wydającej Certyfikat

@@ -1,0 +1,1004 @@
+ŹRÓDŁO: Dz.U. 2023 poz. 431 (ELI DU/2023/431) - tekst jednolity; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2023/431/text.pdf
+SHA-256 PDF: 62cafc52f92fc5e0ed4f99725acb5c9e3d0de6e71e7c37c3fb1664c461151fdb
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2023/431; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 7 marca 2023 r.
+Poz. 431
+OBWIESZCZENIE
+MINISTRA FINANSÓW
+z dnia 20 stycznia 2023 r.
+w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Finansów
+w sprawie sposobu dokumentowania przeprowadzonej kontroli przewozu towarów oraz wzorów dokumentów
+1. Na podstawie art. 16 ust. 3 ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych
+aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst rozporządzenia Ministra Finansów z dnia 13 sierpnia 2018 r. w sprawie sposobu dokumentowania przeprowadzonej kontroli przewozu towarów oraz wzorów dokumentów (Dz. U. poz. 1624), z uwzględnieniem zmian wprowadzonych:
+
+rozporządzeniem Ministra Finansów z dnia 30 grudnia 2019 r. zmieniającym rozporządzenie w sprawie sposobu dokumentowania przeprowadzonej kontroli przewozu towarów oraz wzorów dokumentów (Dz. U. poz. 2541);
+
+rozporządzeniem Ministra Finansów z dnia 9 grudnia 2021 r. zmieniającym rozporządzenie w sprawie sposobu dokumentowania przeprowadzonej kontroli przewozu towarów oraz wzorów dokumentów (Dz. U. poz. 2322 oraz z 2022 r.
+poz. 2593);
+
+rozporządzeniem Ministra Finansów z dnia 7 grudnia 2022 r. zmieniającym rozporządzenie w sprawie sposobu dokumentowania przeprowadzonej kontroli przewozu towarów oraz wzorów dokumentów (Dz. U. poz. 2592).
+2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity rozporządzenia nie obejmuje:
+
+§ 2 rozporządzenia Ministra Finansów z dnia 30 grudnia 2019 r. zmieniającego rozporządzenie w sprawie sposobu
+dokumentowania przeprowadzonej kontroli przewozu towarów oraz wzorów dokumentów (Dz. U. poz. 2541), który
+stanowi:
+„§ 2. Rozporządzenie wchodzi w życie z dniem 31 grudnia 2019 r.”;
+
+§ 2 i § 3 rozporządzenia Ministra Finansów z dnia 9 grudnia 2021 r. zmieniającego rozporządzenie w sprawie sposobu
+dokumentowania przeprowadzonej kontroli przewozu towarów oraz wzorów dokumentów (Dz. U. poz. 2322 oraz
+z 2022 r. poz. 2593), które stanowią:
+„§ 2. Druki ścisłego zarachowania, o których mowa w § 7–10 rozporządzenia zmienianego w § 1, mogą być stosowane do wyczerpania zapasów.
+§ 3. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.”;
+
+§ 2 rozporządzenia Ministra Finansów z dnia 7 grudnia 2022 r. zmieniającego rozporządzenie w sprawie sposobu dokumentowania przeprowadzonej kontroli przewozu towarów oraz wzorów dokumentów (Dz. U. poz. 2592), który
+stanowi:
+„§ 2. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.”.
+Minister Finansów: M. Rzeczkowska
+
+Dziennik Ustaw
+
+– 2 –
+
+Poz. 431
+Załącznik do obwieszczenia Ministra Finansów
+z dnia 20 stycznia 2023 r. (Dz. U. poz. 431)
+
+ROZPORZĄDZENIE
+MIN ISTRA FINANSÓW 1)
+z dnia 13 sierpnia 2018 r.
+w sprawie sposobu dokumentowania przeprowadzonej kontroli przewozu towarów
+oraz wzorów dokumentów
+Na podstawie art. 13 ust. 8 ustawy z dnia 9 marca 2017 r. o systemie monitorowania drogowego i kolejowego przewozu
+towarów oraz obrotu paliwami opałowymi2) (Dz. U. z 2023 r. poz. 104) zarządza się, co następuje:
+§ 1. Rozporządzenie określa:
+
+sposób dokumentowania przeprowadzonej kontroli przewozu towarów;
+
+wzory dokumentów stosowanych w toku kontroli przewozu towarów.
+§ 2. 1. Przeprowadzenie kontroli przewozu towarów dokumentuje się przez:
+
+zamieszczenie, niezwłocznie po zakończeniu kontroli, w rejestrze zgłoszeń, o którym mowa w art. 4 ustawy z dnia
+9 marca 2017 r. o systemie monitorowania drogowego i kolejowego przewozu towarów oraz obrotu paliwami opałowymi, zwanym dalej „rejestrem”, adnotacji potwierdzającej:3)
+
+przeprowadzenie kontroli lub
+
+pobranie próbki towaru, lub
+
+zatrzymanie towaru albo środka transportu, o którym mowa w art. 2 pkt 11 lit. a ustawy z dnia 9 marca 2017 r.
+o systemie monitorowania drogowego i kolejowego przewozu towarów oraz obrotu paliwami opałowymi, zwanej
+dalej „ustawą”, wraz z towarem, lub
+
+nałożenie zamknięć urzędowych, lub
+
+usunięcie zamknięć urzędowych, lub
+
+pobranie kaucji;
+
+sporządzenie:
+
+protokołu z kontroli:
+– w przypadku stwierdzenia w toku kontroli nieprawidłowości,
+– na żądanie kontrolowanego,
+– w przypadku nałożenia zamknięć urzędowych,
+
+protokołu z kontroli i protokołu pobrania próbki towaru – w przypadku pobrania próbki towaru,
+
+sporządzenie protokołu z kontroli i pokwitowania – w przypadku:
+– pobrania kaucji w formie gotówkowej albo
+– zatrzymania towaru albo środka transportu, o którym mowa w art. 2 pkt 11 lit. a ustawy, wraz z towarem.
+
+2. W przypadku niedostępności rejestru adnotację w nim zamieszcza się niezwłocznie po uzyskaniu dostępu do rejestru.
+
+Minister Finansów kieruje działem administracji rządowej – finanse publiczne, na podstawie § 1 ust. 2 pkt 2 rozporządzenia Prezesa
+Rady Ministrów z dnia 29 kwietnia 2022 r. w sprawie szczegółowego zakresu działania Ministra Finansów (Dz. U. poz. 939).
+Tytuł ustawy zmieniony przez art. 1 pkt 1 ustawy z dnia 19 lipca 2019 r. o zmianie ustawy o systemie monitorowania drogowego
+i kolejowego przewozu towarów oraz niektórych innych ustaw (Dz. U. poz. 1556), która weszła w życie z dniem 1 września 2019 r.
+Wprowadzenie do wyliczenia ze zmianą wprowadzoną przez § 1 pkt 1 lit. a rozporządzenia Ministra Finansów z dnia 9 grudnia
+2021 r. zmieniającego rozporządzenie w sprawie sposobu dokumentowania przeprowadzonej kontroli przewozu towarów oraz wzorów dokumentów (Dz. U. poz. 2322 oraz z 2022 r. poz. 2593), które weszło w życie z dniem 31 grudnia 2021 r.
+Ze zmianą wprowadzoną przez § 1 pkt 1 lit. b rozporządzenia, o którym mowa w odnośniku 3.
+
+Dziennik Ustaw
+
+– 3 –
+
+Poz. 431
+
+§ 3. 1. Protokół z kontroli środka transportu, o którym mowa w art. 2 pkt 11 lit. a ustawy, sporządza się w dwóch jednobrzmiących egzemplarzach, z których:
+
+jeden egzemplarz otrzymuje kierujący, o którym mowa w art. 2 pkt 2 lit. a ustawy;
+
+drugi egzemplarz pozostaje w dokumentacji z przeprowadzonej kontroli.
+2. Wzór protokołu z kontroli określa załącznik nr 1 do rozporządzenia.
+
+§ 4. 1. Protokół z kontroli środka transportu, o którym mowa w art. 2 pkt 11 lit. b ustawy, sporządza się w dwóch jednobrzmiących egzemplarzach, z których:
+
+jeden egzemplarz doręcza się przewoźnikowi;
+
+drugi egzemplarz pozostaje w dokumentacji z przeprowadzonej kontroli.
+2. Wzór protokołu z kontroli określa załącznik nr 2 do rozporządzenia.
+
+§ 5. 1. Protokół pobrania próbki towaru przewożonego środkiem transportu, o którym mowa w art. 2 pkt 11 lit. a ustawy, sporządza się w trzech jednobrzmiących egzemplarzach, z których:
+
+jeden egzemplarz otrzymuje kierujący, o którym mowa w art. 2 pkt 2 lit. a ustawy;
+
+drugi egzemplarz pozostaje w dokumentacji z przeprowadzonej kontroli;
+
+trzeci egzemplarz wraz z próbką towaru jest przekazywany do laboratorium.
+2. Wzór protokołu pobrania próbki towaru określa załącznik nr 3 do rozporządzenia.
+
+§ 6. 1. Protokół pobrania próbki towaru przewożonego środkiem transportu, o którym mowa w art. 2 pkt 11 lit. b ustawy, sporządza się w trzech jednobrzmiących egzemplarzach, z których:
+
+jeden egzemplarz doręcza się przewoźnikowi;
+
+drugi egzemplarz pozostaje w dokumentacji z przeprowadzonej kontroli;
+
+trzeci egzemplarz wraz z próbką towaru jest przekazywany do laboratorium.
+2. Wzór protokołu pobrania próbki towaru określa załącznik nr 4 do rozporządzenia.
+
+§ 7. 1. Pokwitowanie pobrania kaucji w formie gotówkowej, będące drukiem ścisłego zarachowania, sporządza się
+w trzech egzemplarzach, z których:
+
+jeden egzemplarz otrzymuje wpłacający kaucję;
+
+drugi egzemplarz pozostaje w dokumentacji z przeprowadzonej kontroli;
+
+trzeci egzemplarz pozostaje w dyspozycji organu, którego kontrolujący pobrał kaucję.
+2. Wzór pokwitowania pobrania kaucji w formie gotówkowej określa załącznik nr 5 do rozporządzenia.
+
+§ 8. 1. Pokwitowanie zatrzymania towaru, będące drukiem ścisłego zarachowania, sporządza się w czterech egzemplarzach, z których:
+
+w przypadku towaru przewożonego:
+
+środkiem transportu, o którym mowa w art. 2 pkt 11 lit. a ustawy, jeden egzemplarz otrzymuje kierujący, o którym mowa w art. 2 pkt 2 lit. a ustawy, albo
+
+środkiem transportu, o którym mowa w art. 2 pkt 11 lit. b ustawy, jeden egzemplarz doręcza się przewoźnikowi;
+
+drugi egzemplarz załącza się do zatrzymanego towaru;
+
+trzeci egzemplarz pozostaje w dokumentacji z przeprowadzonej kontroli;
+
+czwarty egzemplarz pozostaje w dyspozycji organu, którego kontrolujący zatrzymał towar.
+2. Wzór pokwitowania zatrzymania towaru określa załącznik nr 6 do rozporządzenia.
+
+Dziennik Ustaw
+
+– 4 –
+
+Poz. 431
+
+§ 9. 1. Pokwitowanie zatrzymania środka transportu, o którym mowa w art. 2 pkt 11 lit. a ustawy, wraz z towarem,
+będące drukiem ścisłego zarachowania, sporządza się w czterech egzemplarzach, z których:
+
+jeden egzemplarz otrzymuje kierujący, o którym mowa w art. 2 pkt 2 lit. a ustawy;
+
+drugi egzemplarz załącza się do zatrzymanego środka transportu;
+
+trzeci egzemplarz pozostaje w dokumentacji z przeprowadzonej kontroli;
+
+czwarty egzemplarz pozostaje w dyspozycji organu, którego kontrolujący zatrzymał środek transportu.
+
+2. Wzór pokwitowania zatrzymania środka transportu, o którym mowa w art. 2 pkt 11 lit. a ustawy, wraz z towarem
+określa załącznik nr 7 do rozporządzenia.
+§ 10. 1. Potwierdzenie usunięcia zamknięć urzędowych, będące drukiem ścisłego zarachowania, sporządza się w dwóch
+egzemplarzach, z których:
+
+w przypadku towaru przewożonego:
+
+środkiem transportu, o którym mowa w art. 2 pkt 11 lit. a ustawy, jeden egzemplarz otrzymuje kierujący, o którym mowa w art. 2 pkt 2 lit. a ustawy, albo
+
+środkiem transportu, o którym mowa w art. 2 pkt 11 lit. b ustawy, jeden egzemplarz doręcza się przewoźnikowi;
+
+drugi egzemplarz pozostaje w dyspozycji organu, który dokonał zwrotu kaucji.
+2. Wzór potwierdzenia usunięcia zamknięć urzędowych określa załącznik nr 8 do rozporządzenia.
+
+§ 11.5) Druki ścisłego zarachowania, o których mowa w § 5–8 rozporządzenia Ministra Rozwoju i Finansów z dnia
+13 kwietnia 2017 r. w sprawie sposobu dokumentowania przeprowadzonej kontroli drogowego przewozu towarów oraz
+wzorów dokumentów (Dz. U. poz. 789), mogą być stosowane do wyczerpania zapasów.
+§ 12. Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia6).7)
+
+W brzmieniu ustalonym przez § 1 rozporządzenia Ministra Finansów z dnia 7 grudnia 2022 r. zmieniającego rozporządzenie w sprawie sposobu dokumentowania przeprowadzonej kontroli przewozu towarów oraz wzorów dokumentów (Dz. U. poz. 2592), które
+weszło w życie z dniem 28 grudnia 2022 r.
+Rozporządzenie zostało ogłoszone w dniu 23 sierpnia 2018 r.
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Rozwoju i Finansów z dnia 13 kwietnia 2017 r. w sprawie
+sposobu dokumentowania przeprowadzonej kontroli drogowego przewozu towarów oraz wzorów dokumentów (Dz. U. poz. 789),
+które utraciło moc z dniem wejścia w życie niniejszego rozporządzenia zgodnie z art. 18 ust. 2 ustawy z dnia 10 maja 2018 r. o zmianie ustawy o systemie monitorowania drogowego przewozu towarów oraz niektórych innych ustaw (Dz. U. poz. 1039).
+
+Dziennik Ustaw
+
+– 5 –
+
+Poz. 431
+Załączniki do rozporządzenia Ministra Finansów
+
+WZÓR
+WZÓR
+………………………………….………
+(nazwa organu przeprowadzającego kontrolę)
+
+z dnia
+13 sierpnia 2018
+r. (Dz. Finansów
+U. z 2023 r. poz. 431)
+Załączniki do
+rozporządzenia
+Ministra
+z dnia 13 sierpnia 2018 r. (Dz. U. z 2023 r. poz….)
+Załącznik
+Załącznik
+nr 18)nr 1
+
+………………….……………………
+(miejsce i data)
+
+PROTOKÓŁ Z KONTROLI NR ………………
+przewozu towarów środkiem transportu określonym w art. 2 pkt 11 lit. a ustawy
+o systemie monitorowania drogowego i kolejowego przewozu towarów oraz obrotu
+paliwami opałowymi
+sporządzony na podstawie art. 13 ust. 7 ustawy z dnia 9 marca 2017 r. o systemie
+monitorowania drogowego i kolejowego przewozu towarów oraz obrotu paliwami opałowymi
+(Dz. U. z 2023 r. poz. 104)
+1. Kontrola została przeprowadzona przez:
+……………………………………….
+
+…………………………...………….……
+
+……………………………………….
+
+……………………………………………
+
+(imię i nazwisko)
+
+(nr upoważnienia/nr legitymacji służbowej*)
+
+2. Dane i adres zamieszkania kierującego środkiem transportu, o którym mowa w art. 2 pkt 11
+lit. a ustawy z dnia 9 marca 2017 r. o systemie monitorowania drogowego i kolejowego
+przewozu towarów oraz obrotu paliwami opałowymi:
+……………………………………….
+(imię i nazwisko)
+
+……………………………………………
+(rodzaj i nr dokumentu tożsamości)
+
+…………………………………………………………………………………………………...
+(adres zamieszkania: państwo, miejscowość, kod pocztowy, ulica, nr domu, nr lokalu)
+
+3. Dane środka transportu:
+a) pojazd samochodowy:
+ nr rejestracyjny: ………………………………………..……………………………………..
+ dane właściciela: …………..………………………………………………………………….
+(imię i nazwisko/ nazwa, adres zamieszkania/ adres siedziby: państwo, miejscowość, kod pocztowy, ulica,
+nr domu, nr lokalu)
+
+b) naczepa/ przyczepa*:
+ nr rejestracyjny: …………………………………………………….……………...………....
+ dane właściciela:
+…………………………………….…………………………………………………………......
+(imię i nazwisko/ nazwa, adres zamieszkania/ adres siedziby: państwo, miejscowość, kod pocztowy, ulica,
+nr domu, nr lokalu)
+
+W brzmieniu ustalonym przez § 1 pkt 3 rozporządzenia, o którym mowa w odnośniku 3.
+
+W brzmieniu ustalonym przez § 1 pkt 3 rozporządzenia, o którym mowa w odnośniku 3.
+
+Dziennik Ustaw
+
+– 6 –
+
+Poz. 431
+
+4. Dane:
+ przewoźnika: ……..…………………………………………………………………………...
+(imię i nazwisko/ nazwa, adres zamieszkania/ adres siedziby: państwo, miejscowość, kod pocztowy, ulica,
+nr domu, nr lokalu)
+
+ nadawcy towaru: ……………………………………………………………….......................
+(imię i nazwisko/ nazwa, adres zamieszkania/ adres siedziby: państwo, miejscowość, kod pocztowy, ulica,
+nr domu, nr lokalu)
+
+ odbiorcy towaru:
+………………………………...……………………………………………………....................
+(imię i nazwisko/ nazwa, adres zamieszkania/ adres siedziby: państwo, miejscowość, kod pocztowy, ulica,
+nr domu, nr lokalu)
+
+5. Rodzaj i opis towaru: …………………………………...……………………………………
+(pozycja/ kod CN, ilość, masa brutto, objętość, nazwa itp.)
+
+……………………..…………………………………………………………………………….
+……………………..…………………………………………………………………………….
+6. Czynności wykonane w trakcie kontroli:
+……...……………………………………………………………………………………………
+……...……………………………………………………………………………………………
+……...……………………………………………………………………………………………
+……...……………………………………………………………………………………………
+……...……………………………………………………………………………………………
+……...……………………………………………………………………………………………
+7. Miejsce i czas wykonania czynności kontrolnych:
+a) data, godzina i miejsce rozpoczęcia czynności kontrolnych:
+………………………………………………………………...…………………………………
+b) data, godzina i miejsce zakończenia czynności kontrolnych:
+………………………………………………………………………………………………...…
+8. Ustalenia:
+……………………………………………………………………………………………...……
+……………………………………………………………………………………………...……
+……………………………………………………………………………………………...……
+……………………………………………………………………………………………...……
+……………………………………………………………………………………………...……
+……………………………………………………………………………………………...……
+……………………………………………………………………………………………...……
+w związku z ustaleniami*:
+ nałożono mandat karny – seria i nr ………………….………………….
+ nałożono zamknięcia urzędowe – nr ……………………………………
+
+Dziennik Ustaw
+
+– 7 –
+
+Poz. 431
+
+UWAGA
+Organ Krajowej Administracji Skarbowej wyznaczony do usunięcia nałożonych
+zamknięć urzędowych
+Nazwa organu: …………………………………………………………………..……….
+Siedziba organu: …………………………………………………………………………
+Nr telefonu: ………………………………………………………………………………
+ skierowano/ usunięto środek transportu, o którym mowa w art. 2 pkt 11 lit. a ustawy z dnia
+9 marca 2017 r. o systemie monitorowania drogowego i kolejowego przewozu towarów oraz
+obrotu paliwami opałowymi, wraz z towarem do wyznaczonego miejsca – nr pokwitowania
+……………………………..……………………………………………………………...……..
+ zatrzymano towar – nr pokwitowania …………………………………….……....……..……
+ pobrano próbkę towaru – protokół pobrania próbki towaru z dnia ………………………......
+ pobrano kaucję za pomocą instrumentu płatniczego – kod autoryzacji transakcji: ………..…
+…………………………………………………………………………………………………...
+9. Dowody:
+…………………………………………………………………………………………...………
+…………………………………………………………………………………………...………
+…………………………………………………………………………………………...………
+10. Zgłoszone uwagi:
+…………………………………………………………………………………………...………
+…………………………………………………………………………………………...………
+…………………………………………………………………………………………...………
+11. Adnotacje kontrolującego:
+…………………………………………………………………………....……………………...
+…………………………………………………………………………………………….......…
+…………………………………………………………………………....……………………...
+…………………………………………………………………………………………….......…
+Podpis kontrolującego:
+……………………………………
+……………………………………
+*Niepotrzebne skreślić.
+
+Podpis kierującego:
+…………...……………………….
+(data i podpis kierującego)
+
+Dziennik Ustaw
+
+– 8 –
+
+Poz. 431
+Załącznik
+Załącznik
+nr 28)nr 28)
+
+WZÓR
+WZÓR
+
+………………………………….………
+(nazwa organu przeprowadzającego kontrolę)
+
+………………….……………………
+(miejsce i data)
+
+PROTOKÓŁ Z KONTROLI NR ………………
+przewozu towarów środkiem transportu określonym w art. 2 pkt 11 lit. b ustawy
+o systemie monitorowania drogowego i kolejowego przewozu towarów oraz obrotu
+paliwami opałowymi
+sporządzony na podstawie art. 13 ust. 7 ustawy z dnia 9 marca 2017 r. o systemie
+monitorowania drogowego i kolejowego przewozu towarów oraz obrotu paliwami opałowymi
+(Dz. U. z 2023 r. poz. 104)
+1. Kontrola została przeprowadzona przez:
+……………………………………
+
+……………………..………….………………….
+
+……………………………………
+
+……………………………………………………
+
+(imię i nazwisko)
+
+(nr upoważnienia/nr legitymacji służbowej*)
+
+2. Dane kierującego środkiem transportu, o którym mowa w art. 2 pkt 11 lit. b ustawy z dnia
+9 marca 2017 r. o systemie monitorowania drogowego i kolejowego przewozu towarów oraz
+obrotu paliwami opałowymi:
+……………………………………
+(imię i nazwisko)
+
+……………………………………………………
+(rodzaj i nr dokumentu tożsamości)
+
+…………………………………………………………………………………………………...
+(adres zamieszkania: państwo, miejscowość, kod pocztowy, ulica, nr domu, nr lokalu)
+
+3. Numer pojazdu kolejowego bez napędu wraz z numerem pociągu:…………………………
+4. Dane:
+ przewoźnika: ..………………………………………………………………………………...
+(imię i nazwisko/ nazwa, adres zamieszkania/ adres siedziby: państwo, miejscowość, kod
+pocztowy, ulica, nr domu, nr lokalu)
+
+ nadawcy towaru: ……………………………………………………………………………...
+
+(imię i nazwisko/ nazwa, adres zamieszkania/ adres siedziby: państwo, miejscowość, kod
+pocztowy, ulica, nr domu, nr lokalu)
+
+ odbiorcy towaru: ……………………………………………………………………………...
+
+(imię i nazwisko/ nazwa, adres zamieszkania/ adres siedziby: państwo, miejscowość, kod
+pocztowy, ulica, nr domu, nr lokalu)
+
+5. Rodzaj i opis towaru: …………………………………………………………...……………
+(pozycja/ kod CN, ilość, masa brutto, objętość, nazwa itp.)
+
+……………………..…………………………………………………………………………….
+……………………..…………………………………………………………………………….
+
+Dziennik Ustaw
+
+– 9 –
+
+Poz. 431
+
+6. Czynności wykonane w trakcie kontroli:
+……...……………………………………………………………………………………………
+……...……………………………………………………………………………………………
+……...……………………………………………………………………………………………
+……...……………………………………………………………………………………………
+……...……………………………………………………………………………………………
+……...……………………………………………………………………………………………
+7. Miejsce i czas wykonania czynności kontrolnych:
+a) data, godzina i miejsce rozpoczęcia czynności kontrolnych:
+………………………………………………………………...…………………………………
+b) data, godzina i miejsce zakończenia czynności kontrolnych:
+………………………………………………………………………………………………...…
+8. Ustalenia:
+……………………………………………………………………………………………...……
+……………………………………………………………………………………………...……
+……………………………………………………………………………………………...……
+……………………………………………………………………………………………...……
+……………………………………………………………………………………………...……
+……………………………………………………………………………………………...……
+……………………………………………………………………………………………...……
+w związku z ustaleniami*:
+ nałożono zamknięcia urzędowe – nr ………………………………………...………..………
+UWAGA
+Organ Krajowej Administracji Skarbowej wyznaczony do usunięcia nałożonych
+zamknięć urzędowych:
+Nazwa organu: …………………………………………………………………………….
+Siedziba organu: ……..……………………………………………………………………
+Nr telefonu: ……………………………………………………………………..…………
+
+ zatrzymano towar – nr pokwitowania ………………………………………………….……..
+ pobrano próbkę towaru – protokół pobrania próbki towaru z dnia ………………………….
+
+Dziennik Ustaw
+
+– 10 –
+
+Poz. 431
+
+9. Dowody:
+…………………………………………………………………………………………...………
+…………………………………………………………………………………………...………
+…………………………………………………………………………………………...………
+…………………………………………………………………………………………...………
+…………………………………………………………………………………………...………
+…………………………………………………………………………………………...………
+10. Zgłoszone uwagi:
+…………………………………………………………………………………………...………
+…………………………………………………………………………………………...………
+…………………………………………………………………………………………...………
+11. Adnotacje kontrolującego:
+…………………………………………………………………………....……………………...
+…………………………………………………………………………………………….......…
+…………………………………………………………………………....……………………...
+…………………………………………………………………………………………….......…
+Podpis kontrolującego:
+……………………………………
+……………………………………
+
+Protokół zostanie doręczony przewoźnikowi:
+…………………………………………………………………………………………………...
+…………………………………………………………………………………………………...
+(imię i nazwisko/ nazwa, adres zamieszkania/ adres siedziby: państwo, miejscowość, kod pocztowy, ulica,
+nr domu, nr lokalu)
+
+*Niepotrzebne skreślić.
+
+Dziennik Ustaw
+
+– 11 –
+
+WZÓR
+
+Poz. 431
+Załącznik
+Załącznik
+nr 38) nr 38)
+
+WZÓR
+
+PROTOKÓŁ POBRANIA PRÓBKI TOWARU
+przewożonego środkiem transportu określonym w art. 2 pkt 11 lit. a ustawy o systemie
+monitorowania drogowego i kolejowego przewozu towarów oraz obrotu paliwami
+opałowymi
+I. Dane organu przeprowadzającego kontrolę, dane kierującego, miejsce i czas
+dokonania poboru próbki towaru:
+1. Nazwa organu przeprowadzającego kontrolę:
+……………………………………………………………………………………………….…..
+2. Dane funkcjonariusza Służby Celno-Skarbowej dokonującego pobrania próbki towaru:
+……………………………………………………………………………………………….…..
+(imię, nazwisko, stanowisko służbowe, nr upoważnienia/ nr legitymacji służbowej*)
+
+3. Dane i adres zamieszkania kierującego, o którym mowa w art. 2 pkt 2 lit. a ustawy z dnia
+9 marca 2017 r. o systemie monitorowania drogowego i kolejowego przewozu towarów oraz
+obrotu paliwami opałowymi (Dz. U. z 2023 r. poz. 104), w obecności którego dokonano
+pobrania próbki towaru:
+…………………………………………………………………………………………………..
+(imię, nazwisko, adres zamieszkania: państwo, miejscowość, kod pocztowy, ulica, nr domu, nr lokalu)
+
+…………………………………………………………………………………………...………
+…………………………………………………………………………………………...………
+4. Wskazanie miejsca, daty i godziny dokonania pobrania próbki towaru:
+……………………………………………………, dnia …………………, godz. …….………
+II. Dane dotyczące towaru
+1. Nazwa handlowa lub zwyczajowa towaru:
+……………………………………………..……………………………………….……………
+…………………………………………………………………………………………….……..
+2. Pozycja/ kod CN:
+…………………………………………………………………………………...………………
+3. Masa brutto, objętość lub ilość towaru: …….……………………………………….……….
+4. Cel pobrania próbki towaru:
+……………………………………………………………………………...……………………
+……………………………………………………..…………………………………...………..
+5. Liczba pobranych próbek towaru: .……………………...……………………………..……..
+6. Ilość pobranego towaru: …….………………………………………...……………..……….
+
+Dziennik Ustaw
+
+– 12 –
+
+Poz. 431
+
+7. Sposób zabezpieczenia pobranej próbki towaru: .……………………………………………
+………………………………………………………………………………………………...…
+8. Numer rejestracyjny środka transportu, o którym mowa w art. 2 pkt 11 lit. a ustawy
+z dnia 9 marca 2017 r. o systemie monitorowania drogowego i kolejowego przewozu
+towarów oraz obrotu paliwami opałowymi:
+…………………………………………...…………………………………………..…………..
+9. Uwagi: ……………….……………………………………………………………………….
+…………………………………………………………………………………………….……..
+…………………………………………………………………………………………….……..
+…………………………………………………………………………………………….……..
+…………………………………………………………………………………………….……..
+
+………………………………………….
+(data i podpis funkcjonariusza Służby
+Celno-Skarbowej)
+
+*Niepotrzebne skreślić.
+
+………………………………………….
+(data i podpis kierującego)
+
+Dziennik Ustaw
+
+– 13 –
+
+Poz. 431
+Załącznik nr 48)
+
+WZÓR
+
+Załącznik nr 48)
+
+WZÓR
+
+PROTOKÓŁ POBRANIA PRÓBKI TOWARU
+przewożonego środkiem transportu określonym w art. 2 pkt 11 lit. b ustawy o systemie
+monitorowania drogowego i kolejowego przewozu towarów oraz obrotu paliwami
+opałowymi
+I. Dane organu przeprowadzającego kontrolę, dane kierującego, miejsce i czas
+dokonania poboru próbki towaru:
+1. Nazwa organu przeprowadzającego kontrolę:
+……………………………………………………………………………………………….…..
+2. Dane funkcjonariusza Służby Celno-Skarbowej dokonującego pobrania próbki towaru:
+……………………………………………………………………………………………….…..
+(imię, nazwisko, stanowisko służbowe, nr upoważnienia/ nr legitymacji służbowej*)
+
+3. Dane i adres zamieszkania osoby, w obecności której dokonano pobrania próbki towaru:
+…………………………………………………………………………………………………..
+(imię, nazwisko, adres zamieszkania: państwo, miejscowość, kod pocztowy, ulica, nr domu, nr lokalu)
+
+…………………………………………………………………………………………...………
+…………………………………………………………………………………………...………
+4. Wskazanie miejsca, daty i godziny dokonania pobrania próbki towaru:
+……………………………………………………, dnia …………………, godz. …….………
+II. Dane dotyczące towaru
+1. Nazwa handlowa lub zwyczajowa towaru:
+……………………………………………..……………………………………….……………
+…………………………………………………………………………………………….……..
+2. Pozycja/ kod CN:
+…………………………………………………………………………………...………………
+3. Masa brutto, objętość lub ilość towaru: …….……………………………………….……….
+4. Cel pobrania próbki towaru:
+……………………………………………………………………………...……………………
+……………………………………………………..…………………………………...………..
+5. Liczba pobranych próbek towaru: .……………………...……………………………..……..
+6. Ilość pobranego towaru: …….………………………………..……………………….……...
+
+Dziennik Ustaw
+
+– 14 –
+
+Poz. 431
+
+7. Sposób zabezpieczenia pobranej próbki towaru: .……………………………………………
+………………………………………………………………………………………………...…
+8. Numer pojazdu kolejowego bez napędu wraz z numerem pociągu:…………………………
+……………………………………….………………………………………………………….
+9. Uwagi: ……………….……………………………………………………………………….
+…………………………………………………………………………………………….……..
+
+………………………………………….
+(data i podpis funkcjonariusza
+Służby Celno-Skarbowej)
+
+……………………………………
+(data i podpis osoby obecnej przy
+czynnościach)
+
+Protokół zostanie doręczony: ……………………………….………………………………….
+(imię i nazwisko/ nazwa, adres zamieszkania/ adres siedziby: państwo,
+miejscowość, kod pocztowy, ulica, nr domu, nr lokalu)
+
+*Niepotrzebne skreślić.
+
+Dziennik Ustaw
+
+– 15 –
+
+Poz. 431
+Załącznik nr 58)
+
+WZÓR
+
+Załącznik nr 58)
+
+WZÓR
+
+Druk ścisłego zarachowania – seria …… nr ………….…………...
+……………………………………………………………….……..
+(nazwa organu)
+
+POKWITOWANIE
+pobrania kaucji w formie gotówkowej
+Na podstawie …………………. ustawy z dnia 9 marca 2017 r. o systemie monitorowania
+drogowego i kolejowego przewozu towarów oraz obrotu paliwami opałowymi (Dz. U. z 2023 r.
+poz. 104)
+……..…………………….………………………………………………………………………
+(imię, nazwisko, stanowisko służbowe, nr upoważnienia/ nr legitymacji służbowej*)
+
+pobrał kaucję*:
+ w wysokości 2000 zł (słownie zł: dwa tysiące 00/100) w związku z nałożeniem na środek
+transportu zamknięć urzędowych,
+ w wysokości ……………. zł (słownie zł: …………………………………………………),
+odpowiadającej wysokości przyszłej kary pieniężnej.
+………………………………….
+(data i podpis pobierającego kaucję)
+
+………..…..………………………………..…….
+(data i podpis osoby odbierającej pokwitowanie)
+
+* Niepotrzebne skreślić.
+
+POUCZENIE
+Zgodnie z art. 15 ust. 3 ustawy z dnia 9 marca 2017 r. o systemie monitorowania drogowego
+i kolejowego przewozu towarów oraz obrotu paliwami opałowymi w przypadku nałożenia
+zamknięć urzędowych przewoźnik jest obowiązany przedstawić środek transportu organowi
+Krajowej Administracji Skarbowej wskazanemu w protokole z kontroli, w dacie zakończenia
+przewozu towaru, w miejscu dostarczenia towaru lub miejscu zakończenia przewozu na
+terytorium kraju w celu usunięcia tych zamknięć. Obowiązkiem przewoźnika jest
+powiadomienie organu Krajowej Administracji Skarbowej, który został wskazany
+w protokole z kontroli jako właściwy do usunięcia nałożonych zamknięć urzędowych,
+o dostarczeniu towaru do miejsca dostarczenia towaru lub miejsca zakończenia przewozu na
+terytorium kraju. Zgodnie z art. 15 ust. 5 ustawy z dnia 9 marca 2017 r. o systemie
+monitorowania drogowego i kolejowego przewozu towarów oraz obrotu paliwami opałowymi
+w przypadku wpłaty kaucji w formie gotówkowej należy również przekazać
+funkcjonariuszowi Służby Celno-Skarbowej dokonującemu usunięcia zamknięć urzędowych
+pokwitowanie pobrania kaucji w formie gotówkowej.
+Kaucja pobrana w formie gotówkowej podlega zwrotowi na rachunek bankowy przewoźnika
+albo jego rachunek w spółdzielczej kasie oszczędnościowo-kredytowej, wskazany przez
+przewoźnika albo kierującego, w terminie 7 dni od dnia usunięcia zamknięć urzędowych.
+Kaucja nie podlega zwrotowi w przypadku niedopełnienia przez przewoźnika obowiązku
+przedstawienia środka transportu w miejscu dostarczenia towaru lub miejscu zakończenia
+przewozu na terytorium kraju w celu usunięcia nałożonych zamknięć urzędowych, w terminie
+30 dni od daty kontroli.
+
+Dziennik Ustaw
+
+– 16 –
+
+Poz. 431
+
+Załącznik nr 68)
+
+Załącznik nr 68)
+
+WZÓR
+WZÓR
+Druk ścisłego zarachowania – seria …..… nr ………..……………….
+…………………………………………………………………………
+(nazwa organu przeprowadzającego kontrolę)
+
+POKWITOWANIE
+zatrzymania towaru
+Na podstawie ……………………………… ustawy z dnia 9 marca 2017 r. o systemie
+monitorowania drogowego i kolejowego przewozu towarów oraz obrotu paliwami opałowymi
+(Dz. U. z 2023 r. poz. 104)
+wobec
+................................................…………………………………………………………….……..
+(dane kierującego albo dane przewoźnika*)
+
+przez …………………..……………………………………………………………...…………
+(dane kontrolującego: imię, nazwisko, stopień służbowy, nr upoważnienia/ nr legitymacji służbowej**)
+
+zatrzymano towar:
+Lp. Rodzaj
+towaru
+
+Pozycja CN
+
+Opis towaru
+
+Ilość/objętość/masa
+brutto towaru
+
+……………………………………….
+(data wystawienia pokwitowania)
+
+……………………………………….
+(podpis kontrolującego)
+
+………………………………….………………..
+………………………………….………………..
+
+(potwierdzenie odbioru pokwitowania przez kierującego −
+data i podpis/
+doręczenie przewoźnikowi − imię i nazwisko albo nazwa,
+adres zamieszkania albo siedziby: państwo, miejscowość,
+kod pocztowy, ulica, nr domu, nr lokalu)*
+
+Adnotacje kontrolującego:
+…………………………………………………………………………....……………………...
+…………………………………………………………………………………………….......…
+…………………………………………………………………………....……………………...
+…………………………………………………………………………………………….......…
+…………………………………………………………………………....……………………...
+…………………………………………………………………………………………….......…
+*W przypadku towaru przewożonego środkiem transportu, o którym mowa w:
+
+Dziennik Ustaw
+
+– 17 –
+
+Poz. 431
+
+− art. 2 pkt 11 lit. a ustawy z dnia 9 marca 2017 r. o systemie monitorowania drogowego i kolejowego przewozu
+towarów oraz obrotu paliwami opałowymi, należy wpisać: imię, nazwisko i adres zamieszkania kierującego:
+państwo, miejscowość, kod pocztowy, ulicę, nr domu, nr lokalu,
+− art. 2 pkt 11 lit. b ustawy z dnia 9 marca 2017 r. o systemie monitorowania drogowego i kolejowego przewozu
+towarów oraz obrotu paliwami opałowymi, należy wpisać: imię i nazwisko albo nazwę oraz adres zamieszkania
+albo siedziby przewoźnika: państwo, miejscowość, kod pocztowy, ulicę, nr domu, nr lokalu.
+**Niepotrzebne skreślić.
+
+POUCZENIE
+Towar może zostać zatrzymany do czasu ustalenia podmiotu, który posiada prawo
+do dysponowania towarem jak właściciel w rozumieniu ustawy z dnia 11 marca 2004 r.
+o podatku od towarów i usług (Dz. U. z 2022 r. poz. 931, z późn. zm.), i złożenia zgłoszenia.
+W przypadku nieustalenia podmiotu, który posiada prawo do dysponowania towarem jak
+właściciel, w terminie 60 dni od jego zatrzymania, naczelnik urzędu celno-skarbowego
+właściwy ze względu na miejsce kontroli przewozu towarów występuje do sądu cywilnego
+z wnioskiem o orzeczenie przepadku towaru na rzecz Skarbu Państwa. W przypadku towarów
+łatwo psujących się termin ten wynosi 3 dni. W przypadku towarów niebezpiecznych
+w rozumieniu ustawy z dnia 19 sierpnia 2011 r. o przewozie towarów niebezpiecznych
+(Dz. U. z 2022 r. poz. 2147) termin ten może być skrócony odpowiednio do właściwości
+towaru.
+W przypadku zatrzymania produktów leczniczych, środków spożywczych specjalnego
+przeznaczenia żywieniowego lub wyrobów medycznych, objętych obowiązkiem, o którym
+mowa w art. 37av ust. 1 ustawy z dnia 6 września 2001 r. – Prawo farmaceutyczne (Dz. U.
+z 2022 r. poz. 2301), towar jest kierowany do miejsca określonego w umowie,
+o której mowa w art. 37ay ust. 1 tej ustawy. W przypadku zatrzymania produktów
+leczniczych, ich przepadku, sprzedaży lub zniszczenia stosowane będą przepisy rozdziału 2c
+ustawy z dnia 6 września 2001 r. – Prawo farmaceutyczne.
+Zwrot towaru, zatrzymanego na podstawie art. 16 ust. 1 ustawy z dnia 9 marca 2017 r.
+o systemie monitorowania drogowego i kolejowego przewozu towarów oraz obrotu paliwami
+opałowymi, następuje po ustaleniu, przez naczelnika urzędu celno-skarbowego właściwego ze
+względu na miejsce kontroli przewozu towarów, podmiotu posiadającego prawo do
+dysponowania towarem jak właściciel, w rozumieniu ustawy z dnia 11 marca 2004 r.
+o podatku od towarów i usług, i złożeniu zgłoszenia oraz po uiszczeniu opłat ustalonych
+w postanowieniu, o którym mowa w art. 17 ust. 3 ustawy z dnia 9 marca 2017 r. o systemie
+monitorowania drogowego i kolejowego przewozu towarów oraz obrotu paliwami
+opałowymi.
+W przypadku, o którym mowa w art. 31 ust. 3 ustawy z dnia 9 marca 2017 r. o systemie
+monitorowania drogowego i kolejowego przewozu towarów oraz obrotu paliwami
+opałowymi, zwrot następuje po uiszczeniu kary pieniężnej, o której mowa w art. 22 ust. 1–2a
+albo art. 24 ust. 1 pkt 1 tej ustawy, albo kaucji w wysokości równej wysokości tej kary oraz
+opłat ustalonych w postanowieniu, o którym mowa w art. 17 ust. 3 tej ustawy.
+
+Dziennik Ustaw
+
+– 18 –
+
+Poz. 431
+Załącznik nr 7
+
+Załącznik nr 78)
+
+WZÓR
+
+WZÓR
+
+Druk ścisłego zarachowania – seria …… nr ………………….......
+……………………………………………………………………..
+(nazwa organu przeprowadzającego kontrolę)
+
+POKWITOWANIE
+zatrzymania środka transportu, o którym mowa w art. 2 pkt 11 lit. a ustawy z dnia
+9 marca 2017 r. o systemie monitorowania drogowego i kolejowego przewozu towarów
+oraz obrotu paliwami opałowymi, wraz z towarem
+Na podstawie……………………………… ustawy z dnia 9 marca 2017 r. o systemie
+monitorowania drogowego i kolejowego przewozu towarów oraz obrotu paliwami opałowymi
+(Dz. U. z 2023 r. poz. 104)
+wobec
+.....................................……………………………...…………………………………….……..
+(dane kierującego: imię, nazwisko, adres zamieszkania: państwo, miejscowość, kod pocztowy, ulica,
+nr domu, nr lokalu)
+
+przez …………………..……………………………………………………………...…………
+(dane kontrolującego: imię, nazwisko, stopień służbowy, nr upoważnienia/ nr legitymacji służbowej*)
+
+zatrzymano środek transportu:
+Pojazd samochodowy:
+ nr rejestracyjny: ……………………..…..
+ VIN: ……………………………………..
+ dane właściciela:
+…………………………………………………………………………………………………..
+(imię i nazwisko/ nazwa, adres zamieszkania/ adres siedziby: państwo, miejscowość, kod pocztowy, ulica,
+nr domu, nr lokalu)
+
+Marka
+
+Model
+
+Rok prod.
+
+Przebieg (km)
+
+Stan/opis
+
+Naczepa/ przyczepa*:
+ nr rejestracyjny: …………..………………
+ VIN: ……………..………………………..
+ dane właściciela:
+…………………………….…………..……………………………………………………........
+(imię i nazwisko/ nazwa, adres zamieszkania/ adres siedziby: państwo, miejscowość, kod pocztowy, ulica,
+nr domu, nr lokalu)
+
+Marka
+
+Model
+
+Rok prod.
+
+Stan/opis
+
+………………………………………..
+(data wystawienia pokwitowania)
+
+……………………………………….
+(podpis kontrolującego)
+
+………………………………………..…
+(potwierdzenie odbioru pokwitowania przez
+kierującego - data i podpis)
+
+Dziennik Ustaw
+
+– 19 –
+
+Poz. 431
+
+Adnotacje kontrolującego dokonującego zatrzymania pojazdu samochodowego/ naczepy/
+przyczepy*:
+…………………………………………………………………………....……………………...
+…………………………………………………………………………………………….......…
+…………………………………………………………………………....……………………...
+…………………………………………………………………………………………….......…
+…………………………………………………………………………....……………………...
+…………………………………………………………………………………………….......…
+…………………………………………………………………………....……………………...
+…………………………………………………………………………………………….......…
+
+* Niepotrzebne skreślić.
+
+POUCZENIE
+Zwrot środka transportu, o którym mowa w art. 2 pkt 11 lit. a ustawy z dnia 9 marca 2017 r.
+o systemie monitorowania drogowego i kolejowego przewozu towarów oraz obrotu paliwami
+opałowymi, zatrzymanego na podstawie art. 16 ust. 1 tej ustawy, następuje po uiszczeniu
+opłat, ustalonych w postanowieniu, o którym mowa w art. 17 ust. 3 tej ustawy.
+W przypadku, o którym mowa w art. 31 ust. 3 ustawy z dnia 9 marca 2017 r. o systemie
+monitorowania drogowego i kolejowego przewozu towarów oraz obrotu paliwami
+opałowymi, zwrot następuje po uiszczeniu kary pieniężnej, o której mowa w art. 22 ust. 1–2a
+albo art. 24 ust. 1 pkt 1 tej ustawy, albo kaucji w wysokości równej wysokości tej kary oraz
+opłat ustalonych w postanowieniu, o którym mowa w art. 17 ust. 3 tej ustawy.
+
+Dziennik Ustaw
+
+– 20 –
+
+Poz. 431
+
+Załącznik nr 88)
+
+Załącznik nr 88)
+
+WZÓR
+WZÓR
+
+Druk ścisłego zarachowania – seria …….. nr …………….….….
+……………………………………………………………………
+(nazwa organu)
+
+POTWIERDZENIE
+usunięcia zamknięć urzędowych
+Potwierdzam usunięcie zamknięć urzędowych w miejscu, o którym mowa w art. 15 ust. 3
+ustawy z dnia 9 marca 2017 r. o systemie monitorowania drogowego i kolejowego przewozu
+towarów oraz obrotu paliwami opałowymi (Dz. U. z 2023 r. poz. 104):
+Pojazd:
+ nr rejestracyjny/ nr wagonu*: …………..……………..…..
+ zamknięcie urzędowe: ………………………………………………………………………..
+(nr zamknięć urzędowych)
+
+Naczepa/przyczepa*:
+ nr rejestracyjny: …………..………………..
+ zamknięcie urzędowe: ………………………………………………………………………..
+(nr zamknięć urzędowych)
+
+Towar*:
+ zamknięcie urzędowe: ………………………………………………………………………..
+(nr zamknięć urzędowych)
+
+Dane kierującego lub osoby obecnej przy zdjęciu zamknięć urzędowych:
+……………………………………….............…………………………………………………..
+(imię, nazwisko, adres zamieszkania: państwo, miejscowość, kod pocztowy, ulica,
+nr domu, nr lokalu)
+
+………………………………………….
+
+(data i podpis funkcjonariusza
+Służby Celno-Skarbowej
+dokonującego usunięcia zamknięć urzędowych)
+
+* Niepotrzebne skreślić.
+
+..…..………………………………..…….
+
+(data i podpis kierującego albo osoby obecnej
+przy zdjęciu zamknięć urzędowych, która przekaże
+pokwitowanie przewoźnikowi)

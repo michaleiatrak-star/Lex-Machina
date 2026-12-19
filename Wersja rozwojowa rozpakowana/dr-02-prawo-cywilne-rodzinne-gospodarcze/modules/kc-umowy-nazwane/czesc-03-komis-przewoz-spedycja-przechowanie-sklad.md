@@ -1,0 +1,69 @@
+# kc-umowy-nazwane — część 3: komis, przewóz, spedycja, przechowanie, hotel, skład
+
+**Akt:** KC — t.j. Dz.U. 2026 poz. 795; art. 765–859 bez zmian po t.j. (odczyt ELI 2026-12-19).
+**Moduł wskazuje przepis i jego funkcję, nie zastępuje brzmienia** — przed powołaniem w piśmie pobierz brzmienie z ELI.
+Pierwszeństwo przepisów szczególnych: przewóz drogowy krajowy — Prawo przewozowe; międzynarodowy drogowy — CMR (limit, reklamacja, przedawnienie); kolej, lotnictwo (rozp. 261/2004), morze — akty własne. KC stosuj, gdy szczególne milczą.
+
+## 1. Komis (art. 765–773)
+
+| Przepis | Kwalifikator |
+|---|---|
+| art. 765 | komisant **w imieniu własnym, na rachunek komitenta**, za prowizją, w zakresie przedsiębiorstwa; kupno/sprzedaż rzeczy ruchomych |
+| art. 766 | wydanie komitentowi wszystkiego, co uzyskał, przelew wierzytelności — skuteczne także wobec wierzycieli komisanta |
+| art. 767–768 | korzyść z lepszych warunków — dla komitenta; sprzedaż poniżej ceny — komisant dopłaca różnicę; kupno powyżej — komitent może nie uznać czynności |
+| art. 769 | rzecz narażona na zepsucie — prawo (obowiązek) sprzedaży |
+| art. 770 | wyłączenie odpowiedzialności za ukryte wady, jeśli podane kupującemu przed zawarciem (nie dla wad znanych komisantowi) |
+| art. 771 | kredyt/zaliczka dla osoby trzeciej bez upoważnienia — na ryzyko komisanta |
+| art. 772 | prowizja z chwilą otrzymania przez komitenta rzeczy albo ceny |
+| art. 773 | ustawowe prawo zastawu komisanta |
+
+## 2. Przewóz (art. 774–793)
+
+| Przepis | Kwalifikator |
+|---|---|
+| art. 774 | przewoźnik — w zakresie przedsiębiorstwa, za wynagrodzeniem, osoby lub rzeczy |
+| art. 777 | bagaż podręczny — tylko wina umyślna / rażące niedbalstwo; bagaż powierzony — jak przewóz rzeczy |
+| art. 778 | **przewóz osób: przedawnienie 1 rok** od wykonania (niewykonania — od dnia planowanego) |
+| art. 779, 782 | dane i dokumenty, które daje wysyłający |
+| art. 783 | czasowa przeszkoda po stronie przewoźnika → odstąpienie wysyłającego |
+| art. 786–787 | odbiorca przyjmując przesyłkę i list przewozowy płaci należności; odmowa odbioru — zawiadomienie wysyłającego |
+| art. 788 | odszkodowanie do **zwykłej wartości** (chyba że wina umyślna / rażące niedbalstwo); ubytek naturalny; rzeczy cenne — tylko gdy podano właściwości |
+| art. 789 | przewoźnik odpowiada za dalszych przewoźników jak za własne czynności |
+| art. 790 | ustawowe prawo zastawu przewoźnika |
+| art. 791 | **zapłata i przyjęcie bez zastrzeżeń → wygaśnięcie roszczeń**; wyjątek: niewidoczne uszkodzenia zgłoszone w ciągu tygodnia; nie przy winie umyślnej / rażącym niedbalstwie |
+| art. 792 | **przewóz rzeczy: przedawnienie 1 rok** od dostarczenia (utrata/opóźnienie — od dnia, kiedy miała być dostarczona) |
+
+## 3. Spedycja (art. 794–804)
+
+| Przepis | Kwalifikator |
+|---|---|
+| art. 794 | wysyłka/odbiór przesyłki lub inne usługi związane z przewozem; w imieniu własnym albo dającego zlecenie |
+| art. 798 | obowiązek zabezpieczenia praw dającego zlecenie wobec przewoźnika |
+| art. 799 | odpowiedzialność za przewoźników i dalszych spedytorów — chyba że brak winy w wyborze |
+| art. 800 | spedytor przewożący sam — prawa i obowiązki przewoźnika |
+| art. 802 | ustawowe prawo zastawu spedytora |
+| art. 803 | **przedawnienie 1 rok**; bieg: uszkodzenie/ubytek — od dostarczenia; utrata/opóźnienie — od dnia planowanego; inne — od wykonania zlecenia |
+
+## 4. Przechowanie i hotel (art. 835–852)
+
+| Przepis | Kwalifikator |
+|---|---|
+| art. 835–836 | zachowanie rzeczy ruchomej w stanie niepogorszonym; wynagrodzenie zwyczajowe, chyba że bezpłatnie |
+| art. 837–841 | sposób przechowania; zakaz używania i oddania innej osobie; naruszenie → odpowiedzialność także za przypadek |
+| art. 842–843 | zwrot wydatków z odsetkami ustawowymi; solidarność |
+| art. 844 | składający żąda zwrotu w każdym czasie; przechowawca wcześniej tylko z okoliczności nieprzewidzianych |
+| art. 845 | depozyt nieprawidłowy (pieniądze, rzeczy oznaczone co do gatunku) → przepisy o pożyczce |
+| art. 846 | hotel: odpowiedzialność za rzeczy wniesione (egzoneracja: właściwość rzeczy, siła wyższa, wyłączna wina gościa); pojazdy i zwierzęta nie są rzeczami wniesionymi; **wyłączenie umową lub ogłoszeniem bezskuteczne** |
+| art. 847 | wygaśnięcie roszczenia bez niezwłocznego zawiadomienia (nie, gdy szkodę wyrządził hotel lub przyjął rzecz na przechowanie) |
+| art. 848 | przedawnienie: 6 miesięcy od dowiedzenia się, najpóźniej rok od końca korzystania z usług |
+| art. 849 | limit: 100-krotność ceny doby na gościa, 50-krotność za rzecz; **bez limitu**: rzeczy przyjęte (lub bezpodstawnie nieprzyjęte) na przechowanie, wina umyślna / rażące niedbalstwo; § 3 — obowiązek przyjęcia pieniędzy i kosztowności |
+| art. 850–851 | zastaw hotelu; **należności hotelu i gastronomii — przedawnienie 2 lata** |
+
+## 5. Skład (art. 853–859¹)
+
+| Przepis | Kwalifikator |
+|---|---|
+| art. 853 | przechowanie rzeczy ruchomych za wynagrodzeniem przez przedsiębiorcę składowego; pokwitowanie |
+| art. 855 | odpowiedzialność od przyjęcia do wydania, chyba że mimo należytej staranności nie mógł zapobiec; konserwacja obowiązkowa (przeciwne postanowienie nieważne); limit do zwykłej wartości (bez winy umyślnej / rażącego niedbalstwa) |
+| art. 856–858 | ubezpieczenie tylko na zlecenie; zabezpieczenie przy podejrzeniu szkody; zawiadamianie |
+| art. 859–859¹ | sprzedaż rzeczy narażonej na zepsucie; dostęp składającego |

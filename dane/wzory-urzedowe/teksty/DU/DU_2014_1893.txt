@@ -1,0 +1,331 @@
+ŹRÓDŁO: Dz.U. 2014 poz. 1893 (ELI DU/2014/1893) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2014/1893/text.pdf
+SHA-256 PDF: 5099d28280515beb6dedf205ebf4d3ba7b47eb58123023a32fe53b781f516239
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2014/1893; wzory_urzedowe.py sprawdz --online)
+
+Marek Głuch
+
+DZIENNIK USTAW
+
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 24 grudnia 2014 r.
+Poz. 1893
+
+Rozporządzenie
+Ministra Spraw Wewnętrznych 1)
+
+z dnia 19 grudnia 2014 r.
+
+w sprawie określenia wzoru orzeczenia komisji lekarskiej oraz wzoru rejestru orzeczeń
+Na podstawie art. 48 ust. 3 ustawy z dnia 28 listopada 2014 r. o komisjach lekarskich podległych ministrowi właściwemu do spraw wewnętrznych (Dz. U. poz. 1822) zarządza się, co następuje:
+§ 1. Rozporządzenie określa:
+
+wzór orzeczenia komisji lekarskiej, który stanowi załącznik nr 1 do rozporządzenia;
+
+wzór rejestru orzeczeń, który stanowi załącznik nr 2 do rozporządzenia.
+
+§ 2. Rozporządzenie wchodzi w życie z dniem 1 stycznia 2015 r.
+
+Minister Spraw Wewnętrznych: wz. G. Karpiński
+
+Minister Spraw Wewnętrznych kieruje działem administracji rządowej – sprawy wewnętrzne, na podstawie § 1 ust. 2 rozporządzenia
+Prezesa Rady Ministrów z dnia 22 września 2014 r. w sprawie szczegółowego zakresu działania Ministra Spraw Wewnętrznych
+(Dz. U. poz. 1265).
+
+Dziennik Ustaw
+
+Załączniki do rozporządzenia
+Ministra Spraw WewnętrznychPoz. 1893
+z dnia 19 grudnia 2014 r. (poz. …)
+
+Załączniki do rozporządzenia Ministra Spraw Wewnętrznych
+z dnia 19 grudnia 2014 r. (poz. 1893)
+
+Załącznik nr 1
+
+WZÓR
+
+WZÓR
+
+Załącznik nr 1
+
+ORZECZENIE NR ...../.......
+KOMISJI LEKARSKIEJ
+
+PODLEGŁEJ MINISTROWI WŁAŚCIWEMU DO SPRAW WEWNĘTRZNYCH
+W ..................................................
+Dnia ................................ 20.... r.
+
+Komisja w składzie: przewodniczący .......................................................................................
+członkowie:
+
+1) .....................................................................................
+2) .....................................................................................
+
+dokonała badania lekarskiego na podstawie skierowania nr .................... z dnia ......................
+wystawionego przez ...................................................................................................................
+celem ..........................................................................................................................................
+
+CZĘŚĆ A∗)
+
+1. Imię, nazwisko i imiona rodziców: ......................................................................................
+2. Nr PESEL: ............................................................................................................................
+3. Miejsce zamieszkania i adres: ..............................................................................................
+4. Stopień, stanowisko służbowe lub stanowisko pracy: .........................................................
+...............................................................................................................................................
+
+5. Przydział służbowy (jednostka) lub miejsce pracy: .............................................................
+...............................................................................................................................................
+
+6. Data i miejsce urodzenia: .....................................................................................................
+7. Data wstąpienia do służby albo zatrudnienia: ......................................................................
+
+W przypadku kandydata do służby w Centralnym Biurze Antykorupcyjnym wypełnia się pkt 1, 3, 6 oraz
+9–15, w przypadku funkcjonariusza Centralnego Biura Antykorupcyjnego wypełnia się pkt 1, 4, 6, 7 oraz 9–15,
+w przypadku funkcjonariusza Centralnego Biura Antykorupcyjnego zwolnionego ze służby, w tym mającego
+ustalone prawo do emerytury policyjnej lub policyjnej renty inwalidzkiej, wypełnia się pkt 1, 3, 4 oraz 6–15,
+w przypadku osoby niebędącej funkcjonariuszem Centralnego Biura Antykorupcyjnego, która w czasie
+korzystania lub w związku z korzystaniem przez tę służbę z jej pomocy poniosła uszczerbek na zdrowiu lub
+utraciła życie, wypełnia się pkt 1, 6 oraz 9–15.
+
+Dziennik Ustaw
+
+Poz. 1893
+
+8. Data zwolnienia ze służby albo z pracy: ..............................................................................
+
+9. Data wypadku/choroby/śmierci**): .......................................................................................
+
+10. Wyniki badań lekarzy specjalistów (dodatkowych): ...........................................................
+...............................................................................................................................................
+11. Rozpoznanie (w języku polskim według terminologii klinicznej, z uwzględnieniem
+
+lokalizacji i stopnia nasilenia oraz z powołaniem na odpowiednie paragrafy i punkty
+z wykazów, o których mowa w art. 33 ust. 3 ustawy z dnia 28 listopada 2014 r.
+o komisjach lekarskich podległych ministrowi właściwemu do spraw wewnętrznych
+
+(Dz. U. poz. 1822)): .............................................................................................................
+
+...............................................................................................................................................
+
+12. Kategoria zdolności do służby lub do pracy: .......................................................................
+...............................................................................................................................................
+13. Związek schorzenia albo ułomności (niezdolności do służby, inwalidztwa) ze
+szczególnymi warunkami lub właściwościami służby: ........................................................
+...............................................................................................................................................
+14. Uzasadnienie pkt 13: ............................................................................................................
+
+...............................................................................................................................................
+
+15. Uwagi komisji lekarskiej: .....................................................................................................
+...............................................................................................................................................
+CZĘŚĆ B
+
+(dotyczy związku choroby ze szczególnymi warunkami lub właściwościami służby oraz
+uszczerbku na zdrowiu)
+
+1. Określenie stopnia uszkodzenia czynności naruszonego organu/narządu/układu**) łącznie
+z towarzyszącymi powikłaniami: .........................................................................................
+...............................................................................................................................................
+
+2. Określenie procentowego stopnia uszczerbku na zdrowiu: .................................................
+uszczerbek
+
+3. Stwierdzony
+
+zdrowiu,
+
+powstały
+
+wskutek
+
+wypadku/choroby**)
+
+pozostaje/nie pozostaje**) w związku ze szczególnymi warunkami lub właściwościami
+służby.
+
+4. Czasowa niezdolność do służby z powodu choroby pozostaje/nie pozostaje**) w związku
+ze szczególnymi warunkami lub właściwościami służby.
+
+Niewłaściwe skreślić.
+
+Dziennik Ustaw
+
+Poz. 1893
+
+Uzasadnienie
+......................................................................................................................................................
+CZĘŚĆ C***)
+
+(dotyczy inwalidztwa)
+orzeczenie pierwsze
+
+schorzenie podstawowe: ……………………….
+
+orzeczenie ponowne
+
+schorzenie współistniejące: ………...………….
+ułomność podstawowa: …………...…………...
+
+ułomność współistniejąca: ……………………..
+
+I. Rozpoznanie:
+
+......................................................................................................................................................
+......................................................................................................................................................
+II. Wskazania:
+
+1. Badany może wykonywać pracę: .........................................................................................
+...............................................................................................................................................
+2. Przeciwwskazania dotyczące zatrudnienia: .........................................................................
+
+...............................................................................................................................................
+
+3. Badany wymaga/nie wymaga**) stałej opieki drugiej osoby przy wykonywaniu
+podstawowych czynności życiowych: .................................................................................
+...............................................................................................................................................
+III. Orzeczenie:
+
+1. Badany jest zdolny/częściowo niezdolny/całkowicie niezdolny**) do pracy.
+2. Badany wymaga/nie wymaga**) opieki innej osoby.
+
+3. Zalicza się badanego do ........... grupy inwalidzkiej.
+
+4. Inwalidztwo pozostaje/nie pozostaje**) w związku ze służbą.
+
+5. Inwalidztwo powstało/nie powstało**) wskutek wypadku pozostającego w związku
+
+z pełnieniem służby/choroby pozostającej w związku ze szczególnymi warunkami lub
+właściwościami służby**).
+
+6. Inwalidztwo istnieje od: .......................................................................................................
+7. Inwalidztwo jest trwałe/czasowe**). Termin badania kontrolnego: ......................................
+
+Przed badaniem należy wykonać: ................................................................................................
+......................................................................................................................................................
+
+Niewłaściwe skreślić.
+
+***)
+
+Właściwe zaznaczyć.
+
+Dziennik Ustaw
+
+Poz. 1893
+
+IV. Uzasadnienie
+
+......................................................................................................................................................
+......................................................................................................................................................
+
+CZĘŚĆ D
+
+(dotyczy śmierci funkcjonariusza)
+
+1. Przyczyna śmierci: ...............................................................................................................
+
+...............................................................................................................................................
+2. Śmierć była/nie była**) następstwem wypadku pozostającego w związku z pełnieniem
+służby/choroby pozostającej w związku ze szczególnymi warunkami lub właściwościami
+
+służby**): ...............................................................................................................................
+...............................................................................................................................................
+3. Śmierć miała związek/nie miała związku**) ze szczególnymi warunkami lub
+właściwościami służby.
+
+Uzasadnienie
+
+......................................................................................................................................................
+......................................................................................................................................................
+
+CZĘŚĆ E
+
+(dotyczy urlopu zdrowotnego)
+
+1. Funkcjonariusz po wykorzystaniu 12 miesięcy zwolnienia od wykonywania obowiązków
+służbowych z powodu choroby odzyskał zdolność/nie odzyskał zdolności**) do
+wykonywania tych obowiązków.
+
+2. Stan zdrowia funkcjonariusza rokuje poprawę w stopniu umożliwiającym dalsze
+pełnienie służby, istnieje więc potrzeba udzielenia temu funkcjonariuszowi urlopu
+zdrowotnego na okres: .........................................................................................................
+
+Niewłaściwe skreślić.
+
+Dziennik Ustaw
+
+Poz. 1893
+
+CZĘŚĆ F
+
+Szczegółowe uzasadnienie orzeczenia: .......................................................................................
+......................................................................................................................................................
+
+1. .........................................
+2. .........................................
+
+Przewodniczący Komisji:
+
+…….......................................
+
+Członkowie Komisji:
+
+………..........................
+(data)
+
+Pouczenie:
+Od orzeczenia Rejonowej Komisji Lekarskiej Ministra Spraw Wewnętrznych w ……………… przysługuje
+odwołanie do Centralnej Komisji Lekarskiej w terminie 14 dni od dnia doręczenia orzeczenia rejonowej komisji
+lekarskiej. Odwołanie wnosi się za pośrednictwem rejonowej komisji lekarskiej, która wydała orzeczenie.
+
+Data
+
+Rok ...............
+
+REJESTR ORZECZEŃ
+
+WZÓR
+
+urodzenia
+
+badanej oraz imiona
+
+Nr skierowania
+
+skierowanie
+
+Podmiot, który wydał
+
+Cel skierowania
+
+lekarskiej
+
+Nr orzeczenia komisji
+
+Uwagi
+
+Zakończono ..................
+
+Załącznik nr 2
+
+Dziennik Ustaw
+
+rodziców
+
+Data i miejsce
+
+Nazwisko i imię osoby
+
+Rozpoczęto ..................
+
+W ……………………………..
+
+KOMISJI LEKARSKIEJ PODLEGŁEJ MINISTROWI WŁAŚCIWEMU DO SPRAW WEWNĘTRZNYCH
+
+WZÓR
+
+Załącznik nr 2
+
+Poz. 1893

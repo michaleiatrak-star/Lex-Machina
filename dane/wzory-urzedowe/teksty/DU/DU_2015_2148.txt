@@ -1,0 +1,114 @@
+ŹRÓDŁO: Dz.U. 2015 poz. 2148 (ELI DU/2015/2148) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2015/2148/text.pdf
+SHA-256 PDF: 4d384a21814e9660eda634e6fbdb729ba7780ce8b6c91a0219d225cf13e62e98
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2015/2148; wzory_urzedowe.py sprawdz --online)
+
+Marek Głuch
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 18 grudnia 2015 r.
+Poz. 2148
+
+RO ZP O R ZĄ D ZE N I E
+
+M INI S TR A R O ZW O J U 1)
+z dnia 14 grudnia 2015 r.
+
+w sprawie wzoru zgłoszenia podmiotu zamierzającego pełnić funkcję jednostki oceniającej personel
+oraz wzoru zgłoszenia podmiotu zamierzającego pełnić funkcję jednostki prowadzącej szkolenia
+
+Na podstawie art. 28 ust. 1 ustawy z dnia 15 maja 2015 r. o substancjach zubożających warstwę ozonową oraz
+o niektórych fluorowanych gazach cieplarnianych (Dz. U. poz. 881) zarządza się, co następuje:
+§ 1. Określa się wzór:
+
+zgłoszenia podmiotu zamierzającego pełnić funkcję jednostki oceniającej personel stanowiący załącznik nr 1 do
+rozporządzenia;
+
+zgłoszenia podmiotu zamierzającego pełnić funkcję jednostki prowadzącej szkolenia stanowiący załącznik nr 2 do
+rozporządzenia.
+
+§ 2. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.
+
+Minister Rozwoju: M. Morawiecki
+
+Minister Rozwoju kieruje działem administracji rządowej – gospodarka, na podstawie § 1 ust. 2 pkt 1 rozporządzenia Prezesa Rady
+Ministrów z dnia 17 listopada 2015 r. w sprawie szczegółowego zakresu działania Ministra Rozwoju (Dz. U. poz. 1895).
+
+Dziennik Ustaw
+
+Poz. 2148
+
+Załączniki do rozporządzenia Ministra Rozwoju
+z dnia 14 grudnia 2015 r. (poz. 2148)
+
+Załącznik nr 1
+
+WZÓR
+
+ZGŁOSZENIE PODMIOTU ZAMIERZAJĄCEGO PEŁNIĆ FUNKCJĘ
+JEDNOSTKI OCENIAJĄCEJ PERSONEL1)
+Data i miejsce zgłoszenia
+Nazwa podmiotu
+
+Siedziba i adres, a w przypadku osoby
+fizycznej prowadzącej działalność gospodarczą – adres wykonywania tej działalności
+
+Numer identyfikacji podatkowej – jeżeli
+został nadany*
+Numer wpisu do Krajowego Rejestru
+Sądowego (KRS) – jeżeli podmiot podlega wpisowi do KRS
+Telefon kontaktowy, adres e-mail
+
+dotyczy tylko osób fizycznych prowadzących działalność gospodarczą
+
+Zamierzam(y) pełnić funkcję jednostki oceniającej personel w zakresie:
+
+........................................................................................................................................................................
+
+........................................................................................................................................................................
+
+........................................................................................................................................................................
+
+.............................................................
+podpis wnioskodawcy
+
+Zgłoszenie, o którym mowa w art. 25 ust. 5 ustawy z dnia 15 maja 2015 r. o substancjach zubożających warstwę ozonową oraz
+o niektórych fluorowanych gazach cieplarnianych (Dz. U. poz. 881).
+
+Dziennik Ustaw
+
+Poz. 2148
+Załącznik nr 2
+
+WZÓR
+
+ZGŁOSZENIE PODMIOTU ZAMIERZAJĄCEGO PEŁNIĆ FUNKCJĘ
+JEDNOSTKI PROWADZĄCEJ SZKOLENIA1)
+Data i miejsce zgłoszenia
+Nazwa podmiotu
+
+Siedziba i adres, a w przypadku osoby
+fizycznej prowadzącej działalność gospodarczą – adres wykonywania tej działalności
+
+Numer identyfikacji podatkowej – jeżeli
+został nadany*
+Numer wpisu do Krajowego Rejestru
+Sądowego (KRS) – jeżeli podmiot podlega wpisowi do KRS
+Telefon kontaktowy, adres e-mail
+
+dotyczy tylko osób fizycznych prowadzących działalność gospodarczą
+
+Zamierzam(y) pełnić funkcje jednostki prowadzącej szkolenia dla personelu w zakresie:
+
+........................................................................................................................................................................
+........................................................................................................................................................................
+
+........................................................................................................................................................................
+
+.............................................................
+podpis wnioskodawcy
+
+Zgłoszenie, o którym mowa w art. 27 ust. 3 ustawy z dnia 15 maja 2015 r. o substancjach zubożających warstwę ozonową oraz
+o niektórych fluorowanych gazach cieplarnianych (Dz. U. poz. 881).

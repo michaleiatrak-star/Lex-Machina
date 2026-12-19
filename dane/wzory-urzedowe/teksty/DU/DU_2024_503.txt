@@ -1,0 +1,520 @@
+ŹRÓDŁO: Dz.U. 2024 poz. 503 (ELI DU/2024/503) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2024/503/text.pdf
+SHA-256 PDF: cdba7303eba6a20f1f987a189770088ef70c7fc62d23e34f5029ef0c6f840441
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2024/503; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 4 kwietnia 2024 r.
+Poz. 503
+ROZPORZĄDZENIE
+MINISTRA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI 1)
+z dnia 25 marca 2024 r.
+w sprawie wzorów dokumentów dotyczących przewozu przez terytorium Rzeczypospolitej Polskiej,
+przywozu z zagranicy i wywozu za granicę broni i amunicji oraz posiadania broni i amunicji przez cudzoziemców
+oraz obywateli polskich mających miejsce stałego pobytu poza terytorium Rzeczypospolitej Polskiej
+Na podstawie art. 44 ustawy z dnia 21 maja 1999 r. o broni i amunicji (Dz. U. z 2024 r. poz. 485) zarządza się, co następuje:
+§ 1. Rozporządzenie określa wzór:
+
+zaświadczenia uprawniającego do przewozu broni i amunicji przez terytorium Rzeczypospolitej Polskiej, który jest
+określony w załączniku nr 1 do rozporządzenia;
+
+zaświadczenia uprawniającego do przywozu przez obywateli polskich broni i amunicji z państw niebędących państwami członkowskimi Unii Europejskiej, który jest określony w załączniku nr 2 do rozporządzenia;
+
+zaświadczenia uprawniającego do przywozu broni i amunicji na terytorium Rzeczypospolitej Polskiej oraz jej wywozu
+za granicę przez cudzoziemca, który jest określony w załączniku nr 3 do rozporządzenia;
+
+zaświadczenia uprawniającego do przywozu broni i amunicji na terytorium Rzeczypospolitej Polskiej oraz jej wywozu
+za granicę, który jest określony w załączniku nr 4 do rozporządzenia;
+
+zaświadczenia zastępującego pozwolenie na broń i uprawniającego do wywozu z terytorium Rzeczypospolitej Polskiej
+broni i amunicji przez cudzoziemca, który jest określony w załączniku nr 5 do rozporządzenia;
+
+zaświadczenia zastępującego pozwolenie na broń i uprawniającego do wywozu z terytorium Rzeczypospolitej Polskiej
+broni i amunicji, który jest określony w załączniku nr 6 do rozporządzenia;
+
+zaświadczenia uprawniającego do nabycia broni lub amunicji, który jest określony w załączniku nr 7 do rozporządzenia;
+
+zgody na wywóz broni lub amunicji z terytorium Rzeczypospolitej Polskiej, który jest określony w załączniku nr 8 do
+rozporządzenia.
+
+§ 2. Dopuszcza się wydawanie dokumentów według wzorów określonych w rozporządzeniu Ministra Spraw Wewnętrznych
+z dnia 20 lutego 2012 r. w sprawie określenia wzorów zaświadczeń uprawniających do przywozu na terytorium Rzeczypospolitej Polskiej, wywozu z tego terytorium oraz przewozu przez nie broni i amunicji, wzorów zaświadczeń nabycia broni
+lub amunicji przez cudzoziemców oraz obywateli polskich mających miejsce stałego pobytu za granicą, oraz wzoru zgody
+na wywóz broni lub amunicji z terytorium Rzeczypospolitej Polskiej (Dz. U. poz. 213), do wyczerpania ich zapasów, nie
+dłużej jednak niż do dnia 1 października 2024 r.
+
+Minister Spraw Wewnętrznych i Administracji kieruje działem administracji rządowej – sprawy wewnętrzne, na podstawie § 1 ust. 2
+pkt 2 rozporządzenia Prezesa Rady Ministrów z dnia 18 grudnia 2023 r. w sprawie szczegółowego zakresu działania Ministra Spraw
+Wewnętrznych i Administracji (Dz. U. poz. 2708).
+
+Dziennik Ustaw
+
+Poz. 503
+
+§ 3. Traci moc rozporządzenie Ministra Spraw Wewnętrznych z dnia 20 lutego 2012 r. w sprawie określenia wzorów
+zaświadczeń uprawniających do przywozu na terytorium Rzeczypospolitej Polskiej, wywozu z tego terytorium oraz przewozu przez nie broni i amunicji, wzorów zaświadczeń nabycia broni lub amunicji przez cudzoziemców oraz obywateli
+polskich mających miejsce stałego pobytu za granicą, oraz wzoru zgody na wywóz broni lub amunicji z terytorium Rzeczypospolitej Polskiej (Dz. U. poz. 213).
+§ 4. Rozporządzenie wchodzi w życie po upływie 30 dni od dnia ogłoszenia.
+Minister Spraw Wewnętrznych i Administracji: wz. C. Mroczek
+
+Dziennik Ustaw
+
+Poz. 503
+Załączniki
+do rozporządzenia
+Ministra
+Spraw
+Załączniki
+do rozporządzenia
+Ministra
+Spraw
+Wewnętrznych
+Wewnętrznych
+Administracji
+i Administracji z dnia 25 marca 2024 r. (Dz. U. poz. 503)
+z dnia 25 marca 2024 r. (Dz. U. poz. …)
+
+Załącznik nr 1
+
+WZÓR
+AWERS
+
+Załącznik nr 1
+
+Dziennik Ustaw
+
+REWERS
+
+Poz. 503
+
+Dziennik Ustaw
+
+Poz. 503
+
+Dokument formatu A4, papierowy, dwustronny, personalizowany z wykorzystaniem
+drukarki atramentowej lub innej równoważnej, której środek kryjący będzie zapewniał
+trwałą integrację z podłożem
+
+II. Zabezpieczenie blankietów
+Zabezpieczenia w podłożu:
+papier niewykazujący luminescencji w promieniowaniu ultrafioletowym,
+papier uczulony na działanie odczynników chemicznych,
+bieżący dwutonowy znak wodny,
+włókna zabezpieczające.
+Zabezpieczenia w druku – AWERS:
+druk offsetowy umiejscowiony na całej powierzchni,
+dwukolorowe tło giloszowe wykonane w technice druku irysowego, umiejscowione
+na całej powierzchni pionowo w układzie kolorów A – B – A,
+numeracja typograficzna umiejscowiona w dolnej części pośrodku,
+mikrodruki umiejscowione wewnątrz tła giloszowego na całej szerokości formularza
+zaświadczenia pod górną i nad dolną krawędzią tworzące falę, a pod nazwą
+zaświadczenia tworzące linię prostą,
+element wykonany farbą irydyscentną, umiejscowiony w dolnym prawym rogu,
+oznaczony literami RP,
+element graficzny wykonany farbą aktywną w promieniowaniu ultrafioletowym,
+umiejscowiony w środkowej części zaświadczenia, przedstawiający godło Polski.
+Zabezpieczenia w druku – REWERS:
+druk offsetowy umiejscowiony na całej powierzchni,
+dwukolorowe tło giloszowe wykonane w technice druku irysowego, umiejscowione
+na całej powierzchni pionowo w układzie kolorów A – B – A,
+numeracja typograficzna umiejscowiona w dolnej części pośrodku,
+mikrodruki umiejscowione wewnątrz tła giloszowego na całej szerokości
+formularza zaświadczenia pod górną i nad dolną krawędzią tworzące falę, a pod
+wyrazami „potwierdzenie przekroczenia granicy” tworzące linię prostą,
+element wykonany farbą irydyscentną, umiejscowiony w dolnym prawym rogu,
+oznaczony literami RP.
+
+Dziennik Ustaw
+
+Poz. 503
+Załącznik nr 2
+
+WZÓR
+WZÓR
+AWERS
+
+Załącznik nr 2
+
+Dziennik Ustaw
+
+REWERS
+
+Poz. 503
+
+Dziennik Ustaw
+
+Poz. 503
+
+Dokument formatu A4, papierowy, dwustronny, personalizowany z wykorzystaniem
+drukarki atramentowej lub innej równoważnej, której środek kryjący będzie zapewniał
+trwałą integrację z podłożem
+
+II. Zabezpieczenie blankietów
+Zabezpieczenia w podłożu:
+papier niewykazujący luminescencji w promieniowaniu ultrafioletowym,
+papier uczulony na działanie odczynników chemicznych,
+bieżący dwutonowy znak wodny,
+włókna zabezpieczające.
+Zabezpieczenia w druku – AWERS:
+druk offsetowy umiejscowiony na całej powierzchni,
+dwukolorowe tło giloszowe wykonane w technice druku irysowego, umiejscowione
+na całej powierzchni pionowo w układzie kolorów A – B – A,
+numeracja typograficzna umiejscowiona w dolnej części pośrodku,
+mikrodruki umiejscowione wewnątrz tła giloszowego na całej szerokości formularza
+zaświadczenia pod górną i nad dolną krawędzią tworzące falę, a pod nazwą
+zaświadczenia tworzące linię prostą,
+element wykonany farbą irydyscentną, umiejscowiony w dolnym prawym rogu,
+oznaczony literami RP,
+element graficzny wykonany farbą aktywną w promieniowaniu ultrafioletowym,
+umiejscowiony w środkowej części zaświadczenia, przedstawiający godło Polski.
+Zabezpieczenia w druku – REWERS:
+druk offsetowy umiejscowiony na całej powierzchni,
+dwukolorowe tło giloszowe wykonane w technice druku irysowego, umiejscowione
+na całej powierzchni pionowo w układzie kolorów A – B – A,
+numeracja typograficzna umiejscowiona w dolnej części pośrodku,
+mikrodruki umiejscowione wewnątrz tła giloszowego na całej szerokości formularza
+zaświadczenia pod górną i nad dolną krawędzią tworzące falę, a nad wyrazami
+„deklarowana data przywozu” tworzące linię prostą,
+element wykonany farbą irydyscentną, umiejscowiony w dolnym prawym rogu,
+oznaczony literami RP.
+
+Dziennik Ustaw
+
+Poz. 503
+Załącznik nr 3
+
+WZÓR
+WZÓR
+AWERS
+
+Załącznik nr 3
+
+Dziennik Ustaw
+
+– 10 –
+
+REWERS
+
+Poz. 503
+
+Dziennik Ustaw
+
+– 11 –
+
+Poz. 503
+
+Dokument formatu A4, papierowy, dwustronny, personalizowany z wykorzystaniem
+drukarki atramentowej lub innej równoważnej, której środek kryjący będzie zapewniał
+trwałą integrację z podłożem
+
+II. Zabezpieczenie blankietów
+Zabezpieczenia w podłożu:
+papier niewykazujący luminescencji w promieniowaniu ultrafioletowym,
+papier uczulony na działanie odczynników chemicznych,
+bieżący dwutonowy znak wodny,
+włókna zabezpieczające.
+Zabezpieczenia w druku – AWERS:
+druk offsetowy umiejscowiony na całej powierzchni,
+dwukolorowe tło giloszowe wykonane w technice druku irysowego, umiejscowione
+na całej powierzchni pionowo w układzie kolorów A – B – A,
+numeracja typograficzna umiejscowiona w dolnej części pośrodku,
+mikrodruki umiejscowione wewnątrz tła giloszowego na całej szerokości formularza
+zaświadczenia pod górną i nad dolną krawędzią tworzące falę, a pod nazwą
+zaświadczenia tworzące linię prostą,
+element wykonany farbą irydyscentną, umiejscowiony w dolnym prawym rogu,
+oznaczony literami RP,
+element graficzny wykonany farbą aktywną w promieniowaniu ultrafioletowym,
+umiejscowiony w środkowej części zaświadczenia, przedstawiający godło Polski.
+Zabezpieczenia w druku – REWERS:
+druk offsetowy umiejscowiony na całej powierzchni,
+dwukolorowe tło giloszowe wykonane w technice druku irysowego, umiejscowione
+na całej powierzchni pionowo w układzie kolorów A – B – A,
+numeracja typograficzna umiejscowiona w dolnej części pośrodku,
+mikrodruki umiejscowione wewnątrz tła giloszowego na całej szerokości formularza
+zaświadczenia pod górną i nad dolną krawędzią tworzące falę, a pod treścią pouczenia
+tworzące linię prostą,
+element wykonany farbą irydyscentną, umiejscowiony w dolnym prawym rogu,
+oznaczony literami RP.
+
+Dziennik Ustaw
+
+– 12 –
+
+Poz. 503
+Załącznik nr 4
+
+WZÓR
+WZÓR
+AWERS
+
+Załącznik nr 4
+
+Dziennik Ustaw
+
+– 13 –
+
+REWERS
+
+Poz. 503
+
+Dziennik Ustaw
+
+– 14 –
+
+Poz. 503
+
+Dokument formatu A4, papierowy, dwustronny, personalizowany z wykorzystaniem
+drukarki atramentowej lub innej równoważnej, której środek kryjący będzie zapewniał
+trwałą integrację z podłożem
+
+II. Zabezpieczenie blankietów
+Zabezpieczenia w podłożu:
+papier niewykazujący luminescencji w promieniowaniu ultrafioletowym,
+papier uczulony na działanie odczynników chemicznych,
+bieżący dwutonowy znak wodny,
+włókna zabezpieczające.
+Zabezpieczenia w druku – AWERS:
+druk offsetowy umiejscowiony na całej powierzchni,
+dwukolorowe tło giloszowe wykonane w technice druku irysowego, umiejscowione
+na całej powierzchni pionowo w układzie kolorów A – B – A,
+numeracja typograficzna umiejscowiona w dolnej części pośrodku,
+mikrodruki umiejscowione wewnątrz tła giloszowego na całej szerokości formularza
+zaświadczenia pod górną i nad dolną krawędzią tworzące falę, a pod nazwą
+zaświadczenia tworzące linię prostą,
+element wykonany farbą irydyscentną, umiejscowiony w dolnym prawym rogu,
+oznaczony literami RP,
+element graficzny wykonany farbą aktywną w promieniowaniu ultrafioletowym,
+umiejscowiony w środkowej części zaświadczenia, przedstawiający godło Polski.
+Zabezpieczenia w druku – REWERS:
+druk offsetowy umiejscowiony na całej powierzchni,
+dwukolorowe tło giloszowe wykonane w technice druku irysowego, umiejscowione
+na całej powierzchni pionowo w układzie kolorów A – B – A,
+numeracja typograficzna umiejscowiona w dolnej części pośrodku,
+mikrodruki umiejscowione wewnątrz tła giloszowego na całej szerokości formularza
+zaświadczenia pod górną i nad dolną krawędzią tworzące falę, a pod treścią pouczenia
+tworzące linię prostą,
+element wykonany farbą irydyscentną, umiejscowiony w dolnym prawym rogu,
+oznaczony literami RP.
+
+Dziennik Ustaw
+
+– 15 –
+
+Poz. 503
+Załącznik nr 5
+
+WZÓR
+WZÓR
+AWERS
+
+Załącznik nr 5
+
+Dziennik Ustaw
+
+– 16 –
+
+Poz. 503
+
+REWERS
+
+Dziennik Ustaw
+
+– 17 –
+
+Poz. 503
+
+Dokument formatu A4, papierowy, dwustronny, personalizowany z wykorzystaniem
+drukarki atramentowej lub innej równoważnej, której środek kryjący będzie zapewniał
+trwałą integrację z podłożem
+
+II. Zabezpieczenie blankietów
+Zabezpieczenia w podłożu:
+papier niewykazujący luminescencji w promieniowaniu ultrafioletowym,
+papier uczulony na działanie odczynników chemicznych,
+bieżący dwutonowy znak wodny,
+włókna zabezpieczające.
+Zabezpieczenia w druku – AWERS:
+druk offsetowy umiejscowiony na całej powierzchni,
+dwukolorowe tło giloszowe wykonane w technice druku irysowego, umiejscowione
+na całej powierzchni pionowo w układzie kolorów A – B – A,
+numeracja typograficzna umiejscowiona w dolnej części pośrodku,
+mikrodruki umiejscowione wewnątrz tła giloszowego na całej szerokości formularza
+zaświadczenia pod górną i nad dolną krawędzią tworzące falę, a pod nazwą
+zaświadczenia tworzące linię prostą,
+element wykonany farbą irydyscentną, umiejscowiony w dolnym prawym rogu,
+oznaczony literami RP,
+element graficzny wykonany farbą aktywną w promieniowaniu ultrafioletowym,
+umiejscowiony w środkowej części zaświadczenia, przedstawiający godło Polski.
+Zabezpieczenia w druku – REWERS:
+druk offsetowy umiejscowiony na całej powierzchni,
+dwukolorowe tło giloszowe wykonane w technice druku irysowego, umiejscowione
+na całej powierzchni pionowo w układzie kolorów A – B – A,
+numeracja typograficzna umiejscowiona w dolnej części pośrodku,
+mikrodruki umiejscowione wewnątrz tła giloszowego na całej szerokości formularza
+zaświadczenia pod górną i nad dolną krawędzią tworzące falę, a pod treścią pouczenia
+tworzące linię prostą,
+element wykonany farbą irydyscentną, umiejscowiony w dolnym prawym rogu,
+oznaczony literami RP.
+
+Dziennik Ustaw
+
+– 18 –
+
+Poz. 503
+Załącznik nr 6
+
+WZÓR
+WZÓR
+AWERS
+
+Załącznik nr 6
+
+Dziennik Ustaw
+
+– 19 –
+
+Poz. 503
+
+REWERS
+
+Dziennik Ustaw
+
+– 20 –
+
+Poz. 503
+
+Dokument formatu A4, papierowy, dwustronny, personalizowany z wykorzystaniem
+drukarki atramentowej lub innej równoważnej, której środek kryjący będzie zapewniał
+trwałą integrację z podłożem
+
+II. Zabezpieczenie blankietów
+Zabezpieczenia w podłożu:
+papier niewykazujący luminescencji w promieniowaniu ultrafioletowym,
+papier uczulony na działanie odczynników chemicznych,
+bieżący dwutonowy znak wodny,
+włókna zabezpieczające.
+Zabezpieczenia w druku – AWERS:
+druk offsetowy umiejscowiony na całej powierzchni,
+dwukolorowe tło giloszowe wykonane w technice druku irysowego, umiejscowione
+na całej powierzchni pionowo w układzie kolorów A – B – A,
+numeracja typograficzna umiejscowiona w dolnej części pośrodku,
+mikrodruki umiejscowione wewnątrz tła giloszowego na całej szerokości formularza
+zaświadczenia pod górną i nad dolną krawędzią tworzące falę, a pod nazwą
+zaświadczenia tworzące linię prostą,
+element wykonany farbą irydyscentną, umiejscowiony w dolnym prawym rogu,
+oznaczony literami RP,
+element graficzny wykonany farbą aktywną w promieniowaniu ultrafioletowym,
+umiejscowiony w środkowej części zaświadczenia, przedstawiający godło Polski.
+Zabezpieczenia w druku – REWERS:
+druk offsetowy umiejscowiony na całej powierzchni,
+dwukolorowe tło giloszowe wykonane w technice druku irysowego, umiejscowione
+na całej powierzchni pionowo w układzie kolorów A – B – A,
+numeracja typograficzna umiejscowiona w dolnej części pośrodku,
+mikrodruki umiejscowione wewnątrz tła giloszowego na całej szerokości formularza
+zaświadczenia pod górną i nad dolną krawędzią tworzące falę, a pod treścią pouczenia
+tworzące linię prostą,
+element wykonany farbą irydyscentną, umiejscowiony w dolnym prawym rogu,
+oznaczony literami RP.
+
+Dziennik Ustaw
+
+– 21 –
+
+Poz. 503
+Załącznik nr
+Załącznik
+nr 7
+
+WZÓR
+
+Dziennik Ustaw
+
+– 22 –
+
+Poz. 503
+
+Dokument formatu A5, papierowy, jednostronny, personalizowany z wykorzystaniem
+drukarki atramentowej lub innej równoważnej, której środek kryjący będzie zapewniał
+trwałą integrację z podłożem
+
+II. Zabezpieczenie blankietów
+Zabezpieczenia w podłożu:
+papier niewykazujący luminescencji w promieniowaniu ultrafioletowym,
+papier uczulony na działanie odczynników chemicznych,
+bieżący dwutonowy znak wodny,
+włókna zabezpieczające.
+Zabezpieczenia w druku:
+druk offsetowy umiejscowiony na całej powierzchni,
+dwukolorowe tło giloszowe wykonane w technice druku irysowego, umiejscowione
+na całej powierzchni pionowo w układzie kolorów A – B – A,
+numeracja typograficzna umiejscowiona w dolnej części pośrodku,
+mikrodruki umiejscowione wewnątrz tła giloszowego na całej szerokości formularza
+zaświadczenia pod górną i nad dolną krawędzią tworzące falę, a pod nazwą
+zaświadczenia tworzące linię prostą,
+element wykonany farbą irydyscentną, umiejscowiony nad numerem typograficznym,
+oznaczony literami RP,
+element graficzny wykonany farbą aktywną w promieniowaniu ultrafioletowym,
+umiejscowiony w środkowej części, przedstawiający godło Polski.
+
+Dziennik Ustaw
+
+– 23 –
+
+Poz. 503
+Załącznik nr 8
+
+WZÓR
+WZÓR
+AWERS
+
+Załącznik nr 8
+
+Dziennik Ustaw
+
+– 24 –
+
+REWERS
+
+Poz. 503
+
+Dziennik Ustaw
+
+– 25 –
+
+Poz. 503
+
+Dokument formatu A4, papierowy, dwustronny, personalizowany z wykorzystaniem
+drukarki atramentowej lub innej równoważnej, której środek kryjący będzie zapewniał
+trwałą integrację z podłożem
+
+Zabezpieczenie blankietów
+
+Zabezpieczenia w podłożu:
+papier niewykazujący luminescencji w promieniowaniu ultrafioletowym,
+papier uczulony na działanie odczynników chemicznych,
+bieżący dwutonowy znak wodny,
+włókna zabezpieczające.
+Zabezpieczenia w druku – AWERS:
+druk offsetowy umiejscowiony na całej powierzchni,
+dwukolorowe tło giloszowe wykonane w technice druku irysowego, umiejscowione
+na całej powierzchni pionowo w układzie kolorów A – B – A,
+numeracja typograficzna umiejscowiona w dolnej części pośrodku,
+mikrodruki umiejscowione wewnątrz tła giloszowego na całej szerokości formularza
+zgody pod górną i nad dolną krawędzią tworzące falę, a pod nazwą zgody tworzące
+linię prostą,
+element wykonany farbą irydyscentną, umiejscowiony w dolnym prawym rogu,
+oznaczony literami RP,
+element graficzny wykonany farbą aktywną w promieniowaniu ultrafioletowym,
+umiejscowiony w środkowej części, przedstawiający godło Polski.
+Zabezpieczenia w druku – REWERS:
+druk offsetowy umiejscowiony na całej powierzchni,
+dwukolorowe tło giloszowe wykonane w technice druku irysowego, umiejscowione
+na całej powierzchni pionowo w układzie kolorów A – B – A,
+numeracja typograficzna umiejscowiona w dolnej części pośrodku,
+mikrodruki umiejscowione wewnątrz tła giloszowego na całej szerokości formularza
+zgody pod górną i nad dolną krawędzią tworzące falę, a pod treścią pouczenia
+tworzące linię prostą,
+element wykonany farbą irydyscentną, umiejscowiony w dolnym prawym rogu,
+oznaczony literami RP.

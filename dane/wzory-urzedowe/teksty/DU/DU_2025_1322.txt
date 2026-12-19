@@ -1,0 +1,290 @@
+ŹRÓDŁO: Dz.U. 2025 poz. 1322 (ELI DU/2025/1322) - zmiana; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2025/1322/text.pdf
+SHA-256 PDF: b7bee7d2aff1bc28a637223d881474534da044881d103809e57297dc4dea61d7
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2025/1322; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 30 września 2025 r.
+Poz. 1322
+ROZPORZĄDZENIE
+MINISTRA FINANSÓW I GOSPODARKI 1)
+z dnia 25 września 2025 r.
+zmieniające rozporządzenie w sprawie wzorów upoważnień do wykonywania kontroli celno-skarbowej
+Na podstawie art. 62 ust. 16 ustawy z dnia 16 listopada 2016 r. o Krajowej Administracji Skarbowej (Dz. U. z 2025 r.
+poz. 1131) zarządza się, co następuje:
+§ 1. W rozporządzeniu Ministra Finansów z dnia 9 stycznia 2023 r. w sprawie wzorów upoważnień do wykonywania
+kontroli celno-skarbowej (Dz. U. poz. 176) załącznik nr 1 otrzymuje brzmienie określone w załączniku do niniejszego rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie z dniem 1 października 2025 r.
+Minister Finansów i Gospodarki: A. Domański
+
+Minister Finansów i Gospodarki kieruje działem administracji rządowej – finanse publiczne, na podstawie § 1 ust. 2 pkt 3 rozporządzenia Prezesa Rady Ministrów z dnia 25 lipca 2025 r. w sprawie szczegółowego zakresu działania Ministra Finansów i Gospodarki
+(Dz. U. poz. 997).
+
+Dziennik Ustaw
+
+Poz. 1322
+Załącznik do rozporządzenia Ministra Finansów
+Załącznik do rozporządzenia
+Ministra Finansów i Gospodarki
+z dnia 25 września 2025 r. (Dz. U. poz. )
+z dnia 25 września 2025 r. (Dz. U. poz. 1322)
+
+WZÓR
+Wzór
+
+Nazwa i adres organu Krajowej Administracji Skarbowej
+.............................................................................................
+
+……..………….…………............................
+(miejscowość i data)
+
+UPOWAŻNIENIE DO PRZEPROWADZENIA KONTROLI CELNO-SKARBOWEJ
+Podstawa prawna: art. 62 ust. 1 ustawy z dnia 16 listopada 2016 r. o Krajowej Administracji
+Skarbowej (Dz. U. z 2025 r. poz. 1131), zwanej dalej „ustawą o KAS”
+
+1. Numer upoważnienia
+
+A. DANE KONTROLUJĄCYCH
+
+2. Nazwisko
+
+3. Imię
+
+4. Stanowisko służbowe
+
+5. Nr legitymacji służbowej
+
+6. Nazwisko
+
+7. Imię
+
+8. Stanowisko służbowe
+
+9. Nr legitymacji służbowej
+
+10. Nazwisko
+
+11. Imię
+
+12. Stanowisko służbowe
+
+13. Nr legitymacji służbowej
+
+B. DANE KONTROLOWANEGO
+
+B.1. DANE IDENTYFIKACYJNE
+14. Nazwa / imię i nazwisko (niepotrzebne skreślić)
+15. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić)
+
+B.2.
+
+ADRES SIEDZIBY1 / ADRES ZAMIESZKANIA2
+16. Kraj
+
+17. Województwo
+
+18. Powiat
+
+19. Gmina
+
+20. Ulica
+
+21. Nr domu
+
+23. Miejscowość
+
+22. Nr lokalu
+
+24. Kod pocztowy
+
+ZAKRES KONTROLI CELNO-SKARBOWEJ
+25. Zakres kontroli celno-skarbowej
+
+PRZEWIDYWANY TERMIN ZAKOŃCZENIA KONTROLI CELNO-SKARBOWEJ ORAZ DATA I PODPIS OSOBY
+UDZIELAJĄCEJ UPOWAŻNIENIA
+26. Przewidywany termin zakończenia kontroli celno-skarbowej
+
+27. Data i podpis osoby udzielającej upoważnienia z podaniem stanowiska
+służbowego3
+
+POKWITOWANIE DORĘCZENIA UPOWAŻNIENIA KONTROLOWANEMU4
+28. Nazwisko i imię
+
+29. Data doręczenia (dzień-miesiąc-rok)5
+
+30. Podpis
+
+Dotyczy kontrolowanego niebędącego osobą fizyczną.
+Dotyczy kontrolowanego będącego osobą fizyczną.
+Wypełnia się w przypadku upoważnienia wydanego w postaci papierowej.
+Nie wypełnia się w przypadku doręczenia upoważnienia na adres do doręczeń elektronicznych, za pokwitowaniem przez operatora wyznaczonego w ramach
+usługi hybrydowej oraz przesyłką rejestrowaną.
+Data doręczenia upoważnienia jest datą wszczęcia kontroli celno-skarbowej, z zastrzeżeniem art. 62 ust. 3 ustawy o KAS.
+
+Dziennik Ustaw
+
+Poz. 1322
+
+Pouczenie
+o podstawowych prawach i obowiązkach kontrolowanego
+
+wynikających w szczególności z:
+− ustawy o KAS,
+− ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2025 r. poz. 111, z późn. zm.), zwanej dalej „ustawą – Ordynacja podatkowa”,
+− ustawy z dnia 10 września 1999 r. – Kodeks karny skarbowy (Dz. U. z 2025 r. poz. 633), zwanej dalej „ustawą – Kodeks karny skarbowy”.
+1) Czynności kontrolne mogą być wykonywane w urzędzie celno-skarbowym, w siedzibie kontrolowanego, w miejscu prowadzenia
+lub przechowywania ksiąg podatkowych oraz w każdym innym miejscu związanym z prowadzoną przez kontrolowanego działalnością,
+w tym w lokalu mieszkalnym lub w miejscach, w których mogą się znajdować urządzenia, towary lub dokumenty dotyczące tych urządzeń,
+towarów lub czynności podlegających kontroli celno-skarbowej. Czynności kontrolne mogą być również wykonywane w innych urzędach
+obsługujących organy Krajowej Administracji Skarbowej (art. 59 ust. 1 ustawy o KAS).
+2) Wszczęcie kontroli celno-skarbowej następuje z urzędu, na podstawie upoważnienia do przeprowadzenia kontroli celno-skarbowej
+udzielonego kontrolującemu. Datą wszczęcia kontroli celno-skarbowej jest dzień doręczenia kontrolowanemu upoważnienia do
+przeprowadzenia kontroli celno-skarbowej (art. 62 ust. 1 i 2 ustawy o KAS).
+3) Jeżeli kontrolowanym jest osoba prawna lub jednostka organizacyjna niemająca osobowości prawnej, upoważnienie do przeprowadzenia
+kontroli celno-skarbowej doręcza się członkowi zarządu, wspólnikowi albo innej osobie upoważnionej do reprezentowania kontrolowanego
+lub prowadzenia jego spraw, albo osobie upoważnionej do odbioru korespondencji (art. 62 ust. 2a ustawy o KAS). Jeżeli kontrolowanym jest
+zakład podmiotu zagranicznego, upoważnienie doręcza się osobie faktycznie kierującej, nadzorującej lub reprezentującej działalność
+prowadzoną na terytorium Rzeczypospolitej Polskiej (art. 62 ust. 2b ustawy o KAS).
+4) W razie nieobecności kontrolowanego, reprezentanta kontrolowanego lub osoby upoważnionej do odbioru korespondencji kontrola celno-skarbowa może być wszczęta po okazaniu legitymacji służbowej pracownikowi kontrolowanego, który może być uznany za osobę, o której
+mowa w art. 97 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2025 r. poz. 1071, z późn. zm.), lub w obecności przywołanego
+świadka, którym powinien być funkcjonariusz publiczny, który nie jest pracownikiem izby administracji skarbowej albo funkcjonariuszem
+Służby Celno-Skarbowej (art. 62 ust. 3a ustawy o KAS).
+5) W przypadku podejrzenia, że nie są przestrzegane przepisy oraz okoliczności faktyczne uzasadniają niezwłoczne przeprowadzenie kontroli
+celno-skarbowej, jest ona wszczynana na podstawie okazywanej legitymacji służbowej (art. 62 ust. 3 ustawy o KAS). W przypadku wszczęcia
+kontroli celno-skarbowej na podstawie legitymacji służbowej należy bez zbędnej zwłoki doręczyć kontrolowanemu upoważnienie
+do przeprowadzenia kontroli celno-skarbowej (art. 62 ust. 3b ustawy o KAS).
+6) W zakresie kontroli przestrzegania przepisów ustaw podatkowych, postanowień ratyfikowanych przez Rzeczpospolitą Polską umów
+o unikaniu podwójnego opodatkowania oraz ratyfikowanych przez Rzeczpospolitą Polską innych umów międzynarodowych dotyczących
+problematyki podatkowej, a także przepisów aktów wykonawczych wydanych na podstawie ustaw podatkowych kontrolowanemu
+przysługuje w terminie 14 dni od dnia doręczenia upoważnienia do przeprowadzenia kontroli celno-skarbowej uprawnienie do złożenia
+deklaracji lub korekty deklaracji w zakresie objętym tą kontrolą. Deklaracja lub korekta deklaracji złożona po upływie tego terminu, a przed
+zakończeniem kontroli celno-skarbowej nie wywołuje skutków prawnych (art. 62 ust. 4 ustawy o KAS). W przypadku gdy naczelnik urzędu
+celno-skarbowego uwzględnił złożoną przez kontrolowanego deklarację lub korektę deklaracji, kontrolowanemu doręcza się zawiadomienie
+o uwzględnieniu deklaracji lub korekty deklaracji (art. 62 ust. 4b ustawy o KAS). Doręczenie kontrolowanemu zawiadomienia
+o uwzględnieniu deklaracji lub korekty deklaracji kończy kontrolę celno-skarbową (art. 62 ust. 4c ustawy o KAS).
+7) Kontrola celno-skarbowa powinna być zakończona bez zbędnej zwłoki, jednak nie później niż w terminie 3 miesięcy od dnia jej wszczęcia.
+Ograniczenie to nie ma zastosowania w przypadku, gdy kontrola celno-skarbowa jest wykonywana na podstawie bezpośrednio stosowanych
+przepisów prawa Unii Europejskiej albo na podstawie ratyfikowanej umowy międzynarodowej (art. 63 ust. 1 i 3 ustawy o KAS).
+8) O każdym przypadku niezakończenia kontroli celno-skarbowej we właściwym terminie zawiadamia się pisemnie kontrolowanego, podając
+przyczyny przedłużenia terminu zakończenia kontroli celno-skarbowej i wskazując nowy termin jej zakończenia (art. 63 ust. 2 ustawy o KAS).
+9) Kontrolowany, jego pracownik, osoba współdziałająca z kontrolowanym, podmiot prowadzący lub przechowujący księgi podatkowe
+lub dokumenty oraz osoba wykonująca czynności podlegające kontroli celno-skarbowej są obowiązani:
+a) umożliwić wgląd w dokumenty i ewidencje objęte zakresem kontroli celno-skarbowej, w tym dokumenty handlowe, księgowe
+i finansowe, nawet jeżeli mają charakter poufny, w tym dokumenty elektroniczne,
+b) w przypadku prowadzenia ksiąg podatkowych przy użyciu programów komputerowych, przekazać w postaci elektronicznej
+odpowiadającej strukturze logicznej, o której mowa w art. 193a § 2 ustawy – Ordynacja podatkowa, całość lub część ksiąg podatkowych
+oraz dowodów księgowych, objętych zakresem kontroli celno-skarbowej, za pomocą środków komunikacji elektronicznej lub na
+informatycznych nośnikach danych, wskazując rodzaj ksiąg podatkowych oraz okres, którego dotyczą,
+c) udzielać niezbędnej pomocy technicznej, jeżeli dokumenty lub ewidencje będące przedmiotem kontroli celno-skarbowej zostały
+sporządzone z zastosowaniem technik elektronicznego przetwarzania danych,
+d) przedstawiać na żądanie urzędowe tłumaczenie na język polski dokumentów mających znaczenie dla kontroli celno-skarbowej,
+sporządzonych w języku obcym,
+e) udostępniać towary, urządzenia oraz środki przewozowe oraz zapewnić dostęp do pomieszczeń oraz innych miejsc będących
+przedmiotem kontroli celno-skarbowej,
+f) wydawać za pokwitowaniem towary lub dokumenty na czas trwania kontroli celno-skarbowej, jeżeli jest to niezbędne na potrzeby
+kontroli celno-skarbowej,
+g) przeprowadzać na żądanie spis z natury w zakresie niezbędnym na potrzeby kontroli celno-skarbowej,
+h) umożliwiać zbadanie towarów, surowców, półproduktów i wyrobów gotowych, w tym przez pobranie ich próbek,
+i) udostępniać w niezbędnym zakresie środki łączności, a także inne urządzenia techniczne, jeżeli są one niezbędne do wykonania kontroli
+celno-skarbowej,
+j) umożliwiać, nieodpłatnie, sporządzanie kopii i szkiców, filmowanie i fotografowanie oraz dokonywanie nagrań dźwiękowych,
+k) zapewniać warunki do wykonywania czynności kontrolnych, w tym – w miarę posiadanych możliwości – samodzielne pomieszczenie
+odpowiednie do rodzaju wykonywanych czynności i miejsce do przechowywania dokumentów,
+l) udzielać wyjaśnień dotyczących przedmiotu kontroli celno-skarbowej (art. 72 ust. 1 ustawy o KAS).
+10) Osoba posiadająca towary podlegające kontroli celno-skarbowej jest obowiązana, na swój koszt, do wykonywania czynności umożliwiających
+przeprowadzenie kontroli, w szczególności do rozładowania, okazania oraz załadowania towaru po zakończeniu czynności kontrolnych (art. 72
+ust. 2 ustawy o KAS).
+
+Dziennik Ustaw
+
+Poz. 1322
+
+11) Osoby upoważnione do reprezentowania lub prowadzenia spraw kontrolowanego są obowiązane udzielać wyjaśnień dotyczących przedmiotu
+kontroli celno-skarbowej, wynikających z zakresu wykonywanych czynności lub zadań (art. 72 ust. 3 ustawy o KAS).
+12) Do celów kontroli celno-skarbowej w zakresie przestrzegania przepisów prawa celnego oraz innych przepisów związanych z przywozem
+i wywozem towarów w obrocie między obszarem celnym Unii Europejskiej a państwami trzecimi organy Krajowej Administracji Skarbowej
+mogą weryfikować prawidłowość i kompletność informacji podanych w zgłoszeniu celnym, deklaracji do czasowego składowania,
+przywozowej deklaracji skróconej, wywozowej deklaracji skróconej, zgłoszeniu do powrotnego wywozu lub powiadomieniu o powrotnym
+wywozie, a także weryfikować istnienie, autentyczność, prawidłowość i ważność wszelkich załączonych dokumentów oraz mogą
+kontrolować księgowość zgłaszającego i pozostałą dokumentację dotyczącą operacji odnoszących się do towarów lub uprzednich lub
+późniejszych operacji handlowych związanych z tymi towarami po ich zwolnieniu. Organy te mogą również przeprowadzić rewizję takich
+towarów lub pobrać próbki, jeżeli nadal istnieje taka możliwość. Kontrole celno-skarbowe w zakresie kontroli celnej mogą zostać
+przeprowadzone u posiadacza towarów lub jego przedstawiciela, u każdej innej osoby bezpośrednio lub pośrednio zaangażowanej w te
+operacje w charakterze handlowym lub każdej innej osoby dysponującej w celach handlowych tymi dokumentami i danymi (art. 48
+rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 952/2013 z dnia 9 października 2013 r. ustanawiającego unijny kodeks celny
+(Dz. Urz. UE L 269 z 10.10.2013, str. 1, z późn. zm.)).
+13) Kontrolowanego zawiadamia się o miejscu i terminie przeprowadzenia dowodu z zeznań świadków lub opinii biegłych przynajmniej na 3 dni
+przed terminem ich przeprowadzenia, a dowodu z oględzin – nie później niż bezpośrednio przed podjęciem tych czynności (art. 289 § 1
+ustawy − Ordynacja podatkowa w związku z art. 94 ust. 1 ustawy o KAS).
+14) Po zakończeniu czynności kontrolnych dokonywanych w czasie kontroli celno-skarbowej prowadzonej w zakresie przestrzegania przepisów ustaw
+podatkowych, postanowień ratyfikowanych przez Rzeczpospolitą Polską umów o unikaniu podwójnego opodatkowania oraz ratyfikowanych przez
+Rzeczpospolitą Polską innych umów międzynarodowych dotyczących problematyki podatkowej, a także przepisów aktów wykonawczych
+wydanych na podstawie ustaw podatkowych sporządza się, z zastrzeżeniem art. 82a ust. 1 ustawy o KAS, wynik kontroli. Doręczenie wyniku kontroli
+kończy kontrolę celno-skarbową (art. 82 ust. 1 ustawy o KAS). W terminie 14 dni od dnia doręczenia wyniku kontroli kontrolowany może złożyć
+deklarację lub korektę deklaracji, jeżeli zgadza się w całości albo w części z nieprawidłowościami stwierdzonymi w wyniku kontroli celno-skarbowej.
+Deklaracja i korekta deklaracji złożone po upływie tego terminu, a przed doręczeniem postanowienia o przekształceniu kontroli celno-skarbowej
+w postępowanie podatkowe nie wywołuje skutków prawnych (art. 82 ust. 3 ustawy o KAS).
+15) W przypadku stwierdzenia nieprawidłowości w zakresie przestrzegania przepisów ustaw podatkowych, postanowień ratyfikowanych przez
+Rzeczpospolitą Polską umów o unikaniu podwójnego opodatkowania oraz ratyfikowanych przez Rzeczpospolitą Polską innych umów
+międzynarodowych dotyczących problematyki podatkowej, a także przepisów aktów wykonawczych wydanych na podstawie ustaw
+podatkowych zakończona kontrola celno-skarbowa przekształca się w postępowanie podatkowe (art. 83 ust. 1 ustawy o KAS), jeżeli:
+a) kontrolowany nie złożył deklaracji lub korekty deklaracji, o których mowa w art. 82 ust. 3 ustawy o KAS, albo
+b) organ nie uwzględnił złożonej deklaracji lub korekty deklaracji, o których mowa w art. 82 ust. 3 ustawy o KAS, albo
+c) kontrolowany złożył deklarację lub korektę deklaracji, o których mowa w art. 82 ust. 3 ustawy o KAS, w których zgodził się w części
+z nieprawidłowościami stwierdzonymi w wyniku kontroli, i organ uwzględnił tę deklarację lub korektę deklaracji, albo
+d) organ uwzględnił złożoną deklarację lub korektę deklaracji, o których mowa w art. 82 ust. 3 ustawy o KAS, i istnieją przesłanki do
+ustalenia dodatkowego zobowiązania w podatku od towarów i usług lub do określenia kwoty podatku do zapłaty na podstawie art. 108
+ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług (Dz. U. z 2025 r. poz. 775, z późn. zm.).
+16) Skorygowanie deklaracji ani ponowne skorygowanie deklaracji po zakończeniu kontroli celno-skarbowej nie wywołują skutków prawnych
+w zakresie, w jakim dokonana korekta przewiduje cofnięcie ustaleń kontroli celno-skarbowej, z wyjątkiem gdy:
+a) skorygowanie deklaracji lub ponowne skorygowanie deklaracji wynika z orzeczenia wydanego po zakończeniu kontroli celno-skarbowej, które ma wpływ na ustalenia kontroli celno-skarbowej zawarte w wyniku kontroli,
+b) ustalenia kontroli celno-skarbowej zawarte w wyniku kontroli były oparte na podstawie przepisu, o którego niezgodności z Konstytucją
+Rzeczypospolitej Polskiej, ustawą lub ratyfikowaną umową międzynarodową orzekł Trybunał Konstytucyjny,
+c) skorygowanie deklaracji lub ponowne skorygowanie deklaracji ma na celu uniknięcie podwójnego opodatkowania tego samego dochodu
+lub majątku podatnika na terytorium Rzeczypospolitej Polskiej i terytorium innego państwa członkowskiego Unii Europejskiej lub
+terytorium innego państwa (art. 83 ust. 1c i 1d ustawy o KAS).
+17) Kontrola celno-skarbowa w zakresie:
+a) przystosowania zakładów produkcyjnych do rejestrowania i stosowania receptur zarejestrowanych we właściwej agencji płatniczej
+ustanowionej zgodnie z art. 3 ustawy z dnia 30 lipca 2003 r. o uruchamianiu środków pochodzących z Sekcji Gwarancji Europejskiego
+Funduszu Orientacji i Gwarancji Rolnej (Dz. U. poz. 1611, z późn. zm.),
+b) stosowania receptur zarejestrowanych we właściwej agencji płatniczej oraz prawidłowości deklaracji dotyczących surowców
+wykorzystywanych przy produkcji towarów wywożonych z refundacją wywozową,
+c) działalności zakładów produkcyjnych i przetwórczych w zakresie prawidłowości deklaracji dotyczących surowców wykorzystywanych
+przy produkcji towarów wywożonych z wnioskiem o refundację wywozową,
+d) prawidłowości wypłaty refundacji wywozowych przyznawanych w przypadku wywozu produktów rolnych do państw trzecich,
+realizowanych w ramach finansowania wspólnej polityki rolnej, zgodnie z przepisami rozporządzenia Parlamentu Europejskiego i Rady
+(UE) nr 2021/2116 z dnia 2 grudnia 2021 r. w sprawie finansowania wspólnej polityki rolnej, zarządzania nią i monitorowania jej oraz
+uchylenia rozporządzenia (UE) nr 1306/2013 (Dz. Urz. UE L 435 z 06.12.2021, str. 187, z późn. zm.) i na zasadach określonych
+w tytule IV rozdziale III tego rozporządzenia,
+e) prawidłowości i prawdziwości oświadczeń o stanie majątkowym składanych przez osoby zatrudnione w jednostkach organizacyjnych
+KAS oraz funkcjonariuszy Służby Celno-Skarbowej,
+f) przestrzegania przepisów prawa dewizowego w zakresie ograniczeń i obowiązków określonych dla rezydentów i nierezydentów oraz
+warunków udzielonych na ich podstawie zezwoleń dewizowych, a także warunków wykonywania działalności kantorowej,
+g) przestrzegania przepisów o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu,
+h) przestrzegania przepisów prawa podatkowego związanych z przywozem lub wywozem towarów w obrocie między obszarem celnym
+Unii Europejskiej a państwami trzecimi, jeżeli zakres kontroli celno-skarbowej nie obejmuje przestrzegania innych przepisów prawa
+podatkowego
+− kończy się protokołem (art. 84 ust. 1 ustawy o KAS).
+18) Jeżeli kontrolowany po zakończonej kontroli celno-skarbowej złoży skorygowaną deklarację, inną niż określona w art. 82 ust. 3 zdanie
+pierwsze ustawy o KAS, w zakresie objętym tą kontrolą, naczelnik urzędu celno-skarbowego może podjąć zakończoną kontrolę celno-skarbową (art. 87 ust. 1 ustawy o KAS).
+
+Dziennik Ustaw
+
+Poz. 1322
+
+19) Jeżeli kontrolowany udaremnia lub utrudnia kontrolującemu wykonanie kontroli celno-skarbowej, w szczególności kto wbrew żądaniu tej
+osoby nie okazuje księgi lub innego dokumentu dotyczącego prowadzonej działalności gospodarczej lub księgę lub inny dokument niszczy,
+uszkadza, czyni bezużytecznymi, ukrywa lub usuwa, podlega karze grzywny do 720 stawek dziennych (art. 83 § 1 ustawy – Kodeks karny
+skarbowy).
+20) Kontrolowany, który wbrew obowiązkowi nie udziela wyjaśnień ustnych lub pisemnych mających znaczenie dla kontroli celnej
+w rozumieniu art. 53 § 32 ustawy – Kodeks karny skarbowy lub nie udostępnia wymaganych dokumentów dotyczących obrotu z zagranicą
+towarami lub usługami, podlega karze grzywny do 720 stawek dziennych. Tej samej karze podlega ten, kto w inny sposób osobie
+uprawnionej do przeprowadzania czynności kontrolnych lub dozoru celnego udaremnia lub utrudnia wykonanie czynności służbowej,
+w szczególności kto odmawia wykonania czynności przygotowawczych do kontroli celnej lub nie dopełnia obowiązku niezwłocznego
+dostarczenia towaru do miejsca wskazanego przez organ celny (art. 94 § 1 i 2 ustawy – Kodeks karny skarbowy). Kto wbrew obowiązkowi
+nie przechowuje dokumentów mających znaczenie dla kontroli celnej, podlega karze grzywny do 180 stawek dziennych (art. 95 § 1 ustawy –
+Kodeks karny skarbowy).
+21) Do kontroli celno-skarbowej nie stosuje się przepisów rozdziału 5 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2024 r.
+poz. 236, z późn. zm.).

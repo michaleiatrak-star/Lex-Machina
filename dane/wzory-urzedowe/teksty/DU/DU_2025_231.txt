@@ -1,0 +1,303 @@
+ŹRÓDŁO: Dz.U. 2025 poz. 231 (ELI DU/2025/231) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2025/231/text.pdf
+SHA-256 PDF: 3a37ea523258a3e5c30f17578018166ccdf19d60b6f7865c434f58add2143053
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2025/231; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 25 lutego 2025 r.
+Poz. 231
+ROZPORZĄDZENIE
+MIN ISTRA FINANSÓW 1)
+z dnia 21 lutego 2025 r.
+w sprawie wzorów deklaracji o podatku od towarów i usług dotyczących transakcji wewnątrzwspólnotowych
+w zakresie nowych środków transportu
+Na podstawie art. 99 ust. 14b ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług (Dz. U. z 2024 r. poz. 361,
+852, 1473, 1721 i 1911 oraz z 2025 r. poz. 222) zarządza się, co następuje:
+§ 1. Określa się wzór:
+
+deklaracji o podatku od towarów i usług od wewnątrzwspólnotowego nabycia nowych środków transportu (VAT-10),
+o której mowa w art. 99 ust. 10 ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług, wraz z objaśnieniami,
+stanowiący załącznik nr 1 do rozporządzenia;
+
+deklaracji o podatku od towarów i usług od wewnątrzwspólnotowej dostawy nowych środków transportu (VAT-11),
+o której mowa w art. 99 ust. 11 ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług, wraz z objaśnieniami,
+stanowiący załącznik nr 2 do rozporządzenia.
+
+§ 2. Traci moc rozporządzenie Ministra Finansów z dnia 22 kwietnia 2020 r. w sprawie wzorów deklaracji o podatku od
+towarów i usług dotyczących transakcji wewnątrzwspólnotowych w zakresie nowych środków transportu (Dz. U. poz. 803).
+§ 3. Rozporządzenie wchodzi w życie z dniem 1 kwietnia 2025 r.
+Minister Finansów: A. Domański
+
+Minister Finansów kieruje działem administracji rządowej – finanse publiczne, na podstawie § 1 ust. 2 pkt 2 rozporządzenia Prezesa
+Rady Ministrów z dnia 18 grudnia 2023 r. w sprawie szczegółowego zakresu działania Ministra Finansów (Dz. U. poz. 2710).
+
+Dziennik Ustaw
+
+Poz. 231
+Załączniki do rozporządzenia Ministra Finansów
+z dnia 21 lutego 2025 r. (Dz. U. poz. 231)
+
+Załączniki do rozporządzenia Ministra Finansów z dnia ........ (poz. ...)
+
+POLTAX
+
+Załącznik
+Załącznik
+nr 1 nr 1
+
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+
+2. Nr dokumentu
+
+1. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić) podatnika
+
+3. Status
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+VAT-10
+
+DEKLARACJA O PODATKU OD TOWARÓW I USŁUG
+OD WEWNĄTRZWSPÓLNOTOWEGO NABYCIA NOWYCH ŚRODKÓW TRANSPORTU
+moment powstania obowiązku podatkowego
+
+Podstawa prawna:
+Składający:
+Terminy składania:
+Miejsce składania:
+
+4. Data (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+Art. 99 ust. 10 ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług (Dz. U. z 2024 r. poz. 361, z późn. zm.), zwanej
+dalej ustawą”.
+Podatnicy, o których mowa w art. 15 ustawy, oraz podmioty niebędące podatnikami wymienionymi w tym przepisie, niemający
+obowiązku składania deklaracji, o których mowa w art. 99 ust. 1-3 ustawy, lub deklaracji, o której mowa w art. 99 ust. 8 ustawy
+(niezarejestrowani jako podatnicy VAT UE), a którzy dokonują wewnątrzwspólnotowego nabycia nowych środków transportu.
+14 dni od dnia powstania obowiązku podatkowego.
+Urząd skarbowy właściwy ze względu na adres siedziby podatnika, jeżeli podatnik jest osobą prawną lub jednostką
+organizacyjną niemającą osobowości prawnej, lub urząd skarbowy ze względu na miejsce zamieszkania, jeżeli podatnik jest
+osobą fizyczną.
+
+A. MIEJSCE I CEL SKŁADANIA DEKLARACJI
+6. Cel złożenia formularza (zaznaczyć właściwy kwadrat):
+
+5. Urząd skarbowy, do którego jest adresowana deklaracja1)
+
+ 1. złożenie deklaracji
+
+B. DANE PODATNIKA
+
+* - dotyczy podmiotów niebędących osobami fizycznymi
+
+ 2. korekta deklaracji
+
+** - dotyczy podmiotów będących osobami fizycznymi
+
+B.1. DANE IDENTYFIKACYJNE
+7. Rodzaj podatnika (zaznaczyć właściwy kwadrat):
+
+1. podatnik niebędący osobą fizyczną *
+
+ 2. osoba fizyczna **
+
+8. Nazwa pełna */ Nazwisko, pierwsze imię, data urodzenia **
+
+B.2. ADRES SIEDZIBY * / AKTUALNY ADRES ZAMIESZKANIA **
+9. Kraj
+12. Gmina
+
+10. Województwo
+
+11. Powiat
+
+13. Ulica
+
+14. Nr domu
+
+16. Miejscowość
+
+15. Nr lokalu
+
+17. Kod pocztowy
+
+C. ROZLICZENIE PODATKU NALEŻNEGO
+Wewnątrzwspólnotowe nabycie nowych środków transportu
+
+Podatek należny podlegający
+wpłacie do urzędu skarbowego
+w zł
+
+Podstawa opodatkowania
+w zł
+
+Wszystkie kwoty wykazuje się w pełnych złotych.
+
+D. PODPIS PODATNIKA LUB OSOBY REPREZENTUJĄCEJ PODATNIKA
+22. Podpis podatnika lub osoby reprezentującej
+podatnika
+
+20. Imię
+
+21. Nazwisko
+
+23. Telefon kontaktowy3)
+
+24. Data wypełnienia (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+E. ADNOTACJE URZĘDU SKARBOWEGO
+25. Uwagi urzędu skarbowego
+26. Identyfikator przyjmującego formularz
+
+27. Podpis przyjmującego formularz
+
+Objaśnienia
+
+Przez urząd skarbowy, do którego jest adresowana deklaracja, rozumie się urząd skarbowy, przy pomocy którego właściwy dla podatnika naczelnik urzędu
+skarbowego wykonuje swoje zadania.
+Zgodnie z art. 81 ustawy z dnia 29 sierpnia 1997 r. - Ordynacja podatkowa (Dz. U. z 2025 r. poz. 111).
+Pole nieobowiązkowe.
+
+Pouczenia
+
+W przypadku niewpłacenia w obowiązujących terminach podatku z poz. 19 lub wpłacenia go w niepełnej wysokości niniejsza deklaracja stanowi podstawę do wystawienia tytułu
+wykonawczego zgodnie z art. 3a § 1 pkt 1 ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2025 r. poz. 132). Niniejsza deklaracja
+stanowi podstawę do wystawienia tytułu wykonawczego również na członka grupy VAT zgodnie z art. 3b § 2 pkt 1 ustawy z dnia 17 czerwca 1966 r.
+o postępowaniu egzekucyjnym w administracji.
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie podatku na uszczuplenie grozi odpowiedzialność przewidziana w Kodeksie karnym skarbowym.
+
+VAT-10(7)
+
+Dziennik Ustaw
+
+Poz. 231
+Załącznik nr 2
+Załącznik nr 2
+
+POLTAX
+
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+
+2. Nr dokumentu
+
+1. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić) podatnika
+
+3. Status
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+VAT-11
+
+DEKLARACJA O PODATKU OD TOWARÓW I USŁUG
+OD WEWNĄTRZWSPÓLNOTOWEJ DOSTAWY NOWYCH ŚRODKÓW TRANSPORTU
+4. Data (dzień - miesiąc - rok)
+
+moment powstania obowiązku podatkowego
+Podstawa prawna:
+Składający:
+Termin składania:
+Miejsce składania:
+
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+Art. 99 ust. 11 ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług (Dz. U. z 2024 r. poz. 361, z późn. zm.), zwanej dalej
+ustawą”.
+Osoby fizyczne, osoby prawne lub jednostki organizacyjne niemające osobowości prawnej, niebędące podatnikami w rozumieniu
+art. 15 ustawy i niemające obowiązku składania deklaracji, o których mowa w art. 99 ust. 1-3 ustawy, dokonujące okazjonalnie
+wewnątrzwspólnotowej dostawy nowych środków transportu.
+Do ostatniego dnia miesiąca następującego po miesiącu, w którym powstał obowiązek podatkowy.
+Urząd skarbowy właściwy ze względu na adres siedziby podatnika, jeżeli podatnik jest osobą prawną lub jednostką
+organizacyjną niemającą osobowości prawnej, lub urząd skarbowy ze względu na miejsce zamieszkania, jeżeli podatnik jest
+osobą fizyczną.
+
+A. MIEJSCE I CEL SKŁADANIA DEKLARACJI
+
+6. Cel złożenia formularza (zaznaczyć właściwy kwadrat):
+
+5. Urząd skarbowy, do którego jest adresowana deklaracja1)
+
+ 1. złożenie deklaracji
+
+B. DANE PODATNIKA
+
+* - dotyczy podmiotów niebędących osobami fizycznymi
+
+ 2. korekta deklaracji
+
+** - dotyczy podmiotów będących osobami fizycznymi
+
+B.1. DANE IDENTYFIKACYJNE
+
+7. Rodzaj podatnika (zaznaczyć właściwy kwadrat):
+
+ 1. podatnik niebędący osobą fizyczną *
+
+ 2. osoba fizyczna **
+
+8. Nazwa pełna */ Nazwisko, pierwsze imię, data urodzenia **
+
+B.2. ADRES SIEDZIBY* / AKTUALNY ADRES ZAMIESZKANIA**
+9. Kraj
+
+12. Gmina
+
+10. Województwo
+
+11. Powiat
+
+13. Ulica
+
+14. Nr domu
+
+16. Miejscowość
+
+15. Nr lokalu
+
+17. Kod pocztowy
+
+C. ROZLICZENIE PODATKU NALICZONEGO
+Wszystkie kwoty wykazuje się w pełnych złotych.
+Wewnątrzwspólnotowa dostawa nowych środków transportu
+
+Podatek naliczony, o którym
+mowa w art. 86 ust. 2 pkt 7
+ustawy, podlegający zwrotowi
+
+Wartość transakcji netto
+
+D. PODPIS PODATNIKA LUB OSOBY REPREZENTUJĄCEJ PODATNIKA
+22. Podpis podatnika lub osoby reprezentującej
+podatnika
+
+20. Imię
+
+21. Nazwisko
+
+23. Telefon kontaktowy3)
+
+24. Data wypełnienia (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+E. ADNOTACJE URZĘDU SKARBOWEGO
+25. Uwagi urzędu skarbowego
+
+26. Identyfikator przyjmującego formularz
+
+27. Podpis przyjmującego formularz
+
+Objaśnienia
+1) Przez urząd skarbowy, do którego jest adresowana deklaracja, rozumie się urząd skarbowy, przy pomocy którego właściwy dla podatnika naczelnik urzędu skarbowego
+wykonuje swoje zadania.
+2) Zgodnie z art. 81 ustawy z dnia 29 sierpnia 1997 r. - Ordynacja podatkowa (Dz. U. z 2025 r. poz. 111).
+3) Pole nieobowiązkowe.
+
+Pouczenie
+
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie podatku na uszczuplenie grozi odpowiedzialność przewidziana w Kodeksie karnym skarbowym.
+
+VAT-11(7)

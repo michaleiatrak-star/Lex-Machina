@@ -1,0 +1,735 @@
+ŹRÓDŁO: Dz.U. 2021 poz. 1231 (ELI DU/2021/1231) - tekst jednolity; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2021/1231/text.pdf
+SHA-256 PDF: 4f15a2c4545d45acb5bdbe2b2916985d5be4defbddeca6ee0b4c4c1c2ca3a67d
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2021/1231; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 7 lipca 2021 r.
+Poz. 1231
+OBWIESZCZENIE
+MINISTRA FINANSÓW, FUNDUSZY I POLITYKI REGIONALNEJ 1)
+z dnia 21 czerwca 2021 r.
+w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Finansów w sprawie określenia trybu i terminów
+dokonywania wpłat z zysku oraz składania deklaracji przez jednoosobowe spółki Skarbu Państwa,
+a także określenia wzorów tych deklaracji
+1. Na podstawie art. 16 ust. 3 ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych
+aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst rozporządzenia Ministra Finansów z dnia 21 lutego 1996 r. w sprawie określenia trybu i terminów dokonywania wpłat z zysku
+oraz składania deklaracji przez jednoosobowe spółki Skarbu Państwa, a także określenia wzorów tych deklaracji (Dz. U.
+poz. 100), z uwzględnieniem zmian wprowadzonych:
+
+rozporządzeniem Ministra Finansów z dnia 9 kwietnia 1996 r. zmieniającym rozporządzenie w sprawie określenia
+trybu i terminów dokonywania wpłat z zysku oraz składania deklaracji przez jednoosobowe spółki Skarbu Państwa,
+a także określenia wzorów tych deklaracji (Dz. U. poz. 193);
+
+rozporządzeniem Ministra Finansów z dnia 12 stycznia 2007 r. zmieniającym rozporządzenie w sprawie określenia
+trybu i terminów dokonywania wpłat z zysku oraz składania deklaracji przez jednoosobowe spółki Skarbu Państwa,
+a także określenia wzorów tych deklaracji (Dz. U. poz. 60);
+
+rozporządzeniem Ministra Finansów z dnia 31 sierpnia 2007 r. zmieniającym rozporządzenie w sprawie określenia
+trybu i terminów dokonywania wpłat z zysku oraz składania deklaracji przez jednoosobowe spółki Skarbu Państwa,
+a także określenia wzorów tych deklaracji (Dz. U. poz. 1165);
+
+rozporządzeniem Ministra Finansów z dnia 17 lutego 2020 r. zmieniającym rozporządzenie w sprawie określenia
+trybu i terminów dokonywania wpłat z zysku oraz składania deklaracji przez jednoosobowe spółki Skarbu Państwa,
+a także określenia wzorów tych deklaracji (Dz. U. poz. 267).
+2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity rozporządzenia nie obejmuje:
+
+§ 8 i § 9 rozporządzenia Ministra Finansów z dnia 21 lutego 1996 r. w sprawie określenia trybu i terminów dokonywania wpłat z zysku oraz składania deklaracji przez jednoosobowe spółki Skarbu Państwa, a także określenia wzorów
+tych deklaracji (Dz. U. poz. 100), które stanowią:
+„§ 8. W 1996 r. spółki składają oświadczenia o wyborze okresów wpłacania zaliczki w terminie 7 dni od dnia
+wejścia w życie rozporządzenia.
+§ 9. Spółki, o których mowa w § 2 ust. 1, dokonują zaliczkowych wpłat z zysku za miesiące styczeń i luty 1996 r.
+w najbliższym przypadającym terminie płatności po wejściu w życie rozporządzenia.”;
+
+§ 2 rozporządzenia Ministra Finansów z dnia 9 kwietnia 1996 r. zmieniającego rozporządzenie w sprawie określenia
+trybu i terminów dokonywania wpłat z zysku oraz składania deklaracji przez jednoosobowe spółki Skarbu Państwa,
+a także określenia wzorów tych deklaracji (Dz. U. poz. 193), który stanowi:
+„§ 2. Rozporządzenie wchodzi w życie z dniem ogłoszenia.”;
+
+Minister Finansów, Funduszy i Polityki Regionalnej kieruje działami administracji rządowej – budżet, finanse publiczne, instytucje
+finansowe oraz rozwój regionalny, na podstawie § 1 ust. 2 rozporządzenia Prezesa Rady Ministrów z dnia 6 października 2020 r.
+w sprawie szczegółowego zakresu działania Ministra Finansów, Funduszy i Polityki Regionalnej (Dz. U. poz. 1719).
+
+Dziennik Ustaw
+
+Poz. 1231
+
+§ 2 rozporządzenia Ministra Finansów z dnia 12 stycznia 2007 r. zmieniającego rozporządzenie w sprawie określenia
+trybu i terminów dokonywania wpłat z zysku oraz składania deklaracji przez jednoosobowe spółki Skarbu Państwa,
+a także określenia wzorów tych deklaracji (Dz. U. poz. 60), który stanowi:
+„§ 2. Rozporządzenie wchodzi w życie z dniem 1 lutego 2007 r.”;
+
+§ 2 rozporządzenia Ministra Finansów z dnia 31 sierpnia 2007 r. zmieniającego rozporządzenie w sprawie określenia
+trybu i terminów dokonywania wpłat z zysku oraz składania deklaracji przez jednoosobowe spółki Skarbu Państwa,
+a także określenia wzorów tych deklaracji (Dz. U. poz. 1165), który stanowi:
+„§ 2. Rozporządzenie wchodzi w życie z dniem 1 stycznia 2008 r.”;
+
+§ 2 i § 3 rozporządzenia Ministra Finansów z dnia 17 lutego 2020 r. zmieniającego rozporządzenie w sprawie określenia
+trybu i terminów dokonywania wpłat z zysku oraz składania deklaracji przez jednoosobowe spółki Skarbu Państwa,
+a także określenia wzorów tych deklaracji (Dz. U. poz. 267), które stanowią:
+„§ 2. Przepisy rozporządzenia mają zastosowanie po raz pierwszy do deklaracji sporządzanych za miesiąc styczeń
+2020 r.
+§ 3. Rozporządzenie wchodzi w życie po upływie 7 dni od dnia ogłoszenia.”.
+Minister Finansów, Funduszy i Polityki Regionalnej: T. Kościński
+
+Dziennik Ustaw
+
+Poz. 1231
+Załącznik do obwieszczenia Ministra Finansów, Funduszy
+i Polityki Regionalnej z dnia 21 czerwca 2021 r. (poz. 1231)
+
+ROZPORZĄDZENIE
+MINISTRA FINANSÓW
+z dnia 21 lutego 1996 r.
+w sprawie określenia trybu i terminów dokonywania wpłat z zysku oraz składania deklaracji przez jednoosobowe spółki
+Skarbu Państwa, a także określenia wzorów tych deklaracji
+Na podstawie art. 2 ust. 7 ustawy z dnia 1 grudnia 1995 r. o wpłatach z zysku przez jednoosobowe spółki Skarbu Państwa
+(Dz. U. z 2020 r. poz. 16) zarządza się, co następuje:
+§ 1. 1. Spółki, o których mowa w art. 1 ustawy z dnia 1 grudnia 1995 r. o wpłatach z zysku przez jednoosobowe spółki
+Skarbu Państwa, zwane dalej „spółkami”, dokonują wpłat z zysku po opodatkowaniu podatkiem dochodowym, zwanych
+dalej „wpłatami z zysku”, na rzecz budżetu państwa w formie zaliczek miesięcznych lub kwartalnych.
+2.1) O wyborze okresu, o którym mowa w art. 2 ust. 2 ustawy z dnia 1 grudnia 1995 r. o wpłatach z zysku przez jednoosobowe spółki Skarbu Państwa, zwanej dalej „ustawą”, oraz o jego zmianie spółki zawiadamiają właściwy miejscowo
+urząd skarbowy w formie pisemnego oświadczenia w terminie 30 dni po rozpoczęciu roku obrotowego.
+3.1) Spółki nowo powstałe składają oświadczenie, o którym mowa w ust. 2, w terminie 30 dni od dnia rejestracji.
+4. Spółki, które nie złożą oświadczenia w terminie określonym w ust. 2 i ust. 3, dokonują wpłat zaliczek w okresach
+miesięcznych.
+5.2) Wybór okresu, o którym mowa w art. 2 ust. 2 ustawy, dotyczy również lat następnych, chyba że w kolejnych latach
+spółka, w terminie określonym w ust. 2, zawiadomi właściwy miejscowo urząd skarbowy o zmianie tego okresu.
+§ 2. 1. Spółki dokonujące wpłat z zysku na rzecz budżetu państwa w okresach miesięcznych ustalają i dokonują tych
+wpłat w terminie do dnia 28 każdego miesiąca roku obrotowego za miesiąc poprzedni, na podstawie deklaracji, której wzór
+stanowi załącznik nr 1 do rozporządzenia.
+2.3) Wpłaty z zysku na rzecz budżetu państwa za ostatni miesiąc roku obrotowego dokonuje się w terminie do 28 dnia
+pierwszego miesiąca następnego roku obrotowego.
+§ 3. 1. Spółki dokonujące wpłat z zysku na rzecz budżetu państwa w okresach kwartalnych ustalają i dokonują tych
+wpłat w terminie do 28 dnia miesiąca następującego po upływie kwartału roku obrotowego, na podstawie deklaracji, której
+wzór stanowi załącznik nr 2 do rozporządzenia.
+2.4) Wpłaty z zysku za ostatni kwartał roku obrotowego dokonuje się w terminie do 28 dnia pierwszego miesiąca następnego roku obrotowego.
+§ 4. Jeśli wpłata z zysku dotyczy okresu krótszego od okresu, za jaki spółka dokonuje wpłat zaliczek, wówczas wpłatę
+za ten okres łączy się z wpłatą za następny pełny okres.
+§ 5.5) Spółki są obowiązane dokonać ostatecznego rozliczenia wpłat z zysku do budżetu państwa, na podstawie deklaracji, której wzór stanowi załącznik nr 3 do rozporządzenia, w terminie 14 dni po:
+
+zatwierdzeniu sprawozdania finansowego;
+
+sporządzeniu sprawozdania, jeżeli zgodnie z przepisami o rachunkowości nie występuje obowiązek zatwierdzania tego
+sprawozdania.
+
+W brzmieniu ustalonym przez § 1 pkt 1 lit. a rozporządzenia Ministra Finansów z dnia 17 lutego 2020 r. zmieniającego rozporządzenie w sprawie określenia trybu i terminów dokonywania wpłat z zysku oraz składania deklaracji przez jednoosobowe spółki Skarbu
+Państwa, a także określenia wzorów tych deklaracji (Dz. U. poz. 267), które weszło w życie z dniem 27 lutego 2020 r.
+Dodany przez § 1 pkt 1 lit. b rozporządzenia, o którym mowa w odnośniku 1.
+W brzmieniu ustalonym przez § 1 pkt 2 rozporządzenia, o którym mowa w odnośniku 1.
+W brzmieniu ustalonym przez § 1 pkt 3 rozporządzenia, o którym mowa w odnośniku 1.
+W brzmieniu ustalonym przez § 1 pkt 1 rozporządzenia Ministra Finansów z dnia 12 stycznia 2007 r. zmieniającego rozporządzenie
+w sprawie określenia trybu i terminów dokonywania wpłat z zysku oraz składania deklaracji przez jednoosobowe spółki Skarbu
+Państwa, a także określenia wzorów tych deklaracji (Dz. U. poz. 60), które weszło w życie z dniem 1 lutego 2007 r.
+
+Dziennik Ustaw
+
+Poz. 1231
+
+§ 6. Deklaracje dotyczące wpłat z zysku spółki składają we właściwym miejscowo urzędzie skarbowym w terminach
+ustalonych dla dokonania tych wpłat.
+§ 7. (uchylony).6)
+§ 8. (pominięty).7)
+§ 9. (pominięty).7)
+§ 10. Rozporządzenie wchodzi w życie po upływie 5 dni od dnia ogłoszenia8) i ma zastosowanie od dnia 1 stycznia
+1996 r.
+
+Przez § 1 pkt 4 rozporządzenia, o którym mowa w odnośniku 1.
+Zamieszczony w obwieszczeniu.
+Rozporządzenie zostało ogłoszone w dniu 23 lutego 1996 r.
+
+Dziennik Ustaw
+
+Poz. 1231
+Załączniki do rozporządzenia Ministra Finansów
+z dnia 21 lutego 1996 r.
+
+Załącznik nr 19)
+
+POLTAX
+
+Załączniki do rozporządzenia Ministra Finansów z dnia 21 lutego 1996 r.
+Załącznik nr 19)
+POLA JASNE W YPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD.WYPEŁNIĆ DUŻYMI DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+
+1. Identyfikator podatkowy NIP
+
+2. Nr dokumentu
+
+3. Status
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+WZS-1M
+
+DEKLARACJA O WYSOKOŚCI ZYSKU (STRATY)
+OSIĄGNIĘTEGO PRZEZ JEDNOOSOBOWĄ SPÓŁKĘ
+SKARBU PAŃSTWA I O WPŁATACH Z ZYSKU
+
+Podstawa prawna:
+
+Składający:
+
+4. Miesiąc
+
+5. Rok
+
+└────┴────┘
+
+└────┴────┴────┴────┘
+
+1. Ustawa z dnia 1 grudnia 1995 r. o wpłatach z zysku przez jednoosobowe spółki Skarbu Państwa (Dz. U. z 2020 r.
+poz. 16), zwana dalej „ustawą”.
+2. Rozporządzenie Ministra Finansów z dnia 21 lutego 1996 r. w sprawie określenia trybu i terminów dokonywania
+wpłat z zysku oraz składania deklaracji przez jednoosobowe spółki Skarbu Państwa, a także określenia wzorów tych
+deklaracji (Dz. U. z 2021 r. poz. 1231).
+1. Jednoosobowa spółka Skarbu Państwa, o której mowa w art.1 pkt 1 ustawy.
+2. Spółka, w której wszystkie akcje (udziały) są własnością Skarbu Państwa, z wyjątkiem akcji (udziałów) nieodpłatnie
+udostępnionych pracownikom na zasadach określonych w odrębnych przepisach.
+
+Termin składania:
+
+Do dnia 28 każdego miesiąca za miesiąc poprzedni (wpłaty z zysku za ostatni miesiąc roku obrotowego dokonuje się
+w terminie do 28 dnia pierwszego miesiąca następnego roku obrotowego).
+
+Miejsce składania:
+
+Urząd skarbowy1).
+
+A. MIEJSCE I CEL SKŁADANIA DEKLARACJI
+6. Urząd skarbowy, do którego jest adresowana deklaracja
+7. Cel złożenia deklaracji (zaznaczyć właściwy kwadrat):
+
+ 1. złożenie po raz pierwszy deklaracji za dany okres
+
+ 2. korekta deklaracji za dany okres
+
+B. DANE PODATNIKA
+B.1. DANE IDENTYFIKACYJNE
+8. Nazwa pełna
+
+B.2. ADRES SIEDZIBY
+9. Kraj
+12. Gmina
+
+10. Województwo
+
+11. Powiat
+
+13. Ulica
+
+16. Miejscowość
+
+14. Nr domu
+
+15. Nr lokalu
+
+17. Kod pocztowy
+
+C. PODSTAWA NALICZENIA WYSOKOŚCI WPŁAT Z ZYSKU
+Zysk brutto narastająco od początku roku obrotowego
+
+Strata brutto narastająco od początku roku obrotowego
+
+Należny podatek dochodowy od początku roku obrotowego
+
+Zysk po opodatkowaniu podatkiem dochodowym
+Jeżeli kwota z poz. 18 jest większa od 0, to od kwoty z poz. 18 należy odjąć kwotę z poz. 20; jeżeli
+różnica kwot jest liczbą ujemną, należy wpisać 0.
+Jeżeli w poz. 18 wpisano 0 lub kwota z poz. 19 jest liczbą dodatnią, należy wpisać 0.
+
+D. USTALENIE WYSOKOŚCI WPŁAT Z ZYSKU
+D.1. KWOTA NALEŻNEJ ZALICZKI
+Kwota należna od początku roku obrotowego
+
+15% od kwoty z poz. 21.
+
+1) Ilekroć jest mowa o urzędzie skarbowym – oznacza to urząd skarbowy, przy pomocy którego właściwy dla podatnika naczelnik urzędu skarbowego wykonuje swoje zadania.
+2) Zgodnie z art.81 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2020 r. poz. 1325, z późn. zm.) podatnik może skorygować złożoną deklarację poprzez
+
+złożenie deklaracji korygującej.
+
+WZS-1M(4)
+
+W brzmieniu ustalonym przez § 1 pkt 5 rozporządzenia, o którym mowa w odnośniku 1.
+Powołany w załączniku Minister Finansów - obecnie Minister Finansów, Funduszy i Polityki Regionalnej, na podstawie rozporządzenia Prezesa Rady
+W brzmieniu
+ustalonym przez § 1 pkt 5 rozporządzenia, o którym mowa w odnośniku 1.
+Ministrów z dnia 6 października 2020 r. w sprawie szczegółowego zakresu działania Ministra Finansów, Funduszy i Polityki Regionalnej (Dz. U. poz. 1719).
+
+Powołany w załączniku Minister Finansów – obecnie Minister Finansów, Funduszy i Polityki Regionalnej, na podstawie rozporządzenia Prezesa Rady Ministrów z dnia 6 października 2020 r. w sprawie szczegółowego zakresu działania Ministra Finansów, Funduszy i Polityki Regionalnej (Dz. U. poz. 1719).
+
+Dziennik Ustaw
+POLTAX
+
+Poz. 1231
+
+POLA JASNE W YPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD.W YPEŁNIĆ DUŻYMI DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+
+D.2. ULGI I ZWOLNIENIA NA PODSTAWIE ART. 5 UST. 2 USTAWY
+Ulga
+
+Zwolnienie
+
+D.3. ZANIECHANIE POBORU WPŁAT Z ZYSKU (NA PODSTAWIE ART. 22 USTAWY
+
+Z DNIA 29 SIERPNIA 1997 R. – ORDYNACJA PODATKOWA – DZ. U. Z 2020 R. POZ. 1325, Z PÓŹN. ZM.)
+
+Zaniechania poboru wpłat z zysku na
+podstawie rozporządzeń Ministra
+Finansów
+
+25. Tytuł rozporządzenia
+
+27. Data rozporządzenia (dzień-miesiąc-rok)
+
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+D.4. OBLICZENIE NALEŻNYCH WPŁAT Z ZYSKU
+Wysokość należnych wpłat z zysku od początku roku obrotowego po odliczeniach
+(po zaokrągleniu do pełnych złotych)
+
+Od kwoty z poz. 22 należy odjąć sumę kwot z poz.23, 24 i 26; jeżeli różnica jest liczbą ujemną, należy
+wpisać 0.
+
+D.5. OBLICZENIE NALEŻNEJ ZALICZKI
+Suma należnych zaliczek za poprzednie miesiące
+Należy wpisać sumę kwot z poz. 29 i 30 wynikających z deklaracji za poprzedni miesiąc; składając
+deklarację po raz pierwszy w danym roku obrotowym, należy wpisać 0.
+Należna zaliczka miesięczna (do przypisu)
+
+Od kwoty z poz. 28 należy odjąć kwotę z poz. 29; jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+
+D.6. OBLICZENIE ZALICZKI PRZYPADAJĄCEJ DO ZAPŁATY
+Kwota dokonanych wpłat od początku roku obrotowego
+
+Kwota do zapłaty
+
+Od kwoty z poz. 28 należy odjąć kwotę z poz. 31; jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+
+E. OSOBY ODPOWIEDZIALNE
+33. Imię i nazwisko osoby odpowiedzialnej za obliczenie wpłaty
+z zysku
+
+35. Data wypełnienia deklaracji (dzień-miesiąc-rok)
+
+34. Podpisy osoby lub osób uprawnionych, zgodnie z obowiązującymi przepisami
+lub nadanym statutem, do podpisywania deklaracji
+
+36. Podpis i telefon osoby wymienionej w poz. 33
+
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+F. ADNOTACJE URZĘDU SKARBOWEGO
+37. Uwagi urzędu skarbowego
+
+38. Identyfikator przyjmującego formularz
+
+39. Podpis przyjmującego formularz
+
+Pouczenie
+W przypadku niewpłacenia w obowiązujących terminach kwoty z poz. 32 lub wpłacenia jej w niepełnej wysokości, niniejsza deklaracja stanowi podstawę do wystawienia tytułu wykonawczego, zgodnie
+z przepisami ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2020 r. poz. 1427, z późn. zm.).
+Za podanie danych niezgodnych z rzeczywistością i przez to narażenie na uszczuplenie podatku grozi odpowiedzialność przewidzi ana w kodeksie karnym skarbowym.
+
+WZS-1M(4)
+
+Dziennik Ustaw
+
+Poz. 1231
+Załącznik nr 29)
+Załącznik nr 29)
+
+POLTAX
+
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIAĆ DUŻYMI,DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM
+KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+
+1. Identyfikator podatkowy NIP
+
+2. Nr dokumentu
+
+3. Status
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+WZS-1K
+
+DEKLARACJA O WYSOKOŚCI ZYSKU (STRATY)
+OSIĄGNIĘTEGO PRZEZ JEDNOOSOBOWĄ SPÓŁKĘ
+SKARBU PAŃSTWA I O WPŁATACH Z ZYSKU
+4. Od (dzień-miesiąc-rok)
+
+ZA KWARTAŁ
+
+5. Do (dzień-miesiąc-rok)
+
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+Podstawa prawna:
+
+Składający:
+
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+1. Ustawa z dnia 1 grudnia 1995 r. o wpłatach z zysku przez jednoosobowe spółki Skarbu Państwa (Dz. U. z 2020 r.
+poz. 16), zwana dalej „ustawą”.
+2. Rozporządzenie Ministra Finansów z dnia 21 lutego 1996 r. w sprawie określenia trybu i terminów dokonywania
+wpłat z zysku oraz składania deklaracji przez jednoosobowe spółki Skarbu Państwa, a także określenia wzorów tych
+deklaracji (Dz. U. z 2021 r. poz. 1231).
+1. Jednoosobowa spółka Skarbu Państwa, o której mowa w art.1 pkt 1 ustawy.
+2. Spółka, w której wszystkie akcje (udziały) są własnością Skarbu Państwa, z wyjątkiem akcji (udziałów) nieodpłatnie
+udostępnionych pracownikom na zasadach określonych w odrębnych przepisach.
+
+Termin składania:
+
+Do 28 dnia miesiąca następującego po upływie kwartału roku obrotowego (wpłaty z zysku za ostatni kwartał roku obrotowego
+dokonuje się w terminie do 28 dnia pierwszego miesiąca następnego roku obrotowego).
+
+Miejsce składania:
+
+Urząd skarbowy1).
+
+A. MIEJSCE I CEL SKŁADANIA DEKLARACJI
+6. Urząd skarbowy, do którego jest adresowana deklaracja
+7. Cel złożenia deklaracji (zaznaczyć właściwy kwadrat):
+
+ 1. złożenie po raz pierwszy deklaracji za dany okres
+
+ 2. korekta deklaracji za dany okres
+
+B. DANE PODATNIKA
+B.1. DANE IDENTYFIKACYJNE
+8. Nazwa pełna
+
+B.2. ADRES SIEDZIBY
+9. Kraj
+12. Gmina
+
+10. Województwo
+
+11. Powiat
+
+13. Ulica
+
+16. Miejscowość
+
+14. Nr domu
+
+15. Nr lokalu
+
+17. Kod pocztowy
+
+C. PODSTAWA NALICZENIA WYSOKOŚCI WPŁAT Z ZYSKU
+Zysk brutto narastająco od początku roku obrotowego
+
+Strata brutto narastająco od początku roku obrotowego
+
+Należny podatek dochodowy od początku roku obrotowego
+
+Zysk po opodatkowaniu podatkiem dochodowym
+
+Jeżeli kwota z poz. 18 jest większa od 0, to od kwoty z poz. 18 należy odjąć kwotę z poz. 20; jeżeli
+różnica kwot jest liczbą ujemną, należy wpisać 0.
+Jeżeli w poz. 18 wpisano 0 lub kwota z poz. 19 jest liczbą dodatnią, należy wpisać 0.
+
+D. USTALENIE WYSOKOŚCI WPŁAT Z ZYSKU
+D.1. KWOTA NALEŻNEJ ZALICZKI
+Kwota należna od początku roku obrotowego
+
+15% od kwoty z poz. 21.
+
+1) Ilekroć jest mowa o urzędzie skarbowym – oznacza to urząd skarbowy, przy pomocy którego właściwy dla podatnika naczelnik urzędu skarbowego wykonuje swoje zadania.
+2) Zgodnie z art. 81 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2020 r. poz. 1325, z późn. zm.) podatnik może skorygować złożoną deklarację poprzez
+
+złożenie deklaracji korygującej.
+
+WZS-1K(4)
+
+Dziennik Ustaw
+POLTAX
+
+Poz. 1231
+
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE W YPEŁNIA URZĄD. WYPEŁNIAĆ DUŻYMI,DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM
+KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+
+D.2. ULGI I ZWOLNIENIA NA PODSTAWIE ART. 5 UST. 2 USTAWY
+Ulga
+
+Zwolnienie
+
+D.3. ZANIECHANIE POBORU WPŁAT Z ZYSKU (NA PODSTAWIE ART. 22 USTAWY
+
+Z DNIA 29 SIERPNIA 1997 R. – ORDYNACJA PODATKOWA – DZ. U. Z 2020 R. POZ. 1325, Z PÓŹN. ZM.)
+
+Zaniechania poboru wpłat z zysku na
+podstawie rozporządzeń Ministra
+Finansów
+
+25. Tytuł rozporządzenia
+
+27. Data rozporządzenia (dzień-miesiąc-rok)
+
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+D.4. OBLICZENIE NALEŻNYCH WPŁAT Z ZYSKU
+Wysokość należnych wpłat z zysku od początku roku obrotowego po odliczeniach
+(po zaokrągleniu do pełnych złotych)
+
+Od kwoty z poz. 22 należy odjąć sumę kwot z poz. 23, 24 i 26; jeżeli różnica jest liczbą ujemną, należy
+wpisać 0.
+
+D.5. OBLICZENIE NALEŻNEJ ZALICZKI
+Suma należnych zaliczek za poprzednie kwartały
+Należy wpisać sumę kwot z poz. 29 i 30 wynikających z deklaracji za poprzedni kwartał; składając
+deklarację po raz pierwszy w danym roku obrotowym, należy wpisać 0.
+Należna zaliczka kwartalna (do przypisu)
+
+Od kwoty z poz. 28 należy odjąć kwotę z poz. 29; jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+
+D.6. OBLICZENIE ZALICZKI PRZYPADAJĄCEJ DO ZAPŁATY
+Kwota dokonanych wpłat od początku roku obrotowego
+
+Kwota do zapłaty
+
+Od kwoty z poz. 28 należy odjąć kwotę z poz. 31; jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+
+E. OSOBY ODPOWIEDZIALNE
+33. Imię i nazwisko osoby odpowiedzialnej za obliczenie wpłaty
+z zysku
+
+35. Data wypełnienia deklaracji (dzień-miesiąc-rok)
+
+34. Podpisy osoby lub osób uprawnionych, zgodnie z obowiązującymi przepisami
+lub nadanym statutem, do podpisywania deklaracji
+
+36. Podpis i telefon osoby wymienionej w poz. 33
+
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+F. ADNOTACJE URZĘDU SKARBOWEGO
+37. Uwagi urzędu skarbowego
+
+38. Identyfikator przyjmującego formularz
+
+39. Podpis przyjmującego formularz
+
+Pouczenie
+
+W przypadku niewpłacenia w obowiązujących terminach kwoty z poz. 32 lub wpłacenia jej w niepełnej wysokości, niniejsza deklaracja stanowi podstawę do wystawienia tytułu
+wykonawczego, zgodnie z przepisami ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2020 r. poz. 1427, z późn. zm.).
+Za podanie danych niezgodnych z rzeczywistością i przez to narażenie na uszczuplenie podatku grozi odpowiedzialność przewidziana w kodeksie karnym skarbowym.
+
+WZS-1K(4)
+
+Dziennik Ustaw
+
+Poz. 1231
+Załącznik nr 39)
+Załącznik nr 39)
+
+POLTAX
+
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE W YPEŁNIA URZĄD. W YPEŁNIAĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM
+KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+
+1. Identyfikator podatkowy NIP
+
+2. Nr dokumentu
+
+3. Status
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+WZS-1R
+
+DEKLARACJA O WYSOKOŚCI ZYSKU (STRATY)
+OSIĄGNIĘTEGO PRZEZ JEDNOOSOBOWĄ SPÓŁKĘ
+SKARBU PAŃSTWA I O WPŁATACH Z ZYSKU
+4. Od (dzień-miesiąc-rok)
+
+ZA ROK OBROTOWY
+
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+5. Do (dzień-miesiąc-rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+Podstawa prawna:
+
+1. Ustawa z dnia 1 grudnia 1995 r. o wpłatach z zysku przez jednoosobowe spółki Skarbu Państwa (Dz. U. z 2020 r.
+poz. 16), zwana dalej „ustawą”.
+2. Rozporządzenie Ministra Finansów z dnia 21 lutego 1996 r. w sprawie określenia trybu i terminów dokonywania
+wpłat z zysku oraz składania deklaracji przez jednoosobowe spółki Skarbu Państwa, a także określenia wzorów tych
+deklaracji (Dz. U. z 2021 r. poz. 1231).
+
+Składający:
+
+1. Jednoosobowa spółka Skarbu Państwa, o której mowa w art.1 pkt 1 ustawy.
+2. Spółka, w której wszystkie akcje (udziały) są własnością Skarbu Państwa, z wyjątkiem akcji (udziałów) nieodpłatnie
+udostępnionych pracownikom na zasadach określonych w odrębnych przepisach.
+
+Termin składania:
+
+14 dni po zatwierdzeniu sprawozdania finansowego albo 14 dni po sporządzeniu tego sprawozdania, jeśli nie podlega ono
+obowiązkowi zatwierdzenia.
+
+Miejsce składania:
+
+Urząd skarbowy1).
+
+A. MIEJSCE I CEL SKŁADANIA DEKLARACJI
+6. Urząd skarbowy, do którego jest adresowana deklaracja
+7. Cel złożenia deklaracji (zaznaczyć właściwy kwadrat):
+
+ 1. złożenie po raz pierwszy deklaracji za dany okres
+
+ 2. korekta deklaracji za dany okres
+
+B. DANE PODATNIKA
+B.1. DANE IDENTYFIKACYJNE
+8. Nazwa pełna
+
+B.2. ADRES SIEDZIBY
+9. Kraj
+12. Gmina
+
+10. Województwo
+
+11. Powiat
+
+13. Ulica
+
+16. Miejscowość
+
+14. Nr domu
+
+15. Nr lokalu
+
+17. Kod pocztowy
+
+C. PODSTAWA NALICZENIA WYSOKOŚCI WPŁAT Z ZYSKU
+Zysk brutto wg zatwierdzonego sprawozdania finansowego
+
+Strata brutto wg zatwierdzonego sprawozdania finansowego
+
+Należny podatek dochodowy wg ostatecznego rozliczenia
+
+Zysk po opodatkowaniu podatkiem dochodowym
+
+Jeżeli kwota z poz. 18 jest większa od 0, to od kwoty z poz. 18 należy odjąć kwotę z poz. 20; jeżeli
+różnica kwot jest liczbą ujemną, należy wpisać 0.
+Jeżeli w poz. 18 wpisano 0 lub kwota z poz. 19 jest liczbą dodatnią, należy wpisać 0.
+
+D. USTALENIE WYSOKOŚCI WPŁAT Z ZYSKU
+D.1. KWOTA NALEŻNEJ WPŁATY
+Kwota należna za rok obrotowy
+
+15% od kwoty z poz. 21.
+
+1) Ilekroć jest mowa o urzędzie skarbowym – oznacza to urząd skarbowy, przy pomocy którego właściwy dla podatnika naczelnik urzędu skarbowego wykonuje swoje
+
+zadania.
+
+2) Zgodnie z art. 81 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2020 r. poz. 1325, z późn. zm.) podatnik może skorygować złożoną deklarację
+
+poprzez złożenie deklaracji korygującej.
+
+WZS-1R(4)
+
+Dziennik Ustaw
+POLTAX
+
+– 10 –
+
+Poz. 1231
+
+POLA JASNE W YPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIAĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM
+KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+
+D.2. ULGI I ZWOLNIENIA NA PODSTAWIE ART. 5 UST. 2 USTAWY
+Ulga
+
+Zwolnienie
+
+D.3. ZANIECHANIE POBORU WPŁAT Z ZYSKU (NA PODSTAWIE ART. 22 USTAWY
+
+Z DNIA 29 SIERPNIA 1997 R. – ORDYNACJA PODATKOWA – DZ. U. Z 2020 R. POZ. 1325, Z PÓŹN. ZM.)
+
+Zaniechania poboru wpłat z zysku na
+podstawie rozporządzeń Ministra
+Finansów
+
+25. Tytuł rozporządzenia
+
+27. Data rozporządzenia (dzień-miesiąc-rok)
+
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+D.4. OBLICZENIE NALEŻNYCH WPŁAT Z ZYSKU
+Wysokość należnych wpłat z zysku od początku roku obrotowego po odliczeniach
+(po zaokrągleniu do pełnych złotych)
+
+Od kwoty z poz. 22 należy odjąć sumę kwot z poz. 23, 24 i 26; jeżeli różnica jest liczbą ujemną, należy
+wpisać 0.
+
+D.5. OBLICZENIE NALEŻNEJ WPŁATY
+Suma należnych wpłat za rok obrotowy
+
+Należy wpisać sumę kwot z poz. 29 i 30 wynikających z ostatnio złożonej deklaracji miesięcznej albo
+kwartalnej. Kwotę tę należy powiększyć o wpłaconą zaliczkę za ostatni miesiąc albo kwartał roku
+obrotowego.
+Należność (do przypisu)
+
+Od kwoty z poz. 28 należy odjąć kwotę z poz. 29; jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+Nadwyżka (do odpisu)
+
+Od kwoty z poz. 29 należy odjąć kwotę z poz. 28; jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+
+D.6. OBLICZENIE KWOTY WPŁAT, PRZYPADAJĄCEJ DO ZAPŁATY
+Kwota dokonanych wpłat od początku roku obrotowego
+
+Kwota do zapłaty
+
+Od kwoty z poz. 28 należy odjąć kwotę z poz. 32; jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+Kwota nadpłaconych zaliczek
+
+Od kwoty z poz. 32 należy odjąć kwotę z poz. 28; jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+
+E. OSOBY ODPOWIEDZIALNE
+
+35. Imię i nazwisko osoby odpowiedzialnej za obliczenie wpłaty
+z zysku
+
+37. Data wypełnienia deklaracji (dzień-miesiąc-rok)
+
+36. Podpisy osoby lub osób uprawnionych, zgodnie z obowiązującymi przepisami
+lub nadanym statutem, do podpisywania deklaracji
+
+38. Podpis i telefon osoby wymienionej w poz. 35
+
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+F. ADNOTACJE URZĘDU SKARBOWEGO
+39. Uwagi urzędu skarbowego
+
+40. Identyfikator przyjmującego formularz
+
+41. Podpis przyjmującego formularz
+
+Pouczenie
+
+W przypadku niewpłacenia w obowiązujących terminach kwoty z poz. 33 lub wpłacenia jej w niepełnej wysokości, niniejsza deklaracja stanowi podstawę do wystawienia tytułu
+wykonawczego, zgodnie z przepisami ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2020 r. poz. 1427, z późn. zm.).
+Za podanie danych niezgodnych z rzeczywistością i przez to narażenie na uszczuplenie podatku grozi odpowiedzialność przewidziana w kodeksie karnym skarbowym.
+
+WZS-1R(4)

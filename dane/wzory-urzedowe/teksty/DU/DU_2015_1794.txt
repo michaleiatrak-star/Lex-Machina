@@ -1,0 +1,1540 @@
+ŹRÓDŁO: Dz.U. 2015 poz. 1794 (ELI DU/2015/1794) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2015/1794/text.pdf
+SHA-256 PDF: f8f48cb9d5b9a43fbdf4e6a8f9513db9e8b118d502c9b5bc9d6f8cb06684483d
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2015/1794; wzory_urzedowe.py sprawdz --online)
+
+Dokument podpisany
+przez Marek Głuch
+
+DZIENNIK USTAW
+
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 4 listopada 2015 r.
+Poz. 1794
+
+ROZPORZĄDZENIE
+MINISTRA INFRASTRUKTURY I ROZWOJU 1)
+
+z dnia 16 października 2015 r.
+
+w sprawie szczegółowego trybu wydawania dyplomów, świadectw, książeczek nurka oraz dziennika prac podwodnych,
+a także wzorów tych dokumentów
+Na podstawie art. 22 ust. 8 ustawy z dnia 17 października 2003 r. o wykonywaniu prac podwodnych (Dz. U. z 2014 r.
+poz. 1389) zarządza się, co następuje:
+
+dyplomu nurka III, II, I klasy i nurka saturowanego;
+
+dyplomu kierownika prac podwodnych III, II i I klasy;
+
+§ 1. Rozporządzenie określa szczegółowy tryb wydawania dyplomów, świadectw, książeczek nurka oraz dziennika prac
+podwodnych, a także wzory:
+
+świadectwa operatora systemów nurkowych;
+książeczki nurka;
+
+dziennika prac podwodnych.
+
+§ 2. Dyplom nurka III, II, I klasy, nurka saturowanego, kierownika prac podwodnych III, II i I klasy, świadectwo operatora systemów nurkowych i książeczkę nurka wystawia się w języku polskim i języku angielskim.
+§ 3. 1. Do wniosku o wydanie dyplomu lub świadectwa, o których mowa w § 1 pkt 1–3, w przypadku:
+
+zaświadczenie o ukończeniu szkolenia dla nurka III klasy,
+
+zaświadczenie o zdaniu z wynikiem pozytywnym egzaminu teoretycznego i praktycznego z zakresu kwalifikacji
+nurka III klasy;
+
+dyplomu nurka II klasy załącza się:
+
+dyplom lub kopię dyplomu nurka III klasy,
+
+dokumenty potwierdzające co najmniej dwuletnią praktykę zawodową w charakterze nurka III klasy,
+
+zaświadczenie o ukończeniu szkolenia dla nurka II klasy,
+
+zaświadczenie o zdaniu z wynikiem pozytywnym egzaminu teoretycznego z zakresu kwalifikacji nurka II klasy;
+
+dyplomu nurka III klasy załącza się:
+
+dyplomu nurka I klasy załącza się:
+
+dyplom lub kopię dyplomu nurka II klasy,
+
+dokumenty potwierdzające co najmniej dwuletnią praktykę zawodową w charakterze nurka II klasy,
+
+zaświadczenie o ukończeniu szkolenia dla nurka I klasy,
+
+zaświadczenie o zdaniu z wynikiem pozytywnym egzaminu teoretycznego z zakresu kwalifikacji nurka I klasy;
+
+Minister Infrastruktury i Rozwoju kieruje działem administracji rządowej – gospodarka morska, na podstawie § 1 ust. 2 pkt 2 rozporządzenia Prezesa Rady Ministrów z dnia 22 września 2014 r. w sprawie szczegółowego zakresu działania Ministra Infrastruktury
+i Rozwoju (Dz. U. poz. 1257).
+
+Dziennik Ustaw
+
+dyplomu nurka saturowanego załącza się:
+dyplom lub kopię dyplomu nurka I klasy,
+
+dokumenty potwierdzające co najmniej roczną praktykę zawodową w charakterze nurka I klasy,
+
+zaświadczenie o ukończeniu szkolenia dla nurka saturowanego,
+
+zaświadczenie o zdaniu z wynikiem pozytywnym egzaminu teoretycznego z zakresu kwalifikacji nurka saturowanego;
+
+dyplomu kierownika prac podwodnych III klasy załącza się:
+
+kopię dokumentu potwierdzającego wykształcenie średnie,
+
+dyplom lub kopię dyplomu nurka III klasy,
+
+dokumenty potwierdzające co najmniej dwuletnią praktykę zawodową w charakterze nurka III klasy,
+
+zaświadczenie o ukończeniu szkolenia dla kierownika prac podwodnych III klasy,
+
+zaświadczenie o zdaniu z wynikiem pozytywnym egzaminu teoretycznego i praktycznego z zakresu kwalifikacji
+kierownika prac podwodnych III klasy;
+
+Poz. 1794
+
+dyplomu kierownika prac podwodnych II klasy załącza się:
+
+kopię dokumentu potwierdzającego wykształcenie średnie,
+
+dyplom lub kopię dyplomu nurka II klasy i dokumenty potwierdzające co najmniej roczną praktykę zawodową
+w charakterze nurka II klasy lub dyplom lub kopię dyplomu kierownika prac podwodnych III klasy i dokumenty
+potwierdzające co najmniej trzyletnią praktykę zawodową w charakterze kierownika prac podwodnych III klasy,
+
+zaświadczenie o ukończeniu szkolenia dla kierownika prac podwodnych II klasy,
+
+zaświadczenie o zdaniu z wynikiem pozytywnym egzaminu teoretycznego z zakresu kwalifikacji kierownika
+prac podwodnych II klasy;
+
+– 2 –
+
+dyplomu kierownika prac podwodnych I klasy załącza się:
+
+dyplom lub kopię dyplomu nurka II klasy,
+
+dyplom lub kopię dyplomu kierownika prac podwodnych II klasy,
+
+dokumenty potwierdzające co najmniej trzyletnią praktykę zawodową w charakterze kierownika prac podwodnych II klasy,
+
+zaświadczenie o ukończeniu szkolenia dla kierownika prac podwodnych I klasy,
+
+zaświadczenie o zdaniu z wynikiem pozytywnym egzaminu teoretycznego z zakresu kwalifikacji kierownika
+prac podwodnych I klasy;
+
+świadectwa operatora systemów nurkowych załącza się:
+
+zaświadczenie o ukończeniu szkolenia dla operatora systemów nurkowych,
+
+zaświadczenie o zdaniu z wynikiem pozytywnym egzaminu teoretycznego z zakresu kwalifikacji operatora systemów nurkowych.
+
+2. Do wniosku o wydanie dyplomu nurka III, II, I klasy i nurka saturowanego w związku z przedłużeniem ważności
+dyplomu załącza się:
+
+dyplom lub kopię dyplomu, którego ważność się przedłuża;
+
+dokument potwierdzający co najmniej 250-godzinną praktykę w zakresie wykonywania prac podwodnych, uzyskaną
+w okresie 5 lat od dnia wydania dyplomu.
+
+3. Do wniosku o wydanie dyplomu nurka III, II, I klasy i nurka saturowanego w związku z odnowieniem dyplomu
+w przypadku:
+
+spełnienia wymagań do przedłużenia ważności dyplomu załącza się:
+
+dyplom lub kopię dyplomu, którego ważność się odnawia,
+
+zaświadczenie o ukończeniu szkolenia uzupełniającego dotyczącego odnowienia dyplomu dla osób spełniających
+wymagania do przedłużenia ważności dyplomu;
+
+Dziennik Ustaw
+
+Poz. 1794
+
+niespełnienia wymagań do przedłużenia ważności dyplomu załącza się:
+
+dyplom lub kopię dyplomu, którego ważność się odnawia,
+
+zaświadczenie o ukończeniu szkolenia uzupełniającego dotyczącego odnowienia dyplomu dla osób niespełniających wymagań do przedłużenia ważności dyplomu.
+
+– 3 –
+
+4. Wzory dyplomów nurka III, II, I klasy, nurka saturowanego, kierownika prac podwodnych III, II i I klasy oraz świadectwa operatora systemów nurkowych określa załącznik nr 1 do rozporządzenia.
+§ 4. 1. Do wniosku o wydanie książeczki nurka załącza się kopię dyplomu nurka.
+2. Wzór książeczki nurka określa załącznik nr 2 do rozporządzenia.
+
+§ 5. 1. Do wniosków, o których mowa w § 3 ust. 1 pkt 1–4, ust. 2 i 3 oraz § 4 ust. 1, załącza się kopię orzeczenia, o którym mowa w art. 11 ust. 1 ustawy z dnia 17 października 2003 r. o wykonywaniu prac podwodnych.
+
+2. Do wniosków, o których mowa w § 3 ust. 1–3, § 4 ust. 1 oraz § 6 ust. 3, załącza się trzy aktualne fotografie o wymiarach 43 × 33 mm oraz kopie wniesienia opłaty za wydanie odpowiedniego dokumentu.
+§ 6. 1. W przypadku braku miejsca w dokumentach, o których mowa w § 1, na dokonywanie wymaganych wpisów lub
+zmiany imienia lub nazwiska jego posiadacza, wydaje się nowy dokument.
+2. W przypadku utraty dokumentów, o których mowa w § 1 pkt 1–4, lub uszkodzenia ich w stopniu utrudniającym posługiwanie się nimi, wystawia się duplikaty tych dokumentów, na których umieszcza się adnotację o treści „DUPLIKAT”.
+
+3. Wydanie nowych dokumentów następuje po złożeniu wniosków przez posiadacza dokumentów, o których mowa
+w § 1 pkt 1–4, albo organizatora prac podwodnych, w przypadku dokumentu, o którym mowa w § 1 pkt 5, a w przypadku
+określonym w ust. 2, także po złożeniu pisemnego oświadczenia zawierającego okoliczności utraty lub uszkodzenia dokumentu.
+§ 7. 1. Wydając dziennik prac podwodnych właściwy miejscowo dyrektor urzędu morskiego albo dyrektor urzędu żeglugi śródlądowej:
+
+rejestruje go w prowadzonym przez siebie rejestrze nadając numer;
+
+wpisuje na stronie tytułowej nazwę i adres organizatora prac podwodnych;
+wpisuje miejsce i datę dokonania jego rejestracji;
+
+umieszcza w nim pieczęć organu wraz z podpisem.
+
+2. Wzór dziennika prac podwodnych określa załącznik nr 3 do rozporządzenia.
+§ 8. 1. Dyplomy kierownika prac podwodnych II i I klasy oraz świadectwa operatora systemów nurkowych wydane na
+podstawie przepisów rozporządzenia Ministra Infrastruktury z dnia 3 sierpnia 2004 r. w sprawie szczegółowego trybu wydawania dyplomów, świadectw, książeczek nurka i dziennika prac podwodnych oraz wzorów tych dokumentów (Dz. U.
+Nr 184, poz. 1904, z późn. zm.2)), na wniosek posiadacza podlegają wymianie na odpowiednie dyplomy i świadectwo zgodne z aktualnie obowiązującymi wzorami.
+
+2. Książeczki nurka oraz dzienniki prac podwodnych wydane na podstawie rozporządzenia, o którym mowa w ust. 1,
+zachowują swoją ważność.
+§ 9. Rozporządzenie wchodzi w życie po upływie 7 dni od dnia ogłoszenia.3)
+
+Minister Infrastruktury i Rozwoju: M. Wasiak
+
+Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. U. z 2004 r. Nr 214, poz. 2175, z 2008 r. Nr 82, poz. 488 oraz
+z 2009 r. Nr 57, poz. 471.
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Infrastruktury z dnia 3 sierpnia 2004 r. w sprawie szczegółowego trybu wydawania dyplomów, świadectw, książeczek nurka i dziennika prac podwodnych oraz wzorów tych dokumentów
+(Dz. U. Nr 184, poz. 1904, z 2004 r. Nr 214, poz. 2175, z 2008 r. Nr 82, poz. 488 oraz z 2009 r. Nr 57, poz. 471), które, zgodnie
+z art. 37 ust. 1 ustawy z dnia 9 maja 2014 r. o ułatwieniu dostępu do wykonywania niektórych zawodów regulowanych (Dz. U.
+poz. 768), utraciło moc z dniem 11 sierpnia 2015 r.
+
+Dziennik Ustaw
+
+– 4 –
+
+Poz. 1794
+Załączniki do rozporządzenia Ministra Infrastruktury
+i Rozwoju z dnia 16 października 2015 r. (poz. 1794)
+
+Załącznik nr 1
+
+WZORY DYPLOMÓW NURKA III, II, I KLASY, NURKA SATUROWANEGO, KIEROWNIKA PRAC PODWODNYCH
+III, II i I KLASY ORAZ ŚWIADECTWA OPERATORA SYSTEMÓW NURKOWYCH
+……………………………………………………
+Imię / Name
+Nazwisko / Surname
+
+…………..……………………………………………
+Data i miejsce urodzenia / Date and place of birth
+
+………………………………………
+Miejsce i data wydania
+
+miejsce na
+fotografię
+43x33 mm
+
+Place and date of issue
+
+………………………………………
+
+RZECZPOSPOLITA POLSKA
+REPUBLIC OF POLAND
+
+DYPLOM NURKA III KLASY
+
+Termin ważności dyplomu
+
+photo
+
+Expiry date
+
+DIVER 3RD CLASS CERTIFICATE
+
+………………………………………
+Kwalifikacje uzyskane z dniem
+Qualification obtained on
+
+Wydany na podstawie ustawy z dnia 17 października 2003 r.
+o wykonywaniu prac podwodnych (Dz. U. z 2014 r. poz.
+1389) i zdanego egzaminu przed Komisją Kwalifikacyjną
+dla Nurków.
+
+Podpis posiadacza
+Holder’s signature
+
+……………………………………………………
+Nazwisko i podpis upoważnionej osoby
+
+Issued under Underwater Work Act of 17th October 2003
+(Journal of Laws, 2014, Pos.1389) and based on passed
+examination, organized by Divers Qualification Board.
+
+……………….……….
+
+Nr/No. .......................
+
+Dyrektor Urzędu Morskiego w Gdyni z
+upoważnienia Rządu Rzeczypospolitej Polskiej
+zaświadcza, że:
+
+Director of Maritime Office in Gdynia under the
+authority of the Government of the Republic of
+Poland certifies that:
+
+……………………………………………………
+Imię / Name
+Nazwisko / Surname
+
+posiada odpowiednią wiedzę i umiejętności
+w zakresie wykonywania prac podwodnych,
+zgodnie z ustawą z dnia 17 października 2003 r.
+o wykonywaniu prac podwodnych.
+has been found competent and skilled to perform
+underwater work, in compliance with Underwater
+Work Act of 17 October 2003.
+
+Name and signature of duly authorised official
+
+Hologram
+Urzędu
+Morskiego
+w Gdyni
+
+Nr/No. .......................
+
+Posiadacz Dyplomu Nurka III klasy, zgodnie
+z art. 19 ust. 2 pkt 1 ustawy z dnia 17 października
+2003 r. o wykonywaniu prac podwodnych, jest
+uprawniony do wykonywania prac podwodnych
+w poniżej określonym zakresie:
+
+Holder of Diver 3 Class Certificate, in compliance
+with provision of Article 19 Paragraph 2 point 1 of
+Underwater Work Act of 17 October 2003, is
+competent to perform underwater work at the level
+specified below:
+
+Rodzaj prac podwodnych
+
+Underwater work
+restrictions
+
+Prace podwodne do
+głębokości 20 metrów
+Underwater work
+restricted to 20 meters of
+depth
+
+Dziennik Ustaw
+
+– 5 –
+
+Poz. 1794
+
+……………………………………………………
+Imię / Name
+Nazwisko / Surname
+
+…………..……………………………………………
+Data i miejsce urodzenia / Date and place of birth
+RZECZPOSPOLITA POLSKA
+REPUBLIC OF POLAND
+
+DYPLOM NURKA II KLASY
+
+DIVER 2ND CLASS CERTIFICATE
+
+………………………………………
+Miejsce i data wydania
+
+miejsce na
+fotografię
+43x33 mm
+
+Place and date of issue
+
+………………………………………
+Termin ważności dyplomu
+
+photo
+
+Expiry date
+
+………………………………………
+Kwalifikacje uzyskane z dniem
+
+Qualification obtained on
+
+Wydany na podstawie ustawy z dnia 17 października 2003 r.
+o wykonywaniu prac podwodnych (Dz. U. z 2014 r. poz.
+1389) i zdanego egzaminu przed Komisją Kwalifikacyjną
+dla Nurków.
+
+Issued under Underwater Work Act of 17 October 2003
+(Journal of Laws, 2014, Pos.1389) and based on passed
+examination, organized by Divers Qualification Board.
+
+Dyrektor Urzędu Morskiego w Gdyni z
+upoważnienia Rządu Rzeczypospolitej Polskiej
+zaświadcza, że:
+
+Director of Maritime Office in Gdynia under the
+authority of the Government of the Republic of
+Poland certifies that:
+
+……………………………………………………
+Imię / Name
+Nazwisko / Surname
+
+posiada odpowiednią wiedzę i umiejętności
+w zakresie wykonywania prac podwodnych,
+zgodnie z ustawą z dnia 17 października 2003 r.
+o wykonywaniu prac podwodnych.
+has been found competent and skilled to perform
+underwater work, in compliance with Underwater
+Work Act of 17 October 2003.
+
+Podpis posiadacza
+Holder’s signature
+
+……………………………………………………
+Nazwisko i podpis upoważnionej osoby
+Name and signature of duly authorised official
+
+Hologram
+Urzędu
+Morskiego
+w Gdyni
+
+Nr/No. .......................
+
+Nr/No. .......................
+
+…………….…….……
+
+Posiadacz Dyplomu Nurka II klasy, zgodnie
+z art. 19 ust. 2 pkt 2 ustawy z dnia 17 października
+2003 r. o wykonywaniu prac podwodnych, jest
+uprawniony do wykonywania prac podwodnych
+w poniżej określonym zakresie:
+
+Holder of Diver 2 Class Certificate, in compliance
+with provision of Article 19 Paragraph 2 point 2 of
+Underwater Work Act of 17 October 2003, is
+competent to perform underwater work at the level
+specified below:
+
+Rodzaj prac podwodnych
+
+Underwater work
+restrictions
+
+Prace podwodne do
+głębokości 50 metrów
+
+Underwater work
+restricted to 50 meters of
+depth
+
+Dziennik Ustaw
+
+– 6 –
+
+Poz. 1794
+
+……………………………………………………
+Imię / Name
+Nazwisko / Surname
+
+…………..……………………………………………
+Data i miejsce urodzenia / Date and place of birth
+RZECZPOSPOLITA POLSKA
+REPUBLIC OF POLAND
+
+DYPLOM NURKA I KLASY
+
+DIVER 1ST CLASS CERTIFICATE
+
+………………………………………
+Miejsce i data wydania
+
+miejsce na
+fotografię
+43x33 mm
+
+Place and date of issue
+
+………………………………………
+Termin ważności dyplomu
+
+photo
+
+Expiry date
+
+………………………………………
+Kwalifikacje uzyskane z dniem
+
+Qualification obtained on
+
+Wydany na podstawie ustawy z dnia 17 października 2003 r.
+o wykonywaniu prac podwodnych (Dz. U. z 2014 r. poz.
+1389) i zdanego egzaminu przed Komisją Kwalifikacyjną
+dla Nurków.
+Issued under Underwater Work Act of 17th October 2003
+(Journal of Laws, 2014, Pos.1389) and based on passed
+examination, organized by Divers Qualification Board.
+
+Podpis posiadacza
+
+Dyrektor Urzędu Morskiego w Gdyni z
+upoważnienia Rządu Rzeczypospolitej Polskiej
+zaświadcza, że:
+
+Director of Maritime Office in Gdynia under the
+authority of the Government of the Republic of
+Poland certifies that:
+
+……………………………………………………
+Imię / Name
+Nazwisko / Surname
+
+posiada odpowiednią wiedzę i umiejętności
+w zakresie wykonywania prac podwodnych,
+zgodnie z ustawą z dnia 17 października 2003 r.
+o wykonywaniu prac podwodnych.
+has been found competent and skilled to perform
+underwater work, in compliance with Underwater
+Work Act of 17 October 2003.
+
+Holder’s signature
+
+……………………………………………………
+Nazwisko i podpis upoważnionej osoby
+Name and signature of duly authorised official
+
+Hologram
+Urzędu
+Morskiego
+w Gdyni
+
+Nr/No. .......................
+
+Nr/No. .......................
+
+………………….….…
+
+Posiadacz Dyplomu Nurka I klasy, zgodnie
+z art. 19 ust. 2 pkt 3 ustawy z dnia 17 października
+2003 r. o wykonywaniu prac podwodnych, jest
+uprawniony do wykonywania prac podwodnych
+w poniżej określonym zakresie:
+
+Holder of Diver 1 Class Certificate, in compliance
+with provision of Article 19 Paragraph 2 point 3 of
+Underwater Work Act of 17 October 2003, is
+competent to perform underwater work at the level
+specified below:
+
+Rodzaj prac podwodnych
+
+Underwater work
+restrictions
+
+Prace podwodne,
+niezależnie od
+głębokości
+
+Underwater work depth
+unrestricted excluding
+saturation diving
+
+Dziennik Ustaw
+
+– 7 –
+
+Poz. 1794
+
+……………………………………………………
+Imię / Name
+Nazwisko / Surname
+
+…………..……………………………………………
+Data i miejsce urodzenia / Date and place of birth
+RZECZPOSPOLITA POLSKA
+REPUBLIC OF POLAND
+
+DYPLOM NURKA
+SATUROWANEGO
+
+SATURATION DIVER CERTIFICATE
+
+………………………………………
+Miejsce i data wydania
+
+miejsce na
+fotografię
+43x33 mm
+
+Place and date of issue
+
+………………………………………
+Termin ważności dyplomu
+
+photo
+
+Expiry date
+
+………………………………………
+Kwalifikacje uzyskane z dniem
+
+Qualification obtained on
+
+Wydany na podstawie ustawy z dnia 17 października 2003 r.
+o wykonywaniu prac podwodnych (Dz. U. z 2014 r. poz.
+1389) i zdanego egzaminu przed Komisją Kwalifikacyjną
+dla Nurków.
+Issued under Underwater Work Act of 17th October 2003
+(Journal of Laws, 2014, Pos.1389) and based on passed
+examination, organized by Divers Qualification Board.
+
+Dyrektor Urzędu Morskiego w Gdyni z
+upoważnienia Rządu Rzeczypospolitej Polskiej
+zaświadcza, że:
+
+Director of Maritime Office in Gdynia under the
+authority of the Government of the Republic of
+Poland certifies that:
+
+……………………………………………………
+Imię / Name
+Nazwisko / Surname
+
+posiada odpowiednią wiedzę i umiejętności
+w zakresie wykonywania prac podwodnych,
+zgodnie z ustawą z dnia 17 października 2003 r.
+o wykonywaniu prac podwodnych.
+has been found competent and skilled to perform
+underwater work, in compliance with Underwater
+Work Act of 17 October 2003.
+
+Podpis posiadacza
+Holder’s signature
+
+……………………………………………………
+Nazwisko i podpis upoważnionej osoby
+Name and signature of duly authorised official
+
+Hologram
+Urzędu
+Morskiego
+w Gdyni
+
+Nr/No. .......................
+
+Nr/No. .......................
+
+…………………..……
+
+Posiadacz Dyplomu Nurka Saturowanego, zgodnie
+z art. 19 ust. 2 pkt 4 ustawy z dnia 17 października
+2003 r. o wykonywaniu prac podwodnych, jest
+uprawniony do wykonywania prac podwodnych
+w poniżej określonym zakresie:
+
+Holder of Saturation Diver Certificate, in
+compliance with provision of Article 19 Paragraph
+2 point 4 of Underwater Work Act of 17 October
+2003, is competent to perform underwater work at
+the level specified below:
+
+Rodzaj prac podwodnych
+
+Underwater work
+restrictions
+
+Wszystkie rodzaje
+prac podwodnych
+
+Underwater work depth
+unrestricted including
+saturation diving
+
+Dziennik Ustaw
+
+– 8 –
+
+Poz. 1794
+
+……………………………………………………
+Imię / Name
+Nazwisko / Surname
+
+…………..……………………………………………
+Data i miejsce urodzenia / Date and place of birth
+RZECZPOSPOLITA POLSKA
+REPUBLIC OF POLAND
+
+DYPLOM KIEROWNIKA
+PRAC PODWODNYCH III KLASY
+DIVING SUPERVISOR 3
+CERTIFICATE
+
+CLASS
+
+Wydany na podstawie ustawy z dnia 17 października 2003 r.
+o wykonywaniu prac podwodnych (Dz. U. z 2014 r. poz.
+1389) i zdanego egzaminu przed Komisją Kwalifikacyjną
+dla Nurków.
+Issued under Underwater Work Act of 17th October 2003
+(Journal of Laws, 2014, Pos.1389) and based on passed
+examination, organized by Divers Qualification Board.
+Nr/No. .......................
+
+Miejsce i data wydania
+Place and date of issue
+
+………………………………………
+Kwalifikacje uzyskane z dniem
+
+photo
+
+Qualification obtained on
+
+………………………………………
+
+………………………………………
+
+miejsce na
+fotografię
+43x33 mm
+
+Director of Maritime Office in Gdynia under the
+authority of the Government of the Republic of
+Poland certifies that:
+
+……………………………………………………
+Imię / Name
+Nazwisko / Surname
+
+Podpis posiadacza
+Holder’s signature
+
+……………………………………………………
+Nazwisko i podpis upoważnionej osoby
+Name and signature of duly authorised official
+
+Hologram
+Urzędu
+Morskiego
+w Gdyni
+
+Nr/No. .......................
+
+Posiadacz Dyplomu Kierownika Prac Podwodnych
+III klasy, zgodnie z art. 19 ust. 3 pkt 1 ustawy
+z dnia 17 października 2003 r. o wykonywaniu prac
+podwodnych, jest uprawniony do wykonywania
+prac podwodnych w poniżej określonym zakresie:
+
+Dyrektor Urzędu Morskiego w Gdyni z
+upoważnienia Rządu Rzeczypospolitej Polskiej
+zaświadcza, że:
+
+…………….….………
+
+Holder of Diving Supervisor 3 Class Certificate, in
+compliance with provision of Article 19 Paragraph
+3 point 1 of Underwater Work Act of 17 October
+2003, is competent to perform underwater work at
+the level specified below:
+
+Rodzaj prac podwodnych
+
+posiada odpowiednią wiedzę i umiejętności
+w zakresie wykonywania prac podwodnych,
+zgodnie z ustawą z dnia 17 października 2003 r.
+o wykonywaniu prac podwodnych.
+has been found competent and skilled to perform
+underwater work, in compliance with Underwater
+Work Act of 17 October 2003.
+
+Underwater work
+restrictions
+
+Kierowanie pracami
+podwodnymi do
+głębokości 20 metrów
+
+Supervising underwater
+work restricted to
+20 meters of depth
+
+Dziennik Ustaw
+
+– 9 –
+
+Poz. 1794
+
+……………………………………………………
+Imię / Name
+Nazwisko / Surname
+
+…………..……………………………………………
+Data i miejsce urodzenia / Date and place of birth
+RZECZPOSPOLITA POLSKA
+REPUBLIC OF POLAND
+
+DYPLOM KIEROWNIKA
+PRAC PODWODNYCH II KLASY
+DIVING SUPERVISOR 2
+CERTIFICATE
+
+CLASS
+
+Wydany na podstawie ustawy z dnia 17 października 2003 r.
+o wykonywaniu prac podwodnych (Dz. U. z 2014 r. poz.
+1389) i zdanego egzaminu przed Komisją Kwalifikacyjną
+dla Nurków.
+Issued under Underwater Work Act of 17th October 2003
+(Journal of Laws, 2014, Pos.1389) and based on passed
+examination, organized by Divers Qualification Board.
+Nr/No. .......................
+
+Miejsce i data wydania
+
+miejsce na
+fotografię
+43x33 mm
+
+Place and date of issue
+
+………………………………………
+Kwalifikacje uzyskane z dniem
+
+photo
+
+Qualification obtained on
+
+………………………………………
+
+………………………………………
+
+………………………
+
+Podpis posiadacza
+
+Holder’s signature
+
+……………………………………………………
+Nazwisko i podpis upoważnionej osoby
+Name and signature of duly authorised official
+
+Hologram
+Urzędu
+Morskiego
+w Gdyni
+
+Nr/No. .......................
+
+Dyrektor Urzędu Morskiego w Gdyni z
+upoważnienia Rządu Rzeczypospolitej Polskiej
+zaświadcza, że:
+
+Director of Maritime Office in Gdynia under the
+authority of the Government of the Republic of
+Poland certifies that:
+
+……………………………………………………
+Imię / Name
+Nazwisko / Surname
+
+Posiadacz Dyplomu Kierownika Prac Podwodnych
+II klasy, zgodnie z art. 19 ust. 3 pkt 2 ustawy z dnia
+17 października 2003 r. o wykonywaniu prac
+podwodnych, jest uprawniony do wykonywania
+prac podwodnych w poniżej określonym zakresie:
+
+Holder of Diving Supervisor 2 Class Certificate, in
+compliance with provision of Article 19 Paragraph
+3 point 2 of Underwater Work Act of 17 October
+2003, is competent to perform underwater work at
+the level specified below:
+
+Rodzaj prac podwodnych
+
+posiada odpowiednią wiedzę i umiejętności
+w zakresie wykonywania prac podwodnych,
+zgodnie z ustawą z dnia 17 października 2003 r.
+o wykonywaniu prac podwodnych.
+has been found competent and skilled to perform
+underwater work, in compliance with Underwater
+Work Act of 17 October 2003.
+
+Underwater work
+restrictions
+
+Kierowanie pracami
+podwodnymi do
+głębokości 50 metrów
+
+Supervising underwater
+work restricted to
+50 meters of depth
+
+Dziennik Ustaw
+
+– 10 –
+
+Poz. 1794
+
+……………………………………………………
+Imię / Name
+Nazwisko / Surname
+
+…………..……………………………………………
+Data i miejsce urodzenia / Date and place of birth
+RZECZPOSPOLITA POLSKA
+REPUBLIC OF POLAND
+
+DYPLOM KIEROWNIKA
+PRAC PODWODNYCH I KLASY
+
+Wydany na podstawie ustawy z dnia 17 października 2003 r.
+o wykonywaniu prac podwodnych (Dz. U. z 2014 r. poz.
+1389) i zdanego egzaminu przed Komisją Kwalifikacyjną
+dla Nurków.
+Issued under Underwater Work Act of 17th October 2003
+(Journal of Laws, 2014, Pos.1389) and based on passed
+examination, organized by Divers Qualification Board.
+Nr/No. .......................
+
+Miejsce i data wydania
+Place and date of issue
+
+………………………………………
+Kwalifikacje uzyskane z dniem
+
+photo
+
+Qualification obtained on
+
+………………………………………
+
+DIVING SUPERVISOR 1ST CLASS
+CERTIFICATE
+
+………………………………………
+
+miejsce na
+fotografię
+43x33 mm
+
+………………………
+
+Podpis posiadacza
+
+Holder’s signature
+
+……………………………………………………
+Nazwisko i podpis upoważnionej osoby
+Name and signature of duly authorised official
+
+Hologram
+Urzędu
+Morskiego
+w Gdyni
+
+Nr/No. .......................
+
+Dyrektor Urzędu Morskiego w Gdyni z
+upoważnienia Rządu Rzeczypospolitej Polskiej
+zaświadcza, że:
+
+Director of Maritime Office in Gdynia under the
+authority of the Government of the Republic of
+Poland certifies that:
+
+……………………………………………………
+Imię / Name
+Nazwisko / Surname
+
+posiada odpowiednią wiedzę i umiejętności
+w zakresie wykonywania prac podwodnych,
+zgodnie z ustawą z dnia 17 października 2003 r.
+o wykonywaniu prac podwodnych.
+has been found competent and skilled to perform
+underwater work, in compliance with Underwater
+Work Act of 17 October 2003.
+
+Posiadacz Dyplomu Kierownika Prac Podwodnych
+I klasy, zgodnie z art. 19 ust. 3 pkt 3 ustawy z dnia
+17 października 2003 r. o wykonywaniu prac
+podwodnych, jest uprawniony do wykonywania
+prac podwodnych w poniżej określonym zakresie:
+
+Holder of Diving Supervisor 1 Class Certificate, in
+compliance with provision of Article 19 Paragraph
+3 point 3 of Underwater Work Act of 17 October
+2003, is competent to perform underwater work at
+the level specified below:
+
+Rodzaj prac podwodnych
+
+Underwater work
+restrictions
+
+Kierowanie wszystkimi
+rodzajami prac
+podwodnych
+
+Unrestricted supervising
+of underwater work
+
+Dziennik Ustaw
+
+– 11 –
+
+Poz. 1794
+
+……………………………………………………
+Imię / Name
+Nazwisko / Surname
+
+…………..……………………………………………
+Data i miejsce urodzenia / Date and place of birth
+RZECZPOSPOLITA POLSKA
+REPUBLIC OF POLAND
+
+ŚWIADECTWO
+
+OPERATORA SYSTEMÓW NURKOWYCH
+DIVING SYSTEMS OPERATOR CERTIFICATE
+
+Miejsce i data wydania
+Place and date of issue
+
+………………………………………
+Kwalifikacje uzyskane z dniem
+
+photo
+
+Qualification obtained on
+
+………………………………………
+
+Wydane na podstawie ustawy z dnia 17 października 2003 r.
+o wykonywaniu prac podwodnych (Dz. U. z 2014 r. poz.
+1389) i zdanego egzaminu przed Komisją Kwalifikacyjną
+dla Nurków.
+
+………………………………………
+
+miejsce na
+fotografię
+43x33 mm
+
+Issued under Underwater Work Act of 17 October 2003
+(Journal of Laws, 2014, Pos.1389) and based on passed
+examination, organized by Divers Qualification Board.
+
+………………………
+
+Podpis posiadacza
+
+Holder’s signature
+
+……………………………………………………
+Nazwisko i podpis upoważnionej osoby
+Name and signature of duly authorised official
+
+Nr/No. .......................
+
+Nr/No. .......................
+
+Hologram
+Urzędu
+Morskiego
+w Gdyni
+
+Dyrektor Urzędu Morskiego w Gdyni z
+upoważnienia Rządu Rzeczypospolitej Polskiej
+zaświadcza, że:
+
+Director of Maritime Office in Gdynia under the
+authority of the Government of the Republic of
+Poland certifies that:
+
+……………………………………………………
+Imię / Name
+Nazwisko / Surname
+
+Posiadacz Świadectwa Operatora Systemów
+Nurkowych, zgodnie z art. 19 ust. 4 ustawy z dnia
+17 października 2003 r. o wykonywaniu prac
+podwodnych, jest uprawniony do wykonywania
+prac podwodnych w poniżej określonym zakresie:
+
+Holder of Diving Systems Operator Certificate, in
+compliance with provision of Article 19 Paragraph
+4 of Underwater Work Act of 17 October 2003, is
+competent to perform underwater work at the level
+specified below:
+Rodzaj prac podwodnych
+
+posiada odpowiednią wiedzę i umiejętności
+w zakresie wykonywania prac podwodnych,
+zgodnie z ustawą z dnia 17 października 2003 r.
+o wykonywaniu prac podwodnych.
+has been found competent and skilled to perform
+underwater work, in compliance with Underwater
+Work Act of 17 October 2003.
+
+Underwater work restrictions
+
+Obsługiwanie zainstalowanych w
+bazie prac podwodnych urządzeń
+i wyposażenia technicznego dla
+długotrwałych i głębinowych prac
+podwodnych
+Operating plant and equipment
+on the saturation and deep diving
+(over 50 meters) site
+
+Dziennik Ustaw
+
+– 12 –
+
+Poz. 1794
+Załącznik nr 2
+
+WZÓR KSIĄŻECZKI NURKA
+
+Załącznik nr 2
+
+……………………………………………………
+Imię / Name
+Nazwisko / Surname
+
+…………..……………………………………………
+Data i miejsce urodzenia / Date and place of birth
+
+………………………………………
+
+KSIAŻECZKA
+NURKA
+
+Miejsce i data wydania
+
+miejsce na
+fotografię
+43x33 mm
+
+Place and date of issue
+
+photo
+
+DIVER’S LOGBOOK
+
+……………….……….
+
+Podpis posiadacza
+Holder’s signature
+
+……………………………………………………
+Nazwisko i podpis upoważnionej osoby
+Name and signature of duly authorised official
+
+Hologram
+Urzędu
+Morskiego
+w Gdyni
+
+Maximum depths of diving
+GŁĘBOKOŚĆ
+CZAS w godz.
+DEPTH
+TIME in hours
+
+PODPIS
+SIGNATURE
+
+DATA
+DATE
+
+-3-7-
+
+Czas przebywania w warunkach sztucznie
+wytworzonego podwyższonego ciśnienia
+
+Maksymalna głębokość zanurzenia
+
+Nr/No. .......................
+
+Time spend under pressure in artificial atmosphere
+(treningi w komorze dekompresyjnej lub hiperbarycznej)
+Decompression or hyperbaric chamber training
+DATA
+CIŚNIENIE
+CZAS w godz.
+PODPIS
+DATE
+PRESSURE
+TIME in hours
+SIGNATURE
+
+- 8 - 12 -
+
+– 13 –
+
+Czas przebywania pod powierzchnią wody
+LOOGED TIME OF UNDERWATER WORK
+PODPIS
+LICZBA GODZIN
+NAZWA
+ZA OKRES
+ORGANIZATORA
+SIGNATURE
+HOURS FOR
+NAME OF
+PERIOD
+CONTRACTOR
+stamp
+
+- 13 - 34 -
+
+Completed courses
+
+- 35 - 38 -
+
+Wykonywane prace podwodne
+
+Dyplom
+
+Ukończone szkolenia
+
+DATA
+DATE
+
+Poz. 1794
+
+Dziennik Ustaw
+
+CERTIFICATE
+
+DESCRIPTION OF PERFORMED UNDERWATER WORK
+
+DYREKTOR URZĘDU MORSKIEGO W GDYNI Z
+UPOW AŻN IE N IA R ZĄD U R ZE CZYP OSP OLITE J
+PO LSK IE J ZA ŚW IAD C ZA, ŻE W YDANO D YP LO M:
+DIRECTOR OF MARITIME OFFICE IN GDYNIA UNDER THE
+AUTHORITY OF THE GOVERNMENT OF THE REPUBLIC OF
+POLAND IS ISSUING CERTIFICATE:
+
+data
+
+podpis
+
+seal
+
+date
+
+signature
+
+DYREKTOR URZĘDU MORSKIEGO W GDYNI Z
+UPOW AŻN IE N IA R ZĄD U R ZE CZYP OSP OLITE J
+PO LSK IE J ZA ŚW IAD C ZA, ŻE W YDANO D YP LO M:
+DIRECTOR OF MARITIME OFFICE IN GDYNIA UNDER THE
+AUTHORITY OF THE GOVERNMENT OF THE REPUBLIC OF
+POLAND IS ISSUING CERTIFICATE:
+data
+
+podpis
+
+seal
+
+date
+
+signature
+
+- 39 - 41 -
+
+- 42 - 55 -
+
+– 14 –
+
+ORZECZENIA LEKARSKIE
+DIVING MEDICAL EXAMINATION
+Orzeczenie lekarskie o braku przeciwwskazań do
+wykonywania prac podwodnych ważne do dnia
+
+FIT FOR UNDERWATER WORK VALID UNTIL
+
+Orzeczenie lekarskie o braku przeciwwskazań do
+wykonywania prac podwodnych ważne do dnia
+
+FIT FOR UNDERWATER WORK VALID UNTIL
+
+Objaśnienia dotyczące dokonywania wpisów w książeczce nurka:
+1. W książeczce nurka dokonuje się wpisów dotyczących:
+a) tożsamości posiadacza książeczki nurka,
+b) maksymalnej głębokości zanurzenia i czasu pozostawania na tej głębokości,
+c) czasu trwania treningów w komorze dekompresyjnej lub komorze hiperbarycznej,
+d) czasu przebywania pod powierzchnią wody podczas wykonywania prac podwodnych,
+e) ukończonych dodatkowych szkoleń,
+f) posiadanego dyplomu nurka, uprawniającego do wykonywania prac podwodnych,
+g) wykonywanych prac podwodnych,
+h) informacji o dacie ważności orzeczenia lekarza o braku przeciwwskazań do wykonywania
+prac podwodnych, w przypadku wydania książeczki po raz pierwszy informację tą dokonuje
+organ wydający na podstawie przedłożonego orzeczenia lekarskiego.
+2. Wpisy dokonywane w książeczce nurka powinny być opatrzone datą, podpisem oraz pieczęcią
+imienną kierownika prac podwodnych i numerem dyplomu kierownika prac podwodnych.
+3. Wpisy powinny być dokonywane starannie, drukowanymi literami, bez używania skrótów i
+korekt. Błędne wpisy prostuje się przez przekreślenie błędnego tekstu w sposób pozwalający na
+jego odczytanie i obok wpisuje się tekst prawidłowy, a dokonaną korektę poświadcza się podpisem
+i pieczęcią.
+4. Wpisy w książeczce nurka dotyczące czasu przebywania pod powierzchnią wody powinny być
+zgodne z wpisami dokonanymi w dzienniku prac podwodnych.
+
+1. Into the Diver’s Logbook shall be made an entries on:
+a) identity data of holder,
+b) maximum depths of diving and the time spend on that depth,
+c) time spend into the decompression or hyperbaric chamber during the training,
+d) time spend performing underwater works,
+e) completed courses,
+f) issued certificate entitling to perform underwater work,
+g) description of performed underwater work,
+h) information of validity of health certificate, in case of issue the Diver’s Logbook for the first time
+the information concerning fit for underwater work shall be made by issuing authority based on the
+health certificate.
+2. Entries shall be provided with date, signature and diving supervisor stamp containing name and
+the number of his certificate.
+3. Entries shall be kept neatly, capital, with no abbreviations or corrections,
+4. Entries on the time spend under water shall correspond with the entries provided into the
+Underwater work Logbook.
+
+Poz. 1794
+
+Dziennik Ustaw
+
+Orzeczenie lekarskie o braku przeciwwskazań do
+wykonywania prac podwodnych ważne do dnia
+
+FIT FOR UNDERWATER WORK VALID UNTIL
+
+Niniejsza książeczka zawiera 60 stron ponumerowanych
+od nr 1 do nr 60
+This book includes 60 pages paginated from No 1 to No 60.
+- 60 -
+
+- 56 - 59 –
+
+Objaśnienia do załącznika:
+1. Format książeczki: 88 x 125 mm.
+2. Okładka w kolorze ciemnoniebieskim, miękka, wodoodporna typu paszportowego z napisami
+tłoczonymi w kolorze srebrnym.
+3. Nieparzyste strony ponumerowane, a druga strona okładki oznaczona numerem ewidencyjnym,
+tłoczonym (Nr 00000) pięciocyfrowym.
+4. Napisy w kolorze czarnym.
+5. Winylowa taśma samoprzylepna znajdująca się tuż za drugą stroną okładki, skierowana stroną
+przylepną w jej kierunku, zabezpieczająca przed wilgocią i zamazywaniem danych posiadacza
+książeczki nurka, powinna zostać przyklejona do drugiej strony okładki przez posiadacza, po
+uprzednim złożeniu przez niego podpisu pod znajdującym się tam zdjęciem.
+6. W przypadku wydania kolejnej książeczki nurka organ wydający odciska na pustych stronach
+nieaktualnego egzemplarza dokumentu prostokątny stempel o wymiarach 90 x 30 mm, w
+kolorze czerwonym, o treści „ANULOWANO” wraz z datą i podpisem, dziurkuje stronę
+zawierającą dane identyfikacyjne otworem o średnicy nie mniejszej niż 5 mm i zwraca
+dokument posiadaczowi.
+
+Dziennik Ustaw
+
+– 15 –
+
+Poz. 1794
+Załączniknr
+nr33
+Załącznik
+
+DZIENNIK
+PODWODNYCH
+DZIENNIKPRAC
+PRAC PODWODNYCH
+
+DZIENNIK
+PRAC PODWODNYCH
+
+– 16 –
+
+Poz. 1794
+
+Dziennik Ustaw
+
+DZIENNIK
+PRAC PODWODNYCH
+..……………………………………………………………………
+
+(nazwa i adres organizatora prac podwodnych)
+
+Numer dziennika prac podwodnych:
+
+…………………………………………………………………………….
+
+(miejsce i data dokonania rejestracji dziennika, pieczęć organu rejestrującego
+oraz podpis upoważnionej osoby)
+
+Dziennik Ustaw
+
+– 17 –
+
+Poz. 1794
+
+TELEFONY ALARMOWE
+W przypadku wystąpienia u nurka objawów choroby dekompresyjnej lub
+wypadku natychmiast zawiadomić:
+
+lekarza:
+
+ośrodek medycyny hiperbarycznej:
+
+Karta pracy nurków w dniu .... 20
+
+asekurujący
+
+wykonujący
+pracę
+
+asekurujący
+
+wykonujący
+pracę
+
+asekurujący
+
+wykonujący
+pracę
+
+asekurujący
+
+wykonujący
+pracę
+
+asekurujący
+
+wykonujący
+pracę
+
+Typ sprzętu nurkowego
+
+* Czas zapisywać w godzinach i minutach
+
+Uwagi:
+
+Nazwisko i imię nurka
+
+Czas
+dekompresji*
+
+Łączny czas
+pobytu
+w warunkach
+podwyższonego
+ciśnienia*
+
+wynurzenia
+
+Głębokość
+pracy
+
+..
+(Imię i nazwisko oraz podpis kierownika prac podwodnych)
+
+zanurzenia
+
+Podpis nurka
+potwierdzający
+sprawdzenie sprzętu
+nurkowego
+i gotowość do pracy
+
+Dziennik Ustaw
+
+Funkcja
+nurka
+
+Godzina*
+
+Miejsce prac: ...
+Zadanie do wykonania: ...
+Czynnik oddechowy: ..
+Temperatura powietrza:
+Temperatura wody:
+Przejrzystość wody: . m
+Stan morza lub wysokość fali w m: .
+Prędkość prądu wody: m/s
+Charakter dna: .
+Członkowie ekipy: .
+Skład ekipy prac podwodnych : kierownik .
+Numer zezwolenia na prace podwodne .
+..
+Zlecający prace podwodne .....
+
+– 18 –
+Poz. 1794
+
+Dziennik Ustaw
+
+– 19 –
+
+Poz. 1794
+
+Opis wykonanych prac podwodnych w dniu .... 20
+
+Wykonane czynności i prace podwodne
+
+Godzina*
+
+....
+(Imię i nazwisko kierownika prac podwodnych oraz podpis)
+
+*Zapisać czas w godzinach i minutach.
+
+Dziennik Ustaw
+
+– 20 –
+
+Poz. 1794
+
+Objaśnienia dotyczące dokonywania wpisów w dzienniku prac podwodnych:
+
+1. Dziennik prac podwodnych prowadzi na bieżąco kierownik prac podwodnych.
+Wpisu do dziennika dokonuje się w języku polskim.
+2. Dziennik prac podwodnych prowadzi się wyłącznie w okresie wykonywania
+prac podwodnych, zapisując moment wykonania określonej czynności,
+począwszy od momentu rozpoczęcia przygotowań do momentu ich
+zakończenia.
+3. Nurek wykonujący prace i nurek asekurujący potwierdzają podpisem w karcie
+pracy nurków przeprowadzenie bieżącej kontroli sprawności sprzętu
+nurkowego i gotowość do pracy.
+4. Wpis w dzienniku prac podwodnych może być dokonany także przez
+organizatora prac podwodnych, inspektora urzędu morskiego lub urzędu
+żeglugi śródlądowej. Każdy wpis powinien zostać podpisany przez osobę
+dokonującą wpisu.
+5. Wpisu dokonuje się czytelnie, długopisem lub atramentem. Zabrania się
+wyskrobywania, wycierania, przerabiania wyrazów lub dopisywania ich do
+tekstu już wpisanego.
+6. Kolumny i wiersze, w których nie dokonano wpisu, wypełnia się ciągłą linią lub
+zakreśla się znakiem Z, w sposób uniemożliwiający dokonanie późniejszych
+wpisów.
+7. Poprawek w dzienniku prac podwodnych dokonuje się czytelnie poprzez
+zamknięcie w nawiasie błędnego wpisu i przekreślenie go w całości
+długopisem lub atramentem koloru czerwonego. Wpis prawidłowy umieszcza
+się nad przekreślonym wraz ze wzmianką „poprawione”. W przypadku
+skreślenia, skreślony fragment wpisu lub cały wpis zamyka się w nawiasie i
+umieszcza się wzmiankę „skreślone”. Każda poprawka i skreślenie powinny
+zostać podpisane przez osobę dokonującą poprawek albo skreśleń.
+8. Zapisany dziennik prac podwodnych organ wydający dokument oznacza jako
+„nieaktualny” i zwraca organizatorowi prac podwodnych.
+
+Niniejszy dziennik zawiera okładkę i 52 przesznurowane karty, mające
+odpowiednio ponumerowane strony, w tym stronę tytułową dziennika, na której
+wpisuje się dane identyfikacyjne organizatora prac podwodnych i stronę nr 2,
+na której wpisuje się numery telefonów alarmowych. Strony od nr 3 do nr 102
+zawierają karty pracy nurków i opisy wykonanych prac podwodnych. Strona nr
+103 zawiera objaśnienia dotyczące dokonywania wpisów. Strony nr 1 i 103
+zawierają dodatkowo informację na temat rejestracji dziennika prac
+podwodnych.
+
+……………………………..…………………………………………………………………….
+(miejsce i data dokonania rejestracji dziennika, pieczęć organu rejestrującego
+oraz podpis upoważnionej osoby)

@@ -1,0 +1,47 @@
+ŹRÓDŁO: Dz.U. 2013 poz. 1295 (ELI DU/2013/1295) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2013/1295/text.pdf
+SHA-256 PDF: 4c700241cd7d784586ee2a760784667658d319c7567c5cab863a84f5a5b288ca
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2013/1295; wzory_urzedowe.py sprawdz --online)
+
+Elektronicznie
+Beata Jaszczyk
+
+DZIENNIK USTAW
+
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 7 listopada 2013 r.
+Poz. 1295
+
+ROZPORZĄDZENIE
+MINISTRA FINANSÓW 1)
+
+z dnia 6 listopada 2013 r.
+
+w sprawie sposobu sporządzania wniosków o udzielenie pomocy kierowanych do państw członkowskich,
+jednolitych formularzy służących do powiadomienia i jednolitych tytułów wykonawczych2)
+Na podstawie art. 19 ust. 5 ustawy z dnia 11 października 2013 r. o wzajemnej pomocy przy dochodzeniu podatków,
+należności celnych i innych należności pieniężnych (Dz. U. poz. 1289) zarządza się, co następuje:
+§ 1. 1. Wnioski o udzielenie pomocy kierowane do państw członkowskich, jednolite formularze służące do powiadomienia i jednolite tytuły wykonawcze sporządza się z wykorzystaniem aplikacji udostępnionej w Biuletynie Informacji Publicznej urzędu obsługującego ministra właściwego do spraw finansów publicznych.
+
+2. W przypadku gdy jednolity formularz służący do powiadomienia albo jednolity tytuł wykonawczy są przekazywane
+przy wykorzystaniu systemu teleinformatycznego albo z użyciem środków komunikacji elektronicznej, dokumenty te sporządza się odpowiednio w ramach wniosku o:
+powiadomienie albo
+
+odzyskanie należności pieniężnych.
+
+3. W przypadku gdy dokumenty, o których mowa w ust. 1, są przekazywane drogą pocztową, sporządza się odpowiednio wydruk:
+
+wniosku o udzielenie pomocy;
+
+jednolitego formularza służącego do powiadomienia z wniosku o powiadomienie;
+jednolitego tytułu wykonawczego z wniosku o odzyskanie należności pieniężnych.
+
+§ 2. Rozporządzenie wchodzi w życie z dniem 21 listopada 2013 r.
+
+Minister Finansów: wz. J. Cichoń
+
+Minister Finansów kieruje działem administracji rządowej – finanse publiczne, na podstawie § 1 ust. 2 pkt 2 rozporządzenia Prezesa
+Rady Ministrów z dnia 18 listopada 2011 r. w sprawie szczegółowego zakresu działania Ministra Finansów (Dz. U. Nr 248,
+poz. 1481).
+Niniejsze rozporządzenie w zakresie swej regulacji wdraża dyrektywę Rady 2010/24/UE z dnia 16 marca 2010 r. w sprawie wzajemnej pomocy przy odzyskiwaniu wierzytelności dotyczących podatków, ceł i innych obciążeń (Dz. Urz. UE L 84 z 31.03.2010, str. 1).

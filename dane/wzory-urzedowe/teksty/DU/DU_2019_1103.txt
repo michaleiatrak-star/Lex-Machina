@@ -1,0 +1,578 @@
+ŹRÓDŁO: Dz.U. 2019 poz. 1103 (ELI DU/2019/1103) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2019/1103/text.pdf
+SHA-256 PDF: a86c172bc2f07e9116c0c0661d11acc30febecdbf8cb6233c0635f5dd01fffc6
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2019/1103; wzory_urzedowe.py sprawdz --online)
+
+Krzysztof Madej
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 14 czerwca 2019 r.
+Poz. 1103
+ROZPORZĄDZENIE
+RADY MINISTRÓW
+z dnia 16 maja 2019 r.
+w sprawie wzorów kwestionariusza bezpieczeństwa przemysłowego, świadectwa bezpieczeństwa przemysłowego,
+decyzji o odmowie wydania świadectwa bezpieczeństwa przemysłowego oraz decyzji o cofnięciu świadectwa
+bezpieczeństwa przemysłowego
+Na podstawie art. 68 ust. 1 ustawy z dnia 5 sierpnia 2010 r. o ochronie informacji niejawnych (Dz. U. z 2019 r. poz. 742)
+zarządza się, co następuje:
+§ 1. Ustala się wzór:
+
+kwestionariusza bezpieczeństwa przemysłowego, który jest określony w załączniku nr 1 do rozporządzenia;
+
+świadectwa bezpieczeństwa przemysłowego, który jest określony w załączniku nr 2 do rozporządzenia;
+
+decyzji o odmowie wydania świadectwa bezpieczeństwa przemysłowego, który jest określony w załączniku nr 3 do
+rozporządzenia;
+
+decyzji o cofnięciu świadectwa bezpieczeństwa przemysłowego, który jest określony w załączniku nr 4 do rozporządzenia.
+
+§ 2. Świadectwo bezpieczeństwa przemysłowego sporządza się na papierze offsetowym w kolorze jasnozielonym, formatu A4, z tłem rastrowanym i z tekstem o treści „Agencja Bezpieczeństwa Wewnętrznego” albo „Służba Kontrwywiadu
+Wojskowego” – w zależności od organu, który przeprowadził postępowanie bezpieczeństwa przemysłowego.
+§ 3. Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia.1)
+Prezes Rady Ministrów: M. Morawiecki
+
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Rady Ministrów z dnia 5 kwietnia 2011 r. w sprawie wzorów kwestionariusza bezpieczeństwa przemysłowego, świadectwa bezpieczeństwa przemysłowego, decyzji o odmowie wydania świadectwa
+bezpieczeństwa przemysłowego oraz decyzji o cofnięciu świadectwa bezpieczeństwa przemysłowego (Dz. U. poz. 470), które utraciło moc na podstawie art. 229 ustawy z dnia 6 marca 2018 r. – Przepisy wprowadzające ustawę – Prawo przedsiębiorców oraz inne
+ustawy dotyczące działalności gospodarczej (Dz. U. poz. 650).
+
+Dziennik Ustaw
+
+Załączniki
+do rozporządzenia
+Rady Ministrów
+Poz. 1103
+z dnia 16 maja 2019 r.
+(poz. …) Załączniki do rozporządzenia Rady Ministrów
+z dnia 16 maja 2019 r. (poz. 1103)
+
+Załącznik
+nr 1 nr 1
+Załącznik
+WZÓR
+WZÓR
+
+KWESTIONARIUSZ BEZPIECZEŃSTWA PRZEMYSŁOWEGO
+Dane zawarte w niniejszym kwestionariuszu bezpieczeństwa przemysłowego będą wykorzystane
+zgodnie z ustawą z dnia 5 sierpnia 2010 r. o ochronie informacji niejawnych (Dz. U. z 2019 r. poz. 742),
+zwaną dalej „ustawą”, w toku postępowania bezpieczeństwa przemysłowego mającego na celu ocenę
+zdolności przedsiębiorcy do ochrony informacji niejawnych.
+1) Dane identyfikujące podmiot podlegający sprawdzeniu, w tym określenie jego statusu prawnego:
+
+a) pełna nazwa: ..............................................................................................................................................................................
+....................................................................................................................................................................................................
+b) nazwa skrócona: .......................................................................................................................................................................
+c) nazwa używana do celów marketingowych: .............................................................................................................................
+d) adres siedziby: ..........................................................................................................................................................................
+(kod pocztowy, miejscowość, ulica, numer domu i lokalu)
+
+....................................................................................................................................................................................................
+(województwo, powiat, gmina)
+
+....................................................................................................................................................................................................
+(numer telefonu, faksu, adres poczty elektronicznej)
+
+e) numer identyfikacji podatkowej (NIP): .....................................................................................................................................
+f) forma prawna: ...........................................................................................................................................................................
+g) rejestr lub ewidencja działalności gospodarczej: ......................................................................................................................
+....................................................................................................................................................................................................
+(pełna nazwa rejestru lub ewidencji oraz nazwa organu prowadzącego rejestr, w przypadku rejestrów/ewidencji zagranicznych
+także adres siedziby)
+
+....................................................................................................................................................................................................
+(numer rejestru lub ewidencji, data rejestracji)
+
+h) data rozpoczęcia działalności gospodarczej: .............................................................................................................................
+
+2) Dane o strukturze kapitału i powiązaniach kapitałowych przedsiębiorcy:
+
+wartość kapitału zakładowego: ................................................................................................................................................
+liczba akcji/udziałów: ..............................................................................................................................................................
+wartość nominalna akcji/udziału: .............................................................................................................................................
+struktura kapitału przedsiębiorcy:
+
+Imię, nazwisko, numer PESEL i adres zamieszkania osoby fizycznej1
+lub pełna nazwa podmiotu i adres jego siedziby (w przypadku
+podmiotów działających według prawa polskiego także NIP) oraz
+pełna nazwa i numer rejestru lub ewidencji działalności gospodarczej
+i nazwa organu prowadzącego rejestr (w przypadku
+rejestrów/ewidencji zagranicznych także adres siedziby) – posiadacza
+co najmniej 5% akcji/wkładów/udziałów przedsiębiorcy
+
+Liczba
+akcji/wkładów/
+udziałów
+
+Udział
+procentowy
+akcji/wkładów/
+udziałów
+w kapitale
+
+Stosunek i rodzaj
+uprzywilejowania
+akcji/wkładów/
+udziałów2
+
+Dziennik Ustaw
+
+Poz. 1103
+
+e) udział przedsiębiorcy w wysokości co najmniej 5% w kapitale innych podmiotów:
+Udział
+Pełna nazwa podmiotu i adres jego siedziby (w przypadku podmiotów działających
+procentowy
+według prawa polskiego także NIP) oraz pełna nazwa i numer rejestru lub
+akcji/wkładów/
+ewidencji działalności gospodarczej i nazwa organu prowadzącego rejestr
+udziałów
+(w przypadku rejestrów/ewidencji zagranicznych także adres siedziby)
+w kapitale
+
+Wartość akcji/wkładów/
+udziałów
+
+3) Dane o źródłach pochodzenia środków finansowych i sytuacji finansowej przedsiębiorcy:
+a) wykaz pięciu największych umów, uporządkowanych pod względem wartości przedmiotu umowy, wykonywanych
+w ciągu ostatnich trzech lat na rzecz kontrahentów krajowych:
+Przedmiot umowy
+
+Nazwa kontrahenta i adres
+jego siedziby
+
+Wartość umowy
+
+Okres realizacji
+
+b) wykaz pięciu największych umów, uporządkowanych pod względem wartości przedmiotu umowy, wykonywanych
+w ciągu ostatnich trzech lat na rzecz kontrahentów zagranicznych:
+Przedmiot umowy
+
+Nazwa kontrahenta i adres
+jego siedziby
+
+Wartość umowy
+
+Okres realizacji
+
+c) dane dotyczące zewnętrznego finansowania, między innymi uzyskane kredyty, pożyczki, dotacje lub subwencje:
+
+Podmiot finansujący
+
+Rodzaj finansowania
+(np. pożyczka, kredyt, dotacja,
+subwencja)
+
+Kwota finansowania
+
+Termin spłaty
+(w przypadku środków
+podlegających
+zwrotowi)
+
+Dziennik Ustaw
+
+Poz. 1103
+
+d) zysk/strata netto za ostatnie trzy lata obrotowe3:
+– .................................................................................................................................................................................................
+– .................................................................................................................................................................................................
+– .................................................................................................................................................................................................
+e) nazwa i adres siedziby właściwego dla przedsiębiorcy urzędu skarbowego (właściwych urzędów skarbowych):
+
+f) czy przedsiębiorca ma zaległości w podatkach lub opłatach stanowiących dochód budżetu państwa?
+
+g) nazwa i adres siedziby właściwej dla przedsiębiorcy jednostki (właściwych jednostek) samorządu terytorialnego:
+
+h) czy przedsiębiorca ma zaległości w podatkach lub opłatach lokalnych?
+
+i) nazwa i adres siedziby właściwej dla przedsiębiorcy jednostki organizacyjnej (właściwych jednostek organizacyjnych)
+Zakładu Ubezpieczeń Społecznych:
+
+j) czy przedsiębiorca ma zaległości w odprowadzaniu składek na ubezpieczenia społeczne, ubezpieczenie zdrowotne lub
+Fundusz Pracy, Fundusz Gwarantowanych Świadczeń Pracowniczych, Solidarnościowy Fundusz Wsparcia Osób
+Niepełnosprawnych?
+
+k) czy przedsiębiorca jest w trakcie postępowania restrukturyzacyjnego lub ugodowego z wierzycielami?
+
+l) czy wobec przedsiębiorcy jest prowadzone postępowanie w sprawie o przestępstwo skarbowe lub wykroczenie skarbowe?
+
+m) czy wobec przedsiębiorcy jest prowadzone postępowanie egzekucyjne lub postępowanie egzekucyjne w administracji?
+
+n) czy wobec przedsiębiorcy toczy się postępowanie upadłościowe lub likwidacyjne?
+
+Dziennik Ustaw
+
+Poz. 1103
+
+o) wykaz numerów rachunków bankowych przedsiębiorcy (na pierwszym miejscu numer rachunku podstawowego):
+Numer rachunku bankowego (NRB)
+
+Nazwa i adres banku (oddziału banku)
+
+p) czy wobec przedsiębiorcy toczy się postępowanie na podstawie ustawy z dnia 28 października 2002 r.
+o odpowiedzialności podmiotów zbiorowych za czyny zabronione pod groźbą kary (Dz. U. z 2019 r. poz. 628) (jeżeli
+TAK, proszę podać nazwę organu prowadzącego postępowanie oraz sygnaturę akt tego postępowania)?
+
+....................................................................................................................................................................................................
+....................................................................................................................................................................................................
+
+4) Dane o strukturze organizacyjnej przedsiębiorcy:
+a) liczba oddziałów: ............
+b) podstawowe informacje o oddziałach:
+Nazwa oddziału i adres siedziby oddziału
+
+struktura kapitałowa przedsiębiorcy wraz ze wskazaniem podmiotu dominującego oraz podmiotu(-tów) zależnego(-nych)
+(np. przynależność do grupy kapitałowej, spółki joint venture):
+
+……………………………………………………………………………………………………………………………………..
+
+5) Dane osób wchodzących w skład organów przedsiębiorcy: zarządzających (np. zarząd, komplementariusz,
+dyrektor, kierownik, właściciel), kontrolnych (np. rada nadzorcza, rada pracownicza, komisja rewizyjna) i osób
+działających z ich upoważnienia (np. prokurent, pełnomocnik):
+Imię i nazwisko
+
+Numer PESEL4
+
+Adres zamieszkania
+
+Funkcja
+
+Dziennik Ustaw
+
+Poz. 1103
+
+6) Dane o systemie ochrony informacji niejawnych przedsiębiorcy, w tym o stosowanych środkach
+bezpieczeństwa fizycznego:
+a) adres lokalizacji systemu (kod pocztowy, miejscowość, ulica, numer domu i lokalu):
+
+b) czy przedsiębiorca zorganizował strefy ochronne?
+
+I strefę
+
+II strefę
+
+III strefę
+
+c) czy przedsiębiorca wprowadził system kontroli wejścia i wyjścia ze stref ochronnych oraz uprawnienia do przebywania
+w tych strefach?
+
+d) czy przedsiębiorca zorganizował kancelarię tajną?
+
+e) czy przedsiębiorca posiada komórkę organizacyjną odpowiedzialną za właściwe rejestrowanie, przechowywanie, obieg
+i wydawanie materiałów niejawnych o klauzuli „poufne”?
+
+f) czy system ochrony informacji niejawnych jest obsługiwany lub wspomagany przez:
+
+pracowników przedsiębiorcy wykonujących obowiązki w zakresie ochrony?
+
+podmiot lub podmioty prowadzące działalność w zakresie ochrony osób i mienia (jeżeli TAK, proszę podać pełną
+nazwę, adres siedziby, numer telefonu, numer koncesji/zezwolenia, datę wydania koncesji/zezwolenia)?
+
+....................................................................................................................................................................................................
+....................................................................................................................................................................................................
+....................................................................................................................................................................................................
+g) czy w pomieszczeniach, w których mają być przechowywane informacje niejawne, zastosowano wyposażenie
+i urządzenia służące ochronie informacji niejawnych, którym na podstawie odrębnych przepisów przyznano certyfikaty?
+
+Dziennik Ustaw
+
+Poz. 1103
+
+h) czy przedsiębiorca posiada świadectwo akredytacji bezpieczeństwa teleinformatycznego (jeżeli TAK, podać numer,
+klauzulę, datę ważności i organ wydający oraz dołączyć kopię świadectwa)?
+…………………………………………………………………………………………………………………………………
+…………………………………………………………………………………………………………………………………
+i) czy podjęto działania mające na celu uzyskanie świadectwa akredytacji bezpieczeństwa systemu teleinformatycznego:
+• o klauzuli „poufne”?
+
+• o klauzuli „tajne”?
+
+• o klauzuli „ściśle tajne”?
+
+7) Wykazy:
+
+a) pracowników posiadających poświadczenia bezpieczeństwa uprawniające do dostępu do informacji niejawnych:
+
+Imię i nazwisko
+
+Numer PESEL4
+
+Klauzula, numer
+poświadczenia
+i organ
+wydający
+
+Data
+ważności
+poświadczenia
+
+Numer i data
+wydania
+zaświadczenia
+o przeszkoleniu
+z zakresu
+ochrony
+informacji
+niejawnych
+i nazwa organu
+wydającego
+zaświadczenie
+
+Stanowisko
+lub funkcja
+
+b) pracowników, którzy powinni być poddani poszerzonemu postępowaniu sprawdzającemu, to jest5:
+• kierownika przedsiębiorcy, pełnomocnika do spraw ochrony informacji niejawnych, zastępców pełnomocnika do spraw
+ochrony informacji niejawnych,
+• osób mających mieć dostęp do informacji niejawnych o klauzuli „tajne” i „ściśle tajne”,
+• osób mających mieć dostęp do informacji niejawnych międzynarodowych w rozumieniu art. 11 ust. 2 ustawy:
+
+Dziennik Ustaw
+
+Imię i nazwisko
+
+Numer PESEL
+
+Poz. 1103
+
+Wymagany poziom dostępu
+do informacji niejawnych
+(klauzula), w tym informacji
+niejawnych międzynarodowych
+
+Stanowisko lub funkcja
+
+c) osób, które ze strony przedsiębiorcy wykonują lub będą wykonywać funkcje związane z ochroną informacji niejawnych,
+to jest5:
+• kierownika przedsiębiorcy w rozumieniu ustawy,
+• pełnomocnika do spraw ochrony informacji niejawnych,
+• zastępcy pełnomocnika do spraw ochrony informacji niejawnych,
+• kierownika kancelarii tajnej,
+• inspektora bezpieczeństwa teleinformatycznego,
+• pozostałych pracowników pionu ochrony,
+• administratora systemu teleinformatycznego:
+Numer PESEL4
+
+Imię i nazwisko
+
+Funkcja
+
+Dziennik Ustaw
+
+Poz. 1103
+
+Niemieszczące się w polach kwestionariusza dane oraz dane o kolejnych, odrębnych systemach wymienionych w pkt 6 lit. a,
+w zakresie od pkt 6 lit. b do pkt 6 lit. h, należy wpisać na dodatkowych arkuszach, z przywołaniem punktu, i dołączyć do
+dokumentu.
+
+.................................................................................................................................................................................................................
+(podpis osoby upoważnionej do składania oświadczeń woli w imieniu przedsiębiorcy)
+
+_________________
+
+W przypadku cudzoziemców należy podać: datę i miejsce urodzenia, imię ojca i matki oraz obywatelstwo i narodowość.
+Dotyczy akcji/wkładów/udziałów o szczególnych uprawnieniach określonych w umowie spółki, w szczególności prawa głosu, prawa do
+dywidendy, sposobu podziału majątku w przypadku likwidacji.
+Dane powinny być potwierdzone stosownym dokumentem, to jest sprawozdaniem finansowym, a jeżeli podlega ono badaniu przez biegłego
+rewidenta, również dołączonym sprawozdaniem z badania.
+W przypadku cudzoziemców należy podać: datę i miejsce urodzenia, imię ojca i matki, obywatelstwo i narodowość oraz adres ostatniego
+miejsca zamieszkania.
+W wykazie należy uwzględnić osoby w zależności od wnioskowanego stopnia świadectwa.
+
+Dziennik Ustaw
+
+– 10 –
+
+Poz. 1103
+
+Załącznik
+nr 2
+Załącznik nr 2
+WZÓR
+WZÓR
+ŚWIADECTWO BEZPIECZEŃSTWA PRZEMYSŁOWEGO
+PIERWSZEGO/DRUGIEGO/TRZECIEGO* STOPNIA NR ...............
+Na podstawie art. 64 ust. 1 ustawy z dnia 5 sierpnia 2010 r. o ochronie informacji niejawnych (Dz. U.
+z 2019 r. poz. 742), po przeprowadzeniu przez:
+
+............................................................................................................................................................
+(nazwa i adres siedziby organu, który przeprowadził postępowanie)
+
+postępowania bezpieczeństwa przemysłowego, stwierdza się, że:
+
+............................................................................................................................................................
+(nazwa przedsiębiorcy)
+
+............................................................................................................................................................
+(adres siedziby przedsiębiorcy)
+
+................................................................
+
+...........................................................................
+
+(numer KRS przedsiębiorcy)
+
+(numer identyfikacji podatkowej przedsiębiorcy – NIP)
+
+posiada pełną* zdolność do ochrony informacji niejawnych
+
+................................................................................................................... oznaczonych klauzulą:
+(nazwa organizacji międzynarodowej)*
+
+........................................................................
+(nazwa klauzuli tajności)
+
+– na okres do:*
+
+..................................................
+(termin ważności)*
+
+........................................................................
+(nazwa klauzuli tajności)*
+
+– na okres do:*
+
+..................................................
+(termin ważności)*
+
+........................................................................
+(nazwa klauzuli tajności)*
+
+– na okres do:*
+
+..................................................
+(termin ważności)*
+
+z wyłączeniem możliwości przetwarzania tych informacji we własnych systemach teleinformatycznych/
+w użytkowanych obiektach*.
+...............................................................................
+(miejscowość i data)
+
+_______________
+* Niewłaściwe skreślić.
+
+.................................................................................
+(podpis i imienna pieczątka upoważnionej osoby)
+
+Dziennik Ustaw
+
+– 11 –
+
+Poz. 1103
+Załącznik nr 3
+
+Załącznik nr 3
+WZÓR
+
+WZÓR
+..........................................................................
+(oznaczenie organu wydającego decyzję)
+
+DECYZJA NR .............
+O ODMOWIE WYDANIA ŚWIADECTWA BEZPIECZEŃSTWA PRZEMYSŁOWEGO
+PIERWSZEGO/DRUGIEGO/TRZECIEGO* STOPNIA
+Na podstawie art. 64 ust. 1 ustawy z dnia 5 sierpnia 2010 r. o ochronie informacji niejawnych (Dz. U.
+z 2019 r. poz. 742), po przeprowadzeniu przez:
+
+............................................................................................................................................................
+(nazwa i adres siedziby organu, który przeprowadził postępowanie)
+
+postępowania bezpieczeństwa przemysłowego, stwierdza się, że:
+
+............................................................................................................................................................
+(nazwa przedsiębiorcy)
+
+............................................................................................................................................................
+(adres siedziby przedsiębiorcy)
+
+.....................................................................
+
+........................................................................
+
+(numer KRS przedsiębiorcy)
+
+(numer identyfikacji podatkowej przedsiębiorcy – NIP)
+
+nie posiada zdolności do ochrony informacji niejawnych
+............................................................................................................................................................
+(nazwa organizacji międzynarodowej)*
+
+W związku z powyższym odmawia się wydania świadectwa bezpieczeństwa przemysłowego.
+UZASADNIENIE
+...............................................................................
+(miejscowość i data)
+
+..................................................................................
+(podpis i imienna pieczątka upoważnionej osoby)
+
+Pouczenie:
+Na decyzję o odmowie wydania świadectwa bezpieczeństwa przemysłowego przysługuje prawo wniesienia
+odwołania do Prezesa Rady Ministrów. Odwołanie wnosi się w terminie 14 (czternastu) dni od dnia doręczenia
+decyzji o odmowie wydania świadectwa bezpieczeństwa przemysłowego, za pośrednictwem organu, który ją wydał.
+Od decyzji lub postanowienia Prezesa Rady Ministrów przysługuje skarga do sądu administracyjnego, którą wnosi
+się w terminie 30 (trzydziestu) dni od dnia doręczenia decyzji lub postanowienia.
+_______________
+* Niewłaściwe skreślić.
+
+Dziennik Ustaw
+
+– 12 –
+
+Poz. 1103
+Załącznik nr 4
+
+Załącznik nr 4
+WZÓR
+
+WZÓR
+.......................................................................
+(oznaczenie organu wydającego decyzję)
+
+DECYZJA NR ...........
+O COFNIĘCIU ŚWIADECTWA BEZPIECZEŃSTWA PRZEMYSŁOWEGO
+PIERWSZEGO/DRUGIEGO/TRZECIEGO* STOPNIA
+Na podstawie art. 66 ust. 1 ustawy z dnia 5 sierpnia 2010 r. o ochronie informacji niejawnych (Dz. U.
+z 2019 r. poz. 742), po przeprowadzeniu przez:
+
+............................................................................................................................................................
+(nazwa i adres siedziby organu, który przeprowadził postępowanie)
+
+sprawdzenia z urzędu/kontroli*, stwierdza się, że przedsiębiorca:
+
+............................................................................................................................................................
+(nazwa przedsiębiorcy)
+
+............................................................................................................................................................
+(adres siedziby przedsiębiorcy)
+
+.....................................................................
+
+........................................................................
+
+(numer KRS przedsiębiorcy)
+
+(numer identyfikacji podatkowej przedsiębiorcy – NIP)
+
+utracił zdolność do ochrony informacji niejawnych
+............................................................................................................................................................
+(nazwa organizacji międzynarodowej)*
+
+W związku z powyższym cofa się świadectwo bezpieczeństwa przemysłowego nr ................... .
+UZASADNIENIE
+...............................................................................
+(miejscowość i data)
+
+.................................................................................
+(podpis i imienna pieczątka upoważnionej osoby)
+
+Pouczenie:
+Na decyzję o cofnięciu świadectwa bezpieczeństwa przemysłowego przysługuje prawo wniesienia odwołania do
+Prezesa Rady Ministrów. Odwołanie wnosi się w terminie 14 (czternastu) dni od dnia doręczenia decyzji o cofnięciu
+świadectwa bezpieczeństwa przemysłowego, za pośrednictwem organu, który ją wydał. Od decyzji lub
+postanowienia Prezesa Rady Ministrów przysługuje skarga do sądu administracyjnego, którą wnosi się w terminie
+30 (trzydziestu) dni od dnia doręczenia decyzji lub postanowienia.
+_______________
+* Niewłaściwe skreślić.

@@ -1,0 +1,104 @@
+ŹRÓDŁO: Dz.U. 2023 poz. 1922 (ELI DU/2023/1922) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2023/1922/text.pdf
+SHA-256 PDF: ce445175d40a694617d7720c961aaa45c317d84d6454e70899966e1cb7f27587
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2023/1922; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 19 września 2023 r.
+Poz. 1922
+ROZPORZĄDZENIE
+MINISTRA ZDROWIA 1)
+z dnia 13 września 2023 r.
+w sprawie wzoru legitymacji służbowej pracownika stacji sanitarno-epidemiologicznej
+Na podstawie art. 15 ust. 2 pkt 2 ustawy z dnia 14 marca 1985 r. o Państwowej Inspekcji Sanitarnej (Dz. U. z 2023 r.
+poz. 338 i 1688) zarządza się, co następuje:
+§ 1. Określa się wzór legitymacji służbowej pracownika stacji sanitarno-epidemiologicznej, stanowiący załącznik do
+rozporządzenia.
+§ 2. Legitymacje służbowe pracowników stacji sanitarno-epidemiologicznej wydane przed dniem wejścia w życie
+niniejszego rozporządzenia zachowują ważność.
+§ 3. Traci moc rozporządzenie Ministra Zdrowia z dnia 24 grudnia 2009 r. w sprawie wzoru legitymacji służbowej
+pracownika stacji sanitarno-epidemiologicznej (Dz. U. poz. 1790).
+§ 4. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.
+Minister Zdrowia: K. Sójka
+
+Minister Zdrowia kieruje działem administracji rządowej – zdrowie, na podstawie § 1 ust. 2 rozporządzenia Prezesa Rady Ministrów
+z dnia 14 sierpnia 2023 r. w sprawie szczegółowego zakresu działania Ministra Zdrowia (Dz. U. poz. 1616).
+
+Ministra Zdrowia z dnia
+13 września 2023 r. (Dz. U. poz. )
+Dziennik Ustaw
+
+Poz. 1922
+
+WZÓR LEGITYMACJI SŁUŻBOWEJ PRACOWNIKA STACJI SANITARNO-EPIDEMIOLOGICZNEJ
+
+Załącznik do rozporządzenia Ministra Zdrowia
+z dnia 13 września 2023 r. (Dz. U. poz. 1922)
+
+WZÓR LEGITYMACJI SŁUŻBOWEJ PRACOWNIKA STACJI SANITARNO-EPIDEMIOLOGICZNEJ
+
+awers
+awers
+
+rewers
+
+rewers
+
+O P I SOPIS:
+
+legitymacja:
+legitymacja:
+– dwustronnie
+laminowanalaminowana
+folią plastikową,
+dwustronnie
+folią plastikową,
+– o wymiarach przed zalaminowaniem: 10,5 × 7,5 cm,
+
+o wymiarach przed zalaminowaniem: 10,5 x 7,5 cm,
+
+z bieżącym znakiem wodnym,
+
+– z bieżącym znakiem wodnym,
+awers:
+
+– w awers:
+kolorze beżowym, pokryty teksturą, według wzoru,
+– wizerunek
+ustalony
+dla godła Rzeczypospolitej
+Polskiej,
+umieszczony
+worła
+kolorze
+beżowym,
+pokryty teksturą,
+według
+wzoru,na tle białego kwadratu z wyciętymi narożnikami
+(wycięcie w kształcie kwadratu o długości 1/15 boku) z szarym obrysem, wpisanego w czerwony okrąg z granatowym
+wizerunek
+ustalony
+godła Rzeczypospolitej
+Polskiej, umieszczony na tle białego
+otokiem,
+z napisem worła
+kolorze
+białym dla
+„PAŃSTWOWA
+INSPEKCJA SANITARNA”,
+– napis „Rzeczpospolita
+Polska” w kolorze
+czarnym,(wycięcie w kształcie kwadratu o długości 1/15 boku)
+kwadratu z wyciętymi
+narożnikami
+– napis „Państwowa Inspekcja Sanitarna” w kolorze czarnym,
+rewers:
+– w kolorze beżowym, pokryty teksturą, według wzoru,
+– miejsce na nazwę stacji sanitarno-epidemiologicznej,
+– napis „Legitymacja służbowa nr ...” w kolorze czarnym,
+– napisy w kolorze czarnym: (data wystawienia), (podpis posiadacza legitymacji), (imię i nazwisko), (stanowisko), (podpis
+państwowego inspektora sanitarnego),
+– miejsce na fotografię 3,35 × 2,53 cm,
+– miejsce na pieczęć urzędową wystawcy.

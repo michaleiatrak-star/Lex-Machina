@@ -2,7 +2,8 @@ d046b74c16d0d247e8d33eb7c9e1798e293f5700d013c9efa0d08aa71e2ceb5d  ./KATALOG-TJ.m
 444dab94e5116d25eea10d5f377eec58995b6bf505c4ca73f4b0a4e51264f0a2  ./MAPA-AKTOW.md
 921b37804f0718d7cbae987a4e44961ed3d50a6f4bfe5fdcca9238b40ef5c688  ./MAPA-POKRYCIA.md
 a808237feda76fe62f698fa05077021474124d22b033504d5c34a649534077fd  ./PORTABILITY-MANIFEST.md
-7e121f1bcde6dd891b10981a16da56e5e89933da6493cc59d43860f454db6a86  ./SKILL.md
+0623953782f97b9ec347f76f4694e12c95c16da8770e5405b06e78ff9b734acc  ./SKILL.md
+7a2375c6265575c90283b5c3fc7eb517eef2cc0ea54009322d386b69cdfba84d  ./WZORY-URZEDOWE.md
 baecf8aed4d2ca051e8212f1e45ad5dc19ad072d16f130d24009bd3e8404214b  ./agents/openai.yaml
 d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6  ./assets/icon.svg
 4040777bcb05a54a87878198fc16537d7d015dcbbb943c624c879ed7363982ca  ./modules/kpa-tryby-nadzwyczajne/czesc-01-tryby-nadzwyczajne.md
@@ -38,4 +39,4 @@ a927a474fd8ebbdcaa301163aa3d0c8ab3e78231665c229a6c803b41006937ad  ./modules/mod-
 89c984a5d42bcf7736214ed4048b4fad2777bff99aa28ffa160a51fd68a25c43  ./modules/mod-ustawa-wojewoda-administracja-rzadowa.md
 4a52d5caf523c96ccaa140e9d61036a78e2196b84dbb011788d473bc2ce1693b  ./modules/mod-ustawa-zaskarzanie-decyzji-wlasnosci.md
 c032aeb8e0a1a72fe66e88c3ef16690c228d347f2ac84d024eb8e74ff1af855e  ./modules/mod-ustawy-Eurodac-EES-systemy-UE-granica.md
-1e2bce4aac40717afee489ef0cd9ccc0f7138879669172fc91f10d378cf329a7  ./references/CHANGELOG.md
+864a55906a972fb5661aea22042785cb5e97c5cf3d12a0d708a0d73c8a5f23a5  ./references/CHANGELOG.md

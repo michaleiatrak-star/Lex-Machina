@@ -1,0 +1,496 @@
+ŹRÓDŁO: Dz.U. 2025 poz. 1330 (ELI DU/2025/1330) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2025/1330/text.pdf
+SHA-256 PDF: cda3c2bdee86e71a0948038bad43015c051de111df77890b0f72193fbaa26087
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2025/1330; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 1 października 2025 r.
+Poz. 1330
+ROZPORZĄDZENIE
+MINISTRA KLIMATU I ŚRODOWISKA 1)
+z dnia 19 września 2025 r.
+w sprawie wzoru świadectwa wystawianego przez podmiot realizujący Narodowy Cel Wskaźnikowy
+Na podstawie art. 28h ust. 2 ustawy z dnia 25 sierpnia 2006 r. o biokomponentach i biopaliwach ciekłych (Dz. U. z 2025 r.
+poz. 901) zarządza się, co następuje:
+§ 1. Określa się wzór świadectwa, stanowiący załącznik do rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie z dniem 2 marca 2026 r.2)
+Minister Klimatu i Środowiska: P. Hennig-Kloska
+
+Minister Klimatu i Środowiska kieruje działem administracji rządowej – klimat, na podstawie § 1 ust. 2 pkt 1 rozporządzenia Prezesa
+Rady Ministrów z dnia 25 lipca 2025 r. w sprawie szczegółowego zakresu działania Ministra Klimatu i Środowiska (Dz. U. poz. 995).
+Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Energii z dnia 26 czerwca 2018 r. w sprawie wzoru świadectwa (Dz. U. poz. 1320), które traci moc z dniem wejścia w życie niniejszego rozporządzenia zgodnie z art. 22 ust. 2 ustawy z dnia
+21 lutego 2025 r. o zmianie ustawy o biokomponentach i biopaliwach ciekłych oraz niektórych innych ustaw (Dz. U. poz. 303).
+
+Świadectwo należy opatrzyć indywidualnym numerem składającym się z kombinacji cyfr 111-222-33-44/12345/15, gdzie „111-222-33-44” oznacza NIP podmiotu
+Świadectwo należy
+opatrzyć „12345”
+indywidualnym
+składającym
+się wystawianego
+z kombinacji cyfr
+gdzie „111-222-33-44”
+oznacza
+podmiotu
+wystawiającego
+świadectwo,
+oznacza numerem
+kolejny numer
+świadectwa
+przez111-222-33-44/12345/15,
+ten podmiot za dany rok kalendarzowy,
+„15” oznacza
+dwieNIP
+ostatnie
+cyfry
+wystawiającego
+świadectwo,
+kolejny
+numer świadectwa wystawianego przez ten podmiot za dany rok kalendarzowy, „15” oznacza dwie ostatnie cyfry
+roku kalendarzowego,
+którego„12345”
+dotyczyoznacza
+wystawione
+świadectwo.
+roku
+kalendarzowego,
+którego dotyczy
+wystawione
+świadectwo.
+Świadectwo
+należy wystawić
+wyłącznie
+dla jednego
+rodzaju biokomponentu, ciekłego paliwa węglowego pochodzącego z recyklingu, gazowego paliwa węglowego
+Świadectwo należy
+wystawić
+dla jednego
+rodzajuWbiokomponentu,
+ciekłego
+paliwawłaściwy
+węglowego
+pochodzącego z recyklingu, gazowego paliwa węglowego
+pochodzącego
+z recyklingu
+albowyłącznie
+innego paliwa
+odnawialnego.
+związku tym należy
+zaznaczyć
+kwadrat.
+pochodzącego z recyklingu albo innego paliwa odnawialnego. W związku tym należy zaznaczyć właściwy kwadrat.
+
+Dziennik Ustaw
+
+Dokument potwierdzający, że wskazana w nim ilość2)
+Dokument potwierdzający, że wskazana w nim ilość2):
+☐ biokomponentów spełnia kryteria zrównoważonego rozwoju określone odpowiednio w art. 28ba–28bcb i art. 28bcc ust. 1 ustawy z dnia
+☐ biokomponentów spełnia kryteria zrównoważonego rozwoju określone odpowiednio w art. 28ba–28bcb i art. 28bcc ust. 1 ustawy z dnia
+25 sierpnia 2006 r. o biokomponentach i biopaliwach ciekłych (Dz. U. z 2025 r. poz. 901), zwanej dalej „ustawą o biokomponentach
+sierpnia 2006
+r. o biokomponentach
+i biopaliwach
+ciekłych
+U. z 2025określone
+r. poz. 901),
+dalej „ustawą o biokomponentach
+i biopaliwach
+ciekłych”,
+oraz kryterium ograniczenia
+emisji
+gazów (Dz.
+cieplarnianych
+w art. zwanej
+28b tej ustawy,
+i biopaliwach ciekłych”, oraz kryterium ograniczenia emisji gazów cieplarnianych określone w art. 28b tej ustawy,
+☐ ciekłych paliw węglowych pochodzących z recyklingu spełnia kryterium ograniczenia emisji gazów cieplarnianych określone w przepisach
+☐ ciekłych paliw węglowych pochodzących z recyklingu spełnia kryterium ograniczenia emisji gazów cieplarnianych określone w przepisach
+wydanych na podstawie art. 25 ust. 2 akapit drugi dyrektywy Parlamentu Europejskiego i Rady (UE) 2018/2001 z dnia 11 grudnia 2018 r.
+wydanych
+na podstawiestosowania
+art. 25 ust.energii
+2 akapit
+drugi dyrektywy
+Parlamentu
+i Rady (UE)
+z dnia
+grudnia
+2018 r.
+odnawialnych
+(Dz. Urz.Europejskiego
+UE L 328 z 21.12.2018,
+str.2018/2001
+82, Dz. Urz.
+UE L11
+z 25.09.2020,
+w sprawie promowania
+ze źródeł
+stosowania
+energii
+źródeł
+odnawialnych
+Urz. UE Lstr.
+3281,zDz.
+21.12.2018,
+str.2024/1405
+82, Dz. Urz.
+UE L 311 zoraz
+25.09.2020,
+str.sprawie
+11, Dz.promowania
+Urz. UE L 41
+z 22.02.2022,
+str.ze37,
+Dz. Urz.
+UE L 139 (Dz.
+z 18.05.2022,
+Urz. UE L
+z 17.05.2024
+Dz. Urz.
+str.
+Urz.
+22.02.2022,
+str.
+Urz.
+18.05.2022,
+str.
+Urz.
+2024/1405
+17.05.2024
+oraz
+Urz.
+UE L 2024/1711 z 13.06.2024) (w brzmieniu z dnia 7 czerwca 2022 r.), zwanej dalej „dyrektywą 2018/2001”,
+UE L 2024/1711 z 13.06.2024) (w brzmieniu z dnia 7 czerwca 2022 r.), zwanej dalej „dyrektywą 2018/2001”,
+☐ gazowych paliw węglowych pochodzących z recyklingu spełnia kryterium ograniczenia emisji gazów cieplarnianych określone w przepisach
+☐ gazowych paliw węglowych pochodzących z recyklingu spełnia kryterium ograniczenia emisji gazów cieplarnianych określone w przepisach
+wydanych na podstawie art. 25 ust. 2 akapit drugi dyrektywy 2018/2001,
+wydanych na podstawie art. 25 ust. 2 akapit drugi dyrektywy 2018/2001,
+☐ innych paliw odnawialnych spełnia kryterium ograniczenia emisji gazów cieplarnianych określone w art. 28b1 ustawy o biokomponentach
+☐ innych paliw odnawialnych spełnia kryterium ograniczenia emisji gazów cieplarnianych określone w art. 28b1 ustawy o biokomponentach
+i biopaliwach ciekłych.
+i biopaliwach ciekłych.
+
+ŚWIADECTWO NR ........................................................................ 1)
+ŚWIADECTWO NR ........................................................................ 1)
+
+WZÓR
+
+WZÓR
+WZÓR
+
+Ministra Klimatu i Środowiska
+Ministra
+Klimatu
+z dnia 19 września
+2025
+r. (Dz.i Środowiska
+U. poz. …)
+z dnia 19 września 2025 r. (Dz. U. poz. …)
+
+doMinistra
+rozporządzenia
+Załącznik Załącznik
+do rozporządzenia
+Klimatu i Środowiska
+Załącznik
+z dnia 19 września
+2025 r.do
+(Dz.rozporządzenia
+U. poz. 1330)
+
+Poz. 1330
+
+Nazwa
+
+Siedziba i adres
+
+I.1.1
+
+I.1.2
+
+Adres do korespondencji3)
+
+Numer identyfikacji podatkowej (NIP)
+
+___-___-__-__
+
+Należy wypełnić, jeżeli adres do korespondencji jest inny niż adres siedziby.
+
+Data uruchomienia instalacji, z której pochodzą biokomponenty [dzień, miesiąc, rok]
+
+II.1
+
+II. INFORMACJE DOTYCZĄCE BIOKOMPONENTÓW WSKAZANYCH W ŚWIADECTWIE
+
+I.1.3.3 miejscowość
+
+Dziennik Ustaw
+
+I.1.3.2 kod pocztowy
+
+I.1.3.1 ulica
+
+I.1.3
+
+I.1.2.3 miejscowość
+
+I.1.2.2 kod pocztowy
+
+I.1.2.1 ulica
+
+Oznaczenie firmy, siedziby i adresu
+
+I. INFORMACJE OGÓLNE DOTYCZĄCE PODMIOTU WYSTAWIAJĄCEGO ŚWIADECTWO
+
+Poz. 1330
+
+Ilość biokomponentów ogółem [t]6), 7), w tym ilość biokomponentów:
+
+II.4
+
+W świadectwie należy wskazać tylko jeden rodzaj biokomponentu, który jest zgodny z art. 2 ust. 1 pkt 3 ustawy o biokomponentach i biopaliwach ciekłych.
+Należy podać wartość energetyczną biokomponentu wskazanego w świadectwie zgodną z przepisami wydanymi na podstawie art. 23 ust. 3 ustawy o biokomponentach
+i biopaliwach ciekłych.
+Ilość biokomponentów należy wskazać z dokładnością do trzech miejsc po przecinku.
+W celu przeliczenia ilości biokomponentów na masę [t] należy stosować gęstości wyliczone na podstawie ilorazu wartości energetycznej według objętości [MJ/l] oraz
+wartości energetycznej według wagi [MJ/kg] danego rodzaju biokomponentu, zgodnie z przepisami wydanymi na podstawie art. 23 ust. 3 ustawy o biokomponentach
+i biopaliwach ciekłych.
+
+– zawartych w paliwach żeglugowych [t]6), 7)
+
+– zawartych w paliwach lotniczych [t]6), 7)
+
+– zawartych w paliwach [t]6), 7)
+
+– wytworzonych z surowców wymienionych w części B załącznika nr 1
+do ustawy o biokomponentach i biopaliwach ciekłych [t]6), 7)
+
+Dziennik Ustaw
+
+Wartość energetyczna biokomponentu [MJ/kg]5)
+
+II.3
+
+– zaawansowanych, wytworzonych z surowców wymienionych w części A
+załącznika nr 1 do ustawy o biokomponentach i biopaliwach ciekłych [t]6), 7)
+
+Rodzaj biokomponentu4)
+
+II.2
+
+Poz. 1330
+
+Rodzaj ciekłego paliwa węglowego pochodzącego z recyklingu albo gazowego
+paliwa węglowego pochodzącego z recyklingu8)
+
+Wartość energetyczna ciekłego paliwa węglowego pochodzącego z recyklingu albo
+gazowego paliwa węglowego pochodzącego z recyklingu [MJ/kg]9)
+
+Ilość ciekłych paliw węglowych pochodzących z recyklingu albo gazowych paliw
+węglowych pochodzących z recyklingu ogółem [t]10), w tym ilość ciekłych paliw
+węglowych pochodzących z recyklingu albo gazowych paliw węglowych
+pochodzących z recyklingu:
+
+III.2
+
+III.3
+
+III.4
+
+W świadectwie należy wskazać tylko jeden rodzaj ciekłego paliwa węglowego pochodzącego z recyklingu albo gazowego paliwa węglowego pochodzącego z recyklingu,
+który jest zgodny z art. 2 ust. 1 pkt 10b i 10c ustawy o biokomponentach i biopaliwach ciekłych.
+Należy wskazać wartość energetyczną ciekłego paliwa węglowego pochodzącego z recyklingu albo gazowego paliwa węglowego pochodzącego z recyklingu obliczoną
+w sposób określony w przepisach wydanych na podstawie art. 23 ust. 3 ustawy o biokomponentach i biopaliwach ciekłych.
+Ilość ciekłych paliw węglowych pochodzących z recyklingu albo gazowych paliw węglowych pochodzących z recyklingu należy wskazać z dokładnością do trzech miejsc
+po przecinku.
+
+– zawartych w paliwach żeglugowych [t]10)
+
+– zawartych w paliwach lotniczych [t]10)
+
+Dziennik Ustaw
+
+– zawartych w paliwach [t]10)
+
+Data uruchomienia instalacji, z której pochodzą ciekłe paliwa węglowe pochodzące
+z recyklingu albo gazowe paliwa węglowe pochodzące z recyklingu [dzień,
+miesiąc, rok]
+
+III.1
+
+III. INFORMACJE DOTYCZĄCE CIEKŁYCH PALIW WĘGLOWYCH POCHODZĄCYCH Z RECYKLINGU ALBO GAZOWYCH PALIW
+WĘGLOWYCH POCHODZĄCYCH Z RECYKLINGU WSKAZANYCH W ŚWIADECTWIE
+
+Poz. 1330
+
+Rodzaj innego paliwa odnawialnego11)
+
+Wartość energetyczna innego paliwa odnawialnego [MJ/kg]12)
+
+Ilość innych paliw odnawialnych ogółem [t]13), w tym ilość innych paliw
+odnawialnych:
+
+IV.2
+
+IV.3
+
+IV.4
+
+Dziennik Ustaw
+
+W świadectwie należy wskazać tylko jeden rodzaj innego paliwa odnawialnego, który jest zgodny z art. 2 ust. 1 pkt 23 ustawy o biokomponentach i biopaliwach ciekłych.
+Należy wskazać wartość energetyczną innego paliwa odnawialnego obliczoną w sposób określony w przepisach wydanych na podstawie art. 23 ust. 3 ustawy
+o biokomponentach i biopaliwach ciekłych.
+Ilość innych paliw odnawialnych należy wskazać z dokładnością do trzech miejsc po przecinku.
+
+– zawartych w paliwach żeglugowych [t]13)
+
+– zawartych w paliwach lotniczych [t]13)
+
+– zawartych w paliwach [t]13)
+
+Data uruchomienia instalacji, z której pochodzą inne paliwa odnawialne [dzień,
+miesiąc, rok]
+
+IV.1
+
+IV. INFORMACJE DOTYCZĄCE INNYCH PALIW ODNAWIALNYCH WSKAZANYCH W ŚWIADECTWIE
+
+Poz. 1330
+
+Numer
+poświadczenia
+lub numer
+dokumentu
+
+Nazwa uznanego
+systemu certyfikacji
+lub wskazanie
+dokumentu14),
+o którym mowa
+w art. 28c ust. 2
+ustawy
+o biokomponentach
+i biopaliwach
+ciekłych
+
+Data
+Nazwa i numer15)
+poświadczenia podmiotu, który
+wystawił
+lub dokumentu
+poświadczenie
+lub dokument
+
+Nazwa jednostki
+certyfikującej oraz
+numer z rejestru
+prowadzonego przez
+Dyrektora Generalnego
+Krajowego Ośrodka
+Wsparcia Rolnictwa
+lub nazwa innego
+podmiotu16), który
+wydał certyfikat
+podmiotowi
+wystawiającemu
+poświadczenie
+lub dokument
+
+Ilość
+Poziom emisji
+Wartość
+biokomponentów,
+gazów
+ograniczenia
+ciekłych paliw
+emisji gazów
+cieplarnianych partii
+węglowych
+biokomponentów, cieplarnianych18), 19)
+pochodzących
+ciekłych paliw
+z recyklingu,
+węglowych
+gazowych paliw
+pochodzących
+węglowych
+z recyklingu,
+pochodzących
+gazowych paliw
+z recyklingu
+węglowych
+albo innych paliw
+pochodzących
+odnawialnych
+z recyklingu
+wskazanych
+albo innych paliw
+w poświadczeniu
+odnawialnych
+lub dokumencie [t]17)
+[gCO2eq/MJ]
+
+Dziennik Ustaw
+
+W przypadku dokumentu, o którym mowa w art. 28c ust. 2 ustawy o biokomponentach i biopaliwach ciekłych, należy wskazać numer umowy oraz datę jej zawarcia.
+Należy wskazać indywidualny numer uzyskany przez podmiot w momencie wpisu do rejestru uznanego systemu certyfikacji, w ramach którego zostało wystawione
+poświadczenie.
+Dotyczy sytuacji, w której podmiot realizujący Narodowy Cel Wskaźnikowy dokonał importu lub nabycia wewnątrzwspólnotowego biokomponentów, ciekłych paliw
+węglowych pochodzących z recyklingu, gazowych paliw węglowych pochodzących z recyklingu albo innych paliw odnawialnych.
+Ilość biokomponentów, ciekłych paliw węglowych pochodzących z recyklingu, gazowych paliw węglowych pochodzących z recyklingu albo innych paliw odnawialnych
+należy wskazać z dokładnością do trzech miejsc po przecinku. Dopuszczalne jest częściowe wykorzystanie poświadczenia lub dokumentu, o którym mowa w art. 28c ust. 2
+ustawy o biokomponentach i biopaliwach ciekłych, przypisanego do świadectwa – w takim przypadku należy podać ilość wskazaną w poświadczeniu lub dokumencie,
+o którym mowa w art. 28c ust. 2 ustawy o biokomponentach i biopaliwach ciekłych, ilość wykorzystaną do świadectwa w danym roku oraz pozostałą ilość możliwą do
+rozliczenia w kolejnym roku kalendarzowym.
+Należy wskazać wartość ograniczenia emisji gazów cieplarnianych wskazaną w poświadczeniu lub dokumencie, o którym mowa w art. 28c ust. 2 ustawy o biokomponentach
+i biopaliwach ciekłych, wykorzystanym na potrzeby wystawienia świadectwa.
+Wartość ograniczenia emisji gazów cieplarnianych należy wskazać z dokładnością do dwóch miejsc po przecinku.
+
+Tabela zawiera wykaz poświadczeń lub dokumentów, o których mowa w art. 28c ust. 2 ustawy o biokomponentach i biopaliwach ciekłych,
+wykorzystanych na potrzeby wystawienia świadectwa
+
+V. SZCZEGÓŁOWY WYKAZ POŚWIADCZEŃ LUB DOKUMENTÓW
+
+Poz. 1330
+
+☐ biokomponenty spełniają kryteria zrównoważonego rozwoju określone odpowiednio w art. 28ba–28bcb i art. 28bcc ust. 1 ustawy
+o biokomponentach i biopaliwach ciekłych oraz kryterium ograniczenia emisji gazów cieplarnianych określone w art. 28b tej ustawy,
+
+Oświadczam, że wskazane w niniejszym świadectwie21):
+
+W przypadku większej ilości poświadczeń lub dokumentów należy uzupełnić tabelę o kolejne wiersze.
+Oświadczenie należy wypełnić wyłącznie dla jednego rodzaju biokomponentu, ciekłego paliwa węglowego pochodzącego z recyklingu, gazowego paliwa węglowego
+pochodzącego z recyklingu albo innego paliwa odnawialnego. W związku z tym należy zaznaczyć właściwy kwadrat.
+
+VI.1
+
+VI. OŚWIADCZENIE
+
+Dziennik Ustaw
+
+620)
+
+Poz. 1330
+
+miejsce i data wystawienia świadectwa
+
+......................................................................
+
+podpis przedsiębiorcy lub osoby upoważnionej /osób upoważnionych
+do jego reprezentowania ze wskazaniem imienia, nazwiska oraz stanowiska
+
+.....................................................................................................................
+
+☐ inne paliwa odnawialne spełniają kryterium ograniczenia emisji gazów cieplarnianych określone w art. 28b1 ustawy
+o biokomponentach i biopaliwach ciekłych.
+
+☐ gazowe paliwa węglowe pochodzące z recyklingu spełniają kryterium ograniczenia emisji gazów cieplarnianych określone
+w przepisach wydanych na podstawie art. 25 ust. 2 akapit drugi dyrektywy 2018/2001,
+
+☐ ciekłe paliwa węglowe pochodzące z recyklingu spełniają kryterium ograniczenia emisji gazów cieplarnianych określone
+w przepisach wydanych na podstawie art. 25 ust. 2 akapit drugi dyrektywy 2018/2001,
+
+Dziennik Ustaw
+Poz. 1330

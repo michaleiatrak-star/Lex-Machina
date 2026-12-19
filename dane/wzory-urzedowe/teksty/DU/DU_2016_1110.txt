@@ -1,0 +1,360 @@
+ŹRÓDŁO: Dz.U. 2016 poz. 1110 (ELI DU/2016/1110) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2016/1110/text.pdf
+SHA-256 PDF: 7cccca44176e455eeaf4cc888c491016b7fdcc8a1785834fd1f99cc3e4ec6c84
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2016/1110; wzory_urzedowe.py sprawdz --online)
+
+Marek Głuch
+
+DZIENNIK USTAW
+
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 26 lipca 2016 r.
+Poz. 1110
+
+ROZPORZĄDZENIE
+MINISTRA FINANSÓW 1)
+
+z dnia 18 lipca 2016 r.
+
+w sprawie wzoru arkusza informacyjnego dla deponentów2)
+
+Na podstawie art. 318 ust. 10 ustawy z dnia 10 czerwca 2016 r. o Bankowym Funduszu Gwarancyjnym, systemie gwarantowania depozytów oraz przymusowej restrukturyzacji (Dz. U. poz. 996) zarządza się, co następuje:
+§ 1. Określa się wzór arkusza informacyjnego dla deponentów, stanowiący załącznik do rozporządzenia.
+
+§ 2. Rozporządzenie wchodzi w życie z dniem 9 października 2016 r.
+
+Minister Finansów: P. Szałamacha
+
+Minister Finansów kieruje działem administracji rządowej – instytucje finansowe, na podstawie § 1 ust. 2 pkt 3 rozporządzenia Prezesa
+Rady Ministrów z dnia 17 listopada 2015 r. w sprawie szczegółowego zakresu działania Ministra Finansów (Dz. U. poz. 1900).
+Niniejsze rozporządzenie w zakresie swojej regulacji wdraża dyrektywę Parlamentu Europejskiego i Rady 2014/49/UE z dnia
+16 kwietnia 2014 r. w sprawie systemów gwarancji depozytów (Dz. Urz. UE L 173 z 12.06.2014, str. 149; Dz. Urz. UE L 212
+z 18.07.2014, str. 47; Dz. Urz. UE L 309 z 30.10.2014, str. 37).
+
+Załącznik do rozporządzenia Ministra Finansów
+Dziennik Ustaw
+
+z dnia 18 lipca 2016 r. (poz. …)
+
+WZÓR
+
+Załącznik do rozporządzenia Ministra Finansów
+z dnia 18 lipca 2016 r. (poz. 1110)
+
+WZÓR
+
+Poz. 1110
+
+ARKUSZ INFORMACYJNY DLA DEPONENTÓW
+ARKUSZ INFORMACYJNY DLA DEPONENTÓW
+
+Depozyty w
+.............................................
+[nazwa podmiotu objętego
+
+Bankowy Fundusz Gwarancyjny1)
+
+systemem gwarantowania]
+
+są gwarantowane przez:
+
+równowartość w złotych 100 000 euro w odniesieniu do
+każdego deponenta w jednym podmiocie objętym systemem
+gwarantowania.2)
+
+Zakres ochrony:
+
+[nazwa
+
+podmiotu
+
+objętego
+
+systemem
+
+gwarantowania]
+
+[w stosownych przypadkach:] korzysta z następujących
+znaków towarowych: [wstawić wszystkie znaki towarowe
+
+stosowane na mocy tego samego zezwolenia].
+
+Jeżeli deponent posiada więcej
+depozytów w tym samym
+
+podmiocie objętym systemem
+gwarantowania:
+
+Jeżeli deponent posiada
+
+wspólny rachunek z inną
+osobą / innymi osobami:
+
+wszystkie depozyty w tym samym podmiocie objętym
+
+systemem gwarantowania są sumowane, a suma podlega
+limitowi równowartości w złotych 100 000 euro3)
+limit równowartości w złotych 100 000 euro ma zastosowanie
+do każdego z deponentów oddzielnie4)
+
+Okres wypłaty w przypadku
+niewypłacalności podmiotu
+
+objętego systemem
+gwarantowania:
+
+7 dni roboczych5)
+
+Dziennik Ustaw
+
+Poz. 1110
+
+Złoty
+
+Waluta wypłaty:
+
+Bankowy Fundusz Gwarancyjny
+
+[wstawić adres Bankowego Funduszu Gwarancyjnego]
+
+Kontakt:
+
+Telefon: [wstawić numer infolinii Bankowego Funduszu
+Gwarancyjnego]
+Faks: [wstawić
+Gwarancyjnego]
+
+numer
+
+faksu
+
+Bankowego
+
+Funduszu
+
+Informacje dodatkowe:
+Potwierdzenie otrzymania
+przez deponenta:6)
+Informacje dodatkowe:
+
+E-mail: [wstawić adres e-mail Bankowego Funduszu
+Gwarancyjnego]
+https://www.bfg.pl/
+
+System odpowiedzialny za ochronę depozytu.
+
+Bankowy Fundusz Gwarancyjny jest odpowiedzialny za ochronę depozytów.
+2) 3)
+
+Ogólny zakres ochrony.
+
+Jeżeli depozyt nie jest dostępny, gdyż podmiot objęty systemem gwarantowania nie jest
+w stanie wypełnić swoich zobowiązań finansowych, wypłaty na rzecz deponentów dokonuje
+Bankowy Fundusz Gwarancyjny. Kwota wypłaty wynosi maksymalnie równowartość
+w złotych 100 000 euro w odniesieniu do każdego deponenta w jednym podmiocie objętym
+systemem gwarantowania. Oznacza to, że w celu określenia kwoty objętej gwarancją
+sumowane są wszystkie depozyty ulokowane w tym samym podmiocie objętym systemem
+gwarantowania. Przykładowo, jeżeli deponent posiada równowartość w złotych 90 000 euro
+na rachunku oszczędnościowym i równowartość w złotych 20 000 euro na rachunku
+
+bieżącym w tym samym podmiocie objętym systemem gwarantowania, wypłacona zostanie
+
+jedynie kwota równowartości w złotych 100 000 euro.
+
+[Tylko w stosownych przypadkach:] Metoda ta jest również stosowana w przypadku, gdy
+
+podmiot objęty systemem gwarantowania prowadzi działalność pod różnymi znakami
+towarowymi. [Wpisać nazwę podmiotu objętego systemem gwarantowania prowadzącego
+rachunek] działa również pod nazwą [wpisać wszystkie inne znaki towarowe tego samego
+
+podmiotu objętego systemem gwarantowania]. Oznacza to, że suma wszystkich depozytów
+
+Dziennik Ustaw
+
+Poz. 1110
+
+ulokowanych pod jednym lub wieloma z tych znaków towarowych jest gwarantowana łącznie
+
+do wysokości równowartości w złotych 100 000 euro.
+
+Do obliczenia równowartości euro w złotych przyjmuje się kurs średni ogłaszany przez
+
+Narodowy Bank Polski w dniu spełnienia warunku gwarancji, w rozumieniu art. 2 pkt 10
+ustawy z dnia 10 czerwca 2016 r. o Bankowym Funduszu Gwarancyjnym, systemie
+
+gwarantowania depozytów oraz przymusowej restrukturyzacji (Dz. U. poz. 996), wobec
+danego podmiotu objętego systemem gwarantowania depozytów.
+
+Limit ochrony wspólnych rachunków.
+
+do każdego z deponentów.
+
+W przypadku wspólnych rachunków limit równowartości w złotych 100 000 euro stosuje się
+
+Jednakże depozyty na rachunku, do którego dwie lub więcej osób jest uprawnionych jako
+członkowie spółki osobowej, stowarzyszenia lub jednostki organizacyjnej nieposiadającej
+osobowości prawnej, której odrębna ustawa przyznaje zdolność prawną, są do celów
+obliczenia górnego limitu równowartości w złotych 100 000 euro sumowane i traktowane
+jako depozyt jednego deponenta.
+
+W przypadku gdy środki lub należności deponenta będącego osobą fizyczną pocho-
+
+dzą z:
+
+1) odpłatnego zbycia:
+
+nieruchomości zabudowanej budynkiem mieszkalnym jednorodzinnym w rozumieniu
+
+przepisów ustawy z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U. z 2016 r.
+poz. 290, z późn. zm.), jej części lub udziału w takiej nieruchomości,
+
+prawa użytkowania wieczystego gruntu zabudowanego budynkiem mieszkalnym
+jednorodzinnym w rozumieniu przepisów ustawy z dnia 7 lipca 1994 r. – Prawo
+budowlane lub udziału w takim prawie,
+
+samodzielnego lokalu mieszkalnego w rozumieniu przepisów ustawy z dnia
+24 czerwca 1994 r. o własności lokali (Dz. U. z 2015 r. poz. 1892) stanowiącego
+
+odrębną nieruchomość lub udziału w takim lokalu, gruntu lub udziału w gruncie albo
+
+prawa użytkowania wieczystego gruntu lub udziału w takim prawie, związanych z tym
+lokalem,
+
+spółdzielczego własnościowego prawa do lokalu o przeznaczeniu mieszkalnym lub
+udziału w takim prawie
+
+– jeżeli zbycie to nie nastąpiło w ramach wykonywanej działalności gospodarczej,
+
+Dziennik Ustaw
+
+wykonania na rzecz deponenta umownego lub sądowego podziału majątku po ustaniu
+
+małżeńskiej wspólności majątkowej,
+
+nabycia przez deponenta spadku, wykonania na jego rzecz zapisu lub otrzymania przez
+niego zachowku,
+
+Poz. 1110
+
+wypłaty sumy ubezpieczenia z tytułu umowy ubezpieczenia na życie w związku ze
+śmiercią osoby ubezpieczonej lub dożyciem przez nią oznaczonego wieku,
+
+wypłaty sumy ubezpieczenia z tytułu umowy ubezpieczenia następstw nieszczęśliwych
+
+wypadków w związku z uszkodzeniem ciała, rozstrojem zdrowia lub śmiercią osoby
+ubezpieczonej wskutek nieszczęśliwego wypadku,
+
+wypłaty odprawy pieniężnej na warunkach i w wysokości określonych w przepisach
+
+odrębnych,
+
+wypłaty odprawy emerytalnej lub rentowej, o której mowa w art. 921 § 1 ustawy z dnia
+26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2014 r. poz. 1502, z późn. zm.) lub
+odrębnych przepisach, na warunkach i w wysokości określonych w tych przepisach
+
+– są one objęte ochroną gwarancyjną, w terminie 3 miesięcy od dnia wpływu środków na
+
+rachunek lub powstania należności, do wysokości stanowiącej różnicę pomiędzy
+dwukrotnością limitu równowartości w złotych 100 000 euro a sumą pozostałych środków
+i należności deponenta, nie wyższą jednak niż limit równowartości w złotych 100 000 euro.
+Po tym terminie środki i należności deponenta są objęte obowiązkowym systemem
+gwarantowania depozytów na zasadach ogólnych, tj. do wysokości równowartości w złotych
+100 000 euro.
+
+W przypadku gdy środki pochodzą z wypłaty odszkodowania za szkodę wyrządzoną
+przestępstwem
+
+zadośćuczynienia
+
+doznaną
+
+krzywdę,
+
+odszkodowania
+
+zadośćuczynienia, o którym mowa w art. 552 ustawy z dnia 6 czerwca 1997 r. – Kodeks
+postępowania karnego (Dz. U. poz. 555, z późn. zm.), są one objęte ochroną gwarancyjną,
+
+w terminie 3 miesięcy od dnia wpływu środków na rachunek lub powstania należności
+– w całości. Po tym terminie te środki i należności są objęte obowiązkowym systemem
+gwarantowania depozytów na zasadach ogólnych, tj. do wysokości równowartości w złotych
+100 000 euro.
+
+Dalsze informacje można uzyskać na następującej stronie internetowej: https://www.bfg.pl.
+
+Wypłata.
+
+Dziennik Ustaw
+
+Poz. 1110
+
+Podmiotem odpowiedzialnym za wypłatę środków gwarantowanych jest Bankowy Fundusz
+
+Gwarancyjny ([wstawić adres Bankowego Funduszu Gwarancyjnego], tel. [wstawić numer
+
+infolinii Bankowego Funduszu Gwarancyjnego], faks: [wstawić numer faksu Bankowego
+Funduszu
+
+Gwarancyjnego],
+
+e-mail:
+
+[wstawić
+
+adres
+
+e-mail
+
+Bankowego
+
+Funduszu
+
+Gwarancyjnego], strona internetowa: https://www.bfg.pl). Wypłata następuje (w kwocie
+
+równowartości w złotych do 100 000 euro) najpóźniej w terminie 7 dni roboczych od dnia
+spełnienia warunku gwarancji, o którym mowa w art. 2 pkt 10 ustawy z dnia 10 czerwca
+2016 r. o Bankowym Funduszu Gwarancyjnym, systemie gwarantowania depozytów oraz
+depozytów.
+
+przymusowej restrukturyzacji, wobec danego podmiotu objętego systemem gwarantowania
+
+W przypadkach określonych w art. 36 ustawy z dnia 10 czerwca 2016 r. o Bankowym
+Funduszu
+
+Gwarancyjnym,
+
+systemie
+
+gwarantowania
+
+depozytów
+
+oraz
+
+przymusowej
+
+restrukturyzacji termin 7-dniowy może zostać wydłużony.
+
+Jeżeli wypłata środków gwarantowanych nie nastąpiła w tych terminach, należy
+skontaktować się z Bankowym Funduszem Gwarancyjnym, ponieważ termin wnoszenia
+roszczeń o ich wypłatę może ulec przedawnieniu. Dalsze informacje można uzyskać na
+
+następującej stronie internetowej: https://www.bfg.pl.
+
+W przypadku gdy deponent korzysta z bankowości internetowej, udostępnienie arkusza
+
+informacyjnego oraz potwierdzenie jego otrzymania może nastąpić środkami komunikacji
+elektronicznej.
+
+Inne istotne informacje.
+
+Zasadniczo depozyty wszystkich klientów indywidualnych i przedsiębiorstw są chronione
+
+przez systemy gwarancji depozytów. Informacje o wyjątkach obowiązujących w odniesieniu
+do określonych depozytów zamieszczone są na stronie internetowej właściwego systemu
+gwarancji depozytów. Na odpowiednie zapytanie również podmiot objęty systemem
+gwarantowania udziela informacji o tym, czy określone produkty są objęte ochroną, bądź nie
+
+są objęte ochroną. Jeżeli depozyty są gwarantowane, podmiot objęty systemem
+gwarantowania potwierdza to także na wyciągu z rachunku.

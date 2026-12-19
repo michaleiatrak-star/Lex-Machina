@@ -1,0 +1,1220 @@
+ŹRÓDŁO: Dz.U. 2019 poz. 1105 (ELI DU/2019/1105) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2019/1105/text.pdf
+SHA-256 PDF: 90d11fabcfe14988b2a47e51f45275614cfcdf8cf836d53272a893111255bf49
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2019/1105; wzory_urzedowe.py sprawdz --online)
+
+Krzysztof Madej
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 14 czerwca 2019 r.
+Poz. 1105
+ROZPORZĄDZENIE
+MINISTRA FINANSÓW 1)
+z dnia 30 maja 2019 r.
+w sprawie wzorów informacji o gruntach i deklaracji na podatek rolny
+Na podstawie art. 6a ust. 11 ustawy z dnia 15 listopada 1984 r. o podatku rolnym (Dz. U. z 2017 r. poz. 1892, z 2018 r.
+poz. 1588, 1669 i 2244 oraz z 2019 r. poz. 534) zarządza się, co następuje:
+§ 1. Określa się wzór:
+
+informacji o gruntach (IR-1), stanowiący załącznik nr 1 do rozporządzenia;
+
+załącznika do informacji o gruntach – dane o przedmiotach opodatkowania podlegających opodatkowaniu (ZIR-1),
+stanowiący załącznik nr 2 do rozporządzenia;
+
+załącznika do informacji o gruntach – dane o przedmiotach opodatkowania zwolnionych z opodatkowania (ZIR-2),
+stanowiący załącznik nr 3 do rozporządzenia;
+
+załącznika do informacji o gruntach – dane pozostałych podatników (ZIR-3), stanowiący załącznik nr 4 do rozporządzenia;
+
+deklaracji na podatek rolny (DR-1), stanowiący załącznik nr 5 do rozporządzenia;
+
+załącznika do deklaracji na podatek rolny – dane o przedmiotach opodatkowania podlegających opodatkowaniu
+(ZDR-1), stanowiący załącznik nr 6 do rozporządzenia;
+
+załącznika do deklaracji na podatek rolny – dane o przedmiotach opodatkowania zwolnionych z opodatkowania
+(ZDR-2), stanowiący załącznik nr 7 do rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie z dniem 1 lipca 2019 r.
+Minister Finansów: T. Czerwińska
+
+Minister Finansów kieruje działem administracji rządowej – finanse publiczne, na podstawie § 1 ust. 2 pkt 2 rozporządzenia Prezesa
+Rady Ministrów z dnia 10 stycznia 2018 r. w sprawie szczegółowego zakresu działania Ministra Finansów (Dz. U. poz. 92).
+
+Dziennik Ustaw
+
+– 2 –
+
+Poz. 1105
+Załączniki do rozporządzenia Ministra Finansów
+z dnia 30 maja 2019 r. (poz. 1105)
+
+Załącznik nr 1
+
+Załączniki do rozporządzenia Ministra Finansów z dnia … r. (poz. …..)
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+1. Identyfikator podatkowy NIP/numer PESEL (niepotrzebne skreślić)1)
+
+2. Nr dokumentu
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+IR-1
+INFORMACJA O GRUNTACH
+Podstawa prawna:
+Składający:
+
+Termin składania:
+Miejsce składania:
+
+Art. 6a ust. 5 i 9 ustawy z dnia 15 listopada 1984 r. o podatku rolnym (Dz. U. z 2017 r. poz. 1892, z późn. zm.), zwanej dalej
+„ustawą”.
+Osoby fizyczne będące właścicielami gruntów, posiadaczami samoistnymi gruntów, użytkownikami wieczystymi gruntów,
+posiadaczami gruntów stanowiących własność Skarbu Państwa lub jednostki samorządu terytorialnego, a także będące
+posiadaczami gruntów na podstawie umowy zawartej stosownie do przepisów o ubezpieczeniu społecznym rolników lub
+przepisów dotyczących uzyskiwania rent strukturalnych.
+W terminie 14 dni od dnia zaistnienia okoliczności uzasadniających powstanie albo wygaśnięcie obowiązku podatkowego
+lub od dnia zaistnienia zmian mających wpływ na wysokość opodatkowania, o których mowa w art. 6a ust. 4 ustawy.
+Organ podatkowy właściwy ze względu na miejsce położenia przedmiotów opodatkowania.
+
+A. MIEJSCE I CEL SKŁADANIA INFORMACJI
+3. Nazwa i adres siedziby organu podatkowego
+4. Cel złożenia formularza (zaznaczyć właściwy kwadrat):
+
+❑1. złożenie informacji
+
+❑2. korekta informacji
+
+5. Okres – od którego informacja obowiązuje
+(miesiąc - rok) └────┴────┘-└────┴────┴────┴────┘
+
+B. PODMIOT ZOBOWIĄZANY DO ZŁOŻENIA INFORMACJI
+6. Rodzaj podmiotu (zaznaczyć właściwy kwadrat):
+
+❑1. właściciel, użytkownik wieczysty lub posiadacz ❑2. współwłaściciel, współużytkownik wieczysty lub współposiadacz
+
+C. DANE PODATNIKA
+C.1. DANE IDENTYFIKACYJNE
+7. Nazwisko
+
+8. Pierwsze imię
+
+9. Identyfikator REGON (w przypadku osób fizycznych REGON podaje się, o ile został nadany)
+└────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+Pola 10, 11, 12 wypełnia osoba fizyczna w przypadku, gdy numer PESEL nie został nadany.
+10. Data urodzenia (dzień - miesiąc - rok)
+
+11. Imię ojca
+
+12. Imię matki
+
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+C.2. ADRES ZAMIESZKANIA
+13. Kraj
+16. Gmina
+
+14. Województwo
+
+15. Powiat
+
+17. Ulica
+
+20. Miejscowość
+
+18. Nr domu
+
+19. Nr lokalu
+
+21. Kod pocztowy
+
+C.3. ADRES DO DORĘCZEŃ Należy wypełnić tylko wówczas, gdy adres do doręczeń jest inny niż w części C.2.
+22. Kraj
+25. Gmina
+
+23. Województwo
+
+24. Powiat
+
+26. Ulica
+
+29. Miejscowość
+
+27. Nr domu
+
+28. Nr lokalu
+
+30. Kod pocztowy
+
+D. OŚWIADCZENIE O POSIADANIU GOSPODARSTWA ROLNEGO3)
+31. Oświadczenie (zaznaczyć właściwy kwadrat):
+
+❑1. posiadam gospodarstwo rolne
+
+❑2. nie posiadam gospodarstwa rolnego
+IR-1(1)
+
+Dziennik Ustaw
+
+– 3 –
+
+Poz. 1105
+
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+E. DANE O UŻYTKACH ROLNYCH STANOWIĄCYCH GOSPODARSTWO ROLNE PODLEGAJĄCYCH OPODATKOWANIU4)
+E.1. GRUNTY ORNE
+Klasa użytków rolnych
+
+Powierzchnia w ha
+
+IIIa
+
+IIIb
+
+E.2. ŁĄKI I PASTWISKA
+Klasa użytków rolnych
+
+Powierzchnia w ha
+
+E.3. SADY
+Klasa użytków rolnych
+
+Powierzchnia w ha
+
+III, IIIa
+
+IIIb
+
+IV, IVa
+
+E.4. GRUNTY POD STAWAMI ZARYBIONYMI - łososiem, trocią, głowacicą, palią i pstrągiem,
+
+GRUNTY ROLNE ZABUDOWANE oraz UŻYTKI ROLNE O NIEUSTALONYM PRZELICZNIKU
+POWIERZCHNI
+
+Powierzchnia w ha
+
+E.5. GRUNTY POD STAWAMI ZARYBIONYMI - innymi gatunkami ryb, GRUNTY POD STAWAMI
+
+NIEZARYBIONYMI, GRUNTY POD ROWAMI
+
+Powierzchnia w ha
+
+F. DANE O UŻYTKACH ROLNYCH NIESTANOWIĄCYCH GOSPODARSTWA
+ROLNEGO - PODLEGAJĄCYCH OPODATKOWANIU4)
+Powierzchnia w ha
+
+G. INFORMACJA O ZAŁĄCZNIKACH Informację należy składać wraz z odpowiednimi załącznikami, które stanowią jej integralną
+część.
+
+51. Liczba załączników ZIR-1
+
+52. Liczba załączników ZIR-2
+
+└────┴────┴────┘
+
+└────┴────┴────┘
+
+53. Dołączono załącznik ZIR-3
+
+❑1. tak
+
+❑2. nie
+
+H. DODATKOWE INFORMACJE
+
+Podanie informacji w części H nie jest obowiązkowe.
+
+54. Telefon podatnika / osoby reprezentującej podatnika5)
+
+55. E-mail podatnika / osoby reprezentującej podatnika5)
+
+56. Inne (np. określenie zdarzenia powodującego obowiązek złożenia informacji lub korekty informacji, wskazanie gmin, na terenie których położone są użytki rolne
+stanowiące gospodarstwo rolne)
+
+I. PODPIS PODATNIKA (PODATNIKÓW) / OSOBY (OSÓB) REPREZENTUJĄCEJ PODATNIKA
+I.1. PODPIS PODATNIKA (1) / OSOBY REPREZENTUJĄCEJ PODATNIKA (1)5)
+Dotyczy podatnika wskazanego w części C.1.
+57. Pierwsze imię
+
+58. Nazwisko
+
+59. Data wypełnienia (dzień - miesiąc - rok)
+
+60. Podpis podatnika / osoby reprezentującej podatnika
+
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+I.2. PODPIS PODATNIKA (2) / OSOBY REPREZENTUJĄCEJ PODATNIKA (2)5)
+61. Pierwsze imię
+
+62. Nazwisko
+
+63. Data wypełnienia (dzień - miesiąc - rok)
+
+64. Podpis podatnika / osoby reprezentującej podatnika
+
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+I.3. PODPIS PODATNIKA (3) / OSOBY REPREZENTUJĄCEJ PODATNIKA (3)5)
+65. Pierwsze imię
+
+IR-1(1)
+
+66. Nazwisko
+
+Dziennik Ustaw
+
+– 4 –
+
+Poz. 1105
+
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+67. Data wypełnienia (dzień - miesiąc - rok)
+
+68. Podpis podatnika / osoby reprezentującej podatnika
+
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+J. ADNOTACJE ORGANU PODATKOWEGO
+69. Uwagi organu podatkowego
+
+Objaśnienia
+
+Numer PESEL wpisują podatnicy będący osobami fizycznymi objętymi rejestrem PESEL, nieprowadzący działalności gospodarczej lub
+niebędący zarejestrowanymi podatnikami podatku od towarów i usług. Identyfikator podatkowy NIP wpisują pozostali podatnicy.
+Zgodnie z przepisami Ordynacji podatkowej.
+Za gospodarstwo rolne uważa się obszar gruntów sklasyfikowanych w ewidencji gruntów i budynków jako użytki rolne, z wyjątkiem
+gruntów zajętych na prowadzenie działalności gospodarczej innej niż działalność rolnicza, o łącznej powierzchni przekraczającej 1 ha lub
+1 ha przeliczeniowy, stanowiących własność lub znajdujących się w posiadaniu osoby fizycznej, osoby prawnej albo jednostki
+organizacyjnej w tym spółki nieposiadającej osobowości prawnej.
+Należy podać z dokładnością do czterech miejsc po przecinku.
+Niepotrzebne skreślić.
+Pouczenie
+
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie podatku na uszczuplenie grozi odpowiedzialność przewidziana w Kodeksie karnym
+skarbowym.
+
+IR-1(1)
+
+- DANE O PRZEDMIOTACH OPODATKOWANIA
+PODLEGAJĄCYCH OPODATKOWANIU
+
+5. Pierwsze imię
+
+Nr działki
+
+Powierzchnia
+w ha3)
+
+Rodzaj
+użytku
+
+Klasa
+użytku
+
+Forma
+Podstawa prawna ulgi5)
+władania4)
+
+ZIR-1(1)
+
+Numer PESEL wpisują podatnicy będący osobami fizycznymi objętymi rejestrem PESEL, nieprowadzący działalności gospodarczej lub niebędący zarejestrowanymi podatnikami podatku od towarów i usług.
+Identyfikator podatkowy NIP wpisują pozostali podatnicy.
+Numer obrębu należy podać wraz z numerem arkusza mapy ewidencyjnej w przypadku, gdy działki numerowane są w ramach arkusza mapy.
+Należy podać z dokładnością do czterech miejsc po przecinku.
+Należy podać jedną z form władania: własność, użytkowanie wieczyste, posiadanie samoistne, posiadanie zależne lub posiadanie bez tytułu prawnego.
+Należy podać jednostkę redakcyjną z ustawy lub uchwały rady gminy.
+
+Nr obrębu
+(arkusza
+mapy)2)
+
+– 5 –
+
+Nr księgi wieczystej
+(zbioru dokumentów)
+
+Położenie (adres, w tym dzielnica)
+
+└────┴────┴────┘
+
+3. Nr załącznika
+
+Załącznik nr 2
+
+Dziennik Ustaw
+
+B. DANE O POSZCZEGÓLNYCH PRZEDMIOTACH OPODATKOWANIA PODLEGAJĄCYCH OPODATKOWANIU
+
+4. Nazwisko
+
+2. Nr dokumentu
+
+ZAŁĄCZNIK DO INFORMACJI O GRUNTACH
+
+A. DANE PODATNIKA WSKAZANEGO W CZĘŚCI C.1 INFORMACJI IR-1
+
+ZIR-1
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+1. Identyfikator podatkowy NIP/numer PESEL (niepotrzebne skreślić)1)
+
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+Załącznik nr 2
+
+Poz. 1105
+
+Nr obrębu
+(arkusza
+mapy)2)
+
+Nr działki
+
+Powierzchnia
+w ha3)
+
+Rodzaj
+użytku
+
+Klasa
+użytku
+
+Forma
+Podstawa prawna ulgi5)
+władania4)
+
+– 6 –
+
+ZIR-1(1)
+
+Nr księgi wieczystej
+(zbioru dokumentów)
+
+Położenie (adres, w tym dzielnica)
+
+Dziennik Ustaw
+
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+Poz. 1105
+
+- DANE O PRZEDMIOTACH OPODATKOWANIA
+ZWOLNIONYCH Z OPODATKOWANIA
+
+5. Pierwsze imię
+
+Nr obrębu
+(arkusza
+mapy)2)
+
+Nr działki
+
+Powierzchnia
+w ha3)
+
+Rodzaj
+użytku
+
+Klasa użytku
+
+Podstawa prawna zwolnienia4)
+
+– 7 –
+
+ZIR-2(1)
+
+Numer PESEL wpisują podatnicy będący osobami fizycznymi objętymi rejestrem PESEL, nieprowadzący działalności gospodarczej lub niebędący zarejestrowanymi podatnikami podatku od towarów i usług.
+Identyfikator podatkowy NIP wpisują pozostali podatnicy.
+Numer obrębu należy podać wraz z numerem arkusza mapy ewidencyjnej w przypadku, gdy działki numerowane są w ramach arkusza mapy.
+Należy podać z dokładnością do czterech miejsc po przecinku.
+Należy podać jednostkę redakcyjną z ustawy lub uchwały rady gminy.
+
+Nr księgi wieczystej
+(zbioru dokumentów)
+
+Położenie (adres, w tym dzielnica)
+
+└────┴────┴────┘
+
+3. Nr załącznika
+
+Załącznik nr 3
+
+Dziennik Ustaw
+
+B. DANE O POSZCZEGÓLNYCH PRZEDMIOTACH OPODATKOWANIA ZWOLNIONYCH Z OPODATKOWANIA
+
+4. Nazwisko
+
+2. Nr dokumentu
+
+ZAŁĄCZNIK DO INFORMACJI O GRUNTACH
+
+A. DANE PODATNIKA WSKAZANEGO W CZĘŚCI C.1 INFORMACJI IR-1
+
+ZIR-2
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+1. Identyfikator podatkowy NIP/numer PESEL (niepotrzebne skreślić)1)
+
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+Załącznik nr 3
+
+Poz. 1105
+
+Nr działki
+
+Powierzchnia gruntów
+w ha3)
+
+Rodzaj
+użytku
+
+Klasa użytku
+
+Podstawa prawna zwolnienia4)
+
+– 8 –
+
+ZIR-2(1)
+
+Nr obrębu
+(arkusza
+mapy)2)
+
+Dziennik Ustaw
+
+Nr księgi wieczystej
+(zbioru dokumentów)
+
+Położenie (adres, w tym dzielnica)
+
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+Poz. 1105
+
+Dziennik Ustaw
+
+– 9 –
+
+Poz. 1105
+Załącznik nr 4
+Załącznik nr 4
+
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+1. Identyfikator podatkowy NIP/numer PESEL (niepotrzebne skreślić)1)
+
+2. Nr dokumentu
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+ZIR-3
+ZAŁĄCZNIK DO INFORMACJI O GRUNTACH
+- DANE POZOSTAŁYCH PODATNIKÓW
+A. DANE PODATNIKA WSKAZANEGO W CZĘŚCI C.1 INFORMACJI IR-1
+3. Nazwisko
+
+4. Pierwsze imię
+
+B. DANE IDENTYFIKACYJNE PODATNIKA WSKAZANEGO W CZĘŚCI I.2 INFORMACJI IR-1
+5. Nazwisko
+
+6. Pierwsze imię
+
+7. Identyfikator podatkowy NIP1)
+
+8. Numer PESEL1)
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+9. Identyfikator REGON (w przypadku osób fizycznych REGON podaje się, o ile został nadany)
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+Pola 10, 11, 12 wypełnia osoba fizyczna w przypadku, gdy numer PESEL nie został nadany.
+10. Data urodzenia (dzień-miesiąc-rok)
+
+11. Imię ojca
+
+12. Imię matki
+
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+B.1. ADRES ZAMIESZKANIA
+13. Kraj
+
+14. Województwo
+
+16. Gmina
+
+15. Powiat
+
+17. Ulica
+
+18. Nr domu
+
+20. Miejscowość
+
+19. Nr lokalu
+
+21. Kod pocztowy
+
+B.2. ADRES DO DORĘCZEŃ Należy wypełnić tylko wówczas, gdy adres do doręczeń jest inny niż w części B.1.
+22. Kraj
+
+23. Województwo
+
+25. Gmina
+
+24. Powiat
+
+26. Ulica
+
+27. Nr domu
+
+29. Miejscowość
+
+28. Nr lokalu
+
+30. Kod pocztowy
+
+C. DANE IDENTYFIKACYJNE PODATNIKA WSKAZANEGO W CZĘŚCI I.3 INFORMACJI IR-1
+31. Nazwisko
+
+32. Pierwsze imię
+
+33. Identyfikator podatkowy NIP1)
+
+34. Numer PESEL1)
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+35. Identyfikator REGON (w przypadku osób fizycznych REGON podaje się, o ile został nadany)
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+Pola 36, 37, 38 wypełnia osoba fizyczna w przypadku, gdy numer PESEL nie został nadany.
+36. Data urodzenia (dzień-miesiąc-rok)
+
+37. Imię ojca
+
+38. Imię matki
+
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+C.1. ADRES ZAMIESZKANIA
+39. Kraj
+42. Gmina
+46. Miejscowość
+
+40. Województwo
+
+41. Powiat
+
+43. Ulica
+
+44. Nr domu
+
+45. Nr lokalu
+
+47. Kod pocztowy
+
+ZIR-3(1)
+
+Dziennik Ustaw
+
+– 10 –
+
+Poz. 1105
+
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+C.2. ADRES DO DORĘCZEŃ Należy wypełnić tylko wówczas, gdy adres do doręczeń jest inny niż w części C.1.
+48. Kraj
+
+49. Województwo
+
+51. Gmina
+
+52. Ulica
+
+55. Miejscowość
+
+50. Powiat
+53. Nr domu
+
+54. Nr lokalu
+
+56. Kod pocztowy
+
+Numer PESEL wpisują podatnicy będący osobami fizycznymi objętymi rejestrem PESEL, nieprowadzący działalności gospodarczej lub niebędący
+zarejestrowanymi podatnikami podatku od towarów i usług. Identyfikator podatkowy NIP wpisują pozostali podatnicy.
+
+ZIR-3(1)
+
+Dziennik Ustaw
+
+– 11 –
+
+Poz. 1105
+Załącznik nr 5
+
+WYPEŁNIĆ DUŻYMI DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+1. Identyfikator podatkowy NIP/numer PESEL (niepotrzebne skreślić)1)
+
+2. Nr dokumentu
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+DR-1
+DEKLARACJA NA PODATEK ROLNY
+NA ROK
+Podstawa prawna:
+
+3. Rok
+└────┴────┴────┴────┘
+
+Art. 6a ust. 8, 9 i 10 ustawy z dnia 15 listopada 1984 r. o podatku rolnym (Dz. U. z 2017 r. poz. 1892, z późn. zm.), zwanej
+dalej „ustawą”.
+Osoby prawne, jednostki organizacyjne, w tym spółki, nieposiadające osobowości prawnej, jednostki organizacyjne Krajowego
+Ośrodka Wsparcia Rolnictwa, a także jednostki organizacyjne Lasów Państwowych, będące właścicielami gruntów,
+posiadaczami samoistnymi gruntów, użytkownikami wieczystymi gruntów, posiadaczami gruntów stanowiących własność
+Skarbu Państwa lub jednostki samorządu terytorialnego oraz osoby fizyczne będące współwłaścicielami lub
+współposiadaczami gruntów z osobami prawnymi lub z jednostkami organizacyjnymi, w tym spółkami, nieposiadającymi
+osobowości prawnej.
+Do dnia 15 stycznia danego roku podatkowego lub w terminie 14 dni od dnia zaistnienia okoliczności uzasadniających
+powstanie obowiązku podatkowego lub od dnia zaistnienia zmian mających wpływ na wysokość opodatkowania, o których
+mowa w art. 6a ust. 4 ustawy.
+Organ podatkowy właściwy ze względu na miejsce położenia przedmiotów opodatkowania.
+
+Składający:
+
+Termin składania:
+Miejsce składania:
+
+A. MIEJSCE I CEL SKŁADANIA DEKLARACJI2)
+4. Nazwa i adres siedziby organu podatkowego
+5. Cel złożenia formularza (zaznaczyć właściwy kwadrat):
+
+❑1. złożenie deklaracji
+
+❑2. korekta deklaracji
+
+6. Okres – od którego deklaracja obowiązuje
+(miesiąc) └────┴────┘
+
+B. PODMIOT ZOBOWIĄZANY DO ZŁOŻENIA DEKLARACJI
+7. Rodzaj podmiotu (zaznaczyć właściwy kwadrat):
+
+❑1. właściciel, użytkownik wieczysty lub posiadacz ❑2. współwłaściciel, współużytkownik wieczysty lub współposiadacz
+
+C. DANE PODATNIKA
+
+* - dotyczy podatnika niebędącego osobą fizyczną ** - dotyczy podatnika będącego osobą fizyczną
+
+C.1. DANE IDENTYFIKACYJNE
+8. Rodzaj podatnika (zaznaczyć właściwy kwadrat):
+
+❑ 2. osoba prawna
+
+1. osoba fizyczna
+9. Nazwa pełna * / Nazwisko **
+
+❑ 3. jednostka organizacyjna, w tym spółka, nieposiadająca osobowości prawnej
+10. Nazwa skrócona * / Pierwsze imię**
+
+11. Identyfikator REGON (w przypadku osób fizycznych REGON podaje się, o ile został nadany)
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+Pola 12, 13, 14 wypełnia osoba fizyczna w przypadku, gdy numer PESEL nie został nadany.
+12. Data urodzenia (dzień - miesiąc - rok)
+
+13. Imię ojca
+
+14. Imię matki
+
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+C.2. ADRES SIEDZIBY * / ADRES ZAMIESZKANIA **
+15. Kraj
+18. Gmina
+
+16. Województwo
+
+17. Powiat
+
+19. Ulica
+
+22. Miejscowość
+
+20. Nr domu
+
+21. Nr lokalu
+
+23. Kod pocztowy
+
+C.3. ADRES DO DORĘCZEŃ Należy wypełnić tylko wówczas, gdy adres do doręczeń jest inny niż w części C.2.
+24. Kraj
+27. Gmina
+31. Miejscowość
+
+25. Województwo
+
+26. Powiat
+
+28. Ulica
+
+29. Nr domu
+
+30. Nr lokalu
+
+32. Kod pocztowy
+
+DR-1(1)
+
+Dziennik Ustaw
+
+– 12 –
+
+Poz. 1105
+
+WYPEŁNIĆ DUŻYMI DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+D. OŚWIADCZENIE O POSIADANIU GOSPODARSTWA ROLNEGO4)
+33. Oświadczenie (zaznaczyć właściwy kwadrat):
+
+❑1. posiadam gospodarstwo rolne
+
+❑2. nie posiadam gospodarstwa rolnego
+
+E. DANE O UŻYTKACH ROLNYCH STANOWIĄCYCH GOSPODARSTWO ROLNE PODLEGAJĄCYCH OPODATKOWANIU
+E.1. GRUNTY ORNE
+Powierzchnia w ha5)
+
+Klasa
+
+IIIa
+IIIb
+
+Powierzchnia w ha przeliczeniowych5)
+
+Przelicznik
+
+E.2. ŁĄKI I PASTWISKA
+Powierzchnia w ha5)
+
+Klasa
+
+Powierzchnia w ha przeliczeniowych5)
+
+Przelicznik
+
+E.3. SADY
+Powierzchnia w ha5)
+
+Klasa
+
+III, IIIa
+IIIb
+IV, IVa
+
+Powierzchnia w ha przeliczeniowych5)
+
+Przelicznik
+
+E.4. GRUNTY POD STAWAMI ZARYBIONYMI - łososiem, trocią, głowacicą, palią i pstrągiem,
+GRUNTY ROLNE ZABUDOWANE oraz UŻYTKI ROLNE O NIEUSTALONYM PRZELICZNIKU
+POWIERZCHNI
+Powierzchnia w ha5)
+
+DR-1(1)
+
+Powierzchnia w ha przeliczeniowych5)
+
+Przelicznik
+
+1,00
+
+Dziennik Ustaw
+
+– 13 –
+
+Poz. 1105
+
+WYPEŁNIĆ DUŻYMI DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+E.5. GRUNTY POD STAWAMI ZARYBIONYMI - innymi gatunkami ryb, GRUNTY POD STAWAMI
+NIEZARYBIONYMI, GRUNTY POD ROWAMI
+Powierzchnia w ha5)
+
+Powierzchnia w ha przeliczeniowych5)
+
+Przelicznik
+
+0,20
+
+E.6. ŁĄCZNA POWIERZCHNIA UŻYTKÓW ROLNYCH STANOWIĄCYCH GOSPODARSTWO
+ROLNE5)
+88. Powierzchnia w ha (suma z części od E.1 do E.5 kol. a)
+
+89. Powierzchnia w ha przeliczeniowych (suma z części od E.1 do E.5 kol. c)
+
+F. DANE O UŻYTKACH ROLNYCH NIESTANOWIĄCYCH GOSPODARSTWA ROLNEGO PODLEGAJĄCYCH OPODATKOWANIU
+Powierzchnia w ha5)
+
+G. WYSOKOŚĆ ZOBOWIĄZANIA PODATKOWEGO I RAT PODATKU
+Podstawa opodatkowania5)
+W przypadku użytków rolnych stanowiących gospodarstwo rolne podać
+powierzchnię z poz. 89, w przypadku użytków rolnych niestanowiących
+gospodarstwa rolnego należy podać powierzchnię z poz. 90.
+Stawka podatku
+
+Kwota podatku, za okres którego dotyczy deklaracja6)
+
+Kwota przysługującej ulgi w podatku rolnym, za okres którego dotyczy
+deklaracja
+
+Kwota podatku za miesiące nieobjęte deklaracją7)
+
+Jeżeli w poz. 5 zaznaczono kwadrat nr 1, należy wpisać 0.
+Kwota przysługującej ulgi w podatku rolnym, za miesiące nieobjęte
+deklaracją
+Jeżeli w poz. 5 zaznaczono kwadrat nr 1, należy wpisać 0.
+Wysokość zobowiązania podatkowego8)
+Suma kwot z poz. 93 i 95 pomniejszona o sumę kwot z poz. 94 i 96
+(po zaokrągleniu do pełnych złotych).
+
+Suma kwot z poz. od 98 do 101 musi być równa kwocie z poz. 97 . W przypadku korekty deklaracji raty, które nie zostały objęte korektą,
+pozostają bez zmian.
+Kwota I raty
+
+Kwota III raty
+
+100.
+
+Kwota II raty
+
+Kwota IV raty
+
+101.
+
+H. INFORMACJA O ZAŁĄCZNIKACH Deklarację należy składać wraz z odpowiednimi załącznikami, które stanowią jej integralną
+część.
+
+102. Liczba załączników ZDR-1
+
+103. Liczba załączników ZDR-2
+
+└────┴────┴────┘
+
+└────┴────┴────┘
+
+I. KONTAKT DO OSOBY ODPOWIEDZIALNEJ ZA SPORZĄDZENIE DEKLARACJI
+I DODATKOWE INFORMACJE
+Podanie informacji w części I nie jest obowiązkowe.
+104. Telefon
+
+105. E-mail
+
+106. Inne (np. określenie zdarzenia powodującego obowiązek złożenia deklaracji, wskazanie gmin, na terenie których położone są użytki rolne stanowiące
+gospodarstwo rolne)
+
+J. PODPIS PODATNIKA I OSÓB REPREZENTUJĄCYCH PODATNIKA
+J.1. PODPIS PODATNIKA
+107. Pierwsze imię
+
+108. Nazwisko
+
+109. Data wypełnienia (dzień - miesiąc - rok)
+
+110. Podpis podatnika
+
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+DR-1(1)
+
+Dziennik Ustaw
+
+– 14 –
+
+Poz. 1105
+
+WYPEŁNIĆ DUŻYMI DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+J.2. PODPISY OSÓB REPREZENTUJĄCYCH PODATNIKA
+111. Pierwsze imię
+
+112. Nazwisko
+
+113. Data wypełnienia (dzień - miesiąc - rok)
+
+114. Podpis osoby reprezentującej podatnika
+
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+115. Pierwsze imię
+
+116. Nazwisko
+
+117. Data wypełnienia (dzień - miesiąc - rok)
+
+118. Podpis osoby reprezentującej podatnika
+
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+
+K. ADNOTACJE ORGANU PODATKOWEGO
+119. Uwagi organu podatkowego
+
+Objaśnienia
+
+Numer PESEL wpisują podatnicy będący osobami fizycznymi objętymi rejestrem PESEL, nieprowadzący działalności gospodarczej lub
+niebędący zarejestrowanymi podatnikami podatku od towarów i usług. Identyfikator podatkowy NIP wpisują pozostali podatnicy.
+Z wyjątkiem poz. 5 kwadrat 1, ilekroć jest mowa o deklaracji, rozumie się przez to również korektę deklaracji.
+Zgodnie z przepisami Ordynacji podatkowej.
+Za gospodarstwo rolne uważa się obszar gruntów sklasyfikowanych w ewidencji gruntów i budynków jako użytki rolne, z wyjątkiem
+gruntów zajętych na prowadzenie działalności gospodarczej innej niż działalność rolnicza, o łącznej powierzchni przekraczającej 1 ha lub
+1ha przeliczeniowy, stanowiących własność lub znajdujących się w posiadaniu osoby fizycznej, osoby prawnej albo jednostki
+organizacyjnej, w tym spółki, nieposiadającej osobowości prawnej.
+Należy podać z dokładnością do czterech miejsc po przecinku.
+Kwotę podatku należy obliczyć, mnożąc podstawę opodatkowania przez stawkę podatku, proporcjonalnie do liczby miesięcy, których
+dotyczy deklaracja.
+W przypadku korekty deklaracji należy wpisać sumę miesięcznych kwot podatku za miesiące nieobjęte składaną korektą deklaracji.
+Kwotę podatku (rat podatku) zaokrągla się do pełnych złotych, w ten sposób, że końcówki kwot wynoszące mniej niż 50 groszy pomija
+się, a końcówki kwot wynoszące 50 i więcej groszy podwyższa się do pełnych złotych.
+W ostatniej racie następuje wyrównanie do kwoty zobowiązania podatkowego (poz. 97).
+Obliczony w deklaracji podatek należy wpłacać w ratach proporcjonalnych do czasu trwania obowiązku podatkowego w terminach:
+do dnia 15 marca, 15 maja, 15 września i 15 listopada.
+W przypadku gdy kwota podatku nie przekracza 100 zł, podatek jest płatny jednorazowo w terminie płatności pierwszej raty.
+
+Pouczenia
+W przypadku niewpłacenia w obowiązujących terminach zobowiązania podatkowego lub raty podatku lub wpłacenia ich w niepełnej wysokości
+niniejsza deklaracja stanowi podstawę do wystawienia tytułu wykonawczego, zgodnie z przepisami ustawy o postępowaniu egzekucyjnym
+w administracji.
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie podatku na uszczuplenie grozi odpowiedzialność przewidziana w Kodeksie karnym
+skarbowym.
+
+DR-1(1)
+
+- DANE O PRZEDMIOTACH OPODATKOWANIA
+PODLEGAJĄCYCH OPODATKOWANIU
+
+* - dotyczy podatnika niebędącego osobą fizyczną
+
+5. Nazwa skrócona * / Pierwsze imię **
+
+** - dotyczy podatnika będącego osobą fizyczną
+
+Nr działki
+
+Powierzchnia
+w ha3)
+
+Rodzaj
+użytku
+
+Klasa
+użytku
+
+Forma
+władania4)
+
+Podstawa prawna ulgi5)
+
+ZDR-1(1)
+
+Numer PESEL wpisują podatnicy będący osobami fizycznymi objętymi rejestrem PESEL, nieprowadzący działalności gospodarczej lub niebędący zarejestrowanymi podatnikami podatku od towarów i usług.
+Identyfikator podatkowy NIP wpisują pozostali podatnicy.
+Numer obrębu należy podać wraz z numerem arkusza mapy ewidencyjnej w przypadku, gdy działki numerowane są w ramach arkusza mapy.
+Należy podać z dokładnością do czterech miejsc po przecinku.
+Należy podać jedną z form władania: własność, użytkowanie wieczyste, posiadanie samoistne, posiadanie zależne lub posiadanie bez tytułu prawnego.
+Należy podać jednostkę redakcyjną z ustawy lub uchwały rady gminy.
+
+Nr obrębu
+(arkusza
+mapy)2)
+
+– 15 –
+
+Nr księgi wieczystej
+(zbioru dokumentów)
+
+Położenie (adres, w tym dzielnica)
+
+└────┴────┴────┘
+
+3. Nr załącznika
+
+Załącznik nr 6
+
+Dziennik Ustaw
+
+B. DANE O POSZCZEGÓLNYCH PRZEDMIOTACH OPODATKOWANIA PODLEGAJĄCYCH OPODATKOWANIU
+
+4. Nazwa pełna * / Nazwisko **
+
+2. Nr dokumentu
+
+ZAŁĄCZNIK DO DEKLARACJI NA PODATEK ROLNY
+
+A. DANE PODATNIKA WSKAZANEGO W CZĘŚCI C.1 DEKLARACJI DR-1
+
+ZDR-1
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+1. Identyfikator podatkowy NIP/numer PESEL (niepotrzebne skreślić)1)
+
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+Załącznik nr 6
+
+Poz. 1105
+
+Nr obrębu
+(arkusza
+mapy)2)
+
+Nr działki
+
+Powierzchnia
+w ha3)
+
+Rodzaj
+użytku
+
+Klasa
+użytku
+
+Forma
+władania4)
+
+Podstawa prawna ulgi5)
+
+– 16 –
+
+ZDR-1(1)
+
+Nr księgi wieczystej
+(zbioru dokumentów)
+
+Położenie (adres, w tym dzielnica)
+
+Dziennik Ustaw
+
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+Poz. 1105
+
+- DANE O PRZEDMIOTACH OPODATKOWANIA
+ZWOLNIONYCH Z OPODATKOWANIA
+
+* - dotyczy podatnika niebędącego osobą fizyczną
+
+5. Nazwa skrócona * / Pierwsze imię **
+
+** - dotyczy podatnika będącego osobą fizyczną
+
+Nr obrębu
+(arkusza
+mapy)2)
+
+Nr działki
+
+Powierzchnia
+w ha3)
+
+Rodzaj użytku
+
+Klasa użytku
+
+Podstawa prawna zwolnienia4)
+
+– 17 –
+
+ZDR-2(1)
+
+Numer PESEL wpisują podatnicy będący osobami fizycznymi objętymi rejestrem PESEL, nieprowadzący działalności gospodarczej lub niebędący zarejestrowanymi podatnikami podatku od towarów i usług.
+Identyfikator podatkowy NIP wpisują pozostali podatnicy.
+Numer obrębu należy podać wraz z numerem arkusza mapy ewidencyjnej w przypadku, gdy działki numerowane są w ramach arkusza mapy.
+Należy podać z dokładnością do czterech miejsc po przecinku.
+Należy podać jednostkę redakcyjną z ustawy lub uchwały rady gminy.
+
+Nr księgi wieczystej
+(zbioru dokumentów)
+
+Położenie (adres, w tym dzielnica)
+
+└────┴────┴────┘
+
+3. Nr załącznika
+
+Załącznik nr 7
+
+Dziennik Ustaw
+
+B. DANE O POSZCZEGÓLNYCH PRZEDMIOTACH OPODATKOWANIA ZWOLNIONYCH Z OPODATKOWANIA
+
+4. Nazwa pełna * / Nazwisko **
+
+2. Nr dokumentu
+
+ZAŁĄCZNIK DO DEKLARACJI NA PODATEK ROLNY
+
+A. DANE PODATNIKA WSKAZANEGO W CZĘŚCI C.1 DEKLARACJI DR-1
+
+ZDR-2
+
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+
+1. Identyfikator podatkowy NIP/numer PESEL (niepotrzebne skreślić)1)
+
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+Załącznik nr 7
+
+Poz. 1105
+
+Nr obrębu
+(arkusza
+mapy)2)
+
+Nr działki
+
+Powierzchnia
+w ha3)
+
+Rodzaj użytku
+
+Klasa użytku
+
+Podstawa prawna zwolnienia4)
+
+– 18 –
+
+ZDR-2(1)
+
+Nr księgi wieczystej
+(zbioru dokumentów)
+
+Położenie (adres, w tym dzielnica)
+
+Dziennik Ustaw
+
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+Poz. 1105

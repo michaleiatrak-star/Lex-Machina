@@ -1,0 +1,187 @@
+ŹRÓDŁO: Dz.U. 2026 poz. 1583 (ELI DU/2026/1583) - zmiana; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2026/1583/text.pdf
+SHA-256 PDF: 3808116c957116ad93e8817dfc654d6dee1972535308dde0e0b2022eb1103934
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2026/1583; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 30 listopada 2026 r.
+Poz. 1583
+
+RO ZPO RZ ĄD Z E N I E
+M IN I S TR A INF RA S T R UK TU RY 1)
+z dnia 18 listopada 2026 r.
+zmieniające rozporządzenie w sprawie szczegółowych czynności organów w sprawach związanych
+z dopuszczeniem pojazdu do ruchu oraz wzorów dokumentów w tych sprawach
+Na podstawie art. 76 ust. 1 pkt 3 ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym (Dz. U. z 2024 r.
+poz. 1251, z późn. zm.2)) zarządza się, co następuje:
+§ 1. W rozporządzeniu Ministra Infrastruktury z dnia 31 sierpnia 2022 r. w sprawie szczegółowych czynności organów
+w sprawach związanych z dopuszczeniem pojazdu do ruchu oraz wzorów dokumentów w tych sprawach (Dz. U. poz. 1849,
+z 2023 r. poz. 1208 i 2685, z 2024 r. poz. 1972 oraz z 2026 r. poz. 998) wprowadza się następujące zmiany:
+
+w § 1 pkt 12 otrzymuje brzmienie:
+„12) systemie teleinformatycznym rejestracji – rozumie się przez to system teleinformatyczny zapewniany przez wytwórcę dowodów rejestracyjnych, o którym mowa w art. 75e ust. 1 ustawy, za pomocą którego organ rejestrujący
+wprowadza dane do centralnej ewidencji pojazdów oraz składa zamówienia, o których mowa w przepisach wydanych na podstawie art. 76 ust. 1 pkt 1 lit. b ustawy;”;
+
+w § 2 w ust. 1 po wyrazach „prowadzi rejestrację” dodaje się wyrazy „ , w tym obsługę wniosków o rejestrację złożonych w sposób, o którym mowa w art. 73 ust. 1ab ustawy, oraz za pośrednictwem adresu do doręczeń elektronicznych
+w rozumieniu art. 2 pkt 1 ustawy z dnia 18 listopada 2020 r. o doręczeniach elektronicznych (Dz. U. z 2026 r. poz. 3
+i 507),”;
+
+po § 3 dodaje się § 3a w brzmieniu:
+„§ 3a. 1. W przypadku gdy dane pojazdu w bazie danych państwa członkowskiego, w którym pojazd był wcześniej zarejestrowany, są dostępne i zgodne z danymi zamieszczonymi w dokumentach, o których mowa w art. 72 ust. 1
+i 1b–3 ustawy, organ rejestrujący dokonuje czasowej rejestracji pojazdu.
+2. W przypadku gdy dane pojazdu w bazie danych państwa członkowskiego, w którym pojazd był wcześniej zarejestrowany, są niedostępne, niepełne lub niezgodne z danymi zamieszczonymi w dokumentach, o których mowa
+w art. 72 ust. 1 i 1b–3 ustawy, organ rejestrujący może dokonać czasowej rejestracji pojazdu, a w razie konieczności
+stosuje art. 73b ust. 7 ustawy.”;
+
+w § 12:
+
+ust. 1 otrzymuje brzmienie:
+„1. Dokumenty przedstawione do rejestracji lub wyrejestrowania, których zgodnie z rozporządzeniem nie
+zwraca się właścicielowi pojazdu, organ rejestrujący zatrzymuje i tworzy indywidualne teczki, które przechowuje
+się według numerów rejestracyjnych pojazdów.”,
+
+Minister Infrastruktury kieruje działem administracji rządowej – transport, na podstawie § 1 ust. 2 pkt 3 rozporządzenia Prezesa Rady
+Ministrów z dnia 18 grudnia 2023 r. w sprawie szczegółowego zakresu działania Ministra Infrastruktury (Dz. U. poz. 2725).
+Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 820, 1006, 1676, 1734, 1843 i 1872 oraz
+z 2026 r. poz. 180, 875, 982, 1073 i 1466.
+
+Dziennik Ustaw
+
+Poz. 1583
+
+b) po ust. 1 dodaje się ust. 1a–1d w brzmieniu:
+„1a. Do indywidualnej teczki dołącza się również:
+
+kserokopie dokumentów przedstawionych do rejestracji pojazdu, wykonane zgodnie z § 1 ust. 11 pkt 5, ust. 13
+pkt 4 i 6, ust. 15 pkt 2 i 3, ust. 16 pkt 2, § 2 ust. 1 pkt 1, ust. 7a pkt 2 lit. b i d, § 4 ust. 3 pkt 1, § 6 ust. 3 pkt 1,
+4 i 5, ust. 4 pkt 1, ust. 5 pkt 1 i 2 załącznika nr 1 do rozporządzenia;
+
+wydruk dokumentu utrwalonego w postaci elektronicznej, o którym mowa w art. 73 ust. 1af ustawy.
+1b. Do indywidualnej teczki nie dołącza się wydruków:
+
+wniosków o rejestrację pojazdu złożonych w sposób wskazany w art. 73 ust. 1ab ustawy;
+
+dokumentów w postaci elektronicznej przedstawionych do rejestracji;
+
+cyfrowych odwzorowań dokumentów, o których mowa w ust. 5a;
+
+cyfrowych odwzorowań dokumentów dołączonych do wniosku złożonego w sposób wskazany w art. 73
+ust. 1ab pkt 1 ustawy;
+
+zdjęć dotychczasowego dowodu rejestracyjnego;
+
+pism sporządzonych w związku z prowadzonym postępowaniem, w tym decyzji organu rejestrującego, które
+zostały podpisane elektronicznie.
+
+1c. Dokumenty, o których mowa w ust. 1b, są przechowywane w systemie teleinformatycznym rejestracji
+odpowiednio do wniosku złożonego w sposób wskazany w art. 73 ust. 1ab ustawy oraz nadanego numeru rejestracyjnego.
+1d. Dokumenty określone w ust. 1–1b stanowią akta pojazdu.”,
+
+ust. 2 otrzymuje brzmienie:
+„2. Dla dokumentów, o których mowa w ust. 1 i 1a, organ rejestrujący może prowadzić archiwizację elektroniczną zgodnie z przepisami wydanymi na podstawie art. 5 ust. 2b ustawy z dnia 14 lipca 1983 r. o narodowym
+zasobie archiwalnym i archiwach (Dz. U. z 2026 r. poz. 1519) – w takim przypadku w indywidualnej teczce gromadzi się tylko dokumenty, które nie są zwracane właścicielowi pojazdu.”,
+
+d) w ust. 4 wyraz „prowadzi” zastępuje się wyrazami „może prowadzić”,
+
+po ust. 5 dodaje się ust. 5a i 5b w brzmieniu:
+„5a. Organ rejestrujący, jeżeli ma możliwości techniczne i sprzętowe, wykonuje cyfrowe odwzorowania dokumentów zamiast ich kserokopii, których obowiązek wykonania wynika z przepisów rozporządzenia, i przechowuje
+je w systemie teleinformatycznym rejestracji odpowiednio do wniosku o rejestrację pojazdu oraz nadanego numeru
+rejestracyjnego. Cyfrowe odwzorowania dokumentów organ wprowadza również do centralnej ewidencji pojazdów
+zgodnie z § 7.
+5b. W przypadku wykonania przez organ rejestrujący cyfrowych odwzorowań dokumentów, o których mowa
+w ust. 5a, odwzorowania te stanowią potwierdzenie zgodności kopii dokumentów dołączonych do wniosku o rejestrację pojazdu z ich oryginałami.”,
+
+w ust. 7 cyfrę „5” zastępuje się liczbą „10”;
+
+w § 17 po ust. 1 dodaje się ust. 1a w brzmieniu:
+„1a. W przypadku awarii, o której mowa w ust. 1, organ rejestrujący przyjmuje wniosek o rejestrację pojazdu,
+o którym mowa w art. 73 ust. 1 ustawy, na formularzu, którego wzór jest określony w załączniku nr 1 do rozporządzenia o rejestracji pojazdów.”;
+
+w załączniku nr 1 do rozporządzenia:
+
+w § 1:
+– w ust. 1:
+– – pkt 1 otrzymuje brzmienie:
+
+odpowiednio:
+
+pobiera wniosek, o którym mowa w art. 73 ust. 1ab pkt 1 ustawy, udostępniony w systemie teleinformatycznym obsługującym centralną ewidencję pojazdów za pomocą systemu teleinformatycznego rejestracji,
+
+Dziennik Ustaw
+
+Poz. 1583
+
+b) wypełnia formularz zgodnie z art. 73 ust. 1ab pkt 2 ustawy w zakresie danych określonych
+w załączniku nr 1 do rozporządzenia o rejestracji pojazdów i przedstawia wnioskującemu do
+sprawdzenia zgodności zamieszczonych w nim danych i informacji oraz do podpisu w sposób
+określony w art. 73 ust. 1ac lub 1af ustawy,
+
+przyjmuje wniosek o rejestrację pojazdu w odniesieniu do pojazdów, o których mowa w art. 73
+ust. 2a i 4 ustawy
+
+– wraz z dołączonymi dokumentami, o których mowa w art. 72 ust. 1 i 1b–5 ustawy, uwzględniając
+warunki określone w rozporządzeniu o rejestracji pojazdów;”,
+– – po pkt 1 dodaje się pkt 1a i 1b w brzmieniu:
+„1a) sprawdza zgodność danych zawartych we wniosku o rejestrację pojazdu i dołączonych dokumentach
+dotyczących:
+
+właściciela pojazdu,
+
+b) pojazdu – cech identyfikacyjnych i danych technicznych;
+
+w przypadku wniosku o rejestrację pojazdu złożonego w sposób wskazany w art. 73 ust. 1ab pkt 1
+ustawy:
+
+sprawdza, czy do wniosku zostały dołączone cyfrowe odwzorowania wymaganych dokumentów albo ich postacie elektroniczne,
+
+b) może zweryfikować w systemie teleinformatycznym obsługującym centralną ewidencję pojazdów i za pomocą systemu teleinformatycznego rejestracji dokonanie określonych przepisami
+opłat, w przypadku gdy opłaty te zostały dokonane zgodnie z art. 3 ust. 1 pkt 7 ustawy z dnia
+26 maja 2023 r. o aplikacji mObywatel (Dz. U. z 2026 r. poz. 1232),
+
+wzywa właściciela pojazdu do przekazania do tego organu oryginałów wymaganych dokumentów oraz tablic (tablicy) rejestracyjnych, jeżeli jest to wymagane, oraz odbioru w tym organie
+pozwolenia czasowego, zalegalizowanych tablic (tablicy) rejestracyjnych, jeżeli jest to wymagane, informując i wyznaczając właścicielowi pojazdu termin przekazania i odbioru,
+
+d) weryfikuje cyfrowe odwzorowanie dokumentu, o którym mowa w art. 72 ust. 1 pkt 5 lub ust. 2a
+ustawy, dołączone do wniosku o rejestrację pojazdu złożonego w sposób wskazany w art. 73 ust. 1ab
+pkt 1 ustawy z okazanym oryginałem;”,
+– – pkt 9 otrzymuje brzmienie:
+
+wystawia w dwóch egzemplarzach decyzję o rejestracji pojazdu w formie papierowej albo może wystawić tę decyzję w formie elektronicznej i przekazać ją właścicielowi za pośrednictwem adresu do
+doręczeń elektronicznych w rozumieniu art. 2 pkt 1 ustawy z dnia 18 listopada 2020 r. o doręczeniach
+elektronicznych, z zachowaniem warunków określonych w ustawie z dnia 14 czerwca 1960 r. –
+Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691), z wykorzystaniem systemu
+teleinformatycznego rejestracji, informując właściciela pojazdu o obowiązku odebrania dowodu
+rejestracyjnego w terminie, o którym mowa w art. 74 ust. 2f ustawy,”,
+
+– – w pkt 12 lit. a otrzymuje brzmienie:
+„a) za pisemnym potwierdzeniem właściciela pojazdu w części „B” decyzji o rejestracji pojazdu określonej w załączniku nr 6 do rozporządzenia o rejestracji pojazdów, które może być złożone przy użyciu urządzenia, o którym mowa w art. 73 ust. 1ac ustawy – dowód rejestracyjny oraz jeden egzemplarz decyzji o rejestracji pojazdu, przy czym w przypadku przesłania na koszt odbiorcy przez organ
+rejestrujący dokumentów za pośrednictwem operatora pocztowego w rozumieniu art. 3 pkt 12 ustawy
+z dnia 23 listopada 2012 r. – Prawo pocztowe (Dz. U. z 2026 r. poz. 558) na adres właściciela pojazdu wskazany we wniosku o rejestrację pojazdu potwierdzenie odbioru stanowi równoważność wymaganego potwierdzenia właściciela, albo”,
+– w ust. 7 wyrazy „jeżeli organ rejestrujący otrzymał tę informację za pomocą systemu teleinformatycznego rejestracji, dołącza jej wydruk do akt pojazdu.” zastępuje się wyrazami „jeżeli organ rejestrujący otrzymał tę informację za pomocą systemu teleinformatycznego rejestracji, zachowuje ją w tym systemie.”,
+– w ust. 9 w pkt 7 lit. a otrzymuje brzmienie:
+„a) dowód rejestracyjny oraz jeden egzemplarz decyzji o rejestracji pojazdu w sposób określony w ust. 1 pkt 12
+lit. a albo”,
+– w ust. 13 w pkt 7 oraz w ust. 15 w pkt 4 po wyrazach „przepisy art.” dodaje się wyrazy „72a, art.”,
+
+Dziennik Ustaw
+
+Poz. 1583
+
+b) w § 2 w ust. 1:
+– w pkt 4 po wyrazach „oraz podpisu” dodaje się wyrazy „ ; podpis może być złożony przy użyciu urządzenia,
+o którym mowa w art. 73 ust. 1ac ustawy;”,
+– w pkt 8 lit. a otrzymuje brzmienie:
+„a) za pisemnym potwierdzeniem właściciela pojazdu w części „B” decyzji o czasowej rejestracji pojazdu
+określonej w załączniku nr 6 do rozporządzenia o rejestracji pojazdów, które może być złożone przy użyciu urządzenia, o którym mowa w art. 73 ust. 1ac ustawy – pozwolenie czasowe, zalegalizowane tablice
+(tablicę) rejestracyjne oraz jeden egzemplarz decyzji o czasowej rejestracji pojazdu, przy czym w przypadku przesłania na koszt odbiorcy przez organ rejestrujący dokumentów i tablic (tablicy) za pośrednictwem operatora pocztowego w rozumieniu art. 3 pkt 12 ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe na adres właściciela pojazdu wskazany we wniosku o rejestrację pojazdu potwierdzenie odbioru
+stanowi równoważność wymaganego potwierdzenia właściciela, albo”,
+
+w § 8:
+– w pkt 2 po wyrazach „tablice rejestracyjne” dodaje się wyrazy „w przypadku określonym w art. 79 ust. 1 pkt 4
+albo 5 ustawy”,
+– w pkt 3 po wyrazach „unieważnia dotychczasowy dowód rejestracyjny” dodaje się wyrazy „w przypadku określonym w art. 79 ust. 1 pkt 2, 4 albo 5 ustawy”.
+
+§ 2. Rozporządzenie wchodzi w życie z dniem 18 stycznia 2027 r.
+Minister Infrastruktury: wz. S. Bukowiec

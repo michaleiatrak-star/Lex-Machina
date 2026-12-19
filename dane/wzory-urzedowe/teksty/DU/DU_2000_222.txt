@@ -1,0 +1,156 @@
+ŹRÓDŁO: Dz.U. 2000 poz. 222 (ELI DU/2000/222) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2000/222/text.pdf
+SHA-256 PDF: 3d8d8cefd55c0e8157442617a6c52bcc92bbb04f39c530b135742376cb94ea6e
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2000/222; wzory_urzedowe.py sprawdz --online)
+
+Dziennik Ustaw Nr 17
+
+— 1094 —
+
+Poz. 222
+
+ROZPORZÑDZENIE MINISTRA SPRAW WEWN¢TRZNYCH I ADMINISTRACJI
+z dnia 6 marca 2000 r.
+w sprawie wzoru zg∏oszenia przywozu z zagranicy przez obywateli polskich broni i amunicji na w∏asne potrzeby oraz trybu przekazywania organom Policji informacji o przywozie broni i amunicji przez organy celne.
+Na podstawie art. 37 ust. 5 ustawy z dnia 21 maja
+1999 r. o broni i amunicji (Dz. U. Nr 53, poz. 549) zarzàdza si´, co nast´puje:
+
+polskiego przywozu z zagranicy broni i amunicji na
+w∏asne potrzeby, powiadamia w formie pisemnej w∏aÊciwy organ Policji o przywozie z zagranicy broni lub
+amunicji przez t´ osob´.
+
+§ 1. Ustala si´ wzór formularza zg∏oszenia, w∏aÊciwemu organowi celnemu, przywozu z zagranicy przez
+obywatela polskiego broni i amunicji na w∏asne potrzeby, stanowiàcy za∏àcznik do rozporzàdzenia.
+
+§ 3. Rozporzàdzenie wchodzi w ˝ycie z dniem
+20 marca 2000 r.
+
+§ 2. Organ celny niezw∏ocznie, lecz nie póêniej ni˝
+w terminie 2 dni od dnia zg∏oszenia przez obywatela
+
+Minister Spraw Wewn´trznych i Administracji:
+M. Biernacki
+
+Za∏àcznik do rozporzàdzenia Ministra
+Spraw Wewn´trznych i Administracji
+z dnia 6 marca 2000 r. (poz. 222)
+
+WZÓR ZG¸OSZENIA PRZYWOZU Z ZAGRANICY PRZEZ OBYWATELA POLSKIEGO
+BRONI I AMUNICJI NA W¸ASNE POTRZEBY
+piecz´ç nag∏ówkowa organu celnego
+
+miejscowoÊç i data
+
+Zg∏oszenie przywozu z zagranicy przez obywatela polskiego
+broni i amunicji na w∏asne potrzeby*
+Pan(i) ............................................................................................. ur. .............................................................................
+(imi´ i nazwisko)
+
+(data i miejsce)
+
+legitymujàcy(a) si´ paszportem ....................................................................................................... zamieszka∏y(a) na
+(seria i numer)
+
+terytorium Rzeczypospolitej Polskiej ..............................................................................................................................
+(adres zamieszkania)
+
+................................................................................ zg∏asza przywóz z ...........................................................................
+(paƒstwo nabycia)
+
+broni/amunicji.**
+Broƒ:
+
+rodzaj......................................................................................................................................................
+nazwa ........................................................................., marka ...............................................................
+kaliber ..........................................................., rok produkcji*** ...............................................................
+seria i numer ..........................................................................................................................................
+inne cechy identyfikacyjne .......................................................................................................................
+....................................................................................................................................................................
+magazynki (iloÊç) .....................................................................................................................................;
+
+Amunicja: rodzaj .........................................................................................................................................................
+kaliber ..........................................................................., iloÊç ............................................................... .
+Podstawa przywozu — zaÊwiadczenie konsula Rzeczypospolitej Polskiej w .............................................................
+z dnia .......................................................... .
+* Zg∏oszenie wype∏nia si´ dla jednej sztuki broni.
+** Niepotrzebne skreÊliç.
+*** Podaje si´ w przypadku, gdy jest znany.
+
+Dziennik Ustaw Nr 17
+
+— 1095 —
+
+Poz. 222 i 223
+
+POUCZENIE
+Osoba zg∏aszajàca, która nie posiada pozwolenia na broƒ, jest obowiàzana do niezw∏ocznego z∏o˝enia przywiezionej broni i amunicji do depozytu w∏aÊciwego organu celnego oraz wystàpienia w ciàgu 14 dni z wnioskiem
+o wydanie pozwolenia na broƒ — art. 37 ust. 3 ustawy z dnia 21 maja 1999 r. o broni i amunicji (Dz. U. Nr 53,
+poz. 549).
+
+........................................
+
+........................................
+
+(podpis zg∏aszajàcego)
+
+(podpis i piecz´ç
+funkcjonariusza celnego
+przyjmujàcego zg∏oszenie)
+
+ROZPORZÑDZENIE MINISTRA SPRAW WEWN¢TRZNYCH I ADMINISTRACJI
+z dnia 8 marca 2000 r.
+w sprawie szczegó∏owych zasad deponowania broni i amunicji oraz stawek odp∏atnoÊci za przechowywanie
+broni i amunicji w depozycie Policji lub organu celnego.
+Na podstawie art. 24 ustawy z dnia 21 maja 1999 r.
+o broni i amunicji (Dz. U. Nr 53, poz. 549) zarzàdza si´,
+co nast´puje:
+
+3. Jednostka deponujàca, na miesiàc przed terminem oceny stanu technicznego broni, informuje w∏aÊciciela o jego prawie do:
+
+§ 1. Broƒ i amunicja jest deponowana w komórce
+organizacyjnej organu Policji w∏aÊciwego w sprawach
+wydawania pozwoleƒ na broƒ lub jednostce organizacyjnej organu celnego w∏aÊciwej do przyj´cia broni do
+depozytu, zwanych dalej „jednostkà deponujàcà”.
+
+1) udzia∏u w dokonywaniu oceny stanu technicznego
+broni,
+
+§ 2. 1. Z czynnoÊci przyj´cia do depozytu broni
+i amunicji jednostka deponujàca sporzàdza protokó∏,
+do którego do∏àcza opini´ dotyczàcà stanu technicznego broni.
+2. Protokó∏, o którym mowa w ust. 1, jest sporzàdzany w dwóch egzemplarzach, z których jeden otrzymuje osoba sk∏adajàca broƒ i amunicj´ do depozytu,
+drugi — jednostka deponujàca.
+3. Wzór protoko∏u, o którym mowa w ust. 1, stanowi za∏àcznik nr 1 do rozporzàdzenia.
+§ 3. Broƒ i amunicj´ przyj´tà do depozytu jednostka deponujàca przechowuje w odpowiednio przystosowanym do tego celu pomieszczeniu, zwanym dalej
+„magazynem broni”, na zasadach okreÊlonych w przepisach dotyczàcych szczegó∏owych zasad i warunków
+przechowywania, noszenia oraz ewidencjonowania
+broni i amunicji.
+§ 4. Jednostka deponujàca prowadzi Ksià˝k´ ewidencji broni i amunicji, której wzór okreÊla za∏àcznik
+nr 2 do rozporzàdzenia.
+§ 5. 1. Jednostka deponujàca broƒ jest obowiàzana
+do konserwacji broni i przechowywania jej w sposób
+zapobiegajàcy pogorszeniu jej stanu technicznego.
+2. Oceny stanu technicznego broni znajdujàcej si´
+w depozycie dokonuje raz na trzy lata rusznikarz.
+
+2) zg∏oszenia udzia∏u przy dokonywaniu oceny stanu
+technicznego broni osoby innej ni˝ w∏aÊciciel, posiadajàcej udokumentowane kwalifikacje z zakresu
+rusznikarstwa.
+4. Niestawiennictwo w∏aÊciciela broni lub osoby,
+o której mowa w ust. 3 pkt 2, nie wstrzymuje wydania
+opinii przez rusznikarza powo∏anego przez jednostk´
+deponujàcà.
+§ 6. 1. Osoba, która z∏o˝y∏a broƒ do depozytu, ma
+prawo dost´pu do niej, w celu okazania osobom zainteresowanym jej nabyciem oraz w celu oceny stanu
+broni, po uzgodnieniu z jednostkà deponujàcà.
+2. Fakt udost´pnienia broni odnotowuje si´
+w Ksià˝ce ewidencji broni i amunicji.
+§ 7. Za przechowywanie broni i amunicji w depozycie pobierana jest op∏ata w wysokoÊci 1% op∏aty za wydanie pozwolenia na broƒ za dob´ przechowywania.
+§ 8. Op∏at´, o której mowa w § 7, wp∏aca si´ do kasy lub na rachunek bankowy jednostki deponujàcej,
+najpóêniej w dniu odbioru broni i amunicji z depozytu.
+§ 9. Rozporzàdzenie wchodzi w ˝ycie z dniem
+20 marca 2000 r.
+
+Minister Spraw Wewn´trznych i Administracji:
+M. Biernacki

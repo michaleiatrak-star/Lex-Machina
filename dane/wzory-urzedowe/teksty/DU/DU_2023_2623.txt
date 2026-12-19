@@ -1,0 +1,761 @@
+ŹRÓDŁO: Dz.U. 2023 poz. 2623 (ELI DU/2023/2623) - tekst jednolity; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2023/2623/text.pdf
+SHA-256 PDF: 39f1bbf1aa8314a427a629c3335e9edf46ac492e5c4187a98733e1a8b1dceae1
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2023/2623; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 4 grudnia 2023 r.
+Poz. 2623
+OBWIESZCZENIE
+MINISTRA KLIMATU I ŚRODOWISKA
+z dnia 9 listopada 2023 r.
+w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Klimatu i Środowiska w sprawie wzorów
+wniosków o wypłatę wyrównania i wzoru wniosku o rozliczenie wyrównań
+1. Na podstawie art. 16 ust. 3 ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych
+aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst rozporządzenia Ministra Klimatu i Środowiska z dnia 10 marca 2023 r. w sprawie wzorów wniosków o wypłatę wyrównania
+i wzoru wniosku o rozliczenie wyrównań (Dz. U. poz. 523), z uwzględnieniem zmiany wprowadzonej rozporządzeniem
+Ministra Klimatu i Środowiska z dnia 6 czerwca 2023 r. zmieniającym rozporządzenie w sprawie wzorów wniosków o wypłatę wyrównania i wzoru wniosku o rozliczenie wyrównań (Dz. U. poz. 1099).
+2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity rozporządzenia nie obejmuje § 2 rozporządzenia
+Ministra Klimatu i Środowiska z dnia 6 czerwca 2023 r. zmieniającego rozporządzenie w sprawie wzorów wniosków o wypłatę wyrównania i wzoru wniosku o rozliczenie wyrównań (Dz. U. poz. 1099), który stanowi:
+„§ 2. Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia.”.
+Minister Klimatu i Środowiska: wz. M. Golińska
+
+Dziennik Ustaw
+
+– 2 –
+
+Poz. 2623
+Załącznik do obwieszczenia Ministra Klimatu i Środowiska
+z dnia 9 listopada 2023 r. (Dz. U. poz. 2623)
+
+ROZPORZĄDZENIE
+MINISTRA KLIMATU I ŚRODOWISKA 1)
+z dnia 10 marca 2023 r.
+w sprawie wzorów wniosków o wypłatę wyrównania i wzoru wniosku o rozliczenie wyrównań
+Na podstawie art. 12d ustawy z dnia 15 września 2022 r. o szczególnych rozwiązaniach w zakresie niektórych źródeł
+ciepła w związku z sytuacją na rynku paliw (Dz. U. z 2023 r. poz. 1772 i 1693) zarządza się, co następuje:
+§ 1. Rozporządzenie określa wzór wniosku o:
+
+wypłatę wyrównania, o którym mowa w art. 12a ust. 1 ustawy z dnia 15 września 2022 r. o szczególnych rozwiązaniach w zakresie niektórych źródeł ciepła w związku z sytuacją na rynku paliw, zwanej dalej „ustawą”, stanowiącego
+załącznik nr 1 do rozporządzenia;
+
+wypłatę wyrównania, o którym mowa w art. 12c ust. 1 ustawy, stanowiącego załącznik nr 2 do rozporządzenia;
+
+rozliczenie wyrównań, o których mowa w art. 12a ust. 1 i art. 12c ust. 1 ustawy, stanowiącego załącznik nr 3 do rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia2).
+
+Minister Klimatu i Środowiska kieruje działem administracji rządowej – energia, na podstawie § 1 ust. 2 pkt 1 rozporządzenia Prezesa
+Rady Ministrów z dnia 28 listopada 2023 r. w sprawie szczegółowego zakresu działania Ministra Klimatu i Środowiska (Dz. U.
+poz. 2594).
+Rozporządzenie zostało ogłoszone w dniu 20 marca 2023 r.
+
+Załącznik nr 13)
+
+W brzmieniu ustalonym przez § 1 rozporządzenia Ministra Klimatu i Środowiska z dnia 6 czerwca 2023 r. zmieniającego rozporządzenie w sprawie wzorów wniosków
+o wypłatę wyrównania i wzoru wniosku o rozliczenie wyrównań (Dz. U. poz. 1099), które weszło w życie z dniem 14 czerwca 2023 r.
+
+W brzmieniu ustalonym przez § 1 rozporządzenia Ministra Klimatu i Środowiska z dnia 6 czerwca 2023 r. zmieniającego rozporządzenie w sprawie wzorów wniosków o wypłatę wyrównania
+i wzoru wniosku o rozliczenie wyrównań (Dz. U. poz. 1099), które weszło w życie z dniem 14 czerwca 2023 r.
+
+
+
+NIP przedsiębiorstwa energetycznego uprawnionego
+do otrzymania wyrównania4)
+Adres siedziby przedsiębiorstwa energetycznego uprawnionego
+do otrzymania wyrównania
+(ulica, numer domu, numer lokalu, kod pocztowy, miejscowość,
+miasto, kraj)
+
+Dziennik Ustaw
+
+Oznaczenie przedsiębiorstwa energetycznego uprawnionego do
+otrzymania wyrównania
+(nazwa, pod którą działa przedsiębiorstwo)3)
+
+Oznaczenie podmiotu, do którego jest kierowany wniosek2)
+
+WNIOSEK O WYPŁATĘ WYRÓWNANIA, O KTÓRYM MOWA W ART. 12A UST. 1 USTAWY Z DNIA 15 WRZEŚNIA 2022 R. O SZCZEGÓLNYCH
+ROZWIĄZANIACH W ZAKRESIE NIEKTÓRYCH ŹRÓDEŁ CIEPŁA W ZWIĄZKU Z SYTUACJĄ NA RYNKU PALIW (Dz. U. z 2023 r. poz. 1772, z późn. zm.),
+zwanej dalej „ustawą”
+
+ROZWIĄZANIACH W ZAKRESIE NIEKTÓRYCH ŹRÓDEŁ CIEPŁA W ZWIĄZKU Z SYTUACJĄ NA RYNKU PALIW1)
+
+WNIOSEK O WYPŁATĘ WYRÓWNANIA, O KTÓRYM MOWA W ART. 12A UST. 1 USTAWY Z DNIA 15 WRZEŚNIA 2022 R. O SZCZEGÓLNYCH
+
+WZÓR
+
+WZÓR
+
+(Dz. U. z 2023 r. poz. ….)
+
+Załącznik nr 13)
+
+z dnia 10 marca 2023 r.
+
+Załączniki do rozporządzenia Ministra Klimatu i Środowiska
+z dnia 10 marca 2023 r. (Dz. U. z 2023 r. poz. 2623)
+
+Ministra Klimatu i Środowiska
+
+Załączniki do rozporządzenia
+
+– 3 –
+Poz. 2623
+
+Inne informacje niezbędne do obliczenia i wypłacenia
+wyrównania
+
+Otrzymana wysokość wyrównania za okres rozliczeniowy objęty
+wnioskiem7)
+Numer rachunku bankowego albo rachunku w spółdzielczej kasie
+oszczędnościowo-kredytowej, na który ma zostać wypłacone
+wyrównanie
+
+WNIOSKOWANA WYSOKOŚĆ WYRÓWNANIA [zł]
+
+tak/nie6)
+
+Dziennik Ustaw
+
+Jestem świadomy odpowiedzialności karnej za złożenie
+fałszywego oświadczenia wynikającej z art. 233 § 6 ustawy z dnia
+6 czerwca 1997 r. – Kodeks karny
+
+Oświadczam, że przedsiębiorstwo energetyczne uprawnione do
+otrzymania wyrównania nie skorzystało ze wsparcia, o którym
+mowa w art. 4 ust. 2 ustawy.
+
+Ilość sprzedanego ciepła dla odbiorców, o których mowa w art. 4
+ust. 1 ustawy, w miesięcznym okresie rozliczeniowym [GJ]
+
+Adres poczty elektronicznej przedsiębiorstwa energetycznego
+uprawnionego do otrzymania wyrównania5)
+Miesiąc i rok, za który jest składany wniosek
+Ilość sprzedanego ciepła ogółem w miesięcznym okresie
+rozliczeniowym [GJ]
+
+– 4 –
+Poz. 2623
+
+Nazwa systemu
+ciepłowniczego
+
+Okres obowiązywania
+taryfy dla ciepła
+w danym
+miesięcznym okresie
+rozliczeniowym dla
+danego systemu
+ciepłowniczego
+[układ:
+DD-MM-RRRR
+DD-MM-RRRR]
+
+Średnia stawka opłat
+za usługi przesyłowe
+w danym systemie
+ciepłowniczym,
+obliczona zgodnie ze
+stosowaną taryfą dla
+ciepła
+[zł]
+
+Maksymalna cena
+dostawy ciepła
+dla danego systemu
+ciepłowniczego,
+o której mowa w art. 3a
+ust. 2 pkt 1 albo art. 3a
+ust. 3 pkt 2 ustawy
+[zł/GJ]
+
+Cena dla danego
+systemu
+ciepłowniczego,
+wynikająca ze
+stosowania cen i stawek
+opłat wobec odbiorców,
+o których mowa w art. 4
+ust. 1 ustawy,
+wprowadzonych
+zgodnie z art. 3a ust. 2
+pkt 2 lub art. 3a ust. 3
+pkt 3 ustawy
+[zł/GJ]
+
+Średnia cena wytwarzania
+ciepła z rekompensatą
+dla danego systemu ciepłowniczego, obliczona na podstawie
+algorytmu zawartego w obowiązującej w danym okresie taryfie
+dla ciepła sprzedawcy ciepła
+albo w ostatniej kalkulacji
+dokonanej przez przedsiębiorstwo energetyczne
+[zł/GJ]
+
+OŚWIADCZENIE SKŁADAJĄCEGO WNIOSEK
+
+Cena dostawy ciepła
+dla danego systemu
+ciepłowniczego,
+obliczona zgodnie ze
+stosowaną taryfą dla
+ciepła [zł/GJ]
+
+Średnia cena wytwarzania
+ciepła z rekompensatą
+dla danego systemu
+ciepłowniczego, powiększona o średnią stawkę opłat
+za usługi przesyłowe
+w danym systemie
+ciepłowniczym zgodnie ze
+stosowaną taryfą dla ciepła
+[zł/GJ]
+
+Ilość sprzedanego
+w danym systemie
+ciepłowniczym ciepła
+odbiorcom, o których
+mowa w art. 4 ust. 1
+ustawy, w danym
+miesięcznym okresie
+rozliczeniowym
+[GJ]
+
+Stawka
+podatku od
+towarów
+i usług dla
+dostaw
+ciepła
+
+Kwota
+wyrównania
+w danym
+miesięcznym
+okresie
+rozliczeniowym
+[zł]
+
+Imię i nazwisko osoby
+reprezentującej przedsiębiorstwo
+energetyczne uprawnione
+do otrzymania wyrównania8)
+
+Miejsce i data złożenia oświadczenia
+
+Podpis
+
+Dziennik Ustaw
+
+Oświadczam, że zostały dokonane rozliczenia z odbiorcami ciepła, o których mowa w art. 4 ust. 1 ustawy, oraz że wszystkie dane zawarte we wniosku są zgodne z prawdą.
+Jestem świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia wynikającej z art. 233 § 6 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny
+
+Dane dotyczące obliczenia kwoty wyrównania
+
+– 5 –
+Poz. 2623
+
+Podpis
+
+We wniosku należy wpisywać tylko liczby z dokładnością do dwóch miejsc po przecinku (z wyłączeniem nazwy, siedziby, adresu poczty elektronicznej, miesiąca, źródła
+ciepła, nazwy sprzedawcy i nazwy załącznika). Nie należy stosować formuł, oznaczeń waluty ani jednostek.
+Zarządca Rozliczeń S.A. albo wójt, burmistrz albo prezydent miasta.
+Zgodnie z danymi ujawnionymi w Krajowym Rejestrze Sądowym (KRS) lub Centralnej Ewidencji i Informacji o Działalności Gospodarczej (CEIDG).
+Należy wpisać tylko cyfry, bez odstępów i znaków specjalnych.
+Należy podać tylko jeden adres e-mail.
+Niepotrzebne skreślić.
+Wypełnić w przypadku składania korekty zgodnie z art. 19 ustawy z dnia 14 kwietnia 2023 r. o zmianie ustawy o obowiązkach przedsiębiorców w zakresie gospodarowania
+niektórymi odpadami oraz o opłacie produktowej oraz niektórych innych ustaw (Dz. U. poz. 877). W przypadku składania wniosku o wypłatę wyrównania niestanowiącego
+korekty należy wprowadzić wartość 0,00 zł.
+W przypadku gdy oświadczenie jest składane przez pełnomocnika albo prokurenta, a pełnomocnictwo albo prokura nie zostały ujawnione w KRS albo CEIDG, do wniosku
+należy dołączyć prawidłowo poświadczoną za zgodność z oryginałem kopię dokumentu pełnomocnictwa albo prokury.
+
+Miejsce i data złożenia wniosku
+
+Dziennik Ustaw
+
+O b j a ś n i e n i a:
+
+Załączniki do wniosku
+
+Imię i nazwisko osoby
+reprezentującej przedsiębiorstwo
+energetyczne uprawnione
+do otrzymania wyrównania8)
+
+PODPIS SKŁADAJĄCEGO WNIOSEK
+
+– 6 –
+Poz. 2623
+
+WZÓR
+
+od dnia 1 października 2022 r. do dnia 28 lutego 2023 r.
+
+– 7 –
+
+Ilość sprzedanego ciepła ogółem w okresie od dnia
+1 października 2022 r. do dnia 28 lutego 2023 r.
+[GJ]
+
+Okres, za który jest składany wniosek
+
+Adres poczty elektronicznej sprzedawcy ciepła
+uprawnionego do otrzymania wyrównania5)
+
+Dziennik Ustaw
+
+Oznaczenie sprzedawcy ciepła uprawnionego
+do otrzymania wyrównania
+(nazwa, pod którą działa sprzedawca ciepła)3)
+NIP sprzedawcy ciepła uprawnionego do
+otrzymania wyrównania4)
+Adres siedziby sprzedawcy ciepła uprawnionego do
+otrzymania wyrównania (ulica, numer domu, numer
+lokalu, kod pocztowy, miejscowość, miasto, kraj)
+
+Oznaczenie podmiotu, do którego jest kierowany
+wniosek2)
+
+WNIOSEK O WYPŁATĘ WYRÓWNANIA, O KTÓRYM MOWA W ART. 12C UST. 1 USTAWY Z DNIA 15 WRZEŚNIA 2022 R. O SZCZEGÓLNYCH
+ROZWIĄZANIACH W ZAKRESIE NIEKTÓRYCH ŹRÓDEŁ CIEPŁA W ZWIĄZKU Z SYTUACJĄ NA RYNKU PALIW (Dz. U. z 2023 r. poz. 1772, z późn. zm.),
+zwanej dalej „ustawą”
+
+ROZWIĄZANIACH W ZAKRESIE NIEKTÓRYCH ŹRÓDEŁ CIEPŁA W ZWIĄZKU Z SYTUACJĄ NA RYNKU PALIW1)
+
+WNIOSEK O WYPŁATĘ WYRÓWNANIA, O KTÓRYM MOWA W ART. 12C UST. 1 USTAWY Z DNIA 15 WRZEŚNIA 2022 R. O SZCZEGÓLNYCH
+
+WZÓR
+
+Załącznik nr 23)
+
+Załącznik nr 23)
+
+Poz. 2623
+
+Inne informacje niezbędne do obliczenia
+i wypłacenia wyrównania
+
+Numer rachunku bankowego albo rachunku
+w spółdzielczej kasie oszczędnościowo-kredytowej,
+na który ma zostać wypłacone wyrównanie
+
+tak/nie6)
+
+Dziennik Ustaw
+
+Otrzymana wysokość wyrównania za okres
+rozliczeniowy objęty wnioskiem7)
+
+Jestem świadomy odpowiedzialności karnej za
+złożenie fałszywego oświadczenia wynikającej
+z art. 233 § 6 ustawy z dnia 6 czerwca 1997 r. –
+Kodeks karny
+WNIOSKOWANA WYSOKOŚĆ
+WYRÓWNANIA [zł]
+
+Oświadczam, że sprzedawca ciepła uprawniony
+do otrzymania wyrównania nie skorzystał ze
+wsparcia, o którym mowa w art. 4 ust. 2 ustawy.
+
+Ilość sprzedanego ciepła dla odbiorców, o których
+mowa w art. 4 ust. 1 ustawy, w okresie od dnia
+1 października 2022 r. do dnia 28 lutego 2023 r. [GJ]
+
+– 8 –
+Poz. 2623
+
+Okres
+obowiązywania
+cen i stawek
+opłat
+[układ:
+DD-MM-RRRR
+DD-MM-RRRR]
+
+Średnia stawka opłat za
+usługi przesyłowe
+w danym systemie
+ciepłowniczym,
+obliczona zgodnie ze
+stosowaną taryfą dla
+ciepła
+[zł]
+
+Cena dostawy ciepła
+dla danego systemu
+ciepłowniczego,
+obliczona zgodnie ze
+stosowaną taryfą dla
+ciepła
+[zł/GJ]
+
+Cena dla danego systemu
+ciepłowniczego,
+wynikająca ze stosowania
+cen i stawek opłat wobec
+odbiorców, o których
+mowa w art. 4 ust. 1
+ustawy,
+wprowadzonych zgodnie
+z art. 3a ust. 2 pkt 2 lub
+art. 3a ust. 3 pkt 3 ustawy
+[zł/GJ]
+
+Średnia cena
+wytwarzania ciepła
+z rekompensatą
+dla danego systemu
+ciepłowniczego,
+obliczona na podstawie
+algorytmu
+zawartego w obowiązującej w danym okresie
+taryfie dla ciepła
+sprzedawcy ciepła albo
+w ostatniej kalkulacji
+dokonanej przez
+sprzedawcę ciepła
+[zł/GJ]
+
+OŚWIADCZENIE SKŁADAJĄCEGO WNIOSEK
+
+Maksymalna cena
+dostawy ciepła
+dla danego systemu
+ciepłowniczego, o której
+mowa w art. 3a ust. 2
+pkt 1 albo art. 3a ust. 3
+pkt 2 ustawy [zł/GJ]
+
+Średnia cena wytwarzania
+ciepła z rekompensatą
+dla danego systemu
+ciepłowniczego, powiększona
+o średnią stawkę opłat za usługi
+przesyłowe w danym systemie
+ciepłowniczym, obliczona
+zgodnie ze stosowaną taryfą dla
+ciepła
+[zł]
+
+Ilość sprzedanego
+w danym systemie
+ciepłowniczym ciepła
+odbiorcom, o których
+mowa w art. 4 ust. 1
+ustawy, w okresie od dnia
+1 października 2022 r. do
+dnia 28 lutego 2023 r.
+[GJ]
+
+Stawka
+podatku od
+towarów
+i usług dla
+dostaw
+ciepła
+
+Kwota
+wyrównania
+w danym okresie
+rozliczeniowym
+[zł]
+
+Imię i nazwisko osoby
+reprezentującej sprzedawcę
+ciepła uprawnionego do
+otrzymania wyrównania8)
+
+Miejsce i data złożenia oświadczenia
+
+Podpis
+
+Oświadczam, że zostały dokonane rozliczenia z odbiorcami ciepła, o których mowa w art. 4 ust. 1 ustawy, oraz że wszystkie dane zawarte we wniosku są zgodne
+z prawdą. Jestem świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia wynikającej z art. 233 § 6 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny
+
+Nazwa systemu
+ciepłowniczego
+
+Dziennik Ustaw
+
+Dane dotyczące obliczenia kwoty wyrównania
+
+– 9 –
+Poz. 2623
+
+Podpis
+
+We wniosku należy wpisywać tylko liczby z dokładnością do dwóch miejsc po przecinku (z wyłączeniem nazwy, siedziby, adresu poczty elektronicznej, miesiąca, źródła
+ciepła, nazwy sprzedawcy i nazwy załącznika). Nie należy stosować formuł, oznaczeń waluty ani jednostek.
+Zarządca Rozliczeń S.A. albo wójt, burmistrz albo prezydent miasta.
+Zgodnie z danymi ujawnionymi w Krajowym Rejestrze Sądowym (KRS) lub Centralnej Ewidencji i Informacji o Działalności Gospodarczej (CEIDG).
+Należy wpisać tylko cyfry, bez odstępów i znaków specjalnych.
+Należy podać tylko jeden adres e-mail.
+Niepotrzebne skreślić.
+Wypełnić w przypadku składania korekty zgodnie z art. 19 ustawy z dnia 14 kwietnia 2023 r. o zmianie ustawy o obowiązkach przedsiębiorców w zakresie gospodarowania
+niektórymi odpadami oraz o opłacie produktowej oraz niektórych innych ustaw (Dz. U. poz. 877). W przypadku składania wniosku o wypłatę wyrównania niestanowiącego
+korekty należy wprowadzić wartość 0,00 zł.
+W przypadku gdy oświadczenie jest składane przez pełnomocnika albo prokurenta, a pełnomocnictwo albo prokura nie zostały ujawnione w KRS albo CEIDG, do wniosku
+należy dołączyć prawidłowo poświadczoną za zgodność z oryginałem kopię dokumentu pełnomocnictwa albo prokury.
+
+Miejsce i data złożenia wniosku
+
+Dziennik Ustaw
+
+O b j a ś n i e n i a:
+
+Załączniki do wniosku
+
+Imię i nazwisko osoby
+reprezentującej sprzedawcę
+ciepła uprawnionego do
+otrzymania wyrównania8)
+
+PODPIS SKŁADAJĄCEGO WNIOSEK
+
+– 10 –
+Poz. 2623
+
+WZÓR
+
+– 11 –
+
+Adres siedziby przedsiębiorstwa energetycznego /
+sprzedawcy ciepła4) uprawnionego do otrzymania
+wyrównania (ulica, numer domu, numer lokalu, kod
+pocztowy, miejscowość, miasto, kraj)
+Adres poczty elektronicznej przedsiębiorstwa
+energetycznego / sprzedawcy ciepła4)
+uprawnionego do otrzymania wyrównania6)
+Okres, za który jest składany wniosek
+
+Dziennik Ustaw
+
+Oznaczenie przedsiębiorstwa energetycznego /
+sprzedawcy ciepła4) uprawnionego do otrzymania
+wyrównania (nazwa, pod którą działa
+przedsiębiorstwo energetyczne albo sprzedawca
+ciepła)3)
+NIP przedsiębiorstwa energetycznego / sprzedawcy
+ciepła4) uprawnionego do otrzymania wyrównania5)
+
+Oznaczenie podmiotu, do którego jest kierowany
+wniosek2)
+
+WNIOSEK O ROZLICZENIE WYRÓWNANIA, O KTÓRYM MOWA W ART. 12A UST. 1 ORAZ ART. 12C UST. 1 USTAWY Z DNIA 15 WRZEŚNIA 2022 R.
+O SZCZEGÓLNYCH ROZWIĄZANIACH W ZAKRESIE NIEKTÓRYCH ŹRÓDEŁ CIEPŁA W ZWIĄZKU Z SYTUACJĄ NA RYNKU PALIW (Dz. U. z 2023 r. poz. 1772,
+z późn. zm.), zwanej dalej „ustawą”
+
+PALIW1)
+
+2022 R. O SZCZEGÓLNYCH ROZWIĄZANIACH W ZAKRESIE NIEKTÓRYCH ŹRÓDEŁ CIEPŁA W ZWIĄZKU Z SYTUACJĄ NA RYNKU
+
+WNIOSEK O ROZLICZENIE WYRÓWNAŃ, O KTÓRYCH MOWA W ART. 12A UST. 1 ORAZ ART. 12C UST. 1 USTAWY Z DNIA 15 WRZEŚNIA
+
+WZÓR
+
+Załącznik nr 33)
+
+Załącznik nr 33)
+
+Poz. 2623
+
+KWOTA ROZLICZENIA WYRÓWNANIA
+(do wypłaty/zwrotu4)) [zł]
+Numer rachunku bankowego albo rachunku
+w spółdzielczej kasie oszczędnościowo-kredytowej
+przedsiębiorstwa energetycznego / sprzedawcy
+ciepła4) uprawnionego do otrzymania wyrównania
+
+tak/nie4)
+
+Dziennik Ustaw
+
+Wysokość wyrównania, o którym mowa w art. 12a
+ust. 1 albo art. 12c ust. 1 ustawy (łącznie za
+wszystkie okresy rozliczeniowe) [zł]
+
+Jestem świadomy odpowiedzialności karnej
+za złożenie fałszywego oświadczenia wynikającej
+z art. 233 § 6 ustawy z dnia 6 czerwca 1997 r. –
+Kodeks karny
+
+Ilość sprzedanego ciepła dla odbiorców, o których
+mowa w art. 4 ust. 1 ustawy, w okresie objętym
+wnioskiem [GJ]
+Oświadczam, że przedsiębiorstwo energetyczne /
+sprzedawca ciepła4) uprawnione(-ny) do otrzymania
+wyrównania nie skorzystał(o) ze wsparcia,
+o którym mowa w art. 4 ust. 2 ustawy.
+
+Ilość sprzedanego ciepła ogółem w okresie objętym
+wnioskiem [GJ]
+
+– 12 –
+Poz. 2623
+
+Okres obowiązywania taryfy
+dla ciepła albo cen
+i stawek opłat
+w danym systemie
+ciepłowniczym
+[układ:
+DD-MM-RRRR
+DD-MM-RRRR]
+
+Średnia stawka
+opłat za usługi
+przesyłowe
+w danym systemie
+ciepłowniczym,
+obliczona zgodnie
+ze stosowaną taryfą
+dla ciepła albo
+z ostatnią kalkulacją
+dokonaną przez
+przedsiębiorstwo
+energetyczne albo
+sprzedawcę ciepła
+[zł]
+
+Cena dostawy ciepła
+dla danego systemu
+ciepłowniczego,
+obliczona na podstawie
+stosowanej taryfy
+dla ciepła albo
+w ostatniej kalkulacji
+dokonanej przez
+przedsiębiorstwo
+energetyczne albo
+sprzedawcę ciepła
+[zł/GJ]
+
+Cena dla danego
+systemu
+ciepłowniczego,
+wynikająca ze
+stosowania cen i stawek
+opłat wobec odbiorców,
+o których mowa w art. 4
+ust. 1 ustawy,
+wprowadzonych
+zgodnie z art. 3a ust. 2
+pkt 2 lub art. 3a ust. 3
+pkt 3 ustawy [zł/GJ]
+
+Średnia cena wytwarzania ciepła
+z rekompensatą dla danego
+systemu ciepłowniczego,
+obliczona na podstawie algorytmu
+zawartego w obowiązującej
+w danym okresie taryfy dla ciepła
+albo ostatniej kalkulacji
+dokonanej przez przedsiębiorstwo
+energetyczne albo sprzedawcę
+ciepła [zł/GJ]
+
+OŚWIADCZENIE SKŁADAJĄCEGO WNIOSEK
+
+Maksymalna cena
+dostawy ciepła
+dla danego systemu
+ciepłowniczego, o której
+mowa w art. 3a ust. 2
+pkt 1 albo art. 3a ust. 3
+pkt 2 ustawy [zł/GJ]
+
+Średnia cena wytwarzania
+ciepła z rekompensatą dla
+danego systemu
+ciepłowniczego,
+powiększona o średnią
+stawkę opłat za usługi
+przesyłowe w danym
+systemie ciepłowniczym,
+obliczona na podstawie
+stosowanej taryfy dla ciepła
+albo w ostatniej kalkulacji
+dokonanej przez
+przedsiębiorstwo
+energetyczne albo
+sprzedawcę ciepła [zł/GJ]
+
+Ilość sprzedanego
+w danym systemie
+ciepłowniczym ciepła
+odbiorcom, o których
+mowa w art. 4 ust. 1
+ustawy, w danym
+okresie rozliczeniowym
+[GJ]
+
+Stawka
+podatku od
+towarów
+i usług
+dla dostaw
+ciepła
+
+Kwota wyrównania dla danego
+okresu
+rozliczeniowego
+[zł]
+
+Imię i nazwisko osoby
+reprezentującej
+przedsiębiorstwo
+energetyczne / sprzedawcę
+ciepła4) uprawnione(go)
+do otrzymania wyrównania7)
+
+PODPIS SKŁADAJĄCEGO WNIOSEK
+
+Miejsce i data złożenia oświadczenia
+
+Podpis
+
+Oświadczam, że zostały dokonane rozliczenia z odbiorcami ciepła, o których mowa w art. 4 ust. 1 ustawy, oraz że wszystkie dane zawarte we wniosku są zgodne
+z prawdą. Jestem świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia wynikającej z art. 233 § 6 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny
+
+Nazwa systemu
+ciepłowniczego
+
+Dziennik Ustaw
+
+Dane dotyczące obliczenia kwoty wyrównania
+
+– 13 –
+Poz. 2623
+
+Podpis
+
+We wniosku należy wpisywać tylko liczby z dokładnością do dwóch miejsc po przecinku (z wyłączeniem nazwy, siedziby, adresu poczty elektronicznej, miesiąca, źródła
+ciepła, nazwy sprzedawcy i nazwy załącznika). Nie należy stosować formuł, oznaczeń waluty ani jednostek.
+Zarządca Rozliczeń S.A. albo wójt, burmistrz albo prezydent miasta.
+Zgodnie z danymi ujawnionymi w Krajowym Rejestrze Sądowym (KRS) lub Centralnej Ewidencji i Informacji o Działalności Gospodarczej (CEIDG).
+Niepotrzebne skreślić.
+Należy wpisać tylko cyfry, bez odstępów i znaków specjalnych.
+Należy podać tylko jeden adres e-mail.
+W przypadku gdy oświadczenie jest składane przez pełnomocnika albo prokurenta, a pełnomocnictwo albo prokura nie zostały ujawnione w KRS albo CEIDG, do wniosku
+należy dołączyć prawidłowo poświadczoną za zgodność z oryginałem kopię dokumentu pełnomocnictwa albo prokury.
+
+Miejsce i data złożenia wniosku
+
+Dziennik Ustaw
+
+O b j a ś n i e n i a:
+
+Załączniki do wniosku
+
+Imię i nazwisko osoby
+reprezentującej
+przedsiębiorstwo
+energetyczne / sprzedawcę
+ciepła4) uprawnione(go)
+do otrzymania wyrównania7)
+
+– 14 –
+Poz. 2623

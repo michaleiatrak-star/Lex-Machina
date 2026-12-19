@@ -1,0 +1,223 @@
+ŹRÓDŁO: Dz.U. 2000 poz. 1073 (ELI DU/2000/1073) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2000/1073/text.pdf
+SHA-256 PDF: 3c44181e9e8aeac38e2526f90675f16f885ff8a1606db2027c31afea471739d8
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2000/1073; wzory_urzedowe.py sprawdz --online)
+
+Dziennik Ustaw Nr 99
+
+— 5687 —
+
+Poz. 1073
+
+1073
+ROZPORZÑDZENIE MINISTRA EDUKACJI NARODOWEJ
+z dnia 20 wrzeÊnia 2000 r.
+w sprawie szczegó∏owych zasad nadawania „Medalu Komisji Edukacji Narodowej”, trybu przedstawiania
+wniosków, wzoru medalu, trybu jego wr´czania i sposobu noszenia.
+Na podstawie art. 51 ust. 3 ustawy z dnia 26 stycznia 1982 r. — Karta Nauczyciela (Dz. U. z 1997 r. Nr 56,
+poz. 357, z 1998 r. Nr 106, poz. 668 i Nr 162, poz. 1118
+oraz z 2000 r. Nr 12, poz. 136, Nr 19, poz. 239 i Nr 22,
+poz. 291) zarzàdza si´, co nast´puje:
+§ 1. Medal Komisji Edukacji Narodowej, zwany dalej „Medalem”, jest nadawany za szczególne zas∏ugi
+dla oÊwiaty i wychowania, w szczególnoÊci w zakresie
+dzia∏alnoÊci dydaktycznej, wychowawczej i opiekuƒczej, twórczoÊci dla dzieci i m∏odzie˝y oraz kszta∏cenia
+i doskonalenia nauczycieli:
+1) autorom wybitnych prac pedagogicznych, wyró˝niajàcych si´ nowatorskich podr´czników i pomocy naukowych,
+2) nauczycielom legitymujàcym si´ co najmniej siedmioletnià wyró˝niajàcà si´ dzia∏alnoÊcià dydaktycznà, wychowawczà i opiekuƒczà, inicjujàcym
+i podejmujàcym nowatorskie formy i metody pracy edukacyjnej,
+3) autorom utworów literackich, popularnonaukowych, dzie∏ scenicznych, muzycznych, plastycznych, filmowych, widowisk telewizyjnych i audycji
+radiowych, które wywierajà szczególnie wartoÊciowy wp∏yw wychowawczy i edukacyjny na dzieci
+i m∏odzie˝,
+4) nauczycielom akademickim legitymujàcym si´ wybitnym dorobkiem w zakresie oÊwiaty i wychowania,
+5) dzia∏aczom spo∏ecznym i zwiàzkowym, fundatorom
+oraz innym osobom, których dzia∏alnoÊç wydatnie
+przyczynia si´ do rozwoju oÊwiaty i wychowania,
+6) wyró˝niajàcym si´ pracownikom nadzoru i doradztwa pedagogicznego oraz doskonalenia zawodowego nauczycieli,
+
+w dolnej i górnej cz´Êci Medalu jest umieszczony wizerunek ga∏àzek drzewa laurowego. Medal jest zawieszony na czerwonej wstà˝ce o szerokoÊci 35 mm z trzema
+pionowymi bia∏ymi paskami — dwoma o szerokoÊci
+5 mm umieszczonymi po zewn´trznych stronach
+wstà˝ki oraz Êrodkowym o szerokoÊci 2 mm.
+2. Wzór Medalu stanowi za∏àcznik nr 1 do rozporzàdzenia.
+§ 3. 1. Medal nadaje minister w∏aÊciwy do spraw
+oÊwiaty i wychowania z w∏asnej inicjatywy albo na
+wniosek:
+1) ministrów (kierowników urz´dów centralnych),
+2) rektorów szkó∏ wy˝szych,
+3) wojewodów,
+4) organu sprawujàcego nadzór pedagogiczny,
+5) organu prowadzàcego przedszkole, szko∏´ lub placówk´,
+6) w∏adz statutowych organizacji spo∏ecznych lub stowarzyszeƒ prowadzàcych statutowà dzia∏alnoÊç
+oÊwiatowo-wychowawczà,
+7) w∏adz statutowych ogólnokrajowych organizacji
+zwiàzkowych,
+8) kierowników placówek dyplomatycznych lub konsularnych Rzeczypospolitej Polskiej.
+2. Wniosek organu prowadzàcego przedszkole,
+szko∏´ lub placówk´ wymaga pozytywnej opinii organu sprawujàcego nadzór pedagogiczny.
+§ 4. 1. Wniosek o nadanie Medalu powinien zawieraç:
+1) dane osobowe,
+
+7) obywatelom polskim mieszkajàcym za granicà, cudzoziemcom i innym osobom, którzy swojà dzia∏alnoÊcià przyczyniajà si´ do promowania Polski za
+granicà i rozwoju wspó∏pracy mi´dzynarodowej
+w zakresie oÊwiaty i wychowania,
+
+2. Wniosek o nadanie Medalu powinien byç zg∏oszony nie póêniej ni˝ do dnia 31 marca danego roku kalendarzowego.
+
+8) innym osobom legitymujàcym si´ wybitnym, uznanym dorobkiem w zakresie oÊwiaty i wychowania.
+
+3. Wzór wniosku stanowi za∏àcznik nr 2 do rozporzàdzenia.
+
+§ 2. 1. Medal ma kszta∏t ko∏a o Êrednicy 36 mm i wykonany jest z metalu koloru jasnobràzowego. Na awersie Medalu widnieje wizerunek otwartej ksià˝ki prze∏o˝onej ga∏àzkà drzewa laurowego oraz napis w otoku
+„Medal Komisji Edukacji Narodowej”; na rewersie Medalu jest umieszczony napis „Rzeczpospolita Polska”,
+
+§ 5. 1. Medal wraz z legitymacjà stwierdzajàcà
+nadanie Medalu wr´cza minister w∏aÊciwy do spraw
+oÊwiaty i wychowania, inni ministrowie prowadzàcy
+szko∏y i placówki, rektorzy szkó∏ wy˝szych, wojewodowie, kuratorzy oÊwiaty lub inne osoby upowa˝nione
+przez ministra.
+
+2) uzasadnienie nadania Medalu.
+
+Dziennik Ustaw Nr 99
+
+— 5688 —
+
+2. Wzór legitymacji stanowi za∏àcznik nr 3 do rozporzàdzenia.
+§ 6. Medal nosi si´ na lewej stronie piersi, bezpoÊrednio po orderach i odznaczeniach paƒstwowych,
+podczas uroczystoÊci organizowanych w szczególnoÊci z okazji Êwiàt paƒstwowych i Dnia Edukacji Narodowej.
+§ 7. Medal nie mo˝e byç nadawany poÊmiertnie.
+§ 8. W razie zagubienia albo zniszczenia Medalu lub
+legitymacji wydaje si´ wtórny egzemplarz Medalu lub
+legitymacji.
+
+Poz. 1073
+
+§ 9. Osoby, którym nadano „Medal Komisji Edukacji Narodowej” na podstawie przepisów obowiàzujàcych przed wejÊciem w ˝ycie rozporzàdzenia, zachowujà prawo do jego noszenia.
+§ 10. Traci moc zarzàdzenie Ministra Edukacji Narodowej z dnia 9 maja 1991 r. w sprawie szczegó∏owych
+zasad i trybu nadawania „Medalu Komisji Edukacji Narodowej” oraz ustalenia jego wzoru i sposobu noszenia (Monitor Polski Nr 18, poz. 121).
+§ 11. Rozporzàdzenie wchodzi w ˝ycie po up∏ywie
+14 dni od dnia og∏oszenia.
+Minister Edukacji Narodowej: E. Wittbrodt
+Za∏àczniki do rozporzàdzenia Ministra Edukacji
+Narodowej z dnia 20 wrzeÊnia 2000 r. (poz. 1073)
+
+Za∏àcznik nr 1
+
+WZÓR „MEDALU KOMISJI EDUKACJI NARODOWEJ”
+skala 1:1
+
+Dziennik Ustaw Nr 99
+
+— 5689 —
+
+Poz. 1073
+Za∏àcznik nr 2
+
+WZÓR WNIOSKU O NADANIE „MEDALU KOMISJI EDUKACJI NARODOWEJ”
+
+Dziennik Ustaw Nr 99
+
+— 5690 —
+
+Poz. 1073
+
+Dziennik Ustaw Nr 99
+
+— 5691 —
+
+Poz. 1073
+Za∏àcznik nr 3
+
+WZÓR LEGITYMACJI „MEDALU KOMISJI EDUKACJI NARODOWEJ”
+skala 1:1,1
+Ok∏adka z wyt∏oczonym god∏em paƒstwowym koloru z∏otego
+
+str. 4
+
+str. 1
+
+str. 2
+
+str. 3
+Nadaj´ Pani/Panu ..........................................................
+........................................................................................
+urodzonej/mu dnia ........................................................
+za szczególne zas∏ugi dla oÊwiaty i wychowania
+MINISTERSTWO
+EDUKACJI NARODOWEJ
+
+„MEDAL KOMISJI EDUKACJI NARODOWEJ”
+
+MINISTER
+m.p.
+
+LEGITYMACJA Nr .......................
+
+Warszawa, dnia ....................................
+
+— 5692 —
+
+Informacja o mo˝liwoÊci zakupu wydawnictw Gospodarstwa Pomocniczego
+Kancelarii Prezesa Rady Ministrów
+Wydzia∏ Wydawnictw i Poligrafii Gospodarstwa Pomocniczego Kancelarii Prezesa Rady Ministrów uprzejmie informuje,
+˝e w sprzeda˝y znajdujà si´ nast´pujàce wydawnictwa:
+1. Uk∏ad europejski ustanawiajàcy stowarzyszenie mi´dzy Rzeczàpospolità Polskà, z jednej strony, a Wspólnotami Europejskimi
+i ich paƒstwami cz∏onkowskimi, z drugiej strony (za∏àcznik do Dz. U. z 1994 r. Nr 11, poz. 38). Cena — 40 z∏.
+2. Program badaƒ statystycznych statystyki publicznej na 2000 rok (za∏àcznik do Dz. U. z 1999 r. Nr 77, poz. 863). Cena — 34 z∏.
+3. Konwencja o ochronie gatunków dzikiej flory i fauny europejskiej oraz ich siedlisk naturalnych (za∏àcznik do Dz. U. z 1996 r.
+Nr 58, poz. 263). Cena — 11,90 z∏.
+4. WyjaÊnienia do Taryfy celnej — 5 tomów (za∏àcznik do Dz. U. z 1999 r. Nr 74, poz. 830). Cena — 220 z∏.
+5. Konwencja o zakazie prowadzenia badaƒ, produkcji, sk∏adowania i u˝ycia broni chemicznej oraz o zniszczeniu jej zapasów
+(za∏àcznik do Dz. U. z 1999 r. Nr 63, poz. 703). Cena — 30 z∏.
+6. Przepisy ˝eglugowe na Êródlàdowych drogach wodnych, stanowiàce za∏àcznik do zarzàdzenia Ministra Transportu i Gospodarki
+Morskiej z dnia 19 grudnia 1991 r. (za∏àcznik do Monitora Polskiego z 1992 r. Nr 4, poz. 20). Cena — 5,20 z∏.
+7. Wymagania dotyczàce wytwarzania materia∏u siewnego (za∏àcznik do Monitora Polskiego z 1996 r. Nr 52, poz. 481).
+Cena — 35,33 z∏.
+8. Klasyfikacja wyrobów obronnych (KWO) (za∏àcznik do Dz. U. z 1999 r. Nr 26, poz. 231). Cena — 10 z∏.
+9. Poprawki do za∏àcznika do Mi´dzynarodowej konwencji o wymaganiach w zakresie wyszkolenia marynarzy, wydawania
+im Êwiadectw oraz pe∏nienia wacht, 1978 r., sporzàdzonej w Londynie dnia 7 lipca 1978 r. (za∏àcznik do Dz. U. z 1999 r. Nr 30,
+poz. 286). Cena — 50 z∏.
+10. Zasady metodologiczne badania wskaêników techniczno-ekonomicznych (za∏àcznik do Monitora Polskiego z 1996 r. Nr 84,
+poz. 751). Cena — 19 z∏.
+11. Umowa o wolnym handlu mi´dzy Rzeczàpospolità Polskà a Republikà Litewskà (za∏àcznik do Dz. U. z 1996 r. Nr 158,
+poz. 807). Cena — 30 z∏.
+12. Protokó∏ dodatkowy nr 4 do Êrodkowoeuropejskiej umowy o wolnym handlu (CEFTA) (za∏àcznik do Dz. U. z 1996 r. Nr 158,
+poz. 809). Cena — 44 z∏.
+13. Umowa o wolnym handlu mi´dzy Rzeczàpospolità a Królestwem Danii i Wyspami Owczymi (za∏àcznik do Dz. U. z 1999 r. Nr 63,
+poz. 705). Cena — 13 z∏.
+14. Umowa europejska dotyczàca mi´dzynarodowego przewozu drogowego towarów niebezpiecznych (ADR), sporzàdzona
+w Genewie dnia 30 wrzeÊnia 1957 r. (tekst jednolity) — 2 tomy (za∏àcznik do Dz. U. z 1999 r. Nr 30, poz. 287). Cena — 81 z∏.
+Wszyscy zainteresowani tymi wydawnictwami proszeni sà o dokonanie wp∏aty na konto bankowe Wydzia∏u Wydawnictw
+i Poligrafii Gospodarstwa Pomocniczego Kancelarii Prezesa Rady Ministrów w ABN AMRO BANK S.A. nr 16700004-643991059784
+i podanie liczby zamawianych egzemplarzy oraz adresu odbiorcy.
+Dowód wp∏aty z okreÊleniem zamawianych tytu∏ów b´dzie traktowany jako zamówienie.
+Ponadto wy˝ej wymienione wydawnictwa mo˝na nabywaç w punktach sprzeda˝y Dziennika Ustaw i Monitora Polskiego.
+
+Egzemplarze bie˝àce i z lat ubieg∏ych oraz za∏àczniki mo˝na nabywaç:
+— na podstawie nades∏anego zamówienia w Wydziale Wydawnictw i Poligrafii Gospodarstwa Pomocniczego Kancelarii Prezesa Rady Ministrów,
+ul. Powsiƒska 69/71, 02-903 Warszawa
+— w punktach sprzeda˝y Wydzia∏u Wydawnictw i Poligrafii Gospodarstwa Pomocniczego Kancelarii Prezesa Rady Ministrów w Warszawie,
+al. Jana Chrystiana Szucha 2/4, tel. 629-61-73 i ul. Powsiƒska 69/71, tel. 694-62-96
+Egzemplarze archiwalne — od 1918 r. — ul. Powsiƒska 69/71
+od 1996 r. — al. Jana Chrystiana Szucha 2/4, tel. 629-61-73
+Reklamacje z powodu niedor´czenia poszczególnych numerów zg∏aszaç nale˝y na piÊmie do Wydzia∏u Wydawnictw i Poligrafii
+Gospodarstwa Pomocniczego Kancelarii Prezesa Rady Ministrów, ul. Powsiƒska 69/71, 02-903 Warszawa,
+do 15 dni po otrzymaniu nast´pnego kolejnego numeru
+O wszelkich zmianach nazwy lub adresu prenumeratora prosimy niezw∏ocznie informowaç na piÊmie Wydzia∏ Wydawnictw i Poligrafii
+Gospodarstwa Pomocniczego Kancelarii Prezesa Rady Ministrów
+Wydawca: Kancelaria Prezesa Rady Ministrów
+Redakcja: Rzàdowe Centrum Legislacji — Redakcja Dziennika Ustaw Rzeczypospolitej Polskiej i Dziennika Urz´dowego Rzeczypospolitej Polskiej „Monitor Polski”,
+ul. Marsza∏kowska 3/5, 00-624 Warszawa, tel. 825-46-79
+Sk∏ad, organizacja druku i kolporta˝: Wydzia∏ Wydawnictw i Poligrafii Gospodarstwa Pomocniczego Kancelarii Prezesa Rady Ministrów
+ul. Powsiƒska 69/71, 02-903 Warszawa, tel.: 694-67-50, 694-67-52; fax: 694-64-77, 694-62-06
+Bezp∏atna infolinia: 0-800-287-581
+www.gpkprm.gov.pl
+e-mail: dziust@gpkprm.gov.pl
+T∏oczono z polecenia Prezesa Rady Ministrów w Zak∏adach Graficznych „Tamka“ S.A., ul. Tamka 3, 00-349 Warszawa
+
+Zam. 615/W/S/2000
+
+ISSN 0867-3411
+
+Cena 4,32 z∏

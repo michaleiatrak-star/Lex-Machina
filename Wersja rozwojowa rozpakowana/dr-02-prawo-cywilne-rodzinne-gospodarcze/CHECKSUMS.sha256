@@ -1,10 +1,15 @@
 dc7061e38f0e35eb30481f6b1aba9b5a4dc6b68f4f3bc69d1e2a4fad7e671b3d  ./KATALOG-TJ.md
-37514db69d884f0285902ebab818675c163ba45bb8f3398369bf0ab7fedc6960  ./MAPA-AKTOW.md
+3998220e08059c4dad21a1a1f4cae8968e9f5e3765672d8eafae96dd9028bf14  ./MAPA-AKTOW.md
 c5d5adcfa2677b8007688d350b1e1c42e9de599ddbfaa6270b63a74f55509891  ./MAPA-POKRYCIA.md
 cd7bd68c282c1dd8fc5b99072282ebc1b74eddbaf3985b53ebb69ec554af1413  ./PORTABILITY-MANIFEST.md
-ce0bcf8a6f422b0665debf4886b0d7c188cb0c7f0145f0c9aba1f1d9eba874f9  ./SKILL.md
+c0c82ca7487d91aef864d64184acf271cafbea16dabd9c2e855746bf50e68436  ./SKILL.md
+401f770579f5736be2d9565e4820f439a4f168fe4709397ece39109e6bb7bc81  ./WZORY-URZEDOWE.md
 069bc49db133821e80d2750404468587e1e29b9982151c0e333c89f68c55a153  ./agents/openai.yaml
 d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6  ./assets/icon.svg
+732e4946ebe760491ebf513ea289954574771242c246d91dcdab5d8a2a141de2  ./modules/kc-umowy-nazwane/czesc-01-sprzedaz-rekojmia-zamiana-dostawa.md
+2450b642f632ca2d54acb3746e83a0e4be4cae972f5c034508d237ba207d6a82  ./modules/kc-umowy-nazwane/czesc-02-dzierzawa-uzyczenie-rachunek-bankowy.md
+796c8b61935e6a84f6bd37a6ed5358ec943d18a77e6267b4d9add78410a7756d  ./modules/kc-umowy-nazwane/czesc-03-komis-przewoz-spedycja-przechowanie-sklad.md
+bbfea3006af2e62c50c9c9f0c99ea4b7d4e2b81d0afd1f0d5b06cc8a72f3c967  ./modules/kc-umowy-nazwane/czesc-04-poreczenie-darowizna-renta-dozywocie-ugoda.md
 c5d04ada72133e32ff732962577534f8247d7b114d8c889c1d7b500e0fcd8d7f  ./modules/kc-zobowiazania/czesc-01-przedawnienie-kara-umowna-wady-wzbogacenie-odsetki.md
 d41aa536e478f389e949dd23b7af39e02d206128aeb2809e2fadcf64560b5b20  ./modules/kc-zobowiazania/czesc-02-skarga-paulianska.md
 693e0feaabd5ac02ce7aba04511efb3b05de51eb8b2fcd0501b7c9795002138c  ./modules/kc-zobowiazania/czesc-03-dowody-strategia-referencje.md
@@ -29,6 +34,7 @@ dcdf045c326ac4b607851ee053906a7013cd3fc1cc5b6107a007dfed3fead8d9  ./modules/mod-
 bf4e05234cea23dfd869b30b97a5367dec4b7b18d0f8548cb65cc60adcba91c8  ./modules/mod-KC-spadki-zachowek-dzial-rozrzadzenia.md
 1ca5bb94fe99d38ee1b264eb365e034219249ec277c6fb35159c1e75b22d00f2  ./modules/mod-KC-spadki.md
 a566404d2e6f83146fc8e8ac2dfb6b68d9909ccbcbbd562917c58261cd692738  ./modules/mod-KC-ubezpieczenia.md
+bd0fc25b307cb860c59a64ccfc4e82b5a34063bf04f5cb3708d45eb752952259  ./modules/mod-KC-umowy-nazwane.md
 f049ba475d45806579f1f3475ffbd48d0e20966c89b24cc3c8287eb308f6f2d6  ./modules/mod-KC-zlecenie-uslugi.md
 39f996087d24899dcaa7e7371f61a519035e3a900edbe0fbcba61bc9e65e02d7  ./modules/mod-KP-art943-mobbing-dyskryminacja.md
 1e1cd22c2d7d007a3c5aa2bb608029488d1844ddae960cd1d6961b1a72ffcf6b  ./modules/mod-KPC-art162-zastrzezenie-protokol.md
@@ -115,7 +121,7 @@ e7e0d0dd999d0ddc8191b1fa51a42e8c171bd2c9e4d1e68a9ec39d5fe69cd8e5  ./modules/mod-
 c88f4aa3f84f25eaf7d5648622abbc39a42e8a10fc649673794c08bdf97ec12b  ./modules/mod-ustawa-zastaw-rejestrowy.md
 2e50267a00861b2866c6cc4e9410ef82ee7702d585fea394174252373f16bd09  ./modules/mod-ustawa-zwrot-korzysci-Skarb-Panstwa-1990.md
 0eb045f09fca68c10500154d4aa69ecafca3d6f3adb65181a50e4af76424542b  ./modules/mod-wekslowe-kontrola-przedsiebiorcy-koncesje.md
-17ed3db5cfda69cf37a49dda041d169e456ea17ca843a40a97b85594d50d253a  ./references/CHANGELOG.md
+7b34c9da80aa2bdf86f2effc824224506de12ebd0b0a351ed09aed7675e37cf7  ./references/CHANGELOG.md
 4d51963f97e602ce7096f71b128555e98a58e34f91ce0b97b0f8cc4f04c31824  ./references/HISTORIA-ZMIAN-PLIKOW.md
 75f689351857edca8c4ab78f188cc885b289b14e26f549431869548fcbd21c46  ./references/REJESTR-ZRODEL.json
 df54acfa82cfd439fe06603cd0c54dba3494c9337c0a016f9f3d961dde35cd59  ./references/insolvency/coverage-summary.json

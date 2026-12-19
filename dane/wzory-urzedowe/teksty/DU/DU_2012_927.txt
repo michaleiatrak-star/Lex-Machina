@@ -1,0 +1,489 @@
+ŹRÓDŁO: Dz.U. 2012 poz. 927 (ELI DU/2012/927) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2012/927/text.pdf
+SHA-256 PDF: a9904d9b3c1f44696f603f874a41a73e9910c9ac615d3fdc5a92cb27e563c89f
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2012/927; wzory_urzedowe.py sprawdz --online)
+
+Elektronicznie
+Grzegorz Paczowski
+
+DZIENNIK USTAW
+
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 14 sierpnia 2012 r.
+Poz. 927
+
+Rozporządzenie
+Prezydenta Rzeczypospolitej Polskiej
+
+z dnia 7 sierpnia 2012 r.
+
+w sprawie określenia wzoru formularza wniosku o nadanie obywatelstwa polskiego,
+wymogów dotyczących fotografii dołączanej do wniosku oraz wzorów aktu nadania obywatelstwa polskiego
+i zawiadomienia o odmowie nadania obywatelstwa polskiego
+Na podstawie art. 29 ust. 1 ustawy z dnia 2 kwietnia 2009 r. o obywatelstwie polskim (Dz. U. z 2012 r. poz. 161) zarządza się, co następuje:
+§ 1. Określa się wzór:
+
+1) formularza wniosku o nadanie obywatelstwa polskiego, stanowiący załącznik nr 1 do rozporządzenia;
+
+2) aktu nadania obywatelstwa polskiego, stanowiący załącznik nr 2 do rozporządzenia;
+
+3) zawiadomienia o odmowie nadania obywatelstwa polskiego, stanowiący załącznik nr 3 do rozporządzenia.
+§ 2. 1. Fotografia dołączana do wniosku, o którym mowa w § 1 pkt 1, powinna być nieuszkodzona, kolorowa, o wymiarach 4,5 cm x 3,5 cm, wykonana w ciągu ostatnich 6 miesięcy na jednolitym jasnym tle, mająca dobrą ostrość oraz pokazująca wyraźnie oczy i twarz od wierzchołka głowy do górnej części barków, tak aby twarz zajmowała 70–80% fotografii.
+Fotografia ma przedstawiać osobę bez nakrycia głowy i okularów z ciemnymi szkłami, patrzącą na wprost z otwartymi
+oczami, nieprzesłoniętymi włosami, z naturalnym wyrazem twarzy i z zamkniętymi ustami.
+2. Osoba z wrodzonymi lub nabytymi wadami narządu wzroku może dołączyć do wniosku fotografię przedstawiającą ją
+w okularach z ciemnymi szkłami, a osoba nosząca nakrycie głowy zgodnie z zasadami swojego wyznania – fotografię
+przedstawiającą ją w nakryciu głowy. Nakrycie głowy nie może zakrywać ani zniekształcać owalu twarzy.
+§ 3. Rozporządzenie wchodzi w życie z dniem 15 sierpnia 2012 r.
+
+Prezydent Rzeczypospolitej Polskiej: B. Komorowski
+
+Prezes Rady Ministrów: D. Tusk
+
+Dziennik Ustaw
+
+Poz. 927
+Załączniki do rozporządzenia Prezydenta Rzeczypospolitej
+Polskiej z dnia 7 sierpnia 2012 r. (poz. 927)
+
+Załącznik nr 1
+
+Wzór Formularza
+
+Pieczęć organu przyjmującego wniosek
+(wraz z datą wpływu)
+
+w ni o sek
+
+o nadanie obywatelstwa polskiego
+
+Przed wypełnieniem formularza wniosku proszę zapoznać się z objaśnieniami zamieszczonymi
+na str. 12 i 13
+
+Dziennik Ustaw
+
+	Imię i nazwisko wnioskodawcy
+
+Poz. 927
+...................................... dnia ................................... r.
+(miejscowość i data)
+
+..................................................................
+
+Miejsce na wklejenie fotografii (4,5 cm x 3,5 cm) osób, których dotyczy wniosek
+
+Prezydent
+Rzeczypospolitej Polskiej
+
+Wnoszę o nadanie obywatelstwa polskiego
+
+Uzasad n ien ie
+
+Dziennik Ustaw
+
+Poz. 927
+
+Miejsce na wpisanie dalszego ciągu uzasadnienia:
+
+.......................................................
+(podpis wnioskodawcy)
+
+Dziennik Ustaw
+
+Poz. 927
+
+Dane cudzoziemca ubiegającego się o nadanie obywatelstwa
+
+1. Imię (imiona)
+
+2. Nazwisko
+
+4. Data urodzenia (dzień, miesiąc, rok)
+
+3. Nazwisko rodowe
+
+5. Miejsce urodzenia (państwo, miejscowość)
+
+6. Imię ojca
+
+7. Nazwisko ojca
+
+8. Imię matki
+
+9. Nazwisko rodowe matki
+
+10. Płeć (M – mężczyzna, K – kobieta)
+
+11. Obywatelstwo
+
+12. Stan cywilny
+
+Dziennik Ustaw
+
+Poz. 927
+
+13. Numer PESEL (jeżeli został nadany)
+
+II. Adres zamieszkania cudzoziemca
+1. Państwo
+
+2. Miejscowość (wraz z kodem pocztowym)
+
+3. Ulica (numer domu i numer mieszkania)
+
+III. 	Informacje o posiadaniu obywatelstwa polskiego w przeszłości, jego utracie oraz
+dacie nabycia obywatelstwa innego państwa
+1. Czy cudzoziemiec posiadał obywatelstwo polskie (wpisać TAK lub NIE)
+
+2. Jeżeli tak – w jakich latach
+
+3. Okoliczności utraty obywatelstwa polskiego (np. zezwolenie na zmianę, zrzeczenie)
+
+4. Data nabycia obywatelstwa innego państwa (dzień, miesiąc, rok)
+
+IV. Informacje o rodzicach cudzoziemca i dalszych wstępnych, jeżeli posiadali
+obywatelstwo polskie
+1. Ojciec wnioskodawcy:
+
+a) Data urodzenia (dzień, miesiąc, rok)
+
+b) Miejsce urodzenia (państwo, miejscowość)
+
+Dziennik Ustaw
+
+Poz. 927
+
+c) Okoliczności utraty obywatelstwa polskiego przez ojca (np. w wyniku obowiązywania
+konwencji, uzyskania zezwolenia na zmianę lub zgody na zrzeczenie się obywatelstwa
+polskiego) oraz ewentualnie data utraty
+
+d) Obywatelstwo
+
+2. Matka wnioskodawcy:
+a) Data urodzenia (dzień, miesiąc, rok)
+
+e) Numer PESEL (jeżeli został nadany)
+
+b) Miejsce urodzenia (państwo, miejscowość)
+
+c) Okoliczności utraty obywatelstwa polskiego przez matkę (np. w wyniku obowiązywania
+konwencji, uzyskania zezwolenia na zmianę lub zgody na zrzeczenie się obywatelstwa
+polskiego) oraz ewentualnie data utraty
+
+d) Obywatelstwo
+
+e) Numer PESEL (jeżeli został nadany)
+
+3. Dalsi wstępni (dziadkowie, pradziadkowie) wpisać dane jak w ppkt 1 lub 2
+
+Dziennik Ustaw
+
+Poz. 927
+
+V. Informacje o źródłach utrzymania cudzoziemca, jego osiągnięciach zawodowych,
+działalności politycznej i społecznej
+1. Źródła utrzymania
+
+a) prowadzenie własnej działalności gospodarczej (podać rodzaj)
+
+c) umowy zlecenia, o dzieło itp.
+
+b) umowa o pracę (podać miejsce pracy)
+
+d) inne źródła utrzymania
+
+2.	Osiągnięcia zawodowe (np. stopnie i tytuły naukowe lub zawodowe, prace twórcze, publicystyka,
+nagrody, wykonane projekty)
+
+3.	Przynależność do partii politycznych (jeżeli tak – do jakich i od kiedy)
+
+Dziennik Ustaw
+
+Poz. 927
+
+4.	Rodzaj działalności społecznej, przynależność do organizacji społecznych (jeżeli tak – do jakich
+i od kiedy)
+
+  VI. Informacje o znajomości przez cudzoziemca języka polskiego (według oceny
+wnioskodawcy) – podkreślić właściwe
+1. Brak znajomości języka polskiego w mowie i piśmie.
+
+2. Poziom pierwszy – cudzoziemiec rozumie wyrażenia i najczęściej używane słownictwo
+dotyczące najbliższych mu dziedzin życia, lecz nie umie pisać w języku polskim.
+
+3. Poziom drugi – cudzoziemiec porozumiewa się w języku polskim oraz potrafi zapisać te
+wypowiedzi.
+4. Poziom trzeci – cudzoziemiec posługuje się biegle językiem polskim w mowie i piśmie.
+
+VII. Dane małżonka cudzoziemca
+
+1. Imię (imiona)
+
+2. Nazwisko
+
+3. Obywatelstwo
+
+VIII. Czy cudzoziemiec ubiegał się o nabycie obywatelstwa w przeszłości (jeżeli tak –
+proszę o podanie w jakich okolicznościach oraz ewentualnie sygnaturę akt)
+
+Dziennik Ustaw
+
+– 10 –
+
+Poz. 927
+
+IX. Informacje dotyczące małoletniego objętego wnioskiem na podstawie art. 7
+ustawy z dnia 2 kwietnia 2009 r. o obywatelstwie polskim (w przypadku gdy
+wniosek obejmuje więcej niż jednego małoletniego, należy wypełnić aneks do
+niniejszego wniosku)
+1. Dane małoletniego
+a) Imię (imiona)
+
+c) Data urodzenia (dzień, miesiąc, rok)
+
+b) Nazwisko i nazwisko rodowe
+
+d) Miejsce urodzenia (państwo, miejscowość)
+
+e) Imię i nazwisko ojca
+
+f) Imię i nazwisko rodowe matki
+
+g) Płeć (M – mężczyzna, K – kobieta)
+
+h) Obywatelstwo
+
+i) Stan cywilny
+
+Dziennik Ustaw
+
+– 11 –
+
+Poz. 927
+
+j) Numer PESEL (jeżeli został nadany)
+
+2.	Czy drugie z rodziców małoletniego złożyło oświadczenie o wyrażeniu zgody na nabycie przez
+małoletniego obywatelstwa polskiego – art. 7 ust. 2 pkt 2 ustawy z dnia 2 kwietnia 2009 r.
+o obywatelstwie polskim (wpisać TAK lub NIE oraz wskazać organ, przed którym złożono
+oświadczenie, oraz ewentualnie sygnaturę akt)
+
+3.	Czy zostało złożone oświadczenie małoletniego, który ukończył 16 lat, o wyrażeniu zgody na
+nabycie obywatelstwa polskiego, o którym mowa w art. 8 ustawy z dnia 2 kwietnia 2009 r.
+o obywatelstwie polskim (wpisać TAK lub NIE oraz wskazać organ, przed którym złożono
+oświadczenie, oraz ewentualnie sygnaturę akt)
+
+X.	Imię i nazwisko oraz adres zamieszkania przedstawiciela ustawowego
+małoletniego (wypełnić jedynie w przypadku, gdy wniosek o nadanie obywatelstwa
+polskiego dotyczy wyłącznie małoletniego)
+
+XI. Miejsce na uzupełnienie odpowiedzi na pytania i informacje zawarte w formularzu
+
+– 12 –
+
+Poz. 927
+
+Dziennik Ustaw
+
+Prawdziwość danych zawartych we wniosku potwierdzam własnoręcznym podpisem.
+
+.............................................................
+(podpis wnioskodawcy)
+
+Miejsce na urzędowe poświadczenie podpisu wnioskodawcy, w przypadku gdy wniosek składany jest korespondencyjnie.
+
+Dziennik Ustaw
+
+– 13 –
+
+Poz. 927
+
+XII. Oznaczenie organu przyjmującego wniosek (wojewoda, konsul)
+
+..................................................................
+
+..................................................................
+(podpis i pieczęć osoby przyjmującej wniosek)
+
+data (dzień, miesiąc, rok)
+
+Wniosek przyjął:
+
+O b ja ś n i en i a
+
+dla osób wypełniających wniosek
+
+1. Przed udzieleniem odpowiedzi należy uważnie zapoznać się z treścią poszczególnych rubryk wniosku, a w przypadku
+wątpliwości zapoznać się z treścią ustawy z dnia 2 kwietnia 2009 r. o obywatelstwie polskim (Dz. U. z 2012 r. poz. 161).
+2. Należy wypełnić wszystkie wymagane rubryki.
+
+3. Jeżeli pytanie nie dotyczy osoby wypełniającej wniosek, w odpowiedzi należy wpisać wyrazy „NIE DOTYCZY”.
+4. Wniosek należy wypełnić czytelnie – w języku polskim – drukowanymi literami.
+
+5. Cudzoziemiec sprawujący władzę rodzicielską nad małoletnim cudzoziemcem umieszcza we wniosku informacje
+dotyczące małoletniego objętego wnioskiem na podstawie art. 7 ustawy z dnia 2 kwietnia 2009 r. o obywatelstwie
+polskim w pkt IX wniosku. W przypadku gdy wniosek obejmuje więcej niż jednego małoletniego, należy wypełnić
+aneks do pkt IX wniosku. Dla każdego kolejnego małoletniego należy wypełnić oddzielny egzemplarz aneksu.
+6. W przypadku gdy wniosek dotyczy wyłącznie małoletniego cudzoziemca, przedstawiciel ustawowy uzasadnia wniosek
+oraz wypełnia pkt I, III, IV, V, VI, VIII, IX ppkt 2 i 3 oraz X wniosku.
+7. Do wniosku dołącza się dokumenty potwierdzające dane i informacje zawarte w pkt I, V, VII lub w pkt IX wniosku.
+
+Dziennik Ustaw
+
+– 14 –
+
+Poz. 927
+
+8. Do wniosku dołącza się posiadane dokumenty potwierdzające informacje zawarte w pkt III i IV wniosku.
+
+9. Dokumentami potwierdzającymi dane i informacje, o których mowa powyżej, mogą być w szczególności dokumenty1):
+1) stwierdzające tożsamość i obywatelstwo;
+
+2) uprawniające do zamieszkania lub pobytu na terytorium Rzeczypospolitej Polskiej;
+3) odpisy aktów urodzenia2);
+
+4) odpisy aktów małżeństwa lub inne dokumenty określające stan cywilny3);
+5) stwierdzające tożsamość i obywatelstwo małżonka;
+6) stwierdzające tożsamość małoletniego/małoletnich;
+
+7) uprawniające małoletniego/małoletnich do zamieszkania lub pobytu na terytorium Rzeczypospolitej Polskiej;
+
+8) potwierdzające posiadanie obywatelstwa polskiego przez rodziców lub dalszych wstępnych;
+
+9) potwierdzające utratę przez cudzoziemca, jego dziecko/dzieci oraz jego wstępnych obywatelstwa polskiego;
+10) s twierdzające nabycie obywatelstwa obcego przez cudzoziemca lub jego dziecko/dzieci, w przypadku gdy w przeszłości
+posiadali obywatelstwo polskie;
+11) potwierdzające źródło utrzymania;
+
+12) potwierdzające osiągnięcia zawodowe, działalność polityczną i społeczną.
+
+ okument wydany w języku obcym składa się wraz z jego tłumaczeniem na język polski sporządzonym przez tłumacza przysięgłego
+albo przez konsula Rzeczypospolitej Polskiej, a kopie dokumentów – wraz z ich urzędowym poświadczeniem za zgodność z oryginałem.
+Cudzoziemcy składający wniosek za pośrednictwem wojewody dołączają odpisy aktów stanu cywilnego wydane na podstawie polskich
+ksiąg stanu cywilnego.
+Patrz – odnośnik nr 2.
+
+Dziennik Ustaw
+
+– 15 –
+
+Poz. 927
+
+Aneks do pkt IX1)
+wniosku o nadanie obywatelstwa polskiego
+
+Miejsce na wklejenie fotografii (4,5 cm x 3,5 cm) osoby, której dotyczy
+wniosek
+
+IX. Informacje dotyczące małoletniego objętego wnioskiem na podstawie art. 7
+ustawy z dnia 2 kwietnia 2009 r. o obywatelstwie polskim
+
+1. Dane małoletniego
+a) Imię (imiona)
+
+b) Nazwisko i nazwisko rodowe
+
+c) Data urodzenia (dzień, miesiąc, rok)
+
+d) Miejsce urodzenia (państwo, miejscowość)
+
+e) Imię i nazwisko ojca
+
+ neks ma zastosowanie w przypadku objęcia wnioskiem więcej niż jednego małoletniego. Dla każdego kolejnego małoletniego należy
+wypełnić oddzielny egzemplarz aneksu.
+
+Dziennik Ustaw
+
+– 16 –
+
+Poz. 927
+
+f) Imię i nazwisko rodowe matki
+
+g) Płeć (M – mężczyzna, K – kobieta)
+
+i) Stan cywilny
+
+j) Numer PESEL (jeżeli został nadany)
+
+h) Obywatelstwo
+
+2. Czy drugie z rodziców małoletniego złożyło oświadczenie o wyrażeniu zgody na nabycie przez
+małoletniego obywatelstwa polskiego – art. 7 ust. 2 pkt 2 ustawy z dnia 2 kwietnia 2009 r.
+o obywatelstwie polskim (wpisać TAK lub NIE oraz wskazać organ, przed którym złożono
+oświadczenie, oraz ewentualnie sygnaturę akt)
+
+3. Czy zostało złożone oświadczenie małoletniego, który ukończył 16 lat, o wyrażeniu zgody na
+nabycie obywatelstwa polskiego, o którym mowa w art. 8 ustawy z dnia 2 kwietnia 2009 r.
+o obywatelstwie polskim (wpisać TAK lub NIE oraz wskazać organ, przed którym złożono
+oświadczenie, oraz ewentualnie sygnaturę akt)
+
+Dziennik Ustaw
+
+– 17 –
+
+Poz. 927
+Załącznik nr 2
+
+WZÓR
+
+NADANIA OBYWATELSTWA POLSKIEGO
+
+Na podstawie art. 27 ust. 1 ustawy z dnia 2 kwietnia 2009 r. o obywatelstwie polskim (Dz. U. z 2012 r. poz. 161) stwierdza
+się, że
+
+(imię (imiona) i nazwisko, data i miejsce urodzenia, syn (córka) imię ojca i imię matki)
+
+Pan (Pani)
+
+nabył(a) obywatelstwo polskie zgodnie z postanowieniem
+
+PREZYDENTA RZECZYPOSPOLITEJ POLSKIEJ
+
+z dnia
+
+	Szef Kancelarii Prezydenta
+Rzeczypospolitej Polskiej
+
+Warszawa, dnia
+
+(dzień, miesiąc, rok)
+
+(podpis)
+
+(pieczęć urzędowa)
+
+Dziennik Ustaw
+
+– 18 –
+
+Poz. 927
+Załącznik nr 3
+
+WZÓR
+
+Zawiadomienie
+O ODMOWIE NADANIA OBYWATELSTWA POLSKIEGO
+
+Na podstawie art. 27 ust. 1 ustawy z dnia 2 kwietnia 2009 r. o obywatelstwie polskim (Dz. U. z 2012 r. poz. 161)
+zawiadamiam, że
+
+(imię (imiona) i nazwisko, data i miejsce urodzenia, syn (córka) imię ojca i imię matki)
+
+Pan (Pani)
+
+nie nabył(a) obywatelstwa polskiego, zgodnie z postanowieniem Prezydenta Rzeczypospolitej Polskiej Nr
+z dnia
+r. w sprawie odmowy nadania obywatelstwa polskiego.
+
+	Szef Kancelarii Prezydenta
+Rzeczypospolitej Polskiej
+
+(pieczęć urzędowa)
+
+Warszawa, dnia
+
+(dzień, miesiąc, rok)
+
+(podpis)

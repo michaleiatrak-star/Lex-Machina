@@ -1,0 +1,701 @@
+ŹRÓDŁO: Dz.U. 2024 poz. 1843 (ELI DU/2024/1843) - zmiana po t.j.; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2024/1843/text.pdf
+SHA-256 PDF: 21d45c8280c1233270029f7ceb6855201c53b9b0c1a25ab5a53f5101021fe48b
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2024/1843; wzory_urzedowe.py sprawdz --online)
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 13 grudnia 2024 r.
+Poz. 1843
+ROZPORZĄDZENIE
+PREZESA RADY MINISTRÓW
+z dnia 12 grudnia 2024 r.
+zmieniające rozporządzenie w sprawie sposobu dokumentowania kontroli operacyjnej
+prowadzonej przez Służbę Kontrwywiadu Wojskowego oraz przechowywania i przekazywania wniosków
+i zarządzeń, przechowywania, przekazywania oraz przetwarzania i niszczenia materiałów uzyskanych podczas
+prowadzenia tej kontroli, a także wzorów druków i rejestrów
+Na podstawie art. 31 ust. 16 ustawy z dnia 9 czerwca 2006 r. o Służbie Kontrwywiadu Wojskowego oraz Służbie Wywiadu Wojskowego (Dz. U. z 2024 r. poz. 1405) zarządza się, co następuje:
+§ 1. W rozporządzeniu Prezesa Rady Ministrów z dnia 27 września 2006 r. w sprawie sposobu dokumentowania kontroli
+operacyjnej prowadzonej przez Służbę Kontrwywiadu Wojskowego oraz przechowywania i przekazywania wniosków i zarządzeń, przechowywania, przekazywania oraz przetwarzania i niszczenia materiałów uzyskanych podczas prowadzenia tej
+kontroli, a także wzorów druków i rejestrów (Dz. U. z 2019 r. poz. 1768) wprowadza się następujące zmiany:
+
+użyte w § 2 w ust. 1 w pkt 2, 4 i 8, w § 3 w ust. 3, w § 5 w ust. 2 i w § 6, w różnym przypadku, wyrazy „Prokurator
+Generalny” zastępuje się użytymi w odpowiednim przypadku wyrazami „Pierwszy Zastępca Prokuratora Generalnego
+Prokurator Krajowy”;
+
+załączniki nr 1–3 i 6 do rozporządzenia otrzymują brzmienie, które jest określone odpowiednio w załącznikach nr 1–4
+do niniejszego rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.
+Prezes Rady Ministrów: D. Tusk
+
+Dziennik Ustaw
+
+Poz. 1843
+Załączniki do rozporządzenia Prezesa Rady Ministrów
+z dnia 12 grudnia 2024 r. (Dz. U. poz. 1843)
+
+Załączniki do rozporządzenia Prezesa Rady Ministrów z dnia………… (Dz. U. poz. ……..….)
+
+Załącznik nr 1
+
+Załącznik nr 1
+
+WZÓR
+WZÓR
+
+...............................................................
+(klauzula tajności po wypełnieniu)
+.........................................................
+(sygnatura literowo-cyfrowa)
+
+Warszawa, dnia …..........................
+
+............................................................
+(pieczątka nagłówkowa SKW)
+
+Egz. nr ..............
+
+WOJSKOWY SĄD OKRĘGOWY
+w WARSZAWIE
+WNIOSEK
+Szefa Służby Kontrwywiadu Wojskowego
+Nr ......................... z dnia ..............................
+Na podstawie art. 31 ust. 1, 6 lub 7 ustawy z dnia 9 czerwca 2006 r. o Służbie Kontrwywiadu Wojskowego oraz Służbie
+Wywiadu Wojskowego (Dz. U. z 2024 r. poz. 1405) wnoszę o:
+
+ZARZĄDZENIE/PRZEDŁUŻENIE*) KONTROLI OPERACYJNEJ
+w sprawie o kryptonimie ...................................... nr ewid. .......................... prowadzonej przez
+........................................................................ dotyczącej zadań Służby Kontrwywiadu Wojskowego określonych
+w art. 5 ust. 1 pkt …**) / ust. 2*), podejrzenia o popełnienie przestępstwa wymienionego w art. 5 ust. …………….**)
+ustawy z dnia 9 czerwca 2006 r. o Służbie Kontrwywiadu Wojskowego oraz Służbie Wywiadu Wojskowego, na okres
+................ **) miesięcy.
+Kontrola operacyjna polegająca na .....................................................................................................................................
+(rodzaj kontroli operacyjnej określony w art. 31 ust. 4 ustawy z dnia 9 czerwca 2006 r. o Służbie Kontrwywiadu
+Wojskowego oraz Służbie Wywiadu Wojskowego)
+
+realizowana przy wykorzystaniu:
+– współpracy z podmiotem zobowiązanym*)
+– oprogramowania*)
+– urządzenia elektronicznego*)
+– systemu teleinformatycznego*)
+– innego środka*) ………………………………………………………………………………………………………......
+(rodzajowe wskazanie planowanego do wykorzystania środka technicznego)
+
+przez zastosowanie jego funkcjonalności w zakresie …………………………………………………………………......
+(ogólne wskazanie funkcjonalności, która będzie wykorzystana)
+
+zmierzająca do uzyskania materiałów w postaci …………………………………………….............................................
+(rodzajowe wskazanie informacji lub danych, których uzyskanie jest planowane)
+
+będzie stosowana wobec ......................................................................................................................................................
+(dane osoby lub inne dane pozwalające na jednoznaczne określenie podmiotu lub przedmiotu, który ma być poddany kontroli
+operacyjnej, ze wskazaniem miejsca lub sposobu jej przeprowadzenia)
+
+UZASADNIENIE
+(opis przestępstwa, okoliczności uzasadniające potrzebę przeprowadzenia kontroli operacyjnej, powody stwierdzonej bezskuteczności lub nieprzydatności innych
+środków, przesłanki przedłużenia kontroli operacyjnej, w miarę możliwości kwalifikacja prawna czynu)
+
+.................................................................................................................................................................................................................
+.................................................................................................................................................................................................................
+.................................................................................................................................................................................................................
+............................................................................................................................................................. ....................................................
+numer strony / liczba stron
+…………………………………….
+(klauzula tajności po wypełnieniu)
+
+Dziennik Ustaw
+
+Poz. 1843
+
+...............................................................
+(klauzula tajności po wypełnieniu)
+.........................................................
+(sygnatura literowo-cyfrowa)
+
+Egz. nr ..............
+.................................................................................................................................................................................................................
+.................................................................................................................................................................................................................
+.................................................................................................................................................................................................................
+.................................................................................................................................................................................................................
+.................................................................................................................................................... .............................................................
+................................................................................................................................................................................................... ..............
+
+SZEF
+SŁUŻBY KONTRWYWIADU WOJSKOWEGO
+....................................................................................
+(podpis, pieczątka imienna)
+
+Niepotrzebne skreślić.
+Wpisać właściwe.
+
+numer strony / liczba stron
+…………………………………….
+(klauzula tajności po wypełnieniu)
+
+Dziennik Ustaw
+
+Poz. 1843
+
+..................................................................
+(klauzula tajności po wypełnieniu)
+
+.............................................................
+(sygnatura literowo-cyfrowa)
+
+Sygn. akt ............................................
+Egz. nr ......................
+Warszawa, dnia .................................
+Na podstawie art. 31 ust. ….… ustawy z dnia 9 czerwca 2006 r. o Służbie Kontrwywiadu Wojskowego oraz Służbie
+Wywiadu Wojskowego (Dz. U. z 2024 r. poz. 1405) postanawiam
+WYRAZIĆ ZGODĘ / NIE WYRAZIĆ ZGODY*)
+na wystąpienie do Wojskowego Sądu Okręgowego w Warszawie przez Szefa Służby Kontrwywiadu Wojskowego
+z wnioskiem o zarządzenie/przedłużenie*) kontroli operacyjnej w sprawie o kryptonimie ...................................... nr ewid.
+.......................... prowadzonej przez ....................................................................... dotyczącej zadań Służby Kontrwywiadu
+Wojskowego określonych w art. 5 ust. 1 pkt …**) / ust. 2*), podejrzenia o popełnienie przestępstwa wymienionego w art. 5
+ust. ………… **) ustawy z dnia 9 czerwca 2006 r. o Służbie Kontrwywiadu Wojskowego oraz Służbie Wywiadu
+Wojskowego, na okres ................ **) miesięcy.
+Kontrola operacyjna polegająca na ......................................................................................................................................
+(rodzaj kontroli operacyjnej określony w art. 31 ust. 4 ustawy z dnia 9 czerwca 2006 r. o Służbie Kontrwywiadu
+Wojskowego oraz Służbie Wywiadu Wojskowego)
+
+realizowana przy wykorzystaniu: ………………………………………………………………………………………….
+(rodzajowe wskazanie planowanego do wykorzystania środka technicznego)
+
+przez zastosowanie jego funkcjonalności w zakresie …………………………………………………………………......
+(ogólne wskazanie funkcjonalności, która będzie wykorzystana)
+
+zmierzająca do uzyskania materiałów w postaci …………………………………………….............................................
+(rodzajowe wskazanie informacji lub danych, których uzyskanie jest planowane)
+
+stosowana wobec .................................................................................................................................................................
+(dane osoby lub inne dane pozwalające na jednoznaczne określenie podmiotu lub przedmiotu, który ma być poddany kontroli operacyjnej, ze wskazaniem miejsca
+lub sposobu jej przeprowadzenia)
+
+UZASADNIENIE
+(w przypadku odmowy wyrażenia zgody)
+
+.................................................................................................................................................................................................................
+.......................................................................................................................................... .......................................................................
+......................................................................................................................................................................................... ........................
+.................................................................................................................................................................................................................
+.................................................................................................................................................................................................................
+.................................................................................................................................................................................................................
+PIERWSZY ZASTĘPCA
+PROKURATORA GENERALNEGO
+PROKURATOR KRAJOWY
+
+……………………………………………
+(podpis, pieczątka imienna)
+
+Niepotrzebne skreślić.
+Wpisać właściwe.
+
+numer strony / liczba stron
+…………………………………….
+(klauzula tajności po wypełnieniu)
+
+Dziennik Ustaw
+
+Poz. 1843
+
+..................................................................
+(klauzula tajności po wypełnieniu)
+
+...............................................................
+(sygnatura literowo-cyfrowa)
+
+Sygn. akt ................................................
+Egz. nr ......................
+Warszawa, dnia .................................
+
+POSTANOWIENIE
+Wojskowy Sąd Okręgowy w Warszawie w składzie:
+Sędzia..................................................................................................................................................................................
+przy udziale ........................................................................................................................................................................
+po rozpoznaniu wniosku Szefa Służby Kontrwywiadu Wojskowego w przedmiocie zarządzenia/przedłużenia*) kontroli
+operacyjnej na podstawie art. 31 ust. 1, 3, 6 lub 7*) ustawy z dnia 9 czerwca 2006 r. o Służbie Kontrwywiadu
+Wojskowego oraz Służbie Wywiadu Wojskowego (Dz. U. z 2024 r. poz. 1405) postanawia
+
+ZARZĄDZIĆ / PRZEDŁUŻYĆ / ODMÓWIĆ ZARZĄDZENIA / ODMÓWIĆ PRZEDŁUŻENIA*)
+kontrolę(-li) operacyjną(-nej) polegającą(-cej) na ................................................................................................................
+(rodzaj kontroli operacyjnej określony w art. 31 ust. 4 ustawy z dnia 9 czerwca 2006 r.
+o Służbie Kontrwywiadu Wojskowego oraz Służbie Wywiadu Wojskowego)
+
+realizowaną(-nej) przy wykorzystaniu …………………………………………………………………………………….
+(rodzajowe wskazanie planowanego do wykorzystania środka technicznego)
+
+przez zastosowanie jego funkcjonalności w zakresie …………………………………………………………………......
+(ogólne wskazanie funkcjonalności, która będzie wykorzystana)
+
+zmierzającą(-cej) do uzyskania materiałów w postaci ……………………………………………......................................
+(rodzajowe wskazanie informacji lub danych, których uzyskanie jest planowane)
+
+w sprawie o kryptonimie ....................... nr ewid. ............................
+na okres ……………………………………………………………… to jest do dnia ………………………………..…...
+(czas prowadzonej kontroli operacyjnej obliczony zgodnie z treścią art. 123 § 2 k.p.k.)
+
+wobec ……………………………………………………………………………………………………………………...
+(dane osoby lub inne dane pozwalające na jednoznaczne określenie podmiotu lub przedmiotu, który ma być poddany kontroli operacyjnej, ze wskazaniem miejsca
+lub sposobu jej przeprowadzenia)
+
+UZASADNIENIE
+
+.................................................................................................................................................................................................................
+.................................................................................................................................................................................................................
+.......................................................................................................................................................... .......................................................
+......................................................................................................................................................................................................... ........
+
+SĘDZIA WOJSKOWEGO SĄDU OKRĘGOWEGO
+...........................................................................................
+(podpis, pieczątka imienna)
+
+_________
+Niepotrzebne skreślić.
+Wykonano w 3 egzemplarzach:
+Egz. nr 1 – Wojskowy Sąd Okręgowy w Warszawie
+Egz. nr 2 – Pierwszy Zastępca Prokuratora Generalnego Prokurator Krajowy
+Egz. nr 3 – Służba Kontrwywiadu Wojskowego
+Wykonał: ..................................
+
+numer strony / liczba stron
+…………………………………….
+(klauzula tajności po wypełnieniu)
+
+Dziennik Ustaw
+
+Poz. 1843
+Załącznik nr 2
+Załącznik nr 2
+
+WZÓR
+WZÓR
+...............................................................
+(klauzula tajności po wypełnieniu)
+................................................
+(sygnatura literowo-cyfrowa)
+
+Egz. nr ...........
+SŁUŻBA KONTRWYWIADU WOJSKOWEGO
+PIERWSZY ZASTĘPCA
+PROKURATORA GENERALNEGO
+PROKURATOR KRAJOWY
+
+Wnoszę o wyrażenie zgody na zarządzenie kontroli operacyjnej w przypadkach niecierpiących zwłoki,
+w okolicznościach i formie czynności, wskazanych poniżej.
+SZEF
+SŁUŻBY KONTRWYWIADU WOJSKOWEGO
+......................................................................................
+(data, podpis, pieczątka imienna)
+
+________________________________________________________________________________________________________
+
+Wyrażam zgodę / nie wyrażam zgody*)
+UZASADNIENIE
+(w przypadku odmowy wyrażenia zgody)
+
+................................................................................................................................................................................................ .................
+.................................................................................................................................................................................................................
+.................................................................................................................................................................................................................
+.................................................................................................................................................................................................................
+PIERWSZY ZASTĘPCA
+PROKURATORA GENERALNEGO
+PROKURATOR KRAJOWY
+
+…..………………………………..
+(data, godzina, podpis, pieczątka imienna)
+
+Warszawa, dnia .............................. godzina …………..
+
+ZARZĄDZENIE NR .................................
+(nr w rejestrze)
+
+Szefa Służby Kontrwywiadu Wojskowego z dnia ..................................................
+Na podstawie art. 31 ust. 3 ustawy z dnia 9 czerwca 2006 r. o Służbie Kontrwywiadu Wojskowego oraz Służbie
+Wywiadu Wojskowego (Dz. U. z 2024 r. poz. 1405) zarządzam:
+KONTROLĘ OPERACYJNĄ W PRZYPADKACH NIECIERPIĄCYCH ZWŁOKI
+w sprawie nr ewid. ........................ kryptonim .................................................. prowadzonej przez
+........................................... dotyczącej podejrzenia o popełnienie przestępstwa wymienionego w art. 5 ust. ………..........
+ustawy z dnia 9 czerwca 2006 r. o Służbie Kontrwywiadu Wojskowego oraz Służbie Wywiadu Wojskowego, na okres
+................................................. miesięcy, począwszy od dnia ........................... godz. ................
+Kontrola operacyjna polegająca na ......................................................................................................................................
+(rodzaj kontroli operacyjnej określony w art. 31 ust. 4 ustawy z dnia 9 czerwca 2006 r. o Służbie Kontrwywiadu Wojskowego oraz Służbie Wywiadu Wojskowego)
+
+realizowana przy wykorzystaniu:
+– współpracy z podmiotem zobowiązanym*)
+– oprogramowania*)
+– urządzenia elektronicznego*)
+– systemu teleinformatycznego*)
+…………………..................................
+(klauzula tajności po wypełnieniu)
+
+numer strony / liczba stron
+
+Dziennik Ustaw
+
+Poz. 1843
+
+...............................................................
+(klauzula tajności po wypełnieniu)
+................................................
+(sygnatura literowo-cyfrowa)
+
+Egz. nr ...........
+
+– innego środka*) ………………………………………………………………………………………………………......
+(rodzajowe wskazanie planowanego do wykorzystania środka technicznego)
+
+przez zastosowanie jego funkcjonalności w zakresie …………………………………………………………………......
+(ogólne wskazanie funkcjonalności, która będzie wykorzystana)
+
+zmierzająca do uzyskania materiałów w postaci …………………………………………….............................................
+(rodzajowe wskazanie informacji lub danych, których uzyskanie jest planowane)
+
+będzie stosowana wobec ......................................................................................................................................................
+(dane osoby lub inne dane pozwalające na jednoznaczne określenie podmiotu lub przedmiotu, który ma być poddany kontroli operacyjnej, ze wskazaniem miejsca
+lub sposobu jej przeprowadzenia)
+
+UZASADNIENIE
+(opis przestępstwa, kwalifikacja prawna, wskazanie okoliczności uzasadniających potrzebę przeprowadzenia kontroli operacyjnej,
+podstawy dla twierdzenia, że inne środki będą bezskuteczne lub nieprzydatne, przesłanki działania w trybie niecierpiącym zwłoki)
+
+.................................................................................................................................................................................................................
+.................................................................................................................................................................................................................
+.................................................................................................................................................................................................................
+.................................................................................................................................................................................................................
+.................................................................................................................................................................................................................
+.................................................................................................................................................................................................................
+....................................................................................................................................................... ..........................................................
+...................................................................................................................................................................................................... ...........
+.................................................................................................................................................................................................................
+.................................................................................................................................................................................................................
+.................................................................................................................................................................................................................
+.................................................................................................................................. ...............................................................................
+................................................................................................................................................................................. ................................
+
+SZEF
+SŁUŻBY KONTRWYWIADU WOJSKOWEGO
+.....................................................................................
+(podpis, pieczątka imienna)
+
+Niepotrzebne skreślić.
+
+…………………..................................
+(klauzula tajności po wypełnieniu)
+
+numer strony / liczba stron
+
+Dziennik Ustaw
+
+Poz. 1843
+
+...............................................................
+(klauzula tajności po wypełnieniu)
+................................................
+(sygnatura literowo-cyfrowa)
+
+Egz. nr ...........
+
+WOJSKOWY SĄD OKRĘGOWY W WARSZAWIE
+Wnoszę o wyrażenie zgody na kontynuowanie zarządzonej przeze mnie kontroli operacyjnej w przypadkach
+niecierpiących zwłoki, w okolicznościach i formie określonych w treści zarządzenia.
+SZEF
+SŁUŻBY KONTRWYWIADU WOJSKOWEGO
+....................................................................................
+(podpis, pieczątka imienna)
+
+________________________________________________________________________________________________________
+
+Sygn. akt ........................
+Warszawa, dnia ......................................
+
+POSTANOWIENIE
+Wojskowy Sąd Okręgowy w Warszawie w składzie:
+Sędzia...................................................................................................................................................................................
+przy udziale .........................................................................................................................................................................
+po rozpoznaniu wniosku Szefa Służby Kontrwywiadu Wojskowego w przedmiocie kontynuowania kontroli operacyjnej
+zarządzonej w przypadku niecierpiącym zwłoki na podstawie art. 31 ust. 3 ustawy z dnia 9 czerwca 2006 r. o Służbie
+Kontrwywiadu Wojskowego oraz Służbie Wywiadu Wojskowego (Dz. U. z 2024 r. poz. 1405) postanawia
+
+WYRAZIĆ ZGODĘ / ODMÓWIĆ WYRAŻENIA ZGODY*)
+na kontynuowanie kontroli operacyjnej polegającej na …………………………………………………………………..
+(rodzaj kontroli operacyjnej określony w art. 31 ust. 4 ustawy z dnia 9 czerwca 2006 r. o Służbie Kontrwywiadu Wojskowego oraz Służbie Wywiadu
+Wojskowego)
+
+realizowanej przy wykorzystaniu ………….......................……………………………………………………………….
+(rodzajowe wskazanie planowanego do wykorzystania środka technicznego)
+
+przez zastosowanie jego funkcjonalności w zakresie …………………………………………………………………......
+(ogólne wskazanie funkcjonalności, która będzie wykorzystana)
+
+zmierzającej do uzyskania materiałów w postaci …………………………………………….............................................
+(rodzajowe wskazanie informacji lub danych, których uzyskanie jest planowane)
+
+w sprawie o kryptonimie ................ nr ewid. ...................
+na okres ……………………………………………………………… to jest do dnia ………………………………..…...
+(czas prowadzonej kontroli operacyjnej obliczony zgodnie z treścią art. 123 § 2 k.p.k.)
+
+wobec ………………………………………………………………………………………………………………………………….
+(dane osoby lub inne dane pozwalające na jednoznaczne określenie podmiotu lub przedmiotu, który ma być poddany kontroli operacyjnej,
+ze wskazaniem miejsca lub sposobu jej przeprowadzenia)
+
+UZASADNIENIE
+
+..................................................................................................................................................................................... ............................
+.................................................................................................................................................................................................................
+.................................................................................................................................................................................................................
+.................................................................................................................................................................................................................
+
+SĘDZIA WOJSKOWEGO SĄDU OKRĘGOWEGO
+..........................................................................................
+(podpis, pieczątka imienna)
+
+_____________
+Niepotrzebne skreślić.
+Wykonano w 3 egzemplarzach:
+Egz. nr 1 – Wojskowy Sąd Okręgowy w Warszawie
+Egz. nr 2 – Pierwszy Zastępca Prokuratora Generalnego Prokurator Krajowy
+Egz. nr 3 – Służba Kontrwywiadu Wojskowego
+Wykonał: ...........................
+
+…………………..................................
+(klauzula tajności po wypełnieniu)
+
+numer strony / liczba stron
+
+Dziennik Ustaw
+
+Poz. 1843
+Załącznik nr 3
+
+WZÓR
+
+.........................................................
+(sygnatura literowo-cyfrowa)
+
+WZÓR
+...............................................................
+(klauzula tajności po wypełnieniu)
+
+Załącznik nr 3
+
+SŁUŻBA KONTRWYWIADU WOJSKOWEGO
+
+Warszawa, dnia ....................
+
+Egz. nr ...........
+PIERWSZY ZASTĘPCA
+PROKURATORA GENERALNEGO
+PROKURATOR KRAJOWY
+
+INFORMACJA
+o wynikach kontroli operacyjnej
+Zgodnie z postanowieniem Wojskowego Sądu Okręgowego w Warszawie z dnia ......................... sygn.
+akt .............. wydanym po uprzednim udzieleniu zgody przez Pierwszego Zastępcę Prokuratora Generalnego
+Prokuratora Krajowego w dniu ......... na wniosek Szefa Służby Kontrwywiadu Wojskowego nr .... przeprowadzona
+została kontrola operacyjna w sprawie nr ........ kryptonim .......................... prowadzonej przez
+……………………….....................................................................
+(nazwa jednostki (komórki organizacyjnej) Służby Kontrwywiadu Wojskowego)
+
+Kontrolę operacyjną przeprowadzono w celu realizacji zadań Służby Kontrwywiadu Wojskowego określonych
+w art. 5 ust. …………………. ustawy z dnia 9 czerwca 2006 r. o Służbie Kontrwywiadu Wojskowego oraz Służbie
+Wywiadu Wojskowego (Dz. U. z 2024 r. poz. 1405)
+....................................................................................................................................................................................
+(opis sprawy lub przestępstwa)
+
+....................................................................................................................................................................................
+....................................................................................................................................................................................
+Dane osoby, wobec której zastosowano kontrolę operacyjną: ..................................................................................
+....................................................................................................................................................................................
+....................................................................................................................................................................................
+Rodzaj kontroli operacyjnej, okres, miejsce i sposób jej stosowania: ......................................................................
+....................................................................................................................................................................................
+................................................................................................................................. ...................................................
+....................................................................................................................................................................................
+Opis uzyskanych materiałów oraz ocena skuteczności zastosowania kontroli operacyjnej: ....................................
+............................................................................................................................................................ ........................
+....................................................................................................................................................................................
+....................................................................................................................................................................................
+....................................................................................................................................................................................
+W wyniku kontroli operacyjnej uzyskano informacje / nie uzyskano informacji*) o przestępstwie określonym
+w art. ........ k.k.
+SZEF
+SŁUŻBY KONTRWYWIADU WOJSKOWEGO
+_________
+
+.................................................................................
+(podpis)
+
+Niepotrzebne skreślić.
+Wykonano w 2 egz.
+Egz. nr 1 – Służba Kontrwywiadu Wojskowego
+Egz. nr 2 – Pierwszy Zastępca Prokuratora Generalnego Prokurator Krajowy
+Wykonał: ..........................
+
+numer strony / liczba stron
+…………………………………….
+(klauzula tajności po wypełnieniu)
+
+(klauzula tajności po wypełnieniu)
+
+Egzemplarz pojedynczy
+
+(klauzula tajności po wypełnieniu)
+
+...............................................................
+
+KATEGORIA arch. ............................
+Zawiera: ................................ str.
+Rozpoczęto: ..........................
+Zakończono: .........................
+
+Dziennik Ustaw
+
+REJESTR
+WNIOSKÓW, ZARZĄDZEŃ SZEFA KONTRWYWIADU WOJSKOWEGO W SPRAWIE KONTROLI
+OPERACYJNEJ ORAZ ZGÓD PIERWSZEGO ZASTĘPCY PROKURATORA GENERALNEGO
+PROKURATORA KRAJOWEGO I POSTANOWIEŃ WOJSKOWEGO SĄDU OKRĘGOWEGO W WARSZAWIE
+
+(pieczęć nagłówkowa jednostki / komórki organizacyjnej
+Służby Kontrwywiadu Wojskowego)
+
+(sygnatura literowo-cyfrowa)
+
+.........................................................
+
+WZÓR
+
+WZÓR
+...............................................................
+
+Załącznik nr 4
+Załącznik nr 4
+
+– 10 –
+Poz. 1843
+
+Numer
+i kryptonim
+sprawy
+
+Jednostka/
+komórka
+organizacyjna
+Służby
+Kontrwywiadu
+Wojskowego
+prowadząca
+sprawę
+
+Rodzaj
+wnioskowanej
+kontroli
+operacyjnej, której
+dotyczy wniosek
+
+przedłużenie w trybie art. 31 ust. 6
+ustawy z dnia 9 czerwca 2006 r.
+o Służbie Kontrwywiadu
+Wojskowego oraz Służbie Wywiadu
+Wojskowego
+
+przedłużenie w trybie art. 31 ust. 7
+ustawy z dnia 9 czerwca 2006 r.
+o Służbie Kontrwywiadu
+Wojskowego oraz Służbie Wywiadu
+Wojskowego
+
+o przedłużenie w trybie art. 31
+ust. 6 ustawy z dnia 9 czerwca
+2006 r. o Służbie
+Kontrwywiadu Wojskowego oraz
+Służbie Wywiadu Wojskowego
+
+o przedłużenie w trybie art. 31
+ust. 7 ustawy z dnia 9 czerwca
+2006 r. o Służbie
+Kontrwywiadu Wojskowego
+oraz Służbie Wywiadu
+Wojskowego
+
+Stanowisko
+Pierwszego
+Zastępcy
+Prokuratora
+Generalnego
+Prokuratora
+Krajowego,
+data stanowiska
+
+Numer pisma
+dotyczącego
+uzyskanych
+informacji
+w toku stosowania
+kontroli operacyjnej
+
+numer strony / liczba stron
+
+Okres
+stosowania
+kontroli
+operacyjnej
+
+– 11 –
+
+(klauzula tajności po wypełnieniu)
+
+Numer i data zarządzenia
+Szefa Służby
+Kontrwywiadu
+Wojskowego wydanego
+na podstawie art. 31
+ust. 3 ustawy z dnia
+9 czerwca 2006 r.
+o Służbie Kontrwywiadu
+Wojskowego oraz
+Służbie Wywiadu
+Wojskowego
+przedłużenie w trybie
+art. 31 ust. 6 ustawy
+z dnia 9 czerwca 2006 r.
+o Służbie
+Kontrwywiadu
+Wojskowego oraz
+Służbie Wywiadu
+Wojskowego
+przedłużenie w trybie
+art. 31 ust. 7 ustawy
+z dnia 9 czerwca 2006 r.
+o Służbie Kontrwywiadu
+Wojskowego oraz
+Służbie Wywiadu
+Wojskowego
+
+Egzemplarz pojedynczy
+
+Dziennik Ustaw
+
+...............................................................
+
+Numer i sygnatura akt postanowienia
+Wojskowego Sądu Okręgowego
+wydanego w trybie art. 31 ust. 1
+ustawy z dnia 9 czerwca 2006 r.
+o Służbie Kontrwywiadu
+Wojskowego oraz Służbie Wywiadu
+Wojskowego
+
+Numer i data wniosku
+o zastosowanie
+kontroli operacyjnej w trybie
+art. 31 ust. 1 ustawy z dnia
+9 czerwca 2006 r. o Służbie
+Kontrwywiadu Wojskowego oraz
+Służbie Wywiadu Wojskowego
+
+(klauzula tajności po wypełnieniu)
+
+...............................................................
+
+Poz. 1843

@@ -2,7 +2,8 @@ a2499abd181c6ca70a47853d17a536ed264001d0b896d5959d02da3314c9454d  ./KATALOG-TJ.m
 f57b55a1125ef93c9452512413a33b5385760307a9806d88da572fe0b2bd9de4  ./MAPA-AKTOW.md
 95f14c1525e87df46e74336bef9c072d7bcab6f3402ce19fac9afa63a168f60f  ./MAPA-POKRYCIA.md
 c1cccf7db6d09928c5aff063b7fc990028daab838a0ccdc59172a89cf87697ae  ./PORTABILITY-MANIFEST.md
-b6390ac752c553e531d3d0eee5506c15bb24ca237f55b2660b9ba570f2e17f5a  ./SKILL.md
+d219c6e2ed85693dc4fe05136f381af9898a8c15238eda82a9c0b9c37027239c  ./SKILL.md
+140fda3fa68efee42319e985a34679933da878d0cc982baf1a14723cb321b8a5  ./WZORY-URZEDOWE.md
 dadfd03f05260f342babd23ca2b3d81f948c1568f131cd5e8a8637cfeb7bab5c  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
 97eed79be4e8b3939d362904964a07aa2a19097537f1f6e0ca68973b075416d9  ./modules/mod-AML-nadzor-finansowy-instytucje.md
@@ -16,4 +17,4 @@ c658e80876c9f26f9d3b9e345ecac9d459988a577e48d2327fa9934bcb5d07eb  ./modules/mod-
 44bde863e1f7d859f99fc65579bbe01f24d117da9ebce3419cda8b8df10bc49d  ./modules/mod-ustawa-dostepnosc-produktow-uslug-EAA.md
 68034bff8b4dcbbea7d2afb7b51e0fb599f8d5e34deb283ba71ad1d1f4a372ff  ./modules/mod-ustawa-nauczyciele-uczelnie.md
 afcb4291e6f0106c7f592cd7d42913315ef064323176a3b4cace2efea60522ac  ./modules/mod-ustawa-sygnalisci.md
-9e2c05d19e4675be5d714d7ddaace5e9b3c7eadb43a588eba29203bb8441f56d  ./references/CHANGELOG.md
+382d5759018bc130c7d54951c97d07e30fcd68d3c64f61facf95fa4fcbad7f7f  ./references/CHANGELOG.md

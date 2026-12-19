@@ -1,0 +1,142 @@
+ŹRÓDŁO: Dz.U. 2017 poz. 541 (ELI DU/2017/541) - tekst pierwotny; wzory, których dotyczy: rejestr/DU.json
+PDF: https://api.sejm.gov.pl/eli/acts/DU/2017/541/text.pdf
+SHA-256 PDF: 5fa443b7335565f88a2c8220636a2faf08884c29eacb0e41f4dda66c2a17d63e
+POBRANO: 2026-12-19
+KOPIA ROBOCZA: przed użyciem sprawdź aktualność (isap_lookup DU/2017/541; wzory_urzedowe.py sprawdz --online)
+
+Marek Głuch
+
+DZIENNIK USTAW
+RZECZYPOSPOLITEJ POLSKIEJ
+Warszawa, dnia 15 marca 2017 r.
+Poz. 541
+ROZPORZĄDZENIE
+MINISTRA ROLNICTWA I ROZWOJU WSI 1)
+z dnia 3 marca 2017 r.
+w sprawie wzoru imiennego okresowego upoważnienia do przeprowadzenia kontroli przez pracowników
+Inspekcji Jakości Handlowej Artykułów Rolno-Spożywczych
+Na podstawie art. 25 ust. 7 ustawy z dnia 21 grudnia 2000 r. o jakości handlowej artykułów rolno-spożywczych (Dz. U.
+z 2016 r. poz. 1604, 1948, 1961 i 2007) zarządza się, co następuje:
+§ 1. Rozporządzenie określa wzór imiennego okresowego upoważnienia do przeprowadzenia kontroli przez pracowników Inspekcji Jakości Handlowej Artykułów Rolno-Spożywczych, o której mowa w art. 25 ustawy z dnia 21 grudnia 2000 r.
+o jakości handlowej artykułów rolno-spożywczych, stanowiący załącznik do rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie po upływie 7 dni od dnia ogłoszenia.
+Minister Rolnictwa i Rozwoju Wsi: K. Jurgiel
+
+Minister Rolnictwa i Rozwoju Wsi kieruje działem administracji rządowej – rynki rolne, na podstawie § 1 ust. 2 pkt 3 rozporządzenia
+Prezesa Rady Ministrów z dnia 17 listopada 2015 r. w sprawie szczegółowego zakresu działania Ministra Rolnictwa i Rozwoju Wsi
+(Dz. U. poz. 1906).
+
+Dziennik Ustaw
+
+WZÓR
+
+Poz. 541
+
+Załącznik do rozporządzenia
+Ministra
+Rolnictwa
+i Rozwoju Wsi
+Załącznik
+rozporządzenia
+Ministra Rolnictwa
+i Rozwoju Wsi
+dnia
+marca
+2017
+(poz.
+z dnia 3 marca 2017 r.541)
+WZÓR
+
+Awers:
+Awers:
+
+Załącznik do rozporządzenia
+Ministra Rolnictwa i Rozwoju Wsi
+z dnia 3 marca 2017 r.
+
+IMIENNE OKRESOWE UPOWAŻNIENIE DO PRZEPROWADZENIA KONTROLI
+Oznaczenie organu przeprowadzającego kontrolę
+
+WZÓR
+
+Awers:
+
+Numer upoważnienia ...........................
+
+DANE KONTROLUJĄCEGO
+
+1. Nazwisko
+
+2. Imię
+
+IMIENNE OKRESOWE UPOWAŻNIENIE DO PRZEPROWADZENIA KONTROLI
+3. Nr legitymacji służbowej
+
+Oznaczenie organu przeprowadzającego kontrolę
+Podstawa prawna:
+
+DANE KONTROLUJĄCEGO
+OKRES
+OBOWIĄZYWANIA UPOWAŻNIENIA:
+
+1. Nazwisko
+Od dnia ........................................................................
+Nr legitymacji
+Pieczęć
+urzędowasłużbowej
+
+2. Imię
+Do dnia .........................................................
+Data i miejsce wystawienia oraz podpis osoby udzielającej upoważnienia z podaniem
+zajmowanego stanowiska lub pełnionej funkcji
+
+Podstawa prawna:
+
+OKRES OBOWIĄZYWANIA UPOWAŻNIENIA:
+
+Od dnia .........................................................................
+Pieczęć urzędowa
+
+Numer upoważnienia ............................
+
+Do dnia..........................................................
+Data i miejsce wystawienia oraz podpis osoby udzielającej upoważnienia z podaniem
+zajmowanego stanowiska lub pełnionej funkcji
+
+Rewers:
+
+ZAKRES PRZEDMIOTOWY KONTROLI
+
+Rewers:
+Rewers:
+
+ZAKRES PRZEDMIOTOWY KONTROLI
+
+Objaśnienia:
+1) upoważnienie jest wydrukowane na papierze offsetowym w kolorze białym o gramaturze
+90g/m2;
+Objaśnienia:
+2) tekst
+upoważnienia jest koloru czarnego;
+jest wydrukowane
+papierze
+3) upoważnienie
+wymiary upoważnienia
+- 70 mm xna100
+mm. offsetowym w kolorze białym o gramaturze
+90g/m2;
+2) tekst upoważnienia jest koloru czarnego;
+
+Objaśnienia:
+3) jest
+wymiary
+upoważnienia
+mm x 100
+mm. białym o gramaturze 90 g/m2;
+1) upoważnienie
+wydrukowane
+na papierze- 70
+offsetowym
+w kolorze
+2) tekst upoważnienia jest koloru czarnego;
+3) wymiary upoważnienia – 70 mm x 100 mm.
