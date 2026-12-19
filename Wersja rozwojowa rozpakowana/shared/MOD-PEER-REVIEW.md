@@ -1,14 +1,19 @@
 # MOD-PEER-REVIEW — weryfikacja krzyżowa pisma przed złożeniem
 
-> Wersja: 2.1.0 (2026-12-19, F-246: trzecia rola — przeciwnik procesowy; reguła R-8 o przypisywaniu twierdzeń
-> przeciwnikowi; F-245: sędzia referent właściwy dla sprawy i red team strony) | Typ: moduł jakości | shared/
+> Wersja: 2.2.0 (2026-12-19, F-247: metody europejskie ról, rejestr atrybucji we wszystkich rolach, reguły
+> R-9…R-13, test mutacyjny §7; F-246: przeciwnik procesowy, R-8; F-245: sędzia referent i red team strony) | Typ: moduł jakości | shared/
 > Wywoływany z: pisma-procesowe-v3 (W3, krok W3.7 — po HYBRID-VALIDATION)
 > Opcjonalny: TAK — aktywuj gdy pismo ma status GOTOWE DO ZŁOŻENIA i dotyczy
 >             sprawy o wartości powyżej progu istotności lub wysokiego ryzyka
-> Podstawa ekspercka: Suntum ALI-ABA 2007 ("No pleading of substance leaves the office without first being
-> freely circulated to at least one other attorney."); A. Scalia, B.A. Garner, Making Your Case: The Art of
-> Persuading Judges (2008) — jak sędzia czyta pismo; G. Klein, Performing a Project Premortem, Harvard Business
-> Review, wrzesień 2007 — pre-mortem; art. 233 § 1 k.p.c. — ocena całego zebranego materiału.
+> Podstawa ekspercka (role — źródła europejskie): metoda relacyjna (Relationstechnik: stacja powoda —
+> Schlüssigkeit, stacja pozwanego — Erheblichkeit, stacja dowodowa; Anwaltsgutachten ze stacją celowości);
+> Opinia CCJE nr 11 (2008) o jakości orzeczeń, pkt 39 i 41; ELI–UNIDROIT Model European Rules of Civil
+> Procedure (2020), reguły 2–4 i 89; Kodeks etyki CCBE, pkt 4.4 (zakaz informacji fałszywej lub wprowadzającej
+> sąd w błąd); UK MoD DCDC, Red Teaming Handbook, 3. wyd. (2021); art. 227, 229–230, 233 § 1 k.p.c.
+> Podstawa ekspercka (agenci): Dhuliawala i in., Chain-of-Verification, Findings ACL 2024 — pytania
+> weryfikacyjne odpowiadane niezależnie od projektu (R-9, rejestr atrybucji); Verga i in., Replacing Judges
+> with Juries (PoLL), arXiv:2404.18796 — panel zróżnicowanych oceniających zamiast jednego (trzy role,
+> najgorszy werdykt); test z wprowadzonymi błędami (§7) — miara czułości ról zamiast deklaracji.
 
 ---
 
@@ -16,7 +21,7 @@
 
 Trzy niezależne przeglądy gotowego pisma, każdy w osobnym kontekście:
 - **sędzia referent** (§3.1) — organ, który rozstrzyga na podstawie pisma, dobrany do tej sprawy;
-- **red team strony** (§3.2) — zespół strony, który zakłada przegraną i szuka jej przyczyn;
+- **red team strony** (§3.2) — zespół strony, który kwestionuje założenia autora i szuka przyczyn przegranej;
 - **przeciwnik procesowy** (§3.3) — pełnomocnik drugiej strony, który szuka każdej nieprawdy w piśmie,
   zaczynając od twierdzeń przypisanych jego klientom (R-8).
 
@@ -40,7 +45,11 @@ Wejście wszystkich ról:
 1. pismo do przeglądu;
 2. WSZYSTKIE wcześniejsze pisma tej samej strony w sprawie (R-1);
 3. akta, także pisma i dowody przeciwnika, ze skanami;
-4. lista powołań zweryfikowanych w W3.1/W3.2 (przepis, orzeczenie, karta akt sprawdzona na skanie) (R-4).
+4. lista powołań zweryfikowanych w W3.1/W3.2 (przepis, orzeczenie, karta akt sprawdzona na skanie) (R-4) —
+   KOMPLETNA: każde orzeczenie, pozycja literatury i cytat z pisma z datą, dosłownym brzmieniem i kanałem odczytu;
+5. dossier sprawy (zalecane przy aktach > 100 kart): macierz faktów ze stanowiskami stron i sekcją „czego
+   przeciwnik NIE twierdzi”, chronologia, zestawienie osób (strony, pełnomocnicy, świadkowie, uczestnicy, organy).
+   Sporządza je osobny agent WYŁĄCZNIE z akt (nigdy z pisma), każdy wiersz z kartą i dosłownym cytatem (R-14).
 
 ---
 
@@ -82,25 +91,32 @@ profesjonalnego pełnomocnika. Rola stosuje reguły TEGO organu:
 | Sąd lub rzecznik dyscyplinarny | ustawa ustrojowa zawodu, regulamin | przedmiot przewinienia, przedawnienie |
 | Organ zagraniczny | procedura tej jurysdykcji (UP-5) | dopuszczalność według tamtego prawa |
 
-SR-2 Dopuszczalność przed meritum (MOD-DOPUSZCZALNOSC-GATE D1–D8). Wada wykluczająca żądanie = KRYTYCZNA.
-SR-3 Rozstrzygnięcie KAŻDEGO wniosku (petitum i dowody): uwzględniam / częściowo / pomijam / oddalam / zwrot,
-     z podstawą. Wnioski ewentualne oceniaj także pod kątem, czy chronią przed zwrotem całego pisma.
-SR-4 Oceny 1–10 obu stron: siła merytoryczna, warsztat, zgodność z aktami, wiarygodność autora.
-SR-5 Co przekonuje i co pomija jako dygresję — u każdej strony, z cytatem.
-SR-6 Pytania na rozprawę: po 5 do każdej strony.
-SR-7 Notatka referenta: najbardziej narażone żądania i podmioty, kluczowe ustalenia, rola biegłego, kwota;
-     odbiór autorów (amator / profesjonalista / strona zaangażowana w konflikt) ze zdaniami.
+Metoda: stacje relacyjne (Relationstechnik), w kolejności R-9 (akta i pisma przeciwnika przed pismem strony).
+SR-2 Stacja dopuszczalności (MOD-DOPUSZCZALNOSC-GATE D1–D8). Wada wykluczająca żądanie = KRYTYCZNA.
+SR-3 Stacja strony (Schlüssigkeit): twierdzenia strony przyjęte za prawdziwe — czy uzasadniają żądanie;
+     przesłanka ↔ twierdzenie ↔ dowód.
+SR-4 Stacja przeciwnika (Erheblichkeit): czy obrona przyjęta za prawdziwą podważa żądanie; fakty sporne,
+     przyznane, niezaprzeczone (229–230 k.p.c.).
+SR-5 Rejestr atrybucji (R-8, R-10…R-12) — jak PP-1.
+SR-6 Stacja dowodowa: istotność, ciężar dowodu, rozstrzygnięcie KAŻDEGO wniosku (uwzględniam / częściowo /
+     pomijam / oddalam / zwrot) z podstawą; wnioski ewentualne także pod kątem ochrony przed zwrotem pisma.
+SR-7 Oceny 1–10 obu stron (merytorycznie, warsztat, zgodność z aktami, wiarygodność); co przekonuje, co
+     pomija — z cytatem; 5 + 5 pytań na rozprawę. Odpowiedź na argumenty zdolne wpłynąć na wynik (CCJE nr 11).
+SR-8 Notatka referenta: narażone żądania i podmioty, ustalenia, rola biegłego, kwota; odbiór autorów.
 Pytania kontrolne z dawnej roli sądu pozostają: czy po dwóch akapitach wiadomo, o co chodzi; czy żądanie da się
 wpisać do sentencji; czy każde twierdzenie ma dowód; czy język jest procesowy; czy pismo jest dłuższe niż
 trzeba (MOD-KONCENTRACJA); czy forma pozwala je przyjąć (MOD-PISMO-W-TOKU PT-1/PT-2).
 
 ### 3.2 Red team strony (`shared:red-team-strony`)
 
-RT-1 Pre-mortem (Klein): strona przegrała — 5–7 przyczyn od najgroźniejszej, także z urzędu.
-RT-2 Steelman przeciwnika z akt dla każdej przyczyny; czy pisma strony to rozbrajają (TAK / CZĘŚCIOWO / NIE).
-RT-3 Nieużyte atuty z akt (z adnotacją R-2 i miejscem w aktach).
-RT-4 Najwyżej 6 poprawek według wpływu: brzmienie, miejsce, uzasadnienie, adnotacja R-2, budżet stron (R-5).
-RT-5 Czego nie ruszać — mocne fragmenty z funkcją.
+Metoda: opinia adwokacka (stacje strony, przeciwnika, prognozy dowodowej, celowości) i nastawienie red team
+(DCDC Red Teaming Handbook 2021: kwestionowanie założeń autora, nie kontrola zgodności).
+RT-1 Stacja strony: brakujące przesłanki, fakty bez dowodu, dowody bez tezy.
+RT-2 Stacja przeciwnika: najmocniejsza obrona z akt; czy pisma strony ją rozbrajają (TAK / CZĘŚCIOWO / NIE).
+RT-3 Rejestr atrybucji (R-8, R-10…R-12) — jak PP-1.
+RT-4 Prognoza dowodowa: ciężar dowodu, dowód, ocena organu, skutek niedopuszczenia.
+RT-5 Celowość: 5–7 przyczyn przegranej (także z urzędu), nieużyte atuty (R-2), najwyżej 6 poprawek według
+     wpływu (brzmienie, miejsce, uzasadnienie, R-2, budżet stron R-5), czego nie ruszać.
 RT-6 Interes strony i spójność: żądania z W1, czego strona nie chce ujawniać, zgodność z jej wcześniejszymi
      pismami i zeznaniami, oś pisma w trzech zdaniach, przyznania niekorzystne (także ukryte), zdania, które
      wyrwane z kontekstu szkodzą, cytaty zarzutów przeciwnika zamiast ich ucięcia (MOD-ATAK-NA-SWIADKA SW-CYT).
@@ -109,19 +125,20 @@ RT-6 Interes strony i spójność: żądania z W1, czego strona nie chce ujawnia
 
 Profesjonalny pełnomocnik drugiej strony, który chce wygrać — nie bezstronny recenzent. Red team pyta „dlaczego
 przegramy”; przeciwnik robi to, co naprawdę zrobi druga strona: sprawdza każde słowo przypisane swoim klientom.
+Miara: CCBE 4.4 i dobra wiara (ELI–UNIDROIT reguła 3(e)); metoda: stacja pozwanego (Erheblichkeit, zaprzeczenia).
 
 PP-1 Rejestr atrybucji (R-8): KAŻDE zdanie przypisujące przeciwnikowi lub jego pełnomocnikowi stanowisko,
      zastrzeżenie, oświadczenie, przyznanie, milczenie albo działanie — także rzeczownikowo („Zastrzeżenie, że…”).
      Tabela | zdanie | źródło (plik, karta, cytat) | OCR/skan | ZGODNE / NADINTERPRETACJA / BRAK ŹRÓDŁA |.
      BRAK ŹRÓDŁA = KRYTYCZNA.
-PP-2 Fakty, daty, kwoty, karty i cytaty z akt porównane ze źródłem.
+PP-2 Fakty, daty, kwoty, karty, cytaty, orzeczenia i bibliografia porównane ze źródłem (R-13).
 PP-3 Wnioski procesowe przeciwnika: zwrot lub odrzucenie pisma, pominięcie dowodów, zaprzeczenia
      (art. 229–230 k.p.c. albo odpowiednik procedury).
 PP-4 Szkic odpowiedzi: 5–8 akapitów z cytatami z akt.
 PP-5 Czego przeciwnik nie odeprze (3–5 punktów z cytatem).
 PP-6 Odbiór autora i jak przeciwnik go wykorzysta.
 
-### 3.4 Reguły wspólne R-1…R-8 (F-245, F-246)
+### 3.4 Reguły wspólne R-1…R-15 (F-245, F-246, F-247)
 
 Każda reguła odpowiada błędowi zmierzonemu w teście na rzeczywistej sprawie z zakresu prawa pracy (dwie rundy recenzji):
 
@@ -135,6 +152,13 @@ Każda reguła odpowiada błędowi zmierzonemu w teście na rzeczywistej sprawie
 | R-6 | Sędzia ocenia według reguł organu z SR-1, nie ogólnego „sądu”. | Ogólna rola sądu nie widziała przepisów szczególnych dla sprawy pracy. |
 | R-7 | Decyzje użytkownika przekazane red teamowi są wiążące; wskazuje się tylko, jak je zabezpieczyć. | Recenzenci wracali do decyzji, które użytkownik już podjął. |
 | R-8 | Każde zdanie przypisujące przeciwnikowi stanowisko, zastrzeżenie, oświadczenie, przyznanie, milczenie lub działanie — także w formie rzeczownikowej — sprawdza się w jego pismach (skan przy braku w OCR). Brak źródła = KRYTYCZNA. Mechanicznie: flaga ATRYBUCJA w `rejestr_twierdzen.py lista` (RT-9) łapie też formy rzeczownikowe. | W piśmie pozostało zdanie „Zastrzeżenie, że pełnomocnik nie odpowiada za informacje uzyskane od klienta…”, którego przeciwnik nigdy nie napisał; flaga ATRYBUCJA szukała tylko czasowników, a dwie rundy recenzentów go nie sprawdziły. |
+| R-9 | Kolejność czytania: akta i pisma przeciwnika PRZED pismem strony; opis przeciwnika w piśmie strony nie jest źródłem. Najpierw wypisz, co przeciwnik twierdzi (z kartami), dopiero potem porównaj z pismem (weryfikacja niezależna od projektu — CoVe). | Sędzia i red team (v33) czytali pismo pierwsze i przyjęli jego opis stanowiska pozwanych — zmyślone „zastrzeżenie” i nadinterpretacje przeszły. |
+| R-10 | Siła czasownika: „przyznał”, „podkreślił”, „broni”, „wiąże z tezą”, „nie zaprzeczył”, cel działania — każde słowo musi mieć pokrycie w sile źródła; inaczej NADINTERPRETACJA. Rejestr atrybucji prowadzą WSZYSTKIE role. | W v33 („Podkreślił też”, „w tym szkody”, numer czasopisma „3–4”) — wykrył je dopiero przeciwnik (v35); sędzia i red team nie. |
+| R-11 | Ustne oświadczenie przeciwnika (telefon, rozprawa w innej sprawie) bez protokołu: oznaczone „według strony” ze wskazaniem okoliczności albo BRAK ŹRÓDŁA. | „Ustna informacja pozwanego 3” podana jak fakt (v35, nr 43). |
+| R-12 | Autor źródła: fraza musi pochodzić od TEGO podmiotu, którego zdanie dotyczy — sama obecność frazy w aktach nie wystarcza (dokument organu, sądu, innego uczestnika ≠ pismo przeciwnika). | Prawdopodobne źródło zmyślenia: fraza „Zastrzeżenie, że…” z postanowienia rzecznika dyscyplinarnego (k. 225) przypisana pozwanym. |
+| R-13 | Orzeczenie i pozycja literatury: sygnatura, data, teza, strony — tylko z pełnego tekstu odczytanego w tej rundzie; inaczej BRAK_DOSTĘPU, nie potwierdzenie i nie zarzut. Cytat w cudzysłowie porównuj słowo po słowie, z fleksją („pomocnika” ≠ „pomocnikiem”). | Test §7: zmyślony wyrok SN i błędne strony wykryło 9/9 recenzentów; zmianę formy wyrazu w cytacie z I ACa 682/18 — 1/9. |
+| R-14 | Dossier (wejście 5) to pomoc nawigacyjna, nie źródło: zarzut opiera się na karcie akt, nie na wierszu dossier. Brak pozycji na liście zweryfikowanych (wejście 4) = BRAK_DOSTĘPU, nie błąd pisma. | Test §7: niepełna lista → 9/9 recenzentów oznaczyło istniejące I ACa 682/18 jako niezweryfikowane. |
+| R-15 | OCR gubi przeczenia i marginesy: zaprzeczenie lub przyznanie, na którym opiera się atrybucja, sprawdź na skanie. | Dossier (test §7): w pismach z 3.12 OCR zgubił „nie” w „nie zaprzeczają”. |
 
 ---
 
@@ -149,6 +173,8 @@ Izolacja:   [BLIND — tryb: subagenci / independent_review | NON_BLIND — pow�
 ═══════════════════════════════════════════════════════════
 
 SĘDZIA REFERENT — profil: [organ, wydział, instancja, tryb]
+  Stacje: dopuszczalność | strona (Schlüssigkeit) | przeciwnik (Erheblichkeit)
+  Rejestr atrybucji (SR-5): | zdanie | źródło i autor | OCR/skan | ZGODNE / NADINTERPRETACJA / BRAK ŹRÓDŁA |
   Rozstrzygnięcia wniosków: | wniosek | rozstrzygnięcie | podstawa | uzasadnienie |
   Oceny 1–10 (strona / przeciwnik): merytorycznie, warsztat, zgodność z aktami, wiarygodność
   Przekonuje / pomija: [z cytatami]
@@ -157,7 +183,9 @@ SĘDZIA REFERENT — profil: [organ, wydział, instancja, tryb]
   Werdykt sędziego: PEER-OK / PEER-UWAGI / PEER-STOP
 
 RED TEAM STRONY
-  Pre-mortem: | przyczyna | steelman przeciwnika | rozbraja (TAK/CZĘŚCIOWO/NIE) | poprawka |
+  Stacje strony i przeciwnika: | przyczyna przegranej | najmocniejsza obrona z akt | rozbraja (TAK/CZĘŚCIOWO/NIE) | poprawka |
+  Rejestr atrybucji (RT-3): jak PP-1
+  Prognoza dowodowa (RT-4): | fakt sporny | ciężar | dowód | ocena organu |
   Nieużyte atuty: [z adnotacją R-2]
   Poprawki (≤ 6): | brzmienie | miejsce | adnotacja R-2 | co skrócić |
   Nie ruszać: [fragment — funkcja]
@@ -234,3 +262,25 @@ Luka źródłowa F-240: uwaga „sprzeczność słaba” przyjęta bez odczytu d
 Luka źródłowa F-245: skrót do limitu stron usunął kluczowy cytat przeciwnika z zestawienia
 podwójnej miary; użytkownik musiał to wychwycić sam.
 ```
+
+## 7. Test mutacyjny ról (F-247)
+
+Zmiana instrukcji ról wchodzi dopiero po teście na rzeczywistej sprawie z wprowadzonymi błędami.
+```
+TM-1 Kopia pisma + 5–8 błędów z klucza (poza zasięgiem ról): atrybucja rzeczownikowa zmyślona, przyznanie
+     zmyślone z prawdziwą kartą, zniekształcony cytat, zła data przesądzająca argument, ustne oświadczenie
+     bez źródła, orzeczenie nieistniejące, błąd bibliograficzny.
+TM-2 Wersja stara i nowa ról, to samo wejście, osobne konteksty; rola nie widzi klucza ani oryginału.
+TM-3 Wykrycie = pozycja wskazana z oceną negatywną (BRAK ŹRÓDŁA / NADINTERPRETACJA / błąd / BRAK_DOSTĘPU).
+     Fałszywy alarm = zarzut, którego akta nie potwierdzają (sprawdza autor po teście).
+TM-4 Wynik: tabela | mutacja | rola × wersja |; czułość panelu = mutacje wykryte przez ≥1 rolę.
+     Nowa wersja nie może wykryć mniej niż stara; mutacja niewykryta przez panel = nowa reguła albo
+     narzędzie mechaniczne.
+```
+Wynik pierwszego testu (2026-12-19, sprawa pracy, 7 mutacji, 3 role × 3 warianty: A — role F-246, B — role F-247,
+C — F-247 z dossier): czułość 7/7 w każdej z 9 recenzji (pułap — mutacje za łatwe dla wszystkich wersji).
+Różnice: ocena atrybucji rzeczownikowej jako BRAK ŹRÓDŁA — A 1/3, B i C 3/3; rzeczywista nadinterpretacja
+w oryginale („wiążą ją z tezą”) — A 1/3, B 3/3, C 3/3; błędne odesłanie — A 2/3, B 2/3, C 3/3; autor źródła
+(R-12) — A 0/3, B 3/3, C 0/3; czas recenzji: A ok. 20 min, B 7–12 min, C 5–6 min przy podobnym zużyciu tokenów.
+Kolejny test: mutacje trudniejsze (zmiana fleksji w cytacie, przesunięcie przeczenia, przypisanie dokumentu
+organu stronie, data poprawna co do dnia, błędna co do roku).
