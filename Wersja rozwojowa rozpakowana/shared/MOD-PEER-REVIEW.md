@@ -1,6 +1,7 @@
 # MOD-PEER-REVIEW — weryfikacja krzyżowa pisma przed złożeniem
 
-> Wersja: 2.2.0 (2026-12-19, F-247: metody europejskie ról, rejestr atrybucji we wszystkich rolach, reguły
+> Wersja: 2.3.0 (2026-12-19, F-248: przeciwnik rzeczywisty — profil z jego pism PP-0, komunikacja strony PP-3,
+> R-16, test wsteczny; F-247: metody europejskie ról, rejestr atrybucji we wszystkich rolach, reguły
 > R-9…R-13, test mutacyjny §7; F-246: przeciwnik procesowy, R-8; F-245: sędzia referent i red team strony) | Typ: moduł jakości | shared/
 > Wywoływany z: pisma-procesowe-v3 (W3, krok W3.7 — po HYBRID-VALIDATION)
 > Opcjonalny: TAK — aktywuj gdy pismo ma status GOTOWE DO ZŁOŻENIA i dotyczy
@@ -47,7 +48,9 @@ Wejście wszystkich ról:
 3. akta, także pisma i dowody przeciwnika, ze skanami;
 4. lista powołań zweryfikowanych w W3.1/W3.2 (przepis, orzeczenie, karta akt sprawdzona na skanie) (R-4) —
    KOMPLETNA: każde orzeczenie, pozycja literatury i cytat z pisma z datą, dosłownym brzmieniem i kanałem odczytu;
-5. dossier sprawy (zalecane przy aktach > 100 kart): macierz faktów ze stanowiskami stron i sekcją „czego
+5. komunikacja pozaprocesowa strony z przeciwnikiem, jego pełnomocnikami i organami (e-maile, SMS, skargi) — dla
+   przeciwnika obowiązkowo (PP-3);
+6. dossier sprawy (zalecane przy aktach > 100 kart): macierz faktów ze stanowiskami stron i sekcją „czego
    przeciwnik NIE twierdzi”, chronologia, zestawienie osób (strony, pełnomocnicy, świadkowie, uczestnicy, organy).
    Sporządza je osobny agent WYŁĄCZNIE z akt (nigdy z pisma), każdy wiersz z kartą i dosłownym cytatem (R-14).
 
@@ -123,22 +126,29 @@ RT-6 Interes strony i spójność: żądania z W1, czego strona nie chce ujawnia
 
 ### 3.3 Przeciwnik procesowy (`shared:przeciwnik-procesowy`)
 
-Profesjonalny pełnomocnik drugiej strony, który chce wygrać — nie bezstronny recenzent. Red team pyta „dlaczego
-przegramy”; przeciwnik robi to, co naprawdę zrobi druga strona: sprawdza każde słowo przypisane swoim klientom.
-Miara: CCBE 4.4 i dobra wiara (ELI–UNIDROIT reguła 3(e)); metoda: stacja pozwanego (Erheblichkeit, zaprzeczenia).
+Rzeczywisty pełnomocnik drugiej strony, który chce wygrać — nie wzorcowy i nie bezstronny. Red team pyta „dlaczego
+przegramy”; przeciwnik robi to, co naprawdę zrobi druga strona. Dwie miary: pismo strony — standard, którym zmierzą je
+sąd i przeciwnik (art. 3 k.p.c., CCBE 4.4, R-8); praktyka przeciwnika — tak, jak wynika z jego pism (PP-0), bez
+idealizacji. Praktyka bywa daleka od wzorca: ogólnikowe zaprzeczenia mimo art. 210 § 2 k.p.c., niewyjaśnione zmiany
+własnych twierdzeń, korzystne dla siebie opisy rozstrzygnięć organów, budowanie obrazu strony z jej e-maili i skarg.
 
+PP-0 Profil przeciwnika z jego pism (każdy pełnomocnik osobno, z cytatami): formuły zaprzeczeń, precyzja, sprzeczności,
+     przemilczenia, retoryka, użycie komunikacji strony, przejmowanie twierdzeń współpozwanych → realna prognoza
+     ataków ORAZ ustępstw i koordynacji (pełnomocnik wybiera spory, nie zaprzecza wszystkiemu).
 PP-1 Rejestr atrybucji (R-8): KAŻDE zdanie przypisujące przeciwnikowi lub jego pełnomocnikowi stanowisko,
      zastrzeżenie, oświadczenie, przyznanie, milczenie albo działanie — także rzeczownikowo („Zastrzeżenie, że…”).
      Tabela | zdanie | źródło (plik, karta, cytat) | OCR/skan | ZGODNE / NADINTERPRETACJA / BRAK ŹRÓDŁA |.
      BRAK ŹRÓDŁA = KRYTYCZNA.
 PP-2 Fakty, daty, kwoty, karty, cytaty, orzeczenia i bibliografia porównane ze źródłem (R-13).
-PP-3 Wnioski procesowe przeciwnika: zwrot lub odrzucenie pisma, pominięcie dowodów, zaprzeczenia
-     (art. 229–230 k.p.c. albo odpowiednik procedury).
-PP-4 Szkic odpowiedzi: 5–8 akapitów z cytatami z akt.
-PP-5 Czego przeciwnik nie odeprze (3–5 punktów z cytatem).
-PP-6 Odbiór autora i jak przeciwnik go wykorzysta.
+PP-3 Komunikacja pozaprocesowa strony (e-maile, SMS, skargi, zawiadomienia): jak przeciwnik ją wykorzysta
+     (wniosek dowodowy, „próba wpływu”, uporczywość, zniesławienie, art. 4¹ k.p.c.) i czy pismo ją neutralizuje.
+PP-4 Wnioski procesowe przeciwnika: zwrot lub odrzucenie pisma, pominięcie dowodów (tajemnica, nieistotność),
+     zaprzeczenia (art. 229–230 k.p.c. albo odpowiednik), przyjęcie twierdzeń współpozwanych.
+PP-5 Szkic odpowiedzi w stylu przeciwnika z PP-0 (5–8 akapitów) i najwyżej 12 ruchów na pełnomocnika z pewnością.
+PP-6 Słabości przeciwnika z jego praktyki (art. 210 § 2 i 230 k.p.c., sprzeczności, przemilczenia) — dla strony.
+PP-7 Czego przeciwnik nie odeprze (3–5 punktów z cytatem). PP-8 Odbiór autora i jak przeciwnik go wykorzysta.
 
-### 3.4 Reguły wspólne R-1…R-15 (F-245, F-246, F-247)
+### 3.4 Reguły wspólne R-1…R-16 (F-245, F-246, F-247)
 
 Każda reguła odpowiada błędowi zmierzonemu w teście na rzeczywistej sprawie z zakresu prawa pracy (dwie rundy recenzji):
 
@@ -157,8 +167,9 @@ Każda reguła odpowiada błędowi zmierzonemu w teście na rzeczywistej sprawie
 | R-11 | Ustne oświadczenie przeciwnika (telefon, rozprawa w innej sprawie) bez protokołu: oznaczone „według strony” ze wskazaniem okoliczności albo BRAK ŹRÓDŁA. | „Ustna informacja pozwanego 3” podana jak fakt (v35, nr 43). |
 | R-12 | Autor źródła: fraza musi pochodzić od TEGO podmiotu, którego zdanie dotyczy — sama obecność frazy w aktach nie wystarcza (dokument organu, sądu, innego uczestnika ≠ pismo przeciwnika). | Prawdopodobne źródło zmyślenia: fraza „Zastrzeżenie, że…” z postanowienia rzecznika dyscyplinarnego (k. 225) przypisana pozwanym. |
 | R-13 | Orzeczenie i pozycja literatury: sygnatura, data, teza, strony — tylko z pełnego tekstu odczytanego w tej rundzie; inaczej BRAK_DOSTĘPU, nie potwierdzenie i nie zarzut. Cytat w cudzysłowie porównuj słowo po słowie, z fleksją („pomocnika” ≠ „pomocnikiem”). | Test §7: zmyślony wyrok SN i błędne strony wykryło 9/9 recenzentów; zmianę formy wyrazu w cytacie z I ACa 682/18 — 1/9. |
-| R-14 | Dossier (wejście 5) to pomoc nawigacyjna, nie źródło: zarzut opiera się na karcie akt, nie na wierszu dossier. Brak pozycji na liście zweryfikowanych (wejście 4) = BRAK_DOSTĘPU, nie błąd pisma. | Test §7: niepełna lista → 9/9 recenzentów oznaczyło istniejące I ACa 682/18 jako niezweryfikowane. |
+| R-14 | Dossier (wejście 6) to pomoc nawigacyjna, nie źródło: zarzut opiera się na karcie akt, nie na wierszu dossier. Brak pozycji na liście zweryfikowanych (wejście 4) = BRAK_DOSTĘPU, nie błąd pisma. | Test §7: niepełna lista → 9/9 recenzentów oznaczyło istniejące I ACa 682/18 jako niezweryfikowane. |
 | R-15 | OCR gubi przeczenia i marginesy: zaprzeczenie lub przyznanie, na którym opiera się atrybucja, sprawdź na skanie. | Dossier (test §7): w pismach z 3.12 OCR zgubił „nie” w „nie zaprzeczają”. |
+| R-16 | Komunikacja pozaprocesowa strony (e-maile, SMS, skargi do przeciwnika, jego pełnomocników, organów) jest materiałem przeciwnika: każda rola dostaje ją na wejściu (5) i ocenia, czy pismo ją neutralizuje; przeciwnik modeluje jej realne użycie (PP-3). | Przeciwnik w sprawie pracy dołączył e-mail strony do pełnomocników jako dowód przeciwko niej; recenzenci nie dostawali komunikacji strony (test wsteczny §7). |
 
 ---
 
@@ -194,9 +205,11 @@ RED TEAM STRONY
 
 PRZECIWNIK PROCESOWY — profil: [organ, procedura]
   Rejestr atrybucji (PP-1): | zdanie | źródło | OCR/skan | ZGODNE / NADINTERPRETACJA / BRAK ŹRÓDŁA |
+  Profil przeciwnika (PP-0): [pełnomocnik — praktyka z cytatami — prognoza]
   Fakty i cytaty (PP-2): [rozbieżności ze źródłem]
-  Wnioski przeciwnika (PP-3) i szkic odpowiedzi (PP-4)
-  Czego nie odeprze (PP-5); odbiór autora (PP-6)
+  Komunikacja strony (PP-3): | wiadomość | użycie przez przeciwnika | czy pismo neutralizuje |
+  Wnioski przeciwnika (PP-4) i szkic odpowiedzi w jego stylu (PP-5)
+  Słabości przeciwnika (PP-6); czego nie odeprze (PP-7); odbiór autora (PP-8)
   Werdykt przeciwnika: PEER-OK / PEER-UWAGI / PEER-STOP
 
 ═══════════════════════════════════════════════════════════
@@ -284,3 +297,12 @@ w oryginale („wiążą ją z tezą”) — A 1/3, B 3/3, C 3/3; błędne odes�
 (R-12) — A 0/3, B 3/3, C 0/3; czas recenzji: A ok. 20 min, B 7–12 min, C 5–6 min przy podobnym zużyciu tokenów.
 Kolejny test: mutacje trudniejsze (zmiana fleksji w cytacie, przesunięcie przeczenia, przypisanie dokumentu
 organu stronie, data poprawna co do dnia, błędna co do roku).
+
+Test wsteczny przeciwnika (F-248): stan sprawy z 20.11.2026 (odpowiedzi na pozew, pismo strony, e-mail strony do
+pełnomocników), prognoza odpowiedzi porównana z rzeczywistymi pismami z 3.12.2026 (24 ruchy). Wersja F-247 i F-248:
+po ok. 35% trafień. Obie przewidziały główne ataki (e-mail strony jako dowód uporczywości, tajemnica aplikanta,
+postanowienie rzecznika); obie przeszacowały spory, których przeciwnik nie podjął, i przeoczyły ustępstwa
+(nieprzeczenie obecności osób, przejęcie twierdzeń współpozwanych, rezygnacja z kary) oraz przesunięcie daty.
+Wniosek: profil z pism nie zwiększył trafności prognozy; wartość roli to kontrola pisma (PP-1, PP-2) i użycie
+komunikacji strony (PP-3, R-16). Prognozę ruchów traktuj jako listę ryzyk, nie przewidywanie. Pierwsze podejście
+testu było skażone (opis reguły zdradzał wynik) — materiały testowe nie mogą zawierać opisu wyniku.
