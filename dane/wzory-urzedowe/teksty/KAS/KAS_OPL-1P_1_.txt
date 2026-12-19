@@ -1,0 +1,254 @@
+POLA JASNE WYPEŁNIA PODMIOT SKŁADAJĄCY ZAWIADOMIENIE. WYPEŁNIĆ NA MASZYNIE, KOMPUTEROWO LUB RĘCZNIE, DUŻYMI, DRUKOWANYMI
+LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+1. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić) podatnika, płatnika lub inkasenta
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+OPL-1P
+ZAWIADOMIENIE O ZMIANIE LUB ODWOŁANIU PEŁNOMOCNICTWA
+2. Kolejny nr egz. / ogółem liczba
+DO PODPISYWANIA DEKLARACJI SKŁADANEJ
+egzemplarzy
+W POSTACI PAPIEROWEJ
+└────┴────┘/└────┴────┘
+1)
+Podstawa prawna:
+Składający:
+Miejsce składania:
+Art. 80a § 2 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2017 r. poz. 201, z późn. zm.).
+Podatnik, płatnik lub inkasent zawiadamiający o zmianie lub odwołaniu pełnomocnictwa do podpisywania deklaracji.
+Organ podatkowy właściwy w sprawach podatku, którego dana deklaracja dotyczy, a jeżeli zawiadomienie jest składane
+w formie dokumentu elektronicznego Szef Krajowej Administracji Skarbowej.
+A. ORGAN PODATKOWY, DO KTÓREGO JEST ADRESOWANE ZAWIADOMIENIE O ZMIANIE
+LUB ODWOŁANIU PEŁNOMOCNICTWA
+3. Organ podatkowy właściwy w sprawie podatku, którego dana deklaracja dotyczy 2)
+B. DANE PODATNIKA, PŁATNIKA LUB INKASENTA, KTÓRY ZMIENIA LUB ODWOŁUJE
+PEŁNOMOCNICTWO
+B.1. DANE IDENTYFIKACYJNE
+* - dotyczy podmiotu niebędącego osobą fizyczną
+** - dotyczy podmiotu będącego osobą fizyczną
+4. Rodzaj podmiotu (zaznaczyć właściwy kwadrat):
+1. Podmiot niebędący osobą fizyczną
+5. Nazwa pełna * / Nazwisko, pierwsze imię **
+2. Osoba fizyczna
+B.2. ADRES SIEDZIBY * / AKTUALNY ADRES ZAMIESZKANIA **
+6. Kraj
+7. Województwo
+9. Gmina
+8. Powiat
+10. Ulica
+11. Nr domu
+13. Miejscowość
+B.3. KONTAKT
+14. Kod pocztowy
+12. Nr lokalu
+15. Poczta
+3)
+16. Telefon
+17. Faks
+18. E-mail
+C. DANE PEŁNOMOCNIKA UPOWAŻNIONEGO DO PODPISYWANIA DEKLARACJI
+SKŁADANEJ W POSTACI PAPIEROWEJ
+(nie wypełnia się, jeżeli zawiadomienie dotyczy wyłącznie zmiany pełnomocnictwa w zakresie podpisywania deklaracji)
+C.1. DANE IDENTYFIKACYJNE
+19. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić)
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+20. Nazwisko
+21. Pierwsze imię
+22. Data urodzenia (dzień - miesiąc - rok) 4)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+23. Numer i seria paszportu lub innego dokumentu potwierdzającego tożsamość lub inny numer identyfikacyjny 4)
+24. Kraj wydania dokumentu 4)
+25. Adres elektroniczny 5)
+C.2. ADRES DO DORĘCZEŃ
+26. Kraj
+29. Gmina
+33. Miejscowość
+27. Województwo
+28. Powiat
+30. Ulica
+31. Nr domu
+34. Kod pocztowy
+32. Nr lokalu
+35. Poczta
+1) Wypełnia się w przypadku złożenia więcej niż jednego egzemplarza druku (OPL-1P) dla jednego zawiadomienia o zmianie lub odwołaniu pełnomocnictwa do podpisywania deklaracji.
+2) Jeśli zawiadomienie o zmianie lub odwołaniu pełnomocnictwa jest składane do więcej niż jednego organu podatkowego, do zawiadomienia może być załączona lista organów podatkowych,
+do których zawiadomienie ma być złożone.
+3) Wypełnienie części B.3 nie jest obowiązkowe.
+4) Wypełnia się w przypadku nierezydenta, który nie posiada identyfikatora podatkowego. W przypadku innego dokumentu potwierdzającego tożsamość podaje się rodzaj tego dokumentu.
+5) Wypełnia się obowiązkowo w przypadku, gdy pełnomocnikiem jest adwokat, radca prawny lub doradca podatkowy, albo w przypadku, gdy pełnomocnikiem jest osoba, o której mowa w art. 138c
+§ 2 ustawy – Ordynacja podatkowa. Przez adres elektroniczny rozumie się adres w systemie teleinformatycznym wykorzystywanym przez organ podatkowy.
+OPL-1P
+(1)
+1/3
+POLA JASNE WYPEŁNIA PODMIOT SKŁADAJĄCY ZAWIADOMIENIE. WYPEŁNIĆ NA MASZYNIE, KOMPUTEROWO LUB RĘCZNIE, DUŻYMI, DRUKOWANYMI
+LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+C.3. KONTAKT
+6)
+36. Telefon
+37. Faks
+38. E-mail
+D. OŚWIADCZENIE O ZMIANIE PEŁNOMOCNICTWA DO PODPISYWANIA DEKLARACJI (UPL-1P)
+D.1. ZMIANA W ZAKRESIE DANYCH PEŁNOMOCNIKA
+39.
+Oświadczam, że z dniem └────┴────┘-└────┴────┘-└────┴────┴────┴────┘ zmieniam pełnomocnictwo do podpisywania deklaracji
+w zakresie pozycji wymienionych w części C
+D.1.1. INFORMACJA O ZMIANACH DANYCH WYKAZANYCH W CZĘŚCI C
+40. Numery zmienionych pozycji (należy zaznaczyć kwadraty z numerami pozycji, w których nastąpiła zmiana danych):
+20
+21
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+D.2. ZMIANA W ZAKRESIE PODPISYWANYCH DEKLARACJI
+41.
+Zawiadamiam, że z dniem └────┴────┘-└────┴────┘-└────┴────┴────┴────┘ zmieniam pełnomocnictwo do podpisywania deklaracji
+(dzień - miesiąc - rok)
+w następującym zakresie:
+Rozszerzenie zakresu pełnomocnictwa (zaznaczyć właściwy/właściwe kwadrat/y): 7)
+42.
+Dla podatku od towarów i usług
+43.
+Dla podatku dochodowego od osób fizycznych
+44.
+Dla zryczałtowanego podatku dochodowego od osób fizycznych
+45.
+Dla podatku dochodowego od osób prawnych
+46.
+Dla podatku akcyzowego
+47.
+Dla podatku od gier
+48.
+Dla podatku od czynności cywilnoprawnych
+49.
+Dla podatku od spadków i darowizn
+50.
+Dla podatku od nieruchomości
+51.
+Dla podatku od środków transportowych
+52.
+Dla podatku rolnego
+53.
+Dla podatku leśnego
+54.
+Rodzaj deklaracji 8)… … … … … … … … … … … … . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . … … … … … … … . . . . . . . . . . . . . . . . . . . . . . . .
+55.
+Rodzaj deklaracji 8)… … … … … … … … … … … … . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . … … … … … … … . . . . . . . . . . . . . . . . . . . . . . . .
+56.
+Rodzaj deklaracji 8) … … … … … … … … … … … … . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . … … … … … … … . . . . . . . . . . . . . . . . . . . . . . . .
+57.
+Rodzaj deklaracji 8) … … … … … … … … … … … … . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . … … … … … … … . . . . . . . . . . . . . . . . . . . . . . . .
+58.
+Rodzaj deklaracji 8)… … … … … … … … … … … … . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . … … … … … … … . . . . . . . . . . . . . . . . . . . . . . . .
+59.
+Rodzaj deklaracji 8) … … … … … … … … … … … … . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . … … … … … … … . . . . . . . . . . . . . . . . . . . . . . . .
+60.
+Rodzaj deklaracji 8) … … … … … … … … … … … … . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . … … … … … … … . . . . . . . . . . . . . . . . . . . . . . . .
+61.
+Rodzaj deklaracji 8)… … … … … … … … … … … … . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . … … … … … … … . . . . . . . . . . . . . . . . . . . . . . . .
+Ograniczenie zakresu pełnomocnictwa (zaznaczyć właściwy/właściwe kwadrat/y): 9)
+62.
+Dla podatku od towarów i usług
+63.
+Dla podatku dochodowego od osób fizycznych
+64.
+Dla zryczałtowanego podatku dochodowego od osób fizycznych
+65.
+Dla podatku dochodowego od osób prawnych
+66.
+Dla podatku akcyzowego
+67.
+Dla podatku od gier
+68.
+Dla podatku od czynności cywilnoprawnych
+69.
+Dla podatku od spadków i darowizn
+70.
+Dla podatku od nieruchomości
+71.
+Dla podatku od środków transportowych
+72.
+Dla podatku rolnego
+73.
+Dla podatku leśnego
+74.
+Rodzaj deklaracji 10)… … … … … … … … … … … … … . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . … … … … … … … … . . . . . . . . . . . . . . . . . . . . .
+75.
+Rodzaj deklaracji 10)… … … … … … … … … … … … … . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . … … … … … … … … . . . . . . . . . . . . . . . . . . . . .
+76.
+Rodzaj deklaracji 10) … … … … … … … … … … … … … . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . … … … … … … … … . . . . . . . . . . . . . . . . . . . . .
+77.
+Rodzaj deklaracji 10) … … … … … … … … … … … … … . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . … … … … … … … … . . . . . . . . . . . . . . . . . . . . .
+78.
+Rodzaj deklaracji 10)… … … … … … … … … … … … … . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . … … … … … … … … . . . . . . . . . . . . . . . . . . . . .
+79.
+Rodzaj deklaracji 10) … … … … … … … … … … … … … . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . … … … … … … … … . . . . . . . . . . . . . . . . . . . . .
+80.
+Rodzaj deklaracji 10) … … … … … … … … … … … … … . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . … … … … … … … … . . . . . . . . . . . . . . . . . . . . .
+81.
+Rodzaj deklaracji 10) … … … … … … … … … … … … … . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . … … … … … … … … . . . . . . . . . . . . . . . . . . . . .
+E. ZAWIADOMIENIE PODATNIKA (PŁATNIKA LUB INKASENTA) O ODWOŁANIU
+PEŁNOMOCNICTWA (UPL-1P)
+82.
+Oświadczam, że z dniem └────┴────┘-└────┴────┘-└────┴────┴────┴────┘ odwołuję pełnomocnictwo udzielone osobie
+wymienionej w części C do podpisywania deklaracji.
+OPL-1P
+(1)
+2/3
+POLTAX
+POLA JASNE WYPEŁNIA PODMIOT SKŁADAJĄCY ZAWIADOMIENIE. WYPEŁNIĆ NA MASZYNIE, KOMPUTEROWO LUB RĘCZNIE, DUŻYMI, DRUKOWANYMI
+LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+F. PODPIS PODATNIKA (PŁATNIKA LUB INKASENTA)
+83. Nazwisko
+84. Imię
+85. Stanowisko / Funkcja 11)
+86. Podpis 12)
+87. Nazwisko
+88. Imię
+89. Stanowisko / Funkcja 11)
+90. Podpis 12)
+91. Nazwisko
+92. Imię
+93. Stanowisko / Funkcja 11)
+94. Podpis 12)
+1
+2
+3
+95. Data (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+96. Uwierzytelnienie odpisu zawiadomienia o zmianie lub odwołaniu
+pełnomocnictwa przez pełnomocnika będącego adwokatem, radcą
+prawnym lub doradcą podatkowym
+97. Podpis pełnomocnika będącego adwokatem, radcą prawnym lub
+doradcą podatkowym (uwierzytelniającego zawiadomienie o zmianie lub
+odwołaniu pełnomocnictwa)
+98. Data uwierzytelnienia odpisu zawiadomienia (dzień - miesiąc - rok) i miejsce jego sporządzenia
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+6) Wypełnienie pozycji nie jest obowiązkowe.
+7) Zaznaczenie kwadratu/kwadratów w poz. 42–53 oznacza rozszerzenie zakresu pełnomocnictwa do podpisywania deklaracji składanych w postaci papierowej (UPL-1P) o wszystkie deklaracje
+w danym podatku. W takim przypadku nie zaznacza się kwadratów w poz. 54–61.
+8) Należy wskazać tytuł deklaracji, którą będzie podpisywał pełnomocnik. Wskazanie tytułu deklaracji oznacza rozszerzenie zakresu wcześniej udzielonego pełnomocnictwa do podpisywania
+deklaracji (UPL-1P) o tę deklarację. W takim przypadku nie zaznacza się kwadratów w poz. 42–53.
+9) Zaznaczenie kwadratu/kwadratów w poz. 62–73 oznacza ograniczenie zakresu pełnomocnictwa do podpisywania deklaracji (UPL-1P) o wszystkie deklaracje w danym podatku. W takim
+przypadku nie zaznacza się kwadratów w poz. 74–81.
+10) Należy wskazać tytuł deklaracji, która nie będzie podpisywana przez pełnomocnika. Wskazanie tytułu deklaracji oznacza ograniczenie zakresu wcześniej udzielonego pełnomocnictwa
+do podpisywania deklaracji (UPL-1P) o tę deklarację. W takim przypadku nie zaznacza się kwadratów w poz. 62–73.
+11) Poz. 85, 89 i 93 wypełnia się, gdy zawiadomienie o zmianie lub odwołaniu pełnomocnictwa do podpisywania deklaracji jest składane przez osobę prawną lub jednostkę niemającą osobowości
+prawnej. W przypadku reprezentacji wieloosobowej (powyżej 3 osób) pozostałych uprawnionych do zmiany lub odwołania pełnomocnika należ wymienić w dodatkowym formularzu (OPL-1P).
+12) W przypadku gdy pełnomocnik będący adwokatem, radcą prawnym lub doradcą podatkowym składa uwierzytelniony przez siebie odpis zawiadomienia o zmianie lub odwołaniu udzielonego
+mu pełnomocnictwa do podpisywania deklaracji, w poz. 86, 90 i 94 pełnomocnik ten zamieszcza informację o podpisie złożonym przez odwołującego / zmieniającego zakres pełnomocnictwa
+(art. 138a § 4 ustawy – Ordynacja podatkowa).
+OPL-1P
+(1)
+3/3

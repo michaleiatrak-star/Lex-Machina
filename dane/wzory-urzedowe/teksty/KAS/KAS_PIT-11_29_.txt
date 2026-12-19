@@ -1,0 +1,523 @@
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIAĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+POLTAX
+1. Identyfikator podatkowy NIP1) / numer PESEL (niepotrzebne skreślić) składającego
+2. Nr dokumentu
+3. Status
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+PIT-11
+INFORMACJA O PRZYCHODACH Z INNYCH ŹRÓDEŁ ORAZ O DOCHODACH
+I POBRANYCH ZALICZKACH NA PODATEK DOCHODOWY
+w roku2)
+5. Nr informacji3)
+4. Rok
+└────┴────┴────┴────┘
+└────┴────┘
+Podstawa prawna:
+Art. 35 ust. 64), art. 39 ust. 1, art. 42 ust. 2 pkt 1, art. 42a ust. 1, art. 42e ust. 6 ustawy z dnia 26 lipca 1991 r. o podatku
+Składający:
+Płatnicy podatku dochodowego od osób fizycznych, a także niebędący płatnikami: rolnicy, osoby fizyczne prowadzące
+działalność gospodarczą, osoby prawne i ich jednostki organizacyjne oraz jednostki organizacyjne niemające osobowości
+prawnej.
+Terminy składania:
+Do końca stycznia roku następującego po roku podatkowym 5) – dla informacji składanych urzędowi skarbowemu; do końca
+lutego roku następującego po roku podatkowym – dla informacji przesyłanych podatnikowi; w terminie 14 dni od złożenia
+pisemnego wniosku przez podatnika – w przypadku gdy w trakcie roku podatkowego ustał obowiązek poboru zaliczki przez
+płatników, o których mowa w art. 39 ust. 1 ustawy; do dnia zaprzestania działalności6) – w przypadku gdy składający
+zaprzestali działalności przed końcem stycznia lub odpowiednio przed końcem lutego roku następującego po roku
+podatkowym.
+Otrzymuje:
+Podatnik oraz urząd skarbowy według miejsca zamieszkania podatnika, a w przypadku podatników, o których mowa
+w art. 3 ust. 2a ustawy, urząd skarbowy w sprawach opodatkowania osób zagranicznych.
+dochodowym od osób fizycznych (Dz. U. z 2021 r. poz. 1128, z późn. zm.), zwanej dalej „ustawą”; art. 35a ust. 5 ustawy,
+w brzmieniu obowiązującym przed dniem 26 października 2007 r.5)
+A. MIEJSCE I CEL SKŁADANIA INFORMACJI
+6. Urząd skarbowy, do którego adresowana jest informacja7)
+7. Cel złożenia formularza (zaznaczyć właściwy kwadrat):
+1. złożenie informacji
+2. korekta informacji
+8)
+B. DANE IDENTYFIKACYJNE SKŁADAJĄCEGO
+* — dotyczy składającego niebędącego osobą fizyczną
+** — dotyczy składającego będącego osobą fizyczną
+8. Rodzaj składającego (zaznaczyć właściwy kwadrat):
+ 1. składający niebędący osobą fizyczną
+ 2. osoba fizyczna
+9. Nazwa pełna*
+10. Nazwisko, pierwsze imię, data urodzenia9)**
+C. DANE IDENTYFIKACYJNE I ADRES ZAMIESZKANIA PODATNIKA
+11. Rodzaj obowiązku podatkowego podatnika (zaznaczyć właściwy kwadrat):
+
+1. nieograniczony obowiązek podatkowy (rezydent)
+12. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić)
+
+2. ograniczony obowiązek podatkowy (nierezydent)10)
+13. Zagraniczny numer identyfikacyjny podatnika (numer dokumentu
+stwierdzającego tożsamość)11)
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+14. Rodzaj numeru identyfikacyjnego (dokumentu stwierdzającego tożsamość)12)
+17. Pierwsze imię
+16. Nazwisko
+18. Data urodzenia (dzień-miesiąc-rok)
+15. Kraj wydania numeru identyfikacyjnego (dokumentu stwierdzającego
+tożsamość)12)
+20. Województwo
+19. Kraj
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+21. Powiat
+22. Gmina
+23. Ulica
+24. Nr domu
+25. Nr lokalu
+26. Miejscowość
+27. Kod pocztowy
+D. INFORMACJA O KOSZTACH UZYSKANIA PRZYCHODU Z TYTUŁU STOSUNKU SŁUŻBOWEGO,
+STOSUNKU PRACY, SPÓŁDZIELCZEGO STOSUNKU PRACY ORAZ PRACY NAKŁADCZEJ
+28. Koszty uzyskania przychodów, wykazane w poz. 30, zostały uwzględnione do wysokości przysługującej podatnikowi (zaznaczyć właściwy kwadrat):
+❑ 1. z jednego stosunku pracy (stosunków pokrewnych)
+❑ 2. z więcej niż jednego stosunku pracy (stosunków pokrewnych)
+❑ 3. z jednego stosunku pracy (stosunków pokrewnych), podwyższone w związku ❑ 4. z więcej niż jednego stosunku pracy (stosunków pokrewnych),
+z zamieszkiwaniem podatnika poza miejscowością, w której znajduje się
+podwyższone w związku z zamieszkiwaniem podatnika poza
+zakład pracy
+miejscowością, w której znajduje się zakład pracy
+PIT-11(29) 1/4
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIAĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+POLTAX
+E. DOCHODY PODATNIKA, POBRANE ZALICZKI ORAZ POBRANE SKŁADKI NA UBEZPIECZENIA
+SPOŁECZNE (część tę wypełniają składający będący płatnikami)
+Źródła przychodów
+Dochód zwolniony
+od podatku13)
+13)
+Koszty uzyskania
+Dochód
+(częśćPrzychód
+tę wypełniają
+składający
+będący płatnikami)
+przychodów14)
+zł,
+a
+zł,
+gr
+b
+1. Należności ze stosunku: pracy, służbowego,
+spółdzielczego i z pracy nakładczej,
+wypłacone przez zakład pracy oraz
+płatników, o których mowa w art. 42e ust. 1
+ustawy, z wyjątkiem należności wykazanych
+w wierszu 2 albo 316)
+29.
+W poz. 34 należy wykazać przychody, do których
+zastosowano odliczenie kosztów uzyskania
+przychodów na podstawie art. 22 ust. 9 pkt 3 ustawy.
+34.
+2. Należności z tytułów wymienionych w wierszu 1,
+otrzymane przez podatników do ukończenia
+26. roku życia17)
+36.
+,
+,
+38.
+45.
+,
+,
+51.
+,
+poz. autorskie
+62 należy iwykazać
+przychody,
+do
+9. W
+Prawa
+inne prawa,
+o których
+których
+mowa w art. 18 ustawy
+zastosowano koszty uzyskania przychodów na
+podstawie art. 22 ust. 9 pkt 1–3 ustawy.
+W poz. 73 należy wykazać przychody, do których
+zastosowano koszty uzyskania przychodów na
+podstawie art. 22 ust. 9 pkt 1-3 ustawy.
+10. Należności z tytułu praktyk absolwenckich
+lub staży uczniowskich, z wyjątkiem
+należności wykazanych w wierszu 11
+70.
+11. Należności z tytułu wymienionego w wierszu
+10, otrzymane przez podatników do
+ukończenia 26. roku życia17)
+78.
+12. Zasiłki macierzyńskie, z wyjątkiem
+zasiłków wykazanych w wierszu 13 albo 14
+81.
+13. Zasiłki macierzyńskie otrzymane przez
+podatników do ukończenia 26. roku życia17)
+84.
+14. Zasiłki macierzyńskie otrzymane przez
+podatników od ukończenia wieku
+emerytalnego18)
+87.
+15. Inne źródła19)
+90.
+,
+46.
+,
+52.
+,
+55.
+,
+,
+,
+,
+61.
+,
+64.
+,
+67.
+,
+57.
+60.
+63.
+,
+53.
+,
+56.
+59.
+,
+65.
+,
+68.
+,
+69.
+,
+71.
+72.
+,
+73.
+74.
+,
+,
+,
+75.
+76.
+,
+77.
+,
+79.
+,
+80.
+,
+82.
+,
+83.
+,
+85.
+,
+86.
+,
+88.
+,
+,
+91.
+,
+89.
+92.
+,
+93.
+,
+94.
+,
+Składki na ubezpieczenia społeczne, o których mowa w przepisach ustawy, podlegające odliczeniu od
+dochodu20), w tym zagraniczne, o których mowa w art. 26 ust. 1 pkt 2a ustawy, z wyjątkiem wykazanych
+w poz. 96
+Składki na ubezpieczenia społeczne, o których mowa w przepisach ustawy20), w tym zagraniczne, o których
+mowa w art. 26 ust. 1 pkt 2a ustawy, których podstawę wymiaru stanowi przychód wymieniony w wierszach 2,
+3, 7, 8 i 11 części E
+95.
+Składki na ubezpieczenia społeczne, o których mowa w przepisach ustawy, których podstawę wymiaru
+stanowi przychód zwolniony na podstawie art. 21 ust. 1 pkt 148 oraz 152-154 ustawy, wykazane odpowiednio
+w poz. 110, 111, 112, 115 i 116
+97.
+PIT-11(29) 2/4
+47.
+,
+,
+66.
+40.
+49.
+50.
+8. Należności z tytułu wymienionego w wierszu
+6, otrzymane przez podatników od
+ukończenia wieku emerytalnego18)
+,
+39.
+,
+,
+,
+62.
+33.
+,
+44.
+48.
+7. Należności z tytułu wymienionego
+w wierszu 6, otrzymane przez podatników do
+ukończenia 26. roku życia17)
+32.
+,
+,
+58.
+f
+42.
+43.
+6. Należności z tytułu umowy zlecenia, o której
+mowa w art. 13 pkt 8 ustawy, z wyjątkiem
+należności wykazanych w wierszu 7 albo 816)
+zł
+gr
+e
+31.
+37.
+41.
+54.
+Zaliczka pobrana
+przez płatnika15)
+35.
+,
+5. Działalność wykonywana osobiście, o której
+mowa w art. 13 pkt 2, 4-9 ustawy, w tym
+z umowy o dzieło oraz czynności związane
+z pełnieniem obowiązków społecznych lub
+obywatelskich, z wyjątkiem należności
+wykazanych w wierszach 6 i 7 albo 8
+zł,
+gr
+d
+30.
+,
+W poz. 48 należy wykazać przychody, do
+których zastosowano odliczenie kosztów
+uzyskania przychodów na podstawie art. 22
+ust. 9 pkt 3 ustawy.
+4. Emerytury – renty zagraniczne
+zł,
+gr
+c
+,
+W poz. 41 należy wykazać przychody, do
+których zastosowano odliczenie kosztów
+uzyskania przychodów na podstawie art. 22
+ust. 9 pkt 3 ustawy.
+3. Należności z tytułów wymienionych
+w wierszu 1, otrzymane przez podatników
+od ukończenia wieku emerytalnego18)
+(b–c)
+zł,
+gr
+zł,
+gr
+zł,
+gr
+96.
+POLTAX
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIAĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+F. INFORMACJA O WYSOKOŚCI PRZYCHODÓW, O KTÓRYCH MOWA W ART. 20 UST. 1 USTAWY
+(część tę wypełniają składający niebędący płatnikami, o których mowa w art. 42a ustawy, w tym rolnicy)
+Rodzaj przychodu (wymienić):
+Przychód
+Wynagrodzenie z tytułu umowy o pomocy przy zbiorach
+98.
+99.
+100.
+101.
+102.
+103.
+104.
+Razem
+105.
+Suma kwot z poz.: 98, 100, 102 i 104.
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+G. INFORMACJA O PRZYCHODACH ZWOLNIONYCH OD PODATKU, ZAŁĄCZNIKU ORAZ
+O POBRANYCH PRZEZ PŁATNIKA SKŁADKACH: NA UBEZPIECZENIE ZDROWOTNE ORAZ
+CZŁONKOWSKICH NA RZECZ ZWIĄZKÓW ZAWODOWYCH (część tę wypełniają składający będący płatnikami)
+Przychody z tytułu stypendium, o którym mowa w art. 21 ust. 1 pkt 40b ustawy
+106.
+Należy wykazać kwotę stypendium, do wysokości limitu zwolnienia .
+Przychody otrzymywane z zagranicy, o których mowa w art. 21 ust. 1 pkt 74 ustawy, między innymi renty
+inwalidzkie z tytułu inwalidztwa wojennego
+107.
+Przychody pochodzące ze środków bezzwrotnej pomocy zagranicznej, o których mowa
+w art. 21 ust. 1 pkt 46 ustawy
+108.
+Przychody ze stosunku pracy i stosunków pokrewnych, z umów zlecenia, praktyk absolwenckich lub staży
+uczniowskich oraz z zasiłków macierzyńskich, o których mowa w art. 21 ust. 1 pkt 148 ustawy
+Należy wykazać kwotę przychodu, do wysokości limitu zwolnienia22).
+w tym: przychody ze stosunku pracy i stosunków pokrewnych
+109.
+21)
+w tym:
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+110.
+przychody z umów zlecenia
+111.
+przychody z tytułu praktyk absolwenckich lub staży uczniowskich
+112.
+przychody z zasiłków macierzyńskich
+113.
+Przychody ze stosunku pracy i stosunków pokrewnych, z umów zlecenia oraz z zasiłków macierzyńskich
+o których mowa w art. 21 ust. 1 pkt 152-154 ustawy
+Należy wykazać kwotę przychodu, do wysokości limitu zwolnienia22).
+zł,
+114.
+przychody ze stosunku pracy i stosunków pokrewnych
+115.
+przychody z umów zlecenia
+116.
+przychody z zasiłków macierzyńskich
+117.
+Rodzaj (podstawa prawna) przychodu zwolnionego od podatku, wykazanego w poz. 114 (należy zaznaczyć właściwy (-we) kwadrat (-ty)):
+❑
+❑
+118.
+art. 21 ust. 1 pkt 152 ustawy
+119.
+art. 21 ust. 1 pkt 153 ustawy
+121. Do niniejszej informacji dołączono informację PIT-R (należy zaznaczyć właściwy kwadrat):
+❑
+120.
+❑ art. 21 ust. 1 pkt 154 ustawy
+❑
+1. tak
+2. nie
+Składki na ubezpieczenie zdrowotne pobrane przez płatnika do wysokości 9% podstawy jej wymiaru23)
+Składki członkowskie na rzecz związków zawodowych pobrane przez płatnika, podlegające odliczeniu od
+dochodu, o których mowa w art. 26 ust. 1 pkt 2c ustawy
+122.
+123.
+H. PODPIS PŁATNIKA LUB OSOBY WYZNACZONEJ DO OBLICZENIA I POBRANIA PODATKU /
+PEŁNOMOCNIKA PŁATNIKA (część tę wypełniają składający będący płatnikami)
+124. Imię, nazwisko, podpis albo nadruk z imieniem, nazwiskiem oraz stanowiskiem służbowym
+I. PODPIS OSOBY UPOWAŻNIONEJ DO SPORZĄDZENIA INFORMACJI
+(część tę wypełniają składający niebędący płatnikami, którzy wypełnili część F)
+125. Imię, nazwisko, podpis albo nadruk z imieniem, nazwiskiem oraz stanowiskiem służbowym
+PIT-11(29) 3/4
+POLTAX
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIAĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+Objaśnienia
+1)
+W przypadku przedsiębiorstwa w spadku należy podać identyfikator podatkowy NIP zmarłego przedsiębiorcy.
+2)
+Jeżeli w odniesieniu do dochodów (przychodów) osoby fizycznej uzyskanych w roku, o którym mowa w poz. 4, składający sporządza i przesyła więcej niż jedną informację
+PIT-11 (niebędącą korektą poprzedniej), w informacji tej nie uwzględnia się kwot wykazanych w uprzednio przesłanych informacjach (nie sumuje się ich). W przypadku gdy
+sporządzone i przesłane w trakcie roku podatkowego informacje PIT-11 zawierają kompletne dane niezbędne do sporządzenia zeznania podatkowego, płatnik nie przesyła
+informacji PIT-11 po zakończeniu roku.
+3)
+Jeżeli w odniesieniu do dochodów (przychodów) osoby fizycznej uzyskanych w roku, o którym mowa w poz. 4, składający sporządza i przesyła więcej niż jedną informację PIT-11
+(niebędącą korektą poprzedniej), należy podać kolejny numer składanej informacji dotyczącej tego roku podatkowego.
+4)
+Od 1 stycznia 2023 r. art. 35 ust. 6 ustawy zastępuje dotychczasowy art. 35 ust. 10 ustawy. Przepis art. 35 ust. 6 ustawy ma zastosowanie do dochodów (przychodów)
+uzyskanych od 1 stycznia 2023 r.
+5)
+Art. 35a ustawy został uchylony z dniem 26 października 2007 r. ustawą z dnia 24 sierpnia 2007 r. o zmianie ustawy o promocji zatrudnienia i instytucjach rynku pracy oraz
+o zmianie niektórych innych ustaw (Dz. U. poz. 1243). Uchylony przepis na mocy art. 7 ust. 7 powołanej ustawy ma zastosowanie do płatników do czasu obowiązywania umowy
+aktywizacyjnej zawartej przed dniem 26 października 2007 r. W tym przypadku płatnik przekazuje informację podatnikowi i urzędowi skarbowemu w terminie do końca lutego
+roku następującego po roku podatkowym.
+6)
+W przypadku przedsiębiorstwa w spadku za dzień zaprzestania działalności uważa się dzień wygaśnięcia zarządu sukcesyjnego albo wygaśnięcia uprawnienia do powołania
+zarządcy sukcesyjnego, jeżeli zarząd sukcesyjny nie został ustanowiony i dokonano zgłoszenia, o którym mowa w art. 12 ust. 1c ustawy z dnia 13 października 1995 r.
+o zasadach ewidencji i identyfikacji podatników i płatników (Dz. U. z 2022 r. poz. 166).
+7)
+Ilekroć w informacji jest mowa o urzędzie skarbowym, w tym o urzędzie skarbowym, do którego adresowana jest informacja – oznacza to urząd skarbowy, przy pomocy którego
+właściwy dla podatnika naczelnik urzędu skarbowego wykonuje swoje zadania.
+8)
+Zgodnie z art. 81 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2021 r. poz. 1540, z późn. zm.), zwanej dalej „Ordynacją podatkową”.
+9)
+W przypadku przedsiębiorstwa w spadku należy podać dane identyfikacyjne zmarłego przedsiębiorcy.
+10) W przypadku zaznaczenia kwadratu nr 2 w poz. 19-27 należy podać kraj inny niż Rzeczypospolita Polska oraz adres zamieszkania za granicą; dodatkowo kod kraju wydania
+dokumentu powinien być zgodny z krajem adresu zamieszkania.
+11) W poz. 13 należy podać numer służący identyfikacji do celów podatkowych lub ubezpieczeń społecznych uzyskany w państwie, w którym podatnik ma miejsce zamieszkania.
+W przypadku braku takiego numeru w poz. 13 należy podać numer dokumentu stwierdzającego tożsamość podatnika, uzyskanego w tym państwie.
+12) Poz. 14 i 15 należy wypełnić, jeżeli w poz. 13 podano zagraniczny numer identyfikacyjny podatnika lub numer dokumentu stwierdzającego tożsamość podatnika.
+13) W kwocie przychodów, w części E, nie uwzględnia się przychodów wolnych od podatku na podstawie przepisów ustawy oraz przychodów, od których na podstawie przepisów
+Ordynacji podatkowej zaniechano poboru podatku; jednakże w kolumnie e należy wykazać dochody zwolnione od podatku na podstawie umów o unikaniu podwójnego
+opodatkowania lub innych umów międzynarodowych.
+14) W kwocie kosztów uzyskania przychodów wykazuje się koszty faktycznie uwzględnione przez płatnika przy poborze zaliczek na podatek.
+15) W przypadku gdy zakład pracy pobierał zaliczki na podatek zarówno od należności ze stosunku: pracy, służbowego, spółdzielczego i z pracy nakładczej, o których mowa
+w art. 12 ust. 1 ustawy, jak i zasiłków pieniężnych z ubezpieczenia społecznego, o których mowa w art. 20 ust. 1 ustawy, łączną kwotę zaliczek pobranych z tych źródeł wykazuje
+tylko raz. Kwotę tę płatnik może wykazać w wierszu 1, odpowiednio w wierszach 2, 3, 12, 13, 14 albo 15 części E.
+16) W wierszu 1 i odpowiednio wierszu 6 części E wykazuje się również przychody z wymienionych tam tytułów otrzymane przez podatników, którzy przenieśli miejsce zamieszkania
+na terytorium Rzeczypospolitej Polskiej (tzw. ulga na powrót) oraz otrzymane przez podatników, którzy w roku podatkowym wychowywali co najmniej czworo dzieci (tzw. ulga dla
+rodzin 4+), jeśli płatnik w trakcie roku pobierał od tych przychodów zaliczki na podatek w sytuacji gdy podatnik nie złożył płatnikowi oświadczenia o spełnieniu warunków do
+stosowania zwolnień od podatku, o których mowa w art. 21 ust. 1 pkt 152 i 153 ustawy, albo z powodu przekroczenia limitu przychodu zwolnionego od podatku (sumy kwot
+wykazanych w poz. 109 i 114), gdy zwolnienie było stosowane w trakcie roku. W wierszach tych należy odpowiednio wykazać przychody uzyskane przez podatników wraz
+z kwotą kosztów uzyskania przychodów oraz sumą zaliczek na podatek pobranych przez płatnika.
+17) Wiersze 2, 7, 11
+i 13 części E wypełnia się, jeśli płatnik w trakcie roku pobierał od tych przychodów zaliczki na podatek w związku ze złożeniem przez podatnika oświadczenia
+o rezygnacji ze stosowania w trakcie roku zwolnienia od podatku, o którym mowa w art. 21 ust. 1 pkt 148 ustawy (tzw. ulga dla młodych) albo z powodu przekroczenia limitu
+przychodu zwolnionego od podatku (sumy kwot wykazanych w poz. 109 i 114), gdy zwolnienie było stosowane w trakcie roku. W wierszach tych należy odpowiednio wykazać
+przychody uzyskane przez podatników do ukończenia 26. roku życia wraz z kwotą kosztów uzyskania przychodów oraz sumą zaliczek na podatek pobranych przez płatnika.
+Przychody ze stosunku pracy i stosunków pokrewnych uzyskane przez podatnika po dniu ukończenia 26. roku życia płatnik wykazuje w wierszu 1, odpowiednio przychody
+z umów zlecenia, o których mowa w art. 13 pkt 8 ustawy, płatnik wykazuje w wierszu 6, przychody z praktyk absolwenckich lub staży uczniowskich, płatnik wykazuje w wierszu
+10, a przychody z zasiłków macierzyńskich płatnik wykazuje w wierszu 12.
+18) Wiersze 3, 8
+i 14 części E wypełnia się, jeśli płatnik w trakcie roku pobierał od tych przychodów zaliczki na podatek w sytuacji gdy podatnik nie złożył płatnikowi oświadczenia
+o spełnieniu warunków do stosowania zwolnienia od podatku, o którym mowa w art. 21 ust. 1 pkt 154 ustawy (tzw. ulgi dla seniora) albo z powodu przekroczenia limitu
+przychodu zwolnionego od podatku (sumy kwot wykazanych w poz. 109 i 114), gdy zwolnienie było stosowane w trakcie roku. W wierszach tych należy odpowiednio wykazać
+przychody uzyskane przez podatników po ukończeniu 60. roku życia w przypadku kobiety i 65. roku życia w przypadku mężczyzny, pod warunkiem że podatnik podlega z tytułu
+uzyskania tych przychodów ubezpieczeniom społecznym w rozumieniu ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych (Dz. U. z 2022 r. poz. 1009,
+z późn. zm.). W wierszach tych należy odpowiednio wykazać kwoty kosztów uzyskania przychodów oraz sumy zaliczek na podatek pobranych przez płatnika. Przychody ze
+stosunku pracy i stosunków pokrewnych uzyskane przez podatnika przed ukończeniem ww. wieku płatnik wykazuje w wierszu 1, odpowiednio przychody z umów zlecenia,
+o których mowa w art. 13 pkt 8 ustawy płatnik wykazuje w wierszu 6, a z zasiłków macierzyńskich – w wierszu 12.
+19) W wierszu 15 części E wykazuje się m.in. zasiłki pieniężne z ubezpieczenia społecznego wypłacone przez zakład pracy, z wyjątkiem zasiłków macierzyńskich wykazanych
+w wierszach 12, 13 i 14, należności z tytułu członkostwa w rolniczej spółdzielni produkcyjnej, należności za pracę przypadające tymczasowo aresztowanym lub skazanym,
+świadczenia wypłacone z Funduszów: Pracy i Gwarantowanych Świadczeń Pracowniczych, należności wynikające z umowy aktywizacyjnej, a także kwotę stypendium, o którym
+mowa w art. 21 ust. 1 pkt 40b ustawy, w wysokości przekraczającej kwotę zwolnioną od podatku (wykazaną w poz. 106).
+20) W poz. 95 i 96 nie wykazuje się składek, których podstawę wymiaru stanowi dochód (przychód) zwolniony od podatku na podstawie ustawy, oraz składek, których podstawę
+wymiaru stanowi dochód, od którego na podstawie przepisów Ordynacji podatkowej zaniechano poboru podatku, a w przypadku składek zagranicznych, których podstawę
+wymiaru stanowi dochód (przychód) zwolniony od podatku na podstawie umów o unikaniu podwójnego opodatkowania.
+21) Limit zwolnienia od podatku wynosi 3 800 zł w roku podatkowym.
+22) Limit zwolnienia od podatku przychodów wykazanych w poz. 109 i 114 wynosi łącznie 85 528 zł w roku podatkowym.
+23) W poz. 122 wykazuje się składki na ubezpieczenie zdrowotne, o których mowa w ustawie z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze
+środków publicznych (Dz. U. z 2021 r. poz. 1285, z późn. zm.). Składki wykazane w poz. 122 są uwzględniane w kwocie składek do obliczenia w zeznaniu podatkowym
+dodatkowego zwrotu z tytułu ulgi na dzieci, zgodnie z art. 27f ust. 9 ustawy.
+Pouczenie
+Za uchybienie obowiązkom płatnika / składającego niebędącego płatnikiem, grozi odpowiedzialność przewidziana w Kodeksie karnym skarbowym.
+PIT-11(29) 4/4

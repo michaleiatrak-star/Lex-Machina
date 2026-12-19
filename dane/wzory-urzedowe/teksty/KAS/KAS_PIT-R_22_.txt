@@ -1,0 +1,245 @@
+POLA JASNE WYPEŁNIA PŁATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIAĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+POLTAX
+1. Identyfikator podatkowy NIP płatnika
+2. Numer dokumentu
+3. Status
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+PIT-R
+INFORMACJA O PRZYCHODACH Z TYTUŁU
+PEŁNIENIA OBOWIĄZKÓW SPOŁECZNYCH I OBYWATELSKICH
+4. Rok
+za rok
+└────┴────┴────┴────┘
+Podstawa prawna:
+Art. 42 ust. 2 ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych, zwanej dalej „ustawą”.
+Składający:
+Płatnik podatku dochodowego od osób fizycznych, o którym mowa w art. 41 ust. 1 ustawy.
+Termin składania:
+Do końca stycznia roku następującego po roku podatkowym – dla informacji składanych urzędowi skarbowemu; do końca lutego
+roku następującego po roku podatkowym – dla informacji przesyłanych podatnikowi; do dnia zaprzestania działalności – w
+przypadku gdy płatnik zaprzestał działalności przed końcem stycznia lub odpowiednio przed końcem lutego roku następującego
+po roku podatkowym.
+Otrzymuje:
+Podatnik oraz urząd skarbowy1) według miejsca zamieszkania podatnika, a w przypadku podatników, o których mowa
+w art. 3 ust. 2a ustawy, urząd skarbowy w sprawach opodatkowania osób zagranicznych.
+A. MIEJSCE I CEL SKŁADANIA INFORMACJI
+5. Urząd skarbowy1), do którego jest adresowana informacja
+6. Cel złożenia formularza (zaznaczyć właściwy kwadrat):
+❑ 1. złożenie informacji
+❑ 2. korekta informacji
+2)
+B. DANE IDENTYFIKACYJNE PŁATNIKA
+7. Nazwa pełna
+C. DANE IDENTYFIKACYJNE I ADRES ZAMIESZKANIA PODATNIKA
+8. Rodzaj obowiązku podatkowego podatnika (zaznaczyć właściwy kwadrat):
+❑
+❑
+2. ograniczony obowiązek podatkowy (nierezydent)3)
+10. Zagraniczny numer identyfikacyjny podatnika (numer dokumentu
+stwierdzającego tożsamość)4)
+1. nieograniczony obowiązek podatkowy (rezydent)
+9. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić)
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+11. Rodzaj numeru identyfikacyjnego (dokumentu stwierdzającego tożsamość)5)
+12. Kraj wydania numeru identyfikacyjnego (dokumentu stwierdzającego
+tożsamość)5)
+14. Pierwsze imię
+13. Nazwisko
+15. Data urodzenia (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+17. Województwo
+16. Kraj
+18. Powiat
+20. Ulica
+19. Gmina
+22. Nr lokalu
+21. Nr domu
+23. Miejscowość
+24. Kod pocztowy
+D. INFORMACJA O PRZYCHODACH PODATNIKA6)
+Miesiąc
+uzyskania
+przychodu
+Przychód zwolniony
+od podatku na podstawie
+art. 21 ust. 1 pkt 16 lit. b
+ustawy
+Przychód
+Przychód zwolniony
+od podatku na podstawie
+art. 21 ust. 1 pkt 17
+ustawy
+c≤b
+zł,
+a
+Styczeń
+b
+29.
+,
+Marzec
+Kwiecień
+,
+,
+37.
+,
+,
+,
+36.
+,
+39.
+,
+,
+32.
+35.
+38.
+,
+28.
+,
+31.
+34.
+gr
+e
+27.
+,
+30.
+33.
+zł,
+gr
+d
+26.
+,
+Luty
+zł,
+gr
+c
+25.
+b – (c + d)
+d ≤ (b - c)
+zł,
+gr
+Przychód do
+opodatkowania
+,
+40.
+,
+,
+PIT-R
+(22)
+1/2
+POLA JASNE WYPEŁNIA PŁATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIAĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+POLTAX
+41.
+Maj
+42.
+43.
+,
+45.
+Czerwiec
+,
+46.
+47.
+,
+49.
+Lipiec
+,
+50.
+Sierpień
+Wrzesień
+Październik
+Listopad
+Grudzień
+,
+,
+70.
+,
+68.
+,
+71.
+,
+,
+64.
+67.
+,
+69.
+,
+,
+66.
+,
+60.
+63.
+,
+65.
+,
+,
+62.
+,
+56.
+59.
+,
+61.
+,
+,
+58.
+,
+52.
+55.
+,
+57.
+,
+,
+54.
+,
+48.
+51.
+,
+53.
+44.
+,
+,
+,
+72.
+,
+,
+73.
+Suma7)
+,
+E. PODPIS PŁATNIKA LUB OSOBY WYZNACZONEJ DO OBLICZENIA I POBRANIA PODATKU
+/ PEŁNOMOCNIKA PŁATNIKA
+74. Imię, nazwisko, podpis albo nadruk z imieniem, nazwiskiem oraz stanowiskiem służbowym
+Objaśnienia
+1)
+Ilekroć w informacji jest mowa o urzędzie skarbowym, w tym urzędzie skarbowym, do którego jest adresowana informacja – oznacza to urząd skarbowy, przy
+pomocy którego właściwy dla podatnika naczelnik urzędu skarbowego wykonuje swoje zadania.
+2)
+Zgodnie z art. 81 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa.
+3)
+W przypadku zaznaczenia kwadratu nr 2 w poz. 16-24 należy podać kraj inny niż Rzeczypospolita Polska oraz adres zamieszkania za granicą; dodatkowo kod kraju
+wydania dokumentu powinien być zgodny z krajem adresu zamieszkania.
+4)
+W poz. 10 należy podać numer służący identyfikacji do celów podatkowych lub ubezpieczeń społecznych uzyskany w państwie, w którym podatnik ma miejsce
+zamieszkania. W przypadku braku takiego numeru w poz. 10 należy podać numer dokumentu stwierdzającego tożsamość podatnika, uzyskanego w tym państwie.
+5)
+Poz. 11 i 12 należy wypełnić, jeżeli w poz. 10 podano zagraniczny numer identyfikacyjny podatnika lub numer dokumentu stwierdzającego tożsamość podatnika.
+6)
+W części D:
+a)
+w kolumnie b – płatnik wykazuje przychody ogółem, w tym przychody zwolnione od podatku na podstawie art. 21 ust. 1 pkt 16 lit. b i pkt 17 ustawy, uzyskane
+w danym miesiącu przez podatnika,
+7)
+b)
+w kolumnie c – płatnik wykazuje diety i inne należności zwolnione od podatku na podstawie art. 21 ust. 1 pkt 16 lit. b ustawy. Kwota wykazana w kolumnie c nie
+może być większa niż kwota wykazana w kolumnie b,
+c)
+w kolumnie d – płatnik wykazuje diety oraz kwoty stanowiące zwrot kosztów, zwolnione od podatku na podstawie art. 21 ust. 1 pkt 17 ustawy. Kwota wykazana
+w kolumnie d nie może być większa niż kwota wykazana w kolumnie b pomniejszona o kwotę wykazaną w kolumnie c,
+d)
+w kolumnie e – płatnik wykazuje nadwyżkę przychodów ogółem ponad sumę przychodów zwolnionych od podatku. Nadwyżka ta podlega opodatkowaniu.
+Sumę z poz. 73 płatnik wykazuje w wierszu 5 części E informacji PIT-11. Jeżeli przychody ogółem nie przekraczają przychodów zwolnionych od podatku, płatnik nie
+sporządza PIT-11 dla tych przychodów, a jedynie wykazuje je w informacji PIT-R.
+Pouczenie
+Za uchybienie obowiązkom płatnika grozi odpowiedzialność przewidziana w Kodeksie karnym skarbowym.
+PIT-R
+(22)
+2/2

@@ -1,0 +1,398 @@
+Sygnatura akt (wypełnia sąd)
+
+KRS-W7
+
+Wniosek o rejestrację podmiotu
+w rejestrze przedsiębiorców
+PRZEDSIĘBIORSTWO ZAGRANICZNE
+w rozumieniu art. 36 pkt 11 ustawy o Krajowym Rejestrze Sądowym
+
+
+
+
+
+
+
+Formularz należy wypełnić w języku polskim, czytelnie, na maszynie, komputerowo lub ręcznie, wielkimi, drukowanymi literami.
+Wnioskodawca wypełnia pola jasne.
+We wszystkich wypełnianych polach, w których występuje możliwość wyboru, należy wstawić X w jednym odpowiednim kwadracie.
+Wszystkie pola, w których nie będą wpisane odpowiednie informacje, należy przekreślić.
+Wniosek składa się do sądu rejonowego (sądu gospodarczego) właściwego ze względu na siedzibę podmiotu, którego wpis dotyczy.
+Wniosek można złożyć w biurze podawczym właściwego sądu lub nadać w urzędzie pocztowym na adres sądu.
+Wniosek złożony z naruszeniem przepisu art. 19 ust. 2 ustawy o Krajowym Rejestrze Sądowym lub nieprawidłowo wypełniony podlega
+zwróceniu, bez wzywania o uzupełnienie braków.
+Miejsce na notatki sądu
+Data wpływu (wypełnia sąd)
+
+SĄD, DO KTÓREGO SKŁADANY JEST WNIOSEK
+1.
+
+Nazwa sądu
+
+Sąd Rejonowy
+SIEDZIBA PODMIOTU, KTÓREGO DOTYCZY WPIS
+2.
+
+Województwo
+
+3.
+
+Powiat
+
+4.
+
+Gmina
+
+5.
+
+Miejscowość
+
+OKREŚLENIE REJESTRACJI
+6.
+
+Rejestracja dotyczy:
+1.
+
+Nowego podmiotu
+
+2.
+
+Podmiotu uprzednio zarejestrowanego
+(przerejestrowanie)1)
+
+2.
+
+Inny wnioskodawca
+
+Część A
+A.1
+
+DANE WNIOSKODAWCY
+7.
+
+Wnioskodawca:
+1.
+
+Podmiot, którego dotyczy wpis
+
+Pola o numerach 8 i 9 należy wypełnić tylko wówczas, gdy w polu numer 7 zaznaczono „Inny wnioskodawca”. W pozostałych
+przypadkach pola te należy przekreślić.
+
+A.2
+
+8.
+
+Nazwa / firma lub nazwisko
+
+9.
+
+Imię
+
+DANE ADRESATA KORESPONDENCJI
+A.2.1 Oznaczenie adresata korespondencji
+10. Nazwa / firma lub nazwisko
+
+11. Imię
+
+A.2.2 Adres do korespondencji
+12. Ulica
+
+16. Kod pocztowy
+1)
+
+13. Nr domu
+
+17. Poczta
+
+14. Nr lokalu
+
+15. Miejscowość
+
+18. Kraj
+
+Dotyczy podmiotu, który przed dniem 1 stycznia 2001 r. uzyskał wpis w odpowiednim rejestrze sądowym.
+
+KRS-W7
+
+1/4
+
+A.3
+
+DANE PEŁNOMOCNIKA PROCESOWEGO
+A.3.1 Oznaczenie pełnomocnika
+19. Nazwa / firma lub nazwisko
+
+20. Imię
+A.3.2 Adres pełnomocnika
+21. Ulica
+
+22. Nr domu
+
+25. Kod pocztowy
+
+24. Miejscowość
+
+23. Nr lokalu
+
+26. Poczta
+
+27. Kraj
+
+Część B
+Wnoszę o dokonanie wpisu zgodnie z informacjami zamieszczonymi
+we wniosku i na załącznikach:
+B.1
+
+DANE PODMIOTU
+28. Oznaczenie, pod którym prowadzone jest przedsiębiorstwo zagraniczne
+
+29. Oznaczenie formy prawnej
+
+Przedsiębiorstwo zagraniczne
+
+Część C
+C.1
+
+DANE PRZEDSIĘBIORCY PROWADZĄCEGO PRZEDSIĘBIORSTWO ZAGRANICZNE
+30. Czy przedsiębiorca prowadzący przedsiębiorstwo zagraniczne jest osobą fizyczną?
+Jeśli zaznaczono odpowiedź „TAK”, pole o numerze 36 należy przekreślić.
+Jeśli zaznaczono odpowiedź „NIE”, w polu o numerze 31 należy wpisać, obok nazwy / firmy,
+formę prawną przedsiębiorcy.
+
+C.2
+
+TAK
+
+NIE
+
+31. Nazwa / firma / nazwisko lub pierwszy człon nazwiska
+złożonego
+
+32. Drugi człon nazwiska złożonego
+
+33. Pierwsze imię
+
+34. Drugie imię
+
+35. Numer PESEL przedsiębiorcy
+
+36. Numer identyfikacyjny REGON przedsiębiorcy
+
+DANE O NIP I REGON
+Pola o numerach 37 i 38 należy wypełnić, jeżeli podmiot posiada NIP i/lub REGON. W przypadku gdy podmiot nie posiada
+odpowiednich numerów, pola te należy przekreślić.
+
+37. Numer identyfikacji podatkowej (NIP)
+
+C.3
+
+38. Numer identyfikacyjny REGON
+
+DANE O WCZEŚNIEJSZEJ REJESTRACJI PODMIOTU
+Pola o numerach 39 i 41 dotyczą wyłącznie podmiotu uprzednio zarejestrowanego. W przypadku zgłoszenia nowego podmiotu
+pola te należy przekreślić.
+39. Nazwa sądu prowadzącego rejestr
+
+40. Nazwa rejestru
+
+41. Numer w rejestrze
+
+Rejestr Przedsiębiorstw Zagranicznych
+C.4
+
+WZMIANKA O PROWADZENIU DZIAŁALNOŚCI GOSPODARCZEJ Z INNYMI PODMIOTAMI NA
+PODSTAWIE UMOWY SPÓŁKI CYWILNEJ
+42. Czy przedsiębiorca prowadzi działalność gospodarczą z innymi podmiotami na podstawie umowy
+spółki cywilnej?
+
+C.5
+
+TAK
+
+NIE
+
+SIEDZIBA I ADRES PRZEDSIĘBIORSTWA ZAGRANICZNEGO W POLSCE
+43. Województwo
+
+44. Powiat
+
+KRS-W7
+
+2/4
+
+46. Miejscowość
+
+45. Gmina
+
+47. Ulica
+
+48. Nr domu
+
+50. Kod pocztowy
+
+49. Nr lokalu
+
+51. Poczta
+
+52. Adres strony internetowej
+
+53. Adres poczty elektronicznej
+
+C.6
+
+INFORMACJA NA TEMAT ZEZWOLENIA NA DZIAŁANIE PRZEDSIĘBIORSTWA ZAGRANICZNEGO
+W POLSCE
+54. Oznaczenie organu, który wydał zezwolenie, numer i data zezwolenia (dzień–miesiąc–rok)
+
+C.7
+
+DANE OSOBY, KTÓREJ WYDANO ZEZWOLENIE NA DZIAŁALNOŚĆ PRZEDSIĘBIORSTWA
+ZAGRANICZNEGO W POLSCE
+55. Czy osoba, której wydano zezwolenie jest osobą fizyczną?
+
+TAK
+
+Jeśli zaznaczono odpowiedź „TAK”, pole o numerze 61 należy przekreślić.
+
+56. Nazwa / firma / nazwisko lub pierwszy człon nazwiska
+złożonego
+
+57. Drugi człon nazwiska złożonego
+
+58. Pierwsze imię
+
+59. Drugie imię
+
+NIE
+
+61. Numer identyfikacyjny REGON
+
+60. Numer PESEL
+C.7.1 Adres osoby
+
+63. Miejscowość
+
+62. Kraj
+
+64. Ulica
+
+65. Nr domu
+
+67. Kod pocztowy
+
+C.8
+
+66. Nr lokalu
+
+68. Poczta
+
+PEŁNOMOCNIK UPRAWNIONY DO DZIAŁANIA W ZAKRESIE DZIAŁALNOŚCI PRZEDSIĘBIORSTWA
+ZAGRANICZNEGO
+Jeśli pełnomocników uprawnionych do działania w zakresie działalności przedsiębiorstwa zagranicznego jest więcej niż jeden,
+wówczas należy wypełnić drugi egzemplarz wniosku o rejestrację tego przedsiębiorstwa.W egzemplarzu tym należy wpisać dane
+tylko w części B.1 oraz dotyczące pełnomocnika w części C.8, a pozostałe pola przekreślić.
+69. Czy pełnomocnik jest osobą fizyczną?
+Jeśli zaznaczono odpowiedź „TAK”, pola o numerach 75 i 76 należy przekreślić.
+
+TAK
+
+NIE
+
+70. Nazwa / firma / nazwisko lub pierwszy człon nazwiska złożonego 71. Drugi człon nazwiska złożonego
+
+72. Pierwsze imię
+
+73. Drugie imię
+
+74. Numer PESEL
+
+75. Numer KRS
+
+76. Numer identyfikacyjny REGON
+
+KRS-W7
+
+3/4
+
+77. Zakres umocowania pełnomocnika
+
+INFORMACJA O DNIU KOŃCZĄCYM ROK OBROTOWY
+
+C.9
+78.
+
+Dzień kończący pierwszy rok obrotowy, za który należy złożyć sprawozdanie finansowe (dzień–miesiąc–rok):
+–
+
+–
+
+Część D
+D.1
+
+INFORMACJA O ZAŁĄCZNIKACH:
+1. Jeśli przedsiębiorstwo zagraniczne posiada oddziały, należy wypełnić załącznik KRS-WA „Oddziały, terenowe jednostki
+organizacyjne”.
+2. W celu wpisania przedmiotu działalności przedsiębiorstwa zagranicznego należy wypełnić załącznik KRS-WM „Przedmiot
+działalności”.
+3. W celu wpisania wzmianki o złożonych sprawozdaniach finansowych i innych dokumentach należy wypełnić załącznik KRS-ZN
+„Sprawozdania finansowe i inne dokumenty”.
+
+D.1.1 Lista załączonych formularzy uzupełniających
+Lp.
+
+Symbol i nazwa załącznika
+
+1.
+
+KRS-WA Oddziały, terenowe jednostki organizacyjne
+
+2.
+
+KRS-WM Przedmiot działalności
+
+3.
+
+KRS-ZN Sprawozdania finansowe i inne dokumenty
+
+Liczba załączników
+
+4.
+D.1.2 Lista załączonych dokumentów
+
+Lp.
+
+Nazwa załączonego dokumentu
+
+1.
+
+Adres (adres dla doręczeń) pełnomocnika uprawnionego do działania
+w zakresie działalności przedsiębiorstwa zagranicznego w Polsce
+
+Określenie formy dokumentu:
+Liczba
+Należy wstawić znak X w odpowiednim polu.
+egzemplarzy
+papierowa
+elektroniczna
+
+2.
+3.
+4.
+5.
+6.
+7.
+
+D.2
+
+OSOBY SKŁADAJĄCE WNIOSEK
+Imię i nazwisko
+
+Data
+
+Podpis
+
+Miejsce na naklejenie znaczków sądowych, potwierdzenie opłaty lub potwierdzenie przelewu
+
+KRS-W7
+
+4/4

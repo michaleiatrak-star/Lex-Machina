@@ -1,0 +1,134 @@
+ODDZIAŁY, TERENOWE JEDNOSTKI ORGANIZACYJNE
+
+KRS-WA
+CORS
+Centrum Ogólnopolskich Rejestrów Sądowych
+
+Krajowy Rejestr
+Sądowy
+
+Załącznik do wniosku o rejestrację podmiotu
+w rejestrze przedsiębiorców
+lub rejestrze stowarzyszeń, innych organizacji społecznych
+i zawodowych, fundacji oraz samodzielnych publicznych
+zakładów opieki zdrowotnej
+
+DANE PODMIOTU (zgodne z podanymi we wniosku)
+Nazwa / firma
+
+Jeśli podmiot posiada więcej niż 4 oddziały / terenowe jednostki organizacyjne, informacje o pozostałych należy wpisać na kolejnych egzemplarzach
+załącznika „Oddziały / Terenowe jednostki organizacyjne”.
+
+Część I
+I.1
+
+DANE ODDZIAŁU / TERENOWEJ JEDNOSTKI ORGANIZACYJNEJ
+1. Nazwa / firma
+
+Siedziba i adres
+2. Kraj
+
+3. Województwo
+
+4. Powiat
+
+5. Gmina
+
+6. Miejscowość
+7. Ulica
+
+10. Kod pocztowy
+
+I.2
+
+8. Nr domu
+
+9. Nr lokalu
+
+8. Nr domu
+
+9. Nr lokalu
+
+11. Poczta
+
+DANE ODDZIAŁU / TERENOWEJ JEDNOSTKI ORGANIZACYJNEJ
+1. Nazwa / firma
+
+Siedziba i adres
+2. Kraj
+
+3. Województwo
+
+4. Powiat
+
+5. Gmina
+
+6. Miejscowość
+7. Ulica
+
+10. Kod pocztowy
+
+11. Poczta
+
+KRS-WA
+
+1/2
+
+I.3
+
+DANE ODDZIAŁU / TERENOWEJ JEDNOSTKI ORGANIZACYJNEJ
+1. Nazwa / firma
+
+Siedziba i adres
+2. Kraj
+
+3. Województwo
+
+4. Powiat
+
+5. Gmina
+
+6. Miejscowość
+7. Ulica
+
+10. Kod pocztowy
+
+I.4
+
+8. Nr domu
+
+9. Nr lokalu
+
+8. Nr domu
+
+9. Nr lokalu
+
+11. Poczta
+
+DANE ODDZIAŁU / TERENOWEJ JEDNOSTKI ORGANIZACYJNEJ
+1. Nazwa / firma
+
+Siedziba i adres
+2. Kraj
+
+3. Województwo
+
+4. Powiat
+
+5. Gmina
+
+6. Miejscowość
+7. Ulica
+
+10. od pocztowy
+
+11. Poczta
+
+Część II
+II.1
+
+PODPISY OSÓB SKŁADAJĄCYCH WNIOSEK
+
+KRS-WA
+
+2/2

@@ -1,0 +1,103 @@
+POLTAX
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY. WYPEŁNIĆ NA MASZYNIE, KOMPUTEROWO LUB RĘCZNIE, DUŻYMI,
+DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.portalpodatkowy.mf.gov.pl
+1. Identyfikator podatkowy NIP składającego
+2. Nr dokumentu
+3. Status
+CZĘŚĆ A
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+SSE/A
+WYKAZ UDZIAŁÓW W SPÓŁKACH
+4. Nr załącznika*)
+└────┴────┘
+/ └────┴────┘
+Załącznik do informacji SSE-R
+A. DANE SKŁADAJĄCEGO
+* - dotyczy składającego niebędącego osobą fizyczną
+5. Nazwa pełna* / Nazwisko, pierwsze imię, data urodzenia**
+** - dotyczy składającego będącego osobą fizyczną
+B. UDZIAŁ W SPÓŁKACH NIEMAJĄCYCH OSOBOWOŚCI PRAWNEJ (WSPÓŁWŁASNOŚĆ),
+DZIAŁAJĄCYCH NA TERENIE SPECJALNEJ STREFY EKONOMICZNEJ NA PODSTAWIE
+WYDANEGO ZEZWOLENIA
+B.1. DANE SPÓŁKI I ADRES SIEDZIBY (1)
+6. Identyfikator podatkowy NIP spółki
+7. Udział w % (należy podać z dwoma miejscami po przecinku)
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+,
+%
+,
+%
+,
+%
+8. Nazwa pełna
+9. Kod strefy, na której terenie spółka prowadzi działalność gospodarczą na podstawie zezwolenia wydanego przed dniem 01.01.2001 r.
+└────┴────┘
+10. Adres siedziby spółki
+B.2. DANE SPÓŁKI I ADRES SIEDZIBY (2)
+11. Identyfikator podatkowy NIP spółki
+12. Udział w % (należy podać z dwoma miejscami po przecinku)
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+13. Nazwa pełna
+14. Kod strefy, na której terenie spółka prowadzi działalność gospodarczą na podstawie zezwolenia wydanego przed dniem 01.01.2001 r.
+└────┴────┘
+15. Adres siedziby spółki
+B.3. DANE SPÓŁKI I ADRES SIEDZIBY (3)
+16. Identyfikator podatkowy NIP spółki
+17. Udział w % (należy podać z dwoma miejscami po przecinku)
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+18. Nazwa pełna
+19. Kod strefy, na której terenie spółka prowadzi działalność gospodarczą na podstawie zezwolenia wydanego przed dniem 01.01.2001 r.
+└────┴────┘
+20. Adres siedziby spółki
+*) Należy podać kolejny numer załącznika w ogólnej liczbie składanych załączników SSE/A.
+SSE/A 2
+( )
+1/2
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY. WYPEŁNIĆ NA MASZYNIE, KOMPUTEROWO LUB RĘCZNIE, DUŻYMI,
+DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.portalpodatkowy.mf.gov.pl
+POLTAX
+B.4. DANE SPÓŁKI I ADRES SIEDZIBY (4)
+21. Identyfikator podatkowy NIP spółki
+22. Udział w % (należy podać z dwoma miejscami po przecinku)
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+,
+%
+,
+%
+,
+%
+,
+%
+23. Nazwa pełna
+24. Kod strefy, na której terenie spółka prowadzi działalność gospodarczą na podstawie zezwolenia wydanego przed dniem 01.01.2001 r.
+└────┴────┘
+25. Adres siedziby spółki
+B.5. DANE SPÓŁKI I ADRES SIEDZIBY (5)
+26. Identyfikator podatkowy NIP spółki
+27. Udział w % (należy podać z dwoma miejscami po przecinku)
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+28. Nazwa pełna
+29. Kod strefy, na której terenie spółka prowadzi działalność gospodarczą na podstawie zezwolenia wydanego przed dniem 01.01.2001 r.
+└────┴────┘
+30. Adres siedziby spółki
+B.6. DANE SPÓŁKI I ADRES SIEDZIBY (6)
+31. Identyfikator podatkowy NIP spółki
+32. Udział w % (należy podać z dwoma miejscami po przecinku)
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+33. Nazwa pełna
+34. Kod strefy, na której terenie spółka prowadzi działalność gospodarczą na podstawie zezwolenia wydanego przed dniem 01.01.2001 r.
+└────┴────┘
+35. Adres siedziby spółki
+B.7. DANE SPÓŁKI I ADRES SIEDZIBY (7)
+36. Identyfikator podatkowy NIP spółki
+37. Udział w % (należy podać z dwoma miejscami po przecinku)
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+38. Nazwa pełna
+39. Kod strefy, na której terenie spółka prowadzi działalność gospodarczą na podstawie zezwolenia wydanego przed dniem 01.01.2001 r.
+└────┴────┘
+40. Adres siedziby spółki
+SSE/A 2
+( )
+2/2

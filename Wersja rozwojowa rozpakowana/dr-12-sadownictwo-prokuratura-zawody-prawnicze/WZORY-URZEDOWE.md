@@ -2,7 +2,7 @@
 
 <!-- wzory:start -->
 
-## Wzory urzędowe — DR-12 (23 z Dz.U., 0 z urzędów)
+## Wzory urzędowe — DR-12 (23 z Dz.U., 111 z urzędów)
 
 Generowane przez `audyt-systemu-v4/scripts/wzory_urzedowe.py indeksy` z rejestrów `JUR:wzory-urzedowe` (stan 2026-12-19). Przed użyciem wzoru sprawdź aktualność: `isap_lookup` aktu (status, zmiany po t.j.) albo `wzory_urzedowe.py sprawdz --online`; wzór zmieniony lub uchylony = ostrzeżenie w odpowiedzi, nie blokada.
 
@@ -31,5 +31,14 @@ Generowane przez `audyt-systemu-v4/scripts/wzory_urzedowe.py indeksy` z rejestr�
 | w sprawie sposobu postępowania z dokumentami złożonymi radom gmin przy zgłaszaniu kandydatów na ławników oraz wzoru karty zgłoszenia | Dz.U. 2024 poz. 1474 t.j. | organu | `DU:2011/693` |
 | w sprawie wzoru i sposobu prowadzenia listy rzeczników patentowych, wzoru legitymacji rzecznika patentowego oraz wysokości opłat od wniosku o wpis lub zmianę wpisu na liście rzeczników patentowych | Dz.U. 2016 poz. 1738; zm. po t.j.: 2026/896 | organu | `DU:2016/1738` |
 | w sprawie określenia wzoru i sposobu udostępniania urzędowego formularza wniosku o przyznanie prawa pomocy w postępowaniu przed sądami administracyjnymi oraz sposobu dokumentowania stanu majątkowego, dochodów lub stanu r | Dz.U. 2024 poz. 1451 t.j. | strony | `DU:2015/1257` |
+
+Formularze urzędów: pełna lista (symbol, tytuł, id w rejestrze) w `JUR:wzory-urzedowe`, plik i nagłówek z tabeli.
+
+| Urząd | Kategoria | Formularzy | Gdzie |
+|---|---|---|---|
+| MS | koszty sądowe | 2 | `indeks-MS.md` → „## koszty sądowe” |
+| MS | ławnicy | 3 | `indeks-MS.md` → „## ławnicy” |
+| BIZNES | Uprawnienia zawodowe | 89 | `indeks-BIZNES.md` → „## Uprawnienia zawodowe” |
+| BIZNES | Uznawanie kwalifikacji | 17 | `indeks-BIZNES.md` → „## Uznawanie kwalifikacji” |
 
 <!-- wzory:koniec -->

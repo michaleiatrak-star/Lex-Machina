@@ -1,0 +1,117 @@
+POLTAX
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIAĆ DUŻYMI DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+1. Identyfikator podatkowy NIP / numer PESEL składającego1)
+2. Nr dokumentu
+3. Status
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+DEKLARACJA O WYSOKOŚCI DANINY SOLIDARNOŚCIOWEJ
+DSF-1
+do zapłaty w roku kalendarzowym
+4. Rok2)
+└────┴────┴────┴────┘
+Podstawa prawna:
+Składający:
+Termin składania:
+Miejsce składania:
+Art. 30h ust. 4 ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych (Dz. U. z 2021 r. poz. 1128,
+z późn. zm.), zwanej dalej „ustawą”.
+Osoba fizyczna, o której mowa w art. 30h ust. 1 ustawy.
+Do dnia 30 kwietnia roku kalendarzowego wskazanego w poz. 4.
+Urząd skarbowy, o którym mowa w art. 45 ust. 1b albo 1c ustawy.
+A. MIEJSCE I CEL SKŁADANIA DEKLARACJI
+5. Urząd skarbowy, do którego jest adresowana deklaracja
+6. Cel złożenia formularza (zaznaczyć właściwy kwadrat):
+❑1. złożenie deklaracji
+❑2. korekta deklaracji
+7. Rodzaj korekty (zaznaczyć właściwy kwadrat):
+❑1. korekta deklaracji, o której mowa w art. 81 Ordynacji podatkowej
+❑2. korekta deklaracji, o której mowa w art. 81b § 1a Ordynacji podatkowej
+3)
+4)
+B. DANE IDENTYFIKACYJNE I AKTUALNY ADRES ZAMIESZKANIA SKŁADAJĄCEGO
+9. Pierwsze imię
+8. Nazwisko
+10. Data urodzenia (dzień - miesiąc – rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+11. Kraj
+12. Województwo
+14. Gmina
+15. Ulica
+13. Powiat
+16. Nr domu
+18. Miejscowość
+17. Nr lokalu
+19. Kod pocztowy
+C. OBLICZENIE WYSOKOŚCI DANINY SOLIDARNOŚCIOWEJ
+Łączne dochody
+Należy wpisać sumę dochodów podlegających opodatkowaniu na zasadach określonych w art. 27 ust. 1, 9
+i 9a, art. 30b, art. 30c i art. 30f ustawy5).
+20.
+Składki na ubezpieczenia społeczne, o których mowa w art. 26 ust. 1 pkt 2 i 2a ustawy, oraz składki
+na ubezpieczenie zdrowotne, o których mowa w art. 30c ust. 2 pkt 2 ustawy
+Należy wykazać kwotę składek podlegających odliczeniu od dochodów, o których mowa w poz. 20.
+Kwoty, o których mowa w art. 30f ust. 5 ustawy
+21.
+Dochody po pomniejszeniach
+23.
+Od kwoty z poz. 20 należy odjąć sumę kwot z poz. 21 i 22.
+Podstawa obliczenia daniny solidarnościowej (po zaokrągleniu do pełnych złotych)
+24.
+Od kwoty z poz. 23 należy odjąć 1 000 000 zł.
+Danina solidarnościowa
+25.
+4% kwoty z poz. 24.
+Podatek zapłacony za granicą (przeliczony na złote)
+26.
+Należna danina solidarnościowa – DO ZAPŁATY (po zaokrągleniu do pełnych złotych)
+27.
+zł,
+gr
+zł,
+zł,
+gr
+gr
+zł,
+gr
+zł,
+gr
+22.
+zł
+zł,
+gr
+zł,
+gr
+Od kwoty z poz. 25 należy odjąć kwotę z poz. 26. Jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+zł
+D. PODPIS SKŁADAJĄCEGO / OSOBY REPREZENTUJĄCEJ SKŁADAJĄCEGO
+28. Podpis składającego
+29. Imię i nazwisko oraz podpis osoby reprezentującej składającego
+DSF-1(2) 1/2
+POLTAX
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+Objaśnienia
+1)
+2)
+3)
+4)
+5)
+Niepotrzebne skreślić.
+Należy wpisać rok, w którym z 30 kwietnia upływa termin zapłaty daniny solidarnościowej obliczonej od dochodów podlegających wykazaniu
+w zeznaniach: PIT-36, PIT-36L, PIT-37, PIT-38, PIT-CFC oraz w rocznym obliczeniu podatku PIT-40A, dla których termin złożenia upływa w okresie
+od 1 maja roku poprzedzającego rok wskazany w poz. 4 do 30 kwietnia roku wskazanego w poz. 4.
+Ilekroć jest mowa o Ordynacji podatkowej, oznacza to ustawę z dnia 29 sierpnia 1997 r. - Ordynacja podatkowa (Dz. U. z 2021 r. poz. 1540, z późn.
+zm.).
+W przypadku zaznaczenia w poz. 7 kwadratu nr 2 korektę składa się wraz z uzasadnieniem przyczyn korekty.
+W sumie dochodów uwzględnia się dochody podlegające wykazaniu w zeznaniach: PIT-36, PIT-36L, PIT-37, PIT-38, PIT-CFC oraz w rocznym
+obliczeniu podatku PIT-40A, których termin złożenia upływa w okresie od 1 maja roku poprzedzającego rok wskazany w poz. 4 do 30 kwietnia roku
+wskazanego w poz. 4. Dochody z rocznego obliczenia podatku PIT-40A uwzględnia się, jeżeli podatek wynikający z tego rozliczenia jest podatkiem
+należnym, o którym mowa w art. 34 ust. 9 ustawy.
+Pouczenia
+W przypadku niewpłacenia w obowiązującym terminie kwoty z poz. „Należna danina solidarnościowa - DO ZAPŁATY” lub wpłacenia jej w niepełnej
+wysokości niniejsza deklaracja stanowi podstawę do wystawienia tytułu wykonawczego zgodnie z art. 3a § 1 pkt 9 ustawy z dnia 17 czerwca 1966 r.
+o postępowaniu egzekucyjnym w administracji (Dz. U. z 2022 r. poz. 479, z późn. zm.).
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie daniny solidarnościowej na uszczuplenie grozi odpowiedzialność przewidziana
+w Kodeksie karnym skarbowym.
+DSF-1(2) 2/2

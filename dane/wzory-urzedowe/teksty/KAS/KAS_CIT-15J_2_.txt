@@ -1,0 +1,66 @@
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM
+KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+POLTAX
+1. Identyfikator podatkowy NIP spółki jawnej
+2. Nr dokumentu
+3. Status
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+CIT-15J
+INFORMACJA O PODATNIKACH PODATKU DOCHODOWEGO POSIADAJĄCYCH,
+BEZPOŚREDNIO LUB ZA POŚREDNICTWEM PODMIOTÓW NIEBĘDĄCYCH PODATNIKAMI
+PODATKU DOCHODOWEGO, PRAWA DO UDZIAŁU W ZYSKU SPÓŁKI JAWNEJ
+w roku
+4. Od (dzień-miesiąc-rok)
+5. Do (dzień-miesiąc-rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+Podstawa prawna:
+Art. 1 ust. 3 pkt 1a ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych (Dz. U. z 2021 r. poz. 1800,
+z późn. zm.), zwanej dalej „ustawą”.
+Składający:
+Spółki jawne mające siedzibę lub zarząd na terytorium Rzeczypospolitej Polskiej, jeżeli wspólnikami spółki jawnej nie są
+wyłącznie osoby fizyczne.
+Przed rozpoczęciem roku obrotowego lub w terminie 14 dni, licząc od dnia:
+- zaistnienia zmian w składzie podatników w przypadku aktualizacji informacji,
+- zarejestrowania spółki jawnej w przypadku nowo utworzonej spółki jawnej oraz spółki jawnej powstałej
+z przekształcenia innej spółki (art. 1 ust. 3 pkt 1a).
+Naczelnik urzędu skarbowego właściwy ze względu na siedzibę spółki jawnej oraz naczelnik urzędu skarbowego właściwy dla
+każdego podatnika osiągającego dochody ze spółki jawnej.
+Termin składania:
+Miejsce składania:
+A. MIEJSCE I CEL SKŁADANIA INFORMACJI
+6. Urząd skarbowy, do którego jest adresowana informacja1)
+7. Cel złożenia formularza (zaznaczyć właściwy kwadrat):
+❑1. złożenie informacji
+❑2. aktualizacja informacji
+8. Data zaistnienia zmiany w składzie podatników2)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+B. DANE SPÓŁKI JAWNEJ
+B.1. DANE IDENTYFIKACYJNE
+9. Nazwa pełna
+B.2. ADRES SIEDZIBY
+10. Kraj
+11. Województwo
+13. Gmina
+12. Powiat
+14. Ulica
+15. Nr domu
+17. Miejscowość
+16. Nr lokalu
+18. Kod pocztowy
+C. LICZBA SKŁADANYCH ZAŁĄCZNIKÓW CIT/JW3)
+19. Liczba składanych załączników CIT/JW
+└────┴────┘
+D. OSOBY REPREZENTUJĄCE SPÓŁKĘ JAWNĄ
+20. Imię i nazwisko osoby/osób reprezentujących spółkę jawną
+21. Data wypełnienia (dzień-miesiąc-rok)
+22. Podpis osoby/osób reprezentujących spółkę jawną
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+Objaśnienia
+1) Przez urząd, do którego jest adresowana informacja, rozumie się urząd skarbowy, przy pomocy którego właściwy naczelnik urzędu skarbowego wykonuje swoje
+zadania.
+2) Wypełnia się w przypadku aktualizacji informacji.
+3) Liczba składanych załączników CIT/JW powinna odpowiadać liczbie wszystkich podatników osiągających dochody ze spółki jawnej.
+CIT-15J(2)
+1/1

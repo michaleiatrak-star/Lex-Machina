@@ -1,0 +1,104 @@
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM
+KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+POLTAX
+2. Nr dokumentu
+1. Identyfikator podatkowy NIP podatnika
+3. Status
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+CIT-11R
+DEKLARACJA O WYSOKOŚCI PODATKU DOCHODOWEGO
+OD DOCHODÓW Z DYWIDEND ORAZ INNYCH PRZYCHODÓW Z TYTUŁU
+UDZIAŁU W ZYSKACH OSÓB PRAWNYCH, WYDATKOWANYCH
+NA INNE CELE NIŻ WYMIENIONE W OŚWIADCZENIU CIT-5 LUB DEKLARACJI CIT-6AR
+za okres
+4. Od (dzień - miesiąc - rok)
+5. Do (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+Podstawa prawna:
+Ustawa z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych (Dz. U. z 2019 r. poz. 865, z późn. zm.), zwana
+dalej “ustawą".
+Składający:
+Podatnicy wymienieni w art. 17 ust. 1 ustawy, od których płatnicy nie pobrali zryczałtowanego podatku w związku ze złożonym
+przez nich oświadczeniem (CIT-5) lub którzy nie uiścili tego podatku w związku z zadeklarowaniem przeznaczenia dochodu
+na cele statutowe lub inne cele określone w art. 17 ust. 1 ustawy (CIT-6AR), a którzy dochody z dywidend oraz inne przychody
+z tytułu udziału w zyskach osób prawnych wydatkowali na inne cele niż wymienione w tym przepisie - art. 26a ustawy.
+Termin składania:
+Do końca pierwszego miesiąca roku następującego po roku podatkowym, w którym powstał obowiązek zapłaty podatku - art. 26a ustawy.
+Miejsce składania:
+Urząd skarbowy.
+A. MIEJSCE I CEL SKŁADANIA DEKLARACJI
+6. Urząd skarbowy, do którego adresowana jest deklaracja1)
+7. Cel złożenia formularza (zaznaczyć właściwy kwadrat):
+7a. Rodzaj korekty (zaznaczyć właściwy kwadrat):
+1. korekta deklaracji, o której mowa w art. 81 Ordynacji podatkowej2)
+1. złożenie deklaracji
+2. korekta deklaracji
+2. korekta deklaracji, o której mowa w art. 81b § 1a Ordynacji podatkowej3)
+B. DANE PODATNIKA
+B.1. DANE IDENTYFIKACYJNE
+8. Nazwa pełna
+B.2. ADRES SIEDZIBY
+9. Kraj
+12. Gmina
+10. Województwo
+11. Powiat
+13. Ulica
+16. Miejscowość
+14. Nr domu
+15. Nr lokalu
+17. Kod pocztowy
+C. PODSTAWA OPODATKOWANIA
+Kwota dochodu wydatkowana na inne cele niż cele statutowe lub inne cele określone w art. 17 ust. 1
+ustawy (podaje się po zaokrągleniu do pełnych złotych)
+18.
+Data dokonania wydatku wykazanego w poz. 18
+19. (dzień - miesiąc - rok)
+zł
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+D. OBLICZENIE NALEŻNEGO PODATKU
+Stawka podatku (art. 22 ustawy)
+20.
+Podatek należny (podaje się po zaokrągleniu do pełnych złotych)
+21.
+%
+└────┴────┘
+Podatek według stawki z poz. 20 obliczony od kwoty z poz. 18.
+zł
+CIT-11R
+(5)
+1/2
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM
+KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+POLTAX
+E. OSOBY REPREZENTUJĄCE PODATNIKA
+22. Imię i nazwisko osoby odpowiedzialnej za podanie wymaganych danych
+23. Imię i nazwisko osoby odpowiedzialnej za obliczenie podatku
+24. Podpis osoby / osób uprawnionych lub upoważnionych do reprezentowania podatnika
+25. Data wypełnienia deklaracji (dzień - miesiąc - rok)
+26. Podpis oraz telefon osoby wymienionej w poz. 23
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+F. ADNOTACJE URZĘDU SKARBOWEGO
+Sekcja ta nie jest wypełniana w przypadku otrzymania przez urząd skarbowy dokumentu w postaci elektronicznej.
+27. Uwagi urzędu skarbowego
+28. Identyfikator przyjmującego formularz
+29. Podpis przyjmującego formularz
+Objaśnienia
+Ilekroć w deklaracji jest mowa o urzędzie skarbowym, w tym urzędzie skarbowym do którego adresowana jest deklaracja - oznacza to urząd
+skarbowy, przy pomocy którego właściwy dla podatnika naczelnik urzędu skarbowego wykonuje swoje zadania.
+2) Ilekroć mowa o Ordynacji podatkowej, oznacza to ustawę z dnia 29 sierpnia 1997 r. - Ordynacja podatkowa (Dz. U. z 2019 r. poz. 900, z późn.
+zm.).
+3) Korekta składana w toku postępowania podatkowego w sprawie unikania opodatkowania; korektę składa się wraz z uzasadnieniem przyczyn
+korekty.
+Pouczenia
+W przypadku niewpłacenia w obowiązującym terminie kwoty z poz. 21 lub wpłacenia jej w niepełnej wysokości niniejsza deklaracja stanowi podstawę
+do wystawienia tytułu wykonawczego zgodnie z przepisami ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym
+w administracji (Dz. U. z 2019 r. poz. 1438, z późn. zm.).
+1)
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie na uszczuplenie podatku grozi odpowiedzialność przewidziana w Kodeksie karnym
+skarbowym.
+CIT-11R
+(5)
+2/2

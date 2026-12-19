@@ -2,7 +2,7 @@
 
 <!-- wzory:start -->
 
-## Wzory urzędowe — DR-04 (56 z Dz.U., 0 z urzędów)
+## Wzory urzędowe — DR-04 (56 z Dz.U., 482 z urzędów)
 
 Generowane przez `audyt-systemu-v4/scripts/wzory_urzedowe.py indeksy` z rejestrów `JUR:wzory-urzedowe` (stan 2026-12-19). Przed użyciem wzoru sprawdź aktualność: `isap_lookup` aktu (status, zmiany po t.j.) albo `wzory_urzedowe.py sprawdz --online`; wzór zmieniony lub uchylony = ostrzeżenie w odpowiedzi, nie blokada.
 
@@ -64,5 +64,50 @@ Generowane przez `audyt-systemu-v4/scripts/wzory_urzedowe.py indeksy` z rejestr�
 | w sprawie określenia wzoru oświadczenia członka otwartego funduszu emerytalnego o przekazywaniu składki do otwartego funduszu emerytalnego oraz o zapoznaniu się z informacją dotyczącą powszechnego systemu emerytalnego or | Dz.U. 2014 poz. 140 | strony | `DU:2014/140` |
 | w sprawie określenia wzoru kwestionariusza przedsiębiorstwa państwowego przeznaczonego do komercjalizacji oraz wykazu dokumentów niezbędnych do sporządzenia aktu komercjalizacji | Dz.U. 1997 poz. 114; zm. po t.j.: 2001/98 | organu | `DU:1997/114` |
 | w sprawie szczegółowych zasad nadawania odznaki honorowej "Zasłużony Pracownik Państwowy", trybu przedstawiania wniosków o nadanie odznaki, ustalenia wzoru odznaki oraz trybu jej wręczania i sposobu noszenia | Dz.U. 1982 poz. 262 | strony | `DU:1982/262` |
+
+Formularze urzędów: pełna lista (symbol, tytuł, id w rejestrze) w `JUR:wzory-urzedowe`, plik i nagłówek z tabeli.
+
+| Urząd | Kategoria | Formularzy | Gdzie |
+|---|---|---|---|
+| ZUS | emerytury-renty | 89 | `indeks-ZUS.md` → „## emerytury-renty” |
+| ZUS | firmy | 61 | `indeks-ZUS.md` → „## firmy” |
+| ZUS | fundusz-alimentacyjny-w-likwidacji | 1 | `indeks-ZUS.md` → „## fundusz-alimentacyjny-w-likwidacji” |
+| ZUS | kapital-poczatkowy | 1 | `indeks-ZUS.md` → „## kapital-poczatkowy” |
+| ZUS | pel-o-pelnomocnictwo | 1 | `indeks-ZUS.md` → „## pel-o-pelnomocnictwo” |
+| ZUS | pelnomocnictwo | 3 | `indeks-ZUS.md` → „## pelnomocnictwo” |
+| ZUS | pracujacy | 30 | `indeks-ZUS.md` → „## pracujacy” |
+| ZUS | prewencja-i-rehabilitacja | 4 | `indeks-ZUS.md` → „## prewencja-i-rehabilitacja” |
+| ZUS | umowy-miedzynarodowe-i-ue | 79 | `indeks-ZUS.md` → „## umowy-miedzynarodowe-i-ue” |
+| ZUS | wnioski-i-zaswiadczenia-lekarskie | 12 | `indeks-ZUS.md` → „## wnioski-i-zaswiadczenia-lekarskie” |
+| ZUS | zasilki | 38 | `indeks-ZUS.md` → „## zasilki” |
+| KRUS | emerytura-renta-z-tytulu-niezdolnosci-do-pracy-renta-rodzinna | 10 | `indeks-KRUS.md` → „## emerytura-renta-z-tytulu-niezdolnosci-do-pracy-renta-rodzinna” |
+| KRUS | formularz-potrzebny-ubiegajacym-sie-o-pomoc-inna-niz-de-minimis-w-rolnictwie | 1 | `indeks-KRUS.md` → „## formularz-potrzebny-ubiegajacym-sie-o-pomoc-inna-niz-de-minimis-w-rolnictwie” |
+| KRUS | formularz-wniosku-o-wydanie-zaswiadczenia | 1 | `indeks-KRUS.md` → „## formularz-wniosku-o-wydanie-zaswiadczenia” |
+| KRUS | formularz-wniosku-o-wydanie-zaswiadczenia-o-wlasciwym-ustawodawstwie | 1 | `indeks-KRUS.md` → „## formularz-wniosku-o-wydanie-zaswiadczenia-o-wlasciwym-ustawodawstwie” |
+| KRUS | formularze-do-porozumienia-o-ubezpieczeniu-spolecznym-miedzy-rzeczapospolita-pol | 7 | `indeks-KRUS.md` → „## formularze-do-porozumienia-o-ubezpieczeniu-spolecznym-miedzy-rzeczapospolita-pol” |
+| KRUS | formularze-do-umowy-o-ubezpieczeniu-spolecznym-miedzy-rzeczapospolita-polska-a-r | 4 | `indeks-KRUS.md` → „## formularze-do-umowy-o-ubezpieczeniu-spolecznym-miedzy-rzeczapospolita-polska-a-r” |
+| KRUS | formularze-do-umowy-o-zabezpieczeniu-spolecznym-pomiedzy-rzeczapospolita-polska- | 5 | `indeks-KRUS.md` → „## formularze-do-umowy-o-zabezpieczeniu-spolecznym-pomiedzy-rzeczapospolita-polska-” |
+| KRUS | formularze-do-umowy-z-australia-o-zabezpieczeniu-spolecznym-w-zakresie-emerytur- | 6 | `indeks-KRUS.md` → „## formularze-do-umowy-z-australia-o-zabezpieczeniu-spolecznym-w-zakresie-emerytur-” |
+| KRUS | formularze-do-umowy-z-kanada-o-zabezpieczeniu-spolecznym-w-zakresie-emerytur-i-r | 17 | `indeks-KRUS.md` → „## formularze-do-umowy-z-kanada-o-zabezpieczeniu-spolecznym-w-zakresie-emerytur-i-r” |
+| KRUS | formularze-do-umowy-z-republika-korei-o-zabezpieczeniu-spolecznym-w-zakresie-eme | 10 | `indeks-KRUS.md` → „## formularze-do-umowy-z-republika-korei-o-zabezpieczeniu-spolecznym-w-zakresie-eme” |
+| KRUS | formularze-do-umowy-z-ukraina-o-zabezpieczeniu-spolecznym-w-zakresie-emerytur-i- | 6 | `indeks-KRUS.md` → „## formularze-do-umowy-z-ukraina-o-zabezpieczeniu-spolecznym-w-zakresie-emerytur-i-” |
+| KRUS | formularze-dotyczace-ubezpieczenia-spolecznego-rolnikow | 11 | `indeks-KRUS.md` → „## formularze-dotyczace-ubezpieczenia-spolecznego-rolnikow” |
+| KRUS | formularze-potrzebne-do-ubezpieczenia-pomocnika-rolnika | 8 | `indeks-KRUS.md` → „## formularze-potrzebne-do-ubezpieczenia-pomocnika-rolnika” |
+| KRUS | formularze-potrzebne-ubiegajacym-sie-o-pomoc-de-minimis-w-rolnictwie | 2 | `indeks-KRUS.md` → „## formularze-potrzebne-ubiegajacym-sie-o-pomoc-de-minimis-w-rolnictwie” |
+| KRUS | pelnomocnictwo | 1 | `indeks-KRUS.md` → „## pelnomocnictwo” |
+| KRUS | prewencja2 | 3 | `indeks-KRUS.md` → „## prewencja2” |
+| KRUS | rehabilitacja | 4 | `indeks-KRUS.md` → „## rehabilitacja” |
+| KRUS | renta-wdowia | 2 | `indeks-KRUS.md` → „## renta-wdowia” |
+| KRUS | rodzicielskie-swiadczenie-uzupelniajace2 | 2 | `indeks-KRUS.md` → „## rodzicielskie-swiadczenie-uzupelniajace2” |
+| KRUS | swiadczenia---formularze-i-wnioski | 4 | `indeks-KRUS.md` → „## swiadczenia---formularze-i-wnioski” |
+| KRUS | swiadczenia-z-tytulu-smierci-czlonka-rodziny | 5 | `indeks-KRUS.md` → „## swiadczenia-z-tytulu-smierci-czlonka-rodziny” |
+| KRUS | swiadczenie-pieniezne-z-tytulu-pelnienia-funkcji-soltysa3 | 3 | `indeks-KRUS.md` → „## swiadczenie-pieniezne-z-tytulu-pelnienia-funkcji-soltysa3” |
+| KRUS | swiadczenie-uzupelniajace-dla-osob-niezdolnych-do-samodzielnej-egzystencji2 | 3 | `indeks-KRUS.md` → „## swiadczenie-uzupelniajace-dla-osob-niezdolnych-do-samodzielnej-egzystencji2” |
+| KRUS | swiadczenie-wyrownawcze-dla-dzialacza-opozycji-antykomunistycznej-oraz-osoby-rep | 2 | `indeks-KRUS.md` → „## swiadczenie-wyrownawcze-dla-dzialacza-opozycji-antykomunistycznej-oraz-osoby-rep” |
+| KRUS | ubezpieczenie-nnw | 2 | `indeks-KRUS.md` → „## ubezpieczenie-nnw” |
+| KRUS | zasilki-z-tytulu-urodzenia-i-opieki-nad-dzieckiem | 8 | `indeks-KRUS.md` → „## zasilki-z-tytulu-urodzenia-i-opieki-nad-dzieckiem” |
+| KRUS | zmiana-danych-adresowych-formy-przekazywania-swiadczenie | 3 | `indeks-KRUS.md` → „## zmiana-danych-adresowych-formy-przekazywania-swiadczenie” |
+| KRUS | zmiana-wysokosci-zaliczki-na-podatek-dochodowy | 1 | `indeks-KRUS.md` → „## zmiana-wysokosci-zaliczki-na-podatek-dochodowy” |
+| BIZNES | Praca i ubezpieczenia | 31 | `indeks-BIZNES.md` → „## Praca i ubezpieczenia” |
 
 <!-- wzory:koniec -->

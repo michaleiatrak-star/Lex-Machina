@@ -1,0 +1,53 @@
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA ORGAN. WYPEŁNIĆ NA MASZYNIE, KOMPUTEROWO LUB RĘCZNIE, DUŻYMI,
+DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+1. Identyfikator Podatkowy NIP / numer PESEL (niepotrzebne skreslić) podatnika
+2. Nr dokumentu
+3. Status
+POG-5/D
+4. Numer załącznika
+1)
+ZAŁĄCZNIK DO DEKLARACJI DLA PODATKU OD GIER POG-5
+za
+5. Miesiąc
+6. Rok
+Załącznik jest przeznaczony dla podatników podatku od gier urządzających grę bingo fantowe i loterię fantową, inne niż urządzane przez sieć Internet.
+A. DANE IDENTYFIKACYJNE PODATNIKA
+* - dotyczy podmiotu niebędącego osobą fizyczną
+** - dotyczy podmiotu będącego osobą fizyczną
+7. Nazwa pełna * / Nazwisko, pierwsze imię, data urodzenia **
+8. REGON *
+B. DANE O ZEZWOLENIU
+W przypadku gdy w ramach właściwości miejscowej jednego naczelnika urzędu skarbowego podatnik posiada więcej niż jedno zezwolenie,
+podatnik powinien złożyć tyle załączników, ile zezwoleń posiada
+10. Data wydania zezwolenia (dzień - miesiąc - rok)
+9. Numer zezwolenia
+
+
+11. Organ wydający zezwolenie
+C. OBLICZENIE WYSOKOŚCI PODATKU OD GIER
+Podstawa
+opodatkowania
+Rodzaj gry hazardowej
+Wysokość podatku
+Stawka
+podatku
+zł
+zł
+12.
+13.
+15.
+16.
+Gra bingo fantowe
+%
+Loteria fantowa
+Razem
+Suma kwot z poz. 14 i 17.
+Kwotę z poz. 18 należy przenieść do poz. 26 deklaracji POG-5
+1)
+14.
+17.
+%
+18.
+Należy podać kolejny numer załącznika.
+POG-5/D(2)
+1/1

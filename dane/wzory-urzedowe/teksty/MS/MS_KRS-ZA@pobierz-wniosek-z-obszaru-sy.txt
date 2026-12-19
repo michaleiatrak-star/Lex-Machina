@@ -1,0 +1,195 @@
+ZMIANA – ODDZIAŁY, TERENOWE JEDNOSTKI
+ORGANIZACYJNE
+
+KRS-ZA
+CORS
+
+Zał cznik do wniosku o zmian
+w Krajowym Rejestrze S dowym.
+
+Centrum Ogólnopolskich Rejestrów S dowych
+
+Krajowy Rejestr
+S dowy
+
+DANE PODMIOTU (zgodne z podanymi we wniosku)
+Nazwa / Firma
+
+Cz
+
+I
+
+I.1
+
+DANE ODDZIAŁU / TERENOWEJ JEDNOSTKI ORGANIZACYJNEJ
+1.
+
+Wpis dotyczy:
+
+1)
+2)
+
+3)
+4)
+
+1.
+
+Wykre lenia jednego i wpisania nowego oddziału
+
+3.
+
+Wykre lenia oddziału
+
+2.
+
+Zmiany danych oddziału
+
+4.
+
+Wpisania nowego oddziału
+
+W przypadku zaznaczenia kwadratu 1 nale y w polach oznaczonych numerami od 2 do 7 wpisa dane dotycz ce oddziału wykre lanego, a
+w polach od 8 do 18 wpisa dane dotycz ce nowego oddziału.
+W przypadku zaznaczenia kwadratu 2 nale y w polach oznaczonych numerami od 2 do 7 wpisa dane dotychczasowe identyfikuj ce oddział,
+a w polach oznaczonych numerami od 8 do 18 tylko te dane, które uległy zmianie, pozostałe pola przekre laj c. Przy czym:
+• je li zmiana dotyczy adresu nale y wypełni pola od 14 do 18,
+• je li zmiana dotyczy siedziby nale y wypełni pola od 9 do 18.
+W przypadku zaznaczenia kwadratu 3 nale y wypełni pola oznaczone numerami od 2 do 7, a pola od 8 do 18 przekre li .
+W przypadku zaznaczenia kwadratu 4 nale y wypełni pola oznaczone numerami od 8 do 18, a pola od 2 do 7 przekre li .
+
+Dane oddziału / terenowej jednostki organizacyjnej, którego dotyczy zmiana lub wykre lenie
+2.
+
+Nazwa / firma
+
+3.
+
+Kraj
+
+4.
+
+Województwo (Stan, Departament)
+
+5.
+
+Powiat
+
+6.
+
+Gmina
+
+7.
+
+Miejscowo
+
+Nowy oddział / terenowa jednostka organizacyjna lub nowe dane w przypadku zmiany danych
+8.
+
+Nazwa / firma
+
+9.
+
+Kraj
+
+10. Województwo (Stan, Departament)
+
+11. Powiat
+
+12. Gmina
+
+13. Miejscowo
+14. Ulica
+
+17. Kod pocztowy
+
+15. Nr domu
+
+16. Nr lokalu
+
+18. Poczta
+
+KRS-ZA
+
+1/2
+
+I.2
+
+DANE ODDZIAŁU / TERENOWEJ JEDNOSTKI ORGANIZACYJNEJ
+1. Wpis dotyczy:
+
+1)
+2)
+
+3)
+4)
+
+1.
+
+Wykre lenia jednego i wpisania nowego oddziału
+
+3.
+
+Wykre lenia oddziału
+
+2.
+
+Zmiany danych oddziału
+
+4.
+
+Wpisania nowego oddziału
+
+W przypadku zaznaczenia kwadratu 1 nale y w polach oznaczonych numerami od 2 do 7 wpisa dane dotycz ce oddziału wykre lanego, a w
+polach od 8 do 18 wpisa dane dotycz ce nowego oddziału.
+W przypadku zaznaczenia kwadratu 2 nale y w polach oznaczonych numerami od 2 do 7 wpisa dane dotychczasowe identyfikuj ce oddział,
+a w polach oznaczonych numerami od 8 do 18 tylko te dane, które uległy zmianie, pozostałe pola przekre laj c. Przy czym:
+• je li zmiana dotyczy adresu nale y wypełni pola od 14 do 18,
+• je li zmiana dotyczy siedziby nale y wypełni pola od 9 do 18.
+W przypadku zaznaczenia kwadratu 3 nale y wypełni pola oznaczone numerami od 2 do 7, a pola od 8 do 18 przekre li .
+W przypadku zaznaczenia kwadratu 4 nale y wypełni pola oznaczone numerami od 8 do 18, a pola od 2 do 7 przekre li .
+
+Dane oddziału / terenowej jednostki organizacyjnej, którego dotyczy zmiana lub wykre lenie
+2. Nazwa / firma
+
+3. Kraj
+
+4. Województwo (Stan, Departament)
+
+5. Powiat
+
+6. Gmina
+
+7. Miejscowo
+Nowy oddział / terenowa jednostka organizacyjna lub nowe dane w przypadku zmiany danych
+8. Nazwa / firma
+
+9. Kraj
+
+10. Województwo (Stan, Departament)
+
+11. Powiat
+
+12. Gmina
+
+13. Miejscowo
+14. Ulica
+
+17. Kod pocztowy
+
+15. Nr domu
+
+16. Nr lokalu
+
+18. Poczta
+
+Cz
+
+II
+
+II.1
+
+PODPISY OSÓB SKŁADAJ CYCH WNIOSEK
+
+KRS-ZA
+
+2/2

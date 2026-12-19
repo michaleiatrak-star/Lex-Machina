@@ -1,0 +1,607 @@
+Nazwisko
+PESEL
+UNO
+Imię
+Kod pocztowy
+Miejscowość
+Ulica
+Część I
+Adres prowadzenia działalności rolniczej
+Poczta
+Obywatelstwo
+lp.
+Gmina
+Nr domu
+Objaśnienia:
+Zobowiązuję się do informowania KRUS o wszelkich zmianach mających wpływ na ubezpieczenie pomocnika/ów  w terminie 14 dni od dnia ich zaistnienia.
+D A N E    P O M O C N I K  Ó W
+Nr lokalu
+Oświadczam, że:
+D A N E   R O L N I K A
+ W Y P E Ł N I Ć   W I E L K I M I    L I T E R A M I   K O M P U T E R O W O
+W Y P E Ł N I Ć   W I E L K I M I    L I T E R A M I   K O M P U T E R O W O
+Data urodzenia  ( dd-mm-rrrr)
+Dokument podróży:  ( seria i numer)
+Paszport:  ( seria i numer )
+Data zawarcia umowy   ( dd-mm-rrrr )
+Data rozpoczęcia świadczenia pomocy     ( dd-mm-rrrr )
+Liczba dni świadczenia pomocy przy zbiorach  u innych rolników
+Data zakończenia świadczenia pomocy     ( dd-mm-rrrr )
+czytelny podpis
+polskie
+paweł
+jelonek
+S12
+A 23
+aNtek
+Nitkiewicz
+pOLskie
+jan
+solny
+Aleksandrów Kujawski
+Bydgoszcz
+Augustów
+Białystok
+Bełchatów
+Łódź
+Bełżyce
+Lublin
+Biała Podlaska
+Białobrzegi
+Warszawa
+Bielsk Podlaski
+Bielsko Biała
+Częstochowa
+Biłgoraj
+Błonie
+Bochnia
+Kraków
+Bolesławiec
+Wrocław
+Braniewo
+Olsztyn
+Brodnica
+Brzeg
+Opole
+Brzesko
+Brzeziny
+Brzozów
+Rzeszów
+Busko Zdrój
+Kielce
+Bychawa
+Bystrzyca Kłodzka
+Bytów
+Gdańsk
+Chełm
+Chojna
+Koszalin
+Chojnice
+Choszczno
+Ciechanów
+Cieszyn
+Czarnków
+Poznań
+Człuchów
+Dąbrowa Białostocka
+Dąbrowa Tarnowska
+Dębica
+Dębno
+Drawsko Pomorskie
+Działdowo
+Ełk
+Garwolin
+Giżycko
+Gliwice
+Głubczyce
+Gniezno
+Golub Dobrzyń
+Gorlice
+Gorzów Wielkopolski
+Zielona Góra
+Gostynin
+Gostyń
+Góra
+Grajewo
+Grodzisk
+Grójec
+Grudziądz
+Gryfice
+Hajnówka
+Hrubieszów
+Iława
+Inowrocław
+Janów Lubelski
+Jarocin
+Jarosław
+Jasło
+Jelenia Góra
+Jędrzejów
+Kalisz
+Kamienna Góra
+Kartuzy
+Katowice
+Kazimierza Wielka
+Kępno
+Kętrzyn
+Kluczbork
+Kłobuck
+Kock
+Kolbuszowa
+Kolno
+Koło
+Kołobrzeg
+Koniecpol
+Konin
+Końskie
+Kościan
+Kościerzyna
+Kozienice
+Krasnystaw
+Kraśnik
+Krosno
+Krosno Odrzańskie
+Krotoszyn
+Kutno
+Kwidzyn
+Legnica
+Leszno
+Leżajsk
+Lębork
+Lidzbark Warmiński
+Limanowa
+Lipno
+Lipsko
+Lubaczów
+Lubań
+Lubartów
+Lubliniec
+Łask
+Łęczna
+Łęczyca
+Łomża
+Łosice
+Łowicz
+Łuków
+Maków Mazowiecki
+Malbork
+Miechów
+Mielec
+Międzychód
+Mińsk Mazowiecki
+Mława
+Mońki
+Morąg
+Mrągowo
+Myszków
+Myszyniec
+Myślenice
+Nidzica
+Nisko
+Nowa Sól
+Nowe Miasto Lubawskie
+Nowy Dwór Mazowiecki
+Nowy Sącz
+Nowy Targ
+Nowy Tomyśl
+Nysa
+Olecko
+Olesno
+Oleśnica
+Opatów
+Opoczno
+Opole Lubelskie
+Ostrołęka
+Ostrowiec Świętokrzyski
+Ostróda
+Ostrów Mazowiecka
+Ostrów Wielkopolski
+Ostrzeszów
+Oświęcim
+Ożarów
+Pajęczno
+Parczew
+Pasłęk
+Piaseczno
+Piaski
+Piła
+Pińczów
+Piotrków Trybunalski
+Pisz
+Pleszew
+Płock
+Płońsk
+Poddębice
+Polkowice
+Proszowice
+Przasnysz
+Przemyśl
+Przeworsk
+Przysucha
+Pszczyna
+Puławy
+Pułtusk
+Pyrzyce
+Racibórz
+Radom
+Radomsko
+Radziejów
+Radzyń Podlaski
+Rawa Mazowiecka
+Rawicz
+Ropczyce
+Rybnik
+Ryki
+Rypin
+Sandomierz
+Sanok
+Sępólno Krajeńskie
+Siedlce
+Siemiatycze
+Sieradz
+Sierpc
+Skierniewice
+Słupca
+Słupsk
+Sochaczew
+Sokołów Podlaski
+Sokółka
+Stalowa Wola
+Starachowice
+Stargard
+Starogard Gdański
+Staszów
+Strzelce Opolskie
+Strzelin
+Strzyżów
+Sucha Beskidzka
+Sulęcin
+Suwałki
+Szamotuły
+Szczecin
+Szczecinek
+Szczytno
+Sztum
+Śrem
+Środa Śląska
+Środa Wielkopolska
+Świdnica
+Świebodzin
+Świecie
+Tarnobrzeg
+Tarnów
+Tczew
+Tomaszów Lubelski
+Tomaszów Mazowiecki
+Toruń
+Trzebnica
+Tuchów
+Turek
+Wadowice
+Wałbrzych
+Wąbrzeźno
+Wągrowiec
+Wejherowo
+Węgrów
+Wieluń
+Wieruszów
+Włocławek
+Włodawa
+Włoszczowa
+Wolbrom
+Wolin
+Wolsztyn
+Wołomin
+Wołów
+Września
+Wysokie Mazowieckie
+Wyszków
+Wyszogród
+Zakopane
+Zambrów
+Zamość
+Ząbkowice
+Zduńska Wola
+Zgierz
+Złotów
+Zwoleń
+Żary
+Żnin
+Żuromin
+Żyrardów
+Żywiec
+Placówka
+Oddział
+Oddział Regionalny w
+ODDZIAL_NAZWA
+kod
+rrrr-mm-dd
+dat start
+Niepoprawny format daty
+Kolumna1
+Kolumna2
+Kolumna3
+Kolumna4
+Kolumna5
+Kolumna6
+Kolumna7
+Kolumna8
+Kolumna9
+Kolumna10
+Kolumna11
+Kolumna12
+Kolumna13
+miejscowość, data rrrr-mm-dd
+Kolumna62
+ZAŁĄCZNIK
+ZGŁOSZENIE   z  dnia
+ do   ZGŁOSZENIA   z   dnia
+Data zawarcia umowy
+rrrr-mm-dd
+Komplet danych
+Dane
+Kolumna 14
+Kolumna 15
+Afganistan
+Albania
+Alderney
+Algieria
+Andora
+Angola
+Antigua i Barbuda
+Antyle Holenderskie
+Arabia Saudyjska
+Argentyna
+Armenia
+Australia
+Austria
+Azerbejdżan
+Bahamy
+Bahrain
+Bangladesz
+Barbados
+Belgia
+Belize
+Benin
+Bezpaństwowiec
+Bhutan
+Białoruś
+Birma
+Boliwia
+Bośnia i Hercegowina
+Botswana
+Brazylia
+Brunei
+Brytyjska Afryka Wschodnia
+Brytyjskie Wyspy Dziewicze
+Bułgaria
+Burkina Faso
+Burundi
+Chile
+Chiny
+Chorwacja
+Cypr
+Czad
+Czechy
+Dania
+Dominika
+Dominikana
+Dżibuti
+Egipt
+Ekwador
+Erytrea
+Estonia
+Etiopia
+Federacja Mikronezji
+Fidżi
+Filipiny
+Finlandia
+Francja
+Francuska Afryka Równikowa
+Francuska Afryka Zachodnia
+Gabon
+Gambia
+Ghana
+Gibraltar
+Grecja
+Grenada
+Gruzja
+Guam
+Guernsey
+Gujana
+Gwatemala
+Gwinea
+Gwinea Bissau
+Gwinea Równikowa
+Haiti
+Hiszpania
+Hiszpańskie Maroko
+Holandia
+Honduras
+Hong Kong
+Indie
+Indonezja
+Irak
+Iran
+Irlandia
+Islandia
+Izrael
+Jamajka
+Japonia
+Jemen
+Jersey
+Jordania
+Kambodża
+Kamerun
+Kanada
+Katar
+Kazachstan
+Kenia
+Kirgistan
+Kiribati
+Kolumbia
+Komory
+Kongo
+Obywatelstwa
+Korea Południowa
+Korea Północna
+Kosowo
+Kostaryka
+Kuba
+Kuwejt
+Laos
+Lesotho
+Liban
+Liberia
+Libia
+Lichtenstein
+Litwa
+Luksemburg
+Łotwa
+Macedonia
+Madagaskar
+Malawi
+Malediwy
+Malezja
+Mali
+Malta
+Maroko
+Mauretania
+Mauritius
+Meksyk
+Mikronezja
+Mołdawia
+Monako
+Mongolia
+Mozambik
+Myanmar
+Namibia
+Nauru
+Nepal
+Niemcy
+Niger
+Nigeria
+Nikaragua
+Norwegia
+Nowa Zelandia
+Oman
+Pakistan
+Palau
+Panama
+Papua Nowa Gwinea
+Paragwaj
+Peru
+Polska
+Portugalia
+Republika Południowej Afryki
+Republika Środkowoafrykańska
+Rosja
+Rumunia
+Rwanda
+Salwador
+Samoa Zachodnie
+San Marino
+Sao Tome
+Senegal
+Serbia i Czarnogóra
+Seszele
+Sierra Leone
+Singapur
+Słowacja
+Słowenia
+Somalia
+Sri Lanka
+St Kitts i Nevis
+St Lucia
+St Vincent
+Stany Zjednoczone Ameryki
+Suazi Ngwane
+Sudan
+Surinam
+Swaziland
+Syria
+Szwajcaria
+Szwecja
+Tadżykistan
+Tajlandia
+Tajwan
+Tanzania
+Togo
+Tonga
+Trinidad i Tobago
+Tunezja
+Turcja
+Turkmenistan
+Tuvalu
+Uganda
+Ukraina
+Urugwaj
+Uzbekistan
+Vanuatu
+Watykan
+Wenezuela
+Węgry
+Wielka Brytania
+Wietnam
+Włochy
+Wybrzeże Kości Słoniowej
+Wyspa Man
+Wyspy Marshala
+Wyspy Owcze
+Wyspy Salomona
+Wyspy Św. Tomasza i Książęca
+Wyspy Zielonego Przylądka
+Zambia
+Zimbabwe
+Zjednoczone Emiraty Arabskie
+Płeć
+K
+M
+v 1.0
+Okres świadczenia pomocy przy zbiorach - okres ubezpieczenia w KRUS 2)
+UNO 2)
+Liczba zgłaszanych pomocników do ubezpieczenia w KRUS 3)
+PESEL kontrola
+kolumna 16
+licznik
+kolumna 17
+można wprowadzać dane
+kolumna 18
+Kasa Rolniczego
+Ubezpieczenia Społecznego
+Adres korespondencyjny
+(należy wypełnić, jeżeli adres korespondencyjny jest inny niż adres położenia gospodarstwa rolnego)
+Data urodzenia
+rrrr-mm-dd
+Płeć:
+Kobieta,
+Mężczyzna
+Dokument podróży:
+seria i numer 1)
+Data rozpoczęcia świadczenia pomocy
+rrrr-mm-dd
+Data zakończenia świadczenia pomocy
+rrrr-mm-dd
+Liczba dni świadczenia pomocy przy zbiorach u innych rolników 3)
+Paszport:
+seria i numer
+kolumna 19
+3. powyższe dane zostały podane zgodnie z prawdą i świadomy/a jestem odpowiedzialności z art. 233 § 1 Kodeksu karnego.
+do ubezpieczenia wypadkowego, chorobowego i macierzyńskiego
+oraz do ubezpieczenia zdrowotnego
+pomocnika/ów w okresie świadczenia pomocy w gospodarstwie na podstawie umowy o pomocy przy zbiorach
+INFORMACJA DLA UBEZPIECZAJĄCEGO O PRZETWARZANIU DANYCH OSOBOWYCH
+Dane dotyczące osób podanych w niniejszym Zgłoszeniu oraz w Załączniku do tego Zgłoszenia podlegają ochronie na podstawie Rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (RODO) oraz ustawy z dnia 10 maja 2018 r. o ochronie danych osobowych. Administratorem danych osobowych jest Kasa Rolniczego Ubezpieczenia Społecznego. Kontakt z inspektorem ochrony danych w KRUS możliwy jest poprzez pocztę elektroniczną na adres e-mail: iod@krus.gov.pl lub pocztę tradycyjną na adres:  Kasa Rolniczego Ubezpieczenia Społecznego, al. Niepodległości 190, 00-608 Warszawa z dopiskiem ,,Inspektor Ochrony Danychˮ.
+Dane osobowe przetwarzane są w celu realizacji przepisów ustawy z dnia 20 grudnia 1990 r. o ubezpieczeniu społecznym rolników i zadań zleconych ustawą z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych, na podstawie art. 6 ust. 1 lit. c RODO.
+W sytuacji gdy osoba, której dane osobowe Kasa przetwarza, uzna, że przetwarzanie jej danych osobowych przez KRUS narusza przepisy RODO, ma prawo wniesienia skargi do Urzędu Ochrony Danych Osobowych. Ponadto osobie, której dane osobowe Kasa przetwarza przysługuje prawo dostępu do danych osobowych, prawo do sprostowania danych osobowych oraz prawo do żądania ograniczenia przetwarzania danych osobowych przez administratora.
+Dodatkowe informacje, o których mowa w art. 13 ust. 1 i 2  oraz w art. 14 ust. 1 i 2 RODO są dostępne w Placówkach Terenowych, Oddziałach Regionalnych KRUS oraz na stronie internetowej KRUS pod adresem: https://www.krus.gov.pl/bip/przetwarzanie-danych-osobowych-rodo/.
+Oddział Regionalny/Placówka Terenowa w
+wybierz Oddział Regionalny/Placówkę Terenową, do którego/rej adresowane jest Zgłoszenie 1)
+2) Okres świadczenia pomocy jest okresem podlegającym zgłoszeniu do ubezpieczenia w  KRUS. W przypadku gdy umowa o pomocy przy zbiorach nie określa dnia rozpoczęcia świadczenia pomocy przy zbiorach za dzień rozpoczęcia świadczenia pomocy przyjmuje się dzień zawarcia umowy,
+1) Dokument podróży należy wpisać, jeśli pomocnik nie posiada nr PESEL lub paszportu
+3) Liczba dni świadczenia pomocy przy zbiorach u innych rolników - to liczba dni świadczenia pomocy przy zbiorach, w danym roku kalendarzowym, na podstawie umów o pomocy przy zbiorach zawartych z innymi rolnikami, w okresie poprzedzającym zawarcie z Panią/Panem umowy o pomocy przy zbiorach, która stanowi podstawę do niniejszego zgłoszenia pomocnika do ubezpieczenia w KRUS. Liczba ta powinna uwzględniać również liczbę dni świadczenia pomocy na podstawie zawartych z Panią/Panem wcześniejszych umów o pomocy przy zbiorach, o ile takie zostały zawarte w danym roku kalendarzowym
+1) przez Oddział/Placówkę, do którego/rej adresowane jest Zgłoszenie rozumie się, jednostkę organizacyjną KRUS, w ewidencji której rolnik figuruje,  w przypadku gdy nie figuruje należy wybrać jednostkę na terenie działania, której znajduje się gospodarstwo rolne
+2) UNO - Unikalny Numer Osoby - jest to numer nadawany przez KRUS przy wprowadzaniu do ewidencji KRUS
+3) dane pomocników zgłaszanych do ubezpieczenia w KRUS należy wpisać w odrębnym arkuszu Excel - stanowiącym Załącznik do Zgłoszenia. Jeżeli pomocnik świadczy pomoc przy zbiorach w kilku różnych okresach, to w ZAŁĄCZNIKU do ZGŁOSZENIA każdy z okresów pomocy danego pomocnika należy wykazać w odrębnych wierszach, powtarzając jego dane osobowe
+1. zapoznałem/am się z informacjami zamieszczonymi w Części II – INFORMACJE O PRZEPISACH,
+2. umowa z pomocnikiem/ami zgłaszanym/i do ubezpieczenia w KRUS zawarta została w trybie przepisów art. 91a – 91f ustawy o ubezpieczeniu społecznym rolników,

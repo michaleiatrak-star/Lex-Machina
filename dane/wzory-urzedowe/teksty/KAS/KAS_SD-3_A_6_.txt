@@ -1,0 +1,136 @@
+POLA JASNE W YPEŁNIA PODATNIK, POLA CIEMNE W YPEŁNIA ORGAN PODATKOW Y. W YPEŁNIĆ NA MASZYNIE, KOMPUTEROW O LUB RĘCZNIE, DUŻYMI, DRUKOW ANYMI LITERAMI, �
+CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.portalpodatkowy.mf.gov.pl �
+1. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić) podatnika
+1a. Nr dokumentu
+1b. Status
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+SD-3/A
+INFORMACJA O POZOSTAŁYCH PODATNIKACH
+2. Data powstania obowiązku podatkowego zgodnie z art. 6 ustawy (dzień - miesiąc - rok)
+3.
+Zał. nr
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+└────┴────┘
+Załącznik do zeznania SD-3
+A. MIEJSCE I CEL SKŁADANIA INFORMACJI
+. 4. Urząd skarbowy, do którego jest adresowane zeznanie SD-31)
+5. Cel złożenia informacji (zaznaczyć właściwy kwadrat):
+ß 1. złożenie informacji
+ß 2. korekta informacji
+B. DANE IDENTYFIKACYJNE KOLEJNEGO PODATNIKA I AKTUALNY ADRES ZAMIESZKANIA
+6. Nazwisko
+8. Imię ojca
+7. Pierwsze imię
+9. Imię matki
+10. Data urodzenia (dzień – miesiąc – rok)
+11. Obywatelstwo
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+12. Kraj
+13. Województwo
+15. Gmina
+14. Powiat
+16. Ulica
+17. Nr domu
+19. Miejscowość
+20. Kod pocztowy
+18. Nr lokalu
+21. Poczta
+C. DANE IDENTYFIKUJĄCE SPADKODAWCĘ, DARCZYŃCĘ LUB INNĄ OSOBĘ (PODMIOT), OD
+KTÓREJ LUB PO KTÓREJ ZOSTAŁY NABYTE RZECZY LUB PRAWA MAJĄTKOWE
+Należy podać dane identyfikujące zbywcę wymienionego w części C zeznania SD-3.
+* - dotyczy zbywcy niebędącego osobą fizyczną
+** - dotyczy zbywcy będącego osobą fizyczną
+22. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić)
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+23. Nazwa pełna * / Nazwisko, pierwsze imię, data urodzenia, data śmierci spadkodawcy **
+24. Nazwa skrócona * / Imię ojca, imię matki **
+D. TYTUŁ NABYCIA WŁASNOŚCI RZECZY LUB PRAW MAJĄTKOWYCH
+25. Określenie tytułu nabycia własności rzeczy lub praw majątkowych (zaznaczyć właściwy kwadrat):
+ß1. dziedziczenie
+ß2. zapis zwykły
+ß3. dalszy zapis ß4. zapis windykacyjny
+ß5. polecenie testamentowe
+ß6. darowizna
+ß7. polecenie darczyńcy
+ß8. zasiedzenie ß9. zachowek
+ß10. nieodpłatne zniesienie współwłasności i tytuły określone w art. 1a ustawy
+ß11. nieodpłatna renta
+ß12. nieodpłatne użytkowanie
+ß13. nieodpłatna służebność ß14. nabycie praw do wkładów oszczędnościowych na podstawie dyspozycji wkładcy
+ß15. nabycie jednostek uczestnictwa na podstawie dyspozycji uczestnika funduszu inwestycyjnego otwartego albo specjalistycznego funduszu
+inwestycyjnego otwartego na wypadek jego śmierci
+E. NIEODPŁATNE ZNIESIENIE WSPÓŁWŁASNOŚCI I TYTUŁY OKREŚLONE W ART. 1A
+USTAWY (zaznaczyć właściwy kwadrat lub właściwe kwadraty, jeżeli w poz. 25 zaznaczono kwadrat nr 10)
+ß nieodpłatne zniesienie współwłasności (całkowite)
+27. ß nieodpłatne nabycie własności rzeczy wspólnej (wspólnego prawa majątkowego) na dalszą współwłasność (zwiększenie udziału)
+28. ß nieodpłatne nabycie własności części rzeczy wspólnej (wspólnego prawa majątkowego) 29. ß nieodpłatne wyodrębnienie własności lokalu
+26.
+F. ŁĄCZNA, CZYSTA WARTOŚĆ RZECZY LUB PRAW MAJĄTKOWYCH NABYTYCH PRZEZ
+PODATNIKA
+Łączna, czysta wartość (po potrąceniu długów i ciężarów)
+30.
+Kwota z poz. 96 zeznania SD-3.
+zł
+SD-3/A(6)
+1/2
+POLA JASNE W YPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA ORGAN PODATKOW Y. W YPEŁNIĆ NA MASZYNIE, KOMPUTEROW O LUB RĘCZNIE, DUŻYMI, DRUKOW ANYMI LITERAMI, �
+CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.portalpodatkowy.mf.gov.pl �
+G. DANE DOTYCZĄCE PODATNIKA
+G.1. DANE DOTYCZĄCE STOSUNKU OSOBISTEGO PODATNIKA DO OSOBY, OD KTÓREJ LUB PO
+KTÓREJ ZOSTAŁY NABYTE RZECZY LUB PRAWA MAJĄTKOWE
+31.
+Stosunek pokrewieństwa (powinowactwa) podatnika do osoby, od której lub po której nabyte zostały rzeczy
+lub prawa majątkowe, lub jego brak
+G.2. RZECZY LUB PRAWA MAJĄTKOWE NABYTE OD TEJ SAMEJ OSOBY LUB PO TEJ
+SAMEJ OSOBIE W OKRESIE 5 LAT POPRZEDZAJĄCYCH ROK, W KTÓRYM NASTĄPIŁO
+OSTATNIE NABYCIE
+Lp.
+Rzeczy lub prawa majątkowe według
+stanu w dniu nabycia
+Data nabycia
+Miejsce położenia
+rzeczy lub wykonywania
+praw majątkowych
+(adres)
+Wartość rynkowa
+rzeczy lub praw
+majątkowych w dniu
+powstania obowiązku
+podatkowego w zł
+Kwota podatku
+przypadającego
+z tytułu tego nabycia
+w zł
+a
+b
+c
+d
+e
+f
+1
+2
+3
+4
+5
+6
+Łączna wartość
+W poz. 32 należy wpisać sumę kwot z kol.e
+W poz. 33 należy wpisać sumę kwot z kol.f
+32.
+33.
+H. UWAGI SKŁADAJĄCEGO INFORMACJĘ (np. informacja o korzystaniu z ulg podatkowych, adresie do korespondencji
+lub numerze telefonu).
+34. Uwagi
+I. PODPIS PODATNIKA WSKAZANEGO W CZĘŚCI B (PEŁNOMOCNIKA)
+35. Data (dzień - miesiąc - rok)
+36. Imię i nazwisko
+37. Podpis
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+1) Należy wskazać urząd, przy pomocy którego właściwy w sprawie podatku od spadków i darowizn naczelnik urzędu skarbowego wykonuje swoje
+zadania.
+Pouczenie
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie podatku na uszczuplenie grozi odpowiedzialność przewidziana w Kodeksie karnym skarbowym.
+SD-3/A(6)
+2/2

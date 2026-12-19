@@ -1,0 +1,62 @@
+1. Identyfikator podatkowy NIP / numer PESEL podatnika (skreśl ten, którego nie wskazujesz)
+2. Numer dokumentu
+3. Status
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+PIT-OP
+Oświadczenie o przekazaniu lub wycofaniu zgody na przekazanie 1,5% podatku należnego
+na rzecz organizacji pożytku publicznego
+za rok podatkowy
+4. Rok
+└────┴────┴────┴────┘
+W formularzu wypełnij pola jasne. Wypełnij je czytelnie, czarnym lub niebieskim kolorem. Pola ciemne wypełni urząd skarbowy.
+Aby przekazać 1,5% podatku należnego organizacji pożytku publicznego (OPP), wypełnij część C. Jeśli chcesz wycofać uprzednio wyrażoną zgodę na
+przekazanie 1,5% podatku należnego na rzecz OPP, wypełnij część D.
+Podstawa prawna:
+Art. 45c ust. 3a i 3e ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych, zwanej dalej „ustawą”.
+Kto składa:
+Podatnik podatku dochodowego od osób fizycznych, który od organu rentowego otrzymał roczne obliczenie podatku PIT-40A za
+rok podatkowy, a podatek w nim wykazany jest dla podatnika jego podatkem należnym za ten rok.
+Termin składania:
+Do 30 kwietnia roku następującego po roku podatkowym.
+Sposób składania:
+To oświadczenie możesz złożyć elektronicznie na stronie: www.podatki.gov.pl. Możesz je złożyć również papierowo w dowolnym
+urzędzie skarbowym, a także np. w konsulacie lub nadać na poczcie. Niezależnie od miejsca złożenia oświadczenia w poz. 5 wpisz
+swój urząd skarbowy.
+A. Urząd skarbowy
+5. Urząd skarbowy właściwy według miejsca zamieszkania w dniu składania oświadczenia
+B. Dane identyfikacyjne podatnika
+6. Nazwisko
+7. Pierwsze imię
+8. Data urodzenia
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+C. Przekazanie 1,5% podatku należnego na rzecz OPP
+1)
+Jeśli podasz numer wpisu do Krajowego Rejestru Sądowego (numer KRS) OPP wybranej z wykazu zamieszczonego na stronie Narodowego
+Instytutu Wolności – Centrum Rozwoju Społeczeństwa Obywatelskiego, to złożysz wniosek o przekazanie OPP kwoty w wysokości 1,5% podatku
+należnego wykazanego w PIT-40A. W poz. 10 możesz podać cel na jaki chciałbyś, aby wskazana przez Ciebie OPP przeznaczyła tę kwotę (cel
+szczegółowy). Jeśli zaznaczysz kwadrat w poz. 11, wyrazisz zgodę na to, żeby urząd skarbowy przekazał OPP: Twoje imię, nazwisko, adres wraz
+z informacją o kwocie dla OPP.
+9. Numer KRS
+10. Cel szczegółowy
+11. Wyrażam zgodę
+❑ 1. tak
+D. Wycofanie zgody na przekazanie 1,5% podatku należnego na rzecz OPP
+Jeśli zaznaczysz kwadrat w poz. 12, to wycofasz zgodę na przekazanie 1,5% podatku należnego na rzecz OPP.
+12. Wycofuję zgodę
+❑ 1. tak
+E. Dane kontaktowe
+Możesz podać telefon lub e-mail, które ułatwią urzędowi skarbowemu kontakt z Tobą w sprawie tego formularza.
+13. Telefon
+14. E-mail
+F. Podpis podatnika/osoby reprezentującej podatnika
+15. Podpis podatnika
+16. Imię i nazwisko oraz podpis osoby uprawnionej do podpisania oświadczenia w imieniu podatnika
+Objaśnienie
+1)
+Jeśli w poz. 9 podałeś numer KRS, to na podstawie tak złożonego wniosku urząd skarbowy przekaże 1,5% podatku należnego na rzecz wybranej
+przez Ciebie OPP również w kolejnych latach. Urząd skarbowy odstąpi od tej czynności, jeśli wycofasz zgodę na przekazanie 1,5% podatku
+należnego na rzecz OPP lub w kolejnym roku Twój podatek należny nie będzie wynikał z PIT-40A, lub wskazana we wniosku OPP nie będzie
+uprawniona do otrzymania środków z 1,5% podatku należnego.
+PIT-OP
+(3)
+1/1

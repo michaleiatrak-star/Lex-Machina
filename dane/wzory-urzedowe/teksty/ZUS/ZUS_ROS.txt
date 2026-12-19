@@ -1,0 +1,112 @@
+ROS
+OŚWIADCZENIE
+W SPRAWIE WYRAŻENIA ZGODY
+NA USTALONĄ WYSOKOŚĆ STOPY REFERENCYJNEJ
+
+Instrukcja wypełniania
+1. Wypełnij WIELKIMI LITERAMI
+2. Pola wyboru zaznacz znakiem X
+3. Wypełnij kolorem czarnym lub niebieskim (nie ołówkiem)
+Dane identyfikacyjne
+NIP
+Podaj NIP, jeśli go nie masz podaj numer PESEL
+lub serię i numer dowodu potwierdzającego tożsamość obywatela UE
+
+REGON
+Podaj numer REGON, jeśli go nie masz podaj numer PESEL
+lub serię i numer dowodu potwierdzającego tożsamość obywatela UE
+
+PESEL
+Data urodzenia
+dd
+
+/
+
+mm
+
+/
+
+rrrr
+
+Rodzaj dokumentu tożsamości
+Wpisz 1 jeśli dowód osobisty lub 2 jeśli paszport
+
+Seria i numer dokumentu
+Jeśli nie masz numeru PESEL, podaj serię i numer innego dokumentu
+
+Imię
+Nazwisko
+Nazwa
+
+Zakład Ubezpieczeń Społecznych w internecie – www.zus.pl
+
+Strona 1 z 2
+
+ROS
+Dane adresowe
+Ulica
+Numer domu
+
+Numer lokalu
+
+Kod pocztowy
+
+Miejscowość
+
+Gmina/ dzielnica
+Nr telefonu
+Podaj numer telefonu – to ułatwi nam kontakt w Twojej sprawie
+
+Adres e-mail
+Podaj adres e-mail – to ułatwi nam kontakt w Twojej sprawie
+
+Zagraniczny kod pocztowy
+Wypełnij, jeśli adres jest inny niż polski
+
+Nazwa państwa
+Wypełnij, jeśli adres jest inny niż polski
+
+Symbol państwa
+Wypełnij, jeśli adres jest inny niż polski
+Podaj symbol państwa, jeśli składasz wniosek w formie papierowej
+
+Treść oświadczenia
+Oświadczam, że po zapoznaniu się z treścią informacji z
+referencyjnej:
+
+o ustalonej wysokości stopy
+dd
+
+/
+
+mm /
+
+rrrr
+
+wyrażam zgodę
+nie wyrażam zgody
+na ustaloną przez Zakład Ubezpieczeń Społecznych Oddział w
+wysokość stopy referencyjnej.
+
+Data
+dd
+
+/
+
+mm
+
+/
+
+rrrr
+
+Czytelny podpis
+
+Informacje, o których mowa w art. 13 ust. 1 i 2 Rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r.
+w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych
+oraz uchylenia dyrektywy 95/46/WE (RODO), są dostępne w centrali lub terenowych jednostkach organizacyjnych ZUS oraz na stronie
+internetowej ZUS pod adresem: http://bip.zus.pl/rodo/rodo-klauzule-informacyjne
+Skład: Poligrafia ZUS/W-wa; zam. nr 3004/18
+
+Zakład Ubezpieczeń Społecznych w internecie – www.zus.pl
+
+Strona 2 z 2

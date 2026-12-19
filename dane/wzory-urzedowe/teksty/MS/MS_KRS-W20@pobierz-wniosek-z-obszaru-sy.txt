@@ -1,0 +1,571 @@
+KRS-W20
+
+Sygnatura akt (wypełnia sąd)
+
+Wniosek o rejestrację podmiotu
+w Krajowym Rejestrze Sądowym1)
+FUNDACJA, STOWARZYSZENIE,
+INNA ORGANIZACJA SPOŁECZNA LUB ZAWODOWA
+
+
+
+
+
+
+Formularz należy wypełnić w języku polskim, czytelnie, na maszynie, komputerowo lub ręcznie, wielkimi, drukowanymi literami.
+Wnioskodawca wypełnia pola jasne.
+We wszystkich wypełnianych polach, w których występuje możliwość wyboru, należy wstawić X w jednym odpowiednim kwadracie.
+Wszystkie pola, w których nie będą wpisane odpowiednie informacje, należy przekreślić.
+Wniosek składa się do sądu rejonowego (sądu gospodarczego) właściwego ze względu na siedzibę podmiotu, którego wpis
+dotyczy. Wniosek można złożyć w biurze podawczym właściwego sądu lub nadać w urzędzie pocztowym na adres sądu.
+ Wniosek złożony z naruszeniem przepisu art. 19 ust. 2 ustawy o Krajowym Rejestrze Sądowym lub nieprawidłowo wypełniony
+podlega zwróceniu, bez wzywania o uzupełnienie braków.
+Miejsce na notatki sądu
+Data wpływu (wypełnia sąd)
+
+SĄD, DO KTÓREGO SKŁADANY JEST WNIOSEK
+Nazwa sądu
+
+1.
+
+Sąd Rejonowy
+SIEDZIBA PODMIOTU, KTÓREGO DOTYCZY WPIS
+2.
+
+Województwo
+
+3.
+
+Powiat
+
+4.
+
+Gmina
+
+5.
+
+Miejscowość
+
+OKREŚLENIE REJESTRACJI
+6.
+
+Rejestracja dotyczy:
+1.
+
+Nowego podmiotu
+
+2.
+
+Podmiotu uprzednio zarejestrowanego
+(przerejestrowanie)2)
+7. Czy podmiot wnosi równocześnie o wpis do Rejestru Przedsiębiorców (zgłoszenie działalności
+gospodarczej) ?
+TAK
+W przypadku zaznaczenia odpowiedzi „TAK” należy wypełnić załącznik „Przedmiot działalności”.
+
+NIE
+
+Część A
+DANE WNIOSKODAWCY LUB PODMIOTU UZUPEŁNIAJĄCEGO DANE
+
+A.1
+
+8.
+
+Wnioskodawca:
+1. Komitet założycielski / fundator
+
+2.
+
+Podmiot, którego dotyczy wpis
+
+3.
+
+Inny wnioskodawca
+
+Pola o numerach 9 i 10 należy wypełnić tylko wówczas, gdy w polu o numerze 8 zaznaczono „Inny wnioskodawca”.
+W pozostałych przypadkach pola te należy przekreślić.
+9.
+
+Nazwa / firma lub nazwa organu lub nazwisko
+
+10.
+
+Imię
+
+A.2
+
+DANE ADRESATA KORESPONDENCJI
+A.2.1 Oznaczenie adresata korespondencji
+
+1)
+
+2)
+
+11.
+
+Nazwa / firma lub nazwa organu lub nazwisko
+
+12.
+
+Imię
+
+Wniosek może być użyty do uzupełnienia danych przez podmiot, który przed 1 stycznia 2 001 r. był wpisany w odpowiednim
+rejestrze sądowym, zgodnie z art. 10 ust. 1 ustawy z dnia 20 sierpnia 1997 r. – Przepisy wprowadzające ustawę o Krajowym Rejestrze
+Sądowym (Dz. U. poz. 770, z późn. zm.). Należy wówczas przekreślić tytuł wniosku i wpisać słowa „Uzupełnienie danych”.
+Dotyczy podmiotu, który przed dniem 1 stycznia 2001 r. uzyskał wpis w odpowiednim rejestrze sądowym.
+
+KRS-W20
+
+1/5
+
+A.2.2 Adres do korespondencji
+13.
+
+Ulica
+
+17.
+
+Kod pocztowy
+
+14. Nr domu
+
+18.
+
+15. Nr lokalu
+
+Poczta
+
+16.
+
+Miejscowość
+
+19.
+
+Kraj
+
+25.
+
+Miejscowość
+
+28.
+
+Kraj
+
+DANE PEŁNOMOCNIKA PROCESOWEGO
+
+A.3
+
+A.3.1 Oznaczenie pełnomocnika
+20.
+
+Nazwa / firma lub nazwisko
+
+21.
+
+Imię
+
+A.3.2 Adres pełnomocnika
+22.
+
+Ulica
+
+26.
+
+Kod pocztowy
+
+23. Nr domu
+
+27.
+
+24. Nr lokalu
+
+Poczta
+
+Część B
+Wnoszę o dokonanie wpisu zgodnie z informacjami zamieszczonymi
+we wniosku i na załącznikach:
+B.1
+
+DANE PODMIOTU
+29.
+
+Nazwa
+
+30.
+
+Oznaczenie formy prawnej lub rodzaju organizacji
+1.
+
+Fundacja
+
+W przypadku zaznaczenia
+w „Objaśnieniach” na str. 5.
+
+2.
+odpowiedzi
+
+2
+
+Stowarzyszenie, inna organizacja społeczna lub zawodowa,
+jaka?
+należy
+
+wpisać
+
+odpowiedni
+
+rodzaj
+
+organizacji
+
+zgodny
+
+z
+
+wykazem
+
+Część C
+C.1
+
+DANE O NIP I REGON
+Pola o numerach od 31 do 32 należy wypełnić, jeżeli podmiot NIP i/lub REGON. W przypadku gdy
+odpowiednich numerów, pola te należy przekreślić.
+
+31.
+
+Numer identyfikacji podatkowej (NIP)
+
+32.
+
+podmiot nie posiada
+
+Numer identyfikacyjny REGON
+
+DANE O WCZEŚNIEJSZEJ REJESTRACJI PODMIOTU
+
+C.2
+
+Pola o numerach od 33 do 35 dotyczą wyłącznie podmiotu uprzednio zarejestrowanego. W przypadku zgłoszenia nowego
+podmiotu pola te należy przekreślić.
+
+C.3
+
+33.
+
+Nazwa sądu prowadzącego rejestr
+
+34.
+
+Nazwa rejestru
+
+35.
+
+Numer w rejestrze
+
+INFORMACJA O PROWADZENIU DZIAŁALNOŚCI GOSPODARCZEJ Z INNYMI PODMIOTAMI NA
+PODSTAWIE UMOWY SPÓŁKI CYWILNEJ
+36. Czy przedsiębiorca prowadzi działalność gospodarczą z innymi podmiotami na podstawie umowy
+spółki cywilnej?
+
+TAK
+
+NIE
+
+KRS-W20
+
+2/5
+
+C.4
+
+SIEDZIBA I ADRES PODMIOTU
+37.
+
+Województwo
+
+38.
+
+Powiat
+
+39.
+
+Gmina
+
+40.
+
+Miejscowość
+
+41.
+
+Ulica
+
+44.
+
+Kod pocztowy
+
+46.
+
+Adres poczty elektronicznej
+
+47.
+
+Adres strony internetowej
+
+C.5
+
+42. Nr domu
+
+45.
+
+43. Nr lokalu
+
+Poczta
+
+INFORMACJA O STATUCIE PODMIOTU
+Dla podmiotu uprzednio zarejestrowanego należy podać informację o statucie stanowiącym podstawę dokonania wpisu
+do odpowiedniego rejestru oraz o zmianach statutu podmiotu dotychczas niezarejestrowanych.
+48. Data sporządzenia statutu (dzień–miesiąc–rok) oraz dla podmiotu uprzednio zarejestrowanego – w przypadku zmiany statutu –
+numery zmienionych, dodanych, usuniętych paragrafów (innych jednostek redakcyjnych)
+
+C.6
+
+INFORMACJA O CZASIE, NA JAKI UTWORZONY JEST PODMIOT
+49.
+
+Podmiot utworzony jest na czas:
+
+Oznaczony, jaki?
+Nieoznaczony
+
+ORGAN SPRAWUJĄCY NADZÓR (organ samorządowy, administracji państwowej lub właściwy minister)
+
+C.7
+
+Jeśli wniosek dotyczy związku zawodowego, pole numer 50 należy przekreślić.
+50.
+
+Nazwa organu
+
+CEL DZIAŁANIA PODMIOTU
+
+C.8
+51.
+
+Cel działania
+
+KRS-W20
+
+3/5
+
+Część D
+INFORMACJA O ZAŁĄCZNIKACH:
+
+D.1
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+
+Jeśli podmiot posiada oddziały / terenowe jednostki organizacyjne, należy wypełnić załącznik KRS-WA „Oddziały, terenowe
+jednostki organizacyjne”.
+Jeśli podmiot powstał przez połączenie lub podział innych podmiotów, należy wypełnić załącznik KRS-WH „Sposób powstania
+podmiotu”.
+W celu wpisania informacji o osobach wchodzących w skład komitetu założycielskiego lub osób zakładających organizację lub
+fundatorów, należy wypełnić załącznik KRS-WF „Założyciele”.
+W celu wpisania informacji na temat organu uprawnionego do reprezentacji podmiotu i osób wchodzących w jego skład oraz
+sposobu reprezentacji, należy wypełnić załącznik KRS-WK „Organy podmiotu / wspólnicy uprawnieni do reprezentowania spółki”.
+W celu wpisania informacji na temat organu nadzoru i osób wchodzących w jego skład należy wypełnić załącznik KRS-WK „Organy
+podmiotu / wspólnicy uprawnieni do reprezentowania spółki”.
+Jeśli podmiot rejestrowy zgłasza jednocześnie wpis działalności gospodarczej do rejestru przedsiębiorców, należy wypełnić
+załącznik KRS-WM „Przedmiot działalności”.
+W celu wpisania wzmianki o złożonych sprawozdaniach finansowych i innych dokumentach należy wypełnić załącznik KRS-ZN
+„Sprawozdania finansowe i inne dokumenty”.
+
+D.1.1 Lista załączonych formularzy uzupełniających
+
+Lp.
+
+Symbol i nazwa załącznika
+
+1.
+
+KRS-WA Oddziały, terenowe jednostki organizacyjne
+
+2.
+
+KRS-WH Sposób powstania podmiotu
+
+3.
+
+KRS-WF Założyciele
+
+4.
+
+KRS-WK Organy podmiotu / wspólnicy uprawnieni do reprezentowania spółki
+
+5.
+
+KRS-WM Przedmiot działalności
+
+6.
+
+KRS-ZN Sprawozdania finansowe i inne dokumenty
+
+Liczba załączników
+
+7.
+8.
+D.1.2 Lista załączonych dokumentów
+
+Lp.
+
+Nazwa załączonego dokumentu
+
+Liczba
+egzemplarzy
+
+Określenie formy dokumentu:
+Należy wstawić znak X w odpowiednim polu
+
+papierowa
+1.
+
+Statut
+
+2.
+
+Protokół
+
+3.
+
+Uchwała o powołaniu organizacji
+
+4.
+
+Lista założycieli
+
+5.
+
+Uchwała o wyborze Komitetu Założycielskiego
+
+6.
+
+Uchwała o wyborze organów
+
+elektroniczna
+
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+14.
+15.
+
+KRS-W20
+
+4/5
+
+D.2
+
+OSOBY SKŁADAJĄCE WNIOSEK
+Imię i nazwisko
+
+Data
+
+Podpis
+
+Miejsce na naklejenie znaczków sądowych, potwierdzenie opłaty lub potwierdzenie przelewu
+
+Objaśnienia
+Wykaz rodzajów organizacji
+1.
+
+Stowarzyszenie
+
+15. Zrzeszenie transportu
+
+2.
+
+Jednostka terenowa stowarzyszenia posiadająca osobowość
+prawną
+
+16. Ogólnokrajowa reprezentacja zrzeszeń handlu i usług
+
+3.
+
+Związek stowarzyszeń
+
+17. Ogólnokrajowa reprezentacja zrzeszeń transportu
+
+4.
+
+Stowarzyszenie ogrodowe
+
+18. Inna organizacja przedsiębiorców
+
+5.
+
+Związek stowarzyszeń ogrodowych
+
+19. Izba gospodarcza
+
+6.
+
+Kółko rolnicze
+
+20. Związek zawodowy
+
+7.
+
+Rolnicze zrzeszenie branżowe
+
+21. Jednostka organizacyjna
+osobowość prawną
+
+8.
+
+Związek rolników, kółek i organizacji rolniczych
+
+22. Ogólnokrajowy związek międzybranżowy
+
+9.
+
+Związek rolniczych zrzeszeń branżowych
+
+23. Ogólnokrajowe zrzeszenie międzybranżowe
+
+związku
+
+zawodowego
+
+10. Związek zawodowy rolników indywidualnych
+
+24. Związek pracodawców
+
+11. Cech rzemieślniczy
+
+25. Federacja lub konfederacja związków pracodawców
+
+12. Izba rzemieślnicza
+
+26. Związek sportowy
+
+13. Związek Rzemiosła Polskiego
+
+27 Polski związek sportowy
+
+14. Zrzeszenie handlu i usług
+
+28. Inna organizacja społeczna lub zawodowa
+
+posiadająca
+
+KRS-W20
+
+5/5

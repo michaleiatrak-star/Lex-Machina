@@ -1,0 +1,68 @@
+PŁATNIK WYPEŁNIA POLA W WYZNACZONYCH KRATKACH KOMPUTEROWO, NA MASZYNIE LUB RĘCZNIE
+DUŻYMI DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+04. Nalepka ”R”
+
+01. Numer NIP (wpisać bez kresek)
+03. Numer PESEL 2)
+
+02. Numer REGON
+
+04. Rodzaj dokumentu:
+jeśli dowód osobisty, wpisać 1,
+jeśli paszport - 2
+
+05. Data powstania obowiązku
+opłacania składek (dd / mm / rrrr)
+
+VI. ADRES SIEDZIBY PŁATNIKA SKŁADEK
+
+08. Symbol państwa - zagraniczny kod pocztowy (wypełnić w przypadku, gdy
+adres jest inny niż polski)
+_
+09. Adres poczty elektronicznej
+
+10. Czy adres prowadzenia działalności gospodarczej jest inny niż adres siedziby płatnika składek?
+Jeśli TAK, wpisać X i wypełnić formularz ZUS ZAA
+
+PŁATNIK WYPEŁNIA POLA W WYZNACZONYCH KRATKACH KOMPUTEROWO, NA MASZYNIE LUB RĘCZNIE
+DUŻYMI DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+VII. ADRES ZAMIESZKANIA PŁATNIKA SKŁADEK (wpisać, jeśli adres zamieszkania jest inny niż adres siedziby płatnika składek)
+
+08. Symbol państwa - zagraniczny kod pocztowy (wypełnić w przypadku, gdy
+adres jest inny niż polski)
+_
+VIII. ADRES DO KORESPONDENCJI PŁATNIKA SKŁADEK (wpisać, jeśli adres do korespondencji jest inny niż adres siedziby płatnika składek)
+
+09. Symbol państwa - zagraniczny kod pocztowy (wypełnić w
+przypadku,
+_
+gdy adres
+jest inny niż
+polski)
+
+10. Adres poczty elektronicznej
+
+IX. DANE O BIURZE RACHUNKOWYM (wpisać, jeśli dokumentację finansowo-księgową prowadzi biuro rachunkowe)
+01. Numer NIP (wpisać bez kresek)
+02. Numer REGON
+
+X. OŚWIADCZENIE PŁATNIKA SKŁADEK
+01. Data wypełnienia (dd / mm / rrrr)
+
+Oświadczam, że dane zawarte w formularzu
+są zgodne ze stanem prawnym i faktycznym.
+Jestem świadomy(-ma) odpowiedzialności karnej
+za zeznanie nieprawdy lub zatajenie prawdy.
+02. Podpis płatnika lub osoby upoważnionej
+
+03. Pieczątka płatnika (jeśli posiada)
+
+XI. ADNOTACJE ZUS
+
+1)
+
+W przypadku zmiany danych identyfikacyjnych należy wypełnić formularz ZUS ZIPA.
+
+2) Numer PESEL podaje się, o ile został nadany.

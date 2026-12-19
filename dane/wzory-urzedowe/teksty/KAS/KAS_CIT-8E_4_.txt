@@ -1,0 +1,827 @@
+POLTAX
+SKŁADANIE TYLKO ZA POMOCĄ ŚRODKÓW KOMUNIKACJI ELEKTRONICZNEJ: www.podatki.gov.pl
+1. Identyfikator podatkowy NIP podatnika
+2. Nr dokumentu
+3. Status
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+CIT-8E
+DEKLARACJA O WYSOKOŚCI OSIĄGNIĘTEGO DOCHODU
+I NALEŻNEGO RYCZAŁTU OD DOCHODÓW SPÓŁEK1)
+4. Od (dzień - miesiąc - rok)
+za rok podatkowy2)
+Podstawa prawna:
+Składający:
+Termin składania:
+Miejsce składania:
+5. Do (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+Art. 28r ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych (Dz. U. z 2022 r. poz. 2587, z późn. zm.),
+zwanej dalej „ustawą”.
+Podatnicy prowadzący działalność w formie spółki z ograniczoną odpowiedzialnością, spółki akcyjnej, prostej spółki
+akcyjnej, spółki komandytowej albo spółki komandytowo-akcyjnej3), o których mowa w art. 28j ust. 1 ustawy, podlegający
+opodatkowaniu w roku podatkowym ryczałtem od dochodów spółek, o którym mowa w rozdziale 6b ustawy, zwanym dalej
+„ryczałtem”.
+Do końca trzeciego miesiąca następnego roku podatkowego (art. 28r ust. 1 ustawy).
+Urząd skarbowy4).
+A. MIEJSCE I CEL SKŁADANIA DEKLARACJI
+6. Urząd skarbowy, do którego jest adresowana deklaracja4)
+7. Cel złożenia formularza (zaznaczyć właściwy kwadrat):
+8. Rodzaj korekty (zaznaczyć właściwy kwadrat):
+❑ 1. korekta deklaracji, o której mowa w art. 81 Ordynacji podatkowej
+❑ 2. korekta deklaracji, o której mowa w art. 81b § 1a Ordynacji podatkowej
+5)
+❑ 1. złożenie deklaracji ❑ 2. korekta deklaracji
+6)
+B. DANE PODATNIKA
+B.1. DANE IDENTYFIKACYJNE
+9. Nazwa pełna
+B.2. ADRES SIEDZIBY
+11. Województwo
+10. Kraj
+13. Gmina
+12. Powiat
+14. Ulica
+15. Nr domu
+17. Miejscowość
+16. Nr lokalu
+18. Kod pocztowy
+B.3. DANE DODATKOWE
+Czas trwania poszczególnych lat opodatkowania ryczałtem
+Rok podatkowy opodatkowania ryczałtem
+Od (dzień-miesiąc-rok)
+Pierwszy rok
+19.
+Drugi rok
+21.
+Trzeci rok
+23.
+Czwarty rok
+25.
+Do (dzień-miesiąc-rok)
+20.
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+22.
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+24.
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+26.
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+27. Podatnik osiągnął w roku podatkowym przychody (dochody) z działalności prowadzonej poza terytorium Rzeczypospolitej Polskiej za pośrednictwem
+zagranicznego zakładu (zaznaczyć właściwy kwadrat):
+❑
+❑
+❑
+❑
+❑1. tak
+❑2. nie
+1. tak
+2. nie
+28. Podatnik osiągnął w roku podatkowym przychody (dochody) poza terytorium Rzeczypospolitej Polskiej wyłączone lub wolne od podatku na podstawie
+umowy o unikaniu podwójnego opodatkowania lub innej umowy międzynarodowej, inne niż za pośrednictwem zagranicznego zakładu (zaznaczyć właściwy
+kwadrat):
+1. tak
+2. nie
+29. Podatnik osiągnął w roku podatkowym przychody (dochody) poza terytorium Rzeczypospolitej Polskiej, inne niż wskazane w poz. 27 i 28 (zaznaczyć
+właściwy kwadrat):
+CIT-8E(4)
+1/5
+SKŁADANIE TYLKO ZA POMOCĄ ŚRODKÓW KOMUNIKACJI ELEKTRONICZNEJ: www.podatki.gov.pl
+POLTAX
+30. Podatnik jest małym podatnikiem (zaznaczyć właściwy kwadrat):
+❑
+❑
+❑
+❑
+❑
+❑
+❑1. tak
+❑2. nie
+1. tak
+2. nie
+31. Podatnik jest podatnikiem rozpoczynającym działalność (zaznaczyć właściwy kwadrat):
+1. tak
+2. nie
+32. Podatnik dokonuje transakcji z podmiotami powiązanymi w rozumieniu art. 28c pkt 1 ustawy (zaznaczyć właściwy kwadrat):
+1. tak
+2. nie
+33. Podatnik z końcem roku podatkowego, o którym mowa w poz. 4 i 5, rezygnuje z opodatkowania ryczałtem 7) (zaznaczyć właściwy kwadrat):
+C. INFORMACJA O ZAŁĄCZNIKACH
+34. Podatnik dołącza załącznik CIT/EZ (zaznaczyć właściwy kwadrat):
+❑1. tak
+❑2. nie
+D. PODSTAWA OPODATKOWANIA, NALEŻNY I ZAPŁACONY RYCZAŁT
+D.1. SUMA DOCHODU Z TYTUŁU PODZIELONEGO ZYSKU I DOCHODU Z TYTUŁU ZYSKU
+PRZEZNACZONEGO NA POKRYCIE STRAT8), NALEŻNY I ZAPŁACONY RYCZAŁT ZA ROK
+PODATKOWY
+Suma dochodu z tytułu podzielonego zysku i dochodu z tytułu zysku przeznaczonego na pokrycie strat
+35.
+Wysokość obniżeń, o których mowa w art. 28n ust. 4 i 6 ustawy
+36.
+Wysokość podwyższeń, o których mowa w art. 28n ust. 4, 5 i 6 ustawy
+37.
+Suma dochodu po dokonaniu obniżeń i podwyższeń, o których mowa w art. 28n ust. 4, 5 lub 6 ustawy
+Od kwoty z poz. 35 należy odjąć kwotę z poz. 36, a następnie podwyższyć o kwotę z poz. 37.
+(podaje się po zaokrągleniu do pełnych złotych)
+Należny ryczałt
+38.
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł
+39.
+Należy zastosować właściwą stawkę do dochodu wykazanego w poz. 38. (podaje się po zaokrągleniu do pełnych złotych)
+40.
+Podatek zapłacony za granicą zgodnie z art. 28p ust. 1 i 2 ustawy9)
+zł
+(przeliczony na złote, podaje się po zaokrągleniu do pełnych złotych)
+Należny ryczałt po obniżeniu o podatek zapłacony za granicą
+zł
+41.
+Od kwoty z poz. 39 należy odjąć kwotę z poz. 40.
+Należny ryczałt po obniżeniu o ryczałt od zaliczki wypłaconej na poczet dywidendy wykazanej w dochodzie
+z tytułu podzielonego zysku10)
+Obniżenie dotyczy ryczałtu od zaliczki wypłaconej na poczet przewidywanej dywidendy, wykazanego w deklaracji
+złożonej za poprzedni rok podatkowy. (podaje się po zaokrągleniu do pełnych złotych)
+Wysokość wypłaconej w roku podatkowym zaliczki na poczet przewidywanej dywidendy
+zł
+42.
+zł
+43.
+zł,
+Należny ryczałt od wypłaconej w roku podatkowym zaliczki na poczet przewidywanej dywidendy 10)
+Należy zastosować właściwą stawkę ryczałtu do dochodu wykazanego w poz. 43.
+(podaje się po zaokrągleniu do pełnych złotych)
+Zapłacony ryczałt
+gr
+44.
+zł
+45.
+zł
+(podaje się po zaokrągleniu do pełnych złotych)
+Ryczałt do zapłaty
+46.
+Od sumy kwot z poz. 42 i 44 należy odjąć kwotę z poz. 45. Jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+Nadpłata
+47.
+zł
+zł
+Od kwoty z poz. 45 należy odjąć sumę kwot z poz. 42 i 44. Jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+D.2. SUMA DOCHODU Z TYTUŁU UKRYTYCH ZYSKÓW I DOCHODU Z TYTUŁU WYDATKÓW
+NIEZWIĄZANYCH Z DZIAŁALNOŚCIĄ GOSPODARCZĄ, NALEŻNY I ZAPŁACONY RYCZAŁT
+ZA POSZCZEGÓLNE MIESIĄCE
+Miesiąc
+osiągnięcia
+dochodu
+Wysokość dochodu
+Wysokość należnego
+ryczałtu
+(wysokość dochodu należy
+pomnożyć przez właściwą
+stawkę ryczałtu, podaje się
+po zaokrągleniu do pełnych
+złotych)
+48.
+I
+49.
+zł,
+gr
+53.
+II
+CIT-8E(4) 2/5
+50.
+zł
+54.
+zł,
+gr
+Wysokość zapłaconego
+ryczałtu
+(podaje się po zaokrągleniu
+do pełnych złotych)
+51.
+zł
+55.
+zł
+Nadpłata
+(Od wysokości zapłaconego
+ryczałtu należy odjąć
+wysokość należnego
+ryczałtu. Jeżeli różnica
+jest liczbą ujemną, należy
+wpisać 0.)
+Ryczałt do zapłaty
+(Od wysokości należnego
+ryczałtu należy odjąć
+wysokość zapłaconego
+ryczałtu. Jeżeli różnica
+jest liczbą ujemną, należy
+wpisać 0.)
+52.
+zł
+56.
+zł
+zł
+57.
+zł
+zł
+POLTAX
+SKŁADANIE TYLKO ZA POMOCĄ ŚRODKÓW KOMUNIKACJI ELEKTRONICZNEJ: www.podatki.gov.pl
+58.
+59.
+III
+zł,
+gr
+63.
+60.
+zł
+64.
+IV
+zł,
+gr
+68.
+zł,
+zł
+gr
+73.
+zł,
+gr
+78.
+VII
+zł,
+gr
+83.
+VIII
+zł,
+gr
+88.
+IX
+zł,
+gr
+93.
+X
+zł,
+gr
+98.
+XI
+zł,
+gr
+103.
+XII
+zł,
+gr
+108.
+XIII
+zł,
+gr
+113.
+XIV
+zł,
+gr
+118.
+XV
+zł,
+gr
+123.
+XVI
+zł,
+gr
+128.
+XVII
+zł,
+gr
+133.
+XVIII
+zł,
+gr
+138.
+XIX
+zł,
+gr
+143.
+XX
+zł,
+gr
+148.
+XXI
+zł,
+gr
+153.
+XXII
+zł,
+gr
+158.
+XXIII
+zł,
+gr
+zł
+zł
+zł
+zł
+zł
+zł
+zł
+152.
+156.
+160.
+zł
+147.
+151.
+155.
+159.
+zł
+zł
+zł
+zł
+142.
+146.
+150.
+154.
+zł
+zł
+zł
+zł
+137.
+141.
+145.
+149.
+zł
+zł
+zł
+zł
+132.
+136.
+140.
+144.
+zł
+zł
+zł
+zł
+127.
+131.
+135.
+139.
+zł
+zł
+zł
+zł
+122.
+126.
+130.
+134.
+zł
+zł
+zł
+zł
+117.
+121.
+125.
+129.
+zł
+zł
+zł
+zł
+112.
+116.
+120.
+124.
+zł
+zł
+zł
+zł
+107.
+111.
+115.
+119.
+zł
+zł
+zł
+zł
+102.
+106.
+110.
+114.
+zł
+zł
+zł
+zł
+97.
+101.
+105.
+109.
+zł
+zł
+zł
+zł
+92.
+96.
+100.
+104.
+zł
+zł
+zł
+zł
+87.
+91.
+95.
+99.
+zł
+zł
+zł
+zł
+82.
+86.
+90.
+94.
+zł
+zł
+zł
+zł
+77.
+81.
+85.
+89.
+zł
+zł
+zł
+zł
+72.
+76.
+80.
+84.
+zł
+zł
+zł
+zł
+67.
+71.
+75.
+79.
+zł
+zł
+zł
+62.
+66.
+70.
+74.
+VI
+zł
+65.
+69.
+V
+61.
+zł
+157.
+zł
+161.
+zł
+zł
+162.
+zł
+zł
+D.3. DOCHÓD Z TYTUŁU ZMIANY WARTOŚCI SKŁADNIKÓW MAJĄTKU OSIĄGNIĘTY
+W MIESIĄCU, W KTÓRYM NASTĄPIŁO ŁĄCZENIE, PODZIAŁ, PRZEKSZTAŁCENIE
+PODMIOTÓW LUB WNIESIENIE WKŁADU NIEPIENIĘŻNEGO, NALEŻNY I ZAPŁACONY
+RYCZAŁT ZA POSZCZEGÓLNE MIESIĄCE
+Miesiąc
+osiągnięcia
+dochodu
+(należy podać
+numer
+miesiąca roku
+podatkowego)
+163.
+Wysokość dochodu
+164.
+zł,
+└────┴────┘
+169.
+└────┴────┘
+gr
+170.
+gr
+176.
+gr
+166.
+zł
+zł
+168.
+zł
+173.
+zł
+178.
+zł
+Nadpłata
+(Od wysokości zapłaconego
+ryczałtu należy odjąć
+wysokość należnego
+ryczałtu. Jeżeli różnica jest
+liczbą ujemną, należy
+wpisać 0.)
+167.
+172.
+177.
+zł,
+Ryczałt do zapłaty
+(Od wysokości należnego
+ryczałtu należy odjąć
+wysokość zapłaconego
+ryczałtu. Jeżeli różnica
+jest liczbą ujemną, należy
+wpisać 0.)
+Wysokość zapłaconego
+ryczałtu
+(podaje się po
+zaokrągleniu do pełnych
+złotych)
+zł
+171.
+zł,
+└────┴────┘
+175.
+Wysokość należnego
+ryczałtu
+(wysokość dochodu należy
+pomnożyć przez właściwą
+stawkę ryczałtu, podaje się
+po zaokrągleniu do pełnych
+złotych)
+165.
+zł
+179.
+zł
+zł
+174.
+zł
+180.
+zł
+zł
+CIT-8E(4)
+3/5
+SKŁADANIE TYLKO ZA POMOCĄ ŚRODKÓW KOMUNIKACJI ELEKTRONICZNEJ: www.podatki.gov.pl
+POLTAX
+181.
+182.
+zł,
+└────┴────┘
+187.
+zł,
+zł,
+zł,
+└────┴────┘
+205.
+└────┴────┘
+zł,
+zł
+209.
+zł
+zł
+204.
+zł
+208.
+gr
+zł
+203.
+zł
+207.
+zł
+198.
+zł
+202.
+gr
+206.
+zł
+197.
+zł
+201.
+zł
+192.
+zł
+196.
+gr
+zł
+191.
+zł
+195.
+186.
+zł
+190.
+gr
+200.
+185.
+zł
+189.
+194.
+└────┴────┘
+199.
+184.
+gr
+188.
+└────┴────┘
+193.
+183.
+zł
+210.
+zł
+zł
+zł
+D.4. DOCHÓD Z TYTUŁU NIEUJAWNIONYCH OPERACJI GOSPODARCZYCH, NALEŻNY
+I ZAPŁACONY RYCZAŁT ZA ROK PODATKOWY
+Wysokość dochodu
+(wartość wykazana w poz. 211 powinna uwzględniać
+udział w strukturach hybrydowych zgodnie z art. 28h
+ust. 2 ustawy)
+211.
+zł,
+Wysokość należnego ryczałtu
+(wysokość dochodu należy pomnożyć przez właściwą
+stawkę ryczałtu, podaje się po zaokrągleniu do
+pełnych złotych)
+212.
+gr
+Wysokość zapłaconego ryczałtu
+(podaje się po zaokrągleniu do pełnych złotych)
+213.
+zł
+zł
+Ryczałt do zapłaty
+214.
+Od kwoty z poz. 212 należy odjąć kwotę z poz. 213. Jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+Nadpłata
+215.
+zł
+zł
+Od kwoty z poz. 213 należy odjąć kwotę z poz. 212. Jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+D.5. DOCHÓD Z TYTUŁU ZYSKU NETTO OSIĄGNIĘTEGO W ROKU PODATKOWYM, W KTÓRYM
+PODATNIK ZAKOŃCZYŁ OPODATKOWANIE RYCZAŁTEM, NALEŻNY I ZAPŁACONY
+RYCZAŁT ZA ROK PODATKOWY
+(wypełnia podatnik, który składa deklarację za ostatni rok opodatkowania ryczałtem lub w okresie następującym po zakończeniu opodatkowania
+ryczałtem)
+D.5.1. WYSOKOŚĆ ZYSKÓW NETTO OSIĄGNIĘTYCH W KAŻDYM ROKU PODATKOWYM
+OPODATKOWANIA RYCZAŁTEM W CZĘŚCI, W JAKIEJ TE ZYSKI NIE BYŁY ZYSKAMI
+PODZIELONYMI LUB NIE ZOSTAŁY PRZEZNACZONE NA POKRYCIE STRATY
+Wysokość zysku netto osiągniętego w roku podatkowym wskazanym w poz. 19 i 20
+216.
+Wysokość zysku netto osiągniętego w roku podatkowym wskazanym w poz. 21 i 22
+217.
+Wysokość zysku netto osiągniętego w roku podatkowym wskazanym w poz. 23 i 24
+218.
+Wysokość zysku netto osiągniętego w roku podatkowym wskazanym w poz. 25 i 26
+219.
+Razem
+220.
+W poz. 220 należy wpisać sumę kwot z poz. 216, 217, 218 i 219.
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+D.5.2. DOCHÓD Z TYTUŁU ZYSKU NETTO, NALEŻNY I ZAPŁACONY RYCZAŁT ZA ROK
+PODATKOWY
+Suma dochodu z tytułu zysku netto
+221.
+Należy wpisać kwotę wykazaną w poz. 220.
+Wysokość obniżeń, o których mowa w art. 28n ust. 4 i 6 ustawy
+222.
+Wysokość podwyższeń, o których mowa w art. 28n ust. 4, 5 i 6 ustawy
+223.
+Dochód z tytułu zysku netto po dokonaniu obniżeń i podwyższeń, o których mowa w art. 28n ust. 4, 5 lub 6
+ustawy
+Od kwoty z poz. 221 należy odjąć kwotę z poz. 222, a następnie podwyższyć o kwotę z poz. 223.
+(podaje się po zaokrągleniu do pełnych złotych)
+Należny ryczałt
+Do dochodu wykazanego w poz. 224 należy zastosować właściwą stawkę ryczałtu.
+(podaje się po zaokrągleniu do pełnych złotych)
+Podatek zapłacony za granicą zgodnie z art. 28p ust. 1 i 2 ustawy9)
+224.
+zł
+225.
+zł
+226.
+zł
+(przeliczony na złote, podaje się po zaokrągleniu do pełnych złotych)
+Należny ryczałt po obniżeniu o podatek zapłacony za granicą
+227.
+Od kwoty z poz. 225 należy odjąć kwotę z poz. 226.
+228. Zapłata ryczałtu z tytułu zysku netto nastąpi jednorazowo zgodnie z art. 28t ust. 2 ustawy (zaznaczyć właściwy kwadrat):
+❑ 1. tak
+CIT-8E(4) 4/5
+❑ 2. nie
+zł
+POLTAX
+SKŁADANIE TYLKO ZA POMOCĄ ŚRODKÓW KOMUNIKACJI ELEKTRONICZNEJ: www.podatki.gov.pl
+Zapłacony ryczałt od dochodu z tytułu zysku netto
+229.
+Wypełnia podatnik, który w poz. 228 zaznaczył kwadrat nr 1. (podaje się po zaokrągleniu do pełnych złotych)
+Ryczałt do zapłaty
+Wypełnia podatnik, który w poz. 228 zaznaczył kwadrat nr 1. Od kwoty z poz. 227 należy odjąć kwotę z poz. 229.
+Jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+Nadpłata
+Wypełnia podatnik, który w poz. 228 zaznaczył kwadrat nr 1. Od kwoty z poz. 229 należy odjąć kwotę z poz. 227.
+Jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+zł
+230.
+zł
+231.
+zł
+D.5.3. ROZDYSPONOWANY DOCHÓD Z TYTUŁU ZYSKU NETTO, NALEŻNY I ZAPŁACONY
+RYCZAŁT ZA ROK PODATKOWY
+(wypełnia podatnik, który w poz. 228 zaznaczył kwadrat nr 2)11)
+Rozdysponowany dochód z tytułu zysku netto w roku podatkowym, o którym mowa w poz. 4 i 5
+232.
+Należny ryczałt od rozdysponowanego dochodu z tytułu zysku netto w roku podatkowym, o którym mowa
+w poz. 4 i 5
+Do dochodu wykazanego w poz. 232 należy zastosować właściwą stawkę ryczałtu.
+(podaje się po zaokrągleniu do pełnych złotych)
+Zapłacony ryczałt od rozdysponowanego dochodu z tytułu zysku netto w roku podatkowym, o którym mowa
+w poz. 4 i 5
+(podaje się po zaokrągleniu do pełnych złotych)
+Suma zapłaconego ryczałtu od rozdysponowanego dochodu z tytułu zysku netto osiągniętego w latach
+opodatkowania ryczałtem, o których mowa w poz. 19-26
+Kwota wykazana w poz. 235 nie może przekroczyć kwoty wykazanej w poz. 227.
+(podaje się po zaokrągleniu do pełnych złotych)
+Ryczałt do zapłaty
+Od kwoty wykazanej w poz. 233 należy odjąć kwotę wykazaną w poz. 234. Jeżeli różnica jest liczbą ujemną, należy
+wpisać 0.
+Nadpłata
+Od kwoty wykazanej w poz. 234 należy odjąć kwotę wykazaną w poz. 233. Jeżeli różnica jest liczbą ujemną, należy
+wpisać 0.
+233.
+zł,
+gr
+zł
+234.
+zł
+235.
+zł
+236.
+zł
+237.
+zł
+E. OSOBA DO KONTAKTU
+238. Imię
+239. Nazwisko
+240. Data wypełnienia (dzień - miesiąc - rok)
+241. Telefon (pole nieobowiązkowe)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+242. Adres e-mail (pole nieobowiązkowe)
+Objaśnienia
+1)
+Podatnik wybierając ryczałt stosuje przepisy rozdziału 6b ustawy.
+2)
+Rokiem podatkowym podatnika opodatkowanego ryczałtem jest rok obrotowy w rozumieniu przepisów o rachunkowości.
+3)
+Formularz dotyczy podatników, którzy prowadzą działalność w formie spółki z ograniczoną odpowiedzialnością, spółki akcyjnej, prostej spółki akcyjnej, spółki komandytowej,
+spółki komandytowo-akcyjnej, której odpowiednio udziałowcami, akcjonariuszami lub wspólnikami są wyłącznie osoby fizyczne nieposiadające praw majątkowych związanych
+z prawem do otrzymania świadczenia jako założyciele (fundatorzy) lub beneficjenci fundacji, trustu lub innego podmiotu albo stosunku prawnego o charakterze powierniczym,
+z wyłączeniem fundatorów i beneficjentów fundacji rodzinnej.
+4)
+Ilekroć jest mowa o urzędzie skarbowym, w tym urzędzie skarbowym, do którego jest adresowana deklaracja – oznacza to urząd skarbowy, przy pomocy którego właściwy dla
+podatnika naczelnik urzędu skarbowego wykonuje swoje zadania.
+5)
+Ilekroć jest mowa o Ordynacji podatkowej, oznacza to ustawę z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2023 r. poz. 2383).
+6)
+Korekta składana w toku postępowania podatkowego w przypadku unikania opodatkowania; korektę składa się wraz z uzasadnieniem przyczyn korekty.
+7)
+Zgodnie z art. 28f ustawy opodatkowanie ryczałtem obejmuje okres bezpośrednio po sobie następujących czterech lat podatkowych, przy czym opodatkowanie ryczałtem
+przedłuża się na kolejne okresy bezpośrednio po sobie następujących czterech lat podatkowych. Jeżeli podatnik nie chce kontynuować opodatkowania ryczałtem, składa
+informację o rezygnacji z tego opodatkowania w deklaracji składanej za ostatni rok podatkowy, w którym podatnik stosował to opodatkowanie.
+8)
+Dotyczy jedynie strat powstałych w okresie poprzedzającym okres opodatkowania ryczałtem (dochód z tytułu zysku przeznaczonego na pokrycie strat).
+9)
+Odliczenie z tytułu podatku zapłaconego za granicą zgodnie z art. 28p ust. 1 i 2 ustawy nie może przekroczyć tej części ryczałtu obliczonego przed dokonaniem odliczenia,
+która proporcjonalnie przypada na przychód (dochód) uzyskany w obcym państwie. Jeżeli dochód stanowiący podstawę opodatkowania, o której mowa w art. 28n ust. 1 pkt 1
+i 4 ustawy, nie odpowiada pełnej wysokości zysku netto osiągniętego za rok podatkowy, odliczenia tego dokonuje się proporcjonalnie do udziału tego dochodu
+w zysku netto.
+10)
+Jeżeli podatnik dokonał wypłaty zaliczki na poczet przewidywanej dywidendy zgodnie z odrębnymi przepisami, od ryczałtu obliczonego po odliczeniach, o których mowa
+w art. 28p ust. 2 ustawy, odlicza się należny ryczałt od wypłaconej zaliczki. Należny ryczałt od wypłaconej zaliczki może zostać odliczony od należnego ryczałtu od zysku, na
+poczet którego zaliczka ta została wypłacona.
+11)
+Zgodnie z art. 28c pkt 5 ustawy rozdysponowany dochód z tytułu zysku netto oznacza część dochodu z tytułu zysku netto, która została przeznaczona do dystrybucji
+w jakiejkolwiek formie, w tym do wypłaty wspólnikom, na pokrycie strat powstałych w okresie innym niż okres opodatkowania ryczałtem, na wypłatę wynagrodzeń związanych
+z udziałami, na podwyższenie kapitału zakładowego.
+Pouczenia
+W przypadku niewpłacenia w obowiązujących terminach należności z poz. 42, 44, 49, 54, 59, 64, 69, 74, 79, 84, 89, 94, 99, 104, 109, 114, 119, 124, 129, 134, 139, 144, 149,
+154, 159, 165, 171, 177, 183, 189, 195, 201, 207, 212, 227 oraz 233 lub wpłacenia ich w niepełnej wysokości niniejsza deklaracja stanowi podstawę do wystawienia tytułu
+wykonawczego zgodnie z art. 3a § 1 pkt 1 ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2023 r. poz. 2505).
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie podatku na uszczuplenie grozi odpowiedzialność przewidziana w Kodeksie karnym skarbowym.
+CIT-8E(4)
+5/5

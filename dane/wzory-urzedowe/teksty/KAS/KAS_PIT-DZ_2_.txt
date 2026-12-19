@@ -1,0 +1,106 @@
+1. Identyfikator podatkowy NIP / numer PESEL podatnika (skreśl ten, którego nie wskazujesz)
+2. Numer dokumentu
+3. Status
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+PIT-DZ
+Informacja o dzieciach uprawniających podatnika do ulgi
+dla rodzin 4+1)
+5. Numer informacji2)
+4. Rok
+za rok podatkowy
+Podstawa prawna:
+Kto składa:
+Termin składania:
+Sposób składania:
+└────┴────┴────┴────┘
+└────┴────┘
+Art. 21 ust. 46 pkt 1 ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych, zwanej dalej „ustawą”.
+Podatnik podatku dochodowego od osób fizycznych, który korzysta z ulgi dla rodzin 4+3).
+Od 15 lutego do 30 kwietnia roku następującego po roku podatkowym.
+Ten formularz możesz złożyć elektronicznie na stronie: www.podatki.gov.pl. Możesz go złożyć również papierowo w dowolnym urzędzie
+skarbowym, a także np. w konsulacie lub nadać na poczcie. Niezależnie od miejsca złożenia informacji, w poz. 6 wpisz swój urząd skarbowy.
+W formularzu wypełnij pola jasne. Wypełnij je czytelnie, czarnym lub niebieskim kolorem.
+A. Urząd skarbowy oraz cel złożenia informacji
+6. Urząd skarbowy właściwy według miejsca zamieszkania w dniu składania informacji4)
+7. Składasz (zaznacz właściwy kwadrat):
+❑ 1. informację
+❑ 2. korektę informacji
+5)
+B. Dane identyfikacyjne i aktualny adres zamieszkania podatnika
+8. Nazwisko
+9. Pierwsze imię
+10. Data urodzenia (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+11. Kraj
+12. Województwo
+14. Gmina
+13. Powiat
+15. Ulica
+16. Numer domu
+18. Miejscowość
+17. Numer lokalu
+19. Kod pocztowy
+C. Informacja o dzieciach6)
+Podaj numer PESEL każdego z czworga dzieci uprawniających do ulgi dla rodzin 4+. Jeśli dziecko urodziło się za granicą i nie posiada numeru PESEL, podaj jego imię,
+nazwisko oraz datę urodzenia.
+C.1. Dane identyfikacyjne dziecka (1)
+1. PESEL
+2. Pierwsze imię
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+3. Nazwisko
+4. Data urodzenia (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+C.2. Dane identyfikacyjne dziecka (2)
+1. PESEL
+2. Pierwsze imię
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+3. Nazwisko
+4. Data urodzenia (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+C.3. Dane identyfikacyjne dziecka (3)
+1. PESEL
+2. Pierwsze imię
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+3. Nazwisko
+4. Data urodzenia (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+C.4. Dane identyfikacyjne dziecka (4)
+1. PESEL
+2. Pierwsze imię
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+3. Nazwisko
+4. Data urodzenia (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+D. Dane kontaktowe
+Możesz podać telefon lub e-mail, które ułatwią urzędowi skarbowemu kontakt z Tobą w sprawie tego formularza.
+20. Telefon
+21. E-mail
+PIT-DZ
+(2)
+1/2
+E. Podpis podatnika/osoby reprezentującej podatnika
+22. Podpis podatnika
+23. Imię i nazwisko oraz podpis osoby uprawnionej do podpisania informacji w imieniu
+podatnika
+Objaśnienia
+1)
+2)
+3)
+4)
+5)
+6)
+Ulga dla rodzin 4+ oznacza zwolnienie od podatku określone w art. 21 ust. 1 pkt 153 ustawy. Informacje o tej uldze znajdziesz na stronie: www.podatki.gov.pl.
+Jeśli chcesz podać informację o więcej niż czwórce dzieci uprawniających do ulgi dla rodzin 4+, wypełnij dodatkową informację PIT-DZ. W poz. 5 wpisz jej kolejny
+numer.
+Nie składasz informacji, jeśli za rok podatkowy, w którym korzystasz z ulgi dla rodzin 4+, składasz zeznanie PIT-28, PIT-36, PIT-36L lub PIT-37. W tym przypadku
+informację o dzieciach podajesz w zeznaniu.
+Jeśli Twoje miejsce zamieszkania w Polsce ustało w trakcie roku, właściwy jest urząd skarbowy według ostatniego miejsca zamieszkania w Polsce. Jeśli jesteś
+nierezydentem, właściwy jest urząd skarbowy dla osób zagranicznych.
+Korekta składana na podstawie art. 81 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa.
+W części C nie wykazuj dziecka, które w roku podatkowym, na podstawie orzeczenia sądu, zostało umieszczone w instytucji zapewniającej całodobowe
+utrzymanie w rozumieniu przepisów o świadczeniach rodzinnych.
+Pouczenie
+Za naruszenie obowiązków podatkowych grozi odpowiedzialność przewidziana w Kodeksie karnym skarbowym.
+PIT-DZ
+(2)
+2/2

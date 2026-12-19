@@ -1,5 +1,6 @@
 # CHANGELOG — dr-14-prawo-ue-miedzynarodowe-prawa-czlowieka
 
+- 3.32 (2026-12-19): indeks WZORY-URZEDOWE.md: formularze urzędów (ZUS, KRUS, KAS, MS, biznes.gov.pl, e-Justice) jako spis kategorii z liczbą i odesłaniem do indeks-<URZĄD>.md w JUR:wzory-urzedowe
 - 3.31 (2026-12-19): WZORY-URZEDOWE.md dziedziny: wzory z rozporządzeń (rejestr JUR:wzory-urzedowe, ELI), czytane przez indeks prawa aplikacji z codzienną kontrolą zmian; odesłanie w SKILL.md
 - 3.30 (2026-12-16): KATALOG-TJ: t.j. i nowelizacje po t.j. odświeżone z ELI (stan 2026-12-16, reguła check_nowelizacje); dziedziny aktów spoza nagłówków z podstawy prawnej/tytułu zamiast pętli przez katalog aplikacji; korekta t.j. 2026/1512 (rozp. o KW teleinformatycznych)
 - 3.29 (2026-12-16): mapa_dzu: t.j. Dz.U. 2026 poz. 1603 (UPPC, ELI 2026-12-16) — synchronizacja T11

@@ -1,0 +1,125 @@
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA ORGAN. WYPEŁNIĆ NA MASZYNIE, KOMPUTEROWO LUB RĘCZNIE, DUŻYMI,
+DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+1. Identyfikator Podatkowy NIP/ numer PESEL (niepotrzebne skreslić) podatnika
+2. Nr dokumentu
+3. Status
+POG-5
+DEKLARACJA DLA PODATKU OD GIER
+za
+4. Miesiąc
+5. Rok
+Deklaracja jest przeznaczona dla wszystkich podatników podatku od gier z wyłączeniem podatników w pokerze rozgrywanym w
+formie turnieju gry pokera.
+Podstawa
+prawna:
+Art. 75 ust. 1 ustawy z dnia 19 listopada 2009 r. o grach hazardowych (Dz. U. z 2016 r. poz. 471, z późn. zm.), zwanej dalej
+„ustawą”.
+Składający:
+Podatnicy podatku od gier, zwani dalej „podatnikami”, z wyłączeniem podatników w pokerze rozgrywanym w formie turnieju gry
+pokera.
+Termin składania:
+Miejsce
+składania:
+Do 10 dnia miesiąca następującego po miesiącu, którego dotyczy rozliczenie (art. 75 ust. 1 ustawy).
+Naczelnik urzędu skarbowego właściwy zgodnie z art. 77 ustawy, zwany dalej „organem”.
+A. MIEJSCE I CEL SKŁADANIA DEKLARACJI
+6. Organ, do którego jest składana deklaracja
+7. Cel złożenia formularza (zaznaczyć właściwy kwadrat):
+1. złożenie deklaracji
+2. korekta deklaracji 1)
+B. DANE PODATNIKA
+* - dotyczy podmiotów niebędących osobami fizycznymi
+** - dotyczy podmiotów będących osobami fizycznymi
+B.1. DANE IDENTYFIKACYJNE
+8. Rodzaj podatnika (zaznaczyć właściwy kwadrat):
+
+ 2. osoba fizyczna
+1. podatnik niebędący osobą fizyczną
+9. Nazwa pełna * / Nazwisko, pierwsze imię, data urodzenia **
+10. REGON *
+B.2. ADRES SIEDZIBY * / ADRES ZAMIESZKANIA LUB MIEJSCA WYKONYWANIA
+DZIAŁALNOŚCI OBJĘTEJ ZEZWOLENIEM **
+12. Województwo
+11. Kraj
+14. Gmina
+13. Powiat
+15. Ulica
+16. Nr domu
+18. Miejscowość
+19. Kod pocztowy
+17. Nr lokalu
+20. Poczta
+C. INFORMACJE O ZAŁĄCZNIKACH
+W poz. 21-23 należy podać liczbę dołączonych załączników.
+POG-5/A
+21.
+POG-5/C
+22.
+POG-5/D
+23.
+POG-5(2)
+1/2
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA ORGAN. WYPEŁNIĆ NA MASZYNIE, KOMPUTEROWO LUB RĘCZNIE, DUŻYMI,
+DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+D. ZESTAWIENIE PODATKU OD GIER
+Zbiorcze zestawienie podatku
+Załącznik
+24.
+POG-5/A
+zł
+zł
+Należy wpisać sumę kwot podatku z poz. 54 poszczególnych załączników
+25.
+POG-5/C
+Należy wpisać kwotę podatku z poz. 53 załącznika
+26.
+POG-5/D
+Należy wpisać sumę kwot podatku z poz. 18 poszczególnych załączników
+Razem
+27.
+Suma kwot z poz. od 24 do 26
+Suma kwot z poz.24 i 27.
+E. ROZLICZENIE
+PODATKU OD GIER
+zł
+Nadpłata wpłat dziennych za poprzedni okres rozliczeniowy
+28.
+Kwota z poz. 31 deklaracji złożonej za poprzedni okres lub wynikająca z decyzji
+Wpłaty dzienne podatku od gier liczbowych dokonane za okres, którego dotyczy deklaracja (tylko dla
+Suma kwot z poz.24 i 27.
+załącznika POG-5/C)
+Należy wpisać kwotę z poz. 10 załącznika POG-5/C
+29.
+Podatek
+dozzapłaty
+Suma kwot
+poz.24 i 27.
+30.
+Od kwoty z poz. 27 należy odjąć sumę kwot z poz. 28 i 29. Jeżeli różnica jest liczbą ujemną, należy wpisać 0
+Nadpłata wpłat dziennych do rozliczenia w następnym okresie rozliczeniowym
+Suma kwot z poz.24 i 27.
+Od sumy kwoty z poz. 28 i 29 należy odjąć kwotę z poz. 27. Jeżeli różnica jest liczbą ujemną, należy wpisać 0
+31.
+F. PODPIS PODATNIKA LUB PEŁNOMOCNIKA
+32. Nazwisko
+33. Imię
+34. Telefon kontaktowy (pole nieobowiązkowe)
+35. Adres e-mail (pole nieobowiązkowe)
+36. Data sporządzenia deklaracji (dzień - miesiąc - rok)
+-
+37. Podpis podatnika lub pełnomocnika
+-
+G. ADNOTACJE ORGANU
+38. Uwagi organu
+39. Identyfikator przyjmującego formularz
+40. Podpis przyjmującego formularz
+Objaśnienie
+1) Zgodnie z art. 81 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2017 r. poz. 201 i 648).
+Pouczenia
+W przypadku niewpłacenia w obowiązującym terminie kwoty z poz. 30 lub wpłacenia jej w niepełnej wysokości niniejsza deklaracja stanowi
+podstawę do wystawienia tytułu wykonawczego, zgodnie z przepisami ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym
+w administracji (Dz. U. z 2016 r. poz. 599, z późn. zm.).
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie podatku na uszczuplenie grozi odpowiedzialność przewidziana w Kodeksie karnym
+skarbowym.
+POG-5(2)
+2/2

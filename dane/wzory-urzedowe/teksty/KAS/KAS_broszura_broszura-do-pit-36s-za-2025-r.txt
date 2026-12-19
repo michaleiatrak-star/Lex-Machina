@@ -1,0 +1,498 @@
+MINISTERSTWO FINANSÓW
+BROSZURA INFORMACYJNA DO ZEZNANIA PIT-36S
+O WYSOKOŚCI OSIĄGNIĘTEGO DOCHODU (PONIESIONEJ STRATY)
+ZA 2025 ROK
+FORMULARZ PIT-36S JEST PRZEZNACZONY dla podatników – przedsiębiorstw w spadku, do których
+ma zastosowanie art. 45 ust. 1 ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych,
+zwanej dalej „ustawą”, i którzy
+1) prowadzili:
+− pozarolniczą działalność gospodarczą opodatkowaną na ogólnych zasadach przy zastosowaniu skali
+podatkowej,
+− pozarolniczą działalność gospodarczą, dla której nie wybrali innej formy opodatkowania i w ramach
+której osiągali dochody z kwalifikowanych praw własności intelektualnej podlegające
+opodatkowaniu według 5% stawki podatku,
+2) są obowiązani dokonać doliczenia na podstawie art. 44 ust. 7f i 7l ustawy,
+3) obniżają dochody o straty z lat ubiegłych, w tym straty nieodliczone przez zmarłego przedsiębiorcę.
+Kwoty wyrażone w walutach obcych, tj.: przychody, koszty, kwoty uprawniające do odliczenia
+od dochodu, podstawy obliczenia podatku lub obniżenia podatku, wydatki oraz podatek, stosownie
+do art. 11a ustawy, przelicza się na złote według kursu średniego walut obcych ogłaszanego przez
+Narodowy Bank Polski z ostatniego dnia roboczego poprzedzającego dzień uzyskania przychodu,
+poniesienia kosztu, wydatku lub zapłaty podatku.
+Jeżeli pozycja przeznaczona do wpisywania kwoty nie będzie wypełniona – urząd skarbowy1) przyjmie,
+że podatnik wpisał „0”.
+Uwaga! Niektóre pozycje muszą być jednak bezwzględnie wypełnione. Dotyczy to w szczególności danych
+identyfikacyjnych, w tym identyfikatora podatkowego NIP.
+W zeznaniu PIT-36S i załącznikach do tego zeznania, należy wpisać identyfikator podatkowy NIP zmarłego
+przedsiębiorcy.
+Załącznikami do zeznania PIT-36S są m.in.: PIT/B, PIT/O, PIT/ZG, PIT/BR, PIT/MIT, PIT/IP, PIT/PM, PIT/NZI,
+PIT/Z, SSE-R, PIT/SE i PIT/WOT (opis załączników znajduje się w części O tej broszury).
+PODSTAWA PRAWNA
+Obowiązek złożenia zeznania wynika z art. 45 ust. 1 ustawy.
+TERMIN SKŁADANIA
+Zeznanie za 2025 r. należy złożyć w terminie od 15 lutego 2026 r. do 30 kwietnia 2026 r.
+Uwaga! Zeznania złożone przed początkiem terminu uznaje się za złożone w dniu 15 lutego 2026 r.
+Zeznanie można złożyć w postaci:
+1) papierowej - na formularzu papierowym (zeznanie papierowe), albo
+2) elektronicznej - w e-Urzędzie Skarbowym lub innej usłudze umożliwiającej złożenie zeznania drogą
+elektroniczną (zeznanie elektroniczne).
+Zeznanie papierowe można złożyć bezpośrednio w urzędzie skarbowym lub za pośrednictwem centrum
+obsługi, o którym mowa w art. 29 ustawy o Krajowej Administracji Skarbowej2), albo nadać/złożyć w sposób
+przewidziany w art. 12 § 6 pkt 2-5 Ordynacji podatkowej3). Za datę złożenia zeznania nadanego w polskiej
+1) Ilekroć jest mowa o „urzędzie skarbowym” – oznacza to urząd wymieniony w art. 45 ustawy.
+2) Ilekroć jest mowa o „ustawie Krajowej Administracji Skarbowej”, oznacza to ustawę
+z dnia 16 listopada 2016 r. o Krajowej
+Administracji Skarbowej.
+3) Ilekroć jest mowa o „Ordynacji podatkowej” – oznacza to ustawę z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa.
+Broszura do PIT-36S STR. 1
+placówce pocztowej Poczty Polskiej S.A. uważa się datę stempla pocztowego, z zastrzeżeniem przypadku, gdy
+zeznanie zostało wysłane przed 15 lutego 2026 r.
+Zeznanie elektroniczne można wysłać za pośrednictwem strony www.podatki.gov.pl.
+Potwierdzeniem złożenia zeznania elektronicznego jest otrzymanie urzędowego poświadczenia odbioru
+(UPO).
+Część A
+MIEJSCE I CEL SKŁADANIA ZEZNANIA
+Należy podać nazwę właściwego dla podatnika urzędu skarbowego, o którym mowa w przepisach ustawy.
+Podatnicy będący przedsiębiorstwem w spadku – składają zeznanie do urzędu skarbowego, przy pomocy
+którego naczelnik urzędu skarbowego właściwy w sprawach opodatkowania podatkiem dochodowym według
+miejsca zamieszkania na dzień otwarcia spadku zmarłego przedsiębiorcy wykonuje swoje zadania.
+W tej części (poz. 6) należy również podać (zaznaczając właściwy kwadrat) cel złożenia formularza, tj.: złożenie
+zeznania albo korekta zeznania. W przypadku zaznaczenia kwadratu dotyczącego korekty zeznania,
+dodatkowo należy wskazać rodzaj korekty (zaznaczając właściwy kwadrat w poz. 7), tj.: korekta zeznania,
+o której mowa w art. 81 § 1 Ordynacji podatkowej albo korekta zeznania składana w toku postępowania
+podatkowego w sprawie unikania opodatkowania, o której mowa w art. 81b § 1a Ordynacji podatkowej.
+Należy pamiętać, iż na podstawie art. 81 § 1 Ordynacji podatkowej, podatnik ma prawo do skorygowania
+złożonego zeznania. Zgodnie z art. 81 § 2 Ordynacji podatkowej, skorygowanie deklaracji następuje przez
+złożenie korygującej deklaracji (stosownie do postanowień Ordynacji podatkowej przez deklarację rozumie
+się również zeznanie).
+Przypadki zawieszenia uprawnienia do złożenia korekty regulują przepisy Ordynacji podatkowej oraz ustawy
+o Krajowej Administracji Skarbowej.
+W przypadku zaznaczenia kwadratu nr 2 w poz. 7 korektę należy złożyć wraz z uzasadnieniem przyczyn korekty
+(art. 81b § 1f Ordynacji podatkowej). Kwadrat nr 2 w poz. 7 zaznacza się jedynie, gdy podatnik jest stroną
+postępowania podatkowego dotyczącego unikania opodatkowania i otrzymał zawiadomienie, o którym mowa
+w art. 200 § 3 Ordynacji podatkowej.
+Część B
+DANE IDENTYFIKACYJNE
+W części tej wpisuje się nazwisko, pierwsze imię i datę urodzenia zmarłego przedsiębiorcy.
+Dane te wpisuje się również w składanych załącznikach do zeznania.
+Część C
+INFORMACJE DODATKOWE
+Wypełnienie tej części polega na zaznaczeniu odpowiednich kwadratów. W części tej podatnicy informują
+m.in. o wyborze metody ustalania daty powstawania przychodów na podstawie art. 14 ust. 1j ustawy.
+W tej części zaznaczany jest odpowiedni kwadrat jeżeli m.in. jest składane przez podatnika sprawozdanie
+z realizacji uprzedniego porozumienia cenowego APA-P.
+Część D
+DOCHÓD/STRATA
+W części tej należy wykazać kwotę przychodu, koszty uzyskania przychodów), dochód lub stratę, a także
+kwoty należnych zaliczek.
+W zeznaniu nie wykazuje się m.in. przychodów (dochodów):
+1) wynikających z czynności, które nie mogą być przedmiotem prawnie skutecznej umowy,
+) Stosownie do art. 23 ust. 1 pkt 61 ustawy nie uważa się za koszty uzyskania przychodów poniesionych wydatków oraz wartości
+przekazanych rzeczy, praw lub wykonanych usług, wynikających z czynności, które nie mogą być przedmiotem prawnie skutecznej
+umowy, w szczególności w związku z popełnieniem przestępstwa określonego w art. 229 kodeksu karnego. Przepis ten oznacza,
+że niedozwolone jest zaliczenie do kosztów podatkowych m.in. wydatków poniesionych na udzielenie korzyści majątkowej osobie
+pełniącej funkcję publiczną (w tym – funkcjonariuszowi zagranicznemu) w związku z pełnieniem tej funkcji (czyli tzw. „łapówki”).
+Broszura do PIT-36S STR. 2
+przedsiębiorcy żeglugowego opodatkowanych na zasadach wynikających z ustawy o podatku
+tonażowym4),
+3) zwolnionych z opodatkowania na podstawie przepisów ustawy (z wyjątkiem art. 21 ust. 1 pkt 63a i 63b
+ustawy, które wykazuje się w załączniku PIT/SE) lub przepisów innych ustaw,
+4) od których na podstawie przepisów Ordynacji podatkowej zaniechano poboru podatku dochodowego,
+5) z pozarolniczej działalności gospodarczej opodatkowanych na zasadach określonych w art. 30c ustawy,
+tj. według 19% stawki podatku, w formie karty podatkowej lub ryczałtu od przychodów
+ewidencjonowanych na podstawie przepisów ustawy o ryczałcie5).
+Wiersz: „Pozarolnicza działalność gospodarcza”
+2)
+• w kol. b należy wykazać przychody z tego źródła, tj. przychody należne, choćby nie zostały faktycznie
+otrzymane, po wyłączeniu wartości zwróconych towarów, udzielonych bonifikat i skont. U podatników
+dokonujących sprzedaży towarów i usług opodatkowanych podatkiem od towarów i usług za przychód z tej
+sprzedaży uważa się przychód pomniejszony o należny podatek od towarów i usług.
+W kolumnie tej nie wykazuje się przychodu, który podatnik wykazuje w załączniku PIT/IP lub PIT/SE,
+• w kol. c należy wykazać koszty poniesione w celu osiągnięcia przychodów lub zachowania albo
+zabezpieczenia źródła przychodów, z wyjątkiem kosztów wymienionych w art. 23 ustawy.
+W kolumnie tej nie wykazuje się kosztów uzyskania przychodów, które podatnik wykazuje w załączniku
+PIT/IP lub PIT/SE,
+• w kol. d należy obliczyć kwotę dochodu jako różnicę sumy przychodów (kol. b) i kosztów uzyskania
+przychodów (kol. c). Taki sposób obliczenia dochodu nie dotyczy podatników, którzy zaznaczyli kwadrat
+w poz. 11, tj. w latach ubiegłych zmarły przedsiębiorca korzystał z tzw. kredytu podatkowego. Podatnicy ci
+kwotę dochodu obliczają w załączniku PIT/Z, a następnie przenoszą ją do zeznania, zgodnie z opisem
+zamieszczonym w tym załączniku. Ten sposób obliczenia dochodu nie ma zastosowania także w przypadku
+podatników, którzy doliczają dochód z kwalifikowanych praw własności intelektualnej niepodlegający
+opodatkowaniu na podstawie art. 30ca ust. 1 ustawy, tj. według stawki 5%,
+• w kol. e kwotę straty oblicza się, jeżeli koszty uzyskania przychodów (kol. c) przekraczają sumę przychodów
+(kol. b). Taki sposób obliczenia straty nie dotyczy podatników, którzy zaznaczyli kwadrat w poz. 11,
+tj. w latach ubiegłych zmarły przedsiębiorca korzystał z tzw. kredytu podatkowego. Podatnicy ci kwotę
+straty obliczają w załączniku PIT/Z, a następnie przenoszą ją do zeznania, zgodnie z opisem zamieszczonym
+w tym załączniku. Ten sposób obliczenia straty nie ma zastosowania także w przypadku podatników, którzy
+doliczają dochód z kwalifikowanych praw własności intelektualnej niepodlegający opodatkowaniu
+na podstawie art. 30ca ust. 1 ustawy, tj. według stawki 5%,
+• w kol. f należy wykazać kwotę należnych zaliczek za rok podatkowy.
+Kredyt podatkowy
+Zgodnie z art. 44 ust. 7f ustawy, 20% kwoty dochodu z pozarolniczej działalności gospodarczej wykazanego
+w zeznaniu składanym za rok podatkowy objęty zwolnieniem, o którym mowa w art. 44 ust. 7a ustawy, łączy
+się z dochodem (stratą) z tego źródła, wykazanym w zeznaniach o wysokości osiągniętego dochodu
+(poniesionej straty) składanych za pięć kolejnych lat następujących bezpośrednio po roku, w którym podatnik
+korzystał z tego zwolnienia. Doliczenia, o którym wyżej mowa, podatnicy dokonują w części C załącznika PIT/Z
+składanego wraz z zeznaniem za rok podatkowy, w którym podatnik ma obowiązek tego dokonać.
+PRZYCHODY UZYSKANE ZA GRANICĄ
+Sposób opodatkowania dochodów z tytułu działalności wykonywanej za granicą lub ze źródeł przychodów
+położonych za granicą wynika z postanowień umowy o unikaniu podwójnego opodatkowania, którą
+Rzeczpospolita Polska zawarła z drugim państwem, a w przypadku braku takiej umowy z postanowień art. 27
+ust. 9 i 9a ustawy. Dlatego też przed wypełnieniem części D wskazane jest upewnienie się co do postanowień
+właściwej umowy. Wykaz obowiązujących umów o unikaniu podwójnego opodatkowania dostępny jest na
+www.podatki.gov.pl.
+4) Ustawa z dnia 24 sierpnia 2006 r. o podatku tonażowym.
+5) Ustawa z dnia 20 listopada 1998 r. o zryczałtowanym podatku dochodowym od niektórych przychodów osiąganych przez osoby
+fizyczne.
+Broszura do PIT-36S STR. 3
+Do dochodów uzyskanych za granicą mają zastosowanie dwie metody obliczenia podatku, tzw.:
+1) metoda wyłączenia z progresją, która oznacza, że w Polsce zwalnia się z opodatkowania dochód osiągnięty
+w drugim państwie, jednak dla ustalenia podatku należnego od dochodu podlegającego opodatkowaniu
+w Polsce, stosuje się stopę podatku obliczoną dla całego dochodu, tj. łącznie z dochodem osiągniętym
+w drugim państwie,
+2) metoda odliczenia podatku zapłaconego za granicą, która oznacza, że w Polsce podatek zapłacony
+za granicą podlega odliczeniu od podatku obliczonego od łącznych dochodów uzyskanych w roku
+podatkowym. Odliczenie to nie może jednak przekroczyć tej części podatku obliczonego przed dokonaniem
+odliczenia, która proporcjonalnie przypada na dochód uzyskany za granicą.
+Jeżeli do dochodów uzyskanych za granicą ma zastosowanie metoda wyłączenia z progresją, dochodów tych
+podatnicy nie wykazują w części D, należy je bowiem wykazać w części G zeznania w wierszu zatytułowanym
+„Dochody osiągnięte za granicą...”.
+Właściwe pozycje w części D wypełniają natomiast podatnicy, którzy uzyskali dochody z tytułu działalności
+wykonywanej za granicą lub ze źródeł przychodów położonych za granicą, do których ma zastosowanie
+metoda odliczenia podatku zapłaconego za granicą.
+W kol. f w części D nie należy wykazywać podatku zapłaconego za granicą. Kwotę tę podatnicy wykazują
+i odliczają w części G w wierszu zatytułowanym „Podatek zapłacony za granicą – zgodnie z art. 27 ust. 9 i 9a
+ustawy (przeliczony na złote)” (patrz opis do części G).
+Część E
+ODLICZENIA OD DOCHODU
+STRATY Z LAT UBIEGŁYCH
+Poz. 25 wypełniają podatnicy, którzy w 2025 r. mają prawo do odliczania straty z lat ubiegłych. Zgodnie z art.
+9 ust. 3 ustawy, o wysokość straty ze źródła przychodów, poniesionej w roku podatkowym, podatnik może:
+1)
+obniżyć dochód uzyskany z tego źródła w najbliższych kolejno po sobie następujących pięciu latach
+podatkowych, z tym że kwota obniżenia w którymkolwiek z tych lat nie może przekroczyć 50%
+wysokości tej straty, albo
+2)
+obniżyć jednorazowo dochód uzyskany z tego źródła w jednym z najbliższych kolejno po sobie
+następujących pięciu lat podatkowych o kwotę nieprzekraczającą 5 000 000 zł; nieodliczona kwota
+podlega rozliczeniu w pozostałych latach tego pięcioletniego okresu, z tym że kwota obniżenia
+w którymkolwiek z tych lat nie może przekroczyć 50% wysokości tej straty.
+STRATA NIEODLICZONA PRZEZ ZMARŁEGO PRZEDSIĘBIORCĘ
+Poz. 26 wypełnia podatnik, jeżeli zmarły przedsiębiorca nie odliczył poniesionej przez siebie w latach 20202024 straty.
+ODLICZENIA – WYKAZANE W CZĘŚCI B ZAŁĄCZNIKA PIT/O
+Opis załącznika PIT/O znajduje się w oddzielnej broszurze informacyjnej do tego załącznika.
+ULGA B+R
+Poz. 28 wypełniają podatnicy, którzy korzystają z ulgi z tytułu prowadzenia działalności badawczo-rozwojowej
+(czyli z tzw. ulgi B+R), tj. z odliczenia od podstawy obliczenia podatku dochodowego określonej kwoty kosztów
+uzyskania przychodów poniesionych na działalność badawczo-rozwojową (tzw. kosztów kwalifikowanych
+wymienionych w art. 26e ustawy).
+Podatnicy, którzy korzystają z tzw. ulgi B+R wypełniają załącznik PIT/BR.
+ODLICZENIE Z TYTUŁU KOSZTÓW PRODUKCJI PRÓBNEJ NOWEGO PRODUKTU I WPROWADZENIA NA RYNEK
+NOWEGO PRODUKTU, NA PODSTAWIE ART. 26GA USTAWY
+Poz. 29 wypełniają podatnicy uzyskujący przychody z działalności gospodarczej, którzy korzystają z ulgi z tytułu
+kosztów produkcji próbnej nowego produktu i wprowadzenia na rynek nowego produktu (czyli z tzw. ulgi
+na prototyp). Podatnik może odliczyć kwotę stanowiącą 30% sumy kosztów produkcji próbnej nowego
+produktu i wprowadzenia na rynek nowego produktu, przy czym wysokość odliczenia nie może w roku
+podatkowym przekroczyć 10% dochodu osiągniętego z pozarolniczej działalności gospodarczej.
+Broszura do PIT-36S STR. 4
+ODLICZENIE Z TYTUŁU KOSZTÓW UZYSKANIA PRZYCHODÓW PONIESIONYCH W CELU ZWIĘKSZENIA
+PRZYCHODÓW ZE SPRZEDAŻY PRODUKTÓW, NA PODSTAWIE ART. 26GB USTAWY
+Poz. 30 wypełniają podatnicy uzyskujący przychody z działalności gospodarczej, którzy korzystają z ulgi z tytułu
+kosztów uzyskania przychodów poniesionych w celu zwiększenia przychodów ze sprzedaży produktów.
+Podatnik może odliczyć poniesione koszty uzyskania przychodów do wysokości dochodu uzyskanego w roku
+podatkowym z pozarolniczej działalności gospodarczej, nie więcej jednak niż 1 000 000 zł w roku podatkowym.
+ODLICZENIE Z TYTUŁU KOSZTÓW UZYSKANIA PRZYCHODÓW PONIESIONYCH NA DZIAŁALNOŚĆ SPORTOWĄ,
+KULTURALNĄ ORAZ WSPIERAJĄCĄ SZKOLNICTWO WYŻSZE I NAUKĘ, NA PODSTAWIE ART. 26HA USTAWY
+Poz. 31 wypełniają podatnicy uzyskujący przychody z działalności gospodarczej, którzy korzystają z ulgi z tytułu
+kosztów uzyskania przychodów poniesionych na działalność sportową, kulturalną oraz wspierającą
+szkolnictwo wyższe i naukę. Podatnik może odliczyć kwotę stanowiącą 50% poniesionych kosztów uzyskania
+przychodów, przy czym kwota odliczenia nie może przekroczyć kwoty dochodu uzyskanego przez podatnika
+w roku podatkowym z pozarolniczej działalności gospodarczej.
+ODLICZENIE Z TYTUŁU WYDATKÓW NA NABYCIE TERMINALA PŁATNICZEGO ORAZ WYDATKÓW
+ZWIĄZANYCH Z OBSŁUGĄ TRANSAKCJI PŁATNICZYCH PRZY UŻYCIU TERMINALA PŁATNICZEGO,
+NA PODSTAWIE ART. 26HD USTAWY
+Poz. 32 wypełniają podatnicy uzyskujący przychody z działalności gospodarczej, którzy korzystają z ulgi z tytułu
+wydatków na nabycie terminala płatniczego oraz wydatków związanych z obsługą transakcji płatniczych przy
+użyciu terminala płatniczego. Podatnik dokonuje odliczenia wydatków do wysokości przysługującego limitu
+określonego w art. 26hd ustawy, tj. 1000 zł, 2000 zł albo 2500 zł.
+ODLICZENIE Z TYTUŁU ZATRUDNIENIA ŻOŁNIERZY TERYTORIALNEJ SŁUŻBY WOJSKOWEJ LUB ŻOŁNIERZY
+AKTYWNEJ REZERWY, NA PODSTAWIE ART. 26HE USTAWY
+Poz. 33 wypełniają podatnicy uzyskujący przychody z działalności gospodarczej, którzy korzystają z ulgi z tytułu
+zatrudnienia żołnierzy terytorialnej służby wojskowej lub żołnierzy aktywnej rezerwy. Podatnik dokonuje
+odliczenia do wysokości limitów określonych w art. 26he ustawy.
+Podatnicy, którzy korzystają z ulgi z tytułu zatrudnienia żołnierzy terytorialnej służby wojskowej lub żołnierzy
+aktywnej rezerwy wypełniają załącznik PIT/WOT.
+ODLICZENIE Z TYTUŁU KOSZTÓW UZYSKANIA PRZYCHODÓW PONIESIONYCH NA ROBOTYZACJĘ, NA
+PODSTAWIE ART. 52JB USTAWY
+Poz. 34 wypełniają podatnicy uzyskujący przychody z działalności gospodarczej, którzy korzystają z ulgi z tytułu
+kosztów uzyskania przychodów poniesionych na robotyzację. Podatnik może odliczyć kwotę stanowiącą 50%
+kosztów uzyskania przychodów poniesionych na robotyzację, przy czym kwota odliczenia nie może
+przekroczyć kwoty dochodu uzyskanego przez podatnika w roku podatkowym z pozarolniczej działalności
+gospodarczej.
+Uwaga!
+Suma odliczeń wykazanych w poz. 25-34 nie może przekroczyć kwoty dochodu z poz. 22.
+W poz. 35 wpisuje się dochód po odliczeniach, stanowiący różnicę pomiędzy kwotą z poz. 22 a sumą kwot
+z poz. od 25 do 34.
+Część F
+USTALENIE PODSTAWY OBLICZENIA PODATKU/STRATY
+W sekcji F.1. wykazuje się zwiększenia i zmniejszenia straty o wartość wierzytelności i zobowiązań
+wynikających z transakcji handlowych zawartych w ramach działalności gospodarczej, tzw. ulga na złe długi.
+Poz. 36-40 wypełniają podatnicy, którzy w poz. 23 wykazali stratę z pozarolniczej działalności gospodarczej.
+Pozycji tych nie wypełniają podatnicy, którzy wierzytelności lub zobowiązania rozliczają w całości w załączniku
+do zeznania podatkowego, czyli w PIT/IP – INFORMACJA O WYSOKOŚCI DOCHODU (STRATY) Z
+KWALIFIKOWANYCH PRAW WŁASNOŚCI INTELEKTUALNEJ ORAZ PODATKU DOCHODOWEGO OD OSÓB
+FIZYCZNYCH.
+W sekcji F.2. podatnik oblicza podstawę obliczenia podatku po uwzględnieniu kwoty z części F.1.
+Broszura do PIT-36S STR. 5
+W sekcji F.3.1. i F.3.2. wykazuje się zwiększenia i zmniejszenia podstawy obliczenia podatku o wartość
+wierzytelności i zobowiązań wynikających z transakcji handlowych zawartych w ramach działalności
+gospodarczej, tzw. ulga na złe długi. Z tym, że w poz. 42-43 nie wykazuje się wierzytelności oraz zobowiązań,
+które podatnicy rozliczają w całości w załączniku do zeznania podatkowego, czyli w PIT/IP – INFORMACJA
+O WYSOKOŚCI DOCHODU (STRATY) Z KWALIFIKOWANYCH PRAW WŁASNOŚCI INTELEKTUALNEJ ORAZ
+PODATKU DOCHODOWEGO OD OSÓB FIZYCZNYCH.
+W sekcji F.3.3. podatnik oblicza podstawę obliczenia podatku, po uwzględnieniu kwot z części F.3.1. i F.3.2.
+Część G
+OBLICZENIE PODATKU
+W tej części podatnicy dokonują obliczenia podatku.
+PODSTAWA OBLICZENIA PODATKU (poz. 47)
+Należy wpisać kwotę z poz. 46.
+DOCHODY OSIĄGNIĘTE ZA GRANICĄ
+Poz. 48 wypełniają podatnicy, którzy w roku podatkowym oprócz dochodów podlegających opodatkowaniu
+uzyskali dochody z tytułu działalności wykonywanej za granicą lub ze źródeł przychodów położonych
+za granicą, do których zgodnie z postanowieniami umów o unikaniu podwójnego opodatkowania
+ma zastosowanie metoda wyłączenia z progresją. Metoda ta oznacza, że w Polsce zwalnia się
+z opodatkowania dochód osiągnięty w drugim państwie, jednak dla ustalenia podatku należnego od dochodu
+podlegającego opodatkowaniu w Polsce, stosuje się stopę podatku obliczoną dla całego dochodu, tj. łącznie
+z dochodem osiągniętym w drugim państwie. Metodę tę stosuje się między innymi do dochodów uzyskanych
+ze źródeł przychodów położonych na terytorium Francji i Czech.
+PODSTAWA OBLICZENIA PODATKU (poz. 49)
+Podstawą obliczenia podatku jest kwota z poz. 47 (po zaokrągleniu do pełnych złotych).
+Podstawę obliczenia podatku zaokrągla się do pełnych złotych w ten sposób, że końcówki kwot wynoszące
+mniej niż 50 groszy pomija się, a końcówki kwot wynoszące 50 i więcej groszy podwyższa się do pełnych
+złotych.
+OBLICZONY PODATEK ZGODNIE Z ART. 27 UST. 1–8 USTAWY (poz. 50)
+Skala podatkowa obowiązująca w 2025 r.:
+Podstawa obliczenia podatku w złotych
+ponad
+do
+120 000
+120 000
+Podatek wynosi
+12% minus kwota zmniejszająca podatek 3 600 zł
+10 800 zł + 32% nadwyżki ponad 120 000 zł
+1. Obliczenie podatku przez podatników, którzy nie uzyskali dochodów, o których mowa w opisie
+do poz. 48.
+Podatnicy obliczają podatek od kwoty wykazanej w poz. 49 stanowiącej podstawę obliczenia podatku
+według obowiązującej w 2025 r. skali podatkowej. Tak obliczony podatek podatnicy wpisują w poz. 50
+zeznania.
+2. Obliczenie podatku przez podatników, którzy uzyskali dochody, o których mowa w opisie do poz. 48.
+Podatnicy, którzy osiągnęli dochody z tytułu działalności wykonywanej za granicą lub ze źródeł przychodów
+położonych za granicą, do których zgodnie z postanowieniami umów o unikaniu podwójnego
+opodatkowania ma zastosowanie metoda wyłączenia z progresją, podatek obliczają, mnożąc kwotę
+wykazaną w poz. 49 przez stopę procentową obliczoną w sposób wskazany poniżej.
+Obliczenie stopy procentowej
+Od sumy dochodów wykazanych w poz. 47 i 48 należy obliczyć podatek według skali, a następnie ustalić
+stopę procentową, z dokładnością do dwóch miejsc po przecinku. W tym celu należy kwotę podatku
+obliczonego według skali podzielić przez sumę kwot wykazanych w poz. 47 i 48, a następnie pomnożyć
+przez 100.
+Broszura do PIT-36S STR. 6
+Tak obliczony podatek podatnicy wpisują w poz. 50 zeznania.
+Uwaga! Jeżeli kwota podatku obliczonego w powyższy sposób jest liczbą ujemną, w poz. 50 należy
+wpisać „0”.
+DOLICZENIA DO PODATKU
+Obowiązek wykazania i doliczenia kwot uprzednio odliczonych od podatku wynika z art. 45 ust. 3a ustawy.
+W konsekwencji poz. 51 i 52 wypełniają podatnicy, którzy są obowiązani doliczyć do podatku kwoty
+poprzednio odliczone od podatku w związku z otrzymaniem w roku podatkowym zwrotu (w całości lub
+w części) odliczonych kwot.
+PODATEK ZAPŁACONY ZA GRANICĄ – ZGODNIE Z ART. 27 UST. 9 i 9a USTAWY PRZELICZONY NA ZŁOTE
+Poz. 53 wypełniają podatnicy, którzy uzyskali dochody z tytułu działalności wykonywanej za granicą
+lub ze źródeł przychodów położonych za granicą, do których ma zastosowanie metoda odliczenia podatku
+zapłaconego za granicą. Metoda ta oznacza, że podatek zapłacony za granicą podlega odliczeniu od podatku
+obliczonego od łącznych dochodów uzyskanych w roku podatkowym.
+Odliczenie to nie może jednak przekroczyć tej części podatku obliczonego przed dokonaniem odliczenia,
+która proporcjonalnie przypada na dochód uzyskany za granicą.
+W tym przypadku kwotę podatku, obliczonego według skali od łącznych dochodów uzyskanych za granicą
+i w Polsce, należy pomnożyć przez kwotę dochodu uzyskanego za granicą (wykazanego w części D
+zeznania), a następnie podzielić przez kwotę łącznego dochodu uzyskanego za granicą i w Polsce.
+Metodę tę stosuje się między innymi do dochodów uzyskanych ze źródeł przychodów położonych
+na terytorium USA i Belgii.
+Metodę tę stosują również podatnicy, którzy uzyskują dochody z tytułu działalności wykonywanej w państwie,
+z którym Polska nie zawarła umowy o unikaniu podwójnego opodatkowania lub ze źródeł przychodów
+położonych w takim państwie.
+Część H
+ODLICZENIA OD PODATKU
+W części H podatnicy dokonują odliczenia od podatku.
+ODLICZENIA OD PODATKU – WYKAZANE W CZĘŚCI C ZAŁĄCZNIKA PIT/O
+Opis załącznika PIT/O znajduje się w oddzielnej broszurze informacyjnej.
+Odliczenie w poz. 55 nie może przekroczyć kwoty z poz. 54.
+Część I
+OBLICZENIE ZOBOWIĄZANIA PODATKOWEGO
+W tej części podatnicy dokonują obliczenia zobowiązania podatkowego.
+PODATEK NALEŻNY
+W poz. 57 podatnicy wykazują podatek należny, po zaokrągleniu do pełnych złotych, w ten sposób,
+że końcówki kwot wynoszące mniej niż 50 groszy pomija się, a końcówki kwot wynoszące 50 i więcej groszy
+podwyższa się do pełnych złotych.
+W poz. 58 podatnicy wpisują kwotę należnych zaliczek wykazanych w części D w poz. 24.
+Część J
+ZALICZKI, O KTÓRYCH MOWA W ART. 44 UST. 1 PKT 1 USTAWY ORAZ KWOTY PODATKU, O KTÓRYM MOWA
+W ART. 30G USTAWY
+W części J podatnicy wykazują:
+• należne i zapłacone zaliczki na podatek, o których mowa w art. 44 ust. 1 pkt 1 ustawy,
+• należny i zapłacony podatek od przychodów z budynków, o którym mowa w art. 30g ustawy.
+Broszura do PIT-36S STR. 7
+Część K
+PODATEK DO ZAPŁATY/NADPŁATA
+W tej części podatnicy dokonują obliczenia kwoty do zapłaty albo nadpłaty.
+W poz. 113 podatnicy wykazują kwotę wpłaconych zaliczek oraz wpłaconego podatku od przychodów
+z budynków, o którym mowa w art. 30g ustawy.
+W poz. 114 należy wykazać różnicę między należnym podatkiem od przychodów z budynków, o którym mowa
+w art. 30g ustawy, a podatkiem należnym (różnica kwoty z poz. 98 i kwoty z poz. 57).
+W poz. 115 należy wykazać podatek obliczony w załączniku PIT/IP zgodnie z art. 30ca ust. 1 ustawy przy
+zastosowaniu stawki 5%.
+W poz. 116 należy wykazać podatek od dochodu wynikającego z cofniętego zezwolenia albo z uchylonej
+decyzji o wsparciu, jeżeli utrata prawa do zwolnienia nastąpiła w grudniu roku podatkowego, oraz
+niezapłacony podatek należny od dochodu wynikającego z cofniętego zezwolenia albo z uchylonej decyzji
+o wsparciu, jeżeli utrata prawa do zwolnienia nastąpiła w innym miesiącu roku podatkowego, na podstawie
+art. 21 ust. 5c ustawy.
+W poz. 117 należy wykazać podatek do zapłaty odejmując od sumy kwot z poz. 57, 114, 115 i 116 kwotę
+z poz. 113.
+W poz. 118 należy wykazać nadpłatę odejmując od kwoty z poz. 113 sumę kwot z poz. 57, 114, 115 i 116.
+Część L
+ODSETKI NALICZONE ZGODNIE Z ART. 22E UST. 1 PKT 4 I UST. 2 USTAWY
+W poz. 119-130 należy wykazać kwoty odsetek naliczonych zgodnie z art. 22e ust. 1 pkt 4 i ust. 2 ustawy.
+Jeżeli podatnicy zaliczyli do kosztów uzyskania przychodów wydatki na nabycie lub wytworzenie we własnym
+zakresie składników majątku, a następnie byli obowiązani do zaliczenia ich do środków trwałych lub wartości
+niematerialnych i prawnych, to wówczas są obowiązani do wykazania i zapłacenia stosownych kwot odsetek.
+Odsetki te nalicza się za okres od dnia zaliczenia do kosztów uzyskania przychodów wydatków na nabycie lub
+wytworzenie we własnym zakresie składników majątku do dnia, w którym okres ich używania przekroczył rok
+lub do dnia zaliczenia ich do środków trwałych lub wartości niematerialnych i prawnych.
+Część M
+WNIOSEK O PRZEKAZANIE 1,5% PODATKU NALEŻNEGO NA RZECZ ORGANIZACJI POŻYTKU PUBLICZNEGO
+(OPP)
+Stosownie do postanowień art. 45c ustawy, naczelnik urzędu skarbowego – na wniosek podatnika –
+przekazuje na rzecz OPP kwotę w wysokości nieprzekraczającej 1,5% podatku należnego wynikającego:
+1) z zeznania podatkowego złożonego przed upływem terminu określonego na jego złożenie, albo
+2) z korekty zeznania, o którym mowa w pkt 1, jeżeli została dokonana w ciągu miesiąca od upływu terminu
+na złożenie zeznania podatkowego
+– po jej zaokrągleniu do pełnych dziesiątek groszy w dół.
+Warunkiem przekazania 1,5% jest zapłata w pełnej wysokości podatku należnego stanowiącego podstawę
+obliczenia kwoty, która ma być przekazana na rzecz OPP, nie później niż w terminie dwóch miesięcy od upływu
+terminu dla złożenia zeznania podatkowego (za zapłacony podatek uważa się również zaległość podatkową,
+której wysokość nie przekracza trzykrotności wartości opłaty pobieranej przez Pocztę Polską S.A.,
+za traktowanie przesyłki listowej jako przesyłki poleconej).
+Za wniosek uważa się podanie przez podatnika w zeznaniu podatkowym albo w korekcie zeznania numeru
+wpisu do Krajowego Rejestru Sądowego wybranej OPP (w poz. 131) oraz kwoty do przekazania na jej rzecz
+(w poz. 132). Należy pamiętać, że można wskazać tylko jedną OPP, która jest uprawniona do otrzymania
+1,5% podatku należnego, wynikającego z zeznania składanego za 2025 rok. Wykaz OPP dostępny jest
+na stronie internetowej Biuletynu Informacji Publicznej Narodowego Instytutu Wolności – Centrum Rozwoju
+Społeczeństwa Obywatelskiego: https://niw.gov.pl/opp/wykaz-opp/.
+W poz. 133 podatnicy mogą wskazać cel szczegółowy przeznaczenia kwoty 1,5% należnego podatku
+przekazywanej na rzecz OPP za pośrednictwem naczelnika urzędu skarbowego.
+Broszura do PIT-36S STR. 8
+Zaznaczenie kwadratu w poz. 134 jest wyrażeniem zgody na przekazanie OPP przez naczelnika urzędu
+skarbowego danych identyfikujących podatnika, tj.: danych przedsiębiorstwa w spadku oraz informacji
+o wysokości kwoty przekazanej na rzecz tej OPP. Zaznaczenie kwadratu w poz. 134 jest nieobowiązkowe
+i nie ma wpływu na realizację wniosku o przekazanie 1,5% należnego podatku.
+Część N
+DANE KONTAKTOWE
+W poz. 135 podatnicy mogą podać numer telefonu, a w poz. 136 adres e-mail (podanie tych informacji nie
+jest obowiązkowe).
+Część O
+INFORMACJE O ZAŁĄCZNIKACH
+PIT/B – stanowi informację o wysokości dochodu (straty) z pozarolniczej działalności gospodarczej
+osiągniętego (poniesionej) za rok podatkowy.
+Załącznik ten składają podatnicy, którzy w roku podatkowym prowadzili pozarolniczą działalność gospodarczą.
+W załączniku tym podatnicy wykazują przychody, koszty, dochód lub stratę z działalności prowadzonej
+samodzielnie, a także w spółkach niebędących osobami prawnymi, w których są wspólnikami.
+PIT/O – składają podatnicy dokonujący odliczeń od dochodu lub od podatku.
+Załącznik PIT/O został omówiony w oddzielnej broszurze informacyjnej.
+PIT/ZG – stanowi informację o wysokości dochodów/przychodów z zagranicy i zapłaconym podatku za rok
+podatkowy.
+Załącznik ten składają podatnicy, którzy w roku podatkowym uzyskali dochody/przychody z tytułu działalności
+wykonywanej za granicą lub ze źródeł przychodów położonych za granicą i dochody/przychody te podlegają
+opodatkowaniu w Polsce zgodnie z art. 27 ust. 8, 9, 9a ustawy.
+W załączniku podatnik wykazuje dochody/przychody z tytułu działalności wykonywanej za granicą lub ze
+źródeł przychodów położonych za granicą oraz podatek zapłacony za granicą (jeżeli do
+dochodów/przychodów tych ma zastosowanie metoda odliczenia podatku zapłaconego za granicą), rozliczane
+w zeznaniu podatkowym PIT-36S. Załącznik należy złożyć odrębnie dla każdego państwa uzyskania
+dochodu/przychodu.
+PIT/BR – stanowi informację o odliczeniu od podstawy obliczenia podatku kosztów uzyskania przychodów
+poniesionych na działalność badawczo-rozwojową za rok podatkowy.
+Załącznik ten składają podatnicy uzyskujący przychody z działalności gospodarczej, którzy korzystają z ulgi
+z tytułu prowadzenia działalności badawczo-rozwojowej (czyli z tzw. ulgi B+R), tj. z odliczenia od podstawy
+obliczenia podatku dochodowego określonej kwoty kosztów uzyskania przychodów poniesionych
+na działalność badawczo-rozwojową (tzw. kosztów kwalifikowanych wymienionych w art. 26e ustawy).
+PIT/IP – stanowi informację o wysokości dochodu (poniesionej straty) z kwalifikowanych praw własności
+intelektualnej oraz podatku dochodowego od osób fizycznych za rok podatkowy.
+Załącznik ten składają podatnicy, korzystający z preferencji polegającej na opodatkowaniu 5% stawką
+podatkową dochodów uzyskiwanych z praw własności intelektualnej.
+PIT/PM – stanowi informację o wysokości wartości rynkowej składnika majątku tymczasowo
+przeniesionego poza terytorium Rzeczypospolitej Polskiej za rok podatkowy.
+Załącznik ten składają podatnicy uzyskujący przychody z działalności gospodarczej, którzy przenieśli
+tymczasowo składniki majątku poza terytorium Rzeczypospolitej Polskiej.
+W załączniku tym podatnicy wskazują wartość rynkową składników majątku tymczasowo przeniesionych
+w roku podatkowym, za który jest składane zeznanie, oraz przewidywany termin przeniesienia ich z powrotem
+na terytorium Rzeczypospolitej Polskiej, jeżeli do dnia złożenia zeznania składniki te pozostają poza terytorium
+Rzeczypospolitej Polskiej.
+PIT/NZI – stanowi informację o wysokości wartości rynkowej składnika majątku określonej w państwie
+członkowskim Unii Europejskiej do celów opodatkowania podatkiem równoważnym do podatku
+od dochodów z niezrealizowanych zysków za rok podatkowy.
+Broszura do PIT-36S STR. 9
+Załącznik ten składają podatnicy uzyskujący przychody z działalności gospodarczej, którzy sprowadzili składnik
+majątku spoza terytorium Rzeczypospolitej Polskiej i określili jego wartość w wysokości odpowiadającej
+wartości przyjętej w państwie członkowskim Unii Europejskiej do celów opodatkowania podatkiem
+równoważnym do podatku od dochodów z niezrealizowanych zysków (exit tax).
+PIT/SE - stanowi informację o wysokości dochodu osiągniętego z działalności gospodarczej prowadzonej
+na podstawie zezwolenia na terenie specjalnej strefy ekonomicznej lub na podstawie decyzji o wsparciu.
+Załącznik ten składają podatnicy podatku dochodowego od osób fizycznych prowadzący działalność
+gospodarczą oraz będący wspólnikami spółek niebędących osobą prawną, w rozumieniu ustawy,
+którzy są beneficjentami pomocy. Załącznik składają również wspólnicy spółek cywilnych i przedsiębiorstwa
+w spadku.
+PIT/Z – stanowi informację o wysokości dochodu (straty) z pozarolniczej działalności gospodarczej,
+prowadzonej przez podatników korzystających ze zwolnienia na podstawie art. 44 ust. 7a ustawy,
+osiągniętego (poniesionej) w roku podatkowym.
+PIT/MIT – stanowi informację o środkach trwałych oraz przychodach składaną przez podatnika
+obowiązanego do zapłaty podatku, o którym mowa w art. 30g ustawy za rok podatkowy.
+PIT/WOT – stanowi informację o odliczeniach z tytułu zatrudnienia żołnierzy terytorialnej służby wojskowej
+lub żołnierzy aktywnej rezerwy za rok podatkowy.
+Załącznik ten składają podatnicy korzystający z odliczenia od podstawy obliczenia podatku, na zasadach
+określonych w art. 26he ustawy.
+Ponadto w części O podatnicy informują urząd skarbowy o dołączonym do zeznania rozliczeniu podatku
+dochodowego od dochodów osiąganych z tytułu prowadzonej działalności na terenie specjalnej strefy
+ekonomicznej na podstawie zezwolenia za rok podatkowy SSE-R. Formularz ten dołączany jest do zeznania
+w związku z art. 7 ust. 4 ustawy z dnia 2 października 2003 r. o zmianie ustawy o specjalnych strefach
+ekonomicznych i niektórych ustaw. Przeznaczony jest on dla podatników podatku dochodowego:
+•
+będących beneficjentami pomocy w rozumieniu przepisów o pomocy publicznej,
+• będących wspólnikami spółek osobowych
+prowadzących działalność gospodarczą na terenie specjalnej strefy ekonomicznej zgodnie z ustawą z dnia 20
+października 1994 r. o specjalnych strefach ekonomicznych na podstawie zezwolenia wydanego przed dniem
+1 stycznia 2001 r. i zmienionego stosownie do art. 6 ust. 1 ustawy z dnia 2 października 2003 r. o zmianie
+ustawy o specjalnych strefach ekonomicznych i niektórych ustaw.
+Część P
+PODPIS OSOBY REPREZENTUJĄCEJ PODATNIKA
+Ta część przeznaczona jest do podpisania zeznania.
+Zgodnie z art. 80a Ordynacji podatkowej, jeżeli odrębne ustawy nie stanowią inaczej, deklaracja,
+w tym deklaracja składana za pomocą środków komunikacji elektronicznej, może być podpisana także przez
+pełnomocnika (poz. 149). Pełnomocnictwo do podpisywania deklaracji oraz zawiadomienie o odwołaniu tego
+pełnomocnictwa należy złożyć organowi podatkowemu właściwemu w sprawach podatku, którego dana
+deklaracja dotyczy. Natomiast pełnomocnictwo do podpisywania deklaracji składanej za pomocą środków
+komunikacji elektronicznej oraz zawiadomienie o odwołaniu tego pełnomocnictwa podatnik składa
+naczelnikowi urzędu skarbowego właściwemu w sprawach ewidencji podatników i płatników, tj. określonemu
+w art. 4 ustawy z dnia 13 października 1995 r. o zasadach ewidencji i identyfikacji podatników i płatników.
+Podpisanie deklaracji przez pełnomocnika zwalnia podatnika z obowiązku podpisania deklaracji.
+Jeśli pełnomocnictwo do podpisywania deklaracji oraz zawiadomienie o odwołaniu tego pełnomocnictwa jest
+na piśmie utrwalonym w postaci elektronicznej podatnik składa je do Szefa Krajowej Administracji Skarbowej.
+Broszura do PIT-36S STR. 10
+Broszura zawiera informacje podstawowe.
+W celu uzyskania szerszych informacji można skontaktować się z infolinią dzwoniąc na numer
+22 330 03 30 (z telefonu komórkowego), 801 055 055 (z telefonu stacjonarnego).
+W przypadku wątpliwości dotyczących indywidualnego rozliczenia i wpłat podatnika, podatnik będzie
+potrzebował kodu telePIN. Kod telePIN to 6 cyfrowy kod, który służy do potwierdzenia tożsamości.
+Można go ustawić w kilku prostych krokach: zalogować się do e-Urzędu Skarbowego
+(https://www.podatki.gov.pl/e-urzad-skarbowy/), przejść do sekcji Ustawienia, wybrać Infolinię
+Krajowej Administracji Skarbowej i ustawić telePIN.
+Natomiast w przypadku wątpliwości dotyczących indywidualnych sytuacji podatnika należy zwrócić się
+do właściwego urzędu skarbowego.
+Zachęcamy do umówienia wizyty w urzędzie skarbowym za pośrednictwem strony
+https://www.podatki.gov.pl/e-wizyta-w-urzedzie-skarbowym
+Broszura do PIT-36S STR. 11

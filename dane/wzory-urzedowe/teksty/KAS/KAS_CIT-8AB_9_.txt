@@ -1,0 +1,1112 @@
+POLTAX
+ZEZNANIE JEST SKŁADANE WYŁĄCZNIE ZA POMOCĄ ŚRODKÓW KOMUNIKACJI ELEKTRONICZNEJ
+1. Identyfikator podatkowy NIP podatkowej grupy kapitałowej
+2. Nr dokumentu
+www.podatki.gov.pl
+3. Status
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+CIT-8AB
+Zeznanie o wysokości osiągniętego dochodu (poniesionej straty)
+przez podatkową grupę kapitałową i należnego
+podatku dochodowego od osób prawnych
+4. Od (dzień - miesiąc – rok)
+za rok podatkowy
+5. Do (dzień - miesiąc – rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+Podstawa prawna:
+Składający:
+Termin składania:
+Miejsce składania:
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+Art. 27 ust. 1 ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych, zwanej dalej „ustawą”.
+Spółka dominująca reprezentująca podatkową grupę kapitałową (PGK).
+Do końca trzeciego miesiąca następnego roku (art. 27 ust. 1 ustawy).
+Urząd skarbowy.
+A. Miejsce i cel składania zeznania
+6. Urząd skarbowy, do którego jest adresowane zeznanie1)
+7. Cel złożenia formularza (zaznaczyć właściwy kwadrat):
+8. Rodzaj korekty (zaznaczyć właściwy kwadrat):
+❑ 1. korekta zeznania, o której mowa w art. 81 Ordynacji podatkowej
+❑ 2. korekta zeznania, o której mowa w art. 81b § 1a Ordynacji podatkowej
+❑ 1. złożenie zeznania ❑ 2. korekta zeznania
+2)
+3)
+B. Dane PGK
+B.1. Dane identyfikacyjne PGK
+9. Nazwa pełna
+B.2. Adres siedziby spółki dominującej w PGK
+10. Kraj
+11. Województwo
+13. Gmina
+12. Powiat
+14. Ulica
+15. Nr domu
+17. Miejscowość
+16. Nr lokalu
+18. Kod pocztowy
+B.3. Dane rejestracyjne PGK
+19. Organ wydający decyzję o rejestracji PGK
+20. Nr decyzji
+21. Data wydania decyzji (dzień - miesiąc - rok)
+22. Data rozpoczęcia pierwszego roku podatkowego PGK (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+23. Okres, od którego została zawarta umowa o utworzeniu PGK (dzień - miesiąc - rok)
+24. Okres, do którego została zawarta umowa o utworzeniu PGK (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+25. Liczba spółek tworzących PGK na ostatni dzień roku podatkowego
+26. Identyfikator podatkowy NIP spółki dominującej w PGK
+└────┴────┘
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+26a. Nazwa pełna spółki dominującej w PGK
+27. Rejestracja umowy o utworzeniu PGK przez organ podatkowy (zaznaczyć właściwy kwadrat):
+❑ 1. po dniu 1 stycznia 1997 r.
+❑2. przed dniem 1 stycznia 1997 r.
+4)
+C. Informacja o załącznikach
+Należy podać liczbę dołączonych załączników.
+28. CIT/M
+└────┴────┘
+34. CIT/PM
+└────┴────┘
+29. CIT/PGK
+└────┴────┘
+35. CIT/IP
+└────┴────┘
+30. CIT/MIT
+└────┴────┘
+36. CIT/WW
+└────┴────┘
+31. CIT/NZI
+└────┴────┘
+37. CIT/PD
+└────┴────┘
+32. CIT/D
+└────┴────┘
+38. CIT/BR
+└────┴────┘
+33. CIT/8S
+└────┴────┘
+38a. CIT/WOT
+└────┴────┘
+CIT-8AB(9) 1/7
+POLTAX
+D. Informacje dodatkowe o PGK
+ZEZNANIE JEST SKŁADANE WYŁĄCZNIE ZA POMOCĄ ŚRODKÓW KOMUNIKACJI ELEKTRONICZNEJ
+www.podatki.gov.pl
+(wypełnić właściwe)
+39. Podatnik występuje o zwrot niewykorzystanego odliczenia na podstawie art. 18da ustawy
+❑
+1. tak
+Wydatki inwestycyjne dokonane w roku podatkowym – art. 1a ust. 2 pkt 3 lit. a ustawy w brzmieniu nadanym przez art. 1 pkt 1
+ustawy z dnia 13 października 1995 r. o zmianie ustawy o podatku dochodowym od osób prawnych oraz o zmianie niektórych
+innych ustaw (Dz. U. poz. 704)
+40.
+Łączny kapitał zakładowy spółek wchodzących w skład PGK na ostatni dzień roku podatkowego
+41.
+Przeciętny kapitał zakładowy spółek wchodzących w skład PGK na ostatni dzień roku podatkowego
+42.
+Suma przychodów wszystkich spółek tworzących PGK
+Wypełnia podatnik, który zaznaczył kwadrat nr 1 w poz. 27.
+43.
+zł
+zł
+zł
+zł
+44. W trakcie roku podatkowego nastąpiło zdarzenie skutkujące naruszeniem warunków uznania PGK za podatnika
+❑
+1. tak
+45. W trakcie roku podatkowego nastąpiła zmiana umowy lub zmiana w kapitale zakładowym spółki tworzącej PGK
+❑ 1. tak
+46. Podatnik wybrał kwartalny sposób wpłacania zaliczek na podstawie art. 25 ust. 1b ustawy
+❑
+47. Podatnik wybrał wpłacanie zaliczek w formie uproszczonej na podstawie art. 25
+ust. 6-6b ustawy
+❑ 1. tak
+1. tak
+48. Podatnik poniósł stratę od dnia 1 stycznia 2022 r. (począwszy od roku podatkowego rozpoczynającego się po dniu 31 grudnia 2021 r.)
+❑ 1. tak
+E. Ustalenie podstawy opodatkowania i należnego podatku
+E.1. Dochód / strata
+W części E.1 nie wykazuje się dochodu / straty, które podatnik wykazuje w załączniku CIT/IP.
+Dochód / strata z zysków
+kapitałowych
+Suma dochodów spółek wchodzących w skład PGK – art. 7a ust. 1 ustawy
+49.
+Suma strat spółek wchodzących w skład PGK – art. 7a ust. 1 ustawy
+51.
+Dochód – art. 7a ust. 1 ustawy
+Od kwoty odpowiednio z poz. 49 i 50 należy odjąć kwotę odpowiednio z poz. 51 i 52. Jeżeli różnica jest liczbą
+ujemną, należy wpisać 0.
+Strata – art. 7a ust. 1 ustawy
+Od kwoty odpowiednio z poz. 51 i 52 należy odjąć kwotę odpowiednio z poz. 49 i 50. Jeżeli różnica jest liczbą
+ujemną, należy wpisać 0.
+Kwota finansowania dłużnego, o której mowa w art. 15c ust. 2 ustawy
+53.
+Dochód / strata z innych źródeł
+przychodów
+50.
+zł,
+gr
+zł,
+gr
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+54.
+zł,
+gr
+55.
+56.
+zł,
+gr
+57.
+58.
+zł,
+Dochód po zwiększeniu – art. 15c ust. 2 ustawy
+59.
+W przypadku gdy kwota odpowiednio z poz. 53 i 54 jest większa od 0 należy wpisać sumę kwot odpowiednio
+z poz. 53 i 54 oraz odpowiednio z poz. 57 i 58 albo w przypadku gdy kwota odpowiednio z poz. 55 i 56 jest większa
+od 0, należy wpisać różnicę kwot odpowiednio z poz. 57 i 58 pomniejszoną o kwotę odpowiednio z poz. 55 i 56.
+W przypadku gdy różnica jest liczbą ujemną należy wpisać 0.
+Strata po zmniejszeniu – art. 15c ust. 2 ustawy
+61.
+Kwotę odpowiednio z poz. 55 i 56 należy zmniejszyć o kwotę odpowiednio z poz. 57 i 58. Jeżeli różnica jest liczbą
+ujemną, należy wpisać 0.
+zł,
+52.
+gr
+60.
+zł,
+gr
+62.
+zł,
+gr
+E.2. Zwiększenie dochodu/zmniejszenie straty5)
+Dochód/strata z zysków
+kapitałowych
+Zwiększenie dochodu/zmniejszenie straty
+63.
+Strata po zmniejszeniu
+Od kwoty odpowiednio z poz. 61 lub 62 należy odjąć kwotę odpowiednio z poz. 63 lub 64; jeżeli różnica jest
+liczbą ujemną, należy wpisać 0.
+Dochód podlegający doliczeniu
+Od kwoty odpowiednio z poz. 63 lub 64 należy odjąć kwotę odpowiednio z poz. 61 lub 62; jeżeli różnica jest
+liczbą ujemną, należy wpisać 0.
+Dochód po doliczeniu
+Do kwoty odpowiednio z poz. 59 lub 60 należy dodać kwotę odpowiednio z poz. 67 lub 68.
+65.
+64.
+zł,
+2/7
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+66.
+zł,
+gr
+67.
+68.
+zł,
+gr
+69.
+70.
+zł,
+CIT-8AB(9)
+Dochód/strata z innych źródeł
+przychodów6)
+gr
+POLTAX
+ZEZNANIE JEST SKŁADANE WYŁĄCZNIE ZA POMOCĄ ŚRODKÓW KOMUNIKACJI ELEKTRONICZNEJ
+www.podatki.gov.pl
+E.3. Straty z lat ubiegłych
+W części E.3 nie wykazuje się strat, które podatnik wykazuje w załączniku CIT/IP.
+E.3.1. Straty z lat ubiegłych obniżające dochody według zasad obowiązujących do dnia 31.12.2017 r.
+Wypełnia podatnik, który zaznaczył kwadrat nr 2 w poz. 27.
+Rok poniesienia straty
+71.
+Strata odliczona
+w latach ubiegłych
+Poniesiona strata
+72.
+73.
+zł,
+└────┴────┴────┴────┘
+75.
+zł,
+zł,
+gr
+81.
+zł,
+└────┴────┴────┴────┘
+zł,
+gr
+85.
+zł,
+└────┴────┴────┴────┘
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+86.
+gr
+88.
+zł,
+82.
+gr
+84.
+87.
+gr
+78.
+gr
+80.
+83.
+zł,
+77.
+└────┴────┴────┴────┘
+79.
+74.
+gr
+76.
+Straty z lat ubiegłych podlegające
+odliczeniu
+Suma kwot z poz. 74, 78, 82, 86
+i 90.
+Strata do odliczenia
+w roku bieżącym
+zł,
+gr
+89.
+90.
+zł,
+gr
+└────┴────┴────┴────┘
+Wartość strat z poz. 91 odliczana w poz. 151 od dochodów (przychodów) z zysków kapitałowych 7)
+zł,
+91.
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+91a.
+Wartość strat z poz. 91 odliczana w poz. 152 od dochodów (przychodów) z innych źródeł przychodów7)
+91b.
+E.3.2. Straty z zysków kapitałowych
+Wypełnia podatnik, który zaznaczył kwadrat nr 2 w poz. 27, oraz podatnik, który zaznaczył kwadrat nr 1 w poz. 27 i w poz. 48.
+Rok poniesienia straty
+92.
+Strata odliczona
+w latach ubiegłych
+Poniesiona strata
+93.
+94.
+zł,
+└────┴────┴────┴────┘
+96.
+gr
+97.
+zł,
+gr
+zł,
+zł,
+gr
+105.
+gr
+zł,
+zł,
+gr
+109.
+gr
+zł,
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+107.
+gr
+110.
+└────┴────┴────┴────┘
+gr
+103.
+106.
+└────┴────┴────┴────┘
+zł,
+99.
+102.
+└────┴────┴────┴────┘
+108.
+zł,
+gr
+101.
+104.
+95.
+98.
+└────┴────┴────┴────┘
+100.
+Straty z lat ubiegłych podlegające
+odliczeniu
+Suma kwot z poz. 95, 99, 103, 107 i 111.
+Strata do odliczenia
+w roku bieżącym
+111.
+zł,
+112.
+gr
+zł,
+gr
+zł,
+gr
+E.3.3. Straty z innych źródeł przychodów
+Wypełnia podatnik, który zaznaczył kwadrat nr 2 w poz. 27, oraz podatnik, który zaznaczył kwadrat nr 1 w poz. 27 i w poz. 48.
+Rok poniesienia straty
+113.
+Strata odliczona
+w latach ubiegłych
+Poniesiona strata
+114.
+115.
+zł,
+└────┴────┴────┴────┘
+117.
+gr
+118.
+gr
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+128.
+zł,
+gr
+131.
+zł,
+gr
+124.
+zł,
+gr
+130.
+└────┴────┴────┴────┘
+gr
+127.
+zł,
+└────┴────┴────┴────┘
+zł,
+120.
+zł,
+gr
+126.
+129.
+gr
+123.
+zł,
+└────┴────┴────┴────┘
+zł,
+gr
+122.
+125.
+116.
+119.
+zł,
+└────┴────┴────┴────┘
+121.
+Straty z lat ubiegłych podlegające
+odliczeniu
+Suma kwot z poz. 116, 120, 124, 128
+i 132.
+Strata do odliczenia
+w roku bieżącym
+132.
+zł,
+E.3.4. Straty z lat ubiegłych obniżające dochód na podstawie art. 7a ust. 4 ustawy
+133.
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+8)
+Straty z zysków kapitałowych
+Suma kwot z poz. 70 załącznika CIT/PGK.
+134.
+Straty z innych źródeł przychodów
+Suma kwot z poz. 86 załącznika CIT/PGK.
+135.
+CIT-8AB(9) 3/7
+POLTAX
+E.4. Odliczenia od dochodu
+ZEZNANIE JEST SKŁADANE WYŁĄCZNIE ZA POMOCĄ ŚRODKÓW KOMUNIKACJI ELEKTRONICZNEJ
+www.podatki.gov.pl
+Suma odliczanych kwot w poszczególnych pozycjach oraz łączna suma odliczeń nie może przekroczyć wysokości dochodu odpowiednio z poz. 69 i 70
+pomniejszonej o sumę kwot odpowiednio z poz. 91a, 112 i 134 lub 91b, 133 i 135. Kwota pomniejszeń z poz. 91a i 91b nie może przekraczać kwoty z poz. 91.
+Dochody (przychody)
+z zysków kapitałowych
+Odliczenia darowizn zgodnie z art. 18 ust. 1 pkt 1 ustawy
+Kwota odliczeń z tytułu darowizn nie może przekroczyć 10% dochodu wykazanego odpowiednio w poz. 69 lub 70.
+136.
+Odliczenia darowizn na cele kultu religijnego zgodnie z art. 18 ust. 1 pkt 7 ustawy
+Kwota odliczeń z tytułu darowizn nie może przekroczyć 10% dochodu wykazanego odpowiednio w poz. 69 lub 70.
+138.
+Odliczenia darowizn na cele kształcenia zawodowego – art. 18 ust. 1 pkt 8 ustawy
+Kwota odliczeń z tytułu darowizn nie może przekroczyć 10% dochodu wykazanego odpowiednio w poz. 69 lub 70.
+140.
+Odliczenia darowizn na podstawie odrębnych ustaw
+142.
+Ogółem odliczenia darowizn
+W poz. 144 należy wpisać sumę kwot z poz. 136, 138, 140 i 142. W poz. 145 należy wpisać sumę kwot z poz. 137,
+139, 141 i 143. Suma kwot z poz. 136, 138 i 140 nie może przekroczyć 10 % dochodu wykazanego w poz. 69.
+Suma kwot z poz. 137, 139 i 141 nie może przekroczyć 10 % dochodu wykazanego w poz. 70.
+Inne odliczenia od dochodu
+146. Tytuł (wymienić):
+144.
+Razem inne odliczenia od dochodu
+W poz. 149 należy wpisać sumę kwot z poz. 144 i 147.
+W poz. 150 należy wpisać sumę kwot z poz. 145 i 148.
+149.
+Dochody (przychody)
+z innych źródeł przychodów
+137.
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+139.
+zł,
+gr
+141.
+zł,
+gr
+143.
+zł,
+gr
+145.
+zł,
+gr
+147.
+148.
+zł,
+gr
+150.
+zł,
+gr
+E.5. Razem odliczenia od dochodu
+Razem odliczenia od dochodu
+W poz. 151 należy wpisać sumę kwot z poz. 91a, 112, 134 i 149. W poz. 152 należy wpisać sumę kwot
+z poz. 91b, 133, 135 i 150. Odliczona kwota w poz. 151 nie może przekroczyć kwoty z poz. 69. Odpowiednio
+kwota odliczana w poz. 152 nie może przekroczyć kwoty z poz. 70.
+151.
+152.
+zł,
+gr
+E.6. Podstawa opodatkowania
+Podstawa opodatkowania – art. 18 ust. 1 ustawy
+Od sumy kwot z poz. 69 i 70 należy odjąć sumę kwot z poz. 151 i 152.
+153.
+E.7. Odliczenia od podstawy opodatkowania
+Kwota z poz. 157 nie może przekroczyć wysokości podstawy opodatkowania z poz. 153.
+Wydatki na nabycie nowej technologii lub inne odliczenia niewykazane w innych pozycjach zeznania
+154.
+Odliczenia zmniejszające podstawę opodatkowania z tytułu kosztów uzyskania przychodów poniesionych
+na działalność badawczo-rozwojową
+Nie wykazuje się kosztów uzyskania przychodów poniesionych na działalność badawczo – rozwojową, które podatnik wykazuje
+w załączniku CIT/IP.
+Odliczenia zmniejszające podstawę opodatkowania wykazane w poz. od 95 do 103 załącznika CIT/PGK
+155.
+Razem odliczenia zmniejszające podstawę opodatkowania
+Suma kwot z poz. 154, 155 i 156.
+157.
+156.
+E.8. Podstawa opodatkowania po uwzględnieniu kwot z części E.7.
+Podstawa opodatkowania po odliczeniach
+Od kwoty z poz. 153 należy odjąć kwotę z poz. 157.
+158.
+E.9. Zmniejszenia i zwiększenia podstawy opodatkowania (straty) o wartość wierzytelności i zobowiązań
+wynikających z transakcji handlowych9)
+Nie wykazuje się zobowiązań i wierzytelności (lub ich części), które zostały uwzględnione w załączniku CIT/IP.
+E.9.1. Zmniejszenia podstawy opodatkowania/zwiększenia straty
+(jeżeli do dnia złożenia zeznania podatkowego wierzytelność nie została uregulowana lub zbyta)
+Wartość wierzytelności zmniejszających podstawę opodatkowania, o których mowa w art. 18f ust. 1 pkt 1 ustawy
+Należy wpisać kwotę wierzytelności w części przypadającej na zmniejszenie podstawy opodatkowania. Poz. 159 wypełnia się, jeżeli
+kwota z poz. 158 jest większa od 0. Kwota zmniejszenia nie może przekroczyć kwoty z poz. 158.
+Wartość nieodliczonych w poprzednich latach wierzytelności zmniejszających podstawę opodatkowania, o których mowa
+w art. 18f ust. 3 ustawy
+W poz. 160 wpisuje się kwotę nierozliczonych wierzytelności zmniejszających podstawę opodatkowania do odliczenia w roku
+bieżącym. Kwota odliczenia nie może być wyższa od kwoty z poz. 158 pomniejszonej o kwotę z poz. 159.
+Wartość wierzytelności zwiększających stratę, o których mowa w art. 18f ust. 2 pkt 1 ustawy
+Należy wpisać kwotę wierzytelności w części przypadającej na zwiększenie straty ze źródła przychodów.
+Poz. 161 wypełnia się, jeżeli kwota odpowiednio z poz. 65 lub 66 jest większa od 0.
+CIT-8AB(9)
+4/7
+159.
+160.
+161.
+POLTAX
+ZEZNANIE JEST SKŁADANE WYŁĄCZNIE ZA POMOCĄ ŚRODKÓW KOMUNIKACJI ELEKTRONICZNEJ
+www.podatki.gov.pl
+E.9.2. Zwiększenia podstawy opodatkowania/zmniejszenia straty
+(jeżeli do dnia złożenia zeznania podatkowego zobowiązanie nie zostało uregulowane)
+Wartość zobowiązań zwiększających podstawę opodatkowania, o których mowa w art. 18f ust. 1 pkt 2 ustawy
+Należy wpisać kwotę zobowiązań w części przypadającej na zwiększenie podstawy opodatkowania. Poz. 162 wypełnia się, jeżeli
+kwota odpowiednio z poz. 65 lub 66 jest równa 0 lub poz. 158 jest większa lub równa 0.
+Wartość zobowiązań zmniejszających stratę, o których mowa w art. 18f ust. 2 pkt 2 ustawy
+Należy wpisać kwotę zobowiązań w części przypadającej na zmniejszenie straty ze źródła przychodów.
+Poz. 163 wypełnia się, jeżeli kwota odpowiednio z poz. 65 lub 66 jest większa od 0.
+162.
+zł,
+gr
+zł,
+gr
+163.
+E.9.3. Pozostałe zwiększenia i zmniejszenia podstawy opodatkowania (straty)
+(jeżeli po roku podatkowym, za który dokonano zwiększeń lub zmniejszeń, zobowiązanie zostało uregulowane, a wierzytelność została uregulowana lub zbyta)
+Wartość wierzytelności zwiększających podstawę opodatkowania, o których mowa w art. 18f ust. 7 ustawy
+Należy wpisać kwotę wierzytelności w części przypadającej na zwiększenie podstawy opodatkowania. Poz. 164 wypełnia się, jeżeli
+kwota odpowiednio z poz. 65 lub 66 jest równa 0 lub poz. 158 jest większa lub równa 0.
+Wartość wierzytelności zmniejszających stratę, o których mowa w art. 18f ust. 7 ustawy
+Należy wpisać kwotę wierzytelności w części przypadającej na zmniejszenie straty ze źródła przychodów.
+Poz. 165 wypełnia się, jeżeli kwota odpowiednio z poz. 65 lub 66 jest większa od 0.
+Wartość zobowiązań zmniejszających podstawę opodatkowania, o których mowa w art. 18f ust. 8 ustawy
+Należy wpisać kwotę zobowiązań w części przypadającej na zmniejszenie podstawy opodatkowania.
+Kwota odliczenia nie może przekroczyć kwoty z poz. 158 pomniejszonej o sumę kwot z poz. 159 i 160.
+Wartość nieodliczonych w poprzednich latach zobowiązań zmniejszających podstawę opodatkowania, o których mowa w art. 18f
+ust. 8 ustawy
+W poz. 167 wpisuje się kwotę uregulowanych zobowiązań zmniejszających podstawę opodatkowania do odliczenia w roku
+bieżącym. Kwota odliczenia nie może być wyższa od kwoty z poz. 158 pomniejszonej o sumę kwot z poz. 159, 160 i 166.
+Wartość zobowiązań zwiększających stratę, o których mowa w art. 18f ust. 8 ustawy
+Należy wpisać kwotę zobowiązań w części przypadającej na zwiększenie straty ze źródła przychodów. Poz. 168 wypełnia się, jeżeli
+kwota odpowiednio z poz. 65 lub 66 jest większa od 0.
+164.
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+165.
+166.
+167.
+168.
+E.10. Podstawa opodatkowania / strata po uwzględnieniu kwot z części E.9.
+Podstawa opodatkowania
+Jeżeli kwota z poz. 158 jest większa od 0, należy wpisać kwotę z poz. 158 pomniejszoną o sumę kwot z poz. 159, 160, 166 i 167 oraz
+powiększoną o sumę kwot z poz. 162 i 164. Jeżeli kwota z poz. 158 oraz suma kwot z poz. 65 i 66 są równe 0, należy wpisać sumę
+kwot z poz. 162 i 164. Jeżeli kwota z poz. 158 równa się 0, a suma kwot z poz. 65 i 66 jest większa od 0, to sumę kwot z poz. 163 i 165
+należy pomniejszyć o sumę kwot z poz. 65, 66, 161 i 168. W pozostałych przypadkach oraz jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+Strata
+Sumę kwot z poz. 65 i 66 należy powiększyć o sumę kwot z poz. 161 i 168 oraz pomniejszyć o sumę kwot z poz. 163 i 165.
+Jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+169.
+170.
+E.11. Inne zwiększenia podstawy opodatkowania/zmniejszenia straty
+Odliczone wydatki – w związku z utratą prawa do odliczeń
+z tego:
+171.
+Zwiększenie podstawy opodatkowania
+Jeżeli kwota z poz. 170 jest równa 0, należy wpisać kwotę z poz. 171. Jeżeli kwota z poz. 170 jest większa od 0 oraz
+mniejsza od kwoty z poz. 171, należy od kwoty z poz. 171 odjąć kwotę z poz. 170.
+172.
+Zmniejszenie straty
+Od kwoty z poz. 171 należy odjąć kwotę z poz. 172.
+173.
+Inne doliczenia do podstawy
+opodatkowania
+174. Tytuł (wymienić):
+175.
+Razem zwiększenie podstawy opodatkowania
+Suma kwot z poz. 172 i 175.
+176.
+E.12. Podstawa opodatkowania/strata po uwzględnieniu kwot z części E.7. - E.11.
+Podstawa opodatkowania (podaje się po zaokrągleniu do pełnych złotych)
+Jeżeli kwota z poz. 169 jest większa od 0, należy kwotę z poz. 169 powiększyć o kwotę z poz. 176.
+177.
+Strata
+Poz. 178 nie wypełnia się, jeżeli kwota z poz. 169 jest większa od 0. W pozostałych przypadkach od kwoty z poz. 170
+należy odjąć kwotę z poz. 173. Jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+178.
+zł
+zł,
+gr
+E.13. Podatek według stawki
+Stawka podatku – art. 19 ustawy (podać wysokość stawki)
+179.
+Podatek według stawki z poz. 179, obliczony od podstawy z poz. 177
+180.
+%
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+E.14. Obniżki i odliczenia od podatku
+Suma odliczanych kwot w poszczególnych pozycjach oraz łączna suma odliczeń nie może przekroczyć wysokości podatku z poz. 180.
+Odliczenia od podatku zgodnie z art. 20 ustawy
+Podatek zapłacony za granicą.
+Obniżki z innych tytułów
+(w tym z tytułu zaniechania poboru podatku na
+podstawie rozporządzenia ministra właściwego do
+spraw finansów publicznych)
+Ogółem obniżki i odliczenia od podatku
+Suma kwot z poz. 181 i 183.
+181.
+182. Tytuł (wymienić):
+183.
+184.
+CIT-8AB(9) 5/7
+POLTAX
+ZEZNANIE JEST SKŁADANE WYŁĄCZNIE ZA POMOCĄ ŚRODKÓW KOMUNIKACJI ELEKTRONICZNEJ
+www.podatki.gov.pl
+E.15. Podatek należny
+Podatek należny za rok podatkowy (podaje się po zaokrągleniu do pełnych złotych)
+Od kwoty z poz. 180 należy odjąć kwotę z poz. 184.
+185.
+zł
+F. Zaliczki miesięczne (art. 25 ust. 1, 1a oraz 6-6b ustawy) lub zaliczki kwartalne (art. 25 ust. 1b i 1c ustawy)
+oraz podatek, o którym mowa w art. 24b ustawy
+Miesiące/Kwartały10)
+1
+2
+186.
+Należna zaliczka
+Należny podatek,
+o którym mowa
+w art. 24b ustawy
+Zapłacony podatek,
+o którym mowa
+w art. 24b ustawy
+zł
+204.
+zł
+210.
+Należna zaliczka
+Należny podatek,
+o którym mowa
+w art. 24b ustawy
+Zapłacony podatek,
+o którym mowa
+w art. 24b ustawy
+216.
+217.
+zł
+228.
+zł
+Zaliczka zapłacona
+Miesiące/Kwartały10)
+234.
+Należna zaliczka
+Należny podatek,
+o którym mowa
+w art. 24b ustawy
+Zapłacony podatek,
+o którym mowa
+w art. 24b ustawy
+zł
+240.
+zł
+246.
+zł
+252.
+zł
+Zaliczka zapłacona
+Miesiące/Kwartały10)
+258.
+Należna zaliczka
+Należny podatek,
+o którym mowa
+w art. 24b ustawy
+Zapłacony podatek,
+o którym mowa
+w art. 24b ustawy
+zł
+264.
+zł
+265.
+zł
+270.
+zł
+zł
+276.
+zł
+zł
+zł
+zł
+zł
+zł
+zł
+zł
+269.
+zł
+274.
+zł
+279.
+zł
+263.
+268.
+273.
+278.
+Razem
+262.
+267.
+272.
+277.
+zł
+Zaliczka zapłacona
+zł
+zł
+23
+261.
+266.
+271.
+zł
+22
+260.
+zł
+257.
+zł
+21/7 Kwartał
+259.
+zł
+256.
+zł
+20
+zł
+251.
+zł
+255.
+zł
+19
+zł
+250.
+zł
+254.
+zł
+245.
+zł
+249.
+zł
+253.
+zł
+244.
+zł
+248.
+239.
+zł
+243.
+zł
+247.
+18/6 Kwartał
+238.
+zł
+242.
+zł
+17
+237.
+zł
+241.
+zł
+16
+236.
+zł
+233.
+zł
+15/5 Kwartał
+235.
+zł
+232.
+zł
+14
+zł
+227.
+zł
+231.
+zł
+13
+zł
+226.
+zł
+230.
+zł
+221.
+zł
+225.
+zł
+229.
+215.
+zł
+220.
+zł
+224.
+12/4 Kwartał
+214.
+zł
+219.
+zł
+223.
+zł
+11
+213.
+zł
+218.
+zł
+222.
+zł
+10
+212.
+zł
+zł
+209.
+zł
+9/3 Kwartał
+211.
+zł
+zł
+208.
+zł
+8
+zł
+203.
+zł
+207.
+zł
+7
+zł
+202.
+zł
+206.
+zł
+197.
+zł
+201.
+zł
+205.
+zł
+196.
+zł
+200.
+191.
+zł
+195.
+zł
+199.
+6/2 Kwartał
+190.
+zł
+194.
+zł
+5
+189.
+zł
+193.
+198.
+4
+188.
+zł
+192.
+Zaliczka zapłacona
+Miesiące/Kwartały10)
+3/1 Kwartał
+187.
+zł
+275.
+zł
+280.
+zł
+zł
+281.
+zł
+zł
+G. Różnica pomiędzy podatkiem należnym a należnymi zaliczkami
+Różnica pomiędzy podatkiem należnym a sumą należnych zaliczek za rok podatkowy
+Od kwoty z poz. 185 należy odjąć kwotę z poz. 263. Jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+282.
+Różnica pomiędzy sumą należnych zaliczek za rok podatkowy a podatkiem należnym
+Od kwoty z poz. 263 należy odjąć kwotę z poz. 185. Jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+283.
+zł
+zł
+H. Podatek do zapłaty / nadpłata
+Różnica pomiędzy należnym podatkiem, o którym mowa w art. 24b ustawy, a podatkiem należnym
+Od kwoty z poz. 269 należy odjąć kwotę z poz. 185. Jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+284.
+Suma wpłat dokonanych przez podatnika
+Należy wpisać sumę kwot z poz. 275 i 281.
+285.
+Zwiększenie podatku wynikające z załączników CIT/BR i CIT/WW
+Należy wpisać sumę kwot z poz. 79 załącznika CIT/BR i poz. 15 załącznika CIT/WW.
+(podaje się po zaokrągleniu do pełnych złotych)
+Zwiększenie podatku w związku z utratą prawa do zwolnienia w przypadku cofnięcia zezwolenia
+Należy wpisać kwotę z poz. 39 załącznika CIT/8S. Jeżeli podatnik składa więcej niż jeden załącznik CIT/8S, w poz. 287 wpisuje
+zsumowaną wysokość podatku z poz. 39 ostatniego załącznika CIT/8S.
+(podaje się po zaokrągleniu do pełnych złotych)
+Zwiększenie podatku wynikające z innych przepisów niewymienionych w innych pozycjach zeznania
+286.
+Podatek wykazany w załączniku CIT/IP
+289.
+zł
+zł
+zł
+287.
+zł
+288.
+zł
+zł
+CIT-8AB(9)
+6/7
+POLTAX
+ZEZNANIE JEST SKŁADANE WYŁĄCZNIE ZA POMOCĄ ŚRODKÓW KOMUNIKACJI ELEKTRONICZNEJ
+Suma zaliczek przekazanych płatnikowi (spółce nieruchomościowej) za rok podatkowy
+290.
+Minimalny podatek dochodowy wykazany w załączniku CIT/M
+291.
+Podatek od przerzuconych dochodów wykazany w załączniku CIT/PD
+292.
+Podatek do zapłaty
+Od sumy kwot z poz. 185, 284, 286, 287, 288, 289, 291 i 292 należy odjąć kwotę z poz. 285 i 290. Jeżeli różnica jest liczbą ujemną,
+należy wpisać 0.
+Nadpłata
+Od sumy kwot z poz. 285 i 290 należy odjąć sumę kwot z poz. 185, 284, 286, 287, 288, 289, 291 i 292. Jeżeli różnica jest liczbą
+ujemną, należy wpisać 0.
+293.
+www.podatki.gov.pl
+zł
+zł
+zł
+zł
+294.
+zł
+I. Inne zobowiązania podatkowe
+Odsetki naliczone od dnia zaliczenia do kosztów uzyskania przychodów wydatków na nabycie lub wytworzenie we własnym 295.
+zakresie składników majątku do dnia, w którym okres ich używania przekroczył rok, lub do dnia zaliczenia ich do środków trwałych
+lub wartości niematerialnych i prawnych - art. 16e ust. 1 pkt 4 i ust. 2 ustawy
+zł
+J. Informacje dodatkowe
+296. Podatnik wybrał rok podatkowy inny niż rok kalendarzowy (zaznaczyć właściwy kwadrat):
+❑ 1. tak
+❑ 2. nie
+297. Inne informacje
+K. Osoby reprezentujące podatnika
+298. Imię i nazwisko osoby odpowiedzialnej za obliczenie i pobranie podatku
+299. Podpis osoby / osób uprawnionych lub upoważnionych do reprezentowania podatnika
+300. Data wypełnienia zeznania (dzień - miesiąc - rok)
+301. Podpis i telefon osoby wymienionej w poz. 298
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+Objaśnienia
+1)
+Ilekroć jest mowa o urzędzie skarbowym, w tym urzędzie skarbowym, do którego jest adresowane zeznanie – oznacza to urząd skarbowy, przy pomocy którego
+właściwy dla podatnika naczelnik urzędu skarbowego wykonuje swoje zadania.
+2) Ilekroć jest mowa o Ordynacji podatkowej, oznacza to ustawę z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa.
+3) Korekta składana w toku postępowania podatkowego w przypadku unikania opodatkowania; korektę składa się wraz z uzasadnieniem przyczyn korekty.
+4) Dotyczy podatkowej grupy kapitałowej, jeżeli umowa o jej utworzeniu została zarejestrowana przez urząd skarbowy przed dniem 1 stycznia 1997 r.
+(art. 3 ustawy z dnia 21 listopada 1996 r. o zmianie ustawy o podatku dochodowym od osób prawnych (Dz. U. poz. 639)).
+5) Wykazuje się dochody z kwalifikowanych praw własności intelektualnej niepodlegające opodatkowaniu na podstawie art. 24d ust. 1 ustawy, tj. według stawki
+5% (dochody te zwiększają dochód bądź zmniejszają stratę) oraz kwotę doliczenia, o której mowa w art. 27 ust. 4a ustawy.
+6) W przypadku gdy spółka tworząca podatkową grupę kapitałową poniosła w roku podatkowym stratę z działalności zwolnionej z podatku, prowadzonej na terenie
+specjalnych stref ekonomicznych na podstawie zezwolenia, w poz. 64 zwiększa dochód o wysokość poniesionych strat z tych zwolnionych działalności w roku
+podatkowym, za który jest składane zeznanie.
+7) Suma strat wykazywanych w poz. 91a i 91b nie może przekraczać kwoty strat z poz. 91.
+8) Wykazuje się straty spółek tworzących podatkową grupę kapitałową poniesione przed utworzeniem grupy, pod warunkiem spełnienia przesłanek określonych
+w art. 7a ust. 4 i 5 ustawy i w granicach określonych w przepisie art. 69b ustawy z dnia 29 października 2021 r. o zmianie ustawy o podatku dochodowym od osób
+fizycznych, ustawy o podatku dochodowym od osób prawnych oraz niektórych innych ustaw (Dz. U. poz. 2105, z późn. zm.).
+9) Podatnik wykazuje wierzytelności lub zobowiązania wynikające z art. 4 pkt 1a ustawy z dnia 8 marca 2013 r. o przeciwdziałaniu nadmiernym opóźnieniom
+w transakcjach handlowych (Dz. U. z 2023 r. poz. 1790) w zeznaniu składanym za rok podatkowy, w którym upłynęło 90 dni od dnia upływu terminu zapłaty
+określonego na fakturze (rachunku) lub w umowie. Podatnik będący wspólnikiem spółki osobowej wpisuje wartość wierzytelności/zobowiązania stosownie do
+swojego udziału.
+10) W wierszach „Miesiące/Kwartały” liczby od 1 do 23 oznaczają kolejne miesiące roku podatkowego przy zaliczkach miesięcznych, a liczby 3, 6, 9, 12, 15, 18 i 21
+odpowiednio kwartały roku podatkowego przy zaliczkach kwartalnych, w tym również u podatnika, którego rok podatkowy jest inny niż rok kalendarzowy.
+Podatnicy rozliczający zaliczki miesięczne wypełniają odpowiednio pozycje w zakresie poszczególnych miesięcy (od 1 do 23), a podatnicy rozliczający zaliczki
+kwartalne pozycje w zakresie zaliczek kwartalnych (3, 6, 9, 12, 15, 18 i 21).
+Pouczenia
+W przypadku niewpłacenia w obowiązujących terminach należności z poz. 293 i 295 lub wpłacenia ich w niepełnej wysokości niniejsze zeznanie stanowi
+podstawę do wystawienia tytułu wykonawczego, w tym również na odsetki od należności wykazanych w poz. 186-262, 264-268, 270-274, 276-280, zgodnie
+z art. 3a § 1 pkt 1 ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji. Niniejsze zeznanie stanowi podstawę do wystawienia tytułu
+wykonawczego również na spółkę tworzącą podatkową grupę kapitałową zgodnie z art. 3b § 2 pkt 1 ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym
+w administracji.
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie podatku na uszczuplenie grozi odpowiedzialność przewidziana w Kodeksie karnym skarbowym.
+CIT-8AB(9) 7/7

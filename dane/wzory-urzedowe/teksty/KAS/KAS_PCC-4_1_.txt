@@ -1,0 +1,166 @@
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+1. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić) podatnika
+2. Nr dokumentu
+3. Status
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+PCC-4
+ZBIORCZA DEKLARACJA W SPRAWIE PODATKU OD CZYNNOŚCI CYWILNOPRAWNYCH
+ZA
+Podstawa prawna:
+Składający:
+Termin składania:
+Miejsce składania:
+4. Miesiąc
+└────┴────┘
+5. Rok
+└────┴────┴────┴────┘
+Art. 10 ust. 1a ustawy z dnia 9 września 2000 r. o podatku od czynności cywilnoprawnych (Dz. U. z 2017 r. poz. 1150,
+z późn. zm.), zwanej dalej „ustawą”.
+Podatnicy, którzy dokonali w miesiącu co najmniej trzech czynności cywilnoprawnych obejmujących umowę pożyczki lub
+umowę sprzedaży rzeczy ruchomych lub praw majątkowych, a ostatnia z tych czynności została dokonana przed upływem 14
+dni od dnia dokonania pierwszej z nich.
+Do 7 dnia miesiąca następującego po miesiącu, w którym powstał obowiązek podatkowy.
+Urząd skarbowy, przy pomocy którego wykonuje swoje zadania:
+- naczelnik urzędu skarbowego właściwy ze względu na siedzibę lub miejsce zamieszkania podatnika,
+- naczelnik urzędu skarbowego właściwy ze względu na siedzibę lub miejsce zamieszkania jednego z podmiotów gdy
+obowiązek zapłaty ciąży solidarnie na kilku podmiotach,
+- Naczelnik Trzeciego Urzędu Skarbowego Warszawa–Śródmieście, jeżeli nie można ustalić właściwości miejscowej organu
+podatkowego w powyższy sposób.
+A. MIEJSCE I CEL SKŁADANIA DEKLARACJI
+6. Urząd skarbowy, do którego jest adresowana deklaracja
+7. Cel złożenia deklaracji (zaznaczyć właściwy kwadrat):
+❑1. złożenie deklaracji
+❑2. korekta deklaracji
+1)
+B. DANE PODATNIKA
+* - dotyczy podatnika niebędącego osobą fizyczną
+** - dotyczy podatnika będącego osobą fizyczną
+B.1. DANE IDENTYFIKACYJNE
+8. Podmiot składający deklarację (zaznaczyć właściwy kwadrat):
+1. podmiot zobowiązany solidarnie do zapłaty podatku
+9. Rodzaj podatnika (zaznaczyć właściwy kwadrat):
+❑
+1. podatnik niebędący osobą fizyczną
+10. Nazwa pełna * / Nazwisko, pierwsze imię, data urodzenia **
+❑2. inny podmiot
+❑2. osoba fizyczna
+❑
+11. Nazwa skrócona * / Imię ojca, imię matki **
+B.2. ADRES SIEDZIBY * / AKTUALNY ADRES ZAMIESZKANIA **
+12. Kraj
+15. Gmina
+13. Województwo
+14. Powiat
+16. Ulica
+17. Nr domu
+19. Miejscowość
+18. Nr lokalu
+20. Kod pocztowy
+C. PRZEDMIOT OPODATKOWANIA I DANE O CZYNNOŚCIACH CYWILNOPRAWNYCH
+21. Przedmiot opodatkowania (zaznaczyć właściwe kwadraty):
+1. umowa
+2. zmiana umowy
+22. Miejsce położenia rzeczy lub miejsce wykonywania prawa majątkowego (zaznaczyć właściwe kwadraty):
+❑
+❑
+1. terytorium RP
+2. poza terytorium RP
+23. Miejsce dokonania czynności cywilnoprawnych (zaznaczyć właściwe kwadraty):
+❑
+❑
+❑1. terytorium RP
+❑2. poza terytorium RP
+PCC-4(1)
+1/3
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+24. Dni dokonania poszczególnych czynności cywilnoprawnych oraz zwięzłe określenie ich treści i przedmiotu.
+PCC-4(1)
+2/3
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+D. OBLICZENIE NALEŻNEGO PODATKU OD CZYNNOŚCI CYWILNOPRAWNYCH
+Rodzaj czynności
+cywilnoprawnych
+Stawki
+podatku
+a
+b
+Umowa sprzedaży rzeczy
+ruchomych lub praw
+majątkowych
+Obliczony należny podatek
+od czynności
+cywilnoprawnych
+(po zaokrągleniu do pełnych zł)
+Podstawa opodatkowania
+(po zaokrągleniu
+do pełnych zł)2)
+Liczba czynności
+cywilnoprawnych
+c
+d
+25.
+26.
+28.
+29.
+31.
+32.
+2%
+e
+27.
+zł
+1%
+zł
+30.
+zł
+Umowa pożyczki
+0,5%
+zł
+33.
+zł
+Należny podatek do zapłaty
+zł
+34.
+Należy wpisać sumę kwot z kol. e.
+zł
+E. INFORMACJA O ZAŁĄCZNIKACH
+3)
+35. Liczba dołączonych załączników PCC-4/A
+36. Liczba dołączonych załączników PCC-4/B
+└────┴────┘
+4)
+└────┴────┘
+F. PODPIS PODATNIKA ALBO OSÓB REPREZENTUJĄCYCH PODATNIKA
+F.1. PODPIS PODATNIKA
+37. Data wypełnienia (dzień-miesiąc-rok)
+38. Podpis podatnika
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+F.2. PODPISY OSÓB REPREZENTUJĄCYCH PODATNIKA
+39. Imię
+40. Nazwisko
+41. Data wypełnienia (dzień-miesiąc-rok)
+42. Podpis osoby reprezentującej podatnika
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+43. Imię
+44. Nazwisko
+45. Data wypełnienia (dzień-miesiąc-rok)
+46. Podpis osoby reprezentującej podatnika
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+Objaśnienia
+1) Zgodnie z przepisami Ordynacji podatkowej.
+2) Należy podać sumę podstaw opodatkowania poszczególnych czynności cywilnoprawnych określonych zgodnie z art. 6 ustawy, zaokrąglonych
+zgodnie z przepisami Ordynacji podatkowej.
+3) Należy wypełnić pole i złożyć załącznik(i) w przypadku gdy po stronie nabywcy występuje więcej niż jeden podmiot.
+4) Należy wypełnić pole i złożyć załącznik(i) w przypadku gdy:
+- podatnik nie ma siedziby ani miejsca zamieszkania na terytorium RP,
+- siedziba lub miejsce zamieszkania (gmina) podatnika na terytorium RP uległy zmianie w miesiącu, za który jest składana deklaracja.
+Pouczenia
+W przypadku niewpłacenia w obowiązującym terminie należnego podatku od czynności cywilnoprawnych z poz. 34 lub wpłacenia go w niepełnej
+wysokości niniejsza deklaracja stanowi podstawę do wystawienia tytułu wykonawczego zgodnie z przepisami o postępowaniu egzekucyjnym
+w administracji.
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie podatku na uszczuplenie grozi odpowiedzialność przewidziana w Kodeksie karnym
+skarbowym.
+PCC-4(1)
+3/3

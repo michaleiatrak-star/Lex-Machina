@@ -1,0 +1,1045 @@
+Warszawa, marzec 2022
+
+STREFA
+Instrukcja użytkownika
+
+Wersja
+
+2.1
+
+Data ostatniej wersji
+
+07.03.2022
+
+Zmiany w ostatniej
+wersji
+
+2.1 – aktualizacja wersji po zmianach rozwojowych
+
+Historia wersji
+
+1.0 – Utworzenie dokumentu
+1.1 – aktualizacja zarządzania użytkownikami
+1.2 – aktualizacja po uwagach klienta
+1.3 – poprawki edytorskie
+1.5 – aktualizacja wersji o bieżący zakres udostępnianych funkcjonalności
+1.6 – aktualizacja wersji o funkcjonalność składania sprawozdań rocznych dla usług
+1.7 – aktualizacja wersji o funkcjonalność składania sprawozdań rocznych dla usług
+1.8 – aktualizacja wersji o zmiany w zakresie wniosku
+o aktualizację danych
+1.9 – aktualizacja wersji w zakresie wniosku o wpis, wniosku o aktualizację danych,
+wniosku o skreślenie oraz sprawozdania P11
+2.0 – aktualizacja wersji po zmianach rozwojowych
+2.1 – aktualizacja wersji po zmianach rozwojowych
+
+Nazwa dokumentu
+
+Instrukcja użytkownika
+
+Opis dokumentu
+
+Instrukcja prezentująca funkcjonalności aplikacji STREFA dostępne dla
+przedstawicieli firm audytorskich
+
+Autor
+
+PANA
+
+Instrukcja użytkownika systemu STREFA | PANA
+
+2
+
+1
+
+WSTĘP ..................................................................................................................................................... 4
+
+2
+
+OGÓLNY OPIS SYSTEMU ........................................................................................................................... 4
+
+3
+
+OPIS FUNKCJONALNOŚCI DOSTĘPNYCH DLA UŻYTKOWNIKA SYSTEMU STREFA ....................................... 5
+3.1
+URUCHOMIENIE APLIKACJI ............................................................................................................................ 5
+3.1.1 Rejestracja ......................................................................................................................................... 9
+3.1.2 Logowanie ....................................................................................................................................... 14
+3.1.3 Odzyskiwanie hasła ......................................................................................................................... 15
+3.1.4 Zmiana hasła w systemie STREFA.................................................................................................... 15
+3.2
+OBSŁUGA FORMULARZY ............................................................................................................................. 16
+3.2.1 Złożenie wniosku o wpis na listę firm audytorskich ......................................................................... 19
+3.2.2 Złożenie wniosku o zmianę danych podlegających wpisowi na listę ............................................... 25
+3.2.3 Złożenie wniosku o skreślenie z listy firm audytorskich ................................................................... 28
+3.2.4 Złożenie formularza informacyjnego ............................................................................................... 32
+3.2.5 Korekta formularza informacyjnego ............................................................................................... 35
+3.3
+OBSŁUGA SPRAWOZDAŃ ROCZNYCH O USŁUGACH WYKONYWANYCH NA RZECZ JZP ORAZ SPRAWOZDAŃ ROCZNYCH O
+USŁUGACH WYKONYWANYCH NA RZECZ JEDNOSTEK INNYCH NIŻ JZP ................................................................................. 36
+3.3.1 Wypełnienie sprawozdania ............................................................................................................. 38
+3.3.2 Import sprawozdania ...................................................................................................................... 45
+
+Instrukcja użytkownika systemu STREFA | PANA
+
+3
+
+1
+
+Wstęp
+
+Instrukcja dla użytkownika Systemu STREFA będącego przedstawicielem firmy audytorskiej prezentuje
+dostępne dla niego funkcjonalności.
+
+2
+
+Ogólny opis systemu
+
+STREFA to system wspierający prace firm audytorskich oraz firm ubiegających się o wpis na listę firm
+audytorskich.
+W ramach prac w Systemie, w obecnej wersji systemu użytkownicy mogą realizować następujące
+zadania:
+•
+
+•
+
+Składać formularze:
+o Wniosek o wpis na listę,
+o Wniosek o zmianę danych podlegających wpisowi na listę,
+o Wniosek o skreślenie z listy,
+o Informacja o zawartych umowach ubezpieczenia odpowiedzialności cywilnej firmy
+audytorskiej;
+o Informacja o rozwiązaniu umowy o badanie sprawozdania finansowego;
+o Roczne rozliczenie opłat z tytułu nadzoru przekazanych przez firmę audytorską do
+Polskiej Agencji Nadzoru Audytowego;
+o Informacja o możliwości odmowy wydania opinii z badania ustawowego
+sprawozdania finansowego lub wydania negatywnej opinii lub wydania opinii z
+zastrzeżeniami;
+o Sprawozdanie roczne o usługach na rzecz JZP
+o Sprawozdanie roczne o usługach na rzecz jednostek innych niż JZP
+o Informacja o przychodach z tytułu usług atestacyjnych oraz usług pokrewnych
+wykonywanych zgodnie z krajowymi standardami wykonywania zawodu
+prognozowanych do osiągniecia w danym oraz następnym roku kalendarzowym
+o Informacja o publikacji sprawozdania z przejrzystości
+• Wysyłać pisma w sprawie złożonych formularzy;
+• Odbierać komunikaty przekazywane dla firm audytorskich przez Polską Agencję Nadzoru
+Audytowego dalej: „PANA”;
+Obsługiwać zakładki poszczególnych firm audytorskich.
+
+Instrukcja użytkownika systemu STREFA | PANA
+
+4
+
+3
+
+Opis funkcjonalności dostępnych dla użytkownika systemu STREFA
+
+3.1 Uruchomienie aplikacji
+Aplikacja dostępna jest pod adresem https://strefa.pana.gov.pl/. Jej uruchomienie jest możliwe
+wyłącznie po uprzednim zalogowaniu się za pomocą zdefiniowanego własnego loginu i hasła lub
+poprzez wykorzystanie danych logowania na stronie login.gov. W celu utworzenia konta w Systemie
+należy dokonać rejestracji.
+Po uruchomieniu aplikacji użytkownik zobaczy ekran powitalny, z którego będzie mógł przejść do
+dostępnych z jego uprawnieniami funkcjonalności Systemu.
+
+Ekran główny aplikacji składa się z trzech części:
+•
+•
+•
+
+Tablica główna, na której wyświetlane są informacje lub formularze lub wnioski składane do PANA,
+Górne menu, zawierające informacje o użytkowniku oraz menu Konto oraz
+Lewe menu, które zawiera funkcjonalności systemu STREFA umożliwiające użytkownikowi po
+stronie FA składanie wniosków i formularzy oraz korespondowanie z PANA.
+
+„Konto” znajdujące się w górnym menu umożliwia skorzystanie z dwóch funkcji: zmiany hasła poprzez
+przycisk „Hasło” oraz wylogowania poprzez przycisk „Wyloguj”.
+
+Instrukcja użytkownika systemu STREFA | PANA
+
+5
+
+Lewe menu to część systemu stanowiąca moduły, w których możliwe jest wykonywanie w Systemie
+działań wynikających z uprawnień użytkownika.
+
+Moja firma
+Moduł Moja firma zawiera wszystkie informacje o firmie audytorskiej, które zostały zatwierdzone
+przez PANA w procesie wpisu lub aktualizacji danych o FA.
+
+Instrukcja użytkownika systemu STREFA | PANA
+
+6
+
+Dane o firmie pogrupowane są w formie zakładek. Zakładki zawierają informacje o danych
+podstawowych firmy, informacje o właścicielach, wspólnikach oraz innych osobach zaangażowanych
+w działanie firmy, a także informacje dotyczące oddziałów, sieci i podmiotów powiązanych. Ponadto,
+zawarte są tam wymagane przepisami prawa formularze sprawozdawcze, które firma audytorska ma
+obowiązek złożyć do PANA, a także lista korespondencji wymienianej pomiędzy firmą audytorską
+a PANA.
+
+Formularze
+Moduł Formularze umożliwia składanie formularzy oraz zawiera listę formularzy już złożonych wraz ze
+wskazaniem ich aktualnego statusu.
+
+Statusy, jakie są widoczne po stronie użytkownika FA są następujące:
+•
+•
+•
+•
+
+W edycji, który to status wskazuje, że formularz jest w edycji po stronie użytkownika FA;
+Gotowy do podpisu, który to status wskazuje, że formularz został wypełniony i zatwierdzony
+oraz jest przygotowany do podpisu przed złożeniem w PANA;
+Złożony, który to status wskazuje, że formularz został wypełniony oraz podpisany przez osobę
+uprawnioną w FA, a następnie wysłany (złożony) w PANA;
+Zwrócony z weryfikacji formalnej, który to wskazuje, że formularz jest po stornie użytkownika
+FA i jest możliwy do poprawy po weryfikacji formalnej;
+
+Instrukcja użytkownika systemu STREFA | PANA
+
+7
+
+•
+•
+•
+•
+
+•
+
+•
+•
+
+Zwrócony z weryfikacji merytorycznej I, który to wskazuje, że formularz jest po stornie
+użytkownika FA i jest możliwy do poprawy po weryfikacji merytorycznej I;
+Zwrócony z weryfikacji merytorycznej II, który to wskazuje, że formularz jest po stornie
+użytkownika FA i jest możliwy do poprawy po weryfikacji merytorycznej II;
+Po weryfikacji formalnej – braki, który to wskazuje, że w formularzu zostały zidentyfikowane
+braki w weryfikacji formalnej (nie ma możliwości edycji takiego formularza);
+Po weryfikacji merytorycznej I – braki, który to wskazuje, że w formularzu zostały
+zidentyfikowane braki w weryfikacji merytorycznej I (nie ma możliwości edycji takiego
+formularza);
+Po weryfikacji merytorycznej II – braki, który to wskazuje, że w formularzu zostały
+zidentyfikowane braki w weryfikacji merytorycznej II (nie ma możliwości edycji takiego
+formularza);
+Decyzja wydana, który to wskazuje, że rozpatrywanie wniosku zostało zakończone
+Decyzja ostateczna, który to wskazuje, że wniosek został rozpatrzony i firma otrzymała decyzję
+poza systemem STREFA
+
+Ponadto, w formularzach możliwe jest:
+•
+
+•
+•
+•
+
+Edytowanie formularza, które jest możliwe na etapie wypełniania formularza przez firmę
+audytorską lub po zwrocie formularza ze strony PANA celem uzupełnienia formularza
+o dodatkowe informacje lub korektę błędnych informacji;
+Usunięcie formularza, które jest możliwe do momentu zatwierdzenia formularza do podpisu
+(do zakończenia edytowania formularza w FA);
+Podgląd formularza (widok), który jest dostępny od momentu zatwierdzenia formularza do
+podpisu;
+Korekta formularza, która jest możliwa po zakończeniu obiegu formularza.
+
+Instrukcja użytkownika systemu STREFA | PANA
+
+8
+
+Wyloguj
+Opcja wylogowania z Systemu jest dostępna po lewej stronie menu użytkownika.
+
+Po naciśnięciu na ten przycisk, użytkownik jest automatycznie wylogowywany (system nie zadaje
+dodatkowych pytań użytkownikowi celem potwierdzenia wylogowania z systemu STREFA).
+
+3.1.1 Rejestracja
+Rejestracja użytkownika odbywa się poprzez wypełnienie danych formularza rejestracyjnego
+wywołanego przyciskiem „Rejestracja” dostępnym po uruchomieniu adresu URL.
+Przyszły użytkownik systemu STREFA powinien dysponować bezpiecznym kwalifikowanym podpisem
+elektronicznym albo podpisem zaufanym.
+
+Mając uruchomiony formularz rejestracji w pierwszym kroku należy podać dane użytkownika tj.
+•
+•
+•
+
+Login,
+Imię,
+Nazwisko,
+
+Instrukcja użytkownika systemu STREFA | PANA
+
+9
+
+•
+•
+
+Email,
+Hasło,
+
+a następnie wyszukać firmę, którą będzie reprezentował użytkownik poprzez kliknięcie w przycisk
+„Wybierz/zmień organizację”. Należy pamiętać, żeby podczas potwierdzania hasła podać to samo
+hasło, które zostało wpisane do pola „Nowe hasło”. Pod hasłem System podpowiada poziom jakości
+podawanego hasła, aczkolwiek System nie wymusza użycia konkretnych znaków, a także nie zabrania
+określonych sekwencji znaków użytych do utworzenia hasła.
+
+Wyszukanie firmy możliwe jest poprzez wprowadzenie jednego z trzech następujących parametrów:
+•
+•
+•
+
+KRS
+NIP
+REGON
+
+Przed wprowadzeniem jednego z wybranych parametrów, użytkownik musi zaznaczyć, po którym
+parametrze System ma wyszukać dane, a następnie kliknąć przycisk „Szukaj”. Po wykonaniu tej akcji
+System sam uzupełni dane organizacji reprezentowanej przez danego użytkownika.
+
+Instrukcja użytkownika systemu STREFA | PANA
+
+10
+
+Mając wypełnione dane organizacji należy kliknąć przycisk „Wybierz”. Krok ten przywróci użytkownika
+do ekranu z danymi rejestracyjnymi. Kolejnym krokiem podczas rejestracji jest dołączenie dokumentu
+uprawniającego użytkownika do założenia konta w Systemie w celu reprezentacji firmy. Takim
+dokumentem może być wyciąg KRS albo inny dokument, który poświadcza istnienie danej jednostki
+(np. CEIDG w przypadku jednoosobowej działalności gospodarczej, a w przypadku, gdy FA reprezentuje
+przedstawiciel, powinien być dołączony dokument upoważnienia. Upoważnienie dla przedstawiciela
+firmy audytorskiej powinno zostać sporządzone w formie dokumentu elektronicznego i być podpisane
+bezpiecznym kwalifikowanym podpisem elektronicznym albo podpisem zaufanym przez osoby
+uprawnione do reprezentacji firmy audytorskiej. Niedołączenie tych dokumentów będzie się wiązać
+z brakiem możliwości rejestracji użytkownika w Systemie. Ponadto w przypadku podania lub załączenia
+dokumentów niezgodnie poświadczających reprezentację podmiotu, rejestracja zostanie odrzucona
+przez pracownika PANA weryfikującego rejestrację.
+W przypadku rejestracji użytkownika firmy audytorskiej bez ustanowienia przedstawiciela, użytkownik
+powinien załączyć oświadczenie potwierdzające adres mailowy. Oświadczenie powinno zostać
+sporządzone w formie dokumentu elektronicznego i być podpisane bezpiecznym kwalifikowanym
+podpisem elektronicznym albo podpisem zaufanym.
+Firma audytorska odpowiada za odwołanie upoważnienia, które skutkować będzie usunięciem konta
+użytkownika z systemu przez pracownika PANA.
+Odwołanie upoważnienia należy przesłać na adres: strefa@pana.gov.pl.
+
+Instrukcja użytkownika systemu STREFA | PANA
+
+11
+
+W ostatnim kroku należy potwierdzić zapoznanie się z regulaminem Systemu STREFA oraz klauzulą
+RODO (wraz ze wskazaniem miejsca, gdzie informacje o RODO zostały opublikowane), a następnie
+kliknąć
+w przycisk „Zarejestruj”.
+Po wykonaniu tego kroku System poinformuje użytkownika o wysłaniu maila z linkiem aktywacyjnym.
+
+Po otrzymaniu maila należy kliknąć w zawarty w nim link.
+
+Instrukcja użytkownika systemu STREFA | PANA
+
+12
+
+Kliknięcie w link potwierdzi dane rejestracyjne użytkownika. W tym przypadku System wyświetli
+informację dla użytkownika o aktywacji jego konta w Systemie.
+
+Po wykonaniu powyższej procedury, użytkownik musi poczekać na zweryfikowanie rejestracji
+i w przypadku pozytywnej weryfikacji przez pracownika PANA, nadanie przez niego uprawnień w
+Systemie oraz aktywację danego użytkownika w celu umożliwienia logowania.
+Po zrealizowaniu powyższych działań w Systemie, użytkownik otrzymuje maila o następującej treści:
+
+Od tego momentu, użytkownik może już aktywnie korzystać z systemu STREFA w imieniu
+reprezentowanej przez siebie organizacji.
+
+Jeżeli użytkownik nie dokona aktywacji konta zostanie ono skasowane po upływie 7 dni.
+
+Instrukcja użytkownika systemu STREFA | PANA
+
+13
+
+3.1.2 Logowanie
+Logowanie do Systemu odbywa się poprzez podanie loginu oraz hasła a następnie kliknięciu w przycisk
+„Zaloguj”.
+
+Innym sposobem logowania jest skorzystanie z serwisu login.gov.pl.
+Po naciśnięciu na ten przycisk, użytkownik jest przekierowany na stronę login.gov.pl.
+
+Dalsze logowanie jest realizowane poprzez powiązanie np. profilu zaufanego z danym kontem
+użytkownika.
+
+Instrukcja użytkownika systemu STREFA | PANA
+
+14
+
+3.1.3 Odzyskiwanie hasła
+W przypadku potrzeby zmiany hasła lub przypomnienia loginu użytkownik ma taką możliwość poprzez
+kliknięcie w przycisk „Odzyskaj hasło”.
+
+Po wykonaniu tej akcji pojawi się okno do podania adresu email, który został użyty do rejestracji konta
+użytkownika, do którego System ma podać login lub jednocześnie adresu email i loginu, do którego ma
+wywołać akcję resetu hasła.
+
+W przypadku odzyskiwania loginu użytkownik dostanie wiadomość ze wskazaniem adresu email oraz
+listą loginów przypisanych do danego maila.
+W przypadku odzyskiwania hasła użytkownik otrzyma na podany adres email link, który umożliwi
+podanie nowego hasła.
+
+3.1.4 Zmiana hasła w systemie STREFA
+
+Instrukcja użytkownika systemu STREFA | PANA
+
+15
+
+W przypadku potrzeby zmiany hasła w Systemie należy skorzystać z opcji „Konto” w górnym menu,
+a następnie przycisku „Hasło”
+
+Po wykonaniu tej czynności użytkownikowi otworzy się strona zmiany hasła.
+
+Użytkownik musi wypełnić wszystkie pola dotyczące aktualnego i nowego hasła oraz potwierdzić nowe
+hasło. Po zapisaniu nowych danych System wyświetli komunikat „Hasło zostało zmienione!”. Działanie
+Systemu jest prawidłowe.
+
+3.2 Obsługa Formularzy
+
+Instrukcja użytkownika systemu STREFA | PANA
+
+16
+
+Użytkownik ma możliwość złożenia formularzy informacyjnych. W celu uruchomienia wybranego
+formularza należy w pierwszym kroku kliknąć w przycisk „Formularze” znajdujący się na pasku narzędzi
+po lewej stronie ekranu.
+
+Po wykonaniu tej akcji, na ekranie wyświetli się lista złożonych formularzy przez firmę audytorską (na
+początku lista ta będzie pusta) oraz przycisk „Utwórz formularz” przekierowujący do listy dostępnych
+formularzy.
+
+W celu uruchomienia formularza należy kliknąć w wybrany kafelek.
+
+Instrukcja użytkownika systemu STREFA | PANA
+
+17
+
+W obecnej chwili dla firmy audytorskiej dostępne są do złożenia następujące formularze:
+•
+•
+•
+•
+•
+•
+•
+•
+•
+
+•
+•
+
+Wniosek o wpis na listę firm audytorskich;
+Wniosek o skreślenie z listy firm audytorskich;
+Wniosek o zmianę danych podlegających wpisowi na listę;
+Informacja o zawartych umowach ubezpieczenia odpowiedzialności cywilnej firmy
+audytorskiej;
+Informacja o rozwiązaniu umowy o badanie sprawozdania finansowego;
+Informacja o publikacji sprawozdania z przejrzystości;
+Roczne rozliczenie opłat z tytułu nadzoru przekazanych przez firmę audytorską do PANA;
+Informacja o możliwości odmowy wydania opinii z badania ustawowego sprawozdania
+finansowego lub wydania negatywnej opinii lub wydania opinii z zastrzeżeniami;
+Informacja o przychodach z tytułu usług atestacyjnych oraz usług pokrewnych wykonywanych
+zgodnie z krajowymi standardami wykonywania zawodu prognozowanych do osiągniecia w
+danym oraz następnym roku kalendarzowym;
+Sprawozdanie roczne o usługach na rzecz jzp;
+Sprawozdanie roczne o usługach na rzecz jednostek innych niż jzp.
+
+Po wybraniu odpowiedniego formularza, zostanie on uruchomiony i będzie można go wypełnić
+wymaganymi danymi, a następnie podpisać podpisem osobistym, zaufanym (za pomocą profilu
+zaufanego) lub kwalifikowanym podpisem elektronicznym (aplikacja Szafir). Formularz podpisuje
+osoba uprawniona do reprezentowania firmy audytorskiej.
+Przed podpisaniem, formularz jest oznaczony statusem „Gotowy do podpisu”. Status ten jest
+zachowany do momentu, kiedy użytkownik po stronie FA nie naciśnie klawisz „Wyślij”, kiedy dany
+formularz jest przekazywany do PANA, zaś status jest zmieniany na „Złożony”.
+
+Instrukcja użytkownika systemu STREFA | PANA
+
+18
+
+Uwaga: Użytkownik firmy ubiegającej się o wpis na listę firm audytorskich, po zalogowaniu do
+Systemu ma dostępny wyłącznie wniosek o wpis na listę firm audytorskich.
+
+3.2.1 Złożenie wniosku o wpis na listę firm audytorskich
+Po uruchomieniu formularza wniosku o wpis na listę firm audytorskich, będzie on automatycznie
+wypełniony podstawowymi danymi o firmie, dane pobierane są z bazy GUS, natomiast pozostałe dane
+użytkownik musi wypełnić ręcznie. Podczas wypełniania formularza, System pilnuje poprawności
+wprowadzanych danych np. e-mail, numer telefonu, adres strony internetowej.
+Podczas wypełniania formularza, w każdej sekcji odblokowane będą pola obowiązkowe do
+wypełnienia. Jeśli użytkownik uzna, że dana sekcja go nie dotyczy, ma możliwość zaznaczenia opcji „Nie
+dotyczy”. Skorzystanie z tej opcji spowoduje ukrycie pól w danej sekcji.
+
+Instrukcja użytkownika systemu STREFA | PANA
+
+19
+
+Jeśli użytkownik nie skorzysta z opcji „Nie dotyczy”, będzie musiał wypełnić wszystkie pola oznaczone
+czerwoną belką.
+Uwaga: Część danych będzie automatycznie uzupełniana na podstawie wprowadzonego numeru
+biegłego rewidenta lub numeru firmy audytorskiej, znajdujących się w Systemie.
+
+Wniosek o wpis wymaga załączenia oświadczenia o zdolności do prowadzenia działalności (Pierwsza
+pozycja w sekcji „Uzasadnienie”). Szablon oświadczenia można pobrać w zakładce „Załącznik 1”.
+
+Oświadczenie można wypełnić w Systemie przed pobraniem lub poza Systemem. Wypełnione
+oświadczenie należy podpisać (podpisem zaufanym, osobistym lub kwalifikowanym podpisem
+elektronicznym)
+i
+dodać
+w formie pliku jako załącznik do wniosku (Pierwsza pozycja w sekcji „Uzasadnienie”). Oświadczenie
+podpisują członkowie zarządu, a w przypadku braku zarządu, właściciele lub wspólnicy. Ponadto firma
+ubiegająca się o wpis na listę, do wniosku powinna dołączyć pozostałe dokumenty wymienione w sekcji
+„Informacja dla Wnioskodawcy”. Zamiast dokumentów potwierdzających dane, o których mowa w art.
+57 ust. 2 pkt 5, 6, 8, 9 i 12 ustawy można dołączyć oświadczenie o zgodności tych danych ze stanem
+faktycznym i prawnym, podpisane zgodnie z zasadami reprezentacji wnioskodawcy lub przez jego
+pełnomocnika.
+Po wypełnieniu formularza możliwe jest jego zatwierdzenie przyciskiem „Zatwierdź”.
+
+Instrukcja użytkownika systemu STREFA | PANA
+
+20
+
+Po wykonaniu tego kroku, System poprosi o potwierdzenie wykonywanej czynności.
+
+Zatwierdzony formularz będzie gotowy do podpisu. Podpis można złożyć w zakładce „Podpis”.
+W celu podpisania wniosku należy kliknąć w przycisk „Podpisz”. Na tym etapie użytkownik może
+również pobrać dokument.
+
+Instrukcja użytkownika systemu STREFA | PANA
+
+21
+
+Po wybraniu opcji „Podpisz” System poprosi o wybranie sposobu podpisu dokumentu. W tym celu
+należy kliknąć na kafelek z typem podpisu, który ma zostać zastosowany. Użytkownik może podpisać
+dokument
+podpisem osobistym, zaufanym (za pomocą profilu zaufanego) lub kwalifikowanym podpisem
+elektronicznym (aplikacja Szafir).
+Formularz podpisuje osoba uprawniona do reprezentowania firmy audytorskiej.
+Podczas podpisywania jedną z niżej wskazanych metod, użytkownik postępuje zgodnie ze wskazaniami
+przekazywanymi przez aplikację Szafir lub stronę profilu zaufanego.
+
+Po złożeniu podpisu, w zakładce zostanie odłożona informacja o podpisującym oraz dacie i godzinie
+złożenia podpisu oraz aktywny będzie przycisk „Wyślij”.
+
+Instrukcja użytkownika systemu STREFA | PANA
+
+22
+
+Po skorzystaniu z opcji „Wyślij”, formularz zmieni status na „Złożony”. Na adres e-mail użytkownika
+zostanie wysłane urzędowe poświadczenie odbioru (UPO).
+Wnioskowi automatycznie zostanie nadany numer sprawy (np. DP.4010.XX.2021.S)i będzie podlegał
+weryfikacji przez pracownika PANA.
+Weryfikacja wniosku realizowana jest w 3 etapach.
+W przypadku pojawienia się uwag do formularza podczas jego weryfikacji przez pracownika PANA,
+użytkownik otrzyma pismo z listą zidentyfikowanych błędów. Pismo zostanie wysłane do firmy poza
+systemem STREFA.
+Jednocześnie status wysłanego formularza zmieni się na jeden z poniższych (zależności od etapu
+weryfikacji):
+•
+•
+•
+
+„Po weryfikacji formalnej – braki”,
+„Po weryfikacji merytorycznej I– braki”,
+„Po weryfikacji merytorycznej II – braki”,
+
+a w Systemie pojawi się wniosek, którego numer sprawy będzie zawierał rozwinięcie (np.
+DP.4010.XX.2021.S.1). Wniosek przyjmie jeden z poniższych statusów (w zależności od etapu
+weryfikacji), który będzie możliwy do poprawy zgodnie z otrzymaną listą braków:
+•
+•
+•
+
+„Zwrócony z weryfikacji formalnej”
+„Zwrócony z weryfikacji merytorycznej I”
+„Zwrócony z weryfikacji merytorycznej II”
+
+Instrukcja użytkownika systemu STREFA | PANA
+
+23
+
+W zwróconym do poprawy formularzu możliwe do edycji będą wyłącznie pola uznane za błędne
+podczas weryfikacji. Takie pola będą podświetlone na żółto.
+
+Po wprowadzeniu odpowiednich zmian możliwe jest zatwierdzenie formularza, podpisanie i jego
+ponowne złożenie.
+Uwaga: Jeśli wniosek w pierwszym etapie weryfikacji nie zostanie poprawiony zgodnie z otrzymaną
+listą błędów, możliwe jest przerwanie jego procedowania. W takim przypadku wniosek otrzyma status
+„Pozostawiony bez rozpoznania”, a wnioskodawca otrzyma pismo o pozostawieniu wniosku bez
+rozpoznania poza systemem STREFA.
+Wniosek, który przeszedł przez wszystkie etapy weryfikacji otrzymuje decyzję o wpisie firmy
+audytorskiej na listę lub odmowie wpisu firmy. Status takiego wniosku zmienia się na „Decyzja
+wydana”. Po uostatecznieniu wydanej decyzji status wniosku zmienia się na „Decyzja ostateczna”.
+Po wpisie firmy na listę firm audytorskich, użytkownik będzie miał możliwość składania pozostałych
+formularzy.
+
+Instrukcja użytkownika systemu STREFA | PANA
+
+24
+
+3.2.2 Złożenie wniosku o zmianę danych podlegających wpisowi na listę
+Po uruchomieniu formularza wniosku, wszystkie dane o organizacji są uzupełnione w formularzu
+zgodnie z aktualnym stanem danych w Systemie. Wypełniając formularz użytkownik może zmienić
+dowolne dane (za wyjątkiem przydzielonego numeru wpisu na listę firm audytorskich), dodać nowe
+oraz wypełnić pola obowiązkowe (oznaczone czerwoną belką).
+Po wypełnieniu formularza możliwe jest jego zatwierdzenie przyciskiem „Zatwierdź”.
+
+Po wykonaniu tego kroku, System poprosi o potwierdzenie wykonywanej akcji.
+
+Zatwierdzony formularz będzie gotowy do podpisu. Podpis można złożyć w zakładce „Podpis”.
+W celu podpisania formularza należy kliknąć w przycisk „Podpisz”. Na tym etapie użytkownik może
+również pobrać dokument.
+
+Instrukcja użytkownika systemu STREFA | PANA
+
+25
+
+Po wybraniu opcji „Podpisz” System poprosi o wybranie sposobu podpisu dokumentu. W tym celu
+należy kliknąć na kafelek z typem podpisu, który ma zostać zastosowany. Użytkownik może podpisać
+dokument podpisem osobistym, zaufanym (za pomocą profilu zaufanego) lub kwalifikowanym
+podpisem elektronicznym (aplikacja Szafir).
+Formularz podpisuje osoba uprawniona do reprezentowania firmy audytorskiej.
+Podczas podpisywania jedną z niżej wskazanych metod, użytkownik postępuje zgodnie ze wskazaniami
+przekazywanymi przez aplikację Szafir lub stronę profilu zaufanego.
+
+Po złożeniu podpisu, w zakładce zostanie odłożona informacja o podpisującym oraz dacie i godzinie
+złożenia podpisu oraz aktywny będzie przycisk „Wyślij”. Po skorzystaniu z tej opcji, formularz zmieni
+status na „Złożony”.
+
+Instrukcja użytkownika systemu STREFA | PANA
+
+26
+
+Jednocześnie po wysłaniu wniosku użytkownik otrzyma urzędowe poświadczenie odbioru (UPO). UPO
+jak i cała korespondencja otrzymywana/wysyłana w ramach złożonego wniosku dostępna jest
+w zakładce „Korespondencja”. Złożony wniosek (tak jak i inne formularze, dostępny będzie w zakładce
+„Formularze”).
+
+Użytkownik może pobrać pismo poprzez kliknięcie w przycisk „Szczegóły”, a następnie w nazwę pliku.
+
+W przypadku pojawienia się uwag do formularza podczas jego weryfikacji przez pracownika PANA,
+użytkownik otrzyma na adres mailowy podany podczas rejestracji konta użytkownika, pismo z
+wykazem informacji do uzupełnienia.
+
+Instrukcja użytkownika systemu STREFA | PANA
+
+27
+
+Jednocześnie status wysłanego formularza zmieni się na „Po weryfikacji merytorycznej II- braki”.
+
+Po otrzymaniu maila z informacją o piśmie użytkownik musi zalogować się do Systemu i zapoznać z
+jego treścią. Pismo dostępne jest w zakładce korespondencja. Po zapoznaniu się z uwagami można
+przejść do edycji formularza. W zwróconym do poprawy formularzu możliwe do edycji będą wyłącznie
+pola uznane za błędne podczas weryfikacji. Takie pola będą podświetlone na żółto.
+
+Po wprowadzeniu odpowiednich zmian możliwe jest zatwierdzenie formularza, podpisanie i jego
+ponowne złożenie.
+
+3.2.3 Złożenie wniosku o skreślenie z listy firm audytorskich
+
+Instrukcja użytkownika systemu STREFA | PANA
+
+28
+
+Po uruchomieniu formularza wniosku o skreślenie z listy firm audytorskich, będzie on automatycznie
+wypełniony podstawowymi danymi o firmie natomiast pozostałe dane użytkownik musi wypełnić
+ręcznie. Podczas wypełniania formularza, System pilnuje poprawności wprowadzanych danych np. email, numer telefonu.
+Po wypełnieniu formularza oraz załączeniu wymaganej dokumentacji, możliwe jest jego zatwierdzenie
+przyciskiem „Zatwierdź”.
+
+Po wykonaniu tego kroku, System poprosi o potwierdzenie wykonywanej akcji.
+
+Zatwierdzony formularz będzie gotowy do podpisu. Podpis można złożyć w zakładce „Podpis”.
+W celu podpisania wniosku należy kliknąć w przycisk „Podpisz”. Na tym etapie użytkownik może
+również pobrać dokument.
+
+Instrukcja użytkownika systemu STREFA | PANA
+
+29
+
+Po wybraniu opcji „Podpisz” System poprosi o wybranie sposobu podpisu dokumentu. W tym celu
+należy kliknąć na kafelek z typem podpisu, który ma zostać zastosowany. Użytkownik może podpisać
+dokument
+podpisem osobistym, zaufanym (za pomocą profilu zaufanego) lub kwalifikowanym podpisem
+elektronicznym (aplikacja Szafir).
+Formularz podpisuje osoba uprawniona do reprezentowania firmy audytorskiej.
+Podczas podpisywania jedną z niżej wskazanych metod, użytkownik postępuje zgodnie ze wskazaniami
+przekazywanymi przez aplikację Szafir lub stronę profilu zaufanego.
+
+Po złożeniu podpisu, w zakładce zostanie odłożona informacja o podpisującym oraz dacie i godzinie
+złożenia podpisu oraz aktywny będzie przycisk „Wyślij”.
+
+Instrukcja użytkownika systemu STREFA | PANA
+
+30
+
+Po skorzystaniu z opcji „Wyślij”, formularz zmieni status na „Złożony” i będzie podlegał weryfikacji
+przez pracownika PANA. Na adres e-mail użytkownika zostanie wysłane urzędowe poświadczenie
+odbioru (UPO).Wnioskowi automatycznie zostanie nadany numer sprawy (np. DP.4010.XX.2021.S)
+Weryfikacja wniosku realizowana jest w 3 etapach.
+W przypadku pojawienia się uwag do formularza podczas jego weryfikacji przez pracownika PANA,
+użytkownik otrzyma pismo poza systemem STREFA z listę zidentyfikowanych błędów.
+Jednocześnie status wysłanego formularza zmieni się na jeden z poniższych (w zależności od etapu
+weryfikacji):
+•
+•
+•
+
+„Po weryfikacji formalnej – braki”,
+„Po weryfikacji merytorycznej I– braki”,
+„Po weryfikacji merytorycznej II – braki”,
+
+a w Systemie pojawi się wniosek, którego numer sprawy będzie zawierał rozwinięcie
+(np. DP.4010.XX.2021.S.1). Wniosek przyjmie z jeden z poniższych statusów (w zależności od etapu
+weryfikacji), który będzie możliwy do poprawy zgodnie z otrzymaną listą błędów:
+•
+•
+•
+
+„Zwrócony z weryfikacji formalnej”,
+„Zwrócony z weryfikacji merytorycznej I” ,
+„Zwrócony z weryfikacji merytorycznej II”,
+
+Instrukcja użytkownika systemu STREFA | PANA
+
+31
+
+W zwróconym do poprawy formularzu możliwe do edycji będą wyłącznie pola uznane za błędne
+podczas weryfikacji. Takie pola będą podświetlone na żółto.
+
+Po wprowadzeniu odpowiednich zmian możliwe jest zatwierdzenie formularza, podpisanie i jego
+ponowne złożenie.
+Wniosek, który przeszedł przez wszystkie etapy weryfikacji otrzymuje decyzję o skreśleniu firmy z listy
+firm audytorskich. Status takiego wniosku zmienia się na „Decyzja wydana”. Po uostatecznieniu
+wydanej decyzji status wniosku zmienia się na „Decyzja ostateczna”. Po skreśleniu firmy z listy firm
+audytorskich, użytkownik nie będzie miał możliwość składania pozostałych formularzy.
+
+3.2.4 Złożenie formularza informacyjnego
+Po uruchomieniu jednego z formularzy informacyjnych tj.:
+•
+•
+•
+
+Informacja o zawartych umowach ubezpieczenia odpowiedzialności cywilnej firmy audytorskiej,
+Informacja o rozwiązaniu umowy o badanie sprawozdania finansowego,
+Roczne rozliczenie opłat z tytułu nadzoru przekazywanych przez firmę audytorską do PANA,
+
+Instrukcja użytkownika systemu STREFA | PANA
+
+32
+
+•
+•
+
+•
+
+Informacja o możliwości odmowy wydania opinii z badania ustawowego sprawozdania
+finansowego lub wydania negatywnej opinii lub wydania opinii z zastrzeżeniami,
+Informacja o przychodach z tytułu usług atestacyjnych oraz usług pokrewnych wykonywanych
+zgodnie z krajowymi standardami wykonywania zawodu prognozowanych do osiągniecia w danym
+oraz następnym roku kalendarzowym,
+Informacja o publikacji sprawozdania z przejrzystości.
+
+użytkownik musi wypełnić co najmniej pola obowiązkowe oraz te, które dotyczą jego organizacji. Część
+danych w każdym wniosku będzie wypełniona przez System.
+Pola obowiązkowe w każdym formularzu są zaznaczone czerwoną belką
+
+Po wypełnieniu formularza możliwe jest jego zatwierdzenie przyciskiem „Zatwierdź”.
+
+Po wykonaniu tego kroku, System poprosi o potwierdzenie wykonania akcji.
+
+Instrukcja użytkownika systemu STREFA | PANA
+
+33
+
+Zatwierdzony formularz będzie gotowy do podpisu. Podpis można złożyć w zakładce „Podpis”.
+W celu podpisania wniosku należy kliknąć w przycisk „Podpisz”. Na tym etapie użytkownik może
+również pobrać dokument.
+
+Po wybraniu opcji „Podpisz” System poprosi o wybranie sposobu podpisu dokumentu. W tym celu
+należy kliknąć na kafelek z typem podpisu, który ma zostać zastosowany. Użytkownik może podpisać
+dokument podpisem osobistym, zaufanym (za pomocą profilu zaufanego) lub kwalifikowanym
+podpisem elektronicznym (aplikacja Szafir).
+Formularz podpisuje osoba uprawniona do reprezentowania firmy audytorskiej.
+Podczas podpisywania jedną w niżej wskazanych metod, użytkownik postępuje zgodnie ze
+wskazaniami przekazywanymi przez aplikację Szafir lub stronę profilu zaufanego.
+
+Instrukcja użytkownika systemu STREFA | PANA
+
+34
+
+Po złożeniu podpisu, w zakładce zostanie odłożona informacja o podpisującym oraz dacie i godzinie
+złożenia podpisu.
+
+Jednocześnie po podpisaniu i wysłaniu wniosku użytkownik otrzyma urzędowe poświadczenie odbioru
+(UPO). UPO jak i cała korespondencja otrzymywana/wysyłana w ramach złożonego wniosku dostępna
+jest w zakładce „Korespondencja”. Złożony wniosek (tak jak i inne formularze, dostępny będzie
+w zakładce „Formularze”).
+
+Użytkownik może pobrać pismo poprzez kliknięcie w przycisk „Szczegóły”.
+
+3.2.5 Korekta formularza informacyjnego
+Złożone formularze informacyjne mogą podlegać korekcie. W przypadku potrzeby skorygowania
+informacji należy skorzystać z opcji „Korekta” przypisanej do złożonego formularza.
+
+Instrukcja użytkownika systemu STREFA | PANA
+
+35
+
+Po wykonaniu tego kroku utworzy się nowy formularz z wypełnionymi danymi, które będzie można
+odpowiednio skorygować. Po dokonanej korekcie danych należy zatwierdzić formularz. Po wykonaniu
+tego kroku, System poprosi o potwierdzenie wykonania akcji.
+
+Zatwierdzony formularz należy podpisać i wysłać do PANA. Mechanizm podpisywania formularzy został
+opisany w rozdziale 3.2.1.
+
+3.3 Obsługa sprawozdań rocznych o usługach wykonywanych na rzecz JZP
+oraz sprawozdań rocznych o usługach wykonywanych na rzecz jednostek
+innych niż JZP
+Sprawozdanie roczne jest składane za pomocą systemu STREFA, zgodnie ze wzorem formularzy
+sprawozdawczych o przychodach firmy audytorskiej oraz usługach wykonanych przez nią w
+poprzednim roku kalendarzowym na rzecz: jednostek JZP, oraz na rzecz jednostek innych niż JZP.
+Sprawozdania można złożyć w systemie STREFA poprzez import pliku Excel lub poprzez ręczne
+wypełnienie wybranego typu formularza.
+W celu uruchomienia wybranego formularza należy w pierwszym kroku kliknąć w przycisk
+„Formularze” znajdujący się na pasku narzędzi po lewej stronie ekranu.
+
+Instrukcja użytkownika systemu STREFA | PANA
+
+36
+
+Po wykonaniu tej akcji, na ekranie wyświetli się lista złożonych formularzy przez firmę audytorską (na
+początku lista ta będzie pusta) oraz przycisk „Utwórz formularz” przekierowujący do listy dostępnych
+formularzy.
+
+W celu uruchomienia formularza należy kliknąć w wybrany kafelek.
+
+Instrukcja użytkownika systemu STREFA | PANA
+
+37
+
+Mamy do wyboru dwa kafelki:
+•
+•
+
+Sprawozdania roczne o usługach na rzecz JZP;
+Sprawozdania roczne o usługach na rzecz jednostek innych niż JZP.
+
+Po wyborze jednego z dwóch wymienionych kafelków, użytkownik będzie musiał wybrać sposób
+wypełnienia sprawozdania:
+
+Przy wyborze „Wypełnienie sprawozdania” system STREFA uruchamia formularz interaktywny, który
+należy wypełnić.
+Przy wyborze „Import sprawozdania” możliwe jest wprowadzenie danych do systemu STREFA poprzez
+import formularza w postaci pliku Excel pobranego ze strony PANA i wypełnionego przez użytkownika.
+
+3.3.1 Wypełnienie sprawozdania
+W przypadku wybrania opcji „Wypełnienie sprawozdania” w pierwszym kroku należy w zakładce
+„Nagłówek” wprowadzić informację za jaki rok składane jest sprawozdanie. Dane identyfikacyjne firmy
+audytorskiej wprowadzane są automatycznie przez system STREFA.
+
+W dalszej części instrukcji, omówiony zostanie sposób wypełniania poszczególnych części formularza.
+
+Instrukcja użytkownika systemu STREFA | PANA
+
+38
+
+W celu wypełnienia formularza najpierw przechodzimy do części Sprawozdanie cz. C1-C3
+Sprawozdanie (wszystkie części) tworzy się dodając w częściach odpowiednio od C1 do C3 kolejne
+wiersze i wprowadzając dane o usługach. W celu dodania nowego wiersza sprawozdania należy kliknąć
+w przycisk „+Dodaj” (oznaczony czerwoną ramką na kolejnym rysunku).
+
+Po naciśnięciu na przycisk „+ Dodaj”, system otworzy okienko do wprowadzania danych:
+
+System oznacza pola obligatoryjne (pola dla których wymagane jest wprowadzenie danych). Do
+momentu, do którego wymagane dane nie zostaną poprawnie wprowadzone, system uniemożliwia
+zapisanie wiersza - przycisk „Zapisz” jest nieaktywny.
+Pola do wypełnienia mogą być polami tekstowymi, do których ręcznie są wprowadzane informacje, zaś
+część posiada listy z elementami do wyboru.
+W przypadku wskazania osoby wykonującej usługę, w pierwszej kolejności należy wprowadzić do
+systemu numer biegłego rewidenta, na podstawie którego system sam uzupełni dane dotyczące
+imienia i nazwiska biegłego rewidenta.
+
+Instrukcja użytkownika systemu STREFA | PANA
+
+39
+
+Uwaga: Od 2021 roku, w przypadku wykonywania usługi przez wielu biegłych rewidentów, możliwe
+jest skorzystanie z opcji „Dodaj”, która umożliwia wprowadzane danych kolejnych biegłych
+rewidentów.
+Po uzupełnieniu danej formatki i jej zapisaniu, tabela w sprawozdaniu zostanie uzupełniona
+wymaganymi danymi:
+
+Na danym rysunku można też zauważyć, że część zakładek posiada „czerwoną kropkę”, zaś sam
+przycisk „Zatwierdź” nie jest aktywny:
+
+Czerwone kropki oznaczają w tym przypadku, że sprawozdanie posiada jeszcze punkty oraz elementy
+wymagające uzupełnienia i do momentu, kiedy te braki nie zostaną uzupełnione w poprawny sposób,
+system uniemożliwi zatwierdzenie sprawozdania przez użytkownika. W przypadku, jeżeli jakiś wiersz
+wymaga całkowitego usunięcia, możliwe jest jego usunięcie poprzez naciśnięcie przycisku z rysunkiem
+kosza (czerwony przycisk), zaś naciśnięcie niebieskiego przycisku z rysunkiem ołówka uruchamia
+ponowną edycję danej pozycji.
+
+Dane kontaktowe
+W części dotyczącej „Danych Kontaktowych”, konieczne jest uzupełnienie danych osoby kontaktowej,
+a mianowicie imienia i nazwiska, telefonu oraz adresu e-mail. System umożliwia wprowadzenie kliku
+
+Instrukcja użytkownika systemu STREFA | PANA
+
+40
+
+osób do kontaktu. Każda osoba zgłoszona do kontaktu powinna mieć aktywne konto użytkownika w
+systemie.
+W celu utworzenia nowej pozycji należy kliknąć w przycisk z plusem, a następnie wprowadzić dane.
+
+Reprezentacja
+W części „Reprezentacja” do uzupełnienia są dane osobowe osób reprezentujących firmę audytorską
+zgodnie z oficjalnymi dokumentami (np. z KRS). Do podania jest imię i nazwisko osoby/osób oraz ich
+stanowisko (np. Prezes, Wiceprezes, członek Zarządu, itp.). System umożliwia wprowadzenie kliku osób
+do reprezentacji. Każda osoba reprezentująca firmę audytorską powinna mieć aktywne konto
+użytkownika w systemie.
+W celu utworzenia nowej pozycji należy kliknąć w przycisk z plusem, a następnie wprowadzić dane.
+
+Sprawozdanie cz. B
+Zakładka Sprawozdanie cz. B, jest automatycznie wypełniana przez system na bazie wprowadzonych
+danych w zakładkach Sprawozdanie cz. C1, Sprawozdanie cz. C2. Natomiast w przypadku zakładki
+Sprawozdanie cz. C3, dane wprowadzone w tej zakładce, będzie można edytować uzupełniając
+odpowiednio pola w części B2, jeżeli dotyczą czynności, których firma audytorska nie ma obowiązku
+wykazywać w części C3 za rok 2020.Za rok 2021 cz. B2 jest automatycznie wypełniana przez system na
+bazie danych zawartych w zakładce Sprawozdanie cz. C3.
+
+Instrukcja użytkownika systemu STREFA | PANA
+
+41
+
+Zgodnie w powyższym rysunkiem, dla naszego przykładu, gdzie wypełniliśmy tylko jedną zakładkę i
+jedną pozycję w tej zakładce, w części B1 raportuje nam się tylko jedna usługa na wskazaną kwotę
+w sprawozdaniu cz. C1.
+W przypadku tabeli B2 (Sprawozdanie za 2020 rok), możliwe jest jej ręczne skorygowanie pomimo
+automatycznego wypełniania danych. W tym celu, konieczne jest naciśnięcie przycisku z ikoną ołówka:
+
+Podczas najeżdżania na dany przycisk, podświetla się dodatkowa informacja ze strony systemu STREFA,
+która wyjaśnia, że po naciśnięciu przycisku, możliwa jest ręczna edycja wartości. Wartość ta po jej
+wprowadzeniu pozostaje w systemie. Dla pewności, można jeszcze skorzystać i nacisnąć przycisk
+„Zapisz”, który zaktualizuje zawartość całości sprawozdania.
+
+Instrukcja użytkownika systemu STREFA | PANA
+
+42
+
+W tym konkretnym przypadku, wprowadziliśmy do sprawozdania, wykonanie dodatkowej usługi
+o wartości 10 000,00 złotych.
+Użytkownik może również powrócić do poprzedniej wartości, wystarczy nacisnąć przycisk „SYNC”,
+który synchronizuje dane pole z wartościami z zakładki Sprawozdanie cz. C3
+Uwaga: Od 2021 roku, nie będzie możliwe edytowanie danych w części B2 sprawozdania. Dane będę
+zgodne z danymi z zakładki Sprawozdanie cz. C3.
+
+UWAGA:
+Za rok 2020 obowiązek wypełnienia danych w części C.3 istnieje tylko w przypadku usług
+świadczonych na rzecz jednostek badanych ustawowo, wykazanych w części C.1. Prosimy pamiętać,
+że raportowane są tylko usługi wykonane.
+
+Oprócz wymienionych przycisków, użytkownik ma do dyspozycji klawisze:
+•
+•
+•
+
+•
+
+„Zapisz”, gdzie możliwe jest zapisanie bieżącego stanu sprawozdania;
+„Drukuj”, gdzie tworzony jest wydruk PDF zawierający wprowadzone do sprawozdania dane;
+„Zatwierdź”, za pomocą którego możliwe jest zatwierdzenie sprawozdania przez użytkownika,
+oczywiście pod warunkiem, że wprowadził wymagane przez system STREFA dane oraz, że dane
+te są poprawne;
+„Odrzuć”, który odrzuca całkowicie dane sprawozdanie i nie zachowuje go w systemie STREFA.
+
+Jeżeli użytkownik wybierze opcję „Zatwierdź”, to otwiera mu się następujący widok:
+
+Instrukcja użytkownika systemu STREFA | PANA
+
+43
+
+Jeżeli wybierana jest opcja „TAK”, system zmienia status formularza na „Gotowy do podpisu” oraz
+uaktywnia dodatkową zakładkę „Podpis”:
+Zatwierdzony formularz będzie gotowy do podpisu. Podpis można złożyć w zakładce „Podpis”.
+W celu podpisania wniosku należy kliknąć w przycisk „Podpisz”.
+Na tym etapie użytkownik może również pobrać dokument.
+
+Po wybraniu opcji „Podpisz” System poprosi o wybranie sposobu podpisu dokumentu. W tym celu
+należy kliknąć na kafelek z typem podpisu, który ma zostać zastosowany. Użytkownik może podpisać
+dokument podpisem osobistym, zaufanym (za pomocą profilu zaufanego) lub kwalifikowanym
+podpisem elektronicznym (aplikacja Szafir).
+Formularz podpisuje osoba lub osoby uprawnione do reprezentowania firmy audytorskiej.
+Każda z osób podpisujących używa opcji „Podpisz” z własnego konta użytkownika.
+Podczas podpisywania jedną z niżej wskazanych metod, każdy użytkownik postępuje zgodnie ze
+instrukcjami przekazywanymi przez aplikację Szafir lub stronę profilu zaufanego.
+
+Instrukcja użytkownika systemu STREFA | PANA
+
+44
+
+Po złożeniu podpisu, w zakładce zostanie odłożona informacja o podpisującym oraz dacie i godzinie
+złożenia podpisu.
+
+Po złożeniu odpowiedniej ilości podpisów, możliwe jest wysłanie formularza.
+Jednocześnie po podpisaniu i wysłaniu wniosku użytkownik otrzyma urzędowe poświadczenie odbioru
+(UPO). UPO jak i cała korespondencja otrzymywana / wysyłana w ramach złożonego wniosku dostępna
+jest w zakładce „Korespondencja”. Złożony wniosek (tak jak i inne formularze, dostępny będzie
+w zakładce „Formularze”).
+
+Użytkownik może pobrać pismo poprzez kliknięcie w przycisk „Szczegóły”, a następnie postępować
+zgodnie ze wskazaniami opisanymi w rozdziale 2.
+
+Uwaga: Od 2021 roku, liczba składanych podpisów na sprawozdaniu nie może być mniejsza od ilości
+osób wskazanych w reprezentacji (Zakładka „Reprezentacja”). Jeśli liczba podpisów będzie mniejsza,
+System uniemożliwi złożenie sprawozdania.
+
+3.3.2 Import sprawozdania
+W przypadku wyboru opcji „Import sprawozdania” system wyświetli następujący ekran
+
+Aby zaimportować plik, należy kliknąć w przycisk „Wybierz plik”, a następnie z nowego okienka wybrać
+odpowiedni plik Excel, który zamierzamy zaimportować do systemu STREFA.
+
+Instrukcja użytkownika systemu STREFA | PANA
+
+45
+
+UWAGA: Do importu prosimy korzystać ze wzorców plików opublikowanych na stronach PANA.
+Po naciśnięciu przycisku „Otwórz”, system wyświetla następujący widok:
+
+Następnie użytkownik musi nacisnąć przycisk „Załaduj”.
+System następnie ładuje dane z pliku Excel do systemu STREFA i po chwili wyświetla wypełniony
+formularz:
+
+Sprawozdanie powinno być zweryfikowane przez użytkownika. Jeżeli (tak jak na powyższym rysunku)
+obok zakładki wyświetlana jest „czerwona kropka”, oznacza to, że do systemu zaimportowano wiersze,
+które nie uzupełniono w części lub całości wymaganymi danymi.
+W takim przypadku wymagana jest weryfikacja i uzupełnienie danych przez użytkownika.
+
+Instrukcja użytkownika systemu STREFA | PANA
+
+46
+
+Na powyższym przypadku oznaczono przez system STREFA wiersz 3, który posiada prawdopodobnie
+błędne dane lub brakuje mu wymaganych przez system danych. Jeżeli takich wierszy jest więcej,
+możliwe jest skorzystanie z funkcji wyświetlenia tylko tych wierszy, które oznaczone są jako błędne
+(czerwony przycisk po prawej stronie ekranu). Po jego naciśnięciu, wyświetlane są tylko wiersze
+posiadające nieprawidłowo wprowadzone dane:
+
+Po kliknięciu na edycję danego wiersza (niebieski przycisk z symbolem ołówka), otwiera się dodatkowe
+okno, gdzie wyświetlane są wszystkie zaimportowane w wierszu dane wraz ze wskazaniem brakujących
+lub błędnie wprowadzonych danych (oznaczone czerwoną belką):
+
+Instrukcja użytkownika systemu STREFA | PANA
+
+47
+
+Po uzupełnieniu lub edycji danych w polach, konieczne jest zapisanie danych za pomocą przycisku
+„Zapisz”.
+Jeżeli wszystkie wiersze w zakładce zostały zmodyfikowane poprawnie, „czerwona kropka już nie
+występuje.
+Jeżeli formularz jest w pełni wypełniony i nie ma informacji o błędach, system umożliwia zatwierdzenie
+sprawozdania oraz jego wysłanie. Cały proces zatwierdzania i wysyłania, opisany jest w rozdziale 3.3.1
+dla ręcznego wprowadzenia danych.
+
+Instrukcja użytkownika systemu STREFA | PANA
+
+48

@@ -1,0 +1,131 @@
+POLTAX
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM
+KOLOREM
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+1. Identyfikator podatkowy NIP podatnika
+2. Nr dokumentu
+3. Status
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+CIT/MIT
+INFORMACJA O ŚRODKACH TRWAŁYCH ORAZ PODSTAWIE OPODATKOWANIA
+SKŁADANA PRZEZ PODATNIKA OBOWIĄZANEGO DO ZAPŁATY PODATKU, O KTÓRYM
+MOWA W ART. 24B USTAWY
+1)
+6. Łączna liczba składanych załączników
+4. Od (dzień - miesiąc - rok)
+5. Do (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+za rok podatkowy
+└────┴────┘/└────┴────┘
+Załącznik do zeznań: CIT-8 i CIT-8AB.
+A. DANE IDENTYFIKACYJNE PODATNIKA
+7. Nazwa pełna
+B. DANE DOTYCZĄCE ŚRODKÓW TRWAŁYCH2)
+B.1. OKREŚLENIE ŚRODKA TRWAŁEGO / ŚRODKÓW TRWAŁYCH (1)
+8. Nazwa środka trwałego / środków trwałych
+9. Liczba
+B.2. OKREŚLENIE ŚRODKA TRWAŁEGO / ŚRODKÓW TRWAŁYCH (2)
+8. Nazwa środka trwałego / środków trwałych
+9. Liczba
+B.3. OKREŚLENIE ŚRODKA TRWAŁEGO / ŚRODKÓW TRWAŁYCH (3)
+8. Nazwa środka trwałego / środków trwałych
+9. Liczba
+B.4. OKREŚLENIE ŚRODKA TRWAŁEGO / ŚRODKÓW TRWAŁYCH (4)
+8. Nazwa środka trwałego / środków trwałych
+9. Liczba
+B.5. OKREŚLENIE ŚRODKA TRWAŁEGO / ŚRODKÓW TRWAŁYCH (5)
+8. Nazwa środka trwałego / środków trwałych
+9. Liczba
+C. PODSTAWA OPODATKOWANIA3)
+1
+Miesiące
+Podstawa
+opodatkowania
+zł
+Podstawa
+opodatkowania
+22.
+28.
+29.
+zł
+zł
+zł
+22
+30.
+zł
+23
+31.
+zł
+27.
+zł
+21
+18
+26.
+zł
+20
+zł
+17
+25.
+zł
+19
+zł
+16
+24.
+zł
+Miesiące
+Podstawa
+opodatkowania
+23.
+21.
+zł
+15
+zł
+12
+20.
+zł
+14
+zł
+11
+19.
+zł
+13
+15.
+zł
+10
+18.
+6
+14.
+zł
+9
+17.
+5
+13.
+zł
+8
+16.
+4
+12.
+zł
+Miesiące
+3
+11.
+7
+Miesiące
+Podstawa
+opodatkowania
+2
+10.
+32.
+zł
+zł
+Objaśnienia
+1)
+2)
+3)
+Należy podać kolejny numer załącznika w ogólnej liczbie wszystkich składanych przez podatnika załączników CIT/MIT.
+W sytuacji, gdy podatnik uzyskuje przychody z więcej niż jednego środka trwałego o tym samym symbolu Klasyfikacji Środków Trwałych,
+może je wykazać w jednym wierszu.
+Jeżeli podatnik składa więcej niż jeden załącznik CIT/MIT, część C wypełnia na pierwszym załączniku.
+CIT/MIT(3)
+1/1

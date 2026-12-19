@@ -1,0 +1,106 @@
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+POLTAX
+2. Nr dokumentu
+1. Identyfikator podatkowy NIP podatnika
+3. Status
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+CIT-6AR
+DEKLARACJA O WYSOKOŚCI
+PODATKU DOCHODOWEGO OD DOCHODÓW
+Z TYTUŁU UDZIAŁU W ZYSKACH OSÓB PRAWNYCH
+4. Od (dzień - miesiąc - rok)
+5. Do (dzień - miesiąc - rok)
+za okres
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+Podstawa prawna:
+Składający:
+Termin składania:
+Miejsce składania:
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+Ustawa z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych (Dz. U. z 2023 r. poz. 2805, z późn. zm.), zwana
+dalej "ustawą".
+1. Spółka przejmująca przy połączeniu lub podziale spółek, która jest obowiązana do wpłaty podatku - art. 25a ustawy.
+2. Spółka zwolniona od podatku na podstawie art. 22 ust. 4 ustawy w związku z utratą prawa do zwolnienia - art. 22 ust. 4b ustawy.
+Do końca pierwszego miesiąca roku następującego po roku podatkowym, w którym powstał obowiązek zapłaty podatku - art. 26a ustawy.
+Urząd skarbowy.
+A. MIEJSCE I CEL SKŁADANIA DEKLARACJI
+6. Urząd skarbowy, do którego adresowana jest deklaracja1)
+7. Cel złożenia formularza (zaznaczyć właściwy kwadrat):
+8. Rodzaj korekty (zaznaczyć właściwy kwadrat):
+❑ 1. złożenie deklaracji ❑ 2. korekta deklaracji
+❑ 1. korekta deklaracji, o której mowa w art. 81 Ordynacji podatkowej
+❑ 2. korekta deklaracji, o której mowa w art. 81b § 1a Ordynacji podatkowej
+2)
+3)
+B. DANE PODATNIKA
+B.1. DANE IDENTYFIKACYJNE
+9. Rodzaj podatnika (zaznaczyć właściwy kwadrat):
+❑ 1. spółka, o której mowa w art. 25a ustawy
+❑ 2. spółka, o której mowa w art. 22 ust. 4b ustawy
+10. Nazwa pełna
+B.2. ADRES SIEDZIBY
+11. Kraj
+14. Gmina
+12. Województwo
+13. Powiat
+15. Ulica
+16. Nr domu
+18. Miejscowość
+17. Nr lokalu
+19. Kod pocztowy
+C. USTALENIE PODSTAWY OPODATKOWANIA
+Dochód z tytułu udziału w zyskach osób prawnych
+20.
+Kwota dochodu przeznaczonego na cele statutowe lub inne cele określone w art. 17 ust. 1
+ustawy
+21.
+Podstawa opodatkowania - art. 22 ustawy
+22.
+zł
+zł
+zł
+Od kwoty z poz. 20 należy odjąć kwotę z poz. 21.
+D. USTALENIE WYSOKOŚCI ZOBOWIĄZANIA PODATKOWEGO
+Stawka podatku (art. 22 ustawy) zastosowana do obliczenia podatku należnego
+23.
+Podatek należny (podaje się po zaokrągleniu do pełnych złotych)
+24.
+%
+└────┴────┘
+zł
+Iloczyn kwoty z poz. 22 i stawki podatku z poz. 23.
+CIT-6AR
+(6)
+1/2
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+POLTAX
+E. OSOBY REPREZENTUJĄCE SPÓŁKĘ
+26. Imię
+25. Nazwisko
+27. Telefon służbowy osoby uprawnionej do złożenia deklaracji
+28. Data sporządzenia deklaracji (dzień - miesiąc - rok)
+29. Podpis osoby / osób uprawnionych lub upoważnionych do złożenia deklaracji
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+..
+F. ADNOTACJE URZĘDU SKARBOWEGO
+Sekcja ta nie jest wypełniana w przypadku otrzymania przez urząd skarbowy dokumentu w postaci elektronicznej.
+30. Uwagi urzędu skarbowego
+31. Identyfikator przyjmującego formularz
+32. Podpis przyjmującego formularz
+Objaśnienia
+1)
+2)
+3)
+Ilekroć w deklaracji jest mowa o urzędzie skarbowym, w tym urzędzie skarbowym do którego adresowana jest deklaracja - oznacza to urząd skarbowy, przy pomocy
+którego właściwy dla podatnika naczelnik urzędu skarbowego wykonuje swoje zadania.
+Ilekroć mowa o Ordynacji podatkowej, oznacza to ustawę z dnia 29 sierpnia 1997 r. - Ordynacja podatkowa (Dz. U. z 2023 r. poz. 2383, z późn. zm.).
+Korekta składana w toku postępowania podatkowego w sprawie unikania opodatkowania; korektę składa się wraz z uzasadnieniem przyczyn korekty.
+Pouczenia
+W przypadku niewpłacenia w obowiązującym terminie kwoty z poz. 24 lub wpłacenia jej w niepełnej wysokości niniejsza deklaracja stanowi podstawę do wystawienia
+tytułu wykonawczego, zgodnie z przepisami ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2023 r. poz. 2505, z późn. zm.).
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie na uszczuplenie podatku grozi odpowiedzialność przewidziana w Kodeksie karnym skarbowym.
+CIT-6AR
+(6)
+2/2

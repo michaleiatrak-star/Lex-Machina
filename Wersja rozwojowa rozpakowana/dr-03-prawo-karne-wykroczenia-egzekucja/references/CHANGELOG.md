@@ -1,5 +1,6 @@
 # CHANGELOG — dr-03-prawo-karne-wykroczenia-egzekucja
 
+- 3.99 (2026-12-19): indeks WZORY-URZEDOWE.md: formularze urzędów (ZUS, KRUS, KAS, MS, biznes.gov.pl, e-Justice) jako spis kategorii z liczbą i odesłaniem do indeks-<URZĄD>.md w JUR:wzory-urzedowe
 - 3.98 (2026-12-19): MAPA-AKTOW: KKS — nieprowadzenie i nierzetelne prowadzenie ksiąg (art. 60–61, sprawdzone w t.j. 2025/633); WZORY-URZEDOWE.md dziedziny: wzory z rozporządzeń (rejestr JUR:wzory-urzedowe, ELI), czytane przez indeks prawa aplikacji z codzienną kontrolą zmian; odesłanie w SKILL.md
 - 3.97 (2026-12-19): MAPA-AKTOW: wiersz KKS — fikcyjne i puste faktury, uszczuplenie VAT, czynny żal
 - 3.96 (2026-12-19): MAPA-AKTOW: KK art. 10 — nieletni (UWRN: demoralizacja, czyn karalny, kurator, MOW, zakład poprawczy)

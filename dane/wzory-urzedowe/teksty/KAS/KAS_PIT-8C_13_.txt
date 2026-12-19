@@ -1,0 +1,150 @@
+POLTAX
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+1. Identyfikator podatkowy NIP składającego1)
+2. Nr dokumentu
+3. Status
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+PIT-8C
+Informacja o wysokości niektórych dochodów z kapitałów pieniężnych
+za rok
+4. Rok
+└────┴────┴────┴────┘
+Podstawa prawna:
+Składający:
+Termin składania:
+Otrzymuje:
+Art. 39 ust. 3 ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych, zwanej dalej „ustawą”.
+Osoba fizyczna prowadząca działalność gospodarczą, osoba prawna i jej jednostka organizacyjna oraz jednostka organizacyjna niemająca
+osobowości prawnej.
+Do końca stycznia roku następującego po roku podatkowym – dla informacji składanych urzędowi skarbowemu; do końca lutego roku
+następującego po roku podatkowym – dla informacji przesyłanych podatnikowi; do dnia zaprzestania działalności
+– w przypadku, gdy składający zaprzestali działalności przed końcem stycznia lub odpowiednio przed końcem lutego roku następującego
+po roku podatkowym.
+.Podatnik oraz urząd skarbowy według miejsca zamieszkania podatnika, a w przypadku podatników, o których mowa w art. 3 ust. 2a ustawy,
+urząd skarbowy w sprawach opodatkowania osób zagranicznych.
+A. Miejsce i cel składania informacji
+5. Urząd skarbowy, do którego jest adresowana informacja2)
+6. Cel złożenia formularza (zaznaczyć właściwy kwadrat):
+❑ 1. złożenie informacji
+❑ 2. korekta informacji
+B. Dane identyfikacyjne składającego
+* - dotyczy składającego niebędącego osobą fizyczną
+3)
+** - dotyczy składającego będącego osobą fizyczną
+7. Rodzaj składającego (zaznaczyć właściwy kwadrat):
+❑ 1. składający niebędący osobą fizyczną
+❑ 2. osoba fizyczna
+8. Nazwa pełna*
+9. Nazwisko, pierwsze imię, data urodzenia4)**
+C. Dane identyfikacyjne i adres zamieszkania podatnika
+10. Identyfikator podatkowy NIP / numer PESEL(niepotrzebne skreślić)
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+11. Nazwisko
+12. Pierwsze imię
+13. Data urodzenia (dzień – miesiąc – rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+14. Kraj
+15. Województwo
+17. Gmina
+16. Powiat
+18. Ulica
+19. Nr domu
+21. Miejscowość
+20. Nr lokalu
+22. Kod pocztowy
+D. Informacja o wysokości przychodów i kosztów uzyskania przychodów, o których mowa w art. 30b ust. 2
+ustawy5)
+Rodzaje przychodów
+Koszty uzyskania przychodów
+Przychody
+Należnośća z tytułu
+1. Odpłatne zbycie papierów wartościowych
+23.
+2. Realizacja praw wynikających z papierów wartościowych
+25.
+3. Odpłatne zbycie pochodnych instrumentów finansowych oraz realizacja praw z nich
+wynikających
+27.
+4. Odpłatne zbycie niebędących papierami wartościowymi udziałów (akcji)
+29.
+5. Objęcie udziałów (akcji) w spółkach albo wkładów w spółdzielniach w zamian za wkład
+niepieniężny
+31.
+6. Umorzenie, odkupienie, wykupienie albo unicestwienie w inny sposób tytułów
+uczestnictwa w funduszach kapitałowych
+33.
+Razem
+Suma kwot z wierszy od 1 do 6
+35.
+b
+c
+24.
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+PIT-8C(13)
+1/2
+26.
+zł,
+gr
+28.
+zł,
+gr
+30.
+zł,
+gr
+32.
+zł,
+gr
+34.
+zł,
+gr
+36.
+zł,
+gr
+POLTAX
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+E. Informacja o wysokości przychodów niewykazanych w części D6)
+37.
+Przychody z odpłatnego zbycia papierów wartościowych
+zł,
+gr
+F. Podpis osoby upoważnionej do sporządzenia informacji
+38. Imię, nazwisko, podpis albo nadruk z imieniem, nazwiskiem oraz stanowiskiem służbowym
+Objaśnienia
+1)
+2)
+3)
+4)
+5)
+6)
+W przypadku przedsiębiorstwa w spadku należy podać identyfikator podatkowy NIP zmarłego przedsiębiorcy.
+Ilekroć w informacji jest mowa o urzędzie skarbowym, w tym urzędzie skarbowym, do którego jest adresowana informacja – oznacza to urząd skarbowy, przy
+pomocy którego właściwy dla podatnika naczelnik urzędu skarbowego wykonuje swoje zadania.
+Zgodnie z art. 81 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa, zwanej dalej „Ordynacją podatkową”.
+W przypadku przedsiębiorstwa w spadku należy podać dane identyfikacyjne zmarłego przedsiębiorcy.
+W części D nie wykazuje się przychodów (dochodów) wolnych od podatku dochodowego na podstawie przepisów ustawy - z wyjątkiem dochodów, o których mowa
+w art. 21 ust. 1 pkt 105a ustawy - oraz przychodów (dochodów), od których na podstawie Ordynacji podatkowej zaniechano poboru podatku.
+Składający informację wykazuje przychody z odpłatnego zbycia papierów wartościowych i realizacji praw z nich wynikających, tylko co do których nie jest
+w stanie określić, czy podlegają opodatkowaniu, czy nie podlegają opodatkowaniu na podstawie art. 19 ustawy z dnia 12 listopada 2003 r. o zmianie ustawy
+o podatku dochodowym od osób fizycznych oraz niektórych innych ustaw (Dz. U. poz. 1956, z późn. zm.); przychodów niepodlegających opodatkowaniu podatnik
+nie wykazuje w zeznaniu podatkowym.
+Pouczenie
+Za złożenie informacji nieprawdziwej grozi odpowiedzialność przewidziana w Kodeksie karnym skarbowym.
+PIT-8C(13)
+2/2

@@ -1,0 +1,182 @@
+ZMIANA - POŁ CZENIE, PODZIAŁ, PRZEKSZTAŁCENIE1
+
+KRS-ZS
+CORS
+
+Zał cznik do wniosku o zmian danych
+w Krajowym Rejestrze S dowym
+
+Centrum Ogólnopolskich Rejestrów S dowych
+
+Krajowy Rejestr
+S dowy
+
+DANE PODMIOTU (zgodne z podanymi we wniosku)
+Nazwa / Firma
+
+Je li podmiotów, o których informacje powinny by wpisane w cz ci II lub III zał cznika jest wi cej ni 2, wówczas nale y informacje o pozostałych
+podmiotach wpisa na kolejnych egzemplarzach zał cznika KRS-ZS. Na kolejnych egzemplarzach zał cznika nale y przekre li cz
+I.
+
+Cz
+
+I
+
+I.1
+
+OKRE LENIE RODZAJU WPISU
+1.
+
+Wpis informacji o:
+1.
+
+2.
+
+Cz
+
+Poł czenia
+
+2.
+
+Podziału
+
+3.
+
+Przekształcenia
+
+Opis sposobu poł czenia, podziału lub przekształcenia
+
+II
+
+DANE PODMIOTÓW POWSTAŁYCH W WYNIKU POŁ CZENIA, PODZIAŁU LUB PRZEKSZTAŁCENIA
+ALBO DANE PODMIOTÓW PRZEJMUJ CYCH PODMIOT REJESTROWY
+(Wszystkie pola, w których nie b d wpisane dane nale y przekre li .)
+
+II.1
+
+DANE PODMIOTU
+1. Nazwa / firma podmiotu
+
+II.1.1 Czy podmiot jest zarejestrowany w Krajowym Rejestrze S dowym?
+
+(W przypadku zaznaczenia odpowiedzi „TAK” nale y wypełni pola oznaczone numerami 2 i 6.
+W przypadku zaznaczenia odpowiedzi „NIE” nale y wypełni pola oznaczone numerami od 3 do 6.)
+
+TAK
+
+NIE
+
+2. Numer KRS
+
+II.2
+
+3.
+
+Nazwa rejestru, w którym podmiot jest zarejestrowany
+
+5.
+
+Nazwa s du prowadz cego rejestr
+
+6.
+
+Numer identyfikacyjny REGON
+
+4.
+
+Numer w rejestrze
+
+DANE PODMIOTU
+1. Nazwa / firma podmiotu
+
+1
+
+Zał cznik nie dotyczy spółek. handlowych
+
+KRS-ZS
+
+1/2
+
+II.2.1 Czy podmiot jest zarejestrowany w Krajowym Rejestrze S dowym?
+
+(W przypadku zaznaczenia odpowiedzi „TAK” nale y wypełni pola oznaczone numerami 2 i 6.
+W przypadku zaznaczenia odpowiedzi „NIE” nale y wypełni pola oznaczone numerami od 3 do 6.)
+
+TAK
+
+NIE
+
+2. Numer KRS
+3. Nazwa rejestru, w którym podmiot jest zarejestrowany
+
+4. Numer w rejestrze
+
+5. Nazwa s du prowadz cego rejestr
+
+6. Numer identyfikacyjny REGON
+
+Cz
+
+III
+
+DANE PODMIOTÓW, KTÓRYCH MAJ TEK JEST PRZEJMOWANY W WYNIKU POŁ CZENIA LUB
+PODZIAŁU
+(Wszystkie pola, w których nie b d wpisane dane nale y przekre li .)
+
+III.1
+
+DANE PODMIOTU
+1. Nazwa / firma podmiotu
+
+III.1.1 Czy podmiot jest zarejestrowany w Krajowym Rejestrze S dowym?
+
+(W przypadku zaznaczenia odpowiedzi „TAK” nale y wypełni pola oznaczone numerami 2 i 6.
+W przypadku zaznaczenia odpowiedzi „NIE” nale y wypełni pola oznaczone numerami od 3 do 6.)
+
+TAK
+
+NIE
+
+TAK
+
+NIE
+
+2. Numer KRS
+3. Nazwa rejestru, w którym podmiot jest zarejestrowany
+
+4. Numer w rejestrze
+
+5. Nazwa s du prowadz cego rejestr
+
+6. Numer identyfikacyjny REGON
+
+III.2
+
+DANE PODMIOTU
+1. Nazwa / firma podmiotu
+
+III.2.1 Czy podmiot jest zarejestrowany w Krajowym Rejestrze S dowym?
+
+(W przypadku zaznaczenia odpowiedzi „TAK” nale y wypełni pola oznaczone numerami 2 i 6.
+W przypadku zaznaczenia odpowiedzi „NIE” nale y wypełni pola oznaczone numerami od 3 do 6.)
+
+2. Numer KRS
+3. Nazwa rejestru, w którym podmiot jest zarejestrowany
+
+4. Numer w rejestrze
+
+5. Nazwa s du prowadz cego rejestr
+
+6. Numer identyfikacyjny REGON
+
+Cz
+
+IV
+
+IV.1
+
+PODPISY OSÓB SKŁADAJ CYCH WNIOSEK
+
+KRS-ZS
+
+2/2

@@ -1,0 +1,155 @@
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY.
+Składanie w postaci elektronicznej: www.puesc.gov.pl
+1. Identyfikator podatkowy NIP/numer PESEL
+(niepotrzebne skreślić)
+podatnika
+2. Nr dokumentu
+3. Status
+AKC−ST/AKC−STn (niepotrzebne skreślić), 1)
+DEKLARACJA W SPRAWIE PODATKU AKCYZOWEGO OD SUSZU TYTONIOWEGO
+za
+4. Miesiąc
+5. Rok
+Podstawa prawna:
+Art. 24a ustawy z dnia 6 grudnia 2008 r. o podatku akcyzowym.
+Termin składania:
+Do 25. dnia miesiąca następującego po miesiącu, w którym powstał obowiązek podatkowy.
+------Miejsce składania:
+Urząd skarbowy, przy pomocy którego wykonuje swoje zadania naczelnik urzędu skarbowego właściwy ze względu na miejsce wykonywania
+czynności lub wystąpienia stanów faktycznych, podlegających opodatkowaniu podatkiem akcyzowym; jeżeli czynności podlegające
+opodatkowaniu są wykonywane lub stany faktyczne podlegające opodatkowaniu występują na obszarze właściwości miejscowej dwóch
+lub więcej naczelników urzędów skarbowych – zgodnie z art. 14 ust. 4–4f ustawy z dnia 6 grudnia 2008 r. o podatku akcyzowym; jeżeli
+właściwym organem podatkowym jest Naczelnik Trzeciego Urzędu Skarbowego Warszawa-Śródmieście w Warszawie, to miejscem
+składania jest Trzeci Urząd Skarbowy Warszawa-Śródmieście w Warszawie.
+A. WŁAŚCIWY ORGAN I CEL SKŁADANIA DEKLARACJI
+6. Naczelnik urzędu skarbowego
+7. Cel złożenia formularza (zaznaczyć właściwy kwadrat): ❑ 1. złożenie deklaracji
+❑ 2. korekta deklaracji2)
+B. DANE PODATNIKA
+B.1. DANE IDENTYFIKACYJNE
+8. Rodzaj podatnika (zaznaczyć właściwy kwadrat): ❑ 1. podatnik niebędący osobą fizyczną
+❑ 2. osoba fizyczna
+9. Nazwa pełna3) / Nazwisko, pierwsze imię4)
+B.2. ADRES SIEDZIBY3) / ADRES ZAMIESZKANIA4)
+10. Kraj
+11. Województwo
+12. Powiat
+13. Gmina
+14. Ulica
+15. Nr domu
+17. Miejscowość
+16. Nr lokalu
+18. Kod pocztowy
+C. OBLICZENIE WYSOKOŚCI PODATKU AKCYZOWEGO OD SUSZU TYTONIOWEGO
+Stawka podatku
+akcyzowego
+(w zł/kg)
+Pozycja CN
+Lp.
+a
+d
+c
+b
+19.
+Ilość suszu tytoniowego
+(w kg z dokładnością do
+dwóch miejsc po przecinku)
+20.
+21.
+Podatek akcyzowy5)
+Zwolnienie od podatku
+akcyzowego
+(zaznaczyć właściwy
+kwadrat)
+e
+f
+22.
+23.
+❑ tak / ❑ nie
+28.
+❑ tak / ❑ nie
+zł
+33.
+❑ tak / ❑ nie
+zł
+38
+zł
+24.
+25.
+26.
+27.
+zł
+29.
+34.
+30.
+35.
+31.
+36.
+32.
+37.
+. ❑ tak / ❑ nie
+AKC-ST/AKC-STn(7)
+1/2
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY.
+Składanie w postaci elektronicznej: www.puesc.gov.pl
+Razem:
+39.
+40.
+zł
+Zwolnienia
+41.
+Obniżenia
+42.
+Razem zwolnienia i obniżenia
+Suma kwot z poz. 41 i 42 nie może przekroczyć kwoty z poz. 40.
+43.
+Kwota stanowiąca wartość podatkowych znaków akcyzy
+44.
+Podatek akcyzowy do zapłaty
+Od kwoty wykazanej w poz. 40 należy odjąć sumę kwot z poz. 43 i 44.
+45.
+zł
+zł
+zł
+zł
+5)
+zł
+D. PODPIS PODATNIKA LUB OSOBY REPREZENTUJĄCEJ PODATNIKA
+46. Imię
+47. Nazwisko
+48. Podpis podatnika lub osoby reprezentującej podatnika
+49. Identyfikator podatkowy NIP/numer PESEL(niepotrzebne skreślić) osoby składającej podpis
+50. Data wypełnienia deklaracji (dzień – miesiąc – rok)
+-
+-
+51. Numer telefonu i adres e-mail podatnika lub osoby reprezentującej podatnika (pozycja nieobowiązkowa)
+E. ADNOTACJE URZĘDU SKARBOWEGO6)
+52. Uwagi urzędu skarbowego
+53. Identyfikator przyjmującego formularz
+1)
+2)
+3)
+4)
+5)
+6)
+54. Podpis przyjmującego formularz
+Objaśnienia
+Jeżeli deklaracja jest składana w związku z nabyciem wewnątrzwspólnotowym suszu tytoniowego, należy przekreślić AKC-ST;
+w pozostałych przypadkach należy przekreślić AKC-STn.
+Zgodnie z art. 81 albo art. 81b § 1a ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa. W przypadku korekty, o której mowa w art.
+81 § 2b (tj. gdy z korekty deklaracji wynika nadpłata w wysokości większej niż 10 000 zł) albo art. 81b § 1a ustawy z dnia 29 sierpnia
+1997 r. – Ordynacja podatkowa, korektę składa się wraz z uzasadnieniem przyczyn korekty.
+Dotyczy podatników niebędących osobami fizycznymi.
+Dotyczy podatników będących osobami fizycznymi.
+Kwoty podatków zaokrągla się do pełnych złotych w ten sposób, że końcówki kwot wynoszące mniej niż 50 groszy pomija się,
+a końcówki kwot wynoszące 50 i więcej groszy podwyższa się do pełnych złotych – zgodnie z art. 63 § 1 ustawy z dnia 29 sierpnia 1997
+r. – Ordynacja podatkowa.
+Część E nie jest wypełniana w przypadku otrzymania przez urząd skarbowy deklaracji za pomocą środków komunikacji elektronicznej.
+Pouczenia
+W przypadku niewpłacenia w obowiązującym terminie podatku z poz. 45 lub wpłacenia go w niepełnej wysokości niniejsza deklaracja stanowi
+podstawę do wystawienia tytułu wykonawczego zgodnie z przepisami ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym
+w administracji.
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie podatku na uszczuplenie grozi odpowiedzialność przewidziana w Kodeksie
+karnym skarbowym.
+AKC-ST/AKC-STn(7)
+2/2

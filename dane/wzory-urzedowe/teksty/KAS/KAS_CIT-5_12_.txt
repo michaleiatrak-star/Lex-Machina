@@ -1,0 +1,84 @@
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIAĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM
+KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+POLTAX
+1. Identyfikator podatkowy NIP podatnika
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+CIT-5
+OŚWIADCZENIE PODATNIKA O PRZEZNACZENIU DOCHODÓW Z DYWIDEND
+LUB INNYCH PRZYCHODÓW Z TYTUŁU UDZIAŁU W ZYSKACH OSÓB PRAWNYCH
+Podstawa prawna:
+Składający:
+Art. 26 ust.1a ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych (Dz. U. z 2019 r. poz. 865,
+z późn. zm.), zwanej dalej "ustawą".
+Podatnicy wymienieni w art. 17 ust. 1 ustawy, korzystający ze zwolnienia w związku z przeznaczeniem dochodów na cele
+statutowe lub inne cele określone w tym przepisie, zwani dalej „podatnikiem”, osiągający dochody z dywidend lub inne przychody
+z tytułu udziału w zyskach osoby prawnej (art. 26 ust. 1a ustawy).
+Termin składania:
+Adresat oświadczenia:
+Nie później niż w dniu wypłaty należności - art. 26 ust. 1a ustawy.
+Osoba prawna dokonująca wypłaty należności z tytułu dywidendy lub udziału w zysku, zwana dalej „płatnikiem” art. 26 ust. 1a ustawy.
+A. DANE PŁATNIKA
+A.1. DANE IDENTYFIKACYJNE
+2. Identyfikator podatkowy NIP płatnika
+3. Nazwa pełna
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+4. Nazwa skrócona
+A.2. ADRES SIEDZIBY
+5. Kraj
+8. Gmina
+6. Województwo
+7. Powiat
+9. Ulica
+10. Nr domu
+12. Miejscowość
+11. Nr lokalu
+13. Kod pocztowy
+B. DANE PODATNIKA
+B.1. DANE IDENTYFIKACYJNE
+14. Nazwa pełna
+15. Nazwa skrócona
+B.2. ADRES SIEDZIBY
+16. Kraj
+19. Gmina
+17. Województwo
+18. Powiat
+20. Ulica
+21. Nr domu
+23. Miejscowość
+22. Nr lokalu
+24. Kod pocztowy
+C. OŚWIADCZENIE PODATNIKA
+Kwota dochodu (przychodu) z tytułu udziału w zyskach osób prawnych (dywidenda, udział w zysku)
+25.
+Zgodnie z art. 26 ust. 1a ustawy oświadczam, że z dochodu, wykazanego w poz. 25, wypłacanego przez podmiot
+wymieniony w części A niniejszego oświadczenia, przeznaczę podaną kwotę na cele statutowe lub inne cele określone
+w art. 17 ust. 1 ustawy
+26.
+zł
+zł
+D. NAZWA URZĘDU SKARBOWEGO
+27. Urząd skarbowy1)
+E. OSOBY UPRAWNIONE LUB UPOWAŻNIONE DO ZŁOŻENIA OŚWIADCZENIA
+28. Nazwisko
+29. Imię
+30. Telefon służbowy osoby uprawnionej lub upoważnionej do złożenia oświadczenia
+31. Data sporządzenia oświadczenia (dzień - miesiąc - rok)
+32. Podpis osoby / osób uprawnionych lub upoważnionych do złożenia oświadczenia
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+CIT-5
+(12)
+1/2
+POLTAX
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIAĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM
+KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl.
+Objaśnienia
+1) Ilekroć w oświadczeniu jest mowa o urzędzie skarbowym - oznacza to urząd skarbowy, przy pomocy którego właściwy dla podatnika naczelnik
+urzędu skarbowego wykonuje swoje zadania.
+Pouczenia
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie na uszczuplenie podatku grozi odpowiedzialnośc przewidziana w Kodeksie karnym
+skarbowym.
+CIT-5
+(12)
+2/2

@@ -1,0 +1,307 @@
+P£ATNIK WYPE£NIA POLA W WYZNACZONYCH KRATKACH KOMPUTEROWO, NA MASZYNIE LUB RÊCZNIE
+DU¯YMI DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+ZG£OSZENIE / KOREKTA DANYCH O PRACY
+W SZCZEGÓLNYCH WARUNKACH LUB O SZCZEGÓLNYM CHARAKTERZE
+
+ZUS ZSWA
+01. Identyfikator zg³oszenia
+
+Nr Nr Nr
+
+R R
+
+02. Data nadania (dd / mm / rrrr)
+
+03. Nalepka “R”
+
+R R
+
+02. Numer REGON
+
+01. Numer NIP (wpisaæ bez kresek)
+03. Numer PESEL 1)
+
+04. Rodzaj dokumentu:
+jeœli dowód osobisty, wpisaæ 1,
+jeœli paszport - 2
+
+III. A. DANE IDENTYFIKACYJNE OSOBY WYKONUJ¥CEJ PRACÊ W SZCZEGÓLNYCH WARUNKACH LUB O SZCZEGÓLNYM CHARAKTERZE
+01. ZG£OSZENIE DANYCH
+(jeœli TAK, wpisaæ X)
+
+03. Numer PESEL 1)
+
+02. ZG£OSZENIE KOREKTY DANYCH
+(jeœli TAK, wpisaæ X)
+
+05. Rodzaj dokumentu
+(wype³niæ jak
+pole II.04)
+
+04.
+
+06.Seria i numer dokumentu
+
+07. Nazwisko
+08. Imiê pierwsze
+
+09. Data urodzenia (dd / mm / rrrr)
+
+III. B. DANE O PRACY W SZCZEGÓLNYCH WARUNKACH / O SZCZEGÓLNYM CHARAKTERZE
+III. DANE O PRACY W SZCZEGÓLNYCH
+WARUNKACH / O SZCZEGÓLNYM CHARAKTERZE
+
+01. Kod tytu³u
+ubezpieczenia
+02. Kod pracy w szczególnych
+warunkach / o szczególnym charakterze
+
+Okres pracy w szczególnych warunkach / o szczególnym charakterze
+03. Od (dd / mm / rrrr)
+04. Do (dd / mm / rrrr)
+
+05. Wymiar czasu pracy
+
+06. Kod pracy w szczególnych
+warunkach / o szczególnym charakterze
+
+Okres pracy w szczególnych warunkach / o szczególnym charakterze
+07. Od (dd / mm / rrrr)
+08. Do (dd / mm / rrrr)
+
+09. Wymiar czasu pracy
+
+10. Kod pracy w szczególnych
+warunkach / o szczególnym charakterze
+
+Okres pracy w szczególnych warunkach / o szczególnym charakterze
+11. Od (dd / mm / rrrr)
+12. Do (dd / mm / rrrr)
+
+13. Wymiar czasu pracy
+
+14. Kod pracy w szczególnych
+warunkach / o szczególnym charakterze
+
+Okres pracy w szczególnych warunkach / o szczególnym charakterze
+15. Od (dd / mm / rrrr)
+16. Do (dd / mm / rrrr)
+
+17. Wymiar czasu pracy
+
+IV. A. DANE IDENTYFIKACYJNE OSOBY WYKONUJ¥CEJ PRACÊ W SZCZEGÓLNYCH WARUNKACH LUB O SZCZEGÓLNYM CHARAKTERZE
+01. ZG£OSZENIE DANYCH
+(jeœli TAK, wpisaæ X)
+
+03. Numer PESEL 1)
+
+02. ZG£OSZENIE KOREKTY DANYCH
+(jeœli TAK, wpisaæ X)
+
+05. Rodzaj dokumentu
+(wype³niæ jak
+pole II.04)
+
+04.
+
+06.Seria i numer dokumentu
+
+07. Nazwisko
+08. Imiê pierwsze
+
+09. Data urodzenia (dd / mm / rrrr)
+
+IV. B. DANE O PRACY W SZCZEGÓLNYCH WARUNKACH / O SZCZEGÓLNYM CHARAKTERZE
+
+IV. DANE O PRACY W SZCZEGÓLNYCH
+WARUNKACH / O SZCZEGÓLNYM CHARAKTERZE
+
+01. Kod tytu³u
+ubezpieczenia
+02. Kod pracy w szczególnych
+warunkach / o szczególnym charakterze
+
+Okres pracy w szczególnych warunkach / o szczególnym charakterze
+03. Od (dd / mm / rrrr)
+04. Do (dd / mm / rrrr)
+
+06. Kod pracy w szczególnych
+warunkach / o szczególnym charakterze
+
+Okres pracy w szczególnych warunkach / o szczególnym charakterze
+07. Od (dd / mm / rrrr)
+08. Do (dd / mm / rrrr)
+
+05. Wymiar czasu pracy
+
+09. Wymiar czasu pracy
+
+10. Kod pracy w szczególnych
+warunkach / o szczególnym charakterze
+
+Okres pracy w szczególnych warunkach / o szczególnym charakterze
+11. Od (dd / mm / rrrr)
+12. Do (dd / mm / rrrr)
+
+13. Wymiar czasu pracy
+
+14. Kod pracy w szczególnych
+warunkach / o szczególnym charakterze
+
+Okres pracy w szczególnych warunkach / o szczególnym charakterze
+15. Od (dd / mm / rrrr)
+16. Do (dd / mm / rrrr)
+
+-
+
+17. Wymiar czasu pracy
+
+P£ATNIK WYPE£NIA POLA W WYZNACZONYCH KRATKACH KOMPUTEROWO, NA MASZYNIE LUB RÊCZNIE
+DU¯YMI DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+ZG£OSZENIE / KOREKTA DANYCH O PRACY
+W SZCZEGÓLNYCH WARUNKACH LUB O SZCZEGÓLNYM CHARAKTERZE
+
+ZUS ZSWA
+
+V. A. DANE IDENTYFIKACYJNE OSOBY WYKONUJ¥CEJ PRACÊ W SZCZEGÓLNYCH WARUNKACH LUB O SZCZEGÓLNYM CHARAKTERZE
+01. ZG£OSZENIE DANYCH
+(jeœli TAK, wpisaæ X)
+
+02. ZG£OSZENIE KOREKTY DANYCH
+(jeœli TAK, wpisaæ X)
+
+03. Numer PESEL 1)
+
+05. Rodzaj dokumentu
+(wype³niæ jak
+pole II.04)
+
+04.
+
+06.Seria i numer dokumentu
+
+07. Nazwisko
+08. Imiê pierwsze
+
+09. Data urodzenia (dd / mm / rrrr)
+
+V. DANE O PRACY W SZCZEGÓLNYCH
+WARUNKACH / O SZCZEGÓLNYM CHARAKTERZE
+
+V. B. DANE O PRACY W SZCZEGÓLNYCH WARUNKACH / O SZCZEGÓLNYM CHARAKTERZE
+01. Kod tytu³u
+ubezpieczenia
+02. Kod pracy w szczególnych
+warunkach / o szczególnym charakterze
+
+Okres pracy w szczególnych warunkach / o szczególnym charakterze
+03. Od (dd / mm / rrrr)
+04. Do (dd / mm / rrrr)
+
+05. Wymiar czasu pracy
+
+06. Kod pracy w szczególnych
+warunkach / o szczególnym charakterze
+
+Okres pracy w szczególnych warunkach / o szczególnym charakterze
+07. Od (dd / mm / rrrr)
+08. Do (dd / mm / rrrr)
+
+09. Wymiar czasu pracy
+
+10. Kod pracy w szczególnych
+warunkach / o szczególnym charakterze
+
+Okres pracy w szczególnych warunkach / o szczególnym charakterze
+11. Od (dd / mm / rrrr)
+12. Do (dd / mm / rrrr)
+
+13. Wymiar czasu pracy
+
+14. Kod pracy w szczególnych
+warunkach / o szczególnym charakterze
+
+Okres pracy w szczególnych warunkach / o szczególnym charakterze
+15. Od (dd / mm / rrrr)
+16. Do (dd / mm / rrrr)
+
+17. Wymiar czasu pracy
+
+VI. A. DANE IDENTYFIKACYJNE OSOBY WYKONUJ¥CEJ PRACÊ W SZCZEGÓLNYCH WARUNKACH LUB O SZCZEGÓLNYM CHARAKTERZE
+01. ZG£OSZENIE DANYCH
+(jeœli TAK, wpisaæ X)
+
+02. ZG£OSZENIE KOREKTY DANYCH
+(jeœli TAK, wpisaæ X)
+
+03. Numer PESEL 1)
+
+05. Rodzaj dokumentu
+(wype³niæ jak
+pole II.04)
+
+04.
+
+06.Seria i numer dokumentu
+
+07. Nazwisko
+08. Imiê pierwsze
+
+09. Data urodzenia (dd / mm / rrrr)
+
+VI. DANE O PRACY W SZCZEGÓLNYCH
+WARUNKACH / O SZCZEGÓLNYM CHARAKTERZE
+
+VI. B. DANE O PRACY W SZCZEGÓLNYCH WARUNKACH / O SZCZEGÓLNYM CHARAKTERZE
+01. Kod tytu³u
+ubezpieczenia
+02. Kod pracy w szczególnych
+warunkach / o szczególnym charakterze
+
+Okres pracy w szczególnych warunkach / o szczególnym charakterze
+03. Od (dd / mm / rrrr)
+04. Do (dd / mm / rrrr)
+
+05. Wymiar czasu pracy
+
+06. Kod pracy w szczególnych
+warunkach / o szczególnym charakterze
+
+Okres pracy w szczególnych warunkach / o szczególnym charakterze
+07. Od (dd / mm / rrrr)
+08. Do (dd / mm / rrrr)
+
+09. Wymiar czasu pracy
+
+10. Kod pracy w szczególnych
+warunkach / o szczególnym charakterze
+
+Okres pracy w szczególnych warunkach / o szczególnym charakterze
+11. Od (dd / mm / rrrr)
+12. Do (dd / mm / rrrr)
+
+13. Wymiar czasu pracy
+
+14. Kod pracy w szczególnych
+warunkach / o szczególnym charakterze
+
+Okres pracy w szczególnych warunkach / o szczególnym charakterze
+15. Od (dd / mm / rrrr)
+16. Do (dd / mm / rrrr)
+
+17. Wymiar czasu pracy
+
+-
+
+VII. OŒWIADCZENIE P£ATNIKA SK£ADEK
+
+VII. OŒWIADCZENIE P£ATNIKA SK£ADEK
+01. Data wype³nienia (dd / mm / rrrr)
+
+Oœwiadczam, ¿e dane zawarte w formularzu s¹ zgodne ze stanem prawnym i faktycznym.
+Jestem œwiadomy(-ma) odpowiedzialnoœci karnej za zeznanie nieprawdy lub zatajenie prawdy
+
+VIII. ADNOTACJE ZUS
+1) Numer PESEL podaje siê, o ile zosta³ nadany.

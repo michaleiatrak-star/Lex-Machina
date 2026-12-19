@@ -2,7 +2,7 @@
 
 <!-- wzory:start -->
 
-## Wzory urzędowe — DR-14 (27 z Dz.U., 0 z urzędów)
+## Wzory urzędowe — DR-14 (27 z Dz.U., 224 z urzędów)
 
 Generowane przez `audyt-systemu-v4/scripts/wzory_urzedowe.py indeksy` z rejestrów `JUR:wzory-urzedowe` (stan 2026-12-19). Przed użyciem wzoru sprawdź aktualność: `isap_lookup` aktu (status, zmiany po t.j.) albo `wzory_urzedowe.py sprawdz --online`; wzór zmieniony lub uchylony = ostrzeżenie w odpowiedzi, nie blokada.
 
@@ -35,5 +35,28 @@ Generowane przez `audyt-systemu-v4/scripts/wzory_urzedowe.py indeksy` z rejestr�
 | w sprawie wzoru wniosku o wydanie świadectwa wiarygodności odbiorcy uzbrojenia przekazywanego w ramach zezwoleń generalnych na transfer wewnątrzunijny wydanych przez właściwe organy innych państw członkowskich Unii Europ | Dz.U. 2014 poz. 601 | strony | `DU:2014/601` |
 | w sprawie wzoru świadectwa wiarygodności odbiorcy uzbrojenia przekazywanego w ramach zezwoleń generalnych na transfer wewnątrzunijny wydanych przez właściwe organy innych państw członkowskich Unii Europejskiej | Dz.U. 2014 poz. 602 | organu | `DU:2014/602` |
 | w sprawie wzoru zgłoszenia zamiaru dokonania przywozu lub transferu wewnątrzunijnego produktów podwójnego zastosowania wykorzystywanych w telekomunikacji lub do ochrony informacji | Dz.U. 2014 poz. 623 | strony | `DU:2014/623` |
+
+Formularze urzędów: pełna lista (symbol, tytuł, id w rejestrze) w `JUR:wzory-urzedowe`, plik i nagłówek z tabeli.
+
+| Urząd | Kategoria | Formularzy | Gdzie |
+|---|---|---|---|
+| MS | europejski nakaz zapłaty | 1 | `indeks-MS.md` → „## europejski nakaz zapłaty” |
+| MS | pomoc prawna w sprawach transgranicznych (UE) | 1 | `indeks-MS.md` → „## pomoc prawna w sprawach transgranicznych (UE)” |
+| BIZNES | Usługi transgraniczne | 125 | `indeks-BIZNES.md` → „## Usługi transgraniczne” |
+| EJUSTICE | Doręczanie dokumentów (wersja przekształcona) – formularze | 13 | `indeks-EJUSTICE.md` → „## Doręczanie dokumentów (wersja przekształcona) – formularze” |
+| EJUSTICE | Drobne roszczenia – formularze | 4 | `indeks-EJUSTICE.md` → „## Drobne roszczenia – formularze” |
+| EJUSTICE | Europejski nakaz zabezpieczenia na rachunku bankowym – formularze | 9 | `indeks-EJUSTICE.md` → „## Europejski nakaz zabezpieczenia na rachunku bankowym – formularze” |
+| EJUSTICE | Europejski nakaz zapłaty – formularze | 7 | `indeks-EJUSTICE.md` → „## Europejski nakaz zapłaty – formularze” |
+| EJUSTICE | Europejski tytuł egzekucyjny – formularze | 6 | `indeks-EJUSTICE.md` → „## Europejski tytuł egzekucyjny – formularze” |
+| EJUSTICE | Europejskie poświadczenie spadkowe | 1 | `indeks-EJUSTICE.md` → „## Europejskie poświadczenie spadkowe” |
+| EJUSTICE | Formularze do dokumentów urzędowych | 11 | `indeks-EJUSTICE.md` → „## Formularze do dokumentów urzędowych” |
+| EJUSTICE | Kompensata dla ofiar przestępstw – formularze | 2 | `indeks-EJUSTICE.md` → „## Kompensata dla ofiar przestępstw – formularze” |
+| EJUSTICE | Orzeczenia w sprawach cywilnych i handlowych – formularze | 4 | `indeks-EJUSTICE.md` → „## Orzeczenia w sprawach cywilnych i handlowych – formularze” |
+| EJUSTICE | Pomoc prawna – formularze | 2 | `indeks-EJUSTICE.md` → „## Pomoc prawna – formularze” |
+| EJUSTICE | Przeprowadzanie dowodów (wersja przekształcona) – formularze | 14 | `indeks-EJUSTICE.md` → „## Przeprowadzanie dowodów (wersja przekształcona) – formularze” |
+| EJUSTICE | Rozporządzenie Bruksela II bis – Sprawy małżeńskie i sprawy dotyczące odpowiedzi | 4 | `indeks-EJUSTICE.md` → „## Rozporządzenie Bruksela II bis – Sprawy małżeńskie i sprawy dotyczące odpowiedzi” |
+| EJUSTICE | Rozporządzenie Bruksela II ter – Sprawy małżeńskie i sprawy dotyczące odpowiedzi | 9 | `indeks-EJUSTICE.md` → „## Rozporządzenie Bruksela II ter – Sprawy małżeńskie i sprawy dotyczące odpowiedzi” |
+| EJUSTICE | Wzajemne uznawanie środków ochrony – formularze | 2 | `indeks-EJUSTICE.md` → „## Wzajemne uznawanie środków ochrony – formularze” |
+| EJUSTICE | Zobowiązania alimentacyjne – formularze | 9 | `indeks-EJUSTICE.md` → „## Zobowiązania alimentacyjne – formularze” |
 
 <!-- wzory:koniec -->

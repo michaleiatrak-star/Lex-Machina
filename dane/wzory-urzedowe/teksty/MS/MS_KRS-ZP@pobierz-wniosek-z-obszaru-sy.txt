@@ -1,0 +1,172 @@
+WIERZYCIELE
+
+KRS-ZP
+CORS
+Centrum Ogólnopolskich Rejestrów S dowych
+
+Krajowy Rejestr
+S dowy
+
+Zał cznik do wniosku o zmian wpisu
+w Krajowym Rejestrze S dowym
+
+DANE PODMIOTU (zgodne z podanymi we wniosku)
+Nazwa / firma / nazwisko i imi
+
+IDENTYFIKACJA WIERZYTELNO CI
+Sygnatura sprawy
+
+(Zgodna z podan we wniosku KRS-Z41 w polu numer 35.)
+
+Je li istnieje potrzeba wpisania jeszcze wi cej ni pi ciu wierzycieli, informacje o pozostałych nale y wpisa na kolejnych egzemplarzach
+zał cznika KRS-ZP.
+
+Cz
+
+I
+
+I.1
+
+DANE WIERZYCIELA
+1. Czy wierzyciel jest osob fizyczn ?
+
+(Je li zaznaczono odpowied „TAK” pola o numerach 7 i 8 nale y przekre li .)
+
+2. Nazwa / firma / nazwisko lub pierwszy człon nazwiska
+zło onego
+
+3. Drugi człon nazwiska zło onego
+
+4. Pierwsze imi
+
+5. Drugie imi
+
+TAK
+
+NIE
+
+TAK
+
+NIE
+
+TAK
+
+NIE
+
+6. Numer PESEL
+
+7. Numer KRS
+
+I.2
+
+8. Numer identyfikacyjny REGON
+
+DANE WIERZYCIELA
+1. Czy wierzyciel jest osob fizyczn ?
+
+(Je li zaznaczono odpowied „TAK” pola o numerach 7 i 8 nale y przekre li .)
+
+2. Nazwa / firma / nazwisko lub pierwszy człon nazwiska
+zło onego
+
+3. Drugi człon nazwiska zło onego
+
+4. Pierwsze imi
+
+5. Drugie imi
+
+6. Numer PESEL
+
+7. Numer KRS
+
+I.3
+
+8. Numer identyfikacyjny REGON
+
+DANE WIERZYCIELA
+1. Czy wierzyciel jest osob fizyczn ?
+
+(Je li zaznaczono odpowied „TAK” pola o numerach 7 i 8 nale y przekre li .)
+
+KRS-ZP
+
+1/2
+
+2. Nazwa / firma / nazwisko lub pierwszy człon nazwiska
+zło onego
+
+3. Drugi człon nazwiska zło onego
+
+4. Pierwsze imi
+
+5. Drugie imi
+
+6. Numer PESEL
+
+7. Numer KRS
+
+I.4
+
+8. Numer identyfikacyjny REGON
+
+DANE WIERZYCIELA
+1. Czy wierzyciel jest osob fizyczn ?
+
+(Je li zaznaczono odpowied „TAK” pola o numerach 7 i 8 nale y przekre li .)
+
+2. Nazwa / firma / nazwisko lub pierwszy człon nazwiska
+zło onego
+
+3. Drugi człon nazwiska zło onego
+
+4. Pierwsze imi
+
+5. Drugie imi
+
+TAK
+
+NIE
+
+TAK
+
+NIE
+
+6. Numer PESEL
+
+7. Numer KRS
+
+I.5
+
+8. Numer identyfikacyjny REGON
+
+DANE WIERZYCIELA
+1. Czy wierzyciel jest osob fizyczn ?
+
+(Je li zaznaczono odpowied „TAK” pola o numerach 7 i 8 nale y przekre li .)
+
+2. Nazwa / firma / nazwisko lub pierwszy człon nazwiska
+zło onego
+
+3. Drugi człon nazwiska zło onego
+
+4. Pierwsze imi
+
+5. Drugie imi
+
+6. Numer PESEL
+
+7. Numer KRS
+
+Cz
+
+II
+
+II.1
+
+PODPISY OSÓB SKŁADAJ CYCH WNIOSEK
+
+8. Numer identyfikacyjny REGON
+
+KRS-ZP
+
+2/2

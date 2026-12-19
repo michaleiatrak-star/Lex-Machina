@@ -1,0 +1,589 @@
+1. Identyfikator podatkowy NIP / numer PESEL podatnika (skreśl ten, którego nie wskazujesz)
+3. Numer dokumentu
+4. Status
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+2. Identyfikator podatkowy NIP / numer PESEL małżonka (skreśl ten, którego nie wskazujesz)
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+PIT-37
+Zeznanie o wysokości osiągniętego dochodu (poniesionej straty)
+za rok podatkowy
+5. Rok
+└────┴────┴────┴────┘
+Zeznanie PIT-37 wypełniasz, jeśli:
+1) podatek dochodowy od osób fizycznych obliczasz według skali podatkowej wyłącznie od przychodów uzyskanych w Polsce oraz wykazywanych w PIT-11, PIT-11A, PIT-40A, PIT-R lub IFT-1R,
+2) nie doliczasz dochodów małoletnich dzieci do swoich dochodów,
+3) nie odliczasz straty z lat ubiegłych,
+4) nie odliczasz podatku dochodowego od przychodów z budynków.
+Informacje jak wypełnić i złożyć zeznanie znajdziesz na stronie: www.podatki.gov.pl.
+W formularzu wypełnij pola jasne. Wypełnij je czytelnie, czarnym lub niebieskim kolorem. Pola ciemne wypełni urząd skarbowy.
+Podstawa prawna: Art. 45 ust. 1 ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych, zwanej dalej „ustawą”.
+Termin składania: Od 15 lutego do 30 kwietnia roku następującego po roku podatkowym. Jeśli jesteś nierezydentem i zamierzasz wyjechać z Polski przed 30 kwietnia, złóż zeznanie
+zanim wyjedziesz.
+Sposób składania: Ten formularz możesz złożyć elektronicznie na stronie: www.podatki.gov.pl. Możesz go złożyć również papierowo w dowolnym urzędzie skarbowym, a także
+np. w konsulacie lub nadać na poczcie. Niezależnie od miejsca złożenia zeznania w poz. 6 wpisz swój urząd skarbowy.
+A. Urząd skarbowy oraz cel złożenia zeznania
+6. Urząd skarbowy właściwy według miejsca zamieszkania w dniu składania zeznania1)
+7. Składasz (zaznacz właściwy kwadrat):
+8. Rodzaj korekty (zaznacz właściwy kwadrat):
+❑ 1. zeznanie
+❑ 2. korektę zeznania
+❑ 1. korekta zeznania
+❑ 2. korekta zeznania składana w postępowaniu podatkowym dotyczącym unikania opodatkowania
+2)
+3)
+B. Sposób rozliczenia podatku
+9. Sposób rozliczenia podatku (z kwadratów od 1 do 4 zaznacz tylko jeden z nich. Jeśli spełniasz warunki, dodatkowo możesz zaznaczyć kwadrat 5 lub 6):
+❑ 1. indywidualnie
+❑ 2. wspólnie z małżonkiem
+❑ 3. jako wdowa/wdowiec
+❑ 4. jako osoba samotnie wychowująca dzieci
+❑ 5. jako nierezydent w sposób wskazany w art. 29 ust. 4 ustawy – w przypadku podatnika
+❑ 6. jako nierezydent w sposób wskazany w art. 29 ust. 4 ustawy – w przypadku małżonka
+C. Dane identyfikacyjne i aktualny adres zamieszkania
+Możesz nie podawać adresu małżonka, jeśli wspólnie rozliczacie podatek i macie ten sam adres. Nie podajesz adresu małżonka, jeśli rozliczasz podatek jako
+wdowa/wdowiec.
+C.1. Dane podatnika
+10. Nazwisko
+11. Pierwsze imię
+12. Data urodzenia (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+13. Kraj
+16. Gmina
+14. Województwo
+15. Powiat
+17. Ulica
+18. Numer domu
+20. Miejscowość
+19. Numer lokalu
+21. Kod pocztowy
+C.2. Dane małżonka
+22. Nazwisko
+23. Pierwsze imię
+24. Data urodzenia (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+25. Kraj
+28. Gmina
+32. Miejscowość
+26. Województwo
+29. Ulica
+27. Powiat
+30. Numer domu
+31. Numer lokalu
+33. Kod pocztowy
+PIT-37(31) 1/5
+D. Przychody objęte ulgą dla młodych, ulgą na powrót, ulgą dla rodzin 4+ oraz ulgą dla pracujących seniorów
+W części D.1. zaznacz kwadraty przy ulgach, z których korzystasz. W części D.2. wpisz przychody objęte zaznaczonymi ulgami.
+D.1. Rodzaj ulgi
+podatnik
+Ulga dla młodych (art. 21 ust. 1 pkt 148 ustawy)
+34.
+Ulga na powrót (art. 21 ust. 1 pkt 152 ustawy)
+36.
+Ulga dla rodzin 4+ (art. 21 ust. 1 pkt 153 ustawy)
+Jeśli korzystasz z tej ulgi, dołącz do zeznania załącznik PIT/O. W części E załącznika wpisz dane co najmniej czworga dzieci
+uprawniających do skorzystania z ulgi dla rodzin 4+.
+Ulga dla pracujących seniorów (art. 21 ust. 1 pkt 154 ustawy)
+38.
+40.
+D.2. Rodzaj przychodów
+małżonek
+❑
+35.
+❑
+❑
+37.
+❑
+❑
+39.
+❑
+❑
+41.
+❑
+podatnik
+małżonek
+zł,
+1. Przychody z pracy na etacie (art. 12 ust. 1 ustawy)4)
+42.
+2. Przychody z umów zlecenia (art. 13 pkt 8 ustawy)
+44.
+3. Przychody z praktyk absolwenckich i staży uczniowskich (art. 20 ust. 1 ustawy)
+46.
+4. Przychody z zasiłku macierzyńskiego (art. 20 ust. 1 ustawy)
+48.
+5. RAZEM
+Wpisz sumę kwot z wierszy od 1 do 4.
+Suma wykazanych przychodów objętych ulgami nie może przekroczyć 85 528 zł. Limit ten przysługuje odrębnie
+podatnikowi i małżonkowi oraz obejmuje również przychody z pozarolniczej działalności gospodarczej, które korzystają
+z tych ulg, choć nie są wykazywane w tym zeznaniu.
+50.
+gr
+zł,
+gr
+43.
+,
+,
+45.
+,
+,
+47.
+,
+,
+49.
+,
+,
+51.
+,
+,
+E. Dochody/straty ze źródeł przychodów
+W części D.1. zaznacz kwadrat przy uldze, z której korzystasz. W części D.2 wpisz kwotę przychodów
+E.1. Dochody/straty podatnika
+objętych wskazanymi ulgami)
+Źródła przychodów
+Przychód
+a
+b
+Koszty uzyskania
+przychodów
+zł,
+1. Praca na etacie (art. 12 ust. 1 ustawy)4)
+52.
+W poz. 57 wpisz przychody, do których w poz. 58
+stosujesz 50% koszty uzyskania przychodów
+(art. 22 ust. 9 pkt 3 ustawy).
+57.
+2. Emerytury – renty oraz inne krajowe świadczenia
+(art. 34 ust. 7 ustawy)
+59.
+3. Działalność wykonywana osobiście (art. 13 ustawy)
+62.
+gr
+zł,
+Dochód
+(b – c)
+zł,
+gr
+c
+,
+54.
+,
+76.
+W poz. 81 wpisz przychody z praktyk absolwenckich
+oraz staży uczniowskich.
+81.
+W poz. 83 wpisz przychody z zasiłku macierzyńskiego.
+83.
+6. RAZEM
+Wpisz sumę kwot z wierszy od 1 do 5.
+85.
+,
+,
+61.
+64.
+65.
+66.
+,
+,
+70.
+,
+,
+71.
+,
+72.
+73.
+,
+75.
+,
+,
+77.
+,
+,
+78.
+,
+,
+79.
+,
+80.
+,
+82.
+,
+,
+84.
+,
+,
+PIT-37(31) 2/5
+56.
+68.
+,
+5. Inne źródła, niewymienione w wierszach od 1 do 4
+55.
+,
+63.
+,
+74.
+zł
+f
+60.
+W poz. 67 wpisz przychody z umów zlecenia,
+67.
+o których mowa w art. 13 pkt 8 ustawy,
+a w poz. 68 koszty uzyskania dotyczące tych przychodów.
+W poz. 74 wpisz przychody, do których w poz. 75
+stosujesz 50% koszty uzyskania przychodów
+(art. 22 ust. 9 pkt 1-3 ustawy).
+gr
+,
+,
+69.
+zł,
+e
+58.
+,
+4. Prawa autorskie i inne prawa (art. 18 ustawy)
+gr
+d
+53.
+Zaliczka pobrana
+przez płatnika
+Strata
+(c – b)
+86.
+,
+87.
+,
+88.
+,
+E.2. Dochody/straty małżonka
+Źródła przychodów
+Koszty uzyskania
+przychodów
+zł,
+gr
+Przychód
+zł,
+a
+gr
+b
+1. Praca na etacie (art. 12 ust. 1 ustawy)4)
+89.
+W poz. 94 wpisz przychody, do których w poz. 95
+małżonek stosuje 50% koszty uzyskania przychodów
+(art. 22 ust. 9 pkt 3 ustawy).
+94.
+2. Emerytury – renty oraz inne krajowe świadczenia
+(art. 34 ust. 7 ustawy)
+96.
+3. Działalność wykonywana osobiście (art. 13 ustawy)
+99.
+W poz. 104 wpisz przychody z umów zlecenia,
+o których mowa w art. 13 pkt 8 ustawy, a w poz. 105
+koszty uzyskania dotyczące tych przychodów.
+104.
+4. Prawa autorskie i inne prawa (art. 18 ustawy)
+106.
+W poz. 111 wpisz przychody, do których w poz. 112
+małżonek stosuje 50% koszty uzyskania przychodów
+(art. 22 ust. 9 pkt 1-3 ustawy).
+111.
+5. Inne źródła, niewymienione w wierszach od 1 do 4
+113.
+W poz. 118 wpisz przychody z praktyk absolwenckich
+oraz staży uczniowskich.
+118.
+W poz. 120 wpisz przychody z zasiłku macierzyńskiego.
+120.
+6. RAZEM
+Wpisz sumę kwot z wierszy od 1 do 5.
+122.
+Dochód
+(b – c)
+zł,
+c
+,
+gr
+zł,
+d
+90.
+Zaliczka pobrana
+przez płatnika
+Strata
+(c – b)
+gr
+zł
+e
+91.
+f
+92.
+93.
+,
+95.
+,
+,
+,
+,
+97.
+98.
+,
+,
+100.
+,
+101.
+102.
+103.
+,
+105.
+,
+,
+107.
+,
+,
+108.
+,
+109.
+110.
+,
+112.
+,
+,
+,
+114.
+,
+115.
+,
+116.
+,
+117.
+,
+,
+119.
+,
+,
+121.
+,
+,
+123.
+,
+124.
+125.
+,
+,
+F. Odliczenia od dochodu
+podatnik
+małżonek
+zł,
+Składki na ubezpieczenia społeczne
+Odliczenie podatnika nie może być większe niż kwota z poz. 87.
+Odliczenie małżonka nie może być większe niż kwota z poz. 124.
+Odliczenia – wykazane w części B załącznika PIT/O
+Odliczenie podatnika nie może być większe niż kwota, którą otrzymasz, jeśli od kwoty z poz. 87 odejmiesz kwotę z poz. 126.
+Odliczenie małżonka nie może być większe niż kwota, którą otrzymasz, jeśli od kwoty z poz. 124 odejmiesz kwotę z poz. 127.
+Ulga odsetkowa – wykazana w części B.1. załącznika PIT/D
+Odliczenie nie może być większe niż kwota, którą otrzymasz, jeśli od sumy kwot z poz. 87 i poz. 124 odejmiesz kwoty
+z poz. od 126 do 129.
+Dochód po odliczeniach
+Od sumy kwot z poz. 87 i poz. 124 odejmij kwoty z poz. od 126 do 130.
+126.
+Odliczenia mieszkaniowe – wykazane w części B.3. załącznika PIT/D
+Odliczenia nie mogą być większe niż kwota w poz. 131. Jeśli są większe, w tym roku odliczasz je w kwocie z poz. 131,
+a nadwyżkę możesz odliczyć w następnych latach.
+132.
+gr
+zł,
+gr
+127.
+,
+,
+128.
+129.
+,
+,
+130.
+,
+131.
+,
+,
+G. Obliczenie podatku
+Podstawa obliczenia podatku (po zaokrągleniu do pełnych złotych) 5)
+Jeśli rozliczasz podatek indywidualnie, wpisz wynik, który otrzymasz, jeśli od kwoty z poz. 131 odejmiesz kwotę z poz. 132.
+Jeśli rozliczasz podatek wspólnie z małżonkiem, jako wdowa/wdowiec albo jako osoba samotnie wychowująca dzieci, od kwoty
+z poz. 131 odejmij kwotę z poz. 132, a otrzymany wynik podziel przez 2.
+Obliczony podatek według skali podatkowej
+Jeśli rozliczasz podatek indywidualnie, wpisz podatek obliczony od podstawy z poz. 133.
+Jeśli rozliczasz podatek wspólnie z małżonkiem, jako wdowa/wdowiec albo jako osoba samotnie wychowująca dzieci, wpisz
+podatek obliczony od podstawy z poz. 133 i pomnożony przez 2.
+Jeśli wynik jest liczbą ujemną, wpisz 0.
+Doliczenia do podatku
+135. Tytuł (wymień):
+133.
+zł
+134.
+zł,
+gr
+zł,
+gr
+zł,
+gr
+136.
+H. Odliczenia od podatku
+podatnik
+małżonek
+zł,
+Odliczenia – wykazane w części C załącznika PIT/O
+Odliczenia nie mogą być większe niż suma kwot z poz. 134 i poz. 136.
+137.
+Podatek po odliczeniach
+Od sumy kwot z poz. 134 i poz. 136 odejmij kwoty z poz. 137 i poz. 138.
+139.
+Odliczenia mieszkaniowe – wykazane w części C.2. załącznika PIT/D
+Odliczenia nie mogą być większe niż kwota z poz. 139. Jeśli są większe, w tym roku odliczasz je w kwocie z poz. 139,
+a nadwyżkę możesz odliczyć w następnych latach.
+140.
+gr
+138.
+,
+,
+,
+,
+PIT-37(31) 3/5
+I. Obliczenie zobowiązania podatkowego
+Podatek należny (po zaokrągleniu do pełnych złotych)5)
+Od kwoty z poz. 139 odejmij kwotę z poz. 140.
+141.
+PODATEK DO ZAPŁATY
+142.
+zł
+Tę poz. wypełnij, jeśli podatek należny jest równy zaliczkom pobranym przez płatników lub od nich większy.
+Kwotę tę otrzymasz, jeśli od kwoty z poz. 141 odejmiesz kwoty z poz. 88 i poz. 125.
+zł
+NADPŁATA PODATKU
+143.
+Tę poz. wypełnij, jeśli podatek należny jest mniejszy od zaliczek pobranych przez płatników.
+Kwotę tę otrzymasz, jeśli od sumy kwot z poz. 88 i poz. 125 odejmiesz kwotę z poz. 141.
+zł
+J. Dodatkowy zwrot z tytułu ulgi na dzieci, jeśli ulga jest większa
+od podatku
+podatnik
+małżonek
+zł,
+Składki na ubezpieczenia społeczne i zdrowotne6)
+144.
+gr
+zł,
+gr
+145.
+,
+Różnica między przysługującą ulgą na dzieci a ulgą na dzieci odliczoną w zeznaniu 7)
+146.
+Podatnik - od sumy kwot z poz. 7 części E załącznika PIT/O odejmij kwotę wykazaną w części C tego załącznika w kolumnie
+„podatnik” w wierszu „Ulga na dzieci”.
+Małżonek - od sumy kwot z poz. 8 części E załącznika PIT/O odejmij kwotę wykazaną w części C tego załącznika w kolumnie
+„małżonek” w wierszu „Ulga na dzieci”.
+Dodatkowy zwrot z tytułu ulgi na dzieci8)
+148.
+Wpisz sumę kwot z poz. 146 i poz. 147. Kwota nie może być większa niż suma kwot z poz. 144 i poz. 145.
+,
+147.
+,
+,
+,
+149.
+ŁĄCZNY ZWROT
+Wpisz sumę kwot z poz. 143 i poz. 148.
+,
+K. Dochody (przychody) wykazane na podstawie art. 45 ust. 3c ustawy
+Poz. 150 wypełnij, jeśli jesteś polskim rezydentem podatkowym i w roku podatkowym uzyskałeś dochody (przychody), od których na podstawie art. 30a ust. 2a
+ustawy płatnik pobrał 19% zryczałtowany podatek dochodowy z tytułu należności przekazanych na rzecz podatników (uprawnionych z papierów wartościowych
+zapisanych na rachunkach zbiorczych), których tożsamość nie została płatnikowi ujawniona.
+Dochody (przychody)
+150.
+zł,
+gr
+L. 1,5% podatku należnego na rzecz organizacji pożytku publicznego (OPP)
+Jeśli podasz numer wpisu do Krajowego Rejestru Sądowego (numer KRS) OPP wybranej z wykazu zamieszczonego na stronie Narodowego Instytutu Wolności - Centrum
+Rozwoju Społeczeństwa Obywatelskiego oraz wpiszesz kwotę, to złożysz wniosek o przekazanie tej kwoty OPP. W poz. 153 możesz podać cel, na jaki chciałbyś, aby
+wskazana przez Ciebie OPP przeznaczyła tę kwotę (cel szczegółowy). Jeśli zaznaczysz kwadrat w poz. 154, wyrazisz zgodę na to, żeby urząd skarbowy przekazał OPP: imię,
+nazwisko, adres wraz z informacją o kwocie z poz. 152.
+151. Numer KRS
+Kwota dla OPP
+Kwota, jaką chcesz przekazać, nie może być większa niż 1,5% podatku
+należnego (1,5% kwoty z poz. 141). Zaokrąglij ją do pełnych dziesiątek
+groszy w dół.
+152.
+zł,
+gr
+154. Wyrażam zgodę
+153. Cel szczegółowy
+❑
+M. Informacje o załącznikach
+W poz. od 155 do 158 podaj liczbę załączników, które składasz. Poz. 159 i poz. 160 wypełnij, jeśli załącznik PIT/D dołączasz do innego zeznania. Poz. 161 wypełnij,
+jeśli PIT/D jest załącznikiem do zeznania, które składa małżonek.
+PIT/O
+155.
+Certyfikat rezydencji
+PIT-2K
+156.
+158.
+160. Kod zeznania, do którego został dołączony załącznik PIT/D
+(zaznacz właściwy kwadrat):
+159. Załącznik PIT/D dołącza do swojego zeznania (zaznacz właściwy kwadrat):
+❑
+PIT/D
+157.
+❑
+❑
+❑ 2. PIT-36
+1. PIT-28
+1. podatnik
+2. małżonek
+161. Imię i nazwisko małżonka, jego identyfikator podatkowy i urząd skarbowy, do którego zostało złożone zeznanie z załącznikiem PIT/D
+❑ 3. PIT-37
+N. Rachunek osobisty do zwrotu nadpłaty
+Jeśli z zeznania wynika nadpłata lub dodatkowy zwrot z tytułu ulgi na dzieci, możesz wpisać rachunek bankowy lub rachunek w spółdzielczej kasie oszczędnościowo-kredytowej (SKOK), którego jesteś posiadaczem (współposiadaczem). Jeśli rozliczasz podatek wspólnie z małżonkiem, możesz wpisać rachunek, którego
+posiadaczem (współposiadaczem) jest Twój małżonek. Nie może to być rachunek związany z prowadzoną działalnością gospodarczą. Możesz nie wpisywać
+rachunku, jeśli zgłoszony poprzednio jest aktualny. Jeśli wpiszesz nowy rachunek, zastąpi on rachunek, który wcześniej zgłosiłeś do zwrotu podatku lub nadpłaty.
+162. Kto zgłasza rachunek (zaznacz właściwe kwadraty, przy czym kwadrat nr 2 możesz zaznaczyć tylko wtedy, gdy rozliczasz podatek wspólnie z małżonkiem):
+❑ 1. podatnik
+❑ 2. małżonek
+163. Kraj siedziby banku/oddziału (uzupełnij, jeśli wpisałeś rachunek zagraniczny)
+164. Waluta, w której jest prowadzony rachunek
+└────┴────┴────┘
+165. Pełny numer rachunku (w przypadku rachunku zagranicznego podaj kod SWIFT):
+1. Numer IBAN:
+PIT-37(31) 4/5
+2. Kod SWIFT:
+O. Karta Dużej Rodziny (KDR)
+Możesz nie podawać tej informacji.
+166. Osoba posiadająca ważną KDR (kwadrat nr 2 możesz zaznaczyć tylko wtedy, gdy rozliczasz podatek wspólnie z małżonkiem):
+❑ 1. podatnik
+❑ 2. małżonek
+P. Dane kontaktowe
+Możesz podać telefon lub e-mail, które ułatwią urzędowi skarbowemu kontakt z Tobą w sprawie tego formularza.
+167. Telefon
+168. E-mail
+Q. Oświadczenie i podpis podatnika/małżonka/osoby reprezentującej podatnika lub małżonka
+Jeśli rozliczasz podatek wspólnie z małżonkiem i sam podpisujesz zeznanie, to jednocześnie oświadczasz, że małżonek upoważnił Cię do złożenia wniosku o łączne
+opodatkowanie Waszych dochodów. Oświadczenie to składasz pod rygorem odpowiedzialności karnej za fałszywe zeznania.
+169. Podpis podatnika
+170. Podpis małżonka
+171. Imię i nazwisko oraz podpis osoby uprawnionej do podpisania zeznania w imieniu podatnika lub małżonka
+Objaśnienia
+1)
+Jeśli Twoje miejsce zamieszkania w Polsce ustało w ciągu roku, właściwy jest urząd skarbowy według ostatniego miejsca zamieszkania w Polsce. Jeśli jesteś
+nierezydentem, właściwy jest urząd skarbowy dla osób zagranicznych.
+2) Korektę składasz na podstawie art. 81 ustawy z dnia 29 sierpnia 1997 r. - Ordynacja podatkowa.
+3) Korektę składasz na podstawie art. 81b § 1a ustawy z dnia 29 sierpnia 1997 r. - Ordynacja podatkowa. Do tej korekty dołączasz uzasadnienie przyczyn jej złożenia.
+4) Praca na etacie to praca wykonywana na podstawie stosunku służbowego, stosunku pracy, spółdzielczego stosunku pracy lub pracy nakładczej.
+5) Zaokrąglasz w ten sposób, że jeśli końcówka jest mniejsza niż 50 groszy - pomijasz ją. Jeśli wynosi 50 groszy lub więcej – zaokrąglasz w górę do pełnych złotych.
+6) Wpisujesz składki, o których mowa w art. 27f ust. 9 ustawy. Jeśli jesteś rodzicem, opiekunem prawnym dziecka albo rodzicem zastępczym i z drugim rodzicem,
+opiekunem prawnym dziecka albo rodzicem zastępczym pozostawałeś przez cały rok podatkowy w związku małżeńskim, wypełniasz zarówno poz. "podatnik", jak
+i poz. "małżonek". Obie te poz. wypełniasz również wtedy, gdy związek małżeński zawarłeś przed rozpoczęciem roku podatkowego, a Twój małżonek zmarł w trakcie
+roku podatkowego.
+7) Poz. 147 wypełniasz, jeśli rozliczasz podatek wspólnie z małżonkiem.
+8) Jeśli jesteś rodzicem, opiekunem prawnym dziecka albo rodzicem zastępczym i z drugim rodzicem, opiekunem prawnym dziecka albo rodzicem zastępczym
+pozostawałeś przez cały rok podatkowy w związku małżeńskim i za ten rok składacie odrębne zeznania PIT-36 albo PIT-37, suma kwot z poz. "Dodatkowy zwrot
+z tytułu ulgi na dzieci" z tych zeznań nie może przekroczyć sumy składek z poz. 144 i poz. 145. Na podstawie art. 72 § 1a ustawy z dnia 29 sierpnia 1997 r. - Ordynacja
+podatkowa dodatkowy zwrot z tytułu ulgi na dzieci traktuje się na równi z nadpłatą.
+Pouczenia
+Jeśli nie wpłacisz podatku do zapłaty w obowiązującym terminie lub wpłacisz go w niepełnej wysokości, to na podstawie tego zeznania możemy wystawić tytuł
+wykonawczy. Będziemy działać zgodnie z ustawą z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (art. 3a § 1 pkt 1).
+Jeśli podasz nieprawdę lub zataisz prawdę i przez to narazisz podatek na uszczuplenie, grozi Ci odpowiedzialność przewidziana w Kodeksie karnym skarbowym.
+PIT-37(31) 5/5

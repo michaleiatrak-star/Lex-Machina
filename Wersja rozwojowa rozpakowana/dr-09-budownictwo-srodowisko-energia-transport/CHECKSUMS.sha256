@@ -2,8 +2,8 @@ c7c6aa62c1c293f8b1ea51a9d77cf7bfc0743b629d42a0c8fc0d73fa3edbe5ad  ./KATALOG-TJ.m
 3b53538fc53bbb1d769bd21021fa5fd1fc8a17c7cb5b868e002ab26b12307ca1  ./MAPA-AKTOW.md
 f8f4c4cd2692e6ee3919ea21e0ef21380cdfd7a6d8fa84666414acf427c09ad5  ./MAPA-POKRYCIA.md
 b98cd207fee28b302956c1019e3235e74c558cdb35e87764a20020e630672fdb  ./PORTABILITY-MANIFEST.md
-33822ac1c9a8832c04460ea8d64c0d14b8c5c2beea32bb4acf35ccd2f82b78f8  ./SKILL.md
-dae52ee5636c310566c218dd77ced2aa4273d1f65e6d2728920900df516a505a  ./WZORY-URZEDOWE.md
+266d7c15bdfabce3ac0bb70414483af9a012147777bb7bed428683d9670abf03  ./SKILL.md
+9ee1966319ea2b350010b74b2639a562fe192ee02e70df78c503dc5b3b8dabf2  ./WZORY-URZEDOWE.md
 a26e0ecdd82d926b5fbc5fdb70950895a2b41c69d18c97724274c1394341fae4  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
 d545e5f97041a67d087e24d80d3ce50907e55da40b97a75c662d1281aa506116  ./modules/mod-GDDKiA-specustawa-drogowa-ZRID.md
@@ -59,5 +59,5 @@ a0c44e042d185f103bacbe6dcd4d95142cb51271f64a30278dd9942019422b14  ./modules/ochr
 16947ae49ed78d7a9f925f2b1808490cbe49d57f4b5e6a46d46d913d02a24a49  ./modules/ochrona-zabytkow/czesc-04-dps-linie-napowietrzne.md
 8b19e1787f287d057a328eacab2245d75dd8b44c6d51f474d3a035ce35ec1286  ./modules/ochrona-zabytkow/czesc-05-plac-zabaw-mikrokawalerki.md
 6b1f642a2ff72fb018d4147693379a9e75d6f83ea25b68a27ff1301d313b73b3  ./modules/ochrona-zabytkow/czesc-06-parking-przeksztalcenie-cross.md
-331e52272763e3ceb5e97840f1c2560c3cb7688edc1bbd94226766c8eb1ed762  ./references/CHANGELOG.md
+7a8d5bf45bc09cbf0cf937e12ac12f5dd44cb1b3dd1e1c24236e7b3e26f06702  ./references/CHANGELOG.md
 abe6aa1f0c7be329d8f30b4e26b575581c1ed0421413f61d72d7af313e414223  ./references/HISTORIA-ZMIAN-PLIKOW.md

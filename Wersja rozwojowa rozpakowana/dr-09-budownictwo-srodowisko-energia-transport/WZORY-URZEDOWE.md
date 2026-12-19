@@ -2,7 +2,7 @@
 
 <!-- wzory:start -->
 
-## Wzory urzędowe — DR-09 (167 z Dz.U., 0 z urzędów)
+## Wzory urzędowe — DR-09 (167 z Dz.U., 219 z urzędów)
 
 Generowane przez `audyt-systemu-v4/scripts/wzory_urzedowe.py indeksy` z rejestrów `JUR:wzory-urzedowe` (stan 2026-12-19). Przed użyciem wzoru sprawdź aktualność: `isap_lookup` aktu (status, zmiany po t.j.) albo `wzory_urzedowe.py sprawdz --online`; wzór zmieniony lub uchylony = ostrzeżenie w odpowiedzi, nie blokada.
 
@@ -175,5 +175,13 @@ Generowane przez `audyt-systemu-v4/scripts/wzory_urzedowe.py indeksy` z rejestr�
 | w sprawie wzorów wniosków o odstępstwa od zakazów dotyczących niektórych substancji kontrolowanych | Dz.U. 2015 poz. 2052 | strony | `DU:2015/2052` |
 | w sprawie wzoru formularza przyjęcia odpadów metali | Dz.U. 2013 poz. 1607 | strony | `DU:2013/1607` |
 | w sprawie wzoru kwartalnego sprawozdania o wysokości uiszczonej wpłaty na fundusz likwidacyjny | Dz.U. 2021 poz. 393 t.j. | strony | `DU:2012/43` |
+
+Formularze urzędów: pełna lista (symbol, tytuł, id w rejestrze) w `JUR:wzory-urzedowe`, plik i nagłówek z tabeli.
+
+| Urząd | Kategoria | Formularzy | Gdzie |
+|---|---|---|---|
+| BIZNES | Proces budowlany | 91 | `indeks-BIZNES.md` → „## Proces budowlany” |
+| BIZNES | Transport i pojazdy | 91 | `indeks-BIZNES.md` → „## Transport i pojazdy” |
+| BIZNES | Środowisko i energia | 37 | `indeks-BIZNES.md` → „## Środowisko i energia” |
 
 <!-- wzory:koniec -->

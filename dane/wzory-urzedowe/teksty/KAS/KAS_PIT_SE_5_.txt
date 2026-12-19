@@ -1,0 +1,336 @@
+POLTAX
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+1. Identyfikator podatkowy NIP podatnika
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+PIT/SE
+Informacja o wysokości dochodu osiągniętego z działalności gospodarczej
+prowadzonej na podstawie zezwolenia na terenie specjalnej strefy ekonomicznej
+lub na podstawie decyzji o wsparciu
+za rok podatkowy
+3. Nr załącznika1)
+2. Rok
+└────┴────┴────┴────┘
+└────┴────┘
+Załącznik do zeznań: PIT-36, PIT-36S, PIT-36L i PIT-36LS.
+Formularz jest przeznaczony dla podatników podatku dochodowego od osób fizycznych prowadzących działalność gospodarczą oraz będących wspólnikami spółek
+niebędących osobą prawną, w rozumieniu ustawy, którzy są beneficjentami pomocy. Formularz stosuje się również do wspólników spółek cywilnych i przedsiębiorstw
+w spadku.
+A. Dane identyfikacyjne podatnika
+4. Nazwisko
+5. Pierwsze imię
+6. Data urodzenia (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+B. Dane dotyczące posiadanych zezwoleń lub decyzji o wsparciu 2)
+B.1. Dane identyfikacyjne przedsiębiorcy posiadającego zezwolenie lub decyzję o wsparciu (1)
+7. Numer zezwolenia lub decyzji o wsparciu
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+9. Data rozpoczęcia działalności (dzień - miesiąc - rok)3)
+8. Data wydania zezwolenia lub decyzji o wsparciu (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+10. Nazwisko i imię lub nazwa spółki
+11. Identyfikator podatkowy NIP podmiotu wskazanego w poz. 10
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+12. Udział podatnika w spółce niebędącej osobą prawną (po zaokrągleniu do dwóch miejsc po przecinku)
+└────┴────┴────┘,└────┴────┘%
+B.1.1. Ustalenie dopuszczalnej wartości pomocy publicznej
+(od dnia uzyskania zezwolenia lub decyzji o wsparciu do ostatniego dnia roku, którego dotyczy zeznanie). Należy wykazać dane dotyczące przedsiębiorcy
+posiadającego zezwolenie lub decyzję o wsparciu.
+Wartość
+zł,
+Koszty kwalifikujące się do objęcia pomocą publiczną narastająco5)
+13.
+Maksymalna wartość pomocy publicznej6)
+15.
+Pomoc udzielona na podstawie ustawy w ramach zezwolenia lub decyzji o wsparciu
+z poz. 77)
+17.
+Inne wsparcie objęte pomocą8)
+19.
+Zdyskontowana wartość pomocy publicznej lub
+kosztów kwalifikowanych na dzień uzyskania
+zezwolenia lub decyzji o wsparciu4)
+zł,
+gr
+gr
+14.
+,
+,
+16.
+,
+,
+18.
+,
+,
+20.
+,
+,
+B.2. Dane identyfikacyjne przedsiębiorcy posiadającego zezwolenie lub decyzję o wsparciu (2)
+7. Numer zezwolenia lub decyzji o wsparciu
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+8. Data wydania zezwolenia lub decyzji o wsparciu (dzień - miesiąc - rok)
+9. Data rozpoczęcia działalności (dzień - miesiąc - rok)3)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+10. Nazwisko i imię lub nazwa spółki
+11. Identyfikator podatkowy NIP podmiotu wskazanego w poz. 10
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+12. Udział podatnika w spółce niebędącej osobą prawną (po zaokrągleniu do dwóch miejsc po przecinku)
+└────┴────┴────┘,└────┴────┘%
+PIT/SE(5) 1/4
+POLTAX
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+B.2.1. Ustalenie dopuszczalnej wartości pomocy publicznej
+(od dnia uzyskania zezwolenia lub decyzji o wsparciu do ostatniego dnia roku, którego dotyczy zeznanie). Należy wykazać dane dotyczące przedsiębiorcy
+posiadającego zezwolenie lub decyzję o wsparciu.
+Zdyskontowana wartość pomocy publicznej lub
+kosztów kwalifikowanych na dzień uzyskania
+zezwolenia lub decyzji o wsparciu4)
+zł, gr
+gr
+14.
+Wartość
+zł,
+Koszty kwalifikujące się do objęcia pomocą publiczną narastająco5)
+13.
+Maksymalna wartość pomocy publicznej6)
+15.
+Pomoc udzielona na podstawie ustawy w ramach zezwolenia lub decyzji o wsparciu
+z poz. 77)
+17.
+Inne wsparcie objęte pomocą8)
+19.
+,
+,
+16.
+,
+,
+18.
+,
+,
+20.
+,
+,
+C. Ustalenie wielkości dochodu podlegającego zwolnieniu z podatku z działalności gospodarczej prowadzonej na
+podstawie zezwoleń na terenie specjalnej strefy ekonomicznej lub na podstawie decyzji o wsparciu9)
+W poz. 21 i 22 podatnik wskazuje sumę przychodów i poniesionych kosztów uzyskania przychodów z działalności gospodarczej w roku podatkowym, za który jest
+składane zeznanie, określonej w zezwoleniach przedsiębiorcy. W poz. 26 i 27 podatnik wskazuje sumę przychodów i kosztów uzyskania przychodów w związku
+z realizacją nowej inwestycji określonej w decyzjach o wsparciu.
+C.1. Dane dotyczące zezwolenia (zezwoleń)
+Przychody z działalności gospodarczej określonej w zezwoleniach
+21.
+Koszty uzyskania przychodów z działalności gospodarczej określonej w zezwoleniach
+22.
+Dochód z działalności gospodarczej określonej w zezwoleniach
+23.
+Od kwoty z poz. 21 należy odjąć kwotę z poz. 22. Jeżeli wynik jest liczbą ujemną, należy wpisać 0.
+Kwalifikowany dochód z kwalifikowanego prawa własności intelektualnej
+24.
+Strata z działalności gospodarczej określonej w zezwoleniach
+25.
+Od kwoty z poz. 22 należy odjąć kwotę z poz. 21. Jeżeli wynik jest liczbą ujemną, należy wpisać 0.
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+C.2. Dane dotyczące decyzji o wsparciu
+Przychody z działalności gospodarczej określonej w decyzjach o wsparciu
+26.
+Koszty uzyskania przychodów z działalności gospodarczej określonej w decyzjach o wsparciu
+27.
+Dochód z działalności gospodarczej określonej w decyzjach o wsparciu
+28.
+Od kwoty z poz. 26 należy odjąć kwotę z poz. 27. Jeżeli wynik jest liczbą ujemną, należy wpisać 0.
+Kwalifikowany dochód z kwalifikowanego prawa własności intelektualnej
+Od kwoty z poz. 24 należy odjąć kwotę z poz. 25
+29.
+Strata z działalności gospodarczej określonej w decyzjach o wsparciu
+30.
+Od kwoty z poz. 27 należy odjąć kwotę z poz. 26. Jeżeli wynik jest liczbą ujemną, należy wpisać 0.
+D. Dane dotyczące rozliczenia pomocy publicznej10)
+Od kwoty z poz. 22 należy odjąć kwotę z poz. 21.
+W poz. 31 i 32 należy wskazać zezwolenia / decyzje o wsparciu, w ramach których podatnik korzysta z pomocy publicznej w formie zwolnienia podatkowego w roku
+podatkowym, za który jest składane zeznanie.
+D.1. Dane dotyczące zezwolenia / decyzji o wsparciu (1)
+31. Numer zezwolenia / decyzji o wsparciu
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+32. Data wydania zezwolenia / decyzji o wsparciu (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+Dochód podlegający zwolnieniu z podatku
+Kwota wykazana w poz. 33 nie może być większa niż suma kwot z poz. 23 i 28.
+33.
+zł,
+D.1.1. Dane dotyczące beneficjenta pomocy
+Od kwoty z poz. 24 należy odjąć kwotę z poz. 25
+Wypełniają wyłącznie podatnicy będący wspólnikami spółek osobowych dokonujących odliczenia w ramach zezwolenia / decyzji o wsparciu wskazanych w poz. 31.
+34. Nazwa spółki
+PIT/SE(5)
+2/4
+gr
+POLTAX
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+35. Identyfikator podatkowy NIP
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+D.2. Dane dotyczące zezwolenia / decyzji o wsparciu (2)
+31. Numer zezwolenia / decyzji o wsparciu
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+32. Data wydania zezwolenia / decyzji o wsparciu (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+Dochód podlegający zwolnieniu z podatku
+33.
+Kwota wykazana w poz. 33 nie może być większa niż suma kwot z poz. 23 i 28.
+zł,
+gr
+D.2.1. Dane dotyczące beneficjenta pomocy
+Od kwoty z poz. 24 należy odjąć kwotę z poz. 25
+Wypełniają wyłącznie podatnicy będący wspólnikami spółek osobowych dokonujących odliczenia w ramach zezwolenia / decyzji o wsparciu wskazanych w poz. 31.
+34. Nazwa spółki
+35. Identyfikator podatkowy NIP
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+Razem dochód podlegający zwolnieniu z podatku
+36.
+Kwota z poz. 36 musi być równa sumie kwot z poz. 33 oraz musi być równa sumie kwot z poz. 23 i 28.
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+E. Dane dotyczące cofniętych zezwoleń lub uchylonych decyzji o wsparciu11)
+Od kwoty z poz. 24 należy odjąć kwotę z poz. 25
+E.1. Dane dotyczące cofniętego zezwolenia lub uchylonej decyzji o wsparciu (1)
+37. Numer cofniętego zezwolenia lub uchylonej decyzji o wsparciu
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+38. Data cofnięcia zezwolenia lub uchylenia decyzji o wsparciu (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+Podatek należny od dochodu wynikającego z cofniętego zezwolenia albo od dochodu wynikającego z uchylonej decyzji
+o wsparciu, zgodnie z art. 21 ust. 5c pkt 1 lit. a ustawy
+39.
+Podatek należny od dochodu wynikającego z cofniętego zezwolenia albo od dochodu wynikającego z uchylonej decyzji
+o wsparciu, zgodnie z art. 21 ust. 5c pkt 1 lit. b ustawy
+40.
+Podatek należny od dochodu wynikającego z cofniętego zezwolenia albo od dochodu wynikającego z uchylonej decyzji
+o wsparciu, zgodnie z art. 21 ust. 5c pkt 2 ustawy
+41.
+Podatek zapłacony w związku z cofnięciem zezwolenia lub uchyleniem decyzji o wsparciu, uiszczony w rozliczeniu
+zaliczki za wybrany okres wpłaty zaliczek
+42.
+E.2. Dane dotyczące cofniętego zezwolenia lub uchylonej decyzji o wsparciu (2)
+37. Numer cofniętego zezwolenia lub uchylonej decyzji o wsparciu
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+38. Data cofnięcia zezwolenia lub uchylenia decyzji o wsparciu (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+Podatek należny od dochodu wynikającego z cofniętego zezwolenia albo od dochodu wynikającego z uchylonej decyzji
+o wsparciu, zgodnie z art. 21 ust. 5c pkt 1 lit. a ustawy
+39.
+Podatek należny od dochodu wynikającego z cofniętego zezwolenia albo od dochodu wynikającego z uchylonej decyzji
+o wsparciu, zgodnie z art. 21 ust. 5c pkt 1 lit. b ustawy
+40.
+Podatek należny od dochodu wynikającego z cofniętego zezwolenia albo od dochodu wynikającego z uchylonej decyzji
+o wsparciu, zgodnie z art. 21 ust. 5c pkt 2 ustawy
+41.
+Podatek zapłacony w związku z cofnięciem zezwolenia lub uchyleniem decyzji o wsparciu, uiszczony w rozliczeniu
+zaliczki za wybrany okres wpłaty zaliczek
+42.
+Razem podatek podlegający doliczeniu do podatku zgodnie z art. 21 ust. 5c ustawy
+43.
+Należy wskazać sumę kwot z poz. 39-41 pomniejszoną o kwotę z poz. 4212).
+F. Wielkość kosztów kwalifikowanych, rozliczanych w ramach ulgi B+R
+(wypełniają podatnicy, którzy posiadają zezwolenia na prowadzenie działalności na terenie specjalnych stref ekonomicznych lub decyzje o wsparciu)
+Koszty kwalifikowane odliczone od podstawy obliczenia podatku w ramach ulgi B+R 13)
+44.
+45. Numer zezwolenia lub decyzji o wsparciu, w ramach których zostały poniesione koszty kwalifikowane
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+PIT/SE(5)
+3/4
+POLTAX
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+Objaśnienia
+1)
+Należy podać kolejny numer załącznika PIT/SE.
+2)
+Należy wskazać wszystkie zezwolenia na prowadzenie działalności na terenie specjalnej strefy ekonomicznej lub decyzje o wsparciu, na podstawie których
+przedsiębiorca poniósł koszty kwalifikujące się do objęcia pomocą publiczną. W przypadku spółki cywilnej należy podać dane o zezwoleniach lub o decyzjach
+o wsparciu uzyskanych przez spółkę cywilną lub jej wspólników.
+3)
+Przez datę rozpoczęcia działalności należy rozumieć rozpoczęcie robót budowlanych związanych z inwestycją lub pierwsze prawnie wiążące zobowiązanie do
+zamówień urządzeń lub inne zobowiązanie, które sprawia, że inwestycja staje się nieodwracalna, zależnie od tego, co nastąpi najpierw. Zakupu gruntów ani prac
+przygotowawczych, takich jak uzyskanie zezwoleń i przeprowadzenie studiów wykonalności, nie uznaje się za rozpoczęcie prac – art. 2 pkt 23 rozporządzenia Komisji
+(UE) nr 651/2014 z dnia 17 czerwca 2014 r. uznającego niektóre rodzaje pomocy za zgodne z rynkiem wewnętrznym w zastosowaniu art. 107 i art. 108 Traktatu.
+Koszty kwalifikowane to koszty, o których mowa w rozporządzeniu Rady Ministrów z dnia 27 grudnia 2022 r. w sprawie pomocy publicznej udzielanej niektórym
+przedsiębiorcom na realizację nowych inwestycji, zwanym dalej „rozporządzeniem Rady Ministrów z dnia 27 grudnia 2022 r.”, w zakresie działalności prowadzonej
+na podstawie decyzji o wsparciu, albo koszty kwalifikowane, o których mowa w rozporządzeniu Rady Ministrów z dnia 10 grudnia 2008 r. w sprawie pomocy publicznej
+udzielanej przedsiębiorcom działającym na podstawie zezwolenia na prowadzenie działalności gospodarczej na terenach specjalnych stref ekonomicznych, zwanym
+dalej „rozporządzeniem Rady Ministrów z dnia 10 grudnia 2008 r.”, w zakresie działalności prowadzonej na podstawie zezwolenia.
+4)
+Zdyskontowaną pomoc publiczną ustala się zgodnie z § 10 ust. 3 rozporządzenia Rady Ministrów z dnia 27 grudnia 2022 r. w przypadku przedsiębiorców prowadzących
+inwestycję na podstawie decyzji o wsparciu lub § 7 ust. 6 rozporządzenia Rady Ministrów z dnia 10 grudnia 2008 r. w przypadku przedsiębiorców prowadzących
+inwestycję na podstawie zezwolenia.
+5)
+Należy wykazać faktycznie poniesione koszty kwalifikujące się do objęcia pomocą publiczną przez przedsiębiorcę wskazanego w poz. 10.
+6)
+Przez maksymalną wartość pomocy publicznej uważa się iloczyn maksymalnej intensywności pomocy określonej dla danego obszaru i faktycznie poniesionych
+kosztów inwestycji kwalifikujących się do objęcia pomocą.
+7)
+Należy wykazać faktycznie uzyskaną pomoc publiczną przez przedsiębiorcę wskazanego w poz. 10.
+8)
+Należy wykazać wsparcie uzyskane na inwestycję, na którą wydano zezwolenie lub decyzję o wsparciu.
+9)
+Jeżeli podatnik składa więcej niż jeden załącznik PIT/SE, część C wypełnia tylko w załączniku nr 1 wskazanym w poz. 3. W poz. 21 i 22 oraz 26 i 27 podatnik wskazuje
+sumę uzyskanych przychodów i poniesionych kosztów uzyskania przychodów w roku podatkowym, za który jest składane zeznanie, stanowiących iloczyn uzyskanych
+przychodów albo poniesionych kosztów w ramach działalności przedsiębiorcy wskazanego w poz. 10 i udziału podatnika wskazanego w poz. 12.
+10) Jeżeli podatnik składa więcej niż jeden załącznik PIT/SE, część D wypełnia się tylko w załączniku nr 1 wskazanym w poz. 3.
+11) Podatnik traci prawo do zwolnienia i jest obowiązany do zapłaty podatku należnego:
+- od dochodu wynikającego z cofniętego zezwolenia albo z uchylonej decyzji o wsparciu, jeżeli podatnik korzystał z pomocy publicznej udzielonej w formie zwolnienia
+wyłącznie w ramach jednego zezwolenia albo w ramach jednej decyzji o wsparciu;
+- od dochodu wynikającego z cofniętego zezwolenia albo z uchylonej decyzji o wsparciu, jeżeli podatnik korzystał z pomocy publicznej udzielonej w formie zwolnienia
+w ramach więcej niż jednego zezwolenia lub w ramach więcej niż jednej decyzji o wsparciu albo w ramach zezwolenia lub zezwoleń i decyzji o wsparciu i jednocześnie
+podatnik ten prowadził księgę rachunkową, w sposób zapewniający określenie dochodu z działalności określonej w cofniętym zezwoleniu lub w uchylonej decyzji
+o wsparciu oraz kwoty podatku niezapłaconego od tego dochodu;
+- w wysokości stanowiącej maksymalną dopuszczalną pomoc publiczną określoną w cofniętym zezwoleniu lub w uchylonej decyzji o wsparciu, jeżeli podatnik korzystał
+ze zwolnienia w ramach więcej niż jednego zezwolenia lub w ramach więcej niż jednej decyzji o wsparciu, albo w ramach zezwolenia lub zezwoleń i decyzji o wsparciu.
+12) Należy wykazać dane dotyczące zobowiązania podatkowego, które zgodnie z art. 70 ustawy z dnia 29 sierpnia 1997 r. - Ordynacja podatkowa nie uległo
+przedawnieniu. W przypadku gdy w roku podatkowym cofnięto więcej niż jedno zezwolenie lub uchylono więcej niż jedną decyzję o wsparciu, podatnik składa kolejny
+załącznik PIT/SE. Jeżeli podatnik składa więcej niż jeden załącznik PIT/SE, w poz. 43 w ostatnim załączniku sumuje odpowiednie kwoty ze wszystkich załączników.
+13) Podatnik uzyskujący przychody z pozarolniczej działalności gospodarczej może odliczyć od podstawy obliczenia podatku koszty uzyskania przychodów poniesione na
+działalność badawczo-rozwojową (koszty kwalifikowane), na podstawie art. 26e ustawy. Wypełnia podatnik, który prowadzi działalność jako przedsiębiorca
+wskazany w poz. 10 i ponosi koszty na działalność badawczo-rozwojową w ramach zezwolenia na prowadzenie działalności gospodarczej na terenie specjalnej strefy
+ekonomicznej lub w ramach decyzji o wsparciu.
+PIT/SE(5)
+4/4

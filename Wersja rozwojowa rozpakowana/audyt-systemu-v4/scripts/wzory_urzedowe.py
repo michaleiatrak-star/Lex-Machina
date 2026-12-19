@@ -15,6 +15,10 @@ Polecenia:
       Kod wyjścia: 1 tylko przy uszkodzeniu kopii (offline) albo, z --strict, przy zmianie wzoru.
   buduj-du [--od RRRR-MM-DD] - pełna budowa zbioru DU z ELI (wyszukiwanie, metryki, PDF, teksty)
   aktualizuj-du               - przebudowa wpisów DU, których odcisk w ELI się zmienił, i dodanie nowych
+  wlacz-urzedy KATALOG [--zrodla ZUS,...] - rejestr urzędu z wyniku crawlera (KATALOG/<Z>.json, teksty/):
+               kopie tekstów, sumy, dziedziny DR; plik nie pobrany teraz, a pobrany wcześniej = wpis poprzedni
+  aktualizuj-urzedy [--zrodla ZUS,...] - crawler w katalogu tymczasowym, potem wlacz-urzedy; tymczasowe usuwane
+  indeksy                     - WZORY-URZEDOWE.md dziedzin DR i indeks-<URZĄD>.md (kategorie) w zbiorze
 
 Bez zależności spoza biblioteki standardowej; tekst z PDF: pdftotext (poppler).
 """
@@ -28,8 +32,10 @@ import hashlib
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
+import tempfile
 import time
 import urllib.parse
 import urllib.request
@@ -391,11 +397,17 @@ def sprawdz(args) -> int:
                 if not CRAWLER.get(z) or not os.path.exists(skrypt):
                     ostrz.append(f"{z}: brak crawlera do kontroli online")
                     continue
-                out = subprocess.run([sys.executable, skrypt, "--sprawdz", os.path.join(ZBIOR, "rejestr", f"{z}.json")],
-                                     capture_output=True, text=True, timeout=7200)
+                with tempfile.TemporaryDirectory(prefix=f"lex-wzory-{z}-") as tmp:
+                    rejestr = os.path.join(tmp, f"{z}.json")
+                    json.dump(rej, open(rejestr, "w", encoding="utf-8"), ensure_ascii=False)
+                    out = subprocess.run([sys.executable, "-I", skrypt, "--out", tmp, "--sprawdz", rejestr], cwd=tmp,
+                                         env={**os.environ, "TMPDIR": tmp, "TEMP": tmp, "TMP": tmp},
+                                         capture_output=True, text=True, timeout=4 * 3600)
                 for l in out.stdout.splitlines():
-                    if re.search(r"\b(ZMIENIONY|USUNIĘTY|NOWY)\b", l):
+                    if re.search(r"\b(ZMIENIONY|USUNI[EĘ]TY|NOWY)\b", l):
                         zmiany.append(f"{z} {l.strip()}")
+                    elif re.match(r"\s*B[ŁL][ĄA]D", l):
+                        ostrz.append(f"{z} {l.strip()[:300]}")
     for l in bledy:
         print("BŁĄD", l)
     for l in ostrz[:200]:
@@ -445,6 +457,103 @@ def aktualizuj_du(args) -> int:
     return 0
 
 
+# ── urzędy ────────────────────────────────────────────────────────────────────────────────────
+# Dziedzina DR formularza urzędu: stała dla urzędu albo z kategorii strony źródłowej.
+DR_URZEDU = {"ZUS": ["dr-04"], "KRUS": ["dr-04"], "KAS": ["dr-06"], "EJUSTICE": ["dr-14"]}
+DR_KATEGORII = {
+    "MS": [(r"Rejestr Karny|uzasadnienia|sprawców przestępstw", ["dr-03"]), (r"przemoc", ["dr-03", "dr-02"]),
+           (r"ławnicy", ["dr-12"]), (r"praw wyborcz", ["dr-01"]), (r"transgraniczn|europejski nakaz", ["dr-14", "dr-02"]),
+           (r"koszty sądowe", ["dr-02", "dr-12"]), (r".", ["dr-02"])],
+    "BIZNES": [(r"Podatki", ["dr-06"]), (r"Proces budowlany|Transport|Środowisko", ["dr-09"]), (r"Praca i ubezp", ["dr-04"]),
+               (r"Ochrona danych|Cyfrowo|Własność przem", ["dr-11"]), (r"Żywność", ["dr-10"]), (r"Towary strateg", ["dr-13"]),
+               (r"transgraniczne", ["dr-14"]), (r"Rejestracja firmy|Rejestry i ewid|Odzyskiwanie", ["dr-02"]),
+               (r"Uznawanie kwal|Uprawnienia zaw", ["dr-05", "dr-12"]), (r".", ["dr-05"])],
+}
+
+
+def dr_urzedu(z: str, e: dict) -> list[str]:
+    if z in DR_URZEDU:
+        return DR_URZEDU[z]
+    for wz, dr in DR_KATEGORII.get(z, []):
+        if re.search(wz, e.get("kategoria") or ""):
+            return dr
+    return []
+
+
+def do_wypelnienia(e: dict) -> bool:
+    """Formularz do wypełnienia: nie akt prawny, informacja, broszura, objaśnienie ani sama e-usługa."""
+    if (e.get("typ") or "wzor") != "wzor":
+        return False
+    return not (e.get("rodzaj") or "").lower().startswith(("akt", "informac", "usług"))
+
+
+def wlacz_urzad(z: str, katalog: str) -> str:
+    """Rejestr urzędu z wyniku crawlera: teksty do KOPIE/teksty/<Z>/, sumy, dziedziny DR."""
+    nowe = json.load(open(os.path.join(katalog, f"{z}.json"), encoding="utf-8"))
+    nowe = nowe["wpisy"] if isinstance(nowe, dict) else nowe
+    stare = {e["id"]: e for e in (wczytaj(z) or [])}
+    cel = os.path.join(KOPIE, "teksty", z)
+    os.makedirs(cel, exist_ok=True)
+    uzyte, zachowane = set(), 0
+    for e in nowe:
+        e.pop("_pliki", None)
+        if not (e.get("tytul") or "").strip():
+            e["tytul"] = e.get("strona_tytul") or e.get("symbol") or e["id"]
+        for f in e.get("pliki") or []:
+            f.pop("sciezka", None)  # ścieżka w katalogu crawlera, nie w repozytorium
+        poprzedni = stare.get(e["id"])
+        # Serwer urzędu nie wydał teraz pliku, który wcześniej wydał: zostaje poprzednia kopia z ostrzeżeniem.
+        if not e.get("pliki") and (e.get("bledy_pobierania") or e.get("blad")) and poprzedni and poprzedni.get("pliki"):
+            for k in ("pliki", "tekst", "tekst_sha256", "odcisk"):
+                if k in poprzedni:
+                    e[k] = poprzedni[k]
+            e["uwaga_pobrania"] = f"plik niedostępny {DZIS}; kopia z {poprzedni.get('pobrano')}"
+            zachowane += 1
+        elif e.get("tekst") and not str(e["tekst"]).startswith(f"teksty/{z}/"):
+            zrodlo = os.path.join(katalog, e["tekst"])
+            nazwa = os.path.basename(e["tekst"])
+            shutil.copyfile(zrodlo, os.path.join(cel, nazwa))
+            e["tekst"] = f"teksty/{z}/{nazwa}"
+            e["tekst_sha256"] = hashlib.sha256(open(os.path.join(cel, nazwa), "rb").read()).hexdigest()
+        if e.get("tekst"):
+            uzyte.add(os.path.basename(e["tekst"]))
+        e["dr"] = dr_urzedu(z, e)
+    for nazwa in os.listdir(cel):
+        if nazwa not in uzyte:
+            os.remove(os.path.join(cel, nazwa))
+    nowe.sort(key=lambda e: e["id"])
+    json.dump({"zrodlo": z, "zbudowano": DZIS, "crawler": f"audyt-systemu-v4/scripts/wzory/{CRAWLER[z]}", "wpisy": nowe},
+              open(os.path.join(ZBIOR, "rejestr", f"{z}.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    return f"{z}: {len(nowe)} wpisów, tekstów {len(uzyte)}, z poprzedniej kopii {zachowane}"
+
+
+def wlacz_urzedy(args) -> int:
+    for z in (args.zrodla.split(",") if args.zrodla else URZEDY):
+        if os.path.exists(os.path.join(args.katalog, f"{z}.json")):
+            print(wlacz_urzad(z, args.katalog))
+    return 0
+
+
+def aktualizuj_urzedy(args) -> int:
+    """Crawler buduje zbiór w katalogu tymczasowym; rejestr przyjmowany, gdy nie ubyło > 10% wpisów."""
+    kod = 0
+    for z in (args.zrodla.split(",") if args.zrodla else URZEDY):
+        skrypt = os.path.join(os.path.dirname(__file__), "wzory", CRAWLER[z])
+        opcje = {"crawl_zus_krus.py": ["--tylko", z], "crawl_ms_biznes_ejustice.py": ["--zrodla", z]}.get(CRAWLER[z], [])
+        with tempfile.TemporaryDirectory(prefix=f"lex-wzory-{z}-") as tmp:
+            subprocess.run([sys.executable, "-I", skrypt, "--out", tmp, *opcje], cwd=tmp, timeout=4 * 3600,
+                           env={**os.environ, "TMPDIR": tmp, "TEMP": tmp, "TMP": tmp})
+            wynik = os.path.join(tmp, f"{z}.json")
+            ile = len(json.load(open(wynik, encoding="utf-8"))) if os.path.exists(wynik) else 0
+            stare = len(wczytaj(z) or [])
+            if ile < 0.9 * stare:
+                print(f"OSTRZEŻENIE {z}: crawler dał {ile} wpisów wobec {stare} - rejestr bez zmian (serwer urzędu niedostępny?)")
+                kod = 1
+                continue
+            print(wlacz_urzad(z, tmp))
+    return kod
+
+
 # ── indeksy dziedzin ─────────────────────────────────────────────────────────────────────────
 POCZ, KON = "<!-- wzory:start -->", "<!-- wzory:koniec -->"
 
@@ -469,19 +578,21 @@ def indeksy(args) -> int:
             wiersze.append(f"| {tyt[:220]} | {ref}{'; zm. po t.j.: ' + zm if zm else ''} | {e['rodzaj']} | `{e['id']}` |")
         u = []
         for z, lst in urz.items():
-            for e in lst:
-                if kod in (e.get("dr") or []):
-                    u.append(f"| {e.get('symbol') or ''} {e['tytul'][:200]} | {z} | {e.get('strona_url') or ''} | `{e['id']}` |")
+            grupy = Counter(grupa(z, e) for e in lst if kod in (e.get("dr") or []) and do_wypelnienia(e))
+            for g, n in sorted(grupy.items()):
+                u.append(f"| {z} | {g} | {n} | `indeks-{z}.md` → „## {g}” |")
         if not wiersze and not u:
             continue
-        tresc = [POCZ, "", f"## Wzory urzędowe — {kod.upper()} ({len(wiersze)} z Dz.U., {len(u)} z urzędów)", "",
+        n_u = sum(int(w.split("|")[3]) for w in u)
+        tresc = [POCZ, "", f"## Wzory urzędowe — {kod.upper()} ({len(wiersze)} z Dz.U., {n_u} z urzędów)", "",
                  "Generowane przez `audyt-systemu-v4/scripts/wzory_urzedowe.py indeksy` z rejestrów `JUR:wzory-urzedowe` "
                  f"(stan {DZIS}). Przed użyciem wzoru sprawdź aktualność: `isap_lookup` aktu (status, zmiany po t.j.) "
                  "albo `wzory_urzedowe.py sprawdz --online`; wzór zmieniony lub uchylony = ostrzeżenie w odpowiedzi, nie blokada.", ""]
         if wiersze:
             tresc += ["| Wzór (rozporządzenie) | Akt | Rodzaj | Rejestr |", "|---|---|---|---|", *wiersze, ""]
         if u:
-            tresc += ["| Formularz urzędu | Źródło | Strona | Rejestr |", "|---|---|---|---|", *u, ""]
+            tresc += ["Formularze urzędów: pełna lista (symbol, tytuł, id w rejestrze) w `JUR:wzory-urzedowe`, plik i nagłówek z tabeli.", "",
+                      "| Urząd | Kategoria | Formularzy | Gdzie |", "|---|---|---|---|", *u, ""]
         tresc.append(KON)
         plik = os.path.join(ROOT, d, "WZORY-URZEDOWE.md")
         stary = open(plik, encoding="utf-8").read() if os.path.exists(plik) else f"# {kod.upper()} — wzory urzędowe\n\n{POCZ}\n{KON}\n"
@@ -490,8 +601,33 @@ def indeksy(args) -> int:
             open(plik, "w", encoding="utf-8").write(nowy)
             zmienione += 1
         print(f"{d}: {len(wiersze)} wzorów Dz.U., {len(u)} formularzy urzędów")
+    for z, lst in urz.items():
+        if lst:
+            indeks_urzedu(z, lst)
     print(f"indeksy: zmienione pliki {zmienione}")
     return 0
+
+
+def grupa(z: str, e: dict) -> str:
+    """Nagłówek indeksu urzędu: kategoria strony (ZUS: pierwszy człon ścieżki)."""
+    k = (e.get("kategoria") or "inne").strip()
+    return (k.split("/")[0] if z == "ZUS" else k).replace("|", "/")[:80]
+
+
+def indeks_urzedu(z: str, lst: list[dict]) -> None:
+    """indeks-<Z>.md w zbiorze: formularze do wypełnienia pogrupowane po kategoriach (nagłówki ##)."""
+    grupy: dict[str, list[str]] = {}
+    for e in sorted((e for e in lst if do_wypelnienia(e)), key=lambda e: (grupa(z, e), e.get("symbol") or "", e["tytul"])):
+        tyt = re.sub(r"\s+", " ", e["tytul"])[:140].replace("|", "/")
+        dr = ",".join(x[3:] for x in e.get("dr") or [])
+        grupy.setdefault(grupa(z, e), []).append(f"| {e.get('symbol') or ''} | {tyt} | {dr} | `{e['id']}` |")
+    tresc = [f"# Formularze {z} — indeks", "",
+             f"Generowane przez `wzory_urzedowe.py indeksy` z `rejestr/{z}.json` (stan {DZIS}). Adres strony i pliku, suma "
+             "SHA-256, podstawa prawna i data: wpis rejestru o danym id. Przed użyciem sprawdź stronę źródłową; "
+             "zmiana = ostrzeżenie, nie blokada.", ""]
+    for g, wiersze in grupy.items():
+        tresc += [f"## {g}", "", "| Symbol | Tytuł | DR | Id |", "|---|---|---|---|", *wiersze, ""]
+    open(os.path.join(ZBIOR, f"indeks-{z}.md"), "w", encoding="utf-8").write("\n".join(tresc))
 
 
 def main() -> int:
@@ -506,8 +642,13 @@ def main() -> int:
         b = sub.add_parser(name)
         b.add_argument("--cache", default=os.path.expanduser("~/.cache/lex-wzory/pdf"))
     sub.add_parser("indeksy")
+    w = sub.add_parser("wlacz-urzedy")
+    w.add_argument("katalog")
+    w.add_argument("--zrodla")
+    sub.add_parser("aktualizuj-urzedy").add_argument("--zrodla")
     a = ap.parse_args()
-    return {"sprawdz": sprawdz, "buduj-du": buduj_du, "aktualizuj-du": aktualizuj_du, "indeksy": indeksy}[a.cmd](a)
+    return {"sprawdz": sprawdz, "buduj-du": buduj_du, "aktualizuj-du": aktualizuj_du, "indeksy": indeksy,
+            "wlacz-urzedy": wlacz_urzedy, "aktualizuj-urzedy": aktualizuj_urzedy}[a.cmd](a)
 
 
 if __name__ == "__main__":

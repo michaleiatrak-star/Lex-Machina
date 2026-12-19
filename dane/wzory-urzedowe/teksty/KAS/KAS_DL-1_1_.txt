@@ -1,0 +1,213 @@
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM
+1. Identyfikator podatkowy NIP/numer PESEL (niepotrzebne skreślić)1)
+2. Nr dokumentu
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+DL-1
+DEKLARACJA NA PODATEK LEŚNY
+NA ROK
+3. Rok
+└────┴────┴────┴────┘
+Podstawa prawna:
+Składający:
+Art. 6 ust. 5, 6 i 7 ustawy z dnia 30 października 2002 r. o podatku leśnym (Dz. U. z 2019 r. poz. 888), zwanej dalej „ustawą”.
+Osoby prawne, jednostki organizacyjne, w tym spółki, nieposiadające osobowości prawnej, jednostki organizacyjne Lasów
+Państwowych, a także jednostki organizacyjne Krajowego Ośrodka Wsparcia Rolnictwa będące właścicielami lasów,
+posiadaczami samoistnymi lasów, użytkownikami wieczystymi lasów, posiadaczami lasów stanowiących własność Skarbu
+Państwa lub jednostki samorządu terytorialnego oraz osoby fizyczne będące współwłaścicielami lub współposiadaczami
+lasów z osobami prawnymi lub z jednostkami organizacyjnymi, w tym spółkami, nieposiadającymi osobowości prawnej.
+Do dnia 15 stycznia danego roku podatkowego lub w terminie 14 dni od dnia wystąpienia okoliczności uzasadniających
+powstanie obowiązku podatkowego lub od dnia zaistnienia zmian mających wpływ na wysokość opodatkowania, o których
+mowa w art. 5 ust. 4 ustawy.
+Organ podatkowy właściwy ze względu na miejsce położenia przedmiotów opodatkowania.
+Termin składania:
+Miejsce składania:
+A. MIEJSCE I CEL SKŁADANIA DEKLARACJI2)
+4. Nazwa i adres siedziby organu podatkowego
+5. Cel złożenia formularza (zaznaczyć właściwy kwadrat):
+❑1. złożenie deklaracji
+❑2. korekta deklaracji
+3)
+6. Okres – od którego deklaracja obowiązuje
+(miesiąc) └────┴────┘
+B. PODMIOT ZOBOWIĄZANY DO ZŁOŻENIA DEKLARACJI
+7. Rodzaj podmiotu (zaznaczyć właściwy kwadrat):
+❑1. właściciel, użytkownik wieczysty lub posiadacz ❑2. współwłaściciel, współużytkownik wieczysty lub współposiadacz
+C. DANE PODATNIKA
+* - dotyczy podatnika niebędącego osobą fizyczną ** - dotyczy podatnika będącego osobą fizyczną
+C.1. DANE IDENTYFIKACYJNE
+8. Rodzaj podatnika (zaznaczyć właściwy kwadrat):
+1. osoba fizyczna
+9. Nazwa pełna * / Nazwisko **
+❑ 2. osoba prawna
+❑
+❑ 3. jednostka organizacyjna, w tym spółka, nieposiadająca osobowości prawnej
+10. Nazwa skrócona * / Pierwsze imię**
+11. Identyfikator REGON (w przypadku osób fizycznych REGON podaje się, o ile został nadany)
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+Pola 12, 13, 14 wypełnia osoba fizyczna w przypadku, gdy numer PESEL nie został nadany.
+12. Data urodzenia (dzień - miesiąc - rok)
+13. Imię ojca
+14. Imię matki
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+C.2. ADRES SIEDZIBY * / ADRES ZAMIESZKANIA **
+15. Kraj
+18. Gmina
+16. Województwo
+17. Powiat
+19. Ulica
+22. Miejscowość
+20. Nr domu
+21. Nr lokalu
+23. Kod pocztowy
+C.3. ADRES DO DORĘCZEŃ Należy wypełnić tylko wówczas, gdy adres do doręczeń jest inny niż w części C.2.
+24. Kraj
+27. Gmina
+31. Miejscowość
+25. Województwo
+26. Powiat
+28. Ulica
+29. Nr domu
+30. Nr lokalu
+32. Kod pocztowy
+DL-1(1)
+1/3
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM
+D. DANE O LASACH PODLEGAJĄCYCH OPODATKOWANIU
+Powierzchnia w ha4)
+Stawka podatku
+zł,
+Lasy
+(z wyjątkiem lasów wchodzących w skład rezerwatów
+przyrody i parków narodowych)
+Lasy wchodzące w skład rezerwatów przyrody
+i parków narodowych
+Kwota podatku za okres,
+którego dotyczy deklaracja5)
+gr
+zł,
+33.
+34.
+35.
+36.
+37.
+38.
+gr
+E. WYSOKOŚĆ ZOBOWIĄZANIA PODATKOWEGO I RAT PODATKU
+Łączna kwota podatku za okres, którego dotyczy deklaracja
+39.
+Suma kwot podatku z poz. 35 i 38.
+6)
+Kwota podatku za miesiące nieobjęte deklaracją
+40.
+Jeżeli w poz. 5 zaznaczono kwadrat 1, należy wpisać 0.
+Wysokość zobowiązania podatkowego7)
+41.
+zł,
+gr
+zł,
+gr
+Suma kwot z poz. 39 i 40 (po zaokrągleniu do pełnych złotych).
+zł
+7)
+Suma kwot z poz. od 42 do 53 musi być równa kwocie z poz. 41 . W przypadku korekty deklaracji, raty które nie zostały objęte korektą, pozostają
+bez zmian.
+Kwota I raty
+42.
+Kwota III raty
+44.
+Kwota V raty
+46.
+Kwota VII raty
+48.
+Kwota IX raty
+50.
+Kwota XI raty
+52.
+Kwota II raty
+43.
+Kwota IV raty
+45.
+Kwota VI raty
+47.
+Kwota VIII raty
+49.
+Kwota X raty
+51.
+Kwota XII raty
+53.
+zł
+zł
+zł
+zł
+zł
+zł
+zł
+zł
+zł
+zł
+zł
+zł
+F. INFORMACJA O ZAŁĄCZNIKACH Deklarację należy składać wraz z odpowiednimi załącznikami, które stanowią jej integralną
+część.
+54. Liczba załączników ZDL-1
+55. Liczba załączników ZDL-2
+└────┴────┴────┘
+└────┴────┴────┘
+G. KONTAKT DO OSOBY ODPOWIEDZIALNEJ ZA SPORZĄDZENIE DEKLARACJI
+I DODATKOWE INFORMACJE
+Podanie informacji w części G nie jest obowiązkowe.
+56. Telefon
+57. E-mail
+58. Inne (np. określenie zdarzenia powodującego obowiązek złożenia deklaracji)
+H. PODPIS PODATNIKA I OSÓB REPREZENTUJĄCYCH PODATNIKA
+H.1. PODPIS PODATNIKA
+59. Pierwsze imię
+60. Nazwisko
+61. Data wypełnienia (dzień - miesiąc - rok)
+62. Podpis podatnika
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+H.2. PODPISY OSÓB REPREZENTUJĄCYCH PODATNIKA
+63. Pierwsze imię
+64. Nazwisko
+65. Data wypełnienia (dzień - miesiąc - rok)
+66. Podpis osoby reprezentującej podatnika
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+67. Pierwsze imię
+68. Nazwisko
+69. Data wypełnienia (dzień - miesiąc - rok)
+70. Podpis osoby reprezentującej podatnika
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+DL-1(1)
+2/3
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM
+I. ADNOTACJE ORGANU PODATKOWEGO
+71. Uwagi organu podatkowego
+Objaśnienia
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+Numer PESEL wpisują podatnicy będący osobami fizycznymi objętymi rejestrem PESEL, nieprowadzący działalności gospodarczej lub
+niebędący zarejestrowanymi podatnikami podatku od towarów i usług. Identyfikator podatkowy NIP wpisują pozostali podatnicy.
+Z wyjątkiem poz. 5 kwadrat 1, ilekroć jest mowa o deklaracji, rozumie się przez to również korektę deklaracji.
+Zgodnie z przepisami Ordynacji podatkowej.
+Należy podać z dokładnością do czterech miejsc po przecinku.
+Kwotę podatku należy obliczyć, mnożąc podstawę opodatkowania przez stawkę podatku, proporcjonalnie do liczby miesięcy, których
+dotyczy deklaracja.
+W przypadku korekty deklaracji należy wpisać sumę miesięcznych kwot podatku za miesiące nieobjęte składaną korektą deklaracji.
+Kwotę podatku (rat podatku) zaokrągla się do pełnych złotych, w ten sposób, że końcówki kwot wynoszące mniej niż 50 groszy pomija
+się, a końcówki kwot wynoszące 50 i więcej groszy podwyższa się do pełnych złotych.
+W ostatniej racie następuje wyrównanie do kwoty zobowiązania podatkowego (poz. 41).
+Obliczony w deklaracji podatek należy wpłacać w ratach proporcjonalnych do czasu trwania obowiązku podatkowego w terminach do
+dnia 15 każdego miesiąca.
+W przypadku gdy kwota podatku nie przekracza 100 zł, podatek jest płatny jednorazowo w terminie płatności pierwszej raty.
+Pouczenia
+W przypadku niewpłacenia w obowiązujących terminach zobowiązania podatkowego lub raty podatku lub wpłacenia ich w niepełnej wysokości
+niniejsza deklaracja stanowi podstawę do wystawienia tytułu wykonawczego, zgodnie z przepisami o postępowaniu egzekucyjnym w administracji.
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie podatku na uszczuplenie grozi odpowiedzialność przewidziana w Kodeksie karnym
+skarbowym.
+DL-1(1)
+3/3

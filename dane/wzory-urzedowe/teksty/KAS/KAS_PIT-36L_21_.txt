@@ -1,0 +1,719 @@
+POLTAX
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+1. Identyfikator podatkowy NIP podatnika
+2. Nr dokumentu
+3. Status
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+Prawidłowe wypełnienie formularza ułatwi wcześniejsze zapoznanie się z broszurą informacyjną.
+PIT-36L
+Zeznanie o wysokości osiągniętego dochodu (poniesionej straty)
+za rok podatkowy
+4. Rok
+└────┴────┴────┴────┘
+Formularz jest przeznaczony dla podatników prowadzących pozarolniczą działalność gospodarczą lub działy specjalne produkcji rolnej, do których ma zastosowanie
+art. 30c ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych, zwanej dalej „ustawą”.
+Podstawa prawna:
+Termin składania:
+Miejsce składania:
+Art. 45 ust. 1a pkt 2 ustawy.
+Od 15 lutego do 30 kwietnia roku następującego po roku podatkowym, z zastrzeżeniem art. 45 ust. 7 ustawy.
+Urząd, o którym mowa w art. 45 ustawy, zwany dalej ”urzędem”.
+A. Miejsce i cel składania zeznania
+5. Urząd, do którego jest adresowane zeznanie
+6. Cel złożenia formularza (zaznaczyć właściwy kwadrat):
+7. Rodzaj korekty (zaznaczyć właściwy kwadrat):
+❑ 1. korekta zeznania, o której mowa w art. 81 Ordynacji podatkowej
+❑ 2. korekta zeznania, o której mowa w art. 81b § 1a Ordynacji podatkowej
+❑ 1. złożenie zeznania ❑ 2. korekta zeznania
+1)
+2)
+B. Dane identyfikacyjne podatnika
+8. Nazwisko
+9. Pierwsze imię
+10. Data urodzenia (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+C. Informacje dodatkowe (należy zaznaczyć właściwe kwadraty):
+11.
+❑ podatnik korzystał w jednym z pięciu lat poprzedzających rok wykazany w poz. 4 ze zwolnienia na podstawie art. 44 ust. 7a ustawy
+i w roku podatkowym wykazanym w poz. 4 dokonuje doliczenia na podstawie art. 44 ust. 7f ustawy
+❑ podatnik występuje o zwrot niewykorzystanego odliczenia na podstawie art. 26ea ustawy
+13. ❑ podatnik wybrał metodę ustalania daty powstawania przychodów na podstawie art. 14 ust. 1j ustawy
+14. ❑ podatnik wybrał metodę ustalania różnic kursowych, o której mowa w art. 14b ust. 2 ustawy
+15. ❑ podatnik rezygnuje ze stosowania metody ustalania różnic kursowych, o której mowa w art. 14b ust. 2 ustawy
+16. ❑ podatnik wybrał prowadzenie ksiąg rachunkowych na podstawie art. 24a ust. 5 ustawy
+17. ❑ podatnik wybrał kwartalny sposób wpłacania zaliczek na podstawie art. 44 ust. 3h ustawy
+18. ❑ podatnik wybrał wpłacanie zaliczek w formie uproszczonej na podstawie art. 44 ust. 6b ustawy
+19. ❑ podatnik złożył sprawozdanie o realizacji uprzedniego porozumienia cenowego APA-P
+20. ❑ podatnik korzystał, w roku podatkowym wykazanym w poz. 4, ze zwolnienia na podstawie art. 21 ust. 1 pkt 63b ustawy
+12.
+W przypadku zaznaczenia kwadratu w poz. 20 należy wypełnić załącznik PIT/SE.
+21. Rok
+Poz. 21 wypełniają podatnicy, którzy
+zaznaczyli kwadrat w poz. 11
+(podać rok, w którym podatnik korzystał
+ze zwolnienia na podstawie
+art. 44 ust. 7a ustawy)
+1. └────┴────┴────┴────┘
+D. Przychody zwolnione od podatku na podstawie art. 21 ust. 1 pkt 152 - 154 ustawy
+Należy zaznaczyć właściwe kwadraty oraz wykazać przychody objęte zwolnieniami. Suma przychodów zwolnionych od podatku na podstawie
+art. 21 ust. 1 pkt 148, 152, 153 i 154 ustawy nie może w roku podatkowym przekroczyć kwoty 85 528 zł. Limit ten obejmuje również przychody objęte zwolnieniami
+na podstawie wskazanych przepisów, które nie są wykazywane w tym zeznaniu. W przypadku zaznaczenia kwadratu w poz. 24 należy do zeznania dołączyć PIT/O
+z wypełnioną częścią E zawierającą dane co najmniej czworga dzieci uprawniających do ulgi dla rodzin 4+.
+Rodzaj zwolnienia
+Korzystam z ulgi
+Przychody objęte zwolnieniem
+zł,
+Ulga na powrót, o której mowa w art. 21 ust. 1 pkt 152 ustawy
+22.
+Ulga dla rodzin 4+, o której mowa w art. 21 ust. 1 pkt 153 ustawy
+24.
+Ulga dla pracujących seniorów, o której mowa w art. 21 ust. 1 pkt 154 ustawy
+26.
+❑
+23.
+❑
+25.
+❑
+27.
+gr
+,
+,
+,
+PIT-36L(21)
+1/6
+POLTAX
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+E. Dochody / straty ze źródeł przychodów
+Źródło przychodów
+Przychód
+a
+b
+zł,
+1. Pozarolnicza działalność
+gospodarcza4)
+28.
+2. Działy specjalne produkcji
+rolnej
+33.
+Dochód3)
+(b – c)
+Koszty uzyskania
+przychodów
+gr
+zł,
+gr
+zł,
+c
+,
+zł,
+zł
+gr
+f
+31.
+32.
+,
+35.
+,
+Należna zaliczka
+e
+30.
+34.
+,
+gr
+d
+29.
+,
+Strata3)
+(c – b)
+,
+36.
+37.
+,
+,
+F. Odliczenia od dochodu
+Suma odliczeń nie może przekroczyć dochodu z poz. 30 i 35, z tym, że suma odliczeń wykazanych w poz. 43-49 nie może przekroczyć dochodu z poz. 30.
+zł,
+38. Straty z lat ubiegłych (wymienić źródła):
+39.
+Składki na ubezpieczenia społeczne
+40.
+Składki na ubezpieczenie zdrowotne, o których mowa w art. 30c ust. 2 pkt 2 ustawy
+41.
+Odliczenia – wykazane w części B załącznika PIT/O
+42.
+gr
+,
+,
+,
+,
+Odliczenie z tytułu kosztów uzyskania przychodów poniesionych na działalność badawczo-rozwojową, na podstawie art. 26e ustawy
+43.
+Nie wykazuje się kosztów uzyskania przychodów poniesionych na działalność badawczo-rozwojową, które podatnik wykazuje w załączniku PIT/IP.
+,
+Odliczenie z tytułu kosztów produkcji próbnej nowego produktu i wprowadzenia na rynek nowego produktu, na podstawie art. 26ga ustawy
+44.
+Odliczenie z tytułu kosztów uzyskania przychodów poniesionych w celu zwiększenia przychodów ze sprzedaży produktów, na podstawie
+art. 26gb ustawy
+45.
+Odliczenie z tytułu kosztów uzyskania przychodów poniesionych na działalność sportową, kulturalną oraz wspierającą szkolnictwo wyższe
+i naukę, na podstawie art. 26ha ustawy
+46.
+Odliczenie z tytułu wydatków na nabycie terminala płatniczego oraz wydatków związanych z obsługą transakcji płatniczych przy użyciu
+terminala płatniczego, na podstawie art. 26hd ustawy
+47.
+Odliczenie z tytułu zatrudnienia żołnierzy terytorialnej służby wojskowej lub żołnierzy aktywnej rezerwy, na podstawie art. 26he ustawy
+48.
+Odliczenie z tytułu kosztów uzyskania przychodów poniesionych na robotyzację, na podstawie art. 52jb ustawy
+49.
+Dochód po odliczeniach
+Od sumy kwot z poz. 30 i 35 należy odjąć sumę kwot z poz. od 39 do 49.
+50.
+,
+,
+,
+,
+,
+,
+,
+G. Ustalenie podstawy obliczenia podatku / straty
+G.1. Zwiększenia podstawy obliczenia podatku / zmniejszenia straty
+zł,
+Utrata prawa do odliczeń z tytułu ulg inwestycyjnych
+Należy wpisać kwoty dokonanych odliczeń, do których utracono prawo.
+51.
+Zwiększenia podstawy obliczenia podatku
+52.
+Zmniejszenia straty z pozarolniczej działalności gospodarczej
+53.
+Zmniejszenia straty z działów specjalnych produkcji rolnej
+54.
+Strata z pozarolniczej działalności gospodarczej po zmniejszeniach
+55.
+Strata z działów specjalnych produkcji rolnej po zmniejszeniach
+56.
+gr
+,
+,
+,
+,
+,
+,
+G.2. Zwiększenia / zmniejszenia straty o wartość wierzytelności i zobowiązań wynikających z transakcji
+handlowych zawartych w ramach pozarolniczej działalności gospodarczej
+Zwiększenia straty na podstawie art. 26i ust. 2 pkt 1 oraz ust. 8 ustawy
+Należy wpisać kwotę zwiększającą stratę5) w części, w jakiej nie została uwzględniona w załączniku PIT/IP – jeżeli kwota w poz. 55 jest większa od 0.
+57.
+Strata po zwiększeniach
+Do kwoty z poz. 55 należy dodać kwotę z poz. 57.
+58.
+zł,
+,
+,
+PIT-36L(21)
+2/6
+gr
+POLTAX
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+Zmniejszenia straty na podstawie art. 26i ust. 2 pkt 2 oraz ust. 7 ustawy
+Należy wpisać kwotę zmniejszającą stratę6) w części, w jakiej nie została uwzględniona w załączniku PIT/IP – jeżeli kwota w poz. 55 jest większa
+od 0.
+Strata po zmniejszeniach – do odliczenia w kolejnych latach
+Od kwoty z poz. 58 należy odjąć kwotę z poz. 59. Jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+59.
+Doliczenie do podstawy obliczenia podatku
+Od kwoty z poz. 59 należy odjąć kwotę z poz. 58. Jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+61.
+,
+60.
+,
+,
+G.3. Zwiększenia / zmniejszenia straty o wartość wierzytelności i zobowiązań wynikających z transakcji
+handlowych zawartych w ramach działów specjalnych produkcji rolnej
+Zwiększenia straty na podstawie art. 26i ust. 2 pkt 1 oraz ust. 8 ustawy
+Należy wpisać kwotę zwiększającą stratę5) – jeżeli kwota w poz. 56 jest większa od 0.
+62.
+Strata po zwiększeniach
+Do kwoty z poz. 56 należy dodać kwotę z poz. 62.
+63.
+Zmniejszenia straty na podstawie art. 26i ust. 2 pkt 2 oraz ust. 7 ustawy
+Należy wpisać kwotę zmniejszającą stratę6) – jeżeli kwota w poz. 56 jest większa od 0.
+64.
+Strata po zmniejszeniach – do odliczenia w kolejnych latach
+Od kwoty z poz. 63 należy odjąć kwotę z poz. 64. Jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+65.
+Doliczenie do podstawy obliczenia podatku
+Od kwoty z poz. 64 należy odjąć kwotę z poz. 63. Jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+66.
+zł,
+gr
+,
+,
+,
+,
+,
+G.4. Podstawa obliczenia podatku po uwzględnieniu kwot z części G.1., G.2. i G.3.
+Podstawa obliczenia podatku
+Do kwoty z poz. 50 należy dodać kwoty z poz. 52 oraz 61 i 66.
+zł,
+gr
+67.
+,
+G.5. Zwiększenia i zmniejszenia podstawy obliczenia podatku o wartość wierzytelności i zobowiązań
+wynikających z transakcji handlowych
+G.5.1. Zwiększenia podstawy obliczenia podatku
+Wartość zobowiązań i wierzytelności zwiększających podstawę obliczenia podatku, o których mowa w art. 26i ust. 1 pkt 2 i ust. 7 ustawy
+Należy wpisać wartość zobowiązań i wierzytelności zwiększających podstawę obliczenia podatku 6) wynikających z transakcji handlowych
+zawartych w ramach:
+- pozarolniczej działalności gospodarczej, w części, w jakiej nie zostały uwzględnione w załączniku PIT/IP – jeżeli kwota w poz. 55 jest równa 0,
+- działów specjalnych produkcji rolnej – jeżeli kwota w poz. 56 jest równa 0.
+zł,
+,
+G.5.2. Zmniejszenia podstawy obliczenia podatku
+Wartość wierzytelności i zobowiązań zmniejszających podstawę obliczenia podatku, o których mowa w art. 26i ust. 1 pkt 1 i ust. 8 ustawy
+Należy wpisać wartość wierzytelności i zobowiązań zmniejszających podstawę obliczenia podatku 5) wynikających z transakcji handlowych
+zawartych w ramach:
+- pozarolniczej działalności gospodarczej, w części, w jakiej nie zostały uwzględnione w załączniku PIT/IP – jeżeli kwota w poz. 55 jest równa 0,
+- działów specjalnych produkcji rolnej – jeżeli kwota w poz. 56 jest równa 0.
+gr
+68.
+zł,
+gr
+69.
+,
+G.5.3. Podstawa obliczenia podatku po uwzględnieniu kwot z części G.5.1. i G.5.2.
+zł,
+Podstawa
+obliczenia
+podatku po zwiększeniach i zmniejszeniach
+zł,
+gr
+Do kwoty z poz. 67 należy dodać kwotę z poz. 68, a następnie odjąć kwotę z poz. 69. Jeżeli wynik jest liczbą ujemną, należy wpisać 0.
+70.
+Wartość nieodliczonych w poprzednich latach wierzytelności i zobowiązań zmniejszających podstawę obliczenia podatku
+Kwota odliczenia nie może być wyższa od kwoty z poz. 70.
+71.
+Podstawa obliczenia podatku po odliczeniu
+Od kwoty z poz. 70 należy odjąć kwotę z poz. 71.
+72.
+gr
+,
+,
+,
+H. Obliczenie podatku
+złgr
+Podstawa obliczenia podatku (po zaokrągleniu do pełnych złotych)
+Należy wpisać kwotę z poz. 72.
+73.
+Obliczony podatek – zgodnie z art. 30c ust. 1 ustawy według stawki 19%
+Należy obliczyć podatek od podstawy z poz. 73.
+74.
+Doliczenia do podatku
+76.
+zł,
+gr
+zł
+,
+75. Tytuł (wymienić):
+,
+Podatek zapłacony za granicą – zgodnie z art. 30c ust. 4 i 5 ustawy (przeliczony na złote)
+77.
+Podatek
+Do kwoty z poz. 74 należy dodać kwotę z poz. 76 i odjąć kwotę z poz. 77. Jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+78.
+,
+,
+PIT-36L (21)
+3/6
+POLTAX
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+I. Odliczenia od podatku
+zł,
+Odliczenia od podatku – wykazane w części C załącznika PIT/O
+Odliczenie nie może być wyższe od podatku wykazanego w poz. 78.
+gr
+79.
+,
+J. Obliczenie zobowiązania podatkowego
+zł,
+Podatek po odliczeniach
+Od kwoty z poz. 78 należy odjąć kwotę z poz. 79.
+80.
+Podatek należny (po zaokrągleniu do pełnych złotych)
+Kwota z poz. 80.
+81.
+Suma należnych zaliczek za rok podatkowy
+Należy wpisać sumę kwot z poz. 32 i 37.
+82.
+Różnica między podatkiem należnym a sumą należnych zaliczek za rok podatkowy
+Od kwoty z poz. 81 należy odjąć kwotę z poz. 82. Jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+83.
+Różnica między sumą należnych zaliczek za rok podatkowy a podatkiem należnym
+Od kwoty z poz. 82 należy odjąć kwotę z poz. 81. Jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+84.
+gr
+,
+zł
+zł
+zł
+zł
+K. Zaliczki, o których mowa w art. 44 ust. 1 pkt 1 ustawy, oraz podatek, o którym mowa w art. 30g ustawy
+Pozycje dotyczące należnych zaliczek oraz zapłaconych zaliczek wypełniają również podatnicy, o których mowa w art. 44 ust. 14 ustawy.
+Miesiące
+I
+II
+III / I kwartał
+IV
+V
+VI / II kwartał
+Należna zaliczka
+85.
+Należny podatek,
+o którym mowa
+w art. 30g ustawy
+Zapłacony podatek,
+o którym mowa
+w art. 30g ustawy
+Zapłacona zaliczka
+91.
+86.
+87.
+zł
+zł
+92.
+zł
+98.
+zł
+Miesiące
+zł
+VII
+Należna zaliczka
+109.
+Należny podatek,
+o którym mowa
+w art. 30g ustawy
+Zapłacony podatek,
+o którym mowa
+w art. 30g ustawy
+Zapłacona zaliczka
+116.
+VIII
+110.
+zł
+zł
+117.
+zł
+123.
+zł
+130.
+zł
+zł
+zł
+zł
+zł
+zł
+zł
+zł
+132.
+zł
+zł
+120.
+126.
+zł
+zł
+zł
+zł
+zł
+122.
+zł
+128.
+zł
+134.
+zł
+Razem
+115.
+121.
+127.
+133.
+zł
+XII / IV kwartał
+114.
+113.
+119.
+125.
+131.
+zł
+XI
+112.
+zł
+108.
+zł
+X
+118.
+124.
+zł
+107.
+zł
+zł
+102.
+zł
+106.
+IX / III kwartał
+111.
+zł
+101.
+zł
+zł
+96.
+zł
+100.
+105.
+zł
+95.
+zł
+zł
+104.
+90.
+zł
+94.
+99.
+zł
+103.
+89.
+zł
+93.
+zł
+97.
+88.
+zł
+129.
+zł
+zł
+135.
+zł
+136.
+zł
+zł
+L. Podatek do zapłaty / nadpłata
+zł,
+Suma wpłat dokonanych przez podatnika
+Należy wpisać sumę kwot z poz. 129 i 136.
+137.
+Różnica między należnym podatkiem, o którym mowa w art. 30g ustawy, a podatkiem należnym
+Od kwoty z poz. 122 należy odjąć kwotę z poz. 81. Jeżeli wynik jest liczbą ujemną, należy wpisać 0.
+138.
+Zryczałtowany podatek dochodowy, o którym mowa w art. 29, art. 30 i art. 30a ustawy, jeżeli podatek ten nie został pobrany przez płatnika,
+z wyjątkiem podatku wykazanego w poz. 140, 141 i w części M (po zaokrągleniu do pełnych złotych7))
+139.
+Zryczałtowany podatek obliczony od przychodów (dochodów), o których mowa w art. 30a ust. 1 pkt 1–5 ustawy, uzyskanych poza granicami
+Rzeczypospolitej Polskiej
+140.
+Podatek zapłacony za granicą, o którym mowa w art. 30a ust. 9 ustawy (przeliczony na złote)
+Kwota z poz. 141 nie może przekroczyć kwoty z poz. 140.
+141.
+Różnica między zryczałtowanym podatkiem a podatkiem zapłaconym za granicą (po zaokrągleniu do pełnych złotych7))
+Od kwoty z poz. 140 należy odjąć kwotę z poz. 141.
+142.
+Podatek wykazany w załączniku PIT/IP
+143.
+Podatek należny od dochodu wynikającego z uchylonej decyzji o wsparciu, jeżeli utrata prawa do zwolnienia nastąpiła w grudniu roku
+podatkowego, oraz niezapłacony podatek należny od dochodu wynikającego z uchylonej decyzji o wsparciu, jeżeli utrata prawa do
+zwolnienia nastąpiła w innym miesiącu roku podatkowego, na podstawie art. 21 ust. 5c ustawy
+PODATEK DO ZAPŁATY
+Od sumy kwot z poz. 81, 138, 139, 142, 143 i 144 należy odjąć kwotę z poz. 137. Jeżeli wynik jest liczbą ujemną, należy wpisać 0.
+144.
+NADPŁATA
+Od kwoty z poz. 137 należy odjąć sumę kwot z poz. 81, 138, 139, 142, 143 i 144. Jeżeli wynik jest liczbą ujemną, należy wpisać 0.
+146.
+gr
+zł
+zł
+,
+,
+,
+,
+zł
+zł
+145.
+,
+,
+PIT-36L(21)
+4/6
+POLTAX
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+M. Zryczałtowany podatek dochodowy, o którym mowa w art. 44 ust. 1b ustawy
+Wypełniają osoby niemające miejsca zamieszkania na terytorium Rzeczypospolitej Polskiej uzyskujące przychody, o których mowa w art. 29 ustawy,
+bez pośrednictwa płatników.
+Miesiące
+Podatek
+I
+II
+147.
+zł
+X
+155.
+zł
+152.
+zł
+IX
+XII
+157.
+zł
+zł
+XI
+156.
+zł
+VI
+151.
+zł
+VIII
+154.
+V
+150.
+zł
+VII
+153.
+IV
+149.
+zł
+Miesiące
+Podatek
+III
+148.
+158.
+zł
+zł
+zł
+N. Odsetki naliczone zgodnie z art. 22e ust. 1 pkt 4 i ust. 2 ustawy
+Miesiące
+Odsetki
+I
+II
+zł
+X
+167.
+zł
+164.
+zł
+IX
+zł
+zł
+XI
+168.
+zł
+VI
+163.
+zł
+VIII
+166.
+V
+162.
+zł
+VII
+165.
+IV
+161.
+zł
+Miesiące
+Odsetki
+III
+160.
+159.
+XII
+169.
+170.
+zł
+zł
+zł
+O. Dochody (przychody) wykazywane na podstawie art. 45 ust. 3c ustawy
+171. Dochody (przychody)
+zł,
+gr
+P. Wniosek o przekazanie 1,5% podatku należnego na rzecz organizacji pożytku publicznego (OPP)
+Należy podać numer wpisu do Krajowego Rejestru Sądowego (numer KRS) organizacji wybranej z wykazu prowadzonego na podstawie odrębnych przepisów oraz
+wysokość kwoty na jej rzecz. W poz. 174 można podać cel szczegółowy 1,5%, a zaznaczając kwadrat w poz. 175, wyrazić zgodę na przekazanie OPP swojego imienia,
+nazwiska i adresu wraz z informacją o kwocie z poz. 173.
+172. Numer KRS
+Wnioskowana kwota
+Kwota z poz. 173 nie może przekroczyć 1,5%
+kwoty z poz. 81, po zaokrągleniu do pełnych
+dziesiątek groszy w dół.
+174. Cel szczegółowy 1,5%
+173.
+zł,
+175. Wyrażam zgodę
+gr
+❑
+Q. Dane kontaktowe
+W poz. 176 można podać numer telefonu, a w poz. 177 adres e-mail, ułatwiające kontakt z podatnikiem.
+176. Telefon
+177. E-mail
+R. Informacje o załącznikach
+W poz. 178–189 należy podać liczbę załączników.
+178. PIT/B
+179. PIT/IP
+180. PIT/ZG
+181. PIT/BR
+182. PIT/DS
+183. PIT/Z
+184. PIT/PM
+185. PIT/O
+186. PIT/NZI
+187. PIT/MIT
+188. PIT/SE
+189. PIT/WOT
+S. Rachunek osobisty do zwrotu nadpłaty
+Jeżeli z zeznania wynika nadpłata, w tej części można wskazać rachunek bankowy lub rachunek w spółdzielczej kasie oszczędnościowo-kredytowej (SKOK), inny niż
+związany z prowadzoną działalnością gospodarczą, na który ma nastąpić jej zwrot. Podaje się rachunek, którego posiadaczem (współposiadaczem) jest podatnik.
+Wskazany rachunek aktualizuje poprzednio zgłoszony rachunek służący do zwrotu podatku lub nadpłaty. Można nie wpisywać rachunku, jeżeli zgłoszony poprzednio
+jest aktualny.
+190. Kraj siedziby banku (oddziału) (uzupełnić wyłącznie, gdy wskazano rachunek zagraniczny)
+191. Waluta, w której prowadzony jest rachunek
+└────┴────┴────┘
+192. Pełny numer rachunku (w przypadku rachunku zagranicznego należy podać kod SWIFT)
+1. Numer IBAN:
+2. Kod SWIFT:
+T. Karta Dużej Rodziny (KDR) Wypełnienie poz. 193 nie jest obowiązkowe.
+193. Podatnik posiada ważną KDR
+❑ 1. tak
+U. Podpis podatnika / osoby reprezentującej podatnika
+194. Podpis podatnika
+195. Imię i nazwisko oraz podpis osoby uprawnionej do podpisania zeznania w imieniu
+podatnika
+PIT-36L (21)
+5/6
+POLTAX
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+Objaśnienia
+1) Ilekroć jest mowa o Ordynacji podatkowej, oznacza to ustawę z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa.
+2) W przypadku zaznaczenia w poz. 7 kwadratu nr 2 korektę składa się wraz z uzasadnieniem przyczyn korekty.
+3) Sposób obliczenia dochodu (straty) z pozarolniczej działalności gospodarczej nie ma zastosowania do podatników, którzy zaznaczyli kwadrat w poz. 11
+(wypełniają załącznik PIT/Z) lub doliczają dochód z kwalifikowanych praw własności intelektualnej niepodlegający opodatkowaniu na podstawie art. 30ca
+ust. 1 ustawy, tj. według stawki 5%.
+4) W poz. 28 i 29 nie wykazuje się przychodu i kosztów uzyskania przychodu, które podatnik wykazuje w załączniku PIT/IP lub PIT/SE.
+5) Należy wpisać:
+- wartość wierzytelności, które do dnia złożenia zeznania podatkowego nie zostały uregulowane lub zbyte; uwzględnia się wartość wierzytelności w części,
+w jakiej nie została uregulowana lub zbyta, oraz
+- wartość zobowiązań uregulowanych w roku podatkowym, które w poprzednich latach zwiększyły podstawę obliczenia podatku lub zmniejszyły stratę;
+uwzględnia się wartość zobowiązania w części, w jakiej zostało uregulowane w roku podatkowym.
+Podatnik będący wspólnikiem spółki niebędącej osobą prawną wpisuje wartość wierzytelności/zobowiązań stosownie do swojego udziału.
+6) Należy wpisać:
+- wartość zobowiązań, które do dnia złożenia zeznania podatkowego nie zostały uregulowane; uwzględnia się wartość zobowiązania w części, w jakiej nie
+zostało uregulowane, oraz
+- wartość wierzytelności uregulowanych lub zbytych w roku podatkowym, które w poprzednich latach zmniejszyły podstawę obliczenia podatku lub zwiększyły
+stratę; uwzględnia się wartość wierzytelności w części, w jakiej została uregulowana lub zbyta.
+Podatnik będący wspólnikiem spółki niebędącej osobą prawną wpisuje wartość wierzytelności/zobowiązań stosownie do swojego udziału.
+7) Zgodnie z art. 63 § 1a Ordynacji podatkowej, w przypadku zryczałtowanego podatku dochodowego, o którym mowa w art. 30a ust. 1 pkt 1–3 ustawy, kwotę
+należy zaokrąglić do pełnych groszy w górę.
+Pouczenia
+W przypadku niewpłacenia w obowiązujących terminach należności z poz. 145 i 147-170 lub wpłacenia ich w niepełnej wysokości niniejsze zeznanie stanowi
+podstawę do wystawienia tytułu wykonawczego, w tym również na odsetki od należności wykazanych w poz. 85-114, 116-121, 123-128 i 130-135, zgodnie
+z art. 3a § 1 pkt 1 ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji.
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie podatku na uszczuplenie grozi odpowiedzialność przewidziana w Kodeksie karnym skarbowym.
+PIT-36L(21)
+6/6

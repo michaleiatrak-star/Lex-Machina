@@ -1,0 +1,3036 @@
+{
+ "zrodlo": "EJUSTICE",
+ "zbudowano": "2026-12-19",
+ "crawler": "audyt-systemu-v4/scripts/wzory/crawl_ms_biznes_ejustice.py",
+ "wpisy": [
+  {
+   "id": "EJUSTICE:BR-A",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "BR-A",
+   "tytul": "Rozporządzenie (UE) nr 1215/2012 - Zaświadczenie dotyczące orzeczenia w sprawach cywilnych i handlowych",
+   "kategoria": "Orzeczenia w sprawach cywilnych i handlowych – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/judgments-civil-and-commercial-matters-forms_pl",
+   "strona_tytul": "Orzeczenia w sprawach cywilnych i handlowych – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "rozporządzenie (UE) nr 1215/2012",
+   "akt_ue": "rozporządzenie (UE) nr 1215/2012",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/form/br-a_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/br_a_pl?formLabel=&filledForm=0&formFamily=JCCM&formLang=PL&formName=Rozporz%C4%85dzenie-%28UE%29-nr-1215/2012---Za%C5%9Bwiadczenie-dotycz%C4%85ce-orzeczenia-w-sprawach-cywilnych-i-handlowych",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:BR-B",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "BR-B",
+   "tytul": "Rozporządzenie (UE) nr 1215/2012 - Zaświadczenie dotyczące dokumentu urzędowego/ugody sądowej w sprawach cywilnych i handlowych",
+   "kategoria": "Orzeczenia w sprawach cywilnych i handlowych – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/judgments-civil-and-commercial-matters-forms_pl",
+   "strona_tytul": "Orzeczenia w sprawach cywilnych i handlowych – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "rozporządzenie (UE) nr 1215/2012",
+   "akt_ue": "rozporządzenie (UE) nr 1215/2012",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/form/br-b_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/br_b_pl?formLabel=&filledForm=0&formFamily=JCCM&formLang=PL&formName=Rozporz%C4%85dzenie-%28UE%29-nr-1215/2012---Za%C5%9Bwiadczenie-dotycz%C4%85ce-dokumentu-urz%C4%99dowego/ugody-s%C4%85dowej-w-sprawach-cywilnych-i-handlowych",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:CCV-A",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "CCV-A",
+   "tytul": "FORMULARZ SŁUŻĄCY PRZEKAZYWANIU WNIOSKU O KOMPENSATĘ W SYTUACJACH TRANSGRANICZNYCH",
+   "kategoria": "Kompensata dla ofiar przestępstw – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/compensation-crime-victims-forms_pl",
+   "strona_tytul": "Kompensata dla ofiar przestępstw – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": null,
+   "akt_ue": null,
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/form/ccv-a_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/ccv_a_pl?formLabel=&filledForm=0&formFamily=CCV&formLang=PL&formName=FORMULARZ-S%C5%81U%C5%BB%C4%84CY-PRZEKAZYWANIU-WNIOSKU-O-KOMPENSAT%C4%98-W-SYTUACJACH-TRANSGRANICZNYCH",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:CCV-B",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "CCV-B",
+   "tytul": "FORMULARZ SŁUŻĄCY PRZEKAZANIU ORZECZENIA W SPRAWIE WNIOSKU O KOMPENSATĘ W SYTUACJACH TRANSGRANICZNYCH",
+   "kategoria": "Kompensata dla ofiar przestępstw – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/compensation-crime-victims-forms_pl",
+   "strona_tytul": "Kompensata dla ofiar przestępstw – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": null,
+   "akt_ue": null,
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/form/ccv-b_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/ccv_b_pl?formLabel=&filledForm=0&formFamily=CCV&formLang=PL&formName=FORMULARZ-S%C5%81U%C5%BB%C4%84CY-PRZEKAZANIU-ORZECZENIA-W-SPRAWIE-WNIOSKU-O-KOMPENSAT%C4%98-W-SYTUACJACH-TRANSGRANICZNYCH",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:EAPO-A",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "EAPO-A",
+   "tytul": "ZAŁĄCZNIK I - Wniosek o wydanie europejskiego nakazu zabezpieczenia na rachunku bankowym",
+   "kategoria": "Europejski nakaz zabezpieczenia na rachunku bankowym – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/european-account-preservation-order_pl",
+   "strona_tytul": "Europejski nakaz zabezpieczenia na rachunku bankowym – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie (UE) nr 655/2014",
+   "akt_ue": "Rozporządzenie (UE) nr 655/2014",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/online-forms/application-for-a-european-account-preservation-order_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/eapo_a_pl?formLabel=&filledForm=0&formFamily=EAPO&formLang=PL&formName=ZA%C5%81%C4%84CZNIK-I---Wniosek-o-wydanie-europejskiego-nakazu-zabezpieczenia-na-rachunku-bankowym",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:EAPO-B",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "EAPO-B",
+   "tytul": "ZAŁĄCZNIK II - Europejski nakaz zabezpieczenia na rachunku bankowym",
+   "kategoria": "Europejski nakaz zabezpieczenia na rachunku bankowym – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/european-account-preservation-order_pl",
+   "strona_tytul": "Europejski nakaz zabezpieczenia na rachunku bankowym – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie (UE) nr 655/2014",
+   "akt_ue": "Rozporządzenie (UE) nr 655/2014",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/online-forms/european-account-preservation-order_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/eapo_b_pl?formLabel=&filledForm=0&formFamily=EAPO&formLang=PL&formName=ZA%C5%81%C4%84CZNIK-II---Europejski-nakaz-zabezpieczenia-na-rachunku-bankowym",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:EAPO-C",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "EAPO-C",
+   "tytul": "ZAŁĄCZNIK III - Uchylenie europejskiego nakazu zabezpieczenia na rachunku bankowym",
+   "kategoria": "Europejski nakaz zabezpieczenia na rachunku bankowym – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/european-account-preservation-order_pl",
+   "strona_tytul": "Europejski nakaz zabezpieczenia na rachunku bankowym – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie (UE) nr 655/2014",
+   "akt_ue": "Rozporządzenie (UE) nr 655/2014",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/online-forms/revocation-of-a-european-account-preservation-order_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/eapo_c_pl?formLabel=&filledForm=0&formFamily=EAPO&formLang=PL&formName=ZA%C5%81%C4%84CZNIK-III---Uchylenie-europejskiego-nakazu-zabezpieczenia-na-rachunku-bankowym",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:EAPO-D",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "EAPO-D",
+   "tytul": "ZAŁĄCZNIK IV - Oświadczenie dotyczące zabezpieczenia środków",
+   "kategoria": "Europejski nakaz zabezpieczenia na rachunku bankowym – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/european-account-preservation-order_pl",
+   "strona_tytul": "Europejski nakaz zabezpieczenia na rachunku bankowym – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie (UE) nr 655/2014",
+   "akt_ue": "Rozporządzenie (UE) nr 655/2014",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/online-forms/declaration-concerning-the-preservation-of-funds_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/eapo_d_pl?formLabel=&filledForm=0&formFamily=EAPO&formLang=PL&formName=ZA%C5%81%C4%84CZNIK-IV---O%C5%9Bwiadczenie-dotycz%C4%85ce-zabezpieczenia-%C5%9Brodk%C3%B3w",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:EAPO-E",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "EAPO-E",
+   "tytul": "ZAŁĄCZNIK V-Wniosek dotyczący zwolnienia sum przekraczających kwotę podlegającą zabezpieczeniu",
+   "kategoria": "Europejski nakaz zabezpieczenia na rachunku bankowym – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/european-account-preservation-order_pl",
+   "strona_tytul": "Europejski nakaz zabezpieczenia na rachunku bankowym – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie (UE) nr 655/2014",
+   "akt_ue": "Rozporządzenie (UE) nr 655/2014",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/online-forms/request-to-release-over-preserved-amounts_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/eapo_e_pl?formLabel=&filledForm=0&formFamily=EAPO&formLang=PL&formName=ZA%C5%81%C4%84CZNIK-V-Wniosek-dotycz%C4%85cy-zwolnienia-sum-przekraczaj%C4%85cych-kwot%C4%99-podlegaj%C4%85c%C4%85-zabezpieczeniu",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:EAPO-F",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "EAPO-F",
+   "tytul": "ZAŁĄCZNIK VI - Potwierdzenie przyjęcia",
+   "kategoria": "Europejski nakaz zabezpieczenia na rachunku bankowym – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/european-account-preservation-order_pl",
+   "strona_tytul": "Europejski nakaz zabezpieczenia na rachunku bankowym – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie (UE) nr 655/2014",
+   "akt_ue": "Rozporządzenie (UE) nr 655/2014",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/online-forms/acknowledgment-of-receipt_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/eapo_f_pl?formLabel=&filledForm=0&formFamily=EAPO&formLang=PL&formName=ZA%C5%81%C4%84CZNIK-VI---Potwierdzenie-przyj%C4%99cia",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:EAPO-G",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "EAPO-G",
+   "tytul": "ZAŁĄCZNIK VII-Wniosek o środek odwoławczy",
+   "kategoria": "Europejski nakaz zabezpieczenia na rachunku bankowym – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/european-account-preservation-order_pl",
+   "strona_tytul": "Europejski nakaz zabezpieczenia na rachunku bankowym – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie (UE) nr 655/2014",
+   "akt_ue": "Rozporządzenie (UE) nr 655/2014",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/online-forms/application-for-a-remedy_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/eapo_g_pl?formLabel=&filledForm=0&formFamily=EAPO&formLang=PL&formName=ZA%C5%81%C4%84CZNIK-VII-Wniosek-o-%C5%9Brodek-odwo%C5%82awczy",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:EAPO-H",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "EAPO-H",
+   "tytul": "ZAŁĄCZNIK VIII-Przekazanie decyzji o środku odwoławczym do państwa członkowskiego wykonania",
+   "kategoria": "Europejski nakaz zabezpieczenia na rachunku bankowym – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/european-account-preservation-order_pl",
+   "strona_tytul": "Europejski nakaz zabezpieczenia na rachunku bankowym – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie (UE) nr 655/2014",
+   "akt_ue": "Rozporządzenie (UE) nr 655/2014",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/online-forms/transmission-of-a-decision-on-a-remedy-to-the-member-state-of-enforcement_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/eapo_h_pl?formLabel=&filledForm=0&formFamily=EAPO&formLang=PL&formName=ZA%C5%81%C4%84CZNIK-VIII-Przekazanie-decyzji-o-%C5%9Brodku-odwo%C5%82awczym-do-pa%C5%84stwa-cz%C5%82onkowskiego-wykonania",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:EAPO-I",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "EAPO-I",
+   "tytul": "ZAŁĄCZNIK IX - Wniosek odwoławczy od decyzji w sprawie środka odwoławczego",
+   "kategoria": "Europejski nakaz zabezpieczenia na rachunku bankowym – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/european-account-preservation-order_pl",
+   "strona_tytul": "Europejski nakaz zabezpieczenia na rachunku bankowym – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie (UE) nr 655/2014",
+   "akt_ue": "Rozporządzenie (UE) nr 655/2014",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/online-forms/appeal-against-a-decision-on-a-remedy_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/eapo_i_pl?formLabel=&filledForm=0&formFamily=EAPO&formLang=PL&formName=ZA%C5%81%C4%84CZNIK-IX---Wniosek-odwo%C5%82awczy-od-decyzji-w-sprawie-%C5%9Brodka-odwo%C5%82awczego",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:ECS-E",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "ECS-E",
+   "tytul": "Europejskie poświadczenie spadkowe",
+   "kategoria": "Europejskie poświadczenie spadkowe",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/european-certificate-succession_pl",
+   "strona_tytul": "Europejskie poświadczenie spadkowe",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie nr 650/2012",
+   "akt_ue": "Rozporządzenie nr 650/2012",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/form/ecs-e_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/ecs_e_pl?formLabel=&filledForm=0&formFamily=ECS&formLang=PL&formName=Europejskie-po%C5%9Bwiadczenie-spadkowe",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:EEO-A",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "EEO-A",
+   "tytul": "ZAŚWIADCZENIE EUROPEJSKIEGO TYTUŁU EGZEKUCYJNEGO - ORZECZENIE",
+   "kategoria": "Europejski tytuł egzekucyjny – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/european-enforcement-order-forms_pl",
+   "strona_tytul": "Europejski tytuł egzekucyjny – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie 805/2004",
+   "akt_ue": "Rozporządzenie 805/2004",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/form/eeo-a_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/eeo_a_pl?formLabel=&filledForm=0&formFamily=EEO&formLang=PL&formName=ZA%C5%9AWIADCZENIE-EUROPEJSKIEGO-TYTU%C5%81U-EGZEKUCYJNEGO---ORZECZENIE",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:EEO-A-F",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "EEO-A-F",
+   "tytul": "WNIOSEK O SPROSTOWANIE LUB UCHYLENIE ZAŚWIADCZENIA EUROPEJSKIEGO TYTUŁU EGZEKUCYJNEGO",
+   "kategoria": "Europejski tytuł egzekucyjny – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/european-enforcement-order-forms_pl",
+   "strona_tytul": "Europejski tytuł egzekucyjny – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie 805/2004",
+   "akt_ue": "Rozporządzenie 805/2004",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/form/eeo-a-f_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/eeo_a_f_pl?formLabel=&filledForm=0&formFamily=EEO&formLang=PL&formName=WNIOSEK-O-SPROSTOWANIE-LUB-UCHYLENIE-ZA%C5%9AWIADCZENIA-EUROPEJSKIEGO-TYTU%C5%81U-EGZEKUCYJNEGO",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:EEO-B",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "EEO-B",
+   "tytul": "ZAŚWIADCZENIE EUROPEJSKIEGO TYTUŁU EGZEKUCYJNEGO - UGODA SĄDOWA",
+   "kategoria": "Europejski tytuł egzekucyjny – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/european-enforcement-order-forms_pl",
+   "strona_tytul": "Europejski tytuł egzekucyjny – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie 805/2004",
+   "akt_ue": "Rozporządzenie 805/2004",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/form/eeo-b_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/eeo_b_pl?formLabel=&filledForm=0&formFamily=EEO&formLang=PL&formName=ZA%C5%9AWIADCZENIE-EUROPEJSKIEGO-TYTU%C5%81U-EGZEKUCYJNEGO---UGODA-S%C4%84DOWA",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:EEO-C",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "EEO-C",
+   "tytul": "ZAŚWIADCZENIE EUROPEJSKIEGO TYTUŁU EGZEKUCYJNEGO - DOKUMENT URZĘDOWY",
+   "kategoria": "Europejski tytuł egzekucyjny – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/european-enforcement-order-forms_pl",
+   "strona_tytul": "Europejski tytuł egzekucyjny – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie 805/2004",
+   "akt_ue": "Rozporządzenie 805/2004",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/form/eeo-c_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/eeo_c_pl?formLabel=&filledForm=0&formFamily=EEO&formLang=PL&formName=ZA%C5%9AWIADCZENIE-EUROPEJSKIEGO-TYTU%C5%81U-EGZEKUCYJNEGO---DOKUMENT-URZ%C4%98DOWY",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:EEO-D",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "EEO-D",
+   "tytul": "ZAŚWIADCZENIE O BRAKU LUB OGRANICZENIU WYKONALNOŚCI",
+   "kategoria": "Europejski tytuł egzekucyjny – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/european-enforcement-order-forms_pl",
+   "strona_tytul": "Europejski tytuł egzekucyjny – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie 805/2004",
+   "akt_ue": "Rozporządzenie 805/2004",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/form/eeo-d_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/eeo_d_pl?formLabel=&filledForm=0&formFamily=EEO&formLang=PL&formName=ZA%C5%9AWIADCZENIE-O-BRAKU-LUB-OGRANICZENIU-WYKONALNO%C5%9ACI",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:EEO-E",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "EEO-E",
+   "tytul": "ZAŚWIADCZENIE ZASTĘPUJĄCE POPRZEDNIE ZAŚWIADCZENIE EUROPEJSKIEGO TYTUŁU EGZEKUCYJNEGO W NASTĘPSTWIE ZASKARŻENIA",
+   "kategoria": "Europejski tytuł egzekucyjny – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/european-enforcement-order-forms_pl",
+   "strona_tytul": "Europejski tytuł egzekucyjny – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie 805/2004",
+   "akt_ue": "Rozporządzenie 805/2004",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/form/eeo-e_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/eeo_e_pl?formLabel=&filledForm=0&formFamily=EEO&formLang=PL&formName=ZA%C5%9AWIADCZENIE-ZAST%C4%98PUJ%C4%84CE-POPRZEDNIE-ZA%C5%9AWIADCZENIE-EUROPEJSKIEGO-TYTU%C5%81U-EGZEKUCYJNEGO-W-NAST%C4%98PSTWIE-ZASKAR%C5%BBENIA",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:EPO-A",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "EPO-A",
+   "tytul": "Formularz A - Pozew o wydanie europejskiego nakazu zapłaty",
+   "kategoria": "Europejski nakaz zapłaty – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/european-payment-order-forms_pl",
+   "strona_tytul": "Europejski nakaz zapłaty – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie nr 1896/2006",
+   "akt_ue": "Rozporządzenie nr 1896/2006",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/form/epo-a_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/epo_a_pl?formLabel=&filledForm=0&formFamily=EPO&formLang=PL&formName=Formularz-A---Pozew-o-wydanie-europejskiego-nakazu-zap%C5%82aty",
+     "blad": "HTTP 429"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:EPO-B",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "EPO-B",
+   "tytul": "Formularz B - Wezwanie powoda do uzupełnienia lub poprawienia pozwu o wydanie europejskiego nakazu zapłaty",
+   "kategoria": "Europejski nakaz zapłaty – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/european-payment-order-forms_pl",
+   "strona_tytul": "Europejski nakaz zapłaty – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie nr 1896/2006",
+   "akt_ue": "Rozporządzenie nr 1896/2006",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/form/epo-b_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/epo_b_pl?formLabel=&filledForm=0&formFamily=EPO&formLang=PL&formName=Formularz-B---Wezwanie-powoda-do-uzupe%C5%82nienia-lub-poprawienia-pozwu-o-wydanie-europejskiego-nakazu-zap%C5%82aty",
+     "blad": "HTTP 429"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:EPO-C",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "EPO-C",
+   "tytul": "Formularz C - Propozycja zmiany pozwu o wydanie europejskiego nakazu zapłaty skierowana do powoda",
+   "kategoria": "Europejski nakaz zapłaty – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/european-payment-order-forms_pl",
+   "strona_tytul": "Europejski nakaz zapłaty – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie nr 1896/2006",
+   "akt_ue": "Rozporządzenie nr 1896/2006",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/form/epo-c_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/epo_c_pl?formLabel=&filledForm=0&formFamily=EPO&formLang=PL&formName=Formularz-C---Propozycja-zmiany-pozwu-o-wydanie-europejskiego-nakazu-zap%C5%82aty-skierowana-do-powoda",
+     "blad": "HTTP 429"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:EPO-D",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "EPO-D",
+   "tytul": "Formularz D - Postanowienie o odrzuceniu pozwu o wydanie europejskiego nakazu zapłaty",
+   "kategoria": "Europejski nakaz zapłaty – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/european-payment-order-forms_pl",
+   "strona_tytul": "Europejski nakaz zapłaty – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie nr 1896/2006",
+   "akt_ue": "Rozporządzenie nr 1896/2006",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/form/epo-d_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/epo_d_pl?formLabel=&filledForm=0&formFamily=EPO&formLang=PL&formName=Formularz-D---Postanowienie-o-odrzuceniu-pozwu-o-wydanie-europejskiego-nakazu-zap%C5%82aty",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:EPO-E",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "EPO-E",
+   "tytul": "Formularz E - Europejski nakaz zapłaty",
+   "kategoria": "Europejski nakaz zapłaty – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/european-payment-order-forms_pl",
+   "strona_tytul": "Europejski nakaz zapłaty – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie nr 1896/2006",
+   "akt_ue": "Rozporządzenie nr 1896/2006",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/form/epo-e_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/epo_e_pl?formLabel=&filledForm=0&formFamily=EPO&formLang=PL&formName=Formularz-E---Europejski-nakaz-zap%C5%82aty",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:EPO-F",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "EPO-F",
+   "tytul": "Formularz F - Sprzeciw od europejskiego nakazu zapłaty",
+   "kategoria": "Europejski nakaz zapłaty – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/european-payment-order-forms_pl",
+   "strona_tytul": "Europejski nakaz zapłaty – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie nr 1896/2006",
+   "akt_ue": "Rozporządzenie nr 1896/2006",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/form/epo-f_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/epo_f_pl?formLabel=&filledForm=0&formFamily=EPO&formLang=PL&formName=Formularz-F---Sprzeciw-od-europejskiego-nakazu-zap%C5%82aty",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:EPO-G",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "EPO-G",
+   "tytul": "Formularz G - Stwierdzenie wykonalności",
+   "kategoria": "Europejski nakaz zapłaty – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/european-payment-order-forms_pl",
+   "strona_tytul": "Europejski nakaz zapłaty – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie nr 1896/2006",
+   "akt_ue": "Rozporządzenie nr 1896/2006",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/form/epo-g_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/epo_g_pl?formLabel=&filledForm=0&formFamily=EPO&formLang=PL&formName=Formularz-G---Stwierdzenie-wykonalno%C5%9Bci",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:JCCM-A",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "JCCM-A",
+   "tytul": "Rozporządzenie Rady (WE) nr 44/2001 - Zaświadczenie zgodnie z art. 54 i 58 rozporządzenia dotyczące orzeczeń sądowych i ugód sądowych",
+   "kategoria": "Orzeczenia w sprawach cywilnych i handlowych – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/judgments-civil-and-commercial-matters-forms_pl",
+   "strona_tytul": "Orzeczenia w sprawach cywilnych i handlowych – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "rozporządzenie (UE) nr 1215/2012",
+   "akt_ue": "rozporządzenie (UE) nr 1215/2012",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/form/jccm-a_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/jccm_a_pl?formLabel=&filledForm=0&formFamily=JCCM&formLang=PL&formName=Rozporz%C4%85dzenie-Rady-%28WE%29-nr-44/2001---Za%C5%9Bwiadczenie-zgodnie-z-art-54-i-58-rozporz%C4%85dzenia-dotycz%C4%85ce-orzecze%C5%84-s%C4%85dowych-i-ug%C3%B3d-s%C4%85dowych",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:JCCM-B",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "JCCM-B",
+   "tytul": "Rozporządzenie Rady (WE) nr 44/2001 - Zaświadczenie zgodnie z art. 57 ust. 4 rozporządzenia dotyczące dokumentów urzędowych",
+   "kategoria": "Orzeczenia w sprawach cywilnych i handlowych – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/judgments-civil-and-commercial-matters-forms_pl",
+   "strona_tytul": "Orzeczenia w sprawach cywilnych i handlowych – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "rozporządzenie (UE) nr 1215/2012",
+   "akt_ue": "rozporządzenie (UE) nr 1215/2012",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/form/jccm-b_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/jccm_b_pl?formLabel=&filledForm=0&formFamily=JCCM&formLang=PL&formName=Rozporz%C4%85dzenie-Rady-%28WE%29-nr-44/2001---Za%C5%9Bwiadczenie-zgodnie-z-art-57-ust-4-rozporz%C4%85dzenia-dotycz%C4%85ce-dokument%C3%B3w-urz%C4%99dowych",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:LA-A",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "LA-A",
+   "tytul": "FORMULARZ WNIOSKU O PRAWO POMOCY W INNYM PAŃSTWIE CZŁONKOWSKIM UNII EUROPEJSKIEJ",
+   "kategoria": "Pomoc prawna – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/legal-aid-forms_pl",
+   "strona_tytul": "Pomoc prawna – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Dyrektywa Rady 2003/8/EC",
+   "akt_ue": "Dyrektywa Rady 2003/8/EC",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/form/la-a_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/la_a_pl?formLabel=&filledForm=0&formFamily=LA&formLang=PL&formName=FORMULARZ-WNIOSKU-O-PRAWO-POMOCY-W-INNYM-PA%C5%83STWIE-CZ%C5%81ONKOWSKIM-UNII-EUROPEJSKIEJ",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:LA-B",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "LA-B",
+   "tytul": "FORMULARZ SŁUŻĄCY PRZEKAZANIU WNIOSKU O POMOC PRAWNĄ",
+   "kategoria": "Pomoc prawna – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/legal-aid-forms_pl",
+   "strona_tytul": "Pomoc prawna – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Dyrektywa Rady 2003/8/EC",
+   "akt_ue": "Dyrektywa Rady 2003/8/EC",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/form/la-b_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/la_b_pl?formLabel=&filledForm=0&formFamily=LA&formLang=PL&formName=FORMULARZ-S%C5%81U%C5%BB%C4%84CY-PRZEKAZANIU-WNIOSKU-O-POMOC-PRAWN%C4%84",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:MMMPR-A",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "MMMPR-A",
+   "tytul": "ZAŚWIADCZENIE, O KTÓRYM MOWA W ART. 39, DOTYCZĄCE ORZECZEŃ W SPRAWACH MAŁŻEŃSKICH",
+   "kategoria": "Rozporządzenie Bruksela II bis – Sprawy małżeńskie i sprawy dotyczące odpowiedzialności rodzicielskiej – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/brussels-iia-regulation-matrimonial-matters-and-matters-parental-responsibility-forms_pl",
+   "strona_tytul": "Rozporządzenie Bruksela II bis – Sprawy małżeńskie i sprawy dotyczące odpowiedzialności rodzicielskiej – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie Rady (WE) nr 2201/2003",
+   "akt_ue": "Rozporządzenie Rady (WE) nr 2201/2003",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/form/mmmpr-a_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/mmmpr_a_pl?formLabel=&filledForm=0&formFamily=MMMPR&formLang=PL&formName=ZA%C5%9AWIADCZENIE%2C-O-KT%C3%93RYM-MOWA-W-ART-39%2C-DOTYCZ%C4%84CE-ORZECZE%C5%83-W-SPRAWACH-MA%C5%81%C5%BBE%C5%83SKICH",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:MMMPR-B",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "MMMPR-B",
+   "tytul": "ZAŚWIADCZENIE, O KTÓRYM MOWA W ART. 39, DOTYCZĄCE ORZECZEŃ W SPRAWACH ODPOWIEDZIALNOŚCI RODZICIELSKIEJ",
+   "kategoria": "Rozporządzenie Bruksela II bis – Sprawy małżeńskie i sprawy dotyczące odpowiedzialności rodzicielskiej – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/brussels-iia-regulation-matrimonial-matters-and-matters-parental-responsibility-forms_pl",
+   "strona_tytul": "Rozporządzenie Bruksela II bis – Sprawy małżeńskie i sprawy dotyczące odpowiedzialności rodzicielskiej – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie Rady (WE) nr 2201/2003",
+   "akt_ue": "Rozporządzenie Rady (WE) nr 2201/2003",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/form/mmmpr-b_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/mmmpr_b_pl?formLabel=&filledForm=0&formFamily=MMMPR&formLang=PL&formName=ZA%C5%9AWIADCZENIE%2C-O-KT%C3%93RYM-MOWA-W-ART-39%2C-DOTYCZ%C4%84CE-ORZECZE%C5%83-W-SPRAWACH-ODPOWIEDZIALNO%C5%9ACI-RODZICIELSKIEJ-",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:MMMPR-C",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "MMMPR-C",
+   "tytul": "ZAŚWIADCZENIE, O KTÓRYM MOWA W ART. 42 UST. 1, DOTYCZĄCE ORZECZEŃ W SPRAWACH PRAWA DO OSOBISTEJ STYCZNOŚCI Z DZIECKIEM",
+   "kategoria": "Rozporządzenie Bruksela II bis – Sprawy małżeńskie i sprawy dotyczące odpowiedzialności rodzicielskiej – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/brussels-iia-regulation-matrimonial-matters-and-matters-parental-responsibility-forms_pl",
+   "strona_tytul": "Rozporządzenie Bruksela II bis – Sprawy małżeńskie i sprawy dotyczące odpowiedzialności rodzicielskiej – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie Rady (WE) nr 2201/2003",
+   "akt_ue": "Rozporządzenie Rady (WE) nr 2201/2003",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/form/mmmpr-c_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/mmmpr_c_pl?formLabel=&filledForm=0&formFamily=MMMPR&formLang=PL&formName=ZA%C5%9AWIADCZENIE%2C-O-KT%C3%93RYM-MOWA-W-ART-42-UST-1%2C-DOTYCZ%C4%84CE-ORZECZE%C5%83-W-SPRAWACH-PRAWA-DO-OSOBISTEJ-STYCZNO%C5%9ACI-Z-DZIECKIEM",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:MMMPR-D",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "MMMPR-D",
+   "tytul": "ZAŚWIADCZENIE, O KTÓRYM MOWA W ART. 42 UST. 1, DOTYCZĄCE ORZECZEŃ W SPRAWACH POWROTU DZIECKA",
+   "kategoria": "Rozporządzenie Bruksela II bis – Sprawy małżeńskie i sprawy dotyczące odpowiedzialności rodzicielskiej – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/brussels-iia-regulation-matrimonial-matters-and-matters-parental-responsibility-forms_pl",
+   "strona_tytul": "Rozporządzenie Bruksela II bis – Sprawy małżeńskie i sprawy dotyczące odpowiedzialności rodzicielskiej – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie Rady (WE) nr 2201/2003",
+   "akt_ue": "Rozporządzenie Rady (WE) nr 2201/2003",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/form/mmmpr-d_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/mmmpr_d_pl?formLabel=&filledForm=0&formFamily=MMMPR&formLang=PL&formName=ZA%C5%9AWIADCZENIE%2C-O-KT%C3%93RYM-MOWA-W-ART-42-UST-1%2C-DOTYCZ%C4%84CE-ORZECZE%C5%83-W-SPRAWACH-POWROTU-DZIECKA-",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:MO-A",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "MO-A",
+   "tytul": "ZAŁĄCZNIK I - Wyciąg z orzeczenia/ugody sądowej w sprawie zobowiązań alimentacyjnych nieobjętego(-ej) postępowaniem w sprawie uznania ani stwierdzenia wykonalności",
+   "kategoria": "Zobowiązania alimentacyjne – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/maintenance-obligations-forms_pl",
+   "strona_tytul": "Zobowiązania alimentacyjne – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": null,
+   "akt_ue": null,
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/online-forms/maintenance-obligations-a_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/mo_a_pl?formLabel=&filledForm=0&formFamily=MO&formLang=PL&formName=ZA%C5%81%C4%84CZNIK-I---Wyci%C4%85g-z-orzeczenia/ugody-s%C4%85dowej-w-sprawie-zobowi%C4%85za%C5%84-alimentacyjnych-nieobj%C4%99tego%28-ej%29-post%C4%99powaniem-w-sprawie-uznania-ani-stwierdzenia-wykonalno%C5%9Bci",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:MO-B",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "MO-B",
+   "tytul": "ZAŁĄCZNIK II - Wyciąg z orzeczenia/ugody sądowej w sprawie zobowiązań alimentacyjnych objętego(-ej) postępowaniem w sprawie uznania i stwierdzenia wykonalności",
+   "kategoria": "Zobowiązania alimentacyjne – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/maintenance-obligations-forms_pl",
+   "strona_tytul": "Zobowiązania alimentacyjne – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": null,
+   "akt_ue": null,
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/online-forms/maintenance-obligations-b_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/mo_b_pl?formLabel=&filledForm=0&formFamily=MO&formLang=PL&formName=ZA%C5%81%C4%84CZNIK-II---Wyci%C4%85g-z-orzeczenia/ugody-s%C4%85dowej-w-sprawie-zobowi%C4%85za%C5%84-alimentacyjnych-obj%C4%99tego%28-ej%29-post%C4%99powaniem-w-sprawie-uznania-i-stwierdzenia-wykonalno%C5%9Bci",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:MO-C",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "MO-C",
+   "tytul": "ZAŁĄCZNIK III - Wyciąg z dokumentu urzędowego w sprawach dotyczących zobowiązań alimentacyjnych nieobjętego postępowaniem w sprawie uznania ani stwierdzenia wykonalności",
+   "kategoria": "Zobowiązania alimentacyjne – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/maintenance-obligations-forms_pl",
+   "strona_tytul": "Zobowiązania alimentacyjne – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": null,
+   "akt_ue": null,
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/online-forms/maintenance-obligations-c_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/mo_c_pl?formLabel=&filledForm=0&formFamily=MO&formLang=PL&formName=ZA%C5%81%C4%84CZNIK-III---Wyci%C4%85g-z-dokumentu-urz%C4%99dowego-w-sprawach-dotycz%C4%85cych-zobowi%C4%85za%C5%84-alimentacyjnych-nieobj%C4%99tego-post%C4%99powaniem-w-sprawie-uznania-ani-stwierdzenia-wykonalno%C5%9Bci",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:MO-D",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "MO-D",
+   "tytul": "ZAŁĄCZNIK IV - Wyciąg z dokumentu urzędowego w sprawach dotyczących zobowiązań alimentacyjnych objętego postępowaniem w sprawie uznania i stwierdzenia wykonalności",
+   "kategoria": "Zobowiązania alimentacyjne – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/maintenance-obligations-forms_pl",
+   "strona_tytul": "Zobowiązania alimentacyjne – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": null,
+   "akt_ue": null,
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/online-forms/maintenance-obligations-d_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/mo_d_pl?formLabel=&filledForm=0&formFamily=MO&formLang=PL&formName=ZA%C5%81%C4%84CZNIK-IV---Wyci%C4%85g-z-dokumentu-urz%C4%99dowego-w-sprawach-dotycz%C4%85cych-zobowi%C4%85za%C5%84-alimentacyjnych-obj%C4%99tego-post%C4%99powaniem-w-sprawie-uznania-i-stwierdzenia-wykonalno%C5%9Bci",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:MO-E",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "MO-E",
+   "tytul": "ZAŁĄCZNIK V - Wniosek o podjęcie szczególnych działań",
+   "kategoria": "Zobowiązania alimentacyjne – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/maintenance-obligations-forms_pl",
+   "strona_tytul": "Zobowiązania alimentacyjne – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": null,
+   "akt_ue": null,
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/online-forms/maintenance-obligations-e_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/mo_e_pl?formLabel=&filledForm=0&formFamily=MO&formLang=PL&formName=ZA%C5%81%C4%84CZNIK-V---Wniosek-o-podj%C4%99cie-szczeg%C3%B3lnych-dzia%C5%82a%C5%84",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:MO-F",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "MO-F",
+   "tytul": "ZAŁĄCZNIK VI - Formularz wniosku w postępowaniu o uznanie, stwierdzenie wykonalności lub wykonanie orzeczenia w sprawie zobowiązań alimentacyjnych",
+   "kategoria": "Zobowiązania alimentacyjne – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/maintenance-obligations-forms_pl",
+   "strona_tytul": "Zobowiązania alimentacyjne – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": null,
+   "akt_ue": null,
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/online-forms/maintenance-obligations-f_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/mo_f_pl?formLabel=&filledForm=0&formFamily=MO&formLang=PL&formName=ZA%C5%81%C4%84CZNIK-VI---Formularz-wniosku-w-post%C4%99powaniu-o-uznanie%2C-stwierdzenie-wykonalno%C5%9Bci-lub-wykonanie-orzeczenia-w-sprawie-zobowi%C4%85za%C5%84-alimentacyjnych",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:MO-G",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "MO-G",
+   "tytul": "ZAŁĄCZNIK VII - Formularz wniosku w postępowaniu o uzyskanie lub zmianę orzeczenia w sprawie zobowiązań alimentacyjnych",
+   "kategoria": "Zobowiązania alimentacyjne – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/maintenance-obligations-forms_pl",
+   "strona_tytul": "Zobowiązania alimentacyjne – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": null,
+   "akt_ue": null,
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/online-forms/maintenance-obligations-g_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/mo_g_pl?formLabel=&filledForm=0&formFamily=MO&formLang=PL&formName=ZA%C5%81%C4%84CZNIK-VII---Formularz-wniosku-w-post%C4%99powaniu-o-uzyskanie-lub-zmian%C4%99-orzeczenia-w-sprawie-zobowi%C4%85za%C5%84-alimentacyjnych",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:MO-H",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "MO-H",
+   "tytul": "ZAŁĄCZNIK VIII - Potwierdzenie wpływu wniosku",
+   "kategoria": "Zobowiązania alimentacyjne – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/maintenance-obligations-forms_pl",
+   "strona_tytul": "Zobowiązania alimentacyjne – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": null,
+   "akt_ue": null,
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/online-forms/maintenance-obligations-h_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/mo_h_pl?formLabel=&filledForm=0&formFamily=MO&formLang=PL&formName=ZA%C5%81%C4%84CZNIK-VIII---Potwierdzenie-wp%C5%82ywu-wniosku",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:MO-I",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "MO-I",
+   "tytul": "ZAŁĄCZNIK IX - Zawiadomienie o odmowie rozpatrzenia wniosku lub o zaprzestaniu jego rozpatrywania",
+   "kategoria": "Zobowiązania alimentacyjne – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/maintenance-obligations-forms_pl",
+   "strona_tytul": "Zobowiązania alimentacyjne – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": null,
+   "akt_ue": null,
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/online-forms/maintenance-obligations-i_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/mo_i_pl?formLabel=&filledForm=0&formFamily=MO&formLang=PL&formName=ZA%C5%81%C4%84CZNIK-IX---Zawiadomienie-o-odmowie-rozpatrzenia-wniosku-lub-o-zaprzestaniu-jego-rozpatrywania",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:MRPM-A",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "MRPM-A",
+   "tytul": "Zaświadczenie wydawane na podstawie art. 5",
+   "kategoria": "Wzajemne uznawanie środków ochrony – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/mutual-recognition-protection-measures-forms_pl",
+   "strona_tytul": "Wzajemne uznawanie środków ochrony – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 606/2013",
+   "akt_ue": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 606/2013",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/form/mrpm-a_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/mrpm_a_pl?formLabel=&filledForm=0&formFamily=MRPM&formLang=PL&formName=Za%C5%9Bwiadczenie-wydawane-na-podstawie-art-5",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:MRPM-B",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "MRPM-B",
+   "tytul": "Zaświadczenie wydawane na podstawie art. 14",
+   "kategoria": "Wzajemne uznawanie środków ochrony – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/mutual-recognition-protection-measures-forms_pl",
+   "strona_tytul": "Wzajemne uznawanie środków ochrony – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 606/2013",
+   "akt_ue": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 606/2013",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/form/mrpm-b_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/mrpm_b_pl?formLabel=&filledForm=0&formFamily=MRPM&formLang=PL&formName=Za%C5%9Bwiadczenie-wydawane-na-podstawie-art-14",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:PD-I",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "PD-I",
+   "tytul": "ZAŁĄCZNIK I - URODZENIE",
+   "kategoria": "Formularze do dokumentów urzędowych",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/public-documents-forms_pl",
+   "strona_tytul": "Formularze do dokumentów urzędowych",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie (UE) 2016/1191",
+   "akt_ue": "Rozporządzenie (UE) 2016/1191",
+   "jezyk": "pl",
+   "kanal": "elektroniczny",
+   "uwaga": "PDF generowany skryptem (JS) po wyborze państwa i języków; brak statycznego pliku do pobrania; strona podaje, że formularze są przeznaczone wyłącznie dla upoważnionych organów krajowych",
+   "pliki": [],
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:PD-II",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "PD-II",
+   "tytul": "ZAŁĄCZNIK II - POZOSTAWANIE PRZY ŻYCIU",
+   "kategoria": "Formularze do dokumentów urzędowych",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/public-documents-forms_pl",
+   "strona_tytul": "Formularze do dokumentów urzędowych",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie (UE) 2016/1191",
+   "akt_ue": "Rozporządzenie (UE) 2016/1191",
+   "jezyk": "pl",
+   "kanal": "elektroniczny",
+   "uwaga": "PDF generowany skryptem (JS) po wyborze państwa i języków; brak statycznego pliku do pobrania; strona podaje, że formularze są przeznaczone wyłącznie dla upoważnionych organów krajowych",
+   "pliki": [],
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:PD-III",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "PD-III",
+   "tytul": "ZAŁĄCZNIK III - ZGON",
+   "kategoria": "Formularze do dokumentów urzędowych",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/public-documents-forms_pl",
+   "strona_tytul": "Formularze do dokumentów urzędowych",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie (UE) 2016/1191",
+   "akt_ue": "Rozporządzenie (UE) 2016/1191",
+   "jezyk": "pl",
+   "kanal": "elektroniczny",
+   "uwaga": "PDF generowany skryptem (JS) po wyborze państwa i języków; brak statycznego pliku do pobrania; strona podaje, że formularze są przeznaczone wyłącznie dla upoważnionych organów krajowych",
+   "pliki": [],
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:PD-IV",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "PD-IV",
+   "tytul": "ZAŁĄCZNIK IV - MAŁŻEŃSTWO",
+   "kategoria": "Formularze do dokumentów urzędowych",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/public-documents-forms_pl",
+   "strona_tytul": "Formularze do dokumentów urzędowych",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie (UE) 2016/1191",
+   "akt_ue": "Rozporządzenie (UE) 2016/1191",
+   "jezyk": "pl",
+   "kanal": "elektroniczny",
+   "uwaga": "PDF generowany skryptem (JS) po wyborze państwa i języków; brak statycznego pliku do pobrania; strona podaje, że formularze są przeznaczone wyłącznie dla upoważnionych organów krajowych",
+   "pliki": [],
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:PD-IX",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "PD-IX",
+   "tytul": "ZAŁĄCZNIK IX - STATUS ZWIĄZANY Z ZAREJESTROWANYM ZWIĄZKIEM PARTNERSKIM",
+   "kategoria": "Formularze do dokumentów urzędowych",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/public-documents-forms_pl",
+   "strona_tytul": "Formularze do dokumentów urzędowych",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie (UE) 2016/1191",
+   "akt_ue": "Rozporządzenie (UE) 2016/1191",
+   "jezyk": "pl",
+   "kanal": "elektroniczny",
+   "uwaga": "PDF generowany skryptem (JS) po wyborze państwa i języków; brak statycznego pliku do pobrania; strona podaje, że formularze są przeznaczone wyłącznie dla upoważnionych organów krajowych",
+   "pliki": [],
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:PD-V",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "PD-V",
+   "tytul": "ZAŁĄCZNIK V - ZDOLNOŚĆ DO ZAWARCIA MAŁŻEŃSTWA",
+   "kategoria": "Formularze do dokumentów urzędowych",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/public-documents-forms_pl",
+   "strona_tytul": "Formularze do dokumentów urzędowych",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie (UE) 2016/1191",
+   "akt_ue": "Rozporządzenie (UE) 2016/1191",
+   "jezyk": "pl",
+   "kanal": "elektroniczny",
+   "uwaga": "PDF generowany skryptem (JS) po wyborze państwa i języków; brak statycznego pliku do pobrania; strona podaje, że formularze są przeznaczone wyłącznie dla upoważnionych organów krajowych",
+   "pliki": [],
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:PD-VI",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "PD-VI",
+   "tytul": "ZAŁĄCZNIK VI - STAN CYWILNY",
+   "kategoria": "Formularze do dokumentów urzędowych",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/public-documents-forms_pl",
+   "strona_tytul": "Formularze do dokumentów urzędowych",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie (UE) 2016/1191",
+   "akt_ue": "Rozporządzenie (UE) 2016/1191",
+   "jezyk": "pl",
+   "kanal": "elektroniczny",
+   "uwaga": "PDF generowany skryptem (JS) po wyborze państwa i języków; brak statycznego pliku do pobrania; strona podaje, że formularze są przeznaczone wyłącznie dla upoważnionych organów krajowych",
+   "pliki": [],
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:PD-VII",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "PD-VII",
+   "tytul": "ZAŁĄCZNIK VII - ZAREJESTROWANY ZWIĄZEK PARTNERSKI",
+   "kategoria": "Formularze do dokumentów urzędowych",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/public-documents-forms_pl",
+   "strona_tytul": "Formularze do dokumentów urzędowych",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie (UE) 2016/1191",
+   "akt_ue": "Rozporządzenie (UE) 2016/1191",
+   "jezyk": "pl",
+   "kanal": "elektroniczny",
+   "uwaga": "PDF generowany skryptem (JS) po wyborze państwa i języków; brak statycznego pliku do pobrania; strona podaje, że formularze są przeznaczone wyłącznie dla upoważnionych organów krajowych",
+   "pliki": [],
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:PD-VIII",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "PD-VIII",
+   "tytul": "ZAŁĄCZNIK VIII - ZDOLNOŚĆ DO ZAWARCIA ZAREJESTROWANEGO ZWIĄZKU PARTNERSKIEGO",
+   "kategoria": "Formularze do dokumentów urzędowych",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/public-documents-forms_pl",
+   "strona_tytul": "Formularze do dokumentów urzędowych",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie (UE) 2016/1191",
+   "akt_ue": "Rozporządzenie (UE) 2016/1191",
+   "jezyk": "pl",
+   "kanal": "elektroniczny",
+   "uwaga": "PDF generowany skryptem (JS) po wyborze państwa i języków; brak statycznego pliku do pobrania; strona podaje, że formularze są przeznaczone wyłącznie dla upoważnionych organów krajowych",
+   "pliki": [],
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:PD-X",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "PD-X",
+   "tytul": "ZAŁĄCZNIK X - MIEJSCE ZAMIESZKANIA lub MIEJSCE POBYTU",
+   "kategoria": "Formularze do dokumentów urzędowych",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/public-documents-forms_pl",
+   "strona_tytul": "Formularze do dokumentów urzędowych",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie (UE) 2016/1191",
+   "akt_ue": "Rozporządzenie (UE) 2016/1191",
+   "jezyk": "pl",
+   "kanal": "elektroniczny",
+   "uwaga": "PDF generowany skryptem (JS) po wyborze państwa i języków; brak statycznego pliku do pobrania; strona podaje, że formularze są przeznaczone wyłącznie dla upoważnionych organów krajowych",
+   "pliki": [],
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:PD-XI",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "PD-XI",
+   "tytul": "ZAŁĄCZNIK XI - BRAK WPISU DO REJESTRU KARNEGO W PAŃSTWIE CZŁONKOWSKIM, KTÓREGO OSOBA TA JEST OBYWATELEM",
+   "kategoria": "Formularze do dokumentów urzędowych",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/public-documents-forms_pl",
+   "strona_tytul": "Formularze do dokumentów urzędowych",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie (UE) 2016/1191",
+   "akt_ue": "Rozporządzenie (UE) 2016/1191",
+   "jezyk": "pl",
+   "kanal": "elektroniczny",
+   "uwaga": "PDF generowany skryptem (JS) po wyborze państwa i języków; brak statycznego pliku do pobrania; strona podaje, że formularze są przeznaczone wyłącznie dla upoważnionych organów krajowych",
+   "pliki": [],
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:SC-A",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "SC-A",
+   "tytul": "EUROPEJSKIE POSTĘPOWANIE W SPRAWIE DROBNYCH ROSZCZEŃ-FORMULARZ A",
+   "kategoria": "Drobne roszczenia – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/small-claims-forms_pl",
+   "strona_tytul": "Drobne roszczenia – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie (WE) nr 861/2007",
+   "akt_ue": "Rozporządzenie (WE) nr 861/2007",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/form/sc-a_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/sc_a_pl?formLabel=&filledForm=0&formFamily=SC&formLang=PL&formName=EUROPEJSKIE-POST%C4%98POWANIE-W-SPRAWIE-DROBNYCH-ROSZCZE%C5%83-FORMULARZ-A",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:SC-B",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "SC-B",
+   "tytul": "EUROPEJSKIE POSTĘPOWANIE W SPRAWIE DROBNYCH ROSZCZEŃ-FORMULARZ B",
+   "kategoria": "Drobne roszczenia – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/small-claims-forms_pl",
+   "strona_tytul": "Drobne roszczenia – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie (WE) nr 861/2007",
+   "akt_ue": "Rozporządzenie (WE) nr 861/2007",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/form/sc-b_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/sc_b_pl?formLabel=&filledForm=0&formFamily=SC&formLang=PL&formName=EUROPEJSKIE-POST%C4%98POWANIE-W-SPRAWIE-DROBNYCH-ROSZCZE%C5%83-FORMULARZ-B",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:SC-C",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "SC-C",
+   "tytul": "EUROPEJSKIE POSTĘPOWANIE W SPRAWIE DROBNYCH ROSZCZEŃ - FORMULARZ C",
+   "kategoria": "Drobne roszczenia – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/small-claims-forms_pl",
+   "strona_tytul": "Drobne roszczenia – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie (WE) nr 861/2007",
+   "akt_ue": "Rozporządzenie (WE) nr 861/2007",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/form/sc-c_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/sc_c_pl?formLabel=&filledForm=0&formFamily=SC&formLang=PL&formName=EUROPEJSKIE-POST%C4%98POWANIE-W-SPRAWIE-DROBNYCH-ROSZCZE%C5%83---FORMULARZ-C",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:SC-D",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "SC-D",
+   "tytul": "EUROPEJSKIE POSTĘPOWANIE W SPRAWIE DROBNYCH ROSZCZEŃ - FORMULARZ D",
+   "kategoria": "Drobne roszczenia – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/small-claims-forms_pl",
+   "strona_tytul": "Drobne roszczenia – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie (WE) nr 861/2007",
+   "akt_ue": "Rozporządzenie (WE) nr 861/2007",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/form/sc-d_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/sc_d_pl?formLabel=&filledForm=0&formFamily=SC&formLang=PL&formName=EUROPEJSKIE-POST%C4%98POWANIE-W-SPRAWIE-DROBNYCH-ROSZCZE%C5%83---FORMULARZ-D",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:WEBFORM-12102",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "WEBFORM-12102",
+   "tytul": "[pl] FORMULARZ A - WNIOSEK O PRZEPROWADZENIE DOWODU",
+   "kategoria": "Przeprowadzanie dowodów (wersja przekształcona) – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/taking-evidence-recast-forms_pl",
+   "strona_tytul": "Przeprowadzanie dowodów (wersja przekształcona) – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie Rady (UE) 2020/1783",
+   "akt_ue": "Rozporządzenie Rady (UE) 2020/1783",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/online-forms/en-form-request-taking-evidence_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/webform_12102_pl?formLabel=FORM-A&filledForm=0&formFamily=TOE&formLang=PL&formName=pl-FORMULARZ-A---WNIOSEK-O-PRZEPROWADZENIE-DOWODU-",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:WEBFORM-12103",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "WEBFORM-12103",
+   "tytul": "[pl] FORMULARZ B - POTWIERDZENIE ODBIORU WNIOSKU O PRZEPROWADZENIE DOWODU",
+   "kategoria": "Przeprowadzanie dowodów (wersja przekształcona) – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/taking-evidence-recast-forms_pl",
+   "strona_tytul": "Przeprowadzanie dowodów (wersja przekształcona) – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie Rady (UE) 2020/1783",
+   "akt_ue": "Rozporządzenie Rady (UE) 2020/1783",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/online-forms/en-form-b-acknowledgement-receipt-request-taking-evidence_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/webform_12103_pl?formLabel=Form-B&filledForm=0&formFamily=TOE&formLang=PL&formName=pl-FORMULARZ-B---POTWIERDZENIE-ODBIORU-WNIOSKU-O-PRZEPROWADZENIE-DOWODU-",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:WEBFORM-12104",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "WEBFORM-12104",
+   "tytul": "[pl] FORMULARZ C - ZAWIADOMIENIE O PRZEKAZANIU WNIOSKU O PRZEPROWADZENIE DOWODU",
+   "kategoria": "Przeprowadzanie dowodów (wersja przekształcona) – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/taking-evidence-recast-forms_pl",
+   "strona_tytul": "Przeprowadzanie dowodów (wersja przekształcona) – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie Rady (UE) 2020/1783",
+   "akt_ue": "Rozporządzenie Rady (UE) 2020/1783",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/online-forms/en-form-c-notification-forwarding-request-taking-evidence_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/webform_12104_pl?formLabel=Form-C&filledForm=0&formFamily=TOE&formLang=PL&formName=pl-FORMULARZ-C---ZAWIADOMIENIE-O-PRZEKAZANIU-WNIOSKU-O-PRZEPROWADZENIE-DOWODU-",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:WEBFORM-12105",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "WEBFORM-12105",
+   "tytul": "[pl] FORMULARZ D - WNIOSEK O INFORMACJE UZUPEŁNIAJĄCE W CELU PRZEPROWADZENIA DOWODU",
+   "kategoria": "Przeprowadzanie dowodów (wersja przekształcona) – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/taking-evidence-recast-forms_pl",
+   "strona_tytul": "Przeprowadzanie dowodów (wersja przekształcona) – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie Rady (UE) 2020/1783",
+   "akt_ue": "Rozporządzenie Rady (UE) 2020/1783",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/online-forms/en-form-d-request-additional-information-taking-evidence_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/webform_12105_pl?formLabel=Form-D&filledForm=0&formFamily=TOE&formLang=PL&formName=pl-FORMULARZ-D---WNIOSEK-O-INFORMACJE-UZUPE%C5%81NIAJ%C4%84CE-W-CELU-PRZEPROWADZENIA-DOWODU-",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:WEBFORM-12106",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "WEBFORM-12106",
+   "tytul": "[pl] FORMULARZ E - POTWIERDZENIE OTRZYMANIA KAUCJI LUB ZALICZKI",
+   "kategoria": "Przeprowadzanie dowodów (wersja przekształcona) – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/taking-evidence-recast-forms_pl",
+   "strona_tytul": "Przeprowadzanie dowodów (wersja przekształcona) – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie Rady (UE) 2020/1783",
+   "akt_ue": "Rozporządzenie Rady (UE) 2020/1783",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/online-forms/en-form-e-acknowledgement-receipt-deposit-or-advance_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/webform_12106_pl?formLabel=Form-E&filledForm=0&formFamily=TOE&formLang=PL&formName=pl-FORMULARZ-E---POTWIERDZENIE-OTRZYMANIA-KAUCJI-LUB-ZALICZKI-",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:WEBFORM-12107",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "WEBFORM-12107",
+   "tytul": "[pl] FORMULARZ F - WNIOSEK O UDZIELENIE INFORMACJI NA TEMAT OPÓŹNIEŃ",
+   "kategoria": "Przeprowadzanie dowodów (wersja przekształcona) – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/taking-evidence-recast-forms_pl",
+   "strona_tytul": "Przeprowadzanie dowodów (wersja przekształcona) – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie Rady (UE) 2020/1783",
+   "akt_ue": "Rozporządzenie Rady (UE) 2020/1783",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/online-forms/en-form-f-request-information-delay_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/webform_12107_pl?formLabel=Form-F&filledForm=0&formFamily=TOE&formLang=PL&formName=pl-FORMULARZ-F---WNIOSEK-O-UDZIELENIE-INFORMACJI-NA-TEMAT-OP%C3%93%C5%B9NIE%C5%83-",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:WEBFORM-12108",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "WEBFORM-12108",
+   "tytul": "[pl] FORMULARZ G - ODPOWIEDŹ NA WNIOSEK O UDZIELENIE INFORMACJI NA TEMAT OPÓŹNIEŃ",
+   "kategoria": "Przeprowadzanie dowodów (wersja przekształcona) – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/taking-evidence-recast-forms_pl",
+   "strona_tytul": "Przeprowadzanie dowodów (wersja przekształcona) – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie Rady (UE) 2020/1783",
+   "akt_ue": "Rozporządzenie Rady (UE) 2020/1783",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/online-forms/en-form-g-reply-request-information-delay_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/webform_12108_pl?formLabel=Form-G&filledForm=0&formFamily=TOE&formLang=PL&formName=pl-FORMULARZ-G---ODPOWIED%C5%B9-NA-WNIOSEK-O-UDZIELENIE-INFORMACJI-NA-TEMAT-OP%C3%93%C5%B9NIE%C5%83-",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:WEBFORM-12109",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "WEBFORM-12109",
+   "tytul": "[pl] FORMULARZ H - ZAWIADOMIENIE DOTYCZĄCE WNIOSKU O WYKONANIE W SZCZEGÓLNEJ PROCEDURZE LUB Z WYKORZYSTANIEM TECHNOLOGII POROZUMIEWANIA SIĘ",
+   "kategoria": "Przeprowadzanie dowodów (wersja przekształcona) – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/taking-evidence-recast-forms_pl",
+   "strona_tytul": "Przeprowadzanie dowodów (wersja przekształcona) – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie Rady (UE) 2020/1783",
+   "akt_ue": "Rozporządzenie Rady (UE) 2020/1783",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/online-forms/en-form-h-notification-concerning-request-special-procedures-andor-use-communications_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/webform_12109_pl?formLabel=Form-H&filledForm=0&formFamily=TOE&formLang=PL&formName=pl-FORMULARZ-H---ZAWIADOMIENIE-DOTYCZ%C4%84CE-WNIOSKU-O-WYKONANIE-W-SZCZEG%C3%93LNEJ-PROCEDURZE-LUB-Z-WYKORZYSTANIEM-TECHNOLOGII-POROZUMIEWANIA-SI%C4%98-",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:WEBFORM-12110",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "WEBFORM-12110",
+   "tytul": "[pl] FORMULARZ I - ZAWIADOMIENIE O DNIU, GODZINIE I MIEJSCU PRZEPROWADZENIA DOWODU I O WARUNKACH UDZIAŁU",
+   "kategoria": "Przeprowadzanie dowodów (wersja przekształcona) – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/taking-evidence-recast-forms_pl",
+   "strona_tytul": "Przeprowadzanie dowodów (wersja przekształcona) – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie Rady (UE) 2020/1783",
+   "akt_ue": "Rozporządzenie Rady (UE) 2020/1783",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/online-forms/en-form-i-notification-date-time-place-taking-evidence-and-conditions-participation_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/webform_12110_pl?formLabel=Form-I&filledForm=0&formFamily=TOE&formLang=PL&formName=pl-FORMULARZ-I---ZAWIADOMIENIE-O-DNIU%2C-GODZINIE-I-MIEJSCU-PRZEPROWADZENIA-DOWODU-I-O-WARUNKACH-UDZIA%C5%81U-",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:WEBFORM-12111",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "WEBFORM-12111",
+   "tytul": "[pl] FORMULARZ J - ZAWIADOMIENIE O OPÓŹNIENIACH",
+   "kategoria": "Przeprowadzanie dowodów (wersja przekształcona) – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/taking-evidence-recast-forms_pl",
+   "strona_tytul": "Przeprowadzanie dowodów (wersja przekształcona) – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie Rady (UE) 2020/1783",
+   "akt_ue": "Rozporządzenie Rady (UE) 2020/1783",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/online-forms/en-form-j-notification-delay_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/webform_12111_pl?formLabel=Form-J&filledForm=0&formFamily=TOE&formLang=PL&formName=pl-FORMULARZ-J---ZAWIADOMIENIE-O-OP%C3%93%C5%B9NIENIACH-",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:WEBFORM-12112",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "WEBFORM-12112",
+   "tytul": "[pl] FORMULARZ K - ZAWIADOMIENIE O WYKONANIU WNIOSKU O PRZEPROWADZENIE DOWODU",
+   "kategoria": "Przeprowadzanie dowodów (wersja przekształcona) – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/taking-evidence-recast-forms_pl",
+   "strona_tytul": "Przeprowadzanie dowodów (wersja przekształcona) – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie Rady (UE) 2020/1783",
+   "akt_ue": "Rozporządzenie Rady (UE) 2020/1783",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/online-forms/en-form-k-information-execution-request-taking-evidence_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/webform_12112_pl?formLabel=Form-K&filledForm=0&formFamily=TOE&formLang=PL&formName=pl-FORMULARZ-K---ZAWIADOMIENIE-O-WYKONANIU-WNIOSKU-O-PRZEPROWADZENIE-DOWODU-",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:WEBFORM-12113",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "WEBFORM-12113",
+   "tytul": "[pl] FORMULARZ L - WNIOSEK O BEZPOŚREDNIE PRZEPROWADZENIE DOWODU",
+   "kategoria": "Przeprowadzanie dowodów (wersja przekształcona) – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/taking-evidence-recast-forms_pl",
+   "strona_tytul": "Przeprowadzanie dowodów (wersja przekształcona) – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie Rady (UE) 2020/1783",
+   "akt_ue": "Rozporządzenie Rady (UE) 2020/1783",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/online-forms/en-form-l-request-direct-taking-evidence_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/webform_12113_pl?formLabel=Form-L&filledForm=0&formFamily=TOE&formLang=PL&formName=pl-FORMULARZ-L---WNIOSEK-O-BEZPO%C5%9AREDNIE-PRZEPROWADZENIE-DOWODU-",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:WEBFORM-12114",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "WEBFORM-12114",
+   "tytul": "[pl] FORMULARZ M - ZAWIADOMIENIE OD JEDNOSTKI CENTRALNEJ/WŁAŚCIWEGO ORGANU O BEZPOŚREDNIM PRZEPROWADZENIU DOWODU",
+   "kategoria": "Przeprowadzanie dowodów (wersja przekształcona) – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/taking-evidence-recast-forms_pl",
+   "strona_tytul": "Przeprowadzanie dowodów (wersja przekształcona) – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie Rady (UE) 2020/1783",
+   "akt_ue": "Rozporządzenie Rady (UE) 2020/1783",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/online-forms/en-form-m-information-central-bodycompetent-authority-concerning-direct-taking-evidence_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/webform_12114_pl?formLabel=Form-M&filledForm=0&formFamily=TOE&formLang=PL&formName=pl-FORMULARZ-M---ZAWIADOMIENIE-OD-JEDNOSTKI-CENTRALNEJ/W%C5%81A%C5%9ACIWEGO-ORGANU-O-BEZPO%C5%9AREDNIM-PRZEPROWADZENIU-DOWODU-",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:WEBFORM-12115",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "WEBFORM-12115",
+   "tytul": "[pl] FORMULARZ N - INFORMACJE NA TEMAT PRAKTYCZNYCH ASPEKTÓW TECHNICZNYCH PRZEPROWADZENIA WIDEOKONFERENCJI LUB WYKORZYSTANIA INNYCH TECHNOLOGII POROZUMIEWANIA SIĘ NA ODLEGŁOŚĆ",
+   "kategoria": "Przeprowadzanie dowodów (wersja przekształcona) – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/taking-evidence-recast-forms_pl",
+   "strona_tytul": "Przeprowadzanie dowodów (wersja przekształcona) – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie Rady (UE) 2020/1783",
+   "akt_ue": "Rozporządzenie Rady (UE) 2020/1783",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/online-forms/en-form-n-information-technical-practicalities-holding-videoconference-or-using-other_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/webform_12115_pl?formLabel=Form-N&filledForm=0&formFamily=TOE&formLang=PL&formName=pl-FORMULARZ-N---INFORMACJE-NA-TEMAT-PRAKTYCZNYCH-ASPEKT%C3%93W-TECHNICZNYCH-PRZEPROWADZENIA-WIDEOKONFERENCJI-LUB-WYKORZYSTANIA-INNYCH-TECHNOLOGII-POROZUMIEWANIA-SI%C4%98-NA-ODLEG%C5%81O%C5%9A%C4%86-",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:WEBFORM-12116",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "WEBFORM-12116",
+   "tytul": "[pl] FORMULARZ A. WNIOSEK O DORĘCZENIE DOKUMENTÓW",
+   "kategoria": "Doręczanie dokumentów (wersja przekształcona) – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/serving-documents-recast-forms_pl",
+   "strona_tytul": "Doręczanie dokumentów (wersja przekształcona) – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2020/1784",
+   "akt_ue": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2020/1784",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/online-forms/en-form-request-service-documents_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/webform_12116_pl?formLabel=Form-A&filledForm=0&formFamily=SOD&formLang=PL&formName=pl-FORMULARZ-A-WNIOSEK-O-DOR%C4%98CZENIE-DOKUMENT%C3%93W",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:WEBFORM-12117",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "WEBFORM-12117",
+   "tytul": "[pl] FORMULARZ B. WNIOSEK O USTALENIE ADRESU OSOBY, KTÓREJ MA ZOSTAĆ DORĘCZONY DOKUMENT",
+   "kategoria": "Doręczanie dokumentów (wersja przekształcona) – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/serving-documents-recast-forms_pl",
+   "strona_tytul": "Doręczanie dokumentów (wersja przekształcona) – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2020/1784",
+   "akt_ue": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2020/1784",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/online-forms/en-form-b-request-determine-address-person-be-served_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/webform_12117_pl?formLabel=Form-B&filledForm=0&formFamily=SOD&formLang=PL&formName=pl-FORMULARZ-B-WNIOSEK-O-USTALENIE-ADRESU-OSOBY%2C-KT%C3%93REJ-MA-ZOSTA%C4%86-DOR%C4%98CZONY-DOKUMENT",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:WEBFORM-12118",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "WEBFORM-12118",
+   "tytul": "[pl] FORMULARZ C. ODPOWIEDŹ NA WNIOSEK O USTALENIE ADRESU OSOBY, KTÓREJ MA ZOSTAĆ DORĘCZONY DOKUMENT",
+   "kategoria": "Doręczanie dokumentów (wersja przekształcona) – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/serving-documents-recast-forms_pl",
+   "strona_tytul": "Doręczanie dokumentów (wersja przekształcona) – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2020/1784",
+   "akt_ue": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2020/1784",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/online-forms/en-form-c-reply-request-determine-address-person-be-served_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/webform_12118_pl?formLabel=Form-C&filledForm=0&formFamily=SOD&formLang=PL&formName=pl-FORMULARZ-C-ODPOWIED%C5%B9-NA-WNIOSEK-O-USTALENIE-ADRESU-OSOBY%2C-KT%C3%93REJ-MA-ZOSTA%C4%86-DOR%C4%98CZONY-DOKUMENT",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:WEBFORM-12119",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "WEBFORM-12119",
+   "tytul": "[pl] FORMULARZ D. POTWIERDZENIE ODBIORU",
+   "kategoria": "Doręczanie dokumentów (wersja przekształcona) – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/serving-documents-recast-forms_pl",
+   "strona_tytul": "Doręczanie dokumentów (wersja przekształcona) – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2020/1784",
+   "akt_ue": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2020/1784",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/online-forms/en-form-d-acknowledgement-receipt_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/webform_12119_pl?formLabel=Form-D&filledForm=0&formFamily=SOD&formLang=PL&formName=pl-FORMULARZ-D-POTWIERDZENIE-ODBIORU",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:WEBFORM-12120",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "WEBFORM-12120",
+   "tytul": "[pl] FORMULARZ E. WNIOSEK O INFORMACJE LUB DOKUMENTY UZUPEŁNIAJĄCE W CELU DORĘCZENIA DOKUMENTÓW",
+   "kategoria": "Doręczanie dokumentów (wersja przekształcona) – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/serving-documents-recast-forms_pl",
+   "strona_tytul": "Doręczanie dokumentów (wersja przekształcona) – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2020/1784",
+   "akt_ue": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2020/1784",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/online-forms/en-form-e-request-additional-information-or-documents-service-documents_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/webform_12120_pl?formLabel=Form-E&filledForm=0&formFamily=SOD&formLang=PL&formName=pl-FORMULARZ-E-WNIOSEK-O-INFORMACJE-LUB-DOKUMENTY-UZUPE%C5%81NIAJ%C4%84CE-W-CELU-DOR%C4%98CZENIA-DOKUMENT%C3%93W",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:WEBFORM-12121",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "WEBFORM-12121",
+   "tytul": "[pl] FORMULARZ F. ZAWIADOMIENIE O ZWROCIE WNIOSKU I DOKUMENTU",
+   "kategoria": "Doręczanie dokumentów (wersja przekształcona) – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/serving-documents-recast-forms_pl",
+   "strona_tytul": "Doręczanie dokumentów (wersja przekształcona) – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2020/1784",
+   "akt_ue": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2020/1784",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/online-forms/en-form-f-notice-return-request-and-document_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/webform_12121_pl?formLabel=Form-F&filledForm=0&formFamily=SOD&formLang=PL&formName=pl-FORMULARZ-F-ZAWIADOMIENIE-O-ZWROCIE-WNIOSKU-I-DOKUMENTU",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:WEBFORM-12122",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "WEBFORM-12122",
+   "tytul": "[pl] FORMULARZ G. ZAWIADOMIENIE O PRZEKAZANIU WNIOSKU I DOKUMENTU WŁAŚCIWEJ JEDNOSTCE PRZYJMUJĄCEJ",
+   "kategoria": "Doręczanie dokumentów (wersja przekształcona) – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/serving-documents-recast-forms_pl",
+   "strona_tytul": "Doręczanie dokumentów (wersja przekształcona) – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2020/1784",
+   "akt_ue": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2020/1784",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/online-forms/en-form-g-notice-retransmission-request-and-document-appropriate-receiving-agency_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/webform_12122_pl?formLabel=Form-G&filledForm=0&formFamily=SOD&formLang=PL&formName=pl-FORMULARZ-G-ZAWIADOMIENIE-O-PRZEKAZANIU-WNIOSKU-I-DOKUMENTU-W%C5%81A%C5%9ACIWEJ-JEDNOSTCE-PRZYJMUJ%C4%84CEJ",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:WEBFORM-12123",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "WEBFORM-12123",
+   "tytul": "[pl] FORMULARZ H. POTWIERDZENIE ODBIORU PRZESYŁANE JEDNOSTCE PRZEKAZUJĄCEJ PRZEZ WŁAŚCIWĄ JEDNOSTKĘ PRZYJMUJĄCĄ, KTÓRA JEST WŁAŚCIWA MIEJSCOWO",
+   "kategoria": "Doręczanie dokumentów (wersja przekształcona) – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/serving-documents-recast-forms_pl",
+   "strona_tytul": "Doręczanie dokumentów (wersja przekształcona) – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2020/1784",
+   "akt_ue": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2020/1784",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/online-forms/en-form-h-acknowledgment-receipt-appropriate-receiving-agency-having-territorial_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/webform_12123_pl?formLabel=Form-H&filledForm=0&formFamily=SOD&formLang=PL&formName=pl-FORMULARZ-H-POTWIERDZENIE-ODBIORU-PRZESY%C5%81ANE-JEDNOSTCE-PRZEKAZUJ%C4%84CEJ-PRZEZ-W%C5%81A%C5%9ACIW%C4%84-JEDNOSTK%C4%98-PRZYJMUJ%C4%84C%C4%84%2C-KT%C3%93RA-JEST-W%C5%81A%C5%9ACIWA-MIEJSCOWO",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:WEBFORM-12124",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "WEBFORM-12124",
+   "tytul": "[pl] FORMULARZ I. WNIOSEK O UDZIELENIE INFORMACJI NA TEMAT DORĘCZENIA LUB NIEMOŻNOŚCI DORĘCZENIA DOKUMENTÓW",
+   "kategoria": "Doręczanie dokumentów (wersja przekształcona) – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/serving-documents-recast-forms_pl",
+   "strona_tytul": "Doręczanie dokumentów (wersja przekształcona) – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2020/1784",
+   "akt_ue": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2020/1784",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/online-forms/en-form-i-request-information-service-or-non-service-documents_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/webform_12124_pl?formLabel=Form-I&filledForm=0&formFamily=SOD&formLang=PL&formName=pl-FORMULARZ-I-WNIOSEK-O-UDZIELENIE-INFORMACJI-NA-TEMAT-DOR%C4%98CZENIA-LUB-NIEMO%C5%BBNO%C5%9ACI-DOR%C4%98CZENIA-DOKUMENT%C3%93W",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:WEBFORM-12125",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "WEBFORM-12125",
+   "tytul": "[pl] FORMULARZ J. ODPOWIEDŹ NA WNIOSEK O UDZIELENIE INFORMACJI NA TEMAT DORĘCZENIA LUB NIEMOŻNOŚCI DORĘCZENIA DOKUMENTÓW",
+   "kategoria": "Doręczanie dokumentów (wersja przekształcona) – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/serving-documents-recast-forms_pl",
+   "strona_tytul": "Doręczanie dokumentów (wersja przekształcona) – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2020/1784",
+   "akt_ue": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2020/1784",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/online-forms/en-form-j-reply-request-information-service-or-non-service-documents_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/webform_12125_pl?formLabel=Form-J&filledForm=0&formFamily=SOD&formLang=PL&formName=pl-FORMULARZ-J-ODPOWIED%C5%B9-NA-WNIOSEK-O-UDZIELENIE-INFORMACJI-NA-TEMAT-DOR%C4%98CZENIA-LUB-NIEMO%C5%BBNO%C5%9ACI-DOR%C4%98CZENIA-DOKUMENT%C3%93W",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:WEBFORM-12126",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "WEBFORM-12126",
+   "tytul": "[pl] FORMULARZ K. POŚWIADCZENIE DORĘCZENIA DOKUMENTÓW LUB POŚWIADCZENIE O NIEMOŻNOŚCI DORĘCZENIA DOKUMENTÓW",
+   "kategoria": "Doręczanie dokumentów (wersja przekształcona) – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/serving-documents-recast-forms_pl",
+   "strona_tytul": "Doręczanie dokumentów (wersja przekształcona) – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2020/1784",
+   "akt_ue": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2020/1784",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/online-forms/en-form-k-certificate-service-or-non-service-documents_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/webform_12126_pl?formLabel=Form-K&filledForm=0&formFamily=SOD&formLang=PL&formName=pl-FORMULARZ-K-PO%C5%9AWIADCZENIE-DOR%C4%98CZENIA-DOKUMENT%C3%93W-LUB-PO%C5%9AWIADCZENIE-O-NIEMO%C5%BBNO%C5%9ACI-DOR%C4%98CZENIA-DOKUMENT%C3%93W",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:WEBFORM-12127",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "WEBFORM-12127",
+   "tytul": "[pl] FORMULARZ L. INFORMACJA DLA ADRESATA O PRAWIE ODMOWY PRZYJĘCIA DOKUMENTU",
+   "kategoria": "Doręczanie dokumentów (wersja przekształcona) – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/serving-documents-recast-forms_pl",
+   "strona_tytul": "Doręczanie dokumentów (wersja przekształcona) – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2020/1784",
+   "akt_ue": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2020/1784",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/online-forms/en-form-l-information-addressee-about-right-refuse-accept-document_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/webform_12127_pl?formLabel=Form-L&filledForm=0&formFamily=SOD&formLang=PL&formName=pl-FORMULARZ-L-INFORMACJA-DLA-ADRESATA-O-PRAWIE-ODMOWY-PRZYJ%C4%98CIA-DOKUMENTU",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:WEBFORM-12130",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "WEBFORM-12130",
+   "tytul": "[pl] WNIOSEK O USTALENIE ADRESU OSOBY, KTÓREJ MA ZOSTAĆ DORĘCZONY DOKUMENT ZGODNIE Z ART. 7 UST. 1 LIT. B)",
+   "kategoria": "Doręczanie dokumentów (wersja przekształcona) – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/serving-documents-recast-forms_pl",
+   "strona_tytul": "Doręczanie dokumentów (wersja przekształcona) – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2020/1784",
+   "akt_ue": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2020/1784",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/online-forms/request-determine-address-person-be-served-under-article-71b_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/webform_12130_pl?formLabel=Request-determine-address&filledForm=0&formFamily=SOD&formLang=PL&formName=pl-WNIOSEK-O-USTALENIE-ADRESU-OSOBY%2C-KT%C3%93REJ-MA-ZOSTA%C4%86-DOR%C4%98CZONY-DOKUMENT-ZGODNIE-Z-ART-7-UST-1-LIT-B%29",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:WEBFORM-12155",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "WEBFORM-12155",
+   "tytul": "[pl] ZAŁĄCZNIK II - ZAŚWIADCZENIE DOTYCZĄCE ORZECZEŃ W SPRAWACH MAŁŻEŃSKICH",
+   "kategoria": "Rozporządzenie Bruksela II ter – Sprawy małżeńskie i sprawy dotyczące odpowiedzialności rodzicielskiej – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/brussels-iib-regulation-matrimonial-matters-and-matters-parental-responsibility-forms_pl",
+   "strona_tytul": "Rozporządzenie Bruksela II ter – Sprawy małżeńskie i sprawy dotyczące odpowiedzialności rodzicielskiej – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie Rady (UE) 2019/1111",
+   "akt_ue": "Rozporządzenie Rady (UE) 2019/1111",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/content/annex-ii-certificate-concerning-decisions-matrimonial-matters_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/webform_12155_pl?formLabel=Annex-II&filledForm=0&formFamily=BIIB&formLang=PL&formName=pl-ZA%C5%81%C4%84CZNIK-II---ZA%C5%9AWIADCZENIE-DOTYCZ%C4%84CE-ORZECZE%C5%83-W-SPRAWACH-MA%C5%81%C5%BBE%C5%83SKICH",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:WEBFORM-12156",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "WEBFORM-12156",
+   "tytul": "[pl] ZAŁĄCZNIK VI - ZAŚWIADCZENIE DOTYCZĄCE NIEKTÓRYCH ORZECZEŃ, KTÓRE CO DO ISTOTY DOTYCZĄ PIECZY NAD DZIECKIEM, WYDANYCH ZGODNIE Z ART. 29 UST. 6 ROZPORZĄDZENIA I ZARZĄDZAJĄCYCH POWRÓT DZIECKA",
+   "kategoria": "Rozporządzenie Bruksela II ter – Sprawy małżeńskie i sprawy dotyczące odpowiedzialności rodzicielskiej – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/brussels-iib-regulation-matrimonial-matters-and-matters-parental-responsibility-forms_pl",
+   "strona_tytul": "Rozporządzenie Bruksela II ter – Sprawy małżeńskie i sprawy dotyczące odpowiedzialności rodzicielskiej – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie Rady (UE) 2019/1111",
+   "akt_ue": "Rozporządzenie Rady (UE) 2019/1111",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/online-forms/annex-vi-certificate-concerning-certain-decisions-substance-rights-custody-given_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/webform_12156_pl?formLabel=Annex-VI&filledForm=0&formFamily=BIIB&formLang=PL&formName=pl-ZA%C5%81%C4%84CZNIK-VI---ZA%C5%9AWIADCZENIE-DOTYCZ%C4%84CE-NIEKT%C3%93RYCH-ORZECZE%C5%83%2C-KT%C3%93RE-CO-DO-ISTOTY-DOTYCZ%C4%84-PIECZY-NAD-DZIECKIEM%2C-WYDANYCH-ZGODNIE-Z-ART-29-UST-6-ROZPORZ%C4%84DZENIA-I-ZARZ%C4%84DZAJ%C4%84CYCH-POWR%C3%93T-DZIECKA",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:WEBFORM-12157",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "WEBFORM-12157",
+   "tytul": "[pl] ZAŁĄCZNIK I - ZAŚWIADCZENIE WYDAWANE PRZEZ SĄD W NASTĘPSTWIE ORZECZENIA ODMAWIAJĄCEGO ZARZĄDZENIA POWROTU DZIECKA DO INNEGO PAŃSTWA CZŁONKOWSKIEGO NA PODSTAWIE WYŁĄCZNIE ART. 13 AKAPIT PIERWSZY LIT. B) LUB ART. 13 AKAPIT DRUGI KONWENCJI HASKIEJ Z 1980 R., LUB OBU TYCH POSTANOWIEŃ (1)",
+   "kategoria": "Rozporządzenie Bruksela II ter – Sprawy małżeńskie i sprawy dotyczące odpowiedzialności rodzicielskiej – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/brussels-iib-regulation-matrimonial-matters-and-matters-parental-responsibility-forms_pl",
+   "strona_tytul": "Rozporządzenie Bruksela II ter – Sprawy małżeńskie i sprawy dotyczące odpowiedzialności rodzicielskiej – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie Rady (UE) 2019/1111",
+   "akt_ue": "Rozporządzenie Rady (UE) 2019/1111",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/online-forms/annex-i-certificate-be-issued-court-following-decision-refusing-return-child-another_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/webform_12157_pl?formLabel=Annex-I&filledForm=0&formFamily=BIIB&formLang=PL&formName=pl-ZA%C5%81%C4%84CZNIK-I---ZA%C5%9AWIADCZENIE-WYDAWANE-PRZEZ-S%C4%84D-W-NAST%C4%98PSTWIE-ORZECZENIA-ODMAWIAJ%C4%84CEGO-ZARZ%C4%84DZENIA-POWROTU-DZIECKA-DO-INNEGO-PA%C5%83STWA-CZ%C5%81ONKOWSKIEGO-NA-PODSTAWIE-WY%C5%81%C4%84CZNIE-ART-13-AKAPIT-PIERWSZY-LIT-B%29-LUB-ART-13-AKAPIT-DRUGI-KONWENCJI-HASKIEJ-Z-1980-R%2C-LUB-OBU-TYCH-POSTANOWIE%C5%83-%281%29",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:WEBFORM-12180",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "WEBFORM-12180",
+   "tytul": "[pl] ZAŁĄCZNIK IV - ZAŚWIADCZENIE DOTYCZĄCE ORZECZEŃ ZARZĄDZAJĄCYCH POWRÓT DZIECKA DO INNEGO PAŃSTWA CZŁONKOWSKIEGO NA PODSTAWIE KONWENCJI HASKIEJ Z 1980 R. (1) ORAZ WSZELKICH TOWARZYSZĄCYCH IM ŚRODKÓW TYMCZASOWYCH, W TYM ZABEZPIECZAJĄCYCH, ZASTOSOWANYCH ZGODNIE Z ART. 27 UST. 5 ROZPORZĄDZENIA",
+   "kategoria": "Rozporządzenie Bruksela II ter – Sprawy małżeńskie i sprawy dotyczące odpowiedzialności rodzicielskiej – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/brussels-iib-regulation-matrimonial-matters-and-matters-parental-responsibility-forms_pl",
+   "strona_tytul": "Rozporządzenie Bruksela II ter – Sprawy małżeńskie i sprawy dotyczące odpowiedzialności rodzicielskiej – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie Rady (UE) 2019/1111",
+   "akt_ue": "Rozporządzenie Rady (UE) 2019/1111",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/online-forms/annex-iv-certificate-concerning-decisions-ordering-return-child-another-member-state_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/webform_12180_pl?formLabel=Annex-IV&filledForm=0&formFamily=BIIB&formLang=PL&formName=pl-ZA%C5%81%C4%84CZNIK-IV---ZA%C5%9AWIADCZENIE-DOTYCZ%C4%84CE-ORZECZE%C5%83-ZARZ%C4%84DZAJ%C4%84CYCH-POWR%C3%93T-DZIECKA-DO-INNEGO-PA%C5%83STWA-CZ%C5%81ONKOWSKIEGO-NA-PODSTAWIE-KONWENCJI-HASKIEJ-Z-1980-R-%281%29-ORAZ-WSZELKICH-TOWARZYSZ%C4%84CYCH-IM-%C5%9ARODK%C3%93W-TYMCZASOWYCH%2C-W-TYM-ZABEZPIECZAJ%C4%84CYCH%2C-ZASTOSOWANYCH-ZGODNIE-Z-ART-27-UST-5-ROZPORZ%C4%84DZENIA",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:WEBFORM-12181",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "WEBFORM-12181",
+   "tytul": "[pl] ZAŁĄCZNIK VIII - ZAŚWIADCZENIE DOTYCZĄCE DOKUMENTU URZĘDOWEGO LUB POROZUMIENIA DOTYCZĄCEGO ROZWODU LUB SEPARACJI",
+   "kategoria": "Rozporządzenie Bruksela II ter – Sprawy małżeńskie i sprawy dotyczące odpowiedzialności rodzicielskiej – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/brussels-iib-regulation-matrimonial-matters-and-matters-parental-responsibility-forms_pl",
+   "strona_tytul": "Rozporządzenie Bruksela II ter – Sprawy małżeńskie i sprawy dotyczące odpowiedzialności rodzicielskiej – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie Rady (UE) 2019/1111",
+   "akt_ue": "Rozporządzenie Rady (UE) 2019/1111",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/online-forms/annex-viii-certificate-concerning-authentic-instrument-or-agreement-divorce-or-legal_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/webform_12181_pl?formLabel=Annex-VIII&filledForm=0&formFamily=BIIB&formLang=PL&formName=pl-ZA%C5%81%C4%84CZNIK-VIII---ZA%C5%9AWIADCZENIE-DOTYCZ%C4%84CE-DOKUMENTU-URZ%C4%98DOWEGO-LUB-POROZUMIENIA-DOTYCZ%C4%84CEGO-ROZWODU-LUB-SEPARACJI",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:WEBFORM-12182",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "WEBFORM-12182",
+   "tytul": "[pl] ZAŁĄCZNIK VII - ZAŚWIADCZENIE DOTYCZĄCE BRAKU LUB OGRANICZENIA WYKONALNOŚCI NIEKTÓRYCH ORZECZEŃ PRZYZNAJĄCYCH PRAWO DO OSOBISTEJ STYCZNOŚCI Z DZIECKIEM LUB ZARZĄDZAJĄCYCH POWRÓT DZIECKA, ODNOŚNIE DO KTÓRYCH WYDANO ZAŚWIADCZENIE ZGODNIE Z ART. 47 ROZPORZĄDZENIA",
+   "kategoria": "Rozporządzenie Bruksela II ter – Sprawy małżeńskie i sprawy dotyczące odpowiedzialności rodzicielskiej – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/brussels-iib-regulation-matrimonial-matters-and-matters-parental-responsibility-forms_pl",
+   "strona_tytul": "Rozporządzenie Bruksela II ter – Sprawy małżeńskie i sprawy dotyczące odpowiedzialności rodzicielskiej – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie Rady (UE) 2019/1111",
+   "akt_ue": "Rozporządzenie Rady (UE) 2019/1111",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/online-forms/annex-vii-certificate-concerning-lack-or-limitation-enforceability-certain-decisions_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/webform_12182_pl?formLabel=Annex-VII&filledForm=0&formFamily=BIIB&formLang=PL&formName=pl-ZA%C5%81%C4%84CZNIK-VII---ZA%C5%9AWIADCZENIE-DOTYCZ%C4%84CE-BRAKU-LUB-OGRANICZENIA-WYKONALNO%C5%9ACI-NIEKT%C3%93RYCH-ORZECZE%C5%83-PRZYZNAJ%C4%84CYCH-PRAWO-DO-OSOBISTEJ-STYCZNO%C5%9ACI-Z-DZIECKIEM-LUB-ZARZ%C4%84DZAJ%C4%84CYCH-POWR%C3%93T-DZIECKA%2C-ODNO%C5%9ANIE-DO-KT%C3%93RYCH-WYDANO-ZA%C5%9AWIADCZENIE-ZGODNIE-Z-ART-47-ROZPORZ%C4%84DZENIA",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:WEBFORM-12205",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "WEBFORM-12205",
+   "tytul": "[pl] ZAŁĄCZNIK III - ZAŚWIADCZENIE ODNOSZĄCE SIĘ DO ORZECZEŃ W SPRAWACH DOTYCZĄCYCH ODPOWIEDZIALNOŚCI RODZICIELSKIEJ",
+   "kategoria": "Rozporządzenie Bruksela II ter – Sprawy małżeńskie i sprawy dotyczące odpowiedzialności rodzicielskiej – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/brussels-iib-regulation-matrimonial-matters-and-matters-parental-responsibility-forms_pl",
+   "strona_tytul": "Rozporządzenie Bruksela II ter – Sprawy małżeńskie i sprawy dotyczące odpowiedzialności rodzicielskiej – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie Rady (UE) 2019/1111",
+   "akt_ue": "Rozporządzenie Rady (UE) 2019/1111",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/online-forms/annex-iii-certificate-concerning-decisions-matters-parental-responsibility_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/webform_12205_pl?formLabel=Annex-III&filledForm=0&formFamily=BIIB&formLang=PL&formName=pl-ZA%C5%81%C4%84CZNIK-III---ZA%C5%9AWIADCZENIE-ODNOSZ%C4%84CE-SI%C4%98-DO-ORZECZE%C5%83-W-SPRAWACH-DOTYCZ%C4%84CYCH-ODPOWIEDZIALNO%C5%9ACI-RODZICIELSKIEJ",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:WEBFORM-12206",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "WEBFORM-12206",
+   "tytul": "[pl] ZAŁĄCZNIK V - ZAŚWIADCZENIE DOTYCZĄCE NIEKTÓRYCH ORZECZEŃ PRZYZNAJĄCYCH PRAWO DO OSOBISTEJ STYCZNOŚCI Z DZIECKIEM",
+   "kategoria": "Rozporządzenie Bruksela II ter – Sprawy małżeńskie i sprawy dotyczące odpowiedzialności rodzicielskiej – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/brussels-iib-regulation-matrimonial-matters-and-matters-parental-responsibility-forms_pl",
+   "strona_tytul": "Rozporządzenie Bruksela II ter – Sprawy małżeńskie i sprawy dotyczące odpowiedzialności rodzicielskiej – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie Rady (UE) 2019/1111",
+   "akt_ue": "Rozporządzenie Rady (UE) 2019/1111",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/online-forms/annex-v-certificate-concerning-decisions-granting-rights-access_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/webform_12206_pl?formLabel=Annex-V&filledForm=0&formFamily=BIIB&formLang=PL&formName=pl-ZA%C5%81%C4%84CZNIK-V---ZA%C5%9AWIADCZENIE-DOTYCZ%C4%84CE-NIEKT%C3%93RYCH-ORZECZE%C5%83-PRZYZNAJ%C4%84CYCH-PRAWO-DO-OSOBISTEJ-STYCZNO%C5%9ACI-Z-DZIECKIEM",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:WEBFORM-12208",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": "WEBFORM-12208",
+   "tytul": "[pl] ZAŁĄCZNIK IX - ZAŚWIADCZENIE DOTYCZĄCE DOKUMENTU URZĘDOWEGO LUB POROZUMIENIA W SPRAWACH DOTYCZĄCYCH ODPOWIEDZIALNOŚCI RODZICIELSKIEJ",
+   "kategoria": "Rozporządzenie Bruksela II ter – Sprawy małżeńskie i sprawy dotyczące odpowiedzialności rodzicielskiej – formularze",
+   "rodzaj": "wzór/formularz",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/brussels-iib-regulation-matrimonial-matters-and-matters-parental-responsibility-forms_pl",
+   "strona_tytul": "Rozporządzenie Bruksela II ter – Sprawy małżeńskie i sprawy dotyczące odpowiedzialności rodzicielskiej – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie Rady (UE) 2019/1111",
+   "akt_ue": "Rozporządzenie Rady (UE) 2019/1111",
+   "jezyk": "pl",
+   "formularz_online": "https://e-justice.europa.eu/online-forms/annex-ix_pl",
+   "kanal_dodatkowy": "elektroniczny (formularz dynamiczny on-line)",
+   "pliki": [],
+   "bledy_pobierania": [
+    {
+     "url": "https://e-justice.europa.eu/download-blank-pdf/webform_12208_pl?formLabel=Annex-IX&filledForm=0&formFamily=BIIB&formLang=PL&formName=pl-ZA%C5%81%C4%84CZNIK-IX---ZA%C5%9AWIADCZENIE-DOTYCZ%C4%84CE-DOKUMENTU-URZ%C4%98DOWEGO-LUB-POROZUMIENIA-W-SPRAWACH-DOTYCZ%C4%84CYCH-ODPOWIEDZIALNO%C5%9ACI-RODZICIELSKIEJ",
+     "blad": "HTTP 429 (serwis odmawia; endpoint pominięty po 3 kolejnych odmowach)"
+    }
+   ],
+   "kanal": "elektroniczny",
+   "pobrano": "2026-12-19",
+   "odcisk": "b7f343d070bfc0ca75b9e2fb05594f930e2f6909b96c4065293d4c61fade39f9",
+   "tekst": null,
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:european-payment-order-forms:przewodnik-praktyczny-w-sprawie-stosowania-rozporz",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": null,
+   "tytul": "Przewodnik praktyczny w sprawie stosowania rozporządzenia o przeprowadzaniu dowodów",
+   "kategoria": "Europejski nakaz zapłaty – formularze",
+   "rodzaj": "informacja/instrukcja",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/european-payment-order-forms_pl",
+   "strona_tytul": "Europejski nakaz zapłaty – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie nr 1896/2006",
+   "akt_ue": "Rozporządzenie nr 1896/2006",
+   "jezyk": "pl",
+   "pliki": [
+    {
+     "url": "https://e-justice.europa.eu/sites/default/files/2013-10/Guide_pratique_OPE_EU_pl.pdf?id=6bc50a8f-698a-401a-a92b-c2b9a34d102d",
+     "nazwa": "Guide_pratique_OPE_EU_pl.pdf",
+     "sha256": "d7265136481eded8429a72eea7bb4625bf1dccc5575239bc36a21b084f665099",
+     "rozmiar": 5955753,
+     "typ": "pdf",
+     "last_modified": "Sat, 08 Feb 2025 22:05:14 GMT"
+    }
+   ],
+   "kanal": "plik",
+   "pobrano": "2026-12-19",
+   "odcisk": "85ea92b511e26c845ef678aae12854d377c068b7717967b2f7463b35caddb6bf",
+   "tekst": "teksty/EJUSTICE/EJUSTICE_european-payment-order-forms_przewodnik-praktyczny-w-sprawie-stosowania-rozporz.txt",
+   "tekst_sha256": "a934d31a12e8d95896f0881bc9d8816a9df5e1a093e552c2ccee826509396be8",
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:small-claims-forms:praktyczny-przewodnik-dotyczacy-stosowania-w-spraw",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": null,
+   "tytul": "Praktyczny przewodnik dotyczący stosowania w sprawie drobnych roszczeń",
+   "kategoria": "Drobne roszczenia – formularze",
+   "rodzaj": "informacja/instrukcja",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/small-claims-forms_pl",
+   "strona_tytul": "Drobne roszczenia – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie (WE) nr 861/2007",
+   "akt_ue": "Rozporządzenie (WE) nr 861/2007",
+   "jezyk": "pl",
+   "pliki": [
+    {
+     "url": "https://e-justice.europa.eu/sites/default/files/2019-07/Small_Claims_Practice_Guide_A5_V01_EU_EU_pl.pdf?id=9c0fd4b1-ab5f-4312-aab6-fa863833b9ff",
+     "nazwa": "Small_Claims_Practice_Guide_A5_V01_EU_EU_pl.pdf",
+     "sha256": "695e8dd1c931254bfd7c7b874c9f4aad1a6d5e414b168a804f5fb27d1c4e7dfa",
+     "rozmiar": 2140469,
+     "typ": "pdf",
+     "last_modified": "Sat, 08 Feb 2025 22:04:04 GMT"
+    }
+   ],
+   "kanal": "plik",
+   "pobrano": "2026-12-19",
+   "odcisk": "08faef343a67eee6ef2eaacb42e37cd7cf5c48397463b28ce7580bf4072e0610",
+   "tekst": "teksty/EJUSTICE/EJUSTICE_small-claims-forms_praktyczny-przewodnik-dotyczacy-stosowania-w-spraw.txt",
+   "tekst_sha256": "0dfc8088b0394dc399d287a655f1d7e9bd315ed440802b72f8ff58aeafc2acf9",
+   "dr": [
+    "dr-14"
+   ]
+  },
+  {
+   "id": "EJUSTICE:small-claims-forms:przewodnik-dla-osob-korzystajacych-z-europejskiego",
+   "zrodlo": "EJUSTICE",
+   "wydawca": "Komisja Europejska – Portal e-Sprawiedliwość",
+   "symbol": null,
+   "tytul": "Przewodnik dla osób korzystających z europejskiego postępowania w sprawie drobnych roszczeń",
+   "kategoria": "Drobne roszczenia – formularze",
+   "rodzaj": "informacja/instrukcja",
+   "strona_url": "https://e-justice.europa.eu/topics/taking-legal-action/online-forms/small-claims-forms_pl",
+   "strona_tytul": "Drobne roszczenia – formularze",
+   "aktualizacja_zrodla": null,
+   "podstawa_prawna": "Rozporządzenie (WE) nr 861/2007",
+   "akt_ue": "Rozporządzenie (WE) nr 861/2007",
+   "jezyk": "pl",
+   "pliki": [
+    {
+     "url": "https://e-justice.europa.eu/sites/default/files/2019-07/Small_Claims_Users_Guide_A5_V01_EU_EU_pl.pdf?id=e3ac5fdb-1f3b-4994-b0b0-fd36e7446df3",
+     "nazwa": "Small_Claims_Users_Guide_A5_V01_EU_EU_pl.pdf",
+     "sha256": "e7529270692a5fe21ece909a702d7083fb0490c3f6766c86e47b9ba90cfc3636",
+     "rozmiar": 1135672,
+     "typ": "pdf",
+     "last_modified": "Sat, 08 Feb 2025 22:04:03 GMT"
+    }
+   ],
+   "kanal": "plik",
+   "pobrano": "2026-12-19",
+   "odcisk": "301389f91e1cf7a09a8062402e08c8e40876ef18091a3755bb76967442cfea25",
+   "tekst": "teksty/EJUSTICE/EJUSTICE_small-claims-forms_przewodnik-dla-osob-korzystajacych-z-europejskiego.txt",
+   "tekst_sha256": "5447064fdebb735b2f5bd3cab12215264443348fcb664e9c9b90c0f00273c9e1",
+   "dr": [
+    "dr-14"
+   ]
+  }
+ ]
+}

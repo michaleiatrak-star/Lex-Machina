@@ -1,0 +1,529 @@
+RUD
+Zgłoszenie umowy o dzieło
+Zgłoszenie
+
+Korekta zgłoszenia
+
+Instrukcja wypełniania
+1. Wypełnij WIELKIMI LITERAMI
+2. Pola wyboru zaznacz znakiem X
+3. Wypełnij kolorem czarnym lub niebieskim (nie ołówkiem)
+4. W bloku I podaj adres do korespondencji w tej sprawie
+5. W bloku II podaj adres zamieszkania wykonawcy umowy o dzieło. Podaj również jego adres do korespondencji,
+jeśli jest inny niż adres zamieszkania.
+
+I. Dane zamawiającego wykonanie umowy o dzieło
+NIP
+Podaj, jeśli Twoim identyfikatorem jest NIP
+
+REGON
+Podaj, jeśli Twoim identyfikatorem jest REGON
+
+PESEL
+Podaj, jeśli nie masz nadanego NIP i REGON
+
+Rodzaj, seria i numer dokumentu
+potwierdzającego tożsamość
+
+Podaj, jeśli nie masz nadanego numeru PESEL, NIP i REGON
+
+Data urodzenia
+dd
+/ mm /
+rrrr
+Podaj, jeśli nie masz nadanego numeru PESEL, NIP i REGON
+
+Imię
+Nazwisko
+Nazwa skrócona
+Ulica
+Numer domu
+
+Numer lokalu
+
+Kod pocztowy
+
+Miejscowość
+
+Numer telefonu
+Podaj numer telefonu – to ułatwi nam kontakt w Twojej sprawie
+
+Adres e-mail
+Podaj adres email – to ułatwi nam kontakt w Twojej sprawie
+
+Zakład Ubezpieczeń Społecznych w internecie – www.zus.pl
+
+Strona 1 z 5
+
+RUD
+II. Dane wykonawcy umowy o dzieło
+PESEL
+Rodzaj, seria i numer dokumentu
+potwierdzającego tożsamość
+
+Podaj, jeśli nie ma nadanego numeru PESEL
+
+Data urodzenia
+dd
+/ mm /
+rrrr
+Podaj, jeśli nie ma nadanego numeru PESEL
+
+Imię
+Nazwisko
+
+Adres zamieszkania
+Ulica
+Numer domu
+
+Numer lokalu
+
+Kod pocztowy
+
+Miejscowość
+
+Nazwa państwa
+Podaj, jeśli adres jest inny niż polski
+
+Adres do korespondencji
+
+Podaj, jeśli adres do korespondencji, jest inny niż adres zamieszkania.
+
+Ulica
+Numer domu
+
+Numer lokalu
+
+Kod pocztowy
+
+Miejscowość
+
+Nazwa państwa
+Podaj, jeśli adres jest inny niż polski
+
+Numer telefonu
+Adres e-mail
+
+III. Informacja o zawartych umowach o dzieło
+1.
+
+Data zawarcia umowy
+dd
+
+/
+
+mm
+
+/
+
+Data rozpoczęcia wykonywania dzieła
+rrrr
+
+dd
+
+/
+
+mm
+
+/
+
+Data zakończenia wykonywania dzieła
+
+rrrr
+
+dd
+
+/
+
+mm
+
+/
+
+rrrr
+
+Przedmiot umowy
+
+Skład: Poligrafia ZUS/W-wa; zam. nr 525/26
+
+Zakład Ubezpieczeń Społecznych w internecie – www.zus.pl
+
+Strona 2 z 5
+
+RUD
+2.
+
+Data zawarcia umowy
+dd
+
+/
+
+mm
+
+/
+
+Data rozpoczęcia wykonywania dzieła
+rrrr
+
+dd
+
+/
+
+mm
+
+/
+
+Data zakończenia wykonywania dzieła
+
+rrrr
+
+dd
+
+/
+
+mm
+
+/
+
+rrrr
+
+Przedmiot umowy
+
+3.
+
+Data zawarcia umowy
+dd
+
+/
+
+mm
+
+/
+
+Data rozpoczęcia wykonywania dzieła
+rrrr
+
+dd
+
+/
+
+mm
+
+/
+
+Data zakończenia wykonywania dzieła
+
+rrrr
+
+dd
+
+/
+
+mm
+
+/
+
+rrrr
+
+Przedmiot umowy
+
+4.
+
+Data zawarcia umowy
+dd
+
+/
+
+mm
+
+/
+
+Data rozpoczęcia wykonywania dzieła
+rrrr
+
+dd
+
+/
+
+mm
+
+/
+
+Data zakończenia wykonywania dzieła
+
+rrrr
+
+dd
+
+/
+
+mm
+
+/
+
+rrrr
+
+Przedmiot umowy
+
+5.
+
+Data zawarcia umowy
+dd
+
+/
+
+mm
+
+/
+
+Data rozpoczęcia wykonywania dzieła
+rrrr
+
+dd
+
+/
+
+mm
+
+/
+
+Data zakończenia wykonywania dzieła
+
+rrrr
+
+dd
+
+/
+
+mm
+
+/
+
+rrrr
+
+Przedmiot umowy
+
+Zakład Ubezpieczeń Społecznych w internecie – www.zus.pl
+
+Strona 3 z 5
+
+RUD
+6.
+
+Data zawarcia umowy
+dd
+
+/
+
+mm
+
+/
+
+Data rozpoczęcia wykonywania dzieła
+rrrr
+
+dd
+
+/
+
+mm
+
+/
+
+Data zakończenia wykonywania dzieła
+
+rrrr
+
+dd
+
+/
+
+mm
+
+/
+
+rrrr
+
+Przedmiot umowy
+
+7.
+
+Data zawarcia umowy
+dd
+
+/
+
+mm
+
+/
+
+Data rozpoczęcia wykonywania dzieła
+rrrr
+
+dd
+
+/
+
+mm
+
+/
+
+Data zakończenia wykonywania dzieła
+
+rrrr
+
+dd
+
+/
+
+mm
+
+/
+
+rrrr
+
+Przedmiot umowy
+
+8.
+
+Data zawarcia umowy
+dd
+
+/
+
+mm
+
+/
+
+Data rozpoczęcia wykonywania dzieła
+rrrr
+
+dd
+
+/
+
+mm
+
+/
+
+Data zakończenia wykonywania dzieła
+
+rrrr
+
+dd
+
+/
+
+mm
+
+/
+
+rrrr
+
+Przedmiot umowy
+
+9.
+
+Data zawarcia umowy
+dd
+
+/
+
+mm
+
+/
+
+Data rozpoczęcia wykonywania dzieła
+rrrr
+
+dd
+
+/
+
+mm
+
+/
+
+Data zakończenia wykonywania dzieła
+
+rrrr
+
+dd
+
+/
+
+mm
+
+/
+
+rrrr
+
+Przedmiot umowy
+
+Skład: Poligrafia ZUS/W-wa; zam. nr 525/26
+
+Zakład Ubezpieczeń Społecznych w internecie – www.zus.pl
+
+Strona 4 z 5
+
+RUD
+10. Data zawarcia umowy
+dd
+
+/
+
+mm
+
+/
+
+Data rozpoczęcia wykonywania dzieła
+rrrr
+
+dd
+
+/
+
+mm
+
+/
+
+Data zakończenia wykonywania dzieła
+
+rrrr
+
+dd
+
+/
+
+mm
+
+/
+
+rrrr
+
+Przedmiot umowy
+
+IV. Oświadczenie
+Oświadczam, że podane dane są zgodne ze stanem faktycznym.
+
+Data
+dd
+
+/
+
+mm
+
+/
+
+rrrr
+
+Czytelny podpis osoby, która zamawia wykonanie umowy o dzieło
+
+Informacje, o których mowa w art. 13 ust. 1 i 2 Rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r.
+w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych
+oraz uchylenia dyrektywy 95/46/WE (RODO), są dostępne w centrali lub terenowych jednostkach organizacyjnych ZUS oraz na stronie
+internetowej ZUS pod adresem: https://bip.zus.pl/rodo
+Skład: Poligrafia ZUS/W-wa; zam. nr 525/26
+
+Zakład Ubezpieczeń Społecznych w internecie – www.zus.pl
+
+Strona 5 z 5

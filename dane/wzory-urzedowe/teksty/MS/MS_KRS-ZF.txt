@@ -1,0 +1,150 @@
+ZMIANA – AKCJONARIUSZ SPÓŁKI AKCYJNEJ
+
+KRS-ZF
+CORS
+
+Zał cznik do wniosku o zmian danych
+w rejestrze przedsi biorców.
+
+Centrum Ogólnopolskich Rejestrów S dowych
+
+Krajowy Rejestr
+S dowy
+
+DANE PODMIOTU (zgodne z podanymi we wniosku)
+Firma
+
+Cz
+
+I
+
+I.1
+
+AKCJONARIUSZ, DO KTÓREGO W CAŁO CI NALE
+1.
+
+1.
+2.
+
+3.
+4.
+
+AKCJE SPÓŁKI
+
+Wpis dotyczy:
+1.
+
+Wykre lenia akcjonariusza i wpisania innego
+jedynego akcjonariusza
+
+3.
+
+Wykre lenia akcjonariusza
+
+2.
+
+Zmiany danych akcjonariusza
+
+4.
+
+Wpisania jedynego akcjonariusza
+
+W przypadku zaznaczenia kwadratu 1 w polach od 2 do 9 nale y wpisa dane akcjonariusza wykre lanego, a w polach od 10 do 18 dane nowego
+akcjonariusza.
+W przypadku zaznaczenia kwadratu 2 w polach od 2 do 9. nale y wpisa dane akcjonariusza takie jakie s zapisane w rejestrze, a w polach od 11
+do 18 nale y wpisa tylko te dane, które uległy zmianie, przy czym:
+• je li zmiana dotyczy nazwiska dwuczłonowego nale y wpisa oba jego człony,
+• w przypadku zmiany jednego z imion nale y wpisa oba imiona
+W przypadku zaznaczenia kwadratu 3 w polach od 2 do 9 nale y wpisa dane akcjonariusza wykre lanego, a pola od 10 do 17 przekre li .
+W przypadku zaznaczenia kwadratu 4 w polach od 10 do 17 nale y wpisa dane akcjonariusza, do którego w cało ci nale akcje spółki, a pola od 2
+do 9 przekre li .
+
+Dane akcjonariusza, którego dotyczy wykre lenie lub zmiana danych
+2.
+
+Czy akcjonariusz jest osob fizyczn ?
+
+(Je li zaznaczono odpowied „TAK” pola o numerach 8 i 9 nale y przekre li .)
+
+3.
+
+Nazwa / firma / nazwisko lub pierwszy człon nazwiska
+
+4.
+
+Drugi człon nazwiska zło onego
+
+5.
+
+Pierwsze imi
+
+6.
+
+Drugie imi
+
+7.
+
+Numer PESEL
+
+8.
+
+Numer KRS
+
+9.
+
+TAK
+
+NIE
+
+TAK
+
+NIE
+
+Numer identyfikacyjny REGON
+
+Dane nowego akcjonariusza lub nowe dane akcjonariusza w przypadku zmiany danych
+10. Czy akcjonariusz jest osob fizyczn ?
+
+(Pytanie dotyczy wpisania nowego akcjonariusza. Je li zaznaczono odpowied „TAK” pola o
+numerach 16 i 17 nale y przekre li .)
+
+11. Nazwa / firma / nazwisko lub pierwszy człon nazwiska
+zło onego
+
+12. Drugi człon nazwiska zło onego
+
+13. Pierwsze imi
+
+14. Drugie imi
+
+KRS-ZF
+
+1/2
+
+15. Numer PESEL
+
+16. Numer KRS
+18. Czy akcjonariusz posiada cało
+
+17. Numer identyfikacyjny REGON
+akcji?
+
+(Odpowied „BEZ ZMIAN” nie dotyczy nowego akcjonariusza.)
+
+Cz
+
+II
+
+II.1
+
+PODPISY OSÓB SKŁADAJ CYCH WNIOSEK
+
+TAK
+
+NIE
+
+KRS-ZF
+
+BEZ ZMIAN
+
+2/2

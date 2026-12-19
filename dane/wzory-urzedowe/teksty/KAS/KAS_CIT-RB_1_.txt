@@ -1,0 +1,165 @@
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+POLTAX
+1. Identyfikator podatkowy NIP podatnika
+2. Nr dokumentu
+3. Status
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+CIT-RB
+INFORMACJA O KOSZTACH UZYSKANIA PRZYCHODÓW PONIESIONYCH
+NA ROBOTYZACJĘ
+4. Od (dzień - miesiąc - rok)
+5. Do (dzień - miesiąc - rok)
+za rok podatkowy
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+Informacja stanowi podstawę do skorzystania z dodatkowego odliczenia kosztów uzyskania przychodów poniesionych na robotyzację i jest
+rozpatrywana łącznie z zeznaniami: CIT-8 i CIT-8AB. Wypełniają podatnicy uzyskujący przychody inne niż przychody z zysków kapitałowych,
+korzystający z odliczenia od podstawy opodatkowania kosztów uzyskania przychodów poniesionych na robotyzację, zwanych dalej „kosztami
+kwalifikowanymi", na zasadach określonych w art. 38eb ustawy1).
+Art. 38eb ust. 7 ustawy.
+Podstawa prawna:
+Termin składania:
+Miejsce składania:
+Do końca trzeciego miesiąca następnego roku (art. 27 ust. 1 ustawy).
+Urząd skarbowy.
+A. MIEJSCE I CEL SKŁADANIA INFORMACJI
+6. Urząd, do którego jest adresowana informacja2)
+7. Cel złożenia informacji
+ 1. złożenie informacji
+8. Rodzaj korekty (zaznaczyć właściwy kwadrat):
+ 2. korekta informacji
+ 1. korekta informacji, o której mowa w art. 81 Ordynacji Podatkowej
+ 2. korekta informacji, o której mowa w art. 81b §1a Ordynacji Podatkowej
+3)
+4)
+B. DANE IDENTYFIKACYJNE PODATNIKA I INNE INFORMACJE O PODATNIKU
+9. Nazwa pełna
+10. Kraj
+13. Gmina
+11. Województwo
+12. Powiat
+14. Ulica
+15. Nr domu
+17. Miejscowość
+16. Nr lokalu
+18. Kod pocztowy
+19. Wielkość podatnika w rozumieniu art. 7 ustawy z dnia 6 marca 2018 r. - Prawo przedsiębiorców (Dz. U. z 2021 r. poz. 162, z późn. zm.)
+(zaznaczyć właściwy kwadrat):
+❑1. mikro
+❑2. mały
+❑3. średni
+❑4. żaden z powyższych
+C. ODLICZENIE OD PODSTAWY OPODATKOWANIA KOSZTÓW KWALIFIKOWANYCH
+C.1. KOSZTY KWALIFIKOWANE, O KTÓRYCH MOWA W ART. 38EB UST. 1 I 2 USTAWY
+(koszty kwalifikowane przypadające na podatnika)
+Koszty kwalifikowane dotyczące nabycia fabrycznie nowych robotów przemysłowych, o których mowa w art. 38eb 20.
+ust. 2 pkt 1 lit. a ustawy
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+CIT-RB
+1/2
+Koszty kwalifikowane dotyczące nabycia fabrycznie nowych maszyn i urządzeń peryferyjnych do robotów 21.
+przemysłowych funkcjonalnie z nimi związanych, o których mowa w art. 38eb ust. 2 pkt 1 lit. b ustawy
+Koszty kwalifikowane dotyczące nabycia fabrycznie nowych maszyn, urządzeń oraz innych rzeczy, funkcjonalnie 22.
+związanych z robotami przemysłowymi, służących zapewnieniu ergonomii oraz bezpieczeństwa pracy w odniesieniu
+do stanowisk pracy, gdzie zachodzi interakcja człowieka z robotem przemysłowym, o których mowa w art. 38eb
+ust. 2 pkt 1 lit. c ustawy
+Koszty kwalifikowane dotyczące nabycia fabrycznie nowych maszyn, urządzeń lub systemów służących do 23.
+zdalnego zarządzania, diagnozowania, monitorowania lub serwisowania robotów przemysłowych, o których mowa
+w art. 38eb ust. 2 pkt 1 lit. d ustawy
+Koszty kwalifikowane dotyczące nabycia fabrycznie nowych urządzeń do interakcji pomiędzy człowiekiem
+24.
+a maszyną do robotów przemysłowych, o których mowa w art. 38eb ust. 2 pkt 1 lit. e ustawy
+Koszty kwalifikowane, o których mowa w art. 38eb ust. 2 pkt 2 ustawy, dotyczące kosztów nabycia wartości
+niematerialnych i prawnych niezbędnych do poprawnego uruchomienia i przyjęcia do używania robotów
+przemysłowych oraz innych środków trwałych wymienionych w art. 38eb ust. 2 pkt 1 ustawy
+Koszty kwalifikowane dotyczące kosztów nabycia usług szkoleniowych dotyczących robotów przemysłowych oraz
+innych środków trwałych lub wartości niematerialnych i prawnych wymienionych w art. 38eb ust. 2 pkt 1 i 2 ustawy,
+o których mowa w art. 38eb ust. 2 pkt 3 ustawy
+Koszty kwalifikowane dotyczące opłat, o których mowa w art 38eb ust. 2 pkt 4 ustawy
+25.
+Razem koszty kwalifikowane
+28.
+W poz. 28 należy wpisać sumę kwot z poz. 20, 21, 22, 23, 24, 25, 26 i 27.
+26.
+27.
+(1)
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+POLTAX
+C.2. ŁĄCZNE ODLICZENIA, NA PODSTAWIE ART. 38EB USTAWY
+Łączne koszty kwalifikowane podlegające odliczeniu w roku podatkowym na podstawie art. 38eb ust. 1 i 2 ustawy5)
+29.
+(50% kwoty z poz. 28)
+Koszty kwalifikowane nieodliczone w poprzednich latach podlegające odliczeniu w roku podatkowym na podstawie 30.
+art. 38eb ust. 8 ustawy
+(obejmuje rodzaje kosztów wykazane w poz. 20-27)
+Koszty kwalifikowane do odliczenia w roku podatkowym na podstawie art. 38eb ustawy6)
+31.
+Koszty kwalifikowane pozostające do odliczenia w latach następnych na podstawie art. 38eb ust. 8 ustawy
+32.
+(obejmuje rodzaje kosztów wykazane w poz. 20-27)
+Zwiększenie podstawy obliczenia podatku, o którym mowa w art. 38eb ust. 6 ustawy7)
+33.
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+D. DANE DODATKOWE
+34. W roku podatkowym, za który jest składana informacja, podatnik zainstalował pierwszego robota przemysłowego w swojej działalności8)
+(zaznaczyć właściwy kwadrat):
+❑1. tak
+❑2. nie
+E. PODPIS PODATNIKA / OSOBY REPREZENTUJĄCEJ PODATNIKA
+35. Podpis podatnika
+36. Imię i nazwisko oraz podpis osoby uprawnionej do podpisania informacji
+w imieniu podatnika
+Objaśnienia
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+8)
+Ilekroć jest mowa o ustawie, oznacza to ustawę z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych (Dz. U. z 2021 r. poz. 1800, z późn. zm.).
+Ilekroć jest mowa o urzędzie skarbowym, w tym urzędzie skarbowym, do którego jest adresowana informacja - oznacza to urząd skarbowy, przy pomocy którego właściwy
+dla podatnika naczelnik urzędu skarbowego wykonuje swoje zadania.
+Ilekroć jest mowa o Ordynacji podatkowej, oznacza to ustawę z dnia 29 sierpnia 1997 r. - Ordynacja podatkowa (Dz. U. z 2021 r. poz. 1540, z późn. zm.).
+Korekta składana w toku postępowania podatkowego w sprawie unikania opodatkowania. Korektę składa się wraz z uzasadnieniem przyczyn korekty.
+Łączne koszty kwalifikowane podlegające odliczeniu w roku podatkowym nie mogą przekraczać kwoty dochodu uzyskanego przez podatnika w roku podatkowym
+z przychodów innych niż przychody z zysków kapitałowych.
+Koszty kwalifikowane do odliczenia w roku podatkowym stanowią sumę łącznych kosztów kwalifikowanych podlegających odliczeniu w roku podatkowym (poz. 29) oraz
+kosztów kwalifikowanych nieodliczonych w poprzednich latach podlegających odliczeniu w roku podatkowym (poz. 30) i nie mogą przekraczać kwoty dochodu uzyskanego
+przez podatnika w danym roku podatkowym z przychodów innych niż przychody z zysków kapitałowych.
+W przypadku gdy podatnik nie zbył środków trwałych lub wartości niematerialnych i prawnych wymienionych w art. 38eb ust. 2 pkt 1 i 2 ustawy przed końcem okresu ich
+amortyzacji, a w przypadku umowy leasingu, o którym mowa w art. 17f ustawy – przed końcem podstawowego okresu umowy leasingu, podatnik nie wypełnia poz. 33.
+Jeżeli w roku, za który jest składana informacja, podatnik zainstalował pierwszego robota przemysłowego, zaznacza kwadrat przy odpowiedzi „tak”. Jeżeli jest to kolejny
+robot, zaznacza kwadrat przy odpowiedzi „nie”.
+CIT-RB
+(1)
+2/2

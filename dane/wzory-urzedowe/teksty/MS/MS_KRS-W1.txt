@@ -1,0 +1,402 @@
+Sygnatura akt (wypełnia sąd)
+
+KRS-W1
+
+Wniosek o rejestrację podmiotu
+w rejestrze przedsiębiorców
+SPÓŁKA JAWNA,
+SPÓŁKA PARTNERSKA,
+SPÓŁKA KOMANDYTOWA
+
+
+Formularz należy wypełnić w języku polskim, czytelnie, na maszynie, komputerowo lub ręcznie, wielkimi, drukowanymi literami.
+
+
+
+Wnioskodawca wypełnia pola jasne.
+
+
+
+We wszystkich wypełnianych polach, w których występuje możliwość wyboru, należy wstawić X w jednym odpowiednim kwadracie.
+
+
+
+
+Wszystkie pola, w których nie będą wpisane odpowiednie informacje, należy przekreślić.
+Wniosek składa się do sądu rejonowego (sądu gospodarczego) właściwego ze względu na siedzibę podmiotu, którego wpis dotyczy.
+Wniosek można złożyć w biurze podawczym właściwego sądu lub nadać w urzędzie pocztowym na adres sądu.
+
+
+
+Wniosek złożony z naruszeniem przepisu art. 19 ust. 2 ustawy o Krajowym Rejestrze Sądowym lub nieprawidłowo wypełniony
+podlega zwróceniu, bez wzywania o uzupełnienie braków.
+Miejsce na notatki sądu
+Data wpływu (wypełnia sąd)
+
+SĄD, DO KTÓREGO SKŁADANY JEST WNIOSEK
+1. Nazwa sądu
+
+Sąd Rejonowy
+SIEDZIBA PODMIOTU REJESTROWANEGO
+2. Województwo
+
+3. Powiat
+
+4. Gmina
+
+5. Miejscowość
+
+OKREŚLENIE REJESTRACJI
+6.
+
+Rejestracja dotyczy:
+1.
+
+Nowego podmiotu
+
+2.
+
+Podmiotu uprzednio zarejestrowanego
+(przerejestrowanie)1)
+
+2.
+
+Inny wnioskodawca
+
+Część A
+A.1
+
+DANE WNIOSKODAWCY
+7.
+
+Wnioskodawca:
+Spółka
+
+1.
+
+8. Czy wnioskodawca jest cudzoziemcem w rozumieniu ustawy z dnia 24 marca 1920 r. o nabywaniu nieruchomości przez
+cudzoziemców (Dz. U. z 2016 r. poz. 1061 i 2175)?
+TAK
+
+NIE
+
+Pole o numerze 9 należy wypełnić tylko wówczas, gdy w polu numer 8 zaznaczono „TAK”. W pozostałym przypadku pole to
+należy przekreślić.
+9. Czy wnioskodawca jest właścicielem lub wieczystym użytkownikiem nieruchomości położonych na terytorium Rzeczypospolitej
+Polskiej?
+TAK
+
+NIE
+
+Pola o numerach 10 i 11 należy wypełnić tylko wówczas, gdy w polu numer 7 zaznaczono „Inny wnioskodawca”. W pozostałych
+przypadkach pola te należy przekreślić.
+10. Nazwa / firma lub nazwisko
+
+11. Imię
+
+1)
+
+Dotyczy podmiotu, który przed dniem 1 stycznia 2001 r. uzyskał wpis w odpowiednim rejestrze sądowym.
+
+KRS-W1
+
+1/4
+
+A.2
+
+DANE ADRESATA KORESPONDENCJI
+A.2.1 Oznaczenie adresata korespondencji
+12. Nazwa / firma lub nazwisko
+
+13. Imię
+
+A.2.2 Adres do korespondencji
+14. Ulica
+
+15. Nr domu
+
+18. Kod pocztowy
+
+A.3
+
+16. Nr lokalu
+
+19. Poczta
+
+17. Miejscowość
+
+20. Kraj
+
+DANE PEŁNOMOCNIKA PROCESOWEGO
+A.3.1 Oznaczenie pełnomocnika
+21. Nazwa / firma lub nazwisko
+
+22. Imię
+
+A.3.2 Adres pełnomocnika
+23. Ulica
+
+24. Nr domu
+
+27. Kod pocztowy
+
+25. Nr lokalu
+
+28. Poczta
+
+26. Miejscowość
+
+29. Kraj
+
+Część B
+Wnoszę o dokonanie wpisu zgodnie z informacjami zamieszczonymi
+we wniosku i na załącznikach:
+B.1
+
+DANE SPÓŁKI
+30. Firma spółki
+
+31. Oznaczenie formy prawnej:
+Należy zaznaczyć odpowiedni kwadrat.
+1.
+
+Spółka jawna
+
+2.
+
+Spółka partnerska
+
+3.
+
+Spółka komandytowa
+
+Część C
+C.1
+
+DANE O NIP I REGON
+Pola o numerach 32 i 33 należy wypełnić, jeżeli spółka posiada NIP i/lub REGON. W przypadku gdy spółka nie posiada
+odpowiednich numerów, pola te należy przekreślić.
+
+32. Numer identyfikacji podatkowej (NIP)
+
+C.2
+
+33. Numer identyfikacyjny REGON
+
+DANE O WCZEŚNIEJSZEJ REJESTRACJI SPÓŁKI
+Pola o numerach od 34 do 36 dotyczą wyłącznie spółki uprzednio zarejestrowanej. W przypadku zgłoszenia nowej spółki
+pola te należy przekreślić.
+
+34. Nazwa sądu prowadzącego rejestr
+
+35. Nazwa rejestru
+
+36. Numer w rejestrze
+
+RHA
+
+KRS-W1
+
+2/4
+
+INFORMACJA O PROWADZENIU DZIAŁALNOŚCI GOSPODARCZEJ Z INNYMI PODMIOTAMI NA
+PODSTAWIE UMOWY SPÓŁKI CYWILNEJ
+
+C.3
+
+Dotyczy tylko spółki uprzednio zarejestrowanej.
+
+37. Czy przedsiębiorca prowadzi działalność gospodarczą z innymi podmiotami na podstawie
+umowy spółki cywilnej?
+
+TAK
+
+NIE
+
+SIEDZIBA I ADRES SPÓŁKI
+
+C.4
+
+38. Województwo
+
+39. Powiat
+
+40. Gmina
+
+41. Miejscowość
+
+42. Ulica
+
+43. Nr domu
+
+45. Kod pocztowy
+
+44. Nr lokalu
+
+46. Poczta
+
+47. Adres poczty elektronicznej
+
+48. Adres strony internetowej
+
+C.5
+
+INFORMACJA O UMOWIE
+Dla spółki uprzednio zarejestrowanej należy podać informację o umowie stanowiącej podstawę dokonania wpisu do Rejestru
+Handlowego oraz o zmianach umowy dotychczas niezarejestrowanych.
+
+49. Data zawarcia umowy (dzień–miesiąc–rok) i, jeśli jest ona zawarta w formie aktu notarialnego, oznaczenie notariusza
+i kancelarii notarialnej, numer repertorium oraz dla spółki przerejestrowywanej w przypadku zmiany umowy – numery
+zmienionych, dodanych, usuniętych paragrafów (innych jednostek redakcyjnych)
+
+INFORMACJA O CZASIE, NA JAKI UTWORZONA JEST SPÓŁKA
+
+C.6
+
+50. Spółka utworzona jest na czas:
+
+1.
+
+Oznaczony, jaki?
+
+2.
+
+Nieoznaczony
+
+INFORMACJA O DNIU KOŃCZĄCYM ROK OBROTOWY
+
+C.7
+
+51. Dzień kończący pierwszy rok obrotowy, za który należy złożyć sprawozdanie finansowe (dzień – miesiąc – rok):
+-
+
+-
+
+Część D
+INFORMACJA O ZAŁĄCZNIKACH:
+
+D.1
+
+Jeśli spółka posiada oddziały, należy wypełnić załącznik KRS-WA „Oddziały, terenowe jednostki organizacyjne”.
+W celu wpisania danych na temat wspólników spółki jawnej należy wypełnić odpowiednią liczbę załączników KRS-WB
+„Wspólnicy spółki jawnej lub komplementariusze spółki komandytowo-akcyjnej.”
+3. W celu wpisania danych na temat wspólników spółki komandytowej należy wypełnić odpowiednią liczbę załączników KRS-WC
+„Wspólnicy spółki komandytowej”.
+4. W celu wpisania danych na temat partnerów spółki należy wypełnić odpowiednią liczbę załączników KRS-WD „Partnerzy”.
+5. Jeśli spółka powstała w wyniku przekształcenia, należy wypełnić załącznik KRS-WH „Sposób powstania podmiotu”.
+6. W celu wpisania informacji o wspólnikach uprawnionych do reprezentowania spółki lub informacji o zarządzie (jeśli został
+powołany w przypadku spółki partnerskiej) i o osobach wchodzących w jego skład oraz o sposobie reprezentacji należy wypełnić
+załącznik KRS-WK „Organy podmiotu / wspólnicy uprawnieni do reprezentowania spółki”.
+7. Jeśli spółka posiada prokurentów, należy wypełnić załącznik KRS-WL „Prokurenci, pełnomocnicy spółdzielni, przedsiębiorstwa
+państwowego, instytutu badawczego”.
+8. W celu wpisania przedmiotu działalności spółki należy wypełnić załącznik: KRS-WM „Przedmiot działalności”.
+9. W celu wpisania wzmianki o złożonych sprawozdaniach finansowych i innych dokumentach należy wypełnić załącznik KRS-ZN
+„Sprawozdania finansowe i inne dokumenty”.
+1.
+2.
+
+KRS-W1
+
+3/4
+
+D.1.1 Lista załączonych formularzy uzupełniających
+Lp.
+
+Nazwa załącznika
+
+Liczba załączników
+
+1.
+
+KRS-WA Oddziały, terenowe jednostki organizacyjne
+
+2.
+
+KRS-WB Wspólnicy spółki jawnej lub komplementariusze spółki komandytowo-akcyjnej
+
+3.
+
+KRS-WC Wspólnicy spółki komandytowej
+
+4.
+
+KRS-WD Partnerzy
+
+5.
+
+KRS-WH Sposób powstania podmiotu
+
+6.
+
+KRS-WK Organy podmiotu / wspólnicy uprawnieni do reprezentowania spółki
+
+7.
+
+KRS-WL Prokurenci, pełnomocnicy spółdzielni, przedsiębiorstwa państwowego, instytutu badawczego
+
+8.
+
+KRS-WM Przedmiot działalności
+
+9.
+
+KRS-ZN Sprawozdania finansowe i inne dokumenty
+
+10.
+
+D.1.2 Lista załączonych dokumentów
+Określenie formy dokumentu:
+Lp.
+
+Liczba
+egzemplarzy
+
+Nazwa załączonego dokumentu
+
+Należy wstawić znak X w odpowiednim
+polu.
+
+papierowa
+1.
+
+Umowa spółki (tekst jednolity w przypadku spółki przerejestrowywanej)
+
+2.
+
+Dokument o powołaniu członków zarządu spółki (dotyczy spółki partnerskiej)
+
+3.
+
+Wykaz wspólników (partnerów, komplementariuszy, komandytariuszy) wraz
+z ich adresami (adresami dla doręczeń) zgodnie z kodeksem spółek
+handlowych
+
+elektroniczna
+
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+14.
+15.
+
+D.2
+
+OSOBY SKŁADAJĄCE WNIOSEK
+Imię i nazwisko
+
+Data
+
+Podpis
+
+Miejsce na naklejenie znaczków sądowych, potwierdzenie opłaty lub potwierdzenie przelewu
+
+KRS-W1
+
+4/4

@@ -1,0 +1,544 @@
+1. Identyfikator podatkowy NIP / numer PESEL podatnika (skreśl ten, którego nie wskazujesz)
+2. Identyfikator podatkowy NIP / numer PESEL małżonka (skreśl ten, którego nie wskazujesz)
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+PIT/O
+Informacja o odliczeniach od dochodu (przychodu) i od podatku
+3. Rok
+za rok podatkowy
+4. Numer załącznika1)
+└────┴────┴────┴────┘
+└────┴────┘
+PIT/O jest załącznikiem do zeznań: PIT-28, PIT-28S, PIT-36, PIT-36S, PIT-36L, PIT-36LS i PIT-37.
+Załącznik wypełnij, jeśli korzystasz z odliczeń innych niż wykazane w załącznikach PIT/D, PIT/BR, PIT/WOT, informacjach PIT-CSR/PIT-CSRS, PIT-RB/PIT-RBS lub
+bezpośrednio w zeznaniach podatkowych.
+Małżonkowie, którzy wspólnie rozliczają podatek, składają jeden załącznik PIT/O. Jeśli małżonkowie rozliczają podatek indywidualnie i oboje korzystają z odliczeń,
+załącznik PIT/O wypełnia i dołącza do swojego zeznania każdy z nich, wpisując w nim dane identyfikacyjne obojga.
+Informacje jak wypełnić załącznik znajdziesz na stronie: www.podatki.gov.pl.
+W formularzu wypełnij pola jasne. Wypełnij je czytelnie, czarnym lub niebieskim kolorem. Pola ciemne wypełni urząd skarbowy.
+A. Dane identyfikacyjne
+A.1. Dane podatnika
+5. Nazwisko
+6. Pierwsze imię
+7. Data urodzenia (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+A.2. Dane małżonka
+8. Nazwisko
+9. Pierwsze imię
+10. Data urodzenia (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+B. Odliczenia od dochodu (przychodu)
+Suma kwot z wierszy od 1 do 11 w kolumnie „podatnik” oraz w kolumnie „małżonek” nie może przekroczyć wysokości dochodu (przychodu), od którego jest odliczana.
+podatnik
+małżonek
+zł,
+1. Darowizny
+przekazane2):
+- organizacjom na prowadzoną przez nie działalność pożytku publicznego w sferze zadań
+publicznych (art. 26 ust. 1 pkt 9 lit. a ustawy)3)
+11.
+- - na cele kultu religijnego (art. 26 ust. 1 pkt 9 lit. b ustawy)
+13.
+- na cele krwiodawstwa (art. 26 ust. 1 pkt 9 lit. c ustawy)
+15.
+- na cele kształcenia zawodowego (art. 26 ust. 1 pkt 9 lit. d ustawy)
+17.
+- na cele odbudowy Pałacu Saskiego, Pałacu Brühla oraz kamienic przy ulicy Królewskiej
+w Warszawie (art. 26 ust. 1 pkt 9 lit. e ustawy)
+19.
+gr
+zł,
+,
+,
+14.
+,
+,
+16.
+,
+,
+18.
+,
+,
+20.
+,
+2. Darowizny wynikające z odrębnych ustaw2)
+21.
+3. Ulga rehabilitacyjna (art. 26 ust. 1 pkt 6 ustawy)
+23.
+4. Zwrot nienależnie pobranych świadczeń, które uprzednio zwiększyły dochód podlegający opodatkowaniu (w kwotach
+uwzględniających podatek), jeżeli nie zostały one potrącone przez płatnika (art. 26 ust. 1 pkt 5 ustawy)
+25.
+5. Ulga internetowa (art. 26 ust. 1 pkt 6a ustawy)
+Odliczenie przysługuje wyłącznie w kolejno po sobie następujących dwóch latach podatkowych.
+27.
+6. Ulga termomodernizacyjna (art. 26h ustawy)
+29.
+7. Wpłaty na IKZE (art. 26 ust. 1 pkt 2b ustawy)
+31.
+8. Składki członkowskie na rzecz związków zawodowych (art. 26 ust. 1 pkt 2c ustawy)
+33.
+9. Ulga na zabytki (art. 26hb ustawy)
+35.
+10. Wydatki poniesione na nabycie lub objęcie udziałów/akcji (art. 26hc ustawy)
+37.
+11. Inne ulgi, niewymienione w wierszach od 1 do 104)
+40.
+,
+22.
+,
+,
+24.
+,
+,
+26.
+,
+,
+28.
+,
+,
+30.
+,
+,
+32.
+,
+,
+34.
+,
+,
+36.
+,
+,
+38.
+,
+39. Podaj rodzaj:
+,
+41.
+,
+12. Razem odliczenia od dochodu (przychodu)
+Wpisz sumę kwot z wierszy od 1 do 11.
+Kwotę z kolumny „podatnik" wpisz do poz. „podatnik” w wierszu „Odliczenia - wykazane w części B załącznika PIT/O”
+zeznania PIT-28, PIT-28S, PIT-36, PIT-36S, PIT-36L, PIT-36LS lub PIT-37.
+Kwotę z kolumny „małżonek" wpisz do poz. „małżonek” w wierszu „Odliczenia - wykazane w części B załącznika PIT/O” zeznania
+PIT-36 lub PIT-37.
+gr
+12.
+42.
+,
+43.
+,
+,
+PIT/O
+(30)
+1/5
+C. Odliczenia od podatku
+Suma kwot z wierszy od 1 do 5 w kolumnie „podatnik” oraz w kolumnie „małżonek” nie może przekroczyć wysokości podatku, od którego jest odliczana.
+podatnik
+1. Ulga uczniowska przyznana na podstawie decyzji (prawa nabyte)
+44.
+2. Składki na ubezpieczenia społeczne opłacone przez osobę prowadzącą gospodarstwo domowe z tytułu zawarcia umowy
+aktywizacyjnej z osobą bezrobotną (prawa nabyte)
+46.
+zł,
+małżonek
+gr
+zł,
+,
+,
+3. Ulga na dzieci (art. 27f ustawy)5)
+W poz. 48 wpisz liczbę dzieci. Jeśli wpisałeś jedno dziecko, a dziecko to ma orzeczoną
+niepełnosprawność, zaznacz kwadrat w poz. 49.
+4. Ulga abolicyjna (art. 27g ustawy)
+48. Liczba dzieci
+49.
+└────┴────┘
+❑
+47.
+,
+,
+50.
+51.
+,
+,
+52.
+53.
+,
+5. Inne ulgi, niewymienione w wierszach od 1 do 44)
+54. Podaj rodzaj:
+6. Razem odliczenia od podatku
+Wpisz sumę kwot z wierszy od 1 do 5.
+Kwotę z kolumny „podatnik" wpisz do poz. „podatnik” w wierszu „Odliczenia - wykazane w części C załącznika PIT/O”
+zeznania PIT-28, PIT-28S, PIT-36, PIT-36S, PIT-36L, PIT-36LS lub PIT-37.
+Kwotę z kolumny „małżonek" wpisz do poz. „małżonek” w wierszu „Odliczenia - wykazane w części C załącznika PIT/O” zeznania
+PIT-36 lub PIT-37.
+gr
+45.
+,
+55.
+56.
+,
+57.
+,
+58.
+,
+,
+D. Informacja o przekazanych darowiznach oraz o obdarowanych6)
+D.1. Obdarowany (1)
+1. Nazwa pełna
+2. Kraj
+3. Kod kraju
+└────┴────┘
+podatnik
+Wysokość darowizny przekazanej obdarowanemu
+małżonek
+4.
+5.
+zł,
+gr
+zł,
+gr
+D.2. Obdarowany (2)
+1. Nazwa pełna
+2. Kraj
+3. Kod kraju
+└────┴────┘
+podatnik
+Wysokość darowizny przekazanej obdarowanemu
+małżonek
+4.
+5.
+zł,
+gr
+zł,
+gr
+D.3. Obdarowany (3)
+1. Nazwa pełna
+2. Kraj
+3. Kod kraju
+└────┴────┘
+podatnik
+Wysokość darowizny przekazanej obdarowanemu
+małżonek
+4.
+5.
+zł,
+gr
+zł,
+gr
+D.4. Obdarowany (4)
+1. Nazwa pełna
+2. Kraj
+3. Kod kraju
+└────┴────┘
+podatnik
+Wysokość darowizny przekazanej obdarowanemu
+małżonek
+4.
+5.
+zł,
+PIT/O
+(30)
+2/5
+gr
+zł,
+gr
+D.5. Obdarowany (5)
+1. Nazwa pełna
+2. Kraj
+3. Kod kraju
+└────┴────┘
+podatnik
+małżonek
+4.
+Wysokość darowizny przekazanej obdarowanemu
+5.
+zł,
+gr
+zł,
+gr
+D.6. Obdarowany (6)
+1. Nazwa pełna
+2. Kraj
+3. Kod kraju
+└────┴────┘
+podatnik
+małżonek
+4.
+Wysokość darowizny przekazanej obdarowanemu
+5.
+zł,
+gr
+zł,
+gr
+D.7. Obdarowany (7)
+1. Nazwa pełna
+2. Kraj
+3. Kod kraju
+└────┴────┘
+podatnik
+małżonek
+4.
+Wysokość darowizny przekazanej obdarowanemu
+5.
+zł,
+gr
+zł,
+gr
+D.8. Obdarowany (8)
+1. Nazwa pełna
+2. Kraj
+3. Kod kraju
+└────┴────┘
+podatnik
+małżonek
+4.
+Wysokość darowizny przekazanej obdarowanemu
+5.
+zł,
+gr
+zł,
+gr
+E. Informacja o dzieciach uprawniających do ulgi na dzieci7) lub do ulgi dla rodzin 4+8)
+Podaj numer PESEL każdego dziecka. Jeśli dziecko urodziło się za granicą i nie posiada numeru PESEL, podaj jego imię, nazwisko oraz datę urodzenia. Jeśli korzystasz
+z ulgi dla rodzin 4+, podaj dane co najmniej czworga dzieci. Jeśli informacje o dzieciach podajesz wyłącznie dla potrzeb ulgi dla rodzin 4+, nie wypełniaj poz. od 5
+do 8. Jeśli to samo dziecko uprawnia Cię zarówno do ulgi dla rodzin 4+, jak i do ulgi na dzieci, w kolumnie „podatnik” wypełnij poz. 5 i 7, a następnie zaznacz kwadrat
+w poz. 9, w kolumnie „małżonek” wypełnij poz. 6 i 8, a następnie zaznacz kwadrat w poz. 10.
+E.1. Dane identyfikacyjne dziecka (1)
+1. PESEL
+2. Pierwsze imię
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+3. Nazwisko
+4. Data urodzenia (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+podatnik
+Liczba miesięcy, za które przysługuje odliczenie z tytułu ulgi na dzieci (w tym niepełnych)
+5.
+Przysługujące odliczenie z tytułu ulgi na dzieci9)
+7.
+Ulga dla rodzin 4+
+9.
+małżonek
+6.
+└────┴────┘
+└────┴────┘
+8.
+zł,
+❑ 1. tak
+gr
+zł,
+10.
+gr
+❑ 1. tak
+PIT/O
+(30)
+3/5
+E.2. Dane identyfikacyjne dziecka (2)
+1. PESEL
+2. Pierwsze imię
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+3. Nazwisko
+4. Data urodzenia (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+podatnik
+Liczba miesięcy, za które przysługuje odliczenie z tytułu ulgi na dzieci (w tym niepełnych)
+5.
+Przysługujące odliczenie z tytułu ulgi na dzieci9)
+7.
+Ulga dla rodzin 4+
+9.
+małżonek
+6.
+└────┴────┘
+└────┴────┘
+8.
+zł,
+gr
+10.
+❑ 1. tak
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+❑ 1. tak
+E.3. Dane identyfikacyjne dziecka (3)
+1. PESEL
+2. Pierwsze imię
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+3. Nazwisko
+4. Data urodzenia (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+podatnik
+Liczba miesięcy, za które przysługuje odliczenie z tytułu ulgi na dzieci (w tym niepełnych)
+5.
+Przysługujące odliczenie z tytułu ulgi na dzieci9)
+7.
+Ulga dla rodzin 4+
+9.
+małżonek
+6.
+└────┴────┘
+└────┴────┘
+8.
+zł,
+gr
+10.
+❑ 1. tak
+❑ 1. tak
+E.4. Dane identyfikacyjne dziecka (4)
+1. PESEL
+2. Pierwsze imię
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+3. Nazwisko
+4. Data urodzenia (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+podatnik
+Liczba miesięcy, za które przysługuje odliczenie z tytułu ulgi na dzieci (w tym niepełnych)
+5.
+Przysługujące odliczenie z tytułu ulgi na dzieci9)
+7.
+Ulga dla rodzin 4+
+9.
+małżonek
+6.
+└────┴────┘
+└────┴────┘
+8.
+zł,
+gr
+10.
+❑ 1. tak
+❑ 1. tak
+E.5. Dane identyfikacyjne dziecka (5)
+1. PESEL
+2. Pierwsze imię
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+3. Nazwisko
+4. Data urodzenia (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+podatnik
+Liczba miesięcy, za które przysługuje odliczenie z tytułu ulgi na dzieci (w tym niepełnych)
+5.
+Przysługujące odliczenie z tytułu ulgi na dzieci9)
+7.
+Ulga dla rodzin 4+
+9.
+małżonek
+6.
+└────┴────┘
+└────┴────┘
+8.
+zł,
+PIT/O
+(30)
+4/5
+❑ 1. tak
+gr
+10.
+❑ 1. tak
+E.6. Dane identyfikacyjne dziecka (6)
+1. PESEL
+2. Pierwsze imię
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+3. Nazwisko
+4. Data urodzenia (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+podatnik
+Liczba miesięcy, za które przysługuje odliczenie z tytułu ulgi na dzieci (w tym niepełnych)
+5.
+Przysługujące odliczenie z tytułu ulgi na dzieci9)
+7.
+Ulga dla rodzin 4+
+9.
+małżonek
+6.
+└────┴────┘
+└────┴────┘
+8.
+zł,
+gr
+10.
+❑ 1. tak
+zł,
+gr
+zł,
+gr
+zł,
+gr
+❑ 1. tak
+E.7. Dane identyfikacyjne dziecka (7)
+1. PESEL
+2. Pierwsze imię
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+3. Nazwisko
+4. Data urodzenia (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+podatnik
+Liczba miesięcy, za które przysługuje odliczenie z tytułu ulgi na dzieci (w tym niepełnych)
+5.
+Przysługujące odliczenie z tytułu ulgi na dzieci9)
+7.
+Ulga dla rodzin 4+
+9.
+małżonek
+6.
+└────┴────┘
+└────┴────┘
+8.
+zł,
+gr
+10.
+❑ 1. tak
+❑ 1. tak
+E.8. Dane identyfikacyjne dziecka (8)
+1. PESEL
+2. Pierwsze imię
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+3. Nazwisko
+4. Data urodzenia (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+podatnik
+Liczba miesięcy, za które przysługuje odliczenie z tytułu ulgi na dzieci (w tym niepełnych)
+5.
+Przysługujące odliczenie z tytułu ulgi na dzieci9)
+7.
+Ulga dla rodzin 4+
+9.
+małżonek
+6.
+└────┴────┘
+└────┴────┘
+8.
+zł,
+❑ 1. tak
+gr
+10.
+❑ 1. tak
+Objaśnienia
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+8)
+9)
+Podaj kolejny numer załącznika, oznaczając jako pierwszy załącznik z wypełnioną częścią B, C lub E.
+Jeśli wypełniasz ten wiersz, wypełnij część D.
+Ustawa oznacza ustawę z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych.
+Wiersz 11 w części B wypełnij, jeśli obowiązujące przepisy przewidują odliczenia od dochodu (przychodu) inne niż wymienione w wierszach od 1 do 10 części B.
+Wiersz 5 w części C wypełnij, jeśli obowiązujące przepisy przewidują odliczenia od podatku inne niż wymienione w wierszach od 1 do 4 części C.
+Jeśli wypełniasz ten wiersz, wypełnij część E.
+Jeśli część D jest niewystarczająca do podania informacji o wszystkich przekazanych darowiznach oraz o wszystkich obdarowanych, wypełnij kolejny(e) załącznik(i)
+PIT/O, wykazując w nim(nich) NIP albo numer PESEL, numer załącznika oraz brakujące dane.
+Jeśli część E jest niewystarczająca do podania informacji o wszystkich dzieciach, wypełnij kolejny(e) załącznik(i) PIT/O, wykazując w nim(nich) NIP albo numer PESEL,
+numer załącznika oraz brakujące informacje o dzieciach.
+Ulga dla rodzin 4+ oznacza zwolnienie od podatku określone w art. 21 ust. 1 pkt 153 ustawy.
+Wpisz kwotę obliczoną na podstawie art. 27f ust. 2, 3 i 4 ustawy, tj. w przysługującej wysokości uwzględniającej w szczególności podział ulgi w ramach wspólnego
+limitu określonego łącznie dla obojga rodziców, opiekunów prawnych dziecka albo pozostających w związku małżeńskim rodziców zastępczych.
+PIT/O
+(30)
+5/5

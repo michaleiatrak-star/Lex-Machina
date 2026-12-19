@@ -1,0 +1,272 @@
+=== plik: akc-rua-1.pdf ===
+POLA JASNE WYPEŁNIA PODMIOT, WYPEŁNIAĆ NA MASZYNIE, KOMPUTEROWO LUB RĘCZNIE, DRUKOWANYMI
+LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM
+Składanie w postaci elektronicznej: www.puesc.gov.pl
+1. Numer identyfikacji podatkowej (NIP)/numer PESEL/nazwa, seria i numer dokumentu stwierdzającego tożsamość
+(niepotrzebne skreślić)
+podmiotu
+AKC–RU/A
+ZAŁĄCZNIK DO ZGŁOSZENIA REJESTRACYJNEGO UPROSZCZONEGO W ZAKRESIE
+PODATKU AKCYZOWEGO
+2. Liczba załączników
+AKC-RU/A
+Formularz AKC-RU/A może być składany jedynie jako załącznik do zgłoszenia rejestracyjnego uproszczonego AKC-RU
+A.
+DANE POŚREDNICZĄCEGO PODMIOTU OLEJOWEGO DOTYCZĄCE ADRESÓW
+MIEJSC WYKONYWANIA DZIAŁALNOŚCI
+Lp.
+Adres
+3.
+Województwo
+5.
+Gmina
+9.
+Miejscowość
+6.
+Ulica
+10. Kod pocztowy
+12. Województwo
+14. Gmina
+18. Miejscowość
+27. Miejscowość
+15. Ulica
+19. Kod pocztowy
+36. Miejscowość
+24. Ulica
+28. Kod pocztowy
+45. Miejscowość
+Nr domu
+8.
+Nr lokalu
+11. Poczta(pole nieobowiązkowe)
+16. Nr domu
+17. Nr lokalu
+20. Poczta(pole nieobowiązkowe)
+25. Nr domu
+26. Nr lokalu
+29. Poczta(pole nieobowiązkowe)
+31. Powiat
+33. Ulica
+37. Kod pocztowy
+39. Województwo
+41. Gmina
+7.
+22. Powiat
+30. Województwo
+32. Gmina
+Powiat
+13. Powiat
+21. Województwo
+23. Gmina
+4.
+34. Nr domu
+35. Nr lokalu
+38. Poczta(pole nieobowiązkowe)
+40. Powiat
+42. Ulica
+46. Kod pocztowy
+43. Nr domu
+44. Nr lokalu
+47. Poczta(pole nieobowiązkowe)
+AKC-RU/A(2)
+1/2
+B.
+DANE ZUŻYWAJĄCEGO PODMIOTU OLEJOWEGO DOTYCZĄCE LICZBY, RODZAJU, TYPU ORAZ MOCY POSIADANYCH URZĄDZEŃ
+GRZEWCZYCH, MIEJSC, W TYM ADRESÓW I DANYCH GEOLOKALIZACYJNYCH, GDZIE ZNAJDUJĄ SIĘ URZĄDZENIA GRZEWCZE
+STACJONARNE, ORAZ PRZEWIDYWANEJ ILOŚCI ZUŻYWANYCH PRZEZ KAŻDE URZĄDZENIE GRZEWCZE W ROKU KALENDARZOWYM
+WYROBÓW AKCYZOWYCH, O KTÓRYCH MOWA W ART. 89 UST. 1 PKT 9, 10 I PKT 15 LIT. A USTAWY
+Lp.
+Dane urządzenia grzewczego
+Miejsce, w tym adres i dane geolokalizacyjne, gdzie znajduje się urządzenie
+grzewcze (wypełnia się tylko w przypadku urządzeń grzewczych stacjonarnych)
+48. Urządzenie grzewcze (należy zaznaczyć właściwy kwadrat)
+1. stacjonarne
+2. niestacjonarne
+49. Województwo
+51. Rodzaj (producent)
+54. Gmina
+52. Typ (model)
+53. Moc (w kW)
+50. Powiat
+55. Ulica
+56. Nr domu
+57. Nr lokalu
+58. Przewidywana ilość zużywanych w roku kalendarzowym przez urządzenie grzewcze wyrobów 59. Miejscowość 60. Kod pocztowy
+(w litrach dla oleju opałowego o gęstości niższej niż 890 kg/m3 – olej opałowy lekki albo
+kilogramach dla oleju opałowego o gęstości równej lub wyższej niż 890 kg/m3 – olej opałowy ciężki) 62. Współrzędne geograficzne
+(szerokość)
+1. w litrach
+2. w kilogramach
+61. Poczta (pole nieobowiązkowe)
+64. Urządzenie grzewcze (należy zaznaczyć właściwy kwadrat)
+1. stacjonarne
+2. niestacjonarne
+65. Województwo
+66. Powiat
+67. Rodzaj (producent)
+70. Gmina
+68. Typ (model)
+69. Moc (w kW)
+71. Ulica
+63. Współrzędne geograficzne
+(długość)
+72. Nr domu
+73. Nr lokalu
+74. Przewidywana ilość zużywanych w roku kalendarzowym przez urządzenie grzewcze wyrobów 75. Miejscowość 76. Kod pocztowy
+(w litrach dla oleju opałowego o gęstości niższej niż 890 kg/m3 – olej opałowy lekki albo
+kilogramach dla oleju opałowego o gęstości równej lub wyższej niż 890 kg/m3 – olej opałowy ciężki) 78. Współrzędne geograficzne
+(szerokość)
+1. w litrach
+2. w kilogramach
+77. Poczta (pole nieobowiązkowe)
+80. Urządzenie grzewcze (należy zaznaczyć właściwy kwadrat)
+1. stacjonarne
+2. niestacjonarne
+81. Województwo
+82. Powiat
+83. Rodzaj (producent)
+86. Gmina
+84. Typ (model)
+85. Moc (w kW)
+87. Ulica
+90. Przewidywana ilość zużywanych w roku kalendarzowym przez urządzenie grzewcze wyrobów 91. Miejscowość 92. Kod pocztowy
+(w litrach dla oleju opałowego o gęstości niższej niż 890 kg/m3 – olej opałowy lekki albo
+kilogramach dla oleju opałowego o gęstości równej lub wyższej niż 890 kg/m3 – olej opałowy ciężki) 94. Współrzędne geograficzne
+(szerokość)
+1. w litrach
+2. w kilogramach
+AKC-RU/A(2)
+2/2
+79. Współrzędne geograficzne
+(długość)
+88. Nr domu
+89. Nr lokalu
+93. Poczta (pole nieobowiązkowe)
+95. Współrzędne geograficzne
+(długość)
+
+=== plik: akc-rua-1-003.docx ===
+POLA JASNE WYPEŁNIA PODMIOT, WYPEŁNIAĆ NA MASZYNIE, KOMPUTEROWO LUB RĘCZNIE, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM
+Składanie w postaci elektronicznej: www.puesc.gov.pl
+1. Numer identyfikacji podatkowej (NIP)/numer PESEL/nazwa, seria i numer dokumentu stwierdzającego tożsamość (niepotrzebne skreślić) podmiotu
+AKC–RU/A
+ZAŁĄCZNIK DO ZGŁOSZENIA REJESTRACYJNEGO UPROSZCZONEGO W ZAKRESIE PODATKU AKCYZOWEGO
+1814195546100013608056032500157480055880001363345175895002. Liczba załączników
+    AKC-RU/A
+Formularz AKC-RU/A może być składany jedynie jako załącznik do zgłoszenia rejestracyjnego uproszczonego AKC-RU
+A.
+dane pośredniczącego podmiotu olejowego dotyczące adresów miejsc wykonywania działalności
+Lp.
+Adres
+Województwo
+Powiat
+Gmina
+Ulica
+Nr domu
+Nr lokalu
+Miejscowość
+Kod pocztowy
+Poczta(pole nieobowiązkowe)
+Województwo
+Powiat
+Gmina
+Ulica
+Nr domu
+Nr lokalu
+Miejscowość
+Kod pocztowy
+Poczta(pole nieobowiązkowe)
+Województwo
+Powiat
+Gmina
+Ulica
+Nr domu
+Nr lokalu
+Miejscowość
+Kod pocztowy
+Poczta(pole nieobowiązkowe)
+Województwo
+Powiat
+Gmina
+Ulica
+Nr domu
+Nr lokalu
+Miejscowość
+Kod pocztowy
+Poczta(pole nieobowiązkowe)
+Województwo
+Powiat
+Gmina
+Ulica
+Nr domu
+Nr lokalu
+Miejscowość
+Kod pocztowy
+Poczta(pole nieobowiązkowe)
+B.
+dane zużywającego podmiotu olejowego dotyczące liczby, rodzaju, typu oraz mocy posiadanych urządzeń grzewczych, miejsc, w tym adresów i danych geolokalizacyjnych, gdzie znajdują się urządzenia grzewcze stacjonarne, oraz przewidywanej ilości zużywanych przez każde urządzenie grzewcze w roku kalendarzowym wyrobów akcyzowych, o których mowa w art. 89 ust. 1 pkt 9, 10 i pkt 15 lit. a ustawy
+Lp.
+Dane urządzenia grzewczego
+Miejsce, w tym adres i dane geolokalizacyjne, gdzie znajduje się urządzenie grzewcze (wypełnia się tylko w przypadku urządzeń grzewczych stacjonarnych)
+                . ne
+Urządzenie grzewcze (należy zaznaczyć właściwy kwadrat)
+269113036678005017014399300                        1. stacjonarne                                                       2. niestacjonarne
+Województwo
+Powiat
+Rodzaj (producent)
+Typ (model)
+Moc (w kW)
+Gmina
+Ulica
+Nr domu
+Nr lokalu
+Przewidywana ilość zużywanych w roku kalendarzowym przez urządzenie grzewcze wyrobów (w litrach dla oleju opałowego o gęstości niższej niż 890 kg/m3 – olej opałowy lekki albo kilogramach dla oleju opałowego o gęstości równej lub wyższej niż 890 kg/m3 – olej opałowy ciężki)
+33896301460500030171859436000222849559436000
+296214702081002511983127000        54356059436000            78486059436000                126746059436000102616059436000               150876059436000      175006059436000   199136059436000                         1. w litrach             2. w kilogramach
+Miejscowość
+Kod pocztowy
+Poczta (pole nieobowiązkowe)
+Współrzędne geograficzne
+(szerokość)
+Współrzędne geograficzne (długość)
+Urządzenie grzewcze (należy zaznaczyć właściwy kwadrat)
+269113036678005017014399300                        1. stacjonarne                                                       2. niestacjonarne
+Województwo
+Powiat
+Rodzaj (producent)
+Typ (model)
+Moc (w kW)
+Gmina
+Ulica
+Nr domu
+Nr lokalu
+Przewidywana ilość zużywanych w roku kalendarzowym przez urządzenie grzewcze wyrobów (w litrach dla oleju opałowego o gęstości niższej niż 890 kg/m3 – olej opałowy lekki albo kilogramach dla oleju opałowego o gęstości równej lub wyższej niż 890 kg/m3 – olej opałowy ciężki)
+33896301460500030171858674000222849558674000
+296214702081002511983127000                  54356058674000            78486058674000                126746058674000102616058674000               150876058674000      175006058674000   199136058674000                         1. w litrach             2. w kilogramach
+Miejscowość
+Kod pocztowy
+Poczta (pole nieobowiązkowe)
+Współrzędne geograficzne
+(szerokość)
+Współrzędne geograficzne (długość)
+Urządzenie grzewcze (należy zaznaczyć właściwy kwadrat)
+269113036678005017014399300                        1. stacjonarne                                                       2. niestacjonarne
+Województwo
+Powiat
+Rodzaj (producent)
+Typ (model)
+Moc (w kW)
+Gmina
+Ulica
+Nr domu
+Nr lokalu
+Przewidywana ilość zużywanych w roku kalendarzowym przez urządzenie grzewcze wyrobów (w litrach dla oleju opałowego o gęstości niższej niż 890 kg/m3 – olej opałowy lekki albo kilogramach dla oleju opałowego o gęstości równej lub wyższej niż 890 kg/m3 – olej opałowy ciężki)
+33896301460500030171858674000222849558674000
+296214702081002511983127000                  54356058674000            78486058674000                126746058674000102616058674000               150876058674000      175006058674000   199136058674000                         1. w litrach             2. w kilogramach
+Miejscowość
+Kod pocztowy
+Poczta (pole nieobowiązkowe)
+Współrzędne geograficzne
+(szerokość)
+Współrzędne geograficzne (długość)
+

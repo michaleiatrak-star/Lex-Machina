@@ -1,0 +1,188 @@
+POLTAX
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+1. Identyfikator podatkowy NIP/numer PESEL (niepotrzebne skreślić) podatnika
+3. Status
+2. Nr dokumentu
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+PIT-NZ
+DEKLARACJA O WYSOKOŚCI DOCHODU Z NIEZREALIZOWANYCH ZYSKÓW
+I NALEŻNEGO PODATKU DOCHODOWEGO OD OSÓB FIZYCZNYCH
+4. Miesiąc
+5. Rok
+za
+└────┴────┘
+Podstawa prawna:
+Składający:
+Termin składania:
+Miejsce składania:
+└────┴────┴────┴────┘
+Art. 30da ust. 14 ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych (Dz. U. z 2022 r. poz. 2647,
+z późn. zm.), zwanej dalej „ustawą”.
+Podatnicy, o których mowa w art. 3 ust. 1 i 2a ustawy, osiągający dochód z niezrealizowanych zysków, o którym mowa
+w art. 30da i art. 30dh ustawy.
+Do 7 dnia miesiąca następującego po miesiącu, w którym wartość rynkowa przenoszonych składników majątku przekroczyła
+kwotę 4 000 000 zł. Jeżeli po miesiącu, w którym łączna wartość rynkowa przenoszonych składników majątku przekroczyła
+kwotę 4 000 000 zł, przenoszone są kolejne składniki majątku – do 7 dnia miesiąca następującego po miesiącu, w którym
+przenoszone są składniki (art. 30da ust. 14 ustawy), albo w przypadku, o którym mowa w art. 30dc ust. 3 ustawy - w terminie 7
+dni od dnia przejęcia spółki lub przekształcenia formy prowadzonej działalności w jednoosobową spółkę kapitałową
+(art. 30dc ust. 4 ustawy).
+Urząd, o którym mowa w art. 45 ustawy, zwany dalej „urzędem”.
+A. MIEJSCE I CEL SKŁADANIA DEKLARACJI
+6. Urząd, do którego jest adresowana deklaracja
+7. Cel złożenia formularza (zaznaczyć właściwy kwadrat):
+❑ 1. złożenie deklaracji
+8. Rodzaj korekty (zaznaczyć właściwy kwadrat):
+❑1. korekta deklaracji, o której mowa w art. 81 Ordynacji podatkowej
+❑2. korekta deklaracji, o której mowa w art. 81b § 1a Ordynacji podatkowej
+❑ 2. korekta deklaracji
+1)
+2)
+podatkowej2) 2)
+B. DANE PODATNIKA
+B.1. DANE IDENTYFIKACYJNE I AKTUALNY ADRES ZAMIESZKANIA Poz. 21-23 wypełniają podatnicy, którzy
+w dniu składania deklaracji nie są polskimi rezydentami podatkowymi oraz posiadają zagraniczny numer identyfikacyjny lub zagraniczny
+dokument stwierdzający tożsamość.
+10. Pierwsze imię
+9. Nazwisko
+11. Data urodzenia (dzień-miesiąc-rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+12. Kraj
+13. Ulica
+16. Województwo
+14. Nr domu
+17. Powiat
+15. Nr lokalu
+18. Gmina
+19. Miejscowość
+20. Kod pocztowy
+21. Zagraniczny numer identyfikacyjny3)
+22. Rodzaj zagranicznego numeru identyfikacyjnego
+23. Kod kraju wydania zagranicznego numeru identyfikacyjnego
+(dokumentu stwierdzającego tożsamość)
+└────┴────┘
+B.2. OSTATNI ADRES ZAMIESZKANIA PODATNIKA NA TERYTORIUM
+RZECZYPOSPOLITEJ
+POLSKIEJ PRZED ZMIANĄ REZYDENCJI PODATKOWEJ4)
+24. Kraj
+25. Ulica
+26. Nr domu
+27. Nr lokalu
+POLSKA
+28. Województwo
+29. Powiat
+30. Gmina
+31. Miejscowość
+32. Kod pocztowy
+C. DOCHODY Z NIEZREALIZOWANYCH ZYSKÓW
+C.1. PRZENIESIENIE SKŁADNIKA MAJĄTKU W PRZYPADKU, O KTÓRYM MOWA W ART. 30DA
+UST. 2 PKT 1 I ART. 30DH USTAWY Wypełnia podatnik, o którym mowa w art. 3 ust. 1 lub 2a ustawy (o nieograniczonym
+lub ograniczonym obowiązku podatkowym), jeżeli w wyniku przeniesienia składnika majątku poza terytorium Rzeczypospolitej Polskiej,
+Rzeczpospolita Polska traci prawo do opodatkowania dochodów ze zbycia tego składnika majątku, przy czym przenoszony składnik majątku
+pozostaje własnością tego samego podmiotu, albo w przypadku zaistnienia zdarzenia, o którym mowa w art. 30dh ust. 3 ustawy.
+C.1.1. DOCHODY OPODATKOWANE WEDŁUG STAWKI 19%
+Dochód z niezrealizowanych zysków określony zgodnie z art. 30da ust. 7 ustawy
+Należy podać sumę dochodów (nadwyżkę wartości rynkowej, o której mowa w art. 30da ust. 8 i 9 ustawy, nad wartością
+podatkową, o której mowa w art. 30da ust. 10 ustawy) dla poszczególnych składników majątku. W przypadku gdy dla danego
+składnika majątku wartość podatkowa jest wyższa od jego wartości rynkowej przyjmuje się, że dochód
+z niezrealizowanych zysków z przeniesienia tego składnika majątku wynosi 0.
+33.
+zł,
+PIT-NZ(2)
+gr
+1/2
+POLTAX
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+C.1.2. DOCHODY OPODATKOWANE WEDŁUG STAWKI 3%
+Wartość rynkowa składników majątku, o których mowa w art. 30da ust. 2 pkt 1 ustawy, określona zgodnie
+z art. 30da ust. 8 i 9 ustawy
+34.
+zł,
+gr
+C.2. ZMIANA REZYDENCJI PODATKOWEJ W PRZYPADKU, O KTÓRYM MOWA W ART. 30DA
+UST. 2 PKT 2 USTAWY Wypełnia podatnik, o którym mowa w art. 3 ust. 1 ustawy, jeżeli w wyniku zmiany jego rezydencji
+podatkowej Rzeczpospolita Polska traci prawo do opodatkowania dochodów ze zbycia składnika majątku będącego własnością tego podatnika
+(w związku z przeniesieniem miejsca zamieszkania do innego państwa).
+C.2.1. DOCHODY OPODATKOWANE WEDŁUG STAWKI 19%
+Dochód z niezrealizowanych zysków określony zgodnie z art. 30da ust. 7 ustawy
+Należy podać sumę dochodów (nadwyżkę wartości rynkowej, o której mowa w art. 30da ust. 8 i 9 ustawy, nad wartością
+podatkową, o której mowa w art. 30da ust. 10 ustawy) dla poszczególnych składników majątku.
+W przypadku gdy dla danego składnika majątku wartość podatkowa jest wyższa od jego wartości rynkowej przyjmuje się,
+że dochód z niezrealizowanych zysków z przeniesienia tego składnika majątku wynosi 0.
+35.
+zł,
+gr
+zł,
+gr
+C.2.2. DOCHODY OPODATKOWANE WEDŁUG STAWKI 3%
+Wartość rynkowa składników majątku, o których mowa w art. 30da ust. 2 pkt 2 ustawy, określona zgodnie
+z art. 30da ust. 8 i 9 ustawy
+36.
+D. OBLICZENIE WYSOKOŚCI PODATKU
+D.1. PODSTAWA OBLICZENIA PODATKU
+Dochód opodatkowany według stawki 19% (po zaokrągleniu do pełnych złotych)
+37.
+Suma kwot z poz. 33 i 35.
+Dochód opodatkowany według stawki 3% (po zaokrągleniu do pełnych złotych)
+38.
+zł
+zł
+Suma kwot z poz. 34 i 36.
+D.2. OBLICZENIE PODATKU
+Podatek od dochodów opodatkowanych według stawki 19%
+39.
+Kwotę z poz. 37 należy pomnożyć przez stawkę 19%.
+Podatek zapłacony za granicą, o którym mowa w art. 30da ust. 13 ustawy, od dochodów opodatkowanych według
+stawki 19%
+40.
+Podatek po odliczeniach od dochodów opodatkowanych według stawki 19%
+41.
+Od kwoty z poz. 39 należy odjąć kwotę z poz. 40. Jeżeli wynik jest liczbą ujemną, należy wpisać 0.
+Podatek od dochodów opodatkowanych według stawki 3%
+42.
+Kwotę z poz. 38 należy pomnożyć przez stawkę 3%.
+Podatek zapłacony za granicą, o którym mowa w art. 30da ust. 13 ustawy, od dochodów opodatkowanych według
+stawki 3%
+43.
+Podatek po odliczeniach od dochodów opodatkowanych według stawki 3%
+44.
+Od kwoty z poz. 42 należy odjąć kwotę z poz. 43. Jeżeli wynik jest liczbą ujemną, należy wpisać 0.
+Podatek do zapłaty (po zaokrągleniu do pełnych złotych)
+45.
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł
+Suma kwot z poz. 41 i 44.
+E. INFORMACJE UZUPEŁNIAJĄCE W poz. 46 można podać dodatkowe informacje, np. ułatwiające kontakt z podatnikiem
+(telefon, e-mail).
+46. Informacje dodatkowe
+F. PODPIS PODATNIKA / OSOBY REPREZENTUJĄCEJ PODATNIKA
+48. Imię i nazwisko oraz podpis osoby uprawnionej do podpisania
+deklaracji w imieniu podatnika
+47. Podpis podatnika
+Objaśnienia
+1)
+2)
+3)
+4)
+Ilekroć jest mowa o Ordynacji podatkowej, oznacza to ustawę z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2022 r. poz. 2651, z późn. zm.).
+W przypadku zaznaczenia w poz. 8 kwadratu nr 2 korektę składa się wraz z uzasadnieniem przyczyn korekty.
+W poz. 21 należy podać numer służący identyfikacji dla celów podatkowych lub ubezpieczeń społecznych uzyskany w państwie, w którym podatnik ma miejsce
+zamieszkania. W przypadku braku takiego numeru w poz. 21 należy podać numer posiadanego dokumentu stwierdzającego tożsamość, uzyskanego w tym państwie.
+Wypełnia podatnik, który przeniósł swoją rezydencję podatkową do innego niż Rzeczpospolita Polska państwa oraz jego identyfikatorem podatkowym jest numer PESEL.
+Pouczenia
+W przypadku niewpłacenia w obowiązujących terminach podatku z poz. 45 lub wpłacenia go w niepełnej wysokości niniejsza deklaracja stanowi podstawę do wystawienia
+tytułu wykonawczego zgodnie z art. 3a §1 pkt 1 ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2022 r. poz. 479, z późn. zm.).
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie podatku na uszczuplenie grozi odpowiedzialność przewidziana w Kodeksie karnym skarbowym.
+PIT-NZ(2) 2/2

@@ -1,0 +1,369 @@
+EZZ
+Wniosek
+o zmianę danych osoby zamieszkałej za granicą
+Instrukcja wypełniania
+Wypełnij ten wniosek, jeśli masz prawo do świadczeń emerytalno-rentowych, mieszkasz za granicą i chcesz zgłosić
+zmianę danych adresowych, osobowych lub rachunku bankowego.
+Na podstawie tego wniosku zaktualizujemy Twoje dane we wszystkich świadczeniach emerytalno-rentowych, do
+których jesteś uprawnionych w ZUS.
+Jeśli mieszkasz w Polsce, wypełnij formularz EZP.
+1. Wypełnij WIELKIMI LITERAMI
+2. Pola wyboru zaznacz znakiem X
+3. Wypełnij kolorem czarnym lub niebieskim (nie ołówkiem)
+
+Zakres wniosku
+
+Wybierz, czego dotyczy wniosek
+
+Wniosek dotyczy:
+
+zmiany danych adresowych
+
+zmiany nazwiska/imienia
+
+wypłaty świadczenia
+na rachunek bankowy
+
+Dane wnioskodawcy
+PESEL
+Rodzaj, seria i numer dokumentu
+potwierdzającego tożsamość
+
+Podaj, jeśli nie masz nadanego numeru PESEL
+
+Data urodzenia
+dd
+
+/
+
+mm
+
+/
+
+rrrr
+
+Imię
+Nazwisko
+Numer telefonu
+Jeśli podasz tę informację, ułatwi nam to kontakt w Twojej sprawie.
+To pole jest dobrowolne
+
+Adres e-mail
+Podaj e-mail – to ułatwi nam kontakt w Twojej sprawie
+
+Dane dotyczące świadczenia
+emerytalno-rentowego
+
+Podaj rodzaj, numer świadczenia oraz jednostkę ZUS, która wypłaca świadczenie
+
+Zakład Ubezpieczeń Społecznych w internecie – www.zus.pl
+
+Strona 1 z 5
+
+EZZ
+Adres zamieszkania
+
+Podaj aktualny adres zamieszkania
+
+Nazwa państwa
+Dodatkowa lokalizacja w Twoim kraju
+Na przykład jeśli mieszkasz w Australii lub USA – wpisz stan, jeśli w Japonii – prefekturę,
+w Kanadzie – prowincję (podaj, jeśli występuje w adresie)
+
+Powiat
+Na przykład jeśli mieszkasz w Wielkiej Brytanii lub na Cyprze – wpisz dystrykt, we Francji
+– departament (podaj, jeśli występuje w adresie)
+
+Kod pocztowy
+
+Miejscowość
+
+Dodatkowa lokalizacja w Twoim mieście
+Na przykład dzielnica (podaj, jeśli występuje w adresie)
+
+Nazwa budynku
+(podaj, jeśli występuje w adresie)
+
+Ulica
+Numer domu
+
+Numer lokalu
+
+Numer piętra
+(podaj, jeśli występuje w adresie)
+
+Adres do korespondencji jest taki sam
+jak adres zamieszkania
+
+Adres do korespondencji jest inny
+niż adres zamieszkania
+
+Adres do korespondencji
+
+Podaj, jeśli aktualny adres do korespondencji jest inny niż adres zamieszkania.
+Opcje „poste restante”, „skrytka pocztowa”, „przegródka pocztowa” możesz wskazać wyłącznie dla polskiego adresu.
+
+adres
+
+poste restante
+
+skrytka pocztowa
+
+przegródka pocztowa
+
+Jeśli jako sposób korespondencji wybierzesz:
+– poste restante – podaj jedynie kod pocztowy placówki pocztowej oraz w polu Miejscowość wpisz nazwę tej placówki,
+– skrytkę pocztową / przegródkę pocztową – w polu Numer domu wpisz numer skrytki/przegródki, w polu Kod pocztowy wpisz
+kod pocztowy placówki oraz w polu Miejscowość wpisz nazwę placówki pocztowej.
+Nazwa państwa
+Podaj, jeśli Twój adres jest inny niż polski
+
+Kod pocztowy
+
+Miejscowość
+
+Ulica
+Numer domu
+
+Numer lokalu
+
+Zakład Ubezpieczeń Społecznych w internecie – www.zus.pl
+
+Strona 2 z 5
+
+EZZ
+Wniosek w sprawie zmiany nazwiska lub imienia
+Wypełnij, jeśli zmieniasz nazwisko lub imię
+
+Dotychczasowe nazwisko
+Nazwisko po zmianie
+Dotychczasowe imię
+Imię po zmianie
+Uwaga!
+Dokument potwierdzający zmianę imienia/nazwiska dołącz do wniosku w oryginale. Zwrócimy Ci oryginały dokumentów.
+
+Wniosek w sprawie wypłaty polskiego świadczenia
+
+Poniżej podaliśmy trzy warianty (od 1 do 3) wypłaty świadczenia, z których wybierz tylko jeden
+
+Świadczenia proszę przekazywać:
+1.
+
+w Polsce na rachunek bankowy
+Podaj numer rachunku bankowego, którego jesteś właścicielem lub współwłaścicielem, lub rachunek bankowy osoby upoważnionej
+do odbioru Twojego świadczenia zamieszkałej w Polsce, jeśli chcesz otrzymywać wypłatę świadczeń na ten rachunek
+
+Jeśli podajesz numer rachunku bankowego osoby upoważnionej, wpisz poniżej dane tej osoby. Jeśli nie podasz tych
+danych, potwierdzisz, że rachunek bankowy należy do Ciebie.
+Dane właściciela rachunku – osoby, którą upoważniasz do odbioru Twojego świadczenia:
+Imię i nazwisko
+PESEL
+Rodzaj, seria i numer dokumentu
+potwierdzającego tożsamość
+
+Jeśli nie ma numeru PESEL, podaj serię i numer paszportu lub innego dokumentu
+
+Adres zamieszkania osoby upoważnionej w Polsce:
+Ulica
+Numer domu
+
+Numer lokalu
+
+Kod pocztowy
+
+Miejscowość
+
+Zakład Ubezpieczeń Społecznych w internecie – www.zus.pl
+
+Strona 3 z 5
+
+EZZ
+2.
+
+za granicę – na rachunek bankowy (oprócz USA)
+Międzynarodowy numer rachunku
+bankowego, którego jesteś właścicielem
+lub współwłaścicielem
+
+Nazwa i adres banku
+
+Międzynarodowy identyfikator banku
+w formacie BIC/SWIFT
+Kraj, w którym prowadzony jest
+rachunek bankowy
+Nazwa i adres banku pośredniczącego
+– dotyczy banków w Kanadzie
+Wskaż bank pośredniczący (bank korespondent) dla banku, w którym posiadasz rachunek
+bankowy – o ile jest to informacja niezbędna przy przekazaniu świadczenia. Możesz także
+dostarczyć do ZUS instrukcję otrzymaną z banku macierzystego dotyczącą przekazania
+świadczeń z zagranicy.
+
+3.
+
+za granicę – do USA na rachunek bankowy
+Numer rachunku, którego jesteś
+właścicielem lub współwłaścicielem
+Pełna nazwa i adres
+banku macierzystego w USA
+Dane o rachunku bankowym powinny być właściwe dla formatu ACH „Direct Deposit”.
+Należy ustalić to z bankiem amerykańskim, w którym masz otwarty rachunek.
+
+Kod identyfikacyjny
+banku macierzystego w USA
+BIEŻĄCY/CHECKING
+
+OSZCZĘDNOŚCIOWY/SAVINGS
+
+Nazwa i adres banku pośredniczącego
+Wskaż bank pośredniczący (bank korespondent) dla banku macierzystego, w którym
+posiadasz rachunek bankowy – o ile jest to informacja niezbędna przy przekazaniu
+świadczenia. Możesz także dostarczyć do ZUS instrukcję otrzymaną z banku
+macierzystego dotyczącą przekazania świadczeń z zagranicy.
+
+Zakład Ubezpieczeń Społecznych w internecie – www.zus.pl
+
+Strona 4 z 5
+
+EZZ
+Załączniki
+Załączam
+
+dokumentów
+
+Sposób odbioru informacji
+W przypadku dyspozycji zmiany sposobu wypłaty, złożonej drogą pocztową lub przez dziennik podawczy, przekażemy
+informację o zmianie danych. Wskaż sposób odbioru tej informacji:
+w placówce ZUS (osobiście
+lub przez osobę upoważnioną)
+
+pocztą na adres
+wskazany we wniosku
+
+na moim koncie na Platformie Usług
+Elektronicznych (PUE)/eZUS
+
+Oświadczam, że dane we wniosku podaję zgodnie z prawdą, co potwierdzam złożonym podpisem.
+
+Data
+dd
+
+/
+
+mm
+
+/
+
+rrrr
+
+Czytelny podpis
+
+Informacje, o których mowa w art. 13 ust. 1 i 2 Rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r.
+w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych
+oraz uchylenia dyrektywy 95/46/WE (RODO), są dostępne w centrali lub terenowych jednostkach organizacyjnych ZUS oraz na stronie
+internetowej ZUS pod adresem: https://bip.zus.pl/rodo
+Skład: Poligrafia ZUS/W-wa; zam. nr 2010/26(E) Zakład Ubezpieczeń Społecznych w internecie – www.zus.pl
+
+Strona 5 z 5
+
+EZZ
+INFORMACJA
+
+do wniosku o zmianę danych osoby zamieszkałej za granicą
+Co załatwisz tym wnioskiem
+1. Gdy mieszkasz za granicą, za pomocą tego formularza możesz przekazać do Zakładu Ubezpieczeń
+Społecznych (ZUS) informacje:
+q o zmianie swoich danych adresowych,
+q o zmianie nazwiska/imienia,
+q dotyczące wypłaty polskiego świadczenia,
+q o zmianie numeru rachunku bankowego.
+
+Gdzie złożyć wniosek
+2. Wniosek prześlij do tej placówki ZUS, która wydała decyzję w Twojej sprawie. Dane adresowe placówki
+znajdziesz w decyzji.
+
+Komu ZUS może wypłacać świadczenie na zagraniczne rachunki bankowe
+3. Jeśli mieszkasz za granicą w państwie członkowskim Unii Europejskiej (UE), Europejskiego Porozumienia
+o Wolnym Handlu (EFTA) albo w Wielkiej Brytanii lub w państwie, z którym Polska zawarła umowę dwustronną
+o zabezpieczeniu społecznym, na Twój wniosek wypłacimy Ci świadczenie na Twój rachunek bankowy
+prowadzony w państwie, w którym mieszkasz (z zastrzeżeniem punktów 5, 6 i 7).
+4. Możliwość wypłaty przez nas przyznanej emerytury lub renty do Australii dotyczy nie tylko emerytów
+i rencistów zamieszkałych w tym państwie, ale również tych, którzy czasowo w nim przebywają.
+Uwaga!
+Aktualny wykaz państw, z którymi Polska zawarła umowę dwustronną o zabezpieczeniu społecznym,
+a także państw członkowskich UE/EFTA oraz informacje o adresach jednostek ZUS realizujących umowy
+międzynarodowe, które dokonują wypłaty świadczeń za granicę, można uzyskać w każdej placówce ZUS
+lub w internecie na www.zus.pl.
+5. Podaj aktualny adres zamieszkania. Podany adres zamieszkania musi być taki sam jak adres zamieszkania,
+który podałeś w banku, gdzie masz zagraniczny rachunek bankowy, na który przelewane będzie świadczenie.
+Jeśli podany przez Ciebie adres zamieszkania będzie inny niż ten, który podałeś w banku, bądź nie będzie
+kompletny,  może to spowodować problemy z wypłatą świadczenia. Przelew może być dłużej obsługiwany
+przez zagraniczny bank albo może zostać odrzucony, a przekazane świadczenie  w konsekwencji może zostać
+zwrócone na rachunek Zakładu Ubezpieczeń Społecznych.
+Uwaga!
+W polu „Dodatkowa lokalizacja w Twoim kraju” wpisz nazwę jednostki podziału administracyjnego w Twoim
+kraju, która odpowiada polskiemu województwu – o ile występuje w Twoim adresie (np. region we Francji,
+stan w USA, prowincja w Kanadzie).
+W polu „Powiat” wpisz nazwę jednostki podziału administracyjnego niższego rzędu w Twoim kraju, która
+odpowiada polskiemu powiatowi – o ile występuje w Twoim adresie (np. dystrykt w Wielkiej Brytanii,
+departament we Francji).
+W polu „Dodatkowa lokalizacja w Twoim mieście” wpisz jednostkę podziału administracyjnego w Twoim
+mieście – o ile występuje w Twoim adresie (np. dzielnica, nazwa osiedla).
+W polu „Nazwa budynku” wpisz nazwę budynku, w którym mieszkasz – o ile występuje w Twoim adresie.
+Zakład Ubezpieczeń Społecznych w internecie – www.zus.pl
+
+Strona 1 z 2
+
+EZZ
+Jeśli mieszkasz w:
+— Australii, podaj numer piętra, jeśli na różnych piętrach tego samego budynku mieszkają różne osoby,
+— Belgii, podaj nazwę ulicy i numer budynku,
+— Grecji, podaj dodatkową lokalizację w mieście, jeśli nie wskazałeś nazwy ulicy,
+— Luksemburgu, podaj numer domu, jeśli wskazałeś nazwę ulicy,
+— Łotwie, podaj nazwę jednostki podziału administracyjnej wyższego rzędu (odpowiada polskiemu województwu),
+gdy mieszkasz w mieście regionalnym lub w miejscowości wiejskiej,
+— Portugalii, podaj numer piętra i numer lokalu mieszkalnego, jeśli mieszkasz w bloku mieszkalnym,
+— Wielkiej Brytanii, podaj numer piętra, jeśli mieszkasz w akademiku lub mieszkaniu w bloku,
+— Szwajcarii podaj w polu „dodatkowa lokalizacja w Twoim kraju” skrót kantonu, jeśli nazwa miejscowości,
+w której mieszkasz, nie jest unikalna; skrótu kantonu nie dopisuj do pola z nazwą Miejscowości.
+
+Świadczenia długoterminowe podlegające wypłacie za granicę
+6. Wypłacie na rachunek bankowy emeryta lub rencisty za granicę do państw członkowskich UE/EFTA albo
+Wielkiej Brytanii podlegają:
+q emerytury,
+q emerytury częściowe,
+q renty rodzinne,
+q renty z tytułu niezdolności do pracy,
+q emerytury pomostowe,
+q świadczenia/zasiłki przedemerytalne
+q nauczycielskie świadczenia kompensacyjne.
+7. Wypłacie na rachunek bankowy emeryta lub rencisty za granicę do państw, z którym Polska zawarła umowę
+dwustronną o zabezpieczeniu społecznym podlegają:
+q emerytury,
+q emerytury częściowe,
+q renty rodzinne,
+q renty z tytułu niezdolności do pracy,
+
+Wypłata świadczenia osoby zamieszkałej za granicą na rachunek bankowy w Polsce
+8. Jeżeli mieszkasz za granicą, świadczenia, o których mowa w pkt 5 i 6, na Twój wniosek mogą być wypłacane:
+q na Twój rachunek bankowy w Polsce albo
+q na rachunek bankowy w Polsce osoby upoważnionej przez Ciebie do odbioru świadczenia zamieszkałej
+w Polsce.
+
+Wypłata renty socjalnej
+9. Prawo do renty socjalnej przysługuje Ci tylko wtedy, gdy mieszkasz w Polsce. Zgodnie z obowiązującymi
+przepisami renty socjalnej nie wypłacamy na zagraniczny rachunek bankowy.
+
+Ważna informacja dla osób mieszkających w USA
+10. Abyś nie ponosił opłat bankowych pobieranych przez banki w USA, zalecamy, aby przelewy były realizowane
+w formie elektronicznego przelewu ACH „DIRECT DEPOSIT”.
+Jeżeli na Twój rachunek bankowy w USA można dokonywać przelewów ACH „DIRECT DEPOSIT”, podaj
+w odpowiednim polu „kod identyfikacyjny banku macierzystego w USA”, który prowadzi Twój rachunek
+bankowy – właściwy dla dokonywania przelewów w tej formie. Należności nie mogą być realizowane metodą
+ACH „DIRECT DEPOSIT” w przypadku korzystania – przy dokonywaniu przelewów na Twój rachunek
+bankowy – z banku pośredniczącego (banku korespondenta).
+
+Skład: Poligrafia ZUS/W-wa; zam. nr 2266/26
+
+Zakład Ubezpieczeń Społecznych w internecie – www.zus.pl
+
+Strona 2 z 2

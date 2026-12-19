@@ -1,0 +1,407 @@
+KRS-Z6
+
+Sygnatura akt (wypełnia sąd)
+
+Wniosek o zmianę danych podmiotu
+w rejestrze przedsiębiorców
+PRZEDSIĘBIORSTWO PAŃSTWOWE,
+INSTYTUT BADAWCZY,
+INSTYTUCJA GOSPODARKI BUDŻETOWEJ,
+JEDNOSTKA BADAWCZO-ROZWOJOWA
+
+CORS
+Centrum Ogólnopolskich Rejestrów Sądowych
+
+Krajowy Rejestr
+Sądowy
+
+ Formularz należy wypełnić w języku polskim, czytelnie, na maszynie, komputerowo lub ręcznie, wielkimi, drukowanymi literami.
+ Wnioskodawca wypełnia pola jasne.
+ We wszystkich wypełnianych polach, w których występuje możliwość wyboru, należy wstawić X w jednym odpowiednim kwadracie.
+ Wszystkie pola, w których nie będą wpisane odpowiednie informacje, należy przekreślić.
+ Wniosek składa się do sądu rejonowego (sądu gospodarczego) właściwego ze względu na siedzibę podmiotu, którego wpis dotyczy.
+Wniosek można złożyć w biurze podawczym właściwego sądu lub nadać w urzędzie pocztowym na adres sądu.
+
+ Wniosek złożony z naruszeniem przepisu art. 19 ust. 2 ustawy o Krajowym Rejestrze Sądowym lub nieprawidłowo wypełniony
+podlega zwróceniu, bez wzywania o uzupełnienie braków.
+Miejsce na notatki Sądu
+
+Data wpływu (wypełnia Sąd)
+
+SĄD, DO KTÓREGO SKŁADANY JEST WNIOSEK
+1.
+
+Nazwa sądu
+
+Sąd Rejonowy .........................................................................................................................................
+SIEDZIBA PODMIOTU REJESTROWANEGO
+2.
+
+Województwo
+
+3.
+
+Powiat
+
+4.
+
+Gmina
+
+5.
+
+Miejscowość
+
+Część A
+A.1
+
+DANE PODMIOTU
+6.
+
+Numer KRS
+
+7.
+
+Oznaczenie formy prawnej:
+
+ 1.
+ 2.
+
+Przedsiębiorstwo państwowe
+Instytucja gospodarki budżetowej
+
+8.
+
+Nazwa
+
+9.
+
+Numer identyfikacji podatkowej NIP
+
+ 3.
+ 4.
+
+Instytut badawczy
+Jednostka badawczo–rozwojowa
+
+10. Numer identyfikacyjny REGON
+
+KRS-Z6
+
+1/5
+
+Część B
+B.1
+
+DANE WNIOSKODAWCY
+11. Wnioskodawca:
+
+ 1.
+
+ 2.
+
+Podmiot, którego dotyczy wpis
+
+Inny wnioskodawca
+
+Pola o numerach 12 i 13 należy wypełnić tylko wówczas, gdy w polu o numerze 11 zaznaczono „Inny wnioskodawca”. W pozostałych
+przypadkach pola te należy przekreślić.
+
+12. Nazwa / firma lub nazwisko
+
+13. Imię
+
+B.2
+
+DANE ADRESATA KORESPONDENCJI
+B.2.1 Oznaczenie adresata korespondencji
+14. Nazwa / firma lub nazwisko
+
+15. Imię
+B.2.2 Adres do korespondencji
+16. Ulica
+
+20. Kod pocztowy
+
+B.3
+
+17. Nr domu
+
+18. Nr lokalu
+
+21. Poczta
+
+19. Miejscowość
+
+22. Kraj
+
+DANE PEŁNOMOCNIKA PROCESOWEGO
+B.3.1 Oznaczenie pełnomocnika
+23. Nazwa / firma lub nazwisko
+
+24. Imię
+B.3.2 Adres pełnomocnika
+25. Ulica
+
+29. Kod pocztowy
+
+26. Nr domu
+
+27. Nr lokalu
+
+30. Poczta
+
+28. Miejscowość
+
+31. Kraj
+
+Część C
+Wnoszę o dokonanie wpisu zgodnie z informacjami zamieszczonymi
+we wniosku i na załącznikach:
+
+
+
+C.1
+
+Wszystkie informacje o podmiocie, które uległy zmianie, należy wpisać w odpowiednim polu, podając ich aktualną treść.
+Jeśli któraś z informacji nie uległa zmianie, to pole przeznaczone na jej wpisanie należy przekreślić, a jeśli jest to pole, w którym
+występuje możliwość wyboru odpowiedzi, należy zaznaczyć odpowiedź „BEZ ZMIAN”.
+
+INFORMACJA O ZMIANIE FORMY PRAWNEJ
+Informację w polu nr 32 należy wypełnić tylko wówczas, gdy jednostka badawczo-rozwojowa stała się instytutem badawczym zgodnie z art. 49
+ustawy z dnia 30 kwietnia 2010 r. – Przepisy wprowadzające ustawy reformujące system nauki.
+
+32. Czy jednostka badawczo-rozwojowa stała się instytutem badawczym?
+
+C.2
+
+ TAK
+
+
+
+NIE
+
+ZMIANA NAZWY PODMIOTU
+33. Nowa nazwa
+
+KRS-Z6
+
+2/5
+
+C.3
+
+ZMIANA INFORMACJI O PROWADZENIU DZIAŁALNOŚCI GOSPODARCZEJ Z INNYMI
+PODMIOTAMI NA PODSTAWIE UMOWY SPÓŁKI CYWILNEJ
+34. Czy przedsiębiorca prowadzi działalność gospodarczą z innymi
+podmiotami na podstawie umowy spółki cywilnej?
+
+C.4
+
+ TAK
+
+ NIE
+
+ BEZ ZMIAN
+
+ZMIANA SIEDZIBY I ADRESU PODMIOTU
+ W przypadku zmiany siedziby podmiotu należy wypełnić pola oznaczone numerami od 35 do 43.
+ W przypadku zmiany adresu bez zmiany siedziby należy wypełnić pola oznaczone numerami od 39 do 43.
+
+35. Województwo
+
+36. Powiat
+
+37. Gmina
+
+38. Miejscowość
+
+39. Ulica
+
+40. Nr domu
+
+42. Kod pocztowy
+
+C.5
+
+41. Nr lokalu
+
+43. Poczta
+
+ZMIANA ADRESU STRONY INTERNETOWEJ I/LUB ADRESU POCZTY ELEKTRONICZNEJ
+44. Nowy adres strony internetowej
+
+45. Nowy adres poczty elektronicznej
+
+C.6
+
+ZMIANA STATUTU
+46. Data zmiany statutu (dzień–miesiąc–rok) oraz numery zmienionych, dodanych, usuniętych paragrafów (innych jednostek
+redakcyjnych)
+
+C.7
+
+ZMIANA INFORMACJI O CZASIE, NA JAKI UTWORZONY JEST PODMIOT
+47. Podmiot utworzony jest na czas:
+
+ 1.
+ 2.
+ 3.
+C.8
+
+Oznaczony, jaki ?
+Nieoznaczony
+Bez zmian
+
+INFORMACJA O ZMIANIE ORGANU TWORZĄCEGO JEDNOSTKĘ BADAWCZO-ROZWOJOWĄ
+LUB MINISTRA NADZORUJĄCEGO INSTYTUT BADAWCZY
+Pole numer 48 należy wypełnić wówczas, gdy jednostka badawczo-rozwojowa stała się instytutem badawczym lub gdy dla instytutu badawczego
+zmienił się minister nadzorujący.
+
+48. Nazwa ministra nadzorującego instytut badawczy:
+
+C.9
+
+ZMIANA INFORMACJI O ORGANIE UPRAWNIONYM DO REPREZENTACJI PODMIOTU
+49. Wpis dotyczy:
+
+ 1.
+ 2.
+
+Wykreślenia jednego i wpisania nowego organu
+Zmiany danych osoby
+
+ 3.
+ 4.
+
+Wykreślenia organu
+Wpisania organu
+
+KRS-Z6
+
+3/5
+
+1.
+2.
+
+3.
+4.
+
+W przypadku zaznaczenia kwadratu 1 należy w polach od 50 do 55 wpisać dane organu wykreślanego, a w polach od 56 do 61 dane nowego
+organu.
+W przypadku zaznaczenia kwadratu 2 należy w polach od 50 do 55 wpisać dane dotychczasowe identyfikujące osobę, a w polach od 57 do
+60 tylko te dane, które uległy zmianie, pozostałe pola przekreślając, przy czym:
+• jeśli zmiana dotyczy nazwiska dwuczłonowego, należy wpisać oba jego człony,
+• w przypadku zmiany jednego z imion należy wpisać oba imiona.
+W przypadku zaznaczenia kwadratu 3 należy wypełnić pola od 50 do 55, a pola od 56 do 61 przekreślić.
+W przypadku zaznaczenia kwadratu 4 należy wypełnić pola od 56 do 61, a pola od 50 do 55 przekreślić.
+
+Dane osoby, której dotyczy zmiana lub wykreślenie
+50. Nazwa organu uprawnionego
+do reprezentowania podmiotu
+51. Nazwisko lub pierwszy człon nazwiska złożonego
+
+52. Drugi człon nazwiska złożonego
+
+53. Pierwsze imię
+
+54. Drugie imię
+
+55. Numer PESEL
+Dane nowego organu lub nowe dane osoby w przypadku zmiany danych
+56. Nazwa organu uprawnionego
+do reprezentowania podmiotu
+57. Nazwisko lub pierwszy człon nazwiska złożonego
+
+58. Drugi człon nazwiska złożonego
+
+59. Pierwsze imię
+
+60. Drugie imię
+
+61. Numer PESEL
+
+C.10
+
+ZMIANA INFORMACJI O DNIU KOŃCZĄCYM ROK OBROTOWY
+62. Dzień kończący pierwszy po zmianie rok obrotowy, za który należy złożyć sprawozdanie finansowe (dzień–miesiąc–rok):
+
+___ ___ - ___ ___ - ___ ___ ___ ___
+
+Część D
+D.1
+
+INFORMACJA O ZAŁĄCZNIKACH:
+
+1. W celu wpisania nowego oddziału lub wykreślenia oddziału, lub zmiany informacji o oddziale podmiotu należy wypełnić załącznik
+KRS-ZA „Zmiana – oddziały, terenowe jednostki organizacyjne”.
+2. W celu dokonania wpisu aktualnej informacji o organie nadzoru oraz o osobach wchodzących w jego skład należy wypełnić załącznik
+KRS-ZK „Zmiana – organy podmiotu / wspólnicy uprawnieni do reprezentowania spółki”.
+3. W celu dokonania wpisu aktualnej informacji o pełnomocniku należy wypełnić załącznik KRS-ZL „Zmiana – prokurenci, pełnomocnicy
+spółdzielni, przedsiębiorstwa państwowego, instytutu badawczego”.
+4. W celu wpisania zmiany informacji o przedmiocie działalności podmiotu należy wypełnić załącznik KRS-ZM „Zmiana – przedmiot
+działalności”.
+5. W celu wpisania wzmianki o złożonych sprawozdaniach finansowych i innych dokumentach należy wypełnić załącznik KRS-ZN
+„Sprawozdania finansowe i inne dokumenty”.
+6. W celu wpisania informacji o połączeniu, podziale lub przekształceniu podmiotu należy wypełnić załącznik KRS-ZS „Zmiana –
+połączenie, podział, przekształcenie”.
+7. W celu wpisania informacji (jeśli wcześniej nie była zgłaszana) o posiadanym przez podmiot numerze REGON lub o numerze NIP
+należy wypełnić załącznik KRS-ZY „Numer identyfikacyjny REGON, numer identyfikacji podatkowej NIP”.
+D.1.1 Lista załączonych formularzy uzupełniających
+Nazwa załącznika
+
+Lp.
+
+Liczba załączników
+
+1 KRS-ZA Zmiana – oddziały, terenowe jednostki organizacyjne
+2 KRS-ZK Zmiana – organy podmiotu / wspólnicy uprawnieni do reprezentowania spółki
+3 KRS-ZL Zmiana – prokurenci, pełnomocnicy spółdzielni, przedsiębiorstwa państwowego, instytutu
+badawczego
+4 KRS-ZM Zmiana – przedmiot działalności
+5 KRS-ZN Sprawozdania finansowe i inne dokumenty
+6 KRS-ZS Zmiana – połączenie, podział, przekształcenie
+7 KRS-ZY Numer identyfikacyjny REGON, numer identyfikacji podatkowej NIP
+8
+
+KRS-Z6
+
+4/5
+
+D.1.2 Lista załączonych dokumentów
+Określenie formy dokumentu:
+Liczba
+egzemplarzy
+
+Nazwa załączonego dokumentu
+
+Lp.
+
+Należy wstawić znak X w odpowiednim
+polu.
+
+papierowa
+
+elektroniczna
+
+1
+2
+3
+4
+5
+6
+7
+8
+
+D.2
+
+OSOBY SKŁADAJĄCE WNIOSEK
+Imię i nazwisko
+
+Data
+
+Podpis
+
+Miejsce na naklejenie znaczków sądowych, potwierdzenie opłaty lub potwierdzenie przelewu
+
+KRS-Z6
+
+5/5

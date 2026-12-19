@@ -1,0 +1,95 @@
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA ORGAN PODATKOWY. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+1. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić) podatnika
+2. Nr dokumentu
+3. Status
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+PCC-3/A
+INFORMACJA O POZOSTAŁYCH PODATNIKACH
+4. Data dokonania czynności (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+5. Numer załącznika
+└────┴────┘
+Załącznik do deklaracji PCC-3
+A.
+-3. MIEJSCE I CEL SKŁADANIA INFORMACJI
+6. Urząd skarbowy, do którego jest adresowana deklaracja PCC-31)
+7. Cel złożenia informacji (zaznaczyć właściwy kwadrat):
+❑ 1. złożenie informacji
+❑ 2. korekta informacji
+B. DANE PODATNIKA
+* - dotyczy podatnika niebędącego osobą fizyczną
+2)
+** - dotyczy podatnika będącego osobą fizyczną
+B.1. DANE IDENTYFIKACYJNE
+8. Rodzaj podatnika (zaznaczyć właściwy kwadrat):
+❑
+❑ 2. osoba fizyczna
+1. podatnik niebędący osobą fizyczną
+9. Nazwa pełna * / Nazwisko, pierwsze imię, data urodzenia **
+10. Nazwa skrócona* / Imię ojca, imię matki **
+B.2. ADRES SIEDZIBY * / AKTUALNY ADRES ZAMIESZKANIA **
+11. Kraj
+12. Województwo
+13. Powiat
+14. Gmina
+15. Ulica
+16. Nr domu
+17. Nr lokalu
+18. Miejscowość
+19. Kod pocztowy
+B.3. OZNACZENIE PODATNIKA
+20. Rodzaj podmiotu (zaznaczyć właściwy kwadrat):
+❑ 1. podmiot zobowiązany solidarnie do zapłaty podatku
+❑ 2. strona umowy zamiany
+❑ 3. wspólnik spółki cywilnej
+C. DANE IDENTYFIKACYJNE PODATNIKA
+Należy podać dane identyfikacyjne podatnika wymienionego w części B deklaracji PCC-3.
+* - dotyczy podatnika niebędącego osobą fizyczną
+** - dotyczy podatnika będącego osobą fizyczną
+21. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić)
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+22. Rodzaj podatnika (zaznaczyć właściwy kwadrat):
+❑ 1. podatnik niebędący osobą fizyczną
+❑ 2. osoba fizyczna
+23. Nazwa pełna * / Nazwisko, pierwsze imię, data urodzenia **
+24. Nazwa skrócona * / Imię ojca, imię matki **
+D. PODATEK DO ZAPŁATY
+Kwota podatku do zapłaty
+25.
+zł
+Kwota z poz. 53 deklaracji PCC-3.
+E. PODPIS PODATNIKA I OSÓB REPREZENTUJĄCYCH PODATNIKA WYMIENIONEGO
+W CZĘŚCI B
+E.1. PODPIS PODATNIKA
+26. Imię
+27. Nazwisko
+28. Data wypełnienia deklaracji (dzień - miesiąc - rok)
+29. Podpis podatnika wymienionego w części B
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+PCC-3/A(4)
+1/2
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA ORGAN PODATKOWY. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+E.2. PODPISY OSÓB REPREZENTUJĄCYCH PODATNIKA
+30. Imię
+31. Nazwisko
+32. Data wypełnienia deklaracji (dzień - miesiąc - rok)
+33. Podpis osoby reprezentującej podatnika wymienionego w części B
+34. Imię
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+35. Nazwisko
+36. Data wypełnienia deklaracji (dzień - miesiąc - rok)
+37. Podpis osoby reprezentującej podatnika wymienionego w części B
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+Objaśnienia
+1) Przez urząd, do którego adresowana jest deklaracja rozumie się urząd skarbowy, przy pomocy którego właściwy w sprawie podatku od czynności cywilnoprawnych
+naczelnik urzędu skarbowego wykonuje swoje zadania.
+2) Zgodnie z art. 81 ustawy z dnia 29 sierpnia 1997 r. - Ordynacja podatkowa (Dz. U. z 2023 r. poz 2383).
+Pouczenia
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie podatku na uszczuplenie grozi odpowiedzialność przewidziana w Kodeksie karnym skarbowym.
+W przypadku niezapłacenia w obowiązującym terminie kwoty podatku od czynności cywilnoprawnych z poz. 25 lub wpłacenia jej w niepełnej wysokości, niniejsza deklaracja
+stanowi podstawę do wystawienia tytułu wykonawczego, zgodnie z przepisami ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji
+(Dz. U. z 2023 r. poz. 2505).
+PCC-3/A(4)
+2/2

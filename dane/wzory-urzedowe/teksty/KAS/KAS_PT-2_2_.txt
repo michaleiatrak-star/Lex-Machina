@@ -1,0 +1,177 @@
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY. WYPEŁNIAĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB
+NIEBIESKIM KOLOREM.
+POLTAX
+1. Identyfikator podatkowy NIP podatnika1)
+2. Nr dokumentu
+3. Status
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+PT-2/PT-2S
+ZEZNANIE O WYSOKOŚCI PODATKU TONAŻOWEGO NALEŻNEGO
+4. Rok
+za rok podatkowy
+└────┴────┴────┴────┘
+Podstawa prawna:
+Art. 12 ust. 2 ustawy z dnia 24 sierpnia 2006 r. o podatku tonażowym (Dz. U. z 2019 r. poz. 31, z późn. zm.), zwanej dalej
+„ustawą”.
+Składający:
+Podatnicy, którzy złożyli oświadczenie o wyborze opodatkowania podatkiem tonażowym, lub przedsiębiorstwo w spadku.
+Termin składania:
+Do dnia 31 stycznia roku następnego po roku podatkowym (art.12 ust. 2 ustawy).
+Miejsce składania:
+Urząd skarbowy, o którym mowa w art.12 ust. 1 w związku z art. 9 ust. 2 ustawy, zwany dalej „urzędem skarbowym”.
+A. MIEJSCE I CEL SKŁADANIA ZEZNANIA
+5. Urząd skarbowy, do którego jest adresowane zeznanie
+6. Cel złożenia formularza (zaznaczyć właściwy kwadrat):
+❑ 1. złożenie zeznania
+7. Rodzaj korekty (zaznaczyć właściwy kwadrat):
+❑ 2. korekta zeznania
+❑ 1. korekta zeznania, o której mowa w art. 81 Ordynacji podatkowej
+❑ 2. korekta zeznania, o której mowa w art. 81b § 1a Ordynacji podatkowej
+2)
+3)
+Ordynacji podatkowej
+B. DANE PODATNIKA
+* - dotyczy podatnika niebędącego osobą fizyczną
+** - dotyczy podatnika będącego osobą fizyczną
+B.1. DANE IDENTYFIKACYJNE
+8. Rodzaj podatnika (zaznaczyć właściwy kwadrat):
+ 1. podatnik niebędący osobą fizyczną
+4)
+ 2. osoba fizyczna
+9. Nazwa pełna * / Nazwisko, pierwsze imię, data urodzenia **
+B.2. ADRES SIEDZIBY * / ADRES ZAMIESZKANIA **
+10. Kraj
+11. Województwo
+13. Gmina
+14. Ulica
+17. Miejscowość
+12. Powiat
+15. Nr domu
+16. Nr lokalu
+18. Kod pocztowy
+C. USTALENIE PODSTAWY OPODATKOWANIA
+zł,
+Dochód z działalności, o której mowa w art. 3 ust. 1 i 2 ustawy
+19.
+Podstawa obliczenia podatku (po zaokrągleniu do pełnych złotych)
+20.
+gr
+,
+zł
+D. OBLICZENIE NALEŻNEGO PODATKU
+zł,
+Obliczony podatek - zgodnie z art. 5 ustawy
+21.
+Podatek należny (po zaokrągleniu do pełnych złotych)
+22.
+gr
+,
+zł
+PT-2/PT-2S
+(2)
+1/2
+POLTAX
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY. WYPEŁNIAĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM
+KOLOREM.
+E. PODATEK NALEŻNY ZA KAŻDY MIESIĄC ROKU PODATKOWEGO
+Miesiące
+I
+II
+23.
+III
+24.
+IV
+25.
+V
+26.
+VI
+27.
+28.
+Podatek należny
+zł
+Miesiące
+zł
+VII
+zł
+VIII
+29.
+zł
+zł
+IX
+30.
+zł
+zł
+X
+31.
+zł
+zł
+XII
+XI
+32.
+zł
+33.
+zł
+34.
+zł
+Podatek należny
+zł
+zł
+zł
+zł
+zł
+Razem
+zł
+35.
+Suma kwot z poz. od 23 do 34.
+zł
+zł
+zł
+zł
+zł
+zł
+F. RÓŻNICA POMIĘDZY PODATKIEM NALEŻNYM A SUMĄ PODATKU NALEŻNEGO ZA
+KAŻDY MIESIĄC ROKU PODATKOWEGO
+zł
+Różnica pomiędzy podatkiem należnym a sumą podatku należnego za każdy miesiąc roku podatkowego
+36.
+Od kwoty z poz. 22 należy odjąć kwotę z poz. 35. Jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+Różnica pomiędzy sumą podatku należnego za każdy miesiąc roku podatkowego a podatkiem należnym
+37.
+Od kwoty z poz. 35 należy odjąć kwotę z poz. 22. Jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+G. PODATEK DO ZAPŁATY / NADPŁATA
+zł
+Suma podatku wpłaconego przez podatnika w trakcie roku podatkowego
+38.
+Podatek do zapłaty
+39.
+Od kwoty z poz. 22 należy odjąć kwotę z poz. 38. Jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+Nadpłata
+40.
+Od kwoty z poz. 38 należy odjąć kwotę z poz. 22. Jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+H. INNE ZOBOWIĄZANIA PODATKOWE
+zł
+Przychód, o którym mowa w art. 8 ust. 1 ustawy
+41.
+Podatek obliczony od przychodu z poz. 41 zgodnie z art. 8 ustawy
+42.
+I. PODPIS OSÓB ODPOWIEDZIALNYCH
+43. Imię i nazwisko osoby odpowiedzialnej za obliczenie podatku
+44. Podpisy osoby lub osób uprawnionych, zgodnie z obowiązującymi przepisami lub nadanym statutem, do zarządzania jednostką lub imię
+i nazwisko oraz podpis zarządcy sukcesyjnego albo innej osoby uprawnionej do podpisywania zeznania w imieniu przedsiębiorstwa w spadku
+45. Data wypełnienia zeznania (dzień - miesiąc - rok)
+46. Podpis i telefon osoby wymienionej w poz. 43
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+Objaśnienia
+1) W przypadku przedsiębiorstwa w spadku należy wpisać identyfikator podatkowy NIP zmarłego przedsiębiorcy.
+2) Ilekroć jest mowa o Ordynacji podatkowej, oznacza to ustawę z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2019 r. poz. 900, z późn. zm.).
+3) W przypadku zaznaczenia w poz. 7 kwadratu nr 2 korektę składa się wraz z uzasadnieniem przyczyny korekty.
+4) W przypadku przedsiębiorstwa w spadku wpisuje się nazwisko, pierwsze imię i datę urodzenia zmarłego przedsiębiorcy i nie wypełnia się poz. 10–18.
+Pouczenia
+W przypadku niewpłacenia w obowiązującym terminie należności wynikających z poz. 23–34, 39 i 42 lub wpłacenia ich w niepełnej wysokości niniejsze zeznanie
+stanowi podstawę do wystawienia tytułu wykonawczego, zgodnie z art. 3a § 1 pkt 1 ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym
+w administracji (Dz. U. z 2019 r. poz.1438, z późn. zm.).
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie podatku na uszczuplenie grozi odpowiedzialność przewidziana w Kodeksie karnym skarbowym.
+PT-2/PT-2S
+(2)
+2/2
+zł

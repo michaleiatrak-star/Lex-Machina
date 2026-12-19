@@ -1,5 +1,5 @@
 756ed5637a935dba85795a39c4d64fb57634c3636ae0c96a8a4386991d9904d6  ./PORTABILITY-MANIFEST.md
-177c07c0108236bbb73a13a9dd4ed049272dfc47e3ab84fd7b0c0a36c1816032  ./SKILL.md
+7c244b3c400b4425d571d126a4d801a727cbea25f44021f33313df57f0f62bea  ./SKILL.md
 c73017a349237cb8f10084fecb4ee8f0de64f2cdc336ddec94c7d29b90409f92  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
 9b201bdee10ad476a9f11e86b9eec2b6c074e8dc7bc0f7dad6fedc976a3d61e8  ./krajowe/analiza-sadowa-v6/PRAWO-PL.md
@@ -22,6 +22,18 @@ be140b8e0c5cb5ab3988999c7393615044db8dcc062493f9733abb7200cd208c  ./krajowe/anal
 e54a3d79fbc1cc3fd3412debcf5d4dc49378a2dac74f1851011c171755db7923  ./krajowe/shared/PRAWO-PL-DOWODY.md
 f3bbe0a6fe157a1f20804b6a563b1cde8b4de690a96a16a51569c68addbcd490  ./krajowe/shared/PRAWO-PL-WALIDACJA.md
 876db9033a2166b4648a4255288c970ad4b4c7050d7a9c3d804591f1d49785c3  ./krajowe/shared/PRAWO-PL-ZRODLA.md
-601965a6ba6fd762d0e2a5fa3f67dd88d92989828210766a6453936b14541f69  ./krajowe/wzory-urzedowe/WZORY-URZEDOWE.md
+418d31bfd6f271c0edcce92cfbfb9aa20cd928910cc7f0eae652fec7b0517a58  ./krajowe/wzory-urzedowe/WZORY-URZEDOWE.md
 84290037970cb3cde44c3c098e5f15dd148a5a0fe1a6b6b09a3f6d5557cad373  ./krajowe/wzory-urzedowe/rejestr/DU.json
-6d3a1de10ade53c342805bf1265667a8f967dbde02c24c44d211a8e042a574d5  ./references/CHANGELOG.md
+d496203ea8a76a2a03e8e381e7e32fdea55fe7a855f7fa803a24bb550d9f2cb5  ./references/CHANGELOG.md
+91d1ac290648c0c6fa3ddf92d35312696234602ae7b2a1b1e7731dd552fec3d1  ./krajowe/wzory-urzedowe/indeks-BIZNES.md
+a60a2fd553b3c5c030b18ac2af1a84d99a04a1d30d123cffd7a6b7c7f82ff9ee  ./krajowe/wzory-urzedowe/indeks-EJUSTICE.md
+a9daa1348db5bb1157dc84a8f141345736b48809b464b43ac125d8af14392019  ./krajowe/wzory-urzedowe/indeks-KAS.md
+8fdca4264fcea195ae63eea49224b17a04a8181ce5ba5754dfed34f435ce8906  ./krajowe/wzory-urzedowe/indeks-KRUS.md
+762804372b48284297dd7c871205c2a061e721ca41565ac36cd3269bef9f09af  ./krajowe/wzory-urzedowe/indeks-MS.md
+8d1ff484e74cdcb397279d42fa0fc6efb426fba4ade64cef2994e9bd4653e31e  ./krajowe/wzory-urzedowe/indeks-ZUS.md
+92a0ad3c65f8f42babbc24c51816f36180db0b5551b14a4fab44565a259ca9a5  ./krajowe/wzory-urzedowe/rejestr/BIZNES.json
+93063c6e75c6d67767786434261294e5b9fcb36b4a9a7dad8bff561fa5183d83  ./krajowe/wzory-urzedowe/rejestr/EJUSTICE.json
+080b1c63b2faacc8be87bb040b41e196ddb83eaa931409c516c1edd00f0afc56  ./krajowe/wzory-urzedowe/rejestr/KAS.json
+4d6b65fcaf4bd7657fdefd486bc0b6b734bdd908b9ff482da952ead9ac07fac4  ./krajowe/wzory-urzedowe/rejestr/KRUS.json
+cc05ec14da3e64ca3ec51349b068131edcf713c6ca1b29d3fce2037a3ca4db3d  ./krajowe/wzory-urzedowe/rejestr/MS.json
+754bd8c5b1d0995b05e2d825c1d869da4928ff1de41ac645d96e5ec36e24f6f6  ./krajowe/wzory-urzedowe/rejestr/ZUS.json

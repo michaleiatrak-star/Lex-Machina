@@ -1,0 +1,99 @@
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+1. Identyfikator podatkowy NIP/numer PESEL (niepotrzebne skreślić)1)
+2. Nr dokumentu
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+ZIR-2
+ZAŁĄCZNIK DO INFORMACJI O GRUNTACH
+- DANE O PRZEDMIOTACH OPODATKOWANIA
+ZWOLNIONYCH Z OPODATKOWANIA
+3. Nr załącznika
+└────┴────┴────┘
+A. DANE PODATNIKA WSKAZANEGO W CZĘŚCI C.1 INFORMACJI IR-1
+4. Nazwisko
+5. Pierwsze imię
+B. DANE O POSZCZEGÓLNYCH PRZEDMIOTACH OPODATKOWANIA ZWOLNIONYCH Z OPODATKOWANIA
+Lp.
+Położenie (adres, w tym dzielnica)
+Nr księgi wieczystej
+(zbioru dokumentów)
+Nr obrębu
+(arkusza
+mapy)2)
+Nr działki
+Powierzchnia
+w ha3)
+Rodzaj
+użytku
+Klasa użytku
+Podstawa prawna zwolnienia4)
+a
+b
+c
+d
+e
+f
+g
+h
+1
+2
+3
+4
+5
+6
+7
+8
+1)
+2)
+3)
+4)
+Numer PESEL wpisują podatnicy będący osobami fizycznymi objętymi rejestrem PESEL, nieprowadzący działalności gospodarczej lub niebędący zarejestrowanymi podatnikami podatku od towarów i usług.
+Identyfikator podatkowy NIP wpisują pozostali podatnicy.
+Numer obrębu należy podać wraz z numerem arkusza mapy ewidencyjnej w przypadku, gdy działki numerowane są w ramach arkusza mapy.
+Należy podać z dokładnością do czterech miejsc po przecinku.
+Należy podać jednostkę redakcyjną z ustawy lub uchwały rady gminy.
+ZIR-2(1)
+1/2
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Położenie (adres, w tym dzielnica)
+Nr księgi wieczystej
+(zbioru dokumentów)
+Nr obrębu
+(arkusza
+mapy)2)
+Nr działki
+Powierzchnia gruntów
+w ha3)
+Rodzaj
+użytku
+Klasa użytku
+Podstawa prawna zwolnienia4)
+a
+b
+c
+d
+e
+f
+g
+h
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+ZIR-2(1)
+2/2

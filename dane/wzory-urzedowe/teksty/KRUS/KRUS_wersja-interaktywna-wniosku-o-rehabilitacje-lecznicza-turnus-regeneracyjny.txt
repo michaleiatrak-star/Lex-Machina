@@ -1,0 +1,128 @@
+(pieczęć podmiotu wykonującego działalność leczniczą)
+
+WNIOSEK O REHABILITACJĘ LECZNICZĄ / TURNUS REGENERACYJNY*
+I. Dane osobowe:
+Nazwisko i imię
+ FORMTEXT
+PESEL**
+ FORMTEXT
+Adres zamieszkania
+ FORMTEXT
+
+ FORMTEXT
+
+
+ FORMTEXT
+
+(ulica, nr domu i mieszkania)
+(kod pocztowy)
+(miejscowość)
+Dotyczy dzieci
+Nazwisko i imię prawnego opiekuna dziecka
+ FORMTEXT
+PESEL**
+ FORMTEXT
+II. Wywiad (główne dolegliwości, początek i przebieg choroby, dotychczasowe leczenie)
+ FORMTEXT
+ FORMTEXT
+ FORMTEXT
+ FORMTEXT
+III. Badanie przedmiotowe: waga
+ FORMTEXT
+wzrost
+ FORMTEXT
+RR
+ FORMTEXT
+/
+ FORMTEXT
+tętno
+ FORMTEXT
+/ min
+Skóra i węzły chłonne obwodowe:
+ FORMTEXT
+Układ oddechowy z oceną wydolności:
+ FORMTEXT
+ FORMTEXT
+Układ krążenia z oceną wydolności wg NYHA:
+ FORMTEXT
+ FORMTEXT
+Układ trawienny:
+ FORMTEXT
+ FORMTEXT
+Układ moczowo-płciowy z oceną wydolności nerek:
+
+ FORMTEXT
+ FORMTEXT
+Układ ruchu:
+ FORMTEXT
+ FORMTEXT
+Zdolność do samoobsługi:   FORMCHECKBOX  TAK FORMCHECKBOX  NIE
+Ocena sprawności ruchowej:
+
+ FORMCHECKBOX  poruszający się samodzielnie FORMCHECKBOX  poruszający się przy pomocy
+ FORMTEXT
+
+(określić rodzaj niezbędnej pomocy)
+Układ nerwowy, narządy zmysłu:
+ FORMTEXT
+ FORMTEXT
+
+Rozpoznanie: choroba zasadnicza będąca podstawą wystawienia wniosku (w języku polskim) wg ICD-10
+ FORMTEXT
+ FORMTEXT
+ FORMTEXT
+ FORMTEXT
+ FORMTEXT
+
+Choroby współistniejące:
+ FORMTEXT
+wg ICD-10
+ FORMTEXT
+ FORMTEXT
+ FORMTEXT
+ FORMTEXT
+wg ICD-10
+ FORMTEXT
+ FORMTEXT
+ FORMTEXT
+IV. Aktualne wyniki badań – laboratoryjnych, diagnostycznych, konsultacji specjalistycznych (w przypadku leczenia poszpitalnego dołączyć kopię karty informacyjnej ze szpitala)
+ FORMTEXT
+ FORMTEXT
+ FORMTEXT
+ FORMTEXT
+ FORMTEXT
+ FORMTEXT
+ FORMTEXT
+V. Uzasadnienie celowości przeprowadzenia rehabilitacji leczniczej (czy istnieje rokowanie zapobieżenia powstaniu niezdolności do pracy w gospodarstwie rolnym lub odzyskania zdolności do pracy w gospodarstwie rolnym – nie dotyczy rehabilitacji leczniczej osób uprawnionych do emerytury rolniczej i turnusów regeneracyjnych)
+ FORMTEXT
+ FORMTEXT
+ FORMTEXT
+
+ FORMTEXT
+
+(miejscowość i data)
+
+(podpis lekarza i czytelna pieczęć z numerem prawa wykonywania zawodu)
+VI. Weryfikacja lekarza regionalnego inspektora orzecznictwa lekarskiego Kasy Rolniczego Ubezpieczenia Społecznego:
+Rehabilitacja lecznicza / turnus regeneracyjny* po raz
+ FORMTEXT
+Opinia o celowości odbycia rehabilitacji (wskazania, przeciwwskazania, rokowanie co do zapobieżenia powstaniu niezdolności do pracy w gospodarstwie rolnym lub odzyskania zdolności do pracy w gospodarstwie rolnym – nie dotyczy turnusów rehabilitacyjnych dla osób uprawnionych do emerytury rolniczej i turnusów regeneracyjnych):
+ FORMTEXT
+ FORMTEXT
+ FORMTEXT
+VII. Kwalifikacja lekarza regionalnego inspektora orzecznictwa lekarskiego Kasy Rolniczego Ubezpieczenia Społecznego:
+Skierowanie do
+ FORMTEXT
+Uzasadnienie:
+
+ FORMTEXT
+ FORMTEXT
+ FORMTEXT
+ FORMTEXT
+
+(miejscowość i data)
+
+(podpis i czytelna pieczęć lekarza regionalnego inspektora orzecznictwa lekarskiego
+Kasy Rolniczego Ubezpieczenia Społecznego)
+* Niepotrzebne skreślić.
+** Należy wpisać numer PESEL, a jeżeli go nie nadano, należy wpisać serię i numer dowodu osobistego lub paszportu.

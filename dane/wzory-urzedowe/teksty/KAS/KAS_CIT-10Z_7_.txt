@@ -1,0 +1,739 @@
+POLTAX
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+2. Nr dokumentu
+1. Identyfikator podatkowy NIP płatnika
+3. Status
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+CIT-10Z
+Deklaracja o wysokości pobranego przez płatnika zryczałtowanego podatku dochodowego od osób
+prawnych, od dochodów (przychodów) osiągniętych przez podatników niemających siedziby lub zarządu
+na terytorium Rzeczypospolitej Polskiej
+za okres
+4. Od (dzień - miesiąc - rok)
+5. Do (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+Podstawa prawna:
+Art. 26a ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych, zwanej dalej ”ustawą”.
+Składający:
+Płatnicy wymienieni w art. 26 ust. 1 ustawy, którzy pobrali zryczałtowany podatek od podatników wymienionych w art. 3 ust. 2 ustawy,
+niemających siedziby lub zarządu na terytorium Rzeczypospolitej Polskiej.
+Termin składania:
+Miejsce składania:
+Do końca pierwszego miesiąca roku następującego po roku podatkowym, w którym powstał obowiązek zapłaty podatku - art. 26a ustawy.
+Urząd skarbowy.
+A. Miejsce i cel składania formularza
+6. Urząd skarbowy, do którego jest adresowana deklaracja
+Lubelski Urząd Skarbowy w Lublinie
+7. Cel złożenia formularza (zaznaczyć właściwy kwadrat):
+❑ 1. złożenie deklaracji ❑ 2. korekta deklaracji
+8. Rodzaj korekty (zaznaczyć właściwy kwadrat):
+❑ 1. korekta deklaracji, o której mowa w art. 81 Ordynacji podatkowej
+❑ 2. korekta deklaracji, o której mowa w art. 81b § 1a Ordynacji podatkowej
+1)
+2)
+B. Tytuły wypłat należności
+Tytuł wypłaty (zaznaczyć właściwy kwadrat):
+❑ przychody (wypłaty) z tytułów, o których mowa w art. 7b ust. 1 pkt 3-6 ustawy, w związku z art. 26 ust. 1m ustawy
+10. ❑ przychody (wypłaty) z tytułów, o których mowa w art. 21 ust. 1 ustawy
+11. ❑ dywidendy oraz dochody (przychody) z udziału w zyskach osób prawnych, o których mowa w art. 22 ust. 1 ustawy
+9.
+C. Dane płatnika
+* - dotyczy płatnika niebędącego osobą fizyczną
+** - dotyczy płatnika będącego osobą fizyczną
+C.1. Dane identyfikacyjne
+12. Rodzaj płatnika (zaznaczyć właściwy kwadrat):
+❑
+1. płatnik niebędący osobą fizyczną
+13. Nazwa pełna * / Nazwisko, pierwsze imię, data urodzenia **
+❑ 2. osoba fizyczna
+C.2. Adres siedziby * / Adres zamieszkania **
+14. Kraj
+17. Gmina
+21. Miejscowość
+15. Województwo
+18. Ulica
+16. Powiat
+19. Nr domu
+20. Nr lokalu
+22. Kod pocztowy
+23. Inne niezbędne oznaczenia
+CIT-10Z(7) 1/4
+POLTAX
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+D. Zobowiązanie podatkowe z tytułu wypłat, o których mowa w art. 21 ust. 1 oraz w art. 7b ust. 1 pkt 3-6 ustawy
+Część D wypełnia się, jeżeli zaznaczono kwadrat w poz. 9 lub 10. Wysokość wypłat i pobranego podatku podaje się po zaokrągleniu do pełnych złotych.
+D.1. Dochód i pobrany podatek w roku podatkowym
+- suma wypłat i pobranego podatku łącznie w roku podatkowym
+Symbol
+99
+11
+Wysokość dochodu podlegającego
+opodatkowaniu
+24.
+Należność z tytułu
+zysków kapitałowych, o których mowa w art. 7b ust. 1 pkt 3-6 ustawy, wypłacanych na rzecz
+podmiotu mającego siedzibę lub zarząd na terytorium lub w kraju stosującym szkodliwą
+konkurencję podatkową
+Wysokość pobranego
+podatku
+25.
+zł
+26.
+odsetek - art. 21 ust. 1 pkt 1 ustawy
+zł
+27.
+zł
+w tym wysokość podatku pobranego na podstawie art. 26 ust. 2e ustawy3)
+zł
+28.
+zł
+12
+29.
+praw autorskich i pozostałych tytułów wymienionych w art. 21 ust. 1 pkt 1 ustawy
+30.
+zł
+w tym wysokość podatku pobranego na podstawie art. 26 ust. 2e ustawy3)
+17
+98
+8
+8
+zł
+31.
+działalności widowiskowej, rozrywkowej lub sportowej - art. 21 ust. 1 pkt 2 ustawy
+32.
+świadczeń: doradczych, księgowych, badania rynku, usług prawnych, usług reklamowych,
+zarządzania i kontroli, przetwarzania danych, usług rekrutacji pracowników i pozyskiwania
+personelu, gwarancji i poręczeń oraz świadczeń o podobnym charakterze - art. 21 ust. 1 pkt 2a
+ustawy
+opłat za wywóz ładunków i pasażerów przyjętych do przewozu w portach polskich przez
+zagraniczne przedsiębiorstwa morskiej żeglugi handlowej - art. 21 ust. 1 pkt 3 ustawy
+34.
+świadczeń w zakresie żeglugi powietrznej - art. 21 ust. 1 pkt 4 ustawy
+38.
+ł
+zł
+33.
+zł
+zł
+35.
+zł
+36.
+zł
+37.
+zł
+zł
+39.
+zł
+Razem wysokość dochodu podlegającego opodatkowaniu - poz. 40
+Suma kwot z poz. 24, 26, 29, 32, 34, 36 i 38.
+Razem wysokość pobranego podatku - poz. 41
+Suma kwot z poz. 25, 27, 30, 33, 35, 37 i 39.
+40.
+zł
+41.
+zł
+zł
+D.2. Dochód i pobrany podatek w poszczególnych miesiącach
+zł
+- suma wypłat i pobranego podatku w poszczególnych miesiącach
+Miesiące4)
+Wysokość dochodu
+podlegającego
+opodatkowaniu
+1
+2
+42.
+43.
+48.
+Wysokość
+wynagrodzenia 5)
+54.
+Należny podatek
+do wpłaty do urzędu
+skarbowego6)
+Miesiące4)
+Wysokość dochodu
+podlegającego
+opodatkowaniu
+Wysokość pobranego
+podatku
+60.
+Wysokość
+wynagrodzenia 5)
+78.
+Należny podatek
+do wpłaty do urzędu
+skarbowego6)
+Miesiące4)
+Wysokość dochodu
+podlegającego
+opodatkowaniu
+Wysokość pobranego
+podatku
+84.
+Wysokość
+wynagrodzenia 5)
+102.
+Należny podatek
+do wpłaty do urzędu
+skarbowego6)
+Miesiące4)
+Wysokość dochodu
+podlegającego
+opodatkowaniu
+Wysokość pobranego
+podatku
+108.
+Wysokość
+wynagrodzenia 5)
+126.
+Należny podatek
+do wpłaty do urzędu
+skarbowego6)
+132.
+CIT-10Z
+2/4
+49.
+zł
+zł
+66.
+67.
+72.
+73.
+zł
+zł
+90.
+96.
+97.
+zł
+zł
+114.
+zł
+120.
+zł
+121.
+zł
+zł
+zł
+(7)
+zł
+zł
+zł
+zł
+131.
+zł
+136.
+zł
+zł
+125.
+130.
+135.
+zł
+zł
+zł
+zł
+119.
+124.
+129.
+134.
+zł
+zł
+zł
+Razem
+118.
+123.
+128.
+133.
+zł
+zł
+zł
+23
+117.
+122.
+127.
+zł
+22
+116.
+zł
+113.
+zł
+21
+115.
+zł
+112.
+zł
+20
+zł
+107.
+zł
+111.
+zł
+19
+zł
+106.
+zł
+110.
+zł
+101.
+zł
+105.
+zł
+109.
+95.
+zł
+100.
+zł
+104.
+18
+94.
+zł
+99.
+zł
+103.
+zł
+17
+93.
+zł
+98.
+zł
+zł
+16
+92.
+zł
+zł
+89.
+zł
+15
+91.
+zł
+zł
+88.
+zł
+14
+zł
+83.
+zł
+87.
+zł
+13
+zł
+82.
+zł
+86.
+zł
+77.
+zł
+81.
+zł
+85.
+zł
+76.
+zł
+80.
+71.
+zł
+75.
+zł
+79.
+zł
+12
+70.
+zł
+74.
+zł
+zł
+11
+69.
+zł
+zł
+65.
+zł
+10
+68.
+zł
+zł
+64.
+zł
+9
+zł
+59.
+zł
+63.
+zł
+8
+zł
+58.
+zł
+62.
+zł
+53.
+zł
+57.
+zł
+61.
+zł
+52.
+zł
+56.
+47.
+zł
+51.
+zł
+55.
+6
+46.
+zł
+50.
+zł
+5
+45.
+zł
+7
+4
+44.
+zł
+Wysokość pobranego
+podatku
+3
+zł
+137.
+zł
+zł
+POLTAX
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+E. Zobowiązanie podatkowe z tytułu udziału w zyskach osób prawnych, o których mowa w art. 22 ust. 1 ustawy
+Część E wypełnia się, jeżeli zaznaczono kwadrat w poz. 11. Wysokość wypłat i pobranego podatku podaje się po zaokrągleniu do pełnych złotych.
+E.1. Dochód (przychód) i pobrany podatek w roku podatkowym
+- suma wypłaconych dywidend i innych przychodów (dochodów) oraz pobranego podatku łącznie w roku podatkowym
+Wysokość dochodu podlegającego opodatkowaniu
+138.
+Podatek
+139.
+zł
+zł
+w tym wysokość podatku pobranego na podstawie art. 26 ust. 2e ustawy3)
+140.
+zł
+E.2. Dochód (przychód) i pobrany podatek w poszczególnych miesiącach
+- suma wypłaconych dywidend i innych przychodów (dochodów) z tytułu udziału w zyskach osób prawnych oraz pobranego podatku w poszczególnych
+miesiącach
+Miesiące4)
+Wysokość dochodu
+podlegającego
+opodatkowaniu
+Wysokość
+pobranego podatku
+1
+2
+141.
+Należny podatek
+do wpłaty do urzędu
+skarbowego6)
+Miesiące4)
+Wysokość dochodu
+podlegającego
+opodatkowaniu
+Wysokość
+pobranego podatku
+159.
+Wysokość
+wynagrodzenia 5)
+177.
+Należny podatek
+do wpłaty do urzędu
+skarbowego6)
+Miesiące4)
+Wysokość dochodu
+podlegającego
+opodatkowaniu
+Wysokość
+pobranego podatku
+183.
+Wysokość
+wynagrodzenia 5)
+201.
+Należny podatek
+do wpłaty do urzędu
+skarbowego6)
+Miesiące4)
+Wysokość dochodu
+podlegającego
+opodatkowaniu
+Wysokość
+pobranego podatku
+207.
+Wysokość
+wynagrodzenia 5)
+225.
+Należny podatek
+do wpłaty do urzędu
+skarbowego6)
+231.
+zł
+zł
+165.
+zł
+171.
+zł
+zł
+zł
+189.
+zł
+195.
+zł
+zł
+zł
+213.
+zł
+219.
+zł
+zł
+221.
+zł
+zł
+zł
+zł
+224.
+zł
+229.
+zł
+234.
+zł
+zł
+zł
+zł
+233.
+218.
+223.
+228.
+zł
+232.
+zł
+zł
+227.
+Razem
+217.
+222.
+zł
+226.
+zł
+23
+216.
+zł
+220.
+zł
+22
+215.
+zł
+212.
+zł
+21
+214.
+zł
+211.
+zł
+20
+zł
+206.
+zł
+210.
+zł
+19
+zł
+205.
+zł
+209.
+zł
+200.
+zł
+204.
+zł
+208.
+zł
+199.
+zł
+203.
+194.
+zł
+198.
+zł
+202.
+18
+193.
+zł
+197.
+zł
+17
+192.
+zł
+196.
+zł
+16
+191.
+zł
+188.
+zł
+15
+190.
+zł
+187.
+zł
+14
+zł
+182.
+zł
+186.
+zł
+13
+zł
+181.
+zł
+185.
+zł
+176.
+zł
+180.
+zł
+184.
+zł
+175.
+zł
+179.
+170.
+zł
+174.
+zł
+178.
+12
+169.
+zł
+173.
+zł
+11
+168.
+zł
+172.
+zł
+10
+167.
+zł
+164.
+zł
+9
+166.
+zł
+163.
+zł
+8
+zł
+158.
+zł
+162.
+zł
+7
+zł
+157.
+zł
+161.
+zł
+152.
+zł
+156.
+zł
+160.
+zł
+151.
+zł
+155.
+146.
+zł
+150.
+zł
+6
+145.
+zł
+149.
+154.
+5
+144.
+zł
+148.
+zł
+153.
+4
+143.
+zł
+147.
+Wysokość
+wynagrodzenia 5)
+3
+142.
+zł
+230.
+zł
+235.
+zł
+zł
+236.
+zł
+zł
+F. Informacje uzupełniające
+Rok podatkowy płatnika może nie pokrywać się z rokiem kalendarzowym
+i trwać nie dłużej niż 23 miesiące
+237. Liczba miesięcy składających się na rok podatkowy płatnika
+Liczba podatników, od których pobrano podatek
+238.
+└────┴────┘
+w tym liczba podatników, dla których zastosowano art. 26 ust. 2e ustawy
+239.
+Wysokość wynagrodzenia płatnika uwzględniona w roku bieżącym za lata poprzednie 7)
+240.
+241. Dotyczy okresu od (dzień - miesiąc - rok)7)
+242. Dotyczy okresu do (dzień - miesiąc - rok)7)
+zł
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+CIT-10Z(7) 3/4
+POLTAX
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+G. Osoby reprezentujące płatnika
+243. Imię i nazwisko osoby odpowiedzialnej za podanie wymaganych danych
+244. Imię i nazwisko osoby odpowiedzialnej za obliczenie i pobranie podatku
+245. Podpis osoby / osób uprawnionych lub upoważnionych do reprezentowania płatnika
+246. Data wypełnienia deklaracji (dzień - miesiąc - rok)
+247. Podpis oraz telefon osoby wymienionej w poz. 243
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+H. Dane płatnika do kontaktu
+248. Adres e-mail
+249. Numer telefonu
+Objaśnienia
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+Ilekroć jest mowa o Ordynacji podatkowej, oznacza to ustawę z dnia 29 sierpnia 1997 r. - Ordynacja podatkowa.
+Korekta składana w toku postępowania podatkowego w sprawie unikania opodatkowania; korektę składa się wraz z uzasadnieniem przyczyn korekty.
+Dotyczy podatku od nadwyżki powyżej 2 000 000 zł, o której mowa w art. 26 ust. 2e ustawy.
+W wierszu „Miesiące” - liczby od 1 do 23 oznaczają kolejne miesiące roku podatkowego, w tym również u płatnika, którego rok podatkowy jest inny niż
+kalendarzowy.
+Wynagrodzenie z tytułu terminowego wpłacania podatku dochodowego za poszczególne miesiące, zgodnie z art. 28 Ordynacji podatkowej.
+Od wysokości pobranego podatku za poszczególne miesiące należy odpowiednio odjąć wysokość wynagrodzenia z tytułu terminowego wpłacania podatku.
+Jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+Wypełnić w przypadku, gdy w części D.2. lub E.2. deklaracji składanej za rok bieżący płatnik uwzględnił wynagrodzenie, o którym mowa w art. 28 Ordynacji
+podatkowej, należne za lata poprzednie.
+Pouczenia
+W przypadku niewpłacenia w obowiązującym terminie należności z poz. 60-65, 84-89, 108-113, 132-137, 159-164, 183-188, 207-212 i 231-236 lub wpłacenia ich
+w niepełnej wysokości niniejsza deklaracja stanowi podstawę do wystawienia tytułu wykonawczego zgodnie z przepisami ustawy z dnia 17 czerwca 1966 r.
+o postępowaniu egzekucyjnym w administracji.
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie na uszczuplenie podatku grozi odpowiedzialność przewidziana w Kodeksie karnym skarbowym.
+CIT-10Z
+(7)
+4/4

@@ -1,0 +1,216 @@
+PŁATNIK WYPEŁNIA POLA W WYZNACZONYCH KRATKACH KOMPUTEROWO, NA MASZYNIE LUB RĘCZNIE
+DUŻYMI DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM
+ZAKŁAD UBEZPIECZEŃ
+SPOŁECZNYCH
+
+ZUS RPA
+
+strona:
+
+IMIENNY RAPORT MIESIĘCZNY O PRZYCHODACH UBEZPIECZONEGO/
+OKRESACH PRACY NAUCZYCIELSKIEJ
+
+1
+
+I. DANE ORGANIZACYJNE
+01. Identyfikator raportu (numer / mm / rrrr)
+
+II. DANE IDENTYFIKACYJNE PŁATNIKA SKŁADEK
+01. Numer NIP (wpisać bez kresek)
+
+02. Numer REGON
+
+II. D ANE IDENTYFIKACYJNE
+PŁATNIKA SKŁADEK
+
+03. Numer PESEL 1)
+
+05. Seria i numer dokumentu
+
+04. Rodzaj dokumentu:
+jeśli dowód osobisty, wpisać 1,
+jeśli paszport – 2
+
+06. Nazwa skrócona
+
+07. Nazwisko
+
+08. Imię pierwsze
+
+
+
+09. Data urodzenia (dd / mm / rrrr)
+
+III. A. DANE IDENTYFIKACYJNE OSOBY UBEZPIECZONEJ
+01. Nazwisko
+
+02. Imię pierwsze
+
+03. Typ
+
+04. Identyfikator
+
+05. Kod tytułu ubezpieczenia
+
+III. B. K WOTA PRZYCHODU WYPŁACONEGO W DANYM MIESIĄCU, ALE NALEŻNEGO ZA INNY ROK KALENDARZOWY, KTÓRY STANOWIŁ PODSTAWĘ
+WYMIARU SKŁADEK NA UBEZPIECZENIA EMERYTALNE I RENTOWE
+01. Przychód za rok
+
+02. Kwota
+
+03. Przychód za rok
+
+04. Kwota
+
+05. Przychód za rok
+
+06. Kwota
+
+zł gr
+
+,
+
+zł gr
+
+,
+
+zł gr
+
+,
+
+III. C. K WOTA PRZYCHODU WYPŁACONEGO W DANYM MIESIĄCU, ALE NALEŻNEGO ZA INNY ROK KALENDARZOWY, KTÓRY STANOWIŁ PODSTAWĘ
+WYMIARU SKŁADEK NA UBEZPIECZENIE WYPADKOWE
+01. Przychód za rok
+
+02. Kwota
+
+03. Przychód za rok
+
+04. Kwota
+
+05. Przychód za rok
+
+06. Kwota
+
+zł gr
+
+,
+
+zł gr
+
+,
+
+zł gr
+
+,
+
+III. D. K WOTA PRZYCHODU WYPŁACONEGO W DANYM MIESIĄCU, OBOK WYNAGRODZENIA ZA CZAS NIEZDOLNOŚCI DO PRACY, ZASIŁKU
+CHOROBOWEGO, MACIERZYŃSKIEGO, OPIEKUŃCZEGO, ŚWIADCZENIA REHABILITACYJNEGO, KTÓRY W OKRESIE POBIERANIA TEGO
+WYNAGRODZENIA LUB ZASIŁKU NIE STANOWIŁ PODSTAWY WYMIARU SKŁADEK NA UBEZPIECZENIA EMERYTALNE I RENTOWE
+01. Kwota
+
+zł gr
+
+III. DANE DOTYCZĄCE OSOBY UBEZPIECZONEJ
+
+,
+
+III. E. K WOTA PRZYCHODU WYPŁACONEGO W DANYM MIESIĄCU, OBOK WYNAGRODZENIA ZA CZAS NIEZDOLNOŚCI DO PRACY, ZASIŁKU
+CHOROBOWEGO, MACIERZYŃSKIEGO, OPIEKUŃCZEGO, ŚWIADCZENIA REHABILITACYJNEGO, KTÓRY W OKRESIE POBIERANIA TEGO
+WYNAGRODZENIA LUB ZASIŁKU NIE STANOWIŁ PODSTAWY WYMIARU SKŁADEK NA UBEZPIECZENIA EMERYTALNE I RENTOWE I KTÓRY
+JEST NALEŻNY ZA INNY ROK KALENDARZOWY
+01. Przychód za rok
+
+02. Kwota
+
+03. Przychód za rok
+
+04. Kwota
+
+05. Przychód za rok
+
+06. Kwota
+
+zł gr
+
+,
+
+zł gr
+
+,
+
+zł gr
+
+,
+
+PŁATNIK WYPEŁNIA POLA W WYZNACZONYCH KRATKACH KOMPUTEROWO, NA MASZYNIE LUB RĘCZNIE
+DUŻYMI DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM
+ZAKŁAD UBEZPIECZEŃ
+SPOŁECZNYCH
+
+ZUS RPA
+
+strona:
+
+2
+
+IMIENNY RAPORT MIESIĘCZNY O PRZYCHODACH UBEZPIECZONEGO/
+OKRESACH PRACY NAUCZYCIELSKIEJ
+
+III. F. O KRESY WYKONYWANIA PRACY NAUCZYCIELSKIEJ 2)
+01. Okres od (dd / mm / rrrr)
+
+04. Okres od (dd / mm / rrrr)
+
+–
+–
+
+02. Okres do (dd / mm / rrrr)
+
+03. Wymiar zajęć
+
+05. Okres do (dd / mm / rrrr)
+
+06. Wymiar zajęć
+
+/
+/
+
+III. G. O KRESY WYKONYWANIA PRACY NAUCZYCIELSKIEJ – KARTA NAUCZYCIELA 3)
+01. Okres od (dd / mm / rrrr)
+
+04. Okres od (dd / mm / rrrr)
+
+–
+–
+
+02. Okres do (dd / mm / rrrr)
+
+03. Wymiar zajęć
+
+05. Okres do (dd / mm / rrrr)
+
+06. Wymiar zajęć
+
+/
+/
+
+IV. OŚWIADCZENIE PŁATNIKA SKŁADEK
+01. Data wypełnienia (dd / mm / rrrr)
+
+Oświadczam, że dane zawarte w formularzu są zgodne ze stanem prawnym i faktycznym.
+Jestem świadomy(-ma) odpowiedzialności karnej za zeznanie nieprawdy lub zatajenia prawdy.
+02. Podpis płatnika lub osoby upoważnionej
+
+03. Pieczątka płatnika
+
+1) Numer PESEL podaje się, o ile został nadany.
+2) Okres wykonywania pracy nauczycielskiej w placówkach, o których mowa w art. 2 pkt 1 ustawy z dnia 22 maja 2009 r. o nauczycielskich świadczeniach
+
+kompensacyjnych (Dz. U. z 2026 r. poz. 86).
+
+3) Okresy wykonywania pracy nauczycielskiej w placówkach, o których mowa w art. 1 ustawy z dnia 26 stycznia 1982 r. Karta nauczyciela (Dz. U. z 2024 r.
+
+poz. 986, z późn. zm.).
+
+Skład: Poligrafia ZUS/W-wa; zam. 418/26

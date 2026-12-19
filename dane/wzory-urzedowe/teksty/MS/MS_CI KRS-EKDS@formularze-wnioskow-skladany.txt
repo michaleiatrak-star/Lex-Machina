@@ -1,0 +1,37 @@
+CORS
+Centrum Ogólnopolskich Rejestrów S dowych
+
+Krajowy Rejestr
+S dowy
+
+CI KRS-EKDS
+
+Wniosek o udost pnienie dokumentu
+z
+Elektronicznego Katalogu Dokumentów
+
+WNIOSKUJ CY
+1. Imi i nazwisko / nazwa lub firma
+2. Adres e-mailowy
+
+OKRE LENIE PODMIOTU, KTÓREGO DOKUMENT MA BY UDOST PNIONY
+3. Numer KRS
+4. Firma
+
+OKRE LENIE DOKUMENTU
+5. Rodzaj dokumentu
+
+6. J zyk, w którym dokument został sporz dzony
+
+Instrukcja wypełniania formularza
+• W polu „rodzaj dokumentu” nale y wpisa :.
+•
+•
+
+1. okre lenie dokumentu, np. statut, tekst jednolity umowy spółki, sprawozdanie finansowe, itp,
+2. okre lenie daty zło enia dokumentu w s dzie lub okresu jakiego dotyczy w przypadku sprawozda finansowych,
+3. je li istnieje taka mo liwo , okre lenie sygnatury sprawy, przy której dokument został zło ony w s dzie.
+
+Wnioski nale y składa wraz z dowodem wniesienia opłaty.
+Wniosek nieprawidłowo wypełniony, nieopłacony, wniosek od którego uiszczono opłat w wysoko ci ni szej od nale nej, pozostawia si bez nadania biegu,
+informuj c o tym wnioskodawc .

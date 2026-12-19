@@ -1,0 +1,497 @@
+WZ0-PL-1
+
+WYPEŁNIA DZIAŁ ŚWIADCZEŃ FEDERALNYCH AMBASADY USA:
+PFD:
+
+800#
+
+CLAIM TYPE:
+
+W/E:
+C/N:
+
+FORMULARZ POMOCNICZY DO PODANIA O ŚWIADCZENIA Z AMERYKAŃSKIEGO
+SYSTEMU UBEZPIECZEŃ SPOŁECZNYCH (U.S. SOCIAL SECURITY)
+I. RODZAJ ŚWIADCZENIA, O KTÓRE PAN/PANI SIĘ UBIEGA:
+emerytura
+
+świadczenie dla współmałżonka
+
+renta wdowia
+
+renta inwalidzka
+
+świadczenie dla dziecka
+
+zasiłek pośmiertny
+
+II. DANE DOTYCZĄCE OSOBY UBEZPIECZONEJ (która pracowała w USA) – wypełnia
+każdy wnioskodawca:
+1. Imię i nazwisko:
+
+_____________________________________________________
+
+2. Numer Social Security:
+
+___ ___ ___ - ___ ___ - ___ ___ ___ ___
+
+3. PESEL:
+
+________________________
+
+4. Data urodzenia:
+
+______/_____/________ (miesiąc/dzień/rok)
+
+5. Miejsce urodzenia:
+
+miasto: ____________________ stan lub kraj: ____________________
+
+6. Inne używane imiona i nazwiska (np. nazwisko panieńskie): _________________________________
+7. Kraje obywatelstwa:
+
+_____________________________________________________
+
+ jeśli obywatelstwo USA - numer paszportu amerykańskiego: ________________
+data wydania paszportu amerykańskiego: ______/_____/________ (miesiąc/dzień/rok)
+ jeśli obywatelstwo Polskie - daty pobytów w USA:
+od ____________ do____________
+
+od ____________ do____________
+
+od ____________ do____________
+
+od ____________ do____________
+
+ jeśli stały rezydent USA, proszę podać tzw. „Alien Number”: A_____________________
+8. Dzieci nieletnie lub niepełnosprawne pozostające na utrzymaniu:
+9. Stan cywilny:
+
+żonaty/zamężna
+
+wolny
+
+rodzwiedziony/a
+
+TAK
+
+NIE
+
+wdowiec/wdowa
+
+10. Czy osoba ubezpieczona jest uprawniona do otrzymywania świadczeń emerytalno-rentowych z
+innej instytucji niż Social Security, np. z Polski (ZUS, KRUS), obecnie lub w przyszłości?
+NIE
+TAK, rodzaj świadczenia: ________________________ od: ___/___/_____ (miesiąc/dzień/rok)
+z ZUS
+
+z KRUS
+
+z innej instytucji: _______________________________________
+
+podanie o świadczenie jest w trakcie rozpatrywania
+
+III. DANE DOTYCZĄCE OSOBY UBIEGAJĄCEJ SIĘ O ŚWIADCZENIA
+(Uwaga: jeśli ubiega się Pan/Pani o emeryturę lub rentę inwalidzką za własną pracę w USA, proszę
+od razu przejść do sekcji IV)
+1. Imię i nazwisko:
+
+_____________________________________________________
+
+2. Numer Social Security:
+
+___ ___ ___ - ___ ___ - ___ ___ ___ ___
+
+3. PESEL:
+
+________________________
+
+4. Data urodzenia:
+
+______/_____/________ (miesiąc/dzień/rok)
+
+5. Miejsce urodzenia:
+
+miasto: ____________________ stan lub kraj: ____________________
+
+6. Inne używane imiona i nazwiska (np. nazwisko panieńskie): __________________________________
+7. Kraje obywatelstwa:
+
+_____________________________________________________
+
+ jeśli obywatelstwo USA - numer paszportu amerykańskiego: ________________
+data wydania paszportu amerykańskiego: ______/_____/________ (miesiąc/dzień/rok)
+ jeśli obywatelstwo Polskie - daty pobytów w USA:
+od ____________ do____________
+
+od ____________ do____________
+
+od ____________ do____________
+
+od ____________ do____________
+
+ jeśli stały rezydent USA, proszę podać tzw. „Alien Number”: A_____________________
+8. Dzieci nieletnie lub niepełnosprawne pozostające na utrzymaniu:
+9. Stan cywilny:
+
+żonaty/zamężna
+
+wolny
+
+rodzwiedziony/a
+
+TAK
+
+NIE
+
+wdowiec/wdowa
+
+IV. DANE DOTYCZĄCE MAŁŻEŃSTW OSOBY UBIEGAJĄCEJ SIĘ O ŚWIADCZENIA:
+1. Obecnie trwające lub ostatnie małżeństwo (jeśli brak, proszę wpisać „nie ma”)
+a) Imię i nazwisko małżonka: _______________________________________________
+b) Nazwisko rodowe:
+
+_______________________________________________
+
+c) Numer Social Security:
+
+___ ___ ___ - ___ ___ - ___ ___ ___ ___
+
+d) PESEL:
+
+_______________________________
+
+e) Data urodzenia:
+
+______/_____/________ (miesiąc/dzień/rok)
+
+f) Miejsce urodzenia: miasto:
+
+_________________ stan lub kraj: _____________________
+
+g) Kraje obywatelstwa:
+
+_________________________________
+
+brak
+
+ jeśli obywatelstwo USA - numer paszportu amerykańskiego: ________________
+data wydania paszportu amerykańskiego: ______/_____/________ (miesiąc/dzień/rok)
+ jeśli stały rezydent USA, proszę podać tzw. „Alien Number”: A_________________
+h) Data zawarcia małżeństwa:
+
+WZ0-PL-01
+
+______/_____/________ (miesiąc/dzień/rok)
+
+2
+
+i) Miejsce zawarcia małżeństwa: miasto: __________________ stan lub kraj: _______________
+j)
+
+Małżeństwo trwa nadal
+
+Małżeństwo zakończyło się
+
+Powód ustania małżeństwa:
+
+rozwód
+
+Data ustania małżeństwa:
+
+zgon
+
+unieważnienie
+
+______/_____/________ (miesiąc/dzień/rok)
+
+Miejsce ustania małżeństwa: miasto:________________ stan lub kraj: _________________
+W przypadku rozwodu proszę podać dane dotyczące byłego małżonka:
+Dane nieznane
+
+adres: ______________________________________________
+telefon:_____________________________________________
+
+2. Poprzednie małżeństwo (jeśli brak, proszę wpisać „nie ma”)
+a) Imię i nazwisko małżonka:
+
+_______________________________________________
+
+b) Nazwisko rodowe:
+
+_______________________________________________
+
+c) Numer Social Security:
+
+___ ___ ___ - ___ ___ - ___ ___ ___ ___
+
+d) PESEL:
+
+_______________________________
+
+e) Data urodzenia:
+
+______/_____/________ (miesiąc/dzień/rok)
+
+f) Miejsce urodzenia:
+
+miasto: _______________ stan lub kraj: _______________
+
+g) Kraje obywatelstwa:
+
+_________________________________
+
+brak
+
+ jeśli obywatelstwo USA - numer paszportu amerykańskiego: ________________
+data wydania paszportu amerykańskiego: ______/_____/________ (miesiąc/dzień/rok)
+ jeśli stały rezydent USA, proszę podać tzw. „Alien Number”: A________________
+h) Data zawarcia małżeństwa:
+
+______/_____/________ (miesiąc/dzień/rok)
+
+i) Miejsce zawarcia małżeństwa: miasto: __________________ stan lub kraj: _______________
+j)
+
+Małżeństwo trwa nadal
+
+małżeństwo zakończyło się
+
+Powód ustania małżeństwa:
+
+rozwód
+
+Data ustania małżeństwa:
+
+zgon
+
+unieważnienie
+
+______/_____/________ (miesiąc/dzień/rok)
+
+Miejsce ustania małżeństwa: miasto:________________ stan lub kraj: _________________
+W przypadku rozwodu proszę podać dane dotyczące byłego małżonka:
+Dane nieznane
+
+adres: ___________________________________________
+telefon:___________________________________________
+
+W przypadku większej liczby małżeństw niż dwa, dane na ich temat należy podać w miejscu
+przeznaczonym na UWAGI na końcu formularza.
+
+WZ0-PL-01
+
+3
+
+V. DANE DOTYCZĄCE PRACY OSOBY UBIEGAJĄCEJ SIĘ O ŚWIADCZENIA
+1. Praca własna lub małżonka w kraju innym niż USA, np. w Polsce, obecnie lub w przeszłości?
+TAK
+
+NIE Imię i nazwisko: ________________________ kraje: ______________
+
+2. Praca własna lub małżonka na kolei w USA obecnie lub w przeszłości?
+
+TAK
+
+NIE
+
+3. Zatrudnienie w USA lub w Polsce?
+w roku bieżącym
+
+w zeszłym roku
+
+dwa lata temu
+
+Nie byłem/byłam zatrudniony/a w ciągu ostatnich 3 lat (w tym wypadku proszę przejść od
+razu do punktu 7).
+4. W przypadku pracy w ciągu ostatnich 3 lat proszę podać nazwy i adresy pracodawców:
+a) ostatnie miejsce pracy (nazwa i adres):
+__________________________________________________________________
+zatrudnienie od: ___/___/_____ (miesiąc/dzień/rok) do: ___/___/_____ (miesiąc/dzień/rok)
+praca trwa nadal i zakończy się dnia: ___/___/_____ (miesiąc/dzień/rok)
+a) poprzednie miejsce pracy (nazwa i adres):
+______________________________________________________________________
+zatrudnienie od: ___/___/_____ (miesiąc/dzień/rok) do: ___/___/_____ (miesiąc/dzień/rok)
+5. Czy jest Pan/Pani członkiem zarządu firmy, w której Pan/Pani pracuje?
+
+TAK
+
+NIE
+
+6. Czy udziela Pan/Pani zgody na skontaktowanie się z pracodawcami?
+
+TAK
+
+NIE
+
+W przypadku pracy w USA w roku bieżącym proszę podać przewidywane zarobki: $ _______
+7. Własna działalność gospodarcza?
+w roku bieżącym
+
+w zeszłym roku
+
+dwa lata temu
+
+W przypadku prowadzenia własnej działalności gospodarczej w ciągu ostatnich 3 lat należy
+podać:
+a) rodzaj działalności: ____________________________________________
+b) dochód roczny:
+w okresie:
+
+kwota: ____________________ waluta: ___________
+od ___/___/_____ (miesiąc/dzień/rok) do: ___/___/____ (miesiąc/dzień/rok)
+
+Nie prowadziłem/prowadziłam własnej działalności gospodarczej w ciągu ostatnich 3 lat (w
+tym wypadku proszę przejść od razu do sekcji VI).
+8. Czy obecnie pracuje Pan/i w wymiarze większym niż 45 godzin w miesiącu?
+
+TAK
+
+NIE
+
+9. Czy zarobki wykazane na zestawieniu z Social Security są prawidłowe?
+TAK
+
+NIE
+
+nie posiadam takiego zestawienia
+
+Jeśli NIE, proszę wyjaśnić:
+___________________________________________________________________________
+___________________________________________________________________________
+
+WZ0-PL-01
+
+4
+
+VI. DANE DOTYCZĄCE DZIECI OSOBY UBIEGAJĄCEJ SIĘ O ŚWIADCZENIA
+1. Czy ma Pan/Pani dzieci do 18 roku życia lub do 19 roku życia uczące się w szkole średniej lub
+dzieci pozostające na całkowitym utrzymaniu z uwagi na inwalidztwo?
+TAK
+NIE
+Jeśli “NIE” proszę przejść do sekcji VII. Jeśli „TAK” proszę podać:
+Imię i nazwisko dziecka:
+
+___________________________________
+
+Data urodzenia dziecka :
+
+______/_____/________ (miesiąc/dzień/rok)
+
+Numer Social Security dziecka:
+
+___ ___ ___ - ___ ___ - ___ ___ ___ ___
+
+Imię i nazwisko dziecka:
+
+___________________________________
+
+Data urodzenia dziecka :
+
+______/_____/________ (miesiąc/dzień/rok)
+
+Numer Social Security dziecka:
+
+___ ___ ___ - ___ ___ - ___ ___ ___ ___
+
+Imię i nazwisko dziecka:
+
+___________________________________
+
+Data urodzenia dziecka :
+
+______/_____/________ (miesiąc/dzień/rok)
+
+Numer Social Security dziecka:
+
+___ ___ ___ - ___ ___ - ___ ___ ___ ___
+
+brak
+
+brak
+
+brak
+
+VII. INNE DANE DOTYCZĄCE OSOBY UBIEGAJĄCEJ SIE O ŚWIADCZENIA
+1. Jeśli niniejsze podanie o świadczenia jest składane w imieniu osoby nieletniej lub niezdolnej do
+samodzielnego rozporządzania funduszami, proszę podać imię i nazwisko opiekuna prawnego
+lub przedstawiciela:
+_________________________________________
+Numer Social Security opiekuna: ___ ___ ___ - ___ ___ - ___ ___ ___ ___
+brak
+2. W przypadku podania o rentę inwalidzką proszę podać datę ostatecznej utraty zdolności do
+wykonywania jakiejkolwiek pracy zarobkowej: ______/_____/________ (miesiąc/dzień/rok)
+3. Służba wojskowa własna lub małżonka w USA?
+
+TAK
+
+NIE
+
+Jeśli tak, imię i nazwisko: ____________________________________________________
+Służba w terminie od: ____/____/______ (miesiąc/dzień/rok) do: ____/____/______ (miesiąc/dzień/rok)
+4. Czy kwalifikuje się Pan/Pani do otrzymywania świadczeń za pracę dla amerykańskiej instytucji
+rządowej (federalnej lub stanowej):
+TAK
+NIE
+5. Od kiedy Pan/Pani życzy sobie otrzymywać świadczenia Social Security?
+najwcześniej jak to możliwe, nawet jeśli to oznacza redukcję wysokości świadczeń
+świadczenia niezredukowane, od pełnego wieku emerytalnego (patrz tabelka poniżej)
+od (miesiąc/rok) ______ /_________ z powodu: ____________________________________
+
+WZ0-PL-01
+
+5
+
+VIII. FORMY WYPŁATY ŚWIADCZEŃ
+Prosimy zapoznać się z informacjami poniżej, po czym zakreślić jedną wybraną opcję i podać
+wymagane dane.
+Przelew bezpośrednio na własne konto w USA (trzeba być jego właścicielem lub współwłaścicielem).
+RTN/ABA banku (9 cyfr):
+Numer konta: _________________________________________________
+Rodzaj konta:
+
+czekowe (checking)
+
+oszczędnościowe (savings)
+
+Przelew na własne indywidualne konto dolarowe w banku Pekao SA w systemie amerykańskim.
+Z uwagi na pośrednictwo banku amerykańskiego, przelewy te traktowane są jako przelewy amerykańskie i zapewniają
+większą niezawodność i terminowość wypłat.
+UWAGA: Ta forma wypłaty wiąże się z opłatą bankową w wysokości około $3 + 10 PLN od każdego przelewu.
+
+Pełny numer konta dolarowego (IBAN):
+PL
+
+Standardowy przelew zagraniczny na własne indywidualne lub wspólne konto dolarowe w Pekao
+SA lub w innym banku w Polsce. Ten rodzaj przelewu jest bezpłatny.
+Kod SWIFT do przelewów zagranicznych (należy uzyskać go z banku):
+
+Pełny numer konta dolarowego (IBAN):
+PL
+
+Czek skarbowy (papierowy) wysyłany pocztą zwykłą na adres zamieszkania w Polsce.
+Z uwagi na coraz częstsze problemy z realizacją czeku, długi okres oczekiwania na doręczenie, oraz fakt, że przesyłki nie są
+rejestrowane i czek może ulec zniszczeniu, tej formy wypłaty nie rekomendujemy.
+
+IX. AKTUALNY ADRES ZAMIESZKANIA
+___________________________________________________________________________
+ulica/wieś, numer domu i mieszkania
+
+___________________________________________________________________________
+kod pocztowy
+
+miasto/poczta
+
+Numer telefonu:
+
+________________________
+
+Email:
+
+________________________
+
+X. UWAGI
+
+WZ0-PL-01
+
+6

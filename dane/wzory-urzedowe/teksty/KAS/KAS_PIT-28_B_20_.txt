@@ -1,0 +1,445 @@
+POLTAX
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+1. Identyfikator podatkowy NIP podatnika
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+PIT-28/B
+INFORMACJA O PRZYCHODACH PODATNIKA Z DZIAŁALNOŚCI
+PROWADZONEJ W FORMIE SPÓŁKI (SPÓŁEK)
+2. Rok
+za rok
+└────┴────┴────┴────┘
+Formularz może być składany tylko jako załącznik do zeznania PIT-28 i PIT-28S. Formularz PIT-28/B składa również przedsiębiorstwo w spadku
+w związku z działalnością prowadzoną w formie spółki cywilnej.
+A. DANE IDENTYFIKACYJNE PODATNIKA
+4. Pierwsze imię
+3. Nazwisko
+5. Data urodzenia (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+B. INFORMACJA O ZAŁĄCZNIKACH
+6. Ogólna liczba składanych załączników PIT-28/B
+└────┴────┘
+C. DANE DOTYCZĄCE DZIAŁALNOŚCI PROWADZONEJ W FORMIE SPÓŁKI (SPÓŁEK)
+C.1. DANE DOTYCZĄCE SPÓŁKI I DANE DOTYCZĄCE PRZYCHODÓW SPÓŁKI (1)
+7. Nazwa pełna spółki
+8. Identyfikator podatkowy NIP spółki
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+Udział podatnika w przychodach spółki
+9.
+Przychód spółki
+10.
+%
+,
+zł,
+gr
+w tym objęty ryczałtem według stawki:
+3%1)
+5,5%1)
+11.
+1
+8,5%1)
+12.
+zł,
+13.
+zł,
+gr
+20.
+10%1)
+14.
+zł,
+gr
+21.
+12%1)
+15.
+zł,
+gr
+22.
+zł,
+gr
+zł,
+gr
+Przychód przypadający na podatnika2)
+zł,
+gr
+27.
+zł,
+gr
+19.
+zł,
+gr
+26.
+zł,
+gr
+17%1)
+18.
+zł,
+gr
+25.
+zł,
+gr
+15%1)
+17.
+zł,
+gr
+24.
+zł,
+gr
+14%1)
+16.
+zł,
+gr
+23.
+2
+12,5%1)
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+28.
+gr
+29.
+w tym objęty ryczałtem według stawki:
+3%1), 2)
+5,5%1), 2)
+30.
+1
+31.
+zł,
+zł,
+zł,
+gr
+46.
+zł,
+gr
+17%1), 2)
+38.
+zł,
+gr
+45.
+zł,
+gr
+15%1), 2)
+37.
+zł,
+gr
+44.
+zł,
+gr
+14%1), 2)
+36.
+zł,
+gr
+43.
+zł,
+gr
+35.
+zł,
+gr
+42.
+gr
+12,5%1), 2)
+34.
+zł,
+gr
+41.
+gr
+12%1), 2)
+33.
+zł,
+gr
+40.
+zł,
+10%1), 2)
+32.
+zł,
+gr
+39.
+2
+8,5%1), 2)
+zł,
+gr
+zł,
+gr
+zł,
+gr
+47.
+gr
+C.2. DANE DOTYCZĄCE SPÓŁKI I DANE DOTYCZĄCE PRZYCHODÓW SPÓŁKI (2)
+7. Nazwa pełna spółki
+8. Identyfikator podatkowy NIP spółki
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+Udział podatnika w przychodach spółki
+9.
+Przychód spółki
+10.
+%
+,
+zł,
+gr
+w tym objęty ryczałtem według stawki:
+3%1)
+5,5%1)
+11.
+1
+12.
+zł,
+gr
+zł,
+gr
+gr
+gr
+gr
+gr
+19.
+zł,
+gr
+26.
+zł,
+17%1)
+18.
+zł,
+gr
+25.
+zł,
+15%1)
+17.
+zł,
+gr
+24.
+zł,
+14%1)
+16.
+zł,
+gr
+23.
+zł,
+12,5%1)
+15.
+zł,
+gr
+22.
+Przychód przypadający na podatnika2)
+12%1)
+14.
+zł,
+gr
+21.
+zł,
+10%1)
+13.
+zł,
+gr
+20.
+2
+8,5%1)
+gr
+27.
+zł,
+29.
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+28.
+zł,
+gr
+PIT-28/B(20) 1/2
+POLTAX
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+w tym objęty ryczałtem według stawki:
+3%1), 2)
+5,5%1), 2)
+30.
+1
+zł,
+gr
+46.
+zł,
+gr
+38.
+zł,
+gr
+45.
+zł,
+gr
+17%1), 2)
+37.
+zł,
+gr
+44.
+zł,
+gr
+15%1), 2)
+36.
+zł,
+gr
+43.
+zł,
+gr
+14%1), 2)
+35.
+zł,
+gr
+42.
+zł,
+gr
+12,5%1), 2)
+34.
+zł,
+gr
+41.
+zł,
+gr
+12%1), 2)
+33.
+zł,
+gr
+40.
+zł,
+10%1), 2)
+32.
+zł,
+gr
+39.
+2
+8,5%1), 2)
+31.
+zł,
+gr
+zł,
+gr
+zł,
+gr
+47.
+gr
+D. RAZEM PRZYCHODY Z DZIAŁALNOŚCI PROWADZONEJ W FORMIE SPÓŁKI (SPÓŁEK)
+OBJĘTE RYCZAŁTEM WEDŁUG POSZCZEGÓLNYCH STAWEK Kwoty wynikające z części D należy
+przenieść odpowiednio do części D zeznania PIT-28 albo do części C zeznania PIT-28S3).
+3%1)
+zł,
+5,5%1)
+48.
+1
+49.
+,
+Suma kwot
+z poz. 30.
+57.
+2
+zł,
+gr
+,
+Suma kwot
+z poz. 39.
+8,5%1)
+zł,
+gr
+50.
+,
+Suma kwot
+z poz. 31.
+58.
+,
+Suma kwot
+z poz. 40.
+10%1)
+zł,
+gr
+51.
+,
+Suma kwot
+z poz. 32.
+59.
+,
+Suma kwot
+z poz. 41.
+12%1)
+zł,
+gr
+52.
+,
+Suma kwot
+z poz. 33.
+60.
+,
+Suma kwot
+z poz. 42.
+12,5%1)
+zł,
+gr
+53.
+,
+Suma kwot
+z poz. 34.
+61.
+,
+Suma kwot
+z poz. 43.
+14%1)
+zł,
+gr
+54.
+,
+Suma kwot
+z poz. 35.
+62.
+,
+Suma kwot
+z poz. 44.
+15%1)
+zł,
+gr
+55.
+,
+Suma kwot
+z poz. 36.
+63.
+,
+Suma kwot
+z poz. 45.
+17%1)
+zł,
+gr
+gr
+56.
+,
+Suma kwot
+z poz. 37.
+64.
+,
+Suma kwot
+z poz. 46.
+,
+Suma kwot
+z poz. 38.
+65.
+,
+Suma kwot
+z poz. 47.
+E. INFORMACJA O OKRESIE ZAWIESZENIA DZIAŁALNOŚCI GOSPODARCZEJ
+PROWADZONEJ W FORMIE SPÓŁKI (SPÓŁEK) W ROKU PODATKOWYM Wypełnia wspólnik spółki
+jawnej, jeżeli spółka zawiesiła wykonywanie działalności gospodarczej (należy wskazać pełną nazwę spółki, identyfikator podatkowy NIP spółki
+oraz okresy zawieszenia wykonywania działalności gospodarczej w roku podatkowym) 4).
+66.
+Objaśnienia
+1)
+2)
+3)
+4)
+Przychody objęte ryczałtem według stawki określonej na podstawie art. 17 ustawy z dnia 20 listopada 1998 r. o zryczałtowanym podatku dochodowym od niektórych
+przychodów osiąganych przez osoby fizyczne (Dz. U. z 2022 r. poz. 2540, z późn. zm.) należy wpisać w odpowiedniej pozycji wiersza 2.
+Podatnik nie wykazuje przypadających na niego przychodów zwolnionych na podstawie art. 21 ust. 1 pkt 152-154 ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od
+osób fizycznych (Dz. U. z 2022 r. poz. 2647, z późn. zm.).
+Jeżeli podatnik składa więcej niż jeden załącznik PIT-28/B, część D wypełnia na jednym załączniku, z tym że w części D sumuje odpowiednie kwoty ze wszystkich
+załączników.
+Jeżeli podatnik jest wspólnikiem kilku spółek, informacje dotyczące wszystkich spółek może wykazać w jednym załączniku lub w kolejnych składanych załącznikach
+PIT-28/B.
+PIT-28/B(20) 2/2

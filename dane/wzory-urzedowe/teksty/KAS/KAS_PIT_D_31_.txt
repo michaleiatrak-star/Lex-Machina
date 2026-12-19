@@ -1,0 +1,189 @@
+1. Identyfikator podatkowy NIP / numer PESEL podatnika (skreśl ten, którego nie wskazujesz)
+2. Identyfikator podatkowy NIP / numer PESEL małżonka (skreśl ten, którego nie wskazujesz)
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+PIT/D
+Informacja o odliczeniu wydatków mieszkaniowych
+za rok podatkowy
+3. Rok
+└────┴────┴────┴────┘
+PIT/D jest załącznikiem do zeznań: PIT-28, PIT-36 i PIT-37.
+Małżonkowie, bez względu na sposób rozliczenia podatku (indywidualnie albo wspólnie), wypełniają jeden załącznik PIT/D, w którym wpisują dane identyfikacyjne
+obojga. Nie dotyczy to małżonków, wobec których orzeczono separację.
+Informacje jak wypełnić załącznik znajdziesz na stronie: www.podatki.gov.pl.
+W formularzu wypełnij pola jasne. Wypełnij je czytelnie, czarnym lub niebieskim kolorem.
+Do zeznań przenieś odliczenia zgodnie z opisami zamieszczonymi w składanych zeznaniach.
+A. Dane identyfikacyjne
+A.1. Dane podatnika
+5. Pierwsze imię
+4. Nazwisko
+6. Data urodzenia (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+A.2. Dane małżonka
+7. Nazwisko
+8. Pierwsze imię
+9. Data urodzenia (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+B. Odliczenia od dochodu (przychodu) – na zasadzie praw nabytych
+B.1. Ulga odsetkowa
+Jeśli po raz pierwszy dokonujesz odliczeń w ramach ulgi odsetkowej z tytułu spłaty odsetek od kredytu (pożyczki) zaciągniętego na cele mieszkaniowe w latach
+2002-2006, razem z załącznikiem PIT/D złóż oświadczenie PIT-2K.
+Wydatki poniesione na spłatę odsetek od kredytu (pożyczki), do odliczenia w roku podatkowym
+10.
+Wydatki do odliczenia od przychodu w zeznaniu PIT-28
+Kwotę tę wpisz w wierszu „Ulga odsetkowa - wykazana w części B.1. załącznika PIT/D” zeznania PIT-28.
+11.
+Wydatki do odliczenia od dochodu w zeznaniu PIT-36 lub PIT-37
+Od kwoty z poz. 10 odejmij kwotę z poz. 11. Kwotę tę wpisz w wierszu „Ulga odsetkowa - wykazana w części B.1.
+załącznika PIT/D” zeznania PIT-36 lub PIT-37.
+12.
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+B.1.1. Wniosek małżonków (dotyczy tylko małżonków składających odrębne zeznania PIT-37 lub składających zeznania PIT-36, PIT-28)
+Informujemy, że kwotę z poz. 11 lub poz. 12 odliczamy od naszego dochodu (przychodu)
+w następujący sposób:
+Wydatki mieszkaniowe do odliczenia od przychodu w zeznaniu PIT-28
+Kwotę z poz. 13 lub poz. 14 wpisz w wierszu „Ulga odsetkowa - wykazana w części B.1. załącznika PIT/D”
+zeznania PIT-28.
+Wydatki mieszkaniowe do odliczenia od dochodu w zeznaniu PIT-36 lub PIT-37
+Kwotę z poz. 15 lub poz. 16 wpisz w wierszu „Ulga odsetkowa - wykazana w części B.1. załącznika PIT/D” zeznania PIT-36
+lub PIT-37.
+podatnik
+małżonek
+zł,
+13.
+gr
+14.
+,
+15.,
+,
+16.,
+,
+,
+,
+,
+B.2. Odliczenia wydatków (dotyczy wydatków innych niż wymienione w części B.1.)
+Wydatki mieszkaniowe poniesione w roku podatkowym
+Do wysokości przysługującego limitu.
+17. Podaj rodzaj:
+Odliczenia, które nie znalazły pokrycia w dochodzie (przychodzie) za lata ubiegłe
+18.
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+19.
+B.3. Odliczenia od dochodu (przychodu) w roku podatkowym
+Razem do odliczenia w roku podatkowym
+Wpisz sumę kwot z poz. 18 i poz. 19.
+20.
+Odliczenia od przychodu w zeznaniu PIT-28
+Kwotę tę wpisz w wierszu „Odliczenia mieszkaniowe - wykazane w części B.3. załącznika PIT/D” zeznania PIT-28.
+21.
+Odliczenia od dochodu w zeznaniu PIT-36 lub PIT-37
+Od kwoty z poz. 20 odejmij kwotę z poz. 21. Kwotę tę wpisz w wierszu „Odliczenia mieszkaniowe - wykazane
+w części B.3. załącznika PIT/D” zeznania PIT-36 lub PIT-37.
+22.
+PIT/D
+(31)
+1/2
+B.3.1. Wniosek małżonków (dotyczy tylko małżonków składających odrębne zeznania PIT-37 lub składających zeznania PIT-36, PIT-28, z wyjątkiem
+małżonków, wobec których orzeczono separację)
+Informujemy, że kwotę z poz. 21 lub poz. 22 odliczamy od naszego dochodu (przychodu)
+w następujący sposób:
+Wydatki mieszkaniowe do odliczenia od przychodu w zeznaniu PIT-28
+Kwotę z poz. 23 lub poz. 24 wpisz w wierszu „Odliczenia mieszkaniowe - wykazane w części B.3. załącznika PIT/D”
+zeznania PIT-28.
+Wydatki mieszkaniowe do odliczenia od dochodu w zeznaniu PIT-36 lub PIT-37
+Kwotę z poz. 25 lub poz. 26 wpisz w wierszu „Odliczenia mieszkaniowe - wykazane w części B.3. załącznika PIT/D”
+zeznania PIT-36 lub PIT-37.
+podatnik
+małżonek
+zł,
+gr
+23.
+zł,
+gr
+24.
+,
+,
+,
+25.
+,
+26.
+,
+,
+,
+,
+C. Odliczenia od podatku – na zasadzie praw nabytych
+Przysługujące odliczenie z tytułu systematycznego gromadzenia w roku podatkowym oszczędności
+na jednym rachunku oszczędnościowo-kredytowym i w jednym banku prowadzącym kasę mieszkaniową
+30% wydatków poniesionych w roku podatkowym, nie więcej niż 11 340 zł w ramach przysługującego limitu
+odliczeń.
+27.
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+C.1. Odliczenia, które nie znalazły pokrycia w podatku za lata ubiegłe
+Wysokość odliczenia
+28.
+C.2. Odliczenia od podatku w roku podatkowym
+Razem do odliczenia w roku podatkowym
+Wpisz sumę kwot z poz. 27 i poz. 28.
+29.
+Odliczenia od podatku w zeznaniu PIT-28
+Kwotę tę wpisz w wierszu „Odliczenia mieszkaniowe - wykazane w części C.2. załącznika PIT/D” zeznania PIT-28.
+30.
+Odliczenia od podatku w zeznaniu PIT-36 lub PIT-37
+Od kwoty z poz. 29 odejmij kwotę z poz. 30. Kwotę tę wpisz w wierszu „Odliczenia mieszkaniowe - wykazane w
+części C.2. załącznika PIT/D” zeznania PIT-36 lub PIT-37.
+31.
+C.2.1. Wniosek małżonków (dotyczy tylko małżonków składających odrębne zeznania PIT-36 lub PIT-37 lub składających zeznania PIT-28, z wyjątkiem
+małżonków, wobec których orzeczono separację)
+Informujemy, że kwotę z poz. 30 lub poz. 31 odliczamy od naszego podatku w następujący sposób:
+podatnik
+małżonek
+zł,
+Odliczenia od podatku w zeznaniu PIT-28
+Kwotę z poz. 32 lub poz. 33 wpisz w wierszu „Odliczenia mieszkaniowe - wykazane w części C.2. załącznika PIT/D”
+zeznania PIT-28.
+Odliczenia od podatku w zeznaniu PIT-36 lub PIT-37
+Kwotę z poz. 34 lub poz. 35 wpisz w wierszu „Odliczenia mieszkaniowe - wykazane w części C.2. załącznika PIT/D”
+zeznania PIT-36 lub PIT-37.
+PIT/D
+(31)
+2/2
+32.
+gr
+zł,
+33.
+,
+,
+34.
+,
+,
+35.
+,
+,
+,
+,
+gr

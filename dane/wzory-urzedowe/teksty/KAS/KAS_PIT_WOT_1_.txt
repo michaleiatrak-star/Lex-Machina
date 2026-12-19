@@ -1,0 +1,142 @@
+POLTAX
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+1. Identyfikator podatkowy NIP podatnika
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+PIT/WOT
+Informacja o odliczeniach z tytułu zatrudnienia żołnierzy
+terytorialnej służby wojskowej lub żołnierzy aktywnej rezerwy
+za rok podatkowy
+2. Rok
+3. Nr załącznika
+└────┴────┘
+└────┴────┴────┴────┘
+Załącznik do zeznań: PIT-36, PIT-36S, PIT-36L i PIT-36LS.
+Wypełniają podatnicy korzystający z odliczenia od podstawy obliczenia podatku, na zasadach określonych w art. 26he ustawy.
+Małżonkowie, bez względu na sposób rozliczenia rocznego (indywidualnie czy wspólnie z małżonkiem), składają odrębny załącznik PIT/WOT.
+A. Dane identyfikacyjne podatnika i inne informacje o podatniku
+4. Nazwisko
+5. Pierwsze imię
+6. Data urodzenia (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+Podatnik był w roku podatkowym1) (zaznaczyć właściwe kwadraty):
+7.
+❑ mikroprzedsiębiorcą
+2)
+8.
+❑ małym przedsiębiorcą
+3)
+9.
+❑ przedsiębiorcą, który zatrudniał co najmniej 5 pracowników
+i nie był mikroprzedsiębiorcą lub małym przedsiębiorcą4)
+10.
+❑ innym przedsiębiorcą
+B. Dane o żołnierzach terytorialnej służby wojskowej lub żołnierzach aktywnej rezerwy
+Należy podać numer PESEL żołnierzy terytorialnej służby wojskowej lub żołnierzy aktywnej rezerwy, liczbę miesięcy i lat nieprzerwanej służby w terytorialnej
+służbie wojskowej lub w aktywnej rezerwie, okres zatrudnienia w roku podatkowym.
+B.1. Dane o żołnierzu (1)
+11. PESEL
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+12. Liczba lat i miesięcy nieprzerwanej służby w terytorialnej służbie wojskowej lub w aktywnej rezerwie5)
+1. └────┴────┘ (lata)
+2. └────┴────┘ (miesiące)
+13. Okres zatrudnienia w ramach stosunku pracy żołnierza terytorialnej służby wojskowej lub aktywnej rezerwy w roku podatkowym (zaznaczyć właściwy kwadrat):
+❑
+❑
+1. cały rok
+2. niepełny rok
+14. Liczba miesięcy kalendarzowych zatrudnienia w roku podatkowym (w przypadku zaznaczenia w poz. 13 kwadratu nr 2 należy podać liczbę pełnych miesięcy kalendarzowych zatrudnienia
+w ramach stosunku pracy żołnierza)
+└────┴────┘
+Przysługujące odliczenie z tytułu zatrudnienia w roku podatkowym żołnierza terytorialnej służby wojskowej lub żołnierza aktywnej rezerwy6), 7)
+15.
+zł,
+gr
+B.2. Dane o żołnierzu (2)
+11. PESEL
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+12. Liczba lat i miesięcy nieprzerwanej służby w terytorialnej służbie wojskowej lub w aktywnej rezerwie5)
+1. └────┴────┘ (lata)
+2. └────┴────┘ (miesiące)
+13. Okres zatrudnienia w ramach stosunku pracy żołnierza terytorialnej służby wojskowej lub aktywnej rezerwy w roku podatkowym (zaznaczyć właściwy kwadrat):
+❑
+❑
+1. cały rok
+2. niepełny rok
+14. Liczba miesięcy kalendarzowych zatrudnienia w roku podatkowym (w przypadku zaznaczenia w poz. 13 kwadratu nr 2 należy podać liczbę pełnych miesięcy kalendarzowych zatrudnienia
+w ramach stosunku pracy żołnierza)
+└────┴────┘
+Przysługujące odliczenie z tytułu zatrudnienia w roku podatkowym żołnierza terytorialnej służby wojskowej lub żołnierza aktywnej rezerwy6), 7)
+15.
+zł,
+gr
+B.3. Dane o żołnierzu (3)
+11. PESEL
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+12. Liczba lat i miesięcy nieprzerwanej służby w terytorialnej służbie wojskowej lub w aktywnej rezerwie5)
+1. └────┴────┘ (lata)
+2. └────┴────┘ (miesiące)
+13. Okres zatrudnienia w ramach stosunku pracy żołnierza terytorialnej służby wojskowej lub aktywnej rezerwy w roku podatkowym (zaznaczyć właściwy kwadrat):
+❑
+❑
+1. cały rok
+2. niepełny rok
+14. Liczba miesięcy kalendarzowych zatrudnienia w roku podatkowym (w przypadku zaznaczenia w poz. 13 kwadratu nr 2 należy podać liczbę pełnych miesięcy kalendarzowych zatrudnienia
+w ramach stosunku pracy żołnierza)
+└────┴────┘
+Przysługujące odliczenie z tytułu zatrudnienia w roku podatkowym żołnierza terytorialnej służby wojskowej lub żołnierza aktywnej rezerwy6), 7)
+15.
+zł,
+gr
+PIT/WOT(1) 1/2
+POLTAX
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+B.4. Dane o żołnierzu (4)
+11. PESEL
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+12. Liczba lat i miesięcy nieprzerwanej służby w terytorialnej służbie wojskowej lub w aktywnej rezerwie5)
+1. └────┴────┘ (lata)
+2. └────┴────┘ (miesiące)
+13. Okres zatrudnienia w ramach stosunku pracy żołnierza terytorialnej służby wojskowej lub aktywnej rezerwy w roku podatkowym (zaznaczyć właściwy kwadrat):
+❑
+❑
+1. cały rok
+2. niepełny rok
+14. Liczba miesięcy kalendarzowych zatrudnienia w roku podatkowym (w przypadku zaznaczenia w poz. 13 kwadratu nr 2 należy podać liczbę pełnych miesięcy kalendarzowych zatrudnienia
+w ramach stosunku pracy żołnierza)
+└────┴────┘
+Przysługujące odliczenie z tytułu zatrudnienia w roku podatkowym żołnierza terytorialnej służby wojskowej lub żołnierza aktywnej rezerwy6), 7)
+15.
+zł,
+gr
+C. Razem przysługujące odliczenie z tytułu zatrudnienia w roku podatkowym żołnierzy terytorialnej służby
+wojskowej lub żołnierzy aktywnej rezerwy8)
+Razem przysługujące odliczenie
+Suma kwot z poz. 15 części B.
+16.
+zł,
+gr
+Objaśnienia
+1)
+Podatnik będący wspólnikiem spółki niebędącej osobą prawną, która zatrudniała żołnierzy terytorialnej służby wojskowej lub żołnierzy aktywnej rezerwy,
+w poz. 7-10 wskazuje status tej spółki.
+2)
+Mikroprzedsiębiorca w rozumieniu art. 7 ust. 1 pkt 1 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców, zwanej dalej „Prawem przedsiębiorców”.
+3)
+Mały przedsiębiorca w rozumieniu art. 7 ust. 1 pkt 2 Prawa przedsiębiorców.
+4)
+Przedsiębiorca, który przez cały rok podatkowy zatrudniał w ramach stosunku pracy co najmniej 5 pracowników, w przeliczeniu na pełne etaty, który nie był
+mikroprzedsiębiorcą lub małym przedsiębiorcą.
+5)
+Okres służby żołnierza terytorialnej służby wojskowej lub żołnierza aktywnej rezerwy, ustala się na dzień 31 grudnia roku podatkowego albo ostatni dzień
+zatrudnienia tego żołnierza w roku podatkowym.
+6)
+W poz. 15:
+- uwzględnia się zwiększenia, o których mowa w art. 26he ust. 3 i 4 ustawy,
+- nie uwzględnia się wartości nieodliczonej ulgi w poprzednich latach podlegającej odliczeniu w roku podatkowym, na podstawie art. 26he ust. 5 ustawy.
+7)
+Podatnik będący wspólnikiem spółki niebędącej osobą prawną wykazuje kwotę odliczenia stosownie do swojego udziału.
+8)
+Jeżeli podatnik składa więcej niż jeden załącznik PIT/WOT, część C wypełnia w ostatnim załączniku, sumując kwoty z poz. 15 części B, ze wszystkich załączników.
+PIT/WOT(1) 2/2

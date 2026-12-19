@@ -1,0 +1,341 @@
+Instrukcja wypełniania zgłoszenia przemieszczenia/zawieszenia
+eksploatacji/wycofania z eksploatacji urządzenia losującego,
+urządzenia do gier lub automatu do gier na formularzu GL-2
+Formularz GL-2 składa się z kilku części, których pola wymagają wypełnienia w celu
+poprawnego zgłoszenia informacji o przemieszczeniu / zawieszeniu eksploatacji / wycofaniu
+z eksploatacji urządzenia losującego, urządzenia do gier lub automatu do gier.
+W nagłówku formularza GL-2 wnioskodawca zobowiązany jest podać aktualne i pełne
+numery identyfikacyjne:
+pole nr 1. Numer Identyfikacji Podatkowej wnioskodawcy składający się z 10 cyfr
+(bez wpisywania spacji i myślników);
+pole nr 2. Regon wnioskodawcy (składający się z 14 cyfr).
+W przypadku posiadania krótszego nr REGON należy go uzupełnić zerami na końcu, tak aby
+pełen numer składał się z 14 cyfr.
+Część A – Miejsce składania zgłoszenia (organ, do którego adresowane jest zgłoszenie)
+W polu nr 4 elektronicznego formularza GL-2 należy z rozwijanej listy wybrać właściwego
+naczelnika urzędu celno-skarbowego.
+Część B – Dane wnioskodawcy (dane identyfikacyjne: nazwa i adres);
+Część C – Dane urządzenia losującego, urządzenia do gier lub automatu do gier, którego
+dotyczyć będą czynności zgłaszane na formularzu GL-2;
+W polu nr 17 należy wpisać numer poświadczenia rejestracji urządzenia losującego,
+urządzenia do gier lub automatu do gier, który zbudowany jest według wzorca
+GL-XX-XXXX/000011/2017;
+liczbowa część numeru musi składać się z sześciu cyfr
+W przypadku numeru o ilości cyfr mniejszej niż sześć należy przed numerem dopisać zera
+w celu uzupełnienia tej części numeru do 6 cyfr.
+Instrukcja wypełniania formularza GL-2, wersja nr 18.01.03 z dnia 11.01.2018r.
+1/10
+Część D – Zmiana lokalizacji urządzenia losującego, urządzenia do gier lub automatu do gier
+Część ta zawiera pola, które należy wypełnić w przypadku zmiany miejsca eksploatacji
+urządzenia losującego, urządzenia do gier lub automatu do gier.
+część D.1. dotyczy miejsca dotychczasowej eksploatacji urządzenia losującego, urządzenia do
+gier lub automatu do gier opisanego w części C;
+część D.2. dotyczy przyszłej eksploatacji urządzenia losującego, urządzenia do gier lub
+automatu do gier wskazanego w części C: wskazania numeru koncesji, zezwolenia lub decyzji
+zatwierdzającej, daty jej wydania oraz adresu przyszłej eksploatacji urządzenia losującego,
+urządzenia do gier lub automatu do gier;
+W polu 24. i polu 39 - ID miejsca urządzania gier - należy podać unikatowy numer ID
+nadany automatycznie przez system KRAG.
+Numer musi być poprzedzony literowym oznaczeniem ośrodka gier: dla kasyna gry należy
+podać literkę K i numer właściwy dla danej lokalizacji np. K123456789, dla salonu gier na
+automatach literkę S i numer właściwy dla danej lokalizacji np. S123456789, natomiast dla
+lokalizacji
+miejsc
+urządzania
+losowania
+nagród
+w
+loteriach
+promocyjnych
+lub
+audiotekstowych należy podać przyjęty symbol L0.
+Część E – Zawieszenie eksploatacji urządzenia losującego, urządzenia do gier lub automatu do gier;
+Część F – Wycofanie urządzenia losującego, urządzenia do gier lub automatu do gier z eksploatacji;
+Część F1. – Adres przechowywania – cześć formularza przeznaczona do wskazania miejsca
+przechowywania urządzenia losującego, urządzenia do gier lub automatu do gier podczas
+zawieszenia eksploatacji lub po jego wycofaniu z eksploatacji.
+Część G – Informacja o załączniku;
+Część H - Oświadczenie i podpis osoby reprezentującej wnioskodawcę (w wersji
+elektronicznej wnioskodawca uzupełnia pola 55. Imię, 56. Nazwisko, 57. Data wypełnienia.
+Podpis w polu 58 wymagany jest na formularzu oryginalnym, przesyłanym w wersji
+papierowej);
+Część I - Adnotacje - w polu Uwagi Podmiotu, można dopisać informacje dodatkowe dotyczące
+zgłoszenia.
+Instrukcja wypełniania formularza GL-2, wersja nr 18.01.03 z dnia 11.01.2018r.
+2/10
+Wyznaczono
+pięć
+różnych
+przypadków
+dotyczących
+przemieszczenia,
+zawieszenia
+eksploatacji oraz wycofania z eksploatacji urządzenia losującego, urządzenia do gier lub
+automatu do gier.
+1. Przeniesienie urządzenia losującego, urządzenia do gier lub automatu do gier
+z dotychczasowego miejsca eksploatacji do innego ośrodka urządzania losowania
+(w przypadku urządzeń losujących) lub ośrodka urządzania gier (kasyna lub salonu gier
+na automatach), w którym to urządzenie losujące, urządzenie do gier lub automat do gier
+będzie włączony do eksploatacji ze wskazaną datą.
+Wnioskodawca zobowiązany jest uzupełnić pola z Części A, B, C, D, G i H .
+Pozostaje bez zmian wymagalność pól dotycząca lokalizacji dotychczasowej eksploatacji
+urządzenia losującego, urządzenia do gier lub automatu do gier (pole 23, 24, 25, 26, 27,
+28, 30, 32, 33, 34, 35), dodatkowo zdefiniowano pole 35. Data rozpoczęcia eksploatacji
+(data rozpoczęcia eksploatacji urządzenia losującego, urządzenia do gier lub automatu do
+gier w dotychczasowej lokalizacji).
+Wymagalność pól dot. miejsca eksploatacji po przeniesieniu (przyszłej eksploatacji) - to
+pola 38, 39, 40, 41, 42, 43, 45, 47, 48, 49 oraz pole 40. Data włączenia – data włączenia
+do eksploatacji po zmianie miejsca eksploatacji.
+Instrukcja wypełniania formularza GL-2, wersja nr 18.01.03 z dnia 11.01.2018r.
+3/10
+2. Zawieszenie eksploatacji urządzenia losującego, urządzenia do gier lub automatu
+do gier od dnia wskazanego przez wnioskodawcę (zawieszenie bezterminowe) wiąże
+się z przeniesieniem tego urządzenia losującego, urządzenia do gier lub automatu do gier
+do miejsca przechowywania wskazanego przez podmiot, ze wskazaniem dnia daty
+zawieszenia w polu „Eksploatacja zawieszona od” (pole nr 50).
+Wnioskodawca zobowiązany jest uzupełnić pola z Części A, B, C, D.1., E (tylko pole 50),
+F.1. G i H .
+Pozostaje bez zmian wymagalność pól dotycząca lokalizacji dotychczasowej eksploatacji
+urządzenia losującego, urządzenia do gier lub automatu do gier (pole 23, 24, 25, 26, 27, 28,
+30, 32, 33, 34) oraz pola 50. Eksploatacja zawieszona od. i w bloku F.1. pola określające
+lokalizację miejsca przechowywania:53, 54, 55, 56, 58, 59, 60, 61, oznaczające odpowiednio:
+53. Miejsce przechowywania
+54. Województwo
+55. Powiat
+56. Gmina
+58. Miejscowość
+59. Kod pocztowy
+60. Poczta
+61. Nr domu
+Instrukcja wypełniania formularza GL-2, wersja nr 18.01.03 z dnia 11.01.2018r.
+4/10
+3. Zawieszenie eksploatacji urządzenia losującego, urządzenia do gier lub automatu
+do gier do dnia wskazanego przez wnioskodawcę nazywane „Odwieszeniem”,
+a w praktyce wstawienie urządzenia losującego, urządzenia do gier lub automatu do gier
+z miejsca przechowywania do punktu przyszłej eksploatacji, z określeniem czasu
+zakończenia okresu zawieszenia (pole nr 51 „Eksploatacja zawieszona do”)
+Urządzenie losujące, urządzenie do gier lub automat do gier może być przywrócony
+do eksploatacji zarówno w miejscu urządzania losowania (w przypadku urządzeń
+losujących) lub ośrodku urządzania gier (kasyno gry lub salon gier na automatach),
+w którym to urządzenie losujące, urządzenie do gier lub automat do gier był poprzednio
+eksploatowany jak i w innym miejscu losowania lub ośrodku urządzania gier (kasynie gry
+lub salonie gier na automatach) z zachowaniem warunków urządzania tych losowań lub
+gier.
+Wnioskodawca zobowiązany jest uzupełnić pola z Części A,B,C,D.2.,E (tylko pole 51.),
+F.1., G i H.
+W części F.1. podać należy dane dot. miejsca przechowywania urządzenia losującego,
+urządzenia do gier lub automatu do gier zawieszonego z eksploatacji – wymagalne to pola
+53, 54, 55, 56, 58, 59, 60, 61, oraz w części E, w polu 51. Eksploatacja zawieszona do –
+datę zakończenia okresu zawieszenia.
+W części D.2.2. dane dotyczące miejsca przyszłej eksploatacji urządzenia – wymagalne
+to pola 38, 39, 40, 41, 42, 43, 45, 47, 48, 49 oraz pole 40. Data włączenia – data
+włączenia do eksploatacji po zmianie miejsca eksploatacji.
+Instrukcja wypełniania formularza GL-2, wersja nr 18.01.03 z dnia 11.01.2018r.
+5/10
+4. Wycofanie urządzenia losującego, urządzenia do gier lub automatu do gier z eksploatacji.
+Wnioskodawca zobowiązany jest uzupełnić pola z Części A, B, C, D.1., F, F.1., G i H .
+Wymagalność pól dotycząca lokalizacji dotychczasowej eksploatacji dotyczy części D1
+formularza GL-2 (pole 23, 24, 25, 26, 27, 28, 30, 32, 33, 34).
+W bloku F formularza uzupełnić należy pole nr 52. Data wycofania z eksploatacji, a w części
+F.1 podać należy dane dot. miejsca przechowywania urządzenia wycofanego z eksploatacji –
+wymagalne to pola 53, 54, 55, 56, 58, 59, 60, 61.
+Uwaga. Wycofanie urządzenia losującego, urządzenia do gier lub automatu do gier jest
+procesem nieodwracalnym. Ponowne jego uruchomienie będzie możliwe po dokonaniu
+procesu rejestracji w oparciu o wniosek GL-1.
+5. Wycofanie z eksploatacji urządzenia losującego, urządzenia do gier lub automatu do
+gier, którego eksploatacja została wcześniej zawieszona
+Wnioskodawca zobowiązany jest uzupełnić pola z Części A, B, C, F, F.1., G i H .
+W bloku F formularza uzupełnić należy pole nr 52. Data wycofania z eksploatacji. a w części
+F.1 podać należy dane dot. miejsca przechowywania urządzenia losującego, urządzenia do gier
+lub automatu do gier po wycofaniu z eksploatacji – wymagalne to pola 53, 54, 55, 56, 58, 59,
+60, 61.
+Uwaga. Wycofanie urządzenia losującego, urządzenia do gier lub automatu do gier jest
+procesem nieodwracalnym. Ponowne jego uruchomienie będzie możliwe po dokonaniu
+procesu rejestracji w oparciu o wniosek GL-1.
+Instrukcja wypełniania formularza GL-2, wersja nr 18.01.03 z dnia 11.01.2018r.
+6/10
+Elektroniczna wysyłka wniosku o rejestrację urządzenia losującego, urządzenia do gier
+lub automatu do gier na formularzu GL-1 do systemu KRAG
+Wypełnione elektroniczne zgłoszenia GL-2 lub wnioski GL-1 w formie plików
+nazwa_zgłoszenia.xls, wysyłane są przez wnioskodawcę jako załączniki do wiadomości
+e-mail na adres systemu KRAG krag@krag.mf.gov.pl . Pliki te mogą być przygotowane
+zarówno w MS Excel jak i w OpenOffice, wymagany jest natomiast zapis wniosku
+w formacie Skoroszytu programu MS Excel 97-2003 pod nazwą niezawierającą polskich
+znaków i znaków specjalnych. Dla celów technicznych zaleca się rozpoczynanie nazwy
+zgłoszenia od numeru NIP właściciela urządzenia losującego, urządzenia do gier lub
+automatu do gier. Po wstępnej weryfikacji zgłoszeń, system generuje do nadawcy odpowiedź
+z informacją o poprawności przekazanych wniosków.
+Jeżeli wiadomość zawierała poprawnie uzupełnione zgłoszenia GL-2 lub wnioski GL-1,
+to wnioskodawca jest o tym informowany (Przykład 1.), a zgłoszenia są skierowane
+do repozytorium - bazy zgłoszeń oczekujących na weryfikację danych z dokumentem
+oryginalnym i właściwy import danych do systemu KRAG.
+K.R.A.G v2017.10.06
+LP:1
+Nadawca: test15@xyz
+Temat: Wysyłka załączników - wnioski GL-1 i zgłoszenia GL-2
+Załącznik: g2_przeniesienie1.xls (GL-2)
+Załącznik: g2_zawieszenie2.xls (GL-2)
+Załącznik: g2_przywrocenie3.xls (GL-2)
+Załącznik: g2_wycofanie4.xls (GL-2)
+Załącznik: g2_wycofanie_zawieszonego5.xls (GL-2)
+Załącznik: g1_rejestracja.xls (GL-1)
+OK: GL-1 wstawiono 1 formularz(e/y) do repozytorium dokumentów
+Dokumenty oczekują na rozpatrzenie.
+OK: GL-2 wstawiono 5 formularz(e/y) do repozytorium dokumentów
+Dokumenty oczekują na rozpatrzenie.
+Raport z dnia: 2017-12-04 08:05:01 (1)
+Przykład 1. Automatyczna odpowiedź systemu KRAG na e-mail nadawcy, dotycząca weryfikacji dokumentów GL-1 i GL-2 z wynikiem
+poprawnym.
+Instrukcja wypełniania formularza GL-2, wersja nr 18.01.03 z dnia 11.01.2018r.
+7/10
+Import danych do systemu jest możliwy do wykonania jedynie przez uprawnionego operatora
+w miejscu składania wniosku (właściwy urząd celno-skarbowy), który jest w posiadaniu
+oryginałów wniosków (lub zgłoszeń).
+W jednej wiadomości e-mail można załączyć wiele wniosków GL-1 lub zgłoszeń GL-2.
+Jeżeli, w którymś z wniosków wystąpią błędy, system odrzuci wszystkie wnioski i
+zgłoszenia. Nadawca zobowiązany jest dokonać poprawek w błędnych wnioskach lub
+zgłoszeniach i wysłać je ponownie, zarówno te poprawione, jak i pozostałe odrzucone
+wcześniej wnioski/zgłoszenia.
+Data elektronicznego wpływu wniosków o rejestrację nie stanowi daty wszczęcia
+postępowania w sprawie poświadczenia rejestracji. System KRAG jest systemem
+wspomagającym, służącym zautomatyzowaniu działań prowadzonych w obszarze rejestracji
+urządzeń losujących, urządzeń do gier lub automatów do gier i nie jest systemem
+teleinformatycznym organu podatkowego w rozumieniu przepisów ustawy z dnia 29 sierpnia
+1997 r. Ordynacja podatkowa (tj. Dz. U. z 2017 r. poz. 201 z późn. zm.). W świetle
+powyższego dla wniosków GL-1 i zgłoszeń GL-2 zastosowanie ma przepis art. 165 § 3 a nie
+przepis art. 165 § 3b ustawy Ordynacja podatkowa, tj. datą wszczęcia postępowania
+na żądanie strony jest dzień doręczenia żądania organowi administracji publicznej (forma
+pisemna).
+Poniżej przedstawiam przykładową odpowiedź e-mail generowaną przez system, zawierającą
+komunikaty o błędach we wnioskach GL-1 lub w zgłoszeniach GL-2 przesłanych
+na formularzu elektronicznym.
+K.R.A.G v2017.10.06
+Lp:1
+Nadawca: Jan Nowak <jan.nowak@xyz.pl>
+Temat:
+Wniosek GL-1
+Załącznik: Kopia gl1_v201700925_Test.xls (GL-1) [0]
+puste pola: 16,
+błędny format numerycznego pola: 33,
+ERROR:
+Wycofanie wszystkich formularzy
+Raport z dnia: 2017-09-27 08:10:01 (1)
+Przykład 2. Przykładowa treść odpowiedzi e-mail wygenerowana przez system KRAG, zawierająca komunikaty o błędach
+we wniosku GL-1 lub w zgłoszeniu GL-2.
+Instrukcja wypełniania formularza GL-2, wersja nr 18.01.03 z dnia 11.01.2018r.
+8/10
+Wykaz komunikatów o błędach dotyczących zgłoszeń GL-2:
+1) zła kombinacja wypełnień w polach: (23,25; 38,40; lub 50,51,52,53)
+- błąd rzeczowy związany z koniecznością wypełnienia tych pól formularza, które dotyczą
+zgłaszanej czynności i uzupełnienia wymagalnych części zgłoszenia GL-2 zgodnie z opisem
+przypadków wymienionych w instrukcji;
+Na przykład: Przeniesienie urządzenia losującego, urządzenia do gier lub automatu do gier
+z miejsca obecnej eksploatacji do miejsca przyszłej eksploatacji wymaga uzupełnienia pól
+z Części B, C, D (pole 23,25; 38,40), G i H . Pozostałe pola (z Części E - pola 50, 51 i F pole 52) nie dotyczą tej czynności i nie powinny widnieć na formularzu.
+Nie jest możliwe jednoczesne zgłoszenie przeniesienia, zawieszenia i wycofania urządzenia
+losującego, urządzenia do gier lub automatu do gier (w załączeniu Tabela 1.)
+2) puste pola: 53,54, 55, 56, 58, 59, 60, 61 - pola wypisane powyżej nie zostały uzupełnione
+a są wymagalne (Sekcja F.1 Miejsce przechowywania);
+3) zły format numerycznego pola: 24,39,
+- pole 24 to ID punktu w części D.1. formularza GL-2, miejsce lokalizacji urządzenia
+losującego, urządzenia do gier lub automatu do gier w dotychczasowej (obecnej) eksploatacji,
+w którym wnioskodawca powinien wpisać pełen numer identyfikacyjny. Numer ID punktu
+jest unikatowym numerem nadawanym automatycznie przez system KRAG i składa się
+z symbolu literowego i unikatowej liczby (np. K15076, S123456 lub L0- dla lokalizacji
+losowania w loterii promocyjnej lub audioteksowej);
+- pole 39 to ID punktu w części D.2.2. miejsce przyszłej lokalizacji, w którym wnioskodawca
+powinien wpisać pełen numer identyfikacyjny (symbol literowy i liczba);
+4) zły format daty pola: 25,35,40,50,51,52,66
+- komunikat dotyczy nieprawidłowego formatu daty, w którymś z wymienionych pól
+poprawny format daty to rrrr-mm-dd, np. 2008-12-15;
+5) błędny format pola: 17
+– nr pola 17 to numer poświadczenia rejestracji automatu urządzenia losującego lub
+urządzenia do gier, który zbudowany jest według wzorca
+GL-92-XXX/000001/2017; GL-874-XXX/000001/2015; GL-9283-XXX/000001/2012;
+liczbowa część numeru musi składać się z sześciu cyfr
+W przypadku numeru o ilości cyfr mniejszej niż sześć należy przed numerem dopisać zera w
+celu uzupełnienia tej części numeru do 6 cyfr.
+Tabela 1. Tabela kombinacji wymagalności pól w zgłoszeniu GL-2
+Instrukcja wypełniania formularza GL-2, wersja nr 18.01.03 z dnia 11.01.2018r.
+9/10
+Kombinacje wymagalności pól w GL-2
+Nr
+przypa
+dku
+Miejsce dotychczasowej
+eksploatacji - D.1.
+Miejsce przyszłej
+eksploatacji - D2.2.
+Data
+Data
+Adres1
+Adres2
+przemieszczenia
+rozpoczęcia
+(Ważny do)
+Data
+włączenia
+Miejsce przechowywania zawieszonych i wycofanych
+urządzeń losujących, urządzeń do gier lub automatów do
+gier - F.1.
+Data
+Data
+Data
+Adres F.1.
+Zawieszony od
+Zawieszony do
+Wycofanie od
+(Ważny od)
+1
+2
+3
+4
+5
+6
+7
+8
+p.35
+p. 23
+p.25
+p.38
+p.40
+p.50
+p.51
+p.52
+x
+x
+x
+x
+x
+2
+3
+x
+x
+4
+5
+x
+1
+x
+x
+x
+x
+p.53
+x
+x
+x
+x
+x
+x
+x
+Legenda:
+x – oznacza wymagalność wypełnienia pól w druku GL-2
+1 Przeniesienie urządzenia losującego, urządzenia do gier lub automatu do gier
+2 Zawieszenie urządzenia losującego, urządzenia do gier lub automatu do gier od dnia
+wskazanego przez wnioskodawcę
+3 Zawieszenie eksploatacji urządzenia losującego, urządzenia do gier lub automatu do gier
+do dnia wskazanego przez wnioskodawcę
+4 Wycofanie urządzenia losującego, urządzenia do gier lub automatu do gier z eksploatacji
+5 Wycofanie z eksploatacji urządzenia losującego, urządzenia do gier lub automatu do
+gier, który jest w stanie zawieszenia
+Instrukcja wypełniania formularza GL-2, wersja nr 18.01.03 z dnia 11.01.2018r.
+10/10

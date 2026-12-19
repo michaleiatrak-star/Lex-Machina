@@ -2,7 +2,7 @@
 
 <!-- wzory:start -->
 
-## Wzory urzędowe — DR-02 (64 z Dz.U., 0 z urzędów)
+## Wzory urzędowe — DR-02 (64 z Dz.U., 498 z urzędów)
 
 Generowane przez `audyt-systemu-v4/scripts/wzory_urzedowe.py indeksy` z rejestrów `JUR:wzory-urzedowe` (stan 2026-12-19). Przed użyciem wzoru sprawdź aktualność: `isap_lookup` aktu (status, zmiany po t.j.) albo `wzory_urzedowe.py sprawdz --online`; wzór zmieniony lub uchylony = ostrzeżenie w odpowiedzi, nie blokada.
 
@@ -72,5 +72,27 @@ Generowane przez `audyt-systemu-v4/scripts/wzory_urzedowe.py indeksy` z rejestr�
 | w sprawie wzorów ofert i ramowych wzorów umów dotyczących realizacji zadań publicznych oraz wzorów sprawozdań z wykonania tych zadań | Dz.U. 2018 poz. 2057; zm. po t.j.: 2025/1789 | strony | `DU:2018/2057` |
 | w sprawie wzorów rocznego sprawozdania merytorycznego oraz rocznego uproszczonego sprawozdania merytorycznego z działalności organizacji pożytku publicznego | Dz.U. 2018 poz. 2061; zm. po t.j.: 2022/2763 | strony | `DU:2018/2061` |
 | w sprawie wzoru i niezbędnych elementów rocznego sprawozdania z działalności Narodowego Instytutu Wolności - Centrum Rozwoju Społeczeństwa Obywatelskiego | Dz.U. 2019 poz. 1025 | strony | `DU:2019/1025` |
+
+Formularze urzędów: pełna lista (symbol, tytuł, id w rejestrze) w `JUR:wzory-urzedowe`, plik i nagłówek z tabeli.
+
+| Urząd | Kategoria | Formularzy | Gdzie |
+|---|---|---|---|
+| MS | Krajowy Rejestr Sądowy | 121 | `indeks-MS.md` → „## Krajowy Rejestr Sądowy” |
+| MS | Monitor Sądowy i Gospodarczy | 4 | `indeks-MS.md` → „## Monitor Sądowy i Gospodarczy” |
+| MS | egzekucja sądowa | 2 | `indeks-MS.md` → „## egzekucja sądowa” |
+| MS | europejski nakaz zapłaty | 1 | `indeks-MS.md` → „## europejski nakaz zapłaty” |
+| MS | fundacje | 1 | `indeks-MS.md` → „## fundacje” |
+| MS | koszty sądowe | 2 | `indeks-MS.md` → „## koszty sądowe” |
+| MS | księgi wieczyste | 13 | `indeks-MS.md` → „## księgi wieczyste” |
+| MS | opiekun tymczasowy | 6 | `indeks-MS.md` → „## opiekun tymczasowy” |
+| MS | pomoc prawna w sprawach transgranicznych (UE) | 1 | `indeks-MS.md` → „## pomoc prawna w sprawach transgranicznych (UE)” |
+| MS | przemoc w rodzinie | 1 | `indeks-MS.md` → „## przemoc w rodzinie” |
+| MS | rejestr fundacji rodzinnych | 21 | `indeks-MS.md` → „## rejestr fundacji rodzinnych” |
+| MS | rejestr zastawów | 16 | `indeks-MS.md` → „## rejestr zastawów” |
+| MS | spadki – wykaz inwentarza | 1 | `indeks-MS.md` → „## spadki – wykaz inwentarza” |
+| MS | upadłość | 24 | `indeks-MS.md` → „## upadłość” |
+| BIZNES | Odzyskiwanie długów | 8 | `indeks-BIZNES.md` → „## Odzyskiwanie długów” |
+| BIZNES | Rejestracja firmy | 37 | `indeks-BIZNES.md` → „## Rejestracja firmy” |
+| BIZNES | Rejestry i ewidencje | 239 | `indeks-BIZNES.md` → „## Rejestry i ewidencje” |
 
 <!-- wzory:koniec -->

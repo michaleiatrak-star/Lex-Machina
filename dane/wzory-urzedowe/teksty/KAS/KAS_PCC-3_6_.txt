@@ -1,0 +1,243 @@
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA ORGAN PODATKOWY. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+1. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić) podatnika
+2. Nr dokumentu
+3. Status
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+PCC-3
+DEKLARACJA W SPRAWIE PODATKU OD CZYNNOŚCI CYWILNOPRAWNYCH
+4. Data dokonania czynności (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+Podstawa prawna:
+Składający:
+Termin składania:
+Miejsce składania:
+Art. 10 ust. 1 ustawy z dnia 9 września 2000 r. o podatku od czynności cywilnoprawnych (Dz. U. z 2023 r. poz. 170, 1463 i 1723), zwanej
+dalej "ustawą".
+Podatnicy podatku od czynności cywilnoprawnych.
+14 dni od dnia powstania obowiązku podatkowego.
+Urząd skarbowy, przy pomocy którego swoje zadania wykonuje naczelnik urzędu skarbowego, o którym mowa w art. 12 i 13
+ustawy.
+A. MIEJSCE I CEL SKŁADANIA DEKLARACJI
+5. Urząd skarbowy, do którego jest adresowana deklaracja1)
+6. Cel złożenia deklaracji (zaznaczyć właściwy kwadrat):
+❑ 1. złożenie deklaracji
+❑ 2. korekta deklaracji
+2)
+B. DANE PODATNIKA DOKONUJĄCEGO ZAPŁATY LUB ZWOLNIONEGO Z PODATKU
+NA PODSTAWIE ART. 9 PKT 10 LIT. B USTAWY
+* - dotyczy podatnika niebędącego osobą fizyczną
+** - dotyczy podatnika będącego osobą fizyczną
+B.1. DANE IDENTYFIKACYJNE
+7. Podmiot składający deklarację (zaznaczyć właściwy kwadrat):
+❑ 1. podmiot zobowiązany solidarnie do zapłaty podatku
+❑ 2. strona umowy zamiany ❑ 3. wspólnik spółki cywilnej
+❑ 4. podmiot, o którym mowa w art. 9 pkt 10 lit. b ustawy (pożyczkobiorca)
+❑ 5. inny podmiot
+8. Rodzaj podatnika (zaznaczyć właściwy kwadrat):
+❑
+1. podatnik niebędący osobą fizyczną
+9. Nazwa pełna * / Nazwisko, pierwsze imię, data urodzenia **
+❑ 2. osoba fizyczna
+10. Nazwa skrócona * / Imię ojca, imię matki **
+B.2. ADRES SIEDZIBY * / AKTUALNY ADRES ZAMIESZKANIA **
+11. Kraj
+12. Województwo
+13. Powiat
+14. Gmina
+15. Ulica
+16. Nr domu
+18. Miejscowość
+17. Nr lokalu
+19. Kod pocztowy
+C. PRZEDMIOT OPODATKOWANIA I TREŚĆ CZYNNOŚCI CYWILNOPRAWNEJ
+20. Przedmiot opodatkowania (zaznaczyć właściwy kwadrat):
+.
+❑
+❑
+❑
+❑
+❑ 2. poza terytorium RP
+❑
+❑ 2. poza terytorium RP
+1. umowa
+2. zmiana umowy
+3. orzeczenie sądu lub ugoda
+21. Miejsce położenia rzeczy lub miejsce wykonywania prawa majątkowego (zaznaczyć właściwy kwadrat):
+1. terytorium RP
+22. Miejsce dokonania czynności cywilnoprawnej (zaznaczyć właściwy kwadrat):
+1. terytorium RP
+23. Zwięzłe określenie treści i przedmiotu czynności cywilnoprawnej
+❑ 4. inne
+PCC-3(6)
+1/3
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA ORGAN PODATKOWY. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+D. OBLICZENIE NALEŻNEGO PODATKU OD CZYNNOŚCI CYWILNOPRAWNYCH,
+Z WYJĄTKIEM UMOWY SPÓŁKI LUB JEJ ZMIANY
+Rodzaj czynności cywilnoprawnej
+(w tym zmiana umowy, orzeczenie sądu lub
+ugoda)
+Podstawa opodatkowania
+określona zgodnie z art. 6 ustawy
+(po zaokrągleniu do pełnych złotych)
+a
+b
+zł
+Stawka podatku
+określona zgodnie
+z art. 7 ustawy
+Obliczony należny podatek
+od czynności cywilnoprawnej
+(po zaokrągleniu do pełnych złotych)
+c
+d
+zł
+25.
+24.
+Umowa sprzedaży
+1%
+3)
+27.
+26.
+2%
+Umowa zamiany
+28.
+29.
+Umowa pożyczki lub depozytu
+nieprawidłowego, w tym zwolniona na
+podstawie art. 9 pkt 10 lit. b ustawy4)
+Umowa darowizny w części dotyczącej
+przejęcia przez obdarowanego długów
+i ciężarów lub zobowiązań darczyńcy
+Ustanowienie odpłatnego użytkowania, w tym
+nieprawidłowego
+31.
+32.
+34.
+35.
+37.
+38.
+30.
+%
+33.
+%
+36.
+%
+39.
+%
+41.
+40.
+Ustanowienie hipoteki
+0,1 %
+5)
+42.
+19 zł
+1
+Inna (wymienić jaka):
+43.
+45.
+44.
+%
+Kwota należnego podatku
+46.
+Suma kwot z kolumny d.
+E. OBLICZENIE NALEŻNEGO PODATKU OD UMOWY SPÓŁKI / ZMIANY UMOWY SPÓŁKI
+E.1. OKREŚLENIE PODSTAWY OPODATKOWANIA
+47. Typ spółki (zaznaczyć właściwy kwadrat):
+❑
+1. spółka osobowa
+48. Podstawa opodatkowania dotyczy (zaznaczyć właściwy kwadrat):
+❑ 2. spółka kapitałowa
+❑ 1. zawarcia umowy spółki
+❑ 2. zwiększenia majątku spółki albo podwyższenia kapitału zakładowego
+❑ 3. dopłaty
+❑ 4. pożyczki udzielonej spółce osobowej przez wspólnika
+❑ 5. oddania spółce rzeczy lub praw majątkowych do nieodpłatnego używania
+❑ 6. przekształcenia spółek ❑ 7. łączenia spółek
+❑ 8. przeniesienia na terytorium Rzeczypospolitej Polskiej rzeczywistego ośrodka zarządzania spółki kapitałowej lub jej siedziby
+Podstawa opodatkowania - określona zgodnie z art. 6 ust. 1 pkt 8 ustawy (po zaokrągleniu do pełnych złotych)
+49.
+zł
+E.2. ODLICZENIA OD PODSTAWY OPODATKOWANIA - ART. 6 UST. 9 USTAWY
+Opłaty i koszty związane z zawarciem umowy spółki lub jej zmiany – na podstawie art. 6 ust. 9 ustawy
+50.
+zł,
+gr
+zł,
+gr
+E.3. OBLICZENIE NALEŻNEGO PODATKU
+Podstawa obliczenia podatku
+51.
+Od kwoty z poz. 49 należy odjąć kwotę z poz. 50. Jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+Kwota należnego podatku (po zaokrągleniu do pełnych złotych)
+52.
+zł
+Podatek obliczony według stawki określonej w art. 7 ust. 1 pkt 9 ustawy od podstawy z poz. 51.
+F. PODATEK DO ZAPŁATY
+Kwota podatku do zapłaty
+Należy wpisać kwotę z poz. 46 albo 52.
+PCC-3(6)
+2/3
+53.
+zł
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA ORGAN PODATKOWY. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+G. INFORMACJE DODATKOWE
+W przypadku:
+- umowy spółki należy podać adres siedziby spółki (rzeczywistego ośrodka zarządzania),
+- umowy sprzedaży, gdy kupujący nie ma miejsca zamieszkania lub siedziby na terytorium Rzeczypospolitej Polskiej, należy podać miejsce zamieszkania lub siedzibę
+sprzedawcy, a jeżeli żadna ze stron nie ma miejsca zamieszkania lub siedziby na terytorium Rzeczypospolitej Polskiej, należy podać miejsce dokonania czynności,
+- umowy sprzedaży przedsiębiorstwa albo jego zorganizowanej części należy podać siedzibę przedsiębiorstwa albo miejsce położenia jego zorganizowanej części,
+- orzeczenia sądu, w tym polubownego, oraz ugody, jeżeli przedmiotem jest przeniesienie własności nieruchomości, prawa użytkowania wieczystego lub
+spółdzielczego własnościowego prawa do lokalu mieszkalnego albo użytkowego, należy podać miejsce położenia nieruchomości.
+54. Województwo
+56. Gmina
+55. Powiat
+57. Ulica
+58. Nr domu
+60. Miejscowość
+59. Nr lokalu
+61. Kod pocztowy
+H. INFORMACJA O ZAŁĄCZNIKACH
+62. Liczba dołączonych załączników PCC-3/A
+└────┴────┘
+I. PODPIS PODATNIKA I OSÓB REPREZENTUJĄCYCH PODATNIKA
+I.1. PODPIS PODATNIKA
+63. Imię
+64. Nazwisko
+65. Data wypełnienia deklaracji (dzień - miesiąc - rok)
+66. Podpis podatnika
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+I.2. PODPISY OSÓB REPREZENTUJĄCYCH PODATNIKA
+67. Imię
+68. Nazwisko
+69. Data wypełnienia deklaracji (dzień - miesiąc - rok)
+70. Podpis osoby reprezentującej podatnika
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+71. Imię
+72. Nazwisko
+73. Data wypełnienia deklaracji (dzień - miesiąc - rok)
+74. Podpis osoby reprezentującej podatnika
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+Objaśnienia
+1)
+2)
+3)
+4)
+5)
+Przez urząd, do którego adresowana jest deklaracja rozumie się urząd skarbowy, przy pomocy którego właściwy w sprawie podatku od czynności cywilnoprawnych
+naczelnik urzędu skarbowego wykonuje swoje zadania.
+Zgodnie z art. 81 ustawy z dnia 29 sierpnia 1997 r. - Ordynacja podatkowa (Dz. U. z 2023 r. poz. 2383).
+W przypadku umowy sprzedaży, w której nie wyodrębniono wartości rzeczy lub praw majątkowych, do których mają zastosowanie różne stawki podatku, w poz. 26
+należy wpisać łączną wartość tych rzeczy lub praw majątkowych.
+W przypadku umowy pożyczki zwolnionej na podstawie art. 9 pkt 10 lit. b ustawy, w poz. 31 należy wpisać kwotę udzielonej pożyczki, a w poz. 32 i 33 należy wpisać 0.
+W przypadku ustanowienia hipoteki na zabezpieczenie wierzytelności istniejących, w poz. 40 należy wpisać kwotę zabezpieczonej wierzytelności; w przypadku
+ustanowienia hipoteki na zabezpieczenie wierzytelności o wysokości nieustalonej, w poz. 42 należy wpisać liczbę 19.
+Pouczenia
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie podatku na uszczuplenie grozi odpowiedzialność przewidziana w Kodeksie karnym skarbowym.
+W przypadku niezapłacenia w obowiązującym terminie kwoty podatku od czynności cywilnoprawnych z poz. 53 lub wpłacenia jej w niepełnej wysokości, niniejsza
+deklaracja stanowi podstawę do wystawienia tytułu wykonawczego, zgodnie z przepisami ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji
+(Dz. U. z 2023 r. poz. 2505).
+PCC-3(6)
+3/3

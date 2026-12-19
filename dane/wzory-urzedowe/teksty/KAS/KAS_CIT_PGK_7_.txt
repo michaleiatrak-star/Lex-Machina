@@ -1,0 +1,459 @@
+POLTAX
+INFORMACJA JEST SKŁADANA WYŁĄCZNIE ZA POMOCĄ ŚRODKÓW KOMUNIKACJI ELEKTRONICZNEJ
+1. Identyfikator podatkowy NIP PGK
+www.podatki.gov.pl
+3. Status
+2. Nr dokumentu
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+4. Identyfikator podatkowy NIP spółki tworzącej PGK
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+CIT/PGK
+Informacja o wysokości osiągniętego dochodu (poniesionej straty)
+przez spółkę tworzącą podatkową grupę kapitałową
+za rok podatkowy
+5. Od (dzień - miesiąc - rok)
+6. Do (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+Załącznik do zeznania CIT-8AB.
+A. Dane identyfikacyjne podatkowej grupy kapitałowej (PGK)
+7. Nazwa pełna
+B. Dane spółki tworzącej PGK
+B.1. Dane identyfikacyjne
+8. Nazwa pełna
+9. Spółka jest spółką dominującą w PGK (zaznaczyć właściwy kwadrat):
+❑ 1. tak
+❑ 2. nie
+B.2. Dane dodatkowe1)
+10. Spółka jest przedsiębiorstwem finansowym, o którym mowa w art. 15c ust. 16 ustawy (zaznaczyć właściwy kwadrat):
+❑
+❑
+1. tak
+11. Spółka korzysta ze zwolnień podatkowych w specjalnej strefie ekonomicznej na
+podstawie zezwolenia2) (zaznaczyć właściwy kwadrat):
+❑ 1. tak
+2. nie
+12. Dochód zwolniony od podatku osiągnięty z działalności gospodarczej
+prowadzonej na podstawie zezwolenia na terenie specjalnej strefy ekonomicznej 2)
+(wypełnić w przypadku zaznaczenia kwadratu nr 1 w poz. 11)
+zł,
+14. Data zakończenia zawartej / przedłużonej umowy PGK 2) (dzień – miesiąc – rok)
+❑ 2. nie
+13. Data zawarcia / przedłużenia umowy o utworzeniu PGK 2)
+(dzień – miesiąc – rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+15. Spółka poniosła koszty uzyskania przychodów na działalność badawczo-rozwojową
+(zaznaczyć właściwy kwadrat):
+❑
+❑
+gr
+16. Suma kosztów kwalifikowanych, o których mowa w art. 18d ust. 2 ustawy
+(wypełnić w przypadku zaznaczenia kwadratu nr 1 w poz. 15)
+1. tak
+2. nie
+Koszty finansowania dłużnego wyłączone z kosztów uzyskania przychodów zgodnie z art. 16 ust. 1 pkt 13f ustawy
+zł,
+gr
+zł,
+gr
+17.
+18. Spółka poniosła w roku podatkowym koszty stanowiące przerzucone dochody, o których mowa w art. 24aa ustawy 3)
+❑ 1. tak
+C. Ustalenie dochodu / straty W części C nie uwzględnia się przychodów oraz kosztów uzyskania przychodów będących podstawą ustalania dochodu
+zwolnionego z podatku, wskazanego w poz. 12.
+C.1. Przychody
+Przychody z zysków
+kapitałowych
+Przychody ze źródeł przychodów położonych na terytorium RP
+Nie dotyczy przychodów, o których mowa w art. 2 ust. 1, art. 21 i art. 22 ustawy, z zastrzeżeniem art. 7 ust. 3 ustawy.
+19.
+Przychody ze źródeł przychodów położonych poza terytorium RP
+Przychody równorzędne do kategorii przychodów wymienionych w art. 21 ust. 1 ustawy oraz przychody z dywidend i
+inne przychody z udziałów w zyskach osób prawnych niemających siedziby na terytorium RP.
+Przychody ze źródeł przychodów położonych poza terytorium RP - inne niż wymienione odpowiednio
+w poz. 21 lub 22
+21.
+Przychody uzyskane w następstwie wniesienia do spółki wkładu niepieniężnego w postaci komercjalizowanej
+własności intelektualnej, które na podstawie art. 12 ust. 1b pkt 5 ustawy,
+w zw. z art. 12 ustawy z dnia 4 listopada 2016 r. o zmianie niektórych ustaw określających warunki prowadzenia
+działalności innowacyjnej (Dz. U. poz. 1933, z późn. zm.), podlegają wykazaniu w roku podatkowym wskazanym
+w poz. 5 i 6
+25.
+Razem przychody
+W poz. 27 należy wpisać sumę kwot z poz. 19, 21, 23 i 25.
+W poz. 28 należy wpisać sumę kwot z poz. 20, 22, 24 i 26.
+27.
+Przychody z innych źródeł
+przychodów
+20.
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+22.
+zł,
+gr
+23.
+24.
+zł,
+gr
+26.
+zł,
+gr
+28.
+zł,
+gr
+CIT/PGK(7) 1/4
+POLTAX
+C.2. Koszty uzyskania przychodów
+INFORMACJA JEST SKŁADANA WYŁĄCZNIE ZA POMOCĄ ŚRODKÓW KOMUNIKACJI ELEKTRONICZNEJ
+www.podatki.gov.pl
+Koszty uzyskania przychodów
+z zysków kapitałowych
+Koszty uzyskania przychodów
+z innych źródeł przychodów
+Koszty uzyskania przychodów wymienionych odpowiednio w poz. 19 lub 20
+29.
+30.
+Koszty uzyskania przychodów wymienionych odpowiednio w poz. 21 lub 22
+31.
+Koszty uzyskania przychodów wymienionych odpowiednio w poz. 23 lub 24
+33.
+Koszty uzyskania przychodów wymienionych odpowiednio w poz. 25 lub 26
+35.
+Koszty, o których mowa w art. 15e ustawy, wyłączone w poprzednich pięciu latach podatkowych z kosztów
+uzyskania przychodów, podlegające na podstawie art. 15e ust. 9 ustawy w brzmieniu obowiązującym do dnia 31
+grudnia 2021 r. zaliczeniu do kosztów uzyskania przychodów w roku podatkowym wskazanym w poz. 5 i 6, zgodnie
+z art. 60 ust. 1 ustawy z dnia 29 października 2021 r. o zmianie ustawy o podatku dochodowym od osób fizycznych,
+ustawy o podatku dochodowym od osób prawnych oraz niektórych innych ustaw (Dz. U. poz. 2105, z późn. zm.)
+Razem koszty uzyskania przychodów
+W poz. 39 należy wpisać sumę kwot z poz. 29, 31, 33, 35 i 37. W poz. 40 należy wpisać sumę kwot z poz. 30, 32, 34, 36
+i 38.
+37.
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+32.
+zł,
+gr
+34.
+zł,
+gr
+36.
+zł,
+gr
+38.
+zł,
+gr
+39.
+40.
+zł,
+gr
+C.3. Dochód / strata
+Dochód / strata z zysków
+kapitałowych
+Dochód (art. 7 ust. 2 ustawy)
+Od kwoty odpowiednio z poz. 27 lub 28 należy odjąć kwotę odpowiednio z poz. 39 lub 40. Jeżeli różnica jest liczbą
+ujemną, należy wpisać 0.
+Strata (art. 7 ust. 2 ustawy)
+Od kwoty odpowiednio z poz. 39 lub 40 należy odjąć kwotę odpowiednio z poz. 27 lub 28. Jeżeli różnica jest liczbą
+ujemną, należy wpisać 0.
+Strata w związku z postanowieniami art. 7 ust. 3-4a ustawy oraz strata ze źródeł przychodów wykazanych
+odpowiednio w poz. 23 i 24 podlegająca za granicą odliczeniu od dochodu do opodatkowania
+41.
+Dochód
+Jeżeli w poz. odpowiednio 43 lub 44 wpisano 0, do kwoty z poz. odpowiednio 41 lub 42 należy dodać kwotę
+z poz. odpowiednio 45 lub 46. Jeżeli kwota z poz. odpowiednio 43 lub 44 jest większa od 0, a kwota
+z poz. odpowiednio 45 lub 46 jest większa od kwoty z poz. odpowiednio 43 lub 44, od kwoty z poz. odpowiednio 45
+lub 46 należy odjąć kwotę z poz. odpowiednio 43 lub 44. W pozostałych przypadkach należy wpisać 0.
+Strata
+Jeżeli kwota z poz. odpowiednio 43 lub 44 jest większa od 0 i większa od kwoty odpowiednio
+z poz. 45 lub 46, od kwoty z poz. odpowiednio 43 lub 44 należy odjąć kwotę z poz. odpowiednio
+45 lub 46. W pozostałych przypadkach należy wpisać 0.
+47.
+Dochód / strata z innych źródeł
+przychodów
+42.
+zł,
+gr
+43.
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+44.
+zł,
+gr
+45.
+46.
+zł,
+gr
+48.
+zł,
+gr
+49.
+50.
+zł,
+gr
+C.4. Dochody (przychody) wolne od podatku
+Dochody (przychody)
+z innych źródeł przychodów
+Dochody (przychody)
+z zysków kapitałowych
+Dochody (przychody) wolne od podatku uzyskane w roku podatkowym wskazanym w poz. 5 i 6
+51.
+Dochód po odliczeniu dochodów (przychodów) wolnych od podatku
+Od kwoty odpowiednio z poz. 47 lub 48 należy odjąć kwotę odpowiednio z poz. 51 lub 52. Jeżeli różnica jest liczbą
+ujemną, należy wpisać 0.
+53.
+52.
+zł,
+gr
+zł,
+gr
+zł,
+gr
+54.
+zł,
+gr
+D. Nieodliczone straty poniesione przed przystąpieniem do podatkowej grupy kapitałowej, do odliczenia
+od dochodu na podstawie art. 7a ust. 4 ustawy4)
+D.1. Straty z zysków kapitałowych
+Rok poniesienia straty
+Strata nieodliczona w latach ubiegłych
+56.
+55.
+57.
+zł,
+└────┴────┴────┴────┘
+gr
+59.
+58.
+gr
+62.
+gr
+65.
+gr
+68.
+└────┴────┴────┴────┘
+CIT/PGK(7)
+2/4
+zł,
+gr
+zł,
+gr
+zł,
+gr
+66.
+zł,
+└────┴────┴────┴────┘
+67.
+gr
+63.
+zł,
+└────┴────┴────┴────┘
+64.
+zł,
+60.
+zł,
+└────┴────┴────┴────┘
+61.
+Straty z lat ubiegłych podlegające odliczeniu
+od dochodu PGK
+Suma kwot z poz. 57, 60, 63, 66 i 69.
+Strata do odliczenia w roku bieżącym
+69.
+zł,
+gr
+70.
+zł,
+gr
+zł,
+gr
+POLTAX
+D.2. Straty z innych źródeł przychodów
+Rok poniesienia straty
+INFORMACJA JEST SKŁADANA WYŁĄCZNIE ZA POMOCĄ ŚRODKÓW KOMUNIKACJI ELEKTRONICZNEJ
+Strata nieodliczona w latach ubiegłych
+73.
+zł,
+└────┴────┴────┴────┘
+gr
+75.
+74.
+zł,
+gr
+78.
+zł,
+gr
+81.
+zł,
+gr
+zł,
+gr
+zł,
+gr
+82.
+zł,
+└────┴────┴────┴────┘
+gr
+84.
+83.
+gr
+79.
+└────┴────┴────┴────┘
+80.
+zł,
+76.
+└────┴────┴────┴────┘
+77.
+Straty z lat ubiegłych podlegające odliczeniu
+od dochodu PGK
+Suma kwot z poz. 73, 76, 79, 82 i 85.
+Strata do odliczenia w roku bieżącym
+72.
+71.
+www.podatki.gov.pl
+85.
+zł,
+└────┴────┴────┴────┘
+86.
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+E. Dane dodatkowe1)
+(wypełnić właściwe)
+87. Podatnik wybrał metodę ustalania różnic kursowych na podstawie
+przepisów o rachunkowości, o której mowa w art. 9b ust. 1 pkt 2 ustawy
+88. Podatnik rezygnuje ze stosowania metody ustalania różnic
+kursowych na podstawie przepisów o rachunkowości, o której mowa
+w art. 9b ust. 1 pkt 2 ustawy
+❑
+❑
+1. tak
+1. tak
+89. Podmiot powstały w wyniku podziału / połączenia oraz przejmujący całość / część innego podmiotu rezygnuje ze stosowania metody ustalania różnic
+kursowych na podstawie przepisów o rachunkowości, o której mowa w art. 9b ust. 1 pkt 2 ustawy
+❑ 1. tak
+90. Podatnik przeniósł tymczasowo składniki majątku poza terytorium Rzeczypospolitej Polskiej (zaznaczyć właściwy kwadrat):
+❑
+❑
+1. tak
+2. nie
+Wartość rynkowa składników majątku tymczasowo przeniesionych w roku podatkowym, za który jest składane
+zeznanie, poza terytorium Rzeczypospolitej Polskiej
+(poz. 91 wypełniają podatnicy, którzy w poz. 90 zaznaczyli kwadrat nr 1)
+91.
+92. Podatnik wybrał metodę ustalania daty powstania przychodów na podstawie art. 12 ust. 3g ustawy
+❑
+1. tak
+Koszty wyłączone z kosztów uzyskania przychodów na podstawie art. 16 ust. 1 pkt 13f ustawy
+93.
+94. Podatnik uwzględnia w kosztach uzyskania przychodów hipotetyczne odsetki od dopłat do spółki lub zysku przekazanego na kapitał rezerwowy lub zapasowy spółki, obliczone
+zgodnie z art. 15cb ust. 1 ustawy
+❑ 1. tak
+Łączne koszty hipotetycznych odsetek odliczone w roku podatkowym wskazanym w poz. 5 i 6
+(wypełnia się w przypadku zaznaczenia kwadratu w poz. 94)
+95.
+Koszty produkcji próbnej nowego produktu i wprowadzenia na rynek nowego produktu, odliczane na podstawie
+art. 18ea ustawy
+96.
+Koszty uzyskania przychodów poniesione w celu zwiększenia przychodów ze sprzedaży produktów, odliczane na
+podstawie art. 18eb ustawy
+97.
+Wydatki na nabycie udziałów (akcji) w innej spółce (ulga konsolidacyjna), odliczane na podstawie art. 18ec ustawy
+98.
+Wydatki poniesione na dokonanie pierwszej oferty publicznej, odliczane na podstawie
+art. 18ed ustawy
+99.
+Koszty uzyskania przychodów poniesione na działalność sportową, kulturalną oraz wspierającą szkolnictwo wyższe
+i naukę, odliczane na podstawie art. 18ee ustawy
+100.
+Wydatki na nabycie terminala płatniczego oraz wydatki związane z obsługą transakcji płatniczych przy użyciu
+terminala płatniczego, odliczane na podstawie art. 18ef ustawy
+101.
+Koszty uzyskania przychodów poniesione na robotyzację, odliczane na podstawie art. 38eb ustawy
+102.
+Kwota odliczenia, o którym mowa w art. 18eg ustawy
+103.
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+104. Spółka jest spółką nieruchomościową, o której mowa w art. 4a pkt 35 ustawy (zaznaczyć właściwy kwadrat):
+❑ 1. tak
+❑ 2. nie
+CIT/PGK(7) 3/4
+POLTAX
+F. Informacje o okresach zawieszenia
+INFORMACJA JEST SKŁADANA WYŁĄCZNIE ZA POMOCĄ ŚRODKÓW KOMUNIKACJI ELEKTRONICZNEJ
+www.podatki.gov.pl
+F.1. Informacja o okresie zawieszenia w roku podatkowym wykonywania działalności gospodarczej przez
+podatnika, o której mowa w art. 25 ust. 5a ustawy
+105. Okresy zawieszenia
+F.2. Informacja o okresie zawieszenia w roku podatkowym wykonywania działalności gospodarczej spółki
+jawnej lub spółki komandytowej
+Wypełnia podatnik, o którym mowa w art. 25 ust. 5b ustawy, będący wspólnikiem spółki jawnej lub spółki komandytowej, która w roku podatkowym zawiesiła
+prowadzenie działalności gospodarczej.
+106. Nazwy spółek i okresy zawieszenia
+Objaśnienia
+1)
+2)
+3)
+4)
+Dane dodatkowe zawarte w części B.2. i E dotyczą wyłącznie spółek tworzących PGK oraz spółki reprezentującej PGK w zakresie obowiązków PGK.
+Poz. 11-14 wypełnia spółka, która w poz. 11 zaznaczyła kwadrat nr 1.
+W przypadku poniesienia kosztów stanowiących przerzucone dochody, spółka tworząca PGK składa zeznanie CIT-8 wraz z załącznikiem CIT/PD (art. 24aa ust. 7 i 9
+ustawy).
+Wysokość odliczeń nie może przekroczyć 50% wysokości straty oraz nie może przekroczyć wysokości dochodu ze źródła przychodów osiągniętego przez spółkę
+w roku podatkowym, za który dokonuje się tego obniżenia. Dotyczy strat spółki poniesionych przed utworzeniem grupy, pod warunkiem spełnienia przesłanek
+określonych w art. 7a ust. 4 i 5 ustawy i w granicach określonych w przepisie art. 69b ustawy z dnia 29 października 2021 r. o zmianie ustawy o podatku
+dochodowym od osób fizycznych, ustawy o podatku dochodowym od osób prawnych oraz niektórych innych ustaw (Dz. U. poz. 2105, z późn. zm.).
+CIT/PGK(7)
+4/4

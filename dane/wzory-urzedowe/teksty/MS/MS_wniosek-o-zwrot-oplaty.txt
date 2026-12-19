@@ -1,0 +1,40 @@
+Warszawa,
+
+.……….…...………… r.
+
+imię i nazwisko lub nazwa instytucji
+
+e-Platforma MS
+adres (wraz z kodem)
+
+e-mail, numer tel. kontaktowego
+
+ms.gov.pl ems.ms.gov.pl krk.ms.gov.pl ekrk.ms.gov.pl
+
+WNIOSEK O ZWROT OPŁATY
+Data uiszczenia opłaty
+Kwota w PLN
+Kwota słownie
+Tytułem
+Sygnatura / numer wniosku
+Nr KW1
+Id płatności2
+Numer rachunku, na który ma być dokonany zwrot:
+
+W przypadku zwrotu na zagraniczny rachunek bankowy niezbędne jest podanie
+kodu BIC oraz IBAN.
+Kod BIC
+
+IBAN
+
+Przekaz pocztowy na adres3
+
+Podpis Wnioskodawcy
+
+1
+
+Jeśli dotyczy
+Jeśli dotyczy płatności wykonanej przez system e-płatności
+3
+Jeśli dotyczy, jeśli nie – pozostawić puste.
+2

@@ -1,0 +1,437 @@
+=== plik: załącznik-1-akc-4-akc-4zo-11.pdf ===
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY.
+Składanie w postaci elektronicznej: www.puesc.gov.pl
+1. Identyfikator podatkowy NIP/numer PESEL
+(niepotrzebne skreślić)
+podatnika
+2. Nr dokumentu
+3. Status
+AKC−4/AKC−4zo(niepotrzebne skreślić), 1)
+DEKLARACJA W SPRAWIE PODATKU AKCYZOWEGO
+za
+4. Miesiąc
+5. Rok
+Podstawa prawna:
+Art. 21 ust. 1 pkt 1, art. 24 ust. 1 pkt 2 i 3, art. 24b ust. 1 pkt 2 i 3 oraz art. 106 ust. 1 pkt 1 ustawy z dnia 6 grudnia 2008 r. o podatku akcyzowym,
+zwanej dalej „ustawą”.
+Termin składania:
+Do 25. dnia miesiąca następującego po miesiącu, w którym powstał obowiązek podatkowy; w przypadku energii elektrycznej – zgodnie z art. 24
+ust. 1 pkt 2 i 3 ustawy; w przypadku wyrobów gazowych – zgodnie z art. 24b ust.1 pkt 2 i 3 ustawy.
+Miejsce składania:
+Urząd skarbowy, przy pomocy którego wykonuje swoje zadania naczelnik urzędu skarbowego właściwy ze względu na miejsce wykonywania
+czynności lub wystąpienia stanów faktycznych, podlegających opodatkowaniu podatkiem akcyzowym; jeżeli czynności podlegające opodatkowaniu
+są wykonywane lub stany faktyczne podlegające opodatkowaniu występują na obszarze właściwości miejscowej dwóch lub więcej naczelników
+urzędów skarbowych – zgodnie z art. 14 ust. 4–4f ustawy; jeżeli właściwym organem podatkowym jest Naczelnik Trzeciego Urzędu Skarbowego
+Warszawa-Śródmieście w Warszawie, to miejscem składania jest Trzeci Urząd Skarbowy Warszawa-Śródmieście w Warszawie.
+A. WŁAŚCIWY ORGAN I CEL SKŁADANIA DEKLARACJI
+6. Naczelnik urzędu skarbowego
+7. Cel złożenia formularza (zaznaczyć właściwy kwadrat):
+❑ 1. złożenie deklaracji
+❑ 2. korekta deklaracji2)
+B. DANE PODATNIKA
+B.1. DANE IDENTYFIKACYJNE
+8. Rodzaj podatnika (zaznaczyć właściwy kwadrat):
+❑ 1. podatnik niebędący osobą fizyczną
+❑ 2. osoba fizyczna
+9. Nazwa pełna3) /Nazwisko, pierwsze imię4)
+B.2. ADRES SIEDZIBY3) / ADRES ZAMIESZKANIA4)
+10. Kraj
+11. Województwo
+12. Powiat
+13. Gmina
+14. Ulica
+15. Nr domu
+17. Miejscowość
+16. Nr lokalu
+18. Kod pocztowy
+C. ZESTAWIENIE PODATKU AKCYZOWEGO WEDŁUG GRUP WYROBÓW
+Ogółem podatek akcyzowy od alkoholu etylowego
+Kwota z poz. 14 formularza/formularzy nr 1, 2, 3 .... AKC-4/A.
+19.
+Ogółem podatek akcyzowy od wina, napojów fermentowanych i wyrobów pośrednich
+Kwota z poz. 14 formularza/formularzy nr 1, 2, 3 ... AKC-4/B.
+20.
+Ogółem podatek akcyzowy od piwa
+Kwota z poz. 14 formularza/formularzy nr 1, 2, 3 ... AKC-4/C.
+21.
+zł
+zł
+zł
+AKC-4/AKC-4zo(11)
+1/3
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY.
+Składanie w postaci elektronicznej: www.puesc.gov.pl
+Ogółem podatek akcyzowy od paliw silnikowych (z wyłączeniem gazu)
+Kwota z poz. 14 formularza/formularzy nr 1, 2, 3 ... AKC-4/D.
+22.
+Ogółem podatek akcyzowy od samochodów osobowych
+Kwota z poz. 13 formularza AKC-4/E.
+23.
+Ogółem podatek akcyzowy od wyrobów tytoniowych
+Kwota z poz. 14 formularza/formularzy nr 1, 2, 3 ... AKC-4/F.
+24.
+Ogółem podatek akcyzowy od energii elektrycznej
+Kwota z poz. 12 formularza AKC-4/H.
+25.
+Ogółem podatek akcyzowy od paliw opałowych (z wyłączeniem wyrobów węglowych i wyrobów gazowych)
+Kwota z poz. 14 formularza/formularzy nr 1, 2, 3 ... AKC-4/I.
+26.
+Ogółem podatek akcyzowy od gazu do napędu silników spalinowych
+Kwota z poz. 14 formularza/formularzy nr 1, 2, 3 ... AKC-4/J.
+27.
+Ogółem podatek akcyzowy od preparatów smarowych, olejów smarowych i pozostałych olejów
+Kwota z poz. 13 formularza/formularzy nr 1, 2, 3 ... AKC-4/K.
+28.
+Ogółem podatek akcyzowy od wyrobów gazowych (z wyłączeniem gazu do napędu silników spalinowych)
+Kwota z poz. 14 formularza AKC-4/L.
+29.
+Ogółem podatek akcyzowy od płynu do papierosów elektronicznych
+Kwota z poz. 13 formularza/formularzy nr 1, 2, 3 ... AKC-4/M.
+30.
+zł
+zł
+zł
+zł
+zł
+zł
+zł
+zł
+zł
+.
+Ogółem podatek akcyzowy od wyrobów nowatorskich
+Kwota z poz. 13 formularza/formularzy nr 1, 2, 3 ... AKC-4/N.
+31.
+zł
+.
+Ogółem podatek akcyzowy od saszetek nikotynowych
+Kwota z poz. 13 formularza/formularzy nr 1, 2, 3 ... AKC-4/O.
+32.
+Ogółem podatek akcyzowy od innych wyrobów nikotynowych
+Kwota z poz. 13 formularza/formularzy nr 1, 2, 3 ... AKC-4/P.
+33.
+Ogółem podatek akcyzowy od urządzeń do waporyzacji
+Kwota z poz. 13 formularza/formularzy nr 1, 2, 3 ... AKC-4/R.
+34.
+Razem podatek akcyzowy
+Suma kwot z poz. od 19 do 34.
+35.
+zł
+zł
+zł
+zł
+D. ROZLICZENIE PODATKU AKCYZOWEGO
+Kwota stanowiąca wartość podatkowych znaków akcyzy
+Suma kwot z poz. 15 formularza/formularzy AKC-4/A, AKC-4/B i AKC-4/F oraz z poz. 14 formularza/formularzy
+AKC-4/M, AKC-4/N, AKC-4/O, AKC-4/P i AKC-4/R.
+36.
+Wpłaty dzienne
+Suma kwot z poz. 176 formularza AKC-4/A, AKC-4/B i AKC-4/F, z poz. 175 formularza AKC-4/C, AKC-4/D,
+AKC-4/I, AKC-4/J, AKC-4/M, AKC-4/N, AKC-4/O, AKC-4/P i AKC-4/R oraz z poz. 174 formularza AKC-4/K.
+37.
+Dokonana przedpłata podatku akcyzowego
+Suma kwot z poz. 21 deklaracji AKC-PA (A), AKC-PA (B), AKC-PA (C), AKC-PA (D), AKC-PA (F),
+AKC-PA (I), AKC-PA (J), AKC-PA (K), AKC-PA (M), AKC-PA (N), AKC-PA (O), AKC-PA (P) i AKC-PA (R)
+złożonej/złożonych za miesiąc, którego niniejsza deklaracja dotyczy.
+38.
+zł
+zł
+zł
+E. WYSOKOŚĆ PODATKU AKCYZOWEGO PRZYPADAJĄCEGO DO ZAPŁATY
+Nadwyżka wpłat do rozliczenia z poprzedniej deklaracji
+39.
+zł
+w tym nadwyżka
+przedpłaty
+Podatek do zapłaty
+Od kwoty z poz. 35 należy odjąć sumę kwot z poz. 36, 37, 38 i 39. Jeżeli różnica jest liczbą
+ujemną, należy wpisać 0.
+Nadwyżka wpłat do rozliczenia
+Od sumy kwot z poz. 36, 37, 38 i 39 należy odjąć kwotę z poz. 35. Jeżeli różnica jest liczbą
+ujemną, należy wpisać 0.
+2/3
+zł
+41.
+zł
+42.
+zł
+w tym nadwyżka
+przedpłaty
+AKC-4/AKC-4zo(11)
+40.
+43.
+zł
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY.
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY.
+Składanie w postaci elektronicznej: www.puesc.gov.pl
+: www.puesc.gov.pl
+F. INFORMACJA O ZAŁĄCZNIKACH
+W każdej z poniższych pozycji należy podać liczbę dołączonych formularzy o podanym symbolu.
+44.
+45.
+46.
+47.
+48.
+49.
+50.
+51.
+AKC-4/A
+AKC-4/B
+AKC-4/C
+AKC-4/D
+AKC-4/E
+AKC-4/F
+AKC-4/H
+AKC-4/I
+52.
+53.
+54.
+55.
+56.
+57.
+58.
+59.
+AKC-4/J
+AKC-4/K
+AKC-4/L
+AKC-4/M
+AKC-4/N
+AKC-4/O
+AKC-4/P
+AKC-4/R
+G. PODPIS PODATNIKA LUB OSOBY REPREZENTUJĄCEJ PODATNIKA
+60. Imię
+61. Nazwisko
+62. Podpis podatnika lub osoby reprezentującej podatnika
+63. Identyfikator podatkowy NIP/numer PESEL(niepotrzebne skreślić) osoby składającej podpis
+64. Data wypełnienia deklaracji (dzień – miesiąc – rok)
+-
+-
+65. Numer telefonu lub adres e-mail podatnika lub osoby reprezentującej podatnika (pozycja nieobowiązkowa)
+H. ADNOTACJE URZĘDU SKARBOWEGO5)
+66. Uwagi urzędu skarbowego
+67. Identyfikator przyjmującego formularz
+1)
+2)
+3)
+4)
+5)
+68. Podpis przyjmującego formularz
+Objaśnienia
+Jeżeli deklaracja jest składana przez zarejestrowanego odbiorcę w związku z nabyciem wewnątrzwspólnotowym wyrobów akcyzowych,
+należy przekreślić wyrazy AKC-4; w pozostałych przypadkach należy przekreślić wyrazy AKC-4zo.
+Zgodnie z art. 81 albo art. 81b § 1a ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa. W przypadku korekty, o której mowa w art. 81
+§ 2b (tj. gdy z korekty deklaracji wynika nadpłata w wysokości większej niż 10 000 zł) albo art. 81b § 1a ustawy z dnia 29 sierpnia 1997 r. –
+Ordynacja podatkowa, korektę składa się wraz z uzasadnieniem przyczyn korekty.
+Dotyczy podatników niebędących osobami fizycznymi.
+Dotyczy podatników będących osobami fizycznymi.
+Część H nie jest wypełniana w przypadku otrzymania przez urząd skarbowy deklaracji za pomocą środków komunikacji elektronicznej.
+W deklaracji AKC-4/AKC-4zo oraz w formularzach stanowiących załączniki do deklaracji AKC-4/AKC-4zo podstawy opodatkowania (wyrażone
+kwotowo) i kwoty podatków zaokrągla się do pełnych złotych w ten sposób, że końcówki kwot wynoszące mniej niż 50 groszy pomija się,
+a końcówki kwot wynoszące 50 i więcej groszy podwyższa się do pełnych złotych – zgodnie z art. 63 § 1 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja
+podatkowa.
+Pouczenia
+W przypadku niewpłacenia w obowiązującym terminie podatku z poz. 41 lub wpłacenia go w niepełnej wysokości niniejsza deklaracja stanowi
+podstawę do wystawienia tytułu wykonawczego zgodnie z przepisami ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji.
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie podatku na uszczuplenie grozi odpowiedzialność przewidziana w Kodeksie karnym
+skarbowym.
+AKC-4/AKC-4zo(11)
+3/3
+
+=== plik: załącznik-1-akc-4-akc-4zo-11.docx ===
+1. Identyfikator podatkowy NIP/numer PESEL(niepotrzebne skreślić) podatnika
+2. Nr dokumentu
+3. Status
+AKC−4/AKC−4zo(niepotrzebne skreślić), 1)
+DEKLARACJA W SPRAWIE PODATKU AKCYZOWEGO
+za
+4. Miesiąc
+5. Rok
+Podstawa prawna:
+Art. 21 ust. 1 pkt 1, art. 24 ust. 1 pkt 2 i 3, art. 24b ust. 1 pkt 2 i 3 oraz art. 106 ust. 1 pkt 1 ustawy z dnia 6 grudnia 2008 r. o podatku akcyzowym, zwanej dalej „ustawą”.
+Termin składania:
+Do 25. dnia miesiąca następującego po miesiącu, w którym powstał obowiązek podatkowy; w przypadku energii elektrycznej – zgodnie z art. 24 ust. 1 pkt 2 i 3 ustawy; w przypadku wyrobów gazowych – zgodnie z art. 24b ust.1 pkt 2 i 3 ustawy.
+Miejsce składania:
+Urząd skarbowy, przy pomocy którego wykonuje swoje zadania naczelnik urzędu skarbowego właściwy ze względu na miejsce wykonywania czynności lub wystąpienia stanów faktycznych, podlegających opodatkowaniu podatkiem akcyzowym; jeżeli czynności podlegające opodatkowaniu są wykonywane lub stany faktyczne podlegające opodatkowaniu występują na obszarze właściwości miejscowej dwóch lub więcej naczelników urzędów skarbowych – zgodnie z art. 14 ust. 4–4f ustawy; jeżeli właściwym organem podatkowym jest Naczelnik Trzeciego Urzędu Skarbowego Warszawa-Śródmieście w Warszawie, to miejscem składania jest Trzeci Urząd Skarbowy Warszawa-Śródmieście w Warszawie.
+A. WŁAŚCIWY ORGAN I CEL SKŁADANIA DEKLARACJI
+6. Naczelnik urzędu skarbowego
+7. Cel złożenia formularza (zaznaczyć właściwy kwadrat):
+❑  1. złożenie deklaracji                 ❑   2. korekta deklaracji2)
+B. DANE PODATNIKA
+B.1. DANE IDENTYFIKACYJNE
+8. Rodzaj podatnika (zaznaczyć właściwy kwadrat):
+❑  1. podatnik niebędący osobą fizyczną                           ❑  2. osoba fizyczna
+9. Nazwa pełna3) /Nazwisko, pierwsze imię4)
+B.2. ADRES SIEDZIBY3) / ADRES ZAMIESZKANIA4)
+10. Kraj
+11. Województwo
+12. Powiat
+13. Gmina
+14. Ulica
+15. Nr domu
+16. Nr lokalu
+17. Miejscowość
+18. Kod pocztowy
+C. ZESTAWIENIE PODATKU AKCYZOWEGO WEDŁUG GRUP WYROBÓW
+Ogółem podatek akcyzowy od alkoholu etylowego
+Kwota z poz. 14 formularza/formularzy nr 1, 2, 3 ....  AKC-4/A.
+19.
+zł
+Ogółem podatek akcyzowy od wina, napojów fermentowanych i wyrobów pośrednich
+Kwota z poz. 14 formularza/formularzy nr 1, 2, 3 ...   AKC-4/B.
+20.
+zł
+Ogółem podatek akcyzowy od piwa
+Kwota z poz. 14 formularza/formularzy nr 1, 2, 3 ...   AKC-4/C.
+21.
+zł
+Ogółem podatek akcyzowy od paliw silnikowych (z wyłączeniem gazu)
+Kwota z poz. 14 formularza/formularzy nr 1, 2, 3 ...   AKC-4/D.
+22.
+zł
+Ogółem podatek akcyzowy od samochodów osobowych
+Kwota z poz. 13 formularza AKC-4/E.
+23.
+zł
+Ogółem podatek akcyzowy od wyrobów tytoniowych
+Kwota z poz. 14 formularza/formularzy nr 1, 2, 3 ...   AKC-4/F.
+24.
+zł
+Ogółem podatek akcyzowy od energii elektrycznej
+Kwota z poz. 12 formularza AKC-4/H.
+25.
+zł
+Ogółem podatek akcyzowy od paliw opałowych (z wyłączeniem wyrobów węglowych i wyrobów gazowych)
+Kwota z poz. 14 formularza/formularzy nr 1, 2, 3 ...   AKC-4/I.
+26.
+zł
+Ogółem podatek akcyzowy od gazu do napędu silników spalinowych
+Kwota z poz. 14 formularza/formularzy nr 1, 2, 3 ...   AKC-4/J.
+27.
+zł
+Ogółem podatek akcyzowy od preparatów smarowych, olejów smarowych i pozostałych olejów
+Kwota z poz. 13 formularza/formularzy nr 1, 2, 3 ...   AKC-4/K.
+28.
+zł
+Ogółem podatek akcyzowy od wyrobów gazowych (z wyłączeniem gazu do napędu silników spalinowych)
+Kwota z poz. 14 formularza AKC-4/L.
+29.
+zł
+Ogółem podatek akcyzowy od płynu do papierosów elektronicznych
+Kwota z poz. 13 formularza/formularzy nr 1, 2, 3 ...   AKC-4/M.
+30.
+zł                                                                                                                                                                                                                                 .
+Ogółem podatek akcyzowy od wyrobów nowatorskich
+Kwota z poz. 13 formularza/formularzy nr 1, 2, 3 ...   AKC-4/N.
+31.
+zł                                                                                   .
+Ogółem podatek akcyzowy od saszetek nikotynowych
+Kwota z poz. 13 formularza/formularzy nr 1, 2, 3 ...   AKC-4/O.
+32.
+                                                                              zł
+Ogółem podatek akcyzowy od innych wyrobów nikotynowych
+Kwota z poz. 13 formularza/formularzy nr 1, 2, 3 ...   AKC-4/P.
+33.
+                                                                              zł
+Ogółem podatek akcyzowy od urządzeń do waporyzacji
+Kwota z poz. 13 formularza/formularzy nr 1, 2, 3 ...   AKC-4/R.
+34.
+                                                                              zł
+Razem podatek akcyzowy
+Suma kwot z poz. od 19 do 34.
+35.
+                                                                              zł
+D. ROZLICZENIE PODATKU AKCYZOWEGO
+Kwota stanowiąca wartość podatkowych znaków akcyzy
+Suma kwot z poz. 15 formularza/formularzy AKC-4/A, AKC-4/B i AKC-4/F oraz z poz. 14 formularza/formularzy AKC-4/M, AKC-4/N, AKC-4/O, AKC-4/P i AKC-4/R.
+36.
+zł
+Wpłaty dzienne
+Suma kwot z poz. 176 formularza AKC-4/A, AKC-4/B i AKC-4/F, z poz. 175 formularza AKC-4/C, AKC-4/D, AKC-4/I, AKC-4/J, AKC-4/M, AKC-4/N, AKC-4/O, AKC-4/P i AKC-4/R oraz z poz. 174 formularza AKC-4/K.
+37.
+zł
+Dokonana przedpłata podatku akcyzowego
+Suma kwot z poz. 21 deklaracji AKC-PA (A), AKC-PA (B), AKC-PA (C), AKC-PA (D), AKC-PA (F),
+AKC-PA (I), AKC-PA (J), AKC-PA (K), AKC-PA (M), AKC-PA (N), AKC-PA (O), AKC-PA (P) i AKC-PA (R) złożonej/złożonych za miesiąc, którego niniejsza deklaracja dotyczy.
+38.
+zł
+E. WYSOKOŚĆ PODATKU AKCYZOWEGO PRZYPADAJĄCEGO DO ZAPŁATY
+Nadwyżka wpłat do rozliczenia z poprzedniej deklaracji
+39.
+zł
+w tym nadwyżka przedpłaty
+40.
+zł
+Podatek do zapłaty
+Od kwoty z poz. 35 należy odjąć sumę kwot z poz. 36, 37, 38 i 39. Jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+41.
+zł
+Nadwyżka wpłat do rozliczenia
+Od sumy kwot z poz. 36, 37, 38 i 39 należy odjąć kwotę z poz. 35. Jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+42.
+zł
+w tym nadwyżka przedpłaty
+43.
+zł
+F. INFORMACJA O ZAŁĄCZNIKACH
+W każdej z poniższych pozycji należy podać liczbę dołączonych formularzy o podanym symbolu.
+44.
+AKC-4/A
+45.
+AKC-4/B
+46.
+AKC-4/C
+47.
+AKC-4/D
+48.
+AKC-4/E
+49.
+AKC-4/F
+50.
+AKC-4/H
+51.
+AKC-4/I
+52.
+AKC-4/J
+53.
+AKC-4/K
+54.
+AKC-4/L
+55.
+AKC-4/M
+56.
+AKC-4/N
+57.
+AKC-4/O
+58.
+AKC-4/P
+59.
+AKC-4/R
+G. PODPIS PODATNIKA LUB OSOBY REPREZENTUJĄCEJ PODATNIKA
+60. Imię
+61. Nazwisko
+62. Podpis podatnika lub osoby reprezentującej podatnika
+63. Identyfikator podatkowy NIP/numer PESEL(niepotrzebne skreślić) osoby składającej podpis
+64. Data wypełnienia deklaracji (dzień – miesiąc – rok)
+-
+-
+65. Numer telefonu lub adres e-mail podatnika lub osoby reprezentującej podatnika (pozycja nieobowiązkowa)
+H. ADNOTACJE URZĘDU SKARBOWEGO5)
+66. Uwagi urzędu skarbowego
+67. Identyfikator przyjmującego formularz
+68. Podpis przyjmującego formularz
+Objaśnienia
+1)
+Jeżeli deklaracja jest składana przez zarejestrowanego odbiorcę w związku z nabyciem wewnątrzwspólnotowym wyrobów akcyzowych, należy przekreślić wyrazy AKC-4; w pozostałych przypadkach należy przekreślić wyrazy AKC-4zo.
+2)
+Zgodnie z art. 81 albo art. 81b § 1a ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa. W przypadku korekty, o której mowa w art. 81 § 2b (tj. gdy z korekty deklaracji wynika nadpłata w wysokości większej niż 10 000 zł) albo art. 81b § 1a ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa, korektę składa się wraz z uzasadnieniem przyczyn korekty.
+3)
+Dotyczy podatników niebędących osobami fizycznymi.
+4)
+Dotyczy podatników będących osobami fizycznymi.
+5)
+Część H nie jest wypełniana w przypadku otrzymania przez urząd skarbowy deklaracji za pomocą środków komunikacji elektronicznej.
+W deklaracji AKC-4/AKC-4zo oraz w formularzach stanowiących załączniki do deklaracji AKC-4/AKC-4zo podstawy opodatkowania (wyrażone kwotowo) i kwoty podatków zaokrągla się do pełnych złotych w ten sposób, że końcówki kwot wynoszące mniej niż 50 groszy pomija się,                                          a końcówki kwot wynoszące 50 i więcej groszy podwyższa się do pełnych złotych – zgodnie z art. 63 § 1 ustawy z dnia 29 sierpnia 1997 r. –   Ordynacja podatkowa.
+Pouczenia
+W przypadku niewpłacenia w obowiązującym terminie podatku z poz. 41 lub wpłacenia go w niepełnej wysokości niniejsza deklaracja stanowi podstawę do wystawienia tytułu wykonawczego zgodnie z przepisami ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji.
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie podatku na uszczuplenie grozi odpowiedzialność przewidziana w Kodeksie karnym skarbowym.
+

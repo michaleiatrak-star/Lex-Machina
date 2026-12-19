@@ -1,5 +1,6 @@
 # CHANGELOG — dr-02-prawo-cywilne-rodzinne-gospodarcze
 
+- 3.153 (2026-12-19): indeks WZORY-URZEDOWE.md: formularze urzędów (ZUS, KRUS, KAS, MS, biznes.gov.pl, e-Justice) jako spis kategorii z liczbą i odesłaniem do indeks-<URZĄD>.md w JUR:wzory-urzedowe
 - 3.152 (2026-12-19): Nowy moduł mod-KC-umowy-nazwane (4 części: sprzedaż/rękojmia B2B/dostawa/zamiana, dzierżawa/użyczenie/rachunek bankowy, komis/przewóz/spedycja/przechowanie/hotel/skład, poręczenie/darowizna/renta/dożywocie/ugoda) — kwalifikatory odczytane z t.j. KC 2026/795 w ELI; wiersz MAPA-AKTOW; WZORY-URZEDOWE.md dziedziny: wzory z rozporządzeń (rejestr JUR:wzory-urzedowe, ELI), czytane przez indeks prawa aplikacji z codzienną kontrolą zmian; odesłanie w SKILL.md
 - 3.151 (2026-12-19): MAPA-AKTOW: KRS — Krajowy Rejestr Sądowy (wpis, zmiana zarządu, S24, zwrot przez referendarza); księgi wieczyste (odmowa wpisu, skarga na referendarza, uzgodnienie treści księgi, sprawdzenie przed zakupem)
 - 3.150 (2026-12-19): Typowe sprawy wg obciążenia sądów (MS 2024): KC Sekcja P — umowa pożyczki (art. 720–724, 720¹–720², 74, 118, 120, 359, 481; ELI 2026-12-19); MAPA-AKTOW: pożyczka, zalanie mieszkania, rękojmia (samochód używany), licytacja nieruchomości, egzekucja z wynagrodzenia

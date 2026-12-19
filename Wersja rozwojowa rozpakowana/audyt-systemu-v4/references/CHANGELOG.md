@@ -1,5 +1,6 @@
 # CHANGELOG — audyt-systemu-v4
 
+- 6.294 (2026-12-19): wzory_urzedowe.py: wlacz-urzedy, aktualizuj-urzedy (crawler w katalogu tymczasowym usuwanym po przebiegu, ochrona przed ubytkiem > 10% wpisów, poprzednia kopia przy niedostępnym pliku), indeksy urzędów; crawlery scripts/wzory/crawl_*.py; kontrola online akceptuje USUNIETY i zgłasza BŁĄD jako ostrzeżenie
 - 6.293 (2026-12-19): wzory_urzedowe.py (rejestr wzorów z ELI i urzędów, kopie z proweniencją poza paczką, kontrola offline/online, indeksy dziedzin); T54 w regresji i mutacja w T49; workflow tygodniowy
 - 6.292 (2026-12-19): F-246 MOD-PEER-REVIEW 2.1.0: trzecia rola przeciwnik-procesowy (pełnomocnik drugiej strony; PP-1 rejestr atrybucji, PP-2..PP-6); reguła R-8 - twierdzenie przypisane przeciwnikowi bez źródła w jego pismach = KRYTYCZNA; rejestr_twierdzen.py: flaga ATRYBUCJA łapie formy rzeczownikowe (Zastrzeżenie, że / stanowisko, iż), test
 - 6.291 (2026-12-19): F-245 MOD-PEER-REVIEW 2.0.0: recenzent-niezalezny zastąpiony dwiema izolowanymi rolami - sedzia-referent (organ i procedura właściwe dla sprawy, SR-1..SR-7) i red-team-strony (pre-mortem Klein 2007, steelman, RT-1..RT-6); reguły R-1..R-7 z testu na sprawie pracy; PEER-APPLY PA-6, PA-7

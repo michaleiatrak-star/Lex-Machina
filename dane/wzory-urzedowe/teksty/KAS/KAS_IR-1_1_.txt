@@ -1,0 +1,183 @@
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+1. Identyfikator podatkowy NIP/numer PESEL (niepotrzebne skreślić)1)
+2. Nr dokumentu
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+IR-1
+INFORMACJA O GRUNTACH
+Podstawa prawna:
+Składający:
+Termin składania:
+Miejsce składania:
+Art. 6a ust. 5 i 9 ustawy z dnia 15 listopada 1984 r. o podatku rolnym (Dz. U. z 2017 r. poz. 1892, z późn. zm.), zwanej dalej
+„ustawą”.
+Osoby fizyczne będące właścicielami gruntów, posiadaczami samoistnymi gruntów, użytkownikami wieczystymi gruntów,
+posiadaczami gruntów stanowiących własność Skarbu Państwa lub jednostki samorządu terytorialnego, a także będące
+posiadaczami gruntów na podstawie umowy zawartej stosownie do przepisów o ubezpieczeniu społecznym rolników lub
+przepisów dotyczących uzyskiwania rent strukturalnych.
+W terminie 14 dni od dnia zaistnienia okoliczności uzasadniających powstanie albo wygaśnięcie obowiązku podatkowego
+lub od dnia zaistnienia zmian mających wpływ na wysokość opodatkowania, o których mowa w art. 6a ust. 4 ustawy.
+Organ podatkowy właściwy ze względu na miejsce położenia przedmiotów opodatkowania.
+A. MIEJSCE I CEL SKŁADANIA INFORMACJI
+3. Nazwa i adres siedziby organu podatkowego
+4. Cel złożenia formularza (zaznaczyć właściwy kwadrat):
+❑1. złożenie informacji
+❑2. korekta informacji
+2)
+5. Okres – od którego informacja obowiązuje
+(miesiąc - rok) └────┴────┘-└────┴────┴────┴────┘
+B. PODMIOT ZOBOWIĄZANY DO ZŁOŻENIA INFORMACJI
+6. Rodzaj podmiotu (zaznaczyć właściwy kwadrat):
+❑1. właściciel, użytkownik wieczysty lub posiadacz ❑2. współwłaściciel, współużytkownik wieczysty lub współposiadacz
+C. DANE PODATNIKA
+C.1. DANE IDENTYFIKACYJNE
+7. Nazwisko
+8. Pierwsze imię
+9. Identyfikator REGON (w przypadku osób fizycznych REGON podaje się, o ile został nadany)
+└────┴────┴────┴────┴────┴────┴────┴────┴────┘
+Pola 10, 11, 12 wypełnia osoba fizyczna w przypadku, gdy numer PESEL nie został nadany.
+10. Data urodzenia (dzień - miesiąc - rok)
+11. Imię ojca
+12. Imię matki
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+C.2. ADRES ZAMIESZKANIA
+13. Kraj
+16. Gmina
+14. Województwo
+15. Powiat
+17. Ulica
+20. Miejscowość
+18. Nr domu
+19. Nr lokalu
+21. Kod pocztowy
+C.3. ADRES DO DORĘCZEŃ Należy wypełnić tylko wówczas, gdy adres do doręczeń jest inny niż w części C.2.
+22. Kraj
+25. Gmina
+23. Województwo
+24. Powiat
+26. Ulica
+29. Miejscowość
+27. Nr domu
+28. Nr lokalu
+30. Kod pocztowy
+D. OŚWIADCZENIE O POSIADANIU GOSPODARSTWA ROLNEGO3)
+31. Oświadczenie (zaznaczyć właściwy kwadrat):
+❑1. posiadam gospodarstwo rolne
+❑2. nie posiadam gospodarstwa rolnego
+IR-1(1)
+1/3
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+E. DANE O UŻYTKACH ROLNYCH STANOWIĄCYCH GOSPODARSTWO ROLNE PODLEGAJĄCYCH OPODATKOWANIU4)
+E.1. GRUNTY ORNE
+Klasa użytków rolnych
+I
+II
+32.
+IIIa
+33.
+34.
+IIIb
+IVa
+35.
+IVb
+36.
+37.
+Powierzchnia w ha
+E.2. ŁĄKI I PASTWISKA
+Klasa użytków rolnych
+I
+II
+38.
+III
+39.
+IV
+40.
+41.
+Powierzchnia w ha
+E.3. SADY
+Klasa użytków rolnych
+I
+42.
+II
+43.
+III, IIIa
+44.
+IIIb
+IV, IVa
+45.
+IVb
+46.
+47.
+Powierzchnia w ha
+E.4. GRUNTY POD STAWAMI ZARYBIONYMI - łososiem, trocią, głowacicą, palią i pstrągiem,
+GRUNTY ROLNE ZABUDOWANE oraz UŻYTKI ROLNE O NIEUSTALONYM PRZELICZNIKU
+POWIERZCHNI
+Powierzchnia w ha
+48.
+E.5. GRUNTY POD STAWAMI ZARYBIONYMI - innymi gatunkami ryb, GRUNTY POD STAWAMI
+NIEZARYBIONYMI, GRUNTY POD ROWAMI
+Powierzchnia w ha
+49.
+F. DANE O UŻYTKACH ROLNYCH NIESTANOWIĄCYCH GOSPODARSTWA
+ROLNEGO - PODLEGAJĄCYCH OPODATKOWANIU4)
+Powierzchnia w ha
+50.
+G. INFORMACJA O ZAŁĄCZNIKACH Informację należy składać wraz z odpowiednimi załącznikami, które stanowią jej integralną
+część.
+51. Liczba załączników ZIR-1
+52. Liczba załączników ZIR-2
+└────┴────┴────┘
+└────┴────┴────┘
+53. Dołączono załącznik ZIR-3
+❑1. tak
+❑2. nie
+H. DODATKOWE INFORMACJE
+Podanie informacji w części H nie jest obowiązkowe.
+54. Telefon podatnika / osoby reprezentującej podatnika5)
+55. E-mail podatnika / osoby reprezentującej podatnika5)
+56. Inne (np. określenie zdarzenia powodującego obowiązek złożenia informacji lub korekty informacji, wskazanie gmin, na terenie których położone są użytki rolne
+stanowiące gospodarstwo rolne)
+I. PODPIS PODATNIKA (PODATNIKÓW) / OSOBY (OSÓB) REPREZENTUJĄCEJ PODATNIKA
+I.1. PODPIS PODATNIKA (1) / OSOBY REPREZENTUJĄCEJ PODATNIKA (1)5)
+Dotyczy podatnika wskazanego w części C.1.
+57. Pierwsze imię
+58. Nazwisko
+59. Data wypełnienia (dzień - miesiąc - rok)
+60. Podpis podatnika / osoby reprezentującej podatnika
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+I.2. PODPIS PODATNIKA (2) / OSOBY REPREZENTUJĄCEJ PODATNIKA (2)5)
+61. Pierwsze imię
+62. Nazwisko
+63. Data wypełnienia (dzień - miesiąc - rok)
+64. Podpis podatnika / osoby reprezentującej podatnika
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+I.3. PODPIS PODATNIKA (3) / OSOBY REPREZENTUJĄCEJ PODATNIKA (3)5)
+65. Pierwsze imię
+IR-1(1)
+66. Nazwisko
+2/3
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+67. Data wypełnienia (dzień - miesiąc - rok)
+68. Podpis podatnika / osoby reprezentującej podatnika
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+J. ADNOTACJE ORGANU PODATKOWEGO
+69. Uwagi organu podatkowego
+Objaśnienia
+1)
+2)
+3)
+4)
+5)
+Numer PESEL wpisują podatnicy będący osobami fizycznymi objętymi rejestrem PESEL, nieprowadzący działalności gospodarczej lub
+niebędący zarejestrowanymi podatnikami podatku od towarów i usług. Identyfikator podatkowy NIP wpisują pozostali podatnicy.
+Zgodnie z przepisami Ordynacji podatkowej.
+Za gospodarstwo rolne uważa się obszar gruntów sklasyfikowanych w ewidencji gruntów i budynków jako użytki rolne, z wyjątkiem
+gruntów zajętych na prowadzenie działalności gospodarczej innej niż działalność rolnicza, o łącznej powierzchni przekraczającej 1 ha lub
+1 ha przeliczeniowy, stanowiących własność lub znajdujących się w posiadaniu osoby fizycznej, osoby prawnej albo jednostki
+organizacyjnej w tym spółki nieposiadającej osobowości prawnej.
+Należy podać z dokładnością do czterech miejsc po przecinku.
+Niepotrzebne skreślić.
+Pouczenie
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie podatku na uszczuplenie grozi odpowiedzialność przewidziana w Kodeksie karnym
+skarbowym.
+IR-1(1)
+3/3

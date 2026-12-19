@@ -1,0 +1,505 @@
+PŁATNIK WYPEŁNIA POLA W WYZNACZONYCH KRATKACH KOMPUTEROWO, NA MASZYNIE LUB RĘCZNIE
+DUŻYMI DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM
+
+ZUS RCA
+
+ZAKŁAD UBEZPIECZEŃ
+SPOŁECZNYCH
+
+strona:
+
+IMIENNY RAPORT MIESIĘCZNY O NALEŻNYCH SKŁADKACH
+I WYPŁACONYCH ŚWIADCZENIACH
+
+1
+
+I. DANE ORGANIZACYJNE
+01. Identyfikator raportu (numer / mm / rrrr)
+
+II. DANE IDENTYFIKACYJNE PŁATNIKA SKŁADEK
+
+01. Numer NIP (wpisać bez kresek)
+
+II. D ANE IDENTYFIKACYJNE
+PŁATNIKA SKŁADEK
+
+03. Numer PESEL 1)
+
+02. Numer REGON
+
+05. Seria i numer dokumentu
+
+04. Rodzaj dokumentu:
+jeśli dowód osobisty, wpisać 1,
+jeśli paszport - 2
+
+06. Nazwa skrócona
+07. Nazwisko
+08. Imię pierwsze
+
+09. Data urodzenia (dd / mm / rrrr)
+
+III. A. DANE IDENTYFIKACYJNE OSOBY UBEZPIECZONEJ
+
+01. Nazwisko
+
+02. Imię pierwsze
+
+03. Typ
+
+04. Identyfikator
+
+III. B. ZESTAWIENIE NALEŻNYCH SKŁADEK NA UBEZPIECZENIA SPOŁECZNE
+
+01. Kod tytułu ubezpieczenia
+
+UBEZPIECZENIE
+
+EMERYTALNE
+
+/
+
+CHOROBOWE
+
+WYPADKOWE
+
+05.
+
+06.
+
+zł , gr
+
+SKŁADKA
+FINANSOWANA
+07.
+PRZEZ:
+
+zł , gr
+
+08.
+
+zł , gr
+
+ubezpieczonego
+
+11.
+
+12.
+
+zł , gr
+
+płatnika składek
+
+15.
+
+16.
+
+zł , gr
+
+budżet państwa
+
+19.
+
+20.
+
+zł , gr
+
+PFRON 3)
+Fundusz
+Kościelny
+
+RENTOWE
+
+04.
+
+PODSTAWA
+WYMIARU
+SKŁADKI
+
+03. Wymiar czasu pracy
+
+02. Informacja o przekroczeniu rocznej podstawy
+wymiaru składek na ubezpieczenia emerytalne i rentowe
+
+23.
+
+24.
+
+zł , gr
+
+zł , gr
+
+09.
+
+zł , gr
+
+10.
+
+zł , gr
+
+13.
+
+zł , gr
+
+zł , gr
+
+17.
+
+zł , gr
+
+zł , gr
+
+21.
+
+zł , gr
+
+14.
+
+2)
+
+zł , gr
+
+25.
+
+zł , gr
+
+18.
+
+22.
+
+26.
+
+zł , gr
+
+27. Kwota obniżenia podstawy wymiaru składek
+na ubezpieczenia społeczne z tytułu opłacania
+składki w ramach pracowniczego programu emerytalnego
+
+zł , gr
+
+28. Kwota wpłaty w ramach pracowniczego planu
+kapitałowego finansowana przez płatnika składek
+
+zł , gr
+
+zł , gr
+zł , gr
+zł , gr
+zł , gr
+zł , gr
+
+29. Łączna kwota składek
+(suma od p. 07 do p. 26)
+
+zł , gr
+
+III. D ANE DOTYCZĄCE OSOBY UBEZPIECZONEJ
+
+III. C. ZESTAWIENIE NALEŻNYCH SKŁADEK NA UBEZPIECZENIE ZDROWOTNE
+01. Podstawa wymiaru składki
+
+zł , gr
+
+02. Kwota należnej składki
+finansowana przez płatnika składek 4)
+
+zł , gr
+
+03. Kwota należnej składki finansowana
+z budżetu państwa bezpośrednio do ZUS
+
+zł , gr
+
+04. Kwota należnej składki
+finansowana przez ubezpieczonego
+
+zł , gr
+
+05. Kwota należnej składki finansowana
+przez Fundusz Kościelny
+
+zł , gr
+
+III. D. ZESTAWIENIE WYPŁACONYCH ŚWIADCZEŃ FINANSOWANYCH Z BUDŻETU PAŃSTWA 5)
+01. Kwota wypłaconego
+zasiłku rodzinnego
+
+zł , gr
+
+02. Kwota wypłaconego zasiłku
+wychowawczego
+
+zł , gr
+
+03. Kwota wypłaconego
+zasiłku pielęgnacyjnego
+
+zł , gr
+
+04. Łączna kwota wypłaconych
+zasiłków (p. 01 + p. 02 + p. 03)
+
+zł , gr
+
+III. E. FORMA OPODATKOWANIA OBOWIĄZUJĄCA W DANYM MIESIĄCU ORAZ PRZYCHÓD I DOCHÓD Z DZIAŁALNOŚCI GOSPODARCZEJ
+DLA CELÓW WYLICZENIA SKŁADKI MIESIĘCZNEJ NA UBEZPIECZENIE ZDROWOTNE
+01. Forma opodatkowania:
+zasady ogólne – podatek według skali
+02. Kwota dochodu uzyskanego w miesiącu
+bezpośrednio poprzedzającym miesiąc,
+za który dokonywane jest rozliczenie
+
+zł , gr
+
+03. Podstawa wymiaru składki
+na ubezpieczenie zdrowotne
+
+04. Kwota należnej składki
+
+zł , gr
+
+zł , gr
+
+PŁATNIK WYPEŁNIA POLA W WYZNACZONYCH KRATKACH KOMPUTEROWO, NA MASZYNIE LUB RĘCZNIE
+DUŻYMI DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM
+ZAKŁAD UBEZPIECZEŃ
+SPOŁECZNYCH
+
+ZUS RCA
+
+strona:
+
+IMIENNY RAPORT MIESIĘCZNY O NALEŻNYCH SKŁADKACH
+I WYPŁACONYCH ŚWIADCZENIACH
+
+2
+
+05. Forma opodatkowania:
+zasady ogólne – podatek liniowy
+06. Kwota dochodu uzyskanego w miesiącu
+bezpośrednio poprzedzającym miesiąc,
+za który dokonywane jest rozliczenie
+
+07. Podstawa wymiaru składki
+na ubezpieczenie zdrowotne
+
+zł , gr
+
+08. Kwota należnej składki
+
+zł , gr
+
+zł , gr
+
+09. Forma opodatkowania:
+karta podatkowa
+10. Podstawa wymiaru składki
+na ubezpieczenie zdrowotne
+
+11. Kwota należnej składki
+
+zł , gr
+
+zł , gr
+
+12. Forma opodatkowania:
+ryczałt od przychodów ewidencjonowanych
+
+13. Suma przychodów w bieżącym roku kalendarzowym 6)
+
+zł , gr
+14. Deklaracja opłacania składek na podstawie przychodów uzyskanych w poprzednim roku kalendarzowym (zaznacz X, jeśli chcesz ustalać składkę
+na ubezpieczenie zdrowotne na podstawie przychodów uzyskanych w poprzednim roku kalendarzowym)
+15. Kwota przychodów z działalności gospodarczej
+uzyskanych w ubiegłym roku kalendarzowym 7)
+(podaj w przypadku zaznaczenia p. 14)
+
+16. Podstawa wymiaru składki
+na ubezpieczenie zdrowotne
+
+zł , gr
+
+17. Kwota należnej składki
+
+zł , gr
+
+zł , gr
+
+18. Bez formy opodatkowania
+19. Podstawa wymiaru składki
+na ubezpieczenie zdrowotne
+
+20. Kwota należnej składki
+
+zł , gr
+
+zł , gr
+
+III. F. ROCZNE ROZLICZENIE SKŁADKI NA UBEZPIECZENIE ZDROWOTNE 8)
+
+r
+
+r
+
+r
+
+r
+
+01. Rozliczenie składki zdrowotnej za rok
+
+02. Zmiana formy opodatkowania od stycznia 2022 roku 9)
+
+03. Zmiana formy opodatkowania od lipca 2022 roku 10)
+
+04. Forma opodatkowania: zasady ogólne – podatek według skali
+05. Kwota dochodu osiągniętego z działalności gospodarczej w roku, którego dotyczy roczne rozliczenie
+
+zł , gr
+06. Przy ustalaniu rocznej podstawy wymiaru składki zostały uwzględnione przychody i koszty uzyskania tych przychodów związane z odpłatnym zbyciem
+składników majątku (środki trwałe i wartości niematerialne i prawne) 11)
+07. Kwota należnego podatku za rok, za który dokonywane jest roczne rozliczenie 12)
+
+zł , gr
+08. Roczna podstawa wymiaru składki
+
+zł , gr
+09. Roczna składka
+
+zł , gr
+10. Suma miesięcznych należnych składek wynikająca ze złożonych dokumentów za rok, którego dotyczy roczne rozliczenie
+
+zł , gr
+
+11. Kwota do dopłaty (p. 09 – p. 10) 13)
+
+12. Kwota do zwrotu (p. 10 – p. 09) 14)
+
+zł , gr
+
+zł , gr
+
+III. D ANE DOTYCZĄCE OSOBY UBEZPIECZONEJ
+
+13. Forma opodatkowania: zasady ogólne – podatek liniowy
+14. Kwota dochodu osiągniętego z działalności gospodarczej w roku, którego dotyczy roczne rozliczenie
+
+zł , gr
+15. Przy ustalaniu rocznej podstawy wymiaru składki zostały uwzględnione przychody i koszty uzyskania tych przychodów związane z odpłatnym zbyciem
+składników majątku (środki trwałe i wartości niematerialne i prawne) 11)
+16. Roczna podstawa wymiaru składki
+
+zł , gr
+17. Roczna składka
+
+zł , gr
+18. Suma miesięcznych należnych składek wynikająca ze złożonych dokumentów za rok, którego dotyczy roczne rozliczenie
+
+zł , gr
+
+19. Kwota do dopłaty (p. 17 – p. 18) 13)
+
+zł , gr
+
+20. Kwota do zwrotu (p. 18 – p. 17) 14)
+
+zł , gr
+
+PŁATNIK WYPEŁNIA POLA W WYZNACZONYCH KRATKACH KOMPUTEROWO, NA MASZYNIE LUB RĘCZNIE
+DUŻYMI DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM
+ZAKŁAD UBEZPIECZEŃ
+SPOŁECZNYCH
+
+ZUS RCA
+
+strona:
+
+3
+
+IMIENNY RAPORT MIESIĘCZNY O NALEŻNYCH SKŁADKACH
+I WYPŁACONYCH ŚWIADCZENIACH
+
+21. Forma opodatkowania: ryczałt od przychodów ewidencjonowanych
+22. Kwota przychodów osiągniętych z działalności gospodarczej w roku, którego dotyczy roczne rozliczenie
+
+zł , gr
+23. Roczna podstawa wymiaru składki
+
+zł , gr
+24. Roczna składka
+
+zł , gr
+25. Suma miesięcznych należnych składek wynikająca ze złożonych dokumentów za rok, którego dotyczy roczne rozliczenie
+
+zł , gr
+26. Kwota do dopłaty (p. 24 – p. 25) 13)
+
+27. Kwota do zwrotu (p. 25 – p. 24) 14)
+
+zł , gr
+
+zł , gr
+
+ŁĄCZNA KWOTA DO DOPŁATY ALBO DO ZWROTU Z ROZLICZENIA ROCZNEGO 15)
+28. Łączna kwota do dopłaty
+
+29. Łączna kwota do zwrotu
+
+zł , gr
+
+zł , gr
+
+IV. OŚWIADCZENIE PŁATNIKA SKŁADEK
+01. Data wypełnienia (dd / mm / rrrr)
+
+Oświadczam, że dane zawarte w formularzu są zgodne ze stanem prawnym i faktycznym.
+Jestem świadomy(-ma) odpowiedzialności karnej za zeznanie nieprawdy lub zatajenie prawdy.
+02. Podpis płatnika składek lub osoby upoważnionej
+
+03. Pieczątka płatnika składek
+
+V. ADNOTACJE ZUS
+
+1) Numer PESEL podaje się, o ile został nadany.
+2) Pole wypełniasz tylko gdy korzystasz ze zwolnienia z obowiązku opłacenia składek na ubezpieczenie chorobowe na mocy art. 17a ustawy o systemie
+
+ubezpieczeń społecznych (Dz. U. z 2026 r. poz. 199).
+
+3) Pól nie wypełnia się w dokumentach za okres od stycznia 2008 r., a w razie składania korekt za okres do grudnia 2007 r. może zostać wykazana kwota
+
+nie wyższa od kwoty dofinansowania uwzględnionego w raporcie za ten okres, złożonym nie później niż w dniu 30 czerwca 2008 r.
+
+4) W tym polu należy także wykazać kwotę składki finansowaną z budżetu państwa, jeśli dotację otrzymuje płatnik składek.
+5) Blok ten należy wypełnić tylko w przypadku składania korekt dokumentów, w których płatnik składek wykazał świadczenia finansowane z budżetu państwa
+
+należne za okres do dnia 31 sierpnia 2006 r.
+
+6) Kwota przychodów osiągniętych od początku roku kalendarzowego do końca miesiąca, za który dokonywane jest rozliczenie.
+7) Kwota rocznych przychodów w rozumieniu art. 81 ust. 2h ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków
+
+publicznych (Dz. U. z 2025 r. poz. 1461, z późn. zm.).
+
+8) Rocznego rozliczenia składki na ubezpieczenie zdrowotne dokonujesz począwszy od 1 maja 2023 r.
+9) Zmiana formy opodatkowania na podstawie art. 14–15 ustawy z dnia 9 czerwca 2022 r. o zmianie ustawy o podatku dochodowym od osób fizycznych oraz
+
+niektórych innych ustaw (Dz. U. z 2022 r. poz. 1265).
+
+10) Zmiana formy opodatkowania na podstawie art. 17 ustawy z dnia 9 czerwca 2022 r. o zmianie ustawy o podatku dochodowym od osób fizycznych oraz
+
+niektórych innych ustaw.
+
+11) Pole wypełnij jeśli kwota dochodu z działalności gospodarczej (pole 05, 14) została ustalona z uwzględnieniem przychodów i kosztów uzyskania tych
+
+przychodów, o których mowa w art. 14 ust. 2 pkt 1 i 19 oraz w art. 23 ust. 1 pkt 1 ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych
+(Dz. U. z 2025 r. poz. 163, z późn. zm.).
+12) Pole wypełniasz wyłącznie w sytuacji, gdy w roku, którego dotyczy roczne rozliczenie, stosowałeś obniżenie składki na ubezpieczenie zdrowotne do
+wysokości zaliczki na podatek zgodnie z art. 82 ust. 10 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków
+publicznych.
+13) Wypełnij, jeśli składka roczna jest większa od sumy miesięcznych należnych składek wynikających ze złożonych dokumentów za rok, którego dotyczy
+roczne rozliczenie.
+14) Wypełnij, jeśli składka roczna jest mniejsza od sumy miesięcznych należnych składek wynikających ze złożonych dokumentów za rok, którego dotyczy
+roczne rozliczenie.
+15) Podajesz wyłącznie jedną kwotę: do dopłaty (p. 28) albo do zwrotu (p. 29). Jeśli w roku, który rozliczasz, stosowałeś jedną formę opodatkowania, wpisz
+ustaloną dla niej kwotę dopłaty albo zwrotu. Jeśli stosowałeś kilka form opodatkowania (skala podatkowa, podatek liniowy, ryczałt od przychodów
+ewidencjonowanych), wpisz ustaloną dla nich różnicę kwot dopłat i zwrotu.
+
+Skład: Poligrafia ZUS/W-wa; zam. 558/25

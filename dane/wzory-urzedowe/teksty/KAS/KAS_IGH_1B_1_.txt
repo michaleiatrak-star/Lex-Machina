@@ -1,0 +1,73 @@
+POLTAX
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+1. Identyfikator podatkowy NIP podmiotu
+2. Nr dokumentu
+3. Status
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+IGH/1B
+INFORMACJA O DZIAŁALNOŚCI W ZAKRESIE ZAKŁADÓW WZAJEMNYCH URZĄDZANYCH
+PRZEZ SIEĆ INTERNET1)
+4. Kwartał
+6. Nr załącznika
+5. Rok
+└────┘
+└────┴────┴────┴────┘
+└────┘
+Załącznik do formularza IGH-1.
+A. DANE IDENTYFIKACYJNE PODMIOTU
+7. Nazwa pełna
+B. DANE O LICZBIE GRACZY (stan na ostatni dzień okresu sprawozdawczego)
+Przedziały wiekowe
+Liczba graczy
+8.
+w wieku od 18 do 24 lat
+9.
+w wieku od 25 do 34 lat
+10.
+w wieku od 35 do 44 lat
+11.
+w wieku od 45 do 54 lat
+12.
+w wieku od 55 do 64 lat
+13.
+od 65 roku życia
+C. DANE O AKTYWNOŚCI GRACZY (w okresie sprawozdawczym)
+Średni czas sesji gry (wykazany w godz. i min)
+14.
+Liczba osób samozawieszonych
+15.
+Liczba osób samowykluczonych
+16.
+└────┴────┘: └────┴────┘
+os.
+os.
+D. DANE O AKTYWNOŚCI W GRACH (w okresie sprawozdawczym)
+Depozyty ogółem
+17.
+Stawki ogółem
+18.
+Stawki wpłacone przy użyciu urządzenia z mobilnym systemem operacyjnym
+19.
+Stawki wpłacone ze środków bonusowych
+20.
+Wygrane ogółem
+21.
+Środki pieniężne wypłacone z konta gracza na rachunek płatniczy gracza
+22.
+Bonusy ogółem
+23.
+Bonusy faktycznie przekazane na konto gracza
+24.
+zł
+zł
+zł
+zł
+zł
+zł
+zł
+zł
+1)
+Dane przekazywane wyłącznie na żądanie, zgodnie z art. 79 ust. 1 ustawy.
+IGH/1B(1)
+1/1

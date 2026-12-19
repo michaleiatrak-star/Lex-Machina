@@ -1,0 +1,708 @@
+Zawiadomienie o danych jednostki
+składowej składającej informację
+o opodatkowaniu wyrównawczym
+oraz o jurysdykcji, w której
+jednostka jest zlokalizowana
+Zawiadomienie
+GLB-Z2
+oraz załącznik
+GLB_ZZ2
+Spis treści
+1.
+Wstęp ............................................................................................................................................. 2
+2. Schemat główny zawiadomienia GLB-Z2 ..................................................................................... 5
+2.1. Struktura zawiadomienia GLB-Z2............................................................................................ 5
+2.2. Opis struktury zawiadomienia GLB-Z2 ................................................................................... 5
+3. Nagłówek (węzeł „Naglowek”) ....................................................................................................... 6
+3.1. Struktura ..................................................................................................................................... 6
+3.2. Opis struktury ............................................................................................................................ 7
+4. Podmiot składający zawiadomienie GLB-Z2 (węzeł „Podmiot1”)............................................. 8
+4.1. Struktura ..................................................................................................................................... 8
+4.2. Opis struktury ............................................................................................................................ 9
+5. Pozycje szczegółowe – dane jednostki składającej zawiadomienie (węzeł
+„PozycjeSzczegolowe”) ...................................................................................................................... 10
+5.1. Struktura ................................................................................................................................... 10
+5.2. Opis struktury .......................................................................................................................... 11
+5.3. Dane jednostki składowej, o której mowa w art. 133 ust. 4 ustawy (węzeł ”P_D”) ........... 12
+5.4. Adres siedziby (węzeł „Adres siedziby”) ................................................................................ 15
+5.5. Struktura węzła „Dane kontaktowe” ..................................................................................... 16
+6. Załączniki do zawiadomienia GLB-Z2 (węzeł „Zalaczniki”) ..................................................... 17
+6.1. Struktura ................................................................................................................................... 17
+6.2. Opis struktury .......................................................................................................................... 17
+6.3. Nagłówek załącznika (węzeł „Naglowek”) ............................................................................ 18
+6.4. Dane identyfikacyjne jednostki składającej zawiadomienie (węzeł „Podmiot1”) ............. 19
+6.5. Dane identyfikacyjne jednostki składowej (węzeł „Podmiot2”) ......................................... 21
+6.6. Informacja końcowa................................................................................................................. 23
+7. Zestawienie schematów ................................................................................................................ 24
+8. Zestawienie tabel ........................................................................................................................... 24
+1
+1. Wstęp
+Od 1 stycznia 2025 r. obowiązuje ustawa z dnia 6 listopada 2024 r. (tj. Dz. U. z 2024 r.,
+poz. 1685, z 2026 r. poz. 347) o opodatkowaniu wyrównawczym jednostek składowych
+grup międzynarodowych i krajowych (dalej: ustawa).
+Ustawa w art. 133 ust. 1 nakłada obowiązek złożenia przez jednostki składowe grup,
+zlokalizowane na terytorium Rzeczypospolitej Polskiej, informacji o opodatkowaniu
+wyrównawczym. Obowiązek ten może zostać spełniony przez inną, upoważnioną w tym
+celu jednostkę składową zlokalizowaną na terytorium Rzeczypospolitej Polskiej. 1
+Jednakże ustawa2 zakłada odstępstwo od tej zasady, gdy informacja odpowiadająca
+informacji o opodatkowaniu wyrównawczym została złożona właściwemu organowi
+podatkowemu jurysdykcji, z którą Rzeczpospolita Polska zawarła kwalifikowaną umowę
+o wymianie informacji o opodatkowaniu wyrównawczym, obowiązującą w odniesieniu
+do roku podatkowego, przez:
+1) jednostkę dominującą najwyższego szczebla grupy międzynarodowej zlokalizowaną
+w tej innej niż Rzeczpospolita Polska jurysdykcji lub
+2) jednostkę składową grupy międzynarodowej inną niż jednostka dominująca
+najwyższego szczebla zlokalizowaną w tej innej niż Rzeczpospolita Polska jurysdykcji,
+wyznaczoną w tym celu przez jednostkę dominującą najwyższego szczebla tej grupy
+międzynarodowej.
+W celu poinformowania właściwego Organu przez jaką jednostkę składową i w jakiej
+jurysdykcji została złożona informacja o opodatkowaniu wyrównawczym ustawodawca
+przewidział obowiązek złożenia zawiadomienia3.
+Zgodnie z art. 133 ust. 7 ustawy zawiadomienie składa jednostka składowa grupy
+międzynarodowej zlokalizowana na terytorium Rzeczypospolitej Polskiej lub jednostka,
+o której mowa w art. 133 ust. 3 ustawy, jeżeli została ustanowiona.
+Dla zawiadomień składanych w imieniu wielu jednostek przez jednostkę, o której mowa
+w art. 133 ust. 3 ustawy, przewidziany został załącznik (GLB-ZZ2) zawierający dane
+1
+Art. 133 ust. 3 ustawy.
+Art. 133 ust. 4 ustawy.
+3
+Art. 133 ust. 7 ustawy.
+2
+2
+jednostki składowej, która udzieliła upoważnienia. Łączna liczba załączników GLB-ZZ2
+do zawiadomienia powinna równać się liczbie jednostek upoważniających. Załącznika
+GLB-ZZ2 nie sporządza się dla jednostki składającej zawiadomienie wyłącznie we
+własnym imieniu.
+Termin złożenia zawiadomienia GLB-Z2
+Zawiadomienie o danych jednostki składowej składającej informację, o której mowa
+w art. 133 ust. 4, wraz ze wskazaniem jurysdykcji, w której ta jednostka jest
+zlokalizowana (dalej: zawiadomienie GLB-Z2) należy złożyć w terminie do końca 15.
+miesiąca po zakończeniu roku podatkowego4.
+Zawiadomienie GLB-Z2 za pierwszy rok podatkowy, o którym mowa w art. 130 ustawy,
+składa się w terminie do końca 18. miesiąca następującego po tym roku podatkowym.5
+Jak złożyć zawiadomienie GLB-Z2
+Zawiadomienie składa się za pomocą środków komunikacji elektronicznej.
+Zawiadomienie jest dostępne w formacie xml/xsd/xsl oraz wersji interaktywnej na
+stronie
+internetowej
+w
+zakładce:
+https://www.podatki.gov.pl/pozostale/globe-
+opodatkowanie-wyrownawcze/formularze. Zawiadomienie jest również dostępne w
+CRWDE (nr 13986) oraz w BIP pod adresem: https://www.gov.pl/web/finanse/glb-z2.
+Broszura ma charakter instruktażowy i służy wyłącznie jako pomoc w prawidłowym
+wypełnieniu zawiadomienia. Przedstawia strukturę formularza, zakres wymaganych danych
+oraz sposób ich uzupełniania. Broszura nie stanowi podstawy prawnej ani urzędowej
+interpretacji przepisów – obowiązki podatników wynikają bezpośrednio z przepisów ustawy
+o opodatkowaniu wyrównawczym grup międzynarodowych i krajowych oraz aktów
+wykonawczych wydanych na jej podstawie.
+4
+5
+Art. 133 ust. 7 ustawy.
+Art. 133 ust. 10 ustawy.
+3
+Jak czytać schemat?
+Symbol
+Wyjaśnienie
+Symbol ten oznacza, że element jest sekwencją i zawiera
+więcej niż jeden element.
+Sekcja elementów obowiązkowa.
+Wybór.
+Ciągłe obramowanie wskazuje obowiązkowy element
+lub atrybut.
+Trzy linie w lewym górnym rogu wskazują, że element nie
+ma elementu podrzędnego (nie dotyczy atrybutów).
+Przerywane obramowanie oznacza, że element lub
+atrybut jest opcjonalny.
+Taki symbol wskazuje na liczebność elementu.
+Ten symbol oznacza atrybut elementu.
+4
+2. Schemat główny zawiadomienia GLB-Z2
+2.1. Struktura zawiadomienia GLB-Z2
+Zawiadomienie GLB-Z2 składa się z następujących węzłów: „Naglowek”, „Podmiot1”,
+„PozycjeSzczegolowe” i „Zalaczniki”.
+Struktura zawiadomienia GLB-Z2 została przedstawiona na schemacie 1.
+Schemat 1. Struktura zawiadomienia GLB-Z2
+2.2. Opis struktury zawiadomienia GLB-Z2
+Opis struktury zawiadomienia GLB-Z2 został ujęty w tabeli 1.
+Tabela 1. Opis struktury schematu głównego zawiadomienia GLB-Z2
+Nazwa węzła
+Opis węzła
+Naglowek
+Dane dotyczące zawiadomienia GLB-Z2 (m.in. kod
+formularza, cel złożenia, rok podatkowy – okres od
+i okres do).
+Podmiot1
+Dane identyfikacyjne
+zawiadomienie GLB-Z2.
+PozycjeSzczegolowe
+Dane jednostki składającej zawiadomienie GLB-Z2
+(nazwa grupy, rodzaj jednostki składającej
+5
+podatnika
+składającego
+Nazwa węzła
+Opis węzła
+zawiadomienie, informacje o jednostce, która złoży
+odpowiednik
+informacji
+o
+opodatkowaniu
+wyrównawczym poza terytorium RP i informację
+w jakiej jurysdykcji ta informacja została złożona,
+liczba składanych załączników)
+Zalaczniki
+Załączniki do zawiadomienia GLB-Z2, wypełniane
+opcjonalnie, zawierające dane o jednostkach
+składowych grupy zlokalizowanych na terytorium
+RP, które upoważniły jednostkę składową
+zlokalizowaną na terytorium RP zgodnie z art. 133
+ust. 3 ustawy. Maksymalna liczba załączników to 999.
+3. Nagłówek (węzeł „Naglowek”)
+3.1. Struktura
+Węzeł „Naglowek” składa się z pól: „KodFormularza”, „WariantFormularza”,
+„CelZlozenia”, „OkresOd”, „OkresDo”, „KodUrzedu”. Określają one właściwości
+zawiadomienia GLB-Z2.
+Struktura węzła
+na schemacie 2.
+„Nagłowek”
+zawiadomienia
+6
+GLB-Z2
+została
+przedstawiona
+Schemat 2. Struktury węzła „Naglowek” zawiadomienia GLB-Z2
+3.2. Opis struktury
+Opis struktury węzła „Naglowek” zawiadomienia GLB-Z2 został ujęty w tabeli 2.
+Tabela 2. Opis struktury węzła „Nagłowek” zawiadomienia GLB-Z2
+Nazwa pola
+KodFormularza
+Opis pola
+Pole
+przechowuje
+atrybuty
+elementu
+KodFormularza takie jak: kod systemowy, kod
+podatku, rodzaj zobowiązania oraz wersja schemy.
+Pozycje wypełnione są domyślnie, nie podlegają
+edycji przez składającego.
+WariantFormularza
+Pole zawiera oznaczenie schematu (wersja struktury
+danych). Pozycja wypełniona jest domyślnie, nie
+podlega edycji przez składającego.
+CelZlozenia
+Pole zawiera określenie celu złożenia: 1 – złożenie
+zawiadomienia. Pozycja wypełniona jest domyślnie,
+nie podlega edycji przez składającego.
+OkresOd
+Pole obowiązkowe, należy wpisać początkową datę
+roku podatkowego, którego dotyczy zawiadomienie.
+Rok podatkowy zgodny z art. 2 ust. 1 pkt 37 ustawy.
+Datę należy podać w formacie (dzień-miesiąc-rok).
+7
+Nazwa pola
+Opis pola
+Pozycja ta nie może być wcześniejsza niż data 1
+stycznia 2024 r.
+OkresDo
+Pole obowiązkowe, należy wpisać końcową datę roku
+podatkowego, którego dotyczy zawiadomienie. Rok
+podatkowy zgodny z art. 2 ust. 1 pkt 37 ustawy. Datę
+należy podać w formacie (dzień-miesiąc-rok). Pozycja
+ta musi być późniejsza niż OkresOd.
+KodUrzędu
+Pole zawiera oznaczenie kodu urzędu skarbowego
+właściwego dla miejsca składania formularza. Jest to
+kod ”0471”, który odpowiada Naczelnikowi
+Kujawsko-Pomorskiego
+Urzędu
+Skarbowego
+w Bydgoszczy. Pozycja wypełniana jest domyślnie,
+nie podlega edycji przez składającego.
+4. Podmiot składający zawiadomienie GLB-Z2 (węzeł „Podmiot1”)
+4.1. Struktura
+Węzeł „Podmiot1” składa się z węzłów: „OsobaFizyczna” i „OsobaNiefizyczna”.
+Zawierają one informacje, które charakteryzują jednostkę składającą zawiadomienie
+GLB-Z2.
+Strukturę węzła „Podmiot1” zawiadomienia GLB-Z2 przedstawia schemat 3.
+Schemat 3. Struktura węzła „Podmiot1” zawiadomienia GLB-Z2
+8
+4.2. Opis struktury
+Opis struktury węzła „Podmiot1” został ujęty w tabeli 3.
+Tabela 3. Opis struktury węzła „Podmiot1” zawiadomienia GLB-Z2
+Nazwa węzła
+Podmiot1
+Opis węzła
+Sekcja zawiadomienia dotycząca danych podatnika.
+W sekcji należy wybrać i uzupełnić pole
+identyfikujące podmiot w zależności od charakteru
+jednostki składowej:
+•
+•
+OsobaFizyczna
+OsobaFizyczna albo
+OsobaNiefizyczna.
+Jeżeli jednostka składowa jest spółką cywilną
+wypełnia pola obowiązkowe danymi wspólników,
+takimi jak:
+•
+•
+•
+NIP osoby fizycznej (ciąg 10 znaków
+numerycznych bez spacji),
+Pierwsze imię osoby fizycznej. Limit znaków
+wynosi 240.
+Nazwisko osoby fizycznej. Limit znaków
+wynosi 240,
+9
+Nazwa węzła
+Opis węzła
+• Data urodzenia, którą należy podać w
+formacie (dzień-miesiąc-rok).
+OsobaNiefizyczna
+Zawiera dane identyfikacyjne jednostki niebędącej
+osobą fizyczną.
+W sekcji należy wypełnić pola obowiązkowe
+pozwalające
+na
+jednoznaczną
+identyfikację
+podmiotu, w tym w szczególności:
+•
+•
+NIP (10 znaków numerycznych bez spacji),
+Pełna Nazwa – pełna nazwa podmiotu zgodnie
+z wpisem w rejestrze właściwym dla danego
+typu podmiotu (Krajowy Rejestr Sądowy,
+ewidencja działalności gospodarczej, rejestr
+stowarzyszeń itp.). Limit znaków wynosi 240.
+5. Pozycje szczegółowe – dane jednostki składającej zawiadomienie
+(węzeł „PozycjeSzczegolowe”)
+5.1. Struktura
+Węzeł „PozycjeSzczegolowe” składa się z następujących pól: „P_7”, „P_8” zawierających
+nazwę grupy oraz dane o rodzaju jednostki składającej zawiadomienie, Węzła „P_D” –
+pola od „P_D9” do „P_D21” zawierają one informacje o jednostce składowej, o której
+mowa w art. 133 ust. 4 ustawy, adres tej jednostki składowej, jurysdykcję lokalizacji
+jednostki składowej, pola P_22 oraz węzła „Dane kontaktowe”.
+Strukturę węzła „PozycjeSzczegolowe” zawiadomienia GLB-Z2 przedstawia schemat 4.
+Schemat 4. Struktura węzła „PozycjeSzczegolowe” zawiadomienia GLB-Z2
+10
+5.2. Opis struktury
+Opis struktury węzła „PozycjeSzczegolowe” zawiadomienia GLB-Z2 został ujęty w
+tabeli 4.
+Tabela 4. Opis struktury węzła „PozycjeSzczegolowe” zawiadomienia GLB-Z2
+Nazwa pola
+P_7
+Nazwa grupy
+Opis pola
+Pole obowiązkowe, nazwa grupy, w której skład
+wchodzi jednostka składająca zawiadomienie GLBZ2.
+Należy podać tą samą nazwę grupy, która była
+wpisana
+w
+informacji
+o
+opodatkowaniu
+wyrównawczym (GloBE Information Return – GIR).
+P_8
+Rodzaj jednostki składającej
+zawiadomienie
+Pole obowiązkowe, zawiera określenie rodzaju
+jednostki składowej składającej zawiadomienie:
+1. Jednostka składowa grupy międzynarodowej
+zlokalizowana na terytorium RP albo
+2. Upoważniona jednostka składowa zlokalizowana
+na terytorium RP.
+11
+Nazwa pola
+Opis pola
+Dla tego pola zastosowano regułę, która zakłada
+możliwość wyboru tylko jednej z dwóch opcji: 1 albo
+2.
+Węzeł P_D
+Dane jednostki składowej, o której mowa w art. 133
+ust. 4 ustawy.
+P_22
+Liczba składanych
+załączników GLB_ZZ2
+Pole opcjonalne, liczba składanych załączników
+GLB_ZZ2. Jeżeli jednostka składa zawiadomienie
+wyłącznie we własnym imieniu, pola P_22 nie
+wypełnia się i nie dołącza się załączników GLB-ZZ2
+W
+przypadku,
+gdy
+jednostka
+składająca
+zawiadomienie GLB-Z2 wskaże rodzaj jednostki 2
+w polu P_8, to pole P_22 jest obowiązkowe.
+Maksymalna liczba składanych załączników wynosi
+999.
+Węzeł „Dane kontaktowe”
+Pola opcjonalne, dane kontaktowe.
+5.3. Dane jednostki składowej, o której mowa w art. 133 ust. 4 ustawy
+(węzeł ”P_D”)
+Węzeł ”P_D” składa się z pól od „P_D9” do „P_D13”, które zawierają informacje
+o jednostce składowej, o której mowa w art. 133 ust. 4 ustawy, Węzła „Adres siedziby”
+oraz pola P_22.
+Strukturę węzła „Dane jednostki składowej, o której mowa w art. 133 ust. 4 ustawy”
+zawiadomienia GLB-Z2 przedstawia schemat 5.
+12
+Schemat 5. Struktura węzła „Dane jednostki składowej, o której mowa w art. 133 ust. 4
+ustawy" zawiadomienia GLB-Z2
+Opis struktury węzła „Dane jednostki składowej, o której mowa w art. 133 ust. 4 ustawy”
+zawiadomienia GLB-Z2 został ujęty w tabeli 5.
+Tabela 5. Opis struktury węzła „Dane jednostki składowej, o której mowa w art. 133 ust. 4 ustawy”
+Nazwa elementu
+P_D9
+Rodzaj jednostki
+Opis element
+Pole obowiązkowe, należy zaznaczyć:
+1. Jednostka dominująca najwyższego szczebla grupy
+międzynarodowej zlokalizowana w innej jurysdykcji
+niż RP albo
+2. Jednostka składowa grupy międzynarodowej
+zlokalizowana w innej jurysdykcji niż RP, wyznaczona
+13
+Nazwa elementu
+Opis element
+przez jednostkę dominującą najwyższego szczebla tej
+grupy międzynarodowej.
+Reguła
+walidacyjna
+zaprogramowana
+w dedykowanym systemie zakłada możliwość
+wyboru tylko jednej opcji 1 albo 2.
+P_D10
+Nazwa pełna
+Pole obowiązkowe, nazwa jednostki, o której mowa
+w art. 133 ust. 4 ustawy, składającej informację
+odpowiadającą
+informacji
+o
+opodatkowaniu
+wyrównawczym.
+P_D11
+Kod państwa lub terytorium
+wydania zagranicznego
+numeru identyfikacyjnego
+Pole obowiązkowe, należy wpisać kod państwa lub
+terytorium
+wydania
+zagranicznego
+numeru
+identyfikacyjnego. Kod musi być zgodny z ISO 31661 alpha-2.
+P_D12
+Rodzaj zagranicznego
+numeru identyfikacyjnego
+Pole obowiązkowe, należy zaznaczyć właściwy
+z rodzajów zagranicznego numeru identyfikacyjnego
+lub dokumentów, które mogą zostać użyte w celu
+identyfikacji podatnika:
+1. numer identyfikacyjny TIN
+2. numer ubezpieczeniowy
+3. paszport
+4. urzędowy dokument stwierdzający tożsamość
+8. inny rodzaj identyfikacji podatkowej
+9. inny dokument potwierdzający tożsamość
+P_D13
+Zagraniczny numer
+identyfikacyjny
+Pole obowiązkowe, należy wpisać zagraniczny numer
+identyfikacyjny.
+Węzeł „Adres siedziby”
+Węzeł „Adres siedziby” składa się z pól do „P_D14”
+do „P_D20”, które zawierają informacje o jednostce
+składowej, o której mowa w art. 133 ust. 4 ustawy.
+P_D21
+Kod jurysdykcji
+Pole obowiązkowe, należy wpisać kod jurysdykcji
+lokalizacji jednostki składającej informację, o której
+mowa w art. 133 ust. 4 ustawy. Kod powinien być
+zgodny z ISO 3166-1 alpha-2.
+14
+5.4. Adres siedziby (węzeł „Adres siedziby”)
+Węzeł Adres siedziby składa się z pól do „P_D14” do „P_D20”, które zawierają informacje
+o jednostce składowej, o której mowa w art. 133 ust. 4 ustawy.
+Strukturę węzła „Adres siedziby” zawiadomienia GLB-Z2 przedstawia schemat 6.
+Schemat 6. Struktura węzła „Adres siedziby” jednostki składowej, o której mowa w art. 133 ust. 4
+ustawy zawiadomienia GLB-Z2
+Opis struktury węzła „Adres siedziby” zawiadomienia GLB-Z2 został ujęty w tabeli 6.
+Tabela 6. Opis struktury węzła „Adres siedziby”
+Nazwa pola
+P_D14
+Państwo lub terytorium
+Opis pola
+Pole obowiązkowe, należy wpisać kod państwa lub
+terytorium zgodny z ISO 3166-1 alpha-2 jako
+element adresu jednostki składowej, o której mowa
+w art. 133 ust. 4 ustawy.
+15
+Nazwa pola
+P_D15
+Miejscowość
+Opis pola
+Pole obowiązkowe, należy wpisać miejscowość jako
+element adresu jednostki składowej, o której mowa
+w art. 133 ust. 4 ustawy.
+P_D16
+Kod pocztowy
+Pole opcjonalne, można wpisać kod pocztowy jako
+element adresu jednostki składowej, o której mowa
+w art. 133 ust. 4 ustawy.
+P_D17
+Ulica
+Pole opcjonalne, można wpisać ulicę jako element
+adresu jednostki składowej, o której mowa w art. 133
+ust. 4 ustawy.
+P_D18
+Nr domu
+Pole opcjonalne, można wpisać nr domu jako element
+adresu jednostki składowej, o której mowa w art. 133
+ust. 4 ustawy.
+P_D19
+Nr lokalu
+Pole opcjonalne, można wpisać nr lokalu jako element
+adresu jednostki składowej, o której mowa w art. 133
+ust. 4 ustawy.
+P_D20
+Inne dane adresowe
+Pole opcjonalne, można wpisać inne dane adresowe
+jako element adresu jednostki składowej, o której
+mowa w art. 133 ust. 4 ustawy.
+5.5. Struktura węzła „Dane kontaktowe”
+Węzeł „Dane kontaktowe” składa się z pól „P_23” i „P_24”, które zawierają informacje
+umożliwiające szybki kontakt z podatnikiem.
+Strukturę węzła „Dane kontaktowe” zawiadomienia GLB-Z2 przedstawia schemat 7.
+Schemat 7. Struktura węzła – “Dane kontaktowe”
+Opis struktury węzła „Dane kontaktowe” zawiadomienia GLB-Z2 został ujęty w tabeli
+7.
+16
+Tabela 7. Opis struktury węzła „Dane kontaktowe”
+Nazwa pola
+P_23
+Adres e-mail
+Opis pola
+Pole opcjonalne, służy do podania adresu e-mail
+jednostki lub osoby kontaktowej.
+• Należy podać pełny adres e-mail w prawidłowym
+formacie.
+• Pole może pozostać puste.
+P_24
+Telefon kontaktowy
+Pole opcjonalne, służy do podania numeru telefonu
+kontaktowego jednostki lub osoby kontaktowej.
+• Numer telefonu należy wpisać w formacie
+krajowym lub międzynarodowym, maksymalnie 16
+znaków.
+• Pole może pozostać puste.
+6. Załączniki do zawiadomienia GLB-Z2 (węzeł „Zalaczniki”)
+6.1. Struktura
+Węzeł „Zalaczniki” składa się z następujących węzłów: „Naglowek”, „Podmiot1”,
+„Podmiot2”.
+Struktura węzła „Zalaczniki” została przedstawiona na schemacie 8.
+Schemat 8. Struktura węzła „Zalaczniki” zawiadomienia GLB-Z2
+6.2. Opis struktury
+Opis struktury węzła „Zalaczniki” zawiadomienia GLB-Z2 został ujęty w tabeli 8.
+17
+Tabela 8. Opis struktury węzła „Zalaczniki” zawiadomienia GLB-Z2
+Nazwa węzła
+Opis węzła
+Naglowek
+Dane dotyczące załącznika GLB_ZZ2 (m.in. kod
+formularza, rok podatkowy – okres od i okres do).
+Podmiot1
+Dane
+identyfikacyjne
+jednostki
+składającej
+zawiadomienie GLB-Z2 (nazwa pełna lub
+w przypadku osoby fizycznej nazwisko, pierwsze imię
+i data urodzenia).
+Podmiot2
+Dane identyfikacyjne jednostki składowej grupy,
+która upoważniła, zgodnie z art. 133 ust. 3 ustawy,
+jednostkę składową zlokalizowaną na terytorium
+Rzeczypospolitej Polskiej do złożenia informacji o
+opodatkowaniu wyrównawczym, o której mowa w
+art. 133 ust. 1 ustawy. (NIP, rodzaj podatnika, nazwa
+pełna lub w przypadku osoby fizycznej nazwisko,
+pierwsze imię i data urodzenia).
+6.3. Nagłówek załącznika (węzeł „Naglowek”)
+Węzeł „Naglowek” załącznika GLB_ZZ2 składa się z pól: „KodFormularza”,
+„WariantFormularza”, „OkresOd” oraz „OkresDo”.
+Strukturę węzła „Naglowek” załącznika GLB_ZZ2 przedstawia schemat 9.
+Schemat 9. Struktura węzła „Naglowek” załącznika GLB_ZZ2
+Opis struktury węzła „Naglowek” dla załącznika GLB_ZZ2 został ujęty w tabeli 9.
+Tabela 9. Opis struktury węzła „Naglowek” dla załącznika GLB_ZZ2
+Nazwa pola
+KodFormularza
+Opis pola
+Pole przechowuje atrybuty elementu KodFormularza, takie
+jak: kod systemowy, kod podatku, rodzaj zobowiązania,
+18
+wersja schemy. Pozycje wypełniane są domyślnie, nie
+podlegają edycji przez składającego.
+WariantFormularza
+Pole zawiera oznaczenie schematu (wersja struktury
+danych). Pozycja wypełniana jest domyślnie, nie podlega
+edycji przez składającego.
+OkresOd
+Pole obowiązkowe, należy wpisać datę początkową roku
+podatkowego, którego dotyczy zawiadomienie. Rok
+podatkowy zgodny z art. 2 ust. 1 pkt 37 ustawy. Datę należy
+podać w formacie (dzień-miesiąc-rok). Pozycja ta nie może
+być wcześniejsza niż data 1 stycznia 2024 r.
+OkresDo
+Pole obowiązkowe, należy wpisać datę końca roku
+podatkowego, którego dotyczy zawiadomienie. Rok
+podatkowy zgodny z art. 2 ust. 1 pkt 37 ustawy. Datę należy
+podać w formacie (dzień-miesiąc-rok). Pozycja ta musi być
+późniejsza niż OkresOd.
+6.4. Dane identyfikacyjne jednostki składającej zawiadomienie (węzeł
+„Podmiot1”)
+Węzeł „Podmiot1” załącznika GLB_ZZ2 składa się z węzłów: „OsobaFizyczna”
+i „OsobaNiefizyczna”. Zawierają one informacje, które charakteryzują jednostkę
+składającą Zawiadomienie GLB-Z2.
+Strukturę „Podmiot1” załącznika GLB_ZZ2 przedstawia schemat 10.
+19
+Schemat 10. Struktura węzła „Podmiot1” załącznika GLB_ZZ2
+Opis struktury węzła „Podmiot1” załącznika GLB_ZZ2 został ujęty w tabeli 10.
+Tabela 10. Opis struktury węzła „Podmiot1” załącznika GLB_ZZ2
+Nazwa węzła
+Podmiot1
+Opis węzła
+Sekcja zawiadomienia dotycząca danych podatnika.
+W sekcji należy wybrać i uzupełnić pole
+identyfikujące podmiot w zależności od charakteru
+jednostki składowej:
+•
+•
+OsobaFizyczna
+OsobaFizyczna albo
+OsobaNiefizyczna.
+Jeżeli jednostka składowa jest spółką cywilną
+wypełnia pola obowiązkowe danymi wspólników,
+takimi jak:
+•
+•
+•
+NIP osoby fizycznej (ciąg 10 znaków
+numerycznych, bez spacji),
+Pierwsze imię osoby fizycznej. Limit znaków
+wynosi 240,
+Nazwisko
+osoby
+fizycznej
+(przykład:
+Kowalski). Limit znaków wynosi 240,
+20
+Nazwa węzła
+Opis węzła
+• Data urodzenia, którą należy podać w
+formacie (dzień-miesiąc-rok).
+OsobaNiefizyczna
+Jeżeli jednostka składowa jest spółką cywilną
+wypełnia pola obowiązkowe danymi wspólników,
+takimi jak:
+•
+•
+NIP (10 znaków numerycznych bez spacji),
+Pełna Nazwa – pełna nazwa podmiotu zgodnie
+z wpisem w rejestrze właściwym dla danego
+typu podmiotu (Krajowy Rejestr Sądowy,
+ewidencja działalności gospodarczej, rejestr
+stowarzyszeń itp.). Limit znaków wynosi 240.
+6.5. Dane identyfikacyjne jednostki składowej (węzeł „Podmiot2”)
+Węzeł „Podmiot2” załącznika GLB_ZZ2 składa się z węzłów: „OsobaFizyczna”
+i „OsobaNiefizyczna”. Zawierają one informacje, które charakteryzują jednostkę
+składającą zawiadomienie GLB-Z2 oraz jednostkę, która upoważniła jednostkę
+składową zlokalizowaną na terytorium Rzeczypospolitej Polskiej do złożenia informacji
+o opodatkowaniu wyrównawczym, o której mowa w art. 133 ust. 1 ustawy.
+Strukturę „Podmiot2” załącznika GLB_ZZ2 przedstawia schemat 11.
+21
+Schemat 11. Struktura węzła „Podmiot2” załącznika GLB_ZZ2
+Opis struktury węzła „Podmiot2” załącznika GLB_ZZ2 został ujęty w tabeli 11.
+Tabela 11. Opis struktury węzła „Podmiot2” załącznika GLB_ZZ2
+Nazwa węzła
+Podmiot2
+OsobaFizyczna
+Opis węzła
+Dane identyfikacyjne jednostki składowej grupy,
+która upoważniła jednostkę składową zlokalizowaną
+na terytorium Rzeczypospolitej Polskiej do złożenia
+informacji o opodatkowaniu wyrównawczym,
+o której mowa w art. 133 ust. 1 ustawy. (NIP, rodzaj
+podatnika, nazwa pełna lub w przypadku osoby
+fizycznej nazwisko, pierwsze imię i data urodzenia).
+Jeżeli jednostka składowa jest spółką cywilną
+wypełnia pola obowiązkowe danymi wspólników,
+takimi jak:
+•
+•
+•
+NIP osoby fizycznej (ciąg 10 znaków
+numerycznych bez spacji),
+Pierwsze imię osoby fizycznej. Limit znaków
+wynosi 240.
+Nazwisko osoby fizycznej. Limit znaków
+wynosi 240,
+22
+Nazwa węzła
+Opis węzła
+• Data urodzenia, którą należy podać w
+formacie (dzień-miesiąc-rok).
+OsobaNiefizyczna
+Zawiera dane identyfikacyjne jednostki niebędącej
+osobą fizyczną.
+W sekcji należy wypełnić pola obowiązkowe
+pozwalające
+na
+jednoznaczną
+identyfikację
+podmiotu, w tym w szczególności:
+•
+•
+NIP (10 znaków numerycznych bez spacji),
+Pełna Nazwa – pełna nazwa podmiotu zgodnie
+z wpisem w rejestrze właściwym dla danego
+typu podmiotu (Krajowy Rejestr Sądowy,
+ewidencja działalności gospodarczej, rejestr
+stowarzyszeń itp.) Limit znaków wynosi 240.
+6.6. Informacja końcowa
+Numer identyfikacji jednostki składającej zawiadomienie („Podmiot1”) oraz numer
+identyfikacji podatnika, w imieniu którego składane jest zawiadomienie ( „Podmiot2”)
+nie mogą być identyczne.
+Informację o niepowtarzaniu „NIP” w załączniku GLB_ZZ2 przedstawia schemat 12.
+Schemat 12. Informacja o niepowtarzaniu „NIP” w załączniku GLB_ZZ2
+23
+7. Zestawienie schematów
+Schemat 1. Struktura zawiadomienia GLB-Z2 ....................................................................................... 5
+Schemat 2. Struktury węzła „Naglowek” zawiadomienia GLB-Z2.......................................................... 7
+Schemat 3. Struktura węzła „Podmiot1” zawiadomienia GLB-Z2 ......................................................... 8
+Schemat 4. Struktura węzła „PozycjeSzczegolowe” zawiadomienia GLB-Z2 ...................................... 10
+Schemat 5. Struktura węzła „Dane jednostki składowej, o której mowa w rt.. 133 ust. 4 ustawy"
+zawiadomienia GLB-Z2 ...................................................................................................................... 13
+Schemat 6. Struktura węzła „Adres siedziby” jednostki składowej, o której mowa w art. 133 ust. 4
+ustawy zawiadomienia GLB-Z2 ............................................................................................................ 15
+Schemat 7. Struktura węzła – “Dane kontaktowe” ............................................................................... 16
+Schemat 8. Struktura węzła „Zalaczniki” zawiadomienia GLB-Z2 ....................................................... 17
+Schemat 9. Struktura węzła „Naglowek” załącznika GLB_ZZ2............................................................ 18
+Schemat 10. Struktura węzła „Podmiot1” załącznika GLB_ZZ2 ......................................................... 20
+Schemat 11. Struktura węzła „Podmiot2” załącznika GLB_ZZ2 ......................................................... 22
+Schemat 12. Informacja o niepowtarzaniu „NIP” w załączniku GLB_ZZ2 ........................................... 23
+8. Zestawienie tabel
+Tabela 1. Opis struktury schematu głównego zawiadomienia GLB-Z2.................................................. 5
+Tabela 2. Opis struktury węzła „Nagłowek” zawiadomienia GLB-Z2..................................................... 7
+Tabela 3. Opis struktury węzła „Podmiot1” zawiadomienia GLB-Z2 ..................................................... 9
+Tabela 4. Opis struktury węzła „PozycjeSzczegolowe” zawiadomienia GLB-Z2 .................................. 11
+Tabela 5. Opis struktury węzła „Dane jednostki składowej, o której mowa w art. 133 ust. 4
+ustawy” ................................................................................................................................................. 13
+Tabela 6. Opis struktury węzła „Adres siedziby” ................................................................................... 15
+Tabela 7. Opis struktury węzła „Dane kontaktowe” ............................................................................. 17
+Tabela 8. Opis struktury węzła „Zalaczniki” zawiadomienia GLB-Z2 .................................................. 18
+Tabela 9. Opis struktury węzła „Naglowek” dla załącznika GLB_ZZ2 .................................................. 18
+Tabela 10. Opis struktury węzła „Podmiot1” załącznika GLB_ZZ2 ..................................................... 20
+Tabela 11. Opis struktury węzła „Podmiot2” załącznika GLBZZ2 ....................................................... 22
+24

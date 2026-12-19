@@ -1,0 +1,344 @@
+KRS-W12
+
+Sygnatura akt (wypełnia sąd)
+
+Wniosek o rejestrację podmiotu
+w rejestrze przedsiębiorców
+EUROPEJSKIE ZGRUPOWANIE INTERESÓW
+GOSPODARCZYCH
+
+
+
+
+
+
+
+Formularz należy wypełnić w języku polskim, czytelnie, na maszynie, komputerowo lub ręcznie, wielkimi, drukowanymi literami.
+Wnioskodawca wypełnia pola jasne.
+We wszystkich wypełnianych polach, w których występuje możliwość wyboru, należy wstawić X w jednym odpowiednim kwadracie.
+Wszystkie pola, w których nie będą wpisane odpowiednie informacje, należy przekreślić.
+Wniosek składa się do sądu rejonowego (sądu gospodarczego) właściwego ze względu na siedzibę podmiotu, którego wpis dotyczy.
+Wniosek można złożyć w biurze podawczym właściwego sądu lub nadać w urzędzie pocztowym na adres sądu.
+Wniosek złożony z naruszeniem przepisu art. 19 ust. 2 ustawy o Krajowym Rejestrze Sądowym lub nieprawidłowo wypełniony podlega
+zwróceniu, bez wzywania o uzupełnienie braków.
+Miejsce na notatki Sądu
+Data wpływu (wypełnia Sąd)
+
+SĄD, DO KTÓREGO SKŁADANY JEST WNIOSEK
+1.
+
+Nazwa sądu
+
+Sąd Rejonowy
+SIEDZIBA PODMIOTU REJESTROWANEGO
+2.
+
+Województwo
+
+3.
+
+Powiat
+
+4.
+
+Gmina
+
+5.
+
+Miejscowość
+
+Część A
+A.1
+
+DANE WNIOSKODAWCY
+6.
+
+Wnioskodawca:
+1. Europejskie zgrupowanie interesów gospodarczych
+
+2.
+
+Inny wnioskodawca
+
+7. Czy wnioskodawca jest cudzoziemcem w rozumieniu ustawy z dnia 24 marca 1920 r. o nabywaniu nieruchomości przez
+cudzoziemców (Dz. U. z 2016 r. poz. 1061 i 2175)?
+TAK
+
+NIE
+
+Pole o numerze 8 należy wypełnić tylko wówczas, gdy w polu numer 6 zaznaczono „TAK”. W pozostałym przypadku pole to
+należy przekreślić.
+8. Czy wnioskodawca jest właścicielem lub wieczystym użytkownikiem nieruchomości położonych na terytorium Rzeczypospolitej
+Polskiej?
+TAK
+
+NIE
+
+Pola o numerach 9 i 10 należy wypełnić tylko wówczas, gdy w polu numer 6 zaznaczono „Inny wnioskodawca”.
+W pozostałych przypadkach pola te należy przekreślić.
+9.
+
+Nazwa / firma lub nazwisko
+
+10. Imię
+
+A.2
+
+DANE ADRESATA KORESPONDENCJI
+A.2.1 Oznaczenie adresata korespondencji
+11. Nazwa / firma lub nazwisko
+
+12. Imię
+
+KRS-W12
+
+1/4
+
+A.2.2 Adres dla korespondencji
+13. Ulica
+
+17. Kod pocztowy
+
+A.3
+
+14. Nr domu
+
+15. Nr lokalu
+
+18. Poczta
+
+16. Miejscowość
+
+19. Kraj
+
+DANE PEŁNOMOCNIKA PROCESOWEGO
+A.3.1 Oznaczenie pełnomocnika
+20. Nazwa / firma lub nazwisko
+
+21. Imię
+
+A.3.2 Adres pełnomocnika
+22. Ulica
+
+26. Kod pocztowy
+
+23. Nr domu
+
+24. Nr lokalu
+
+27. Poczta
+
+25. Miejscowość
+
+28. Kraj
+
+Część B
+Wnoszę o dokonanie wpisu zgodnie z informacjami zamieszczonymi
+we wniosku i na załącznikach:
+B.1
+
+DANE PODMIOTU
+29. Firma, pod którą europejskie zgrupowanie interesów gospodarczych działa
+
+30. Oznaczenie formy prawnej
+
+Europejskie zgrupowanie interesów gospodarczych
+
+Część C
+C.1
+
+DANE O NIP i REGON
+Pola o numerach 31 i 32 należy wypełnić, jeżeli podmiot posiada NIP i/lub REGON. W przypadku gdy podmiot nie
+posiada odpowiednich numerów, pola te należy przekreślić.
+
+31. Numer identyfikacji podatkowej (NIP)
+
+C.2
+
+32. Numer identyfikacyjny REGON
+
+DANE O POPRZEDNIEJ REJESTRACJI PODMIOTU
+Pola o numerach od 33 do 36 dotyczą wyłącznie podmiotu, który przeniósł siedzibę z innego kraju do
+Rzeczypospolitej Polskiej. W przypadku zgłoszenia nowego podmiotu pola te należy przekreślić.
+33. Oznaczenie państwa
+
+35. Nazwa rejestru
+
+C.3
+
+34. Nazwa organu prowadzącego rejestr
+
+36. Numer w rejestrze
+
+INFORMACJA O PROWADZENIU DZIAŁALNOŚCI GOSPODARCZEJ Z INNYMI PODMIOTAMI NA
+PODSTAWIE UMOWY SPÓŁKI CYWILNEJ
+37. Czy przedsiębiorca prowadzi działalność gospodarczą z innymi podmiotami na podstawie
+umowy spółki cywilnej?
+
+TAK
+
+NIE
+
+KRS-W12
+
+2/4
+
+C.4
+
+SIEDZIBA I ADRES PODMIOTU
+38. Województwo
+
+39. Powiat
+
+40. Gmina
+
+41. Miejscowość
+
+42. Ulica
+
+43. Nr domu
+
+45. Kod pocztowy
+
+44. Nr lokalu
+
+46. Poczta
+
+47. Adres poczty elektronicznej
+
+48. Adres strony internetowej
+
+C.5
+
+INFORMACJA O UMOWIE
+49. Data zawarcia umowy (dzień–miesiąc–rok) i, jeśli jest ona zawarta w formie aktu notarialnego, oznaczenie notariusza i kancelarii
+notarialnej, numer repertorium
+
+C.6
+
+INFORMACJA O CZASIE, NA JAKI UTWORZONY JEST PODMIOT
+50. Europejskie zgrupowanie interesów gospodarczych utworzone jest na czas:
+
+1. Oznaczony, jaki?
+2. Nieoznaczony
+
+INFORMACJA O DNIU KOŃCZĄCYM ROK OBROTOWY
+
+C.7
+51.
+
+Dzień kończący pierwszy rok obrotowy, za który należy złożyć sprawozdanie finansowe (dzień–miesiąc–rok):
+–
+
+–
+
+Część D
+D.1
+
+INFORMACJA O ZAŁĄCZNIKACH:
+1. Jeśli europejskie zgrupowanie interesów gospodarczych posiada oddziały, należy wypełnić załącznik KRS-WA „Oddziały,
+terenowe jednostki organizacyjne”.
+2. W celu wpisania danych dotyczących członków europejskiego zgrupowania interesów gospodarczych należy wypełnić
+odpowiednią liczbę załączników KRS-WU „Członkowie europejskiego zgrupowania interesów gospodarczych”.
+3. W celu wpisania informacji o uprawnionych do reprezentowania europejskiego zgrupowania interesów gospodarczych oraz
+o sposobie reprezentacji należy wypełnić załącznik KRS-WK1 „Uprawnieni do reprezentowania europejskiego zgrupowania
+interesów gospodarczych”.
+4. Jeśli europejskie zgrupowanie interesów gospodarczych posiada prokurentów, należy wypełnić załącznik KRS-WL „Prokurenci,
+pełnomocnicy spółdzielni, przedsiębiorstwa państwowego, instytutu badawczego”.
+5. W celu wpisania przedmiotu działalności spółki należy wypełnić załącznik KRS-WM „Przedmiot działalności”.
+6. W celu wpisania wzmianki o złożonych sprawozdaniach finansowych i innych dokumentach należy wypełnić załącznik KRS-ZN
+„Sprawozdania finansowe i inne dokumenty”.
+
+KRS-W12
+
+3/4
+
+D.1.1 Lista załączonych formularzy uzupełniających
+
+Lp.
+
+Nazwa załącznika
+
+Liczba załączników
+
+1.
+
+KRS-WA Oddziały, terenowe jednostki organizacyjne
+
+2.
+
+KRS-WU Członkowie europejskiego zgrupowania interesów gospodarczych
+
+3.
+
+KRS-WK1 Uprawnieni do reprezentowania europejskiego zgrupowania interesów gospodarczych
+
+4.
+
+KRS-WL Prokurenci, pełnomocnicy spółdzielni, przedsiębiorstwa państwowego, instytutu badawczego
+
+5.
+
+KRS-WM Przedmiot działalności
+
+6.
+
+KRS-ZN Sprawozdania finansowe i inne dokumenty
+
+7.
+D.1.2 Lista załączonych dokumentów
+
+Określenie formy dokumentu:
+Lp.
+
+Nazwa załączonego dokumentu
+
+Liczba
+egzemplarzy
+
+Należy wstawić znak X w odpowiednim
+polu
+
+papierowa
+1.
+
+Umowa europejskiego zgrupowania interesów gospodarczych
+
+2.
+
+Dokument o powołaniu zarządców
+
+3.
+
+Oświadczenia zarządców o braku przesłanek wykluczających sprawowanie
+przez nich funkcji
+
+elektroniczna
+
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+14.
+15.
+
+D.2
+
+OSOBY SKŁADAJĄCE WNIOSEK
+Imię i nazwisko
+
+Data
+
+Podpis
+
+Miejsce na naklejenie znaczków sądowych, potwierdzenie opłaty lub potwierdzenie przelewu
+
+KRS-W12
+
+4/4

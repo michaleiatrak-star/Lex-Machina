@@ -1,0 +1,228 @@
+ZMIANA – CZŁONKOWIE
+EUROPEJSKIEGO ZGRUPOWANIA INTERESÓW
+GOSPODARCZYCH
+
+KRS-ZU
+CORS
+
+Zał cznik do wniosku o zmian danych
+w rejestrze przedsi biorców
+
+Centrum Ogólnopolskich Rejestrów S dowych
+
+Krajowy Rejestr
+S dowy
+
+DANE PODMIOTU (zgodne z podanymi we wniosku)
+Nazwa / firma
+
+Je li członków, których dane uległy zmianie, jest wi cej ni jeden, informacje o pozostałych nale y wpisa w kolejnych egzemplarzach
+zał cznika KRS-ZU.
+
+Cz
+
+I
+
+I.1
+
+DANE CZŁONKA EUROPEJSKIEGO ZGRUPOWANIA INTERESÓW GOSPODARCZYCH
+1.
+
+Wpis dotyczy:
+
+1)
+2)
+
+3)
+4)
+
+1.
+
+Wykre lenia jednego i wpisania nowego członka
+
+3.
+
+Wykre lenia członka
+
+2.
+
+Zmiany danych członka
+
+4.
+
+Wpisania nowego członka
+
+W przypadku zaznaczenia kwadratu 1 nale y w polach o numerach od 2 do 9 wpisa dane osoby wykre lanej, a w polach o numerach od
+10 do 37 dane nowej osoby.
+W przypadku zaznaczenia kwadratu 2 nale y w polach o numerach od 2 do 9 wpisa dane dotychczasowe identyfikuj ce uczestnika, a w
+polach o numerach od 11 do 14 i od 18 do 37 tylko te dane, które uległy zmianie, pozostałe pola przekre laj c. Przy czym:
+• je li zmiana dotyczy nazwiska dwuczłonowego, nale y wpisa oba jego człony,
+• w przypadku zmiany jednego z imion nale y wpisa oba imiona,
+• je li zmiana dotyczy adresu, nale y wypełni pola o numerach od 24 do 28,
+• je li zmiana dotyczy siedziby, nale y wypełni pola o numerach od 19 do 28.
+W przypadku zaznaczenia kwadratu 3 nale y wypełni pola o numerach od 2 do 9, a pola o numerach od 10 do 37 przekre li .
+W przypadku zaznaczenia kwadratu 4 nale y wypełni pola o numerach od 10 do 37, a pola o numerach od 2 do 9 przekre li .
+
+Dane członka, którego dotyczy zmiana lub wykre lenie
+2.
+
+Czy członek jest osob fizyczn ?
+
+(Je li zaznaczono odpowied „TAK”, pola o numerach 8 i 9 nale y przekre li .)
+
+3. Nazwa / firma / nazwisko lub pierwszy człon nazwiska
+zło onego
+
+4.
+
+Drugi człon nazwiska zło onego
+
+5.
+
+Pierwsze imi
+
+6.
+
+Drugie imi
+
+7.
+
+Numer PESEL
+
+8.
+
+Numer KRS
+
+9.
+
+Numer identyfikacyjny REGON
+
+TAK
+
+NIE
+
+TAK
+
+NIE
+
+Dane nowego członka lub nowe dane członka w przypadku zmiany danych
+
+(Je li wpis dotyczy osoby, której dane uległy zmianie, pole oznaczone numerem 10 nale y przekre li ).
+
+10. Czy członek jest osob fizyczn ?
+
+(Je li zaznaczono odpowied „TAK”, pola o numerach 16 i 17 nale y przekre li .)
+
+11. Nazwa / firma / nazwisko lub pierwszy człon nazwiska
+zło onego
+
+12. Drugi człon nazwiska zło onego
+
+13. Pierwsze imi
+
+14. Drugie imi
+
+15. Numer PESEL
+
+KRS-ZU
+
+1/2
+
+16. Numer KRS
+
+17. Numer identyfikacyjny REGON
+
+18. Forma prawna członka nieb d cego osob fizyczn
+Siedziba lub miejsce zamieszkania i adres
+19. Kraj
+
+20. Województwo
+
+21. Powiat
+
+22. Gmina
+
+23. Miejscowo
+24. Ulica
+
+25. Nr domu
+
+27. Kod pocztowy
+
+26. Nr lokalu
+
+28. Poczta
+
+Informacja o rejestracji członka europejskiego zgrupowania interesów gospodarczych
+
+(Dotyczy podmiotów, których siedziba znajduje si poza terytorium Rzeczypospolitej Polskiej.)
+
+29. Oznaczenie pa stwa
+
+30. Nazwa rejestru
+
+31. Nazwa organu prowadz cego rejestr
+
+32. Numer w rejestrze
+
+Informacja dotycz ca ka dego członka europejskiego zgrupowania interesów gospodarczych
+33. Czy istniej klauzule zwalniaj ce członka europejskiego zgrupowania
+interesów gospodarczych od odpowiedzialno ci za długi i inne
+zobowi zania powstałe przed przyst pieniem do zgrupowania?
+
+TAK
+
+NIE
+
+BEZ ZMIAN
+
+Informacje o członku europejskiego zgrupowania interesów gospodarczych b d cym osob fizyczn
+34. Czy członek pozostaje w zwi zku mał e skim?
+
+(Je li zaznaczono odpowied „NIE” w przypadku, gdy wpis dotyczy
+nowego członka, pola o numerach 35 i 36 nale y przekre li .)
+
+35. Czy została zawarta mał e ska umowa maj tkowa?
+36. Czy powstała rozdzielno
+
+maj tkowa mi dzy mał onkami?
+
+37. Czy członek ma ograniczon zdolno
+
+do czynno ci prawnych?
+
+Cz
+
+II
+
+II.1
+
+PODPISY OSÓB SKŁADAJ CYCH WNIOSEK
+
+TAK
+
+NIE
+
+BEZ ZMIAN
+
+TAK
+
+NIE
+
+BEZ ZMIAN
+
+TAK
+
+NIE
+
+BEZ ZMIAN
+
+TAK
+
+NIE
+
+BEZ ZMIAN
+
+KRS-ZU
+
+2/2

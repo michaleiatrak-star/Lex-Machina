@@ -1,0 +1,1096 @@
+POLTAX
+POLA JASNE WYPEŁNIA PŁATNIK/PODMIOT, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+1. Identyfikator podatkowy NIP płatnika / podmiotu [Tax Identification Number of tax remitter / entity]
+2. Nr dokumentu [Document no]
+3. Status [Status]
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+IFT-1/IFT-1R
+1)
+Informacja o wysokości przychodu (dochodu) uzyskanego
+przez osoby fizyczne niemające
+w Rzeczypospolitej Polskiej miejsca zamieszkania
+[Information on revenue (income) derived by nonresident natural persons]
+za okres
+[for period]
+Podstawa prawna:
+[Legal basis:
+Składający:
+[Submitted by:
+Termin składania:
+[Time limit for submitting:
+Otrzymuje:
+[Obtained by:
+4. Od [From] (dzień - miesiąc - rok) [(day-month-year)]
+5. Do [To] (dzień - miesiąc - rok) [(day-month-year)]
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+Art. 42 ust. 2 pkt 2 i ust. 3 i 4 ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych, zwanej dalej „ustawą”.
+Article 42 par. 2 subpar. 2 and par. 3 and 4 of the Act of 26 July 1991 on natural persons’ income tax, hereinafter referred to as „the Act”.]
+Płatnik zryczałtowanego podatku dochodowego od osób fizycznych/podmiot zobowiązany do sporządzenia i przekazania informacji n a podstawie
+art. 42 ust. 6 ustawy (zwany dalej „podmiotem”).
+Tax remitter of lump-sum income tax on natural persons/entity liable to fill out and pass on this form pursuant to Article 42 par. 6 of the Act (hereinafter
+referred to as „entity”).]
+Do końca lutego roku następującego po roku podatkowym. W przypadku zaprzestania działalności przed końcem lutego roku następującego po roku podatkowym
+do dnia zaprzestania działalności lub na wniosek podatnika w terminie 14 dni od dnia złożenia wniosku.
+By the last day of February of the year following the tax year. In case of ceasing activity until the end of February of the year following the tax year, until the
+day of ceasing activity or at the request of taxpayer within 14 days of such a request.]
+Podatnik, o którym mowa w art. 3 ust. 2a ustawy, oraz urząd skarbowy2) właściwy w sprawach opodatkowania osób zagranicznych.
+Taxpayer referred to in Article 3 par. 2a of the Act and tax office2) competent for taxation of foreign persons.]
+A. Miejsce i cel składania informacji
+[Place and purpose of furnishing this document]
+6. Nazwa i adres urzędu skarbowego właściwego w sprawach opodatkowania osób zagranicznych [Name and address of the tax office competent for taxation of foreign persons]
+7. Cel złożenia formularza (zaznaczyć właściwy kwadrat) [Purpose of submitting the form (tick right box)]:
+❑ 1. złożenie informacji [submitting the information]
+❑ 2. korekta informacji [correction of the information]
+3)
+B. Dane płatnika / podmiotu (wypłacającego należność)
+[Identification data of tax remitter / entity (liable to make the payment)]
+* - płatnik / podmiot niebędący osobą fizyczną [tax remitter / entity other than natural person] ** - płatnik / podmiot będący osobą fizyczną [tax remitter / entity being natural person]
+B.1. Dane identyfikacyjne
+[Identification data]
+8. Rodzaj płatnika / podmiotu (zaznaczyć właściwy kwadrat) [Type of tax remitter / entity (tick right box)]:
+❑
+1. płatnik/podmiot niebędący osobą fizyczną [tax remitter/entity other than natural person]
+9. Nazwa pełna * / Nazwisko, pierwsze imię, data urodzenia ** [Full name * / Family name, first name, date of birth **]
+10. Podatnik i płatnik są podmiotami powiązanymi [Tax payer and tax remitter are related parties]4)
+❑ 1. tak [yes]
+❑ 2. osoba fizyczna [natural person]
+❑ 2. Nie [no]
+B.2. Adres siedziby / zamieszkania
+[Full Address]
+11. Kraj [Country]
+12. Województwo [Province]
+14. Gmina [Commune]
+17. Nr lokalu [Flat number]
+13. Powiat [District]
+16. Nr domu [Building number]
+15. Ulica [Street]
+18. Miejscowość [Locality]
+19. Kod pocztowy [Postal code]
+C. Dane odbiorcy należności
+[Identification data of recipient]
+C.1. Dane identyfikacyjne
+[Identification data]
+20. Nazwisko [Family name]
+21. Pierwsze imię [First name]
+22. Imię ojca [Father’s name]
+23. Imię matki [Mother’s name]
+24. Data urodzenia (dzień – miesiąc - rok) [Date of birth
+(day – month - year)]
+25. Miejsce urodzenia [Place of birth]
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+26. Numer identyfikacyjny podatnika [Taxpayer identification number]5)
+27. Rodzaj numeru identyfikacyjnego (dokumentu stwierdzającego tożsamość)
+[Type of the identification number (identity document)]
+28. Kraj wydania numeru identyfikacyjnego (dokumentu stwierdzającego tożsamość)
+[Country of issue of the identification number (identity document)]
+C.2. Adres zamieszkania
+[Full adress]
+29. Kraj [Country]
+32. Ulica [Street]
+30. Miejscowość [Locality]
+31. Kod pocztowy [Postal code]
+33. Nr domu [Building number]
+34. Nr lokalu [Flat number]
+IFT-1/IFT-1R(18) 1/9
+POLTAX
+POLA JASNE WYPEŁNIA PŁATNIK/PODMIOT, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+D. Rodzaje przychodów (dochodów) i wysokość pobranego zryczałtowanego podatku
+[Type of revenue (income) and amount of tax withheld]
+Rodzaj przychodu (dochodu)
+[Type of revenue (income)]
+Symbol
+[Code]
+a
+b
+8
+b
+Dochody z żeglugi morskiej, żeglugi śródlądowej i transportu lotniczego
+[Income from shipping, inland waterways and air transport]6),10)
+Wysokość dochodu
+zwolnionego z opodatkowania
+[Amount of income exempted
+from taxation]
+c
+35.
+Wysokość dochodu
+podlegającego opodatkowaniu
+[Amount of taxable income]
+d
+e
+36.
+37.
+zł
+10
+Dywidendy
+[Dividends]6), 11)
+38.
+11
+Odsetki
+[Interest]6), 12)
+41.
+12
+Należności licencyjne
+[Royalties]6), 13)
+44.
+14
+Dochód z wykonywania wolnych zawodów
+[Independent Personal Services]6), 14)
+47.
+16
+Wynagrodzenie dyrektorów
+[Directors’ Fees]6), 15)
+50.
+17
+Dochód z działalności artystycznej lub sportowej
+[Artists and Sportsmen]6), 16)
+53.
+18
+Dochód z emerytury lub renty i innych podobnych świadczeń
+[Pension and other similar payments]6), 17)
+56.
+21
+Inne dochody
+[Other Income]6), 18)
+59.
+99
+Przychód określony zgodnie z art. 29 ustawy
+[Income determined pursuant to Article 29 of the Act]7),19)
+62.
+99
+w tym wysokość podatku pobranego na podstawie art. 41 ust. 12
+ustawy [Including the amount of tax collected under Article 41(12) of the
+Act]8)
+Przychód określony zgodnie z art. 30 ustawy
+[Income determined pursuant to Article 30 of the Act]7), 20)
+99
+Przychód określony zgodnie z art. 30a ustawy
+[Income determined pursuant to Article 30a of the Act]7), 21)
+zł
+39.
+zł
+42.
+zł
+43.
+gr
+zł,
+gr
+45.
+zł,
+gr
+46.
+zł
+zł
+48.
+zł
+49.
+zł
+zł
+51.
+zł
+52.
+zł
+zł
+54.
+zł
+55.
+zł
+zł
+57.
+zł
+58.
+zł
+zł
+60.
+zł
+61.
+zł
+zł
+63.
+zł,
+zł
+40.
+zł
+zł,
+Wysokość
+pobranego podatku
+[Amount of tax withheld]
+zł
+64.
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+65.
+66.
+67.
+zł,
+68.
+gr
+69.
+zł,
+gr
+70.
+zł,
+71.
+gr
+zł,
+w tym wysokość podatku pobranego na podstawie art. 41 ust. 12
+ustawy [including the amount of tax collected under Article 41(12) of the
+Act]8)
+gr
+72.
+7 Informacje uzupełniające do części D. Rodzaje przychodów (dochodów) i wysokość pobranego zryczałtowanego
+podatku [Additional information to lines D. Type of revenue (income) and amount of tax withheld]
+E. Dochody z żeglugi morskiej, żeglugi śródlądowej i transportu lotniczego
+[Income from shipping, inland waterways and air transport]6)
+Symbol Wysokość dochodu zwolnionego, wysokość dochodu podlegającego opodatkowaniu wraz z podatkiem
+[Code]
+wg poszczególnych stawek [The amount of exempt income, the amount of taxable income including tax according
+to different rates] (1)
+1.
+8
+Stawka podatku w % [Rate of tax %]
+Dla jednej stawki podatku wynikającej z umowy o unikaniu podwójnego opodatkowania wykazuje się łącznie kwotę transakcji
+z całego roku podatkowego płatnika. [For a given tax rate under the tax convention, the cumulative amount of transactions from the
+entire tax year of the tax remitter should be indicated.]
+Wysokość dochodu zwolnionego z opodatkowania
+[Amount of income exempted from taxation]
+8
+Wysokość dochodu podlegającego opodatkowaniu
+[Amount of taxable income]
+3.
+8
+Wysokość pobranego podatku
+[Amount of tax withheld]
+4.
+8
+%
+2.
+zł zł
+zł zł
+Symbol
+[Code]
+zł zł
+Wysokość dochodu zwolnionego, wysokość dochodu podlegającego opodatkowaniu wraz z podatkiem
+wg poszczególnych stawek [The amount of exempt income, the amount of taxable income including tax accordingzł
+to different rates] (2)
+1.
+8
+Stawka podatku w % [Rate of tax %]
+Dla jednej stawki podatku wynikającej z umowy o unikaniu podwójnego opodatkowania wykazuje się łącznie kwotę transakcji
+z całego roku podatkowego płatnika. [For a given tax rate under the tax convention, the cumulative amount of transactions from the
+entire tax year of the tax remitter should be indicated.]
+Wysokość dochodu zwolnionego z opodatkowania
+[Amount of income exempted from taxation]
+8
+Wysokość dochodu podlegającego opodatkowaniu
+[Amount of taxable income]
+3.
+8
+Wysokość pobranego podatku
+[Amount of tax withheld]
+4.
+8
+%
+2.
+zł zł
+zł zł
+zł zł
+zł
+IFT-1/IFT-1R(18) 2/9
+POLTAX
+POLA JASNE WYPEŁNIA PŁATNIK/PODMIOT, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+F. Dywidendy
+[Dividends]6)
+Symbol Wysokość dochodu zwolnionego, wysokość dochodu podlegającego opodatkowaniu wraz z podatkiem
+[Code]
+wg poszczególnych stawek [The amount of exempt income, the amount of taxable income including tax according
+to different rates] (1)
+1.
+10
+Stawka podatku w % [Rate of tax %]
+Dla jednej stawki podatku wynikającej z umowy o unikaniu podwójnego opodatkowania wykazuje się łącznie kwotę transakcji
+z całego roku podatkowego płatnika. [For a given tax rate under the tax convention, the cumulative amount of transactions from the
+entire tax year of the tax remitter should be indicated.]
+Wysokość dochodu zwolnionego z opodatkowania
+[Amount of income exempted from taxation]
+10
+Wysokość dochodu podlegającego opodatkowaniu
+[Amount of taxable income]
+3.
+10
+Wysokość pobranego podatku
+[Amount of tax withheld]
+4.
+10
+%
+2.
+zł zł
+zł zł
+Symbol
+[Code]
+zł zł
+Wysokość dochodu zwolnionego, wysokość dochodu podlegającego opodatkowaniu wraz z podatkiem
+wg poszczególnych stawek [The amount of exempt income, the amount of taxable income including tax accordingzł
+to different rates] (2)
+1.
+10
+Stawka podatku w % [Rate of tax %]
+Dla jednej stawki podatku wynikającej z umowy o unikaniu podwójnego opodatkowania wykazuje się łącznie kwotę transakcji
+z całego roku podatkowego płatnika. [For a given tax rate under the tax convention, the cumulative amount of transactions from the
+entire tax year of the tax remitter should be indicated.]
+Wysokość dochodu zwolnionego z opodatkowania
+[Amount of income exempted from taxation]
+10
+Wysokość dochodu podlegającego opodatkowaniu
+[Amount of taxable income]
+3.
+10
+Wysokość pobranego podatku
+[Amount of tax withheld]
+4.
+10
+%
+2.
+zł zł
+zł zł
+zł zł
+G. Odsetki
+[Interest]6)
+zł
+Symbol Wysokość dochodu zwolnionego, wysokość dochodu podlegającego opodatkowaniu wraz z podatkiem
+[Code]
+wg poszczególnych stawek [The amount of exempt income, the amount of taxable income including tax according
+to different rates] (1)
+1.
+11
+Stawka podatku w % [Rate of tax %]
+Dla jednej stawki podatku wynikającej z umowy o unikaniu podwójnego opodatkowania wykazuje się łącznie kwotę transakcji
+z całego roku podatkowego płatnika. [For a given tax rate under the tax convention, the cumulative amount of transactions from the
+entire tax year of the tax remitter should be indicated.]
+Wysokość dochodu zwolnionego z opodatkowania
+[Amount of income exempted from taxation]
+11
+Wysokość dochodu podlegającego opodatkowaniu
+[Amount of taxable income]
+3.
+11
+Wysokość pobranego podatku
+[Amount of tax withheld]
+4.
+11
+Symbol
+[Code]
+%
+2.
+złgr
+zł,
+złgr
+zł,
+złgr
+Wysokość dochodu zwolnionego, wysokość dochodu podlegającego opodatkowaniu wraz z podatkiem
+wg poszczególnych stawek [The amount of exempt income, the amount of taxable income including tax accordingzł
+to different rates] (2)
+1.
+11
+Stawka podatku w % [Rate of tax %]
+Dla jednej stawki podatku wynikającej z umowy o unikaniu podwójnego opodatkowania wykazuje się łącznie kwotę transakcji
+z całego roku podatkowego płatnika. [For a given tax rate under the tax convention, the cumulative amount of transactions from the
+entire tax year of the tax remitter should be indicated.]
+Wysokość dochodu zwolnionego z opodatkowania
+[Amount of income exempted from taxation]
+11
+Wysokość dochodu podlegającego opodatkowaniu
+[Amount of taxable income]
+3.
+11
+Wysokość pobranego podatku
+[Amount of tax withheld]
+4.
+11
+zł,
+%
+2.
+zł,
+złgr
+zł,
+złgr
+zł,
+złgr
+zł
+IFT-1/IFT-1R(18) 3/9
+POLTAX
+POLA JASNE WYPEŁNIA PŁATNIK/PODMIOT, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+H. Należności licencyjne
+[Royalties]6)
+Symbol Wysokość dochodu zwolnionego, wysokość dochodu podlegającego opodatkowaniu wraz z podatkiem
+[Code]
+wg poszczególnych stawek [The amount of exempt income, the amount of taxable income including tax according
+to different rates] (1)
+1.
+12
+Stawka podatku w % [Rate of tax %]
+Dla jednej stawki podatku wynikającej z umowy o unikaniu podwójnego opodatkowania wykazuje się łącznie kwotę transakcji
+z całego roku podatkowego płatnika. [For a given tax rate under the tax convention, the cumulative amount of transactions from the
+entire tax year of the tax remitter should be indicated.]
+Wysokość dochodu zwolnionego z opodatkowania
+[Amount of income exempted from taxation]
+12
+Wysokość dochodu podlegającego opodatkowaniu
+[Amount of taxable income]
+3.
+12
+Wysokość pobranego podatku
+[Amount of tax withheld]
+4.
+12
+Symbol
+[Code]
+%
+2.
+zł zł
+zł zł
+zł zł
+Wysokość dochodu zwolnionego, wysokość dochodu podlegającego opodatkowaniu wraz z podatkiem
+wg poszczególnych stawek [The amount of exempt income, the amount of taxable income including tax accordingzł
+to different rates] (2)
+1.
+12
+Stawka podatku w % [Rate of tax %]
+Dla jednej stawki podatku wynikającej z umowy o unikaniu podwójnego opodatkowania wykazuje się łącznie kwotę transakcji
+z całego roku podatkowego płatnika. [For a given tax rate under the tax convention, the cumulative amount of transactions from the
+entire tax year of the tax remitter should be indicated.]
+Wysokość dochodu zwolnionego z opodatkowania
+[Amount of income exempted from taxation]
+12
+Wysokość dochodu podlegającego opodatkowaniu
+[Amount of taxable income]
+3.
+12
+Wysokość pobranego podatku
+[Amount of tax withheld]
+4.
+12
+%
+2.
+zł zł
+zł zł
+zł zł
+I. Dochód z wykonywania wolnych zawodów
+[Independent personal services]6)
+zł
+Symbol Wysokość dochodu zwolnionego, wysokość dochodu podlegającego opodatkowaniu wraz z podatkiem
+[Code]
+wg poszczególnych stawek [The amount of exempt income, the amount of taxable income including tax according
+to different rates] (1)
+1.
+14
+Stawka podatku w % [Rate of tax %]
+Dla jednej stawki podatku wynikającej z umowy o unikaniu podwójnego opodatkowania wykazuje się łącznie kwotę transakcji
+z całego roku podatkowego płatnika. [For a given tax rate under the tax convention, the cumulative amount of transactions from the
+entire tax year of the tax remitter should be indicated.]
+Wysokość dochodu zwolnionego z opodatkowania
+[Amount of income exempted from taxation]
+14
+Wysokość dochodu podlegającego opodatkowaniu
+[Amount of taxable income]
+3.
+14
+Wysokość pobranego podatku
+[Amount of tax withheld]
+4.
+14
+Symbol
+[Code]
+%
+2.
+zł zł
+zł zł
+zł zł
+Wysokość dochodu zwolnionego, wysokość dochodu podlegającego opodatkowaniu wraz z podatkiem
+wg poszczególnych stawek [The amount of exempt income, the amount of taxable income including tax accordingzł
+to different rates] (2)
+1.
+14
+Stawka podatku w % [Rate of tax %]
+Dla jednej stawki podatku wynikającej z umowy o unikaniu podwójnego opodatkowania wykazuje się łącznie kwotę transakcji
+z całego roku podatkowego płatnika. [For a given tax rate under the tax convention, the cumulative amount of transactions from the
+entire tax year of the tax remitter should be indicated.]
+Wysokość dochodu zwolnionego z opodatkowania
+[Amount of income exempted from taxation]
+14
+Wysokość dochodu podlegającego opodatkowaniu
+[Amount of taxable income]
+3.
+14
+Wysokość pobranego podatku
+[Amount of tax withheld]
+4.
+14
+%
+2.
+zł zł
+zł zł
+zł zł
+zł
+IFT-1/IFT-1R(18) 4/9
+POLTAX
+POLA JASNE WYPEŁNIA PŁATNIK/PODMIOT, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+J. Wynagrodzenie dyrektorów
+[Directors’ fees]6)
+Symbol Wysokość dochodu zwolnionego, wysokość dochodu podlegającego opodatkowaniu wraz z podatkiem
+[Code]
+wg poszczególnych stawek [The amount of exempt income, the amount of taxable income including tax according
+to different rates] (1)
+1.
+16
+Stawka podatku w % [Rate of tax %]
+Dla jednej stawki podatku wynikającej z umowy o unikaniu podwójnego opodatkowania wykazuje się łącznie kwotę transakcji
+z całego roku podatkowego płatnika. [For a given tax rate under the tax convention, the cumulative amount of transactions from the
+entire tax year of the tax remitter should be indicated.]
+Wysokość dochodu zwolnionego z opodatkowania
+[Amount of income exempted from taxation]
+16
+Wysokość dochodu podlegającego opodatkowaniu
+[Amount of taxable income]
+3.
+16
+Wysokość pobranego podatku
+[Amount of tax withheld]
+4.
+16
+Symbol
+[Code]
+%
+2.
+zł zł
+zł zł
+zł zł
+Wysokość dochodu zwolnionego, wysokość dochodu podlegającego opodatkowaniu wraz z podatkiem
+wg poszczególnych stawek [The amount of exempt income, the amount of taxable income including tax accordingzł
+to different rates] (2)
+1.
+16
+Stawka podatku w % [Rate of tax %]
+Dla jednej stawki podatku wynikającej z umowy o unikaniu podwójnego opodatkowania wykazuje się łącznie kwotę transakcji
+z całego roku podatkowego płatnika. [For a given tax rate under the tax convention, the cumulative amount of transactions from the
+entire tax year of the tax remitter should be indicated.]
+Wysokość dochodu zwolnionego z opodatkowania
+[Amount of income exempted from taxation]
+16
+Wysokość dochodu podlegającego opodatkowaniu
+[Amount of taxable income]
+3.
+16
+Wysokość pobranego podatku
+[Amount of tax withheld]
+4.
+16
+%
+2.
+zł zł
+zł zł
+zł zł
+K. Dochód z działalności artystycznej lub sportowej
+[Artists and sportsmen]6)
+Symbol
+[Code]
+zł
+Wysokość dochodu zwolnionego, wysokość dochodu podlegającego opodatkowaniu wraz z podatkiem
+wg poszczególnych stawek [The amount of exempt income, the amount of taxable income including tax according
+to different rates] (1)
+1.
+17
+Stawka podatku w % [Rate of tax %]
+Dla jednej stawki podatku wynikającej z umowy o unikaniu podwójnego opodatkowania wykazuje się łącznie kwotę transakcji
+z całego roku podatkowego płatnika. [For a given tax rate under the tax convention, the cumulative amount of transactions from the
+entire tax year of the tax remitter should be indicated.]
+Wysokość dochodu zwolnionego z opodatkowania
+[Amount of income exempted from taxation]
+17
+Wysokość dochodu podlegającego opodatkowaniu
+[Amount of taxable income]
+3.
+17
+Wysokość pobranego podatku
+[Amount of tax withheld]
+4.
+17
+Symbol
+[Code]
+%
+2.
+zł zł
+zł zł
+zł zł
+Wysokość dochodu zwolnionego, wysokość dochodu podlegającego opodatkowaniu wraz z podatkiem
+wg poszczególnych stawek [The amount of exempt income, the amount of taxable income including tax accordingzł
+to different rates] (2)
+1.
+17
+Stawka podatku w % [Rate of tax %]
+Dla jednej stawki podatku wynikającej z umowy o unikaniu podwójnego opodatkowania wykazuje się łącznie kwotę transakcji
+z całego roku podatkowego płatnika. [For a given tax rate under the tax convention, the cumulative amount of transactions from the
+entire tax year of the tax remitter should be indicated.]
+Wysokość dochodu zwolnionego z opodatkowania
+[Amount of income exempted from taxation]
+17
+Wysokość dochodu podlegającego opodatkowaniu
+[Amount of taxable income]
+3.
+17
+Wysokość pobranego podatku
+[Amount of tax withheld]
+4.
+17
+%
+2.
+zł zł
+zł zł
+zł zł
+zł
+IFT-1/IFT-1R(18) 5/9
+POLTAX
+POLA JASNE WYPEŁNIA PŁATNIK/PODMIOT, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+L. Dochód z emerytury lub renty i innych podobnych świadczeń
+[Pension and other similar payments]6)
+Symbol Wysokość dochodu zwolnionego, wysokość dochodu podlegającego opodatkowaniu wraz z podatkiem
+[Code]
+wg poszczególnych stawek [The amount of exempt income, the amount of taxable income including tax according
+to different rates] (1)
+1.
+18
+Stawka podatku w % [Rate of tax %]
+Dla jednej stawki podatku wynikającej z umowy o unikaniu podwójnego opodatkowania wykazuje się łącznie kwotę transakcji
+z całego roku podatkowego płatnika. [For a given tax rate under the tax convention, the cumulative amount of transactions from the
+entire tax year of the tax remitter should be indicated.]
+Wysokość dochodu zwolnionego z opodatkowania
+[Amount of income exempted from taxation]
+18
+Wysokość dochodu podlegającego opodatkowaniu
+[Amount of taxable income]
+3.
+18
+Wysokość pobranego podatku
+[Amount of tax withheld]
+4.
+18
+%
+2.
+zł zł
+zł zł
+Symbol
+[Code]
+zł zł
+Wysokość dochodu zwolnionego, wysokość dochodu podlegającego opodatkowaniu wraz z podatkiem
+wg poszczególnych stawek [The amount of exempt income, the amount of taxable income including tax accordingzł
+to different rates] (2)
+1.
+18
+Stawka podatku w % [Rate of tax %]
+Dla jednej stawki podatku wynikającej z umowy o unikaniu podwójnego opodatkowania wykazuje się łącznie kwotę transakcji
+z całego roku podatkowego płatnika. [For a given tax rate under the tax convention, the cumulative amount of transactions from the
+entire tax year of the tax remitter should be indicated.]
+Wysokość dochodu zwolnionego z opodatkowania
+[Amount of income exempted from taxation]
+18
+Wysokość dochodu podlegającego opodatkowaniu
+[Amount of taxable income]
+3.
+18
+Wysokość pobranego podatku
+[Amount of tax withheld]
+4.
+18
+%
+2.
+zł zł
+zł zł
+zł zł
+M. Inne dochody6)
+[Other income]
+zł
+Symbol Wysokość dochodu zwolnionego, wysokość dochodu podlegającego opodatkowaniu wraz z podatkiem
+[Code]
+wg poszczególnych stawek [The amount of exempt income, the amount of taxable income including tax according
+to different rates] (1)
+1.
+21
+Stawka podatku w % [Rate of tax %]
+Dla jednej stawki podatku wynikającej z umowy o unikaniu podwójnego opodatkowania wykazuje się łącznie kwotę transakcji
+z całego roku podatkowego płatnika. [For a given tax rate under the tax convention, the cumulative amount of transactions from the
+entire tax year of the tax remitter should be indicated.]
+Wysokość dochodu zwolnionego z opodatkowania
+[Amount of income exempted from taxation]
+21
+Wysokość dochodu podlegającego opodatkowaniu
+[Amount of taxable income]
+3.
+21
+Wysokość pobranego podatku
+[Amount of tax withheld]
+4.
+21
+Symbol
+[Code]
+%
+2.
+zł zł
+zł zł
+zł zł
+Wysokość dochodu zwolnionego, wysokość dochodu podlegającego opodatkowaniu wraz z podatkiem
+wg poszczególnych stawek [The amount of exempt income, the amount of taxable income including tax accordingzł
+to different rates] (2)
+1.
+21
+Stawka podatku w % [Rate of tax %]
+Dla jednej stawki podatku wynikającej z umowy o unikaniu podwójnego opodatkowania wykazuje się łącznie kwotę transakcji
+z całego roku podatkowego płatnika. [For a given tax rate under the tax convention, the cumulative amount of transactions from the
+entire tax year of the tax remitter should be indicated.]
+Wysokość dochodu zwolnionego z opodatkowania
+[Amount of income exempted from taxation]
+21
+Wysokość dochodu podlegającego opodatkowaniu
+[Amount of taxable income]
+3.
+21
+Wysokość pobranego podatku
+[Amount of tax withheld]
+4.
+21
+%
+2.
+zł zł
+zł zł
+zł zł
+zł
+IFT-1/IFT-1R(18) 6/9
+POLTAX
+POLA JASNE WYPEŁNIA PŁATNIK/PODMIOT, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+N. Przychód określony zgodnie z art. 29 ustawy
+[Income determined pursuant to Article 29 of the Act]7)
+Symbol
+[Code]
+Wysokość dochodu zwolnionego, wysokość dochodu podlegającego opodatkowaniu wraz z podatkiem
+wg poszczególnych stawek [the amount of exempt income, the amount of taxable income including tax according
+to different rates] (1)
+1.
+99
+Stawka podatku w % [Rate of tax %]
+Dla jednej stawki podatku wynikającej z ustawy wykazuje się łącznie kwotę transakcji z całego roku podatkowego płatnika.
+[For a given tax rate under the Act, the cumulative amount of transactions from the entire tax year of the tax remitter
+should be indicated.]
+Wysokość dochodu zwolnionego z opodatkowania
+[Amount of income exempted from taxation]
+99
+Wysokość dochodu podlegającego opodatkowaniu
+[Amount of taxable income]
+3.
+99
+Wysokość pobranego podatku
+[Amount of tax withheld]
+4.
+99
+w tym wysokość podatku pobranego na podstawie art. 41 ust. 12 ustawy
+[including the amount of tax collected under Article 41(12) of the Act] 8)
+Symbol
+[Code]
+%
+2.
+złgr
+zł,
+złgr
+zł,
+złgr
+zł,
+złgr
+5.
+Wysokość dochodu zwolnionego, wysokość dochodu podlegającego opodatkowaniu wraz z podatkiem
+wg poszczególnych stawek [the amount of exempt income, the amount of taxable income including tax according zł
+to different rates] (2)
+1.
+99
+Stawka podatku w % [Rate of tax %]
+Dla jednej stawki podatku wynikającej z ustawy wykazuje się łącznie kwotę transakcji z całego roku podatkowego płatnika.
+[For a given tax rate under the Act, the cumulative amount of transactions from the entire tax year of the tax remitter
+should be indicated.]
+Wysokość dochodu zwolnionego z opodatkowania
+[Amount of income exempted from taxation]
+99
+Wysokość dochodu podlegającego opodatkowaniu
+[Amount of taxable income]
+3.
+99
+Wysokość pobranego podatku
+[Amount of tax withheld]
+4.
+99
+zł,
+w tym wysokość podatku pobranego na podstawie art. 41 ust. 12 ustawy
+[including the amount of tax collected under Article 41(12) of the Act]8)
+%
+2.
+zł,
+złgr
+zł,
+złgr
+zł,
+złgr
+zł,
+złgr
+5.
+O. Przychód określony zgodnie z art. 30 ustawy
+[Income determined pursuant to Article 30 of the Act]7)
+zł
+Symbol Wysokość dochodu zwolnionego, wysokość dochodu podlegającego opodatkowaniu wraz z podatkiem
+[Code]
+wg poszczególnych stawek [The amount of exempt income, the amount of taxable income including tax according
+to different rates] (1)
+1.
+99
+Stawka podatku w % [Rate of tax %]
+Dla jednej stawki podatku wynikającej z ustawy wykazuje się łącznie kwotę transakcji z całego roku podatkowego płatnika.
+[For a given tax rate under the Act, the cumulative amount of transactions from the entire tax year of the tax remitter
+should be indicated.]
+Wysokość dochodu zwolnionego z opodatkowania
+[Amount of income exempted from taxation]
+99
+Wysokość dochodu podlegającego opodatkowaniu
+[Amount of taxable income]
+3.
+99
+Wysokość pobranego podatku
+[Amount of tax withheld]
+4.
+99
+Symbol
+[Code]
+%
+2.
+złgr
+zł,
+złgr
+zł,
+złgr
+Wysokość dochodu zwolnionego, wysokość dochodu podlegającego opodatkowaniu wraz z podatkiem
+wg poszczególnych stawek [The amount of exempt income, the amount of taxable income including tax accordingzł
+to different rates] (2)
+1.
+99
+Stawka podatku w % [Rate of tax %]
+Dla jednej stawki podatku wynikającej z ustawy wykazuje się łącznie kwotę transakcji z całego roku podatkowego płatnika.
+[For a given tax rate under the Act, the cumulative amount of transactions from the entire tax year of the tax remitter
+should be indicated.]
+Wysokość dochodu zwolnionego z opodatkowania
+[Amount of income exempted from taxation]
+99
+Wysokość dochodu podlegającego opodatkowaniu
+[Amount of taxable income]
+3.
+99
+Wysokość pobranego podatku
+[Amount of tax withheld]
+4.
+99
+zł,
+%
+2.
+zł,
+złgr
+zł,
+złgr
+zł,
+złgr
+zł
+IFT-1/IFT-1R(18) 7/9
+POLTAX
+POLA JASNE WYPEŁNIA PŁATNIK/PODMIOT, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+P. Przychód określony zgodnie z art. 30a ustawy
+[Income determined pursuant to Article 30a of the Act]7)
+Symbol
+[Code]
+Wysokość dochodu zwolnionego, wysokość dochodu podlegającego opodatkowaniu wraz z podatkiem
+wg poszczególnych stawek [The amount of exempt income, the amount of taxable income including tax according
+to different rates] (1)
+1.
+99
+Stawka podatku w % [Rate of tax %]
+Dla jednej stawki podatku wynikającej z ustawy wykazuje się łącznie kwotę transakcji z całego roku podatkowego płatnika.
+[For a given tax rate under the Act, the cumulative amount of transactions from the entire tax year of the tax remitter
+should be indicated.]
+Wysokość dochodu zwolnionego z opodatkowania
+[Amount of income exempted from taxation]
+99
+Wysokość dochodu podlegającego opodatkowaniu
+[Amount of taxable income]
+3.
+99
+Wysokość pobranego podatku
+[Amount of tax withheld]
+4.
+99
+w tym wysokość podatku pobranego na podstawie art. 41 ust. 12 ustawy
+[including the amount of tax collected under Article 41(12) of the Act]8)
+Symbol
+[Code]
+%
+2.
+złgr
+zł,
+złgr
+zł,
+złgr
+zł,
+złgr
+5.
+Wysokość dochodu zwolnionego, wysokość dochodu podlegającego opodatkowaniu wraz z podatkiem
+wg poszczególnych stawek [The amount of exempt income, the amount of taxable income including tax accordingzł
+to different rates] (2)
+1.
+99
+Stawka podatku w % [Rate of tax %]
+Dla jednej stawki podatku wynikającej z ustawy wykazuje się łącznie kwotę transakcji z całego roku podatkowego płatnika.
+[For a given tax rate under the Act, the cumulative amount of transactions from the entire tax year of the tax remitter
+should be indicated.]
+Wysokość dochodu zwolnionego z opodatkowania
+[Amount of income exempted from taxation]
+99
+Wysokość dochodu podlegającego opodatkowaniu
+[Amount of taxable income]
+3.
+99
+Wysokość pobranego podatku
+[Amount of tax withheld]
+4.
+99
+zł,
+w tym wysokość podatku pobranego na podstawie art. 41 ust. 12 ustawy
+[including the amount of tax collected under Article 41(12) of the Act]8)
+%
+2.
+zł,
+złgr
+zł,
+złgr
+zł,
+złgr
+zł,
+złgr
+5.
+Q. Informacje dodatkowe
+[Additional information]
+73. Data złożenia wniosku przez podatnika (dzień – miesiąc - rok)
+[Date of submitting the request by the taxpayer (day – month - year)]9)
+zł
+74. Data przekazania lub przesłania informacji podatnikowi (dzień-miesiąc-rok)
+[Date of conveying or sending information to taxpayer (day-month-year)]
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+R. Podpis płatnika/podmiotu lub osoby upoważnionej przez płatnika/podmiot
+[Signature of tax remitter/entity or his authorized representative]
+75. Imię [Name]
+76. Nazwisko [Family name]
+77. Data wypełnienia informacji (dzień - miesiąc - rok)
+[Date of filling in the form (day - month - year)]
+78. Podpis osoby odpowiedzialnej za treść informacji albo nadruk z imieniem,
+nazwiskiem oraz stanowiskiem służbowym [Signature of person responsible for contents of
+information or printed full name and title / position]
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+79. Podpis osoby / osób uprawnionych lub upoważnionych do reprezentowania płatnika / podmiotu albo nadruk z imieniem, nazwiskiem
+oraz stanowiskiem służbowym [Signature of authorized person(s) or printed full name and title / position]
+S. Dane osoby do kontaktu
+[contact person details]
+80. Numer telefonu [Phone number]
+IFT-1/IFT-1R(18) 8/9
+81. Adres e-mail [E-mail address]
+POLTAX
+POLA JASNE WYPEŁNIA PŁATNIK/PODMIOT, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+Objaśnienia [Explanations]
+1)
+Niepotrzebne skreślić. IFT-1 jest sporządzany na wniosek podatnika. IFT-1R jest sporządzany za cały rok podatkowy. [Delete as appropriate. IFT-1 shall be issued
+at the request of taxpayer. IFT-1R shall be issued for the whole tax year.]
+2)
+Ilekroć w informacji jest mowa o urzędzie skarbowym - oznacza to właściwy dla podatnika urząd skarbowy, o którym mowa w przepisach ustawy.[Whenever in
+information the tax office is referred to, it means that it is a competent tax office for the taxpayer, referred to in the Act.]
+Zgodnie z art. 81 ustawy z dnia 29 sierpnia 1997 r. - Ordynacja podatkowa. [Pursuant to Article 81 of the Act of 29 August 1997 – Tax Ordinance.]
+Zgodnie z art. 23m ust. 1 pkt 4 ustawy. [Pursuant to Article 23m (1)(4) of the Act.]
+W poz. 26 należy podać numer służący identyfikacji dla celów podatkowych lub ubezpieczeń społecznych uzyskany w państwie, w którym podatnik ma miejsce
+zamieszkania. W przypadku braku takiego numeru w poz. 26 należy podać numer posiadanego dokumentu stwierdzającego tożsamość uzyskany w tym państwie.
+[In column 26, tax identification number or social security number obtained in country of taxpayer’s residence shall be written down. In case of lack of such
+a number, column 26 should contain number of identity document issued in that country.]
+Wypełnia się w przypadku, gdy znajduje zastosowanie właściwa umowa o unikaniu podwójnego opodatkowania. Wykazuje się odrębnie przychody opodatkowane
+według różnych stawek podatku. [Shall be filled in the case tax convention is applicable. Income taxed according to the different tax rates shall be recorded
+separately.]
+Wypełnia się w przypadku, gdy umowa o unikaniu podwójnego opodatkowania nie znajduje zastosowania. [Shall be filled in the case tax convention is not
+applicable.]
+W polu wykazywana jest wysokość podatku pobranego na podstawie art. 41 ust. 12 ustawy, w stosunku do której podatnik lub płatnik może ubiegać się o zwrot
+podatku w trybie art. 44f ustawy. [Regarding the amount of tax collected under Article 41(12) of the Act, taxpayer or tax remitter may apply for a tax refund under
+Article 44f of the Act.]
+Poz. 73 należy wypełnić w przypadku sporządzania informacji na wniosek podatnika (IFT-1). [Column 73 shall be filled in the case the information is issued at the
+request of the taxpayer (IFT-1).]
+Informacje podane w poz. od 35 do 37 części D stanowią sumę z odpowiednich poz. od 2 do 4 wykazywanych w części E. [The information provided in lines from 35
+to 37 of part D represents the sum of the corresponding lines from 2 to 4 indicated in part E.]
+Informacje podane w poz. od 38 do 40 części D stanowią sumę z odpowiednich poz. od 2 do 4 wykazywanych w części F. [The information provided in lines from 38
+to 40 of part D represents the sum of the corresponding lines from 2 to 4 indicated in part F.]
+Informacje podane w poz. od 41 do 43 części D stanowią sumę z odpowiednich poz. od 2 do 4 wykazywanych w części G. [The information provided in lines from 41
+to 43 of part D represents the sum of the corresponding lines from 2 to 4 indicated in part G.]
+Informacje podane w poz. od 44 do 46 części D stanowią sumę z odpowiednich poz. od 2 do 4 wykazywanych w części H. [The information provided in lines from 44
+to 46 of part D represents the sum of the corresponding lines from 2 to 4 indicated in part H.]
+Informacje podane w poz. od 47 do 49 części D stanowią sumę z odpowiednich poz. od 2 do 4 wykazywanych w części I. [The information provided in lines from 47
+to 49 of part D represents the sum of the corresponding lines from 2 to 4 indicated in part I.]
+Informacje podane w poz. od 50 do 52 części D stanowią sumę z odpowiednich poz. od 2 do 4 wykazywanych w części J. [The information provided in lines from 50
+to 52 of part D represents the sum of the corresponding lines from 2 to 4 indicated in part J.]
+Informacje podane w poz. od 53 do 55 części D stanowią sumę z odpowiednich poz. od 2 do 4 wykazywanych w części K. [The information provided in lines from 53
+to 55 of part D represents the sum of the corresponding lines from 2 to 4 indicated in part K.]
+Informacje podane w poz. od 56 do 58 części D stanowią sumę z odpowiednich poz. od 2 do 4 wykazywanych w części L. [The information provided in lines from 56
+to 58 of part D represents the sum of the corresponding lines from 2 to 4 indicated in part L.]
+Informacje podane w poz. od 59 do 61 części D stanowią sumę z odpowiednich poz. od 2 do 4 wykazywanych w części M. [The information provided in lines from 59
+to 61 of part D represents the sum of the corresponding lines from 2 to 4 indicated in part M.]
+Informacje podane w poz. od 62 do 65 części D stanowią sumę z odpowiednich poz. od 2 do 5 wykazywanych w części N. [The information provided in lines from 62
+to 65 of part D represents the sum of the corresponding lines from 2 to 5 indicated in part N.]
+Informacje podane w poz. od 66 do 68 części D stanowią sumę z odpowiednich poz. od 2 do 4 wykazywanych w części O. [The information provided in lines from 66
+to 68 of part D represents the sum of the corresponding lines from 2 to 4 indicated in part O.]
+Informacje podane w poz. od 69 do 72 części D stanowią sumę z odpowiednich poz. od 2 do 5 wykazywanych w części P. [The information provided in lines from 69
+to 72 of part D represents the sum of the corresponding lines from 2 to 5 indicated in part P.]
+3)
+4)
+5)
+6)
+7)
+8)
+9)
+10)
+11)
+12)
+13)
+14)
+15)
+16)
+17)
+18)
+19)
+20)
+21)
+Pouczenie [Caution]
+Za uchybienie obowiązkom płatnika / podmiotu grozi odpowiedzialność przewidziana w Kodeksie karnym skarbowym.
+[The infringement of tax remitter / entity duties shall be subject to the sanctions provided for in the Fiscal Penal Code.]
+IFT-1/IFT-1R(18) 9/9

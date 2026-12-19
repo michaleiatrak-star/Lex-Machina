@@ -1,0 +1,325 @@
+WYPEŁNIĆ DUŻYMI DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+1. Identyfikator podatkowy NIP/numer PESEL (niepotrzebne skreślić)1)
+2. Nr dokumentu
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+DR-1
+DEKLARACJA NA PODATEK ROLNY
+NA ROK
+3. Rok
+└────┴────┴────┴────┘
+Podstawa prawna:
+Art. 6a ust. 8, 9 i 10 ustawy z dnia 15 listopada 1984 r. o podatku rolnym (Dz. U. z 2017 r. poz. 1892, z późn. zm.), zwanej
+dalej „ustawą”.
+Osoby prawne, jednostki organizacyjne, w tym spółki, nieposiadające osobowości prawnej, jednostki organizacyjne Krajowego
+Ośrodka Wsparcia Rolnictwa, a także jednostki organizacyjne Lasów Państwowych, będące właścicielami gruntów,
+posiadaczami samoistnymi gruntów, użytkownikami wieczystymi gruntów, posiadaczami gruntów stanowiących własność
+Skarbu Państwa lub jednostki samorządu terytorialnego oraz osoby fizyczne będące współwłaścicielami lub
+współposiadaczami gruntów z osobami prawnymi lub z jednostkami organizacyjnymi, w tym spółkami, nieposiadającymi
+osobowości prawnej.
+Do dnia 15 stycznia danego roku podatkowego lub w terminie 14 dni od dnia zaistnienia okoliczności uzasadniających
+powstanie obowiązku podatkowego lub od dnia zaistnienia zmian mających wpływ na wysokość opodatkowania, o których
+mowa w art. 6a ust. 4 ustawy.
+Organ podatkowy właściwy ze względu na miejsce położenia przedmiotów opodatkowania.
+Składający:
+Termin składania:
+Miejsce składania:
+A. MIEJSCE I CEL SKŁADANIA DEKLARACJI2)
+4. Nazwa i adres siedziby organu podatkowego
+5. Cel złożenia formularza (zaznaczyć właściwy kwadrat):
+❑1. złożenie deklaracji
+❑2. korekta deklaracji
+3)
+6. Okres – od którego deklaracja obowiązuje
+(miesiąc) └────┴────┘
+B. PODMIOT ZOBOWIĄZANY DO ZŁOŻENIA DEKLARACJI
+7. Rodzaj podmiotu (zaznaczyć właściwy kwadrat):
+❑1. właściciel, użytkownik wieczysty lub posiadacz ❑2. współwłaściciel, współużytkownik wieczysty lub współposiadacz
+C. DANE PODATNIKA
+* - dotyczy podatnika niebędącego osobą fizyczną ** - dotyczy podatnika będącego osobą fizyczną
+C.1. DANE IDENTYFIKACYJNE
+8. Rodzaj podatnika (zaznaczyć właściwy kwadrat):
+1. osoba fizyczna
+9. Nazwa pełna * / Nazwisko **
+❑ 2. osoba prawna
+❑
+❑ 3. jednostka organizacyjna, w tym spółka, nieposiadająca osobowości prawnej
+10. Nazwa skrócona * / Pierwsze imię**
+11. Identyfikator REGON (w przypadku osób fizycznych REGON podaje się, o ile został nadany)
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+Pola 12, 13, 14 wypełnia osoba fizyczna w przypadku, gdy numer PESEL nie został nadany.
+12. Data urodzenia (dzień - miesiąc - rok)
+13. Imię ojca
+14. Imię matki
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+C.2. ADRES SIEDZIBY * / ADRES ZAMIESZKANIA **
+15. Kraj
+18. Gmina
+16. Województwo
+17. Powiat
+19. Ulica
+22. Miejscowość
+20. Nr domu
+21. Nr lokalu
+23. Kod pocztowy
+C.3. ADRES DO DORĘCZEŃ Należy wypełnić tylko wówczas, gdy adres do doręczeń jest inny niż w części C.2.
+24. Kraj
+27. Gmina
+31. Miejscowość
+25. Województwo
+26. Powiat
+28. Ulica
+29. Nr domu
+30. Nr lokalu
+32. Kod pocztowy
+DR-1(1)
+1/4
+WYPEŁNIĆ DUŻYMI DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+D. OŚWIADCZENIE O POSIADANIU GOSPODARSTWA ROLNEGO4)
+33. Oświadczenie (zaznaczyć właściwy kwadrat):
+❑1. posiadam gospodarstwo rolne
+❑2. nie posiadam gospodarstwa rolnego
+E. DANE O UŻYTKACH ROLNYCH STANOWIĄCYCH GOSPODARSTWO ROLNE PODLEGAJĄCYCH OPODATKOWANIU
+E.1. GRUNTY ORNE
+Powierzchnia w ha5)
+Klasa
+Powierzchnia w ha przeliczeniowych5)
+Przelicznik
+a
+b
+c
+34.
+35.
+36.
+37.
+38.
+39.
+40.
+41.
+42.
+43.
+44.
+45.
+46.
+47.
+48.
+49.
+50.
+51.
+I
+II
+IIIa
+IIIb
+IVa
+IVb
+E.2. ŁĄKI I PASTWISKA
+Powierzchnia w ha5)
+Klasa
+Powierzchnia w ha przeliczeniowych5)
+Przelicznik
+a
+b
+c
+52.
+53.
+54.
+55.
+56.
+57.
+58.
+59.
+60.
+61.
+62.
+63.
+I
+II
+III
+IV
+E.3. SADY
+Powierzchnia w ha5)
+Klasa
+Powierzchnia w ha przeliczeniowych5)
+Przelicznik
+a
+b
+c
+64.
+65.
+66.
+67.
+68.
+69.
+70.
+71.
+72.
+73.
+74.
+75.
+76.
+77.
+78.
+79.
+80.
+81.
+I
+II
+III, IIIa
+IIIb
+IV, IVa
+IVb
+E.4. GRUNTY POD STAWAMI ZARYBIONYMI - łososiem, trocią, głowacicą, palią i pstrągiem,
+GRUNTY ROLNE ZABUDOWANE oraz UŻYTKI ROLNE O NIEUSTALONYM PRZELICZNIKU
+POWIERZCHNI
+Powierzchnia w ha5)
+a
+82.
+b
+83.
+2/4
+c
+84.
+1,00
+DR-1(1)
+Powierzchnia w ha przeliczeniowych5)
+Przelicznik
+WYPEŁNIĆ DUŻYMI DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+E.5. GRUNTY POD STAWAMI ZARYBIONYMI - innymi gatunkami ryb, GRUNTY POD STAWAMI
+NIEZARYBIONYMI, GRUNTY POD ROWAMI
+Powierzchnia w ha5)
+Powierzchnia w ha przeliczeniowych5)
+Przelicznik
+a
+b
+85.
+c
+86.
+87.
+0,20
+E.6. ŁĄCZNA POWIERZCHNIA UŻYTKÓW ROLNYCH STANOWIĄCYCH GOSPODARSTWO
+ROLNE5)
+88. Powierzchnia w ha (suma z części od E.1 do E.5 kol. a)
+89. Powierzchnia w ha przeliczeniowych (suma z części od E.1 do E.5 kol. c)
+F. DANE O UŻYTKACH ROLNYCH NIESTANOWIĄCYCH GOSPODARSTWA ROLNEGO PODLEGAJĄCYCH OPODATKOWANIU
+Powierzchnia w ha5)
+90.
+G. WYSOKOŚĆ ZOBOWIĄZANIA PODATKOWEGO I RAT PODATKU
+Podstawa opodatkowania5)
+W przypadku użytków rolnych stanowiących gospodarstwo rolne podać
+powierzchnię z poz. 89, w przypadku użytków rolnych niestanowiących
+gospodarstwa rolnego należy podać powierzchnię z poz. 90.
+Stawka podatku
+92.
+Kwota podatku, za okres którego dotyczy deklaracja6)
+93.
+Kwota przysługującej ulgi w podatku rolnym, za okres którego dotyczy
+deklaracja
+94.
+Kwota podatku za miesiące nieobjęte deklaracją7)
+95.
+91.
+Jeżeli w poz. 5 zaznaczono kwadrat nr 1, należy wpisać 0.
+Kwota przysługującej ulgi w podatku rolnym, za miesiące nieobjęte
+deklaracją
+Jeżeli w poz. 5 zaznaczono kwadrat nr 1, należy wpisać 0.
+Wysokość zobowiązania podatkowego8)
+Suma kwot z poz. 93 i 95 pomniejszona o sumę kwot z poz. 94 i 96
+(po zaokrągleniu do pełnych złotych).
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+96.
+97.
+zł
+8)
+Suma kwot z poz. od 98 do 101 musi być równa kwocie z poz. 97 . W przypadku korekty deklaracji raty, które nie zostały objęte korektą,
+pozostają bez zmian.
+Kwota I raty
+98.
+Kwota III raty
+100.
+Kwota II raty
+99.
+Kwota IV raty
+101.
+zł
+zł
+zł
+zł
+H. INFORMACJA O ZAŁĄCZNIKACH Deklarację należy składać wraz z odpowiednimi załącznikami, które stanowią jej integralną
+część.
+102. Liczba załączników ZDR-1
+103. Liczba załączników ZDR-2
+└────┴────┴────┘
+└────┴────┴────┘
+I. KONTAKT DO OSOBY ODPOWIEDZIALNEJ ZA SPORZĄDZENIE DEKLARACJI
+I DODATKOWE INFORMACJE
+Podanie informacji w części I nie jest obowiązkowe.
+104. Telefon
+105. E-mail
+106. Inne (np. określenie zdarzenia powodującego obowiązek złożenia deklaracji, wskazanie gmin, na terenie których położone są użytki rolne stanowiące
+gospodarstwo rolne)
+J. PODPIS PODATNIKA I OSÓB REPREZENTUJĄCYCH PODATNIKA
+J.1. PODPIS PODATNIKA
+107. Pierwsze imię
+108. Nazwisko
+109. Data wypełnienia (dzień - miesiąc - rok)
+110. Podpis podatnika
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+DR-1(1)
+3/4
+WYPEŁNIĆ DUŻYMI DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+J.2. PODPISY OSÓB REPREZENTUJĄCYCH PODATNIKA
+111. Pierwsze imię
+112. Nazwisko
+113. Data wypełnienia (dzień - miesiąc - rok)
+114. Podpis osoby reprezentującej podatnika
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+115. Pierwsze imię
+116. Nazwisko
+117. Data wypełnienia (dzień - miesiąc - rok)
+118. Podpis osoby reprezentującej podatnika
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+K. ADNOTACJE ORGANU PODATKOWEGO
+119. Uwagi organu podatkowego
+Objaśnienia
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+8)
+Numer PESEL wpisują podatnicy będący osobami fizycznymi objętymi rejestrem PESEL, nieprowadzący działalności gospodarczej lub
+niebędący zarejestrowanymi podatnikami podatku od towarów i usług. Identyfikator podatkowy NIP wpisują pozostali podatnicy.
+Z wyjątkiem poz. 5 kwadrat 1, ilekroć jest mowa o deklaracji, rozumie się przez to również korektę deklaracji.
+Zgodnie z przepisami Ordynacji podatkowej.
+Za gospodarstwo rolne uważa się obszar gruntów sklasyfikowanych w ewidencji gruntów i budynków jako użytki rolne, z wyjątkiem
+gruntów zajętych na prowadzenie działalności gospodarczej innej niż działalność rolnicza, o łącznej powierzchni przekraczającej 1ha lub
+1ha przeliczeniowy, stanowiących własność lub znajdujących się w posiadaniu osoby fizycznej, osoby prawnej albo jednostki
+organizacyjnej, w tym spółki, nieposiadającej osobowości prawnej.
+Należy podać z dokładnością do czterech miejsc po przecinku.
+Kwotę podatku należy obliczyć, mnożąc podstawę opodatkowania przez stawkę podatku, proporcjonalnie do liczby miesięcy, których
+dotyczy deklaracja.
+W przypadku korekty deklaracji należy wpisać sumę miesięcznych kwot podatku za miesiące nieobjęte składaną korektą deklaracji.
+Kwotę podatku (rat podatku) zaokrągla się do pełnych złotych, w ten sposób, że końcówki kwot wynoszące mniej niż 50 groszy pomija
+się, a końcówki kwot wynoszące 50 i więcej groszy podwyższa się do pełnych złotych.
+W ostatniej racie następuje wyrównanie do kwoty zobowiązania podatkowego (poz. 97).
+Obliczony w deklaracji podatek należy wpłacać w ratach proporcjonalnych do czasu trwania obowiązku podatkowego w terminach:
+do dnia 15 marca, 15 maja, 15 września i 15 listopada.
+W przypadku gdy kwota podatku nie przekracza 100 zł, podatek jest płatny jednorazowo w terminie płatności pierwszej raty.
+Pouczenia
+W przypadku niewpłacenia w obowiązujących terminach zobowiązania podatkowego lub raty podatku lub wpłacenia ich w niepełnej wysokości
+niniejsza deklaracja stanowi podstawę do wystawienia tytułu wykonawczego, zgodnie z przepisami ustawy o postępowaniu egzekucyjnym
+w administracji.
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie podatku na uszczuplenie grozi odpowiedzialność przewidziana w Kodeksie karnym
+skarbowym.
+DR-1(1)
+4/4

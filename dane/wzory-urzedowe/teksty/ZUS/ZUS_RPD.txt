@@ -1,0 +1,92 @@
+RPD
+Oświadczenie przedsiębiorcy
+o wielkości otrzymanej pomocy publicznej de minimis
+
+Instrukcja wypełniania
+1. Wypełnij WIELKIMI LITERAMI
+2. Pola wyboru zaznacz znakiem X
+3. Wypełnij kolorem czarnym lub niebieskim (nie ołówkiem)
+
+Dane identyfikacyjne
+NIP
+Jeżeli nie masz NIP, wpisz numer PESEL lub serię i numer dowodu potwierdzającego
+tożsamość obywatela UE
+
+REGON
+Jeżeli nie masz numeru REGON, wpisz numer PESEL lub serię i numer dowodu
+potwierdzającego tożsamość obywatela UE
+
+PESEL
+Podaj, jeśli nie podałeś NIP ani REGON
+
+Data urodzenia
+dd
+
+/
+
+mm
+
+/
+
+rrrr
+
+Rodzaj dokumentu tożsamości
+Wpisz „1” – jeśli dowód osobisty lub „2” – jeśli paszport
+
+Seria i numer dokumentu
+Imię
+Nazwisko
+Nazwa
+
+Zakład Ubezpieczeń Społecznych w internecie – www.zus.pl
+
+Strona 1 z 2
+
+RPD
+Oświadczenie
+Na podstawie art. 75 § 2 ustawy – Kodeks postępowania administracyjnego [1], pouczony o odpowiedzialności za fałszywe
+zeznania [2], dobrowolnie oświadczam [3], że w okresie 3 minionych lat:
+nie otrzymałem pomocy publicznej de minimis, o której mowa w ustawie o postępowaniu w sprawach dotyczących
+pomocy publicznej [4]
+otrzymałem pomoc publiczną de minimis, o której mowa w ustawie o postępowaniu w sprawach dotyczących pomocy
+publicznej [4]
+zł, co stanowi
+równowartość
+
+w łącznej kwocie
+
+euro
+
+W przypadku, gdy w okresie od dnia złożenia tego oświadczenia do dnia udzielenia ulgi lub umorzenia należności uzyskam pomoc
+publiczną de minimis, zobowiązuję się niezwłocznie powiadomić ZUS o wysokości uzyskanej pomocy.
+
+[1] Ustawa z dnia 14 czerwca 1960 r. (Dz.U. z 2024 r. poz. 572, z późn. zm.).
+[2] Zgodnie z art. 233 § 1 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny (Dz.U. z 2025 r. poz. 383) kto, składając zeznanie mające
+służyć za dowód w postępowaniu prowadzonym na podstawie ustawy, zeznaje nieprawdę lub zataja prawdę, podlega karze
+pozbawienia wolności od 6 miesięcy do 8 lat.
+[3] W imieniu przedsiębiorców oświadczenie składają osoby upoważnione do reprezentowania podmiotu.
+[4] Zgodnie z art. 2 pkt 10 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej
+(Dz.U. z 2025 r. poz. 468).
+
+Data
+dd
+
+/
+
+mm
+
+/
+
+rrrr
+
+Czytelny podpis
+
+Informacje, o których mowa w art. 13 ust. 1 i 2 Rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r.
+w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych
+oraz uchylenia dyrektywy 95/46/WE (RODO), są dostępne w centrali lub terenowych jednostkach organizacyjnych ZUS oraz na stronie
+internetowej ZUS pod adresem: https://bip.zus.pl/rodo
+Skład: Poligrafia ZUS/W-wa; zam. nr 2151/25
+
+Zakład Ubezpieczeń Społecznych w internecie – www.zus.pl
+
+Strona 2 z 2

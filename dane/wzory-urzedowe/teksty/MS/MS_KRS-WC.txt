@@ -1,0 +1,225 @@
+WSPÓLNICY
+SPÓŁKI KOMANDYTOWEJ
+
+KRS-WC
+CORS
+
+Zał cznik do wniosku o rejestracj podmiotu
+w rejestrze przedsi biorców
+
+Centrum Ogólnopolskich Rejestrów S dowych
+
+Krajowy Rejestr
+S dowy
+
+DANE PODMIOTU (zgodne z podanymi we wniosku)
+Nazwa / firma
+
+Je li wspólników jest wi cej ni dwóch, informacje o pozostałych nale y wpisa w kolejnych egzemplarzach zał cznika „Wspólnicy spółki
+komandytowej”.
+
+Cz
+
+I
+
+I.1
+
+DANE WSPÓLNIKA
+1. Czy wspólnik jest komandytariuszem?
+
+TAK
+
+NIE
+
+TAK
+
+NIE
+
+TAK
+
+NIE
+
+11. Czy została zawarta mał e ska umowa maj tkowa?
+
+TAK
+
+NIE
+
+12. Czy powstała rozdzielno
+
+TAK
+
+NIE
+
+TAK
+
+NIE
+
+TAK
+
+NIE
+
+TAK
+
+NIE
+
+(W przypadku zaznaczenia odpowiedzi „NIE” pola oznaczone numerami od 14 do 18 nale y przekre li .)
+
+2. Czy wspólnik jest osob fizyczn ?
+
+(Je li zaznaczono odpowied „TAK”, pola o numerach 8 i 9 nale y przekre li .)
+
+3. Nazwa / firma / nazwisko lub pierwszy człon nazwiska
+zło onego
+
+4. Drugi człon nazwiska zło onego
+
+5. Pierwsze imi
+
+6. Drugie imi
+
+7. Numer PESEL
+
+8. Numer KRS
+
+9. Numer identyfikacyjny REGON
+
+Informacje o wspólniku b d cym osob fizyczn
+10. Czy wspólnik pozostaje w zwi zku mał e skim?
+
+(W przypadku zaznaczenia odpowiedzi „NIE” pola oznaczone numerami 11 i 12 nale y przekre li .)
+
+maj tkowa mi dzy mał onkami?
+
+13. Czy wspólnik ma ograniczon zdolno
+
+do czynno ci prawnych?
+
+Informacje dotycz ce wspólnika b d cego komandytariuszem
+14. Wysoko
+
+15. Warto
+
+sumy komandytowej
+
+wkładu wspólnika okre lona w umowie
+
+16. Czy jest w tym wkład niepieni
+17. Warto
+
+ny?
+
+wkładu wniesionego
+
+18. Czy jest to wkład niepieni
+
+ny?
+
+KRS-WC
+
+1/2
+
+I.2
+
+DANE WSPÓLNIKA
+1. Czy wspólnik jest komandytariuszem?
+
+TAK
+
+NIE
+
+TAK
+
+NIE
+
+TAK
+
+NIE
+
+11. Czy została zawarta mał e ska umowa maj tkowa?
+
+TAK
+
+NIE
+
+12. Czy powstała rozdzielno
+
+TAK
+
+NIE
+
+TAK
+
+NIE
+
+TAK
+
+NIE
+
+TAK
+
+NIE
+
+(W przypadku zaznaczenia odpowiedzi „NIE” pola oznaczone numerami od 14 do 18 nale y przekre li .)
+
+2. Czy wspólnik jest osob fizyczn ?
+
+(Je li zaznaczono odpowied „TAK”, pola o numerach 8 i 9 nale y przekre li .)
+
+3. Nazwa / firma / nazwisko lub pierwszy człon nazwiska
+zło onego
+
+4. Drugi człon nazwiska zło onego
+
+5. Pierwsze imi
+
+6. Drugie imi
+
+7. Numer PESEL
+
+8. Numer KRS
+
+9. Numer identyfikacyjny REGON
+
+Informacje o wspólniku b d cym osob fizyczn
+10. Czy wspólnik pozostaje w zwi zku mał e skim?
+
+(W przypadku zaznaczenia odpowiedzi „NIE” pola oznaczone numerami 11 i 12 nale y przekre li .)
+
+maj tkowa mi dzy mał onkami?
+
+13. Czy wspólnik ma ograniczon zdolno
+
+do czynno ci prawnych?
+
+Informacje dotycz ce wspólnika b d cego komandytariuszem
+14. Wysoko
+
+15. Warto
+
+sumy komandytowej
+
+wkładu wspólnika okre lona w umowie
+
+16. Czy jest w tym wkład niepieni
+17. Warto
+
+ny?
+
+wkładu wniesionego
+
+18. Czy jest to wkład niepieni
+
+ny?
+
+Cz
+
+II
+
+II.1
+
+PODPISY OSÓB SKŁADAJ CYCH WNIOSEK
+
+KRS-WC
+
+2/2

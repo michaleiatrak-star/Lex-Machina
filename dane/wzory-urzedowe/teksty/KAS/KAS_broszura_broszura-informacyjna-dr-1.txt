@@ -1,0 +1,501 @@
+MINISTERSTWO FINANSÓW
+BROSZURA DO FORMULARZA „DEKLARACJA NA PODATEK ROLNY” DR-1(1) oraz ZAŁĄCZNIKÓW ZDR-1(1) i ZDR-2(1)
+I.
+INSTRUKCJA DO FORMULARZA DR-1(1)
+Formularz DR-1 jest przeznaczony dla osób prawnych, jednostek organizacyjnych oraz spółek
+nieposiadających osobowości prawnej, jednostek organizacyjnych Krajowego Ośrodka Wsparcia
+Rolnictwa, a także jednostek organizacyjnych Lasów Państwowych będących:
+- właścicielami gruntów,
+- posiadaczami samoistnymi gruntów,
+- użytkownikami wieczystymi gruntów,
+- posiadaczami gruntów stanowiących własność Skarbu Państwa lub jednostki samorządu
+terytorialnego.
+Formularz DR-1 składają także osoby fizyczne będące współwłaścicielami (współposiadaczami)
+gruntów z:
+- osobami prawnymi,
+- jednostkami organizacyjnymi nieposiadającymi osobowości prawnej,
+- spółkami nieposiadającymi osobowości prawnej.
+Podstawa prawna: art. 3 ust. 1 oraz art. 6a ust. 10 ustawy z dnia 15 listopada 1984 r.
+o podatku rolnym (Dz. U. z 2020 r. poz. 333), zwanej dalej „ustawą”.
+Formularz DR-1 służy do wykazania gruntów podlegających opodatkowaniu bądź zwolnieniu
+z podatku rolnego. Jeżeli na podatniku ciąży obowiązek podatkowy w podatku rolnym oraz
+jednocześnie w zakresie podatku od nieruchomości lub podatku leśnego, dotyczący przedmiotów
+opodatkowania położonych na terenie tej samej gminy, to należy również wypełnić odpowiednio
+formularze: DN-1, DL-1 wraz z załącznikami.
+Poz. 1 Identyfikator podatkowy NIP/numer PESEL.
+Numer PESEL wpisują podatnicy będący osobami fizycznymi objętymi rejestrem PESEL,
+nieprowadzący działalności gospodarczej lub niebędący zarejestrowanymi podatnikami podatku
+od towarów i usług. Identyfikator podatkowy NIP wpisują pozostali podatnicy.
+Poz. 2 Nr dokumentu - wypełnia organ podatkowy.
+Poz. 3 Rok - należy podać rok, za który składana jest deklaracja.
+Część A. MIEJSCE I CEL SKŁADANIA DEKLARACJI
+W poz. 4 Nazwa i adres siedziby organu podatkowego należy podać nazwę siedziby oraz adres
+siedziby organu podatkowego, właściwego ze względu na miejsce położenia przedmiotów
+opodatkowania.
+W poz. 5 Cel złożenia formularza należy zaznaczyć:
+kwadrat nr 1 - w przypadku składania pierwszej deklaracji na dany rok podatkowy (art. 6a ust. 8 pkt 1
+ustawy),
+kwadrat nr 2 - w przypadku korygowania deklaracji, w tym spowodowanej zaistnieniem zdarzenia
+mającego wpływ na wysokość opodatkowania w danym roku (art. 6a ust. 8 pkt 2 ustawy) oraz błędami
+rachunkowymi.
+1
+Przykład 1:
+Podatnik złożył deklarację DR-1, w której wykazał grunty orne klasy IIIa o powierzchni
+1,2022 ha. Później zauważył, że podał nieprawidłową powierzchnię, ponieważ wynosi ona
+1,0222 ha. W celu skorygowania nieprawidłowo wykazanej powierzchni oraz przeliczenia
+kwoty podatku na dany rok podatkowy powinien złożyć korektę deklaracji.
+Poz. 6 Okres – od którego deklaracja obowiązuje - należy podać miesiąc, od którego powstał
+obowiązek podatkowy.
+Obowiązek podatkowy powstaje od pierwszego dnia miesiąca następującego po miesiącu, w którym
+powstały okoliczności uzasadniające powstanie tego obowiązku (art. 6a ust. 1 ustawy).
+Przykład 2:
+Nabycie gruntów nastąpiło w dniu 12 lipca 2019 r. - obowiązek podatkowy w podatku
+rolnym powstał od dnia 1 sierpnia 2019 r.
+Część B. PODMIOT ZOBOWIĄZANY DO ZŁOŻENIA DEKLARACJI
+W poz. 7 Rodzaj podmiotu należy zaznaczyć:
+kwadrat nr 1 - w przypadku, gdy podmiot zobowiązany do złożenia deklaracji jest właścicielem,
+użytkownikiem wieczystym lub posiadaczem gruntów,
+kwadrat nr 2 - w przypadku, gdy podmiot zobowiązany do złożenia deklaracji jest współwłaścicielem,
+współużytkownikiem wieczystym lub współposiadaczem gruntów.
+Część C. DANE PODATNIKA
+W części C.1. Dane identyfikacyjne w poz. 8 należy zaznaczyć właściwy rodzaj podatnika: 1- jeśli
+deklarację składa osoba fizyczna, 2 - jeśli deklarację składa osoba prawna lub 3 - jeśli deklarację
+składa jednostka organizacyjna, w tym spółka, nieposiadająca osobowości prawnej.
+W poz. 9 i w poz. 10 należy podać odpowiednio: w przypadku osoby fizycznej - nazwisko i imię
+podatnika, a w pozostałych przypadkach - nazwę pełną i nazwę skróconą podatnika.
+Poz. 11 Identyfikator REGON - w przypadku osób fizycznych REGON podaje się, o ile został
+nadany.
+Poz. 12, 13 i 14 Data urodzenia/Imię ojca/Imię matki - należy wypełnić w przypadku, gdy osoba
+fizyczna zobowiązana do złożenia deklaracji nie ma nadanego numeru PESEL.
+W części C.2. Adres siedziby/Adres zamieszkania w poz. 15 - poz. 23 należy podać dane
+odpowiednio do rodzaju podmiotu składającego deklarację: podatnik niebędący osobą fizyczną aktualny adres siedziby, a osoba fizyczna - aktualny adres zamieszkania.
+W części C.3. Adres do doręczeń należy wypełnić poz. 24 - poz. 32 w przypadku, gdy organ
+podatkowy ma kierować korespondencję na adres inny niż adres siedziby/zamieszkania podatnika.
+Część D. OŚWIADCZENIE O POSIADANIU GOSPODARSTWA ROLNEGO
+W poz. 33 należy zaznaczyć:
+kwadrat nr 1 - w przypadku posiadania gospodarstwa rolnego, lub
+kwadrat nr 2 - w przypadku nieposiadania gospodarstwa rolnego.
+Za gospodarstwo rolne uważa się obszar gruntów sklasyfikowanych w ewidencji gruntów i budynków
+jako użytki rolne, z wyjątkiem gruntów zajętych na prowadzenie działalności gospodarczej innej niż
+działalność rolnicza, o łącznej powierzchni przekraczającej 1 ha lub 1 ha przeliczeniowy,
+2
+stanowiących własność lub znajdujących się w posiadaniu osoby fizycznej, osoby prawnej albo
+jednostki organizacyjnej, w tym spółki, nieposiadającej osobowości prawnej.
+O uznaniu gruntów za gospodarstwo rolne decyduje norma obszarowa gruntów, które nie muszą
+stanowić fizycznie zorganizowanej całości. Elementem łączącym grunty jest osoba podatnika.
+Przeliczniki powierzchni użytków rolnych
+(art. 4 ust. 5 - ust. 7 ustawy)
+Rodzaje użytków rolnych:
+Okręgi podatkowe
+Klasy użytków rolnych
+I
+II
+IIIa
+III
+IIIb
+IVa
+IV
+IVb
+V
+VI
+Grunty orne
+I
+II
+Przeliczniki
+1,95 1,80
+1,80 1,65
+1,65 1,50
+III
+IV
+1,65
+1,50
+1,40
+1,45
+1,35
+1,25
+1,35
+1,10
+1,25
+1,00
+1,15
+0,90
+1,00
+0,80
+0,80
+0,35
+0,20
+0,75
+0,30
+0,15
+0,65
+0,25
+0,10
+0,60
+0,20
+0,05
+Łąki i pastwiska
+I
+II
+III
+IV
+1,75
+1,45
+1,60
+1,35
+1,45
+1,25
+1,35
+1,10
+1,25
+1,15
+1,05
+0,95
+0,75
+0,70
+0,60
+0,55
+0,20
+0,15
+0,20
+0,15
+0,15
+0,10
+0,15
+0,05
+Sady przelicza się na hektary przeliczeniowe według przeliczników określonych w ust. 5 dla gruntów
+ornych, z tym że do sadów klasy III i IV stosuje się odpowiednio przeliczniki dla klasy IIIa i IVa.
+Grunty pod stawami, grunty zadrzewione i zakrzewione na użytkach rolnych, grunty pod rowami oraz
+grunty rolne zabudowane - bez względu na zaliczenie do okręgu podatkowego - przelicza się na
+hektary przeliczeniowe według następujących przeliczników:
+1) 1 ha gruntów pod stawami zarybionymi łososiem, trocią, głowacicą, palią i pstrągiem oraz gruntów
+rolnych zabudowanych - 1 ha przeliczeniowy;
+2) 1 ha gruntów pod stawami zarybionymi innymi gatunkami ryb, gruntów pod stawami
+niezarybionymi, gruntów zadrzewionych i zakrzewionych na użytkach rolnych oraz gruntów pod
+rowami - 0,20 ha przeliczeniowego.
+Jeżeli nie można ustalić przelicznika powierzchni użytków rolnych na podstawie ust. 5-7, przyjmuje
+się, że 1 ha fizyczny odpowiada 1 ha przeliczeniowemu - art. 5 ust. 9 ustawy.
+Przykład 3:
+Firma X sp. z o.o. jest właścicielem sadu o powierzchni 0,8000 ha w gminie X i gruntów
+ornych o powierzchni 0,8000 ha w gminie Y. Łączna powierzchnia gruntów stanowiących
+jej własność wynosi 1,6000 ha.
+Składając deklarację o gruntach do gminy X powinna w części D. oświadczyć, że jest
+posiadaczem gospodarstwa rolnego, zaznaczając kwadrat nr 1, ponieważ łączna
+powierzchnia posiadanych gruntów przekracza powierzchnię 1 ha.
+Część E. DANE O UŻYTKACH ROLNYCH STANOWIĄCYCH GOSPODARSTWO
+ROLNE - PODLEGAJĄCYCH OPODATKOWNIU
+W części E. należy wykazać dane dotyczące poszczególnych rodzajów gruntów stanowiących
+gospodarstwo rolne i podlegających opodatkowaniu podatkiem rolnym.
+W części E. nie wykazuje się danych o gruntach, które nie stanowią gospodarstwa rolnego
+lub są zwolnione z podatku rolnego.
+3
+Powierzchnie posiadanych gruntów podaje się w hektarach, z dokładnością do czterech miejsc po
+przecinku.
+W części E.1. GRUNTY ORNE w poz. 34, 37, 40, 43, 46, 49 należy podać sumę powierzchni
+posiadanych gruntów, z podziałem na klasy, oznaczonych w ewidencji gruntów i budynków
+symbolem - R (grunty orne).
+W poz. 35, 38, 41, 44, 47, 50 należy podać właściwy przelicznik powierzchni gruntów ornych. Patrz
+tabela „Przeliczniki powierzchni użytków rolnych” na str. 3.
+W poz. 36, 39, 42, 45, 48, 51 należy podać powierzchnię w ha przeliczeniowych. W tym celu należy
+pomnożyć powierzchnię w ha fizycznych (kolumna a) przez wartość przelicznika (kolumna b).
+Przykład 4:
+Powierzchnia gruntów ornych klasy IIIa wynosi 10,0000 ha (poz. 40). Gmina, na terenie
+której są położone grunty, jest zaliczona do II okręgu podatkowego.
+W takiej gminie grunty orne klasy IIIa są objęte przelicznikiem 1,50 (poz. 41). Obliczana
+powierzchnia wynosi zatem 15,0000 ha przeliczeniowych (poz. 42).
+W części E.2. ŁĄKI I PASTWISKA w poz. 52, 55, 58, 61 należy podać sumę powierzchni
+posiadanych gruntów, z podziałem na klasy, oznaczonych w ewidencji gruntów i budynków
+symbolami:
+- Ł (łąki),
+- Ps (pastwiska).
+W poz. 53, 56, 59, 62 należy podać właściwy przelicznik powierzchni łąk i pastwisk. Patrz tabela
+„Przeliczniki powierzchni użytków rolnych” na str. 3.
+W poz. 54, 57, 60, 63 należy podać powierzchnię w ha przeliczeniowych. W tym celu należy
+pomnożyć powierzchnię w ha fizycznych (kolumna a) przez wartość przelicznika (kolumna b). Patrz
+przykład 4.
+W części E.3. SADY w poz. 64, 67, 70, 73, 76, 79 należy podać sumę powierzchni posiadanych
+gruntów, z podziałem na klasy, oznaczonych w ewidencji gruntów i budynków symbolem - S (sady).
+W poz. 65, 68, 71, 74, 77, 80 należy podać właściwy przelicznik powierzchni sadów. Patrz
+objaśnienia do przeliczników powierzchni pod tabelą na str. 3.
+W poz. 66, 69, 72, 75, 78, 81 należy podać powierzchnię w ha przeliczeniowych. W tym celu należy
+pomnożyć powierzchnię w ha fizycznych (kolumna a) przez wartość przelicznika (kolumna b). Patrz
+przykład 4.
+W części E.4. GRUNTY POD STAWAMI ZARYBIONYMI - łososiem, trocią, głowacicą, palią
+i pstrągiem, GRUNTY ROLNE ZABUDOWANE oraz UŻYTKI ROLNE O NIEUSTALONYM
+PRZELICZNIKU POWIERZCHNI w poz. 82 należy podać sumę powierzchni posiadanych gruntów,
+oznaczonych w ewidencji gruntów i budynków symbolami:
+- Wsr (grunty pod stawami), o ile zostały zarybione określonymi gatunkami ryb,
+- Br (grunty rolne zabudowane).
+W poz. 82 należy także podać powierzchnię posiadanych gruntów, których sposób zaklasyfikowania
+w ewidencji gruntów i budynków nie pozwala na ustalenie przelicznika powierzchni użytków rolnych
+zgodnie z art. 4 ust. 5 - 7 ustawy.
+W poz. 84 należy podać powierzchnię w ha przeliczeniowych. W tym celu należy pomnożyć
+powierzchnię w ha fizycznych (kolumna a) przez wartość przelicznika, tj. 1,00 (kolumna b).
+W części E.5. GRUNTY POD STAWAMI ZARYBIONYMI - innymi gatunkami ryb, GRUNTY POD
+STAWAMI NIEZARYBIONYMI, GRUNTY POD ROWAMI w poz. 85 należy podać sumę
+powierzchni posiadanych gruntów, oznaczonych w ewidencji gruntów i budynków symbolami:
+4
+- Wsr (grunty pod stawami), o ile zostały zarybione innymi gatunkami ryb niż wymienione w poz.
+E.4. lub nie zostały zarybione,
+- W (grunty pod rowami).
+W poz. 87 należy podać powierzchnię w ha przeliczeniowych. W tym celu należy pomnożyć
+powierzchnię w ha fizycznych (kolumna a) przez stałą wartość przelicznika, tj. 0,20 (kolumna b).
+W części E.6. w poz. 88 należy podać sumę powierzchni użytków rolnych stanowiących
+gospodarstwo rolne, wykazanych w częściach E.1. - E.5. w kolumnie a) formularza DR-1.
+W poz. 89 należy podać sumę powierzchni użytków rolnych w ha przeliczeniowych, stanowiących
+gospodarstwo rolne, wykazanych w częściach E.1. - E.5. w kolumnie c) formularza DR-1.
+Część F. DANE O UŻYTKACH ROLNYCH NIESTANOWIĄCYCH GOSPODARSTWA
+ROLNEGO - PODLEGAJĄCYCH OPODATKOWNIU
+W części F. w poz. 90 należy wykazać powierzchnię gruntów niestanowiących gospodarstwa rolnego,
+tj. użytków rolnych o łącznej powierzchni mniejszej lub równej 1 ha lub 1 ha przeliczeniowy,
+podlegających opodatkowaniu podatkiem rolnym. Powierzchnię tą wykazuje się w hektarach
+fizycznych.
+W części F. nie wykazuje się powierzchni gruntów, które stanowią gospodarstwo rolne lub
+są zwolnione z podatku rolnego.
+Część G. WYSOKOŚĆ ZOBOWIĄZANIA PODATKOWEGO I RAT PODATKU
+W poz. 91 należy podać sumę powierzchni poszczególnych rodzajów gruntów, wykazaną
+odpowiednio: w przypadku gruntów stanowiących gospodarstwo rolne w poz. 89, a w przypadku
+gruntów niestanowiących gospodarstwa rolnego w poz. 90.
+W poz. 92 należy podać stawkę podatku właściwą dla posiadanych gruntów, tj. stawkę podatku
+właściwą dla gospodarstw rolnych lub gruntów pozostałych.
+Podatek rolny za rok podatkowy wynosi:
+1) od 1 ha przeliczeniowego gruntów stanowiących gospodarstwo rolne - równowartość
+pieniężną 2,5 q żyta,
+2) od 1 ha gruntów pozostałych, tj. niestanowiących gospodarstwa rolnego - równowartość
+pieniężną 5 q żyta,
+- obliczone według średniej ceny skupu żyta za 11 kwartałów poprzedzających kwartał
+poprzedzający rok podatkowy.
+Średnią cenę skupu żyta, ustala się na podstawie komunikatu Prezesa Głównego Urzędu
+Statystycznego, ogłaszanego w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”, w
+terminie do dnia 20 października roku poprzedzającego rok podatkowy.
+Rady gmin są uprawnione do obniżenia ceny skupu żyta, przyjmowanej jako podstawa
+obliczania podatku rolnego.
+Przykład 5:
+Średnia cena skupu żyta będąca podstawą do ustalenia podatku rolnego na rok podatkowy
+2020 r. wyniosła 58,46 zł za 1q. Rada gminy X obniżyła tę cenę do wysokości 56,40 zł
+za 1q.
+Podatek rolny w Gminie X wynosi: dla gruntów stanowiących gospodarstwo rolne
+- 141, 00 zł/1ha przeliczeniowy (tj. 2,5 q x 56,40 zł), a dla gruntów pozostałych - 282,00
+zł/1ha fizyczny (tj. 5q x 56,40 zł).
+5
+W poz. 93 należy podać kwotę podatku za okres, którego dotyczy deklaracja. W tym celu należy
+pomnożyć podstawę opodatkowania (poz. 91) przez stawkę podatku (poz. 92), proporcjonalnie do
+liczby miesięcy, których dotyczy deklaracja.
+Przykład 6:
+Na terenie Gminy X, o której mowa w przykładzie 5, podatnik podatku rolnego posiada
+grunty stanowiące gospodarstwo rolne o łącznej powierzchni 16,0004 ha przeliczeniowego
+(poz. 91). Stawka podatku od tych gruntów wynosi 141,00 zł/ 1ha (poz. 92). Okres - od
+którego deklaracja obowiązuje to marzec (poz. 6). Liczba miesięcy, w których istnieje
+obowiązek podatkowy wynosi zatem 10 miesięcy.
+𝟏𝟔,𝟎𝟎𝟎𝟒 𝐦𝟐 (𝐩𝐨𝐝𝐬𝐭𝐚𝐰𝐚 𝐨𝐩𝐨𝐝𝐚𝐭𝐤𝐨𝐰𝐚𝐧𝐢𝐚) 𝐱 𝟏𝟒𝟏,𝟎𝟎𝐳ł (𝐬𝐭𝐚𝐰𝐤𝐚 𝐩𝐨𝐝𝐚𝐭𝐤𝐮)
+× 𝟏𝟎(𝐦𝐢𝐞𝐬𝐢ę𝐜𝐲) = 𝟏𝟖𝟖𝟎, 𝟎𝟓 𝐳ł (poz. 93)
+𝟏𝟐 (𝐦𝐢𝐞𝐬𝐢ę𝐜𝐲)
+W poz. 94 należy podać kwotę przysługującej ulgi w podatku rolnym, za okres którego dotyczy
+deklaracja, tj. proporcjonalnie do liczby miesięcy.
+Podatnik podatku rolnego może korzystać z ulg określonych w ustawie lub w uchwale rady gminy.
+Na podstawie ustawy podatnikom podatku rolnego przysługuje ulga inwestycyjna z tytułu wydatków
+poniesionych na:
+1) budowę lub modernizację budynków inwentarskich służących do chowu, hodowli i
+utrzymania zwierząt gospodarskich oraz obiektów służących ochronie środowiska,
+2) zakup i zainstalowanie:
+a) deszczowni,
+b) urządzeń melioracyjnych i urządzeń zaopatrzenia gospodarstwa w wodę,
+c) urządzeń do wykorzystywania na cele produkcyjne naturalnych źródeł energii (wiatru,
+biogazu, słońca, spadku wód).
+Po upływie okresu zwolnienia stosuje się ulgę w podatku rolnym, polegającą na obniżeniu podatku
+w pierwszym roku o 75% i w drugim roku o 50%, w odniesieniu do:
+1) gruntów przeznaczonych na utworzenie nowego gospodarstwa rolnego lub powiększenie już
+istniejącego do powierzchni nieprzekraczającej 100 ha:
+a) będących przedmiotem prawa własności lub prawa użytkowania wieczystego, nabytych
+w drodze umowy sprzedaży,
+b) będących przedmiotem umowy o oddanie gruntów w użytkowanie wieczyste,
+c) wchodzących w skład Zasobu Własności Rolnej Skarbu Państwa, objętych w trwałe
+zagospodarowanie;
+2) gruntów gospodarstw rolnych powstałych z zagospodarowania nieużytków;
+3) gruntów gospodarstw rolnych otrzymanych w drodze wymiany lub scalenia.
+Ponadto ulgi w podatku rolnym dotyczą gruntów położonych na terenach podgórskich i górskich oraz
+gruntów, w przypadku wprowadzenia stanu klęski żywiołowej.
+Szczegółowe warunki stosowania ww. ulg określają przepisy rozdziału 3 ustawy.
+Rada gminy, w drodze uchwały, może wprowadzać inne ulgi przedmiotowe niż określone w ustawie,
+z uwzględnieniem przepisów dotyczących pomocy publicznej (art. 13e ustawy).
+Przykład 7:
+Podatnik podatku rolnego posiada grunty klasy IIIa o powierzchni 5 ha. Gmina zaliczona
+jest do IV okręgu podatkowego. Zatem gospodarstwo ma powierzchnię 5ha
+przeliczeniowych. Kwota podatku od tych gruntów za cały rok podatkowy (146,15 zł za 1
+ha) wynosi 730,75 zł.
+Grunty te położone są na terenach podgórskich. Z mocy ustawy objęte są zatem ulgą 30%.
+W takim przypadku kwota przysługującej podatnikowi ulgi w podatku rolnym, za okres
+którego dotyczy deklaracja wynosi 219,23 zł (730,75 zł x 30%) - poz. 94.
+6
+W poz. 95 należy podać kwotę podatku za miesiące nieobjęte deklaracją (korektą deklaracji).
+W przypadku pierwszej deklaracji rocznej w poz. 95 należy wpisać 0 zł, a w przypadku korekty
+deklaracji należy wpisać sumę kwot podatku za miesiące nieobjęte składaną korektą deklaracji.
+Przykład 8:
+Podatnik złożył deklarację DR-1 w terminie do dnia 15 stycznia. W deklaracji określono
+zatem podatek za cały rok podatkowy.
+W lipcu dokupiono nieruchomość gruntową podlegającą opodatkowaniu podatkiem rolnym.
+W rezultacie podatnik składa korektę deklaracji DR-1, obowiązującą od miesiąca sierpnia.
+Wykazuje się w niej powierzchnie poszczególnych rodzajów gruntów, podlegających
+opodatkowaniu podatkiem rolnym, posiadane na dzień 1 sierpnia (dzień od którego korekta
+obowiązuje). W tej deklaracji należy określić w poz. 93 kwotę podatku za okres, którego
+dotyczy korekta deklaracji, czyli od sierpnia do grudnia. W poz. 95 należy wykazać sumę
+kwot podatku za miesiące nieobjęte składaną korektą deklaracji, tj. za miesiące od
+stycznia do lipca.
+W poz. 96 należy podać kwotę przysługującej ulgi w podatku rolnym, za miesiące nieobjęte
+deklaracją. W przypadku pierwszej deklaracji rocznej w poz. 96 należy wpisać 0 zł, a w przypadku
+korekty deklaracji należy wpisać sumę przysługującej ulgi w podatku za miesiące nieobjęte składaną
+korektą deklaracji.
+Przykład 9:
+W złożonej pierwszej w danym roku deklaracji, podatnik wykazał w poz. 94 kwotę
+przysługującej za cały rok ulgi w podatku rolnym w wysokości 219, 23 zł (patrz przykład
+7).
+W lipcu dokupił nieruchomość gruntową podlegającą opodatkowaniu podatkiem rolnym. W
+rezultacie należy złożyć korektę deklaracji DR-1, obowiązującą od miesiąca sierpnia.
+Wykazuje się w niej w poz. 96 kwotę przysługującej ulgi w podatku rolnym, za miesiące
+nieobjęte deklaracją, czyli za miesiące od stycznia do końca lipca.
+𝟐𝟏𝟗,𝟐𝟑 𝐳ł (𝐤𝐰𝐨𝐭𝐚 𝐮𝐥𝐠𝐢 𝐰 𝐩𝐨𝐝𝐚𝐭𝐤𝐮 𝐫𝐨𝐥𝐧𝐲𝐦 𝐧𝐚 𝐜𝐚ł𝐲 𝐫𝐨𝐤)
+× 𝟕(𝐦𝐢𝐞𝐬𝐢ę𝐜𝐲 𝐧𝐢𝐞𝐨𝐛𝐣ę𝐭𝐲𝐜𝐡 𝐬𝐤ł𝐚𝐝𝐚𝐧ą 𝐝𝐞𝐤𝐥𝐚𝐫𝐚𝐜𝐣ą) = 𝟏𝟐𝟕, 𝟖𝟖 𝐳ł
+𝟏𝟐 (𝐦𝐢𝐞𝐬𝐢ę𝐜𝐲)
+W poz. 97 należy podać wysokość zobowiązania podatkowego, po zaokrągleniu do pełnych złotych.
+W tym celu należy obliczyć sumę kwoty podatku, za okres którego dotyczy deklaracja (poz. 93) i
+kwoty podatku za miesiące nieobjęte deklaracją (poz. 95), a następnie odjąć od tej sumy kwotę
+przysługującej ulgi w podatku rolnym, za okres którego dotyczy deklaracja (poz. 94) oraz kwotę
+przysługującej ulgi w podatku rolnym, za miesiące nieobjęte deklaracją (poz. 96).
+Kwotę podatku należy zaokrąglić do pełnych złotych, w ten sposób, że końcówki kwot wynoszące
+mniej niż 50 groszy pomija się, a końcówki kwot wynoszące 50 i więcej groszy podwyższa się do
+pełnych złotych.
+W poz. 98 - poz. 101 należy określić wysokości rat podatku.
+Suma kwot z poz. 98 - poz. 101 musi być równa wysokości zobowiązania podatkowego,
+tj. kwocie z poz. 97.
+Wyliczając kwoty rat podatku należy zaokrąglić je w taki sposób w jaki zaokrągla się kwotę podatku
+(opis do poz. 97).
+W ostatniej racie następuje wyrównanie do kwoty zobowiązania podatkowego (poz. 97).
+W przypadku gdy kwota podatku nie przekracza 100 zł, podatek jest płatny jednorazowo w terminie
+płatności pierwszej raty.
+W przypadku korekty deklaracji raty, które nie zostały objęte korektą pozostają bez zmian.
+Przykład 10:
+W korekcie deklaracji, o której mowa w przykładzie 8, w poz. 98 (kwota I raty) i poz. 99
+(kwota II raty) należy podać wysokości rat wykazane w pierwszej deklaracji.
+7
+Część H. INFORMACJA O ZAŁĄCZNIKACH
+Formularz DR-1 należy składać z odpowiednimi załącznikami, które stanowią jego integralną część.
+Załącznik ZDR-1 służy do wykazania gruntów podlegających opodatkowaniu.
+Załącznik ZDR-2 służy do wykazania gruntów zwolnionych z opodatkowania.
+W poz. 102 i poz. 103 należy odpowiednio podać liczbę załączników ZDR-1 i ZDR-2 dołączanych do
+formularza DR-1.
+Część I. KONTAKT DO OSOBY ODPOWIEDZIALNEJ ZA SPORZĄDZENIE
+DEKLARACJI I DODATKOWE INFORMACJE
+W części I. podanie informacji nie jest obowiązkowe.
+Poz. 104 i poz. 105 - podanie odpowiednio numeru telefonu lub adresu mailowego może ułatwić
+i przyspieszyć kontakt pracownika prowadzącego sprawę z osobą odpowiedzialną za sporządzenie
+deklaracji.
+Poz. 106 Inne - można podać dodatkowe informacje, na przykład: określić zdarzenie powodujące
+obowiązek złożenia deklaracji/korekty deklaracji (zakup i sprzedaż gruntów, skorygowanie wykazanej
+nieprawidłowo powierzchni), a także wskazać gminę (gminy), na terenie których położone są użytki
+rolne stanowiące gospodarstwo rolne.
+Część J. PODPIS PODATNIKA I OSÓB REPREZENTUJĄCYCH PODATNIKA
+Formularz DR-1 powinien być podpisany przez podatnika lub osobę(y) reprezentującą(e) podatnika.
+Podpisanie deklaracji na podatek rolny przez osobę(y) reprezentującą(e) podatnika zwalnia podatnika
+z obowiązku jej podpisania.
+Poz. 107 - poz. 110 przeznaczone są dla podatnika.
+Poz. 111 - poz. 118 przeznaczone są dla osób reprezentujących podatnika, w tym: np. prezesa
+jednoosobowo reprezentującego spółkę, członków zarządu, łącznie reprezentujących spółkę, jak
+również osobę, której udzielono pełnomocnictwa do podpisywania deklaracji.
+Część K. ADNOTACJE ORGANU PODATKOWEGO
+Poz. 119 - wypełnia organ podatkowy.
+II.
+INSTRUKCJA DO ZAŁĄCZNIKA ZDR-1(1)
+ZDR-1 Załącznik do Deklaracji na podatek rolny - Dane o przedmiotach opodatkowania
+podlegających opodatkowaniu.
+W załączniku ZDR-1 należy podać dane o poszczególnych przedmiotach opodatkowania
+podlegających opodatkowaniu wykazanych zbiorczo w formularzu DR-1.
+Poz. 1 Identyfikator podatkowy NIP/numer PESEL - należy wypełnić zgodnie z wyjaśnieniem
+do poz. 1 formularza DR-1.
+Poz. 2 Nr dokumentu - wypełnia organ podatkowy.
+Poz. 3 Nr załącznika - w przypadku, gdy jeden załącznik ZDR-1 jest niewystarczający do podania
+informacji o wszystkich gruntach podlegających opodatkowaniu, należy wypełnić kolejny(e)
+załącznik(i) ZDR-1.
+8
+Część A. DANE PODATNIKA WSKAZANEGO W CZĘŚCI C.1. DEKLARACJI DR-1
+W części A. należy podać w poz. 4 i w poz. 5 dane podatnika wskazanego na str. 1 formularza DR-1.
+Część B. DANE O POSZCZEGÓLNYCH PRZEDMIOTACH OPODATKOWANIA
+PODLEGAJĄCYCH OPODATKOWANIU
+W części B.:
+- w kolumnie a należy podać odpowiednio istniejące dane adresowe: miejscowość, dzielnicę, ulicę,
+dotyczące położenia gruntów, które zostały wykazane w części E lub w części F formularza DR-1;
+- w kolumnach b - d należy podać odpowiednio dane dotyczące numerów: księgi wieczystej (zbioru
+dokumentów), obrębu (arkusza mapy) i działki; informacje te można znaleźć w akcie notarialnym,
+w księdze wieczystej lub w ewidencji gruntów i budynków;
+Numer obrębu należy podać wraz z numerem arkusza mapy ewidencyjnej w przypadku, gdy działki
+numerowane są w ramach arkusza mapy.
+Przykład 10:
+W przypadku, gdy w skład nieruchomości wchodzi kilka działek, o tym samym rodzaju
+użytku i klasie użytku, w kolumnie d „Nr działki” można wykazać je po przecinku.
+- w kolumnie e należy wykazać powierzchnię gruntów w ha z dokładnością do czterech miejsc po
+przecinku;
+Przykład 11:
+W przypadku, gdy w skład nieruchomości wchodzi kilka działek, o tym samym rodzaju
+użytku oraz klasie użytku, i wykazano je w kolumnie d po przecinku, w kolumnie e
+„Powierzchnia w ha” należy wykazać sumę powierzchni poszczególnych działek.
+- w kolumnie f należy podać rodzaj użytku, zgodnie z danymi zawartymi w ewidencji gruntów
+i budynków;
+- w kolumnie g należy podać klasę użytku, zgodnie z danymi zawartymi w ewidencji gruntów
+i budynków;
+- w kolumnie h należy podać właściwą formę władania nieruchomością: własność, użytkowanie
+wieczyste, posiadanie samoistne, posiadanie zależne lub posiadanie bez tytułu prawnego,
+- w kolumnie i należy podać podstawę prawną ulgi, tj. jednostkę redakcyjną z ustawy lub uchwały
+rady gminy. Patrz objaśnienie do formularza DR-1 poz. 94 (str. 6).
+III.
+INSTRUKCJA DO ZAŁĄCZNIKA ZDR-2(1)
+ZDR-2 Załącznik do Deklaracji na podatek rolny - Dane o przedmiotach opodatkowania
+zwolnionych z opodatkowania podatkiem rolnym na podstawie ustawy, w tym na podstawie uchwał
+rad gmin podjętych na podstawie art. 13e ustawy.
+W załączniku ZDR-2 należy podać dane o poszczególnych przedmiotach opodatkowania zwolnionych
+z opodatkowania niewykazanych w formularzu DR-1.
+Na podstawie ustawy zwolnione od podatku rolnego są m.in.:
+1) użytki rolne klasy V, VI i VIz oraz grunty zadrzewione i zakrzewione ustanowione na
+użytkach rolnych;
+2) grunty położone w pasie drogi granicznej;
+3) grunty orne, łąki i pastwiska objęte melioracją - w roku, w którym uprawy zostały zniszczone
+wskutek robót drenarskich;
+9
+4) grunty przeznaczone na utworzenie nowego gospodarstwa rolnego lub powiększenie już
+istniejącego do powierzchni nieprzekraczającej 100 ha:
+a) będące przedmiotem prawa własności lub prawa użytkowania wieczystego, nabyte
+w drodze umowy sprzedaży,
+b) będące przedmiotem umowy o oddanie gruntów w użytkowanie wieczyste,
+c) wchodzące w skład Zasobu Własności Rolnej Skarbu Państwa, objęte w trwałe
+zagospodarowanie;
+5) grunty gospodarstw rolnych powstałe z zagospodarowania nieużytków;
+6) użytki ekologiczne;
+7) grunty położone na terenie rodzinnego ogrodu działkowego.
+Od podatku rolnego zwalnia się również:
+1) uczelnie; zwolnienie nie dotyczy gruntów przekazanych w posiadanie podmiotom innym niż
+uczelnie;
+1a) federacje podmiotów systemu szkolnictwa wyższego i nauki; zwolnienie nie dotyczy gruntów
+przekazanych w posiadanie podmiotom innym niż te federacje;
+2) publiczne i niepubliczne jednostki organizacyjne objęte systemem oświaty oraz prowadzące je
+organy, w zakresie gruntów zajętych na działalność oświatową;
+3) instytuty naukowe i pomocnicze jednostki naukowe Polskiej Akademii Nauk;
+4) prowadzących zakłady pracy chronionej;
+5) instytuty badawcze;
+5a) przedsiębiorców o statusie centrum badawczo-rozwojowego;
+Pełen zakres zwolnień ustawowych z podatku rolnego oraz szczegółowe warunki ich stosowania
+określają przepisy art. 12 ustawy.
+Poz. 1 Identyfikator podatkowy NIP/numer PESEL - należy wypełnić zgodnie z wyjaśnieniem
+do poz. 1 formularza DR-1.
+Poz. 2 Nr dokumentu - wypełnia organ podatkowy.
+Poz. 3 Nr załącznika - w przypadku, gdy jeden załącznik ZDR-2 jest niewystarczający do podania
+informacji o wszystkich przedmiotach opodatkowania zwolnionych z podatku, należy wypełnić
+kolejny(e) załącznik(i) ZDR-2.
+Część A. DANE PODATNIKA WSKAZANEGO W CZĘŚCI C.1. DEKLARACJI DR-1
+W części A. należy podać w poz. 4 i w poz. 5 dane podatnika wskazanego na str. 1 formularza DR-1.
+Część B. DANE O POSZCZEGÓLNYCH PRZEDMIOTACH OPODATKOWANIA
+ZWOLNIONYCH Z OPODATKOWANIA
+W części B.:
+- w kolumnie a należy podać odpowiednio istniejące dane adresowe: miejscowość, dzielnicę, ulicę,
+dotyczące położenia gruntów, które nie zostały wykazane w części E lub w części F formularza DR-1;
+- w kolumnach b - g należy wypełnić zgodnie z odpowiednimi wyjaśnieniami do kolumn b - g, części
+B. załącznika ZDR-1;
+- w kolumnie h należy podać podstawę prawną zwolnienia, tj. podać jednostkę redakcyjną z ustawy
+lub uchwały rady gminy.
+10

@@ -1,0 +1,506 @@
+KRS-WU
+
+CZŁONKOWIE
+EUROPEJSKIEGO ZGRUPOWANIA INTERESÓW
+GOSPODARCZYCH
+
+CORS
+
+Zał cznik do wniosku o wpis do
+rejestru przedsi biorców
+
+Centrum Ogólnopolskich Rejestrów S dowych
+
+Krajowy Rejestr
+S dowy
+
+DANE PODMIOTU (zgodne z podanymi we wniosku)
+Nazwa / firma
+
+Je li członków jest wi cej ni czterech, informacje o pozostałych nale y wpisa w kolejnych egzemplarzach zał cznika „Członkowie europejskiego
+zgrupowania interesów gospodarczych”.
+
+Cz
+
+I
+
+I.1
+
+DANE CZŁONKA EUROPEJSKIEGO ZGRUPOWANIA INTERESÓW GOSPODARCZYCH
+(Dane nale y wpisywa w j zyku pa stwa siedziby.)
+
+1.
+
+Czy członek jest osob fizyczn ?
+
+2.
+
+Nazwa / firma / nazwisko lub pierwszy człon nazwiska
+zło onego
+
+3.
+
+Drugi człon nazwiska zło onego
+
+4.
+
+Pierwsze imi
+
+5.
+
+Drugie imi
+
+6.
+
+Numer PESEL
+
+7.
+
+Numer KRS
+
+9.
+
+Forma prawna członka nieb d cego osob fizyczn
+
+TAK
+
+(Je li zaznaczono odpowied „TAK”, pola o numerach 7 i 8 nale y przekre li .)
+
+8.
+
+NIE
+
+Numer identyfikacyjny REGON
+
+Siedziba lub miejsce zamieszkania i adres
+10. Kraj
+
+11. Województwo
+
+12. Powiat
+
+13. Gmina
+
+14. Miejscowo
+15. Ulica
+
+16. Nr domu
+
+18. Kod pocztowy
+
+17. Nr lokalu
+
+19. Poczta
+
+Informacja o rejestracji członka europejskiego zgrupowania interesów gospodarczych
+
+(Dotyczy podmiotów, których siedziba znajduje si poza terytorium Rzeczypospolitej Polskiej.)
+
+20. Oznaczenie pa stwa
+
+21. Nazwa rejestru
+
+22. Nazwa organu prowadz cego rejestr
+
+23. Numer w rejestrze
+
+KRS-WU
+
+1/4
+
+Informacja dotycz ca ka dego członka europejskiego zgrupowania interesów gospodarczych
+24. Czy istniej klauzule zwalniaj ce członka europejskiego zgrupowania interesów
+gospodarczych od odpowiedzialno ci za długi i inne zobowi zania powstałe przed
+przyst pieniem do zgrupowania?
+
+TAK
+
+NIE
+
+TAK
+
+NIE
+
+26. Czy została zawarta mał e ska umowa maj tkowa?
+
+TAK
+
+NIE
+
+27. Czy powstała rozdzielno
+
+TAK
+
+NIE
+
+TAK
+
+NIE
+
+Informacje o członku europejskiego zgrupowania interesów gospodarczych b d cym osob fizyczn
+25. Czy członek pozostaje w zwi zku mał e skim?
+
+(W przypadku zaznaczenia odpowiedzi „NIE” pola oznaczone numerami 26 i 27 nale y przekre li .)
+
+maj tkowa mi dzy mał onkami?
+
+28. Czy członek ma ograniczon zdolno
+
+I.2
+
+do czynno ci prawnych?
+
+DANE CZŁONKA EUROPEJSKIEGO ZGRUPOWANIA INTERESÓW GOSPODARCZYCH
+(Dane nale y wpisywa w j zyku pa stwa siedziby.)
+
+1.
+
+Czy członek jest osob fizyczn ?
+
+2.
+
+Nazwa / firma / nazwisko lub pierwszy człon nazwiska
+zło onego
+
+3.
+
+Drugi człon nazwiska zło onego
+
+4.
+
+Pierwsze imi
+
+5.
+
+Drugie imi
+
+6.
+
+Numer PESEL
+
+TAK
+
+(Je li zaznaczono odpowied „TAK”, pola o numerach 7 i 8 nale y przekre li .)
+
+7.
+
+Numer KRS
+
+9.
+
+Forma prawna członka nieb d cego osob fizyczn
+
+8.
+
+NIE
+
+Numer identyfikacyjny REGON
+
+Siedziba lub miejsce zamieszkania i adres
+10. Kraj
+
+11. Województwo
+
+12. Powiat
+
+13. Gmina
+
+14. Miejscowo
+15. Ulica
+
+16. Nr domu
+
+18. Kod pocztowy
+
+17. Nr lokalu
+
+19. Poczta
+
+Informacja o rejestracji członka europejskiego zgrupowania interesów gospodarczych
+
+(Dotyczy podmiotów, których siedziba znajduje si poza terytorium Rzeczypospolitej Polskiej.)
+
+20. Oznaczenie pa stwa
+
+21. Nazwa rejestru
+
+22. Nazwa organu prowadz cego rejestr
+
+23. Numer w rejestrze
+
+Informacja dotycz ca ka dego członka europejskiego zgrupowania interesów gospodarczych
+24. Czy istniej klauzule zwalniaj ce członka europejskiego zgrupowania interesów
+gospodarczych od odpowiedzialno ci za długi i inne zobowi zania powstałe przed
+przyst pieniem do zgrupowania?
+
+TAK
+
+NIE
+
+TAK
+
+NIE
+
+TAK
+
+NIE
+
+Informacje o członku europejskiego zgrupowania interesów gospodarczych b d cym osob fizyczn
+25. Czy członek pozostaje w zwi zku mał e skim?
+
+(W przypadku zaznaczenia odpowiedzi „NIE” pola oznaczone numerami 26 i 27 nale y przekre li .)
+
+26. Czy została zawarta mał e ska umowa maj tkowa?
+
+KRS-WU
+
+2/4
+
+27. Czy powstała rozdzielno
+
+maj tkowa mi dzy mał onkami?
+
+28. Czy członek ma ograniczon zdolno
+
+I.3
+
+do czynno ci prawnych?
+
+TAK
+
+NIE
+
+TAK
+
+NIE
+
+DANE CZŁONKA EUROPEJSKIEGO ZGRUPOWANIA INTERESÓW GOSPODARCZYCH
+(Dane nale y wpisywa w j zyku pa stwa siedziby.)
+
+1. Czy członek jest osob fizyczn ?
+
+TAK
+
+(Je li zaznaczono odpowied „TAK”, pola o numerach 7 i 8 nale y przekre li .)
+
+2. Nazwa / firma / nazwisko lub pierwszy człon nazwiska
+zło onego
+
+3. Drugi człon nazwiska zło onego
+
+4. Pierwsze imi
+
+5. Drugie imi
+
+NIE
+
+6. Numer PESEL
+
+7. Numer KRS
+
+8. Numer identyfikacyjny REGON
+
+9. Forma prawna członka nieb d cego osob fizyczn
+Siedziba lub miejsce zamieszkania i adres
+10. Kraj
+
+11. Województwo
+
+12. Powiat
+
+13. Gmina
+
+14. Miejscowo
+15. Ulica
+
+16. Nr domu
+
+18. Kod pocztowy
+
+17. Nr lokalu
+
+19. Poczta
+
+Informacja o rejestracji członka europejskiego zgrupowania interesów gospodarczych
+
+(Dotyczy podmiotów, których siedziba znajduje si poza terytorium Rzeczypospolitej Polskiej.)
+
+20. Oznaczenie pa stwa
+
+21. Nazwa rejestru
+
+22. Nazwa organu prowadz cego rejestr
+
+23. Numer w rejestrze
+
+Informacja dotycz ca ka dego członka europejskiego zgrupowania interesów gospodarczych
+24. Czy istniej klauzule zwalniaj ce członka europejskiego zgrupowania interesów
+gospodarczych od odpowiedzialno ci za długi i inne zobowi zania powstałe przed przyst pieniem
+do zgrupowania?
+
+TAK
+
+NIE
+
+TAK
+
+NIE
+
+26. Czy została zawarta mał e ska umowa maj tkowa?
+
+TAK
+
+NIE
+
+27. Czy powstała rozdzielno
+
+TAK
+
+NIE
+
+TAK
+
+NIE
+
+Informacje o członku europejskiego zgrupowania interesów gospodarczych b d cym osob fizyczn
+25. Czy członek pozostaje w zwi zku mał e skim?
+
+(W przypadku zaznaczenia odpowiedzi „NIE” pola oznaczone numerami 26 i 27 nale y przekre li .)
+
+maj tkowa mi dzy mał onkami?
+
+28. Czy członek ma ograniczon zdolno
+
+I.4
+
+do czynno ci prawnych?
+
+DANE CZŁONKA EUROPEJSKIEGO ZGRUPOWANIA INTERESÓW GOSPODARCZYCH
+(Dane nale y wpisywa w j zyku pa stwa siedziby.)
+
+1.
+
+Czy członek jest osob fizyczn ?
+
+(Je li zaznaczono odpowied „TAK”, pola o numerach 7 i 8 nale y przekre li .)
+
+TAK
+
+KRS-WU
+
+NIE
+
+3/4
+
+2. Nazwa / firma / nazwisko lub pierwszy człon nazwiska
+zło onego
+
+3.
+
+Drugi człon nazwiska zło onego
+
+4.
+
+5.
+
+Drugie imi
+
+Pierwsze imi
+
+6. Numer PESEL
+
+7.
+
+Numer KRS
+
+8.
+
+9.
+
+Forma prawna członka nieb d cego osob fizyczn
+
+Numer identyfikacyjny REGON
+
+Siedziba lub miejsce zamieszkania i adres
+10. Kraj
+
+11. Województwo
+
+12. Powiat
+
+13. Gmina
+
+14. Miejscowo
+15. Ulica
+
+16. Nr domu
+
+18. Kod pocztowy
+
+17. Nr lokalu
+
+19. Poczta
+
+Informacja o rejestracji członka europejskiego zgrupowania interesów gospodarczych
+
+(Dotyczy podmiotów, których siedziba znajduje si poza terytorium Rzeczypospolitej Polskiej.)
+
+20. Oznaczenie pa stwa
+
+21. Nazwa rejestru
+
+22. Nazwa organu prowadz cego rejestr
+
+23. Numer w rejestrze
+
+Informacja dotycz ca ka dego członka europejskiego zgrupowania interesów gospodarczych
+24. Czy istniej klauzule zwalniaj ce członka europejskiego zgrupowania interesów
+gospodarczych od odpowiedzialno ci za długi i inne zobowi zania powstałe przed przyst pieniem
+do zgrupowania?
+
+TAK
+
+NIE
+
+TAK
+
+NIE
+
+26. Czy została zawarta mał e ska umowa maj tkowa?
+
+TAK
+
+NIE
+
+27. Czy powstała rozdzielno
+
+TAK
+
+NIE
+
+TAK
+
+NIE
+
+Informacje o członku europejskiego zgrupowania interesów gospodarczych b d cym osob fizyczn
+25. Czy członek pozostaje w zwi zku mał e skim?
+
+(W przypadku zaznaczenia odpowiedzi „NIE” pola oznaczone numerami 26 i 27 nale y przekre li .)
+
+maj tkowa mi dzy mał onkami?
+
+28. Czy członek ma ograniczon zdolno
+
+do czynno ci prawnych?
+
+Cz
+
+II
+
+II.1
+
+PODPISY OSÓB SKŁADAJ CYCH WNIOSEK
+
+KRS-WU
+
+4/4

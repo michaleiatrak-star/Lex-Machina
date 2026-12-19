@@ -1,0 +1,64 @@
+PŁATNIK WYPEŁNIA POLA W WYZNACZONYCH KRATKACH KOMPUTEROWO, NA MASZYNIE LUB RĘCZNIE
+DUŻYMI DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+ZAKŁAD UBEZPIECZEŃ
+SPOŁECZNYCH
+
+ZUS
+
+ZWPA
+
+WYREJESTROWANIE PŁATNIKA SKŁADEK
+
+I. DANE ORGANIZACYJNE
+02. ZGŁOSZENIE KOREKTY DANYCH WYREJESTROWANIA PŁATNIKA SKŁADEK
+Jeśli TAK, wpisać X.
+
+01. WYREJESTROWANIE PŁATNIKA SKŁADEK
+Jeśli TAK, wpisać X.
+
+03. Data nadania (dd / mm / rrrr)
+
+04. Nalepka R”
+”
+
+II. DANE IDENTYFIKACYJNE PŁATNIKA SKŁADEK
+01. Numer NIP (wpisać bez kresek)
+
+II. DANE IDENTYFIKACYJNE
+PŁATNIKA SKŁADEK
+
+03. Numer PESEL 1)
+
+06. Nazwa skrócona
+
+02. Numer REGON
+
+04. Rodzaj dokumentu:
+jeśli dowód osobisty, wpisać 1,
+jeśli paszport - 2
+
+05. Seria i numer dokumentu
+
+07. Nazwisko
+08. Imię pierwsze
+
+09. Data urodzenia (dd / mm / rrrr)
+
+III. DANE O WYREJESTROWANIU PŁATNIKA SKŁADEK
+02. Data wyrejestrowania (dd / mm / rrrr)
+01. Kod przyczyny
+wyrejestrowania
+IV. OŚWIADCZENIE PŁATNIKA SKŁADEK
+01. Data wypełnienia (dd / mm / rrrr)
+
+Oświadczam, że dane zawarte w formularzu
+są zgodne ze stanem prawnym i faktycznym.
+Jestem świadomy(-ma) odpowiedzialności karnej
+za zeznanie nieprawdy lub zatajenie prawdy.
+02. Podpis płatnika lub osoby upoważnionej
+
+V. ADNOTACJE ZUS
+
+1) Numer PESEL podaje się, o ile został nadany.
+
+03. Pieczątka płatnika

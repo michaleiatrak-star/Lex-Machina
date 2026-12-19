@@ -1,0 +1,252 @@
+Załącznik do rozporządzenia Ministra Finansów z dnia
+(Dz. U.
+poz.
+).
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA ORGAN PODATKOWY. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+1. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić) podatnika
+2. Nr dokumentu
+3. Status
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+ZGŁOSZENIE O NABYCIU WŁASNOŚCI PRZEDSIĘBIORSTWA
+LUB UDZIAŁU W NIM
+SD-ZP
+4. Data nabycia1) (dzień - miesiąc - rok)
+5. Data powstania obowiązku podatkowego2) (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+Podstawa prawna:
+Składający:
+Termin składania:
+Miejsce składania:
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+Art. 4b ustawy z dnia 28 lipca 1983 r. o podatku od spadków i darowizn (Dz. U. z 2024 r. poz. 596).
+Nabywca przedsiębiorstwa lub udziału w nim.
+6 miesięcy od dnia uprawomocnienia się orzeczenia sądu stwierdzającego nabycie spadku, zarejestrowania aktu
+poświadczenia dziedziczenia lub wydania europejskiego poświadczenia spadkowego.
+Urząd skarbowy, przy pomocy którego naczelnik urzędu skarbowego właściwy w sprawie podatku od spadków i darowizn
+wykonuje swoje zadania.
+A. MIEJSCE I CEL SKŁADANIA ZGŁOSZENIA
+. 6. Urząd skarbowy, do którego jest adresowane zgłoszenie
+7. Cel złożenia formularza (zaznaczyć właściwy kwadrat):
+❑ 1. złożenie zgłoszenia
+❑ 2. korekta zgłoszenia
+B. DANE IDENTYFIKACYJNE I AKTUALNY ADRES ZAMIESZKANIA PODATNIKA (nabywcy)
+9. Pierwsze imię
+8. Nazwisko
+10. Imię ojca
+11. Imię matki
+12. Data urodzenia (dzień - miesiąc - rok)
+13. Obywatelstwo
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+14. Kraj
+15. Województwo
+17. Gmina
+16. Powiat
+18. Ulica
+19. Nr domu
+21. Miejscowość
+20. Nr lokalu
+22. Kod pocztowy
+C. DANE IDENTYFIKACYJNE I OSTATNI ADRES ZAMIESZKANIA SPADKODAWCY
+23. Identyfikator podatkowy NIP
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+25. Pierwsze imię
+24. Nazwisko
+26. Imię ojca
+27. Imię matki
+28. Data urodzenia (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+29. Kraj
+30. Województwo
+32. Gmina
+31. Powiat
+33. Ulica
+34. Nr domu
+36. Miejscowość
+35. Nr lokalu
+37. Kod pocztowy
+D. TYTUŁ NABYCIA
+38. Określenie tytułu nabycia (zaznaczyć właściwy kwadrat):
+❑ 1. dziedziczenie
+❑ 2. zapis windykacyjny
+E. RODZAJ DOKUMENTU POTWIERDZAJĄCEGO NABYCIE
+(zaznaczyć właściwy kwadrat lub właściwe kwadraty):
+39.
+42.
+❑ oświadczenie o przyjęciu spadku
+❑ zarejestrowany akt poświadczenia dziedziczenia
+40.
+43.
+❑ testament
+❑ europejskie poświadczenie spadkowe
+41.
+44.
+❑ prawomocne orzeczenie sądu
+❑ inny dokument
+F. PRZEDMIOT NABYCIA
+.
+45. Określenie przedmiotu nabycia (zaznaczyć właściwy kwadrat):
+❑ 1. przedsiębiorstwo
+❑ 2. udział w przedsiębiorstwie
+46. Wielkość nabytego udziału w przedsiębiorstwie3)
+(wypełnić, jeżeli w poz. 45 zaznaczono kwadrat nr 2):
+..... .....
+/
+SD-ZP(2)
+1/3
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA ORGAN PODATKOWY. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+G. DANE DOTYCZĄCE RZECZY LUB PRAW MAJĄTKOWYCH WCHODZĄCYCH W SKŁAD NABYTEGO PRZEDSIĘBIORSTWA4)
+Wielkość
+nabywanego
+udziału w rzeczy
+lub w prawie
+majątkowym5)
+Rzeczy lub prawa majątkowe według stanu w dniu nabycia
+Lp.
+a
+1
+b
+47.
+Spółdzielcze własnościowe prawo do lokalu o pow. użytk. . . . . . . . . . . . . .
+3
+50.
+53.
+54.
+57.
+58.
+61.
+62.
+m 2;
+nr Kw . . . . . . . . . . . . . . . . wraz z udziałem w nieruchomości wspólnej
+..... .....
+/
+56.
+m2;
+nr Kw . . . . . . . . . . . . . . . . . . . . . .
+❑ 1. własność
+❑ 2. użytkowanie wieczyste
+nr Kw . . . . . . . . . . . . . .
+..... .....
+/
+60.
+❑ 1. własność ❑ 2. użytkowanie wieczyste
+zabudowana budynkiem6) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+63. (w tym wartość budynku – udziału)
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+o pow. użytk. . . . . . . . . . . . . . . . m2; nr Kw . . . . . . . . . . . . . . .
+64.
+Samochód ciężarowy, marka . . . . . . . . . . . . . . . . . . . . . . . . . . . . ,
+5
+d
+49.
+/
+52.
+59.
+Nieruchomość o powierzchni gruntu. . . . . . . . . . . . . . . . . m2;
+4
+c
+48.
+..... .....
+51.
+Lokal mieszkalny stanowiący odrębną nieruchomość o pow. użytk. . . . . . . . .
+55.
+Nieruchomość niezabudowana o powierzchni gruntu . . . . . . . . . . . . .
+Wartość rynkowa nabywanych
+rzeczy lub praw majątkowych
+(udziału) w dniu powstania
+obowiązku podatkowego (w zł)
+m 2;
+nr Kw . . . . . . . . . . . . . . . . . . . . . .
+2
+Miejsce położenia rzeczy lub wykonywania prawa
+majątkowego
+(adres)
+typ. . . . . . . . . . . . . . . . . . . . ,
+..... .....
+/
+65.
+66.
+67.
+70.
+71.
+74. Nazwa banku lub SKOK-u
+75.
+78.
+79.
+model. . . . . . . . . . . . . . . . ,
+nr rejestracyjny. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ,
+..... .....
+/
+rok produkcji . . . . . . . . . . . . . . . . . . . . . .
+68.
+Samochód osobowy, marka . . . . . . . . . . . . . . . . . . . . . . . . . . . . ,
+6
+typ. . . . . . . . . . . . . . . . . . . . ,
+69.
+model. . . . . . . . . . . . . . . . ,
+nr rejestracyjny. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ,
+..... .....
+/
+rok produkcji . . . . . . . . . . . . . . . . . . . . . .
+72.
+Środki pieniężne na rachunku zmarłego przedsiębiorcy
+73.
+7
+..... .....
+/
+76.
+Wierzytelności przedsiębiorstwa
+77.
+8
+..... .....
+/
+SD-ZP(2)
+2/3
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA ORGAN PODATKOWY. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+H. ŁĄCZNA WARTOŚĆ NABYTYCH RZECZY LUB PRAW MAJĄTKOWYCH
+Łączna wartość nabytych rzeczy lub praw majątkowych (w zł) wykazanych w zgłoszeniu SD-ZP
+80.
+Suma kwot wykazanych w części G w kolumnie d, z wyłączeniem kwoty z poz. 63.
+Łączna wartość nabytych rzeczy lub praw majątkowych (w zł) wykazanych w załącznikach SD-ZP/A
+Suma kwot wykazanych w części C w kolumnie d załącznika SD-ZP/A wykazana w poz. 14 w tym załączniku, a jeżeli
+złożono więcej niż jeden załącznik – łączna wartość nabytych rzeczy lub praw majątkowych wykazana w poz. 14 ostatniego
+załącznika.
+Łączna wartość nabytych rzeczy lub praw majątkowych (w zł) wykazanych w zgłoszeniu SD-ZP i załącznikach SD-ZP/A
+zł
+81.
+zł
+82.
+zł
+Suma kwot z poz. 80 i 81.
+I. INFORMACJA O ZAŁĄCZNIKACH (Załącznik lub kolejne załączniki SD-ZP/A wypełnia się i dołącza do zgłoszenia SD-ZP,
+gdy wiersze w zgłoszeniu są niewystarczające do wykazania składników przedsiębiorstwa)
+83. Liczba dołączonych załączników SD-ZP/A
+└────┴────┘
+J. UWAGI SKŁADAJĄCEGO ZGŁOSZENIE (np. informacja o adresie do korespondencji lub numerze telefonu)
+84. Uwagi
+K. PODPIS NABYWCY (PEŁNOMOCNIKA)
+85. Data (dzień - miesiąc - rok)
+86. Imię i nazwisko
+87. Podpis
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+Objaśnienia
+1)
+Należy podać dzień śmierci spadkodawcy.
+2)
+Należy podać dzień uprawomocnienia się orzeczenia sądu stwierdzającego nabycie spadku, zarejestrowania aktu poświadczenia dziedziczenia lub wydania
+europejskiego poświadczenia spadkowego.
+3)
+Należy wskazać udział w ułamku zwykłym.
+4)
+Należy wskazać wyłącznie rzeczy lub prawa majątkowe, które według stanu na dzień śmierci przedsiębiorcy wchodziły w skład nabytego przedsiębiorstwa.
+5)
+Należy wskazać udział w ułamku zwykłym, a w przypadku nabycia całości 1/1.
+6)
+Należy wskazać, czy jest to budynek mieszkalny, czy niemieszkalny. W przypadku wskazania budynku niemieszkalnego dodatkowo należy podać, czy jest to
+budynek biurowy, handlowo-usługowy, hotelowy, magazynowy lub inny.
+Pouczenie
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie podatku na uszczuplenie grozi odpowiedzialność przewidziana w Kodeksie karnym skarbowym.
+SD-ZP(2)
+3/3

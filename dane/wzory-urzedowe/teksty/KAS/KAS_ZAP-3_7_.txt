@@ -1,0 +1,135 @@
+Załącznik nr 2
+CRP KEP
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIAĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+1. Identyfikator podatkowy numer PESEL
+2. Numer dokumentu
+3. Status
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+ZAP-3
+Zgłoszenie aktualizacyjne osoby fizycznej będącej podatnikiem
+Formularz przeznaczony dla osoby fizycznej:
+a) spełniającej łącznie poniższe kryteria:
+- ma nadany numer PESEL,
+- nie prowadzi działalności gospodarczej,
+- nie jest zarejestrowanym podatnikiem podatku od towarów i usług,
+- nie jest płatnikiem podatków,
+- nie jest płatnikiem składek na ubezpieczenia społeczne oraz ubezpieczenie zdrowotne albo
+b) wykonującej działalność, o której mowa w art. 5 ust. 1 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców i niebędącej zarejestrowanym podatnikiem
+podatku od towarów i usług lub nieprowadzącej ewidencji sprzedaży przy zastosowaniu kas rejestrujących.
+Formularz służy do zgłoszenia: aktualnego adresu miejsca zamieszkania (część B.2.), danych kontaktowych (część B.3.) oraz informacji dotyczących rachunku osobistego
+(część B.4.).
+Podstawa prawna:
+Ustawa z dnia 13 października 1995 r. o zasadach ewidencji i identyfikacji podatników i płatników (Dz. U. z 2025 r. poz. 237, z późn. zm.),
+zgodnie z art. 9 ust. 1d.
+A. Miejsce złożenia zgłoszenia
+4. Naczelnik urzędu skarbowego, do którego jest adresowane zgłoszenie
+B. Dane składającego
+B.1. Dane identyfikacyjne Poz. 7-9 należy wypełnić tylko w przypadku dokonujących pierwszego zgłoszenia ZAP-3:
+- poz. 7 i 8 dotyczą osób, które przed uzyskaniem numeru PESEL miały status podatnika,
+- poz. 9 dotyczy osób, które przed uzyskaniem numeru PESEL miały nadany identyfikator podatkowy NIP.
+5. Nazwisko
+6. Pierwsze imię
+7. Imię ojca
+8. Imię matki
+9. Identyfikator podatkowy NIP
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+B.2. Adres miejsca zamieszkania
+10. Kraj
+11. Województwo
+13. Gmina
+14. Ulica
+17. Kod pocztowy
+18. Miejscowość
+12. Powiat
+15. Nr domu
+16. Nr lokalu
+B.3. Dane kontaktowe
+Podanie informacji w części B.3. nie jest obowiązkowe. Wpisane niżej dane aktualizują poprzedni stan danych.
+20. Rezygnacja z telefonu
+19. Telefon
+21. Faks
+❑
+22. Rezygnacja z faksu
+❑
+24. Rezygnacja z e-mail
+23. E-mail
+❑
+B.3.1. Adres do doręczeń
+Należy wypełnić tylko wówczas, gdy adres do doręczeń jest inny niż adres miejsca zamieszkania (w części B.2.).
+25. Adres do doręczeń1)
+26. Kraj
+❑ 1. tak
+❑ 2. nie
+27. Województwo
+29. Gmina
+30. Ulica
+33. Kod pocztowy
+34. Miejscowość
+28. Powiat
+31. Nr domu
+32. Nr lokalu
+35. Utrata aktualności ostatnio wskazanego adresu do doręczeń, innego niż adres w części B.2.
+❑
+B.3.2. Adres skrytki pocztowej
+Podanie informacji o skrytce pocztowej nie jest obowiązkowe.
+36. Adres do doręczeń1)
+37. Kraj
+❑ 1. tak
+38. Województwo
+40. Gmina
+41. Ulica
+44. Kod pocztowy
+45. Miejscowość
+❑ 2. nie
+39. Powiat
+42. Nr domu
+46. Numer skrytki pocztowej
+43. Nr lokalu
+47. Rezygnacja
+❑
+ZAP-3
+(7)
+1/2
+CRP KEP
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIAĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+B.4. Rachunek osobisty - do zwrotu podatku lub nadpłaty
+Podanie informacji o rachunku bankowym lub rachunku w spółdzielczej kasie oszczędnościowo–kredytowej (poz. 48-51) nie jest obowiązkowe, jeżeli
+składający nie wybiera tej formy zwrotu podatku lub nadpłaty. Na wskazany rachunek będą dokonywane ewentualne zwroty podatku lub nadpłaty.
+Można podać jedynie taki rachunek, którego posiadaczem lub współposiadaczem jest składający. Wpisane niżej dane dotyczące rachunku aktualizują
+poprzedni stan danych. Zaznaczenie kwadratu w poz. 52 oznacza rezygnację przez składającego z otrzymywania ewentualnego zwrotu podatku lub nadpłaty
+na rachunek osobisty (również z powodu likwidacji rachunku).
+48. Kraj siedziby banku (oddziału) (wypełnić wyłącznie dla rachunku zagranicznego)
+49. Kod SWIFT (wypełnić wyłącznie dla rachunku zagranicznego)
+50. Waluta, w której jest prowadzony rachunek
+└────┴────┴────┘
+52. Rezygnacja
+51. Pełny numer rachunku
+Numer IBAN: └────┴───⏊───┴───┴───┴───⏊───┴───┴───┴───⏊───┴───┴───┴───⏊───┴───┴───┴───⏊───┴───┴───┴───⏊───┴───┴───┴───┘
+❑
+C. Podpis składającego / Dane i podpis osoby reprezentującej składającego
+Osobą reprezentującą składającego może być jedynie osoba uprawniona do reprezentowania, np. opiekun prawny, kurator, pełnomocnik określony
+w pełnomocnictwie. Poz. 53-56 wypełnić jedynie w przypadku osoby reprezentującej składającego.
+53. Imię
+54. Nazwisko
+55. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić)
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+56. Adres do korespondencji
+57. Data wypełnienia zgłoszenia (dzień - miesiąc - rok)
+58. Podpis składającego / osoby reprezentującej składającego (niepotrzebne skreślić)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+D. Adnotacje urzędu skarbowego (część nie jest wypełniana w przypadku zgłoszenia w postaci elektronicznej)
+59. Uwagi urzędu skarbowego
+60. Identyfikator przyjmującego formularz
+62. Data rejestracji w systemie (dzień - miesiąc - rok)
+61. Podpis przyjmującego formularz
+63. Identyfikator rejestrującego formularz w systemie
+64. Podpis rejestrującego formularz w systemie
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+Objaśnienie
+1)
+Doręczanie następuje zgodnie z przepisami ustawy z dnia 29 sierpnia 1997 r. - Ordynacja podatkowa (Dz. U. z 2025 r. poz. 111, z późn. zm.).
+Pouczenie
+Za podanie danych niezgodnych ze stanem rzeczywistym lub niepełnych grozi odpowiedzialność przewidziana w Kodeksie karnym skarbowym.
+ZAP-3
+(7)
+2/2

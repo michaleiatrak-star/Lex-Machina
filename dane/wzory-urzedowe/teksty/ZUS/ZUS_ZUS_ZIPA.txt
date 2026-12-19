@@ -1,0 +1,73 @@
+PŁATNIK WYPEŁNIA POLA W WYZNACZONYCH KRATKACH KOMPUTEROWO, NA MASZYNIE LUB RĘCZNIE
+DUŻYMI DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+ZAKŁAD UBEZPIECZEŃ
+SPOŁECZNYCH
+
+ZUS
+
+ZIPA
+
+ZGŁOSZENIE ZMIANY DANYCH IDENTYFIKACYJNYCH PŁATNIKA SKŁADEK
+
+I. DANE ORGANIZACYJNE
+01. ZGŁOSZENIE ZMIANY (wpisać - 1) / KOREKTY (wpisać - 2)
+
+II. POPRZEDNIE DANE
+IDENTYFIKACYJNE PŁATNIKA SKŁADEK
+
+02. Data nadania (dd / mm / rrrr)
+
+03. Nalepka ”R”
+
+II. POPRZEDNIE DANE IDENTYFIKACYJNE PŁATNIKA SKŁADEK
+01. Numer NIP (wpisać bez kresek)
+03. Numer PESEL 1)
+
+06. Nazwa skrócona
+
+02. Numer REGON
+
+04. Rodzaj dokumentu:
+jeśli dowód osobisty, wpisać 1,
+jeśli paszport - 2
+
+05. Seria i numer dokumentu
+
+07. Nazwisko
+08. Imię pierwsze
+
+09. Data urodzenia (dd / mm / rrrr)
+
+III. AKTUALNE DANE IDENTYFIKACYJNE PŁATNIKA SKŁADEK
+01. Numer NIP (wpisać bez kresek)
+03. Numer PESEL 1)
+
+06. Nazwa skrócona
+
+02. Numer REGON
+
+04. Rodzaj dokumentu:
+jeśli dowód osobisty, wpisać 1,
+jeśli paszport - 2
+
+05. Seria i numer dokumentu
+
+07. Nazwisko
+08. Imię pierwsze
+
+09. Data urodzenia (dd / mm / rrrr)
+
+IV. OŚWIADCZENIE PŁATNIKA SKŁADEK
+01. Data wypełnienia (dd / mm / rrrr)
+
+Oświadczam, że dane zawarte w formularzu
+są zgodne ze stanem prawnym i faktycznym.
+Jestem świadomy(-ma) odpowiedzialności karnej
+za zeznanie nieprawdy lub zatajenie prawdy.
+02. Podpis płatnika lub osoby upoważnionej
+
+V. ADNOTACJE ZUS
+
+1) Numer PESEL podaje się, o ile został nadany.
+
+03. Pieczątka płatnika

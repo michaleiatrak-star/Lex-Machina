@@ -1,0 +1,62 @@
+CORS
+Centrum Ogólnopolskich Rejestrów Sądowych
+
+Wniosek o wydanie odpisu
+z Rejestru Dłużników Niewypłacalnych
+
+CI KRS-CDO
+
+Krajowy Rejestr
+Sądowy
+WNIOSKUJĄCY
+1.
+
+Imię i nazwisko / nazwa lub firma
+
+2.
+
+Ulica
+
+6.
+
+Kod pocztowy
+
+3.
+7.
+
+Nr domu 4.
+
+Poczta
+
+Nr lokalu 5.
+8.
+
+Miejscowość
+Kraj
+
+OKREŚLENIE PODMIOTU
+9.
+
+Numer pozycji RDN
+
+RODZAJ ODPISU
+10. Odpis ma być:
+
+
+
+1.
+
+aktualny
+
+
+
+2.
+
+pełny
+
+Instrukcja wypełniania formularza
+ Formularz należy wypełnić czytelnie, na maszynie, komputerowo lub ręcznie, wielkimi drukowanymi literami, zgodnie z opisem pól.
+ W polach wyboru należy wstawić X w odpowiednim kwadracie.
+ Wnioski należy składać wraz z dowodem wniesienia opłaty.
+ Wniosek wypełniony niezgodnie z przepisami prawa, nieopłacony, wniosek, od którego uiszczono opłatę w wysokości niższej od
+należnej, pozostawia się bez nadania biegu, informując o tym wnioskodawcę.

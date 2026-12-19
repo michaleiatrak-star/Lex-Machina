@@ -1,0 +1,250 @@
+KRS-D1
+
+Sygnatura akt (wypełnia sąd)
+
+Wniosek
+o dokonanie wpisu
+w rejestrze dłużników niewypłacalnych
+
+CORS
+Centrum Ogólnopolskich Rejestrów Sądowych
+
+Krajowy Rejestr
+Sądowy
+
+• Formularz należy wypełnić w języku polskim, czytelnie, na maszynie, komputerowo lub ręcznie, wielkimi drukowanymi literami.
+• Wnioskodawca wypełnia pola jasne.
+• We wszystkich wypełnianych polach, w których występuje możliwość wyboru, należy wstawić X w jednym odpowiednim kwadracie.
+• Wszystkie pola, w których nie będą wpisane odpowiednie informacje, należy przekreślić.
+• Wniosek składa się do sądu rejonowego (sądu gospodarczego) właściwego ze względu na miejsce zamieszkania dłużnika, którego
+wpis dotyczy. Wniosek można złożyć w biurze podawczym właściwego sądu lub nadać w urzędzie pocztowym na adres sądu.
+
+• Wniosek złożony z naruszeniem przepisu art. 19 ust. 2 ustawy o Krajowym Rejestrze Sądowym lub nieprawidłowo wypełniony
+podlega zwróceniu, bez wzywania o uzupełnienie braków.
+Miejsce na notatki sądu
+
+Data wpływu (wypełnia sąd)
+
+SĄD, DO KTÓREGO SKŁADANY JEST WNIOSEK
+1.
+
+Nazwa sądu
+
+Sąd Rejonowy .........................................................................................................................................
+MIEJSCE ZAMIESZKANIA I ADRES DŁUŻNIKA
+2.
+
+Województwo
+
+3.
+
+Powiat
+
+4.
+
+Gmina
+
+5.
+
+Miejscowość
+
+6.
+
+Ulica
+
+9.
+
+Kod pocztowy
+
+7.
+10. Poczta
+
+Nr domu
+
+8.
+
+Nr lokalu
+
+11. Kraj
+
+Część A
+A.1
+
+OZNACZENIE WNIOSKODAWCY
+12. Nazwa / firma lub nazwisko
+
+13. Imię
+
+A.2
+
+DANE ADRESATA KORESPONDENCJI
+A.2.1 Oznaczenie adresata korespondencji
+14. Nazwa / firma lub nazwisko
+
+15. Imię
+
+KRS-D1
+
+1/3
+
+A.2.2 Adres do korespondencji
+16. Ulica
+
+20. Kod pocztowy
+
+A.3
+
+17. Nr domu
+
+18. Nr lokalu
+
+21. Poczta
+
+19. Miejscowość
+
+22. Kraj
+
+DANE PEŁNOMOCNIKA PROCESOWEGO
+A.3.1 Oznaczenie pełnomocnika
+23. Nazwa / firma lub nazwisko
+
+24. Imię
+A.3.2 Adres pełnomocnika
+25. Ulica
+
+29. Kod pocztowy
+
+26. Nr domu
+
+27. Nr lokalu
+
+30. Poczta
+
+28. Miejscowość
+
+31. Kraj
+
+Część B
+Wnoszę o dokonanie wpisu zgodnie z informacjami zamieszczonymi
+we wniosku i w załącznikach:
+B.1
+
+DANE DŁUŻNIKA
+32. Nazwisko lub pierwszy człon nazwiska złożonego
+
+33. Drugi człon nazwiska złożonego
+
+34. Pierwsze imię
+
+35. Drugie imię
+
+36. Numer PESEL
+
+Część C
+C.1
+
+INFORMACJA O WIERZYTELNOŚCI
+37. Nazwa sądu lub innego organu wydającego tytuł wykonawczy lub w przypadku tytułu egzekucyjnego niepochodzącego od
+sądu – nazwa sądu nadającego klauzulę wykonalności
+
+38. Sygnatura sprawy
+
+39. Data wydania tytułu wykonawczego lub nadania klauzuli wykonalności
+(dzień – miesiąc – rok)
+
+-
+
+-
+
+40. Kwota wierzytelności w przypadku wierzytelności pieniężnej i opis wierzytelności
+
+41. Czy wierzytelność wynika z zobowiązania solidarnego?
+
+ TAK
+
+KRS-D1
+
+ NIE
+
+2/3
+
+C.1.1 Dane wierzyciela
+(Jeśli istnieje potrzeba wpisania więcej niż jednego wierzyciela wierzytelności solidarnej, należy dołączyć wypełniony dla pozostałych
+wierzycieli załącznik KRS-ZP „Wierzyciele”.)
+
+1. Czy wierzyciel jest osobą fizyczną?
+
+ TAK
+
+(Jeśli zaznaczono odpowiedź „TAK”, pola o numerach 7 i 8 należy przekreślić.)
+
+2. Nazwa / firma / nazwisko lub pierwszy człon nazwiska
+złożonego
+
+3. Drugi człon nazwiska złożonego
+
+4. Pierwsze imię
+
+5. Drugie imię
+
+ NIE
+
+6. Numer PESEL
+
+7. Numer KRS
+
+8. Numer identyfikacyjny REGON
+
+Część D
+D.1
+
+INFORMACJA O ZAŁĄCZNIKACH:
+
+• Jeśli istnieje potrzeba wpisania do rejestru więcej niż jednego wierzyciela, wówczas należy wypełnić załącznik KRS-ZP „Wierzyciele”.
+D.1.1 Lista załączonych formularzy uzupełniających
+Lp.
+1
+
+Nazwa załącznika
+
+Liczba załączników
+
+KRS-ZP Wierzyciele
+
+D.1.2 Lista załączonych dokumentów
+Określenie formy dokumentu:
+Liczba
+egzemplarzy
+
+Nazwa załączonego dokumentu
+
+(Należy wstawić znak X w odpowiednim
+polu)
+
+papierowa
+
+elektroniczna
+
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+
+D.2
+
+OSOBY SKŁADAJĄCE WNIOSEK
+Imię i nazwisko
+
+Data
+
+Podpis
+
+Miejsce na naklejenie znaczków sądowych, potwierdzenie opłaty, ew. potwierdzenie przelewu
+
+KRS-D1
+
+3/3

@@ -1,0 +1,81 @@
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+1. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić)1)
+2. Nr dokumentu
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+ZRPU-1
+ZAŁĄCZNIK DO WNIOSKU O PRZEKAZANIE 1,5% NALEŻNEGO PODATKU ROLNEGO - DANE
+POZOSTAŁYCH PODATNIKÓW
+A. DANE PODATNIKA WSKAZANEGO W CZĘŚCI C.1. WNIOSKU RPU-1
+4. Pierwsze imię
+3. Nazwisko
+B. DANE IDENTYFIKACYJNE PODATNIKA WSKAZANEGO W CZĘŚCI F.2. WNIOSKU RPU-1
+5. Nazwisko
+6. Pierwsze imię
+7. Identyfikator podatkowy NIP1)
+8. Numer PESEL1)
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+Pozycje 9, 10, 11 wypełnia osoba fizyczna w przypadku, gdy numer PESEL nie został nadany.
+9. Data urodzenia (dzień-miesiąc-rok)
+10. Imię ojca
+11. Imię matki
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+B.1. ADRES ZAMIESZKANIA
+13. Województwo
+12. Kraj
+15. Gmina
+14. Powiat
+16. Ulica
+17. Nr domu
+19. Miejscowość
+18. Nr lokalu
+20. Kod pocztowy
+B.2. ADRES DO DORĘCZEŃ Należy wypełnić tylko wówczas, gdy adres do doręczeń jest inny niż w części B.1.
+22. Województwo
+21. Kraj
+24. Gmina
+23. Powiat
+25. Ulica
+26. Nr domu
+28. Miejscowość
+27. Nr lokalu
+29. Kod pocztowy
+C. DANE IDENTYFIKACYJNE PODATNIKA WSKAZANEGO W CZĘŚCI F.3. WNIOSKU RPU-1
+30. Nazwisko
+31. Pierwsze imię
+32. Identyfikator podatkowy NIP1)
+33. Numer PESEL1)
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+Pozycje 34, 35, 36 wypełnia osoba fizyczna w przypadku, gdy numer PESEL nie został nadany.
+34. Data urodzenia (dzień-miesiąc-rok)
+35. Imię ojca
+36. Imię matki
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+C.1. ADRES ZAMIESZKANIA
+37. Kraj
+40. Gmina
+44. Miejscowość
+38. Województwo
+41. Ulica
+39. Powiat
+42. Nr domu
+43. Nr lokalu
+45. Kod pocztowy
+ZRPU-1(1)
+1/2
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+C.2. ADRES DO DORĘCZEŃ Należy wypełnić tylko wówczas, gdy adres do doręczeń jest inny niż w części C.1.
+46. Kraj
+49. Gmina
+53. Miejscowość
+1)
+47. Województwo
+50. Ulica
+48. Powiat
+51. Nr domu
+52. Nr lokalu
+54. Kod pocztowy
+Numer PESEL wpisują podatnicy będący osobami fizycznymi objętymi rejestrem PESEL, nieprowadzący działalności gospodarczej lub niebędący zarejestrowanymi
+podatnikami podatku od towarów i usług. Identyfikator podatkowy NIP wpisują pozostali podatnicy.
+ZRPU-1(1) 2/2

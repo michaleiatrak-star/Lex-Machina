@@ -1,0 +1,234 @@
+CRPO
+POLA JASNE WYPEŁNIA PODMIOT SKŁADAJĄCY PEŁNOMOCNICTWO. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM. Składanie w postaci elektronicznej
+1. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić) mocodawcy
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+PPO-1
+Pełnomocnictwo ogólne
+2. Kolejny nr egz. / ogółem liczba egzemplarzy1)
+└────┴────┘/└────┴────┘
+Podstawa prawna:
+Składający:
+Art. 138d ustawy z dnia 29 sierpnia 1997 r. _ Ordynacja podatkowa, zwanej dalej ”ustawą”.
+Mocodawca, adwokat, radca prawny lub doradca podatkowy, osoba sprawująca opiekę nad osobą, która nie może się podpisać, albo organ
+podatkowy.
+A. Miejsce składania i podmiot składający pełnomocnictwo2)
+3. Miejsce składania
+SZEF KRAJOWEJ ADMINISTRACJI SKARBOWEJ
+4. Podmiot składający pełnomocnictwo (zaznaczyć właściwe kwadraty):
+❑ 1.mocodawca
+3)
+❑ 2. pełnomocnik
+❑ 3. dalszy pełnomocnik
+4)
+4)
+❑ 4. adwokat
+❑ 5. radca prawny ❑ 6. doradca podatkowy
+❑ 7. osoba sprawująca opiekę nad osobą, która nie może się podpisać ❑ 8. organ podatkowy
+B. Dane mocodawcy
+* - dotyczy podmiotu niebędącego osobą fizyczną
+** - dotyczy podmiotu będącego osobą fizyczną
+B.1. Dane identyfikacyjne
+5. Rodzaj podmiotu (zaznaczyć właściwy kwadrat):
+❑ 1. podmiot niebędący osobą fizyczną
+❑ 2. osoba fizyczna
+6. Nazwa pełna*/ Nazwisko, pierwsze imię **
+7. Data urodzenia (dzień - miesiąc - rok) **5)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+8. Rodzaj dokumentu potwierdzającego tożsamość lub innego numeru identyfikacyjnego 5)
+9. Numer i seria dokumentu potwierdzającego tożsamość ** 5)
+10. Zagraniczny numer identyfikacyjny5)
+11. Kraj wydania dokumentu potwierdzającego tożsamość lub nadania innego numeru identyfikacyjnego 5)
+12. Kod kraju wydania dokumentu potwierdzającego tożsamość lub nadania innego numeru identyfikacyjnego 5)
+B.2. Adres siedziby */ aktualny adres zamieszkania **
+13. Kraj
+14. Województwo
+15. Powiat
+16. Gmina
+17. Ulica
+18. Nr domu
+20. Miejscowość
+19. Nr lokalu
+21. Kod pocztowy
+B.3. Dane kontaktowe6)
+22. Telefon
+23. E-mail
+C. Dane pełnomocnika / dalszego pełnomocnika7)
+C.1. Dane identyfikacyjne pełnomocnika
+24. Identyfikator podatkowy NIP / numer PESEL(niepotrzebne skreślić)
+25. Rodzaj listy, na którą wpisany jest adwokat, radca prawny lub doradca podatkowy (zaznaczyć właściwy kwadrat):
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+❑ 1.lista adwokatów ❑ 2. lista radców prawnych ❑ 3. lista doradców podatkowych
+26. Numer wpisu na listę zgodnie z zaznaczonym kwadratem w poz. 25
+PPO-1(4)
+1/4
+CRPO
+POLA JASNE WYPEŁNIA PODMIOT SKŁADAJĄCY PEŁNOMOCNICTWO. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM. Składanie w postaci elektronicznej
+27. Nazwisko
+28. Pierwsze imię
+29. Data urodzenia (dzień - miesiąc - rok)5)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+30. Rodzaj dokumentu potwierdzającego tożsamość lub innego numeru identyfikacyjnego5)
+31. Numer i seria dokumentu potwierdzającego tożsamość5)
+32. Zagraniczny numer identyfikacyjny5)
+33. Kraj wydania dokumentu potwierdzającego tożsamość lub nadania innego numeru identyfikacyjnego 5)
+34. Kod kraju wydania dokumentu potwierdzającego tożsamość lub nadania innego numeru identyfikacyjnego5)
+35. Pełnomocnik do doręczeń8)
+❑ tak
+C.2. Adres pełnomocnika do doręczeń w kraju9)
+36. Kraj
+37. Województwo
+38. Powiat
+40. Ulica
+41. Nr domu
+POLSKA
+39. Gmina
+43. Miejscowość
+42. Nr lokalu
+44. Kod pocztowy
+C.3. Dane kontaktowe pełnomocnika6)
+45. Telefon
+46. E-mail
+C.4. Dane identyfikacyjne dalszego pełnomocnika
+47. Identyfikator podatkowy NIP / numer PESEL(niepotrzebne skreślić)
+48. Rodzaj listy, na którą wpisany jest adwokat, radca prawny lub doradca podatkowy (zaznaczyć właściwy kwadrat):
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+❑ 1.lista adwokatów ❑ 2. lista radców prawnych ❑ 3. lista doradców podatkowych
+49. Numer wpisu na listę zgodnie z zaznaczonym kwadratem w poz. 48
+50. Nazwisko
+51. Pierwsze imię
+52. Data urodzenia (dzień - miesiąc - rok)5)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+53. Rodzaj dokumentu potwierdzającego tożsamość lub innego numeru identyfikacyjnego5)
+54. Numer i seria dokumentu potwierdzającego tożsamość5)
+55. Zagraniczny numer identyfikacyjny5)
+56. Kraj wydania dokumentu potwierdzającego tożsamość lub nadania innego numeru identyfikacyjnego 5)
+57. Kod kraju wydania dokumentu potwierdzającego tożsamość lub nadania innego numeru identyfikacyjnego 5)
+58. Pełnomocnik do doręczeń8)
+❑ tak
+C.5. Adres dalszego pełnomocnika do doręczeń w kraju9)
+59. Kraj
+60. Województwo
+61. Powiat
+63. Ulica
+64. Nr domu
+POLSKA
+62. Gmina
+66. Miejscowość
+67. Kod pocztowy
+C.6. Dane kontaktowe dalszego pełnomocnika6)
+68. Telefon
+69. E-mail
+PPO-1(4)
+2/4
+65. Nr lokalu
+CRPO
+POLA JASNE WYPEŁNIA PODMIOT SKŁADAJĄCY PEŁNOMOCNICTWO. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM. Składanie w postaci elektronicznej
+D. Okres obowiązywania pełnomocnictwa
+70. Ważne do (dzień - miesiąc - rok)10)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+E. Oświadczenie mocodawcy o udzieleniu pełnomocnictwa oraz o możliwości udzielenia dalszego pełnomocnictwa
+1. Oświadczam, że do działania we wszystkich sprawach podatkowych oraz w innych sprawach należących do właściwości organów podatkowych upoważniam osobę
+wymienioną w części C.
+❑ tak
+2. Możliwość udzielenia dalszego pełnomocnictwa11)
+1
+2
+3
+❑ nie
+71. Nazwisko
+72. Pierwsze imię
+73. Stanowisko / Funkcja12)
+74. Podpis
+71. Nazwisko
+72. Pierwsze imię
+73. Stanowisko / Funkcja12)
+74. Podpis
+71. Nazwisko
+72. Pierwsze imię
+73. Stanowisko / Funkcja12)
+74. Podpis
+75. Data złożenia oświadczenia przez mocodawcę (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+F. Zgłoszenie pełnomocnictwa przez podmiot inny niż mocodawca
+* - dotyczy organu podatkowego
+** - dotyczy osoby sprawującej opiekę nad osobą, która nie może się podpisać
+F.1. Dane identyfikacyjne13)
+76. Identyfikator podatkowy NIP / numer PESEL(niepotrzebne skreślić)
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+77. Rodzaj podmiotu (zaznaczyć właściwy kwadrat):
+❑
+1. organ podatkowy
+78. Nazwa pełna * / Nazwisko, pierwsze imię **
+❑ 2. osoba sprawująca opiekę nad osobą, która nie może się podpisać
+79. Data urodzenia (dzień - miesiąc - rok) **5)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+80. Rodzaj dokumentu potwierdzającego tożsamość lub innego numeru identyfikacyjnego ** 5)
+81. Numer i seria dokumentu potwierdzającego tożsamość **5)
+82. Zagraniczny numer identyfikacyjny **5)
+83. Kraj wydania dokumentu potwierdzającego tożsamość lub nadania innego numeru identyfikacyjnego ** 5)
+84. Kod kraju wydania dokumentu potwierdzającego tożsamość lub nadania innego numeru identyfikacyjnego ** 5)
+F.2. Adres siedziby */ aktualny adres zamieszkania **13)
+85. Kraj
+86. Województwo
+87. Powiat
+88. Gmina
+89. Ulica
+90. Nr domu
+92. Miejscowość
+91. Nr lokalu
+93. Kod pocztowy
+F.3. Dane kontaktowe6), 13)
+94. Telefon
+95. E-mail
+PPO-1(4)
+3/4
+CRPO
+POLA JASNE WYPEŁNIA PODMIOT SKŁADAJĄCY PEŁNOMOCNICTWO. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM. Składanie w postaci elektronicznej
+F.4. Oświadczenie i podpis14)
+Zgłaszam pełnomocnictwo ogólne udzielone pełnomocnikowi wymienionemu w części C
+96. Nazwisko
+97. Pierwsze imię
+98. Stanowisko służbowe *
+99. Podpis
+100. Data zgłoszenia pełnomocnictwa (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+Objaśnienia
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+8)
+9)
+10)
+11)
+12)
+13)
+14)
+Wypełnia się w przypadku złożenia więcej niż jednego egzemplarza druku PPO-1 dla jednego pełnomocnictwa ogólnego, jeśli z przyczyn technicznych nie jest możliwe złożenie
+formularza PPO-1 na piśmie utrwalonym w postaci elektronicznej (art. 138d § 3 zdanie drugie ustawy).
+Na formularzu PPO-1 może być zgłoszone także dalsze pełnomocnictwo ogólne.
+Mocodawcą może być także osoba niebędąca stroną, wzywana na podstawie art. 155 § 1 ustawy do złożenia wyjaśnień lub przedłożenia dokumentów (art. 138a § 6 ustawy).
+Pełnomocnik / dalszy pełnomocnik będący adwokatem, radcą prawnym lub doradcą podatkowym zaznacza w poz. 4 kwadrat nr 2 albo 3 oraz odpowiednio kwadrat nr 4, 5 lub 6.
+Wypełnia się w przypadku nierezydenta nieposiadającego identyfikatora podatkowego (NIP lub numer PESEL).
+Wypełnienie nie jest obowiązkowe.
+W przypadku zgłoszenia na formularzu dalszego pełnomocnictwa należy wypełnić także części C.1-C.3. Pełnomocnikiem dalszym może być tylko adwokat, radca prawny i doradca
+podatkowy.
+Ustanawiając więcej niż jednego pełnomocnika o tym samym zakresie działania (więcej niż jednego pełnomocnika ogólnego) lub us tanawiając pełnomocnika ogólnego
+w przypadku, gdy dodatkowo ustanawiany jest pełnomocnik szczególny w tej samej sprawie, strona wskazuje organowi jednego z nich jako pełnomocnika do doręczeń
+(art. 138g ustawy). Wskazanie pełnomocnika do doręczeń następuje przez zaznaczenie kwadratu.
+Adres do doręczeń w kraju oznacza adres do doręczeń na terytorium Rzeczypospolitej Polskiej.
+Ustanowienie pełnomocnictwa ogólnego wywiera skutek od dnia wpływu do Centralnego Rejestru Pełnomocnictw Ogólnych (art. 138i § 1 ustawy). Niewypełnienie
+poz. 70 oznacza udzielenie pełnomocnictwa bezterminowo.
+Złożenie tego oświadczenia nie jest obowiązkowe. Oświadczenie składa się przez zaznaczenie kwadratu. Możliwość udzielenia dalszego pełnomocnictwa przysługuje tylko adwokatowi,
+radcy prawnemu i doradcy podatkowemu.
+Poz. 73 wypełnia się, gdy pełnomocnictwo ogólne jest udzielane przez osobę prawną lub jednostkę organizacyjną niemającą osobowości prawnej. W przypadku reprezentacji
+wieloosobowej (powyżej 3 osób) pozostałych uprawnionych do reprezentowania i ustanowienia pełnomocnika należy wymienić w dodatkowym formularzu PPO-1.
+Wypełnia się w przypadku, gdy pełnomocnictwo ogólne zgłasza wyłącznie osoba sprawująca opiekę nad osobą, która nie może się podpisać, albo organ podatkowy
+(art. 138d § 2, 6 i 8 ustawy).
+Wypełnia się w przypadku, gdy pełnomocnictwo ogólne zgłasza adwokat, radca prawny lub doradca podatkowy (art. 138d § 5 ustawy ), osoba sprawująca opiekę nad osobą, która nie
+może się podpisać, albo organ podatkowy (art. 138d § 2, 6 i 8 ustawy).
+PPO-1(4)
+4/4

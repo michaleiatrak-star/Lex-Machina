@@ -1,6 +1,6 @@
 {
   "name": "prawo-polskie-moduly-v1",
-  "version": "1.2",
+  "version": "1.3",
   "description": "Moduły prawa polskiego dla narzędzi wykonawczych (pakiet PL, część 2), czytane tylko kluczami JUR: z prawo-polskie-v2/JURYSDYKCJA.md. Nie odpowiada użytkownikowi samodzielnie.",
   "author": {
     "name": "Adrian Miłosz Kalinowski",

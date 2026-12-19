@@ -1,0 +1,375 @@
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+POLTAX
+1. Identyfikator podatkowy NIP podatnika
+2. Nr dokumentu
+3. Status
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+CIT/KW
+INFORMACJA O PRZYCHODACH, KOSZTACH, DOCHODZIE
+Z PRZEKSZTAŁCENIA ORAZ PODATKU NALEŻNYM W ZWIĄZKU
+Z WYBOREM OPODATKOWANIA RYCZAŁTEM OD DOCHODÓW SPÓŁEK
+4. Od (dzień - miesiąc - rok)
+5. Do (dzień - miesiąc - rok)
+6. Numer załącznika2)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+za rok podatkowy1)
+└────┴────┘
+Załącznik do zeznania CIT-8.
+Wypełniają podatnicy, którzy wybrali opodatkowanie ryczałtem od dochodów spółek, zwanym dalej „ryczałtem”.
+A. DANE IDENTYFIKACYJNE PODATNIKA3)
+7. Nazwa pełna
+B. DANE DODATKOWE
+(wypełniają podatnicy utworzeni w wyniku przekształcenia, których pierwszy rok podatkowy po przekształceniu jest jednocześnie pierwszym rokiem
+opodatkowania ryczałtem)
+8. Podatnik został utworzony w wyniku przekształcenia spółki (zaznaczyć właściwy kwadrat):
+❑ 1. tak
+❑ 2. nie
+9. Podatnik został utworzony z przekształcenia przedsiębiorcy będącego osobą fizyczną wykonującą we własnym imieniu działalność gospodarczą
+(zaznaczyć właściwy kwadrat):
+❑ 1. tak
+❑ 2. nie
+❑ 1. tak
+❑ 2. nie
+❑ 1. tak
+❑ 2. nie
+10. Podatnik został utworzony z przekształcenia spółki niebędącej osobą prawną (zaznaczyć właściwy kwadrat):
+11. Podatnik został utworzony w wyniku innych przekształceń niż wymienione w poz. 8-10 (zaznaczyć właściwy kwadrat):
+B.1. DANE OSOBY FIZYCZNEJ PROWADZĄCEJ DZIAŁALNOŚĆ GOSPODARCZĄ
+(wypełniają podatnicy, którzy w poz. 9 zaznaczyli kwadrat nr 1)
+13. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić)
+12. Imię i nazwisko
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+B.2. DANE DOTYCZĄCE SPÓŁKI NIEBĘDĄCEJ OSOBĄ PRAWNĄ ORAZ JEJ WSPÓLNIKÓW
+(wypełniają podatnicy, którzy w poz. 10 zaznaczyli kwadrat nr 1)
+14. Nazwa spółki
+15. Identyfikator podatkowy NIP spółki
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+B.2.1. DANE DOTYCZĄCE WSPÓLNIKA (1)
+(wypełniają podatnicy, którzy w poz. 10 zaznaczyli kwadrat nr 1)
+17. Identyfikator podatkowy NIP / numer PESEL wspólnika (niepotrzebne skreślić)
+16. Nazwa (imię i nazwisko) wspólnika
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+B.2.2. DANE DOTYCZĄCE WSPÓLNIKA (2)
+(wypełniają podatnicy, którzy w poz. 10 zaznaczyli kwadrat nr 1)
+17. Identyfikator podatkowy NIP / numer PESEL wspólnika (niepotrzebne skreślić)
+16. Nazwa (imię i nazwisko) wspólnika
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+B.2.3. DANE DOTYCZĄCE WSPÓLNIKA (3)
+(wypełniają podatnicy, którzy w poz. 10 zaznaczyli kwadrat nr 1)
+17. Identyfikator podatkowy NIP / numer PESEL wspólnika (niepotrzebne skreślić)
+16. Nazwa (imię i nazwisko) wspólnika
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+B.3. DANE DOTYCZĄCE PODMIOTÓW PRZEKSZTAŁCANYCH, INNYCH NIŻ WYKAZANE
+W CZĘŚCI B.1. I B.2.
+18. Forma przekształcenia (zaznaczyć właściwy kwadrat):
+❑ 1. podział
+❑ 2. łączenie
+19. Nazwa podmiotu przekształcanego (w tym wnoszącego wkład)
+❑ 3. wniesienie wkładu
+❑ 4. inne
+20. Identyfikator podatkowy NIP podmiotu przekształcanego (w tym
+wnoszącego wkład)
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+CIT/KW(4) 1/4
+POLTAX
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+C. PRZYCHODY, KOSZTY UZYSKANIA PRZYCHODÓW, DOCHÓD Z PRZEKSZTAŁCENIA
+ORAZ PODATEK NALEŻNY ZGODNIE Z ART. 7AA UST. 1 I 4 USTAWY
+(wypełniają podatnicy, którzy nie zostali utworzeni w wyniku przekształcenia spółki, oraz podatnicy, którzy w poz. 8 zaznaczyli kwadrat nr 1)4)
+C.1. PRZYCHODY
+Przychody
+z zysków kapitałowych
+Przychody uwzględnione, zgodnie z przepisami o rachunkowości, w wyniku
+21.
+finansowym netto podatnika za lata podatkowe poprzedzające pierwszy rok
+opodatkowania ryczałtem, jeżeli nie zostały zaliczone dotychczas do
+przychodów na podstawie art. 12 ust. 1 ustawy
+Koszty zaliczone do kosztów uzyskania przychodów na podstawie art. 15 ust. 1 23.
+ustawy w latach podatkowych poprzedzających pierwszy rok opodatkowania
+ryczałtem, jeżeli nie zostały uwzględnione dotychczas w wyniku finansowym
+netto podatnika zgodnie z przepisami o rachunkowości
+Razem przychody
+W poz. 25 należy wpisać sumę kwot z poz. 21 i 23. W poz. 26 należy wpisać sumę
+kwot z poz. 22 i 24.
+Przychody
+z innych źródeł przychodów
+22.
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+24.
+zł,
+gr
+25.
+26.
+zł,
+gr
+C.2. KOSZTY UZYSKANIA PRZYCHODÓW
+Koszty uzyskania przychodów
+z zysków kapitałowych
+Przychody zaliczone do przychodów na podstawie art. 12 ust. 1 ustawy
+w latach poprzedzających pierwszy rok opodatkowania ryczałtem, jeżeli nie
+zostały uwzględnione dotychczas w wyniku finansowym netto podatnika,
+zgodnie z przepisami o rachunkowości
+Koszty uwzględnione, zgodnie z przepisami o rachunkowości, w wyniku
+finansowym netto podatnika za lata podatkowe poprzedzające pierwszy rok
+opodatkowania ryczałtem, jeżeli nie zostały zaliczone dotychczas do kosztów
+uzyskania przychodów na podstawie art. 15 ust. 1 ustawy
+Razem koszty uzyskania przychodów
+W poz. 31 należy wpisać sumę kwot z poz. 27 i 29. W poz. 32 należy wpisać sumę
+kwot z poz. 28 i 30.
+Koszty uzyskania przychodów
+z innych źródeł przychodów
+27.
+28.
+zł,
+gr
+29.
+zł,
+gr
+zł,
+gr
+zł,
+gr
+30.
+zł,
+gr
+31.
+32.
+zł,
+gr
+C.3. DOCHÓD ORAZ PODATEK NALEŻNY
+Dochód
+z innych źródeł przychodów
+Dochód
+z zysków kapitałowych
+Dochód
+Od kwoty odpowiednio z poz. 25 lub 26 należy odjąć kwotę odpowiednio z poz. 31
+lub 32. Jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+Podatek należny5) (podaje się po zaokrągleniu do pełnych złotych)
+33.
+34.
+zł,
+zł,
+gr
+gr
+35.
+Podatek obliczony wg stawki, o której mowa w art. 19 ust. 1 pkt 1 ustawy, od sumy kwot z poz. 33 i 34.
+zł
+C.4. DOCHÓD Z PRZEKSZTAŁCENIA ORAZ PODATEK NALEŻNY
+Dochód z przekształcenia6)
+36.
+Podatek należny (podaje się po zaokrągleniu do pełnych złotych)
+37.
+zł,
+Podatek obliczony wg stawki, o której mowa w art. 19 ust. 1 pkt 1 ustawy.
+gr
+zł
+D. PRZYCHODY, KOSZTY UZYSKANIA PRZYCHODÓW, DOCHÓD Z PRZEKSZTAŁCENIA
+ORAZ PODATEK NALEŻNY ZGODNIE Z ART. 7AA UST. 8 I 9 USTAWY7)
+(wypełniają podatnicy, którzy w poz. 9, 10 lub 11 zaznaczyli kwadrat nr 1)
+D.1. PRZYCHODY
+Przychody uwzględnione, zgodnie z przepisami o rachunkowości, w wyniku finansowym netto
+podmiotu przekształcanego za lata poprzedzające pierwszy rok opodatkowania ryczałtem, jeżeli nie
+zostały zaliczone dotychczas do przychodów opodatkowanych podatkiem dochodowym na
+podstawie przepisów ustawy lub ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób
+fizycznych (Dz. U. z 2022 r. poz. 2647, z późn. zm.)
+Koszty zaliczone do kosztów uzyskania przychodów na podstawie przepisów ustawy lub ustawy
+z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych w latach podatkowych
+poprzedzających pierwszy rok opodatkowania ryczałtem, jeżeli nie zostały uwzględnione
+dotychczas w wyniku finansowym netto podmiotu przekształcanego zgodnie z przepisami
+o rachunkowości
+Razem przychody
+38.
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+39.
+40.
+Należy wpisać sumę kwot z poz. 38 i 39.
+D.2. KOSZTY UZYSKANIA PRZYCHODÓW
+Przychody zaliczone do przychodów na podstawie przepisów ustawy lub ustawy z dnia 26 lipca
+1991 r. o podatku dochodowym od osób fizycznych w latach poprzedzających pierwszy rok
+opodatkowania ryczałtem, jeżeli nie zostały uwzględnione dotychczas w wyniku finansowym netto
+podmiotu przekształcanego zgodnie z przepisami o rachunkowości
+Koszty uwzględnione, zgodnie z przepisami o rachunkowości, w wyniku finansowym netto
+podmiotu przekształcanego w latach poprzedzających pierwszy rok opodatkowania ryczałtem, jeżeli
+nie zostały zaliczone dotychczas do kosztów uzyskania przychodów na podstawie przepisów
+ustawy lub ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych
+CIT/KW(4) 2/4
+41.
+42.
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+POLTAX
+Razem koszty uzyskania przychodów
+43.
+Należy wpisać sumę kwot z poz. 41 i 42.
+zł,
+gr
+zł,
+gr
+D.3. DOCHÓD ORAZ PODATEK NALEŻNY
+Dochód
+44.
+Od kwoty z poz. 40 należy odjąć kwotę z poz. 43. Jeżeli różnica jest liczba ujemną, należy wpisać 0.
+Podatek należny5) (podaje się po zaokrągleniu do pełnych złotych)
+45.
+Podatek obliczony wg stawki, o której mowa w art. 19 ust. 1 pkt 1 ustawy.
+zł
+D.4. DOCHÓD Z PRZEKSZTAŁCENIA ORAZ PODATEK NALEŻNY
+Dochód z przekształcenia6)
+46.
+Podatek należny (podaje się po zaokrągleniu do pełnych złotych)
+47.
+zł,
+Podatek obliczony wg stawki, o której mowa w art. 19 ust. 1 pkt 1 ustawy.
+gr
+zł
+E. ROZLICZENIE NIEODLICZONEJ STRATY NA PODSTAWIE ART. 7 UST. 7 I 8 USTAWY8)
+E.1. ROZLICZENIE NIEODLICZONEJ STRATY Z ZYSKÓW KAPITAŁOWYCH
+Strata nieodliczona od dochodu z zysków
+kapitałowych w latach podatkowych
+poprzedzających pierwszy rok opodatkowania
+ryczałtem, do odliczenia na podstawie art. 7 ust. 7
+ustawy
+48.
+zł,
+Strata do odliczenia za pierwszy rok bezpośrednio Strata do odliczenia za drugi rok bezpośrednio
+poprzedzający pierwszy rok opodatkowania poprzedzający pierwszy rok opodatkowania
+ryczałtem (rok bieżący)
+ryczałtem
+49.
+50.
+zł,
+gr
+zł,
+gr
+gr
+E.2. ROZLICZENIE NIEODLICZONEJ STRATY Z INNYCH ŹRÓDEŁ PRZYCHODÓW
+Strata nieodliczona od dochodu z innych źródeł
+przychodów w latach podatkowych poprzedzających
+pierwszy rok opodatkowania ryczałtem, do
+odliczenia na podstawie art. 7 ust. 7 ustawy
+51.
+zł,
+Strata do odliczenia za pierwszy rok bezpośrednio Strata do odliczenia za drugi rok bezpośrednio
+poprzedzający pierwszy rok opodatkowania poprzedzający pierwszy rok opodatkowania
+ryczałtem (rok bieżący)
+ryczałtem
+52.
+gr
+53.
+zł,
+zł,
+gr
+gr
+F. INFORMACJE O ZAPŁACIE PODATKU NALEŻNEGO OD DOCHODU Z PRZEKSZTAŁCENIA9)
+F.1. PODATEK NALEŻNY OD DOCHODU Z PRZEKSZTAŁCENIA DO ZAPŁATY W TERMINIE
+ZŁOŻENIA ZEZNANIA
+Podatek należny, wykazany w poz. 37 lub 47, albo jego część, do zapłaty w terminie złożenia
+zeznania
+54.
+zł
+F.2. PODATEK NALEŻNY OD DOCHODU Z PRZEKSZTAŁCENIA PŁATNY W CZĘŚCIACH
+PO TERMINIE ZŁOŻENIA ZEZNANIA
+F.2.1. WYSOKOŚĆ ORAZ DATA ZAPŁATY CZĘŚCI PODATKU (1)
+Wysokość części podatku
+55.
+Data zapłaty
+56.
+zł
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+F.2.2. WYSOKOŚĆ ORAZ DATA ZAPŁATY CZĘŚCI PODATKU (2)
+Wysokość części podatku
+55.
+Data zapłaty
+56.
+zł
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+F.2.3. WYSOKOŚĆ ORAZ DATA ZAPŁATY CZĘŚCI PODATKU (3)
+Wysokość części podatku
+55.
+Data zapłaty
+56.
+zł
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+CIT/KW(4) 3/4
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+POLTAX
+G. DODATKOWE DANE I WYJAŚNIENIA MAJĄCE ZNACZENIE DLA ROZLICZENIA PODATKU10)
+57. Dodatkowe dane i wyjaśnienia
+Objaśnienia
+1)
+W przypadku podatników, o których mowa w art. 7aa ust. 8 ustawy, w poz. 4 i 5 należy wpisać dzień przekształcenia, który jest pierwszym dniem roku podatkowego
+podatnika.
+2)
+Należy podać kolejny numer załącznika CIT/KW.
+3)
+W przypadku przekształcenia spółki wypełnia spółka przekształcona, a w przypadku przekształcenia osoby fizycznej prowadzącej działalność gospodarczą i spółki
+nieposiadającej osobowości prawnej – spółka powstała po przekształceniu.
+4)
+Część C wypełniają zarówno podatnicy, którzy nie zostali utworzeni w wyniku przekształcenia spółki bezpośrednio przed wyborem opodatkowania ryczałtem i tym samym,
+ich pierwszy rok opodatkowania ryczałtem od dochodów spółek nie jest pierwszym rokiem po przekształceniu, jak i podatnicy, którzy zostali utworzeni w wyniku
+przekształcenia spółki, których pierwszy rok po przekształceniu jest pierwszym rokiem opodatkowania ryczałtem.
+5)
+Podatek należny od dochodu należy wykazać w części K zeznania CIT-8. Zapłata podatku następuje z końcem pierwszego miesiąca następującego po ostatnim roku
+opodatkowania ryczałtem, jeżeli podatnik stosował to opodatkowanie krócej niż cztery lata podatkowe. W przypadku opodatkowania ryczałtem w sposób nieprzerwany
+przez okres co najmniej czterech lat podatkowych, zobowiązanie podatkowe wygasa w całości - art. 7aa ust. 5 ustawy.
+6)
+Należy wpisać sumę nadwyżek poszczególnych składników majątku, ustalonych dla wyniku finansowego netto zgodnie z przepisami o rachunkowości, na dzień
+przekształcenia, ponad ich wartość podatkową, ustaloną na ten dzień.
+7)
+Wypełniają podatnicy utworzeni z przekształcenia w spółkę przedsiębiorcy będącego osobą fizyczną wykonującą we własnym imieniu działalność gospodarczą albo spółki
+niebędącej osobą prawną. Przy zaliczeniu przychodów i kosztów uwzględnia się przychody i koszty ustalone dla celów podatku dochodowego od osób fizycznych albo
+przychody i koszty rozliczane przez wspólników spółki niebędącej osobą prawną na podstawie art. 8 ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób
+fizycznych lub art. 5 ustawy. W przypadku gdy podmiot przekształcany nie prowadził ksiąg rachunkowych na podstawie przepisów o rachunkowości w poz. 38-47 należy
+wpisać „0”.
+8)
+Część E wypełniają podatnicy, którzy w latach podatkowych poprzedzających pierwszy rok opodatkowania ryczałtem ponieśli stratę ze źródła przychodów i nabyli prawo
+do jej odliczenia na podstawie art. 7 ust. 5 ustawy, ale pozostała nieodliczona część straty. Straty wykazane w poz. 48 i 51 powinny wynikać z części B.2 informacji
+CIT-8/O. Straty z poz. 49 i 52 należy przenieść do odpowiednich pozycji w części E.1. zeznania CIT-8. W przypadku odliczenia nieodliczonej straty na podstawie art. 7
+ust. 7 ustawy od dochodu za drugi rok podatkowy bezpośrednio poprzedzający pierwszy rok opodatkowania ryczałtem, podatnik wypełnia poz. 50 i 53 załącznika CIT/KW
+oraz składa korektę zeznania CIT-8. W przypadku utraty prawa do rozliczenia straty na podstawie art. 7 ust. 7 ustawy należy skorygować dokonane wcześniej odliczenia,
+poprzez złożenie korekty zeznania CIT-8 za lata podatkowe, w których dokonano tego odliczenia.
+9)
+Termin zapłaty podatku należnego od dochodu z przekształcenia nie może być dłuższy niż 2 lata, licząc od końca pierwszego roku opodatkowania ryczałtem.
+Podatek należny albo jego część do zapłaty w terminie złożenia zeznania podatnik wykazuje w części I zeznania CIT-8. Podatek należny płatny w częściach po terminie
+złożenia zeznania podatnik wykazuje w części K zeznania CIT-8.
+10)
+W
+części
+G
+podatnik
+CIT/KW(4) 4/4
+wykazuje
+wszelkie
+dane
+i
+wyjaśnienia
+istotne
+dla
+rozliczenia
+podatku
+w
+związku
+z
+wyborem
+opodatkowania
+ryczałtem.

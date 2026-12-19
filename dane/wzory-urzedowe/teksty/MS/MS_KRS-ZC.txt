@@ -1,0 +1,264 @@
+ZMIANA – WSPÓLNICY
+SPÓŁKI KOMANDYTOWEJ
+
+KRS-ZC
+CORS
+
+Zał cznik do wniosku o zmian danych
+w rejestrze przedsi biorców
+
+Centrum Ogólnopolskich Rejestrów S dowych
+
+Krajowy Rejestr
+S dowy
+
+DANE PODMIOTU (zgodne z podanymi we wniosku)
+Nazwa / firma
+
+Je li wspólników, których dane uległy zmianie, jest wi cej ni jeden, informacje o pozostałych nale y wpisa w kolejnych egzemplarzach
+zał cznika KRS-ZC.
+
+Cz
+
+I
+
+I.1
+
+DANE WSPÓLNIKA
+1.
+
+Wpis dotyczy:
+
+1)
+2)
+
+3)
+4)
+
+1.
+
+Wykre lenia jednego i wpisania nowego
+komandytariusza lub komplementariusza
+
+3.
+
+Wykre lenia komandytariusza lub
+komplementariusza
+
+2.
+
+Zmiany danych komandytariusza lub
+komplementariusza
+
+4.
+
+Wpisania nowego komandytariusza lub
+komplementariusza
+
+W przypadku zaznaczenia kwadratu 1 nale y w polach o numerach od 2 do 10 wpisa dane osoby wykre lanej, a w polach o numerach od
+11 do 32 dane nowej osoby.
+W przypadku zaznaczenia kwadratu 2 nale y w polach o numerach od 2 do 10 wpisa dane dotychczasowe identyfikuj ce osob , a w
+polach o numerach od 13 do 32 tylko te dane, które uległy zmianie, pozostałe pola przekre laj c. Przy czym:
+• je li zmiana dotyczy nazwiska dwuczłonowego, nale y wpisa oba jego człony,
+• w przypadku zmiany jednego z imion nale y wpisa oba imiona.
+W przypadku zaznaczenia kwadratu 3 nale y wypełni pola o numerach od 2 do 10, a pola o numerach od 11 do 32 przekre li .
+W przypadku zaznaczenia kwadratu 4 nale y wypełni pola o numerach od 11 do 32, a pola o numerach od 2 do 10 przekre li .
+
+Dane wspólnika, którego dotyczy zmiana lub wykre lenie
+2.
+
+Czy wspólnik jest komandytariuszem?
+
+3.
+
+Czy wspólnik jest osob fizyczn ?
+
+(Je li zaznaczono odpowied „TAK”, pola o numerach 9 i 10 nale y przekre li .)
+
+4. Nazwa / firma / nazwisko lub pierwszy człon nazwiska
+zło onego
+
+5.
+
+Drugi człon nazwiska zło onego
+
+6.
+
+Pierwsze imi
+
+7.
+
+Drugie imi
+
+8.
+
+Numer PESEL
+
+9.
+
+Numer KRS
+
+TAK
+
+NIE
+
+TAK
+
+NIE
+
+10. Numer identyfikacyjny REGON
+
+Dane nowego wspólnika lub nowe dane wspólnika w przypadku zmiany danych
+•
+•
+
+Je li wpis dotyczy osoby, której dane uległy zmianie, pola oznaczone numerami 11 i 12 nale y przekre li .
+W polach o numerach od 20 do 26 odpowied „BEZ ZMIAN” dotyczy wył cznie osoby, której dane ulegaj zmianie.
+
+11. Czy wspólnik jest komandytariuszem?
+
+(W przypadku zaznaczenia odpowiedzi „NIE” pola oznaczone numerami od 24 do 32 nale y
+przekre li .)
+
+12. Czy wspólnik jest osob fizyczn ?
+
+(Je li zaznaczono odpowied „TAK”, pola o numerach 18 i 19 nale y przekre li .)
+
+13. Nazwa / firma / nazwisko lub pierwszy człon nazwiska
+zło onego
+
+TAK
+
+NIE
+
+TAK
+
+NIE
+
+14. Drugi człon nazwiska zło onego
+
+KRS-ZC
+
+1/2
+
+15. Pierwsze imi
+
+16. Drugie imi
+
+17. Numer PESEL
+
+18. Numer KRS
+
+19. Numer identyfikacyjny REGON
+
+Informacje o wspólniku b d cym osob fizyczn
+20. Czy wspólnik pozostaje w zwi zku mał e skim?
+
+(Je li zaznaczono odpowied „NIE” w przypadku, gdy wpis dotyczy
+nowego wspólnika, pola o numerach 21 i 22 nale y przekre li .)
+
+21. Czy została zawarta mał e ska umowa maj tkowa?
+22. Czy powstała rozdzielno
+
+maj tkowa mi dzy mał onkami?
+
+23. Czy wspólnik ma ograniczon zdolno
+
+do czynno ci prawnych?
+
+TAK
+
+NIE
+
+BEZ ZMIAN
+
+TAK
+
+NIE
+
+BEZ ZMIAN
+
+TAK
+
+NIE
+
+BEZ ZMIAN
+
+TAK
+
+NIE
+
+BEZ ZMIAN
+
+Informacje dotycz ce wspólnika b d cego komandytariuszem
+
+(Je li wpis dotyczy nowego komandytariusza, pola o numerach 27 i 30 nale y przekre li , a pozostałe pola odpowiednio wypełni .)
+
+24. Wysoko
+
+sumy komandytowej
+
+25. Aktualna warto
+
+wkładu wspólnika okre lona w umowie
+
+26. Czy jest w tym wkład niepieni
+
+ny?
+
+27. Czy komandytariusz wniósł nowy wkład?
+
+(Je li zaznaczono odpowied „NIE”, pola o numerach 28 i 29 nale y przekre li .)
+
+28. Warto
+
+NIE
+
+BEZ ZMIAN
+TAK
+
+NIE
+
+TAK
+
+NIE
+
+TAK
+
+NIE
+
+TAK
+
+NIE
+
+wkładu wnoszonego
+
+29. Czy jest w tym wkład niepieni
+
+ny?
+
+30. Czy zwrócono komandytariuszowi wkład?
+
+(Je li zaznaczono odpowied „NIE”, pola o numerach 31 i 32 nale y przekre li .)
+
+31. Warto
+
+TAK
+
+wkładu zwracanego
+
+32. Czy jest to zwrot wkładu niepieni
+
+nego?
+
+Cz
+
+II
+
+II.1
+
+PODPISY OSÓB SKŁADAJ CYCH WNIOSEK
+
+KRS-ZC
+
+2/2

@@ -1,5 +1,6 @@
 # CHANGELOG — dr-10-zdrowie-farmacja-zywnosc-rolnictwo
 
+- 3.79 (2026-12-19): indeks WZORY-URZEDOWE.md: formularze urzędów (ZUS, KRUS, KAS, MS, biznes.gov.pl, e-Justice) jako spis kategorii z liczbą i odesłaniem do indeks-<URZĄD>.md w JUR:wzory-urzedowe
 - 3.78 (2026-12-19): WZORY-URZEDOWE.md dziedziny: wzory z rozporządzeń (rejestr JUR:wzory-urzedowe, ELI), czytane przez indeks prawa aplikacji z codzienną kontrolą zmian; odesłanie w SKILL.md
 - 3.77 (2026-12-18): W-6 z wyprzedzeniem: 2026/1618 od 2026-12-19 — USOZ art. 48 ust. 1b, 97 ust. 3 pkt 3e, 3k–3l; UZChZ art. 41 ust. 6 (sprawdzone w ELI); nagłówki 17 modułów, katalog t.j.; migawka zamknięta
 - 3.76 (2026-12-18): Nowelizacja 2026/1713 (USOZ i in.): nagłówki 13 modułów [OD 2026-12-31 / 2027-09-17 / 2027-12-17], OECR art. 47j–47r w mod-rzadkie-choroby, UML art. 10; W-6: 2026/1591 w mocy od 2026-12-17; migawka zamknięta

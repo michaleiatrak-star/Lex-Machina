@@ -1,0 +1,154 @@
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+1. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić) zainteresowanego będącego stroną postępowania wymienionego w części B wzoru wniosku ORD-WS1)
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+ORD-WS/B
+Załącznik do wniosku wspólnego
+o wydanie interpretacji indywidualnej
+2. Nr załącznika2)
+/
+└────┴────┘ └────┴────┘
+Załącznik do wniosku ORD-WS
+A. Dane zainteresowanego niebędącego stroną postępowania3)
+* dotyczy zainteresowanych będących osobami fizycznymi
+** dotyczy zainteresowanych niebędących osobami fizycznymi
+A.1. Dane identyfikacyjne zainteresowanego
+3. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić) zainteresowanego niebędącego stroną postępowania4)
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+4. Rodzaj zainteresowanego (zaznaczyć właściwy kwadrat):
+❑ 1. osoba fizyczna ❑ 2. osoba prawna ❑ 3. jednostka organizacyjna niemająca osobowości prawnej ❑ 4. podatkowa grupa kapitałowa
+❑ 5. inny
+5. Nazwisko, pierwsze imię* / Nazwa pełna**
+6. Numer i seria dokumentu stwierdzającego tożsamość*5), 6)
+7. Zagraniczny numer identyfikacyjny do celów podatkowych5), 6)
+8. Rodzaj dokumentu stwierdzającego tożsamość / nazwa numeru identyfikacyjnego do
+celów podatkowych5)
+9. Kraj wydania dokumentu stwierdzającego tożsamość / kraj nadania numeru
+identyfikacyjnego do celów podatkowych)5)
+10. Rodzaj rejestru, do którego wpisany jest zainteresowany (zaznaczyć właściwy kwadrat):**7)
+❑ 1. Krajowy Rejestr Sądowy (KRS)
+❑ 2. rejestr fundacji rodzinnych (RFR)
+❑ 3. inny
+11. Nazwa rejestru (wypełnić w przypadku zaznaczenia kwadratu nr 3 w poz. 10)**
+12. Numer we właściwym rejestrze wskazanym w poz. 10**7)
+A.2. Status zainteresowanego
+13. Status (zaznaczyć właściwy kwadrat):
+❑ 1. podatnik ❑ 2. płatnik ❑ 3. inkasent
+❑ 5. zamawiający w rozumieniu przepisów prawa zamówień publicznych
+❑ 7. zamawiający w rozumieniu przepisów o umowie koncesji na roboty
+budowlane lub usługi
+❑ 4. osoba trzecia w rozumieniu art. 110-117e ustawy – Ordynacja podatkowa
+❑ 6. podmiot publiczny w rozumieniu przepisów o partnerstwie
+publiczno-prywatnym
+❑ 8. inny
+A.3. Adres zamieszkania* / adres siedziby** zainteresowanego
+14. Kraj
+17. Gmina
+15. Województwo
+16. Powiat
+18. Ulica
+19. Nr domu
+21. Miejscowość
+20. Nr lokalu
+22. Kod pocztowy
+A.4. Adres do doręczeń zainteresowanego
+Poz. od 23 do 31 należy wypełnić tylko wówczas, gdy adres do doręczeń jest inny niż adres zamieszkania / adres siedziby.
+23. Kraj
+26. Gmina
+24. Województwo
+25. Powiat
+27. Ulica
+30. Miejscowość
+28. Nr domu
+29. Nr lokalu
+31. Kod pocztowy
+B. Organy podatkowe właściwe dla zainteresowanego niebędącego stroną postępowania ze względu na
+sprawę będącą przedmiotem interpretacji indywidualnej
+32. Nazwa i adres organu podatkowego lub organów podatkowych (Naczelnik Urzędu Skarbowego, Naczelnik Urzędu Celno-Skarbowego)
+ORD-WS/B(6)
+1/2
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+C. Pełnomocnicy i przedstawiciele zainteresowanego niebędącego stroną postępowania8)
+C.1. Informacja o pełnomocniku do doręczeń lub dane przedstawiciela9)
+Poz. od 33 do 39 należy wypełnić w celu wskazania pełnomocnika do doręczeń, o którym mowa w art. 138g Ordynacji podatkowej (jeżeli w tej sprawie ustanowiono
+więcej niż jednego pełnomocnika), lub jeżeli zainteresowany niebędący stroną postępowania działa przez przedstawiciela, o którym mowa w art. 145 Ordynacji
+podatkowej (np. opiekuna prawnego, kuratora).
+33. Pierwsze imię
+34. Nazwisko
+35. Identyfikator podatkowy NIP/numer PESEL (niepotrzebne skreślić) pełnomocnika do doręczeń lub przedstawiciela10)
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+36. Numer i seria dokumentu stwierdzającego tożsamość11)
+37. Zagraniczny numer identyfikacyjny11), 12)
+38. Rodzaj dokumentu stwierdzającego tożsamość / nazwa numeru identyfikacyjnego11)
+39. Kraj wydania dokumentu stwierdzającego tożsamość / kraj nadania numeru
+identyfikacyjnego11)
+C.2. Adres do doręczeń przedstawiciela
+Poz. od 40 do 48 należy wypełnić tylko wówczas, gdy zainteresowany działa przez przedstawiciela, o którym mowa w art. 145 Ordynacji podatkowej
+(np. opiekuna prawnego, kuratora).
+40. Kraj
+41. Województwo
+43. Gmina
+42. Powiat
+44. Ulica
+45. Nr domu
+47. Miejscowość
+46. Nr lokalu
+48. Kod pocztowy
+D. Oświadczenie13) i podpis zainteresowanego niebędącego stroną postępowania lub osoby przez niego
+upoważnionej14)
+Zgodnie z art. 233 § 1 w związku z § 6 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny, kto składa fałszywe oświadczenie mające służyć za dowód w postępowaniu
+sądowym lub w innym postępowaniu prowadzonym na podstawie ustawy, podlega karze pozbawienia wolności od 6 miesięcy do lat 8.
+Ja, niżej podpisany(-na), pouczony(-na) o odpowiedzialności karnej z art. 233 § 1 w związku z § 6 Kodeksu karnego za składanie fałszywych oświadczeń składam,
+zgodnie z art. 14b § 4 Ordynacji podatkowej, oświadczenie następującej treści:
+Oświadczam, że elementy stanu faktycznego objęte wnioskiem o wydanie interpretacji w dniu złożenia wniosku nie są przedmiotem toczącego się postępowania
+podatkowego, kontroli podatkowej, kontroli celno-skarbowej oraz że w tym zakresie sprawa nie została rozstrzygnięta co do jej istoty w decyzji lub postanowieniu
+organu podatkowego.
+49. Imię i nazwisko zainteresowanego lub osoby upoważnionej (osób upoważnionych)
+50. Podpis zainteresowanego lub osoby upoważnionej (osób upoważnionych)
+51. Data wypełnienia wniosku (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+Objaśnienia
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+8)
+9)
+10)
+11)
+12)
+13)
+14)
+W przypadku gdy zainteresowanym będącym stroną postępowania jest nierezydent nieposiadający identyfikatora podatkowego (NIP / numer PESEL)
+w poz. 1 podaje się numer i serię dokumentu stwierdzającego tożsamość lub zagraniczny numer identyfikacyjny tego zainteresowanego.
+Podaje się kolejny numer załącznika w ogólnej liczbie składanych załączników ORD-WS/B.
+Wydaną na podstawie wniosku interpretację lub postanowienie doręcza się podmiotowi wskazanemu jako strona. Pozostałym zainteresowanym doręcza się
+odpis interpretacji lub postanowienia (art. 14r § 3 Ordynacji podatkowej).
+Poz. 3 nie wypełnia się w przypadku, gdy zainteresowanym niebędącym stroną postępowania jest nierezydent nieposiadający identyfikatora podatkowego
+(NIP / numer PESEL).
+Poz. 6-9 wypełnia się w przypadku, gdy zainteresowanym niebędącym stroną postępowania jest nierezydent nieposiadający identyfikatora podatkowego (NIP / numer
+PESEL).
+Poz. 7 wypełnia się, jeżeli zainteresowany niebędący stroną postępowania posiada zagraniczny numer identyfikacyjny do celów podatkowych. W przypadku,
+gdy zainteresowany niebędący stroną postępowania nie posiada takiego numeru, wypełnia się poz. 6.
+Nie wypełnia się w przypadku, gdy zainteresowany niebędący stroną postępowania nie posiada numeru KRS, numeru RFR ani nie jest wpisany w innym
+rejestrze publicznym, z którego wynikałby sposób reprezentowania zainteresowanego niebędącego stroną postępowania.
+W przypadku gdy zainteresowany niebędący stroną postępowania ustanowił w sprawie pełnomocnika szczególnego (pełnomocników szczególnych),
+wymagane jest dostarczenie organowi oryginału lub notarialnie poświadczonego lub uwierzytelnionego przez adwokata, radcę prawnego lub doradcę
+podatkowego odpisu pełnomocnictwa szczególnego (pełnomocnictw szczególnych) spełniającego wymogi określone w dziale IV w rozdziale 3a Ordynacji
+podatkowej.
+W przypadku ustanowienia pełnomocnika do doręczeń zgodnie z art. 138f § 1 Ordynacji podatkowej, wymagane jest dostarczenie organowi oryginału lub
+notarialnie poświadczonego lub uwierzytelnionego przez adwokata, radcę prawnego lub doradcę podatkowego odpisu pełnomocnictwa do doręczeń
+spełniającego wymogi określone w dziale IV w rozdziale 3a Ordynacji podatkowej.
+Poz. 35 nie wypełnia się w przypadku, gdy pełnomocnikiem do doręczeń lub przedstawicielem zainteresowanego niebędącego stroną postępowania jest
+nierezydent nieposiadający identyfikatora podatkowego (NIP / numer PESEL).
+Poz. 36–39 wypełnia się w przypadku, gdy pełnomocnikiem do doręczęń lub przedstawicielem zainteresowanego niebędącego stroną postępowania jest
+nierezydent nieposiadający identyfikatora podatkowego (NIP / numer PESEL).
+Poz. 37 nie wypełnia się w przypadku podania numeru i serii dokumentu stwierdzającego tożsamość w poz. 36.
+Oświadczenie nie dotyczy zainteresowanego niebędącego stroną postępowania, o którym mowa w art. 14s § 1 Ordynacji podatkowej, jednak zainteresowany
+ten wypełnia poz. 49-51.
+Przez osobę upoważnioną rozumie się osobę pełnomocnika, przedstawiciela lub inną osobę umocowaną do reprezentowania zainteresowanego
+niebędącego stroną postępowania.
+ORD-WS/B(6)
+2/2

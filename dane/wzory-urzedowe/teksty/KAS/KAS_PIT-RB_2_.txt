@@ -1,0 +1,183 @@
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+POLTAX
+1. Identyfikator podatkowy NIP podatnika1)
+2. Nr dokumentu
+3. Status
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+PIT-RB/PIT-RBS2)
+INFORMACJA O KOSZTACH UZYSKANIA PRZYCHODÓW PONIESIONYCH
+NA ROBOTYZACJĘ
+4. Rok
+za rok podatkowy
+└────┴────┴────┴────┘
+Formularz przeznaczony dla podatników podatku dochodowego od osób fizycznych uzyskujących przychody z pozarolniczej działalności gospodarczej,
+ponoszących koszty uzyskania przychodów na robotyzację, zwane dalej „kosztami kwalifikowanymi”, które mogą być odliczone od podstawy obliczenia
+podatku.
+Podstawa prawna:
+Art. 52jb ust. 7 ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych (Dz. U. z 2022 r. poz. 2647, z późn. zm.),
+zwanej dalej „ustawą”.
+Termin składania:
+Od 15 lutego do 30 kwietnia roku następującego po roku podatkowym, z zastrzeżeniem art. 45 ust. 7 ustawy.
+Miejsce składania:
+Urząd, o którym mowa w art. 45 ustawy, zwany dalej „urzędem”.
+A. MIEJSCE I CEL SKŁADANIA INFORMACJI
+5. Urząd, do którego jest adresowana informacja
+6. Cel złożenia informacji
+❑ 1. złożenie informacji
+7. Rodzaj korekty (zaznaczyć właściwy kwadrat):
+❑ 2. korekta informacji
+❑ 1. korekta informacji, o której mowa w art. 81 Ordynacji podatkowej
+❑ 2. korekta informacji, o której mowa w art. 81b §1a Ordynacji podatkowej
+3)
+4)
+B. DANE IDENTYFIKACYJNE PODATNIKA I INNE INFORMACJE O PODATNIKU
+W przypadku przedsiębiorstwa w spadku wpisuje się nazwisko, pierwsze imię i datę urodzenia zmarłego przedsiębiorcy i nie wypełnia się
+poz. od 11 do 19.
+9. Pierwsze imię
+8. Nazwisko
+└────┴────┘-└────┴────┘-
+12. Województwo
+11. Kraj
+14. Gmina
+10. Data urodzenia (dzień - miesiąc - rok)
+13. Powiat
+└────┴────┴────┴────┘
+15. Ulica
+16. Nr domu
+18. Miejscowość
+17. Nr lokalu
+19. Kod pocztowy
+20. Wielkość podatnika w rozumieniu art. 7 ustawy z dnia 6 marca 2018 r. - Prawo przedsiębiorców (Dz. U. z 2023 r. poz. 221, z późn. zm.)
+(zaznaczyć właściwy kwadrat):
+❑1. mikro
+❑2. mały
+❑3. średni
+❑4. żaden z powyższych
+C. ODLICZENIE OD PODSTAWY OBLICZENIA PODATKU KOSZTÓW KWALIFIKOWANYCH
+C.1. KOSZTY KWALIFIKOWANE, O KTÓRYCH MOWA W ART. 52JB UST. 1 I 2 USTAWY
+(koszty kwalifikowane przypadające na podatnika)
+Koszty kwalifikowane dotyczące nabycia fabrycznie nowych robotów przemysłowych, o których mowa w art. 52jb 21.
+ust. 2 pkt 1 lit. a ustawy
+Koszty kwalifikowane dotyczące nabycia fabrycznie nowych maszyn i urządzeń peryferyjnych do robotów przemysłowych 22.
+funkcjonalnie z nimi związanych, o których mowa w art. 52jb ust. 2 pkt 1 lit. b ustawy
+Koszty kwalifikowane dotyczące nabycia fabrycznie nowych maszyn, urządzeń oraz innych rzeczy, funkcjonalnie związanych 23.
+z robotami przemysłowymi, służących zapewnieniu ergonomii oraz bezpieczeństwa pracy w odniesieniu do stanowisk pracy,
+gdzie zachodzi interakcja człowieka z robotem przemysłowym, o których mowa w art. 52jb ust. 2 pkt 1 lit. c ustawy
+Koszty kwalifikowane dotyczące nabycia fabrycznie nowych maszyn, urządzeń lub systemów służących do zdalnego 24.
+zarządzania, diagnozowania, monitorowania lub serwisowania robotów przemysłowych, o których mowa w art. 52jb ust. 2 pkt 1
+lit. d ustawy
+25.
+Koszty kwalifikowane dotyczące nabycia fabrycznie nowych urządzeń do interakcji pomiędzy człowiekiem
+a maszyną do robotów przemysłowych, o których mowa w art. 52jb ust. 2 pkt 1 lit. e ustawy
+26.
+Koszty kwalifikowane, o których mowa w art. 52jb ust. 2 pkt 2 ustawy, dotyczące kosztów nabycia wartości niematerialnych
+i prawnych, niezbędnych do poprawnego uruchomienia i przyjęcia do używania robotów przemysłowych oraz innych środków
+trwałych wymienionych w art. 52jb ust. 2 pkt 1 ustawy
+27.
+Koszty kwalifikowane dotyczące kosztów nabycia usług szkoleniowych dotyczących robotów przemysłowych oraz innych
+środków trwałych lub wartości niematerialnych i prawnych wymienionych w art. 52jb ust. 2 pkt 1 i 2 ustawy, o których mowa
+w art. 52jb ust. 2 pkt 3 ustawy
+28.
+Koszty kwalifikowane dotyczące opłat, o których mowa w art. 52jb ust. 2 pkt 4 ustawy
+Razem koszty kwalifikowane
+W poz. 29 należy wpisać sumę kwot z poz. 21-28.
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+29.
+PIT-RB/PIT-RBS
+(2)
+1/2
+POLTAX
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+C.2. ŁĄCZNE ODLICZENIA, NA PODSTAWIE ART. 52JB USTAWY
+Łączne koszty kwalifikowane podlegające odliczeniu w roku podatkowym na podstawie art. 52jb ust. 1 i 2 ustawy
+(50% kwoty z poz. 29)
+Koszty kwalifikowane nieodliczone w poprzednich latach podlegające odliczeniu w roku
+podatkowym na podstawie art. 52jb ust. 8 ustawy
+(obejmuje rodzaje kosztów wykazanych w poz. 21-28)
+31. Rok
+30.
+└────┴────┴────┴────┘
+33. Rok
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+38.
+└────┴────┴────┴────┘
+39. Rok
+zł,
+36.
+└────┴────┴────┴────┘
+37. Rok
+gr
+34.
+└────┴────┴────┴────┘
+35. Rok
+zł,
+32.
+40.
+└────┴────┴────┴────┘
+Koszty kwalifikowane do odliczenia w roku podatkowym na podstawie art. 52jb ustawy 5)
+41.
+Zwiększenie podstawy obliczenia podatku, o którym mowa w art. 52jb ust. 6 ustawy6)
+42.
+D. DANE DODATKOWE
+43. W roku podatkowym, za który jest składana informacja, podatnik zainstalował pierwszego robota przemysłowego w swojej działalności7)
+(zaznaczyć właściwy kwadrat):
+❑1. tak
+❑2. nie
+E. PODPIS PODATNIKA / OSOBY REPREZENTUJĄCEJ PODATNIKA
+44. Podpis podatnika
+45. Imię i nazwisko oraz podpis osoby uprawnionej do podpisania
+informacji w imieniu podatnika
+46. Imię i nazwisko oraz podpis zarządcy sukcesyjnego albo innej osoby uprawnionej do podpisania informacji w imieniu przedsiębiorstwa w spadku
+Objaśnienia
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+W przypadku przedsiębiorstwa w spadku należy wskazać identyfikator podatkowy NIP zmarłego przedsiębiorcy.
+Niepotrzebne skreślić. PIT-RB składa podatnik będący osobą fizyczną, PIT-RBS składa podatnik będący przedsiębiorstwem w spadku.
+Ilekroć jest mowa o Ordynacji podatkowej, oznacza to ustawę z dnia 29 sierpnia 1997 r. - Ordynacja podatkowa (Dz. U. z 2022 r. poz. 2651, z późn. zm.).
+Korekta składana w toku postępowania podatkowego w sprawie unikania opodatkowania. Korektę składa się wraz z uzasadnieniem przyczyn korekty.
+Koszty kwalifikowane do odliczenia w roku podatkowym stanowią sumę łącznych kosztów kwalifikowanych podlegających odliczeniu w roku podatkowym (poz. 30) oraz
+kosztów kwalifikowanych nieodliczonych w poprzednich latach podlegających odliczeniu w roku podatkowym (suma kwot z poz. 32, 34, 36, 38 oraz 40) i nie mogą
+przekraczać wysokości dochodu uzyskanego przez podatnika w danym roku podatkowym z pozarolniczej działalności gospodarczej.
+W przypadku gdy podatnik nie zbył środków trwałych lub wartości niematerialnych i prawnych wymienionych w art. 52jb ust. 2 pkt 1 i 2 ustawy przed końcem okresu ich
+amortyzacji, a w przypadku umowy leasingu, o którym mowa w art. 23f ustawy – przed końcem podstawowego okresu umowy leasingu, podatnik nie wypełnia poz. 42.
+Jeżeli w roku, za który jest składana informacja, podatnik zainstalował w prowadzonej przez siebie działalności gospodarczej pierwszego robota przemysłowego, zaznacza
+kwadrat przy odpowiedzi „tak”. Jeżeli jest to kolejny robot, zaznacza kwadrat przy odpowiedzi „nie”.
+PIT-RB/PIT-RBS
+(2)
+2/2
