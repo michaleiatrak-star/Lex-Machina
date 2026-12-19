@@ -125,7 +125,7 @@ bierz z plików, nie ze streszczenia rozmowy.
 
 Autor nie ocenia własnych twierdzeń. Ocenia je weryfikator bez kontekstu autora, zdanie po zdaniu, z akt.
 1. `rejestr_twierdzen.py lista PISMO --wyjscie lista.json` — zdania z flagami: ATRYBUCJA (kto, gdzie,
-   jakim czasownikiem), ORZECZENIE (wynik, czyj pogląd), INTENSYFIKATOR (słowo mocne lub absolutne),
+   jakim czasownikiem; także forma rzeczownikowa „Zastrzeżenie, że…”, F-246), ORZECZENIE (wynik, czyj pogląd), INTENSYFIKATOR (słowo mocne lub absolutne),
    MILCZENIE (art. 229–230 k.p.c.: niezaprzeczenie ≠ przyznanie), FORMA_PRAWNA (nazwa instytucji
    zgodna z przepisem), OCENA_SKUTKU, BEZ_DOWODU (zdarzenie z datą bez dowodu; art. 126 § 1 pkt 5 k.p.c.).
 2. Weryfikator niezależny (świeży agent bez kontekstu autora; partie ≤ 25 zdań) dostaje

@@ -1,6 +1,6 @@
 f1306e7d29cbbac14d14f7a3c096c646d340ab41c8bae37f1250c6c3916e5978  ./PORTABILITY-MANIFEST.md
 2cf33abe59a4fc8cfb7ca289790b86a818eaf6c885379d4ef2fa5c63d749ac3b  ./README.md
-69cf432fb6e2b343c4a74be5ca61ab7b4c12e8056b2c3ab3cf0a90f5ffa3865a  ./SKILL.md
+83716172a5b31ef39f413949e9794c88bd11bfb706ca6653998feeae77a14ee4  ./SKILL.md
 6ab72bd687f07b8de1615a237b2c3813b4375c88775ae09e9c16136a424cb68b  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
 4e1fb6c25693e16536b9397c060ecfb476328c75513dd15b7b77732009c02e52  ./modules/MOD-DESCRIPTION.md
@@ -10,7 +10,7 @@ f06c3969a5625a2560967736e6ff8646e822d6af40573c4a77910816f281cf7d  ./modules/MOD-
 1e9a008f510d7c111cf383cc8d189de424c03d1b319d7261dbf05001aeabd803  ./modules/MOD-WSTAWKI.md
 510700028fb369d18d05847ae7eca4ec6a68397463b18af297e742ce956df217  ./references/ALIASY-NAZW-AKTOW.md
 8a69f6dd59b87d0c7f03073108b7d14db9cf6d98eb6367ff8488534f0a614fba  ./references/AUDIT-JOURNAL.md
-376cda8826a98c70d4db58bab2e24b6794bda1be054fd10d411e4afa68423e5e  ./references/CHANGELOG.md
+78eef82136bd0e4131e041091b8d45016ab4e1a3d65648bbcb8c4dcf16cac98f  ./references/CHANGELOG.md
 0e60cb3dbaa1f71bd982bd1daa349f0e498fb27af271c450dc10d836a9fd3a69  ./references/CHECKLIST-DEDUP.md
 07e3147e3888c7e81ff3f7ca82de4434653787ce1ff03f5be03f05736c86fcf0  ./references/COWORK-HARMONOGRAM-NATYWNY.md
 66e497bbb2a82803bd65a4c78172c48c795c3d6b1d6d852983a7bd96b92339fb  ./references/F-108-lista-MS-egzamin-2026.md
@@ -49,7 +49,7 @@ a635f6f6cdecc31fdb58376527afa41d34835af01fa98fb9c24f0d57526df2c2  ./references/m
 90f0dfcad8e7e19caddd9f53c6313f76445f420ba12f11a6f16ee1283c7932c6  ./references/migracja-jurysdykcji/E4-shared-zrodla.tsv
 f30ce6b250bf6ce55198838a2dc6bafea866c50c101b563f0458c3fea229c11f  ./references/migracja-jurysdykcji/E4-umowy-a.tsv
 de24beb67a28a296cf99806812ca8e7a8ef474bc65cd160e2194394fa80ab953  ./references/migracja-jurysdykcji/E4-umowy-b.tsv
-171ee10bc726007b8b8c66a1bfe0bc97032a7eb5b2126f25a425914ae721e5a7  ./references/migracja-jurysdykcji/PLAN-I-MAPA.md
+d7aafe0f987ebce314a92ce031a4e1685f4778c389e5897752231ac7821c8974  ./references/migracja-jurysdykcji/PLAN-I-MAPA.md
 aaf41a327d52af06d7bdf33cbf50817b265e5ab81c25d7e689be83ec75994f6f  ./references/plan_akty_spoza_map.csv
 7147ef4f4a18fcd57e4bb76665d9190511c4310a91ac4ce0be174410dbcab2c8  ./references/raporty-pokrycia-2026-08-13/00-indeks-raportow-pokrycia.md
 aac20dec6dd5149fb789dc4830ed599371bfa00fa65a8702665a280505dcacef  ./references/raporty-pokrycia-2026-08-13/raport-pokrycia-KKW.md

@@ -1,5 +1,6 @@
 # CHANGELOG — audyt-systemu-v4
 
+- 6.292 (2026-12-19): F-246 MOD-PEER-REVIEW 2.1.0: trzecia rola przeciwnik-procesowy (pełnomocnik drugiej strony; PP-1 rejestr atrybucji, PP-2..PP-6); reguła R-8 - twierdzenie przypisane przeciwnikowi bez źródła w jego pismach = KRYTYCZNA; rejestr_twierdzen.py: flaga ATRYBUCJA łapie formy rzeczownikowe (Zastrzeżenie, że / stanowisko, iż), test
 - 6.291 (2026-12-19): F-245 MOD-PEER-REVIEW 2.0.0: recenzent-niezalezny zastąpiony dwiema izolowanymi rolami - sedzia-referent (organ i procedura właściwe dla sprawy, SR-1..SR-7) i red-team-strony (pre-mortem Klein 2007, steelman, RT-1..RT-6); reguły R-1..R-7 z testu na sprawie pracy; PEER-APPLY PA-6, PA-7
 - 6.290 (2026-12-18): check_nowelizacje: wpis „RRRR/poz od DATA” (W-6, także z wyprzedzeniem) uznawany za ujęty — bez BEZ_ZNACZNIKA i WESZLA_PO_PRZEGLADZIE; moduł „**Akt:** brak — moduł metodyczny” pomijany w BRAK_NAGLOWKA_TJ; METODYKA W-6 uzupełniona
 - 6.289 (2026-12-18): mapa_dzu: 2026/1609 (UCzP), 2026/1705 (t.j. UAnt, 2025/499 → PREV); ALIASY: UAnt 2026/1705

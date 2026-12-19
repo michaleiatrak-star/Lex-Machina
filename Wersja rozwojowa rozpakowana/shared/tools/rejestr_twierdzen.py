@@ -258,8 +258,12 @@ _PODMIOT = (r"(pozwan\w*|powod\w*|powód|pełnomocni\w*|sąd\w*|prokurat\w*|rzec
 _RAPORT = (r"(oświadcz\w*|przyzna\w*|przyznał\w*|zaprzecz\w*|poda\w*|podał\w*|wskaz\w*|twierdz\w*|stwierdz\w*|uzna\w*"
            r"|uznał\w*|odnotow\w*|przytocz\w*|potwierdz\w*|zrezygnow\w*|kwestionu\w*|zarzuc\w*|zleci\w*|zlecił\w*"
            r"|odni[oe]s\w*|odniósł|ujawni\w*|wymieni\w*|powołuj\w*|powołał\w*|zapowiad\w*|żąda\w*|sporządzi\w*|działa\w*)")
+# F-246: przypisanie stanowiska w formie rzeczownikowej („Zastrzeżenie, że…”, „stanowisko, iż…”) — bez czasownika
+# z _RAPORT; takie zdanie z nieistniejącym twierdzeniem przeciwnika przeszło wcześniej bez flagi.
+_ATRYB_NOM = (r"\b(zastrzeżeni\w*|stanowisk\w*|twierdzeni\w*|argument\w*|zarzut\w*|tez[aęy]|zapewnieni\w*"
+              r"|oświadczeni\w*|deklaracj\w*|przyznani\w*|wywód|wywod\w*|obron\w*)\b,?\s+(że|iż|jakoby)\b")
 FLAGI = {
-    "ATRYBUCJA": (re.compile(rf"\b{_PODMIOT}\b.{{0,80}}\b{_RAPORT}\b|\b{_RAPORT}\b.{{0,40}}\b{_PODMIOT}\b", re.I),
+    "ATRYBUCJA": (re.compile(rf"\b{_PODMIOT}\b.{{0,80}}\b{_RAPORT}\b|\b{_RAPORT}\b.{{0,40}}\b{_PODMIOT}\b|{_ATRYB_NOM}", re.I),
                   "Kto to powiedział lub zrobił, gdzie (karta, strona) i czy źródło mówi dokładnie to, ten podmiot, "
                   "tym czasownikiem (przyznał / nie zaprzeczył / twierdzi / zlecił)?"),
     "ORZECZENIE": (re.compile(r"(\b[IVXL]{1,5}\s+[A-Z][A-Za-z]{0,5}\s+\d+/\d{2}|[A-Z]\.[IVX]+\.\s*\d+/\d{2}|\bwyrok\w*"
