@@ -169,6 +169,12 @@ class Weryfikacja(Baza):
         self.assertEqual(rt.main(["lista", pismo, "--wyjscie", out]), 0)
         return out, json.loads(Path(out).read_text(encoding="utf-8"))
 
+    def test_atrybucja_rzeczownikowa(self):
+        # F-246: twierdzenie przypisane stronie bez czasownika („Zastrzeżenie, że…”) musi trafić na listę RT-9.
+        self.assertIn("ATRYBUCJA", rt.flagi_zdania("Zastrzeżenie, że pełnomocnik nie odpowiada za informacje od klienta, nie obejmuje lit. b."))
+        self.assertIn("ATRYBUCJA", rt.flagi_zdania("Argument, iż termin był standardowy, jest chybiony."))
+        self.assertNotIn("ATRYBUCJA", rt.flagi_zdania("Lit. b i c dotyczą treści prawa, a nie faktów."))
+
     def werdykty(self, pismo, lista, w):
         wp = self.plik("w.json", json.dumps(w, ensure_ascii=False))
         return rt.main(["werdykty", pismo, "--lista", lista, "--werdykty", wp, "--zrodla", str(self.d / "zrodla")])

@@ -1,5 +1,6 @@
 # CHANGELOG — pisma-procesowe-v3
 
+- 5.65 (2026-12-19): F-246 MOD-PEER-REVIEW 2.1.0: trzecia rola przeciwnik-procesowy (pełnomocnik drugiej strony; PP-1 rejestr atrybucji, PP-2..PP-6); reguła R-8 - twierdzenie przypisane przeciwnikowi bez źródła w jego pismach = KRYTYCZNA; rejestr_twierdzen.py: flaga ATRYBUCJA łapie formy rzeczownikowe (Zastrzeżenie, że / stanowisko, iż), test
 - 5.64 (2026-12-19): F-245 MOD-PEER-REVIEW 2.0.0: recenzent-niezalezny zastąpiony dwiema izolowanymi rolami - sedzia-referent (organ i procedura właściwe dla sprawy, SR-1..SR-7) i red-team-strony (pre-mortem Klein 2007, steelman, RT-1..RT-6); reguły R-1..R-7 z testu na sprawie pracy; PEER-APPLY PA-6, PA-7
 - 5.63 (2026-12-18): F-244: RT-9 weryfikacja rozlozona twierdzen ryzykownych (rejestr_twierdzen.py lista/werdykty, kontrola dowodu weryfikatora w aktach, aktualnosc werdyktow); inicjaly nie dziela zdan; pomiar na historii pisma i czystej probie
 - 5.62 (2026-12-18): F-243: MOD-REJESTR-TWIERDZEN RT-0..RT-8 i narzedzie rejestr_twierdzen.py (cytaty, regresja wersji, przyznania w sprawach rownoleglych, pochodzenie faktow, role); karta orzeczenia, wiersz RT w ST-FINAL, recenzja kazdej wersji

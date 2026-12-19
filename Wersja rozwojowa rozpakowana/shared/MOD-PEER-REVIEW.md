@@ -1,7 +1,7 @@
 # MOD-PEER-REVIEW — weryfikacja krzyżowa pisma przed złożeniem
 
-> Wersja: 2.0.0 (2026-12-19, F-245: dwie izolowane role — sędzia referent właściwy dla sprawy i red team strony;
-> reguły R-1…R-7) | Typ: moduł jakości | shared/
+> Wersja: 2.1.0 (2026-12-19, F-246: trzecia rola — przeciwnik procesowy; reguła R-8 o przypisywaniu twierdzeń
+> przeciwnikowi; F-245: sędzia referent właściwy dla sprawy i red team strony) | Typ: moduł jakości | shared/
 > Wywoływany z: pisma-procesowe-v3 (W3, krok W3.7 — po HYBRID-VALIDATION)
 > Opcjonalny: TAK — aktywuj gdy pismo ma status GOTOWE DO ZŁOŻENIA i dotyczy
 >             sprawy o wartości powyżej progu istotności lub wysokiego ryzyka
@@ -14,9 +14,11 @@
 
 ## 1. Cel
 
-Dwa niezależne przeglądy gotowego pisma, każdy w osobnym kontekście:
+Trzy niezależne przeglądy gotowego pisma, każdy w osobnym kontekście:
 - **sędzia referent** (§3.1) — organ, który rozstrzyga na podstawie pisma, dobrany do tej sprawy;
-- **red team strony** (§3.2) — zespół strony, który zakłada przegraną i szuka jej przyczyn.
+- **red team strony** (§3.2) — zespół strony, który zakłada przegraną i szuka jej przyczyn;
+- **przeciwnik procesowy** (§3.3) — pełnomocnik drugiej strony, który szuka każdej nieprawdy w piśmie,
+  zaczynając od twierdzeń przypisanych jego klientom (R-8).
 
 Niezależność to izolacja techniczna, nie polecenie „bądź bezstronny” (LEGAL GAUNTLET v3, II.4): nowy kontekst,
 brak historii autora, na wejściu tylko pismo (bez CZĘŚCI ROBOCZEJ), wcześniejsze pisma strony, akta i lista
@@ -24,17 +26,17 @@ powołań zweryfikowanych. Trzy tryby:
 
 | Środowisko | Jak | Izolacja |
 |---|---|---|
-| Claude Code | subagenci `shared:sedzia-referent` i `shared:red-team-strony` (`shared/agents/`), uruchamiani równolegle | BLIND |
-| Aplikacja Lex Machina (modele w chmurze, sprawa z aktami) | narzędzie `independent_review`: dwa osobne wywołania modelu (sędzia, red team) bez historii; akta czyta aplikacja (każdy dokument, także materiał przeciwnika); test znacznika autora | BLIND albo NON_BLIND (wynik narzędzia) |
-| Pozostałe (claude.ai, API, Codex, model lokalny) | obie role kolejno w tym samym kontekście co autor | NON_BLIND |
+| Claude Code | subagenci `shared:sedzia-referent`, `shared:red-team-strony` i `shared:przeciwnik-procesowy` (`shared/agents/`), uruchamiani równolegle | BLIND |
+| Aplikacja Lex Machina (modele w chmurze, sprawa z aktami) | narzędzie `independent_review`: trzy osobne wywołania modelu (sędzia, red team, przeciwnik) bez historii; akta czyta aplikacja (każdy dokument, także materiał przeciwnika); test znacznika autora | BLIND albo NON_BLIND (wynik narzędzia) |
+| Pozostałe (claude.ai, API, Codex, model lokalny) | role kolejno w tym samym kontekście co autor | NON_BLIND |
 
 **NON_BLIND** = wewnętrzny przegląd, nie niezależna ocena. Napisz to w raporcie wprost. Do żadnej roli nie
 przekazuj: własnych ocen, listy mocnych tez, wyników wcześniejszego przeglądu ani oczekiwanego werdyktu.
 Red team dostaje dodatkowo wiążące decyzje użytkownika i limit stron (to decyzje, nie rozumowanie autora);
-sędzia ich nie dostaje. Druga runda = nowe wywołanie (nowy subagent / nowe `independent_review`),
+sędzia i przeciwnik ich nie dostają. Druga runda = nowe wywołanie (nowy subagent / nowe `independent_review`),
 nigdy pytanie w starej sesji; najwyżej 2 rundy i tylko po materialnej zmianie pisma.
 
-Wejście obu ról:
+Wejście wszystkich ról:
 1. pismo do przeglądu;
 2. WSZYSTKIE wcześniejsze pisma tej samej strony w sprawie (R-1);
 3. akta, także pisma i dowody przeciwnika, ze skanami;
@@ -51,7 +53,7 @@ AKTYWUJ MOD-PEER-REVIEW gdy WSZYSTKIE są prawdą:
     - wartość przedmiotu sporu > 50 000 zł, LUB
     - pismo zawiera ≥3 żądania, LUB
     - pismo jest apelacją / zażaleniem do SN/SA, LUB
-    - użytkownik wpisał "peer review" / "sprawdź jeszcze raz" / "adwokat diabła" / "sędzia" / "red team"
+    - użytkownik wpisał "peer review" / "sprawdź jeszcze raz" / "adwokat diabła" / "sędzia" / "red team" / "przeciwnik"
 
 NIE AKTYWUJ gdy:
   - pisma-proste-v2 (pisma jednotemowe — peer review nadmiarowy)
@@ -103,7 +105,23 @@ RT-6 Interes strony i spójność: żądania z W1, czego strona nie chce ujawnia
      pismami i zeznaniami, oś pisma w trzech zdaniach, przyznania niekorzystne (także ukryte), zdania, które
      wyrwane z kontekstu szkodzą, cytaty zarzutów przeciwnika zamiast ich ucięcia (MOD-ATAK-NA-SWIADKA SW-CYT).
 
-### 3.3 Reguły wspólne R-1…R-7 (F-245)
+### 3.3 Przeciwnik procesowy (`shared:przeciwnik-procesowy`)
+
+Profesjonalny pełnomocnik drugiej strony, który chce wygrać — nie bezstronny recenzent. Red team pyta „dlaczego
+przegramy”; przeciwnik robi to, co naprawdę zrobi druga strona: sprawdza każde słowo przypisane swoim klientom.
+
+PP-1 Rejestr atrybucji (R-8): KAŻDE zdanie przypisujące przeciwnikowi lub jego pełnomocnikowi stanowisko,
+     zastrzeżenie, oświadczenie, przyznanie, milczenie albo działanie — także rzeczownikowo („Zastrzeżenie, że…”).
+     Tabela | zdanie | źródło (plik, karta, cytat) | OCR/skan | ZGODNE / NADINTERPRETACJA / BRAK ŹRÓDŁA |.
+     BRAK ŹRÓDŁA = KRYTYCZNA.
+PP-2 Fakty, daty, kwoty, karty i cytaty z akt porównane ze źródłem.
+PP-3 Wnioski procesowe przeciwnika: zwrot lub odrzucenie pisma, pominięcie dowodów, zaprzeczenia
+     (art. 229–230 k.p.c. albo odpowiednik procedury).
+PP-4 Szkic odpowiedzi: 5–8 akapitów z cytatami z akt.
+PP-5 Czego przeciwnik nie odeprze (3–5 punktów z cytatem).
+PP-6 Odbiór autora i jak przeciwnik go wykorzysta.
+
+### 3.4 Reguły wspólne R-1…R-8 (F-245, F-246)
 
 Każda reguła odpowiada błędowi zmierzonemu w teście na rzeczywistej sprawie z zakresu prawa pracy (dwie rundy recenzji):
 
@@ -116,6 +134,7 @@ Każda reguła odpowiada błędowi zmierzonemu w teście na rzeczywistej sprawie
 | R-5 | Propozycja skrócenia lub usunięcia musi wskazać funkcję fragmentu i stratę. Dosłowny cytat przeciwnika użyty do wykazania różnicy miar lub sprzeczności to dowód, nie emocje. | Zalecenie usunięcia zestawienia z pismem przeciwnika jako „emocjonalnego”; skrót, który usunął z niego kluczowy cytat. |
 | R-6 | Sędzia ocenia według reguł organu z SR-1, nie ogólnego „sądu”. | Ogólna rola sądu nie widziała przepisów szczególnych dla sprawy pracy. |
 | R-7 | Decyzje użytkownika przekazane red teamowi są wiążące; wskazuje się tylko, jak je zabezpieczyć. | Recenzenci wracali do decyzji, które użytkownik już podjął. |
+| R-8 | Każde zdanie przypisujące przeciwnikowi stanowisko, zastrzeżenie, oświadczenie, przyznanie, milczenie lub działanie — także w formie rzeczownikowej — sprawdza się w jego pismach (skan przy braku w OCR). Brak źródła = KRYTYCZNA. Mechanicznie: flaga ATRYBUCJA w `rejestr_twierdzen.py lista` (RT-9) łapie też formy rzeczownikowe. | W piśmie pozostało zdanie „Zastrzeżenie, że pełnomocnik nie odpowiada za informacje uzyskane od klienta…”, którego przeciwnik nigdy nie napisał; flaga ATRYBUCJA szukała tylko czasowników, a dwie rundy recenzentów go nie sprawdziły. |
 
 ---
 
@@ -145,12 +164,20 @@ RED TEAM STRONY
   Interes strony i spójność: [oś w 3 zdaniach; przyznania; ujawnienia]
   Werdykt red teamu: PEER-OK / PEER-UWAGI / PEER-STOP
 
+PRZECIWNIK PROCESOWY — profil: [organ, procedura]
+  Rejestr atrybucji (PP-1): | zdanie | źródło | OCR/skan | ZGODNE / NADINTERPRETACJA / BRAK ŹRÓDŁA |
+  Fakty i cytaty (PP-2): [rozbieżności ze źródłem]
+  Wnioski przeciwnika (PP-3) i szkic odpowiedzi (PP-4)
+  Czego nie odeprze (PP-5); odbiór autora (PP-6)
+  Werdykt przeciwnika: PEER-OK / PEER-UWAGI / PEER-STOP
+
 ═══════════════════════════════════════════════════════════
-WYNIK PEER REVIEW (gorszy z dwóch werdyktów):
+WYNIK PEER REVIEW (najgorszy z trzech werdyktów):
   ✅ PEER-OK    — pismo gotowe bez zastrzeżeń
   ⚠️ PEER-UWAGI — pismo gotowe, uwagi do rozważenia przed złożeniem
   🔴 PEER-STOP  — pismo wymaga korekty przed złożeniem (wada KRYTYCZNA, zwrot
-                  lub odrzucenie u sędziego, przyczyna przegranej oceniona NIE)
+                  lub odrzucenie u sędziego, przyczyna przegranej oceniona NIE,
+                  atrybucja BRAK ŹRÓDŁA u przeciwnika)
 ═══════════════════════════════════════════════════════════
 ```
 
@@ -165,7 +192,7 @@ W3.6 Pismo finalne
   ↓
 W3.7 MOD-PEER-REVIEW (gdy warunek aktywacji spełniony)
   view shared/MOD-PEER-REVIEW.md
-  → Uruchom obie role (§3.1, §3.2) z wejściem z §1
+  → Uruchom trzy role (§3.1, §3.2, §3.3) z wejściem z §1
   → Wyświetl RAPORT MOD-PEER-REVIEW
   → Wynik PEER-OK lub PEER-UWAGI → generuj .docx
   → Wynik PEER-STOP → powróć do W2 z listą korekt

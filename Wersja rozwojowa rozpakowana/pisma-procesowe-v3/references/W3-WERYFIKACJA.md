@@ -294,12 +294,13 @@ Aktywuj gdy CHOĆBY JEDNO jest prawdą:
   □ użytkownik użył zwrotu "peer review" / "adwokat diabła" / "sprawdź jeszcze raz"
 
 Jeśli aktywny:
-W Claude Code: dwa subagenty RÓWNOLEGLE — shared:sedzia-referent (sędzia właściwy dla tej
-  sprawy, profil SR-1) i shared:red-team-strony (pre-mortem). Każdy dostaje WYŁĄCZNIE: ścieżkę
+W Claude Code: trzy subagenty RÓWNOLEGLE — shared:sedzia-referent (sędzia właściwy dla tej
+  sprawy, profil SR-1), shared:red-team-strony (pre-mortem) i shared:przeciwnik-procesowy
+  (pełnomocnik drugiej strony; rejestr atrybucji R-8). Każdy dostaje WYŁĄCZNIE: ścieżkę
   pisma, ścieżki WSZYSTKICH wcześniejszych pism tej strony, ścieżki akt (ze skanami) i listę powołań
   zweryfikowanych w W3.1/W3.2 — bez rozumowania autora, bez list W2/W3, bez raportu W3 (zgł. #110).
   Red team dostaje dodatkowo wiążące decyzje użytkownika i limit stron. Izolacja: BLIND.
-  Reguły R-1…R-7 (F-245) są w MOD-PEER-REVIEW §3.3.
+  Reguły R-1…R-8 (F-245, F-246) są w MOD-PEER-REVIEW §3.4.
 ⛔ Uwagi wprowadzaj wg MOD-PEER-REVIEW §6 PEER-APPLY (PA-1…PA-7, F-240, F-245):
   przed usunięciem twierdzenia — odczyt źródła we wszystkich protokołach, kierunek wobec
   dosłownej tezy, zgoda użytkownika dla treści przez niego wskazanej, tabela decyzji dla
@@ -307,13 +308,13 @@ W Claude Code: dwa subagenty RÓWNOLEGLE — shared:sedzia-referent (sędzia wł
 W aplikacji Lex Machina (narzędzie independent_review dostępne): wywołaj je z samym tekstem
   pisma (bez CZĘŚCI ROBOCZEJ, bez ocen i listy mocnych tez); akta dobiera aplikacja; opcjonalnie
   lista zweryfikowanych powołań i decyzje użytkownika (tylko dla red teamu). Narzędzie wywołuje
-  sędziego i red team osobno; zapisz izolację z wyniku (BLIND / NON_BLIND).
-Gdzie indziej albo bez subagentów i narzędzia: obie role kolejno, izolacja NON_BLIND —
+  sędziego, red team i przeciwnika osobno; zapisz izolację z wyniku (BLIND / NON_BLIND).
+Gdzie indziej albo bez subagentów i narzędzia: trzy role kolejno, izolacja NON_BLIND —
   w raporcie „przegląd własny, nie niezależna ocena” (MOD-PEER-REVIEW §1).
 view shared/MOD-PEER-REVIEW.md
 
-Dwie role: sędzia referent właściwy dla sprawy (§3.1) i red team strony (§3.2).
-Wynik: gorszy z dwóch werdyktów — PEER-OK / PEER-UWAGI / PEER-STOP.
+Trzy role: sędzia referent właściwy dla sprawy (§3.1), red team strony (§3.2) i przeciwnik procesowy (§3.3).
+Wynik: najgorszy z trzech werdyktów — PEER-OK / PEER-UWAGI / PEER-STOP.
 PEER-STOP = ⛔ BLOKADA .docx — wykonaj wskazaną korektę, powtórz ocenę.
 Powtórna ocena = nowy kontekst (nowy subagent / nowe independent_review), najwyżej 2 rundy,
   tylko po zmianie materialnej; po niej ponów W3.5 HYBRID-VALIDATION (kontrola regresji).
