@@ -162,7 +162,7 @@ Czy zachodzi ryzyko ucieczki majątku?
 
 | Temat | Sekcje oryginału | Plik |
 |---|---|---|
-| Przedawnienie, kara umowna, wady oświadczenia woli, bezpodstawne wzbogacenie, odsetki | Sekcje 4, 5, 6, 7, 9 | `czesc-01-przedawnienie-kara-umowna-wady-wzbogacenie-odsetki.md` |
+| Przedawnienie, kara umowna, wady oświadczenia woli, bezpodstawne wzbogacenie, odsetki; umowa pożyczki (art. 720–724: forma, dowody, termin zwrotu, przedawnienie) | Sekcje 4, 5, 6, 7, 9 + Sekcja P (2026-12-19) | `czesc-01-przedawnienie-kara-umowna-wady-wzbogacenie-odsetki.md` |
 | Skarga pauliańska (art. 527-534 KC) | Sekcja 8 (⚡ rozbudowana 2026-08-20) | `czesc-02-skarga-paulianska.md` |
 | Dowody, strategia, orzecznictwo, quality gate, output, predykcja, źródła | Sekcje 10-14 + predykcja + źródła | `czesc-03-dowody-strategia-referencje.md` |
 | Służebności i prawo rzeczowe (KC Księga II) | Aneks D | `czesc-04-aneks-d-sluzebnosci.md` |

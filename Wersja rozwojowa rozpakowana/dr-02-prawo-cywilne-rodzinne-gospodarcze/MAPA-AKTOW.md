@@ -12,8 +12,8 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | Zakres | Moduł / routing | Status runtime |
 |---|---|---|
 | KC — indeks current-state całego kodeksu; szkoda na osobie: odszkodowanie i zadośćuczynienie za krzywdę | `mod-KC-current-state-COV.md` | 🟢 B+/COV |
-| KC — zobowiązania / odpowiedzialność; przedawnienie roszczeń (faktura, cena, należność), odsetki za opóźnienie, odpowiedzialność deliktowa (wyrządzenie szkody, zniszczenie rzeczy, odszkodowanie), kara umowna, bezpodstawne wzbogacenie | `mod-KC-cywilne-zobowiazania-odpowiedzialnosc` | ✅ aktywny; fresh gate |
-| KC — konsumenckie | `mod-KC-konsumenckie` | ✅ aktywny; fresh gate |
+| KC — zobowiązania / odpowiedzialność; przedawnienie roszczeń (faktura, cena, należność), odsetki za opóźnienie, odpowiedzialność deliktowa (wyrządzenie szkody, zniszczenie rzeczy, zalanie mieszkania przez sąsiada, odszkodowanie), kara umowna, bezpodstawne wzbogacenie, umowa pożyczki (zwrot pożyczki, pożyczka bez umowy na piśmie, pożyczyłem pieniądze) | `mod-KC-cywilne-zobowiazania-odpowiedzialnosc` | ✅ aktywny; fresh gate |
+| KC — konsumenckie; rękojmia i niezgodność towaru z umową (wada, odstąpienie od umowy, samochód używany z cofniętym licznikiem) | `mod-KC-konsumenckie` | ✅ aktywny; fresh gate |
 | KC — zlecenie i umowy o świadczenie usług (art. 734–751) | `mod-KC-zlecenie-uslugi` | ✅ aktywny; fresh gate |
 | KC — spadki, część główna | `mod-KC-spadki` | ✅ aktywny |
 | KC — zachowek / dział / rozrządzenia | `mod-KC-spadki-zachowek-dzial-rozrzadzenia` | ✅ aktywny |
@@ -25,7 +25,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | KP art. 94³ — mobbing / dyskryminacja (routing przekrojowy) | `mod-KP-art943-mobbing-dyskryminacja` | ✅ aktywny; fresh gate |
 | KPC — indeks current-state całego kodeksu | `mod-KPC-current-state-COV.md` | 🟢 B+/COV |
 | KPC — art. 162, zastrzeżenie do protokołu | `mod-KPC-art162-zastrzezenie-protokol` | ✅ aktywny; fresh gate |
-| KPC — egzekucja / windykacja; dochodzenie należności: nakaz, postępowanie upominawcze i nakazowe, EPU, sprzeciw od nakazu; komornik: skarga na czynności komornika, zajęcie rachunku i wynagrodzenia | `mod-KPC-egzekucja-windykacja` | ✅ aktywny |
+| KPC — egzekucja / windykacja; dochodzenie należności: nakaz, postępowanie upominawcze i nakazowe, EPU, sprzeciw od nakazu; komornik: skarga na czynności komornika, zajęcie rachunku i wynagrodzenia, licytacja komornicza nieruchomości (egzekucja z nieruchomości, egzekucja z hipoteki po wypowiedzeniu kredytu) (egzekucja z wynagrodzenia za pracę, kwota wolna od zajęcia) | `mod-KPC-egzekucja-windykacja` | ✅ aktywny |
 | KPC — prawomocność / granice apelacji | `mod-KPC-prawomocnosc-granice-apelacji` | ✅ aktywny |
 | KPC — nieproces, część ogólna | `mod-KPC-nieproces-czesc-ogolna` | ✅ aktywny |
 | KPC — uzupełnienie pokrycia | `mod-KPC-uzupelnienie-pokrycia-2026` | 🟡 B+ |

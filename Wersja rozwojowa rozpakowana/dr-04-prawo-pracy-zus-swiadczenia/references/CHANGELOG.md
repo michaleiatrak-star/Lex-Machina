@@ -1,5 +1,6 @@
 # CHANGELOG — dr-04-prawo-pracy-zus-swiadczenia
 
+- 3.83 (2026-12-19): MAPA-AKTOW typowe sprawy: podleganie ubezpieczeniom z umowy zlecenia (odwołanie od decyzji ZUS), orzeczenie o stopniu niepełnosprawności
 - 3.82 (2026-12-19): MAPA-AKTOW: wiersz KP o rozwiązaniu umowy — konkretna i rzeczywista przyczyna wypowiedzenia (np. utrata zaufania) — dobór modułu przez aplikację; bez zmian treści prawa
 - 3.81 (2026-12-18): Nowelizacja 2026/1713: SUS [OD 2027-12-17] art. 24 ust. 6a, 50; FUS [OD 2027-09-17] art. 139 ust. 1 pkt 2ca (potrącenie zaległych składek zdrowotnych); nagłówki 18 modułów, katalog t.j.; migawka zamknięta
 - 3.80 (2026-12-18): mod-ustawa-minimalne-wynagrodzenie: wartości na 2027 [OD 2027-01-01: 2026/1213] — 4950 zł, stawka godzinowa 32,30 zł (rozp. RM z 14.09.2026, ELI 2026-12-18)

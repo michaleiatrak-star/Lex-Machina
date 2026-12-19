@@ -119,3 +119,52 @@ Od kiedy liczyć:
 ```
 
 ---
+
+## Sekcja P — Umowa pożyczki (art. 720–724 KC): zwrot pożyczki, dowody, przedawnienie
+
+Kwalifikatory z t.j. Dz.U. 2026 poz. 795 (ELI DU/1964/93, odczyt 2026-12-19; brak zmian po t.j. w tych przepisach). Brzmienie przed powołaniem → ISAP.
+
+```
+Kwalifikacja: art. 720 § 1 KC — przeniesienie własności pieniędzy / rzeczy
+  oznaczonych co do gatunku i obowiązek zwrotu tej samej ilości.
+  Odróżnij: darowizna (brak obowiązku zwrotu), użyczenie (rzecz oznaczona
+  co do tożsamości), kredyt (bank, Prawo bankowe), kredyt konsumencki
+  i parabanki → mod-parabanki-chwilowki-lombardy-lichwa /
+  mod-ustawa-kredyt-konsumencki-SKD.
+
+Forma: art. 720 § 2 — wartość > 1000 zł → forma dokumentowa
+  (wystarczy np. SMS, e-mail, potwierdzenie przelewu z tytułem).
+  Rygor: dowodowy (art. 74 § 1) — bez dokumentu niedopuszczalny dowód
+  ze świadków / przesłuchania stron na fakt zawarcia umowy, CHYBA ŻE
+  (art. 74 § 2): obie strony się zgodzą; żąda konsument w sporze
+  z przedsiębiorcą; fakt uprawdopodobniony dokumentem (przelew,
+  wiadomość, notatka). Między przedsiębiorcami — nie stosuje się (§ 4).
+  „Pożyczka bez umowy na piśmie” → szukaj dokumentu uprawdopodabniającego.
+
+Termin zwrotu: oznaczony w umowie → od jego upływu.
+  Nieoznaczony → art. 723: zwrot w ciągu 6 tygodni po wypowiedzeniu
+  przez dającego (lex specialis wobec art. 455 KC — nie „niezwłocznie”).
+  Praktyka: wypowiedzenie umowy (dokument + dowód doręczenia) →
+  6 tygodni → wezwanie do zapłaty → pozew.
+
+Przedawnienie zwrotu: art. 118 — 6 lat (osoba fizyczna), 3 lata
+  (roszczenie związane z działalnością gospodarczą), koniec terminu
+  na ostatni dzień roku kalendarzowego.
+  Pożyczka bez terminu: art. 120 § 1 zd. 2 — bieg od dnia, w którym
+  roszczenie stałoby się wymagalne przy wypowiedzeniu w najwcześniej
+  możliwym terminie (zwykle: dzień wydania pożyczki + 6 tygodni).
+  Roszczenie biorącego o wydanie przedmiotu: 6 miesięcy (art. 722).
+
+Odsetki i koszty: odsetki umowne ≤ odsetki maksymalne (art. 359 § 2¹–2³);
+  za opóźnienie ≤ maksymalne za opóźnienie (art. 481 § 2¹–2³);
+  koszty pozaodsetkowe: art. 720¹ (definicja), art. 720² (limit MPK
+  w pożyczce dla osoby fizycznej niezwiązanej z jej działalnością;
+  nadwyżka → należą się koszty w maksymalnej wysokości).
+  Odstąpienie dającego przed wydaniem: art. 721 (zły stan majątkowy
+  biorącego, o którym nie wiedział). Wady rzeczy: art. 724.
+
+Tryb dochodzenia: dokument podpisany przez dłużnika uznający dług /
+  umowa + dowód wypłaty → postępowanie nakazowe (art. 485 KPC);
+  inaczej upominawcze / EPU / zwykłe (schemat w indeksie modułu).
+  Podatek PCC od umowy pożyczki → DR-06 (nie oceniaj tu stawek).
+```
