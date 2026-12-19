@@ -1,5 +1,6 @@
 # CHANGELOG — prawo-polskie-v2
 
+- 6.175 (2026-12-19): Routing spraw firm i podatków: DR-02 — CEIDG, działalność gospodarcza, zawieszenie/wznowienie działalności, kontrola przedsiębiorcy; DR-03 — czynny żal, fikcyjne/puste faktury, KKS; DR-06 — Krajowy System e-Faktur, PCC od pożyczki, nadpłata, beneficjent rzeczywisty, CRBR
 - 6.174 (2026-12-19): Routing typowych spraw rejestrowych i nieletnich (MS 2024: KW 4,6 mln, KRS 0,77 mln, nieletni 65 tys.): księdze/księgi wieczystej, wpis do KRS (Krajowy Rejestr Sądowy, S24), nieletni (demoralizacja, MOW, zakład poprawczy) — Krajowa Rada Sądownictwa bez zmian w DR-01
 - 6.173 (2026-12-19): Routing typowych spraw: DR-02 — komornik zajął wynagrodzenie/konto; DR-04 — orzeczenie o stopniu niepełnosprawności
 - 6.172 (2026-12-19): ROUTING-MAP: wiersz mod-KC-zlecenie-uslugi (DR-02, art. 734–751 KC; t.j. 2026/795 sprawdzone w ELI 2026-12-18) — naprawa F-138 check_rejestracja_modulow

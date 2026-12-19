@@ -1,8 +1,8 @@
 6be4eb6ed6cff0d89bab5191005bf421aa9ef5148e95228faeb58ffd8bc90fc7  ./KATALOG-TJ.md
-f9fcce8efcc2627b669a98bb958c8b2ba1ea1f271d2e9ffd4b478a46f1647481  ./MAPA-AKTOW.md
+5fb2b2363099a659b863e765bc8e21ae58c5b4a142e0ed881d59287b2e1d3c1f  ./MAPA-AKTOW.md
 87997b6a2385ed2002d50f985ffdb901e4da816ad1bd9efdbd91586ff4e0859b  ./MAPA-POKRYCIA.md
 7114bc8b687168e76fb874a553183db97691e69a7864d60a31f348a6e408dc3f  ./PORTABILITY-MANIFEST.md
-43cd592f8d433537f6a4c935ae2b4f6e1e838e8c39dfe6def0d1b35230d24316  ./SKILL.md
+42831639eb14a5e284126da444647e241f573e8567a4d64b0ae5d5a00815ea0d  ./SKILL.md
 d015e63761fe4291d6a7faa309515a05d52d9d0e65242b36d2693f056fef03b1  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
 205a48f9b3a15b7392aa6d29cdccfca881f902c749cd2a4f9a720d1e0af6fe9b  ./modules/kwalifikator-karnomaterialny/part-01-ogolny-mienie-rozboj.md
@@ -85,5 +85,5 @@ d2c164bada1da129da53d11263faddae96ffc3ff35ffe3d8cc82efcf822495ce  ./modules/mod-
 82aec757320bb6ff0be95898946ddc71cbb2be7b66cbf7910a2296716bb77f9c  ./modules/mod-ustawa-narkomania.md
 47c088ae3c84f734201e86bf6deeaebfe1a45fbf049120d801aafe2e8bf657cf  ./modules/mod-ustawa-odpowiedzialnosc-podmiotow-zbiorowych.md
 70499642a16b4ddc19ba182064cff469a52ab341a4ba7ee4832948a3bae968a2  ./modules/mod-ustawa-oplaty-w-sprawach-karnych.md
-08be539d033146f723248736983d96c0921298ff11cc702823028108b0081144  ./references/CHANGELOG.md
+13aeba88fc5e8cf9d11fa968b179442e38eb4ed1eaa194b4465f115b7c44f1dc  ./references/CHANGELOG.md
 c537bcd52ab8b224148b204932e65753214dbef21468654ff293799339ba752d  ./references/HISTORIA-ZMIAN-PLIKOW.md
