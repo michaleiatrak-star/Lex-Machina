@@ -1,6 +1,6 @@
 ---
 name: shared
-version: "3.99.84"   # ⛔ CUDZYSŁÓW OBOWIĄZKOWY: niecytowane `3.17` YAML parsuje
+version: "3.99.85"   # ⛔ CUDZYSŁÓW OBOWIĄZKOWY: niecytowane `3.17` YAML parsuje
                   # jako float 3.17, a 3.17 < 3.9 — porządek wersji odwraca się
                   # dla każdego narzędzia porównującego liczbowo. Wykryte
                   # testem T12 (check_wersje_changelog.py), 2026-08-20z.
@@ -49,7 +49,8 @@ limitations:
 required_modules: []
   # nie ma zastosowania — shared jest wczytywany, nie wczytuje sam siebie
 changelog: |
-  Wersja bieżąca: 3.99.84 (2026-12-19): F-246 MOD-PEER-REVIEW 2.1.0: trzecia rola przeciwnik-procesowy (pełnomocnik drugiej strony; PP-1 rejestr atrybucji, PP-2..PP-6); reguła R-8 - twierdzenie przypisane przeciwnikowi bez źródła w jego pismach = KRYTYCZNA; rejestr_twierdzen.py: flaga ATRYBUCJA łapie formy rzeczownikowe (Zastrzeżenie, że / stanowisko, iż), test
+  Wersja bieżąca: 3.99.85 (2026-12-19): F-247: recenzenci wg metod europejskich (Relationstechnik, CCJE nr 11, CCBE 4.4, ELI-UNIDROIT, DCDC Red Teaming Handbook), rejestr atrybucji we wszystkich rolach, R-9…R-15, dossier sprawy (wejście 5), test mutacyjny §7
+  3.99.84 (2026-12-19): F-246 MOD-PEER-REVIEW 2.1.0: trzecia rola przeciwnik-procesowy (pełnomocnik drugiej strony; PP-1 rejestr atrybucji, PP-2..PP-6); reguła R-8 - twierdzenie przypisane przeciwnikowi bez źródła w jego pismach = KRYTYCZNA; rejestr_twierdzen.py: flaga ATRYBUCJA łapie formy rzeczownikowe (Zastrzeżenie, że / stanowisko, iż), test
   3.99.83 (2026-12-19): F-245 MOD-PEER-REVIEW 2.0.0: recenzent-niezalezny zastąpiony dwiema izolowanymi rolami - sedzia-referent (organ i procedura właściwe dla sprawy, SR-1..SR-7) i red-team-strony (pre-mortem Klein 2007, steelman, RT-1..RT-6); reguły R-1..R-7 z testu na sprawie pracy; PEER-APPLY PA-6, PA-7
   3.99.82 (2026-12-18): F-244: RT-9 weryfikacja rozlozona twierdzen ryzykownych (rejestr_twierdzen.py lista/werdykty, kontrola dowodu weryfikatora w aktach, aktualnosc werdyktow); inicjaly nie dziela zdan; pomiar na historii pisma i czystej probie
   3.99.81 (2026-12-18): F-243: MOD-REJESTR-TWIERDZEN RT-0..RT-8 i narzedzie rejestr_twierdzen.py (cytaty, regresja wersji, przyznania w sprawach rownoleglych, pochodzenie faktow, role); karta orzeczenia, wiersz RT w ST-FINAL, recenzja kazdej wersji
@@ -62,7 +63,6 @@ changelog: |
   3.99.74 (2026-12-08): konektory sp, tk, kio, etpcz, umowy, ceidg w pluginie; zrodla tylko w aplikacji (search_case_law BAZA, court_for_address, read_national_legislation) przypisane do skilli
   3.99.73 (2026-12-08): isap_tekst: reguly_zastosowania (przepisy przejsciowe nowel zawezone do jednostki), okres_obowiazywania od-do, odeslania w akcie, artykuly (do 8 naraz), jednostka dodana nowela (brzmienie_z_noweli)
   3.99.72 (2026-12-08): saos_przepis: orzeczenia powolujace przepis sprawdzone w pelnym tekscie (wzor Leksio get_provision_materials); wybor fragmentow sn/cbosa w dokumentacji
-  3.99.71 (2026-12-08): ELI: zapasowy host eli.gov.pl/api przy odmowie zapory api.sejm.gov.pl (isap_lookup, isap_tekst, eli_art_extract.py)
 ---
 
 > **Universal runtime:** przed wykonaniem zastosuj kanoniczny `shared/UNIVERSAL-RUNTIME-ADAPTER.md` z osobnego skilla `shared`. Lokalna sekcja adaptera poniżej jedynie go doprecyzowuje.

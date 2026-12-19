@@ -295,12 +295,14 @@ Aktywuj gdy CHOĆBY JEDNO jest prawdą:
 
 Jeśli aktywny:
 W Claude Code: trzy subagenty RÓWNOLEGLE — shared:sedzia-referent (sędzia właściwy dla tej
-  sprawy, profil SR-1), shared:red-team-strony (pre-mortem) i shared:przeciwnik-procesowy
+  sprawy, stacje relacyjne), shared:red-team-strony (opinia adwokacka) i shared:przeciwnik-procesowy
   (pełnomocnik drugiej strony; rejestr atrybucji R-8). Każdy dostaje WYŁĄCZNIE: ścieżkę
   pisma, ścieżki WSZYSTKICH wcześniejszych pism tej strony, ścieżki akt (ze skanami) i listę powołań
-  zweryfikowanych w W3.1/W3.2 — bez rozumowania autora, bez list W2/W3, bez raportu W3 (zgł. #110).
-  Red team dostaje dodatkowo wiążące decyzje użytkownika i limit stron. Izolacja: BLIND.
-  Reguły R-1…R-8 (F-245, F-246) są w MOD-PEER-REVIEW §3.4.
+  zweryfikowanych w W3.1/W3.2 (kompletną: każde orzeczenie, literatura i cytat z datą i brzmieniem)
+  — bez rozumowania autora, bez list W2/W3, bez raportu W3 (zgł. #110). Akta > 100 kart: najpierw
+  osobny agent sporządza z akt dossier (macierz faktów, chronologia, osoby; MOD-PEER-REVIEW §1 wejście 5)
+  i role dostają je jako pomoc (R-14). Red team dostaje dodatkowo wiążące decyzje użytkownika i limit
+  stron. Izolacja: BLIND. Reguły R-1…R-15 (F-245–F-247) są w MOD-PEER-REVIEW §3.4.
 ⛔ Uwagi wprowadzaj wg MOD-PEER-REVIEW §6 PEER-APPLY (PA-1…PA-7, F-240, F-245):
   przed usunięciem twierdzenia — odczyt źródła we wszystkich protokołach, kierunek wobec
   dosłownej tezy, zgoda użytkownika dla treści przez niego wskazanej, tabela decyzji dla
