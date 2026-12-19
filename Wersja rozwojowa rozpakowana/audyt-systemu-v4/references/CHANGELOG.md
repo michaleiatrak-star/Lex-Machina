@@ -1,5 +1,6 @@
 # CHANGELOG — audyt-systemu-v4
 
+- 6.291 (2026-12-19): F-245 MOD-PEER-REVIEW 2.0.0: recenzent-niezalezny zastąpiony dwiema izolowanymi rolami - sedzia-referent (organ i procedura właściwe dla sprawy, SR-1..SR-7) i red-team-strony (pre-mortem Klein 2007, steelman, RT-1..RT-6); reguły R-1..R-7 z testu na sprawie pracy; PEER-APPLY PA-6, PA-7
 - 6.290 (2026-12-18): check_nowelizacje: wpis „RRRR/poz od DATA” (W-6, także z wyprzedzeniem) uznawany za ujęty — bez BEZ_ZNACZNIKA i WESZLA_PO_PRZEGLADZIE; moduł „**Akt:** brak — moduł metodyczny” pomijany w BRAK_NAGLOWKA_TJ; METODYKA W-6 uzupełniona
 - 6.289 (2026-12-18): mapa_dzu: 2026/1609 (UCzP), 2026/1705 (t.j. UAnt, 2025/499 → PREV); ALIASY: UAnt 2026/1705
 - 6.288 (2026-12-18): T17: wpisy TYMCZASOWE w korpusie routera (<!-- TYMCZASOWE do: RRRR-MM-DD — ID -->) poza budżetem 500 linii; FAIL po dacie „do” (LEX_DZIS do testów); kontrakt PAKIET-PL2 (weryfikacja obecności prawo-polskie-moduly-v1, komunikat bez blokady, instrukcje); T49: 2 mutacje T17 (brak sprawdzenia, przeterminowanie); mapa_dzu: Dz.U. 2026 poz. 1709 (T11)

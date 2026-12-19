@@ -3,7 +3,7 @@
 > Wersja: 1.0.0 | Typ: kontrakt danych | shared/
 > Źródło metody: LEGAL GAUNTLET UNIVERSAL v3 — II.2 (słownik statusów), VI.4, G99; testy akceptacyjne T03, T08, T33.
 > Wywoływany z: pisma-procesowe-v3 (W1.1 zakres, W3 raport), analiza-sadowa-v6, HYBRID-VALIDATION (F3.0),
-> recenzent-niezalezny. Nie zastępuje znaczników ✅ [VER] / ⚠️ [NIEWERYFIKOWANE] / 🟨 (WERYFIKACJA-SLAD) ani
+> MOD-PEER-REVIEW (sedzia-referent, red-team-strony). Nie zastępuje znaczników ✅ [VER] / ⚠️ [NIEWERYFIKOWANE] / 🟨 (WERYFIKACJA-SLAD) ani
 > FSL-A/B/C (FACT-SOURCE-LOCK) — nadaje im wspólne nazwy w raportach i w wymianie z aplikacją.
 
 ## 1. Fakty (status twierdzenia faktycznego)

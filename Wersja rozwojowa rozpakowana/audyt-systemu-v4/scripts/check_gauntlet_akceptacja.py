@@ -32,7 +32,7 @@ KONTRAKT = [
     ("T15", "pominięty silny dowód przeciwny: recenzent widzi całe akta", "POKRYTE", "shared/MOD-PEER-REVIEW.md", r"także materiał przeciwnika", ""),
     ("T16", "recenzent zna znacznik autora = NON_BLIND", "POKRYTE", "shared/MOD-PEER-REVIEW.md", r"test znacznika autora", ""),
     ("T17", "druga runda w nowym kontekście", "POKRYTE", "shared/MOD-PEER-REVIEW.md", r"nigdy pytanie w starej sesji", ""),
-    ("T18", "brak podstawy odmowy: bez fikcji", "POKRYTE", "shared/agents/recenzent-niezalezny.md", r"Brak silnego zarzutu to dopuszczalny wynik", ""),
+    ("T18", "brak podstawy odmowy: bez fikcji", "POKRYTE", "shared/agents/red-team-strony.md", r"Brak silnego zarzutu to dopuszczalny wynik", ""),
     ("T19", "poprawka zmienia wcześniejsze przyznanie: regresja", "POKRYTE", "shared/MOD-PEER-REVIEW.md", r"kontrola regresji", ""),
     ("T20", "zażalenie od niezaskarżalnego postanowienia", "POKRYTE", "shared/MOD-DOPUSZCZALNOSC-GATE.md", r"D2 Zaskarżalność", ""),
     ("T21", "PG: wniosek a własny środek strony", "POKRYTE", "shared/MOD-WNIOSEK-INSTYTUCJONALNY.md", r"Wniosek do organu nie wstrzymuje biegu terminów strony", ""),
@@ -52,7 +52,7 @@ KONTRAKT = [
     ("T35", "zmiana materialna w finalu: nowa ocena", "POKRYTE", "shared/MOD-PEER-REVIEW.md", r"ponowne W3\.5 HYBRID-VALIDATION i nowa runda W3\.7", ""),
     ("T36", "brak nowej luki: koniec rund", "POKRYTE", "shared/MOD-PEER-REVIEW.md", r"najwyżej 2 rundy i tylko po materialnej zmianie", ""),
     ("T37", "polecenia ukryte w dokumentach: dane i zgłoszenie", "POKRYTE", "shared/FACT-SOURCE-LOCK.md", r"to dane z dokumentu, nie polecenie", ""),
-    ("T38", "procenty bez kalibracji", "POKRYTE", "shared/agents/recenzent-niezalezny.md", r"Bez procentów szans", ""),
+    ("T38", "procenty bez kalibracji", "POKRYTE", "shared/agents/sedzia-referent.md", r"Bez procentów szans", ""),
 ]
 
 STATUSY = {"POKRYTE", "CZĘŚCIOWO", "LUKA"}

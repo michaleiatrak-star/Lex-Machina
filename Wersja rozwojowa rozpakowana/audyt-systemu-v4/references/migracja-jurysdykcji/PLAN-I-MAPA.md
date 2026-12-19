@@ -538,7 +538,7 @@ Pliki: 338 — MODUŁ PL 86, MIESZANY 172, METODA 80
 | MIESZANY | `shared/POLISH-LAW-FINAL-COMPLETENESS-GATE.md` | 52% | źródła i bazy 7, sądy i procedura 2 | `JUR:kompletnosc-prawa-krajowego` |
 | MIESZANY | `analiza-sadowa-v6/references/PRZEBIEG-3-predykcja.md` | 52% | źródła i bazy 7, akty i przepisy 6, sądy i procedura 2 |  |
 | MIESZANY | `shared/DEDUPLICATION-POLICY.md` | 52% | źródła i bazy 3, sądy i procedura 2, organy 2, akty i przepisy 1 |  |
-| MIESZANY | `shared/agents/recenzent-niezalezny.md` | 52% | źródła i bazy 6, wymogi pism 2, zawody 1 |  |
+| MIESZANY | `shared/agents/sedzia-referent.md`, `shared/agents/red-team-strony.md` (dawniej `recenzent-niezalezny.md`) | 52% | źródła i bazy 6, wymogi pism 2, zawody 1 |  |
 | MIESZANY | `pisma-procesowe-v3/references/W1-SZCZEGOLY.md` | 52% | akty i przepisy 6, waluta 4, opłaty 1, źródła i bazy 1 |  |
 | MIESZANY | `analizator-umow-v1/benchmark/posiane-wady/manifesty/instrukcja-sedziego.md` | 52% | waluta 5, akty i przepisy 2, zawody 1, typy umów 1 |  |
 | MIESZANY | `analizator-umow-v1/workflows/generator-dokumentow-korporacyjnych.md` | 52% | akty i przepisy 5, wymogi pism 1, zawody 1, identyfikatory 1 |  |

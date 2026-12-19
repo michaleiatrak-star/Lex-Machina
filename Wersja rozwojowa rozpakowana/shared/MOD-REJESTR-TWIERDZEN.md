@@ -128,7 +128,7 @@ Autor nie ocenia własnych twierdzeń. Ocenia je weryfikator bez kontekstu autor
    jakim czasownikiem), ORZECZENIE (wynik, czyj pogląd), INTENSYFIKATOR (słowo mocne lub absolutne),
    MILCZENIE (art. 229–230 k.p.c.: niezaprzeczenie ≠ przyznanie), FORMA_PRAWNA (nazwa instytucji
    zgodna z przepisem), OCENA_SKUTKU, BEZ_DOWODU (zdarzenie z datą bez dowodu; art. 126 § 1 pkt 5 k.p.c.).
-2. Weryfikator niezależny (`shared:recenzent-niezalezny` albo świeży agent; partie ≤ 25 zdań) dostaje
+2. Weryfikator niezależny (świeży agent bez kontekstu autora; partie ≤ 25 zdań) dostaje
    TYLKO listę, akta i pytania z listy. Nie dostaje pisma ani rozumowania autora. Zwraca JSON:
    `id, werdykt (POPARTE|CZESCIOWO|NIEPOPARTE|BRAK_DOSTEPU), dowod (dosłowny fragment ≤ 40 słów), zrodlo, problem, poprawka`.
    Polecenie dla weryfikatora (obowiązkowe elementy): dowód kopiuj z pliku źródła dosłownie, z błędami OCR,
