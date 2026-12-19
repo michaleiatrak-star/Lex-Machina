@@ -1,5 +1,6 @@
 # CHANGELOG — dr-02-prawo-cywilne-rodzinne-gospodarcze
 
+- 3.151 (2026-12-19): MAPA-AKTOW: KRS — Krajowy Rejestr Sądowy (wpis, zmiana zarządu, S24, zwrot przez referendarza); księgi wieczyste (odmowa wpisu, skarga na referendarza, uzgodnienie treści księgi, sprawdzenie przed zakupem)
 - 3.150 (2026-12-19): Typowe sprawy wg obciążenia sądów (MS 2024): KC Sekcja P — umowa pożyczki (art. 720–724, 720¹–720², 74, 118, 120, 359, 481; ELI 2026-12-19); MAPA-AKTOW: pożyczka, zalanie mieszkania, rękojmia (samochód używany), licytacja nieruchomości, egzekucja z wynagrodzenia
 - 3.149 (2026-12-19): MAPA-AKTOW: zamiast ogólnej „zapłaty” słowa szczególne (należność, faktura, nakaz, upominawcze) — „pozew o zapłatę wynagrodzenia za nadgodziny” zostaje w DR-04 (test routingu 500)
 - 3.148 (2026-12-19): MAPA-AKTOW: wiersze typowych spraw — KC zobowiązania (przedawnienie zapłaty faktury, odsetki, delikt: zniszczenie rzeczy, odszkodowanie) i KPC (nakaz zapłaty, postępowanie upominawcze i nakazowe, EPU, sprzeciw) — dobór modułu przez aplikację; bez zmian treści prawa

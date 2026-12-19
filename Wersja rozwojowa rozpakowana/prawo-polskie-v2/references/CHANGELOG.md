@@ -1,5 +1,6 @@
 # CHANGELOG — prawo-polskie-v2
 
+- 6.174 (2026-12-19): Routing typowych spraw rejestrowych i nieletnich (MS 2024: KW 4,6 mln, KRS 0,77 mln, nieletni 65 tys.): księdze/księgi wieczystej, wpis do KRS (Krajowy Rejestr Sądowy, S24), nieletni (demoralizacja, MOW, zakład poprawczy) — Krajowa Rada Sądownictwa bez zmian w DR-01
 - 6.173 (2026-12-19): Routing typowych spraw: DR-02 — komornik zajął wynagrodzenie/konto; DR-04 — orzeczenie o stopniu niepełnosprawności
 - 6.172 (2026-12-19): ROUTING-MAP: wiersz mod-KC-zlecenie-uslugi (DR-02, art. 734–751 KC; t.j. 2026/795 sprawdzone w ELI 2026-12-18) — naprawa F-138 check_rejestracja_modulow
 - 6.171 (2026-12-18): KATALOG-TJ: W-6 z wyprzedzeniem dla 2026/1618, 2026/1621, 2026/1622 (w mocy od 2026-12-19); ROUTING-MAP: migawki DR-01, DR-10, DR-12, DR-13, DR-16

@@ -1,5 +1,6 @@
 # CHANGELOG — dr-03-prawo-karne-wykroczenia-egzekucja
 
+- 3.96 (2026-12-19): MAPA-AKTOW: KK art. 10 — nieletni (UWRN: demoralizacja, czyn karalny, kurator, MOW, zakład poprawczy)
 - 3.95 (2026-12-19): MAPA-AKTOW KK 278–295: fraza oszustwa internetowego zawężona (OLX, Allegro, portal ogłoszeniowy) — ogólne „zapłata, towar” kierowały spór handlowy z elementem zagranicznym do DR-03
 - 3.94 (2026-12-19): MAPA-AKTOW typowe sprawy: oszustwo internetowe (OLX), włamanie na konto bankowe, pomówienie w internecie, posiadanie narkotyków, KKW (dozór elektroniczny, przerwa w karze, wpz)
 - 3.93 (2026-12-19): MAPA-AKTOW: wiersze typowych spraw — jazda po alkoholu (promile, stan nietrzeźwości, prowadzenie pojazdu) w BRD, kradzież w sklepie (KK 278 i KW 119), mandat za przekroczenie prędkości — dobór modułu przez aplikację; bez zmian treści prawa

@@ -23,7 +23,7 @@ Brzmienie każdego powoływanego artykułu KPK czytać u źródła; tekst jednol
 | KK + KPK + KKW — framework szczegółowy | `mod-KK-KPK-framework-szczegolowy` | ✅ aktywny |
 | Kwalifikacja karnomaterialna | `mod-KK-kwalifikator-karnomaterialny` | ✅ aktywny; fresh gate |
 | Czynny żal / samooskarżenie KK-KKS | `mod-czynny-zal-KK-KKS-samooskarzenie` | ✅ aktywny |
-| KK art. 10 — nieletni | `mod-KK-art10-odpowiedzialnosc-nieletnich` | ✅ aktywny |
+| KK art. 10 — nieletni (ustawa o wspieraniu i resocjalizacji nieletnich: demoralizacja, czyn karalny, kurator, młodzieżowy ośrodek wychowawczy, zakład poprawczy) | `mod-KK-art10-odpowiedzialnosc-nieletnich` | ✅ aktywny |
 | KK art. 18–22 — formy popełnienia | `mod-KK-art18-22-formy-popelnienia` | ✅ aktywny |
 | KK art. 64–65 — recydywa | `mod-KK-art64-recydywa` | ✅ aktywny |
 | KK art. 69–84 — zawieszenie / zwolnienie | `mod-KK-art69-84-warunkowe-zawieszenie-zwolnienie` | ✅ aktywny |
