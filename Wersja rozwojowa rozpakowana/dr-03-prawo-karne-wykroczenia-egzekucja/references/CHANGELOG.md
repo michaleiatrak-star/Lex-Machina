@@ -1,5 +1,6 @@
 # CHANGELOG — dr-03-prawo-karne-wykroczenia-egzekucja
 
+- 3.95 (2026-12-19): MAPA-AKTOW KK 278–295: fraza oszustwa internetowego zawężona (OLX, Allegro, portal ogłoszeniowy) — ogólne „zapłata, towar” kierowały spór handlowy z elementem zagranicznym do DR-03
 - 3.94 (2026-12-19): MAPA-AKTOW typowe sprawy: oszustwo internetowe (OLX), włamanie na konto bankowe, pomówienie w internecie, posiadanie narkotyków, KKW (dozór elektroniczny, przerwa w karze, wpz)
 - 3.93 (2026-12-19): MAPA-AKTOW: wiersze typowych spraw — jazda po alkoholu (promile, stan nietrzeźwości, prowadzenie pojazdu) w BRD, kradzież w sklepie (KK 278 i KW 119), mandat za przekroczenie prędkości — dobór modułu przez aplikację; bez zmian treści prawa
 - 3.92 (2026-12-18): W-6: KPK 2026/1600 w mocy od 2026-12-18 — 40 modułów: znaczniki [OD] na brzmienie obowiązujące; art. 119 § 1 pkt 2 (telefon i e-mail, do 2026-12-17 także telefaks; od 2029-10-01 zgoda na e-doręczenia) i art. 607c § 1 pkt 1 sprawdzone w ELI; migawka zamknięta
