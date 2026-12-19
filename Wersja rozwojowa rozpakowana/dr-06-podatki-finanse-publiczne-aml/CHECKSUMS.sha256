@@ -2,7 +2,7 @@
 87732a2a4e96a0cf6dc20c128c2524e9530f14616dd2370817a0a64911b60027  ./MAPA-AKTOW.md
 c51e0247bbfb3b9377a8c8018bf6a3917f020a47b1579f1cc36ddf6b0e2782da  ./MAPA-POKRYCIA.md
 7c457e1307ad99afea550a549ede21895435a27f83e9063245575b7342edcca4  ./PORTABILITY-MANIFEST.md
-4055be2b0b48324d9e7148914225c227913b6ddb263007eb0b5081571bd91697  ./SKILL.md
+d2051178d3f20cb022f47f4e6bcc3ba0e4afc5ec85d702ed6bcb632223a347c7  ./SKILL.md
 eb63533a1bcbaacf53015c7383a52b4cd8ed67d6c8b96b1f99a35fcecfdbc6a6  ./WZORY-URZEDOWE.md
 0723118e130945c731bd069a055c853011fcada42c7815680bd87b474239c8c5  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
@@ -53,7 +53,7 @@ f9d67ee245edba809b1489fbf171f30c4095d35fe109a9cce76d8917ed49dbfb  ./modules/mod-
 a8fc33c79b8b1c878612e3267f046586301d36d7709e04b2cc62965753459841  ./modules/mod-ustawa-podatek-nieruchomosci-i-lokalne.md
 81ab8823cb47ea0ac7ec3979aed2d2d72dd9b7b0a25104fa8ee223dc4709acd3  ./modules/mod-ustawa-podatek-wydobycie-kopalin.md
 838aad980e23182fca65cf9afcc2b36742226d54fe82feac983be902da90ad9e  ./modules/mod-ustawa-podatek-wyrownawczy-Filar-2.md
-1ab4d0ff67d94891974175089c6dd3cc64df78eca926c1433601d9ea8fc3abfc  ./modules/mod-ustawa-rachunkowosci.md
+27f5d24c971fa42773dccb922cbf189e20640b7853d18df6c179d7b8329289ed  ./modules/mod-ustawa-rachunkowosci.md
 4065be671e76b3b1a61cd29a966d395ec662b256d9a750ea2aa57d0687df6030  ./modules/mod-ustawa-ryczalt-przychody.md
 bffeb2a94d7527bff20dd5d859e4ada11b1735b230c55800bd86925e041cfb8b  ./modules/mod-ustawa-rynek-kapitalowy-fundusze.md
 224e4f5c4780883a1553bb4188cd1314c101429d941e3ac79f838e1d996fc052  ./modules/mod-ustawa-uslugi-platnicze.md
@@ -67,7 +67,7 @@ c1c57ec5c306b037e8077bc6787997e0767786767db0f9d417a129a5e7c5206b  ./modules/usta
 42ed51442aebb920bbff67607d3c802eb8cd810ab874ddcafe86b7942e3636e1  ./modules/ustawa-akcyzowa-clo/part-08-aneks-WIA.md
 4e9e87c4ea75f62e49bc8d4cf90d43b1ea1d263bebc07745e3e85df8fa79fbe5  ./modules/ustawa-rachunkowosci/part-01-zasady-terminy.md
 e5d69dfacfd7af5e0fa80e56f33f500116d8c8cb0c8eab31d5a0a63e29a66332  ./modules/ustawa-rachunkowosci/part-02-dowody-inwentaryzacja.md
-e89538a6799c98c85b991fb6dfff4219160a12d3283bb285c4cce13d3459ef6b  ./modules/ustawa-rachunkowosci/part-03-wycena-sprawozdanie.md
+ee4bfe189bc7e5a8d93b4c4d80a9ff0ae3fedec012179df64f5ea3595fcd2b9e  ./modules/ustawa-rachunkowosci/part-03-wycena-sprawozdanie.md
 9998719ada83a1be1ffaf77064577030d1bc45fbae308e3b9d159789313bccaf  ./modules/ustawa-rachunkowosci/part-04-mikro-biegly-przechowywanie.md
 9870ab3a5ac702d6da9550dd8aeffebd36f785ca2c1c57912aabf816f93791ed  ./modules/ustawa-rachunkowosci/part-05-sankcje-skonsolidowane.md
 be0c8c9b3132e5386db117948c7ca3d3735072a1a773ae2113f6f51dc39f9adc  ./modules/ustawa-rachunkowosci/part-06-esg-waluty-odpowiedzialnosc.md
@@ -80,5 +80,5 @@ d72fac88491ade91ead3cf0b68454353818fcf343ff259bc4fac997a748c8d15  ./modules/vat-
 d0659423f25f7cd56ef2021fd8c78b989ba82497af534086529074de7d7c19ee  ./modules/vat-podatek-od-towarow-i-uslug/part-06-grupa-zlozona.md
 96b0b7e6d97ec2eee1d0e3790763ad44fad0ec2d2a0aafb6404e60617d203450  ./references/BAZA-AKTOW-OKOLOAKCYZOWYCH.md
 917e190c5b7f72f753c2ca739edef6ca06b29e6a8e410d70bf7f7d605703c839  ./references/BAZA-AKTOW-OKOLOPODATKOWYCH.md
-a703e3ec15a38b02d104412f306f88f97e85f3444c45be949f71c9c587b23ca6  ./references/CHANGELOG.md
+a614b9bb108ae11f83499076dbcf4e1691769c02e6614d1f1c2d1354a0b984ec  ./references/CHANGELOG.md
 0f04d7c347f094d44d41df4e026937cf23482a7e4ce7e3393ee611dad0c8e05a  ./references/HISTORIA-ZMIAN-PLIKOW.md

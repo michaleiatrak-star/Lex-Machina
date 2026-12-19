@@ -204,3 +204,55 @@ organizacja branżowa], ifirma.pl, infakt.pl, sovaksiegowosc.pl,
 valuefinance.pl).
 ```
 
+
+---
+
+## 4f. Podpis, odmowa podpisu i zatwierdzenie sprawozdania (art. 52-53)
+
+Kwalifikatory sprawdzone z t.j. Dz.U. 2026 poz. 522 w ELI 2026-12-19; nowelizacje po t.j. (2026/640, 2026/644, 2026/1206) art. 52-53 nie zmieniają.
+
+| Przepis | Funkcja |
+|---|---|
+| art. 52 ust. 1 | Kierownik jednostki zapewnia sporządzenie rocznego sprawozdania w ciągu 3 miesięcy od dnia bilansowego |
+| art. 52 ust. 2 | Podpisują: osoba prowadząca księgi i kierownik jednostki (organ wieloosobowy: wszyscy członkowie albo jeden w trybie ust. 2b); odmowa podpisu wymaga pisemnego uzasadnienia dołączonego do sprawozdania |
+| art. 52 ust. 2a | Podpis = potwierdzenie, że sprawozdanie spełnia wymagania ustawy |
+| art. 52 ust. 2b-2e | Podpis jednego członka zarządu po oświadczeniach pozostałych; odmowa oświadczenia = odmowa podpisu; forma (kwalifikowany, zaufany, osobisty albo papier z kopią elektroniczną) |
+| art. 52 ust. 3 pkt 2 | Te same zasady dla sprawozdania z działalności, bez podpisu osoby prowadzącej księgi |
+| art. 53 ust. 1 | Zatwierdzenie przez organ zatwierdzający najpóźniej 6 miesięcy od dnia bilansowego |
+| art. 53 ust. 1a | Jednostki z art. 64: badanie przed zatwierdzeniem |
+| art. 53 ust. 2a, 2aa | Wyłączenie terminów: upadłość, restrukturyzacja z zarządcą (chyba że zezwolenie), przedsiębiorstwo w spadku |
+| art. 53 ust. 3 | Jednostki badane: podział/pokrycie wyniku dopiero po zatwierdzeniu poprzedzonym opinią biegłego (bez zastrzeżeń lub z zastrzeżeniami); inaczej nieważny z mocy prawa |
+| art. 53 ust. 4 | Jednostki niebadane: podział wyniku po zatwierdzeniu |
+
+Praktyka: członek zarządu, który nie zgadza się ze sprawozdaniem, nie blokuje go milczeniem; składa odmowę podpisu z uzasadnieniem (art. 52 ust. 2). Opinia z zastrzeżeniem nie blokuje podziału zysku (art. 53 ust. 3); odmowa wydania opinii i opinia negatywna nie są wymienione. Sankcje za niesporządzenie, niezatwierdzenie, niezłożenie - sekcja 5 (part-05).
+
+## 4g. Zdarzenia po dniu bilansowym i błędy lat ubiegłych (art. 54)
+
+Kwalifikatory z t.j. Dz.U. 2026 poz. 522, ELI 2026-12-19; nowelizacje po t.j. art. 54 nie zmieniają.
+
+| Sytuacja | Przepis | Skutek |
+|---|---|---|
+| Informacja o istotnym zdarzeniu (albo braku podstaw kontynuacji działalności) po sporządzeniu, przed zatwierdzeniem | art. 54 ust. 1 zd. 1 | Zmiana sprawozdania + zapisy w księgach roku, którego dotyczy + powiadomienie biegłego |
+| Zdarzenie po dniu bilansowym, które nie zmienia stanu na dzień bilansowy | art. 54 ust. 1 zd. 2 | Tylko wyjaśnienie w informacji dodatkowej |
+| Informacja po zatwierdzeniu | art. 54 ust. 2 | Skutki w księgach roku, w którym otrzymano informację |
+| Błąd z poprzednich lat, przez który sprawozdanie nie spełnia art. 4 ust. 1 (rzetelność i jasność) | art. 54 ust. 3 | Korekta na kapitał (fundusz) własny jako „zysk (strata) z lat ubiegłych”, nie przez wynik bieżący |
+
+Kryterium błędu z ust. 3 jest jakościowe (sprawozdanie nie przedstawia rzetelnie i jasno sytuacji, art. 4 ust. 1); błąd nieistotny koryguje się w bieżącym roku. Skutki podatkowe korekty (korekta deklaracji, moment rozpoznania) ocenia się odrębnie według ustaw podatkowych - nie wynikają z art. 54. Błąd celowy lub uporczywy: sankcje z sekcji 5 (art. 77 u.o.r., art. 61 KKS).
+
+## 4h. Sprawozdanie z działalności (art. 49)
+
+Kwalifikatory z t.j. Dz.U. 2026 poz. 522, ELI 2026-12-19; nowelizacje po t.j. art. 49 nie zmieniają.
+
+| Przepis | Funkcja |
+|---|---|
+| art. 49 ust. 1 | Obowiązek: spółki kapitałowe, SKA, TUW, spółdzielnie, przedsiębiorstwa państwowe, spółki jawne i komandytowe, których wszystkimi wspólnikami o nieograniczonej odpowiedzialności są spółki kapitałowe/SKA (lub zagraniczne podobne), SFIO, FIZ, ASI; sporządza kierownik jednostki wraz z rocznym sprawozdaniem |
+| art. 49 ust. 2 pkt 1-7 | Treść minimalna: istotne zdarzenia (także po roku obrotowym do zatwierdzenia), przewidywany rozwój, B+R, sytuacja finansowa, udziały własne, oddziały, ryzyka instrumentów finansowych |
+| art. 49 ust. 2a | Emitent na rynku regulowanym EOG: oświadczenie o stosowaniu ładu korporacyjnego |
+| art. 49 ust. 3, 3a | Kluczowe wskaźniki finansowe i niefinansowe (o ile istotne), odniesienia do kwot sprawozdania |
+| art. 49 ust. 3b | Jednostka duża oraz mała/średnia emitent: kluczowe zasoby niematerialne i model biznesowy |
+| art. 49 ust. 4, 5 | Mikro i mała mogą nie sporządzać, jeżeli dane o nabyciu udziałów własnych podadzą w informacji dodatkowej (mikro: zał. nr 4, albo informacje uzupełniające do bilansu) |
+| art. 49 ust. 6 | Mikro i mała mogą pominąć wskaźniki niefinansowe |
+| art. 49 ust. 7 | Podmioty w rejestrze przedsiębiorców KRS: postać elektroniczna, podpis kwalifikowany, zaufany albo osobisty |
+| art. 49 ust. 8, 9 | Emitenci: format ESEF (rozp. 2019/815); niebędący emitentami stosujący MSR: ESEF albo inny przeszukiwalny |
+
+Sprawozdanie zrównoważonego rozwoju (CSRD) - sekcja 5c (part-06). Podpis sprawozdania z działalności - art. 52 ust. 3 pkt 2 (sekcja 4f).

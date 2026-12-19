@@ -1,5 +1,6 @@
 # CHANGELOG — prawo-polskie-v2
 
+- 6.178 (2026-12-19): flash DR-06: frazy rachunkowe (księgowość, pełna księgowość, zamknięcie ksiąg, dzień bilansowy, bilans, różnice kursowe, środki trwałe, amortyzacja, plan kont, sprawozdanie z działalności, błąd lat ubiegłych, zatwierdzenie i zmiana sprawozdania, odpis aktualizujący, informacja dodatkowa, jednostka mikro, odmowa wydania opinii, rezerwa na odprawy); zestaw 50 spraw księgowych 50/50
 - 6.177 (2026-12-19): flash DR-01: partia, sprawozdanie finansowe partii do PKW (regresja routing-10000 po frazie rachunkowości DR-06); jedna fraza „sprawozdanie finansowe” zamiast dwóch odmian
 - 6.176 (2026-12-19): JURYSDYKCJA: JUR:umowy-j22-kc-umowy-nazwane, JUR:wzory-urzedowe; flash: rachunkowość i sprawozdania finansowe (DR-06), KKS księgi (DR-03), umowy nazwane KC (DR-02); ROUTING-MAP: mod-KC-umowy-nazwane
 - 6.175 (2026-12-19): Routing spraw firm i podatków: DR-02 — CEIDG, działalność gospodarcza, zawieszenie/wznowienie działalności, kontrola przedsiębiorcy; DR-03 — czynny żal, fikcyjne/puste faktury, KKS; DR-06 — Krajowy System e-Faktur, PCC od pożyczki, nadpłata, beneficjent rzeczywisty, CRBR

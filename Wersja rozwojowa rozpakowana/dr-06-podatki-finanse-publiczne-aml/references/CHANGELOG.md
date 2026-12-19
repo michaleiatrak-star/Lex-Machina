@@ -1,5 +1,6 @@
 # CHANGELOG — dr-06-podatki-finanse-publiczne-aml
 
+- 3.99.40 (2026-12-19): mod-ustawa-rachunkowosci part-03: sekcje 4f (podpis, odmowa podpisu, zatwierdzenie, podział wyniku, art. 52-53), 4g (zdarzenia po dniu bilansowym, błędy lat ubiegłych, art. 54), 4h (sprawozdanie z działalności, art. 49) z t.j. Dz.U. 2026 poz. 522 w ELI; mapa pokrycia #10 i #21
 - 3.99.39 (2026-12-19): indeks WZORY-URZEDOWE.md: formularze urzędów (ZUS, KRUS, KAS, MS, biznes.gov.pl, e-Justice) jako spis kategorii z liczbą i odesłaniem do indeks-<URZĄD>.md w JUR:wzory-urzedowe
 - 3.99.38 (2026-12-19): MAPA-AKTOW: ustawa o rachunkowości (sprawozdanie finansowe, podpis, zatwierdzenie, złożenie do KRS, księgi, inwentaryzacja, przechowywanie, biuro rachunkowe — art. 52, 69, 74, 77 sprawdzone w t.j. 2026/522), JPK; WZORY-URZEDOWE.md dziedziny: wzory z rozporządzeń (rejestr JUR:wzory-urzedowe, ELI), czytane przez indeks prawa aplikacji z codzienną kontrolą zmian; odesłanie w SKILL.md
 - 3.99.37 (2026-12-19): MAPA-AKTOW: OP — nadpłata, stwierdzenie i zwrot nadpłaty, zaległość; u.p.o.l. — budynek, budowla, grunt firmy, stawka, deklaracja; AML — beneficjent rzeczywisty, CRBR

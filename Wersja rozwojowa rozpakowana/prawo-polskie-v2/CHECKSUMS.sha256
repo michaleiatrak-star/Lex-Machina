@@ -1,7 +1,7 @@
 02808ba3792040fe8abdaa0469db83a37267469536fe615a2bdb7542860c1318  ./JURYSDYKCJA.md
 f1cdf3365cc65a0884824ee41adb40058b6541d2073a03b2d7b6978e1d62d5f9  ./PORTABILITY-MANIFEST.md
 99fb82e6f4b1ae49e2f7b1c89bbe917e45134ebb5ce7167b19b07b0c5c224fb4  ./ROUTING-MAP.md
-d64e04b4ad5579be1f96d484db0cd7da195a78ee3300ecd4b1128d1579b1f8aa  ./SKILL.md
+c73a9bf65c2d37ef38def209323089bbecee985b23144471ee31bee02d589162  ./SKILL.md
 9534a6fc6d1ced5da09bf3de3cd8763e08a0cbe70a3b41813ce56de9f74c9015  ./agents/openai.yaml
 51a6923974188748638a424aa59b42b6afad2d910f910a1d43bb13ee10f3ce26  ./assets/icon.svg
 c07fe8367fe79ca5c5e2b5338523373f221a16a7a6f88eea95cda4bd7a825653  ./krajowe/analiza-sadowa-v6/references/koszty-terminy.md
@@ -194,5 +194,5 @@ fd4f72fb54f4b3d6570485da18b042031a768e1253951062c4c92da6768da3a7  ./mcp-servers/
 fef217b023ac5a1dc69aa8ef2a92aae46fd18748c9c3c313ce14a80d1c8a8992  ./mcp-servers/wspolne/test_wybor.mjs
 169e6c16447a1a26ba05987ce900b9fe196663ad608188b37ec22615d74de020  ./mcp-servers/wspolne/wybor-tekstu.mjs
 7e3d6c1b6276af819972fc937925e31858f9cc928adbdc891b23dfa3ea622061  ./mcp-servers/zbuduj_pakiet.py
-f489d05bcdd50b477ee74de4222cef3491e3c7a400c80217c520c98cd05db6f2  ./references/CHANGELOG.md
+132eec3ef53425be1b492fbd872e630c955d70beda32c2863066c1b982299609  ./references/CHANGELOG.md
 68b8052c1361e3a07733ee1fd2ad97e9169620b287e603c50b217ba4ffb57c48  ./references/HISTORIA-ZMIAN-PLIKOW.md
