@@ -1,6 +1,6 @@
 ---
 name: dr-02-prawo-cywilne-rodzinne-gospodarcze
-version: "3.153"
+version: "3.154"
 description: "Prawo cywilne, rodzinne i gospodarcze: KC, KPC, spadki, rodzina, spółki, upadłość, restrukturyzacja, windykacja i odpowiedzialność kontraktowa/deliktowa."
 dependencies:
   requires:
@@ -150,7 +150,7 @@ Przy sprawach z tej dziedziny rozważ doładowanie (`view`) definicji:
   [✓] NOWY  mod-KC-zlecenie-uslugi
               (umowa zlecenia i usług, art. 734–751 KC: wynagrodzenie, zastępca, wypowiedzenie, przedawnienie, klauzule)
   [✓] NOWY  mod-KC-umowy-nazwane
-              (umowy nazwane KC, 4 części w kc-umowy-nazwane/: sprzedaż B2B, rękojmia, dostawa, zamiana, dzierżawa, użyczenie, rachunek bankowy, komis, przewóz, spedycja, przechowanie, skład, poręczenie, darowizna, renta, dożywocie, ugoda)
+              (umowy nazwane KC, 5 części w kc-umowy-nazwane/: sprzedaż B2B, rękojmia, dostawa, zamiana, dzierżawa, użyczenie, rachunek bankowy, komis, przewóz, spedycja, przechowanie, skład, poręczenie, darowizna, renta, dożywocie, ugoda, kontraktacja, przelew, cesja, przejęcie długu, pośrednictwo w obrocie nieruchomościami)
 ```
 
 **KOREKTA LICZNIKA 2026-08-14d:** poprzednia wartość („43” przy 42 modułach na dysku) była ZAWYŻONA O 1 JUŻ PRZED dodaniem mod-KPC-nieproces-czesc-ogolna — wykryte przy mechanicznej kontroli dysk/checklista. Po dodaniu nowego modułu rzeczywisty stan to 43 moduły i 43 wpisy [✓], zero modułów-widm.

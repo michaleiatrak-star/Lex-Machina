@@ -2,12 +2,12 @@
 
 **Akt:** KC — t.j. Dz.U. 2026 poz. 795 (zm. 2026/507 [OD 2028-11-01: 2026/507] — art. 860 § 3–4, umowa spółki cywilnej przez CEIDG; nie dotyczy przepisów modułu).
 **Brzmienie:** przed powołaniem pobierz z ELI (RZĄD 1): t.j. KC jest tylko w PDF (`textHTML: false`).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory odczytane z t.j. w ELI 2026-12-19 (art. 535–612, 693–733, 765–804, 835–859, 876–918; jedyna zmiana po t.j. — 2026/507 — dotyczy art. 860).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory odczytane z t.j. w ELI 2026-12-19 (art. 509–525, 535–626, 693–733, 765–804, 835–859, 876–918; jedyna zmiana po t.j. — 2026/507 — dotyczy art. 860).
 **Stan prawny na dzień:** 2026-12-19.
 
 **Wersja:** 1.0 | **Dodano:** 2026-12-19
 **Rola w systemie:** umowy nazwane KC poza najmem, zleceniem, dziełem, pożyczką, leasingiem i agencją
-(te mają własne moduły). Moduł PODZIELONA na 4 pliki w podkatalogu `kc-umowy-nazwane/`; czytaj część właściwą dla typu umowy.
+(te mają własne moduły). Moduł PODZIELONY na 5 plików w podkatalogu `kc-umowy-nazwane/`; czytaj część właściwą dla typu umowy.
 
 | Typ umowy | Część |
 |---|---|
@@ -15,6 +15,7 @@
 | dzierżawa, użyczenie, rachunek bankowy | `kc-umowy-nazwane/czesc-02-dzierzawa-uzyczenie-rachunek-bankowy.md` |
 | komis, przewóz osób i rzeczy, spedycja, przechowanie, hotel, skład | `kc-umowy-nazwane/czesc-03-komis-przewoz-spedycja-przechowanie-sklad.md` |
 | poręczenie, darowizna i jej odwołanie, renta, dożywocie, ugoda | `kc-umowy-nazwane/czesc-04-poreczenie-darowizna-renta-dozywocie-ugoda.md` |
+| kontraktacja, przelew (cesja) i subrogacja, przejęcie długu, pośrednictwo w obrocie nieruchomościami (UGN) | `kc-umowy-nazwane/czesc-05-kontraktacja-przelew-przejecie-dlugu-posrednictwo.md` |
 
 Inne moduły (nie powtarzaj):
 - najem, kaucja — `mod-kaucja-najem-lokalu.md`, analizator-umow `JUR:umowy-j1-najem-przepisy`;
@@ -35,6 +36,8 @@ Inne moduły (nie powtarzaj):
    w imieniu cudzym → zlecenie/agencja.
 5. Zabezpieczenie cudzego długu osobiście → poręczenie (art. 876; pisemność pod rygorem nieważności).
 6. Nieodpłatne przysporzenie kosztem własnego majątku → darowizna (art. 888; art. 889 — wyłączenia).
+7. Produkty rolne jeszcze do wytworzenia w gospodarstwie producenta → kontraktacja (art. 613), nie sprzedaż/dostawa.
+8. Zmiana wierzyciela → przelew (art. 509, bez zgody dłużnika); zmiana dłużnika ze zwolnieniem → przejęcie długu (art. 519, zgoda + forma z art. 522); bez zwolnienia → przystąpienie do długu.
 
 ## Formy szczególne (sprawdź przed redakcją)
 
@@ -46,6 +49,10 @@ Inne moduły (nie powtarzaj):
 | zastrzeżenie własności (rzecz wydana) | pismo; wobec wierzycieli kupującego — data pewna | art. 590 § 1 |
 | natychmiastowa wymagalność rat | na piśmie przy zawarciu umowy | art. 586 § 1 |
 | odwołanie darowizny | oświadczenie na piśmie | art. 900 |
+| przejęcie długu i zgoda wierzyciela | pisemna pod rygorem nieważności | art. 522 |
+| przelew wierzytelności stwierdzonej pismem | „powinien być stwierdzony pismem” | art. 511 |
+| kontraktacja | „powinna być zawarta na piśmie” | art. 616 |
+| pośrednictwo w obrocie nieruchomościami | pisemna lub elektroniczna pod rygorem nieważności | UGN art. 180 ust. 3 |
 | dożywocie, zamiana/sprzedaż nieruchomości | akt notarialny (art. 158 KC) | art. 908, 158 |
 
 ## Przedawnienie i terminy zawite — skrót
@@ -58,6 +65,7 @@ Inne moduły (nie powtarzaj):
 | użyczenie (szkoda, nakłady) | 1 rok od zwrotu rzeczy | art. 719 |
 | rachunek bankowy | 2 lata (poza zwrotem wkładów oszczędnościowych) | art. 731 |
 | przewóz osób / rzeczy | 1 rok | art. 778, 792 |
+| kontraktacja | 2 lata od spełnienia (lub terminu) świadczenia producenta | art. 624 |
 | spedycja | 1 rok | art. 803 |
 | hotel (rzeczy wniesione) | 6 miesięcy od dowiedzenia się o szkodzie, najpóźniej rok od końca korzystania z usług | art. 848 |
 | odwołanie darowizny (niewdzięczność) | 1 rok od dowiedzenia się (zawity) | art. 899 § 3 |

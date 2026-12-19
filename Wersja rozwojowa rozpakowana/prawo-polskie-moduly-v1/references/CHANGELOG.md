@@ -1,5 +1,8 @@
 # CHANGELOG — prawo-polskie-moduly-v1
 
+## 1.4 (2026-12-19)
+- mod-J22-kc-umowy-nazwane: odesłanie do części 01-05
+
 ## 1.3 (2026-12-19)
 - wzory-urzedowe: rejestry urzędów ZUS (319), KRUS (132), KAS (365), MS (251), BIZNES (1487), EJUSTICE (100) z proweniencją (strona, plik, SHA-256), dziedziną DR i indeksami kategorii indeks-<URZĄD>.md; ograniczenia źródeł w WZORY-URZEDOWE.md
 

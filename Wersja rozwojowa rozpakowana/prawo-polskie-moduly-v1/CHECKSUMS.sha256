@@ -1,5 +1,5 @@
 756ed5637a935dba85795a39c4d64fb57634c3636ae0c96a8a4386991d9904d6  ./PORTABILITY-MANIFEST.md
-7c244b3c400b4425d571d126a4d801a727cbea25f44021f33313df57f0f62bea  ./SKILL.md
+b6f202ce72da3d00eda143f01c52a72abcca69ee841d55a4ac2dfe6743f4ad91  ./SKILL.md
 c73017a349237cb8f10084fecb4ee8f0de64f2cdc336ddec94c7d29b90409f92  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
 9b201bdee10ad476a9f11e86b9eec2b6c074e8dc7bc0f7dad6fedc976a3d61e8  ./krajowe/analiza-sadowa-v6/PRAWO-PL.md
@@ -8,7 +8,7 @@ e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.
 4e51b24eadf7ff51856ca41ff2c0e28ea7c3f075390bb80da5e16da4109f9f34  ./krajowe/analizator-umow-v1/PRAWO-PL-A.md
 4aeaa2c0ba50b9d2887ae83756bddfea9490fba5a0e36c877eb6014327596f8a  ./krajowe/analizator-umow-v1/PRAWO-PL-B.md
 2b462d35182db25498bf8f9dfdc8adbe040a894d92699e6a8c2eb2c7ff97d2aa  ./krajowe/analizator-umow-v1/mod-J1-najem-przepisy.md
-9f3b19a12dd75f1e45742def165395f360e9d8844db0faa87f732ea6e20718c4  ./krajowe/analizator-umow-v1/mod-J22-kc-umowy-nazwane.md
+c82b4eb2554804a31012ba76579cbf24f79c7451181e73c804216bf9d7c49c43  ./krajowe/analizator-umow-v1/mod-J22-kc-umowy-nazwane.md
 be140b8e0c5cb5ab3988999c7393615044db8dcc062493f9733abb7200cd208c  ./krajowe/analizator-umow-v1/mod-J9-ip-prawa-autorskie-przepisy.md
 668fb4e39cb4f3c6eb878991b99b544bb67f4fa6c5f45e8b8ffea60865a006fc  ./krajowe/analizator-umow-v1/mod-shared-ius-cogens-katalog.md
 39c2d19103887cae1d5637b312583f39c9d547772052efd5d4dbbadb8242d262  ./krajowe/analizator-umow-v1/mod-shared-regulatory-horizon-status.md
@@ -24,7 +24,7 @@ f3bbe0a6fe157a1f20804b6a563b1cde8b4de690a96a16a51569c68addbcd490  ./krajowe/shar
 876db9033a2166b4648a4255288c970ad4b4c7050d7a9c3d804591f1d49785c3  ./krajowe/shared/PRAWO-PL-ZRODLA.md
 418d31bfd6f271c0edcce92cfbfb9aa20cd928910cc7f0eae652fec7b0517a58  ./krajowe/wzory-urzedowe/WZORY-URZEDOWE.md
 84290037970cb3cde44c3c098e5f15dd148a5a0fe1a6b6b09a3f6d5557cad373  ./krajowe/wzory-urzedowe/rejestr/DU.json
-d496203ea8a76a2a03e8e381e7e32fdea55fe7a855f7fa803a24bb550d9f2cb5  ./references/CHANGELOG.md
+7d832c3d6e3d5bdf20b4197462dabe2e59b94337b5a818b8c4f7473a3e5d893c  ./references/CHANGELOG.md
 91d1ac290648c0c6fa3ddf92d35312696234602ae7b2a1b1e7731dd552fec3d1  ./krajowe/wzory-urzedowe/indeks-BIZNES.md
 a60a2fd553b3c5c030b18ac2af1a84d99a04a1d30d123cffd7a6b7c7f82ff9ee  ./krajowe/wzory-urzedowe/indeks-EJUSTICE.md
 a9daa1348db5bb1157dc84a8f141345736b48809b464b43ac125d8af14392019  ./krajowe/wzory-urzedowe/indeks-KAS.md

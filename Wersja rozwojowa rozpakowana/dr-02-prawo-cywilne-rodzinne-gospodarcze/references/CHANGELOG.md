@@ -1,5 +1,6 @@
 # CHANGELOG — dr-02-prawo-cywilne-rodzinne-gospodarcze
 
+- 3.154 (2026-12-19): kc-umowy-nazwane czesc-05: kontraktacja (art. 613-626), przelew i subrogacja (art. 509-518), przejęcie długu (art. 519-525, 55^4, 392), pośrednictwo w obrocie nieruchomościami (UGN art. 180-181, t.j. 2026/399) z ELI; indeks, formy i przedawnienie w mod-KC-umowy-nazwane
 - 3.153 (2026-12-19): indeks WZORY-URZEDOWE.md: formularze urzędów (ZUS, KRUS, KAS, MS, biznes.gov.pl, e-Justice) jako spis kategorii z liczbą i odesłaniem do indeks-<URZĄD>.md w JUR:wzory-urzedowe
 - 3.152 (2026-12-19): Nowy moduł mod-KC-umowy-nazwane (4 części: sprzedaż/rękojmia B2B/dostawa/zamiana, dzierżawa/użyczenie/rachunek bankowy, komis/przewóz/spedycja/przechowanie/hotel/skład, poręczenie/darowizna/renta/dożywocie/ugoda) — kwalifikatory odczytane z t.j. KC 2026/795 w ELI; wiersz MAPA-AKTOW; WZORY-URZEDOWE.md dziedziny: wzory z rozporządzeń (rejestr JUR:wzory-urzedowe, ELI), czytane przez indeks prawa aplikacji z codzienną kontrolą zmian; odesłanie w SKILL.md
 - 3.151 (2026-12-19): MAPA-AKTOW: KRS — Krajowy Rejestr Sądowy (wpis, zmiana zarządu, S24, zwrot przez referendarza); księgi wieczyste (odmowa wpisu, skarga na referendarza, uzgodnienie treści księgi, sprawdzenie przed zakupem)

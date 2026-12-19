@@ -2,7 +2,7 @@ fc04d4f1a56955a680b137ea9e8d26b90e2263c115e5ba580e71f7b16c9be690  ./KATALOG-TJ.m
 f7c553c2e8f282ecce995184206fbf815ddb7257fbbf8fdb8235c65337554eb2  ./MAPA-AKTOW.md
 3f9cf7cd239729f3105feb60e002df6239a889656d7d1752de5d6ff60bd14d63  ./MAPA-POKRYCIA.md
 93c70aa27ded8dd55a23051bde455f08453fa3d966b2b0d6bfde845a27df6de1  ./PORTABILITY-MANIFEST.md
-c35976b9a56affd79b1b82cc9b043fb309dfb653ebe19616085aa567e30bd7f1  ./SKILL.md
+c69394fa4ab047f4388453c6c9d370c896d323bb4771c1efb65a2a1596974a52  ./SKILL.md
 a382d8462c2c8582cc67f736e5750f5cd6e641f3cd25e5b907e9d1b93e7609d9  ./WZORY-URZEDOWE.md
 ee2f304c7b47b9ae45e7c4a708348f6be9a5d29f60faa1b3f15124ea502375ea  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
@@ -36,11 +36,11 @@ c8812e8e5e1d573dd921c5d92eab3a13014f72718c9631b2d604e21243ff60d6  ./modules/mod-
 78f29c8f147cee7465bf450b0d35e4179f333dec116de50db88fcfe33f62fed1  ./modules/mod-ustawa-produkty-kosmetyczne.md
 67a601fee6a29389426cfbc29cbf1c6dd9cbe6bae2552e1d592d9734780d8012  ./modules/mod-ustawa-psycholog-zawod.md
 6dd2ff3bacd78df262e826b3ecca2a8c88cf85d7468b7f273bffdd5b96c6238d  ./modules/mod-ustawa-rolne-zywnosc-weterynaria.md
-e328684f4dc5ed935c9c7b6ad0bed221b95c7a17c35454eeaae5bcb5d2c66f8b  ./modules/mod-ustawa-sport-turystyka-imprezy-masowe.md
+a36fc18f2a065bc46077c5077074feac58a60f817e7042ea0dc88d95563eb613  ./modules/mod-ustawa-sport-turystyka-imprezy-masowe.md
 7563e590435a93c31bbc28ce0b2a5f91a5280e1923864982a8907019dd61a3f0  ./modules/mod-ustawa-system-informacji-ochrona-zdrowia-SIOZ.md
 221c96439069c22141ee5b97f8e14951531725226c882963bac4fd8b43e83848  ./modules/mod-ustawa-zawod-lekarza.md
 56759f776dc0c91035a01df8653eb9ac3f8f75a75692c1846603728515253c0e  ./modules/mod-ustawa-zawody-prawnicze-pokrewne.md
 4d48d68a3a446d6ccc05a6e30f41a036413f3219da926cd021cd09bea28027fe  ./modules/mod-ustawa-zdrowie-psychiczne.md
 dddc7ce793b4f95cab02ccedd43d041890a4174b160dfc442dc8cbbf73f9283c  ./modules/mod-wyroby-medyczne.md
-8a34ed530e512fc5fdaa353498f953d3c757775696759a387dcc28e0804e098d  ./references/CHANGELOG.md
+48b867e92b96e3712a72d775cf0eeb96a68e40b8ec38976bb8e38c576f150840  ./references/CHANGELOG.md
 855248345d0da0b0116e7414a8819b5e9c8ce4113495cb3b8388e40ac593d670  ./references/HISTORIA-ZMIAN-PLIKOW.md
