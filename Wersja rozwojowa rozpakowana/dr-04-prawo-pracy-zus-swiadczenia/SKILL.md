@@ -1,6 +1,6 @@
 ---
 name: dr-04-prawo-pracy-zus-swiadczenia
-version: "3.85"
+version: "3.86"
 description: "Prawo pracy, ZUS i świadczenia: KP, zatrudnienie, rozwiązanie stosunku pracy, ubezpieczenia społeczne, emerytury, renty, KRUS, PFRON i pomoc społeczna."
 dependencies:
   requires:
@@ -104,7 +104,7 @@ Przy sprawach z tej dziedziny rozważ doładowanie (`view`) definicji:
   prawo-polskie-v2/krajowe/shared/mod-niewidomy-prawa-prawne.md, prawo-polskie-v2/krajowe/shared/mod-prawa-obywatelskie-srodki-karne.md)
 
 <!-- lex:wykonuje-aplikacja: REJESTR-MODULOW -->
-## Moduły (51 łącznie — ✓ 51 OK, ☐ 0 STUB; 1 przeniesiony do DR-05)
+## Moduły (56 łącznie — ✓ 56 OK, ☐ 0 STUB; 1 przeniesiony do DR-05)
 
   [✓] OK    mod-KP-current-state-COV
   [✓] OK    mod-SUS-current-state-COV
@@ -347,6 +347,16 @@ AUDIT-JOURNAL.md`.
               (KZP Dz.U. 2021 poz. 1666: utworzenie (10 osób), członkostwo, fundusze, pożyczki, poręczyciele, likwidacja)
   [✓] NOWY  mod-ustawa-sady-pracy-1985-historyczna
               (ustawa z 1985 r. o rozpoznawaniu przez sądy spraw z prawa pracy i ubezpieczeń społecznych — historyczna; dziś KPC, USP, KP dział XII)
+  [✓] NOWY  mod-ustawa-swiadczenie-wychowawcze-800plus
+              (800 plus Dz.U. 2026 poz. 508: uprawnieni, wniosek do ZUS, okres świadczeniowy, nienależne świadczenie, odwołanie)
+  [✓] NOWY  mod-ustawa-fundusz-alimentacyjny
+              (fundusz alimentacyjny Dz.U. 2026 poz. 79: próg dochodowy, bezskuteczna egzekucja, dłużnik alimentacyjny, SKO)
+  [✓] NOWY  mod-ustawa-rodzicielskie-swiadczenie-uzupelniajace
+              (RSU (mama 4+) Dz.U. 2025 poz. 1577: przesłanki, ZUS, ponowne rozpatrzenie, odwołanie do sądu)
+  [✓] NOWY  mod-ustawa-renta-socjalna
+              (renta socjalna Dz.U. 2026 poz. 377: niezdolność do pracy z przyczyn przed 18/25 r.ż., zbieg, zawieszenie, odwołanie)
+  [✓] NOWY  mod-ustawa-karta-duzej-rodziny
+              (Karta Dużej Rodziny Dz.U. 2024 poz. 1512: 3+ dzieci, rodzice dożywotnio, wniosek, odmowa decyzją)
   [✓] NOWY  mod-przepisy-wprowadzajace-DR04
               (przepisy wprowadzające (DR-04): przepisy intertemporalne i przejściowe ustaw wprowadzających, z pominięciem przepisów zmieniających)
 ```

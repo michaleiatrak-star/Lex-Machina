@@ -61,6 +61,11 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | Osoby starsze, koordynacja opieki długoterminowej, bon senioralny | Dz.U. 2026 poz. 986 (akt pierwotny, w życie 7.08.2026); program: Dz.U. 2026 poz. 1277 ✅ [VER] ELI 2026-12-02 | `mod-ustawa-osoby-starsze-opieka-dlugoterminowa-bon-senioralny` | 🟢 B; fresh gate (kryterium dochodowe — M.P.) |
 | Kasy zapomogowo-pożyczkowe (KZP) | Dz.U. 2021 poz. 1666 (akt pierwotny, bez zmian) ✅ [VER] ELI 2026-12-02 | `mod-ustawa-kasy-zapomogowo-pozyczkowe` | 🟢 B |
 | Sądy pracy i ubezpieczeń społecznych — ustawa z 1985 r. (historyczna) | Dz.U. 1985 poz. 85 (akt pierwotny; 8 nowelizacji do 2003 r.) ✅ [VER] ELI 2026-12-02 | `mod-ustawa-sady-pracy-1985-historyczna` | 🟡 historyczna; wykładnia odesłań |
+| Ustawa o pomocy państwa w wychowywaniu dzieci (800 plus) | Dz.U. 2026 poz. 508 t.j. ✅ [VER] ELI 2026-12-19 | `mod-ustawa-swiadczenie-wychowawcze-800plus` | ✅ aktywny; kwalifikatory |
+| Ustawa o pomocy osobom uprawnionym do alimentów (fundusz alimentacyjny) | Dz.U. 2026 poz. 79 t.j. ✅ [VER] ELI 2026-12-19 | `mod-ustawa-fundusz-alimentacyjny` | ✅ aktywny; kwalifikatory |
+| Ustawa o rodzicielskim świadczeniu uzupełniającym | Dz.U. 2025 poz. 1577 t.j. (zm. po t.j.: 2026/1542 [OD 2027-01-01]) ✅ [VER] ELI 2026-12-19 | `mod-ustawa-rodzicielskie-swiadczenie-uzupelniajace` | ✅ aktywny; kwalifikatory |
+| Ustawa o rencie socjalnej | Dz.U. 2026 poz. 377 t.j. ✅ [VER] ELI 2026-12-19 | `mod-ustawa-renta-socjalna` | ✅ aktywny; kwalifikatory |
+| Ustawa o Karcie Dużej Rodziny | Dz.U. 2024 poz. 1512 t.j. ✅ [VER] ELI 2026-12-19 | `mod-ustawa-karta-duzej-rodziny` | ✅ aktywny; kwalifikatory |
 | Przepisy wprowadzające Kodeks pracy | Dz.U. 1974 poz. 142 (akt pierwotny; przepisy intertemporalne) ✅ [VER] ELI 2026-12-02 | `mod-przepisy-wprowadzajace-DR04` | B; intertemporalne |
 
 
@@ -74,7 +79,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 <!-- migawka:start -->
 ## Migawka stanu prawnego
 
-**Zamknięcie stanu:** 2026-12-18 — teksty jednolite i nowelizacje po nich według ELI na ten dzień (`audyt-systemu-v4/scripts/migawka_stanu.py --zamknij`, METODYKA-MODULY-DR W-8). Następne sprawdzenie bada akty ogłoszone po 2026-12-18 (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku co najmniej jednego modułu — do wdrożenia (W-2…W-6), nie stan pozytywny.
+**Zamknięcie stanu:** 2026-12-19 — teksty jednolite i nowelizacje po nich według ELI na ten dzień (`audyt-systemu-v4/scripts/migawka_stanu.py --zamknij`, METODYKA-MODULY-DR W-8). Następne sprawdzenie bada akty ogłoszone po 2026-12-19 (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku co najmniej jednego modułu — do wdrożenia (W-2…W-6), nie stan pozytywny.
 
 | Akt — t.j. albo akt pierwotny (ELI) | Nowelizacje po t.j. / po ogłoszeniu znane w migawce | Otwarte w modułach | Moduły |
 |---|---|---|---|
@@ -84,14 +89,22 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | DU/2021/1666 | — | — | 1 |
 | DU/2023/1784 | — | — | 1 |
 | DU/2024/288 | DU/2026/25 (od 2026-01-27), DU/2026/1123 (od 2028-01-01) | — | 1 |
+| DU/2024/1512 | — | — | 1 |
 | DU/2024/1712 | DU/2025/321 (od 2025-03-15), DU/2025/368 (od 2025-04-09), DU/2025/620 (od 2025-06-01), DU/2025/769 (od 2026-01-01), DU/2026/160 (od 2026-02-27), DU/2026/473 (od 2026-07-08) | — | 1 |
 | DU/2024/1773 | — | — | 1 |
 | DU/2025/236 | — | — | 1 |
+| DU/2025/1577 | DU/2026/1542 (od 2027-01-01) | — | 1 |
 | DU/2025/1644 | DU/2026/26 (od 2027-01-01) | — | 4 |
 | DU/2025/1661 | — | — | 1 |
 | DU/2025/1682 | — | — | 1 |
+| DU/2025/1691 | — | — | 1 |
 | DU/2025/1714 | DU/2026/1296 (od 2026-11-06) | — | 1 |
 | DU/2025/1770 | — | — | 1 |
+| DU/2026/79 | — | — | 1 |
+| DU/2026/143 | DU/2026/846 (od 2026-06-26) | — | 1 |
+| DU/2026/377 | — | — | 1 |
+| DU/2026/468 | DU/2026/473 (od 2026-07-08), DU/2026/830 (od 2026-07-08), DU/2026/1003 (od 2026-10-28), DU/2026/1046 (od 2026-11-05), DU/2026/1296 (od 2026-11-06), DU/2026/1608 (od 2027-01-03) | — | 1 |
+| DU/2026/508 | — | — | 1 |
 | DU/2026/532 | DU/2026/1123 (od 2028-01-01) | — | 1 |
 | DU/2026/549 | DU/2026/1340 (od 2026-10-30) | — | 1 |
 | DU/2026/639 | DU/2026/974 (od 2026-08-05), DU/2026/986 (od 2026-08-07) | — | 1 |

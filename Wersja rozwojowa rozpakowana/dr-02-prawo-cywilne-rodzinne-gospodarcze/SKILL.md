@@ -1,6 +1,6 @@
 ---
 name: dr-02-prawo-cywilne-rodzinne-gospodarcze
-version: "3.154"
+version: "3.155"
 description: "Prawo cywilne, rodzinne i gospodarcze: KC, KPC, spadki, rodzina, spółki, upadłość, restrukturyzacja, windykacja i odpowiedzialność kontraktowa/deliktowa."
 dependencies:
   requires:
@@ -123,7 +123,7 @@ Przy sprawach z tej dziedziny rozważ doładowanie (`view`) definicji:
 - BAS-W35 Nakaz zapłaty: sprzeciw vs zarzuty vs EPU (różne terminy/skutki)
 
 <!-- lex:wykonuje-aplikacja: REJESTR-MODULOW -->
-## Moduły (95 łącznie — rejestracja w SKILL.md; głębokość w MAPA-POKRYCIA)
+## Moduły (97 łącznie — rejestracja w SKILL.md; głębokość w MAPA-POKRYCIA)
 
   [✓] OK    mod-KC-current-state-COV
   [✓] OK    mod-KPC-current-state-COV
@@ -631,6 +631,10 @@ nieobecnej art. 184). Rozgraniczenie od kuratora sądowego
               (obsługa nieobsługiwanych kredytów (dyrektywa 2021/2167) Dz.U. 2025 poz. 146: zezwolenie KNF, obowiązki wobec kredytobiorcy, sankcje)
   [✓] NOWY  mod-ustawa-OIPE-PEPP
               (OIPE/PEPP Dz.U. 2023 poz. 1843: wpłaty od 15 lat, limit, wypłata po 60/55 latach, transfer, małżonek; zm. 2026/1206 od 11.01.2027)
+  [✓] NOWY  mod-ustawa-reklamacje-rynek-finansowy-rzecznik-finansowy
+              (reklamacje na rynku finansowym i Rzecznik Finansowy Dz.U. 2026 poz. 823: reklamacja 30/60 dni, fikcja uwzględnienia, postępowanie pozasądowe RF, wniosek o interwencję)
+  [✓] NOWY  mod-ustawa-rodzinne-ogrody-dzialkowe
+              (ROD Dz.U. 2021 poz. 1073: dzierżawa działkowa, wypowiedzenie i powództwo 30 dni, podwyżka opłat 2 mies., śmierć działkowca)
   [✓] NOWY  mod-przepisy-wprowadzajace-DR02
               (przepisy wprowadzające (DR-02): przepisy intertemporalne i przejściowe ustaw wprowadzających, z pominięciem przepisów zmieniających)
 ```

@@ -458,8 +458,8 @@ web_search: "ustawa praca cudzoziemców Dz.U. 2025 poz. 621 elektronizacja isap"
 ## ANEKS A — OCHRONA TYMCZASOWA: OBYWATELE UKRAINY
 
 **⛔ NAPRAWIONO 2026-07-02 (WARN-27) — ZMIANA SYSTEMOWA OD 5.03.2026:**
-Ustawa specjalna z 12.03.2022 r. (Dz.U. 2022 poz. 583, ostatni znany t.j.
-2025.337) została w ISTOTNYM ZAKRESIE WYGASZONA ustawą z 23.01.2026 r.
+Ustawa specjalna z 12.03.2022 r. (Dz.U. 2022 poz. 583, aktualny t.j.
+Dz.U. 2026 poz. 1293) została w ISTOTNYM ZAKRESIE WYGASZONA ustawą z 23.01.2026 r.
 o wygaszeniu rozwiązań wynikających z ustawy o pomocy obywatelom Ukrainy
 (**Dz.U. 2026 poz. 203**, w życie 5.03.2026 r. — z wyjątkami). Poniższy
 tekst zastępuje poprzednią, częściowo nieaktualną wersję ANEKSU A.
@@ -468,10 +468,21 @@ tekst zastępuje poprzednią, częściowo nieaktualną wersję ANEKSU A.
 źródła):**
 | Zagadnienie | Akt właściwy OD 5.03.2026 | Uwaga |
 |---|---|---|
-| Legalizacja pobytu (beneficjenci ochrony czasowej) | Ustawa o udzielaniu cudzoziemcom ochrony na terytorium RP — ⚠️ numer t.j. WYMAGA POTWIERDZENIA w ISAP (mapa wskazuje 2024.1546, ale znaleziono poszlaki nowszego t.j. — patrz MAPA-AKTOW wiersz "ochrona cudzoziemcom") | przepisy o legalizacji PRZENIESIONE z dawnej specustawy |
+| Legalizacja pobytu (beneficjenci ochrony czasowej) | Ustawa o udzielaniu cudzoziemcom ochrony na terytorium RP — t.j. Dz.U. 2026 poz. 862 (potwierdzono w ELI 2026-12-19) | przepisy o legalizacji PRZENIESIONE z dawnej specustawy |
 | Powierzanie pracy bez zezwolenia | Ustawa o warunkach dopuszczalności powierzania pracy cudzoziemcom na terytorium RP — Dz.U. 2025 poz. 621 | dawny art. 22 specustawy UCHYLONY, przeniesiony tutaj — powiadomienie PUP przez system praca.gov.pl w ciągu 7 dni |
 | Świadczenia rodzinne dla opiekunów tymczasowych dzieci | Ustawa o świadczeniach rodzinnych (Dz.U. 2026 poz. 1240) — znowelizowana ustawą z 23.01.2026 (dodano art. 3a) | nowa kategoria: "opiekun tymczasowy dziecka" / "opiekun wskazany przez władze kraju pochodzenia" |
 | Okres ochrony czasowej dla DOTYCHCZASOWYCH beneficjentów | Trwa do **4.03.2027 r.** (przedłużona decyzją Rady UE 2022/382 i kolejnymi) | NOWY reżim prawny, ta sama data graniczna co poprzednio planowana |
+
+**Kwalifikatory (odczytane w ELI 2026-12-19):**
+| Przepis | Kwalifikator |
+|---|---|
+| UdzOch art. 106 ust. 1–2 (t.j. 2026/862) | pobyt beneficjenta ochrony czasowej legalny od wjazdu do dnia, w którym decyzja Rady UE zachowuje moc; także dziecko urodzone w PL |
+| UdzOch art. 110a ust. 1, 110b | PESEL ze statusem UKR na wniosek w dowolnej gminie; rejestr beneficjentów prowadzi KG SG |
+| UdzOch art. 112 ust. 1, 3, 5 | pomoc MSWiA (pobyt i wyżywienie, max 60 dni od wjazdu); zakwaterowanie zbiorowe dla **grupy wrażliwej** ze statusem UKR (katalog ust. 5) |
+| specustawa art. 42 ust. 3a, 5a, 8, 11 (t.j. 2026/1293; zm. po t.j.: 2026/1604 [OD 2027-01-01], nie zmienia art. 42) | z mocy prawa do **4.03.2027**: wiza krajowa, zezwolenie na pobyt czasowy, karta pobytu, polski dokument tożsamości cudzoziemca, zgoda na pobyt tolerowany, pobyt na wizie Schengen / w ruchu bezwizowym; przedłużona karta pobytu nie uprawnia do przekraczania granicy (ust. 10) |
+| specustawa art. 42 ust. 12a | do 4.03.2027 nie stosuje się art. 142 ust. 1 pkt 3 UoC przy zezwoleniu na pobyt w celu działalności gospodarczej (wpis w CEIDG) |
+| specustawa art. 1–4, 11, 22, 25, 26, 29, 31, 35, 38 | **uchylone** od 5.03.2026 (art. 17 ustawy 2026/203) — nie powołuj jako podstawy |
+| ustawa 2026/203 art. 20 | zaświadczenie z art. 110 ust. 5 UdzOch zachowuje ważność do 4.03.2027 (chyba że nadano status UKR); możliwość nadania UKR bez ponownego wjazdu |
 
 ⭐⭐ NOWE ROZPORZĄDZENIE WYKONAWCZE (dodane 2026-08-08, na żądanie
 użytkownika, treść dostarczona BEZPOŚREDNIO przez użytkownika z

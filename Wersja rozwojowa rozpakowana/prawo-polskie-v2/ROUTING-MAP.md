@@ -269,6 +269,8 @@ ORKA-REG-01–07 + ORKA-META-01–02: metareguły wykładni — stosuj przy KAŻ
 | Ustawa o zwrocie korzyści uzyskanych niesłusznie kosztem Skarbu Państwa lub innych państwowych osób prawnych | Dz.U. 1990 poz. 255 (akt pierwotny; termin z art. 2 upłynął 23.07.1991) ✅ [VER] ELI 2026-12-02 | dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-ustawa-zwrot-korzysci-Skarb-Panstwa-1990.md | ✅ OK |
 | Ustawa o podmiotach obsługujących kredyty i nabywcach kredytów | Dz.U. 2025 poz. 146 (akt pierwotny, w życie 19.02.2025) ✅ [VER] ELI 2026-12-02 | dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-ustawa-podmioty-obslugujace-kredyty-nabywcy.md | ✅ OK |
 | Ustawa o ogólnoeuropejskim indywidualnym produkcie emerytalnym (OIPE/PEPP) | Dz.U. 2023 poz. 1843 (akt pierwotny); zm. 2026/1206 [OD 2027-01-11: 2026/1206] (art. 39 — art. 9) ✅ [VER] ELI 2026-12-02 | dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-ustawa-OIPE-PEPP.md | ✅ OK |
+| Ustawa o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej | Dz.U. 2026 poz. 823 t.j. (zm. po t.j.: 2026/1098 [OD 2027-01-01], 2026/1206 [OD 2027-01-11]) | dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-ustawa-reklamacje-rynek-finansowy-rzecznik-finansowy.md | ✅ OK |
+| Ustawa o rodzinnych ogrodach działkowych | Dz.U. 2021 poz. 1073 t.j. | dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-ustawa-rodzinne-ogrody-dzialkowe.md | ✅ OK |
 | Przepisy wprowadzające ustawę - Prawo przedsiębiorców oraz inne ustawy dotyczące działalności gospodarczej | Dz.U. 2018 poz. 650 (akt pierwotny; przepisy intertemporalne) ✅ [VER] ELI 2026-12-02 | dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-przepisy-wprowadzajace-DR02.md | ✅ OK |
 | Przepisy wprowadzające ustawę o zasadach zarządzania mieniem państwowym | Dz.U. 2016 poz. 2260 (akt pierwotny; przepisy intertemporalne) ✅ [VER] ELI 2026-12-02 | dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-przepisy-wprowadzajace-DR02.md | ✅ OK |
 | Przepisy wprowadzające ustawę o działalności pożytku publicznego i o wolontariacie | Dz.U. 2003 poz. 874 (akt pierwotny; przepisy intertemporalne) ✅ [VER] ELI 2026-12-02 | dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-przepisy-wprowadzajace-DR02.md | ✅ OK |
@@ -400,6 +402,7 @@ ORKA-REG-01–07 + ORKA-META-01–02: metareguły wykładni — stosuj przy KAŻ
 | Rejestracja current-state: Kodeks karny wykonawczy | bieżący stan ELI/ISAP | dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KKW-current-state-COV.md | ✅ current-state COV |
 | KPW — indeks current-state | bieżący stan ELI/ISAP | dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KPW-kodeks-postepowania-w-sprawach-o-wykroczenia.md | ✅ current-state COV |
 | Narkomania — indeks current-state | bieżący stan ELI/ISAP | dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-narkomania-current-state-COV.md | ✅ current-state COV |
+| Ustawa o ochronie i pomocy dla pokrzywdzonego i świadka | Dz.U. 2026 poz. 1306 t.j. | dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-ustawa-ochrona-pokrzywdzonego-swiadka.md | ✅ OK |
 | Przepisy wprowadzające Kodeks postępowania w sprawach o wykroczenia | Dz.U. 2001 poz. 1149 (akt pierwotny; przepisy intertemporalne) ✅ [VER] ELI 2026-12-02 | dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-przepisy-wprowadzajace-DR03.md | ✅ OK |
 | Przepisy wprowadzające Kodeks karny skarbowy | Dz.U. 1999 poz. 931 (akt pierwotny; przepisy intertemporalne) ✅ [VER] ELI 2026-12-02 | dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-przepisy-wprowadzajace-DR03.md | ✅ OK |
 | Przepisy wprowadzające Kodeks postępowania karnego | Dz.U. 1997 poz. 556 (akt pierwotny; przepisy intertemporalne) ✅ [VER] ELI 2026-12-02 | dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-przepisy-wprowadzajace-DR03.md | ✅ OK |
@@ -471,6 +474,11 @@ ORKA-REG-01–07 + ORKA-META-01–02: metareguły wykładni — stosuj przy KAŻ
 | Ustawa o osobach starszych i koordynacji opieki długoterminowej (bon senioralny) | Dz.U. 2026 poz. 986 (akt pierwotny, w życie 7.08.2026); program: Dz.U. 2026 poz. 1277 ✅ [VER] ELI 2026-12-02 | dr-04-prawo-pracy-zus-swiadczenia/modules/mod-ustawa-osoby-starsze-opieka-dlugoterminowa-bon-senioralny.md | ✅ OK |
 | Ustawa o kasach zapomogowo-pożyczkowych | Dz.U. 2021 poz. 1666 (akt pierwotny, bez zmian) ✅ [VER] ELI 2026-12-02 | dr-04-prawo-pracy-zus-swiadczenia/modules/mod-ustawa-kasy-zapomogowo-pozyczkowe.md | ✅ OK |
 | Ustawa o rozpoznawaniu przez sądy spraw z zakresu prawa pracy i ubezpieczeń społecznych (1985, historyczna) | Dz.U. 1985 poz. 85 (akt pierwotny; 8 nowelizacji do 2003 r.) ✅ [VER] ELI 2026-12-02 | dr-04-prawo-pracy-zus-swiadczenia/modules/mod-ustawa-sady-pracy-1985-historyczna.md | ✅ OK |
+| Ustawa o pomocy państwa w wychowywaniu dzieci (800 plus) | Dz.U. 2026 poz. 508 t.j. | dr-04-prawo-pracy-zus-swiadczenia/modules/mod-ustawa-swiadczenie-wychowawcze-800plus.md | ✅ OK |
+| Ustawa o pomocy osobom uprawnionym do alimentów (fundusz alimentacyjny) | Dz.U. 2026 poz. 79 t.j. | dr-04-prawo-pracy-zus-swiadczenia/modules/mod-ustawa-fundusz-alimentacyjny.md | ✅ OK |
+| Ustawa o rodzicielskim świadczeniu uzupełniającym | Dz.U. 2025 poz. 1577 t.j. (zm. po t.j.: 2026/1542 [OD 2027-01-01]) | dr-04-prawo-pracy-zus-swiadczenia/modules/mod-ustawa-rodzicielskie-swiadczenie-uzupelniajace.md | ✅ OK |
+| Ustawa o rencie socjalnej | Dz.U. 2026 poz. 377 t.j. | dr-04-prawo-pracy-zus-swiadczenia/modules/mod-ustawa-renta-socjalna.md | ✅ OK |
+| Ustawa o Karcie Dużej Rodziny | Dz.U. 2024 poz. 1512 t.j. | dr-04-prawo-pracy-zus-swiadczenia/modules/mod-ustawa-karta-duzej-rodziny.md | ✅ OK |
 | Przepisy wprowadzające Kodeks pracy | Dz.U. 1974 poz. 142 (akt pierwotny; przepisy intertemporalne) ✅ [VER] ELI 2026-12-02 | dr-04-prawo-pracy-zus-swiadczenia/modules/mod-przepisy-wprowadzajace-DR04.md | ✅ OK |
 
 ---
@@ -509,6 +517,7 @@ ORKA-REG-01–07 + ORKA-META-01–02: metareguły wykładni — stosuj przy KAŻ
 | Wojewoda i administracja rządowa — moduł lokalny DR-05 | bieżący stan ELI/ISAP | dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-ustawa-wojewoda-administracja-rzadowa.md | ✅ aktywny |
 | Ustawa o udziale Rzeczypospolitej Polskiej w systemie Eurodac | Dz.U. 2026 poz. 760 (akt pierwotny, w życie 12.06.2026) ✅ [VER] ELI 2026-12-02 | dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-ustawy-Eurodac-EES-systemy-UE-granica.md | ✅ OK |
 | Ustawa o udziale Rzeczypospolitej Polskiej w Systemie Wjazdu/Wyjazdu (EES) | Dz.U. 2024 poz. 1688 (akt pierwotny, w życie z dniem z decyzji KE; zm. 2025/1794 art. 9) ✅ [VER] ELI 2026-12-02 | dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-ustawy-Eurodac-EES-systemy-UE-granica.md | ✅ OK |
+| Ustawa o Karcie Polaka | Dz.U. 2026 poz. 76 t.j. | dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-ustawa-karta-polaka.md | ✅ OK |
 | Przepisy wprowadzające ustawę - Prawo o ustroju sądów administracyjnych i ustawę - Prawo o postępowaniu przed sądami administracyjnymi | Dz.U. 2002 poz. 1271 (akt pierwotny; przepisy intertemporalne) ✅ [VER] ELI 2026-12-02 | dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-przepisy-wprowadzajace-DR05.md | ✅ OK |
 | Przepisy wprowadzające ustawy reformujące funkcjonowanie gospodarki i administracji publicznej | Dz.U. 1996 poz. 497 (akt pierwotny; przepisy intertemporalne) ✅ [VER] ELI 2026-12-02 | dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-przepisy-wprowadzajace-DR05.md | ✅ OK |
 
@@ -863,6 +872,7 @@ ORKA-REG-01–07 + ORKA-META-01–02: metareguły wykładni — stosuj przy KAŻ
 | Ustawa o rzecznikach patentowych (zawód, zawód zaufania publicznego) | Dz.U. 2026 poz. 778 t.j. ✅ VER 2026-07-04 (sync z dr-12; poprzedni wpis "2025.591" był błędny — to rozporządzenie wykonawcze, nie t.j. ustawy; poprzedni prawidłowy t.j. Dz.U. 2024 poz. 749) + Dz.U. 2025 poz. 1679 (nowelizacja, w życie 3.02.2026) | dr-12-sadownictwo-prokuratura-zawody-prawnicze/modules/mod-ustawa-rzecznicy-patentowi-zawod.md | ✅ OK |
 | Techniki mediacyjne i negocjacyjne (DR-12, uzupełnienie do mod-KPC-arbitraz-mediacja-ADR) | ⚠️ w dużej mierze wiedza fachowa/doktryna, nie sam akt prawny | dr-12-sadownictwo-prokuratura-zawody-prawnicze/modules/mod-techniki-mediacyjne-negocjacyjne.md | ✅ NOWY 2026-07-18 (dopisane do głównej mapy — synchronizacja z DR-MAPA-AKTOW) |
 | Ustawa o lekarzu sądowym | Dz.U. 2007 poz. 849 (akt pierwotny; zm. 2008/293, 2011/622) ✅ [VER] ELI 2026-12-02 | dr-12-sadownictwo-prokuratura-zawody-prawnicze/modules/mod-ustawa-lekarz-sadowy.md | ✅ OK |
+| Ustawa o nieodpłatnej pomocy prawnej, nieodpłatnym poradnictwie obywatelskim oraz edukacji prawnej | Dz.U. 2026 poz. 44 t.j. | dr-12-sadownictwo-prokuratura-zawody-prawnicze/modules/mod-ustawa-nieodplatna-pomoc-prawna.md | ✅ OK |
 | Przepisy wprowadzające ustawę - Prawo o prokuraturze | Dz.U. 2016 poz. 178 (akt pierwotny; przepisy intertemporalne) ✅ [VER] ELI 2026-12-02 | dr-12-sadownictwo-prokuratura-zawody-prawnicze/modules/mod-przepisy-wprowadzajace-DR12.md | ✅ OK |
 
 ---
@@ -1045,17 +1055,17 @@ audyt-systemu-v4/references/AUDIT-JOURNAL.md, AUDYT-2026-06-14f.*
 | Dziedzina | Zamknięcie stanu | Teksty jednolite | Nowelizacje po t.j. | Otwarte |
 |---|---|---:|---:|---:|
 | dr-01-ustroj-konstytucyjny-i-zrodla-prawa | 2026-12-18 | 22 | 17 | 0 |
-| dr-02-prawo-cywilne-rodzinne-gospodarcze | 2026-12-19 | 68 | 70 | 0 |
-| dr-03-prawo-karne-wykroczenia-egzekucja | 2026-12-18 | 14 | 15 | 0 |
-| dr-04-prawo-pracy-zus-swiadczenia | 2026-12-18 | 27 | 27 | 0 |
-| dr-05-prawo-administracyjne-sadowoadministracyjne | 2026-12-16 | 17 | 3 | 0 |
+| dr-02-prawo-cywilne-rodzinne-gospodarcze | 2026-12-19 | 70 | 72 | 0 |
+| dr-03-prawo-karne-wykroczenia-egzekucja | 2026-12-19 | 15 | 15 | 0 |
+| dr-04-prawo-pracy-zus-swiadczenia | 2026-12-19 | 35 | 35 | 0 |
+| dr-05-prawo-administracyjne-sadowoadministracyjne | 2026-12-19 | 18 | 3 | 0 |
 | dr-06-podatki-finanse-publiczne-aml | 2026-12-18 | 34 | 83 | 0 |
 | dr-07-zamowienia-publiczne-fundusze-ue | 2026-12-18 | 17 | 23 | 0 |
 | dr-08-samorzad-terytorialny-prawo-lokalne | 2026-12-16 | 30 | 30 | 0 |
 | dr-09-budownictwo-srodowisko-energia-transport | 2026-12-18 | 49 | 70 | 0 |
 | dr-10-zdrowie-farmacja-zywnosc-rolnictwo | 2026-12-18 | 52 | 56 | 0 |
 | dr-11-cyfrowe-cyber-ai-dane-ip | 2026-12-18 | 24 | 30 | 0 |
-| dr-12-sadownictwo-prokuratura-zawody-prawnicze | 2026-12-18 | 21 | 56 | 0 |
+| dr-12-sadownictwo-prokuratura-zawody-prawnicze | 2026-12-19 | 22 | 56 | 0 |
 | dr-13-sluzby-bezpieczenstwo-informacje-niejawne | 2026-12-18 | 27 | 76 | 0 |
 | dr-14-prawo-ue-miedzynarodowe-prawa-czlowieka | 2026-12-16 | 10 | 12 | 0 |
 | dr-15-compliance-iso-governance-audyt | 2026-12-18 | 13 | 18 | 0 |

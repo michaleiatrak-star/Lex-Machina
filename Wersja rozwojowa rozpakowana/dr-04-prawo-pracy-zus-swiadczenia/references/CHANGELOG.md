@@ -1,5 +1,6 @@
 # CHANGELOG — dr-04-prawo-pracy-zus-swiadczenia
 
+- 3.86 (2026-12-19): NOWE moduły z kwalifikatorami ELI: 800 plus (2026/508), fundusz alimentacyjny (2026/79), RSU (2025/1577), renta socjalna (2026/377), Karta Dużej Rodziny (2024/1512)
 - 3.85 (2026-12-19): indeks WZORY-URZEDOWE.md: formularze urzędów (ZUS, KRUS, KAS, MS, biznes.gov.pl, e-Justice) jako spis kategorii z liczbą i odesłaniem do indeks-<URZĄD>.md w JUR:wzory-urzedowe
 - 3.84 (2026-12-19): WZORY-URZEDOWE.md dziedziny: wzory z rozporządzeń (rejestr JUR:wzory-urzedowe, ELI), czytane przez indeks prawa aplikacji z codzienną kontrolą zmian; odesłanie w SKILL.md
 - 3.83 (2026-12-19): MAPA-AKTOW typowe sprawy: podleganie ubezpieczeniom z umowy zlecenia (odwołanie od decyzji ZUS), orzeczenie o stopniu niepełnosprawności

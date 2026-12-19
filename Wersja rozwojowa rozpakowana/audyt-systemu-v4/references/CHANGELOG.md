@@ -1,5 +1,6 @@
 # CHANGELOG — audyt-systemu-v4
 
+- 6.295 (2026-12-19): mapa Dz.U.: 9 aktów popularnych spraw (2026/823, 508, 377, 79, 76, 44; 2025/1577; 2024/1512; 2021/1073)
 - 6.294 (2026-12-19): wzory_urzedowe.py: wlacz-urzedy, aktualizuj-urzedy (crawler w katalogu tymczasowym usuwanym po przebiegu, ochrona przed ubytkiem > 10% wpisów, poprzednia kopia przy niedostępnym pliku), indeksy urzędów; crawlery scripts/wzory/crawl_*.py; kontrola online akceptuje USUNIETY i zgłasza BŁĄD jako ostrzeżenie
 - 6.293 (2026-12-19): wzory_urzedowe.py (rejestr wzorów z ELI i urzędów, kopie z proweniencją poza paczką, kontrola offline/online, indeksy dziedzin); T54 w regresji i mutacja w T49; workflow tygodniowy
 - 6.292 (2026-12-19): F-246 MOD-PEER-REVIEW 2.1.0: trzecia rola przeciwnik-procesowy (pełnomocnik drugiej strony; PP-1 rejestr atrybucji, PP-2..PP-6); reguła R-8 - twierdzenie przypisane przeciwnikowi bez źródła w jego pismach = KRYTYCZNA; rejestr_twierdzen.py: flaga ATRYBUCJA łapie formy rzeczownikowe (Zastrzeżenie, że / stanowisko, iż), test

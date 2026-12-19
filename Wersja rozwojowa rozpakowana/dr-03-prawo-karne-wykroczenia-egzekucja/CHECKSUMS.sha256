@@ -1,8 +1,8 @@
-6be4eb6ed6cff0d89bab5191005bf421aa9ef5148e95228faeb58ffd8bc90fc7  ./KATALOG-TJ.md
-8e6c351e91fab87d54beab3f0c517a0dc42bc4c91d00620e77481aec95a7b689  ./MAPA-AKTOW.md
+3d2451e2075b71236aea17836953af699c6eb3ff956176b13efc73a2199435a2  ./KATALOG-TJ.md
+8c7794d9a4dfee098efd28ce8e6739a8a37b6515f9aa1ee13f2c89908d3f0202  ./MAPA-AKTOW.md
 87997b6a2385ed2002d50f985ffdb901e4da816ad1bd9efdbd91586ff4e0859b  ./MAPA-POKRYCIA.md
 7114bc8b687168e76fb874a553183db97691e69a7864d60a31f348a6e408dc3f  ./PORTABILITY-MANIFEST.md
-78a71b7d79fbad7c47af334adbc7895725cb08c7aea44751f3b64b3a478e7a87  ./SKILL.md
+f569148dc5b65ef4c11023365933e6679cb8c2aecc74a0d55c6eaa1bda4be4a8  ./SKILL.md
 89ed3ca62a1e2340b89b8c4c5f9fcc52bf8119732cc3423b4d66c6d6b9fd8d80  ./WZORY-URZEDOWE.md
 d015e63761fe4291d6a7faa309515a05d52d9d0e65242b36d2693f056fef03b1  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
@@ -45,7 +45,7 @@ d8ecc2291f48cf3edc797412403ed7fc8fe2bf83c89365b3931ee19104dcceb5  ./modules/mod-
 227ec56517367421534871d0c7ad5a106b22bb9118029898a7e8c25bca05ec11  ./modules/mod-KK-cyberprzestepstwa-szczegolowy.md
 9ca9d7518a99b59bfc9432ffd6d81060f706c1c76d773672f8007068749e0539  ./modules/mod-KK-kodeks-karny.md
 05224ce2c0e0ecaceae68d860089944680ea5b595e3e715bb1a36366f1fffc1b  ./modules/mod-KK-kwalifikator-karnomaterialny.md
-4ae3ebd69062ff700e36245d957503efd44e40c75b53f5cab66b28601bef2a1d  ./modules/mod-KK-przemoc-domowa-szczegolowy.md
+3781844cab19ee36c942ac5f8b20366dfe7c8b49f4749413cc68358fb3c03a9d  ./modules/mod-KK-przemoc-domowa-szczegolowy.md
 eb8b2f26b6914d2945fe5044dd74da256605bee6001c6942f1cccc78337b169c  ./modules/mod-KK-slupy-fikcyjna-reprezentacja-spolki.md
 1e57cf5bf38d0d350860c6df67c374bbf4518f0e347e8b1f2586e0c9d05a508a  ./modules/mod-KKS-karny-skarbowy-i-AML.md
 9e04bda5add85e3481e9ee5c44b20812110943a9bce0496868fd265c30486361  ./modules/mod-KKW-current-state-COV.md
@@ -86,5 +86,6 @@ d2c164bada1da129da53d11263faddae96ffc3ff35ffe3d8cc82efcf822495ce  ./modules/mod-
 82aec757320bb6ff0be95898946ddc71cbb2be7b66cbf7910a2296716bb77f9c  ./modules/mod-ustawa-narkomania.md
 47c088ae3c84f734201e86bf6deeaebfe1a45fbf049120d801aafe2e8bf657cf  ./modules/mod-ustawa-odpowiedzialnosc-podmiotow-zbiorowych.md
 70499642a16b4ddc19ba182064cff469a52ab341a4ba7ee4832948a3bae968a2  ./modules/mod-ustawa-oplaty-w-sprawach-karnych.md
-c51d2c0ebde2c848601f470614f0dc6ee1f4d2d41823c636177af9f7831af144  ./references/CHANGELOG.md
+87aaab7497239354a7eb76738c21b9f74e6ff37341e77c87ccb9dd7998f976f1  ./references/CHANGELOG.md
 c537bcd52ab8b224148b204932e65753214dbef21468654ff293799339ba752d  ./references/HISTORIA-ZMIAN-PLIKOW.md
+31380a42959b9871e04edddb613836aeb5661a6bdb988a6919ffed4195d8984f  ./modules/mod-ustawa-ochrona-pokrzywdzonego-swiadka.md
