@@ -1,5 +1,6 @@
 # CHANGELOG — dr-02-prawo-cywilne-rodzinne-gospodarcze
 
+- 3.148 (2026-12-19): MAPA-AKTOW: wiersze typowych spraw — KC zobowiązania (przedawnienie zapłaty faktury, odsetki, delikt: zniszczenie rzeczy, odszkodowanie) i KPC (nakaz zapłaty, postępowanie upominawcze i nakazowe, EPU, sprzeciw) — dobór modułu przez aplikację; bez zmian treści prawa
 - 3.147 (2026-12-18): W-6: KPK 2026/1600 w mocy od 2026-12-18 — znaczniki [OD] zamienione na brzmienie obowiązujące (nagłówki), daty przeglądu 2026-12-18; migawka zamknięta
 - 3.146 (2026-12-18): mod-KC-konsumenckie: bramka „przedsiębiorca na prawach konsumenta” (art. 7aa ust. 1–2 UPK; art. 385⁵, 556⁴, 556⁵ KC — bez art. 563 i 567 § 2; oświadczenie od 27.11.2025, art. 13 ustawy 2025/1172); korekta domniemania niezgodności towaru: 2 lata, nie 1 rok (art. 43c ust. 1 UPK); mod-ustawa-prawa-konsumenta: odesłanie w kwalifikatorze B2C (ELI 2026-12-18: UPK t.j. 2026/1244, KC t.j. 2026/795)
 - 3.145 (2026-12-18): mod-KC-zlecenie-uslugi — umowa zlecenia i umowy o świadczenie usług (art. 734–752 KC; t.j. Dz.U. 2026 poz. 795, ELI 2026-12-18, brak zmian po t.j.); wiersz w MAPA-AKTOW, migawka DR-02 zamknięta 2026-12-18
