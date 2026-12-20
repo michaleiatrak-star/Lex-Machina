@@ -2,7 +2,7 @@
 """Wykrywa nowe pozycje Dz.U. przez publiczne API Sejm ELI.
 
 Skrypt tylko tworzy raport do ręcznego audytu. Nie zmienia map Dz.U.
-Używa działającego endpointu rocznego `/eli/acts/DU/{rok}` i filtruje
+Używa endpointu rocznego `/eli/acts/DU/{rok}?offset=0` (bez parametru 404) i filtruje
 lokalnie po dacie publikacji. Błąd API kończy proces kodem różnym od zera.
 """
 
@@ -26,7 +26,7 @@ def wczytaj_numery_z_mapy(sciezka_mapy: Path) -> set[str]:
 
 
 def pobierz_rok(rok: int) -> list[dict]:
-    with urllib.request.urlopen(f"{ELI_BASE_URL}/{rok}", timeout=TIMEOUT_S) as resp:
+    with urllib.request.urlopen(f"{ELI_BASE_URL}/{rok}?offset=0", timeout=TIMEOUT_S) as resp:
         return json.load(resp).get("items", [])
 
 

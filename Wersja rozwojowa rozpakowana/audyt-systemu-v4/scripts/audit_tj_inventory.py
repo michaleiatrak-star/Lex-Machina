@@ -141,7 +141,8 @@ def expected_act_title(cell: str) -> str:
 
 
 def fetch_year(year: int) -> dict[int, dict]:
-    url = f"https://api.sejm.gov.pl/eli/acts/DU/{year}"
+    # Indeks roczny bez parametrów zwraca 404 (API Sejmu, od 2026-12-20); z offset=0 pełna lista.
+    url = f"https://api.sejm.gov.pl/eli/acts/DU/{year}?offset=0"
     last_error = None
     for attempt in range(3):
         try:

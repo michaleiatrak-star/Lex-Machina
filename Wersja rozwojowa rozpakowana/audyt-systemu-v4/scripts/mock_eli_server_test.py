@@ -63,7 +63,7 @@ PRZYKLADOWA_ODPOWIEDZ_ELI = {
 class MockEliHandler(http.server.BaseHTTPRequestHandler):
     def do_GET(self):
         # produkcja odpytuje indeks roczny: /eli/acts/DU/{rok}
-        if self.path.rstrip("/").endswith("/eli/acts/DU/{}".format(ROK_TESTOWY)):
+        if self.path.split("?", 1)[0].rstrip("/").endswith("/eli/acts/DU/{}".format(ROK_TESTOWY)):
             body = json.dumps(PRZYKLADOWA_ODPOWIEDZ_ELI).encode("utf-8")
             self.send_response(200)
             self.send_header("Content-Type", "application/json")
