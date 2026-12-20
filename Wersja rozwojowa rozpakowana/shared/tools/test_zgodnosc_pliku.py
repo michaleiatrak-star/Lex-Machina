@@ -72,6 +72,26 @@ class Zgodnosc(unittest.TestCase):
         self.assertIn("FILE CHECK FAIL", wynik.stdout)
         self.assertIn("2 500,00", wynik.stdout)
 
+    def test_docx_lista_numerowana_automatycznie(self):
+        # Word i docx-js zapisują numer listy w w:numPr, nie w tekście: spis nadal ma 2 pozycje.
+        import docx
+        with tempfile.TemporaryDirectory() as tmp:
+            projekt = os.path.join(tmp, "projekt.md")
+            with open(projekt, "w", encoding="utf-8") as f:
+                f.write(PROJEKT)
+            d = docx.Document()
+            tresc, spis = PROJEKT.split("Załączniki:")
+            for linia in tresc.split("\n"):
+                d.add_paragraph(linia)
+            d.add_paragraph("Załączniki:")
+            for pozycja in ("umowa z 12.03.2026", "wezwanie do zapłaty"):
+                d.add_paragraph(pozycja, style="List Number")
+            plik = os.path.join(tmp, "pismo.docx")
+            d.save(plik)
+            wynik = subprocess.run([sys.executable, os.path.join(_TU, "zgodnosc_pliku.py"), "--projekt", projekt,
+                                    "--plik", plik], capture_output=True, text=True)
+        self.assertEqual(wynik.returncode, 0, wynik.stdout + wynik.stderr)
+
     def test_self_test(self):
         self.assertEqual(z.self_test(), 0)
 
