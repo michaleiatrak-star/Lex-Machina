@@ -1,0 +1,350 @@
+POLA JASNE WYPEŁNIA WNIOSKODAWCA, POLA CIEMNE WYPEŁNIA WŁAŚCIWY ORGAN. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+1. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić) zainteresowanego będącego stroną postępowania1)
+2. Nr dokumentu
+3. Status
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+ORD-WS
+Wniosek wspólny o wydanie interpretacji indywidualnej 2)
+Wzór wniosku jest przeznaczony dla dwóch lub więcej zainteresowanych uczestniczących w tym samym zaistniałym stanie faktycznym albo mających uczestniczyć w tym samym
+zdarzeniu przyszłym. Wniosek składa zainteresowany wskazany przez pozostałych zainteresowanych jako strona postępowania.
+Podstawa prawna:
+art. 14b § 1 w związku z art. 14r § 1 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa, zwanej dalej „Ordynacją podatkową”
+Organ, do którego
+kierowany jest wniosek:
+Dyrektor Krajowej Informacji Skarbowej
+A. Zakres i cel złożenia wniosku
+A.1. Rodzaj sprawy3)
+4. Rodzaj sprawy (zaznaczyć właściwy kwadrat):
+❑ 1. podatek dochodowy od osób prawnych
+❑ 2. podatek dochodowy od osób fizycznych
+❑ 3. podatek od towarów i usług
+❑ 4. podatek akcyzowy
+❑ 5. podatek od czynności cywilnoprawnych
+❑ 6. podatek od spadków i darowizn
+❑ 7. Ordynacja podatkowa
+❑ 8. podatek od wydobycia niektórych kopalin
+9.
+inne
+(np.
+podatek
+od
+gier,
+podatek
+od
+niektórych
+instytucji
+finansowych,
+zasady ewidencji i identyfikacji podatników i płatników)
+❑
+A.2. Cel złożenia wniosku
+5. Cel złożenia wniosku (zaznaczyć właściwy kwadrat):
+❑1. złożenie wniosku
+❑2. uzupełnienie wniosku
+B. Dane zainteresowanego będącego stroną postępowania4)
+* dotyczy zainteresowanych będących osobami fizycznymi
+** dotyczy zainteresowanych niebędących osobami fizycznymi
+B.1. Dane identyfikacyjne
+6. Rodzaj zainteresowanego (zaznaczyć właściwy kwadrat):
+❑ 1. osoba fizyczna ❑ 2. osoba prawna ❑ 3. jednostka organizacyjna niemająca osobowości prawnej ❑ 4. podatkowa grupa kapitałowa ❑ 5. inny
+7. Nazwisko, pierwsze imię* / Nazwa pełna**
+8. Numer i seria dokumentu stwierdzającego tożsamość*5), 6)
+9. Zagraniczny numer identyfikacyjny do celów podatkowych5), 6)
+10. Rodzaj dokumentu stwierdzającego tożsamość / nazwa numeru identyfikacyjnego do
+celów podatkowych5)
+11. Kraj wydania dokumentu stwierdzającego tożsamość / kraj nadania numeru
+identyfikacyjnego do celów podatkowych5)
+12. Rodzaj rejestru, do którego wpisany jest zainteresowany (zaznaczyć właściwy kwadrat):**7)
+❑
+1. Krajowy Rejestr Sądowy (KRS)
+13. Nazwa rejestru (wypełnić w przypadku zaznaczenia kwadratu nr 3 w poz. 12)**
+❑ 2. rejestr fundacji rodzinnych (RFR)
+❑ 3. inny
+14. Numer we właściwym rejestrze wskazanym w poz. 12**7)
+B.2. Status zainteresowanego
+15. Status (zaznaczyć właściwy kwadrat):
+❑ 1. podatnik ❑ 2. płatnik ❑ 3. inkasent
+❑ 5. zamawiający w rozumieniu przepisów prawa zamówień publicznych
+❑ 7. zamawiający w rozumieniu przepisów o umowie koncesji na roboty budowlane
+❑ 4. osoba trzecia w rozumieniu art. 110–117e Ordynacji podatkowej
+❑ 6. podmiot publiczny w rozumieniu przepisów o partnerstwie publiczno-prywatnym
+❑ 8. inny
+lub usługi
+B.3. Adres zamieszkania* / adres siedziby** zainteresowanego
+16. Kraj
+19. Gmina
+23. Miejscowość
+17. Województwo
+20. Ulica
+18. Powiat
+21. Nr domu
+22. Nr lokalu
+24. Kod pocztowy
+ORD-WS(6)
+1/8
+POLA JASNE WYPEŁNIA WNIOSKODAWCA, POLA CIEMNE WYPEŁNIA WŁAŚCIWY ORGAN. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+B.4. Adres do doręczeń zainteresowanego
+Poz. od 25 do 33 należy wypełnić tylko wówczas, gdy adres do doręczeń jest inny niż adres zamieszkania / adres siedziby.
+25. Kraj
+26. Województwo
+28. Gmina
+27. Powiat
+29. Ulica
+30. Nr domu
+32. Miejscowość
+31. Nr lokalu
+33. Kod pocztowy
+C. Organy podatkowe właściwe dla zainteresowanego będącego stroną postępowania ze względu na sprawę
+będącą przedmiotem interpretacji indywidualnej
+34. Nazwa i adres organu podatkowego lub organów podatkowych (Naczelnik Urzędu Skarbowego, Naczelnik Urzędu Celno-Skarbowego)
+D. Pełnomocnicy i przedstawiciele zainteresowanego będącego stroną postępowania 8)
+D.1. Informacja o pełnomocniku do doręczeń lub dane przedstawiciela9)
+Poz. od 35 do 41 należy wypełnić w celu wskazania pełnomocnika do doręczeń, o którym mowa w art. 138g Ordynacji podatkowej (jeżeli w tej sprawie ustanowiono
+więcej niż jednego pełnomocnika), lub jeżeli zainteresowany będący stroną postępowania działa przez przedstawiciela, o którym mowa w art. 145 Ordynacji
+podatkowej (np. opiekuna prawnego, kuratora).
+35. Pierwsze imię
+36. Nazwisko
+37. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić) pełnomocnika do doręczeń lub przedstawiciela10)
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+38. Numer i seria dokumentu stwierdzającego tożsamość11)
+39. Zagraniczny numer identyfikacyjny11), 12)
+40. Rodzaj dokumentu stwierdzającego tożsamość / nazwa numeru identyfikacyjnego11)
+41. Kraj wydania dokumentu stwierdzającego / kraj nadania numeru identyfikacyjnego11)
+D.2. Adres do doręczeń przedstawiciela
+Poz. od 42 do 51 należy wypełnić tylko wówczas, gdy zainteresowany działa przez przedstawiciela, o którym mowa w art. 145 Ordynacji podatkowej
+(np. opiekuna prawnego, kuratora).
+42. Kraj
+43. Województwo
+45. Gmina
+44. Powiat
+46. Ulica
+47. Nr domu
+49. Miejscowość
+48. Nr lokalu
+50. Kod pocztowy
+51. Inne informacje ułatwiające kontakt z przedstawicielem (nr telefonu lub adres e-mail)13)
+E. Informacja o wnioskodawcy (grupie zainteresowanych)
+52. Ogólna liczba zainteresowanych (liczba ta powinna odpowiadać liczbie
+wszystkich zainteresowanych składających wniosek wspólny):
+└────┴────┘
+53. Liczba zainteresowanych niebędących stronami postępowania
+(liczba ta powinna odpowiadać liczbie dołączonych do wniosku
+załączników ORD-WS/B):
+└────┴────┘
+F. Przedmiot wniosku
+54. Rodzaj (zaznaczyć właściwe kwadraty):
+55. Liczba zaistniałych stanów faktycznych
+❑ 1. zaistniały stan faktyczny
+❑ 2. zdarzenie przyszłe
+56. Liczba zdarzeń przyszłych
+57. Przepisy prawa podatkowego (należy wskazać oznaczenie przepisów wraz z nazwą aktu prawnego do każdego z przedstawionych we wniosku stanowisk odnośnie do zaistniałego stanu
+faktycznego lub zdarzenia przyszłego, bez przytaczania treści przepisów)
+ORD-WS(6)
+2/8
+POLA JASNE WYPEŁNIA WNIOSKODAWCA, POLA CIEMNE WYPEŁNIA WŁAŚCIWY ORGAN. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+G. Wysokość, sposób uiszczenia i zwrotu opłaty
+Opłatę za wniosek uiszcza się na rachunek Krajowej Informacji Skarbowej nr 25 1010 1212 0064 6422 3100 0000
+58. Wysokość opłaty (iloczyn ustawowej opłaty i sumy liczb z poz. 55 i 56 i pomnożony przez liczbę z poz. 52)14)
+59. Dowód uiszczenia opłaty (zaznaczyć właściwy kwadrat):
+❑
+1. został dołączony do wniosku
+60. Sposób zwrotu nienależnej opłaty (zaznaczyć właściwy kwadrat):
+❑ 2. zostanie dostarczony do organu w terminie 7 dni od dnia złożenia wniosku
+❑ 1. zwrot na rachunek, z którego uiszczono opłatę za wniosek
+❑ 2. zwrot na rachunek wskazany w poz. 64
+❑ 3. zwrot przekazem pocztowym na adres wskazany w poz. 72–81
+G.1. Numer i dane właściciela rachunku bankowego lub rachunku w spółdzielczej kasie oszczędnościowokredytowej (SKOK) właściwego do zwrotu nienależnej opłaty (należy wypełnić, jeżeli w poz. 60 zaznaczono kwadrat nr 2)
+* dotyczy właściciela rachunku będącego osobą fizyczną
+** dotyczy właściciela rachunku niebędącego osobą fizyczną
+62. Kod SWIFT15)
+61. Kraj siedziby banku (oddziału) / SKOK
+63. Waluta, w której prowadzony jest rachunek
+└────┴────┴────┘
+64. Pełny numer rachunku
+65. Imię i nazwisko* / Nazwa**
+66. Kraj
+67. Ulica
+68. Nr domu
+69. Nr lokalu
+70. Miejscowość
+71. Kod pocztowy
+G.2. Dane adresowe do zwrotu nienależnej opłaty przekazem pocztowym
+(należy wypełnić, jeżeli w poz. 60 zaznaczono kwadrat nr 3)
+* dotyczy adresata będącego osobą fizyczną
+** dotyczy adresata niebędącego osobą fizyczną
+72. Imię i nazwisko* / Nazwa**
+73. Kraj
+74. Województwo
+76. Gmina
+77. Ulica
+80. Miejscowość
+75. Powiat
+78. Nr domu
+79. Nr lokalu
+81. Kod pocztowy
+H. Wyczerpujące przedstawienie zaistniałego stanu faktycznego (stanów faktycznych), zdarzenia przyszłego
+(zdarzeń przyszłych) i pytania (pytań)
+Jeżeli obszerność stanu faktycznego (stanów faktycznych), zdarzenia przyszłego (zdarzeń przyszłych) lub pytania (pytań) nie pozwala na ich opisanie na formularzu
+ORD-WS, należy je opisać w załączniku ORD-WS/A do wniosku.
+82. Opis stanu faktycznego (stanów faktycznych), zdarzenia przyszłego (zdarzeń przyszłych)
+ORD-WS(6)
+3/8
+POLA JASNE WYPEŁNIA WNIOSKODAWCA, POLA CIEMNE WYPEŁNIA WŁAŚCIWY ORGAN. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+83. Pytanie (pytania) przyporządkowane do stanu faktycznego (stanów faktycznych) lub zdarzenia przyszłego (zdarzeń przyszłych) przedstawionego we wniosku
+ORD-WS(6)
+4/8
+POLA JASNE WYPEŁNIA WNIOSKODAWCA, POLA CIEMNE WYPEŁNIA WŁAŚCIWY ORGAN. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+I. Elementy transgraniczne stanu faktycznego lub zdarzenia przyszłego 16)
+I.1. Dane dotyczące osób fizycznych
+I.1.1. Dane dotyczące osoby fizycznej (1)
+84. Państwo lub terytorium miejsca zamieszkania osoby fizycznej
+85. Nazwisko, pierwsze imię17)
+86. Numer i seria dokumentu stwierdzającego tożsamość17), 18)
+87. Zagraniczny numer identyfikacyjny do celów podatkowych17),18)
+88. Rodzaj dokumentu stwierdzającego tożsamość / nazwa numeru identyfikacyjnego do
+celów podatkowych17)
+89. Kraj wydania dokumentu stwierdzającego tożsamość / kraj nadania numeru
+identyfikacyjnego do celów podatkowych17)
+I.1.2. Dane dotyczące osoby fizycznej (2)
+84. Państwo lub terytorium miejsca zamieszkania osoby fizycznej
+85. Nazwisko, pierwsze imię17)
+86. Numer i seria dokumentu stwierdzającego tożsamość17), 18
+87. Zagraniczny numer identyfikacyjny do celów podatkowych17),18)
+88. Rodzaj dokumentu stwierdzającego tożsamość / nazwa numeru identyfikacyjnego do
+celów podatkowych 17)
+89. Kraj wydania dokumentu stwierdzającego tożsamość / kraj nadania numeru
+identyfikacyjnego do celów podatkowych17)
+I.2. Dane dotyczące osób prawnych lub jednostek organizacyjnych niemających osobowości prawnej
+I.2.1. Dane dotyczące osoby prawnej lub jednostki organizacyjnej niemającej osobowości prawnej (1)
+90. Nazwa pełna
+91. Zagraniczny numer identyfikacyjny do celów podatkowych
+92. Nazwa numeru identyfikacyjnego do celów podatkowych
+93. Kraj nadania numeru identyfikacyjnego do celów podatkowych
+94. Państwo lub terytorium siedziby osoby prawnej lub jednostki organizacyjnej
+niemającej osobowości prawnej
+95. Państwo lub terytorium zarządu osoby prawnej lub jednostki organizacyjnej
+niemającej osobowości prawnej (jeżeli jest inne niż miejsce siedziby)
+I.2.2. Dane dotyczące osoby prawnej lub jednostki organizacyjnej niemającej osobowości prawnej (2)
+90. Nazwa pełna
+91. Zagraniczny numer identyfikacyjny do celów podatkowych
+92. Nazwa numeru identyfikacyjnego do celów podatkowych
+93. Kraj nadania numeru identyfikacyjnego do celów podatkowych
+94. Państwo lub terytorium siedziby osoby prawnej lub jednostki organizacyjnej
+niemającej osobowości prawnej
+95. Państwo lub terytorium zarządu osoby prawnej lub jednostki organizacyjnej
+niemającej osobowości prawnej (jeżeli jest inne niż miejsce siedziby)
+I.3. Dane dotyczące zagranicznych zakładów
+I.3.1. Dane dotyczące zagranicznego zakładu (1)
+96. Nazwa pełna
+97. Numer identyfikacyjny do celów podatkowych jednostki macierzystej
+ORD-WS(6)
+5/8
+POLA JASNE WYPEŁNIA WNIOSKODAWCA, POLA CIEMNE WYPEŁNIA WŁAŚCIWY ORGAN. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+98. Nazwa numeru identyfikacyjnego do celów podatkowych jednostki macierzystej
+99. Kraj nadania numeru identyfikacyjnego do celów podatkowych jednostki macierzystej
+100. Państwo lub terytorium położenia zagranicznego zakładu
+I.3.2. Dane dotyczące zagranicznego zakładu (2)
+96. Nazwa pełna
+97. Numer identyfikacyjny do celów podatkowych jednostki macierzystej
+98. Nazwa numeru identyfikacyjnego do celów podatkowych jednostki macierzystej
+99. Kraj nadania numeru identyfikacyjnego do celów podatkowych jednostki macierzystej
+100. Państwo lub terytorium położenia zagranicznego zakładu
+I.4. Państwo lub terytorium wystąpienia skutków transgranicznych transakcji, zespołu transakcji lub innego
+zdarzenia opisanego we wniosku
+101. Państwo lub terytorium
+J. Własne stanowisko w sprawie oceny prawnej zaistniałego stanu faktycznego lub zdarzenia przyszłego
+Jeżeli obszerność stanowiska wnioskodawcy (grupy zainteresowanych) nie pozwala na jego przedstawienie na formularzu ORD-WS, należy dalszą
+część tego stanowiska opisać w załączniku ORD-WS/A do wniosku.
+102. Stanowisko wnioskodawcy (grupy zainteresowanych) przyporządkowane do pytania (poszczególnych pytań) przedstawionego we wniosku
+ORD-WS(6)
+6/8
+POLA JASNE WYPEŁNIA WNIOSKODAWCA, POLA CIEMNE WYPEŁNIA WŁAŚCIWY ORGAN. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+ORD-WS(6)
+7/8
+POLA JASNE WYPEŁNIA WNIOSKODAWCA, POLA CIEMNE WYPEŁNIA WŁAŚCIWY ORGAN. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+K. Informacja o załącznikach ORD-WS/A
+Należy podać liczbę dołączonych załączników ORD-WS/A
+103. Do wniosku dołączono załączniki (należy podać liczbę dołączonych załączników ORD-WS/A)
+└────┴────┘
+L. Oświadczenie19) i podpis zainteresowanego będącego stroną postępowania lub osoby upoważnionej 20)
+Zgodnie z art. 233 § 1 w związku z § 6 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny, kto składa fałszywe oświadczenie mające służyć za dowód w postępowaniu sądowym
+lub w innym postępowaniu prowadzonym na podstawie ustawy, podlega karze pozbawienia wolności od 6 miesięcy do lat 8.
+Ja, niżej podpisany(-na), pouczony(-na) o odpowiedzialności karnej z art. 233 § 1 w związku z § 6 Kodeksu karnego za składanie fałszywych
+oświadczeń składam, zgodnie z art. 14b § 4 Ordynacji podatkowej, oświadczenie następującej treści:
+Oświadczam, że elementy stanu faktycznego objęte wnioskiem o wydanie interpretacji w dniu złożenia wniosku nie są przedmiotem toczącego się
+postępowania podatkowego, kontroli podatkowej, kontroli celno-skarbowej oraz że w tym zakresie sprawa nie została rozstrzygnięta co do jej istoty
+w decyzji lub postanowieniu organu podatkowego.
+104. Imię i nazwisko zainteresowanego lub osoby upoważnionej (osób upoważnionych)
+106. Data wypełnienia wniosku (dzień - miesiąc - rok)
+105. Podpis zainteresowanego lub osoby upoważnionej (osób upoważnionych)
+107. Inne informacje, w tym ułatwiające kontakt z zainteresowanym będącym stroną postępowania
+(nr telefonu lub adres e-mail)21)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+M. Powiadomienie o wydaniu interpretacji
+Wypełnienie poz. 108 nie jest obowiązkowe. Wypełnienie tej pozycji oznacza obowiązek organu niezwłocznego powiadomienia zainteresowanego będącego stroną
+postępowania o dacie wydania interpretacji oraz o zawartej w niej ocenie stanowiska wnioskodawcy (grupy zainteresowanych) albo o innym sposobie rozstrzygnięcia
+sprawy. Niezależnie od tego interpretacja lub postanowienie w sprawie zostaną doręczone zgodnie z przepisami zawartymi w dziale IV w rozdziale 5 Ordynacji
+podatkowej.
+108. Numer telefonu albo adres poczty elektronicznej, na który ma być przekazana informacja o dacie wydania interpretacji oraz o zawartej w niej ocenie stanowiska wnioskodawcy
+(grupy zainteresowanych) albo o innym sposobie rozstrzygnięcia sprawy
+Objaśnienia
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+8)
+9)
+10)
+11)
+12)
+13)
+14)
+15)
+16)
+17)
+18)
+19)
+20)
+21)
+Poz. 1 nie wypełnia się w przypadku, gdy zainteresowanym będącym stroną postępowania jest nierezydent nieposiadający identyfikatora podatkowego
+(NIP / numer PESEL).
+Wzór wniosku nie ma zastosowania do interpretacji indywidualnych wydawanych stosownie do swojej właściwości przez wójtów, burmistrzów (prezydentów
+miast), starostów lub marszałków województw – zgodnie z art. 14j § 1 Ordynacji podatkowej.
+Przedmiotem wniosku o interpretację nie mogą być przepisy prawa podatkowego określone w art. 14b § 2a Ordynacji podatkowej.
+Wydaną na podstawie wniosku interpretację lub postanowienie doręcza się podmiotowi wskazanemu jako strona. Pozostałym zainteresowanym doręcza się odpis
+interpretacji lub postanowienia (art. 14r § 3 Ordynacji podatkowej).
+Poz. 8-11 wypełnia się w przypadku, gdy zainteresowanym będącym stroną postępowania jest nierezydent nieposiadający identyfikatora podatkowego
+(NIP / numer PESEL).
+Poz. 9 wypełnia się, jeżeli zainteresowany będący stroną postępowania posiada zagraniczny numer identyfikacyjny do celów podatkowych. W przypadku, gdy
+zainteresowany będący stroną postępowania nie posiada takiego numeru, wypełnia się poz. 8.
+Nie wypełnia się w przypadku, gdy zainteresowany będący stroną postępowania nie posiada numeru KRS, numeru RFR ani nie jest wpisany w innym rejestrze
+publicznym, z którego wynikałby sposób reprezentowania zainteresowanego będącego stroną postępowania.
+W przypadku gdy zainteresowany będący stroną postępowania ustanowił w sprawie pełnomocnika szczególnego (pełnomocników szczególnych), wymagane jest
+dostarczenie organowi oryginału lub notarialnie poświadczonego lub uwierzytelnionego przez adwokata, radcę prawnego lub doradcę podatkowego odpisu
+pełnomocnictwa szczególnego (pełnomocnictw szczególnych) spełniającego wymogi określone w dziale IV w rozdziale 3a Ordynacji podatkowej.
+W przypadku ustanowienia pełnomocnika do doręczeń zgodnie z art. 138f § 1 Ordynacji podatkowej, wymagane jest dostarczenie organowi oryginału lub
+notarialnie poświadczonego lub uwierzytelnionego przez adwokata, radcę prawnego lub doradcę podatkowego odpisu pełnomocnictwa do doręczeń spełniającego
+wymogi określone w dziale IV w rozdziale 3a Ordynacji podatkowej.
+Poz. 37 nie wypełnia się w przypadku, gdy pełnomocnikiem do doręczeń lub przedstawicielem zainteresowanego będącego stroną postępowania jest nierezydent
+nieposiadający identyfikatora podatkowego (NIP / numer PESEL).
+Poz. 38-41 wypełnia się w przypadku, gdy pełnomocnikiem do doręczeń lub przedstawicielem zainteresowanego będącego stroną postępowania jest nierezydent
+nieposiadający identyfikatora podatkowego (NIP / numer PESEL).
+Poz. 39 nie wypełnia się w przypadku podania numeru i serii dokumentu stwierdzającego tożsamość w poz. 38.
+Wypełnienie poz. 51 nie jest obowiązkowe.
+Iloczyn opłaty, o której mowa w art. 14f § 1 Ordynacji podatkowej, i sumy stanów faktycznych oraz zdarzeń przyszłych wskazanych we wniosku zgodnie
+z art. 14f § 2 Ordynacji podatkowej, pomnożony przez liczbę zainteresowanych zgodnie z art. 14r § 4 Ordynacji podatkowej.
+Poz. 62 wypełnia się w przypadku rachunku zagranicznego.
+Odpowiednie pozycje części I wypełnia się, gdy przedstawiony we wniosku stan faktyczny lub zdarzenie przyszłe obejmuje transakcję, zespół transakcji lub inne
+zdarzenia, o których mowa w art. 14b § 3a Ordynacji podatkowej.
+Poz. 85-89 wypełnia się w przypadku, o którym mowa w art. 14b § 3a pkt 3 Ordynacji podatkowej.
+Poz. 87 wypełnia się, jeżeli osoba fizyczna posiada zagraniczny numer identyfikacyjny do celów podatkowych. W przypadku, gdy osoba fizyczna nie posiada
+takiego numeru, wypełnia się poz. 86.
+Oświadczenie nie dotyczy zainteresowanego będącego stroną postępowania, o którym mowa w art. 14s § 1 Ordynacji podatkowej, jednak zainteresowany ten
+wypełnia poz. 104-106.
+Przez osobę upoważnioną rozumie się osobę pełnomocnika, przedstawiciela lub inną osobę umocowaną do reprezentowania zainteresowanego będącego stroną
+postępowania.
+Wypełnienie poz. 107 nie jest obowiązkowe.
+ORD-WS(6)
+8/8

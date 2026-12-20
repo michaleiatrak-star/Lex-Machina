@@ -2,7 +2,7 @@
 
 <!-- mapy_tj:start -->
 
-## Obowiązujące teksty jednolite — DR-05 (455)
+## Obowiązujące teksty jednolite — DR-05 (446)
 
 Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite z ELI przypisane do tej dziedziny (nagłówki **Akt:** modułów oraz katalog ELI), w konwencji modułów. Indeks core-law (RAG) czyta ten plik; routing modułów — tylko MAPA-AKTOW. Brzmienie przepisu zawsze z ELI.
 
@@ -72,8 +72,6 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | O inwestycjach w zakresie terminalu regazyfikacyjnego skroplonego gazu ziemnego w Świnoujściu | Dz.U. 2025 poz. 1222 t.j. | — | brak trafienia — domyślnie DR-05, do przypisania |
 | O języku migowym i innych środkach komunikowania się | Dz.U. 2023 poz. 20 t.j. | — | brak trafienia — domyślnie DR-05, do przypisania |
 | O języku polskim | Dz.U. 2026 poz. 81 t.j.; zm. po t.j.: 2026/676 [OD 2027-01-01: 2026/676] | — | brak trafienia — domyślnie DR-05, do przypisania |
-| O Karcie Dużej Rodziny | Dz.U. 2024 poz. 1512 t.j. | — | brak trafienia — domyślnie DR-05, do przypisania |
-| O Karcie Polaka | Dz.U. 2026 poz. 76 t.j. | — | brak trafienia — domyślnie DR-05, do przypisania |
 | O kinematografii | Dz.U. 2023 poz. 130 t.j.; zm. po t.j.: 2026/1522 [OD 2027-01-01: 2026/1522] | — | brak trafienia — domyślnie DR-05, do przypisania |
 | O komercjalizacji i niektórych uprawnieniach pracowników | Dz.U. 2026 poz. 809 t.j.; zm. po t.j.: 2026/1542 [OD 2027-01-01: 2026/1542], 2026/1604 [OD 2027-01-01: 2026/1604] | — | brak trafienia — domyślnie DR-05, do przypisania |
 | O komercjalizacji państwowego przedsiębiorstwa użyteczności publicznej "Poczta Polska" | Dz.U. 2020 poz. 2064 t.j. | — | brak trafienia — domyślnie DR-05, do przypisania |
@@ -100,13 +98,11 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | O nauczycielskich świadczeniach kompensacyjnych | Dz.U. 2026 poz. 86 t.j. | — | brak trafienia — domyślnie DR-05, do przypisania |
 | O niektórych formach wspierania działalności innowacyjnej | Dz.U. 2022 poz. 2474 t.j. | — | brak trafienia — domyślnie DR-05, do przypisania |
 | O niektórych zabezpieczeniach finansowych | Dz.U. 2024 poz. 294 t.j. | — | brak trafienia — domyślnie DR-05, do przypisania |
-| O nieodpłatnej pomocy prawnej, nieodpłatnym poradnictwie obywatelskim oraz edukacji prawnej | Dz.U. 2026 poz. 44 t.j. | — | brak trafienia — domyślnie DR-05, do przypisania |
 | O obligacjach | Dz.U. 2025 poz. 1667 t.j. | — | brak trafienia — domyślnie DR-05, do przypisania |
 | O obowiązkowych egzemplarzach bibliotecznych | Dz.U. 2018 poz. 545 t.j.; zm. po t.j.: 2026/1522 [OD 2027-01-01: 2026/1522] | — | brak trafienia — domyślnie DR-05, do przypisania |
 | O obywatelstwie polskim | Dz.U. 2025 poz. 1611 t.j. | — | tytuł (heurystyka) |
 | O ochronie baz danych | Dz.U. 2024 poz. 1769 t.j. | — | brak trafienia — domyślnie DR-05, do przypisania |
 | O ochronie dziedzictwa Fryderyka Chopina | Dz.U. 2021 poz. 1578 t.j. | — | brak trafienia — domyślnie DR-05, do przypisania |
-| O ochronie i pomocy dla pokrzywdzonego i świadka | Dz.U. 2026 poz. 1306 t.j. | — | brak trafienia — domyślnie DR-05, do przypisania |
 | O ochronie osób i mienia | Dz.U. 2025 poz. 532 t.j.; zm. po t.j.: 2026/815 od 2026-07-04 | — | brak trafienia — domyślnie DR-05, do przypisania |
 | O ochronie terenów byłych hitlerowskich obozów zagłady | Dz.U. 2015 poz. 2120 t.j. | — | brak trafienia — domyślnie DR-05, do przypisania |
 | O ochronie zwierząt wykorzystywanych do celów naukowych lub edukacyjnych | Dz.U. 2023 poz. 465 t.j.; zm. po t.j.: 2025/1795 od 2026-03-18 | — | tytuł (heurystyka) |
@@ -135,8 +131,6 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | O Polskim Instytucie Spraw Międzynarodowych | Dz.U. 2020 poz. 720 t.j. | — | brak trafienia — domyślnie DR-05, do przypisania |
 | O Polskim Rejestrze Statków | Dz.U. 2023 poz. 966 t.j.; zm. po t.j.: 2026/176 [OD 2027-02-18: 2026/176] | — | brak trafienia — domyślnie DR-05, do przypisania |
 | O pomocy obywatelom Ukrainy w związku z konfliktem zbrojnym na terytorium tego państwa | Dz.U. 2026 poz. 1293 t.j.; zm. po t.j.: 2026/1604 [OD 2027-01-01: 2026/1604] | — | brak trafienia — domyślnie DR-05, do przypisania |
-| O pomocy osobom uprawnionym do alimentów | Dz.U. 2026 poz. 79 t.j. | — | brak trafienia — domyślnie DR-05, do przypisania |
-| O pomocy państwa w wychowywaniu dzieci | Dz.U. 2026 poz. 508 t.j. | — | brak trafienia — domyślnie DR-05, do przypisania |
 | O poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne | Dz.U. 2024 poz. 291 t.j.; zm. po t.j.: 2026/680 od 2025-06-09, 2026/635 od 2026-05-27, 2026/1604 [OD 2027-01-01: 2026/1604] | — | brak trafienia — domyślnie DR-05, do przypisania |
 | O postępowaniu kompensacyjnym w podmiotach o szczególnym znaczeniu dla polskiego przemysłu stoczniowego | Dz.U. 2025 poz. 1776 t.j. | — | brak trafienia — domyślnie DR-05, do przypisania |
 | O pracowniczych ogrodach działkowych | Dz.U. 1996 poz. 390 t.j.; zm. po t.j.: 1998/668 od 1999-01-01, 1997/943 od 1999-04-01, 1999/965 od 1999-10-22, 2000/581 od 2000-07-06, 2002/184 od 2002-03-06, 2002/984 od 2002-10-27, 2002/253 od 2003-01-01, 2002/1683 od 2003-01-01, 2003/1039 od 2003-01-01, 2005/1419 od 2005-09-21, 2014/40 od 2014-01-19 | — | brak trafienia — domyślnie DR-05, do przypisania |
@@ -162,13 +156,9 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | O realizowaniu usług społecznych przez centrum usług społecznych | Dz.U. 2026 poz. 165 t.j.; zm. po t.j.: 2026/912 od 2026-07-31 | — | brak trafienia — domyślnie DR-05, do przypisania |
 | O rejestracji jachtów i innych jednostek pływających o długości do 24 m | Dz.U. 2024 poz. 1536 t.j. | — | brak trafienia — domyślnie DR-05, do przypisania |
 | O rekapitalizacji niektórych instytucji oraz o rządowych instrumentach stabilizacji finansowej | Dz.U. 2024 poz. 505 t.j.; zm. po t.j.: 2026/1604 [OD 2027-01-01: 2026/1604], 2026/176 [OD 2027-02-18: 2026/176] | — | brak trafienia — domyślnie DR-05, do przypisania |
-| O rencie socjalnej | Dz.U. 2026 poz. 377 t.j.; przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] | — | brak trafienia — domyślnie DR-05, do przypisania |
 | O repatriacji | Dz.U. 2026 poz. 90 t.j. | — | brak trafienia — domyślnie DR-05, do przypisania |
 | O restytucji narodowych dóbr kultury | Dz.U. 2019 poz. 1591 t.j. | — | tytuł (heurystyka) |
 | O rezerwach strategicznych | Dz.U. 2026 poz. 733 t.j.; zm. po t.j.: 2026/815 od 2026-07-04 | — | brak trafienia — domyślnie DR-05, do przypisania |
-| O rodzicielskim świadczeniu uzupełniającym | Dz.U. 2025 poz. 1577 t.j.; zm. po t.j.: 2026/1542 [OD 2027-01-01: 2026/1542] | — | brak trafienia — domyślnie DR-05, do przypisania |
-| O rodzinnych ogrodach działkowych | Dz.U. 2021 poz. 1073 t.j. | — | brak trafienia — domyślnie DR-05, do przypisania |
-| O rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej | Dz.U. 2026 poz. 823 t.j.; zm. po t.j.: 2026/1098 [OD 2027-01-01: 2026/1098], 2026/1206 [OD 2027-01-11: 2026/1206] | — | brak trafienia — domyślnie DR-05, do przypisania |
 | O rozwiązywaniu sporów zbiorowych | Dz.U. 2026 poz. 437 t.j. | — | brak trafienia — domyślnie DR-05, do przypisania |
 | O rozwoju lokalnym z udziałem lokalnej społeczności | Dz.U. 2025 poz. 182 t.j. | — | brak trafienia — domyślnie DR-05, do przypisania |
 | O rynku mocy | Dz.U. 2026 poz. 1400 t.j. | — | brak trafienia — domyślnie DR-05, do przypisania |
@@ -458,6 +448,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | UdEurod — o udziale Rzeczypospolitej Polskiej w systemie Eurodac | Dz.U. 2026 poz. 760 (akt pierwotny, bez t.j.) | mod-ustawy-Eurodac-EES-systemy-UE-granica | nagłówek modułu |
 | UDIP — o dostępie do informacji publicznej | Dz.U. 2022 poz. 902 t.j.; zm. po t.j.: 2025/1844 od 2026-07-01 | mod-UDIP-dostep-informacji-publicznej, mod-JST-ustroj-samorzad-gminny-powiatowy-wojewodztwa, mod-UDP-strefy-platnego-parkowania, mod-akty-porzadkowe-bezpieczenstwo-lokalne, mod-dzienniki-urzedowe-BIP-publikacja, mod-kontrola-administracji-inspekcje, mod-lokalne-dane-publiczne-RODO-BIP, mod-procedury-JST-statuty-regulaminy, mod-zwiazki-metropolitalne | nagłówek modułu |
 | UDost — o zapewnianiu dostępności osobom ze szczególnymi potrzebami | Dz.U. 2024 poz. 1411 t.j.; zm. po t.j.: 2024/731 od 2025-06-28 | mod-ustawa-dostepnosc-niepelnosprawni, mod-PrBud-patodeweloperka-uzytkowanie-male-obiekty-ograniczenia, mod-PrBud-prawo-budowlane, mod-PrBud-uzupelnienie-pokrycia-2026, mod-ochrona-zabytkow-obiekty-uzytecznosci-publicznej, mod-ustawa-edukacja-specjalna-dostepnosc | nagłówek modułu |
+| UKP — o Karcie Polaka | Dz.U. 2026 poz. 76 t.j. | mod-ustawa-karta-polaka | nagłówek modułu |
 | UPEA — o postępowaniu egzekucyjnym w administracji | Dz.U. 2026 poz. 1311 t.j. | mod-UPEA-egzekucja-administracyjna, mod-ustawa-dostepnosc-niepelnosprawni, mod-UDP-strefy-platnego-parkowania | nagłówek modułu |
 | UPPC — o warunkach dopuszczalności powierzania pracy cudzoziemcom na terytorium Rzeczypospolitej Polskiej | Dz.U. 2026 poz. 1603 t.j. | mod-ustawa-cudzoziemcy-zatrudnianie | nagłówek modułu |
 | Ustawa — o kontroli w administracji rządowej | Dz.U. 2026 poz. 158 t.j. | mod-ustawa-kontrola-administracji, mod-kontrola-administracji-inspekcje, mod-wojewoda-administracja-rzadowa-current-state-COV | nagłówek modułu |

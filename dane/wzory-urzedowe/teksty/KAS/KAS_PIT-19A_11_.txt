@@ -1,0 +1,105 @@
+POLTAX
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+2. Nr dokumentu
+1. Identyfikator podatkowy NIP podatnika
+3. Status
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+PIT-19A
+DEKLARACJA O WYSOKOŚCI SKŁADKI NA UBEZPIECZENIE ZDROWOTNE, ZAPŁACONEJ
+I ODLICZONEJ OD ZRYCZAŁTOWANEGO PODATKU DOCHODOWEGO OD PRZYCHODÓW
+OSÓB DUCHOWNYCH W POSZCZEGÓLNYCH KWARTAŁACH ROKU PODATKOWEGO
+4. Rok
+└────┴────┴────┴────┘
+Podstawa prawna:
+Składający:
+Termin składania:
+Miejsce składania:
+Art. 44 ust. 4 ustawy z dnia 20 listopada 1998 r. o zryczałtowanym podatku dochodowym od niektórych przychodów
+osiąganych przez osoby fizyczne (Dz. U. z 2021 r. poz. 1993, z późn. zm.), zwanej dalej ustawą”.
+”
+Osoba duchowna, zwana dalej podatnikiem”, osiągająca przychody z opłat otrzymywanych
+w związku z pełnieniem
+”
+funkcji o charakterze duszpasterskim,
+objęte zryczałtowanym podatkiem dochodowym od przychodów osób duchownych.
+Do dnia 31 stycznia roku następującego po roku podatkowym.
+Urząd, o którym mowa w art. 44 ust. 4 ustawy, według miejsca wykonywania funkcji o charakterze duszpasterskim,
+zwany dalej urzędem”.
+”
+A. MIEJSCE I CEL SKŁADANIA DEKLARACJI
+5. Urząd, do którego jest adresowana deklaracja1)
+6. Cel złożenia formularza (zaznaczyć właściwy kwadrat):
+ 1. złożenie deklaracji  2. korekta deklaracji
+2)
+B. DANE IDENTYFIKACYJNE PODATNIKA
+8. Pierwsze imię
+7. Nazwisko
+9. Data urodzenia (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+C. ADRES MIEJSCA WYKONYWANIA FUNKCJI O CHARAKTERZE DUSZPASTERSKIM
+10. Kraj
+11. Województwo
+13. Gmina
+12. Powiat
+14. Ulica
+15. Nr domu
+17. Miejscowość
+16. Nr lokalu
+18. Kod pocztowy
+D. WYSOKOŚĆ SKŁADKI NA UBEZPIECZENIE ZDROWOTNE, ZAPŁACONEJ I ODLICZONEJ
+OD RYCZAŁTU3)
+I kwartał
+Zapłacona składka
+19.
+Odliczona składka
+24.
+II kwartał
+III kwartał
+20.
+zł,
+zł,
+gr
+gr
+23.
+zł,
+gr
+26.
+zł,
+gr
+Razem
+22.
+zł,
+gr
+25.
+zł,
+IV kwartał
+21.
+gr
+27.
+zł,
+gr
+zł,
+gr
+zł,
+gr
+28.
+zł,
+gr
+E. PODPIS PODATNIKA / PEŁNOMOCNIKA
+29. Podpis podatnika
+30. Imię i nazwisko oraz podpis pełnomocnika
+Objaśnienia
+1) Przez urząd, do którego jest adresowana deklaracja, rozumie się urząd skarbowy, przy pomocy którego właściwy dla podatnika naczelnik urzędu skarbowego wykonuje swoje zadania.
+2) Zgodnie z art. 81 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2021 r. poz. 1540, z późn. zm.).
+3)
+Ryczałt od przychodów osób duchownych ulega obniżeniu o kwotę składki opłaconej na ubezpieczenie zdrowotne, o ile nie została ona odliczona od podatku dochodowego.
+Składka na ubezpieczenie zdrowotne zapłacona w innym niż Rzeczpospolita Polska państwie członkowskim Unii Europejskiej lub w innym państwie należącym do
+Europejskiego Obszaru Gospodarczego lub w Konfederacji Szwajcarskiej podlega odliczeniu, jeżeli nie została odliczona od dochodu (przychodu) albo podatku w tym
+państwie albo nie została odliczona na podstawie art. 26 ust. 1 pkt 2a ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych (Dz. U. z 2021 r. poz. 1128,
+z póżń. zm.).
+Pouczenie
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie podatku na uszczuplenie grozi odpowiedzialność przewidziana w Kodeksie karnym skarbowym.
+PIT-19A
+(11)
+1/1

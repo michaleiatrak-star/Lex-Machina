@@ -1,5 +1,6 @@
 # CHANGELOG — dr-09-budownictwo-srodowisko-energia-transport
 
+- 3.85 (2026-12-19): indeks WZORY-URZEDOWE.md: formularze urzędów (ZUS, KRUS, KAS, MS, biznes.gov.pl, e-Justice) jako spis kategorii z liczbą i odesłaniem do indeks-<URZĄD>.md w JUR:wzory-urzedowe
 - 3.84 (2026-12-19): WZORY-URZEDOWE.md dziedziny: wzory z rozporządzeń (rejestr JUR:wzory-urzedowe, ELI), czytane przez indeks prawa aplikacji z codzienną kontrolą zmian; odesłanie w SKILL.md
 - 3.83 (2026-12-18): mod-ustawa-czyste-powietrze-pomoc-poszkodowanym (nowy) — ustawa o pomocy beneficjentom „Czyste Powietrze”, Dz.U. 2026 poz. 1609, w mocy od 2026-12-18 (zawieszenie spłaty, wyłączenie odpowiedzialności, umorzenie, art. 12); przegląd 4 modułów po 2026/1709; migawka zamknięta
 - 3.82 (2026-12-18): mod-ustawa-kluczowe-inwestycje-infrastrukturalne (nowy) — ustawa o usprawnieniu procesu inwestycyjnego w zakresie kluczowych inwestycji infrastrukturalnych, Dz.U. 2026 poz. 1709 [OD 2026-12-31]: katalog art. 2, terminy, zgłoszenie zamiast PnB, przejściowe art. 26–30; nagłówki W-2: PrBud (19 modułów), PrEn (6), PrGG (2) z 2026/1709; sekcje w mod-PrBud-prawo-budowlane, mod-PrEnergetyczne-URE-OZE, mod-prawo-geologiczne-gornicze; MAPA-AKTOW, migawka DR-09 zamknięta 2026-12-18 (otwarte 0; ELI 2026-12-18)

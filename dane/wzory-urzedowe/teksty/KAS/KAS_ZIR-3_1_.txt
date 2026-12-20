@@ -1,0 +1,86 @@
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+1. Identyfikator podatkowy NIP/numer PESEL (niepotrzebne skreślić)1)
+2. Nr dokumentu
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+ZIR-3
+ZAŁĄCZNIK DO INFORMACJI O GRUNTACH
+- DANE POZOSTAŁYCH PODATNIKÓW
+A. DANE PODATNIKA WSKAZANEGO W CZĘŚCI C.1 INFORMACJI IR-1
+3. Nazwisko
+4. Pierwsze imię
+B. DANE IDENTYFIKACYJNE PODATNIKA WSKAZANEGO W CZĘŚCI I.2 INFORMACJI IR-1
+5. Nazwisko
+6. Pierwsze imię
+7. Identyfikator podatkowy NIP1)
+8. Numer PESEL1)
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+9. Identyfikator REGON (w przypadku osób fizycznych REGON podaje się, o ile został nadany)
+└────┴────┴────┴────┴────┴────┴────┴────┴────┘
+Pola 10, 11, 12 wypełnia osoba fizyczna w przypadku, gdy numer PESEL nie został nadany.
+10. Data urodzenia (dzień-miesiąc-rok)
+11. Imię ojca
+12. Imię matki
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+B.1. ADRES ZAMIESZKANIA
+13. Kraj
+14. Województwo
+16. Gmina
+15. Powiat
+17. Ulica
+18. Nr domu
+20. Miejscowość
+19. Nr lokalu
+21. Kod pocztowy
+B.2. ADRES DO DORĘCZEŃ Należy wypełnić tylko wówczas, gdy adres do doręczeń jest inny niż w części B.1.
+22. Kraj
+23. Województwo
+25. Gmina
+24. Powiat
+26. Ulica
+27. Nr domu
+29. Miejscowość
+28. Nr lokalu
+30. Kod pocztowy
+C. DANE IDENTYFIKACYJNE PODATNIKA WSKAZANEGO W CZĘŚCI I.3 INFORMACJI IR-1
+31. Nazwisko
+32. Pierwsze imię
+33. Identyfikator podatkowy NIP1)
+34. Numer PESEL1)
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+35. Identyfikator REGON (w przypadku osób fizycznych REGON podaje się, o ile został nadany)
+└────┴────┴────┴────┴────┴────┴────┴────┴────┘
+Pola 36, 37, 38 wypełnia osoba fizyczna w przypadku, gdy numer PESEL nie został nadany.
+36. Data urodzenia (dzień-miesiąc-rok)
+37. Imię ojca
+38. Imię matki
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+C.1. ADRES ZAMIESZKANIA
+39. Kraj
+42. Gmina
+46. Miejscowość
+40. Województwo
+41. Powiat
+43. Ulica
+44. Nr domu
+45. Nr lokalu
+47. Kod pocztowy
+ZIR-3(1)
+1/2
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+C.2. ADRES DO DORĘCZEŃ Należy wypełnić tylko wówczas, gdy adres do doręczeń jest inny niż w części C.1.
+48. Kraj
+49. Województwo
+51. Gmina
+52. Ulica
+55. Miejscowość
+1)
+50. Powiat
+53. Nr domu
+54. Nr lokalu
+56. Kod pocztowy
+Numer PESEL wpisują podatnicy będący osobami fizycznymi objętymi rejestrem PESEL, nieprowadzący działalności gospodarczej lub niebędący
+zarejestrowanymi podatnikami podatku od towarów i usług. Identyfikator podatkowy NIP wpisują pozostali podatnicy.
+ZIR-3(1)
+2/2

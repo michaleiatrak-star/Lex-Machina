@@ -1,0 +1,349 @@
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+POLTAX
+2. Nr dokumentu
+1. Identyfikator podatkowy NIP podatnika
+3. Status
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+CIT-D
+INFORMACJA PODATNIKA PODATKU DOCHODOWEGO OD OSÓB
+PRAWNYCH O OTRZYMANYCH/PRZEKAZANYCH DAROWIZNACH
+4. Od (dzień - miesiąc - rok)
+5. Do (dzień - miesiąc - rok)
+6. Nr formularza1)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+└────┴────┴────┘ └────┴────┴────┘
+w roku podatkowym
+/
+DAROWIZNACH
+Podstawa prawna:
+Składający:
+Termin składania:
+Miejsce składania:
+Art. 18 ust. 1f pkt 1 ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych (Dz. U. z 2022 r. poz. 2587,
+z późn. zm.), zwanej dalej “ustawą”.
+Podatnicy, o których mowa w art. 18 ust.1f pkt 1 ustawy, lub podatnicy składający zeznanie, o którym mowa w art. 27 ust. 1
+ustawy, dla których informacja ta stanowi załącznik do zeznania.
+Do końca trzeciego miesiąca następnego roku (art. 27 ust. 1 ustawy).
+Urząd skarbowy.
+A. MIEJSCE I CEL SKŁADANIA INFORMACJI
+7. Urząd skarbowy, do którego adresowana jest informacja2)
+8. Informacja (zaznaczyć właściwy kwadrat):
+❑
+1. dotyczy podatnika nieskładającego zeznania
+❑
+9. Cel złożenia formularza (zaznaczyć właściwy kwadrat):
+2. stanowi załącznik do zeznania
+❑ 1. złożenie informacji
+❑ 2. korekta informacji
+3)
+B. INFORMACJE O PODATNIKU Jeżeli podatnik składa więcej niż jeden formularz, część B wypełnia na każdym formularzu.
+B.1. OKREŚLENIE RODZAJU PODATNIKA
+10. Rodzaj podatnika (zaznaczyć właściwy kwadrat):
+❑ 1. wyłącznie otrzymujący darowiznę ❑ 2. wyłącznie przekazujący darowiznę i korzystający z odliczenia ❑ 3. otrzymujący oraz przekazujący darowiznę i korzystający z odliczenia
+B.2. DANE IDENTYFIKACYJNE
+11. Nazwa pełna
+B.3. ADRES SIEDZIBY
+12. Kraj
+13. Województwo
+15. Gmina
+14. Powiat
+16. Ulica
+17. Nr domu
+19. Miejscowość
+18. Nr lokalu
+20. Kod pocztowy
+C. INFORMACJA O DAROWIZNACH4)
+Część C.1 i kolejne dotyczące danych darczyńcy należy wypełniać tylko wówczas, gdy jednorazowa kwota darowizny przekroczy 15 000 zł lub
+jeżeli suma wszystkich darowizn otrzymanych w danym roku podatkowym od jednego darczyńcy przekroczy 35 000 zł.
+Kwota ogółem otrzymanych darowizn5)
+21.
+zł,
+gr
+zł,
+gr
+C.1. DANE DARCZYŃCY (1)
+Należy wpisać kwotę darowizny oraz dane osoby prawnej, od której podatnik otrzymał darowiznę.
+Kwota darowizny
+22.
+C.1.1. DANE IDENTYFIKACYJNE
+23. Nazwa pełna
+CIT-D
+(8)
+1/5
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+POLTAX
+C.1.2. ADRES SIEDZIBY
+25. Województwo
+24. Kraj
+27. Gmina
+26. Powiat
+28. Ulica
+29. Nr domu
+31. Miejscowość
+30. Nr lokalu
+32. Kod pocztowy
+C.2. DANE DARCZYŃCY (2)
+Należy wpisać kwotę darowizny oraz dane osoby prawnej, od której podatnik otrzymał darowiznę.
+Kwota darowizny
+22.
+zł,
+gr
+C.2.1. DANE IDENTYFIKACYJNE
+23. Nazwa pełna
+C.2.2. ADRES SIEDZIBY
+25 Województwo
+24. Kraj
+27. Gmina
+26. Powiat
+28. Ulica
+29. Nr domu
+31. Miejscowość
+30. Nr lokalu
+32. Kod pocztowy
+C.3. DANE DARCZYŃCY (3)
+Należy wpisać kwotę darowizny oraz dane osoby prawnej, od której podatnik otrzymał darowiznę.
+Kwota darowizny
+22.
+zł,
+gr
+C.3.1. DANE IDENTYFIKACYJNE
+23. Nazwa pełna
+C.3.2. ADRES SIEDZIBY
+25 Województwo
+24. Kraj
+27. Gmina
+26. Powiat
+28. Ulica
+29. Nr domu
+31. Miejscowość
+30. Nr lokalu
+32. Kod pocztowy
+C.4. DANE DARCZYŃCY (4)
+Należy wpisać kwotę darowizny oraz dane osoby prawnej, od której podatnik otrzymał darowiznę.
+Kwota darowizny
+22.
+zł,
+C.4.1. DANE IDENTYFIKACYJNE
+23. Nazwa pełna
+C.4.2. ADRES SIEDZIBY
+25 Województwo
+24. Kraj
+27. Gmina
+28. Ulica
+31. Miejscowość
+CIT-D
+(8)
+26. Powiat
+29. Nr domu
+32. Kod pocztowy
+2/5
+30. Nr lokalu
+gr
+POLTAX
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+D. INFORMACJE O CELACH I PUBLIKACJI
+D.1. CELE, NA KTÓRE PRZEZNACZONE ZOSTAŁY OTRZYMANE DAROWIZNY5)
+Cele zgodnie ze sferą działalności pożytku publicznego, o której mowa w art. 4 ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku
+publicznego i o wolontariacie (Dz. U. z 2023 r. poz. 571, z późn. zm.), i cele kultu religijnego, o których mowa w art. 18 ust. 1 pkt 7 ustawy, oraz
+cele wynikające z odrębnych ustaw. Należy zaznaczyć właściwe kwadraty.
+33. Działalność charytatywna
+35. Pomoc społeczna, w tym pomoc rodzinom i osobom w
+trudnej sytuacji życiowej oraz wyrównywanie szans tych
+rodzin i osób
+37. Nauka, edukacja, oświata i wychowanie
+39. Kultura, sztuka, ochrona dóbr kultury i tradycji
+41. Ochrona i promocja zdrowia
+❑
+34. Pomoc ofiarom katastrof, klęsk żywiołowych, konfliktów
+zbrojnych i wojen w kraju i za granicą
+❑
+❑
+36. Krajoznawstwo oraz wypoczynek dzieci i młodzieży
+❑
+❑
+38. Działania na rzecz osób niepełnosprawnych
+❑
+❑
+40. Ekologia i ochrona zwierząt oraz ochrona dziedzictwa
+przyrodniczego
+❑
+❑
+42. Działalność wspomagająca rozwój gospodarczy, w tym rozwój
+przedsiębiorczości
+❑
+❑
+❑
+❑
+44. Ratownictwo i ochrona ludności
+45. Cele kultu religijnego
+❑
+46. Działalność charytatywno-opiekuńcza
+47. Pozostałe cele
+❑
+43. Upowszechnienie kultury fizycznej i sportu
+D.2. INFORMACJA O PUBLIKACJI DANYCH
+48. Podatnik udostępnił do publicznej wiadomości informacje na podstawie art. 18 ust. 1e pkt 2 ustawy
+❑
+E. INFORMACJA PODATNIKA (DARCZYŃCY) KORZYSTAJĄCEGO Z ODLICZENIA
+O PRZEKAZANYCH DAROWIZNACH6)
+INFORMACJA O KWOCIE DAROWIZN OGÓŁEM
+Kwota przekazanej darowizny
+ogółem5)
+49.
+zł,
+Kwota odliczonej darowizny
+ogółem5)
+50.
+gr
+zł,
+gr
+zł,
+gr
+E.1. INFORMACJA O OBDAROWANYM (1)
+Kwota przekazanej darowizny
+51.
+Kwota odliczonej darowizny
+zł,
+52.
+gr
+E.1.1. DANE IDENTYFIKACYJNE OBDAROWANEGO
+Należy wpisać dane podmiotu, któremu przekazano darowiznę wykazaną w poz. 51.
+53. Identyfikator podatkowy NIP lub numer uzyskany w innym niż Rzeczpospolita Polska państwie członkowskim Unii
+Europejskiej lub innym państwie należącym do Europejskiego Obszaru Gospodarczego, w którym obdarowany ma siedzibę,
+służący dla celów podatkowych identyfikacji
+54. Kod kraju
+└────┴────┘
+55. Nazwa pełna
+E.1.2. ADRES SIEDZIBY
+56. Kraj
+59. Gmina
+57. Województwo
+58. Powiat
+60. Ulica
+61. Nr domu
+63. Miejscowość
+62. Nr lokalu
+64. Kod pocztowy
+E.2. INFORMACJA O OBDAROWANYM (2)
+Kwota przekazanej darowizny
+51.
+Kwota odliczonej darowizny
+zł,
+52.
+zł,
+gr
+gr
+E.2.1. DANE IDENTYFIKACYJNE OBDAROWANEGO
+Należy wpisać dane podmiotu, któremu przekazano darowiznę wykazaną w poz. 51.
+53. Identyfikator podatkowy NIP lub numer uzyskany w innym niż Rzeczpospolita Polska państwie członkowskim Unii
+Europejskiej lub innym państwie należącym do Europejskiego Obszaru Gospodarczego, w którym obdarowany ma siedzibę,
+służący dla celów podatkowych identyfikacji
+54. Kod kraju
+└────┴────┘
+55. Nazwa pełna
+CIT-D
+(8)
+3/5
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+POLTAX
+E.2.2. ADRES SIEDZIBY
+57. Województwo
+56. Kraj
+59. Gmina
+58. Powiat
+60. Ulica
+61. Nr domu
+63. Miejscowość
+62. Nr lokalu
+64. Kod pocztowy
+E.3. INFORMACJA O OBDAROWANYM (3)
+Kwota przekazanej darowizny
+51.
+Kwota odliczonej darowizny
+zł,
+52.
+zł,
+gr
+gr
+E.3.1. DANE IDENTYFIKACYJNE OBDAROWANEGO
+Należy wpisać dane podmiotu, któremu przekazano darowiznę wykazaną w poz. 51.
+53. Identyfikator podatkowy NIP lub numer uzyskany w innym niż Rzeczpospolita Polska państwie członkowskim Unii
+Europejskiej lub innym państwie należącym do Europejskiego Obszaru Gospodarczego, w którym obdarowany ma siedzibę,
+służący dla celów podatkowych identyfikacji
+54. Kod kraju
+└────┴────┘
+55. Nazwa pełna
+E.3.2. ADRES SIEDZIBY
+57. Województwo
+56. Kraj
+59. Gmina
+58. Powiat
+60. Ulica
+61. Nr domu
+63. Miejscowość
+62. Nr lokalu
+64. Kod pocztowy
+E.4. INFORMACJA O OBDAROWANYM (4)
+Kwota przekazanej darowizny
+51.
+Kwota odliczonej darowizny
+zł,
+52.
+gr
+zł,
+E.4.1. DANE IDENTYFIKACYJNE OBDAROWANEGO
+Należy wpisać dane podmiotu, któremu przekazano darowiznę wykazaną w poz. 51.
+53. Identyfikator podatkowy NIP lub numer uzyskany w innym niż Rzeczpospolita Polska państwie członkowskim Unii
+Europejskiej lub innym państwie należącym do Europejskiego Obszaru Gospodarczego, w którym obdarowany ma siedzibę,
+służący dla celów podatkowych identyfikacji
+54. Kod kraju
+└────┴────┘
+55. Nazwa pełna
+E.4.2. ADRES SIEDZIBY
+57. Województwo
+56. Kraj
+59. Gmina
+58. Powiat
+60. Ulica
+61. Nr domu
+63. Miejscowość
+64. Kod pocztowy
+F. OSOBY REPREZENTUJĄCE PODATNIKA
+65. Imię i nazwisko osoby / osób uprawnionych lub upoważnionych za podanie wymaganych danych
+66. Data wypełnienia formularza (dzień - miesiąc - rok)
+67. Podpis osoby / osób reprezentujących podatnika
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+G. ADNOTACJE URZĘDU SKARBOWEGO
+Sekcja ta nie jest wypełniana w przypadku otrzymania przez urząd skarbowy dokumentu w postaci elektronicznej.
+68. Uwagi urzędu skarbowego
+69. Identyfikator przyjmującego formularz
+CIT-D
+(8)
+62. Nr lokalu
+4/5
+70. Podpis przyjmującego formularz
+gr
+POLTAX
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+Objaśnienia
+1) Należy podać kolejny numer formularza (załącznika) w ogólnej liczbie wszystkich składanych przez podatnika formularzy (załączników) CIT-D.
+2) Ilekroć w informacji jest mowa o urzędzie skarbowym, w tym urzędzie skarbowym, do którego adresowana jest informacja - oznacza to urząd
+skarbowy, przy pomocy którego właściwy dla podatnika naczelnik urzędu skarbowego wykonuje swoje zadania.
+3) Zgodnie z art. 81 ustawy z dnia 29 sierpnia 1997 r. - Ordynacja podatkowa (Dz. U. z 2023 r. poz. 2383).
+4) W przypadku gdy występują więcej niż 4 osoby prawne będące darczyńcami, informacje należy złożyć na dodatkowym formularzu CIT-D (nie dotyczy wersji
+elektronicznej).
+5) Jeżeli podatnik składa więcej niż jeden formularz CIT-D, poz. 21 i część D.1 oraz poz. 49 i 50 w części E wypełnia na pierwszym formularzu
+(nie dotyczy wersji elektronicznej).
+6) W przypadku przekazania więcej niż 4 darowizn informacje należy złożyć na dodatkowym formularzu CIT-D (nie dotyczy wersji elektronicznej).
+Pouczenie
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie na uszczuplenie podatku grozi odpowiedzialność przewidziana w Kodeksie
+karnym skarbowym.
+CIT-D
+(8)
+5/5

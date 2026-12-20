@@ -2,7 +2,7 @@
 
 <!-- wzory:start -->
 
-## Wzory urzędowe — DR-03 (63 z Dz.U., 0 z urzędów)
+## Wzory urzędowe — DR-03 (63 z Dz.U., 15 z urzędów)
 
 Generowane przez `audyt-systemu-v4/scripts/wzory_urzedowe.py indeksy` z rejestrów `JUR:wzory-urzedowe` (stan 2026-12-19). Przed użyciem wzoru sprawdź aktualność: `isap_lookup` aktu (status, zmiany po t.j.) albo `wzory_urzedowe.py sprawdz --online`; wzór zmieniony lub uchylony = ostrzeżenie w odpowiedzi, nie blokada.
 
@@ -71,5 +71,13 @@ Generowane przez `audyt-systemu-v4/scripts/wzory_urzedowe.py indeksy` z rejestr�
 | w sprawie postępowania w zakresie formularzy mandatu karnego, mandatów karnych generowanych przy wykorzystaniu systemu teleinformatycznego, grzywien nakładanych w drodze mandatu karnego oraz podmiotów nabywających odpłat | Dz.U. 2021 poz. 1349 t.j. | strony | `DU:2016/151` |
 | w sprawie realizacji działań funkcjonariuszy Służby Więziennej oraz wzoru protokołu z kontroli osobistej, kontroli pobieżnej oraz ze sprawdzania pojazdów lub ich ładunku | Dz.U. 2023 poz. 1522; zm. po t.j.: 2026/72 | organu | `DU:2023/1522` |
 | w sprawie procedury "Niebieskie Karty" oraz wzorów formularzy "Niebieska Karta" | Dz.U. 2023 poz. 1870 | strony | `DU:2023/1870` |
+
+Formularze urzędów: pełna lista (symbol, tytuł, id w rejestrze) w `JUR:wzory-urzedowe`, plik i nagłówek z tabeli.
+
+| Urząd | Kategoria | Formularzy | Gdzie |
+|---|---|---|---|
+| MS | Krajowy Rejestr Karny | 8 | `indeks-MS.md` → „## Krajowy Rejestr Karny” |
+| MS | postępowanie karne – uzasadnienia | 6 | `indeks-MS.md` → „## postępowanie karne – uzasadnienia” |
+| MS | przemoc w rodzinie | 1 | `indeks-MS.md` → „## przemoc w rodzinie” |
 
 <!-- wzory:koniec -->

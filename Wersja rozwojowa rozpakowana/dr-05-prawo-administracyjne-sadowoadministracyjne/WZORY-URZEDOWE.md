@@ -2,7 +2,7 @@
 
 <!-- wzory:start -->
 
-## Wzory urzędowe — DR-05 (59 z Dz.U., 0 z urzędów)
+## Wzory urzędowe — DR-05 (59 z Dz.U., 400 z urzędów)
 
 Generowane przez `audyt-systemu-v4/scripts/wzory_urzedowe.py indeksy` z rejestrów `JUR:wzory-urzedowe` (stan 2026-12-19). Przed użyciem wzoru sprawdź aktualność: `isap_lookup` aktu (status, zmiany po t.j.) albo `wzory_urzedowe.py sprawdz --online`; wzór zmieniony lub uchylony = ostrzeżenie w odpowiedzi, nie blokada.
 
@@ -67,5 +67,17 @@ Generowane przez `audyt-systemu-v4/scripts/wzory_urzedowe.py indeksy` z rejestr�
 | w sprawie określenia wzoru formularza wniosku o wyrażenie zgody na zrzeczenie się obywatelstwa polskiego, wymogów dotyczących fotografii dołączanej do wniosku oraz wzoru zawiadomienia o treści postanowienia w sprawie wyr | Dz.U. 2012 poz. 928 | strony | `DU:2012/928` |
 | w sprawie określenia wzoru i sposobu udostępniania urzędowego formularza wniosku o przyznanie prawa pomocy w postępowaniu przed sądami administracyjnymi oraz sposobu dokumentowania stanu majątkowego, dochodów lub stanu r | Dz.U. 2024 poz. 1451 t.j. | strony | `DU:2015/1257` |
 | w sprawie wzoru formularza sprawozdania zawierającego dane statystyczne dotyczące zgłoszeń zewnętrznych | Dz.U. 2025 poz. 1062 | strony | `DU:2025/1062` |
+
+Formularze urzędów: pełna lista (symbol, tytuł, id w rejestrze) w `JUR:wzory-urzedowe`, plik i nagłówek z tabeli.
+
+| Urząd | Kategoria | Formularzy | Gdzie |
+|---|---|---|---|
+| BIZNES | Koncesje | 44 | `indeks-BIZNES.md` → „## Koncesje” |
+| BIZNES | Pozwolenia i licencje | 144 | `indeks-BIZNES.md` → „## Pozwolenia i licencje” |
+| BIZNES | Skargi i wnioski | 17 | `indeks-BIZNES.md` → „## Skargi i wnioski” |
+| BIZNES | Sprawozdania i informacje | 9 | `indeks-BIZNES.md` → „## Sprawozdania i informacje” |
+| BIZNES | Uprawnienia zawodowe | 89 | `indeks-BIZNES.md` → „## Uprawnienia zawodowe” |
+| BIZNES | Uznawanie kwalifikacji | 17 | `indeks-BIZNES.md` → „## Uznawanie kwalifikacji” |
+| BIZNES | Zezwolenia | 80 | `indeks-BIZNES.md` → „## Zezwolenia” |
 
 <!-- wzory:koniec -->

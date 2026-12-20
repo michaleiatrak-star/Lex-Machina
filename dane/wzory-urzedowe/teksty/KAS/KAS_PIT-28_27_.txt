@@ -1,0 +1,1365 @@
+POLTAX
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+1. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić) podatnika
+2. Nr dokumentu
+3. Status
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+PIT-28
+Zeznanie o wysokości uzyskanego przychodu, wysokości dokonanych
+odliczeń i należnego ryczałtu od przychodów ewidencjonowanych
+za rok
+4. Rok
+└────┴────┴────┴────┘
+Formularz jest przeznaczony dla osób fizycznych, osiągających przychody objęte ryczałtem od przychodów ewidencjonowanych, zwanym dalej „ryczałtem”.
+Podstawa prawna:
+Termin składania:
+Miejsce składania:
+Art. 21 ust. 2 pkt 2 ustawy z dnia 20 listopada 1998 r. o zryczałtowanym podatku dochodowym od niektórych przychodów osiąganych
+przez osoby fizyczne, zwanej dalej ustawą”.
+”
+Od 15 lutego do 30 kwietnia roku następującego po roku podatkowym.
+Urząd, o którym mowa w art. 21 ust. 2 ustawy, według miejsca zamieszkania podatnika, będącego osobą fizyczną, zwany dalej
+„urzędem”.
+A. Miejsce i cel składania zeznania
+5. Urząd, do którego jest adresowane zeznanie1)
+6. Cel złożenia formularza (zaznaczyć właściwy kwadrat):
+7. Rodzaj korekty (zaznaczyć właściwy kwadrat):
+❑ 1. korekta zeznania, o której mowa w art. 81 Ordynacji podatkowej
+❑ 2. korekta zeznania, o której mowa w art. 81b § 1a Ordynacji podatkowej
+❑ 1. złożenie zeznania ❑ 2. korekta zeznania
+2)
+3)
+B. Dane identyfikacyjne i aktualny adres zamieszkania podatnika
+8. Nazwisko
+9. Pierwsze imię
+10. Data urodzenia (dzień - miesiąc - rok)
+11. Kraj
+12. Województwo
+13. Powiat
+14. Gmina
+15. Ulica
+16. Nr domu
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+18. Miejscowość
+17. Nr lokalu
+19. Kod pocztowy
+C. Przychody z pozarolniczej działalności gospodarczej zwolnione od podatku na podstawie
+art. 21 ust. 1 pkt 152, 153 i 154 ustawy o podatku dochodowym4)
+Należy zaznaczyć właściwe kwadraty oraz wykazać przychody objęte zwolnieniami. Suma przychodów zwolnionych od podatku na podstawie
+art. 21 ust. 1 pkt 148, 152, 153 i 154 ustawy o podatku dochodowym nie może w roku podatkowym przekroczyć kwoty 85 528 zł. Limit obejmuje również
+przychody objęte zwolnieniami na podstawie wskazanych przepisów, które nie są wykazywane w tym zeznaniu. W przypadku zaznaczenia kwadratu w poz. 22
+należy do zeznania dołączyć PIT/O z wypełnioną częścią E zawierającą dane co najmniej czworga dzieci uprawniających do ulgi dla rodzin 4+.
+Rodzaj zwolnienia
+Korzystam z ulgi
+Ulga na powrót, o której mowa w art. 21 ust. 1 pkt 152 ustawy o podatku dochodowym
+20.
+Ulga dla rodzin 4+, o której mowa w art. 21 ust. 1 pkt 153 ustawy o podatku dochodowym
+22.
+Ulga dla pracujących seniorów, o której mowa w art. 21 ust. 1 pkt 154 ustawy o podatku
+dochodowym
+24.
+Przychody objęte zwolnieniem
+❑
+21.
+❑
+23.
+❑
+25.
+PIT-28(27)
+zł,
+gr
+zł,
+gr
+zł,
+gr
+1/10
+POLTAX
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+D. Przychody podatnika objęte ryczałtem
+według stawki:
+Przychody:
+2%5)
+3%5)
+zł,
+gr
+5,5%5)
+zł,
+1. Z działalności
+prowadzonej na
+własne nazwisko
+26.
+2. Z działalności
+prowadzonej
+w formie spółki(ek)
+36.
+gr
+8,5%5)
+8,5%
+zł,
+gr
+zł,
+gr
+27.
+10%5)
+zł,
+gr
+28.
+,
+gr
+zł,
+gr
+zł,
+,
+5. RAZEM
+51.
+,
+zł,
+gr
+32.
+gr
+,
+35.
+,
+45.
+44.
+,
+zł,
+gr
+,
+43.
+,
+zł,
+34.
+,
+42.
+,
+zł,
+33.
+,
+Ogółem
+przychody
+17%5)
+,
+,
+,
+48.
+47.
+,
+,
+,
+,
+52.
+53.
+,
+6. Określone przez
+organ podatkowy
+na podstawie
+art. 17 ustawy
+64.
+7. Udział procentowy
+kwot z poz. od 51
+do 62 w sumie kwot
+z poz. 63 i 74
+75.
+54.
+,
+55.
+,
+65.
+56.
+,
+82.
+,
+,
+84.
+74.
+73.
+,
+83.
+,
+,
+72.
+,
+81.
+63.
+62.
+,
+71.
+,
+80.
+61.
+,
+70.
+,
+79.
+60.
+,
+69.
+,
+78.
+59.
+,
+68.
+,
+77.
+58.
+,
+67.
+,
+76.
+57.
+,
+66.
+,
+,
+,
+85.
+86.
+100%
+(do dwóch miejsc
+po przecinku)
+,
+%
+87.
+(do dwóch miejsc
+po przecinku)
+PIT-28(27)
+15%5)
+50.
+Suma kwot z wierszy
+od 1 do 4.
+8. Udział procentowy
+kwot z poz. od 64
+do 73 w sumie
+kwot z poz. 63 i 74
+gr
+41.
+,
+49.
+zł,
+,
+40.
+46.
+4. Ze sprzedaży
+przetworzonych
+produktów
+roślinnych
+i zwierzęcych
+gr
+14%5)
+31.
+,
+39.
+,
+3. Z najmu, podnajmu,
+dzierżawy,
+poddzierżawy
+lub innych umów
+o podobnym
+charakterze
+(tzw. najem
+prywatny)
+12,5%5)
+12,5%
+30.
+,
+38.
+,
+zł,
+29.
+,
+37.
+12%5)
+%
+88.
+,
+2/10
+,
+%
+,
+%
+89.
+,
+%
+,
+%
+,
+%
+90.
+,
+%
+,
+%
+91.
+,
+%
+,
+%
+92.
+,
+%
+,
+%
+,
+%
+93.
+,
+%
+,
+%
+94.
+,
+%
+,
+%
+95.
+,
+%
+,
+%
+,
+%
+96.
+,
+%
+gr
+POLTAX
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+E. Odliczenia od przychodów
+E.1. Odliczenia od przychodów na podstawie art. 11 ust. 1 ustawy6)
+Suma odliczeń nie może przekroczyć sumy przychodów z poz. 63 i 74.
+Straty z lat ubiegłych
+Strata obliczona zgodnie z art. 9 ust. 3 i 3a ustawy o podatku dochodowym.
+97.
+Składki na ubezpieczenia społeczne
+98.
+Odliczenia _ wykazane w części B załącznika PIT/O
+99.
+Przychód po odliczeniach
+Od sumy kwot z poz. 63 i 74 należy odjąć sumę kwot z poz. 97, 98 i 99.
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+100.
+E.2. Odliczenia od przychodów wydatków mieszkaniowych
+Ulga odsetkowa _ wykazana w części B.1. załącznika PIT/D
+Odliczane odsetki nie mogą przekroczyć kwoty z poz. 100.
+101.
+Przychód po odliczeniu odsetek
+Od kwoty z poz. 100 należy odjąć kwotę z poz. 101.
+102.
+Odliczenia mieszkaniowe _ wykazane w części B.3. załącznika PIT/D
+Odliczenia nie mogą przekroczyć kwoty z poz. 102. Nadwyżka odliczeń ponad kwotę z poz. 102 podlega odliczeniu w następnych latach.
+103.
+E.3. Odliczenia z części E.1 i E.2.
+Odliczenia z części E.1. i E.2.
+Suma kwot z poz. 97, 98, 99, 101 i 103.
+104.
+E.4. Odliczenia na podstawie art. 11 ust. 1a i 3a ustawy
+Odliczeń dokonuje się wyłącznie od przychodów z pozarolniczej działalności gospodarczej.
+Składki na ubezpieczenie zdrowotne, o których mowa w art. 11 ust. 1a ustawy
+105.
+Wydatki na nabycie terminala płatniczego oraz wydatki związane z obsługą transakcji płatniczych przy użyciu terminala płatniczego, o których
+mowa w art. 11 ust. 3a ustawy6)
+106.
+E.5. Odliczenia z części E.4.
+Odliczenia z części E.4.
+Suma kwot z poz. 105 i 106.
+107.
+F. Obliczenie przysługujących odliczeń od przychodów
+Przysługujące odliczenia od przychodów obliczone zgodnie z art. 11 ust. 3 ustawy.
+F.1. Obliczenie przysługujących odliczeń z poz. 104
+Wydatki podlegające odliczeniu od przychodów objętych ryczałtem według stawki:
+2%
+108.
+Kwota z poz. 104 pomnożona przez udział z poz. 75.
+Wydatki podlegające odliczeniu nie mogą przekroczyć kwoty z poz. 51.
+3%
+109.
+5,5%
+110.
+8,5%
+111.
+8,5%
+112.
+10%
+113.
+12%
+114.
+12,5%
+115.
+12,5%
+116.
+14%
+117.
+15%
+118.
+Kwota z poz. 104 pomnożona przez udział z poz. 76.
+Wydatki podlegające odliczeniu nie mogą przekroczyć kwoty z poz. 52.
+Kwota z poz. 104 pomnożona przez udział z poz. 77.
+Wydatki podlegające odliczeniu nie mogą przekroczyć kwoty z poz. 53.
+Kwota z poz. 104 pomnożona przez udział z poz. 78.
+Wydatki podlegające odliczeniu nie mogą przekroczyć kwoty z poz. 54.
+Kwota z poz. 104 pomnożona przez udział z poz. 79.
+Wydatki podlegające odliczeniu nie mogą przekroczyć kwoty z poz. 55.
+Kwota z poz. 104 pomnożona przez udział z poz. 80.
+Wydatki podlegające odliczeniu nie mogą przekroczyć kwoty z poz. 56.
+Kwota z poz. 104 pomnożona przez udział z poz. 81.
+Wydatki podlegające odliczeniu nie mogą przekroczyć kwoty z poz. 57.
+Kwota z poz. 104 pomnożona przez udział z poz. 82.
+Wydatki podlegające odliczeniu nie mogą przekroczyć kwoty z poz. 58.
+Kwota z poz. 104 pomnożona przez udział z poz. 83.
+Wydatki podlegające odliczeniu nie mogą przekroczyć kwoty z poz. 59.
+Kwota z poz. 104 pomnożona przez udział z poz. 84.
+Wydatki podlegające odliczeniu nie mogą przekroczyć kwoty z poz. 60.
+Kwota z poz. 104 pomnożona przez udział z poz. 85.
+Wydatki podlegające odliczeniu nie mogą przekroczyć kwoty z poz. 61.
+PIT-28(27)
+3/10
+POLTAX
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+17%
+Kwota z poz. 104 pomnożona przez udział z poz. 86.
+Wydatki podlegające odliczeniu nie mogą przekroczyć kwoty z poz. 62.
+Wydatki podlegające odliczeniu od przychodów określonych przez organ podatkowy na podstawie art. 17 ustawy 7)
+119.
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+120.
+F.2. Obliczenie przysługujących odliczeń z poz. 107
+Wydatki podlegające odliczeniu od przychodów objętych ryczałtem według stawki:
+3%
+121.
+5,5%
+122.
+8,5%
+123.
+10%
+124.
+12%
+125.
+12,5%
+126.
+14%
+127.
+15%
+128.
+17%
+129.
+Kwota z poz. 107 pomnożona przez udział przychodu z pozarolniczej działalności gospodarczej objętego ryczałtem według stawki 3%
+(kwota z poz. 52) w przychodach ogółem z pozarolniczej działalności gospodarczej 8). Wydatki podlegające odliczeniu nie mogą
+przekroczyć kwoty z poz. 52 pomniejszonej o kwotę z poz. 109.
+Kwota z poz. 107 pomnożona przez udział przychodu z pozarolniczej działalności gospodarczej objętego ryczałtem według stawki 5,5%
+(kwota z poz. 53) w przychodach ogółem z pozarolniczej działalności gospodarczej 8). Wydatki podlegające odliczeniu nie mogą
+przekroczyć kwoty z poz. 53 pomniejszonej o kwotę z poz. 110.
+Kwota z poz. 107 pomnożona przez udział przychodu z pozarolniczej działalności gospodarczej objętego ryczałtem według stawki 8,5%
+(kwota z poz. 55) w przychodach ogółem z pozarolniczej działalności gospodarczej 8). Wydatki podlegające odliczeniu nie mogą
+przekroczyć kwoty z poz. 55 pomniejszonej o kwotę z poz. 112.
+Kwota z poz. 107 pomnożona przez udział przychodu z pozarolniczej działalności gospodarczej objętego ryczałtem według stawki 10%
+(kwota z poz. 56) w przychodach ogółem z pozarolniczej działalności gospodarczej 8). Wydatki podlegające odliczeniu nie mogą
+przekroczyć kwoty z poz. 56 pomniejszonej o kwotę z poz. 113.
+Kwota z poz. 107 pomnożona przez udział przychodu z pozarolniczej działalności gospodarczej objętego ryczałtem według stawki 12%
+(kwota z poz. 57) w przychodach ogółem z pozarolniczej działalności gospodarczej 8). Wydatki podlegające odliczeniu nie mogą
+przekroczyć kwoty z poz. 57 pomniejszonej o kwotę z poz. 114.
+Kwota z poz. 107 pomnożona przez udział przychodu z pozarolniczej działalności gospodarczej objętego ryczałtem według stawki 12,5%
+(kwota z poz. 59) w przychodach ogółem z pozarolniczej działalności gospodarczej 8). Wydatki podlegające odliczeniu nie mogą
+przekroczyć kwoty z poz. 59 pomniejszonej o kwotę z poz. 116.
+Kwota z poz. 107 pomnożona przez udział przychodu z pozarolniczej działalności gospodarczej objętego ryczałtem według stawki 14%
+(kwota z poz. 60) w przychodach ogółem z pozarolniczej działalności gospodarczej 8). Wydatki podlegające odliczeniu nie mogą
+przekroczyć kwoty z poz. 60 pomniejszonej o kwotę z poz. 117.
+Kwota z poz. 107 pomnożona przez udział przychodu z pozarolniczej działalności gospodarczej objętego ryczałtem według stawki 15%
+(kwota z poz. 61) w przychodach ogółem z pozarolniczej działalności gospodarczej8). Wydatki podlegające odliczeniu nie mogą
+przekroczyć kwoty z poz. 61 pomniejszonej o kwotę z poz. 118.
+Kwota z poz. 107 pomnożona przez udział przychodu z pozarolniczej działalności gospodarczej objętego ryczałtem według stawki 17%
+(kwota z poz. 62) w przychodach ogółem z pozarolniczej działalności gospodarczej8). Wydatki podlegające odliczeniu nie mogą
+przekroczyć kwoty z poz. 62 pomniejszonej o kwotę z poz. 119.
+Wydatki podlegające odliczeniu od przychodów określonych przez organ podatkowy na podstawie art. 17 ustawy 9)
+130.
+G. Przychody po odliczeniach Od przychodów objętych ryczałtem według poszczególnych stawek należy odjąć przysługujące odliczenia według
+poszczególnych stawek ryczałtu z części F.
+Przychody po odliczeniach objęte ryczałtem według stawki:
+2%
+131.
+Kwota z poz. 51 minus kwota z poz. 108.
+3%
+Kwota z poz. 52 minus suma kwot z poz. 109 i 121.
+5,5%
+PIT-28(27)
+4/10
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+142.
+Kwota z poz. 62 minus suma kwot z poz. 119 i 129.
+Przychody określone przez organ podatkowy na podstawie art. 17 ustawy - po odliczeniach10)
+gr
+141.
+Kwota z poz. 61 minus suma kwot z poz. 118 i 128.
+17%
+zł,
+140.
+Kwota z poz. 60 minus suma kwot z poz. 117 i 127.
+15%
+gr
+139.
+Kwota z poz. 59 minus suma kwot z poz. 116 i 126.
+14%
+zł,
+138.
+Kwota z poz. 58 minus kwota z poz. 115.
+12,5%
+gr
+137.
+Kwota z poz. 57 minus suma kwot z poz. 114 i 125.
+12,5%
+zł,
+136.
+Kwota z poz. 56 minus suma kwot z poz. 113 i 124.
+12%
+gr
+135.
+Kwota z poz. 55 minus suma kwot z poz. 112 i 123.
+10%
+zł,
+134.
+Kwota z poz. 54 minus kwota z poz. 111.
+8,5%
+gr
+133.
+Kwota z poz. 53 minus suma kwot z poz. 110 i 122.
+8,5%
+zł,
+132.
+143.
+POLTAX
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+Łączne przychody po odliczeniach
+Suma kwot z poz. od 131 do 143.
+144.
+zł,
+gr
+zł,
+gr
+H. Zwiększenia i zmniejszenia przychodów o wartość wierzytelności i zobowiązań wynikających
+z transakcji handlowych
+H.1. Zwiększenia przychodów
+Wartość zobowiązań i wierzytelności zwiększających przychody, o których mowa odpowiednio w art. 11 ust. 4 pkt 2 i ust. 8 ustawy
+Należy wpisać:
+- wartość zobowiązań wynikających z transakcji handlowych zawartych w ramach działalności gospodarczej lub w ramach działalności polegającej
+na sprzedaży przetworzonych produktów roślinnych i zwierzęcych, które do dnia złożenia zeznania podatkowego nie zostały uregulowane;
+uwzględnia się wartość zobowiązania w części, w jakiej nie zostało uregulowane, oraz
+- wartość wierzytelności wynikających z transakcji handlowych zawartych w ramach działalności gospodarczej lub w ramach działalności
+polegającej na sprzedaży przetworzonych produktów roślinnych i zwierzęcych, uregulowanych lub zbytych w roku podatkowym, które
+w poprzednich latach zmniejszyły przychody; uwzględnia się wartość wierzytelności w części, w jakiej została uregulowana lub zbyta.
+Podatnik będący wspólnikiem spółki niebędącej osobą prawną wpisuje wartość wierzytelności / zobowiązania stosownie do swojego udziału.
+Wartość zobowiązań i wierzytelności zwiększających przychody według poszczególnych stawek:
+2%
+145.
+146.
+zł,
+Kwota z poz. 145 pomnożona przez udział przychodu ze sprzedaży przetworzonych produktów roślinnych i zwierzęcych objętego ryczałtem
+według stawki 2% (kwota z poz. 51) w przychodach ogółem ze sprzedaży przetworzonych produktów roślinnych i zwierzęcych
+i pozarolniczej działalności gospodarczej 11).
+3%
+147.
+5,5%
+148.
+8,5%
+149.
+10%
+150.
+12%
+151.
+12,5%
+152.
+14%
+153.
+15%
+154.
+17%
+155.
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+PIT-28(27)
+5/10
+Kwota z poz. 145 pomnożona przez udział przychodu z pozarolniczej działalności gospodarczej objętego ryczałtem według stawki 3%
+(kwota z poz. 52) w przychodach ogółem ze sprzedaży przetworzonych produktów roślinnych i zwierzęcych i pozarolniczej działalności
+gospodarczej11).
+Kwota z poz. 145 pomnożona przez udział przychodu z pozarolniczej działalności gospodarczej objętego ryczałtem według stawki 5,5%
+(kwota z poz. 53) w przychodach ogółem ze sprzedaży przetworzonych produktów roślinnych i zwierzęcych i pozarolniczej działalności
+gospodarczej11).
+Kwota z poz. 145 pomnożona przez udział przychodu z pozarolniczej działalności gospodarczej objętego ryczałtem według stawki 8,5%
+(kwota z poz. 55) w przychodach ogółem ze sprzedaży przetworzonych produktów roślinnych i zwierzęcych i pozarolniczej działalności
+gospodarczej11).
+Kwota z poz. 145 pomnożona przez udział przychodu z pozarolniczej działalności gospodarczej objętego ryczałtem według stawki 10%
+(kwota z poz. 56) w przychodach ogółem ze sprzedaży przetworzonych produktów roślinnych i zwierzęcych i pozarolniczej działalności
+gospodarczej11).
+Kwota z poz. 145 pomnożona przez udział przychodu z pozarolniczej działalności gospodarczej objętego ryczałtem według stawki 12%
+(kwota z poz. 57) w przychodach ogółem ze sprzedaży przetworzonych produktów roślinnych i zwierzęcych i pozarolniczej działalności
+gospodarczej11).
+Kwota z poz. 145 pomnożona przez udział przychodu z pozarolniczej działalności gospodarczej objętego ryczałtem według stawki 12,5%
+(kwota z poz. 59) w przychodach ogółem ze sprzedaży przetworzonych produktów roślinnych i zwierzęcych i pozarolniczej działalności
+gospodarczej11).
+Kwota z poz. 145 pomnożona przez udział przychodu z pozarolniczej działalności gospodarczej objętego ryczałtem według stawki 14%
+(kwota z poz. 60) w przychodach ogółem ze sprzedaży przetworzonych produktów roślinnych i zwierzęcych i pozarolniczej działalności
+gospodarczej11).
+Kwota z poz. 145 pomnożona przez udział przychodu z pozarolniczej działalności gospodarczej objętego ryczałtem według stawki 15%
+(kwota z poz. 61) w przychodach ogółem ze sprzedaży przetworzonych produktów roślinnych i zwierzęcych i pozarolniczej działalności
+gospodarczej11).
+Kwota z poz. 145 pomnożona przez udział przychodu z pozarolniczej działalności gospodarczej objętego ryczałtem według stawki 17%
+(kwota z poz. 62) w przychodach ogółem ze sprzedaży przetworzonych produktów roślinnych i zwierzęcych i pozarolniczej działalności
+gospodarczej11).
+Wartość zobowiązań i wierzytelności zwiększających przychody określone przez organ podatkowy na podstawie art. 17 ustawy 12)
+Łączna wartość wierzytelności i zobowiązań
+Suma kwot z poz. od 146 do 156.
+156.
+157.
+H.2. Zmniejszenia przychodów
+Wartość wierzytelności i zobowiązań zmniejszających przychody, o których mowa odpowiednio w art. 11 ust. 4 pkt 1 i ust. 9 ustawy
+Należy wpisać:
+- wartość wierzytelności wynikających z transakcji handlowych zawartych w ramach działalności gospodarczej lub w ramach działalności polegającej
+na sprzedaży przetworzonych produktów roślinnych i zwierzęcych, które do dnia złożenia zeznania podatkowego nie zostały uregulowane lub
+zbyte; uwzględnia się wartość wierzytelności w części, w jakiej nie została uregulowana lub zbyta, oraz
+- wartość zobowiązań wynikających z transakcji handlowych zawartych w ramach działalności gospodarczej lub w ramach działalności polegającej na
+sprzedaży przetworzonych produktów roślinnych i zwierzęcych, uregulowanych w roku podatkowym, które w poprzednich latach zwiększyły
+przychody; uwzględnia się wartość zobowiązania w części, w jakiej zostało uregulowane w roku podatkowym.
+Podatnik będący wspólnikiem spółki niebędącej osobą prawną wpisuje wartość wierzytelności / zobowiązania stosownie do swojego udziału.
+Poz. 158 wypełnia się, jeżeli suma kwot z poz. 144 i 145 pomniejszona o sumę kwot z poz. 134 i 138 jest większa od 0 (kwota zmniejszenia nie może
+przekroczyć sumy kwot z poz. 144 i 145 pomniejszonej o sumę kwot z poz. 134 i 138).
+gr
+zł,
+gr
+158.
+POLTAX
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+Wartość wierzytelności i zobowiązań zmniejszających przychody według poszczególnych stawek:
+2%
+159.
+zł,
+Kwota z poz. 158 pomnożona przez udział przychodu ze sprzedaży przetworzonych produktów roślinnych i zwierzęcych objętego ryczałtem
+według stawki 2% (kwota z poz. 51) w przychodach ogółem ze sprzedaży przetworzonych produktów roślinnych i zwierzęcych
+i pozarolniczej działalności gospodarczej 11).
+3%
+160.
+5,5%
+161.
+8,5%
+162.
+10%
+163.
+12%
+164.
+12,5%
+165.
+14%
+166.
+15%
+167.
+17%
+168.
+Kwota z poz. 158 pomnożona przez udział przychodu z pozarolniczej działalności gospodarczej objętego ryczałtem według stawki 3%
+(kwota z poz. 52) w przychodach ogółem ze sprzedaży przetworzonych produktów roślinnych i zwierzęcych i pozarolniczej działalności
+gospodarczej11).
+Kwota z poz. 158 pomnożona przez udział przychodu z pozarolniczej działalności gospodarczej objętego ryczałtem według stawki
+5,5% (kwota z poz. 53) w przychodach ogółem ze sprzedaży przetworzonych produktów roślinnych i zwierzęcych i pozarolniczej działalności
+gospodarczej11).
+Kwota z poz. 158 pomnożona przez udział przychodu z pozarolniczej działalności gospodarczej objętego ryczałtem według stawki
+8,5% (kwota z poz. 55) w przychodach ogółem ze sprzedaży przetworzonych produktów roślinnych i zwierzęcych i pozarolniczej działalności
+gospodarczej11).
+Kwota z poz. 158 pomnożona przez udział przychodu z pozarolniczej działalności gospodarczej objętego ryczałtem według stawki
+10% (kwota z poz. 56) w przychodach ogółem ze sprzedaży przetworzonych produktów roślinnych i zwierzęcych i pozarolniczej działalności
+gospodarczej11).
+Kwota z poz. 158 pomnożona przez udział przychodu z pozarolniczej działalności gospodarczej objętego ryczałtem według stawki
+12% (kwota z poz. 57) w przychodach ogółem ze sprzedaży przetworzonych produktów roślinnych i zwierzęcych i pozarolniczej działalności
+gospodarczej11).
+Kwota z poz. 158 pomnożona przez udział przychodu z pozarolniczej działalności gospodarczej objętego ryczałtem według stawki
+12,5% (kwota z poz. 59) w przychodach ogółem ze sprzedaży przetworzonych produktów roślinnych i zwierzęcych i pozarolniczej działalności
+gospodarczej11).
+Kwota z poz. 158 pomnożona przez udział przychodu z pozarolniczej działalności gospodarczej objętego ryczałtem według stawki
+14% (kwota z poz. 60) w przychodach ogółem ze sprzedaży przetworzonych produktów roślinnych i zwierzęcych i pozarolniczej działalności
+gospodarczej11).
+Kwota z poz. 158 pomnożona przez udział przychodu z pozarolniczej działalności gospodarczej objętego ryczałtem według stawki
+15% (kwota z poz. 61) w przychodach ogółem ze sprzedaży przetworzonych produktów roślinnych i zwierzęcych i pozarolniczej działalności
+gospodarczej11).
+Kwota z poz. 158 pomnożona przez udział przychodu z pozarolniczej działalności gospodarczej objętego ryczałtem według stawki
+17% (kwota z poz. 62) w przychodach ogółem ze sprzedaży przetworzonych produktów roślinnych i zwierzęcych i pozarolniczej działalności
+gospodarczej11).
+Wartość wierzytelności i zobowiązań zmniejszających przychody określone przez organ podatkowy na podstawie art. 17 ustawy 13)
+169.
+Łączna wartość wierzytelności i zobowiązań
+Suma kwot z poz. od 159 do 169.
+170.
+Wartość nierozliczonych wierzytelności i zobowiązań
+W poz. 171 wpisuje się wartość nierozliczonych wierzytelności i zobowiązań, do odliczenia w kolejnych latach podatkowych, na podstawie
+art. 11 ust. 5 i ust. 9 ustawy.
+171.
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+I. Przychody po zwiększeniach i zmniejszeniach
+2%
+172.
+Do kwoty z poz. 131 należy dodać kwotę z poz. 146 i odjąć kwotę z poz. 159.
+3%
+173.
+Do kwoty z poz. 132 należy dodać kwotę z poz. 147 i odjąć kwotę z poz. 160.
+5,5%
+174.
+Do kwoty z poz. 133 należy dodać kwotę z poz. 148 i odjąć kwotę z poz. 161.
+8,5%
+175.
+Do kwoty z poz. 135 należy dodać kwotę z poz. 149 i odjąć kwotę z poz. 162.
+10%
+176.
+Do kwoty z poz. 136 należy dodać kwotę z poz. 150 i odjąć kwotę z poz. 163.
+12%
+177.
+Do kwoty z poz. 137 należy dodać kwotę z poz. 151 i odjąć kwotę z poz. 164.
+12,5%
+178.
+Do kwoty z poz. 139 należy dodać kwotę z poz. 152 i odjąć kwotę z poz. 165.
+14%
+179.
+Do kwoty z poz. 140 należy dodać kwotę z poz. 153 i odjąć kwotę z poz. 166.
+15%
+180.
+Do kwoty z poz. 141 należy dodać kwotę z poz. 154 i odjąć kwotę z poz. 167.
+17%
+Do kwoty z poz. 142 należy dodać kwotę z poz. 155 i odjąć kwotę z poz. 168.
+Przychody określone przez organ podatkowy na podstawie art. 17 ustawy po zwiększeniach i zmniejszeniach 14)
+PIT-28(27)
+6/10
+181.
+182.
+POLTAX
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+J. Nieodliczone w latach poprzednich wierzytelności i zobowiązania zmniejszające przychody
+J.1. Wierzytelności i zobowiązania nieodliczone w latach poprzednich
+Łączne przychody po zwiększeniach i zmniejszeniach
+Suma kwot z poz. od 172 do 182.
+183.
+Wartość nieodliczonych w poprzednich latach wierzytelności i zobowiązań zmniejszających przychody
+Kwota odliczenia nie może przekroczyć kwoty z poz. 183.
+184.
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+J.2. Obliczenie przysługujących odliczeń nieodliczonych w latach poprzednich
+2%
+185.
+3%
+186.
+5,5%
+187.
+8,5%
+188.
+10%
+189.
+12%
+190.
+12,5%
+191.
+14%
+192.
+15%
+193.
+17%
+194.
+Kwota z poz. 184 pomnożona przez udział przychodu ze sprzedaży przetworzonych produktów roślinnych i zwierzęcych objętego ryczałtem według
+stawki 2% (kwota z poz. 51) w przychodach ogółem ze sprzedaży przetworzonych produktów roślinnych i zwierzęcych
+i pozarolniczej działalności gospodarczej11).
+Kwota z poz. 184 pomnożona przez udział przychodu z pozarolniczej działalności gospodarczej objętego ryczałtem według stawki 3%
+(kwota z poz. 52) w przychodach ogółem ze sprzedaży przetworzonych produktów roślinnych i zwierzęcych i pozarolniczej działalności
+gospodarczej11).
+Kwota z poz. 184 pomnożona przez udział przychodu z pozarolniczej działalności gospodarczej objętego ryczałtem według stawki 5,5%
+(kwota z poz. 53) w przychodach ogółem ze sprzedaży przetworzonych produktów roślinnych i zwierzęcych i pozarolniczej działalności
+gospodarczej11).
+Kwota z poz. 184 pomnożona przez udział przychodu z pozarolniczej działalności gospodarczej objętego ryczałtem według stawki 8,5%
+(kwota z poz. 55) w przychodach ogółem ze sprzedaży przetworzonych produktów roślinnych i zwierzęcych i pozarolniczej działalności
+gospodarczej11).
+Kwota z poz. 184 pomnożona przez udział przychodu z pozarolniczej działalności gospodarczej objętego ryczałtem według stawki 10%
+(kwota z poz. 56) w przychodach ogółem ze sprzedaży przetworzonych produktów roślinnych i zwierzęcych i pozarolniczej działalności
+gospodarczej11).
+Kwota z poz. 184 pomnożona przez udział przychodu z pozarolniczej działalności gospodarczej objętego ryczałtem według stawki 12%
+(kwota z poz. 57) w przychodach ogółem ze sprzedaży przetworzonych produktów roślinnych i zwierzęcych i pozarolniczej działalności
+gospodarczej11).
+Kwota z poz. 184 pomnożona przez udział przychodu z pozarolniczej działalności gospodarczej objętego ryczałtem według stawki 12,5%
+(kwota z poz. 59) w przychodach ogółem ze sprzedaży przetworzonych produktów roślinnych i zwierzęcych i pozarolniczej działalności
+gospodarczej11).
+Kwota z poz. 184 pomnożona przez udział przychodu z pozarolniczej działalności gospodarczej objętego ryczałtem według stawki 14%
+(kwota z poz. 60) w przychodach ogółem ze sprzedaży przetworzonych produktów roślinnych i zwierzęcych i pozarolniczej działalności
+gospodarczej11).
+Kwota z poz. 184 pomnożona przez udział przychodu z pozarolniczej działalności gospodarczej objętego ryczałtem według stawki 15%
+(kwota z poz. 61) w przychodach ogółem ze sprzedaży przetworzonych produktów roślinnych i zwierzęcych i pozarolniczej działalności
+gospodarczej11).
+Kwota z poz. 184 pomnożona przez udział przychodu z pozarolniczej działalności gospodarczej objętego ryczałtem według stawki 17%
+(kwota z poz. 62) w przychodach ogółem ze sprzedaży przetworzonych produktów roślinnych i zwierzęcych i pozarolniczej działalności
+gospodarczej11).
+Odliczenia od przychodów określonych przez organ podatkowy na podstawie art. 17 ustawy 15)
+195.
+K. Podstawa obliczenia ryczałtu (po zaokrągleniu do pełnych złotych)
+2%
+196.
+Od kwoty z poz. 172 należy odjąć kwotę z poz. 185.
+3%
+zł
+197.
+Od kwoty z poz. 173 należy odjąć kwotę z poz. 186.
+5,5%
+zł
+198.
+Od kwoty z poz. 174 należy odjąć kwotę z poz. 187.
+8,5%
+zł
+199.
+Kwota z poz. 134, po zaokrągleniu do pełnych złotych.
+8,5%
+zł
+200.
+Od kwoty z poz. 175 należy odjąć kwotę z poz. 188.
+10%
+zł
+201.
+Od kwoty z poz. 176 należy odjąć kwotę z poz. 189.
+12%
+zł
+202.
+Od kwoty z poz. 177 należy odjąć kwotę z poz. 190.
+12,5%
+zł
+203.
+Kwota z poz. 138, po zaokrągleniu do pełnych złotych.
+12,5%
+zł
+204.
+Od kwoty z poz. 178 należy odjąć kwotę z poz. 191.
+14%
+zł
+205.
+Od kwoty z poz. 179 należy odjąć kwotę z poz. 192.
+zł
+PIT-28(27)
+7/10
+POLTAX
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+206.
+15%
+Od kwoty z poz. 180 należy odjąć kwotę z poz. 193.
+zł
+207.
+17%
+Od kwoty z poz. 181 należy odjąć kwotę z poz. 194.
+Przychody określone przez organ podatkowy na podstawie art. 17 ustawy po odliczeniach 16)
+zł
+208.
+zł
+L. Obliczenie ryczałtu po odliczeniach od przychodów
+Przychody objęte ryczałtem zgodnie z art. 12 ust. 1 pkt 4 lit. a ustawy osiągnięte za granicą, o które zwiększona jest podstawa obliczenia ryczałtu
+do ustalenia stopy procentowej (przeliczone na złote)
+209.
+Przychody objęte ryczałtem zgodnie z art. 12 ust. 1 pkt 4 lit. b-g ustawy osiągnięte za granicą, o które zwiększona jest podstawa obliczenia ryczałtu
+do ustalenia stopy procentowej (przeliczone na złote)
+210.
+2% kwoty z poz. 196
+3% kwoty z poz. 197
+211.
+5,5% kwoty z poz. 198
+212.
+zł,
+213.
+gr
+zł,
+12% kwoty z poz. 202
+gr
+12,5% kwoty z poz. 203
+217.
+zł,
+gr
+zł,
+gr
+zł,
+gr
+gr
+zł,
+gr
+gr
+zł,
+gr
+222.
+zł,
+gr
+Ryczałt od przychodów określonych przez organ podatkowy na podstawie art. 17 ustawy17)
+223.
+Ryczałt
+Suma kwot z poz. od 211 do 223.
+224.
+Doliczenia do ryczałtu
+225.
+w tym doliczenie wynikające z zastosowania art. 27 ust. 8 ustawy o podatku dochodowym w związku z art. 12 ust. 12 ustawy
+Podatek zapłacony za granicą _ zgodnie z art. 27 ust. 9 i 9a ustawy o podatku dochodowym w związku z art. 12 ust. 12 ustawy
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+226.
+227.
+228.
+Ryczałt
+Od sumy kwot z poz. 224 i 225 należy odjąć kwotę z poz. 227. Jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+M. Odliczenia od ryczałtu
+gr
+17% kwoty z poz. 207
+221.
+zł,
+zł,
+216.
+15% kwoty z poz. 206
+220.
+zł,
+gr
+10% kwoty z poz. 201
+215.
+14% kwoty z poz. 205
+219.
+gr
+8,5% kwoty z poz. 200
+214.
+12,5% kwoty z poz. 204
+218.
+zł,
+8,5% kwoty z poz. 199
+zł,
+18)
+Odliczenia – wykazane w części C załącznika PIT/O
+Odliczenia nie mogą przekroczyć kwoty z poz. 228.
+229.
+Ryczałt po odliczeniach
+Od kwoty z poz. 228 należy odjąć kwotę z poz. 229.
+230.
+Odliczenia mieszkaniowe _ wykazane w części C.2. załącznika PIT/D
+Odliczenia nie mogą przekroczyć kwoty z poz. 230. Nadwyżka odliczeń ponad kwotę z poz. 230 podlega odliczeniu w następnych latach.
+231.
+N. Obliczenie należnego ryczałtu
+232.
+Należny ryczałt (po zaokrągleniu do pełnych złotych)
+Od kwoty z poz. 230 należy odjąć kwotę z poz. 231.
+zł
+20% należnego ryczałtu wykazanego w zeznaniu składanym za rok podatkowy objęty zwolnieniem, o którym
+mowa w art. 21 ust. 6_13 ustawy
+233. Rok19)
+234.
+zł
+└────┴────┴────┴────┘
+O. Informacje o zwolnieniu, o którym mowa w art. 21 ust. 6_13 ustawy
+235. Podatnik korzysta ze zwolnienia w roku podatkowym wykazanym w poz. 4 (zaznaczyć właściwy kwadrat):
+❑ 1. tak, od całości przychodów
+❑ 2. tak, od części przychodów
+❑ 3. nie
+P. Ryczałt do zapłaty / nadpłata20)
+Wpłacony ryczałt
+236.
+RYCZAŁT DO ZAPŁATY
+Od sumy kwot z poz. 232 i 234 należy odjąć kwotę z poz. 236. Jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+237.
+NADPŁATA
+Od kwoty z poz. 236 należy odjąć sumę kwot z poz. 232 i 234. Jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+238.
+zł
+zł
+zł
+PIT-28(27)
+8/10
+POLTAX
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+Q. Ryczałt obliczony i wykazany w ewidencji przychodów w poszczególnych miesiącach (kwartałach), a także
+obliczony przez podatnika, o którym mowa w art. 15 ust. 3 ustawy (po dokonanych odliczeniach)20)
+Miesiące
+I
+Ryczałt
+II
+239.
+III / I kwartał
+240.
+zł
+Miesiące
+Ryczałt
+245.
+246.
+zł
+X
+247.
+XI
+248.
+zł
+244.
+zł
+IX / III kwartał
+zł
+VI / II kwartał
+243.
+zł
+VIII
+V
+242.
+zł
+VII
+IV
+241.
+249.
+zł
+zł
+XII / IV kwartał
+250.
+zł
+zł
+R. Przychody osiągnięte w okresie zawieszenia wykonywania
+działalności gospodarczej21)
+251.
+S. Przychody z odpłatnego zbycia składników majątku, o których mowa
+w art. 14 ust. 2 pkt 1 i 19 ustawy o podatku dochodowym22)
+252.
+zł
+W poz. 251 należy wykazać objęte ryczałtem przychody, które zostały ujęte w części D.
+W poz. 252 należy wykazać objęte ryczałtem przychody, które zostały ujęte w części D.
+zł,
+gr
+zł,
+gr
+T. Wniosek o przekazanie 1,5% podatku należnego na rzecz organizacji pożytku publicznego (OPP)
+Należy podać numer wpisu do Krajowego Rejestru Sądowego (numer KRS) organizacji wybranej z wykazu prowadzonego na podstawie odrębnych przepisów
+oraz wysokość kwoty na jej rzecz. W poz. 255 można podać cel szczegółowy 1,5%, a zaznaczając kwadrat w poz. 256, wyrazić zgodę na przekazanie OPP swojego
+imienia, nazwiska i adresu, wraz z informacją o kwocie z poz. 254.
+253. Numer KRS
+254.
+Wnioskowana kwota
+Kwota z poz. 254 nie może przekroczyć 1,5% kwoty z poz. 232,
+po zaokrągleniu do pełnych dziesiątek groszy w dół.
+255. Cel szczegółowy 1,5%
+zł,
+gr
+256. Wyrażam zgodę
+❑
+U. Dane kontaktowe
+W poz. 257 można podać numer telefonu, a w poz. 258 adres e-mail, ułatwiające kontakt z podatnikiem.
+257. Telefon
+258. E-mail
+V. Informacje o załącznikach
+W poz. od 259 do 262 należy podać liczbę dołączonych załączników. Poz. 263 i 264 wypełniają podatnicy, którzy załącznik PIT/D dołączyli do innego niż
+składane zeznanie. Jeżeli w poz. 263 zaznaczono kwadrat nr 2, należy również wypełnić poz. 265.
+259. PIT/O
+260. PIT/D
+261. PIT-2K
+262. PIT-28/B
+264. Kod zeznania, do którego został dołączony załącznik PIT/D
+(zaznaczyć właściwy kwadrat):
+❑ 1. PIT-28 ❑ 2. PIT-36 ❑ 3. PIT-37
+263. Załącznik PIT/D dołącza do swojego zeznania (zaznaczyć właściwy kwadrat):
+❑
+❑
+1. podatnik
+2. małżonek
+265. Identyfikator podatkowy, nazwisko i imię małżonka oraz urząd, do którego zostało złożone zeznanie
+z załącznikiem PIT/D
+W. Karta Dużej Rodziny (KDR) Wypełnienie poz. 266 nie jest obowiązkowe.
+266. Podatnik posiada ważną KDR
+❑ 1. tak
+X. Informacje dodatkowe (należy zaznaczyć właściwe kwadraty)
+❑ podatnik wybrał kwartalny sposób opłacania ryczałtu na podstawie art. 21 ust. 1a ustawy
+268. ❑ podatnik wybrał metodę ustalania daty powstania przychodów na podstawie art. 14 ust. 1j ustawy o podatku dochodowym
+267.
+Y. Rachunek osobisty do zwrotu nadpłaty
+Jeżeli z zeznania wynika nadpłata, w tej części można wskazać rachunek bankowy lub rachunek w spółdzielczej kasie oszczędnościowo – kredytowej (SKOK),
+inny niż związany z prowadzoną działalnością gospodarczą, na który ma nastąpić jej zwrot. Podaje się rachunek, którego posiadaczem (współposiadaczem)
+jest podatnik. Wskazany rachunek aktualizuje poprzednio zgłoszony rachunek służący do zwrotu podatku lub nadpłaty. Można nie wpisywać rachunku, jeżeli
+zgłoszony poprzednio jest aktualny.
+269. Kraj siedziby banku (oddziału) (uzupełnić wyłącznie, gdy wskazano rachunek zagraniczny)
+270. Waluta, w której jest prowadzony rachunek
+└────┴────┴────┘
+271. Pełny numer rachunku (w przypadku rachunku zagranicznego należy podać kod SWIFT)
+1. Numer IBAN:
+2. Kod SWIFT:
+Z. Podpis podatnika / osoby reprezentującej podatnika
+272. Podpis podatnika
+273. Imię i nazwisko oraz podpis osoby uprawnionej do podpisania zeznania w imieniu podatnika
+PIT-28(27)
+9/10
+POLTAX
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+Objaśnienia
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+8)
+9)
+10)
+11)
+12)
+13)
+14)
+15)
+16)
+17)
+18)
+19)
+20)
+21)
+22)
+Przez urząd, do którego jest adresowane zeznanie, rozumie się urząd skarbowy, przy pomocy którego właściwy dla podatnika naczelnik urzędu skarbowego
+wykonuje swoje zadania.
+Ilekroć jest mowa o Ordynacji podatkowej, oznacza to ustawę z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa.
+W przypadku zaznaczenia w poz. 7 kwadratu nr 2 korektę składa się wraz z uzasadnieniem przyczyn złożenia korekty.
+Ilekroć jest mowa o ustawie o podatku dochodowym, oznacza to ustawę z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych.
+Przychody objęte ryczałtem według stawki określonej na podstawie art. 17 ustawy należy wpisać w odpowiedniej pozycji wiersza 6.
+Wydatki podlegają odliczeniu od przychodu, jeżeli nie zostały odliczone od dochodu na podstawie przepisów ustawy o podatku dochodowym.
+W celu obliczenia wydatków podlegających odliczeniu od przychodów określonych przez organ podatkowy na podstawie art. 17 ustawy i objętych ryczałtem
+według różnych stawek należy w pierwszej kolejności kwotę z poz. 104 pomnożyć przez właściwe dla poszczególnych przychodów udziały z poz. od 87 do 96,
+a następnie obliczone w ten sposób wielkości zsumować. Wydatki podlegające odliczeniu od przychodów objętych ryczałtem według poszczególnych stawek
+nie mogą przekroczyć kwot z odpowiednich poz. od 64 do 73.
+Przez przychody ogółem z pozarolniczej działalności gospodarczej rozumie się sumę kwot z poz. 35, 45 i 74 pomniejszoną o kwotę z poz. 64.
+Należy wpisać wydatki przypadające na przychody z pozarolniczej działalności gospodarczej określone przez organ podatkowy na podstawie art. 17 ustawy.
+Wielkość ta stanowi sumę wydatków przypadających na przychody określone na podstawie art. 17 ustawy, według poszczególnych stawek ryczałtu.
+Wydatki podlegające odliczeniu od przychodów objętych ryczałtem według poszczególnych stawek nie mogą przekroczyć kwot z odpowiednich poz. od 65 do
+73 pomniejszonych o wydatki przypadające na te przychody uwzględnione w poz. 120.
+W celu obliczenia przychodów określonych przez organ podatkowy na podstawie art. 17 ustawy i objętych ryczałtem według różnych stawek – po odliczeniach,
+należy w pierwszej kolejności przychody wykazane w poz. od 64 do 73 pomniejszyć o przysługujące od tych przychodów odliczenia, a następnie obliczone w ten
+sposób wielkości zsumować.
+Przez przychody ogółem ze sprzedaży przetworzonych produktów roślinnych i zwierzęcych i pozarolniczej działalności gospodarczej rozumie się sumę kwot z
+poz. 35, 45, 50 i 74.
+Należy wpisać wartość zobowiązań i wierzytelności zwiększających przychody z pozarolniczej działalności gospodarczej i ze sprzedaży przetworzonych
+produktów roślinnych i zwierzęcych, określone przez organ podatkowy na podstawie art. 17 ustawy. Wielkość ta stanowi sumę zwiększeń przychodów
+określonych przez organ podatkowy na podstawie art. 17 ustawy, według poszczególnych stawek ryczałtu.
+Należy wpisać wartość wierzytelności i zobowiązań zmniejszających przychody z pozarolniczej działalności gospodarczej i ze sprzedaży przetworzonych
+produktów roślinnych i zwierzęcych, określone przez organ podatkowy na podstawie art. 17 ustawy. Wielkość ta stanowi sumę zmniejszeń przychodów
+określonych przez organ podatkowy na podstawie art. 17 ustawy, według poszczególnych stawek ryczałtu.
+W celu obliczenia przychodów określonych przez organ podatkowy na podstawie art. 17 ustawy po zwiększeniach i zmniejszeniach i objętych ryczałtem według
+różnych stawek należy przychody wykazane w poz. od 64 do 73 pomniejszyć o przysługujące od tych przychodów odliczenia, powiększyć
+o zwiększenia i pomniejszyć o zmniejszenia przypadające na te przychody, a następnie obliczone w ten sposób wielkości zsumować.
+Należy wpisać odliczenia przypadające na przychody z pozarolniczej działalności gospodarczej i ze sprzedaży przetworzonych produktów roślinnych
+i zwierzęcych, określone przez organ podatkowy na podstawie art. 17 ustawy. Wielkość ta stanowi sumę odliczeń przypadających na przychody określone przez
+organ podatkowy na podstawie art. 17 ustawy, według poszczególnych stawek ryczałtu.
+W celu obliczenia przychodów określonych przez organ podatkowy na podstawie art. 17 ustawy po odliczeniach i objętych ryczałtem według różnych stawek
+należy przychody wykazane w poz. od 64 do 73 pomniejszyć o przysługujące od tych przychodów odliczenia, powiększyć o zwiększenia przypadające na te
+przychody, pomniejszyć o zmniejszenia przypadające na te przychody, pomniejszyć o wartość nieodliczonych w poprzednich latach wierzytelności i zobowiązań
+zmniejszających te przychody i zaokrąglić je do pełnych złotych, a następnie obliczone w ten sposób wielkości zsumować.
+W celu obliczenia ryczałtu od przychodów określonych przez organ podatkowy na podstawie art. 17 ustawy i objętych ryczałtem według różnych stawek należy
+w pierwszej kolejności przychody wykazane w poz. od 64 do 73 pomniejszyć o przysługujące odliczenia, powiększyć o zwiększenia przypadające na te
+przychody, pomniejszyć o zmniejszenia przypadające na te przychody, pomniejszyć o wartość nieodliczonych w poprzednich latach wierzytelności i zobowiązań
+zmniejszających te przychody, zaokrąglić je do pełnych złotych i obliczyć - według właściwych stawek - ryczałt od tych przychodów, a następnie obliczone w ten
+sposób wielkości zsumować.
+Dokonanie odliczeń od ryczałtu jest możliwe, jeśli z tych samych tytułów podatnik nie dokonywał odliczeń od podatku na podstawie przepisów ustawy
+o podatku dochodowym.
+Należy podać rok podatkowy, w którym podatnik korzystał ze zwolnienia, o którym mowa w art. 21 ust. 6-13 ustawy.
+Jeżeli w poz. 235 podatnik zaznaczył kwadrat nr 1, nie wypełnia części P i Q. Jeżeli w poz. 235 podatnik zaznaczył kwadrat nr 2, w częściach P i Q nie wykazuje
+ryczałtu w części przypadającej na przychody z pozarolniczej działalności gospodarczej, dla których wybrano zwolnienie, o którym mowa w art. 21 ust. 6-13
+ustawy.
+W poz. 251:
+- nie wykazuje się osiągniętych w okresie zawieszenia wykonywania działalności gospodarczej przychodów rozliczanych w tym okresie na podstawie
+art. 6 ust. 1g ustawy w związku z art. 14c ustawy o podatku dochodowym (metoda kasowa rozliczania przychodów),
+- wykazuje się również osiągnięte w okresie zawieszenia wykonywania działalności gospodarczej przychody z odpłatnego zbycia składników majątku, o których
+mowa w art. 14 ust. 2 pkt 1 i 19 ustawy o podatku dochodowym.
+W poz. 252 nie wykazuje się przychodów z odpłatnego zbycia składników majątku, o których mowa w art. 14 ust. 2 pkt 1 i 19 ustawy o podatku dochodowym,
+osiągniętych w okresie zawieszenia wykonywania działalności gospodarczej.
+Pouczenia
+W przypadku niewpłacenia w obowiązujących terminach należności wynikających z poz. 237 i 239-250 lub wpłacenia ich w niepełnej wysokości niniejsze zeznanie
+stanowi podstawę do wystawienia tytułu wykonawczego, zgodnie z art. 3a § 1 pkt 1 ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji.
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie podatku na uszczuplenie grozi odpowiedzialność przewidziana w Kodeksie karnym skarbowym.
+PIT-28(27) 10/10

@@ -2,7 +2,7 @@
 
 <!-- wzory:start -->
 
-## Wzory urzędowe — DR-11 (12 z Dz.U., 0 z urzędów)
+## Wzory urzędowe — DR-11 (12 z Dz.U., 13 z urzędów)
 
 Generowane przez `audyt-systemu-v4/scripts/wzory_urzedowe.py indeksy` z rejestrów `JUR:wzory-urzedowe` (stan 2026-12-19). Przed użyciem wzoru sprawdź aktualność: `isap_lookup` aktu (status, zmiany po t.j.) albo `wzory_urzedowe.py sprawdz --online`; wzór zmieniony lub uchylony = ostrzeżenie w odpowiedzi, nie blokada.
 
@@ -20,5 +20,12 @@ Generowane przez `audyt-systemu-v4/scripts/wzory_urzedowe.py indeksy` z rejestr�
 | w sprawie sporządzania pism w formie dokumentów elektronicznych, doręczania dokumentów elektronicznych oraz udostępniania formularzy, wzorów i kopii dokumentów elektronicznych | Dz.U. 2018 poz. 180 t.j. | strony | `DU:2011/1216` |
 | w sprawie wzorów dokumentów patentowych, dodatkowych świadectw ochronnych, świadectw ochronnych, świadectw rejestracji oraz dowodów pierwszeństwa wydawanych przez Urząd Patentowy Rzeczypospolitej Polskiej | Dz.U. 2016 poz. 1659 | organu | `DU:2016/1659` |
 | w sprawie wzoru legitymacji służbowej pracownika Urzędu Ochrony Danych Osobowych | Dz.U. 2019 poz. 697 | organu | `DU:2019/697` |
+
+Formularze urzędów: pełna lista (symbol, tytuł, id w rejestrze) w `JUR:wzory-urzedowe`, plik i nagłówek z tabeli.
+
+| Urząd | Kategoria | Formularzy | Gdzie |
+|---|---|---|---|
+| BIZNES | Ochrona danych osobowych | 6 | `indeks-BIZNES.md` → „## Ochrona danych osobowych” |
+| BIZNES | Własność przemysłowa | 7 | `indeks-BIZNES.md` → „## Własność przemysłowa” |
 
 <!-- wzory:koniec -->

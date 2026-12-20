@@ -1,0 +1,152 @@
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY.
+Składanie w postaci elektronicznej: www.puesc.gov.pl
+1. Identyfikator podatkowy NIP/numer PESEL(niepotrzebne skreślić) podatnika1)
+2. Nr dokumentu
+3. Status
+AKC−ZC/AKC−ZCn (niepotrzebne skreślić), 2)
+DEKLARACJA W SPRAWIE PODATKU AKCYZOWEGO OD ZESTAWÓW CZĘŚCI
+DO URZĄDZEŃ DO WAPORYZACJI
+za
+4. Miesiąc
+5. Rok
+Podstawa prawna:
+Art. 24ba ustawy z dnia 6 grudnia 2008 r. o podatku akcyzowym (Dz. U. z 2025 r. poz. 126, z późn. zm.).
+Termin składania:
+Do 25. dnia miesiąca następującego po miesiącu, w którym powstał obowiązek podatkowy.
+Miejsce składania:
+Urząd skarbowy, przy pomocy którego wykonuje swoje zadania naczelnik urzędu skarbowego właściwy ze względu na miejsce wykonywania
+czynności lub wystąpienia stanów faktycznych, podlegających opodatkowaniu podatkiem akcyzowym; jeżeli czynności podlegające
+opodatkowaniu są wykonywane lub stany faktyczne podlegające opodatkowaniu występują na obszarze właściwości miejscowej dwóch lub
+więcej naczelników urzędów skarbowych – zgodnie z art. 14 ust. 4–4f ustawy z dnia 6 grudnia 2008 r. o podatku akcyzowym; jeżeli
+właściwym organem podatkowym jest Naczelnik Trzeciego Urzędu Skarbowego Warszawa-Śródmieście w Warszawie, to miejscem składania
+jest Trzeci Urząd Skarbowy Warszawa-Śródmieście w Warszawie.
+A. WŁAŚCIWY ORGAN I CEL SKŁADANIA DEKLARACJI
+6. Naczelnik urzędu skarbowego
+7. Cel złożenia formularza (zaznaczyć właściwy kwadrat):
+❑ 1. złożenie deklaracji
+❑ 2. korekta deklaracji3)
+B. DANE PODATNIKA
+B.1. DANE IDENTYFIKACYJNE
+8. Rodzaj podatnika (zaznaczyć właściwy kwadrat):
+❑ 1. podatnik niebędący osobą fizyczną
+❑ 2. osoba fizyczna
+9. Nazwa pełna4) / Nazwisko, pierwsze imię5)
+B.2. ADRES SIEDZIBY4) / ADRES ZAMIESZKANIA5)
+10. Kraj
+11. Województwo
+12. Powiat
+13. Gmina
+14. Ulica
+15. Nr domu
+17. Miejscowość
+16. Nr lokalu
+18. Kod pocztowy
+C. OBLICZENIE WYSOKOŚCI PODATKU AKCYZOWEGO OD ZESTAWÓW CZĘŚCI
+DO URZĄDZEŃ DO WAPORYZACJI
+Lp.
+Nazwa wyrobu
+a
+b
+19.
+Liczba wyrobów
+w sztukach
+20.
+c
+Stawka podatku
+(w zł)
+21.
+Zwolnienie od podatku
+akcyzowego
+(zaznaczyć właściwy kwadrat)
+Podatek akcyzowy6)
+d
+e
+f
+22.
+zł
+24.
+25.
+26.
+27.
+23.
+❑ tak / ❑ nie
+28.
+❑ tak / ❑ nie
+33.
+❑ tak / ❑ nie
+zł
+29.
+30.
+31.
+32.
+zł
+AKC-ZC/AKC-ZCn(1)
+1/2
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY.
+Składanie w postaci elektronicznej: www.puesc.gov.pl
+35.
+34.
+36.
+37.
+. ❑ tak / ❑ nie
+38
+zł
+Razem:
+39.
+40.
+zł
+Zwolnienia
+41.
+Obniżenia
+42.
+Razem zwolnienia i obniżenia
+Suma kwot z poz. 41 i 42 nie może przekroczyć kwoty z poz. 40.
+43.
+Podatek akcyzowy do zapłaty
+Od kwoty wykazanej w poz. 40 należy odjąć kwotę z poz. 43.
+44.
+zł
+zł
+zł
+6)
+zł
+D. PODPIS PODATNIKA LUB OSOBY REPREZENTUJĄCEJ PODATNIKA
+45. Imię
+46. Nazwisko
+47. Podpis podatnika lub osoby reprezentującej podatnika
+48. Identyfikator podatkowy NIP/numer PESEL(niepotrzebne skreślić) osoby składającej podpis1)
+49. Data wypełnienia deklaracji (dzień – miesiąc – rok)
+-
+-
+50. Numer telefonu lub adres e-mail podatnika lub osoby reprezentującej podatnika (pozycja nieobowiązkowa)
+E. ADNOTACJE URZĘDU SKARBOWEGO7)
+51. Uwagi urzędu skarbowego
+52. Identyfikator przyjmującego formularz
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+53. Podpis przyjmującego formularz
+Objaśnienia
+Numer PESEL należy podać w przypadku osób fizycznych niebędących zarejestrowanymi podatnikami podatku od towarów i usług
+lub nieprowadzących działalności gospodarczej.
+Jeżeli deklaracja jest składana w związku z nabyciem wewnątrzwspólnotowym zestawów części do urządzeń do waporyzacji, należy
+przekreślić AKC-ZC; w pozostałych przypadkach należy przekreślić AKC-ZCn.
+Zgodnie z art. 81 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2025 r. poz. 111, z późn. zm.).
+Dotyczy podatników niebędących osobami fizycznymi.
+Dotyczy podatników będących osobami fizycznymi.
+Kwoty podatków zaokrągla się do pełnych złotych w ten sposób, że końcówki kwot wynoszące mniej niż 50 groszy pomija się, a końcówki
+kwot wynoszące 50 i więcej groszy podwyższa się do pełnych złotych – zgodnie z art. 63 § 1 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja
+podatkowa.
+Część E nie jest wypełniana w przypadku otrzymania przez urząd skarbowy deklaracji za pomocą środków komunikacji elektronicznej.
+Pouczenia
+W przypadku niewpłacenia w obowiązującym terminie podatku z poz. 44 lub wpłacenia go w niepełnej wysokości niniejsza deklaracja stanowi
+podstawę do wystawienia tytułu wykonawczego zgodnie z przepisami ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym
+w administracji (Dz. U. z 2025 r. poz. 132, z późn. zm.).
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie podatku na uszczuplenie grozi odpowiedzialność przewidziana w Kodeksie
+karnym skarbowym.
+AKC-ZC/AKC-ZCn(1)
+2/2

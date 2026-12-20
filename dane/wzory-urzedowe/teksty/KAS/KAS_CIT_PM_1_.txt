@@ -1,0 +1,203 @@
+POLTAX
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM
+KOLOREM
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+1. Identyfikator podatkowy NIP podatnika
+2. Nr dokumentu
+3. Status
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+CIT/PM
+INFORMACJA O WYSOKOŚCI WARTOŚCI RYNKOWEJ SKŁADNIKA MAJĄTKU
+TYMCZASOWO PRZENIESIONEGO POZA TERYTORIUM RZECZYPOSPOLITEJ POLSKIEJ
+za rok podatkowy
+4. Od (dzień-miesiąc-rok)
+1)
+6. Łączna liczba składanych załączników
+5. Do (dzień-miesiąc-rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+/
+└────┴────┘ └────┴────┘
+Załącznik do zeznań: CIT-8 i CIT-8AB.
+Wypełniają podatnicy, którzy na podstawie art. 24g ust. 2 ustawy zobowiązani są zadeklarować wartość rynkową składników majątku tymczasowo
+przeniesionych w roku podatkowym, za który jest składane zeznanie, oraz wskazać przewidywany termin przeniesienia ich z powrotem na terytorium
+Rzeczypospolitej Polskiej, jeżeli do dnia złożenia zeznania składniki te pozostają poza terytorium Rzeczypospolitej Polskiej.
+A. DANE IDENTYFIKACYJNE PODATNIKA
+7. Nazwa pełna
+B. DODATKOWE INFORMACJE
+8. Kod kraju, na terytorium którego przeniesiony został składnik majątku,
+2)
+o którym mowa w art. 24g ust. 1 ustawy
+9. Kraj
+└────┴────┘
+C. INFORMACJA O WYSOKOŚCI WARTOŚCI RYNKOWEJ SKŁADNIKA MAJĄTKU,
+O KTÓRYM MOWA W ART. 24G UST. 1 USTAWY
+C.1. SKŁADNIK MAJĄTKU (1)
+Rodzaj składnika majątku tymczasowo przeniesionego poza terytorium
+Rzeczypospolitej Polskiej
+10.
+Data przeniesienia składnika majątku poza terytorium Rzeczypospolitej
+Polskiej
+11.
+Wartość rynkowa składnika majątku tymczasowo przeniesionego poza
+terytorium Rzeczypospolitej Polskiej
+12.
+Data przeniesienia składnika majątku z powrotem na terytorium
+Rzeczypospolitej Polskiej
+13.
+Przewidywany termin przeniesienia z powrotem na terytorium
+Rzeczypospolitej Polskiej składnika majątku, jeżeli do dnia złożenia
+zeznania składnik ten pozostaje poza terytorium Rzeczypospolitej Polskiej
+14.
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+zł,
+gr
+zł,
+gr
+zł,
+gr
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+C.2. SKŁADNIK MAJĄTKU (2)
+Rodzaj składnika majątku tymczasowo przeniesionego poza terytorium
+Rzeczypospolitej Polskiej
+10.
+Data przeniesienia składnika majątku poza terytorium Rzeczypospolitej
+Polskiej
+11.
+Wartość rynkowa składnika majątku tymczasowo przeniesionego poza
+terytorium Rzeczypospolitej Polskiej
+12.
+Data przeniesienia składnika majątku z powrotem na terytorium
+Rzeczypospolitej Polskiej
+13.
+Przewidywany termin przeniesienia z powrotem na terytorium
+Rzeczypospolitej Polskiej składnika majątku, jeżeli do dnia złożenia
+zeznania składnik ten pozostaje poza terytorium Rzeczypospolitej Polskiej
+14.
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+C.3. SKŁADNIK MAJĄTKU (3)
+Rodzaj składnika majątku tymczasowo przeniesionego poza terytorium
+Rzeczypospolitej Polskiej
+10.
+Data przeniesienia składnika majątku poza terytorium Rzeczypospolitej
+Polskiej
+11.
+Wartość rynkowa składnika majątku tymczasowo przeniesionego poza
+terytorium Rzeczypospolitej Polskiej
+12.
+Data przeniesienia składnika majątku z powrotem na terytorium
+Rzeczypospolitej Polskiej
+13.
+Przewidywany termin przeniesienia z powrotem na terytorium
+Rzeczypospolitej Polskiej składnika majątku, jeżeli do dnia złożenia
+zeznania składnik ten pozostaje poza terytorium Rzeczypospolitej Polskiej
+14.
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+CIT/PM(1)
+1/2
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM
+KOLOREM
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+POLTAX
+C.4. SKŁADNIK MAJĄTKU (4)
+Rodzaj składnika majątku tymczasowo przeniesionego poza terytorium
+Rzeczypospolitej Polskiej
+10.
+Data przeniesienia składnika majątku poza terytorium Rzeczypospolitej
+Polskiej
+11.
+Wartość rynkowa składnika majątku tymczasowo przeniesionego poza
+terytorium Rzeczypospolitej Polskiej
+12.
+Data przeniesienia składnika majątku z powrotem na terytorium
+Rzeczypospolitej Polskiej
+13.
+Przewidywany termin przeniesienia z powrotem na terytorium
+Rzeczypospolitej Polskiej składnika majątku, jeżeli do dnia złożenia
+zeznania składnik ten pozostaje poza terytorium Rzeczypospolitej Polskiej
+14.
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+C.5. SKŁADNIK MAJĄTKU (5)
+Rodzaj składnika majątku tymczasowo przeniesionego poza terytorium
+Rzeczypospolitej Polskiej
+10.
+Data przeniesienia składnika majątku poza terytorium Rzeczypospolitej
+Polskiej
+11.
+Wartość rynkowa składnika majątku tymczasowo przeniesionego poza
+terytorium Rzeczypospolitej Polskiej
+12.
+Data przeniesienia składnika majątku z powrotem na terytorium
+Rzeczypospolitej Polskiej
+13.
+Przewidywany termin przeniesienia z powrotem na terytorium
+Rzeczypospolitej Polskiej składnika majątku, jeżeli do dnia złożenia
+zeznania składnik ten pozostaje poza terytorium Rzeczypospolitej Polskiej
+14.
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+C.6. SKŁADNIK MAJĄTKU (6)
+Rodzaj składnika majątku tymczasowo przeniesionego poza terytorium
+Rzeczypospolitej Polskiej
+10.
+Data przeniesienia składnika majątku poza terytorium Rzeczypospolitej
+Polskiej
+11.
+Wartość rynkowa składnika majątku tymczasowo przeniesionego poza
+terytorium Rzeczypospolitej Polskiej
+12.
+Data przeniesienia składnika majątku z powrotem na terytorium
+Rzeczypospolitej Polskiej
+13.
+Przewidywany termin przeniesienia z powrotem na terytorium
+Rzeczypospolitej Polskiej składnika majątku, jeżeli do dnia złożenia
+zeznania składnik ten pozostaje poza terytorium Rzeczypospolitej Polskiej
+14.
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+C.7. SKŁADNIK MAJĄTKU (7)
+Rodzaj składnika majątku tymczasowo przeniesionego poza terytorium
+Rzeczypospolitej Polskiej
+10.
+Data przeniesienia składnika majątku poza terytorium Rzeczypospolitej
+Polskiej
+11.
+Wartość rynkowa składnika majątku tymczasowo przeniesionego poza
+terytorium Rzeczypospolitej Polskiej
+12.
+Data przeniesienia składnika majątku z powrotem na terytorium
+Rzeczypospolitej Polskiej
+13.
+Przewidywany termin przeniesienia z powrotem na terytorium
+Rzeczypospolitej Polskiej składnika majątku, jeżeli do dnia złożenia
+zeznania składnik ten pozostaje poza terytorium Rzeczypospolitej Polskiej
+14.
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+Objaśnienia
+1)
+2)
+Należy podać kolejny numer załącznika CIT/PM w ogólnej liczbie wszystkich składanych przez podatnika załączników.
+W przypadku gdy podatnik przenosi składniki majątku poza terytorium Rzeczypospolitej Polskiej do więcej niż jednego kraju,
+zobowiązany jest złożyć CIT/PM odrębnie dla każdego kraju.
+CIT/PM
+(1)
+2/2

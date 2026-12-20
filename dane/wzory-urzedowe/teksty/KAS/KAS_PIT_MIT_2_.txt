@@ -1,0 +1,89 @@
+POLTAX
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+1. Identyfikator podatkowy NIP podatnika
+2. Nr dokumentu
+3. Status
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+PIT/MIT
+INFORMACJA O ŚRODKACH TRWAŁYCH ORAZ PODSTAWIE OPODATKOWANIA
+SKŁADANA PRZEZ PODATNIKA OBOWIĄZANEGO DO ZAPŁATY PODATKU, O KTÓRYM
+MOWA W ART. 30G USTAWY
+5. Łączna liczba składanych załączników PIT/MIT
+4. Rok
+za rok podatkowy
+└────┴────┴────┴────┘
+└────┴────┘
+Załącznik do zeznań: PIT-36, PIT-36S, PIT-36L i PIT-36LS.
+A. DANE IDENTYFIKACYJNE PODATNIKA
+7. Pierwsze imię
+6. Nazwisko
+8. Data urodzenia
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+B. DANE DOTYCZĄCE ŚRODKÓW TRWAŁYCH1)
+B.1. OKREŚLENIE ŚRODKA TRWAŁEGO / ŚRODKÓW TRWAŁYCH (1)
+9. Nazwa środka trwałego / środków trwałych
+10. Liczba
+B.2. OKREŚLENIE ŚRODKA TRWAŁEGO / ŚRODKÓW TRWAŁYCH (2)
+9. Nazwa środka trwałego / środków trwałych
+10. Liczba
+B.3. OKREŚLENIE ŚRODKA TRWAŁEGO / ŚRODKÓW TRWAŁYCH (3)
+9. Nazwa środka trwałego / środków trwałych
+10. Liczba
+B.4. OKREŚLENIE ŚRODKA TRWAŁEGO / ŚRODKÓW TRWAŁYCH (4)
+9. Nazwa środka trwałego / środków trwałych
+10. Liczba
+B.5. OKREŚLENIE ŚRODKA TRWAŁEGO / ŚRODKÓW TRWAŁYCH (5)
+9. Nazwa środka trwałego / środków trwałych
+10. Liczba
+C. PODSTAWA OPODATKOWANIA2)
+Miesiące
+Podstawa
+opodatkowania
+I
+III
+12.
+17.
+18.
+zł
+zł
+zł
+X
+19.
+zł
+XI
+20.
+zł
+16.
+zł
+IX
+VI
+15.
+zł
+VIII
+V
+14.
+zł
+VII
+IV
+13.
+zł
+Miesiące
+Podstawa
+opodatkowania
+II
+11.
+XII
+21.
+zł
+22.
+zł
+zł
+Objaśnienia
+1)
+2)
+W sytuacji gdy podatnik uzyskuje przychody z więcej niż jednego środka trwałego o tym samym symbolu Klasyfikacji Środków Trwałych,
+może je wykazać w jednym wierszu.
+Jeżeli podatnik składa więcej niż jeden załącznik PIT/MIT, część C wypełnia na jednym załączniku.
+PIT/MIT(2)
+1/1

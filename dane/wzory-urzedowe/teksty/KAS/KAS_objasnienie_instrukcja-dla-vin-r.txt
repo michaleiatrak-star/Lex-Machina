@@ -1,0 +1,116 @@
+INSTRUKCJA WYPEŁNIANIA ZGŁOSZENIA INFORMUJĄ CEGO W ZAKRESIE SZCZEGÓLNEJ
+PROCEDURY NIEUNIJNEJ ROZLICZANIA VAT (VIN-R)
+Objaśnienia ogólne:
+1. Zgłoszenie informują ce w zakresie szczególnej procedury nieunijnej składane jest
+za pomocą środków komunikacji elektronicznej, wyłą cznie poprzez system
+e-Deklaracje. Jest to formularz interaktywny.
+2. Formularz moż na znaleź ć na stronie internetowej Portalu Podatkowego:
+http://www.podatki.gov.pl/vat/e-deklaracje-vat/formularze-vat#VIN-R, w zakładce
+Formularze elektroniczne VAT.
+3. Zgłoszenie składa podatnik, który ma zamiar w ramach szczególnej procedury
+nieunijnej VAT-OSS rozliczać podatek VAT.
+4.
+Informacje jak prawidłowo złoż yć zgłoszenie przez system e-Deklaracje dostę pne
+są na stronie https://www.podatki.gov.pl/vat/e-deklaracje-vat/.
+5.
+Zgłoszenie powinno zostać podpisane wyłą cznie przy uż yciu podpisu
+kwalifikowanego, który jest przeznaczony dla formularzy interaktywnych.
+Objaśnienia szczegółowe:
+A. MIEJSCE I CEL SKŁADANIA INFORMACJI
+1.
+Zgłoszenie powinno być skierowane do Naczelnika Drugiego Urzę du Skarbowego
+Warszawa-Ś ródmieście, który pełni rolę pań stwa członkowskiego identyfikacji
+w szczególnej procedurze VAT-OSS.
+2. Cel złoż enia zgłoszenia (należ y zaznaczyć właściwy kwadrat) moż e być :
+- rejestracja podatnika do szczególnej procedury nieunijnej,
+- aktualizacja danych podatnika oraz
+- wyrejestrowanie się podatnika ze szczególnej procedury nieunijnej.
+3. Data wypełnienia. Należ y wpisać datę wypełnienia wniosku przez wnioskodawcę .
+B. DANE PODATNIKA
+B.1. DANE IDENTYFIKACYJNE
+1. Numer identyfikacyjny VAT (podatnika) w procedurze nieunijnej
+Jeż eli cel złoż enia wniosku jest inny niż rejestracja do procedury, to należ y podać
+numer podatnika w procedurze nieunijnej.
+2.Nazwa podmiotu zagranicznego
+Należ y podać nazwę przedsię biorstwa.
+3.Nazwa (-y) handlowa (-e), jeśli inna(-e) niż nazwa podatnika
+Należ y podać nazwę (-y) handlową (-e) jeśli róż ni (-ą ) się od nazwy podatnika.
+1
+4.Pań stwo, w którym podatnik posiada siedzibę działalności gospodarczej
+Należ y wybrać pań stwo, w którym znajduje się siedziba działalności gospodarczej.
+5. Numer identyfikacji podatkowej nadany w pań stwie siedziby działalności gospodarczej
+Należ y podać numer identyfikacji podatkowej nadany w pań stwie wskazanym w pkt 9
+zgłoszenia.
+B.2. ADRES SIEDZIBY
+1. Adres siedziby
+Należ y podać kraj siedziby znajdują cej się poza terytorium Unii Europejskiej,
+miejscowość , kod pocztowy, ulicę , numer domu oraz numer lokalu, miejsca siedziby
+podatnika.
+B.3. DANE KONTAKTOWE
+1. Numer telefonu
+Należ y podać aktualny numer telefonu do kontaktu.
+2. Adres poczty elektronicznej podatnika
+Należ y podać aktualny i poprawny adres poczty elektronicznej (e-mail) do kontaktu.
+3. Strona (-y) internetowa (-e) podatnika
+Jeśli podatnik posiada stronę lub strony internetowe, to należ y podać ich adres (-y).
+4. Osoba odpowiedzialna za kontakty
+Należ y podać imię i nazwisko osoby do kontaktu.
+B.4 SZCZEGÓŁY DOTYCZACE RACHUNKU BANKOWEGO
+1. Nazwa właś ciciela rachunku
+Należ y podać właściciela rachunku bankowego.
+2. Numer BIC
+Podanie numeru BIC nie jest obowią zkowe.
+3. Numer IBAN
+Należ y podać numer IBAN. Pole obowią zkowe. Z uwagi na to, ż e wpłaty w procedurze
+OSS odbywają się w walucie EUR, rekomendowane jest podanie numeru rachunku w
+tej walucie. Ponadto, wszelkie zwroty do podatnika dokonywane są w walucie EUR co
+przy wyborze takie rachunku pozwoli unikną ć przewalutowania przekazanych
+środków na rachunek docelowy.
+2
+4. Numer OBAN
+Należ y wypełnić pole, jeśli numer IBAN nie został podany.
+B.5.
+INDYWIDUALNE NUMERY IDENTYFIKACYJNE VAT NADANE PRZEZ PAŃ STWA
+CZŁONKOWSKIE IDENTYFIKACJI ZGODNIE Z ART. 362, 369D LUB 369Q DYREKTYWY
+2006/112/WE, JEŚ LI POPRZEDNIO KORZYSTANO LUB OBECNIE KORZYSTA SIĘ Z JEDNEJ
+Z PROCEDUR SZCZEGÓLNYCH ROZLICZANIA VAT
+1. Pań stwo nadawcy numeru
+Należ y podać nazwę pań stwa jeż eli uprzednio lub obecnie podatnik zarejestrowany
+jest do jednej ze szczególnych procedur (unijna, nieunijna, importu).
+2. Numer identyfikacyjny VAT procedury unijnej
+Należ y podać numer VAT w ramach procedury unijnej, jeśli podatnik uprzednio był lub
+obecnie jest zarejestrowany do procedury unijnej.
+3. Numer identyfikacyjny VAT procedury nieunijnej
+Należ y podać numer VAT w ramach procedury nieunijnej, jeśli uprzednio podatnik był
+zarejestrowany do procedury nieunijnej.
+4. Numer identyfikacyjny VAT procedury importu
+Należ y podać numer VAT w ramach procedury importu, jeśli podatnik uprzednio był
+lub obecnie jest zarejestrowany do procedury importu.
+B.6. DATA ROZPOCZĘ CIA KORZYSTANIA Z PROCEDURY SZCZEGÓLNEJ ROZLICZANIA VAT
+W RZECZPOPOLITEJ POLSKIEJ
+1. Data rozpoczę cia korzystania z procedury
+Należ y podać datę od kiedy podatnik planuje przystą pić do szczególnej procedury
+nieunijnej. W przypadku składania wniosku o aktualizację danych, należ y podać
+prawidłową datę od kiedy podatnik został zarejestrowany do procedury nieunijnej.
+C. WYREJESTROWANIE
+Przyczyna wyrejestrowania:
+1. Podatnik powiadamia o zaprzestaniu świadczenia usług obję tych procedurą nieunijną
+Jeż eli powodem wyrejestrowania jest zaprzestanie przez podatnika świadczenia usług
+obję tych szczególną procedurą nieunijną , należ y zaznaczyć to pole.
+Takie zmiany należ y zgłosić do 10 dnia miesią ca nastę pują cego po tym zdarzeniu.
+2. Podatnik powiadamia, ż e nie spełnia już warunków koniecznych dla korzystania
+z procedury nieunijnej
+3
+Jeż eli powodem wyrejestrowania jest niespełnianie , przez podatnika warunków do
+korzystania ze szczególnej procedury nieunijnej, należ y zaznaczyć to pole.
+Takie zmiany należ y zgłosić do 10 dnia miesią ca nastę pują cego po tym zdarzeniu.
+3. Podatnik rezygnuje z korzystania z procedury nieunijnej
+Jeż eli powodem wyrejestrowania jest rezygnacja z rozliczania VAT w szczególnej
+procedurze nieunijnej, należ y zaznaczyć to pole.
+Takie zmiany należ y zgłosić co najmniej na 15 dni przed koń cem kwartału
+kalendarzowego poprzedzają cego kwartał kalendarzowy, w którym zamierzano
+zaprzestać stosowania procedury.
+4. Data, od której bę dzie obowią zywać zmiana
+W pozycji Data, od której bę dzie obowią zywać zmiana należ y wskazać zawsze 1 dzień
+kolejnego kwartału.
+4

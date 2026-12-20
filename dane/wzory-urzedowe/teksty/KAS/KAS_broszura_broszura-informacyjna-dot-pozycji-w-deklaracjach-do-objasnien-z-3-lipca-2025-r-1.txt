@@ -1,0 +1,144 @@
+Pozycje w deklaracjach (informacjach) podatkowych lub wnioskach, w których należy
+wskazać dane rzeczywistego właściciela płatności dla zastosowania preferencyjnej stawki,
+zwolnienia lub niepobrania podatku zgodnie z Objaśnieniami podatkowymi z 3 lipca 2025 r.
+dotyczącymi stosowania tzw. klauzuli rzeczywistego właściciela dla celów podatku u źródła
+(dalej: Objaśnienia).
+W przypadku podatku dochodowego od osób prawnych, kiedy warunek rzeczywistego właściciela
+jest spełniony:
+• ze względu na status odbiorcy płatności - w pozycjach wymienionych w tabeli 1 należy
+wskazać dane tego podmiotu;
+• na podstawie koncepcji look-through approach - w pozycjach wymienionych w tabeli 1 poniżej
+należy wskazać dane podmiotu będącego rzeczywistym właścicielem płatności
+zidentyfikowanego zgodnie z zasadami pkt 6.2. Objaśnień;
+• na podstawie rozszerzonego zakresu podmiotowego badania - w pozycjach wymienionych w
+tabeli 1 poniżej należy wskazać dane podmiotu będącego rzeczywistym właścicielem płatności
+zidentyfikowanego zgodnie z zasadami pkt 6.3. Objaśnień (podmiot C w schemacie 3 w
+Objaśnieniach);
+• na podstawie domniemania spełnienia warunku rzeczywistego właściciela na gruncie
+dyrektywy PS1 - w pozycjach wymienionych w tabeli 1 poniżej należy wskazać podmiot, który
+ma dokonać płatności podlegającej opodatkowaniu (ze względu na którą zastosowanie ma
+domniemanie spełnienia warunku rzeczywistego właściciela) zidentyfikowany zgodnie z
+zasadami pkt 6.4. Objaśnień.
+Należy podkreślić, że w przypadku zastosowania domniemania spełnienia warunku rzeczywistego
+właściciela na gruncie dyrektywy PS nie zmienia ono innych obowiązków wynikających z ustawy,
+takich jak obowiązek złożenia oświadczenia podatnika, że jest on rzeczywistym właścicielem
+należności. Z tego względu czynności wymagające złożenia takiego oświadczenia, a tym samym
+zidentyfikowania tego podmiotu, nie mogą opierać się o domniemanie spełnienia tego warunku.
+Czynnościami takimi jest złożenie wniosku o opinię zabezpieczającą (art. 26b ustawy o CIT2) czy
+wystąpienie z wnioskiem o zwrot podatku z tytułu wypłaconych należności (art. 28b ustawy o
+CIT). Odpowiednio, zasady opisane w pkt 2, 3, 5 i 6 w tabeli 1 poniżej nie dotyczą stosowania
+preferencji na podstawie domniemania spełnienia warunku rzeczywistego właściciela,
+ponieważ w tych przypadkach domniemanie to nie ma zastosowania.
+Tabela 1
+Lp. Rodzaj formularza
+WH-OSC
+1.
+Pozycja
+Pozycje wskazane w części D.
+oświadczenie o posiadaniu dokumentów uprawniających do zastosowania
+preferencyjnych zasad opodatkowania do wypłat lub dalszych wypłat w
+podatku dochodowym od osób prawnych
+1 Dyrektywa Rady 2011/96/UE z dnia 30 listopada 2011 r. w sprawie wspólnego systemu opodatkowania mającego zastosowanie
+w przypadku spółek dominujących i spółek zależnych różnych państw członkowskich (przekształcenie).
+2
+Ustawa z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych (jednolity tekst: Dz.U z 2025 r. poz. 278 ze zmianami).
+WH-WCP
+2.
+WH-WCZ
+3.
+informacja o wysokości przychodu (dochodu) uzyskanego przez podatników
+podatku dochodowego od osób prawnych niemających siedziby lub zarządu
+na terytorium rzeczypospolitej polskiej
+CIT-6R
+8.
+•
+•
+Pozycje wskazane w części C.
+[Odpowiednio te pozycje, które
+występują w informacji] pozycja
+nr 118 i 119 w części R.
+Pozycje wskazane w części C.
+deklaracja o wysokości pobranego przez płatnika zryczałtowanego podatku
+dochodowego od osób prawnych, od dochodów (przychodów) osiągniętych
+przez podatnika mającego siedzibę lub zarząd na terytorium Rzeczypospolitej
+Polskiej
+CIT-7
+9.
+Pozycje wskazane w części B.
+wniosek podatnika o wydanie opinii o stosowaniu preferencji w poborze
+zryczałtowanego podatku dochodowego od należności wypłacanych na rzecz
+podatnika
+IFT-2/2R
+7.
+Pozycje wskazane w części D.
+wniosek płatnika o wydanie opinii o stosowaniu preferencji w poborze
+zryczałtowanego podatku dochodowego od należności wypłacanych na rzecz
+podatnika
+WH-WOZ
+6.
+Pozycje wskazane w części E.
+wniosek podmiotu dokonującego wypłaty należności za pośrednictwem
+podmiotów prowadzących rachunki papierów wartościowych albo rachunki
+zbiorcze o wydanie opinii o stosowaniu preferencji w podatku dochodowym
+od osób prawnych
+WH-WOP
+5.
+Pozycje wskazane w części B
+wniosek podatnika o zwrot podatku dochodowego od osób prawnych
+pobranego od należności wypłaconych na rzecz podatnika
+WH-WOE
+4.
+Pozycje wskazane w części D.
+wniosek płatnika o zwrot podatku dochodowego od osób prawnych pobranego
+od należności wypłaconych na rzecz podatnika
+Pozycje wskazane w części B.
+informacja o wysokości pobranego podatku dochodowego od dochodów z
+dywidend oraz innych przychodów z tytułu udziału w zyskach osób prawnych
+W przypadku podatku dochodowego od osób fizycznych, kiedy warunek rzeczywistego
+właściciela jest spełniony ze względu na status odbiorcy płatności - w pozycjach wymienionych w
+tabeli 2 należy wskazać dane tego podmiotu.
+Tabela 2
+Lp. Rodzaj formularza
+WH-OSP
+1.
+3.
+WH-WAP
+Pozycje wskazane w części D.
+wniosek płatnika o wydanie opinii o stosowaniu preferencji
+Pozycje wskazane w części B.
+wniosek podatnika podatku dochodowego od osób fizycznych o wydanie
+opinii o stosowaniu preferencji
+WH-WPP
+5.
+Pozycje wskazane w części E.
+wniosek podmiotu dokonującego wypłaty należności za pośrednictwem
+podmiotów prowadzących rachunki papierów wartościowych albo rachunki
+zbiorcze o wydanie opinii o stosowaniu preferencji w podatku dochodowym
+od osób fizycznych
+WH-WAZ
+4.
+Pozycje wskazane w części D.
+oświadczenie o posiadaniu dokumentów uprawniających do zastosowania
+preferencyjnych zasad opodatkowania do wypłat lub dalszych wypłat w
+podatku dochodowym od osób fizycznych
+WH-WAE
+2.
+Pozycja
+wniosek płatnika o zwrot podatku dochodowego od osób fizycznych
+pobranego od dokonanych wypłat (świadczeń) oraz postawionych do
+dyspozycji pieniędzy lub wartości pieniężnych
+Pozycje wskazane w części D.
+6.
+WH-WPZ
+IFT-1/IFT-1R
+7.
+Pozycje wskazane w części B.
+wniosek podatnika o zwrot podatku dochodowego od osób fizycznych
+informacja o wysokości przychodu (dochodu) uzyskanego przez osoby
+fizyczne niemające w Rzeczpospolitej Polskiej miejsca zamieszkania
+•
+•
+Pozycje wskazane w części C.
+[Odpowiednio te pozycje, które
+występują w informacji] pozycja
+nr 73 i 74 w części Q.

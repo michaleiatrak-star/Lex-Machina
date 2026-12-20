@@ -1,0 +1,194 @@
+POLA JASNE WYPEŁNIA PODMIOT SKŁADAJĄCY PEŁNOMOCNICTWO. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+1. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić) mocodawcy
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+PPD-1
+Pełnomocnictwo do doręczeń
+2. Kolejny nr egz. / ogółem liczba egzemplarzy1)
+Podstawa prawna:
+Składający:
+Miejsce składania:
+└────┴────┘/└────┴────┘
+Art. 138f ustawy z dnia 29 sierpnia 1997 r. - Ordynacja podatkowa, zwanej dalej „ustawą”.
+Mocodawca (podatnik, płatnik, inkasent, spadkobierca, następca prawny, osoba trzecia, wnioskujący o wydanie interpretacji indywidualnej
+lub ogólnej, inny podmiot udzielający pełnomocnictwa do doręczeń) albo pełnomocnik.
+Organ podatkowy właściwy w sprawie.
+A. Organ, do którego jest składane pełnomocnictwo do doręczeń, i podmiot składający pełnomocnictwo2)
+3. Organ, do którego jest składane pełnomocnictwo
+4. Podmiot składający pełnomocnictwo (zaznaczyć właściwe kwadraty):
+❑ 1.mocodawca
+❑ 2. pełnomocnik
+3)
+❑ 3. dalszy pełnomocnik
+3)
+❑ 4. adwokat ❑ 5. radca prawny ❑ 6. doradca podatkowy
+3)
+3)
+3)
+B. Dane mocodawcy
+* - dotyczy podmiotu niebędącego osobą fizyczną
+** - dotyczy podmiotu będącego osobą fizyczną
+B.1. Dane identyfikacyjne
+5. Rodzaj podmiotu (zaznaczyć właściwy kwadrat):
+❑ 1. podmiot niebędący osobą fizyczną
+❑
+2. osoba fizyczna
+7. Data urodzenia (dzień-miesiąc-rok) **4)
+6. Nazwa pełna */ Nazwisko, pierwsze imię **
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+8. Rodzaj dokumentu potwierdzającego tożsamość lub innego numeru identyfikacyjnego 4)
+9. Numer i seria dokumentu potwierdzającego tożsamość **4)
+10. Zagraniczny numer identyfikacyjny4)
+11. Kraj wydania dokumentu potwierdzającego tożsamość lub nadania innego numeru identyfikacyjnego 4)
+12. Kod kraju wydania dokumentu potwierdzającego tożsamość lub nadania innego numeru identyfikacyjnego 4)
+B.2. Adres siedziby * / aktualny adres zamieszkania **
+13. Kraj
+14. Województwo
+15. Powiat
+16. Gmina
+17. Ulica
+18. Nr domu
+20. Miejscowość
+19. Nr lokalu
+21. Kod pocztowy
+B.3. Dane kontaktowe5)
+22. Telefon
+23. E-mail
+C. Dane pełnomocnika / dalszego pełnomocnika do doręczeń2)
+C.1. Dane identyfikacyjne pełnomocnika
+24. Identyfikator podatkowy NIP / numer PESEL(niepotrzebne skreślić)
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+25. Rodzaj listy, na którą wpisany jest adwokat, radca prawny lub doradca podatkowy (zaznaczyć właściwy kwadrat):
+❑ 1.lista adwokatów ❑ 2. lista radców prawnych ❑ 3. lista doradców podatkowych
+26. Numer wpisu na listę zgodnie z zaznaczonym kwadratem w poz. 25
+27. Nazwisko
+28. Pierwsze imię
+29. Data urodzenia (dzień - miesiąc - rok)4)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+30. Rodzaj dokumentu potwierdzającego tożsamość lub innego numeru identyfikacyjnego 4)
+31. Numer i seria dokumentu potwierdzającego tożsamość4)
+32. Zagraniczny numer identyfikacyjny4)
+33. Kraj wydania dokumentu potwierdzającego tożsamość lub nadania innego numeru identyfikacyjnego 4)
+PPD-1(4)
+1/3
+POLA JASNE WYPEŁNIA PODMIOT SKŁADAJĄCY PEŁNOMOCNICTWO. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+34. Kod kraju wydania dokumentu potwierdzającego tożsamość lub nadania innego numeru identyfikacyjnego 4)
+C.2. Adres pełnomocnika do doręczeń w kraju6)
+35. Kraj
+36. Województwo
+37. Powiat
+39. Ulica
+40. Nr domu
+POLSKA
+38. Gmina
+42. Miejscowość
+41. Nr lokalu
+43. Kod pocztowy
+C.3. Dane kontaktowe pełnomocnika5)
+44. Telefon
+45. E-mail
+C.4. Dane identyfikacyjne dalszego pełnomocnika
+46. Identyfikator podatkowy NIP / numer PESEL(niepotrzebne skreślić)
+47. Rodzaj listy, na którą wpisany jest adwokat, radca prawny lub doradca podatkowy (zaznaczyć właściwy kwadrat):
+❑ 1.lista adwokatów ❑ 2. lista radców prawnych ❑ 3. lista doradców podatkowych
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+48. Numer wpisu na listę zgodnie z zaznaczonym kwadratem w poz. 47
+49. Nazwisko
+50. Pierwsze imię
+51. Data urodzenia (dzień - miesiąc - rok)4)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+52. Rodzaj dokumentu potwierdzającego tożsamość lub innego numeru identyfikacyjnego 4)
+54. Zagraniczny numer identyfikacyjny4)
+53. Numer i seria dokumentu potwierdzającego tożsamość4)
+55. Kraj wydania dokumentu potwierdzającego tożsamość lub nadania innego numeru identyfikacyjnego 4)
+56. Kod kraju wydania dokumentu potwierdzającego tożsamość lub nadania innego numeru identyfikacyjnego 4)
+C.5. Adres dalszego pełnomocnika do doręczeń w kraju6)
+57. Kraj
+58. Województwo
+59. Powiat
+61. Ulica
+62. Nr domu
+POLSKA
+60. Gmina
+64. Miejscowość
+65. Kod pocztowy
+C.6. Dane kontaktowe dalszego pełnomocnika5)
+66. Telefon
+67. E-mail
+D. Zakres pełnomocnictwa do doręczeń
+68. Wskazanie sprawy podatkowej lub innej sprawy należącej do właściwości organu podatkowego
+E. Oświadczenie mocodawcy albo pełnomocnika7)
+1.
+Oświadczam, że do doręczania pism w sprawie wskazanej w części D upoważniam osobę wymienioną w części C
+2.
+Możliwość udzielenia dalszego pełnomocnictwa 8)
+PPD-1(4)
+2/3
+❑ 1. tak
+❑ 2. nie
+63. Nr lokalu
+POLA JASNE WYPEŁNIA PODMIOT SKŁADAJĄCY PEŁNOMOCNICTWO. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+1
+2
+69. Nazwisko
+70. Pierwsze imię
+71. Stanowisko / Funkcja9)
+72. Podpis
+69. Nazwisko
+70. Pierwsze imię
+71. Stanowisko / Funkcja9)
+72. Podpis
+69. Nazwisko
+70. Pierwsze imię
+71. Stanowisko / Funkcja9)
+72. Podpis
+3
+73. Data złożenia oświadczenia przez mocodawcę albo pełnomocnika (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+74. Uwierzytelnienie odpisu pełnomocnictwa przez pełnomocnika wskazanego w poz. 7510)
+75. Podpis pełnomocnika będącego adwokatem, radcą prawnym lub doradcą
+podatkowym (uwierzytelniającego udzielone mu pełnomocnictwo)
+76. Data uwierzytelnienia odpisu pełnomocnictwa (dzień - miesiąc - rok) i miejsce jego sporządzenia
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+F. Informacja o załącznikach11)
+77. Informacja o opłacie skarbowej (zaznaczyć właściwy kwadrat):
+❑
+❑
+1. dołączono dowód zapłaty
+2. dowód zapłaty zostanie dołączony nie później niż w ciągu 3 dni
+78. Nie podlega opłacie skarbowej / zwolnione od opłaty skarbowej na podstawie (należy wskazać podstawę prawną):
+❑ załącznik
+12)
+79. Inne załączniki
+Objaśnienia
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+8)
+9)
+10)
+11)
+12)
+Wypełnia się w przypadku złożenia więcej niż jednego egzemplarza druku PPD-1 dla jednego pełnomocnictwa do doręczeń.
+Na formularzu PPD-1 może być zgłoszone także dalsze pełnomocnictwo do doręczeń. W takim przypadku należy wypełnić także części C.1.–C.3. Pełnomocnik będący adwokatem,
+radcą prawnym lub doradcą podatkowym, udzielając dalszego pełnomocnictwa, wypełnia poz. 69, 70 i 72 w części E, wpisując swoje nazwisko, pierwsze imię i składając podpis.
+Pełnomocnik / dalszy pełnomocnik będący adwokatem, radcą prawnym lub doradcą podatkowym zaznacza w poz. 4 kwadrat nr 2 albo 3 oraz odpowiednio kwadrat nr 4, 5 lub 6.
+Wypełnia się w przypadku nierezydenta nieposiadającego identyfikatora podatkowego (NIP lub numer PESEL).
+Wypełnienie nie jest obowiązkowe.
+Adres do doręczeń w kraju oznacza adres do doręczeń na terytorium Rzeczypospolitej Polskiej.
+Ustanowienie pełnomocnictwa do doręczeń wywiera skutek od dnia zawiadomienia organu (art. 138i § 2 w związku z art. 138f § 4 ustawy).
+Złożenie tego oświadczenia nie jest obowiązkowe. Oświadczenie składa się przez zaznaczenie kwadratu. Możliwość udzielenia dalszego pełnomocnictwa przysługuje tylko
+adwokatowi, radcy prawnemu i doradcy podatkowemu. Pełnomocnikiem dalszym może być również tylko adwokat, radca prawny i doradca podatkowy.
+Poz. 71 wypełnia się, gdy pełnomocnictwo do doręczeń jest udzielane przez osobę prawną lub jednostkę niemającą osobowości prawnej. W przypadku reprezentacji wieloosobowej
+(powyżej 3 osób) pozostałych uprawnionych do reprezentowania i ustanowienia pełnomocnika należy wymienić w dodatkowym formularzu PPD-1.
+W poz. 74 zamieszcza się oświadczenie o zgodności składanego odpisu pełnomocnictwa z oryginałem dokumentu.
+Złożenie dokumentu stwierdzającego udzielenie pełnomocnictwa podlega opłacie skarbowej na podstawie art. 1 ust. 1 pkt 2 ustawy z dnia 16 listopada 2006 r. o opłacie skarbowej.
+Składający pełnomocnictwo jest obowiązany dołączyć do niego dowód zapłaty należnej opłaty skarbowej albo jego uwierzytelnioną kopię, nie później niż w ciągu trzech dni od chwili
+powstania obowiązku jej zapłaty.
+Zaznaczyć kwadrat w przypadku pełnomocnictwa, którego złożenie jest zwolnione od opłaty skarbowej, ponieważ mocodawcą jest osoba korzystająca ze świadczeń pomocy
+społecznej z powodu ubóstwa i przy składaniu pełnomocnictwa zostanie przedstawione (załączone) zaświadczenie potwierdzające ten fakt.
+PPD-1(4)
+3/3

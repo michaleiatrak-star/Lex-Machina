@@ -1,0 +1,927 @@
+POLTAX
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+1. Identyfikator podatkowy NIP podatnika1)
+2. Nr dokumentu
+3. Status
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+PIT-28S
+Zeznanie o wysokości uzyskanego przychodu, wysokości dokonanych
+odliczeń i należnego ryczałtu od przychodów ewidencjonowanych
+4. Rok
+za rok
+└────┴────┴────┴────┘
+Formularz jest przeznaczony dla przedsiębiorstw w spadku, osiągających przychody objęte ryczałtem od przychodów ewidencjonowanych, zwanym dalej „ryczałtem”.
+Podstawa prawna:
+Termin składania:
+Miejsce składania:
+Art. 21 ust. 2 pkt 2 ustawy z dnia 20 listopada 1998 r. o zryczałtowanym podatku dochodowym od niektórych przychodów osiąganych
+przez osoby fizyczne, zwanej dalej ustawą”.
+”
+Od 15 lutego do 30 kwietnia roku następującego po roku podatkowym.
+Urząd, o którym mowa w art. 21 ust. 2 ustawy, według ostatniego miejsca zamieszkania zmarłego przedsiębiorcy, zwany dalej
+”urzędem”.
+A. Miejsce i cel składania zeznania
+5. Urząd, do którego jest adresowane zeznanie2)
+6. Cel złożenia formularza (zaznaczyć właściwy kwadrat):
+7. Rodzaj korekty (zaznaczyć właściwy kwadrat):
+❑ 1. korekta zeznania, o której mowa w art. 81 Ordynacji podatkowej
+❑ 2. korekta zeznania, o której mowa w art. 81b § 1a Ordynacji podatkowej
+3)
+❑ 1. złożenie zeznania ❑ 2. korekta zeznania
+4)
+B. Dane identyfikacyjne podatnika
+Wpisuje się nazwisko, pierwsze imię i datę urodzenia zmarłego przedsiębiorcy. Dane te wpisuje się również w składanych załącznikach do zeznania.
+8. Nazwisko
+9. Pierwsze imię
+10. Data urodzenia (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+C. Przychody podatnika objęte ryczałtem
+według stawki:
+Przychody:
+5)
+3%
+5,5%
+zł, gr
+1. Z działalności, która nie jest
+prowadzona w formie spółki
+cywilnej
+11.
+2. Z działalności prowadzonej
+w formie spółki cywilnej
+21.
+3. RAZEM
+31.
+,
+,
+41.
+5. Udział procentowy kwot
+z poz. od 31 do 39 w sumie
+kwot z poz. 40 i 50
+(do dwóch miejsc po przecinku)
+51.
+6. Udział procentowy kwot
+z poz. od 41 do 49 w sumie
+kwot z poz. 40 i 50
+(do dwóch miejsc po przecinku)
+60.
+,
+,
+,
+42.
+,
+,
+,
+52.
+, %
+,
+53.
+, %
+61.
+, %
+, %
+62.
+, %
+,
+55.
+, %
+63.
+, %
+,
+, %
+64.
+, %
+65.
+, %
+, %
+, %
+,
+50.
+,
+,
+59.
+, %
+67.
+, %
+,
+,
+, %
+,
+40.
+49.
+58.
+66.
+,
+,
+,
+,
+30.
+39.
+48.
+57.
+,
+,
+,
+zł, gr
+20.
+29.
+38.
+47.
+56.
+,
+,
+,
+zł, gr
+19.
+28.
+37.
+46.
+,
+54.
+,
+,
+45.
+,
+Ogółem
+przychody
+5)
+17%
+zł, gr
+18.
+27.
+36.
+,
+44.
+,
+,
+35.
+5)
+15%
+zł, gr
+17.
+26.
+,
+34.
+43.
+,
+25.
+5)
+14%
+zł, gr
+16.
+,
+,
+5)
+12,5%
+zł, gr
+15.
+24.
+33.
+5)
+12%
+zł, gr
+14.
+23.
+32.
+5)
+10%
+zł, gr
+13.
+22.
+,
+4. Określone przez organ
+podatkowy na podstawie
+art. 17 ustawy
+5)
+8,5%
+zł, gr
+12.
+,
+Suma kwot z wierszy od 1
+do 2.
+5)
+, %
+100%
+68.
+, %
+, %
+D. Odliczenia od przychodów
+6)
+D.1. Odliczenia od przychodów na podstawie art. 11 ustawy
+Suma odliczeń nie może przekroczyć sumy przychodów z poz. 40 i 50.
+Straty z lat ubiegłych
+Strata obliczona zgodnie z art. 9 ust. 3 i 3a ustawy o podatku dochodowym.
+69.
+Strata nieodliczona przez zmarłego przedsiębiorcę
+Strata, o której mowa w art. 9 ust. 3b ustawy o podatku dochodowym.
+70.
+Odliczenia _ wykazane w części B załącznika PIT/O
+Wydatki na nabycie terminala płatniczego oraz wydatki związane z obsługą transakcji płatniczych przy użyciu terminala płatniczego,
+o których mowa w art. 11 ust. 3a ustawy
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+71.
+72.
+PIT-28S(27)
+1/7
+POLTAX
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+Przychód po odliczeniach
+Od sumy kwot z poz. 40 i 50 należy odjąć sumę kwot z poz. od 69 do 72.
+73.
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+D.2. Odliczenia ogółem w roku podatkowym
+Odliczenia ogółem
+Suma kwot z poz. od 69 do 72.
+74.
+E. Obliczenie przysługujących odliczeń od przychodów
+Przysługujące odliczenia od przychodów obliczone zgodnie z art. 11 ust. 3 ustawy.
+Wydatki podlegające odliczeniu od przychodów objętych ryczałtem według stawki:
+3%
+75.
+5,5%
+76.
+8,5%
+77.
+10%
+78.
+12%
+79.
+12,5%
+80.
+14%
+81.
+15%
+82.
+17%
+83.
+Kwota z poz. 74 pomnożona przez udział z poz. 51.
+Wydatki podlegające odliczeniu nie mogą przekroczyć kwoty z poz. 31.
+Kwota z poz. 74 pomnożona przez udział z poz. 52.
+Wydatki podlegające odliczeniu nie mogą przekroczyć kwoty z poz. 32.
+Kwota z poz. 74 pomnożona przez udział z poz. 53.
+Wydatki podlegające odliczeniu nie mogą przekroczyć kwoty z poz. 33.
+Kwota z poz. 74 pomnożona przez udział z poz. 54.
+Wydatki podlegające odliczeniu nie mogą przekroczyć kwoty z poz. 34.
+Kwota z poz. 74 pomnożona przez udział z poz. 55.
+Wydatki podlegające odliczeniu nie mogą przekroczyć kwoty z poz. 35.
+Kwota z poz. 74 pomnożona przez udział z poz. 56.
+Wydatki podlegające odliczeniu nie mogą przekroczyć kwoty z poz. 36.
+Kwota z poz. 74 pomnożona przez udział z poz. 57.
+Wydatki podlegające odliczeniu nie mogą przekroczyć kwoty z poz. 37.
+Kwota z poz. 74 pomnożona przez udział z poz. 58.
+Wydatki podlegające odliczeniu nie mogą przekroczyć kwoty z poz. 38.
+Kwota z poz. 74 pomnożona przez udział z poz. 59.
+Wydatki podlegające odliczeniu nie mogą przekroczyć kwoty z poz. 39.
+Wydatki podlegające odliczeniu od przychodów określonych przez organ podatkowy na podstawie art. 17 ustawy7)
+84.
+F. Przychody po odliczeniach
+Od przychodów objętych ryczałtem według poszczególnych stawek należy odjąć przysługujące odliczenia według poszczególnych stawek ryczałtu z części E.
+Przychody po odliczeniach objęte ryczałtem według stawki:
+3%
+85.
+Kwota z poz. 31 minus kwota z poz. 75.
+5,5%
+Kwota z poz. 32 minus kwota z poz. 76.
+8,5%
+Kwota z poz. 39 minus kwota z poz. 83.
+Przychody określone przez organ podatkowy na podstawie art. 17 ustawy _ po odliczeniach8)
+Łączne przychody po odliczeniach
+Suma kwot z poz. od 85 do 94.
+PIT-28S(27)
+2/7
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+92.
+Kwota z poz. 38 minus kwota z poz. 82.
+17%
+gr
+91.
+Kwota z poz. 37 minus kwota z poz. 81.
+15%
+zł,
+90.
+Kwota z poz. 36 minus kwota z poz. 80.
+14%
+gr
+89.
+Kwota z poz. 35 minus kwota z poz. 79.
+12,5%
+zł,
+88.
+Kwota z poz. 34 minus kwota z poz. 78.
+12%
+gr
+87.
+Kwota z poz. 33 minus kwota z poz. 77.
+10%
+zł,
+86.
+93.
+94.
+95.
+POLTAX
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+G. Zwiększenia i zmniejszenia przychodów o wartość wierzytelności i zobowiązań wynikających
+z transakcji handlowych
+G.1. Zwiększenia przychodów
+Wartość zobowiązań i wierzytelności zwiększających przychody, o których mowa odpowiednio w art. 11 ust. 4 pkt 2 i ust. 8 ustawy
+Należy wpisać:
+- wartość zobowiązań wynikających z transakcji handlowych zawartych w ramach działalności gospodarczej, które do dnia złożenia zeznania
+podatkowego nie zostały uregulowane; uwzględnia się wartość zobowiązania w części, w jakiej nie zostało uregulowane, oraz
+- wartość wierzytelności wynikających z transakcji handlowych zawartych w ramach działalności gospodarczej, uregulowanych lub zbytych
+w roku podatkowym, które w poprzednich latach zmniejszyły przychody; uwzględnia się wartość wierzytelności w części, w jakiej została
+uregulowana lub zbyta.
+Podatnik będący wspólnikiem spółki niebędącej osobą prawną wpisuje wartość wierzytelności / zobowiązania stosownie do swojego udziału.
+96.
+zł,
+gr
+Wartość zobowiązań i wierzytelności zwiększających przychody objęte ryczałtem według stawki:
+3%
+97.
+zł,
+Kwota z poz. 96 pomnożona przez udział z poz. 51.
+5,5%
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+104.
+Kwota z poz. 96 pomnożona przez udział z poz. 58.
+17%
+zł,
+103.
+Kwota z poz. 96 pomnożona przez udział z poz. 57.
+15%
+gr
+102.
+Kwota z poz. 96 pomnożona przez udział z poz. 56.
+14%
+zł,
+101.
+Kwota z poz. 96 pomnożona przez udział z poz. 55.
+12,5%
+gr
+100.
+Kwota z poz. 96 pomnożona przez udział z poz. 54.
+12%
+zł,
+99.
+Kwota z poz. 96 pomnożona przez udział z poz. 53.
+10%
+gr
+98.
+Kwota z poz. 96 pomnożona przez udział z poz. 52.
+8,5%
+gr
+zł,
+105.
+Kwota z poz. 96 pomnożona przez udział z poz. 59.
+Wartość zobowiązań i wierzytelności zwiększających przychody określone przez organ podatkowy na podstawie art. 17 ustawy 9)
+106.
+Łączna wartość zobowiązań i wierzytelności
+107.
+Suma kwot z poz. od 97 do 106.
+G.2. Zmniejszenia przychodów
+Wartość wierzytelności i zobowiązań zmniejszających przychody, o których mowa odpowiednio w art. 11 ust. 4 pkt 1 i ust. 9 ustawy
+Należy wpisać:
+- wartość wierzytelności wynikających z transakcji handlowych zawartych w ramach działalności gospodarczej, które do dnia złożenia
+zeznania podatkowego nie zostały uregulowane lub zbyte; uwzględnia się wartość wierzytelności w części w jakiej nie została uregulowana
+lub zbyta, oraz
+- wartość zobowiązań wynikających z transakcji handlowych zawartych w ramach działalności gospodarczej, uregulowanych w roku
+podatkowym, które w poprzednich latach zwiększyły przychody; uwzględnia się wartość zobowiązania w części, w jakiej zostało
+uregulowane w roku podatkowym.
+Podatnik będący wspólnikiem spółki niebędącej osobą prawną wpisuje wartość wierzytelności / zobowiązania stosownie do swojego udziału.
+Poz. 108 wypełnia się, jeżeli suma kwot z poz. 95 i 96 jest większa od 0 (wartość zmniejszenia nie może przekroczyć sumy kwot z poz. 95 i 96).
+108.
+Wartość wierzytelności i zobowiązań zmniejszających przychody objęte ryczałtem według stawki:
+3%
+109.
+zł,
+Kwota z poz. 108 pomnożona przez udział z poz. 51.
+5,5%
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+114.
+Kwota z poz. 108 pomnożona przez udział z poz. 56.
+14%
+zł,
+113.
+Kwota z poz. 108 pomnożona przez udział z poz. 55.
+12,5%
+gr
+112.
+Kwota z poz. 108 pomnożona przez udział z poz. 54.
+12%
+zł,
+111.
+Kwota z poz. 108 pomnożona przez udział z poz. 53.
+10%
+gr
+110.
+Kwota z poz. 108 pomnożona przez udział z poz. 52.
+8,5%
+gr
+zł,
+115.
+Kwota z poz. 108 pomnożona przez udział z poz. 57.
+PIT-28S(27)
+3/7
+POLTAX
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+15%
+116.
+Kwota z poz. 108 pomnożona przez udział z poz. 58.
+17%
+Kwota z poz. 108 pomnożona przez udział z poz. 59.
+Wartość wierzytelności i zobowiązań zmniejszających przychody określone przez organ podatkowy na podstawie art. 17 ustawy 10)
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+117.
+118.
+Łączna wartość wierzytelności i zobowiązań
+Suma kwot z poz. od 109 do 118.
+119.
+Wartość nierozliczonych wierzytelności i zobowiązań
+W poz. 120 wpisuje się wartość nierozliczonych wierzytelności i zobowiązań, do odliczenia w kolejnych latach podatkowych, na podstawie
+art. 11 ust. 5 i 9 ustawy.
+120.
+H. Przychody po zwiększeniach i zmniejszeniach
+3%
+121.
+Do kwoty z poz. 85 należy dodać kwotę z poz. 97 i odjąć kwotę z poz. 109.
+5,5%
+122.
+Do kwoty z poz. 86 należy dodać kwotę z poz. 98 i odjąć kwotę z poz. 110.
+8,5%
+123.
+Do kwoty z poz. 87 należy dodać kwotę z poz. 99 i odjąć kwotę z poz. 111.
+10%
+124.
+Do kwoty z poz. 88 należy dodać kwotę z poz. 100 i odjąć kwotę z poz. 112.
+12%
+125.
+Do kwoty z poz. 89 należy dodać kwotę z poz. 101 i odjąć kwotę z poz. 113.
+12,5%
+126.
+Do kwoty z poz. 90 należy dodać kwotę z poz. 102 i odjąć kwotę z poz. 114.
+14%
+127.
+Do kwoty z poz. 91 należy dodać kwotę z poz. 103 i odjąć kwotę z poz. 115.
+15%
+128.
+Do kwoty z poz. 92 należy dodać kwotę z poz. 104 i odjąć kwotę z poz. 116.
+17%
+Do kwoty z poz. 93 należy dodać kwotę z poz. 105 i odjąć kwotę z poz. 117.
+Przychody określone przez organ podatkowy na podstawie art. 17 ustawy po zwiększeniach i zmniejszeniach 11)
+129.
+130.
+I. Nieodliczone w latach poprzednich wierzytelności i zobowiązania zmniejszające przychody
+I.1. Wierzytelności i zobowiązania nieodliczone w latach poprzednich
+Łączne przychody po zwiększeniach i zmniejszeniach
+Suma kwot z poz. od 121 do 130.
+131.
+Wartość nierozliczonych w poprzednich latach wierzytelności i zobowiązań zmniejszających przychody
+Kwota odliczenia nie może przekroczyć kwoty z poz. 131.
+132.
+I.2. Obliczenie przysługujących odliczeń nieodliczonych w latach poprzednich
+3%
+133.
+Kwota z poz. 132 pomnożona przez udział z poz. 51.
+5,5%
+134.
+Kwota z poz. 132 pomnożona przez udział z poz. 52.
+8,5%
+135.
+Kwota z poz. 132 pomnożona przez udział z poz. 53.
+10%
+136.
+Kwota z poz. 132 pomnożona przez udział z poz. 54.
+12%
+137.
+Kwota z poz. 132 pomnożona przez udział z poz. 55.
+12,5%
+138.
+Kwota z poz. 132 pomnożona przez udział z poz. 56.
+14%
+139.
+Kwota z poz. 132 pomnożona przez udział z poz. 57.
+15%
+140.
+Kwota z poz. 132 pomnożona przez udział z poz. 58.
+17%
+Kwota z poz. 132 pomnożona przez udział z poz. 59.
+Odliczenia od przychodów określonych przez organ podatkowy na podstawie art. 17 ustawy 12)
+PIT-28S(27)
+4/7
+141.
+142.
+POLTAX
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+J. Podstawa obliczenia ryczałtu (po zaokrągleniu do pełnych złotych)
+143.
+3%
+Od kwoty z poz. 121 należy odjąć kwotę z poz. 133.
+zł
+144.
+5,5%
+zł
+Od kwoty z poz. 122 należy odjąć kwotę z poz. 134.
+145.
+8,5%
+zł
+Od kwoty z poz. 123 należy odjąć kwotę z poz. 135.
+146.
+10%
+zł
+Od kwoty z poz. 124 należy odjąć kwotę z poz. 136.
+147.
+12%
+zł
+Od kwoty z poz. 125 należy odjąć kwotę z poz. 137.
+148.
+12,5%
+zł
+Od kwoty z poz. 126 należy odjąć kwotę z poz. 138.
+149.
+14%
+zł
+Od kwoty z poz. 127 należy odjąć kwotę z poz. 139.
+150.
+15%
+zł
+Od kwoty z poz. 128 należy odjąć kwotę z poz. 140.
+151.
+17%
+zł
+Od kwoty z poz. 129 należy odjąć kwotę z poz. 141.
+Przychody określone przez organ podatkowy na podstawie art. 17 ustawy po odliczeniach 13)
+152.
+zł
+K. Obliczenie ryczałtu po odliczeniach od przychodów
+153.
+Przychody objęte ryczałtem zgodnie z art. 12 ust. 1 pkt 4 ustawy osiągnięte za granicą, o które zwiększona jest podstawa
+obliczenia ryczałtu do ustalenia stopy procentowej (przeliczone na złote)
+3% kwoty
+5,5% kwoty
+z poz. 143
+z poz. 144
+155.
+154.
+zł,
+gr
+zł,
+8,5% kwoty
+10% kwoty
+z poz. 145
+z poz. 146
+156.
+gr
+157.
+zł,
+gr
+14% kwoty
+15% kwoty
+17% kwoty
+z poz. 147
+z poz. 148
+159.
+z poz. 149
+160.
+z poz. 150
+161.
+z poz. 151
+162.
+gr
+zł,
+gr
+zł,
+gr
+zł,
+Ryczałt od przychodów określonych przez organ podatkowy na podstawie art. 17 ustawy14)
+163.
+Ryczałt
+Suma kwot z poz. od 154 do 163.
+164.
+Doliczenia do ryczałtu
+165.
+w tym doliczenie wynikające z zastosowania art. 27 ust. 8 ustawy o podatku dochodowym w związku
+z art. 12 ust. 12 ustawy
+Podatek zapłacony za granicą _ zgodnie z art. 27 ust. 9 i 9a ustawy o podatku dochodowym w związku z art. 12 ust. 12
+ustawy
+Ryczałt
+Od sumy kwot z poz. 164 i 165 należy odjąć kwotę z poz. 167. Jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+L. Odliczenia od ryczałtu
+gr
+12,5% kwoty
+158.
+zł,
+zł,
+12% kwoty
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+166.
+167.
+168.
+15)
+Odliczenia _ wykazane w części C załącznika PIT/O
+Odliczenia nie mogą przekroczyć kwoty z poz. 168.
+169.
+Ryczałt po odliczeniach
+Od kwoty z poz. 168 należy odjąć kwotę z poz. 169.
+170.
+M. Obliczenie należnego ryczałtu
+Należny ryczałt
+Należy wpisać kwotę z poz. 170 po zaokrągleniu do pełnych złotych.
+171.
+zł
+20% należnego ryczałtu wykazanego przez zmarłego przedsiębiorcę w zeznaniu składanym za
+rok podatkowy objęty zwolnieniem, o którym mowa w art. 21 ust. 6_13 ustawy
+172. Rok16)
+173.
+zł
+└────┴────┴────┴────┘
+N. Ryczałt do zapłaty / nadpłata
+Wpłacony ryczałt
+174.
+RYCZAŁT DO ZAPŁATY
+Od sumy kwot z poz. 171 i 173 należy odjąć kwotę z poz. 174. Jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+175.
+NADPŁATA
+Od kwoty z poz. 174 należy odjąć sumę kwot z poz. 171 i 173. Jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+176.
+zł
+zł
+zł
+PIT-28S(27)
+5/7
+POLTAX
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+O. Ryczałt obliczony przez podatnika za poszczególne miesiące (kwartały) (po dokonanych odliczeniach)
+Miesiące
+Ryczałt
+I
+II
+177.
+III / I kwartał
+178.
+179.
+zł
+Miesiące
+Ryczałt
+183.
+zł
+XI
+186.
+zł
+zł
+X
+185.
+182.
+zł
+IX / III kwartał
+184.
+VI / II kwartał
+181.
+zł
+VIII
+V
+180.
+zł
+VII
+IV
+zł
+zł
+XII / IV kwartał
+187.
+188.
+zł
+zł
+zł
+P. Wniosek o przekazanie 1,5% podatku należnego na rzecz organizacji pożytku publicznego (OPP)
+Należy podać numer wpisu do Krajowego Rejestru Sądowego (numer KRS) organizacji wybranej z wykazu prowadzonego na podstawie odrębnych przepisów oraz wysokość
+kwoty na jej rzecz. W poz. 191 można podać cel szczegółowy 1,5%, a zaznaczając kwadrat w poz. 192, wyrazić zgodę na przekazanie OPP danych
+przedsiębiorstwa w spadku, wraz z informacją o kwocie z poz. 190.
+189. Numer KRS
+Wnioskowana kwota
+190.
+Kwota z poz. 190 nie może przekroczyć 1,5% kwoty z poz. 171, po
+zaokrągleniu do pełnych dziesiątek groszy w dół.
+191. Cel szczegółowy 1,5%
+zł,
+gr
+192. Wyrażam zgodę
+❑
+Q. Dane kontaktowe
+W poz. 193 można podać numer telefonu, a w poz. 194 adres e-mail, ułatwiające kontakt z podatnikiem.
+193. Telefon
+194. E-mail
+R. Informacje o załącznikach
+W poz. 195 i 196 należy podać liczbę dołączonych załączników.
+195. PIT/O
+196. PIT-28/B
+S. Informacje dodatkowe (należy zaznaczyć właściwe kwadraty)
+❑ podatnik wybrał kwartalny sposób opłacania ryczałtu na podstawie art. 21 ust. 1a ustawy
+198. ❑ podatnik wybrał metodę ustalania daty powstania przychodów na podstawie art. 14 ust. 1j ustawy o podatku dochodowym
+197.
+T. Podpis osoby reprezentującej podatnika
+199. Imię i nazwisko oraz podpis zarządcy sukcesyjnego albo innej osoby uprawnionej do podpisania zeznania w imieniu przedsiębiorstwa w spadku
+Objaśnienia
+1)
+W zeznaniu i składanych załącznikach należy wpisać identyfikator podatkowy NIP zmarłego przedsiębiorcy.
+2)
+Przez urząd, do którego jest adresowane zeznanie, rozumie się urząd skarbowy, przy pomocy którego właściwy dla podatnika naczelnik urzędu skarbowego wykonuje swoje zadania.
+3)
+Ilekroć jest mowa o Ordynacji podatkowej, oznacza to ustawę z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa.
+4)
+W przypadku zaznaczenia w poz. 7 kwadratu nr 2 korektę składa się wraz z uzasadnieniem przyczyn złożenia korekty.
+5)
+6)
+Przychody objęte ryczałtem według stawki określonej na podstawie art. 17 ustawy należy wpisać w odpowiedniej pozycji wiersza 4.
+Wydatki na cele określone w art. 11 ustawy podlegają odliczeniu od przychodu, jeżeli nie zostały odliczone od dochodu na pods tawie przepisów ustawy z dnia 26 lipca 1991 r.
+o podatku dochodowym od osób fizycznych, zwanej dalej „ustawą o podatku dochodowym”.
+7)
+W celu obliczenia wydatków podlegających odliczeniu od przychodów określonych przez organ podatkowy na podstawie art. 17 ustawy i objętych ryczałtem według różnych stawek
+należy w pierwszej kolejności kwotę z poz. 74 pomnożyć przez właściwe dla poszczególnych przychodów udziały z poz. od 60 do 68, a następnie obliczone w ten sposób wielkości
+zsumować. Wydatki podlegające odliczeniu od przychodów objętych ryczałtem według poszczególnych stawek nie mogą przekroczyć kwot z odpowiednich poz. od 41 do 49.
+8)
+W celu obliczenia przychodów określonych przez organ podatkowy na podstawie art. 17 ustawy i objętych ryczałtem według różnych stawek - po odliczeniach, należy w pierwszej
+kolejności przychody wykazane w poz. od 41 do 49 pomniejszyć o przysługujące od tych przychodów odliczenia, a następnie obliczone w ten sposób wielkości zsumować.
+9)
+W celu obliczenia wartości zobowiązań i wierzytelności zwiększających przychody określone przez organ podatkowy na podstawie art. 17 ustawy i objęte ryczałtem według różnych
+stawek należy kwotę z poz. 96 pomnożyć przez właściwe dla poszczególnych przychodów udziały z poz. od 60 do 68, a następnie obliczone w ten sposób wielkości zsumować.
+10)
+W celu obliczenia wartości wierzytelności i zobowiązań zmniejszających przychody określone przez organ podatkowy na podstawie art. 17 ustawy i objęte ryczałtem według różnych
+stawek należy kwotę z poz. 108 pomnożyć przez właściwe dla poszczególnych przychodów udziały z poz. od 60 do 68, a następnie obliczone w ten sposób wielkości zsumować.
+11)
+W celu obliczenia przychodów określonych przez organ podatkowy na podstawie art. 17 ustawy po zwiększeniach i zmniejszeniach i objętych ryczałtem według różnych stawek należy
+przychody wykazane w poz. od 41 do 49 pomniejszyć o przysługujące od tych przychodów odliczenia, powiększyć o zwiększenia i pomniejszyć o zmniejszenia przypadające na te
+przychody, a następnie obliczone w ten sposób wielkości zsumować.
+12)
+W celu obliczenia wartości odliczeń od przychodów określonych przez organ podatkowy na podstawie art. 17 ustawy i objętych ryczałtem według różnych stawek należy kwotę
+z poz. 132 pomnożyć przez właściwe dla poszczególnych przychodów udziały z poz. od 60 do 68, a następnie obliczone w ten sposób wielkości zsumować.
+13)
+W celu obliczenia przychodów określonych przez organ podatkowy na podstawie art. 17 ustawy po odliczeniach i objętych ryczałtem według różnych stawek należy przychody
+wykazane w poz. od 41 do 49 pomniejszyć o przysługujące od tych przychodów odliczenia, powiększyć o zwiększenia przypadające na te przychody, pomniejszyć o zmniejszenia
+przypadające na te przychody, pomniejszyć o wartość nieodliczonych w poprzednich latach wierzytelności i zobowiązań zmniejszających te przychody i zaokrąglić je do pełnych
+złotych, a następnie obliczone w ten sposób wielkości zsumować.
+14)
+15)
+W celu obliczenia ryczałtu od przychodów określonych przez organ podatkowy na podstawie art. 17 ustawy i objętych ryczałtem według różnych stawek należy
+w pierwszej kolejności przychody wykazane w poz. od 41 do 49 pomniejszyć o przysługujące odliczenia, powiększyć o zwiększenia przypadające na te przychody, pomniejszyć
+o zmniejszenia przypadające na te przychody, pomniejszyć o wartość nieodliczonych w poprzednich latach wierzytelności i zobowiązań zmniejszających te przychody, zaokrąglić je do
+pełnych złotych i obliczyć - według właściwych stawek - ryczałt od tych przychodów, a następnie obliczone w ten sposób wielkości zsumować.
+Dokonanie odliczeń od ryczałtu jest możliwe, jeśli z tych samych tytułów podatnik nie dokonywał odliczeń od podatku na podstawie przepisów ustawy o podatku dochodowym.
+16)
+Należy podać rok podatkowy, w którym zmarły przedsiębiorca korzystał ze zwolnienia, o którym mowa w art. 21 ust. 6-13 ustawy.
+PIT-28S(27)
+6/7
+POLTAX
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+Pouczenia
+W przypadku niewpłacenia w obowiązującym terminie należności wynikającej z poz. 175 lub wpłacenia jej w niepełnej wysokości niniejsze zeznanie stanowi podstawę do wystawienia
+tytułu wykonawczego, w tym również na odsetki od należności wykazanych w poz. 177-188, zgodnie z art. 3a § 1 pkt 1 ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym
+w administracji.
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie podatku na uszczuplenie grozi odpowiedzialność przewidziana w Kodeksie karnym skarbowym.
+PIT-28S(27)
+7/7

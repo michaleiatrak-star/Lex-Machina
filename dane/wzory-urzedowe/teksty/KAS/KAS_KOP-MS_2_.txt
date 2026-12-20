@@ -1,0 +1,150 @@
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY.
+Składanie w postaci elektronicznej: www.puesc.gov.pl
+1. Identyfikator podatkowy NIP podatnika
+2. Nr dokumentu
+3. Status
+KOP-MS
+DEKLARACJA W SPRAWIE PODATKU OD WYDOBYCIA NIEKTÓRYCH KOPALIN
+W ZAKRESIE MIEDZI I SREBRA
+za
+4. Miesiąc
+5. Rok
+Miejsce składania:
+Art. 14 ust. 1 pkt 1 ustawy z dnia 2 marca 2012 r. o podatku od wydobycia niektórych kopalin (Dz. U. z 2022 r. poz. 1539, z późn. zm.), zwanej
+dalej „ustawą”.
+Urząd Skarbowy w Legnicy.
+Termin składania:
+Do 25. dnia miesiąca następującego po miesiącu, w którym powstał obowiązek podatkowy.
+Podstawa prawna:
+A. CEL SKŁADANIA DEKLARACJI
+6. Cel złożenia formularza (zaznaczyć właściwy kwadrat):
+❑ 1. złożenie deklaracji
+❑ 2. korekta deklaracji1)
+B. DANE PODATNIKA
+B.1. DANE IDENTYFIKACYJNE
+7. Rodzaj podatnika (zaznaczyć właściwy kwadrat):
+❑ 1. podatnik niebędący osobą fizyczną
+❑ 2. osoba fizyczna
+8. Nazwa pełna2) / Nazwisko, pierwsze imię3)
+B.2. ADRES SIEDZIBY2) / ADRES ZAMIESZKANIA3)
+9. Kraj
+10. Województwo
+12. Gmina
+13. Ulica
+11. Powiat
+14. Nr domu
+16. Miejscowość
+15. Nr lokalu
+17. Kod pocztowy
+C. OBLICZENIE WYSOKOŚCI PODATKU OD WYDOBYCIA NIEKTÓRYCH KOPALIN
+Ilość miedzi wyrażona w tonach /
+ilość srebra wyrażona
+w kilogramach4)
+Nazwa kopaliny
+a
+Średnia cena jednej tony miedzi /
+średnia cena jednego kilograma
+srebra
+b
+Wysokość podatku i innych kwot
+w zł5)
+Stawka podatku
+c
+d
+e
+18.
+19.
+20.
+21.
+22.
+23.
+24.
+25.
+Miedź
+Srebro
+Razem wysokość podatku
+26.
+Suma kwot z poz. 21 i 25.
+Wysokość uprzednio dokonanych odliczeń zwiększających podatek, o których mowa w art. 10b ust. 8 i 9 ustawy6)
+27.
+KOP-MS(2)
+1/2
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY.
+Składanie w postaci elektronicznej: www.puesc.gov.pl
+Wysokość kwalifikowanych nakładów inwestycyjnych poniesionych w okresach rozliczeniowych poprzedzających
+okres, za który jest składana deklaracja, przysługujących zgodnie z art. 10b ust. 1 ustawy do odliczenia i
+dotychczas nieodliczonych od podatku zgodnie z art. 10b ust. 6 ustawy
+Kwota przeniesiona z poz. 32 poprzedniej deklaracji7).
+28.
+Wysokość kwalifikowanych nakładów inwestycyjnych poniesionych w okresie rozliczeniowym, za który jest
+składana deklaracja, przysługujących zgodnie z art. 10b ust. 1 ustawy do odliczenia
+29.
+Suma kwalifikowanych nakładów inwestycyjnych przysługujących zgodnie z art. 10b ust. 1 ustawy do odliczenia
+30.
+Suma kwot z poz. 28 i 29.
+Wysokość odliczenia wynikającego z art. 10b ust. 6 ustawy8)
+31.
+Wysokość odliczenia nie może przekroczyć 30% podatku wykazanego w poz. 26.
+Wysokość kwalifikowanych nakładów inwestycyjnych pozostałych do odliczenia w kolejnych okresach
+rozliczeniowych, po dokonaniu odliczenia, o którym mowa w art. 10b ust. 6 ustawy
+Kwota z poz. 30 pomniejszona o kwotę z poz. 31.
+32.
+Wysokość skumulowanej straty podatkowej, o której mowa w art. 10a ust. 1 ustawy
+33.
+Wysokość odliczenia wynikającego z art. 10a ust. 1 ustawy
+34.
+Podatek do zapłaty5), 9)
+35.
+Suma kwot z poz. 26 i 27 pomniejszona o sumę kwot z poz. 31 i 34. Jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+Zsumowana narastająco wysokość kwalifikowanych nakładów inwestycyjnych poniesionych w przedsięwzięciach
+inwestycyjnych, o których mowa w art. 10b ust. 3 ustawy, według stanu na koniec okresu rozliczeniowego10)
+36.
+D. PODPIS PODATNIKA LUB OSOBY REPREZENTUJĄCEJ PODATNIKA
+37. Imię
+38. Nazwisko
+39. Data wypełnienia deklaracji (dzień – miesiąc – rok)
+40. Podpis podatnika lub osoby reprezentującej podatnika
+-
+-
+41. Numer telefonu i adres e-mail podatnika lub osoby reprezentującej podatnika11)
+Objaśnienia
+Zgodnie z art. 81 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2025 r. poz. 111, z późn. zm.).
+2)
+Dotyczy podmiotów niebędących osobami fizycznymi.
+3)
+Dotyczy podmiotów będących osobami fizycznymi.
+4)
+W przypadku ton ilość podaje się z dokładnością do dwóch miejsc po przecinku, w przypadku kilogramów ilość podaje się z dokładnością
+do jednego kilograma.
+5)
+Kwoty z kolumny „e” zaokrągla się do pełnych złotych w ten sposób, że końcówki kwot wynoszące mniej niż 50 groszy pomija się, a końcówki
+kwot wynoszące 50 i więcej groszy podwyższa się do pełnych złotych.
+6)
+Zwiększenie podatku o uprzednio dokonane odliczenie stosuje się począwszy od rozliczenia za luty 2029 r.
+7)
+W przypadku gdy deklaracja jest składana po raz pierwszy przez podatnika, który był podmiotem, o którym mowa w art. 10c ust. 1 ustawy,
+w poz. 28 należy wpisać zsumowaną narastająco wysokość przysługujących do odliczenia poniesionych kwalifikowanych nakładów
+inwestycyjnych według stanu na ostatni dzień przed dniem powstania obowiązku podatkowego z tytułu czynności, o której mowa w art. 5 ust. 1
+lub 2 ustawy.
+8)
+Odliczenie stosuje się począwszy od rozliczenia za styczeń 2029 r.
+9)
+W przypadku gdy deklaracja jest składana za okres rozliczeniowy z lat 2026-2028, podatek do zapłaty stanowi kwota z poz. 26 pomniejszona
+o kwotę z poz. 34. Od rozliczenia za styczeń 2029 r. podatek do zapłaty stanowi suma kwot z poz. 26 i 27 pomniejszona o sumę kwot z poz.
+31 i 34.
+10)
+W przypadku gdy deklaracja jest składana po raz pierwszy przez podatnika, który był podmiotem, o którym mowa w art. 10c ust. 1 ustawy,
+w poz. 36 należy wpisać zsumowaną narastająco wysokość kwalifikowanych nakładów inwestycyjnych według stanu na ostatni dzień przed
+dniem powstania obowiązku podatkowego z tytułu czynności, o której mowa w art. 5 ust. 1 lub 2 ustawy, powiększoną o kwalifikowane nakłady
+inwestycyjne poniesione w okresie rozliczeniowym, za który jest składana deklaracja.
+11)
+Pole nieobowiązkowe.
+Pouczenia
+W przypadku niewpłacenia w obowiązującym terminie podatku z poz. 35 lub wpłacenia go w niepełnej wysokości niniejsza deklaracja stanowi
+podstawę do wystawienia tytułu wykonawczego zgodnie z przepisami ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym
+w administracji (Dz. U. z 2025 r. poz. 132, z późn. zm.).
+1)
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie podatku na uszczuplenie grozi odpowiedzialność przewidziana w Kodeksie karnym
+skarbowym.
+KOP-MS(2)
+2/2

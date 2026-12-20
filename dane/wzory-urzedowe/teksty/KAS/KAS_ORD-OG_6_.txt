@@ -1,0 +1,205 @@
+POLA JASNE WYPEŁNIA WNIOSKODAWCA, POLA CIEMNE WYPEŁNIA WŁAŚCIWY ORGAN. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+1. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić) wnioskodawcy1)
+2. Nr dokumentu
+3. Status
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+ORD-OG
+Wniosek o wydanie interpretacji ogólnej
+Podstawa prawna:
+art. 14a § 1 pkt 1 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa, zwanej dalej „Ordynacją podatkową”
+Organ, do którego
+kierowany jest wniosek:
+Dyrektor Krajowej Informacji Skarbowej
+A. Zakres i cel złożenia wniosku
+A.1. Rodzaj sprawy
+4. Rodzaj sprawy (zaznaczyć właściwy kwadrat):
+❑ 1. podatek dochodowy od osób prawnych
+❑ 2. podatek dochodowy od osób fizycznych
+❑ 3. podatek od towarów i usług
+4.
+podatek
+akcyzowy
+5.
+podatek
+od
+czynności
+cywilnoprawnych
+❑
+❑
+❑ 6. podatek od spadków i darowizn
+❑ 7. Ordynacja podatkowa
+❑ 8. podatek od wydobycia niektórych kopalin
+❑ 9. inne (np. podatek od gier, podatek od niektórych instytucji finansowych, zasady ewidencji i identyfikacji podatników i płatników)
+A.2. Cel złożenia wniosku
+5. Cel złożenia wniosku (zaznaczyć właściwy kwadrat):
+❑ 1. złożenie wniosku
+❑ 2. uzupełnienie wniosku
+B. Dane wnioskodawcy
+* dotyczy wnioskodawców będących osobami fizycznymi
+** dotyczy wnioskodawców niebędących osobami fizycznymi
+B.1. Dane identyfikacyjne
+6. Nazwisko, pierwsze imię* / Nazwa pełna**
+7. Numer i seria dokumentu stwierdzającego tożsamość*2)
+8. Zagraniczny numer identyfikacyjny2), 3)
+9. Rodzaj dokumentu stwierdzającego tożsamość / nazwa numeru identyfikacyjnego2)
+10. Kraj wydania dokumentu stwierdzającego tożsamość / kraj nadania numeru identyfikacyjnego2)
+11. Rodzaj rejestru, do którego wpisany jest wnioskodawca (zaznaczyć właściwy kwadrat):**4)
+❑ 1. Krajowy Rejestr Sądowy (KRS) ❑ 2. rejestr fundacji rodzinnych (RFR) ❑ 3. inny
+12. Nazwa rejestru (wypełnić w przypadku zaznaczenia kwadratu nr 3 w poz. 11)**
+13. Numer we właściwym rejestrze wskazanym w poz. 11**4)
+B.2. Adres zamieszkania* / adres siedziby** wnioskodawcy
+14. Kraj
+17. Gmina
+15. Województwo
+16. Powiat
+18. Ulica
+19. Nr domu
+21. Miejscowość
+20. Nr lokalu
+22. Kod pocztowy
+B.3. Adres do doręczeń wnioskodawcy
+Pozycje od 23 do 31 należy wypełnić tylko wówczas, gdy adres do doręczeń jest inny niż adres zamieszkania / adres siedziby.
+23. Kraj
+26. Gmina
+30. Miejscowość
+24. Województwo
+27. Ulica
+25. Powiat
+28. Nr domu
+29. Nr lokalu
+31. Kod pocztowy
+ORD-OG(6)
+1/6
+POLA JASNE WYPEŁNIA WNIOSKODAWCA, POLA CIEMNE WYPEŁNIA WŁAŚCIWY ORGAN. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+C. Pełnomocnicy i przedstawiciele wnioskodawcy5)
+C.1. Informacja o pełnomocniku do doręczeń lub dane przedstawiciela6)
+Poz. od 32 do 38 należy wypełnić w celu wskazania pełnomocnika do doręczeń, o którym mowa w art. 138g Ordynacji podatkowej (jeżeli w tej sprawie ustanowiono
+więcej niż jednego pełnomocnika), lub jeżeli wnioskodawca działa przez przedstawiciela, o którym mowa w art. 145 Ordynacji podatkowej (np. opiekuna prawnego,
+kuratora).
+32. Pierwsze imię
+33. Nazwisko
+34. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić) pełnomocnika do doręczeń lub przedstawiciela7)
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+35. Numer i seria dokumentu stwierdzającego tożsamość8)
+36. Zagraniczny numer identyfikacyjny8), 9)
+37. Rodzaj dokumentu stwierdzającego tożsamość / nazwa numeru identyfikacyjnego8)
+38. Kraj wydania dokumentu stwierdzającego tożsamość / kraj nadania numeru identyfikacyjnego8)
+C.2. Adres do doręczeń przedstawiciela
+Poz. od 39 do 48 należy wypełnić tylko wówczas, gdy wnioskodawca działa przez przedstawiciela, o którym mowa w art. 145 Ordynacji podatkowej (np. opiekuna
+prawnego, kuratora).
+39. Kraj
+40. Województwo
+42. Gmina
+41. Powiat
+43. Ulica
+44. Nr domu
+46. Miejscowość
+45. Nr lokalu
+47. Kod pocztowy
+48. Inne informacje ułatwiające kontakt z przedstawicielem (nr telefonu lub adres e-mail)10)
+D. Sposób uiszczenia i zwrotu opłaty
+Opłatę za wniosek uiszcza się na rachunek Krajowej Informacji Skarbowej nr 25 1010 1212 0064 6422 3100 0000
+49. Dowód uiszczenia opłaty (zaznaczyć właściwy kwadrat):
+❑ 1. został dołączony do wniosku
+❑ 2. zostanie dostarczony do organu w terminie 7 dni od dnia złożenia wniosku
+50. Sposób zwrotu nienależnej opłaty (zaznaczyć właściwy kwadrat):
+❑ 1. zwrot na rachunek, z którego uiszczono opłatę za wniosek
+❑ 2. zwrot na rachunek wskazany w poz. 54
+❑ 3. zwrot przekazem pocztowym na adres wskazany w poz. 62–71
+D.1. Numer i dane właściciela rachunku bankowego lub rachunku w spółdzielczej kasie oszczędnościowokredytowej (SKOK) właściwego do zwrotu nienależnej opłaty (należy wypełnić, jeżeli w poz. 50 zaznaczono kwadrat nr 2)
+* dotyczy właściciela rachunku będącego osobą fizyczną
+** dotyczy właściciela rachunku niebędącego osobą fizyczną
+52. Kod SWIFT11)
+51. Kraj siedziby banku (oddziału) / SKOK
+53. Waluta, w której prowadzony jest rachunek
+└────┴────┴────┘
+54. Pełny numer rachunku
+55. Imię i nazwisko* / Nazwa**
+56. Kraj
+57. Ulica
+58. Nr domu
+60. Miejscowość
+59. Nr lokalu
+61. Kod pocztowy
+D.2. Dane adresowe do zwrotu nienależnej opłaty przekazem pocztowym
+(należy wypełnić, jeżeli w poz. 50 zaznaczono kwadrat nr 3)
+* dotyczy adresata będącego osobą fizyczną
+** dotyczy adresata niebędącego osobą fizyczną
+62. Imię i nazwisko* / Nazwa**
+63. Kraj
+64. Województwo
+66. Gmina
+67. Ulica
+70. Miejscowość
+65. Powiat
+68. Nr domu
+69. Nr lokalu
+71. Kod pocztowy
+E. Przedstawienie zagadnienia oraz wskazanie przepisów prawa podatkowego wymagających wydania
+interpretacji ogólnej
+Jeżeli obszerność przedstawionego zagadnienia oraz przepisów prawa podatkowego wymagających wydania interpretacji ogólnej nie pozwala na ich opisanie
+na formularzu ORD-OG, należy je opisać w załączniku ORD-OG/A do wniosku.
+ORD-OG(6) 2/6
+POLA JASNE WYPEŁNIA WNIOSKODAWCA, POLA CIEMNE WYPEŁNIA WŁAŚCIWY ORGAN. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+72. Zagadnienie będące przedmiotem wniosku (należy przedstawić jedno zagadnienie, a w przypadku wystąpienia więcej niż jednego zagadnienia dla każdego z nich należy złożyć odrębny
+wniosek)
+ORD-OG(6)
+3/6
+POLA JASNE WYPEŁNIA WNIOSKODAWCA, POLA CIEMNE WYPEŁNIA WŁAŚCIWY ORGAN. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+73. Przepisy prawa podatkowego wymagające wydania interpretacji ogólnej (należy wskazać oznaczenie przepisów wraz z nazwą aktu prawnego,bez przytaczania treści przepisów)
+F. Wskazanie niejednolitego stosowania przepisów prawa podatkowego
+Jeżeli obszerność wskazania niejednolitego stosowania przepisów prawa podatkowego nie pozwala na ich opisanie na formularzu ORD-OG, należy je opisać
+w załączniku ORD-OG/A do wniosku.
+74. Wskazanie niejednolitego stosowania przepisów prawa podatkowego w określonych decyzjach, postanowieniach oraz interpretacjach indywidualnych wydanych przez organy
+podatkowe w takich samych stanach faktycznych lub zdarzeniach przyszłych oraz w takich samych stanach prawnych (należy wskazać organ wydający, daty wydania oraz sygnatury
+rozbieżnych decyzji, postanowień lub interpretacji indywidualnych)
+ORD-OG(6) 4/6
+POLA JASNE WYPEŁNIA WNIOSKODAWCA, POLA CIEMNE WYPEŁNIA WŁAŚCIWY ORGAN. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+ORD-OG(6)
+5/6
+POLA JASNE WYPEŁNIA WNIOSKODAWCA, POLA CIEMNE WYPEŁNIA WŁAŚCIWY ORGAN. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+G. Informacja o załącznikach ORD-OG/A
+Należy podać liczbę dołączonych załączników ORD-OG/A.
+75. Do wniosku dołączono załączniki (należy podać liczbę dołączonych załączników ORD-OG/A)
+└────┴────┘
+H. Podpis wnioskodawcy lub osoby upoważnionej12)
+76. Imię i nazwisko wnioskodawcy lub osoby upoważnionej (osób upoważnionych)
+78. Data wypełnienia wniosku (dzień - miesiąc - rok)
+77. Podpis wnioskodawcy lub osoby upoważnionej (osób upoważnionych)
+79. Inne informacje, w tym ułatwiające kontakt z wnioskodawcą (nr telefonu lub adres e-mail)13)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+Objaśnienia
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+8)
+9)
+10)
+11)
+12)
+13)
+Poz. 1 nie wypełnia się w przypadku, gdy wnioskodawcą jest nierezydent nieposiadający identyfikatora podatkowego (NIP / numer PESEL).
+Poz. 7–10 wypełnia się w przypadku, gdy wnioskodawcą jest nierezydent nieposiadający identyfikatora podatkowego (NIP / numer PESEL).
+Poz. 8 nie wypełnia się w przypadku podania numeru i serii dokumentu stwierdzającego tożsamość w poz. 7.
+Nie wypełnia się w przypadku, gdy wnioskodawca nie posiada numeru KRS, numeru RFR ani nie jest wpisany w innym rejestrze publicznym, z którego wynikałby
+sposób reprezentowania wnioskodawcy.
+W przypadku gdy wnioskodawca ustanowił w sprawie pełnomocnika szczególnego (pełnomocników szczególnych), wymagane jest dostarczenie organowi
+oryginału lub notarialnie poświadczonego lub uwierzytelnionego przez adwokata, radcę prawnego lub doradcę podatkowego odpisu pełnomocnictwa
+szczególnego (pełnomocnictw szczególnych) spełniającego wymogi określone w dziale IV w rozdziale 3a Ordynacji podatkowej.
+W przypadku ustanowienia pełnomocnika do doręczeń zgodnie z art. 138f § 1 Ordynacji podatkowej, wymagane jest dostarczenie organowi oryginału lub
+notarialnie poświadczonego lub uwierzytelnionego przez adwokata, radcę prawnego lub doradcę podatkowego odpisu pełnomocnictwa do doręczeń
+spełniającego wymogi określone w dziale IV w rozdziale 3a Ordynacji podatkowej.
+Poz. 34 nie wypełnia się w przypadku, gdy pełnomocnikiem do doręczeń lub przedstawicielem wnioskodawcy jest nierezydent nieposiadający identyfikatora
+podatkowego (NIP / numer PESEL).
+Poz. 35–38 wypełnia się w przypadku, gdy pełnomocnikiem do doręczeń lub przedstawicielem wnioskodawcy jest nierezydent nieposiadający identyfikatora
+podatkowego (NIP / numer PESEL).
+Poz. 36 nie wypełnia się w przypadku podania numeru i serii dokumentu stwierdzającego tożsamość w poz. 35.
+Wypełnienie poz. 48 nie jest obowiązkowe.
+Poz. 52 wypełnia się w przypadku rachunku zagranicznego.
+Przez osobę upoważnioną rozumie się osobę pełnomocnika, przedstawiciela lub inną osobę umocowaną do reprezentowania wnioskodawcy.
+Wypełnienie poz. 79 nie jest obowiązkowe.
+ORD-OG(6) 6/6

@@ -1,0 +1,118 @@
+POLA JASNE WYPEŁNIA OBOWIĄZANY, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY. WYPEŁNIĆ NA MASZYNIE, KOMPUTEROWO LUB RĘCZNIE, DUŻYMI,
+DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.portalpodatkowy.mf.gov.pl
+POLTAX
+3. Status
+2. Nr dokumentu
+1. Identyfikator podatkowy NIP obowiązanego
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+ORD-U
+INFORMACJA O UMOWACH ZAWARTYCH Z NIEREZYDENTAMI
+za okres
+4. Od (dzień - miesiąc - rok)
+5. Do (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+Podstawa prawna:
+Art. 82 § 1 pkt 2 ustawy z dnia 29 sierpnia 1997 r. - Ordynacja podatkowa (Dz. U. z 2015 r. poz. 613, z późn. zm.).
+Składający:
+Podmiot obowiązany do sporządzenia i przekazania informacji.
+Miejsce składania:
+Urząd skarbowy 1) właściwy ze względu na siedzibę (miejsce zamieszkania) podmiotu obowiązanego.
+A. MIEJSCE I CEL SKŁADANIA INFORMACJI
+6. Urząd skarbowy właściwy ze względu na siedzibę (miejsce zamieszkania) podmiotu obowiązanego
+7. Cel złożenia formularza (zaznaczyć właściwy kwadrat):
+1. złożenie po raz pierwszy informacji za dany okres
+2. korekta informacji za dany okres
+B. DANE OBOWIĄZANEGO
+* - dotyczy obowiązanego niebędącego osobą fizyczną
+** - dotyczy obowiązanego będącego osobą fizyczną
+B.1. DANE IDENTYFIKACYJNE
+8. Rodzaj obowiązanego (zaznaczyć właściwy kwadrat):
+1. obowiązany niebędący osobą fizyczną
+2. osoba fizyczna
+9. Nazwa pełna */ Nazwisko **
+10. Nazwa skrócona */ Pierwsze imię **
+11. Data urodzenia ** ( dzień-miesiąc-rok)
+12. REGON *
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+B.2. ADRES SIEDZIBY * / ADRES ZAMIESZKANIA **
+13. Kraj
+14. Województwo
+16. Gmina
+15. Powiat
+17. Ulica
+20. Miejscowość
+18. Nr domu
+21. Kod pocztowy
+19. Nr lokalu
+22. Poczta
+C. DANE NIEREZYDENTA (STRONY UMOWY)
+* - dotyczy nierezydenta (strony umowy) niebędącego osobą fizyczną
+** - dotyczy nierezydenta (strony umowy) będącego osobą fizyczną
+C.1. DANE IDENTYFIKACYJNE
+23. Rodzaj nierezydenta (strony umowy) (zaznaczyć właściwy kwadrat):
+1. nierezydent (strona umowy) niebędący osobą fizyczną
+2. osoba fizyczna
+24. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić) (należy wpisać identyfikator podatkowy, jeżeli nierezydent (strona umowy) go posiada)
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+25. Nazwa pełna * / Nazwisko **
+26. Nazwa skrócona * / Pierwsze imię **
+27. Data urodzenia ** ( dzień-miesiąc-rok)
+28. Miejscowość urodzenia ** 2)
+29. Kraj urodzenia ** 2)
+31. Numer identyfikacyjny
+32. Kraj wydania numeru identyfikacyjnego
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+30. Kod kraju urodzenia ** 2)
+└────┴────┘
+33. Kod kraju wydania numeru
+identyfikacyjnego
+└────┴────┘
+34. Numer paszportu lub innego dokumentu stwierdzającego tożsamość ** 2)
+35. Rodzaj dokumentu (podać rodzaj dokumentu
+wymienionego w poz. 34) ** 2)
+36. Kraj wydania dokumentu wymienionego w poz. 34 ** 2)
+37. Kod kraju wydania dokumentu
+wymienionego w poz. 34 ** 2)
+└────┴────┘
+ORD-U(5)
+1/2
+POLTAX
+POLA JASNE WYPEŁNIA OBOWIĄZANY, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY. WYPEŁNIĆ NA MASZYNIE, KOMPUTEROWO LUB RĘCZNIE, DUŻYMI,
+DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.portalpodatkowy.mf.gov.pl
+C.2. ADRES SIEDZIBY * / ADRES ZAMIESZKANIA **
+38. Kraj
+39. Miejscowość
+40. Kod pocztowy
+41. Ulica
+42. Nr domu
+43. Nr lokalu
+C.3. DANE O ZAWARTYCH UMOWACH
+Wartość
+przedmiotu umów
+Ogółem
+44.
+(zawartych w roku podatkowym)
+- w tym dotyczących usług niematerialnych
+(wypełniają tylko osoby prawne oraz jednostki organizacyjne niemające osobowości
+prawnej)
+45.
+zł
+D. PODPIS OSOBY ODPOWIEDZIALNEJ ZA PODANIE DANYCH/PEŁNOMOCNIKA
+46. Imię
+47. Nazwisko
+48. Data wypełnienia informacji (dzień - miesiąc - rok)
+49. Podpis osoby odpowiedzialnej za podanie danych / pełnomocnika
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+E. ADNOTACJE ORGANU PODATKOWEGO
+50. Uwagi organu podatkowego
+51. Identyfikator przyjmującego formularz
+52. Podpis przyjmującego formularz
+1) Ilekroć jest mowa o urzędzie skarbowym, oznacza to urząd skarbowy, przy pomocy którego właściwy dla sporządzającego i przekazującego
+informację naczelnik urzędu skarbowego wykonuje swoje zadania.
+2) Pozycji nie wypełnia się w przypadku podania w poz. 24 identyfikatora podatkowego.
+ORD-U(5)
+2/2
+zł

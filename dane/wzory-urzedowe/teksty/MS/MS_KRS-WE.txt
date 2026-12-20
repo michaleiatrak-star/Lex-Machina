@@ -1,0 +1,146 @@
+KRS-WE
+
+WSPÓLNICY
+SPÓŁKI Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ
+PODLEGAJĄCY WPISOWI DO REJESTRU
+
+CORS
+Centrum Ogólnopolskich Rejestrów Sądowych
+
+Krajowy Rejestr
+Sądowy
+
+Załącznik do wniosku o rejestrację podmiotu
+w rejestrze przedsiębiorców
+
+DANE PODMIOTU (zgodne z podanymi we wniosku)
+Nazwa / firma
+
+Jeśli wspólników podlegających wpisowi do rejestru jest więcej niż trzech, informacje o pozostałych należy wpisać na kolejnych egzemplarzach
+załącznika „Wspólnicy spółki z ograniczoną odpowiedzialnością podlegający wpisowi do rejestru”.
+
+Część I
+I.1
+
+DANE WSPÓLNIKA
+1. Czy wspólnik jest osobą fizyczną?
+Jeśli zaznaczono odpowiedź „TAK”, pola o numerach 7 i 8 należy przekreślić.
+
+2. Nazwa / firma / nazwisko lub pierwszy człon nazwiska
+złożonego
+
+3. Drugi człon nazwiska złożonego
+
+4. Pierwsze imię
+
+5. Drugie imię
+
+ TAK
+
+ NIE
+
+6. Numer PESEL
+
+7. Numer KRS
+
+8. Numer identyfikacyjny REGON
+
+Informacja o posiadanych przez wspólnika udziałach
+9. Liczba i łączna wartość udziałów
+
+10. Czy wspólnik posiada całość udziałów?
+
+I.2
+
+ TAK
+
+
+
+ TAK
+
+ NIE
+
+NIE
+
+DANE WSPÓLNIKA
+1. Czy wspólnik jest osobą fizyczną?
+Jeśli zaznaczono odpowiedź „TAK”, pola o numerach 7 i 8 należy przekreślić.
+
+2. Nazwa / firma / nazwisko lub pierwszy człon nazwiska
+złożonego
+
+3. Drugi człon nazwiska złożonego
+
+4. Pierwsze imię
+
+5. Drugie imię
+
+6. Numer PESEL
+
+7. Numer KRS
+
+8. Numer identyfikacyjny REGON
+
+KRS-WE
+
+1/2
+
+Informacja o posiadanych przez wspólnika udziałach
+9. Liczba i łączna wartość udziałów
+
+10. Czy wspólnik posiada całość udziałów?
+
+I.3
+
+
+
+TAK
+
+
+
+NIE
+
+DANE WSPÓLNIKA
+1. Czy wspólnik jest osobą fizyczną?
+Jeśli zaznaczono odpowiedź „TAK”, pola o numerach 7 i 8 należy przekreślić.
+
+2. Nazwa / firma / nazwisko lub pierwszy człon nazwiska
+złożonego
+
+3. Drugi człon nazwiska złożonego
+
+4. Pierwsze imię
+
+5. Drugie imię
+
+ TAK
+
+ NIE
+
+6. Numer PESEL
+
+7. Numer KRS
+
+8. Numer identyfikacyjny REGON
+
+Informacja o posiadanych przez wspólnika udziałach
+9. Liczba i łączna wartość udziałów
+
+10. Czy wspólnik posiada całość udziałów?
+
+
+
+TAK
+
+
+
+Część II
+II.1
+
+PODPISY OSÓB SKŁADAJĄCYCH WNIOSEK
+
+KRS-WE
+
+2/2
+
+NIE

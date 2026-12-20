@@ -1,0 +1,280 @@
+1. Identyfikator podatkowy NIP/numer PESEL(niepotrzebne skreślić) podatnika
+AKC−4/E
+PODATEK AKCYZOWY OD SAMOCHODÓW OSOBOWYCH
+za
+2. Miesiąc
+3. Rok
+Załącznik do deklaracji AKC-4.
+A. DANE IDENTYFIKACYJNE PODATNIKA
+1)
+dotyczy podatników niebędących osobami fizycznymi
+2)
+dotyczy podatników będących osobami fizycznymi
+4. Rodzaj podatnika (zaznaczyć właściwy kwadrat):
+❑ 1. podatnik niebędący osobą fizyczną
+❑ 2. osoba fizyczna
+5. Nazwa pełna1) / Nazwisko, pierwsze imię2)
+B. WYSOKOŚĆ PODATKU AKCYZOWEGO
+Razem obliczony podatek
+Kwota z poz. 153.
+6.
+Zwolnienia
+Suma kwot z poz. 8, 9 i 10.
+7.
+zł
+zł
+zwolnienie od podatku akcyzowego
+na podstawie art. 109a ust. 1 ustawy
+samochodów
+zwolnienie od podatku akcyzowego
+na podstawie art. 163a ust. 1 ustawy
+samochodów
+osobowych
+8.
+zł
+osobowych
+pozostałe zwolnienia od podatku akcyzowego samochodów osobowych
+9.
+zł
+10.
+zł
+Obniżenia
+11.
+zł
+Razem zwolnienia i obniżenia
+Suma kwot z poz. 7 i 11 nie może przekroczyć kwoty z poz. 6.
+Ogółem podatek
+Od kwoty z poz. 6 należy odjąć kwotę z poz. 12.
+12.
+zł
+13.
+zł
+AKC-4/E(9)
+1/2
+C. OBLICZENIE WYSOKOŚCI PODATKU AKCYZOWEGO OD SAMOCHODÓW OSOBOWYCH
+Lp.
+Nazwa grupy wyrobów, dla których
+ustalono odrębne stawki podatku
+a
+Ośmiocyfrowy kod CN
+b
+14.
+Liczba samochodów objętych
+podatkiem akcyzowym
+c
+15.
+Podstawa opodatkowania
+d
+16.
+Stawka podatku
+e
+f
+17.
+18.
+22.
+23.
+24.
+25.
+29.
+30.
+31.
+32.
+36.
+37.
+38.
+39.
+40.
+46.
+47.
+zł
+42.
+43.
+44.
+45.
+zł
+49.
+50.
+51.
+52.
+53.
+57.
+58.
+59.
+60.
+64.
+65.
+66.
+67.
+71.
+72.
+73.
+74.
+78.
+79.
+80.
+81.
+85.
+86.
+87.
+88.
+92.
+93.
+94.
+95.
+96.
+102.
+103.
+zł
+98.
+99.
+100.
+101.
+zł
+105.
+106.
+107.
+108.
+109.
+113.
+114.
+115.
+116.
+120.
+121.
+122.
+123.
+127.
+128.
+129.
+130.
+134.
+135.
+136.
+141.
+142.
+137.
+143.
+147.
+151.
+2/2
+zł
+55.
+❑ tak / ❑ nie
+zł
+62.
+❑ tak / ❑ nie
+zł
+69.
+❑ tak / ❑ nie
+zł
+76.
+❑ tak / ❑ nie
+zł
+83.
+❑ tak / ❑ nie
+zł
+90.
+❑ tak / ❑ nie
+zł
+97.
+❑ tak / ❑ nie
+zł
+104.
+❑ tak / ❑ nie
+zł
+111.
+❑ tak / ❑ nie
+zł
+118.
+❑ tak / ❑ nie
+zł
+125.
+❑ tak / ❑ nie
+132.
+❑ tak / ❑ nie
+139.
+❑ tak / ❑ nie
+146.
+❑ tak / ❑ nie
+150.
+zł
+153.
+zł
+AKC-4/E(9)
+❑ tak / ❑ nie
+zł
+149.
+152.
+48.
+145.
+zł
+Razem
+zł
+zł
+144.
+148.
+❑ tak / ❑ nie
+138.
+zł
+Sprzedaż na eksport
+41.
+zł
+zł
+140.
+zł
+131.
+zł
+133.
+❑ tak / ❑ nie
+124.
+zł
+126.
+34.
+117.
+zł
+119.
+zł
+110.
+zł
+112.
+❑ tak / ❑ nie
+89.
+zł
+91.
+27.
+82.
+zł
+84.
+zł
+75.
+zł
+77.
+❑ tak / ❑ nie
+68.
+zł
+70.
+20.
+61.
+zł
+63.
+zł
+54.
+zł
+56.
+h
+33.
+zł
+35.
+g
+26.
+zł
+28.
+Zwolnienie od podatku
+akcyzowego
+(zaznaczyć właściwy
+kwadrat)
+19.
+zł
+21.
+Podatek akcyzowy
+zł

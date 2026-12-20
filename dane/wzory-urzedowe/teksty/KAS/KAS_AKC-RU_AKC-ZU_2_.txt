@@ -1,0 +1,382 @@
+=== plik: akc-ru-akc-zu-1.pdf ===
+POLA JASNE WYPEŁNIA PODMIOT, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY. WYPEŁNIAĆ NA MASZYNIE,
+KOMPUTEROWO LUB RĘCZNIE, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM
+Składanie w postaci elektronicznej: www.puesc.gov.pl
+1. Numer identyfikacji podatkowej (NIP)/numer PESEL/nazwa, seria i numer dokumentu stwierdzającego tożsamość
+(niepotrzebne skreślić)
+podmiotu1)
+2. Nr dokumentu
+3. Status
+AKC–RU/AKC–ZU2)
+ZGŁOSZENIE
+REJESTRACYJNE
+UPROSZCZONE
+W
+ZAKRESIE
+PODATKU
+AKCYZOWEGO/ZGŁOSZENIE O ZAPRZESTANIU WYKONYWANIA CZYNNOŚCI JAKO
+POŚREDNICZĄCY PODMIOT OLEJOWY LUB ZUŻYWAJĄCY PODMIOT OLEJOWY
+Podstawa prawna:
+Art. 16b ust. 1 i 9-11 z zastrzeżeniem art. 16c albo art. 19 ust. 4 i ust. 5 pkt 2 ustawy z dnia 6 grudnia 2008 r. o podatku
+akcyzowym (Dz. U. z 2022 r. poz. 143, z późn. zm.), zwanej dalej „ustawą”.
+Miejsce składania:
+W przypadkach:
+1) osób fizycznych – naczelnik urzędu skarbowego właściwy do wykonywania zadań w zakresie podatku akcyzowego ze
+względu na adres ich zamieszkania albo adres miejsca pobytu (art. 14 ust. 3b pkt 1 ustawy);
+2) osób prawnych oraz jednostek organizacyjnych niemających osobowości prawnej – naczelnik urzędu skarbowego
+właściwy do wykonywania zadań w zakresie podatku akcyzowego ze względu na adres ich siedziby (art. 14 ust. 3b pkt 2
+ustawy);
+3) niewymienionych w pkt 1 i 2 – Naczelnik Trzeciego Urzędu Skarbowego Warszawa-Śródmieście w Warszawie (art.
+14 ust. 10 ustawy).
+A.
+ORGAN I CEL ZŁOŻENIA ZGŁOSZENIA
+4.
+Naczelnik Urzędu Skarbowego
+5.
+Cel złożenia zgłoszenia (zaznaczyć właściwy kwadrat):
+1. rejestracja
+2. zmiana danych
+3. zaprzestanie wykonywania czynności jako pośredniczący
+podmiot olejowy lub zużywający podmiot olejowy
+4. zmiana danych w przypadku przedsiębiorstwa w spadku3)
+B.
+DANE PODMIOTU
+* - podmiot niebędący osobą fizyczną
+nieprowadząca działalności gospodarczej
+** - osoba fizyczna prowadząca działalność gospodarczą *** - osoba fizyczna
+**** - przedsiębiorstwo w spadku ***** - przedsiębiorca zagraniczny
+B. 1. DANE IDENTYFIKACYJNE
+6.
+Rodzaj podmiotu (zaznaczyć właściwy kwadrat):
+1. osoba fizyczna
+2. osoba prawna
+3. jednostka organizacyjna nieposiadająca osobowości prawnej
+4. przedsiębiorstwo w spadku
+7.
+Nazwa pełna*/ Nazwa pełna, nazwisko, pierwsze imię**/****/ Nazwisko, pierwsze imię***/ Nazwa pełna
+(należy podać również nazwę oddziału, jeżeli w poz. 10 zaznaczono kwadrat nr 1)*****
+8.
+Obywatelstwo*** (zaznaczyć właściwy kwadrat):
+osoba krajowa
+9.
+osoba z UE poza Polską
+osoba spoza UE
+Data śmierci przedsiębiorcy**** (dzień – miesiąc – rok):
+B. 2. STATUS PODMIOTU
+AKC-RU/AKC-ZU(2)
+1/4
+10. Status (zaznaczyć właściwy kwadrat/kwadraty):
+1. pośredniczący podmiot olejowy
+2. zużywający podmiot olejowy
+B. 3. ADRES SIEDZIBY*/*****4)/ ADRES ZAMIESZKANIA LUB MIEJSCA POBYTU**/***/****5)
+11. Kraj
+12. Województwo
+13. Powiat
+14. Gmina
+15. Ulica
+16. Nr domu
+17. Nr lokalu
+18. Miejscowość
+19. Kod pocztowy
+20. Poczta(pole nieobowiązkowe)
+21. Telefon(pole nieobowiązkowe)
+22. Faks(pole nieobowiązkowe)
+23. Adres e-mail(pole nieobowiązkowe)
+B. 4. ADRES SIEDZIBY ODDZIAŁU (należy wypełnić, jeżeli w poz. 10 zaznaczono kwadrat nr 1)*****
+24. Kraj
+25. Województwo
+26. Powiat
+27. Gmina
+28. Ulica
+29. Nr domu
+30. Nr lokalu
+31. Miejscowość
+32. Kod pocztowy
+33. Poczta(pole nieobowiązkowe)
+34. Telefon(pole nieobowiązkowe)
+35. Faks(pole nieobowiązkowe)
+36. Adres e-mail(pole nieobowiązkowe)
+B. 5. ADRES DO KORESPONDENCJI (jeżeli jest inny niż wskazany w części B.3 i B.4)
+37. Kraj
+38. Województwo
+39. Powiat
+40. Gmina
+41. Ulica
+42. Nr domu
+44. Miejscowość
+45. Kod pocztowy
+43. Nr lokalu
+46. Poczta(pole nieobowiązkowe)
+B. 6. DANE POŚREDNICZĄCEGO PODMIOTU OLEJOWEGO DOTYCZĄCE ADRESÓW
+MIEJSC WYKONYWANIA DZIAŁALNOŚCI ORAZ POSIADANEJ KONCESJI NA OBRÓT
+WYROBAMI AKCYZOWYMI, O KTÓRYCH MOWA W ART. 89 UST. 1 PKT 9, 10 I PKT 15
+LIT. A USTAWY (Poz. od 47 do 55 należy wypełnić, jeżeli w poz. 10 zaznaczono kwadrat nr 1 i adres miejsca
+wykonywania działalności jest inny niż wskazany w części B.3 i B.4. Jeżeli liczba miejsc wykonywania działalności nie
+pozwala na ich przedstawienie w zgłoszeniu AKC–RU, adresy tych miejsc należy przedstawić w załączniku/ach AKCRU/A)
+47. Województwo
+49. Gmina
+48. Powiat
+50. Ulica
+53. Miejscowość
+54. Kod pocztowy
+56. Numer posiadanej koncesji
+AKC-RU/AKC-ZU(2)
+51. Nr domu
+2/4
+52. Nr lokalu
+55. Poczta(pole nieobowiązkowe)
+B. 7. DANE ZUŻYWAJĄCEGO PODMIOTU OLEJOWEGO DOTYCZĄCE LICZBY, RODZAJU,
+TYPU ORAZ MOCY POSIADANYCH URZĄDZEŃ GRZEWCZYCH, MIEJSC, W TYM
+ADRESÓW I DANYCH GEOLOKALIZACYJNYCH, GDZIE ZNAJDUJĄ SIĘ URZĄDZENIA
+GRZEWCZE STACJONARNE, ORAZ PRZEWIDYWANEJ ILOŚCI ZUŻYWANYCH PRZEZ
+KAŻDE URZĄDZENIE GRZEWCZE W ROKU KALENDARZOWYM WYROBÓW
+AKCYZOWYCH, O KTÓRYCH MOWA W ART. 89 UST. 1 PKT 9, 10 I PKT 15 LIT. A
+USTAWY
+(Należy wypełnić, jeżeli w poz. 10 zaznaczono kwadrat nr 2. Jeżeli zużywający podmiot olejowy posiada więcej niż jedno
+urządzenie grzewcze, urządzenia te należy przedstawić w załączniku/ach AKC-RU/A)
+57. Liczba urządzeń grzewczych
+58. Urządzenie grzewcze (zaznaczyć właściwy kwadrat):
+1. stacjonarne
+59. Rodzaj (producent)
+2. niestacjonarne
+60. Typ (model)
+61. Moc (w kW)
+62. Przewidywana ilość zużywanych w roku kalendarzowym przez urządzenie grzewcze wyrobów (w litrach dla
+oleju opałowego o gęstości niższej niż 890 kg/m3 – olej opałowy lekki albo w kilogramach dla oleju opałowego o
+gęstości równej lub wyższej niż 890 kg/m3 – olej opałowy ciężki)
+1. w litrach
+2. w kilogramach
+63. Województwo
+Miejsce, w tym adres i dane
+geolokalizacyjne, gdzie znajduje
+się urządzenie grzewcze
+(wypełnia się tylko w przypadku
+urządzeń grzewczych
+stacjonarnych)
+64. Powiat
+65. Gmina
+66. Ulica
+67. Nr domu
+69. Miejscowość
+70. Kod
+pocztowy
+71. Poczta(pole nieobowiązkowe)
+72. Współrzędne geograficzne
+(szerokość)
+C.
+68. Nr lokalu
+73. Współrzędne geograficzne
+(długość)
+DANE O ZAŁĄCZNIKACH
+74. Liczba załączników AKC-RU/A
+D.
+DANE O ZAPRZESTANIU WYKONYWANIA CZYNNOŚCI JAKO POŚREDNICZĄCY
+PODMIOT OLEJOWY LUB ZUŻYWAJĄCY PODMIOT OLEJOWY
+75. Data zaprzestania wykonywania czynności6) (dzień – miesiąc – rok):
+76. Przyczyna zaprzestania wykonywania czynności (zaznaczyć właściwy kwadrat):
+1. likwidacja
+2. upadłość
+3. śmierć podmiotu
+4. inna
+77. Wyjaśnienie przyczyny zaprzestania wykonywania czynności (wypełnia się tylko w przypadku zaznaczenia w
+poz. 76 kwadratu nr 4):
+AKC-RU/AKC-ZU(2)
+3/4
+E.
+F.
+PODPIS PODMIOTU LUB OSOBY REPREZENTUJĄCEJ PODMIOT
+78. Imię
+79. Nazwisko
+80. Data wypełnienia
+(dzień – miesiąc – rok):
+81. Podpis podmiotu lub osoby reprezentującej podmiot7)
+ADNOTACJE NACZELNIKA URZĘDU SKARBOWEGO
+Część ta nie jest wypełniana w przypadku otrzymania przez urząd skarbowy dokumentu w postaci elektronicznej.
+82. Uwagi naczelnika urzędu
+83. Identyfikator przyjmującego formularz
+84. Podpis przyjmującego formularz
+Objaśnienia
+Jeżeli zgłoszenie jest składane przez osobę fizyczną nieprowadzącą działalności gospodarczej, należy wpisać numer PESEL, a w przypadku
+gdy numer PESEL nie został nadany należy wpisać nazwę, serię i numer dokumentu stwierdzającego tożsamość osoby fizycznej. W
+pozostałych przypadkach należy wpisać numer identyfikacji podatkowej (NIP).
+2)
+Jeżeli zgłoszenie jest składane w związku z zaprzestaniem wykonywania czynności, o których mowa w art. 16b ust. 1 ustawy, należy skreślić
+wyrazy „AKC–RU” oraz w poz. 5 zaznaczyć kwadrat nr 3. W tym przypadku nie wypełnia się części B.6, B.7 oraz C. W pozostałych
+przypadkach należy skreślić wyrazy „AKC–ZU”. W tym przypadku nie wypełnia się części D.
+3)
+Kwadrat zaznacza: zarządca sukcesyjny w przypadku gdy zarząd sukcesyjny został ustanowiony z chwilą śmierci przedsiębiorcy albo w
+przypadku gdy zarząd sukcesyjny nie został ustanowiony z chwilą śmierci przedsiębiorcy, osoba, o której mowa w art. 14 ustawy z dnia 5
+lipca 2018 r. o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej i innych ułatwieniach związanych z sukcesją przedsiębiorstw (Dz.
+U. z 2021 r. poz. 170), dokonująca czynności, o których mowa w art. 13 tej ustawy.
+4)
+W przypadku przedsiębiorcy zagranicznego nie wypełnia się pól 12, 13 i 14.
+5)
+W przypadku przedsiębiorstwa w spadku podaje się ostatni adres zamieszkania zmarłego przedsiębiorcy.
+6)
+W przypadku przedsiębiorstwa w spadku za dzień zaprzestania wykonywania czynności uważa się dzień wygaśnięcia zarządu sukcesyjnego
+albo wygaśnięcia uprawnienia do powołania zarządcy sukcesyjnego, jeżeli zarząd sukcesyjny nie został ustanowiony.
+7)
+W przypadku przedsiębiorstwa w spadku podpis składa zarządca sukcesyjny albo osoba, o której mowa w art. 14 ustawy z dnia 5 lipca 2018 r.
+o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej i innych ułatwieniach związanych z sukcesją przedsiębiorstw, dokonująca
+czynności, o których mowa w art. 13 tej ustawy.
+1)
+Pouczenie
+Za podanie danych niezgodnych ze stanem rzeczywistym grozi odpowiedzialność przewidziana w Kodeksie karnym skarbowym.
+AKC-RU/AKC-ZU(2)
+4/4
+
+=== plik: akc-ru-akc-zu-1.docx ===
+pola jasne wypełnia podmiot, pola ciemne wypełnia urząd skarbowy. wypełniać na maszynie, komputerowo lub ręcznie, drukowanymi literami, czarnym lub niebieskim kolorem
+Składanie w postaci elektronicznej: www.puesc.gov.pl
+1. Numer identyfikacji podatkowej (NIP)/numer PESEL/nazwa, seria i numer dokumentu stwierdzającego tożsamość (niepotrzebne skreślić) podmiotu1)
+2. Nr dokumentu
+3. Status
+AKC–RU/AKC–ZU2)
+zgłoszenie rejestracyjne uproszczone w zakresie podatku akcyzowego/ZGŁOSZENIE O zaprzestaniu wykonywania czynności jako pośredniczący podmiot olejowy lub zużywający podmiot olejowy
+Podstawa prawna:
+Miejsce składania:
+Art. 16b ust. 1 i 9-11 z zastrzeżeniem art. 16c albo art. 19 ust. 4 i ust. 5 pkt 2 ustawy z dnia 6 grudnia 2008 r. o podatku akcyzowym (Dz. U. z 2022 r. poz. 143, z późn. zm.), zwanej dalej „ustawą”.
+W przypadkach:
+1) osób fizycznych – naczelnik urzędu skarbowego właściwy do wykonywania zadań w zakresie podatku akcyzowego ze względu na adres ich zamieszkania albo adres miejsca pobytu (art. 14 ust. 3b pkt 1 ustawy);
+2) osób prawnych oraz jednostek organizacyjnych niemających osobowości prawnej – naczelnik urzędu skarbowego właściwy do wykonywania zadań w zakresie podatku akcyzowego ze względu na adres ich siedziby (art. 14 ust. 3b pkt 2 ustawy);
+3) niewymienionych w pkt 1 i 2 – Naczelnik Trzeciego Urzędu Skarbowego Warszawa-Śródmieście w Warszawie (art. 14 ust. 10 ustawy).
+A.
+organ i cel złożenia zgłoszenia
+Naczelnik Urzędu Skarbowego
+26358852835690014100032688810023718628232600Cel złożenia zgłoszenia (zaznaczyć właściwy kwadrat):
+              1. rejestracja                          2. zmiana danych                   3. zaprzestanie wykonywania czynności jako pośredniczący podmiot olejowy lub zużywający podmiot olejowy
+22860012382500
+       4. zmiana danych w przypadku przedsiębiorstwa w spadku3)
+B.
+dane podmiotu
+* - podmiot niebędący osobą fizyczną      ** - osoba fizyczna prowadząca działalność gospodarczą      *** - osoba fizyczna nieprowadząca działalności gospodarczej      **** - przedsiębiorstwo w spadku      ***** - przedsiębiorca zagraniczny
+B. 1.
+dane identyfikacyjne
+7374318130700226330817907000112957017473300Rodzaj podmiotu (zaznaczyć właściwy kwadrat):
+1. osoba fizyczna               2.  osoba prawna                3. jednostka organizacyjna nieposiadająca osobowości prawnej
+7693752895500
+4. przedsiębiorstwo w spadku
+Nazwa pełna*/ Nazwa pełna, nazwisko, pierwsze imię**/****/ Nazwisko, pierwsze imię***/ Nazwa pełna (należy podać również nazwę oddziału, jeżeli w poz. 10 zaznaczono kwadrat nr 1)*****
+Obywatelstwo*** (zaznaczyć właściwy kwadrat):
+40519355762400223188358401008598665825900                            osoba krajowa                         osoba z UE poza Polską                         osoba spoza UE
+Data śmierci przedsiębiorcy**** (dzień – miesiąc – rok):
+4561154391973003978275393700003403600114300003636645-5715004208145-5715005234153274930004779645-5715005008245-5715005465445-5715004551045-5715004436745-5715003979545-5715003865245-5715003408045-571500
+B. 2.
+status podmiotu
+Status (zaznaczyć właściwy kwadrat/kwadraty):
+29375101206320069850011174100
+                                  1. pośredniczący podmiot olejowy                          2. zużywający podmiot olejowy
+B. 3.
+adres siedziby*/*****4)/ adres zamieszkania lub miejsca pobytu**/***/****5)
+Kraj
+Województwo
+Powiat
+Gmina
+Ulica
+Nr domu
+Nr lokalu
+Miejscowość
+Kod pocztowy
+Poczta(pole nieobowiązkowe)
+Telefon(pole nieobowiązkowe)
+Faks(pole nieobowiązkowe)
+Adres e-mail(pole nieobowiązkowe)
+B. 4.  adres siedziby oddziału (należy wypełnić, jeżeli w poz. 10 zaznaczono kwadrat nr 1)*****
+Kraj
+Województwo
+Powiat
+Gmina
+Ulica
+Nr domu
+Nr lokalu
+Miejscowość
+Kod pocztowy
+Poczta(pole nieobowiązkowe)
+Telefon(pole nieobowiązkowe)
+Faks(pole nieobowiązkowe)
+Adres e-mail(pole nieobowiązkowe)
+B. 5.
+adres do korespondencji (jeżeli jest inny niż wskazany w części B.3 i B.4)
+Kraj
+Województwo
+Powiat
+Gmina
+Ulica
+Nr domu
+Nr lokalu
+Miejscowość
+Kod pocztowy
+Poczta(pole nieobowiązkowe)
+B. 6.
+dane pośredniczącego podmiotu olejowego dotyczące adresów miejsc wykonywania działalności oraz posiadanej koncesji na obrót wyrobami akcyzowymi, o których mowa w art. 89 ust. 1 pkt 9, 10 i pkt 15 lit. a ustawy (Poz. od 47 do 55 należy wypełnić, jeżeli w poz. 10 zaznaczono kwadrat nr 1 i adres miejsca wykonywania działalności jest inny niż wskazany w części B.3 i B.4. Jeżeli liczba miejsc wykonywania działalności nie pozwala na ich przedstawienie w zgłoszeniu AKC–RU, adresy tych miejsc należy przedstawić w załączniku/ach AKC-RU/A)
+Województwo
+Powiat
+Gmina
+Ulica
+Nr domu
+Nr lokalu
+Miejscowość
+Kod pocztowy
+Poczta(pole nieobowiązkowe)
+Numer posiadanej koncesji
+B. 7.
+dane zużywającego podmiotu olejowego dotyczące liczby, rodzaju, typu oraz mocy posiadanych urządzeń grzewczych, miejsc, w tym adresów i danych geolokalizacyjnych, gdzie znajdują się urządzenia grzewcze stacjonarne, oraz przewidywanej ilości zużywanych przez każde urządzenie grzewcze w roku kalendarzowym wyrobów akcyzowych, o których mowa w art. 89 ust. 1 pkt 9, 10 i pkt 15 lit. a ustawy
+(Należy wypełnić, jeżeli w poz. 10 zaznaczono kwadrat nr 2. Jeżeli zużywający podmiot olejowy posiada więcej niż jedno urządzenie grzewcze, urządzenia te należy przedstawić w załączniku/ach AKC-RU/A)
+2502535686900032078426822400250567218141100Liczba urządzeń grzewczych2966441609090027396696090900
+Urządzenie grzewcze (zaznaczyć właściwy kwadrat):
+298640513970007677151270000                        1. stacjonarne                                                       2. niestacjonarne
+Rodzaj (producent)
+Typ (model)
+Moc (w kW)
+Przewidywana ilość zużywanych w roku kalendarzowym przez urządzenie grzewcze wyrobów (w litrach dla oleju opałowego o gęstości niższej niż 890 kg/m3 – olej opałowy lekki albo w kilogramach dla oleju opałowego o gęstości równej lub wyższej niż 890 kg/m3 – olej opałowy ciężki)
+30370853187600252031554038500360045054038500
+30162565341500        54356053276500            78486053276500                126746053276500102616053276500               150876053276500      175006053276500   199136053276500    223202553276500                     1. w litrach                    2. w kilogramach
+Miejsce, w tym adres i dane geolokalizacyjne, gdzie znajduje się urządzenie grzewcze (wypełnia się tylko w przypadku urządzeń grzewczych stacjonarnych)
+Województwo
+Powiat
+Gmina
+Ulica
+Nr domu
+Nr lokalu
+Miejscowość
+Kod pocztowy
+Poczta(pole nieobowiązkowe)
+Współrzędne geograficzne (szerokość)
+Współrzędne geograficzne (długość)
+C.
+dane o załącznikach
+Liczba załączników AKC-RU/A
+251134268690002506980182245002968625628650027374856286500
+D.
+dane o zaprzestaniu wykonywania czynności jako pośredniczący podmiot olejowy lub zużywający podmiot olejowy
+Data zaprzestania wykonywania czynności6) (dzień – miesiąc – rok):
+3403600114300003978275541020003636645-5715004208145-5715005236845-5715004779645-5715005008245-5715005465445-5715004551045-5715004436745-5715003979545-5715003865245-5715003408045-571500455803011430000
+Przyczyna zaprzestania wykonywania czynności (zaznaczyć właściwy kwadrat):
+10033014052300135763013523700448564013908400272923013971800
+          1. likwidacja                          2. upadłość                              3. śmierć podmiotu                             4. inna
+Wyjaśnienie przyczyny zaprzestania wykonywania czynności (wypełnia się tylko w przypadku zaznaczenia w poz. 76 kwadratu nr 4):
+E.
+podpis podmiotu lub osoby reprezentującej podmiot
+Imię
+Nazwisko
+Data wypełnienia
+      (dzień – miesiąc – rok):
+3293736394300550545685800077914568580008934456858000112204568580001350645685800032194518288000893445182880001471930182880001464945685800016935456858000192214568580002150745685800023793456858000
+Podpis podmiotu lub osoby reprezentującej podmiot7)
+F.
+adnotacje naczelnika urzędu skarbowego
+Część ta nie jest wypełniana w przypadku otrzymania przez urząd skarbowy dokumentu w postaci elektronicznej.
+Uwagi naczelnika urzędu
+Identyfikator przyjmującego formularz
+Podpis przyjmującego formularz
+Objaśnienia
+1) Jeżeli zgłoszenie jest składane przez osobę fizyczną nieprowadzącą działalności gospodarczej, należy wpisać numer PESEL, a w przypadku gdy numer PESEL nie został nadany należy wpisać nazwę, serię i numer dokumentu stwierdzającego tożsamość osoby fizycznej. W pozostałych przypadkach należy wpisać numer identyfikacji podatkowej (NIP).
+2) Jeżeli zgłoszenie jest składane w związku z zaprzestaniem wykonywania czynności, o których mowa w art. 16b ust. 1 ustawy, należy skreślić wyrazy „AKC–RU” oraz w poz. 5 zaznaczyć kwadrat nr 3. W tym przypadku nie wypełnia się części B.6, B.7 oraz C. W pozostałych przypadkach należy skreślić wyrazy „AKC–ZU”. W tym przypadku nie wypełnia się części D.
+3) Kwadrat zaznacza: zarządca sukcesyjny w przypadku gdy zarząd sukcesyjny został ustanowiony z chwilą śmierci przedsiębiorcy albo w przypadku gdy zarząd sukcesyjny nie został ustanowiony z chwilą śmierci przedsiębiorcy, osoba, o której mowa w art. 14 ustawy z dnia 5 lipca 2018 r. o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej i innych ułatwieniach związanych z sukcesją przedsiębiorstw (Dz. U. z 2021 r. poz. 170), dokonująca czynności, o których mowa w art. 13 tej ustawy.
+4) W przypadku przedsiębiorcy zagranicznego nie wypełnia się pól 12, 13 i 14.
+5) W przypadku przedsiębiorstwa w spadku podaje się ostatni adres zamieszkania zmarłego przedsiębiorcy.
+6) W przypadku przedsiębiorstwa w spadku za dzień zaprzestania wykonywania czynności uważa się dzień wygaśnięcia zarządu sukcesyjnego albo wygaśnięcia uprawnienia do powołania zarządcy sukcesyjnego, jeżeli zarząd sukcesyjny nie został ustanowiony.
+7) W przypadku przedsiębiorstwa w spadku podpis składa zarządca sukcesyjny albo osoba, o której mowa w art. 14 ustawy z dnia 5 lipca 2018 r. o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej i innych ułatwieniach związanych z sukcesją przedsiębiorstw, dokonująca czynności, o których mowa w art. 13 tej ustawy.
+Pouczenie
+Za podanie danych niezgodnych ze stanem rzeczywistym grozi odpowiedzialność przewidziana w Kodeksie karnym skarbowym.
+

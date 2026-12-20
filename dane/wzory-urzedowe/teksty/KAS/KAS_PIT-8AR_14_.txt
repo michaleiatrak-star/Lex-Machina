@@ -1,0 +1,1957 @@
+POLA JASNE WYPEŁNIA PŁATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIAĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+POLTAX
+1. Identyfikator podatkowy NIP płatnika1)
+2. Nr dokumentu
+3. Status
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+PIT-8AR
+DEKLARACJA ROCZNA O ZRYCZAŁTOWANYM PODATKU DOCHODOWYM
+4. Rok
+za rok podatkowy
+└────┴────┴────┴────┘
+Podstawa prawna:
+Składający:
+Terminy składania:
+Art. 42 ust. 1a ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych, zwanej dalej „ustawą”.
+Płatnik zryczałtowanego podatku dochodowego od osób fizycznych.
+Do końca stycznia roku następującego po roku podatkowym. W przypadku zaprzestania działalności przez płatnika przed
+tym terminem – do dnia zaprzestania tej działalności2).
+Otrzymuje:
+Urząd skarbowy według miejsca zamieszkania płatnika, a jeżeli płatnik nie jest osobą fizyczną, według siedziby bądź
+miejsca prowadzenia działalności, gdy płatnik nie posiada siedziby3); w przypadku gdy płatnikiem jest przedsiębiorstwo
+w spadku – urząd skarbowy według ostatniego miejsca zamieszkania zmarłego przedsiębiorcy.
+A. MIEJSCE I CEL SKŁADANIA DEKLARACJI
+5. Urząd skarbowy, do którego jest adresowana deklaracja4)
+6. Cel złożenia formularza (zaznaczyć właściwy kwadrat):
+❑ 1. złożenie deklaracji
+❑ 2. korekta deklaracji
+7. Rodzaj korekty (zaznaczyć właściwy kwadrat):
+❑ 1. korekta deklaracji, o której mowa w art. 81 Ordynacji podatkowej ❑ 2. korekta deklaracji, o której mowa w art. 81b § 1a Ordynacji podatkowej
+5)
+6)
+B. DANE IDENTYFIKACYJNE PŁATNIKA
+* — dotyczy płatnika niebędącego osobą fizyczną
+** — dotyczy płatnika będącego osobą fizyczną
+8. Rodzaj składającego (zaznaczyć właściwy kwadrat):
+❑
+❑ 2. osoba fizyczna
+1. płatnik niebędący osobą fizyczną
+9. Nazwa pełna* / Nazwisko, pierwsze imię, data urodzenia7)**
+C. WYKAZ NALEŻNEGO ZRYCZAŁTOWANEGO PODATKU DOCHODOWEGO ZA
+POSZCZEGÓLNE MIESIĄCE ROKU PODATKOWEGO
+Rodzaj przychodu i obliczenie
+podatku
+1. Należności osób fizycznych,
+które nie mają na terytorium
+Rzeczypospolitej Polskiej
+miejsca zamieszkania,
+wymienione w art. 29 ustawy
+Należny podatek za poszczególne miesiące
+I
+II
+10.
+zł
+22.
+23.
+zł
+28.
+29.
+zł
+3. Świadczenia otrzymane przez
+emerytów, rencistów lub osoby
+pobierające nauczycielskie
+świadczenie kompensacyjne
+będących byłymi pracownikami
+(art. 30 ust. 1 pkt 4 ustawy)
+34.
+zł
+40.
+41.
+zł
+4. Świadczenia pieniężne
+otrzymane przez funkcjonariuszy
+służb mundurowych oraz
+żołnierzy, wymienione w art. 30
+ust. 1 pkt 4a ustawy
+46.
+zł
+52.
+53.
+zł
+zł
+zł
+X
+54.
+zł
+XII
+XI
+55.
+zł
+51.
+zł
+IX
+VI
+50.
+zł
+VIII
+zł
+V
+49.
+zł
+VII
+zł
+IV
+48.
+45.
+zł
+III
+47.
+44.
+zł
+II
+zł
+XII
+XI
+43.
+zł
+I
+zł
+X
+42.
+39.
+zł
+IX
+VI
+38.
+zł
+VIII
+zł
+V
+37.
+zł
+VII
+zł
+IV
+36.
+33.
+zł
+III
+35.
+32.
+zł
+II
+zł
+XII
+XI
+31.
+zł
+I
+zł
+X
+30.
+27.
+zł
+IX
+VI
+26.
+zł
+VIII
+zł
+V
+25.
+zł
+VII
+zł
+IV
+24.
+21.
+zł
+III
+zł
+XII
+20.
+zł
+II
+zł
+XI
+19.
+zł
+I
+15.
+zł
+X
+18.
+VI
+14.
+zł
+IX
+17.
+V
+13.
+zł
+VIII
+16.
+IV
+12.
+zł
+VII
+2. Wygrane w konkursach, grach
+i zakładach wzajemnych oraz
+nagrody związane ze sprzedażą
+premiową (art. 30 ust. 1 pkt 2
+ustawy)
+III
+11.
+56.
+zł
+57.
+zł
+PIT-8AR(14)
+zł
+1/6
+POLTAX
+POLA JASNE WYPEŁNIA PŁATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIAĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+5. Świadczenia otrzymane od
+banków, SKOK-ów lub instytucji
+finansowych, w związku
+z promocjami (art. 30 ust. 1
+pkt 4b ustawy)
+I
+II
+58.
+III
+59.
+zł
+zł
+6. Należności z tytułu, o którym
+mowa w art. 13 pkt 2 i 5–9
+ustawy, z umów zawartych z
+osobą niebędącą pracownikiem
+płatnika (art. 30 ust. 1 pkt 5a
+ustawy)
+70.
+71.
+zł
+7. Jednorazowe odszkodowania
+za skrócenie okresu
+wypowiedzenia, wypłacone
+żołnierzom zwalnianym z
+zawodowej służby wojskowej
+(art. 30 ust. 1 pkt 13 ustawy)
+82.
+88.
+94.
+zł
+100.
+zł
+9. Świadczenia z tytułu
+gromadzenia oszczędności na
+subkoncie ogólnoeuropejskiego
+indywidualnego produktu
+emerytalnego prowadzonym
+zgodnie z przepisami
+obowiązującymi na terytorium
+innego niż Rzeczpospolita
+Polska państwa członkowskiego
+Unii Europejskiej (art. 30 ust. 1
+pkt 14a ustawy)
+10. Odszkodowania przyznane na
+podstawie przepisów o zakazie
+konkurencji (art. 30 ust. 1 pkt 15
+ustawy)
+106.
+zł
+112.
+zł
+118.
+zł
+124.
+zł
+11. Odprawy lub odszkodowania
+z tytułu skrócenia okresu
+wypowiedzenia umowy o pracę
+lub umowy o świadczenie usług
+zarządzania (art. 30 ust. 1 pkt 16
+ustawy)
+130.
+zł
+136.
+zł
+12. Przychody otrzymane z fundacji
+rodzinnej przez osobę będącą
+w stosunku do fundatora osobą
+zaliczoną do I lub II grupy
+podatkowej w rozumieniu
+przepisów ustawy o podatku
+od spadków i darowizn (art. 30
+ust. 1 pkt 17 lit. a ustawy)
+13. Przychody otrzymane z fundacji
+rodzinnej przez beneficjenta
+lub fundatora w innych
+przypadkach niż wymienione
+w wierszu 12 (art. 30 ust. 1
+pkt 17 lit. b ustawy)
+142.
+zł
+148.
+zł
+154.
+zł
+160.
+zł
+14. Odsetki od pożyczek
+(z wyjątkiem gdy udzielanie
+pożyczek jest przedmiotem
+działalności gospodarczej),
+(art. 30a ust. 1 pkt 1 ustawy)
+166.
+zł
+gr
+173.
+zł
+2/6
+zł
+gr
+zł
+zł
+gr
+zł
+gr
+gr
+176.
+zł
+gr
+zł
+gr
+zł
+gr
+XII
+XI
+175.
+zł
+171.
+gr
+X
+174.
+VI
+170.
+gr
+IX
+zł
+V
+169.
+gr
+VIII
+172.
+PIT-8AR(14)
+zł
+VII
+zł
+IV
+168.
+165.
+zł
+III
+167.
+164.
+zł
+II
+zł
+XII
+XI
+163.
+zł
+I
+zł
+X
+162.
+159.
+zł
+IX
+161.
+VI
+158.
+zł
+VIII
+zł
+V
+157.
+zł
+VII
+zł
+IV
+156.
+153.
+zł
+III
+155.
+152.
+zł
+II
+zł
+XII
+XI
+151.
+zł
+I
+zł
+X
+150.
+147.
+zł
+IX
+149.
+VI
+146.
+zł
+VIII
+zł
+V
+145.
+zł
+VII
+zł
+IV
+144.
+141.
+zł
+III
+143.
+140.
+zł
+II
+zł
+XII
+XI
+139.
+zł
+I
+zł
+X
+138.
+135.
+zł
+IX
+137.
+VI
+134.
+zł
+VIII
+zł
+V
+133.
+zł
+VII
+zł
+IV
+132.
+129.
+zł
+III
+131.
+128.
+zł
+II
+zł
+XII
+XI
+127.
+zł
+I
+zł
+X
+126.
+123.
+zł
+IX
+125.
+VI
+122.
+zł
+VIII
+zł
+V
+121.
+zł
+VII
+zł
+IV
+120.
+117.
+zł
+III
+119.
+116.
+zł
+II
+zł
+XII
+XI
+115.
+zł
+I
+zł
+X
+114.
+111.
+zł
+IX
+113.
+VI
+110.
+zł
+VIII
+zł
+V
+109.
+zł
+VII
+zł
+IV
+108.
+105.
+zł
+III
+107.
+104.
+zł
+II
+zł
+XII
+XI
+103.
+zł
+I
+99.
+zł
+X
+102.
+zł
+VI
+zł
+IX
+101.
+zł
+98.
+zł
+VIII
+93.
+V
+97.
+zł
+VII
+92.
+IV
+96.
+zł
+XII
+zł
+III
+95.
+zł
+XI
+zł
+II
+87.
+zł
+91.
+zł
+I
+zł
+VI
+86.
+X
+90.
+zł
+8. Wypłaty z indywidualnego konta
+zabezpieczenia emerytalnego
+(art. 30 ust. 1 pkt 14 ustawy)
+zł
+V
+zł
+IX
+89.
+81.
+zł
+85.
+zł
+VIII
+zł
+XII
+80.
+IV
+84.
+zł
+VII
+zł
+XI
+79.
+III
+83.
+75.
+zł
+zł
+II
+zł
+VI
+74.
+X
+zł
+I
+zł
+V
+zł
+IX
+78.
+69.
+zł
+73.
+zł
+VIII
+77.
+68.
+IV
+72.
+zł
+VII
+76.
+67.
+III
+zł
+XII
+XI
+zł
+II
+zł
+X
+zł
+I
+63.
+zł
+IX
+66.
+VI
+62.
+zł
+VIII
+65.
+V
+61.
+zł
+VII
+64.
+IV
+60.
+177.
+zł
+gr
+POLTAX
+POLA JASNE WYPEŁNIA PŁATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIAĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+15. Odsetki i dyskonto od papierów
+wartościowych oraz dochód
+z wykupu przez emitenta
+obligacji (art. 30a ust. 1 pkt 2 i 2a
+ustawy)
+I
+II
+178.
+zł
+zł
+190.
+191.
+zł
+zł
+zł
+214.
+215.
+zł
+zł
+VII
+220.
+221.
+zł
+zł
+I
+226.
+232.
+238.
+244.
+zł
+250.
+256.
+262.
+263.
+zł
+268.
+269.
+zł
+23. Kwoty jednorazowo wypłacane
+przez otwarty fundusz
+emerytalny, w związku
+ze śmiercią współmałżonka
+(art. 30a ust. 1 pkt 9 ustawy)
+274.
+zł
+280.
+281.
+zł
+24. Kwoty jednorazowo wypłacane
+przez ZUS, w związku
+ze śmiercią współmałżonka
+(art. 30a ust. 1 pkt 9a ustawy)
+286.
+zł
+292.
+293.
+zł
+zł
+zł
+X
+294.
+zł
+XII
+XI
+295.
+zł
+291.
+zł
+IX
+VI
+290.
+zł
+VIII
+zł
+V
+289.
+zł
+VII
+zł
+IV
+288.
+285.
+zł
+III
+287.
+284.
+zł
+II
+zł
+XII
+XI
+283.
+zł
+I
+zł
+X
+282.
+279.
+zł
+IX
+VI
+278.
+zł
+VIII
+zł
+V
+277.
+zł
+VII
+zł
+IV
+276.
+273.
+zł
+III
+275.
+272.
+zł
+II
+zł
+XII
+XI
+271.
+zł
+I
+zł
+X
+270.
+267.
+zł
+IX
+VI
+266.
+zł
+VIII
+zł
+V
+265.
+zł
+VII
+zł
+IV
+264.
+261.
+zł
+III
+zł
+XII
+260.
+zł
+II
+zł
+XI
+259.
+zł
+I
+zł
+VI
+255.
+zł
+X
+258.
+zł
+22. Przychody z tytułu zbycia prawa
+poboru akcji (art. 30a ust. 1 pkt 8
+ustawy)
+zł
+254.
+zł
+IX
+257.
+249.
+V
+253.
+zł
+VIII
+zł
+XII
+248.
+IV
+252.
+zł
+VII
+zł
+XI
+zł
+III
+251.
+243.
+zł
+zł
+II
+zł
+VI
+242.
+247.
+zł
+I
+zł
+V
+X
+246.
+237.
+zł
+zł
+zł
+XII
+236.
+IV
+IX
+245.
+zł
+XI
+241.
+zł
+VIII
+zł
+VI
+231.
+zł
+zł
+240.
+zł
+VII
+zł
+X
+III
+239.
+225.
+V
+235.
+zł
+II
+zł
+XII
+230.
+zł
+234.
+zł
+I
+zł
+zł
+IX
+233.
+219.
+224.
+229.
+zł
+VIII
+zł
+VI
+XI
+IV
+228.
+zł
+VII
+zł
+zł
+III
+227.
+213.
+218.
+zł
+II
+zł
+XII
+V
+223.
+296.
+zł
+gr
+207.
+zł
+X
+222.
+zł
+zł
+IV
+IX
+gr
+VI
+212.
+zł
+VIII
+gr
+XI
+217.
+zł
+XII
+zł
+zł
+zł
+216.
+gr
+V
+X
+III
+gr
+201.
+gr
+211.
+zł
+II
+zł
+206.
+zł
+zł
+VI
+XI
+zł
+gr
+195.
+gr
+IV
+210.
+gr
+200.
+gr
+IX
+209.
+I
+zł
+205.
+zł
+VIII
+zł
+21. Dochód członka pracowniczego
+funduszu emerytalnego z tytułu
+przeniesienia akcji
+(art. 30a ust. 1 pkt 7 ustawy)
+zł
+204.
+zł
+zł
+V
+X
+zł
+XII
+194.
+gr
+III
+gr
+189.
+gr
+199.
+gr
+203.
+208.
+20. Wypłaty po śmierci członka
+otwartego funduszu
+emerytalnego (art. 30a ust. 1
+pkt 6 ustawy)
+zł
+II
+202.
+zł
+IV
+198.
+gr
+I
+zł
+XI
+188.
+gr
+IX
+183.
+gr
+193.
+gr
+197.
+VII
+19. Dochód z tytułu umów
+ubezpieczenia, o którym mowa
+w art. 24 ust. 15a (art. 30a ust. 1
+pkt 5a ustawy)
+zł
+VIII
+196.
+zł
+X
+192.
+gr
+VII
+gr
+III
+VI
+182.
+187.
+gr
+II
+zł
+18. Świadczenia otrzymywane przez
+uczestników funduszu
+kapitałowego z dochodów tego
+funduszu wypłacane bez
+unicestwiania tytułów
+uczestnictwa (art. 30a ust. 1
+pkt 5 ustawy)
+zł
+IX
+186.
+gr
+V
+181.
+gr
+185.
+zł
+17. Dywidendy i inne przychody
+z tytułu udziału w zyskach osób
+prawnych (art. 30a ust. 1 pkt 4
+ustawy)
+zł
+VIII
+I
+IV
+180.
+gr
+VII
+184.
+16. Odsetki lub inne przychody od
+środków pieniężnych
+zgromadzonych na rachunku
+podatnika lub w innych formach
+oszczędzania, przechowywania
+lub inwestowania (art. 30a ust. 1
+pkt 3 ustawy)
+III
+179.
+297.
+zł
+PIT-8AR(14)
+zł
+3/6
+POLTAX
+POLA JASNE WYPEŁNIA PŁATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIAĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+25. Dochód oszczędzającego na
+indywidualnym koncie
+emerytalnym z tytułu zwrotu lub
+częściowego zwrotu
+zgromadzonych środków
+(art. 30a ust. 1 pkt 10 ustawy)
+I
+II
+298.
+zł
+304.
+305.
+27. Dochód uczestnika
+pracowniczego programu
+emerytalnego z tytułu zwrotu
+zgromadzonych środków
+(art. 30a ust. 1 pkt 11 ustawy)
+310.
+zł
+316.
+317.
+zł
+322.
+zł
+328.
+329.
+zł
+28. Dochód uczestnika
+pracowniczego planu
+kapitałowego z tytułu wypłaty
+środków, o których mowa
+w art. 99 ust. 1 pkt 2 ustawy
+o pracowniczych planach
+kapitałowych
+(art. 30a ust. 1 pkt 11b ustawy)
+29. Dochód małżonka lub byłego
+małżonka uczestnika
+pracowniczego planu
+kapitałowego z tytułu zwrotu
+środków (art. 30a ust. 1 pkt 11c
+ustawy)
+334.
+zł
+340.
+341.
+zł
+346.
+zł
+352.
+353.
+zł
+30. Dochód uczestnika
+pracowniczego planu
+kapitałowego z tytułu zwrotu
+środków (art. 30a ust. 1 pkt 11d
+ustawy)
+358.
+zł
+364.
+365.
+zł
+31. Dochód małżonka lub byłego
+małżonka z tytułu wypłaty
+75% środków, które zostały mu
+przekazane w formie wypłaty
+transferowej
+(art. 30a ust. 1 pkt 11e ustawy)
+370.
+zł
+376.
+377.
+zł
+32. Dochód uczestnika
+pracowniczego planu
+kapitałowego z tytułu wypłaty
+75% środków zgromadzonych
+na rachunku w pracowniczym
+planie kapitałowym, które
+zostały mu przekazane w formie
+wypłaty transferowej
+(art. 30a ust. 1 pkt 11f ustawy)
+33. Wypłaty gwarantowane
+(art. 30a ust. 1 pkt 12 ustawy)
+382.
+zł
+388.
+389.
+zł
+394.
+zł
+400.
+401.
+zł
+PIT-8AR(14)
+4/6
+zł
+zł
+X
+402.
+zł
+XII
+XI
+403.
+zł
+399.
+zł
+IX
+VI
+398.
+zł
+VIII
+zł
+V
+397.
+zł
+VII
+zł
+IV
+396.
+393.
+zł
+III
+395.
+392.
+zł
+II
+zł
+XII
+XI
+391.
+zł
+I
+zł
+X
+390.
+387.
+zł
+IX
+VI
+386.
+zł
+VIII
+zł
+V
+385.
+zł
+VII
+zł
+IV
+384.
+381.
+zł
+III
+383.
+380.
+zł
+II
+zł
+XII
+XI
+379.
+zł
+I
+zł
+X
+378.
+375.
+zł
+IX
+VI
+374.
+zł
+VIII
+zł
+V
+373.
+zł
+VII
+zł
+IV
+372.
+369.
+zł
+III
+371.
+368.
+zł
+II
+zł
+XII
+XI
+367.
+zł
+I
+zł
+X
+366.
+363.
+zł
+IX
+VI
+362.
+zł
+VIII
+zł
+V
+361.
+zł
+VII
+zł
+IV
+360.
+357.
+zł
+III
+359.
+356.
+zł
+II
+zł
+XII
+XI
+355.
+zł
+I
+zł
+X
+354.
+351.
+zł
+IX
+VI
+350.
+zł
+VIII
+zł
+V
+349.
+zł
+VII
+zł
+IV
+348.
+345.
+zł
+III
+347.
+344.
+zł
+II
+zł
+XII
+XI
+343.
+zł
+I
+zł
+X
+342.
+339.
+zł
+IX
+VI
+338.
+zł
+VIII
+zł
+V
+337.
+zł
+VII
+zł
+IV
+336.
+333.
+zł
+III
+335.
+332.
+zł
+II
+zł
+XII
+XI
+331.
+zł
+I
+zł
+X
+330.
+327.
+zł
+IX
+VI
+326.
+zł
+VIII
+zł
+V
+325.
+zł
+VII
+zł
+IV
+324.
+321.
+zł
+III
+323.
+320.
+zł
+II
+zł
+XII
+XI
+319.
+zł
+I
+zł
+X
+318.
+315.
+zł
+IX
+VI
+314.
+zł
+VIII
+zł
+V
+313.
+zł
+VII
+zł
+IV
+312.
+309.
+zł
+III
+311.
+308.
+zł
+II
+zł
+XII
+XI
+307.
+zł
+I
+zł
+X
+306.
+303.
+zł
+IX
+VI
+302.
+zł
+VIII
+V
+301.
+zł
+VII
+IV
+300.
+zł
+26. Dochód oszczędzającego na
+subkoncie ogólnoeuropejskiego
+indywidualnego produktu
+emerytalnego prowadzonym
+zgodnie z przepisami
+obowiązującymi na terytorium
+Rzeczypospolitej Polskiej
+z tytułu zwrotu zgromadzonych
+środków (art. 30a ust. 1 pkt 10a
+ustawy)
+III
+299.
+404.
+zł
+405.
+zł
+zł
+POLTAX
+POLA JASNE WYPEŁNIA PŁATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIAĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+34. Dochód z tytułu otrzymania
+składników majątku w związku
+z likwidacją spółki niebędącej
+osobą prawną, wystąpieniem
+wspólnika z takiej spółki lub
+zmniejszeniem udziału
+kapitałowego w takiej spółce,
+w wyniku otrzymania których
+Rzeczpospolita Polska traci
+prawo do opodatkowania
+dochodów ze zbycia tych
+składników majątku
+(art. 30a ust. 1 pkt 13 ustawy)
+35. Inne należności niewymienione
+w wierszach 1–34
+I
+II
+406.
+III
+407.
+zł
+zł
+418.
+419.
+zł
+36. Suma pobranego
+zryczałtowanego podatku
+do przekazania do urzędu
+skarbowego za poszczególne
+miesiące z wierszy 1–35
+430.
+zł
+436.
+zł
+442.
+zł
+454.
+455.
+zł
+gr
+zł
+VII
+gr
+zł
+VIII
+460.
+461.
+zł
+gr
+zł
+zł
+zł
+zł
+gr
+zł
+zł
+gr
+zł
+gr
+XII
+XI
+464.
+gr
+zł
+VI
+459.
+gr
+463.
+gr
+zł
+V
+X
+462.
+zł
+453.
+458.
+gr
+IX
+gr
+XII
+452.
+457.
+zł
+zł
+XI
+IV
+456.
+gr
+447.
+zł
+III
+gr
+VI
+zł
+X
+zł
+II
+zł
+446.
+451.
+zł
+XII
+V
+zł
+450.
+gr
+441.
+gr
+445.
+zł
+I
+zł
+XI
+zł
+IX
+449.
+435.
+gr
+IV
+zł
+VIII
+zł
+VI
+440.
+gr
+444.
+zł
+Od kwot za poszczególne miesiące
+z wiersza 36 należy odpowiednio
+odjąć kwoty z wiersza 37.
+zł
+III
+443.
+448.
+zł
+X
+439.
+gr
+II
+zł
+V
+434.
+gr
+IX
+438.
+gr
+I
+VII
+38. Zryczałtowany podatek
+podlegający przekazaniu do
+urzędu skarbowego za
+poszczególne miesiące
+zł
+429.
+zł
+433.
+gr
+437.
+zł
+37. Wynagrodzenie płatnika za
+poszczególne miesiące –
+zgodnie z art. 28 Ordynacji
+podatkowej
+zł
+VIII
+zł
+XII
+428.
+IV
+432.
+gr
+VII
+zł
+XI
+427.
+III
+431.
+423.
+zł
+zł
+II
+zł
+VI
+422.
+X
+zł
+I
+zł
+V
+zł
+IX
+426.
+417.
+zł
+421.
+zł
+VIII
+425.
+416.
+IV
+420.
+zł
+VII
+424.
+415.
+III
+zł
+XII
+XI
+zł
+II
+zł
+X
+zł
+I
+411.
+zł
+IX
+414.
+VI
+410.
+zł
+VIII
+413.
+V
+409.
+zł
+VII
+412.
+IV
+408.
+465.
+gr
+zł
+gr
+D. POMNIEJSZENIE PODLEGAJĄCEGO PRZEKAZANIU NA RACHUNEK URZĘDU
+SKARBOWEGO ZRYCZAŁTOWANEGO PODATKU DOCHODOWEGO ZGODNIE
+Z ART. 26EB USTAWY LUB ART. 18DB USTAWY O PODATKU DOCHODOWYM OD OSÓB
+PRAWNYCH8)
+466. Podatnik będący płatnikiem podatku dochodowego od osób fizycznych pomniejszył podlegający przekazaniu na rachunek urzędu skarbowego
+zryczałtowany podatek dochodowy zgodnie z art. 26eb ustawy lub art. 18db ustawy o podatku dochodowym od osób prawnych (zaznaczyć właściwy
+kwadrat):
+❑ 1. tak
+Pomniejszenie podlegającego
+przekazaniu na rachunek urzędu
+skarbowego zryczałtowanego
+podatku dochodowego zgodnie
+z art. 26eb ustawy lub art. 18db
+ustawy o podatku dochodowym od
+osób prawnych za poszczególne
+miesiące
+I
+❑ 2. nie
+II
+467.
+III
+468.
+zł
+gr
+zł
+VII
+zł
+zł
+gr
+zł
+zł
+zł
+zł
+gr
+477.
+gr
+zł
+zł
+gr
+zł
+gr
+zł
+gr
+zł
+gr
+XII
+XI
+476.
+gr
+472.
+gr
+X
+475.
+VI
+471.
+gr
+IX
+474.
+V
+470.
+gr
+VIII
+473.
+IV
+469.
+478.
+gr
+zł
+gr
+E. PODATEK DO WPŁATY DO URZĘDU SKARBOWEGO
+Podatek do wpłaty do urzędu
+skarbowego za poszczególne
+miesiące
+I
+II
+479.
+zł
+zł
+zł
+zł
+gr
+zł
+zł
+gr
+zł
+gr
+gr
+XII
+XI
+488.
+zł
+484.
+gr
+X
+487.
+VI
+483.
+gr
+IX
+486.
+V
+482.
+gr
+VIII
+485.
+IV
+481.
+gr
+VII
+Od kwot za poszczególne miesiące
+z wiersza 38 w części C należy
+odpowiednio odjąć kwoty z części D.
+III
+480.
+489.
+zł
+gr
+490.
+zł
+gr
+PIT-8AR(14)
+5/6
+POLTAX
+POLA JASNE WYPEŁNIA PŁATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIAĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+F. ODSETKI, O KTÓRYCH MOWA W ART. 8 UST. 2 PKT 2 USTAWY O POMOCY PAŃSTWA
+W OSZCZĘDZANIU NA CELE MIESZKANIOWE9)
+Odsetki od zaległości podatkowych
+pomniejszające środki przenoszone
+z konta mieszkaniowego lub lokaty
+mieszkaniowej na wskazany przez
+oszczędzającego rachunek
+oszczędnościowo-rozliczeniowy
+zgodnie z art. 8 ust. 2 pkt 2 ustawy
+o pomocy państwa w oszczędzaniu
+na cele mieszkaniowe za
+poszczególne miesiące
+I
+II
+491.
+III
+492.
+zł
+497.
+498.
+zł
+zł
+zł
+XII
+XI
+500.
+zł
+zł
+X
+499.
+496.
+zł
+IX
+VI
+495.
+zł
+VIII
+V
+494.
+zł
+VII
+IV
+493.
+501.
+zł
+502.
+zł
+zł
+G. INFORMACJA O PRZESUNIĘCIU TERMINU PRZEKAZANIA PODATKU (zaznaczyć właściwy(e)
+kwadrat(y) odpowiadające miesiącom roku podatkowego, za który(e) płatnik skorzystał zgodnie z obowiązującymi przepisami z przesunięcia
+terminu przekazania podatku (nie dotyczy indywidualnych decyzji organu podatkowego))
+503.
+509.
+❑I
+❑ VII
+504.
+510.
+❑ II
+❑ VIII
+505.
+511.
+❑ III
+❑ IX
+506.
+512.
+❑ IV
+❑X
+507.
+513.
+❑V
+❑ XI
+508.
+514.
+❑ VI
+❑ XII
+H. PODPIS PŁATNIKA LUB OSOBY WYZNACZONEJ DO OBLICZENIA I POBRANIA PODATKU /
+PEŁNOMOCNIKA PŁATNIKA
+515. Imię, nazwisko, podpis albo nadruk z imieniem, nazwiskiem oraz stanowiskiem służbowym
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+8)
+9)
+W przypadku przedsiębiorstwa w spadku należy podać identyfikator podatkowy NIP zmarłego przedsiębiorcy.
+W przypadku przedsiębiorstwa w spadku za dzień zaprzestania działalności uważa się dzień wygaśnięcia zarządu sukcesyjnego albo wygaśnięcia uprawnienia do
+powołania zarządcy sukcesyjnego, jeżeli zarząd sukcesyjny nie został ustanowiony i dokonano zgłoszenia, o którym mowa w art. 12 ust. 1c ustawy z dnia 13
+października 1995 r. o zasadach ewidencji i identyfikacji podatników i płatników.
+Deklarację dotyczącą podatku pobranego zgodnie z art. 30a ust. 2a ustawy płatnicy, o których mowa w art. 41 ust. 10 ustawy, przesyłają do urzędu skarbowego
+właściwego w sprawach opodatkowania osób zagranicznych.
+Ilekroć w deklaracji jest mowa o urzędzie skarbowym, w tym urzędzie skarbowym, do którego adresowana jest deklaracja – oznacza to urząd skarbowy, przy pomocy
+którego właściwy dla płatnika naczelnik urzędu skarbowego wykonuje swoje zadania.
+Ilekroć w deklaracji jest mowa o Ordynacji podatkowej, oznacza to ustawę z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa.
+W przypadku zaznaczenia w poz. 7 kwadratu nr 2 korektę składa się wraz z uzasadnieniem przyczyn korekty.
+W przypadku przedsiębiorstwa w spadku należy podać dane identyfikacyjne zmarłego przedsiębiorcy z dodaniem oznaczenia „w spadku”.
+Ilekroć w deklaracji jest mowa o ustawie o podatku dochodowym od osób prawnych, oznacza to ustawę z dnia 15 lutego 1992 r. o podatku dochodowym od osób
+prawnych.
+Ilekroć w deklaracji jest mowa o ustawie o pomocy państwa w oszczędzaniu na cele mieszkaniowe, oznacza to ustawę z dnia 26 maja 2023 r. o pomocy państwa
+w oszczędzaniu na cele mieszkaniowe.
+Objaśnienia
+1.
+2.
+3.
+4.
+Deklarację wypełniają płatnicy określeni w art. 41 ustawy, jeżeli są obowiązani pobierać zryczałtowany podatek dochodowy od dokonywanych wypłat (świadczeń) lub
+stawianych do dyspozycji podatnika lub posiadacza rachunku zbiorczego pieniędzy lub wartości pieniężnych, oraz spółdzielnie pobierające zryczałtowany podatek
+dochodowy stosownie do postanowień art. 18 ustawy z dnia 12 listopada 2003 r. o zmianie ustawy o podatku dochodowym od osób fizycznych oraz niektórych innych
+ustaw.
+Zryczałtowany podatek wykazywany w wierszach 1-6, 9, 12-18, 26, 28-32 i 35 w części C należy obliczać z uwzględnieniem postanowień umów o unikaniu
+podwójnego opodatkowania.
+Zryczałtowany podatek wykazywany w wierszu 17 w części C należy obliczać z uwzględnieniem zasad określonych w art. 30a ust. 6a-6e oraz 19 ustawy.
+Zryczałtowany podatek, wynagrodzenie przysługujące płatnikom z tytułu terminowego wpłacenia podatku oraz odsetki od zaległości podatkowych zaokrągla się
+zgodnie z art. 63 Ordynacji podatkowej.
+Pouczenia
+W przypadku niewpłacenia w obowiązujących terminach podatku z poz. 479-490 oraz odsetek z poz. 491-502 lub wpłacenia ich w niepełnej wysokości niniejsza
+deklaracja stanowi podstawę do wystawienia tytułu wykonawczego zgodnie z art. 3a § 1 pkt 1 ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym
+w administracji.
+Za uchybienie obowiązkom płatnika grozi odpowiedzialność przewidziana w Kodeksie karnym skarbowym.
+PIT-8AR(14)
+6/6

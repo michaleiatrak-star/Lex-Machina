@@ -1,0 +1,187 @@
+Załącznik nr 20
+
+KRS-ZR
+
+LIKWIDATOR, ZARZĄDCA
+
+Krajowy
+Rejestr
+Sądowy
+
+Załącznik do wniosku o zmianę wpisu
+w Krajowym Rejestrze Sądowym
+
+DANE PODMIOTU (zgodne z podanymi we wniosku)
+Nazwa/firma
+
+Jeśli osób, których dane uległy zmianie, jest więcej niż jedna, informacje o pozostałych należy wpisać w kolejnych egzemplarzach załącznika
+KRS-ZR Likwidator, zarządca.
+
+Część I
+I.1
+
+OKREŚLENIE OSOBY, KTÓREJ DOTYCZY WPIS
+– Kwadrat numer 1 należy zaznaczyć, gdy niniejszy formularz jest załącznikiem do wniosku KRS-Z61.
+– Kwadrat numer 2 należy zaznaczyć, gdy niniejszy formularz jest załącznikiem do wniosku KRS-Z63.
+
+.
+
+1. Zgłoszenie dotyczy:
+1.
+
+I.2
+
+2.
+
+LIKWIDATORA
+
+ZARZĄDCY
+
+OKREŚLENIE RODZAJU WPISU
+– Kwadrat numer 1 należy zaznaczyć, gdy niniejszy formularz jest załącznikiem do części C.2 lub C.3 wniosku KRS-Z61 lub do części C.2 wniosku KRSZ63.
+– Kwadrat numer 2 należy zaznaczyć, gdy niniejszy formularz jest załącznikiem do części C.4 wniosku KRS-Z61.
+
+2. Wpis dotyczy:
+Wykreślenia wszystkich likwidatorów, zarządców
+
+1.
+
+Zmiany informacji o osobie likwidatora, zarządcy
+
+1)
+2)
+
+W przypadku zaznaczenia kwadratu 1 należy wypełnić odpowiednie pola w części II.
+W przypadku zaznaczenia kwadratu 2 należy przekreślić pola w części II.
+
+2.
+
+Część II
+II.1
+
+DANE LIKWIDATORA, ZARZĄDCY
+3. Wpis dotyczy:
+
+1)
+2)
+
+3)
+4)
+
+1.
+
+Wykreślenia jednej i wpisania nowej osoby
+
+3.
+
+Wykreślenia osoby
+
+2.
+
+Zmiany danych osoby
+
+4.
+
+Wpisania nowej osoby
+
+W przypadku zaznaczenia kwadratu 1 należy w polach oznaczonych numerami od 4 do 12 wpisać dane osoby, która jest wykreślana, a w polach
+od 13 do 21 dane nowej osoby.
+W przypadku zaznaczenia kwadratu 2 należy w polach oznaczonych numerami od 4 do 12 wpisać dotychczasowe dane identyfikujące
+osobę, a w polach oznaczonych numerami od 13 do 21 te dane, które uległy zmianie, przy czym:
+• jeśli zmiana dotyczy nazwiska dwuczłonowego, należy wpisać oba jego człony,
+• w przypadku zmiany jednego z imion należy wpisać oba imiona.
+W przypadku zaznaczenia kwadratu 3 należy wypełnić pola oznaczone numerami od 4 do 12, a pola od 13 do 21 przekreślić.
+W przypadku zaznaczenia kwadratu 4 należy wypełnić pola oznaczone numerami od 13 do 21, a pola od 4 do 12 przekreślić.
+
+Dane osoby, której dotyczy zmiana lub wykreślenie
+4. Czy osoba, której dotyczy wpis, jest osobą fizyczną?
+
+TAK
+
+NIE
+
+KRS-ZR
+
+1/2
+
+(Jeśli zaznaczono odpowiedź „TAK”, pola o numerach 11 i 12 należy przekreślić.)
+
+5. Nazwa / firma / nazwisko lub pierwszy człon nazwiska
+złożonego
+
+6. Drugi człon nazwiska złożonego
+
+7. Pierwsze imię
+
+8. Drugie imię
+
+Pole o numerze 9 wypełnia się wyłącznie dla osoby fizycznej, która posiada numer PESEL.
+
+9. Numer PESEL
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+Pole o numerze 10 wypełnia się wyłącznie dla osoby fizycznej, która nie posiada numeru PESEL.
+10. Data urodzenia (dzień–miesiąc–rok)
+
+-
+
+-
+
+└─┴─┘ └─┴─┘ └─┴─┴─┴─┘
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+12. Numer identyfikacyjny REGON
+11. Numer KRS
+Dane nowej osoby lub nowe dane osoby, której dotyczy zmiana
+(Jeśli wpis dotyczy osoby, której dane uległy zmianie, pole oznaczone numerem 13 należy przekreślić.)
+
+13. Czy osoba, której dotyczy wpis, jest osobą fizyczną?
+
+TAK
+
+(Jeśli zaznaczono odpowiedź „TAK”, pola o numerach 20 i 21 należy przekreślić.)
+
+14. Nazwa / firma / nazwisko lub pierwszy człon nazwiska
+złożonego
+
+15. Drugi człon nazwiska złożonego
+
+16. Pierwsze imię
+
+17. Drugie imię
+
+NIE
+
+Pole o numerze 18 wypełnia się wyłącznie dla osoby fizycznej, która posiada numer PESEL.
+
+18. Numer PESEL
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘
+
+Pole o numerze 19 wypełnia się wyłącznie dla osoby fizycznej, która nie posiada numeru PESEL.
+19. Data urodzenia (dzień–miesiąc–rok)
+
+-
+
+-
+
+└─┴─┘ └─┴─┘ └─┴─┴─┴─┘
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘
+20. Numer KRS
+
+└─┴─┴─┴─┴─┴─┴─┴─┴─┘
+21. Numer identyfikacyjny REGON
+
+Część III
+III.1
+
+PODPISY OSÓB SKŁADAJĄCYCH WNIOSEK
+
+KRS-ZR
+
+2/2

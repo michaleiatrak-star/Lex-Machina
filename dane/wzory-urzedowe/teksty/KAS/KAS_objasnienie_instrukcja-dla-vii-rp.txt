@@ -1,0 +1,125 @@
+INSTRUKCJA WYPEŁNIANIA ZGŁOSZENIA POŚ REDNIKA INFORMUJĄ CEGO
+W ZAKRESIE SZCZEGÓLNEJ PROCEDURY IMPORTU ROZLICZANIA VAT (VII-RP)
+Objaśnienia ogólne:
+1. Zgłoszenie pośrednika informują ce w zakresie szczególnej procedury importu
+składane jest za pomocą środków komunikacji elektronicznej, wyłą cznie poprzez
+system e-Deklaracje. Jest to formularz interaktywny.
+2. Formularz moż na znaleź ć na stronie internetowej Portalu Podatkowego:
+http://www.podatki.gov.pl/vat/e-deklaracje-vat/formularze-vat/#VII-RP,
+w zakładce Formularze elektroniczne VAT.
+3. Zgłoszenie składa pośrednik, który ma zamiar w ramach szczególnej procedury
+importu rozliczać podatek VAT na rzecz podatnika/podatników.
+4. Informacje jak prawidłowo złoż yć zgłoszenie przez system e-Deklaracje dostę pne
+są na stronie https://www.podatki.gov.pl/vat/e-deklaracje-vat/.
+5. Zgłoszenie powinno zostać podpisane wyłą cznie przy uż yciu podpisu
+kwalifikowanego, który jest przeznaczony dla formularzy interaktywnych.
+Objaśnienia szczegółowe:
+A. MIEJSCE I CEL SKŁADANIA ZGŁOSZENIA
+1.
+Zgłoszenie powinno być skierowane do Naczelnika Drugiego Urzę du Skarbowego
+Warszawa-Ś ródmieście, który pełni rolę pań stwa członkowskiego identyfikacji
+w szczególnej procedurze VAT-IOSS.
+2. Cel złoż enia zgłoszenia (należ y zaznaczyć właściwy kwadrat) moż e być :
+- rejestracja pośrednika do szczególnej procedury importu,
+- aktualizacja danych pośrednika oraz
+- wyrejestrowanie się pośrednika ze szczególnej procedury importu.
+3. Data wypełnienia. Należ y wpisać datę wypełnienia wniosku przez wnioskodawcę .
+1
+B. DANE POŚ REDNIKA
+B.1. DANE IDENTYFIKACYJNE
+1. Indywidualny numer identyfikacyjny pośrednika
+Jeż eli cel złoż enia wniosku jest inny niż rejestracja do procedury, to należ y podać numer
+pośrednika w procedurze importu.
+2. Rodzaj podatnika (zaznaczyć właś ciwy kwadrat):
+
+
+Podatnik niebę dą cy osobą fizyczną
+Osoba fizyczna
+Jeż eli podatnik nie jest osobą fizyczną , to podaje nazwę podatnika.
+Jeż eli podatnik jest osobą fizyczną , to podaje Imię i Nazwisko.
+3. Inne nazwy handlowe
+Należ y podać inne nazwy handlowe, jeż eli wystę pują .
+4. Pań stwo członkowskie, w którym podatnik posiada siedzibę działalności gospodarczej
+Dla potrzeb procedury importu podatnik lub pośredni posiada siedzibę działalności
+gospodarczej lub stałe miejsce prowadzenia działalności gospodarczej na terytorium
+Rzeczpospolitej Polskiej.
+5. Indywidualny numer identyfikacyjny pośrednika dla potrzeb procedury importu
+Należ y podać numer, pod którym dla danego podatnika pośrednik jest zarejestrowany
+w szczególnej procedurze importu.
+B2. DANE KONTAKTOWE
+1. Numer telefonu
+Należ y podać aktualny numer telefonu pośrednika.
+2. Adres poczty elektronicznej pośrednika
+Należ y podać aktualny i poprawny adres poczty elektronicznej (e-mail) pośrednika.
+3. Osoba odpowiedzialna za kontakty
+Należ y podać imię i nazwisko osoby do kontaktu.
+B3. SZCZEGÓŁY DOTYCZACE RACHUNKU BANKOWEGO
+1. Nazwa właś ciciela rachunku
+Należ y podać dane pośrednika bę dą cego właścicielem rachunku bankowego.
+2. Numer BIC
+Podanie numeru BIC nie jest obowią zkowe.
+3. Numer IBAN
+2
+Należ y podać numer IBAN. Pole obowią zkowe. Z uwagi na to, ż e wpłaty w procedurze
+OSS odbywają się w walucie EUR, rekomendowane jest podanie numeru rachunku w tej
+walucie. Ponadto, wszelkie zwroty do pośrednika dokonywane są w walucie EUR co przy
+wyborze takie rachunku pozwoli unikną ć przewalutowania przekazanych środków na
+rachunek docelowy.
+B.4.
+STAŁE MIEJSCA PROWADZENIA DZIAŁALNOSCI GOSPODARCZEJ W INNYCH
+PAŃ STWACH CZŁONKOWSKICH NIŻ PAŃ STWO CZŁONKOWSKIE IDENTYFIKACJI
+1. Pań stwo nadawcy numeru
+Należ y podać pań stwo stałego miejsca prowadzenia działalności gospodarczej.
+2. Numer identyfikacyjny VAT
+Należ y podać numer identyfikacyjny VAT nadany w pań stwie wskazanym w pkt 18
+zgłoszenia. Numer nie powinien być poprzedzany kodem oznaczają cym pań stwo
+członkowskie.
+3. Numer identyfikacji podatkowej (jeśli brak numeru identyfikacyjnego VAT)
+W przypadku braku numeru identyfikacyjnego VAT należ y podać numer rejestracji
+podatkowej nadany przez pań stwo członkowskie, w którym pośrednik posiada stałe
+miejsce prowadzenia działalności gospodarczej, inne niż pań stwo członkowskie
+identyfikacji (wskazane w pkt 18).
+4. Nazwa handlowa
+Należ y podać nazwę przedsię biorstwa.
+5. Adres pocztowy stałego miejsca prowadzenia działalności gospodarczej
+Należ y podać kraj, miejscowość , kod pocztowy, ulicę , numer domu oraz numer lokalu,
+stałego miejsca prowadzenia działalności gospodarczej pośrednika.
+B.5. INDYWIDUALNE NUMERY IDENTYFIKACYJNE POŚREDNIKA NADANE PRZEZ INNE
+PAŃSTWA CZŁONKOWSKIE IDENTYFIKACJI ZGODNIE ART. 369Q UST.2
+DYREKTYWY 2006/112/WE, JEŚLI POPRZEDNIO BYŁ ZAREJESTROWANY W
+CHARAKTERZE POŚREDNIKA W PROCEDURZE
+1. Pań stwo nadawcy numeru
+Należ y podać pań stwo jeż eli uprzednio pośrednik był jako pośrednik zarejestrowany
+do szczególnej procedury importu.
+2. Numer identyfikacyjny pośrednika
+Należ y podać numer identyfikacyjny pod którym uprzednio pośrednik był jako
+pośrednik zarejestrowany do szczególnej procedury importu w innych pań stwach
+członkowskich.
+B.6. ZMIANA PAŃ STWA CZŁONKOWSKIEGO IDENTYFIKACJI (WSKAZANIE NUMERU, POD
+KTÓRYM POŚ REDNIK KORZYSTAŁ Z PROCEDURY PRZED ZMIANĄ PAŃ STWA
+CZŁONKOWSKIEGO IDENTYFIKACJI NA RZECZPOSPOLITĄ POLSKĄ )
+1. Pań stwo nadawcy numeru
+Należ y podać pań stwo, w którym pośrednik był zarejestrowany do procedury importu
+przed zmianą pań stwa członkowskiego identyfikacji na Rzeczpospolitą Polską .
+3
+2. Numer identyfikacyjny VAT procedury importu
+Należ y podać numer, który został nadany w kraju wskazanym w polu B.6 pkt 30.
+C. WYREJESTROWANIE
+Przyczyna wyrejestrowania
+1. Pośrednik powiadamia, ż e nie spełnia już warunków koniecznych dla korzystania
+z procedury importu
+Jeż eli powodem wyrejestrowania jest niespełnienie przez pośrednika warunków do
+korzystania ze szczególnej procedury importu, należ y zaznaczyć to pole.
+Takie zmiany należ y zgłosić do 10 dnia miesią ca nastę pują cego po tym zdarzeniu.
+2. Pośrednik powiadamia, iż przestał działać jako pośrednik w procedurze importu
+Jeż eli pośrednik zgłasza zaprzestanie działania w roli pośrednika dla podatników, to
+należ y zaznaczyć to pole.
+Takie zmiany należ y zgłosić do 10 dnia miesią ca nastę pują cego po tym zdarzeniu.
+3. Pośrednik zmienia pań stwo członkowskie identyfikacji
+Jeż eli powodem wyrejestrowania jest zmiana pań stwa członkowskiego identyfikacji
+przez pośrednika, to należ y zaznaczyć to pole.
+Takie zmiany należ y zgłosić do 10 dnia miesią ca nastę pują cego po tym zdarzeniu.
+4. Data, od której bę dzie obowią zywała zmiana
+W pozycji Data, od kiedy ma obowią zywać zmiana należ y wskazać zawsze 1 dzień
+kolejnego miesią ca.
+4

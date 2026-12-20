@@ -21,6 +21,8 @@ concurrency:
 jobs:
   kontrola:
     runs-on: ubuntu-latest
+    # Crawlery urzędów: ZUS ok. 1 h, BIZNES ok. 45 min (kontrola i odświeżenie).
+    timeout-minutes: 340
     env:
       PYTHONDONTWRITEBYTECODE: "1"
       GH_TOKEN: ${{ github.token }}
@@ -38,7 +40,7 @@ jobs:
 
       - name: Zależności
         run: |
-          sudo apt-get install -y -qq poppler-utils >/dev/null
+          sudo apt-get install -y -qq poppler-utils pandoc >/dev/null
           python3 -m pip install --disable-pip-version-check pyyaml python-docx
 
       - name: Kontrola online
@@ -50,11 +52,19 @@ jobs:
             --raport "$RUNNER_TEMP/wzory.json" > "$RUNNER_TEMP/wzory.txt" 2>&1
           echo "kod=$?" >> "$GITHUB_OUTPUT"
           tail -30 "$RUNNER_TEMP/wzory.txt"
-          python3 - "$R/prawo-polskie-moduly-v1/krajowe/wzory-urzedowe/rejestr/DU.json" >> "$GITHUB_OUTPUT" <<'PY'
-          import datetime as dt, json, sys
-          w = json.load(open(sys.argv[1], encoding="utf-8"))["wpisy"]
-          najstarsza = min(e["sprawdzono"] for e in w)
-          print("stare=" + ("1" if (dt.date.today() - dt.date.fromisoformat(najstarsza)).days > 21 else "0"))
+          python3 - "$R/prawo-polskie-moduly-v1/krajowe/wzory-urzedowe/rejestr" "$RUNNER_TEMP/wzory.txt" >> "$GITHUB_OUTPUT" <<'PY'
+          import datetime as dt, json, os, re, sys
+          stare, urzedy = False, set()
+          for plik in sorted(os.listdir(sys.argv[1])):
+              z = plik[:-5]
+              w = json.load(open(os.path.join(sys.argv[1], plik), encoding="utf-8"))["wpisy"]
+              d = min(e.get("sprawdzono") or e.get("pobrano") or "2000-01-01" for e in w)
+              if (dt.date.today() - dt.date.fromisoformat(d)).days > 21:
+                  stare = stare or z == "DU"
+                  if z != "DU": urzedy.add(z)
+          urzedy |= set(re.findall(r"^ZMIANA (ZUS|KRUS|KAS|MS|BIZNES|EJUSTICE) ", open(sys.argv[2], encoding="utf-8").read(), re.M))
+          print("stare=" + ("1" if stare else "0"))
+          print("urzedy=" + ",".join(sorted(urzedy)))
           PY
           { echo "## Wzory urzędowe"; echo; echo '```'; grep -E "^(ZMIANA|BŁĄD|WYNIK)" "$RUNNER_TEMP/wzory.txt" | head -150; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
 
@@ -69,16 +79,21 @@ jobs:
           if-no-files-found: ignore
 
       - name: Odświeżenie rejestru, indeksów i paczek
-        if: steps.online.outputs.kod != '0' || steps.online.outputs.stare == '1'
+        if: steps.online.outputs.kod != '0' || steps.online.outputs.stare == '1' || steps.online.outputs.urzedy != ''
         shell: bash
+        env:
+          URZEDY: ${{ steps.online.outputs.urzedy }}
         run: |
           set -euo pipefail
           python3 "$R/audyt-systemu-v4/scripts/wzory_urzedowe.py" aktualizuj-du --cache "$RUNNER_TEMP/pdf"
+          rm -rf "$RUNNER_TEMP/pdf"
+          # Urząd niedostępny albo z ubytkiem wpisów: rejestr bez zmian, ostrzeżenie w logu (nie blokada).
+          if [ -n "$URZEDY" ]; then python3 "$R/audyt-systemu-v4/scripts/wzory_urzedowe.py" aktualizuj-urzedy --zrodla "$URZEDY" || true; fi
           python3 "$R/audyt-systemu-v4/scripts/wzory_urzedowe.py" indeksy
           python3 scripts/repack_development_archives.py --repo-root . > "$RUNNER_TEMP/repack.json"
 
       - name: Regresja i PR
-        if: steps.online.outputs.kod != '0' || steps.online.outputs.stare == '1'
+        if: steps.online.outputs.kod != '0' || steps.online.outputs.stare == '1' || steps.online.outputs.urzedy != ''
         shell: bash
         run: |
           set +e

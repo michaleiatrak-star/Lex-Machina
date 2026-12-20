@@ -1,0 +1,348 @@
+Sygnatura akt (wypełnia sąd)
+
+KRS-W9
+
+Wniosek o rejestrację podmiotu
+w rejestrze przedsiębiorców
+
+CORS
+Centrum Ogólnopolskich Rejestrów Sądowych
+
+Krajowy Rejestr
+Sądowy
+
+
+
+
+
+
+
+
+FUNDACJA, STOWARZYSZENIE,
+INNA ORGANIZACJA SPOŁECZNA LUB ZAWODOWA
+podejmująca działalność gospodarczą
+
+Formularz należy wypełnić w języku polskim, czytelnie, na maszynie, komputerowo lub ręcznie, wielkimi, drukowanymi literami.
+Wnioskodawca wypełnia pola jasne.
+We wszystkich wypełnianych polach, w których występuje możliwość wyboru, należy wstawić X w jednym odpowiednim kwadracie.
+Wszystkie pola, w których nie będą wpisane odpowiednie informacje, należy przekreślić.
+Wniosek składa się do sądu rejonowego (sądu gospodarczego) właściwego ze względu na siedzibę podmiotu, którego wpis dotyczy.
+Wniosek można złożyć w biurze podawczym właściwego sądu lub nadać w urzędzie pocztowym na adres sądu.
+Wniosek złożony z naruszeniem przepisu art. 19 ust. 2 ustawy o Krajowym Rejestrze Sądowym lub nieprawidłowo wypełniony
+podlega zwróceniu, bez wzywania do uzupełnienia braków.
+Data wpływu (wypełnia sąd)
+
+Miejsce na notatki sądu
+
+SĄD, DO KTÓREGO SKŁADANY JEST WNIOSEK
+1.
+
+Nazwa sądu
+
+Sąd Rejonowy .........................................................................................................................................
+SIEDZIBA PODMIOTU, KTÓREGO DOTYCZY WPIS
+2.
+
+Województwo
+
+3.
+
+Powiat
+
+4.
+
+Gmina
+
+5.
+
+Miejscowość
+
+Część A
+DANE PODMIOTU, KTÓREGO DOTYCZY WPIS
+
+A.1
+6.
+
+Numer KRS
+
+7.
+
+Oznaczenie formy prawnej lub rodzaju organizacji:
+
+ 1.
+
+Fundacja
+
+ 2.
+
+Stowarzyszenie lub inna organizacja społeczna lub
+zawodowa, jaka?
+
+(W przypadku zaznaczenia odpowiedzi 2 należy wpisać odpowiedni rodzaj organizacji, zgodny z wykazem w „Objaśnieniach”
+na str. 4)
+
+8.
+
+Nazwa podmiotu
+
+9.
+
+Numer identyfikacyjny REGON
+
+KRS-W9
+
+1/4
+
+Część B
+B.1
+
+DANE WNIOSKODAWCY
+10. Wnioskodawca:
+
+ 1.
+
+ 2.
+
+Podmiot, którego dotyczy wpis
+
+Inny wnioskodawca
+
+Pola o numerach 11 i 12 należy wypełnić tylko wówczas, gdy w polu numer 10 zaznaczono „Inny wnioskodawca”.
+W pozostałych przypadkach pola te należy przekreślić.
+11. Nazwa / firma lub nazwisko
+
+12. Imię
+
+B.2
+
+DANE ADRESATA KORESPONDENCJI
+B.2.1 Oznaczenie adresata korespondencji
+13. Nazwa / firma lub nazwisko
+
+14. Imię
+B.2.2 Adres do korespondencji
+15. Ulica
+
+19. Kod pocztowy
+
+B.3
+
+16. Nr domu 17. Nr lokalu
+
+20. Poczta
+
+18. Miejscowość
+
+21. Kraj
+
+DANE PEŁNOMOCNIKA PROCESOWEGO
+B.3.1 Oznaczenie pełnomocnika
+22. Nazwa / firma lub nazwisko
+
+23. Imię
+B.3.2 Adres pełnomocnika
+24. Ulica
+
+28. Kod pocztowy
+
+25. Nr domu 26. Nr lokalu
+
+29. Poczta
+
+27. Miejscowość
+
+30. Kraj
+
+Część C
+Wnoszę o dokonanie wpisu zgodnie z informacjami zamieszczonymi
+we wniosku i na załącznikach:
+C.1
+
+INFORMACJA O PROWADZENIU DZIAŁALNOŚCI GOSPODARCZEJ Z INNYMI PODMIOTAMI NA
+PODSTAWIE UMOWY SPÓŁKI CYWILNEJ
+31. Czy przedsiębiorca prowadzi działalność gospodarczą z innymi podmiotami na podstawie
+umowy spółki cywilnej?
+
+
+
+TAK
+
+
+
+KRS-W9
+
+NIE
+
+2/4
+
+C.2
+
+ZMIANA STATUTU PODMIOTU
+(Należy wypełnić tylko wówczas, gdy podjęcie działalności gospodarczej wymagało zmiany statutu. Jeśli statut nie uległ
+zmianie, pole oznaczone numerem 32 należy przekreślić.)
+32. Data zmiany statutu (dzień–miesiąc–rok) oraz zmienione, dodane, usunięte paragrafy (inne jednostki redakcyjne)
+
+INFORMACJA O DNIU KOŃCZĄCYM ROK OBROTOWY
+
+C.3
+
+33. Dzień kończący pierwszy rok obrotowy, za który należy złożyć sprawozdanie finansowe (dzień–miesiąc–rok):
+___ ___–___ ___–___ ___ ___ ___
+
+Część D
+INFORMACJA O ZAŁĄCZNIKACH:
+
+D.1
+1.
+2.
+
+W celu wpisania przedmiotu działalności gospodarczej podmiotu należy wypełnić załącznik KRS-WM „Przedmiot działalności”.
+W celu wpisania informacji (jeśli wcześniej nie była zgłaszana) o posiadanym przez podmiot numerze REGON lub o numerze
+NIP należy wypełnić załącznik KRS-ZY „Numer identyfikacyjny REGON, numer identyfikacji podatkowej NIP”.
+
+Uwaga!
+Jeśli równocześnie istnieje potrzeba dokonania zmiany istniejących zapisów w rejestrze stowarzyszeń, innych organizacji
+społecznych i zawodowych, fundacji, publicznych zakładów opieki zdrowotnej, należy wypełnić odpowiednio wniosek KRS-Z20.
+
+D.1.1 Lista załączonych formularzy uzupełniających
+Lp.
+
+Symbol i nazwa załącznika
+
+Liczba załączników
+
+1.
+
+KRS-WM Przedmiot działalności
+
+2.
+
+KRS-ZY Numer identyfikacyjny REGON, numer identyfikacji podatkowej (NIP)
+
+3.
+4.
+D.1.2 Lista załączonych dokumentów
+
+Lp.
+
+Nazwa załączonego dokumentu
+
+Liczba
+egzemplarzy
+
+Określenie formy dokumentu:
+(Należy wstawić znak X w odpowiednim
+polu)
+
+papierowa
+
+elektroniczna
+
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+
+KRS-W9
+
+3/4
+
+9.
+10.
+
+D.2
+
+OSOBY SKŁADAJĄCE WNIOSEK
+Imię i nazwisko
+
+Data
+
+Podpis
+
+Miejsce na naklejenie znaczków sądowych, potwierdzenie opłaty lub potwierdzenie przelewu
+
+Objaśnienia
+Wykaz rodzajów organizacji:
+1.
+
+Stowarzyszenie
+
+15. Zrzeszenie transportu
+
+2.
+
+Jednostka terenowa stowarzyszenia posiadająca osobowość
+prawną
+
+16. Ogólnokrajowa reprezentacja zrzeszeń handlu i usług
+
+3.
+
+Związek stowarzyszeń
+
+17. Ogólnokrajowa reprezentacja zrzeszeń transportu
+
+4.
+
+Stowarzyszenie ogrodowe
+
+18. Inna organizacja przedsiębiorców
+
+5.
+
+Z stowarzyszeń ogrodowych
+Związek
+
+19. Izba gospodarcza
+
+6.
+
+Kółko rolnicze
+
+20. Związek zawodowy
+
+7.
+
+Rolnicze zrzeszenie branżowe
+
+8.
+
+Związek rolników, kółek i organizacji rolniczych
+
+21. Jednostka organizacyjna związku zawodowego posiadająca
+osobowość prawną
+22. Ogólnokrajowy związek międzybranżowy
+
+9.
+
+Związek rolniczych zrzeszeń branżowych
+
+23. Ogólnokrajowe zrzeszenie międzybranżowe
+
+10. Związek zawodowy rolników indywidualnych
+
+24. Związek pracodawców
+
+11. Cech rzemieślniczy
+
+25. Federacja lub konfederacja związków pracodawców
+
+12. Izba rzemieślnicza
+
+26. Związek sportowy
+
+13. Związek Rzemiosła Polskiego
+
+27. Polski związek sportowy
+
+14. Zrzeszenie handlu i usług
+
+28. Inna organizacja społeczna lub zawodowa
+
+KRS-W9
+
+4/4

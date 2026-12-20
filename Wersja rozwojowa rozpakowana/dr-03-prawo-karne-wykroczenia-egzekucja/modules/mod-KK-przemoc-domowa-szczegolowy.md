@@ -34,21 +34,46 @@ NUMERY ALARMOWE — PODAJ NATYCHMIAST GDY SYTUACJA NAGŁA:
 
 ### NATYCHMIASTOWE (bez sądu)
 ```
-1. NAKAZ NATYCHMIASTOWY (art. 15aa KPK / art. 11a u.p.d.):
-   → Wydaje Policja lub Żandarmeria Wojskowa — natychmiast na miejscu zdarzenia
-   → Nakaz opuszczenia lokalu LUB zakaz zbliżania i kontaktu
-   → Obowiązuje 14 dni od wydania
-   → Przedłużenie: sąd na wniosek pokrzywdzonego — przed upływem 14 dni
-   → Naruszenie: art. 244 KK (3 mies.–5 lat) obejmuje środki ORZECZONE PRZEZ SĄD (w tym nakaz
-     okresowego opuszczenia lokalu, zakaz kontaktowania się i zbliżania); nakazu wydanego przez
-     Policję art. 244 nie wymienia — skutek naruszenia ustal w ustawie o Policji i KPK ⚠️ [NIEWERYFIKOWANE]
+1. NAKAZ I ZAKAZ POLICJI (art. 15aa, 15aaa UPol — ustawa o Policji, t.j. Dz.U. 2025 poz. 636):
+   → przesłanka: osoba stosująca przemoc stwarza zagrożenie dla życia lub zdrowia
+   → art. 15aa: nakaz natychmiastowego opuszczenia mieszkania i zakaz zbliżania się do niego
+     (każdy lokal mieszkalny, ust. 6)
+   → art. 15aaa: zakaz zbliżania do osoby (w metrach), zakaz kontaktowania, zakaz wstępu
+     do szkoły / pracy / obiektu sportowego
+   → wydanie: podczas interwencji albo po zgłoszeniu (art. 15ab); także pod nieobecność sprawcy
+   → traci moc po 14 dniach, chyba że sąd przedłużył go zabezpieczeniem; także przy tymczasowym
+     aresztowaniu (art. 15ak) — przedłużenie: wniosek do sądu cywilnego (art. 560² i n., 755² KPC)
+   → zażalenie sprawcy / prokuratora do sądu rejonowego: 3 dni od doręczenia; sąd w 3 dni (art. 15aj)
+   → Policja co najmniej 3 razy sprawdza przestrzeganie (art. 15ai); odpis do prokuratora,
+     zespołu interdyscyplinarnego, sądu opiekuńczego przy małoletnich (art. 15ad ust. 4)
+   → Naruszenie: art. 244 KK obejmuje środki ORZECZONE PRZEZ SĄD; nakazu wydanego przez Policję
+     art. 244 nie wymienia — skutek naruszenia ustal w ustawie o Policji i KPK ⚠️ [NIEWERYFIKOWANE]
 
-2. NIEBIESKA KARTA (procedura NK):
-   → Wszczynana przez: Policję, MOPS, szkołę, ochronę zdrowia, GKRPA
-   → Nie wymaga zgody ofiary
-   → Powołuje Zespół Interdyscyplinarny
-   → Nie wszczyna postępowania karnego — to procedura pomocowa, nie ścigania
+2. NIEBIESKA KARTA (art. 9d u.p.p.d.):
+   → wszczęcie: wypełnienie formularza przy podejrzeniu w toku czynności służbowych (Policja,
+     OPS, oświata, ochrona zdrowia, GKRPA) albo po zgłoszeniu świadka (ust. 4)
+   → nie wymaga zgody osoby doznającej ani stosującej przemoc (ust. 1)
+   → grupa diagnostyczno-pomocowa (pracownik socjalny + policjant) w 3 dni od zgłoszenia
+     (art. 9a ust. 10a–11); zadania art. 9b ust. 8
+   → skarga na grupę → zespół interdyscyplinarny (art. 9b ust. 16); na zespół → wójt / burmistrz
+     (art. 9a ust. 7h), tryb KPA
+   → skierowanie sprawcy na program korekcyjno-edukacyjny (art. 9b ust. 11); uchylanie się →
+     zawiadomienie o wykroczeniu z art. 66c KW (art. 9b ust. 2 pkt 10, ust. 13)
+   → procedura pomocowa — nie zastępuje zawiadomienia o przestępstwie
 ```
+
+### KWALIFIKATORY — USTAWA O PRZECIWDZIAŁANIU PRZEMOCY DOMOWEJ (u.p.p.d., t.j. Dz.U. 2024 poz. 1673; zm. po t.j.: 2026/160 od 2026-02-27 — ustawa o funkcjonowaniu administracji rządowej; brzmienie art. 2, 9a–12 po zmianie sprawdź w ELI)
+
+| Przepis | Kwalifikator |
+|---|---|
+| art. 2 ust. 1 pkt 1 | przemoc domowa: jednorazowe lub powtarzające się umyślne działanie / zaniechanie, przewaga fizyczna, psychiczna **lub ekonomiczna**; także środkami komunikacji elektronicznej |
+| art. 2 ust. 1 pkt 2 | krąg osób: małżonek (także były), krewni, wspólne pożycie (także przeszłe), **trwała relacja uczuciowa lub fizyczna bez wspólnego zamieszkiwania**, małoletni |
+| art. 2 ust. 2 | małoletni świadek przemocy = osoba doznająca przemocy |
+| art. 3 ust. 1 | bezpłatna pomoc: poradnictwo, interwencja kryzysowa, schronienie, zaświadczenie lekarskie, pomoc w uzyskaniu mieszkania |
+| art. 11a ust. 1–2 | **sąd (nieproces)**: zobowiązanie sprawcy do opuszczenia mieszkania lub zakaz zbliżania się — gdy przemoc czyni wspólne zamieszkiwanie szczególnie uciążliwym; także gdy ofiara lub sprawca już się wyprowadzili |
+| art. 11a ust. 3 | osoba pozostająca w mieszkaniu ponosi opłaty (media, czynsz), chyba że sprawca jest wobec niej zobowiązany alimentacyjnie |
+| art. 11a ust. 5–8 | wykonanie jak opróżnienie lokalu; zabranie rzeczy tylko przy Policji, maks. 2 razy |
+| art. 12 | obowiązek zawiadomienia Policji / prokuratora przez osoby, które w pracy powzięły podejrzenie przestępstwa ściganego z urzędu |
 
 ### POSTĘPOWANIE KARNE
 ```
@@ -164,5 +189,5 @@ REKOMENDACJA: □ Nakaz natychmiastowy  □ Zawiadomienie karne  □ Nakaz sądo
 
 *Art. 207 KK: Dz.U. 2025 poz. 383 t.j. (obecny t.j. Dz.U. 2026 poz. 1342) | Art. 190a KK: nowelizacja od 01.10.2023*
 *Ustawa o przeciwdziałaniu przemocy domowej (dawniej „w rodzinie"): Dz.U. 2024 poz. 1673 t.j. (✅ [VER] RZĄD 1 2026-09-16e; `2021/1249` — wygasły) — weryfikuj w isap.sejm.gov.pl*
-*KRO: Dz.U. 2026 poz. 236 t.j. | KPC: Dz.U. 2026 poz. 468 t.j.*
+*KRO: Dz.U. 2026 poz. 236 t.j. | KPC: Dz.U. 2026 poz. 468 t.j. | UPol: Dz.U. 2025 poz. 636 t.j. (art. 15aa–15ak odczytane w ELI 2026-12-19; zmiany po t.j. sprawdź w ELI)*
 *Weryfikacja: 22.05.2026 — zakaz cytowania przepisów z pamięci*

@@ -1,0 +1,50 @@
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+1. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić) wnioskodawcy1)
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+ORD-OG/A
+Załącznik do wniosku
+2. Nr załącznika2)
+o wydanie interpretacji ogólnej
+└────┴────┘
+/ └────┴────┘
+Załącznik do wniosku ORD-OG
+A. Dane wnioskodawcy
+* dotyczy wnioskodawców będących osobami fizycznymi
+** dotyczy wnioskodawców niebędących osobami fizycznymi
+3. Nazwisko, pierwsze imię* / Nazwa pełna**
+4. Numer i seria dokumentu stwierdzającego tożsamość*3)
+5. Zagraniczny numer identyfikacyjny3), 4)
+6. Rodzaj dokumentu stwierdzającego tożsamość / nazwa numeru identyfikacyjnego3)
+7. Kraj wydania dokumentu stwierdzającego tożsamość / kraj nadania numeru
+identyfikacyjnego3)
+8. Rodzaj rejestru, do którego wpisany jest wnioskodawca (zaznaczyć właściwy kwadrat):**5)
+❑ 1. Krajowy Rejestr Sądowy (KRS)
+❑ 2. rejestr fundacji rodzinnych (RFR)
+❑ 3. inny
+9. Nazwa rejestru (wypełnić w przypadku zaznaczenia kwadratu nr 3 w poz. 8)**
+10. Numer we właściwym rejestrze wskazanym w poz. 8**5)
+B. Przedstawienie zagadnienia oraz wskazanie przepisów prawa podatkowego wymagających wydania
+interpretacji ogólnej
+11. Zagadnienie będące przedmiotem wniosku (należy przedstawić jedno zagadnienie, a w przypadku wystąpienia więcej niż jednego zagadnienia dla każdego z nich należy złożyć
+odrębny wniosek)
+ORD-OG/A(6)
+1/2
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+12. Przepisy prawa podatkowego wymagające wydania interpretacji ogólnej (należy wskazać oznaczenie przepisów wraz z nazwą aktu prawnego, bez przytaczania treści przepisów)
+C. Wskazanie niejednolitego stosowania przepisów prawa podatkowego
+13. Wskazanie niejednolitego stosowania przepisów prawa podatkowego w określonych decyzjach, postanowieniach oraz interpretacjach indywidualnych wydanych przez organy
+podatkowe w takich samych stanach faktycznych lub zdarzeniach przyszłych oraz w takich samych stanach prawnych (należy wskazać organ wydający, daty wydania oraz sygnatury
+rozbieżnych decyzji, postanowień lub interpretacji indywidualnych)
+Objaśnienia
+1)
+2)
+3)
+4)
+5)
+Poz. 1 nie wypełnia się w przypadku, gdy wnioskodawcą jest nierezydent nieposiadający identyfikatora podatkowego (NIP / numer PESEL).
+Podaje się kolejny numer załącznika w ogólnej liczbie składanych załączników ORD-OG/A.
+Poz. 4–7 wypełnia się w przypadku, gdy wnioskodawcą jest nierezydent nieposiadający identyfikatora podatkowego (NIP / numer PESEL).
+Poz. 5 nie wypełnia się w przypadku podania numeru i serii dokumentu stwierdzającego tożsamość w poz. 4.
+Nie wypełnia się w przypadku, gdy wnioskodawca nie posiada numeru KRS, numeru RFR ani nie jest wpisany w innym rejestrze publicznym, z którego
+wynikałby sposób reprezentowania wnioskodawcy.
+ORD-OG/A(6) 2/2

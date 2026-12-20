@@ -1,5 +1,6 @@
 # CHANGELOG — dr-13-sluzby-bezpieczenstwo-informacje-niejawne
 
+- 3.41 (2026-12-19): indeks WZORY-URZEDOWE.md: formularze urzędów (ZUS, KRUS, KAS, MS, biznes.gov.pl, e-Justice) jako spis kategorii z liczbą i odesłaniem do indeks-<URZĄD>.md w JUR:wzory-urzedowe
 - 3.40 (2026-12-19): WZORY-URZEDOWE.md dziedziny: wzory z rozporządzeń (rejestr JUR:wzory-urzedowe, ELI), czytane przez indeks prawa aplikacji z codzienną kontrolą zmian; odesłanie w SKILL.md
 - 3.39 (2026-12-18): W-6 z wyprzedzeniem: rozporządzenie 2026/1622 (zwolnienia od zajęć służbowych funkcjonariuszy SG) od 2026-12-19 — katalog t.j.; migawka zamknięta
 - 3.38 (2026-12-18): W-6: KPK 2026/1600 w mocy od 2026-12-18 (8 modułów); 2026/1713 [OD 2026-12-31] UPOZP art. 26; migawka zamknięta

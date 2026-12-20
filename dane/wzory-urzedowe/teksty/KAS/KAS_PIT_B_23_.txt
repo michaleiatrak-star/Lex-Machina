@@ -1,0 +1,276 @@
+POLTAX
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+1. Identyfikator podatkowy NIP podatnika
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+PIT/B
+Informacja o wysokości dochodu (straty)
+z pozarolniczej działalności gospodarczej
+za rok podatkowy
+2. Rok
+└────┴────┴────┴────┘
+3. Nr załącznika
+└────┴────┘
+└────┴────┘
+Załącznik do zeznań: PIT-36, PIT-36S, PIT-36L i PIT-36LS.
+Małżonkowie, bez względu na sposób rozliczenia rocznego (indywidualnie czy wspólnie z małżonkiem), składają odrębny załącznik PIT/B.
+A. Dane identyfikacyjne podatnika
+4. Nazwisko
+5. Pierwsze imię
+6. Data urodzenia (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+B. Przychód, koszty i dochód / strata z pozarolniczej działalności gospodarczej, zwanej dalej „działalnością
+gospodarczą” 1)
+Przychód
+Koszty uzyskania przychodów
+7.
+Dochód
+8.
+zł,
+Strata
+9.
+gr
+zł,
+10.
+gr
+zł,
+gr
+zł,
+gr
+C. Przychody, koszty i dochody / straty w spółce niebędącej osobą prawną, w której podatnik jest wspólnikiem1)
+C.1. Dane dotyczące spółki (1)
+11. Nazwa spółki
+12. Udział podatnika
+,
+%
+13. Identyfikator podatkowy NIP
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+Przychody
+Spółki
+zł,
+14.
+Koszty uzyskania przychodów
+Przypadające na
+podatnika
+zł, gr
+gr
+15.
+16.
+Spółki
+zł,
+,
+,
+Dochód
+Przypadające na
+podatnika
+gr
+zł, gr
+17.
+18.
+,
+Spółki
+zł,
+,
+Strata
+Przypadający na
+podatnika
+gr
+zł, gr
+19.
+20.
+,
+Spółki
+zł,
+,
+Przypadająca na
+podatnika
+gr
+zł, gr
+21.
+,
+,
+C.2. Dane dotyczące spółki (2)
+11. Nazwa spółki
+12. Udział podatnika
+,
+%
+13. Identyfikator podatkowy NIP
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+Przychody
+Spółki
+zł,
+14.
+Koszty uzyskania przychodów
+Przypadające na
+podatnika
+gr
+zł, gr
+15.
+16.
+,
+,
+Spółki
+zł,
+Dochód
+Przypadające na
+podatnika
+gr
+zł, gr
+17.
+18.
+,
+Spółki
+,
+zł,
+Strata
+Przypadający na
+podatnika
+gr
+zł, gr
+19.
+20.
+,
+Spółki
+,
+zł,
+Przypadająca na
+podatnika
+gr
+zł, gr
+21.
+,
+,
+D. Łączne przychody, koszty i dochody / straty podatnika z działalności gospodarczej1), 2)
+D.1. Dane dotyczące przychodów, kosztów i dochodów / strat
+Przychody
+Suma kwot z poz. 7 i 15
+Koszty uzyskania przychodów
+Suma kwot z poz. 8 i 17
+22.
+Dochód
+23.
+zł,
+gr
+Strata
+24.
+zł,
+gr
+25.
+zł,
+gr
+zł,
+gr
+PIT/B(23) 1/2
+POLTAX
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+D.2. Zwiększenia dochodu / zmniejszenia straty z działalności gospodarczej
+Dochód z kwalifikowanych praw własności intelektualnej niepodlegający opodatkowaniu na podstawie art. 30ca ust. 1 ustawy, tj. wg stawki 5%
+26.
+Strata po zmniejszeniu
+Od kwoty z poz. 25 należy odjąć kwotę z poz. 26; jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+27.
+Dochód podlegający doliczeniu
+Od kwoty z poz. 26 należy odjąć kwotę z poz. 25; jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+28.
+Dochód po doliczeniu
+Do kwoty z poz. 24 należy dodać kwotę z poz. 28.
+29.
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+D.3. Łączne przychody, koszty i dochody / straty podatnika z działalności gospodarczej po doliczeniu3)
+Kwoty wynikające z poz. od 30 do 33 należy wpisać odpowiednio do wiersza nr 3 w części E.1. lub wiersza nr 3 w części E.2. zeznania PIT-36 albo do części D
+zeznania PIT-36S, albo do wiersza nr 1 w części E zeznania PIT-36L, albo do części D zeznania PIT-36LS, a jeżeli podatnik wypełnia informację PIT/Z – do części
+B.1. albo do części C.1. tej informacji.
+Przychody
+Dochód
+Koszty uzyskania przychodów
+30.
+31.
+zł,
+gr
+Strata
+32.
+zł,
+gr
+33.
+zł,
+gr
+zł,
+gr
+E. Przychody oraz koszty uzyskania przychodów osiągnięte / poniesione w okresie zawieszenia wykonywania
+działalności gospodarczej4)
+Przychody
+W poz. 34 należy wykazać przychody ujęte w poz. 30, które zostały osiągnięte w okresie zawieszenia wykonywania działalności gospodarczej.
+34.
+Koszty uzyskania przychodów
+W poz. 35 należy wykazać koszty uzyskania przychodów ujęte w poz. 31, które zostały poniesione w okresie zawieszenia wykonywania działalności
+gospodarczej.
+35.
+zł,
+gr
+zł,
+gr
+F. Przychody osiągnięte z tytułu odpłatnego zbycia składników majątku, o których mowa w art. 14 ust. 2 pkt 1 i 19
+ustawy, oraz koszty uzyskania tych przychodów5)
+Przychody
+W poz. 36 należy wykazać przychody ujęte w poz. 30, które zostały osiągnięte z tytułu odpłatnego zbycia składników majątku.
+36.
+Koszty uzyskania przychodów6)
+W poz. 37 należy wykazać koszty uzyskania przychodów ujęte w poz. 31, które zostały poniesione z tytułu odpłatnego zbycia składników
+majątku.
+37.
+zł,
+gr
+zł,
+gr
+G. Składki na ubezpieczenia społeczne podatnika oraz osób z nim współpracujących zaliczone do kosztów
+uzyskania przychodów
+Nieodliczone od dochodu składki na ubezpieczenia społeczne podatnika oraz osób z nim współpracujących, zaliczone do kosztów uzyskania
+przychodów
+W poz. 38 należy wykazać składki na ubezpieczenia społeczne podatnika oraz osób z nim współpracujących, które zostały ujęte w poz. 31.
+38.
+zł,
+gr
+H. Informacja o okresie zawieszenia wykonywania działalności gospodarczej prowadzonej w formie spółki
+(spółek) w roku podatkowym
+Wypełnia wspólnik spółki jawnej lub partnerskiej, jeżeli spółka zawiesiła wykonywanie działalności gospodarczej. Należy wskazać nazwę pełną spółki, identyfikator
+NIP spółki oraz okresy zawieszenia wykonywania działalności gospodarczej w roku podatkowym.7)
+39. Opis
+Objaśnienia
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+Podatnik nie wykazuje przypadających na niego przychodów, kosztów i dochodów / strat:
+- z działalności gospodarczej prowadzonej na terenie specjalnej strefy ekonomicznej na podstawie zezwolenia, o którym mowa w art. 16 ust. 1 ustawy
+z dnia 20 października 1994 r. o specjalnych strefach ekonomicznych, lub na podstawie decyzji o wsparciu wydanej zgodnie z przepisami ustawy z dnia 10 maja 2018
+r. o wspieraniu nowych inwestycji, które wykazuje w załączniku PIT/SE,
+- z działalności gospodarczej prowadzonej za granicą, o których mowa w art. 27 ust. 8 ustawy,
+- które wykazuje w załączniku PIT/IP,
+- zwolnionych na podstawie art. 21 ust. 1 pkt 152-154 ustawy.
+Jeżeli podatnik składa więcej niż jeden załącznik PIT/B, część D wypełnia w ostatnim załączniku, z tym że w części D w poz. 22 i 23 sumuje odpowiednie kwoty
+ze wszystkich załączników.
+W poz. 30 i 31 należy wpisać odpowiednio kwoty z poz. 22 i 23, natomiast w poz. 32 i 33 odpowiednio kwoty z poz. 29 i 27.
+W tej części podatnik:
+- nie wykazuje przychodów osiągniętych w okresie zawieszenia wykonywania działalności gospodarczej rozliczanych w tym okresie na podstawie art. 14c ustawy
+oraz kosztów uzyskania przychodów potrącanych w tym okresie na podstawie art. 22 ust. 4a i 4b ustawy,
+- wykazuje również przychody osiągnięte w okresie zawieszenia wykonywania działalności gospodarczej oraz koszty uzyskania przychodów poniesione w tym
+okresie, z odpłatnego zbycia składników majątku, o których mowa w art. 14 ust. 2 pkt 1 i 19 ustawy.
+W tej części podatnik nie wykazuje przychodów z tytułu odpłatnego zbycia składników majątku, o których mowa w art. 14 ust. 2 pkt 1 i 19 ustawy, oraz kosztów
+uzyskania tych przychodów osiągniętych / poniesionych w okresie zawieszenia wykonywania działalności gospodarczej.
+W poz. 37 podatnik wpisuje koszty uzyskania przychodów, które uwzględnił w związku z odpłatnym zbyciem składników majątku, o których mowa
+w art. 14 ust. 2 pkt 1 i 19 ustawy.
+Jeżeli podatnik jest wspólnikiem kilku spółek, informacje dotyczące wszystkich spółek może wykazać w jednym załączniku lub w kolejnych składanych załącznikach
+PIT/B.
+PIT/B(23)
+2/2

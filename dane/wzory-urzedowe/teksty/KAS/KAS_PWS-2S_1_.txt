@@ -1,0 +1,147 @@
+POLTAX
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM
+KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+1. Identyfikator podatkowy NIP podatnika1)
+2. Nr dokumentu
+3. Status
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+PWS-2S
+ZEZNANIE O WYSOKOŚCI ZRYCZAŁTOWANEGO PODATKU
+OD WARTOŚCI SPRZEDANEJ PRODUKCJI
+PRZEDSIĘBIORSTWA W SPADKU
+ZA ROK
+4. Rok
+└────┴────┴────┴────┘
+Podstawa prawna:
+Składający:
+Termin składania:
+Miejsce składania:
+Art. 13 ust. 2 w związku z art. 13a ustawy z dnia 6 lipca 2016 r. o aktywizacji przemysłu okrętowego i przemysłów
+komplementarnych (Dz. U. z 2019 r. poz. 471, z późn. zm.), zwanej dalej „ustawą”.
+Przedsiębiorstwo w spadku opodatkowane zryczałtowanym podatkiem od wartości sprzedanej produkcji, zwanym dalej
+„zryczałtowanym podatkiem”.
+Do końca pierwszego miesiąca następnego roku podatkowego (art. 13 ust. 2 w związku z art. 13a ustawy).
+Urząd skarbowy2).
+A. MIEJSCE I CEL SKŁADANIA ZEZNANIA
+5. Urząd skarbowy, do którego jest adresowane zeznanie
+6. Cel złożenia formularza (zaznaczyć właściwy kwadrat):
+7. Rodzaj korekty (zaznaczyć właściwy kwadrat):
+1. korekta zeznania, o której mowa w art. 81 Ordynacji podatkowej3)
+2. korekta zeznania, o której mowa w art. 81b § 1a Ordynacji podatkowej4)
+1. złożenie zeznania 2. korekta zeznania
+B. DANE IDENTYFIKACYJNE PODATNIKA Należy wpisać dane zmarłego przedsiębiorcy.
+9. Pierwsze imię
+8. Nazwisko
+10. Data urodzenia
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+C. PODSTAWA OPODATKOWANIA ZRYCZAŁTOWANYM PODATKIEM
+Podstawa opodatkowania, o której mowa w art. 5 ustawy
+11.
+Podstawa opodatkowania (po zaokrągleniu do pełnych zł)
+12.
+zł,
+gr
+zł
+D. OBLICZENIE ZRYCZAŁTOWANEGO PODATKU NALEŻNEGO ZA ROK PODATKOWY
+Podatek należny, o którym mowa w art. 6 ustawy
+13.
+Podatek należny (po zaokrągleniu do pełnych zł)
+14.
+zł,
+gr
+zł
+E. ZRYCZAŁTOWANY PODATEK NALEŻNY ZA KAŻDY MIESIĄC ROKU PODATKOWEGO5)
+Miesiąc
+Podatek należny
+(po zaokrągleniu do pełnych zł)
+1
+3
+16.
+21.
+22.
+zł
+zł
+zł
+10
+23.
+20.
+zł
+9
+zł
+zł
+11
+24.
+Razem (po zaokrągleniu do pełnych zł)
+6
+19.
+zł
+8
+5
+18.
+zł
+7
+4
+17.
+zł
+Miesiąc
+Podatek należny
+(po zaokrągleniu do pełnych zł)
+2
+15.
+12
+25.
+zł
+26.
+zł
+zł
+27.
+zł
+Suma kwot z poz. 15-26.
+F. ZRYCZAŁTOWANY PODATEK DO ZAPŁATY/NADPŁATA
+Wpłacony zryczałtowany podatek
+28.
+Zryczałtowany podatek do zapłaty
+29.
+Od kwoty z poz. 14 należy odjąć kwotę z poz. 28. Jeżeli różnica jest liczbą ujemną należy wpisać 0.
+Nadpłata
+30.
+zł
+zł
+Od kwoty z poz. 28 należy odjąć kwotę z poz. 14. Jeżeli różnica jest liczbą ujemną należy wpisać 0.
+zł
+PWS-2S(1)
+1/2
+POLTAX
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM
+KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+G. PODPIS OSÓB UPRAWNIONYCH LUB UPOWAŻNIONYCH DO REPREZENTOWANIA
+PODATNIKA
+31. Data wypełnienia zeznania (dzień-miesiąc–rok)
+32. Imię i nazwisko oraz podpis zarządcy sukcesyjnego albo innej osoby uprawnionej do podpisania
+zeznania w imieniu przedsiębiorstwa w spadku
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+Objaśnienia
+1)
+2)
+3)
+4)
+5)
+Należy wpisać identyfikator podatkowy NIP zmarłego przedsiębiorcy.
+Urząd skarbowy, przy pomocy którego właściwy dla podatnika naczelnik urzędu skarbowego wykonuje swoje zadania w zakresie
+zryczałtowanego podatku. Organem podatkowym właściwym w sprawach zryczałtowanego podatku jest naczelnik urzędu skarbowego właściwy w sprawach
+podatku dochodowego (art. 13 ust. 1 i 2 w związku z art. 11 ustawy).
+Ilekroć jest mowa o Ordynacji podatkowej oznacza to ustawę z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2019 r. poz. 900, z późn. zm.).
+W przypadku zaznaczenia w poz. 7 kwadratu nr 2 korektę składa się wraz z uzasadnieniem przyczyny korekty.
+Przedsiębiorstwo w spadku jest obowiązane za każdy miesiąc roku podatkowego obliczać zryczałtowany podatek od przychodu należnego
+i wpłacać ten podatek bez wezwania na rachunek urzędu skarbowego, w terminie do 20 dnia każdego miesiąca za miesiąc poprzedni,
+a za ostatni miesiąc roku podatkowego – w terminie złożenia zeznania.
+Pouczenia
+W przypadkach niewpłacenia w obowiązujących terminach należności wynikających z poz. 15-26 i 29 lub wpłacenia ich w niepełnej wysokości niniejsze
+zeznanie stanowi podstawę do wystawienia tytułu wykonawczego zgodnie z art. 3a § 1 pkt 1 ustawy z dnia 17 czerwca 1966 r. o postępowaniu
+egzekucyjnym w administracji (Dz. U. z 2019 r. poz. 1438, z późn. zm.).
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie podatku na uszczuplenie grozi odpowiedzialność przewidziana w Kodeksie karnym
+skarbowym.
+PWS-2S(1)
+2/2

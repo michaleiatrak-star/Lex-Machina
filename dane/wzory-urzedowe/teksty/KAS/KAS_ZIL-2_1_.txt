@@ -1,0 +1,80 @@
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+1. Identyfikator podatkowy NIP/numer PESEL (niepotrzebne skreślić)1)
+2. Nr dokumentu
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+ZIL-2
+ZAŁĄCZNIK DO INFORMACJI O LASACH
+- DANE O PRZEDMIOTACH OPODATKOWANIA
+ZWOLNIONYCH Z OPODATKOWANIA
+3. Nr załącznika
+└────┴────┴────┘
+A. DANE PODATNIKA WSKAZANEGO W CZĘŚCI C.1 INFORMACJI IL-1
+4. Nazwisko
+5. Pierwsze imię
+B. DANE O POSZCZEGÓLNYCH PRZEDMIOTACH OPODATKOWANIA ZWOLNIONYCH Z OPODATKOWANIA
+B.1. LASY (z wyjątkiem lasów wchodzących w skład rezerwatów przyrody i parków narodowych)
+Lp.
+Położenie (adres, w tym dzielnica)
+Nr księgi wieczystej
+(zbioru dokumentów)
+Nr obrębu
+(arkusza
+mapy)2)
+Nr działki
+Powierzchnia
+w ha3)
+Podstawa prawna zwolnienia4)
+a
+b
+c
+d
+e
+f
+1
+2
+3
+4
+5
+6
+7
+8
+1)
+2)
+3)
+4)
+Numer PESEL wpisują podatnicy będący osobami fizycznymi objętymi rejestrem PESEL, nieprowadzący działalności gospodarczej lub niebędący zarejestrowanymi podatnikami podatku od towarów i usług.
+Identyfikator podatkowy NIP wpisują pozostali podatnicy.
+Numer obrębu należy podać wraz z numerem arkusza mapy ewidencyjnej w przypadku, gdy działki numerowane są w ramach arkusza mapy.
+Należy podać z dokładnością do czterech miejsc po przecinku.
+Należy podać jednostkę redakcyjną z ustawy lub uchwały rady gminy.
+ZIL-2(1)
+1/2
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+B.2. LASY WCHODZĄCE W SKŁAD REZERWATÓW PRZYRODY I PARKÓW NARODOWYCH
+Lp.
+1
+2
+3
+4
+5
+6
+7
+8
+ZIL-2(1)
+2/2
+Położenie (adres, w tym dzielnica)
+Nr księgi wieczystej
+(zbioru dokumentów)
+Nr obrębu
+(arkusza
+mapy)2)
+Nr działki
+Powierzchnia
+w ha3)
+Podstawa prawna zwolnienia4)
+a
+b
+c
+d
+e
+f

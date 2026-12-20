@@ -1,0 +1,125 @@
+1. Identyfikator podatkowy NIP/numer PESEL(niepotrzebne skreślić) podatnika
+AKC−4/H
+PODATEK AKCYZOWY OD ENERGII ELEKTRYCZNEJ
+za
+2. Miesiąc
+3. Rok
+Załącznik do deklaracji AKC-4.
+A. DANE IDENTYFIKACYJNE PODATNIKA
+4. Rodzaj podatnika (zaznaczyć właściwy kwadrat):
+❑ 1. podatnik niebędący osobą fizyczną
+❑ 2. osoba fizyczna
+5. Nazwa pełna1) / Nazwisko, pierwsze imię2)
+B. OBLICZENIE WYSOKOŚCI PODATKU AKCYZOWEGO
+Razem obliczony podatek
+Kwota z poz. 46.
+6.
+Zwolnienia
+Suma kwot z poz. 20, 24, 28, 32, 36, 40 i 44.
+7.
+Obniżenia
+Suma kwot z poz. 9 i 10.
+obniżenie podatku akcyzowego należnego od energii elektrycznej wynikające z otrzymanego dokumentu potwierdzającego
+umorzenie świadectwa pochodzenia energii (wynikające ze zwolnienia, o którym mowa w art. 30 ust. 1 ustawy)
+pozostałe obniżenia
+8.
+Razem zwolnienia i obniżenia
+Suma kwot z poz. 7 i 8 nie może być wyższa niż kwota z poz. 6.
+Ogółem podatek
+Od kwoty z poz. 6 należy odjąć kwotę z poz. 11.
+11.
+zł
+zł
+zł
+9.
+zł
+10.
+zł
+zł
+12.
+zł
+C. OBLICZENIE WYSOKOŚCI PODATKU AKCYZOWEGO OD ENERGII ELEKTRYCZNEJ
+Ośmiocyfrowy kod
+CN
+Lp.
+a
+Ilość energii elektrycznej
+w MWh (z dokładnością do
+trzech miejsc po przecinku)
+b
+Stawka podatku
+c
+Podatek akcyzowy
+d
+Status energii elektrycznej
+e
+13.
+14.
+15.
+16.
+17.
+18.
+19.
+20.
+f
+nieobjęta zwolnieniem od podatku akcyzowego
+zł
+21.
+25.
+29.
+33.
+37.
+41.
+22.
+26.
+30.
+34.
+38.
+42.
+23.
+27.
+31.
+35.
+39.
+43.
+zł
+objęta zwolnieniem od podatku akcyzowego na
+podstawie art. 30 ust. 6 ustawy
+zł
+objęta zwolnieniem od podatku akcyzowego na
+podstawie art. 30 ust. 7 ustawy
+zł
+objęta zwolnieniem od podatku akcyzowego na
+podstawie art. 30 ust. 7a pkt 1 ustawy
+zł
+objęta zwolnieniem od podatku akcyzowego na
+podstawie art. 30 ust. 7a pkt 2 ustawy
+zł
+objęta zwolnieniem od podatku akcyzowego na
+podstawie art. 30 ust. 7a pkt 3 ustawy
+zł
+objęta zwolnieniem od podatku akcyzowego na
+podstawie art. 30 ust. 7a pkt 4 ustawy
+24.
+28.
+32.
+36.
+40.
+44.
+zł
+Razem:
+45.
+Razem:
+objęta pozostałymi zwolnieniami3)
+46.
+zł
+Dotyczy podatników niebędących osobami fizycznymi.
+Dotyczy podatników będących osobami fizycznymi.
+Wpisuje się zwolnienia od podatku akcyzowego inne niż zwolnienia wymienione w poz. 20, 24, 28, 32, 36 i 40 oraz inne niż zwolnienie, o którym mowa w art. 30 ust. 1
+ustawy. W przypadku zwolnienia, o którym mowa w art. 30 ust. 1 ustawy, obniżenie podatku akcyzowego należnego od energii elektrycznej wynikające z otrzymanego
+dokumentu potwierdzającego umorzenie świadectwa pochodzenia energii wykazuje się w poz. 9.
+1)
+2)
+3)
+AKC-4/H(10)
+1/1

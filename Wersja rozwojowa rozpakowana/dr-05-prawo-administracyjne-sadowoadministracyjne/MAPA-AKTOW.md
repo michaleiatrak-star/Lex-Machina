@@ -39,6 +39,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt → moduł**. Histo
 |---|---|---|---|
 | Eurodac — udział RP (rozporządzenie 2024/1358) | Dz.U. 2026 poz. 760 (akt pierwotny, w życie 12.06.2026) ✅ [VER] ELI 2026-12-02 | `mod-ustawy-Eurodac-EES-systemy-UE-granica` | 🟢 B |
 | System Wjazdu/Wyjazdu (EES) — udział RP | Dz.U. 2024 poz. 1688 (akt pierwotny, w życie z dniem z decyzji KE; zm. 2025/1794 art. 9) ✅ [VER] ELI 2026-12-02 | `mod-ustawy-Eurodac-EES-systemy-UE-granica` | 🟢 B; fresh gate (data uruchomienia) |
+| Ustawa o Karcie Polaka | Dz.U. 2026 poz. 76 t.j. ✅ [VER] ELI 2026-12-19 | `mod-ustawa-karta-polaka` | ✅ aktywny; kwalifikatory |
 | Przepisy wprowadzające ustawę - Prawo o ustroju sądów administracyjnych i ustawę - Prawo o postępowaniu przed sądami administracyjnymi | Dz.U. 2002 poz. 1271 (akt pierwotny; przepisy intertemporalne) ✅ [VER] ELI 2026-12-02 | `mod-przepisy-wprowadzajace-DR05` | B; intertemporalne |
 | Przepisy wprowadzające ustawy reformujące funkcjonowanie gospodarki i administracji publicznej | Dz.U. 1996 poz. 497 (akt pierwotny; przepisy intertemporalne) ✅ [VER] ELI 2026-12-02 | `mod-przepisy-wprowadzajace-DR05` | B; intertemporalne |
 
@@ -53,7 +54,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt → moduł**. Histo
 <!-- migawka:start -->
 ## Migawka stanu prawnego
 
-**Zamknięcie stanu:** 2026-12-16 — teksty jednolite i nowelizacje po nich według ELI na ten dzień (`audyt-systemu-v4/scripts/migawka_stanu.py --zamknij`, METODYKA-MODULY-DR W-8). Następne sprawdzenie bada akty ogłoszone po 2026-12-16 (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku co najmniej jednego modułu — do wdrożenia (W-2…W-6), nie stan pozytywny.
+**Zamknięcie stanu:** 2026-12-19 — teksty jednolite i nowelizacje po nich według ELI na ten dzień (`audyt-systemu-v4/scripts/migawka_stanu.py --zamknij`, METODYKA-MODULY-DR W-8). Następne sprawdzenie bada akty ogłoszone po 2026-12-19 (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku co najmniej jednego modułu — do wdrożenia (W-2…W-6), nie stan pozytywny.
 
 | Akt — t.j. albo akt pierwotny (ELI) | Nowelizacje po t.j. / po ogłoszeniu znane w migawce | Otwarte w modułach | Moduły |
 |---|---|---|---|
@@ -70,6 +71,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt → moduł**. Histo
 | DU/2025/621 | akt bazowy — t.j. DU/2026/1603 | — | 1 |
 | DU/2025/1158 | — | — | 1 |
 | DU/2025/1691 | — | — | 27 |
+| DU/2026/76 | — | — | 1 |
 | DU/2026/143 | DU/2026/846 (od 2026-06-26) | — | 24 |
 | DU/2026/760 | — | — | 1 |
 | DU/2026/1311 | — | — | 3 |

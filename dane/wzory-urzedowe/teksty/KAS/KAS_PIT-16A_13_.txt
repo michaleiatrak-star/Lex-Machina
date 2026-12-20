@@ -1,0 +1,151 @@
+POLTAX
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+1. Identyfikator podatkowy NIP podatnika
+2. Nr dokumentu
+3. Status
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+PIT-16A
+DEKLARACJA O WYSOKOŚCI SKŁADKI NA UBEZPIECZENIE ZDROWOTNE,
+ZAPŁACONEJ I ODLICZONEJ OD KARTY PODATKOWEJ
+W POSZCZEGÓLNYCH MIESIĄCACH ROKU PODATKOWEGO
+4. Rok
+└────┴────┴────┴────┘
+Podstawa prawna:
+Składający:
+Termin składania:
+Miejsce składania:
+Art. 31 ust. 2 ustawy z dnia 20 listopada 1998 r. o zryczałtowanym podatku dochodowym od niektórych przychodów
+osiąganych przez osoby fizyczne (Dz. U. z 2021 r. poz. 1993, z późn. zm.), zwanej dalej „ustawą”.
+Osoba fizyczna osiągająca przychody objęte zryczałtowanym podatkiem dochodowym w formie karty podatkowej, zwana
+dalej podatnikiem”.
+”
+Do końca lutego roku następującego po roku podatkowym.
+Deklarację składa się w urzędzie, o którym mowa w art. 29 ust. 3 i 4 ustawy, tj:
+1) według miejsca położenia zorganizowanego zakładu, wskazanego w zgłoszeniu do ewidencji działalności gospodarczej,
+2) jeżeli podatnik nie dopełnił obowiązku zgłoszenia działalności do ewidencji lub gdy działalność jest wykonywana bez
+posiadania zorganizowanego zakładu, deklarację składa się w urzędzie według miejsca zamieszkania podatnika lub
+siedziby spółki, a jeżeli nie można ustalić siedziby spółki – w urzędzie według miejsca zamieszkania jednego ze
+wspólników,
+3) jeżeli działalność jest prowadzona w kilku zorganizowanych zakładach na terenie objętym właściwością miejscową kilku
+urzędów, właściwość ustala się według miejsca wskazanego przez podatnika jako siedziba działalności
+– zwanym dalej „urzędem”.
+A. MIEJSCE I CEL SKŁADANIA DEKLARACJI
+5. Urząd, do którego jest adresowana deklaracja1)
+6. Cel złożenia formularza (zaznaczyć właściwy kwadrat):
+1. złożenie deklaracji 2. korekta deklaracji
+2)
+B. DANE IDENTYFIKACYJNE PODATNIKA
+8. Pierwsze imię
+7. Nazwisko
+9. Data urodzenia (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+C. WYSOKOŚĆ SKŁADKI NA UBEZPIECZENIE ZDROWOTNE, ZAPŁACONEJ I ODLICZONEJ
+OD KARTY PODATKOWEJ3)
+Miesiąc
+I
+zł,
+Miesiąc
+gr
+15.
+zł,
+zł,
+gr
+gr
+19.
+zł,
+VII
+zł,
+gr
+18.
+V
+XI
+Odliczona składka
+11.
+14.
+III
+IX
+Zapłacona składka
+10.
+zł,
+gr
+22.
+gr
+23.
+zł,
+zł,
+gr
+26.
+gr
+27.
+zł,
+zł,
+gr
+30.
+gr
+31.
+zł,
+gr
+zł,
+gr
+II
+IV
+VI
+VIII
+X
+XII
+Zapłacona składka
+Odliczona składka
+12.
+13.
+zł,
+gr
+16.
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+17.
+zł,
+gr
+20.
+21.
+zł,
+gr
+24.
+25.
+zł,
+gr
+28.
+29.
+zł,
+gr
+32.
+33.
+zł,
+gr
+D. PODPIS PODATNIKA / PEŁNOMOCNIKA
+34. Podpis podatnika
+35. Imię i nazwisko oraz podpis pełnomocnika
+Objaśnienia
+1)
+2)
+3)
+Przez urząd, do którego jest adresowana deklaracja, rozumie się urząd skarbowy, przy pomocy którego właściwy dla podatnika naczelnik urzędu skarbowego wykonuje swoje zadania.
+Zgodnie z art. 81 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2021 r. poz. 1540, z późn. zm.).
+Podatnik obniża podatek dochodowy w formie karty podatkowej o kwotę stanowiącą 19% składki na ubezpieczenie zdrowotne zapłaconej w roku podatkowym zgodnie
+z przepisami ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (Dz. U. z 2021 r. poz. 1285, z późn. zm.) z tytułu
+opodatkowania w formie karty podatkowej.
+Pouczenie
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie podatku na uszczuplenie grozi odpowiedzialność przewidziana w Kodeksie karnym skarbowym.
+PIT-16A
+(13)
+1/1

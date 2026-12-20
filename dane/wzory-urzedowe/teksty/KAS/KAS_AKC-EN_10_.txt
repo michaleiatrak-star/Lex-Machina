@@ -1,0 +1,168 @@
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY.
+Składanie w postaci elektronicznej: www.puesc.gov.pl
+1. Identyfikator podatkowy NIP/numer PESEL(niepotrzebne skreślić) podatnika
+2. Nr dokumentu
+3. Status
+AKC−EN
+DEKLARACJA W SPRAWIE PODATKU AKCYZOWEGO OD NABYCIA
+WEWNĄTRZWSPÓLNOTOWEGO ENERGII ELEKTRYCZNEJ
+za
+4. Miesiąc
+5. Rok
+Podstawa prawna:
+Art. 24 ust. 1 pkt 1 ustawy z dnia 6 grudnia 2008 r. o podatku akcyzowym, zwanej dalej „ustawą”.
+Termin składania:
+---
+Do 25. dnia miesiąca następującego po miesiącu, w którym upłynął termin płatności wynikający z faktury, a jeżeli termin ten nie został określony
+– po miesiącu, w którym wystawiono fakturę.
+---- składania:
+Miejsce
+Urząd skarbowy, przy pomocy którego wykonuje swoje zadania naczelnik urzędu skarbowego właściwy ze względu na miejsce wykonywania
+czynności lub wystąpienia stanów faktycznych, podlegających opodatkowaniu podatkiem akcyzowym; jeżeli czynności podlegające
+opodatkowaniu są wykonywane lub stany faktyczne podlegające opodatkowaniu występują na obszarze właściwości miejscowej dwóch
+lub więcej naczelników urzędów skarbowych – zgodnie z art. 14 ust. 4–4f ustawy; jeżeli właściwym organem podatkowym jest Naczelnik
+Trzeciego Urzędu Skarbowego Warszawa-Śródmieście w Warszawie, to miejscem składania jest Trzeci Urząd Skarbowy WarszawaŚródmieście w Warszawie.
+A. WŁAŚCIWY ORGAN I CEL SKŁADANIA DEKLARACJI
+6. Naczelnik urzędu skarbowego
+7. Cel złożenia formularza (zaznaczyć właściwy kwadrat): ❑ 1. złożenie deklaracji
+❑ 2. korekta deklaracji1)
+B. DANE PODATNIKA
+B.1. DANE IDENTYFIKACYJNE
+8. Rodzaj podatnika (zaznaczyć właściwy kwadrat): ❑ 1. podatnik niebędący osobą fizyczną
+❑ 2. osoba fizyczna
+9. Nazwa pełna2) / Nazwisko, pierwsze imię3)
+B.2. ADRES SIEDZIBY2) / ADRES ZAMIESZKANIA3)
+10. Kraj
+11. Województwo
+13. Gmina
+12. Powiat
+14. Ulica
+15. Nr domu
+17. Miejscowość
+16. Nr lokalu
+18. Kod pocztowy
+C. OBLICZENIE WYSOKOŚCI PODATKU AKCYZOWEGO
+Ośmiocyfrowy kod CN
+Lp.
+a
+b
+19.
+24.
+Razem:
+Ilość energii elektrycznej
+w MWh
+(z dokładnością do trzech
+miejsc po przecinku)
+Stawka podatku
+akcyzowego
+(w zł/MWh)
+c
+20.
+25.
+d
+21.
+26.
+29.
+Podatek akcyzowy4)
+Zwolnienie od podatku
+akcyzowego
+(zaznaczyć właściwy kwadrat)
+e
+f
+zł
+23.
+❑ tak / ❑ nie
+zł
+28.
+❑ tak / ❑ nie
+22.
+27.
+30.
+zł
+Zwolnienia
+Suma kwot z pól 32, 34, 36, 38 i 40.
+31.
+zł
+AKC-EN(10)
+1/2
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY.
+Składanie w postaci elektronicznej: www.puesc.gov.pl
+zwolnienie od podatku akcyzowego energii elektrycznej na podstawie art. 30 ust. 7a
+pkt 1 ustawy
+32.
+Ilość wykorzystanej w ten sposób energii elektrycznej w MWh
+(z dokładnością do trzech miejsc po przecinku)
+33.
+zwolnienie od podatku akcyzowego energii elektrycznej na podstawie art. 30 ust. 7a
+pkt 2 ustawy
+34.
+Ilość wykorzystanej w ten sposób energii elektrycznej w MWh
+(z dokładnością do trzech miejsc po przecinku)
+35.
+zwolnienie od podatku akcyzowego energii elektrycznej na podstawie art. 30 ust. 7a
+pkt 3 ustawy
+36.
+Ilość wykorzystanej w ten sposób energii elektrycznej w MWh
+(z dokładnością do trzech miejsc po przecinku)
+37.
+zwolnienie od podatku akcyzowego energii elektrycznej na podstawie art. 30 ust. 7a
+pkt 4 ustawy
+38.
+Ilość wykorzystanej w ten sposób energii elektrycznej w MWh
+(z dokładnością do trzech miejsc po przecinku)
+39.
+pozostałe zwolnienia od podatku akcyzowego energii elektrycznej
+zł
+zł
+zł
+zł
+40.
+zł
+Obniżenia
+41.
+Razem zwolnienia i obniżenia
+Suma kwot z poz. 31 i 41 nie może przekroczyć kwoty z poz. 30.
+42.
+Podatek akcyzowy do zapłaty
+Od kwoty wykazanej w poz. 30 należy odjąć kwotę z poz. 42.
+43.
+zł
+zł
+4)
+zł
+D. PODPIS PODATNIKA LUB OSOBY REPREZENTUJĄCEJ PODATNIKA
+44. Imię
+45. Nazwisko
+46. Podpis podatnika lub osoby reprezentującej podatnika
+47. Identyfikator podatkowy NIP/numer PESEL(niepotrzebne skreślić) osoby składającej podpis
+48. Data wypełnienia deklaracji (dzień – miesiąc – rok)
+-
+-
+49. Numer telefonu i adres e-mail podatnika lub osoby reprezentującej podatnika (pozycja nieobowiązkowa)
+E. ADNOTACJE URZĘDU SKARBOWEGO5)
+50. Uwagi urzędu skarbowego
+51. Identyfikator przyjmującego formularz
+1)
+2)
+3)
+4)
+5)
+52. Podpis przyjmującego formularz
+Objaśnienia
+Zgodnie z art. 81 albo art. 81b § 1a ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa. W przypadku korekty, o której mowa w art. 81 §
+2b (tj. gdy z korekty deklaracji wynika nadpłata w wysokości większej niż 10 000 zł) albo art. 81b § 1a ustawy z dnia 29 sierpnia 1997 r. –
+Ordynacja podatkowa, korektę składa się wraz z uzasadnieniem przyczyn korekty.
+Dotyczy podatników niebędących osobami fizycznymi.
+Dotyczy podatników będących osobami fizycznymi.
+Kwoty podatków zaokrągla się do pełnych złotych w ten sposób, że końcówki kwot wynoszące mniej niż 50 groszy pomija się,
+a końcówki kwot wynoszące 50 i więcej groszy podwyższa się do pełnych złotych – zgodnie z art. 63 § 1 ustawy z dnia 29 sierpnia 1997 r. –
+Ordynacja podatkowa.
+Część E nie jest wypełniana w przypadku otrzymania przez urząd skarbowy deklaracji za pomocą środków komunikacji elektronicznej.
+Pouczenia
+W przypadku niewpłacenia w obowiązującym terminie podatku z poz. 43 lub wpłacenia go w niepełnej wysokości niniejsza deklaracja stanowi
+podstawę do wystawienia tytułu wykonawczego zgodnie z przepisami ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym
+w administracji.
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie podatku na uszczuplenie grozi odpowiedzialność przewidziana w Kodeksie karnym
+skarbowym.
+AKC-EN(10)
+2/2

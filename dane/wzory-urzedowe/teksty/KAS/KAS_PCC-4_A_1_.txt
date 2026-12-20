@@ -1,0 +1,93 @@
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+1. Identyfikator podatkowy NIP / numer PESEL
+(niepotrzebne skreślić)
+podatnika
+2. Nr dokumentu
+3. Status
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+PCC-4/A
+INFORMACJA O POZOSTAŁYCH PODATNIKACH
+4. Miesiąc
+6. Nr załącznika1)
+5. Rok
+ZA
+└────┴────┘
+└────┴────┘
+└────┴────┴────┴────┘
+Załącznik do deklaracji PCC-4.
+A. MIEJSCE I CEL SKŁADANIA INFORMACJI
+7. Urząd skarbowy, do którego jest adresowana informacja2)
+8. Cel złożenia informacji (zaznaczyć właściwy kwadrat):
+❑1. złożenie informacji
+❑2. korekta informacji
+3)
+B. DANE PODATNIKA
+* - dotyczy podatnika niebędącego osobą fizyczną
+** - dotyczy podatnika będącego osobą fizyczną
+B.1. DANE IDENTYFIKACYJNE
+9. Rodzaj podatnika (zaznaczyć właściwy kwadrat):
+1. podatnik niebędący osobą fizyczną
+10. Nazwa pełna * / Nazwisko, pierwsze imię, data urodzenia **
+❑
+❑2. osoba fizyczna
+11. Nazwa skrócona * / Imię ojca, imię matki **
+B.2. ADRES SIEDZIBY * / AKTUALNY ADRES ZAMIESZKANIA **
+12. Kraj
+13. Województwo
+15. Gmina
+14. Powiat
+16. Ulica
+17. Nr domu
+19. Miejscowość
+18. Nr lokalu
+20. Kod pocztowy
+C. DANE IDENTYFIKACYJNE PODATNIKA WYMIENIONEGO W CZĘŚCI B DEKLARACJI PCC-4
+* - dotyczy podatnika niebędącego osobą fizyczną
+21. Identyfikator podatkowy NIP / numer PESEL
+(niepotrzebne skreślić)
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+** - dotyczy podatnika będącego osobą fizyczną
+22. Rodzaj podatnika (zaznaczyć właściwy kwadrat)
+❑1. podatnik niebędący osoba fizyczną ❑2. osoba fizyczna
+23. Nazwa pełna * / Nazwisko, pierwsze imię, data urodzenia **
+D. PODATEK DO ZAPŁATY
+Należny podatek do zapłaty
+24.
+Kwota z poz. 34 deklaracji PCC-4
+zł
+E. PODPIS PODATNIKA ALBO OSÓB REPREZENTUJĄCYCH PODATNIKA
+E.1. PODPIS PODATNIKA
+25. Data wypełnienia (dzień-miesiąc-rok)
+26. Podpis podatnika
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+PCC-4/A(1)
+1/2
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.mf.gov.pl
+E.2. PODPISY OSÓB REPREZENTUJĄCYCH PODATNIKA
+27. Imię
+28. Nazwisko
+29. Data wypełnienia (dzień-miesiąc-rok)
+30. Podpis osoby reprezentującej podatnika
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+31. Imię
+32. Nazwisko
+33. Data wypełnienia (dzień-miesiąc-rok)
+34. Podpis osoby reprezentującej podatnika
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+Objaśnienia
+1)
+2)
+3)
+Należy podać kolejny numer załącznika.
+Informację należy złożyć w urzędzie skarbowym, w którym została złożona deklaracja PCC-4.
+Zgodnie z przepisami Ordynacji podatkowej.
+Pouczenia
+W przypadku niewpłacenia w obowiązującym terminie należnego podatku od czynności cywilnoprawnych z poz. 24 lub wpłacenia go w niepełnej
+wysokości niniejsza informacja stanowi podstawę do wystawienia tytułu wykonawczego zgodnie z przepisami o postępowaniu egzekucyjnym
+w administracji.
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie podatku na uszczuplenie grozi odpowiedzialność przewidziana w Kodeksie karnym
+skarbowym.
+PCC-4/A(1)
+2/2

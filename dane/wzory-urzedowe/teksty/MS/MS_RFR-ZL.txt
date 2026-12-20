@@ -1,0 +1,253 @@
+Załącznik nr 17
+
+RFR-ZL
+
+Załącznik do wniosku
+o zmianę danych
+w rejestrze fundacji rodzinnych
+
+Rejestr
+Fundacji
+Rodzinnej
+
+ZMIANA –
+PEŁNOMOCNIK FUNDACJI RODZINNEJ
+
+DANE FUNDACJI RODZINNEJ (zgodne z podanymi we wniosku)
+Nazwa
+
+Część I
+I.1
+
+DANE PEŁNOMOCNIKA FUNDACJI RODZINNEJ
+1.
+
+Wpis dotyczy:
+
+1)
+2)
+
+3)
+4)
+
+1.
+
+Wykreślenia jednego pełnomocnika i wpisania
+nowego pełnomocnika
+
+3.
+
+Wykreślenia pełnomocnika
+
+2.
+
+Zmiany danych pełnomocnika
+
+4.
+
+Wpisania ustanowionego pełnomocnika
+
+W przypadku zaznaczenia kwadratu 1 należy w polach oznaczonych numerami od 3 do 5 wpisać dane osoby, która jest wykreślana,
+a w polach oznaczonych numerami od 7 do 18 wpisać dane nowej osoby.
+W przypadku zaznaczenia kwadratu 2 należy w polach oznaczonych numerami od 3 do 5 wpisać dotychczasowe dane identyfikujące
+osobę, a w polach oznaczonych numerami od 6 do 18 wpisać te dane, które uległy zmianie, przy czym:
+• jeśli zmiana dotyczy nazwiska dwuczłonowego, należy wpisać oba jego człony,
+• w przypadku zmiany jednego z imion należy wpisać oba imiona.
+W przypadku zaznaczenia kwadratu 3 należy wypełnić pola oznaczone numerami od 3 do 5, a pola oznaczone numerami od 7 do 18
+przekreślić.
+W przypadku zaznaczenia kwadratu 4 należy wypełnić pola oznaczone numerami od 7 do 18, a pola oznaczone numerami od 3 do 5
+przekreślić.
+
+Dane pełnomocnika, którego dotyczy zmiana lub wykreślenie
+2.
+
+Określenie pełnomocnictwa: Pełnomocnictwo ogólne
+
+3.
+
+Nazwisko
+
+5.
+
+Numer PESEL / Data urodzenia*
+
+4.
+
+Imiona
+
+Dane nowego pełnomocnika lub nowe dane pełnomocnika w przypadku zmiany danych
+6.
+
+Określenie pełnomocnictwa:
+
+Pełnomocnictwo ogólne
+7.
+
+Nazwisko
+
+8.
+
+9.
+
+Numer PESEL / Data urodzenia*
+
+Imiona
+
+I.2
+
+NOWY ADRES DLA KORESPONDENCJI PEŁNOMOCNIKA FUNDACJI RODZINNEJ
+
+10.
+
+Województwo
+
+11.
+
+Powiat
+
+12.
+
+Gmina
+
+13.
+
+Miejscowość
+
+14.
+
+Ulica
+
+17.
+
+Kod pocztowy
+
+15. Nr domu
+
+18.
+
+16. Nr lokalu
+
+Poczta
+
+RFR-ZL 1/2
+
+I.3
+
+DANE PEŁNOMOCNIKA FUNDACJI RODZINNEJ
+Wpis dotyczy:
+
+1.
+
+1)
+2)
+
+3)
+4)
+
+1.
+
+Wykreślenia jednego pełnomocnika i wpisania
+nowego pełnomocnika
+
+3.
+
+Wykreślenia pełnomocnika
+
+2.
+
+Zmiany danych pełnomocnika
+
+4.
+
+Wpisania ustanowionego pełnomocnika
+
+W przypadku zaznaczenia kwadratu 1 należy w polach oznaczonych numerami od 3 do 5 wpisać dane osoby, która jest wykreślana,
+a w polach oznaczonych numerami od 7 do 18 wpisać dane nowej osoby.
+W przypadku zaznaczenia kwadratu 2 należy w polach oznaczonych numerami od 3 do 5 wpisać dotychczasowe dane identyfikujące
+osobę, a w polach oznaczonych numerami od 7 do 18 wpisać te dane, które uległy zmianie, przy czym:
+• jeśli zmiana dotyczy nazwiska dwuczłonowego, należy wpisać oba jego człony,
+• w przypadku zmiany jednego z imion należy wpisać oba imiona.
+W przypadku zaznaczenia kwadratu 3 należy wypełnić pola oznaczone numerami od 3 do 5, a pola oznaczone numerami od 6 do 18
+przekreślić.
+W przypadku zaznaczenia kwadratu 4 należy wypełnić pola oznaczone numerami od 6 do 18, a pola oznaczone numerami od 3 do 5
+przekreślić.
+
+Dane pełnomocnika, którego dotyczy zmiana lub wykreślenie
+2.
+
+Określenie pełnomocnictwa: Pełnomocnictwo ogólne
+
+3.
+
+Nazwisko
+
+5.
+
+Numer PESEL / Data urodzenia*
+
+4.
+
+Imiona
+
+Dane nowego pełnomocnika lub nowe dane pełnomocnika w przypadku zmiany danych
+6.
+
+Określenie osoby:
+
+7.
+
+Nazwisko lub pierwszy człon nazwiska złożonego
+
+9.
+
+Numer PESEL / Data urodzenia*
+
+Pełnomocnik
+8.
+
+Drugi człon nazwiska złożonego
+
+I.4
+
+NOWY ADRES DLA KORESPONDENCJI PEŁNOMOCNIKA FUNDACJI RODZINNEJ
+
+10.
+
+Województwo
+
+11.
+
+Powiat
+
+12.
+
+Gmina
+
+13
+
+Miejscowość
+
+14.
+
+Ulica
+
+17.
+
+Kod pocztowy
+
+15. Nr domu
+
+18.
+
+16. Nr lokalu
+
+Poczta
+
+Część II
+II.1
+
+PODPISY OSÓB SKŁADAJĄCYCH WNIOSEK
+
+* Niepotrzebne skreślić.
+
+RFR-ZL 2/2

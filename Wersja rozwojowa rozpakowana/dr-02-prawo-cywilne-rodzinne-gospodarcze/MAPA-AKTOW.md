@@ -36,7 +36,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 
 | Akt / zakres | Bieżąca podstawa | Moduł / routing | Status runtime |
 |---|---|---|---|
-| Kodeks rodzinny i opiekuńczy — rozwód, separacja, alimenty, władza rodzicielska, kontakty z dzieckiem | Dz.U. 2026 poz. 236 t.j. ze zm. | `mod-KRO-rodzinne` | 🟢 B+/COV |
+| Kodeks rodzinny i opiekuńczy — rozwód, separacja, alimenty, alimenty na dziecko, władza rodzicielska, kontakty z dzieckiem | Dz.U. 2026 poz. 236 t.j. ze zm. | `mod-KRO-rodzinne` | 🟢 B+/COV |
 | KRO — zawarcie małżeństwa / bigamia / transgraniczne | jw. + właściwe prawo międzynarodowe | `mod-KRO-zawarcie-malzenstwa-bigamia-transgraniczne` | ✅ aktywny; fresh gate |
 | KRO — przysposobienie | jw. + Konwencja haska 1993 | `mod-KRO-przysposobienie-adopcja-miedzynarodowa` | ✅ aktywny |
 | KRO — opieka i kuratela | jw. | `mod-KRO-opieka-i-kuratela` | ✅ aktywny |
@@ -90,7 +90,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | Ochrona praw lokatorów | Dz.U. 2023 poz. 725 t.j. ze zm. | `mod-ustawa-ochrona-praw-lokatorow-najem-eksmisja` | 🟢 B+/COV |
 | Kaucja przy najmie lokalu | ustawa o ochronie praw lokatorów — aktualne brzmienie na dzień sprawy | `mod-kaucja-najem-lokalu` | ✅ aktywny; fresh gate |
 | Ustawa deweloperska / ochrona nabywcy | Dz.U. 2026 poz. 880 t.j.; po t.j.: 2026/1077 art. 1 (art. 19b ust. 1, 2a–2b — dane w formie dokumentu elektronicznego, od 11.11.2026) ✅ [VER] ELI 2026-11-11 | `mod-ustawa-deweloperska` | ✅ aktywny; fresh gate |
-| Własność lokali | Dz.U. 2026 poz. 232 t.j. ze zm. | `mod-ustawa-spoldzielnie-wlasnosc-lokali` | 🟢 B+/COV |
+| Własność lokali — wspólnota mieszkaniowa, uchwała wspólnoty, zaskarżenie uchwały, zarząd, zaliczki na koszty | Dz.U. 2026 poz. 232 t.j. ze zm. | `mod-ustawa-spoldzielnie-wlasnosc-lokali` | 🟢 B+/COV |
 | Księgi wieczyste i hipoteka (wpis, odmowa wpisu, skarga na orzeczenie referendarza, niezgodność treści księgi z rzeczywistym stanem prawnym, zakup mieszkania — sprawdzenie księgi) | Dz.U. 2026 poz. 1066 t.j. ze zm. | `mod-KW-ksiega-wieczysta-zakup-nieruchomosci` | 🟢 B+/COV |
 | Prawo spółdzielcze | Dz.U. 2026 poz. 521 t.j. ze zm. | `mod-prawo-spoldzielcze` | 🟢 B+/COV |
 | Spółdzielnie mieszkaniowe | Dz.U. 2026 poz. 889 t.j. ze zm. | `mod-ustawa-spoldzielnie-mieszkaniowe` | 🟢 B+/COV |
@@ -114,6 +114,8 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | Zwrot korzyści uzyskanych niesłusznie kosztem Skarbu Państwa (1990) — historyczna | Dz.U. 1990 poz. 255 (akt pierwotny; termin z art. 2 upłynął 23.07.1991) ✅ [VER] ELI 2026-12-02 | `mod-ustawa-zwrot-korzysci-Skarb-Panstwa-1990` | 🟡 historyczna; brak nowych roszczeń |
 | Podmioty obsługujące kredyty i nabywcy kredytów (NPL) | Dz.U. 2025 poz. 146 (akt pierwotny, w życie 19.02.2025) ✅ [VER] ELI 2026-12-02 | `mod-ustawa-podmioty-obslugujace-kredyty-nabywcy` | 🟢 B; fresh gate |
 | OIPE / PEPP — ogólnoeuropejski indywidualny produkt emerytalny | Dz.U. 2023 poz. 1843 (akt pierwotny); zm. 2026/1206 [OD 2027-01-11: 2026/1206] (art. 39 — art. 9) ✅ [VER] ELI 2026-12-02 | `mod-ustawa-OIPE-PEPP` | 🟢 B; fresh gate |
+| Ustawa o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej | Dz.U. 2026 poz. 823 t.j. (zm. po t.j.: 2026/1098 [OD 2027-01-01], 2026/1206 [OD 2027-01-11]) ✅ [VER] ELI 2026-12-19 | `mod-ustawa-reklamacje-rynek-finansowy-rzecznik-finansowy` | ✅ aktywny; kwalifikatory |
+| Ustawa o rodzinnych ogrodach działkowych | Dz.U. 2021 poz. 1073 t.j. ✅ [VER] ELI 2026-12-19 | `mod-ustawa-rodzinne-ogrody-dzialkowe` | ✅ aktywny; kwalifikatory |
 | Przepisy wprowadzające ustawę - Prawo przedsiębiorców oraz inne ustawy dotyczące działalności gospodarczej | Dz.U. 2018 poz. 650 (akt pierwotny; przepisy intertemporalne) ✅ [VER] ELI 2026-12-02 | `mod-przepisy-wprowadzajace-DR02` | B; intertemporalne |
 | Przepisy wprowadzające ustawę o zasadach zarządzania mieniem państwowym | Dz.U. 2016 poz. 2260 (akt pierwotny; przepisy intertemporalne) ✅ [VER] ELI 2026-12-02 | `mod-przepisy-wprowadzajace-DR02` | B; intertemporalne |
 | Przepisy wprowadzające ustawę o działalności pożytku publicznego i o wolontariacie | Dz.U. 2003 poz. 874 (akt pierwotny; przepisy intertemporalne) ✅ [VER] ELI 2026-12-02 | `mod-przepisy-wprowadzajace-DR02` | B; intertemporalne |
@@ -150,7 +152,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 <!-- migawka:start -->
 ## Migawka stanu prawnego
 
-**Zamknięcie stanu:** 2026-12-18 — teksty jednolite i nowelizacje po nich według ELI na ten dzień (`audyt-systemu-v4/scripts/migawka_stanu.py --zamknij`, METODYKA-MODULY-DR W-8). Następne sprawdzenie bada akty ogłoszone po 2026-12-18 (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku co najmniej jednego modułu — do wdrożenia (W-2…W-6), nie stan pozytywny.
+**Zamknięcie stanu:** 2026-12-19 — teksty jednolite i nowelizacje po nich według ELI na ten dzień (`audyt-systemu-v4/scripts/migawka_stanu.py --zamknij`, METODYKA-MODULY-DR W-8). Następne sprawdzenie bada akty ogłoszone po 2026-12-19 (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku co najmniej jednego modułu — do wdrożenia (W-2…W-6), nie stan pozytywny.
 
 | Akt — t.j. albo akt pierwotny (ELI) | Nowelizacje po t.j. / po ogłoszeniu znane w migawce | Otwarte w modułach | Moduły |
 |---|---|---|---|
@@ -166,6 +168,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | DU/2018/2017 | DU/2026/1073 (od 2027-05-11), DU/2025/1792 (od 2027-06-17) | — | 2 |
 | DU/2019/1631 | — | — | 1 |
 | DU/2020/2261 | DU/2026/316 (od 2026-03-27), DU/2026/346 (od 2028-09-30) | — | 1 |
+| DU/2021/1073 | — | — | 1 |
 | DU/2022/282 | — | — | 2 |
 | DU/2022/1007 | — | — | 1 |
 | DU/2022/1722 | DU/2024/96 (od 2024-01-26), DU/2024/1222 (od 2024-11-10), DU/2026/1003 (od 2026-10-28), DU/2026/1296 (od 2026-11-06) | — | 1 |
@@ -197,13 +200,15 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | DU/2026/232 | — | — | 1 |
 | DU/2026/236 | — | — | 13 |
 | DU/2026/393 | — | — | 1 |
+| DU/2026/399 | DU/2026/912 (od 2026-07-31), DU/2026/875 (od 2027-01-01), DU/2026/1542 (od 2027-01-01) | — | 1 |
 | DU/2026/468 | DU/2026/473 (od 2026-07-08), DU/2026/830 (od 2026-07-08), DU/2026/1003 (od 2026-10-28), DU/2026/1046 (od 2026-11-05), DU/2026/1296 (od 2026-11-06), DU/2026/1608 (od 2027-01-03) | — | 24 |
 | DU/2026/490 | DU/2026/421 (od 2026-04-14), DU/2026/638 (od 2026-05-28), DU/2026/760 (od 2026-06-12), DU/2026/882 (od 2026-07-16), DU/2026/901 (od 2026-07-21), DU/2026/1600 (od 2026-12-18), DU/2026/1657 (od 2027-03-01) | — | 2 |
 | DU/2026/521 | — | — | 1 |
 | DU/2026/533 | DU/2026/1206 (od 2027-01-11), DU/2026/1605 (od 2028-01-01) | — | 16 |
 | DU/2026/558 | — | — | 1 |
 | DU/2026/783 | — | — | 2 |
-| DU/2026/795 | — | — | 23 |
+| DU/2026/795 | — | — | 29 |
+| DU/2026/823 | DU/2026/1098 (od 2027-01-01), DU/2026/1206 (od 2027-01-11) | — | 1 |
 | DU/2026/830 | — | — | 1 |
 | DU/2026/880 | DU/2026/1077 (od 2026-11-11) | — | 1 |
 | DU/2026/881 | — | — | 1 |

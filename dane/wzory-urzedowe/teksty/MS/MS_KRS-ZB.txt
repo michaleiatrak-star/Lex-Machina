@@ -1,0 +1,186 @@
+ZMIANA – WSPÓLNICY SPÓŁKI JAWNEJ,
+KOMPLEMENTARIUSZE SPÓŁKI
+KOMANDYTOWO-AKCYJNEJ
+
+KRS-ZB
+CORS
+
+Zał cznik do wniosku o zmian danych
+w rejestrze przedsi biorców
+
+Centrum Ogólnopolskich Rejestrów S dowych
+
+Krajowy Rejestr
+S dowy
+
+DANE PODMIOTU (zgodne z podanymi we wniosku)
+Nazwa / firma
+
+Je li wspólników / komplementariuszy, których dane uległy zmianie, jest wi cej ni jeden, informacje o pozostałych nale y wpisa w kolejnych
+egzemplarzach zał cznika KRS-ZB.
+
+Cz
+
+I
+
+I.1
+
+DANE WSPÓLNIKA / KOMPLEMENTARIUSZA
+1.
+
+Wpis dotyczy:
+
+1)
+2)
+
+3)
+4)
+
+1.
+
+Wykre lenia jednego i wpisania nowego
+wspólnika
+
+3.
+
+Wykre lenia wspólnika
+
+2.
+
+Zmiany danych wspólnika
+
+4.
+
+Wpisania nowego wspólnika
+
+W przypadku zaznaczenia kwadratu 1 nale y w polach o numerach od 2 do 9 wpisa dane osoby wykre lanej, a w polach o numerach od
+10 do 21 dane nowej osoby.
+W przypadku zaznaczenia kwadratu 2 nale y w polach o numerach od 2 do 9 wpisa dane dotychczasowe identyfikuj ce osob , a w polach
+o numerach od 11 do 21 tylko te dane, które uległy zmianie, pozostałe pola przekre laj c. Przy czym:
+• je li zmiana dotyczy nazwiska dwuczłonowego, nale y wpisa oba jego człony,
+• w przypadku zmiany jednego z imion nale y wpisa oba imiona.
+W przypadku zaznaczenia kwadratu 3 nale y wypełni pola o numerach od 2 do 9, a pola o numerach od 10 do 21 przekre li .
+W przypadku zaznaczenia kwadratu 4 nale y wypełni pola o numerach od 10 do 21, a pola o numerach od 2 do 9 przekre li .
+
+Dane wspólnika, którego dotyczy zmiana lub wykre lenie
+2.
+
+Czy wspólnik jest osob fizyczn ?
+
+(Je li zaznaczono odpowied „TAK”, pola o numerach 8 i 9 nale y przekre li .)
+
+3. Nazwa / firma / nazwisko lub pierwszy człon nazwiska
+zło onego
+
+4.
+
+Drugi człon nazwiska zło onego
+
+5.
+
+Pierwsze imi
+
+6.
+
+Drugie imi
+
+7.
+
+Numer PESEL
+
+8.
+
+Numer KRS
+
+9.
+
+Numer identyfikacyjny REGON
+
+TAK
+
+NIE
+
+Dane nowego wspólnika lub nowe dane wspólnika w przypadku zmiany danych
+•
+•
+
+Je li wpis dotyczy osoby, której dane uległy zmianie, pole oznaczone numerem 10 nale y przekre li .
+W polach o numerach od 18 do 21 odpowied „BEZ ZMIAN” dotyczy wył cznie osoby, której dane ulegaj zmianie.
+
+10. Czy wspólnik jest osob fizyczn ?
+
+(Je li zaznaczono odpowied „TAK”, pola o numerach 16 i 17 nale y przekre li .)
+
+11. Nazwa / firma / nazwisko lub pierwszy człon nazwiska
+zło onego
+
+12. Drugi człon nazwiska zło onego
+
+13. Pierwsze imi
+
+14. Drugie imi
+
+TAK
+
+NIE
+
+15. Numer PESEL
+
+KRS-ZB
+
+1/2
+
+16. Numer KRS
+
+17. Numer identyfikacyjny REGON
+
+Informacje o wspólniku / komplementariuszu b d cym osob fizyczn
+18. Czy wspólnik / komplementariusz pozostaje w zwi zku mał e skim?
+(Je li zaznaczono odpowied „NIE”, pola o numerach 19 i 20 nale y
+przekre li .)
+
+19. Czy została zawarta mał e ska umowa maj tkowa?
+20. Czy powstała rozdzielno
+
+maj tkowa mi dzy mał onkami?
+
+21. Czy wspólnik / komplementariusz ma ograniczon zdolno
+czynno ci prawnych?
+
+Cz
+
+II
+
+II.1
+
+PODPISY OSÓB SKŁADAJ CYCH WNIOSEK
+
+do
+
+TAK
+
+NIE
+
+BEZ ZMIAN
+
+TAK
+
+NIE
+
+BEZ ZMIAN
+
+TAK
+
+NIE
+
+BEZ ZMIAN
+
+TAK
+
+NIE
+
+BEZ ZMIAN
+
+KRS-ZB
+
+2/2

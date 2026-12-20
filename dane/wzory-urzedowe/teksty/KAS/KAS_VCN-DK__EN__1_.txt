@@ -1,0 +1,116 @@
+POLTAX
+WHITE FIELDS ARE TO BE COMPLETED BY THE TAXABLE PERSON. READ THE EXPLANATIONS BEFORE COMPLETING THE TAX RETURN.
+1. Code of the Member State of identification
+2. VAT identification number of the foreign entity in the non-Union scheme
+3. Document No.
+4. Status
+EU └────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+└────┴────┘
+VCN-DK
+CORRECTION TO THE TAX RETURN FOR VAT SETTLEMENT OUTSIDE
+THE NON-UNION SCHEME BY FOREIGN ENTITIES FOR WHICH THE
+REPUBLIC OF POLAND IS A MEMBER STATE OF CONSUMPTION
+5. Quarter
+for
+Legal grounds:
+To be submitted by:
+6. Year
+└────┘
+└────┴────┴────┴────┘
+Article 133a(1) of the Act of 11 March 2004 on tax on goods and services (Journal of Laws of 2022, item 931, as amended),
+hereinafter referred to as the “Act”.
+Foreign entities referred to in Article 131(2) of the Act for which the Republic of Poland is the Member State of consumption referred
+to in Article 131(3a) of the Act, in the event of the expiry of the deadline referred to in Article 61(2) and in the cases referred to in
+Article 61a(1) of Council Implementing Regulation (EU) No 282/2011 of 15 March 2011 laying down implementing measures for
+Directive 2006/112/EC on the common system of value added tax (OJ L 77, 23.3.2011, p. 1, as amended), hereinafter referred to
+as “Implementing Regulation 282/2011”1)
+A. PLACE AND PURPOSE OF SUBMITTING THE TAX RETURN
+7. Tax Office to which the tax return is addressed
+ŁÓDZKI URZĄD SKARBOWY W ŁODZI
+8. Purpose of submitting the tax return:
+❑ 1. correction to the tax return
+9. Reason for submitting the correction to the tax return (check the relevant box):
+❑ 1. expiry of the 3-year period from the date on which the tax return was required to be submitted ❑ 2. discontinuation of the use of the non-Union scheme
+❑ 3. exclusion from the non-Union scheme
+❑ 4. change of the Member State of identification
+10. Date of completion (day–month-year)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+B. DETAILS OF THE FOREIGN ENTITY
+B.1. IDENTIFICATION DETAILS OF THE FOREIGN ENTITY
+11. Name of the foreign entity
+B.2. REGISTERED OFFICE ADDRESS
+12. Country
+13. Street
+14. House number
+16. Locality
+15. Flat number
+17. Postal code
+B.3. CONTACT DETAILS
+18. Telephone number of the foreign entity or its proxy
+19. E-mail address of the foreign entity or its proxy
+C. TAX SETTLEMENT
+C.1. CORRECTION TO THE VAT AMOUNT
+VAT amount resulting from the correction2) Currency
+Member State of consumption
+a
+b
+20.
+21.
+POLAND
+c
+22.
+EUR
+C.2. AMOUNT OF VAT TO BE PAID
+Amount of VAT to be paid
+Currency
+a
+23.
+b
+24.
+EUR
+VCN-DK(1) 1/2
+POLTAX
+WHITE FIELDS ARE TO BE COMPLETED BY THE TAXABLE PERSON. READ THE EXPLANATIONS BEFORE COMPLETING THE TAX RETURN.
+C.3. INFORMATION ON THE ACCOUNT FOR TAX PAYMENT
+25. Name of the bank
+26. Name of the account holder
+Łódzki Urząd Skarbowy w Łodzi
+Narodowy Bank Polski
+27. IBAN number
+28. BIC / SWIFT number
+PL54 1010 0071 2223 1071 3600 0000
+NBPLPLPW
+C.4. INFORMATION REQUIRED FOR TAX OVERPAYMENT SETTLEMENT
+29. Name of the bank
+30. Name of the account holder
+1. Numer IBAN / OBAN3)
+32. BIC / SWIFT number
+└────┴───⏊───┴───┴───┴───⏊───┴───┴───┴───⏊───┴───┴───┴───⏊───┴───┴───┴───⏊───┴───┴───┴───⏊───┴───┴───┴───┘ └────┴────┴────┴────┴────┴────┴────┴────┘
+C.5. TOTAL AMOUNT OF VAT TO BE PAID UNDER THE INITIAL TAX RETURN 4)
+33. Total amount of VAT to be paid
+34.
+EUR
+D. DETAILS OF THE PERSON SUBMITTING THE TAX RETURN
+35. First name and surname
+36. Telephone number
+37. E-mail address
+Explanations
+1)
+2)
+3)
+4)
+Pursuant to Article 61(2) of Implementing Regulation 282/2011 the amendments referred to in paragraph 1 shall be submitted electronically to the Member State of identification
+within three years of the date on which the initial return was required to be submitted.
+Pursuant to Article 61a(1) of Implementing Regulation 282/2011 a taxable person or an intermediary acting on his behalf shall submit his final VAT return and any late
+submissions of previous returns, and the corresponding payments, to the Member State which was the Member State of identification at the time of the cessation, exclusion
+or change where: he ceases to use one of the special schemes; he is excluded from one of the special schemes; he changes the Member State of identification in accordance
+with Article 57f. Any corrections to the final return and previous returns arising after the submission of the final return shall be discharged directly with the tax authorities of
+the Member State of consumption concerned.
+The VAT amount resulting from the correction shall only be a difference with respect to the amount previously shown in the settlement for a given period for the Member State
+of consumption being the Republic of Poland. The value of this amount may be negative.
+If the beneficiary’s bank, besides the bank account number, also uses/requires a clearing number (e.g. ABA – American Bankers Association in the USA, CC – Clearing
+Code in Canada), enter it in the box with the beneficiary’s bank number, at the beginning of this box, separating it from the account number with a dash.
+The amount means the total amount of VAT due for Poland as the state of consumption, to be paid, resulting from the initial t ax return.
+Instruction
+Stating untruth or concealing the truth, and thus exposing the tax to depletion, shall be subject to liability provided for in the Fiscal Penal Code.
+VCN-DK(1) 2/2

@@ -1,0 +1,154 @@
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA ORGAN. WYPEŁNIĆ NA MASZYNIE, KOMPUTEROWO LUB RĘCZNIE, DUŻYMI,
+DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+1. Identyfiktor Podatkowy NIP podatnika
+2. Nr dokumentu
+3. Status
+POG-5/A
+4. Numer załącznika
+1)
+ZAŁĄCZNIK DO DEKLARACJI DLA PODATKU OD GIER POG-5
+za
+5. Miesiąc
+6. Rok
+Załącznik jest przeznaczony dla podatników podatku od gier prowadzących kasyna gry, salony gry bingo pieniężne oraz
+urządzających zakłady wzajemne i loterie audioteksowe.
+A. DANE IDENTYFIKACYJNE PODATNIKA
+7. Nazwa pełna
+8. REGON
+B. DANE O ZEZWOLENIU/KONCESJI W przypadku gdy w ramach właściwości miejscowej jednego naczelnika urzędu
+skarbowego podatnik posiada więcej niż jedno zezwolenie/koncesję, podatnik powinien złożyć tyle załączników, ile zezwoleń/koncesji posiada.
+10. Data wydania zezwolenia/koncesji (dzień - miesiąc - rok)
+9. Numer zezwolenia/koncesji
+
+
+11. Organ wydający zezwolenie/koncesję
+C. OBLICZENIE WYSOKOŚCI PODATKU OD GIER
+Podstawa
+opodatkowania
+Rodzaj gry hazardowej
+Wysokość podatku
+Stawka podatku
+zł
+zł
+12.
+13.
+15.
+16.
+18.
+19.
+21.
+22.
+24.
+25.
+Gry cylindryczne w
+C.1
+%
+kasynie
+C.2
+C.3
+Gry na automatach w
+kasynie
+Kasyna gry2)
+C.4
+C.5
+1)
+2)
+14.
+Gry w karty z wyłączeniem
+pokera rozgrywanego w
+formie turnieju gry pokera
+%
+20.
+%
+Gra w kości
+Salony gry
+bingo pieniężne
+17.
+23.
+%
+26.
+Gra bingo pieniężne
+%
+Należy podać kolejny numer załącznika.
+W przypadku gdy suma wypłaconych lub uzyskanych wygranych jest wyższa niż suma wpłaconych stawek, w kolumnie Podstawa opodatkowania należy wpisać 0.
+POG-5/A(2)
+1/2
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA ORGAN. WYPEŁNIĆ NA MASZYNIE, KOMPUTEROWO LUB RĘCZNIE, DUŻYMI,
+DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+C.6
+C.7
+C.8
+C.90
+Zakłady
+wzajemne
+C.10
+Odgadywanie wyników
+współzawodnictwa ludzi
+– zakłady urządzane w punktach
+przyjmowania zakładów wzajemnych
+27.
+28.
+Odgadywanie wyników
+współzawodnictwa ludzi
+- zakłady urządzane przez sieć Internet
+30.
+31.
+Odgadywanie wyników
+współzawodnictwa zwierząt
+– zakłady urządzane w punktach
+przyjmowania zakładów wzajemnych
+33.
+34.
+Odgadywanie wyników
+współzawodnictwa zwierząt
+- zakłady urządzane przez sieć Internet
+36.
+37.
+Zdarzenia wirtualne
+– zakłady urządzane w punktach
+przyjmowania zakładów wzajemnych
+39.
+40.
+42.
+43.
+%
+38.
+%
+41.
+%
+45.
+46.
+C.12
+Pozostałe rodzaje zakładów wzajemnych
+– zakłady urządzane w punktach
+przyjmowania zakładów wzajemnych
+Pozostałe rodzaje zakładów wzajemnych
+- zakłady urządzane przez sieć Internet
+48.
+49.
+44.
+%
+47.
+%
+50.
+%
+51.
+52.
+Loterie audioteksowe
+53.
+%
+54.
+Razem
+Suma kwot podatku z wierszy od C.1 do C.14. Kwotę tę należy przenieść do poz. 24 deklaracji POG-5
+POG-5A(2)
+35.
+%
+Zdarzenia wirtualne
+- zakłady urządzane przez sieć Internet
+C.14
+32.
+%
+C.11
+C.13
+29.
+2/2

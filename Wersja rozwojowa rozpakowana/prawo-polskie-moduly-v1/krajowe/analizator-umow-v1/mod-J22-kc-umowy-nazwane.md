@@ -1,7 +1,7 @@
 # J22 — umowy nazwane KC: checklista redakcji i przeglądu (prawo polskie)
 
 *Moduł `JUR:umowy-j22-kc-umowy-nazwane` — dodany 2026-12-19. KC t.j. Dz.U. 2026 poz. 795; 2026/507 [OD 2028-11-01] zmienia tylko art. 860 § 3–4 (nie dotyczy). Kwalifikatory odczytane z text.pdf t.j. w ELI 2026-12-19.*
-*Pełne kwalifikatory przepisów: DR-02 `mod-KC-umowy-nazwane` (części `kc-umowy-nazwane/czesc-01…04`). Przed powołaniem w umowie lub opinii pobierz brzmienie z ELI.*
+*Pełne kwalifikatory przepisów: DR-02 `mod-KC-umowy-nazwane` (części `kc-umowy-nazwane/czesc-01…05`). Przed powołaniem w umowie lub opinii pobierz brzmienie z ELI.*
 
 Kolejność przeglądu dla każdego typu: (1) kwalifikacja — czy nazwa odpowiada treści; (2) forma; (3) przepisy bezwzględnie obowiązujące; (4) luki, które wypełni KC (dispositive) — czy strony tego chcą; (5) terminy i przedawnienie do klauzul i kalendarza.
 

@@ -121,6 +121,7 @@ Brzmienie każdego powoływanego artykułu KPK czytać u źródła; tekst jednol
 
 | Akt / zakres | Bieżąca podstawa | Moduł / routing | Status runtime |
 |---|---|---|---|
+| Ustawa o ochronie i pomocy dla pokrzywdzonego i świadka | Dz.U. 2026 poz. 1306 t.j. ✅ [VER] ELI 2026-12-19 | `mod-ustawa-ochrona-pokrzywdzonego-swiadka` | ✅ aktywny; kwalifikatory |
 | Przepisy wprowadzające Kodeks postępowania w sprawach o wykroczenia | Dz.U. 2001 poz. 1149 (akt pierwotny; przepisy intertemporalne) ✅ [VER] ELI 2026-12-02 | `mod-przepisy-wprowadzajace-DR03` | B; intertemporalne |
 | Przepisy wprowadzające Kodeks karny skarbowy | Dz.U. 1999 poz. 931 (akt pierwotny; przepisy intertemporalne) ✅ [VER] ELI 2026-12-02 | `mod-przepisy-wprowadzajace-DR03` | B; intertemporalne |
 | Przepisy wprowadzające Kodeks postępowania karnego | Dz.U. 1997 poz. 556 (akt pierwotny; przepisy intertemporalne) ✅ [VER] ELI 2026-12-02 | `mod-przepisy-wprowadzajace-DR03` | B; intertemporalne |
@@ -138,7 +139,7 @@ Brzmienie każdego powoływanego artykułu KPK czytać u źródła; tekst jednol
 <!-- migawka:start -->
 ## Migawka stanu prawnego
 
-**Zamknięcie stanu:** 2026-12-18 — teksty jednolite i nowelizacje po nich według ELI na ten dzień (`audyt-systemu-v4/scripts/migawka_stanu.py --zamknij`, METODYKA-MODULY-DR W-8). Następne sprawdzenie bada akty ogłoszone po 2026-12-18 (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku co najmniej jednego modułu — do wdrożenia (W-2…W-6), nie stan pozytywny.
+**Zamknięcie stanu:** 2026-12-19 — teksty jednolite i nowelizacje po nich według ELI na ten dzień (`audyt-systemu-v4/scripts/migawka_stanu.py --zamknij`, METODYKA-MODULY-DR W-8). Następne sprawdzenie bada akty ogłoszone po 2026-12-19 (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku co najmniej jednego modułu — do wdrożenia (W-2…W-6), nie stan pozytywny.
 
 | Akt — t.j. albo akt pierwotny (ELI) | Nowelizacje po t.j. / po ogłoszeniu znane w migawce | Otwarte w modułach | Moduły |
 |---|---|---|---|
@@ -152,6 +153,7 @@ Brzmienie każdego powoływanego artykułu KPK czytać u źródła; tekst jednol
 | DU/2025/633 | DU/2026/347 (od 2026-03-18), DU/2026/421 (od 2026-04-14), DU/2026/901 (od 2026-07-21), DU/2026/846 (od 2026-10-01), DU/2026/1509 (od 2029-07-01) | — | 16 |
 | DU/2025/1298 | — | — | 1 |
 | DU/2026/490 | DU/2026/421 (od 2026-04-14), DU/2026/638 (od 2026-05-28), DU/2026/760 (od 2026-06-12), DU/2026/882 (od 2026-07-16), DU/2026/901 (od 2026-07-21), DU/2026/1600 (od 2026-12-18), DU/2026/1657 (od 2027-03-01) | — | 41 |
+| DU/2026/1306 | — | — | 1 |
 | DU/2026/1307 | DU/2026/1592 (od 2027-06-03) | — | 12 |
 | DU/2026/1336 | — | — | 16 |
 | DU/2026/1342 | DU/2026/1466 (od 2026-11-21) | — | 74 |

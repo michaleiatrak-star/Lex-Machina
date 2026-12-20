@@ -117,8 +117,60 @@ def read_document_text(path: Path) -> str:
             print("BŁĄD: obsługa .docx wymaga `pip install python-docx --break-system-packages`", file=sys.stderr)
             sys.exit(2)
         d = docx.Document(str(path))
-        return "\n".join(_docx_akapit(p) for p in _docx_akapity(d))
+        numer = _docx_numeracja(d)
+        return "\n".join(numer(p) + _docx_akapit(p) for p in _docx_akapity(d))
     return path.read_text(encoding="utf-8", errors="replace")
+
+
+def _docx_numeracja(d):
+    """Numer listy automatycznej (w:numPr) jako tekst: Word i docx-js nie zapisują „1.” w treści
+    akapitu, więc bez tego spis załączników i wyliczenia wyglądały na nienumerowane."""
+    W = "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}"
+    formaty = {}
+    try:
+        czesc = d.part.numbering_part.element
+        abstrakty = {}
+        for a in czesc.findall(W + "abstractNum"):
+            for lvl in a.findall(W + "lvl"):
+                fmt = lvl.find(W + "numFmt")
+                abstrakty[(a.get(W + "abstractNumId"), lvl.get(W + "ilvl"))] = fmt.get(W + "val") if fmt is not None else "decimal"
+        for n in czesc.findall(W + "num"):
+            ref = n.find(W + "abstractNumId")
+            if ref is None:
+                continue
+            for (aid, ilvl), fmt in abstrakty.items():
+                if aid == ref.get(W + "val"):
+                    formaty[(n.get(W + "numId"), ilvl)] = fmt
+    except (KeyError, NotImplementedError, AttributeError):
+        pass
+    liczniki = {}
+
+    def numer(p) -> str:
+        ppr = p._p.pPr
+        numpr = ppr.find(W + "numPr") if ppr is not None else None
+        styl = p.style if numpr is None else None
+        while numpr is None and styl is not None:  # numeracja ze stylu („List Number”) i jego bazy
+            sppr = styl.element.pPr
+            numpr = sppr.find(W + "numPr") if sppr is not None else None
+            styl = styl.base_style
+        if numpr is None:
+            return ""
+        nid, lvl = numpr.find(W + "numId"), numpr.find(W + "ilvl")
+        num_id = nid.get(W + "val") if nid is not None else None
+        ilvl = lvl.get(W + "val") if lvl is not None else "0"
+        if not num_id or num_id == "0":
+            return ""
+        fmt = formaty.get((num_id, ilvl), "decimal")
+        if fmt in ("bullet", "none"):
+            return "- " if fmt == "bullet" else ""
+        klucz = (num_id, ilvl)
+        liczniki[klucz] = liczniki.get(klucz, 0) + 1
+        for k in list(liczniki):  # poziom wyższy zeruje niższe
+            if k[0] == num_id and int(k[1]) > int(ilvl):
+                del liczniki[k]
+        return f"{liczniki[klucz]}. "
+
+    return numer
 
 
 def _docx_akapit(p) -> str:

@@ -1,0 +1,123 @@
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM
+1. Identyfikator podatkowy NIP/numer PESEL (niepotrzebne skreślić)1)
+2. Nr dokumentu
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+IL-1
+INFORMACJA O LASACH
+Podstawa prawna:
+Składający:
+Termin składania:
+Miejsce składania:
+Art. 6 ust. 2 i 6 ustawy z dnia 30 października 2002 r. o podatku leśnym (Dz. U. z 2019 r. poz. 888), zwanej dalej „ustawą”.
+Osoby fizyczne będące właścicielami lasów, posiadaczami samoistnymi lasów, użytkownikami wieczystymi lasów,
+posiadaczami lasów stanowiących własność Skarbu Państwa lub jednostki samorządu terytorialnego.
+W terminie 14 dni od dnia zaistnienia okoliczności uzasadniających powstanie albo wygaśnięcie obowiązku podatkowego
+lub od dnia zaistnienia zmian mających wpływ na wysokość opodatkowania, o których mowa w art. 5 ust. 4 ustawy.
+Organ podatkowy właściwy ze względu na miejsce położenia przedmiotów opodatkowania.
+A. MIEJSCE I CEL SKŁADANIA INFORMACJI
+3. Nazwa i adres siedziby organu podatkowego
+4. Cel złożenia formularza (zaznaczyć właściwy kwadrat):
+❑1. złożenie informacji
+❑2. korekta informacji
+2)
+5. Okres – od którego informacja obowiązuje
+(miesiąc - rok) └────┴────┘-└────┴────┴────┴────┘
+B. PODMIOT ZOBOWIĄZANY DO ZŁOŻENIA INFORMACJI
+6. Rodzaj podmiotu (zaznaczyć właściwy kwadrat):
+❑1. właściciel, użytkownik wieczysty lub posiadacz ❑2. współwłaściciel, współużytkownik wieczysty lub współposiadacz
+C. DANE PODATNIKA
+C.1. DANE IDENTYFIKACYJNE
+7. Nazwisko
+8. Pierwsze imię
+9. Identyfikator REGON (w przypadku osób fizycznych REGON podaje się, o ile został nadany)
+└────┴────┴────┴────┴────┴────┴────┴────┴────┘
+Pola 10, 11, 12 wypełnia osoba fizyczna w przypadku, gdy numer PESEL nie został nadany.
+10. Data urodzenia (dzień - miesiąc - rok)
+11. Imię ojca
+12. Imię matki
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+C.2. ADRES ZAMIESZKANIA
+13. Kraj
+16. Gmina
+14. Województwo
+15. Powiat
+17. Ulica
+18. Nr domu
+20. Miejscowość
+19. Nr lokalu
+21. Kod pocztowy
+C.3. ADRES DO DORĘCZEŃ Należy wypełnić tylko wówczas, gdy adres do doręczeń jest inny niż w części C.2.
+22. Kraj
+25. Gmina
+23. Województwo
+24. Powiat
+26. Ulica
+27. Nr domu
+29. Miejscowość
+28. Nr lokalu
+30. Kod pocztowy
+D. DANE O LASACH PODLEGAJĄCYCH OPODATKOWANIU
+Powierzchnia w ha3)
+Lasy
+(z wyjątkiem lasów wchodzących w skład rezerwatów
+przyrody i parków narodowych)
+Lasy wchodzące w skład rezerwatów przyrody
+i parków narodowych
+31.
+32.
+IL-1(1)
+1/2
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM
+E. INFORMACJA O ZAŁĄCZNIKACH Informację należy składać wraz z odpowiednimi załącznikami, które stanowią jej integralną
+część.
+33. Liczba załączników ZIL-1
+34. Liczba załączników ZIL-2
+└────┴────┴────┘
+└────┴────┴────┘
+35. Dołączono załącznik ZIL-3
+❑1. tak
+❑2. nie
+F. DODATKOWE INFORMACJE
+Podanie informacji w części F nie jest obowiązkowe.
+4)
+4)
+36. Telefon podatnika / osoby reprezentującej podatnika
+37. E-mail podatnika / osoby reprezentującej podatnika
+38. Inne (np. określenie zdarzenia powodującego obowiązek złożenia informacji lub korekty informacji)
+G. PODPIS PODATNIKA (PODATNIKÓW) / OSOBY (OSÓB) REPREZENTUJĄCEJ PODATNIKA
+G.1. PODPIS PODATNIKA (1) / OSOBY REPREZENTUJĄCEJ PODATNIKA (1)4)
+Dotyczy podatnika wskazanego w części C.1.
+39. Pierwsze imię
+40. Nazwisko
+41. Data wypełnienia (dzień - miesiąc - rok)
+42. Podpis podatnika / osoby reprezentującej podatnika
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+G.2. PODPIS PODATNIKA (2) / OSOBY REPREZENTUJĄCEJ PODATNIKA (2)4)
+43. Pierwsze imię
+44. Nazwisko
+45. Data wypełnienia (dzień - miesiąc - rok)
+46. Podpis podatnika / osoby reprezentującej podatnika
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+G.3. PODPIS PODATNIKA (3) / OSOBY REPREZENTUJĄCEJ PODATNIKA (3)4)
+47. Pierwsze imię
+48. Nazwisko
+49. Data wypełnienia (dzień - miesiąc - rok)
+50. Podpis podatnika / osoby reprezentującej podatnika
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+H. ADNOTACJE ORGANU PODATKOWEGO
+51. Uwagi organu podatkowego
+1)
+2)
+3)
+4)
+Objaśnienia
+Numer PESEL wpisują podatnicy będący osobami fizycznymi objętymi rejestrem PESEL, nieprowadzący działalności gospodarczej
+lub niebędący zarejestrowanymi podatnikami podatku od towarów i usług. Identyfikator podatkowy NIP wpisują pozostali podatnicy.
+Zgodnie z przepisami Ordynacji podatkowej.
+Należy podać z dokładnością do czterech miejsc po przecinku.
+Niepotrzebne skreślić.
+Pouczenie
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie podatku na uszczuplenie grozi odpowiedzialność przewidziana w Kodeksie karnym
+skarbowym.
+IL-1(1)
+2/2

@@ -1,0 +1,320 @@
+POLTAX
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+1. Identyfikator podatkowy NIP podatnika
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+PIT/DS
+INFORMACJA O WYSOKOŚCI DOCHODU (STRATY)
+Z DZIAŁÓW SPECJALNYCH PRODUKCJI ROLNEJ
+3. Nr załącznika
+2. Rok
+w roku podatkowym
+└────┴────┘
+└────┴────┴────┴────┘
+Załącznik do zeznań: PIT-36 i PIT-36L.
+Wypełniają podatnicy uzyskujący przychody z działów specjalnych produkcji rolnej, którzy ustalają dochód na podstawie ksiąg rachunkowych lub
+podatkowej księgi przychodów i rozchodów.
+Małżonkowie, bez względu na sposób rozliczenia rocznego (indywidualnie czy wspólnie z małżonkiem), składają odrębny załącznik PIT/DS.
+W przypadku gdy części B i C są niewystarczające do podania wszystkich danych dotyczących działów specjalnych produkcji rolnej, należy wypełnić
+kolejny(e) załącznik(i) PIT/DS.
+UWAGA: Wykaz działów specjalnych produkcji rolnej z numerami i jednostkami miar znajduje się w części E.
+A. DANE IDENTYFIKACYJNE PODATNIKA
+5. Pierwsze imię
+4. Nazwisko
+6. Data urodzenia (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+B. DANE DOTYCZĄCE DZIAŁÓW SPECJALNYCH PRODUKCJI ROLNEJ
+Część B wypełniają podatnicy prowadzący działy specjalne produkcji rolnej indywidualnie.
+B.1. DANE DOTYCZĄCE DZIAŁU SPECJALNEGO PRODUKCJI ROLNEJ (1)
+B.1.1. OKREŚLENIE DZIAŁU SPECJALNEGO PRODUKCJI ROLNEJ
+7. Miejsce prowadzenia działu (adres)
+8. Rodzaj produkcji
+9. Numer działu
+10. Rozmiar
+B.1.2. DANE DOTYCZĄCE PRZYCHODÓW, KOSZTÓW, DOCHODÓW / STRAT (w zł i gr)
+Jeżeli wystąpiła strata, należy poprzedzić kwotę straty znakiem „─” (minus).
+11. Przychód
+13. Dochód / strata
+12. Koszty uzyskania przychodu
+,
+,
+,
+B.2. DANE DOTYCZĄCE DZIAŁU SPECJALNEGO PRODUKCJI ROLNEJ (2)
+B.2.1. OKREŚLENIE DZIAŁU SPECJALNEGO PRODUKCJI ROLNEJ
+7. Miejsce prowadzenia działu (adres)
+8. Rodzaj produkcji
+9. Numer działu
+10. Rozmiar
+B.2.2. DANE DOTYCZĄCE PRZYCHODÓW, KOSZTÓW, DOCHODÓW / STRAT (w zł i gr)
+Jeżeli wystąpiła strata, należy poprzedzić kwotę straty znakiem „─” (minus).
+11. Przychód
+13. Dochód / strata
+12. Koszty uzyskania przychodu
+,
+,
+,
+B.3. DANE DOTYCZĄCE DZIAŁU SPECJALNEGO PRODUKCJI ROLNEJ (3)
+B.3.1. OKREŚLENIE DZIAŁU SPECJALNEGO PRODUKCJI ROLNEJ
+7. Miejsce prowadzenia działu (adres)
+8. Rodzaj produkcji
+9. Numer działu
+10. Rozmiar
+B.3.2. DANE DOTYCZĄCE PRZYCHODÓW, KOSZTÓW, DOCHODÓW / STRAT (w zł i gr)
+Jeżeli wystąpiła strata, należy poprzedzić kwotę straty znakiem „─” (minus).
+11. Przychód
+13. Dochód / strata
+12. Koszty uzyskania przychodu
+,
+,
+,
+PIT/DS
+(6)
+1/3
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+POLTAX
+C. DANE DOTYCZĄCE DZIAŁÓW SPECJALNYCH PRODUKCJI ROLNEJ
+Część C wypełniają podatnicy prowadzący działy specjalne produkcji rolnej wspólnie z innym podatnikiem/podatnikami lub w formie spółki
+niebędącej osobą prawną.
+C.1. DANE DOTYCZĄCE DZIAŁU SPECJALNEGO PRODUKCJI ROLNEJ (1)
+C.1.1. OKREŚLENIE DZIAŁU SPECJALNEGO PRODUKCJI ROLNEJ
+14. Miejsce prowadzenia działu (adres)
+15. Rodzaj produkcji
+16. Numer działu
+18. Udział podatnika
+17. Rozmiar
+,
+%
+C.1.2. DANE DOTYCZĄCE PRZYCHODÓW, KOSZTÓW, DOCHODÓW / STRAT (w zł i gr)
+Jeżeli wystąpiła strata, należy poprzedzić kwotę straty znakiem „─” (minus).
+Przychód
+łączny
+19.
+Dochód/strata
+Koszty uzyskania przychodu
+przypadający
+na podatnika
+20.
+łączne
+przypadające
+na podatnika
+21.
+,
+22.
+,
+łączny (-na)
+przypadający (-ca)
+na podatnika
+24.
+23.
+,
+,
+,
+,
+C.2. DANE DOTYCZĄCE DZIAŁU SPECJALNEGO PRODUKCJI ROLNEJ (2)
+C.2.1. OKREŚLENIE DZIAŁU SPECJALNEGO PRODUKCJI ROLNEJ
+14. Miejsce prowadzenia działu (adres)
+15. Rodzaj produkcji
+16. Numer działu
+18. Udział podatnika
+17. Rozmiar
+,
+%
+C.2.2. DANE DOTYCZĄCE PRZYCHODÓW, KOSZTÓW, DOCHODÓW / STRAT (w zł i gr)
+Jeżeli wystąpiła strata, należy poprzedzić kwotę straty znakiem „─” (minus).
+Przychód
+łączny
+19.
+Dochód/strata
+Koszty uzyskania przychodu
+przypadający
+na podatnika
+20.
+łączne
+przypadające
+na podatnika
+21.
+,
+22.
+,
+łączny (-na)
+przypadający (-ca)
+na podatnika
+24.
+23.
+,
+,
+,
+,
+C.3. DANE DOTYCZĄCE DZIAŁU SPECJALNEGO PRODUKCJI ROLNEJ (3)
+C.3.1. OKREŚLENIE DZIAŁU SPECJALNEGO PRODUKCJI ROLNEJ
+14. Miejsce prowadzenia działu (adres)
+15. Rodzaj produkcji
+16. Numer działu
+18. Udział podatnika
+17. Rozmiar
+,
+%
+C.3.2. DANE DOTYCZĄCE PRZYCHODÓW, KOSZTÓW, DOCHODÓW / STRAT (w zł i gr)
+Jeżeli wystąpiła strata, należy poprzedzić kwotę straty znakiem „─” (minus).
+Przychód
+łączny
+19.
+Dochód/strata
+Koszty uzyskania przychodu
+przypadający
+na podatnika
+20.
+,
+łączne
+przypadające
+na podatnika
+21.
+22.
+,
+,
+łączny (-na)
+23.
+,
+przypadający (-ca)
+na podatnika
+24.
+,
+,
+D. ŁĄCZNY PRZYCHÓD, KOSZTY, DOCHÓD LUB STRATA PODATNIKA Z DZIAŁÓW
+SPECJALNYCH PRODUKCJI ROLNEJ (w zł i gr)1) Kwoty z poz. od 25 do 28 należy wpisać odpowiednio do wiersza nr 4
+w części E.1 lub E.2 zeznania PIT-36 albo do wiersza nr 2 w części E zeznania PIT-36L.
+25. Przychody
+(suma kwot ze wszystkich poz. 11 i 20)
+,
+26. Koszty uzyskania przychodów
+(suma kwot ze wszystkich poz. 12 i 22)
+,
+27. Dochód
+(jeżeli kwota z poz. 25 jest większa od
+kwoty z poz. 26, od kwoty z poz. 25
+należy odjąć kwotę z poz. 26)
+28. Strata
+(jeżeli kwota z poz. 26 jest większa od
+kwoty z poz. 25, od kwoty z poz. 26
+należy odjąć kwotę z poz. 25)
+,
+1) Jeżeli podatnik składa więcej niż jeden załącznik PIT/DS, część D wypełnia na jednym załączniku, z tym że w części D w poz. 25 i 26 sumuje odpowiednie kwoty
+ze wszystkich załączników.
+PIT/DS
+(6)
+2/3
+,
+POLTAX
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+E. WYKAZ DZIAŁÓW SPECJALNYCH PRODUKCJI ROLNEJ Z NUMERAMI I JEDNOSTKAMI MIAR
+01-12 Uprawy w szklarniach, tunelach foliowych ogrzewanych, uprawy grzybów, roślin in vitro, hodowla entomofagów
+Szklarnie ogrzewane
+01
+Rośliny ozdobne .............................................................................................................................. m2
+02
+Rośliny pozostałe............................................................................................................................. m2
+03
+Szklarnie nieogrzewane ................................................................................................................ m2
+04
+05
+06
+07
+Tunele foliowe ogrzewane
+Rośliny ozdobne .............................................................................................................................. m2
+Rośliny pozostałe............................................................................................................................. m2
+Uprawa grzybów i ich grzybni (powierzchnia uprawowa) .............................................................. m2
+Uprawy roślin in vitro (powierzchnia półek) ................................................................................... m2
+Hodowla entomofagów (powierzchnia upraw roślin żywicielskich) ................................................. m2
+08
+01-21 Chów i hodowla bydła rzeźnego i mlecznego poza gospodarstwem rolnym
+21
+Krowy ............................................................................................................................................. szt.
+22
+Cielęta ............................................................................................................................................ szt.
+23
+Pozostałe bydło rzeźne, z wyjątkiem opasów.................................................................................. szt.
+01-22 Chów i hodowla owiec i koni poza gospodarstwem rolnym
+31
+Owce - chów i hodowla ................................................................................................................... szt.
+32
+Owce - tucz..................................................................................................................................... szt.
+33
+Konie rzeźne................................................................................................................................... szt.
+34
+Konie hodowlane ............................................................................................................................ szt.
+01-23 Chów i hodowla trzody chlewnej poza gospodarstwem rolnym
+41
+Tuczniki .......................................................................................................................................... szt.
+42
+Prosięta i warchlaki ......................................................................................................................... szt.
+01-24 Chów i hodowla drobiu
+Drób rzeźny
+51
+Kurczęta ......................................................................................................................................... szt.
+52
+Gęsi ................................................................................................................................................ szt.
+53
+Kaczki ............................................................................................................................................. szt.
+54
+Indyki .............................................................................................................................................. szt.
+Drób nieśny (stado reprodukcyjne)
+55
+Kury nieśne..................................................................................................................................... szt.
+56
+Kury mięsne.................................................................................................................................... szt.
+57
+Gęsi ................................................................................................................................................ szt.
+58
+Kaczki ............................................................................................................................................. szt.
+59
+Indyki .............................................................................................................................................. szt.
+60
+Drób nieśny - kury (produkcja jaj konsumpcyjnych) ........................................................................ szt.
+Wylęgarnie drobiu
+61
+Kurczęta ......................................................................................................................................... szt.
+62
+Gęsi ................................................................................................................................................ szt.
+63
+Kaczki ............................................................................................................................................. szt.
+64
+Indyki .............................................................................................................................................. szt.
+01-25 Pozostały chów i hodowla zwierząt
+Zwierzęta futerkowe
+71
+Lisy ................................................................................................................................................. szt.
+72
+Jenoty ............................................................................................................................................. szt.
+73
+Norki ............................................................................................................................................... szt.
+74
+Tchórze .......................................................................................................................................... szt.
+75
+Szynszyle ....................................................................................................................................... szt.
+76
+Nutrie .............................................................................................................................................. szt.
+77
+Króliki ............................................................................................................................................. szt.
+Zwierzęta laboratoryjne
+78
+Szczury białe .................................................................................................................................. szt.
+79
+Myszy białe ..................................................................................................................................... szt.
+80
+Jedwabniki (produkcja kokonów) ............................................................................................... dm3
+81
+Pasieki ............................................................................................................................. rodzina (-ny)
+82
+Hodowla dżdżownic (powierzchnia łoża hodowlanego) .................................................................. m2
+83
+84
+85
+Pozostała hodowla poza gospodarstwem rolnym
+Ryby akwariowe............................................................................................................................. dm3
+Psy rasowe ..................................................................................................................................... szt.
+Koty rasowe .................................................................................................................................... szt.
+PIT/DS
+(6)
+3/3

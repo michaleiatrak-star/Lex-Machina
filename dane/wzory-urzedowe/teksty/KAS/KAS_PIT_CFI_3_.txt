@@ -1,0 +1,462 @@
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+POLTAX
+1. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić) podatnika
+2. Nr dokumentu
+3. Status
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+PIT/CFI
+INFORMACJA O DANYCH BĘDĄCYCH PODSTAWĄ DO OKREŚLENIA
+DOCHODU Z ZAGRANICZNEJ JEDNOSTKI KONTROLOWANEJ
+za rok podatkowy
+4. Od (dzień - miesiąc - rok)
+5. Do (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+6. Nr załącznika1)
+└────┴────┘ / └────┴────┘
+Załącznik do zeznania PIT-CFC.
+A. DANE IDENTYFIKACYJNE PODATNIKA I ZAGRANICZNEJ JEDNOSTKI KONTROLOWANEJ
+7. Nazwisko podatnika
+8. Pierwsze imię podatnika
+9. Data urodzenia podatnika (dzień-miesiąc-rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+10. Nazwa pełna zagranicznej jednostki kontrolowanej
+B. DODATKOWE DANE O ZAGRANICZNEJ JEDNOSTCE KONTROLOWANEJ
+B.1. DOCHÓD ZAGRANICZNEJ JEDNOSTKI KONTROLOWANEJ, O KTÓRYM MOWA
+W ART. 30F UST. 7 USTAWY Wypełniają podatnicy, którzy w PIT-CFC w poz. 22 zaznaczyli kwadrat nr 1, 2, 3 lub 5.
+Przychody zagranicznej jednostki kontrolowanej
+Należy wykazać sumę przychodów, o których mowa w art. 30f ust. 7 ustawy, uzyskaną w roku podatkowym.
+Koszty uzyskania przychodów zagranicznej jednostki kontrolowanej
+Należy wykazać łączną kwotę kosztów uzyskania przychodów, o których mowa w art. 30f ust. 7 ustawy, poniesionych
+w roku podatkowym.
+Dochód zagranicznej jednostki kontrolowanej
+Od kwoty z poz. 11 należy odjąć kwotę z poz. 12. Jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+Dochód zagranicznej jednostki kontrolowanej, o którym mowa w art. 30f ust. 7 ustawy, przypadający na jeden
+dzień jej roku podatkowego
+Kwotę z poz. 13 należy podzielić przez ilość dni roku podatkowego zagranicznej jednostki kontrolowanej.
+11.
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+12.
+13.
+14.
+B.2. INFORMACJE O WARUNKACH UZNANIA ZAGRANICZNEGO PODMIOTU ZA ZAGRANICZNĄ
+JEDNOSTKĘ KONTROLOWANĄ
+Wypełniają zagranicznej
+podatnicy, którzy
+w PIT-CFC
+w poz.
+22 zaznaczyli
+kwadrat
+nr 3 lub
+nr 4
+Przychody
+jednostki
+osiągnięte
+w roku
+podatkowym
+ze źródeł,
+o których
+mowa w art. 30f ust. 3 pkt 3
+Przychody
+zagranicznej jednostki osiągnięte w roku podatkowym ze źródeł, o których mowa w art. 30f ust. 3 pkt 3 lit. b
+lit.
+b ustawy
+ustawy.
+Wypełniają
+podatnicy, którzy w PIT-CFC w poz. 22 zaznaczyli kwadrat nr 3 lub 4.
+Udział przychodów zagranicznej jednostki ze źródeł, o których mowa w art. 30f ust. 3 pkt 3 lit. b ustawy,
+w przychodach zagranicznej jednostki osiągniętych w roku podatkowym
+Wypełniają podatnicy, którzy w PIT-CFC w poz. 22 zaznaczyli kwadrat nr 3. Należy wpisać wartość z pominięciem miejsc
+po przecinku.
+Suma wartości aktywów zagranicznej jednostki, o których mowa w art. 30f ust. 3 pkt 4 lit. c ustawy
+Wypełniają podatnicy, którzy w PIT-CFC w poz. 22 zaznaczyli kwadrat nr 4.
+Udział przychodów zagranicznej jednostki osiągniętych w roku podatkowym ze źródeł, o których mowa w art. 30f
+ust. 3 pkt 3 lit. b ustawy, w sumie wartości aktywów zagranicznej jednostki, o których mowa w art. 30f ust. 3 pkt 4
+lit. c ustawy
+Wypełniają podatnicy, którzy w PIT-CFC w poz. 22 zaznaczyli kwadrat nr 4. Kwotę z poz. 15 należy podzielić przez kwotę
+z poz. 17 i pomnożyć przez 100. Należy wpisać wartość z pominięciem miejsc po przecinku.
+Wartość bilansowa aktywów zagranicznej jednostki
+Wypełniają podatnicy, którzy w PIT-CFC w poz. 22 zaznaczyli kwadrat nr 4 lub 5.
+Suma wartości aktywów zagranicznej jednostki, o których mowa w art. 30f ust. 3 pkt 4 lit. c ustawy, po odliczeniu
+wartości udziałów (akcji) w innej spółce niemającej siedziby lub zarządu na terytorium Rzeczypospolitej Polskiej
+oraz nieposiadającej, bezpośrednio lub pośrednio, udziałów (akcji) w spółce mającej siedzibę lub zarząd
+na terytorium Rzeczypospolitej Polskiej
+Wypełniają podatnicy, którzy w PIT-CFC w poz. 22 zaznaczyli kwadrat nr 4.
+Udział sumy wartości aktywów zagranicznej jednostki, o których mowa w art. 30f ust. 3 pkt 4 lit. c ustawy, po
+odliczeniu wartości udziałów (akcji) w innej spółce, niemającej siedziby na terytorium Rzeczypospolitej Polskiej
+oraz nieposiadającej, bezpośrednio lub pośrednio, udziałów (akcji) w spółce mającej siedzibę lub zarząd na
+terytorium Rzeczypospolitej Polskiej w wartości aktywów zagranicznej jednostki.
+Wypełniają podatnicy, którzy w PIT-CFC w poz. 22 zaznaczyli kwadrat nr 4. Kwotę z poz. 20 należy podzielić przez kwotę
+z poz. 19 i pomnożyć przez 100. Należy wpisać wartość z pominięciem miejsc po przecinku.
+Roczne koszty zatrudnienia zagranicznej jednostki
+Wypełniają podatnicy, którzy w PIT-CFC w poz. 22 zaznaczyli kwadrat nr 5.
+Zakumulowana (zsumowana) dotychczasowa wartość odpisów amortyzacyjnych zagranicznej jednostki,
+w rozumieniu przepisów o rachunkowości
+Wypełniają podatnicy, którzy w PIT-CFC w poz. 22 zaznaczyli kwadrat nr 5.
+Wartość wskaźnika, o którym mowa w art. 30f ust. 3 pkt 5 lit. b ustawy
+Należy wpisać wartość stanowiącą 20% sumy kwot z poz. 19, 22 i 23.
+Wypełniają podatnicy, którzy w PIT-CFC w poz. 22 zaznaczyli kwadrat nr 5.
+Przychody zagranicznej jednostki pochodzące z transakcji dokonywanych z podmiotami niepowiązanymi
+mającymi miejsce zamieszkania, siedzibę, zarząd, rejestrację lub położenie w tym samym państwie co zagraniczna
+jednostka Wypełniają podatnicy, którzy w PIT-CFC w poz. 22 zaznaczyli kwadrat nr 5.
+15.
+zł,
+zł,
+gr
+gr
+16.
+└────┴────┴────┘%
+17.
+zł,
+gr
+18.
+└────┴────┴────┘%
+19.
+zł,
+gr
+zł,
+gr
+20.
+21.
+└────┴────┴────┘%
+22.
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+23.
+24.
+25.
+PIT/CFI
+(3)
+1/4
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+POLTAX
+Udział przychodów zagranicznej jednostki z transakcji dokonywanych z podmiotami niepowiązanymi mającymi
+miejsce zamieszkania, siedzibę, zarząd, rejestrację lub położenie w tym samym państwie co zagraniczna
+jednostka, w przychodach zagranicznej jednostki
+Wypełniają podatnicy, którzy w PIT-CFC w poz. 22 zaznaczyli kwadrat nr 5.
+Należy wpisać wartość z pominięciem miejsc po przecinku.
+26.
+└────┴────┴────┘%
+B.3. DANE O FAKTYCZNIE ZAPŁACONYM PODATKU DOCHODOWYM PRZEZ ZAGRANICZNĄ
+JEDNOSTKĘ, O KTÓRYM MOWA W ART. 30F UST. 3 PKT 3 LIT. C, PKT 4 LIT. B
+LUB PKT 5 LIT. D USTAWY Wypełniają podatnicy, którzy w PIT-CFC w poz. 22 zaznaczyli kwadrat nr 3, 4 lub 5.
+Faktycznie zapłacony podatek, o którym mowa w art. 30f ust. 3 pkt 3 lit. c, pkt 4 lit. b lub pkt 5 lit. d ustawy
+27.
+Roczny dochód zagranicznej jednostki, o którym mowa w art. 30f ust. 3 pkt 3 lit. c, pkt 4 lit. b lub pkt 5 lit. d ustawy,
+obliczony zgodnie z przepisami ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych
+(Dz. U. z 2022 r. poz. 2587, z późn. zm.)
+Podatek należny od dochodu, o którym mowa w art. 30f ust. 3 pkt 3 lit. c, pkt 4 lit. b lub pkt 5 lit. d ustawy,
+obliczony zgodnie z art. 19 ust. 1 pkt 1 ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych
+28.
+Różnica pomiędzy podatkiem należnym obliczonym zgodnie z art. 19 ust. 1 pkt 1 ustawy z dnia 15 lutego 1992 r.
+o podatku dochodowym od osób prawnych a podatkiem faktycznie zapłaconym
+Od kwoty z poz. 29 należy odjąć kwotę z poz. 27. Jeżeli wynik jest liczbą ujemną należy wpisać 0.
+Udział różnicy pomiędzy podatkiem należnym obliczonym zgodnie z art. 19 ust. 1 pkt 1 ustawy z dnia 15 lutego 1992 r.
+o podatku dochodowym od osób prawnych a podatkiem faktycznie zapłaconym, w podatku należnym obliczonym
+zgodnie z art. 19 ust. 1 pkt 1 ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych
+Kwotę z poz. 30 należy podzielić przez kwotę z poz. 29 oraz pomnożyć przez 100.
+Należy wpisać wartość z pominięciem miejsc po przecinku.
+30.
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+29.
+31.
+└────┴────┴────┘%
+B.4. DOCHÓD ZAGRANICZNEJ JEDNOSTKI KONTROLOWANEJ, O KTÓRYM MOWA
+W ART. 30F UST. 7A USTAWY Wypełniają podatnicy, którzy w PIT-CFC w poz. 22 zaznaczyli kwadrat nr 4.
+Suma wartości aktywów zagranicznej jednostki kontrolowanej, o których mowa w art. 30f ust. 3 pkt 4 lit. c ustawy
+32.
+Dochód zagranicznej jednostki kontrolowanej, o którym mowa w art. 30f ust. 7a ustawy
+33.
+Należy wpisać 8% kwoty z poz. 32.
+Dochód zagranicznej jednostki kontrolowanej, o którym mowa w art. 30f ust. 7a ustawy, przypadający na jeden
+dzień roku podatkowego zagranicznej jednostki kontrolowanej
+Kwotę z poz. 33 należy podzielić przez ilość dni roku podatkowego zagranicznej jednostki kontrolowanej.
+34.
+B.5. INFORMACJE O INNYCH PODATNIKACH MAJĄCYCH PRAWA W ZAGRANICZNEJ
+JEDNOSTCE KONTROLOWANEJ
+Liczba podatników, o których mowa w art. 30f ust. 9 ustawy, którym wspólnie z podatnikiem przysługiwały przez
+cały rok podatkowy wszystkie prawa do uczestnictwa w zysku zagranicznej jednostki kontrolowanej
+Wypełniają podatnicy, którzy w PIT-CFC w poz. 22 zaznaczyli kwadrat nr 1 lub 2.
+Liczba innych podatników mających miejsce zamieszkania albo siedzibę lub zarząd na terytorium Rzeczypospolitej
+Polskiej, o których mowa w art. 30f ust. 3d ustawy
+PIT/CFI
+(3)
+2/4
+35.
+36.
+zł,
+gr
+zł,
+gr
+zł,
+gr
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+POLTAX
+B.6. DANE O UDZIAŁACH W ZAGRANICZNEJ JEDNOSTCE KONTROLOWANEJ2)
+Podatnicy osiągający dochody z zagranicznej jednostki kontrolowanej, o której mowa w art. 30f ust. 3 pkt 1 ustawy, wypełniają kolumny a oraz h–j. Podatnicy osiągający dochody z zagranicznej jednostki
+kontrolowanej, o której mowa w art. 30f ust. 3 pkt 2 ustawy, wypełniają kolumny a oraz h–j; w przypadku gdy podatnik wykaże, że faktycznie przysługujące mu prawo do uczestnictwa w zysku zagranicznej jednostki
+kontrolowanej lub okres jego posiadania jest inny niż określony w art. 30f ust. 9 ustawy, wypełnia odpowiednio kolumny a oraz f-j.
+Nr
+okresu3)
+Udział podatnika
+w kapitale
+zagranicznej
+jednostki
+kontrolowanej
+w %4)
+a
+Udział podatnika
+w prawach
+głosu
+w zagranicznej
+jednostce
+kontrolowanej
+w %4)
+b
+Udział podatnika
+w prawie do
+uczestnictwa
+w zysku
+zagranicznej
+jednostki
+kontrolowanej
+w %4)
+c
+Sprawowanie
+kontroli faktycznej,
+o której mowa
+w art. 30f ust. 2
+pkt 1b ustawy, nad
+zagraniczną
+jednostką
+kontrolowaną
+(zaznaczyć właściwy
+kwadrat)
+d
+Data początku okresu
+niezmienionego stanu
+w wielkościach,
+o których mowa
+w kol. b-e oraz i
+Od (dzień –miesiąc-rok)
+e
+37.
+38.
+39.
+40.
+41.
+47.
+48.
+49.
+50.
+51.
+57.
+58.
+59.
+60.
+61.
+67.
+68.
+69.
+70.
+71.
+77.
+78.
+79.
+80.
+81.
+87.
+88.
+89.
+90.
+91.
+97.
+98.
+99.
+100.
+101.
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+52.
+❑1. tak ❑2. nie
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+62.
+❑1. tak ❑2. nie
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+72.
+❑1. tak ❑2. nie
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+82.
+❑1. tak ❑2. nie
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+92.
+❑1. tak ❑2. nie
+❑
+f
+42.
+❑1. tak ❑2. nie
+Data końca okresu
+niezmienionego stanu
+w wielkościach,
+o których mowa
+w kol. b-e oraz i
+Do (dzień miesiąc–rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+102.
+Liczba dni
+w okresie
+wykazanym w kol.
+f oraz g5)
+g
+43.
+h
+44.
+54.
+64.
+74.
+84.
+94.
+65.
+66.
+75.
+76.
+85.
+86.
+95.
+96.
+105.
+106.
+└────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+103.
+56.
+└────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+93.
+55.
+└────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+83.
+j
+46.
+└────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+73.
+i
+45.
+└────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+63.
+Dochód przypadający na
+podatnika z zagranicznej
+jednostki kontrolowanej
+w danym okresie
+z kol. a
+Wartość z kol. i należy
+pomnożyć przez wartość
+z kol. h oraz:
+- kwotę z poz. 14
+(w przypadku, gdy
+w PIT-CFC w poz. 22
+podatnik zaznaczył kwadrat
+nr 1, 2, 3 lub 5), albo
+- kwotę z poz. 34
+(w przypadku,gdy podatnik
+w PIT-CFC w poz. 22
+zaznaczył kwadrat nr 4)
+└────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+53.
+Prawo podatnika
+do uczestnictwa
+w zysku
+zagranicznej
+jednostki
+kontrolowanej,
+o którym mowa
+w art. 30f ust. 5
+ustawy w %6)
+104.
+❑
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+└────┴────┴────┘
+1. tak
+2. nie
+Kwota odpowiadająca dochodowi zagranicznej jednostki kontrolowanej proporcjonalnie do okresu, w którym jednostka zagraniczna była kontrolowana przez podatnika w jej roku podatkowym, albo do 107.
+okresu, o którym mowa w art. 30f ust. 9 albo 10 ustawy, w takiej części, jaka odpowiada posiadanym prawom do uczestnictwa w zysku tej jednostki kontrolowanej
+(należy podać sumę kwot z kol. j)
+Kwotę z poz. 107 należy uwzględnić w sumie obliczanej w poz. 35 zeznania PIT-CFC.
+PIT/CFI
+(3)
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+3/4
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+POLTAX
+Objaśnienia
+1)
+Należy podać kolejny numer załącznika w ogólnej liczbie dołączonych przez podatnika załączników dla tej samej zagranicznej jednostki kontrolowanej.
+2)
+W przypadku gdy część B.6. jest niewystarczająca do podania danych we wszystkich okresach w roku podatkowym, w których zagraniczna jednostka była dla
+podatnika zagraniczną jednostką kontrolowaną, należy wypełnić kolejny załącznik PIT/CFI wykazując w nim jedynie identyfikator podatkowy (poz. 1), numer
+załącznika (poz. 6), część A oraz brakujące dane w części B.6.
+3)
+Pierwszy okres rozpoczyna się od pierwszego dnia w roku podatkowym jednostki, w którym dla podatnika jest ona zagraniczną jednostką kontrolowaną, ostatni okres
+kończy się z ostatnim dniem w roku podatkowym jednostki, w którym dla podatnika jest ona zagraniczną jednostką kontrolowaną.
+4)
+Przez udział podatnika w zagranicznej jednostce, o której mowa w art. 30f ust. 2 pkt 1 ustawy, rozumie się udział bezpośredni lub pośredni posiadany samodzielnie
+lub wspólnie z podmiotami powiązanymi lub innymi podatnikami mającymi miejsce zamieszkania albo siedzibę lub zarząd na terytorium Rzeczypospolitej Polskiej.
+5)
+Liczba dni jest liczona począwszy od pierwszego dnia roku podatkowego jednostki, w przypadku gdy dla podatnika w tym dniu jest ona zagraniczną jednostką
+kontrolowaną, albo począwszy od następnego dnia po zaistnieniu zmiany w wielkościach, o których mowa w art. 30f ust. 3 pkt 3 lit. a, lub pkt 4 lit. a, lub pkt 5 lit. a
+ustawy (kol. b-e), albo w prawie do uczestnictwa w zysku, o którym mowa w art. 30f ust. 5 ustawy (kol. i), gdy jednostka dla podatnika pozostaje zagraniczną
+jednostką kontrolowaną. Liczba dni jest liczona do ostatniego dnia roku podatkowego zagranicznej jednostki, w przypadku gdy dla podatnika w tym dniu jest ona
+jednostką kontrolowaną, albo do dnia zaistnienia zmiany w wielkościach, o których mowa w art. 30f ust. 3 pkt 3 lit. a, lub pkt 4 lit. a, lub pkt 5 lit. a ustawy (kol. b-e),
+albo w prawie do uczestnictwa w zysku, o którym mowa w art. 30f ust. 5 ustawy (kol. i). W przypadku podatników osiągających dochody z zagranicznej jednostki
+kontrolowanej, o której mowa w art. 30f ust. 3 pkt 1 lub 2 ustawy, w kol. h należy wpisać liczbę dni roku podatkowego zagranicznej jednostki kontrolowanej, chyba że
+podatnik rozliczający dochód z zagranicznej jednostki kontrolowanej, o której mowa w art. 30f ust. 3 pkt 2 ustawy, wykaże, że faktyczny okres posiadania prawa do
+uczestnictwa w zyskach tej jednostki jest inny.
+6)
+Dotyczy samodzielnego prawa do uczestnictwa w zysku zagranicznej jednostki kontrolowanej, o którym mowa w art. 30f ust. 5 ustawy, bez podmiotów powiązanych
+lub innych podatników mających miejsce zamieszkania albo siedzibę lub zarząd na terytorium Rzeczypospolitej Polskiej.
+PIT/CFI
+(3)
+4/4

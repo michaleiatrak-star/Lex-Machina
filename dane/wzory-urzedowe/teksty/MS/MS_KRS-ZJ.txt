@@ -1,0 +1,157 @@
+ZMIANA – REPREZENTANT PODMIOTU ZAGRANICZNEGO
+
+KRS-ZJ
+CORS
+
+Zał cznik do wniosku o zmian danych
+w rejestrze przedsi biorców
+
+Centrum Ogólnopolskich Rejestrów S dowych
+
+Krajowy Rejestr
+S dowy
+
+DANE PODMIOTU (zgodne z podanymi we wniosku)
+Nazwa / Firma
+
+Je li reprezentantów, których dane uległy zmianie jest wi cej ni dwóch, informacje o pozostałych nale y wpisa na kolejnych egzemplarzach
+zał cznika KRS-ZJ.
+
+Cz
+
+I
+
+I.1
+
+DANE REPREZENTANTA
+1. Wpis dotyczy:
+
+1)
+2)
+
+3)
+4)
+
+1.
+
+Wykre lenia jednego i wpisania nowego
+reprezentanta
+
+3.
+
+Wykre lenia reprezentanta
+
+2.
+
+Zmiany danych reprezentanta
+
+4.
+
+Wpisania nowego reprezentanta
+
+W przypadku zaznaczenia kwadratu 1 nale y w polach od 2 do 6 wpisa dane osoby wykre lanej, a w polach od 7 do 12 dane nowej osoby.
+W przypadku zaznaczenia kwadratu 2 nale y w polach od 2 do 6 wpisa dane dotychczasowe identyfikuj ce osob , a w polach od 7 do 12
+tylko te dane, które uległy zmianie, pozostałe pola przekre laj c. Przy czym:
+• je li zmiana dotyczy nazwiska dwuczłonowego nale y wpisa oba jego człony,
+• w przypadku zmiany jednego z imion nale y wpisa oba imiona.
+W przypadku zaznaczenia kwadratu 3 nale y wypełni pola od 2 do 6, a pola od 7 do 12 przekre li .
+W przypadku zaznaczenia kwadratu 4 nale y wypełni pola od 7 do 12, a pola od 2 do 6 przekre li .
+
+Dane reprezentanta, którego dotyczy zmiana lub wykre lenie
+2. Nazwisko lub pierwszy człon nazwiska zło onego
+
+3. Drugi człon nazwiska zło onego
+
+4. Pierwsze imi
+
+5. Drugie imi
+
+6. Numer PESEL
+
+Dane nowego reprezentanta lub nowe dane reprezentanta w przypadku zmiany danych
+7. Nazwisko lub pierwszy człon nazwiska zło onego
+
+8. Drugi człon nazwiska zło onego
+
+9. Pierwsze imi
+
+10. Drugie imi
+
+11. Numer PESEL
+12. Funkcja osoby w oddziale
+
+KRS-ZJ
+
+1/2
+
+I.2
+
+DANE REPREZENTANTA
+1. Wpis dotyczy:
+
+1)
+2)
+
+3)
+4)
+
+1.
+
+Wykre lenia jednego i wpisania nowego
+reprezentanta
+
+3.
+
+Wykre lenia reprezentanta
+
+2.
+
+Zmiany danych reprezentanta
+
+4.
+
+Wpisania nowego reprezentanta
+
+W przypadku zaznaczenia kwadratu 1 nale y w polach od 2 do 6 wpisa dane osoby wykre lanej, a w polach od 7 do 12 dane nowej
+osoby.
+W przypadku zaznaczenia kwadratu 2 nale y w polach od 2 do 6 wpisa dane dotychczasowe identyfikuj ce osob , a w polach od 7 do 12
+tylko te dane, które uległy zmianie, pozostałe pola przekre laj c. Przy czym:
+• je li zmiana dotyczy nazwiska dwuczłonowego nale y wpisa oba jego człony,
+• w przypadku zmiany jednego z imion nale y wpisa oba imiona.
+W przypadku zaznaczenia kwadratu 3 nale y wypełni pola od 2 do 6, a pola od 7 do 12 przekre li .
+W przypadku zaznaczenia kwadratu 4 nale y wypełni pola od 7 do 12, a pola od 2 do 6 przekre li .
+
+Dane reprezentanta, którego dotyczy zmiana lub wykre lenie
+2. Nazwisko lub pierwszy człon nazwiska zło onego
+
+3. Drugi człon nazwiska zło onego
+
+4. Pierwsze imi
+
+5. Drugie imi
+
+6. Numer PESEL
+
+Dane nowego reprezentanta lub nowe dane reprezentanta w przypadku zmiany danych
+7. Nazwisko lub pierwszy człon nazwiska zło onego
+
+8. Drugi człon nazwiska zło onego
+
+9. Pierwsze imi
+
+10. Drugie imi
+
+11. Numer PESEL
+12. Funkcja osoby w oddziale
+
+Cz
+
+II
+
+II.1
+
+PODPISY OSÓB SKŁADAJ CYCH WNIOSEK
+
+KRS-ZJ
+
+2/2

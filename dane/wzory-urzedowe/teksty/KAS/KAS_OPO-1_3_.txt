@@ -1,0 +1,267 @@
+CRPO
+POLA JASNE WYPEŁNIA PODMIOT SKŁADAJĄCY ZAWIADOMIENIE. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM. Składanie w postaci elektronicznej.
+1. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić) mocodawcy
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+OPO-1
+Zawiadomienie o zmianie, odwołaniu lub wypowiedzeniu pełnomocnictwa ogólnego
+2. Kolejny nr egz. / ogółem liczba egzemplarzy1)
+/
+└────┴────┘ └────┴────┘
+Podstawa prawna:
+Składający:
+Art. 138d ustawy z dnia 29 sierpnia 1997 r. _ Ordynacja podatkowa, zwanej dalej ”ustawą”.
+Mocodawca, pełnomocnik, osoba sprawująca opiekę nad osobą, która nie może się podpisać, albo organ podatkowy.
+A. Miejsce składania, podmiot składający i cel składania zawiadomienia2)
+3. Miejsce składania
+SZEF KRAJOWEJ ADMINISTRACJI SKARBOWEJ
+4. Podmiot składający zawiadomienie (zaznaczyć właściwe kwadraty):
+❑ 1.mocodawca
+3)
+❑ 2. pełnomocnik
+❑ 3. dalszy pełnomocnik
+4)
+4)
+❑ 4. adwokat
+❑ 7. osoba sprawująca opiekę nad osobą, która nie może się podpisać
+5. Cel składania zawiadomienia (zaznaczyć właściwy kwadrat):
+❑ 1. zmiana pełnomocnictwa
+❑ 2. odwołanie pełnomocnictwa
+❑ 5. radca prawny
+❑ 6. doradca podatkowy
+❑ 8. organ podatkowy
+❑ 3. wypowiedzenie pełnomocnictwa
+B. Dane mocodawcy
+* - dotyczy podmiotu niebędącego osobą fizyczną
+** - dotyczy podmiotu będącego osobą fizyczną
+B.1. Dane identyfikacyjne
+6. Rodzaj podmiotu (zaznaczyć właściwy kwadrat):
+❑ 1. podmiot niebędący osobą fizyczną
+❑ 2. osoba fizyczna
+8. Data urodzenia (dzień - miesiąc - rok) **5)
+7. Nazwa pełna * / Nazwisko, pierwsze imię **
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+9. Rodzaj dokumentu potwierdzającego tożsamość lub innego numeru identyfikacyjnego 5)
+10. Numer i seria dokumentu potwierdzającego tożsamość ** 5)
+11. Zagraniczny numer identyfikacyjny5)
+12. Kraj wydania dokumentu potwierdzającego tożsamość lub nadania innego numeru identyfikacyjnego 5)
+13. Kod kraju wydania dokumentu potwierdzającego tożsamość lub nadania innego numeru identyfikacyjnego 5)
+B.2. Adres siedziby */ aktualny adres zamieszkania **
+14. Kraj
+15. Województwo
+16. Powiat
+17. Gmina
+18. Ulica
+19. Nr domu
+21. Miejscowość
+20. Nr lokalu
+22. Kod pocztowy
+B.3. Dane kontaktowe6)
+23. Telefon
+24. E-mail
+C. Dane pełnomocnika / dalszego pełnomocnika, którego dotyczy zmiana / odwołanie / wypowiedzenie
+pełnomocnictwa7)
+Zmiany danych w odpowiednich pozycjach dokonuje się przez wpisanie nowych danych i zaznaczenie odpowiedniego kwadratu.
+W pozycjach niezmienionych wpisuje się dotychczasowe dane.
+C.1. Dane identyfikacyjne pełnomocnika
+25. Identyfikator podatkowy NIP / numer PESEL(niepotrzebne skreślić)
+26. Rodzaj listy, na którą wpisany jest adwokat, radca prawny lub doradca podatkowy (zaznaczyć właściwy kwadrat):
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+❑ 1.lista adwokatów ❑ 2. lista radców prawnych ❑ 3.lista doradców podatkowych
+27. Numer wpisu na listę zgodnie z zaznaczonym kwadratem w poz. 26
+OPO-1
+(3)
+1/4
+CRPO
+POLA JASNE WYPEŁNIA PODMIOT SKŁADAJĄCY ZAWIADOMIENIE. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM. Składanie w postaci elektronicznej.
+28. Nazwisko
+29. Pierwsze imię
+30. Data urodzenia (dzień - miesiąc - rok)5)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+31. Rodzaj dokumentu potwierdzającego tożsamość lub innego numeru identyfikacyjnego 5)
+32. Numer i seria dokumentu potwierdzającego tożsamość5)
+33. Zagraniczny numer identyfikacyjny5)
+34. Kraj wydania dokumentu potwierdzającego tożsamość lub nadania innego numeru identyfikacyjnego 5)
+35. Kod kraju wydania dokumentu potwierdzającego tożsamość lub nadania innego numeru identyfikacyjnego 5)
+36. Pełnomocnik do doręczeń8)
+❑ 1. tak
+C.2. Adres pełnomocnika do doręczeń w kraju9)
+37. Kraj
+38. Województwo
+39. Powiat
+41. Ulica
+42. Nr domu
+POLSKA
+40. Gmina
+44. Miejscowość
+43. Nr lokalu
+45. Kod pocztowy
+C.3. Dane kontaktowe pełnomocnika6)
+46. Telefon
+47. E-mail
+C.4. Dane identyfikacyjne dalszego pełnomocnika
+48. Identyfikator podatkowy NIP / numer PESEL(niepotrzebne skreślić)
+49. Rodzaj listy, na którą wpisany jest adwokat, radca prawny lub doradca podatkowy (zaznaczyć właściwy kwadrat):
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+❑ 1.lista adwokatów ❑ 2. lista radców prawnych ❑ 3. lista doradców podatkowych
+50. Numer wpisu na listę zgodnie z zaznaczonym kwadratem w poz. 49
+51. Nazwisko
+52. Pierwsze imię
+53. Data urodzenia (dzień - miesiąc - rok)5)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+54. Rodzaj dokumentu potwierdzającego tożsamość lub innego numeru identyfikacyjnego5)
+55. Numer i seria dokumentu potwierdzającego tożsamość5)
+56. Zagraniczny numer identyfikacyjny5)
+57. Kraj wydania dokumentu potwierdzającego tożsamość lub nadania innego numeru identyfikacyjnego 5)
+58. Kod kraju wydania dokumentu potwierdzającego tożsamość lub nadania innego numeru identyfikacyjnego 5)
+59. Pełnomocnik do doręczeń8)
+❑ 1. tak
+C.5. Adres dalszego pełnomocnika do doręczeń w kraju9)
+60. Kraj
+61. Województwo
+62. Powiat
+64. Ulica
+65. Nr domu
+POLSKA
+63. Gmina
+67. Miejscowość
+68. Kod pocztowy
+C.6. Dane kontaktowe dalszego pełnomocnika6)
+69. Telefon
+70. E-mail
+OPO-1
+(3)
+2/4
+66. Nr lokalu
+CRPO
+POLA JASNE WYPEŁNIA PODMIOT SKŁADAJĄCY ZAWIADOMIENIE. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM. Składanie w postaci elektronicznej.
+D. Zmiana oświadczenia mocodawcy w zakresie możliwości udzielenia dalszego pełnomocnictwa
+Wypełnia się, jeśli nastąpiła zmiana oświadczenia
+71. Możliwość udzielenia dalszego pełnomocnictwa10) (zaznaczyć właściwy kwadrat):
+❑ 1. tak
+❑ 2. Nie
+E. Zmiana okresu obowiązywania pełnomocnictwa
+Wypełnia się, jeśli nastąpiła zmiana okresu obowiązywania pełnomocnictwa.
+72. Ważne do (dzień - miesiąc – rok)11)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+F. Odwołanie pełnomocnictwa / dalszego pełnomocnictwa
+73. Zawiadamiam o odwołaniu (zaznaczyć właściwy kwadrat):
+❑ 1. pełnomocnictwa
+❑ 2. dalszego pełnomocnictwa
+74. Zawiadamiam o odwołaniu z dniem
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+G. Wypowiedzenie pełnomocnictwa / dalszego pełnomocnictwa
+75. Zawiadamiam o wypowiedzeniu12) (zaznaczyć właściwy kwadrat):
+❑ 1. pełnomocnictwa
+❑ 2. dalszego pełnomocnictwa
+76. Zawiadamiam o wypowiedzeniu z dniem
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+77. Zawiadamiam o zwolnieniu przez mocodawcę z obowiązku działania za stronę przez dwa tygodnie od wypowiedzenia (art. 138i § 3 ustawy) (zaznaczyć właściwy kwadrat):
+❑ 1. tak
+❑ 2. nie
+78. Zawiadamiam o zwolnieniu przez mocodawcę z obowiązku działania za stronę z dniem 13)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+H. Podpis mocodawcy
+1
+2
+3
+79. Nazwisko
+80. Pierwsze imię
+81. Stanowisko / Funkcja14)
+82. Podpis
+79. Nazwisko
+80. Pierwsze imię
+81. Stanowisko / Funkcja14)
+82. Podpis
+79. Nazwisko
+80. Pierwsze imię
+81. Stanowisko / Funkcja14)
+82. Podpis
+83. Data podpisania zawiadomienia przez mocodawcę (dzień - miesiąc – rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+I. Zgłoszenie zawiadomienia przez podmiot inny niż mocodawca
+* - dotyczy organu podatkowego
+** - dotyczy osoby sprawującej opiekę nad osobą, która nie może się podpisać
+I.1. Dane identyfikacyjne15)
+84. Identyfikator podatkowy NIP / numer PESEL(niepotrzebne skreślić)
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+85. Rodzaj podmiotu (zaznaczyć właściwy kwadrat):
+❑
+1. organ podatkowy
+86. Nazwa pełna */ Nazwisko, pierwsze imię **
+❑ 2. osoba sprawująca opiekę nad osobą, która nie może się podpisać
+87. Data urodzenia ** (dzień - miesiąc - rok)5)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+88. Rodzaj dokumentu potwierdzającego tożsamość lub innego numeru identyfikacyjnego **5)
+89. Numer i seria dokumentu potwierdzającego tożsamość **5)
+90. Zagraniczny numer identyfikacyjny **5)
+91. Kraj wydania dokumentu potwierdzającego tożsamość lub nadania innego numeru identyfikacyjnego **5)
+92. Kod kraju wydania dokumentu potwierdzającego tożsamość lub nadania innego numeru identyfikacyjnego **5)
+OPO-1
+(3)
+3/4
+CRPO
+POLA JASNE WYPEŁNIA PODMIOT SKŁADAJĄCY ZAWIADOMIENIE. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM. Składanie w postaci elektronicznej.
+I.2. Adres siedziby */ aktualny adres zamieszkania **15)
+93. Kraj
+94. Województwo
+95. Powiat
+96. Gmina
+97. Ulica
+98. Nr domu
+100. Miejscowość
+99. Nr lokalu
+101. Kod pocztowy
+I.3. Dane kontaktowe6), 15)
+102. Telefon
+103. E-mail
+I.4. Oświadczenie i podpis16)
+Zgłaszam zawiadomienie o zmianie, odwołaniu lub wypowiedzeniu pełnomocnictwa udzielonego pełnomocnikowi wymienionemu w części C
+104. Nazwisko
+105. Pierwsze imię
+106. Stanowisko służbowe *
+107. Podpis
+108. Data zgłoszenia zawiadomienia (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+Objaśnienia
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+8)
+9)
+10)
+11)
+12)
+13)
+14)
+15)
+16)
+Wypełnia się w przypadku złożenia więcej niż jednego egzemplarza druku OPO-1 dla jednego zawiadomienia, jeśli z przyczyn technicznych nie jest możliwe złożenie formularza OPO-1
+na piśmie utrwalonym w postaci elektronicznej (art. 138d § 3 zdanie drugie ustawy).
+Na formularzu OPO-1 może być także zgłoszone zawiadomienie o zmianie, odwołaniu lub wypowiedzeniu dalszego pełnomocnictwa.
+Mocodawcą może być także osoba niebędąca stroną, wzywana na podstawie art. 155 § 1 ustawy do złożenia wyjaśnień lub przedłożenia dokumentów (art. 138a § 6 ustawy).
+Pełnomocnik /dalszy pełnomocnik będący adwokatem, radcą prawnym lub doradcą podatkowym zaznacza w poz. 4 kwadrat nr 2 albo 3 oraz odpowiednio kwadrat nr 4, 5 lub 6.
+Wypełnia się w przypadku nierezydenta nieposiadającego identyfikatora podatkowego (NIP lub numer PESEL).
+Wypełnienie nie jest obowiązkowe.
+W przypadku zmiany danych dalszego pełnomocnika należy także wypełnić części C.1-C.3.
+Ustanawiając więcej niż jednego pełnomocnika o tym samym zakresie działania (więcej niż jednego pełnomocnika ogólnego) lub ustanawiając pełnomocnika ogólnego w przypadku,
+gdy dodatkowo ustanawiany jest pełnomocnik szczególny w tej samej sprawie, strona wskazuje organowi jednego z nich jako pełnomocnika do doręczeń (art. 138g ustawy).
+Wskazanie pełnomocnika do doręczeń następuje przez zaznaczenie kwadratu.
+Adres do doręczeń w kraju oznacza adres do doręczeń na terytorium Rzeczypospolitej Polskiej.
+Możliwość udzielenia dalszego pełnomocnictwa przysługuje pełnomocnikowi ogólnemu, który jest adwokatem, radcą prawnym i doradcą podatkowym. Pełnomocnikiem dalszym
+może być również tylko adwokat, radca prawny i doradca podatkowy.
+Zmiana zakresu, odwołanie lub wypowiedzenie pełnomocnictwa ogólnego wywiera skutek od dnia wpływu do Centralnego Rejestru Pełnomocnictw Ogólnych (art. 138i § 1 ustawy).
+Adwokat, radca prawny lub doradca podatkowy, który wypowiedział pełnomocnictwo, obowiązany jest działać za stronę jeszcze przez dwa tygodnie od wypowiedzenia, chyba że
+mocodawca zwolni go od tego obowiązku (art. 138i § 3 ustawy).
+Okres ten nie może przekroczyć dwóch tygodni od dnia wypowiedzenia.
+Poz. 81 wypełnia się, gdy zawiadomienie jest zgłaszane przez osobę prawną lub jednostkę organizacyjną niemającą osobowości prawnej. W przypadku reprezentacji wieloosobowej
+(powyżej 3 osób) pozostałych uprawnionych do zmiany lub odwołania pełnomocnika należy wymienić w dodatkowym formularzu OPO-1.
+Wypełnia się w przypadku, gdy zawiadomienie zgłasza wyłącznie osoba sprawująca opiekę nad osobą, która nie może się podpisać, albo organ podatkowy (art. 138d § 2, 6 i 8 ustawy).
+Wypełnia się w przypadku, gdy zawiadomienie zgłasza pełnomocnik (art. 138d § 5a ustawy), osoba sprawująca opiekę nad osobą, która nie może się podpisać, albo organ podatkowy
+(art. 138d § 2, 6 i 8 ustawy).
+OPO-1
+(3)
+4/4

@@ -1,0 +1,417 @@
+Z-12
+Wniosek o zasiłek pogrzebowy
+Instrukcja wypełniania
+Wypełnij ten wniosek, jeżeli starasz się o zasiłek pogrzebowy.
+1. Wypełnij WIELKIMI LITERAMI
+2. Pola wyboru zaznacz znakiem X
+3. Wypełnij kolorem czarnym lub niebieskim (nie ołówkiem)
+4. Zanim wypełnisz wniosek, zapoznaj się z dołączoną do niego Informacją
+
+Dane osoby zmarłej
+PESEL
+Rodzaj, seria i numer dokumentu
+potwierdzającego tożsamość
+
+Jeśli osoba zmarła nie miała numeru PESEL, podaj serię i numer jej dokumentu tożsamości
+
+Imię
+Nazwisko
+Data i miejsce zgonu
+
+Osoba zmarła do dnia śmierci:
+Pobierała świadczenia z ZUS
+
+TAK
+
+NIE
+
+Była objęta ubezpieczeniami emerytalnym i rentowymi
+
+TAK
+
+NIE
+
+Jeżeli znasz, to podaj tytuł ubezpieczeń (np. pracownik, zleceniobiorca) oraz nazwę i adres płatnika składek
+
+Pobierała świadczenie wypłacane przez inny niż ZUS organ rentowy
+
+TAK
+
+NIE
+
+TAK
+
+NIE
+
+Podaj dane innego organu rentowego oraz numer przyznanego świadczenia
+
+Oświadczam, że osoba zmarła była członkiem mojej rodziny
+
+Jeżeli TAK, podaj stopień pokrewieństwa lub powinowactwa osoby zmarłej w stosunku do Ciebie
+
+Zakład Ubezpieczeń Społecznych w internecie – www.zus.pl
+
+Strona 1 z 5
+
+Z-12
+Dane wnioskodawcy – osoby fizycznej
+PESEL
+Data urodzenia
+dd
+/ mm /
+rrrr
+Podaj, jeśli nie masz nadanego numeru PESEL
+
+Rodzaj, seria i numer dokumentu
+potwierdzającego tożsamość
+
+Jeśli nie masz numeru PESEL, podaj serię i numer dokumentu tożsamości
+
+Imię
+Nazwisko
+
+Adres zamieszkania
+Ulica
+Numer domu
+
+Numer lokalu
+
+Kod pocztowy
+
+Miejscowość
+
+Nazwa państwa
+Podaj, jeśli Twój adres jest inny niż polski
+
+Numer telefonu
+Jeśli podasz nam tę informację, ułatwi nam to kontakt w Twojej sprawie. To pole jest
+dobrowolne
+
+Adres do korespondencji
+
+Podaj, jeśli chcesz otrzymywać korespondencję na adres inny niż adres zamieszkania
+
+Ulica
+Numer domu
+
+Numer lokalu
+
+Kod pocztowy
+
+Miejscowość
+
+Nazwa państwa
+Podaj, jeśli Twój adres jest inny niż polski
+
+Skład: Poligrafia ZUS/W-wa; zam. nr 3784/25
+
+Zakład Ubezpieczeń Społecznych w internecie – www.zus.pl
+
+Strona 2 z 5
+
+Z-12
+Wypełnij, jeżeli osoba zmarła nie pobierała świadczeń z ZUS albo nie była objęta ubezpieczeniami emerytalnym
+i rentowymi:
+Pobieram świadczenia z ZUS
+
+TAK
+
+NIE
+
+Oświadczam, że jestem objęty
+ubezpieczeniami emerytalnym i rentowymi
+
+TAK
+
+NIE
+
+Podaj tytuł ubezpieczeń (np. pracownik, zleceniobiorca), nazwę i adres płatnika składek
+
+Dane wnioskodawcy – innego podmiotu
+NIP
+REGON
+Podaj, jeśli nie podałeś NIP
+
+PESEL
+Podaj, jeśli nie masz nadanego NIP i REGON
+
+Rodzaj, seria i numer dokumentu
+potwierdzającego tożsamość
+
+Podaj, jeśli nie masz nadanego NIP, REGON i PESEL
+
+Nazwa albo imię i nazwisko
+Ulica
+Numer domu
+
+Numer lokalu
+
+Kod pocztowy
+
+Miejscowość
+
+Nazwa państwa
+Podaj, jeśli Twój adres jest inny niż polski
+
+Numer telefonu
+Jeśli podasz nam tę informację, ułatwi nam to kontakt w Twojej sprawie. To pole jest
+dobrowolne
+
+Oświadczam, że:
+Pokryłem koszty pogrzebu
+
+w całości
+
+w części
+
+Zasiłek pogrzebowy
+
+został
+
+nie został wypłacony z innego tytułu
+
+Zakład Ubezpieczeń Społecznych w internecie – www.zus.pl
+
+Strona 3 z 5
+
+Z-12
+Proszę o wypłatę zasiłku pogrzebowego:
+na rachunek bankowy
+
+na podany we wniosku adres
+zamieszkania
+
+do korespondencji
+
+Upoważniam następujący zakład pogrzebowy do zgłoszenia wniosku o zasiłek pogrzebowy
+Nazwa
+NIP
+REGON
+
+Adres siedziby zakładu pogrzebowego
+Ulica
+Numer domu
+
+Numer lokalu
+
+Kod pocztowy
+
+Miejscowość
+
+Nazwa państwa
+Numer telefonu
+Jeśli podasz nam tę informację, ułatwi nam to kontakt w Twojej sprawie. To pole jest
+dobrowolne
+
+Adres do korespondencji zakładu pogrzebowego
+
+Podaj adres do korespondencji zakładu pogrzebowego, jeśli jest inny niż siedziby
+
+Ulica
+Numer domu
+
+Numer lokalu
+
+Kod pocztowy
+
+Miejscowość
+
+Nazwa państwa
+
+Skład: Poligrafia ZUS/W-wa; zam. nr 3784/25
+
+Zakład Ubezpieczeń Społecznych w internecie – www.zus.pl
+
+Strona 4 z 5
+
+Z-12
+Podaj te dane, jeżeli upoważniasz wymieniony zakład pogrzebowy do otrzymania wypłaty zasiłku na jego
+konto bankowe.
+Wpisz, czy zasiłek pogrzebowy ma być wypłacony zakładowi pogrzebowemu:
+w całości zakładowi pogrzebowemu
+
+w części zakładowi pogrzebowemu
+
+Jeżeli zasiłek pogrzebowy ma zostać wypłacony w części zakładowi pogrzebowemu to wpisz, jaka kwota ma zostać wypłacona
+Tobie i jaka zakładowi pogrzebowemu:
+kwota dla mnie
+
+zł
+
+kwota dla zakładu pogrzebowego
+
+zł
+
+Numer rachunku bankowego zakładu pogrzebowego:
+
+Załączniki
+Załączam
+
+dokumentów
+
+Jako osoba występująca z wnioskiem o zasiłek pogrzebowy jestem świadomy okoliczności, że zasiłek przysługuje osobom lub
+podmiotom, które pokryły koszty pogrzebu. Jeśli otrzymam zasiłek pogrzebowy, a potem z wnioskiem o zasiłek pogrzebowy po
+tym samym zmarłym wystąpi inna osoba lub podmiot, które pokryły w części koszty pogrzebu, należny mi zasiłek pogrzebowy
+będzie ustalony proporcjonalnie do poniesionych kosztów pogrzebu. Różnica między kwotą zasiłku, pobranego przeze mnie,
+a kwotą należną będzie stanowiła świadczenie nienależnie pobrane w rozumieniu art. 138 ust. 2 pkt 1 ustawy o emeryturach
+i rentach z FUS, które będę zobowiązany zwrócić.
+Zgodnie z art. 138 ust. 3a przywołanej ustawy za nienależnie pobrane świadczenia uważa się również zasiłek pogrzebowy
+wypłacony z przyczyn niezależnych od organu rentowego osobie nieuprawnionej.
+
+Oświadczam, że dane zawarte we wniosku podałem zgodnie z prawdą. Jeżeli ulegną one zmianie, zobowiązuję się
+poinformować o nich płatnika zasiłku.
+
+Data
+dd
+
+/
+
+mm
+
+/
+
+rrrr
+
+Podpis
+
+Informacje, o których mowa w art. 13 ust. 1 i 2 Rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r.
+w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych
+oraz uchylenia dyrektywy 95/46/WE (RODO), są dostępne w centrali lub terenowych jednostkach organizacyjnych ZUS oraz na stronie
+internetowej ZUS pod adresem: https://bip.zus.pl/rodo
+Skład: Poligrafia ZUS/W-wa; zam. nr 3784/25
+
+Zakład Ubezpieczeń Społecznych w internecie – www.zus.pl
+
+Strona 5 z 5
+
+Z-12
+INFORMACJA
+
+do wniosku o zasiłek pogrzebowy
+Wypełnij ten wniosek, jeśli ubiegasz się o zasiłek pogrzebowy.
+1. Zasiłek pogrzebowy przysługuje, jeśli pokryłeś koszty pogrzebu:
+q osoby, która miała prawo do emerytury lub renty, w tym członka rodziny takiej osoby,
+q osoby ubezpieczonej, w tym ubezpieczonej z tytułu pobierania zasiłku macierzyńskiego albo zasiłku
+w wysokości zasiłku macierzyńskiego za okres po ustaniu tytułu ubezpieczenia chorobowego, w tym
+członka rodziny takiej osoby,
+q osoby, która zmarła w okresie pobierania zasiłku chorobowego albo świadczenia rehabilitacyjnego,
+przysługujących za okres po ustaniu tytułu ubezpieczenia chorobowego lub ubezpieczenia wypadkowego,
+q osoby, która w dniu śmierci nie miała ustalonego prawa do emerytury lub renty, ale spełniała warunki
+do jej uzyskania i pobierania,
+q cywilnej niewidomej ofiary działań wojennych pobierającej świadczenia pieniężne,
+q osoby, która pobierała świadczenie przedemerytalne lub zasiłek przedemerytalny, w tym członka rodziny
+takiej osoby – jeśli członek rodziny spełnia warunki do uzyskania renty rodzinnej,
+q osoby, która pobierała rentę socjalną,
+q osoby, która zmarła wskutek wypadku lub choroby zawodowej, powstałych w szczególnych okolicznościach,
+q osoby, która pobierała rentę z tytułu wypadku lub choroby zawodowej, powstałych w szczególnych
+okolicznościach, w tym członka rodziny takiej osoby,
+q osoby, która miała ustalone prawo do nauczycielskiego świadczenia kompensacyjnego, w tym członka
+rodziny takiej osoby,
+q osoby, która miała ustalone prawo do emerytury pomostowej, w tym członka rodziny takiej osoby.
+2. Zasiłek pogrzebowy przysługuje również, jeśli pokryłeś koszty pogrzebu jako:
+q pracodawca,
+q dom pomocy społecznej,
+q gmina,
+q powiat,
+q osoba prawna kościoła lub związku wyznaniowego.
+
+Kogo uznajemy za członka rodziny
+q małżonka,
+q rodziców, ojczyma, macochę oraz osoby przysposabiające,
+q dzieci własne, dzieci drugiego małżonka, dzieci przysposobione i dzieci umieszczone w rodzinie zastępczej,
+q przyjęte na wychowanie i utrzymanie przed osiągnięciem pełnoletności inne dzieci niż wymienione powyżej,
+q rodzeństwo,
+q dziadków,
+q wnuków,
+q osoby, nad którymi sąd ustanowił opiekę prawną.
+
+Wysokość zasiłku pogrzebowego
+1. Zasiłek pogrzebowy przysługuje w wysokości obowiązującej w dniu śmierci osoby, której koszty pogrzebu
+zostały poniesione.
+
+Zakład Ubezpieczeń Społecznych w internecie – www.zus.pl
+
+Strona 1 z 3
+
+Z-12
+2. Od 1 stycznia 2026 r. zasiłek pogrzebowy wynosi 7000 zł.
+3. Kwota zasiłku pogrzebowego będzie podlegała waloryzacji od 1 marca każdego roku, o ile wskaźnik waloryzacji
+tego zasiłku będzie wyższy niż 105, tj. na zasadach określonych w art. 80 ustawy z dnia 17 grudnia 1998 r.
+o emeryturach i rentach z FUS.
+4. Jeśli poniosłeś koszty pogrzebu jako członek rodziny, zasiłek pogrzebowy przysługuje Ci w wysokości 7000 zł
+(wysokość od 1 stycznia 2026 r.).
+5. Jeśli poniosłeś koszty pogrzebu jako inna osoba niż członek rodziny (np. jesteś sąsiadem, znajomym, ciotką
+lub wujem osoby zmarłej) albo jako:
+q pracodawca,
+q dom pomocy społecznej,
+q gmina,
+q powiat,
+q osoba prawna kościoła lub związku wyznaniowego
+zasiłek przysługuje Ci w wysokości udokumentowanych kosztów pogrzebu, nie wyższej jednak niż 7000 zł
+(wysokość od 1 stycznia 2026 r.).
+6. Jeśli koszty pogrzebu poniosła więcej niż jedna osoba lub podmiot, zasiłek pogrzebowy podzielimy pomiędzy
+te osoby lub podmioty – proporcjonalnie do poniesionych kosztów pogrzebu. Każda osoba lub podmiot
+ubiegający się o wypłatę zasiłku pogrzebowego wypełnia odrębny wniosek.
+Jeżeli pogrzeb organizowany był na koszt Państwa, organizacji politycznej lub społecznej, a Ty poniosłeś jako
+członek rodziny część jego kosztów, zasiłek przysługuje Ci w wysokości 7000 zł (wysokość od 1 stycznia 2026 r.).
+
+Gdzie złożyć wniosek
+Wniosek wraz z dokumentami złóż w dowolnej placówce ZUS:
+q osobiście,
+q przez osobę upoważnioną,
+q pocztą,
+q elektronicznie przez PUE/eZUS,
+q za pośrednictwem zakładu pogrzebowego.
+Do złożenia wniosku i odbioru zasiłku pogrzebowego w całości albo części możesz upoważnić zakład
+pogrzebowy, który organizował pogrzeb.
+
+Wymagane dokumenty
+q wniosek o zasiłek pogrzebowy,
+q w przypadku gdy dziecko urodziło się martwe i nie został sporządzony akt urodzenia dziecka z adnotacją,
+
+że dziecko urodziło się martwe - kartę zgonu lub jej kopię albo zaświadczenie lekarza posiadającego tytuł
+specjalisty w dziedzinie położnictwa i ginekologii lub lekarza w trakcie odbywania specjalizacji w tej dziedzinie
+albo położnej o martwym urodzeniu, bez względu na czas trwania ciąży, wydane na podstawie dokumentacji
+medycznej,
+q rachunki poniesionych kosztów pogrzebu, a jeżeli rachunki zostały złożone w banku – kopie rachunków,
+potwierdzone przez bank za zgodność z oryginałem,
+q dokument potwierdzający umieszczenie dziecka w rodzinie zastępczej,
+q do wniosku o zasiłek pogrzebowy dołącza się również akt zgonu albo akt urodzenia dziecka, które urodziło
+się martwe, jeżeli dokumenty te zostały sporządzone za granicą,
+q jeżeli pogrzeb organizowany był na koszt Państwa, organizacji politycznej lub społecznej, wymagamy dodatkowo zaświadczenia właściwego organu administracji publicznej lub organizacji o pokryciu kosztów pogrzebu
+oraz rachunki poniesionych przez Ciebie kosztów pogrzebu.
+Skład: Poligrafia ZUS/W-wa; zam. nr 576/26
+
+Zakład Ubezpieczeń Społecznych w internecie – www.zus.pl
+
+Strona 2 z 3
+
+Z-12
+Jeżeli ZUS nie będzie w stanie potwierdzić Twojego pokrewieństwa lub powinowactwa z osobą zmarłą, skieruje
+do Ciebie pismo w sprawie przedstawienia dokumentów potwierdzających te okoliczności w terminie nie krótszym
+niż 14 dni od dnia otrzymania wezwania z pouczeniem, że nieprzedstawienie tych dokumentów spowoduje
+wydanie decyzji o odmowie wszczęcia postępowania.
+Ważne! Zasiłek pogrzebowy przysługuje tylko raz po tej samej osobie zmarłej.
+Prawo do zasiłku pogrzebowego wygasa, jeśli nie zgłosisz wniosku o jego przyznanie w okresie 12 miesięcy
+od dnia śmierci osoby, po której zasiłek przysługuje.
+Jeżeli nie mogłeś złożyć wniosku w tym terminie, z powodu późniejszego odnalezienia zwłok lub zidentyfikowania
+osoby zmarłej, albo z innych przyczyn całkowicie niezależnych od Ciebie, prawo do zasiłku pogrzebowego
+wygasa po upływie 12 miesięcy od dnia pogrzebu. Aby udokumentować te okoliczności, powinieneś złożyć
+zaświadczenie z Policji lub prokuratury, odpis zupełny aktu zgonu lub inny dokument, który potwierdza zaistnienie
+okoliczności lub przyczyny uniemożliwiającej wcześniejsze złożenie wniosku.
+
+Podstawa prawna
+Zasiłek pogrzebowy przysługuje na podstawie przepisów:
+q art. 77–81 ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych,
+q art. 10 i 26 ustawy z dnia 30 kwietnia 2004 r. o świadczeniach przedemerytalnych,
+q art. 9 ustawy z dnia 16 listopada 2006 r. o świadczeniu pieniężnym i uprawnieniach przysługujących cywilnym
+niewidomym ofiarom działań wojennych,
+q art. 12a ustawy z dnia 27 czerwca 2003 r. o rencie socjalnej,
+q art. 20 ustawy z dnia 19 grudnia 2008 r. o emeryturach pomostowych,
+q art. 12 ustawy z dnia 22 maja 2009 r. o nauczycielskich świadczeniach kompensacyjnych.
+
+Skład: Poligrafia ZUS/W-wa; zam. nr 576/26
+
+Zakład Ubezpieczeń Społecznych w internecie – www.zus.pl
+
+Strona 3 z 3

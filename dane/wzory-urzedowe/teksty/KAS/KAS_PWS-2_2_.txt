@@ -1,0 +1,212 @@
+POLTAX
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM
+KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+1. Identyfikator podatkowy NIP podatnika
+2. Nr dokumentu
+3. Status
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+PWS-2
+ZEZNANIE O WYSOKOŚCI ZRYCZAŁTOWANEGO PODATKU
+OD WARTOŚCI SPRZEDANEJ PRODUKCJI
+ZA ROK PODATKOWY1)
+4. Od (dzień - miesiąc – rok)
+5. Do (dzień - miesiąc – rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+Art. 13 ust. 2 ustawy z dnia 6 lipca 2016 r. o aktywizacji przemysłu okrętowego i przemysłów komplementarnych
+(Dz. U. z 2019 r. poz. 471, z późn. zm.), zwanej dalej „ustawą”.
+Przedsiębiorca okrętowy (podatnik), który wybrał opodatkowanie zryczałtowanym podatkiem od wartości sprzedanej
+produkcji, zwanym dalej „zryczałtowanym podatkiem”.
+Do końca pierwszego miesiąca następnego roku podatkowego (art. 13 ust. 2 ustawy).
+Urząd skarbowy.2)
+Podstawa prawna:
+Składający:
+Termin składania:
+Miejsce składania:
+A. MIEJSCE I CEL SKŁADANIA ZEZNANIA
+6. Urząd skarbowy, do którego jest adresowane zeznanie
+7. Cel złożenia formularza (zaznaczyć właściwy kwadrat):
+1. złożenie zeznania 2. korekta zeznania
+8. Rodzaj korekty (zaznaczyć właściwy kwadrat):
+1. korekta zeznania, o której mowa w art. 81 Ordynacji podatkowej3)
+2. korekta zeznania, o której mowa w art. 81b § 1a Ordynacji podatkowej4)
+B. DANE PODATNIKA
+* - dotyczy podatnika niebędącego osobą fizyczną
+** - dotyczy podatnika będącego osobą fizyczną
+B.1. DANE IDENTYFIKACYJNE
+9. Rodzaj podatnika (zaznaczyć właściwy kwadrat):
+❑
+1. podatnik niebędący osobą fizyczną
+10. Nazwa pełna * / Nazwisko, pierwsze imię, data urodzenia **
+❑2. osoba fizyczna
+B.2. ADRES SIEDZIBY LUB ZARZĄDU * / ADRES MIEJSCA ZAMIESZKANIA **
+11. Kraj
+12. Województwo
+13. Powiat
+14. Gmina
+15. Ulica
+16. Nr domu
+18. Miejscowość
+17. Nr lokalu
+19. Kod pocztowy
+C. PODSTAWA OPODATKOWANIA ZRYCZAŁTOWANYM PODATKIEM
+Podstawa opodatkowania, o której mowa w art. 5 ustawy
+20.
+Podstawa opodatkowania (po zaokrągleniu do pełnych zł)
+21.
+zł,
+gr
+zł
+D. OBLICZENIE ZRYCZAŁTOWANEGO PODATKU NALEŻNEGO ZA ROK PODATKOWY
+zł
+Podatek należny obliczony zgodnie z art. 6 ustawy
+22.
+Podatek należny (po zaokrągleniu do pełnych zł)
+23.
+zł,
+gr
+zł
+PWS-2(2)
+1/2
+POLTAX
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM
+KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+E. ZRYCZAŁTOWANY PODATEK NALEŻNY ZA KAŻDY MIESIĄC ROKU PODATKOWEGO5)
+Miesiąc
+Podatek należny
+(po zaokrągleniu
+do pełnych zł)
+Miesiąc
+Podatek należny
+(po zaokrągleniu
+do pełnych zł)
+Miesiąc
+Podatek należny
+(po zaokrągleniu
+do pełnych zł)
+Miesiąc
+Podatek należny
+(po zaokrągleniu
+do pełnych zł)
+1
+2
+24.
+3
+25.
+zł
+31.
+zł
+36.
+37.
+zł
+42.
+43.
+zł
+Razem
+46.
+zł
+zł
+23
+45.
+zł
+zł
+22
+44.
+41.
+zł
+21
+18
+40.
+zł
+20
+zł
+17
+39.
+zł
+19
+zł
+16
+38.
+35.
+zł
+15
+12
+34.
+zł
+14
+zł
+11
+33.
+zł
+13
+zł
+10
+32.
+29.
+zł
+9
+6
+28.
+zł
+8
+5
+27.
+zł
+7
+30.
+4
+26.
+zł
+47.
+zł
+zł
+F. ZRYCZAŁTOWANY PODATEK DO ZAPŁATY / NADPŁATA
+Wpłacony zryczałtowany podatek
+48.
+Zryczałtowany podatek do zapłaty
+49.
+Od kwoty z poz. 23 należy odjąć kwotę z poz. 48. Jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+Nadpłata
+zł
+zł
+zł
+50.
+Od kwoty z poz. 48 należy odjąć kwotę z poz. 23. Jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+G. PODPIS PODATNIKA / OSÓB UPRAWNIONYCH LUB UPOWAŻNIONYCH DO
+REPREZENTOWANIA PODATNIKA
+51. Imię i nazwisko oraz podpis i nr telefonu osoby odpowiedzialnej za obliczenie podatku (dotyczy przypadku, gdy podatnikiem nie jest osoba fizyczna)
+52. Data wypełnienia zeznania
+(dzień-miesiąc-rok)
+53. Imię i nazwisko oraz podpis podatnika / osoby / osób uprawnionych lub upoważnionych do
+reprezentowania podatnika
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+Objaśnienia
+1)
+2)
+3)
+4)
+5)
+Rokiem podatkowym przedsiębiorcy okrętowego jest rok kalendarzowy, a w przypadku przedsiębiorcy okrętowego będącego podatnikiem podatku
+dochodowego od osób prawnych – rok podatkowy przyjęty dla celów tego podatku.
+Urząd skarbowy, przy pomocy którego właściwy dla podatnika naczelnik urzędu skarbowego wykonuje swoje zadania w zakresie zryczałtowanego podatku.
+Organem podatkowym właściwym w sprawach zryczałtowanego podatku jest naczelnik urzędu skarbowego właściwy w sprawach podatku dochodowego
+(art. 13 ust. 1 i 2 w związku z art. 11 ustawy).
+Ilekroć jest mowa o Ordynacji podatkowej oznacza to ustawę z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2019 r. poz. 900, z późn. zm.).
+W przypadku zaznaczenia w poz. 8 kwadratu nr 2, korektę składa się wraz z uzasadnieniem przyczyn korekty.
+Przedsiębiorca okrętowy jest obowiązany za każdy miesiąc roku podatkowego obliczać zryczałtowany podatek od przychodu należnego i wpłacać ten
+podatek, bez wezwania, na rachunek urzędu skarbowego, w terminie do 20 dnia każdego miesiąca za miesiąc poprzedni, a za ostatni miesiąc roku
+podatkowego – w terminie złożenia zeznania.
+Pouczenia
+W przypadkach niewpłacenia w obowiązujących terminach należności wynikających z poz. 24-46 i 49 lub wpłacenia ich w niepełnej wysokości niniejsze
+zeznanie stanowi podstawę do wystawienia tytułu wykonawczego zgodnie z art. 3a § 1 pkt 1 ustawy z dnia 17 czerwca 1966 r. o postępowaniu
+egzekucyjnym w administracji (Dz. U. z 2019 r. poz. 1438, z późn. zm.).
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie podatku na uszczuplenie grozi odpowiedzialność przewidziana w Kodeksie karnym
+skarbowym.
+PWS-2(2)
+2/2
+zł
+zł
+zł
+zł

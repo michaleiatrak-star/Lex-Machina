@@ -2,7 +2,7 @@
 
 <!-- wzory:start -->
 
-## Wzory urzędowe — DR-10 (106 z Dz.U., 0 z urzędów)
+## Wzory urzędowe — DR-10 (106 z Dz.U., 12 z urzędów)
 
 Generowane przez `audyt-systemu-v4/scripts/wzory_urzedowe.py indeksy` z rejestrów `JUR:wzory-urzedowe` (stan 2026-12-19). Przed użyciem wzoru sprawdź aktualność: `isap_lookup` aktu (status, zmiany po t.j.) albo `wzory_urzedowe.py sprawdz --online`; wzór zmieniony lub uchylony = ostrzeżenie w odpowiedzi, nie blokada.
 
@@ -114,5 +114,11 @@ Generowane przez `audyt-systemu-v4/scripts/wzory_urzedowe.py indeksy` z rejestr�
 | w sprawie wzoru i sposobu prowadzenia listy rzeczników patentowych, wzoru legitymacji rzecznika patentowego oraz wysokości opłat od wniosku o wpis lub zmianę wpisu na liście rzeczników patentowych | Dz.U. 2016 poz. 1738; zm. po t.j.: 2026/896 | organu | `DU:2016/1738` |
 | w sprawie kryteriów i trybu przyznawania nagród Prezesa Rady Ministrów oraz wzoru wniosku o ich przyznanie | Dz.U. 2024 poz. 1099 | strony | `DU:2024/1099` |
 | w sprawie wzoru informacji o wykorzystaniu środków pochodzących z opłaty za marnowanie żywności oraz wzoru sprawozdania o sposobie zagospodarowania otrzymanej żywności | Dz.U. 2021 poz. 500 | strony | `DU:2021/500` |
+
+Formularze urzędów: pełna lista (symbol, tytuł, id w rejestrze) w `JUR:wzory-urzedowe`, plik i nagłówek z tabeli.
+
+| Urząd | Kategoria | Formularzy | Gdzie |
+|---|---|---|---|
+| BIZNES | Żywność i rolnictwo | 12 | `indeks-BIZNES.md` → „## Żywność i rolnictwo” |
 
 <!-- wzory:koniec -->

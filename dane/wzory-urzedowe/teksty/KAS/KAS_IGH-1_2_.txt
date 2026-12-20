@@ -1,0 +1,305 @@
+POLTAX
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+1. Identyfikator podatkowy NIP / numer PESEL podmiotu
+2. Nr dokumentu
+3. Status
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+IGH-1
+INFORMACJA DOTYCZĄCA FUNKCJONOWANIA PODMIOTU URZĄDZAJĄCEGO
+I PROWADZĄCEGO DZIAŁALNOŚĆ W ZAKRESIE GIER HAZARDOWYCH
+za
+4. Kwartał
+└────┘
+5. Rok
+└────┴────┴────┴────┘
+Podstawa prawna:
+Art. 79 ust. 1 i 2 ustawy z dnia 19 listopada 2009 r. o grach hazardowych (Dz. U. z 2020 r. poz. 2094, z późn. zm.), zwanej dalej
+„ustawą”.
+Składający:
+Podmiot urządzający i prowadzący działalność w zakresie gier hazardowych zgodnie z przepisami ustawy.
+Termin składania:
+Do 21. dnia miesiąca następującego po każdym kwartale kalendarzowym lub w terminie określonym w żądaniu.
+Miejsce składania:
+Organ właściwy do udzielenia koncesji, zezwolenia lub zatwierdzenia regulaminu gier objętych monopolem państwa.
+A. MIEJSCE I CEL SKŁADANIA INFORMACJI
+7. Cel złożenia formularza (zaznaczyć właściwy kwadrat):
+6. Miejsce składania (złożenia) informacji
+❑1. złożenie informacji
+❑2. korekta informacji
+1)
+B. DANE IDENTYFIKACYJNE PODMIOTU * - dotyczy podmiotów niebędących osobami fizycznymi, ** - dotyczy podmiotów będących osobami fizycznymi
+8. Rodzaj podmiotu (zaznaczyć właściwy kwadrat):
+❑
+❑2. osoba fizyczna
+1. podmiot niebędący osobą fizyczną
+9. Nazwa pełna * / Nazwisko, pierwsze imię **
+C. OGÓLNE DANE FINANSOWE (W ZŁ)
+Przychody ogółem
+10.
+Przychody z gier hazardowych
+11.
+Koszty ogółem
+12.
+Wygrane w grach hazardowych
+13.
+Podatek od gier
+14.
+Podstawa opodatkowania podatkiem od gier
+15.
+Wynik finansowy brutto podmiotu
+16.
+Podatek dochodowy
+17.
+Wynik finansowy netto podmiotu
+18.
+Wysokość pobranego podatku od gier od podatników biorących udział w pokerze
+rozgrywanym w formie turnieju gry pokera2)
+19.
+średnia arytmetyczna
+w okresie sprawozdawczym
+D. DANE DODATKOWE
+stan na ostatni dzień okresu
+sprawozdawczego
+Stan zatrudnienia w podmiocie
+20.
+21.
+Liczba eksploatowanych stołów do gier cylindrycznych2)
+22.
+23.
+Liczba eksploatowanych stołów do gry w karty2)
+24.
+25.
+Liczba eksploatowanych stołów do gry w kości2)
+26.
+27.
+Liczba eksploatowanych automatów do gier w kasynach gry2)
+28.
+29.
+Liczba eksploatowanych automatów do gier w salonach gier na automatach2)
+30.
+31.
+IGH-1
+(2)
+1/4
+POLTAX
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+Liczba urządzeń losujących
+32.
+(stan na ostatni dzień okresu sprawozdawczego)
+Liczba kolektur gier liczbowych faktycznie prowadzonych przez podmiot 2)
+33.
+(stan na ostatni dzień okresu sprawozdawczego)
+Liczba kolektur gier liczbowych prowadzonych na podstawie umowy agencyjnej 2)
+34.
+(stan na ostatni dzień okresu sprawozdawczego)
+Liczba funkcjonujących salonów gier na automatach2)
+35.
+(stan na ostatni dzień okresu sprawozdawczego)
+Liczba punktów przyjmowania zakładów wzajemnych faktycznie prowadzonych
+przez podmiot
+(stan na ostatni dzień okresu sprawozdawczego)
+Liczba punktów przyjmowania zakładów wzajemnych prowadzonych na
+podstawie umowy agencyjnej
+(stan na ostatni dzień okresu sprawozdawczego)
+Liczba urządzanych gier liczbowych2)
+36.
+37.
+38.
+(od początku roku kalendarzowego)
+Liczba urządzanych loterii pieniężnych2)
+39.
+(od początku roku kalendarzowego)
+Liczba urządzanych gier telebingo2)
+40.
+(od początku roku kalendarzowego)
+Liczba urządzanych loterii audioteksowych
+41.
+(od początku roku kalendarzowego)
+Liczba urządzanych loterii fantowych
+42.
+(od początku roku kalendarzowego)
+Liczba urządzanych loterii bingo fantowe
+43.
+(od początku roku kalendarzowego)
+Liczba urządzanych turniejów gry pokera2)
+44.
+(od początku roku kalendarzowego)
+w tym liczba turniejów gry pokera urządzanych poza kasynem gry2)
+45.
+(od początku roku kalendarzowego)
+E. SZCZEGÓŁOWE DANE FINANSOWE W PODZIALE NA RODZAJE GIER (W ZŁ)
+E.1. GRY HAZARDOWE, W KTÓRYCH WYGRANE POMNIEJSZAJĄ PODSTAWĘ OPODATKOWANIA
+E.1.1. INNE NIŻ URZĄDZANE PRZEZ SIEĆ INTERNET2)
+Rodzaj gry
+Przychody
+Wysokość wygranych
+Gry cylindryczne
+46.
+47.
+Gry w karty z wyłączeniem pokera rozgrywanego w formie turnieju gry pokera
+48.
+49.
+Gry w kości
+50.
+51.
+Gry na automatach w kasynach gry
+52.
+53.
+Gry na automatach w salonach gier na automatach
+54.
+55.
+E.1.2. URZĄDZANE PRZEZ SIEĆ INTERNET2)
+Rodzaj gry
+Przychody
+Wysokość wygranych
+Gry cylindryczne
+56.
+57.
+Gry w karty z wyłączeniem pokera rozgrywanego w formie turnieju gry pokera
+58.
+59.
+Gry w kości
+60.
+61.
+Gry odpowiadające zasadom gier na automatach
+62.
+63.
+IGH-1
+(2)
+2/4
+POLTAX
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+E.2. GRY HAZARDOWE, W KTÓRYCH WYGRANE NIE WPŁYWAJĄ NA PODSTAWĘ
+OPODATKOWANIA
+E.2.1. INNE NIŻ URZĄDZANE PRZEZ SIEĆ INTERNET
+Rodzaj gry
+Wysokość wygranych
+Przychody
+Współzawodnictwo ludzi - zakłady wzajemne
+64.
+65.
+Współzawodnictwo zwierząt - zakłady wzajemne
+66.
+67.
+Zdarzenia wirtualne - zakłady wzajemne
+68.
+69.
+Pozostałe rodzaje zakładów wzajemnych
+70.
+71.
+Gry liczbowe2)
+72.
+73.
+Loterie pieniężne2)
+74.
+75.
+Gra telebingo2)
+76.
+77.
+Loterie audioteksowe
+78.
+79.
+Gra bingo pieniężne
+80.
+81.
+Loterie fantowe
+82.
+83.
+Gra bingo fantowe
+84.
+85.
+E.2.2. URZĄDZANE PRZEZ SIEĆ INTERNET
+Rodzaj gry
+Wysokość wygranych
+Przychody
+Współzawodnictwo ludzi - zakłady wzajemne
+86.
+87.
+Współzawodnictwo zwierząt - zakłady wzajemne
+88.
+89.
+Zdarzenia wirtualne - zakłady wzajemne
+90.
+91.
+Pozostałe rodzaje zakładów wzajemnych
+92.
+93.
+Gry liczbowe2)
+94.
+95.
+Loterie pieniężne2)
+96.
+97.
+Gra telebingo2)
+98.
+99.
+Gra bingo pieniężne2)
+100.
+101.
+Loterie fantowe2)
+102.
+103.
+Gra bingo fantowe2)
+104.
+105.
+E.3. TURNIEJE GRY POKERA2)
+Wysokość wygranych
+106.
+Wysokość wpisowego pobranego
+od zwycięzców
+107.
+Podstawa opodatkowania
+108.
+Wysokość pobranego podatku
+od gier
+109.
+IGH-1
+(2)
+3/4
+POLTAX
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+E.4. DOPŁATY W GRACH HAZARDOWYCH2)
+Dopłaty w grach liczbowych
+110.
+Dopłaty w loteriach pieniężnych
+111.
+Dopłaty w grach telebingo
+112.
+F. INFORMACJA O ZAŁĄCZNIKACH
+Liczba dołączonych załączników IGH/1A
+113.
+Liczba dołączonych załączników IGH/1B
+114.
+Liczba dołączonych załączników IGH/1C
+115.
+Liczba dołączonych załączników IGH/1D
+116.
+Liczba dołączonych załączników IGH/1E
+117.
+└────┴────┘
+└────┘
+└────┘
+└────┘
+└────┘
+G. OSOBY REPREZENTUJĄCE PODMIOT
+118. Imię i nazwisko osoby odpowiedzialnej za wypełnienie formularza
+119. Telefon służbowy osoby wymienionej w poz. 118
+120. Imię i nazwisko osoby uprawnionej / imiona i nazwiska osób uprawnionych do reprezentowania podmiotu
+121. Data wypełnienia (dzień – miesiąc – rok)
+122. Podpis osoby wymienionej / podpisy osób wymienionych w poz. 120
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+H. ADNOTACJE URZĘDU
+123. Uwagi organu podatkowego
+124. Identyfikator przyjmującego formularz
+1)
+2)
+125. Podpis przyjmującego formularz
+Zgodnie z art. 81 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2021 r. poz. 1540, z późn. zm.).
+Dane przekazywane wyłącznie na żądanie, zgodnie z art. 79 ust. 1 ustawy.
+IGH-1
+(2)
+4/4

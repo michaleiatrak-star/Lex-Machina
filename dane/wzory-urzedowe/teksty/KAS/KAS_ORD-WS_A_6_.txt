@@ -1,0 +1,117 @@
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+1. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić) zainteresowanego będącego stroną postępowania1)
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+ORD-WS/A
+Załącznik do wniosku wspólnego
+2. Nr załącznika2)
+o wydanie interpretacji indywidualnej
+/
+└────┴────┘ └────┴────┘
+Załącznik do wniosku ORD-WS
+A. Dane zainteresowanego będącego stroną postępowania
+* dotyczy zainteresowanych będących osobami fizycznymi
+** dotyczy zainteresowanych niebędących osobami fizycznymi
+3. Nazwisko, pierwsze imię* / Nazwa pełna**
+4. Numer i seria dokumentu stwierdzającego tożsamość*3), 4)
+5. Zagraniczny numer identyfikacyjny do celów podatkowych3), 4)
+6. Rodzaj dokumentu stwierdzającego tożsamość / nazwa numeru identyfikacyjnego do
+celów podatkowych3)
+7. Kraj wydania dokumentu stwierdzającego tożsamość / kraj nadania numeru
+identyfikacyjnego do celów podatkowych 3)
+8. Rodzaj rejestru, do którego wpisany jest zainteresowany (zaznaczyć właściwy kwadrat):**5)
+❑ 1. Krajowy Rejestr Sądowy (KRS)
+❑ 2. rejestr fundacji rodzinnych (RFR)
+❑ 3. inny
+9. Nazwa rejestru (wypełnić w przypadku zaznaczenia kwadratu nr 3 w poz. 8)**
+10. Numer we właściwym rejestrze wskazanym w poz. 8**5)
+B. Wyczerpujące przedstawienie zaistniałego stanu faktycznego (stanów faktycznych), zdarzenia przyszłego
+(zdarzeń przyszłych) i pytania (pytań)
+11. Opis stanu faktycznego (stanów faktycznych), zdarzenia przyszłego (zdarzeń przyszłych)
+ORD-WS/A(6)
+1/4
+12. Pytanie (pytania) przyporządkowane do stanu faktycznego (stanów faktycznych) lub zdarzenia przyszłego (zdarzeń przyszłych) przedstawionego we wniosku
+C. Elementy transgraniczne stanu faktycznego lub zdarzenia przyszłego 6)
+C.1. Dane dotyczące osób fizycznych
+C.1.1. Dane dotyczące osoby fizycznej (1)
+13. Państwo lub terytorium miejsca zamieszkania osoby fizycznej
+14. Nazwisko, pierwsze imię7)
+15. Numer i seria dokumentu stwierdzającego tożsamość7), 8)
+16. Zagraniczny numer identyfikacyjny do celów podatkowych7), 8)
+17. Rodzaj dokumentu stwierdzającego tożsamość / nazwa numeru identyfikacyjnego do
+celów podatkowych7)
+18. Kraj wydania dokumentu stwierdzającego tożsamość / kraj nadania numeru
+identyfikacyjnego do celów podatkowych7)
+C.1.2. Dane dotyczące osoby fizycznej (2)
+13. Państwo lub terytorium miejsca zamieszkania osoby fizycznej
+14. Nazwisko, pierwsze imię7)
+15. Numer i seria dokumentu stwierdzającego tożsamość7), 8)
+16. Zagraniczny numer identyfikacyjny do celów podatkowych7), 8)
+17. Rodzaj dokumentu stwierdzającego tożsamość / nazwa numeru identyfikacyjnego do
+celów podatkowych7)
+18. Kraj wydania dokumentu stwierdzającego tożsamość / kraj nadania numeru
+identyfikacyjnego do celów podatkowych)7)
+C.2. Dane dotyczące osób prawnych lub jednostek organizacyjnych niemających osobowości prawnej
+C.2.1. Dane dotyczące osoby prawnej lub jednostki organizacyjnej niemającej osobowości prawnej (1)
+19. Nazwa pełna
+20. Zagraniczny numer identyfikacyjny do celów podatkowych
+21. Nazwa numeru identyfikacyjnego do celów podatkowych
+22. Kraj nadania numeru identyfikacyjnego do celów podatkowych
+23. Państwo lub terytorium siedziby osoby prawnej lub jednostki organizacyjnej niemającej
+osobowości prawnej
+24. Państwo lub terytorium zarządu osoby prawnej lub jednostki organizacyjnej
+niemającej osobowości prawnej (jeżeli jest inne niż miejsce siedziby)
+C.2.2. Dane dotyczące osoby prawnej lub jednostki organizacyjnej niemającej osobowości prawnej (2)
+19. Nazwa pełna
+20. Zagraniczny numer identyfikacyjny do celów podatkowych
+21. Nazwa numeru identyfikacyjnego do celów podatkowych
+22. Kraj nadania numeru identyfikacyjnego do celów podatkowych
+23. Państwo lub terytorium siedziby osoby prawnej lub jednostki organizacyjnej niemającej
+osobowości prawnej
+ORD-WS/A(6) 2/4
+24. Państwo lub terytorium zarządu osoby prawnej lub jednostki organizacyjnej
+niemającej osobowości prawnej (jeżeli jest inne niż miejsce siedziby)
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+C.3. Dane dotyczące zagranicznych zakładów
+C.3.1. Dane dotyczące zagranicznego zakładu (1)
+25. Nazwa pełna
+26. Numer identyfikacyjny do celów podatkowych jednostki macierzystej
+27. Nazwa numeru identyfikacyjnego do celów podatkowych jednostki macierzystej
+28. Kraj nadania numeru identyfikacyjnego do celów podatkowych jednostki macierzystej
+29. Państwo lub terytorium położenia zagranicznego zakładu
+C.3.2. Dane dotyczące zagranicznego zakładu (2)
+25. Nazwa pełna
+26. Numer identyfikacyjny do celów podatkowych jednostki macierzystej
+27. Nazwa numeru identyfikacyjnego do celów podatkowych jednostki macierzystej
+28. Kraj nadania numeru identyfikacyjnego do celów podatkowych jednostki macierzystej
+29. Państwo lub terytorium położenia zagranicznego zakładu
+C.4. Państwo lub terytorium wystąpienia skutków transgranicznych transakcji, zespołu transakcji lub innego
+zdarzenia opisanego we wniosku
+30. Państwo lub terytorium
+D. Własne stanowisko w sprawie oceny prawnej zaistniałego stanu faktycznego lub zdarzenia przyszłego
+31. Stanowisko wnioskodawcy (grupy zainteresowanych) przyporządkowane do pytania (poszczególnych pytań) przedstawionego we wniosku
+ORD-WS/A(6)
+3/4
+Objaśnienia
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+8)
+Poz. 1 nie wypełnia się w przypadku, gdy zainteresowanym będącym stroną postępowania jest nierezydent nieposiadający identyfikatora podatkowego
+(NIP / numer PESEL).
+Podaje się kolejny numer załącznika w ogólnej liczbie składanych załączników ORD-WS/A.
+Poz. 4–7 wypełnia się w przypadku, gdy zainteresowanym będącym stroną postępowania jest nierezydent nieposiadający identyfikatora podatkowego
+(NIP / numer PESEL).
+Poz. 5 wypełnia się, jeżeli zainteresowany będący stroną postępowania posiada zagraniczny numer identyfikacyjny do celów podatkowych. W przypadku, gdy
+zainteresowany będący stroną postępowania nie posiada takiego numeru, wypełnia się poz. 4.
+Nie wypełnia się w przypadku, gdy zainteresowany będący stroną postępowania nie posiada numeru KRS, numeru RFR ani nie jest wpisany w innym rejestrze
+publicznym, z którego wynikałby sposób reprezentowania zainteresowanego będącego stroną postępowania.
+Odpowiednie pozycje części C wypełnia się, gdy przedstawiony we wniosku stan faktyczny lub zdarzenie przyszłe obejmuje transakcję, zespół transakcji lub inne zdarzenia,
+o których mowa w art. 14b § 3a Ordynacji podatkowej.
+Poz. 14-18 wypełnia się w przypadku, o którym mowa w art. 14b § 3a pkt 3 Ordynacji podatkowej.
+Poz. 16 wypełnia się, jeżeli osoba fizyczna posiada zagraniczny numer identyfikacyjny do celów podatkowych. W przypadku, gdy osoba fizyczna nie posiada
+takiego numeru, wypełnia się poz. 15.
+ORD-WS/A(6) 4/4

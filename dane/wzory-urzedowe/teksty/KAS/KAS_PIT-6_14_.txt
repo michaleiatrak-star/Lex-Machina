@@ -1,0 +1,445 @@
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIAĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM
+KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+POLTAX
+2. Nr dokumentu
+1. Identyfikator podatkowy NIP podatnika
+3. Status
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+PIT-6
+DEKLARACJA DO WYMIARU ZALICZEK PODATKU DOCHODOWEGO OD DOCHODÓW
+Z DZIAŁÓW SPECJALNYCH PRODUKCJI ROLNEJ USTALANYCH PRZY ZASTOSOWANIU
+NORM SZACUNKOWYCH DOCHODU
+4. Rok
+ZA
+└────┴────┴────┴────┘
+Podstawa prawna: Art. 43 ust.1 ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych (Dz. U. z 2019 r. poz. 1387,
+z późn. zm.), zwanej dalej ”ustawą”.
+Składający:
+Podatnik podatku dochodowego od osób fizycznych.
+Terminy składania: Do dnia 20 stycznia roku podatkowego. W przypadku rozpoczęcia prowadzenia działów specjalnych produkcji rolnej w ciągu
+roku podatkowego - w terminie 7 dni od dnia rozpoczęcia działalności.
+Otrzymuje:
+Urząd skarbowy według miejsca zamieszkania podatnika.
+A. MIEJSCE I CEL SKŁADANIA DEKLARACJI
+5. Urząd skarbowy, do którego adresowana jest deklaracja1)
+6. Cel złożenia formularza (zaznaczyć właściwy kwadrat):
+1. złożenie deklaracji
+2. korekta deklaracji2)
+B. DANE IDENTYFIKACYJNE PODATNIKA
+8. Pierwsze imię
+7. Nazwisko
+9. Data urodzenia (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+C. MIEJSCA PROWADZENIA DZIAŁÓW SPECJALNYCH PRODUKCJI ROLNEJ
+1
+10. Kraj
+13. Gmina
+11. Województwo
+14. Ulica
+17. Miejscowość
+2
+19. Kraj
+22. Gmina
+28. Kraj
+31. Gmina
+35. Miejscowość
+15. Nr domu
+16. Nr lokalu
+18. Kod pocztowy
+20. Województwo
+21. Powiat
+23. Ulica
+26. Miejscowość
+3
+12. Powiat
+24. Nr domu
+25. Nr lokalu
+27. Kod pocztowy
+29. Województwo
+30. Powiat
+32. Ulica
+33. Nr domu
+34. Nr lokalu
+36. Kod pocztowy
+1) Ilekroć w deklaracji jest mowa o urzędzie skarbowym, w tym urzędzie skarbowym, do którego adresowana jest deklaracja – oznacza to urząd
+skarbowy, przy pomocy którego właściwy dla podatnika naczelnik urzędu skarbowego wykonuje swoje zadania.
+2) Zgodnie z art. 81 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2019 r. poz. 900, z późn. zm.).
+PIT-6
+(14)
+1/4
+POLTAX
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIAĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM
+KOLOREM
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+D. OBLICZENIE DOCHODU
+W kolumnie b należy wpisywać dwucyfrowe oznaczenia działów specjalnych produkcji rolnej z listy podanej w części F.
+W kolumnie c należy wpisać tylko rozmiary produkcji bez określenia jednostek miar. Jeżeli dział specjalny produkcji rolnej prowadzony jest np.
+w formie spółki niebędącej osobą prawną lub wspólnie przez małżonków, w kolumnie c należy podać rozmiar prowadzonego wspólnie działu,
+natomiast w kolumnie e, udział w dochodzie, który odpowiada przysługującemu prawu do udziału w zysku.
+PRZYKŁAD:
+Osoba prowadząca samodzielnie uprawę roślin ozdobnych w tunelach foliowych ogrzewanych, o powierzchni np. 5000 m2, powinna wypełnić deklarację
+w następujący sposób:
+Rodzaj produkcji: Rośliny ozdobne w tunelach foliowych ogrzewanych
+Numer działu:
+04
+Rozmiar:
+5000
+Udział w dochodzie:100%
+UWAGA: Wykaz działów specjalnych produkcji rolnej wraz z kodami i jednostkami miar znajduje się w części F.
+Rodzaj produkcji
+Numer
+działu
+Rozmiar
+Norma
+szacunkowa
+dochodu
+rocznego
+a
+b
+c
+d
+zł,
+D.1.
+37.
+38.
+D.2.
+43.
+44.
+D.3.
+49.
+50.
+D.4.
+55.
+56.
+D.5.
+61.
+62.
+D.6.
+67.
+68.
+D.7.
+73.
+74.
+D.8.
+79.
+80.
+D.9.
+85.
+86.
+D.10.
+91.
+92.
+D.11.
+97.
+98.
+D.12.
+103.
+104.
+D.13.
+109.
+110.
+D.14.
+115.
+116.
+D.15.
+121.
+122.
+D.16.
+127.
+128.
+D.17.
+133.
+134.
+D.18.
+139.
+140.
+39.
+40.
+45.
+46.
+51.
+52.
+57.
+58.
+63.
+64.
+69.
+70.
+75.
+76.
+81.
+82.
+87.
+88.
+93.
+94.
+99.
+100.
+105.
+106.
+111.
+112.
+117.
+118.
+123.
+124.
+129.
+130.
+135.
+136.
+141.
+142.
+gr
+Udział w
+dochodzie
+%
+Dochód do
+opodatkowania
+e
+f
+41.
+47.
+53.
+59.
+65.
+71.
+77.
+83.
+89.
+95.
+101.
+107.
+113.
+119.
+125.
+131.
+137.
+143.
+,
+└────┴────┘
+,
+138.
+,
+,
+└────┴────┘
+,
+132.
+,
+,
+└────┴────┘
+,
+126.
+,
+,
+└────┴────┘
+,
+120.
+,
+,
+└────┴────┘
+,
+114.
+,
+,
+└────┴────┘
+,
+108.
+,
+,
+└────┴────┘
+,
+102.
+,
+,
+└────┴────┘
+,
+96.
+,
+,
+└────┴────┘
+,
+90.
+,
+,
+└────┴────┘
+,
+84.
+,
+,
+└────┴────┘
+,
+78.
+,
+,
+└────┴────┘
+,
+72.
+,
+,
+└────┴────┘
+,
+66.
+,
+,
+└────┴────┘
+,
+60.
+,
+,
+└────┴────┘
+,
+54.
+,
+,
+└────┴────┘
+,
+48.
+,
+,
+└────┴────┘
+gr
+42.
+,
+,
+└────┴────┘
+zł,
+,
+144.
+,
+,
+145.
+D.19. RAZEM DOCHÓD DO OPODATKOWANIA
+Suma kwot z wierszy od D.1. do D.18. po zaokrągleniu do pełnych złotych.
+zł
+E. PODPIS PODATNIKA / PEŁNOMOCNIKA
+146. Podpis podatnika
+147. Imię i nazwisko oraz podpis pełnomocnika
+Pouczenie
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie podatku na uszczuplenie grozi odpowiedzialność przewidziana w Kodeksie karnym
+skarbowym.
+PIT-6
+(14)
+2/4
+POLTAX
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIAĆ, DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM
+KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+F. WYKAZ DZIAŁÓW SPECJALNYCH PRODUKCJI ROLNEJ I STOSOWANYCH JEDNOSTEK
+MIAR
+01-12 Uprawy w szklarniach, tunelach foliowych ogrzewanych, uprawy grzybów, roślin in vitro, hodowla entomofagów
+01
+02
+Szklarnie ogrzewane
+Rośliny ozdobne .............................................................................................................................. m2
+Rośliny pozostałe............................................................................................................................. m2
+03
+Szklarnie nieogrzewane ................................................................................................................ m2
+04
+05
+Tunele foliowe ogrzewane
+Rośliny ozdobne .............................................................................................................................. m2
+Rośliny pozostałe............................................................................................................................. m2
+06
+Uprawa grzybów i ich grzybni (powierzchnia uprawowa) .............................................................. m2
+07
+Uprawy roślin in vitro (powierzchnia półek) ................................................................................... m2
+08
+Hodowla entomofagów (powierzchnia upraw roślin żywicielskich) ................................................. m2
+01-21 Chów i hodowla bydła rzeźnego i mlecznego poza gospodarstwem rolnym
+21
+Krowy.............................................................................................................................................. szt.
+22
+Cielęta ............................................................................................................................................ szt.
+23
+Pozostałe bydło rzeźne, z wyjątkiem opasów.................................................................................. szt.
+01-22 Chów i hodowla owiec i koni poza gospodarstwem rolnym
+31
+32
+33
+34
+Owce - chów i hodowla ................................................................................................................... szt.
+Owce - tucz..................................................................................................................................... szt.
+Konie rzeźne ................................................................................................................................... szt.
+Konie hodowlane ............................................................................................................................ szt.
+01-23 Chów i hodowla trzody chlewnej poza gospodarstwem rolnym
+41
+42
+Tuczniki .......................................................................................................................................... szt.
+Prosięta i warchlaki ......................................................................................................................... szt.
+01-24 Chów i hodowla drobiu
+51
+52
+53
+54
+Drób rzeźny
+Kurczęta ......................................................................................................................................... szt.
+Gęsi ................................................................................................................................................ szt.
+Kaczki ............................................................................................................................................. szt.
+Indyki .............................................................................................................................................. szt.
+55
+56
+57
+58
+59
+Drób nieśny (stado reprodukcyjne)
+Kury nieśne..................................................................................................................................... szt.
+Kury mięsne.................................................................................................................................... szt.
+Gęsi ................................................................................................................................................ szt.
+Kaczki ............................................................................................................................................. szt.
+Indyki .............................................................................................................................................. szt.
+60
+Drób nieśny - kury (produkcja jaj konsumpcyjnych) ...................................................................... szt.
+61
+62
+63
+64
+Wylęgarnie drobiu
+Kurczęta ......................................................................................................................................... szt.
+Gęsi ................................................................................................................................................ szt.
+Kaczki ............................................................................................................................................. szt.
+Indyki .............................................................................................................................................. szt.
+PIT-6
+(14)
+3/4
+POLTAX
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIAĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM
+KOLOREM
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+01-25 Pozostały chów i hodowla zwierząt
+71
+72
+73
+74
+75
+76
+77
+Zwierzęta futerkowe
+Lisy ................................................................................................................................................. szt.
+Jenoty ............................................................................................................................................. szt.
+Norki ............................................................................................................................................... szt.
+Tchórze........................................................................................................................................... szt.
+Szynszyle........................................................................................................................................ szt.
+Nutrie .............................................................................................................................................. szt.
+Króliki .............................................................................................................................................. szt.
+78
+79
+Zwierzęta laboratoryjne
+Szczury białe .................................................................................................................................. szt.
+Myszy białe ..................................................................................................................................... szt.
+80
+Jedwabniki (produkcja kokonów) ............................................................................................... dm3
+81
+Pasieki ............................................................................................................................. rodzina (-ny)
+82
+Hodowla dżdżownic (powierzchnia łoża hodowlanego) .................................................................. m2
+83
+84
+85
+Pozostała hodowla poza gospodarstwem rolnym
+Ryby akwariowe ............................................................................................................................. dm3
+Psy rasowe ..................................................................................................................................... szt.
+Koty rasowe .................................................................................................................................... szt.
+PIT-6
+(14)
+4/4

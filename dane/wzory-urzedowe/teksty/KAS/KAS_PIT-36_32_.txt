@@ -1,0 +1,1900 @@
+POLTAX
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+1. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić) podatnika
+3. Nr dokumentu
+4. Status
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+2. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić) małżonka
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+Prawidłowe wypełnienie formularza ułatwi wcześniejsze zapoznanie się z broszurą informacyjną. Pola oznaczone kolorem zielonym wypełniają wyłącznie
+podatnicy, którzy uzyskiwali przychody z pozarolniczej działalności gospodarczej lub z działów specjalnych produkcji rolnej.
+PIT-36
+Zeznanie o wysokości
+osiągniętego dochodu (poniesionej straty)
+za rok podatkowy
+5. Rok
+└────┴────┴────┴────┘
+Formularz przeznaczony jest dla podatników, do których ma zastosowanie art. 45 ust. 1 ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych
+zwanej dalej ustawą”, a osiągnięte przez nich dochody (poniesione straty) oraz dokonywane odliczenia nie mieszczą się w zakresie zeznania PIT-37.
+”
+Podstawa prawna:
+Art. 45 ust. 1 ustawy.
+Termin składania:
+Od 15 lutego do 30 kwietnia roku następującego po roku podatkowym, z zastrzeżeniem art. 45 ust. 7 ustawy.
+Miejsce składania:
+Urząd, o którym mowa w art. 45 ustawy, zwany dalej urzędem”.
+”
+6. Wybór sposobu rozliczenia podatku (zaznaczyć właściwe kwadraty):
+❑ 1. indywidualnie
+❑ 2. wspólnie
+z małżonkiem,
+zgodnie z wnioskiem, o którym
+❑ 3. dla
+w sposób przewidziany
+wdów i wdowców
+mowa w art. 6 ust. 2 ustawy
+❑ 4. wdlasposób
+przewidziany
+osób samotnie wychowujących dzieci
+❑ w sposób przewidziany w art. 29 ust. 4 ustawy – podatnik
+8. ❑ w sposób przewidziany w art. 29 ust. 4 ustawy – małżonek
+7.
+Zaznaczenie odpowiednich kwadratów traktuje się na równi ze złożeniem wniosku o zastosowanie wskazanego sposobu rozliczenia podatku. Kwadrat w poz. 7 lub 8 zaznacza się łącznie
+z kwadratem 1, 2, 3 albo 4 w poz. 6.
+A. Miejsce i cel składania zeznania
+9. Urząd, do którego jest adresowane zeznanie
+10. Cel złożenia formularza (zaznaczyć właściwy kwadrat):
+❑ 1. złożenie zeznania ❑ 2. korekta zeznania
+11. Rodzaj korekty (zaznaczyć właściwy kwadrat):
+❑ 1. korekta zeznania, o której mowa w art. 81 Ordynacji podatkowej
+❑ 2. korekta zeznania, o której mowa w art. 81b § 1a Ordynacji podatkowej
+1)
+2)
+B. Dane identyfikacyjne i aktualny adres zamieszkania Można nie podawać adresu zamieszkania małżonka, jeżeli w poz. 6 zaznaczono
+kwadrat nr 2 i adres małżonka jest taki sam jak adres zamieszkania podatnika. Adresu małżonka nie podaje się, jeżeli w poz. 6 zaznaczono kwadrat nr 3.
+B.1. Dane podatnika
+12. Nazwisko
+13. Pierwsze imię
+14. Data urodzenia (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+15. Kraj
+18. Gmina
+16. Województwo
+17. Powiat
+19. Ulica
+20. Nr domu
+22. Miejscowość
+21. Nr lokalu
+23. Kod pocztowy
+B.2. Dane małżonka
+24. Nazwisko
+25. Pierwsze imię
+26. Data urodzenia (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+27. Kraj
+30. Gmina
+34. Miejscowość
+28. Województwo
+31. Ulica
+29. Powiat
+32. Nr domu
+33. Nr lokalu
+35. Kod pocztowy
+PIT-36(32)
+1/10
+POLTAX
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+C. Informacje dodatkowe
+Należy zaznaczyć właściwe kwadraty. W przypadku zaznaczenia kwadratu w poz. 42 lub 43 należy wypełnić załącznik PIT/SE.
+Podatnik
+36.
+38.
+40.
+42.
+44.
+46.
+48.
+50.
+52.
+54.
+56.
+❑
+❑
+❑
+❑
+❑
+❑
+❑
+❑
+❑
+❑
+❑
+Małżonek
+37.
+39.
+41.
+43.
+45.
+47.
+49.
+51.
+53.
+55.
+57.
+❑
+❑
+korzystał, w roku podatkowym wykazanym w poz. 5, ze zwolnienia na podstawie art. 44 ust. 7a ustawy
+korzystał, w jednym z pięciu lat poprzedzających rok wykazany w poz. 5, ze zwolnienia na podstawie art. 44 ust. 7a ustawy i w roku
+podatkowym wykazanym w poz. 5 dokonuje doliczenia na podstawie art. 44 ust. 7f ustawy
+❑
+❑
+❑
+❑
+❑
+❑
+❑
+❑
+❑
+występuje o zwrot niewykorzystanego odliczenia na podstawie art. 26ea ustawy
+korzystał, w roku podatkowym wykazanym w poz. 5, ze zwolnienia na podstawie art. 21 ust. 1 pkt 63a lub 63b ustawy
+wybrał metodę ustalania daty powstawania przychodów na podstawie art. 14 ust. 1j ustawy
+wybrał metodę ustalania różnic kursowych, o której mowa w art. 14b ust. 2 ustawy
+rezygnuje ze stosowania metody ustalania różnic kursowych, o której mowa w art. 14b ust. 2 ustawy
+wybrał prowadzenie ksiąg rachunkowych na podstawie art. 24a ust. 5 ustawy
+wybrał kwartalny sposób wpłacania zaliczek na podstawie art. 44 ust. 3g ustawy
+wybrał wpłacanie zaliczek w formie uproszczonej na podstawie art. 44 ust. 6b ustawy
+złożył sprawozdanie o realizacji uprzedniego porozumienia cenowego APA-P
+Poz. 58 wypełniają podatnicy, którzy zaznaczyli kwadrat w poz. 38 lub 39.
+58. Rok (podać rok, w którym podatnik / małżonek korzystał ze zwolnienia na podstawie art. 44 ust. 7a ustawy)
+1. └────┴────┴────┴────┘ (podatnik)
+2. └────┴────┴────┴────┘ (małżonek)
+D. Przychody zwolnione od podatku na podstawie art. 21 ust. 1 pkt 148, 152, 153 i 154 ustawy
+Należy zaznaczyć właściwe kwadraty oraz wykazać przychody objęte zwolnieniami. Suma przychodów zwolnionych od podatku na podstawie art. 21 ust. 1
+pkt 148, 152, 153 i 154 ustawy nie może w roku podatkowym przekroczyć kwoty 85 528 zł. Limit ten przysługuje odrębnie podatnikowi i małżonkowi oraz
+obejmuje również przychody objęte zwolnieniami na podstawie wskazanych przepisów, które nie są wykazywane w tym zeznaniu. W przypadku zaznaczenia
+kwadratu w poz. 63 lub 64 należy do zeznania dołączyć PIT/O z wypełnioną częścią E zawierającą dane co najmniej czworga dzieci uprawniających do ulgi dla
+rodzin 4+.
+Rodzaj zwolnienia
+podatnik
+Ulga dla młodych, o której mowa w art. 21 ust. 1 pkt 148 ustawy
+59.
+Ulga na powrót, o której mowa w art. 21 ust. 1 pkt 152 ustawy
+61.
+Ulga dla rodzin 4+, o której mowa w art. 21 ust. 1 pkt 153 ustawy
+63.
+Ulga dla pracujących seniorów, o której mowa w art. 21 ust. 1 pkt 154 ustawy
+65.
+małżonek
+❑
+60.
+❑
+❑
+62.
+❑
+❑
+64.
+❑
+❑
+66.
+❑
+podatnik
+Rodzaj przychodów
+małżonek
+zł,
+Przychody ze stosunku służbowego, stosunku pracy, pracy nakładczej, spółdzielczego
+stosunku pracy
+67.
+Przychody z umów zlecenia, o których mowa w art. 13 pkt 8 ustawy
+69.
+Przychody z praktyk absolwenckich i staży uczniowskich
+71.
+Przychody z zasiłku macierzyńskiego
+73.
+Przychody z pozarolniczej działalności gospodarczej
+75.
+gr
+zł,
+68.
+,
+,
+70.
+,
+,
+72.
+,
+,
+74.
+,
+,
+PIT-36(32)
+2/10
+,
+76.
+,
+gr
+POLTAX
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+E. Dochody / straty ze źródeł przychodów
+E.1. Dochody i straty podatnika
+Źródła przychodów
+Przychód
+a
+1. Stosunek służbowy, stosunek pracy
+praca nakładcza, spółdzielczy stosunek
+pracy
+W poz. 82 należy wykazać przychody,
+do których w poz. 83 podatnik stosuje 50%
+koszty uzyskania przychodów na podstawie
+art. 22 ust. 9 pkt 3 ustawy.
+b
+zł,
+2. Emerytury – renty oraz inne krajowe
+świadczenia, o których mowa w art. 34
+ust. 7 ustawy
+3. Pozarolnicza działalność gospodarcza4)
+Dochód3)
+(b – c)
+Koszty uzyskania
+przychodów
+gr
+zł,
+gr
+zł,
+c
+77.
+Należna zaliczka,
+w tym zaliczka pobrana
+przez płatnika lub
+przekazana płatnikowi
+(spółce
+nieruchomościowej)
+zł,
+gr
+d
+78.
+gr
+zł
+e
+79.
+f
+80.
+81.
+,
+,
+82.
+Strata3)
+(c – b)
+83.
+,
+,
+84.
+,
+,
+85.
+,
+87.
+86.
+,
+88.
+89.
+90.
+91.
+,
+92.
+Poz. 92 wypełniają podatnicy, którzy
+zaznaczyli kwadrat w poz. 36.
+4. Działy specjalne produkcji rolnej
+,
+93.
+95.
+,
+5. Działalność wykonywana osobiście, o której
+mowa w art. 13 ustawy
+W poz. 103 należy wykazać przychody
+z umów zlecenia, o których mowa
+w art. 13 pkt 8 ustawy, w poz. 104 koszty
+uzyskania dotyczące tych przychodów.
+6. Prawa autorskie i inne prawa, o których mowa
+w art. 18 ustawy
+W poz. 110 należy wykazać przychody, do
+których w poz. 111 podatnik stosuje 50%
+koszty uzyskania przychodów na podstawie
+art. 22 ust. 9 pkt 1–3 ustawy.
+98.
+,
+99.
+,
+106.
+9. Sprzedaż przetworzonych produktów
+roślinnych i zwierzęcych
+120.
+10. Inne źródła, niewymienione
+w wierszach od 1 do 9
+124.
+,
+113.
+,
+117.
+W poz. 133 należy wykazać przychody
+z zasiłku macierzyńskiego.
+133.
+,
+,
+125.
+,
+123.
+,
+126.
+,
+,
+127.
+,
+128.
+,
+130.
+,
+,
+132.
+,
+,
+134.
+,
+11. RAZEM5)
+Suma kwot z wierszy od 1 do 10.
+,
+119.
+122.
+,
+131.
+,
+,
+121.
+,
+115.
+118.
+,
+W poz. 131 należy wykazać przychody
+z praktyk absolwenckich oraz staży
+uczniowskich.
+,
+114.
+,
+129.
+109.
+,
+,
+W poz. 129 należy wykazać przychody
+z emerytury – renty z zagranicy.
+108.
+111.
+,
+116.
+102.
+,
+,
+107.
+,
+110.
+8. Działalność nierejestrowana, określona
+w art. 20 ust. 1ba ustawy
+,
+101.
+,
+,
+112.
+,
+97.
+104.
+105.
+7. Odpłatne zbycie rzeczy określonych
+w art. 10 ust. 1 pkt 8 lit. d ustawy
+,
+96.
+100.
+,
+103.
+,
+,
+94.
+135.
+,
+136.
+137.
+,
+138.
+,
+,
+E.2. Dochody i straty małżonka
+1. Stosunek służbowy, stosunek pracy,
+praca nakładcza, spółdzielczy stosunek
+pracy
+139.
+W poz. 144 należy wykazać przychody, do
+których w poz. 145 małżonek stosuje 50%
+koszty uzyskania przychodów na podstawie
+art. 22 ust. 9 pkt 3 ustawy.
+2. Emerytury – renty oraz inne krajowe
+świadczenia, o których mowa w art. 34 ust. 7
+ustawy
+3. Pozarolnicza działalność gospodarcza4)
+144.
+140.
+,
+141.
+142.
+143.
+,
+145.
+,
+,
+146.
+,
+,
+147.
+,
+149.
+148.
+,
+150.
+151.
+152.
+153.
+,
+Poz. 154 wypełniają podatnicy, którzy
+zaznaczyli kwadrat w poz. 37.
+154.
+,
+,
+,
+,
+PIT-36(32)
+3/10
+POLTAX
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+4. Działy specjalne produkcji rolnej
+155.
+156.
+,
+5. Działalność wykonywana osobiście, o której
+mowa w art. 13 ustawy
+W poz. 165 należy wykazać przychody
+z umów zlecenia, o których mowa
+w art. 13 pkt 8 ustawy, w poz. 166 koszty
+uzyskania dotyczące tych przychodów.
+6. Prawa autorskie i inne prawa, o których mowa
+w art. 18 ustawy
+160.
+W poz. 172 należy wykazać przychody, do
+których w poz. 173 małżonek stosuje 50%
+koszty uzyskania przychodów na podstawie
+art. 22 ust. 9 pkt 1–3 ustawy.
+7. Odpłatne zbycie rzeczy określonych
+w art. 10 ust. 1 pkt 8 lit. d ustawy
+172.
+8. Działalność nierejestrowana, określona
+w art. 20 ust. 1ba ustawy
+178.
+9. Sprzedaż przetworzonych produktów
+roślinnych i zwierzęcych
+182.
+10. Inne źródła, niewymienione
+w wierszach od 1 do 9
+186.
+161.
+,
+165.
+,
+,
+171.
+,
+184.
+,
+185.
+,
+,
+187.
+,
+181.
+,
+,
+,
+177.
+180.
+183.
+,
+,
+,
+,
+188.
+,
+,
+189.
+190.
+,
+,
+192.
+,
+,
+194.
+,
+,
+196.
+,
+,
+197.
+Suma kwot z wierszy od 1 do 10.
+170.
+176.
+179.
+,
+11. RAZEM5)
+,
+,
+169.
+175.
+,
+195.
+164.
+,
+,
+W poz. 195 należy wykazać przychody
+z zasiłku macierzyńskiego.
+163.
+173.
+174.
+193.
+162.
+168.
+,
+W poz. 193 należy wykazać przychody
+z praktyk absolwenckich oraz staży
+uczniowskich.
+159.
+,
+166.
+167.
+191.
+158.
+,
+,
+,
+W poz. 191 należy wykazać przychody
+z emerytury – renty z zagranicy.
+157.
+,
+198.
+,
+199.
+,
+200.
+,
+E.3. Dochody małoletnich dzieci
+podatnik
+małżonek
+zł,
+Dochód – wykazany w załączniku PIT/M
+201.
+Należna zaliczka, w tym zaliczka pobrana przez płatnika – wykazana w załączniku PIT/M
+203.
+gr
+zł,
+gr
+202.
+,
+,
+204.
+,
+,
+F. Odliczenie strat i składek na ubezpieczenia społeczne
+Suma odliczeń podatnika nie może przekroczyć dochodu z poz. 137 i 201, suma odliczeń małżonka nie może przekroczyć dochodu z poz. 199 i 202.
+zł ,
+205. Straty z lat ubiegłych (wymienić źródła):
+206.
+Składki na ubezpieczenia społeczne
+Odliczenie podatnika nie może przekroczyć sumy kwot z poz. 137 i 201 pomniejszonej o kwotę z poz. 206.
+Odliczenie małżonka nie może przekroczyć sumy kwot z poz. 199 i 202 pomniejszonej o kwotę z poz. 207.
+Dochód po odliczeniu strat i składek na ubezpieczenia społeczne
+Od sumy kwot z poz. 137 i 201 należy odjąć sumę kwot z poz. 206 i 208 (podatnik).
+Od sumy kwot z poz. 199 i 202 należy odjąć sumę kwot z poz. 207 i 209 (małżonek).
+208.
+gr
+zł,
+gr
+207.
+,
+,
+209.
+,
+210.
+,
+211.
+,
+,
+G. Odliczenia od dochodu / zwolnienie
+Suma odliczeń podatnika nie może przekroczyć dochodu z poz. 210, suma odliczeń małżonka nie może przekroczyć dochodu z poz. 211, z tym, że suma odliczeń wykazanych
+przez podatnika w poz. 214, 216, 218, 220, 222, 224 oraz 226 nie może przekroczyć dochodu z poz. 89; suma odliczeń wykazanych przez małżonka w poz. 215, 217, 219, 221,
+223, 225 oraz 227 nie może przekroczyć dochodu z poz. 151.
+zł ,
+gr
+zł,
+gr
+Odliczenia - wykazane w części B załącznika PIT/O
+Odliczenie podatnika nie może przekroczyć kwoty z poz. 210. Odliczenie małżonka nie może przekroczyć kwoty
+z poz. 211.
+Odliczenie z tytułu kosztów uzyskania przychodów poniesionych na działalność badawczo-rozwojową, na podstawie
+art. 26e ustawy
+Nie wykazuje się kosztów uzyskania przychodów poniesionych na działalność badawczo-rozwojową, które podatnik wykazuje
+w załączniku PIT/IP.
+Odliczenie z tytułu kosztów produkcji próbnej nowego produktu i wprowadzenia na rynek nowego produktu,
+na podstawie art. 26ga ustawy
+212.
+Odliczenie z tytułu kosztów uzyskania przychodów poniesionych w celu zwiększenia przychodów ze sprzedaży
+produktów, na podstawie art. 26gb ustawy
+218.
+Odliczenie z tytułu kosztów uzyskania przychodów poniesionych na działalność sportową, kulturalną oraz
+wspierającą szkolnictwo wyższe i naukę, na podstawie art. 26ha ustawy
+220.
+Odliczenie z tytułu wydatków na nabycie terminala płatniczego oraz wydatków związanych z obsługą transakcji
+płatniczych przy użyciu terminala płatniczego, na podstawie art. 26hd ustawy
+222.
+213.
+,
+,
+214.
+215.
+,
+216.
+,
+217.
+,
+,
+219.
+,
+,
+221.
+,
+,
+PIT-36(32)
+4/10
+,
+223.
+,
+POLTAX
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+Odliczenie z tytułu zatrudnienia żołnierzy terytorialnej służby wojskowej lub żołnierzy aktywnej rezerwy,
+na podstawie art. 26he ustawy
+224.
+Odliczenie z tytułu kosztów uzyskania przychodów poniesionych na robotyzację, na podstawie art. 52jb ustawy
+226.
+Ulga odsetkowa - wykazana w części B.1. załącznika PIT/D
+228.
+Dodatkowa obniżka - na podstawie rozporządzenia Rady Ministrów z dnia 24 stycznia 1995 r. w sprawie odliczeń od
+dochodu wydatków inwestycyjnych oraz obniżek podatku dochodowego w gminach zagrożonych szczególnie wysokim
+bezrobociem strukturalnym - zgodnie z art. 5 ust. 2 ustawy z dnia 21 listopada 1996 r. o zmianie ustawy o podatku
+dochodowym od osób fizycznych
+Dochód po odliczeniach
+Od kwoty z poz. 210 należy odjąć sumę kwot z poz. 212, 214, 216, 218, 220, 222, 224, 226, 228 i 230 (podatnik).
+Od kwoty z poz. 211 należy odjąć sumę kwot z poz. 213, 215, 217, 219, 221, 223, 225, 227, 229 i 231 (małżonek).
+Odliczenia wydatków mieszkaniowych - wykazane w części B.3. załącznika PIT/D
+Odliczenia nie mogą przekroczyć kwoty z poz. 232 (podatnik).
+Odliczenia nie mogą przekroczyć kwoty z poz. 233 (małżonek). Nadwyżka odliczeń ponad kwotę z poz. 232 lub 233
+podlega odliczeniu w następnych latach.
+Dochód zwolniony od podatku - na podstawie przepisów wykonawczych do ustawy z dnia 20 października 1994 r.
+o specjalnych strefach ekonomicznych
+230.
+225.
+,
+,
+227.
+,
+,
+229.
+,
+,
+231.
+,
+,
+232.
+233.
+,
+,
+234.
+235.
+,
+,
+,
+236.
+237.
+,
+,
+H. Ustalenie podstawy obliczenia podatku / straty
+H.1. Zwiększenia podstawy obliczenia podatku / zmniejszenia straty
+zł,
+Utrata prawa do odliczeń z tytułu ulg inwestycyjnych
+Należy wpisać kwoty dokonanych odliczeń, do których utracono prawo.
+238.
+Zwiększenia podstawy obliczenia podatku
+240.
+gr
+zł,
+,
+,
+242.
+,
+241.
+,
+Zmniejszenia straty z pozarolniczej działalności gospodarczej
+, ,
+,
+,
+,
+, ,
+243.
+,
+,
+Zmniejszenia straty z działów specjalnych produkcji rolnej
+,
+244.
+,
+,
+,
+245.
+,
+,
+Strata z pozarolniczej działalności gospodarczej po zmniejszeniach
+,
+246.
+,
+,
+,
+247.
+,
+,
+Strata z działów specjalnych produkcji rolnej po zmniejszeniach
+,
+248.
+gr
+239.
+,
+,
+,
+249.
+,
+,
+,
+H.2. Zwiększenia / zmniejszenia straty o wartość wierzytelności i zobowiązań
+wynikających
+z transakcji
+handlowych
+,
+,
+,
+,
+zawartych w ramach pozarolniczej działalności gospodarczej
+zł,
+gr
+zł,
+gr
+Zwiększenia straty na podstawie art. 26i ust. 2 pkt 1 oraz ust. 8 ustawy
+Należy wpisać kwotę zwiększającą stratę6) w części, w jakiej nie została uwzględniona w załączniku PIT/IP – jeżeli kwota
+w poz. 246 jest większa od 0 (podatnik); jeżeli kwota w poz. 247 jest większa od 0 (małżonek).
+Strata po zwiększeniach
+Do kwoty z poz. 246 należy dodać kwotę z poz. 250 (podatnik).
+Do kwoty z poz. 247 należy dodać kwotę z poz. 251 (małżonek).
+Zmniejszenia straty na podstawie art. 26i ust. 2 pkt 2 oraz ust. 7 ustawy
+Należy wpisać kwotę zmniejszającą stratę7) w części, w jakiej nie została uwzględniona w załączniku PIT/IP - jeżeli kwota
+w poz. 246 jest większa od 0 (podatnik); jeżeli kwota w poz. 247 jest większa od 0 (małżonek).
+Strata po zmniejszeniach – do odliczenia w kolejnych latach
+Od kwoty z poz. 252 należy odjąć kwotę z poz. 254 (podatnik); jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+Od kwoty z poz. 253 należy odjąć kwotę z poz. 255 (małżonek); jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+Doliczenie do podstawy obliczenia podatku
+Od kwoty z poz. 254 należy odjąć kwotę z poz. 252 (podatnik); jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+Od kwoty z poz. 255 należy odjąć kwotę z poz. 253 (małżonek); jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+250.
+251.
+,
+252.
+,
+254.
+,
+,
+253.
+, ,
+,
+,
+255.
+,
+, ,
+,
+,
+256.
+,
+257.
+,
+258.
+, ,
+,
+,
+,
+259.
+, ,
+,
+,
+,
+,
+H.3. Zwiększenia / zmniejszenia straty o wartość wierzytelności i zobowiązań wynikających z transakcji handlowych
+zawartych w ramach działów specjalnych produkcji rolnej
+gr ,
+gr
+,
+, zł,
+, zł,
+Zwiększenia straty na podstawie art. 26i ust. 2 pkt 1 oraz ust. 8 ustawy
+Należy wpisać kwotę zwiększającą stratę6) – jeżeli kwota w poz. 248 jest większa od 0 (podatnik); jeżeli kwota w poz. 249
+jest większa od 0 (małżonek).
+Strata po zwiększeniach
+Do kwoty z poz. 248 należy dodać kwotę z poz. 260 (podatnik).
+Do kwoty z poz. 249 należy dodać kwotę z poz. 261 (małżonek).
+Zmniejszenia straty na podstawie art. 26i ust. 2 pkt 2 oraz ust. 7 ustawy
+Należy wpisać kwotę zmniejszającą stratę7) – jeżeli kwota w poz. 248 jest większa od 0 (podatnik); jeżeli kwota w poz. 249
+jest większa od 0 (małżonek).
+Strata po zmniejszeniach – do odliczenia w kolejnych latach
+Od kwoty z poz. 262 należy odjąć kwotę z poz. 264 (podatnik); jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+Od kwoty z poz. 263 należy odjąć kwotę z poz. 265 (małżonek); jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+Doliczenie do podstawy obliczenia podatku
+Od kwoty z poz. 264 należy odjąć kwotę z poz. 262 (podatnik); jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+Od kwoty z poz. 265 należy odjąć kwotę z poz. 263 (małżonek); jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+260.
+261.
+,
+262.
+,
+, ,
+264.
+,
+268.
+,
+,
+, ,
+265.
+, ,
+266.
+,
+,
+263.
+,
+, ,
+267.
+, ,
+,
+, ,
+,
+269.
+,
+,
+,
+,
+,
+,
+,
+,
+PIT-36(32)
+5/10
+POLTAX
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+H.4. Zwiększenia / zmniejszenia straty o wartość wierzytelności i zobowiązań wynikających z transakcji
+handlowych zawartych w ramach działalności polegającej na sprzedaży przetworzonych produktów
+roślinnych i zwierzęcych
+zł,
+gr
+Zwiększenia straty na podstawie art. 26i ust. 2 pkt 1 oraz ust. 8 ustawy
+Należy wpisać kwotę zwiększającą stratę6) – jeżeli kwota w poz. 123 jest większa od 0 (podatnik); jeżeli kwota w poz. 185
+jest większa od 0 (małżonek).
+Strata po zwiększeniach
+Do kwoty z poz. 123 należy dodać kwotę z poz. 270 (podatnik).
+Do kwoty z poz. 185 należy dodać kwotę z poz. 271 (małżonek).
+Zmniejszenia straty na podstawie art. 26i ust. 2 pkt 2 oraz ust. 7 ustawy
+Należy wpisać kwotę zmniejszającą stratę7) – jeżeli kwota w poz. 123 jest większa od 0 (podatnik); jeżeli kwota w poz. 185
+jest większa od 0 (małżonek).
+Strata po zmniejszeniach – do odliczenia w kolejnych latach
+Od kwoty z poz. 272 należy odjąć kwotę z poz. 274 (podatnik); jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+Od kwoty z poz. 273 należy odjąć kwotę z poz. 275 (małżonek); jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+Doliczenie do podstawy obliczenia podatku
+Od kwoty z poz. 274 należy odjąć kwotę z poz. 272 (podatnik); jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+Od kwoty z poz. 275 należy odjąć kwotę z poz. 273 (małżonek); jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+270.
+,
+,
+273.
+,,
+,
+274.
+,
+gr
+,
+272.
+,,
+275.
+,,
+,
+276.
+,,
+277.
+,
+,,
+,
+,,
+278.
+,
+,
+279.
+,
+,
+,
+,
+H.5. Podstawa obliczenia podatku po uwzględnieniu kwot z części H.1., H.2.,
+H.3. i H.4.,
+,
+,
+zł,
+Podstawa obliczenia podatku
+Od kwoty z poz. 232 należy odjąć kwoty z poz. 234 i 236, a następnie dodać kwoty z poz. 240, 258, 268 i 278 (podatnik).
+Jeżeli wynik jest liczbą ujemną, należy wpisać 0.
+Od kwoty z poz. 233 należy odjąć kwoty z poz. 235 i 237, a następnie dodać kwoty z poz. 241, 259, 269 i 279 (małżonek).
+Jeżeli wynik jest liczbą ujemną, należy wpisać 0.
+zł,
+271.
+gr
+280.
+,
+zł,
+gr
+281.
+,
+,
+H.6. Zwiększenia / zmniejszenia podstawy obliczenia podatku o wartość wierzytelności i zobowiązań
+wynikających z transakcji handlowych
+H.6.1. Zwiększenia podstawy obliczenia podatku
+zł,
+Wartość zobowiązań i wierzytelności zwiększających podstawę obliczenia podatku, o których mowa
+w art. 26i ust. 1 pkt 2 i ust. 7 ustawy
+Należy wpisać wartość zobowiązań i wierzytelności7) wynikających z transakcji handlowych zawartych w ramach:
+- pozarolniczej działalności gospodarczej, w części, w jakiej nie zostały uwzględnione w załączniku PIT/IP – jeżeli kwota
+w poz. 246 jest równa 0 (podatnik); jeżeli kwota w poz. 247 jest równa 0 (małżonek),
+- działów specjalnych produkcji rolnej – jeżeli kwota w poz. 248 jest równa 0 (podatnik); jeżeli kwota w poz. 249 jest
+równa 0 (małżonek),
+- działalności polegającej na sprzedaży przetworzonych produktów roślinnych i zwierzęcych – jeżeli kwota w poz. 123 jest
+równa 0 (podatnik); jeżeli kwota w poz. 185 jest równa 0 (małżonek).
+gr
+282.
+zł,
+gr
+283.
+,
+,
+H.6.2. Zmniejszenia podstawy obliczenia podatku
+zł,
+Wartość wierzytelności i zobowiązań zmniejszających podstawę obliczenia podatku, o których mowa
+w art. 26i ust. 1 pkt 1 i ust. 8 ustawy
+Należy wpisać wartość wierzytelności i zobowiązań 6) wynikających z transakcji handlowych zawartych w ramach:
+- pozarolniczej działalności gospodarczej, w części, w jakiej nie zostały uwzględnione w załączniku PIT/IP – jeżeli kwota
+w poz. 246 jest równa 0 (podatnik); jeżeli kwota w poz. 247 jest równa 0 (małżonek),
+- działów specjalnych produkcji rolnej – jeżeli kwota w poz. 248 jest równa 0 (podatnik); jeżeli kwota w poz. 249 jest
+równa 0 (małżonek),
+- działalności polegającej na sprzedaży przetworzonych produktów roślinnych i zwierzęcych – jeżeli kwota w poz. 123 jest
+równa 0 (podatnik); jeżeli kwota w poz. 185 jest równa 0 (małżonek).
+gr
+284.
+zł,
+gr
+285.
+,
+,
+H.6.3. Podstawa obliczenia podatku po uwzględnieniu kwot z części H.6.1. i H.6.2.
+zł,
+Podstawa obliczenia podatku po zwiększeniach i zmniejszeniach
+Do kwoty z poz. 280 należy dodać kwotę z poz. 282, a następnie odjąć kwotę z poz. 284 (podatnik).
+Do kwoty z poz. 281 należy dodać kwotę z poz. 283, a następnie odjąć kwotę z poz. 285 (małżonek).
+Jeżeli wynik jest liczbą ujemną, należy wpisać 0.
+Wartość nieodliczonych w poprzednich latach wierzytelności i zobowiązań zmniejszających podstawę obliczenia
+podatku
+Kwota odliczenia nie może być wyższa od kwoty z poz. 286 (podatnik).
+Kwota odliczenia nie może być wyższa od kwoty z poz. 287 (małżonek).
+286.
+Podstawa obliczenia podatku po odliczeniu
+Od kwoty z poz. 286 należy odjąć kwotę z poz. 288 (podatnik).
+Od kwoty z poz. 287 należy odjąć kwotę z poz. 289 (małżonek).
+290.
+gr
+zł,
+,
+,
+288.
+289.
+,
+,
+291.
+,
+I. Obliczenie podatku
+zł,
+Podstawa obliczenia podatku
+Należy wpisać sumę kwot z poz. 290 i 291.
+292.
+Dochody osiągnięte za granicą, o które jest zwiększona podstawa obliczenia podatku do ustalenia stopy procentowej
+(przeliczone na złote)
+293.
+gr
+287.
+,
+gr
+zł,
+gr
+,
+,
+294.
+,
+,
+Podstawa obliczenia podatku (po zaokrągleniu do pełnych złotych)
+295.
+Jeżeli w poz. 6 zaznaczono kwadrat nr 1, należy wpisać kwotę z poz. 292, w pozostałych przypadkach należy wpisać
+połowę kwoty z poz. 292.
+Obliczony podatek – zgodnie z art. 27 ust. 1–8 ustawy (w przypadku uzyskania dochodów wymienionych w poz. 293 296.
+i 294 należy obliczyć podatek z zastosowaniem stopy procentowej)
+Jeżeli w poz. 6 zaznaczono kwadrat nr 2, 3 albo 4, tak obliczony podatek należy pomnożyć przez dwa; jeżeli wynik jest
+liczbą ujemną, należy wpisać 0.
+Doliczenia do podatku
+297. Tytuł (wymienić):
+298.
+zł
+,
+,
+Podatek zapłacony za granicą – zgodnie z art. 27 ust. 9 i 9a ustawy (przeliczony na złote)
+299.
+,
+,
+PIT-36(32)
+6/10
+300.
+,
+,
+POLTAX
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+Podatek
+Do kwoty z poz. 296 należy dodać kwotę z poz. 298 i odjąć sumę kwot z poz. 299 i 300. Jeżeli różnica jest liczbą ujemną,
+należy wpisać 0.
+301.
+,
+J. Odliczenia od podatku
+zł,
+Odliczenia od podatku – wykazane w części C załącznika PIT/O
+Suma odliczanych kwot nie może przekroczyć podatku z poz. 301.
+302.
+Podatek po odliczeniach
+Od kwoty z poz. 301 należy odjąć sumę kwot z poz. 302 i 303.
+304.
+Odliczenia od podatku wydatków mieszkaniowych – wykazane w części C.2. załącznika PIT/D
+Odliczenia nie mogą przekroczyć kwoty z poz. 304. Nadwyżka odliczeń ponad kwotę z poz. 304 podlega odliczeniu
+w następnych latach.
+305.
+gr
+,
+zł,
+gr
+303.
+,
+,
+,
+,
+,
+,
+zł,
+K. Obliczenie zobowiązania podatkowego
+Podatek należny (po zaokrągleniu do pełnych złotych)
+Od kwoty z poz. 304 należy odjąć kwotę z poz. 305.
+gr
+306.
+zł
+Suma należnych zaliczek za rok podatkowy, w tym zaliczek pobranych przez płatników lub przekazanych płatnikom
+(spółkom nieruchomościowym)
+Suma kwot z poz. 138, 200, 203 i 204.
+Różnica między podatkiem należnym a sumą należnych zaliczek za rok podatkowy, w tym zaliczek pobranych przez
+płatników lub przekazanych płatnikom (spółkom nieruchomościowym)
+Od kwoty z poz. 306 należy odjąć kwotę z poz. 307. Jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+Różnica między sumą należnych zaliczek za rok podatkowy, w tym zaliczek pobranych przez płatników lub przekazanych
+płatnikom (spółkom nieruchomościowym), a podatkiem należnym
+Od kwoty z poz. 307 należy odjąć kwotę z poz. 306. Jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+307.
+,
+308.
+,
+,309.
+,
+,
+L. Zaliczki, o których mowa w art. 44 ust. 1 ustawy, oraz podatek, o którym mowa w art. 30g ustawy
+Pozycje dotyczące należnych zaliczek oraz zapłaconych zaliczek wypełniają również podatnicy, o których mowa w art. 44 ust. 14 ustawy.
+,
+L.1. Zaliczki, o których mowa w art. 44 ust. 1 ustawy, oraz podatek, o którym mowa w art. 30g ustawy – podatnik
+Miesiące
+Należna zaliczka
+I
+II
+310.
+316.
+zł
+Miesiące
+Należna zaliczka
+VIII
+334.
+335.
+zł
+Należny podatek,
+o którym mowa
+w art. 30g ustawy
+Zapłacony podatek,
+o którym mowa
+w art. 30g ustawy
+Zapłacona zaliczka
+341.
+zł
+342.
+zł
+zł
+zł
+zł
+zł
+360.
+zł
+zł
+354.
+zł
+359.
+zł
+347.
+353.
+zł
+358.
+zł
+zł
+352.
+zł
+357.
+Razem
+340.
+346.
+zł
+351.
+zł
+356.
+zł
+345.
+zł
+350.
+zł
+355.
+zł
+344.
+zł
+XII / IV kwartał
+339.
+338.
+zł
+zł
+349.
+zł
+XI
+337.
+zł
+333.
+zł
+X
+343.
+zł
+348.
+zł
+332.
+zł
+IX / III kwartał
+336.
+zł
+327.
+zł
+331.
+zł
+VII
+zł
+326.
+zł
+330.
+zł
+321.
+zł
+325.
+zł
+329.
+zł
+320.
+zł
+324.
+zł
+328.
+zł
+319.
+zł
+323.
+VI / II kwartał
+315.
+314.
+zł
+318.
+zł
+V
+313.
+zł
+317.
+322.
+IV
+312.
+zł
+Należny podatek,
+o którym mowa
+w art. 30g ustawy
+Zapłacony podatek,
+o którym mowa
+w art. 30g ustawy
+Zapłacona zaliczka
+III / I kwartał
+311.
+zł
+361.
+zł
+zł
+zł
+L.2. Zaliczki, o których mowa w art. 44 ust. 1 ustawy, oraz podatek, o którym mowa w art. 30g ustawy – małżonek
+Miesiące
+Należna zaliczka
+I
+II
+362.
+368.
+zł
+369.
+zł
+380.
+zł
+Miesiące
+Należna zaliczka
+zł
+VII
+VIII
+386.
+387.
+zł
+Należny podatek,
+o którym mowa
+w art. 30g ustawy
+Zapłacony podatek,
+o którym mowa
+w art. 30g ustawy
+Zapłacona zaliczka
+393.
+zł
+394.
+zł
+400.
+zł
+407.
+zł
+zł
+zł
+zł
+zł
+zł
+zł
+406.
+zł
+412.
+zł
+zł
+399.
+405.
+411.
+zł
+zł
+zł
+zł
+Razem
+392.
+398.
+404.
+410.
+zł
+zł
+397.
+403.
+409.
+zł
+zł
+zł
+XII / IV kwartał
+391.
+390.
+396.
+402.
+408.
+zł
+zł
+zł
+zł
+XI
+389.
+zł
+385.
+zł
+X
+395.
+401.
+zł
+384.
+zł
+zł
+379.
+zł
+383.
+IX / III kwartał
+388.
+zł
+378.
+zł
+zł
+373.
+zł
+377.
+382.
+zł
+372.
+zł
+zł
+381.
+367.
+zł
+371.
+376.
+VI / II kwartał
+366.
+zł
+zł
+375.
+V
+365.
+370.
+zł
+374.
+IV
+364.
+zł
+Należny podatek,
+o którym mowa
+w art. 30g ustawy
+Zapłacony podatek,
+o którym mowa
+w art. 30g ustawy
+Zapłacona zaliczka
+III / I kwartał
+363.
+zł
+413.
+zł
+PIT-36(32)
+zł
+7/10
+POLTAX
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+M. Dodatkowy zwrot z tytułu ulgi na dzieci
+podatnik
+małżonek
+zł,
+Składki na ubezpieczenia społeczne i zdrowotne8)
+414.
+Różnica między przysługującą ulgą na dzieci a ulgą na dzieci odliczoną w zeznaniu9)
+Podatnik – od sumy kwot z poz. 7 części E załącznika PIT/O należy odjąć kwotę wykazaną w części C tego załącznika w
+kolumnie „podatnik” w wierszu „Ulga na dzieci”. Małżonek – od sumy kwot z poz. 8 części E załącznika PIT/O należy odjąć
+kwotę wykazaną w części C tego załącznika w kolumnie „małżonek” w wierszu „Ulga na dzieci”.
+Dodatkowy zwrot z tytułu ulgi na dzieci10)
+Suma kwot z poz. 416 i 417, nie więcej niż suma kwot z poz. 414 i 415.
+416.
+gr
+zł,
+gr
+415.
+,
+,
+417.
+,
+,
+418.
+,
+N. Podatek do zapłaty / nadpłata / łączny zwrot
+Suma wpłaconych zaliczek, zaliczek pobranych przez płatników lub przekazanych płatnikom (spółkom
+nieruchomościowym) oraz wpłaconego podatku, o którym mowa w art. 30g ustawy
+419.
+Różnica między należnym podatkiem, o którym mowa w art. 30g ustawy, a podatkiem należnym
+Od sumy kwot z poz. 347 i 399 należy odjąć kwotę z poz. 306. Jeżeli wynik jest liczbą ujemną, należy wpisać 0.
+420.
+Zryczałtowany podatek dochodowy, o którym mowa w art. 29, art. 30 i art. 30a ustawy, jeżeli podatek ten nie został
+pobrany przez płatnika, z wyjątkiem podatku wykazanego w poz. 423-426 oraz w części O
+)
+(po zaokrągleniu do pełnych złotych11 ).
+Zryczałtowany podatek obliczony od przychodów (dochodów), o których mowa w art. 30a ust. 1 pkt 1–5 ustawy,
+uzyskanych poza granicami Rzeczypospolitej Polskiej
+421.
+Podatek zapłacony za granicą, o którym mowa w art. 30a ust. 9 ustawy (przeliczony na złote)
+Kwota z poz. 425 nie może przekroczyć kwoty z poz. 423 (podatnik).
+Kwota z poz. 426 nie może przekroczyć kwoty z poz. 424 (małżonek).
+Różnica między zryczałtowanym podatkiem a podatkiem zapłaconym za granicą
+(po zaokrągleniu do pełnych złotych 11))
+Od kwoty z poz. 423 należy odjąć kwotę z poz. 425.
+Od kwoty z poz. 424 należy odjąć kwotę z poz. 426.
+425.
+Podatek wykazany w załączniku PIT/IP
+429.
+Podatek należny od dochodu wynikającego z cofniętego zezwolenia albo z uchylonej decyzji o wsparciu, jeżeli utrata
+prawa do zwolnienia nastąpiła w grudniu roku podatkowego, oraz niezapłacony podatek należny od dochodu
+wynikającego z cofniętego zezwolenia albo z uchylonej decyzji o wsparciu, jeżeli utrata prawa do zwolnienia nastąpiła
+w innym miesiącu roku podatkowego, na podstawie art. 21 ust. 5c ustawy
+PODATEK DO ZAPŁATY
+Od sumy kwot z poz. 306, 420, 421, 422, 427, 428, 429, 430, 431 i 432 należy odjąć kwotę z poz. 419. Jeżeli wynik jest
+liczbą ujemną, należy wpisać 0.
+431.
+PODATEK DO ZAPŁATY POMNIEJSZONY O DODATKOWY ZWROT Z TYTUŁU ULGI NA DZIECI
+Od kwoty z poz. 433 należy odjąć kwotę z poz. 418. Jeżeli wynik jest liczbą ujemną, należy wpisać 0.
+434.
+NADPŁATA
+Od kwoty z poz. 419 należy odjąć sumę kwot z poz. 306, 420, 421, 422, 427, 428, 429, 430, 431 i 432. Jeżeli wynik jest
+liczbą ujemną, należy wpisać 0.
+ŁĄCZNY ZWROT
+Od sumy kwot z poz. 418 i 435 należy odjąć kwotę z poz. 433. Jeżeli wynik jest liczbą ujemną, należy wpisać 0.
+435.
+zł
+zł
+422.
+zł,
+gr
+423.
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+424.
+zł,
+gr
+426.
+zł,
+gr
+427.
+428.
+zł,
+gr
+430.
+zł
+zł
+432.
+zł
+zł
+433.
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+436.
+O. Zryczałtowany podatek dochodowy, o którym mowa w art. 44 ust. 1b ustawy
+Wypełniają osoby niemające miejsca zamieszkania na terytorium Rzeczypospolitej Polskiej uzyskujące przychody, o których mowa w art. 29 ustawy, bez pośrednictwa
+płatników.
+O.1. Zryczałtowany podatek dochodowy – podatnik
+Miesiące
+Podatek
+I
+II
+437.
+443.
+444.
+zł
+XII
+447.
+zł
+zł
+XI
+446.
+zł
+zł
+X
+445.
+442.
+zł
+IX
+VI
+441.
+zł
+VIII
+V
+440.
+zł
+VII
+IV
+439.
+zł
+Miesiące
+Podatek
+III
+438.
+448.
+zł
+zł
+zł
+O.2. Zryczałtowany podatek dochodowy – małżonek
+Miesiące
+Podatek
+I
+II
+449.
+455.
+456.
+zł
+XII
+459.
+zł
+zł
+XI
+458.
+zł
+zł
+X
+457.
+454.
+zł
+IX
+VI
+453.
+zł
+VIII
+V
+452.
+zł
+VII
+IV
+451.
+zł
+Miesiące
+Podatek
+III
+450.
+460.
+zł
+zł
+zł
+P. Odsetki naliczone zgodnie z art. 22e ust. 1 pkt 4 i ust. 2 ustawy
+P.1. Odsetki – podatnik
+Miesiące
+Odsetki
+I
+II
+461.
+467.
+468.
+zł
+PIT-36(32)
+8/10
+zł
+zł
+X
+469.
+zł
+XI
+470.
+zł
+466.
+zł
+IX
+VI
+465.
+zł
+VIII
+V
+464.
+zł
+VII
+IV
+463.
+zł
+Miesiące
+Odsetki
+III
+462.
+XII
+471.
+zł
+472.
+zł
+zł
+POLTAX
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+P.2. Odsetki – małżonek
+Miesiące
+Odsetki
+I
+II
+473.
+III
+474.
+zł
+Miesiące
+Odsetki
+480.
+478.
+zł
+IX
+zł
+X
+481.
+zł
+XII
+483.
+zł
+zł
+XI
+482.
+zł
+VI
+477.
+zł
+VIII
+V
+476.
+zł
+VII
+479.
+IV
+475.
+484.
+zł
+zł
+zł
+Q. Należne zaliczki, o których mowa w art. 44 ust. 1a, 1c i 7 ustawy
+Q.1. Należne zaliczki, o których mowa w art. 44 ust. 1a, 1c i 7 ustawy – podatnik
+Miesiące
+Należna zaliczka
+I
+II
+485.
+III
+486.
+zł
+Miesiące
+Należna zaliczka
+492.
+zł
+X
+493.
+zł
+490.
+zł
+IX
+XII
+495.
+zł
+zł
+XI
+494.
+zł
+VI
+489.
+zł
+VIII
+V
+488.
+zł
+VII
+491.
+IV
+487.
+496.
+zł
+zł
+zł
+Q.2. Należne zaliczki, o których mowa w art. 44 ust. 1a, 1c i 7 ustawy – małżonek
+Miesiące
+Należna zaliczka
+I
+II
+497.
+III
+498.
+zł
+Miesiące
+Należna zaliczka
+504.
+zł
+zł
+X
+505.
+zł
+zł
+XI
+506.
+zł
+502.
+zł
+IX
+VI
+501.
+zł
+VIII
+V
+500.
+zł
+VII
+503.
+IV
+499.
+XII
+507.
+zł
+R. Dochody (przychody) wykazywane na podstawie art. 45 ust. 3c ustawy
+508.
+zł
+509. Dochody (przychody)
+zł
+zł,
+gr
+S. Wniosek o przekazanie 1,5% podatku należnego na rzecz organizacji pożytku publicznego (OPP) Należy podać numer wpisu
+do Krajowego Rejestru Sądowego (numer KRS) organizacji wybranej z wykazu prowadzonego na podstawie odrębnych przepisów oraz wysokość kwoty na jej rzecz. W poz. 512
+można podać cel szczegółowy 1,5%, a zaznaczając kwadrat w poz. 513, wyrazić zgodę na przekazanie OPP swojego imienia, nazwiska i adresu wraz z informacją
+o kwocie z poz. 511.
+Wnioskowana kwota
+Kwota z poz. 511 nie może przekroczyć 1,5% kwoty z poz. 306
+po zaokrągleniu do pełnych dziesiątek groszy w dół.
+510. Numer KRS
+512. Cel szczegółowy 1,5%
+511.
+zł,
+513. Wyrażam zgodę
+gr
+❑
+T. Dane kontaktowe
+W poz. 514 można podać numer telefonu, a w poz. 515 adres e-mail, ułatwiające kontakt z podatnikiem.
+514. Telefon
+515. E-mail
+U. Informacje o załącznikach W poz. 516–532 należy podać liczbę załączników. Poz. 533 i 534 wypełniają podatnicy, którzy załącznik PIT/D dołączyli
+do innego niż składane zeznanie. Jeśli w poz. 533 zaznaczono kwadrat nr 2, należy wypełnić poz. 535.
+PIT/B
+516.
+PIT/BR
+517.
+PIT/D
+522.
+523.
+519.
+PIT/M
+520.
+525.
+530.
+526.
+531.
+533. Załącznik PIT/D dołącza do swojego zeznania (zaznaczyć właściwy kwadrat):
+❑ 1. podatnik
+PIT/SE
+521.
+PIT/ZG
+PIT/NZI
+PIT/PM
+PIT/Z
+527.
+Certyfikat rezydencji
+532.
+❑ 2. małżonek
+534. Kod zeznania, do którego został dołączony załącznik PIT/D (zaznaczyć właściwy kwadrat):
+❑ 1. PIT-28
+SSE-R
+PIT/O
+524.
+PIT/WOT
+529.
+PIT/IP
+518.
+PIT-2K
+PIT/MIT
+528.
+PIT/DS
+❑ 2. PIT-36
+❑ 3. PIT-37
+535. Identyfikator podatkowy, nazwisko i imię małżonka oraz urząd, do którego zostało złożone zeznanie z załącznikiem PIT/D
+PIT-36(32)
+9/10
+POLTAX
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+V. Rachunek osobisty do zwrotu nadpłaty
+Jeżeli z zeznania wynika nadpłata, w tej części można wskazać rachunek bankowy lub rachunek w spółdzielczej kasie oszczędnościowo-kredytowej (SKOK), inny niż
+związany z prowadzoną działalnością gospodarczą, na który ma nastąpić jej zwrot. Podaje się rachunek, którego posiadaczem (współposiadaczem) jest podatnik
+lub małżonek. Wskazanie rachunku, którego posiadaczem (współposiadaczem) nie jest podatnik, a jest nim małżonek, jest możliwe jedynie w przypadku zaznaczenia
+w poz. 6 kwadratu nr 2. Wskazany rachunek aktualizuje poprzednio zgłoszony rachunek służący do zwrotu podatku lub nadpłaty osoby wskazanej w poz. 536.
+Można nie wpisywać rachunku, jeżeli zgłoszony poprzednio jest aktualny.
+536. Osoba zgłaszająca rachunek (należy zaznaczyć właściwe kwadraty; kwadrat nr 2 można zaznaczyć wyłącznie w przypadku zaznaczenia w poz. 6 kwadratu nr 2):
+❑
+1. podatnik
+537. Kraj siedziby banku (oddziału) (uzupełnić wyłącznie, gdy wskazano rachunek zagraniczny)
+❑ 2. małżonek
+538. Waluta, w której jest prowadzony rachunek
+└────┴────┴────┘
+539. Pełny numer rachunku (w przypadku rachunku zagranicznego należy podać kod SWIFT)
+1. Numer IBAN:
+2. Kod SWIFT:
+W. Karta Dużej Rodziny (KDR)
+Wypełnienie poz. 540 nie jest obowiązkowe.
+540. Osoba posiadająca ważną KDR (kwadrat nr 2 można zaznaczyć wyłącznie w przypadku zaznaczenia w poz. 6 kwadratu nr 2):
+❑ 1. podatnik
+❑ 2. małżonek
+X. Oświadczenie i podpis podatnika / małżonka / osoby reprezentującej podatnika lub małżonka
+W przypadku zastosowania art. 6 ust. 2a ustawy, oświadczam pod rygorem odpowiedzialności karnej za fałszywe zeznania, że jest spełniony warunek
+przewidziany w tym przepisie.
+541. Podpis podatnika
+542. Podpis małżonka
+543. Imię i nazwisko oraz podpis osoby uprawnionej
+do podpisania zeznania w imieniu podatnika
+lub małżonka
+Objaśnienia
+1)
+2)
+3)
+Ilekroć jest mowa o Ordynacji podatkowej, oznacza to ustawę z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa.
+W przypadku zaznaczenia w poz. 11 kwadratu nr 2 korektę składa się wraz z uzasadnieniem przyczyn korekty.
+Sposób obliczenia dochodu (straty) z pozarolniczej działalności gospodarczej nie ma zastosowania do podatników, którzy zaznaczyli kwadraty w poz. 36-39 (wypełniają
+załącznik PIT/Z) lub doliczają dochód z kwalifikowanych praw własności intelektualnej niepodlegający opodatkowaniu na podstawie art. 30ca ust. 1 ustawy, tj. według
+stawki 5%.
+4) W wierszu 3 nie wykazuje się przychodu i kosztów uzyskania przychodu, które podatnik wykazuje w załączniku PIT/IP lub PIT/SE.
+5) Podatnicy, którzy zaznaczyli kwadraty w poz. 36 lub 37 (wypełniają załącznik PIT/Z), sumują kwoty z wierszy od 1 do 10, nie uwzględniając kwot dochodu z poz. 92
+i 154.
+6) Należy wpisać:
+- wartość wierzytelności, które do dnia złożenia zeznania podatkowego nie zostały uregulowane lub zbyte; uwzględnia się wartość wierzytelności w części, w jakiej
+nie została uregulowana lub zbyta, oraz
+- wartość zobowiązań uregulowanych w roku podatkowym, które w poprzednich latach zwiększyły podstawę obliczenia podatku lub zmniejszyły stratę; uwzględnia
+się wartość zobowiązania w części, w jakiej zostało uregulowane w roku podatkowym.
+Podatnik będący wspólnikiem spółki niebędącej osobą prawną wpisuje wartość wierzytelności/zobowiązań stosownie do swojego udziału.
+7) Należy wpisać:
+- wartość zobowiązań, które do dnia złożenia zeznania podatkowego nie zostały uregulowane; uwzględnia się wartość zobowiązania w części, w jakiej nie zostało
+uregulowane, oraz
+- wartość wierzytelności uregulowanych lub zbytych w roku podatkowym, które w poprzednich latach zmniejszyły podstawę obliczenia podatku lub zwiększyły stratę;
+uwzględnia się wartość wierzytelności w części, w jakiej została uregulowana lub zbyta.
+Podatnik będący wspólnikiem spółki niebędącej osobą prawną wpisuje wartość wierzytelności/zobowiązań stosownie do swojego udziału.
+8) Należy wykazać składki, o których mowa w art. 27f ust. 9 ustawy. W przypadku obojga rodziców, opiekunów prawnych dziecka albo rodziców zastępczych, którzy
+pozostają w związku małżeńskim przez cały rok podatkowy, należy wypełnić zarówno poz. 414, jak i poz. 415. Zasada ta obejmuje również podatnika, który zawarł
+związek małżeński przed rozpoczęciem roku podatkowego, a jego małżonek zmarł w trakcie roku podatkowego.
+9) Poz. 417 wypełnia się jedynie w przypadku łącznego opodatkowania dochodów małżonków.
+10) W przypadku obojga rodziców, opiekunów prawnych dziecka albo rodziców zastępczych, którzy pozostają w związku małżeńskim przez cały rok podatkowy i składają
+odrębne zeznania PIT-36 albo PIT-37, suma kwot z poz. „Dodatkowy zwrot z tytułu ulgi na dzieci” zeznań PIT-36 i PIT-37, każdego z małżonków, nie może przekroczyć
+sumy składek z poz. 414 i 415. Na podstawie art. 72 § 1a Ordynacji podatkowej dodatkowy zwrot z tytułu ulgi na dzieci traktuje się na równi z nadpłatą.
+11) Zgodnie z art. 63 § 1a Ordynacji podatkowej, w przypadku zryczałtowanego podatku dochodowego, o którym mowa w art. 30a ust. 1 pkt 1–3 ustawy, kwotę
+należy zaokrąglić do pełnych groszy w górę.
+Pouczenia
+W przypadku niewpłacenia w obowiązujących terminach należności z poz. 433 albo 434 i 437–484 lub wpłacenia ich w niepełnej wysokości niniejsze zeznanie stanowi
+podstawę do wystawienia tytułu wykonawczego, w tym również na odsetki od należności wykazanych w poz. 310-339, 341-346, 348-353, 355-360, 362-391, 393-398,
+400-405, 407-412 i 485-508, zgodnie z art. 3a § 1 pkt 1 ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji.
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie podatku na uszczuplenie grozi odpowiedzialność przewidziana w Kodeksie karnym skarbowym.
+PIT-36(32)
+10/10

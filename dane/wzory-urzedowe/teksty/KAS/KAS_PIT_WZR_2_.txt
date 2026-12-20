@@ -1,0 +1,296 @@
+POLTAX
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+1. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić) podatnika
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+PIT/WZR
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+INFORMACJA O WIERZYTELNOŚCIACH I ZOBOWIĄZANIACH ZMNIEJSZAJĄCYCH
+LUB ZWIĘKSZAJĄCYCH PRZYCHODY, WYNIKAJĄCYCH
+Z TRANSAKCJI HANDLOWYCH
+za rok podatkowy
+3. Nr załącznika1)
+2. Rok
+└────┴────┘
+└────┴────┴────┴────┘
+Załącznik do zeznań PIT-28 i PIT-28S.
+Wypełniają podatnicy, którzy na podstawie art. 11 ust. 4-19 ustawy z dnia 20 listopada 1998 r. o zryczałtowanym podatku dochodowym od niektórych
+przychodów osiąganych przez osoby fizyczne (Dz. U. z 2021 r. poz. 1993, z późn. zm.) rozliczają wierzytelności lub zobowiązania wynikające z art. 4 pkt
+1a ustawy z dnia 8 marca 2013 r. o przeciwdziałaniu nadmiernym opóźnieniom w transakcjach handlowych (Dz. U. z 2021 r. poz. 424).
+A. DANE IDENTYFIKACYJNE PODATNIKA
+4. Nazwisko
+5. Pierwsze imię
+6. Data urodzenia (dzień-miesiąc-rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+B. DANE DOTYCZĄCE DŁUŻNIKA I WIERZYTELNOŚCI WYNIKAJĄCEJ Z TRANSAKCJI
+HANDLOWEJ ZAWARTEJ W RAMACH DZIAŁALNOŚCI GOSPODARCZEJ, JEŻELI DO DNIA
+ZŁOŻENIA ZEZNANIA PODATKOWEGO WIERZYTELNOŚĆ NIE ZOSTAŁA UREGULOWANA
+LUB ZBYTA (dotyczy wierzytelności zmniejszających przychody – wypełnia podatnik będący wierzycielem)
+B.1. DANE DOTYCZĄCE DŁUŻNIKA I WIERZYTELNOŚCI (1)
+7. Nazwa dłużnika
+8. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić) dłużnika
+9. Numer faktury / rachunku / umowy
+10. Data wystawienia faktury / rachunku lub zawarcia umowy (dzień-miesiąc-rok)
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+Wartość wierzytelności w części, w jakiej nie została uregulowana lub zbyta2)
+11.
+zł,
+gr
+B.2. DANE DOTYCZĄCE DŁUŻNIKA I WIERZYTELNOŚCI (2)
+7. Nazwa dłużnika
+8. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić) dłużnika
+9. Numer faktury / rachunku / umowy
+10. Data wystawienia faktury / rachunku lub zawarcia umowy (dzień-miesiąc-rok)
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+Wartość wierzytelności w części, w jakiej nie została uregulowana lub zbyta2)
+Suma kwot z poz. 113)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+11.
+zł,
+gr
+zł,
+gr
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+12.
+C. DANE DOTYCZĄCE WIERZYCIELA I ZOBOWIĄZANIA WYNIKAJĄCEGO Z TRANSAKCJI
+HANDLOWEJ ZAWARTEJ W RAMACH DZIAŁALNOŚCI GOSPODARCZEJ, JEŻELI DO DNIA
+ZŁOŻENIA ZEZNANIA PODATKOWEGO ZOBOWIĄZANIE NIE ZOSTAŁO UREGULOWANE
+(dotyczy zobowiązań zwiększających przychody – wypełnia podatnik będący dłużnikiem)
+C.1. DANE DOTYCZĄCE WIERZYCIELA I ZOBOWIĄZANIA (1)
+13. Nazwa wierzyciela
+14. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić) wierzyciela
+15. Numer faktury / rachunku / umowy
+16. Data wystawienia faktury / rachunku lub zawarcia umowy (dzień-miesiąc-rok)
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+Wartość zobowiązania w części, w jakiej nie zostało uregulowane2)
+17.
+zł,
+gr
+PIT/WZR(2) 1/4
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+POLTAX
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+C.2. DANE DOTYCZĄCE WIERZYCIELA I ZOBOWIĄZANIA (2)
+13. Nazwa wierzyciela
+14. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić) wierzyciela
+15. Numer faktury / rachunku / umowy
+16. Data wystawienia faktury / rachunku lub zawarcia umowy (dzień-miesiąc-rok)
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+Wartość zobowiązania w części, w jakiej nie zostało uregulowane2)
+17.
+Suma kwot z poz. 173)
+zł,
+gr
+zł,
+gr
+18.
+D. DANE DOTYCZĄCE DŁUŻNIKA I WIERZYTELNOŚCI WYNIKAJĄCEJ Z TRANSAKCJI
+HANDLOWEJ ZAWARTEJ W RAMACH DZIAŁALNOŚCI GOSPODARCZEJ, JEŻELI
+WIERZYTELNOŚĆ ZOSTAŁA UREGULOWANA LUB ZBYTA (dotyczy wierzytelności, które w poprzednich latach
+zmniejszyły przychody)
+D.1. DANE DOTYCZĄCE DŁUŻNIKA I WIERZYTELNOŚCI (1)
+19. Nazwa dłużnika
+20. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić) dłużnika
+21. Numer faktury / rachunku / umowy
+22. Data wystawienia faktury / rachunku lub zawarcia umowy (dzień-miesiąc-rok)
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+Wartość wierzytelności w części, w jakiej została uregulowana lub zbyta w roku podatkowym2)
+23.
+zł,
+gr
+D.2. DANE DOTYCZĄCE DŁUŻNIKA I WIERZYTELNOŚCI (2)
+19. Nazwa dłużnika
+20. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić) dłużnika
+21. Numer faktury / rachunku / umowy
+22. Data wystawienia faktury / rachunku lub zawarcia umowy (dzień-miesiąc-rok)
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+Wartość wierzytelności w części, w jakiej została uregulowana lub zbyta w roku podatkowym2)
+Suma kwot z poz. 233)
+23.
+zł,
+gr
+zł,
+gr
+24.
+E. DANE DOTYCZĄCE WIERZYCIELA I ZOBOWIĄZANIA WYNIKAJĄCEGO Z TRANSAKCJI
+HANDLOWEJ ZAWARTEJ W RAMACH DZIAŁALNOŚCI GOSPODARCZEJ, JEŻELI
+ZOBOWIĄZANIE ZOSTAŁO UREGULOWANE (dotyczy zobowiązań, które w poprzednich latach zwiększyły przychody)
+E.1. DANE DOTYCZĄCE WIERZYCIELA I ZOBOWIĄZANIA (1)
+25. Nazwa wierzyciela
+26. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić) wierzyciela
+27. Numer faktury / rachunku / umowy
+28. Data wystawienia faktury / rachunku lub zawarcia umowy (dzień-miesiąc-rok)
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+Wartość zobowiązania w części, w jakiej zostało uregulowane w roku podatkowym 2)
+29.
+zł,
+gr
+E.2. DANE DOTYCZĄCE WIERZYCIELA I ZOBOWIĄZANIA (2)
+25. Nazwa wierzyciela
+26. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić) wierzyciela
+27. Numer faktury / rachunku / umowy
+28. Data wystawienia faktury / rachunku lub zawarcia umowy (dzień-miesiąc-rok)
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+Wartość zobowiązania w części, w jakiej zostało uregulowane w roku podatkowym 2)
+Suma kwot z poz. 293)
+PIT/WZR
+(2)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+29.
+zł,
+gr
+zł,
+gr
+30.
+2/4
+POLTAX
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+F. DANE DOTYCZĄCE DŁUŻNIKA I WIERZYTELNOŚCI WYNIKAJĄCEJ Z TRANSAKCJI
+HANDLOWEJ ZAWARTEJ W RAMACH DZIAŁALNOŚCI POLEGAJĄCEJ NA SPRZEDAŻY
+PRZETWORZONYCH PRODUKTÓW ROŚLINNYCH I ZWIERZĘCYCH, JEŻELI DO DNIA
+ZŁOŻENIA ZEZNANIA PODATKOWEGO WIERZYTELNOŚĆ NIE ZOSTAŁA UREGULOWANA
+LUB ZBYTA (dotyczy wierzytelności zmniejszających przychody – wypełnia podatnik będący wierzycielem)
+F.1. DANE DOTYCZĄCE DŁUŻNIKA I WIERZYTELNOŚCI (1)
+31. Nazwa dłużnika
+32. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić) dłużnika
+33. Numer faktury / rachunku / umowy
+34. Data wystawienia faktury / rachunku lub zawarcia umowy (dzień-miesiąc-rok)
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+Wartość wierzytelności w części, w jakiej nie została uregulowana lub zbyta2)
+35.
+zł,
+gr
+F.2. DANE DOTYCZĄCE DŁUŻNIKA I WIERZYTELNOŚCI (2)
+31. Nazwa dłużnika
+32. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić) dłużnika
+33. Numer faktury / rachunku / umowy
+34. Data wystawienia faktury / rachunku lub zawarcia umowy (dzień-miesiąc-rok)
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+Wartość wierzytelności w części, w jakiej nie została uregulowana lub zbyta2)
+35.
+Suma kwot z poz. 353)
+zł,
+gr
+zł,
+gr
+36.
+G. DANE DOTYCZĄCE WIERZYCIELA I ZOBOWIĄZANIA WYNIKAJĄCEGO Z TRANSAKCJI
+HANDLOWEJ ZAWARTEJ W RAMACH DZIAŁALNOŚCI POLEGAJĄCEJ NA SPRZEDAŻY
+PRZETWORZONYCH PRODUKTÓW ROŚLINNYCH I ZWIERZĘCYCH, JEŻELI DO DNIA
+ZŁOŻENIA ZEZNANIA PODATKOWEGO ZOBOWIĄZANIE NIE ZOSTAŁO UREGULOWANE
+(dotyczy zobowiązań zwiększających przychody – wypełnia podatnik będący dłużnikiem)
+G.1. DANE DOTYCZĄCE WIERZYCIELA I ZOBOWIĄZANIA (1)
+37. Nazwa wierzyciela
+38. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić) wierzyciela
+39. Numer faktury / rachunku / umowy
+40. Data wystawienia faktury / rachunku lub zawarcia umowy (dzień-miesiąc-rok)
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+Wartość zobowiązania w części, w jakiej nie zostało uregulowane2)
+41.
+zł,
+gr
+G.2. DANE DOTYCZĄCE WIERZYCIELA I ZOBOWIĄZANIA (2)
+37. Nazwa wierzyciela
+38. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić) wierzyciela
+39. Numer faktury / rachunku / umowy
+40. Data wystawienia faktury / rachunku lub zawarcia umowy (dzień-miesiąc-rok)
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+Wartość zobowiązania w części, w jakiej nie zostało uregulowane 2)
+41.
+Suma kwot z poz. 413)
+zł,
+gr
+zł,
+gr
+42.
+H. DANE DOTYCZĄCE DŁUŻNIKA I WIERZYTELNOŚCI WYNIKAJĄCEJ Z TRANSAKCJI
+HANDLOWEJ ZAWARTEJ W RAMACH DZIAŁALNOŚCI POLEGAJĄCEJ NA SPRZEDAŻY
+PRZETWORZONYCH PRODUKTÓW ROŚLINNYCH I ZWIERZĘCYCH, JEŻELI
+WIERZYTELNOŚĆ ZOSTAŁA UREGULOWANA LUB ZBYTA (dotyczy wierzytelności, które w poprzednich latach
+zmniejszyły przychody )
+H.1. DANE DOTYCZĄCE DŁUŻNIKA I WIERZYTELNOŚCI (1)
+43. Nazwa dłużnika
+44. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić) dłużnika
+45. Numer faktury / rachunku / umowy
+46. Data wystawienia faktury / rachunku lub zawarcia umowy (dzień-miesiąc-rok)
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+Wartość wierzytelności w części, w jakiej została uregulowana lub zbyta w roku podatkowym2)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+47.
+zł,
+gr
+PIT/WZR(2) 3/4
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+POLTAX
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+H.2. DANE DOTYCZĄCE DŁUŻNIKA I WIERZYTELNOŚCI (2)
+43. Nazwa dłużnika
+44. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić) dłużnika
+45. Numer faktury / rachunku / umowy
+46. Data wystawienia faktury / rachunku lub zawarcia umowy (dzień-miesiąc-rok)
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+Wartość wierzytelności w części, w jakiej została uregulowana lub zbyta w roku podatkowym 2)
+Suma kwot z poz. 473)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+47.
+zł,
+gr
+zł,
+gr
+48.
+I. DANE DOTYCZĄCE WIERZYCIELA I ZOBOWIĄZANIA WYNIKAJĄCEGO Z TRANSAKCJI
+HANDLOWEJ ZAWARTEJ W RAMACH DZIAŁALNOŚCI POLEGAJĄCEJ NA SPRZEDAŻY
+PRZETWORZONYCH PRODUKTÓW ROŚLINNYCH I ZWIERZĘCYCH, JEŻELI ZOBOWIĄZANIE
+ZOSTAŁO UREGULOWANE (dotyczy zobowiązań, które w poprzednich latach zwiększyły przychody)
+I.1. DANE DOTYCZĄCE WIERZYCIELA I ZOBOWIĄZANIA (1)
+49. Nazwa wierzyciela
+50. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić) wierzyciela
+51. Numer faktury / rachunku / umowy
+52. Data wystawienia faktury / rachunku lub zawarcia umowy (dzień-miesiąc-rok)
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+Wartość zobowiązania w części, w jakiej zostało uregulowane w roku podatkowym2)
+53.
+zł,
+gr
+I.2. DANE DOTYCZĄCE WIERZYCIELA I ZOBOWIĄZANIA (2)
+49. Nazwa wierzyciela
+50. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić) wierzyciela
+51. Numer faktury / rachunku / umowy
+52. Data wystawienia faktury / rachunku lub zawarcia umowy (dzień-miesiąc-rok)
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+Wartość zobowiązania w części, w jakiej zostało uregulowane w roku podatkowym 2)
+Suma kwot z poz. 533)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+53.
+zł,
+gr
+zł,
+gr
+54.
+Objaśnienia
+1)
+2)
+3)
+Należy podać kolejny nr załącznika. W przypadku gdy poszczególne części są niewystarczające do wykazania danych o wszystkich wierzytelnościach
+i zobowiązaniach zmniejszających lub zwiększających przychody należy wypełnić kolejny załącznik PIT/WZR.
+Podatnik będący wspólnikiem spółki osobowej wpisuje wartość wierzytelności/zobowiązania stosownie do swojego udziału.
+Jeżeli podatnik składa więcej niż jeden załącznik PIT/WZR, w poz. 12 ostatniego załącznika sumuje kwoty z poz. 11 wszystkich załączników. Odpowiednio należy
+uczynić w przypadku sumowania kwot z poz. 17, 23, 29, 35, 41, 47 i 53 załączników PIT/WZR, z których sumy należy wykazać w ostatnim załączniku PIT/WZR
+odpowiednio w poz. 18, 24, 30, 36, 42, 48 i 54.
+PIT/WZR
+(2)
+4/4

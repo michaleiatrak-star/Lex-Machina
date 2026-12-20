@@ -1,0 +1,334 @@
+MINISTERSTWO FINANSÓW
+BROSZURA INFORMACYJNA DO ZEZNANIA PIT-39
+O WYSOKOŚCI OSIĄGNIĘTEGO DOCHODU (PONIESIONEJ STRATY)
+W 2025 ROKU
+FORMULARZ PIT-39 JEST PRZEZNACZONY dla podatników, którzy w roku podatkowym uzyskali przychody
+z odpłatnego zbycia nieruchomości i praw majątkowych opodatkowane na zasadach określonych
+w art. 30e ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych, zwanej dalej
+„ustawą”.
+Kwoty wyrażone w walutach obcych, tj.: przychody, koszty, kwoty uprawniające do odliczenia
+od dochodu, podstawy obliczenia podatku lub obniżenia podatku, wydatki oraz podatek, stosownie
+do art. 11a ustawy, przelicza się na złote według kursu średniego walut obcych ogłaszanego przez
+Narodowy Bank Polski z ostatniego dnia roboczego poprzedzającego dzień uzyskania przychodu,
+poniesienia kosztu, wydatku lub zapłaty podatku.
+Jeżeli pozycja przeznaczona do wpisywania kwoty nie będzie wypełniona – urząd skarbowy1) przyjmie,
+że podatnik wpisał „0”.
+UWAGA! Niektóre pozycje muszą być jednak bezwzględnie wypełnione. Dotyczy to w szczególności danych
+identyfikacyjnych, w tym identyfikatora podatkowego (NIP lub numeru PESEL).
+Składając zeznanie podatkowe, należy pamiętać o prawidłowym wskazaniu identyfikatora podatkowego
+(poz. 1), tj. NIP albo numeru PESEL. Numer PESEL wpisują do zeznania osoby fizyczne, które w roku
+podatkowym:
+- nie prowadziły działalności gospodarczej,
+- nie były zarejestrowanymi podatnikami podatku od towarów i usług,
+- nie były płatnikami (zarówno składek na ubezpieczenia społeczne/ubezpieczenie zdrowotne, jak i podatku
+np. z tytułu zatrudnienia pracownika),
+- prowadziły działalność nierejestrową i nie były zarejestrowanymi podatnikami podatku od towarów i
+usług lub nie prowadziły ewidencji sprzedaży przy zastosowaniu kas rejestrujących.
+Osoby, które nie spełniają chociaż jednego z powyższych warunków wpisują NIP.
+Załącznikiem do zeznania jest PIT/ZG (opis w części J tej broszury).
+PODSTAWA PRAWNA
+Obowiązek złożenia zeznania wynika z art. 45 ust. 1a pkt 3 ustawy.
+TERMIN SKŁADANIA
+Zeznanie za 2025 r. należy złożyć w terminie od 15 lutego 2026 r. do 30 kwietnia 2026 r.
+Uwaga! Zeznania złożone przed początkiem terminu uznaje się za złożone w dniu 15 lutego 2026 r.
+Podatnicy, którzy nie mają na terytorium Rzeczypospolitej Polskiej miejsca zamieszkania (podlegający
+ograniczonemu obowiązkowi podatkowemu), jeżeli osiągnęli w roku podatkowym dochody ze źródeł
+przychodów położonych na terytorium Rzeczypospolitej Polskiej, a zamierzają je opuścić przed
+ww. terminem, są obowiązani złożyć zeznanie za rok podatkowy przed opuszczeniem terytorium
+Rzeczypospolitej Polskiej.
+Zeznanie można złożyć w postaci:
+1) papierowej – na formularzu papierowym (zeznanie papierowe), albo
+2) elektronicznej – w e-Urzędzie Skarbowym lub innej usłudze umożliwiającej złożenie zeznania drogą
+elektroniczną (zeznanie elektroniczne).
+Zeznanie papierowe można złożyć bezpośrednio w urzędzie skarbowym lub za pośrednictwem centrum
+obsługi, o którym mowa w art. 29 ustawy o Krajowej Administracji Skarbowej2) albo nadać/złożyć w sposób
+przewidziany w art. 12 § 6 pkt 2-5 Ordynacji podatkowej3). Za datę złożenia zeznania nadanego w polskiej
+placówce pocztowej Poczty Polskiej S.A. uważa się datę stempla pocztowego, z zastrzeżeniem przypadku, gdy
+zeznanie zostało wysłane przed 15 lutego 2026 r.
+Broszura do PIT-39 STR. 1
+Zeznanie
+elektroniczne
+można
+wysłać
+za
+pośrednictwem
+strony
+www.podatki.gov.pl.
+Potwierdzeniem złożenia zeznania elektronicznego jest otrzymanie urzędowego poświadczenia odbioru
+(UPO).
+Część A
+MIEJSCE I CEL SKŁADANIA ZEZNANIA
+Należy podać nazwę właściwego dla podatnika urzędu skarbowego, o którym mowa w przepisach ustawy.
+Podatnicy, którzy:
+1) mają miejsce zamieszkania na terytorium Rzeczypospolitej Polskiej (podlegają nieograniczonemu
+obowiązkowi podatkowemu) – składają zeznanie do urzędu skarbowego, przy pomocy którego naczelnik
+urzędu skarbowego właściwy według miejsca zamieszkania podatnika w dniu składania zeznania
+wykonuje swoje zadania, a gdy zamieszkanie na terytorium Rzeczypospolitej Polskiej ustało przed
+złożeniem zeznania – do urzędu skarbowego, przy pomocy którego naczelnik urzędu skarbowego
+właściwy według ostatniego miejsca zamieszkania na jej terytorium wykonuje swoje zadania,
+2) nie mają miejsca zamieszkania na terytorium Rzeczypospolitej Polskiej (podlegają ograniczonemu
+obowiązkowi podatkowemu) – składają zeznanie do urzędu skarbowego, przy pomocy którego naczelnik
+urzędu skarbowego właściwy w sprawach opodatkowania osób zagranicznych wykonuje swoje zadania.
+W tej części (poz. 6) należy również podać (zaznaczając właściwy kwadrat) cel złożenia formularza,
+tj.: złożenie zeznania albo korekta zeznania. Należy pamiętać, iż na podstawie art. 81 § 1 Ordynacji
+podatkowej, podatnik ma prawo do skorygowania złożonego zeznania. Zgodnie z art. 81 § 2 Ordynacji
+podatkowej, skorygowanie deklaracji następuje przez złożenie korygującej deklaracji (stosownie
+do postanowień Ordynacji podatkowej przez deklarację rozumie się również zeznanie).
+Przypadki zawieszenia uprawnienia do złożenia korekty regulują przepisy Ordynacji podatkowej oraz ustawy
+o Krajowej Administracji Skarbowej.
+W przypadku zaznaczenia kwadratu nr 2 w poz. 6 dotyczącego korekty zeznania, dodatkowo należy wskazać
+rodzaj korekty (zaznaczając właściwy kwadrat w poz. 7), tj. korekta zeznania, o której mowa w art. 81 § 1
+Ordynacji podatkowej (kwadrat nr 1) albo korekta zeznania składana w toku postępowania podatkowego
+w sprawie unikania opodatkowania, o której mowa w art. 81b § 1a Ordynacji podatkowej (kwadrat nr 2).
+Przy czym, kwadrat nr 2 w poz. 7 zaznacza się jedynie, gdy podatnik jest stroną postępowania podatkowego
+dotyczącego unikania opodatkowania i otrzymał zawiadomienie, o którym mowa w art. 200 § 3 Ordynacji
+podatkowej. W przypadku zaznaczenia tego kwadratu, korektę należy złożyć wraz z uzasadnieniem przyczyn
+korekty (art. 81b § 1f Ordynacji podatkowej).
+Część B
+DANE IDENTYFIKACYJNE I AKTUALNY ADRES ZAMIESZKANIA
+W tej części należy podać dane identyfikacyjne podatnika składającego zeznanie, tj.: nazwisko, pierwsze imię,
+datę urodzenia oraz aktualny adres zamieszkania.
+Część C
+DOCHÓD/STRATA
+W części C podatnicy wykazują przychód, koszty uzyskania przychodów, sumę odpisów amortyzacyjnych,
+dochód (bądź stratę).
+w kol. b należy wykazać przychody z odpłatnego zbycia nieruchomości i praw majątkowych, o których mowa
+w art. 10 ust. 1 pkt 8 lit. a-c ustawy, tj. przychody z odpłatnego zbycia:
+a) nieruchomości lub ich części oraz udziału w nieruchomości,
+b) spółdzielczego własnościowego prawa do lokalu mieszkalnego lub użytkowego oraz prawa do domu
+jednorodzinnego w spółdzielni mieszkaniowej,
+c) prawa wieczystego użytkowania gruntów,
+– jeżeli odpłatne zbycie nie następuje w wykonaniu działalności gospodarczej i zostało dokonane przed
+upływem pięciu lat, licząc od końca roku kalendarzowego, w którym nastąpiło nabycie lub wybudowanie;
+w przypadku zamiany okresy te odnoszą się do każdej z osób dokonującej zamiany.
+Broszura do PIT-39 STR. 2
+Przychodem z odpłatnego zbycia nieruchomości lub praw majątkowych, o których mowa w art. 10 ust. 1 pkt 8
+lit. a-c ustawy, jest ich wartość wyrażona w cenie określonej w umowie, pomniejszona o koszty odpłatnego
+zbycia. Jeżeli jednak cena, bez uzasadnionej przyczyny, znacznie odbiega od wartości rynkowej tych rzeczy
+lub praw, przychód ten określa organ podatkowy w wysokości wartości rynkowej. U podatników
+dokonujących sprzedaży opodatkowanej podatkiem od towarów i usług za przychód z tej sprzedaży uważa
+się przychód pomniejszony o należny podatek od towarów i usług.
+Przychodem z odpłatnego zbycia w drodze zamiany u każdej ze stron umowy przenoszącej własność,
+jest wartość nieruchomości lub prawa zbywanego w drodze zamiany.
+Wartość rynkową określa się na podstawie cen rynkowych stosowanych w obrocie rzeczami lub prawami
+tego samego rodzaju i gatunku, z uwzględnieniem w szczególności ich stanu i stopnia zużycia oraz czasu
+i miejsca odpłatnego zbycia.
+Jeżeli wartość wyrażona w cenie określonej w umowie odpłatnego zbycia znacznie odbiega od wartości
+rynkowej nieruchomości lub praw majątkowych, organ podatkowy wezwie strony umowy do zmiany tej
+wartości lub wskazania przyczyn uzasadniających podanie ceny znacznie odbiegającej od wartości rynkowej.
+W razie nieudzielenia odpowiedzi, niedokonania zmiany wartości lub niewskazania przyczyn, które
+uzasadniają podanie ceny znacznie odbiegającej od wartości rynkowej, organ podatkowy określi wartość
+z uwzględnieniem opinii biegłego lub biegłych. Jeżeli wartość ustalona w ten sposób odbiega co najmniej
+o 33% od wartości wyrażonej w cenie, koszty opinii biegłego lub biegłych ponosi zbywający,
+w kol. c należy wykazać koszty uzyskania przychodów.
+Koszty uzyskania przychodu stanowią udokumentowane koszty nabycia lub udokumentowane koszty
+wytworzenia, powiększone o udokumentowane nakłady, które zwiększyły wartość rzeczy i praw
+majątkowych, poczynione w czasie ich posiadania.
+Za koszty uzyskania przychodu z tytułu odpłatnego zbycia, o którym mowa w art. 10 ust. 1 pkt 8 lit. a-c ustawy,
+nabytych w drodze spadku, darowizny lub w inny nieodpłatny sposób, uważa się udokumentowane nakłady,
+które zwiększyły wartość rzeczy i praw majątkowych, poczynione w czasie ich posiadania oraz kwotę
+zapłaconego podatku od spadków i darowizn w takiej części, w jakiej wartość zbywanej rzeczy lub prawa
+przyjęta do opodatkowania podatkiem od spadków i darowizn odpowiada łącznej wartości rzeczy i praw
+majątkowych przyjętej do opodatkowania podatkiem od spadków i darowizn.
+Do kosztów uzyskania przychodu z tytułu odpłatnego zbycia nieruchomości i określonych praw majątkowych,
+nabytych w drodze spadku zalicza się również udokumentowane koszty nabycia lub wytworzenia poniesione
+przez spadkodawcę oraz przypadające na podatnika ciężary spadkowe, w takiej części, w jakiej wartość
+zbywanej rzeczy lub zbywanego prawa odpowiada łącznej wartości rzeczy i praw majątkowych nabytych
+przez podatnika. Przez ciężary spadkowe, o których mowa w zdaniu drugim, rozumie się spłacone przez
+podatnika długi spadkowe, zaspokojone roszczenia o zachowek oraz wykonane zapisy zwykłe i polecenia,
+również w przypadku, gdy podatnik spłacił długi spadkowe, zaspokoił roszczenia o zachowek lub wykonał
+zapisy zwykłe i polecenia po dokonaniu odpłatnego zbycia. Wysokość nakładów ustala się na podstawie faktur
+VAT w rozumieniu przepisów o podatku od towarów i usług oraz dokumentów stwierdzających poniesienie
+opłat administracyjnych. Koszty nabycia lub koszty wytworzenia są corocznie podwyższane, począwszy od
+roku następującego po roku, w którym nastąpiło nabycie lub wytworzenie zbywanych rzeczy lub praw
+majątkowych, do roku poprzedzającego rok podatkowy, w którym nastąpiło ich zbycie, w stopniu
+odpowiadającym wskaźnikowi wzrostu cen towarów i usług konsumpcyjnych w okresie pierwszych trzech
+kwartałów roku podatkowego w stosunku do tego samego okresu roku ubiegłego, ogłaszanemu przez
+Prezesa Głównego Urzędu Statystycznego w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor
+Polski”,
+w kol. d należy wykazać sumę odpisów amortyzacyjnych, o których mowa w art. 22h ust. 1 pkt 1 ustawy,
+dokonanych od zbywanych nieruchomości lub praw,
+w kol. e należy obliczyć kwotę dochodu stanowiącego różnicę pomiędzy przychodem (kol. b), a kosztami
+uzyskania przychodów (kol. c), powiększoną o sumę odpisów amortyzacyjnych, o których mowa w art. 22h
+ust. 1 pkt 1 ustawy (kol. d),
+w kol. f kwotę straty oblicza się, jeżeli koszty uzyskania przychodów (kol. c) przekraczają przychód (kol. b).
+Broszura do PIT-39 STR. 3
+Część D
+OBLICZENIE ZOBOWIĄZANIA PODATKOWEGO
+W części D podatnicy dokonują obliczenia podatku.
+KWOTA DOCHODU ZWOLNIONEGO NA PODSTAWIE ART. 21 UST. 1 PKT 131 USTAWY (poz. 25)
+Zgodnie z art. 21 ust. 1 pkt 131 ustawy, wolne od podatku dochodowego są dochody z odpłatnego zbycia
+nieruchomości i praw majątkowych, o których mowa w art. 30e ustawy, w wysokości, która odpowiada
+iloczynowi tego dochodu i udziału wydatków poniesionych na własne cele mieszkaniowe w przychodzie
+z odpłatnego zbycia nieruchomości i praw majątkowych, jeżeli począwszy od dnia odpłatnego zbycia,
+nie później niż w okresie trzech lat od końca roku podatkowego, w którym nastąpiło odpłatne zbycie,
+przychód uzyskany ze zbycia tej nieruchomości lub tego prawa majątkowego został wydatkowany na własne
+cele mieszkaniowe; udokumentowane wydatki poniesione na te cele uwzględnia się do wysokości przychodu
+z odpłatnego zbycia nieruchomości i praw majątkowych. Zwolnienie to polega na wyłączeniu
+z opodatkowania tej części dochodu jaka proporcjonalnie odpowiada udziałowi poniesionych wydatków
+na określone w ustawie własne cele mieszkaniowe w osiągniętych przychodach z odpłatnego zbycia.
+Przykład:
+Przychód z odpłatnego zbycia 200.000 zł
+Koszty uzyskania przychodu 150.000 zł
+Dochód 50.000 zł
+Wydatki poniesione na cele mieszkaniowe 180.000 zł
+Obliczenie dochodu podlegającego zwolnieniu:
+50.000 zł x 180.000zł / 200.000 zł = 45.000 zł
+Dochód podlegający zwolnieniu 45.000 zł
+Do opodatkowania pozostaje dochód w kwocie 5.000 zł (50.000 zł – 45.000 zł)
+Uwaga! Jeżeli przychód z odpłatnego zbycia zostanie w całości przeznaczony na własne cele mieszkaniowe
+to dochód w całości będzie korzystał ze zwolnienia od podatku dochodowego.
+W przypadku niewypełnienia warunków określonych w art. 21 ust. 1 pkt 131 ustawy, podatnik
+jest obowiązany do złożenia korekty zeznania i do zapłaty podatku wraz z odsetkami za zwłokę
+w wysokości odsetek pobieranych od zaległości podatkowych. Odsetki te nalicza się od następnego dnia
+po upływie terminu płatności, tj. po upływie terminu do złożenia zeznania za rok podatkowy, w którym
+uzyskano przychód z odpłatnego zbycia, do dnia zapłaty podatku włącznie.
+PODSTAWA OBLICZENIA PODATKU (poz. 26)
+Podstawą obliczenia podatku jest kwota z poz. 23 pomniejszona o kwotę z poz. 25 (po zaokrągleniu
+do pełnych złotych).
+Podstawę obliczenia podatku zaokrągla się do pełnych złotych w ten sposób, że końcówki kwot wynoszące
+mniej niż 50 groszy pomija się, a końcówki kwot wynoszące 50 i więcej groszy podwyższa się do pełnych
+złotych.
+PODATEK OD DOCHODÓW, O KTÓRYCH MOWA W ART. 30E USTAWY (poz. 27)
+Od podstawy obliczenia podatku z poz. 26 oblicza się podatek przy zastosowaniu stawki 19%.
+PODATEK ZAPŁACONY ZA GRANICĄ – ZGODNIE Z ART. 30E UST. 8 i 9 USTAWY, PRZELICZONY NA ZŁOTE
+Poz. 28 wypełniają podatnicy, którzy uzyskali dochody o których mowa w art. 30e ust. 1 ustawy, wyłącznie
+za granicą albo na terytorium Rzeczypospolitej Polskiej i za granicą, do których ma zastosowanie metoda
+odliczenia podatku zapłaconego za granicą. W tej pozycji należy wpisać kwotę podatku zapłaconego
+za granicą i podlegającego odliczeniu w zeznaniu PIT-39. Odliczenie podatku zapłaconego za granicą nie może
+przekroczyć tej części podatku obliczonego przed dokonaniem odliczenia, która proporcjonalnie przypada
+na dochód uzyskany za granicą.
+W celu ustalenia limitu odliczenia kwotę podatku obliczonego według stawki 19% od łącznego dochodu
+do opodatkowania uzyskanego w Polsce i za granicą należy pomnożyć przez kwotę dochodu uzyskanego
+za granicą, a następnie podzielić przez kwotę łącznego dochodu uzyskanego za granicą i w Polsce.
+Broszura do PIT-39 STR. 4
+Wykaz obowiązujących umów o unikaniu podwójnego opodatkowania dostępny jest na www.podatki.gov.pl.
+PODATEK NALEŻNY
+W poz. 29 podatnicy wykazują podatek należny, po zaokrągleniu do pełnych złotych, w ten sposób,
+że końcówki kwot wynoszące mniej niż 50 groszy pomija się, a końcówki kwot wynoszące 50 i więcej groszy
+podwyższa się do pełnych złotych.
+Część E
+PODATEK DO ZAPŁATY
+W tej części podatnicy dokonują obliczenia podatku do zapłaty.
+W poz. 30 należy wykazać zryczałtowany podatek dochodowy, o którym mowa w art. 29, 30 i 30a ustawy,
+jeżeli podatek ten nie został pobrany przez płatnika, z wyjątkiem podatku:
+1) wykazanego w poz. 31, tj. obliczonego od przychodów (dochodów), o których mowa w art. 30a ust. 1
+pkt 1-5 ustawy, uzyskanych za granicą:
+− z odsetek od pożyczek, z wyjątkiem gdy udzielanie pożyczek jest przedmiotem działalności
+gospodarczej,
+− z odsetek i dyskonta od papierów wartościowych oraz z wykupu przez emitenta obligacji, od których
+są należne świadczenia okresowe,
+− z odsetek lub innych przychodów od środków pieniężnych zgromadzonych na rachunku podatnika lub
+w innych formach oszczędzania, przechowywania lub inwestowania, prowadzonych przez podmiot
+uprawniony na podstawie odrębnych przepisów, z wyjątkiem środków pieniężnych związanych
+z wykonywaną działalnością gospodarczą,
+− z dywidend i innych przychodów z tytułu udziału w zyskach osób prawnych,
+− ze świadczeń otrzymanych z dochodów funduszu kapitałowego, jeżeli statut przewiduje wypłaty z tych
+dochodów jego uczestnikom bez umarzania, odkupywania, wykupywania albo unicestwiania w inny
+sposób tytułów uczestnictwa w takim funduszu;
+2) wykazanego w poz. 32 oraz w części F.
+Kwotę zryczałtowanego podatku dochodowego, który nie został pobrany przez płatnika, oblicza się mnożąc
+kwotę przychodu (dochodu) przez odpowiednią dla uzyskanego przychodu (dochodu) stawkę
+zryczałtowanego podatku, określoną w ustawie lub umowie o unikaniu podwójnego opodatkowania.
+Przykładowo: przychód uzyskany z tytułu otrzymanych odsetek od pożyczki udzielonej osobie fizycznej
+niebędącej przedsiębiorcą (płatnikiem) należy pomnożyć przez stawkę podatku.
+W tej części podatnik wykazuje również kwoty podatku zapłaconego za granicą, o których mowa w art. 30a
+ust. 9 ustawy, oraz różnicę pomiędzy zryczałtowanym podatkiem dochodowym a podatkiem zapłaconym
+za granicą.
+Kwoty w poz. 30 i 33 podaje się po zaokrągleniu do pełnych złotych, w ten sposób, że końcówki kwot
+wynoszące mniej niż 50 groszy pomija się, a końcówki kwot wynoszące 50 i więcej groszy podwyższa się
+do pełnych złotych.
+Wyjątek: Zgodnie z art. 63 § 1a Ordynacji podatkowej, w przypadku zryczałtowanego podatku dochodowego,
+o którym mowa w art. 30a ust. 1 pkt 1–3 ustawy, kwotę należy zaokrąglić do pełnych groszy w górę.
+Kwotę z poz. 34 należy wpłacić przed upływem terminu określonego na złożenie zeznania za rok
+podatkowy.
+Część F
+ZRYCZAŁTOWANY PODATEK DOCHODOWY, O KTÓRYM MOWA W ART. 44 UST. 1B USTAWY
+W tej części podatnicy wykazują zryczałtowany podatek dochodowy, o którym mowa w art. 44 ust. 1b
+ustawy. Jest to podatek, jaki osoby fizyczne niemające miejsca zamieszkania na terytorium Rzeczypospolitej
+Polskiej, uzyskujące przychody, o których mowa w art. 29 ustawy, bez pośrednictwa płatnika, są obowiązane
+(bez wezwania) wpłacać na rachunek urzędu skarbowego w terminie do dnia 20 następnego miesiąca
+za miesiąc poprzedni. Podatek za grudzień jest płatny przed upływem terminu określonego na złożenie
+zeznania.
+Broszura do PIT-39 STR. 5
+Część G
+DOCHODY (PRZYCHODY) WYKAZYWANE NA PODSTAWIE ART. 45 UST. 3C USTAWY
+Poz. 47 wypełniają podatnicy podlegający nieograniczonemu obowiązkowi podatkowemu, o których mowa
+w art. 3 ust. 1 ustawy, którzy uzyskali dochody (przychody), z odsetek i dyskonta od papierów wartościowych,
+z wykupu przez emitenta obligacji od których są należne świadczenia okresowe, z dywidend i innych
+przychodów z tytułu udziału w zyskach osób prawnych lub ze świadczeń otrzymanych z dochodów funduszu
+kapitałowego, jeżeli statut przewiduje wypłaty z tych dochodów jego uczestnikom bez umarzania,
+odkupywania, wykupywania albo unicestwiania w inny sposób tytułów uczestnictwa w takim funduszu, od
+których podatek został pobrany przez płatnika zgodnie z art. 30a ust. 2a ustawy.
+Część H
+WNIOSEK O PRZEKAZANIE 1,5% PODATKU NALEŻNEGO NA RZECZ ORGANIZACJI POŻYTKU PUBLICZNEGO
+(OPP)
+Stosownie do postanowień art. 45c ustawy, naczelnik urzędu skarbowego – na wniosek podatnika –
+przekazuje na rzecz OPP kwotę w wysokości nieprzekraczającej 1,5% podatku należnego wynikającego:
+1) z zeznania podatkowego złożonego w terminie określonym na jego złożenie, albo
+2) z korekty zeznania, o którym mowa w pkt 1, jeżeli została dokonana w ciągu miesiąca od upływu terminu
+dla złożenia zeznania podatkowego
+– po jej zaokrągleniu do pełnych dziesiątek groszy w dół.
+Warunkiem przekazania 1,5% jest zapłata w pełnej wysokości podatku należnego stanowiącego podstawę
+obliczenia kwoty, która ma być przekazana na rzecz OPP, nie później niż w terminie dwóch miesięcy
+od upływu terminu dla złożenia zeznania podatkowego (za zapłacony podatek uważa się również zaległość
+podatkową, której wysokość nie przekracza trzykrotności wartości opłaty pobieranej przez Pocztę Polską S.A.
+za traktowanie przesyłki listowej jako przesyłki poleconej).
+Za wniosek uważa się podanie przez podatnika w zeznaniu podatkowym albo w korekcie zeznania numeru
+wpisu do Krajowego Rejestru Sądowego wybranej OPP (w poz. 48) oraz kwoty do przekazania na jej rzecz
+(w poz. 49).
+Należy pamiętać, że można wskazać tylko jedną OPP, która jest uprawniona do otrzymania 1,5% podatku
+należnego, wynikającego z zeznania składanego za 2025 rok. Wykaz OPP dostępny jest na stronie
+internetowej Biuletynu Informacji Publicznej Narodowego Instytutu Wolności – Centrum Rozwoju
+Społeczeństwa Obywatelskiego: https://niw.gov.pl/opp/wykaz-opp/
+Część I
+INFORMACJE UZUPEŁNIAJĄCE
+W poz. 50 podatnicy mogą wskazać cel szczegółowy przeznaczenia kwoty 1,5% należnego podatku
+przekazywanej na rzecz OPP za pośrednictwem naczelnika urzędu skarbowego. Zaznaczenie kwadratu
+w poz. 51 jest wyrażeniem zgody na przekazanie OPP przez naczelnika urzędu skarbowego danych
+identyfikujących podatnika, tj.: imienia, nazwiska i adresu, oraz informacji o wysokości kwoty przekazanej
+na rzecz tej OPP. Zaznaczenie kwadratu w poz. 51 jest nieobowiązkowe i nie ma wpływu na realizację wniosku
+o przekazanie 1,5% należnego podatku.
+W poz. 52 w celu ułatwienia kontaktu, podatnicy mogą podać swój numer telefonu, adres e-mail (podanie
+tych informacji nie jest obowiązkowe).
+Część J
+INFORMACJE O ZAŁĄCZNIKACH
+PIT/ZG – stanowi informację o wysokości dochodów z zagranicy i zapłaconym podatku za rok podatkowy.
+Załącznik ten składają osoby, które w roku podatkowym uzyskały dochody za granicą, o których mowa
+w art. 30e ust. 8 i 9 ustawy, podlegające opodatkowaniu w Polsce, do których ma zastosowanie metoda
+odliczenia podatku zapłaconego za granicą. W załączniku podatnik wykazuje dochody z zagranicy oraz
+Broszura do PIT-39 STR. 6
+podatek zapłacony za granicą rozliczane w zeznaniu podatkowym PIT-39. Załącznik należy złożyć odrębnie
+dla każdego państwa, w którym uzyskano dochód.
+Część K
+PODPIS PODATNIKA/OSOBY REPREZENTUJĄCEJ PODATNIKA
+Ta część przeznaczona jest do podpisania zeznania przez podatnika (poz. 54). Zgodnie z art. 80a Ordynacji
+podatkowej, jeżeli odrębne ustawy nie stanowią inaczej, deklaracja, w tym deklaracja składana za pomocą
+środków komunikacji elektronicznej, może być podpisana także przez pełnomocnika (poz. 55).
+Pełnomocnictwo do podpisywania deklaracji oraz zawiadomienie o odwołaniu tego pełnomocnictwa należy
+złożyć organowi podatkowemu właściwemu w sprawach podatku, którego dana deklaracja dotyczy.
+Natomiast pełnomocnictwo do podpisywania deklaracji składanej za pomocą środków komunikacji
+elektronicznej oraz zawiadomienie o odwołaniu tego pełnomocnictwa podatnik składa naczelnikowi urzędu
+skarbowego właściwemu w sprawach ewidencji podatników i płatników, tj. określonemu w art. 4 ustawy
+z dnia 13 października 1995 r. o zasadach ewidencji i identyfikacji podatników i płatników. Podpisanie
+deklaracji przez pełnomocnika zwalnia podatnika z obowiązku podpisania deklaracji.
+Jeśli pełnomocnictwo do podpisywania deklaracji oraz zawiadomienie o odwołaniu tego pełnomocnictwa jest
+na piśmie utrwalonym w postaci elektronicznej podatnik składa je do Szefa Krajowej Administracji Skarbowej.
+Broszura zawiera informacje podstawowe.
+W celu uzyskania szerszych informacji można skontaktować się z infolinią dzwoniąc na numer 22 330 03
+30 (z telefonu komórkowego), 801 055 055 (z telefonu stacjonarnego).
+W przypadku wątpliwości dotyczących indywidualnego rozliczenia i wpłat podatnika, podatnik będzie
+potrzebował kodu telePIN. Kod telePIN to 6 cyfrowy kod, który służy do potwierdzenia tożsamości.
+Można go ustawić w kilku prostych krokach: zalogować się do e-Urzędu Skarbowego
+(https://www.podatki.gov.pl/e-urzad-skarbowy/), przejść do sekcji Ustawienia, wybrać Infolinię Krajowej
+Administracji Skarbowej i ustawić telePIN.
+Natomiast w przypadku wątpliwości dotyczących indywidualnych sytuacji podatnika należy zwrócić się
+do właściwego urzędu skarbowego.
+Zachęcamy do umówienia wizyty w urzędzie skarbowym za pośrednictwem strony
+https://www.podatki.gov.pl/e-wizyta-w-urzedzie-skarbowym
+1) Ilekroć jest mowa o „urzędzie skarbowym” – oznacza to urząd, o którym mowa w art. 45 ustawy.
+2) Ilekroć jest mowa o „ustawie o Krajowej Administracji Skarbowej” – oznacza to ustawę z dnia 16 listopada 2016 r. o Krajowej Administracji
+3)
+Skarbowej.
+Ilekroć jest mowa o „Ordynacji podatkowej” – oznacza to ustawę z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa.
+Broszura do PIT-39 STR. 7

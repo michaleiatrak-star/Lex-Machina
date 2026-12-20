@@ -1,0 +1,400 @@
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM
+KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+POLTAX
+2. Nr dokumentu
+1. Identyfikator podatkowy NIP płatnika
+3. Status
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+CIT-6R
+DEKLARACJA O WYSOKOŚCI POBRANEGO PRZEZ PŁATNIKA ZRYCZAŁTOWANEGO
+PODATKU DOCHODOWEGO OD OSÓB PRAWNYCH, OD DOCHODÓW (PRZYCHODÓW)
+OSIĄGNIĘTYCH PRZEZ PODATNIKA MAJĄCEGO SIEDZIBĘ LUB ZARZĄD NA TERYTORIUM
+RZECZYPOSPOLITEJ POLSKIEJ
+ZA OKRES
+Podstawa prawna:
+4. Od (dzień - miesiąc - rok)
+5. Do (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+Składający:
+Art. 26a ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych (Dz. U. z 2019 r. poz. 865, z późn. zm.),
+zwanej dalej ”ustawą”.
+Osoba prawna, która jest obowiązana do poboru podatku dochodowego, o którym mowa w art. 22 ustawy, zwana dalej
+”płatnikiem” - art. 26 ust. 1 i 6 ustawy.
+Podatnik:
+Wymieniony w art. 3 ust. 1 ustawy mający siedzibę lub zarząd na terytorium Rzeczypospolitej Polskiej.
+Termin składania:
+Do końca pierwszego miesiąca roku następującego po roku podatkowym, w którym powstał obowiązek zapłaty podatku - art. 26a ustawy.
+Miejsce składania:
+Urząd skarbowy.
+A. MIEJSCE I CEL SKŁADANIA DEKLARACJI
+6. Urząd skarbowy, do którego adresowana jest deklaracja1)
+7. Cel złożenia formularza (zaznaczyć właściwy kwadrat):
+7a. Rodzaj korekty (zaznaczyć właściwy kwadrat):
+1. korekta deklaracji, o której mowa w art. 81 Ordynacji podatkowej2)
+1. złożenie deklaracji
+2. korekta deklaracji
+2. korekta deklaracji, o której mowa w art. 81b § 1a Ordynacji podatkowej3)
+B. DANE PŁATNIKA
+B.1. DANE IDENTYFIKACYJNE
+8. Nazwa pełna
+B.2. ADRES SIEDZIBY
+9. Kraj
+12. Gmina
+10. Województwo
+11. Powiat
+13. Ulica
+14. Nr domu
+16. Miejscowość
+15. Nr lokalu
+17. Kod pocztowy
+C. DANE PODATNIKA
+C.1. DANE IDENTYFIKACYJNE
+18. Identyfikator podatkowy NIP
+19. Nazwa pełna
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+C.2. ADRES SIEDZIBY
+20. Kraj
+23. Gmina
+27. Miejscowość
+21. Województwo
+24. Ulica
+22. Powiat
+25. Nr domu
+26. Nr lokalu
+28. Kod pocztowy
+CIT-6R(6)
+1/3
+POLTAX
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM
+KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+D. ZOBOWIĄZANIE PODATKOWE Z TYTUŁU UDZIAŁU W ZYSKACH OSÓB PRAWNYCH,
+O KTÓRYCH MOWA W ART. 22 UST. 1 USTAWY
+Kwoty wypłat i pobranego podatku podaje się po zaokrągleniu do pełnych złotych.
+D.1. DOCHÓD (PRZYCHÓD) I POBRANY PODATEK W ROKU PODATKOWYM
+- suma wypłaconych dywidend i innych przychodów (dochodów) z tytułu udziału w zyskach osób
+prawnych oraz pobranego podatku łącznie w roku podatkowym.
+Wypłacone dywidendy lub kwota udziału w zyskach osób prawnych
+29.
+Dochód przeznaczony na podwyższenie kapitału zakładowego lub funduszu udziałowego
+oraz dochód stanowiący równowartość kwot przekazanych na ten kapitał (fundusz) z innych
+kapitałów (funduszy) osoby prawnej (art. 7b ust. 1 pkt 1 lit. f ustawy)
+Dochód z udziału w zyskach osób prawnych, o którym mowa w art. 7b ust. 1 pkt 1
+lit. m ustawy
+30.
+Wartość niepodzielonych zysków w przypadku przekształcania spółek będących
+podatnikami w spółki osobowe
+32.
+Inne dochody (przychody) z tytułu udziału w zyskach osób prawnych
+(art. 7b ust. 1 pkt 1 ustawy)
+33.
+zł
+zł
+31.
+zł
+zł
+zł
+Razem dochód (przychód) z tytułu udziału w zysku osoby prawnej będącej płatnikiem
+34.
+Suma kwot z poz. 29-33.
+Kwota dochodu (przychodu) przeznaczonego na cele statutowe lub inne cele określone
+w art. 17 ust. 1 ustawy w wysokości wykazanej w oświadczeniu podatnika zawartym
+w formularzu CIT-5
+Podstawa opodatkowania - art. 22 ust. 1 ustawy
+36.
+Od kwoty z poz. 34 należy odjąć kwotę z poz. 35.
+Podatek należny
+37.
+zł
+35.
+zł
+zł
+zł
+D.2. DOCHÓD (PRZYCHÓD) I POBRANY PODATEK W POSZCZEGÓLNYCH MIESIĄCACH
+- suma wypłaconych dywidend i innych przychodów (dochodów) z tytułu udziału w zyskach osób
+prawnych oraz pobranego podatku w poszczególnych miesiącach.
+Miesiące4)
+1
+2
+38.
+3
+39.
+4
+40.
+5
+41.
+6
+42.
+43.
+Podstawa opodatkowania
+zł
+44.
+zł
+45.
+zł
+46.
+zł
+47.
+zł
+48.
+zł
+49.
+Kwota pobranego podatku
+zł
+50.
+zł
+51.
+zł
+52.
+zł
+53.
+zł
+54.
+zł
+55.
+Kwota wynagrodzenia5)
+zł
+Należna kwota do wpłaty do
+urzędu skarbowego6)
+56.
+zł
+57.
+zł
+Miesiące4)
+zł
+58.
+zł
+7
+zł
+10
+64.
+zł
+61.
+zł
+9
+63.
+zł
+60.
+zł
+8
+62.
+zł
+59.
+zł
+11
+65.
+12
+66.
+67.
+Podstawa opodatkowania
+zł
+68.
+zł
+69.
+zł
+70.
+zł
+71.
+zł
+72.
+zł
+73.
+Kwota pobranego podatku
+zł
+74.
+zł
+75.
+zł
+76.
+zł
+77.
+zł
+78.
+zł
+79.
+Kwota wynagrodzenia5)
+zł
+Należna kwota do wpłaty do
+urzędu skarbowego6)
+80.
+zł
+81.
+zł
+Miesiące4)
+zł
+82.
+zł
+13
+zł
+16
+88.
+zł
+85.
+zł
+15
+87.
+zł
+84.
+zł
+14
+86.
+zł
+83.
+zł
+17
+89.
+18
+90.
+91.
+Podstawa opodatkowania
+zł
+92.
+zł
+93.
+zł
+94.
+zł
+95.
+zł
+96.
+zł
+97.
+Kwota pobranego podatku
+zł
+98.
+zł
+99.
+zł
+100.
+zł
+101.
+zł
+102.
+zł
+103.
+Kwota wynagrodzenia5)
+zł
+Należna kwota do wpłaty do
+urzędu skarbowego6)
+104.
+zł
+105.
+zł
+Miesiące4)
+zł
+106.
+zł
+19
+zł
+22
+112.
+zł
+109.
+zł
+21
+111.
+zł
+108.
+zł
+20
+110.
+zł
+107.
+zł
+23
+113.
+Razem
+114.
+115.
+Podstawa opodatkowania
+zł
+116.
+zł
+117.
+zł
+118.
+zł
+119.
+zł
+120.
+zł
+121.
+Kwota pobranego podatku
+zł
+122.
+zł
+123.
+zł
+124.
+zł
+125.
+zł
+126.
+zł
+127.
+Kwota wynagrodzenia5)
+zł
+Należna kwota do wpłaty do
+urzędu skarbowego6)
+CIT-6R(6)
+2/3
+128.
+zł
+129.
+zł
+zł
+130.
+zł
+zł
+131.
+zł
+zł
+132.
+zł
+zł
+133.
+zł
+zł
+POLTAX
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM
+KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+E. INFORMACJE UZUPEŁNIAJĄCE
+Rok podatkowy płatnika może nie pokrywać się z rokiem kalendarzowym i trwać
+nie dłużej niż 23 miesiące
+134. Liczba miesięcy składających się na rok podatkowy płatnika
+└────┴────┘
+F. OSOBY REPREZENTUJĄCE PŁATNIKA
+135. Imię i nazwisko osoby odpowiedzialnej za podanie wymaganych danych
+136. Imię i nazwisko osoby odpowiedzialnej za obliczenie i pobranie podatku
+137. Podpis osoby / osób uprawnionych lub upoważnionych do reprezentowania płatnika
+138. Data wypełnienia deklaracji (dzień - miesiąc - rok)
+139. Podpis oraz telefon osoby wymienionej w poz. 136
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+G. ADNOTACJE URZĘDU SKARBOWEGO
+Sekcja ta nie jest wypełniana w przypadku otrzymania przez urząd skarbowy dokumentu w postaci elektronicznej.
+140. Uwagi urzędu skarbowego
+141. Identyfikator przyjmującego formularz
+142. Podpis przyjmującego formularz
+Objaśnienia
+1) Ilekroć w deklaracji jest mowa o urzędzie skarbowym, w tym urzędzie skarbowym do którego adresowana jest deklaracja - oznacza to urząd
+skarbowy, przy pomocy którego właściwy dla podatnika naczelnik urzędu skarbowego wykonuje swoje zadania.
+2) Ilekroć mowa o Ordynacji podatkowej, oznacza to ustawę z dnia 29 sierpnia 1997 r. Ordynacja podatkowa (Dz. U. z 2019 r. poz. 900, z późn. zm.).
+3) Korekta składana w toku postępowania podatkowego w sprawie unikania opodatkowania; korektę składa się wraz z uzasadnieniem przyczyn
+korekty.
+4) W wierszu
+"Miesiące” - liczby od 1 do 23 oznaczają kolejne miesiące roku podatkowego, w tym również u płatnika, którego rok podatkowy jest inny
+niż kalendarzowy.
+5) Wynagrodzenie z tytułu terminowego wpłacania podatku dochodowego za poszczególne miesiące, zgodnie z art. 28 Ordynacji podatkowej.
+6) Od kwoty pobranego podatku za poszczególne miesiące należy odpowiednio odjąć kwoty wynagrodzenia z tytułu terminowego wpłacania podatku.
+Jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+Pouczenia
+W przypadku niewpłacenia w obowiązującym terminie kwoty z poz. 56-61, 80-85, 104-109 i 128-132 lub wpłacenia jej w niepełnej wysokości
+niniejsza deklaracja stanowi podstawę do wystawienia tytułu wykonawczego zgodnie z przepisami ustawy z dnia 17 czerwca 1966 r.
+o postępowaniu egzekucyjnym w administracji (Dz. U. z 2019 r. poz. 1438, z późn. zm.).
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie na uszczuplenie podatku grozi odpowiedzialność przewidziana w Kodeksie karnym
+skarbowym.
+CIT-6R(6)
+3/3

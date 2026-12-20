@@ -1,0 +1,169 @@
+POLTAX
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+1. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić) podatnika
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+PIT/M
+INFORMACJA O DOCHODACH MAŁOLETNICH DZIECI,
+PODLEGAJĄCYCH ŁĄCZNEMU OPODATKOWANIU Z DOCHODAMI RODZICÓW
+2. Rok
+za rok podatkowy
+└────┴────┴────┴────┘
+Załącznik do zeznania PIT-36.
+Małżonkowie, bez względu na sposób rozliczenia rocznego (indywidualnie czy wspólnie z małżonkiem), składają odrębny załącznik PIT/M.
+A. DANE IDENTYFIKACYJNE PODATNIKA
+4. Pierwsze imię
+3. Nazwisko
+5. Data urodzenia (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+B. DOCHODY MAŁOLETNICH DZIECI, PODLEGAJĄCE ŁĄCZNEMU OPODATKOWANIU
+Z DOCHODAMI RODZICÓW, LUB STRATY ZE ŹRÓDEŁ PRZYCHODÓW
+B.1. DOCHODY / STRATY MAŁOLETNICH DZIECI1)
+Koszty
+uzyskania
+przychodów
+Przychód
+Źródła przychodów
+zł,
+a
+zł,
+gr
+b
+1. Prawa majątkowe
+6.
+2. Inne źródła, niż wymienione w wierszu 1
+11.
+3. RAZEM
+16.
+B.2. DOCHODY / STRATY MAŁOLETNICH DZIECI
+a
+2. Inne źródła, niż wymienione w wierszu 1
+25.
+zł,
+Dochód
+(b – c)
+zł,
+gr
+c
+,
+30.
+zł,
+gr
+31.
+gr
+(po zaokrągleniu do
+pełnych złotych3))
+zł
+e
+f
+23.
+24.
+,
+27.
+,
+Należna zaliczka,
+w tym zaliczka
+pobrana przez
+płatnika
+Strata
+(c – b)
+d
+22.
+26.
+,
+3. RAZEM
+W poz. 30-33 należy wpisać sumę kwot
+z wierszy 1 i 2.
+W poz. 34 należy wpisać połowę kwoty z poz. 32.
+W poz. 35 należy wpisać połowę kwoty z poz. 33.
+19.
+,
+21.
+,
+,
+2)
+Koszty
+uzyskania
+przychodów
+b
+20.
+15.
+,
+,
+gr
+,
+14.
+18.
+,
+zł,
+f
+10.
+,
+,
+(po zaokrągleniu do
+pełnych złotych)
+zł
+e
+13.
+17.
+gr
+9.
+,
+Przychód
+zł,
+gr
+d
+12.
+Należna zaliczka,
+w tym zaliczka
+pobrana przez
+płatnika
+Strata
+(c – b)
+8.
+,
+1. Prawa majątkowe
+gr
+7.
+Suma kwot z wierszy 1 i 2.
+zł,
+c
+,
+Źródła przychodów
+Dochód
+(b – c)
+,
+28.
+29.
+,
+,
+32.
+33.
+,
+34.
+,
+,
+35.
+,
+,
+B.3. DOCHODY I NALEŻNA ZALICZKA OD DOCHODÓW MAŁOLETNICH DZIECI
+Dochody małoletnich dzieci podlegające łącznemu opodatkowaniu oraz należna zaliczka
+W poz. 36 należy wpisać sumę kwot z poz. 18 i 34.
+W poz. 37 należy wpisać sumę kwot z poz. 19 i 35.
+Kwoty z poz. 36 i 37 należy przenieść do odpowiednich pozycji zeznania PIT-36.
+36. Dochód
+37. Należna zaliczka
+zł,
+zł,
+gr
+gr
+Objaśnienia
+1)
+2)
+3)
+Część B.1. wypełnia się, jeżeli prawo pobierania pożytków z dochodu dziecka (dzieci) przysługuje tylko jednemu z rodziców.
+Część B.2. wypełnia się, jeżeli prawo pobierania pożytków z dochodu dziecka (dzieci) przysługuje obojgu rodzicom.
+Z wyjątkiem poz. 35.
+PIT/M
+(10)
+1/1

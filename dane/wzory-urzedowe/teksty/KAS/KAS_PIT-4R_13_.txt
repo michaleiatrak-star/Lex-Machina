@@ -1,0 +1,745 @@
+POLA JASNE WYPEŁNIA PŁATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIAĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+POLTAX
+1. Identyfikator podatkowy NIP płatnika1)
+2. Nr dokumentu
+3. Status
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+PIT-4R
+DEKLARACJA ROCZNA O ZALICZKACH
+NA PODATEK DOCHODOWY
+4. Rok
+za rok podatkowy
+└────┴────┴────┴────┘
+Podstawa
+prawna:
+Art. 38 ust. 1a, art. 42 ust. 1a i art. 42e ust. 5 ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych
+(Dz. U. z 2022 r. poz. 2647, z późn. zm.), zwanej dalej „”ustawą”; art. 35a ust. 4a ustawy, w brzmieniu obowiązującym przed
+dniem 26 października 2007 r.2)
+Składający:
+Płatnik podatku dochodowego od osób fizycznych.
+Terminy
+składania:
+Do końca stycznia roku następującego po roku podatkowym. W przypadku zaprzestania działalności3) przez płatników,
+o których mowa w art. 32–35, art. 41 i art. 42e ustawy, przed tym terminem — do dnia zaprzestania tej działalności,
+a w przypadku płatnika, o którym mowa w art. 35a ustawy2), który zaprzestał poboru zaliczek przed tym terminem — do dnia
+ustania obowiązku poboru tych zaliczek.
+Urząd skarbowy według miejsca zamieszkania płatnika, a jeżeli płatnik nie jest osobą fizyczną, według siedziby bądź
+miejsca prowadzenia działalności, gdy płatnik nie posiada siedziby; w przypadku gdy płatnikiem jest przedsiębiorstwo
+w spadku – urząd skarbowy według ostatniego miejsca zamieszkania zmarłego przedsiębiorcy.
+Otrzymuje:
+A. MIEJSCE I CEL SKŁADANIA DEKLARACJI
+5. Urząd skarbowy, do którego adresowana jest deklaracja4)
+6. Cel złożenia formularza (zaznaczyć właściwy kwadrat):
+❑ 1. złożenie deklaracji
+7. Rodzaj korekty (zaznaczyć właściwy kwadrat):
+❑ 1. korekta deklaracji, o której mowa
+❑ 2. korekta deklaracji
+❑ 2. korekta deklaracji, o której mowa w art. 81b § 1a Ordynacji podatkowej
+6)
+w art. 81 Ordynacji podatkowej5)
+B. DANE IDENTYFIKACYJNE PŁATNIKA
+* — dotyczy płatnika niebędącego osobą fizyczną
+** — dotyczy płatnika będącego osobą fizyczną
+8. Rodzaj składającego (zaznaczyć właściwy kwadrat):
+❑ 1. płatnik niebędący osobą fizyczną
+❑ 2. osoba fizyczna
+9. Nazwa pełna * / Nazwisko, pierwsze imię, data urodzenia7) **
+C. WYKAZ NALEŻNYCH ZALICZEK NA PODATEK DOCHODOWY ZA POSZCZEGÓLNE
+MIESIĄCE ROKU PODATKOWEGO
+I
+1. Zaliczki
+na podatek
+pobrane przez
+płatników,
+o których mowa
+w art. 32 ust. 1
+i art. 42e ust. 1
+ustawy,
+od dochodów
+wymienionych
+w tych
+przepisach
+Liczba
+podatników
+podatników
+II
+VI
+13.
+14.
+15.
+16.
+17.
+18.
+19.
+20.
+21.
+zł
+zł
+VIII
+zł
+IX
+zł
+X
+zł
+XI
+XII
+22.
+23.
+24.
+25.
+26.
+27.
+28.
+29.
+30.
+31.
+32.
+33.
+zł
+zł
+I
+zł
+II
+34.
+40.
+41.
+zł
+46.
+zł
+52.
+53.
+zł
+zł
+zł
+X
+54.
+zł
+XII
+XI
+55.
+zł
+51.
+zł
+IX
+zł
+VI
+50.
+zł
+VIII
+zł
+V
+49.
+zł
+VII
+45.
+zł
+IV
+48.
+zł
+XII
+44.
+zł
+III
+47.
+zł
+XI
+43.
+zł
+II
+39.
+zł
+X
+42.
+VI
+38.
+zł
+IX
+zł
+V
+37.
+zł
+VIII
+zł
+IV
+36.
+zł
+VII
+zł
+III
+35.
+I
+3. Zaliczki pobrane przez
+płatników, o których mowa
+w art. 41 ustawy, od świadczeń
+z tytułu działalności określonej
+w art. 13 pkt 2 i 4–9 oraz art. 18
+ustawy
+V
+12.
+zł
+2. Zaliczki pobrane przez
+płatników, o których mowa
+w art. 33–35 ustawy, od
+dochodów wymienionych
+w tych przepisach
+IV
+11.
+VII
+Liczba
+podatników
+III
+10.
+56.
+zł
+57.
+zł
+zł
+PIT-4R
+(13)
+1/3
+POLA JASNE WYPEŁNIA PŁATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIAĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+POLTAX
+I
+4. Zaliczki na podatek pobrane
+od innych należności, w tym
+wynikających z umowy
+aktywizacyjnej
+II
+58.
+zł
+70.
+zł
+76.
+77.
+zł
+6. Zaliczki na podatek, których
+pobór został ograniczony na
+podstawie art. 32 ust. 5 ustawy
+82.
+zł
+88.
+89.
+zł
+7. Zaliczki, które przypadały do
+pobrania w związku
+z ograniczeniem poboru
+zaliczek w poprzednich
+miesiącach na podstawie
+art. 32 ust. 5 ustawy
+94.
+zł
+100.
+101.
+zł
+8. Dodatkowo pobrany podatek
+wynikający z rozliczenia za rok
+ubiegły
+106.
+9. Pobrany podatek, przekazany
+na PFRON oraz zakładowy
+fundusz rehabilitacji osób
+niepełnosprawnych albo
+zakładowy fundusz aktywności
+110.
+zł
+I
+II
+128.
+zł
+12. Podatek podlegający
+przekazaniu do urzędu
+skarbowego za poszczególne
+miesiące
+Od kwot za poszczególne
+miesiące z wiersza 10 należy
+odpowiednio odjąć kwoty
+z wiersza 11.
+134.
+135.
+zł
+140.
+141.
+zł
+146.
+zł
+152.
+153.
+zł
+zł
+zł
+X
+154.
+151.
+zł
+IX
+zł
+XII
+XI
+155.
+zł
+VI
+150.
+zł
+VIII
+zł
+V
+149.
+zł
+VII
+zł
+IV
+148.
+145.
+zł
+III
+147.
+144.
+zł
+II
+zł
+XII
+XI
+143.
+zł
+I
+zł
+X
+142.
+139.
+zł
+IX
+VI
+138.
+zł
+VIII
+zł
+V
+137.
+zł
+VII
+zł
+IV
+136.
+133.
+zł
+III
+zł
+XII
+132.
+zł
+II
+zł
+XI
+131.
+zł
+I
+127.
+zł
+X
+130.
+zł
+VI
+126.
+zł
+IX
+129.
+zł
+V
+125.
+zł
+VIII
+zł
+XII
+121.
+zł
+IV
+124.
+zł
+VII
+zł
+XI
+120.
+zł
+III
+VI
+115.
+zł
+119.
+zł
+123.
+XII
+V
+X
+118.
+II
+XI
+114.
+zł
+IX
+117.
+122.
+IV
+113.
+zł
+zł
+11. Wynagrodzenie z tytułu
+terminowego wpłacania
+podatku dochodowego za
+poszczególne miesiące,
+zgodnie z art. 28 Ordynacji
+podatkowej
+III
+VIII
+116.
+X
+112.
+zł
+VII
+VI
+zł
+IX
+111.
+I
+10. Pobrany podatek
+do przekazania do urzędu
+skarbowego za poszczególne
+miesiące roku podatkowego8)
+zł
+VIII
+zł
+V
+109.
+zł
+VII
+zł
+IV
+108.
+105.
+zł
+III
+107.
+104.
+zł
+II
+zł
+XII
+XI
+103.
+zł
+I
+zł
+X
+102.
+99.
+zł
+IX
+VI
+98.
+zł
+VIII
+zł
+V
+97.
+zł
+VII
+zł
+IV
+96.
+93.
+zł
+III
+95.
+92.
+zł
+II
+zł
+XII
+XI
+91.
+zł
+I
+zł
+X
+90.
+87.
+zł
+IX
+VI
+86.
+zł
+VIII
+zł
+V
+85.
+zł
+VII
+zł
+IV
+84.
+81.
+zł
+III
+83.
+80.
+zł
+II
+zł
+XII
+XI
+79.
+zł
+I
+zł
+X
+78.
+75.
+zł
+IX
+zł
+VI
+74.
+zł
+VIII
+zł
+V
+73.
+zł
+VII
+69.
+zł
+IV
+72.
+zł
+XII
+68.
+zł
+III
+71.
+zł
+XI
+67.
+zł
+II
+63.
+zł
+X
+66.
+VI
+62.
+zł
+IX
+65.
+V
+61.
+zł
+VIII
+I
+IV
+60.
+zł
+VII
+64.
+5. Suma pobranych zaliczek
+wykazanych w wierszach 1–4
+III
+59.
+156.
+zł
+157.
+zł
+D. POMNIEJSZENIE PODLEGAJĄCYCH PRZEKAZANIU NA RACHUNEK URZĘDU
+SKARBOWEGO ZALICZEK ZGODNIE Z ART. 26EB USTAWY LUB ART. 18DB USTAWY
+O PODATKU DOCHODOWYM OD OSÓB PRAWNYCH9)
+158. Podatnik będący płatnikiem podatku dochodowego od osób fizycznych pomniejszył podlegające przekazaniu na rachunek urzędu skarbowego
+zaliczki zgodnie z art. 26eb ustawy lub art. 18db ustawy o podatku dochodowym od osób prawnych (zaznaczyć właściwy kwadrat):
+❑ 1. tak
+PIT-4R
+(13)
+2/3
+❑ 2. nie
+zł
+POLTAX
+POLA JASNE WYPEŁNIA PŁATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIAĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+I
+Pomniejszenie podlegających
+przekazaniu na rachunek urzędu
+skarbowego zaliczek na podatek
+zgodnie z art. 26eb ustawy lub
+art. 18db ustawy o podatku
+dochodowym od osób prawnych
+za poszczególne miesiące
+II
+159.
+III
+160.
+zł
+gr
+zł
+VII
+zł
+zł
+gr
+zł
+zł
+zł
+zł
+gr
+169.
+gr
+zł
+zł
+gr
+zł
+gr
+zł
+gr
+zł
+gr
+XII
+XI
+168.
+gr
+164.
+gr
+X
+167.
+VI
+163.
+gr
+IX
+166.
+V
+162.
+gr
+VIII
+165.
+IV
+161.
+170.
+gr
+zł
+gr
+E. PODATEK DO WPŁATY DO URZĘDU SKARBOWEGO
+I
+Podatek do wpłaty do urzędu
+skarbowego za poszczególne
+miesiące
+II
+171.
+zł
+zł
+zł
+zł
+gr
+zł
+zł
+gr
+zł
+gr
+gr
+XII
+XI
+180.
+zł
+176.
+gr
+X
+179.
+VI
+175.
+gr
+IX
+178.
+V
+174.
+gr
+VIII
+177.
+IV
+173.
+gr
+VII
+Od kwot za poszczególne miesiące z
+wiersza 12 w części C należy
+odpowiednio odjąć kwoty z części D.
+III
+172.
+181.
+zł
+182.
+gr
+zł
+gr
+F. WYJAŚNIENIE DOTYCZĄCE WPŁAT
+F.1. WYJAŚNIENIE RÓŻNICY POMIĘDZY POBRANYM PODATKIEM A WPŁACONYM
+PODATKIEM, INNE NIŻ POMNIEJSZENIE ZALICZEK NA PODATEK WYKAZANE W CZĘŚCI D
+Należy wypełnić poz. 183.
+183. Wyjaśnienie różnicy pomiędzy kwotą pobranego podatku a kwotą wpłaconego podatku
+F.2. INFORMACJA O PRZESUNIĘCIU TERMINU PRZEKAZANIA ZALICZKI NA PODATEK
+(zaznaczyć właściwy(e) kwadrat(y) odpowiadające miesiącom roku podatkowego, za który(e) płatnik skorzystał zgodnie z obowiązującymi
+przepisami z przesunięcia terminu przekazania zaliczek na podatek (nie dotyczy indywidualnych decyzji organu podatkowego))
+184.
+190.
+❑I
+❑ VII
+185.
+191.
+❑ II
+❑ VIII
+186.
+❑ III
+❑ IX
+192.
+187.
+193.
+❑ IV
+❑X
+188.
+194.
+❑V
+❑ XI
+189.
+195.
+❑ VI
+❑ XII
+G. PODPIS PŁATNIKA LUB OSOBY WYZNACZONEJ DO OBLICZENIA I POBRANIA PODATKU /
+PEŁNOMOCNIKA PŁATNIKA
+196. Imię, nazwisko, podpis albo nadruk z imieniem, nazwiskiem oraz stanowiskiem służbowym
+Objaśnienia
+1)
+W przypadku przedsiębiorstwa w spadku należy podać identyfikator podatkowy NIP zmarłego przedsiębiorcy.
+2)
+Art. 35a ustawy został uchylony z dniem 26 października 2007 r. ustawą z dnia 24 sierpnia 2007 r. o zmianie ustawy o promocji zatrudnienia i instytucjach rynku pracy
+oraz o zmianie niektórych innych ustaw (Dz. U. poz. 1243). Uchylony przepis na mocy art. 7 ust. 7 powołanej ustawy ma zastosowanie do płatników do czasu
+obowiązywania umowy aktywizacyjnej zawartej przed dniem 26 października 2007 r.
+3)
+W przypadku przedsiębiorstwa w spadku za dzień zaprzestania działalności uważa się dzień wygaśnięcia zarządu sukcesyjnego albo wygaśnięcia uprawnienia do
+powołania zarządcy sukcesyjnego, jeżeli zarząd sukcesyjny nie został ustanowiony i dokonano zgłoszenia, o którym mowa w art. 12 ust. 1c ustawy z dnia 13
+października 1995 r. o zasadach ewidencji i identyfikacji podatników i płatników (Dz. U. z 2022 r. poz. 2500, z późn. zm.).
+4)
+Ilekroć w deklaracji jest mowa o urzędzie skarbowym, w tym urzędzie skarbowym, do którego adresowana jest deklaracja – oznacza to urząd skarbowy, przy pomocy
+którego właściwy dla płatnika naczelnik urzędu skarbowego wykonuje swoje zadania.
+5)
+Ilekroć w deklaracji jest mowa o Ordynacji podatkowej, oznacza to ustawę z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2022 r. poz. 2651, z późn. zm.).
+6)
+W przypadku zaznaczenia w poz. 7 kwadratu nr 2 korektę składa się wraz z uzasadnieniem przyczyn korekty.
+7)
+W przypadku przedsiębiorstwa w spadku należy podać dane identyfikacyjne zmarłego przedsiębiorcy z dodaniem oznaczenia „w spadku”.
+8)
+Od sumy kwot za poszczególne miesiące z wierszy 5, 7 i 8 należy odpowiednio odjąć sumę kwot z wierszy 6 i 9. Jeżeli różnica w danym miesiącu jest liczbą ujemną,
+należy wpisać 0.
+9)
+Ilekroć jest mowa o ustawie o podatku dochodowym od osób prawnych, oznacza to ustawę z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych
+(Dz. U. z 2022 r. poz. 2587 z późn. zm.).
+Kwoty podatku i wynagrodzenia przysługującego płatnikom z tytułu terminowego wpłacenia podatku dochodowego zaokrągla się zgodnie z art. 63 Ordynacji podatkowej.
+Pouczenia
+W przypadku niewpłacenia w obowiązujących terminach zaliczek na podatek do wpłaty lub wpłacenia ich w niepełnej wysokości niniejsza deklaracja stanowi podstawę do
+wystawienia tytułu wykonawczego, zgodnie z art. 3a § 1 pkt 1 ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2022 r. poz. 479,
+z późn. zm.).
+Za uchybienie obowiązkom płatnika grozi odpowiedzialność przewidziana w Kodeksie karnym skarbowym.
+PIT-4R
+(13)
+3/3

@@ -1,0 +1,70 @@
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+POLTAX
+2. Nr dokumentu
+1. Identyfikator podatkowy NIP podatnika
+3. Status
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+CIT/M
+INFORMACJA O WYSOKOŚCI MINIMALNEGO PODATKU DOCHODOWEGO
+za rok podatkowy
+4. Od (dzień - miesiąc - rok)
+5. Do (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+Załącznik do zeznań: CIT-8 i CIT-8AB.
+A. DANE PODATNIKA
+A.1. DANE IDENTYFIKACYJNE
+6. Nazwa pełna
+A.2. DANE DODATKOWE
+7. Podatnik w roku podatkowym (zaznaczyć właściwy kwadrat):
+❑ 1. poniósł stratę, o której mowa w art. 24ca ust. 1 pkt 1 ustawy ❑ 2. osiągnął udział dochodów w przychodach, o którym mowa w art. 24ca ust. 1 pkt 2 ustawy
+1)
+1)
+B. PODSTAWA OPODATKOWANIA
+8. Podstawa opodatkowania, o której mowa w art. 24ca ustawy, w tym (zaznaczyć właściwy kwadrat):
+❑ 1. kwota, o której mowa w art. 24ca ust. 3 pkt 1 ustawy
+❑ 2. koszty finansowania dłużnego, o których mowa w art. 24ca ust. 3 pkt 2 ustawy
+❑ 3. koszty, o których mowa w art. 24ca ust. 3 pkt 4 ustawy
+❑ 4. kwota, o której mowa w art. 24ca ust. 3a ustawy (podstawa opodatkowania obliczana w sposób uproszczony)
+9.
+2)
+zł,
+gr
+zł,
+gr
+C. POMNIEJSZENIA PODSTAWY OPODATKOWANIA
+10. Pomniejszenia podstawy opodatkowania, o których mowa w art. 24ca ust. 10 ustawy, w tym (zaznaczyć właściwy kwadrat):
+❑ 1. wartość odliczeń, o których mowa w art. 24ca ust. 10 pkt 1 ustawy
+❑ 2. wartość przychodów, o których mowa w art. 24ca ust. 10 pkt 2 ustawy
+❑ 3. wartość przychodów, o których mowa w art. 24ca ust. 10 pkt 3 ustawy
+11.
+D. OBLICZENIE MINIMALNEGO PODATKU DOCHODOWEGO (podaje się po zaokrągleniu do pełnych złotych)
+Należny minimalny podatek dochodowy na podstawie art. 24ca ustawy
+12.
+Należny podatek dochodowy na podstawie art. 19 ustawy
+13.
+Należny minimalny podatek dochodowy na podstawie art. 24ca ust. 12 ustawy
+14.
+Od kwoty z poz. 12 należy odjąć kwotę z poz. 13. Jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+Doliczenia do podatku
+15.
+Odliczenia od podatku
+16.
+Podatek obliczony zgodnie z art. 24ca ustawy po uwzględnieniu doliczeń i odliczeń
+17.
+zł
+zł
+zł
+zł
+zł
+Kwotę wpisać odpowiednio do właściwej pozycji w CIT-8 lub CIT-8AB.
+zł
+Objaśnienia
+1)
+2)
+Informacja po uwzględnieniu art. 24ca ust. 2 ustawy.
+Informacja po uwzględnieniu art. 24ca ust. 9 ustawy.
+CIT/M
+(2)
+1/1

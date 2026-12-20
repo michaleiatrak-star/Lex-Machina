@@ -1,0 +1,171 @@
+UII
+Wniosek o weryfikację danych
+udostępnionych instytucji uprawnionej do ich pozyskania
+Instrukcja wypełniania
+Wypełnij ten wniosek, jeśli otrzymałeś dane z ZUS w ramach usługi wymiany danych dla instytucji publicznych
+i wymagają one wyjaśnienia. Jeśli masz wydruk danych, które otrzymałeś, dołącz go do wniosku.
+Przeznaczenie danych: realizacja zadań z obszaru zabezpieczenia społecznego, rynku pracy, PFRON oraz innych
+instytucji publicznych.
+Dane instytucji uprawnionej
+NIP
+REGON
+Nazwa skrócona
+Ulica
+Numer domu
+
+Numer lokalu
+
+Kod pocztowy
+
+Miejscowość
+
+Numer telefonu
+To pole nie jest obowiązkowe. Jeśli je wypełnisz to ułatwisz nam kontakt w sprawie
+
+Adres e-mail
+To pole nie jest obowiązkowe. Jeśli je wypełnisz to ułatwisz nam kontakt w sprawie
+
+Dane podmiotu, z którego konta były udostępnione informacje
+NIP
+REGON
+PESEL
+Nazwa
+Imię i nazwisko
+Rodzaj, seria i numer dokumentu
+potwierdzającego tożsamość
+
+Zaznacz, jakiego obszaru dotyczy reklamowany zakres
+Świadczeniobiorca – zasiłki
+
+Ubezpieczony
+
+Świadczeniobiorca – emerytury i renty
+
+Płatnik składek
+
+Zakład Ubezpieczeń Społecznych w internecie – www.zus.pl
+
+Strona 1 z 2
+
+UII
+Usługa, której dotyczy wniosek
+Dotyczy
+informacji:
+Podaj symbol usługi, w ramach której pozyskano dane, np. U1, Z1.
+
+Data otrzymania odpowiedzi w ramach usługi
+dd
+
+/
+
+mm
+
+/
+
+rrrr
+
+Informacje pozyskane w ramach usługi, które wymagają wyjaśnienia
+data powstania obowiązku ubezpieczeń społecznych
+
+data zgłoszenia do ubezpieczeń społecznych lub do
+ubezpieczenia zdrowotnego
+
+rodzaje ubezpieczeń oraz określenie, czy są
+dobrowolne, czy obowiązkowe
+
+data wyrejestrowania z ubezpieczeń społecznych lub
+z ubezpieczenia zdrowotnego
+
+kod i nazwa tytułu ubezpieczenia
+
+wymiar czasu pracy
+
+informacja o podstawie wymiaru składek na
+ubezpieczenia społeczne
+
+wysokość składki na ubezpieczenie zdrowotne
+
+informacja o przekroczeniu rocznej podstawy wymiaru
+składek na ubezpieczenia emerytalne i rentowe
+
+informacje o przerwach w opłacaniu składek
+
+obywatelstwo
+
+imię i nazwisko oraz data uzyskania lub utraty uprawnień
+do ubezpieczenia zdrowotnego przez członka rodziny
+
+rodzaj i symbol świadczenia
+
+okres świadczenia
+
+wysokość świadczenia
+
+data wydania decyzji przyznającej świadczenie
+
+data, od której przysługuje świadczenie
+
+data ustania prawa do świadczenia
+
+inne informacje
+
+Okres, którego dotyczą
+udostępnione dane:
+
+od
+
+do
+dd
+
+/
+
+mm
+
+/
+
+rrrr
+
+dd
+
+/
+
+mm
+
+/
+
+rrrr
+
+Załączniki
+Załączam wydruk danych uzyskanych w ramach usługi
+
+TAK
+
+NIE
+
+Sposób odbioru odpowiedzi
+w placówce ZUS (osobiście lub przez osobę upoważnioną)
+
+pocztą na adres wskazany we wniosku
+
+Data
+dd
+
+/
+
+mm
+
+/
+
+rrrr
+
+Podpis/ pieczątka funkcyjna
+
+Informacje, o których mowa w art. 13 ust. 1 i 2 Rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r.
+w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz
+uchylenia dyrektywy 95/46/WE (RODO), są dostępne w centrali lub terenowych jednostkach organizacyjnych ZUS oraz na stronie internetowej
+ZUS pod adresem: https://bip.zus.pl/rodo
+Skład: Poligrafia ZUS/W-wa; zam. nr 4039/22
+
+Zakład Ubezpieczeń Społecznych w internecie – www.zus.pl
+
+Strona 2 z 2

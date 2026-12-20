@@ -1,0 +1,174 @@
+URU
+REKLAMACJA DO INFORMACJI O STANIE KONTA OSOBY UBEZPIECZONEJ
+Za rok
+
+Znak informacji o stanie konta
+
+Instrukcja wypełniania
+1. Wypełnij WIELKIMI LITERAMI
+2. Pola wyboru zaznacz znakiem X
+3. Wypełnij kolorem czarnym lub niebieskim (nie ołówkiem)
+4. Podaj adres do korespondencji w tej sprawie
+Dane wnioskodawcy
+PESEL
+Rodzaj, seria i numer dokumentu
+potwierdzającego tożsamość
+
+Jeśli nie masz numeru PESEL, podaj serię i numer innego dokumentu
+
+Data urodzenia
+dd
+
+/
+
+mm
+
+/
+
+rrrr
+
+Imię
+Nazwisko
+Ulica
+Numer domu
+
+Numer lokalu
+
+Kod pocztowy
+
+Miejscowość
+
+Nazwa państwa
+Podaj, jeśli Twój adres jest inny niż polski
+
+Numer telefonu
+Podaj numer telefonu – to ułatwi nam kontakt w Twojej sprawie
+
+Przyczyny reklamacji
+1. Brak informacji
+
+2. Otrzymałem więcej
+niż jedną informację
+
+3. Nieprawidłowe dane
+
+4. Nieprawidłowe dane
+adresowe
+
+5. Brak składki
+(w wysokości
+nominalnej)
+
+6. Nieprawidłowa
+wysokość składki
+(w wysokości
+nominalnej)
+
+7. Brak kwoty składek
+należnych na OFE
+
+8. Nieprawidłowa
+wysokość składek
+należnych na OFE
+
+9. Brak kwoty składek
+odprowadzonych
+do OFE
+
+10. Nieprawidłowa
+wysokość składek
+odprowadzonych
+do OFE
+
+11. Brak kwoty
+zwaloryzowanych
+składek
+
+12. Nieprawidłowa
+wysokość
+zwaloryzowanych
+składek
+
+13. Brak kwoty zwaloryzowanego kapitału początkowego
+
+14. Nieprawidłowa wysokość zwaloryzowanego kapitału
+początkowego
+
+15. Inne (podaj jakie):
+
+Zakład Ubezpieczeń Społecznych w internecie – www.zus.pl
+
+Strona 1 z 2
+
+URU
+Numer pola (podaj wskazany numer pola z bloku PRZYCZYNY REKLAMACJI):
+Okres zatrudnienia od
+
+do
+dd
+
+/
+
+mm
+
+/
+
+rrrr
+
+dd
+
+/
+
+mm
+
+/
+
+rrrr
+
+Dane płatnika składek (np. pracodawcy)
+NIP
+REGON
+PESEL
+Nazwa skrócona
+Imię i nazwisko
+
+Reklamacja informacji o stanie konta za inne lata
+Jeśli reklamujesz informacje o stanie konta jeszcze za inne lata, tutaj możesz wpisać ich znak
+
+Znak informacji o stanie konta
+Znak informacji o stanie konta
+
+Dodatkowe wyjaśnienia
+
+Załączniki
+Załączam
+
+dokumentów
+
+Sposób odbioru odpowiedzi
+w placówce ZUS (osobiście lub przez osobę upoważnioną)
+pocztą na adres wskazany w tej reklamacji
+na moim koncie na Platformie Usług Elektronicznych (PUE ZUS)
+
+Data
+dd
+
+/
+
+mm
+
+/
+
+rrrr
+
+Czytelny podpis
+
+Informacje, o których mowa w art. 13 ust. 1 i 2 Rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r.
+w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych
+oraz uchylenia dyrektywy 95/46/WE (RODO), są dostępne w centrali lub terenowych jednostkach organizacyjnych ZUS oraz na stronie
+internetowej ZUS pod adresem: http://bip.zus.pl/rodo/rodo-klauzule-informacyjne
+Skład: Poligrafia ZUS/W-wa; zam. nr 3080/18
+
+Zakład Ubezpieczeń Społecznych w internecie – www.zus.pl
+
+Strona 2 z 2

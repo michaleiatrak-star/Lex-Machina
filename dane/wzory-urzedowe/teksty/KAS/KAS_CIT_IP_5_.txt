@@ -1,0 +1,241 @@
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+POLTAX
+1. Identyfikator podatkowy NIP podatnika
+2. Nr dokumentu
+3. Status
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+CIT/IP
+INFORMACJA O WYSOKOŚCI DOCHODU (STRATY) Z KWALIFIKOWANYCH PRAW
+WŁASNOŚCI INTELEKTUALNEJ ORAZ PODATKU DOCHODOWEGO OD OSÓB
+PRAWNYCH
+za rok podatkowy
+4. Od (dzień - miesiąc - rok)
+5. Do (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+6. Nr załącznika1)
+└────┴────┘
+Załącznik do zeznań: CIT-8 i CIT-8AB. Wypełniają podatnicy, do których ma zastosowanie art. 24d ustawy.
+Podatnicy wypełniają załącznik CIT/IP po uprzednim obliczeniu dochodu (straty) dla każdego kwalifikowanego prawa własności intelektualnej.
+A. DANE IDENTYFIKACYJNE PODATNIKA
+7. Nazwa pełna
+B. DANE DOTYCZĄCE KWALIFIKOWANYCH PRAW WŁASNOŚCI INTELEKTUALNEJ, W TYM
+EKSPEKTATYW ICH UZYSKANIA, ZWANYCH DALEJ „KWALIFIKOWANYMI PRAWAMI”
+Patent2)
+8. Liczba
+Prawo ochronne na wzór użytkowy2)
+9. Liczba
+Prawo z rejestracji wzoru przemysłowego2)
+10. Liczba
+Prawo z rejestracji topografii układu scalonego2)
+11. Liczba
+Dodatkowe prawo ochronne dla patentu na produkt leczniczy lub produkt ochronny roślin2)
+12. Liczba
+Prawo z rejestracji produktu leczniczego i produktu leczniczego weterynaryjnego dopuszczonych do obrotu 2)
+13. Liczba
+Wyłączne prawo, o którym mowa w ustawie z dnia 26 czerwca 2003 r. o ochronie prawnej odmian roślin
+(Dz. U. z 2021 r. poz. 213)2)
+14. Liczba
+Autorskie prawo do programu komputerowego2)
+15. Liczba
+Ekspektatywa3)
+16. Liczba
+C. DANE DOTYCZĄCE ŁĄCZNYCH PRZYCHODÓW, KOSZTÓW UZYSKANIA PRZYCHODÓW
+I DOCHODÓW Z KWALIFIKOWANYCH PRAW
+17. Kwalifikowany dochód z kwalifikowanego prawa obliczany jest dla tego samego rodzaju produktu lub usługi lub dla tej samej grupy produktów
+lub usług4)
+❑1. tak
+Przychody z kwalifikowanych praw
+18.
+Koszty uzyskania przychodów związane z kwalifikowanymi prawami
+19.
+Dochody z kwalifikowanych praw5)
+20.
+Odliczenie zmniejszające dochód z kwalifikowanego prawa z tytułu kosztów uzyskania przychodu poniesionych na
+działalność badawczo-rozwojową, które doprowadziły do wytworzenia, rozwinięcia lub ulepszenia przez podatnika
+tego prawa
+Kwalifikowany dochód (dochody) z kwalifikowanych praw obliczony (obliczone) zgodnie z art. 24d ust. 4 ustawy
+21.
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+22.
+W poz. 22 należy wykazać sumę kwalifikowanych dochodów z kwalifikowanych praw zgodnie z art. 24d ust. 3 ustawy.
+Dochód z kwalifikowanych praw niepodlegający opodatkowaniu stawką 5%, o której mowa w art. 24d ust. 1 ustawy6)
+zł,
+23.
+Kwotę z poz. 23 należy przenieść do odpowiednich pozycji zeznania CIT-8 albo CIT-8AB.
+D. PODSTAWA OPODATKOWANIA / STRATA
+Podstawa opodatkowania
+24.
+Strata (straty) z kwalifikowanych praw poniesiona(-e) w bieżącym roku podatkowym
+25.
+CIT/IP(5) 1/3
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+POLTAX
+E. ZMNIEJSZENIA I ZWIĘKSZENIA PODSTAWY OPODATKOWANIA (STRATY) O WARTOŚĆ
+WIERZYTELNOŚCI I ZOBOWIĄZAŃ WYNIKAJĄCYCH Z TRANSAKCJI HANDLOWYCH7)
+E.1. ZMNIEJSZENIA PODSTAWY OPODATKOWANIA/ZWIĘKSZENIA STRATY
+(jeżeli do dnia złożenia zeznania podatkowego wierzytelność nie została uregulowana lub zbyta)
+Wartość wierzytelności zmniejszających podstawę opodatkowania, o których mowa w art. 18f ust. 1 pkt 1 ustawy
+Należy wpisać kwotę wierzytelności w części przypadającej na zmniejszenie podstawy opodatkowania. Poz. 26 wypełnia się,
+jeżeli kwota z poz. 24 jest większa od 0. Kwota zmniejszenia nie może przekroczyć kwoty z poz. 24.
+Wartość nieodliczonych w poprzednich latach wierzytelności zmniejszających podstawę opodatkowania, o których
+mowa w art. 18f ust. 3 ustawy
+W poz. 27 wpisuje się kwotę nierozliczonych wierzytelności zmniejszających podstawę opodatkowania, do odliczenia w roku
+bieżącym. Kwota odliczenia nie może być wyższa od kwoty z poz. 24 pomniejszonej o kwotę z poz. 26.
+Wartość wierzytelności zwiększających stratę, o których mowa w art. 18f ust. 2 pkt 1 ustawy
+Należy wpisać kwotę wierzytelności w części przypadającej na zwiększenie straty ze źródła przychodów.
+Poz. 28 wypełnia się, jeżeli kwota z poz. 25 jest większa od 0.
+26.
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+27.
+28.
+E.2. ZWIĘKSZENIA PODSTAWY OPODATKOWANIA/ZMNIEJSZENIA STRATY
+(jeżeli do dnia złożenia zeznania podatkowego zobowiązanie nie zostało uregulowane)
+Wartość zobowiązań zwiększających podstawę opodatkowania, o których mowa w art. 18f ust. 1 pkt 2 ustawy
+Należy wpisać kwotę zobowiązań w części przypadającej na zwiększenie podstawy opodatkowania. Poz. 29 wypełnia się,
+jeżeli kwota z poz. 25 jest równa 0 lub poz. 24 jest większa lub równa 0.
+Wartość zobowiązań zmniejszających stratę, o których mowa w art. 18f ust. 2 pkt 2 ustawy
+Należy wpisać kwotę zobowiązań w części przypadającej na zmniejszenie straty ze źródła przychodów.
+Poz. 30 wypełnia się, jeżeli kwota z poz. 25 jest większa od 0.
+29.
+30.
+E.3. POZOSTAŁE ZWIĘKSZENIA I ZMNIEJSZENIA PODSTAWY OPODATKOWANIA (STRATY)
+(jeżeli po roku podatkowym, za który dokonano zwiększeń lub zmniejszeń, zobowiązanie zostało uregulowane, a wierzytelność uregulowana
+lub zbyta)
+Wartość wierzytelności zwiększających podstawę opodatkowania, o których mowa w art. 18f ust. 7 ustawy
+Należy wpisać kwotę wierzytelności w części przypadającej na zwiększenie podstawy opodatkowania. Poz. 31 wypełnia się,
+jeżeli kwota z poz. 25 jest równa 0 lub poz. 24 jest większa lub równa 0.
+Wartość wierzytelności zmniejszających stratę, o których mowa w art. 18f ust. 7 ustawy
+Należy wpisać kwotę wierzytelności w części przypadającej na zmniejszenie straty ze źródła przychodów.
+Poz. 32 wypełnia się, jeżeli kwota z poz. 25 jest większa od 0.
+Wartość zobowiązań zmniejszających podstawę opodatkowania, o których mowa w art. 18f ust. 8 ustawy
+Należy wpisać kwotę zobowiązań w części przypadającej na zmniejszenie podstawy opodatkowania. Kwota zmniejszenia nie
+może przekroczyć kwoty z poz. 24 pomniejszonej o sumę kwot z poz. 26 i 27.
+Wartość nieodliczonych w poprzednich latach zobowiązań zmniejszających podstawę opodatkowania, o których
+mowa w art. 18f ust. 8 ustawy
+W poz. 34 wpisuje się kwotę uregulowanych zobowiązań zmniejszających podstawę opodatkowania do odliczenia w roku
+bieżącym. Kwota zmniejszenia nie może przekroczyć kwoty z poz. 24 pomniejszonej o sumę kwot z poz. 26, 27 i 33.
+Wartość zobowiązań zwiększających stratę, o których mowa w art. 18f ust. 8 ustawy
+Należy wpisać kwotę zobowiązań w części przypadającej na zwiększenie straty ze źródła przychodów.
+Poz. 35 wypełnia się, jeżeli kwota z poz. 25 jest większa od 0.
+31.
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+32.
+33.
+34.
+35.
+F. OBLICZENIE PODATKU
+Podstawa opodatkowania po uwzględnieniu kwot z części E (podaje się po zaokrągleniu do pełnych złotych)
+36.
+Kwotę z poz. 24 należy pomniejszyć o sumę kwot z poz. 26, 27, 33 i 34 i powiększyć o sumę kwot z poz. 29 i 31. Jeżeli kwoty
+w poz. 24 i 25 są równe 0, należy wpisać sumę kwot z poz. 29 i 31. Jeżeli kwota z poz. 24 jest równa 0, a kwota z poz. 25 jest
+większa od 0, to sumę kwot z poz. 30 i 32 należy pomniejszyć o sumę kwot z poz. 25, 28 i 35. Jeżeli różnica jest liczbą ujemną,
+należy wpisać 0.
+Strata po uwzględnieniu kwot z części E
+37.
+Kwotę z poz. 25 należy powiększyć o sumę kwot z poz. 28 i 35 oraz pomniejszyć o sumę kwot z poz. 30 i 32. Jeżeli różnica
+jest liczbą ujemną, należy wpisać 0.
+Podatek obliczony zgodnie z art. 24d ust. 1 ustawy według stawki 5% (podaje się po zaokrągleniu do pełnych złotych)
+38.
+Należy obliczyć podatek od kwoty z poz. 36.
+Doliczenia do podatku
+39.
+Odliczenia od podatku
+40.
+zł
+zł,
+gr
+zł
+zł
+zł
+Podatek obliczony zgodnie z art. 24d ust. 1 ustawy po uwzględnieniu doliczeń i odliczeń (podaje się po zaokrągleniu 41.
+do pełnych złotych)
+Do kwoty z poz. 38 należy dodać kwotę z poz. 39, a następnie odjąć kwotę z poz. 40.
+Kwotę z poz. 41 należy przenieść do odpowiedniej pozycji zeznania CIT-8 albo CIT-8AB.
+zł
+G. DANE DOTYCZĄCE ZEZWOLENIA LUB DECYZJI O WSPARCIU8)
+G.1. RODZAJ KWALIFIKOWANEGO PRAWA (1)
+zł
+42. Numer zezwolenia lub decyzji o wsparciu
+43. Data wydania zezwolenia lub decyzji o wsparciu
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+Dochód z kwalifikowanych praw podlegający zwolnieniu z podatku
+44.
+zł,
+G.2. RODZAJ KWALIFIKOWANEGO PRAWA (2)
+42. Numer zezwolenia lub decyzji o wsparciu
+CIT/IP
+(5)
+2/3
+gr
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+POLTAX
+43. Data wydania zezwolenia lub decyzji o wsparciu
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+Dochód z kwalifikowanych praw podlegający zwolnieniu z podatku
+44.
+zł,
+gr
+Objaśnienia
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+8)
+Należy podać kolejny numer załącznika CIT/IP. Jeżeli podatnik składa więcej niż jeden załącznik CIT/IP, części B, C, D, E i F wypełnia w pierwszym załączniku.
+Rodzaj kwalifikowanego prawa własności intelektualnej podlegającego ochronie prawnej na podstawie przepisów odrębnych ustaw lub ratyfikowanych umów
+międzynarodowych, których stroną jest Rzeczpospolita Polska, oraz innych umów międzynarodowych, których stroną jest Unia Europejska, których przedmiot ochrony
+został wytworzony, rozwinięty lub ulepszony przez podatnika w ramach prowadzonej przez niego działalności badawczo–rozwojowej (art. 24d ust. 2 ustawy).
+Należy wskazać ekspektatywy według stanu na ostatni dzień roku podatkowego, za który jest składane zeznanie.
+Wypełnia podatnik, który oblicza dochody zgodnie z art. 24d ust. 9 ustawy.
+W poz. 20 należy wykazać również straty z kwalifikowanych praw poniesione w latach ubiegłych, których wysokość obniża dochód osiągnięty w najbliższych kolejno po
+sobie następujących pięciu latach podatkowych, z tego samego kwalifikowanego prawa, tego samego rodzaju produktu lub usługi lub tej samej grupy produktów lub
+usług, w których zostało wykorzystane kwalifikowane prawo.
+W przypadku gdy wskaźnik, o którym mowa w art. 24d ust. 4 ustawy, jest niższy niż wartość 1, część dochodu z kwalifikowanych praw nie podlega opodatkowaniu stawką 5%.
+Wypełnia podatnik, który na podstawie art. 18f ustawy rozlicza wierzytelności lub zobowiązania wynikające z art. 4 pkt 1a ustawy z dnia 8 marca 2013 r.
+o przeciwdziałaniu nadmiernym opóźnieniom w transakcjach handlowych. Wierzytelności lub zobowiązania podatnik wykazuje w załączniku CIT/IP, będącym załącznikiem
+odpowiednio do zeznań CIT-8 i CIT-8AB, składanych za rok podatkowy, w którym upłynęło 90 dni od dnia upływu terminu zapłaty określonego na fakturze (rachunku) lub
+w umowie, jeżeli do dnia złożenia zeznania wierzytelność/zobowiązanie nie zostały uregulowane lub wierzytelność nie została zbyta. W przypadku gdy wierzytelność lub
+zobowiązanie są rozliczane na zasadach ogólnych oraz na zasadach art. 24d ustawy, podatnik dokonuje zmniejszenia lub zwiększenia podstawy opodatkowania lub straty
+w takiej proporcji, w jakiej wierzytelność lub zobowiązanie rozliczane na zasadach art. 24d ustawy przypada na wierzytelność lub zobowiązanie rozliczane na zasadach
+ogólnych. Podatnik będący wspólnikiem spółki niebędącej osobą prawną wpisuje wartość wierzytelności/zobowiązań stosownie do swojego udziału.
+Wypełnia podatnik, o którym mowa w art. 17 ust. 1 pkt 34 i 34a ustawy.
+CIT/IP(5) 3/3

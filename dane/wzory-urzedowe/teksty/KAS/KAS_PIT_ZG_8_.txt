@@ -1,0 +1,140 @@
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+POLTAX
+1. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić) podatnika
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+PIT/ZG
+INFORMACJA O WYSOKOŚCI DOCHODÓW / PRZYCHODÓW Z ZAGRANICY I ZAPŁACONYM
+PODATKU
+za rok podatkowy
+2. Rok
+└────┴────┴────┴────┘
+Załącznik do zeznań: PIT-36, PIT-36S, PIT-36L, PIT-36LS, PIT-38 i PIT-39.
+Załącznik składa się odrębnie dla każdego zeznania.
+Wypełniają podatnicy, którzy uzyskali dochody/przychody opodatkowane zgodnie z art. 27 ust. 8, 9, 9a, art. 30b ust. 5a, 5b, 5e, 5f, art. 30c ust. 4, 5
+lub art. 30e ust. 8 i 9 ustawy. Załącznik PIT/ZG składa się odrębnie dla każdego państwa uzyskania dochodu/przychodu. Małżonkowie,
+bez względu na sposób rozliczenia rocznego (indywidualnie czy wspólnie z małżonkiem), składają odrębny załącznik PIT/ZG.
+A. DANE IDENTYFIKACYJNE PODATNIKA
+4. Pierwsze imię
+3. Nazwisko
+5. Data urodzenia (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+B. DODATKOWE INFORMACJE
+6. Państwo uzyskania dochodu / przychodu
+7. Kod kraju
+└────┴────┘
+C. DOCHODY / PRZYCHODY Z ZAGRANICY I ZAPŁACONY PODATEK (po przeliczeniu na złote)
+C.1. DOCHODY / PRZYCHODY I PODATEK ROZLICZANE W ZEZNANIU PODATKOWYM PIT-36 I PIT-36S
+Źródła przychodów
+Przychód z art. 27
+ust. 8 ustawy
+a
+b
+zł,
+Dochód z art. 27
+ust. 8 ustawy
+zł,
+gr
+Dochód z art. 27
+ust. 9 i 9a
+ustawy
+zł,
+gr
+c
+1. Stosunek służbowy, stosunek pracy, praca
+nakładcza, spółdzielczy stosunek pracy
+8.
+11.
+,
+5. Inne źródła, niewymienione w wierszach od 1 do 4
+(w tym emerytury – renty, stypendia z zagranicy)
+21.
+6. RAZEM
+24.
+Suma kwot z wierszy od 1 do 5.
+10.
+,
+13.
+,
+15.
+e
+9.
+12.
+3. Działalność wykonywana osobiście, o której
+mowa w art. 13 ustawy (w tym umowy o dzieło
+i zlecenia)
+4. Prawa autorskie i inne prawa, o których mowa
+w art. 18 ustawy
+zł,
+gr
+d
+,
+2. Pozarolnicza działalność gospodarcza
+Podatek zapłacony
+za granicą od
+dochodów
+z kol. d1)
+,
+16.
+,
+18.
+,
+14.
+,
+17.
+,
+19.
+,
+,
+20.
+,
+22.
+,
+,
+23.
+,
+25.
+,
+,
+26.
+,
+,
+C.2. DOCHODY I PODATEK ROZLICZANE W ZEZNANIU PODATKOWYM PIT-36L I PIT-36LS
+Dochód, o którym mowa w art. 30c ust. 4 i 5 ustawy
+27.
+Podatek zapłacony za granicą1)
+28.
+,
+,
+C.3. DOCHODY I PODATEK ROZLICZANE W ZEZNANIU PODATKOWYM PIT-38
+Dochód, o którym mowa w art. 30b ust. 5a i 5b ustawy
+29.
+Podatek zapłacony za granicą od dochodów z poz. 291)
+30.
+Dochód, o którym mowa w art. 30b ust.5e i 5f ustawy
+31.
+Podatek zapłacony za granicą od dochodów z poz. 311)
+32.
+,
+,
+,
+,
+PIT/ZG
+(8)
+1/2
+gr
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+POLTAX
+C.4. DOCHODY I PODATEK ROZLICZANE W ZEZNANIU PODATKOWYM PIT-39
+Dochód, o którym mowa w art. 30e ust. 8 i 9 ustawy
+33.
+Podatek zapłacony za granicą1)
+34.
+,
+,
+Objaśnienie
+1) Podatek zapłacony za granicą, bez uwzględnienia limitu, o którym mowa w art. 27 ust. 9 i 9a, art. 30b ust. 5a, 5b, 5e i 5f, art. 30c ust. 4 i 5 lub art. 30e ust. 8 i 9 ustawy.
+PIT/ZG
+(8)
+2/2

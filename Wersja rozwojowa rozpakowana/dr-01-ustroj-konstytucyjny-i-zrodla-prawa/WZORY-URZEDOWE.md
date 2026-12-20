@@ -2,7 +2,7 @@
 
 <!-- wzory:start -->
 
-## Wzory urzędowe — DR-01 (18 z Dz.U., 0 z urzędów)
+## Wzory urzędowe — DR-01 (18 z Dz.U., 2 z urzędów)
 
 Generowane przez `audyt-systemu-v4/scripts/wzory_urzedowe.py indeksy` z rejestrów `JUR:wzory-urzedowe` (stan 2026-12-19). Przed użyciem wzoru sprawdź aktualność: `isap_lookup` aktu (status, zmiany po t.j.) albo `wzory_urzedowe.py sprawdz --online`; wzór zmieniony lub uchylony = ostrzeżenie w odpowiedzi, nie blokada.
 
@@ -26,5 +26,11 @@ Generowane przez `audyt-systemu-v4/scripts/wzory_urzedowe.py indeksy` z rejestr�
 | w sprawie szczegółowego trybu nadawania Krzyża Armii Krajowej i Krzyża Batalionów Chłopskich oraz w sprawie wzoru i szczegółowego trybu nadawania Krzyża Narodowego Czynu Zbrojnego | Dz.U. 1992 poz. 454 | inny | `DU:1992/454` |
 | w sprawie szczegółowego trybu postępowania w sprawach o nadanie orderów i odznaczeń oraz wzorów odpowiednich dokumentów | Dz.U. 2004 poz. 2743; zm. po t.j.: 2007/1076, 2010/198, 2011/152, 2011/1102, 2014/64, 2016/584, 2018/279 | inny | `DU:2004/2743` |
 | w sprawie określenia wzoru karty zgłoszenia kandydata na wolne stanowisko sędziego Sądu Najwyższego | Dz.U. 2018 poz. 659 | organu | `DU:2018/659` |
+
+Formularze urzędów: pełna lista (symbol, tytuł, id w rejestrze) w `JUR:wzory-urzedowe`, plik i nagłówek z tabeli.
+
+| Urząd | Kategoria | Formularzy | Gdzie |
+|---|---|---|---|
+| MS | zawiadomienia o pozbawieniu praw wyborczych | 2 | `indeks-MS.md` → „## zawiadomienia o pozbawieniu praw wyborczych” |
 
 <!-- wzory:koniec -->

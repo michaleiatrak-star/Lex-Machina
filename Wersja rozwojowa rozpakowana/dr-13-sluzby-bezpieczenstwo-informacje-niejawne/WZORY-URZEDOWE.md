@@ -2,7 +2,7 @@
 
 <!-- wzory:start -->
 
-## Wzory urzędowe — DR-13 (79 z Dz.U., 0 z urzędów)
+## Wzory urzędowe — DR-13 (79 z Dz.U., 3 z urzędów)
 
 Generowane przez `audyt-systemu-v4/scripts/wzory_urzedowe.py indeksy` z rejestrów `JUR:wzory-urzedowe` (stan 2026-12-19). Przed użyciem wzoru sprawdź aktualność: `isap_lookup` aktu (status, zmiany po t.j.) albo `wzory_urzedowe.py sprawdz --online`; wzór zmieniony lub uchylony = ostrzeżenie w odpowiedzi, nie blokada.
 
@@ -87,5 +87,11 @@ Generowane przez `audyt-systemu-v4/scripts/wzory_urzedowe.py indeksy` z rejestr�
 | w sprawie wzorów kwestionariusza bezpieczeństwa przemysłowego, świadectwa bezpieczeństwa przemysłowego, decyzji o odmowie wydania świadectwa bezpieczeństwa przemysłowego oraz decyzji o cofnięciu świadectwa bezpieczeństwa | Dz.U. 2019 poz. 1103 | organu | `DU:2019/1103` |
 | w sprawie pouczeń o prawach przysługujących osobie kontrolowanej lub ujętej przez funkcjonariuszy Służby Ochrony Państwa oraz wzorów protokołów | Dz.U. 2019 poz. 2210 | organu | `DU:2019/2210` |
 | w sprawie realizacji działań funkcjonariuszy Służby Więziennej oraz wzoru protokołu z kontroli osobistej, kontroli pobieżnej oraz ze sprawdzania pojazdów lub ich ładunku | Dz.U. 2023 poz. 1522; zm. po t.j.: 2026/72 | organu | `DU:2023/1522` |
+
+Formularze urzędów: pełna lista (symbol, tytuł, id w rejestrze) w `JUR:wzory-urzedowe`, plik i nagłówek z tabeli.
+
+| Urząd | Kategoria | Formularzy | Gdzie |
+|---|---|---|---|
+| BIZNES | Towary strategiczne | 3 | `indeks-BIZNES.md` → „## Towary strategiczne” |
 
 <!-- wzory:koniec -->

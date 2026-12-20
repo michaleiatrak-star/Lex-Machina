@@ -1,0 +1,47 @@
+PŁATNIK WYPEŁNIA POLA W WYZNACZONYCH KRATKACH KOMPUTEROWO, NA MASZYNIE LUB RĘCZNIE
+DUŻYMI DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+02. Nalepka ”R”
+
+01. Numer NIP (wpisać bez kresek)
+03. Numer PESEL 1)
+
+02. Numer REGON
+
+04. Rodzaj dokumentu:
+jeśli dowód osobisty, wpisać 1,
+jeśli paszport - 2
+
+09. Symbol państwa - zagraniczny kod pocztowy (wypełnić w przypadku, gdy
+adres jest inny niż polski)
+_
+
+09. Symbol państwa - zagraniczny kod pocztowy (wypełnić w przypadku, gdy
+adres jest inny niż polski)
+_
+
+09. Symbol państwa - zagraniczny kod pocztowy (wypełnić w przypadku, gdy
+adres jest inny niż polski)
+_
+
+PŁATNIK WYPEŁNIA POLA W WYZNACZONYCH KRATKACH KOMPUTEROWO, NA MASZYNIE LUB RĘCZNIE
+DUŻYMI DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+
+09. Symbol państwa - zagraniczny kod pocztowy (wypełnić w przypadku gdy
+adres jest inny niż polski)
+_
+
+09. Symbol państwa - zagraniczny kod pocztowy (wypełnić w przypadku, gdy
+adres jest inny niż polski)
+_
+
+09. Symbol państwa - zagraniczny kod pocztowy (wypełnić w przypadku, gdy
+adres jest inny niż polski)
+_
+
+Oświadczam, że dane zawarte w formularzu
+są zgodne ze stanem prawnym i faktycznym.
+Jestem świadomy(-ma) odpowiedzialności karnej
+za zeznanie nieprawdy lub zatajenie prawdy.
+
+1) Numer PESEL podaje się, o ile został nadany.

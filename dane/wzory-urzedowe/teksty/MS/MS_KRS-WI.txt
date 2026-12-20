@@ -1,0 +1,196 @@
+DYREKTORZY WYKONAWCZY
+
+KRS-WI
+CORS
+Centrum Ogólnopolskich Rejestrów S dowych
+
+Krajowy Rejestr
+S dowy
+
+Zał cznik do wniosku o rejestracj lub o zmian danych
+podmiotu w rejestrze przedsi biorców
+
+DANE PODMIOTU (zgodne z podanymi we wniosku)
+Firma
+
+Je li dyrektorów posiadaj cych prawo do reprezentowania spółki, którzy nie wchodz w skład rady administruj cej, jest wi cej ni pi ciu, informacje
+o nich nale y wpisa w kolejnych egzemplarzach zał cznika KRS-WI.
+
+Cz
+
+I
+
+I.1
+
+DANE DYREKTORA
+1.
+
+Nazwisko lub pierwszy człon nazwiska zło onego
+
+2.
+
+Drugi człon nazwiska zło onego
+
+3.
+
+Pierwsze imi
+
+4.
+
+Drugie imi
+
+5.
+
+Numer PESEL
+
+6.
+
+Funkcja
+
+7. Czy dyrektor został zawieszony w czynno ciach?1
+8. Data, do jakiej został zawieszony (dzie – miesi c – rok)
+
+I.2
+
+1
+
+-
+
+TAK
+
+NIE
+
+TAK
+
+NIE
+
+-
+
+DANE DYREKTORA
+1.
+
+Nazwisko lub pierwszy człon nazwiska zło onego
+
+2.
+
+Drugi człon nazwiska zło onego
+
+3.
+
+Pierwsze imi
+
+4.
+
+Drugie imi
+
+5.
+
+Numer PESEL
+
+6. Funkcja
+
+7. Czy dyrektor został zawieszony w czynno ciach?1
+8. Data, do jakiej został zawieszony (dzie – miesi c – rok)1
+
+I.3
+
+-
+
+-
+
+DANE DYREKTORA
+1. Nazwisko lub pierwszy człon nazwiska zło onego
+
+2. Drugi człon nazwiska zło onego
+
+3. Pierwsze imi
+
+4. Drugie imi
+
+5. Numer PESEL
+
+1
+
+Dotyczy podmiotów, dla których dopuszcza si zawieszenie dyrektora w czynno ciach.
+KRS-WI
+
+1/2
+
+6. Funkcja
+
+7. Czy dyrektor został zawieszony w czynno ciach?1
+1
+
+8. Data, do jakiej został zawieszony (dzie – miesi c – rok)
+
+I.4
+
+-
+
+TAK
+
+NIE
+
+TAK
+
+NIE
+
+TAK
+
+NIE
+
+-
+
+DANE DYREKTORA
+1. Nazwisko lub pierwszy człon nazwiska zło onego
+
+2. Drugi człon nazwiska zło onego
+
+3. Pierwsze imi
+
+4. Drugie imi
+
+5. Numer PESEL
+6. Funkcja
+
+7. Czy dyrektor został zawieszony w czynno ciach?1
+1
+
+8. Data, do jakiej został zawieszony (dzie – miesi c – rok)
+
+I.5
+
+-
+
+-
+
+DANE DYREKTORA
+1. Nazwisko lub pierwszy człon nazwiska zło onego
+
+2. Drugi człon nazwiska zło onego
+
+3. Pierwsze imi
+
+4. Drugie imi
+
+5. Numer PESEL
+6. Funkcja
+
+7. Czy dyrektor został zawieszony w czynno ciach?1
+8. Data, do jakiej został zawieszony (dzie – miesi c – rok)1
+
+Cz
+
+II
+
+II.1
+
+PODPISY OSÓB SKŁADAJ CYCH WNIOSEK
+
+-
+
+-
+
+KRS-WI
+
+2/2

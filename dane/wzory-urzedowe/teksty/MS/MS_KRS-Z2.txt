@@ -1,0 +1,488 @@
+KRS-Z2
+
+Sygnatura akt (wypełnia sąd)
+
+Wniosek o zmianę danych podmiotu
+w rejestrze przedsiębiorców
+SPÓŁKA KOMANDYTOWO-AKCYJNA
+
+
+
+
+
+
+
+Formularz należy wypełnić w języku polskim, czytelnie, na maszynie, komputerowo lub ręcznie, wielkimi, drukowanymi literami.
+Wnioskodawca wypełnia pola jasne.
+We wszystkich wypełnianych polach, w których występuje możliwość wyboru, należy wstawić X w jednym odpowiednim kwadracie.
+Wszystkie pola, w których nie będą wpisane odpowiednie informacje, należy przekreślić.
+Wniosek składa się do sądu rejonowego (sądu gospodarczego) właściwego ze względu na siedzibę podmiotu, którego wpis dotyczy.
+Wniosek można złożyć w biurze podawczym właściwego sądu lub nadać w urzędzie pocztowym na adres sądu.
+Wniosek złożony z naruszeniem przepisu art. 19 ust. 2 ustawy o Krajowym Rejestrze Sądowym lub nieprawidłowo wypełniony podlega
+zwróceniu, bez wzywania o uzupełnienie braków.
+Miejsce na notatki Sądu
+Data wpływu (wypełnia Sąd)
+
+SĄD, DO KTÓREGO SKŁADANY JEST WNIOSEK
+1.
+
+Nazwa sądu
+
+Sąd Rejonowy
+SIEDZIBA PODMIOTU REJESTROWANEGO
+2.
+
+Województwo
+
+3.
+
+Powiat
+
+4.
+
+Gmina
+
+5.
+
+Miejscowość
+
+Część A
+DANE SPÓŁKI
+
+A.1
+
+6. Numer KRS
+7.
+
+Oznaczenie formy prawnej:
+
+8.
+
+Firma spółki
+
+9.
+
+Numer identyfikacji podatkowej NIP
+
+Spółka komandytowo-akcyjna
+
+10. Numer identyfikacyjny REGON
+
+Część B
+B.1
+
+DANE WNIOSKODAWCY
+11.
+
+Wnioskodawca:
+1.
+
+Spółka
+
+2.
+
+Inny wnioskodawca
+
+Pole o numerze 12 należy wypełnić tylko wówczas, gdy wniosek o zmianę wpisu obejmuje nabycie ogółu praw i obowiązków.
+W pozostałych przypadkach pole to należy przekreślić.
+12.
+
+Czy wnioskodawca jest cudzoziemcem w rozumieniu ustawy z dnia 24 marca 1920 r. o nabywaniu nieruchomości przez
+cudzoziemców (Dz. U. z 2016 r. poz. 1061 i 2175)?
+TAK
+
+NIE
+
+KRS-Z2
+
+1/4
+
+Pole o numerze 13 należy wypełnić tylko wówczas, gdy w polu numer 12 zaznaczono „TAK”. W pozostałym przypadku pole to należy
+przekreślić.
+13. Czy wnioskodawca jest właścicielem lub wieczystym użytkownikiem nieruchomości położonych na terytorium Rzeczypospolitej
+Polskiej?
+TAK
+
+NIE
+
+Pola o numerach 14 i 15 należy wypełnić tylko wówczas, gdy w polu o numerze 11 zaznaczono „Inny wnioskodawca”. W
+pozostałych przypadkach pola te należy przekreślić.
+14.
+
+Nazwa / firma lub nazwisko
+
+15.
+
+Imię
+
+B.2
+
+DANE ADRESATA KORESPONDENCJI
+B.2.1 Oznaczenie adresata korespondencji
+16.
+
+Nazwa / firma lub nazwisko
+
+17.
+
+Imię
+
+B.2.2 Adres do korespondencji
+18.
+
+Ulica
+
+19.
+
+22.
+
+Kod pocztowy
+
+23.
+
+Nr domu 20.
+
+Nr lokalu
+
+Poczta
+
+21.
+
+Miejscowość
+
+24.
+
+Kraj
+
+30.
+
+Miejscowość
+
+33.
+
+Kraj
+
+DANE PEŁNOMOCNIKA PROCESOWEGO
+
+B.3
+
+B.3.1 Oznaczenie pełnomocnika
+25.
+
+Nazwa / firma lub nazwisko
+
+26.
+
+Imię
+
+B.3.2 Adres pełnomocnika
+27.
+
+Ulica
+
+28.
+
+31.
+
+Kod pocztowy
+
+32.
+
+Nr domu 29.
+
+Nr lokalu
+
+Poczta
+
+Część C
+Wnoszę o dokonanie wpisu zgodnie z informacjami zamieszczonymi
+we wniosku i na załącznikach:
+ Wszystkie informacje o spółce, które uległy zmianie, należy wpisać w odpowiednim polu, podając ich aktualną treść.
+ Jeśli któraś z informacji nie uległa zmianie, to pole przeznaczone na jej wpisanie należy przekreślić, a jeśli jest to pole, w którym
+występuje możliwość wyboru odpowiedzi, należy zaznaczyć odpowiedź „BEZ ZMIAN”.
+
+ZMIANA FIRMY SPÓŁKI
+
+C.1
+34.
+
+Nowa firma spółki
+
+ZMIANA INFORMACJI O PROWADZENIU DZIAŁALNOŚCI GOSPODARCZEJ Z INNYMI
+PODMIOTAMI NA PODSTAWIE UMOWY SPÓŁKI CYWILNEJ
+
+C.2
+35.
+
+Czy przedsiębiorca prowadzi działalność gospodarczą z innymi
+podmiotami na podstawie umowy spółki cywilnej?
+
+TAK
+
+NIE
+
+BEZ ZMIAN
+
+KRS-Z2
+
+2/4
+
+C.3
+
+ZMIANA SIEDZIBY I ADRESU SPÓŁKI
+
+
+W przypadku zmiany siedziby spółki należy wypełnić pola oznaczone numerami od 36 do 44.
+W przypadku zmiany adresu bez zmiany siedziby należy wypełnić pola oznaczone numerami od 40 do 44.
+
+
+
+36.
+
+Województwo
+
+37.
+
+Powiat
+
+38.
+
+Gmina
+
+39.
+
+Miejscowość
+
+40.
+
+Ulica
+
+43.
+
+Kod pocztowy
+
+C.4
+
+41.
+
+44.
+
+Nr domu
+
+42.
+
+Nr lokalu
+
+Poczta
+
+ZMIANA ADRESU STRONY INTERNETOWEJ I/LUB ADRESU POCZTY ELEKTRONICZNEJ
+45.
+
+Nowy adres strony internetowej
+
+46.
+
+Nowy adres poczty elektronicznej
+
+C.5
+
+ZMIANA STATUTU
+Data sporządzenia aktu (dzień–miesiąc–rok), numer repertorium, oznaczenie notariusza i kancelarii notarialnej oraz
+numery zmienionych, dodanych, usuniętych paragrafów (innych jednostek redakcyjnych)
+
+47.
+
+ZMIANA INFORMACJI O CZASIE, NA JAKI UTWORZONA JEST SPÓŁKA
+
+C.6
+
+Spółka utworzona jest na czas:
+
+48.
+
+1. Oznaczony, jaki ?
+2. Nieoznaczony
+3. Bez zmian
+
+ZMIANA KAPITAŁU SPÓŁKI
+
+C.7
+
+Nowa wysokość kapitału zakładowego spółki
+
+49.
+
+50.
+
+Waluta
+
+52.
+
+Waluta
+
+55.
+
+Waluta
+
+57.
+
+Waluta
+
+Słownie:
+Wartość akcji objętych za nowy aport
+
+51.
+
+Słownie:
+53.
+
+Łączna liczba akcji wszystkich emisji
+
+54.
+
+Wartość nominalna jednej akcji
+
+Słownie:
+Kwotowe określenie części kapitału wpłaconego
+
+56.
+
+Słownie:
+
+C.8
+
+ZMIANA INFORMACJI O DNIU KOŃCZĄCYM ROK OBROTOWY
+58.
+
+Dzień kończący pierwszy rok obrotowy, za który należy złożyć sprawozdanie finansowe (dzień–miesiąc–rok):
+
+_ _ –_ _ – _ _ _ _
+
+KRS-Z2
+
+3/4
+
+Część D
+INFORMACJA O ZAŁĄCZNIKACH:
+
+D.1
+
+W celu wpisania nowego oddziału lub wykreślenia oddziału, lub zmiany informacji o oddziale spółki należy wypełnić załącznik
+KRS-ZA „Zmiana – oddziały, terenowe jednostki organizacyjne”.
+W celu wpisania zmiany informacji o komplementariuszach należy wypełnić załącznik KRS-ZB „Zmiana – wspólnicy spółki jawnej
+lub komplementariusze spółki komandytowo-akcyjnej”.
+W celu wpisania informacji na temat nowych emisji akcji lub informacji na temat zmiany liczby akcji w poszczególnych emisjach
+w wyniku podziału akcji bez podwyższania kapitału zakładowego, lub zmiany informacji o liczbie akcji uprzywilejowanych i rodzaju
+uprzywilejowania należy wypełnić załącznik KRS-WG „Emisje akcji”.
+W celu wpisania zmiany informacji o wspólnikach uprawnionych do reprezentowania spółki lub zmiany informacji o sposobie
+reprezentacji spółki, lub wykreślenia tych informacji należy wypełnić załącznik KRS-ZK „Zmiana – organy podmiotu/ wspólnicy
+uprawnieni do reprezentowania spółki”.
+W celu wpisania prokurenta lub zmiany danych prokurenta, lub jego wykreślenia należy wypełnić załącznik KRS-ZL „Zmiana –
+prokurenci, pełnomocnicy spółdzielni, przedsiębiorstwa państwowego, instytutu badawczego”.
+W celu wpisania zmiany informacji o przedmiocie działalności przedsiębiorcy należy wypełnić załącznik KRS-ZM „Zmiana –
+przedmiot działalności”.
+W celu wpisania wzmianki o złożonych sprawozdaniach finansowych i innych dokumentach należy wypełnić załącznik KRS-ZN
+„Sprawozdania finansowe i inne dokumenty”.
+W celu wpisania informacji o połączeniu spółki należy wypełnić załącznik KRS-ZH „Zmiana – połączenie, podział, przekształcenie
+spółki”.
+W celu wpisania informacji (jeśli wcześniej nie była zgłaszana) o posiadanym przez spółkę numerze REGON lub o numerze NIP
+należy wypełnić załącznik KRS-ZY „Numer identyfikacyjny REGON, numer identyfikacji podatkowej NIP".
+
+1.
+2.
+3.
+
+4.
+
+5.
+6.
+7.
+8.
+9.
+
+D.1.1 Lista załączonych formularzy uzupełniających
+
+Lp.
+
+Nazwa załącznika
+
+Liczba załączników
+
+1.
+
+KRS-ZA Zmiana – oddziały, terenowe jednostki organizacyjne
+
+2.
+
+KRS-ZB Zmiana – wspólnicy spółki jawnej lub komplementariusze spółki komandytowo–akcyjnej
+
+3.
+
+KRS-WG Emisje akcji
+
+4.
+
+6.
+
+KRS-ZK Zmiana – organy podmiotu / wspólnicy uprawnieni do reprezentowania podmiotu
+KRS-ZL Zmiana – prokurenci, pełnomocnicy spółdzielni, przedsiębiorstwa państwowego, instytutu
+badawczego
+KRS-ZM Zmiana – przedmiot działalności
+
+7.
+
+KRS-ZN Sprawozdania finansowe i inne dokumenty
+
+8.
+
+KRS-ZH Zmiana – połączenie, podział przekształcenie spółki
+
+9.
+
+KRS-ZY Numer identyfikacyjny REGON, numer identyfikacji podatkowej NIP
+
+5.
+
+10.
+D.1.2 Lista załączonych dokumentów
+
+Określenie formy dokumentu:
+Lp.
+
+Nazwa załączonego dokumentu
+
+Liczba
+egzemplarzy
+
+Należy wstawić znak X w odpowiednim
+polu.
+
+papierowa
+
+elektroniczna
+
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+
+D.2
+
+OSOBY SKŁADAJĄCE WNIOSEK
+Imię i nazwisko
+
+Data
+
+Podpis
+
+Miejsce na naklejenie znaczków sądowych, potwierdzenie opłaty lub potwierdzenie przelewu
+
+KRS-Z2
+
+4/4

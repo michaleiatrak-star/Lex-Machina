@@ -1,0 +1,269 @@
+ZMIANA – PARTNERZY
+
+KRS-ZD
+CORS
+
+Zał cznik do wniosku o zmian danych
+w rejestrze przedsi biorców
+
+Centrum Ogólnopolskich Rejestrów S dowych
+
+Krajowy Rejestr
+S dowy
+
+DANE PODMIOTU (zgodne z podanymi we wniosku)
+Nazwa / firma
+
+Je li partnerów, których dane uległy zmianie, jest wi cej ni dwóch, informacje o pozostałych nale y wpisa w kolejnych egzemplarzach
+zał cznika KRS-ZD.
+
+Cz
+
+I
+
+I.1
+
+DANE PARTNERA
+1.
+
+Wpis dotyczy:
+
+1)
+2)
+
+3)
+4)
+
+1.
+
+Wykre lenia jednego i wpisania nowego partnera
+
+3.
+
+Wykre lenia partnera
+
+2.
+
+Zmiany danych partnera
+
+4.
+
+Wpisania nowego partnera
+
+W przypadku zaznaczenia kwadratu 1 nale y w polach o numerach od 2 do 6 wpisa dane osoby wykre lanej, a w polach o numerach od 7
+do 16 dane nowej osoby.
+W przypadku zaznaczenia kwadratu 2 nale y w polach o numerach od 2 do 6 wpisa dane dotychczasowe identyfikuj ce osob , a w polach
+o numerach od 7 do 16 tylko te dane, które uległy zmianie, pozostałe pola przekre laj c. Przy czym:
+• je li zmiana dotyczy nazwiska dwuczłonowego, nale y wpisa oba jego człony,
+• w przypadku zmiany jednego z imion nale y wpisa oba imiona.
+W przypadku zaznaczenia kwadratu 3 nale y wypełni pola o numerach od 2 do 6, a pola o numerach od 7 do 16 przekre li .
+W przypadku zaznaczenia kwadratu 4 nale y wypełni pola o numerach od 7 do 16, a pola o numerach od 2 do 6 przekre li .
+
+Dane partnera, którego dotyczy zmiana lub wykre lenie
+2.
+
+Nazwisko lub pierwszy człon nazwiska zło onego
+
+3.
+
+Drugi człon nazwiska zło onego
+
+4.
+
+Pierwsze imi
+
+5.
+
+Drugie imi
+
+6.
+
+Numer PESEL
+
+Dane nowego partnera lub nowe dane partnera w przypadku zmiany danych
+
+(W polach o numerach od 12 do 16 odpowied „BEZ ZMIAN” dotyczy wył cznie osoby, której dane ulegaj zmianie.)
+
+7.
+
+Nazwisko lub pierwszy człon nazwiska zło onego
+
+8.
+
+Drugi człon nazwiska zło onego
+
+9.
+
+Pierwsze imi
+
+10. Drugie imi
+
+11. Numer PESEL
+12. Czy partner ponosi odpowiedzialno w granicach okre lonych
+w art. 95 § 2 Kodeksu spółek handlowych?
+
+TAK
+
+NIE
+
+BEZ ZMIAN
+
+TAK
+
+NIE
+
+BEZ ZMIAN
+
+TAK
+
+NIE
+
+BEZ ZMIAN
+
+TAK
+
+NIE
+
+BEZ ZMIAN
+
+TAK
+
+NIE
+
+BEZ ZMIAN
+
+13. Czy partner pozostaje w zwi zku mał e skim?
+
+(Je li zaznaczono odpowied „NIE”, pola o numerach 14 i 15 nale y
+przekre li .)
+
+14. Czy została zawarta mał e ska umowa maj tkowa?
+15. Czy powstała rozdzielno
+
+maj tkowa mi dzy mał onkami?
+
+16. Czy partner ma ograniczon zdolno
+
+do czynno ci prawnych?
+
+KRS-ZD
+
+1/2
+
+I.2
+
+DANE PARTNERA
+1. Wpis dotyczy:
+
+1)
+2)
+
+3)
+4)
+
+1.
+
+Wykre lenia jednego i wpisania nowego partnera
+
+3.
+
+Wykre lenia partnera
+
+2.
+
+Zmiany danych partnera
+
+4.
+
+Wpisania nowego partnera
+
+W przypadku zaznaczenia kwadratu 1 nale y w polach o numerach od 2 do 6 wpisa dane osoby wykre lanej, a w polach o numerach od 7
+do 16 dane nowej osoby.
+W przypadku zaznaczenia kwadratu 2 nale y w polach o numerach od 2 do 6 wpisa dane dotychczasowe identyfikuj ce osob , a w
+polach o numerach od 7 do 16 tylko te dane, które uległy zmianie, pozostałe pola przekre laj c. Przy czym:
+• je li zmiana dotyczy nazwiska dwuczłonowego, nale y wpisa oba jego człony,
+• w przypadku zmiany jednego z imion nale y wpisa oba imiona.
+W przypadku zaznaczenia kwadratu 3 nale y wypełni pola o numerach od 2 do 6, a pola o numerach od 7 do 16 przekre li .
+W przypadku zaznaczenia kwadratu 4 nale y wypełni pola o numerach od 7 do 16, a pola o numerach od 2 do 6 przekre li .
+
+Dane partnera, którego dotyczy zmiana lub wykre lenie
+2. Nazwisko lub pierwszy człon nazwiska zło onego
+
+3. Drugi człon nazwiska zło onego
+
+4. Pierwsze imi
+
+5. Drugie imi
+
+6. Numer PESEL
+Dane nowego partnera lub nowe dane partnera w przypadku zmiany danych
+
+(W polach o numerach od 12 do 16 odpowied „BEZ ZMIAN” dotyczy wył cznie osoby, której dane ulegaj zmianie.)
+
+7. Nazwisko lub pierwszy człon nazwiska zło onego
+
+8. Drugi człon nazwiska zło onego
+
+9. Pierwsze imi
+
+10. Drugie imi
+
+11. Numer PESEL
+12. Czy partner ponosi odpowiedzialno w granicach okre lonych
+w art. 95 § 2 Kodeksu spółek handlowych?
+
+TAK
+
+NIE
+
+BEZ ZMIAN
+
+TAK
+
+NIE
+
+BEZ ZMIAN
+
+TAK
+
+NIE
+
+BEZ ZMIAN
+
+TAK
+
+NIE
+
+BEZ ZMIAN
+
+TAK
+
+NIE
+
+BEZ ZMIAN
+
+13. Czy partner pozostaje w zwi zku mał e skim?
+
+(Je li zaznaczono odpowied „NIE”, pola o numerach 14 i 15 nale y
+przekre li .)
+
+14. Czy została zawarta mał e ska umowa maj tkowa?
+15. Czy powstała rozdzielno
+
+maj tkowa mi dzy mał onkami?
+
+16. Czy partner ma ograniczon zdolno
+
+do czynno ci prawnych?
+
+Cz
+
+II
+
+II.1
+
+PODPISY OSÓB SKŁADAJ CYCH WNIOSEK
+
+KRS-ZD
+
+2/2

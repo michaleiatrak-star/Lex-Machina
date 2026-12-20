@@ -1,0 +1,125 @@
+POLTAX
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY. WYPEŁNIĆ NA MASZYNIE, KOMPUTEROWO LUB RĘCZNIE, DUŻYMI,
+DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+1. Identyfikator podatkowy NIP podatnika
+2. Nr dokumentu
+3. Status
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+PIT/NZI
+INFORMACJA O WYSOKOŚCI WARTOŚCI RYNKOWEJ SKŁADNIKA MAJĄTKU
+OKREŚLONEJ W PAŃSTWIE CZŁONKOWSKIM UNII EUROPEJSKIEJ DO CELÓW
+OPODATKOWANIA PODATKIEM RÓWNOWAŻNYM DO PODATKU OD DOCHODÓW
+Z NIEZREALIZOWANYCH ZYSKÓW
+ZA ROK PODATKOWY
+5. Nr formularza1)
+4.
+/
+└────┴────┘ └────┴────┘
+└────┴────┴────┴────┘
+Załącznik do zeznań: PIT-36, PIT-36S, PIT-36L i PIT-36LS.
+Wypełniają podatnicy, którzy uwzględnili w kosztach uzyskania przychodów wartość rynkową składnika majątku, w tym przedsiębiorstwa lub jego
+zorganizowanej części, określoną w państwie członkowskim Unii Europejskiej do celów opodatkowania podatkiem równoważnym do podatku od
+dochodów z niezrealizowanych zysków.
+A. DANE IDENTYFIKACYJNE
+6. Nazwisko
+7. Pierwsze imię
+8. Data urodzenia (dzień-miesiąc-rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+B. INFORMACJE DODATKOWE
+9. Kod kraju, w którym określona została wartość rynkowa składnika majątku
+10. Kraj
+└────┴────┘
+C. INFORMACJA O WYSOKOŚCI WARTOŚCI RYNKOWEJ SKŁADNIKA MAJĄTKU, W TYM
+PRZEDSIĘBIORSTWA LUB ZORGANIZOWANEJ CZĘŚCI PRZEDSIĘBIORSTWA
+C.1. DANE DOTYCZĄCE SKŁADNIKA MAJĄTKU (1)
+Rodzaj składnika majątku, przeniesionego na terytorium Rzeczypospolitej
+Polskiej
+11.
+Wartość rynkowa składnika majątku, o którym mowa w art. 30dg ustawy
+12.
+Wartość rynkowa została określona przez właściwy organ państwa
+13.
+(zaznaczyć właściwy kwadrat)
+Jeśli wartość rynkową określił podatnik, należy wskazać metodę przyjętą
+dla określenia wartości rynkowej składnika majątku
+Wypełniają podatnicy, którzy w poz. 13 zaznaczyli kwadrat 2.
+Wartość rynkowa została potwierdzona przez właściwy organ państwa
+zł,
+gr
+zł,
+gr
+zł,
+gr
+❑1. tak ❑2. nie
+14.
+15.
+❑1. tak ❑2. nie
+(zaznaczyć właściwy kwadrat)
+C.2. DANE DOTYCZĄCE SKŁADNIKA MAJĄTKU (2)
+Rodzaj składnika majątku, przeniesionego na terytorium Rzeczypospolitej
+Polskiej
+11.
+Wartość rynkowa składnika majątku, o którym mowa w art. 30dg ustawy
+12.
+Wartość rynkowa została określona przez właściwy organ państwa
+13.
+(zaznaczyć właściwy kwadrat)
+Jeśli wartość rynkową określił podatnik, należy wskazać metodę przyjętą
+dla określenia wartości rynkowej składnika majątku
+Wypełniają podatnicy, którzy w poz. 13 zaznaczyli kwadrat 2.
+Wartość rynkowa została potwierdzona przez właściwy organ państwa
+❑1. tak ❑2. nie
+14.
+15.
+❑1. tak ❑2. nie
+(zaznaczyć właściwy kwadrat)
+C.3. DANE DOTYCZĄCE SKŁADNIKA MAJĄTKU (3)
+Rodzaj składnika majątku, przeniesionego na terytorium Rzeczypospolitej
+Polskiej
+11.
+Wartość rynkowa składnika majątku, o którym mowa w art. 30dg ustawy
+12.
+Wartość rynkowa została określona przez właściwy organ państwa
+13.
+(zaznaczyć właściwy kwadrat)
+❑1. tak ❑2. nie
+PIT/NZI(1)
+1/2
+POLTAX
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY. WYPEŁNIĆ NA MASZYNIE, KOMPUTEROWO LUB RĘCZNIE, DUŻYMI,
+DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+Jeśli wartość rynkową określił podatnik, należy wskazać metodę przyjętą
+dla określenia wartości rynkowej składnika majątku
+Wypełniają podatnicy, którzy w poz. 13 zaznaczyli kwadrat 2.
+Wartość rynkowa została potwierdzona przez właściwy organ państwa
+14.
+15.
+❑1. tak ❑2. nie
+(zaznaczyć właściwy kwadrat)
+C.4. DANE DOTYCZĄCE SKŁADNIKA MAJĄTKU (4)
+Rodzaj składnika majątku, przeniesionego na terytorium Rzeczypospolitej
+Polskiej
+11.
+Wartość rynkowa składnika majątku, o którym mowa w art. 30dg ustawy
+12.
+Wartość rynkowa została określona przez właściwy organ państwa
+13.
+zł,
+(zaznaczyć właściwy kwadrat)
+Jeśli wartość rynkową określił podatnik, należy wskazać metodę przyjętą
+dla określenia wartości rynkowej składnika majątku
+Wypełniają podatnicy, którzy w poz. 13 zaznaczyli kwadrat 2.
+Wartość rynkowa została potwierdzona przez właściwy organ państwa
+❑1. tak ❑2. nie
+14.
+15.
+❑1. tak ❑2. nie
+(zaznaczyć właściwy kwadrat)
+Objaśnienie
+1)
+Należy podać kolejny numer formularza w ogólnej liczbie wszystkich dołączonych przez podatnika formularzy.
+PIT/NZI(1)
+2/2
+gr

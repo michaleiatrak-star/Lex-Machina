@@ -1,0 +1,441 @@
+Załącznik nr 3
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM
+KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+POLTAX
+2. Nr dokumentu
+1. Identyfikator podatkowy NIP podatnika
+3. Status
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+CIT-9R
+DEKLARACJA O WYSOKOŚCI PRZYCHODU ZA WYWÓZ ŁADUNKÓW
+I PASAŻERÓW PRZYJĘTYCH DO PRZEWOZU W PORCIE POLSKIM, UZYSKANEGO
+PRZEZ ZAGRANICZNE PRZEDSIĘBIORSTWO ŻEGLUGI HANDLOWEJ
+OD ZAGRANICZNYCH ZLECENIODAWCÓW
+ZA OKRES
+Podstawa prawna:
+Składający:
+Termin składania:
+Miejsce składania:
+4. Od (dzień - miesiąc - rok)
+5. Do (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+Ustawa z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych (Dz. U. z 2019 r. poz. 865, z późn. zm.), zwana
+dalej „ustawą”.
+Zagraniczne przedsiębiorstwo morskiej żeglugi handlowej, uzyskujące przychody od zagranicznych zleceniodawców za wywóz
+ładunków i pasażerów przyjętych do przewozu w porcie polskim, zwane dalej "podatnikiem” - art. 26 ust. 1b ustawy.
+Do końca pierwszego miesiąca roku następującego po roku podatkowym, w którym powstał obowiązek zapłaty podatku - art. 26a ustawy.
+Urząd skarbowy.
+A. MIEJSCE I CEL SKŁADANIA DEKLARACJI
+6. Urząd skarbowy, do którego adresowana jest deklaracja1)
+7. Cel złożenia formularza (zaznaczyć właściwy kwadrat):
+7a. Rodzaj korekty (zaznaczyć właściwy kwadrat):
+1. korekta deklaracji, o której mowa w art. 81 Ordynacji podatkowej2)
+1. złożenie deklaracji
+2. korekta deklaracji
+2. korekta deklaracji, o której mowa w art. 81b § 1a Ordynacji podatkowej3)
+B. DANE PODATNIKA
+B.1. DANE IDENTYFIKACYJNE
+8. Nazwa pełna
+9. Nazwa skrócona
+10. Rodzaj identyfikacji (zaznaczyć właściwy kwadrat):
+1. podatkowej
+11. Numer identyfikacyjny podatnika4)
+2. innej
+12. Kod kraju wydania
+B.2. ADRES SIEDZIBY
+13. Kraj
+14. Miejscowość
+15. Kod pocztowy
+16. Ulica
+17. Nr domu
+18. Nr lokalu
+C. ZOBOWIĄZANIE PODATKOWE Z TYTUŁU UZYSKANYCH PRZYCHODÓW ZA WYWÓZ
+ŁADUNKÓW I PASAŻERÓW PRZYJĘTYCH DO PRZEWOZU W PORCIE POLSKIM,
+O KTÓRYCH MOWA W ART. 26 UST. 1B USTAWY - suma przychodów oraz podatku
+w roku podatkowym (część C.1) i w poszczególnych miesiącach (część C.2).
+Kwoty podaje się po zaokrągleniu do pełnych złotych.
+C.1. PRZYCHODY, ZALICZKI I PODATEK W ROKU PODATKOWYM
+Przychód (w walucie)
+20. Nazwa waluty
+19.
+21. Kod waluty
+└────┴────┘
+Równowartość przychodu w złotych
+Przeliczenia dokonuje się według kursu średniego ogłaszanego przez NBP z ostatniego dnia roboczego poprzedzającego
+dzień uzyskania przychodu.
+Należny zryczałtowany podatek
+22.
+zł
+23.
+zł
+CIT-9R
+(7)
+1/3
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM
+KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+POLTAX
+C.2. PRZYCHODY, ZALICZKI I PODATEK W POSZCZEGÓLNYCH MIESIĄCACH
+Miesiące5)
+1
+2
+24.
+3
+25.
+4
+26.
+5
+27.
+6
+28.
+29.
+Przychód
+zł
+30.
+Zaliczka na zryczaltowany
+podatek6)
+zł
+31.
+zł
+36.
+Należny zryczałtowany
+podatek
+Należny podatek do zapłaty7)
+zł
+48.
+Nadpłata8)
+zł
+Miesiące5)
+7
+8
+54.
+zł
+10
+56.
+zł
+53.
+zł
+9
+55.
+zł
+52.
+zł
+zł
+47.
+zł
+51.
+zł
+zł
+46.
+zł
+50.
+zł
+41.
+zł
+45.
+zł
+49.
+zł
+40.
+zł
+44.
+zł
+35.
+zł
+39.
+zł
+43.
+zł
+34.
+zł
+38.
+zł
+zł
+33.
+zł
+37.
+42.
+zł
+32.
+zł
+11
+57.
+12
+58.
+59.
+Przychód
+zł
+60.
+Zaliczka na zryczaltowany
+podatek6)
+zł
+61.
+zł
+66.
+Należny zryczałtowany
+podatek
+Należny podatek do zapłaty7)
+zł
+78.
+Nadpłata8)
+zł
+Miesiące5)
+13
+14
+84.
+zł
+16
+86.
+zł
+83.
+zł
+15
+85.
+zł
+82.
+zł
+zł
+77.
+zł
+81.
+zł
+zł
+76.
+zł
+80.
+zł
+71.
+zł
+75.
+zł
+79.
+zł
+70.
+zł
+74.
+zł
+65.
+zł
+69.
+zł
+73.
+zł
+64.
+zł
+68.
+zł
+zł
+63.
+zł
+67.
+72.
+zł
+62.
+zł
+17
+87.
+18
+88.
+89.
+Przychód
+zł
+90.
+Zaliczka na zryczaltowany
+podatek6)
+zł
+91.
+zł
+96.
+Należny zryczałtowany
+podatek
+Należny podatek do zapłaty7)
+zł
+108.
+Nadpłata8)
+zł
+Miesiące5)
+114.
+zł
+22
+116.
+zł
+113.
+zł
+21
+115.
+zł
+112.
+zł
+20
+zł
+107.
+zł
+111.
+zł
+19
+zł
+106.
+zł
+110.
+zł
+101.
+zł
+105.
+zł
+109.
+zł
+100.
+zł
+104.
+zł
+95.
+zł
+99.
+zł
+103.
+zł
+94.
+zł
+98.
+zł
+zł
+93.
+zł
+97.
+102.
+zł
+92.
+zł
+23
+117.
+Razem
+118.
+119.
+Przychód
+zł
+120.
+Zaliczka na zryczaltowany
+podatek6)
+zł
+121.
+122.
+zł
+126.
+Należny zryczałtowany
+podatek
+zł
+127.
+Należny podatek do zapłaty7)
+Nadpłata8)
+zł
+zł
+zł
+136.
+zł
+zł
+137.
+zł
+141.
+zł
+131.
+zł
+zł
+140.
+zł
+130.
+135.
+zł
+125.
+zł
+zł
+zł
+139.
+zł
+124.
+129.
+134.
+zł
+138.
+zł
+zł
+133.
+zł
+123.
+128.
+zł
+132.
+zł
+zł
+142.
+zł
+143.
+zł
+zł
+zł
+D. INFORMACJE UZUPEŁNIAJĄCE
+Rok podatkowy podatnika może nie pokrywać się z rokiem kalendarzowym i trwać
+nie dłużej niż 23 miesiące
+144. Liczba miesięcy składających się na rok podatkowy podatnika
+└────┴────┘
+E. NAZWA I ADRES WŁAŚCIWEJ MIEJSCOWO MORSKIEJ AGENCJI
+145. Identyfikator podatkowy NIP
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+146. Nazwa pełna
+147. Kraj
+148. Województwo
+150. Gmina
+151. Ulica
+154. Miejscowość
+CIT-9R
+(7)
+149. Powiat
+152. Nr domu
+155. Kod pocztowy
+2/3
+153. Nr lokalu
+POLTAX
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM
+KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+F. OSOBY REPREZENTUJĄCE PODATNIKA
+156. Imię i nazwisko osoby odpowiedzialnej za podanie wymaganych danych
+157. Imię i nazwisko osoby odpowiedzialnej za obliczenie podatku
+158. Podpis osoby / osób uprawnionych lub upoważnionych do reprezentowania podatnika
+159. Data wypełnienia deklaracji (dzień - miesiąc - rok)
+160. Podpis oraz telefon osoby wymienionej w poz. 157
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+G. ADNOTACJE URZĘDU SKARBOWEGO
+Sekcja ta nie jest wypełniana w przypadku otrzymania przez urząd skarbowy dokumentu w postaci elektronicznej.
+161. Uwagi urzędu skarbowego
+162. Identyfikator przyjmującego formularz
+163. Podpis przyjmującego formularz
+Objaśnienia
+1) Ilekroć w deklaracji jest mowa o urzędzie skarbowym, w tym urzędzie skarbowym do którego adresowana jest deklaracja - oznacza
+to urząd skarbowy, przy pomocy którego właściwy dla podatnika naczelnik urzędu skarbowego wykonuje swoje zadania.
+2) Ilekroć mowa o Ordynacji podatkowej, oznacza to ustawę z dnia 29 sierpnia 1997 r. - Ordynacja podatkowa (Dz. U. z 2019 r. poz. 900, z późn.
+zm.).
+3) Korekta składana w toku postępowania podatkowego w sprawie unikania opodatkowania; korektę składa się wraz z uzasadnieniem przyczyn
+korekty.
+4) W poz. 11 należy podać numer służący identyfikacji dla celów podatkowych uzyskany w państwie, w którym odbiorca ma siedzibę, a w przypadku
+braku takiego numeru - należy podać inny numer identyfikacyjny nadany w kraju, w którym odbiorca ma siedzibę.
+"Miesiące” - liczby od 1 do 23 oznaczają kolejne miesiące roku podatkowego, w tym również u podatnika, którego rok podatkowy jest
+inny niż kalendarzowy.
+6) Jeżeli nie jest możliwe ustalenie wysokości przychodu za wywóz ładunków i pasażerów, zagraniczne przedsiębiorstwo morskiej żeglugi handlowej
+jest obowiązane wpłacić zaliczkę na podatek od przewidywanego przychodu, a następnie w ciągu 60 dni od dnia wyjścia statku z portu polskiego
+wpłacić różnicę między kwotą należnego podatku a kwotą wpłaconej zaliczki.
+7) Od kwoty z poz. „Należny zryczałtowany podatek” należy odjąć kwotę z poz. „Zaliczka na zryczałtowany podatek”; jeżeli różnica jest liczbą ujemną,
+należy wpisać 0.
+8) Od kwoty z poz. „Zaliczka na zryczałtowany podatek” należy odjąć kwotę z poz. „Należny zryczałtowany podatek”; jeżeli różnica jest liczbą ujemną,
+należy wpisać 0.
+5) W wierszu
+Pouczenia
+W przypadku niewpłacenia w obowiązującym terminie kwoty z poz. 42-47, 72-77, 102-107, 132-136 lub wpłacenia jej w niepełnej wysokości
+niniejsza deklaracja stanowi podstawę do wystawienia tytułu wykonawczego zgodnie z przepisami ustawy z dnia 17 czerwca 1966 r.
+o postępowaniu egzekucyjnym w administracji (Dz. U. z 2019 r. poz. 1438, z późn. zm.).
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie na uszczuplenie podatku grozi odpowiedzialność przewidziana w Kodeksie karnym
+skarbowym.
+CIT-9R
+(7)
+3/3

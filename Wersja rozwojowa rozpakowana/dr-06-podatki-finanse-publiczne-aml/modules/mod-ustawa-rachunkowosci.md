@@ -106,7 +106,7 @@ CEL USTAWY (art. 1): określa ZASADY rachunkowości ORAZ zasady
 |---|---|---|
 | 3, 4 | Fundamentalne zasady rachunkowości, terminy sprawozdawcze | `part-01-zasady-terminy.md` |
 | 3a, 3b | Dokumentacja księgowa (dowody księgowe), inwentaryzacja | `part-02-dowody-inwentaryzacja.md` |
-| 4b, 4a | Wycena aktywów i pasywów, struktura sprawozdania finansowego | `part-03-wycena-sprawozdanie.md` |
+| 4b, 4a, 4f, 4g, 4h | Wycena aktywów i pasywów, struktura sprawozdania finansowego, podpis i zatwierdzenie (art. 52-53), zdarzenia po dniu bilansowym i błędy lat ubiegłych (art. 54), sprawozdanie z działalności (art. 49) | `part-03-wycena-sprawozdanie.md` |
 | 4c, 4d, 4e | Jednostki mikro/małe (uproszczenia), badanie przez biegłego rewidenta, przechowywanie dokumentacji | `part-04-mikro-biegly-przechowywanie.md` |
 | 5, 5b | Sankcje (zbieg przepisów — najważniejsza sekcja praktyczna), skonsolidowane sprawozdania finansowe/grupy kapitałowe | `part-05-sankcje-skonsolidowane.md` |
 | 5c, 5d, 5e | ESG/CSRD, wycena walut obcych, odpowiedzialność cywilna członków zarządu (art. 293/483 KSH) | `part-06-esg-waluty-odpowiedzialnosc.md` |
@@ -138,7 +138,8 @@ OZNACZENIA: 🟢 PEŁNE pokrycie | 🟡 CZĘŚCIOWE (wzmianka/fragment) |
 | 7 | ⭐⭐ INWENTARYZACJA — obowiązek, metody, częstotliwość, terminy | Rozdz. 3 (art. 26-27) | 🟢 PEŁNE (2026-08-11) | Sekcja 3b — trzy metody, reguly terminowe, dokumentowanie wyników, KSR nr 12 |
 | 8 | ⭐⭐⭐ WYCENA AKTYWÓW I PASYWÓW — metody, amortyzacja, rezerwy, odpisy aktualizujące | Rozdz. 4 (art. 28-42) | 🟡 CZĘŚCIOWE (2026-08-13) | Sekcja 4b — metody wyceny (art. 28); Sekcja 5d (2026-08-13) — wycena walut obcych (art. 30) W PEŁNI opracowana; Sekcja 5g (2026-08-13) — ustalenie wyniku finansowego (art. 42-44) SYGNALIZOWANE, nieopracowane szczegółowo — priorytet niższy niż inne luki tej sesji |
 | 9 | ⭐⭐⭐ SPRAWOZDANIE FINANSOWE — struktura (bilans, RZiS, informacja dodatkowa, RPP, zestawienie zmian w kapitale) | Rozdz. 5 (art. 45-53) | 🟢 PEŁNE (2026-08-11) | Sekcja 4a — podstawowy i rozszerzony skład, wymogi formalne, forma ustrukturyzowana |
-| 10 | Sprawozdanie z działalności (odrębne od finansowego) | Art. 49 | 🔴 BRAK | — |
+| 10 | Sprawozdanie z działalności (odrębne od finansowego) | Art. 49 | 🟢 PEŁNE (2026-12-19) | Sekcja 4h (part-03) — kto, treść, zwolnienia mikro/małe, forma, ESEF |
+| 21 | Podpis, odmowa podpisu, zatwierdzenie; zdarzenia po dniu bilansowym, błędy lat ubiegłych | Art. 52-54 | 🟢 PEŁNE (2026-12-19) | Sekcje 4f, 4g (part-03) — z t.j. 2026/522 w ELI |
 | 11 | ⭐⭐ SKONSOLIDOWANE sprawozdania finansowe, grupy kapitałowe | Rozdz. 6 (art. 55-63) | 🟢 PEŁNE (2026-08-13) | Sekcja 5b — obowiązek, progi zwolnienia (⚠️ progi wymagają weryfikacji w ELI (RZĄD 1) — rozbieżność między źródłami), metody konsolidacji (pełna/praw własności/proporcjonalna), wyłączenia, MSR |
 | 12 | Badanie i ogłaszanie sprawozdań — KTO musi poddać się badaniu przez biegłego rewidenta | Rozdz. 7 (art. 64-65) | 🟢 PEŁNE (2026-08-11) | Sekcja 4d — progi 2,5/5 mln EUR/50 osób, przeliczanie walutowe, sankcje art. 79, powiązanie z sekcją 4a |
 | 13 | Rachunkowość jednostek MIKRO i MAŁYCH — uproszczenia | Art. 3 ust. 1a-1b i powiązane | 🟢 PEŁNE (2026-08-11) | Sekcja 4c — progi, utrata statusu, katalog uproszczeń, procedura decyzyjna, wyłączenia |

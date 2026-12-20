@@ -1,0 +1,388 @@
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+POLTAX
+1. Identyfikator podatkowy NIP podatnika
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+2. Nr dokumentu
+3. Status
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+PIT/BR
+INFORMACJA O ODLICZENIU OD PODSTAWY OBLICZENIA PODATKU
+KOSZTÓW UZYSKANIA PRZYCHODÓW PONIESIONYCH
+NA DZIAŁALNOŚĆ BADAWCZO-ROZWOJOWĄ
+5. Nr załącznika1)
+4. Rok
+za rok podatkowy
+└────┴────┘
+└────┴────┴────┴────┘
+Załącznik do zeznań: PIT-36, PIT-36S, PIT-36L i PIT-36LS. Wypełniają podatnicy uzyskujący przychody z pozarolniczej działalności gospodarczej,
+korzystający z odliczenia od podstawy obliczenia podatku kosztów uzyskania przychodów poniesionych na działalność badawczo-rozwojową, zwanych
+dalej „kosztami kwalifikowanymi”, na zasadach określonych w art. 26e ustawy oraz podatnicy, którym przysługuje kwota do zwrotu na podstawie art.
+26ea ustawy. Małżonkowie, bez względu na sposób rozliczenia rocznego (indywidualnie czy wspólnie z małżonkiem), składają odrębny załącznik PIT/BR.
+A. DANE IDENTYFIKACYJNE PODATNIKA I INNE INFORMACJE O PODATNIKU
+6. Nazwisko
+7. Pierwsze imię
+8. Data urodzenia
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+9. Podatnik posiadał w roku podatkowym status centrum badawczo-rozwojowego w rozumieniu art. 17 ustawy z dnia 30 maja 2008 r. o niektórych
+formach wspierania działalności innowacyjnej (Dz. U. z 2022 r. poz. 2474, z poźn. zm.) (zaznaczyć właściwy kwadrat):
+❑
+❑
+❑1. tak
+❑2. nie
+1. tak
+2. nie
+10. Od (dzień - miesiąc - rok)
+11. Do (dzień - miesiąc - rok)
+Podatnik w roku podatkowym posiadał status
+centrum badawczo-rozwojowego w okresie
+(wypełniają podatnicy, którzy zaznaczyli kwadrat nr 1 w poz. 9)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+12. Podatnik był w roku podatkowym mikroprzedsiębiorcą, małym lub średnim przedsiębiorcą w rozumieniu odrębnych przepisów (wypełniają podatnicy,
+którzy zaznaczyli kwadrat nr 1 w poz. 9):
+B. ODLICZENIE OD PODSTAWY OBLICZENIA PODATKU KOSZTÓW KWALIFIKOWANYCH
+ORAZ OBLICZENIE KWOTY PRZYSŁUGUJĄCEJ PODATNIKOWI, O KTÓREJ MOWA
+W ART. 26EA USTAWY
+B.1. KOSZTY KWALIFIKOWANE, O KTÓRYCH MOWA W ART. 26E UST. 2-3 USTAWY
+Nieposiadającego statusu
+centrum
+badawczo-rozwojowego
+zł,
+gr
+Koszty kwalifikowane dotyczące należności i składek, o których mowa w art. 26e ust. 2 13.
+pkt 1 i 1a ustawy
+,
+Posiadającego status
+centrum
+badawczo-rozwojowego
+zł,
+gr
+14.
+Koszty kwalifikowane dotyczące nabycia materiałów i surowców, o których mowa w art. 26e 15.
+ust. 2 pkt 2 ustawy
+16.
+Koszty kwalifikowane przypadające na podatnika2)
+Koszty kwalifikowane dotyczące nabycia niebędącego środkami
+specjalistycznego, o którym mowa w art. 26e ust. 2 pkt 2a ustawy
+trwałymi
+,
+20.
+,
+,
+22.
+,
+naukowo- 23.
+,
+24.
+,
+Koszty kwalifikowane dotyczące uzyskania i utrzymania patentu, prawa ochronnego na wzór 25.
+użytkowy, prawa z rejestracji wzoru przemysłowego, o których mowa w art. 26e ust. 2 pkt 5
+ustawy
+Koszty kwalifikowane dotyczące odpisów amortyzacyjnych od kosztów prac rozwojowych, 27.
+o których mowa w art. 26e ust. 2a ustawy
+Koszty kwalifikowane dotyczące odpisów amortyzacyjnych, o których mowa w art. 26e ust. 3 29.
+ustawy
+Razem koszty kwalifikowane
+W poz. 31 należy wpisać sumę kwot z poz. 13, 15, 17, 19, 21, 23, 25, 27 i 29.
+W poz. 32 należy wpisać sumę kwot z poz. 14, 16, 18, 20, 22, 24, 26, 28 i 30.
+,
+18.
+,
+Koszty kwalifikowane dotyczące odpłatnego korzystania z aparatury naukowo-badawczej, 21.
+o których mowa w art. 26e ust. 2 pkt 4 ustawy
+aparatury
+,
+sprzętu 17.
+Koszty kwalifikowane dotyczące m.in. ekspertyz, opinii, usług doradczych, o których mowa 19.
+w art. 26e ust. 2 pkt 3 ustawy
+Koszty kwalifikowane dotyczące nabycia usługi wykorzystania
+-badawczej, o których mowa w art. 26e ust. 2 pkt 4a ustawy
+,
+,
+26.
+,
+,
+28.
+,
+,
+30.
+,
+31.
+,
+32.
+,
+,
+PIT/BR(7) 1/4
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM
+POLTAX
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+B.2. DODATKOWE ODLICZENIA PRZYSŁUGUJĄCE PODATNIKOWI POSIADAJĄCEMU
+STATUS CENTRUM BADAWCZO-ROZWOJOWEGO, O KTÓRYM MOWA W ART. 26E
+UST. 3A USTAWY, LUB PODATNIKOWI, KTÓRY JEST WSPÓLNIKIEM SPÓŁKI NIEBĘDĄCEJ
+OSOBĄ PRAWNĄ, POSIADAJĄCEJ STATUS CENTRUM BADAWCZO-ROZWOJOWEGO
+(wypełniają podatnicy, którzy zaznaczyli kwadrat nr 1 w poz. 9 lub wypełnili część D)
+zł,
+Dodatkowa kwota podlegająca odliczeniu, na podstawie art. 26e ust. 7 pkt 1 ustawy
+33.
+Kwota odliczenia nie może przekroczyć 100% kwoty wykazanej w poz. 32.
+Dodatkowa kwota podlegająca odliczeniu, na podstawie art. 26e ust. 7 pkt 2 ustawy
+34.
+,
+Kwota odliczenia nie może przekroczyć 100% sumy kosztów z poz. 14, 16, 18, 20, 22, 24, 28 i 30.
+Dodatkowe koszty kwalifikowane w zakresie odpisów amortyzacyjnych od budowli, 35.
+budynków i lokali na podstawie art. 26e ust. 3a pkt 1 ustawy
+Kwota odliczenia nie może przekroczyć 200% poniesionych kosztów, o których mowa w art. 26e
+ust. 3a pkt 1 ustawy.3)
+Dodatkowe koszty kwalifikowane dotyczące m.in. ekspertyz, opinii, usług doradczych i usług 36.
+równorzędnych, badań wykonywanych na podstawie umowy, wiedzy technicznej
+i patentów lub licencji na chroniony wynalazek, uzyskanych od podmiotów innych niż
+jednostki naukowe na podstawie art. 26e ust. 3a pkt 2 ustawy
+Kwota odliczenia nie może przekroczyć 200% poniesionych kosztów, o których mowa w art. 26e
+ust. 3a pkt 2 ustawy.3)
+37.
+Razem dodatkowe odliczenia
+B.3. ŁĄCZNE ODLICZENIA, NA PODSTAWIE ART. 26E UST. 7 USTAWY
+Łączna kwota podlegająca odliczeniu, na podstawie art. 26e ust. 7 pkt 3 ustawy
+38.
+Kwota z poz. 31.
+Łączna kwota podlegająca odliczeniu, na podstawie art. 26e ust. 7 pkt 1 i 2 ustawy
+39.
+,
+zł,
+,
+41.
+,
+└────┴────┴────┴────┘
+42. Rok
+43.
+,
+└────┴────┴────┴────┘
+45.
+,
+└────┴────┴────┴────┘
+46. Rok
+47.
+,
+└────┴────┴────┴────┘
+48. Rok
+49.
+,
+└────┴────┴────┴────┘
+50. Rok
+51.
+,
+└────┴────┴────┴────┘
+52. Rok
+53.
+,
+└────┴────┴────┴────┘
+54. Rok
+55.
+,
+└────┴────┴────┴────┘
+56. Rok
+57.
+,
+└────┴────┴────┴────┘
+58. Rok
+59.
+,
+└────┴────┴────┴────┘
+60. Rok
+61.
+,
+└────┴────┴────┴────┘
+62. Rok
+Razem łączne odliczenia
+,
+,
+40. Rok
+44. Rok
+Koszty kwalifikowane nieodliczone
+w poprzednich latach podlegające
+odliczeniu w roku podatkowym
+na podstawie art. 26e ust. 8 ustawy
+( (obejmuje rodzaje kosztów wykazane
+w poz.33-36)4)
+,
+,
+Suma kwot z poz. 33-36.
+Suma kwot z poz. 32 i 37.
+Koszty kwalifikowane nieodliczone
+w poprzednich latach podlegające
+odliczeniu w roku podatkowym
+na podstawie art. 26e ust. 8 ustawy
+( (obejmuje rodzaje kosztów wykazane
+w poz.13-30)4)
+63.
+,
+└────┴────┴────┴────┘
+Suma kwot z poz. 38-63.
+Koszty kwalifikowane do odliczenia w roku podatkowym
+Jeżeli kwota z poz. 64 jest większa od odpowiedniej kwoty wykazanej w załączniku PIT/B, należy
+wpisać kwotę wykazaną w załączniku PIT/B; w przeciwnym wypadku należy wpisać kwotę z poz. 64.
+64.
+,
+65.
+,
+Kwota przysługująca podatnikowi na podstawie art. 26ea ust. 1 i 2 ustawy
+66.
+Kwota podlegająca zwrotowi do urzędu skarbowego na podstawie art. 26ea ust. 5a ustawy 5)
+67.
+,
+,
+PIT/BR
+(7)
+2/4
+gr
+gr
+POLTAX
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+C. RODZAJE DZIAŁALNOŚCI BADAWCZO-ROZWOJOWEJ, W RAMACH KTÓRYCH
+SĄ PONOSZONE KOSZTY KWALIFIKOWANE PRZYSŁUGUJĄCE PODATNIKOWI,
+POSIADAJĄCEMU STATUS CENTRUM BADAWCZO-ROZWOJOWEGO, O KTÓRYM MOWA
+W ART. 26E UST. 3A USTAWY (wypełniają podatnicy, którzy zaznaczyli kwadrat nr 1 w poz. 9)
+C.1. ODLICZENIA WEDŁUG PROWADZONYCH BADAŃ NAUKOWYCH, PRAC ROZWOJOWYCH
+LUB PONIESIONYCH WYDATKÓW, O KTÓRYCH MOWA W ART. 26E UST. 2 PKT 5 USTAWY
+(kwota odliczeń wykazanych w poz. 68-71 nie może przekroczyć sumy kwot z poz. 37 i 53-63)
+zł,
+Odliczenia z tytułu prac rozwojowych
+gr
+68.
+,
+Odliczenia z tytułu badań naukowych:
+zł,
+Badania podstawowe
+69.
+Badania aplikacyjne6)
+70.
+gr
+,
+,
+Odliczenia z tytułu uzyskania i utrzymania patentu, prawa ochronnego na wzór użytkowy,
+prawa z rejestracji wzoru przemysłowego
+71.
+,
+D. DANE SPÓŁKI NIEBĘDĄCEJ OSOBĄ PRAWNĄ (POSIADAJĄCEJ STATUS CENTRUM
+BADAWCZO-ROZWOJOWEGO), KTÓREJ PODATNIK JEST WSPÓLNIKIEM7), ORAZ
+ODLICZENIA WEDŁUG PROWADZONYCH BADAŃ NAUKOWYCH, PRAC ROZWOJOWYCH
+LUB PONIESIONYCH WYDATKÓW, O KTÓRYCH MOWA W ART. 26E UST. 2 PKT 5 USTAWY
+D.1. DANE SPÓŁKI
+72. Nazwa pełna
+73. Identyfikator podatkowy NIP
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+74. Spółka jest mikroprzedsiębiorcą, małym lub średnim przedsiębiorcą w rozumieniu odrębnych przepisów (zaznaczyć właściwy kwadrat)
+❑ 1. tak
+❑ 2. nie
+D.1.1. ODLICZENIA WEDŁUG PROWADZONYCH BADAŃ NAUKOWYCH, PRAC ROZWOJOWYCH
+LUB PONIESIONYCH WYDATKÓW, O KTÓRYCH MOWA W ART. 26E UST. 2 PKT 5 USTAWY
+(kwota odliczeń wykazanych w poz. 75-78 nie może przekroczyć sumy kwot z poz. 37 i 53-63)8)
+zł,
+Odliczenia z tytułu prac rozwojowych
+gr
+75.
+,
+Odliczenia z tytułu badań naukowych:
+Badania podstawowe
+76.
+Badania aplikacyjne6)
+77.
+,
+,
+Odliczenia z tytułu uzyskania i utrzymania patentu, prawa ochronnego na wzór użytkowy,
+prawa z rejestracji wzoru przemysłowego
+78.
+,
+E. RODZAJE DZIAŁALNOŚCI BADAWCZO-ROZWOJOWEJ, W RAMACH KTÓRYCH
+SĄ PONOSZONE KOSZTY KWALIFIKOWANE
+79. Badania naukowe (zaznaczyć właściwy kwadrat):
+❑1. tak
+❑2. nie
+80. Prace rozwojowe (zaznaczyć właściwy kwadrat):
+❑1. tak
+❑2. nie
+E.1. RODZAJE PROWADZONYCH BADAŃ NAUKOWYCH (wypełniają podatnicy, którzy zaznaczyli kwadrat nr 2
+w poz. 9 oraz kwadrat nr 1 w poz. 79)
+81. Rodzaj badań naukowych (zaznaczyć właściwy kwadrat lub właściwe kwadraty):
+❑ 1. badania podstawowe
+❑ 2. badania aplikacyjne
+6)
+PIT/BR(7) 3/4
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM
+POLTAX
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+F. DANE JEDNOSTKI NAUKOWEJ9) Wypełniają podatnicy, którzy zaznaczyli kwadrat nr 1 w poz. 81.
+F.1. DANE JEDNOSTKI NAUKOWEJ (1)
+F.1.1. DANE IDENTYFIKACYJNE
+82. Nazwa pełna
+F.1.2. ADRES SIEDZIBY
+84. Województwo
+83. Kraj
+86. Gmina
+85. Powiat
+87. Ulica
+88. Nr domu
+90. Miejscowość
+89. Nr lokalu
+91. Kod pocztowy
+F.2. DANE JEDNOSTKI NAUKOWEJ (2)
+F.2.1. DANE IDENTYFIKACYJNE
+82 Nazwa pełna
+F.2.2. ADRES SIEDZIBY
+83. Kraj
+84.Województwo
+86. Gmina
+85. Powiat
+87. Ulica
+88. Nr domu
+90. Miejscowość
+89. Nr lokalu
+91. Kod pocztowy
+F.3. DANE JEDNOSTKI NAUKOWEJ (3)
+F.3.1. DANE IDENTYFIKACYJNE
+82 Nazwa pełna
+F.3.2. ADRES SIEDZIBY
+83. Kraj
+84.Województwo
+86. Gmina
+85. Powiat
+87. Ulica
+88. Nr domu
+90. Miejscowość
+89. Nr lokalu
+91. Kod pocztowy
+Objaśnienia
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+8)
+9)
+Należy podać kolejny numer załącznika PIT/BR.
+W przypadku gdy uzyskanie lub utrata statusu centrum badawczo-rozwojowego nastąpiła w ciągu roku podatkowego, którego dotyczy zeznanie, należy wskazać
+koszty kwalifikowane podlegające odliczeniu w podziale na koszty poniesione w okresie posiadania statusu centrum badawczo–rozwojowego oraz
+w pozostałym okresie.
+Wysokość dodatkowych kosztów kwalifikowanych, o których mowa w art. 26e ust. 3a ustawy, przysługujących podatnikowi posiadającemu status centrum badawczorozwojowego, nie może przekroczyć 10% przychodów (osiągniętych w roku podatkowym).
+Odliczenie przysługuje w kolejnych, następujących po sobie sześciu latach podatkowych, następujących bezpośrednio po roku, w którym podatnik poniósł koszty
+kwalifikowane i skorzystał lub miał prawo skorzystać z odliczenia.
+Podatnik jest obowiązany do zwrotu wykazanej w zeznaniu kwoty przysługującej mu na podstawie art. 26ea ust. 1 lub 2 ustawy, jeżeli przed upływem trzech lat
+podatkowych, licząc od końca roku podatkowego, za który złożył to zeznanie, zlikwiduje działalność gospodarczą lub zostanie postawiony w stan upadłości albo spółka
+niebędąca osobą prawną, której jest wspólnikiem, z której działalnością związany był zwrot, zostanie postawiona w stan likwidacji lub upadłości. Podatnik jest
+obowiązany w zeznaniu składanym za rok podatkowy, w którym wystąpiły te okoliczności, do zwiększenia podatku o kwotę zwrotu, a w razie wystąpienia nadpłaty - do
+jej zmniejszenia o tę kwotę.
+Należy wypełnić również w przypadku prowadzonych badań stosowanych lub badań przemysłowych, które funkcjonowały do dnia 30 września 2018 r.
+Wypełnia podatnik, który jest wspólnikiem spółki niebędącej osobą prawną posiadającej status centrum badawczo-rozwojowego, o którym mowa w art. 26e ust. 3a
+ustawy, która w roku podatkowym poniosła koszty kwalifikowane odliczane w roku podatkowym przez podatnika.
+W przypadku wykazania kwot w poz. 68-71 oraz poz. 75-78 ogólna kwota odliczeń nie może przekroczyć sumy kwot z poz. 37 i 53-63.
+Jednostka naukowa w rozumieniu ustawy z dnia 30 kwietnia 2010 r. o zasadach finansowania nauki (Dz. U. z 2018 r. poz. 87), w brzmieniu obowiązującym do dnia 30
+września 2018 r., z którą podatnik zawarł umowę lub porozumienie, na podstawie której(ego) są prowadzone badania podstawowe. W przypadku gdy część F jest
+niewystarczająca do podania danych o wszystkich jednostkach naukowych, z którymi podatnik zawarł umowę lub porozumienie, należy wypełnić kolejny(e) załącznik(i)
+PIT/BR, podając w nim(nich) tylko identyfikator podatkowy NIP podatnika oraz brakujące dane w części F. Przez jednostkę naukową rozumie się również podmiot,
+o którym mowa w art. 7 ust. 1 pkt 1, 2 i 4-8 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce (Dz. U. z 2023 r. poz. 742, z późn. zm.).
+PIT/BR
+(7)
+4/4

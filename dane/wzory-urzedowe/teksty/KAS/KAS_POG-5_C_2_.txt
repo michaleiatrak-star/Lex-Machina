@@ -1,0 +1,138 @@
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA ORGAN. WYPEŁNIĆ NA MASZYNIE, KOMPUTEROWO LUB RĘCZNIE, DUŻYMI,
+DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+1. Identyfiktor Podatkowy NIP podatnika
+2. Nr dokumentu
+3. Status
+POG-5/C
+ZAŁĄCZNIK DO DEKLARACJI DLA PODATKU OD GIER POG-5
+za
+4. Miesiąc
+5. Rok
+Załącznik jest przeznaczony dla podatników podatku od gier urządzających gry objęte monopolem państwa.
+A. DANE IDENTYFIKACYJNE PODATNIKA
+6. Nazwa pełna
+7. REGON
+B. DANE O REALIZACJI MONOPOLU PAŃSTWA
+8. Dane o utworzeniu jednoosobowej spółki Skarbu Państwa - art. 5 ust. 2
+ustawy
+9. Data utworzenia (dzień - miesiąc - rok)
+
+
+C. WYSOKOŚĆ WPŁAT DZIENNYCH PODATKU OD GIER LICZBOWYCH
+zł
+Wpłaty dzienne podatku od gier liczbowych dokonane za okres, którego dotyczy deklaracja
+10.
+Kwotę tę należy przenieść do poz. 29 deklaracji POG-5
+D. OBLICZENIE WYSOKOŚCI PODATKU OD GIER
+Podstawa
+opodatkowania
+Rodzaj gry hazardowej
+Wysokość podatku
+Stawka podatku
+zł
+zł
+11.
+D.1
+D.2
+D.3
+Gry liczbowe
+Gry inne niż
+urządzane
+przez sieć
+Internet
+14.
+Gry liczbowe
+D.6
+Loterie pieniężne
+18.
+20.
+21.
+24.
+27.
+30.
+31.
+%
+32.
+33.
+Gry cylindryczne1)
+Gry w karty 1)
+28.
+%
+29.
+D.10
+25.
+%
+Gra telebingo
+Gry odpowiadające
+zasadom gier na
+automatach1)
+22.
+%
+26.
+D.9
+19.
+%
+23.
+D.8
+16.
+%
+17.
+D.5
+Gry urządzane
+przez sieć
+Internet
+15.
+Gra telebingo
+Gry na automatach
+(w salonach gier)1)
+13.
+%
+Loterie pieniężne
+D.4
+D.7
+12.
+34.
+%
+35.
+36.
+37.
+%
+38.
+39.
+40.
+%
+POG-5/C(2)
+1/2
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD CELNY. WYPEŁNIĆ NA MASZYNIE, KOMPUTEROWO LUB RĘCZNIE, DUŻYMI,
+DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+D.11
+Gra w kości1)
+D.12
+Gra bingo pieniężne
+D.13
+Loterie fantowe
+D.14
+Gra bingo fantowe
+41.
+42.
+43.
+%
+44.
+45.
+46.
+%
+47.
+48.
+49.
+%
+50.
+51.
+52.
+%
+53.
+Razem
+Suma kwot podatku z wierszy od D.1 do D.14. Kwotę tę należy przenieść do poz. 25 deklaracji POG-5
+1)
+W przypadku gdy suma wypłaconych lub uzyskanych wygranych jest wyższa niż suma wpłaconych stawek, w kolumnie Podstawa opodatkowania należy wpisać 0.
+POG-5/C(2)
+2/2

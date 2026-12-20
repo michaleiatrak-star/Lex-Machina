@@ -1,0 +1,168 @@
+INSTRUKCJA WYPEŁNIANIA ZGŁOSZENIA PODATNIKA INFORMUJĄ CEGO W ZAKRESIE
+SZCZEGÓLNEJ PROCEDURY IMPORTU ROZLICZANIA VAT (VII-R)
+Objaśnienia ogólne:
+1. Zgłoszenie podatnika informują ce w zakresie szczególnej procedury importu
+składane jest za pomocą środków komunikacji elektronicznej, wyłą cznie poprzez
+system e-Deklaracje. Jest to formularz interaktywny.
+2. Formularz moż na znaleź ć na stronie internetowej Portalu Podatkowego:
+http://www.podatki.gov.pl/vat/e-deklaracje-vat/formularze-vat/#VII-R, w zakładce
+Formularze elektroniczne VAT.
+3. Zgłoszenie składa:
+- podatnik, który ma zamiar w ramach szczególnej procedury importu rozliczać
+podatek VAT lub
+- pośrednik, który po zarejestrowaniu się do szczególnej procedury importu
+wnioskuje o rejestrację podatnika, na którego rzecz bę dzie wykonywał rolę
+pośrednika w szczególnej procedurze importu.
+4.
+Informacje jak prawidłowo złoż yć zgłoszenie przez system e-Deklaracje dostę pne
+są na stronie https://www.podatki.gov.pl/vat/e-deklaracje-vat/.
+5.
+Zgłoszenie powinno zostać podpisane wyłą cznie przy uż yciu podpisu
+kwalifikowanego, który jest przeznaczony dla formularzy interaktywnych.
+Objaśnienia szczegółowe:
+A. MIEJSCE I CEL SKŁADANIA ZGŁOSZENIA
+1.
+Zgłoszenie powinno być skierowane do Naczelnika Drugiego Urzę du Skarbowego
+Warszawa-Ś ródmieście, który pełni rolę pań stwa członkowskiego identyfikacji
+w szczególnej procedurze VAT-IOSS.
+2. Cel złoż enia zgłoszenia (należ y zaznaczyć właściwy kwadrat) moż e być :
+- rejestracja podatnika do szczególnej procedury importu (podatnik samodzielnie
+lub przez pośrednika),
+- aktualizacja danych podatnika oraz
+- wyrejestrowanie się podatnika ze szczególnej procedury importu.
+Pole jest obowią zkowe.
+3. Data wypełnienia zgłoszenia. Należ y wpisać datę wypełnienia wniosku przez
+wnioskodawcę . Pole jest obowią zkowe.
+B. DANE PODATNIKA
+B.1. DANE IDENTYFIKACYJNE
+1. Nazwa podatnika
+Należ y podać nazwę podatnika. W przypadku rejestracji bez pośrednika należ y podać
+dane podatnika. W przypadku rejestracji przez pośrednika, należ y podać nazwę
+podatnika, którego pośrednik bę dzie reprezentować w ramach procedury szczególnej.
+1
+2. Indywidualny numer identyfikacyjny pośrednika nadany zgodnie z art. 138 ust. 7 pkt 3
+ustawy o VAT
+Jeż eli podatnik jest reprezentowany przez pośrednika to należ y podać numer
+pośrednika w procedurze importu.
+3. Nazwa (-y) handlowa (-e), jeśli inna (-e) niż nazwa podatnika
+Należ y podać nazwę (-y) handlową (-e), jeśli róż ni (-ą ) się od nazwy podatnika.
+4. Pań stwo, w którym podatnik posiada siedzibę działalności gospodarczej
+Należ y wybrać pań stwo, w którym znajduje się siedziba działalności gospodarczej
+podatnika.
+5.Numer identyfikacji podatkowej przyznany w Rzeczpospolitej Polskiej, o ile istnieje
+Należ y podać NIP, jeśli został nadany.
+6. Numer identyfikacji podatkowej przyznany w innym pań stwie siedziby działalności
+gospodarczej
+Należ y podać zagraniczny numer VAT, nadany w pań stwie siedziby działalności
+gospodarczej. .
+7. Podatnik ułatwia dostawy towarów poprzez uż ycie interfejsu elektronicznego, zgodnie
+z art. 7a ust. 1 ustawy
+Należ y zaznaczyć to pole, jeż eli zgodnie z podaną podstawą prawną podatnik ułatwia
+dostawy towarów poprzez uż ycie interfejsu elektronicznego. Wię cej informacji na ten
+temat
+moż na
+znaleź ć
+w
+objaśnieniach
+podatkowych
+pod
+linkiem:
+https://www.podatki.gov.pl/vat/abc-vat/procedury/punkt-kompleksowej-obslugi-ossi-ioss/.
+B.2. ADRES POCZTOWY PODATNIKA
+1. Adres pocztowy podatnika
+Należ y podać kraj, miejscowość , kod pocztowy, ulicę , numer domu oraz numer lokalu,
+adresu podatnika.
+B.3. DANE KONTAKTOWE
+1. Numer telefonu
+Należ y podać aktualny numer telefonu do kontaktu.
+2. Adres poczty elektronicznej podatnika
+Należ y podać aktualny i poprawny adres poczty elektronicznej (e-mail) do kontaktu.
+2
+3. Strona (-y) internetowa (-e) podatnika
+Jeśli podatnik posiada stronę lub strony internetowe, to należ y podać ich adres (-y).
+4. Osoba odpowiedzialna za kontakty
+Należ y podać imię i nazwisko osoby do kontaktu.
+B.4. SZCZEGÓŁY DOTYCZĄ CE RACHUNKU BANKOWEGO
+1. Nazwa właś ciciela rachunku
+Należ y podać właściciela rachunku bankowego.
+2. Numer BIC
+Podanie numeru BIC nie jest obowią zkowe.
+3. Numer IBAN
+Należ y podać numer IBAN. Pole obowią zkowe. Z uwagi na to, ż e wpłaty w procedurze
+OSS odbywają się w walucie EUR, rekomendowane jest podanie numeru rachunku w
+tej walucie. Ponadto, wszelkie zwroty do podatnika dokonywane są w walucie EUR co
+przy wyborze takie rachunku pozwoli unikną ć przewalutowania przekazanych środków
+na rachunek docelowy.
+B.5.
+STAŁE MIEJSCA PROWADZENIA DZIAŁALNOŚ CI
+PAŃ STWACH CZŁONKOWSKICH UNII EUROPEJSKIEJ
+GOSPODARCZEJ
+W
+INNYCH
+1. Pań stwo nadawcy numeru
+Należ y podać pań stwo, które nadało numer identyfikacyjny VAT lub numer
+identyfikacji podatkowej.
+2. Numer identyfikacyjny VAT
+Należ y podać numer identyfikacyjny VAT nadany w kraju stałego miejsca prowadzenia
+działalności gospodarczej, wskazanym w pkt 27.
+3. Numer identyfikacji podatkowej (jeśli brak numeru identyfikacyjnego VAT)
+W przypadku braku numeru identyfikacyjnego VAT należ y podać numer identyfikacji
+podatkowej nadany przez pań stwo członkowskie, w którym podatnik posiada stałe
+miejsce prowadzenia działalności gospodarczej, inne niż pań stwo członkowskie
+identyfikacji (wskazane w pkt 27).
+4. Nazwa handlowa
+Należ y podać nazwę przedsię biorstwa.
+5. Adres pocztowy stałego miejsca prowadzenia działalności gospodarczej
+3
+Należ y podać kraj, miejscowość , kod pocztowy, ulicę , numer domu oraz numer lokalu,
+stałego miejsca prowadzenia działalności gospodarczej podatnika.
+B.6. INDYWIDUALNE NUMERY IDENTYFIKACYJNE VAT NADANE PRZEZ INNE PAŃ STWA
+CZŁONKOWSKIE IDENTYFIKACJI ZGODNIE Z ART. 362, 369D LUB 369Q DYREKTYWY
+2006/112/WE, JEŚ LI POPRZEDNIO KORZYSTANO LUB OBECNIE KORZYSTA SIĘ Z JEDNEJ
+Z PROCEDUR SZCZEGÓLNYCH ROZLICZANIA VAT
+1. Pań stwo nadawcy numeru
+Należ y podać pań stwo jeż eli uprzednio lub obecnie podatnik zarejestrowany jest do
+jednej ze szczególnych procedur (unijna, nieunijna, importu).
+2. Numer identyfikacyjny VAT procedury unijnej
+Należ y podać numer VAT w ramach procedury unijnej, jeśli podatnik uprzednio był
+lub obecnie jest zarejestrowany do procedury unijnej.
+3. Numer identyfikacyjny VAT procedury nieunijnej
+Należ y podać numer VAT w ramach procedury nieunijnej, jeśli podatnik uprzednio był
+lub obecnie jest zarejestrowany do procedury nieunijnej.
+4. Numer identyfikacyjny VAT procedury importu
+Należ y podać numer VAT w ramach procedury importu, jeśli podatnik uprzednio był
+zarejestrowany do procedury importu.
+B.7. ZMIANA PAŃ STWA CZŁONKOWSKIEGO IDENTYFIKACJI (WSKAZANIE NUMERU VAT, POD
+KTÓRYM PODATNIK KORZYSTAŁ Z PROCEDURY IMPORTU PRZED ZMIANĄ PAŃ STWA
+CZŁONKOWSKIEGO IDENTYFIKACJI NA RZECZPOSPOLITĄ POLSKĄ )
+1. Pań stwo nadawcy numeru
+Należ y podać pań stwo, w którym podatnik był zarejestrowany do procedury importu
+przed zmianą pań stwa członkowskiego identyfikacji na Rzeczpospolitą Polską .
+2. Numer identyfikacyjny VAT procedury importu
+Należ y podać numer, który został nadany w kraju wskazanym w polu B.7 pkt 41.
+C. WYREJESTROWANIE
+Przyczyna wyrejestrowania:
+1. Podatnik powiadamia o zaprzestaniu dokonywania sprzedaż y obję tej procedurą
+importu
+Jeż eli powodem wyrejestrowania jest zaprzestanie przez podatnika sprzedaż y na
+odległość towarów importowanych, należ y zaznaczyć to pole.
+Takie zmiany należ y zgłosić do 10 dnia miesią ca nastę pują cego po tym zdarzeniu.
+2. Podatnik powiadamia, ż e nie spełnia już warunków dla korzystania
+z procedury importu
+Jeż eli powodem wyrejestrowania jest niespełnienie przez podatnika warunków do
+korzystania ze szczególnej procedury importu, należ y zaznaczyć to pole.
+Takie zmiany należ y zgłosić do 10 dnia miesią ca nastę pują cego po tym zdarzeniu.
+4
+3. Podatnik rezygnuje ze stosowania procedury importu
+Jeż eli powodem wyrejestrowania jest rezygnacja podatnika z rozliczania VAT
+w szczególnej procedurze importu, należ y zaznaczyć to pole.
+Takie zmiany należ y zgłosić co najmniej 15 dni przed koń cem miesią ca
+poprzedzają cego miesią c, w którym zamierzano zaprzestać stosowania procedury.
+4. Podatnik zmienia pań stwo członkowskie identyfikacji
+Jeż eli powodem wyrejestrowania jest zmiana pań stwa członkowskiego identyfikacji,
+należ y zaznaczyć to pole.
+Takie zmiany należ y zgłosić do 10 dnia miesią ca nastę pują cego po tym zdarzeniu.
+5. Data, od której obowią zywać bę dzie zmiana
+W pozycji Data, od kiedy ma obowią zywać zmiana należ y wskazać zawsze 1 dzień
+kolejnego miesią ca.
+5

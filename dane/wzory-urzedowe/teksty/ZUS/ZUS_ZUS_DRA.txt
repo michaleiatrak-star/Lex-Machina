@@ -1,0 +1,620 @@
+PŁATNIK WYPEŁNIA POLA W WYZNACZONYCH KRATKACH KOMPUTEROWO, NA MASZYNIE LUB RĘCZNIE
+DUŻYMI DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM
+ZAKŁAD UBEZPIECZEŃ
+SPOŁECZNYCH
+
+ZUS DRA
+
+I. DANE ORGANIZACYJNE
+
+strona:
+
+1
+
+DEKLARACJA ROZLICZENIOWA
+
+02. Identyfikator deklaracji (numer / mm / rrrr)
+
+01. Termin przysyłania
+deklaracji i raportów
+03. Data nadania (dd / mm / rrrr)
+
+04. Nalepka „R”
+
+II. DANE IDENTYFIKACYJNE PŁATNIKA SKŁADEK
+
+01. Numer NIP (wpisać bez kresek)
+03. Numer PESEL 1)
+
+02. Numer REGON
+
+05. Seria i numer dokumentu
+
+04. Rodzaj dokumentu:
+jeśli dowód osobisty, wpisać 1,
+jeśli paszport - 2
+
+06. Nazwa skrócona
+07. Nazwisko
+08. Imię pierwsze
+
+
+
+III. INNE INFORMACJE
+
+01. Liczba ubezpieczonych
+
+02. Wniosek pracodawcy o dofinansowanie
+składek za osoby niepełnosprawne
+ze środków PFRON i budżetu państwa 2)
+
+09. Data urodzenia (dd / mm / rrrr)
+
+03. Stopa procentowa składek
+na ubezpieczenie wypadkowe
+
+,
+
+%
+
+SUMY
+SKŁADEK
+
+IV. ZESTAWIENIE NALEŻNYCH SKŁADEK NA UBEZPIECZENIA SPOŁECZNE ORAZ ŹRÓDEŁ FINANSOWANIA
+
+01.
+
+Kwota składek
+na ubezpieczenie emerytalne
+
+SKŁADKI FINANSOWANE PRZEZ:
+SUMY
+SKŁADEK
+
+Kwota składek
+na ubezpieczenia rentowe
+
+02.
+
+zł , gr
+
+07. płatnika składek
+10. budżet państwa
+
+05. ubezpieczonych
+
+zł , gr
+
+08. płatnika składek
+
+zł , gr
+
+11. budżet państwa
+
+zł , gr
+
+13. PFRON 2)
+16. Fundusz Kościelny
+
+14. PFRON 2)
+
+zł , gr
+
+06. (p. 04 + p. 05)
+
+zł , gr
+zł , gr
+
+zł , gr
+
+Kwota składek
+na ubezpieczenie wypadkowe
+
+20.
+
+23. ubezpieczonych
+
+zł , gr
+
+zł , gr
+Suma kwot składek na ubezpieczenia
+chorobowe i wypadkowe
+21. (p. 19 + p. 20)
+
+zł , gr
+zł , gr
+27. (p. 25 + p. 26)
+
+zł , gr
+3)
+
+zł , gr
+
+24. (p. 22 + p. 23)
+
+26. płatnika składek
+
+zł , gr
+29. budżet państwa
+
+zł , gr
+30. (p. 28 + p. 29)
+
+zł , gr
+32. PFRON 2)
+
+zł , gr
+33. (p. 31 + p. 32)
+
+zł , gr
+34. Fundusz Kościelny
+
+18. (p. 16 + p. 17)
+
+zł , gr
+
+25. płatnika składek
+
+zł , gr
+zł , gr
+
+zł , gr
+
+22. ubezpieczonych
+
+31. PFRON 2)
+
+12. (p. 10 + p. 11)
+
+zł , gr
+
+zł , gr
+
+zł , gr
+
+09. (p. 07 + p. 08)
+
+zł , gr
+
+15. (p. 13 + p. 14)
+
+17. Fundusz Kościelny
+
+Kwota składek
+na ubezpieczenie chorobowe
+
+28. budżet państwa
+
+zł , gr
+
+zł , gr
+
+zł , gr
+
+19.
+
+Suma kwot składek na ubezpieczenia
+emerytalne i rentowe
+03. (p. 01 + p. 02)
+
+zł , gr
+
+04. ubezpieczonych
+
+SKŁADKI FINANSOWANE PRZEZ:
+
+II. D ANE IDENTYFIKACYJNE
+PŁATNIKA SKŁADEK
+
+05. Znak i numer decyzji pokontrolnej
+
+zł , gr
+35. Fundusz Kościelny
+
+zł , gr
+
+zł , gr
+36. (p. 34 + p. 35)
+
+zł , gr
+
+zł , gr
+
+37. Kwota składek na ubezpieczenia społeczne,
+które powinien przekazać płatnik składek (p. 06 + p. 09 + p. 24 + p. 27)
+
+zł , gr
+
+V. ZESTAWIENIE WYPŁACONYCH ŚWIADCZEŃ PODLEGAJĄCYCH ROZLICZENIU W CIĘŻAR SKŁADEK NA UBEZPIECZENIA SPOŁECZNE
+01. Kwota wypłaconych
+świadczeń z ubezpieczenia
+chorobowego
+
+zł , gr
+
+03. Kwota wypłaconych
+świadczeń z ubezpieczenia
+wypadkowego
+
+zł , gr
+
+02. Kwota wynagrodzenia
+należnego płatnikowi składek
+od wypłaconych świadczeń
+z ubezpieczenia chorobowego
+
+zł , gr
+
+04. Kwota wypłaconych
+świadczeń finansowanych
+z FUS 4)
+
+zł , gr
+
+05. Łączna kwota do potrącenia
+(p. 01 + p. 02 + p. 03 + p. 04)
+
+zł , gr
+
+PŁATNIK WYPEŁNIA POLA W WYZNACZONYCH KRATKACH KOMPUTEROWO, NA MASZYNIE LUB RĘCZNIE
+DUŻYMI DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM
+ZAKŁAD UBEZPIECZEŃ
+SPOŁECZNYCH
+
+ZUS DRA
+
+strona:
+
+2
+
+DEKLARACJA ROZLICZENIOWA
+
+VI. ZESTAWIENIE NALEŻNYCH SKŁADEK NA UBEZPIECZENIE ZDROWOTNE
+01. Kwota należnych składek finansowana przez płatnika składek 5)
+
+zł , gr
+
+02. Kwota należnych składek finansowana przez ubezpieczonych
+
+zł , gr
+
+03. Kwota należnych składek finansowana przez Fundusz Kościelny
+
+zł , gr
+
+04. Kwota należnych składek finansowana z budżetu państwa
+bezpośrednio do ZUS
+
+zł , gr
+
+05. Kwota należnych składek do przekazania przez płatnika składek
+(p. 01 + p. 02)
+
+zł , gr
+zł , gr
+
+06. Kwota należnego wynagrodzenia dla płatnika składek 6)
+
+zł , gr
+
+07. Kwota do zapłaty (p. 05 – p. 06)
+
+VII. ZESTAWIENIE NALEŻNYCH SKŁADEK NA FP I FS ORAZ FGŚP
+
+zł , gr
+
+01. Kwota należnych składek na Fundusz Pracy
+i Fundusz Solidarnościowy 7)
+02. Kwota należnych składek
+na Fundusz Gwarantowanych
+Świadczeń Pracowniczych
+
+03. Kwota do zapłaty (p. 01 + p. 02)
+
+zł , gr
+
+zł , gr
+
+VIII. ZESTAWIENIE NALEŻNYCH SKŁADEK NA FUNDUSZ EMERYTUR POMOSTOWYCH
+01. Liczba pracowników, za których
+jest opłacana składka na Fundusz
+Emerytur Pomostowych
+
+03. Suma należnych składek na
+Fundusz Emerytur Pomostowych
+
+02. Liczba stanowisk pracy
+w szczególnych warunkach
+lub o szczególnym charakterze
+
+zł , gr
+
+IX. ZESTAWIENIE NALEŻNYCH SKŁADEK DO ZWROTU/ZAPŁATY (p. IV.37 + p. VI.07 + p. VII.03 + p. VIII.03 – p. V.05)
+01. Kwota do zwrotu przez ZUS 8)
+
+02. Kwota do zapłaty
+
+zł , gr
+
+zł , gr
+
+X. DEKLARACJA DOCHODU (wypełniają osoby, które opłacają składki wyłącznie za siebie)
+01. Kod tytułu ubezpieczenia
+02. Podstawa wymiaru składek na
+ubezpieczenia emerytalne i rentowe
+
+zł , gr
+
+03. Podstawa wymiaru składek
+na ubezpieczenie chorobowe
+
+zł , gr
+
+04. Podstawa wymiaru składek
+na ubezpieczenie wypadkowe
+
+zł , gr
+
+05. Podstawa wymiaru składek
+na ubezpieczenie zdrowotne
+
+zł , gr
+
+
+
+
+
+06. Informacja o przekroczeniu rocznej podstawy
+wymiaru składek na ubezpieczenia emerytalne i rentowe
+
+XI. FORMA OPODATKOWANIA OBOWIĄZUJĄCA W DANYM MIESIĄCU ORAZ PRZYCHÓD I DOCHÓD Z DZIAŁALNOŚCI GOSPODARCZEJ
+DLA CELÓW WYLICZENIA SKŁADKI MIESIĘCZNEJ NA UBEZPIECZENIE ZDROWOTNE
+01. Forma opodatkowania:
+zasady ogólne – podatek według skali
+02. Kwota dochodu uzyskanego w miesiącu
+bezpośrednio poprzedzającym miesiąc,
+za który dokonywane jest rozliczenie
+
+03. Podstawa wymiaru składki
+na ubezpieczenie zdrowotne
+
+zł , gr
+05. Forma opodatkowania:
+zasady ogólne – podatek liniowy
+06. Kwota dochodu uzyskanego w miesiącu
+bezpośrednio poprzedzającym miesiąc,
+za który dokonywane jest rozliczenie
+
+zł , gr
+07. Podstawa wymiaru składki
+na ubezpieczenie zdrowotne
+
+zł , gr
+09. Forma opodatkowania:
+karta podatkowa
+10. Podstawa wymiaru składki
+na ubezpieczenie zdrowotne
+
+04. Kwota należnej składki
+
+08. Kwota należnej składki
+
+zł , gr
+11. Kwota należnej składki
+
+zł , gr
+
+zł , gr
+
+zł , gr
+
+zł , gr
+
+PŁATNIK WYPEŁNIA POLA W WYZNACZONYCH KRATKACH KOMPUTEROWO, NA MASZYNIE LUB RĘCZNIE
+DUŻYMI DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM
+ZAKŁAD UBEZPIECZEŃ
+SPOŁECZNYCH
+
+ZUS DRA
+
+strona:
+
+3
+
+DEKLARACJA ROZLICZENIOWA
+
+12. Forma opodatkowania:
+ryczałt od przychodów ewidencjonowanych
+13. Suma przychodów w bieżącym roku kalendarzowym 9)
+
+zł , gr
+14. Deklaracja opłacania składek na podstawie przychodów uzyskanych w poprzednim roku kalendarzowym (zaznacz X, jeśli chcesz ustalać składkę
+na ubezpieczenie zdrowotne na podstawie przychodów uzyskanych w poprzednim roku kalendarzowym)
+15. Kwota przychodów z działalności gospodarczej
+16. Podstawa wymiaru składki
+17. Kwota należnej składki
+uzyskanych w ubiegłym roku kalendarzowym 10)
+na ubezpieczenie zdrowotne
+(podaj w przypadku zaznaczenia p. 14)
+
+zł , gr
+
+zł , gr
+
+zł , gr
+
+18. Bez formy opodatkowania
+19. Podstawa wymiaru składki
+na ubezpieczenie zdrowotne
+
+20. Kwota należnej składki
+
+zł , gr
+
+zł , gr
+
+XII. ROCZNE ROZLICZENIE SKŁADKI NA UBEZPIECZENIE ZDROWOTNE 11)
+
+r
+
+r
+
+r
+
+r
+
+01. Rozliczenie składki zdrowotnej za rok
+
+02. Zmiana formy opodatkowania od stycznia 2022 roku 12)
+
+03. Zmiana formy opodatkowania od lipca 2022 roku 13)
+
+04. Forma opodatkowania: zasady ogólne – podatek według skali
+05. Kwota dochodu osiągniętego z działalności gospodarczej w roku, którego dotyczy roczne rozliczenie
+
+zł , gr
+06. Przy ustalaniu rocznej podstawy wymiaru składki zostały uwzględnione przychody i koszty uzyskania tych przychodów związane z odpłatnym zbyciem
+składników majątku (środki trwałe i wartości niematerialne i prawne) 14)
+07. Kwota należnego podatku za rok, za który dokonywane jest roczne rozliczenie 15)
+
+zł , gr
+08. Roczna podstawa wymiaru składki
+
+zł , gr
+09. Roczna składka
+
+zł , gr
+10. Suma miesięcznych należnych składek wynikająca ze złożonych dokumentów za rok, którego dotyczy roczne rozliczenie
+
+zł , gr
+11. Kwota do dopłaty (p. 09 – p. 10) 16)
+
+12. Kwota do zwrotu (p. 10 – p. 09) 17)
+
+zł , gr
+
+zł , gr
+
+13. Forma opodatkowania: zasady ogólne – podatek liniowy
+14. Kwota dochodu osiągniętego z działalności gospodarczej w roku, którego dotyczy roczne rozliczenie
+
+zł , gr
+15. Przy ustalaniu rocznej podstawy wymiaru składki zostały uwzględnione przychody i koszty uzyskania tych przychodów związane z odpłatnym zbyciem
+składników majątku (środki trwałe i wartości niematerialne i prawne) 14)
+16. Roczna podstawa wymiaru składki
+
+zł , gr
+17. Roczna składka
+
+zł , gr
+18. Suma miesięcznych należnych składek wynikająca ze złożonych dokumentów za rok, którego dotyczy roczne rozliczenie
+
+zł , gr
+19. Kwota do dopłaty (p. 17 – p. 18) 16)
+
+zł , gr
+
+20. Kwota do zwrotu (p. 18 – p. 17) 17)
+
+zł , gr
+
+PŁATNIK WYPEŁNIA POLA W WYZNACZONYCH KRATKACH KOMPUTEROWO, NA MASZYNIE LUB RĘCZNIE
+DUŻYMI DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM
+ZAKŁAD UBEZPIECZEŃ
+SPOŁECZNYCH
+
+ZUS DRA
+
+strona:
+
+4
+
+DEKLARACJA ROZLICZENIOWA
+
+21. Forma opodatkowania: ryczałt od przychodów ewidencjonowanych
+22. Kwota przychodów osiągniętych z działalności gospodarczej w roku, którego dotyczy roczne rozliczenie
+
+zł , gr
+23. Roczna podstawa wymiaru składki
+
+zł , gr
+24. Roczna składka
+
+zł , gr
+25. Suma miesięcznych należnych składek wynikająca ze złożonych dokumentów za rok, którego dotyczy roczne rozliczenie
+
+zł , gr
+26. Kwota do dopłaty (p. 24 – p. 25) 16)
+
+27. Kwota do zwrotu (p. 25 – p. 24) 17)
+
+zł , gr
+
+zł , gr
+
+ŁĄCZNA KWOTA DO DOPŁATY ALBO DO ZWROTU Z ROZLICZENIA ROCZNEGO 18)
+28. Łączna kwota do dopłaty
+
+29. Łączna kwota do zwrotu
+
+zł , gr
+
+zł , gr
+
+XIII. OŚWIADCZENIE PŁATNIKA SKŁADEK
+01. Data wypełnienia (dd / mm / rrrr)
+
+Oświadczam, że dane zawarte w formularzu są zgodne ze stanem prawnym i faktycznym.
+Jestem świadomy(-ma) odpowiedzialności karnej za zeznanie nieprawdy lub zatajenie prawdy.
+02. Podpis płatnika składek lub osoby upoważnionej
+
+03. Pieczątka płatnika składek
+
+Pouczenie: W przypadku niewpłacenia w obowiązującym terminie kwoty z poz. IX.02 lub wpłacania jej w niepełnej wysokości
+niniejsza deklaracja stanowi podstawę do wystawienia tytułu wykonawczego, zgodnie z przepisami ustawy z dnia
+17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2025 r. poz. 132, z późn. zm.)
+XIV. ADNOTACJE ZUS
+
+1) Numer PESEL podaje się, o ile został nadany.
+2) Pól nie wypełnia się w dokumentach za okres od stycznia 2008 r., a w razie składania korekt za okres do grudnia 2007 r. może zostać wykazana kwota nie wyższa od
+
+kwoty dofinansowania uwzględnionego w deklaracji za ten okres, złożonej nie później niż w dniu 30 czerwca 2008 r.
+
+3) Pole wypełniasz tylko gdy korzystasz ze zwolnienia z obowiązku opłacenia składek na ubezpieczenie chorobowe na mocy art. 17a ustawy o systemie ubezpieczeń
+
+społecznych (Dz. U. z 2026 r. poz. 199).
+
+4) W polu należy wykazać wypłacaną za okres od stycznia 2016 r. kwotę podwyższenia zasiłku macierzyńskiego do wysokości kwoty świadczenia rodzicielskiego
+
+finansowanego z funduszu chorobowego.
+
+5) W polu tym należy także wykazać kwotę składek finansowanych z budżetu państwa, jeżeli dotację otrzymuje płatnik składek.
+6) Za okres od 1 kwietnia 2003 r. płatnik składek nie ma prawa do wynagrodzenia za rozliczenie składek na ubezpieczenie zdrowotne.
+7) Za okres od stycznia 2019 r. kwotę należnych składek stanowi suma stóp procentowych na Fundusz Pracy i Solidarnościowy Fundusz Wsparcia Osób
+
+Niepełnosprawnych, a od stycznia 2020 r. na Fundusz Pracy i Fundusz Solidarnościowy.
+
+8) Kwota nadpłaty, zgodnie z art. 24 ust. 6a ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych (Dz. U. z 2026 r. poz. 199), podlega zaliczeniu
+
+przez Zakład z urzędu na poczet zaległych lub bieżących składek, a w razie ich braku na poczet przyszłych składek, chyba że płatnik składek złoży wniosek o zwrot
+składek.
+9) Kwota przychodów osiągniętych od początku roku kalendarzowego do końca miesiąca, za który dokonywane jest rozliczenie.
+10) Kwota rocznych przychodów w rozumieniu art. 81 ust. 2h ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych
+(Dz. U. z 2025 r. poz. 1461, z późn. zm.).
+11) Rocznego rozliczenia składki na ubezpieczenie zdrowotne dokonujesz począwszy od 1 maja 2023 r.
+12) Zmiana formy opodatkowania na podstawie art. 14–15 ustawy z dnia 9 czerwca 2022 r. o zmianie ustawy o podatku dochodowym od osób fizycznych oraz niektórych
+innych ustaw (Dz. U. z 2022 r. poz. 1265).
+13) Zmiana formy opodatkowania na podstawie art. 17 ustawy z dnia 9 czerwca 2022 r. o zmianie ustawy o podatku dochodowym od osób fizycznych oraz niektórych
+innych ustaw.
+14) Pole wypełnij jeśli kwota dochodu z działalności gospodarczej (pole 05, 14) została ustalona z uwzględnieniem przychodów i kosztów uzyskania tych przychodów,
+o których mowa w art. 14 ust. 2 pkt 1 i 19 oraz w art. 23 ust. 1 pkt 1 ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych (Dz. U. z 2025 r. poz. 163,
+z późn. zm.).
+15) Pole wypełniasz wyłącznie w sytuacji, gdy w roku, którego dotyczy roczne rozliczenie, stosowałeś obniżenie składki na ubezpieczenie zdrowotne do wysokości
+zaliczki na podatek zgodnie z art. 82 ust. 10 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych.
+16) Wypełnij, jeśli składka roczna jest większa od sumy miesięcznych należnych składek wynikających ze złożonych dokumentów za rok, którego dotyczy roczne rozliczenie.
+17) Wypełnij, jeśli składka roczna jest mniejsza od sumy miesięcznych należnych składek wynikających ze złożonych dokumentów za rok, którego dotyczy roczne
+rozliczenie.
+18) Podajesz wyłącznie jedną kwotę: do dopłaty (p. 28) albo do zwrotu (p. 29). Jeśli w roku, który rozliczasz, stosowałeś jedną formę opodatkowania, wpisz ustaloną dla
+niej kwotę dopłaty albo zwrotu. Jeśli stosowałeś kilka form opodatkowania (skala podatkowa, podatek liniowy, ryczałt od przychodów ewidencjonowanych), wpisz
+ustaloną dla nich różnicę kwot dopłat i zwrotu.
+Skład: Poligrafia ZUS/W-wa; zam. 557/25

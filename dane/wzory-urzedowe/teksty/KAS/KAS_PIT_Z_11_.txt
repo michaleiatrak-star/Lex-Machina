@@ -1,0 +1,180 @@
+POLTAX
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+1. Identyfikator podatkowy NIP podatnika
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+PIT/Z
+INFORMACJA O WYSOKOŚCI DOCHODU (STRATY) Z POZAROLNICZEJ
+DZIAŁALNOŚCI GOSPODARCZEJ, PROWADZONEJ PRZEZ PODATNIKÓW
+KORZYSTAJĄCYCH ZE ZWOLNIENIA NA PODSTAWIE ART. 44 UST. 7A
+USTAWY, OSIĄGNIĘTEGO (PONIESIONEJ)
+2. Rok
+w roku podatkowym
+└────┴────┴────┴────┘
+Załącznik do zeznań: PIT-36, PIT-36S, PIT-36L i PIT-36LS.
+Małżonkowie, bez względu na sposób rozliczenia rocznego (indywidualnie czy wspólnie z małżonkiem), składają odrębny załącznik PIT/Z.
+A. DANE IDENTYFIKACYJNE PODATNIKA
+4. Pierwsze imię
+3. Nazwisko
+5. Data urodzenia (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+B. DANE DOTYCZĄCE POZAROLNICZEJ DZIAŁALNOŚCI GOSPODARCZEJ, ZWANEJ DALEJ
+„DZIAŁALNOŚCIĄ GOSPODARCZĄ”1)
+B.1. ŁĄCZNY PRZYCHÓD, KOSZTY, DOCHÓD LUB STRATA PODATNIKA Z DZIAŁALNOŚCI
+GOSPODARCZEJ, W TYM OBJĘTEJ ZWOLNIENIEM NA PODSTAWIE ART. 44 UST. 7A
+USTAWY (w zł i gr) W poz. od 6 do 9 należy wpisać odpowiednio kwoty z części D załącznika PIT/B.
+Przychód
+Dochód
+Koszty uzyskania przychodu
+6.
+7.
+Strata
+8.
+,
+9.
+,
+,
+,
+B.2. PRZYCHÓD, KOSZTY, DOCHÓD LUB STRATA PODATNIKA Z DZIAŁALNOŚCI
+GOSPODARCZEJ NIEOBJĘTEJ ZWOLNIENIEM NA PODSTAWIE ART. 44 UST. 7A USTAWY
+(w zł i gr)
+Przychód
+Dochód
+Koszty uzyskania przychodu
+10.
+11.
+Strata
+12.
+,
+13.
+,
+,
+,
+B.3. PRZYCHÓD, KOSZTY, DOCHÓD LUB STRATA PODATNIKA Z DZIAŁALNOŚCI
+GOSPODARCZEJ OBJĘTEJ ZWOLNIENIEM NA PODSTAWIE ART. 44 UST. 7A USTAWY
+(w zł i gr)
+Przychód
+Dochód
+Koszty uzyskania przychodu
+14.
+15.
+Strata
+16.
+,
+17.
+,
+,
+,
+B.4. ZWIĘKSZENIA DOCHODU / ZMNIEJSZENIA STRATY Z DZIAŁALNOŚCI GOSPODARCZEJ
+OBJĘTEJ ZWOLNIENIEM NA PODSTAWIE ART. 44 UST. 7A USTAWY (w zł i gr)
+Dochód z kwalifikowanych praw własności intelektualnej niepodlegający opodatkowaniu na podstawie
+art. 30ca ust. 1 ustawy, tj. według stawki 5%, który doliczany jest do dochodu objętego zwolnieniem, o którym
+mowa w art. 44 ust. 7a ustawy
+Strata po zmniejszeniu
+18.
+,
+19.
+Od kwoty z poz. 17 należy odjąć kwotę z poz. 18; jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+Dochód podlegający doliczeniu
+20.
+Od kwoty z poz. 18 należy odjąć kwotę z poz. 17; jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+Dochód po doliczeniu
+21.
+,
+,
+,
+Do kwoty z poz. 16 należy dodać kwotę z poz. 20.
+B.5. ŁĄCZNY PRZYCHÓD, KOSZTY, DOCHÓD LUB STRATA PODATNIKA Z DZIAŁALNOŚCI
+GOSPODARCZEJ, Z WYODRĘBNIENIEM DOCHODU Z DZIAŁALNOŚCI GOSPODARCZEJ
+OBJĘTEJ ZWOLNIENIEM NA PODSTAWIE ART. 44 UST. 7A USTAWY2) (w zł i gr)
+Kwoty wynikające z poz. od 22 do 26 należy wpisać odpowiednio do wiersza nr 3 w części E.1. lub wiersza nr 3 w części E.2. zeznania PIT-36.
+Przychód
+Dochód
+Koszty uzyskania przychodu
+22.
+23.
+,
+Dochód objęty zwolnieniem
+24.
+,
+25.
+,
+Strata
+26.
+,
+,
+PIT/Z
+(11)
+1/2
+POLTAX
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+C. DANE DOTYCZĄCE DOLICZENIA NA PODSTAWIE ART. 44 UST. 7F I 7L USTAWY
+C.1. PRZYCHÓD, KOSZTY, DOCHÓD LUB STRATA PODATNIKA Z DZIAŁALNOŚCI
+GOSPODARCZEJ (w zł i gr)
+W poz. od 27 do 30 należy wpisać odpowiednio kwoty z części D.3. załącznika PIT/B.
+Przychód
+Dochód
+Koszty uzyskania przychodu
+27.
+28.
+Strata
+29.
+,
+30.
+,
+,
+,
+C.2. ZWIĘKSZENIA DOCHODU / ZMNIEJSZENIA STRATY Z DZIAŁALNOŚCI GOSPODARCZEJ
+NA PODSTAWIE ART. 44 UST. 7F I 7L USTAWY (w zł i gr)
+20% dochodu wykazanego w zeznaniu PIT-36 składanym za rok podatkowy 31. Rok3)
+objęty zwolnieniem, o którym mowa w art. 44 ust. 7a ustawy
+32.
+,
+└────┴────┴────┴────┘
+Strata z działalności gospodarczej po doliczeniu na podstawie
+art. 44 ust. 7f i 7l ustawy
+Od kwoty z poz. 30 należy odjąć kwotę z poz. 32; jeżeli różnica jest liczbą
+ujemną, należy wpisać 0.
+Dochód podlegający doliczeniu do dochodu z działalności gospodarczej
+na podstawie art. 44 ust. 7f i 7l ustawy
+Od kwoty z poz. 32 należy odjąć kwotę z poz. 30; jeżeli różnica jest liczbą
+ujemną, należy wpisać 0.
+Dochód z działalności gospodarczej po doliczeniu na podstawie art. 44
+ust. 7f i 7l ustawy
+Do kwoty z poz. 29 należy dodać kwotę z poz. 34.
+33.
+,
+34.
+,
+35.
+,
+C.3. ŁĄCZNY PRZYCHÓD, KOSZTY, DOCHÓD LUB STRATA PODATNIKA Z DZIAŁALNOŚCI
+GOSPODARCZEJ NA PODSTAWIE ART. 44 UST. 7F I 7L USTAWY4) (w zł i gr)
+Kwoty wynikające z poz. od 36 do 39 należy wpisać odpowiednio do wiersza nr 3 w części E.1. lub wiersza nr 3 w części E.2. zeznania PIT-36,
+albo do części D zeznania PIT-36S, albo do wiersza nr 1 w części E zeznania PIT-36L, albo do części D zeznania PIT-36LS.
+Przychód
+Dochód
+Koszty uzyskania przychodu
+36.
+37.
+,
+Strata
+38.
+,
+39.
+,
+Objaśnienia
+1)
+2)
+3)
+4)
+Części B nie wypełniają podatnicy, którzy są opodatkowani na zasadach określonych w art. 30c ustawy.
+W poz. 22 i 23 należy wpisać odpowiednio kwoty z poz. 6 i 7, natomiast w poz. 24 i 25 należy wpisać odpowiednio kwoty z poz. 12 i 21, a w poz. 26 sumę kwot
+z poz. 13 i 19.
+Należy podać rok, w którym podatnik lub zmarły przedsiębiorca korzystał ze zwolnienia na podstawie art. 44 ust. 7a ustawy.
+W poz. 36 i 37 należy wpisać odpowiednio kwoty z poz. 27 i 28, natomiast w poz. 38 i 39 odpowiednio kwoty z poz. 35 i 33.
+PIT/Z
+(11)
+2/2
+,

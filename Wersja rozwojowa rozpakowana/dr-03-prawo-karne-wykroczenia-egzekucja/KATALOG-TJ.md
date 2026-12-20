@@ -2,7 +2,7 @@
 
 <!-- mapy_tj:start -->
 
-## Obowiązujące teksty jednolite — DR-03 (61)
+## Obowiązujące teksty jednolite — DR-03 (62)
 
 Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite z ELI przypisane do tej dziedziny (nagłówki **Akt:** modułów oraz katalog ELI), w konwencji modułów. Indeks core-law (RAG) czyta ten plik; routing modułów — tylko MAPA-AKTOW. Brzmienie przepisu zawsze z ELI.
 
@@ -68,6 +68,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | Rozporządzenie Rady Ministrów — w sprawie nakładania kary grzywny w drodze mandatu karnego za wykroczenia skarbowe | Dz.U. 2023 poz. 1331 t.j. | — | podstawa prawna: KKS |
 | Rozporządzenie Rady Ministrów — w sprawie postępowania w zakresie formularzy mandatu karnego, mandatów karnych generowanych przy wykorzystaniu systemu teleinformatycznego, grzywien nakładanych w drodze mandatu karnego oraz podmiotów nabywających odpłatnie formularze mandatu karnego | Dz.U. 2021 poz. 1349 t.j. | — | podstawa prawna: KPW |
 | UKomp — o państwowej kompensacie przysługującej ofiarom niektórych czynów zabronionych | Dz.U. 2016 poz. 325 t.j. | mod-ustawa-fundusz-pomocy-pokrzywdzonym | nagłówek modułu |
+| UOPŚ — o ochronie i pomocy dla pokrzywdzonego i świadka | Dz.U. 2026 poz. 1306 t.j. | mod-ustawa-ochrona-pokrzywdzonego-swiadka | nagłówek modułu |
 | UPN — o przeciwdziałaniu narkomanii | Dz.U. 2023 poz. 1939 t.j.; zm. po t.j.: 2026/1004 od 2026-08-27 | mod-ustawa-narkomania | nagłówek modułu |
 
 <!-- mapy_tj:koniec -->

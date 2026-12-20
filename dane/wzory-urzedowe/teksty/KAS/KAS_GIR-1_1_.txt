@@ -1,0 +1,581 @@
+Wykaz walidacji/kodów błędów GIR-1
+IDENT.
+KOD
+REGUŁY BŁĘDU
+NAZWA BŁĘDU
+BIZNESOWY OPIS BŁĘDU
+REG.001
+E001
+Plik niezgodny ze schemą
+GIR-1
+Plik niezgodny ze schemą GIR-1
+REG.002
+E002
+GIR-1 zawiera znaki
+zabronione
+Sprawdzenie występowania znaków zabronionych w raportowaniu:
+-- (double dash)
+/* (slash asterisk)
+&# (ampersand hash)
+Jeśli znaleziono co najmniej jeden znak zabroniony to zgłaszamy błąd.
+Znaki te nie mogą wystąpić w żadnym z pól na poziomie danych
+biznesowych.
+Należy uwzględnić sprawdzanie również w ciągu znaków, czyli np.
+"Warsz/*wa" powinno zwrócić błąd.
+REG.003
+E003
+GIR-1 został złożony na
+nieobsługiwanej wersji
+formularza
+tel.: +48 22 694 55 55
+fax: +48 22 694 36 84
+gov.pl/finanse
+e-mail: kancelaria@mf.gov.pl
+ZWRACANE DOCREFID
+GLOBEBody/FilingInfo/DocSpec/
+DocRefId
+GLOBEBody/GeneralSection/DocS
+pec/DocRefId
+GLOBEBody/Summary/DocSpec/D
+ocRefId
+GLOBEBody/JurisdictionSection/D
+ocSpec/DocRefId
+GLOBEBody/UTPRAttribution/Do
+cSpec/DocRefId
+Sprawdzenie, czy za dany okres sprawozdawczy informacja została złożona
+na aktywnej wersji formularza GIR-1; jeśli nie to zgłaszamy błąd.
+ul. Świętokrzyska 12
+00-916 Warszawa
+1/12
+REG.004
+E004
+Ponownie przesłano
+dokument inicjalny
+Sprawdzenie, czy jeśli dla dokumentu inicjalnego, gdzie
+FilingInfo/DocSpec/DocTypeIndic=’OECD1’
+istnieje w danych historycznych inny dokument inicjalny za ten sam okres,
+gdzie FilingInfo/DocSpec/DocTypeIndic=’OECD1’ i nie istnieje dla niego
+dokument anulujący;
+wpp zgłaszamy błąd
+REG.005
+E005
+W przypadku
+korekty/anulowania podano
+inne RecJurCode niż w
+rekordzie
+korygowanym/anulowanym
+W przypadku anulowania lub korekty sprawdzenie, że RecJurCode
+dla danego rekordu są identyczne dla rekordu korygującego i
+korygowanego ;
+wpp zgłaszamy błąd
+REG.006
+E006
+REG.007
+REG.008
+E007
+E008
+Błędne wartości
+Naglowek/OkresOd lub
+Naglowek/OkresDo
+Sprawdzenie, czy Naglowek/OkresOd<=SYSDATE oraz
+Naglowek/OkresDo<=SYSDATE ;
+UPOWiadomosciKorygowan
+ej nie odpowiada
+UPOWiadomosci GIR-1
+uprzednio przekazanego
+przez podmiot za dany okres
+Sprawdzenie, czy wśród uprzednio złożonych dokumentów dla tego
+podmiotu i za ten sam okres,
+Podmiot1/NIP nie jest równy
+FilingInfo/FilingCE/TIN
+Sprawdzenie, czy Podmiot1/NIP = FilingInfo/FilingCE/TIN; wpp
+zgłaszamy błąd
+GLOBEBody/GeneralSection/DocS
+pec/DocRefId
+GLOBEBody/Summary/DocSpec/D
+ocRefId
+GLOBEBody/JurisdictionSection/D
+ocSpec/DocRefId
+GLOBEBody/UTPRAttribution/Do
+cSpec/DocRefId
+wpp zgłaszamy błąd;
+istnieje taki, że jego UPOWiadomości odpowiada
+UPOWiadomosciKorygowanej; wpp zgłaszamy błąd
+2/12
+REG.009
+E009
+GIR-1 zawiera dane różnych
+typów
+W zależności czy przesłany GIR jest informacją inicjalną czy korektą,
+należy sprawdzić czy plik
+zawiera dane tego samego typu.
+Dla informacji inicjalnej (nie ma uzupełnionego elementu
+Nagłówek/UPOWiadomosciKorygowanej)
+wszystkie elementy przyjmują poniższe wartości:
+FilingInfo/DocSpec/DocTypeIndic=’OECD1’ lub ‘OECD0
+GeneralSection/DocSpec/DocTypeIndic=’OECD1’
+Summary/DocSpec/DocTypeIndic=’OECD1’
+JurisdictionSection/DocSpec/DocTypeIndic=’OECD1’
+UTPRAttribution/DocSpec/DocTypeIndic=’OECD1’
+Dla informacji korygującej (ma uzupełniony element
+Nagłówek/UPOWiadomosciKorygowanej):
+FilingInfo/DocSpec/DocTypeIndic=’OECD0’ lub ‘OECD2' lub 'OECD3'
+GeneralSection/DocSpec/DocTypeIndic=‘OECD2' lub 'OECD3'
+Summary/DocSpec/DocTypeIndic=‘OECD2' lub 'OECD3'
+JurisdictionSection/DocSpec/DocTypeIndic=‘OECD2' lub 'OECD3'
+UTPRAttribution/DocSpec/DocTypeIndic=‘OECD2' lub 'OECD3' ;
+GLOBEBody/FilingInfo/DocSpec/
+DocRefId
+GLOBEBody/GeneralSection/DocS
+pec/DocRefId
+GLOBEBody/Summary/DocSpec/D
+ocRefId
+GLOBEBody/JurisdictionSection/D
+ocSpec/DocRefId
+GLOBEBody/UTPRAttribution/Do
+cSpec/DocRefId
+jeśli nie jest spełniony żaden z warunków zgłaszamy błąd
+3/12
+REG.010
+E010
+Korekta lub anulowanie
+wskazuje na rekord z innej
+sekcji
+W przypadku anulowania lub korekty należy sprawdzić, czy korekta bądź
+anulowanie
+wskazuje na tą samą sekcję:
+Dla informacji korygującej (1) (ma uzupełniony element
+Nagłówek/UPOWiadomosciKorygowanej),
+dla każdego (1)FilingInfo/DocSpec/DocTypeIndic= ‘OECD2' lub 'OECD3'
+jeśli we wskazanym przez UPOWiadomosciKorygowanej pliku (2)
+GLOBEBody/FilingInfo/DocSpec/
+DocRefId
+GLOBEBody/GeneralSection/DocS
+pec/DocRefId
+GLOBEBody/Summary/DocSpec/D
+ocRefId
+GLOBEBody/JurisdictionSection/D
+ocSpec/DocRefId
+GLOBEBody/UTPRAttribution/Do
+cSpec/DocRefId
+(1)FilingInfo/DocSpec/CorrDocRefId
+=(2)GeneralSection/DocSpec/DocRefId
+lub
+(1)FilingInfo/DocSpec/CorrDocRefId =(2)Summary/DocSpec/DocRefId
+lub
+(1)FilingInfo/DocSpec/CorrDocRefId
+=(2)JurisdictionSection//DocSpec/DocRefId
+lub
+(1)FilingInfo/DocSpec/CorrDocRefId
+=(2)UTPRAttribution/DocSpec/DocRefId
+analogicznie dla GeneralSection, Summary, JurisdictionSection,
+UTPRAttribution;
+W powyższych przypadkach zgłaszamy błąd;
+4/12
+REG.011
+E011
+Wielokrotne korygowanie
+tego samego rekordu w tym
+samym raporcie
+W przypadku anulowania lub korekty należy sprawdzić,
+czy każdy DocSpec/CorrDocRefId ma unikalną wartość:
+Dla informacji korygującej (ma uzupełniony element
+Nagłówek/UPOWiadomosciKorygowanej),
+dla każdego DocSpec/DocTypeIndic= ‘OECD2' lub 'OECD3' sprawdzamy
+czy istnieje w pliku więcej niż jeden DocSpec/CorrDocRefId przyjmujący
+tę samą wartość; jeśli tak zgłaszamy bład;
+REG.012
+E012
+Brak unikalności DocRefId w Sprawdzenie unikalności identyfikatora danych (DocRefId):
+połączeniu z Podmiot1/NIP
+GLOBEBody/FilingInfo/DocSpec/DocRefId
+GLOBEBody/GeneralSection/DocSpec/DocRefId
+GLOBEBody/Summary/DocSpec/DocRefId
+GLOBEBody/JurisdictionSection/DocSpec/DocRefId
+GLOBEBody/UTPRAttribution/DocSpec/DocRefId
+w połączeniu z Deklaracja/Podmiot1/NIP;
+Unikalność należy sprawdzić zarówno w ramach danego pliku
+jak i w odniesieniu do wszystkich poprawnych dotychczas przesłanych
+przez dany podmiot GIR.
+Jeśli znaleziono co najmniej jeden nieunikalny DocRefId to zgłaszamy
+błąd.
+Powyższe sprawdzenie nie dotyczy rekordu
+gdzie GLOBEBody/FilingInfo/DocSpec/DocTypeIndic='OECD0';
+REG.013
+E013
+CorrDocRefId odwołuje się
+do nieznanej wartości
+DocRefId
+Jeśli informacja korygująca (ma uzupełniony element
+Nagłówek/UPOWiadomosciKorygowanej):
+Dla każdego CorrDocRefId w połączeniu z Deklaracja/Podmiot1/NIP :
+GLOBEBody/FilingInfo/DocSpec/CorrDocRefId
+GLOBEBody/GeneralSection/DocSpec/CorrDocRefId
+GLOBEBody/Summary/DocSpec/CorrDocRefId
+GLOBEBody/JurisdictionSection/DocSpec/CorrDocRefId
+GLOBEBody/UTPRAttribution/DocSpec/CorrDocRefId
+należy sprawdzić, czy we wskazanym GIR korygowanym istnieje
+odpowiednia wartość DocSpec/DocRefId.
+Jeśli znaleziono przypadek, że nie ma odpowiednika wśród danych
+historycznych zgłaszamy błąd.
+GLOBEBody/FilingInfo/DocSpec/
+DocRefId
+GLOBEBody/GeneralSection/DocS
+pec/DocRefId
+GLOBEBody/Summary/DocSpec/D
+ocRefId
+GLOBEBody/JurisdictionSection/D
+ocSpec/DocRefId
+GLOBEBody/UTPRAttribution/Do
+cSpec/DocRefId
+GLOBEBody/FilingInfo/DocSpec/
+DocRefId
+GLOBEBody/GeneralSection/DocS
+pec/DocRefId
+GLOBEBody/Summary/DocSpec/D
+ocRefId
+GLOBEBody/JurisdictionSection/D
+ocSpec/DocRefId
+GLOBEBody/UTPRAttribution/Do
+cSpec/DocRefId
+GLOBEBody/FilingInfo/DocSpec/
+DocRefId
+GLOBEBody/GeneralSection/DocS
+pec/DocRefId
+GLOBEBody/Summary/DocSpec/D
+ocRefId
+GLOBEBody/JurisdictionSection/D
+ocSpec/DocRefId
+GLOBEBody/UTPRAttribution/Do
+cSpec/DocRefId
+5/12
+REG.014
+E014
+Dla każdego (1)DocSpec/CorrDocRefId z pliku sprawdzamy,
+CorrDocRefId odwołuje się
+do rekordu, który został
+wcześniej skorygowany lub
+anulowany
+czy w danych historycznych istnieje taki (2) DocSpec, gdzie
+(2)DocSpec/CorrDocRefId=(1)DocSpec/CorrDocRefId ;
+Jeśli tak zgłaszamy błąd
+REG.015
+E015
+Próba usunięcia elementu
+FilingInfo bez
+wcześniejszego usunięcia
+wszystkich elementów
+podrzędnych
+Jeśli GLOBEBody/FilingInfo/DocSpec/DocTypeIndic='OECD3' należy
+sprawdzić, czy wszystkie powiązane
+GLOBEBody/GeneralSection
+GLOBEBody/Summary
+GLOBEBody/JurisdictionSection
+GLOBEBody/UTPRAttribution zostały usunięte w tym pliku lub plikach
+wcześniejszych;
+GLOBEBody/FilingInfo/DocSpec/
+DocRefId
+GLOBEBody/GeneralSection/DocS
+pec/DocRefId
+GLOBEBody/Summary/DocSpec/D
+ocRefId
+GLOBEBody/JurisdictionSection/D
+ocSpec/DocRefId
+GLOBEBody/UTPRAttribution/Do
+cSpec/DocRefId
+GLOBEBody/FilingInfo/DocSpec/
+DocRefId
+jeśli przynajmniej jeden element podrzędny nie został usunięty to błąd.
+REG.016
+Jeśli GLOBEBody/FilingInfo/DocSpec/DocTypeIndic='OECD1'
+E016
+to nie istnieje GLOBEBody/FilingInfo/DocSpec/CorrDocRefId ; wpp błąd
+Jeśli GLOBEBody/GeneralSection/DocSpec/DocTypeIndic='OECD1'
+to nie istnieje GLOBEBody/GeneralSection/DocSpec/CorrDocRefId ; wpp
+błąd
+Jeśli GLOBEBody/Summary/DocSpec/DocTypeIndic='OECD1'
+Nadmiarowo wypełniono
+CorrDocRefId
+to nie istnieje GLOBEBody/Summary/DocSpec/CorrDocRefId ; wpp błąd
+Jeśli GLOBEBody/JurisdictionSection/DocSpec/DocTypeIndic='OECD1'
+GLOBEBody/FilingInfo/DocSpec/
+DocRefId
+GLOBEBody/GeneralSection/DocS
+pec/DocRefId
+GLOBEBody/Summary/DocSpec/D
+ocRefId
+GLOBEBody/JurisdictionSection/D
+ocSpec/DocRefId
+GLOBEBody/UTPRAttribution/Do
+cSpec/DocRefId
+to nie istnieje GLOBEBody/JurisdictionSection/DocSpec/CorrDocRefId ;
+wpp błąd
+Jeśli GLOBEBody/UTPRAttribution/DocSpec/DocTypeIndic='OECD1'
+to nie istnieje GLOBEBody/UTPRAttribution/DocSpec/CorrDocRefId;
+wpp błąd
+6/12
+REG.017
+Dla każdego elementu GLOBEBody/FilingInfo/DocSpec/DocRefId,
+E017
+GLOBEBody/FilingInfo/DocSpec/
+DocRefId
+dla którego DocTypeIndic='OECD0', sprawdzenie
+czy w uprzednio przesłanych plikach dla tego FilingInfo za dany okres
+sprawozdawczy znajdują się
+dane z takim samym DocRefId i DocTypeIndic='OECD1' lub 'OECD2'
+Błędne użycie ‘OECD0’ w
+przypadku braku
+odpowiedniego ‘OECD1’ lub
+'OECD2' dla danego
+GLOBEBody/FilingInfo/Doc
+Spec/DocRefId
+oraz czy wcześniej nie został już wcześniej skorygowany lub anulowany:
+Jeśli wśród uprzednio przesłanych dokumentów nie znaleziono
+raportu zawierającego GLOBEBody/FilingInfo/DocSpec/DcTypeIndic in
+(’OECD1’,'OECD2')
+oraz GLOBEBody/FilingInfo/DocSpec/DocRefId(z danych historycznych)
+=GLOBEBody/FilingInfo/DocSpec/DocRefId (bieżący dokument) to
+zgłaszamy błąd.
+Jeśli wśród wcześniej przesłanych dokumentów istnieje taki, że
+GLOBEBody/FilingInfo/DocSpec/DocRefId (z bieżącego
+dokumentu)=GLOBEBody/FilingInfo/DocSpec/CorrDocRefId (z danych
+historycznych) to zgłaszamy błąd;
+7/12
+REG.018
+Jeśli GLOBEBody/FilingInfo/DocSpec/DocTypeIndic='OECD2/3'
+E018
+to istnieje GLOBEBody/FilingInfo/DocSpec/CorrDocRefId ; wpp błąd
+Jeśli GLOBEBody/GeneralSection/DocSpec/DocTypeIndic='OECD2/3'
+Nie wypełniono
+CorrDocRefId kiedy
+wymagane
+to istnieje GLOBEBody/GeneralSection/DocSpec/CorrDocRefId ; wpp
+błąd
+Jeśli GLOBEBody/Summary/DocSpec/DocTypeIndic='OECD2/3'
+to istnieje GLOBEBody/Summary/DocSpec/CorrDocRefId ; wpp błąd
+Jeśli GLOBEBody/JurisdictionSection/DocSpec/DocTypeIndic='OECD2/3'
+GLOBEBody/FilingInfo/DocSpec/
+DocRefId
+GLOBEBody/GeneralSection/DocS
+pec/DocRefId
+GLOBEBody/Summary/DocSpec/D
+ocRefId
+GLOBEBody/JurisdictionSection/D
+ocSpec/DocRefId
+GLOBEBody/UTPRAttribution/Do
+cSpec/DocRefId
+to istnieje GLOBEBody/JurisdictionSection/DocSpec/CorrDocRefId ; wpp
+błąd
+Jeśli GLOBEBody/UTPRAttribution/DocSpec/DocTypeIndic='OECD2/3'
+to istnieje GLOBEBody/UTPRAttribution/DocSpec/CorrDocRefId; wpp
+błąd
+REG.019
+REG.020
+E019
+E020
+Wypełniono nową
+GeneralSection jeśli już
+wcześniej została przekazana
+W przypadku raportowania
+inicjalnego musi być
+wypełniona GeneralSection
+Jeśli GloBEBody/FilingInfo/DocSpec/DocTypeIndic='OECD0'
+GLOBEBody/GeneralSection/DocS
+pec/DocRefId
+to GloBEBody/GeneralSection/DocSpec/ DocTypeIndic<>'OECD1'; wpp
+błąd
+Jeśli GloBEBody/FilingInfo/DocSpec/DocTypeIndic='OECD1'
+to istnieje GloBEBody/GeneralSection; wpp błąd
+8/12
+REG.021
+W przypadku ponownego przesłania, anulowania lub korekty elementu
+/FilingInfo należy sprawdzić, czy element zawiera ten sam typ roli
+/FilingInfo/FilingCE/Role co rekord poprzedzający.
+E021
+1.
+Ponowne przesłanie, korekta
+lub anulowanie /FilingInfo
+zawiera niedopuszczalną
+zmianę wartości elementu
+/FilingCE/Role
+REG.022
+REG.023
+E022
+Element
+GLOBEBody/FilingInfo/Peri
+od/Start późniejszy niż
+GLOBEBody/FilingInfo/Peri
+od/End
+E023
+GLOBEBody/FilingInfo/Peri
+od/End>Naglowek/OkresDo
+REG.024
+E024
+2.
+GLOBEBody/FilingInfo/DocSpec/
+DocRefId
+Jeśli (1)FilingInfo/DocSpec/DocTypeIndic= ‘OECD0' to dla
+odpowiednego rekordu inicjalnego dla tego podmiotu, gdzie
+(2)FilingInfo/DocSpec/DocTypeIndic in ( ‘OECD1','OECD2')
+oraz (2)DocSpec/DocRefId=(1)DocSpec/DocRefId wartość
+(1)/FilingInfo/FilingCE/Role jest identyczna jak
+(2)/FilingInfo/FilingCE/Role;
+Jeśli (1)FilingInfo/DocSpec/DocTypeIndic= ‘OECD2' lub
+'OECD3' to dla odpowiednego rekordu korygowanego dla tego
+podmiotu, gdzie
+(2)DocSpec/DocRefId=(1)DocSpec/CorrDocRefId wartość
+(1)/FilingInfo/FilingCE/Role jest identyczna jak
+(2)/FilingInfo/FilingCE/Role;
+wpp zwracamy błąd.
+Jeśli
+GLOBEBody/FilingInfo/Period/Start>GLOBEBody/FilingInfo/Period/End
+zgłaszamy błąd
+Jeśli GLOBEBody/FilingInfo/Period/End>Naglowek/OkresDo zgłaszamy
+błąd
+GLOBEBody/FilingInfo/DocSpec/
+DocRefId
+GLOBEBody/FilingInfo/DocSpec/
+DocRefId
+Reporting Period End Date must not be later than the Reporting Period in
+the Message Header.
+Jeśli GLOBEBody/FilingInfo/FilingCE/Role='GIR401' to
+GLOBEBody/GeneralSection/DocS
+jeśli w pliku istnieje GeneralSection:
+pec/DocRefId
+GLOBEBody/FilingInfo/FilingCE/TIN(@issedBy,@unknown,@TypeOfTI
+Zawartość FilingCE/TIN nie
+odpowiada zawartości TIN w N)
+elemencie UPE (OtherUPE
+lub ExcludedUPE)
+odpowiada jednemu z GeneralSection/CorporateStructure/UPE
+(ExcludedUPE/ID/TIN lub OtherUPE/ID/TIN)
+wpp zwracamy błąd;
+9/12
+REG.025
+E025
+Jeśli dla GLOBEBody/Summary istnieje przynajmniej jeden z elementów
+Nie wypełniono
+GLOBEBody/Summary/Jur
+WithTaxingRights/Jurisdictio (SafeHarbour, ETRRange, SBIE, QDMTTut, GLoBETut)
+nName, kiedy było
+to musi istnieć co najmniej jeden element
+wymagane
+JurWithTaxingRights/JurisdictionName ; wpp zgłaszamy błąd
+REG.026
+E026
+Reguła wyłączona zgodnie z dokumentem OECD z 3 czerwca 2026 r. Tax Challenges Arising from the Digitalisation of the Economy – Guidance
+on the Use of the GIR XML Schema and Validation Rules for First GIR Filings and Exchanges
+REG.027
+E027
+Reguła wyłączona zgodnie z dokumentem OECD z 3 czerwca 2026 r. Tax Challenges Arising from the Digitalisation of the Economy – Guidance
+on the Use of the GIR XML Schema and Validation Rules for First GIR Filings and Exchanges
+REG.028
+E028
+JurisdictionSection/LowTaxJurisdiction/LTCE/IIR/ParentEntity/TopUpTax GLOBEBody/JurisdictionSection/D
+jest równe
+ocSpec/DocRefId
+JurisdictionSection/LowTaxJurisdiction/LTCE/IIR/ParentEntity/TopUpTax
+Share
+JurisdictionSection/LowTaxJurisdiction/LTCE/IIR/ParentEntity/IIROffSet;
+wpp zgłaszamy błąd
+Nieprawidłowo wypełniono
+JurisdictionSection/LowTaxJ
+urisdiction/LTCE/IIR/Parent
+Entity/TopUpTax
+REG.029
+E029
+JurisdictionSection/GLOBETax/ETR/ETRStatus/ETRComputation/CECo
+mputation/AdjustedFANIL/Total
+jest równe
+sum(
+JurisdictionSection/GLOBETax/ETR/ETRStatus/ETRComputation/CECo
+mputation/AdjustedFANIL/
+GLOBEBody/Summary/DocSpec/D
+ocRefId
+GLOBEBody/JurisdictionSection/D
+ocSpec/DocRefId
+Nieprawidłowo wypełniono
+JurisdictionSection/GLOBET
+ax/ETR/ETRStatus/ETRCom Total/Adjustment/MainEntityPEandFTE/Additions)
+putation/CEComputation/Adj ustedFANIL/Total
+sum(
+JurisdictionSection/GLOBETax/ETR/ETRStatus/ETRComputation/CECo
+mputation/AdjustedFANIL/
+Total/Adjustment/MainEntityPEandFTE/Reductions);
+wpp zwracamy błąd
+REG.030
+E030
+GIR-1 został złożony na
+nieprawidłowym formularzu
+Sprawdzenie, czy za dany okres sprawozdawczy informacja inicjalna lub
+korekta została złożona na
+obowiązującym za ten okres formularzu GIR-1; jeśli nie to zgłaszamy błąd
+10/12
+REG.031
+Jeśli FilingInfo/DocSpec/DocTypeIndic=’OECD1’
+E031
+to wszystkie elementy
+GLOBEBody/Summary/RecJurCode ,
+GLOBEBody/JurisdictionSection/RecJurCode,
+GLOBEBody/UTPRAttribution/RecJurCode,
+GLOBEBody/GeneralSection/DocS
+pec/DocRefId
+GLOBEBody/Summary/DocSpec/D
+ocRefId
+GLOBEBody/JurisdictionSection/D
+ocSpec/DocRefId
+GLOBEBody/UTPRAttribution/Do
+cSpec/DocRefId
+GeneralSection/CorporateStructure/UPE/OtherUPE/ID/ResCountryCode,
+W elementach
+Summary/RecJurCode,Jurisdi
+ctionSection/RecJurCode,UT
+PRAttribution/RecJurCode
+lub
+GeneralSection/CorporateStr
+ucture/UPE/OtherUPE/ID/Re
+sCountryCode, istnieje kod
+kraju inny niż w
+GeneralSection/RecJurCode
+zawierają się w GLOBEBody/GeneralSection/RecJurCode ;
+Jeśli FilingInfo/DocSpec/DocTypeIndic<>’OECD1'
+to wszystkie elementy
+GLOBEBody/Summary/RecJurCode
+GLOBEBody/JurisdictionSection/RecJurCode
+GLOBEBody/UTPRAttribution/RecJurCode
+GeneralSection/CorporateStructure/UPE/OtherUPE/ID/ResCountryCode (o
+ile istnieje w pliku)
+zawierają się w (GLOBEBody(hist)/GeneralSection/RecJurCode gdzie
+GeneralSection/DocSpec/DocTypeIndic=’OECD1’ ) powiązanym z
+bieżącym FilingInfo ;
+wpp zwracamy błąd;
+11/12
+REG.032
+Reguła jest sprawdzana gdy
+GeneralSection/DocSpec/DocTypeIndic=‘OECD2' lub 'OECD3'
+E032
+GLOBEBody/GeneralSection/DocS
+pec/DocRefId
+Jeśli istnieje GeneralSection/CorporateStructure/UPE/OtherUPE, to w
+pliku powiązanym, gdzie
+GeneralSection(hist)/DocSpec/DocDefId=GeneralSection(bieżący)/DocSpe
+c/CorrDocRefId,
+W przypadku korekty lub
+anulowania elementu
+GeneralSection zmieniono
+zawartość elementów
+GeneralSection/CorporateStr
+ucture/UPE/OtherUPE/ID/Re
+sCountryCode.
+wartości
+GeneralSection(hist)/CorporateStructure/UPE/OtherUPE/ID/ResCountryCo
+de są identyczne jak
+GeneralSection(bieżacy)/CorporateStructure/UPE/OtherUPE/ID/ResCountr
+yCode;
+Jeśli nie istnieje GeneralSection/CorporateStructure/UPE/OtherUPE, to w
+pliku powiązanym, gdzie
+GeneralSection(hist)/DocSpec/DocDefId=GeneralSection(bieżący/DocSpe
+c/CorrDocRefId,
+nie istnieje GeneralSection(hist)/CorporateStructure/UPE/OtherUPE;
+wpp zwracamy błąd;
+12/12

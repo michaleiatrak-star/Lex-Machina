@@ -1,0 +1,553 @@
+=== plik: akc-kz-4-od-rozliczeń-za-iii-kwartał-2025.pdf ===
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY.
+Składanie w postaci elektronicznej: www.puesc.gov.pl
+1. Identyfikator podatkowy NIP podatnika
+2. Nr dokumentu
+3. Status
+AKC−KZ
+KWARTALNA DEKLARACJA W SPRAWIE PODATKU AKCYZOWEGO
+OD WYROBÓW AKCYZOWYCH OBJĘTYCH ZWOLNIENIEM OD PODATKU
+AKCYZOWEGO I ZEROWĄ STAWKĄ PODATKU AKCYZOWEGO
+za
+4. Kwartał
+5. Rok
+Podstawa prawna:
+Art. 24e ust. 1 ustawy z dnia 6 grudnia 2008 r. o podatku akcyzowym (Dz. U. z 2025 r. poz. 126, z późn. zm.), zwanej dalej
+„ustawą”.
+Termin składania:
+Do 25. dnia drugiego miesiąca następującego po kwartale, w którym powstał obowiązek podatkowy.
+Miejsce składania:
+Urząd skarbowy, przy pomocy którego wykonuje swoje zadania naczelnik urzędu skarbowego właściwy ze względu na miejsce
+wykonywania czynności lub wystąpienia stanów faktycznych, podlegających opodatkowaniu podatkiem akcyzowym; jeżeli
+czynności podlegające opodatkowaniu są wykonywane lub stany faktyczne podlegające opodatkowaniu występują na obszarze
+właściwości miejscowej dwóch lub więcej naczelników urzędów skarbowych – zgodnie z art. 14 ust. 4–4f ustawy; jeżeli właściwym
+organem podatkowym jest Naczelnik Trzeciego Urzędu Skarbowego Warszawa-Śródmieście w Warszawie, to miejscem
+składania jest Trzeci Urząd Skarbowy Warszawa-Śródmieście w Warszawie.
+A. WŁAŚCIWY ORGAN I CEL SKŁADANIA DEKLARACJI
+6. Naczelnik urzędu skarbowego
+7. Cel złożenia formularza (zaznaczyć właściwy kwadrat):
+❑ 2. korekta deklaracji1)
+❑ 1. złożenie deklaracji
+B. DANE PODATNIKA
+B.1. DANE IDENTYFIKACYJNE
+8. Rodzaj podatnika (zaznaczyć właściwy kwadrat):
+❑ 1. podatnik niebędący osobą fizyczną
+❑ 2. osoba fizyczna
+9. Nazwa pełna2) / Nazwisko, pierwsze imię3)
+B.2. ADRES SIEDZIBY2) / ADRES ZAMIESZKANIA3)
+10. Kraj
+13. Gmina
+17. Miejscowość
+11. Województwo
+12. Powiat
+14. Ulica
+15. Nr domu
+16. Nr lokalu
+18. Kod pocztowy
+AKC-KZ(4)
+1/3
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY.
+Składanie w postaci elektronicznej: www.puesc.gov.pl
+C. WYROBY AKCYZOWE OBJĘTE ZWOLNIENIEM OD PODATKU AKCYZOWEGO, Z WYJĄTKIEM ZWOLNIEŃ CZĘŚCIOWYCH
+LUB ZWOLNIEŃ REALIZOWANYCH PRZEZ ZWROT PODATKU AKCYZOWEGO, LUB ZWOLNIEŃ UBYTKÓW WYROBÓW
+AKCYZOWYCH, LUB CAŁKOWITEGO ZNISZCZENIA WYROBÓW AKCYZOWYCH, O KTÓRYCH MOWA W ART. 30 UST. 3 USTAWY,
+I WYROBY AKCYZOWE WYMIENIONE W ZAŁĄCZNIKU NR 2 DO USTAWY, OBJĘTE ZEROWĄ STAWKĄ PODATKU AKCYZOWEGO
+19.
+20.
+Ośmiocyfrowy kod CN
+wyrobów akcyzowych, z
+wyłączeniem zestawów
+części do urządzeń
+do waporyzacji
+(dla wyrobów węglowych pozycja CN)
+d
+21.
+25.
+26.
+27.
+Nazwa grupy wyrobów akcyzowych4), 5), 6), 7)
+Lp.
+Nazwa wyrobów akcyzowych
+b
+a
+c
+Ilość albo liczba
+wyrobów8), 9), 10)
+Podatek akcyzowy, który
+przypadałby do zapłaty13), 14), 15)
+Stawka podatku11), 12)
+e
+g
+f
+22.
+23a.
+28.
+29a.
+24.
+23b.
+30.
+29b.
+32.
+31.
+33.
+34.
+38.
+37.
+39.
+40.
+35a.
+36.
+41a.
+42.
+41b.
+44.
+43.
+45.
+46.
+47a.
+49.
+50.
+51.
+52.
+53a.
+55.
+56.
+57.
+58.
+59a.
+48.
+54.
+53b.
+60.
+59b.
+62.
+68.
+63.
+64.
+65a.
+66.
+74.
+69.
+70.
+71a.
+72.
+75.
+76.
+77a.
+78.
+77b.
+79.
+80.
+81.
+82.
+83a.
+84.
+83b.
+85.
+86.
+87.
+88.
+89a.
+90.
+89b.
+91.
+92.
+93.
+94.
+95a.
+96.
+95b.
+97.
+98.
+99.
+100.
+101a.
+102.
+101b.
+Razem podatek akcyzowy:
+AKC-KZ(4)
+2/3
+zł
+zł
+zł
+zł
+72
+71b.
+73.
+zł
+64
+65b.
+67.
+zł
+46
+47b.
+61.
+zł
+47
+35b.
+37
+zł
+103.
+zł
+zł
+zł
+zł
+zł
+zł
+zł
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY.
+Składanie w postaci elektronicznej: www.puesc.gov.pl
+C.1. ZWOLNIENIA OD PODATKU AKCYZOWEGO WYROBÓW GAZOWYCH
+(z wyłączeniem gazu do napędu silników spalinowych)
+Ilość wyrobów8)
+Rodzaj zwolnienia
+zwolnienie na podstawie art. 31b ust. 1 pkt 3 ustawy16)
+104.
+Podatek akcyzowy, który
+przypadałby do zapłaty14)
+105.
+zwolnienie na podstawie art. 31b ust. 1 pkt 3a ustawy16)
+106.
+107.
+zwolnienie na podstawie art. 31b ust. 1 pkt 3b ustawy16)
+108.
+109.
+pozostałe zwolnienia
+110.
+111.
+C.2. ZWOLNIENIA OD PODATKU AKCYZOWEGO ENERGII ELEKTRYCZNEJ
+Ilość wyrobów8)
+Rodzaj zwolnienia
+Podatek akcyzowy, który
+przypadałby do zapłaty14)
+113.
+zwolnienie na podstawie art. 30 ust. 6 ustawy
+112.
+zwolnienie na podstawie art. 30 ust. 7 ustawy
+114.
+115.
+zwolnienie na podstawie art. 30 ust. 7a pkt 1 ustawy
+116.
+117.
+zwolnienie na podstawie art. 30 ust. 7a pkt 2 ustawy
+118.
+119.
+zwolnienie na podstawie art. 30 ust. 7a pkt 3 ustawy
+120.
+121.
+zwolnienie na podstawie art. 30 ust. 7a pkt 4 ustawy
+122.
+123.
+pozostałe zwolnienia
+124.
+125.
+D. PODPIS PODATNIKA LUB OSOBY REPREZENTUJĄCEJ PODATNIKA
+126. Imię
+127. Nazwisko
+128. Podpis podatnika lub osoby reprezentującej podatnika
+5
+129. Identyfikator podatkowy NIP/numer PESEL(niepotrzebne skreślić) osoby składającej
+podpis17)
+130. Data wypełnienia deklaracji (dzień – miesiąc – rok)
+-
+-
+131. Numer telefonu lub adres e-mail podatnika lub osoby reprezentującej podatnika (pozycja nieobowiązkowa)
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+8)
+9)
+10)
+11)
+12)
+13)
+14)
+15)
+16)
+17)
+Objaśnienia
+Zgodnie z art. 81 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2025 r. poz. 111, z późn. zm.).
+Dotyczy podatników niebędących osobami fizycznymi.
+Dotyczy podatników będących osobami fizycznymi.
+Należy wskazać jedną z następujących grup: 1. alkohol etylowy, 2. wino, napoje fermentowane i wyroby pośrednie, 3. piwo, 4. paliwa silnikowe (z wyłączeniem
+gazu), 5. energia elektryczna, 6. wyroby tytoniowe, 7. paliwa opałowe (z wyłączeniem wyrobów węglowych i wyrobów gazowych), 8. gaz do napędu silników
+spalinowych, 9. oleje smarowe, preparaty smarowe i pozostałe oleje, 10. wyroby gazowe (z wyłączeniem gazu do napędu silników spalinowych), 11. płyn do
+papierosów elektronicznych, 12. wyroby nowatorskie, 13. wyroby węglowe, 14. susz tytoniowy, 15. wyroby akcyzowe wymienione w załączniku nr 2 do ustawy,
+objęte zerową stawką podatku akcyzowego, 16. saszetki nikotynowe, 17. inne wyroby nikotynowe, 18. urządzenia do waporyzacji, 19. zestawy części do
+urządzeń do waporyzacji.
+W przypadku urządzeń do waporyzacji w danym wierszu należy wskazać jeden z następujących rodzajów tych urządzeń: wielorazowe papierosy elektroniczne,
+podgrzewacze albo urządzenia wielofunkcyjne.
+W przypadku wyrobów gazowych (z wyłączeniem gazu do napędu silników spalinowych) objętych zwolnieniem od podatku akcyzowego należy dodatkowo
+wskazać odpowiednie dane w części C.1.
+W przypadku energii elektrycznej objętej zwolnieniem od podatku akcyzowego należy dodatkowo wskazać odpowiednie dane w części C.2.
+W przypadku mililitrów ilość zaokrągla się z dokładnością do jednego miejsca po przecinku, w przypadku kilogramów (z wyjątkiem wyrobów nowatorskich,
+saszetek nikotynowych i innych wyrobów nikotynowych) i hektolitrów ilość zaokrągla się z dokładnością do dwóch miejsc po przecinku, w przypadku kilogramów
+wyrobów nowatorskich, saszetek nikotynowych i innych wyrobów nikotynowych, megawatogodzin, gigadżuli, tysięcy litrów, tysięcy kilogramów, tysięcy sztuk
+ilość zaokrągla się z dokładnością do trzech miejsc po przecinku.
+Liczbę urządzeń do waporyzacji oraz liczbę zestawów części do urządzeń do waporyzacji wykazuje się jako liczbę całkowitą.
+Wartość opałowa odpowiadająca ilości wyrobów węglowych, wyrażona w GJ.
+Stawkę podatku akcyzowego należy wpisać w polu oznaczonym numerem z literą „a”. W przypadku wyrobów akcyzowych, dla których określono stawkę
+kwotową i procentową, w polach oznaczonych numerem z literą „a” należy wpisać stawkę kwotową, a w polach oznaczonych numerem z literą „b” należy wpisać
+stawkę procentową.
+W przypadku wyrobów objętych zwolnieniem od podatku akcyzowego wpisuje się stawkę, jaka miałaby zastosowanie w przypadku niespełnienia warunków
+uprawniających do zwolnienia, a w przypadku wyrobów objętych zerową stawką podatku akcyzowego wpisuje się 0.
+W przypadku wyrobów akcyzowych objętych zerową stawką podatku akcyzowego wpisuje się 0.
+Kwoty podatków zaokrągla się do pełnych złotych w ten sposób, że końcówki kwot wynoszące mniej niż 50 groszy pomija się, a końcówki kwot wynoszące 50
+i więcej groszy podwyższa się do pełnych złotych – zgodnie z art. 63 § 1 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa.
+W przypadku płynu do papierosów elektronicznych zawartego w jednorazowym papierosie elektronicznym wpisuje się kwotę będącą iloczynem liczby mililitrów
+tego płynu i stawki podatku powiększoną o iloczyn liczby jednorazowych papierosów elektronicznych zawierających płyn do papierosów elektronicznych i kwoty,
+o której mowa w art. 99b ust. 4a ustawy.
+Do możliwości korzystania ze zwolnienia mają zastosowanie warunki określone w art. 163c ustawy.
+Numer PESEL należy podać w przypadku osób fizycznych niebędących zarejestrowanymi podatnikami podatku od towarów i usług lub nieprowadzących
+działalności gospodarczej.
+Pouczenie
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie podatku na uszczuplenie grozi odpowiedzialność przewidziana w Kodeksie karnym skarbowym.
+AKC-KZ(4)
+3/3
+
+=== plik: akc-kz-4.docx ===
+1. Identyfikator podatkowy NIP podatnika
+2. Nr dokumentu
+3. Status
+AKC−KZ
+KWARTALNA DEKLARACJA W SPRAWIE PODATKU AKCYZOWEGO                           OD WYROBÓW AKCYZOWYCH OBJĘTYCH ZWOLNIENIEM OD PODATKU AKCYZOWEGO I ZEROWĄ STAWKĄ PODATKU AKCYZOWEGO
+za
+4. Kwartał
+5. Rok
+Podstawa prawna:
+Art. 24e ust. 1 ustawy z dnia 6 grudnia 2008 r. o podatku akcyzowym (Dz. U. z 2025 r. poz. 126, z późn. zm.), zwanej dalej „ustawą”.
+Termin składania:
+Miejsce składania:
+Do 25. dnia drugiego miesiąca następującego po kwartale, w którym powstał obowiązek podatkowy.
+Urząd skarbowy, przy pomocy którego wykonuje swoje zadania naczelnik urzędu skarbowego właściwy ze względu na miejsce wykonywania czynności lub wystąpienia stanów faktycznych, podlegających opodatkowaniu podatkiem akcyzowym; jeżeli czynności podlegające opodatkowaniu są wykonywane lub stany faktyczne podlegające opodatkowaniu występują na obszarze właściwości miejscowej dwóch lub więcej naczelników urzędów skarbowych – zgodnie z art. 14 ust. 4–4f ustawy; jeżeli właściwym organem podatkowym jest Naczelnik Trzeciego Urzędu Skarbowego Warszawa-Śródmieście w Warszawie, to miejscem składania jest Trzeci Urząd Skarbowy Warszawa-Śródmieście w Warszawie.
+A. WŁAŚCIWY ORGAN I CEL SKŁADANIA DEKLARACJI
+6. Naczelnik urzędu skarbowego
+7. Cel złożenia formularza (zaznaczyć właściwy kwadrat):
+   ❑  1. złożenie deklaracji                                      ❑  2. korekta deklaracji1)
+B. DANE PODATNIKA
+B.1. DANE IDENTYFIKACYJNE
+8. Rodzaj podatnika (zaznaczyć właściwy kwadrat):
+    ❑  1. podatnik niebędący osobą fizyczną                     ❑   2. osoba fizyczna
+9. Nazwa pełna2) / Nazwisko, pierwsze imię3)
+B.2. ADRES SIEDZIBY2) / ADRES ZAMIESZKANIA3)
+10. Kraj
+11. Województwo
+12. Powiat
+13. Gmina
+14. Ulica
+15. Nr domu
+16. Nr lokalu
+17. Miejscowość
+18. Kod pocztowy
+C. WYROBY AKCYZOWE OBJĘTE ZWOLNIENIEM OD PODATKU AKCYZOWEGO, Z WYJĄTKIEM ZWOLNIEŃ CZĘŚCIOWYCH                          LUB ZWOLNIEŃ REALIZOWANYCH PRZEZ ZWROT PODATKU AKCYZOWEGO, LUB ZWOLNIEŃ UBYTKÓW WYROBÓW AKCYZOWYCH, LUB CAŁKOWITEGO ZNISZCZENIA WYROBÓW AKCYZOWYCH, O KTÓRYCH MOWA W ART. 30 UST. 3 USTAWY, I WYROBY AKCYZOWE WYMIENIONE W ZAŁĄCZNIKU NR 2 DO USTAWY, OBJĘTE ZEROWĄ STAWKĄ PODATKU AKCYZOWEGO
+Lp.
+Nazwa grupy wyrobów akcyzowych4), 5), 6), 7)
+Nazwa wyrobów akcyzowych
+Ośmiocyfrowy kod CN wyrobów akcyzowych, z wyłączeniem zestawów części do urządzeń             do waporyzacji
+(dla wyrobów węglowych - pozycja CN)
+Ilość albo liczba wyrobów8), 9), 10)
+Stawka podatku11), 12)
+Podatek akcyzowy, który przypadałby do zapłaty13), 14), 15)
+a
+b
+c
+d
+e
+f
+g
+19.
+20.
+21.
+22.
+23a.
+24.
+                                                     zł
+23b.
+25.
+26.
+27.
+28.
+29a.
+30.
+                                                     zł
+29b.
+31.
+32.
+33.
+34.
+35a.
+47
+36.
+                                                     zł
+35b.
+37
+37.
+38.
+39.
+40.
+41a.
+42.
+                                                     zł
+41b.
+43.
+44.
+45.
+46
+46.
+47a.
+48.
+                                                     zł
+47b.
+49.
+50.
+51.
+52.
+53a.
+54.
+                                                     zł
+53b.
+55.
+56.
+57.
+58.
+59a.
+60.
+                                                     zł
+59b.
+61.
+62.
+63.
+64
+64.
+65a.
+66.
+                                                     zł
+65b.
+67.
+68.
+69.
+70.
+71a.
+72
+72.
+                                                     zł
+71b.
+73.
+74.
+75.
+76.
+77a.
+78.
+                                                     zł
+77b.
+79.
+80.
+81.
+82.
+83a.
+84.
+                                                     zł
+83b.
+85.
+86.
+87.
+88.
+89a.
+90.
+                                                     zł
+89b.
+91.
+92.
+93.
+94.
+95a.
+96.
+                                                     zł
+95b.
+97.
+98.
+99.
+100.
+101a.
+102.
+                                                     zł
+101b.
+Razem podatek akcyzowy:
+103.
+                                                     zł
+C.1. ZWOLNIENIA OD PODATKU AKCYZOWEGO WYROBÓW GAZOWYCH                                            (z wyłączeniem gazu do napędu silników spalinowych)
+Rodzaj zwolnienia
+Ilość wyrobów8)
+Podatek akcyzowy, który przypadałby do zapłaty14)
+zwolnienie na podstawie art. 31b ust. 1 pkt 3 ustawy16)
+104.
+105.
+zwolnienie na podstawie art. 31b ust. 1 pkt 3a ustawy16)
+106.
+107.
+zwolnienie na podstawie art. 31b ust. 1 pkt 3b ustawy16)
+108.
+109.
+pozostałe zwolnienia
+110.
+111.
+C.2. ZWOLNIENIA OD PODATKU AKCYZOWEGO ENERGII ELEKTRYCZNEJ
+Rodzaj zwolnienia
+Ilość wyrobów8)
+Podatek akcyzowy, który przypadałby do zapłaty14)
+zwolnienie na podstawie art. 30 ust. 6 ustawy
+112.
+113.
+zwolnienie na podstawie art. 30 ust. 7 ustawy
+114.
+115.
+zwolnienie na podstawie art. 30 ust. 7a pkt 1 ustawy
+116.
+117.
+zwolnienie na podstawie art. 30 ust. 7a pkt 2 ustawy
+118.
+119.
+zwolnienie na podstawie art. 30 ust. 7a pkt 3 ustawy
+120.
+121.
+zwolnienie na podstawie art. 30 ust. 7a pkt 4 ustawy
+122.
+123.
+pozostałe zwolnienia
+124.
+125.
+D. PODPIS PODATNIKA LUB OSOBY REPREZENTUJĄCEJ PODATNIKA
+126. Imię
+127. Nazwisko
+128. Podpis podatnika lub osoby reprezentującej podatnika
+5
+129. Identyfikator podatkowy NIP/numer PESEL(niepotrzebne skreślić) osoby składającej podpis17)
+130. Data wypełnienia deklaracji (dzień – miesiąc – rok)
+-
+-
+131. Numer telefonu lub adres e-mail podatnika lub osoby reprezentującej podatnika (pozycja nieobowiązkowa)
+Objaśnienia
+Zgodnie z art. 81 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2025 r. poz. 111, z późn. zm.).
+Dotyczy podatników niebędących osobami fizycznymi.
+Dotyczy podatników będących osobami fizycznymi.
+Należy wskazać jedną z następujących grup: 1. alkohol etylowy, 2. wino, napoje fermentowane i wyroby pośrednie, 3. piwo, 4. paliwa silnikowe (z wyłączeniem gazu), 5. energia elektryczna, 6. wyroby tytoniowe, 7. paliwa opałowe (z wyłączeniem wyrobów węglowych i wyrobów gazowych), 8. gaz do napędu silników spalinowych, 9. oleje smarowe, preparaty smarowe i pozostałe oleje, 10. wyroby gazowe (z wyłączeniem gazu do napędu silników spalinowych), 11. płyn do papierosów elektronicznych, 12. wyroby nowatorskie, 13. wyroby węglowe, 14. susz tytoniowy, 15. wyroby akcyzowe wymienione w załączniku nr 2 do ustawy, objęte zerową stawką podatku akcyzowego, 16. saszetki nikotynowe, 17. inne wyroby nikotynowe, 18. urządzenia do waporyzacji, 19. zestawy części do urządzeń do waporyzacji.
+W przypadku urządzeń do waporyzacji w danym wierszu należy wskazać jeden z następujących rodzajów tych urządzeń: wielorazowe papierosy elektroniczne, podgrzewacze albo urządzenia wielofunkcyjne.
+W przypadku wyrobów gazowych (z wyłączeniem gazu do napędu silników spalinowych) objętych zwolnieniem od podatku akcyzowego należy dodatkowo wskazać odpowiednie dane w części C.1.
+W przypadku energii elektrycznej objętej zwolnieniem od podatku akcyzowego należy dodatkowo wskazać odpowiednie dane w części C.2.
+W przypadku mililitrów ilość zaokrągla się z dokładnością do jednego miejsca po przecinku, w przypadku kilogramów (z wyjątkiem wyrobów nowatorskich, saszetek nikotynowych i innych wyrobów nikotynowych) i hektolitrów ilość zaokrągla się z dokładnością do dwóch miejsc po przecinku, w przypadku kilogramów wyrobów nowatorskich, saszetek nikotynowych i innych wyrobów nikotynowych, megawatogodzin, gigadżuli, tysięcy litrów, tysięcy kilogramów, tysięcy sztuk ilość zaokrągla się z dokładnością do trzech miejsc po przecinku.
+Liczbę urządzeń do waporyzacji oraz liczbę zestawów części do urządzeń do waporyzacji wykazuje się jako liczbę całkowitą.
+Wartość opałowa odpowiadająca ilości wyrobów węglowych, wyrażona w GJ.
+Stawkę podatku akcyzowego należy wpisać w polu oznaczonym numerem z literą „a”. W przypadku wyrobów akcyzowych, dla których określono stawkę kwotową i procentową, w polach oznaczonych numerem z literą „a” należy wpisać stawkę kwotową, a w polach oznaczonych numerem z literą „b” należy wpisać stawkę procentową.
+W przypadku wyrobów objętych zwolnieniem od podatku akcyzowego wpisuje się stawkę, jaka miałaby zastosowanie w przypadku niespełnienia warunków uprawniających do zwolnienia, a w przypadku wyrobów objętych zerową stawką podatku akcyzowego wpisuje się 0.
+W przypadku wyrobów akcyzowych objętych zerową stawką podatku akcyzowego wpisuje się 0.
+Kwoty podatków zaokrągla się do pełnych złotych w ten sposób, że końcówki kwot wynoszące mniej niż 50 groszy pomija się, a końcówki kwot wynoszące 50 i więcej groszy podwyższa się do pełnych złotych – zgodnie z art. 63 § 1 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa.
+W przypadku płynu do papierosów elektronicznych zawartego w jednorazowym papierosie elektronicznym wpisuje się kwotę będącą iloczynem liczby mililitrów tego płynu i stawki podatku powiększoną o iloczyn liczby jednorazowych papierosów elektronicznych zawierających płyn do papierosów elektronicznych i kwoty, o której mowa w art. 99b ust. 4a ustawy.
+Do możliwości korzystania ze zwolnienia mają zastosowanie warunki określone w art. 163c ustawy.
+Numer PESEL należy podać w przypadku osób fizycznych niebędących zarejestrowanymi podatnikami podatku od towarów i usług lub nieprowadzących działalności gospodarczej.
+Pouczenie
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie podatku na uszczuplenie grozi odpowiedzialność przewidziana w Kodeksie karnym skarbowym.
+

@@ -1,0 +1,241 @@
++-------------------------------------------------------------------------------------------------------------+
+| Punkt Informacyjny Krajowego Rejestru Karnego przy Sądzie Rejonowym w Białej Podlaskiej                     |
+|                                                                                                             |
+| ul. Brzeska 20-22 21-500 BIAŁA PODLASKA                                                                     |
++=============================================================================================================+
+| Punkt Informacyjny Krajowego Rejestru Karnego przy Sądzie Okręgowym w Białymstoku                           |
+|                                                                                                             |
+| ul. Marii Curie-Skłodowskiej 1 15-950 BIAŁYSTOK                                                             |
++-------------------------------------------------------------------------------------------------------------+
+| Punkt Informacyjny Krajowego Rejestru Karnego przy Sądzie Okręgowym w Bielsku Białej                        |
+|                                                                                                             |
+| ul. Cieszyńska 10 43-300 BIELSKO BIAŁA                                                                      |
++-------------------------------------------------------------------------------------------------------------+
+| Punkt Informacyjny Krajowego Rejestru Karnego przy Sądzie Okręgowym w Bydgoszczy                            |
+|                                                                                                             |
+| ul. Wały Jagiellońskie 2 85-128 BYDGOSZCZ                                                                   |
++-------------------------------------------------------------------------------------------------------------+
+| Punkt Informacyjny Krajowego Rejestru Karnego przy Sadzie Rejonowym w Chełmie                               |
+|                                                                                                             |
+| Al. I Armii Wojska Polskiego 16 22-100 CHEŁM                                                                |
++-------------------------------------------------------------------------------------------------------------+
+| Punkt Informacyjny Krajowego Rejestru Karnego przy Sądzie Okręgowym w Częstochowie                          |
+|                                                                                                             |
+| ul. Dąbrowskiego 23/35 42-200 CZĘSTOCHOWA                                                                   |
++-------------------------------------------------------------------------------------------------------------+
+| Punkt Informacyjny Krajowego Rejestru Karnego przy Sądzie Okręgowym w Elblągu                               |
+|                                                                                                             |
+| Pl. Konstytucji 1 82-300 ELBLĄG                                                                             |
++-------------------------------------------------------------------------------------------------------------+
+| Punkt Informacyjny Krajowego Rejestru Karnego przy Sądzie Okręgowym w Gdańsku                               |
+|                                                                                                             |
+| ul. Nowe Ogrody 30/34 80-803 GDAŃSK                                                                         |
++-------------------------------------------------------------------------------------------------------------+
+| Punkt Informacyjny Krajowego Rejestru Karnego przy Sądzie Rejonowym w Gdyni                                 |
+|                                                                                                             |
+| Pl. Konstytucji 5 81-969 GDYNIA                                                                             |
++-------------------------------------------------------------------------------------------------------------+
+| Punkt Informacyjny Krajowego Rejestru Karnego przy Sądzie Okręgowym w Gliwicach                             |
+|                                                                                                             |
+| ul. Kościuszki 15 44-100 GLIWICE                                                                            |
++-------------------------------------------------------------------------------------------------------------+
+| Punkt Informacyjny Krajowego Rejestru Karnego przy Sądzie Okręgowym w Gorzowie Wlkp.                        |
+|                                                                                                             |
+| ul. Mieszka I 33 66-400 GORZÓW WLKP.                                                                        |
++-------------------------------------------------------------------------------------------------------------+
+| Punkt Informacyjny Krajowego Rejestru Karnego przy Sądzie Okręgowym w Jeleniej Górze                        |
+|                                                                                                             |
+| ul. Wojska Polskiego 56 58-500 JELENIA GÓRA                                                                 |
++-------------------------------------------------------------------------------------------------------------+
+| Punkt Informacyjny Krajowego Rejestru Karnego przy Sądzie Okręgowym w Kaliszu                               |
+|                                                                                                             |
+| ul. Wolności 13 62-800 KALISZ                                                                               |
++-------------------------------------------------------------------------------------------------------------+
+| Punkt Informacyjny Krajowego Rejestru Karnego przy Sądzie Okręgowym w Katowicach                            |
+|                                                                                                             |
+| ul. Francuska 38 40-028 KATOWICE                                                                            |
++-------------------------------------------------------------------------------------------------------------+
+| Punkt Informacyjny Krajowego Rejestru Karnego przy Sądzie Okręgowym w Kielcach                              |
+|                                                                                                             |
+| ul. Seminaryjska 12A 25-372 KIELCE                                                                          |
++-------------------------------------------------------------------------------------------------------------+
+| Punkt Informacyjny Krajowego Rejestru Karnego przy Sądzie Okręgowym w Koninie                               |
+|                                                                                                             |
+| ul. Energetyka 5 62-510 KONIN                                                                               |
++-------------------------------------------------------------------------------------------------------------+
+| Punkt Informacyjny Krajowego Rejestru Karnego przy Sądzie Okręgowym w Koszalinie                            |
+|                                                                                                             |
+| ul. Waryńskiego 7 75-950 KOSZALIN                                                                           |
++-------------------------------------------------------------------------------------------------------------+
+| Punkt Informacyjny Krajowego Rejestru Karnego przy Sądzie Okręgowym w Krakowie                              |
+|                                                                                                             |
+| ul. Przy Rondzie 7 31-547 KRAKÓW                                                                            |
++-------------------------------------------------------------------------------------------------------------+
+| Punkt Informacyjny Krajowego Rejestru Karnego przy Sądzie Okręgowym w Krośnie                               |
+|                                                                                                             |
+| ul. Sienkiewicza 12 38-400 KROSNO                                                                           |
++-------------------------------------------------------------------------------------------------------------+
+| Punkt Informacyjny Krajowego Rejestru Karnego przy Sądzie Okręgowym w Legnicy                               |
+|                                                                                                             |
+| ul. Złotoryjska 40 59-220 LEGNICA                                                                           |
++-------------------------------------------------------------------------------------------------------------+
+| Punkt Informacyjny Krajowego Rejestru Karnego przy Sądzie Rejonowym w Lesznie                               |
+|                                                                                                             |
+| ul. Dąbrowskiego 2 64-100 LESZNO                                                                            |
++-------------------------------------------------------------------------------------------------------------+
+| Punkt Informacyjny Krajowego Rejestru Karnego przy Sądzie Rejonowym Lublin-Zachód w Lublinie                |
+|                                                                                                             |
+| ul. Konrada Wallenroda 4d 20-607 LUBLIN                                                                     |
++-------------------------------------------------------------------------------------------------------------+
+| Punkt Informacyjny Krajowego Rejestru Karnego przy Sądzie Rejonowym dla Łodzi-Śródmieścia w Łodzi           |
+|                                                                                                             |
+| ul. Pomorska 37 90-203 ŁÓDŹ                                                                                 |
++-------------------------------------------------------------------------------------------------------------+
+| Punkt Informacyjny Krajowego Rejestru Karnego przy Sądzie Okręgowym w Łomży                                 |
+|                                                                                                             |
+| ul. Dworna 16 18-400 ŁOMŻA                                                                                  |
++-------------------------------------------------------------------------------------------------------------+
+| Punkt Informacyjny Krajowego Rejestru Karnego przy Sądzie Okręgowym w Nowym Sączu                           |
+|                                                                                                             |
+| ul. Pijarska 3 33-300 NOWY SĄCZ                                                                             |
++-------------------------------------------------------------------------------------------------------------+
+| Punkt Informacyjny Krajowego Rejestru Karnego przy Sądzie Rejonowym w Nowym Targu                           |
+|                                                                                                             |
+| ul. Ludźmierska 29 34-400 NOWY TARG                                                                         |
++-------------------------------------------------------------------------------------------------------------+
+| Punkt Informacyjny Krajowego Rejestru Karnego przy Sądzie Okręgowym w Olsztynie                             |
+|                                                                                                             |
+| ul. Dąbrowszczaków 44A 10-543 OLSZTYN                                                                       |
++-------------------------------------------------------------------------------------------------------------+
+| Punkt Informacyjny Krajowego Rejestru Karnego przy Sądzie Okręgowym w Opolu                                 |
+|                                                                                                             |
+| Pl. Daszyńskiego 1 45-064 OPOLE                                                                             |
++-------------------------------------------------------------------------------------------------------------+
+| Punkt Informacyjny Krajowego Rejestru Karnego przy Sądzie Okręgowym w Ostrołęce                             |
+|                                                                                                             |
+| ul. Gomulickiego 5 07-410 OSTROŁĘKA                                                                         |
++-------------------------------------------------------------------------------------------------------------+
+| Punkt Informacyjny Krajowego Rejestru Karnego przy Sądzie Rejonowym w Ostrowcu Świętokrzyskim               |
+|                                                                                                             |
+| ul. Kościuszki 1 27-400 OSTROWIEC ŚWIĘTOKRZYSKI                                                             |
++-------------------------------------------------------------------------------------------------------------+
+| Punkt Informacyjny Krajowego Rejestru Karnego przy Sądzie Rejonowym w Pile                                  |
+|                                                                                                             |
+| Al. Powstańców Wielkopolskich 79 64-920 PIŁA                                                                |
++-------------------------------------------------------------------------------------------------------------+
+| Punkt Informacyjny Krajowego Rejestru Karnego przy Sądzie Okręgowym w Piotrkowie Trybunalskim               |
+|                                                                                                             |
+| ul. Słowackiego 5 97-300 PIOTRKÓW TRYBUNALSKI                                                               |
++-------------------------------------------------------------------------------------------------------------+
+| Punkt Informacyjny Krajowego Rejestru Karnego przy Sądzie Okręgowym w Płocku                                |
+|                                                                                                             |
+| Pl. Narutowicza 4 09-404 PŁOCK                                                                              |
++-------------------------------------------------------------------------------------------------------------+
+| Punkt Informacyjny Krajowego Rejestru Karnego przy Sądzie Okręgowym w Poznaniu                              |
+|                                                                                                             |
+| ul. Hejmowskiego 2 61-736 POZNAŃ                                                                            |
++-------------------------------------------------------------------------------------------------------------+
+| Punkt Informacyjny Krajowego Rejestru Karnego przy Sądzie Okręgowym w Przemyślu                             |
+|                                                                                                             |
+| ul. Konarskiego 6 37-700 PRZEMYŚL                                                                           |
++-------------------------------------------------------------------------------------------------------------+
+| Punkt Informacyjny Krajowego Rejestru Karnego przy Sądzie Okręgowym w Radomiu                               |
+|                                                                                                             |
+| ul. Marszałka Józefa Piłsudskiego 10 26-600 RADOM                                                           |
++-------------------------------------------------------------------------------------------------------------+
+| Punkt Informacyjny Krajowego Rejestru Karnego przy Sądzie Okręgowym w Rybniku                               |
+|                                                                                                             |
+| ul. Marszałka Józefa Piłsudskiego 33 44-200 Rybnik                                                          |
++-------------------------------------------------------------------------------------------------------------+
+| Punkt Informacyjny Krajowego Rejestru Karnego przy Sądzie Okręgowym w Rzeszowie                             |
+|                                                                                                             |
+| Pl. Śreniawitów 3 35-959 RZESZÓW                                                                            |
++-------------------------------------------------------------------------------------------------------------+
+| Punkt Informacyjny Krajowego Rejestru Karnego przy Sądzie Okręgowym w Siedlcach                             |
+|                                                                                                             |
+| ul. Sądowa 2 08-100 SIEDLCE                                                                                 |
++-------------------------------------------------------------------------------------------------------------+
+| Punkt Informacyjny Krajowego Rejestru Karnego przy Sądzie Okręgowym w Sieradzu                              |
+|                                                                                                             |
+| Al. Zwycięstwa 1 98-200 SIERADZ                                                                             |
++-------------------------------------------------------------------------------------------------------------+
+| Punkt Informacyjny Krajowego Rejestru Karnego przy Sądzie Okręgowym w Słupsku                               |
+|                                                                                                             |
+| ul. Zamenhofa 7 76-200 SŁUPSK                                                                               |
++-------------------------------------------------------------------------------------------------------------+
+| Punkt Informacyjny Krajowego rejestru Karnego przy Sądzie Okręgowym w Sosnowcu                              |
+|                                                                                                             |
+| ul. Stefana Żeromskiego 3 41-205 Sosnowiec                                                                  |
++-------------------------------------------------------------------------------------------------------------+
+| Punkt Informacyjny Krajowego Rejestru Karnego przy Sądzie Okręgowym w Suwałkach                             |
+|                                                                                                             |
+| ul. Waryńskiego 45 16-400 SUWAŁKI                                                                           |
++-------------------------------------------------------------------------------------------------------------+
+| Punkt Informacyjny Krajowego Rejestru Karnego przy Sądzie Okręgowym w Szczecinie                            |
+|                                                                                                             |
+| ul. Kaszubska 42 70-952 SZCZECIN                                                                            |
++-------------------------------------------------------------------------------------------------------------+
+| Punkt Informacyjny Krajowego Rejestru Karnego przy Sądzie Okręgowym w Świdnicy                              |
+|                                                                                                             |
+| Pl. Grunwaldzki 14 58-100 ŚWIDNICA                                                                          |
++-------------------------------------------------------------------------------------------------------------+
+| Punkt Informacyjny Krajowego Rejestru Karnego przy Sądzie Okręgowym w Tarnobrzegu                           |
+|                                                                                                             |
+| ul. Sienkiewicza 27 39-400 TARNOBRZEG                                                                       |
++-------------------------------------------------------------------------------------------------------------+
+| Punkt Informacyjny Krajowego Rejestru Karnego przy Sądzie Rejonowym w Tarnowie                              |
+|                                                                                                             |
+| ul. Jarosława Dąbrowskiego 27 33-100 TARNÓW                                                                 |
++-------------------------------------------------------------------------------------------------------------+
+| Punkt Informacyjny Krajowego Rejestru Karnego przy Sądzie Rejonowym w Tomaszowie Lubelskim                  |
+|                                                                                                             |
+| ul. Lwowska 55 22-600 TOMASZÓW LUBELSKI                                                                     |
++-------------------------------------------------------------------------------------------------------------+
+| Punkt Informacyjny Krajowego Rejestru Karnego przy Sądzie Okręgowym w Toruniu                               |
+|                                                                                                             |
+| ul. Piekary 51 87-100 TORUŃ                                                                                 |
++-------------------------------------------------------------------------------------------------------------+
+| Punkt Informacyjny Krajowego Rejestru Karnego przy Sądzie Okręgowym w Warszawie                             |
+|                                                                                                             |
+| Al. Solidarności 127 00-898 WARSZAWA                                                                        |
++-------------------------------------------------------------------------------------------------------------+
+| Punkt Informacyjny Krajowego Rejestru Karnego przy Sądzie Rejonowym dla Warszawy Pragi-Południe w Warszawie |
+|                                                                                                             |
+| ul. Terespolska 15A 03-813 WARSZAWA                                                                         |
++-------------------------------------------------------------------------------------------------------------+
+| Punkt Informacyjny Krajowego Rejestru Karnego przy Sądzie Rejonowym dla Warszawy-Śródmieścia w Warszawie    |
+|                                                                                                             |
+| ul. Marszałkowska 82 00-517 WARSZAWA                                                                        |
++-------------------------------------------------------------------------------------------------------------+
+| Punkt Informacyjny Krajowego Rejestru Karnego przy Sądzie Rejonowym dla Warszawy-Żoliborza w Warszawie      |
+|                                                                                                             |
+| ul. Kocjana 3 01-473 WARSZAWA                                                                               |
++-------------------------------------------------------------------------------------------------------------+
+| Punkt Informacyjny Krajowego Rejestru Karnego przy Sądzie Okręgowym Warszawa-Praga w Warszawie              |
+|                                                                                                             |
+| ul. Poligonowa 3 04-051 WARSZAWA                                                                            |
++-------------------------------------------------------------------------------------------------------------+
+| Punkt Informacyjny Krajowego Rejestru Karnego przy Sądzie Okręgowym we Włocławku                            |
+|                                                                                                             |
+| ul. Wojska Polskiego 22 87-800 WŁOCŁAWEK                                                                    |
++-------------------------------------------------------------------------------------------------------------+
+| Punkt Informacyjny Krajowego Rejestru Karnego przy Sądzie Rejonowym w Wołominie                             |
+|                                                                                                             |
+| ul. Prądzyńskiego 3a 05-200 Wołomin                                                                         |
++-------------------------------------------------------------------------------------------------------------+
+| Punkt Informacyjny Krajowego Rejestru Karnego przy Sądzie Okręgowym we Wrocławiu                            |
+|                                                                                                             |
+| ul. Sądowa 1 (wejście od ul. Podwale 30) 50-046 WROCŁAW                                                     |
++-------------------------------------------------------------------------------------------------------------+
+| Punkt Informacyjny Krajowego Rejestru Karnego przy Sądzie Okręgowym w Zamościu                              |
+|                                                                                                             |
+| ul. Wyszyńskiego 11 22-400 ZAMOŚĆ                                                                           |
++-------------------------------------------------------------------------------------------------------------+
+| Punkt Informacyjny Krajowego Rejestru Karnego przy Sądzie Rejonowym w Zgorzelcu                             |
+|                                                                                                             |
+| ul. Poniatowskiego 2 59-900 ZGORZELEC                                                                       |
++-------------------------------------------------------------------------------------------------------------+
+| Punkt Informacyjny Krajowego Rejestru Karnego przy Sądzie Okręgowym w Zielonej Górze                        |
+|                                                                                                             |
+| Pl. Słowiański 6 65-958 ZIELONA GÓRA                                                                        |
++-------------------------------------------------------------------------------------------------------------+

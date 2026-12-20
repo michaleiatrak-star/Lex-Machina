@@ -1,0 +1,301 @@
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY.
+Składanie w postaci elektronicznej: www.puesc.gov.pl
+1. Identyfikator podatkowy NIP podatnika
+2. Nr dokumentu
+3. Status
+AKC−PA (.....)1)
+DEKLARACJA W SPRAWIE PRZEDPŁATY PODATKU AKCYZOWEGO
+za
+4. Miesiąc 2)
+5. Rok 2)
+Podstawa prawna:
+Art. 22 ust. 1 pkt 1 ustawy z dnia 6 grudnia 2008 r. o podatku akcyzowym.
+Termin składania:
+Do ostatniego dnia miesiąca poprzedzającego miesiąc, w którym wyroby akcyzowe zostaną wyprodukowane.
+Miejsce składania:
+Urząd skarbowy, przy pomocy którego wykonuje swoje zadania naczelnik urzędu skarbowego właściwy ze względu na miejsce wykonywania
+czynności lub wystąpienia stanów faktycznych, podlegających opodatkowaniu podatkiem akcyzowym; jeżeli czynności podlegające
+opodatkowaniu są wykonywane lub stany faktyczne podlegające opodatkowaniu występują na obszarze właściwości miejscowej dwóch
+lub więcej naczelników urzędów skarbowych – zgodnie z art. 14 ust. 4–4f ustawy z dnia 6 grudnia 2008 r. o podatku akcyzowym; jeżeli właściwym
+organem podatkowym jest Naczelnik Trzeciego Urzędu Skarbowego Warszawa-Śródmieście w Warszawie, to miejscem składania jest Trzeci
+Urząd Skarbowy Warszawa-Śródmieście w Warszawie.
+A. WŁAŚCIWY ORGAN I CEL SKŁADANIA DEKLARACJI
+6. Naczelnik urzędu skarbowego
+7. Cel złożenia formularza (zaznaczyć właściwy kwadrat): ❑ 1. złożenie deklaracji
+❑ 2. korekta deklaracji3)
+B. DANE PODATNIKA
+B.1. DANE IDENTYFIKACYJNE
+8. Rodzaj podatnika (zaznaczyć właściwy kwadrat):
+❑ 1. podatnik niebędący osobą fizyczną ❑ 2. osoba fizyczna
+9. Nazwa pełna4) / Nazwisko, pierwsze imię5)
+B.2. ADRES SIEDZIBY4) / ADRES ZAMIESZKANIA5)
+10. Kraj
+13. Gmina
+11. Województwo
+14. Ulica
+12. Powiat
+15. Nr domu
+17. Miejscowość
+16. Nr lokalu
+18. Kod pocztowy
+C. WYSOKOŚĆ PRZEDPŁATY PODATKU AKCYZOWEGO
+Obliczona przedpłata podatku akcyzowego
+Kwota z poz. 122.
+19.
+Nadwyżka przedpłaty podatku akcyzowego
+Nadwyżka przedpłaty wykazana w ostatniej złożonej deklaracji podatkowej.
+20.
+Przedpłata podatku akcyzowego do zapłaty6)
+Od kwoty z poz. 19 należy odjąć kwotę z poz. 20; jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+21.
+zł
+zł
+zł
+AKC-PA(10)
+1/3
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY.
+Składanie w postaci elektronicznej: www.puesc.gov.pl
+D. OBLICZENIE WYSOKOŚCI PRZEDPŁATY PODATKU AKCYZOWEGO
+Lp.
+Nazwa grupy wyrobów, dla których
+ustalono odrębne stawki podatku7)
+a
+b
+22.
+Podstawa
+obliczenia
+przedpłaty 8),9)
+Ośmiocyfrowy
+kod CN
+c
+23.
+Wartość wg
+maksymalnej ceny
+detalicznej
+(dotyczy
+papierosów
+i tytoniu do
+palenia)
+d
+24.
+Średnia ważona
+detaliczna cena
+sprzedaży tytoniu
+do palenia
+obowiązująca
+w danym roku
+kalendarzowym
+(dotyczy wyrobów
+nowatorskich)
+e
+25.
+f
+26.
+Płyn do papierosów
+elektronicznych
+zawarty
+w jednorazowym
+papierosie
+elektronicznym
+(zaznaczyć
+właściwy kwadrat)
+Liczba
+jednorazowych
+papierosów
+elektronicznych
+zawierających płyn do
+papierosów
+elektronicznych10),11)
+g
+27. ❑ tak / ❑ nie
+h
+28.
+Przedpłata podatku
+akcyzowego 6),13)
+Stawka podatku12)
+i
+29a.
+j
+30.
+zł
+29b.
+31.
+32.
+33.
+34.
+35.
+36. ❑ tak / ❑ nie
+37.
+38a.
+39.
+zł
+38b.
+40.
+41.
+42.
+43.
+44.
+45. ❑ tak / ❑ nie
+46.
+47a.
+48.
+zł
+47b.
+49.
+50.
+51.
+52.
+53.
+54. ❑ tak / ❑ nie
+55.
+56a.
+57.
+zł
+56b.
+58.
+59.
+60.
+61.
+62.
+63. ❑ tak / ❑ nie
+64.
+65a.
+66.
+zł
+65b.
+67.
+68.
+69.
+70.
+71.
+72. ❑ tak / ❑ nie
+73.
+74a.
+75.
+zł
+74b.
+76.
+77.
+78.
+79.
+80.
+81. ❑ tak / ❑ nie
+82.
+83a.
+84.
+zł
+83b.
+85.
+86.
+87.
+88.
+89.
+90. ❑ tak / ❑ nie
+91.
+92a.
+93.
+zł
+92b.
+94.
+95.
+96.
+97.
+98.
+99. ❑ tak / ❑ nie
+100.
+101a.
+102.
+zł
+101b.
+103.
+104.
+105.
+106.
+107.
+108. ❑ tak / ❑ nie
+109.
+110a.
+111.
+zł
+110b.
+112.
+113.
+114.
+115.
+116.
+117. ❑ tak / ❑ nie
+118.
+119a.
+120.
+zł
+119b.
+Razem:
+121.
+122.
+zł
+AKC-PA(10)
+2/3
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY.
+Składanie w postaci elektronicznej: www.puesc.gov.pl
+E. PODPIS PODATNIKA LUB OSOBY REPREZENTUJĄCEJ PODATNIKA
+123. Imię
+124. Nazwisko
+125. Podpis podatnika lub osoby reprezentującej podatnika
+126. Identyfikator podatkowy NIP/numer PESEL(niepotrzebne skreślić) osoby składającej podpis
+127. Data wypełnienia deklaracji (dzień – miesiąc – rok)
+-
+-
+128. Numer telefonu lub adres e-mail podatnika lub osoby reprezentującej podatnika (pozycja nieobowiązkowa)
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+8)
+9)
+10)
+11)
+12)
+13)
+Objaśnienia
+Dla każdej grupy wyrobów akcyzowych należy złożyć oddzielną deklarację AKC-PA, wybierając z listy na formularzu odpowiednio literę:
+A, B, C, D, F, I, J, K, M, N, O, P lub R (przykładowo jeżeli przedpłata będzie dotyczyła produkcji piwa i zostanie uwzględniona
+w deklaracji AKC-4/C, w miejsce kropek należy wpisać literę C, natomiast jeżeli przedpłata będzie dotyczyła produkcji paliw silnikowych
+i zostanie uwzględniona w deklaracji AKC-4/D, w miejsce kropek należy wpisać literę D).
+Należy wpisać miesiąc (i rok), w którym wyroby akcyzowe zostaną wyprodukowane.
+Zgodnie z art. 81 albo art. 81b § 1a ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa. W przypadku korekty, o której mowa w art.
+81 § 2b (tj. gdy z korekty deklaracji wynika nadpłata w wysokości większej niż 10 000 zł) albo art. 81b § 1a ustawy z dnia 29 sierpnia 1997
+r. – Ordynacja podatkowa, korektę składa się wraz z uzasadnieniem przyczyn korekty.
+Dotyczy podatników niebędących osobami fizycznymi.
+Dotyczy podatników będących osobami fizycznymi.
+Kwoty przedpłat podatku akcyzowego zaokrągla się do pełnych złotych w ten sposób, że końcówki kwot wynoszące mniej niż 50 groszy
+pomija się, a końcówki kwot wynoszące 50 i więcej groszy podwyższa się do pełnych złotych – zgodnie z art. 63 § 1 ustawy dnia 29
+sierpnia 1997 r. – Ordynacja podatkowa.
+W przypadku urządzeń do waporyzacji w danym wierszu należy wskazać jeden z następujących rodzajów tych urządzeń: wielorazowe
+papierosy elektroniczne, podgrzewacze albo urządzenia wielofunkcyjne.
+Ilość wyrobów w mililitrach, w hektolitrach, w hektolitrach 100% vol. alkoholu etylowego, w hektolitrach x stopień Plato (% m/m ekstraktu
+brzeczki podstawowej), w kg, w tys. litrów, w tys. kilogramów, w tys. sztuk, w GJ, przy czym w przypadku mililitrów ilość zaokrągla
+się z dokładnością do jednego miejsca po przecinku, w przypadku hektolitrów i kilogramów (z wyłączeniem wyrobów nowatorskich,
+saszetek nikotynowych i innych wyrobów nikotynowych) ilość zaokrągla się z dokładnością do dwóch miejsc po przecinku, a w przypadku
+tysięcy litrów, kilogramów wyrobów nowatorskich, saszetek nikotynowych i innych wyrobów nikotynowych, tysięcy kilogramów, tysięcy
+sztuk i GJ ilość zaokrągla się z dokładnością do trzech miejsc po przecinku.
+Liczbę urządzeń do waporyzacji wykazuje się jako liczbę całkowitą.
+Pole wypełnia się w przypadku zaznaczenia kwadratu „TAK” w kolumnie „g” „Płyn do papierosów elektronicznych zawarty
+w jednorazowym papierosie elektronicznym”.
+Liczbę jednorazowych papierosów elektronicznych zawierających płyn do papierosów elektronicznych wykazuje się jako liczbę całkowitą.
+W polach oznaczonych numerem z literą „a” należy wpisać stawkę procentową, w polach oznaczonych numerem z literą „b” należy wpisać
+stawkę kwotową.
+W przypadku zaznaczenia kwadratu „TAK” w kolumnie „g” „Płyn do papierosów elektronicznych zawarty w jednorazowym papierosie
+elektronicznym” przedpłatę podatku akcyzowego od płynu do papierosów elektronicznych zawartego w jednorazowym papierosie
+elektronicznym, obliczoną według stawki wykazanej w kolumnie „i” „Stawka podatku”, powiększa się o kwotę, o której mowa w art. 99b
+ust. 4a ustawy.
+Pouczenia
+W przypadku niewpłacenia w obowiązującym terminie przedpłaty z poz. 21 lub wpłacenia jej w niepełnej wysokości niniejsza deklaracja stanowi
+podstawę do wystawienia tytułu wykonawczego zgodnie z przepisami ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym
+w administracji.
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie podatku na uszczuplenie grozi odpowiedzialność przewidziana w Kodeksie
+karnym skarbowym.
+AKC-PA(10)
+3/3

@@ -1,0 +1,151 @@
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY. WYPEŁNIĆ NA MASZYNIE, KOMPUTEROWO LUB RĘCZNIE, DUŻYMI,
+DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+POLTAX
+1. Identyfikator podatkowy NIP podatnika
+3. Status
+2. Nr dokumentu
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+CIT-NZ
+DEKLARACJA O WYSOKOŚCI DOCHODU Z NIEZREALIZOWANYCH ZYSKÓW
+4. Miesiąc
+5. Rok
+ZA
+└────┴────┘
+└────┴────┴────┴────┘
+Art. 24f ust. 12 ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych (Dz. U. z 2019 r. poz. 865,
+z późn. zm.), zwanej dalej „ustawą”.
+Podatnicy, o których mowa w art. 3 ust. 1 i 2 ustawy, osiągający dochód z niezrealizowanych zysków, o którym mowa
+w rozdziale 5a ustawy.
+Do 7 dnia miesiąca następującego po miesiącu, w którym powstał dochód z niezrealizowanych zysków (art. 24f ust. 12
+ustawy), albo w przypadku, o którym mowa w art. 24g ust. 3 ustawy - do 7 dnia poprzedzającego dzień ustania bytu prawnego
+podatnika (art. 24g ust. 4 ustawy).
+Urząd, o którym mowa w art. 27 ustawy.
+Podstawa prawna:
+Składający:
+Termin składania:
+Miejsce składania:
+A. MIEJSCE I CEL SKŁADANIA DEKLARACJI
+6. Urząd skarbowy, do którego jest adresowana deklaracja1)
+7. Cel złożenia formularza (zaznaczyć właściwy kwadrat):
+❑1. złożenie deklaracji
+❑2. korekta deklaracji
+2)
+B. DANE PODATNIKA
+B.1. DANE IDENTYFIKACYJNE I AKTUALNY ADRES SIEDZIBY LUB ZARZĄDU Poz. 15 i 16 wypełniają
+podatnicy, którzy w dniu składania deklaracji nie są polskimi rezydentami podatkowymi oraz posiadają zagraniczny numer identyfikacyjny.
+8. Nazwa pełna
+9. Kraj
+10. Ulica
+13. Kod pocztowy
+15. Kod kraju wydania zagranicznego
+numeru identyfikacyjnego
+└────┴────┘
+11. Nr domu
+12. Nr lokalu
+14. Miejscowość
+16. Rodzaj i numer zagranicznego numeru identyfikacyjnego
+1. rodzaj zagranicznego numeru identyfikacyjnego
+……………………………………………………….
+2. zagraniczny numer identyfikacyjny3)
+………………………………………….
+B.2. OSTATNI ADRES SIEDZIBY LUB ZARZĄDU PODATNIKA NA TERYTORIUM
+RZECZYPOSPOLITEJ POLSKIEJ PRZED ZMIANĄ REZYDENCJI PODATKOWEJ4)
+17. Kraj
+18. Ulica
+19. Nr domu
+20. Nr lokalu
+POLSKA
+21. Województwo
+24. Kod pocztowy
+22. Powiat
+23. Gmina
+25. Miejscowość
+C. DOCHODY Z NIEZREALIZOWANYCH ZYSKÓW
+C.1. PRZENIESIENIE SKŁADNIKA MAJĄTKU W PRZYPADKU, O KTÓRYM MOWA
+W ART. 24F UST. 2 PKT 1 I ART. 24K USTAWY
+Wypełnia podatnik, o którym mowa w art. 3 ust. 1 lub 2 ustawy (o nieograniczonym lub ograniczonym obowiązku podatkowym), jeżeli w wyniku
+przeniesienia składnika majątku poza terytorium Rzeczypospolitej Polskiej, Rzeczpospolita Polska w całości albo w części traci prawo do
+opodatkowania dochodów ze zbycia tego składnika majątku, przy czym przenoszony składnik majątku pozostaje własnością tego samego
+podmiotu, albo w przypadku zaistnienia zdarzenia, o którym mowa w art. 24k ust.3 ustawy.
+C.1.1. DOCHODY OPODATKOWANE WEDŁUG STAWKI 19%
+Dochód z niezrealizowanych zysków określony zgodnie z art. 24f ustawy
+26.
+Należy podać sumę dochodów (nadwyżkę wartości rynkowej, o której mowa w art. 24f ust. 7 ustawy, nad wartością
+podatkową, o której mowa w art. 24f ust. 8 ustawy) dla poszczególnych składników majątku. W przypadku gdy dla
+danego składnika majątku wartość podatkowa jest wyższa od jego wartości rynkowej przyjmuje się, że dochód
+z niezrealizowanych zysków z przeniesienia tego składnika majątku wynosi 0.
+zł,
+CIT-NZ(1)
+gr
+1/2
+POLTAX
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD SKARBOWY. WYPEŁNIĆ NA MASZYNIE, KOMPUTEROWO LUB RĘCZNIE, DUŻYMI,
+DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+C.2. ZMIANA REZYDENCJI PODATKOWEJ W PRZYPADKU, O KTÓRYM MOWA
+W ART. 24F UST. 2 PKT 2 USTAWY. Wypełnia podatnik, o którym mowa w art. 3 ust. 1 ustawy, jeżeli w związku ze zmianą
+rezydencji podatkowej Rzeczpospolita Polska w całości albo w części traci prawo do opodatkowania dochodów ze zbycia składnika majątku
+będącego własnością podatnika.
+C.2.1. DOCHODY OPODATKOWANE WEDŁUG STAWKI 19%
+Dochód z niezrealizowanych zysków określony zgodnie z art. 24f ustawy
+27.
+Należy podać sumę dochodów (nadwyżkę wartości rynkowej, o której mowa w art. 24f ust. 7 ustawy, nad wartością
+podatkową, o której mowa w art. 24f ust. 8 ustawy) dla poszczególnych składników majątku. W przypadku gdy dla
+danego składnika majątku wartość podatkowa jest wyższa od jego wartości rynkowej przyjmuje się, że dochód
+z niezrealizowanych zysków z przeniesienia tego składnika majątku wynosi 0.
+zł,
+gr
+D. OBLICZENIE WYSOKOŚCI PODATKU
+D.1. PODSTAWA OBLICZENIA PODATKU
+Dochód (po zaokrągleniu do pełnych złotych)
+28.
+Suma kwot z poz. 26 i 27.
+zł
+D.2. PODATEK NALEŻNY
+Podatek
+29.
+Kwotę z poz. 28 należy pomnożyć przez stawkę 19%.
+Podatek zapłacony za granicą od dochodów opodatkowanych według stawki 19%5)
+30.
+Podatek należny (po zaokrągleniu do pełnych złotych)
+31.
+zł,
+gr
+zł,
+gr
+Od kwoty z poz. 29 należy odjąć kwotę z poz. 30.
+zł
+E. INFORMACJE UZUPEŁNIAJĄCE W poz. 32 można podać dodatkowe informacje ułatwiające kontakt z podatnikiem
+(telefon, e-mail).
+32.
+F. PODPIS PODATNIKA / PEŁNOMOCNIKA
+33. Imię i nazwisko osoby odpowiedzialnej za obliczenie podatku
+34. Podpis podatnika
+35. Podpis pełnomocnika
+36. Data wypełnienia deklaracji (dzień - miesiąc – rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+Objaśnienia
+1)
+2)
+3)
+4)
+5)
+Przez urząd skarbowy, do którego jest adresowana deklaracja, rozumie się urząd skarbowy, przy pomocy którego właściwy dla podatnika naczelnik urzędu
+skarbowego wykonuje swoje zadania.
+Zgodnie z art. 81 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2019 r. poz. 900, z późn. zm.).
+W poz. 16 należy podać numer służący identyfikacji dla celów podatkowych uzyskany w państwie, w którym podatnik ma siedzibę lub zarząd.
+Wypełnia podatnik, który przeniósł swoją rezydencję podatkową do innego niż Rzeczpospolita Polska państwa, oraz podatnik, który przenosi do innego
+państwa całość działalności gospodarczej, prowadzonej dotychczas poprzez położony na terytorium Rzeczypospolitej Polskiej zagraniczny zakład.
+Jeżeli podatnik, o którym mowa w art. 3 ust. 1 ustawy, osiąga również dochody (przychody) poza terytorium Rzeczypospolitej Polskiej i dochody te podlegają
+w obcym państwie opodatkowaniu podatkiem równoważnym do podatku od dochodów z niezrealizowanych zysków, dochody (przychody) te łączy się
+z dochodami (przychodami) osiąganymi na terytorium Rzeczypospolitej Polskiej. W tym przypadku od podatku obliczonego od łącznej sumy dochodów
+odlicza się kwotę równą podatkowi zapłaconemu w obcym państwie. Odliczenia stosuje się do składników majątkowych opodatkowanych podwójnie. Kwota
+odliczenia nie może jednak przekroczyć tej części podatku obliczonego przed dokonaniem odliczenia, która proporcjonalnie przypada na dochód uzyskany
+w obcym państwie.
+Pouczenia
+W przypadku niewpłacenia w obowiązujących terminach kwoty z poz. 31 lub wpłacenia jej w niepełnej wysokości, niniejsza deklaracja stanowi podstawę do wystawienia
+tytułu wykonawczego, zgodnie z przepisami o postępowaniu egzekucyjnym w administracji.
+Za podanie nieprawdy lub zatajenie prawdy i przez to narażenie podatku na uszczuplenie grozi odpowiedzialność przewidziana w Kodeksie karnym skarbowym.
+CIT-NZ(1)
+2/2

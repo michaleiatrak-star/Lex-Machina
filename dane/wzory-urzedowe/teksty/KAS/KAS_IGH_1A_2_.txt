@@ -1,0 +1,61 @@
+POLTAX
+POLA JASNE WYPEŁNIA PODATNIK, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+1. Identyfikator podatkowy NIP podmiotu
+2. Nr dokumentu
+3. Status
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+IGH/1A
+INFORMACJA DOTYCZĄCA FUNKCJONOWANIA OŚRODKA GIER
+4. Kwartał
+└────┘
+6. Nr załącznika
+5. Rok
+└────┴────┴────┴────┘
+└────┴────┘
+Załącznik do formularza IGH-1.
+A. DANE IDENTYFIKACYJNE PODMIOTU
+7. Nazwa pełna
+B. NAZWA I ADRES OŚRODKA GIER
+8. Nazwa ośrodka gier
+9. Kraj
+10. Województwo
+12. Gmina
+11. Powiat
+13. Ulica
+14. Nr domu
+16. Miejscowość
+15. Nr lokalu
+17. Kod pocztowy
+C. OGÓLNE DANE FINANSOWE
+Wartość w zł
+Przychody ogółem ośrodka gier
+18.
+Przychody ośrodka gier z gier hazardowych
+19.
+Koszty ogółem ośrodka gier
+20.
+Wygrane w grach hazardowych urządzanych w ośrodku gier
+21.
+Podatek od gier
+22.
+Podstawa opodatkowania podatkiem od gier
+23.
+Wysokość pobranego podatku od gier od podatników biorących udział
+w pokerze rozgrywanym w formie turnieju gry pokera
+24.
+D. DANE DODATKOWE
+Liczba
+Średni stan zatrudnienia w ośrodku gier
+25.
+Średnia arytmetyczna eksploatowanych stołów do gier cylindrycznych
+26.
+Średnia arytmetyczna eksploatowanych stołów do gry w karty
+27.
+Średnia arytmetyczna eksploatowanych stołów do gry w kości
+28.
+Średnia arytmetyczna eksploatowanych automatów do gier
+29.
+IGH/1A
+(2)
+1/1

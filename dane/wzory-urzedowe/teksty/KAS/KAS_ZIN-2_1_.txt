@@ -1,0 +1,103 @@
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+1. Identyfikator podatkowy NIP/numer PESEL (niepotrzebne skreślić)1)
+2. Nr dokumentu
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+ZIN-2
+ZAŁĄCZNIK DO INFORMACJI O NIERUCHOMOŚCIACH I OBIEKTACH BUDOWLANYCH
+- DANE O PRZEDMIOTACH OPODATKOWANIA
+ZWOLNIONYCH Z OPODATKOWANIA
+3. Nr załącznika
+└────┴────┴────┘
+A. DANE PODATNIKA WSKAZANEGO W CZĘŚCI C.1 INFORMACJI IN-1
+4. Nazwisko
+5. Pierwsze imię
+B. DANE O POSZCZEGÓLNYCH PRZEDMIOTACH OPODATKOWANIA ZWOLNIONYCH Z OPODATKOWANIA
+B.1. GRUNTY
+Lp.
+Położenie (adres, w tym dzielnica)
+Nr księgi wieczystej
+(zbioru dokumentów)
+Nr obrębu
+(arkusza
+mapy)2)
+Nr działki
+Powierzchnia w m2 /
+ha3)
+Podstawa prawna zwolnienia4)
+a
+b
+c
+d
+e
+f
+1
+2
+3
+4
+5
+6
+7
+8
+1) Numer PESEL wpisują podatnicy będący osobami fizycznymi objętymi rejestrem PESEL, nieprowadzący działalności gospodarczej lub niebędący zarejestrowanymi podatnikami podatku od towarów i usług.
+Identyfikator podatkowy NIP wpisują pozostali podatnicy.
+2) Numer obrębu należy podać wraz z numerem arkusza mapy ewidencyjnej w przypadku, gdy działki numerowane są w ramach arkusza mapy.
+3) Powierzchnię w ha należy wykazać wyłącznie w przypadku gruntów pod wodami powierzchniowymi stojącymi lub wodami powierzchniowymi płynącymi jezior i zbiorników sztucznych (z dokładnością do czterech
+miejsc po przecinku).
+4) Należy podać jednostkę redakcyjną z ustawy lub uchwały rady gminy.
+ZIN-2(1)
+1/2
+WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+B.2. BUDYNKI LUB ICH CZĘŚCI
+Lp.
+Położenie (adres, w tym dzielnica)
+Nr księgi wieczystej
+(zbioru dokumentów)
+Nr obrębu
+(arkusza
+mapy)2)
+Nr działki
+Powierzchnia użytkowa
+w m2
+Podstawa prawna zwolnienia4)
+a
+b
+c
+d
+e
+f
+1
+2
+3
+4
+5
+6
+7
+8
+B.3. BUDOWLE LUB ICH CZĘŚCI ZWIĄZANE Z PROWADZENIEM DZIAŁALNOŚCI GOSPODARCZEJ
+Lp.
+Nazwa budowli
+Nr inwentarzowy
+Położenie (adres, w tym dzielnica)
+Nr obrębu
+(arkusza
+mapy)2)
+Nr działki
+Wartość w zł
+Podstawa prawna zwolnienia4)
+a
+b
+c
+d
+e
+f
+g
+1
+2
+3
+4
+5
+6
+7
+8
+ZIN-2(1)
+2/2

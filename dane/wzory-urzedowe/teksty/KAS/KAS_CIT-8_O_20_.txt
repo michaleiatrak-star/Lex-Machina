@@ -1,0 +1,798 @@
+POLTAX
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+1. Identyfikator podatkowy NIP podatnika
+2. Nr dokumentu
+3. Status
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+CIT-8/O
+Informacja o odliczeniach od dochodu i od podatku
+oraz o dochodach (przychodach) wolnych od podatku
+za rok podatkowy
+4. Od (dzień - miesiąc - rok)
+5. Do (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+Załącznik do zeznania CIT-8.
+A. Dane identyfikacyjne podatnika
+6. Nazwa pełna
+B. Dochody (przychody) wolne od podatku i odliczenia od dochodu
+B.1. Dochody (przychody) wolne od podatku
+Dochody (przychody) z zysków
+kapitałowych
+Dochody (przychody) z innych źródeł
+przychodów
+Dochody (przychody) wolne od podatku, przeznaczone na cele statutowe lub inne cele wymienione w art. 17 ust. 1 7.
+pkt 4d, 4g-4u, 5a, 26, 37, 42, 43, 45 i 46 ustawy
+8.
+zł,
+gr
+Dochody z tytułu sprzedaży całości, części nieruchomości lub udziału w nieruchomości wchodzącej w skład 9.
+gospodarstwa rolnego – wolne od podatku na podstawie art. 17 ust. 1 pkt 1 ustawy
+zł,
+gr
+Dochody wolne od podatku na podstawie art. 17 ust. 1 pkt 3 ustawy osiągane poza RP, jeżeli umowa 11.
+międzynarodowa tak stanowi
+zł,
+gr
+zł,
+gr
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+16.
+zł,
+gr
+Dochody spółek, których udziałowcami (akcjonariuszami) są wyłącznie organizacje działające na podstawie ustawy 17.
+– Prawo o stowarzyszeniach – wolne od podatku na podstawie art. 17 ust. 1 pkt 5 ustawy
+18.
+zł,
+gr
+Dochody organizacji pożytku publicznego – wolne od podatku na podstawie art. 17 ust. 1 pkt 6c ustawy, w części 19.
+przeznaczonej na działalność statutową, z wyłączeniem działalności gospodarczej
+20.
+zł,
+gr
+Dochody z działalności pozarolniczej i z działów specjalnych produkcji rolnej – wolne od podatku na podstawie 21.
+art. 17 ust. 1 pkt 15 ustawy
+22.
+zł,
+gr
+Dotacje, subwencje, dopłaty i inne nieodpłatne świadczenia – wolne od podatku na podstawie art. 17 ust. 1 pkt 21 23.
+ustawy
+24.
+zł,
+gr
+25.
+26.
+zł,
+gr
+28.
+zł,
+gr
+30.
+zł,
+gr
+Umorzone należności i wierzytelności przypadające agencjom płatniczym w ramach Wspólnej Polityki Rolnej 31.
+– wolne od podatku na podstawie art. 17 ust. 1 pkt 36a ustawy
+32.
+zł,
+Dochody związków zawodowych, społeczno-zawodowych organizacji rolników, izb rolniczych, izb gospodarczych, 33.
+organizacji samorządu gospodarczego rzemiosła, spółdzielczych związków rewizyjnych, organizacji pracodawców,
+partii politycznych, europejskich partii politycznych, europejskich fundacji politycznych oraz dochody kół gospodyń
+wiejskich – wolne od podatku na podstawie art. 17 ust. 1 pkt 39 i 39a ustawy
+Składki członkowskie członków organizacji politycznych, społecznych i zawodowych na podstawie art. 17 ust. 1 pkt 35.
+40 ustawy
+zł,
+14.
+Dochody kościelnych osób prawnych oraz dochody spółek, których jedynymi udziałowcami są kościelne osoby 15.
+prawne – wolne od podatku na podstawie art. 17 ust. 1 pkt 4a i 4b ustawy
+Dochody wolne od podatku zgodnie z art. 17 ust. 1 pkt 34 ustawy, uzyskane z działalności gospodarczej prowadzonej 27.
+na terenie specjalnej strefy ekonomicznej lub dochody wolne od podatku zgodnie z art. 17 ust. 1 pkt 34a ustawy
+uzyskane z działalności gospodarczej osiągnięte z realizacji nowej inwestycji określonej w decyzji o wsparciu 1)
+Wypełniają podatnicy, którzy prawo do zwolnienia nabyli po dniu 31 grudnia 2000 r.
+Dopłaty bezpośrednie stosowane w ramach Wspólnej Polityki Rolnej Unii Europejskiej – wolne od podatku 29.
+na podstawie art. 17 ust. 1 pkt 36 ustawy
+gr
+12.
+Dochody (przychody) wolne od podatku na podstawie art. 17 ust. 1 pkt 4 ustawy w części przeznaczonej na cele 13.
+statutowe
+Dochody wolne od podatku na podstawie art. 17 ust. 1 pkt 23 i 24 ustawy
+zł,
+10.
+gr
+34.
+zł,
+gr
+36.
+zł,
+gr
+Dochody spółdzielni mieszkaniowych, wspólnot mieszkaniowych, towarzystw budownictwa społecznego 37.
+oraz samorządowych jednostek organizacyjnych prowadzących działalność w zakresie gospodarki mieszkaniowej
+uzyskane z gospodarki zasobami mieszkaniowymi – wolne od podatku na podstawie art. 17 ust. 1 pkt 44 ustawy
+– w części przeznaczonej na cele związane z utrzymaniem tych zasobów
+38.
+zł,
+gr
+Dotacje otrzymane z budżetu państwa lub budżetu jednostek samorządowych – wolne od podatku na podstawie 39.
+art. 17 ust. 1 pkt 47 ustawy
+40.
+zł,
+gr
+Kwoty otrzymane od agencji rządowych lub agencji wykonawczych – wolne od podatku na podstawie art. 17 ust. 1 41.
+pkt 48 ustawy
+42.
+zł,
+gr
+CIT-8/O(20)
+1/5
+POLTAX
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+Dochody grupy producentów rolnych – wolne od podatku na podstawie art. 17 ust. 1 pkt 49 ustawy
+43.
+44.
+zł,
+gr
+Dochody (przychody) z tytułu płatności w ramach programów finansowych z udziałem środków europejskich 45.
+– wolne od podatku na podstawie art. 17 ust. 1 pkt 52 ustawy – otrzymane z Banku Gospodarstwa Krajowego
+zł,
+gr
+Dochody (przychody) z tytułu środków finansowych, otrzymanych przez uczestnika projektu – wolne od podatku 47.
+na podstawie art. 17 ust. 1 pkt 53 ustawy
+zł,
+Dochody (przychody) wolne od podatku na podstawie art. 17 ust. 1 pkt 58 ustawy
+53.
+gr
+gr
+gr
+zł,
+gr
+gr
+57.
+gr
+zł,
+gr
+gr
+zł,
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+66.
+zł,
+gr
+68.
+zł,
+gr
+70.
+zł,
+gr
+Dochody osiągnięte przez spółkę holdingową z tytułu odpłatnego zbycia udziałów (akcji) na podstawie 71.
+art. 24o ustawy
+72.
+zł,
+gr
+74.
+75.
+zł,
+Razem dochody (przychody) wolne od podatku
+76.
+W poz. 76 należy wpisać sumę kwot z poz. 7, 9, 11, 13, 15, 17, 19, 21, 23, 25, 27, 29, 31, 33, 35, 37, 39, 41, 43, 45, 47,
+49, 51, 53, 55, 57, 59, 61, 63, 65, 67, 69, 71 i 74.
+W poz. 77 należy wpisać sumę kwot z poz. 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30, 32, 34, 36, 38, 40, 42, 44, 46,
+48, 50, 52, 54, 56, 58, 60, 62, 64, 66, 68, 70, 72 i 75.
+gr
+64.
+67.
+73. Tytuł (wymienić):
+zł,
+62.
+Dochody ze zbycia udziałów lub akcji zwolnione od podatku na podstawie art. 14 ustawy z dnia 25 września 2015 r. 69.
+o zmianie niektórych ustaw w związku ze wspieraniem innowacyjności (Dz. U. poz. 1767, z późn. zm.)
+Inne dochody (przychody) wolne (zwolnione) od podatku,
+w tym na podstawie odrębnych ustaw1)
+gr
+60.
+zł,
+Dochody zwolnione od podatku na podstawie art. 20 ust. 3 ustawy
+zł,
+58.
+zł,
+nie wystąpili o zmianę zezwoleń, zgodnie z art. 6 ustawy 63.
+z dnia 2 października 2003 r. o zmianie ustawy
+o specjalnych strefach ekonomicznych i niektórych ustaw
+(Dz. U. poz. 1840, z późn. zm.)
+korzystają ze zwolnienia na podstawie zmienionego
+65.
+zezwolenia i jednocześnie nie przekroczyli maksymalnej
+dopuszczalnej wielkości pomocy publicznej (art. 5 ustawy
+wymienionej w poz. 63 i 64)
+gr
+56.
+zł,
+Dochody wolne od podatku na podstawie ustawy
+z dnia 20 października 1994 r. o specjalnych strefach
+ekonomicznych i przepisów wykonawczych do tej ustawy
+w oparciu o zezwolenia uzyskane przed dniem 1 stycznia
+2001 r., osiągnięte przez podatników, którzy:
+zł,
+54.
+Pozostałe dochody (przychody) wolne od podatku na podstawie art. 17 ust. 1 ustawy, z wyjątkiem wymienionych 55.
+w poz. 7–54
+Dochody spółek zarządzających specjalnymi strefami ekonomicznymi – wolne od podatku na podstawie przepisów 59.
+wykonawczych do ustawy z dnia 20 października 1994 r. o specjalnych strefach ekonomicznych (Dz. U. z 2023 r.
+poz. 1604)
+Dochody zarządzającego wolne od podatku na podstawie art. 17 ust. 1 pkt 59 ustawy
+61.
+gr
+52.
+zł,
+Dochody wolne od podatku w zakresie określonym ustawą wymienioną w art. 40 ust. 2 pkt 3 ustawy
+zł,
+50.
+zł,
+51.
+gr
+48.
+Wpłaty uczestników systemu ochrony na fundusz pomocowy – wolne od podatku na podstawie art. 17 ust. 1 pkt 56c 49.
+i 56d ustawy
+Dochody (przychody) wolne od podatku na podstawie art. 17 ust. 1 pkt 57 ustawy
+zł,
+46.
+gr
+77.
+zł,
+gr
+B.2. Odliczenia od dochodu strat z lat ubiegłych2) Suma strat do odliczenia w poszczególnych pozycjach oraz łączna suma strat odpowiednio
+z poz. 98 i 119 lub 98 i 140 nie może przekraczać kwoty dochodu odpowiednio z poz. 94 lub 95 CIT-8 pomniejszonej o kwotę odpowiednio z poz. 76 lub 77 CIT-8/O.
+B.2.1. Straty z lat ubiegłych obniżające dochody według zasad obowiązujących do dnia 31 grudnia 2017 r.
+Poniesiona strata
+Rok poniesienia straty
+78.
+Strata odliczona w latach
+ubiegłych
+79.
+80.
+zł,
+└────┴────┴────┴────┘
+82.
+gr
+83.
+95.
+gr
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+89.
+zł,
+gr
+93.
+zł,
+gr
+96.
+zł,
+gr
+└────┴────┴────┴────┘
+Wartość strat z poz. 98 odliczana w poz. 158 od dochodów (przychodów) z zysków kapitałowych 3)
+97.
+zł,
+Wartość strat z poz. 98 odliczana w poz. 159 od dochodów (przychodów) z innych źródeł przychodów 3)
+CIT-8/O(20) 2/5
+gr
+92.
+zł,
+└────┴────┴────┴────┘
+zł,
+85.
+zł,
+gr
+91.
+94.
+gr
+88.
+zł,
+└────┴────┴────┴────┘
+zł,
+gr
+87.
+90.
+81.
+84.
+zł,
+└────┴────┴────┴────┘
+86.
+Straty z lat ubiegłych
+podlegające odliczeniu
+Suma kwot z poz. 81, 85, 89, 93 i 97.
+Strata do odliczenia
+w roku bieżącym
+gr
+98.
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+98a.
+98b.
+POLTAX
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+B.2.2. Straty z zysków kapitałowych z lat ubiegłych
+Rok poniesienia straty
+99.
+Poniesiona strata
+Strata odliczona w latach
+ubiegłych
+100.
+101.
+zł,
+└────┴────┴────┴────┘
+103.
+zł,
+zł,
+gr
+109.
+zł,
+└────┴────┴────┴────┘
+zł,
+gr
+113.
+zł,
+└────┴────┴────┴────┘
+zł,
+gr
+117.
+zł,
+└────┴────┴────┴────┘
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+114.
+gr
+116.
+zł,
+110.
+gr
+112.
+115.
+gr
+106.
+gr
+108.
+111.
+zł,
+105.
+└────┴────┴────┴────┘
+107.
+102.
+gr
+104.
+Straty z lat ubiegłych podlegające
+odliczeniu
+Suma kwot z poz. 102, 106, 110, 114
+i 118.
+Strata do odliczenia
+w roku bieżącym
+118.
+gr
+zł,
+gr
+119.
+zł,
+gr
+zł,
+gr
+B.2.3. Straty z innych źródeł przychodów z lat ubiegłych
+Rok poniesienia straty
+120.
+Poniesiona strata
+121.
+122.
+zł,
+└────┴────┴────┴────┘
+124.
+gr
+125.
+gr
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+135.
+zł,
+gr
+138.
+zł,
+gr
+131.
+zł,
+gr
+137.
+└────┴────┴────┴────┘
+gr
+134.
+zł,
+└────┴────┴────┴────┘
+zł,
+127.
+zł,
+gr
+133.
+136.
+gr
+130.
+zł,
+└────┴────┴────┴────┘
+zł,
+gr
+129.
+132.
+123.
+126.
+zł,
+└────┴────┴────┴────┘
+128.
+Straty z lat ubiegłych podlegające
+odliczeniu
+Suma kwot z poz. 123, 127, 131, 135
+i 139
+Strata do odliczenia
+w roku bieżącym
+Strata odliczona w latach
+ubiegłych
+139.
+zł,
+gr
+140.
+zł,
+gr
+zł,
+gr
+B.3. Inne odliczenia od dochodu
+Suma odliczanych kwot w poszczególnych pozycjach oraz łączna suma odliczeń nie może przekroczyć kwoty dochodu odpowiednio z poz. 94 lub 95 CIT-8
+pomniejszonej o sumę kwot odpowiednio z poz. 76, 98a i 119 lub 77, 98b i 140 CIT-8/O. Kwota pomniejszeń z poz. 98a i 98b nie może przekraczać kwoty
+z poz. 98 CIT-8/O.
+Dochody (przychody)
+z zysków
+kapitałowych
+Odliczenia darowizn zgodnie z art. 18 ust. 1 pkt 1 ustawy
+Kwota odliczeń z tytułu darowizn nie może przekroczyć 10 % dochodu wykazanego odpowiednio w poz. 94 lub 95
+CIT-8 pomniejszonego o kwotę odpowiednio z poz. 76 lub 77 CIT-8/O.
+Odliczenia darowizn na cele kultu religijnego zgodnie z art. 18 ust. 1 pkt 7 ustawy
+Kwota odliczeń z tytułu darowizn nie może przekroczyć 10 % dochodu wykazanego odpowiednio w poz. 94 lub 95
+CIT-8 pomniejszonego o kwotę odpowiednio z poz. 76 lub 77 CIT-8/O.
+Odliczenia darowizn na cele kształcenia zawodowego – art. 18 ust. 1 pkt 8 ustawy
+Kwota odliczeń z tytułu darowizn nie może przekroczyć 10 % dochodu wykazanego odpowiednio w poz. 94 lub 95
+CIT-8 pomniejszonego o kwotę odpowiednio z poz. 76 lub 77 CIT-8/O.
+Odliczenia darowizn na podstawie odrębnych ustaw
+141.
+Ogółem odliczenia darowizn
+W poz. 149 należy wpisać sumę kwot z poz. 141, 143, 145 i 147. W poz. 150 należy wpisać sumę kwot z poz. 142, 144,
+146 i 148. Suma kwot z poz. 141, 143 i 145 nie może przekroczyć 10 % dochodu, wykazanego w poz. 94 CIT-8,
+pomniejszonego o kwotę z poz. 76 CIT-8/O. Suma kwot z poz. 142, 144 i 146 nie może przekroczyć 10 % dochodu,
+wykazanego w poz. 95 CIT-8 pomniejszonego o kwotę z poz. 77 CIT-8/O.
+149.
+Odliczenia zgodnie z art. 18 ust. 1 pkt 6 ustawy
+W bankach - 20% kwoty kredytów (pożyczek) umorzonych w związku z realizacją programu restrukturyzacji
+na podstawie odrębnych ustaw, zakwalifikowanych do straconych kredytów (pożyczek) i zaliczonych do kosztów
+uzyskania przychodów.
+151.
+Inne odliczenia niż wymienione
+153. Tytuł (wymienić):
+odpowiednio w poz. 141, 143, 145, 147
+i 151 lub 142, 144, 146, 148 i 152
+Razem inne odliczenia od dochodu
+W poz. 156 należy wpisać sumę kwot z poz. 149, 151 i 154.
+W poz. 157 należy wpisać sumę kwot z poz. 150, 152 i 155.
+154.
+Dochody (przychody)
+z innych źródeł przychodów
+142.
+zł,
+gr
+143.
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+144.
+zł,
+gr
+145.
+146.
+zł,
+gr
+147.
+148.
+zł,
+gr
+150.
+zł,
+gr
+152.
+zł,
+gr
+155.
+zł,
+gr
+156.
+157.
+zł,
+gr
+CIT-8/O(20)
+3/5
+POLTAX
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+B.4. Razem odliczenia od dochodu
+Razem odliczenia od dochodu
+W poz. 158 należy wpisać sumę kwot z poz. 98a, 119 i 156. W poz. 159 należy wpisać sumę kwot z poz. 98b, 140
+i 157.
+158.
+159.
+zł,
+gr
+zł,
+gr
+C. Odliczenia z tytułu wydatków inwestycyjnych
+Suma odliczanych kwot w poszczególnych pozycjach oraz łączna suma odliczeń nie może przekroczyć kwoty odpowiednio z poz. 94 lub 95 CIT-8 pomniejszonej
+o sumę kwot odpowiednio z poz. 76 i 158 oraz 77 i 159 CIT-8/O.
+Wydatki inwestycyjne, o których mowa w art. 39 ust. 4 ustawy
+160.
+Dodatkowa obniżka dochodu przysługująca na podstawie § 10 rozporządzenia Rady Ministrów z dnia 24 stycznia
+1995 r. w sprawie odliczeń od dochodu wydatków inwestycyjnych oraz obniżek podatku dochodowego w gminach
+zagrożonych szczególnie wysokim bezrobociem strukturalnym (Dz. U. poz. 63, z późn. zm.) w związku z art. 6 ust. 2
+ustawy z dnia 21 listopada 1996 r. o zmianie ustawy o podatku dochodowym od osób prawnych (Dz. U. poz. 639)
+Razem odliczenia od dochodu
+W poz. 164 należy wpisać sumę kwot z poz. 160 i 162. W poz. 165 należy wpisać sumę kwot z poz. 161 i 163.
+162.
+161.
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+zł,
+gr
+163.
+zł,
+gr
+164.
+165.
+zł,
+gr
+D. Odliczenia od podstawy opodatkowania
+Kwota odliczenia nie może przekroczyć kwoty z poz. 114 CIT-8.
+Wydatki na nabycie nowej technologii lub inne odliczenia niewykazane w innych pozycjach zeznania
+Kwotę tę należy wpisać w poz. 116 CIT-8.
+166.
+Odliczenie z tytułu kosztów produkcji próbnej nowego produktu i wprowadzenia na rynek nowego produktu,
+na podstawie art. 18ea ustawy
+Kwotę wpisać do odpowiedniej pozycji w CIT-8.
+Odliczenie z tytułu kosztów uzyskania przychodów poniesionych w celu zwiększenia przychodów ze sprzedaży
+produktów, na podstawie art. 18eb ustawy
+Kwotę wpisać do odpowiedniej pozycji w CIT-8.
+Odliczenie z tytułu nabycia udziałów (akcji) w innej spółce (ulga konsolidacyjna), na podstawie art. 18ec ustawy
+Kwotę wpisać do odpowiedniej pozycji w CIT-8.
+167.
+Odliczenie z tytułu dokonania pierwszej oferty publicznej, na podstawie art. 18ed ustawy
+Kwotę wpisać do odpowiedniej pozycji w CIT-8.
+170.
+Odliczenie z tytułu kosztów uzyskania przychodów poniesionych na działalność sportową, kulturalną
+oraz wspierającą szkolnictwo wyższe i naukę, na podstawie art. 18ee ustawy
+Kwotę wpisać do odpowiedniej pozycji w CIT-8.
+Odliczenie z tytułu wydatków na nabycie terminala płatniczego oraz wydatków związanych z obsługą transakcji
+płatniczych przy użyciu terminala płatniczego, na podstawie art. 18ef ustawy
+Kwotę wpisać do odpowiedniej pozycji w CIT-8.
+171.
+Odliczenie z tytułu kosztów uzyskania przychodów poniesionych na robotyzację, na podstawie art. 38eb ustawy
+Kwotę wpisać do odpowiedniej pozycji w CIT-8.
+173.
+Kwota odliczenia, o którym mowa w art. 18eg ustawy
+Kwotę wpisać do odpowiedniej pozycji w CIT-8.
+174.
+168.
+169.
+172.
+E. Zwolnienia, zaniechania, obniżki i odliczenia od podatku
+Suma odliczanych kwot w poszczególnych pozycjach oraz łączna suma odliczeń nie może przekroczyć sumy podatku z poz. 146 CIT-8.
+Odliczenia od podatku zgodnie z art. 20 ustawy
+175.
+Inne odliczenia od podatku
+176.
+Zwolnienie na podstawie art. 23 ustawy z dnia 14 czerwca 1991 r. o spółkach
+z udziałem zagranicznym (Dz. U. poz. 253, z późn. zm.)
+177. Numer decyzji Ministra Finansów
+178.
+179. Data decyzji Ministra Finansów
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+Zaniechanie poboru podatku na podstawie rozporządzeń ministra właściwego do 180. Data rozporządzenia
+spraw finansów publicznych
+181.
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+182. Tytuł rozporządzenia (wymienić):
+Obniżki z innych tytułów
+183. Tytuł (wymienić):
+184.
+Obniżka podatku na podstawie art. 1a ust. 10c pkt 1 ustawy
+185.
+Obniżka podatku na podstawie art. 24ca ust. 13 ustawy
+186.
+Ogółem zwolnienia, zaniechania, obniżki i odliczenia od podatku
+Suma kwot z poz. 175, 176, 178, 181, 184, 185 i 186. Kwotę wpisać do odpowiedniej pozycji w CIT-8.
+187.
+CIT-8/O(20) 4/5
+POLTAX
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA URZĄD. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+Składanie w wersji elektronicznej: www.podatki.gov.pl
+F. Dane informacyjne
+F.1. Dane o dochodach z tytułu dywidend i innych przychodach z tytułu udziału w zyskach osób prawnych
+oraz o pobranym przez płatnika podatku (art. 22 ustawy)
+Dochody (przychody), o których mowa w art. 7b ust. 1 pkt 1 ustawy, w wysokości wykazanej w oświadczeniu CIT-5 lub deklaracji
+CIT-6AR, przeznaczone na cele statutowe lub inne cele wymienione w art. 17 ust. 1 ustawy
+188.
+Dochody (przychody), o których mowa w art. 7b ust. 1 pkt 1 ustawy w związku z art. 17 ust. 1 pkt 20 ustawy, w związku z art. 14
+ustawy z dnia 30 marca 2012 r. o uchyleniu ustawy o narodowych funduszach inwestycyjnych i ich prywatyzacji oraz o zmianie
+niektórych innych ustaw (Dz. U. poz. 596), podlegające wykazaniu w roku podatkowym wskazanym w poz. 4 i 5.
+Dochody (przychody), o których mowa w art. 7b ust. 1 pkt 1 ustawy, inne niż wymienione w opisie do poz. 188 i 189, a podlegające
+opodatkowaniu
+189.
+Pobrany przez płatnika podatek od dochodów (przychodów) z poz. 190, jednak w wysokości nie większej niż wykazana w „Informacji
+o wysokości pobranego podatku dochodowego” (podaje się po zaokrągleniu do pełnych złotych)
+191.
+Wpłacony bezpośrednio przez podatnika podatek od dochodu z poz. 190, jednak w wysokości nie większej niż wykazana w deklaracji
+CIT-6AR (podaje się po zaokrągleniu do pełnych złotych)
+192.
+zł,
+gr
+zł,
+gr
+zł,
+gr
+190.
+zł
+zł
+F.2. Dane o dochodach wolnych od podatku zgodnie z art. 17 ust. 1 ustawy, przeznaczonych, a niewydatkowanych na cele statutowe
+lub inne cele określone w tym przepisie
+Suma dochodów uzyskanych w roku podatkowym i w latach poprzedzających rok podatkowy, w tym także dochody uzyskane przed
+1995 r. (art. 6 ust. 2 ustawy z dnia 2 grudnia 1994 r. o zmianie niektórych ustaw regulujących zasady opodatkowania oraz niektórych
+innych ustaw – Dz. U. z 1995 r. poz. 25), i niewydatkowanych do końca roku podatkowego – art. 25 ust. 4 i 4a ustawy
+193.
+zł,
+gr
+F.3. Dane o wypłatach dokonanych zagranicznym osobom prawnym niemającym siedziby na terytorium RP
+oraz o pobranym od nich podatku
+Wypłaty, o których mowa w art. 21 ustawy (podaje się po zaokrągleniu do pełnych złotych)
+194.
+Podatek potrącony od wypłat z poz. 194 – art. 26 ust. 1 ustawy (podaje się po zaokrągleniu do pełnych złotych)
+195.
+zł
+zł
+F.4. Dane o przychodach z dywidend uzyskanych przez spółkę holdingową (art. 24n ustawy)
+Przychody z dywidend, o których mowa w art. 24n ustawy
+(podaje się po zaokrągleniu do pełnych złotych)
+196.
+zł
+Objaśnienia
+1)
+2)
+3)
+Nie wykazuje się dochodów wolnych od podatku, które podatnik odliczył w CIT/IP.
+Nie wykazuje się strat, o których mowa w art. 24d ust. 10 ustawy.
+Suma strat wykazywanych w poz. 98a i 98b nie może przekraczać kwoty strat z poz. 98.
+CIT-8/O(20)
+5/5

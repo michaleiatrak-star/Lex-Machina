@@ -1,0 +1,76 @@
+KRS-WJ
+
+REPREZENTANT PODMIOTU ZAGRANICZNEGO
+
+CORS
+Centrum Ogólnopolskich Rejestrów S dowych
+
+Krajowy Rejestr
+S dowy
+
+Zał cznik do wniosku o rejestracj podmiotu
+w rejestrze przedsi biorców
+
+DANE PODMIOTU (zgodne z podanymi we wniosku)
+Nazwa / Firma
+
+Je li osób reprezentuj cych zagranicznego przedsi biorc lub zagraniczny zakład ubezpiecze w oddziale jest wi cej ni dwie, informacje o nich
+nale y wpisa na kolejnych egzemplarzach zał cznika „Reprezentant podmiotu zagranicznego”.
+
+Cz
+
+I
+
+I.1
+
+DANE OSOBY
+
+I.2
+
+1.
+
+Nazwisko lub pierwszy człon nazwiska zło onego
+
+2.
+
+Drugi człon nazwiska zło onego
+
+3.
+
+Pierwsze imi
+
+4.
+
+Drugie imi
+
+5.
+
+Numer PESEL
+
+6.
+
+Funkcja osoby w oddziale
+
+DANE OSOBY
+1. Nazwisko lub pierwszy człon nazwiska zło onego
+
+2. Drugi człon nazwiska zło onego
+
+3. Pierwsze imi
+
+4. Drugie imi
+
+5. Numer PESEL
+6. Funkcja osoby w oddziale
+
+Cz
+
+II
+
+II.1
+
+PODPISY OSÓB SKŁADAJ CYCH WNIOSEK
+
+KRS-WJ
+
+1/1

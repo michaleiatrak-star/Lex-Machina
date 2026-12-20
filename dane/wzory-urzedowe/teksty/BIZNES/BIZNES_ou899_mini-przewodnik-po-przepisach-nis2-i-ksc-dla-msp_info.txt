@@ -1,0 +1,570 @@
+Nowe przepisy
+NIS2 i KSC
+MINI PRZEWODNIK DLA MŚP
+
+NOWE PRZEPISY NIS2 I KSC – MINI PRZEWODNIK DLA MŚP
+
+2
+
+Nowe przepisy
+NIS2 i KSC
+Czy nowe przepisy
+dotyczą też mojej
+firmy? Czy muszę się
+zarejestrować? Gdzie
+to zrobić i od czego
+zacząć? To tylko część
+pytań, które zadają
+sobie przedsiębiorcy
+w związku z wdrożeniem
+dyrektywy NIS2
+i nowelizacją ustawy
+o Krajowym Systemie
+Cyberbezpieczeństwa
+(KSC).
+Nowe regulacje są odpowiedzią na
+rosnącą liczbę cyberzagrożeń oraz
+coraz większą zależność gospodarki
+od systemów cyfrowych. Ich celem
+
+jest zwiększenie odporności przedsiębiorstw i instytucji na cyberataki,
+zapewnienie ciągłości działania kluczowych usług oraz wzmocnienie
+bezpieczeństwa całych łańcuchów
+dostaw. W praktyce oznacza to większy nacisk na zarządzanie ryzykiem,
+odpowiedzialność kadry kierowniczej
+oraz współpracę pomiędzy uczestnikami rynku.
+Właśnie dlatego przygotowaliśmy
+praktyczny przewodnik, w którym
+wyjaśniamy najważniejsze zagadnienia dotyczące nowych obowiązków.
+Materiał został opracowany z myślą
+o mikro-, małych i średnich przedsiębiorstwach, ze szczególnym uwzględnieniem firm z sektorów produkcyjnego, chemicznego i kosmicznego.
+Dzięki niemu łatwiej będzie ocenić,
+czy zmiany mogą dotyczyć konkretnej działalności i jakie działania warto
+zaplanować już teraz.
+
+NOWE PRZEPISY NIS2 I KSC – MINI PRZEWODNIK DLA MŚP
+
+3
+
+Czy nowe przepisy
+dotyczą tylko firm
+z branży IT?
+Nie. To jeden z najczęstszych mitów dotyczących
+dyrektywy NIS2 i nowelizacji ustawy o Krajowym
+Systemie Cyberbezpieczeństwa (KSC).
+Nowe regulacje obejmują znacznie
+więcej sektorów niż technologie informatyczne. Ich celem jest objęcie
+ochroną tych przedsiębiorstw, których
+działalność ma istotne znaczenie dla
+funkcjonowania gospodarki, bezpieczeństwa państwa oraz ciągłości
+kluczowych usług. Obowiązki mogą
+dotyczyć m.in. podmiotów działających
+w energetyce, transporcie, infrastrukturze cyfrowej, ochronie zdrowia,
+sektorze kosmicznym, chemicznym,
+produkcji przemysłowej, gospodar-
+
+ce wodnej czy produkcji żywności.
+Szczególną uwagę powinny zwrócić
+przedsiębiorstwa, które dostarczają
+produkty, komponenty lub usługi dla
+podmiotów działających w sektorach
+strategicznych.
+
+NOWE PRZEPISY NIS2 I KSC – MINI PRZEWODNIK DLA MŚP
+
+4
+
+Dlaczego
+wprowadzono nowe
+przepisy KSC i NIS2?
+Nowe regulacje mają zwiększyć odporność
+przedsiębiorstw na zakłócenia, które mogą wpływać
+na ich działalność operacyjną, procesy produkcyjne,
+dostawy lub współpracę z partnerami biznesowymi.
+Współczesna gospodarka jest coraz
+bardziej zależna od systemów cyfrowych, automatyzacji oraz powiązań
+pomiędzy przedsiębiorstwami. Oznacza to, że cyberincydent w jednej organizacji może mieć konsekwencje
+również dla jej klientów, dostawców
+i całych łańcuchów dostaw.
+Dyrektywa NIS2 i nowelizacja ustawy
+o KSC wprowadzają podejście oparte na
+zarządzaniu ryzykiem. Przepisy wymagają nie tylko stosowania zabezpieczeń
+technicznych, ale także przygotowania
+odpowiednich procedur, określenia odpowiedzialności, zapewnienia ciągłości
+działania oraz gotowości do reagowania
+na incydenty.
+
+Cyberbezpieczeństwo
+przestaje być zadaniem
+działu IT, a staje się
+elementem zarządzania
+przedsiębiorstwem.
+
+NOWE PRZEPISY NIS2 I KSC – MINI PRZEWODNIK DLA MŚP
+
+5
+
+Jakie firmy
+powinny szczególnie
+sprawdzić swoje
+obowiązki?
+W pierwszej kolejności analizę powinny
+przeprowadzić przedsiębiorstwa działające
+w sektorach wskazanych w ustawie KSC oraz firmy
+znajdujące się w ich łańcuchach dostaw.
+
+Szczególną uwagę powinny zwrócić m.in.:
+
+Sektor kosmiczny
+Obowiązki mogą dotyczyć m.in. operatorów satelitów, podmiotów
+zarządzających naziemną infrastrukturą wspierającą usługi satelitarne oraz firm dostarczających rozwiązania technologiczne wykorzystywane w tym sektorze.
+
+NOWE PRZEPISY NIS2 I KSC – MINI PRZEWODNIK DLA MŚP
+
+Sektor chemiczny
+Weryfikację powinny przeprowadzić przedsiębiorstwa zajmujące się
+produkcją lub dystrybucją chemikaliów, szczególnie jeśli zakłócenie
+ich działalności mogłoby wpłynąć na bezpieczeństwo ludzi,
+środowiska lub funkcjonowanie innych przedsiębiorstw.
+
+Produkcja przemysłowa
+Nowe regulacje mogą mieć znaczenie dla przedsiębiorstw prowadzących działalność w konkretnie wskazanych w przepisach podsektorach produkcji, obejmujących m.in. wybrane rodzaje urządzeń,
+komponentów i maszyn.
+Należy jednak pamiętać, że sama działalność produkcyjna nie oznacza automatycznie obowiązku wpisu do Wykazu KSC. Konieczna jest
+analiza rodzaju prowadzonej działalności oraz spełnienia pozostałych
+kryteriów określonych w przepisach.
+
+6
+
+NOWE PRZEPISY NIS2 I KSC – MINI PRZEWODNIK DLA MŚP
+
+7
+
+Od czego zależy,
+czy moja firma
+podlega KSC i NIS2?
+Nie istnieje jedno kryterium, które przesądza
+o obowiązku. Ocena powinna uwzględniać kilka
+elementów:
+
+sektor, w którym działa
+przedsiębiorstwo
+
+faktyczny zakres działalności
+rodzaj świadczonych
+
+usług lub produkowanych
+wyrobów
+
+znaczenie działalności dla
+
+gospodarki lub bezpieczeństwa
+
+wielkość przedsiębiorstwa
+ewentualne szczególne
+
+przepisy dotyczące danej
+branży
+
+Wielkość firmy jest jednym z istotnych
+elementów analizy, ale nie jedynym. Co
+do zasady regulacje obejmują przede
+wszystkim średnie i duże przedsiębiorstwa działające w sektorach objętych
+ustawą.
+Nie oznacza to jednak, że mikroi małe firmy mogą zignorować temat.
+W określonych przypadkach także
+mniejsze podmioty mogą zostać objęte
+obowiązkami, a bardzo często nowe
+wymagania pojawią się pośrednio np.
+poprzez wymagania klientów, inwestorów lub partnerów biznesowych.
+
+NOWE PRZEPISY NIS2 I KSC – MINI PRZEWODNIK DLA MŚP
+
+8
+
+Czy sama działalność
+w określonym sektorze
+oznacza obowiązek
+wpisu do Wykazu KSC?
+Zakwalifikowanie firmy do określonego
+sektora jest dopiero pierwszym krokiem
+w analizie. Kody PKD mogą pomóc
+w weryfikacji, ale nie są jedynym ani
+decydującym kryterium. Dla oceny obowiązku znaczenie ma przede wszystkim faktyczna działalność przedsiębiorstwa, rodzaj świadczonych usług,
+znaczenie tych usług oraz rola firmy
+w łańcuchu dostaw.
+
+NOWE PRZEPISY NIS2 I KSC – MINI PRZEWODNIK DLA MŚP
+
+Jak sprawdzić, czy
+moja firma podlega
+nowym obowiązkom?
+Najlepiej przeprowadzić uporządkowaną analizę swojej sytuacji.
+
+KROK 1
+
+KROK 3
+
+sprawdź sektor działalności
+
+oceń faktyczny zakres
+działalności
+
+Zweryfikuj, czy działalność firmy
+mieści się w sektorach wskazanych w ustawie KSC.
+
+KROK 2
+
+przeanalizuj wielkość
+przedsiębiorstwa
+Sprawdź liczbę pracowników oraz
+poziom obrotów lub sumy bilansowej zgodnie z kryteriami stosowanymi dla przedsiębiorstw.
+
+Przeanalizuj, jakie usługi świadczy firma, jakie produkty wytwarza oraz jakie znaczenie mają one
+dla klientów i partnerów.
+
+KROK 4
+
+Skorzystaj z bezpłatnej
+usługi weryfikacji na portalu
+Biznes.gov.pl. Jeżeli analiza
+wykaże konieczność wpisu, kolejnym krokiem będzie przygotowanie rejestracji w Wykazie KSC.
+
+Warto przeprowadzić tę analizę odpowiednio wcześnie.
+Pozwoli to zarejestrować się w terminie.
+
+9
+
+10
+
+NOWE PRZEPISY NIS2 I KSC – MINI PRZEWODNIK DLA MŚP
+
+Czy MŚP pomimo braku
+rejestracji w Wykazie
+KSC może mieć
+dodatkowe obowiązki?
+Nowe regulacje wpływają nie tylko na
+firmy formalnie objęte obowiązkiem
+wpisu do wykazu KSC, ale również na
+ich dostawców i partnerów biznesowych. Ważnym elementem jest bezpieczeństwo całego łańcucha dostaw.
+Podmioty kluczowe i ważne będą zo-
+
+bowiązane do uwzględniania ryzyka
+związanego z dostawcami oraz usługami zewnętrznymi. W praktyce może
+to oznaczać, że mniejsza firma otrzyma
+od swojego kontrahenta pytania lub
+wymagania dotyczące m.in.:
+
+stosowanych zabezpieczeń
+
+procedur reagowania na
+incydenty
+
+zasad dostępu do systemów
+
+szkoleń pracowników
+
+ochrony danych i informacji
+
+sposobu zarządzania
+ryzykiem
+
+Dlatego przygotowanie do NIS2 i KSC warto traktować nie tylko jako
+obowiązek prawny, ale również jako element budowania wiarygodności
+biznesowej i utrzymania relacji z kluczowymi klientami.
+
+NOWE PRZEPISY NIS2 I KSC – MINI PRZEWODNIK DLA MŚP
+
+11
+
+Czy muszę czekać
+na pismo z urzędu,
+żeby dokonać
+wpisu?
+System opiera się przede wszystkim na samodzielnej
+identyfikacji przedsiębiorcy. Oznacza to, że firma
+powinna przeanalizować, czy obejmuje ją obowiązek
+wpisu i podjąć działania związane z wpisem do
+Wykazu KSC.
+Nie należy zakładać, że brak kontaktu
+ze strony administracji oznacza brak
+obowiązków. Odpowiedzialność za
+prawidłową ocenę sytuacji spoczywa
+na samym przedsiębiorstwie.
+Niektóre podmioty jak instytucje publiczne czy operatorzy telekomunikacyjni zostali wpisani z urzędu, jednak
+co do zasady przedsiębiorcy objęci
+nowymi regulacjami powinni aktywnie
+zweryfikować swoją sytuację.
+
+NOWE PRZEPISY NIS2 I KSC – MINI PRZEWODNIK DLA MŚP
+
+12
+
+Gdzie sprawdzić,
+czy firma podlega
+KSC i gdzie dokonać
+wpisu do Wykazu
+KSC?
+W analizie może pomóc usługa weryfikacji, dostępna
+na portalu Biznes.gov.pl.
+
+Jeżeli analiza wykaże, że przedsiębiorstwo spełnia przesłanki objęcia
+przepisami, konieczny jest formalny
+wpis do Wykazu KSC. Za realizację procesu odpowiada kierownik podmiotu
+lub osoba przez niego upoważniona.
+
+NOWE PRZEPISY NIS2 I KSC – MINI PRZEWODNIK DLA MŚP
+
+Do kiedy należy
+dokonać wpisu
+do wykazu KSC?
+Nowelizacja ustawy o Krajowym Systemie Cyberbezpieczeństwa weszła
+w życie 3 kwietnia 2026 r. Podmioty,
+które w tym dniu spełniały warunki
+objęcia przepisami KSC, powinny były
+złożyć wniosek o wpis do Wykazu KSC
+do 3 października 2026 r. W przypadku
+podmiotów, które spełnią te warunki
+w późniejszym terminie, obowiązuje
+6-miesięczny termin na dokonanie
+zgłoszenia, liczony od dnia spełnienia
+wymaganych kryteriów.
+Nie warto jednak odkładać tego procesu na ostatnią chwilę. Rejestracja
+wymaga przygotowania odpowiednich
+informacji o firmie, a wcześniejsze
+działanie daje przedsiębiorstwu czas
+na przygotowanie się do pozostałych
+obowiązków wynikających z KSC.
+
+13
+
+14
+
+NOWE PRZEPISY NIS2 I KSC – MINI PRZEWODNIK DLA MŚP
+
+Co warto
+przygotować
+przed rozpoczęciem
+rejestracji
+w Wykazie KSC?
+Przed rozpoczęciem procesu warto uporządkować
+podstawowe informacje dotyczące przedsiębiorstwa oraz
+przygotować osoby odpowiedzialne za obsługę procesu.
+W praktyce warto wcześniej przygotować:
+dane identyfikacyjne firmy
+(m.in. NIP, REGON, nazwa)
+
+informacje dotyczące prowadzonej działalności i sektora
+dane osób kontaktowych,
+
+w tym administratora konta
+w Systemie S46
+
+uprawnienia do reprezento-
+
+wania firmy lub odpowiednie
+pełnomocnictwa do działania w imieniu organizacji
+
+wymagane dane techniczne
+
+dotyczące wykorzystywanych
+systemów, np. informacje o
+adresach IP lub domenach
+podpis elektroniczny
+
+Dobre przygotowanie danych pozwala uniknąć przestojów i usprawnia cały
+proces rejestracji.
+
+NOWE PRZEPISY NIS2 I KSC – MINI PRZEWODNIK DLA MŚP
+
+15
+
+Czy wpis do Wykazu
+KSC kończy obowiązki
+przedsiębiorcy?
+Wpis do wykazu stanowi pierwszy krok w realizacji obowiązków wynikających
+z KSC. Kolejnym etapem jest przygotowanie i wdrożenie systemu zarządzania
+bezpieczeństwem informacji (SZBI) oraz aktywne zarządzanie ryzykiem cybernetycznym. W praktyce może to obejmować m.in.:
+ustanowienie zasad zarządzania bezpieczeństwem informacji,
+identyfikację i ocenę ryzyka,
+zabezpieczenie najważniejszych systemów i procesów,
+kontrolę dostępu do informacji i systemów,
+przygotowanie procedur reagowania na incydenty,
+zapewnienie ciągłości działania,
+szkolenie pracowników,
+regularną aktualizację stosowanych zabezpieczeń.
+
+Podmioty kluczowe i ważne muszą
+też ustanowić procedury wykrywania
+i obsługi incydentów oraz wyznaczyć
+odpowiednie osoby kontaktowe. Nowa
+ustawa wprowadza też rygorystyczny
+proces raportowania: wczesne ostrzeżenie w ciągu 24 godzin od wykrycia
+poważnego incydentu, pełne zgło-
+
+szenie w ciągu 72 godzin oraz raport
+końcowy do miesiąca po zdarzeniu.
+Poza tym obowiązkowe jest przekazywanie danych o zagrożeniach do
+odpowiednich CSIRT-ów oraz coroczne
+aktualizowanie dokumentacji bezpieczeństwa.
+
+NOWE PRZEPISY NIS2 I KSC – MINI PRZEWODNIK DLA MŚP
+
+16
+
+Czy
+cyberbezpieczeństwo
+jest zadaniem
+wyłącznie działu IT?
+Cyberbezpieczeństwo zgodnie z nowymi przepisami
+jest elementem zarządzania przedsiębiorstwem.
+Dział IT odgrywa ważną rolę, szczególnie w zakresie zabezpieczeń technicznych, monitorowania systemów
+czy reagowania na zagrożenia. Jednak
+samo wdrożenie narzędzi technicznych, takich jak systemy ochrony sieci
+czy oprogramowanie zabezpieczające
+nie wystarczy.
+
+Nowe przepisy zwiększają znaczenie
+odpowiedzialności kadry kierowniczej. Zarząd lub właściciel firmy powinien wiedzieć:
+jakie ryzyka cyberbezpieczeństwa
+dotyczą organizacji,
+jakie środki ochrony zostały
+wdrożone,
+kto odpowiada za poszczególne
+działania,
+jakie działania należy podjąć
+w przypadku incydentu.
+
+W praktyce cyberbezpieczeństwo wymaga współpracy wielu ob-
+
+szarów firmy, nie tylko IT, ale również zarządzania, produkcji, za-
+
+kupów, administracji, działów prawnych oraz osób odpowiedzialnych za relacje z dostawcami.
+
+NOWE PRZEPISY NIS2 I KSC – MINI PRZEWODNIK DLA MŚP
+
+17
+
+Czym różni się
+podmiot kluczowy od
+podmiotu ważnego?
+Nowe regulacje wyróżniają dwie podstawowe
+kategorie podmiotów objętych obowiązkami:
+podmioty kluczowe oraz podmioty ważne.
+
+Podmioty kluczowe to przede wszystkim organizacje działające w sektorach
+o szczególnym znaczeniu dla bezpieczeństwa państwa i funkcjonowania gospodarki. W tej grupie znajdują się m.in.
+niektóre podmioty z obszaru energetyki,
+transportu, infrastruktury cyfrowej czy
+przestrzeni kosmicznej. Podlegają one
+regularnym audytom bezpieczeństwa
+(co najmniej raz na 3 lata) oraz stałemu
+nadzorowi administracji.
+
+Podmioty ważne to pozostałe organizacje działające w sektorach wskazanych
+w przepisach, w tym wiele przedsiębiorstw produkcyjnych i chemicznych
+spełniających określone kryteria. Ich
+obowiązki są podobnego typu, ale nadzór ma głównie charakter następczy
+i audyty przeprowadzane okazjonalnie.
+Obie grupy mają obowiązek wdrożenia
+odpowiednich środków zarządzania
+ryzykiem cyberbezpieczeństwa. Różnice dotyczą przede wszystkim zakresu
+nadzoru oraz sposobu kontroli realizacji obowiązków.
+
+NOWE PRZEPISY NIS2 I KSC – MINI PRZEWODNIK DLA MŚP
+
+18
+
+Co, jeśli firma
+zacznie spełniać
+kryteria dopiero
+w przyszłości?
+Przedsiębiorstwo powinno regularnie analizować
+swoją sytuację, ponieważ zakres obowiązków może
+zmienić się wraz z rozwojem działalności.
+Firma może zostać objęta regulacją
+w związku z:
+wejściem do nowego
+
+Jeżeli przedsiębiorstwo zacznie spełniać kryteria, powinno podjąć działania
+związane z wpisem do wykazu KSC
+w terminie do 6 miesięcy.
+
+sektora
+
+rozpoczęciem świadczenia
+nowych usług
+
+zwiększeniem skali
+działalności
+
+zmianą roli w łańcuchu
+dostaw
+
+Warto pamiętać, że
+przygotowanie organizacji do
+nowych obowiązków wymaga
+czasu, dlatego najlepszym
+podejściem jest wcześniejsze
+uporządkowanie procesów,
+identyfikacja ryzyka
+i stopniowe wzmacnianie
+bezpieczeństwa.
+
+NOWE PRZEPISY NIS2 I KSC – MINI PRZEWODNIK DLA MŚP
+
+19
+
+Jak można
+sfinansować
+dostosowanie firmy
+do nowych
+obowiązków?
+Dostosowanie firmy do wymagań KSC
+może wymagać inwestycji w technologie, organizację oraz rozwój kompetencji pracowników. MŚP mogą korzystać zarówno ze środków własnych,
+jak i wybranych programów krajowych
+oraz europejskich wspierających
+cyfryzację i zwiększanie odporności
+cybernetycznej.
+
+FENG – Fundusze Europejskie dla
+Nowoczesnej Gospodarki – finansowanie wybranych inwestycji związanych
+z cyfryzacją i innowacyjnością przedsiębiorstw.
+FBiO – Fundusz Bezpieczeństwa
+i Obronności – wsparcie wybranych
+projektów zwiększających odporność
+i bezpieczeństwo.
+
+Przykładowe źródła finansowania:
+FERC – Fundusze Europejskie na Rozwój Cyfrowy – wsparcie projektów
+związanych z cyfryzacją i bezpieczeństwem cyfrowym.
+DIGITAL – Program Cyfrowa Europa – wsparcie rozwoju kompetencji
+cyfrowych i cyberbezpieczeństwa.
+
+Przed wyborem źródła finansowania warto najpierw zrobić analizę
+i określić zakres i obszar niezbędnych
+zmian a następnie ułożyć je etapami.
+Dostępność wsparcia oraz zasady
+kwalifikowalności zależą od aktualnych naborów.
+
+NOWE PRZEPISY NIS2 I KSC – MINI PRZEWODNIK DLA MŚP
+
+Najważniejsze
+wnioski
+Nowe regulacje dotyczą znacznie szerszego grona firm
+niż tylko przedsiębiorstwa technologiczne. Firmy powinny
+przede wszystkim sprawdzić, czy ich działalność mieści się
+w zakresie przepisów oraz czy spełniają kryteria objęcia
+obowiązkami.
+
+Jeżeli firma zostanie zakwalifikowana jako podmiot kluczowy lub ważny, wpis do wykazu KSC jest dopiero pierwszym krokiem. Kolejne działania obejmują wdrożenie odpowiednich zasad zarządzania cyberbezpieczeństwem,
+przygotowanie organizacji na incydenty oraz zaangażowanie całego kierownictwa.
+
+Cyberbezpieczeństwo staje się dziś nie tylko obowiązkiem
+regulacyjnym, ale również elementem stabilności, wiarygodności i konkurencyjności przedsiębiorstwa.
+
+20
+
+NOWE PRZEPISY NIS2 I KSC – MINI PRZEWODNIK DLA MŚP
+
+21

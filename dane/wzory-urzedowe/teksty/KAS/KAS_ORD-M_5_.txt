@@ -1,0 +1,55 @@
+POLTAX
+POLA JASNE WYPEŁNIA SKŁADAJĄCY, POLA CIEMNE WYPEŁNIA ORGAN PODATKOWY. WYPEŁNIĆ DUŻYMI, DRUKOWANYMI LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+1. Identyfikator podatkowy NIP / numer PESEL(niepotrzebne skreślić) małżonka podatnika
+2. Nr dokumentu
+3. Status
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+ORD-M
+Oświadczenie małżonka podatnika o pozostawaniu z podatnikiem
+we wspólności majątkowej
+Podstawa prawna:
+Art. 306h § 2 ustawy z dnia 29 sierpnia 1997 r. - Ordynacja podatkowa.
+A. Miejsce składania oświadczenia
+4. Organ podatkowy, do którego jest adresowane oświadczenie
+B. Dane małżonka podatnika
+B.1. Dane identyfikacyjne
+5. Nazwisko, pierwsze imię
+6. Data urodzenia (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+B.2. Adres zamieszkania
+7. Kraj
+8. Województwo
+10. Gmina
+9. Powiat
+11. Ulica
+12. Nr domu
+14. Miejscowość
+13. Nr lokalu
+15. Kod pocztowy
+C. Dane podatnika
+C.1. Dane identyfikacyjne
+16. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić)
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+17. Nazwisko, pierwsze imię
+18. Data urodzenia (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+C.2. Adres zamieszkania
+19. Kraj
+20. Województwo
+22. Gmina
+21. Powiat
+23. Ulica
+24. Nr domu
+26. Miejscowość
+25. Nr lokalu
+27. Kod pocztowy
+D. Oświadczenie i podpis małżonka podatnika
+Oświadczam, że pozostaję we wspólności majątkowej z podatnikiem wymienionym w części C.
+Jestem świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia.
+29. Nazwisko
+28. Imię
+30. Data wypełnienia oświadczenia (dzień - miesiąc - rok)
+31. Podpis małżonka podatnika
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+ORD-M(5)
+1/1

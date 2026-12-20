@@ -1,0 +1,3006 @@
+Załącznik
+do uchwały nr 1273/30/2017
+Krajowej Rady Biegłych Rewidentów
+z dnia 5 września 2017 r.
+SZCZEGÓŁOWY ZAKRES TEMATYCZNY EGZAMINÓW W POSTĘPOWANIU KWALIFIKACYJNYM
+NA BIEGŁYCH REWIDENTÓW
+
+Spis treści
+1.
+
+TEORIA I ZASADY RACHUNKOWOŚ CI............................................................................................................................................................................. 6
+
+2.
+
+EKONOMIA I KONTROLA WEWNĘTRZNA ....................................................................................................................................................................... 9
+
+3.
+
+PRAWO – PRAWO CYWILNE, PRAWO PRACY I UBEZPIECZEŃ SPOŁECZNYCH, PRAWO SPÓŁEK, PRAWO UPADŁOŚCIOWE, PRAWO
+RESTRUKTURYZACYJNE, PRAWO REGULUJĄCE DZIAŁALNOŚĆ GOSPODARCZĄ ............................................................................................ 14
+
+4.
+
+PRAWO PODATKOWE – CZĘŚĆ I ...................................................................................................................................................................................... 17
+
+5.
+
+FINANSE I ZARZĄDZANIE FINANSAMI .......................................................................................................................................................................... 20
+
+6.
+
+RACHUNKOWOŚĆ FINANSOWA ...................................................................................................................................................................................... 25
+
+8.
+
+RACHUNEK KOSZTÓW I RACHUNKOWOŚĆ ZARZĄDCZA ........................................................................................................................................ 33
+
+9.
+
+SPRAWOZDANIA FINANSOWE I ICH ANALIZA ............................................................................................................................................................ 40
+
+10. REWIZJA FINANSOWA ORAZ ETYKA ............................................................................................................................................................................. 43
+
+5
+
+1. TEORIA I ZASADY RACHUNKOWOŚ CI
+Oczekiwane efekty kształcenia
+Zakres wymaganej wiedzy
+1.1 Przedmiot, zakres i zasady rachunkowości
+1.1.1. Źródła regulacji prawnych kształtujących prawo bilansowe w Polsce.
+A. Znajomość środowiska regulacyjnego i procesu tworzenia
+1.1.2. Rachunkowość, jako element systemu informacyjnego jednostki.
+przepisów z zakresu rachunkowości oraz wskazanie
+1.1.3. Podstawowe pojęcia i definicje oraz funkcje, zadania i części składowe
+odpowiednich przepisów prawnych i regulacji
+rachunkowości.
+dotyczących poszczególnych jednostek organizacyjnych.
+1.1.4. Istota i znaczenie założeń koncepcyjnych i cech jakościowych sprawozdań
+B. Wyjaśnianie potrzeby i celu sporządzania sprawozdań
+finansowych:
+finansowych przez jednostki prowadzące działalność w
+a) założenia koncepcyjne memoriału i kontynuacji działalności,
+różnych formach prawnych, a w szczególności przez
+b) główne cechy jakościowe sprawozdania finansowego,
+spółki handlowe oraz wskazanie użytkowników tych
+c) nadrzędne zasady rachunkowości,
+sprawozdań i uzasadnienia ich potrzeb informacyjnych.
+d) ogólne metody wyceny składników bilansu.
+C. Wyjaśnianie celów i sposobów stosowania nadrzędnych
+1.1.5. Harmonizacja rachunkowości:
+zasad rachunkowości oraz definiowanie pojęć, na które
+a) organizacje międzynarodowe zajmujące się harmonizacją rachunkowości,
+powołują się te zasady.
+b) rola, znaczenie i zastosowanie Międzynarodowych Standardów Sprawozdawczości
+D. Określanie skutków zastosowania i niezastosowania
+Finansowej i dyrektyw Unii Europejskiej dotyczących rachunkowości.
+nadrzędnych zasad rachunkowości oraz nie spełnienia
+założenia kontynuacji działalności.
+E. Wyjaśnianie roli i znaczenia harmonizacji rachunkowości
+na świecie.
+1.2 Bilans, rachunek zysków i strat oraz rachunek przepływów pieniężnych wg ustawy o rachunkowości
+1.2.1. Bilans
+A. Klasyfikowanie i wycena składników majątkowych do
+1.2.1.1. Równanie bilansowe – jego znaczenie i wykorzystanie w rachunkowości.
+odpowiednich pozycji aktywów i pasywów bilansu.
+1.2.1.2. Kryteria kwalifikacji składników aktywów i zobowiązań.
+B. Sporządzanie bilansu otwarcia, w tym uproszczonego
+1.2.1.3 Zasady wyceny poszczególnych składników bilansu na moment początkowego ujęcia
+bilansu otwarcia według układu dla jednostek małych i
+oraz na dzień bilansowy.
+mikro na podstawie przykładowych danych liczbowych
+inwentarza w związku z rozpoczęciem prowadzenia ksiąg
+1.2.1.4. Struktura aktywów bilansu jednostek (przedsiębiorstw) prowadzących działalność
+produkcyjną, usługową i handlową.
+rachunkowych.
+1.2.1.5. Struktura pasywów bilansu jednostek (przedsiębiorstw) prowadzących działalność
+C. Sporządzanie bilansu, w tym uproszczonego bilansu dla
+produkcyjną, usługową i handlową.
+jednostek małych i mikro.
+1.2.1.6. Zasady sporządzania bilansu, w tym uproszczonego bilansu dla jednostek małych i
+D. Klasyfikowanie przychodów i kosztów (zastosowanie
+zasady memoriału) do odpowiednich segmentów rachunku mikro.
+zysków i strat.
+1.2.2. Rachunek zysków i strat
+E. Ustalanie wyniku finansowego netto oraz wyników
+1.2.2.1. Kryteria ujęcia przychodów i kosztów w rachunku zysków i strat.
+poszczególnych segmentów rachunku zysków i strat.
+1.2.2.2. Struktura rachunku zysków i strat.
+F. Sporządzanie rachunku zysków i strat, w tym
+1.2.2.3. Zasady sporządzania rachunku zysków i strat, w tym uproszczonego rachunku
+uproszczonego rachunku zysków i strat dla jednostek
+zysków i strat dla jednostek małych i mikro.
+małych i mikro.
+G. Klasyfikowanie wpływów i wydatków (zastosowanie
+zasady kasowej) do poszczególnych rodzajów działalności 1.2.3. Rachunek przepływów pieniężnych.
+1.2.3.1. Rachunek memoriałowy a rachunek kasowy.
+(operacyjnej, inwestycyjnej i finansowej) rachunku
+przepływów pieniężnych.
+1.2.3.2. Podstawowe kategorie przepływów pieniężnych.
+
+6
+
+Poziom zaawansowania
+zaawansowany
+
+zaawansowany
+
+Oczekiwane efekty kształcenia
+Zakres wymaganej wiedzy
+Ustalanie przepływów pieniężnych z poszczególnych
+rodzajów działalności (operacyjnej, inwestycyjnej i
+finansowej) oraz stanu środków pieniężnych na koniec
+okresu w rachunku przepływów pieniężnych.
+1.3 Zdarzenia gospodarcze (w tym operacje gospodarcze), zasady ich dokumentowania oraz ewidencji
+A. Klasyfikowanie zdarzeń gospodarczych z punktu widzenia 1.3.1.Rodzaje zdarzeń gospodarczych i ich wpływ na bilans.
+ich wpływu na zmiany składników bilansu.
+1.3.2.Dokumentowanie zdarzeń gospodarczych; treść dowodów, korekta błędnie
+B. Interpretowanie skutków zdarzeń gospodarczych w
+wystawionych dowodów księgowych.
+kontekście zmian pozycji bilansowych i wynikowych.
+1.3.3.Kontrola i kwalifikowanie dowodów do ujęcia w księgach rachunkowych.
+C. Otwieranie kont księgowych, dokonywanie na nich
+1.3.4.Zapisy księgowe, ich treść i struktura.
+zapisów zgodnie z obowiązującymi zasadami, obliczanie
+1.3.5.Konto, jako podstawowe urządzenie służące do ewidencji operacji gospodarczych:
+sald końcowych.
+a) cechy, rodzaje i klasyfikacja kont,
+D. Stosowanie podziału i łączenia kont księgowych.
+b) podstawowe zasady funkcjonowania kont bilansowych, wynikowych i pozabilansowych.
+E. Rozróżnianie dowodów księgowych od innych
+1.3.6.Zasady ewidencji typowych operacji gospodarczych (bilansowych i wynikowych).
+dokumentów.
+1.4 Prowadzenie ksiąg rachunkowych, w tym z zastosowaniem technologii informacyjnych i systemów komputerowych
+1.4.1. Zakres podmiotowy obowiązku prowadzenia ksiąg rachunkowych.
+A. Księgowanie na kontach księgi głównej i kontach ksiąg
+1.4.2. Obligatoryjne elementy ksiąg rachunkowych prowadzonych różnymi technikami,
+pomocniczych operacji gospodarczych związanych z:
+w tym z zastosowaniem technologii informacyjnych i systemów komputerowych:
+a) przychodami, rozchodami i zużyciem (odpisy
+a) dziennik (funkcje i zasady prowadzenia różnymi technikami księgowości),
+amortyzacyjne) środków trwałych, wartości
+b) konta księgi głównej (zasada podwójnego zapisu, funkcje kont księgi głównej, zasady
+niematerialnych i prawnych,
+i terminy otwierania, prowadzenia i zamykania kont księgi głównej w różnych technikach
+b) rozliczaniem zakupu materiałów i towarów przy
+księgowości),
+stosowaniu rzeczywistych cen zakupu lub cen
+c) konta ksiąg pomocniczych (cele, formy i zakres prowadzenia kont ksiąg pomocniczych,
+ewidencyjnych,
+sposoby prowadzenia kont ksiąg pomocniczych, zasady otwierania, prowadzenia i
+c) należnościami i zobowiązaniami,
+zamykania kont ksiąg pomocniczych w różnych technikach księgowości),
+d) obrotem aktywami pieniężnymi,
+d) zestawienie obrotów i sald kont księgi głównej oraz zestawienie sald kont ksiąg
+e) rozliczeniami międzyokresowymi,
+pomocniczych,
+f) kapitałami (funduszami) własnymi, w tym kapitałem
+e) zasady uzgadniania ksiąg rachunkowych,
+podstawowym, zapasowym, rezerwowym,
+f) poprawianie błędów księgowych.
+g) klasyfikacją i ujęciem przychodów i zysków,
+1.4.3. Kryteria oceny systemów rachunkowości informatycznej:
+kosztów i strat w rachunku zysków i strat
+a) sposób realizacji podstawowych zasad księgowości podwójnej,
+sporządzonym w wariancie kalkulacyjnym i
+b) zgodność z przepisami prawa,
+porównawczym,
+c) dostosowanie funkcji informacyjnych do potrzeb jednostki.
+h) ujęciem kosztów produkcji w układzie rodzajowym i
+1.4.4. Kryteria uznawania ksiąg rachunkowych za prowadzone rzetelnie, bezbłędnie,
+funkcjonalnym oraz ich rozliczeniem na koszt
+wytworzenia wyrobów gotowych i produkcji w toku, sprawdzalnie i bieżąco.
+1.4.5. Miejsce prowadzenia i zasady przechowywania ksiąg rachunkowych.
+i) ujęciem kosztów sprzedaży i ogólnego zarządu,
+1.4.6. Odpowiedzialność za prowadzenie ksiąg rachunkowych.
+j) klasyfikacji i ujęciem operacji dotyczących
+sprzedaży wyrobów, towarów i usług,
+k) pozostałymi przychodami i kosztami operacyjnymi,
+l) operacjami finansowymi,
+m) obliczeniem wyniku finansowego metodą
+
+Poziom zaawansowania
+
+H.
+
+7
+
+zaawansowany
+
+zaawansowany
+
+Oczekiwane efekty kształcenia
+Zakres wymaganej wiedzy
+statystyczną oraz ustaleniem wyniku finansowego
+metodą księgową.
+B. Sporządzanie zestawienia obrotów i sald kont księgi
+głównej oraz zestawienia sald kont ksiąg pomocniczych.
+C. Poprawianie błędów księgowych.
+D. Ocenianie prawidłowości poszczególnych elementów
+ksiąg rachunkowych, w tym prowadzonych z
+zastosowaniem systemów informatycznych.
+E. Określanie miejsca prowadzenia ksiąg rachunkowych i
+przechowywania zbiorów dokumentacji księgowej, w tym
+ksiąg rachunkowych, dowodów księgowych i sprawozdań
+finansowych.
+1.5 Inwentaryzacja
+A. Stosowanie metod, technik i zasad inwentaryzacji.
+1.5.1. Zasady, metody, techniki i terminy przeprowadzania inwentaryzacji aktywów
+B. Kwalifikowanie i rozliczania różnic inwentaryzacyjnych.
+i pasywów.
+C. Księgowanie operacji gospodarczych związanych z
+1.5.2. Ustalanie oraz rozliczanie różnic inwentaryzacyjnych i ich ujęcie w księgach
+ustaleniem i rozliczeniem różnic inwentaryzacyjnych.
+rachunkowych
+1.6. Elementy organizacji rachunkowości (dokumentacja i stosowanie)
+A. Ocenianie prawidłowości i kompletności dokumentacji
+1.6.1.Wymogi ustawowe odnośnie dokumentacji przyjętych przez jednostkę zasad (polityki)
+przyjętych przez jednostkę zasad (polityki)
+rachunkowości.
+rachunkowości.
+1.6.2.Dokumentacja zasad emisji, obiegu i kontroli dowodów księgowych.
+B. Ocenianie prawidłowości i kompletności dokumentacji
+1.6.3.Dokumentacja zasad, terminów i metod przeprowadzania inwentaryzacji.
+stosowanych systemów rachunkowości informatycznej.
+1.6.4.Dokumentacja organizacji i funkcjonowania kontroli wewnętrznej wspierającej system
+C. Ocenianie prawidłowości i kompletności zasad emisji,
+rachunkowości jednostki.
+obiegu i kontroli dowodów księgowych.
+D. Ocenianie prawidłowości unormowań w zakresie
+przygotowania, przeprowadzenia i rozliczenia
+inwentaryzacji.
+E. Ocenianie organizacji i skuteczności systemu kontroli
+wewnętrznej wspierającej system rachunkowości.
+
+8
+
+Poziom zaawansowania
+
+zaawansowany
+
+zaawansowany
+
+2. EKONOMIA I KONTROLA WEWNĘTRZNA
+Oczekiwane efekty kształcenia
+2.1. Ekonomia
+A. Rozumienie podstawowych pojęć i kategorii
+ekonomicznych.
+B. Rozumienie fundamentalnych zasad mikro- i
+makroekonomii.
+C. Opis wpływu zmian wskaźników makroekonomicznych na
+działalność gospodarczą.
+D. Rozumienie i wykorzystanie narzędzi analizy ekonomicznej,
+a także przeprowadzanie mikroekonomicznej analizy
+przedsiębiorstwa.
+E. Rozumienie mechanizmów funkcjonowania rynku, jego
+determinantów oraz struktury, a także ocenianie
+efektywności rynku.
+F. Wskazanie charakterystycznych cech globalizacji, w tym
+roli firm międzynarodowych, sprzedaży internetowej i
+rynków wschodzących.
+G. Analiza aspektów globalnego otoczenia, mających wpływ
+na handel międzynarodowy i finanse.
+H. Zastosowanie w praktyce podstawowych praw ekonomii, w
+tym rozumienie roli, instrumentów i znaczenia polityki
+monetarnej oraz budżetowej.
+I. Wykorzystanie w praktyce innych kategorii ekonomicznych
+(np. inwestycje, polityka kształtowania cen, itp.).
+
+Zakres wymaganej wiedzy
+2.1.1. Narzędzia analizy ekonomicznej
+a) Dane ekonomiczne, szeregi czasowe danych, dane przekrojowe
+b) Wskaźniki i ich wykorzystanie
+c) Średnie i ich wykorzystanie w analizie ekonomicznej
+d) Zmienne nominalne i realne
+e) Modele ekonomiczne i dane ekonomiczne
+f) Funkcje, wykresy – sporządzanie i interpretacja
+2.1.2. Podstawowe pojęcia i kategorie ekonomiczne
+a) Ekonomia - pojęcie, klasyfikacje, podziały i teorie ekonomiczne
+b) Podmioty gospodarcze - pojęcie, cechy i cele działalności
+c) Dobra i kryteria ich podziału
+d) Czynniki produkcji i zasoby gospodarcze
+e) Gospodarka i system gospodarczy - pojęcie, rodzaje i cechy
+f) Krzywa możliwości produkcyjnych i koszt alternatywny
+2.1.3. Rynek - mechanizm funkcjonowania
+a) Pojęcie i rodzaje rynków
+b) Popyt i determinanty popytu
+c) Podaż i determinanty podaży
+d) Równowaga i nierównowaga rynku
+e) Równowaga rynkowa w warunkach zmienności popytu i podaży
+f) Interwencja państwa w mechanizm rynkowy
+g) Elastyczność popytu i podaży
+2.1.4. Teoria wyboru konsumenta
+a) Użyteczność całkowita, krańcowa i krzywe obojętności
+b) Ograniczenie budżetowe konsumenta
+c) Optimum konsumenta i jego zmiany
+d) Efekt substytucyjny i dochodowy zmiany ceny
+e) Ścieżka ekspansji cenowej i dochodowej
+2.1.5. Mikroekonomiczna analiza przedsiębiorstwa
+a) Cel, zasady i formy działalności przedsiębiorstwa
+b) Koszty przedsiębiorstwa - pojęcie, rodzaje, analiza
+c) Utargi w przedsiębiorstwie - pojęcie, rodzaje, analiza
+d) Optymalizacja wielkości produkcji w przedsiębiorstwie
+
+9
+
+Poziom
+zaawansowania
+średniozaawansowany
+
+Oczekiwane efekty kształcenia
+
+Zakres wymaganej wiedzy
+e) Optymalizacja wielkości zatrudnienia w przedsiębiorstwie
+2.1.6. Struktury rynku
+a) Pojęcie i klasyfikacja struktur rynkowych
+b) Przedsiębiorstwo w warunkach konkurencji doskonałej - decyzje produkcyjne,
+równowaga w krótkim i długim okresie
+c) Monopol i monopol naturalny - cechy, równowaga w krótkim i długim okresie
+d) Cechy rynku i przedsiębiorstwa w konkurencji monopolistycznej
+e) Oligopol, jako przykład konkurencji niedoskonałej - cechy i zasady funkcjonowania,
+modele oligopolu
+f) Cechy rynku globalnego
+2.1.7. Efektywność i nieefektywność rynku
+a) Efektywna alokacja zasobów
+b) Efektywność rynku doskonale konkurencyjnego
+c) Zawodność rynku i mechanizmu rynkowego
+d) Efekty zewnętrzne
+e) Dobra publiczne
+f) Asymetria informacji
+2.1.8. Rachunek dochodu narodowego i determinanty dochodu narodowego
+a) Mierniki poziomu produkcji i dochodu narodowego - PKB i PNB
+b) Wzrost gospodarczy
+c) Nominalny i realny PKB/PNB
+d) Metody liczenia dochodu narodowego - od strony wydatków, dochodów i wartości
+dodanej
+e) Podażowe determinanty dochodu narodowego
+f) Popytowe determinanty dochodu narodowego - popyt globalny, cechy i składniki
+(konsumpcja i dochód rozporządzalny, oszczędności, inwestycje, wydatki państwa, podatki
+netto, eksport, import)
+g) Równowaga makroekonomiczna i efekty mnożnikowe
+2.1.9. Polityka monetarna (pieniężna)
+a) Pieniądz - pojęcie, cechy i funkcje
+b) Miary ilości pieniądza w gospodarce
+c) Bank centralny w systemie bankowym (krajowym i międzynarodowym) - funkcje i zadania
+d) Cele strategiczne polityki pieniężnej
+e) Instrumenty polityki pieniężnej
+f) Mechanizm oddziaływania polityki pieniężnej na gospodarkę
+2.1.10. Polityka budżetowa (fiskalna)
+
+10
+
+Poziom
+zaawansowania
+
+Oczekiwane efekty kształcenia
+
+Zakres wymaganej wiedzy
+
+Poziom
+zaawansowania
+
+a) Budżet państwa i polityka budżetowa – podstawowe pojęcia, cechy, zasady i funkcje
+b) Przychody i dochody budżetu państwa
+c) Podatek - pojęcie, funkcje i klasyfikacje
+d) Krzywa Laffera
+e) Rozchody i wydatki państwa
+f) Wynik budżetu państwa i dług publiczny
+2.1.11. Bilans płatniczy, handel zagraniczny i kurs walutowy
+a) Pojęcie i cechy bilansu płatniczego państwa
+b) Struktura bilansu płatniczego
+c) Pojęcie, cechy i narzędzia polityki handlowej (taryfowe i pozataryfowe)
+d) Pojęcie i specyfika kursu walutowego oraz rynku walutowego
+e) Rodzaje kursów walutowych
+f) Determinanty kursu walutowego
+g) Nominalny i realny kurs walutowy
+h) Wymienialność waluty
+i) Wpływ eksportu netto na poziom dochodu i wartość produkcji
+2.2 Rynek finansowy
+A. Identyfikowanie elementów rynku finansowego i
+rozróżnianie jego instrumentów.
+B. Charakteryzowanie poszczególnych instrumentów rynku
+finansowego i ich cech, funkcji oraz wykorzystania.
+C. Rozróżnianie systemu obrotu instrumentami finansowymi,
+rodzajów transakcji, systemów notowań i wykorzystywanie
+wskaźników rynku.
+D. Określanie funkcji poszczególnych instytucji finansowych.
+E. Określanie systemu nadzoru nad rynkiem finansowym, jego
+funkcji i zadań.
+
+średniozaawansowany
+2.2.1. Elementy rynku finansowego i jego instrumenty
+a) rynek pieniężny:
+- międzybankowy rynek pieniężny, rynek krótkoterminowych bonów pieniężnych,
+krótkoterminowy lokacyjno-kredytowy rynek bankowy, rynek walutowy,
+- weksel, jako element rynku pieniężnego (rodzaje weksli, ich elementy i funkcje oraz
+nadużycia wekslowe),
+- czek, jako element rynku pieniężnego (rodzaje czeków, ich elementy i funkcje, czeki w
+obrocie zagranicznym, nadużycia w obrocie czekowym),
+b) rynek kapitałowy (rynek długoterminowego kredytu bankowego, rynek długoterminowych
+papierów wartościowych, obligacje i akcje, jako elementy tego rynku, ich znaczenie,
+klasyfikacja, zasady emisji i obrotu oraz ceny),
+c) system zorganizowanego obrotu instrumentami finansowymi (charakterystyka i zasady
+funkcjonowania giełd papierów wartościowych, transakcje giełdowe, systemy i syntetyczne
+wskaźniki notowań giełdowych, ,regulowany i alternatywny system obrotu instrumentami
+finansowymi,
+wskaźniki rynku kapitałowego),
+d) fundusze inwestycyjne – zasady funkcjonowania,
+e) fundusze emerytalne – funkcje, zasady działania.
+2.2.2. Rodzaje instytucji finansowych i ich funkcje i zasady działania.
+2.2.3. System nadzoru nad rynkiem finansowym.
+
+2.3. Zarządzanie i strategie biznesowe
+A. Znajomość różnych modeli i struktur organizacyjnych.
+
+średniozaawansowany
+2.3.1. Przedsiębiorstwo i jego otoczenie
+
+11
+
+Oczekiwane efekty kształcenia
+B. Określanie celu działania przedsiębiorstwa.
+C. Rozpoznawanie procesów gospodarczych w różnych
+rodzajach realizowanej działalności gospodarczej.
+D. Zrozumienie znaczenia różnych rodzajów obszarów
+funkcjonalnych i operacyjnych wewnątrz organizacji.
+E. Identyfikowanie zasad gospodarowania będącymi w
+dyspozycji przedsiębiorstwa zasobami materialnymi,
+kapitałowymi i ludzkimi oraz ocenianie racjonalności ich
+wykorzystania.
+F. Identyfikowanie makrootoczenia i otoczenia
+konkurencyjnego przedsiębiorstwa oraz zmian
+zachodzących w tym otoczeniu z uwzględnieniem głównych
+czynników gospodarczych, prawnych, politycznych,
+społecznych, technicznych, międzynarodowych i
+kulturowych.
+G. Analiza zewnętrznych i wewnętrznych czynników, które
+mogą wpływać na strategię organizacji.
+H. Zastosowanie w praktyce funkcjonowania podmiotu
+gospodarczego podstawowych praw ekonomii i zarządzania
+(istota zarządzania, jego funkcje oraz wyzwania).
+I. Przedstawienie strategii działania przedsiębiorstwa i
+zrozumienie procesów, które mogą być wykorzystane do
+wdrożenia strategii organizacji.
+J. Określanie roli menedżera w przedsiębiorstwie, jego
+kompetencji i rodzajów pełnionych funkcji.
+K. Określanie procesu podejmowania decyzji, ograniczeń z
+nim związanych, technik w nim wykorzystywanych oraz
+sposobów podejmowania decyzji.
+L. Zrozumienie, w jaki sposób teorie z zakresu zasad
+postępowania w organizacji mogą zostać wykorzystane w
+celu poprawy wyników osiąganych przez pojedynczego
+pracownika, zespół czy organizację.
+M. Przedstawienie zasad społecznej odpowiedzialności biznesu.
+N. Identyfikacja przyjętych przez jednostkę zasada społecznej
+odpowiedzialności biznesu
+2.4. Kontrola wewnętrzna
+A. Definiowanie ryzyka, określanie jego źródeł i rodzajów
+oraz szacowanie ich wpływu na działalność jednostki i jej
+wyniki.
+B. Wykorzystanie metod statystycznych w doborze prób do
+kontroli i audytu wewnętrznego.
+
+Zakres wymaganej wiedzy
+
+Poziom
+zaawansowania
+
+a) Cele działania przedsiębiorstwa
+b) Procesy gospodarcze realizowane w przedsiębiorstwie i zasady ich organizacji (zasoby w
+przedsiębiorstwie i składniki przedsiębiorstwa)
+c) Zasady działania przedsiębiorstwa
+d) Makrootoczenie przedsiębiorstwa
+e) Otoczenie konkurencyjne przedsiębiorstwa
+f) Zmiany zachodzące w otoczeniu przedsiębiorstwa
+2.3.2. Zarządzanie przedsiębiorstwem
+a) Istota i funkcje zarządzania
+b) Strategia działania przedsiębiorstwa
+c) Wyzwania dla zarządzania przedsiębiorstwem
+2.3.3. Kierowanie ludźmi w przedsiębiorstwie
+a) Rola menedżera w kierowaniu ludźmi w przedsiębiorstwie
+b) Kompetencje i władza menedżera
+c) Motywowanie pracowników
+2.3.4. Podejmowanie decyzji w przedsiębiorstwie
+a) Proces podejmowania decyzji i jego ograniczenia
+b) Sposoby podejmowania decyzji
+c) Techniki wykorzystywane w procesie podejmowania decyzji
+2.3.5 Społeczna odpowiedzialność biznesu
+a) Idea
+b) Uregulowania prawne i obowiązki sprawozdawcze
+
+zaawansowany
+2.4.1. Ryzyko w działalności gospodarczej:
+a) pojęcie ryzyka,
+b) czynniki i źródła ryzyka,
+c) rodzaje ryzyka i metody jego ograniczania
+d) indywidualna postawa wobec ryzyka,
+
+12
+
+Oczekiwane efekty kształcenia
+C.
+D.
+E.
+F.
+
+G.
+H.
+I.
+
+Wykorzystanie metod i technik do kontroli i audytu
+poszczególnych obszarów działania jednostki i składników
+będących w jej posiadaniu.
+Analiza zagrożeń i szans organizacji z zastosowaniem
+systemu zarządzania ryzykiem i doradztwo w zakresie
+zarządzania ryzykiem.
+Wykorzystanie kontroli wewnętrznej i audytu
+wewnętrznego w procesie zarządzania.
+Analiza, ocena i zaprojektowanie struktury i zasad
+funkcjonowania kontroli wewnętrznej, zapewniającej
+rzetelność i prawidłowość ksiąg rachunkowych oraz
+właściwą jakość informacji wykazywanych w
+sprawozdaniach finansowych i innych sprawozdanych.
+Analiza dopasowania podstawowych informatycznych
+narzędzi kontroli i stosowanych narzędzi kontroli aplikacji.
+Identyfikowanie zasad ładu organizacyjnego (w tym
+korporacyjnego)
+Analiza elementów ładu organizacyjnego obowiązujących
+w jednostce.
+
+Zakres wymaganej wiedzy
+e) ubezpieczenie a ryzyko,
+f) niepewność a korzyści (przychody) z posiadanych aktywów,
+g) wybór portfela inwestycyjnego a ryzyko,
+h) efektywny rynek aktywów.
+2.4.2. System kontroli wewnętrznej:
+a) pojęcie, cel i zadania kontroli wewnętrznej i audytu wewnętrznego,
+b) przedmiot, zakres i etapy procesu kontroli oraz jej organizacja,
+c) metody, techniki i procedury kontroli wewnętrznej i audytu wewnętrznego, w tym metody
+statystyczne w kontroli i audycie,
+d) kontrola wewnętrzna a ryzyko i niepewność w działalności gospodarczej
+e) ustalenia kontrolne i postępowanie pokontrolne
+f) kontrola wewnętrzna i audyt wewnętrzny jako instrumenty wspomagające zarzadzanie.
+2.4.3. Funkcjonowanie kontroli wewnętrznej a jakość ksiąg rachunkowych i sprawozdań
+finansowych:
+a) związek kontroli wewnętrznej z rachunkowością,
+b) kontrolne funkcje rachunkowości i sprawozdawczości finansowej,
+c) elementy i instrumenty kontroli wewnętrznej dla zapewnienia rzetelności ksiąg
+rachunkowych i sprawozdawczości finansowej,
+d) kontrola wewnętrzna w środowisku informatycznym.
+2.4.4. Zasady i elementy ładu organizacyjnego, w tym prawa i obowiązki właścicieli,
+inwestorów oraz osób sprawujących nadzór.
+2.4.5. Rola interesariuszy w określaniu wymagań z zakresu zarządzania, ujawnień informacji i
+przejrzystości
+
+13
+
+Poziom
+zaawansowania
+
+3. PRAWO – PRAWO CYWILNE, PRAWO PRACY I UBEZPIECZEŃ SPOŁECZNYCH, PRAWO SPÓŁEK, PRAWO UPADŁOŚCIOWE,
+PRAWO RESTRUKTURYZACYJNE, PRAWO REGULUJĄCE DZIAŁALNOŚĆ GOSPODARCZĄ
+Oczekiwane efekty kształcenia
+3.1. Podstawy prawa
+A. Znajomość źródeł prawa.
+B. Zrozumienie znaczenia hierarchii i zasad obowiązywania
+przepisów prawa.
+C. Znajomość zasad stosowania pierwotnego i wtórnego prawa
+wspólnotowego.
+3.2. Prawo cywilne
+A. Rozumienie podstawowych zasad prawa cywilnego.
+B. Umiejętność wskazywania właściwych do zastosowania
+przepisów Kodeksu cywilnego.
+C. Stosowanie zasad wykonywania zobowiązań.
+D. Określanie obowiązków i uprawnień stron umów
+cywilnoprawnych, a przede wszystkim umowy sprzedaży,
+dostawy, o roboty budowlane, komisu, przewozu, spedycji,
+składu, o dzieło, zlecenia, agencyjnej, najmu, dzierżawy i
+innych podobnych (leasingu), rachunku bankowego,
+pożyczki, poręczenia, przekazu, darowizny i ubezpieczenia.
+E. Umiejętność interpretacji przepisów Kodeksu cywilnego .
+F. Wskazanie skutków naruszeń prawa.
+
+3.3. Prawo pracy i ubezpieczeń społecznych
+A. Rozumienie podstawowych zasad prawa pracy i
+ubezpieczeń społecznych.
+B. Umiejętność wskazywania właściwych do zastosowania
+przepisów prawa pracy i ubezpieczeń społecznych.
+C. Określanie obowiązków i uprawnień stron umowy o pracę,
+wywiązywania się z obowiązków w zakresie ubezpieczeń
+społecznych.
+D. Umiejętność interpretacji przepisów prawa pracy i
+ubezpieczeń społecznych.
+E. Wskazanie skutków naruszeń prawa.
+
+Zakres wymaganej wiedzy
+
+Poziom
+zaawansowania
+średniozaawansowany
+
+3.1.1. Źródła prawa.
+3.1.2. Systematyka prawa.
+3.1.3. Wykładnia prawa.
+3.1.4. Obowiązywanie prawa – promulgacja, wejście w życie, stosowanie, reguły kolizyjne.
+3.1.5. Norma prawna a przepis prawa.
+3.1.6. Pierwotne i wtórne prawo wspólnotowe.
+średniozaawansowany
+3.2.1. Podmioty prawa cywilnego, przedstawicielstwo, mienie, czynności prawne, terminy,
+przedawnienie roszczeń.
+3.2.2. Własność i inne prawa rzeczowe (własność, użytkowanie wieczyste, prawa rzeczowe
+ograniczone, posiadanie).
+3.2.3. Zobowiązania:
+a) zagadnienia ogólne powstawania i wykonywania zobowiązań,
+b) wielość dłużników i wielość wierzycieli,
+c) ogólne przepisy o zobowiązaniach umownych, treść i forma umów,
+d) bezpodstawne wzbogacenie,
+e) czyny niedozwolone,
+f) wykonanie zobowiązań i skutki ich niewykonania, potrącenie, odnowienie,
+zwolnienie z długu, zmiana wierzyciela lub dłużnika,
+g) ochrona wierzyciela w razie niewypłacalności dłużnika,
+h) umowy: sprzedaży, zamiany, dostawy, kontraktacji, o dzieło, o roboty budowlane,
+najmu i dzierżawy, leasingu, użyczenia, pożyczki, rachunku bankowego, zlecenia,
+agencyjna, komisu, przewozu, spedycji, ubezpieczenia, przechowania, składu, spółki,
+poręczenia, darowizny, przekazu.
+3.2.4 Naruszenia prawa.
+średniozaawansowany
+3.3.1. Podstawowe zasady prawa pracy.
+3.3.2. Stosunek pracy.
+3.3.3. Wynagrodzenie za pracę i inne świadczenia.
+3.3.4. Obowiązki pracodawcy i pracownika.
+3.3.5. Odpowiedzialność materialna pracowników.
+3.3.6. Czas pracy.
+3.3.7. Urlopy pracownicze.
+3.3.8. Uprawnienia pracowników związane z rodzicielstwem.
+3.3.9. Zatrudnianie młodocianych.
+3.3.10. Bezpieczeństwo i higiena pracy.
+3.3.11. Rozpatrywanie sporów o roszczenia ze stosunku pracy.
+
+14
+
+Oczekiwane efekty kształcenia
+
+Zakres wymaganej wiedzy
+
+Poziom
+zaawansowania
+
+3.3.12. Odpowiedzialność za wykroczenia przeciwko prawom pracownika.
+3.3.13. Przedawnienie roszczeń w prawie pracy.
+3.3.14. Zasady podlegania ubezpieczeniom społecznym.
+3.3.15. Zasady ustalania składek na ubezpieczenia społeczne.
+3.3.16. Zgłoszenia do ubezpieczenia, prowadzenie kont i rejestrów oraz zasady rozliczania
+składek i zasiłków.
+3.3.17. Obowiązki ubezpieczonych.
+3.3.18. Zwrot nienależnie pobranych świadczeń oraz odsetki za opóźnienie w wypłacie
+świadczeń.
+3.3.19. Kontrola wykonywania zadań z zakresu ubezpieczeń społecznych.
+3.3.20. Naruszenia prawa.
+3.4. Prawo spółek
+A. Rozumienie podstawowych zasad prawa spółek.
+B. Umiejętność wskazywania właściwych do zastosowania
+przepisów prawa spółek.
+C. Stosowanie zasad dotyczących powstawania,
+funkcjonowania i likwidacji podmiotów gospodarczych,
+działających w szczególności w formie osób prawnych, w
+zakresie dopełniania obowiązków rejestrowych,
+gromadzenia kapitałów własnych i ich przeznaczenia w
+ujęciu formalno-prawnym, obowiązków i uprawnień
+walnego zgromadzenia, rady nadzorczej (komisji
+rewizyjnej) i zarządu w spółkach kapitałowych i
+spółdzielniach.
+D. Umiejętność interpretacji przepisów prawa spółek.
+E. Wskazanie skutków naruszeń prawa.
+3.5. Prawo upadłościowe i prawo restrukturyzacyjne
+A. Rozumienie podstawowych zasad postępowania
+upadłościowego i restrukturyzacyjnego.
+B. Umiejętność wskazywania właściwych do zastosowania
+przepisów postępowania upadłościowego i
+restrukturyzacyjnego.
+C. Umiejętność interpretacji przepisów postępowania
+upadłościowego i restrukturyzacyjnego.
+D. Wskazanie skutków naruszeń prawa.
+
+średniozaawansowany
+3.4.1. Przepisy ogólne, spółki osobowe i kapitałowe.
+3.4.2. Powstawanie spółek.
+3.4.3. Organy spółek. Prawa i obowiązki wspólników, akcjonariuszy.
+3.4.4. Rozwiązanie i likwidacja spółek.
+3.4.5. Łączenie, podział i przekształcanie spółek.
+3.4.6. Naruszenia prawa.
+
+średniozaawansowany
+3.5.1. Przepisy ogólne o postępowaniu upadłościowym i restrukturyzacyjnym.
+3.5.2. Postępowanie w przedmiocie ogłoszenia upadłości.
+3.5.3. Skutki ogłoszenia upadłości.
+3.5.4. Postępowanie upadłościowe prowadzone po ogłoszeniu upadłości.
+3.5.5. Zgłoszenie i ustalenie wierzytelności.
+3.5.6. Układ w upadłości.
+3.5.7. Likwidacja masy upadłości.
+3.5.8. Podział funduszów masy upadłości i sum uzyskanych ze zbycia rzeczy i praw
+obciążonych rzeczowo.
+3.5.9. Zakończenie i umorzenie postępowania upadłościowego oraz ich skutki.
+3.5.10. Przepisy z zakresu międzynarodowego postepowania upadłościowego.
+3.5.11. Odrębne postepowania upadłościowe.
+3.5.12 Przepisy ogólne i szczególne o postepowaniach restrukturyzacyjnych i ich skutkach.
+3.5.13. Przepisy szczególne o postępowaniach restrukturyzacyjnych i ich skutkach.
+
+15
+
+Oczekiwane efekty kształcenia
+
+Zakres wymaganej wiedzy
+
+Poziom
+zaawansowania
+
+3.5.14. Przepisy z zakresu międzynarodowego postępowania restrukturyzacyjnego.
+3.5.15. Odrębne postępowania restrukturyzacyjne.
+3.5.16. Naruszenia prawa.
+3.6. Prawo regulujące działalność gospodarczą
+A. Umiejętność wskazywania właściwych do zastosowania
+przepisów dotyczących działalności gospodarczej.
+B. Interpretacja przepisów prawa dotyczących działalności
+gospodarczej w odniesieniu do różnych form podmiotów
+prowadzących działalność gospodarczą.
+C. Wskazanie skutków naruszeń prawa.
+
+średniozaawansowany
+3.6.1. Warunki prowadzenia działalności gospodarczej (m.in. zasada równości przedsiębiorców
+wobec prawa, zasada rozliczeń bezgotówkowych, koncesjonowanie niektórych rodzajów
+działalności gospodarczej lub wydawanie zezwoleń).
+3.6.2. Powstawanie, funkcjonowanie, łączenie, przekształcanie, przejęcie i likwidacja
+przedsiębiorstw osób fizycznych, przedsiębiorstw państwowych, spółdzielni, banków i innych
+instytucji finansowych, zakładów ubezpieczeń.
+3.6.3. Ochrona środowiska w działalności gospodarczej.
+3.6.4. Podstawy prawne działalności gospodarczej organizacji społecznych, fundacji i
+stowarzyszeń oraz przedstawicielstw osób zagranicznych.
+3.6.5. Prawo dewizowe.
+3.6.6. Naruszenia prawa.
+
+16
+
+4. PRAWO PODATKOWE – CZĘŚĆ I
+Oczekiwane efekty kształcenia
+4.1. Zagadnienia ogólne
+A. Rozumienie istoty podatku i jego cech.
+B. Identyfikowanie źródeł prawa podatkowego.
+C. Identyfikowanie organów podatkowych i ich właściwości.
+D. Korzystanie z interpretacji przepisów prawa podatkowego
+w rozumieniu Ordynacji podatkowej.
+4.2. Materialne prawo podatkowe
+A. Rozróżnianie obowiązku podatkowego od zobowiązania
+podatkowego.
+B. Określanie momentu powstawania i wygasania zobowiązań
+podatkowych oraz momentu ich przedawnienia.
+C. Ustalanie nadpłaty lub zaległości podatkowej, odsetek za
+zwłokę lub opłaty prolongacyjnej, ulgi w spłacie
+zobowiązań podatkowych.
+D. Identyfikowanie zakresu odpowiedzialności podatkowej
+podatnika, płatnika, inkasenta oraz osób trzecich, zasady
+odpowiedzialności solidarnej.
+E. Określanie praw i obowiązków następców prawnych oraz
+podmiotów przekształconych.
+F. Określanie zasad zabezpieczenia wykonania zobowiązań
+podatkowych.
+G. Stosowanie zasad sporządzania oraz podpisywania
+deklaracji i informacji podatkowych.
+H. Określanie przypadków przedawnienia zobowiązania
+podatkowego.
+I. Identyfikowanie sposobu przeciwdziałania unikaniu
+opodatkowania i możliwości zabezpieczenia się przed
+stwierdzeniem unikania opodatkowania
+J. Identyfikowanie przypadków nadużycia prawa
+podatkowego.
+4.3. Formalne prawo podatkowe
+A. Stosowanie zasad postępowania podatkowego, w tym w
+zakresie doręczania pism, wezwań stron, przywracania
+terminów, doręczania decyzji i postanowień, składania
+odwołań i zażaleń.
+B. Stosowanie zasad postepowania podatkowego w przypadku
+unikania opodatkowania
+C. Orientacja w zakresie czynności sprawdzających, kontroli
+podatkowej, kontroli celno – skarbowej, tajemnicy
+
+Zakres wymaganej wiedzy
+
+Poziom
+zaawansowania
+średniozaawansowany
+
+4.1.1. Istota podatku, jego cechy.
+4.1.2. Źródła prawa podatkowego.
+4.1.3. Organy podatkowe i krajowa administracja skarbowa, właściwość, kompetencje.
+4.1.4. Urzędowe interpretacje prawa podatkowego.
+średniozaawansowany
+4.2.1. Obowiązek podatkowy a zobowiązania podatkowe.
+4.2.2. Powstawanie i wygasanie zobowiązań podatkowych.
+4.2.3. Zaległość podatkowa.
+4.2.4. Nadpłata podatku.
+4.2.5. Ulgi w spłacie zobowiązań podatkowych.
+4.2.6. Odpowiedzialność za zobowiązania podatkowe.
+4.2.7 Zabezpieczenie wykonania zobowiązań podatkowych
+4.2.8. Deklaracje i informacje podatkowe, rachunki.
+4.2.9. Przedawnienie.
+4.2.10. Klauzula przeciwko unikaniu opodatkowania, opinie zabezpieczające
+
+średniozaawansowany
+4.3.1. Postępowanie podatkowe, w tym w przypadku unikania opodatkowania.
+4.3.2. Szacowanie podstawy opodatkowania.
+4.3.3. Czynności sprawdzające i kontrola podatkowa.
+4.3.4. Kontrola celno - skarbowa
+4.3.5. Tajemnica skarbowa.
+4.3.6. Ewidencja oraz identyfikacja podatników i płatników.
+
+17
+
+Oczekiwane efekty kształcenia
+
+Zakres wymaganej wiedzy
+
+skarbowej.
+D. Określanie zasad ewidencji i identyfikacji podatników.
+4.4. Szczegółowe prawo podatkowe – podatek od towarów i usług
+4.4.1. Podatek od towarów i usług:
+A. Identyfikowanie czynności podlegających opodatkowaniu
+- zakres opodatkowania, podatnicy i ich rejestracja, odwrotne obciążenie, obowiązek
+podatkiem od towarów i usług, kwalifikowanie czynności
+podatkowy;
+podlegających opodatkowaniu, jako dostawa towarów czy
+- zwolnienia przedmiotowe;
+świadczenie usług.
+- miejsce świadczenia, podstawa opodatkowania, stawki podatku;
+B. Identyfikowanie podatników podatku od towarów i usług
+- sprzedaż zwolniona i opodatkowana, podatek należny, dokumentowanie sprzedaży i jej
+C. Określenie zakresu i przypadków stosowania odwrotnego
+ewidencja;
+obciążenia w podatku od towarów i usług
+- podatek naliczony, dokumentacja zakupów i ich ewidencja;
+D. Określanie momentu powstania obowiązku podatkowego
+- obliczenie i zwrot podatku, deklaracje podatkowe i informacje podsumowujące,
+E. Określanie dla potrzeb VAT miejsca świadczenia danej
+dokumentacja i terminy rozliczeń, procedury szczególne.
+czynności.
+F. Stosowanie zasad ustalania podstawy opodatkowania
+podatkiem od towarów i usług, w tym przeliczanie wartości
+z walut obcych na złote polskie.
+G. Stosowanie obowiązujących stawek podatku VAT.
+H. Stosowanie zwolnień od podatku od towarów i usług w
+obowiązującym zakresie.
+I. Ocenianie prawidłowości wystawianych faktur VAT.
+J. Ocena konsekwencji nieprawidłowości w dokumentowaniu
+zakupów i sprzedaży oraz w ewidencji prowadzonej dla
+potrzeb VAT.
+K. Stosowanie zasad i prawidłowych terminów odliczania
+podatku VAT.
+L. Identyfikowanie i stosowanie zasad postępowania przy
+korygowaniu rozliczeń.
+M. Identyfikowanie i wykonywanie obowiązków podatnika
+związanych z dokumentacją i z ewidencją dla celów VAT,
+sporządzaniem deklaracji i informacji podsumowujących,
+uiszczaniem podatku należnego do zapłaty.
+N. Procedury szczególne.
+4.4. Szczegółowe prawo podatkowe - podatek akcyzowy
+A. Identyfikowanie czynności podlegających opodatkowaniu
+podatkiem akcyzowym
+B. Identyfikowanie podatników podatku akcyzowego.
+C. Ustalanie podstawy opodatkowania i obliczanie należnego
+podatku akcyzowego.
+D. Stosowanie zasad i prawidłowych terminów rozliczania
+podatku akcyzowego.
+
+Poziom
+zaawansowania
+średniozaawansowany
+
+średniozaawansowany
+4.4.2. Podatek akcyzowy:
+- przedmiot opodatkowania,
+- podatnicy,
+- obowiązek podatkowy,
+- podstawa opodatkowania, stawki podatku,
+- podatek akcyzowy w imporcie i w eksporcie, w dostawach i nabyciach wewnątrz
+wspólnotowych,
+
+18
+
+Oczekiwane efekty kształcenia
+
+Zakres wymaganej wiedzy
+
+- terminy i zasady regulowania zobowiązań z tytułu podatku akcyzowego.
+Identyfikowanie błędów i stosowanie zasad postępowania
+przy korygowaniu rozliczeń.
+F. Identyfikowanie i wykonywanie obowiązków podatnika
+związanych z dokumentacją i z ewidencją dla celów
+podatku akcyzowego, sporządzaniem i składaniem
+deklaracji.
+G. Przeliczanie podstawy opodatkowania z walut obcych na
+złote polskie.
+4.4. Szczegółowe prawo podatkowe - opłata skarbowa, podatek od czynności cywilno-prawnych
+A. Określanie przedmiotu opodatkowania podatkiem od
+4.4.3. Opłata skarbowa, podatek od czynności cywilno-prawnych:
+czynności cywilnoprawnych oraz urzędu właściwego do
+- przedmiot opłaty i podatku,
+rozliczeń.
+- obowiązek uiszczania, podstawa obliczania, wysokość opłaty i podatku
+B. Ustalanie kwoty podatku od czynności cywilnoprawnych i
+- podatnicy, płatnicy i pobór podatku.
+sporządzanie deklaracji PCC.
+- zwolnienia
+C. Stosowanie obowiązujących terminów złożenia deklaracji
+PCC i odprowadzenia należnego podatku.
+D. Stosowanie stawek opłaty skarbowej i zasad jej wnoszenia.
+E. Określenie zwolnień od opłaty/podatku
+4.4. Szczegółowe prawo podatkowe - podatek od gier
+A. Określenie przedmiotu opodatkowania podatkiem od gier
+4.4.4. Podatek od gier;
+B. Identyfikowanie podatnika i płatnika podatku od gier oraz
+- przedmiot opodatkowania,
+ustalanie podstawy podatku od gier.
+- podatnicy,
+C. Określanie innych obowiązków podatnika– prowadzącego
+- stawki podatku, terminy i zasady płatności,
+gry liczbowe i hazardowe.
+- udział płatników w poborze podatku od gier.
+4.5. Prawo celne
+A. Określenie praw i obowiązków osób wynikających z
+4.5.4.5.1. Przedstawicielstwo celne,
+przepisów prawa celnego
+Instytucja upoważnionego przedsiębiorcy (AEO), Wiążąca Informacja Taryfowa (WIT)
+B. Wskazanie elementów, na podstawie których stosowane są
+4.5.2. Wspólna taryfa celna i klasyfikacja taryfowa towarów, pochodzenie towarów, wartość
+należności celne przywozowe i wywozowe oraz inne środki celna towarów
+dotyczące wymiany
+4.5.3. Powstanie długu celnego, zabezpieczenie długu celnego, pokrycie, zwrot i umorzenie
+C. Ustalenie długu celnego i zabezpieczeń
+należności celnych przywozowych lub wywozowych, wygaśnięcie długu celnego
+D. Określenie przypadków objęcia towarów procedurą celną
+4.5.4. Standardowe i uproszczone zgłoszenie celne, przepisy mające zastosowanie do zgłoszeń
+E. Identyfikowanie procedur specjalnych
+celnych, inne uproszczenia
+4.5.5 Tranzyt, składowanie, wolne obszary celne, szczególne przeznaczenie, przetwarzanie
+4.6 Prawo karne skarbowe
+A. Identyfikowanie różnic między przestępstwem a
+4.6.1.Przestępstwa i wykroczenia skarbowe,
+wykroczeniem skarbowym.
+4.6.2. Kary za przestępstwa i wykroczenia skarbowe.
+B. Identyfikowanie kar i zasad ich stosowania.
+C. Stosowanie przepisów KKS dotyczących przestępstw lub
+wykroczeń skarbowych.
+
+Poziom
+zaawansowania
+
+E.
+
+19
+
+średniozaawansowany
+
+średniozaawansowany
+
+średniozaawansowany
+
+średniozaawansowany
+
+5. FINANSE I ZARZĄDZANIE FINANSAMI
+Oczekiwane efekty kształcenia
+
+Zakres wymaganej wiedzy
+
+5.1. Zarządzanie finansami jednostek gospodarczych
+A. Identyfikowanie rodzajów kapitałów własnych oraz zasad
+ich tworzenia, przeznaczenia i wykorzystania.
+B. Ocenianie prawidłowości rozliczeń pieniężnych, w tym w
+walutach obcych oraz identyfikowanie operacji „prania
+pieniędzy”.
+C. Kalkulowanie kosztu kapitału własnego i obcego, w tym
+kredytów bankowych i pożyczek oraz kredytu kupieckiego.
+D. Dokonywanie oceny inwestycji kapitałowych z
+zastosowaniem metod statycznych, dynamicznych i innych
+E. Dokonywanie oceny różnych źródeł finansowania
+dostępnych dla jednostki, w tym kredyt, instrumenty
+finansowe, leasing, faktoring.
+F. Dokonywanie oceny zasilania finansowego, wymagań
+dotyczących kapitału obrotowego prawidłowości wyboru i
+opłacalności źródeł finansowania działalności jednostki.
+G. Analiza przepływów pieniężnych oraz dokonywanie
+wyceny przepływów pieniężnych.
+H. Na podstawie danych finansowych oraz przeprowadzonych
+obliczeń i analiz (m.in. przy zastosowaniu metod
+matematyki finansowej i statystyki) dokonywanie oceny
+decyzji w zakresie zarządzania finansowego w jednostce
+gospodarczej oraz formułowanie wniosków.
+I. Analiza obecnej i przyszłej sytuacji finansowej jednostki z
+wykorzystaniem m. in. analizy wskaźnikowej, analizy
+trendów i analizy przepływów pieniężnych.
+J. Umiejętność stosowania matematyki finansowej i
+informatyki w pracach analitycznych oraz w celu
+wspierania podejmowania decyzji.
+K. Sporządzanie prognoz i planów finansowych.
+L. Interpretacja podejścia dochodowego, majątkowego i
+rynkowego w zastosowaniu do decyzji inwestycyjnych,
+planowania i długoterminowego zarządzania finansami.
+M. Identyfikowanie przyczyn i przejawów ryzyka w
+gospodarce finansowej przedsiębiorstwa oraz narzędzi
+zarządzania ryzykiem.
+N. Ocenianie systemu zarządzania ryzykiem w gospodarce
+finansowej przedsiębiorstwa.
+O. Identyfikowanie specyficznych cech gospodarki finansowej
+
+5.1.1. Kapitały (fundusze) własne jednostek gospodarczych.
+5.1.2. Rozliczenia pieniężne gotówkowe i bezgotówkowe, w tym w walutach obcych.
+5.1.3. Zasilanie finansowe, analiza i prognozowanie przepływów pieniężnych.
+5.1.4. Wycena przepływów pieniężnych:
+a) wartość przyszła i procent złożony,
+b) wartość bieżąca i dyskonto,
+c) annuity i perpetuity.
+5.1.5. Planowanie nakładów kapitałowych – wartość bieżąca netto (NPV) i wewnętrzna stopa
+zwrotu (IRR), analiza i ocena projektu inwestycyjnego, decyzje inwestycyjne w warunkach
+ryzyka i niepewności.
+5.1.6. Długoterminowe decyzje finansowe:
+a) źródła finansowania długoterminowego:
+- kredyty i pożyczki długo-terminowe,
+- obligacje, zamienne papiery wartościowe i prawa pierwokupu,
+- inne, alternatywne źródła finansowania (leasing, factoring, private equity),
+b) zasady emisji i plasowania emisji na rynku,
+c) koszt kapitału:
+- koszt kapitału własnego,
+- koszt kapitału obcego,
+- średni ważony koszt kapitału,
+d) struktura finansowania, zasady działania dźwigni finansowej,
+e) restrukturyzacja długu,
+f) polityka dywidend.
+5.1.7. Krótkoterminowe decyzje finansowe:
+a) zarządzanie środkami pieniężnymi i płynnością,
+b) zarządzanie zapasami, należnościami i zobowiązaniami krótkoterminowymi:
+- polityka kredytu kupieckiego,
+- koszt kredytów i pożyczek krótkoterminowych,
+- pożyczki zabezpieczone i obrót wierzytelnościami,
+- bony komercyjne,
+c) zarządzanie kapitałem obrotowym netto (kapitałem pracującym).
+5.1.8. Planowanie finansowe: prognozy, zakres, modele.
+5.1.9. Zarządzanie ryzykiem w gospodarce finansowej przedsiębiorstwa:
+a) pojęcie zarządzania ryzykiem,
+b) proces zarządzania ryzykiem,
+c) metodyka pomiaru ryzyka,
+d) pomiar ryzyka rynkowego i płynności,
+e) strategia sterowania ryzykiem rynkowym,
+
+20
+
+Poziom
+zaawansowania
+zaawansowany
+
+Oczekiwane efekty kształcenia
+w sytuacji postępowania restrukturyzacyjnego i
+upadłościowego oraz dokonywanie oceny poprawności
+operacji finansowych przeprowadzanych w tych sytuacjach.
+5.2. Wycena przedsiębiorstw
+A. Dokonywanie właściwego doboru metod wyceny (z
+uwzględnieniem celu wyceny, regulacji formalnoprawnych,
+zasobu materiałów informacyjnych i wymogów
+poprawności).
+B. Sporządzanie wyceny przedsiębiorstw stosując metody
+majątkowe, dochodowe, mieszane lub inne adekwatne do
+sytuacji.
+
+5.3. Finanse publiczne
+A. Identyfikowanie rodzajów środków publicznych, form ich
+występowania i zasad gospodarowania nimi.
+B. Identyfikowanie jednostek sektora finansów publicznych.
+C. Ocenianie źródeł finansowania działalności jednostek
+finansów publicznych (prawidłowość dochodów i
+wydatków).
+D. Ocenianie prawidłowości wykorzystania i rozliczania
+dotacji celowych, podmiotowych i przedmiotowych.
+E. Ocenianie prawidłowości wykorzystania i rozliczania
+środków pochodzących z budżetu Unii Europejskiej.
+F. Ocenianie prawidłowości finansowania przedsięwzięć
+publiczno-prywatnych.
+G. Ocenianie przestrzegania zasad dyscypliny finansów
+publicznych.
+5.4. Finanse banków i instytucji finansowych
+A. Znajomość organizacji systemu bankowego.
+B. Umiejętność rozpoznawania oraz znajomość kryteriów
+klasyfikacji, uwarunkowań formalno-prawnych, norm
+ostrożnościowych, ograniczeń regulacyjnych
+poszczególnych podmiotów oraz wpływ tych uwarunkowań
+
+Zakres wymaganej wiedzy
+
+Poziom
+zaawansowania
+
+f) strategia sterowania ryzykiem płynności,
+g) zarządzanie ryzykiem w przedsiębiorstwie.
+5.1.10 Postępowanie restrukturyzacyjne oraz upadłościowe – aspekty finansowe.
+zaawansowany
+5.2.1. Wycena przedsiębiorstw metodami majątkowymi:
+a) metodą księgową (aktywów netto),
+b) metodą skorygowanych aktywów netto,
+c) metodą odtworzeniową,
+d) metodą likwidacyjną.
+5.2.2. Wycena przedsiębiorstw metodami dochodowymi:
+a) zdyskontowanych przepływów pieniężnych,
+b) zdyskontowanych strumieni ekonomicznej wartości dodanej.
+5.2.3. Wycena przedsiębiorstw metodami mieszanymi:
+a) metodą wartości średniej,
+b) metodą stopy pomnażania wartości,
+c) metodą z zyskiem dodatkowym.
+5.2.4. Wycena przedsiębiorstw innymi metodami:
+a) rynkową metodą wyceny mnożnikowej,
+b) uproszczoną metodą drogą porównań,
+c) metody wyceny przedsiębiorstw nierentownych.
+średniozaawansowany
+5.3.1. Środki publiczne, nadwyżka i deficyt sektora finansów publicznych.
+5.3.2. Jednostki zaliczane do sektora finansów publicznych.
+5.3.3. Ogólne zasady gospodarki finansowej jednostek sektora finansów publicznych (źródła
+finansowania zadań publicznych, plany finansowe, dyscyplina finansów publicznych).
+5.3.4. System finansowy jednostek budżetowych, samorządowych zakładów budżetowych,
+państwowych funduszy celowych, agencji wykonawczych i instytucji gospodarki budżetowej.
+5.3.5. Budżet państwa i budżety jednostek samorządu terytorialnego:
+a) zasady uchwalania i wykonywania,
+b) podstawowe dochody i wydatki,
+c) dotacje budżetowe, ich rodzaje, przeznaczenie, zasady udzielania i rozliczania.
+5.3.6. System finansowego wspomagania gospodarki środkami z budżetu Unii Europejskiej.
+5.3.7. System finansowania przedsięwzięć publiczno-prywatnych.
+zaawansowany
+5.4.1. System bankowy – bank centralny i jego funkcje, banki państwowe, banki w formie
+spółek akcyjnych, banki hipoteczne, banki zrzeszające, banki spółdzielcze, oddziały i
+przedstawicielstwa instytucji kredytowych oraz banków zagranicznych.
+5.4.2. Rola Banku Gospodarstwa Krajowego.
+5.4.3. Finansowe grupy kapitałowe, w tym międzynarodowe, konglomeraty finansowe oraz
+
+21
+
+Oczekiwane efekty kształcenia
+C.
+
+D.
+E.
+
+F.
+
+G.
+
+H.
+
+I.
+
+na gospodarkę finansową tych podmiotów.
+Identyfikowanie zasad tworzenia, przeznaczenia i
+wykorzystania funduszy własnych, znajomość wymogów
+związanych z ich klasyfikowaniem do poszczególnych
+kategorii. Znajomość określonych prawem warunków
+dokonywania operacji tymi kapitałami (w tym
+obejmowanie, zbywanie oraz ich umarzanie).
+Umiejętność oceny adekwatności poziomu poszczególnych
+kategorii funduszy w relacji do skali prowadzonej
+działalności oraz poziomu generowanego ryzyka.
+Znajomość podstawowych kategorii ryzyka występującego
+w działalności podmiotów finansowych oraz mechanizmów
+wykorzystywanych w procesie zarządzania ryzykiem.
+Stosowanie podstawowych instrumentów zarządzania
+ryzykiem bankowym, warunki organizacyjne oraz
+implikacje finansowe. Strategie zarządzania ryzykiem, w
+tym wykorzystywanie operacji zabezpieczających. Rozdział
+funkcji operacyjnych, zarządczych i kontrolnych – wymogi
+w sferze organizacyjnej.
+Ocenianie działalności kredytowej, inwestycyjnej oraz
+innych operacji według kryteriów ekonomicznych i
+formalnoprawnych, z uwzględnieniem poziomu
+generowanego ryzyka oraz metod jego ograniczania, w tym
+badanie zakresu oraz skutków prowadzonej działalności z
+punktu widzenia wypłacalności, jakości aktywów, płynności
+płatniczej, ryzyka rynkowego, ryzyka operacyjnego oraz
+wpływu na wynik finansowy.
+Znajomość uwarunkowań związanych z operacjami
+prowadzonymi przez banki – ogólne zasady i standardy ich
+stosowania, identyfikacja ryzyka oraz obowiązujące normy i
+regulacje związane z ich oferowaniem.
+Znajomość podmiotów występujących w ramach systemu
+bezpieczeństwa oraz obciążeń związanych z partycypacją w
+kosztach jego funkcjonowania. Znajomość funkcjonowania
+systemu gwarantowania depozytów. Ustalanie obowiązków,
+w tym obciążeń oraz wymogów wynikających z
+obowiązującego systemu. Znajomość zasad funkcjonowania
+systemu bezpieczeństwa oraz obciążeń związanych z jego
+funkcjonowaniem.
+Znajomość mechanizmów oraz instrumentów służących
+restrukturyzacji i uporządkowanej likwidacji oraz
+
+Zakres wymaganej wiedzy
+struktury holdingowe.
+5.4.4. Spółdzielcze kasy oszczędnościowo-kredytowe.
+5.4.5. Inne instytucje finansowe.
+5.4.6. Fundusze własne, ich kategorie i struktura oraz wewnętrzne relacje. Sposoby wnoszenia i
+zaliczania poszczególnych instrumentów do odpowiednich kategorii funduszy. Tworzenie,
+przeznaczenie, wykorzystanie, inne operacje i pozycje wpływające na poziom funduszy
+własnych poszczególnych rodzajów podmiotów.
+5.4.7. Proces szacowania kapitału wewnętrznego oraz dokonywania przez banki jego
+przeglądów.
+5.4.8. Zakres i zasady wyznaczania wymogów kapitałowych, w tym zakres i warunki
+stosowania metod statystycznych.
+5.4.9. Bufory kapitałowe – uwarunkowania stosowania, zasady kalkulacji, normy regulacyjne.
+5.4.10. Domiar kapitałowy – definicja oraz zakres stosowania. Obowiązujące normy kapitałowe,
+poszczególne składowe, ich poziom oraz sposób obliczania, w tym zasady kalkulacji
+współczynnika wypłacalności.
+5.4.11. System zarządzania ryzykiem banku oraz system kontroli wewnętrznej, jako elementy
+systemu zarządzania.
+5.4.12. Kategorie identyfikowanego ryzyka w działalności bankowej, wiążące normy
+ostrożnościowe, określające dopuszczalne ryzyko w działalności banku oraz zakres ich
+stosowania.
+5.4.13. Uwarunkowania procesu wyznaczania akceptowalnego poziomu ryzyka.
+5.4.14. System identyfikacji, pomiaru, monitorowania i raportowania ryzyka w działalności
+banku oraz innych podmiotów finansowych działających na rynku regulowanym.
+5.4.15. Zarządzanie aktywami i pasywami, struktura finansowania oraz alokacja środków z
+uwzględnieniem uwarunkowań walutowych, terminowych, zmienności stóp procentowych oraz
+ryzyka kontrahenta.
+5.4.16. Limity wewnętrzne, normy koncentracji oraz pozostałe normy regulacyjne.
+5.4.17. Rodzaje operacji i instrumentów bankowych realizowanych na rachunek własny, jak i
+oferowanych klientom, w tym prowadzenie rachunków bankowych, udzielanie kredytów i
+pożyczek, gwarancji bankowych, poręczeń i akredytyw, emisja bankowych papierów
+wartościowych, emisja listów zastawnych, rozliczenia pieniężne – wymagania regulacyjne.
+5.4.18. Uczestnictwo podmiotów finansowych w systemie bezpieczeństwa. System gwarancji
+depozytów – aspekty finansowe oraz obowiązki informacyjne.
+5.4.19. System rekompensat – aspekty finansowe.
+5.4.20. Zasady partycypacji w finansowaniu systemu nadzoru.
+5.4.21. Procesy restrukturyzacji oraz uporządkowanej likwidacji podmiotu finansowego –
+założenia, możliwe scenariusze, wykorzystywane mechanizmy.
+5.4.22. Odpowiedzialność oraz rola poszczególnych instytucji w procesach restrukturyzacji i
+uporządkowanej likwidacji.
+
+22
+
+Poziom
+zaawansowania
+
+Oczekiwane efekty kształcenia
+uwarunkowania ich stosowania. Rola poszczególnych
+instytucji, w tym Bankowego Funduszu Gwarancyjnego.
+5.5. Finanse zakładów ubezpieczeń i zakładów reasekuracji
+A. Ocenianie organizacji oraz systemu zarządzania zakładem
+ubezpieczeń i zakładem reasekuracji.
+B. Ocenianie dokonywanych operacji finansowych, ze
+szczególnym uwzględnieniem bezpieczeństwa działalności,
+jako jednostki zainteresowania publicznego.
+C. Identyfikowanie zasad tworzenia, przeznaczenia i
+wykorzystania kapitałów własnych i funduszy specjalnych.
+Znajomość określonych prawem warunków dokonywania
+operacji tymi kapitałami (w tym obejmowanie, zbywanie,
+umarzanie akcji lub udziałów). Ocenianie gospodarowania
+kapitałami własnymi i funduszami specjalnymi według
+kryteriów ekonomicznych i formalnoprawnych.
+D. Ocenianie działalności lokacyjnej według kryteriów
+ekonomicznych i formalnoprawnych.
+E. Identyfikowanie instrumentów zarządzania ryzykiem.
+Ocenianie spełniania wymogów określonych prawem w
+zakresie zapewnienia przez zakład ubezpieczeń i zakład
+reasekuracji właściwego systemu zarządzania, w tym
+zarządzania ryzykiem, systemu kontroli wewnętrznej,
+skutecznej funkcji audytu i funkcji aktuarialnej, funkcji
+zgodności z przepisami i funkcji zarządzania ryzykiem.
+F. Identyfikowanie zasad i wymogów wypłacalności zakładu
+ubezpieczeń i zakładu reasekuracji oraz instrumentów i
+mierników oceny wypłacalności. Ocenianie prawidłowości
+ustalenia rezerw techniczno-ubezpieczeniowych dla celów
+rachunkowości (za wyjątkiem ustalanych metodami
+aktuarialnymi). Znajomość klasyfikacji środków własnych
+dla celów wypłacalności oraz relacji rodzajów i kategorii
+środków własnych do określonych wymogów
+wypłacalności.
+G. Ocenianie prawidłowości obliczenia nieprzekraczalnego
+dolnego progu minimalnego wymogu wypłacalności oraz
+spełniania przez zakład ubezpieczeń i zakład reasekuracji
+obowiązków w zakresie obliczenia minimalnego wymogu
+kapitałowego. Ocenianie pokrycia kapitałowego wymogu
+wypłacalności i minimalnego wymogu kapitałowego
+właściwymi rodzajami i kategoriami środków własnych.
+H. Identyfikowanie funkcji i zasad działania
+
+Zakres wymaganej wiedzy
+
+Poziom
+zaawansowania
+zaawansowany
+
+5.5.1. System ubezpieczeń majątkowych i osobowych (formy organizacyjno-prawne
+prowadzenia działalności ubezpieczeniowej, istota i rodzaje ubezpieczeń).
+5.5.2. Operacje w działalności ubezpieczeniowej.
+5.5.3. Kapitał zakładowy oraz inne kapitały i fundusze specjalne zakładu ubezpieczeń i zakładu
+reasekuracji – tworzenie, przeznaczenie, wykorzystanie, inne operacje tymi kapitałami i
+funduszami.
+5.5.4. Zasady lokowania środków finansowych przez zakład ubezpieczeń i zakład reasekuracji.
+5.5.5. Ryzyko w działalności zakładu ubezpieczeń i zakładu reasekuracji. System zarządzania
+ryzykiem. Własna ocena ryzyka i wypłacalności.
+5.5.6. Reasekuracja i inne techniki przenoszenia ryzyka. System kontroli wewnętrznej. Funkcja
+audytu wewnętrznego. Funkcja aktuarialna. Funkcja zgodności z przepisami. Funkcja
+zarządzania ryzykiem.
+5.5.7. Wypłacalność zakładu ubezpieczeń i zakładu reasekuracji. Rezerwy technicznoubezpieczeniowe dla celów wypłacalności i dla celów rachunkowości. Środki własne zakładu
+ubezpieczeń i zakładu reasekuracji. Klasyfikacja pozycji środków własnych. Wymagany
+poziom środków własnych.
+5.5.8. Relacje określonych ustawowo rodzajów i kategorii środków własnych (podstawowe
+środki własne, uzupełniające środki własne, dopuszczone środki własne) do określonych
+ustawowo wymogów wypłacalności (kapitałowy wymóg wypłacalności, minimalny wymóg
+kapitałowy, nieprzekraczalny dolny próg minimalnego wymogu kapitałowego).
+5.5.9. Ubezpieczeniowy Fundusz Gwarancyjny – funkcje, zasady działania.
+5.5.10. Inne instytucje rynku ubezpieczeniowego – aspekty finansowe.
+
+23
+
+Oczekiwane efekty kształcenia
+I.
+
+Zakres wymaganej wiedzy
+
+Ubezpieczeniowego Funduszu Gwarancyjnego.
+Ocenianie prawidłowości ustalania zobowiązań
+finansowych zakładu ubezpieczeń i zakładu reasekuracji
+wobec instytucji rynku ubezpieczeniowego.
+
+24
+
+Poziom
+zaawansowania
+
+6. RACHUNKOWOŚĆ FINANSOWA
+Oczekiwane efekty kształcenia
+6.1.
+
+A.
+B.
+C.
+D.
+E.
+
+F.
+
+G.
+H.
+I.
+
+J.
+2
+
+Zakres wymaganej wiedzy
+
+Rachunkowość finansowa jednostek, w tym spółek publicznych – według ustawy o rachunkowości (UoR) i MSR2 (z wyłączeniem jednostek
+prowadzących działalność na podstawie prawa bankowego, ustawy o obrocie instrumentami finansowymi, przepisów o funduszach inwestycyjnych,
+ustawy o spółdzielczych kasach oszczędnościowo-kredytowych, ustawy o instytucjach płatniczych oraz ustawy o działalności ubezpieczeniowej, ustawy
+o organizacji i funkcjonowaniu funduszy emerytalnych i ustawy o finansach publicznych)
+Identyfikowanie i klasyfikowanie zdarzeń, których skutki
+powinny być przedmiotem ewidencji księgowej i prezentacji 6.1.1. Wycena początkowa, bieżąca i bilansowa poszczególnych składników aktywów i
+pasywów:
+w sprawozdaniu finansowym.
+a) przy założeniu kontynuacji działania,
+Dobór i stosowanie właściwych zasad wyceny początkowej,
+b) w warunkach utraty kontynuacji działania,
+bieżącej i bilansowej poszczególnych składników aktywów i
+c) wyrażonych w walutach obcych.
+pasywów w warunkach kontynuacji działalności.
+Ocenianie przesłanek zagrożenia kontynuacji działania,
+6.1.2. Ujęcie w księgach rachunkowych i prezentacja w sprawozdaniu finansowym zdarzeń
+dobór procedur postępowania i stosowanie właściwych zasad
+związanych z działalnością operacyjną, inwestycyjną i finansową dotyczących:
+wyceny w warunkach utraty kontynuacji działalności.
+a) aktywów trwałych (wartości niematerialne i prawne, rzeczowe aktywa trwałe,
+Dokonywanie wyceny początkowej, bieżącej i bilansowej
+należności długoterminowe, inwestycje długoterminowe, długoterminowe rozliczenia
+składników bilansu i transakcji wyrażanych w walutach
+międzyokresowe),
+obcych oraz ocena i rozliczenie skutków wyceny.
+b) aktywów obrotowych (zapasy, należności krótkoterminowe, inwestycje
+Dokumentowanie i dekretowanie sposobu ujęcia na kontach
+krótkoterminowe, krótkoterminowe rozliczenia międzyokresowe),
+księgi głównej i kontach ksiąg pomocniczych oraz
+c) kapitałów (funduszy) własnych (podstawowy, zapasowy, z aktualizacji wyceny,
+prezentacja w sprawozdaniu finansowym zdarzeń/
+pozostałe rezerwowe, zysk, strata, odpisy z zysku),
+operacji dotyczących stanu i zmian składników
+d) zobowiązań i rezerw na zobowiązania (rezerwy na zobowiązania, zobowiązania
+bilansu/sprawozdania z sytuacji finansowej.
+długoterminowe, zobowiązania krótkoterminowe, rozliczenia międzyokresowe).
+Rozpoznawanie, dokumentowanie, wycena, dekretowanie na
+6.1.3. Ujęcie w księgach rachunkowych i prezentacja w sprawozdaniu finansowym różnic
+kontach księgi głównej transakcji, których skutki są
+pomiędzy wyceną bieżącą i wyceną bilansową aktywów i pasywów z tytułu:
+prezentowane w rachunku zysków i strat / sprawozdaniu z
+a)
+różnic kursowych,
+całkowitych dochodów.
+b) przeszacowania wartości,
+Rozpoznawanie potrzeby i stosowanie zasady ostrożnej
+c) wyceny w wartości godziwej,
+wyceny i współmierności do wyceny bilansowej oraz
+d) utraty wartości aktywów,
+przeprowadzanie testów na utratę wartości.
+e) zastosowania zasady ostrożnej wyceny i zasady współmierności.
+Dokonywanie przeszacowania wartości majątku oraz
+ustalanie i stosowanie wyceny w wartości godziwej oraz
+6.1.4. Księgowe ujęcie i prezentacja w sprawozdaniu finansowym procesu sprzedaży produktów i
+rozliczanie różnic z przeszacowania.
+towarów:
+Rozpoznawanie, uznawanie i ocena poprawności
+a) identyfikacja transakcji i ustalanie przychodów przy sprzedaży dóbr
+dokumentowania i dekretowania procesu sprzedaży
+i świadczeniu usług,
+produktów i towarów w warunkach różnych umów oraz ich
+b) identyfikacja transakcji i ustalanie przychodów przy sprzedaży towarów,
+prezentowanie w sprawozdaniu finansowym.
+c) sprzedaż towarów hurtowa, detaliczna, wysyłkowa, elektroniczna, komisowa, obrót
+Rozpoznawanie pozostałych przychodów operacyjnych,
+
+Międzynarodowe Standardy Rachunkowości (MSR) w rozumieniu ustawy z dnia 29.09.1994 r. o rachunkowości (Dz. U. z 2016 r. poz. 1047).
+
+25
+
+Poziom
+zaawansowania
+zaawansowany
+
+Oczekiwane efekty kształcenia
+przychodów finansowych, uznawanie pozostałych kosztów
+operacyjnych kosztów finansowych oraz ich
+dokumentowanie i ujmowanie w ewidencji oraz
+prezentowanie w sprawozdaniu finansowym.
+K. Ustalanie wyniku finansowego w wariancie porównawczym i
+kalkulacyjnym.
+L. Dokumentowanie, dekretowanie i prezentowanie w
+sprawozdaniu finansowym operacji związanych z podziałem
+wyniku finansowego.
+M. Rozpoznawanie istoty, rozliczanie, dokumentowanie,
+dekretowanie, wycena i prezentowanie w sprawozdaniu
+finansowym zagadnień wymienionych w pkt 6.1.8.
+N. Stosowanie krajowych standardów rachunkowości oraz
+stanowisk Komitetu Standardów Rachunkowości.
+O. Identyfikowanie potrzeb i możliwości zastosowania
+międzynarodowych standardów sprawozdawczości
+finansowej w konkretnych sytuacjach w różnych
+jednostkach.
+P. Stosowanie międzynarodowych standardów rachunkowości
+(MSR) dla rozpoznania, wyceny i prezentacji w
+sprawozdaniu finansowym transakcji wymienionych w pkt
+6.1.1 – 6.1.8.
+Q. Zamykanie i otwieranie ksiąg rachunkowych.
+R. Opracowanie zasad (polityki) rachunkowości, analizowanie i
+ocena poprawności przyjętych zasad (polityki)
+rachunkowości w różnych podmiotach gospodarczych oraz
+identyfikowanie jej mankamentów.
+S. Identyfikowanie i realizowanie dodatkowych obowiązków
+informacyjnych i sprawozdawczych spółek publicznych.
+T. Określenie znaczenia i roli komitetu audytu.
+
+Zakres wymaganej wiedzy
+d)
+
+Poziom
+zaawansowania
+
+tranzytowy,
+reklamacje dotyczące sprzedanych produktów i towarów.
+
+6.1.5. Wycena, ujęcie w księgach rachunkowych i prezentacja w sprawozdaniu finansowym
+pozostałej działalności operacyjnej:
+a) pozostałe przychody operacyjne, w tym m.in. dotacje, subwencje, opłaty, darowizny,
+sprzedaż rzeczowych aktywów trwałych i wartości niematerialnych
+i prawnych, rozwiązane rezerwy,
+b) pozostałe koszty operacyjne, w tym m.in. aktualizacja aktywów niefinansowych,
+odszkodowania, kary, grzywny, koszty utrzymania obiektów socjalnych.
+6.1.6 Wycena, księgowe ujęcie i prezentacja w sprawozdaniu finansowym operacji finansowych
+i nadzwyczajnych:
+a) przychody finansowe, w tym m.in. dywidendy i udziały w zyskach, odsetki,
+aktualizacja aktywów finansowych, dodatnie różnice kursowe,
+b) koszty finansowe, w tym m.in. odsetki, aktualizacja aktywów finansowych, ujemne
+różnice kursowe.
+6.1.7. Ustalanie wyniku finansowego i jego rozliczanie, w tym:
+a) ustalanie wyniku finansowego w wariancie porównawczym,
+b) ustalanie wyniku finansowego w wariancie kalkulacyjnym,
+c) podział wyniku finansowego.
+6.1.8. Zasady wyceny, ujmowania i prezentacji w sprawozdaniu finansowym wybranych
+zagadnień, w szczególności takich jak:
+a) umowy długoterminowe,
+b) leasing,
+c) utrata wartości aktywów,
+d) odroczony podatek dochodowy,
+e) dotacje rządowe,
+f) udziały we wspólnych przedsięwzięciach,
+g) instrumenty finansowe, w tym także wbudowane instrumenty pochodne,
+h) obrót wierzytelnościami,
+i) zmiany zasad rachunkowości i odstępstwa od nich,
+j) zdarzenia po dacie bilansu,
+k) błąd lat ubiegłych.
+
+6.1.9. Szczególne wymagania wobec rachunkowości spółek publicznych.
+6.2. Zmiana podstawy prawnej sporządzania sprawozdań finansowych
+A. Stosowanie, analizowanie i ocena zachowania ciągłości
+6.2.1. Zmiana podstawy prawnej sporządzania sprawozdań finansowych, w tym:
+zapisów w księgach rachunkowych.
+a) ciągłość zapisów w księgach rachunkowych i zasada porównywalności sprawozdań
+B. Stosowanie, analizowanie i oceny zachowania zasady
+finansowych,
+porównywalności danych w sprawozdaniach finansowych.
+b) MSSF 1 Zastosowanie MSSF po raz pierwszy,
+
+26
+
+zaawansowany
+
+Oczekiwane efekty kształcenia
+
+Zakres wymaganej wiedzy
+
+c) uzgodnienia między sprawozdaniem finansowym sporządzanym według ustawy o
+Zastosowanie MSR, jako podstawy sporządzania sprawozdań
+rachunkowości i MSR.
+finansowych.
+D. Identyfikowanie różnic w przypadku zmiany regulacji
+prawnej będącej podstawą sporządzania sprawozdań
+finansowych (z UoR na MSR i odwrotnie) oraz ich
+uzgadnianie.
+6.3. Rachunkowość finansowa jednostek prowadzących działalność na podstawie prawa bankowego, ustawy o obrocie instrumentami finansowymi,
+przepisów o funduszach inwestycyjnych, ustawy o spółdzielczych kasach oszczędnościowo-kredytowych oraz ustawy o instytucjach płatniczych –
+według ustawy o rachunkowości (UoR) i MSR.
+6.3.1. Wycena początkowa, bieżąca i bilansowa poszczególnych składników aktywów i
+A. Identyfikowanie i klasyfikowanie zdarzeń, których skutki
+pasywów.
+powinny być przedmiotem ewidencji księgowej i prezentacji
+w sprawozdaniu finansowym jednostek prowadzących
+6.3.2. Ujęcie w księgach rachunkowych zdarzeń gospodarczych związanych z działalnością
+działalność na podstawie prawa bankowego, ustawy o
+operacyjną oraz inwestycyjną i finansową scharakteryzowanych w punkcie 6.1.2. a ponadto
+obrocie instrumentami finansowymi, przepisów o funduszach
+operacji
+specyficznych dla działalności bankowej, maklerskiej, inwestycyjnej,
+inwestycyjnych, ustawy o spółdzielczych kasach
+spółdzielczych kas oszczędnościowo-kredytowych i instytucji płatniczych, a w
+oszczędnościowo-kredytowych i instytucjach płatniczych.
+szczególności z:
+B. Dobór i stosowanie właściwych zasad wyceny początkowej,
+a)
+rozliczeniami pieniężnymi krajowymi i transgranicznymi oraz innymi operacjami
+bieżącej i bilansowej poszczególnych składników aktywów i
+bankowymi,
+pasywów jednostek, o których mowa w pkt. 6.2.
+b) rozrachunkami z bankiem centralnym, z podmiotami rynku finansowego i z
+C. Dokumentowanie i dekretowanie sposobu ujęcia na kontach
+pozostałymi jednostkami,
+księgi głównej i w księgach pomocniczych oraz
+c)
+instrumentami finansowymi, w tym:
+prezentowanie w sprawozdaniu finansowym zdarzeń
+• należnościami z tytułu kredytów, pożyczek, skupionych wierzytelności i innych,
+gospodarczych związanych z działalnością operacyjną,
+• papierami wartościowymi i udziałami,
+inwestycyjną i finansową scharakteryzowanych w punkcie
+6.1.2, a ponadto operacji specyficznych dla działalności
+d) aktywami przejętymi za długi,
+bankowej, maklerskiej, inwestycyjnej, działalności
+e) zobowiązaniami finansowymi, w tym z tytułu depozytów,
+spółdzielczych kas oszczędnościowo-kredytowych i
+f) zobowiązaniami warunkowymi, w tym z tytułu udzielonych zabezpieczeń (poręczeń,
+instytucji płatniczych związanych szczególnie ze zdarzeniami
+zastawów i innych) oraz wynikającymi z tytułu operacji kupna-sprzedaży z klauzulą
+wymienionymi w punkcie 6.2.2.
+odkupu,
+D. Ocenianie prawidłowości przeprowadzania inwentaryzacji w
+g) przychodami i kosztami z tytułu odsetek, prowizji oraz innymi operacjami
+jednostkach wymienionych w pkt.6.2.
+wpływającymi na wynik na działalności bankowej, maklerskiej, inwestycyjnej,
+E. Dokumentowanie, wycena i dekretowanie na kontach księgi
+spółdzielczych kas oszczędnościowo-kredytowych i instytucji płatniczych,
+głównej i prezentacja w sprawozdaniu finansowym operacji
+h) kosztami działania banku, funduszu, firmy inwestycyjnej (w tym domu maklerskiego,
+pochodnymi instrumentami finansowymi oraz stosowanie
+banku prowadzącego działalność maklerską), spółdzielczej kasy oszczędnościoworachunkowości zabezpieczeń.
+kredytowej, instytucji płatniczej,
+F. Ustalanie wyniku finansowego oraz dokumentowanie i
+i) dokonywaniem odpisów z tytułu utraty wartości należności i ich aktualizacją oraz
+dekretowanie operacji związanych z podziałem wyniku
+tworzeniem i rozwiązywaniem rezerw m.in. na zobowiązania warunkowe,
+finansowego w jednostkach wymienionych w pkt.6.2.
+j) operacjami maklerskimi i dokonywanymi w funduszach inwestycyjnych, w
+G. Stosowanie specyficznych zasad rachunkowości w
+spółdzielczych kasach oszczędnościowo-kredytowych oraz instytucjach płatniczych.
+jednostkach wymienionych w punkcie 6.2.
+6.3.3. Specyfika inwentaryzacji w bankach, domach maklerskich, funduszach inwestycyjnych,
+
+Poziom
+zaawansowania
+
+C.
+
+27
+
+zaawansowany
+
+Oczekiwane efekty kształcenia
+
+Zakres wymaganej wiedzy
+
+Poziom
+zaawansowania
+
+spółdzielczych kasach oszczędnościowo-kredytowych i instytucjach płatniczych,
+6.3.4. Ujęcie w księgach rachunkowych różnic pomiędzy wyceną początkową, bieżącą
+i bilansową.
+6.3.5. Wycena i księgowe ujęcie operacji pochodnymi instrumentami finansowymi oraz
+stosowanie rachunkowości zabezpieczeń.
+6.3.6. Ustalanie wyniku finansowego i jego rozliczanie.
+6.4.
+A.
+
+B.
+C.
+
+D.
+
+E.
+
+F.
+
+6.3.7. Szczegółowe zasady rachunkowości dla firm inwestycyjnych i instytucji płatniczych.
+Rachunkowość finansowa jednostek prowadzących działalność na podstawie ustawy o działalności ubezpieczeniowej i reasekuracyjnej oraz ustawy o
+organizacji i funkcjonowaniu funduszy emerytalnych – według ustawy o rachunkowości i MSR.
+Identyfikowanie i klasyfikowanie zdarzeń, których skutki
+powinny być przedmiotem ewidencji księgowej i prezentacji 6.4.1. Wycena początkowa i bilansowa poszczególnych składników aktywów i pasywów.
+w sprawozdaniu finansowym jednostek prowadzących
+6.4.2. Ujęcie w księgach rachunkowych zdarzeń gospodarczych związanych z działalnością
+działalność na podstawie ustawy o działalności
+operacyjną, inwestycyjną i finansową scharakteryzowanych w punkcie 6.1.2., a ponadto
+ubezpieczeniowej i reasekuracyjnej oraz ustawy o organizacji
+operacji specyficznych dla działalności ubezpieczeniowej, związanych w szczególności z:
+i funkcjonowaniu funduszy emerytalnych – według ustawy o
+a) działalnością lokacyjną, w tym w zakresie przychodów i kosztów związanych z tą
+rachunkowości i MSR.
+działalnością,
+Dobór i stosowanie właściwych zasad wyceny
+b) reasekuracją, w tym w zakresie rozliczeń z tytułu reasekuracji oraz udziałów
+poszczególnych składników aktywów i pasywów jednostek, o
+reasekuratorów w pozycjach bilansowych i wynikowych,
+których mowa w pkt 6.3.
+c) należnościami od ubezpieczających, od pośredników ubezpieczeniowych,
+Dokumentowanie i dekretowanie na kontach księgi głównej i
+d) zobowiązaniami podporządkowanymi,
+w księgach pomocniczych oraz prezentowanie w
+e) tworzeniem i rozwiązywaniem rezerw techniczno-ubezpieczeniowych brutto i na
+sprawozdaniu finansowym zdarzeń gospodarczych
+udziale własnym,
+związanych z działalnością operacyjną, inwestycyjną i
+f) zobowiązaniami z tytułu ubezpieczeń bezpośrednich,
+finansową, scharakteryzowanych w punkcie 6.1.2. a ponadto
+g) funduszami specjalnymi,
+operacji specyficznych dla działalności ubezpieczeniowej i
+h) przychodami z tytułu składek,
+reasekuracyjnej, związanych szczególnie z zagadnieniami
+i) wypłatami odszkodowań i świadczeń
+wymienionymi w punkcie 6.3.2.
+j) kosztami akwizycji,
+Ocenianie prawidłowości przeprowadzania inwentaryzacji w
+k) kosztami administracyjnymi.
+jednostkach wymienionych w pkt.6.3. ze szczególnym
+6.4.3. Ujęcie w księgach rachunkowych różnic pomiędzy wyceną początkową, bieżącą i
+uwzględnieniem inwentaryzacji druków polis lub innych
+bilansową.
+druków ścisłego zarachowania potwierdzających zawarcie
+umowy ubezpieczenia.
+6.4.4. Księgowe ujęcie pozostałych kosztów i przychodów technicznych i oraz pozostałych
+Ustalanie wyniku finansowego oraz dokumentowanie i
+kosztów i przychodów operacyjnych.
+dekretowanie operacji związanych z ustalaniem wyniku
+6.4.5. Ustalanie wyniku technicznego i finansowego.
+technicznego i finansowego w jednostkach prowadzących
+działalność ubezpieczeniową i reasekuracyjną.
+6.4.6. Specyficzne zagadnienia rachunkowości funduszy emerytalnych.
+Stosowanie specyficznych zasad rachunkowości w
+jednostkach funkcjonujących w oparciu o przepisy ustawy o
+funduszach emerytalnych.
+
+28
+
+zaawansowany
+
+Oczekiwane efekty kształcenia
+
+Zakres wymaganej wiedzy
+
+6.5. Rachunkowość jednostek sektora finansów publicznych
+A. Identyfikowanie zdarzeń i transakcji będących przedmiotem
+6.5.1. Rachunkowość jednostek sektora finansów publicznych posiadających osobowość prawną.
+rachunkowości jednostek sektora finansów publicznych
+posiadających osobowość prawną.
+6.5.2. Rachunkowość budżetowa, w tym jednostek samorządu terytorialnego.
+B. Dokumentowanie, wycena i prezentowanie w sprawozdaniu
+finansowym operacji gospodarczych występujących w
+jednostkach sektora finansów publicznych mających
+osobowość prawną, w tym m. in. w instytucjach kultury,
+publicznych uczelniach wyższych, samodzielnych
+publicznych zakładach opieki zdrowotnej.
+C. Rozpoznanie zdarzeń i transakcji będących przedmiotem
+rachunkowości budżetowej.
+D. Rozumienie i posługiwanie się planem kont dla jednostek
+sektora finansów publicznych nieposiadających osobowości
+prawnej, w tym jednostek budżetowych i samorządowych
+zakładów budżetowych, a także znajomości zasad ewidencji
+wykonania budżetu w jednostkach samorządu terytorialnego.
+E. Dokumentowanie, wycena, dekretowanie i prezentowanie w
+sprawozdaniu finansowym operacji gospodarczych
+występujących w jednostkach samorządu terytorialnego,
+jednostkach budżetowych i samorządowych zakładach
+budżetowych.
+6.6. Rachunkowość jednostek w szczególnych sytuacjach - według ustawy o rachunkowości (UoR) i MSR
+A. Ocenianie poprawności procesu przekształcenia jednostek
+6.6.1. Rachunkowość jednostek w szczególnych sytuacjach (według ustawy o rachunkowości
+gospodarczych, identyfikowania i rozliczania skutków
+i MSR), w tym:
+przekształcenia, dokumentowania procesu przekształcenia i
+a) zakładanie i przekształcanie jednostek gospodarczych,
+jego prezentowanie w sprawozdaniu finansowym.
+b) łączenie, podział i przejęcia spółek,
+B. Dobór metod połączenia spółek, przeprowadzanie procedury
+c) postępowanie restrukturyzacyjne, likwidacja, upadłość jednostek gospodarczych.
+połączenia, podziału i przejęcia spółek, udokumentowanie,
+rozliczenia i ujęcia w księgach rachunkowych oraz
+prezentowanie w sprawozdaniu finansowym skutków
+połączenia, oddziału i przejęcia.
+C. Stosowanie wymaganych prawem zasad postępowania
+restrukturyzacyjnego, procedury likwidacyjnej lub
+wnioskowanie o postawienie jednostki w stan upadłości.
+D. Dokumentowanie, wycena i dekretowanie operacji
+związanych z postępowaniem restrukturyzacyjnym,
+stawianiem jednostki w stan likwidacji lub upadłości oraz ich
+prezentowanie w sprawozdaniu finansowym.
+
+29
+
+Poziom
+zaawansowania
+średniozaawansowany
+
+zaawansowany
+
+7. PRAWO PODATKOWE – CZĘŚĆ II
+Oczekiwane efekty kształcenia
+
+Zakres wymaganej wiedzy
+
+7.1. Podatki dochodowe od dochodów z działalności gospodarczej
+A. Identyfikowanie podatników podatku dochodowego od osób 7.1.1. Podatnicy.
+7.1.2. Przedmiot opodatkowania.
+fizycznych i podatku dochodowego od osób prawnych.
+7.1.3. Rok podatkowy.
+B. Ustalanie przychodów podlegających opodatkowaniu,
+7.1.4. Przychody.
+kosztów uzyskania przychodów i podstawy opodatkowania
+7.1.5. Zwolnienia przedmiotowe.
+podatkiem dochodowym od osób prawnych i fizycznych
+7.1.6. Szczególne zasady ustalania dochodu w podatku dochodowym od osób fizycznych.
+prowadzących działalność gospodarczą oraz obliczanie
+7.1.7. Koszty uzyskania przychodu.
+wysokości (kwot) podatku.
+C. Wykonywanie obowiązków płatnika podatku dochodowego, 7.1.8. Amortyzacja podatkowa.
+7.1.9. Opodatkowanie stron umowy leasingu.
+ustalania zaliczek na podatek dochodowy od dochodów
+7.1.10. Podstawa opodatkowania i wysokość podatku z działalności gospodarczej.
+osób fizycznych i od dywidend.
+7.1.11. Obowiązki płatnika podatku dochodowego od osób fizycznych.
+D. Dokonywanie rocznego rozliczenia podatnika podatku
+7.1.12. Podatek od dywidend.
+dochodowego od osób prawnych i fizycznych
+7.1.13. Przedsiębiorstwa powiązane.
+prowadzących działalność gospodarczą.
+E. Sporządzanie deklaracji i zeznań podatkowych oraz
+7.1.14. Ceny transferowe.
+7.1.15. Pobór podatku (zaliczki i rozliczenie roczne).
+ewidencji podatkowej.
+F. Stosowanie przepisów właściwych ustaw i innych aktów
+7.1.16. Deklaracje, zeznania, oświadczenia i informacje podatkowe.
+prawnych wydanych na podstawie delegacji ustawowych,
+korzystanie z interpretacji podatkowych oraz orzecznictwa
+sądów administracyjnych.
+7.2.Podatek od nieruchomości
+A. Identyfikowanie podatników podatku od nieruchomości.
+7.2.1.Podatnicy.
+B. Określanie przedmiotu i podstawy opodatkowania
+7.2.2.Przedmiot i podstawa opodatkowania.
+podatkiem od nieruchomości.
+7.2.3.Powstanie i wygaśnięcie obowiązku podatkowego.
+C. Stosowanie ulg oraz obliczanie podatku.
+7.2.4.Ulgi i wyłączenia.
+D. Stosowanie przepisów właściwych ustaw i innych aktów
+7.2.5.Wymiar i pobór podatku.
+prawnych wydanych na podstawie delegacji ustawowych,
+korzystanie z interpretacji podatkowych oraz orzecznictwa
+sądów administracyjnych.
+7.3.Podatek od środków transportowych
+A. Identyfikowanie podatników podatku od środków
+7.3.1.Podatnicy.
+transportowych.
+7.3.2.Przedmiot i podstawa opodatkowania.
+B. Określanie przedmiotu i podstawy opodatkowania
+7.3.3.Powstanie i wygaśnięcie obowiązku podatkowego.
+podatkiem od środków transportowych.
+7.3.4.Ulgi i wyłączenia.
+C. Stosowanie ulg oraz obliczanie podatku, nadpłaty i zwrotu
+7.3.5.Wymiar i pobór podatku.
+podatku od środków transportowych.
+D. Stosowania przepisów właściwych ustaw i innych aktów
+prawnych wydanych na podstawie delegacji ustawowych,
+korzystanie z interpretacji podatkowych oraz orzecznictwa
+
+30
+
+Poziom
+zaawansowania
+średniozaawansowany
+
+średniozaawansowany
+
+średniozaawansowany
+
+Oczekiwane efekty kształcenia
+
+Zakres wymaganej wiedzy
+
+sądów administracyjnych.
+7.4.Podatek rolny
+7.4.1.Podatnicy.
+A. Identyfikowanie podatników podatku rolnego.
+B. Określanie przedmiotu i podstawy opodatkowania
+7.4.2.Przedmiot i podstawa opodatkowania.
+podatkiem rolnym.
+7.4.3.Powstanie i wygaśnięcie obowiązku podatkowego.
+7.4.4.Ulgi i wyłączenia.
+C. Stosowanie ulg w podatku rolnym oraz obliczania podatku.
+7.4.5.Wymiar i pobór podatku.
+D. Stosowanie przepisów właściwych ustaw i innych aktów
+prawnych wydanych na podstawie delegacji ustawowych,
+korzystanie z interpretacji podatkowych oraz orzecznictwa
+sądów administracyjnych.
+7.5.Podatek leśny
+A. Identyfikowanie podatników podatku leśnego.
+7.5.1.Podatnicy.
+B. Określanie przedmiotu i podstawy opodatkowania
+7.5.2.Przedmiot i podstawa opodatkowania.
+podatkiem leśnym.
+7.5.3.Powstanie i wygaśnięcie obowiązku podatkowego.
+C. Stosowanie ulg w podatku leśnym oraz obliczanie podatku.
+7.5.4.Ulgi i wyłączenia.
+D. Stosowania przepisów właściwych ustaw i innych aktów
+7.5.5.Wymiar i pobór podatku.
+prawnych wydanych na podstawie delegacji ustawowych,
+korzystania z interpretacji podatkowych oraz orzecznictwa
+sądów administracyjnych.
+7.6.Opodatkowanie w stosunkach z zagranicą
+7.6.1.Rezydencja podatkowa.
+A. Określanie miejsca rezydencji.
+B. Określanie możliwości i skutków zastosowania postanowień 7.6.2.Źródło podatkowe i miejsce jego położenia.
+7.6.3.Podwójne opodatkowanie i sposoby jego unikania.
+umów międzynarodowych o unikaniu podwójnego
+7.6.4.Umowy o unikaniu podwójnego opodatkowania.
+opodatkowania.
+7.6.5.Przedsiębiorstwa powiązane.
+C. Identyfikowanie i zastosowanie metod eliminowania
+7.6.6.Konwencja Modelowa OECD.
+podwójnego opodatkowania.
+7.6.7.Zasady przeliczania przychodów, dochodów i podatków z walut obcych na walutę polską.
+D. Identyfikowanie i zastosowanie trybu postępowania przy
+7.6.8.Harmonizacja podatkowa.
+korekcie zysków przedsiębiorstw powiązanych.
+E. Przeliczanie przychodów, kosztów, dochodów i podatków z 7.6.9.Zakaz dyskryminacji i protekcjonizmu podatkowego oraz procedura wzajemnego
+porozumiewania się.
+walut obcych na walutę polską.
+7.6.10.Wymiana informacji podatkowych z innymi państwami.
+F. Ustalanie różnic kursowych na podstawie przepisów
+podatkowych.
+G. Stosowanie przepisów właściwych ustaw i innych aktów
+prawnych wydanych na podstawie delegacji ustawowych,
+Konwencji Modelowej OECD, umów w sprawie unikania
+podwójnego opodatkowania zawartych przez Polskę,
+korzystanie z interpretacji podatkowych oraz orzecznictwa
+sądów administracyjnych.
+7.7.Obciążenia jednostek z tytułu wniesienia kapitału przez Skarb Państwa
+A. Określanie obciążeń z tytułu wniesienia do przedsiębiorstw
+7.7.1. Podmioty zobowiązane do dokonywania wpłat z zysku.
+kapitału przez Skarb Państwa.
+7.7.2. Obliczanie zaliczek na poczet wpłat z zysku oraz rozliczenie roczne.
+
+31
+
+Poziom
+zaawansowania
+średniozaawansowany
+
+średniozaawansowany
+
+średniozaawansowany
+
+średniozaawansowany
+
+Oczekiwane efekty kształcenia
+B.
+
+Stosowanie przepisów właściwych ustaw i innych aktów
+prawnych wydanych na podstawie delegacji ustawowych,
+korzystanie z interpretacji podatkowych oraz orzecznictwa
+sądów administracyjnych.
+7.8. Podatek od niektórych instytucji finansowych
+A. Identyfikowanie podatników podatku od niektórych
+instytucji finansowych na podstawie przepisów ustawy
+prawo bankowe, ustawy o spółdzielczych kasach
+oszczędnościowo-kredytowych, ustawy o działalności
+ubezpieczeniowej, ustawy o kredycie konsumenckim.
+B. Ustalanie warunków powstawania obowiązku wpłacania
+podatku.
+C. Scharakteryzowanie aktywów instytucji finansowych, jako
+przedmiotu opodatkowania.
+D. Obliczanie nadwyżki sumy wartości aktywów podatnika,
+jako podstawy opodatkowania.
+E. Przeliczanie kwoty podstawy opodatkowania wyrażonej w
+walucie obcej na złote polskie.
+F. Obniżanie podstawy opodatkowania dla poszczególnych
+podatników.
+G. Wskazanie okresu rozliczenia podatku.
+H. Identyfikowanie obowiązków podatników.
+I. Wskazanie organów podatkowych właściwych do poboru
+podatku.
+J. Ustalanie zwolnień generalnych oraz zwolnień
+indywidualnych od podatku ze wskazaniem podstawy
+prawnej.
+
+Zakres wymaganej wiedzy
+
+Poziom
+zaawansowania
+
+7.7.3. Obowiązki raportingowe.
+7.7.4. Terminy dokonywania wpłat.
+7.7.5. Korygowanie rozliczeń z tytułu wpłat z zysku.
+7.7.6. Ograniczenia i zwolnienia z obowiązku dokonywania wpłat z zysku.
+średniozaawansowany
+7.8.1. Podatnicy
+7.8.2. Przedmiot podatku
+7.8.3. Podstawa opodatkowania
+7.8.4. Stawka podatku
+7.8.5. Pobór podatku
+7.8.6. Zwolnienia podatkowe
+
+32
+
+8. RACHUNEK KOSZTÓW I RACHUNKOWOŚĆ ZARZĄDCZA
+Oczekiwane efekty kształcenia
+
+Zakres wymaganej wiedzy
+
+8.1. Rachunek kosztów
+A.
+B.
+C.
+D.
+
+A.
+B.
+C.
+D.
+E.
+A.
+
+B.
+
+Poziom zaawansowania
+zaawansowany bądź
+średniozaawansowany jak
+wskazano poniżej
+zaawansowany
+
+Zdefiniowanie pojęcia zasobów.
+Zdefiniowanie pojęcia obiekt kosztów
+Odróżnianie kosztów od wydatków i strat.
+Kwalifikowanie poszczególnych kosztów do:
+a) kosztów prostych,
+b) kosztów według rodzaju,
+c) kosztów bezpośrednich i pośrednich,
+d) kosztów produktu i kosztów okresu,
+e) kosztów stałych i zmiennych,
+f) kosztów zapadłych, istotnych i utraconych korzyści,
+g) kosztów kontrolowanych i niekontrolowanych.
+Zdefiniowanie systemu informacyjnego przedsiębiorstwa.
+Określenie celów i zadań rachunku kosztów.
+Określenie zadań rachunku kosztów przy przygotowaniu sprawozdań finansowych.
+Określenie zadań rachunku kosztów w zarządzaniu podmiotem gospodarczym.
+Przedstawienie zmian rachunku kosztów od lat 20 ubiegłego stulecia do chwili obecnej.
+
+8.1.1. Koszty i pojęcia bliskoznaczne
+a) podstawowe definicje,
+b) przekroje kwalifikacyjne.
+
+8.1.2. Miejsce rachunku kosztów w systemie
+informacyjnym przedsiębiorstwa, cele i zadania
+rachunku kosztów, ewolucja rachunku kosztów.
+
+zaawansowany
+
+Kwalifikowanie kosztów do:
+a) podstawowej działalności operacyjnej,
+b) kosztów według rodzajów
+c) kosztów ogólnego zarządu,
+d) kosztów sprzedaży,
+e) pozostałych kosztów operacyjnych,
+f) kosztów finansowych.
+Ujęcie w księgach i rozliczanie kosztów:
+a) według rodzajów na kontach zespołu 4,
+b) według funkcji na kontach zespołu 5,
+c) według rodzajów na kontach zespołu 4 oraz według funkcji na kontach zespołu 5.
+
+8.1.3. Kwalifikacja kosztów dla potrzeb
+rachunkowości finansowej
+
+zaawansowany
+
+33
+
+Oczekiwane efekty kształcenia
+A. Określenie kosztów podstawowych funkcji przedsiębiorstwa.
+B. Określenie sposobu identyfikacji, ewidencji i rozliczania w systemie finansowo-księgowym
+kosztów zaopatrzenia.
+C. Określenie sposobu identyfikacji, ewidencji i rozliczania w systemie finansowo-księgowym
+kosztów produkcji.
+D. Określenie sposobu identyfikacji, ewidencji i rozliczania w systemie finansowo-księgowym
+kosztów zbytu.
+E. Określenie sposobu identyfikacji, ewidencji i rozliczania w systemie finansowo-księgowym
+kosztów administracji.
+F. Określenie sposobu identyfikacji, ewidencji i rozliczania w systemie finansowo-księgowym
+kosztów działalności pomocniczej.
+
+Zakres wymaganej wiedzy
+8.1.4. Koszty a struktura organizacyjna
+przedsiębiorstwa.
+
+A. Sporządzanie rachunku zysków i strat (jego poszczególnych pozycji) zgodnie z załącznikiem nr
+1 do ustawy o rachunkowości w wariancie:
+a) kalkulacyjnym,
+b) porównawczym.
+B. Określenie oraz zastosowanie uproszczeń w ewidencji kosztów.
+
+8.1.5. Przekroje ewidencyjne kosztów a układ
+rachunku zysków i strat, dostosowanie ewidencji
+kosztów do potrzeb jednostki, uproszczenia w
+ewidencji kosztów.
+
+zaawansowany
+
+A. Określenie celu i przedmiotu kalkulacji kosztów w sprawozdawczym rachunku kosztów.
+B. Stosowanie metod kalkulacji w sprawozdawczym rachunku kosztów:
+a) podziałowej prostej i współczynnikowej (dwie metody kalkulacji ekwiwalentnej wielkości
+produkcji danego okresu)
+b) fazowej półfabrykatowej i bezpółfabrykatowej,
+c) doliczeniowej i jej odmian.
+C. Stosowanie kalkulacji przy produkcji łącznej (sprzężonej, skojarzonej).
+A. Określenie jednostek organizacyjnych, które można zaliczyć do działalności pomocniczej.
+B. Określenie zasad i metod rozliczania kosztów działalności pomocniczej.
+C. Stosowanie metod rozliczenia kosztów działalności pomocniczej:
+a) bezpośredniej,
+b) stopniowej (sekwencyjnej),
+c) układu równań,
+d) kolejnych przybliżeń,
+e) kosztu planowanego (stawek planowanych),
+f) stawek częściowo planowanych, częściowo rzeczywistych.
+D. Wykorzystanie informacji o kosztach świadczeń pomocniczych do zarządzania.
+
+8.1.6. Istota, przedmiot, rodzaje i metody kalkulacji
+kosztów.
+
+zaawansowany
+
+8.1.7. Koszty działalności pomocniczej i ich
+rozliczanie
+a) kryteria wyodrębniana ośrodków
+działalności,
+b) etapy rozliczania kosztów działalności
+pomocniczej, problem świadczeń
+wzajemnych (zwrotnych) i świadczeń na
+własne potrzeby. ośrodka działalności
+pomocniczej,
+c) informacje o kosztach świadczeń
+pomocniczych w zarządzaniu.
+
+zaawansowany
+
+A. Wskazanie celu kalkulacji kosztu wytworzenia produktów.
+B. Uzasadnienie celowości podziału kosztów na produkcyjne i nieprodukcyjne z punktu widzenia
+ustalenia kosztu wytworzenia produktów.
+C. Identyfikacja obiektów kosztów na potrzeby ustalania kosztu wytworzenia produktów.
+D. Kluczowe czynniki doboru obiektów kosztów. Analiza czynników kosztotwórczych oraz
+stosowanie odpowiednich technik ilościowych.
+
+8.1.8. Koszt wytworzenia, jako podstawa wyceny
+produktów. Kalkulacja kosztu wytworzenia
+produktów.
+
+zaawansowany
+
+34
+
+Poziom zaawansowania
+zaawansowany
+
+Oczekiwane efekty kształcenia
+E. Elementy składowe kosztu wytworzenia produktów.
+F. Koszty pośrednie i ich podział na zmienne i stałe.
+G. Ujęcie w księgach, ujawnianie i prezentacja w sprawozdaniu finansowym produktów.
+
+A. Zdolności produkcyjne i czynniki ich pomiaru.
+B. Zdefiniowanie:
+a)
+zdolności produkcyjnych,
+b)
+czynników ich pomiaru,
+c)
+teoretycznych zdolności produkcyjnych
+d)
+praktycznych zdolności produkcyjnych,
+e)
+normalnego wykorzystania zdolności produkcyjnych.
+f)
+Ustalanie: teoretycznych, praktycznych i normalnych zdolności produkcyjnych
+C. Koszty niewykorzystanych zdolności produkcyjnych.
+D. Zdefiniowanie:
+a) pośrednich kosztów produkcyjnych (stałych oraz zmiennych),
+b) uzasadnionej części kosztów pośrednich,
+c) nieuzasadnionej części kosztów pośrednich,
+E. Ustalanie stawek stałych i zmiennych kosztów pośrednich.
+a)
+Kalkulowanie kosztów niewykorzystanych zdolności produkcyjnych.
+b)
+Kalkulacja kosztu wytworzenia produktów przy uwzględnieniu niewykorzystanych
+zdolności produkcyjnych.
+A. Określenie cech charakterystycznych oraz zastosowania rachunku kosztów standardowych.
+B. Zdefiniowanie:
+a) kosztu standardowego (normatywnego),
+b) standardu cenowego,
+c) standardu ilościowego,
+d) odchylenia kosztów,
+e) odchylenia korzystnego,
+f) odchylenia niekorzystnego.
+C. Kalkulacja i analiza odchyleń pomiędzy kosztami standardowymi a kosztami rzeczywistymi.
+D. Obliczenie odchyleń kosztów faktycznych od kosztów standardowych w zakresie kosztów
+materiałów bezpośrednich, płac bezpośrednich i kosztów pośrednich.
+E. Ustalenie przyczyny odchyleń kosztów bezpośrednich oraz pośrednich kosztów stałych i
+zmiennych.
+F. Wskazanie struktury odchyleń cząstkowych składających się na odchylenie zysku operacyjnego.
+G. Kalkulacja w rachunku kosztów standardowych.
+A. Klasyfikowanie kosztów a obszary zainteresowania zarządzających.
+B. Określenie zakresu informacji o kosztach w obszarach:
+a) zasobów i działań,
+b) jakości,
+
+35
+
+Zakres wymaganej wiedzy
+
+Poziom zaawansowania
+
+8.1.9. Niewykorzystane zdolności produkcyjne i ich
+wpływ na wycenę produktów.
+
+zaawansowany
+
+8.1.10. Rachunek kosztów standardowych
+(normatywnych, postulowanych).
+
+zaawansowany
+
+8.1.11. Klasyfikacja kosztów dla celów zarządzania.
+
+średniozaawansowany
+
+C.
+A.
+B.
+C.
+D.
+E.
+A.
+B.
+C.
+D.
+E.
+F.
+A.
+B.
+C.
+D.
+E.
+F.
+G.
+A.
+B.
+C.
+D.
+E.
+F.
+
+Oczekiwane efekty kształcenia
+c) klienta,
+d) decyzji krótkoterminowych,
+e) decyzji długoterminowych,
+f) decyzji w organizacjach zdecentralizowanych.
+Określenie założeń operacyjnego i strategicznego rachunku kosztów.
+Wskazanie cech charakterystycznych dla rachunku kosztów zmiennych.
+Metody wyodrębniania kosztów stałych i zmiennych - metoda księgowa, metody statystyczne
+(dwóch punktów, wizualna, najmniejszych kwadratów).
+Określenie zależności pomiędzy rachunkiem kosztów zmiennych a wynikiem finansowym.
+Wykorzystanie rachunku kosztów zmiennych do podejmowanie decyzji i oceny efektywności w
+przedsiębiorstwie.
+Sporządzenie rachunku wyników przy wykorzystaniu rachunku kosztów zmiennych.
+Zdefiniowanie zasobów prostych, elastycznych i zaangażowanych.
+Wyjaśnienie definicji kosztów, jako efektu celowego zużycia zasobów.
+Określenie obiektów kosztów.
+Obliczenie kosztów niewykorzystanych zasobów przy wykorzystaniu informacji z rachunku
+kosztów działań.
+Wyjaśnienie powiązania kosztów z obiektem.
+Wyjaśnienie różnicy między controlingiem a rachunkowością zarządczą.
+Określenie cech charakterystycznych rachunku kosztów działań oraz jego zastosowania.
+Zdefiniowanie działania.
+Opis klasycznego modelu rachunku kosztów działań.
+Zdefiniowanie nośników kosztów zasobów i kosztów działań.
+Kalkulacja kosztów zasobów w rachunku kosztów działań.
+Kalkulacja kosztów działań w rachunku kosztów działań.
+Kalkulacja kosztów obiektów finalnych w rachunku kosztów działań.
+Określenie cech charakterystycznych dla rachunku kosztów docelowych oraz jego
+wykorzystania.
+Zdefiniowanie cyklu życia produktu, ceny możliwej do osiągnięcia, oczekiwanej marży, kosztu
+możliwego do osiągnięcia.
+Etapy rachunku kosztów docelowych.
+Ustalenie kosztu docelowego.
+Analiza wartości.
+Wyjaśnienie, na czym polega kazein costing. Wskazanie różnicy między kaizen costing a
+rachunkiem kosztów docelowych.
+
+36
+
+Zakres wymaganej wiedzy
+
+Poziom zaawansowania
+
+8.1.12. Rachunek kosztów zmiennych.
+
+średniozaawansowany
+
+8.1.13. Koszty, jako efekt celowego wykorzystania
+zasobów, obiekty kosztów. Controlling kosztów.
+
+zaawansowany
+
+8.1.14. Rachunek kosztów działań oraz jego
+wykorzystanie w zarządzaniu przedsiębiorstwem.
+
+średniozaawansowany
+
+8.1.15. Zarządzanie kosztami nowych produktów i
+technologii. Rachunek kosztów cyklu zużycia
+produktu, rachunek kosztów docelowych (target
+costing). Kazein costing.
+
+średniozaawansowany
+
+Oczekiwane efekty kształcenia
+
+Zakres wymaganej wiedzy
+
+8.2. Rachunkowość zarządcza
+A.
+B.
+C.
+
+D.
+A.
+B.
+
+A.
+
+B.
+C.
+D.
+E.
+F.
+G.
+A.
+
+Zdefiniowanie rachunkowości zarządczej.
+Analiza danych finansowych i niefinansowych w celu dostarczenia informacji niezbędnych do
+podejmowania decyzji zarządczych.
+Sporządzanie raportów wspomagających podejmowanie decyzji zarządczych, w tym raportów
+skoncentrowanych wokół planowania i budżetowania, zarządzania kosztami, kontroli jakości,
+pomiaru wyników oraz benchmarkingu.
+Zrozumienie znaczenia informacji pochodzących z rachunkowości zarządczej przy
+podejmowaniu decyzji.
+Znajomość różnicy między systematycznym a problemowym (decyzyjnym) rachunkiem
+kosztów.
+Zdefiniowanie:
+a) informacji istotnej,
+b) kosztów i przychodów przyrostowych,
+c) kosztów i przychodów różnicowych,
+d) kosztów zapadłych, „utopionych”, utraconych korzyści.
+Zdefiniowanie:
+a) punktu krytycznego (progu rentowności),
+b) marży na pokrycie,
+c) marży bezpieczeństwa,
+d) dźwigni operacyjnej,
+e) wskaźnika (współczynnika) marży na pokrycie,
+f) stopnia dźwigni operacyjnej,
+g) segmentu, kosztów segmentu, marży na pokrycie segmentu, marży segmentu,
+h) ceny specjalnej, minimalnej ceny dla specjalnego zamówienia.
+Określenie istoty relacji koszty-rozmiary produkcji-zysk.
+Umiejętność przeprowadzenia analizy koszty-rozmiary produkcji-zysk oraz wyciagnięcia
+wniosków przy podejmowaniu decyzji.
+Przeprowadzenie analizy koszty-rozmiary produkcji-zysk przy produkcji wieloasortymentowej
+oraz wyciagnięcie wniosków przy podejmowaniu decyzji.
+Znajomość ograniczeń analizy koszty-rozmiary produkcji-zysk.
+Wykorzystanie programowania liniowego przy optymalizacji struktury produkcji.
+Umiejętność podejmowania decyzji cenowych dla specjalnych zamówień.
+Zdefiniowanie:
+a)
+decentralizacji,
+b)
+organizacji scentralizowanej i zdecentralizowanej,
+c)
+ośrodka odpowiedzialności,
+d)
+rachunkowości odpowiedzialności,
+e)
+ośrodka kosztów,
+f)
+ośrodka kosztów standardowych,
+
+37
+
+8.2.1. Rola rachunkowości zarządczej w
+podejmowaniu decyzji.
+a) cel, istota i zakres rachunkowości
+zarządczej,
+b) rozwój rachunkowości zarządczej.
+
+Poziom zaawansowania
+zaawansowany bądź
+średniozaawansowany jak
+wskazano poniżej
+średniozaawansowany
+
+8.2.2. Pomiar kosztów i korzyści w rachunkowości
+zarządczej.
+a) schematy procesu decyzyjnego,
+b) problemy pomiaru kosztów w
+podejmowaniu decyzji, sposób podejścia
+w problemowych rachunkach.
+
+średniozaawansowany
+
+8.2.3. Decyzje krótkookresowe w oparciu o analizę
+relacji koszty- rozmiary produkcji-zysk, analiza
+wrażliwości na zmiany przychodów i kosztów,
+marża bezpieczeństwa, koncepcja rachunku
+wielostopniowego i marży segmentowej, decyzje
+przy istnieniu czynników ograniczających, decyzje
+cenowe dla zamówień specjalnych.
+
+średniozaawansowany
+
+8.2.4. Decentralizacja zarządzania, ośrodki
+odpowiedzialności, mierniki oceny efektywności
+działania ośrodków odpowiedzialności.
+
+średniozaawansowany
+
+B.
+C.
+D.
+E.
+F.
+G.
+H.
+I.
+A.
+
+B.
+C.
+D.
+E.
+F.
+G.
+H.
+J.
+K.
+L.
+A.
+
+Oczekiwane efekty kształcenia
+g)
+ośrodka kosztów dyskrecjonalnych,
+h)
+ośrodka przychodów,
+i)
+ośrodka rentowności,
+j)
+ośrodka inwestycji,
+k)
+cen wewnętrznych,
+l)
+stopy zwrotu z aktywów operacyjnych (ROI),
+m) nadwyżki wyniku z działalności operacyjnej (RI).
+Wskazanie problemów związanych z decentralizacją zarządzania.
+Różnicowanie segmentów.
+Mierniki oceny efektywności działania ośrodków kosztów dyskrecjonalnych.
+Mierniki oceny efektywności działania ośrodków przychodów.
+Mierniki oceny efektywności działania ośrodków rentowności.
+Mierniki oceny efektywności działania ośrodków inwestycji.
+Rola cen wewnętrznych w podejmowaniu decyzji zarządczych.
+Metody ustalania cen wewnętrznych (transferowych).
+Zdefiniowanie:
+a)
+planowania, planowania strategicznego, taktycznego i operacyjnego,
+b)
+budżetu, budżetu stałego, budżetu elastycznego, budżetu głównego (wiodącego),
+budżetu finansowego, budżetu sprzedaży, budżetu produkcji,
+c)
+budżetowej metody zarządzania,
+d)
+budżetowania, budżetowania kroczącego, budżetowania przyrostowego, budżetowania
+„od zera”, budżetowania odgórnego, budżetowania partycypacyjnego,
+e)
+kontroli budżetowej,
+f)
+budżetu stałego i elastycznego.
+Relacje między planowaniem strategicznym, taktycznym, operacyjnym a budżetowaniem.
+Funkcje budżetowania.
+Etapy procesu budżetowania.
+Elementy budżetu wiodącego.
+Powiązania w budżecie wiodącym.
+Zakres i forma kontroli budżetowej. Sprawozdanie z wykonania budżetu.
+Wskazanie wad tradycyjnych budżetów.
+Scharakteryzowanie budżetu przy wykorzystaniu rachunku kosztów działań
+Sporządzenie budżetu tradycyjnego i budżetu przy wykorzystaniu rachunku kosztów działań
+(ABB).
+Sporządzanie raportów wspomagających podejmowanie decyzji zarządczych, w tym raportów
+skoncentrowanych wokół planowania i budżetowania.
+Zdefiniowanie:
+a) księgowej stopy zwrotu,
+b) długości okresu zwrotu,
+c) wewnętrznej stopy zwrotu,
+d) zmodyfikowanej wewnętrznej stopy zwrotu,
+e) rodzajów inwestycji.
+
+38
+
+Zakres wymaganej wiedzy
+
+Poziom zaawansowania
+
+8.2.5. Planowanie i budżetowanie oraz ocena
+wykonania budżetów:
+a) planowanie i kontrola w zarządzaniu;
+znaczenie wewnętrznych sprawozdań
+informujących o wykonaniu zamierzeń i
+odchyleniach pomiędzy wielkościami
+planowanymi a rzeczywistymi,
+b) budżet główny (wiodący), jego elementy i
+sposób przygotowania, budżet operacyjny
+i budżet finansowy; budżety elastyczne,
+c) sprawozdania z wykonania budżetów,
+d) budżetowanie z wykorzystaniem
+rachunku kosztów działań.
+
+zaawansowany
+
+8.2.6. Rachunek efektywności decyzji
+długookresowych:
+a) rodzaje inwestycji,
+b) budżetowanie kapitałowe,
+c) metody oceny efektywności decyzji
+inwestycyjnych,
+
+średniozaawansowany
+
+B.
+C.
+A.
+
+B.
+C.
+D.
+A.
+
+Oczekiwane efekty kształcenia
+Zastosowanie metod oceny efektywności decyzji inwestycyjnych.
+Wskazanie ryzyka przy podejmowaniu decyzji inwestycyjnych.
+Zdefiniowanie:
+a) zrównoważonej karty osiągnięć/wyników (Balanced Scorecard - BSC),
+b) perspektyw,
+c) perspektywy finansowej, perspektywy wewnętrznej, perspektywy klienta, perspektywy
+uczenia się i wzrostu,
+d) miar wynikowych i prowadzących,
+e) miar diagnostycznych, strategicznych,
+f) mapy strategii,
+g) inicjatyw strategicznych,
+h) podwójnego sprzężenia zwrotnego.
+Określenie roli BSC we wdrażaniu strategii i zarządzaniu strategią.
+Określenie cyklu zarządzania strategią przy wykorzystaniu BSC.
+Wdrażanie BSC.
+Zdefiniowanie:
+a) lean accounting,
+b) method lean accounting,
+
+39
+
+Zakres wymaganej wiedzy
+ryzyko związane z podejmowaniem
+decyzji długookresowych.
+8.2.7. Nowoczesne systemy pomiaru i oceny
+dokonań w przedsiębiorstwie, stosowanie systemów
+zarządzania wykorzystujących niefinansowe
+mierniki osiągnięć, zrównoważona karta osiągnięć
+(Balanced Scorecard).
+
+Poziom zaawansowania
+
+8.2.8. Lean accounting (szczupła rachunkowość w
+zarzadzaniu)
+
+średniozaawansowany
+
+d)
+
+średniozaawansowany
+
+9. SPRAWOZDANIA FINANSOWE I ICH ANALIZA
+Oczekiwane efekty kształcenia
+
+Zakres wymaganej wiedzy
+
+9.1. Ogólne zasady sporządzania sprawozdań
+9.1.1. Funkcje sprawozdań finansowych.
+A. Identyfikowanie funkcji sprawozdań finansowych.
+9.1.2. Normy (zasady) sprawozdawczości finansowej wg ustawy o
+B. Określenie rodzaju sprawozdań, ich przeznaczenia i wykorzystania dla
+rachunkowości i MSR.
+potrzeb zewnętrznych i zarządzania jednostką.
+C. Stosowanie wymogów dotyczących sprawozdawczości finansowej
+9.1.3. Proces sporządzania sprawozdań finansowych.
+9.1.4 Terminy i tryb sporządzania i zatwierdzania rocznych sprawozdań
+wynikających z ustawy o rachunkowości i MSR.
+finansowych (jednostkowych, łącznych, skonsolidowanych).
+D. Identyfikowanie poszczególnych etapów sporządzania sprawozdań
+9.1.5. Odpowiedzialność w zakresie sprawozdawczości finansowej.
+finansowych.
+E. Postępowanie w związku ze zdarzeniami po dacie sprawozdania finansowego
+oraz błędami z lat ubiegłych mającymi istotny wpływ na treść sprawozdania.
+F. Identyfikowanie osób ponoszących odpowiedzialność za sprawozdawczość
+finansową oraz sankcji za niewłaściwe wypełnianie obowiązków w zakresie
+sprawozdawczości finansowej.
+9.2. Roczne i śródroczne jednostkowe sprawozdanie finansowe banków, zakładów ubezpieczeń i innych instytucji finansowych oraz pozostałych jednostek
+9.2.1. Części składowe sprawozdań finansowych.
+A. Sporządzanie wszystkich elementów rocznych i śródrocznych sprawozdań
+9.2.2. Ciągłość bilansowa, układ bilansu/sprawozdania z sytuacji finansowej i
+finansowych wg ustawy o rachunkowości i MSR:
+treść ekonomiczna poszczególnych jego części.
+a. banków,
+9.2.3. Okresy objęte rachunkiem zysków i strat/sprawozdaniem z całkowitych
+b. zakładów ubezpieczeń i innych instytucji finansowych,
+dochodów, jego układ i treść ekonomiczna poszczególnych części i pozycji.
+c. pozostałych jednostek.
+9.2.4. Informacje dodatkowe obejmujące wprowadzenie do sprawozdania
+B. Określanie powiązań danych w poszczególnych pozycjach bilansu/
+finansowego oraz dodatkowe informacje i objaśnienia.
+sprawozdania z sytuacji finansowej oraz rachunku zysków i strat/
+9.2.5. Rachunek przepływów pieniężnych- jednostki zobowiązane do jego
+sprawozdania z całkowitych dochodów z danymi księgi głównej i ksiąg
+sporządzania, rodzaje przepływów, treść ekonomiczna poszczególnych
+pomocniczych.
+wielkości i pozycji.
+C. Stosowanie zasady wykazywania w bilansie/sprawozdaniu z sytuacji
+9.2.6. Zestawienie zmian w kapitale (funduszu) własnym-treść zestawienia,
+finansowej oraz rachunku zysków i strat/ sprawozdaniu z całkowitych
+jednostki zobowiązane do jego sporządzenia, treści ekonomiczne
+dochodów danych w wartości netto.
+poszczególnych pozycji zestawienia.
+D. Wypełnianie wymogów w zakresie kompletności i zasadności ujawnień w
+9.2.7. Sprawozdanie z działalności jednostki, w tym emitentów papierów
+sprawozdaniach finansowych.
+wartościowych dopuszczonych do publicznego obrotu lub ubiegających się o
+E. Sporządzanie łącznych sprawozdań finansowych jednostki, w skład której
+ich dopuszczenie- cele sprawozdania, zakres informacji ujawnianych w
+wchodzą wewnętrzne jednostki sporządzające samodzielnie sprawozdania
+sprawozdaniu, jednostki zobowiązane do jego sporządzania.
+finansowe, w tym:
+9.2.8. Sprawozdanie/oświadczenie na temat informacji niefinansowych - cele
+a. przygotowanie rachunku wyłączeń z łącznego sprawozdania
+sprawozdania/oświadczenia, zakres ujawnianych informacji, jednostki
+finansowego jednostki;
+zobowiązane do jego sporządzania.
+b. ujmowanie w łącznym sprawozdaniu finansowym sprawozdań
+finansowych oddziałów (zakładów) znajdujących się poza terytorium RP 9.2.9. Sprawozdanie z płatności na rzecz administracji publicznej- cele
+sprawozdania, zakres informacji ujawnianych w sprawozdaniu, jednostki
+przy zastosowaniu odpowiednich zasad przeliczania danych z walut
+zobowiązane do jego sporządzenia.
+obcych na walutę polską do ujęcia w łącznym sprawozdaniu
+9.2.10. Części składowe sprawozdania finansowego jednostki, w skład której
+finansowym.
+F. Sporządzanie sprawozdań z działalności jednostki, w tym jednostek będących wchodzą wewnętrzne jednostki sporządzające samodzielnie sprawozdania
+
+40
+
+Poziom
+zaawansowania
+zaawansowany
+
+zaawansowany
+
+Oczekiwane efekty kształcenia
+emitentami papierów wartościowych dopuszczonych do publicznego obrotu
+lub ubiegających się o ich dopuszczenie.
+G. Raportowanie niefinansowe.
+H. Sporządzanie sprawozdań z płatności na rzecz administracji publicznej.
+I. Ujmowanie różnic wynikających ze stosowania przepisów ustawy o
+rachunkowości/MSR i przepisów prawa podatkowego.
+9.3. Roczne skonsolidowane sprawozdanie finansowe grupy kapitałowej
+A. Identyfikowanie podmiotu dominującego i pozostałych podmiotów grupy
+kapitałowej dla celów konsolidacji.
+B. Dokonywanie właściwego wyboru metody konsolidacji.
+C. Sporządzanie wszystkich elementów skonsolidowanych sprawozdań
+finansowych wg ustawy o rachunkowości i MSR.
+D. Ujmowanie zmiany udziału w jednostkach podporządkowanych na skutek
+nabycia/sprzedaży udziałów/akcji lub emisji udziałów/akcji.
+E. Określanie momentu nabycia/utraty kontroli nad jednostką zależną.
+F. Ujmowanie w skonsolidowanym sprawozdaniu finansowym zagranicznych
+jednostek podporządkowanych.
+G. Rozliczanie połączenia według danych wstępnych (rozliczenie
+prowizoryczne).
+H. Rozliczanie transakcji nabycia przebiegającej etapami.
+I. Rozliczanie przejęcia bez przekazanej zapłaty.
+J. Rozliczanie przejęć odwrotnych.
+K. Identyfikowanie wartości niematerialnych, w tym ponowne oszacowywanie
+umów wcześniej zawartych jednostki przejmowanej.
+L. Stosowanie metod konsolidacji.
+M. Ustalanie wartości firmy lub ujemnej wartości firmy/zysku z okazyjnego
+nabycia.
+N. Przeprowadzanie testu na utratę wartości firmy.
+O. Sporządzanie dokumentacji konsolidacyjnej.
+P. Identyfikowanie specyficznych problemów konsolidacji (waluta
+funkcjonalna, różnice kursowe).
+
+Zakres wymaganej wiedzy
+
+Poziom
+zaawansowania
+
+finansowe.
+9.2.11. Wymagania prawa podatkowego odnoszące się do jednostkowych
+rocznych sprawozdań finansowych.
+
+zaawansowany
+9.3.1. Podmioty zobowiązane do sporządzania rocznych skonsolidowanych
+sprawozdań finansowych.
+9.3.2. Elementy rocznych skonsolidowanych sprawozdań finansowych.
+9.3.3. Warunki zwolnienia od sporządzania sprawozdania skonsolidowanego.
+9.3.4. Metody konsolidacji.
+9.3.5. Metoda pełna, w tym obowiązki członków grupy kapitałowej w
+zakresie terminów sporządzania jednostkowych rocznych sprawozdań
+finansowych oraz stosowania w nich jednakowych zasad wyceny aktywów i
+pasywów; eliminacja obrotów i niezrealizowanych wyników
+wewnątrzgrupowych; ujmowanie dywidend; ustalanie, rozliczanie i
+ewidencjonowanie wartości firmy i ujemnej wartości firmy/zysku z
+okazyjnego nabycia; kapitał z aktualizacji wyceny; udziały
+mniejszościowe/udziały niekontrolujące.
+9.3.6. Metoda proporcjonalna, w tym zakres stosowania; zasady i tytuły
+wyłączeń; wartość firmy, ujemna wartość firmy, rozliczenie wartości firmy.
+9.3.7. Metoda praw własności, w tym zakres stosowania; wycena udziałów na
+dzień rozpoczęcia wywierania znaczącego wpływu; wycena udziałów na
+koniec roku obrotowego i w następnych okresach sprawozdawczych; zasady
+ustalania i rozliczania wartości firmy i ujemnej wartości firmy/zysku z
+okazyjnego nabycia; wyłączenia.
+9.3.8. Konsolidacja grup mieszanych.
+9.3.9. Test na utratę wartości firmy.
+9.3.10. Dokumentacja konsolidacyjna.
+9.3.11. Specyficzne problemy konsolidacji, w tym waluta funkcjonalna i
+prezentacji; ustalanie różnic kursowych z tytułu konsolidacji; różne systemy
+sprawozdawcze.
+
+9.4. Obowiązki informacyjne spółek, których akcje znajdują się w publicznym obrocie oraz innych emitentów papierów wartościowych
+A. Identyfikowanie obowiązków informacyjnych spółek notowanych na
+9.4.1. Obowiązki informacyjne spółek notowanych na głównym rynku GPW.
+głównym rynku GPW, w tym w zakresie sporządzania informacji poufnych,
+9.4.2. Obowiązki informacyjne spółek notowanych na rynku NewConnect.
+raportów bieżących, raportów kwartalnych, półrocznych i rocznych.
+9.4.3. Obowiązki informacyjne inwestorów posiadających znaczące pakiety
+B. Identyfikowanie obowiązków informacyjnych spółek notowanych na rynku
+akcji oraz władz spółek.
+
+41
+
+zaawansowany
+
+Oczekiwane efekty kształcenia
+
+Zakres wymaganej wiedzy
+
+New Connect, w tym w zakresie sporządzania raportów bieżących, raportów
+kwartalnych i rocznych.
+C. Identyfikowanie obowiązków informacyjnych ciążących na inwestorach
+posiadających znaczące pakiety akcji oraz władz spółek.
+D. Identyfikowanie obowiązków informacyjnych innych emitentów papierów
+wartościowych.
+9.5. Analiza finansowa
+A. Identyfikowanie pojęcia, przedmiotu, metod i celów analizy.
+B. Korzystanie z nowoczesnych narzędzi analizy finansowej.
+C. Przygotowanie sprawozdań finansowych do dokonania analizy, w tym
+grupowanie pozycji; doprowadzenie do porównywalności sprawozdań
+dotyczących różnych okresów i sporządzonych według odmiennych zasad.
+D. Identyfikowanie i ocena przyczyn zmian w stanie finansowym jednostki.
+E. Identyfikowanie i ocena symptomów zagrożenia jednostki upadłością.
+F. Dokonywanie, w tym przy pomocy metod statystycznych, obliczeń służących
+do analizy finansowej banków, zakładów ubezpieczeń i innych instytucji
+finansowych oraz pozostałych jednostek (w tym spółek, których akcje
+znajdują się w publicznym obrocie).
+G. Dokonywanie oceny wiarygodności prognoz sporządzanych przez jednostkę
+na podstawie danych historycznych i bieżących.
+H. Identyfikowanie przyczyn zmian w stanie finansowym jednostki.
+I. Dokonywanie oceny wpływu zdarzeń zewnętrznych na stan majątkowy i
+finansowy jednostki.
+J. Identyfikowanie zależności przyczynowo-skutkowych pomiędzy
+działalnością środowiskową i społeczną a stanem i wynikami finansowymi
+przedsiębiorstwa.
+K. Komentowanie i opiniowanie (interpretacja) sytuacji finansowej i majątkowej
+jednostki.
+
+9.4.4. Obowiązki informacyjne innych emitentów papierów wartościowych.
+
+9.6 Raportowanie niefinansowe
+A. Umiejętność wskazania podstawowych różnic pomiędzy raportowaniem
+finansowym, niefinansowym oraz zintegrowanym.
+B. Interpretacja sprawozdań zawierających dane niefinansowe np. sprawozdań
+na temat zrównoważonego rozwoju i sprawozdań zintegrowanych.
+
+Poziom
+zaawansowania
+
+zaawansowany
+9.5.1. Pojęcie, przedmiot, metody i cele analizy finansowej.
+9.5.2. Źródła informacji w analizie finansowej.
+9.5.3. Przygotowanie sprawozdań finansowych do analizy.
+9.5.4. Analiza przychodów.
+9.5.5. Analiza kosztów.
+9.5.6. Analiza wyniku finansowego i rentowności.
+9.5.7. Analiza sytuacji majątkowej i finansowej oraz pokrycia finansowego
+majątku
+9.5.8. Analiza gospodarowania kapitałem obrotowym.
+9.5.9. Analiza płynności i siły finansowej jednostki.
+9.5.10. Analiza progu rentowności, wspomagania operacyjnego i
+finansowego.
+9.5.11. Analiza symptomów zagrożenia jednostki upadłością.
+9.5.12. Analiza tworzenia wartości w jednostce.
+9.5.13. Analiza pozycji jednostki na rynku kapitałowym.
+9.5.14. Metodyka pomiaru rozwoju zrównoważonego przez integrację kwestii
+finansowych , społecznych i środowiskowych
+9.5.15. Mierniki i wskaźniki rozwoju zrównoważonego (ekonomicznego,
+środowiskowego, społecznego)
+9.5.16. Elementy przyczynowo-skutkowego systemu mierników i
+wskaźników rozwoju zrównoważonego przedsiębiorstwa (zasoby i
+uwarunkowania, procesy, zrównoważone rezultaty, reakcje interesariuszy,
+wyniki finansowe)
+9.5.17. Zintegrowane narzędzia pomiaru rozwoju zrównoważonego:
+zrównoważony model Du Ponta, zrównoważona karta wyników, London
+Benchmarking Group Model (LBG Model)
+średniozaawansowany
+9.6.1 Geneza i terminy związane z raportowaniem niefinansowym.
+9.6.2. Wytyczne GRI – główne założenia.
+9.6.3. GRI a inne systemy raportowania niefinansowego.
+
+42
+
+10. REWIZJA FINANSOWA ORAZ ETYKA
+Oczekiwane efekty kształcenia
+
+Zakres wymaganej wiedzy
+
+10.1.Wymogi prawne dotyczące badania sprawozdań finansowych oraz biegłych rewidentów i firm audytorskich
+10.1.1. Obowiązek badania i ogłaszania sprawozdań finansowych.
+A. Interpretacja przepisów prawa i regulacji mających zastosowanie do
+10.1.2. Biegły rewident w Polsce, zasady prawne jego działania i
+środowiska w jakim działają biegli rewidenci w Polsce.
+odpowiedzialności.
+B. Stosowanie zasad prawnych i etycznych obowiązujących biegłych
+rewidentów.
+10.1.3. Firma audytorska w Polsce, zasady prawne jej działania i
+odpowiedzialności; szczególne obowiązki firm audytorskich wykonujących
+C. Wykonywanie obowiązków i korzystanie z uprawnień biegłego rewidenta i
+czynności rewizji finansowej w jednostce zainteresowania publicznego.
+firmy audytorskiej.
+10.1.4. Zasady etyki zawodowej biegłych rewidentów.
+D. Projektowanie i stosowanie zasad wewnętrznej kontroli jakości w firmie
+10.1.5. Przedmiot, struktura i zakres stosowania krajowych standardów
+audytorskiej.
+rewizji finansowej.
+E. Wykonywanie obowiązków i uprawnień:
+− poszczególnych organów samorządu zawodowego biegłych rewidentów, 10.1.6. Zasady wewnętrznej kontroli jakości firm audytorskiej.
+10.1.7. Zasady obligatoryjnego doskonalenia zawodowego dla biegłych
+− organu nadzoru publicznego nad samorządem biegłych rewidentów, nad
+rewidentów.
+biegłymi rewidentami i nad firmami audytorskimi.
+10.1.8. Samorząd zawodowy biegłych rewidentów.
+10.1.9. Zasady postępowania dyscyplinarnego wobec biegłych rewidentów.
+10.1.10. Nadzór publiczny nad wykonywaniem zawodu biegłego rewidenta,
+nad działalnością firm audytorskich oraz nad działalnością Polskiej Izby
+Biegłych Rewidentów.
+10.2.Czynności rewizji finansowej badania i przeglądów sprawozdań finansowych (usługi atestacyjne) oraz zasady i sposoby ich wykonywania według
+krajowych i międzynarodowych standardów rewizji finansowej
+10.2.1. Cel wykonywania usług atestacyjnych:
+A. Opis celów i etapów badania sprawozdań finansowych oraz przeglądów
+sprawozdań finansowych.
+− badania sprawozdań finansowych,
+B. Stosowanie krajowych standardów rewizji finansowej oraz wydanych przez
+− przeglądów sprawozdań finansowych.
+IAASB IFAC Międzynarodowych Standardów Badania (MSB) i
+10.2.2. Sposób wykonywania poszczególnych usług atestacyjnych, o których
+Międzynarodowych Standardów Przeglądu (MSP) w powiązaniu z
+mowa w p. 12.2.1., na rzecz jednostek prowadzących działalność w różnych
+Międzynarodowymi założeniami koncepcyjnymi usług atestacyjnych.
+sektorach gospodarki:
+C. W kontekście badania sprawozdań finansowych, w szczególności:
+− planowanie usług,
+a. Rozpoznanie i ocena ryzyka istotnych błędów i zniekształceń w
+− dowody w usługach badania i przeglądów sprawozdań finansowych.
+sprawozdaniach finansowych i rozważenie ich wpływu na strategię
+10.2.3. Szczególne problemy badania sprawozdań finansowych, w tym:
+badania.
+− badanie przez biegłego rewidenta po raz pierwszy sprawozdania
+b. Ocena struktury nadzoru korporacyjnego i procesów oceny ryzyka, które
+finansowego jednostki,
+mają wpływ na sprawozdanie finansowe jednostki, w ramach ogólnej
+− udział w inwentaryzacji znaczących składników aktywów,
+strategii badania.
+− badanie zobowiązań warunkowych i roszczeń,
+c. Analiza branży, czynników regulacyjnych i innych czynników
+− badanie danych szacunkowych,
+zewnętrznych (m.in. rynek, konkurencja, technologia produktu,
+− badanie danych porównawczych,
+wymagania środowiskowe i inne) pod kątem ryzyka badania.
+− badanie zdarzeń, jakie nastąpiły po dniu bilansowym,
+d. Ocena procedur zastosowanych wobec ryzyka istotnego zniekształcenia
+− badanie zdolności jednostki do kontynuacji działalności,
+sprawozdań finansowych w kwestiach podatkowych i wpływu tych
+− badanie sprawozdania z działalności jednostki,
+procedur na ogólna strategie badania.
+
+43
+
+Poziom
+zaawansowania
+zaawansowany
+
+zaawansowany
+
+Oczekiwane efekty kształcenia
+e. Ocena środowiska IT w celu zidentyfikowania mechanizmów
+kontrolnych związanych ze sprawozdaniami finansowymi w celu
+ustalenia ich wpływu na ogólna strategię badania.
+f. Ocena zidentyfikowanych lub podejrzewanych przypadków
+niezgodności z przepisami prawa i regulacjami w celu ustalenia ich
+wpływu na ogólną strategie badania i opinię z badania.
+g. Ocena różnych dostępnych źródeł finansowa i instrumentów
+finansowych wykorzystywanych przez jednostkę w celu ustalenia ich
+wpływu na ogólną strategie badania i opinię z badania.
+h. Ocena przepływów pieniężnych, budżetów i prognoz jednostki, jak
+również wymagań wobec kapitału obrotowego w celu ustalenia ich
+wpływu na ogólną strategie badania i opinię z badania.
+i. Ocena odpowiedzi na ryzyko istotnego zniekształcenia.
+j. Stosowanie metod ilościowych używanych przy zlecaniach badania.
+k. Ocena, czy jednostka sporządziła we wszystkich istotnych aspektach,
+sprawozdanie finansowe zgodnie z odpowiednimi zasadami
+rachunkowości oraz innymi mającymi zastosowanie wymogami
+regulacyjnymi.
+l. Ocena prawidłowości ujęcia, wyceny, prezentacji i ujawniania transakcji
+i zdarzeń w sprawozdaniu finansowym zgodnie z odpowiednimi
+zasadami rachunkowości oraz innymi mającymi zastosowanie
+wymogami regulacyjnymi.
+m. Ocenia zasadności dokonanych przez kierownictwo jednostki osądów
+księgowych i wartości szacunkowych, w tym szacunków wartości
+godziwej.
+n. Ocena rzetelności prezentacji sprawozdania finansowego w odniesieniu
+do charakteru działalności gospodarczej, otoczenia oraz zdolności
+jednostki do kontynuacji działalności.
+o. Ocena czy badanie zostało przeprowadzone i udokumentowane zgodnie
+z odpowiednimi standardami badania oraz innymi mającymi
+zastosowanie przepisami prawa i regulacjami.
+p. Sformułowanie odpowiedniej opinii z badania i sporządzenie
+sprawozdania z badania.
+
+Zakres wymaganej wiedzy
+
+Poziom
+zaawansowania
+
+− badanie sprawozdań finansowych małych jednostek,
+− badanie transakcji z jednostkami powiązanymi,
+− nadużycia, błędy, naruszenia prawa.
+10.2.4. Badanie skonsolidowanych sprawozdań finansowych grup
+kapitałowych.
+10.2.5. Programy badania poszczególnych pozycji sprawozdania finansowego.
+10.2.6. Wykorzystanie podczas badania wyników pracy innych biegłych
+rewidentów, ustaleń audytu wewnętrznego, kontroli zewnętrznej oraz
+rzeczoznawców.
+10.2.7. Rezultaty badania i przeglądów sprawozdań finansowych.
+10.2.8. Komunikacja z komitetem audytu działającym w jednostkach
+zainteresowania publicznego.
+10.2.9. Zastosowanie technologii informacyjnych i systemów komputerowych
+do wykonywania i dokumentowania czynności rewizyjnych.
+10.2.10. Dokumentacja rewizyjna i jej archiwizacja.
+
+10.3. Zasady i sposoby wykonywania innych usług atestacyjnych (w tym poświadczających) oraz usług pokrewnych
+A. Interpretacja kluczowych elementów innych niż badania i przeglądy zleceń
+10.3.1. Warunki i kryteria zakwalifikowania usługi do innych usług
+atestacji oraz odpowiednich standardów mających zastosowanie przy takich
+atestacyjnych niż badania i przeglądy sprawozdań finansowych.
+zleceniach.
+10.3.2. Sposób wykonywania przewidzianych przepisami prawa innych usług
+B. Stosowanie krajowych standardów rewizji finansowej oraz wydanych przez
+atestacyjnych niż badania i przeglądy sprawozdań finansowych.
+
+44
+
+zaawansowany
+
+Oczekiwane efekty kształcenia
+
+C.
+
+IAASB IFAC Międzynarodowych Standardów Usług Atestacyjnych (MSUA)
+w powiązaniu z Międzynarodowymi założeniami koncepcyjnymi usług
+atestacyjnych.
+Stosowanie wydanych przez IAASB IFAC Międzynarodowych Standardów
+Usług Pokrewnych (MSUPo).
+
+10.4. Etyka oraz wartości i postawa zawodowa
+A. Wyjaśnianie istoty etyki.
+B. Wyjaśnienie roli etyki dla zawodu oraz w kontekście koncepcji
+odpowiedzialności społecznej.
+C. Wyjaśnienie znaczenia etyki dla biznesu i prawidłowego ładu
+organizacyjnego
+D. Dokonywanie analizy wzajemnego powiazania etyki i prawa, w tym
+wzajemnych powiązań między przepisami prawa, regulacjami i interesem
+publicznym.
+E. Wyjaśnianie korzyści i negatywnych aspektów podejścia do etyki opartego na
+zasadach i przepisach.
+F. Identyfikacja problemów etycznych i ustalenie, kiedy zasady etyczne mają
+zastosowanie.
+G. Analiza i ocena racjonalnych alternatywnych przebiegów zdarzeń i ustalenie
+ich konsekwencji etycznych.
+H. Analiza skutków nieetycznego zachowania dla danej osoby, zawodu i ogółu
+społeczeństwa.
+I. Stosowanie fundamentalnych etycznych zasad uczciwości, obiektywizmu,
+zawodowych kompetencji i należytej staranności, poufności oraz etycznego
+zachowania wobec dylematów etycznych i znalezienie odpowiedniego
+podejścia.
+J. Stosowanie właściwych wymagań etycznych w odniesieniu do zachowania
+etycznego zgodnie ze standardami badania i innymi standardami dotyczącymi
+usług biegłego rewidenta oraz standardami rachunkowości.
+K. Ocena i stosowna reakcja na zagrożenia dla obiektywizmu i niezależności,
+jakie mogą wystąpić podczas badania.
+
+Zakres wymaganej wiedzy
+
+Poziom
+zaawansowania
+
+10.3.3. Sprawozdanie niezależnego biegłego rewidenta z wykonania innej
+usługi atestacyjnej niż badanie i przegląd sprawozdania finansowego.
+10.3.4. Warunki i kryteria uznawania usług pokrewnych:
+− uzgodnionych procedur dotyczących informacji finansowych,
+− kompilacji,
+za standaryzowane.
+zaawansowany
+10.4.1. Kodeks etyki IFAC
+10.4.2. Wymogi dotyczące niezależności biegłego rewidenta
+
+45

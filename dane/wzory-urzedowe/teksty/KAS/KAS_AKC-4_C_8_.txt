@@ -1,0 +1,533 @@
+1. Identyfikator podatkowy NIP/numer PESEL(niepotrzebne skreślić) podatnika
+AKC−4/C
+PODATEK AKCYZOWY OD PIWA
+za
+2. Miesiąc
+3. Rok
+Załącznik do deklaracji AKC-4 lub AKC-4zo.
+A. DANE IDENTYFIKACYJNE PODATNIKA
+1)
+dotyczy podatników niebędących osobami fizycznymi
+2)
+dotyczy podatników będących osobami fizycznymi
+4. Rodzaj podatnika (zaznaczyć właściwy kwadrat):
+❑ 1. podatnik niebędący osobą fizyczną
+❑ 2. osoba fizyczna
+5. Nazwa pełna1) / Nazwisko, pierwsze imię2)
+B. DANE O SKŁADZIE PODATKOWYM I O ZAREJESTROWANYM ODBIORCY
+B.1. NUMER AKCYZOWY I ADRES SKŁADU PODATKOWEGO
+Numer akcyzowy składu
+(poz. 6 wypełnia podatnik prowadzący skład)
+6.
+Numer akcyzowy składu
+(poz. 7 wypełnia podatnik będący właścicielem wyrobów akcyzowych,
+korzystający z cudzego składu)
+7.
+8. Adres składu
+B.2. NUMER AKCYZOWY ZAREJESTROWANEGO ODBIORCY
+9. Numer akcyzowy zarejestrowanego odbiorcy (wypełnić w przypadku, gdy niniejszy formularz stanowi załącznik do formularza głównego AKC-4zo)
+C. OBLICZENIE WYSOKOŚCI PODATKU AKCYZOWEGO
+Razem obliczony podatek
+Suma kwot z poz. 276 formularzy AKC-4/C.
+10.
+Zwolnienia
+11.
+zł
+zł
+zł
+Obniżenia
+12.
+Razem zwolnienia i obniżenia
+Suma kwot z poz. 11 i 12 nie może przekroczyć kwoty z poz. 10.
+13.
+zł
+zł
+Ogółem podatek
+Od kwoty z poz. 10 należy odjąć kwotę z poz. 13.
+zł
+14.
+zł
+D. ROZLICZENIE PODATKU AKCYZOWEGO
+Przedpłata podatku akcyzowego
+Suma kwot z poz. 22 i 23 deklaracji AKC-PA (C) złożonej za miesiąc, którego niniejsza deklaracja
+dotyczy.
+Podatek należny
+Od kwoty z poz. 14 należy odjąć kwotę z poz. 15; jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+Nadwyżka przedpłaty
+Od kwoty z poz. 15 należy odjąć kwotę z poz. 14; jeżeli różnica jest liczbą ujemną, należy wpisać 0.
+zł
+15.
+zł
+16.
+zł
+17.
+zł
+AKC-4/C(8)
+1/4
+E. INFORMACJA O WPŁATACH DZIENNYCH
+18.
+Podatek akcyzowy
+z dnia powstania
+obowiązku
+podatkowego
+(pomniejszony
+o przysługujące
+zwolnienia i obniżenia)
+c
+19.
+23.
+24.
+28.
+29.
+33.
+34.
+38.
+39.
+43.
+44.
+48.
+49.
+53.
+54.
+58.
+59.
+63.
+64.
+68.
+69.
+73.
+74.
+78.
+79.
+83.
+84.
+88.
+89.
+93.
+94.
+98.
+99.
+103.
+104.
+108.
+109.
+113.
+114.
+118.
+119.
+123.
+124.
+128.
+129.
+133.
+134.
+Data powstania
+obowiązku
+podatkowego
+Lp.
+a
+b
+Data dokonania wpłaty
+dziennej
+Nadwyżka wpłat
+z poprzedniej deklaracji
+zaliczona na poczet
+wpłat dziennych
+d
+e
+20.
+21.
+25.
+26.
+30.
+31.
+35.
+36.
+40.
+41.
+45.
+46.
+50.
+51.
+55.
+56.
+60.
+61.
+65.
+66.
+70.
+71.
+75.
+76.
+80.
+81.
+85.
+86.
+90.
+91.
+95.
+96.
+100.
+101.
+105.
+106.
+110.
+111.
+115.
+116.
+120.
+121.
+125.
+126.
+130.
+131.
+135.
+136.
+zł
+zł
+32.
+zł
+zł
+zł
+37.
+zł
+zł
+zł
+42.
+zł
+zł
+zł
+47.
+zł
+zł
+zł
+52.
+zł
+zł
+zł
+57.
+zł
+zł
+zł
+62.
+zł
+zł
+zł
+67.
+zł
+zł
+zł
+72.
+zł
+zł
+zł
+77.
+zł
+zł
+82.
+zł
+zł
+zł
+zł
+87.
+zł
+zł
+zł
+92.
+zł
+zł
+zł
+97.
+zł
+zł
+zł
+102.
+zł
+zł
+zł
+107.
+zł
+zł
+zł
+112.
+zł
+zł
+zł
+117.
+zł
+zł
+zł
+122.
+zł
+zł
+zł
+127.
+zł
+zł
+2/4
+zł
+27.
+zł
+zł
+AKC-4/C(8)
+f
+22.
+zł
+zł
+zł
+Dokonana wpłata dzienna
+zł
+132.
+zł
+zł
+137.
+zł
+zł
+138.
+139.
+143.
+144.
+148.
+149.
+153.
+154.
+158.
+159.
+163.
+164.
+168.
+169.
+140.
+141.
+145.
+146.
+150.
+151.
+155.
+156.
+160.
+161.
+165.
+166.
+170.
+171.
+Razem kwota nadwyżki
+wpłat z poprzedniej
+deklaracji zaliczona na
+poczet wpłat dziennych
+(suma kwot z kolumny e)
+174.
+zł
+zł
+zł
+zł
+157.
+zł
+zł
+zł
+162.
+zł
+zł
+zł
+167.
+zł
+zł
+zł
+zł
+152.
+zł
+zł
+173.
+zł
+147.
+zł
+zł
+Razem kwota należnych
+wpłat dziennych (suma kwot
+z kolumny c)
+142.
+zł
+172.
+zł
+zł
+zł
+Razem kwota
+dokonanych wpłat
+dziennych (suma
+kwot z kolumny f)
+175.
+zł
+Objaśnienia
+Dla każdego składu podatkowego formularz AKC-4/C należy wypełnić oddzielnie, dodając w systemie kolejne formularze (część E należy wypełnić
+tylko w formularzu dodanym jako pierwszy – dla piwa wykazanego we wszystkich składach łącznie).
+Dla każdego miejsca odbioru wyrobów akcyzowych przez zarejestrowanego odbiorcę formularz AKC-4/C należy wypełnić oddzielnie, dodając w
+systemie kolejne formularze (część E należy wypełnić tylko w formularzu dodanym jako pierwszy – dla piwa wykazanego we wszystkich miejscach
+odbioru łącznie).
+Części B i E formularza nie wypełnia podatnik, który jest zobowiązany do dokonania przedpłaty podatku akcyzowego zgodnie z art. 22 ust. 1 ustawy
+z dnia 6 grudnia 2008 r. o podatku akcyzowym (Dz. U. z 2020 r. poz. 722, z późn. zm.).
+AKC-4/C(8)
+3/4
+F. OBLICZENIE WYSOKOŚCI PODATKU AKCYZOWEGO OD POSZCZEGÓLNYCH WYROBÓW
+Lp.
+Nazwa grupy wyrobów, dla których
+ustalono odrębne stawki podatku3)
+a
+Ośmiocyfrowy kod CN
+b
+Ilość wyrobów w hektolitrach x stopień
+Plato (% m/m ekstraktu brzeczki
+podstawowej)4)
+c
+Stawka podatku
+d
+e
+f
+176.
+177.
+178.
+179.
+180.
+182.
+183.
+184.
+185.
+186.
+188.
+189.
+194.
+195.
+200.
+201.
+206.
+207.
+190.
+196.
+202.
+208.
+191.
+197.
+203.
+209.
+216.
+218.
+219.
+220.
+221.
+222.
+224.
+225.
+226.
+227.
+228.
+236.
+237.
+242.
+243.
+248.
+249.
+254.
+255.
+238.
+244.
+250.
+256.
+239.
+245.
+251.
+257.
+187.
+❑ tak / ❑ nie
+zł
+193.
+❑ tak / ❑ nie
+zł
+199.
+❑ tak / ❑ nie
+zł
+205.
+❑ tak / ❑ nie
+zł
+211.
+❑ tak / ❑ nie
+zł
+217.
+❑ tak / ❑ nie
+zł
+223.
+❑ tak / ❑ nie
+zł
+229.
+❑ tak / ❑ nie
+zł
+235.
+❑ tak / ❑ nie
+zł
+241.
+❑ tak / ❑ nie
+zł
+247.
+❑ tak / ❑ nie
+zł
+253.
+❑ tak / ❑ nie
+zł
+259.
+❑ tak / ❑ nie
+zł
+265.
+❑ tak / ❑ nie
+zł
+271.
+❑ tak / ❑ nie
+210.
+215.
+233.
+zł
+204.
+214.
+232.
+zł
+❑ tak / ❑ nie
+198.
+213.
+231.
+g
+181.
+192.
+212.
+230.
+Zwolnienie od podatku
+akcyzowego
+(zaznaczyć właściwy kwadrat)
+Podatek akcyzowy
+234.
+240.
+246.
+252.
+258.
+260.
+261.
+262.
+263.
+264.
+266.
+267.
+268.
+269.
+270.
+Sprzedaż na eksport
+272.
+273.
+274.
+Razem
+275.
+zł
+276.
+zł
+3)
+W przypadku wykazywania ubytków wyrobów akcyzowych (przekraczających normy dopuszczalnych ubytków) lub całkowitego zniszczenia wyrobów, w kolumnie „b”, obok nazwy grupy wyrobów należy wpisać odpowiednio: „ubytki” albo „całkowite
+zniszczenie”.
+4)
+Z dokładnością do dwóch miejsc po przecinku.
+AKC-4/C(8)
+4/4

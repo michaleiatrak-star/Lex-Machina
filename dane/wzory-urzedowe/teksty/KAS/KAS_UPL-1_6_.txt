@@ -1,0 +1,135 @@
+POLA JASNE W YPEŁNIA PODMIOT SKŁADAJĄCY PEŁNOMOCNICTW O. W YPEŁNIĆ NA MASZYNIE, KOMPUTEROW O LUB RĘCZNIE, DUŻYMI, DRUKOW ANYMI
+LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+1. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić) podatnika, płatnika lub inkasenta
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+2. Numer identyfikacyjny podmiotu zagranicznego 1)
+EU616└────┴────┴────┴────┴────┴────┘
+UPL-1
+PEŁNOMOCNICTWO DO PODPISYWANIA DEKLARACJI SKŁADANEJ ZA POMOCĄ
+3. Kolejny nr egz. / ogółem liczba
+egzemplarzy 2)
+ŚRODKÓW KOMUNIKACJI ELEKTRONICZNEJ
+Podstawa prawna:
+Składający:
+Miejsce składania:
+Art. 80a § 2a ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2017 r. poz. 201, z późn. zm.).
+Podatnik, płatnik, inkasent lub podmiot zagraniczny udzielający pełnomocnictwa 3) do podpisywania deklaracji składanej za
+pomocą środków komunikacji elektronicznej.
+Naczelnik urzędu skarbowego właściwy w sprawach ewidencji podatników i płatników albo Naczelnik Drugiego Urzędu
+Skarbowego Warszawa-Śródmieście właściwy w sprawach dotyczących podmiotu zagranicznego, a jeżeli pełnomocnictwo jest
+składane w formie dokumentu elektronicznego Szef Krajowej Administracji Skarbowej.
+A. ORGAN PODATKOWY, DO KTÓREGO JEST ADRESOWANE PEŁNOMOCNICTWO
+4.
+ß Naczelnik urzędu skarbowego właściwy w sprawach ewidencji podatników i płatników 4)
+5.
+ß Naczelnik Drugiego Urzędu Skarbowego Warszawa-Śródmieście 5)
+B. DANE PODATNIKA, PŁATNIKA, INKASENTA LUB PODMIOTU ZAGRANICZNEGO, KTÓRY
+USTANAWIA PEŁNOMOCNIKA
+B.1. DANE IDENTYFIKACYJNE
+* - dotyczy podmiotu niebędącego osobą fizyczną
+** - dotyczy podmiotu będącego osobą fizyczną
+6. Rodzaj podmiotu (zaznaczyć właściwy kwadrat):
+ß
+ß 2. osoba fizyczna
+1. podmiot niebędący osobą fizyczną
+7. Nazwa pełna * / Nazwisko, pierwsze imię **
+B.2. ADRES SIEDZIBY * / AKTUALNY ADRES ZAMIESZKANIA **
+Podmiot zagraniczny podaje obowiązkowo kraj i miejscowość.
+8. Kraj
+11. Gmina
+9. Województwo
+10. Powiat
+12. Ulica
+13. Nr domu
+15. Miejscowość
+16. Kod pocztowy
+B.3. KONTAKT 6)
+18. Telefon
+14. Nr lokalu
+17. Poczta
+19. Faks
+20. E-mail
+C. DANE PEŁNOMOCNIKA UPOWAŻNIONEGO DO PODPISYWANIA DEKLARACJI
+SKŁADANEJ ZA POMOCĄ ŚRODKÓW KOMUNIKACJI ELEKTRONICZNEJ
+C.1. DANE IDENTYFIKACYJNE
+21. Identyfikator podatkowy NIP / numer PESEL (niepotrzebne skreślić)
+22. Nazwisko
+└────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴────┘
+23. Pierwsze imię
+24. Data urodzenia (dzień - miesiąc - rok) 7)
+25. Numer i seria paszportu lub innego dokumentu potwierdzającego tożsamość lub inny numer identyfikacyjny 7)
+26. Kraj wydania dokumentu 7)
+27. Adres elektroniczny 8)
+1) Numer identyfikacyjny podmiotu zagranicznego, o którym mowa w art. 132 ust. 5 ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług (Dz. U. z 2017 r. poz. 1221, z pó źn. zm.).
+2) W ypełnia się w przypadku złożenia więcej niż jednego egzemplarza druku (UPL-1) dla jednego pełnomocnictwa do podpisywania deklaracji składanej za pomocą środków komunikacji
+elektronicznej.
+3) Niniejsze pełnomocnictwo ma zastosowanie odpowiednio do zgłoszeń, o których mowa w art. 10a ust. 1c ustawy z dnia 13 października 1995 r. o zasadach ewidencji i identyfikacji podatników
+i płatników (Dz. U. z 2017 r. poz. 869, z późn. zm.).
+4) Zaznaczyć kwadrat w przypadku, gdy pełnomocnictwo składa podatnik, płatnik lub inkasent.
+5) Zaznaczyć kwadrat w przypadku, gdy pełnomocnictwo składa podmiot zagraniczny.
+6) W ypełnienie części B.3 nie jest obowiązkowe.
+7) W ypełnia się w przypadku nierezydenta, który nie posiada identyfikatora podatkowego. W przypadku innego dokumentu potwierdzającego tożsamość podaje się rodzaj tego dokumentu.
+UPL-1
+(6)
+1/2
+POLA JASNE W YPEŁNIA PODMIOT SKŁADAJĄCY PEŁNOMOCNICTW O. W YPEŁNIĆ NA MASZYNIE, KOMPUTEROW O LUB RĘCZNIE, DUŻYMI, DRUKOW ANYMI
+LITERAMI, CZARNYM LUB NIEBIESKIM KOLOREM.
+C.2. ADRES DO DORĘCZEŃ
+28. Kraj
+29. Województwo
+31. Gmina
+30. Powiat
+32. Ulica
+33. Nr domu
+35. Miejscowość
+36. Kod pocztowy
+34. Nr lokalu
+37. Poczta
+C.3. KONTAKT 9)
+38. Telefon
+39. Faks
+40. E-mail
+D. OKRES OBOWIĄZYWANIA PEŁNOMOCNICTWA
+41. Ważne od (dzień - miesiąc - rok)
+42. Ważne do (dzień - miesiąc - rok) 10)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+E. OŚWIADCZENIE PODATNIKA (PŁATNIKA, INKASENTA LUB PODMIOTU ZAGRANICZNEGO)
+Oświadczam, że osobę wymienioną w części C upoważniam do podpisywania deklaracji składanej za pomocą
+środków komunikacji elektronicznej
+1
+2
+3
+43. Nazwisko
+44. Imię
+45. Stanowisko / Funkcja 11)
+46. Podpis 12)
+47. Nazwisko
+48. Imię
+49. Stanowisko / Funkcja 11)
+50. Podpis 12)
+51. Nazwisko
+52. Imię
+53. Stanowisko / Funkcja 11)
+54. Podpis 12)
+55. Data (dzień - miesiąc - rok)
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+56. Uwierzytelnienie odpisu pełnomocnictwa przez pełnomocnika
+wskazanego w poz. 57
+57. Podpis pełnomocnika będącego adwokatem, radcą prawnym lub
+doradcą podatkowym (uwierzytelniającego udzielone mu pełnomocnictwo)
+58. Data uwierzytelnienia odpisu pełnomocnictwa (dzień - miesiąc - rok) i miejsce jego sporządzenia
+└────┴────┘-└────┴────┘-└────┴────┴────┴────┘
+Zwolniono z opłaty skarbowej na podstawie części IV kolumny 4 pkt 5 załącznika do ustawy z dnia 16 listopada 2006 r.
+o opłacie skarbowej (Dz. U. z 2016 r. poz. 1827, z późn. zm.).
+8) W ypełnia się obowiązkowo w przypadku, gdy pełnomocnikiem jest adwokat, radca prawny lub doradca podatkowy, albo w przypadku, gdy pełnomocnikiem jest osoba, o której mowa
+w art. 138c § 2 ustawy – Ordynacja podatkowa. Przez adres elektroniczny rozumie się adres w systemie teleinformatycznym wykorzystywanym przez organ podatkowy.
+9) W ypełnienie części C.3 nie jest obowiązkowe.
+10) Niewypełnienie poz. 42 oznacza udzielenie pełnomocnictwa bezterminowo.
+11) Poz. 45, 49 i 53 wypełnia się, gdy pełnomocnictwo jest udzielane przez osobę prawną lub jednostkę niemającą osobowości prawnej. W przypadku reprezentacji wieloosobowej (powyżej 3
+osób) pozostałych uprawnionych do reprezentowania i ustanowienia pełnomocnika należy wymienić w dodatkowym formularzu (UPL-1).
+12) W przypadku gdy pełnomocnik będący adwokatem, radcą prawnym lub doradcą podatkowym składa uwierzytelniony przez siebie odpis udzielonego mu pełnomocnictwa, w poz. 46, 50 i 54
+pełnomocnik ten zamieszcza informację o podpisie złożonym przez udzielającego pełnomocnictwa (art. 138a § 4 ustawy – Ordynacja podatkowa).
+UPL-1
+(6)
+2/2

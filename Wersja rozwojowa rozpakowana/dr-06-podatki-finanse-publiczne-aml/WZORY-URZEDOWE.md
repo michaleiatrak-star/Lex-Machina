@@ -2,7 +2,7 @@
 
 <!-- wzory:start -->
 
-## Wzory urzędowe — DR-06 (94 z Dz.U., 0 z urzędów)
+## Wzory urzędowe — DR-06 (94 z Dz.U., 436 z urzędów)
 
 Generowane przez `audyt-systemu-v4/scripts/wzory_urzedowe.py indeksy` z rejestrów `JUR:wzory-urzedowe` (stan 2026-12-19). Przed użyciem wzoru sprawdź aktualność: `isap_lookup` aktu (status, zmiany po t.j.) albo `wzory_urzedowe.py sprawdz --online`; wzór zmieniony lub uchylony = ostrzeżenie w odpowiedzi, nie blokada.
 
@@ -102,5 +102,27 @@ Generowane przez `audyt-systemu-v4/scripts/wzory_urzedowe.py indeksy` z rejestr�
 | w sprawie określenia wzoru zaświadczenia o miejscu zamieszkania lub siedzibie dla celów podatkowych wydawanego przez organy podatkowe | Dz.U. 2017 poz. 1315 | organu | `DU:2017/1315` |
 | w sprawie określenia wzoru oświadczenia o przyjęciu obowiązku kształtowania w spółce wynagrodzeń członków organu zarządzającego | Dz.U. 2016 poz. 1461 | strony | `DU:2016/1461` |
 | w sprawie wzoru oświadczenia osadzonego w areszcie śledczym lub zakładzie karnym o zaprzestaniu używania wyrobów tytoniowych | Dz.U. 2022 poz. 2261 | strony | `DU:2022/2261` |
+
+Formularze urzędów: pełna lista (symbol, tytuł, id w rejestrze) w `JUR:wzory-urzedowe`, plik i nagłówek z tabeli.
+
+| Urząd | Kategoria | Formularzy | Gdzie |
+|---|---|---|---|
+| KAS | AKCYZA | 48 | `indeks-KAS.md` → „## AKCYZA” |
+| KAS | CIT | 47 | `indeks-KAS.md` → „## CIT” |
+| KAS | GLOBE | 2 | `indeks-KAS.md` → „## GLOBE” |
+| KAS | GRY | 15 | `indeks-KAS.md` → „## GRY” |
+| KAS | INNE | 7 | `indeks-KAS.md` → „## INNE” |
+| KAS | NIP | 4 | `indeks-KAS.md` → „## NIP” |
+| KAS | ORDYNACJA | 52 | `indeks-KAS.md` → „## ORDYNACJA” |
+| KAS | PCC | 5 | `indeks-KAS.md` → „## PCC” |
+| KAS | PIT | 70 | `indeks-KAS.md` → „## PIT” |
+| KAS | PODATEK_OD_INSTYTUCJI_FINANSOWYCH | 1 | `indeks-KAS.md` → „## PODATEK_OD_INSTYTUCJI_FINANSOWYCH” |
+| KAS | PODATEK_OD_KOPALIN | 2 | `indeks-KAS.md` → „## PODATEK_OD_KOPALIN” |
+| KAS | PODATEK_OD_SPRZEDAZY_DETALICZNEJ | 1 | `indeks-KAS.md` → „## PODATEK_OD_SPRZEDAZY_DETALICZNEJ” |
+| KAS | PODATEK_TONAZOWY | 2 | `indeks-KAS.md` → „## PODATEK_TONAZOWY” |
+| KAS | PODATKI_LOKALNE | 25 | `indeks-KAS.md` → „## PODATKI_LOKALNE” |
+| KAS | SD | 5 | `indeks-KAS.md` → „## SD” |
+| KAS | VAT | 39 | `indeks-KAS.md` → „## VAT” |
+| BIZNES | Podatki i cła | 111 | `indeks-BIZNES.md` → „## Podatki i cła” |
 
 <!-- wzory:koniec -->

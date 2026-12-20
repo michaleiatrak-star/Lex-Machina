@@ -1,0 +1,230 @@
+1. Identyfikator podatkowy NIP/numer PESEL(niepotrzebne skreślić) podatnika
+AKC−4/L
+PODATEK AKCYZOWY OD WYROBÓW GAZOWYCH
+(z wyłączeniem gazu do napędu silników spalinowych)
+za
+2. Miesiąc
+3. Rok
+Załącznik do deklaracji AKC-4.
+A. DANE IDENTYFIKACYJNE PODATNIKA
+1)
+dotyczy podatników niebędących osobami fizycznymi
+2)
+dotyczy podatników będących osobami fizycznymi
+4. Rodzaj podatnika (zaznaczyć właściwy kwadrat):
+❑ 1. podatnik niebędący osobą fizyczną
+❑ 2. osoba fizyczna
+5. Nazwa pełna1) / Nazwisko, pierwsze imię2)
+B. OBLICZENIE WYSOKOŚCI PODATKU AKCYZOWEGO
+Razem obliczony podatek
+Kwota z poz. 124 formularza AKC-4/L.
+6.
+Zwolnienia
+Suma kwot z poz. od 8 do 11.
+7.
+zł
+zł
+zwolnienie od podatku akcyzowego wyrobów gazowych
+na podstawie art. 31b ust. 1 pkt 3 ustawy3)
+8.
+zwolnienie od podatku akcyzowego wyrobów gazowych
+na podstawie art. 31b ust. 1 pkt 3a ustawy3)
+9.
+zwolnienie od podatku akcyzowego wyrobów gazowych
+na podstawie art. 31b ust. 1 pkt 3b ustawy3)
+10.
+pozostałe zwolnienia od podatku akcyzowego wyrobów
+gazowych
+11.
+Obniżenia
+zł
+zł
+zł
+zł
+12.
+zł
+3)
+Razem zwolnienia i obniżenia
+Suma kwot z poz. 7 i 12 nie może przekroczyć kwoty z poz. 6.
+13.
+Ogółem podatek
+Od kwoty z poz. 6 należy odjąć kwotę z poz. 13.
+14.
+zł
+zł
+Do możliwości stosowania zwolnienia mają zastosowanie warunki określone w art. 163c ustawy.
+AKC-4/L(6)
+1/2
+C. OBLICZENIE WYSOKOŚCI PODATKU AKCYZOWEGO OD POSZCZEGÓLNYCH WYROBÓW
+Lp.
+Nazwa grupy wyrobów, dla
+których ustalono odrębne
+stawki podatku
+a
+Ośmiocyfrowy kod CN
+b
+Ilość wyrobów w GJ wynikająca z wartości
+opałowej
+(z dokładnością do trzech miejsc po
+przecinku)
+c
+Stawka podatku
+d
+Zwolnienie od podatku
+akcyzowego
+(zaznaczyć właściwy
+kwadrat)
+Podatek akcyzowy
+e
+f
+15.
+16.
+17.
+18.
+19.
+21.
+22.
+23.
+24.
+25.
+g
+20.
+❑ tak / ❑ nie
+26.
+❑ tak / ❑ nie
+zł
+32.
+❑ tak / ❑ nie
+zł
+38.
+❑ tak / ❑ nie
+zł
+44.
+❑ tak / ❑ nie
+zł
+50.
+❑ tak / ❑ nie
+zł
+56.
+❑ tak / ❑ nie
+zł
+62.
+❑ tak / ❑ nie
+zł
+68.
+❑ tak / ❑ nie
+zł
+74.
+❑ tak / ❑ nie
+zł
+80.
+❑ tak / ❑ nie
+zł
+86.
+❑ tak / ❑ nie
+zł
+92.
+❑ tak / ❑ nie
+zł
+98.
+❑ tak / ❑ nie
+zł
+104.
+❑ tak / ❑ nie
+zł
+110.
+❑ tak / ❑ nie
+zł
+116.
+❑ tak / ❑ nie
+zł
+122.
+❑ tak / ❑ nie
+zł
+zł
+27.
+28.
+33.
+34.
+39.
+40.
+45.
+46.
+51.
+52.
+29.
+35.
+41.
+47.
+53.
+30.
+36.
+42.
+48.
+54.
+31.
+37.
+43.
+49.
+55.
+57.
+58.
+59.
+60.
+61.
+63.
+64.
+65.
+66.
+67.
+69.
+70.
+75.
+76.
+81.
+82.
+87.
+88.
+93.
+94.
+99.
+100.
+71.
+77.
+83.
+89.
+95.
+101.
+72.
+78.
+84.
+90.
+96.
+102.
+73.
+79.
+85.
+91.
+97.
+103.
+105.
+106.
+107.
+108.
+109.
+111.
+112.
+113.
+114.
+115.
+117.
+118.
+Razem
+119.
+123.
+120.
+121.
+124.
+zł
+AKC-4/L(6)
+2/2
