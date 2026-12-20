@@ -37,3 +37,8 @@ a9daa1348db5bb1157dc84a8f141345736b48809b464b43ac125d8af14392019  ./krajowe/wzor
 4d6b65fcaf4bd7657fdefd486bc0b6b734bdd908b9ff482da952ead9ac07fac4  ./krajowe/wzory-urzedowe/rejestr/KRUS.json
 cc05ec14da3e64ca3ec51349b068131edcf713c6ca1b29d3fce2037a3ca4db3d  ./krajowe/wzory-urzedowe/rejestr/MS.json
 754bd8c5b1d0995b05e2d825c1d869da4928ff1de41ac645d96e5ec36e24f6f6  ./krajowe/wzory-urzedowe/rejestr/ZUS.json
+07c2567f5f56d8de4e2f7215365f34dfe5c52b639ed92645c7be4845fa522ac3  ./krajowe/analizator-umow-v1/rejestr-zmian-it-ip.md
+62cc86997beef4e7067872e0ad1d78f3e908e3c794290dd42581926cc0b80535  ./krajowe/analizator-umow-v1/rejestr-zmian-b2b.md
+b41f5e42d0fbd0a7d8cab668dbed3a22d9cb60f5d7286ea04d12545c8e16efe9  ./krajowe/analizator-umow-v1/rejestr-zmian-b2c-nieruchomosci.md
+5ab222b977a8c928850ac4e86167b275ce14569be43fc65b9ddc0f8e3d56390c  ./krajowe/analizator-umow-v1/mod-aktualnosc-rejestr.md
+e4615f4475a086fd6bad2935c03bd566a0b5dd7679a912091e7d81616415708b  ./krajowe/analizator-umow-v1/rejestr-zmian-praca.md

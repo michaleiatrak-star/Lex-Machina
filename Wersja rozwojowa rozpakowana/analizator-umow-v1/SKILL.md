@@ -1,6 +1,6 @@
 ---
 name: analizator-umow-v1
-version: "1.65"
+version: "1.66"
 type: executive-umowy
 status: production
 description: "Analiza, redakcja, negocjacje i generowanie umów oraz dokumentów korporacyjnych, HR i RODO: ryzyka klauzul, B2B/B2C, praca, najem, IT/SaaS, IP, founders, finansowanie i PZP."
@@ -38,6 +38,16 @@ Ta sekcja zmienia wyłącznie sposób wykonania operacji technicznych. Nie zmien
 > Jeśli źródło niedostępne → oznacz `⚠️ [NIEWERYFIKOWANE]` i kontynuuj bez treści przepisu.
 
 **STOP przed podaniem jakiegokolwiek artykułu, terminu, kwoty, kary, orzeczenia.**
+
+> ⛔ **[AKTUALNOŚĆ] — zmiany 2023–2026, przesłanki i terminologia użytkownika (dodane 2026-12-20).**
+> Model nie zna zmian po swojej dacie granicznej, a przyjmuje błędne przesłanki pytania (Dahl i in., J. Legal Analysis 2024).
+> Pytanie o „nowe przepisy”, termin wejścia w życie, bieżącą kwotę lub stawkę, przepis podany przez użytkownika jako fakt,
+> albo stary lub potoczny termin („rękojmia” w B2C, „telepraca”, „umowa śmieciowa”, WIBOR):
+> ```
+> view JUR:umowy-aktualnosc
+> ```
+> AKT.2: rejestr → odczyt t.j. i zmian po t.j.; wartości bieżące tylko z odczytu; przesłankę sprostuj (co, od kiedy, jakim aktem,
+> czy dotyczy umów zawartych wcześniej); PROJEKT to ryzyko, nie prawo; orzeczenie tylko po odczycie w bazie, inaczej bez sygnatury.
 
 > ⛔ **[WEJŚCIE-DOKUMENTU] — bramka materiału wejściowego (dodane 2026-09-26, F-200).**
 > Gdy w tej turze użytkownik dostarczył dokument, akta, korespondencję lub wklejony tekst:
@@ -246,6 +256,7 @@ ST-INIT: zainicjuj podzbiór REJESTRU właściwy dla wykrytego trybu:
 | Brakujące klauzule (SaaS/B2C/B2B/IT/IoT/M&A) | **MCD** | `view references/mod-shared-missing-clause.md` |
 | Ocena czytelności i legal design (D1–D5, Omnibus/DSA/93/13) | **LD** | `view references/mod-shared-legal-design.md` |
 | Skaner regulacyjny (AI Act/Data Act/NIS2/DORA/CRA/eIDAS 2) | **RH** | `view references/mod-shared-regulatory-horizon.md` |
+| Zmiany prawa 2023–2026, „od kiedy”, bieżące kwoty, stary termin lub przesłanka użytkownika | **AKT** | `view JUR:umowy-aktualnosc` |
 | Analiza skończona → etap negocjacji | **NEG** | `view references/mod-shared-neg-strategia.md` |
 | Warianty klauzul (agresywna/umiarkowana/min.) | **ALT** | `view references/mod-shared-alt-drafts.md` |
 | Niejasna / wieloznaczna klauzula | **WYKLADNIA** | `view references/mod-shared-wykladnia.md` |

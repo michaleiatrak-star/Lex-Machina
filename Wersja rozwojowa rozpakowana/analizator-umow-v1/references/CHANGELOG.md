@@ -1,5 +1,6 @@
 # CHANGELOG — Analizator Umów v1
 
+- 1.66 (2026-12-20): AKTUALNOŚĆ: rejestr zmian prawa 2023–2026 dla umów (praca, B2B, B2C i nieruchomości, IT/IP; ELI 2026-12-20), terminologia stara → obecna, korekta przesłanek użytkownika, zakaz orzeczeń z pamięci — JUR:umowy-aktualnosc
 - 1.65 (2026-12-19): J22: umowy nazwane KC (sprzedaż B2B, dostawa, dzierżawa, użyczenie, komis, przewóz, spedycja, przechowanie, skład, poręczenie, darowizna, dożywocie) — JUR:umowy-j22-kc-umowy-nazwane
 - 1.64 (2026-12-19): Wiersz J20: umowa spółki z o.o., wspólnicy, akcjonariusze, umowa wspólników (SHA)
 - 1.63 (2026-12-16): Migracja PL (E4): normy z narzędzi wykonawczych do prawo-polskie-moduly-v1 (klucze JUR), korekty merytoryczne wg t.j. ELI 2026-12-16
