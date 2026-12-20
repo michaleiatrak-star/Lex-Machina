@@ -62,6 +62,7 @@ REJESTR = {
   "W1-ANOMALIE": { name: "MOD-DOKUMENT-ANOMALIE [CP-1d-anomalie]", status: "○ OCZEKUJE" },
   "W1-SW-INW":   { name: "MOD-ATAK-NA-SWIADKA SW-P2/SW-P6 + SW-INW (F-240; gdy SW-DETECT-HARD)", status: "○ OCZEKUJE" },
   "W1-RT":       { name: "MOD-REJESTR-TWIERDZEN RT-0 rejestr.json (F-243)", status: "○ OCZEKUJE" },
+  "W1-AA":       { name: "MOD-AUDYT-AKT E1-E3: walidator_odczytu KOMPLETNY + blok AUDYT-AKT (F-249)", status: "○ OCZEKUJE" },
   "W1-RED-TEAM": { name: "MOD-RED-TEAM-WLASNY [CP-W1]",         status: "○ OCZEKUJE" },
   "PRE-W2-POV":  { name: "MOD-PODMIOT-ONLINE-VERIFY AUTODIAGNOZA [CP-PRE-W2-POV]", status: "○ OCZEKUJE" },
   "PRE-W2":      { name: "PRE-W2-VERIFICATION-GATE [CP-PRE-W2]", status: "○ OCZEKUJE" },

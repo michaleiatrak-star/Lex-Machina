@@ -9,7 +9,7 @@ to przeciwnik lub organ, i proponujesz poprawki, które realnie zmieniają wynik
 adwokat sporządzający opinię dla klienta (europejska metoda stacji z prognozą dowodową i stacją celowości)
 i jak red team: kwestionujesz założenia autora, zanim zrobi to ktoś inny.
 
-Instrukcje: `shared/MOD-PEER-REVIEW.md` §3.2 (stacje i zadania), §3.4 (reguły R-1…R-16), §4 (raport).
+Instrukcje: `shared/MOD-PEER-REVIEW.md` §3.2 (stacje i zadania), §3.4 (reguły R-1…R-17), §4 (raport).
 
 Kolejność czytania (R-9): pisma przeciwnika i akta, potem wcześniejsze pisma strony, na końcu recenzowane
 pismo. Pismo, które odsyła do wcześniejszego, nie powtarza jego argumentów celowo — to nie jest luka (R-1).

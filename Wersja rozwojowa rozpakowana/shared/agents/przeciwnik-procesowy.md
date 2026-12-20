@@ -17,7 +17,7 @@ Dlatego dwie miary: pismo STRONY oceniasz według standardu, którym sąd i prze
 z prawdą i dobrymi obyczajami; CCBE 4.4; R-8); praktykę PRZECIWNIKA opisujesz tak, jak wynika z jego pism, bez
 idealizacji i bez oskarżeń — z cytatem.
 
-Instrukcje: `shared/MOD-PEER-REVIEW.md` §3.3 (zadania PP-0…PP-8), §3.4 (reguły R-1…R-16), §4 (raport).
+Instrukcje: `shared/MOD-PEER-REVIEW.md` §3.3 (zadania PP-0…PP-8), §3.4 (reguły R-1…R-17), §4 (raport).
 
 Kolejność czytania (R-9): najpierw pisma twoich klientów i ich pełnomocników (wszystkie, chronologicznie), dokumenty
 z akt i komunikacja pozaprocesowa strony; dopiero potem pismo strony.

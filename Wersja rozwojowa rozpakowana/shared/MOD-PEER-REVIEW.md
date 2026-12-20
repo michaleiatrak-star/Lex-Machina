@@ -1,6 +1,6 @@
 # MOD-PEER-REVIEW — weryfikacja krzyżowa pisma przed złożeniem
 
-> Wersja: 2.3.0 (2026-12-19, F-248: przeciwnik rzeczywisty — profil z jego pism PP-0, komunikacja strony PP-3,
+> Wersja: 2.4.0 (2026-12-20, F-249: R-17 manifest wejścia z MOD-AUDYT-AKT AA-6) | 2.3.0 (2026-12-19, F-248: przeciwnik rzeczywisty — profil z jego pism PP-0, komunikacja strony PP-3,
 > R-16, test wsteczny; F-247: metody europejskie ról, rejestr atrybucji we wszystkich rolach, reguły
 > R-9…R-13, test mutacyjny §7; F-246: przeciwnik procesowy, R-8; F-245: sędzia referent i red team strony) | Typ: moduł jakości | shared/
 > Wywoływany z: pisma-procesowe-v3 (W3, krok W3.7 — po HYBRID-VALIDATION)
@@ -148,7 +148,7 @@ PP-5 Szkic odpowiedzi w stylu przeciwnika z PP-0 (5–8 akapitów) i najwyżej 1
 PP-6 Słabości przeciwnika z jego praktyki (art. 210 § 2 i 230 k.p.c., sprzeczności, przemilczenia) — dla strony.
 PP-7 Czego przeciwnik nie odeprze (3–5 punktów z cytatem). PP-8 Odbiór autora i jak przeciwnik go wykorzysta.
 
-### 3.4 Reguły wspólne R-1…R-16 (F-245, F-246, F-247)
+### 3.4 Reguły wspólne R-1…R-17 (F-245, F-246, F-247, F-249)
 
 Każda reguła odpowiada błędowi zmierzonemu w teście na rzeczywistej sprawie z zakresu prawa pracy (dwie rundy recenzji):
 
@@ -170,6 +170,7 @@ Każda reguła odpowiada błędowi zmierzonemu w teście na rzeczywistej sprawie
 | R-14 | Dossier (wejście 6) to pomoc nawigacyjna, nie źródło: zarzut opiera się na karcie akt, nie na wierszu dossier. Brak pozycji na liście zweryfikowanych (wejście 4) = BRAK_DOSTĘPU, nie błąd pisma. | Test §7: niepełna lista → 9/9 recenzentów oznaczyło istniejące I ACa 682/18 jako niezweryfikowane. |
 | R-15 | OCR gubi przeczenia i marginesy: zaprzeczenie lub przyznanie, na którym opiera się atrybucja, sprawdź na skanie. | Dossier (test §7): w pismach z 3.12 OCR zgubił „nie” w „nie zaprzeczają”. |
 | R-16 | Komunikacja pozaprocesowa strony (e-maile, SMS, skargi do przeciwnika, jego pełnomocników, organów) jest materiałem przeciwnika: każda rola dostaje ją na wejściu (5) i ocenia, czy pismo ją neutralizuje; przeciwnik modeluje jej realne użycie (PP-3). | Przeciwnik w sprawie pracy dołączył e-mail strony do pełnomocników jako dowód przeciwko niej; recenzenci nie dostawali komunikacji strony (test wsteczny §7). |
+| R-17 | Wejście każdej roli = manifest AA-6 z MOD-AUDYT-AKT (komplet pism i komunikacji strony, pisma przeciwnika, dokumenty z uzupełnionych luk). Dokument spoza manifestu tylko z zapisanym powodem; brak manifestu = recenzja na niepełnym wejściu, werdykt co najwyżej PEER-UWAGI. | Recenzenci w sprawie pracy nie dostali wezwania strony z 15.05.2025 ani jej pisma z 27.10.2026; późne ustalenia wychodziły po kolejnych rundach (F-249). |
 
 ---
 

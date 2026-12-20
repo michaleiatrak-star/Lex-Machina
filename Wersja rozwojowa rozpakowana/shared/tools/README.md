@@ -9,6 +9,16 @@ to ta sama logika klasyfikacji, jaką shared/DEDUPLICATION-POLICY.md
 stosuje do modułów merytorycznych: rzeczy używane przez ≥2 skille
 produkcyjne (tu: pisma-procesowe-v3 i pisma-proste-v2) należą do shared/.
 
+## walidator_odczytu.py — kompletność lektury akt (F-249, MOD-AUDYT-AKT AA-0)
+
+```bash
+python3 walidator_odczytu.py inwentarz <akta> -o inw.json     # jednostki: strona PDF / 4000 znaków / obraz
+python3 walidator_odczytu.py ocr inw.json                     # OCR stron-skanów do ocr_cache/
+python3 walidator_odczytu.py sprawdz inw.json rej_*.jsonl -o doczytaj.json   # exit 1 = braki
+```
+
+Cytat z rejestru sprawdzany w tekście jednostki albo w OCR tej strony; cytat z innej strony lub szablonowy = do poprawy. Testy: `test_walidator_odczytu.py` (11).
+
 ## inwentarz_zeznan.py — inwentarz zeznań świadka (F-240)
 
 ```bash
