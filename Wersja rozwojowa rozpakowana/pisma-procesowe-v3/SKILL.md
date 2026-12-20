@@ -1,6 +1,6 @@
 ---
 name: pisma-procesowe-v3
-version: "5.67"
+version: "5.68"
 type: executive-pisma
 status: production
 description: "Zaawansowane pisma procesowe: pozwy, odpowiedzi, apelacje, zażalenia i inne pisma wymagające strategii, faktów, dowodów, weryfikacji prawa i finalnej walidacji dokumentu."
@@ -510,6 +510,13 @@ KROK ET: Eliminacja tez i weryfikacja przepisów
 > `view shared/MOD-REJESTR-TWIERDZEN.md` → RT-0: `rejestr.json` (sprawy równoległe klienta,
 > fakty znane tylko z relacji klienta, role osób). Każdą korektę użytkownika dopisz od razu.
 > W W3 i przy każdej kolejnej wersji: RT-1…RT-7 i RT-9 przed ST-FINAL (wiersz RT). Niewykonane = W1-RT ✗.
+
+### W1.2c-AA — AUDYT AKT (⛔ OBOWIĄZKOWE w odpowiedzi na pismo przeciwnika i piśmie w toku sprawy, F-249)
+
+> `view shared/MOD-AUDYT-AKT.md` → E1 lektura partiami (czytelnicy wg `shared/references/AUDYT-AKT-CZYTELNIK.md`,
+> ALARM do użytkownika od razu) → E2 `shared/tools/walidator_odczytu.py sprawdz` do `STATUS: KOMPLETNY`
+> → E3 synteza AA-1…AA-6 jednym przebiegiem → E4 pismo etapami od W1.3. Pytania AA-5 zadaj przed W2.
+> Manifest AA-6 = wejście recenzji W3.7 (R-17). Brak bloku AUDYT-AKT przed W1.3 = W1-AA ✗.
 
 ### W1.2c-PRE — KARTY DOWODOWE I ŁAŃCUCHY (gdy ≥2 dokumenty dostarczone)
 
