@@ -62,8 +62,15 @@ export function celexTraktatu(q) {
 }
 export const celexPoprawny = (c) => CELEX_RE.test(c) || CELEX_TRAKTATU_RE.test(c);
 /** Najnowsza konsolidacja z datą „stan na” <= dzień (RRRRMMDD); lista CELEX konsolidacji w dowolnej kolejności. */
-export function wybierzKonsolidacje(lista, dzien) {
-  return [...lista].filter((v) => { const d = /-(\d{8})$/.exec(v ?? "")?.[1]; return d && d <= dzien; })
+// Cellar wiąże z aktem także konsolidacje innych aktów (zmierzone 2026-12-21: 32016R0679 → 01995L0046-20180525,
+// konsolidacja uchylonej dyrektywy 95/46). Konsolidacja tego aktu ma CELEX "0" + numer bez sektora + "-RRRRMMDD".
+export function konsolidacjaAktu(cx, celex) {
+  return !celex || (typeof cx === "string" && cx.startsWith(`0${celex.slice(1)}-`));
+}
+
+export function wybierzKonsolidacje(lista, dzien, celex = null) {
+  return [...lista].filter((v) => konsolidacjaAktu(v, celex))
+    .filter((v) => { const d = /-(\d{8})$/.exec(v ?? "")?.[1]; return d && d <= dzien; })
     .sort((a, b) => b.slice(-8).localeCompare(a.slice(-8)))[0] ?? null;
 }
 
@@ -175,7 +182,7 @@ SELECT ?cx WHERE { ?w cdm:resource_legal_id_celex "${celex}"^^xsd:string . ?c cd
   // Wersje z PRZYSZŁĄ datą „stan na” (CRR 02013R0575-20270101) stoją na liście obok obowiązującej:
   // bierzemy najnowszą z datą <= dziś (jamarpl21/prawo-pl-eli, eurlex api.md).
   const dzis = (naDzien ?? new Date().toISOString().slice(0, 10)).replace(/-/g, "");
-  const cx = wybierzKonsolidacje(rows.map((r) => r.cx?.value).filter(Boolean), dzis);
+  const cx = wybierzKonsolidacje(rows.map((r) => r.cx?.value).filter(Boolean), dzis, celex);
   const m = /-(\d{4})(\d{2})(\d{2})$/.exec(cx ?? "");
   return cx ? { celex: cx, data: m ? `${m[1]}-${m[2]}-${m[3]}` : null, tekst_url_cellar: `${CELLAR_TEXT_URL}${cx}` } : null;
 }

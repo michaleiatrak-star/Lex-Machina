@@ -125,6 +125,10 @@ import { celexTraktatu, celexPoprawny, wybierzKonsolidacje, zmianyDoDnia } from 
   assert.strictEqual(wybierzKonsolidacje(l, "20261221"), "02008L0048-20141128");
   assert.strictEqual(wybierzKonsolidacje(l, "20080101"), null);
   assert.strictEqual(wybierzKonsolidacje(["02016E/TXT-20200301", "02016E/TXT-20160501"], "20200101"), "02016E/TXT-20160501");
+  // Konsolidacja innego aktu (uchylonej dyrektywy 95/46) nie jest konsolidacją RODO.
+  assert.strictEqual(wybierzKonsolidacje(["01995L0046-20180525"], "20261221", "32016R0679"), null);
+  assert.strictEqual(wybierzKonsolidacje(["01995L0046-20180525", "02016R0679-20160504"], "20261221", "32016R0679"), "02016R0679-20160504");
+  assert.strictEqual(wybierzKonsolidacje(["02016E/TXT-20190501"], "20200101", "12016E/TXT"), "02016E/TXT-20190501");
   const z = [{ celex: "A", data: "2025-01-10", wejscie_w_zycie: "2025-03-01" }, { celex: "B", data: "2025-02-01", wejscie_w_zycie: "2026-01-01" }, { celex: "C", data: "2025-04-01", wejscie_w_zycie: null }];
   assert.deepStrictEqual(zmianyDoDnia(z, "2025-06-01").map((x) => x.celex), ["A", "C"]);
   assert.strictEqual(zmianyDoDnia(z, null).length, 3);
