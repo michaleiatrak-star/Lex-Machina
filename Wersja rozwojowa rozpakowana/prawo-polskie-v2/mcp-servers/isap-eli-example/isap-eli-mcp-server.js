@@ -135,13 +135,46 @@ const registerTool = (nazwa, meta, handler) => rejestrujIsap(nazwa, meta, async 
 // Statusy ELI (zmierzone 27o na 2009 pozycjach): obowiązujący, akt objęty tekstem jednolitym,
 // wygaśnięcie aktu, akt jednorazowy, uznany za uchylony, uchylony, nieobowiązujący - uchylona
 // podstawa prawna, akt posiada tekst jednolity, bez statusu.
+// „akt jednorazowy” (zgł. 2026-12-21, wzór legal-cite-pl 11.11.2026): ELI ma go jako obowiązujący (IN_FORCE);
+// to akt jednego zdarzenia (ratyfikacja, utworzenie uczelni, obszar Natura 2000), którego przepisy mogły zostać
+// wykonane. Dawniej „nieznany” — brzmienie podajemy jako obowiązujące z flagą akt_jednorazowy i ostrzeżeniem.
 export function mapujStatusEli(status, tytul = "") {
   const s = String(status ?? "").toLowerCase();
-  if (s === "obowiązujący") return "obowiazuje";
+  if (s === "obowiązujący" || s === "akt jednorazowy") return "obowiazuje";
   if (s.includes("tekst jednolity") || s.includes("tekstem jednolitym")) return "tekst_jednolity_nieaktualny";
   if (s.includes("wygaśnięcie") && /jednolitego tekstu/i.test(tytul)) return "tekst_jednolity_nieaktualny";
   if (/uchyl|wygaśnięcie|nieobowiązując|utrat/.test(s)) return "uchylony";
   return "nieznany";
+}
+
+export const jestAktemJednorazowym = (status) => String(status ?? "").toLowerCase() === "akt jednorazowy";
+export const OSTRZEZENIE_JEDNORAZOWY = "⚠️ Akt jednorazowy (status w ELI): dotyczy jednego zdarzenia, a jego przepisy mogły " +
+  "zostać wykonane (skonsumowane) — sprawdź, czy norma ma jeszcze zastosowanie.";
+
+// Umowy międzynarodowe ELI publikuje jako PDF drukowany dwujęzycznie w dwóch kolumnach: konwersja na tekst
+// przeplata kolumny PL i obcą (zmierzone w legal-cite-pl na EKPCz), więc odczyt nie jest wiarygodny.
+const TYPY_UMOWY_MIEDZYNARODOWEJ = ["konwencja", "umowa międzynarodowa", "umowa", "protokół", "traktat", "porozumienie", "karta"];
+/** Powód odmowy odczytu treści dla umowy międzynarodowej albo null. */
+export function odmowaUmowyMiedzynarodowej(meta, urlPdf) {
+  const typ = String(meta?.type ?? "").toLowerCase().trim();
+  if (!TYPY_UMOWY_MIEDZYNARODOWEJ.includes(typ)) return null;
+  return `${meta.type} (${String(meta.title ?? "").slice(0, 120)}): umowy międzynarodowe są w ELI tylko jako PDF drukowany ` +
+    "dwujęzycznie w dwóch kolumnach — konwersja na tekst przeplata kolumny, więc treści nie podaję. " +
+    `Wiążący jest PDF: ${urlPdf} (odczyt wzrokowy, oznaczony jako niedeterministyczny).`;
+}
+
+/** Ustalenie brzmienia na dzień z listy aktów zmieniających po t.j. (już ograniczonej do ogłoszonych do dnia).
+ *  Wołać tylko z pełną listą: zmianyPoTj czyta najwyżej 40 pozycji (zmianyUciete). */
+export function ustalenieNaDzien(zmiany, naDzien, tjIdentyfikator, tjData) {
+  if (!Array.isArray(zmiany)) return null;
+  const wZyciu = zmiany.filter((z) => !z.wejscie_w_zycie || z.wejscie_w_zycie <= naDzien);
+  if (!wZyciu.length) {
+    return { kod: zmiany.length ? "ustalone_brak_nowelizacji_w_zyciu" : "potwierdzone_brak_nowelizacji", pewne: !zmiany.length,
+      opis: `Bez zmian — od t.j. ${tjIdentyfikator}${tjData ? ` (ogłoszony ${tjData})` : ""} do ${naDzien} nie weszła w życie ` +
+        "żadna nowelizacja ustawy (wykaz „Akty zmieniające” w ELI)" +
+        (zmiany.length ? `; ${zmiany.length} ogłoszona wcześniej wchodzi w życie później (data całej ustawy — sprawdź przepis o wejściu w życie).` : ".") };
+  }
+  return null;
 }
 
 const pozycja = (p) => ({
@@ -150,6 +183,7 @@ const pozycja = (p) => ({
   tytul_lub_nazwa: p.title ?? null,
   status_obowiazywania: mapujStatusEli(p.status, p.title),
   status_eli: p.status ?? null,
+  ...(jestAktemJednorazowym(p.status) ? { akt_jednorazowy: true } : {}),
   data_publikacji_lub_wyroku: p.announcementDate ?? p.promulgation ?? null,
   url_zrodlowy: `https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=W${p.publisher ?? "DU"}${p.year}${String(p.pos).padStart(7, "0")}`,
 });
@@ -848,10 +882,15 @@ async function zmianyPoTj(eliBazowy, tj, doDnia = null) {
     .filter((a) => a && a.year >= rokTj - 1 && a.year <= doRoku && ogloszenie(a) && tj.data_publikacji_lub_wyroku && ogloszenie(a) > tj.data_publikacji_lub_wyroku);
   // Data wejścia w życie jest tylko w metadanych aktu: równolegle i tylko dla aktów ogłoszonych po t.j.
   const meta = await Promise.all(po.slice(0, 40).map((a) => eliGet(`${a.publisher ?? "DU"}/${a.year}/${a.pos}`).catch(() => null)));
-  return po.slice(0, 40).map((a, i) => ({ eli: a.ELI ?? `${a.publisher ?? "DU"}/${a.year}/${a.pos}`, tytul: a.title ?? meta[i]?.title ?? null,
+  const lista = po.slice(0, 40).map((a, i) => ({ eli: a.ELI ?? `${a.publisher ?? "DU"}/${a.year}/${a.pos}`, tytul: a.title ?? meta[i]?.title ?? null,
     ogloszono: ogloszenie(a), wejscie_w_zycie: meta[i]?.entryIntoForce ?? null }))
     .sort((x, y) => String(x.ogloszono).localeCompare(String(y.ogloszono)) || x.eli.localeCompare(y.eli));
+  // Lista niepełna: ucięta do 40 albo wpis bez daty ogłoszenia (nie wiadomo, czy jest po t.j.).
+  const bezDaty = (ref?.["Akty zmieniające"] ?? []).some((x) => x.act && x.act.year >= rokTj && x.act.year <= doRoku && !ogloszenie(x.act));
+  zmianyUciete.set(lista, po.length > 40 || bezDaty || !tj.data_publikacji_lub_wyroku);
+  return lista;
 }
+const zmianyUciete = new WeakMap();
 
 // ── Jednostka poniżej artykułu (wzór Leksio get_act_wording unitPath, 2026-12-08): „16 ust. 1 pkt 11”,
 // „148 § 2 pkt 1”. Drzewo z wierszy tekstu artykułu: § / ustęp „N.” / punkt „N)” / litera „a)”. Numer
@@ -1163,7 +1202,9 @@ registerTool("isap_tekst", {
   title: "Treść aktu (obowiązujące brzmienie) — artykuł, wyszukiwanie, strona",
   description: "Treść z PDF AKTUALNEGO tekstu jednolitego (automatyczne przejście z pozycji pierwotnej). `artykul` = artykuł albo jednostka ('16 ust. 1 pkt 11': tylko ona, z kontekstem rodziców); cały " +
     "artykuł (np. '118', '385^1'); `szukaj` = fragmenty; bez nich strona 20 000 znaków od `offset`. Zwraca też, czego " +
-    "t.j. nie obejmuje (pkt 2 obwieszczenia) i akty zmieniające ogłoszone po t.j.",
+    "t.j. nie obejmuje (pkt 2 obwieszczenia) i akty zmieniające ogłoszone po t.j. Z `na_dzien`: `ustalenie_na_dzien` = " +
+    "potwierdzone_brak_nowelizacji (bez zmian od t.j. do tego dnia). Akt jednorazowy: brzmienie z flagą `akt_jednorazowy` i ostrzeżeniem. " +
+    "Umowa międzynarodowa: OUT_OF_SCOPE (PDF dwujęzyczny w dwóch kolumnach), wiążący PDF pod url_zrodlowy.",
   inputSchema: {
     eli: z.string().regex(/^(DU|MP)\/\d{4}\/\d{1,5}$/).describe("ELI aktu bazowego albo obwieszczenia t.j., np. DU/1964/93"),
     artykul: z.string().max(40).optional().describe("Artykuł albo jednostka: '118', '385^1', '16 ust. 1 pkt 11', '148 § 2 pkt 1'"), szukaj: z.string().min(3).max(120).optional(),
@@ -1228,6 +1269,8 @@ async function tekstAktu({ eli, artykul, szukaj, offset, wersja, na_dzien, histo
       const dawny = await tekstJednolityNaDzien(eli, na_dzien);
       if (dawny && dawny.eli !== zrodlo.eli) { zrodlo = dawny; tj = dawny; wersjaTekstu = "tekst_jednolity"; historyczny = true; }
     }
+    const odmowaUmowy = odmowaUmowyMiedzynarodowej(meta, `${ELI_BASE_URL}/${eli}/text.pdf`);
+    if (odmowaUmowy) return tekstOdp({ status: "OUT_OF_SCOPE", ...baza, result: { identyfikator: zrodlo.identyfikator, typ_aktu: meta.type, url_zrodlowy: `${ELI_BASE_URL}/${eli}/text.pdf` }, powod: odmowaUmowy });
     const czysty = historyczny ? null : wybierzTekstCzysty(zrodlo.eli, meta);
     const pdf = await tekstPdf(zrodlo.eli, czysty?.url ?? null);
     const urlPdf = czysty?.url ?? `${ELI_BASE_URL}/${zrodlo.eli}/text.pdf`;
@@ -1245,10 +1288,11 @@ async function tekstAktu({ eli, artykul, szukaj, offset, wersja, na_dzien, histo
       proweniencja: { plik_sha256: pdf.sha256, ekstraktor: "pdf.js-lines/2 (wspolne/akt-pdf.mjs)",
         uwaga: "Konwersja PDF → tekst nieurzędowa; urzędowy jest PDF pod url_zrodlowy." } };
     const uw = [];
+    if (jestAktemJednorazowym(meta.status)) { result.akt_jednorazowy = true; uw.push(OSTRZEZENIE_JEDNORAZOWY); }
     if (czysty) uw.push(`✅ Tekst ujednolicony (wersja „U”) — ${czysty.powod}; pominięto skan text.pdf.`);
     if (wersjaTekstu === "tekst_ogloszony" && !czysty) uw.push("⚠️ Tekst OGŁOSZONY (brzmienie z dnia ogłoszenia), nie stan obecny.");
     let pewnosc = "deterministic";
-    let noweleCtx = null;
+    let noweleCtx = null, zmianyNiepelne = true;
     if (pdf.strony_bez_tekstu?.length) {
       result.strony_bez_tekstu = pdf.strony_bez_tekstu; pewnosc = "partial";
       uw.push(`⚠️ Strony PDF bez warstwy tekstowej: ${pdf.strony_bez_tekstu.join(", ")} z ${pdf.liczba_stron} — ich treści brak w wyniku (znacznik „[strona N: brak warstwy tekstowej]”); brak artykułu lub frazy NIE dowodzi, że ich nie ma — sprawdź PDF.`);
@@ -1260,6 +1304,7 @@ async function tekstAktu({ eli, artykul, szukaj, offset, wersja, na_dzien, histo
     if (obw.nie_obejmuje) result.tj_nie_obejmuje = obw.nie_obejmuje.slice(0, 4000);
     if (tj && !jestObwieszczeniemTj) {
       result.zmiany_po_tj = await zmianyPoTj(eli, tj, historyczny ? na_dzien : null);
+      zmianyNiepelne = zmianyUciete.get(result.zmiany_po_tj) !== false;
       // Historycznie liczą się tylko zmiany, które weszły w życie najpóźniej w dniu z pytania.
       // Zgł. #180 pkt 5: entryIntoForce w metryce ELI to data CAŁEJ ustawy; przepis mógł wejść wcześniej (Dz.U. 2019
       // poz. 870: ustawa 2020-01-01, ogłoszona 2019-05-10). Liczy się więc ogłoszenie do dnia z pytania, a późniejsza
@@ -1286,6 +1331,11 @@ async function tekstAktu({ eli, artykul, szukaj, offset, wersja, na_dzien, histo
               "Ustal t.j. obowiązujący w tym dniu (ELI /references) i wywołaj isap_tekst z jego ELI." });
         }
         result.na_dzien = na_dzien;
+        if (tj && !jestObwieszczeniemTj) {
+          const zmianyDoDnia = (result.zmiany_po_tj ?? []).filter((z) => z.ogloszono <= na_dzien);
+          const ust = result.zmiany_po_tj && !zmianyNiepelne ? ustalenieNaDzien(zmianyDoDnia, na_dzien, zrodlo.identyfikator, zrodlo.data_publikacji_lub_wyroku) : null;
+          if (ust) { result.ustalenie_na_dzien = ust.kod; uw.push(`${ust.pewne ? "✅" : "⚠️"} ${ust.opis}`); }
+        }
       }
       const art = artykulObowiazujacy(obw, normalizujNumerArt(artykul), dzien);
       // Wzór Leksio (brzmienie na dzień dla jednostki): nowele po t.j. czytane wprost z tekstu ogłoszonego.

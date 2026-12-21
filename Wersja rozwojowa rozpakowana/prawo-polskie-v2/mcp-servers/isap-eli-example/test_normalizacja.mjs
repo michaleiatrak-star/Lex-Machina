@@ -23,7 +23,7 @@ const kc = fx("eli_DU_1964_93"), tj = fx("eli_DU_2026_795"), tjStary = fx("eli_D
 { const m = { "obowiązujący": "obowiazuje", "akt objęty tekstem jednolitym": "tekst_jednolity_nieaktualny",
     "akt posiada tekst jednolity": "tekst_jednolity_nieaktualny", "wygaśnięcie aktu": "uchylony",
     "uznany za uchylony": "uchylony", "uchylony": "uchylony", "nieobowiązujący - uchylona podstawa prawna": "uchylony",
-    "akt jednorazowy": "nieznany", "bez statusu": "nieznany" };
+    "akt jednorazowy": "obowiazuje", "bez statusu": "nieznany" };
   for (const [k, v] of Object.entries(m)) assert.strictEqual(mapujStatusEli(k), v, k);
   console.log("OK: wszystkie 9 statusów ELI (zmierzone) → schemat 4 wartości"); }
 
@@ -378,3 +378,30 @@ Prezydent Rzeczypospolitej Polskiej: K. Nawrocki`;
   const ust2 = jednostkaZArtykulu(wytnijArtykul(ROZ, "§ 2"), [["ust", "2"], ["pkt", "2"]]);
   assert.strictEqual(ust2.tresc, "2) wykaz umów.");
   console.log("OK: rozporządzenie — § jako jednostka główna, § n¹, „5” = § 5, załącznik osobno, ustęp paragrafu"); }
+
+import { jestAktemJednorazowym, odmowaUmowyMiedzynarodowej, ustalenieNaDzien } from "./isap-eli-mcp-server.js";
+{ assert.strictEqual(mapujStatusEli("akt jednorazowy"), "obowiazuje");
+  assert.ok(jestAktemJednorazowym("akt jednorazowy") && !jestAktemJednorazowym("obowiązujący"));
+  const w = normalizujOdpowiedzELI([{ publisher: "DU", year: 2023, pos: 709, status: "akt jednorazowy", title: "Ustawa z dnia 10 marca 2023 r. o utworzeniu Akademii Piotrkowskiej", announcementDate: "2023-04-14" }], "DU 2023 poz. 709");
+  const p = w.result ?? w.kandydaci?.[0];
+  assert.strictEqual(p.status_obowiazywania, "obowiazuje");
+  assert.strictEqual(p.akt_jednorazowy, true);
+  console.log("OK: akt jednorazowy → obowiazuje + akt_jednorazowy (nie „nieznany”)"); }
+
+{ const url = "https://api.sejm.gov.pl/eli/acts/DU/1993/284/text.pdf";
+  assert.match(odmowaUmowyMiedzynarodowej({ type: "Konwencja", title: "Konwencja o ochronie praw człowieka" }, url), /dwujęzycznie w dwóch kolumnach.*DU\/1993\/284/s);
+  assert.ok(odmowaUmowyMiedzynarodowej({ type: "Umowa międzynarodowa", title: "x" }, url));
+  assert.strictEqual(odmowaUmowyMiedzynarodowej({ type: "Ustawa", title: "x" }, url), null);
+  assert.strictEqual(odmowaUmowyMiedzynarodowej({ type: "Rozporządzenie", title: "x" }, url), null);
+  console.log("OK: umowa międzynarodowa → odmowa odczytu z odesłaniem do PDF; ustawa i rozporządzenie bez odmowy"); }
+
+{ const u = ustalenieNaDzien([], "2025-06-01", "DU 2025 poz. 100", "2025-01-20");
+  assert.strictEqual(u.kod, "potwierdzone_brak_nowelizacji");
+  assert.match(u.opis, /^Bez zmian — od t\.j\. DU 2025 poz\. 100 .* do 2025-06-01/);
+  const pozniej = ustalenieNaDzien([{ eli: "DU/2025/300", ogloszono: "2025-03-01", wejscie_w_zycie: "2025-09-01" }], "2025-06-01", "DU 2025 poz. 100", "2025-01-20");
+  assert.strictEqual(pozniej.kod, "ustalone_brak_nowelizacji_w_zyciu");
+  assert.strictEqual(pozniej.pewne, false);
+  assert.match(pozniej.opis, /wchodzi w życie później/);
+  assert.strictEqual(ustalenieNaDzien([{ eli: "DU/2025/200", ogloszono: "2025-02-01", wejscie_w_zycie: "2025-03-01" }], "2025-06-01", "DU 2025 poz. 100", "2025-01-20"), null);
+  assert.strictEqual(ustalenieNaDzien(null, "2025-06-01", "x", null), null);
+  console.log("OK: na dzień — „bez zmian” tylko bez nowelizacji w życie od t.j. do tego dnia"); }

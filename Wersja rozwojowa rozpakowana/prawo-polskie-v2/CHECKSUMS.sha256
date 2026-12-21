@@ -29,7 +29,7 @@ ead22e203403dd938d440bedace734ea5f28513ff37f994ea2d4662317e267a3  ./krajowe/anal
 af878655b962d26e65d7b7bf17bee8d71a9d94bc176508c3ff6173f10d13321d  ./krajowe/analizator-umow-v1/references/mod-shared-rodo.md
 c02b20ff86baf7c4224a2b9403622b4c143a6cd204e28a49e0bca1bb8eb42e8d  ./krajowe/analizator-umow-v1/references/slownik-pojec.md
 2d545c23fb988778f236092f3d26f5bff7bcc65244b6d3b7e41d560b3331e7eb  ./krajowe/analizator-umow-v1/references/umowy-o-prace.md
-d7c643ab970c0f32c592952b3dd05706b2ff44acda1c7226b9630e5531ab9920  ./krajowe/analizator-umow-v1/references/zakaz-konkurencji.md
+1eec0dc411b266a82f848933e201963a25764b4ee049be447cab87dd67fe2425  ./krajowe/analizator-umow-v1/references/zakaz-konkurencji.md
 0a1ea7e887257ab343f7002e7a122391d078c5e65c1b547bc0d32a3496d6f652  ./krajowe/pisma-procesowe-v3/modules/MOD-OPLATY.md
 c2c1fe2d460b6ef13d5c5a103fc48b427d88be2a5fc4b00aa25ddad614f7dcf9  ./krajowe/pisma-procesowe-v3/modules/MOD-PRACODAWCA-RZECZYWISTY.md
 20112d083830893f585fcad140dd50c9a1f9940c57f4fe9c4506aa7fe86185b3  ./krajowe/pisma-procesowe-v3/modules/MOD-PRAWO.md
@@ -123,7 +123,7 @@ c2c61b340f90522e08100a71e4ac5d74a46c8a5bf708730e0802ff7fcaf25393  ./mcp-servers/
 55dbd937ab8ed74d02b95ac874a4a79cf6f7551485302f7fad85617634585a1a  ./mcp-servers/ceidg-example/fixtures/firmy_nip_aktywny.json
 74b6c9bda725bbfbc3926510d234bb5cbfde501267ec28bd7d804c4a00823dab  ./mcp-servers/ceidg-example/test_normalizacja.mjs
 ad8df07cc7234d88ebdfd7eefa0a2ea8acf405c492683d783078c2fbe7cd1ad2  ./mcp-servers/dist/NOTICE-THIRD-PARTY.txt
-00ba1d25191660847dad82258fe74a423ea9ad945f202a83833958c67abb4f16  ./mcp-servers/dist/lex-mcp.mjs
+0eb6e052cb339c9e1a286d37f5be3bc80f17a764ed76a2ab2bbce45305ad2ad2  ./mcp-servers/dist/lex-mcp.mjs
 8e9dd563a6e5463c303006e00e79d5d80905e7e138864be9bf7068dab2847645  ./mcp-servers/dzu-example/dzu-mcp-server.js
 a7b14f3c4ecb0e77ce4f8760e58363029a8168dc38a311611cc7def15817c7ec  ./mcp-servers/dzu-example/test_normalizacja.mjs
 cdc5ee84a2eb1094bcf586e200394d306b70661202cee472eee1fe0fe9624edf  ./mcp-servers/etpcz-example/etpcz-mcp-server.js
@@ -137,8 +137,8 @@ c6ee83630ab0b7b0f8be8473d47087243c4d998b275a0360a53f514d5057f0ec  ./mcp-servers/
 ea4291632b8729c0990138a08b64d971f369757e75b1af2d2cdc7580f70febf1  ./mcp-servers/instaluj_serwery_mcp.py
 f609dfd6116d77ff33be99218d2e1cfec498b72b3a15f1908b60c5ec7cfd18d9  ./mcp-servers/isap-eli-example/README.md
 4f8162b883a271b812a8cf6df76269325668c971b628e83e29d522d01d474bbf  ./mcp-servers/isap-eli-example/fixtures.json
-75c53ed4a0b3da992d17210dde1622b9814efaeeebc90c9e6f2c0711ab8a6e6d  ./mcp-servers/isap-eli-example/isap-eli-mcp-server.js
-1726cf572a581b266afe6a54cd71281766bb37471eedcb921f5132dd9c5e8d93  ./mcp-servers/isap-eli-example/test_normalizacja.mjs
+0d1b9880499be065d0c3f723e3d96e0ed60386cfd4a38e3f140a3ab5dc8650f3  ./mcp-servers/isap-eli-example/isap-eli-mcp-server.js
+c63a959bf221396c61a8af6fd1343e047fe281ff6addc783fef069f708cef932  ./mcp-servers/isap-eli-example/test_normalizacja.mjs
 9debc648200f3819ee1f4853c903eadfe7db2e020a0355a2244517b9303e30f6  ./mcp-servers/kio-example/README.md
 9aeee7dfba7ddef5aabd7039fb7043fc27ff94149afcef632bb35b69eb18b42b  ./mcp-servers/kio-example/fixtures/uzp.json
 0f9bd865314177ea3d850954c6e6f4e0b3e7325f80adc8264b81c07ff1992608  ./mcp-servers/kio-example/kio-mcp-server.js
@@ -186,7 +186,7 @@ ffb41a29f7192a9f4939da48f6eec469aafe0eaa70d7d96a33bd48f0da86b73e  ./mcp-servers/
 f516617dbeb8440625f4253f69a16d82523f778d35cfd8a4f3f867088f92fd3e  ./mcp-servers/wl-example/fixtures/wl.json
 4bc4ac0bca2bc66ce72e62876ed21dbfd993f6ef4591bb6fa28c0d8c66ca5e67  ./mcp-servers/wl-example/test_normalizacja.mjs
 1bdd86d0ab8bfb6e3814aabe7a163156531d0e209af6eea1372baae67d08dc65  ./mcp-servers/wl-example/wl-mcp-server.js
-5e3503bbed7b99594b5e12d6b355ea896b0eee0c30aef69775f94da7e3822d15  ./mcp-servers/wspolne/akt-pdf.mjs
+8130528142a83c5e2c823c490d6334b47e554d14452528469242ee248be9ec43  ./mcp-servers/wspolne/akt-pdf.mjs
 18ddf5a99c394678a29cd4ab4a86e3f4fc0cbbf62fc477a74729d36a60eb9b87  ./mcp-servers/wspolne/budzet.mjs
 9c6eaac5509528bd5c6a9a57d5ce753b590fa2ad9c21e8a300cec6701e678535  ./mcp-servers/wspolne/formularz.mjs
 fd4f72fb54f4b3d6570485da18b042031a768e1253951062c4c92da6768da3a7  ./mcp-servers/wspolne/sesja-przegladarki.mjs
