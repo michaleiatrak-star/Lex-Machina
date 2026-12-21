@@ -45,6 +45,7 @@ import dnsP from "node:dns/promises";
 import net from "node:net";
 import tls from "node:tls";
 import { sygnal, owinSerwer, budzetWyczerpany, pozostalyBudzet } from "../wspolne/budzet.mjs";
+import { KOLIZJE } from "./kolizje-dane.mjs";
 import {
   articleFootnotes, articleWording, documentBodySize, documentWords, extractPageFootnotes, joinLineItems, normalizeArticleId,
   repairDzuPdfEncoding, splitArticles, splitParagraphs, stripPdfPageHeaders, stripTrailingHeadings,
@@ -1198,13 +1199,44 @@ export function odeslania(tresc, obw, artykul, sciezka, dzien, max = 10) {
   return { lista, pominiete };
 }
 
+// ── Lex specialis (zgł. 2026-12-21): klauzule kolizyjne innych ustaw wobec czytanego artykułu. Odczyt art. 556 k.c.
+// nie mówił nic o art. 43a u.p.k., który dla umów z konsumentem wyłącza „przepisy księgi trzeciej tytułu XI działu II”
+// k.c. Wyłączenie siedzi w ustawie szczególnej, więc wykrywa je tylko indeks wszystkich aktów: budowany w aplikacji
+// (lex-runtime src/collision-clauses.ts) z kopii ELI i eksportowany tutaj (kolizje-dane.mjs, collision-export.ts).
+const RODZAJ_KOLIZJI = { w: "wyłączenie", p: "stosowanie posiłkowe", o: "odesłanie" };
+/** „556[1]” (zapis serwera) → „556¹” (zapis indeksu aplikacji). */
+export const idArtykuluIndeksu = (n) => String(n).replace(/\[(\d+)([a-z]*)\]$/u, (m, d, l) => [...d].map((c) => "⁰¹²³⁴⁵⁶⁷⁸⁹"[Number(c)]).join("") + l);
+/** Klucz tytułu jak w aplikacji: „kodeks cywilny”, „o prawach konsumenta”. */
+export function kluczTytulu(tytul) {
+  const t = String(tytul ?? "").replace(/\s+/g, " ").trim().replace(/\.$/, "");
+  const kodeks = /[–-]\s*(Kodeks\s+[\p{L} ]+?)\s*$/u.exec(t);
+  if (kodeks) return kodeks[1].toLowerCase();
+  const przedmiot = /tekstu\s+ustawy\s*(?:[–-]\s*)?(.+)$/iu.exec(t);
+  return przedmiot ? przedmiot[1].toLowerCase() : null;
+}
+/** Klauzule innych aktów sięgające artykułu (pierwsze trafienie: ELI źródła tekstu, ELI bazowe, tytuł). */
+export function kolizjeArtykulu({ eliZrodla, eliBazowy, tytul, artykul }, dane = KOLIZJE) {
+  const id = [eliZrodla, eliBazowy, kluczTytulu(tytul)].map((k) => (k ? dane.keys[k] : undefined)).find((x) => x !== undefined);
+  if (id === undefined) return null;
+  const cel = dane.targets[id];
+  const art = idArtykuluIndeksu(artykul);
+  const trafienia = cel.clauses.filter((c) => !c.a || c.a.includes(art)).slice(0, 10);
+  if (!trafienia.length) return null;
+  return {
+    akt_w_indeksie: cel.eli, stan_indeksu: dane.generated,
+    z_innych_aktow: trafienia.map((c) => ({ rodzaj: RODZAJ_KOLIZJI[c.k], akt: c.s[1], eli: c.s[0], artykul: c.s[2], siega: c.a ? (c.a.length === 1 ? "artykuł" : "jednostka") : "cały akt", fragment: c.f })),
+    klauzul_calego_aktu: cel.wholeAct,
+  };
+}
+
 registerTool("isap_tekst", {
   title: "Treść aktu (obowiązujące brzmienie) — artykuł, wyszukiwanie, strona",
   description: "Treść z PDF AKTUALNEGO tekstu jednolitego (automatyczne przejście z pozycji pierwotnej). `artykul` = artykuł albo jednostka ('16 ust. 1 pkt 11': tylko ona, z kontekstem rodziców); cały " +
     "artykuł (np. '118', '385^1'); `szukaj` = fragmenty; bez nich strona 20 000 znaków od `offset`. Zwraca też, czego " +
     "t.j. nie obejmuje (pkt 2 obwieszczenia) i akty zmieniające ogłoszone po t.j. Z `na_dzien`: `ustalenie_na_dzien` = " +
     "potwierdzone_brak_nowelizacji (bez zmian od t.j. do tego dnia). Akt jednorazowy: brzmienie z flagą `akt_jednorazowy` i ostrzeżeniem. " +
-    "Umowa międzynarodowa: OUT_OF_SCOPE (PDF dwujęzyczny w dwóch kolumnach), wiążący PDF pod url_zrodlowy.",
+    "Umowa międzynarodowa: OUT_OF_SCOPE (PDF dwujęzyczny w dwóch kolumnach), wiążący PDF pod url_zrodlowy. " +
+    "Z `artykul`: `lex_specialis` = przepisy innych ustaw, które ten artykuł wyłączają, stosują posiłkowo albo do niego odsyłają.",
   inputSchema: {
     eli: z.string().regex(/^(DU|MP)\/\d{4}\/\d{1,5}$/).describe("ELI aktu bazowego albo obwieszczenia t.j., np. DU/1964/93"),
     artykul: z.string().max(40).optional().describe("Artykuł albo jednostka: '118', '385^1', '16 ust. 1 pkt 11', '148 § 2 pkt 1'"), szukaj: z.string().min(3).max(120).optional(),
@@ -1439,6 +1471,12 @@ async function tekstAktu({ eli, artykul, szukaj, offset, wersja, na_dzien, histo
       if (result.jednostki.length >= 400) uw.push("Lista jednostek ucięta do 400 kluczy: zawęź `artykul` do ustępu.");
     }
     if (artykul && result.tresc) {
+      const kol = kolizjeArtykulu({ eliZrodla: zrodlo.eli, eliBazowy: eli, tytul: zrodlo.tytul_lub_nazwa ?? meta.title, artykul: result.artykul ?? normalizujNumerArt(artykul) });
+      if (kol) {
+        result.lex_specialis = kol;
+        uw.push(`⚠️ Lex specialis: ${kol.z_innych_aktow.length} przepis(y) innych ustaw wyłączają albo modyfikują ten artykuł w swoim zakresie (lex_specialis; indeks z kopii ELI z ${kol.stan_indeksu}) — ` +
+          "przed zastosowaniem przeczytaj je (isap_tekst z ich eli i artykułem) i ustal, czy stan faktyczny mieści się w ich zakresie. Brak wpisu nie dowodzi braku przepisu szczególnego.");
+      }
       const ods = odeslania(result.tresc, obw, result.artykul, sciezka, na_dzien ?? dzisWarszawa());
       if (ods.pominiete.length) result.odeslania_pominiete = ods.pominiete;
       if (ods.lista.length) {

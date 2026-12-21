@@ -135,6 +135,13 @@ SZUKANE ZWROTY (lista otwarta, nie wyczerpująca):
 ODCZYTAJ dla aktu głównego, w wersji na datę zdarzenia:
   (a) listę aktów ZMIENIAJĄCYCH i ODSYŁAJĄCYCH (ELI: /references) —
       narzędzie robi to deterministycznie, patrz §6;
+  (a2) KLAUZULE KOLIZYJNE INNYCH USTAW wobec artykułu — pole `lex_specialis`
+      w `isap_tekst` (czat) albo `lexSpecialis` w `read_core_law_article`
+      (aplikacja): wyłączenia („nie stosuje się przepisów … Kodeksu …”),
+      stosowanie posiłkowe i odesłania odczytane z tekstów wszystkich aktów
+      kopii ELI (np. art. 556 k.c. ← art. 43a u.p.k.). Każdy wpis przeczytaj
+      w źródle i rozstrzygnij zakres; brak wpisu NIE zamyka (b1)/(b2) —
+      indeks obejmuje tylko akty kopii i klauzule z nazwą aktu;
   (b1) OŚ STRONY CHRONIONEJ — czy na datę zdarzenia obowiązywał akt
       SEKTOROWY regulujący ten sam stosunek dla tej kategorii strony?
       (konsument · pacjent · pracownik · rolnik · najemca · inwestor ·

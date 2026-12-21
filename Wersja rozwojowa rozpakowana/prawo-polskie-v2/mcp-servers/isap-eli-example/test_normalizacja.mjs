@@ -405,3 +405,16 @@ import { jestAktemJednorazowym, odmowaUmowyMiedzynarodowej, ustalenieNaDzien } f
   assert.strictEqual(ustalenieNaDzien([{ eli: "DU/2025/200", ogloszono: "2025-02-01", wejscie_w_zycie: "2025-03-01" }], "2025-06-01", "DU 2025 poz. 100", "2025-01-20"), null);
   assert.strictEqual(ustalenieNaDzien(null, "2025-06-01", "x", null), null);
   console.log("OK: na dzień — „bez zmian” tylko bez nowelizacji w życie od t.j. do tego dnia"); }
+
+import { kolizjeArtykulu, idArtykuluIndeksu, kluczTytulu } from "./isap-eli-mcp-server.js";
+{ assert.strictEqual(idArtykuluIndeksu("556[1]"), "556¹");
+  assert.strictEqual(kluczTytulu("Obwieszczenie Marszałka Sejmu ... w sprawie ogłoszenia jednolitego tekstu ustawy - Kodeks cywilny"), "kodeks cywilny");
+  const tytul = "Obwieszczenie Marszałka Sejmu ... w sprawie ogłoszenia jednolitego tekstu ustawy - Kodeks cywilny";
+  // KC z innego t.j. niż w indeksie: trafienie po tytule
+  const k556 = kolizjeArtykulu({ eliZrodla: "DU/2027/1", eliBazowy: "DU/1964/93", tytul, artykul: "556" });
+  assert.ok(k556.z_innych_aktow.some((c) => c.rodzaj === "wyłączenie" && c.artykul === "43a" && /o prawach konsumenta/.test(c.akt)), "art. 556 k.c. ← art. 43a u.p.k.");
+  const k535 = kolizjeArtykulu({ eliZrodla: "DU/2026/795", eliBazowy: "DU/2026/795", tytul, artykul: "535" });
+  assert.ok(!(k535?.z_innych_aktow ?? []).some((c) => c.artykul === "43a"), "art. 535 k.c. (dział I) bez art. 43a u.p.k.");
+  const k720 = kolizjeArtykulu({ eliZrodla: "DU/2026/795", eliBazowy: null, tytul, artykul: "720[3]" });
+  assert.ok(k720.z_innych_aktow.some((c) => /kredycie konsumenckim/.test(c.akt) && c.siega === "jednostka"), "art. 720³ k.c. ← u.k.k.");
+  console.log("OK: lex specialis — art. 556 k.c. ← art. 43a u.p.k., art. 720³ ← u.k.k., art. 535 bez wpisu"); }
