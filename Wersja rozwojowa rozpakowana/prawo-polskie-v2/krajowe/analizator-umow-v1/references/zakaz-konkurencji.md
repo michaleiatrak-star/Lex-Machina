@@ -556,6 +556,40 @@ karą umowną, analogicznie do zakazu konkurencji B2B z I.1a.
 
 ---
 
+### PUŁAPKA ZK-12 — Raport o przestrzeganiu zakazu (B2B) z bezterminowym wstrzymaniem zapłaty (MEDIUM RISK, dodane 2026-12-21)
+
+*Źródło merytoryczne: commercial-legal-pl (A. Piotrowski, Apache-2.0), baza klauzul 13, commity f1d3ff3, 2203caf. Kwalifikator odczytany z lokalnej kopii ELI: ustawa o przeciwdziałaniu nadmiernym opóźnieniom w transakcjach handlowych, t.j. Dz.U. 2023 poz. 1790 (kopia 2026-11-05).*
+
+```
+PROBLEM:
+  „Niezłożenie oświadczenia o przestrzeganiu zakazu uprawnia Zamawiającego
+  do wstrzymania wynagrodzenia do czasu złożenia oświadczenia" — bez wezwania
+  i bez limitu czasu, także za usługi już wykonane.
+
+RYZYKO:
+  W transakcji handlowej po spełnieniu świadczenia i braku zapłaty w terminie
+  umownym wierzycielowi przysługują odsetki ustawowe za opóźnienie w
+  transakcjach handlowych bez wezwania (art. 7 ust. 1 ustawy o przeciwdziałaniu
+  nadmiernym opóźnieniom). Bezterminowe zatrzymanie zapłaty za wykonane usługi
+  jest podatne na zarzut opóźnienia i sporne.
+
+ZALECENIE (wzór):
+  Wykonawca składa pisemne oświadczenie o przestrzeganiu zakazu konkurencji
+  za każdy okres rozliczeniowy w terminie [___] dni od jego zakończenia,
+  a po zakończeniu Umowy — za każdy kwartał obowiązywania zakazu. W razie
+  niezłożenia oświadczenia Zamawiający wezwie do jego złożenia w terminie
+  [7] dni; do czasu złożenia może wstrzymać zapłatę wynagrodzenia za bieżący
+  okres, nie dłużej niż przez [30] dni. Oświadczenie niezgodne z prawdą
+  uprawnia do rozwiązania Umowy ze skutkiem natychmiastowym i do kary
+  umownej określonej w § [___] (zob. ZK-3).
+
+UWAGA: w umowie o pracę ten wzór nie ma zastosowania: wynagrodzenie
+  wypłaca się w stałym, ustalonym z góry terminie (art. 85 § 1 KP),
+  a potrącenia tylko w granicach art. 87 KP; pobierz brzmienie z ELI.
+```
+
+---
+
 ## I.4 ANALIZA ODRĘBNEJ UMOWY O ZAKAZIE KONKURENCJI
 
 ### I.4.1 Checklista formalna (UoP)

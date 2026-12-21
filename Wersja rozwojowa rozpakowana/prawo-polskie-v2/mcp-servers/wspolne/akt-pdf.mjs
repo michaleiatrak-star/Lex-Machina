@@ -1,5 +1,5 @@
 // WYGENEROWANE z aplikacji Lex Machina (app/lex-runtime/src: pdf-text-extractor.ts, core-law-index.ts,
-// core-law-footnotes.ts, source-anchor.ts; commit bc5aac5) — nie edytować ręcznie.
+// core-law-footnotes.ts, source-anchor.ts; commit 01496b0) — nie edytować ręcznie.
 // Ten sam odczyt PDF t.j. co RAG aplikacji (wiersze z geometrii, przypisy, brzmienie obowiązujące).
 // Regeneracja: w aplikacji `npm run build:akt-pdf` (app/lex-runtime/scripts/akt-pdf.entry.ts).
 
@@ -78,6 +78,15 @@ function joinLineItems(items, markSmall = false, documentBody = 0) {
   }
   return out;
 }
+
+// src/rag-location.ts
+import path from "node:path";
+var ROOT_SUBDIR = {
+  caseLaw: path.join("LexMachina", "case-law-db"),
+  coreLaw: path.join("LexMachina", "core-law"),
+  training: path.join("LexMachina", "bielik-training"),
+  localAi: path.join("LexMachina", "local-ai")
+};
 
 // src/warsaw-date.ts
 var WARSAW_DATE = new Intl.DateTimeFormat("sv-SE", {
@@ -171,6 +180,36 @@ var FRESHNESS_MAX_AGE_MS = 7 * 24 * 60 * 60 * 1e3;
 var STOPWORDS = new Set(
   "a aby albo ale bez by byc byl byla bylo czy dla do gdy gdzie i ich ile im jak jaka jakie jaki jest jestem jego jej juz ktora ktore ktory kto lub ma mam mi moge moze mozna na nad nie niz o od oraz po pod przez przy sa sie so ta tak tego tej to tu ty w we wiec z za ze zeby zgodnie art ust pkt lit par paragraf ustawa ustawy kodeks kodeksu prosze czym jesli jezeli co mnie moj moja moje".split(" ")
 );
+
+// src/polish-dates.ts
+var MONTH_NUMBER = {
+  stycznia: 1,
+  lutego: 2,
+  marca: 3,
+  kwietnia: 4,
+  maja: 5,
+  czerwca: 6,
+  lipca: 7,
+  sierpnia: 8,
+  wrze\u015Bnia: 9,
+  wrzesnia: 9,
+  pa\u017Adziernika: 10,
+  pazdziernika: 10,
+  listopada: 11,
+  grudnia: 12
+};
+var MONTH_WORDS = "stycznia|lutego|marca|kwietnia|maja|czerwca|lipca|sierpnia|wrze[s\u015B]nia|pa[z\u017A]dziernika|listopada|grudnia";
+function monthNumber(word) {
+  return MONTH_NUMBER[word.toLocaleLowerCase("pl")] ?? null;
+}
+function isoDate(year, month, day) {
+  const [y, m, d] = [Number(year), Number(month), Number(day)];
+  if (!Number.isInteger(y) || !Number.isInteger(m) || !Number.isInteger(d) || y < 1e3 || y > 2999 || m < 1 || m > 12 || d < 1) return null;
+  const date = new Date(Date.UTC(y, m - 1, d));
+  if (date.getUTCMonth() !== m - 1 || date.getUTCDate() !== d) return null;
+  return `${y}-${String(m).padStart(2, "0")}-${String(d).padStart(2, "0")}`;
+}
+var WORD_DATE = new RegExp(String.raw`(?<!\d)(\d{1,2})\s+(${MONTH_WORDS})\s+(\d{4})(?!\d)`, "giu");
 
 // src/core-law-footnotes.ts
 var NOTE_START = /^(\d{1,3})\)\s+(?=\p{Lu})/u;
@@ -274,25 +313,9 @@ function articleFootnotes(text, footnotes) {
   );
   return { text: cleaned.replace(/[ \t]{2,}/g, " ").replace(/ +\n/g, "\n"), notes };
 }
-var MONTHS = {
-  stycznia: 1,
-  lutego: 2,
-  marca: 3,
-  kwietnia: 4,
-  maja: 5,
-  czerwca: 6,
-  lipca: 7,
-  sierpnia: 8,
-  wrze\u015Bnia: 9,
-  pa\u017Adziernika: 10,
-  listopada: 11,
-  grudnia: 12
-};
 function futureDate(note) {
   const match = /[Ww]ejd(?:zie|ą) w życie z dniem (\d{1,2}) (\p{L}+) (\d{4}) r\./u.exec(note);
-  const month = match ? MONTHS[match[2].toLocaleLowerCase("pl")] : void 0;
-  if (!match || !month) return null;
-  return `${match[3]}-${String(month).padStart(2, "0")}-${match[1].padStart(2, "0")}`;
+  return match ? isoDate(match[3], monthNumber(match[2]) ?? 0, match[1]) : null;
 }
 var ACT_ENTRY_CLAUSE = /któr[aey] (?:weszł[ay]|wchodzi|wchodzą|wejdzie|wejdą) w życie z dniem \d{1,2} \p{L}+ \d{4} r\./gu;
 function noteDate(note, footnotes, depth = 0) {
@@ -976,6 +999,28 @@ function splitArticles(text) {
   });
   return { order, articles, repeats };
 }
+function splitParagraphs(text) {
+  const marks = [...text.matchAll(/(?:^|\n)[ \t]*§[ \t]*(\d+[a-z]{0,4})(?:[ \t]*\[[ \t]*(\d+)[ \t]*\]|([¹²³⁴⁵⁶⁷⁸⁹⁰]+))?[ \t]?\.(?=\s)/gu)].map((match) => {
+    const sup = match[2] ? [...match[2]].map((digit) => "\u2070\xB9\xB2\xB3\u2074\u2075\u2076\u2077\u2078\u2079"[Number(digit)]).join("") : match[3] ?? "";
+    return { id: `\xA7${match[1]}${sup}`, start: match.index + (match[0].startsWith("\n") ? 1 : 0) };
+  });
+  const order = [];
+  const articles = {};
+  if (!marks.length) return { order, articles };
+  const annexes = [...text.matchAll(/\n[ \t]*(?:Załącznik|ZAŁĄCZNIK)(?:[ \t]+(?:nr|Nr|NR)[ \t]*(\d+[a-z]?))?\b/gu)].filter((match) => match.index > marks[0].start).map((match) => ({ id: `za\u0142\u0105cznik${match[1] ? `nr${match[1].toLocaleLowerCase("pl")}` : ""}`, start: match.index + 1 }));
+  const firstAnnex = annexes[0]?.start ?? text.length;
+  marks.filter((mark) => mark.start < firstAnnex).forEach((mark, index, own) => {
+    if (articles[mark.id] !== void 0) return;
+    articles[mark.id] = text.slice(mark.start, own[index + 1]?.start ?? firstAnnex).trim();
+    order.push(mark.id);
+  });
+  annexes.forEach((annex, index) => {
+    if (articles[annex.id] !== void 0) return;
+    articles[annex.id] = text.slice(annex.start, annexes[index + 1]?.start ?? text.length).trim();
+    order.push(annex.id);
+  });
+  return { order, articles };
+}
 var PERMANENT_RETRY_MS = 24 * 60 * 60 * 1e3;
 export {
   SMALL_LINE_MARK,
@@ -990,6 +1035,7 @@ export {
   normalizeArticleId,
   repairDzuPdfEncoding,
   splitArticles,
+  splitParagraphs,
   stripPdfPageHeaders,
   stripTrailingHeadings
 };

@@ -365,3 +365,16 @@ Prezydent Rzeczypospolitej Polskiej: K. Nawrocki`;
   assert.match(wniosekDiagnozyEli(f5, f5), /Oba hosty odmawiają/u);
   assert.match(wniosekDiagnozyEli({ dns: { ok: false } }, { dns: { ok: false } }), /DNS/u);
   console.log("OK: isap_diagnoza — rozpoznanie odmowy F5 i wniosek z obu hostów (zgł. #180 pkt 3)"); }
+
+// Rozporządzenie: paragraf jako jednostka główna (legal-cite-pl 2026-10-28; 2026-12-21).
+{ const { parsujPowolanie, jednostkaZArtykulu } = await import("./isap-eli-mcp-server.js");
+  assert.deepStrictEqual(parsujPowolanie("§ 5 ust. 2 pkt 1"), { artykul: "§5", sciezka: [["ust", "2"], ["pkt", "1"]] });
+  assert.deepStrictEqual(parsujPowolanie("§ 2 [1]"), { artykul: "§2[1]", sciezka: [] });
+  const ROZ = "ROZPORZĄDZENIE MINISTRA\nNa podstawie art. 1 ustawy zarządza się, co następuje:\n§ 1. Rozporządzenie określa zakres danych.\n§ 2. 1. Dane sporządza się według wzoru.\n2. Dane obejmują:\n1) informacje ogólne;\n2) wykaz umów.\n§ 2 [1] . Dane przekazuje się elektronicznie.\n§ 3. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.\nZałącznik nr 1\nWZÓR\n§ 1. Powtórzony numer w załączniku.";
+  assert.strictEqual(wytnijArtykul(ROZ, "§ 1"), "§ 1. Rozporządzenie określa zakres danych.");
+  assert.strictEqual(wytnijArtykul(ROZ, "3"), "§ 3. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.", "„3” w rozporządzeniu to § 3, bez załącznika");
+  assert.strictEqual(wytnijArtykul(ROZ, "§2[1]"), "§ 2[1]. Dane przekazuje się elektronicznie.");
+  assert.match(wytnijArtykul(ROZ, "załącznik nr 1"), /^Załącznik nr 1\nWZÓR/u);
+  const ust2 = jednostkaZArtykulu(wytnijArtykul(ROZ, "§ 2"), [["ust", "2"], ["pkt", "2"]]);
+  assert.strictEqual(ust2.tresc, "2) wykaz umów.");
+  console.log("OK: rozporządzenie — § jako jednostka główna, § n¹, „5” = § 5, załącznik osobno, ustęp paragrafu"); }

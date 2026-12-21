@@ -33,6 +33,25 @@ Kolejność przeglądu dla każdego typu: (1) kwalifikacja — czy nazwa odpowia
 | Grunt rolny | sprawdź ustawę o kształtowaniu ustroju rolnego (pierwokup dzierżawcy, KOWR) → DR-10 | — |
 | Użyczenie | zwrot przed terminem, gdy rzecz potrzebna użyczającemu z przyczyn nieprzewidzianych; roszczenia — 1 rok od zwrotu | 716, 719 |
 
+### B.1 Udostępnienie lokalu w umowie głównej (delegowanie, biuro dla wykonawcy) — dodane 2026-12-21
+
+*Kwalifikatory odczytane z lokalnej kopii ELI: KC t.j. Dz.U. 2026 poz. 795 (2026-11-19), u.o.p.l. t.j. Dz.U. 2023 poz. 725 (2026-11-05), KPC t.j. Dz.U. 2026 poz. 468 (2026-11-19). Źródło merytoryczne: commercial-legal-pl (A. Piotrowski, Apache-2.0), baza klauzul 04 i 18, commity 375bece, f1d3ff3.*
+
+| Punkt | Treść | Przepis |
+|---|---|---|
+| Kwalifikacja | nieodpłatne udostępnienie lokalu na czas umowy głównej = użyczenie, nie najem; nazwa nie przesądza — odpłatność albo brak związku z umową główną → ryzyko przekwalifikowania na najem | 710 KC; 659 KC |
+| Ochrona lokatorska | „brak stosowania u.o.p.l.” w umowie nie działa: lokatorem jest też osoba używająca lokalu na innym tytule niż własność (biorący w użyczenie) | art. 2 ust. 1 pkt 1 u.o.p.l. |
+| Lokal roboczy / hotel | biuro, warsztat, magazyn — poza u.o.p.l. (nie służy potrzebom mieszkaniowym); pomieszczenie do krótkotrwałego pobytu — poza u.o.p.l.; liczy się rzeczywisty charakter, nie nazwa obiektu | art. 2 ust. 1 pkt 4 u.o.p.l. |
+| Mieszkanie | ocena ochrony przy opróżnianiu; wyroku nakazującego opróżnienie nie wykonuje się od 1 listopada do 31 marca bez wskazania lokalu do przekwaterowania (wyjątki — art. 17) | art. 16, 17 u.o.p.l.; 1046 KPC |
+| Zwrot przed terminem | użyczający może żądać zwrotu, gdy lokal stanie się mu potrzebny z powodów nieprzewidzianych przy zawarciu, także przy czasie oznaczonym | 716 KC |
+| Zwrot lokalu i rzeczy | **ryzyko:** klauzula „opróżnienie na koszt korzystającego, rzeczy nieodebrane w 7 dni — utylizacja”. Nie wolno samowolnie naruszać posiadania; naruszenie daje roszczenie o przywrócenie stanu; rzecz nieodebrana nie jest porzucona bez zamiaru wyzbycia się własności; przy odmowie wydania — powództwo o wydanie i egzekucja | 342, 344 § 1, 180 KC; 1046 KPC |
+
+Wzór (do dostosowania):
+
+> Udostępnienie lokalu [Korzystającemu] następuje nieodpłatnie, wyłącznie w celu wykonywania Umowy głównej i na czas jej trwania. Strony nie zawierają umowy najmu ani dzierżawy; do udostępnienia stosuje się przepisy o użyczeniu (art. 710 i n. KC). Najpóźniej w dniu zakończenia Umowy głównej [Korzystający] zabierze wniesione rzeczy i wyda lokal w stanie niepogorszonym, z uwzględnieniem zużycia wynikającego z prawidłowego używania; wydanie Strony potwierdzą protokołem zdawczo-odbiorczym. Jeżeli w lokalu pozostaną rzeczy [Korzystającego], [Udostępniający] wezwie go do ich odbioru w terminie [___] dni, wskazując miejsce i godziny odbioru; do czasu odbioru przechowuje je na koszt [Korzystającego].
+
+Przed powołaniem przepisu w umowie lub opinii pobierz brzmienie z ELI na dzień umowy.
+
 ## C. Komis, przewóz, spedycja, przechowanie, skład (art. 765–859¹)
 
 | Punkt | Treść | Przepis |

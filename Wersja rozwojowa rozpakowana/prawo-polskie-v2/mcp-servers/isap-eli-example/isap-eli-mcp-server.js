@@ -47,7 +47,7 @@ import tls from "node:tls";
 import { sygnal, owinSerwer, budzetWyczerpany, pozostalyBudzet } from "../wspolne/budzet.mjs";
 import {
   articleFootnotes, articleWording, documentBodySize, documentWords, extractPageFootnotes, joinLineItems, normalizeArticleId,
-  repairDzuPdfEncoding, splitArticles, stripPdfPageHeaders, stripTrailingHeadings,
+  repairDzuPdfEncoding, splitArticles, splitParagraphs, stripPdfPageHeaders, stripTrailingHeadings,
 } from "../wspolne/akt-pdf.mjs";
 
 const ELI_BASE_URL = "https://api.sejm.gov.pl/eli/acts"; // ✅ zweryfikowane wobec żywego API 2026-09-27g
@@ -796,7 +796,12 @@ const dzisWarszawa = () => new Intl.DateTimeFormat("sv-SE", { timeZone: "Europe/
 /** Podział załącznika na artykuły (raz na dokument). Nagłówki: „Art. 11[1].”, „Art. 6 1 .”, zakresy
  * „Art. 133–142.”; artykuł drukowany kilkakrotnie (brzmienie obecne i przyszłe) zostaje z wydrukami. */
 function artykulyDokumentu(dok) {
-  if (!dok.podzial) dok.podzial = splitArticles(dok.zalacznik);
+  if (!dok.podzial) {
+    const art = splitArticles(dok.zalacznik);
+    // Rozporządzenie: jednostką główną jest paragraf („§ 5.”), a załączniki osobno (zgłoszenie
+    // legal-cite-pl 2026-10-28; w kopii aplikacji 2440 z 2444 rozporządzeń było bez jednostek).
+    dok.podzial = art.order.length ? art : { ...splitParagraphs(dok.zalacznik), repeats: {}, paragrafy: true };
+  }
   return dok.podzial;
 }
 
@@ -807,8 +812,11 @@ export const zwartyIndeks = (t) => String(t ?? "").replace(/\s*\[\s*(\d+[a-z]{0,
 /** Cały artykuł w brzmieniu obowiązującym w dniu `dzis`, rozstrzygniętym z odnośników
  * („Obowiązuje do wejścia w życie zmiany…”, „Dodany … wejdzie w życie z dniem …”). null = brak. */
 export function artykulObowiazujacy(dok, numer, dzis = dzisWarszawa()) {
-  const { articles, repeats } = artykulyDokumentu(dok);
-  const id = normalizeArticleId(String(numer).replace(/^art\.?\s*/i, ""));
+  const { articles, repeats, paragrafy } = artykulyDokumentu(dok);
+  let id = normalizeArticleId(String(numer).replace(/^art\.?\s*/i, ""))
+    .replace(/^§(\d+[a-z]{0,4})\[(\d+)\]$/u, (_, n, d) => `§${n}${[...d].map((c) => "⁰¹²³⁴⁵⁶⁷⁸⁹"[Number(c)]).join("")}`);
+  // W rozporządzeniu „5” to § 5.
+  if (paragrafy && !articles[id] && articles[`§${id}`]) id = `§${id}`;
   if (!articles[id]) return null;
   const wydruki = [articles[id], ...(repeats[id] ?? [])].map(stripTrailingHeadings);
   const oznaczony = wydruki.join("\n");
@@ -859,6 +867,14 @@ const poNumerze = (a, b) => { const [x, y] = [kluczNumeru(a), kluczNumeru(b)]; r
 /** „art. 16 ust. 1 pkt 11 lit. a” → { artykul: "16", sciezka: [["ust","1"],["pkt","11"],["lit","a"]] }. */
 export function parsujPowolanie(tekst) {
   let t = String(tekst ?? "").trim().replace(/^art\.?\s*/i, "");
+  // „§ 5 ust. 2 pkt 1” rozporządzenia: paragraf jest jednostką główną („§5”), dalej jak w artykule.
+  const par = /^§\s*(\d+[a-z]{0,4}(?:\s*\[\d+\]|[¹²³⁴⁵⁶⁷⁸⁹⁰]+)?)/u.exec(t);
+  if (par) {
+    const reszta = t.slice(par[0].length);
+    const sciezka = [];
+    for (const x of reszta.matchAll(/(ust\.?|pkt|lit\.?)\s*(\d+[a-z]*|[a-z]{1,2})/giu)) sciezka.push([x[1].toLowerCase().replace(".", ""), x[2]]);
+    return { artykul: `§${par[1].replace(/\s+/gu, "")}`, sciezka };
+  }
   const m = /^(\S+?)(?=\s|§|$)/u.exec(t);
   const artykul = m ? m[1] : t;
   t = t.slice(artykul.length);
@@ -873,7 +889,8 @@ function drzewoArtykulu(tresc) {
   const korzen = { typ: "art", nr: null, wiersze: [], dzieci: [], koniec: [] };
   const stos = [korzen];
   const wiersze = String(tresc ?? "").split("\n");
-  wiersze[0] = wiersze[0].replace(/^Art\.\s*\S+?\.\s*/u, "");
+  // Nagłówek jednostki głównej: „Art. 5.” albo w rozporządzeniu „§ 5.” (dalej ustępy tego paragrafu).
+  wiersze[0] = wiersze[0].replace(/^(?:Art\.\s*\S+?\.|§\s*\d+[a-z]*(?:\s*\[\d+\]|[¹²³⁴⁵⁶⁷⁸⁹⁰]+)?\s?\.)\s*/u, "");
   for (const w of wiersze) {
     const linia = w.trim();
     let wezel = null;
