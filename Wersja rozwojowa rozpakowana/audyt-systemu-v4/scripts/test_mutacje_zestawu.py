@@ -97,7 +97,7 @@ MUTACJE = [
     ("T50", "check_jurysdykcja.py", lambda R: [R], "klucz JUR: spoza manifestu jurysdykcji",
      lambda R: _sub(R / "analizator-dowodow-v3/modules/MD5-terminy.md", "view JUR:terminy-procesowe", "view JUR:nie-ma-takiego-klucza")),
     ("T50", "check_jurysdykcja.py", lambda R: [R], "moduł klucza JUR: usunięty z pakietu jurysdykcji",
-     lambda R: (R / "prawo-polskie-v2/krajowe/analizator-dowodow-v3/modules/MP10-koszty.md").unlink()),
+     lambda R: (R / "prawo-polskie-moduly-v1/krajowe/analizator-dowodow-v3/modules/MP10-koszty.md").unlink()),
     ("T50", "check_jurysdykcja.py", lambda R: [R], "dostawca jurysdykcji bez katalogu konektorów",
      lambda R: _sub(R / "prawo-polskie-v2/JURYSDYKCJA.md", "| `konektory` | `prawo-polskie-v2/mcp-servers` |", "| `konektory-usuniete` | `x` |")),
     ("T51", "check_gauntlet_akceptacja.py", lambda R: ["--repo-root", R], "reguła izolacji recenzenta usunięta z MOD-PEER-REVIEW",
@@ -164,10 +164,10 @@ MUTACJE = [
                 _sub(R / "audyt-systemu-v4/SKILL.md", "  - scripts/check_testy_skilli.py\n",
                      "  - scripts/check_testy_skilli.py\n  - scripts/check_mutacja_poza_zestawem.py\n"))),
     ("T28", "check_wartosci_prawne.py", lambda R: ["--katalog", R, "--tylko-fail"], "nawrót znanego błędnego cytatu (art. 328¹)",
-     lambda R: (R / "prawo-polskie-v2/krajowe/pisma-proste-v2/references/SPF-SPG.md").write_text(
-         (R / "prawo-polskie-v2/krajowe/pisma-proste-v2/references/SPF-SPG.md").read_text(encoding="utf-8") + "\nWniosek z art. 328¹ KPC.\n", encoding="utf-8")),
+     lambda R: (R / "prawo-polskie-moduly-v1/krajowe/pisma-proste-v2/references/SPF-SPG.md").write_text(
+         (R / "prawo-polskie-moduly-v1/krajowe/pisma-proste-v2/references/SPF-SPG.md").read_text(encoding="utf-8") + "\nWniosek z art. 328¹ KPC.\n", encoding="utf-8")),
     ("T32", "check_tabele_satelickie.py", lambda R: ["--repo-root", R], "plik z rejestru tabel opłat nie istnieje",
-     lambda R: (R / "prawo-polskie-v2/krajowe/pisma-proste-v2/references/M6-oplaty.md").unlink()),
+     lambda R: (R / "prawo-polskie-moduly-v1/krajowe/pisma-proste-v2/references/M6-oplaty.md").unlink()),
     ("T36", "check_eli_extract.py", lambda R: ["--repo-root", R], "ekstraktor jednostek ELI zepsuty",
      lambda R: _sub(R / "shared/tools/eli_art_extract.py", "def wyciagnij(html: str, cytat: str) -> dict:\n",
                     "def wyciagnij(html: str, cytat: str) -> dict:\n    return {'status': 'NOT_FOUND'}\n")),

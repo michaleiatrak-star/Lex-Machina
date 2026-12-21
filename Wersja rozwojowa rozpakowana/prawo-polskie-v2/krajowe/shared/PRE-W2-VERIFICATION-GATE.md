@@ -198,7 +198,7 @@ KROK 1 — Identyfikacja strony każdej umowy:
   → Formuła ISU-5 [A] = akapit "Identyfikacja strony" do pisma
 
 KROK 2 — Scalenie pracodawców / kontrahentów (gdy KAT-II — seria z różnych podmiotów):
-  → view prawo-polskie-v2/krajowe/pisma-procesowe-v3/modules/MOD-PRACODAWCA-RZECZYWISTY.md
+  → view prawo-polskie-moduly-v1/krajowe/pisma-procesowe-v3/modules/MOD-PRACODAWCA-RZECZYWISTY.md
   → Wykonaj R1→R2→R3 (warstwy W1–W4) →R4→R5
   → ⛔ ZAKAZ przejścia do PRE-W2.D bez RAPORTU R5
 
@@ -230,7 +230,7 @@ w umowie 3 → trigger (ta sama liczba przy innej nazwie = anomalia wymagająca 
 Gdy PRE-W2.D wykryje ROZBIEŻNOŚĆ (KRS lub NIP z akt ≠ dane z rejestru):
 KROK 1: view prawo-polskie-v2/krajowe/shared/MOD-IDENTYFIKACJA-STRONY-UMOWY.md → ISU-1→ISU-5
          (kto jest stroną każdej umowy z osobna)
-KROK 2: view prawo-polskie-v2/krajowe/pisma-procesowe-v3/modules/MOD-PRACODAWCA-RZECZYWISTY.md → R1→R5
+KROK 2: view prawo-polskie-moduly-v1/krajowe/pisma-procesowe-v3/modules/MOD-PRACODAWCA-RZECZYWISTY.md → R1→R5
          (scalenie podmiotów — tylko gdy KAT-II — seria z różnych podmiotów)
 ⛔ ZAKAZ przejścia do PRE-W2.E bez zamkniętego ISU-5 i (jeśli KAT-II) R5
 

@@ -1153,8 +1153,8 @@ Kody: 0 = czysto (WARN dopuszczalne), 1 = FAIL, 2 = błąd wywołania.
 ### Wynik pierwszego przebiegu (2026-09-12f)
 
 410 plików. **31 trafień FAIL**, z czego **8 to realne, nienaprawione usterki**:
-`prawo-polskie-v2/krajowe/pisma-proste-v2/references/SPF-SPG.md` ×2 (zabezpieczenie z art. 69 zamiast art. 68 pkt 1),
-`prawo-polskie-v2/krajowe/pisma-proste-v2/references/SPB-zarzuty.md` ×2 i `pisma-proste-v2/SKILL.md` ×1 (opłata od zarzutów
+`prawo-polskie-moduly-v1/krajowe/pisma-proste-v2/references/SPF-SPG.md` ×2 (zabezpieczenie z art. 69 zamiast art. 68 pkt 1),
+`prawo-polskie-moduly-v1/krajowe/pisma-proste-v2/references/SPB-zarzuty.md` ×2 i `pisma-proste-v2/SKILL.md` ×1 (opłata od zarzutów
 z „art. 19 § 3" oraz termin 7 dni zamiast miesiąca), `dr-03` ×3
 (`art. 94 KPSW` bez odesłania do art. 506 § 1 KPK). Wszystkie naprawione
 w tej samej sesji; po naprawie **FAIL: brak**.

@@ -115,11 +115,11 @@ ustanawiająca (ten plik → przepis), nie plik satelicki.
 | `prawo-polskie-v2/krajowe/shared/oplaty/*.md` (7 plików) | **satelity WŁASNE rdzenia** — jedyne z właścicielem i mapą | ✅ objęte T29 |
 | `dr-12-.../modules/mod-KSCU-koszty-sadowe-i-pomoc-prawna.md` | opis ustawy i kwalifikator, **bez utrwalonych kwot** | ✅ zgodny — deleguje tutaj |
 | `dr-03-.../modules/mod-ustawa-oplaty-w-sprawach-karnych.md` | kanoniczny opis ustawy karnej art. 1–23 | ✅ zgodny — sekcja 5 tutaj jest wyciągiem |
-| `prawo-polskie-v2/krajowe/analizator-dowodow-v3/modules/MP10-koszty.md` | **baza katalogująca** — rodzaj opłaty i „za co" | ⚠️ warstwa 2 reguły kolejności; nie jest źródłem kwoty |
-| `prawo-polskie-v2/krajowe/pisma-proste-v2/references/M6-oplaty.md` | tabela robocza dla pism prostych | 🔧 naprawiona 2026-09-12 |
+| `prawo-polskie-moduly-v1/krajowe/analizator-dowodow-v3/modules/MP10-koszty.md` | **baza katalogująca** — rodzaj opłaty i „za co" | ⚠️ warstwa 2 reguły kolejności; nie jest źródłem kwoty |
+| `prawo-polskie-moduly-v1/krajowe/pisma-proste-v2/references/M6-oplaty.md` | tabela robocza dla pism prostych | 🔧 naprawiona 2026-09-12 |
 | `pisma-proste-v2/SKILL.md` (tabela opłat) | duplikat M6 w korpusie skilla | 🔧 naprawiona 2026-09-12 |
-| `prawo-polskie-v2/krajowe/pisma-procesowe-v3/modules/MOD-OPLATY.md` | tabela robocza dla pism procesowych | 🔧 naprawiona 2026-09-12 |
-| `prawo-polskie-v2/krajowe/analiza-sadowa-v6/references/koszty-terminy.md` | tabele kosztów i terminów do bilansu sprawy | 🔧 naprawiona 2026-09-12 |
+| `prawo-polskie-moduly-v1/krajowe/pisma-procesowe-v3/modules/MOD-OPLATY.md` | tabela robocza dla pism procesowych | 🔧 naprawiona 2026-09-12 |
+| `prawo-polskie-moduly-v1/krajowe/analiza-sadowa-v6/references/koszty-terminy.md` | tabele kosztów i terminów do bilansu sprawy | 🔧 naprawiona 2026-09-12 |
 | `dr-06-.../modules/mod-ustawa-oplata-skarbowa.md` | dziedzina: ustawa o opłacie skarbowej (moduł od 2026-09-16d, **bez utrwalonych stawek** — deleguje do 6c) | ⚠️ sekcja 6c tutaj jest wyciągiem — kwoty z załącznika odczytać przy sprawie |
 | `dr-07-.../` (wpis od odwołania do KIO) | dziedzina: PZP | ⚠️ art. 34 ust. 1 KSCU odsyła do wpisu z PZP — kwota **nie** stoi w KSCU |
 
@@ -159,5 +159,5 @@ reżim). Każda z nich ma własny akt ustanawiający — ta sama reguła kolejno
 inne źródło.
 
 ⚠️ Katalog rodzajów opłat i przyporządkowanie „za co" prowadzi
-`prawo-polskie-v2/krajowe/analizator-dowodow-v3/modules/MP10-koszty.md`. To jest **warstwa druga**
+`prawo-polskie-moduly-v1/krajowe/analizator-dowodow-v3/modules/MP10-koszty.md`. To jest **warstwa druga**
 z reguły kolejności: rozpoznaje rodzaj, nie ustala kwoty.

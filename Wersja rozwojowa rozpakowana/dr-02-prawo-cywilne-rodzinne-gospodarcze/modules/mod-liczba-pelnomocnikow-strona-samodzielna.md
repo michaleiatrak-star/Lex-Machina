@@ -129,6 +129,6 @@ Inne możliwe źródła wypowiedzi sędziego: zarządzenie porządkowe dotycząc
 |---|---|
 | Skład sądu, liczba sędziów | `mod-sklad-sadu-liczba-sedziow` |
 | Apelacja z zarzutem nieważności, wniosek o przywrócenie terminu | `pisma-procesowe-v3` |
-| Terminy procesowe | `prawo-polskie-v2/krajowe/analizator-dowodow-v3/modules/MP12-terminy.md` |
+| Terminy procesowe | `prawo-polskie-moduly-v1/krajowe/analizator-dowodow-v3/modules/MP12-terminy.md` |
 | Obrońcy w procesie karnym | DR-03 |
 | Orzecznictwo | `orzeczenia-sadowe-v2` |
