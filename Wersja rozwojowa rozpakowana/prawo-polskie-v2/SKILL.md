@@ -1,6 +1,6 @@
 ---
 name: prawo-polskie-v2
-version: "6.181"
+version: "6.183"
 type: domain-router
 status: production
 compatibility: "live_web_lookup, cross_skill_file_read"
@@ -11,7 +11,9 @@ dependencies:
     - prawo-polskie-moduly-v1  # 2026-12-16: druga część warstwy PL (moduły kluczy JUR:)
   # 2026-09-27e: jawna zależność (każdy skill systemu korzysta z `shared`); pole czytane przy imporcie z marketplace
 changelog: |
-  Wersja bieżąca: 6.181 (2026-12-19): flash DR-04: komisja lekarska ZUS, sprzeciw do komisji lekarskiej, renta z tytułu niezdolności; „potrącenie”: DR-02 (wierzytelności, oświadczenie o potrąceniu), DR-03 (potrącenie pieszego, kierowca uciekł), DR-04 (z wynagrodzenia, z wypłaty, z emerytury); ROUTING-MAP: moduł renty FUS
+  Wersja bieżąca: 6.183 (2026-12-21): REJESTR-ZMIAN-W-CZASIE B: 2026/1632 art. 5–6 (brzmienie nadane, nie dotychczasowe), 2026/1646 art. 7 (brak modułu rejestracji pojazdów); KOREKTY-ELI: korekty dat 2026/1412 i 2026/1733; KATALOG-TJ: UOO 2026/1730, UOHZ 2021/36
+  6.182 (2026-12-21): automatyczna aktualizacja numerów t.j. z ELI 2026-12-21: Kodeks pracy 2018/917 → 2026/1245; Ministra Kultury i Dziedzictwa Narodowego w sprawie sposobu i trybu zaliczania b 2021/251 → 2026/1737; Ministra Rolnictwa i Rozwoju Wsi w sprawie kwalifikacji osób uprawnionych do zaw 2021/1033 → 2026/1732; o finansowym wsparciu rodzin i innych osób w nabywaniu własnego mieszkania 2021/403 → 2023/1296; o obronie Ojczyzny 2025/825 → 2026/1730; o ograniczeniu prowadzenia działalności gospodarczej przez osoby pełniące funkcj 2025/499 → 2026/1705 (sam numer t.j.; treść przepisów nie porównywana)
+  6.181 (2026-12-19): flash DR-04: komisja lekarska ZUS, sprzeciw do komisji lekarskiej, renta z tytułu niezdolności; „potrącenie”: DR-02 (wierzytelności, oświadczenie o potrąceniu), DR-03 (potrącenie pieszego, kierowca uciekł), DR-04 (z wynagrodzenia, z wypłaty, z emerytury); ROUTING-MAP: moduł renty FUS
   6.180 (2026-12-19): popularne sprawy: flash DR-02 (kontakty z córką/synem, Rzecznik Finansowy, reklamacja w banku, ogród działkowy), DR-03 (zakaz zbliżania, nakaz opuszczenia, ochrona świadka), DR-04 (fundusz alimentacyjny, renta socjalna, Karta Dużej Rodziny, czworo dzieci, RSU), DR-05 (Ukrainiec, status UKR), DR-12 (nieodpłatna pomoc prawna); ROUTING-MAP: 10 nowych modułów; routing-10000 bez strat
   6.179 (2026-12-19): flash DR-02: typy umów nazwanych i potoczne (umowa o dzieło, leasing, licencja, dzierżawa, sponsoring, kontraktacja, przejęcie długu, przelew, cesja, subrogacja, pośrednictwo, komis, przechowanie, przewóz, spedycja, agencja, franczyza, dożywocie, poręczenie, darowizna, ugoda, hurtownia, komisant, świadczenie wyrównawcze); flash DR-10: biuro podróży, impreza turystyczna, wycieczka, voucher turystyczny; zestaw 45 spraw umownych 45/45, routing-10000 bez strat
   6.178 (2026-12-19): flash DR-06: frazy rachunkowe (księgowość, pełna księgowość, zamknięcie ksiąg, dzień bilansowy, bilans, różnice kursowe, środki trwałe, amortyzacja, plan kont, sprawozdanie z działalności, błąd lat ubiegłych, zatwierdzenie i zmiana sprawozdania, odpis aktualizujący, informacja dodatkowa, jednostka mikro, odmowa wydania opinii, rezerwa na odprawy); zestaw 50 spraw księgowych 50/50
@@ -23,8 +25,6 @@ changelog: |
   6.172 (2026-12-19): ROUTING-MAP: wiersz mod-KC-zlecenie-uslugi (DR-02, art. 734–751 KC; t.j. 2026/795 sprawdzone w ELI 2026-12-18) — naprawa F-138 check_rejestracja_modulow
   6.171 (2026-12-18): KATALOG-TJ: W-6 z wyprzedzeniem dla 2026/1618, 2026/1621, 2026/1622 (w mocy od 2026-12-19); ROUTING-MAP: migawki DR-01, DR-10, DR-12, DR-13, DR-16
   6.170 (2026-12-18): PROJEKTY-W-TOKU i ZMIANY-OD-AKTUALIZACJI odświeżone z API Sejmu (2026-12-18): ogłoszone ustawy (m.in. 2026/1600, 1609, 1709, 1713) usunięte z projektów, 24 nowelizacje ogłoszone od 2026-11-14
-  6.169 (2026-12-18): ROUTING-MAP: migawki 11 DR zamknięte 2026-12-18; UCzP Dz.U. 2026 poz. 1609 (DR-09), UAnt t.j. 2026/1705; routing błyskawiczny DR-09: Czyste Powietrze, zwrot dotacji WFOŚiGW; REJESTR-ZMIAN-W-CZASIE: W-4 dla 2026/1709 i 2026/1713 (tabele B i C); KATALOG-TJ: 2026/1713, W-6 znaczników
-  6.168 (2026-12-18): Routing błyskawiczny DR-09: inwestycja kluczowa, kluczowe inwestycje infrastrukturalne, port zewnętrzny, elektrownia jądrowa (Dz.U. 2026 poz. 1709); ROUTING-MAP: migawka DR-09 zamknięta 2026-12-18
 ---
 
 > **Universal runtime:** przed wykonaniem zastosuj kanoniczny `shared/UNIVERSAL-RUNTIME-ADAPTER.md` z osobnego skilla `shared`. Lokalna sekcja adaptera poniżej jedynie go doprecyzowuje.

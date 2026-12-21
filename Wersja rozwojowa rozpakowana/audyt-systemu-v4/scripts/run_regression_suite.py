@@ -25,12 +25,18 @@ def run_script(name: str, args: list[str]) -> tuple[int | None, str]:
     path = SCRIPT_DIR / name
     if not path.exists():
         return None, f"SKRYPT NIEOBECNY: {name}"
+    # UTF-8 jawnie: na Windows text=True dekodował cp1250, znak spoza tej strony kodowej zabijał
+    # wątek czytający i stdout=None przerywał zestaw po T5 (zgł. 2026-12-21, pkt 1).
+    env = {**os.environ, "PYTHONIOENCODING": "utf-8", "PYTHONUTF8": "1"}
     result = subprocess.run(
         [sys.executable, str(path)] + args,
         capture_output=True,
         text=True,
+        encoding="utf-8",
+        errors="replace",
+        env=env,
     )
-    return result.returncode, result.stdout + result.stderr
+    return result.returncode, (result.stdout or "") + (result.stderr or "")
 
 
 def sekcja(tytul: str):
@@ -201,6 +207,8 @@ def main():
         # 2026-12-19: wzory urzędowe (JUR:wzory-urzedowe) — rejestry kompletne, kopie zgodne z sumami,
         # wiek kontroli online (> 31 dni = ostrzeżenie, nie blokada; kontrolę online robi workflow).
         ("T54", "T54 WYSOKI — wzory urzędowe: rejestry, kopie, aktualność", "wzory_urzedowe.py", ["sprawdz"]),
+        # 2026-12-21: przegląd t.j. od dnia ostatniego przeglądu (STAN-PRZEGLADU-TJ.json) i przeliczenie nagłówków **Akt:**.
+        ("T55", "T55 WYSOKI — przegląd t.j. przyrostowy i przeliczenie listy zmian po t.j. (unittest, offline)", "test_audit_tj_przyrostowy.py", []),
         ("MOCK", "MOCK — self-test sync_dzu_eli wobec lokalnego mock-ELI", "mock_eli_server_test.py", []),
     ]:
         sekcja(label)

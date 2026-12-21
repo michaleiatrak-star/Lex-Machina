@@ -52,7 +52,11 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          python3 scripts/aktualizuj_tj.py --raport "$RUNNER_TEMP/raport.md"
+          # Codziennie od dnia ostatniego przeglądu (STAN-PRZEGLADU-TJ.json, włącznie); w niedzielę
+          # i przy ręcznym uruchomieniu pełny przegląd wszystkich roczników.
+          PELNY=""
+          if [ "$(date -u +%u)" = "7" ] || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then PELNY="--pelny"; fi
+          python3 scripts/aktualizuj_tj.py --raport "$RUNNER_TEMP/raport.md" $PELNY
 
       - name: Mapy aktów w konwencji t.j. (MAPA-AKTOW, LEGAL-REGISTRY)
         shell: bash

@@ -894,7 +894,7 @@ ORKA-REG-01–07 + ORKA-META-01–02: metareguły wykładni — stosuj przy KAŻ
 | Kontrola operacyjna służb — nadzór sądu i prokuratora (informacja w toku, zakończenie z urzędu, uzasadnienie postanowień, niszczenie materiałów) | Dz.U. 2026 poz. 1281 (ustawa z 4.09.2026, w mocy 31.10.2026; art. 11 — kontrola zarządzona wcześniej) ✅ [VER] RZĄD 1 2026-11-04 (ELI) | dr-13-sluzby-bezpieczenstwo-informacje-niejawne/modules/mod-ustawa-sluzby-operacyjne-retencja-danych.md | ✅ OK |
 | Ustawa o SOP | ✅ **SKORYGOWANE 2026-08-18 (F-89):** t.j. **Dz.U. 2025 poz. 34** z późn. zm. (po t.j. (ELI 2026-10-12): 2025/179, 2025/718, 2025/1366, 2025/1823, 2026/646, 2026/815 w mocy 4.07.2026, 2026/821, 2026/1123, 2026/1281) — poprzedni numer "2024 poz. 1672" był BŁĘDNY, nie odpowiadał żadnemu potwierdzonemu dokumentowi tej ustawy (poprawka lokalnie w dr-13 z 2026-07-04, teraz zsynchronizowana z ROUTING-MAP) | dr-13-sluzby-bezpieczenstwo-informacje-niejawne/modules/mod-ustawa-ABW-AW-CBA-sluzby-specjalne.md | ✅ ZSYNCHRONIZOWANE 2026-08-18 |
 | Ustawa o ochronie informacji niejawnych | Dz.U. 2025 poz. 1209 t.j. | dr-13-sluzby-bezpieczenstwo-informacje-niejawne/modules/mod-ustawa-informacje-niejawne.md | ✅ OK |
-| Ustawa o obronie Ojczyzny | Dz.U. 2025 poz. 825 t.j.; po t.j. (ELI 2026-10-12): 2025/1014, 2025/1080, 2026/26, 2026/426, 2026/635, 2026/815 (w mocy 4.07.2026), 2026/1123 (sync 2026-07-02 — nowy t.j.) | dr-13-sluzby-bezpieczenstwo-informacje-niejawne/modules/mod-ustawa-obrona-ojczyzny-mobilizacja.md | ✅ OK |
+| Ustawa o obronie Ojczyzny | Dz.U. 2026 poz. 1730 t.j.; po t.j. (ELI 2026-10-12): 2025/1014, 2025/1080, 2026/26, 2026/426, 2026/635, 2026/815 (w mocy 4.07.2026), 2026/1123 (sync 2026-07-02 — nowy t.j.) | dr-13-sluzby-bezpieczenstwo-informacje-niejawne/modules/mod-ustawa-obrona-ojczyzny-mobilizacja.md | ✅ OK |
 | Ustawa o ochronie ludności i obronie cywilnej | Dz.U. 2024 poz. 1907 (brak t.j.); zm. (ELI 2026-10-12): 2025/1705, 2026/646 (w życie 29.05.2026), 2026/815 (w mocy 4.07.2026) | dr-13-sluzby-bezpieczenstwo-informacje-niejawne/modules/mod-ustawa-zarzadzanie-kryzysowe-obrona-cywilna.md | ✅ OK |
 | Ustawa o działaniach antyterrorystycznych (10.06.2016) | **Dz.U. 2025 poz. 194 t.j.** ✅ [VER] RZĄD 1 2026-09-10c (F-148a) — obwieszczenie Marszałka Sejmu z 5.02.2025, akt bazowy Dz.U. 2016 poz. 904, najnowszy t.j. tego aktu. ⛔ KROK 2C: JEDNA nowelizacja po tekście jednolitym — ustawa z 29.05.2026 o zmianie ustawy o zarządzaniu kryzysowym oraz niektórych innych ustaw, Dz.U. 2026 poz. 815 (akt zmieniający); tekst jednolity NIE oddaje stanu bieżącego. ⛔ **BŁĄD SKORYGOWANY:** wiersz podawał `Dz.U. 2024 poz. 1474`, co jest obwieszczeniem **Ministra Sprawiedliwości** o t.j. **rozporządzenia** MS — inny akt, inny organ, inna ranga. Klasa F-149(3) (podmiana aktu); numer istniał, był obwieszczeniem i miał status obowiązujący, więc przechodził każdą dotychczasową kontrolę. Wykryte przez T15 po rozszerzeniu porównania tytułów na nazwy „Ustawa o…” (F-148a) | dr-13-sluzby-bezpieczenstwo-informacje-niejawne/modules/mod-ustawa-ABW-AW-CBA-sluzby-specjalne.md | ⛔ SKORYGOWANE 2026-09-10c |
 | Ustawa — szczególne środki zabezpieczające | Dz.U. 2022 poz. 1689 t.j. (sync 2026-07-02 z dr-13, KOZZiD) | dr-13-sluzby-bezpieczenstwo-informacje-niejawne/modules/mod-ustawa-szczegolne-srodki-zabezpieczajace.md | ✅ OK |
@@ -1051,7 +1051,7 @@ audyt-systemu-v4/references/AUDIT-JOURNAL.md, AUDYT-2026-06-14f.*
 <!-- migawka:start -->
 ## Migawka stanu prawnego systemu
 
-**Zamknięcie stanu systemu:** 2026-12-16 — najstarsza migawka dziedziny. Szczegóły i otwarte pozycje: sekcja „Migawka stanu prawnego” w `dr-XX/MAPA-AKTOW.md`. Kolejne sprawdzenie bada akty ogłoszone po dacie migawki dziedziny (`audyt-systemu-v4/scripts/migawka_stanu.py --od-migawki`, METODYKA-MODULY-DR W-8).
+**Zamknięcie stanu systemu:** 2026-12-16 — najstarsza migawka dziedziny. Szczegóły i otwarte pozycje: sekcja „Migawka stanu prawnego” w `dr-XX/MAPA-AKTOW.md`. Kolejne sprawdzenie bada akty ogłoszone od daty migawki dziedziny włącznie (`audyt-systemu-v4/scripts/migawka_stanu.py --od-migawki`, METODYKA-MODULY-DR W-8).
 
 | Dziedzina | Zamknięcie stanu | Teksty jednolite | Nowelizacje po t.j. | Otwarte |
 |---|---|---:|---:|---:|
@@ -1064,10 +1064,10 @@ audyt-systemu-v4/references/AUDIT-JOURNAL.md, AUDYT-2026-06-14f.*
 | dr-07-zamowienia-publiczne-fundusze-ue | 2026-12-18 | 17 | 23 | 0 |
 | dr-08-samorzad-terytorialny-prawo-lokalne | 2026-12-16 | 30 | 30 | 0 |
 | dr-09-budownictwo-srodowisko-energia-transport | 2026-12-18 | 49 | 70 | 0 |
-| dr-10-zdrowie-farmacja-zywnosc-rolnictwo | 2026-12-18 | 52 | 56 | 0 |
+| dr-10-zdrowie-farmacja-zywnosc-rolnictwo | 2026-12-18 | 52 | 57 | 0 |
 | dr-11-cyfrowe-cyber-ai-dane-ip | 2026-12-18 | 24 | 30 | 0 |
 | dr-12-sadownictwo-prokuratura-zawody-prawnicze | 2026-12-19 | 22 | 56 | 0 |
-| dr-13-sluzby-bezpieczenstwo-informacje-niejawne | 2026-12-18 | 27 | 76 | 0 |
+| dr-13-sluzby-bezpieczenstwo-informacje-niejawne | 2026-12-21 | 27 | 70 | 0 |
 | dr-14-prawo-ue-miedzynarodowe-prawa-czlowieka | 2026-12-16 | 10 | 12 | 0 |
 | dr-15-compliance-iso-governance-audyt | 2026-12-18 | 13 | 18 | 0 |
 | dr-16-pisma-strategia-dowody-orzecznictwo | 2026-12-18 | 17 | 23 | 0 |

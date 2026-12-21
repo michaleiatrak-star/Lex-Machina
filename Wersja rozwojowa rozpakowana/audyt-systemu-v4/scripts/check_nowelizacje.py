@@ -6,11 +6,11 @@ z ELI: akt bazowy, jego „Akty zmieniające” ogłoszone po stanie prawnym t.j
 (legalStatusDate) i data, od której każda zmiana działa wobec tego aktu.
 Zgłasza:
   BRAK_NOWELIZACJI   nowelizacja po t.j. nieodnotowana w nagłówku modułu („RRRR/poz”)
-  PRZEGLAD_STARY     nowelizacja ogłoszona po dacie „sprawdzone … RRRR-MM-DD” w nagłówku
+  PRZEGLAD_STARY     nowelizacja ogłoszona od dnia (włącznie) „sprawdzone … RRRR-MM-DD” w nagłówku
   NOWY_TJ            jest nowszy t.j. niż w nagłówku (numer aktualizuje aktualizuj_tj.py)
   ZMIANA_WESZLA      znacznik „[OD RRRR-MM-DD: RRRR/poz]” z datą ≤ dziś: wdrożyć jako brzmienie
                      obowiązujące („w brzmieniu od RRRR-MM-DD”), dawne — jako „do RRRR-MM-DD”
-  WESZLA_PO_PRZEGLADZIE  nowelizacja weszła w życie po dacie „sprawdzone …” modułu
+  WESZLA_PO_PRZEGLADZIE  nowelizacja weszła w życie od dnia (włącznie) „sprawdzone …” modułu
   BRAK_NAGLOWKA_TJ   moduł bez rozpoznawalnego „t.j. Dz.U. RRRR poz. N” w nagłówku — nie da się go monitorować
                      (pomijany: „**Akt:** brak — moduł metodyczny …”)
   BEZ_ZNACZNIKA      nowelizacja z datą przyszłą odnotowana w nagłówku bez „[OD RRRR-MM-DD: RRRR/poz]”
@@ -353,14 +353,15 @@ def main() -> int:
                 if not mentioned:
                     found += 1
                     report(f"BRAK_NOWELIZACJI\t{rel}\t{tj_id}\t{tag} od {date}\t{title[:110]}")
-                elif checked and prom > checked.group(1):
+                elif checked and prom >= checked.group(1):
                     found += 1
-                    report(f"PRZEGLAD_STARY\t{rel}\t{tag} ogłoszona {prom} > sprawdzono {checked.group(1)}")
+                    report(f"PRZEGLAD_STARY\t{rel}\t{tag} ogłoszona {prom} >= sprawdzono {checked.group(1)}")
                 elif re.search(rf"(?<![\d/]){re.escape(tag)} od {re.escape(date)}\b", expand_tags(scope)):
                     pass  # W-6 wykonane (także z wyprzedzeniem): „RRRR/poz od DATA” — zmiana ujęta w treści
-                elif checked and checked.group(1) < date <= args.dzis:
+                # Wejście w życie w dniu przeglądu też (dzień zakończenia = pierwszy dzień następnego badania).
+                elif checked and checked.group(1) <= date <= args.dzis:
                     found += 1
-                    report(f"WESZLA_PO_PRZEGLADZIE\t{rel}\t{tag} od {date} > sprawdzono {checked.group(1)}")
+                    report(f"WESZLA_PO_PRZEGLADZIE\t{rel}\t{tag} od {date} >= sprawdzono {checked.group(1)}")
                 elif date > args.dzis and not re.search(rf"\[OD {re.escape(date)}: {year_c}/{pos_c}\]", text):
                     found += 1
                     report(f"BEZ_ZNACZNIKA\t{rel}\t{tag} od {date}: brak [OD {date}: {tag}]")

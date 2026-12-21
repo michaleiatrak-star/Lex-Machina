@@ -1,0 +1,8 @@
+{
+ "opis": "Stan przeglądu tekstów jednolitych (audit_tj_inventory.py --stan). ostatni_przeglad: dzień ostatniego zakończonego przeglądu; następny przyrostowy obejmuje t.j. ogłoszone od tego dnia włącznie. Zapis tylko po przebiegu bez błędu API. tytuly: pamięć metryk numerów powołanych w korpusie (pusta = najbliższy przebieg pełny).",
+ "ostatni_przeglad": "2026-12-16",
+ "historia": [
+  {"od": null, "do": "2026-12-16", "tryb": "pelny", "nowe_tj": [], "naprawione": null, "nieaktualne_przed_naprawa": null, "uwaga": "stan początkowy: ostatnia aktualizacja t.j. scalona do main (1c4a62d)"}
+ ],
+ "tytuly": {}
+}

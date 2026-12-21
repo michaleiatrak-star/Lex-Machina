@@ -15,7 +15,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | Ustawa o SKW oraz SWW | Dz.U. 2026 poz. 157 t.j. ze zm. (⚡ art. 31 — kontrola operacyjna: zm. 2026/1281 art. 7, w mocy 31.10.2026) | `mod-ustawa-SKW-SWW` | ✅ aktywny; fresh gate |
 | Kontrola operacyjna — nadzór sądu i prokuratora (Policja, SG, ŻW, ABW, CBA, SKW/SWW, KAS, SOP) | Dz.U. 2026 poz. 1281 (ustawa z 4.09.2026; w mocy 31.10.2026; art. 11 — kontrola zarządzona wcześniej) | `mod-ustawa-sluzby-operacyjne-retencja-danych` | ✅ aktywny; fresh gate |
 | Ustawa o ochronie informacji niejawnych | Dz.U. 2025 poz. 1209 t.j. ze zm. | `mod-ustawa-informacje-niejawne` | ✅ aktywny |
-| Ustawa o obronie Ojczyzny | Dz.U. 2025 poz. 825 t.j. z późn. zm. (po t.j. (ELI 2026-10-12): 2025/1014, 2025/1080, 2026/26, 2026/426, 2026/635, 2026/815 w mocy 4.07.2026, 2026/1123) | `mod-ustawa-obrona-ojczyzny-mobilizacja` | ✅ aktywny; fresh gate |
+| Ustawa o obronie Ojczyzny | Dz.U. 2026 poz. 1730 t.j. z późn. zm. (po t.j. (ELI 2026-10-12): 2025/1014, 2025/1080, 2026/26, 2026/426, 2026/635, 2026/815 w mocy 4.07.2026, 2026/1123) | `mod-ustawa-obrona-ojczyzny-mobilizacja` | ✅ aktywny; fresh gate |
 | Ustawa o ochronie ludności i obronie cywilnej | Dz.U. 2024 poz. 1907 (brak t.j.); zm. (ELI 2026-10-12): 2025/1705, 2026/646, 2026/815 (w mocy 4.07.2026) | `mod-ustawa-zarzadzanie-kryzysowe-obrona-cywilna` | ✅ aktywny; fresh gate |
 | Program Ochrony Ludności i Obrony Cywilnej 2025–2026 | M.P. 2025 poz. 541 | `mod-ustawa-zarzadzanie-kryzysowe-obrona-cywilna` | ✅ aktywny; programowy fresh gate |
 | KOZZiD — osoby z zaburzeniami psychicznymi stwarzające zagrożenie | Dz.U. 2022 poz. 1689 t.j. ze zm. | `mod-ustawa-szczegolne-srodki-zabezpieczajace` | ✅ aktywny |
@@ -44,7 +44,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 <!-- migawka:start -->
 ## Migawka stanu prawnego
 
-**Zamknięcie stanu:** 2026-12-18 — teksty jednolite i nowelizacje po nich według ELI na ten dzień (`audyt-systemu-v4/scripts/migawka_stanu.py --zamknij`, METODYKA-MODULY-DR W-8). Następne sprawdzenie bada akty ogłoszone po 2026-12-18 (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku co najmniej jednego modułu — do wdrożenia (W-2…W-6), nie stan pozytywny.
+**Zamknięcie stanu:** 2026-12-21 — teksty jednolite i nowelizacje po nich według ELI na ten dzień (`audyt-systemu-v4/scripts/migawka_stanu.py --zamknij`, METODYKA-MODULY-DR W-8). Następne sprawdzenie bada akty ogłoszone od 2026-12-21 włącznie (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku co najmniej jednego modułu — do wdrożenia (W-2…W-6), nie stan pozytywny.
 
 | Akt — t.j. albo akt pierwotny (ELI) | Nowelizacje po t.j. / po ogłoszeniu znane w migawce | Otwarte w modułach | Moduły |
 |---|---|---|---|
@@ -59,7 +59,6 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | DU/2025/244 | DU/2025/900 (od 2026-04-08), DU/2026/426 (od 2026-04-14), DU/2026/180 (od 2026-05-18), DU/2026/1159 (od 2026-09-16) | — | 1 |
 | DU/2025/636 | DU/2025/1366 (od 2025-07-01), DU/2025/718 (od 2026-01-01), DU/2026/421 (od 2026-04-14), DU/2026/646 (od 2026-06-01), DU/2026/760 (od 2026-06-12), DU/2026/821 (od 2026-06-23), DU/2026/815 (od 2026-07-04), DU/2026/1004 (od 2026-08-27), DU/2026/864 (od 2026-10-01), DU/2026/1281 (od 2026-10-31), DU/2026/1123 (od 2028-01-01), DU/2026/187 (od 2028-05-19) | — | 7 |
 | DU/2025/712 | DU/2025/718 (od 2026-01-01), DU/2026/1281 (od 2026-10-31), DU/2026/1123 (od 2028-01-01) | — | 7 |
-| DU/2025/825 | DU/2025/1014 (od 2025-08-12), DU/2025/1080 (od 2025-09-07), DU/2026/426 (od 2026-04-14), DU/2026/635 (od 2026-05-27), DU/2026/815 (od 2026-07-04), DU/2026/26 (od 2027-01-01), DU/2026/1123 (od 2028-01-01) | — | 3 |
 | DU/2025/1079 | DU/2025/1794 (od 2026-01-01), DU/2026/203 (od 2026-03-05), DU/2026/1646 (od 2026-12-23) | — | 1 |
 | DU/2025/1209 | — | — | 7 |
 | DU/2025/1691 | — | — | 7 |
@@ -75,4 +74,5 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | DU/2026/1342 | DU/2026/1466 (od 2026-11-21) | — | 4 |
 | DU/2026/1473 | — | — | 3 |
 | DU/2026/1579 | — | — | 1 |
+| DU/2026/1730 | DU/2026/1733 (od 2027-01-02) | — | 3 |
 <!-- migawka:koniec -->

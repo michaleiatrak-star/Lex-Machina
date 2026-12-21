@@ -22,6 +22,8 @@ from podbij_wersje_skilli import UNPACKED, bump  # noqa: E402
 
 AUDIT = Path(UNPACKED) / "audyt-systemu-v4" / "scripts" / "audit_tj_inventory.py"
 MAPY = Path(UNPACKED) / "audyt-systemu-v4" / "references"
+# Dzień ostatniego przeglądu t.j.: następny obejmuje obwieszczenia od tego dnia włącznie.
+STAN = MAPY / "STAN-PRZEGLADU-TJ.json"
 ROW_RE = re.compile(r"^\| (?P<y>\d{4}) \| (?P<p>\d+) \| (?P<akt>[^|]*)\| (?P<typ>[^|]*)\| "
                     r"(?P<st>[^|]*)\| (?P<sk>[^|]*)\| (?P<uw>.*)\|\s*$")
 
@@ -77,6 +79,8 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--repo-root", type=Path, default=Path(__file__).resolve().parents[1])
     parser.add_argument("--raport", type=Path, help="raport Markdown do opisu PR")
+    parser.add_argument("--pelny", action="store_true",
+                        help="pełny przegląd wszystkich roczników (domyślnie od dnia ostatniego przeglądu w stanie)")
     args = parser.parse_args()
     repo, dzien = args.repo_root, date.today().isoformat()
 
@@ -84,7 +88,8 @@ def main() -> int:
         fixes_path = Path(tmp) / "tj.json"
         run = subprocess.run(
             [sys.executable, "-I", str(AUDIT), "--root", UNPACKED, "--mode", "operational",
-             "--napraw", "--raport-json", str(fixes_path)],
+             "--napraw", "--raport-json", str(fixes_path),
+             "--stan", str(STAN), "--zapisz-stan", *(["--pelny"] if args.pelny else [])],
             cwd=repo, capture_output=True, text=True)
         if run.returncode == 2 or not fixes_path.is_file():
             print(run.stdout + run.stderr)
@@ -113,7 +118,9 @@ def main() -> int:
         subprocess.run([sys.executable, "scripts/repack_development_archives.py",
                         "--repo-root", "."], cwd=repo, check=True)
 
+    tryb = next((l.split("=", 1)[1] for l in run.stdout.splitlines() if l.startswith("TRYB=")), "")
     lines = [f"Automatyczna aktualizacja numerów t.j. z ELI ({dzien}).", "",
+             f"Przegląd: {tryb.lower() or 'pełny'}; stan: `{STAN.as_posix()}`.", "",
              "Zmieniany jest tylko numer t.j. w wierszu; treść przepisów nie była "
              "porównywana artykuł po artykule.", ""]
     if versions:

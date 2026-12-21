@@ -6,7 +6,7 @@
 **Akt:** UIW (ustawa o Inspekcji Weterynaryjnej) — t.j. Dz.U. 2024 poz. 12 (zm. po t.j.: 2025/1795 od 2026-03-18 — art. 1, 2, 3, 4, 4b (dodany), 5, 8a, 12, 13, 14, 14c (uchylony), 15c, 15d–15e (uchylone), 15i, 16, 17, 18, 21, 21b (dodany), 24a–24d (dodane), 25, 25a, 25e, 25f, 25h–25j (dodane, rozdz. 3a), 30, 31, 37b (dodany)).
 **Akt:** UZZw (ustawa o zdrowiu zwierząt) — akt pierwotny, bez t.j.: Dz.U. 2025 poz. 1795.
 **Akt:** UOZw (ustawa o ochronie zwierząt) — t.j. Dz.U. 2026 poz. 1485 (przyszłe ujęte w t.j.: 2026/1005 [OD 2027-07-28: 2026/1005] — art. 4 pkt 26 (dodany), art. 9 ust. 2, art. 9 ust. 3–9 (dodane); 2026/755 [OD 2028-06-11: 2026/755] — art. 9a ust. 1 (oznaczenie dotychczasowej treści), art. 9a ust. 2 (dodany), art. 11 ust. 5 (dodany), art. 11a ust. 3, art. 11b ust. 3 pkt 1 (uchylony), art. 11b ust. 4 pkt 3 (uchylony)).
-**Akt:** UOHZ (ustawa o organizacji hodowli i rozrodzie zwierząt gospodarskich) — t.j. Dz.U. 2017 poz. 2132.
+**Akt:** UOHZ (ustawa z 10.12.2020 o organizacji hodowli i rozrodzie zwierząt gospodarskich) — akt pierwotny, bez t.j.: Dz.U. 2021 poz. 36 (zm.: 2025/1795 od 2026-03-18 — zakres: tekst nowelizacji w ELI).
 **Akt:** UARiMR (ustawa o Agencji Restrukturyzacji i Modernizacji Rolnictwa) — t.j. Dz.U. 2026 poz. 942 (zm. po t.j.: 2026/1605 [OD 2028-01-01: 2026/1605] — art. 27a, 39a).
 **Akt:** UPSWPR (ustawa o Planie Strategicznym dla Wspólnej Polityki Rolnej 2023–2027) — t.j. Dz.U. 2026 poz. 1462.
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-18 (nowelizacje po t.j. i zmienione przez nie jednostki — W-2/W-4/W-5/W-6; W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14).
