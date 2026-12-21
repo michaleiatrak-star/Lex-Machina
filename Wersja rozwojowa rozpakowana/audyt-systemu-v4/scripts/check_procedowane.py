@@ -268,7 +268,7 @@ def main():
             what = None
         if what:
             events.append((r["date"], f"| {r['date'] or '—'} | {what} | [druk {r['num']}]({r['url']}) {short_title(r['title'])[:150]} | {acts_cell(r)} | {where_cell(r)} | {r['stage']} |"))
-    # Dz.U.: nowelizacje z rejestru zmian ogłoszone po dacie ostatniej aktualizacji.
+    # Dz.U.: nowelizacje z rejestru zmian ogłoszone od daty ostatniej aktualizacji (włącznie).
     rejestr = os.path.join(shared, "REJESTR-ZMIAN-W-CZASIE.md")
     dzu = []
     if os.path.exists(rejestr):
@@ -284,13 +284,14 @@ def main():
                 except Exception:
                     continue
                 prom = act.get("promulgation") or act.get("announcementDate") or ""
-                if prom and prom > since:
+                # Od dnia ostatniej aktualizacji włącznie (zgł. 2026-12-21: dzień zakończenia jest pierwszym dniem badania).
+                if prom and prom >= since:
                     mods = ", ".join(sorted({x.strip().split("/")[-1] for x in m.group(6).split(",") if x.strip()})[:8])
                     dzu.append((prom, f"| {prom} | ogłoszona nowelizacja (wchodzi {m.group(1)}) | Dz.U. {m.group(2).replace('/', ' poz. ')} — {m.group(3).strip()[:120]} | t.j. {m.group(4)} | {mods or '—'} | W-4: REJESTR-ZMIAN-W-CZASIE C |"))
     zmiany = "\n".join([
         "# ZMIANY-OD-AKTUALIZACJI — lista robocza zmian w modułach i mapach", "",
         START, "",
-        f"Ostatnia aktualizacja systemu: **{since}**. Zdarzenia po tej dacie: projekty ustaw (Sejm) i nowelizacje ogłoszone w Dz.U. "
+        f"Ostatnia aktualizacja systemu: **{since}**. Zdarzenia od tej daty (włącznie): projekty ustaw (Sejm) i nowelizacje ogłoszone w Dz.U. "
         "Każde zdarzenie wskazuje akt, dziedziny i moduły do przejrzenia. Po wprowadzeniu zmian: "
         "`check_procedowane.py --zatwierdz` (nowa data i stan procesów).", "",
         f"## Nowelizacje ogłoszone w Dz.U. ({len(dzu)})", "",

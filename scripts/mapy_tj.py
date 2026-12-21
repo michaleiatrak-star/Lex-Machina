@@ -94,6 +94,12 @@ def header_acts(skill_dir):
             except Exception as exc:  # brak ELI — pomiń, raport niżej
                 print(f"ELI_ERROR\t{path}\t{y}/{p}\t{exc}", file=sys.stderr)
                 continue
+            # Nagłówek powołuje t.j. tego aktu (jego „Tekst jednolity dla aktu” wskazuje bazę), nowszy niż
+            # najnowszy z listy t.j. aktu bazowego: ELI uzupełnia tę listę z opóźnieniem, więc wygrywa
+            # nagłówek (2026-12-21: KATALOG-TJ odtwarzany po aktualizacji wracał do UOO 2025/825 mimo 2026/1730).
+            powolany = f"DU/{int(y)}/{int(p)}"
+            if powolany != base and (tj is None or key(powolany) > key(tj)):
+                tj = powolany
             abbr = re.match(r"\*\*Akt:\*\*\s*([^\s(—]+)", line)
             if abbr and not re.search(r"[A-ZŁŚŻ]", abbr.group(1)):
                 abbr = None
@@ -107,6 +113,8 @@ def header_acts(skill_dir):
                 zm.append((tag, od or od_przysz, bool(od_przysz)))
             fut = [(tag, d) for tag, _od, d in ZM.findall(fut_part) if d]
             entry = acts.setdefault(base, {"abbr": abbr.group(1) if abbr else "", "tj": tj, "zm": [], "przyszle": [], "moduly": [], "tytul": title, "status": status})
+            if tj and (not entry["tj"] or key(tj) > key(entry["tj"])):
+                entry["tj"] = tj  # nowszy t.j. z nagłówka innego modułu, niezależnie od kolejności plików
             if name not in entry["moduly"]:
                 entry["moduly"].append(name)
             for z in zm:

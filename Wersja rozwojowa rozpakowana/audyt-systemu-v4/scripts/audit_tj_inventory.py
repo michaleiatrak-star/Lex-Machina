@@ -140,11 +140,16 @@ def expected_act_title(cell: str) -> str:
     return base.strip("* ") if normalized.startswith(formal_prefixes) else ""
 
 
+PROB_ROCZNIKA = 7
+
+
 def fetch_year(year: int) -> dict[int, dict]:
     # Indeks roczny bez parametrów zwraca 404 (API Sejmu, od 2026-12-20); z offset=0 pełna lista.
     url = f"https://api.sejm.gov.pl/eli/acts/DU/{year}?offset=0"
+    # Rocznik istnieje, a API odpowiada na przemian 200 i 404/5xx (zgł. 2026-12-21, pkt 3: 5 z 10 prób
+    # co 2 s): to błąd przejściowy, więc więcej prób z rosnącym odstępem (łącznie ok. 2 min).
     last_error = None
-    for attempt in range(3):
+    for attempt in range(PROB_ROCZNIKA):
         try:
             request = urllib.request.Request(
                 url, headers={"User-Agent": "lex-machina-tj-audit/1.0"}
@@ -154,9 +159,48 @@ def fetch_year(year: int) -> dict[int, dict]:
             return {int(item["pos"]): item for item in payload.get("items", [])}
         except Exception as exc:
             last_error = exc
-            if attempt < 2:
-                time.sleep(1 + attempt)
+            if attempt < PROB_ROCZNIKA - 1:
+                time.sleep(min(30, 2 * 2 ** attempt))
     raise RuntimeError(f"ELI {year}: {last_error}")
+
+
+def fetch_item(year: int, pos: int) -> dict | None:
+    """Metryka jednej pozycji (tryb przyrostowy: numer powołany w korpusie, spoza pamięci stanu)."""
+    url = f"https://api.sejm.gov.pl/eli/acts/DU/{year}/{pos}"
+    last_error = None
+    for attempt in range(PROB_ROCZNIKA):
+        try:
+            request = urllib.request.Request(url, headers={"User-Agent": "lex-machina-tj-audit/1.0"})
+            with urllib.request.urlopen(request, timeout=60) as response:
+                return json.load(response)
+        except Exception as exc:
+            last_error = exc
+            if attempt < PROB_ROCZNIKA - 1:
+                time.sleep(min(30, 2 * 2 ** attempt))
+    raise RuntimeError(f"ELI {year}/{pos}: {last_error}")
+
+
+# Stan przeglądu t.j. (zgł. 2026-12-21): dzień ostatniego zakończonego przeglądu jest pierwszym dniem
+# następnego — przyrostowo sprawdzane są tylko obwieszczenia t.j. ogłoszone od tego dnia (włącznie).
+# Stan zapisuje się wyłącznie po przebiegu bez błędu API; gałąź automatu nie scalona do main zostawia
+# w main starszą datę, więc następny przebieg obejmie ten okres jeszcze raz (bezpiecznie, idempotentnie).
+STAN_HISTORIA_MAX = 60
+
+
+def wczytaj_stan(path: Path | None) -> dict:
+    if not path or not path.is_file():
+        return {}
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def zapisz_stan(path: Path, stan: dict, od: str | None, tryb: str, nowe_tj: list, naprawione: int, newer: int) -> None:
+    dzis = date.today().isoformat()
+    historia = list(stan.get("historia", []))
+    historia.append({"od": od, "do": dzis, "tryb": tryb, "nowe_tj": nowe_tj[:200],
+                     "naprawione": naprawione, "nieaktualne_przed_naprawa": newer})
+    stan = {**stan, "ostatni_przeglad": dzis, "historia": historia[-STAN_HISTORIA_MAX:]}
+    stan["tytuly"] = dict(sorted(stan.get("tytuly", {}).items()))
+    path.write_text(json.dumps(stan, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 
 def iter_md_files(root: Path, mode: str):
@@ -196,7 +240,50 @@ def zamien_pare(line: str, year: int, pos: int, new_year: int, new_pos: int) -> 
     return None
 
 
-def napraw(fixes, apply: bool) -> dict:
+NAGLOWEK_RE = re.compile(r"^(\*\*Akt:\*\*.*?t\.j\. Dz\.U\. (\d{4}) poz\. (\d+))\s*(\((.*)\))?(\.?)\s*$")
+POZYCJA_RE = re.compile(r"(\d{4}/\d+)\b[^—]*?—\s*(.+)$")
+
+
+def przebuduj_naglowek(line: str, info: dict, dzis: str) -> str | None:
+    """Nagłówek **Akt:** po zamianie t.j.: lista zmian liczona od nowa względem nowego t.j. (ELI,
+    check_nowelizacje.changes_after). Opis zakresu zostaje przy zmianie, która dalej jest po t.j.;
+    nowa pozycja dostaje „zakres: tekst nowelizacji w ELI” (W-2 do uzupełnienia). Zmiany, które nowy t.j.
+    już obejmuje, wypadają (zgł. 2026-12-21: UOO 2026/1730 z listą zmian sprzed t.j.)."""
+    m = NAGLOWEK_RE.match(line)
+    if not m:
+        return None
+    zakresy = {}
+    for czesc in re.split(r";\s+(?=\d{4}/\d+\b)|;\s+przyszłe ujęte w t\.j\.:\s*", (m.group(5) or "")):
+        czesc = re.sub(r"^(zm\. po t\.j\.[^:]*|przyszłe ujęte w t\.j\.|zm\.):\s*", "", czesc.strip())
+        mm = POZYCJA_RE.match(czesc)
+        if mm:
+            zakresy[mm.group(1)] = mm.group(2).strip()
+
+    def poz(eli: str, data: str) -> str:
+        k = "/".join(eli.split("/")[1:])
+        znak = f"{k} [OD {data}: {k}]" if data and data > dzis else f"{k} od {data or '?'}"
+        return f"{znak} — {zakresy.get(k, 'zakres: tekst nowelizacji w ELI')}"
+
+    po = [poz(c[0], c[1]) for c in sorted(info.get("changes", []), key=lambda c: c[1] or "")]
+    przyszle = [poz(c[0], c[1]) for c in info.get("future_in_tj", []) if (c[1] or "") > dzis]
+    czesci = (["zm. po t.j.: " + "; ".join(po)] if po else []) + (["przyszłe ujęte w t.j.: " + "; ".join(przyszle)] if przyszle else [])
+    nawias = "; ".join(czesci) if czesci else f"po t.j. bez zmian, ELI {dzis}"
+    return f"{m.group(1)} ({nawias}){m.group(6)}"
+
+
+def _przebuduj_eli():
+    """Przeliczenie nagłówka z ELI (check_nowelizacje.changes_after, pamięć podręczna w katalogu tymczasowym)."""
+    import sys
+    import tempfile
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from check_nowelizacje import changes_after  # noqa: E402
+    cache = Path(tempfile.gettempdir()) / "eli-json-cache"
+    cache.mkdir(parents=True, exist_ok=True)
+    dzis = date.today().isoformat()
+    return lambda line, tj_id: przebuduj_naglowek(line, changes_after(tj_id, cache), dzis)
+
+
+def napraw(fixes, apply: bool, przebuduj=None) -> dict:
     """Stosuje poprawki NEWER_TJ; zwraca raport z naprawionymi i pominiętymi."""
     report = {"naprawione": [], "do_przegladu": []}
     by_file = defaultdict(list)
@@ -226,6 +313,17 @@ def napraw(fixes, apply: bool) -> dict:
                 lines[i] = lines[i].replace(f"/DU/{year}/{pos}/", f"/DU/{new_year}/{new_pos}/")
             if any(KONTEKST_RE.search(lines[i]) for i in window):
                 entry["kontekst"] = "daty obwieszczenia / stan prawny / zmiany obok — do sprawdzenia"
+            # Nagłówek **Akt:**: lista zmian od nowa względem nowego t.j. (ELI); bez ELI — uwaga jak dotąd.
+            if NAGLOWEK_RE.match(new_line) and przebuduj is not None:
+                try:
+                    przebudowany = przebuduj(new_line, f"DU/{new_year}/{new_pos}")
+                except Exception as exc:  # brak ELI: numer poprawiony, lista do ręcznego sprawdzenia
+                    przebudowany, entry["eli"] = None, str(exc)[:120]
+                if przebudowany:
+                    lines[lineno - 1] = new_line = przebudowany
+                    entry["lista_zmian"] = "przeliczona względem nowego t.j. (ELI)"
+                    report["naprawione"].append(entry)
+                    continue
             # Zmiany wymienione obok starego t.j. mogą już być w nowym:
             # numer poprawiony, lista zmian do ręcznego sprawdzenia.
             starsze = [f"{a}/{b}" for a, b in ZMIANA_RE.findall(new_line)
@@ -245,11 +343,24 @@ def main() -> int:
     parser.add_argument("--mode", choices=("maps", "operational", "all"), default="operational")
     parser.add_argument("--year-from", type=int, default=1997)
     parser.add_argument("--year-to", type=int, default=date.today().year)
+    parser.add_argument("--bez-przeliczenia", action="store_true",
+                        help="przy --napraw nie przeliczaj listy zmian w nagłówkach **Akt:** (bez ELI)")
     parser.add_argument("--napraw", action="store_true",
                         help="zamień nieaktualne numery t.j. (NEWER_TJ) w plikach")
     parser.add_argument("--raport-json", type=Path,
                         help="zapisz listę poprawek i pominięć (JSON)")
+    parser.add_argument("--stan", type=Path,
+                        help="plik stanu przeglądu t.j. (references/STAN-PRZEGLADU-TJ.json): z datą ostatniego "
+                             "przeglądu sprawdza tylko t.j. ogłoszone od tego dnia włącznie")
+    parser.add_argument("--pelny", action="store_true",
+                        help="pełny przegląd wszystkich roczników mimo daty w stanie")
+    parser.add_argument("--zapisz-stan", action="store_true",
+                        help="po przebiegu bez błędu API zapisz dzisiejszą datę jako ostatni przegląd")
     args = parser.parse_args()
+    stan = wczytaj_stan(args.stan)
+    # Bez pamięci tytułów (pierwszy przebieg) przegląd pełny: wypełnia ją zamiast tysięcy zapytań.
+    od_dnia = None if args.pelny or not stan.get("tytuly") else stan.get("ostatni_przeglad")
+    przyrostowy = bool(od_dnia)
 
     claims = []
     for path in iter_md_files(args.root, args.mode):
@@ -298,8 +409,11 @@ def main() -> int:
                         expected_title = expected_act_title(cells[1])
                     claims.append((path, lineno, line, year, pos, expected_title, ze_zm))
 
-    years = list(range(args.year_from, args.year_to + 1))
-    metadata: dict[int, dict[int, dict]] = {}
+    # Przyrostowo: pełne roczniki tylko od roku ostatniego przeglądu; metryki numerów powołanych
+    # w korpusie z pamięci stanu (tytuł pozycji Dz.U. się nie zmienia), brakujące pojedynczo z ELI.
+    years = (list(range(int(od_dnia[:4]), date.today().year + 1)) if przyrostowy
+             else list(range(args.year_from, args.year_to + 1)))
+    metadata: dict[int, dict[int, dict]] = defaultdict(dict)
     api_errors = []
     with ThreadPoolExecutor(max_workers=8) as pool:
         futures = {pool.submit(fetch_year, year): year for year in years}
@@ -309,18 +423,45 @@ def main() -> int:
                 metadata[year] = future.result()
             except Exception as exc:  # jawny fail-closed, nie pusty sukces
                 api_errors.append((year, exc))
+    tytuly = dict(stan.get("tytuly", {}))
+    if przyrostowy and not api_errors:
+        brak = sorted({(y, p) for *_, y, p, _e, _z in claims
+                       if p not in metadata[y] and f"{y}/{p}" not in tytuly})
+        with ThreadPoolExecutor(max_workers=8) as pool:
+            futures = {pool.submit(fetch_item, y, p): (y, p) for y, p in brak}
+            for future in as_completed(futures):
+                y, p = futures[future]
+                try:
+                    item = future.result()
+                    if item:
+                        tytuly[f"{y}/{p}"] = item.get("title", "")
+                except Exception as exc:
+                    api_errors.append((f"{y}/{p}", exc))
+        for *_, y, p, _e, _z in claims:
+            if p not in metadata[y] and f"{y}/{p}" in tytuly:
+                metadata[y][p] = {"title": tytuly[f"{y}/{p}"]}
 
     if api_errors:
-        for year, exc in sorted(api_errors):
+        for year, exc in sorted(api_errors, key=lambda e: str(e[0])):
             print(f"API_ERROR\t{year}\t{exc}")
         return 2
+    for *_, y, p, _e, _z in claims:
+        if p in metadata[y]:
+            tytuly[f"{y}/{p}"] = metadata[y][p].get("title", "")
 
     tj_by_title = defaultdict(list)
+    nowe_tj = []
     for year in years:
         for pos, item in metadata[year].items():
             key = canonical_title(item.get("title", ""))
-            if key:
-                tj_by_title[key].append((year, pos, item.get("title", "")))
+            if not key:
+                continue
+            ogloszony = str(item.get("promulgation") or item.get("announcementDate") or "")[:10]
+            if przyrostowy and (not ogloszony or ogloszony < od_dnia):
+                continue
+            tj_by_title[key].append((year, pos, item.get("title", "")))
+            if przyrostowy:
+                nowe_tj.append(f"{year}/{pos}")
 
     problems = []
     newer_fixes = []
@@ -361,7 +502,8 @@ def main() -> int:
         item = metadata[year].get(pos)
         rel = path.relative_to(args.root)
         if item is None:
-            problems.append(("MISSING", year, pos, rel, lineno, "brak pozycji w ELI", line))
+            if not przyrostowy:
+                problems.append(("MISSING", year, pos, rel, lineno, "brak pozycji w ELI", line))
             continue
         title = item.get("title", "")
         key = canonical_title(title)
@@ -418,8 +560,13 @@ def main() -> int:
                              f"nowszy: Dz.U. {y} poz. {p} — {title_new}", line))
             newer_fixes.append((path, rel, lineno, year, pos, y, p, title_new))
 
+    newer_przed = len(newer_fixes)
+    if przyrostowy:
+        # Przyrostowo tylko nowe t.j.; poprawność samych powołań sprawdza przegląd pełny.
+        problems = [pr for pr in problems if pr[0] == "NEWER_TJ"]
+    report = {"naprawione": [], "do_przegladu": []}
     if args.napraw or args.raport_json:
-        report = napraw(newer_fixes, apply=args.napraw)
+        report = napraw(newer_fixes, apply=args.napraw, przebuduj=None if args.bez_przeliczenia else _przebuduj_eli())
         if args.raport_json:
             args.raport_json.write_text(json.dumps(report, ensure_ascii=False, indent=1),
                                         encoding="utf-8")
@@ -431,6 +578,13 @@ def main() -> int:
                 pr[0] == "NEWER_TJ"
                 and (str(pr[3]), pr[4], f"{pr[1]}/{pr[2]}") in fixed)]
 
+    if args.zapisz_stan and args.stan:
+        stan["tytuly"] = tytuly
+        zapisz_stan(args.stan, stan, od_dnia, "przyrostowy" if przyrostowy else "pelny",
+                    sorted(set(nowe_tj)), len(report["naprawione"]), newer_przed)
+    print(f"TRYB={'PRZYROSTOWY od ' + od_dnia + ' (włącznie)' if przyrostowy else 'PELNY'}")
+    if przyrostowy:
+        print(f"NOWE_TJ_OD_DNIA={len(set(nowe_tj))}")
     print(f"FILES={len(set(path for path, *_ in claims))}")
     print(f"CLAIMS={len(claims)}")
     print(f"UNIQUE_CLAIMS={len({(year, pos) for *_, year, pos, _expected, _ze_zm in claims})}")

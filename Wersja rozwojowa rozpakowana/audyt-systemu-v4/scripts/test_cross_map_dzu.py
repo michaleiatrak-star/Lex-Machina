@@ -155,6 +155,9 @@ def slowa_aktu(tekst: str) -> set:
             if len(w) > 3 or (len(w) >= 2 and w.isupper() and w.isalpha())} - GENERIC_WORDS
 
 
+WPROWADZAJACE = re.compile(r"przepis\w*\s+wprowadzaj", re.I)
+
+
 def jaccard(a: set, b: set) -> float:
     if not a or not b:
         return 0.0
@@ -233,7 +236,12 @@ def main():
         for l_words, l_prefix, l_year, l_poz in local_pairs:
             best_match = None
             best_score = 0.0
+            l_wprow = WPROWADZAJACE.search(l_prefix) is not None
             for m_words, m_prefix, m_year, m_poz in main_pairs:
+                # „Przepisy wprowadzające ustawę X” to inny akt niż ustawa X (zgł. 2026-12-21,
+                # pkt 4.5: KAS 2016/1948 vs 2026/1492, PSWN 2018/1669 vs 2026/1362).
+                if l_wprow != (WPROWADZAJACE.search(m_prefix) is not None):
+                    continue
                 score = jaccard(l_words, m_words)
                 if score > best_score:
                     best_score = score

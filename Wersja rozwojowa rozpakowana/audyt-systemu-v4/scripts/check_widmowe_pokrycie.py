@@ -30,7 +30,9 @@ def kandydaci(root):
         cells = [c.strip() for c in l.strip().strip("|").split("|")]
         if len(cells) < 3:
             continue
-        mods = re.findall(r"([a-z0-9-]+/(?:modules|references)/[^\s`|,;)]+\.md)", l)
+        # Pełna ścieżka względna: moduły przeniesione do prawo-polskie-moduly-v1/krajowe/<skill>/references/
+        # były szukane jako <skill>/references/ (2 × BRAK PLIKU, zgł. 2026-12-21, pkt 5).
+        mods = re.findall(r"((?:[a-z0-9-]+/)+(?:modules|references)/[^\s`|,;)]+\.md)", l)
         if not mods:
             continue
         name = re.sub(r"[*`⛔⭐✅]", "", cells[0])

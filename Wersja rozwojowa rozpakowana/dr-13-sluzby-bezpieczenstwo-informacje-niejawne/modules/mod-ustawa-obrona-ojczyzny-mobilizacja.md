@@ -3,7 +3,7 @@
 **Akt:** UABW (ustawa o ABW oraz AW) — t.j. Dz.U. 2026 poz. 937 (zm. po t.j.: 2026/1003 od 2026-10-28 — art. 7; 2026/1281 od 2026-10-31 — art. 27; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 136b, 136e).
 **Akt:** UCBA (ustawa o Centralnym Biurze Antykorupcyjnym) — t.j. Dz.U. 2025 poz. 712 (zm. po t.j.: 2025/718 od 2026-01-01 — art. 100, 101, 101a; 2026/1281 od 2026-10-31 — art. 17; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 102b, 102e).
 **Akt:** USKW (ustawa o SKW oraz SWW) — t.j. Dz.U. 2026 poz. 157 (zm. po t.j.: 2026/1281 od 2026-10-31 — art. 31).
-**Akt:** UOO (ustawa o obronie Ojczyzny) — t.j. Dz.U. 2025 poz. 825 (zm. po t.j.: 2025/1014 od 2025-08-12 — art. 2, 10, 21, 22, 27a (dodany), 38a (dodany), 41, 42, 61 (uchylony), 64, 71, 81, 82, 84, 87, 88, 93, 96, 106, 116, 125, 128, 137, 140, 190, 203a (dodany), 223, 226, 228, 236, 266a (dodany), 271, 274, 275, 284, 303, 304, 350, 358, 372, 427, 439, 445, 448, 455, 471, 479, 480b (dodany), 484, 518, 531, 616a, 621, 628, 631, 683a; 2025/1080 od 2025-09-07 — art. 11a, 41, 46a (dodany), 48a (dodany); 2026/426 od 2026-04-14 — art. 40; 2026/635 od 2026-05-27 — art. 41, 42; 2026/815 od 2026-07-04 — art. 650; 2026/26 [OD 2027-01-01: 2026/26] — art. 525; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 276, 279).
+**Akt:** UOO (ustawa o obronie Ojczyzny) — t.j. Dz.U. 2026 poz. 1730 (zm. po t.j.: 2026/1733 [OD 2027-01-02: 2026/1733] — art. 48b (dodany); 2026/1733 [OD 2027-06-18: 2026/1733] — art. 70 ust. 4 pkt 14a (dodany), art. 71 ust. 1 pkt 4 (dodany), ust. 2 pkt 1 lit. e, ust. 2 pkt 3 (dodany), ust. 3, ust. 12 (dodany); przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] — art. 525; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 276, 279).
 **Akt:** UPSP (ustawa o Państwowej Straży Pożarnej) — t.j. Dz.U. 2026 poz. 1473 (przyszłe ujęte w t.j.: 2026/1123 [OD 2028-01-01: 2026/1123] — art. 105b ust. 2 pkt 5 lit. a, art. 105e ust. 8).
 **Akt:** UZK (ustawa o zarządzaniu kryzysowym) — t.j. Dz.U. 2026 poz. 574 (zm. po t.j.: 2026/815 od 2026-07-04 — art. 1, 3, 4, 5–6d (uchylone), 6e–6zzx (dodane), 7a, 9, 10, 11, 11b (dodany), 12, 14, 25, 26, 26a (dodany), załącznik (dodany); 2026/1206 [OD 2027-01-11: 2026/1206] — zakres: tekst nowelizacji w ELI).
 **Akt:** KPK (Kodeks postępowania karnego) — t.j. Dz.U. 2026 poz. 490 (zm. po t.j.: 2026/421 od 2026-04-14 — art. 213, 332, 336; 2026/638 od 2026-05-28 — art. 25; 2026/760 od 2026-06-12 — art. 213, 332; 2026/882 od 2026-07-16 — art. 607k, 607m, 607t, 607ya (dodany), 607zb; 2026/901 od 2026-07-21 — art. 87; 2026/1600 od 2026-12-18 — art. 81a, 119, 132, 148a, 191, 192a, 299a, 332, 333, 589y, 607c; 2026/1657 [OD 2027-03-01: 2026/1657] — art. 16, 244, 263, 300, 338, 339, 343, 353, 489, 505, 517c, 573, 607l; przyszłe ujęte w t.j.: 2026/187 [OD 2028-05-19: 2026/187] — art. 180 § 2).
@@ -21,7 +21,7 @@ Data wdrożenia: 2026-05-28
 Moduł obejmuje obowiązek obrony, służbę wojskową, kwalifikację wojskową, mobilizację, WCR, świadczenia na rzecz obrony, postępowania służbowe i dyscyplinarne żołnierzy oraz relacje z prawem karnym wojskowym.
 
 ### Akty i źródła kontrolne
-- Ustawa o obronie Ojczyzny — Dz.U. 2025 poz. 825 t.j. (obwieszczenie Marszałka
+- Ustawa o obronie Ojczyzny — Dz.U. 2026 poz. 1730 t.j. (obwieszczenie Marszałka
   Sejmu z 11.06.2025) — poprzedni t.j./pierwotna publikacja Dz.U. 2022 poz. 655
   NIEAKTUALNA, zastąpiona przez t.j. 2025.825; ⏳ Po t.j. (ELI 2026-10-12): Dz.U.
   2025 poz. 1014, 1080; Dz.U. 2026 poz. 26 [OD 2027-01-01: 2026/26], 426, 635, 815 (od 4.07.2026), 1123. ⚠️ [F-57, 2026-08-14] wcześniejsza wersja tego modułu błędnie podawała
@@ -136,7 +136,7 @@ Wynik pracy modułu powinien mieć strukturę: stan faktyczny → kwalifikacja p
 
 ```
 Ustawa o obronie Ojczyzny:
-  Dz.U. 2025 poz. 825 t.j. (obwieszczenie Marszałka Sejmu z 11.06.2025)
+  Dz.U. 2026 poz. 1730 t.j. (obwieszczenie Marszałka Sejmu z 11.06.2025)
   — pierwotna publikacja Dz.U. 2022 poz. 655 NIEAKTUALNA jako podstawa cytowania
   → Dz.U. 2025 poz. 1014 — nowelizacja po t.j. 2025.825, weryfikuj czy uwzględniona
     w kolejnym t.j.

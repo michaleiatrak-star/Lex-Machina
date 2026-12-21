@@ -132,11 +132,18 @@ def selftest():
         os.makedirs(poprzedni)
         open(os.path.join(poprzedni, ZNACZNIK), "w", encoding="utf-8").close()
         link = os.path.join(tmp, "link-do-src")
-        os.symlink(src, link)
+        try:
+            os.symlink(src, link)
+        except OSError:
+            # Windows bez trybu dewelopera (WinError 1314): przypadek dowiązania pominięty (zgł. 2026-12-21, pkt 5).
+            link = None
 
         przypadek("out == src", sprawdz_sciezki(src, src, True)[2])
         przypadek("out wewnątrz src", sprawdz_sciezki(src, os.path.join(src, "sub", "a"), True)[2])
-        przypadek("out == src przez dowiązanie", sprawdz_sciezki(src, link, True)[2])
+        if link:
+            przypadek("out == src przez dowiązanie", sprawdz_sciezki(src, link, True)[2])
+        else:
+            print("POMINIĘTE: out == src przez dowiązanie (brak uprawnienia do tworzenia dowiązań)")
         przypadek("src wewnątrz out", sprawdz_sciezki(src, tmp, True)[2])
         przypadek("out == /", sprawdz_sciezki(src, os.sep, True)[2])
         przypadek("out == katalog domowy", sprawdz_sciezki(src, os.path.expanduser("~"), True)[2])

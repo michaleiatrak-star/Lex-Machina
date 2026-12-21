@@ -1,5 +1,6 @@
 # CHANGELOG — dr-10-zdrowie-farmacja-zywnosc-rolnictwo
 
+- 3.81 (2026-12-21): UOHZ: akt pierwotny Dz.U. 2021 poz. 36 (zm. 2025/1795 od 2026-03-18) w miejsce uchylonego t.j. 2017/2132 — nagłówek, KATALOG-TJ, migawka
 - 3.80 (2026-12-19): mod-ustawa-sport-turystyka-imprezy-masowe: kwalifikatory praw podróżnego UIT (art. 7, 47-52, t.j. 2026/925) i voucher art. 47a-47b (2026/1006 od 2026-08-11); nagłówek poprawiony (2026/1006 dodaje art. 47a-47b, nie zmienia art. 47)
 - 3.79 (2026-12-19): indeks WZORY-URZEDOWE.md: formularze urzędów (ZUS, KRUS, KAS, MS, biznes.gov.pl, e-Justice) jako spis kategorii z liczbą i odesłaniem do indeks-<URZĄD>.md w JUR:wzory-urzedowe
 - 3.78 (2026-12-19): WZORY-URZEDOWE.md dziedziny: wzory z rozporządzeń (rejestr JUR:wzory-urzedowe, ELI), czytane przez indeks prawa aplikacji z codzienną kontrolą zmian; odesłanie w SKILL.md

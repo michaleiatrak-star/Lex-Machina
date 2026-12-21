@@ -154,7 +154,7 @@ def close(root: Path, chosen: list[str], day: str, cache: Path) -> int:
             "",
             f"**Zamknięcie stanu:** {day} — teksty jednolite i nowelizacje po nich według ELI na ten dzień "
             "(`audyt-systemu-v4/scripts/migawka_stanu.py --zamknij`, METODYKA-MODULY-DR W-8). Następne sprawdzenie "
-            f"bada akty ogłoszone po {day} (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku "
+            f"bada akty ogłoszone od {day} włącznie (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku "
             "co najmniej jednego modułu — do wdrożenia (W-2…W-6), nie stan pozytywny.",
             "",
             "| Akt — t.j. albo akt pierwotny (ELI) | Nowelizacje po t.j. / po ogłoszeniu znane w migawce | Otwarte w modułach | Moduły |",
@@ -187,8 +187,8 @@ def write_system(root: Path) -> None:
         "## Migawka stanu prawnego systemu",
         "",
         f"**Zamknięcie stanu systemu:** {oldest} — najstarsza migawka dziedziny. Szczegóły i otwarte pozycje: "
-        "sekcja „Migawka stanu prawnego” w `dr-XX/MAPA-AKTOW.md`. Kolejne sprawdzenie bada akty ogłoszone po dacie "
-        "migawki dziedziny (`audyt-systemu-v4/scripts/migawka_stanu.py --od-migawki`, METODYKA-MODULY-DR W-8).",
+        "sekcja „Migawka stanu prawnego” w `dr-XX/MAPA-AKTOW.md`. Kolejne sprawdzenie bada akty ogłoszone od daty "
+        "migawki dziedziny włącznie (`audyt-systemu-v4/scripts/migawka_stanu.py --od-migawki`, METODYKA-MODULY-DR W-8).",
         "",
         "| Dziedzina | Zamknięcie stanu | Teksty jednolite | Nowelizacje po t.j. | Otwarte |",
         "|---|---|---:|---:|---:|",
@@ -219,10 +219,12 @@ def since(root: Path, chosen: list[str], today: str, cache: Path) -> int:
                 found += 1
                 print(f"NOWY_TJ_OD_MIGAWKI\t{skill}\t{tj_id} -> {newer}\t{eli_json(newer, cache).get('title', '')[:100]}")
             for cid, eff, prom, title in info["changes"]:
-                if (prom or "") > date and cid not in listed:
+                # Od dnia migawki włącznie: akt ogłoszony tego dnia po jej zamknięciu nie wypada z badania
+                # (zgł. 2026-12-21: dzień zakończenia jest pierwszym dniem następnego badania).
+                if (prom or "") >= date and cid not in listed:
                     found += 1
                     print(f"NOWELIZACJA_OD_MIGAWKI\t{skill}\t{tj_id}\t{cid} ogłoszona {prom} od {eff}\t{title[:100]}")
-                elif eff and date < eff <= today:
+                elif eff and date <= eff <= today:
                     found += 1
                     print(f"WESZLA_OD_MIGAWKI\t{skill}\t{tj_id}\t{cid} od {eff} (migawka {date})")
     print(f"ZNALEZISKA_OD_MIGAWKI={found} BLEDY_ELI={errors}")

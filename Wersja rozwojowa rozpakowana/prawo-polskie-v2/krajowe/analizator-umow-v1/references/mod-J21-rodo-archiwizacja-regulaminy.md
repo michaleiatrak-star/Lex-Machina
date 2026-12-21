@@ -300,7 +300,7 @@ ELEMENTY PROCEDURY WEWNĘTRZNEJ:
 wg ELI) NIE zmienia art. 104 ani 77² KP — zmienia formę czynności
 („w postaci papierowej lub elektronicznej”), art. 171 § 4–5 KP oraz
 art. 4 ust. 3 i art. 8 ust. 2 UZFŚS. Progi poniżej obowiązywały już
-w t.j. Dz.U. 2018 poz. 917; t.j. KP 2026/1245.)
+w t.j. Dz.U. 2026 poz. 1245; t.j. KP 2026/1245.)
 
 BRZMIENIE OBOWIĄZUJĄCE — art. 104 KP (t.j. 2026/1245):
 - § 1¹: pracodawca zatrudniający CO NAJMNIEJ 50 PRACOWNIKÓW wprowadza
