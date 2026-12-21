@@ -112,7 +112,7 @@ f1162baa6b9dc3fc6611484c9709ce596f3731b90ef225f9e8dcedb7dd87c605  ./krajowe/shar
 f86d87ff0e95d7da3f4f26f95e58570bdd7c3fca85e5afce39d521095a8c2932  ./krajowe/shared/orka-bas-leksykon/czesc-08-praktyka-prawnicza.md
 f3c8c2f242ba89105e92c5b3da16cb1c4603af8929f352db6b53e46329b1dae6  ./krajowe/shared/terminy.md
 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986  ./mcp-servers/LICENSE
-11b75a9b9c734adbbff0e41c07ca664e01a67d27d9dfbca0d540ba9ab2f578c8  ./mcp-servers/README.md
+5093ae12fdddfb6de4d854b137bf91661d4c0cc75345f9b19353332f7f6809eb  ./mcp-servers/README.md
 02485cf7669a746b64a1caa8d1cb7dd8c6f0c94e1fef7eba67d5ebb3814bf373  ./mcp-servers/bzp-example/bzp-mcp-server.js
 c60d74048d8f5e74945cac44181ddd7167908478dac66809a767399bb011604b  ./mcp-servers/bzp-example/test_normalizacja.mjs
 78ae8b66c3e4c38ed161c5aec37924790329c09c632c5980726757425764ea2b  ./mcp-servers/cbosa-example/cbosa-mcp-server.js
@@ -135,7 +135,6 @@ d3791976bd9bbf8e82efb08c87e5f27183efe414992d8f3ffed8fab17e337d99  ./mcp-servers/
 c6ee83630ab0b7b0f8be8473d47087243c4d998b275a0360a53f514d5057f0ec  ./mcp-servers/eurlex-example/fixtures.json
 5c122d673c7e9f303050d3e3c5a57d61f1f0f744d64e5af6d9d1dbc60bbfb289  ./mcp-servers/eurlex-example/test_normalizacja.mjs
 ea4291632b8729c0990138a08b64d971f369757e75b1af2d2cdc7580f70febf1  ./mcp-servers/instaluj_serwery_mcp.py
-f609dfd6116d77ff33be99218d2e1cfec498b72b3a15f1908b60c5ec7cfd18d9  ./mcp-servers/isap-eli-example/README.md
 4f8162b883a271b812a8cf6df76269325668c971b628e83e29d522d01d474bbf  ./mcp-servers/isap-eli-example/fixtures.json
 bcfbbbcfdc434c6d907d316f53fb2d21f5d500feeb9f0501c61f34b3720d52f3  ./mcp-servers/isap-eli-example/isap-eli-mcp-server.js
 4fab56cf75878c81acd615908c45b264f3906a61c69bb5de13d78219ac14abf7  ./mcp-servers/isap-eli-example/kolizje-dane.mjs
