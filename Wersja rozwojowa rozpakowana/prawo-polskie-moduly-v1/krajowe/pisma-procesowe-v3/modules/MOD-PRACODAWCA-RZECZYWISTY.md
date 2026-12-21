@@ -1,6 +1,6 @@
 # MOD-PRACODAWCA-RZECZYWISTY — Identyfikacja pracodawcy rzeczywistego w sprawach wielopodmiotowych
 
-> **Plik:** `prawo-polskie-v2/krajowe/pisma-procesowe-v3/modules/MOD-PRACODAWCA-RZECZYWISTY.md`
+> **Plik:** `prawo-polskie-moduly-v1/krajowe/pisma-procesowe-v3/modules/MOD-PRACODAWCA-RZECZYWISTY.md`
 > **Wersja:** 2.2.0 (2026-06-27)
 > **Status:** PRODUKCJA
 > **Pozycja w pipeline:** (A) W1.2 po CLAIM-VALIDATION gdy warunek poniżej; (B) PRE-W2.C gdy wykryto rozbieżność podmiotową
@@ -16,7 +16,7 @@ T2: ≥2 różne KRS przy tym samym pracodawcy w aktach
 T3: weryfikacja online pokazuje że KRS z umów ≠ KRS podmiotu wskazanego jako pracodawca
 T4: zmiana nazwy pracodawcy w kolejnych umowach bez trybu art. 23¹ KP
 
-→ NATYCHMIAST view prawo-polskie-v2/krajowe/pisma-procesowe-v3/modules/MOD-PRACODAWCA-RZECZYWISTY.md
+→ NATYCHMIAST view prawo-polskie-moduly-v1/krajowe/pisma-procesowe-v3/modules/MOD-PRACODAWCA-RZECZYWISTY.md
 → Wykonaj R1 → R2 → R3 → R4 → R5 (protokół poniżej)
 → Dopiero po RAPORCIE R5 z wynikiem OK → kontynuuj PRE-W2.D → W2.1
 ⛔ ZAKAZ przejścia do W2.1 bez zamkniętego RAPORTU R5 gdy T1/T2/T3/T4 aktywne

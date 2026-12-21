@@ -212,7 +212,7 @@ art. 102 **KSCU** — przy cytowaniu zawsze dopisuj akt.
 
 > ⛔ **NAPRAWA 2026-09-12 — termin do wniesienia zarzutów był błędny w DWÓCH
 > skillach, w dwóch różnych wartościach.** Ten moduł podawał 7 dni,
-> `prawo-polskie-v2/krajowe/analiza-sadowa-v6/references/koszty-terminy.md` — 14 dni, oba z odesłaniem do
+> `prawo-polskie-moduly-v1/krajowe/analiza-sadowa-v6/references/koszty-terminy.md` — 14 dni, oba z odesłaniem do
 > **art. 493 § 1 KPC**. Odczyt treści KPC (`Dz.U. 2026 poz. 468`, 2026-09-12)
 > wykazał, że **art. 493 § 1 nie zawiera żadnego terminu** — mówi wyłącznie
 > o dopuszczalności zarzutów. Termin zaskarżenia nakazu ustanawia **art. 480²

@@ -108,3 +108,28 @@ import { normalizujTsue, sygnaturaNaCelex, celexNaSygnature, zapytanieTsue } fro
   assert.strictEqual(punktyOrzeczeniaUe("<p>Bez numeracji</p>").punkty.length, 0);
   assert.ok(ORZECZENIE_UE_RE.test("62012CJ0131") && !ORZECZENIE_UE_RE.test("32016R0679"));
   console.log("OK: TSUE punkty — numeracja urzędowa, luki, nagłówki sekcji, sentencja osobno, bez przypisów"); }
+
+import { celexTraktatu, celexPoprawny, wybierzKonsolidacje, zmianyDoDnia } from "./eurlex-mcp-server.js";
+{ assert.deepStrictEqual(celexTraktatu("TFUE"), { celex: "12016E/TXT", nazwa: "Traktat o funkcjonowaniu Unii Europejskiej" });
+  assert.strictEqual(celexTraktatu("Traktat o Unii Europejskiej").celex, "12016M/TXT");
+  assert.strictEqual(celexTraktatu("Karty praw podstawowych UE").celex, "12016P/TXT");
+  assert.strictEqual(celexTraktatu("KPP").celex, "12016P/TXT");
+  assert.strictEqual(celexTraktatu("32016R0679"), null);
+  assert.strictEqual(celexTraktatu("traktat akcesyjny"), null);
+  assert.ok(celexPoprawny("12016E/TXT") && celexPoprawny("02016E/TXT-20200301") && celexPoprawny("32016R0679"));
+  assert.ok(!celexPoprawny("12016E/TXT/../x"));
+  console.log("OK: traktaty i Karta po nazwie → CELEX z /TXT"); }
+
+{ const l = ["02008L0048-20110611", "02008L0048-20141128", "02008L0048-20080522", "02008L0048-20270101"];
+  assert.strictEqual(wybierzKonsolidacje(l, "20120101"), "02008L0048-20110611");
+  assert.strictEqual(wybierzKonsolidacje(l, "20261221"), "02008L0048-20141128");
+  assert.strictEqual(wybierzKonsolidacje(l, "20080101"), null);
+  assert.strictEqual(wybierzKonsolidacje(["02016E/TXT-20200301", "02016E/TXT-20160501"], "20200101"), "02016E/TXT-20160501");
+  // Konsolidacja innego aktu (uchylonej dyrektywy 95/46) nie jest konsolidacją RODO.
+  assert.strictEqual(wybierzKonsolidacje(["01995L0046-20180525"], "20261221", "32016R0679"), null);
+  assert.strictEqual(wybierzKonsolidacje(["01995L0046-20180525", "02016R0679-20160504"], "20261221", "32016R0679"), "02016R0679-20160504");
+  assert.strictEqual(wybierzKonsolidacje(["02016E/TXT-20190501"], "20200101", "12016E/TXT"), "02016E/TXT-20190501");
+  const z = [{ celex: "A", data: "2025-01-10", wejscie_w_zycie: "2025-03-01" }, { celex: "B", data: "2025-02-01", wejscie_w_zycie: "2026-01-01" }, { celex: "C", data: "2025-04-01", wejscie_w_zycie: null }];
+  assert.deepStrictEqual(zmianyDoDnia(z, "2025-06-01").map((x) => x.celex), ["A", "C"]);
+  assert.strictEqual(zmianyDoDnia(z, null).length, 3);
+  console.log("OK: akt UE na dzień — konsolidacja ze stanem na ten dzień, zmiany w życie do tego dnia"); }

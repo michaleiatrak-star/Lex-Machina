@@ -47,11 +47,37 @@ import { WYBOR_MAX, zakresyAkapitow, normalizuj } from "../wspolne/wybor-tekstu.
 const CELLAR_SPARQL_URL = "https://publications.europa.eu/webapi/rdf/sparql";
 const CELLAR_TEXT_URL = "https://publications.europa.eu/resource/celex/";
 const CELEX_RE = /^[0-9CE][0-9]{4}[A-Z]{1,2}[0-9A-Z()_.\-]{1,20}$/;
+// Traktaty i Karta (wzór legal-cite-pl): wersje z 2016 r. mają CELEX z „/TXT”, a konsolidacje „02016E/TXT-RRRRMMDD”.
+const CELEX_TRAKTATU_RE = /^[01]2016[EMP]\/TXT(?:-\d{8})?$/;
+const TRAKTATY_UE = [
+  [/^(?:tfue|tfeu|traktat\w*\s+o\s+funkcjonowaniu\s+unii(?:\s+europejskiej)?)$/u, "12016E/TXT", "Traktat o funkcjonowaniu Unii Europejskiej"],
+  [/^(?:tue|teu|traktat\w*\s+o\s+unii\s+europejskiej)$/u, "12016M/TXT", "Traktat o Unii Europejskiej"],
+  [/^(?:kpp(?:\s*ue)?|kart\w*\s+praw\s+podstawowych(?:\s+unii(?:\s+europejskiej)?|\s+ue)?)$/u, "12016P/TXT", "Karta praw podstawowych Unii Europejskiej"],
+];
+/** Nazwa traktatu albo Karty → { celex, nazwa }; null, gdy to nie traktat. */
+export function celexTraktatu(q) {
+  const t = String(q ?? "").toLowerCase().replace(/\s+/g, " ").trim().replace(/[.\s]+$/, "");
+  const x = TRAKTATY_UE.find(([re]) => re.test(t));
+  return x ? { celex: x[1], nazwa: x[2] } : null;
+}
+export const celexPoprawny = (c) => CELEX_RE.test(c) || CELEX_TRAKTATU_RE.test(c);
+/** Najnowsza konsolidacja z datą „stan na” <= dzień (RRRRMMDD); lista CELEX konsolidacji w dowolnej kolejności. */
+// Cellar wiąże z aktem także konsolidacje innych aktów (zmierzone 2026-12-21: 32016R0679 → 01995L0046-20180525,
+// konsolidacja uchylonej dyrektywy 95/46). Konsolidacja tego aktu ma CELEX "0" + numer bez sektora + "-RRRRMMDD".
+export function konsolidacjaAktu(cx, celex) {
+  return !celex || (typeof cx === "string" && cx.startsWith(`0${celex.slice(1)}-`));
+}
+
+export function wybierzKonsolidacje(lista, dzien, celex = null) {
+  return [...lista].filter((v) => konsolidacjaAktu(v, celex))
+    .filter((v) => { const d = /-(\d{8})$/.exec(v ?? "")?.[1]; return d && d <= dzien; })
+    .sort((a, b) => b.slice(-8).localeCompare(a.slice(-8)))[0] ?? null;
+}
 
 const server = owinSerwer(globalThis.__LEX_MCP_WSPOLNY ?? new McpServer({ name: "eurlex-connector", version: "1.1.0" }));
 
 export function budujZapytanieSparql(celex) {
-  if (!CELEX_RE.test(celex)) throw new Error(`Niepoprawny numer CELEX: ${celex}`);
+  if (!celexPoprawny(celex)) throw new Error(`Niepoprawny numer CELEX: ${celex}`);
   return `
 PREFIX cdm: <http://publications.europa.eu/ontology/cdm#>
 PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
@@ -149,14 +175,14 @@ export async function zapytajSparql(query, ms = 40000) {
 }
 
 /** Najnowszy tekst skonsolidowany aktu (CELEX 0…-RRRRMMDD) albo null. */
-export async function najnowszaKonsolidacja(celex) {
-  if (!CELEX_RE.test(celex) || !/^3/.test(celex)) return null;
+export async function najnowszaKonsolidacja(celex, naDzien = null) {
+  if (!celexPoprawny(celex) || !/^[13]/.test(celex)) return null;
   const rows = await zapytajSparql(`PREFIX cdm: <http://publications.europa.eu/ontology/cdm#> PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 SELECT ?cx WHERE { ?w cdm:resource_legal_id_celex "${celex}"^^xsd:string . ?c cdm:act_consolidated_consolidates_resource_legal ?w ; cdm:resource_legal_id_celex ?cx . } ORDER BY DESC(?cx) LIMIT 50`);
   // Wersje z PRZYSZŁĄ datą „stan na” (CRR 02013R0575-20270101) stoją na liście obok obowiązującej:
   // bierzemy najnowszą z datą <= dziś (jamarpl21/prawo-pl-eli, eurlex api.md).
-  const dzis = new Date().toISOString().slice(0, 10).replace(/-/g, "");
-  const cx = rows.map((r) => r.cx?.value).find((v) => { const d = /-(\d{8})$/.exec(v ?? "")?.[1]; return d && d <= dzis; });
+  const dzis = (naDzien ?? new Date().toISOString().slice(0, 10)).replace(/-/g, "");
+  const cx = wybierzKonsolidacje(rows.map((r) => r.cx?.value).filter(Boolean), dzis, celex);
   const m = /-(\d{4})(\d{2})(\d{2})$/.exec(cx ?? "");
   return cx ? { celex: cx, data: m ? `${m[1]}-${m[2]}-${m[3]}` : null, tekst_url_cellar: `${CELLAR_TEXT_URL}${cx}` } : null;
 }
@@ -180,7 +206,7 @@ SELECT DISTINCT ?cx ?typ WHERE { ?w cdm:resource_legal_id_celex "${celex}"^^xsd:
  * [{ celex, data, wejscie_w_zycie }]. Zmierzone 2026-12-03: CRR, konsolidacja 2026-06-26, a 32026R1221
  * (przyjęte 2026-06-04) wchodzi w życie 2027-01-01 — przyjęte przed konsolidacją, a jej nieobjęte. */
 export async function zmianyPoDacie(celex, dataIso) {
-  if (!CELEX_RE.test(celex) || !/^\d{4}-\d{2}-\d{2}$/.test(dataIso ?? "")) return [];
+  if (!celexPoprawny(celex) || !/^\d{4}-\d{2}-\d{2}$/.test(dataIso ?? "")) return [];
   const rows = await zapytajSparql(`PREFIX cdm: <http://publications.europa.eu/ontology/cdm#> PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 SELECT ?cx (STR(?d) AS ?data) (MAX(STR(?f)) AS ?wejscie) WHERE { ?w cdm:resource_legal_id_celex "${celex}"^^xsd:string .
 ?a cdm:resource_legal_amends_resource_legal ?w ; cdm:resource_legal_id_celex ?cx ; cdm:work_date_document ?d .
@@ -190,10 +216,15 @@ GROUP BY ?cx ?d HAVING (STR(?d) > "${dataIso}" || MAX(STR(?f)) > "${dataIso}") O
     wejscie_w_zycie: r.wejscie?.value?.slice(0, 10) || null })).filter((x) => x.celex);
 }
 
+/** Przy brzmieniu na dzień liczą się tylko zmiany, które weszły w życie (albo, bez daty, zostały przyjęte) najpóźniej tego dnia. */
+export function zmianyDoDnia(zmiany, naDzien) {
+  return naDzien ? zmiany.filter((z) => (z.wejscie_w_zycie ?? z.data ?? "") <= naDzien) : zmiany;
+}
+
 /** Pola o konsolidacji do wyniku: najnowsza, czy ją sprawdzono, zmiany ogłoszone po jej dacie. */
-export async function stanKonsolidacji(celex) {
+export async function stanKonsolidacji(celex, naDzien = null) {
   let konsolidacja;
-  try { konsolidacja = await najnowszaKonsolidacja(celex); }
+  try { konsolidacja = await najnowszaKonsolidacja(celex, naDzien); }
   catch (e) {
     return { konsolidacja: null, pola: { konsolidacja_najnowsza: null, konsolidacja_sprawdzenie: "niedostepne",
       uwaga_konsolidacja: `Nie udało się sprawdzić konsolidacji w Cellar (${String(e?.message ?? e)}) — brak konsolidacji w wyniku NIE znaczy, że jej nie ma.` } };
@@ -201,7 +232,7 @@ export async function stanKonsolidacji(celex) {
   const pola = { konsolidacja_najnowsza: konsolidacja, konsolidacja_sprawdzenie: "ok" };
   if (konsolidacja?.data) {
     try {
-      const zmiany = await zmianyPoDacie(celex, konsolidacja.data);
+      const zmiany = zmianyDoDnia(await zmianyPoDacie(celex, konsolidacja.data), naDzien);
       pola.zmiany_po_konsolidacji = zmiany;
       if (zmiany.length) {
         pola.uwaga_konsolidacja = `⚠️ ${zmiany.length} akt(ów) zmieniających przyjętych albo wchodzących w życie po konsolidacji z ${konsolidacja.data} ` +
@@ -244,10 +275,12 @@ server.registerTool(
       "(SPARQL) po numerze CELEX, np. 32016R0679 (RODO). FOUND/NOT_FOUND/AMBIGUOUS/ERROR. " +
       "Podaje też najnowszą konsolidację (CELEX 0…-RRRRMMDD). Treść artykułu: eurlex_tekst.",
     inputSchema: {
-      celex: z.string().regex(CELEX_RE).describe("Numer CELEX, np. '32016R0679' (RODO)"),
+      celex: z.string().max(60).refine((c) => celexPoprawny(c) || !!celexTraktatu(c), "CELEX albo nazwa traktatu")
+        .describe("Numer CELEX, np. '32016R0679' (RODO), albo traktat: 'TFUE', 'TUE', 'Karta praw podstawowych'"),
     },
   },
   async ({ celex }) => {
+    celex = celexTraktatu(celex)?.celex ?? celex;
     let wynik;
     try {
       wynik = normalizujOdpowiedzEURLEX(await pobierzZCellar(celex), celex);
@@ -512,7 +545,7 @@ export function artykulyUe(html) {
   return ids.length ? ids : [...html.matchAll(ARTYKUL_TYTUL)].map((m) => m[1]);
 }
 async function pobierzTekstCellar(celex) {
-  const url = `${CELLAR_TEXT_URL}${celex}`;
+  const url = `${CELLAR_TEXT_URL}${encodeURIComponent(celex)}`;
   let ostatni;
   for (let proba = 1; proba <= 3; proba++) {
     try {
@@ -539,7 +572,9 @@ server.registerTool("eurlex_tekst", {
     "Orzeczenie lub opinia TSUE (CELEX 6…, np. 62012CJ0131 z eurlex_tsue): spis sekcji z numerami punktów, sentencja, a z `punkty` (\"48-60,84-92\") " +
     "albo `szukaj` — wybrane punkty urzędowej numeracji z lukami (luka_przed). FOUND/NOT_FOUND/ERROR.",
   inputSchema: {
-    celex: z.string().regex(CELEX_RE).describe("CELEX aktu, np. 32006R0561, albo konsolidacji 02006R0561-20241231"),
+    celex: z.string().max(60).refine((c) => celexPoprawny(c) || !!celexTraktatu(c), "CELEX albo nazwa traktatu (TFUE, TUE, Karta praw podstawowych)")
+      .describe("CELEX aktu, np. 32006R0561, konsolidacji 02006R0561-20241231, albo traktat: 'TFUE', 'TUE', 'Karta praw podstawowych'"),
+    na_dzien: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional().describe("RRRR-MM-DD: konsolidacja obowiązująca w tym dniu (ostatnia z datą stanu na nie późniejszą)"),
     artykul: z.string().max(20).optional().describe("Numer artykułu, np. \"10\" albo \"6a\""),
     wersja: z.enum(["najnowsza", "pierwotna"]).optional().describe("najnowsza (domyślnie) = ostatnia konsolidacja; pierwotna = tekst z Dz.Urz."),
     offset: z.number().int().min(0).optional(),
@@ -548,13 +583,15 @@ server.registerTool("eurlex_tekst", {
     tryb: z.enum(["exact", "normalized"]).optional().describe("normalized pomija odstępy, cudzysłowy, łączniki i interpunkcję"),
     otoczenie: z.number().int().min(0).max(5).optional().describe("Sąsiednie punkty przy trafieniu (domyślnie 1)"),
   },
-}, async ({ celex, artykul, wersja, offset, punkty, szukaj, tryb, otoczenie }) => {
+}, async ({ celex, artykul, wersja, offset, punkty, szukaj, tryb, otoczenie, na_dzien }) => {
   const baza = { query_type: "tekst_aktu_ue", source: "cellar" };
+  const traktat = celexTraktatu(celex);
+  if (traktat) celex = traktat.celex;
   try {
     let cel = celex, konsolidacja = null, polaKonsolidacji = {};
-    if ((wersja ?? "najnowsza") === "najnowsza" && /^3/.test(celex)) {
+    if ((wersja ?? "najnowsza") === "najnowsza" && /^[13]/.test(celex)) {
       // Nieudane ustalenie konsolidacji nie może po cichu dać tekstu pierwotnego jako „najnowszego”.
-      ({ konsolidacja, pola: polaKonsolidacji } = await stanKonsolidacji(celex));
+      ({ konsolidacja, pola: polaKonsolidacji } = await stanKonsolidacji(celex, na_dzien ?? null));
       if (konsolidacja) cel = konsolidacja.celex;
     }
     // Cellar bywa bez polskiego tekstu najnowszej konsolidacji (404; 2023/2831, 2026-12-03): tekst
@@ -568,6 +605,14 @@ server.registerTool("eurlex_tekst", {
     });
     const wynik = { status: "FOUND", ...baza, celex: cel, akt: celex, wersja: cel === celex ? "tekst wskazany" : `konsolidacja ${konsolidacja.data}`, url_zrodlowy: url, retrieved_at: new Date().toISOString(),
       uwaga: "Tekst skonsolidowany UE to dokument dokumentacyjny; moc prawną ma wersja z Dz.Urz. UE.", ...polaKonsolidacji };
+    if (traktat) wynik.nazwa = traktat.nazwa;
+    if (na_dzien) {
+      wynik.na_dzien = na_dzien;
+      if (cel === celex && polaKonsolidacji.konsolidacja_sprawdzenie === "ok") {
+        wynik.wersja = `tekst pierwotny (brak konsolidacji ze stanem na ${na_dzien} albo wcześniejszym)`;
+        wynik.uwaga += ` ⚠️ Na ${na_dzien} nie ma konsolidacji — podano tekst pierwotny; sprawdź w eurlex_lookup, czy akt wtedy już obowiązywał, i akty zmieniające przyjęte do tego dnia.`;
+      }
+    }
     if (bezKonsolidacji) {
       wynik.wersja = `tekst pierwotny (Cellar nie ma tekstu konsolidacji ${bezKonsolidacji})`;
       wynik.uwaga += ` ⚠️ Tekst skonsolidowany ${bezKonsolidacji} niedostępny w Cellar (HTTP 404) — podano tekst pierwotny z Dz.Urz. UE; późniejsze zmiany (pole zmiany_po_konsolidacji i akty zmieniające) czytaj osobno.`;

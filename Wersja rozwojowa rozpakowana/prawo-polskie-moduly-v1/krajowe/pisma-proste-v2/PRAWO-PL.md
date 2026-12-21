@@ -4,7 +4,7 @@
 narzędzia; klucze `pisma-proste-m3-odsetki`, `pisma-proste-spc-spd-spe-klauzula-egzekucja`, `pisma-proste-spe-ostateczne-rekompensata`,
 `pisma-proste-spi-oplata-koszty`, `pisma-proste-spk-oplata-terminy`, `pisma-proste-spl-gip-tryb`, `pisma-proste-spm-podatkowa-tryb`
 (prefiks klucza JUR) w `prawo-polskie-v2/JURYSDYKCJA.md` wskazują ten plik i nazwę sekcji. Czytaj tylko sekcję schematu,
-który budujesz. Sekcje PODSTAWA PRAWNA schematów są osobno: `prawo-polskie-v2/krajowe/pisma-proste-v2/references/PODSTAWY-PISM-PROSTYCH.md`
+który budujesz. Sekcje PODSTAWA PRAWNA schematów są osobno: `prawo-polskie-moduly-v1/krajowe/pisma-proste-v2/references/PODSTAWY-PISM-PROSTYCH.md`
 (klucze `pisma-proste-<schemat>-podstawy`) — ten plik ich nie powtarza. Brzmienie cytuj z ELI, nie z modułu.*
 
 ## references/M3-weryfikacja.md — odsetki ustawowe

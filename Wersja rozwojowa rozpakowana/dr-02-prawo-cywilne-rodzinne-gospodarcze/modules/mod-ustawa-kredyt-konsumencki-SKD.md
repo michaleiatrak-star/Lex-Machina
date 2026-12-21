@@ -146,7 +146,7 @@ Wyszukiwanie aktualności (kanał hosta): „sankcja kredytu darmowego C-828/25 
 | Oświadczenie SKD | `pisma-proste-v2` → `references/SPM-skd-oswiadczenie.md` |
 | Pozew | `pisma-procesowe-v3` |
 | Analiza umowy przed zawarciem | `prawo-polskie-v2/krajowe/analizator-umow-v1/references/mod-J4-finansowanie.md` |
-| Analiza akt `[KREDYT-SKD]` | `prawo-polskie-v2/krajowe/analizator-dowodow-v3/modules/MX-dziedziny.md` |
+| Analiza akt `[KREDYT-SKD]` | `prawo-polskie-moduly-v1/krajowe/analizator-dowodow-v3/modules/MX-dziedziny.md` |
 | Roszczenia konsumenckie ogólnie | `mod-KC-konsumenckie` |
 | Nienależne świadczenie | `mod-KC-cywilne-zobowiazania-odpowiedzialnosc` |
 | Pożyczki pozabankowe, lichwa | `mod-parabanki-chwilowki-lombardy-lichwa` |

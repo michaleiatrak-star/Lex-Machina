@@ -545,7 +545,7 @@ WYNIK ISU-2 per umowę:
 ⚠️ OGRANICZENIE: ISU ustala STRONĘ każdej umowy z osobna.
    Scalenie do jednego pracodawcy / jednej strony zobowiązania dla celów
    art. 25¹ KP lub odpowiedzialności solidarnej → DALEJ stosuj:
-   view prawo-polskie-v2/krajowe/pisma-procesowe-v3/modules/MOD-PRACODAWCA-RZECZYWISTY.md
+   view prawo-polskie-moduly-v1/krajowe/pisma-procesowe-v3/modules/MOD-PRACODAWCA-RZECZYWISTY.md
    (warstwy W1–W4: pracodawca rzeczywisty, obejście prawa, venire, dowody operacyjne)
 ```
 
@@ -625,7 +625,7 @@ Po MOD-DOKUMENT-ANOMALIE DA-3 (klasyfikacja anomalii), gdy wykryto Klasę I lub 
 ```
 Po PRE-W2.C/D gdy wykryto T1/T2/T3 (rozbieżność podmiotowa):
   → view prawo-polskie-v2/krajowe/shared/MOD-IDENTYFIKACJA-STRONY-UMOWY.md (ISU-1 → ISU-5)
-  → view prawo-polskie-v2/krajowe/pisma-procesowe-v3/modules/MOD-PRACODAWCA-RZECZYWISTY.md
+  → view prawo-polskie-moduly-v1/krajowe/pisma-procesowe-v3/modules/MOD-PRACODAWCA-RZECZYWISTY.md
     (R1→R5, warstwy W0→W4 — dla scalenia pracodawców)
   Kolejność: ISU PRZED MOD-PRACODAWCA-RZECZYWISTY
   (ISU ustala stronę każdej umowy → MOD-PR-RZECZ scal je w jednego pracodawcę)

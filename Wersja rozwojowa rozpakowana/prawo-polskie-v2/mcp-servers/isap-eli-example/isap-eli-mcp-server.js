@@ -45,9 +45,10 @@ import dnsP from "node:dns/promises";
 import net from "node:net";
 import tls from "node:tls";
 import { sygnal, owinSerwer, budzetWyczerpany, pozostalyBudzet } from "../wspolne/budzet.mjs";
+import { KOLIZJE } from "./kolizje-dane.mjs";
 import {
   articleFootnotes, articleWording, documentBodySize, documentWords, extractPageFootnotes, joinLineItems, normalizeArticleId,
-  repairDzuPdfEncoding, splitArticles, stripPdfPageHeaders, stripTrailingHeadings,
+  repairDzuPdfEncoding, splitArticles, splitParagraphs, stripPdfPageHeaders, stripTrailingHeadings,
 } from "../wspolne/akt-pdf.mjs";
 
 const ELI_BASE_URL = "https://api.sejm.gov.pl/eli/acts"; // ✅ zweryfikowane wobec żywego API 2026-09-27g
@@ -135,13 +136,46 @@ const registerTool = (nazwa, meta, handler) => rejestrujIsap(nazwa, meta, async 
 // Statusy ELI (zmierzone 27o na 2009 pozycjach): obowiązujący, akt objęty tekstem jednolitym,
 // wygaśnięcie aktu, akt jednorazowy, uznany za uchylony, uchylony, nieobowiązujący - uchylona
 // podstawa prawna, akt posiada tekst jednolity, bez statusu.
+// „akt jednorazowy” (zgł. 2026-12-21, wzór legal-cite-pl 11.11.2026): ELI ma go jako obowiązujący (IN_FORCE);
+// to akt jednego zdarzenia (ratyfikacja, utworzenie uczelni, obszar Natura 2000), którego przepisy mogły zostać
+// wykonane. Dawniej „nieznany” — brzmienie podajemy jako obowiązujące z flagą akt_jednorazowy i ostrzeżeniem.
 export function mapujStatusEli(status, tytul = "") {
   const s = String(status ?? "").toLowerCase();
-  if (s === "obowiązujący") return "obowiazuje";
+  if (s === "obowiązujący" || s === "akt jednorazowy") return "obowiazuje";
   if (s.includes("tekst jednolity") || s.includes("tekstem jednolitym")) return "tekst_jednolity_nieaktualny";
   if (s.includes("wygaśnięcie") && /jednolitego tekstu/i.test(tytul)) return "tekst_jednolity_nieaktualny";
   if (/uchyl|wygaśnięcie|nieobowiązując|utrat/.test(s)) return "uchylony";
   return "nieznany";
+}
+
+export const jestAktemJednorazowym = (status) => String(status ?? "").toLowerCase() === "akt jednorazowy";
+export const OSTRZEZENIE_JEDNORAZOWY = "⚠️ Akt jednorazowy (status w ELI): dotyczy jednego zdarzenia, a jego przepisy mogły " +
+  "zostać wykonane (skonsumowane) — sprawdź, czy norma ma jeszcze zastosowanie.";
+
+// Umowy międzynarodowe ELI publikuje jako PDF drukowany dwujęzycznie w dwóch kolumnach: konwersja na tekst
+// przeplata kolumny PL i obcą (zmierzone w legal-cite-pl na EKPCz), więc odczyt nie jest wiarygodny.
+const TYPY_UMOWY_MIEDZYNARODOWEJ = ["konwencja", "umowa międzynarodowa", "umowa", "protokół", "traktat", "porozumienie", "karta"];
+/** Powód odmowy odczytu treści dla umowy międzynarodowej albo null. */
+export function odmowaUmowyMiedzynarodowej(meta, urlPdf) {
+  const typ = String(meta?.type ?? "").toLowerCase().trim();
+  if (!TYPY_UMOWY_MIEDZYNARODOWEJ.includes(typ)) return null;
+  return `${meta.type} (${String(meta.title ?? "").slice(0, 120)}): umowy międzynarodowe są w ELI tylko jako PDF drukowany ` +
+    "dwujęzycznie w dwóch kolumnach — konwersja na tekst przeplata kolumny, więc treści nie podaję. " +
+    `Wiążący jest PDF: ${urlPdf} (odczyt wzrokowy, oznaczony jako niedeterministyczny).`;
+}
+
+/** Ustalenie brzmienia na dzień z listy aktów zmieniających po t.j. (już ograniczonej do ogłoszonych do dnia).
+ *  Wołać tylko z pełną listą: zmianyPoTj czyta najwyżej 40 pozycji (zmianyUciete). */
+export function ustalenieNaDzien(zmiany, naDzien, tjIdentyfikator, tjData) {
+  if (!Array.isArray(zmiany)) return null;
+  const wZyciu = zmiany.filter((z) => !z.wejscie_w_zycie || z.wejscie_w_zycie <= naDzien);
+  if (!wZyciu.length) {
+    return { kod: zmiany.length ? "ustalone_brak_nowelizacji_w_zyciu" : "potwierdzone_brak_nowelizacji", pewne: !zmiany.length,
+      opis: `Bez zmian — od t.j. ${tjIdentyfikator}${tjData ? ` (ogłoszony ${tjData})` : ""} do ${naDzien} nie weszła w życie ` +
+        "żadna nowelizacja ustawy (wykaz „Akty zmieniające” w ELI)" +
+        (zmiany.length ? `; ${zmiany.length} ogłoszona wcześniej wchodzi w życie później (data całej ustawy — sprawdź przepis o wejściu w życie).` : ".") };
+  }
+  return null;
 }
 
 const pozycja = (p) => ({
@@ -150,6 +184,7 @@ const pozycja = (p) => ({
   tytul_lub_nazwa: p.title ?? null,
   status_obowiazywania: mapujStatusEli(p.status, p.title),
   status_eli: p.status ?? null,
+  ...(jestAktemJednorazowym(p.status) ? { akt_jednorazowy: true } : {}),
   data_publikacji_lub_wyroku: p.announcementDate ?? p.promulgation ?? null,
   url_zrodlowy: `https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=W${p.publisher ?? "DU"}${p.year}${String(p.pos).padStart(7, "0")}`,
 });
@@ -796,7 +831,12 @@ const dzisWarszawa = () => new Intl.DateTimeFormat("sv-SE", { timeZone: "Europe/
 /** Podział załącznika na artykuły (raz na dokument). Nagłówki: „Art. 11[1].”, „Art. 6 1 .”, zakresy
  * „Art. 133–142.”; artykuł drukowany kilkakrotnie (brzmienie obecne i przyszłe) zostaje z wydrukami. */
 function artykulyDokumentu(dok) {
-  if (!dok.podzial) dok.podzial = splitArticles(dok.zalacznik);
+  if (!dok.podzial) {
+    const art = splitArticles(dok.zalacznik);
+    // Rozporządzenie: jednostką główną jest paragraf („§ 5.”), a załączniki osobno (zgłoszenie
+    // legal-cite-pl 2026-10-28; w kopii aplikacji 2440 z 2444 rozporządzeń było bez jednostek).
+    dok.podzial = art.order.length ? art : { ...splitParagraphs(dok.zalacznik), repeats: {}, paragrafy: true };
+  }
   return dok.podzial;
 }
 
@@ -807,8 +847,11 @@ export const zwartyIndeks = (t) => String(t ?? "").replace(/\s*\[\s*(\d+[a-z]{0,
 /** Cały artykuł w brzmieniu obowiązującym w dniu `dzis`, rozstrzygniętym z odnośników
  * („Obowiązuje do wejścia w życie zmiany…”, „Dodany … wejdzie w życie z dniem …”). null = brak. */
 export function artykulObowiazujacy(dok, numer, dzis = dzisWarszawa()) {
-  const { articles, repeats } = artykulyDokumentu(dok);
-  const id = normalizeArticleId(String(numer).replace(/^art\.?\s*/i, ""));
+  const { articles, repeats, paragrafy } = artykulyDokumentu(dok);
+  let id = normalizeArticleId(String(numer).replace(/^art\.?\s*/i, ""))
+    .replace(/^§(\d+[a-z]{0,4})\[(\d+)\]$/u, (_, n, d) => `§${n}${[...d].map((c) => "⁰¹²³⁴⁵⁶⁷⁸⁹"[Number(c)]).join("")}`);
+  // W rozporządzeniu „5” to § 5.
+  if (paragrafy && !articles[id] && articles[`§${id}`]) id = `§${id}`;
   if (!articles[id]) return null;
   const wydruki = [articles[id], ...(repeats[id] ?? [])].map(stripTrailingHeadings);
   const oznaczony = wydruki.join("\n");
@@ -840,10 +883,15 @@ async function zmianyPoTj(eliBazowy, tj, doDnia = null) {
     .filter((a) => a && a.year >= rokTj - 1 && a.year <= doRoku && ogloszenie(a) && tj.data_publikacji_lub_wyroku && ogloszenie(a) > tj.data_publikacji_lub_wyroku);
   // Data wejścia w życie jest tylko w metadanych aktu: równolegle i tylko dla aktów ogłoszonych po t.j.
   const meta = await Promise.all(po.slice(0, 40).map((a) => eliGet(`${a.publisher ?? "DU"}/${a.year}/${a.pos}`).catch(() => null)));
-  return po.slice(0, 40).map((a, i) => ({ eli: a.ELI ?? `${a.publisher ?? "DU"}/${a.year}/${a.pos}`, tytul: a.title ?? meta[i]?.title ?? null,
+  const lista = po.slice(0, 40).map((a, i) => ({ eli: a.ELI ?? `${a.publisher ?? "DU"}/${a.year}/${a.pos}`, tytul: a.title ?? meta[i]?.title ?? null,
     ogloszono: ogloszenie(a), wejscie_w_zycie: meta[i]?.entryIntoForce ?? null }))
     .sort((x, y) => String(x.ogloszono).localeCompare(String(y.ogloszono)) || x.eli.localeCompare(y.eli));
+  // Lista niepełna: ucięta do 40 albo wpis bez daty ogłoszenia (nie wiadomo, czy jest po t.j.).
+  const bezDaty = (ref?.["Akty zmieniające"] ?? []).some((x) => x.act && x.act.year >= rokTj && x.act.year <= doRoku && !ogloszenie(x.act));
+  zmianyUciete.set(lista, po.length > 40 || bezDaty || !tj.data_publikacji_lub_wyroku);
+  return lista;
 }
+const zmianyUciete = new WeakMap();
 
 // ── Jednostka poniżej artykułu (wzór Leksio get_act_wording unitPath, 2026-12-08): „16 ust. 1 pkt 11”,
 // „148 § 2 pkt 1”. Drzewo z wierszy tekstu artykułu: § / ustęp „N.” / punkt „N)” / litera „a)”. Numer
@@ -859,6 +907,14 @@ const poNumerze = (a, b) => { const [x, y] = [kluczNumeru(a), kluczNumeru(b)]; r
 /** „art. 16 ust. 1 pkt 11 lit. a” → { artykul: "16", sciezka: [["ust","1"],["pkt","11"],["lit","a"]] }. */
 export function parsujPowolanie(tekst) {
   let t = String(tekst ?? "").trim().replace(/^art\.?\s*/i, "");
+  // „§ 5 ust. 2 pkt 1” rozporządzenia: paragraf jest jednostką główną („§5”), dalej jak w artykule.
+  const par = /^§\s*(\d+[a-z]{0,4}(?:\s*\[\d+\]|[¹²³⁴⁵⁶⁷⁸⁹⁰]+)?)/u.exec(t);
+  if (par) {
+    const reszta = t.slice(par[0].length);
+    const sciezka = [];
+    for (const x of reszta.matchAll(/(ust\.?|pkt|lit\.?)\s*(\d+[a-z]*|[a-z]{1,2})/giu)) sciezka.push([x[1].toLowerCase().replace(".", ""), x[2]]);
+    return { artykul: `§${par[1].replace(/\s+/gu, "")}`, sciezka };
+  }
   const m = /^(\S+?)(?=\s|§|$)/u.exec(t);
   const artykul = m ? m[1] : t;
   t = t.slice(artykul.length);
@@ -873,7 +929,8 @@ function drzewoArtykulu(tresc) {
   const korzen = { typ: "art", nr: null, wiersze: [], dzieci: [], koniec: [] };
   const stos = [korzen];
   const wiersze = String(tresc ?? "").split("\n");
-  wiersze[0] = wiersze[0].replace(/^Art\.\s*\S+?\.\s*/u, "");
+  // Nagłówek jednostki głównej: „Art. 5.” albo w rozporządzeniu „§ 5.” (dalej ustępy tego paragrafu).
+  wiersze[0] = wiersze[0].replace(/^(?:Art\.\s*\S+?\.|§\s*\d+[a-z]*(?:\s*\[\d+\]|[¹²³⁴⁵⁶⁷⁸⁹⁰]+)?\s?\.)\s*/u, "");
   for (const w of wiersze) {
     const linia = w.trim();
     let wezel = null;
@@ -1142,11 +1199,44 @@ export function odeslania(tresc, obw, artykul, sciezka, dzien, max = 10) {
   return { lista, pominiete };
 }
 
+// ── Lex specialis (zgł. 2026-12-21): klauzule kolizyjne innych ustaw wobec czytanego artykułu. Odczyt art. 556 k.c.
+// nie mówił nic o art. 43a u.p.k., który dla umów z konsumentem wyłącza „przepisy księgi trzeciej tytułu XI działu II”
+// k.c. Wyłączenie siedzi w ustawie szczególnej, więc wykrywa je tylko indeks wszystkich aktów: budowany w aplikacji
+// (lex-runtime src/collision-clauses.ts) z kopii ELI i eksportowany tutaj (kolizje-dane.mjs, collision-export.ts).
+const RODZAJ_KOLIZJI = { w: "wyłączenie", p: "stosowanie posiłkowe", o: "odesłanie" };
+/** „556[1]” (zapis serwera) → „556¹” (zapis indeksu aplikacji). */
+export const idArtykuluIndeksu = (n) => String(n).replace(/\[(\d+)([a-z]*)\]$/u, (m, d, l) => [...d].map((c) => "⁰¹²³⁴⁵⁶⁷⁸⁹"[Number(c)]).join("") + l);
+/** Klucz tytułu jak w aplikacji: „kodeks cywilny”, „o prawach konsumenta”. */
+export function kluczTytulu(tytul) {
+  const t = String(tytul ?? "").replace(/\s+/g, " ").trim().replace(/\.$/, "");
+  const kodeks = /[–-]\s*(Kodeks\s+[\p{L} ]+?)\s*$/u.exec(t);
+  if (kodeks) return kodeks[1].toLowerCase();
+  const przedmiot = /tekstu\s+ustawy\s*(?:[–-]\s*)?(.+)$/iu.exec(t);
+  return przedmiot ? przedmiot[1].toLowerCase() : null;
+}
+/** Klauzule innych aktów sięgające artykułu (pierwsze trafienie: ELI źródła tekstu, ELI bazowe, tytuł). */
+export function kolizjeArtykulu({ eliZrodla, eliBazowy, tytul, artykul }, dane = KOLIZJE) {
+  const id = [eliZrodla, eliBazowy, kluczTytulu(tytul)].map((k) => (k ? dane.keys[k] : undefined)).find((x) => x !== undefined);
+  if (id === undefined) return null;
+  const cel = dane.targets[id];
+  const art = idArtykuluIndeksu(artykul);
+  const trafienia = cel.clauses.filter((c) => !c.a || c.a.includes(art)).slice(0, 10);
+  if (!trafienia.length) return null;
+  return {
+    akt_w_indeksie: cel.eli, stan_indeksu: dane.generated,
+    z_innych_aktow: trafienia.map((c) => ({ rodzaj: RODZAJ_KOLIZJI[c.k], akt: c.s[1], eli: c.s[0], artykul: c.s[2], siega: c.a ? (c.a.length === 1 ? "artykuł" : "jednostka") : "cały akt", fragment: c.f })),
+    klauzul_calego_aktu: cel.wholeAct,
+  };
+}
+
 registerTool("isap_tekst", {
   title: "Treść aktu (obowiązujące brzmienie) — artykuł, wyszukiwanie, strona",
   description: "Treść z PDF AKTUALNEGO tekstu jednolitego (automatyczne przejście z pozycji pierwotnej). `artykul` = artykuł albo jednostka ('16 ust. 1 pkt 11': tylko ona, z kontekstem rodziców); cały " +
     "artykuł (np. '118', '385^1'); `szukaj` = fragmenty; bez nich strona 20 000 znaków od `offset`. Zwraca też, czego " +
-    "t.j. nie obejmuje (pkt 2 obwieszczenia) i akty zmieniające ogłoszone po t.j.",
+    "t.j. nie obejmuje (pkt 2 obwieszczenia) i akty zmieniające ogłoszone po t.j. Z `na_dzien`: `ustalenie_na_dzien` = " +
+    "potwierdzone_brak_nowelizacji (bez zmian od t.j. do tego dnia). Akt jednorazowy: brzmienie z flagą `akt_jednorazowy` i ostrzeżeniem. " +
+    "Umowa międzynarodowa: OUT_OF_SCOPE (PDF dwujęzyczny w dwóch kolumnach), wiążący PDF pod url_zrodlowy. " +
+    "Z `artykul`: `lex_specialis` = przepisy innych ustaw, które ten artykuł wyłączają, stosują posiłkowo albo do niego odsyłają.",
   inputSchema: {
     eli: z.string().regex(/^(DU|MP)\/\d{4}\/\d{1,5}$/).describe("ELI aktu bazowego albo obwieszczenia t.j., np. DU/1964/93"),
     artykul: z.string().max(40).optional().describe("Artykuł albo jednostka: '118', '385^1', '16 ust. 1 pkt 11', '148 § 2 pkt 1'"), szukaj: z.string().min(3).max(120).optional(),
@@ -1211,6 +1301,8 @@ async function tekstAktu({ eli, artykul, szukaj, offset, wersja, na_dzien, histo
       const dawny = await tekstJednolityNaDzien(eli, na_dzien);
       if (dawny && dawny.eli !== zrodlo.eli) { zrodlo = dawny; tj = dawny; wersjaTekstu = "tekst_jednolity"; historyczny = true; }
     }
+    const odmowaUmowy = odmowaUmowyMiedzynarodowej(meta, `${ELI_BASE_URL}/${eli}/text.pdf`);
+    if (odmowaUmowy) return tekstOdp({ status: "OUT_OF_SCOPE", ...baza, result: { identyfikator: zrodlo.identyfikator, typ_aktu: meta.type, url_zrodlowy: `${ELI_BASE_URL}/${eli}/text.pdf` }, powod: odmowaUmowy });
     const czysty = historyczny ? null : wybierzTekstCzysty(zrodlo.eli, meta);
     const pdf = await tekstPdf(zrodlo.eli, czysty?.url ?? null);
     const urlPdf = czysty?.url ?? `${ELI_BASE_URL}/${zrodlo.eli}/text.pdf`;
@@ -1228,10 +1320,11 @@ async function tekstAktu({ eli, artykul, szukaj, offset, wersja, na_dzien, histo
       proweniencja: { plik_sha256: pdf.sha256, ekstraktor: "pdf.js-lines/2 (wspolne/akt-pdf.mjs)",
         uwaga: "Konwersja PDF → tekst nieurzędowa; urzędowy jest PDF pod url_zrodlowy." } };
     const uw = [];
+    if (jestAktemJednorazowym(meta.status)) { result.akt_jednorazowy = true; uw.push(OSTRZEZENIE_JEDNORAZOWY); }
     if (czysty) uw.push(`✅ Tekst ujednolicony (wersja „U”) — ${czysty.powod}; pominięto skan text.pdf.`);
     if (wersjaTekstu === "tekst_ogloszony" && !czysty) uw.push("⚠️ Tekst OGŁOSZONY (brzmienie z dnia ogłoszenia), nie stan obecny.");
     let pewnosc = "deterministic";
-    let noweleCtx = null;
+    let noweleCtx = null, zmianyNiepelne = true;
     if (pdf.strony_bez_tekstu?.length) {
       result.strony_bez_tekstu = pdf.strony_bez_tekstu; pewnosc = "partial";
       uw.push(`⚠️ Strony PDF bez warstwy tekstowej: ${pdf.strony_bez_tekstu.join(", ")} z ${pdf.liczba_stron} — ich treści brak w wyniku (znacznik „[strona N: brak warstwy tekstowej]”); brak artykułu lub frazy NIE dowodzi, że ich nie ma — sprawdź PDF.`);
@@ -1243,6 +1336,7 @@ async function tekstAktu({ eli, artykul, szukaj, offset, wersja, na_dzien, histo
     if (obw.nie_obejmuje) result.tj_nie_obejmuje = obw.nie_obejmuje.slice(0, 4000);
     if (tj && !jestObwieszczeniemTj) {
       result.zmiany_po_tj = await zmianyPoTj(eli, tj, historyczny ? na_dzien : null);
+      zmianyNiepelne = zmianyUciete.get(result.zmiany_po_tj) !== false;
       // Historycznie liczą się tylko zmiany, które weszły w życie najpóźniej w dniu z pytania.
       // Zgł. #180 pkt 5: entryIntoForce w metryce ELI to data CAŁEJ ustawy; przepis mógł wejść wcześniej (Dz.U. 2019
       // poz. 870: ustawa 2020-01-01, ogłoszona 2019-05-10). Liczy się więc ogłoszenie do dnia z pytania, a późniejsza
@@ -1269,6 +1363,11 @@ async function tekstAktu({ eli, artykul, szukaj, offset, wersja, na_dzien, histo
               "Ustal t.j. obowiązujący w tym dniu (ELI /references) i wywołaj isap_tekst z jego ELI." });
         }
         result.na_dzien = na_dzien;
+        if (tj && !jestObwieszczeniemTj) {
+          const zmianyDoDnia = (result.zmiany_po_tj ?? []).filter((z) => z.ogloszono <= na_dzien);
+          const ust = result.zmiany_po_tj && !zmianyNiepelne ? ustalenieNaDzien(zmianyDoDnia, na_dzien, zrodlo.identyfikator, zrodlo.data_publikacji_lub_wyroku) : null;
+          if (ust) { result.ustalenie_na_dzien = ust.kod; uw.push(`${ust.pewne ? "✅" : "⚠️"} ${ust.opis}`); }
+        }
       }
       const art = artykulObowiazujacy(obw, normalizujNumerArt(artykul), dzien);
       // Wzór Leksio (brzmienie na dzień dla jednostki): nowele po t.j. czytane wprost z tekstu ogłoszonego.
@@ -1372,6 +1471,12 @@ async function tekstAktu({ eli, artykul, szukaj, offset, wersja, na_dzien, histo
       if (result.jednostki.length >= 400) uw.push("Lista jednostek ucięta do 400 kluczy: zawęź `artykul` do ustępu.");
     }
     if (artykul && result.tresc) {
+      const kol = kolizjeArtykulu({ eliZrodla: zrodlo.eli, eliBazowy: eli, tytul: zrodlo.tytul_lub_nazwa ?? meta.title, artykul: result.artykul ?? normalizujNumerArt(artykul) });
+      if (kol) {
+        result.lex_specialis = kol;
+        uw.push(`⚠️ Lex specialis: ${kol.z_innych_aktow.length} przepis(y) innych ustaw wyłączają albo modyfikują ten artykuł w swoim zakresie (lex_specialis; indeks z kopii ELI z ${kol.stan_indeksu}) — ` +
+          "przed zastosowaniem przeczytaj je (isap_tekst z ich eli i artykułem) i ustal, czy stan faktyczny mieści się w ich zakresie. Brak wpisu nie dowodzi braku przepisu szczególnego.");
+      }
       const ods = odeslania(result.tresc, obw, result.artykul, sciezka, na_dzien ?? dzisWarszawa());
       if (ods.pominiete.length) result.odeslania_pominiete = ods.pominiete;
       if (ods.lista.length) {

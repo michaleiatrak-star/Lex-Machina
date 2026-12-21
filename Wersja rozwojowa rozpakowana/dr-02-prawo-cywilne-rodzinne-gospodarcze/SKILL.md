@@ -576,7 +576,7 @@ nieobecnej art. 184). Rozgraniczenie od kuratora sądowego
                postępowania nieprocesowego]. Weryfikacja: "deklaracja
                bez pokrycia" ws. sprzeciwu od referendarza okazała
                się fałszywym alarmem, treść realnie istnieje w
-               prawo-polskie-v2/krajowe/pisma-proste-v2/references/SPH-inne.md)
+               prawo-polskie-moduly-v1/krajowe/pisma-proste-v2/references/SPH-inne.md)
   [✓] OK    mod-ustawa-prawa-konsumenta
   [✓] OK    mod-ustawa-UZNK-nieuczciwa-konkurencja
   [✓] OK    mod-ustawa-UOKIK-antymonopolowe

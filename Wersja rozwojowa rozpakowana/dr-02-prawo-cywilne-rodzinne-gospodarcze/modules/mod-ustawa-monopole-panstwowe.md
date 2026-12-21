@@ -67,7 +67,7 @@ Obowiązujące Prawo pocztowe nie przewiduje obszaru zastrzeżonego (wyłączno�
 | KPC art. 165 § 4 | system teleinformatyczny / portal informacyjny — z chwilą wskazaną w elektronicznym potwierdzeniu, gdy przepis szczególny przewiduje taki sposób | |
 | KRO art. 8 § 3 (dla porównania) | zaświadczenie duchownego: nadanie przesyłką poleconą w placówce **operatora wyznaczonego** | różne kryteria w różnych ustawach — sprawdzaj każdą osobno |
 
-Pułapka praktyczna: termin zawity + wątpliwość co do statusu operatora → nadaj u operatora wyznaczonego albo wnieś elektronicznie (jeśli dopuszczalne) — jedyna opcja bez ryzyka sporu. Odpowiedniki w KPA, Ordynacji podatkowej, KPK, PPSA — brzmienie z ELI, kryteria mogą się różnić. TSUE C-545/17 (27.03.2019) — snapshot dot. dawnego brzmienia; sprawdź przed powołaniem. Powiązanie: `prawo-polskie-v2/krajowe/pisma-procesowe-v3/modules/MOD-OPLATY.md`.
+Pułapka praktyczna: termin zawity + wątpliwość co do statusu operatora → nadaj u operatora wyznaczonego albo wnieś elektronicznie (jeśli dopuszczalne) — jedyna opcja bez ryzyka sporu. Odpowiedniki w KPA, Ordynacji podatkowej, KPK, PPSA — brzmienie z ELI, kryteria mogą się różnić. TSUE C-545/17 (27.03.2019) — snapshot dot. dawnego brzmienia; sprawdź przed powołaniem. Powiązanie: `prawo-polskie-moduly-v1/krajowe/pisma-procesowe-v3/modules/MOD-OPLATY.md`.
 
 ---
 
@@ -112,7 +112,7 @@ Monopole historyczne (spirytusowy, tytoniowy, solny) — nie obowiązują; dziś
 | Sytuacja | Skill / Moduł |
 |---|---|
 | Pozycja dominująca, praktyki ograniczające konkurencję | `mod-ustawa-UOKIK-antymonopolowe` |
-| Terminy i opłaty w piśmie procesowym | `prawo-polskie-v2/krajowe/pisma-procesowe-v3/modules/MOD-OPLATY.md` |
+| Terminy i opłaty w piśmie procesowym | `prawo-polskie-moduly-v1/krajowe/pisma-procesowe-v3/modules/MOD-OPLATY.md` |
 | Akcyza, koncesje alkoholowe i tytoniowe | DR-06 |
 | Prawo UE (swobody, zamówienia) | DR-14 |
 | Orzecznictwo TK / TSUE | `orzeczenia-sadowe-v2` |
