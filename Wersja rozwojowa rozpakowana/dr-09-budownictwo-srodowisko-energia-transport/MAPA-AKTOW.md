@@ -77,7 +77,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | Wielkoobszarowe tereny zdegradowane (Zachem, Organika-Azot, Tarnowskie Góry, Boruta, Wistom) | Dz.U. 2023 poz. 1719 (akt pierwotny, bez zmian) ✅ [VER] ELI 2026-12-02 | `mod-ustawa-wielkoobszarowe-tereny-zdegradowane` | 🟢 FULL |
 | Homologacja pojazdów i ich wyposażenia, indywidualne dopuszczenie | Dz.U. 2023 poz. 919 (akt pierwotny, w życie 1.07.2023) ✅ [VER] ELI 2026-12-02 | `mod-ustawy-homologacja-pojazdy-silniki` | 🟢 B |
 | Homologacja typu UE i nadzór rynku silników maszyn mobilnych nieporuszających się po drogach | Dz.U. 2020 poz. 1339 (akt pierwotny, bez zmian) ✅ [VER] ELI 2026-12-02 | `mod-ustawy-homologacja-pojazdy-silniki` | 🟢 B |
-| Rejestracja pojazdów (samochód, motocykl, przyczepa): przerejestrowanie, tablice, dowód rejestracyjny, czasowa rejestracja, wyrejestrowanie, zawiadomienie o zbyciu, kara za brak rejestracji | PRD art. 71–79, 140mb: Dz.U. 2024 poz. 1251 t.j. ze zm. (2025/1734, 2026/1646); rozp. Dz.U. 2024 poz. 1709 ze zm. ✅ [VER] ELI 2026-12-22 | `mod-PRD-rejestracja-pojazdow` | 🟢 B |
+| Rejestracja pojazdów (samochód, motocykl, przyczepa): przerejestrowanie, tablice, dowód rejestracyjny, czasowa rejestracja, wyrejestrowanie, zawiadomienie o zbyciu, kara za brak rejestracji; profesjonalna rejestracja (tablice profesjonalne, jazdy testowe) | PRD art. 71–79, 80s–80zf, 140ma–140n: Dz.U. 2024 poz. 1251 t.j. ze zm. (2025/1734, 2026/1646); rozp. Dz.U. 2024 poz. 1709 ze zm.; Dz.U. 2023 poz. 2616 t.j. ze zm. (2026/1128) ✅ [VER] ELI 2026-12-22 | `mod-PRD-rejestracja-pojazdow` | 🟢 B |
 | Przepisy wprowadzające ustawę - Kodeks morski | Dz.U. 2001 poz. 1546 (akt pierwotny; przepisy intertemporalne) ✅ [VER] ELI 2026-12-02 | `mod-przepisy-wprowadzajace-DR09` | B; intertemporalne |
 
 
@@ -102,6 +102,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | DU/2023/919 | — | — | 1 |
 | DU/2023/1309 | DU/2026/1004 (od 2026-08-27) | — | 3 |
 | DU/2023/1719 | — | — | 1 |
+| DU/2023/2616 | DU/2026/1128 (od 2026-08-26) | — | 1 |
 | DU/2024/101 | — | — | 1 |
 | DU/2024/311 | — | — | 4 |
 | DU/2024/425 | DU/2025/1863 (od 2026-01-13), DU/2026/1157 (od 2026-09-16), DU/2026/1632 (od 2026-12-22) | — | 6 |

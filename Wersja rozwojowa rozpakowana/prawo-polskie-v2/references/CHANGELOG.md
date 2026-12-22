@@ -1,5 +1,6 @@
 # CHANGELOG — prawo-polskie-v2
 
+- 6.187 (2026-12-22): Profesjonalna rejestracja pojazdów (PRD art. 80s–80zf) w mod-PRD-rejestracja-pojazdow; druk 3400; projekty ustaw zatwierdzone 2026-12-22 (ELI, API Sejmu); szybsze check_procedowane.py
 - 6.186 (2026-12-22): Nowy moduł dr-09/mod-PRD-rejestracja-pojazdow; check_nowelizacje.py: nowelizacje aktów bez t.j. i dalsze etapy wejścia w życie (T58); uzupełnione nagłówki i rejestr zmian (ELI 2026-12-22)
 - 6.185 (2026-12-22): PROJEKTY-W-TOKU i ZMIANY-OD-AKTUALIZACJI: poprawione statusy; REJESTR-ZMIAN-W-CZASIE (2026/1656, 2026/1744 art. 2); migawki 2026-12-22
 - 6.184 (2026-12-22): REJESTR-ZMIAN-W-CZASIE C: 2026/1733, 1742, 1744, 1745; KOREKTY-ELI: 2026/1733 od 2027-06-19; KATALOG-TJ bez rozporządzeń zastąpionych nowym aktem

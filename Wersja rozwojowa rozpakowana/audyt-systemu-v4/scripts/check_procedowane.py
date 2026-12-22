@@ -122,7 +122,9 @@ def acts_index(root):
 def amended_acts(title, acts):
     """Akty, których nazwa występuje w tytule projektu; dłuższa nazwa wygrywa z zawartą w niej krótszą."""
     t = norm(title)
-    hits = [a for a in acts.values() if len(a["norm"]) >= 10 and re.search(r"(?<![a-ząćęłńóśźż])" + re.escape(a["norm"]) + r"(?![a-ząćęłńóśźż])", t)]
+    # Najpierw zwykłe zawieranie: przy ponad 1000 aktach wyrażenia nie mieszczą się w pamięci podręcznej
+    # modułu re i kompilowałyby się od nowa dla każdego projektu (22.12.2026: 7 min procesora na przebieg).
+    hits = [a for a in acts.values() if len(a["norm"]) >= 10 and a["norm"] in t and re.search(r"(?<![a-ząćęłńóśźż])" + re.escape(a["norm"]) + r"(?![a-ząćęłńóśźż])", t)]
     hits.sort(key=lambda a: -len(a["norm"]))
     chosen = []
     for a in hits:

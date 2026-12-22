@@ -46,6 +46,7 @@ Termin:  art. 5a ust. 1 eIDAS 2.0 wymaga, aby każde państwo zapewniło co najm
   → Art. 5a ust. 1 wiąże termin zapewnienia portfela z 24 miesiącami od wejścia w życie właściwych aktów wykonawczych.
   → Polska ustawa bazowa: Dz.U. 2024 poz. 1725 t.j. ze zm.
   → **UC122** i **UD352** to odrębne krajowe projekty dostosowawcze/nadzorcze, nadal w toku legislacyjnym według gov.pl. Nie utożsamiaj ich statusu ze statusem obowiązywania eIDAS 2.0.
+  → Druk 3400 (zmiana ustawy o usługach zaufania: europejski portfel tożsamości cyfrowej, mObywatel) — uchwalony przez Sejm 2026-12-18, przed Senatem; nie obowiązuje [VER: API Sejmu, 2026-12-22]. Treść i daty podawaj dopiero po ogłoszeniu w Dz.U.
   → Przed poradą o funkcjach mObywatela/EUDIW sprawdź aktualny harmonogram MC i właściwe akty wykonawcze UE.
 ```
 
