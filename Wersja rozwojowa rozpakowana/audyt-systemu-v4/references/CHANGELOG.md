@@ -1,5 +1,6 @@
 # CHANGELOG — audyt-systemu-v4
 
+- 6.304 (2026-12-22): Kontrola treści z ELI (W-9), test różnicowy artykułów przy zmianie t.j. (W-10), kontrola odwrotna; poprawki treści i brakujące wiersze aktów w modułach
 - 6.303 (2026-12-22): Orzeczenia SN przez API repozytorium SN (konektor sn 1.8.0): bez weryfikacji czlowieka, wiersze tekstu w kolejnosci strony
 - 6.302 (2026-12-22): Przegląd ustaw i modułów (ELI 2026-12-22, poz. 1–1756): nowelizacje 2026/1752 i 2026/1754, przepisy 2026/1621, 2026/1605 i 2026/1632 już w mocy, daty stanu prawnego modułów zgodne z datą sprawdzenia
 - 6.301 (2026-12-22): Profesjonalna rejestracja pojazdów (PRD art. 80s–80zf) w mod-PRD-rejestracja-pojazdow; druk 3400; projekty ustaw zatwierdzone 2026-12-22 (ELI, API Sejmu); szybsze check_procedowane.py

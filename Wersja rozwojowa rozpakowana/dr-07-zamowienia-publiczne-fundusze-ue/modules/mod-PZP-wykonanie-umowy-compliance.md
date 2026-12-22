@@ -106,7 +106,7 @@ BEZPOŚREDNIA ZAPŁATA ZAMAWIAJĄCEGO NA RZECZ PODWYKONAWCY (art. 465 PZP):
   → Podwykonawca zgłasza roszczenie do zamawiającego
   → Zamawiający wstrzymuje płatność wykonawcy do wyjaśnienia
   → Uwaga: zamawiający odpowiada solidarnie za wynagrodzenie podwykonawcy
-    (roboty budowlane — art. 6471 KC stosowany posiłkowo)
+    (roboty budowlane — art. 647¹ KC stosowany posiłkowo)
 
 UDOSTĘPNIENIE ZASOBÓW przez podmioty trzecie (art. 118–123 PZP):
   → Wykonawca może polegać na zdolnościach podmiotu trzeciego

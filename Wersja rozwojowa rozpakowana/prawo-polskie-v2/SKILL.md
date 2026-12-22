@@ -1,6 +1,6 @@
 ---
 name: prawo-polskie-v2
-version: "6.194"
+version: "6.195"
 type: domain-router
 status: production
 compatibility: "live_web_lookup, cross_skill_file_read"
@@ -11,7 +11,8 @@ dependencies:
     - prawo-polskie-moduly-v1  # 2026-12-16: druga część warstwy PL (moduły kluczy JUR:)
   # 2026-09-27e: jawna zależność (każdy skill systemu korzysta z `shared`); pole czytane przy imporcie z marketplace
 changelog: |
-  Wersja bieżąca: 6.194 (2026-12-22): Orzeczenia SN przez API repozytorium SN (konektor sn 1.8.0): bez weryfikacji czlowieka, wiersze tekstu w kolejnosci strony
+  Wersja bieżąca: 6.195 (2026-12-22): Kontrola treści z ELI (W-9), test różnicowy artykułów przy zmianie t.j. (W-10), kontrola odwrotna; poprawki treści i brakujące wiersze aktów w modułach
+  6.194 (2026-12-22): Orzeczenia SN przez API repozytorium SN (konektor sn 1.8.0): bez weryfikacji czlowieka, wiersze tekstu w kolejnosci strony
   6.193 (2026-12-22): Wyróżnienia w uzasadnieniu: każdy punkt zaczyna się numerem i krótką wytłuszczoną tezą, bez wytłuszczeń wewnątrz zdań (FORMAL-CHECK, MOD-SZABLONY, M4-struktura)
   6.192 (2026-12-22): Weryfikacja źródła przez użytkownika także w czacie: okno gov.pl/sn.pl w konektorze sn (zrodlo_okno_otworz, zrodlo_okno_odczytaj), bez konektora wklejony tekst z kontrolą sygnatury, daty i cytatu, potem wznowienie kroku
   6.191 (2026-12-22): Przegląd ustaw i modułów (ELI 2026-12-22, poz. 1–1756): nowelizacje 2026/1752 i 2026/1754, przepisy 2026/1621, 2026/1605 i 2026/1632 już w mocy, daty stanu prawnego modułów zgodne z datą sprawdzenia
@@ -24,7 +25,6 @@ changelog: |
   6.184 (2026-12-22): REJESTR-ZMIAN-W-CZASIE C: 2026/1733, 1742, 1744, 1745; KOREKTY-ELI: 2026/1733 od 2027-06-19; KATALOG-TJ bez rozporządzeń zastąpionych nowym aktem
   6.182 (2026-12-21): automatyczna aktualizacja numerów t.j. z ELI 2026-12-21: Kodeks pracy 2018/917 → 2026/1245; Ministra Kultury i Dziedzictwa Narodowego w sprawie sposobu i trybu zaliczania b 2021/251 → 2026/1737; Ministra Rolnictwa i Rozwoju Wsi w sprawie kwalifikacji osób uprawnionych do zaw 2021/1033 → 2026/1732; o finansowym wsparciu rodzin i innych osób w nabywaniu własnego mieszkania 2021/403 → 2023/1296; o obronie Ojczyzny 2025/825 → 2026/1730; o ograniczeniu prowadzenia działalności gospodarczej przez osoby pełniące funkcj 2025/499 → 2026/1705 (sam numer t.j.; treść przepisów nie porównywana)
   6.181 (2026-12-19): flash DR-04: komisja lekarska ZUS, sprzeciw do komisji lekarskiej, renta z tytułu niezdolności; „potrącenie”: DR-02 (wierzytelności, oświadczenie o potrąceniu), DR-03 (potrącenie pieszego, kierowca uciekł), DR-04 (z wynagrodzenia, z wypłaty, z emerytury); ROUTING-MAP: moduł renty FUS
-  6.180 (2026-12-19): popularne sprawy: flash DR-02 (kontakty z córką/synem, Rzecznik Finansowy, reklamacja w banku, ogród działkowy), DR-03 (zakaz zbliżania, nakaz opuszczenia, ochrona świadka), DR-04 (fundusz alimentacyjny, renta socjalna, Karta Dużej Rodziny, czworo dzieci, RSU), DR-05 (Ukrainiec, status UKR), DR-12 (nieodpłatna pomoc prawna); ROUTING-MAP: 10 nowych modułów; routing-10000 bez strat
 ---
 
 > **Universal runtime:** przed wykonaniem zastosuj kanoniczny `shared/UNIVERSAL-RUNTIME-ADAPTER.md` z osobnego skilla `shared`. Lokalna sekcja adaptera poniżej jedynie go doprecyzowuje.

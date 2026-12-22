@@ -1,5 +1,6 @@
 # Ustawa o Rzeczniku Praw Obywatelskich — RPO
 
+**Akt:** URPO (ustawa o Rzeczniku Praw Obywatelskich) — t.j. Dz.U. 2024 poz. 1264 (po t.j. bez zmian, ELI 2026-12-22).
 **Akt:** KPA — t.j. Dz.U. 2025 poz. 1691 (stan 2025-11-03).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy i progi porównane z t.j.).
 **Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).

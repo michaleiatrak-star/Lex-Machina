@@ -1,8 +1,8 @@
 # Akcyza — część 1: wyroby węglowe/gazowe, wyroby nikotynowe/e-papierosy
 
-**Akt:** Akcyza (ustawa o podatku akcyzowym) — t.j. Dz.U. 2026 poz. 412.
+**Akt:** Akcyza (UPA, ustawa o podatku akcyzowym) — t.j. Dz.U. 2026 poz. 412 (zm. po t.j.: 2026/414 od 2026-03-29 — art. 164c (dodany; upoważnienie do 2026-06-30); 2026/846 od 2026-10-01 — art. 82 ust. 6a–6b, 107 ust. 5d–5e; 2026/1398 od 2026-11-07, stosowana od 2027-02-08 (art. 2 ust. 1) — art. 2, 99b ust. 4a, 99ca, 99cb, 122, 129, 137, 138 (uchylone), 123, 125, 126, 131, 132, 137a–137b (dodane) [OD 2027-02-08: 2026/1398]; 2026/1398 [OD 2027-01-01: 2026/1398] — art. 99b ust. 4; 2026/1540 [OD 2027-01-01: 2026/1540] — art. 93–97: stawki na alkohol; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 67, 69).
 **Akt:** UTyt (ustawa o ochronie zdrowia przed następstwami używania tytoniu) — t.j. Dz.U. 2026 poz. 1214.
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (nowelizacje po t.j. — W-2/W-5; W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14).
 
 > Część modułu `mod-ustawa-akcyzowa-i-clo-UCC.md` (podział 2026-08-20,
 > naprawa F-78, priorytet 5). Akty prawne — zobacz plik nadrzędny
@@ -100,37 +100,33 @@ PODSTAWA PRAWNA: art. 99ca-99cc ustawy akcyzowej (nowe przepisy,
     wyroby nowatorskie: okres przejściowy do **30.04.2026** — TA
     KATEGORIA MIAŁA więc DŁUŻSZY czas na dostosowanie
 
-⭐⭐ STAWKI (mapa akcyzowa 2025→2026→2027, wzrost stopniowy —
-POTWIERDZONE w 6+ zgodnych źródłach dla WIĘKSZOŚCI pozycji):
-  → PŁYN do e-papierosów: 0,96 zł/ml (2025) → **1,44 zł/ml (2026)**
-    → 1,80 zł/ml (2027) — wzrost potwierdzony JEDNOGŁOŚNIE, wysoka
-    pewność
-  → JEDNORAZOWE e-papierosy: DODATKOWA, RYCZAŁTOWA stawka ~40 zł ZA
-    SZTUKĘ urządzenia (NIEZALEŻNIE/OBOK stawki za zawarty płyn —
-    OBIE stawki SUMUJĄ SIĘ)
-  → URZĄDZENIA do waporyzacji (WIELORAZOWE — podgrzewacze,
-    urządzenia wielofunkcyjne): **40,00 zł/sztukę** — art. 99ca ust.
-    4/5, potwierdzone BEZPOŚREDNIO dosłownym tekstem przepisu
-  → ZESTAWY CZĘŚCI do urządzeń do waporyzacji: **40,00 zł/sztukę**
-    (art. 99cb ust. 2) — potwierdzone BEZPOŚREDNIO dosłownym
-    tekstem przepisu — TA SAMA stawka co całe urządzenie
-  → SASZETKI NIKOTYNOWE: ⚠️ ROZBIEŻNOŚĆ ŹRÓDEŁ, NIE ROZSTRZYGNIĘTA —
-    część źródeł podaje mapę 150→200→250 zł/kg (2025-2027), INNE
-    100→150(?)→300 zł/kg — ALE ⭐ dosłowny tekst przepisu (OpenLEX,
-    art. 99cc ust. 5) POTWIERDZA RELACJĘ, NIE kwotę absolutną:
-    "stawka akcyzy na saszetki nikotynowe wynosi DWUKROTNOŚĆ stawki,
-    o której mowa w ust. 4" [ust. 4 = stawka urządzeń do
-    waporyzacji, 40 zł] — SUGERUJE to WYLICZENIE relatywne, nie
-    zapamiętaną kwotę — ⚠️ PRZED cytowaniem KONKRETNEJ kwoty w zł/kg
-    dla saszetek, ZAWSZE zweryfikuj NA ISAP art. 99cc w AKTUALNYM
-    brzmieniu, ZAMIAST polegać na medialnych "mapach akcyzowych",
-    które WZAJEMNIE SIĘ NIE ZGADZAJĄ
-  → WYROBY NOWATORSKIE (podgrzewane wyroby tytoniowe, np. IQOS):
-    565,52 zł/kg (2025) + **20% podwyżka w 2026 r.** (razem z
-    papierosami tradycyjnymi +20%, tytoniem do palenia +30%, cygara/
-    cygaretki +20%, płynem do e-papierosów +50% w skali roku —
-    OBWIESZCZENIE Ministerstwa Finansów, potwierdzone w 4+ zgodnych
-    źródłach z grudnia 2025)
+STAWKI (odczyt ELI 2026-12-22: u.p.a. t.j. Dz.U. 2026 poz. 412 i nowelizacja 2026/1398; dla 2026 r.
+stosuj art. 165a–165c, nie samą stawkę z art. 99b–99cd):
+  → PŁYN do e-papierosów: 2025 (od 1.03) 0,96 zł/ml → 2026: **1,44 zł/ml** (art. 165a
+    ust. 8) → od 1.01.2027: **2,20 zł/ml** — art. 99b ust. 4 [OD 2027-01-01: 2026/1398]
+    (nie 1,80 zł/ml z t.j.)
+  → JEDNORAZOWE e-papierosy: do akcyzy od płynu dolicza się **40 zł** za sztukę, od
+    8.02.2027 **50 zł** — art. 99b ust. 4a [OD 2027-02-08: 2026/1398]
+  → URZĄDZENIA do waporyzacji: **40,00 zł/szt.** — art. 99ca ust. 3; od 8.02.2027
+    **50,00 zł** [OD 2027-02-08: 2026/1398]. Produkcja poza składem (art. 47) lub obrót
+    bez zapłaconej akcyzy: dwukrotność (ust. 4–5)
+  → ZESTAWY CZĘŚCI do urządzeń: **40,00 zł/szt.** — art. 99cb ust. 2; od 8.02.2027
+    **50,00 zł** [OD 2027-02-08: 2026/1398]
+  → SASZETKI NIKOTYNOWE: 2026: **200,00 zł/kg** (art. 165b pkt 2; 1.08–31.12.2025: 150 zł/kg),
+    od 1.01.2027: **250,00 zł/kg** (art. 99cc ust. 4). Ust. 5 — dwukrotność tej stawki,
+    ale tylko przy produkcji niezgodnej z art. 47
+  → INNE WYROBY NIKOTYNOWE: 2026: **200,00 zł/kg** (art. 165c pkt 2), od 1.01.2027:
+    **250,00 zł/kg** (art. 99cd ust. 4)
+  → WYROBY NOWATORSKIE: 2026: **678,62 zł/kg** + 32,05% średniej ważonej detalicznej ceny
+    sprzedaży tytoniu do palenia (art. 165a ust. 6 pkt 5), od 1.01.2027: **780,41 zł/kg**
+    + 32,05% (art. 99c ust. 4)
+  ⛔ KOREKTA 2026-12-22: poprzednio 1,80 zł/ml od 2027 oraz błędny opis art. 99cc ust. 5
+    (rzekoma dwukrotność stawki urządzeń); ust. 4 podaje stawkę saszetek wprost.
+
+NOWELIZACJA 2026/1398 (w życie 7.11.2026, ale stosowana po upływie 3 miesięcy — art. 2 ust. 1,
+z wyjątkiem stawki płynu od 1.01.2027): nowe definicje papierosów elektronicznych (art. 2 ust. 1
+pkt 34–34bb, 34e) — „wielorazowe na wymienne wkłady”, „pozostałe”, „wkłady”; skutki dla
+urządzeń, które przestają być urządzeniami do waporyzacji: art. 2 ust. 3 i n. noweli.
 
 ⭐ DEFINICJA "WYROBÓW NOWATORSKICH" — ROZSZERZONA nowelizacją: NIE
   TYLKO wyroby ZAWIERAJĄCE tytoń (jak w poprzednim stanie prawnym) —

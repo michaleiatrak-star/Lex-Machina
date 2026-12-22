@@ -30,7 +30,7 @@ from pathlib import Path
 
 sys.dont_write_bytecode = True
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from check_nowelizacje import _gate, changes_after, eli_json, expand_tags, header_acts, short  # noqa: E402
+from check_nowelizacje import _gate, changes_after, eli_json, expand_tags, monitored_acts, short  # noqa: E402
 
 START, END = "<!-- migawka:start -->", "<!-- migawka:koniec -->"
 BASE_IN_HEAD = re.compile(r"akt pierwotny[^:\n]{0,40}:\s*Dz\.U\.\s*(\d{4})\s*poz\.\s*(\d+)|Dz\.U\.\s*(\d{4})\s*poz\.\s*(\d+)\s*\(akt pierwotny")
@@ -49,8 +49,7 @@ def module_acts(root: Path, skill: str) -> dict[str, list[tuple[str, str]]]:
     for path in sorted((root / skill / "modules").rglob("*.md")):
         lines = path.read_text(encoding="utf-8").splitlines()
         head = "\n".join(lines[:30])
-        main, abbr = header_acts(lines)
-        found = ({main} if main else set()) | set(abbr.values())
+        found = monitored_acts(lines)
         found |= {(m.group(1), m.group(2)) for m in TJ_IN_HEAD.finditer(head)}
         found |= {(m.group(1) or m.group(3), m.group(2) or m.group(4)) for m in BASE_IN_HEAD.finditer(head)}
         for year, pos in found:
@@ -224,7 +223,8 @@ def since(root: Path, chosen: list[str], today: str, cache: Path) -> int:
                 if (prom or "") >= date and cid not in listed:
                     found += 1
                     print(f"NOWELIZACJA_OD_MIGAWKI\t{skill}\t{tj_id}\t{cid} ogłoszona {prom} od {eff}\t{title[:100]}")
-                elif eff and date <= eff <= today:
+                # W dniu migawki: zmiana, która weszła tego dnia, była już ujęta przy zamykaniu.
+                elif eff and date < eff <= today:
                     found += 1
                     print(f"WESZLA_OD_MIGAWKI\t{skill}\t{tj_id}\t{cid} od {eff} (migawka {date})")
     print(f"ZNALEZISKA_OD_MIGAWKI={found} BLEDY_ELI={errors}")

@@ -1,5 +1,6 @@
 # mod-ustawa-fundusze-UE-pomoc-publiczna
 
+**Akt:** UZPR (ustawa o zasadach prowadzenia polityki rozwoju) — t.j. Dz.U. 2026 poz. 1366 (zm. po t.j.: 2026/1542 [OD 2027-01-01: 2026/1542] — art. 24a ust. 2).
 **Akt:** PZP (Prawo zamówień publicznych) — t.j. Dz.U. 2026 poz. 793 (zm. po t.j.: 2026/1347 od 2026-12-01 — art. 214, 364; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 11).
 **Akt:** NIK (ustawa o Najwyższej Izbie Kontroli) — t.j. Dz.U. 2022 poz. 623 (zm. po t.j.: 2026/26 [OD 2027-01-01: 2026/26] — art. 92, 93).
 **Akt:** URIO (ustawa o regionalnych izbach obrachunkowych) — t.j. Dz.U. 2025 poz. 7.

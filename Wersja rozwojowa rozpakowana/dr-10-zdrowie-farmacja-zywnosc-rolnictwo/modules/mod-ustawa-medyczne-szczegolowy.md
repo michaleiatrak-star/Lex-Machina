@@ -110,7 +110,7 @@ ZAKRES RPP:
 
 PROCEDURA: bezpłatna; pisemna skarga → RPP bada → wystąpienie do kierownika placówki
   → RPP może wydać stanowisko; nie przyznaje odszkodowania
-  → Kara finansowa (art. 108 u.p.p.) do 500 000 zł dla placówki przy ciężkim naruszeniu
+  → Kara pieniężna do 500 000 zł za niewykonanie w terminie działań z decyzji RPP o praktyce naruszającej zbiorowe prawa pacjentów (art. 68 w zw. z art. 64 ust. 1 u.p.p.), do 50 000 zł za nieprzekazanie dokumentów i informacji (art. 69)
 ```
 
 ### D. SĄD LEKARSKI (odpowiedzialność zawodowa)

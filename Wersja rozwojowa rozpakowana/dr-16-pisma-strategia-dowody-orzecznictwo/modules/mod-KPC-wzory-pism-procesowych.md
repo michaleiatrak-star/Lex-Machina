@@ -46,9 +46,11 @@ Sąd: ten sam, który wydał nakaz
 
 ## Zasady absolutne
 ```
-Brak podpisu:       Zwrot pisma (art. 130 KPC) — termin do uzupełnienia: 7 dni
+Brak podpisu:       wezwanie do uzupełnienia w terminie tygodniowym pod rygorem zwrotu (art. 130 § 1 KPC)
 Brak adresu:        Zwrot przy piśmie inicjującym postępowanie
-Opłata:             Bez opłaty → wezwanie do uiszczenia w 7 dniach (art. 130² KPC)
+Opłata:             brak → wezwanie do uiszczenia w terminie tygodniowym (art. 130 § 1 KPC); pismo adwokata,
+                    radcy lub rzecznika patentowego przy opłacie stałej/stosunkowej — zwrot BEZ wezwania,
+                    opłata w tydzień od doręczenia zarządzenia o zwrocie (art. 130² § 1–2)
 Pełnomocnik:        Dołączyć pełnomocnictwo oryginał lub odpis poświadczony
 Odpisy:             Tyle egzemplarzy ile stron + 1 dla sądu (art. 128 KPC)
 ```

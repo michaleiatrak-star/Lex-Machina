@@ -74,22 +74,22 @@ Potwierdzone w 6+ zgodnych źródłach (poradnikprzedsiebiorcy.pl
 2024], sluzebnosc.info, archon.pl, z cytowanym orzecznictwem SN III
 CKN 467/98 i SO Gdańsk III Ca 283/12).
 
-SŁUŻEBNOŚĆ PRZESYŁU (art. 3051–3054 KC) — ✅ ROZPISANE ARTYKUŁ PO
+SŁUŻEBNOŚĆ PRZESYŁU (art. 305¹–3054 KC) — ✅ ROZPISANE ARTYKUŁ PO
 ARTYKULE (2026-08-19, na żądanie użytkownika — wcześniej tylko zbiorcze
-odesłanie bez treści art. 3052-3054):
+odesłanie bez treści art. 305²-3054):
   → Dotyczy: sieci energetyczne, wodociągowe, gazowe, teletechniczne
   → Właściciel może żądać ustanowienia za wynagrodzeniem
   → Możliwość zasiedzenia służebności o treści służebności przesyłu
   → Roszczenie o wynagrodzenie za bezumowne korzystanie z nieruchomości (art. 224–225 KC)
 
-  □ **Art. 3051** — definicja: nieruchomość można obciążyć na rzecz
+  □ **Art. 305¹** — definicja: nieruchomość można obciążyć na rzecz
     przedsiębiorcy, który ZAMIERZA wybudować LUB którego własność
     stanowią urządzenia z art. 49 §1 (linie, przewody, urządzenia
     energetyczne/wodociągowe/gazowe/inne słu ące do doprowadzania/
     odprowadzania płynów, pary, gazu, energii elektrycznej itp.).
     ⭐ Obciążenie możliwe JUŻ na etapie ZAMIARU budowy, nie dopiero po
     fakcie — istotne przy inwestycjach planowanych.
-  □ **Art. 3052 — DWUSTRONNE roszczenie o ustanowienie (KIERUNEK
+  □ **Art. 305² — DWUSTRONNE roszczenie o ustanowienie (KIERUNEK
     KLUCZOWY, często pomijany):**
     - §1: gdy WŁAŚCICIEL nieruchomości ODMAWIA zawarcia umowy, a
       służebność jest KONIECZNA do właściwego korzystania z urządzeń —
@@ -121,7 +121,7 @@ odesłanie bez treści art. 3052-3054):
       demontażu jest nieproporcjonalny — może dostać "tylko" odszkodowanie.
   □ **Art. 3054 — ODESŁANIE:** do służebności przesyłu stosuje się
     ODPOWIEDNIO przepisy o SŁUŻEBNOŚCIACH GRUNTOWYCH (art. 285-295 KC) w
-    zakresie NIEUREGULOWANYM przepisami szczególnymi 3051-3053 —
+    zakresie NIEUREGULOWANYM przepisami szczególnymi 305¹-3053 —
     obejmuje m.in. przesłanki ZNIESIENIA służebności (art. 294 — za
     wynagrodzeniem, gdy służebność stała się dla właściciela SZCZEGÓLNIE
     UCIĄŻLIWA, a NIE jest konieczna do właściwego korzystania z
@@ -143,12 +143,12 @@ przepisy.gofin.pl, arslege.pl — t.j. Dz.U. 2026 poz. 795 aktualny).
 
 ⭐⭐⭐ **KLUCZOWE ZASTRZEŻENIE (2026-08-19, na żądanie użytkownika — "co
 z innymi firmami służebności jak słupy?"): TELEKOMUNIKACJA MA INNY
-REŻIM niż elektryczność/gaz/woda — powyższy opis (KC, art. 3051-3054)
+REŻIM niż elektryczność/gaz/woda — powyższy opis (KC, art. 305¹-3054)
 STOSUJE SIĘ WPROST tylko do elektryczności/gazu/wody/ciepła.**
 
 □ **Dla przedsiębiorców TELEKOMUNIKACYJNYCH konkretnie** — DWIE
   KONKURENCYJNE ścieżki, różniące się fundamentalnie skutkiem finansowym:
-  1) **Klasyczna służebność przesyłu z KC** (art. 3051 i n. — jak wyżej,
+  1) **Klasyczna służebność przesyłu z KC** (art. 305¹ i n. — jak wyżej,
      z wynagrodzeniem) — telekomunikacja formalnie MIEŚCI SIĘ w katalogu
      "urządzeń" z art. 49 §1 KC ("inne podobne urządzenia"), więc TA
      ścieżka jest dostępna.
@@ -163,7 +163,7 @@ STOSUJE SIĘ WPROST tylko do elektryczności/gazu/wody/ciepła.**
      wynagrodzeniem służebności przesyłu**, jeżeli zachodzą przesłanki
      zapewnienia dostępu telekomunikacyjnego. ⭐⭐ **To fundamentalnie
      odwraca sytuację względem energetyki/gazu/wody:** tam wynagrodzenie
-     jest STANDARDEM (art. 3052 KC), tu w wielu przypadkach właściciel
+     jest STANDARDEM (art. 305² KC), tu w wielu przypadkach właściciel
      NIE MA prawa go żądać, jeśli operator działa w reżimie Megaustawy.
   ⚠️ **Praktyczna pułapka opisana w źródłach:** zdarza się, że
   zarządca/właściciel próbuje wymusić DODATKOWĄ umowę o służebność
@@ -221,12 +221,12 @@ STOSUJE SIĘ WPROST tylko do elektryczności/gazu/wody/ciepła.**
 □ **⛔ CZY ISTNIEJĄ "INNE RODZAJE" SŁUŻEBNOŚCI PRZESYŁU (jako odrębne
   instytucje prawne)? — ✅ ROZSTRZYGNIĘTE 2026-08-19b: NIE.** Kodeks
   cywilny przewiduje JEDNĄ, jednolitą instytucję "służebności przesyłu"
-  (art. 3051-3054) — powyższy katalog to różne RODZAJE INFRASTRUKTURY
+  (art. 305¹-3054) — powyższy katalog to różne RODZAJE INFRASTRUKTURY
   (mediów) objęte TĄ SAMĄ instytucją prawną, nie odrębne typy służebności
   z różnym reżimem. Jedyna faktyczna dywersyfikacja reżimu prawnego
   dotyczy TELEKOMUNIKACJI (przez Megaustawę, opisaną wyżej) — dla
   pozostałych mediów (energetyka, gaz, woda, ciepło) zawsze jeden,
-  jednolity reżim z art. 3051 i n. KC.
+  jednolity reżim z art. 305¹ i n. KC.
 
 □ **✅ Zidentyfikowany następca dawnego art. 140-141 Prawa
   telekomunikacyjnego (2026-08-19b):** potwierdzone źródłowo (orka2.sejm.gov.pl,

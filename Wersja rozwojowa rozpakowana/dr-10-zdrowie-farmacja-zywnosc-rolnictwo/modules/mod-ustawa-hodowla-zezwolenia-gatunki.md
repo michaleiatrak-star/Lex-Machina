@@ -167,7 +167,7 @@ i biznes.gov.pl (oba Rząd 1) oraz podatki.gov.pl.
 2026-07-30, na żądanie użytkownika)
 
 ```
-Podstawa: Rozp. UE 1143/2014 + polska ustawa o gatunkach obcych
+Podstawa: Rozp. UE 1143/2014 + polska ustawa o gatunkach obcych (t.j. Dz.U. 2023 poz. 1589)
   (u.g.o.) + rozporządzenie wykonawcze (weszło w życie, "lista
   polska" uzupełniająca listę unijną)
 

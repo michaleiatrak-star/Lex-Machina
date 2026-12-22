@@ -8,7 +8,7 @@ source_policy: "RZĄD 1 only"
 
 # Lekarz sądowy — usprawiedliwienie niestawiennictwa z powodu choroby
 
-**Akt:** ustawa o lekarzu sądowym — Dz.U. 2007 poz. 849 (akt pierwotny, bez t.j.; w życie 1.02.2008; zm. 2008/293 (art. 28a — epizodyczny, do 31.12.2008) i 2011/622 od 2011-07-01; ELI 2026-12-02). Akty wykonawcze w ELI: Dz.U. 2008 poz. 85 i 86, Dz.U. 2012 poz. 1317, Dz.U. 2025 poz. 1865 (zmiana rozporządzenia MS w sprawie wynagrodzenia lekarza sądowego).
+**Akt:** ustawa o lekarzu sądowym — Dz.U. 2007 poz. 849 (akt pierwotny, bez t.j.; w życie 1.02.2008; zm. 2008/293 (art. 28a — epizodyczny, do 31.12.2008) i 2011/622 od 2011-07-01; ELI 2026-12-02). Akty wykonawcze: rozporządzenie MS o wynagrodzeniu lekarza sądowego — t.j. Dz.U. 2013 poz. 467 (akt bazowy 2008/85; po t.j.: 2025/1865 od 2026-01-01); Dz.U. 2008 poz. 86.
 **Akt:** KPC (Kodeks postępowania cywilnego) — t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473 od 2026-07-08 — art. 63¹, 63², 398², 460, 461, 465, 476, 477¹ᶜ–477¹ᵈ (dodane), 477⁷ᵇ–477⁷ʲ (dodane), 755⁶ (dodany); 2026/830 od 2026-07-08 — art. 4¹; 2026/1003 od 2026-10-28 — dział IVfa, art. 479⁸⁸ᵃ–479⁸⁸ʲ; 2026/1046 od 2026-11-05 — art. 47, 461, 477⁶ᵃ (dodany); 2026/1296 od 2026-11-06 — art. 17; 2026/1608 [OD 2027-01-03: 2026/1608] — art. 477¹⁴).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Tekst z ELI DU/2007/849 (pierwotny); zmianę z 2011/622 sprawdź w akcie zmieniającym przed cytowaniem art. 5.
 **Stan prawny na dzień:** 2026-12-16 (ustawa o lekarzu sądowym: brak zmian po 2011/622 w ELI; KPC — nowelizacje po t.j. w wierszu wyżej; zmiany późniejsze sprawdź w ELI).

@@ -165,7 +165,7 @@ ETAP 2 — termin transpozycji dyrektywy: 7 CZERWCA 2026 — ✅ ROZSTRZYGNIĘTE
   □ Obowiązkowe WARTOŚCIOWANIE STANOWISK wg obiektywnych, możliwych
     do udokumentowania kryteriów (⭐ projekt z 29.04.2026 wprowadza
     kryteria obowiązkowe/ewentualne podkryteria/dodatkowe, odwołujące się
-    do art. 183c §3 KP — porównywalne kwalifikacje, odpowiedzialność,
+    do art. 18³ᶜ §3 KP — porównywalne kwalifikacje, odpowiedzialność,
     wysiłek, warunki pracy; umiejętności miękkie są kryterium OPCJONALNYM)
   □ Zakaz klauzul POUFNOŚCI wynagrodzenia w zakresie, w jakim
     ograniczałyby ujawnianie informacji SŁUŻĄCE egzekwowaniu prawa do

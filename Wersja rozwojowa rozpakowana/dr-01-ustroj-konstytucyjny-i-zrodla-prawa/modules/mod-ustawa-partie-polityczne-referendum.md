@@ -163,8 +163,8 @@ Ważność: udział co najmniej 30% uprawnionych (art. 55 ust. 1 URefLok)
 Liczba podpisów: 100 000 obywateli uprawnionych do głosowania
 Procedura: Ustawa o wykonywaniu inicjatywy ustawodawczej przez obywateli
   → weryfikuj aktualny t.j. w ELI (RZĄD 1)
-Termin na zebranie podpisów: weryfikuj w ustawie
-Złożenie: Marszałek Sejmu; projekt niezakończony w kadencji jest rozpatrywany przez Sejm następnej kadencji bez ponownego wniesienia (art. 4 ust. 3 UInic); pierwsze czytanie w 3 miesiące od wniesienia albo postanowienia SN o liczbie podpisów
+Termin na zebranie podpisów i wniesienie projektu: 3 miesiące od postanowienia Marszałka o przyjęciu zawiadomienia albo SN (art. 10 ust. 2 UInic)
+Złożenie: Marszałek Sejmu; projekt niezakończony w kadencji jest rozpatrywany przez Sejm następnej kadencji bez ponownego wniesienia (art. 4 ust. 3 UInic); pierwsze czytanie w 3 miesiące od wniesienia albo postanowienia SN o liczbie podpisów (art. 13)
   (zasada dyskontynuacji — wyjątek dla inicjatyw obywatelskich: weryfikuj)
 ```
 

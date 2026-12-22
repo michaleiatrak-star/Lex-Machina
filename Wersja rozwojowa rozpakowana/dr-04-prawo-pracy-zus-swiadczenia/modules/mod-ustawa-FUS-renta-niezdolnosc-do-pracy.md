@@ -1,5 +1,6 @@
 # Moduł — Renta z tytułu niezdolności do pracy (FUS)
 
+**Akt:** KPC (Kodeks postępowania cywilnego) — t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473 od 2026-07-08 — art. 63¹, 63², 398², 460, 461, 465, 476, 477¹ᶜ–477¹ᵈ (dodane), 477⁷ᵇ–477⁷ʲ (dodane), 755⁶ (dodany); 2026/830 od 2026-07-08 — art. 4¹; 2026/1003 od 2026-10-28 — dział IVfa, art. 479⁸⁸ᵃ–479⁸⁸ʲ; 2026/1046 od 2026-11-05 — art. 47, 461, 477⁶ᵃ (dodany); 2026/1296 od 2026-11-06 — art. 17; 2026/1608 [OD 2027-01-03: 2026/1608] — art. 477¹⁴).
 **Akt:** FUS (ustawa o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych) — t.j. Dz.U. 2026 poz. 1533 (zm. po t.j.: 2026/1713 [OD 2027-09-17: 2026/1713] — art. 139 (nie zmienia art. 12–14, 57–62); przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] — art. 13 ust. 6 dodany, art. 14 ust. 1 w nowym brzmieniu, art. 14 ust. 2a–6 uchylone).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory odczytane z t.j. w ELI 2026-12-19 (art. 12–14, 57–59, 61, 62, 101a).
 **Stan prawny na dzień:** 2026-12-19 (zmiany późniejsze sprawdź w ELI).

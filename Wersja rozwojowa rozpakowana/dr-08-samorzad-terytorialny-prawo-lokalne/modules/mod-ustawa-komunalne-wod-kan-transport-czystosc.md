@@ -1,5 +1,6 @@
 # mod-ustawa-komunalne-wod-kan-transport-czystosc
 
+**Akt:** UPTZ (ustawa o publicznym transporcie zbiorowym) — t.j. Dz.U. 2026 poz. 1231 (po t.j. bez zmian, ELI 2026-12-22).
 **Akt:** KPA (Kodeks postępowania administracyjnego) — t.j. Dz.U. 2025 poz. 1691.
 **Akt:** UZZW (ustawa o zbiorowym zaopatrzeniu w wodę i zbiorowym odprowadzaniu ścieków) — t.j. Dz.U. 2024 poz. 757 (zm. po t.j.: 2026/605 od 2026-05-21 — art. 1, 1a, 1b (dodane), 2, 2a, 2b (dodane), 4a–4r (dodane, rozdz. 1a), 5, 8, 12, 12a–12c (uchylone), 13, 13a–13g (dodane), 19a, 21, 24b, 27a, 29).
 **Akt:** UCPG (ustawa o utrzymaniu czystości i porządku w gminach) — t.j. Dz.U. 2025 poz. 733 (zm. po t.j.: 2026/912 od 2026-07-31 — art. 3, 4ca (dodany), tytuł rozdz. 2).
@@ -48,8 +49,9 @@ Prawo do niższej opłaty:
 ```
 Organizator PTZ: gmina, powiat, związek komunalny, województwo
 Operator: podmiot świadczący usługę — wybierany w przetargu lub in-house
-In-house (art. 22): możliwe gdy JST kontroluje podmiot (100% udziałów)
-Umowa: max 10 lat (tramwaj/metro/kolej: max 15 lat)
+Bezpośrednie zawarcie umowy (art. 22 ust. 1): m.in. podmiot wewnętrzny w rozumieniu rozporządzenia (WE) 1370/2007
+  (pkt 2; ustawa nie stawia progu udziałów), wartość < 1 000 000 euro rocznie albo < 300 000 km rocznie (pkt 1)
+Umowa: max 10 lat w transporcie drogowym, 15 lat w kolejowym i innym szynowym (art. 25 ust. 2)
 
 Plan transportowy: obowiązkowy dla gmin ≥ 50 000 mieszkańców
   → Zawiera: sieć komunikacyjną, standardy dostępności, rodzaje pojazdów

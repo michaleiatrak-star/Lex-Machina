@@ -230,6 +230,10 @@ def header_acts(lines: list[str]):
             prev = 0
             for pair in PAIR_RE.finditer(seg):
                 key = (pair.group(1), pair.group(2))
+                # „⛔ KOREKTA: było „Dz.U. …” — to t.j. innej ustawy”: numer wycofany, nie akt modułu.
+                if re.search(r"(?:\bbyło|\bpoprzednio|\bzamiast)\b[^;|]{0,25}$", seg[prev:pair.start()], re.I):
+                    prev = pair.end()
+                    continue
                 if key not in found:
                     found.append(key)
                 for token in ABBR_RE.findall(seg[prev:pair.start()]):
@@ -237,6 +241,46 @@ def header_acts(lines: list[str]):
                         abbr.setdefault(token, key)
                 prev = pair.end()
     return (found[0] if len(found) == 1 else None), abbr
+
+
+AKT_LINE_RE = re.compile(r"^\s*(?:[-*>]\s*)?\*\*Akt(?:y)?(?: główny| prawny)?:\*\*")
+# Pozycja zastąpiona, błędna albo tylko wzmiankowana — nie jest aktem, na którym opiera się moduł.
+DAWNA_RE = re.compile(r"poprzedni|zastąpi|\bby[łl][oay]?\b|KOREKTA|POPRAWKA|uchyl|wygas|nieaktualn|ostatni t\.\s?j|\bjej t\.\s?j|PUŁAPKA", re.I)
+# „Dz.U. 2020 poz. 2001 to t.j. ustawy o …”: wyjaśnienie, czym jest numer powołany kiedyś błędnie.
+INNY_AKT_RE = re.compile(r"^\W*to (?:t\.\s?j\.|tekst jednolity)")
+
+
+def monitored_acts(lines: list[str]) -> set[tuple[str, str]]:
+    """Wszystkie akty, na których opiera się moduł: `header_acts` oraz każdy wiersz „**Akt:**” (także bez
+    skrótu z dwiema wielkimi literami: „Akcyza”, „o podatkach i opłatach lokalnych” — `header_acts` gubił je
+    bez komunikatu, 2026-12-22)."""
+    main, abbr = header_acts(lines)
+    acts = set(abbr.values()) | ({main} if main else set())
+    for line in lines[:30]:
+        if AKT_LINE_RE.match(line):
+            flat = re.sub(r"\([^()]*(?:\([^()]*\)[^()]*)*\)?", " ", line)
+            acts |= {m.groups() for m in PAIR_RE.finditer(flat) if not DAWNA_RE.search(flat[max(0, m.start() - 40):m.start()])}
+    return acts
+
+
+def undeclared_acts(lines: list[str]) -> list[tuple[int, tuple[str, str]]]:
+    """[(wiersz, akt)]: t.j. wskazany w części wstępnej modułu („Źródło weryfikacji”, „Tekst jednolity”,
+    „Akt prawny”) bez wiersza „**Akt:**” — moduł opiera się na akcie, którego monitoring nie widzi."""
+    known = monitored_acts(lines)
+    out: dict[tuple[str, str], int] = {}
+    for no, line in enumerate(lines[:45], 1):
+        if AKT_LINE_RE.match(line) or not re.search(r"t\.\s?j\.|jednolit", line, re.I):
+            continue
+        for m in PAIR_RE.finditer(line):
+            near = line[m.start():m.end() + 40]
+            before = line[max(0, m.start() - 60):m.start()]
+            if INNY_AKT_RE.match(line[m.end():]):
+                continue
+            if not re.search(r"t\.\s?j\.|jednolit", before + near, re.I) or DAWNA_RE.search(before) or re.search(r"\bzm\b|\bzm\.", before[-25:]):
+                continue
+            if m.groups() not in known:
+                out.setdefault(m.groups(), no)
+    return [(no, act) for act, no in out.items()]
 
 
 def main_act(lines: list[str]):
