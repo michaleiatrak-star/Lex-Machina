@@ -1,9 +1,9 @@
 # mod-SUS-dzial-2-podleganie-ubezpieczeniom
 
-**Akt:** SUS (ustawa o systemie ubezpieczeń społecznych) — t.j. Dz.U. 2026 poz. 1474 (stan 2026-10-04; zm. 2025/1413 od 2026-11-01 — art. 45, 50; 2026/1556 od 2026-12-10 — art. 4 pkt 2 lit. zf, art. 6 ust. 4d, art. 13 pkt 2b–2c (dod.: asystenci osobiści świadczący asystencję na podstawie kontraktu); 2026/507 [OD 2028-11-01: 2026/507] — art. 36b, 43; 2026/1605 [OD 2028-01-01: 2026/1605] — art. 36d ust. 2 pkt 4 (uchyl.), ust. 3; przejściowy art. 23; 2026/1713 [OD 2027-12-17: 2026/1713] — art. 24 ust. 6a, art. 50 ust. 3 pkt 8a (dod.), ust. 18a (dod.)).
+**Akt:** SUS (ustawa o systemie ubezpieczeń społecznych) — t.j. Dz.U. 2026 poz. 1474 (stan 2026-10-04; zm. 2025/1413 od 2026-11-01 — art. 45, 50; 2026/1556 od 2026-12-10 — art. 4 pkt 2 lit. zf, art. 6 ust. 4d, art. 13 pkt 2b–2c (dod.: asystenci osobiści świadczący asystencję na podstawie kontraktu); 2026/507 [OD 2028-11-01: 2026/507] — art. 36b, 43; 2026/1605 [OD 2028-01-01: 2026/1605] — art. 36d ust. 2 pkt 4 (uchyl.), ust. 3; przejściowy art. 23; 2026/1713 [OD 2027-12-17: 2026/1713] — art. 24 ust. 6a, art. 50 ust. 3 pkt 8a (dod.), ust. 18a (dod.); 2026/1752 [OD 2027-09-22: 2026/1752] — art. 4 pkt 2 lit. pa, art. 6 ust. 1 pkt 19, art. 9 ust. 6, art. 11, art. 13 pkt 13 i 15a, art. 16 ust. 8, art. 18 ust. 5b, 15 i 17 (dod.), art. 36 ust. 2a (doktoranci)).
 **Akt:** FUS (ustawa o emeryturach i rentach z FUS) — t.j. Dz.U. 2026 poz. 1533 (stan prawny 27.10.2026; obejmuje zm. 2025/718, 2025/1159 (m.in. art. 80, 94, 115–118a, 129–130, 138, 144), 2026/425 (art. 50e) i 2026/26; przepisy 2026/26 od 2027-01-01 t.j. drukuje jako brzmienie przyszłe [OD 2027-01-01: 2026/26] — art. 5, 5a, 13, 14, 50c, 50d, 119, 126, 134, część przepisów od 2026-04-13; zm. po t.j.: 2026/1713 [OD 2027-09-17: 2026/1713] — art. 139 ust. 1 pkt 2ca (dod.: potrącenie zaległych składek zdrowotnych)).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-18 (nowelizacje po t.j.; W-1: 2026-11-14; W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (nowelizacje po t.j.; W-1: 2026-11-14; W-1: terminy, progi i kwoty porównane z t.j.).
+**Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Wersja:** 1.0.0 | **Dodano:** 2026-08-13 (NAPRAWA — wypełnienie luki
 F-72: SUS Rozdział 2 art. 6-14, fundamentalne pytanie kwalifikacyjne w
@@ -35,14 +35,24 @@ Z JAKIEGO tytułu. Zamyka F-72.
     się przepisy o zleceniu (pkt 4) — ORAZ osoby z nimi
     WSPÓŁPRACUJĄCE
   - osobami prowadzącymi POZAROLNICZĄ DZIAŁALNOŚĆ (przedsiębiorcy)
-  - osobami w STOSUNKU SŁUŻBY — żołnierze zawodowi, funkcjonariusze
-    Policji/UOP/Straży Granicznej/PSP/Służby Więziennej (⭐ katalog
-    zamknięty tych 5 służb dla celów tego przepisu)
-  - ⭐ osobami sprawującymi OSOBISTĄ OPIEKĘ nad dzieckiem (art. 6a,
-    NIESPEŁNIAJĄCE warunków obowiązkowego ubezpieczenia z innego
-    tytułu) — prawo przysługuje JEDNEMU z rodziców, o ile drugi NIE
-    jest objęty ubezpieczeniem z tego samego tytułu; może być
-    wykorzystane w CAŁOŚCI lub NIE WIĘCEJ niż 4 CZĘŚCIACH
+  - DOKTORANTAMI otrzymującymi stypendium doktoranckie (pkt 7b)
+  - MARYNARZAMI (pkt 24), małżonkiem Prezydenta RP (pkt 23), osobami
+    na urlopie wychowawczym lub pobierającymi zasiłek macierzyński
+    (pkt 19; [OD 2027-09-22: 2026/1752] także doktorantami
+    sprawującymi osobistą opiekę nad dzieckiem w okresie
+    odpowiadającym urlopowi wychowawczemu)
+  ⛔ STOSUNEK SŁUŻBY nie jest tytułem z art. 6 ust. 1 (pkt 13–18b
+    uchylone). Definicja służby — art. 8 ust. 15 (żołnierze zawodowi,
+    Policja, ABW, AW, CBA, SG, Straż Marszałkowska, PSP, SW, KAS
+    (Służba Celno-Skarbowa), SKW, SWW, SOP) — działa przy zbiegu:
+    dodatkowa działalność, zlecenie, praca nakładcza = ubezpieczenie
+    DOBROWOLNE (art. 9 ust. 8)
+  - ⭐ osobami sprawującymi OSOBISTĄ OPIEKĘ nad dzieckiem (art. 6a —
+    po co najmniej 6 miesiącach nieprzerwanej działalności, zlecenia,
+    współpracy albo stanu duchownego i ich zaprzestaniu; emerytalne
+    i rentowe) — prawo przysługuje JEDNEMU z rodziców (ust. 3);
+    w CAŁOŚCI lub NIE WIĘCEJ niż w 4 CZĘŚCIACH (ust. 5); kto nie
+    spełnia warunków art. 6a — tylko ubezpieczenie emerytalne (art. 6b)
   - ASYSTENCI OSOBIŚCI świadczący asystencję osobistą na podstawie
     kontraktu (ustawa z 22.10.2026 o asystencji osobistej osób
     z niepełnosprawnościami) — art. 6 ust. 4d w brzmieniu od 2026-12-10
@@ -51,7 +61,7 @@ Z JAKIEGO tytułu. Zamyka F-72.
     prowadzących pozarolniczą działalność; płatnik — realizator
     (art. 4 pkt 2 lit. zf)
 
-⭐⭐ ART. 6 ust. 14 — zatrudnienie obywateli POLSKICH ZA GRANICĄ w
+⭐⭐ ART. 8 ust. 14 — zatrudnienie obywateli POLSKICH ZA GRANICĄ w
   polskich przedstawicielstwach dyplomatycznych/konsularnych,
   przedstawicielstwach przy ONZ i innych misjach — UWAŻANE ZA RÓWNE
   zatrudnieniu NA TERYTORIUM RP (chyba że umowy międzynarodowe
@@ -107,8 +117,7 @@ pytanie w tej materii
      analogicznie do pkt 2, niezależnie od wysokości wynagrodzenia z
      etatu (⭐ status ucznia/studenta wpływa TYLKO na samo zlecenie —
      patrz zwolnienie z ubezpieczeń dla zleceniobiorców-studentów <26
-     lat, uregulowane gdzie indziej w ustawie, poza zakresem tej
-     naprawy)
+     lat, art. 6 ust. 4; wyjątek: umowa uaktywniająca, ust. 4a)
   5) WIELE umów zlecenia jednocześnie (z różnymi podmiotami, ⭐ w tym
      zbieg z działalnością gospodarczą, rolnictwem, duchowieństwem,
      stosunkiem służby) → obowiązkowe składki ze WSZYSTKICH tytułów
@@ -128,13 +137,17 @@ pytanie w tej materii
 
 ```
 ⭐⭐ ART. 11 ust. 1 — OBOWIĄZKOWO ubezpieczeniu chorobowemu podlegają:
-  pracownicy (art. 6 ust. 1 pkt 1), członkowie spółdzielni (pkt 3) i
-  osoby odbywające zastępczą służbę wojskową (pkt 12) — ⭐ WĄSKI
-  katalog, TYLKO te 3 kategorie mają chorobowe OBOWIĄZKOWO
+  pracownicy (art. 6 ust. 1 pkt 1), członkowie spółdzielni (pkt 3),
+  osoby odbywające służbę zastępczą (pkt 12), małżonek Prezydenta RP
+  (pkt 23) i marynarze (pkt 24) — ⭐ katalog zamknięty
+  [OD 2027-09-22: 2026/1752] także doktoranci ze stypendium
+  doktoranckim (pkt 7b); do 2027-09-21 — chorobowe DOBROWOLNE (ust. 2).
+  Płatnik (szkoła doktorska) przerejestrowuje ich w 30 dni od wejścia
+  zmiany (art. 7 noweli)
 
-⭐⭐⭐ ART. 11 (dalej) — DOBROWOLNE ubezpieczenie chorobowe: NA
+⭐⭐⭐ ART. 11 ust. 2 — DOBROWOLNE ubezpieczenie chorobowe: NA
   WNIOSEK, dla osób objętych OBOWIĄZKOWO ubezpieczeniem emerytalnym i
-  rentowym (a także wypadkowym) Z INNYCH tytułów niż wymienione wyżej
+  rentowym z art. 6 ust. 1 pkt 2, 4–5a, 7b, 8 i 10
   — ⭐ dotyczy w szczególności PRZEDSIĘBIORCÓW (w tym pracujących
   równolegle na etacie) i ZLECENIOBIORCÓW mających obowiązkowe
   emerytalno-rentowe z tytułu zlecenia
@@ -161,10 +174,10 @@ pytanie w tej materii
   mają automatycznie wypadkowe): NIE PODLEGAJĄ ubezpieczeniu
   wypadkowemu: bezrobotni pobierający zasiłek dla bezrobotnych lub
   świadczenie integracyjne, posłowie do Parlamentu Europejskiego
-  wybrani w RP, oraz kilka innych kategorii wymienionych punktowo w
-  art. 6 ust. 1 pkt 2/11/19-22 (⚠️ pełny katalog wyjątków NIE
-  zweryfikowany szczegółowo w tej sesji — punkt startowy przy
-  konkretnej, nietypowej sprawie)
+  wybrani w RP, osoby z art. 6 ust. 1 pkt 2 (praca nakładcza),
+  11 (żołnierze niezawodowi), 19–22 (wychowawczy/macierzyński,
+  świadczenia socjalne i szkoleniowe, rady nadzorcze), z art. 6a
+  i art. 7 (dobrowolnie ubezpieczeni) oraz opiekunowie z art. 6c ust. 1
 ```
 
 ---
@@ -180,9 +193,7 @@ pytanie w tej materii
   tytułu:
 
   - PRACOWNICY: od dnia NAWIĄZANIA stosunku pracy do dnia jego
-    USTANIA (⚠️ dokładne brzmienie punktu dla pracowników w art. 13
-    NIE zweryfikowane w tej sesji — punkt startowy, ale zasada ogólna
-    jest oczywista z natury stosunku pracy)
+    USTANIA (pkt 1)
 
   - ⭐⭐ ZLECENIOBIORCY i osoby wykonujące PRACĘ NAKŁADCZĄ: od dnia
     OZNACZONEGO W UMOWIE jako dzień ROZPOCZĘCIA jej wykonywania DO
@@ -214,10 +225,20 @@ pytanie w tej materii
     ust. 1 ustawy o asystencji osobistej), a w pkt 2c także zawieszenia
     działalności (gdy asystencja była jedynym przedmiotem działalności)
 
-⚠️ POZOSTAŁE KATEGORIE z art. 13 (m.in. dokładny punkt dla samych
-  pracowników, punkty dot. rolników, duchownych, posłów/senatorów) —
-  NIE zweryfikowane szczegółowo w tej sesji, punkt startowy przy
-  konkretnej, nietypowej sprawie.
+  - DOKTORANCI (pkt 15a): w okresie otrzymywania stypendium
+    doktoranckiego; [OD 2027-09-22: 2026/1752] z uwzględnieniem okresów
+    pobierania świadczeń z ustawy zasiłkowej i wypadkowej, bez okresu
+    zasiłku macierzyńskiego
+
+  - DUCHOWNI (pkt 10): od przyjęcia do stanu duchownego do wystąpienia;
+    alumni, nowicjusze, postulanci, junioryści — od ukończenia 25 lat
+
+  - POSŁOWIE I SENATOROWIE (pkt 6): od nabycia do utraty prawa do
+    uposażenia
+
+⚠️ WSPÓLNICY SPÓŁEK (pkt 4a, 4b): od wpisu spółki do KRS albo nabycia
+  udziałów / ogółu praw do wykreślenia albo zbycia, bez okresu
+  zawieszenia. Rolnicy — nie SUS, tylko KRUS.
 ```
 
 ---
@@ -227,23 +248,25 @@ pytanie w tej materii
 ```
 ⭐⭐ ART. 14 — dla ubezpieczeń DOBROWOLNYCH (np. chorobowe
   przedsiębiorcy, emerytalno-rentowe zleceniobiorcy w zbiegu):
-  OBJĘCIE ubezpieczeniem następuje OD DNIA wskazanego we WNIOSKU o
-  objęcie ubezpieczeniami, nie WCZEŚNIEJ jednak niż od dnia, w którym
-  wniosek został ZGŁOSZONY (⭐ brak retroakcji na korzyść
-  ubezpieczonego — decyduje data zgłoszenia, nie data "od kiedy chce
-  być objęty")
+  OBJĘCIE ubezpieczeniem następuje OD DNIA wskazanego w ZGŁOSZENIU,
+  nie WCZEŚNIEJ jednak niż od dnia, w którym zgłoszenie złożono w ZUS
+  (ust. 1; ⭐ brak retroakcji na korzyść ubezpieczonego)
+  ⭐ chorobowe dobrowolne od dnia wskazanego — tylko gdy zgłoszenia do
+  emerytalnego i rentowych dokonano w terminie z art. 36 ust. 4 albo 4b
+  (ust. 1a); po wznowieniu działalności — ust. 1b
 
-⭐ USTANIE dobrowolnego ubezpieczenia: od dnia WSKAZANEGO we wniosku o
-  wyłączenie, NIE WCZEŚNIEJ niż od dnia złożenia wniosku — ALBO Z MOCY
-  PRAWA od pierwszego dnia miesiąca kalendarzowego, za który NIE
-  OPŁACONO w terminie należnej składki (⭐⭐ PUŁAPKA PRAKTYCZNA: dla
-  ubezpieczeń DOBROWOLNYCH brak terminowej wpłaty składki = automatyczne
-  wypadnięcie z ubezpieczenia, BEZ dodatkowego wezwania — inaczej niż
-  przy ubezpieczeniach obowiązkowych)
+⭐ USTANIE dobrowolnego ubezpieczenia (ust. 2): od dnia WSKAZANEGO
+  w wyrejestrowaniu, NIE WCZEŚNIEJ niż od dnia jego złożenia (pkt 1),
+  albo od dnia USTANIA TYTUŁU podlegania (pkt 3)
 
-⚠️ Dokładne wyjątki od zasady automatycznego ustania (np. możliwość
-  przywrócenia terminu opłacenia składki w szczególnych przypadkach)
-  — NIE zweryfikowane w tej sesji, punkt startowy.
+⛔ Nieopłacenie składki w terminie NIE powoduje ustania ubezpieczenia:
+  dawna podstawa (art. 14 ust. 2 pkt 2) jest UCHYLONA. Płatnik rozlicza
+  i opłaca składki za każdy miesiąc trwania ubezpieczenia (ust. 2a).
+  ⭐ Zaległość wstrzymuje natomiast ZASIŁEK (UZas art. 2a — działalność,
+  współpraca, duchowni-płatnicy, marynarze): zadłużenie powyżej 1 %
+  minimalnego wynagrodzenia w dniu powstania prawa = brak świadczenia do
+  spłaty całości; po 6 miesiącach bez spłaty prawo się przedawnia (ust. 2)
+  Stan faktyczny sprzed uchylenia — brzmienie z daty zdarzenia (ELI).
 ```
 
 ---
@@ -268,11 +291,5 @@ pytanie w tej materii
 ---
 
 ## ⚠️ POZOSTAJE DO POGŁĘBIENIA (jawnie oznaczone, poza zakresem tej naprawy)
-- Pełny katalog wyjątków od ubezpieczenia wypadkowego (art. 12 ust. 2,
-  odniesienia do art. 6 ust. 1 pkt 2/11/19-22).
-- Dokładne brzmienie punktu art. 13 dla samych pracowników oraz dla
-  rolników/duchownych/posłów-senatorów.
-- Zwolnienie z ubezpieczeń dla zleceniobiorców-studentów <26 lat —
-  gdzie dokładnie w ustawie uregulowane (wzmiankowane, nie zbadane).
-- Wyjątki od automatycznego ustania ubezpieczenia dobrowolnego przy
-  nieopłaceniu składki w terminie.
+- Art. 14 ust. 1b (wznowienie działalności bez wcześniejszego
+  chorobowego) i art. 9 ust. 2–2d (zbiegi bez etatu) — tylko odesłanie.

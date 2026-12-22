@@ -2,13 +2,15 @@
 
 **Akt:** Konstytucja RP — akt pierwotny, bez t.j.: Dz.U. 1997 poz. 483 (ELI DU/1997/483; zm.: 2006/1471 od 2006-11-07 — art. 55; 2009/946 od 2009-10-21 — art. 99); sprawdzone z t.j. w ELI 2026-12-18.
 
-**Stan prawny na dzień:** 2026-05-28 (stan metodyczny modułu; zmiany późniejsze sprawdź w ELI).
+**Akt:** UTK (ustawa o organizacji i trybie postępowania przed TK) — t.j. Dz.U. 2019 poz. 2393; bez zmian po t.j. (ELI 2026-12-22).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory odczytane z tekstu w ELI 2026-12-22 (Konstytucja art. 8, 31, 32, 45, 51, 54, 61, 77–80, 188, 190, 191, 193; UTK art. 44, 53, 59, 67, 77, 79).
+**Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
-Status: moduł prawa polskiego klasy wzorcowej. Stan metodyczny: 2026-05-28. Źródła prawa muszą być każdorazowo weryfikowane w ELI (RZĄD 1) / Dzienniku Ustaw; LEX/Legalis dopuszczalne pomocniczo przy braku praktycznego dostępu do aktu albo dla komentarza.
+Status: moduł prawa polskiego klasy wzorcowej. Część metodyczna (sekcje 2–12): 2026-05-28. Źródła prawa muszą być każdorazowo weryfikowane w ELI (RZĄD 1) / Dzienniku Ustaw; LEX/Legalis dopuszczalne pomocniczo przy braku praktycznego dostępu do aktu albo dla komentarza.
 
 ## 1. Akty i źródła do weryfikacji
 - Konstytucja RP
-- ustawa o Trybunale Konstytucyjnym
+- ustawa o organizacji i trybie postępowania przed Trybunałem Konstytucyjnym (UTK)
 - ustawa o RPO
 - KPC/KPA/PPSA/KPK w ścieżkach ochrony praw
 
@@ -20,6 +22,29 @@ Nie cytuj literalnego brzmienia przepisu bez aktualnego sprawdzenia źródła. P
 - wersję na dzień sporządzania pisma,
 - przepisy przejściowe,
 - właściwy organ i tryb zaskarżenia.
+
+## 1a. Kwalifikatory (ELI 2026-12-22)
+
+| Przepis | Kwalifikator |
+|---|---|
+| Konst. art. 8 ust. 2 | bezpośrednie stosowanie Konstytucji |
+| Konst. art. 31 ust. 3 | test proporcjonalności: ustawa, konieczność, zamknięty katalog wartości, zakaz naruszania istoty prawa |
+| Konst. art. 32 | równość i zakaz dyskryminacji |
+| Konst. art. 45 | prawo do sądu; ust. 2 — wyłączenie jawności, wyrok ogłaszany publicznie |
+| Konst. art. 51 ust. 3–4 | dostęp do dotyczących danej osoby urzędowych dokumentów; sprostowanie i usunięcie informacji |
+| Konst. art. 54, 61 | wolność wypowiedzi; prawo do informacji publicznej i podstawy jego ograniczenia (art. 61 ust. 3) |
+| Konst. art. 77 ust. 1–2, art. 78 | odszkodowanie za niezgodne z prawem działanie władzy; zakaz zamykania drogi sądowej; zaskarżalność orzeczeń I instancji |
+| Konst. art. 79 | skarga konstytucyjna: przedmiotem jest **przepis** będący podstawą ostatecznego orzeczenia, nie samo orzeczenie; nie dotyczy praw z art. 56 |
+| Konst. art. 80 | wniosek do Rzecznika Praw Obywatelskich |
+| Konst. art. 190 ust. 1, 3, 4 | moc orzeczeń TK; odroczenie utraty mocy do 18 miesięcy (ustawa) lub 12 (inny akt); wzruszenie orzeczeń opartych na niekonstytucyjnym przepisie |
+| Konst. art. 193 | pytanie prawne sądu, gdy od odpowiedzi zależy rozstrzygnięcie |
+| UTK art. 77 ust. 1 | po wyczerpaniu drogi prawnej, **3 miesiące** od doręczenia prawomocnego wyroku, ostatecznej decyzji lub innego ostatecznego rozstrzygnięcia |
+| UTK art. 44 | przymus adwokacko-radcowski (z wyjątkami); wniosek o pełnomocnika z urzędu wstrzymuje bieg terminu |
+| UTK art. 53, 67 | treść skargi i załączniki; związanie TK zakresem zaskarżenia |
+| UTK art. 59 ust. 1 pkt 4, ust. 3 | umorzenie po utracie mocy przepisu, chyba że orzeczenie jest konieczne dla ochrony praw |
+| UTK art. 79 | postanowienie tymczasowe o wstrzymaniu wykonania orzeczenia |
+
+Pełna procedura: DR-01 `mod-Konstytucja-TK-skarga-konstytucyjna.md`, `mod-TK-organizacja-postepowanie-current-state-COV.md`.
 
 ## 2. Zakres spraw
 - skarga konstytucyjna

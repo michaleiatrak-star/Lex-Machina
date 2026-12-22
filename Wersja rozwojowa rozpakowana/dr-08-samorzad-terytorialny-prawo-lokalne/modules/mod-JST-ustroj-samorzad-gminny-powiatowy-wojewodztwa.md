@@ -10,7 +10,7 @@
 **Akt:** UDIP (ustawa o dostępie do informacji publicznej) — t.j. Dz.U. 2022 poz. 902 (zm. po t.j.: 2025/1844 od 2026-07-01 — art. 10).
 **Akt:** URIO (ustawa o regionalnych izbach obrachunkowych) — t.j. Dz.U. 2025 poz. 7.
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (przegląd reform 2023–2026: treść i nowelizacje; USG art. 5b, 5c, 7 ust. 1 pkt 16a, 24fa, 28e–28i, 29a, 37a, 37c, 37d, 48 ust. 1b, 10a, 10b, 10e, 18 ust. 2 pkt 5, 41a ust. 3a — t.j. 2026/662 i ustawy 2023/572, 2023/1463, 2023/1688 (z art. 78 w brzmieniu 2024/1824, 2025/527, 2026/781), 2024/721, 2025/1436, 2026/252, 2026/912, 2026/1273; wcześniej 2026-11-14; W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Stan weryfikacji:** 2026-08-28  
 **Źródła kanoniczne:** ELI/ISAP oraz właściwy wojewódzki dziennik urzędowy dla aktu prawa miejscowego.

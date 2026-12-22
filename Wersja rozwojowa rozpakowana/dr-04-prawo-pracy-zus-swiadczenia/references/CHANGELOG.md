@@ -1,5 +1,6 @@
 # CHANGELOG — dr-04-prawo-pracy-zus-swiadczenia
 
+- 3.90 (2026-12-22): Przegląd ustaw i modułów (ELI 2026-12-22, poz. 1–1756): nowelizacje 2026/1752 i 2026/1754, przepisy 2026/1621, 2026/1605 i 2026/1632 już w mocy, daty stanu prawnego modułów zgodne z datą sprawdzenia
 - 3.89 (2026-12-22): Karta Nauczyciela wg t.j. 2026/515 (pensum z art. 42, urlopy, ekwiwalent, urlop zdrowotny, ZFŚS); ochrona związkowa art. 32 UZZ; FUS: art. 14 ust. 2a–3 do 2026-12-31
 - 3.88 (2026-12-22): FUS art. 139 (2026/1713 [OD 2027-09-17]), renta socjalna 2026/1608, KDR 2023/1860 [OD 2029-10-01]; Karta Rodziny Mundurowej 2026/1733
 - 3.87 (2026-12-19): renta z tytułu niezdolności do pracy (FUS t.j. Dz.U. 2026 poz. 1533): moduł mod-ustawa-FUS-renta-niezdolnosc-do-pracy (art. 12-14, 57-62, sprzeciw 14 dni, staż, 18 miesięcy)

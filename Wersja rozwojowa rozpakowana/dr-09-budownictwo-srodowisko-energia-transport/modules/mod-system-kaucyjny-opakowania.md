@@ -1,10 +1,10 @@
 # mod-system-kaucyjny-opakowania
 
 **Akt:** UOP (ustawa o ochronie przyrody) — t.j. Dz.U. 2026 poz. 1315 (zm. po t.j.: 2026/1556 od 2026-12-10 — art. 12; 2026/1686 [OD 2028-01-01: 2026/1686] — art. 126, tytuł rozdz. 10).
-**Akt:** UOdp (ustawa o odpadach) — t.j. Dz.U. 2026 poz. 1328 (zm. po t.j.: 2026/1605 [OD 2028-01-01: 2026/1605] — art. 49, 79; przyszłe ujęte w t.j.: 2026/875 [OD 2027-01-01: 2026/875] — art. 44 ust. 4–9 (dodane)).
-**Akt:** UOpak (ustawa o gospodarce opakowaniami i odpadami opakowaniowymi) — t.j. Dz.U. 2026 poz. 619 (zm. po t.j.: 2026/1605 [OD 2028-01-01: 2026/1605] — art. 7; przyszłe ujęte w t.j.: 2026/176 [OD 2027-02-18: 2026/176] — art. 29 ust. 5 (uchylony), art. 40g ust. 7 (uchylony)).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Akt:** UOdp (ustawa o odpadach) — t.j. Dz.U. 2026 poz. 1328 (zm. po t.j.: 2026/1605 [OD 2028-01-01: 2026/1605] — art. 49, 79; 2026/1754 [OD 2027-01-01: 2026/1754] — art. 50 ust. 1, 5b–5d (dod.), art. 52 ust. 1, art. 53 ust. 5 i 7, art. 57 ust. 1, art. 60 ust. 1b–1d (dod.), art. 73 ust. 1 i 2, art. 74 ust. 1aa i 1c (dod.) (autoryzowany przedstawiciel w BDO); przyszłe ujęte w t.j.: 2026/875 [OD 2027-01-01: 2026/875] — art. 44 ust. 4–9 (dodane)).
+**Akt:** UOpak (ustawa o gospodarce opakowaniami i odpadami opakowaniowymi) — t.j. Dz.U. 2026 poz. 619 (zm. po t.j.: 2026/1605 [OD 2028-01-01: 2026/1605] — art. 7; 2026/1754 [OD 2027-01-01: 2026/1754] — art. 8 pkt 7 lit. a, art. 10 ust. 1 pkt 5a (dod.), art. 26a i 26b (dod.: autoryzowany przedstawiciel), art. 56 ust. 1 pkt 10ba (dod.), art. 57 pkt 1; przyszłe ujęte w t.j.: 2026/176 [OD 2027-02-18: 2026/176] — art. 29 ust. 5 (uchylony), art. 40g ust. 7 (uchylony)).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (nowelizacje po t.j.; W-1: 2026-12-16; W-1: terminy, progi i kwoty porównane z t.j.).
+**Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Wersja:** 1.0 | **Dodano:** 2026-07-19
 **Rola w systemie:** odpowiedź na pytanie użytkownika o "kaucję" —
@@ -80,6 +80,13 @@ Kaucja jest DOLICZANA do ceny napoju przy zakupie i ZWRACANA w całości
   infrastrukturą zbiórki/rozliczeń — USTAWA DOPUSZCZA więcej niż
   jednego operatora, z obowiązkiem WZAJEMNEGO rozliczania kaucji i
   opakowań między operatorami
+□ AUTORYZOWANY PRZEDSTAWICIEL [OD 2027-01-01: 2026/1754] — UOpak
+  art. 26a: wprowadzający z UE/EFTA MOŻE go wyznaczyć (ust. 1);
+  zagraniczny sprzedawca na odległość do użytkownika końcowego MUSI
+  (ust. 2) — umowa pisemna pod rygorem nieważności (ust. 4); brak
+  wyznaczenia: kara od 10 000 do 500 000 zł (art. 56 ust. 1 pkt 10ba,
+  art. 57 pkt 1); art. 26b — zwolnienie krajowego wprowadzającego
+  po przekazaniu danych przedstawicielowi z wpisem do rejestru
 ```
 
 ---

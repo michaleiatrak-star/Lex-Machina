@@ -76,7 +76,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | DU/2010/620 | — (+2 ogłoszonych przed 2023 r.) | — | 1 |
 | DU/2017/60 | DU/2024/1933 (od 2025-01-11) (+5 ogłoszonych przed 2023 r.) | — | 1 |
 | DU/2017/624 | — (+1 ogłoszonych przed 2023 r.) | — | 1 |
-| DU/2018/1669 | DU/2023/212 (od 2023-02-15), DU/2023/1672 (od 2023-09-06), DU/2024/124 (od 2024-01-01) (+10 ogłoszonych przed 2023 r.) | — | 1 |
+| DU/2018/1669 | DU/2023/212 (od 2023-02-15), DU/2023/1672 (od 2023-09-06), DU/2024/124 (od 2024-01-01), DU/2026/1740 (od 2027-01-01) (+10 ogłoszonych przed 2023 r.) | — | 1 |
 | DU/2018/2227 | — | — | 1 |
 | DU/2019/1026 | DU/2026/187 (od 2026-03-05) | — | 5 |
 | DU/2021/36 | DU/2025/1795 (od 2026-03-18) | — | 1 |

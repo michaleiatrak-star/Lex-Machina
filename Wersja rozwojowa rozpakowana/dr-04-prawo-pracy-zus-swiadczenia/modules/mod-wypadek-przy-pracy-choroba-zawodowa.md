@@ -1,9 +1,9 @@
 # mod-wypadek-przy-pracy-choroba-zawodowa.md
 
 **Akt:** KP — t.j. Dz.U. 2026 poz. 1245 (stan 2026-08-27; zm. 2026/1046 od 2026-11-05 — art. 18³ᵃ, 18³ᵈ, 18³ᵉ, 18³ᶠ (dodany), 18³ᵍ (dodany), 94, 94³, 94³ᵃ (dodany), 104¹: mobbing i równe traktowanie, oba brzmienia w t.j. z odnośnikami).
-**Akt:** UWyp (ustawa o ubezpieczeniu społecznym z tytułu wypadków przy pracy i chorób zawodowych) — t.j. Dz.U. 2025 poz. 1644 (zm. 2025/1083 od 2026-01-01 — art. 3, 5, 6; 2026/26 [OD 2027-01-01: 2026/26] — art. 2, 15, 16).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Akt:** UWyp (ustawa o ubezpieczeniu społecznym z tytułu wypadków przy pracy i chorób zawodowych) — t.j. Dz.U. 2025 poz. 1644 (zm. 2025/1083 od 2026-01-01 — art. 3, 5, 6; 2026/26 [OD 2027-01-01: 2026/26] — art. 2, 15, 16; 2026/1752 [OD 2027-09-22: 2026/1752] — art. 9 ust. 3 pkt 2 (doktoranci)).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (nowelizacje po t.j.; W-1: 2026-11-14; W-1: terminy, progi i kwoty porównane z t.j.).
+**Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 ## DR-04 · Prawo Pracy/ZUS · Wypadek przy pracy i choroba zawodowa — procedura
 
 > Wydzielony 2026-06-12 z mod-KP-prawo-pracy.md (ANEKS B).
@@ -67,6 +67,8 @@ JEDNORAZOWE ODSZKODOWANIE (art. 11 ustawy):
   → Wniosek do ZUS; termin: nie wcześniej niż po zakończeniu leczenia i rehabilitacji
 
 ZASIŁEK CHOROBOWY wypadkowy: 100% podstawy wymiaru (bez okresu wyczekiwania)
+  [OD 2027-09-22: 2026/1752] art. 9 ust. 3 pkt 2 — doktoranci ze stypendium:
+  podstawa wymiaru wg rozdziału 9 ustawy zasiłkowej
 
 RENTA WYPADKOWA z ZUS: gdy niezdolność do pracy trwała po wypadku
 
