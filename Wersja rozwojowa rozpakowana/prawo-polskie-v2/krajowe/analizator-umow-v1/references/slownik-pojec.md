@@ -16,10 +16,10 @@ Brzmienie przed użyciem w dokumencie — zawsze odczyt w ELI w dniu analizy.
 
 ## Zasady stosowania
 
-1. **Generator** (`workflows/generator-umowy.md`) bierze definicje ze słownika, nie tworzy własnych. Brak hasła →
+1. **Generator** (`analizator-umow-v1/workflows/generator-umowy.md`) bierze definicje ze słownika, nie tworzy własnych. Brak hasła →
    powiedz to i zaproponuj brzmienie do akceptacji użytkownika.
 2. **Jedno pojęcie, jedno znaczenie.** Pojęcie pisane wielką literą ma definicję i to samo znaczenie w całej umowie
-   i załącznikach — sprawdza `workflows/weryfikacja-spojnosci-odeslan.md`.
+   i załącznikach — sprawdza `analizator-umow-v1/workflows/weryfikacja-spojnosci-odeslan.md`.
 3. **Audyt definicji umownych.** Inne brzmienie niż w słowniku samo nie jest uchybieniem. Przy pojęciu z hasłem
    sprawdź błędy z punktu „Pułapki”; uwagę zgłoś, gdy definicja jest niejasna, sprzeczna z innymi postanowieniami
    albo stwarza istotne ryzyko dla reprezentowanej strony — z cytatem definicji z umowy i wskazaniem hasła.

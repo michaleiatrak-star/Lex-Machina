@@ -294,13 +294,13 @@ IP Box: interpretacja podatkowa nie dowodzi ochrony kodu GenAI prawem autorskim 
 
 ## 7. Jak używać
 
-1. **Audyt** (`workflows/triage-szybki.md`, raport F.1): ustal rezultat, wymagany zakres ochrony, sposób użycia AI,
+1. **Audyt** (`analizator-umow-v1/workflows/triage-szybki.md`, raport F.1): ustal rezultat, wymagany zakres ochrony, sposób użycia AI,
    źródła komponentów i łańcuch nabycia praw; przeprowadź test (sekcja 2) dla istotnych Jednostek; ryzyko braku
    ochrony i ryzyko naruszenia cudzych praw oceniaj odrębnie; przypisz każde ryzyko stronie.
-2. **Generowanie** (`workflows/generator-umowy.md`): dobierz wariant do podziału ryzyka; przed przedstawieniem tekstu
+2. **Generowanie** (`analizator-umow-v1/workflows/generator-umowy.md`): dobierz wariant do podziału ryzyka; przed przedstawieniem tekstu
    jako gotowego ustal Jednostki, wyłączenia, kwoty, terminy, limity, procedurę obrony, narzędzia i dane — brak
    informacji oznacz jako decyzję do uzgodnienia. **Nie wymyślaj list komponentów, twórców, narzędzi ani wyników kontroli.**
-3. **Spójność** (`workflows/weryfikacja-spojnosci-odeslan.md`): przeniesienie praw, licencje, odbiór, wady,
+3. **Spójność** (`analizator-umow-v1/workflows/weryfikacja-spojnosci-odeslan.md`): przeniesienie praw, licencje, odbiór, wady,
    rozwiązanie, odpowiedzialność, poufność i dane; definicje według `JUR:umowy-slownik-pojec`. Wynik skanera
    podobieństwa lub analizy licencji nie dowodzi „pełnej czystości prawnej” kodu.
 

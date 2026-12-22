@@ -50,7 +50,7 @@ pobrano treść. Szczegóły: `shared/DOSTEP-MASZYNOWY-API.md` §0. Nie zakłada
 
 - Zapisuj osobno źródło identyfikacji aktu i źródło odczytanej treści, URL, datę sprawdzenia, wersję tekstu oraz wynik każdej próby.
 - Metryka ISAP potwierdza wyłącznie odczytane dane identyfikacyjne; nie stanowi dowodu brzmienia artykułu.
-- Dla LEX/Legalis stosuj status przewidziany dla rzeczywiście odczytanego tekstu Rzędu 2A w shared/PRAWO-HARDGATE.md.
+- Dla LEX/Legalis stosuj status przewidziany dla rzeczywiście odczytanego tekstu Rzędu 2A w `JUR:weryfikacja-przepisow-kanon`.
 - ArsLege nie wystarcza samo do deklaracji pełnej weryfikacji urzędowej. Stosuj reguły Rzędu 2B oraz warunki K1–K4 z prawo-polskie-v2/krajowe/shared/PRAWO-HARDGATE.md: dla kotwicy urzędowej potrzebna jest m.in. zgodna metryka i dwa niezależne źródła treści. Przy niespełnieniu warunków jawnie oznacz zakres nieweryfikowany; nie wymyślaj drugiego źródła.
 - Rozbieżność tekstów wymaga dalszej kontroli; nie wybieraj wersji arbitralnie.
 - Dopiero brak wystarczającego potwierdzenia po dostępnych alternatywach uzasadnia ⚠️ [NIEWERYFIKOWANE] dla danego powołania. Nie oznaczaj całej odpowiedzi jako niesprawdzonej tylko z powodu błędu ISAP lub ELI, jeśli właściwa weryfikacja zastępcza się powiodła.

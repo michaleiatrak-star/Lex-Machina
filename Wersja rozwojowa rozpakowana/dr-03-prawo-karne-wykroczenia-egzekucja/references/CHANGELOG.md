@@ -1,5 +1,6 @@
 # CHANGELOG — dr-03-prawo-karne-wykroczenia-egzekucja
 
+- 3.104 (2026-12-22): PRZEGLĄD ŚCIEŻEK: spójne kroki i checkpointy, zasada wtrąceń (CP-GATE §3D), naprawa odesłań
 - 3.103 (2026-12-22): Nowy moduł dr-09/mod-PRD-rejestracja-pojazdow; check_nowelizacje.py: nowelizacje aktów bez t.j. i dalsze etapy wejścia w życie (T58); uzupełnione nagłówki i rejestr zmian (ELI 2026-12-22)
 - 3.102 (2026-12-22): migawka stanu prawnego przeliczona po scaleniu z main (2026-12-22)
 - 3.101 (2026-12-22): KW art. 49-64: poprawka powołania; KKS: rozporządzenie o mandatach skarbowych 2026/1746 [OD 2026-12-26]

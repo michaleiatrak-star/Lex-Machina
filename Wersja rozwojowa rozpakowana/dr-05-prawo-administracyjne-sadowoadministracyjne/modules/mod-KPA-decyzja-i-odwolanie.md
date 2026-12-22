@@ -316,7 +316,7 @@ rp.pl [Z cytowanym wyrokiem WSA Warszawa], przepisy.gofin.pl
 - **Rozstrzygnięcia (art. 138):** utrzymanie, uchylenie i orzeczenie co do istoty, umorzenie; kasacja tylko przy naruszeniu procedury i istotnym zakresie do wyjaśnienia (§ 2), z wytycznymi wykładni (§ 2a).
 - **Zakaz reformationis in peius (art. 139):** wyjątek — rażące naruszenie prawa lub interesu społecznego; oceń ryzyko przed wniesieniem odwołania od decyzji częściowo korzystnej.
 - **Niedopuszczalność i uchybienie terminu** stwierdza organ odwoławczy postanowieniem ostatecznym (art. 134) — droga dalej: przywrócenie terminu (art. 58–59 KPA); zaskarżalność postanowienia do WSA sprawdź w PPSA przed wskazaniem tej drogi.
-- Silnik ogólny: `references/engines/admin-pleading-engine-v8.md`.
+- Silnik ogólny: `pisma-procesowe-v3/references/engines/admin-pleading-engine-v8.md`.
 
 #### Źródła praktyki (odczyt 2026-11-19)
 

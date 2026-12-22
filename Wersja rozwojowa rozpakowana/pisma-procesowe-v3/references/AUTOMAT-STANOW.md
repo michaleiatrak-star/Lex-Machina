@@ -228,7 +228,7 @@ STAN 1: W1 — Rama i strategia
   → W1 RAPORT KOŃCOWY (typ pisma, teza centralna, ścieżka strategiczna,
       lista przepisów roboczych, lista dowodów z funkcją, słabości wykryte)
   [CP-W1] INFORMACYJNY → raport W1 → dalej (CP-GATE §3C)
-  ⛔ ZAKAZ: nie przechodzij do STAN 1.5 bez wiadomości "ok"/"kontynuuj"/uwag
+  W trybie „pełne checkpointy” (CP-GATE §3C reguła 5): czekaj na „ok”/„kontynuuj”/uwagi przed STAN 1.5
 
 STAN 1.5: PRE-W2-VERIFICATION-GATE ⛔ BLOKUJE W2 [CP-PRE-W2]
   view JUR:pre-w2-verification-gate
@@ -429,7 +429,7 @@ STAN 3: W3 — Weryfikacja + walidacja
               [CP-1c-macierz]:  warunek "≥2 dowody" = NIE (użytkownik dostarczył 0-1 pliki)
               [CP-1c-lancuch]:  warunek "≥1 teza główna" = NIE (brak tez do wykazania)
               [CP-1b]:          warunek "≥2 ścieżki LUB anomalia podmiotowa" = NIE
-              [CP-1d-anomalie]: warunek "rozbieżne KRS/NIP lub anomalia danych" = NIE
+              [CP-1d-anomalie]: warunek "≥2 dokumenty strony przeciwnej lub rozbieżne KRS/NIP / anomalia danych" = NIE
             NIGDY N/A z powodów:
               ✗ "pismo rozszerzające, nie nowy pozew"
               ✗ "prosta sprawa / jeden świadek / mało dowodów"

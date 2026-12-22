@@ -1,6 +1,6 @@
 ---
 name: raport-sytuacyjny-v2
-version: "2.13"
+version: "2.14"
 type: executive-raport
 status: production
 compatibility: "live_web_lookup, file_read, cross_skill_file_read, optional_document_and_interactive_ui"
@@ -10,7 +10,8 @@ dependencies:
     - shared
   # 2026-09-27e: jawna zależność (każdy skill systemu korzysta z `shared`); pole czytane przy imporcie z marketplace
 changelog: |
-  Wersja bieżąca: 2.13 (2026-10-05h, AUDYT-2026-10-05h): `assets/widget-raport-sytuacyjny.html` zasilany blueprintem (7 zakładek); sekwencja: `show_widget(path, data=BLUEPRINT)`. Wariant bez pola `data` (MOD-WIDGET-IO, kod) w sekcji WIDGET-DANE.
+  Wersja bieżąca: 2.14 (2026-12-22): PRZEGLĄD ŚCIEŻEK: spójne kroki i checkpointy, zasada wtrąceń (CP-GATE §3D), naprawa odesłań
+  2.13 (2026-10-05h, AUDYT-2026-10-05h): `assets/widget-raport-sytuacyjny.html` zasilany blueprintem (7 zakładek); sekwencja: `show_widget(path, data=BLUEPRINT)`. Wariant bez pola `data` (MOD-WIDGET-IO, kod) w sekcji WIDGET-DANE.
   Pełna historia: references/CHANGELOG.md (ZASADA 15).
 ---
 
@@ -100,18 +101,14 @@ w YAML — rozjazd o jedną wersję, klasa T12/F-102.)*
 ## ARCHITEKTURA
 
 ```
-raport-sytuacyjny-v2/                ← 2 pliki (stan 2026-08-23g)
+raport-sytuacyjny-v2/
 ├── SKILL.md                         ← ten plik — jedyne źródło prawdy dla treści
+├── assets/
+│   └── widget-raport-sytuacyjny.html ← szablon widgetu (SEKWENCJA WYWOŁANIA, KROK 3)
 └── references/
-    └── CHANGELOG.md                 ← historia wersji (ZASADA 15; założony 2026-08-23g)
+    └── CHANGELOG.md                 ← historia wersji (ZASADA 15)
 ```
 
-> ⚠️ **KOREKTA 2026-08-23g:** drzewo wymieniało `assets/RaportSytuacyjnyWidget.html`,
-> którego **nie ma na dysku** (`find` na katalogu skilla: 1 plik przed tą sesją).
-> Odesłanie było martwe — ta sama klasa rozjazdu rejestru ze stanem faktycznym co
-> F-80/F-124 w `audyt-systemu-v4`, tylko w drugą stronę (rejestr obiecywał plik,
-> którego nie było). Widget budowany jest w całości z sekcji SEKWENCJA WYWOŁANIA
-> i BLUEPRINT JSON w tym pliku — żadnego zewnętrznego szablonu HTML nie brakuje.
 
 ---
 

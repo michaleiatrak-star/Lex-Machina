@@ -1,5 +1,6 @@
 # CHANGELOG — prawny-router-v3
 
+- 3.86 (2026-12-22): PRZEGLĄD ŚCIEŻEK: spójne kroki i checkpointy, zasada wtrąceń (CP-GATE §3D), naprawa odesłań
 - 3.84 (2026-12-18): Wpis tymczasowy PAKIET-PL2 (do 2027-01-18, poza budżetem 500 linii): sprawdzenie obecności prawo-polskie-moduly-v1 przed routingiem; przy braku ostrzeżenie w każdej odpowiedzi (bez blokady) z instrukcją dla Claude Code (/plugin install prawo-polskie-moduly-v1@lex-machina-legal-skills) i aplikacji Claude (ZIP); instalacja z czatu tylko w Claude Code po zgodzie użytkownika
 - 3.83 (2026-12-18): UP-6 w profilu LEKKI = wykonanie skrócone UP-6-L (CN-1…CN-3 i REM-1/REM-2 w rdzeniu, bez odczytu modułów i bez bloku); pełne moduły i bloki w profilu PEŁNY. Podstawa: test A/B 2026-12-18 (5 pytań DR, ocena na ślepo 50 pkt bez odczytu wobec 44 z odczytem, koszt +9%)
 - 3.82 (2026-12-18): F-243: MOD-REJESTR-TWIERDZEN RT-0..RT-8 i narzedzie rejestr_twierdzen.py (cytaty, regresja wersji, przyznania w sprawach rownoleglych, pochodzenie faktow, role); karta orzeczenia, wiersz RT w ST-FINAL, recenzja kazdej wersji

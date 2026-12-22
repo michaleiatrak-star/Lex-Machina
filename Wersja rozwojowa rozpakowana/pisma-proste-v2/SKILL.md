@@ -1,6 +1,6 @@
 ---
 name: pisma-proste-v2
-version: "2.42"
+version: "2.43"
 type: executive-pisma
 status: production
 description: "Proste pisma prawne i urzędowe: wezwania, wnioski, odpowiedzi i krótsze dokumenty; kompletność danych, aktualna weryfikacja prawa i walidacja przed wygenerowaniem pliku."
@@ -132,7 +132,7 @@ Nie cytuj przepisów ani orzeczeń z pamięci bez weryfikacji online.
 | **SPK — Skarga do UODO** | `references/SPK-skarga-do-UODO.md` | Skarga do Prezesa UODO na administratora naruszającego RODO (art. 77 RODO, po wyczerpaniu ścieżki bezpośredniej) |
 | **SPL — Skarga na komornika** | `JUR:pisma-proste-spl-skarga-komornik` | Skarga na czynności komornika / na zaniechanie (art. 767 KPC) — **UWAGA: wnosi się do komornika, nie bezpośrednio do sądu**, patrz sekcja "Adresat" w pliku |
 | **SPL-GIP — Interpretacja GIP** | `references/SPL-interpretacja-GIP.md` | Wniosek o interpretację indywidualną Głównego Inspektora Pracy (kwalifikacja modelu współpracy) — kod „SPL” zajęty przez skargę na komornika, stąd sufiks (AUDYT-2026-10-04b) |
-| **SPM-KIS — Interpretacja podatkowa** | `references/SPM-interpretacja-podatkowa.md` | Wniosek o interpretację indywidualną Dyrektora KIS — kod „SPM” zajęty przez oświadczenie SKD, stąd sufiks (AUDYT-2026-10-04b) |
+| **SPM-KIS — Interpretacja podatkowa** | `references/SPM-interpretacja-podatkowa.md` | Wniosek o interpretację indywidualną Dyrektora KIS, Wniosek o interpretację podatkową, Interpretacja przepisów prawa podatkowego — kod „SPM” zajęty przez oświadczenie SKD, stąd sufiks (AUDYT-2026-10-04b) |
 | **SPM — Oświadczenie SKD** | `references/SPM-skd-oswiadczenie.md` | Oświadczenie o skorzystaniu z sankcji kredytu darmowego (art. 45 u.k.k.) — **UWAGA: wczytaj najpierw** `dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-ustawa-kredyt-konsumencki-SKD.md` **dla podstawy prawnej i sporu o termin z art. 45 ust. 5**; jeśli sprawa wymaga od razu pozwu o zapłatę → `pisma-procesowe-v3` |
 | **SPN — Wypowiedzenie umowy** | `references/SPN-wypowiedzenie.md` | Wypowiedzenie najmu, Wypowiedzenie dzierżawy, Wypowiedzenie zlecenia, Wypowiedzenie usług, Wypowiedz najem, Wypowiedz dzierżawę, Wypowiedz zlecenie, Wypowiedz usługi, Wypowiedz agencyjną, Wypowiedz pożyczkę, Wypowiedz rachunek, Wypowiedz ubezpieczenie, Wypowiedz licencję, Wypowiedz udział, Wypowiedz współpracę, Wypowiedz franczyzę, Wypowiedz abonament, Wypowiedz internet, Wypowiedz energię (umowy najmu, dzierżawy, zlecenia, usług, agencyjne, pożyczki, rachunku, ubezpieczenia, licencji, spółki cywilnej, energii, telekomunikacyjne i inne ciągłe; art. 673, 688, 704, 746, 750, 365¹ KC; najem lokalu mieszkalnego przez wynajmującego — art. 11 u.o.p.l., forma pisemna i przyczyna pod rygorem nieważności) — **UWAGA: umowa o pracę → dr-04**; spór o skuteczność wypowiedzenia lub eksmisja → `pisma-procesowe-v3` |
 | **SPO — Reklamacja** | `references/SPO-reklamacja.md` | Reklamacja (towar, usługa, treść cyfrowa; odpowiedź przedsiębiorcy — art. 7a u.p.k.) — **UWAGA: wczytaj najpierw** `dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-KC-konsumenckie.md` (reżim konsumencki, zmiana 2023, hierarchia uprawnień) |
@@ -150,7 +150,7 @@ KROK 1  → Wczytaj references/M1-zasady.md             [zawsze]
 KROK 2  → Wczytaj references/M2-intake.md             [zawsze — ustal typ pisma i dane]
 KROK 3  → Wczytaj:
            view JUR:terminy-procesowe            [jeśli pismo ma termin zawity]
-KROK 4  → Wczytaj właściwy schemat SPA–SPM albo SPE-O [na podstawie wyniku M2; dla wezwania ostatecznego: references/SPE-ostateczne.md; dla SPM wczytaj NAJPIERW dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-ustawa-kredyt-konsumencki-SKD.md]
+KROK 4  → Wczytaj właściwy schemat z tabeli schematów (SPA–SPR, SPE-O, SPL-GIP, SPM-KIS) [na podstawie wyniku M2; dla wezwania ostatecznego: references/SPE-ostateczne.md; dla SPM wczytaj NAJPIERW dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-ustawa-kredyt-konsumencki-SKD.md]
 KROK 5  → Wczytaj JUR:pisma-proste-m6-oplaty             [jeśli pismo wymaga opłaty]
 KROK 6  → Wczytaj references/M3-weryfikacja.md        [jeśli kwota/przepis wymaga weryfikacji]
 KROK 7  → Wczytaj references/M7-eskalacja.md          [jeśli sprawa może być złożona lub wymaga orzecznictwa]
