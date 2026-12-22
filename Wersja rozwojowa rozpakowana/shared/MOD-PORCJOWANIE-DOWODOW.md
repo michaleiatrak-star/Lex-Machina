@@ -28,10 +28,15 @@ z numerowanymi checkpointami i protokołem wznawiania.
 **Progi bezpieczeństwa (szacunkowe):**
 ```
 BEZPIECZNY:     ≤ 5 plików i ≤ 100 KB łącznie  → analiza jednorazowa
-OSTRZEŻENIE:    6–15 plików lub 100–400 KB      → porcjowanie zalecane
-WYMAGANE:       ≥ 16 plików lub > 400 KB        → porcjowanie obowiązkowe
-KRYTYCZNE:      ≥ 30 plików lub > 800 KB        → max 3–4 pliki per partia
+OSTRZEŻENIE:    6–15 plików lub 100–400 KB      → kolejność czytania, bez partii i bez STOP
+WYMAGANE:       ≥ 16 plików lub > 400 KB        → partie obowiązkowe, plan do wiadomości, bez STOP
+KRYTYCZNE:      ≥ 30 plików lub > 800 KB        → max 3–4 pliki per partia, STOP na zatwierdzenie planu
 ```
+
+To jedyne miejsce, w którym progi są ustalone; pozostałe skille do niego odsyłają.
+KB = rozmiar TEKSTU wydobytego z pliku, nie pliku na dysku (skan liczy się według REGUŁY-OBRAZ).
+Środowisko, które samo mierzy materiał i dzieli go na porcje (aplikacja), stosuje progi
+liczby plików; kryterium rozmiaru spełnia jego własny podział.
 
 Progi uwzględniają że okno kontekstowe zajmują też: treść rozmowy,
 wczytane moduły skilli (każdy view ≈ 5–20 KB), generowane raporty.
@@ -63,14 +68,16 @@ KROK PD0.3 — Klasyfikacja materiału:
   Jeśli LICZBA_PLIKOW ≤ 5 i SUMA_KB ≤ 100:
     → STATUS: BEZPIECZNY → pomiń porcjowanie → kontynuuj analizę normalnie
 
-  Jeśli LICZBA_PLIKOW 6–15 lub SUMA_KB 100–400:
-    → STATUS: OSTRZEŻENIE → wykonaj PD1 (propozycja podziału)
+  (sprawdzaj od najwyższego progu; obowiązuje pierwszy spełniony)
+  Jeśli LICZBA_PLIKOW ≥ 30 lub SUMA_KB > 800:
+    → STATUS: KRYTYCZNE → max 3–4 pliki per partia → PD1 → PD2 → ⛔ STOP
 
   Jeśli LICZBA_PLIKOW ≥ 16 lub SUMA_KB > 400:
-    → STATUS: WYMAGANE → ⛔ HARD GATE → wykonaj PD1 obowiązkowo
+    → STATUS: WYMAGANE → PD1 → PD2 (plan do wiadomości) → od razu PARTIA 1
 
-  Jeśli LICZBA_PLIKOW ≥ 30 lub SUMA_KB > 800:
-    → STATUS: KRYTYCZNE → max 3–4 pliki per partia → wykonaj PD1
+  Jeśli LICZBA_PLIKOW ≥ 6 lub SUMA_KB > 100:
+    → STATUS: OSTRZEŻENIE → ustal kolejność czytania (PD1.2), jedno zdanie w raporcie,
+      analiza jednorazowa
 
 KROK PD0.4 — Wyświetl raport PD0:
   ┌────────────────────────────────────────────────────────────────┐
@@ -116,7 +123,9 @@ KROK PD1.3 — Zdefiniuj partie:
 
 KROK PD1.4 — Wyświetl PLAN PORCJOWANIA użytkownikowi:
   (format: PD2 — RAPORT PLANU poniżej)
-  → STOP — czekaj na potwierdzenie lub modyfikację planu
+  → KRYTYCZNE: STOP — czekaj na zatwierdzenie lub modyfikację planu
+  → WYMAGANE: bez STOP — pokaż plan i zacznij od PARTII 1; zmianę planu zgłoszoną
+    później uwzględnij w partiach, które jeszcze nie ruszyły
   → Użytkownik może: zatwierdzić / zmienić kolejność / przenieść plik między partiami
 ```
 
@@ -155,7 +164,7 @@ PROTOKÓŁ:
   Na początku kolejnej wiadomości → wgraj CHECKPOINT lub wklej jego treść
   System wznowi analizę dokładnie od miejsca zakończenia partii
 
-PYTANIE: Czy zatwierdzasz ten plan, czy chcesz coś zmienić?
+PYTANIE (tylko KRYTYCZNE): Czy zatwierdzasz ten plan, czy chcesz coś zmienić?
   [TAK / Zmień kolejność: ... / Przenieś [plik] do partii [n]]
 ════════════════════════════════════════════════════════════════════
 ```
@@ -215,6 +224,8 @@ KROK PD3.4 — Raport końcowy partii (wyświetl po zakończeniu analizy):
 
 ```
 ⛔ OBOWIĄZKOWO po każdej partii (z wyjątkiem ostatniej) — generuj checkpoint.
+Gdy środowisko samo przechowuje ustalenia partii w aktach sprawy (aplikacja) albo następna
+partia mieści się w tej samej odpowiedzi: zapisz stan i przejdź dalej, bez pliku do pobrania.
 
 FORMAT CHECKPOINTU (plik: checkpoint-P[i]-[sprawa].md):
 
@@ -345,9 +356,9 @@ KROK PD6.4 — Raport finalny:
 KROK 0C — [PORCJOWANIE] — po KROK 0B, przed KROK 1:
   Wykryj czy użytkownik wgrał pliki / wymienił dokumenty do analizy.
   Jeśli TAK → wykonaj PD0 (skan wstępny):
-    STATUS BEZPIECZNY  → pomiń, kontynuuj do KROK 1
-    STATUS ≥ OSTRZEŻENIE → wykonaj PD1 → PD2 → STOP (czekaj na zatwierdzenie planu)
-    STATUS KRYTYCZNE   → ⛔ HARD GATE → PD1 → PD2 → STOP (plan obowiązkowy)
+    STATUS BEZPIECZNY / OSTRZEŻENIE → kontynuuj do KROK 1 (OSTRZEŻENIE: kolejność czytania)
+    STATUS WYMAGANE    → PD1 → PD2 (plan do wiadomości) → KROK 1, analiza partiami
+    STATUS KRYTYCZNE   → ⛔ HARD GATE → PD1 → PD2 → STOP (zatwierdzenie planu)
   Jeśli NIE (brak plików, tylko opis słowny) → pomiń, kontynuuj do KROK 1.
 
   Trigger wznawiania (PD5):
@@ -359,8 +370,8 @@ KROK 0C — [PORCJOWANIE] — po KROK 0B, przed KROK 1:
 ```
 Po BLOK B (diagnoza wejścia), PRZED MD1-ekstrakcją:
   Wykonaj PD0 dla wszystkich wgranych plików.
-  STATUS BEZPIECZNY  → kontynuuj MD1 normalnie.
-  STATUS ≥ OSTRZEŻENIE → PD1 → PD2 → STOP.
+  STATUS BEZPIECZNY / OSTRZEŻENIE → kontynuuj MD1 (OSTRZEŻENIE: kolejność czytania).
+  STATUS WYMAGANE    → PD1 → PD2 (plan do wiadomości) → MD1 od PARTII 1.
   STATUS KRYTYCZNE   → ⛔ HARD GATE → PD1 → PD2 → STOP.
   
   W każdej partii: MD1/MD2/MD3 wykonaj per plik z bieżącej partii Pi.
@@ -372,8 +383,9 @@ Po BLOK B (diagnoza wejścia), PRZED MD1-ekstrakcją:
 ```
 W W1.2c, przed uruchomieniem MOD-MACIERZ-DOWOD-TEZA:
   Wykonaj PD0 dla wszystkich wgranych materiałów dowodowych.
-  STATUS BEZPIECZNY → kontynuuj MOD-MACIERZ-DOWOD-TEZA normalnie.
-  STATUS ≥ OSTRZEŻENIE → PD1 (podział materiału) → PD2 (plan) → STOP.
+  STATUS BEZPIECZNY / OSTRZEŻENIE → kontynuuj MOD-MACIERZ-DOWOD-TEZA normalnie.
+  STATUS WYMAGANE   → PD1 → PD2 (plan do wiadomości) → od razu P1.
+  STATUS KRYTYCZNE  → PD1 → PD2 (plan) → ⛔ STOP (zatwierdzenie planu).
   Po P1: macierz częściowa (Di z P1 × wszystkie Tj) → checkpoint.
   Po Pn: macierz pełna → PD6 → zasilenie W1.3.
 ```
@@ -421,10 +433,10 @@ REGUŁA-MINIMUM-PARTII: Nie dziel jeśli możesz uniknąć:
 □ Status obliczony z LICZBA_PLIKOW i SUMA_KB?
 □ STATUS BEZPIECZNY → analiza jednorazowa (bez raportu PD0)?
 □ STATUS ≥ OSTRZEŻENIE → raport PD0 wyświetlony użytkownikowi?
-□ STATUS ≥ WYMAGANE → plan PD1/PD2 wyświetlony i zatwierdzony przed analizą?
+□ STATUS WYMAGANE → plan PD1/PD2 wyświetlony, analiza ruszyła bez czekania?
 □ STATUS KRYTYCZNE → ⛔ HARD GATE → nie zaczęto analizy bez zatwierdzonego planu?
-□ Po każdej partii (z wyjątkiem ostatniej): checkpoint wygenerowany i present_files?
-□ Instrukcja wznawiania wyświetlona po każdym checkpoincie?
+□ Po każdej partii (z wyjątkiem ostatniej): stan partii zapisany (plik checkpointu albo akta)?
+□ Instrukcja wznawiania wyświetlona, gdy checkpoint jest plikiem?
 □ Przy wznawianiu (PD5): checkpoint sparsowany, stan odtworzony?
 □ Po ostatniej partii: PD6 synteza finalna wykonana?
 □ Luki z wcześniejszych checkpointów: weryfikacja zamknięcia w PD6?

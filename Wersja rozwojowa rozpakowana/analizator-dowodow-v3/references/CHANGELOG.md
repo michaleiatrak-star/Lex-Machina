@@ -1,5 +1,6 @@
 # CHANGELOG — analizator-dowodow-v3
 
+- 5.16.28 (2026-12-22): Jeden próg porcjowania dowodów (16, od 30 zgoda na plan), poprawka językowa nie otwiera kroków pisma, próba, segregator i wsparcie na sali na żądanie, stały porządek kroków przewodnika
 - 5.16.27 (2026-12-16): Migracja PL (E4): normy z narzędzi wykonawczych do prawo-polskie-moduly-v1 (klucze JUR), korekty merytoryczne wg t.j. ELI 2026-12-16
 - 5.16.26 (2026-11-06): migracja prawa polskiego E3: moduły prawa krajowego tego skilla i shared przeniesione do prawo-polskie-v2/krajowe/; odwołania jako klucze `JUR:` (manifest jurysdykcji prawo-polskie-v2/JURYSDYKCJA.md)
 - 5.16.25 (2026-11-06, migracja prawa polskiego E2 — pilot): `modules/MD5-terminy.md` — tabela terminów i reguły liczenia zastąpione odesłaniem `JUR:terminy-procesowe` (moduł PL: `shared/terminy.md`); w skillu zostaje metoda (format wyniku, ostrzeżenia). 14 wierszy sprawdzonych testem równoważności T50 — każdy ma odpowiednik w module.
