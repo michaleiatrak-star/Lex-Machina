@@ -1,5 +1,6 @@
 # CHANGELOG — dr-12-sadownictwo-prokuratura-zawody-prawnicze
 
+- 4.60 (2026-12-22): Sądy dyscyplinarne izb adwokackich: przegląd 24 izb z listy NRA, drugie i trzecie orzeczenie Poznania (SD 30/21, SD 20/22) z biblioteki plików; gdzie szukać orzeczeń WSD KIRP po zamknięciu portalu
 - 4.59 (2026-12-22): Nowy moduł dr-09/mod-PRD-rejestracja-pojazdow; check_nowelizacje.py: nowelizacje aktów bez t.j. i dalsze etapy wejścia w życie (T58); uzupełnione nagłówki i rejestr zmian (ELI 2026-12-22)
 - 4.58 (2026-12-22): migawka stanu prawnego przeliczona po scaleniu z main (2026-12-22)
 - 4.57 (2026-12-22): przegląd PrEn: 2026/1709 (data przeglądu)

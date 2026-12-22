@@ -2,7 +2,7 @@
 9fb9bfa7e3a0d9a8c2c11eebdad3fcaacd42b8da6ea835fd39c09c3d802281fa  ./MAPA-AKTOW.md
 620d3d416fc9c4969f9c293f61962eaad4e4236d399fd70239afb685527bf082  ./MAPA-POKRYCIA.md
 eac5e4f81d8a3c6282ed293c7dec591f0c0415e02c2739425f139bb644ff1846  ./PORTABILITY-MANIFEST.md
-6e6e13a29afcd1e496948f051746981567164eb0076743ae48c1e38eb36e697a  ./SKILL.md
+a017a91a461ed3cab2befac28d2186a11838d570ad83392e26fa097bfb0d1bf0  ./SKILL.md
 2de46f69d1f69ca54132a859e3bd59be3f6d12600e7f6eca0052d3347fcc0e86  ./WZORY-URZEDOWE.md
 56eed0622890a10e5faf863e13f3e2c692f13d83c5e8e0f49319936852b100c5  ./agents/openai.yaml
 9be88f8dd4c5e658961515c71389eafd45142ffa68bcae58e8dcff57d178ed91  ./assets/icon.svg
@@ -17,12 +17,12 @@ df1c4b67d5aedd17525658b7493c8af1b6e1affab9f47fbfe9c75a82feb404bb  ./modules/mod-
 27188f4581500869d164281de22ed2ce0f5c629a760bbb948ffd7b39b0431bbc  ./modules/mod-ustawa-lekarz-sadowy.md
 243f807277f0218df877a4a014dd9141dc96547255769dbf4e528ed0fc8cc000  ./modules/mod-ustawa-nieodplatna-pomoc-prawna.md
 ffb2d26d508268d82164c8ca24940a4be3a78b066adbdc3e87df032f6bfb17f7  ./modules/mod-ustawa-notariat.md
-a201bcc7bd217fbd73db03c923c2ea681782d2a8a7bf1f52090710f84a25c3f7  ./modules/mod-ustawa-odpowiedzialnosc-dyscyplinarna-zawodow.md
+a0d27a308e6f4a3a2095965e5f3d52dfe8d01d670c38cc24e0deca3e1beaea0c  ./modules/mod-ustawa-odpowiedzialnosc-dyscyplinarna-zawodow.md
 337ec7632cb6dd4c1f55702486438cabaaf676c94c5b6daaaa45ac7c513887c7  ./modules/mod-ustawa-radcowie-prawni.md
 36ae583e72af3848095cc5d95d93dfda6d14b178980090f22c31ca9cb42c2a36  ./modules/mod-ustawa-regulatorzy-UOKiK-URE-UKE-KNF.md
 701e83eab293d9f8d3e6d4090d91392ae53ab96e5ae3aba249b6eca803a6fdb5  ./modules/mod-ustawa-rzecznicy-patentowi-zawod.md
 0912edd182848912845097a0a26f0f9e8dc44b5c1edc1ddf40606bb1322dd019  ./modules/mod-ustawa-sedziowie-referendarze-kuratorzy.md
 9ac5d25b92f3b7ad5ebbade5a18075e4e8ec3c486dce892d4b0cb76ba2cb1877  ./modules/mod-wlasciwosc-miejscowa-sadow-powszechnych.md
-7ce0125a9f211c74de6aac2807348e0a9e9b0e1d6f9ad528d137cd93d27040cc  ./references/CHANGELOG.md
+4b440778c4dbf605180e57407a96fd194a0249e4e5305f20b33448b7f50cf20c  ./references/CHANGELOG.md
 6d577f0ec1363735343a495462aadeddd8891741a26ca60e27a18a499fc8e5f0  ./references/HISTORIA-ZMIAN-PLIKOW.md
 2dfc25de5c6de2e9a50c66b14af9f7aa0cdff66af29c507f0c7886ae9dfc3508  ./references/wlasciwosc-sadow-tj-2026-492.tsv

@@ -15,7 +15,7 @@ Skill nie ma sesji użytkownika: tylko `web_fetch`/`curl` (neutralny UA) i `web_
 | TK | `https://ipo.trybunal.gov.pl` | GET | Zasada 5B |
 | EUREKA (interpretacje podatkowe) | `https://eureka.mf.gov.pl/api/public/v1` | GET JSON | — |
 | WSD adwokatury | `https://wsd.adwokatura.pl/rejestry/showMain/orzecznictwo-19` | GET | — |
-| Sądy dyscyplinarne OIRP/ORA (I instancja) | tabela izb w DR-12 `mod-ustawa-odpowiedzialnosc-dyscyplinarna-zawodow` | GET PDF z listy izby | ORA Poznań: WordPress `wp-json/wp/v2/posts?search=orzeczenie` |
+| Sądy dyscyplinarne OIRP/ORA (I instancja) | tabela izb w DR-12 `mod-ustawa-odpowiedzialnosc-dyscyplinarna-zawodow` | GET PDF z listy izby | ORA Poznań: WordPress `wp-json/wp/v2/posts?search=orzeczenie` oraz pliki bez wpisu `wp-json/wp/v2/media?search=orzeczenie` (SD 30/21) i skan `wp-content/uploads/2022/10/skan0118.pdf` (SD 20/22); pozostałe izby adwokackie nie publikują — użyj WSD adwokatury |
 | Sejm — druki, procesy | `https://api.sejm.gov.pl/sejm/term10/prints`, `/processes` | GET JSON | ORKA2 chronione przed automatami — nie używaj |
 | RPO — wystąpienia generalne | `https://bip.brpo.gov.pl/sprawy-generalne/` | za Imperva → zwykle blokada | `web_search` po sygnaturze/temacie; trafienie potwierdź treścią dostępnego dokumentu albo `OUT_OF_SCOPE` |
 | Rzecznik Finansowy — stanowiska | `https://rf.gov.pl/publikacje/stanowiska-rzecznika-finansowego/` | za Imperva → zwykle blokada | jak RPO |
