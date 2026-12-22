@@ -742,7 +742,7 @@ ORKA-REG-01–07 + ORKA-META-01–02: metareguły wykładni — stosuj przy KAŻ
 | Ustawa o wsparciu przedsiębiorców sektorów energochłonnych z tytułu ponoszenia kosztów energii elektrycznej | Dz.U. 2026 poz. 1584 (akt pierwotny, w życie 1.01.2027; wsparcie po decyzji KE) ✅ [VER] ELI 2026-12-02 | dr-09-budownictwo-srodowisko-energia-transport/modules/mod-ustawa-wsparcie-energochlonnych-2027.md | ✅ OK |
 | Ustawa o działalności kosmicznej | Dz.U. 2026 poz. 465 (akt pierwotny, w życie 18.04.2026) ✅ [VER] ELI 2026-12-02 | dr-09-budownictwo-srodowisko-energia-transport/modules/mod-ustawa-dzialalnosc-kosmiczna.md | ✅ OK |
 | Ustawa o wielkoobszarowych terenach zdegradowanych | Dz.U. 2023 poz. 1719 (akt pierwotny, bez zmian) ✅ [VER] ELI 2026-12-02 | dr-09-budownictwo-srodowisko-energia-transport/modules/mod-ustawa-wielkoobszarowe-tereny-zdegradowane.md | ✅ OK |
-| **PRD art. 71–79, 140mb — rejestracja pojazdów** (przerejestrowanie, tablice, czasowa rejestracja, wyrejestrowanie, zawiadomienie o zbyciu, kara za brak rejestracji) | Dz.U. 2024 poz. 1251 t.j. ze zm. (2025/1734, 2026/1646); rozp. Dz.U. 2024 poz. 1709 ze zm. ✅ [VER] 2026-12-22 ELI | dr-09-budownictwo-srodowisko-energia-transport/modules/mod-PRD-rejestracja-pojazdow.md | ✅ OK |
+| **PRD art. 71–79, 80s–80zf, 140ma–140n — rejestracja pojazdów** (przerejestrowanie, tablice, czasowa rejestracja, wyrejestrowanie, zawiadomienie o zbyciu, kara za brak rejestracji, tablice profesjonalne i jazdy testowe) | Dz.U. 2024 poz. 1251 t.j. ze zm. (2025/1734, 2026/1646); rozp. Dz.U. 2024 poz. 1709 ze zm.; Dz.U. 2023 poz. 2616 t.j. ze zm. ✅ [VER] 2026-12-22 ELI | dr-09-budownictwo-srodowisko-energia-transport/modules/mod-PRD-rejestracja-pojazdow.md | ✅ OK |
 | Ustawa o systemach homologacji pojazdów oraz ich wyposażenia | Dz.U. 2023 poz. 919 (akt pierwotny, w życie 1.07.2023) ✅ [VER] ELI 2026-12-02 | dr-09-budownictwo-srodowisko-energia-transport/modules/mod-ustawy-homologacja-pojazdy-silniki.md | ✅ OK |
 | Ustawa o systemach homologacji typu UE i nadzoru rynku silników spalinowych do maszyn mobilnych nieporuszających się po drogach | Dz.U. 2020 poz. 1339 (akt pierwotny, bez zmian) ✅ [VER] ELI 2026-12-02 | dr-09-budownictwo-srodowisko-energia-transport/modules/mod-ustawy-homologacja-pojazdy-silniki.md | ✅ OK |
 | Przepisy wprowadzające ustawę - Kodeks morski | Dz.U. 2001 poz. 1546 (akt pierwotny; przepisy intertemporalne) ✅ [VER] ELI 2026-12-02 | dr-09-budownictwo-srodowisko-energia-transport/modules/mod-przepisy-wprowadzajace-DR09.md | ✅ OK |
@@ -1064,7 +1064,7 @@ audyt-systemu-v4/references/AUDIT-JOURNAL.md, AUDYT-2026-06-14f.*
 | dr-06-podatki-finanse-publiczne-aml | 2026-12-22 | 34 | 85 | 0 |
 | dr-07-zamowienia-publiczne-fundusze-ue | 2026-12-22 | 17 | 23 | 0 |
 | dr-08-samorzad-terytorialny-prawo-lokalne | 2026-12-22 | 30 | 30 | 0 |
-| dr-09-budownictwo-srodowisko-energia-transport | 2026-12-22 | 52 | 73 | 0 |
+| dr-09-budownictwo-srodowisko-energia-transport | 2026-12-22 | 53 | 74 | 0 |
 | dr-10-zdrowie-farmacja-zywnosc-rolnictwo | 2026-12-22 | 52 | 61 | 0 |
 | dr-11-cyfrowe-cyber-ai-dane-ip | 2026-12-22 | 24 | 30 | 0 |
 | dr-12-sadownictwo-prokuratura-zawody-prawnicze | 2026-12-22 | 22 | 56 | 0 |
