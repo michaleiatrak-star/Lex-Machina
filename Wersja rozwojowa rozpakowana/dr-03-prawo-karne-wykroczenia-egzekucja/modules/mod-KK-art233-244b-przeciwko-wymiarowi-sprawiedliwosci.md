@@ -1,4 +1,4 @@
-# Przestępstwa przeciwko wymiarowi sprawiedliwości — fałszywe zeznania, fałszywe oskarżenie, poplecznictwo/ukrywanie przestępcy (art. 233-244b KK) v1.0.0 (dodany 2026-07-16)
+# Przestępstwa przeciwko wymiarowi sprawiedliwości — fałszywe zeznania, fałszywe oskarżenie, poplecznictwo/ukrywanie przestępcy (art. 233-244b KK) v1.1.0 (dodany 2026-07-16, art. 233–240 poprawione wg t.j. w ELI 2026-12-22)
 
 **Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j., w mocy: 2026/1466 od 2026-11-21 — art. 42 § 1b, 1c, 2, art. 84 § 2).
 **Akt:** KPK — t.j. Dz.U. 2026 poz. 490 (zm. po t.j., w mocy: 2026/421 od 2026-04-14 — art. 213, 332, 336; 2026/760 od 2026-06-12 — art. 213, 332; 2026/638 od 2026-05-28 — art. 25; 2026/882 od 2026-07-16 — art. 607k, 607m, 607t, 607ya (dodany), 607zb; 2026/901 od 2026-07-21 — art. 87; 2026/1600 od 2026-12-18 — art. 81a, 119, 132, 148a, 191, 192a, 299a, 332, 333, 589y, 607c; przyszłe: 2026/1657 [OD 2027-03-01: 2026/1657] — art. 16, 244, 263, 300, 338, 339, 343, 353, 489, 505, 517c, 573, 607l; przyszłe ujęte w t.j.: 2026/187 [OD 2028-05-19: 2026/187] — art. 180 § 2).
@@ -19,17 +19,20 @@
 ```
 START: Kto składał oświadczenie i w jakiej roli procesowej?
 │
-├─ Świadek / biegły / tłumacz / oskarżyciel posiłkowy zeznający pod
-│  rygorem odpowiedzialności karnej (uprzedzony o art. 233 przed
-│  przesłuchaniem — WARUNEK FORMALNY, brak pouczenia = brak przestępstwa)
+├─ Świadek / oskarżyciel posiłkowy zeznający pod rygorem
+│  odpowiedzialności karnej (uprzedzony o niej ALBO odebrano od niego
+│  przyrzeczenie — WARUNEK z art. 233 §2; brak obu = brak przestępstwa)
 │  │
 │  ├─ Zeznał NIEPRAWDĘ lub ZATAIŁ PRAWDĘ → art. 233 §1 KK
-│  │  (6 m-cy – 8 lat, po nowelizacji 2022; sprawdź datę czynu)
+│  │  (6 m-cy – 8 lat; dla czynu z przeszłości brzmienie z daty czynu)
 │  │
-│  └─ To samo, ale dotyczy okoliczności MOGĄCYCH MIEĆ WPŁYW na
-│     rozstrzygnięcie w sprawie o odpowiedzialność karną, grożąc
-│     sprawcy karą pozbawienia wolności ≥8 lat → art. 233 §1a
-│     (zaostrzone zagrożenie)
+│  └─ To samo, ale Z OBAWY przed odpowiedzialnością karną grożącą jemu
+│     samemu lub najbliższym → art. 233 §1a (3 m-ce – 5 lat, typ
+│     ŁAGODNIEJSZY). Nie wiedział o prawie odmowy zeznania lub odpowiedzi
+│     na pytania → art. 233 §3: nie podlega karze (tylko przy §1a)
+│
+├─ Fałszywe OŚWIADCZENIE, gdy ustawa przewiduje odebranie go pod rygorem
+│  odpowiedzialności karnej → art. 233 §6 (odpowiednio §1–3 i §5)
 │
 ├─ Oskarżony/podejrzany kłamiący we własnej sprawie → ⛔ CO DO ZASADY
 │  BEZKARNE (prawo do obrony, nemo se ipsum accusare tenetur) —
@@ -37,14 +40,18 @@ START: Kto składał oświadczenie i w jakiej roli procesowej?
 │  przepisy (art. 234, patrz DRZEWO S.2), ale samo kłamstwo w obronie
 │  własnej nie jest art. 233
 │
-└─ Fałszywa opinia biegłego / fałszywy przekład tłumacza → art. 233 §4a KK
-   (odrębny typ, surowsze zagrożenie niż zwykły świadek)
+└─ Biegły / rzeczoznawca / tłumacz: fałszywa opinia, ekspertyza lub
+   tłumaczenie → art. 233 §4 KK (rok – 10 lat)
+   └─ NIEUMYŚLNIE, z narażeniem na istotną szkodę interesu publicznego
+      → art. 233 §4a KK (do 3 lat)
 ```
 
-⚠️ **Czynny żal (art. 233 §5 KK)** — niekaralność, jeśli sprawca
-sprostuje fałszywe zeznanie, zanim orzeczenie (nawet nieprawomocne)
-zostało wydane w oparciu o nie, oraz dobrowolnie i zgodnie z prawdą
-wyjaśni okoliczności sprawy.
+⚠️ **Sprostowanie i brak wpływu (art. 233 §5 KK)** — to NIE jest
+niekaralność: sąd MOŻE nadzwyczajnie złagodzić karę, a nawet odstąpić od
+jej wymierzenia, gdy (pkt 1) fałsz dotyczy okoliczności niemogących mieć
+wpływu na rozstrzygnięcie albo (pkt 2) sprawca dobrowolnie sprostuje fałsz,
+zanim zapadnie choćby nieprawomocne rozstrzygnięcie. Pkt 2 stosuje się
+odpowiednio do art. 234, 235 i 236 §1 (art. 237 KK).
 
 ---
 
@@ -53,10 +60,14 @@ wyjaśni okoliczności sprawy.
 ```
 START: Czy sprawca przed organem powołanym do ścigania/orzekania
 FAŁSZYWIE OSKARŻYŁ inną osobę o popełnienie przestępstwa, wykroczenia
-lub przewinienia dyscyplinarnego?
+(także skarbowych) lub przewinienia dyscyplinarnego?
 │
 ├─ TAK, wiedząc że osoba ta jest niewinna → art. 234 KK
-│  (do 2 lat pozbawienia wolności)
+│  (3 m-ce – 5 lat pozbawienia wolności)
+│
+├─ Nie wskazał osoby, ale zawiadomił organ ścigania o przestępstwie
+│  (także skarbowym), WIEDZĄC, że go nie popełniono → art. 238 KK
+│  (grzywna, ogr. wolności albo do 2 lat)
 │
 └─ Odmiana: SFAŁSZOWANIE/PODRZUCENIE DOWODU w celu skierowania
    przeciwko innej osobie ścigania → art. 235 KK (odrębny przepis,
@@ -91,18 +102,7 @@ sprawcy przestępstwa uniknąć odpowiedzialności?
    wymierzenia. Ustal relację sprawcy z ukrywanym i rodzaj pomocy.
 ```
 
-⚠️ **ODNOTOWANA ROZBIEŻNOŚĆ NUMERACJI PARAGRAFÓW (dodane 2026-07-21):**
-źródła zewnętrzne (arslege.pl) wskazują NA ODWRÓCONĄ kolejność względem
-powyższego drzewa — §2 jako BEZWZGLĘDNY brak podlegania karze za
-ukrywanie osoby najbliższej, §3 jako FAKULTATYWNE (sąd MOŻE, nie MUSI)
-nadzwyczajne złagodzenie/odstąpienie od kary dla osoby najbliższej LUB
-działającego z OBAWY przed odpowiedzialnością grożącą jemu/najbliższym
-— TA WERSJA różni się od numeracji w drzewie wyżej. NIE ROZSTRZYGNIĘTO
-tej rozbieżności arbitralnie — ZWERYFIKUJ DOKŁADNE, AKTUALNE brzmienie
-art. 239 §2-3 KK na ISAP PRZED cytowaniem konkretnego numeru paragrafu
-w piśmie procesowym — możliwe, że numeracja była PRZEDMIOTEM
-nowelizacji między momentem opracowania drzewa (2026-07-16) a
-weryfikacją źródeł zewnętrznych (2026-07-21).
+Numeracja §2 i §3 art. 239 zgodna z t.j. Dz.U. 2026 poz. 1342 (ELI, 2026-12-22).
 
 ## ⭐⭐⭐ WYMÓG UMYŚLNOŚCI — CO GDY UKRYWAJĄCY NIE WIE, KOGO UKRYWA (dodane 2026-07-21)
 
@@ -196,6 +196,7 @@ NIE forma współudziału w czynie bazowym.
 |---|---|---|
 | Fałszywe oskarżenie | art. 234 KK | 3 mies.–5 lat |
 | Tworzenie/podrzucanie fałszywych dowodów | art. 235 KK | 3 mies.–5 lat |
+| Zawiadomienie o niepopełnionym przestępstwie | art. 238 KK | grzywna, ogr. wolności albo do 2 lat |
 | Zatajenie dowodu niewinności | art. 236 §1 KK | grzywna, ogr. wolności albo do 2 lat |
 | Niekaralność zatajenia z obawy przed odpowiedzialnością własną lub najbliższych | art. 236 §2 KK | nie podlega karze |
 | Rozpowszechnianie wiadomości z rozprawy z wyłączeniem jawności / z postępowania w sprawach nieletnich | art. 241 §2/§3 KK | grzywna, ogr. wolności albo do 2 lat |
@@ -289,6 +290,8 @@ sankcje), sprawdź STATUS tych postulatów
   OBECNOŚCI funkcjonariuszy publicznych)
 □ NIE PODLEGA obowiązkowi ten, kto ZAPOBIEGŁ popełnieniu/przygotowaniu/
   usiłowaniu czynu (np. udaremnił planowany zamach)
+□ NIE PODLEGA KARZE POKRZYWDZONY czynem z katalogu, który nie
+  zawiadomił o tym czynie (art. 240 §2a)
 □ ⭐ NIE PODLEGA KARZE, kto ZANIECHAŁ zawiadomienia Z OBAWY przed
   odpowiedzialnością karną GROŻĄCĄ jemu SAMEMU lub jego NAJBLIŻSZYM
   (analogiczna logika do kontratypu z art. 239 dla poplecznictwa —

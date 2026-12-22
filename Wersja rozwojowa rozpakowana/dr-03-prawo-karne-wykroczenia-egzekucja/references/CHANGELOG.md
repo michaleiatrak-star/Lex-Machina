@@ -1,5 +1,6 @@
 # CHANGELOG — dr-03-prawo-karne-wykroczenia-egzekucja
 
+- 3.105 (2026-12-22): Moduł art. 233-244b KK: znamiona i zagrożenia art. 233 § 1a, 4, 4a, 5, art. 234, 238, 240 § 2a poprawione wg t.j. (ELI 2026-12-22)
 - 3.104 (2026-12-22): PRZEGLĄD ŚCIEŻEK: spójne kroki i checkpointy, zasada wtrąceń (CP-GATE §3D), naprawa odesłań
 - 3.103 (2026-12-22): Nowy moduł dr-09/mod-PRD-rejestracja-pojazdow; check_nowelizacje.py: nowelizacje aktów bez t.j. i dalsze etapy wejścia w życie (T58); uzupełnione nagłówki i rejestr zmian (ELI 2026-12-22)
 - 3.102 (2026-12-22): migawka stanu prawnego przeliczona po scaleniu z main (2026-12-22)
