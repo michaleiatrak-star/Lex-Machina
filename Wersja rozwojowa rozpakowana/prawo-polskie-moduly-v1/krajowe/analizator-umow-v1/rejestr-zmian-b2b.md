@@ -13,7 +13,7 @@
 - Odsetki ustawowe za opóźnienie w transakcjach handlowych – wysokość od 2027-01-01
 - Odsetki kodeksowe (KC) – wysokość od 2026-03-05
 - KSeF – obowiązkowe e-faktury (harmonogram 2026–2027)
-- PROJEKT: odroczenie kar KSeF do końca 2027 r. i przedłużenie odwrotnego obciążenia (gaz, energia, uprawnienia do emisji)
+- Kary KSeF odroczone do 2028-01-01; odwrotne obciążenie (gaz, energia, uprawnienia do emisji) do 2030-06-30 (Dz.U. 2026 poz. 1745)
 - Biała lista i split payment – od 2027 r. bez sankcji w kosztach PIT/CIT (pozostaje odpowiedzialność solidarna w VAT)
 - Status VAT kontrahenta w CEIDG
 - VAT – pakiet zmian od 2027 r. i ViDA (do analizy przy umowach cross-border)
@@ -133,7 +133,7 @@ Uwaga ogólna: model językowy nie zna zmian po swojej dacie granicznej. Przy ka
   - Od 2026-04-01 dla pozostałych.
   - Od 2027-01-01 dla podatników z miesięczną sprzedażą fakturowaną do 10 000 zł (art. 145m).
   - Faktury z kas rejestrujących poza KSeF do końca 2026 r. (art. 145n).
-  - Kary z art. 106ni od 2027-01-01.
+  - Kary z art. 106ni od 2028-01-01 (przesunięte z 2027-01-01 ustawą Dz.U. 2026 poz. 1745).
   - Numer KSeF w przelewie (art. 108g) i w komunikacie split payment (art. 108a ust. 3 pkt 3) dla płatności od 2027-01-01.
 - Przepisy: VAT art. 106ga, 106gba (faktura z załącznikiem), 106na ust. 3 (faktura jest otrzymana w dniu przydzielenia jej numeru w KSeF), 106ni (kary do 100% VAT lub 18,7% kwoty należności ogółem przy braku VAT), art. 108g, art. 145l–145n.
 - Skutek dla umów:
@@ -144,13 +144,12 @@ Uwaga ogólna: model językowy nie zna zmian po swojej dacie granicznej. Przy ka
 - Źródła eksperckie: https://ksef.podatki.gov.pl/informacje-ogolne-ksef-20/podstawy-prawne-oraz-kluczowe-terminy/ (MF), https://ksef.podatki.gov.pl/wyjasnienia/1-kwietnia-rusza-ii-etap-wdrozenia-krajowego-systemu-e-faktur/ (MF), druk 1407 https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=1407
 - Weryfikacja: ELI 2026-12-20 (t.j. DU/2026/1263, art. 145l–145n, 106na, 106ni, 108g)
 
-### PROJEKT: odroczenie kar KSeF do końca 2027 r. i przedłużenie odwrotnego obciążenia (gaz, energia, uprawnienia do emisji)
-- Akt: PROJEKT – ustawa o zmianie ustawy o podatku od towarów i usług (druk 3245, X kadencja). Status na 2026-12-20: uchwalona przez Sejm 2026-11-06; stanowisko Senatu 2026-11-26; przekazana Prezydentowi do podpisu 2026-11-27. Brak publikacji w Dz.U. (ELI).
-- W życie: planowane przed 2027-01-01; data zależy od podpisu i ogłoszenia.
-- Przepisy: VAT art. 106ni (kary stosowane od 2028-01-01 zamiast 2027-01-01) oraz przepisy o odwrotnym obciążeniu (przedłużenie o 3,5 roku).
-- Skutek dla umów: jeśli ustawa wejdzie w życie, w 2027 r. nie będzie sankcji finansowych za błędy w KSeF. Nie zmienia to obowiązku wystawiania faktur w KSeF ani skutków art. 106na ust. 3 dla terminów zapłaty. Przed powołaniem się na „abolicję” trzeba sprawdzić Dz.U.
-- Źródła eksperckie: https://www.ifirma.pl/blog/brak-kar-za-ksef-do-konca-2027-roku-co-abolicja-oznacza-w-praktyce/ (iFirma), https://www.podatki.biz/artykuly/kary-pieniezne-za-bledy-w-ksef-maja-zostac-odroczone-do-2028-roku_55_63807.htm (Podatki.biz), https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3245
-- Weryfikacja: PROJEKT (status procesu sprawdzony w API Sejmu 2026-12-20; brak w ELI)
+### Kary KSeF odroczone do 2028-01-01; odwrotne obciążenie (gaz, energia, uprawnienia do emisji) do 2030-06-30
+- Akt: Ustawa z dnia 6 listopada 2026 r. o zmianie ustawy o podatku od towarów i usług oraz ustawy o zmianie ustawy o podatku od towarów i usług oraz niektórych innych ustaw, Dz.U. 2026 poz. 1745 (ELI DU/2026/1745), ogł. 2026-12-18 (druk 3245).
+- W życie: 2026-12-31 (art. 3).
+- Przepisy: art. 2 pkt 2 — art. 106ni ust. 1–3 i 5–7 VAT (kary pieniężne) od 2028-01-01; art. 2 pkt 1 — z art. 106ni ust. 1 pkt 2 skreślono odesłanie do art. 106ne ust. 3; art. 1 pkt 3 — art. 145e ust. 1 VAT (odwrotne obciążenie) do 2030-06-30 zamiast 2026-12-31. Art. 106ni ust. 4 (bez postępowania w sprawie przestępstw i wykroczeń skarbowych) nie jest przesunięty.
+- Skutek dla umów: w 2027 r. nie ma kar pieniężnych z art. 106ni. Nie zmienia to obowiązku wystawiania faktur w KSeF ani skutków art. 106na ust. 3 dla terminów zapłaty. W umowach na gaz, energię i uprawnienia do emisji podatnikiem nadal może być nabywca (warunki: art. 145e).
+- Weryfikacja: ELI 2026-12-22 (tekst DU/2026/1745, t.j. DU/2026/1263 art. 106ni, 145e)
 
 ### Biała lista i split payment – od 2027 r. bez sankcji w kosztach PIT/CIT (pozostaje odpowiedzialność solidarna w VAT)
 - Akt: Ustawa z dnia 18 września 2026 r. o zmianie ustawy o podatku dochodowym od osób fizycznych, ustawy o podatku dochodowym od osób prawnych oraz niektórych innych ustaw, Dz.U. 2026 poz. 1371 (ELI DU/2026/1371), ogł. 2026-10-21
@@ -380,7 +379,7 @@ Uwaga ogólna: model językowy nie zna zmian po swojej dacie granicznej. Przy ka
 | Odpowiedzialność solidarna – rachunek spoza białej listy | >15 000 zł | art. 117ba § 1 Ordynacji | obowiązuje | ELI DU/1997/926 (t.j. Dz.U. 2026 poz. 622) |
 | KSeF – próg I etapu | sprzedaż za 2024 r. >200 mln zł → obowiązek od 2026-02-01 | art. 145l VAT | – | ksef.podatki.gov.pl |
 | KSeF – zwolnienie przejściowe małych | sprzedaż fakturowana ≤10 000 zł miesięcznie → obowiązek od 2027-01-01 | art. 145m VAT | 1.04–31.12.2026 | j.w. |
-| Kary KSeF | do 100% VAT z faktury; przy braku VAT do 18,7% kwoty należności ogółem | art. 106ni VAT | od 2027-01-01 (PROJEKT 3245: przesunięcie na 2028-01-01) | Dz.U. / ELI – sprawdź, czy druk 3245 został ogłoszony |
+| Kary KSeF | do 100% VAT z faktury; przy braku VAT do 18,7% kwoty należności ogółem | art. 106ni VAT | od 2028-01-01 (przesunięte z 2027-01-01) | ELI DU/2026/1745 (2026-12-22) |
 | WHT pay and refund | 2 mln zł rocznie na rzecz podmiotu powiązanego | art. 26 ust. 2e CIT | obowiązuje | ELI DU/1992/86 (t.j. Dz.U. 2026 poz. 554) |
 | Działalność nierejestrowana | 225% minimalnego wynagrodzenia na kwartał (2026: 10 813,50 zł przy 4 806 zł – NIEZWERYFIKOWANE) | art. 5 ust. 1 PP | od 2026-01-01 | rozporządzenie RM w sprawie minimalnego wynagrodzenia (Dz.U.) |
 | Fundacja rodzinna – stawka CIT od świadczeń / ukrytych zysków | 19% (wcześniej 15%) | art. 24q CIT, Dz.U. 2026 poz. 1586 | od 2027-01-01 | ELI DU/1992/86 |
@@ -392,5 +391,5 @@ Uwaga ogólna: model językowy nie zna zmian po swojej dacie granicznej. Przy ka
 - Łącznie bloków: 30
 - Zweryfikowane w ELI (metadane i przepisy): 21
 - Metadane zweryfikowane w ELI, treść przepisów NIEZWERYFIKOWANE: 5 bloków (status VAT w CEIDG 2025/1541; pakiet VAT 2026/1270 + 2026/1509 – jeden blok; CEIDG 2026/507; PIT/CIT 2026/1585; ulgi 2026/1541)
-- PROJEKTY i akty niewchodzące w życie: 4 (druk 3245, druk 3004, druk 3085, weto – druk 1440)
+- PROJEKTY i akty niewchodzące w życie: 3 (druk 3004, druk 3085, weto – druk 1440)
 - Pojedyncze wartości NIEZWERYFIKOWANE: minimalne wynagrodzenie 2026, stopa referencyjna NBP (wyliczona pośrednio), termin KRS 18.05.2027 dla rejestrów akcjonariuszy, URL-e źródeł UOKiK/MRiT w sekcji B

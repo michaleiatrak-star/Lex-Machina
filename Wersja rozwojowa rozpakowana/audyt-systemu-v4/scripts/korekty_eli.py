@@ -5,7 +5,8 @@ Rejestr (prawo-polskie-v2/krajowe/shared/KOREKTY-ELI.md): akt zmieniający, akt,
 przypisuje zmianę, akt zmieniany według tekstu w Dz.U., data wejścia w życie z tekstu i dowód (cytat).
 `apply()` stosuje go w check_nowelizacje.changes_after — wszędzie, gdzie liczy się nowelizacje po t.j.
 
-  --sprawdz   (offline, regresja T53) FAIL: zły identyfikator, data, pusty dowód, powtórzony akt zmieniający.
+  --sprawdz   (offline, regresja T53) FAIL: zły identyfikator, data, pusty dowód, powtórzony akt zmieniający;
+              katalog albo moduł z datą odrzuconą przez korektę daty.
               „W ELI” = „Poprawnie”: korekta samej daty zmiany (powiązanie dobre, data w /references błędna).
   --eli       (ELI) KOREKTA_ZBEDNA: ELI nie wiąże już zmiany z aktem „W ELI” (usunąć wiersz);
               PODEJRZANE_POWIAZANIE: rozporządzenie „zmieniające rozporządzenie w sprawie X” powiązane
@@ -73,6 +74,27 @@ def apply(changes: list, base: str, legal: str, eli_json, cache, korekty: list[d
     return sorted(out, key=lambda c: c[1])
 
 
+def bledne_daty(root: Path, rows: list[dict]) -> list[tuple]:
+    """Katalogi i nagłówki modułów z datą, którą korekta samej daty odrzuca („/references …: RRRR-MM-DD” w dowodzie)."""
+    # Ta sama data bywa dobra dla innego aktu zmienianego tą samą ustawą (2026/1733: UOO od 2027-01-02,
+    # PIT dopiero od 2027-06-19) — takiej pary po samym numerze nie da się rozstrzygnąć, więc się jej nie zgłasza.
+    dobre = {(r["zmieniajacy"].removeprefix("DU/"), r["data"]) for r in rows}
+    zle = set()
+    for r in rows:
+        m = re.search(r"/references[^;)]*?(\d{4}-\d{2}-\d{2})", r["dowod"])
+        if r["w_eli"] == r["poprawnie"] and m and m.group(1) != r["data"]:
+            zle.add((r["zmieniajacy"].removeprefix("DU/"), m.group(1)))
+    zle = sorted(zle - dobre)
+    out = []
+    for path in sorted(Path(root).rglob("*.md")) if zle else []:
+        if path.name != "KATALOG-TJ.md" and path.parent.name != "modules":
+            continue
+        text = path.read_text(encoding="utf-8")
+        out += [(path.relative_to(root), akt, data) for akt, data in zle
+                if f"{akt} od {data}" in text or f"{akt} [OD {data}" in text]
+    return out
+
+
 def sprawdz(root: Path) -> int:
     path = plik(root)
     if not path.is_file():
@@ -92,12 +114,15 @@ def sprawdz(root: Path) -> int:
                 bledy.append(f"zła data {r[k]!r}")
         if len(r["dowod"]) < 20:
             bledy.append("brak dowodu (cytat z tekstu aktu zmieniającego)")
-        if r["zmieniajacy"] in seen:
-            bledy.append("powtórzony akt zmieniający")
-        seen.add(r["zmieniajacy"])
+        if (r["zmieniajacy"], r["w_eli"]) in seen:
+            bledy.append("powtórzona para: akt zmieniający i akt „W ELI”")
+        seen.add((r["zmieniajacy"], r["w_eli"]))
         for b in bledy:
             fails += 1
             print(f"FAIL\t{r['zmieniajacy']}\t{b}")
+    for where, akt, data in bledne_daty(root, rows):
+        fails += 1
+        print(f"FAIL\t{akt}\t{where}: błędna data z ELI {data} mimo korekty w rejestrze")
     print(f"WYNIK T53: {'FAIL' if fails else 'PASS'} — korekty ELI {len(rows)}, błędy {fails}")
     return 1 if fails else 0
 

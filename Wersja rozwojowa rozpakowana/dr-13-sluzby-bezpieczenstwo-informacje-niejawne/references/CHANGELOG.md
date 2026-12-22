@@ -1,5 +1,6 @@
 # CHANGELOG — dr-13-sluzby-bezpieczenstwo-informacje-niejawne
 
+- 3.44 (2026-12-21): W-1 UOO wg t.j. 2026/1730 (ELI 2026-12-21): mod-ustawa-obrona-ojczyzny-mobilizacja — obwieszczenie z 4.12.2026 (było 11.06.2025), nowelizacje 2025/1014, 1080, 2026/26, 426, 635, 815, 1123 jako ujęte w t.j. (po t.j. tylko 2026/1733); kwalifikacja: odwołanie do wojewódzkiej komisji lekarskiej 14 dni (art. 64 ust. 2), WKL: odwołanie do WKL wyższego stopnia 14 dni (art. 84 ust. 8) zamiast CWKL; świadczenia: decyzja wójta, odwołanie do wojewody 7/14 dni (art. 620, 621, 630) zamiast „wójt/starosta/wojewoda”; WKU/WSzW wg art. 777 i 824; 3% PKB (art. 40) zamiast 5% jako progu ustawowego; ŻW i SKW-SWW: data przeglądu (art. 14 USKW zgodny z t.j. 2026/157)
 - 3.43 (2026-12-21): UOO t.j. 2026/1730: lista zmian po t.j. przeliczona z ELI (2026/1733 od 2027-01-02 i 2027-06-18; przyszłe ujęte w t.j.: 2026/26, 2026/1123); SKW-SWW art. 14: powołanie t.j. 2026/1730
 - 3.42 (2026-12-21): automatyczna aktualizacja numerów t.j. z ELI 2026-12-21: o obronie Ojczyzny 2025/825 → 2026/1730 (sam numer t.j.; treść przepisów nie porównywana)
 - 3.41 (2026-12-19): indeks WZORY-URZEDOWE.md: formularze urzędów (ZUS, KRUS, KAS, MS, biznes.gov.pl, e-Justice) jako spis kategorii z liczbą i odesłaniem do indeks-<URZĄD>.md w JUR:wzory-urzedowe

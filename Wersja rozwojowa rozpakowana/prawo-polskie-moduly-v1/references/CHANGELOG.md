@@ -1,6 +1,7 @@
 # CHANGELOG — prawo-polskie-moduly-v1
 
 ## 1.4 (2026-12-19)
+- 1.5 (2026-12-22): rejestr zmian B2B: kary KSeF od 2028-01-01 (Dz.U. 2026 poz. 1745, dotąd jako projekt — druk 3245)
 - mod-J22-kc-umowy-nazwane: odesłanie do części 01-05
 
 ## 1.3 (2026-12-19)

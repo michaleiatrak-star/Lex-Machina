@@ -72,7 +72,7 @@ L4 a praca zarobkowa (2026-04-13 / 2027-01-01); rynek pracy, cudzoziemcy (2025);
 przedsiębiorca na prawach konsumenta (2025-11-27); terminy zapłaty i odsetki (stan i stawki); KSeF (2026–2027); biała lista a koszt
 podatkowy (2027-01-01); e-Doręczenia; KSH — forma dokumentowa pełnomocnictw i zawiadomień (2026-12-03), rejestry akcjonariuszy
 (2027-02-18), prawo holdingowe; restrukturyzacja — wierzyciele zabezpieczeni, cram-down (2025-08-23); fundacja rodzinna (2027);
-strategia podatkowa uchylona (2025-08-07); deregulacja Prawa przedsiębiorców; projekty: kary KSeF 2028, KRS, upadłość konsumencka.
+strategia podatkowa uchylona (2025-08-07); deregulacja Prawa przedsiębiorców; kary KSeF od 2028-01-01 (2026/1745); projekty: KRS, upadłość konsumencka.
 
 **B2C, kredyt, najem, nieruchomości** → `JUR:umowy-zmiany-b2c-nieruchomosci`: Omnibus; oświadczenie przedsiębiorcy-konsumenta;
 greenwashing i trwałość (dyr. 2024/825, w życie 2027-09-27); prawo do naprawy, odpowiedzialność za produkt, usługi finansowe na

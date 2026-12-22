@@ -9,6 +9,8 @@ Odwołania z jawnym skrótem innego aktu (KC, KPC, TFUE…) są pomijane.
 `arti_206-para_2` = § 2) — bez spłaszczania indeksów górnych; PDF tylko, gdy aktu nie ma
 w HTML. Z HTML także `NIEISTNIEJACY` (artykuł, którego t.j. nie ma) i `NIEISTNIEJACA_JEDNOSTKA`
 (§/ust., którego artykuł nie ma).
+`UCHYLANY_OD RRRR-MM-DD` (informacja, bez wpływu na kod wyjścia): „(uchylony)” z odnośnikiem „wejdzie
+w życie z dniem …” po dziś — jednostka jeszcze obowiązuje; w module podaj „do RRRR-MM-DD”. Tylko z PDF.
 Kod wyjścia: 0 brak, 1 znaleziska, 2 błąd ELI.
 
 Użycie: check_uchylone.py --root "Wersja rozwojowa rozpakowana" [--skill dr-02-…] [pliki…]
@@ -16,6 +18,7 @@ Użycie: check_uchylone.py --root "Wersja rozwojowa rozpakowana" [--skill dr-02-
 from __future__ import annotations
 
 import argparse
+from datetime import date
 import html as htmllib
 import json
 import re
@@ -27,8 +30,37 @@ import urllib.request
 from pathlib import Path
 
 ART_RE = re.compile(r"^\s*Art\.\s*(\d+(?:_\d+)?[a-z]*)\.\s*(?:\d+\)\s*)?(.*)$")
-UNIT_RE = re.compile(r"^\s*(?:§\s*)?(\d+[a-z]*)\.\s*(?:\d+\)\s*)?\(uchylony\)")
-PKT_RE = re.compile(r"^\s*(\d+[a-z]*)\)\s+\(uchylony\)")
+UNIT_RE = re.compile(r"^\s*(?:§\s*)?(\d+[a-z]*)\.\s*(?:\d+\)\s*)?\(uchylony\)\s*(?:(\d+)\))?")
+PKT_RE = re.compile(r"^\s*(\d+[a-z]*)\)\s+\(uchylony\)\s*(?:(\d+)\))?")
+# Odnośnik do zmiany, która jeszcze nie weszła w życie: „6) Przez art. 12 pkt 3 lit. b ustawy …; wejdzie
+# w życie z dniem 1 stycznia 2027 r.” — „(uchylony)6)” jest wtedy brzmieniem przyszłym (zgł. 2026-12-21, pkt 3a).
+NOTE_START_RE = re.compile(r"^\s*(\d+)\)\s")
+NOTE_DATE_RE = re.compile(r"wejdzie\s+w\s+życie\s+z\s+dniem\s+(\d{1,2})\s+(\w+)\s+(\d{4})")
+MONTHS = {m: i for i, m in enumerate(("stycznia", "lutego", "marca", "kwietnia", "maja", "czerwca", "lipca", "sierpnia",
+                                       "września", "października", "listopada", "grudnia"), 1)}
+
+
+def future_notes(text: str, today: str) -> dict[str, str]:
+    """{numer odnośnika: RRRR-MM-DD} dla zmian wchodzących w życie po dniu `today`."""
+    notes: dict[str, str] = {}
+    lines = text.splitlines()
+    for i, line in enumerate(lines):
+        start = NOTE_START_RE.match(line)
+        if not start:
+            continue
+        # Odnośnik zawija się na kolejne wiersze: do następnego numeru, najwyżej dwa.
+        parts = [line]
+        for following in lines[i + 1:i + 3]:
+            if NOTE_START_RE.match(following):
+                break
+            parts.append(following)
+        m = NOTE_DATE_RE.search(" ".join(parts))
+        month = MONTHS.get(m.group(2)) if m else None
+        if month:
+            starts = f"{m.group(3)}-{month:02d}-{int(m.group(1)):02d}"
+            if starts > today:
+                notes.setdefault(start.group(1), starts)
+    return notes
 UST_START_RE = re.compile(r"^\s*(?:§\s*)?(\d+[a-z]*)\.\s")
 SUP = str.maketrans("⁰¹²³⁴⁵⁶⁷⁸⁹ᵃᵇᶜᵈᵉᶠᵍ", "0123456789abcdefg")  # 442¹ w ELI-PDF = „4421"
 REF_RE = re.compile(
@@ -132,7 +164,15 @@ def html_units(page: str) -> tuple[set[str], set[tuple], set[tuple]]:
 
 def repealed_units(text: str) -> set[tuple]:
     """{(art,), (art, ust), (art, ust, pkt), (art, None, pkt)} uchylone w t.j."""
-    units, art, ust = set(), None, None
+    return repealed_split(text)[0]
+
+
+def repealed_split(text: str, today: str | None = None) -> tuple[set[tuple], dict[tuple, str]]:
+    """(uchylone, {jednostka: data}) — druga część: „(uchylony)” jako brzmienie przyszłe (odnośnik z datą
+    wejścia w życie po `today`). Jednostka obowiązuje do tej daty; to nie jest powołanie uchylonej."""
+    today = today or date.today().isoformat()
+    notes = future_notes(text, today)
+    units, future, art, ust = set(), {}, None, None
     # Tekst jednolity zaczyna się od załącznika; obwieszczenie (pkt 1–2) pomijamy.
     start = text.find("Załącznik do obwieszczenia")
     for line in text[start if start >= 0 else 0:].splitlines():
@@ -141,7 +181,11 @@ def repealed_units(text: str) -> set[tuple]:
         if m:
             art, ust = m.group(1), None
             if m.group(2).startswith("(uchylony)") or m.group(2).startswith("(pominięty)"):
-                units.add((art,))
+                note = re.match(r"\(uchylony\)\s*(\d+)\)", m.group(2))
+                if note and note.group(1) in notes:
+                    future[(art,)] = notes[note.group(1)]
+                else:
+                    units.add((art,))
             else:
                 first = re.match(r"(?:§\s*)?(\d+[a-z]*)\.\s", m.group(2))
                 ust = first.group(1) if first else None
@@ -150,16 +194,23 @@ def repealed_units(text: str) -> set[tuple]:
             continue
         u = UNIT_RE.match(line)
         if u:
-            units.add((art, u.group(1)))
+            if u.group(2) in notes:
+                future[(art, u.group(1))] = notes[u.group(2)]
+            else:
+                units.add((art, u.group(1)))
             continue
         p = PKT_RE.match(line)
         if p:
-            units.add((art, ust, p.group(1)))
+            if p.group(2) in notes:
+                future[(art, ust, p.group(1))] = notes[p.group(2)]
+            else:
+                units.add((art, ust, p.group(1)))
             continue
         s = UST_START_RE.match(line)
         if s and not line.lstrip().startswith(("Art.", "Dziennik")):
             ust = s.group(1)
-    return units
+    # Ta sama jednostka w brzmieniu obowiązującym i przyszłym („2a.5) …” i „2a. (uchylony)6)”): obowiązuje.
+    return units - set(future), future
 
 
 PAIR_RE = re.compile(r"Dz\.\s*U\.?\s*(?:z\s*)?(\d{4})(?:\s*r\.)?\s*poz\.\s*(\d+)")
@@ -192,7 +243,7 @@ def main_act(lines: list[str]):
     return header_acts(lines)[0]
 
 
-def scan(path: Path, units_of, main=None, abbr=None, exists_of=None) -> list[tuple]:
+def scan(path: Path, units_of, main=None, abbr=None, exists_of=None, future_of=None) -> list[tuple]:
     """units_of(act) -> zbiór jednostek uchylonych; act wybierany per powołanie."""
     abbr = abbr or {}
     hits = []
@@ -201,7 +252,7 @@ def scan(path: Path, units_of, main=None, abbr=None, exists_of=None) -> list[tup
         nxt = all_lines[lineno][:40] if lineno < len(all_lines) else ""
         low = line.lower()
         if any(w in low for w in ("uchyl", "dawn", "poprzedn", "był ", "było ", "nie obowiązuje",
-                                  "nie powołuj", "historyczn")):
+                                  "nie powołuj", "historyczn", "nieaktualn")):
             continue
         pairs = set(PAIR_RE.findall(line)) | set(re.findall(r"\bDU/(\d{4})/(\d+)", line))
         line_act = next(iter(pairs)) if len(pairs) == 1 else None
@@ -261,9 +312,14 @@ def scan(path: Path, units_of, main=None, abbr=None, exists_of=None) -> list[tup
                 keys.append((art, ust))
             if pkt:
                 keys.append((art, ust, pkt))
+            future = future_of(act) if future_of else {}
             for key in keys:
                 if key in units:
                     hits.append((lineno, f"DU/{act[0]}/{act[1]} art. " + " ".join(k or "-" for k in key), line.strip()))
+                    break
+                if key in future and not re.search(r"\bdo\s+\d|\[OD\s|uchyl", line, re.I):
+                    hits.append((lineno, f"UCHYLANY_OD {future[key]} DU/{act[0]}/{act[1]} art. "
+                                 + " ".join(k or "-" for k in key), line.strip()))
                     break
     return hits
 
@@ -290,11 +346,20 @@ def main() -> int:
             html_cache[act] = html_units(page) if page and "arti_" in page else None
         return html_cache[act]
 
+    future_cache: dict = {}
+
     def units_of(act):
         if act not in cache:
             parsed = html_of(act)
-            cache[act] = parsed[2] if parsed else repealed_units(eli_text(*act, args.cache))
+            if parsed:
+                cache[act], future_cache[act] = parsed[2], {}
+            else:
+                cache[act], future_cache[act] = repealed_split(eli_text(*act, args.cache))
         return cache[act]
+
+    def future_of(act):
+        units_of(act)
+        return future_cache.get(act, {})
 
     def exists_of(act):
         parsed = html_of(act)
@@ -305,15 +370,19 @@ def main() -> int:
         if not main_ and not abbr:
             continue
         try:
-            hits = scan(path, units_of, main_, abbr, exists_of)
+            hits = scan(path, units_of, main_, abbr, exists_of, future_of)
         except Exception as exc:  # fail-closed: brak tekstu to nie „brak problemów"
             print(f"ELI_ERROR\t{path}\t{exc}")
             errors += 1
             continue
         for lineno, unit, line in hits:
-            found += 1
-            code = "UCHYLONY" if not unit.startswith("NIEISTNIEJ") else unit.split()[0]
-            unit = unit if code == "UCHYLONY" else unit.split(" ", 1)[1]
+            # Uchylenie z datą przyszłą: informacja (moduł ma podać „do RRRR-MM-DD”), nie błąd.
+            if unit.startswith("UCHYLANY_OD"):
+                code, unit = "UCHYLANY_OD", unit.split(" ", 1)[1]
+            else:
+                found += 1
+                code = "UCHYLONY" if not unit.startswith("NIEISTNIEJ") else unit.split()[0]
+                unit = unit if code == "UCHYLONY" else unit.split(" ", 1)[1]
             print(f"{code}\t{path.relative_to(args.root) if args.root in path.parents else path}:{lineno}"
                   f"\t{unit}\t{line[:160]}")
     print(f"PLIKI={len(files)} ZNALEZISKA={found} BLEDY_ELI={errors}")

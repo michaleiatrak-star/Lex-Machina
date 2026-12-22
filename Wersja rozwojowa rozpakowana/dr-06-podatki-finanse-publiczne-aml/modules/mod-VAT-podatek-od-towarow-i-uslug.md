@@ -1,6 +1,6 @@
-**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1556 od 2026-12-10 — art. 43; 2026/1509 [OD 2027-01-01: 2026/1509] — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o (dodany); 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109; przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 96 ust. 3e (dodany), art. 96 ust. 3f (dodany), art. 96 ust. 8a część wspólna).
+**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1745 [OD 2026-12-31: 2026/1745] — art. 106nd ust. 2 pkt 8, art. 106nh ust. 4, art. 145e ust. 1; 2026/1556 od 2026-12-10 — art. 43; 2026/1509 [OD 2027-01-01: 2026/1509] — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o (dodany); 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109; przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 96 ust. 3e (dodany), art. 96 ust. 3f (dodany), art. 96 ust. 8a część wspólna).
 **Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 od 2026-11-18 — art. 2, 33, 33a, 33b, 41 (art. 34, 52, 138i od 2026-11-04, art. 7 noweli); 2026/1556 od 2026-12-10 — art. 43; 2026/1270 od 2026-12-01 — art. 41 ust. 14i; 2026/1270 [OD 2027-01-01: 2026/1270] — art. 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41 ust. 1, 43, 45, 83, 88, 89a, 96, 96b, 99, 103, 105a, 106b, 108c, 109, 111, 112c, 113, 113a, 117, 120, 128 ust. 3, 130 ust. 1, 138k–138za (dodane, rozdział 11 w dziale XII), 145a ust. 10a, 11, 145e, załącznik nr 3, 15, 16–17 (dodane); 2026/1270 [OD 2027-07-01: 2026/1270] — art. 145a ust. 5; 2026/1270 [OD 2028-01-01: 2026/1270] — art. 111b; 2026/1270 [OD 2028-07-01: 2026/1270] — art. 2, 128 ust. 3a, 130 ust. 5; 2026/1509 [OD 2027-01-01: 2026/1509] — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o (dodany); 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14; W-2/W-4–W-6: nowelizacje po t.j. i ich przepisy przejściowe — 2026-12-16).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Zmiany po t.j. sprawdzone do 2026-12-22. Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14; W-2/W-4–W-6: nowelizacje po t.j. i ich przepisy przejściowe — 2026-12-16).
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 > ⚡ **ZMIANA STRUKTURALNA 2026-08-20 (F-78, priorytet 3):** ten plik był
@@ -233,10 +233,17 @@ potwierdzenie].
   VAT = brutto) WARTO sprawdzić PRZED wysyłką dokumentu do systemu,
   NIE dopiero po
 
-STAN ZAWIESZENIA KAR: kary za błędy/brak faktury w KSeF SĄ
-  ZAWIESZONE do **31 GRUDNIA 2026 R.** — TO NIE OZNACZA braku
-  konsekwencji w OGÓLE, TYLKO odroczenie sankcji PIENIĘŻNYCH na
-  okres wdrożeniowy
+KARY PIENIĘŻNE za naruszenia KSeF — dopiero od 1 STYCZNIA 2028 R.
+  (art. 106ni ust. 1–3 i 5–7 VAT; przesunięte z 1.01.2027 przez art. 2
+  pkt 2 ustawy Dz.U. 2026 poz. 1745, w życie 31.12.2026 — ✅ VER ELI
+  2026-12-22). Wysokość: do 100% VAT z faktury, przy braku VAT do 18,7%
+  kwoty należności ogółem (ust. 1). Odroczenie NIE znosi obowiązku
+  wystawiania faktur w KSeF; art. 106ni ust. 4 wyłącza postępowanie
+  karne skarbowe za niedopełnienie obowiązków tam wymienionych
+
+ODWROTNE OBCIĄŻENIE (gaz, energia elektryczna, uprawnienia do emisji) —
+  art. 145e ust. 1 VAT stosuje się do 30.06.2030 (przedłużone z
+  31.12.2026, ustawa Dz.U. 2026 poz. 1745)
 
 ⭐ WYMÓG SCHEMATU: od 1.02.2026 r. WSZYSTKIE faktury w KSeF, W TYM
   KOREKTY do STARSZYCH dokumentów (wystawionych w schemacie FA(1)
