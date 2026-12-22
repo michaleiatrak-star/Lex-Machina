@@ -13,7 +13,7 @@ source_policy: "RZĄD 1 only"
 **Akt:** USZAI (ustawa o samorządach zawodowych architektów oraz inżynierów budownictwa) — t.j. Dz.U. 2025 poz. 1783 (zm. po t.j.: 2026/1161 od 2026-10-02 — art. 13a (dodany), 19, 42, 43, 55).
 **Akt:** UDost (ustawa o zapewnianiu dostępności osobom ze szczególnymi potrzebami) — t.j. Dz.U. 2024 poz. 1411.
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (przegląd reform 2023–2026: treść i nowelizacje; wcześniej 2026-11-14; W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 ## 1. Źródło
 

@@ -1,5 +1,6 @@
 # CHANGELOG — dr-10-zdrowie-farmacja-zywnosc-rolnictwo
 
+- 3.85 (2026-12-22): Przegląd ustaw i modułów (ELI 2026-12-22, poz. 1–1756): nowelizacje 2026/1752 i 2026/1754, przepisy 2026/1621, 2026/1605 i 2026/1632 już w mocy, daty stanu prawnego modułów zgodne z datą sprawdzenia
 - 3.84 (2026-12-22): Nowy moduł dr-09/mod-PRD-rejestracja-pojazdow; check_nowelizacje.py: nowelizacje aktów bez t.j. i dalsze etapy wejścia w życie (T58); uzupełnione nagłówki i rejestr zmian (ELI 2026-12-22)
 - 3.83 (2026-12-22): migawka stanu prawnego przeliczona po scaleniu z main (2026-12-22)
 - 3.82 (2026-12-22): Karta Rodziny Mundurowej 2026/1733 (USOZ, PrOśw, PSWN), PSWN art. 77a (2026/1742 [OD 2027-01-18])

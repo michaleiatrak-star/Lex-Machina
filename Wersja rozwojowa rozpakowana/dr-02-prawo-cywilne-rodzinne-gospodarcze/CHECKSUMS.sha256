@@ -2,7 +2,7 @@
 a31836948c6c3bbd86415d718a9452092c41a0abc2d6f4b46cd09b242b4f4697  ./MAPA-AKTOW.md
 c5d5adcfa2677b8007688d350b1e1c42e9de599ddbfaa6270b63a74f55509891  ./MAPA-POKRYCIA.md
 cd7bd68c282c1dd8fc5b99072282ebc1b74eddbaf3985b53ebb69ec554af1413  ./PORTABILITY-MANIFEST.md
-1e1963bbacb70c0487cc8f83112baebda24e3bd7908a0c33bc59535b7daafa61  ./SKILL.md
+382e8ba60d94ef7f5433416d3a7c24cd0d4476f12261d94fb78fc444131c70ee  ./SKILL.md
 0baa594d1d7b9e3a7ebfd6215e04a074f84a227c71d02a1abe051e5e107a8341  ./WZORY-URZEDOWE.md
 069bc49db133821e80d2750404468587e1e29b9982151c0e333c89f68c55a153  ./agents/openai.yaml
 d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6  ./assets/icon.svg
@@ -29,8 +29,8 @@ d9db41aa5b08365b4c1eab44429328c6f42efc0ec41b2c38d764ae619629da15  ./modules/kro-
 2ac8d8e70eeebee3b26fb001f295a3711e6b5e4ae75f5f0b2fa904dffc61507a  ./modules/kro-rodzinne/czesc-08-referencje-strategia.md
 2b4915af7d0d8083c2d6beb83242e57b352f6c8cab6f5637275174a75d6ffcf2  ./modules/mod-KC-current-state-COV.md
 dcdf045c326ac4b607851ee053906a7013cd3fc1cc5b6107a007dfed3fead8d9  ./modules/mod-KC-cywilne-zobowiazania-odpowiedzialnosc.md
-8e814c596a3194a68855cc49f228d29c49705b00aa64672b23066e9b7e50008f  ./modules/mod-KC-konsumenckie.md
-55f478b8a94f1b21f9b53db36635286f76665655f82204b4c3d213fec82597bf  ./modules/mod-KC-kredyty-frankowe.md
+9d414f2f72890e9b3cd62954864bf7b99b1ba33e9699813d5bd60db332a91f70  ./modules/mod-KC-konsumenckie.md
+eff9bddcce859046586823496c44d4c16535ae3ca88d9d1d634375f7d446607e  ./modules/mod-KC-kredyty-frankowe.md
 93ad4280545991f9d4680af703a0ac6620c8b54897b9baf8a89d881c5424e6da  ./modules/mod-KC-spadki-dlugi-umowy-transgraniczne.md
 bf4e05234cea23dfd869b30b97a5367dec4b7b18d0f8548cb65cc60adcba91c8  ./modules/mod-KC-spadki-zachowek-dzial-rozrzadzenia.md
 1ca5bb94fe99d38ee1b264eb365e034219249ec277c6fb35159c1e75b22d00f2  ./modules/mod-KC-spadki.md
@@ -82,7 +82,7 @@ ee30f557c06864ed89bf2bd605e8255f313b581af435deb596813b4e0c41e30f  ./modules/mod-
 22e429dd306486bb7742e8346dcba6c66e856197175e4d604bbb421ed9d4b521  ./modules/mod-PrUpad-zrodla-i-wersje.md
 ba0b05240a3eba1ecc90a46631ff452e7f4f4b8bd14bdee55bf215b02c3a14a5  ./modules/mod-Prawo-przedsiebiorcow-current-state-COV.md
 1fe6bbe81688431e284a823d7907eac2793c21122bc05ff7ad42ab36cc313af2  ./modules/mod-kaucja-najem-lokalu.md
-1e325a069338be087fd243271b76cce48e57d725697b757c1634988ab7d84838  ./modules/mod-liczba-pelnomocnikow-strona-samodzielna.md
+049de2d925f89c9f840a82292bc04da6022112c46675d61e3308967a95c0b21a  ./modules/mod-liczba-pelnomocnikow-strona-samodzielna.md
 cb4847c1bcec1a0a2e7b693e10fe3834a8486a83bb417eaaf4a77ea754067424  ./modules/mod-parabanki-chwilowki-lombardy-lichwa.md
 fa8f6ecc7b44f91fdf977fbd45e9cdd68e21b89a0746946ba39676e068f91be5  ./modules/mod-piecza-zastepcza-rodzina-zastepcza.md
 6e59df585aed6b71a314fc8891905af8ec20ef3ba34475ca081c5d3476482fa8  ./modules/mod-pies-droga-rowerowa-odpowiedzialnosc.md
@@ -91,8 +91,8 @@ fa8f6ecc7b44f91fdf977fbd45e9cdd68e21b89a0746946ba39676e068f91be5  ./modules/mod-
 f71bf435c90fd2dc09717d1348ab39eaa79a15e9bb8cf8ec4cab70becdaac5e2  ./modules/mod-prawo-wekslowe-czekowe.md
 fec85aee3e6068576825380c554409ff86be426c8406156a056036a00e401197  ./modules/mod-przepisy-wprowadzajace-DR02.md
 2648cdb7c37b6fe81090c7cc269ba7a12148ca12962235cb3dc30559199859dd  ./modules/mod-reklama-wobec-nieletnich.md
-5d2e32ed5d409a1a6b9ff0fc4adfd8d9119b97b19937b2db957c4a65baa95153  ./modules/mod-rzeczy-znalezione-zasiedzenie.md
-50ce2ed04795c89d376d4755ff68abcb7f768ea3ba4e18c8806b337ee3545161  ./modules/mod-sklad-sadu-liczba-sedziow.md
+2acb9dc9213230cc1bfce21117f0e251a0559f43b771e02b2eb5fa6b92343154  ./modules/mod-rzeczy-znalezione-zasiedzenie.md
+a042c8045383a04e89f0327cb1630d3173a4c06108b2e81a7188077da87c4b4b  ./modules/mod-sklad-sadu-liczba-sedziow.md
 d3dddd662b774daf58c4d85bab40e5f0a83b2a019a8cca760a93fc2544d29f58  ./modules/mod-transakcje-handlowe-opoznienia.md
 2a4f4276e96dc724d9b116174f6fc578464ec9c9639a0973318885c8d88dc1c0  ./modules/mod-ubezwlasnowolnienie-opieka-kuratela.md
 677b1b69b825ab46e62b0782af3b021bcf1f46244ce151a9da01fc163ce9c427  ./modules/mod-ustawa-KRS-rejestr-sadowy.md
@@ -124,7 +124,7 @@ bb30c8bebb82e54e73ded34b9cfc455f71fe60c854ae62b50b2336caa9731004  ./modules/mod-
 c88f4aa3f84f25eaf7d5648622abbc39a42e8a10fc649673794c08bdf97ec12b  ./modules/mod-ustawa-zastaw-rejestrowy.md
 2e50267a00861b2866c6cc4e9410ef82ee7702d585fea394174252373f16bd09  ./modules/mod-ustawa-zwrot-korzysci-Skarb-Panstwa-1990.md
 0eb045f09fca68c10500154d4aa69ecafca3d6f3adb65181a50e4af76424542b  ./modules/mod-wekslowe-kontrola-przedsiebiorcy-koncesje.md
-60f7b1daf386fa07600280f961b400f29f2fa8dd41c7d704709407841420ccca  ./references/CHANGELOG.md
+0ff38e5a04db3878a6d9bf15a50b7a4f0d38fa398478c4074fd5adff69ca38db  ./references/CHANGELOG.md
 4d51963f97e602ce7096f71b128555e98a58e34f91ce0b97b0f8cc4f04c31824  ./references/HISTORIA-ZMIAN-PLIKOW.md
 75f689351857edca8c4ab78f188cc885b289b14e26f549431869548fcbd21c46  ./references/REJESTR-ZRODEL.json
 df54acfa82cfd439fe06603cd0c54dba3494c9337c0a016f9f3d961dde35cd59  ./references/insolvency/coverage-summary.json

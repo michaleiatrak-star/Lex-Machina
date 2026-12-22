@@ -3,9 +3,10 @@
 **Akt:** UNZA (ustawa o narodowym zasobie archiwalnym i archiwach) — t.j. Dz.U. 2026 poz. 1519; sprawdzone z t.j. w ELI 2026-12-18.
 **Akt:** UDIP — t.j. Dz.U. 2022 poz. 902 (zm. po t.j.: 2025/1844 od 2026-07-01 — art. 10); sprawdzone z t.j. w ELI 2026-12-18.
 
-**Stan prawny na dzień:** 2026-05-28 (stan metodyczny modułu; zmiany późniejsze sprawdź w ELI).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory odczytane z t.j. w ELI 2026-12-22 (UNZA art. 3, 5, 6, 16a–16d, 51a, 51p, 51u, 52–54; UDIP art. 10, 13–17, 21).
+**Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
-Status: moduł prawa polskiego klasy wzorcowej. Stan metodyczny: 2026-05-28. Źródła prawa muszą być każdorazowo weryfikowane w ELI (RZĄD 1) / Dzienniku Ustaw; LEX/Legalis dopuszczalne pomocniczo przy braku praktycznego dostępu do aktu albo dla komentarza.
+Status: moduł prawa polskiego klasy wzorcowej. Część metodyczna (sekcje 2–12): 2026-05-28. Źródła prawa muszą być każdorazowo weryfikowane w ELI (RZĄD 1) / Dzienniku Ustaw; LEX/Legalis dopuszczalne pomocniczo przy braku praktycznego dostępu do aktu albo dla komentarza.
 
 ## 1. Akty i źródła do weryfikacji
 - Ustawa o narodowym zasobie archiwalnym i archiwach
@@ -21,6 +22,30 @@ Nie cytuj literalnego brzmienia przepisu bez aktualnego sprawdzenia źródła. P
 - wersję na dzień sporządzania pisma,
 - przepisy przejściowe,
 - właściwy organ i tryb zaskarżenia.
+
+## 1a. Kwalifikatory (ELI 2026-12-22)
+
+| Przepis UNZA | Kwalifikator |
+|---|---|
+| art. 3 | materiały archiwalne przechowuje się wieczyście |
+| art. 5 ust. 1 pkt 1 | przekazanie do archiwum państwowego po **25 latach** od wytworzenia |
+| art. 5 ust. 1 pkt 2 | brakowanie dokumentacji niearchiwalnej: upływ okresu z wykazu akt, utrata znaczenia (w tym wartości dowodowej), zgoda dyrektora archiwum, chyba że nie jest wymagana |
+| art. 6 | obowiązek ewidencji, przechowywania i ochrony dokumentacji; instrukcja kancelaryjna i jednolity rzeczowy wykaz akt |
+| art. 16a ust. 1, 16c ust. 1 | prawo dostępu każdego; udostępnianie bezpłatne |
+| art. 16b ust. 1 | ograniczenia dostępu: tajemnice, dobra osobiste, dane osobowe, stan zachowania |
+| art. 16b ust. 2 | okresy karencji: urodzenia 100 lat; małżeństwa i zgony 80; dokumentacja medyczna 100 od ostatniego wpisu; akty notarialne i księgi wieczyste 70; akta sądowe i dochodzeniowe 70 od uprawomocnienia lub zakończenia; ewidencja ludności 30; dokumentacja osobowa i płacowa 50 od ustania stosunku pracy; wyjątki — ust. 3 |
+| art. 16d ust. 2–2a | zgłoszenie pisemne (papierowe lub elektroniczne) i jego dane |
+| art. 51a, 51p, 51u | przechowawcy akt osobowych i płacowych (działalność regulowana); los akt przy likwidacji lub upadłości przechowawcy i pracodawcy |
+| art. 52–54 | przepisy karne: uszkodzenie lub zniszczenie materiałów archiwalnych, nielegalny wywóz, zbycie na wywóz |
+
+| Przepis UDIP | Kwalifikator |
+|---|---|
+| art. 13 | wniosek: bez zbędnej zwłoki, najpóźniej **14 dni**; przedłużenie z powiadomieniem do 2 miesięcy od złożenia wniosku |
+| art. 14–15 | forma zgodna z wnioskiem; opłata tylko za dodatkowe koszty, powiadomienie w 14 dni |
+| art. 16–17 | odmowa w drodze decyzji, odwołanie rozpoznawane w 14 dni; podmiot niebędący organem władzy: wniosek o ponowne rozpatrzenie |
+| art. 21 | skarga: PPSA, akta w 15 dni, rozpoznanie w 30 dni |
+
+Pełny moduł dostępu do informacji: DR-05 `mod-UDIP-dostep-informacji-publicznej.md`. Odtworzenie akt sądowych: `mod-KPC-odtworzenie-akt-zaginionych-zniszczonych.md`.
 
 ## 2. Zakres spraw
 - retencja akt

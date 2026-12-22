@@ -6,7 +6,7 @@
 **Akt:** UOZw (ustawa o ochronie zwierząt) — t.j. Dz.U. 2026 poz. 1485 (przyszłe ujęte w t.j.: 2026/1005 [OD 2027-07-28: 2026/1005] — art. 4 pkt 26 (dodany), art. 9 ust. 2, art. 9 ust. 3–9 (dodane); 2026/755 [OD 2028-06-11: 2026/755] — art. 9a ust. 1 (oznaczenie dotychczasowej treści), art. 9a ust. 2 (dodany), art. 11 ust. 5 (dodany), art. 11a ust. 3, art. 11b ust. 3 pkt 1 (uchylony), art. 11b ust. 4 pkt 3 (uchylony)).
 **Akt:** KC (Kodeks cywilny) — t.j. Dz.U. 2026 poz. 795 (przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 860 § 3 (dodany), art. 860 § 4 (dodany)).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-18 (nowelizacje po t.j. i zmienione przez nie jednostki — W-2/W-4/W-5/W-6; W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14).
-**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Stan prawny na dzień:** 2026-12-18 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 > WYDZIELONY 2026-08-12 z mod-ustawa-bezpieczenstwo-zywnosci.md, w ramach
 > realizacji NOTA-4 (audyt-systemu-v4/references/CHECKLIST-DEDUP.md — moduł >400

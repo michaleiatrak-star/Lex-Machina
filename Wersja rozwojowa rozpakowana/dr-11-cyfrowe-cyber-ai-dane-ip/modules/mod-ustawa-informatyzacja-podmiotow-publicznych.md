@@ -4,7 +4,7 @@
 **Akt:** UInf (ustawa o informatyzacji działalności podmiotów realizujących zadania publiczne) — t.j. Dz.U. 2026 poz. 1241 (przyszłe ujęte w t.j.: 2020/2320 [OD 2029-10-01: 2020/2320] — art. 3 pkt 17 (uchylony), art. 3 pkt 20 (uchylony), art. 16 ust. 1a i 1b (uchylone), art. 16 ust. 3 pkt 1–3 (uchylone), art. 19a ust. 1a (uchylony)).
 **Akt:** UDC (ustawa o dostępności cyfrowej stron internetowych i aplikacji mobilnych podmiotów publicznych) — t.j. Dz.U. 2023 poz. 1440.
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-18 (nowelizacje po t.j.; W-1: 2026-11-14; W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Stan prawny na dzień:** 2026-12-18 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 ## Akt prawny / źródło
 - Ustawa o informatyzacji działalności podmiotów realizujących zadania publiczne — **t.j. Dz.U. 2026 poz. 1241** (obwieszczenie Marszałka Sejmu z 1.09.2026; poprzedni t.j. 2025/1703). ✅ ELI 2026-12-03 (zgł. #168: wcześniej opis t.j. 2025/1703 przy numerze 2026/1241).
