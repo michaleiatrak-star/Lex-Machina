@@ -1,5 +1,5 @@
 756ed5637a935dba85795a39c4d64fb57634c3636ae0c96a8a4386991d9904d6  ./PORTABILITY-MANIFEST.md
-35bcd82bd48b19b68d25d9e7720a5420ae79644bcf3e5a301b086913ec9d4b06  ./SKILL.md
+00fc2e996fd70d54c58b1b7624fb8f9faa4cee9014a41524dc80137c0cb1b184  ./SKILL.md
 c73017a349237cb8f10084fecb4ee8f0de64f2cdc336ddec94c7d29b90409f92  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
 9b201bdee10ad476a9f11e86b9eec2b6c074e8dc7bc0f7dad6fedc976a3d61e8  ./krajowe/analiza-sadowa-v6/PRAWO-PL.md
@@ -16,11 +16,11 @@ d7147c91e7aa00a0dcdb3e193e46ed7c33e7de8ef3e82aa8d1b074383195ce26  ./krajowe/anal
 2b462d35182db25498bf8f9dfdc8adbe040a894d92699e6a8c2eb2c7ff97d2aa  ./krajowe/analizator-umow-v1/mod-J1-najem-przepisy.md
 96c31f03849a2ae5315e460f783e7a9f1adb6d8cb8c9616b992022f255558f6d  ./krajowe/analizator-umow-v1/mod-J22-kc-umowy-nazwane.md
 be140b8e0c5cb5ab3988999c7393615044db8dcc062493f9733abb7200cd208c  ./krajowe/analizator-umow-v1/mod-J9-ip-prawa-autorskie-przepisy.md
-5ab222b977a8c928850ac4e86167b275ce14569be43fc65b9ddc0f8e3d56390c  ./krajowe/analizator-umow-v1/mod-aktualnosc-rejestr.md
+e182ebc2345045ee897e9a855f66ccf206f37d6e1e4a884fd2aef62f80f9b9d0  ./krajowe/analizator-umow-v1/mod-aktualnosc-rejestr.md
 668fb4e39cb4f3c6eb878991b99b544bb67f4fa6c5f45e8b8ffea60865a006fc  ./krajowe/analizator-umow-v1/mod-shared-ius-cogens-katalog.md
 39c2d19103887cae1d5637b312583f39c9d547772052efd5d4dbbadb8242d262  ./krajowe/analizator-umow-v1/mod-shared-regulatory-horizon-status.md
 820f838e34e994072e6839eccae4c60945d98d34121b167cf5fe7bbc86ffa209  ./krajowe/analizator-umow-v1/poufnosc-nda-podstawy.md
-62cc86997beef4e7067872e0ad1d78f3e908e3c794290dd42581926cc0b80535  ./krajowe/analizator-umow-v1/rejestr-zmian-b2b.md
+085cb22e378eede9ba19154f6bf6cbad060e645be37b7f60992a36592342b08a  ./krajowe/analizator-umow-v1/rejestr-zmian-b2b.md
 b41f5e42d0fbd0a7d8cab668dbed3a22d9cb60f5d7286ea04d12545c8e16efe9  ./krajowe/analizator-umow-v1/rejestr-zmian-b2c-nieruchomosci.md
 07c2567f5f56d8de4e2f7215365f34dfe5c52b639ed92645c7be4845fa522ac3  ./krajowe/analizator-umow-v1/rejestr-zmian-it-ip.md
 e4615f4475a086fd6bad2935c03bd566a0b5dd7679a912091e7d81616415708b  ./krajowe/analizator-umow-v1/rejestr-zmian-praca.md
@@ -60,4 +60,4 @@ a9daa1348db5bb1157dc84a8f141345736b48809b464b43ac125d8af14392019  ./krajowe/wzor
 4d6b65fcaf4bd7657fdefd486bc0b6b734bdd908b9ff482da952ead9ac07fac4  ./krajowe/wzory-urzedowe/rejestr/KRUS.json
 cc05ec14da3e64ca3ec51349b068131edcf713c6ca1b29d3fce2037a3ca4db3d  ./krajowe/wzory-urzedowe/rejestr/MS.json
 754bd8c5b1d0995b05e2d825c1d869da4928ff1de41ac645d96e5ec36e24f6f6  ./krajowe/wzory-urzedowe/rejestr/ZUS.json
-6dbeaed5917256a4297c15449aa13f80b7b1f0191518779ae8a10507c0ef663a  ./references/CHANGELOG.md
+0cd5b97c50377ce3cf162cdae28e68b586fe11e48987dffc4c9818afc038c921  ./references/CHANGELOG.md

@@ -73,6 +73,27 @@ def apply(changes: list, base: str, legal: str, eli_json, cache, korekty: list[d
     return sorted(out, key=lambda c: c[1])
 
 
+def bledne_daty(root: Path, rows: list[dict]) -> list[tuple]:
+    """Katalogi i nagłówki modułów z datą, którą korekta samej daty odrzuca („/references …: RRRR-MM-DD” w dowodzie)."""
+    # Ta sama data bywa dobra dla innego aktu zmienianego tą samą ustawą (2026/1733: UOO od 2027-01-02,
+    # PIT dopiero od 2027-06-19) — takiej pary po samym numerze nie da się rozstrzygnąć, więc się jej nie zgłasza.
+    dobre = {(r["zmieniajacy"].removeprefix("DU/"), r["data"]) for r in rows}
+    zle = set()
+    for r in rows:
+        m = re.search(r"/references[^;)]*?(\d{4}-\d{2}-\d{2})", r["dowod"])
+        if r["w_eli"] == r["poprawnie"] and m and m.group(1) != r["data"]:
+            zle.add((r["zmieniajacy"].removeprefix("DU/"), m.group(1)))
+    zle = sorted(zle - dobre)
+    out = []
+    for path in sorted(Path(root).rglob("*.md")) if zle else []:
+        if path.name != "KATALOG-TJ.md" and path.parent.name != "modules":
+            continue
+        text = path.read_text(encoding="utf-8")
+        out += [(path.relative_to(root), akt, data) for akt, data in zle
+                if f"{akt} od {data}" in text or f"{akt} [OD {data}" in text]
+    return out
+
+
 def sprawdz(root: Path) -> int:
     path = plik(root)
     if not path.is_file():
@@ -98,6 +119,9 @@ def sprawdz(root: Path) -> int:
         for b in bledy:
             fails += 1
             print(f"FAIL\t{r['zmieniajacy']}\t{b}")
+    for where, akt, data in bledne_daty(root, rows):
+        fails += 1
+        print(f"FAIL\t{akt}\t{where}: błędna data z ELI {data} mimo korekty w rejestrze")
     print(f"WYNIK T53: {'FAIL' if fails else 'PASS'} — korekty ELI {len(rows)}, błędy {fails}")
     return 1 if fails else 0
 

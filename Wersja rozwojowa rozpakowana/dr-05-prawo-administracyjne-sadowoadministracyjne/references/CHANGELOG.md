@@ -1,5 +1,6 @@
 # CHANGELOG — dr-05-prawo-administracyjne-sadowoadministracyjne
 
+- 3.60 (2026-12-22): migawka stanu prawnego przeliczona po scaleniu z main (2026-12-22)
 - 3.59 (2026-12-22): KATALOG-TJ: kształcenie dzieci za granicą 2023/2387; paszporty art. 21 — 2026/1733 [OD 2027-06-19]
 - 3.58 (2026-12-19): NOWY mod-ustawa-karta-polaka (t.j. 2026/76; odwołanie do Rady do Spraw Polaków poza Granicami Kraju); ANEKS A cudzoziemcy: t.j. UdzOch 2026/862 potwierdzony, kwalifikatory art. 106, 110a–110b, 112 i art. 42 specustawy (do 4.03.2027), uchylone przepisy
 - 3.57 (2026-12-19): indeks WZORY-URZEDOWE.md: formularze urzędów (ZUS, KRUS, KAS, MS, biznes.gov.pl, e-Justice) jako spis kategorii z liczbą i odesłaniem do indeks-<URZĄD>.md w JUR:wzory-urzedowe

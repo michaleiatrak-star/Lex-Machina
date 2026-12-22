@@ -62,12 +62,18 @@ Związki zawodowe (zakładanie, prawa, ochrona działaczy), zakładowe organizac
 
 ```
 Zakaz wypowiedzenia / rozwiązania umowy z chronionym działaczem (art. 32 ustawy o ZZ):
-  → Wymagana UPRZEDNIA ZGODA zarządu ZOZ
-  → Brak zgody → zwolnienie bezskuteczne → roszczenie o przywrócenie
-  → Ochrona: przez czas pełnienia funkcji + rok po zakończeniu
+  → Wymagana UPRZEDNIA ZGODA zarządu ZOZ (wyjątek: upadłość/likwidacja pracodawcy, przepisy odrębne)
+  → Termin zarządu: 14 dni roboczych (wypowiedzenie, zmiana warunków), 7 dni roboczych
+    (rozwiązanie) od pisemnego zawiadomienia; milczenie = ZGODA (art. 32 ust. 1¹–1²)
+  → Wypowiedzenie/rozwiązanie bez zgody → naruszenie przepisów: pracownik — przywrócenie do pracy
+    albo odszkodowanie (art. 45 § 1, art. 56 § 1 KP); osoba niebędąca pracownikiem —
+    rekompensata 6-miesięcznego wynagrodzenia (art. 32 ust. 1³)
+  → Ochrona: okres z uchwały zarządu + połowa tego okresu, najwyżej rok (art. 32 ust. 2)
 
-Ochrona przeciwko dyskryminacji (art. 35 §1 KP):
-  → Zakaz nierównego traktowania za przynależność lub działalność związkową
+Ochrona przeciwko dyskryminacji (art. 18³ᵃ § 1 KP; art. 3 ust. 1 ustawy o ZZ):
+  → Zakaz nierównego traktowania za przynależność związkową, pozostawanie poza związkiem
+    albo funkcję związkową; naruszenie jest karalne (art. 35 ust. 1 pkt 3 ustawy o ZZ)
+  ✅ VER: ELI DU/2026/549, DU/2026/1245 (2026-12-22); art. 35 KP jest uchylony
 ```
 
 ### Kto może być członkiem ZZ (po nowelizacji 2019)

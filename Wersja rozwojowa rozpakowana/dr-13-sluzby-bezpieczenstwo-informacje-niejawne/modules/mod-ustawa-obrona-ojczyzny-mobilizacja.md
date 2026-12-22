@@ -9,7 +9,7 @@
 **Akt:** KPK (Kodeks postępowania karnego) — t.j. Dz.U. 2026 poz. 490 (zm. po t.j.: 2026/421 od 2026-04-14 — art. 213, 332, 336; 2026/638 od 2026-05-28 — art. 25; 2026/760 od 2026-06-12 — art. 213, 332; 2026/882 od 2026-07-16 — art. 607k, 607m, 607t, 607ya (dodany), 607zb; 2026/901 od 2026-07-21 — art. 87; 2026/1600 od 2026-12-18 — art. 81a, 119, 132, 148a, 191, 192a, 299a, 332, 333, 589y, 607c; 2026/1657 [OD 2027-03-01: 2026/1657] — art. 16, 244, 263, 300, 338, 339, 343, 353, 489, 505, 517c, 573, 607l; przyszłe ujęte w t.j.: 2026/187 [OD 2028-05-19: 2026/187] — art. 180 § 2).
 **Akt:** KK (Kodeks karny) — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j.: 2026/1466 od 2026-11-21 — art. 42, 84).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 Status modułu: pełny moduł prawa polskiego klasy wzorcowej — analogiczny funkcjonalnie do modułów prawa pracy i prawa karnego.
 Data wdrożenia: 2026-05-28
@@ -22,11 +22,10 @@ Moduł obejmuje obowiązek obrony, służbę wojskową, kwalifikację wojskową,
 
 ### Akty i źródła kontrolne
 - Ustawa o obronie Ojczyzny — Dz.U. 2026 poz. 1730 t.j. (obwieszczenie Marszałka
-  Sejmu z 11.06.2025) — poprzedni t.j./pierwotna publikacja Dz.U. 2022 poz. 655
-  NIEAKTUALNA, zastąpiona przez t.j. 2025.825; ⏳ Po t.j. (ELI 2026-10-12): Dz.U.
-  2025 poz. 1014, 1080; Dz.U. 2026 poz. 26 [OD 2027-01-01: 2026/26], 426, 635, 815 (od 4.07.2026), 1123. ⚠️ [F-57, 2026-08-14] wcześniejsza wersja tego modułu błędnie podawała
-  2022.655 jako podstawę mimo że mapa DR-13 od 2026-07-02 wskazywała już 2025.825
-  jako aktualny t.j. — naprawione.
+  Sejmu z 4.12.2026, ogłoszone 18.12.2026, stan prawny na 23.11.2026; uwzględnia
+  Dz.U. 2025 poz. 1014, 1080 i Dz.U. 2026 poz. 26, 426, 635, 815, 1123). Akt pierwotny
+  Dz.U. 2022 poz. 655; poprzednie t.j. 2025.825 NIEAKTUALNY. Po t.j.: tylko Dz.U. 2026
+  poz. 1733 (zob. nagłówek). [W-1 2026-12-21, ELI DU/2026/1730]
 - Kodeks karny — część wojskowa i przepisy szczególne, kontrola ISAP.
 - Akty wykonawcze MON dotyczące kwalifikacji, służby, uposażeń i orzecznictwa — kontrola ISAP.
 
@@ -132,50 +131,57 @@ Wynik pracy modułu powinien mieć strukturę: stan faktyczny → kwalifikacja p
 
 ---
 
-## KLUCZOWE AKTY — ZWERYFIKOWANE 2026-08-14 (F-57)
+## KLUCZOWE AKTY — ZWERYFIKOWANE 2026-12-21 (W-1, t.j. 2026.1730)
 
 ```
 Ustawa o obronie Ojczyzny:
-  Dz.U. 2026 poz. 1730 t.j. (obwieszczenie Marszałka Sejmu z 11.06.2025)
-  — pierwotna publikacja Dz.U. 2022 poz. 655 NIEAKTUALNA jako podstawa cytowania
-  → Dz.U. 2025 poz. 1014 — nowelizacja po t.j. 2025.825, weryfikuj czy uwzględniona
-    w kolejnym t.j.
-  ⏳ Po t.j. (ELI 2026-10-12) także: Dz.U. 2025 poz. 1080; Dz.U. 2026 poz. 26, 426,
-    635, 815, 1123
-  → Dz.U. 2026 poz. 815 (od 4.07.2026), art. 23 — zmienia WYŁĄCZNIE art. 650:
-    pkt 1: wyrazy „w jednolitym wykazie obiektów, instalacji, urządzeń i usług
-    wchodzących w skład infrastruktury krytycznej” zastąpiono wyrazami „w wykazie,
-    o którym mowa w art. 6r ust. 1 ustawy z dnia 26 kwietnia 2007 r. o zarządzaniu
-    kryzysowym”; pkt 2: „2) przepisach rozdziału 7 ustawy z dnia 26 kwietnia 2007 r.
-    o zarządzaniu kryzysowym.” (zm. Dz.U. 2026 poz. 815, od 4.07.2026)
-  ✅ VER: isap.sejm.gov.pl (WDU20250000825) 2026-08-14 (F-57) — koryguje poprzedni
-    błędny zapis tego modułu, który mimo poprawki mapy z 2026-07-02 nadal podawał
-    2022.655 jako podstawę
+  Dz.U. 2026 poz. 1730 t.j. (obwieszczenie Marszałka Sejmu z 4.12.2026, ogłoszone
+  18.12.2026, stan prawny na 23.11.2026)
+  — akt pierwotny Dz.U. 2022 poz. 655, t.j. 2025.825 NIEAKTUALNY jako podstawa cytowania
+  — t.j. 2026.1730 obejmuje już Dz.U. 2025 poz. 1014, 1080 i Dz.U. 2026 poz. 26, 426,
+    635, 815, 1123; po t.j. tylko Dz.U. 2026 poz. 1733 (nagłówek modułu)
+  → art. 650 w brzmieniu z Dz.U. 2026 poz. 815 (od 4.07.2026) — wykaz z art. 6r ust. 1
+    i rozdział 7 ustawy o zarządzaniu kryzysowym; ujęty w t.j. 2026.1730
+  ✅ VER: ELI DU/2026/1730 (W-1) 2026-12-21
   ⚠️ weryfikuj każdą kolejną zmianę w ELI (RZĄD 1) przed powołaniem
 
 Kluczowe procedury:
-  Kwalifikacja wojskowa i rekrutacja — WCR (Wojskowe Centrum Rekrutacji):
-    ⚠️ [F-57, korekta 2026-08-14] WKU (Wojskowa Komenda Uzupełnień) NIE jest
-    odrębną instytucją równoległą do WCR — to HISTORYCZNA NAZWA TEGO SAMEGO
-    organu, zniesiona z dniem 23.04.2022 r. wraz z wejściem w życie ustawy
-    o obronie Ojczyzny. Od tej daty WKU → WCR (Wojskowe Centrum Rekrutacji),
-    a Wojewódzkie Sztaby Wojskowe → Centralne Wojskowe Centrum Rekrutacji.
-    "WKU" można używać wyłącznie przy odniesieniu do stanu prawnego/faktycznego
-    SPRZED 23.04.2022 — w pismach dot. spraw bieżących używać wyłącznie WCR.
-    ✅ VER: rdn.pl, informatorbrzeski.pl, suwalki.info (8 zgodnych źródeł) 2026-08-14
-    → Wezwanie przez WCR
-    → Orzeczenie Wojskowej Komisji Lekarskiej (WKL)
-    → Odwołanie od orzeczenia WKL: do Centralnej Wojskowej Komisji Lekarskiej
+  Kwalifikacja wojskowa i rekrutacja — WCR (wojskowe centrum rekrutacji):
+    ⚠️ WKU i WSzW to nazwy HISTORYCZNE: art. 777 ust. 1–3 UOO znosi wojskowych
+    komendantów uzupełnień i szefów wojewódzkich sztabów wojskowych; WKU →
+    wojskowe centra rekrutacji, WSzW → Centralne Wojskowe Centrum Rekrutacji.
+    Ustawa weszła w życie 23.04.2022 (art. 824: 30 dni od ogłoszenia 23.03.2022).
+    "WKU" tylko przy stanie sprzed 23.04.2022; w sprawach bieżących — WCR.
+    Organy: szefowie WCR podlegają Szefowi CWCR (art. 33 ust. 1), Szef CWCR jest
+    organem wyższego stopnia w rozumieniu k.p.a. (art. 34 ust. 2).
+    ✅ VER: ELI DU/2026/1730, art. 31–34, 777, 824 (W-1 2026-12-21)
+    → Kwalifikacja wojskowa: powiatowa komisja lekarska (art. 62)
+      → odwołanie do wojewódzkiej komisji lekarskiej, 14 dni od doręczenia
+        (art. 64 ust. 2; przysługuje też szefowi WCR)
+    → Rekrutacja do służby: wojskowa komisja lekarska — orzeczenie jest decyzją
+      (art. 84 ust. 2) → odwołanie do wojskowej komisji lekarskiej będącej organem
+      wyższego stopnia, 14 dni od doręczenia (art. 84 ust. 8); orzeczenie lekarza
+      w trybie art. 82 → odwołanie do rejonowej WKL, 14 dni (art. 82 ust. 6)
     → Zaskarżenie do WSA (w zakresie decyzji administracyjnych)
-    → Rejestracja żołnierzy zawodowych i ochotniczej służby
     → Dobrowolna zasadnicza służba wojskowa (DZSW)
 
-  Świadczenia na rzecz obrony (rekwizycja):
-    → Decyzja wójta / starosty / Wojewody
-    → Odszkodowanie za rekwizycję — weryfikuj przepisy w ELI (RZĄD 1)
-    → Zaskarżenie: odwołanie → WSA
+  Świadczenia na rzecz obrony (osobiste i rzeczowe; ustawa nie używa pojęcia
+  „rekwizycja”):
+    → Decyzja wójta (burmistrza, prezydenta miasta) — art. 620, 621, 630, 640
+    → Odwołanie do wojewody: 7 dni — nałożenie obowiązku świadczenia osobistego
+      (art. 620 ust. 3); 14 dni — przeznaczenie do świadczeń osobistych (art. 621
+      ust. 4) i przeznaczenie nieruchomości/rzeczy ruchomej (art. 630 ust. 4);
+      od wezwań odwołanie nie przysługuje (art. 621 ust. 8, art. 631 ust. 3)
+    → Rygor natychmiastowej wykonalności decyzji o nałożeniu (art. 620 ust. 4,
+      art. 640 ust. 2)
+    → Świadczenie osobiste: ryczałt godzinowy (art. 622); rzeczowe: ryczałt za
+      używanie przedmiotu (art. 634) — kwoty weryfikuj w ELI
+    → Po decyzji wojewody: skarga do WSA
+    ✅ VER: ELI DU/2026/1730 (W-1 2026-12-21)
 
-  Wydatki na obronę: docelowo 5% PKB — aktualizuj ze źródeł
+  Wydatki na obronę: art. 40 ust. 1 pkt 2 UOO — co najmniej 3% PKB rocznie
+  (od 2023 r.). Wyższe poziomy (np. 5% PKB) to zobowiązania polityczne/NATO,
+  nie próg ustawowy — aktualizuj ze źródeł i oddzielaj od ustawy.
 
-web_search: "ustawa obrona ojczyzny 2025 nowelizacja Dz.U. poz. 825 1014 WCR kwalifikacja"
+Weryfikacja: ELI DU/2022/655 (akt bazowy) → aktualny t.j. i akty zmieniające po nim.
 ```

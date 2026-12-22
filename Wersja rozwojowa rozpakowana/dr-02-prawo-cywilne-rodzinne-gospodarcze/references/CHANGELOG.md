@@ -1,5 +1,6 @@
 # CHANGELOG — dr-02-prawo-cywilne-rodzinne-gospodarcze
 
+- 3.158 (2026-12-22): migawka stanu prawnego przeliczona po scaleniu z main (2026-12-22)
 - 3.157 (2026-12-22): 2026/507 (KC art. 860) w kc-umowy-nazwane; kredyty frankowe: odesłanie do zaniechania poboru PIT od kwoty umorzonej
 - 3.156 (2026-12-19): MAPA-AKTOW: KRO — alimenty na dziecko (moduł KRO przed adopcją), własność lokali — wspólnota mieszkaniowa, uchwała wspólnoty, zaskarżenie (UWL przed KSH)
 - 3.155 (2026-12-19): NOWE mod-ustawa-reklamacje-rynek-finansowy-rzecznik-finansowy (t.j. 2026/823) i mod-ustawa-rodzinne-ogrody-dzialkowe (t.j. 2021/1073); kwalifikatory z ELI

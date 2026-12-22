@@ -4,7 +4,7 @@ description: "Audyt jakości, spójności i bezpieczeństwa systemu prawnych ski
 dependencies:
   requires:
     - shared
-version: "6.298"   # zawsze w cudzysłowie (6.10 bez niego = float 6.1)
+version: "6.300"   # zawsze w cudzysłowie (6.10 bez niego = float 6.1)
 type: governance-audit
 compatibility: "host-neutral; file read/write, fresh legal-source lookup and optional archive/UI operations mapped by the runtime adapter"
 entrypoint: SKILL.md
@@ -96,6 +96,9 @@ scripts:
   - scripts/test_module_count.py
   - scripts/test_cross_map_dzu.py
   - scripts/test_audit_tj_przyrostowy.py
+  - scripts/test_check_uchylone.py
+  - scripts/test_check_procedowane.py
+  - scripts/test_check_nowelizacje.py
   - scripts/test_header_snapshot.py
   - scripts/test_title_scope_match.py
   - scripts/test_moved_to_shared.py
@@ -1370,4 +1373,4 @@ audyt-systemu-v4/                               ← 89 plików (stan 2026-09-09b
 
 ---
 
-*Wersja: 6.298 | Ostatnia aktualizacja: 2026-12-22 (STAN-PRZEGLADU-TJ: pełny przegląd t.j. 2026-12-22). Stopkę aktualizuj razem z polem `version`.*
+*Wersja: 6.300 | Ostatnia aktualizacja: 2026-12-22 (Nowy moduł dr-09/mod-PRD-rejestracja-pojazdow; che). Stopkę aktualizuj razem z polem `version`.*

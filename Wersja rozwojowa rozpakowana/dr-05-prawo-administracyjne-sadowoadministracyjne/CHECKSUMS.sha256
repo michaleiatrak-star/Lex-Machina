@@ -1,8 +1,8 @@
 13348bff8e7213b5449708c6efbd93e22a528f96588b0b53768b029684f95b17  ./KATALOG-TJ.md
-e7c8d0eae152c3cb5981118159ab40871ae4b417381f1aa4b88650944d4c3057  ./MAPA-AKTOW.md
+b77e7a1abb7b395521357a092a10e76c4f04b6990b85cf9c9e18c77df7e358be  ./MAPA-AKTOW.md
 921b37804f0718d7cbae987a4e44961ed3d50a6f4bfe5fdcca9238b40ef5c688  ./MAPA-POKRYCIA.md
 a808237feda76fe62f698fa05077021474124d22b033504d5c34a649534077fd  ./PORTABILITY-MANIFEST.md
-9dad46c40a26b0b1cec2ec884f4677f04b395fb79770249bd493d03c87355ff4  ./SKILL.md
+35b784d39c82cc4e1c26b8841d20d84fec1d2741f377c62c60a034bd7781e98e  ./SKILL.md
 0bab0af8ee91bed2ac118379757e02c6cc286b0167c71d0dcee545aaa66ea50a  ./WZORY-URZEDOWE.md
 baecf8aed4d2ca051e8212f1e45ad5dc19ad072d16f130d24009bd3e8404214b  ./agents/openai.yaml
 d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6  ./assets/icon.svg
@@ -32,6 +32,7 @@ a094ffeff2f515fc08a386ef9433d396c924e6a827f8c834e671fdefba5754a0  ./modules/mod-
 046cdeaaff6dc42a3401b7c76a32c5bc51694da7590f901f2d9243a9466870c1  ./modules/mod-ustawa-cudzoziemcy-zatrudnianie.md
 b6c6145196ce44803b26aa76283947a196c47a423322796e7b6359c71c3f4c32  ./modules/mod-ustawa-cudzoziemcy.md
 645cf531ad8f7d4d9d0d4c9a479d887e68483bde4ae90502ea66009c0ed1372e  ./modules/mod-ustawa-dostepnosc-niepelnosprawni.md
+6eb50aff64718a342e68df037f1b6d97d3ca1d7135a20d9a71b91011aeb34231  ./modules/mod-ustawa-karta-polaka.md
 a927a474fd8ebbdcaa301163aa3d0c8ab3e78231665c229a6c803b41006937ad  ./modules/mod-ustawa-kontrola-administracji.md
 7f16eb7fe1571f37060083a79edf6c74d025b0ffe1cc2687c54c90cc3c218154  ./modules/mod-ustawa-petycje.md
 9833a468b598dcdbf3d81bcb615f9a9d33d3d356857fa9fa6e6322b93dff0ae9  ./modules/mod-ustawa-skargi-przewleklosc-dostep-sadu.md
@@ -39,5 +40,4 @@ a927a474fd8ebbdcaa301163aa3d0c8ab3e78231665c229a6c803b41006937ad  ./modules/mod-
 89c984a5d42bcf7736214ed4048b4fad2777bff99aa28ffa160a51fd68a25c43  ./modules/mod-ustawa-wojewoda-administracja-rzadowa.md
 4a52d5caf523c96ccaa140e9d61036a78e2196b84dbb011788d473bc2ce1693b  ./modules/mod-ustawa-zaskarzanie-decyzji-wlasnosci.md
 c032aeb8e0a1a72fe66e88c3ef16690c228d347f2ac84d024eb8e74ff1af855e  ./modules/mod-ustawy-Eurodac-EES-systemy-UE-granica.md
-ef10abb6cf850aaa29750f9b4efa2c43615d343e789bbc070af6366109cd715b  ./references/CHANGELOG.md
-6eb50aff64718a342e68df037f1b6d97d3ca1d7135a20d9a71b91011aeb34231  ./modules/mod-ustawa-karta-polaka.md
+ac263fe1415bf00643de677a10f758f06794db3709f8573caeac025f7dc06628  ./references/CHANGELOG.md

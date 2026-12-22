@@ -77,6 +77,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | Wielkoobszarowe tereny zdegradowane (Zachem, Organika-Azot, Tarnowskie Góry, Boruta, Wistom) | Dz.U. 2023 poz. 1719 (akt pierwotny, bez zmian) ✅ [VER] ELI 2026-12-02 | `mod-ustawa-wielkoobszarowe-tereny-zdegradowane` | 🟢 FULL |
 | Homologacja pojazdów i ich wyposażenia, indywidualne dopuszczenie | Dz.U. 2023 poz. 919 (akt pierwotny, w życie 1.07.2023) ✅ [VER] ELI 2026-12-02 | `mod-ustawy-homologacja-pojazdy-silniki` | 🟢 B |
 | Homologacja typu UE i nadzór rynku silników maszyn mobilnych nieporuszających się po drogach | Dz.U. 2020 poz. 1339 (akt pierwotny, bez zmian) ✅ [VER] ELI 2026-12-02 | `mod-ustawy-homologacja-pojazdy-silniki` | 🟢 B |
+| Rejestracja pojazdów (samochód, motocykl, przyczepa): przerejestrowanie, tablice, dowód rejestracyjny, czasowa rejestracja, wyrejestrowanie, zawiadomienie o zbyciu, kara za brak rejestracji | PRD art. 71–79, 140mb: Dz.U. 2024 poz. 1251 t.j. ze zm. (2025/1734, 2026/1646); rozp. Dz.U. 2024 poz. 1709 ze zm. ✅ [VER] ELI 2026-12-22 | `mod-PRD-rejestracja-pojazdow` | 🟢 B |
 | Przepisy wprowadzające ustawę - Kodeks morski | Dz.U. 2001 poz. 1546 (akt pierwotny; przepisy intertemporalne) ✅ [VER] ELI 2026-12-02 | `mod-przepisy-wprowadzajace-DR09` | B; intertemporalne |
 
 
@@ -90,24 +91,27 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 <!-- migawka:start -->
 ## Migawka stanu prawnego
 
-**Zamknięcie stanu:** 2026-12-18 — teksty jednolite i nowelizacje po nich według ELI na ten dzień (`audyt-systemu-v4/scripts/migawka_stanu.py --zamknij`, METODYKA-MODULY-DR W-8). Następne sprawdzenie bada akty ogłoszone po 2026-12-18 (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku co najmniej jednego modułu — do wdrożenia (W-2…W-6), nie stan pozytywny.
+**Zamknięcie stanu:** 2026-12-22 — teksty jednolite i nowelizacje po nich według ELI na ten dzień (`audyt-systemu-v4/scripts/migawka_stanu.py --zamknij`, METODYKA-MODULY-DR W-8). Następne sprawdzenie bada akty ogłoszone od 2026-12-22 włącznie (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku co najmniej jednego modułu — do wdrożenia (W-2…W-6), nie stan pozytywny.
 
 | Akt — t.j. albo akt pierwotny (ELI) | Nowelizacje po t.j. / po ogłoszeniu znane w migawce | Otwarte w modułach | Moduły |
 |---|---|---|---|
 | DU/2001/1546 | — | — | 1 |
 | DU/2020/1339 | — | — | 1 |
 | DU/2020/2187 | — | — | 4 |
+| DU/2023/87 | — | — | 1 |
 | DU/2023/919 | — | — | 1 |
 | DU/2023/1309 | DU/2026/1004 (od 2026-08-27) | — | 3 |
 | DU/2023/1719 | — | — | 1 |
 | DU/2024/101 | — | — | 1 |
 | DU/2024/311 | — | — | 4 |
 | DU/2024/425 | DU/2025/1863 (od 2026-01-13), DU/2026/1157 (od 2026-09-16), DU/2026/1632 (od 2026-12-22) | — | 6 |
-| DU/2024/1251 | DU/2025/820 (od 2025-07-25), DU/2025/1006 (od 2025-08-09), DU/2025/1872 (od 2026-01-29), DU/2025/1676 (od 2026-03-03), DU/2026/180 (od 2026-05-18), DU/2025/1734 (od 2026-06-10), DU/2025/1843 (od 2026-06-24), DU/2026/982 (od 2026-09-21), DU/2026/1466 (od 2026-11-21), DU/2026/1646 (od 2026-12-23), DU/2026/875 (od 2027-01-01), DU/2026/1073 (od 2027-05-11) | — | 1 |
+| DU/2024/1251 | DU/2025/820 (od 2025-07-25), DU/2025/1006 (od 2025-08-09), DU/2025/1872 (od 2026-01-29), DU/2025/1676 (od 2026-03-03), DU/2026/180 (od 2026-05-18), DU/2025/1734 (od 2026-06-10), DU/2025/1843 (od 2026-06-24), DU/2026/982 (od 2026-09-21), DU/2026/1466 (od 2026-11-21), DU/2026/1646 (od 2026-12-23), DU/2026/875 (od 2027-01-01), DU/2026/1073 (od 2027-05-11) | — | 2 |
 | DU/2024/1262 | DU/2026/912 (od 2026-07-31) | — | 1 |
 | DU/2024/1292 | DU/2025/1168 (od 2026-02-26), DU/2026/483 (od 2026-04-16), DU/2025/1673 (od 2026-06-03), DU/2024/1907 (od 2027-01-01), DU/2026/875 (od 2027-01-01) | — | 4 |
 | DU/2024/1411 | — | — | 5 |
+| DU/2024/1709 | DU/2025/939 (od 2025-07-30), DU/2026/891 (od 2026-07-04), DU/2026/1582 (od 2027-01-18) | — | 1 |
 | DU/2025/539 | DU/2025/1795 (od 2026-03-18) | — | 16 |
+| DU/2025/553 | — | — | 1 |
 | DU/2025/733 | DU/2026/912 (od 2026-07-31) | — | 3 |
 | DU/2025/889 | DU/2026/815 (od 2026-07-04), DU/2026/982 (od 2026-09-21) | — | 2 |
 | DU/2025/1490 | DU/2025/1843 (od 2026-01-01), DU/2025/1676 (od 2026-03-03), DU/2025/1795 (od 2026-03-18), DU/2026/982 (od 2026-08-06), DU/2026/875 (od 2027-01-01) | — | 1 |

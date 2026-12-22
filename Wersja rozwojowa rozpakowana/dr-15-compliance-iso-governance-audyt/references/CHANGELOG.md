@@ -1,5 +1,6 @@
 # CHANGELOG — dr-15-compliance-iso-governance-audyt
 
+- 3.41 (2026-12-22): KN t.j. 2026/515; weryfikacja dyplomu przez pracodawcę (art. 77a PSWN od 2027-01-18)
 - 3.40 (2026-12-22): KN art. 30 ust. 3 pkt 1 — 2026/1744 [OD 2027-01-01]; PSWN art. 77a — 2026/1742 [OD 2027-01-18]
 - 3.39 (2026-12-19): WZORY-URZEDOWE.md dziedziny: wzory z rozporządzeń (rejestr JUR:wzory-urzedowe, ELI), czytane przez indeks prawa aplikacji z codzienną kontrolą zmian; odesłanie w SKILL.md
 - 3.38 (2026-12-18): UAnt: nowy t.j. Dz.U. 2026 poz. 1705 (stan 2026-11-25, obejmuje 2026/160, 177, 1003; zastępuje 2025/499) — 2 moduły, MAPA-AKTOW, katalog; migawka zamknięta

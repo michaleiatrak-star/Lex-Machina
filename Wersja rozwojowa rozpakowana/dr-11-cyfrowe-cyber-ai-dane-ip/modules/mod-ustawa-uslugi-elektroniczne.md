@@ -1,7 +1,7 @@
 # Modul - Swiadczenie uslug droga elektroniczna
 
 **Akt:** UODO (ustawa o ochronie danych osobowych) — t.j. Dz.U. 2019 poz. 1781 (zm. po t.j.: 2026/252 od 2026-04-03 — art. 104; 2026/548 od 2026-07-23 — art. 34; 2026/1003 od 2026-10-28 — art. 59a (dodany)).
-**Akt:** PKE (Prawo komunikacji elektronicznej) — akt pierwotny, bez t.j.: Dz.U. 2024 poz. 1221.
+**Akt:** PKE (Prawo komunikacji elektronicznej) — akt pierwotny, bez t.j.: Dz.U. 2024 poz. 1221 (zm.: 2025/637 od 2025-05-30 — art. 337 ust. 1; 2025/820 od 2025-07-25 — art. 43 ust. 1 pkt 1 lit. a; 2026/252 od 2026-04-03 — art. 40 ust. 1 pkt 2 lit. b; 2026/815 od 2026-07-04 — art. 42 (uchylony); 2026/1296 od 2026-11-06 — art. 419 ust. 1 pkt 24 (dodany)).
 **Akt:** USUDE (ustawa o świadczeniu usług drogą elektroniczną) — t.j. Dz.U. 2024 poz. 1513 (zm. po t.j.: 2026/1296 od 2026-11-06 — art. 1, 2, 3, 12–15 (uchylone, rozdz. 3), 15a–15f (dodane, rozdz. 3a), 22a–22zzs (dodane, rozdz. 4a–4f)).
 **Akt:** PrAut (ustawa o prawie autorskim i prawach pokrewnych) — t.j. Dz.U. 2025 poz. 24 (zm. po t.j.: 2026/1296 od 2026-11-06 — art. 22¹; 2026/1477 od 2026-11-10 — art. 35¹, 127² (dodany)).
 **Akt:** URTV (ustawa o radiofonii i telewizji) — t.j. Dz.U. 2022 poz. 1722 (zm. po t.j.: 2024/96 od 2024-01-26 — zakres: tekst nowelizacji w ELI; 2024/1222 od 2024-11-10 — art. 4, 26, 37, 38a, 38b, 40; 2026/1003 od 2026-10-28 — art. 6; 2026/1296 od 2026-11-06 — art. 10a (dodany), 47t).

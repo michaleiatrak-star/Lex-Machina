@@ -456,7 +456,7 @@ ORKA-REG-01–07 + ORKA-META-01–02: metareguły wykładni — stosuj przy KAŻ
 | KP Dział V/XIV — odpowiedzialność materialna pracowników + przedawnienie roszczeń | Dz.U. 2026 poz. 1245 t.j. (t.j. obejmuje m.in. 2025/807, 2025/1423, 2025/1661, 2026/25, 2026/473; ⛔ obejmuje też 2026/1046 — reforma antymobbingowa, w życie 5.11.2026: do zdarzeń sprzed tej daty stare brzmienie art. 94³) ✅ [VER] RZĄD 1 2026-10-09 (ELI, obwieszczenie odczytane) | dr-04-prawo-pracy-zus-swiadczenia/modules/mod-KP-dzial-V-XIV-odpowiedzialnosc-materialna-przedawnienie.md | ✅ NOWY 2026-07-18 |
 | KP — nadużycia pracodawcy (obejście limitu 3 umów/33 mies., kary porządkowe, degradacja) | Dz.U. 2026 poz. 1245 t.j. (t.j. obejmuje m.in. 2025/807, 2025/1423, 2025/1661, 2026/25, 2026/473; ⛔ obejmuje też 2026/1046 — reforma antymobbingowa, w życie 5.11.2026: do zdarzeń sprzed tej daty stare brzmienie art. 94³) ✅ [VER] RZĄD 1 2026-10-09 (ELI, obwieszczenie odczytane) | dr-04-prawo-pracy-zus-swiadczenia/modules/mod-KP-naduzycia-pracodawcy-limity-kary-degradacja.md | ✅ NOWY 2026-07-18 |
 | Konflikt interesów w pracy — rodzina/nepotyzm (głównie wiedza fachowa/compliance) | ⚠️ w większości wiedza fachowa, nie akt prawny | dr-04-prawo-pracy-zus-swiadczenia/modules/mod-KP-konflikt-interesow-rodzina-nepotyzm.md | ✅ NOWY 2026-07-18 |
-| Karta Nauczyciela (KN) — aspekty pracownicze (wynagrodzenie, czas pracy, urlopy) | Dz.U. 2026 poz. 515 t.j. + zm. Dz.U. 2024 poz. 1871, Dz.U. 2025 poz. 1160 | dr-04-prawo-pracy-zus-swiadczenia/modules/mod-ustawa-karta-nauczyciela-pracownicze.md | ✅ NOWY 2026-07-27 — DOPISANE do mapy 2026-07-30 (sync) |
+| Karta Nauczyciela (KN) — aspekty pracownicze (wynagrodzenie, czas pracy, urlopy) | Dz.U. 2026 poz. 515 t.j.; zm. po t.j.: 2026/1744 [OD 2027-01-01: 2026/1744], 2026/1527 [OD 2028-01-01: 2026/1527] | dr-04-prawo-pracy-zus-swiadczenia/modules/mod-ustawa-karta-nauczyciela-pracownicze.md | ✅ NOWY 2026-07-27 — DOPISANE do mapy 2026-07-30 (sync) |
 | Klasyfikacja naruszeń BHP/prawa pracy — właściwy adresat zgłoszenia (PIP/sąd pracy/Policja/ZUS/KAS) | ⚠️ moduł przekrojowy — odsyła do wielu aktów źródłowych (KP, ustawa o PIP, ustawy branżowe BHP), brak jednego "własnego" aktu | dr-04-prawo-pracy-zus-swiadczenia/modules/mod-klasyfikacja-naruszen-bhp-prawa-pracy.md | ✅ NOWY 2026-07-27 — DOPISANE do mapy 2026-07-30 (sync) |
 | Ogólne przepisy BHP (oświetlenie, temperatura) i BHP na stanowiskach z monitorami ekranowymi | Dz.U. 2003 poz. 1650 t.j. (zm. po t.j.: 2007/330, 2008/690, 2011/1034, 2021/2088, 2026/927 od 2027-01-11); Dz.U. 2025 poz. 58 t.j. ✅ [VER: ELI DU/1997/844, DU/1998/973, 2026-12-08] | dr-04-prawo-pracy-zus-swiadczenia/modules/mod-BHP-ogolne-oswietlenie-monitory.md | ✅ NOWY 2026-12-08 (zgł. #172) |
 | Ustawa z 26.09.2025 o zmianie KP i innych ustaw — reforma stażu pracy (zaliczanie zlecenia/B2B) | Dz.U. 2025 poz. 1423 | dr-04-prawo-pracy-zus-swiadczenia/modules/mod-reforma-stazu-pracy-2025-2026.md | ✅ NOWY 2026-07-27 — DOPISANE do mapy 2026-07-30 (sync) |
@@ -742,6 +742,7 @@ ORKA-REG-01–07 + ORKA-META-01–02: metareguły wykładni — stosuj przy KAŻ
 | Ustawa o wsparciu przedsiębiorców sektorów energochłonnych z tytułu ponoszenia kosztów energii elektrycznej | Dz.U. 2026 poz. 1584 (akt pierwotny, w życie 1.01.2027; wsparcie po decyzji KE) ✅ [VER] ELI 2026-12-02 | dr-09-budownictwo-srodowisko-energia-transport/modules/mod-ustawa-wsparcie-energochlonnych-2027.md | ✅ OK |
 | Ustawa o działalności kosmicznej | Dz.U. 2026 poz. 465 (akt pierwotny, w życie 18.04.2026) ✅ [VER] ELI 2026-12-02 | dr-09-budownictwo-srodowisko-energia-transport/modules/mod-ustawa-dzialalnosc-kosmiczna.md | ✅ OK |
 | Ustawa o wielkoobszarowych terenach zdegradowanych | Dz.U. 2023 poz. 1719 (akt pierwotny, bez zmian) ✅ [VER] ELI 2026-12-02 | dr-09-budownictwo-srodowisko-energia-transport/modules/mod-ustawa-wielkoobszarowe-tereny-zdegradowane.md | ✅ OK |
+| **PRD art. 71–79, 140mb — rejestracja pojazdów** (przerejestrowanie, tablice, czasowa rejestracja, wyrejestrowanie, zawiadomienie o zbyciu, kara za brak rejestracji) | Dz.U. 2024 poz. 1251 t.j. ze zm. (2025/1734, 2026/1646); rozp. Dz.U. 2024 poz. 1709 ze zm. ✅ [VER] 2026-12-22 ELI | dr-09-budownictwo-srodowisko-energia-transport/modules/mod-PRD-rejestracja-pojazdow.md | ✅ OK |
 | Ustawa o systemach homologacji pojazdów oraz ich wyposażenia | Dz.U. 2023 poz. 919 (akt pierwotny, w życie 1.07.2023) ✅ [VER] ELI 2026-12-02 | dr-09-budownictwo-srodowisko-energia-transport/modules/mod-ustawy-homologacja-pojazdy-silniki.md | ✅ OK |
 | Ustawa o systemach homologacji typu UE i nadzoru rynku silników spalinowych do maszyn mobilnych nieporuszających się po drogach | Dz.U. 2020 poz. 1339 (akt pierwotny, bez zmian) ✅ [VER] ELI 2026-12-02 | dr-09-budownictwo-srodowisko-energia-transport/modules/mod-ustawy-homologacja-pojazdy-silniki.md | ✅ OK |
 | Przepisy wprowadzające ustawę - Kodeks morski | Dz.U. 2001 poz. 1546 (akt pierwotny; przepisy intertemporalne) ✅ [VER] ELI 2026-12-02 | dr-09-budownictwo-srodowisko-energia-transport/modules/mod-przepisy-wprowadzajace-DR09.md | ✅ OK |
@@ -959,7 +960,7 @@ ORKA-REG-01–07 + ORKA-META-01–02: metareguły wykładni — stosuj przy KAŻ
 | ISO 37301:2021 — Compliance management systems | Norma ISO | dr-15-compliance-iso-governance-audyt/modules/mod-ISO-37301-compliance-management.md | ✅ OK |
 | ISO 27001:2022 — Information security management | Norma ISO | dr-15-compliance-iso-governance-audyt/modules/mod-ISO-27001-bezpieczenstwo-informacji.md | ✅ OK |
 | ISO 42001:2023 — AI management system | Norma ISO | dr-15-compliance-iso-governance-audyt/modules/mod-ISO-42001-AI-management.md | ✅ OK |
-| Ustawa antykorupcyjna z 1997 r. (ograniczenia w prowadzeniu działalności gospodarczej przez osoby pełniące funkcje publiczne) | ✅ t.j. **Dz.U. 2026 poz. 1705** (stan prawny 2026-11-25; obejmuje zm. 2026/160, 177, 1003; brak zmian po t.j.) — ELI 2026-12-18 (poprzedni t.j. 2025/499) | dr-15-compliance-iso-governance-audyt/modules/mod-ustawa-antykorupcyjna-1997-ograniczenia.md | ✅ ZSYNCHRONIZOWANE 2026-08-21 — ✅ [VER] RZĄD 1 2026-09-10f — Dz.U. 2025 poz. 499 potwierdzony jako najnowszy tekst jednolity ustawy antykorupcyjnej. ⛔ KROK 2C (✅ [VER] RZĄD 1 2026-10-09 (ELI, daty z przepisów o wejściu w życie)): w mocy Dz.U. 2026 poz. 160 i 2026 poz. 177; ✅ Dz.U. 2026 poz. 1003 art. 118 w mocy od 28.10.2026 (ustawa o systemach sztucznej inteligencji — rozdz. 9; ELI: art. 8–18 i rozdz. 3–5, 8, 9 od 28.10.2026): art. 2 pkt 3d, art. 5 ust. 1 pkt 1, art. 10 ust. 6 pkt 5–6 — Przewodniczący i Zastępcy Przewodniczącego KRiBSI ✅ [VER: ELI DU/2026/1003 text.pdf art. 118, RZĄD 1, 2026-11-04]. |
+| Ustawa antykorupcyjna z 1997 r. (ograniczenia w prowadzeniu działalności gospodarczej przez osoby pełniące funkcje publiczne) | ✅ t.j. **Dz.U. 2026 poz. 1705** (stan prawny 2026-11-25; obejmuje zm. 2026/160, 177, 1003; brak zmian po t.j.) — ELI 2026-12-18 (poprzedni t.j. 2025/499) | dr-15-compliance-iso-governance-audyt/modules/mod-ustawa-antykorupcyjna-1997-ograniczenia.md | ✅ ZSYNCHRONIZOWANE 2026-08-21 — ✅ [VER] RZĄD 1 2026-12-18 — najnowszy t.j.: Dz.U. 2026 poz. 1705 (2025/499 do 2026-12-15). ⛔ KROK 2C (✅ [VER] RZĄD 1 2026-10-09 (ELI, daty z przepisów o wejściu w życie)): w mocy Dz.U. 2026 poz. 160 i 2026 poz. 177; ✅ Dz.U. 2026 poz. 1003 art. 118 w mocy od 28.10.2026 (ustawa o systemach sztucznej inteligencji — rozdz. 9; ELI: art. 8–18 i rozdz. 3–5, 8, 9 od 28.10.2026): art. 2 pkt 3d, art. 5 ust. 1 pkt 1, art. 10 ust. 6 pkt 5–6 — Przewodniczący i Zastępcy Przewodniczącego KRiBSI ✅ [VER: ELI DU/2026/1003 text.pdf art. 118, RZĄD 1, 2026-11-04]. |
 | Ustawa o zapewnianiu spełniania wymagań dostępności niektórych produktów i usług przez podmioty gospodarcze (EAA) | Dz.U. 2024 poz. 731 (akt pierwotny, w życie 28.06.2025) ✅ [VER] ELI 2026-12-02 | dr-15-compliance-iso-governance-audyt/modules/mod-ustawa-dostepnosc-produktow-uslug-EAA.md | ✅ OK |
 
 ---
@@ -1051,24 +1052,24 @@ audyt-systemu-v4/references/AUDIT-JOURNAL.md, AUDYT-2026-06-14f.*
 <!-- migawka:start -->
 ## Migawka stanu prawnego systemu
 
-**Zamknięcie stanu systemu:** 2026-12-16 — najstarsza migawka dziedziny. Szczegóły i otwarte pozycje: sekcja „Migawka stanu prawnego” w `dr-XX/MAPA-AKTOW.md`. Kolejne sprawdzenie bada akty ogłoszone od daty migawki dziedziny włącznie (`audyt-systemu-v4/scripts/migawka_stanu.py --od-migawki`, METODYKA-MODULY-DR W-8).
+**Zamknięcie stanu systemu:** 2026-12-22 — najstarsza migawka dziedziny. Szczegóły i otwarte pozycje: sekcja „Migawka stanu prawnego” w `dr-XX/MAPA-AKTOW.md`. Kolejne sprawdzenie bada akty ogłoszone od daty migawki dziedziny włącznie (`audyt-systemu-v4/scripts/migawka_stanu.py --od-migawki`, METODYKA-MODULY-DR W-8).
 
 | Dziedzina | Zamknięcie stanu | Teksty jednolite | Nowelizacje po t.j. | Otwarte |
 |---|---|---:|---:|---:|
-| dr-01-ustroj-konstytucyjny-i-zrodla-prawa | 2026-12-18 | 22 | 17 | 0 |
-| dr-02-prawo-cywilne-rodzinne-gospodarcze | 2026-12-19 | 70 | 72 | 0 |
-| dr-03-prawo-karne-wykroczenia-egzekucja | 2026-12-19 | 15 | 15 | 0 |
-| dr-04-prawo-pracy-zus-swiadczenia | 2026-12-19 | 35 | 35 | 0 |
-| dr-05-prawo-administracyjne-sadowoadministracyjne | 2026-12-19 | 18 | 3 | 0 |
-| dr-06-podatki-finanse-publiczne-aml | 2026-12-18 | 34 | 83 | 0 |
-| dr-07-zamowienia-publiczne-fundusze-ue | 2026-12-18 | 17 | 23 | 0 |
-| dr-08-samorzad-terytorialny-prawo-lokalne | 2026-12-16 | 30 | 30 | 0 |
-| dr-09-budownictwo-srodowisko-energia-transport | 2026-12-18 | 49 | 70 | 0 |
-| dr-10-zdrowie-farmacja-zywnosc-rolnictwo | 2026-12-18 | 52 | 57 | 0 |
-| dr-11-cyfrowe-cyber-ai-dane-ip | 2026-12-18 | 24 | 30 | 0 |
-| dr-12-sadownictwo-prokuratura-zawody-prawnicze | 2026-12-19 | 22 | 56 | 0 |
-| dr-13-sluzby-bezpieczenstwo-informacje-niejawne | 2026-12-21 | 27 | 70 | 0 |
-| dr-14-prawo-ue-miedzynarodowe-prawa-czlowieka | 2026-12-16 | 10 | 12 | 0 |
-| dr-15-compliance-iso-governance-audyt | 2026-12-18 | 13 | 18 | 0 |
-| dr-16-pisma-strategia-dowody-orzecznictwo | 2026-12-18 | 17 | 23 | 0 |
+| dr-01-ustroj-konstytucyjny-i-zrodla-prawa | 2026-12-22 | 22 | 17 | 0 |
+| dr-02-prawo-cywilne-rodzinne-gospodarcze | 2026-12-22 | 70 | 72 | 0 |
+| dr-03-prawo-karne-wykroczenia-egzekucja | 2026-12-22 | 15 | 15 | 0 |
+| dr-04-prawo-pracy-zus-swiadczenia | 2026-12-22 | 36 | 37 | 0 |
+| dr-05-prawo-administracyjne-sadowoadministracyjne | 2026-12-22 | 18 | 3 | 0 |
+| dr-06-podatki-finanse-publiczne-aml | 2026-12-22 | 34 | 85 | 0 |
+| dr-07-zamowienia-publiczne-fundusze-ue | 2026-12-22 | 17 | 23 | 0 |
+| dr-08-samorzad-terytorialny-prawo-lokalne | 2026-12-22 | 30 | 30 | 0 |
+| dr-09-budownictwo-srodowisko-energia-transport | 2026-12-22 | 52 | 73 | 0 |
+| dr-10-zdrowie-farmacja-zywnosc-rolnictwo | 2026-12-22 | 52 | 61 | 0 |
+| dr-11-cyfrowe-cyber-ai-dane-ip | 2026-12-22 | 24 | 30 | 0 |
+| dr-12-sadownictwo-prokuratura-zawody-prawnicze | 2026-12-22 | 22 | 56 | 0 |
+| dr-13-sluzby-bezpieczenstwo-informacje-niejawne | 2026-12-22 | 27 | 70 | 0 |
+| dr-14-prawo-ue-miedzynarodowe-prawa-czlowieka | 2026-12-22 | 10 | 12 | 0 |
+| dr-15-compliance-iso-governance-audyt | 2026-12-22 | 13 | 21 | 0 |
+| dr-16-pisma-strategia-dowody-orzecznictwo | 2026-12-22 | 17 | 25 | 0 |
 <!-- migawka:koniec -->

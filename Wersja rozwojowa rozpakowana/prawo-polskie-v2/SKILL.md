@@ -1,6 +1,6 @@
 ---
 name: prawo-polskie-v2
-version: "6.184"
+version: "6.186"
 type: domain-router
 status: production
 compatibility: "live_web_lookup, cross_skill_file_read"
@@ -11,7 +11,9 @@ dependencies:
     - prawo-polskie-moduly-v1  # 2026-12-16: druga część warstwy PL (moduły kluczy JUR:)
   # 2026-09-27e: jawna zależność (każdy skill systemu korzysta z `shared`); pole czytane przy imporcie z marketplace
 changelog: |
-  Wersja bieżąca: 6.184 (2026-12-22): REJESTR-ZMIAN-W-CZASIE C: 2026/1733, 1742, 1744, 1745; KOREKTY-ELI: 2026/1733 od 2027-06-19; KATALOG-TJ bez rozporządzeń zastąpionych nowym aktem
+  Wersja bieżąca: 6.186 (2026-12-22): Nowy moduł dr-09/mod-PRD-rejestracja-pojazdow; check_nowelizacje.py: nowelizacje aktów bez t.j. i dalsze etapy wejścia w życie (T58); uzupełnione nagłówki i rejestr zmian (ELI 2026-12-22)
+  6.185 (2026-12-22): PROJEKTY-W-TOKU i ZMIANY-OD-AKTUALIZACJI: poprawione statusy; REJESTR-ZMIAN-W-CZASIE (2026/1656, 2026/1744 art. 2); migawki 2026-12-22
+  6.184 (2026-12-22): REJESTR-ZMIAN-W-CZASIE C: 2026/1733, 1742, 1744, 1745; KOREKTY-ELI: 2026/1733 od 2027-06-19; KATALOG-TJ bez rozporządzeń zastąpionych nowym aktem
   6.182 (2026-12-21): automatyczna aktualizacja numerów t.j. z ELI 2026-12-21: Kodeks pracy 2018/917 → 2026/1245; Ministra Kultury i Dziedzictwa Narodowego w sprawie sposobu i trybu zaliczania b 2021/251 → 2026/1737; Ministra Rolnictwa i Rozwoju Wsi w sprawie kwalifikacji osób uprawnionych do zaw 2021/1033 → 2026/1732; o finansowym wsparciu rodzin i innych osób w nabywaniu własnego mieszkania 2021/403 → 2023/1296; o obronie Ojczyzny 2025/825 → 2026/1730; o ograniczeniu prowadzenia działalności gospodarczej przez osoby pełniące funkcj 2025/499 → 2026/1705 (sam numer t.j.; treść przepisów nie porównywana)
   6.181 (2026-12-19): flash DR-04: komisja lekarska ZUS, sprzeciw do komisji lekarskiej, renta z tytułu niezdolności; „potrącenie”: DR-02 (wierzytelności, oświadczenie o potrąceniu), DR-03 (potrącenie pieszego, kierowca uciekł), DR-04 (z wynagrodzenia, z wypłaty, z emerytury); ROUTING-MAP: moduł renty FUS
   6.180 (2026-12-19): popularne sprawy: flash DR-02 (kontakty z córką/synem, Rzecznik Finansowy, reklamacja w banku, ogród działkowy), DR-03 (zakaz zbliżania, nakaz opuszczenia, ochrona świadka), DR-04 (fundusz alimentacyjny, renta socjalna, Karta Dużej Rodziny, czworo dzieci, RSU), DR-05 (Ukrainiec, status UKR), DR-12 (nieodpłatna pomoc prawna); ROUTING-MAP: 10 nowych modułów; routing-10000 bez strat
@@ -23,8 +25,6 @@ changelog: |
   6.174 (2026-12-19): Routing typowych spraw rejestrowych i nieletnich (MS 2024: KW 4,6 mln, KRS 0,77 mln, nieletni 65 tys.): księdze/księgi wieczystej, wpis do KRS (Krajowy Rejestr Sądowy, S24), nieletni (demoralizacja, MOW, zakład poprawczy) — Krajowa Rada Sądownictwa bez zmian w DR-01
   6.173 (2026-12-19): Routing typowych spraw: DR-02 — komornik zajął wynagrodzenie/konto; DR-04 — orzeczenie o stopniu niepełnosprawności
   6.172 (2026-12-19): ROUTING-MAP: wiersz mod-KC-zlecenie-uslugi (DR-02, art. 734–751 KC; t.j. 2026/795 sprawdzone w ELI 2026-12-18) — naprawa F-138 check_rejestracja_modulow
-  6.171 (2026-12-18): KATALOG-TJ: W-6 z wyprzedzeniem dla 2026/1618, 2026/1621, 2026/1622 (w mocy od 2026-12-19); ROUTING-MAP: migawki DR-01, DR-10, DR-12, DR-13, DR-16
-  6.170 (2026-12-18): PROJEKTY-W-TOKU i ZMIANY-OD-AKTUALIZACJI odświeżone z API Sejmu (2026-12-18): ogłoszone ustawy (m.in. 2026/1600, 1609, 1709, 1713) usunięte z projektów, 24 nowelizacje ogłoszone od 2026-11-14
 ---
 
 > **Universal runtime:** przed wykonaniem zastosuj kanoniczny `shared/UNIVERSAL-RUNTIME-ADAPTER.md` z osobnego skilla `shared`. Lokalna sekcja adaptera poniżej jedynie go doprecyzowuje.

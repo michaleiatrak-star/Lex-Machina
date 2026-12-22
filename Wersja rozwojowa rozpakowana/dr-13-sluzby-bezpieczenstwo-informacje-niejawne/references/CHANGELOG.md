@@ -1,5 +1,7 @@
 # CHANGELOG — dr-13-sluzby-bezpieczenstwo-informacje-niejawne
 
+- 3.46 (2026-12-22): Nowy moduł dr-09/mod-PRD-rejestracja-pojazdow; check_nowelizacje.py: nowelizacje aktów bez t.j. i dalsze etapy wejścia w życie (T58); uzupełnione nagłówki i rejestr zmian (ELI 2026-12-22)
+- 3.45 (2026-12-22): UOO: treść wg t.j. 2026/1730 (świadczenia na rzecz obrony, komisje lekarskie, WCR, wydatki 3% PKB)
 - 3.44 (2026-12-22): UOO, paszporty: 2026/1733 [OD 2027-06-19] (korekta daty)
 - 3.43 (2026-12-21): UOO t.j. 2026/1730: lista zmian po t.j. przeliczona z ELI (2026/1733 od 2027-01-02 i 2027-06-18; przyszłe ujęte w t.j.: 2026/26, 2026/1123); SKW-SWW art. 14: powołanie t.j. 2026/1730
 - 3.42 (2026-12-21): automatyczna aktualizacja numerów t.j. z ELI 2026-12-21: o obronie Ojczyzny 2025/825 → 2026/1730 (sam numer t.j.; treść przepisów nie porównywana)

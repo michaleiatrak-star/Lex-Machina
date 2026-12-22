@@ -21,9 +21,9 @@ Renta socjalna (niezdolność od dzieciństwa / nauki) → `mod-ustawa-renta-soc
 | art. 13 ust. 6 (od 2027-01-01) | celowość przekwalifikowania orzeka się przy trwałej utracie zdolności w dotychczasowym zawodzie i możliwości jej odzyskania po przekwalifikowaniu |
 | art. 14 ust. 1 | orzeka **lekarz orzecznik ZUS** (niezdolność, stopień, data powstania, trwałość, związek przyczynowy, samodzielna egzystencja, przekwalifikowanie); od 2027-01-01 — orzeczenie na zasadach ustawy o systemie ubezpieczeń społecznych |
 | art. 14 ust. 2 | brak daty powstania — koniec ustalonego okresu; brak okresu — data wniosku |
-| art. 14 ust. 2a–2c | **sprzeciw do komisji lekarskiej ZUS — 14 dni** od doręczenia orzeczenia, przez jednostkę ZUS właściwą dla zamieszkania; sprzeciw po terminie nie jest rozpatrywany, ZUS może przywrócić termin (także po odrzuceniu odwołania z art. 477⁹ § 3¹ KPC) |
-| art. 14 ust. 2d | zarzut wadliwości Prezesa ZUS — 14 dni od wydania orzeczenia |
-| art. 14 ust. 3 | orzeczenie (bez sprzeciwu) albo orzeczenie komisji — podstawa decyzji ZUS |
+| art. 14 ust. 2a–2c (do 2026-12-31) | **sprzeciw do komisji lekarskiej ZUS — 14 dni** od doręczenia orzeczenia, przez jednostkę ZUS właściwą dla zamieszkania; sprzeciw po terminie nie jest rozpatrywany, ZUS może przywrócić termin (także po odrzuceniu odwołania z art. 477⁹ § 3¹ KPC) |
+| art. 14 ust. 2d (do 2026-12-31) | zarzut wadliwości Prezesa ZUS — 14 dni od wydania orzeczenia |
+| art. 14 ust. 3 (do 2026-12-31) | orzeczenie (bez sprzeciwu) albo orzeczenie komisji — podstawa decyzji ZUS |
 | art. 57 ust. 1 | warunki łączne: (1) niezdolność; (2) wymagany staż składkowy i nieskładkowy; (3) niezdolność powstała w okresach ubezpieczenia/zrównanych z art. 57 ust. 1 pkt 3 albo **w ciągu 18 miesięcy** od ich ustania; (4) brak prawa do emerytury z FUS i niespełnianie warunków do niej |
 | art. 57 ust. 2 | warunek pkt 3 nie dotyczy: staż ≥20 lat (kobieta) / ≥25 lat (mężczyzna) **i** całkowita niezdolność |
 | art. 58 ust. 1 | wymagany staż wg wieku powstania niezdolności: do 20 lat — 1 rok; 20–22 — 2 lata; 22–25 — 3 lata; 25–30 — 4 lata; powyżej 30 — 5 lat |

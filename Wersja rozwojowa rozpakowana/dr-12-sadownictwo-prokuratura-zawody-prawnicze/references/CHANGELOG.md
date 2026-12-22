@@ -1,5 +1,7 @@
 # CHANGELOG — dr-12-sadownictwo-prokuratura-zawody-prawnicze
 
+- 4.59 (2026-12-22): Nowy moduł dr-09/mod-PRD-rejestracja-pojazdow; check_nowelizacje.py: nowelizacje aktów bez t.j. i dalsze etapy wejścia w życie (T58); uzupełnione nagłówki i rejestr zmian (ELI 2026-12-22)
+- 4.58 (2026-12-22): migawka stanu prawnego przeliczona po scaleniu z main (2026-12-22)
 - 4.57 (2026-12-22): przegląd PrEn: 2026/1709 (data przeglądu)
 - 4.56 (2026-12-19): NOWY mod-ustawa-nieodplatna-pomoc-prawna (t.j. 2026/44)
 - 4.55 (2026-12-19): indeks WZORY-URZEDOWE.md: formularze urzędów (ZUS, KRUS, KAS, MS, biznes.gov.pl, e-Justice) jako spis kategorii z liczbą i odesłaniem do indeks-<URZĄD>.md w JUR:wzory-urzedowe

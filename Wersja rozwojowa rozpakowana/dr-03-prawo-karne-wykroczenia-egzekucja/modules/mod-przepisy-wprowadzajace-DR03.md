@@ -9,10 +9,10 @@ source_policy: "RZĄD 1 only"
 # Przepisy wprowadzające — kodeksy karne, wykroczenia, karne skarbowe
 
 **Akt:** PwKk (Przepisy wprowadzające Kodeks karny) — akt pierwotny, bez t.j.: Dz.U. 1997 poz. 554 (27 zmian; ELI 2026-12-02).
-**Akt:** PwKpk (Przepisy wprowadzające Kodeks postępowania karnego) — akt pierwotny, bez t.j.: Dz.U. 1997 poz. 556 (ELI 2026-12-02).
-**Akt:** PwKks (Przepisy wprowadzające Kodeks karny skarbowy) — akt pierwotny, bez t.j.: Dz.U. 1999 poz. 931 (ELI 2026-12-02).
+**Akt:** PwKpk (Przepisy wprowadzające Kodeks postępowania karnego) — akt pierwotny, bez t.j.: Dz.U. 1997 poz. 556 (7 zmian; ELI 2026-12-22).
+**Akt:** PwKks (Przepisy wprowadzające Kodeks karny skarbowy) — akt pierwotny, bez t.j.: Dz.U. 1999 poz. 931 (6 zmian; ELI 2026-12-22).
 **Akt:** PwKw (Przepisy wprowadzające Kodeks wykroczeń) — akt pierwotny, bez t.j.: Dz.U. 1971 poz. 115 (21 zmian; ELI 2026-12-02).
-**Akt:** PwKpw (Przepisy wprowadzające Kodeks postępowania w sprawach o wykroczenia) — akt pierwotny, bez t.j.: Dz.U. 2001 poz. 1149 (ELI 2026-12-02).
+**Akt:** PwKpw (Przepisy wprowadzające Kodeks postępowania w sprawach o wykroczenia) — akt pierwotny, bez t.j.: Dz.U. 2001 poz. 1149 (2 zmiany; ELI 2026-12-22).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Odczyt z tekstów ELI (tekst pierwotny); po licznych zmianach potwierdź brzmienie przed powołaniem.
 **Stan prawny na dzień:** 2026-12-02 (weryfikacja w ELI (verified_on); zmiany późniejsze sprawdź w ELI).
 

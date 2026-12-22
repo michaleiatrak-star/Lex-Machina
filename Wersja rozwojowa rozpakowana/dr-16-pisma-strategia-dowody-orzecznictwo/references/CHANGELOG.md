@@ -1,5 +1,7 @@
 # CHANGELOG — dr-16-pisma-strategia-dowody-orzecznictwo
 
+- 3.28 (2026-12-22): Nowy moduł dr-09/mod-PRD-rejestracja-pojazdow; check_nowelizacje.py: nowelizacje aktów bez t.j. i dalsze etapy wejścia w życie (T58); uzupełnione nagłówki i rejestr zmian (ELI 2026-12-22)
+- 3.27 (2026-12-22): migawka stanu prawnego przeliczona po scaleniu z main (2026-12-22)
 - 3.26 (2026-12-22): ewidencja ludności art. 46 — 2026/1733 [OD 2027-06-19]
 - 3.25 (2026-12-19): WZORY-URZEDOWE.md dziedziny: wzory z rozporządzeń (rejestr JUR:wzory-urzedowe, ELI), czytane przez indeks prawa aplikacji z codzienną kontrolą zmian; odesłanie w SKILL.md
 - 3.24 (2026-12-18): Nagłówki t.j. w 9 modułach (sprawdzone w ELI 2026-12-18): USport 2026/95, KPC 2026/468, PUSP 2024/334, UDE 2026/3, Konstytucja 1997/483, KC, KP, UDWP 2025/296, UEP 2024/1696, UNZA 2026/1519, UDIP 2022/902, UOP 2025/1611, UEL 2026/384, UDO 2025/1753, UDP 2026/196, PrASC 2026/393, PrPras 2018/1914; kontroler kompletności oznaczony jako moduł metodyczny; kalkulatory: poprawiony opis t.j. ustawy o emeryturach pomostowych; migawka zamknięta

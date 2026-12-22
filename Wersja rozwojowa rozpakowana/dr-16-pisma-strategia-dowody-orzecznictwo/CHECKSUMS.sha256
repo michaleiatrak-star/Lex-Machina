@@ -1,7 +1,7 @@
-4568b19499a0fc4c84c6fe545ce64f7a8cc33d35ad9abd8e5de19ad2e14407d3  ./MAPA-AKTOW.md
+4cc0c9f04b0b9769c9d2ecc917e9f167ca7233ec495c0b171fb69f0c3b27daad  ./MAPA-AKTOW.md
 5a89ff152987ca0c31562dd0d94ce17864cc9aa908f408c63515a105208f9bef  ./MAPA-POKRYCIA.md
 ff2f5c239252308e995668e5167cbeb05a4368b56c583d536c15e74390eb0cbc  ./PORTABILITY-MANIFEST.md
-1c224dfa991d15d2b4b7498b5c5f26c36e9e886a4fb5a48cd6b94c6093ec8cc3  ./SKILL.md
+1428f0ddb8aced8c40bec8c477077c8657b9ed6175759452f81d7e8b857744e9  ./SKILL.md
 a194cfc1159183145214116c47f4e24206569b2f0e4bb2388486b69f0d230f59  ./WZORY-URZEDOWE.md
 5b9edca7fc9b4da72a01f2540817b96534448face01f09eef1ab08ae4e24b529  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
@@ -10,11 +10,11 @@ e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.
 c0bbf165a113f9d1c9e8e8a1b02ac20c574f0744cecd2e1b2a3bf03148057b0f  ./modules/mod-KPC-odtworzenie-akt-zaginionych-zniszczonych.md
 abcbbfede262ff949cc556c25c12bb2b01610c937afbe6eeaeba566d5a971651  ./modules/mod-KPC-procedury-UE-TSUE-ETPC.md
 e0f53c1ee445ede272acd77276e93197423f623b04795031d94e2f4eb783dec7  ./modules/mod-KPC-wzory-pism-procesowych.md
-3cb361db5725ebab0bb2acac5345c43e0b672201cb703d60d13b25e5e1ddbd9c  ./modules/mod-Konstytucja-prawa-i-wolnosci-procesowe.md
+228386bf8b3ff42e3c2aa5b3db8739112e60ab50006557332d58adb7b42a2e97  ./modules/mod-Konstytucja-prawa-i-wolnosci-procesowe.md
 a434dee5fbd8d31a015edd6001b1c0942dbce5cb95d631b338d0bf93daf4efa0  ./modules/mod-narzedzie-kalkulatory.md
 2f9e69b5caa439adee3561d65bfa7f41869794456dee6d1333d26e02c87f6bf2  ./modules/mod-narzedzie-kontroler-kompletnosci.md
 85ed14a9601d69a3e3fe5b01455407e22b0610d233df26fecd3be16be332d480  ./modules/mod-ustawa-archiwa-dokumentacja.md
 9e775f5e68143113e54dcc33f55924ef628658855266c0c88a3d0949a518ece7  ./modules/mod-ustawa-obywatelstwo-paszporty-ewidencja.md
 3d5ad7625453e51c24aa23ecba834d76cbfbc683363d3b7b6ee14d2b3c108f5b  ./modules/mod-ustawa-prawo-prasowe-media.md
-1364e72edb030a5414253b39af4bce7f8740b370ef927a77ce42c5e0cd648e01  ./references/CHANGELOG.md
+76d9d94bb8f6687f30baf1e55f7fd3e2a8d04c271d9dfb6558e2278aead91dc5  ./references/CHANGELOG.md
 2d0a5cc2977a48d357e3d41caef2a057ab0eb2c15ee07181e67bb2b3d616449c  ./references/HISTORIA-ZMIAN-PLIKOW.md

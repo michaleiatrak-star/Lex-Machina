@@ -209,6 +209,9 @@ def main():
         ("T54", "T54 WYSOKI — wzory urzędowe: rejestry, kopie, aktualność", "wzory_urzedowe.py", ["sprawdz"]),
         # 2026-12-21: przegląd t.j. od dnia ostatniego przeglądu (STAN-PRZEGLADU-TJ.json) i przeliczenie nagłówków **Akt:**.
         ("T55", "T55 WYSOKI — przegląd t.j. przyrostowy i przeliczenie listy zmian po t.j. (unittest, offline)", "test_audit_tj_przyrostowy.py", []),
+        ("T56", "T56 WYSOKI — uchylenie z datą przyszłą to nie jednostka uchylona (unittest, offline)", "test_check_uchylone.py", []),
+        ("T57", "T57 WYSOKI — status projektu ustawy: weto, Trybunał, zakończenie, ogłoszenie (unittest, offline)", "test_check_procedowane.py", []),
+        ("T58", "T58 WYSOKI — nowelizacje: akt bez t.j., dalsze etapy w rejestrze, zapis zbiorczy (unittest, offline)", "test_check_nowelizacje.py", []),
         ("MOCK", "MOCK — self-test sync_dzu_eli wobec lokalnego mock-ELI", "mock_eli_server_test.py", []),
     ]:
         sekcja(label)

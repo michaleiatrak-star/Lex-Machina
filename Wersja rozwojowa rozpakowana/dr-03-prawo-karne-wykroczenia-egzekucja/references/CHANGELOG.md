@@ -1,5 +1,7 @@
 # CHANGELOG — dr-03-prawo-karne-wykroczenia-egzekucja
 
+- 3.103 (2026-12-22): Nowy moduł dr-09/mod-PRD-rejestracja-pojazdow; check_nowelizacje.py: nowelizacje aktów bez t.j. i dalsze etapy wejścia w życie (T58); uzupełnione nagłówki i rejestr zmian (ELI 2026-12-22)
+- 3.102 (2026-12-22): migawka stanu prawnego przeliczona po scaleniu z main (2026-12-22)
 - 3.101 (2026-12-22): KW art. 49-64: poprawka powołania; KKS: rozporządzenie o mandatach skarbowych 2026/1746 [OD 2026-12-26]
 - 3.100 (2026-12-19): NOWY mod-ustawa-ochrona-pokrzywdzonego-swiadka (t.j. 2026/1306); mod-KK-przemoc-domowa: nakaz/zakaz z art. 15aa–15ak UPol (zamiast błędnego KPK), niebieska karta, kwalifikatory u.p.p.d.
 - 3.99 (2026-12-19): indeks WZORY-URZEDOWE.md: formularze urzędów (ZUS, KRUS, KAS, MS, biznes.gov.pl, e-Justice) jako spis kategorii z liczbą i odesłaniem do indeks-<URZĄD>.md w JUR:wzory-urzedowe

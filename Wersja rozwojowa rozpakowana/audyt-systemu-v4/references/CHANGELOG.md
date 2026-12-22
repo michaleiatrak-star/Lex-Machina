@@ -1,5 +1,7 @@
 # CHANGELOG — audyt-systemu-v4
 
+- 6.300 (2026-12-22): Nowy moduł dr-09/mod-PRD-rejestracja-pojazdow; check_nowelizacje.py: nowelizacje aktów bez t.j. i dalsze etapy wejścia w życie (T58); uzupełnione nagłówki i rejestr zmian (ELI 2026-12-22)
+- 6.299 (2026-12-22): check_procedowane.py: statusy WETO, W TRYBUNALE, ZAKOŃCZONY, OGŁOSZONA i dopasowanie aktu w roczniku Dz.U. (T57); check_uchylone.py: UCHYLANY_OD (T56)
 - 6.298 (2026-12-22): STAN-PRZEGLADU-TJ: pełny przegląd t.j. 2026-12-22; T53: jedna ustawa może mieć korekty dla kilku aktów (klucz: para)
 - 6.297 (2026-12-21): przegląd t.j. przyrostowy od dnia ostatniego przeglądu (STAN-PRZEGLADU-TJ.json, --stan/--zapisz-stan/--pelny); ponawianie rocznika ELI przy chwilowym 404; regresja w UTF-8 na Windows; T3 bez parowania „Przepisy wprowadzające”; widmowe pokrycie: pełne ścieżki modułów; selftest dowiązań na Windows
 - 6.296 (2026-12-21): automatyczna aktualizacja numerów t.j. z ELI 2026-12-21: Kodeks pracy 2018/917 → 2026/1245; Ministra Kultury i Dziedzictwa Narodowego w sprawie sposobu i trybu zaliczania b 2021/251 → 2026/1737; Ministra Rolnictwa i Rozwoju Wsi w sprawie kwalifikacji osób uprawnionych do zaw 2021/1033 → 2026/1732; o finansowym wsparciu rodzin i innych osób w nabywaniu własnego mieszkania 2021/403 → 2023/1296; o obronie Ojczyzny 2025/825 → 2026/1730; o ograniczeniu prowadzenia działalności gospodarczej przez osoby pełniące funkcj 2025/499 → 2026/1705 (sam numer t.j.; treść przepisów nie porównywana)

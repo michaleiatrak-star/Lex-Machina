@@ -1,8 +1,8 @@
-46ca78f717aaafa26b0d929a391b0d6a8b4fbab3297534b28f98b62240fd3e27  ./KATALOG-TJ.md
-e9a71336bb3a6cfac58ef206c7de4d00e9ffe8b11452b673fa3716591089a8cb  ./MAPA-AKTOW.md
+3dfffbb84aeb8de5aa1feaa2f62903bcf6c4228f188580ff6bc3ee39b0d12560  ./KATALOG-TJ.md
+e8dbbccc88c47f16a122537a02ccf8c55fce6452fa1babbae6dcd7628471da3c  ./MAPA-AKTOW.md
 e58d4e23ee2edc96c787ad7a77b0346350b0275efab17da3513fbeceb7c75f01  ./MAPA-POKRYCIA.md
 c3c0e8ed344a6c2b92568f11ca27beb5578fe25b56904efede551fb4ca05cd06  ./PORTABILITY-MANIFEST.md
-cb94b02281187ea69c2530e6a1710cc3a3ddbf526fe4b12b496628578cefb89b  ./SKILL.md
+ff15d6fe3d3dd5125501aed60525f2d0a11348326c15c9a4888d7b7156dc3fcd  ./SKILL.md
 280418e3771c7ce3056eae1cf9a98b31f315c76359933a501dddd363db2e5df8  ./WZORY-URZEDOWE.md
 9422acfeb4a236fb0929cb502f7748b182c9c3e8290c93223fe29bafef1e1abb  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
@@ -22,5 +22,5 @@ a96f240ef5ac8ece37f01f5f26f7ce009ba72e11158a548a919415d7db5b4bc7  ./modules/mod-
 653cea867f9791368aaccd7580ca9b702e44fb948faa3f52f3a68bd30a295e12  ./modules/mod-ustawa-KRS-i-ustroj-wladzy.md
 73ca5f0ae704f68e6fd4c848cb9aeab2adb845197a55e1964eef3a6b0f6ac34a  ./modules/mod-ustawa-SN-sad-najwyzszy.md
 853fddee77b76cbecef8e89e614461e4f0155c0ad2f2f643e68dcc4638b735f1  ./modules/mod-ustawa-partie-polityczne-referendum.md
-fd8f5b83718fec7bc6c87d83a766de3834ff62358714c691aeec2d179b8243ea  ./references/CHANGELOG.md
+79519209b6cc9ed5dffbd10ae5bf87159c1477c25c268360fead395dd3149998  ./references/CHANGELOG.md
 83d66e067e25f3c75047ddefba576d0c4b8dfc273374e504015796e0fede41f6  ./references/HISTORIA-ZMIAN-PLIKOW.md
