@@ -1,8 +1,8 @@
-498ae42aebc2d79cbf5db5f6d6b7c32f4a645c3ed7aa8a1ab261f036cd416a39  ./KATALOG-TJ.md
+6a92d6c1469c4e2056f0bb9d76d07eb55ddb221672b51cb71169ddfed2c0e296  ./KATALOG-TJ.md
 e8c05109e25deed3092e29e3ca50100269cad1a13236dcd17ae714ae0a8c8fa2  ./MAPA-AKTOW.md
 84fbdd6dfdb3ad551151d32894512f714a9bac83704cc5785ed005145dedf73a  ./MAPA-POKRYCIA.md
 a986dcd31efdd096cf4b443546167244d8a775903ead547b5efd34c80f594660  ./PORTABILITY-MANIFEST.md
-3cba8e16f3e2ee5b75825199cf44a0b5a8a418bf83e724f30a088cf5f84eeabd  ./SKILL.md
+6e4d51abd93475da993fd786eb132de9559948c6637c6a9bac3e5c6080ccb9fd  ./SKILL.md
 c8231c96ec0e743715e453ea205a5d1ec694476c5337b62f642263de18e9da89  ./WZORY-URZEDOWE.md
 47051ab8dbef53d8b88099b73b2ef0aa23b5d25890379654938526598bbafd37  ./agents/openai.yaml
 9be88f8dd4c5e658961515c71389eafd45142ffa68bcae58e8dcff57d178ed91  ./assets/icon.svg
@@ -57,11 +57,11 @@ c180aa570ec64f5e2fa90d4341b35af2c8a8a40697aefa790d285a316a906133  ./modules/mod-
 f82c5610f474a2afc9bf205de58d85c7c000a8234adc58b6087248c8dec77bd6  ./modules/mod-ustawa-zwolnienia-grupowe.md
 80e05d21f03188e1c1240a67767a8f28f250a76ddbf2600906f625bb268aae11  ./modules/mod-wypadek-przy-pracy-choroba-zawodowa.md
 5ff5de30ca704f7af7d5b79a23a75990649db2fa965088368a522170952f67ba  ./modules/mod-zwolnienia-grupowe-current-state-COV.md
-25fb65c88d2ee3ee5730c8a67668d34dd31147cf1368f22b1f636c4b10730dd2  ./references/CHANGELOG.md
+acff307cb48968553c5cb78066e7e245df7c6f179b207762a78b73bff0dc7fa5  ./references/CHANGELOG.md
 524575362b60f3d2eeb1b219131da9540142ca27bf15bcd7e46e31618e6ccc06  ./references/HISTORIA-ZMIAN-PLIKOW.md
 384d2e96b03961af44947b2f35d0835fdb8323e790c2f049b29d5c25f859741a  ./modules/mod-ustawa-fundusz-alimentacyjny.md
-50164e1750a83ffac92c6fcc78c04dd416246ecabfd03de3beedf64974ec2a21  ./modules/mod-ustawa-karta-duzej-rodziny.md
-b97e4c8589fe5a773602b63eda6809cb94cd712c1e17c312187134240e1336b8  ./modules/mod-ustawa-renta-socjalna.md
+d15ed09e52092696d4f893123d67e294185835a74017fc9e6114e25046e0f142  ./modules/mod-ustawa-karta-duzej-rodziny.md
+f6fbe3ffd187bde7d5d481f86ed2f5759e4d3e29c4eebe9fac93c3f54c39b38a  ./modules/mod-ustawa-renta-socjalna.md
 6001b2c31a7db68f78cdc7e3a9f5d1046128a93d922b71dd98e4a26d375755b3  ./modules/mod-ustawa-rodzicielskie-swiadczenie-uzupelniajace.md
 12880af84092deb566e5c0757d228a5bad45f05418bce8633c26f72f3b50388a  ./modules/mod-ustawa-swiadczenie-wychowawcze-800plus.md
-35825ea6e1a61c56b2bda7271db60e18384d3bbbe2d1383c9937bccc4d5d7b15  ./modules/mod-ustawa-FUS-renta-niezdolnosc-do-pracy.md
+7eb6c3e56b97c0583bfada3687712857b2aa08d114de6688fc741f8867964f61  ./modules/mod-ustawa-FUS-renta-niezdolnosc-do-pracy.md

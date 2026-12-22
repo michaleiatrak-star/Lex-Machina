@@ -1,6 +1,7 @@
 # CHANGELOG — prawo-polskie-moduly-v1
 
 ## 1.4 (2026-12-19)
+- 1.5 (2026-12-22): KPK 2026/1600 w mocy od 2026-12-18 (znacznik [OD] zdjęty)
 - mod-J22-kc-umowy-nazwane: odesłanie do części 01-05
 
 ## 1.3 (2026-12-19)

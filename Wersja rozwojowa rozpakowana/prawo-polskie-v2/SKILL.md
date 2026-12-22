@@ -1,6 +1,6 @@
 ---
 name: prawo-polskie-v2
-version: "6.183"
+version: "6.184"
 type: domain-router
 status: production
 compatibility: "live_web_lookup, cross_skill_file_read"
@@ -11,7 +11,7 @@ dependencies:
     - prawo-polskie-moduly-v1  # 2026-12-16: druga część warstwy PL (moduły kluczy JUR:)
   # 2026-09-27e: jawna zależność (każdy skill systemu korzysta z `shared`); pole czytane przy imporcie z marketplace
 changelog: |
-  Wersja bieżąca: 6.183 (2026-12-21): REJESTR-ZMIAN-W-CZASIE B: 2026/1632 art. 5–6 (brzmienie nadane, nie dotychczasowe), 2026/1646 art. 7 (brak modułu rejestracji pojazdów); KOREKTY-ELI: korekty dat 2026/1412 i 2026/1733; KATALOG-TJ: UOO 2026/1730, UOHZ 2021/36
+  Wersja bieżąca: 6.184 (2026-12-22): REJESTR-ZMIAN-W-CZASIE C: 2026/1733, 1742, 1744, 1745; KOREKTY-ELI: 2026/1733 od 2027-06-19; KATALOG-TJ bez rozporządzeń zastąpionych nowym aktem
   6.182 (2026-12-21): automatyczna aktualizacja numerów t.j. z ELI 2026-12-21: Kodeks pracy 2018/917 → 2026/1245; Ministra Kultury i Dziedzictwa Narodowego w sprawie sposobu i trybu zaliczania b 2021/251 → 2026/1737; Ministra Rolnictwa i Rozwoju Wsi w sprawie kwalifikacji osób uprawnionych do zaw 2021/1033 → 2026/1732; o finansowym wsparciu rodzin i innych osób w nabywaniu własnego mieszkania 2021/403 → 2023/1296; o obronie Ojczyzny 2025/825 → 2026/1730; o ograniczeniu prowadzenia działalności gospodarczej przez osoby pełniące funkcj 2025/499 → 2026/1705 (sam numer t.j.; treść przepisów nie porównywana)
   6.181 (2026-12-19): flash DR-04: komisja lekarska ZUS, sprzeciw do komisji lekarskiej, renta z tytułu niezdolności; „potrącenie”: DR-02 (wierzytelności, oświadczenie o potrąceniu), DR-03 (potrącenie pieszego, kierowca uciekł), DR-04 (z wynagrodzenia, z wypłaty, z emerytury); ROUTING-MAP: moduł renty FUS
   6.180 (2026-12-19): popularne sprawy: flash DR-02 (kontakty z córką/synem, Rzecznik Finansowy, reklamacja w banku, ogród działkowy), DR-03 (zakaz zbliżania, nakaz opuszczenia, ochrona świadka), DR-04 (fundusz alimentacyjny, renta socjalna, Karta Dużej Rodziny, czworo dzieci, RSU), DR-05 (Ukrainiec, status UKR), DR-12 (nieodpłatna pomoc prawna); ROUTING-MAP: 10 nowych modułów; routing-10000 bez strat

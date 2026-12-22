@@ -47,7 +47,7 @@ Stan ELI 2026-12-16: KPC t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473, 830, 1
 
 *Moduł `JUR:dowody-mp5-instrumenty-ataku` — wydzielone 2026-12-16 z `analizator-dowodow-v3/modules/MP5-atak.md` (metoda zostaje w narzędziu).
 Stan ELI 2026-12-16: KPC t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473, 830, 1003, 1046, 1296, 2026/1608 [OD 2027-01-03: 2026/1608] — nie obejmują
-art. 129, 205¹², 227, 235¹, 235², 278, 458⁵); KPK t.j. Dz.U. 2026 poz. 490 (zm. po t.j.: 2026/638, 760, 882, 901, 1600 [OD 2026-12-18],
+art. 129, 205¹², 227, 235¹, 235², 278, 458⁵); KPK t.j. Dz.U. 2026 poz. 490 (zm. po t.j.: 2026/638, 760, 882, 901, 1600,
 1657 [OD 2027-03-01] — nie obejmują art. 170).*
 
 ### Podstawy wektorów AD

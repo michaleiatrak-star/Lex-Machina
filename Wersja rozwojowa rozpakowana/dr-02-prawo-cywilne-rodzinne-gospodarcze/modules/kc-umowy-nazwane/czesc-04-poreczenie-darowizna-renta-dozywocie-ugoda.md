@@ -1,6 +1,6 @@
 # kc-umowy-nazwane — część 4: poręczenie, darowizna, renta, dożywocie, ugoda
 
-**Akt:** KC — t.j. Dz.U. 2026 poz. 795; art. 876–918 bez zmian po t.j. (odczyt ELI 2026-12-19).
+**Akt:** KC — t.j. Dz.U. 2026 poz. 795 (zm. 2026/507 [OD 2028-11-01: 2026/507] — art. 860 § 3–4, umowa spółki cywilnej przez CEIDG; nie dotyczy przepisów modułu); art. 876–918 bez zmian po t.j. (odczyt ELI 2026-12-19).
 **Moduł wskazuje przepis i jego funkcję, nie zastępuje brzmienia** — przed powołaniem w piśmie pobierz brzmienie z ELI.
 Podatek od darowizny i zwolnienie grupy zerowej (art. 4a u.p.s.d., zgłoszenie) → DR-06; zachowek i doliczanie darowizn → `mod-KC-spadki-zachowek-dzial-rozrzadzenia.md`; darowizna a majątek wspólny → `mod-KRO-rodzinne.md`.
 

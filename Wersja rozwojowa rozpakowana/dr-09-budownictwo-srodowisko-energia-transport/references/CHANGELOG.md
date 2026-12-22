@@ -1,5 +1,6 @@
 # CHANGELOG — dr-09-budownictwo-srodowisko-energia-transport
 
+- 3.86 (2026-12-22): 2026/1632 w mocy od 2026-12-22: znaczniki [OD] zamienione w 13 modułach; przegląd nagłówków
 - 3.85 (2026-12-19): indeks WZORY-URZEDOWE.md: formularze urzędów (ZUS, KRUS, KAS, MS, biznes.gov.pl, e-Justice) jako spis kategorii z liczbą i odesłaniem do indeks-<URZĄD>.md w JUR:wzory-urzedowe
 - 3.84 (2026-12-19): WZORY-URZEDOWE.md dziedziny: wzory z rozporządzeń (rejestr JUR:wzory-urzedowe, ELI), czytane przez indeks prawa aplikacji z codzienną kontrolą zmian; odesłanie w SKILL.md
 - 3.83 (2026-12-18): mod-ustawa-czyste-powietrze-pomoc-poszkodowanym (nowy) — ustawa o pomocy beneficjentom „Czyste Powietrze”, Dz.U. 2026 poz. 1609, w mocy od 2026-12-18 (zawieszenie spłaty, wyłączenie odpowiedzialności, umorzenie, art. 12); przegląd 4 modułów po 2026/1709; migawka zamknięta

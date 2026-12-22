@@ -1,12 +1,12 @@
 # mod-inspekcja-ochrony-srodowiska-GIOS-WIOS
 
-**Akt:** POS (Prawo ochrony środowiska) — t.j. Dz.U. 2026 poz. 1453 (zm. po t.j.: 2026/1632 [OD 2026-12-22: 2026/1632] — art. 195, 215, 216, 378, 380; 2026/1604 [OD 2027-01-01: 2026/1604] — art. 421l; przyszłe ujęte w t.j.: 2026/176 [OD 2027-02-18: 2026/176] — art. 421d ust. 1 (uchylony), art. 421d ust. 3, art. 421d ust. 4, art. 421d ust. 5).
+**Akt:** POS (Prawo ochrony środowiska) — t.j. Dz.U. 2026 poz. 1453 (zm. po t.j.: 2026/1632 od 2026-12-22 — art. 195, 215, 216, 378, 380; 2026/1604 [OD 2027-01-01: 2026/1604] — art. 421l; przyszłe ujęte w t.j.: 2026/176 [OD 2027-02-18: 2026/176] — art. 421d ust. 1 (uchylony), art. 421d ust. 3, art. 421d ust. 4, art. 421d ust. 5).
 **Akt:** KC (Kodeks cywilny) — t.j. Dz.U. 2026 poz. 795 (przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 860 § 3 (dodany), art. 860 § 4 (dodany)).
-**Akt:** UIOS (ustawa o Inspekcji Ochrony Środowiska) — t.j. Dz.U. 2024 poz. 425 (zm. po t.j.: 2025/1863 od 2026-01-13 — art. 2; 2026/1157 od 2026-09-16 — art. 2, 4a, 18; 2026/1632 [OD 2026-12-22: 2026/1632] — art. 5, 10aa).
+**Akt:** UIOS (ustawa o Inspekcji Ochrony Środowiska) — t.j. Dz.U. 2024 poz. 425 (zm. po t.j.: 2025/1863 od 2026-01-13 — art. 2; 2026/1157 od 2026-09-16 — art. 2, 4a, 18; 2026/1632 od 2026-12-22 — art. 5, 10aa).
 **Akt:** UZSS (ustawa o zapobieganiu szkodom w środowisku i ich naprawie) — t.j. Dz.U. 2020 poz. 2187.
 **Akt:** KPA (Kodeks postępowania administracyjnego) — t.j. Dz.U. 2025 poz. 1691.
 **Akt:** KK (Kodeks karny) — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j.: 2026/1466 od 2026-11-21 — art. 42, 84).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: terminy, progi i kwoty porównane z t.j.).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Wersja:** 1.0 | **Dodano:** 2026-07-21
@@ -41,7 +41,7 @@ strukturze, kompetencjach i uprawnieniach kontrolnych.
     WYMAGA to ZGODY Głównego Inspektora Ochrony Środowiska (mechanizm
     "podwójnej kontroli" nad obsadą stanowiska — wojewoda NIE MOŻE
     powołać WIOŚ samodzielnie, bez akceptacji centrali)
-□ [OD 2026-12-22: 2026/1632] OBSZARY MORSKIE (art. 5 ust. 1, 1a, 1b, 4a
+□ (od 2026-12-22, Dz.U. 2026 poz. 1632) OBSZARY MORSKIE (art. 5 ust. 1, 1a, 1b, 4a
   UIOS): w sprawach z art. 2 ust. 1 pkt 6 i 7 WIOŚ działa także na
   obszarach morskich RP — Pomorski WIOŚ od wschodniej granicy państwa
   do południka 16°41'56,70'' E, Zachodniopomorski — dalej do zachodniej

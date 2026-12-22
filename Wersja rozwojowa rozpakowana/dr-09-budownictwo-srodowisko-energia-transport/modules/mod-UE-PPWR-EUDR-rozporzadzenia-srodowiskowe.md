@@ -3,8 +3,8 @@
 **Akt:** UL (ustawa o lasach) — t.j. Dz.U. 2026 poz. 663.
 **Akt:** PrLow (Prawo łowieckie) — t.j. Dz.U. 2025 poz. 539 (zm. po t.j.: 2025/1795 od 2026-03-18 — art. 8, 8a, 8c, 11, 22, 42aa).
 **Akt:** UOpak (ustawa o gospodarce opakowaniami i odpadami opakowaniowymi) — t.j. Dz.U. 2026 poz. 619 (zm. po t.j.: 2026/1605 [OD 2028-01-01: 2026/1605] — art. 7; przyszłe ujęte w t.j.: 2026/176 [OD 2027-02-18: 2026/176] — art. 29 ust. 5 (uchylony), art. 40g ust. 7 (uchylony)).
-**Akt:** UIOS (ustawa o Inspekcji Ochrony Środowiska) — t.j. Dz.U. 2024 poz. 425 (zm. po t.j.: 2025/1863 od 2026-01-13 — art. 2; 2026/1157 od 2026-09-16 — art. 2, 4a, 18; 2026/1632 [OD 2026-12-22: 2026/1632] — art. 5, 10aa).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: terminy, progi i kwoty porównane z t.j.).
+**Akt:** UIOS (ustawa o Inspekcji Ochrony Środowiska) — t.j. Dz.U. 2024 poz. 425 (zm. po t.j.: 2025/1863 od 2026-01-13 — art. 2; 2026/1157 od 2026-09-16 — art. 2, 4a, 18; 2026/1632 od 2026-12-22 — art. 5, 10aa).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 > **Moduł dziedzinowy DR-09.** Obejmuje dwa rozporządzenia UE, które **stosuje

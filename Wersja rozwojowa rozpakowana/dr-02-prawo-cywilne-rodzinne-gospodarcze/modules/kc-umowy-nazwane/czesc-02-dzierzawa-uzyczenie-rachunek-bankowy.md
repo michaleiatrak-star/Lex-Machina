@@ -1,6 +1,6 @@
 # kc-umowy-nazwane — część 2: dzierżawa, użyczenie, rachunek bankowy
 
-**Akt:** KC — t.j. Dz.U. 2026 poz. 795; art. 693–733 bez zmian po t.j. (odczyt ELI 2026-12-19).
+**Akt:** KC — t.j. Dz.U. 2026 poz. 795 (zm. 2026/507 [OD 2028-11-01: 2026/507] — art. 860 § 3–4, umowa spółki cywilnej przez CEIDG; nie dotyczy przepisów modułu); art. 693–733 bez zmian po t.j. (odczyt ELI 2026-12-19).
 **Moduł wskazuje przepis i jego funkcję, nie zastępuje brzmienia** — przed powołaniem w piśmie pobierz brzmienie z ELI.
 Dzierżawa gruntów rolnych: także ustawa o kształtowaniu ustroju rolnego i pierwokup KOWR → DR-10; najem → `JUR:umowy-j1-najem-przepisy`.
 

@@ -1,6 +1,6 @@
 # kc-umowy-nazwane — część 1: sprzedaż, rękojmia B2B, gwarancja, szczególne rodzaje sprzedaży, zamiana, dostawa
 
-**Akt:** KC — t.j. Dz.U. 2026 poz. 795; art. 535–612 bez zmian po t.j. (odczyt ELI 2026-12-19).
+**Akt:** KC — t.j. Dz.U. 2026 poz. 795 (zm. 2026/507 [OD 2028-11-01: 2026/507] — art. 860 § 3–4, umowa spółki cywilnej przez CEIDG; nie dotyczy przepisów modułu); art. 535–612 bez zmian po t.j. (odczyt ELI 2026-12-19).
 **Moduł wskazuje przepis i jego funkcję, nie zastępuje brzmienia** — przed powołaniem w piśmie pobierz brzmienie z ELI.
 Sprzedaż konsumencka (niezgodność towaru z umową, UPK) → `mod-KC-konsumenckie.md`.
 

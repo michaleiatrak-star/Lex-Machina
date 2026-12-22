@@ -1,6 +1,6 @@
 # kc-umowy-nazwane — część 5: kontraktacja, przelew, przejęcie długu, pośrednictwo w obrocie nieruchomościami
 
-**Akt:** KC — t.j. Dz.U. 2026 poz. 795; art. 509–525 i 613–626 bez zmian po t.j. (odczyt ELI 2026-12-19).
+**Akt:** KC — t.j. Dz.U. 2026 poz. 795 (zm. 2026/507 [OD 2028-11-01: 2026/507] — art. 860 § 3–4, umowa spółki cywilnej przez CEIDG; nie dotyczy przepisów modułu); art. 509–525 i 613–626 bez zmian po t.j. (odczyt ELI 2026-12-19).
 **Akt:** UGN (ustawa o gospodarce nieruchomościami) — t.j. Dz.U. 2026 poz. 399 (zm. po t.j.: 2026/912 od 2026-07-31 — art. 10; 2026/875 [OD 2027-01-01: 2026/875] — art. 93; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 37); art. 179–181 odczytane z t.j. w ELI 2026-12-19, nowelizacje ich nie dotyczą.
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia** — przed powołaniem w piśmie pobierz brzmienie z ELI.
 **Stan prawny na dzień:** 2026-12-19.

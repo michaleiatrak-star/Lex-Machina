@@ -1,5 +1,6 @@
 # CHANGELOG — dr-03-prawo-karne-wykroczenia-egzekucja
 
+- 3.101 (2026-12-22): KW art. 49-64: poprawka powołania; KKS: rozporządzenie o mandatach skarbowych 2026/1746 [OD 2026-12-26]
 - 3.100 (2026-12-19): NOWY mod-ustawa-ochrona-pokrzywdzonego-swiadka (t.j. 2026/1306); mod-KK-przemoc-domowa: nakaz/zakaz z art. 15aa–15ak UPol (zamiast błędnego KPK), niebieska karta, kwalifikatory u.p.p.d.
 - 3.99 (2026-12-19): indeks WZORY-URZEDOWE.md: formularze urzędów (ZUS, KRUS, KAS, MS, biznes.gov.pl, e-Justice) jako spis kategorii z liczbą i odesłaniem do indeks-<URZĄD>.md w JUR:wzory-urzedowe
 - 3.98 (2026-12-19): MAPA-AKTOW: KKS — nieprowadzenie i nierzetelne prowadzenie ksiąg (art. 60–61, sprawdzone w t.j. 2025/633); WZORY-URZEDOWE.md dziedziny: wzory z rozporządzeń (rejestr JUR:wzory-urzedowe, ELI), czytane przez indeks prawa aplikacji z codzienną kontrolą zmian; odesłanie w SKILL.md

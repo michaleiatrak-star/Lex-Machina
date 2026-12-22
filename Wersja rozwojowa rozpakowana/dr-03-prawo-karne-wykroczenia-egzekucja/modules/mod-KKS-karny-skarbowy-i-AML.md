@@ -27,7 +27,9 @@ Tekst jednolity ogłoszony w Dz.U. 2025 poz. 633 odzwierciedla stan prawny na 4.
 ⚠️ **Daty z `2026/846` (ogłoszona 25.06.2026, ✅ RZĄD 1 2026-09-16g):** art. 8 pkt 1–3 i 6 lit. b
 (uchylenie **art. 16b**, art. 80f, art. 133 § 1 pkt 1, art. 140 § 1b–1c) — **1.10.2026**; art. 8 pkt 4, 5
 i 6 lit. a (**mandat karny zaoczny** — art. 137, 138, 140 § 1 zd. 1) — **6 miesięcy od ogłoszenia,
-tj. 26.12.2026**.
+tj. 26.12.2026**. Rozporządzenie o mandatach za wykroczenia skarbowe (t.j. Dz.U. 2023 poz. 1331) dostosowane
+od tej samej daty [OD 2026-12-26: 2026/1746]: przy mandacie zaocznym pouczenie następuje przez doręczenie mandatu
+(§ 5 ust. 2 pkt 2), zapłata także kartą (§ 12); dawne formularze z dołączonym pouczeniem — do 31.12.2028 (§ 2 noweli).
 
 **Reguła temporalna:** nie stosuj zmian z datą przyszłą przed ich wejściem w życie. Przy stanie faktycznym rozciągniętym w czasie zawsze sprawdź art. 2 KKS i właściwe przepisy przejściowe.
 

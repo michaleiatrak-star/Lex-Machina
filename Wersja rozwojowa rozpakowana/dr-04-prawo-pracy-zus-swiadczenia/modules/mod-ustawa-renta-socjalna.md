@@ -24,7 +24,7 @@ Renta z tytułu niezdolności do pracy (FUS) → `mod-ustawa-FUS-renta-niezdolno
 ## Ścieżka sporu
 
 1. Orzeczenie lekarza orzecznika → **sprzeciw** (tryb ustawy o FUS i u.s.u.s.; od 2027-01-01 zmiana trybu — sprawdź w ELI). Bez sprzeciwu odwołanie oparte wyłącznie na zarzutach do orzeczenia zostanie odrzucone (art. 477⁹ § 3¹ KPC).
-2. Decyzja ZUS → **odwołanie do sądu okręgowego (ubezpieczeń społecznych)**, 1 miesiąc od doręczenia, przez ZUS (art. 12 ust. 6 URS, art. 477⁹ § 1 KPC t.j. Dz.U. 2026 poz. 468; zm. po t.j.: 2026/473, 2026/830, 2026/1003, 2026/1046, 2026/1296, 2026/1608 [OD 2027-01-03] — nie zmieniają art. 477⁹; art. 477⁹ § 2¹ i § 3¹ w nowym brzmieniu od 2027-01-01 (wydrukowane w t.j.)); brak decyzji w 2 miesiące → odwołanie w każdym czasie (art. 477⁹ § 4).
+2. Decyzja ZUS → **odwołanie do sądu okręgowego (ubezpieczeń społecznych)**, 1 miesiąc od doręczenia, przez ZUS (art. 12 ust. 6 URS, art. 477⁹ § 1 KPC t.j. Dz.U. 2026 poz. 468; zm. po t.j.: 2026/473, 2026/830, 2026/1003, 2026/1046, 2026/1296, 2026/1608 [OD 2027-01-03: 2026/1608] (art. 477¹⁴ § 2¹–2³) — nie zmieniają art. 477⁹; art. 477⁹ § 2¹ i § 3¹ w nowym brzmieniu od 2027-01-01 (wydrukowane w t.j.)); brak decyzji w 2 miesiące → odwołanie w każdym czasie (art. 477⁹ § 4).
 3. Nowe okoliczności zdrowotne po orzeczeniu → ZUS kieruje do ponownego orzekania zamiast do sądu (art. 477⁹ § 2¹ KPC).
 
 ## Typowe spory

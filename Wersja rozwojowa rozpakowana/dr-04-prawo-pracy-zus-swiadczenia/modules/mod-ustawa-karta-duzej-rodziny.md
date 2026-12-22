@@ -27,7 +27,7 @@
 
 ## Ścieżka sporu
 
-1. Decyzja wójta / burmistrza / prezydenta (art. 13 ust. 5, art. 16 ust. 3) → **odwołanie do SKO**, 14 dni (art. 17 pkt 1, 127 § 1, 129 § 1–2 KPA t.j. Dz.U. 2025 poz. 1691) → skarga do WSA, 30 dni (art. 53 § 1 PPSA t.j. Dz.U. 2026 poz. 143; zm. po t.j.: 2026/846 od 2026-06-26 — w art. 53 § 1 tylko odesłanie do art. 3 § 2 pkt 4b).
+1. Decyzja wójta / burmistrza / prezydenta (art. 13 ust. 5, art. 16 ust. 3) → **odwołanie do SKO**, 14 dni (art. 17 pkt 1, 127 § 1, 129 § 1–2 KPA t.j. Dz.U. 2025 poz. 1691) → skarga do WSA, 30 dni (art. 53 § 1 PPSA t.j. Dz.U. 2026 poz. 143; zm. po t.j.: 2026/846 od 2026-06-26 — w art. 53 § 1 tylko odesłanie do art. 3 § 2 pkt 4b; 2023/1860 [OD 2029-10-01: 2023/1860] — art. 66, poza art. 53).
 2. Nierozpatrzenie wniosku → ponaglenie (art. 37 KPA).
 
 ## Typowe spory

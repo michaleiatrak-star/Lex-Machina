@@ -236,6 +236,30 @@ def load_catalog(path):
         if not act.get("inForce") or not act.get("tj"):
             continue
         out[base] = act
+    return drop_superseded(out)
+
+
+_SUBJECT = re.compile(r"^(Rozporządzenie .+?) z dnia .+? r\. (w sprawie .+)$", re.S)
+
+
+def drop_superseded(catalog):
+    """Dwa rozporządzenia tego samego organu w tej samej sprawie, oba „obowiązujące” w ELI: zostaje nowsze.
+    ELI nie odnotowuje utraty mocy rozporządzenia wydanego na podstawie dawnej ustawy (2026-12-22: rozp. MEN
+    z 2010 r. o kształceniu dzieci za granicą, t.j. 2014/454, obok rozp. z 2019 r., t.j. 2023/2387)."""
+    groups = {}
+    for base, act in catalog.items():
+        m = _SUBJECT.match(" ".join(str(act.get("title", "")).split()))
+        if m:
+            groups.setdefault((m.group(1), m.group(2)), []).append(base)
+    out = dict(catalog)
+    for bases in groups.values():
+        if len(bases) < 2:
+            continue
+        newest = max(bases, key=key)
+        for base in bases:
+            if base != newest:
+                print(f"KATALOG_ZASTAPIONY\t{base}\t(t.j. {out[base]['tj']}) -> {newest} (t.j. {out[newest]['tj']})", file=sys.stderr)
+                del out[base]
     return out
 
 
