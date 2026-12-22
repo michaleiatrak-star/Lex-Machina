@@ -54,6 +54,7 @@ Załączniki:
 - Żądanie procesowe w pierwszym akapicie: „Wnoszę o…" / „Powód wnosi o…"
 - Uzasadnienie po żądaniu — oddzielone nagłówkiem **UZASADNIENIE**.
 - Podstawy prawne na końcu uzasadnienia lub po każdym zarzucie.
+- Uzasadnienie z co najmniej dwoma argumentami: każdy argument zaczyna się numerem i krótką tezą, razem wytłuszczonymi („**1. Brak wezwania.** …”); wewnątrz zdań bez wytłuszczeń (`JUR:wymogi-formalne-pism`, „Wyróżnienia w uzasadnieniu”).
 
 ### Żądanie
 Zawsze jednoznaczne, w trybie oznajmującym:

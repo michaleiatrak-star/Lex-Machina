@@ -1,5 +1,6 @@
 # CHANGELOG — prawo-polskie-v2
 
+- 6.191 (2026-12-22): Wyróżnienia w uzasadnieniu: każdy punkt zaczyna się numerem i krótką wytłuszczoną tezą, bez wytłuszczeń wewnątrz zdań (FORMAL-CHECK, MOD-SZABLONY, M4-struktura)
 - 6.190 (2026-12-22): Weryfikacja źródła przez użytkownika także w czacie: okno gov.pl/sn.pl w konektorze sn (zrodlo_okno_otworz, zrodlo_okno_odczytaj), bez konektora wklejony tekst z kontrolą sygnatury, daty i cytatu, potem wznowienie kroku
 - 6.189 (2026-12-22): Jedna odpowiedź użytkownika zamyka zatrzymanie: PRE-W2 GATE-STOP i CHECKPOINT-W2 nie zadają tego samego pytania drugi raz
 - 6.188 (2026-12-22): PRZEGLĄD ŚCIEŻEK: spójne kroki i checkpointy, zasada wtrąceń (CP-GATE §3D), naprawa odesłań

@@ -1,7 +1,7 @@
 e089bbda971fc3c008be93f36d91adc4336262db1220e358d0d56ea5699d008d  ./JURYSDYKCJA.md
 f1cdf3365cc65a0884824ee41adb40058b6541d2073a03b2d7b6978e1d62d5f9  ./PORTABILITY-MANIFEST.md
 7251b567ba12d6f1d5882eca7994a5375a74ed040c1d3242f951597ece47c6e0  ./ROUTING-MAP.md
-1dbc563a3fd773a24a1f687d23cfb04bf8ecadcf11af628a69ea69ab10fc4134  ./SKILL.md
+1ef54394bc919686f28865f837ea8b4f2dc29a894b86e246ee2dd08b3d88b6b7  ./SKILL.md
 9534a6fc6d1ced5da09bf3de3cd8763e08a0cbe70a3b41813ce56de9f74c9015  ./agents/openai.yaml
 51a6923974188748638a424aa59b42b6afad2d910f910a1d43bb13ee10f3ce26  ./assets/icon.svg
 ff68969cec1d9ee1aaf56670aeac1c0eea9a9b74c6cff96803ebcf8178417202  ./krajowe/analizator-umow-v1/references/b2b-podwykonawcze.md
@@ -25,7 +25,7 @@ af878655b962d26e65d7b7bf17bee8d71a9d94bc176508c3ff6173f10d13321d  ./krajowe/anal
 2d545c23fb988778f236092f3d26f5bff7bcc65244b6d3b7e41d560b3331e7eb  ./krajowe/analizator-umow-v1/references/umowy-o-prace.md
 1eec0dc411b266a82f848933e201963a25764b4ee049be447cab87dd67fe2425  ./krajowe/analizator-umow-v1/references/zakaz-konkurencji.md
 c1841ad6f5a9ea2320c2d44e2d491832925ac598877cf3891c1f710811cbcd99  ./krajowe/shared/BRAKI-FORMALNE.md
-f42147cb62b8690523c74db123efde46ef9bbc9b858031e1d0e9a98202154840  ./krajowe/shared/FORMAL-CHECK.md
+9a29a8a20e3dfc0439ebe45b5b5c600ea284443d96cabc458d5eb3ab7267b518  ./krajowe/shared/FORMAL-CHECK.md
 1bfe93669d93f94b3ae9c6294895e2c6bf18971ceeb378a1256550e850d7e179  ./krajowe/shared/FORMAT-CYTOWANIA.md
 1966e68e4895505292146c9b361691dc20c3c1dd3612ae4e845e50cc271f56a3  ./krajowe/shared/HIERARCHIA-ZRODEL.md
 aaaa96d66b0d54c0287fd899c482f3930167a5a0dfe4d7f863947b9e8148843a  ./krajowe/shared/INTERPRETACJE-URZEDOWE.md
@@ -179,5 +179,5 @@ f516617dbeb8440625f4253f69a16d82523f778d35cfd8a4f3f867088f92fd3e  ./mcp-servers/
 fef217b023ac5a1dc69aa8ef2a92aae46fd18748c9c3c313ce14a80d1c8a8992  ./mcp-servers/wspolne/test_wybor.mjs
 169e6c16447a1a26ba05987ce900b9fe196663ad608188b37ec22615d74de020  ./mcp-servers/wspolne/wybor-tekstu.mjs
 7e3d6c1b6276af819972fc937925e31858f9cc928adbdc891b23dfa3ea622061  ./mcp-servers/zbuduj_pakiet.py
-0ec3acbe3f88f28ab1291a01aeb88ee236e2ebfc3e27c0fd529e4e18d8c82ee3  ./references/CHANGELOG.md
+5ea3f5730c156f12ba2c34129777bc1926895f9f19d9aaddcc4cb08f7cf37fbc  ./references/CHANGELOG.md
 68b8052c1361e3a07733ee1fd2ad97e9169620b287e603c50b217ba4ffb57c48  ./references/HISTORIA-ZMIAN-PLIKOW.md

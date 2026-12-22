@@ -287,10 +287,11 @@ VI. WNIOSKI KOŃCOWE
 
 ### SZ-ARCH-1: Numerowanie tez
 
-Każda teza główna w uzasadnieniu MUSI być numerowana:
+Każda teza główna w uzasadnieniu MUSI być numerowana i wytłuszczona na początku swojego akapitu
+(zasady wyróżnień: `JUR:wymogi-formalne-pism`, „Wyróżnienia w uzasadnieniu”):
 
 ```
-1. [Tytuł tezy głównej]
+**1. [Teza główna, 2–8 słów].** [Pierwsze zdanie bloku w tym samym akapicie…]
 
 [Blok 7-elementowy wg MOD-BUDOWA-ARGUMENTU]
 
@@ -298,7 +299,7 @@ Na dowód:
   Dowód 1. ...  na okoliczność: ...
   Dowód 2. ...  na okoliczność: ...
 
-2. [Kolejna teza]
+**2. [Kolejna teza].** [...]
 [...]
 ```
 
