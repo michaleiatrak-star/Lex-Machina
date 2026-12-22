@@ -5,7 +5,7 @@
 **Akt:** UIW (ustawa o Inspekcji Weterynaryjnej) — t.j. Dz.U. 2024 poz. 12 (zm. po t.j.: 2025/1795 od 2026-03-18 — art. 1, 2, 3, 4, 4b (dodany), 5, 8a, 12, 13, 14, 14c (uchylony), 15c, 15d–15e (uchylone), 15i, 16, 17, 18, 21, 21b (dodany), 24a–24d (dodane), 25, 25a, 25e, 25f, 25h–25j (dodane, rozdz. 3a), 30, 31, 37b (dodany)).
 **Akt:** UZZw (ustawa o zdrowiu zwierząt) — akt pierwotny, bez t.j.: Dz.U. 2025 poz. 1795.
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-18 (nowelizacje po t.j. i zmienione przez nie jednostki — W-2/W-4/W-5/W-6; W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14).
-**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Stan prawny na dzień:** 2026-12-18 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 ## Akt prawny / źródło
 - Ustawa o Inspekcji Weterynaryjnej — Dz.U. 2024 poz. 12 (t.j.)

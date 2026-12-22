@@ -1,5 +1,6 @@
 # CHANGELOG — dr-05-prawo-administracyjne-sadowoadministracyjne
 
+- 3.62 (2026-12-22): Przegląd ustaw i modułów (ELI 2026-12-22, poz. 1–1756): nowelizacje 2026/1752 i 2026/1754, przepisy 2026/1621, 2026/1605 i 2026/1632 już w mocy, daty stanu prawnego modułów zgodne z datą sprawdzenia
 - 3.61 (2026-12-22): PRZEGLĄD ŚCIEŻEK: spójne kroki i checkpointy, zasada wtrąceń (CP-GATE §3D), naprawa odesłań
 - 3.60 (2026-12-22): migawka stanu prawnego przeliczona po scaleniu z main (2026-12-22)
 - 3.59 (2026-12-22): KATALOG-TJ: kształcenie dzieci za granicą 2023/2387; paszporty art. 21 — 2026/1733 [OD 2027-06-19]

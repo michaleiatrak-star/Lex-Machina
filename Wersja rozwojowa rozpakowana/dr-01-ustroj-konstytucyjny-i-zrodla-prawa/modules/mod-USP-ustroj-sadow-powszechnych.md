@@ -2,7 +2,7 @@
 
 **Akt:** PUSP (Prawo o ustroju sądów powszechnych) — t.j. Dz.U. 2024 poz. 334 (zm. po t.j., w mocy: 2024/1907 od 2025-01-01 — art. 49; 2025/526 od 2025-05-07 — art. 77; 2025/820 od 2025-07-25 — art. 16; 2025/1609 od 2025-12-09 — art. 2 § 1a pkt 3 uchylony; 2025/1172 i 2025/1178 od 2026-03-01 — art. 41, 53e; 2026/370 od 2026-04-03 — art. 147, 149, 155–155e (asystenci sędziów); 2026/1621 od 2026-12-19 — art. 5 § 2a (dod.), § 3; art. 157 § 1, § 1a (uchyl. zd. 2), § 1b–1e (dod.; lista biegłych sądowych w systemie teleinformatycznym; przejściowe art. 2–3 tej ustawy); art. 175da § 9; przyszłe: 2026/26 [OD 2027-01-01: 2026/26] — art. 70, 94, 94b, 94d; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 94).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (nowelizacje po t.j., W-2/W-4/W-6; pełny W-1: 2026-11-14).
-**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; 2026/1621 w mocy od 2026-12-19; zmiany późniejsze sprawdź w ELI).
 
 **Stan operacyjny:** 2026-08-28  
 **Źródło kanoniczne:** ELI — Prawo o ustroju sądów powszechnych, tekst jednolity Dz.U. 2024 poz. 334, z późniejszymi zmianami.  

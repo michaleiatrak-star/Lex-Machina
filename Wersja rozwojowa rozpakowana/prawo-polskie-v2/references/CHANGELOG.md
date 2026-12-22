@@ -1,5 +1,6 @@
 # CHANGELOG — prawo-polskie-v2
 
+- 6.190 (2026-12-22): Przegląd ustaw i modułów (ELI 2026-12-22, poz. 1–1756): nowelizacje 2026/1752 i 2026/1754, przepisy 2026/1621, 2026/1605 i 2026/1632 już w mocy, daty stanu prawnego modułów zgodne z datą sprawdzenia
 - 6.189 (2026-12-22): Jedna odpowiedź użytkownika zamyka zatrzymanie: PRE-W2 GATE-STOP i CHECKPOINT-W2 nie zadają tego samego pytania drugi raz
 - 6.188 (2026-12-22): PRZEGLĄD ŚCIEŻEK: spójne kroki i checkpointy, zasada wtrąceń (CP-GATE §3D), naprawa odesłań
 - 6.187 (2026-12-22): Profesjonalna rejestracja pojazdów (PRD art. 80s–80zf) w mod-PRD-rejestracja-pojazdow; druk 3400; projekty ustaw zatwierdzone 2026-12-22 (ELI, API Sejmu); szybsze check_procedowane.py

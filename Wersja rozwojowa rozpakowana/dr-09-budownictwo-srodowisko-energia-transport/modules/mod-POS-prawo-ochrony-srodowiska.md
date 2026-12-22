@@ -5,7 +5,7 @@
 **Akt:** UOOS (ustawa o udostępnianiu informacji o środowisku, udziale społeczeństwa i ocenach oddziaływania na środowisko) — t.j. Dz.U. 2026 poz. 670 (zm. po t.j.: 2026/1097 od 2026-09-02 — art. 72; 2026/1157 od 2026-09-16 — art. 21; 2026/875 [OD 2027-01-01: 2026/875] — art. 21, 59a, 63, 72, 72a, 72c (dodany), 74).
 **Akt:** UOP (ustawa o ochronie przyrody) — t.j. Dz.U. 2026 poz. 1315 (zm. po t.j.: 2026/1556 od 2026-12-10 — art. 12; 2026/1686 [OD 2028-01-01: 2026/1686] — art. 126, tytuł rozdz. 10).
 **Akt:** PrLow (Prawo łowieckie) — t.j. Dz.U. 2025 poz. 539 (zm. po t.j.: 2025/1795 od 2026-03-18 — art. 8, 8a, 8c, 11, 22, 42aa).
-**Akt:** UOdp (ustawa o odpadach) — t.j. Dz.U. 2026 poz. 1328 (zm. po t.j.: 2026/1605 [OD 2028-01-01: 2026/1605] — art. 49, 79; przyszłe ujęte w t.j.: 2026/875 [OD 2027-01-01: 2026/875] — art. 44 ust. 4–9 (dodane)).
+**Akt:** UOdp (ustawa o odpadach) — t.j. Dz.U. 2026 poz. 1328 (zm. po t.j.: 2026/1605 [OD 2028-01-01: 2026/1605] — art. 49, 79; 2026/1754 [OD 2027-01-01: 2026/1754] — art. 50 ust. 1, 5b–5d (dod.), art. 52 ust. 1, art. 53 ust. 5 i 7, art. 57 ust. 1, art. 60 ust. 1b–1d (dod.), art. 73 ust. 1 i 2, art. 74 ust. 1aa i 1c (dod.) (autoryzowany przedstawiciel w BDO); przyszłe ujęte w t.j.: 2026/875 [OD 2027-01-01: 2026/875] — art. 44 ust. 4–9 (dodane)).
 **Akt:** PrWod (Prawo wodne) — t.j. Dz.U. 2026 poz. 1335 (zm. po t.j.: 2026/1358 od 2026-11-03 — art. 16, 44, 45, 46a (dodany), 47, 240, 344, 345, 346, 347; 2026/1632 od 2026-12-22 — art. 340; przyszłe ujęte w t.j.: 2026/1156 [OD 2027-01-01: 2026/1156] — art. 16 pkt 69a (dodany), art. 17 ust. 1 pkt 4, art. 17 ust. 1 pkt 5 (dodany), art. 34 pkt 14a (dodany), art. 84a (dodany), art. 269 ust. 1 pkt 2, art. 269 ust. 1 pkt 3 (dodany), art. 270 ust. 3a (dodany), art. 270 ust. 5a (dodany), art. 271 ust. 1 pkt 3a (dodany), art. 271 ust. 4b (dodany), art. 274 wprowadzenie do wyliczenia, art. 277a (dodany), art. 298 pkt 3, art. 298 pkt 4 (dodany), art. 299 ust. 1, art. 299 ust. 7 (dodany), art. 403 ust. 2 pkt 4a (dodany), art. 407 ust. 5a (dodany), art. 409 ust. 8 (dodany), art. 472aa ust. 4, art. 472aa ust. 4a (dodany); 2026/1156 [OD 2026-12-31: 2026/1156] — art. 552 ust. 1, art. 552 ust. 2 wprowadzenie do wyliczenia, art. 552 ust. 2a wprowadzenie do wyliczenia, art. 552 ust. 2b część wspólna, art. 552 ust. 7, art. 552a wprowadzenie do wyliczenia, art. 574 pkt 5).
 **Akt:** KC (Kodeks cywilny) — t.j. Dz.U. 2026 poz. 795 (przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 860 § 3 (dodany), art. 860 § 4 (dodany)).
 **Akt:** UIOS (ustawa o Inspekcji Ochrony Środowiska) — t.j. Dz.U. 2024 poz. 425 (zm. po t.j.: 2025/1863 od 2026-01-13 — art. 2; 2026/1157 od 2026-09-16 — art. 2, 4a, 18; 2026/1632 od 2026-12-22 — art. 5, 10aa).
@@ -13,7 +13,7 @@
 **Akt:** KPA (Kodeks postępowania administracyjnego) — t.j. Dz.U. 2025 poz. 1691.
 **Akt:** KK (Kodeks karny) — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j.: 2026/1466 od 2026-11-21 — art. 42, 84).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Zakres:** Decyzje środowiskowe (DŚU — decyzja o środowiskowych uwarunkowaniach);
 ocena oddziaływania na środowisko (OOŚ); pozwolenia zintegrowane (IPPC);

@@ -17,7 +17,7 @@ compatibility:
 **Akt:** UOZE (ustawa o odnawialnych źródłach energii) — t.j. Dz.U. 2026 poz. 68 (zm. po t.j.: 2026/516 od 2026-04-30 — art. 9, 38ac, 38ad, 69c (dodany), 70b, 81, 120; 2026/900 od 2026-07-21 — art. 116, 135, 152; 2026/912 od 2026-07-31 — art. 2, 133; 2026/1347 od 2026-10-17 — art. 92 ust. 11¹–11³, 11a; 2026/1347 od 2026-10-19 — art. 38m, 168 pkt 22; 2026/1347 od 2026-12-01 — art. 2, 2a, 9, 12, 19, 25, 28, 30, 31, 31a, 31b, 33, 38c, 38da, 38e, 38g, 38j, 38o, 39, 39a, 40, 60a, 60aa, 69a, 69b, 70b, 70e, 70j, 71, 73, 74, 75, 76, 78, 79, 83, 83k, 83m, 83o, 84, 87, 88, 92, 93, 93a, 94, 121, 124, 124a, 136, 138, 168, 169, 170; 2026/1347 [OD 2027-01-17: 2026/1347] — art. 4; 2026/1347 [OD 2027-02-17: 2026/1347] — art. 83s, 83t–83zg (dodane), 86, 93 (pkt 49 lit. i noweli), 94 (pkt 51 lit. a i c), 168 (pkt 57 lit. b i c), 184q (dodany), a w zakresie aukcji biometanu art. 84, 87, 88, 92 (pkt 48 lit. a–d), 93 (pkt 49 lit. a i j), 94 (pkt 51 lit. b) — art. 41 pkt 4 ustawy 2026/1347).
 **Akt:** KPA (Kodeks postępowania administracyjnego) — t.j. Dz.U. 2025 poz. 1691.
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 ## AKTY PRAWNE — WERYFIKUJ
 

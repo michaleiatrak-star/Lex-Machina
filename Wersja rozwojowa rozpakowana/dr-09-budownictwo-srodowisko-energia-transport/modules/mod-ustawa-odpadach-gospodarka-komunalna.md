@@ -1,12 +1,12 @@
 # mod-CU-odpady-gospodarka-komunalna.md — Odpady, gospodarka komunalna i odpowiedzialność środowiskowa
 
 **Akt:** POS (Prawo ochrony środowiska) — t.j. Dz.U. 2026 poz. 1453 (zm. po t.j.: 2026/1632 od 2026-12-22 — art. 195, 215, 216, 378, 380; 2026/1604 [OD 2027-01-01: 2026/1604] — art. 421l; przyszłe ujęte w t.j.: 2026/176 [OD 2027-02-18: 2026/176] — art. 421d ust. 1 (uchylony), art. 421d ust. 3, art. 421d ust. 4, art. 421d ust. 5).
-**Akt:** UOdp (ustawa o odpadach) — t.j. Dz.U. 2026 poz. 1328 (zm. po t.j.: 2026/1605 [OD 2028-01-01: 2026/1605] — art. 49, 79; przyszłe ujęte w t.j.: 2026/875 [OD 2027-01-01: 2026/875] — art. 44 ust. 4–9 (dodane)).
+**Akt:** UOdp (ustawa o odpadach) — t.j. Dz.U. 2026 poz. 1328 (zm. po t.j.: 2026/1605 [OD 2028-01-01: 2026/1605] — art. 49, 79; 2026/1754 [OD 2027-01-01: 2026/1754] — art. 50 ust. 1, 5b–5d (dod.), art. 52 ust. 1, art. 53 ust. 5 i 7, art. 57 ust. 1, art. 60 ust. 1b–1d (dod.), art. 73 ust. 1 i 2, art. 74 ust. 1aa i 1c (dod.) (autoryzowany przedstawiciel w BDO); przyszłe ujęte w t.j.: 2026/875 [OD 2027-01-01: 2026/875] — art. 44 ust. 4–9 (dodane)).
 **Akt:** UCPG (ustawa o utrzymaniu czystości i porządku w gminach) — t.j. Dz.U. 2025 poz. 733 (zm. po t.j.: 2026/912 od 2026-07-31 — art. 3, 4ca (dodany), tytuł rozdz. 2).
 **Akt:** UIOS (ustawa o Inspekcji Ochrony Środowiska) — t.j. Dz.U. 2024 poz. 425 (zm. po t.j.: 2025/1863 od 2026-01-13 — art. 2; 2026/1157 od 2026-09-16 — art. 2, 4a, 18; 2026/1632 od 2026-12-22 — art. 5, 10aa).
 **Akt:** KPA (Kodeks postępowania administracyjnego) — t.j. Dz.U. 2025 poz. 1691.
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 Status: moduł prawa polskiego klasy wzorcowej. Stan metodyczny: 2026-05-28. Źródła prawa muszą być każdorazowo weryfikowane w ELI (RZĄD 1) / Dzienniku Ustaw; LEX/Legalis dopuszczalne pomocniczo przy braku praktycznego dostępu do aktu albo dla komentarza.
 
@@ -26,7 +26,7 @@ Nie cytuj literalnego brzmienia przepisu bez aktualnego sprawdzenia źródła. P
 - właściwy organ i tryb zaskarżenia.
 
 ## 2. Zakres spraw
-- BDO
+- BDO; autoryzowany przedstawiciel zagranicznego wprowadzającego pojazdy, baterie lub produkty w opakowaniach **[OD 2027-01-01: 2026/1754]**: wpis i dane w rejestrze (UOdp art. 50 ust. 5b–5d, art. 52, 53), wykreślenie krajowego wprowadzającego na wniosek (art. 60 ust. 1b–1d), sprawozdania roczne z wykazem (art. 73, 74)
 - zezwolenia odpadowe
 - kary WIOŚ
 - odpady komunalne

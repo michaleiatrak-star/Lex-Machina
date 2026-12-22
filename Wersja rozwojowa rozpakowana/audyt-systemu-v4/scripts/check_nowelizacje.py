@@ -323,6 +323,9 @@ def main() -> int:
         lines_out.append(line)
         print(line, flush=True)
     per_act: dict[str, dict] = {}
+    # Jeden tytuł na nowelizację: ELI podaje w /references tytuł skrócony, w metadanych pełny —
+    # różne tytuły w kluczu dublowały wiersze tabeli A.
+    titles: dict[str, str] = {}
     upcoming: dict[tuple, set] = {}
     scopes: dict[tuple, set] = {}
     for path in files:
@@ -390,7 +393,7 @@ def main() -> int:
                     found += 1
                     report(f"BEZ_ZNACZNIKA\t{rel}\t{tag} od {date}: brak [OD {date}: {tag}]")
                 if date > args.dzis:
-                    upcoming.setdefault((date, cid, title, tj_id), set()).add(str(rel))
+                    upcoming.setdefault((date, cid, titles.setdefault(cid, title), tj_id), set()).add(str(rel))
             # W-5: zmiana z datą przyszłą ujęta już w t.j. (ogłoszona przed jego stanem prawnym) — w nagłówku
             # w wierszu aktu jako „przyszłe ujęte w t.j.: RRRR/poz [OD DATA: RRRR/poz] — jednostki” (METODYKA W-5).
             for cid, date, prom, title in info["future_in_tj"]:
@@ -404,7 +407,7 @@ def main() -> int:
                 elif not re.search(rf"\[OD {re.escape(date)}: {year_c}/{pos_c}\]", text):
                     found += 1
                     report(f"BEZ_ZNACZNIKA\t{rel}\t{tag} od {date}: brak [OD {date}: {tag}]")
-                upcoming.setdefault((date, cid, title, tj_id), set()).add(str(rel))
+                upcoming.setdefault((date, cid, titles.setdefault(cid, title), tj_id), set()).add(str(rel))
             # Zakres z wiersza aktu; także dalsze etapy wejścia w życie (ELI podaje jedną datę na akt) i zmiany
             # aktu bez t.j. — z samych znaczników nagłówka.
             for zm in STAGE_RE.finditer(scope):
@@ -412,12 +415,12 @@ def main() -> int:
                 if date <= args.dzis:
                     continue
                 try:
-                    title = next((t for d_, c_, t, a_ in upcoming if c_ == cid), None) or eli_json(cid, args.cache).get("title", "")
+                    title = titles.get(cid) or eli_json(cid, args.cache).get("title", "")
                 except Exception as exc:  # fail-closed
                     report(f"ELI_ERROR\t{rel}\t{cid}\t{exc}")
                     errors += 1
                     continue
-                upcoming.setdefault((date, cid, title, tj_id), set()).add(str(rel))
+                upcoming.setdefault((date, cid, titles.setdefault(cid, title), tj_id), set()).add(str(rel))
                 if zm.group(4):
                     scopes.setdefault((date, cid, tj_id), set()).add(zm.group(4).replace("*", "").strip().rstrip("."))
     if args.rejestr:
