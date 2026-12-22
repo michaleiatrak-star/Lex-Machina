@@ -54,7 +54,11 @@ ogłoszony po dacie migawki (`NOWELIZACJA_OD_MIGAWKI`) i nowelizacja z migawki, 
 - ELI nie podaje tekstu skonsolidowanego po t.j., przepisów przejściowych jako danych ani
   wyjątków od daty wejścia dla pojedynczych jednostek — to zawsze W-4 (odczyt nowelizacji).
 - Data w „Akty zmieniające” to jedna data na parę akt–nowelizacja; przy wielu terminach wejścia
-  rozstrzyga przepis końcowy nowelizacji.
+  rozstrzyga przepis końcowy nowelizacji. Dalsze etapy trafiają do tabeli A rejestru ze znaczników
+  `[OD …]` w wierszu aktu.
+- Akt pierwotny bez t.j.: `check_nowelizacje` liczy wszystkie jego nowelizacje z ELI. Nagłówek wymienia je
+  w „(zm.: …)” albo zbiorczo „(N zmian; ELI RRRR-MM-DD)”; N musi zgadzać się z ELI na tę datę, a zmiany
+  ogłoszone później wymienia się z numeru (T58).
 - ELI bywa błędne w powiązaniu akt zmieniający → akt zmieniany (2026/1662: rozp. o KW przypisane
   rozp. o pojazdach uprzywilejowanych, z inną datą). Rozstrzyga tekst w Dz.U.: wiersz w
   `JUR:korekty-eli` z cytatem (§ 1 i przepis o wejściu w życie); `korekty_eli.py --eli` wykrywa

@@ -1,5 +1,6 @@
 # CHANGELOG — audyt-systemu-v4
 
+- 6.300 (2026-12-22): Nowy moduł dr-09/mod-PRD-rejestracja-pojazdow; check_nowelizacje.py: nowelizacje aktów bez t.j. i dalsze etapy wejścia w życie (T58); uzupełnione nagłówki i rejestr zmian (ELI 2026-12-22)
 - 6.299 (2026-12-22): check_procedowane.py: statusy WETO, W TRYBUNALE, ZAKOŃCZONY, OGŁOSZONA i dopasowanie aktu w roczniku Dz.U. (T57); check_uchylone.py: UCHYLANY_OD (T56)
 - 6.298 (2026-12-22): STAN-PRZEGLADU-TJ: pełny przegląd t.j. 2026-12-22; T53: jedna ustawa może mieć korekty dla kilku aktów (klucz: para)
 - 6.297 (2026-12-21): przegląd t.j. przyrostowy od dnia ostatniego przeglądu (STAN-PRZEGLADU-TJ.json, --stan/--zapisz-stan/--pelny); ponawianie rocznika ELI przy chwilowym 404; regresja w UTF-8 na Windows; T3 bez parowania „Przepisy wprowadzające”; widmowe pokrycie: pełne ścieżki modułów; selftest dowiązań na Windows

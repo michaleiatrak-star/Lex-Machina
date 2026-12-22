@@ -3,7 +3,7 @@
 **Akt:** USG (ustawa o samorządzie gminnym) — t.j. Dz.U. 2026 poz. 662 (zm. po t.j.: 2026/912 od 2026-07-31 — art. 10b; 2026/1273 [OD 2027-03-30: 2026/1273] — art. 36, 37, 37e (dodany)).
 **Akt:** UWoj (ustawa o wojewodzie i administracji rządowej w województwie) — t.j. Dz.U. 2025 poz. 428.
 **Akt:** UZK (ustawa o zarządzaniu kryzysowym) — t.j. Dz.U. 2026 poz. 574 (zm. po t.j.: 2026/815 od 2026-07-04 — art. 1, 3, 4, 5–6d (uchylone), 6e–6zzx (dodane), 7a, 9, 10, 11, 11b (dodany), 12, 14, 25, 26, 26a (dodany), załącznik (dodany); 2026/1206 [OD 2027-01-11: 2026/1206] — zakres: tekst nowelizacji w ELI).
-**Akt:** UOLOC (ustawa o ochronie ludności i obronie cywilnej) — akt pierwotny, bez t.j.: Dz.U. 2024 poz. 1907.
+**Akt:** UOLOC (ustawa o ochronie ludności i obronie cywilnej) — akt pierwotny, bez t.j.: Dz.U. 2024 poz. 1907 (zm.: 2026/646 od 2026-05-29 — art. 16 ust. 3, 17, 19, 30, 50, 52, 62, 69, 79, 79a (dodany), 82, 84a (dodany: punkty schronienia), 87, 91a, 92a (dodane), 93, 94, 95a, 103a (dodane), 108, 109, 114, 125–131, 130a (dodany), 132 (uchylony), 133, 135–137, 139, 140, 142, 145, 146a (dodany), 151–153, 153a (dodany), 155, 156, 156a, 157a (dodane), 201, 202, 206 ust. 2 (z mocą od 2026-01-01), 207, 207a (dodany); 2026/815 od 2026-07-04 — art. 5 ust. 2, 15 ust. 1 pkt 6, 38, 40, 44; 2025/1705 [OD 2027-01-01: 2025/1705] — art. 30 ust. 3 pkt 1 lit. c, ust. 4 pkt 3).
 **Akt:** UOAN (ustawa o ogłaszaniu aktów normatywnych) — t.j. Dz.U. 2019 poz. 1461 (zm. po t.j.: 2026/912 od 2026-07-31 — art. 13).
 **Akt:** UDIP (ustawa o dostępie do informacji publicznej) — t.j. Dz.U. 2022 poz. 902 (zm. po t.j.: 2025/1844 od 2026-07-01 — art. 10).
 **Akt:** URIO (ustawa o regionalnych izbach obrachunkowych) — t.j. Dz.U. 2025 poz. 7.

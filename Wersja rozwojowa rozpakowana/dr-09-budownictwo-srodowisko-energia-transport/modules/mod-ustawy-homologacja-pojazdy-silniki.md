@@ -32,4 +32,4 @@ source_policy: "RZĄD 1 only"
 
 ## 3. Powiązania
 
-Rejestracja pojazdów i badania techniczne — Prawo o ruchu drogowym (moduły DR-09); nadzór rynku i bezpieczeństwo produktów — `mod-ustawa-ogolne-bezpieczenstwo-produktow` (DR-02).
+Rejestracja pojazdów — `mod-PRD-rejestracja-pojazdow`; nadzór rynku i bezpieczeństwo produktów — `mod-ustawa-ogolne-bezpieczenstwo-produktow` (DR-02).

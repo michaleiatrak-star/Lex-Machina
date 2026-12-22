@@ -1,5 +1,6 @@
 # CHANGELOG — dr-10-zdrowie-farmacja-zywnosc-rolnictwo
 
+- 3.84 (2026-12-22): Nowy moduł dr-09/mod-PRD-rejestracja-pojazdow; check_nowelizacje.py: nowelizacje aktów bez t.j. i dalsze etapy wejścia w życie (T58); uzupełnione nagłówki i rejestr zmian (ELI 2026-12-22)
 - 3.83 (2026-12-22): migawka stanu prawnego przeliczona po scaleniu z main (2026-12-22)
 - 3.82 (2026-12-22): Karta Rodziny Mundurowej 2026/1733 (USOZ, PrOśw, PSWN), PSWN art. 77a (2026/1742 [OD 2027-01-18])
 - 3.81 (2026-12-21): UOHZ: akt pierwotny Dz.U. 2021 poz. 36 (zm. 2025/1795 od 2026-03-18) w miejsce uchylonego t.j. 2017/2132 — nagłówek, KATALOG-TJ, migawka

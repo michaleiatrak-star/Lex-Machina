@@ -179,6 +179,8 @@ DEFINICJA: pojazd zbudowany (najczęściej przez JEDNEGO właściciela/
   → CO DO ZASADY przepisy ZABRANIAJĄ rejestracji pojazdów złożonych
     POZA fabryką — pojazdy "SAM" są WYJĄTKIEM od tej zasady, WPROST
     dopuszczonym przez ustawę Prawo o ruchu drogowym
+    (art. 75 ust. 3; wniosek, terminy, odmowa: DR-09
+    mod-PRD-rejestracja-pojazdow)
 
 DWIE ŚCIEŻKI FORMALNE (zależnie od charakteru pojazdu):
 
