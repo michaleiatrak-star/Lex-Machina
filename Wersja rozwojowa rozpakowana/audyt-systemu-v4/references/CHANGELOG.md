@@ -1,5 +1,6 @@
 # CHANGELOG — audyt-systemu-v4
 
+- 6.301 (2026-12-22): Profesjonalna rejestracja pojazdów (PRD art. 80s–80zf) w mod-PRD-rejestracja-pojazdow; druk 3400; projekty ustaw zatwierdzone 2026-12-22 (ELI, API Sejmu); szybsze check_procedowane.py
 - 6.300 (2026-12-22): Nowy moduł dr-09/mod-PRD-rejestracja-pojazdow; check_nowelizacje.py: nowelizacje aktów bez t.j. i dalsze etapy wejścia w życie (T58); uzupełnione nagłówki i rejestr zmian (ELI 2026-12-22)
 - 6.299 (2026-12-22): check_procedowane.py: statusy WETO, W TRYBUNALE, ZAKOŃCZONY, OGŁOSZONA i dopasowanie aktu w roczniku Dz.U. (T57); check_uchylone.py: UCHYLANY_OD (T56)
 - 6.298 (2026-12-22): STAN-PRZEGLADU-TJ: pełny przegląd t.j. 2026-12-22; T53: jedna ustawa może mieć korekty dla kilku aktów (klucz: para)

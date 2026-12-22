@@ -1,15 +1,15 @@
-3983660e1c2368b1707938a473a6e5b4833c92e153a7b02dbd71ad6a7d15b983  ./KATALOG-TJ.md
-6fd000c3ef6a8a4fd166e7d8fa9b5c122f2c53e3a54c1760bbc88e633ed041c1  ./MAPA-AKTOW.md
-74babe43d7b5103815f1b17b89c4810df4609ae9d826552528517a3adc212243  ./MAPA-POKRYCIA.md
+8c6260b1a46df6490a290ff4b96ba86a4f5ff9b7e12e0bc0d23f7e451830851e  ./KATALOG-TJ.md
+63daec3d44ec3b19b2fe7eb0d2818dfd63ee3a47a6711538312c32083ce450e9  ./MAPA-AKTOW.md
+3cb09f58ce76e2470dd5efdebe725c27337628a02e62807100c66a7226f6ea14  ./MAPA-POKRYCIA.md
 b98cd207fee28b302956c1019e3235e74c558cdb35e87764a20020e630672fdb  ./PORTABILITY-MANIFEST.md
-cf090e8a940b3d561d67c11e414f6b2dcdb3f2ec3b8a7f23a998f35d9157e476  ./SKILL.md
+1a6c1a3f0c44adcd218768b94eaf2b9f248dedac9abd17c92fd7e8bd86e7a285  ./SKILL.md
 9ee1966319ea2b350010b74b2639a562fe192ee02e70df78c503dc5b3b8dabf2  ./WZORY-URZEDOWE.md
 a26e0ecdd82d926b5fbc5fdb70950895a2b41c69d18c97724274c1394341fae4  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
 f395900a1cd8df2cd9ff2cc7cad6a831f209851e643a1fef781177f6be0cced9  ./modules/mod-GDDKiA-specustawa-drogowa-ZRID.md
 dd28e0984a6ec1185ae93275ed96e916546953307bf47e8598dc5871dcf61ccc  ./modules/mod-POS-prawo-ochrony-srodowiska-szczegoly.md
 737ab157462852d11b0b08c1b9ec7053dd527e5c905b4dfd5756b90930088a40  ./modules/mod-POS-prawo-ochrony-srodowiska.md
-2cc357549f0624d76f2d6f4945ccef1c8637af7ed7cf828889c2a38324497fbe  ./modules/mod-PRD-rejestracja-pojazdow.md
+1676f054643afca026c5f3e692326722189aef29237a59c72f7dbdf7dec83520  ./modules/mod-PRD-rejestracja-pojazdow.md
 d8979ceeee6482b630e6c0d28363180568504594b02f40f186594e09f7555f69  ./modules/mod-PrBud-patodeweloperka-uzytkowanie-male-obiekty-ograniczenia.md
 0d3f3c8d4ae7650d352ed52cf8ea9a505939c937a4d01a2442234825f6df7c9b  ./modules/mod-PrBud-prawo-budowlane.md
 8d426fa4d1bed1d003e5beb4ac189e2233a72d0755c763aec277027434fdb7fa  ./modules/mod-PrBud-uzupelnienie-pokrycia-2026.md
@@ -60,5 +60,5 @@ a0c44e042d185f103bacbe6dcd4d95142cb51271f64a30278dd9942019422b14  ./modules/ochr
 16947ae49ed78d7a9f925f2b1808490cbe49d57f4b5e6a46d46d913d02a24a49  ./modules/ochrona-zabytkow/czesc-04-dps-linie-napowietrzne.md
 8b19e1787f287d057a328eacab2245d75dd8b44c6d51f474d3a035ce35ec1286  ./modules/ochrona-zabytkow/czesc-05-plac-zabaw-mikrokawalerki.md
 ea0f6543562d6356a8865f5f6fd338560f8171f49cd8f4fec18a63d0d64ef900  ./modules/ochrona-zabytkow/czesc-06-parking-przeksztalcenie-cross.md
-c58d0869610d22d55c3a13bb0f877d953a5397dd3885f2c31c36e3c7193d791e  ./references/CHANGELOG.md
+912fd48b76f32ddb9795da2f0a7d755a1c706d01f6d3cea88d9037538414561b  ./references/CHANGELOG.md
 abe6aa1f0c7be329d8f30b4e26b575581c1ed0421413f61d72d7af313e414223  ./references/HISTORIA-ZMIAN-PLIKOW.md
