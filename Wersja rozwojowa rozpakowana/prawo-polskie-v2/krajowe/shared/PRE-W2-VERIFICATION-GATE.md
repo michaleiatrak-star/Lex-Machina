@@ -301,6 +301,9 @@ GATE-STOP → STOP; wyświetl pytanie użytkownikowi:
   [opis rozbieżności]
   Proszę potwierdzić dane przed redakcją pisma."
   → Czekaj na odpowiedź → po niej: aktualizuj PRE-W2 raport → W2.1
+  → Pytanie zadajesz RAZ. Użytkownik podał dane → sprawdź je i wydaj GATE-OK/GATE-WARN.
+    Użytkownik odpowiedział „tak”/„kontynuuj” bez danych → GATE-WARN z listą rozbieżności
+    nierozstrzygniętych (żadnej nie oznaczaj jako potwierdzonej, pismo = projekt) → W2.1
 ```
 
 ---

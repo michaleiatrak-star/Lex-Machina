@@ -241,6 +241,7 @@ STAN 1.5: PRE-W2-VERIFICATION-GATE ⛔ BLOKUJE W2 [CP-PRE-W2]
   [CP-PRE-W2] INFORMACYJNY → raport PRE-W2 → dalej (CP-GATE §3C)
   GATE-OK/WARN: po zatwierdzeniu → W2.1
   GATE-STOP: czekaj na wyjaśnienie → aktualizuj raport → ponów → W2.1
+    („tak”/„kontynuuj” bez danych = GATE-WARN z listą nierozstrzygniętych; tego samego pytania nie powtarzaj)
 
 STAN 2: W2 — Projekt pisma
   → W2.1 Moduły (WYŁĄCZNIE dane z raportu PRE-W2 dla podmiotów i adresów)

@@ -1,6 +1,6 @@
 ---
 name: przesluchanie-swiadkow-v2-min90
-version: "3.36"
+version: "3.37"
 type: legal-skill
 domain: litigation-witness-examination
 status: production
@@ -63,7 +63,8 @@ pipeline:
     - W5-BINDER
     - W6-LIVE-DIRECT
 changelog: |
-  Wersja bieżąca: 3.36 (2026-12-22): Jeden próg porcjowania dowodów (16, od 30 zgoda na plan), poprawka językowa nie otwiera kroków pisma, próba, segregator i wsparcie na sali na żądanie, stały porządek kroków przewodnika
+  Wersja bieżąca: 3.37 (2026-12-22): Jedna odpowiedź użytkownika zamyka zatrzymanie: PRE-W2 GATE-STOP i CHECKPOINT-W2 nie zadają tego samego pytania drugi raz
+  3.36 (2026-12-22): Jeden próg porcjowania dowodów (16, od 30 zgoda na plan), poprawka językowa nie otwiera kroków pisma, próba, segregator i wsparcie na sali na żądanie, stały porządek kroków przewodnika
   3.35 (2026-12-16): Migracja PL (E4): normy z narzędzi wykonawczych do prawo-polskie-moduly-v1 (klucze JUR), korekty merytoryczne wg t.j. ELI 2026-12-16
   3.34 (2026-11-27): commercial-legal-pl v0.8 (Apache 2.0, opracowanie własne): monitoring pracowników z AI (J21.7b), AI Act od strony dostawcy (AI.4.5), DPA (RO.4b), NDA K-8, nowe pola eksploatacji, doręczenia, rozpiska terminów; AI Act art. 113 po rozp. (UE) 2026/1744 — systemy WR zał. III od 02.12.2027, zał. I od 02.08.2028 (EUR-Lex 02024R1689-20260727); świadek KPC/KPK — poprawione art. 271 i 261 KPC, 168a KPK, tabela różnic (ELI: KPC 2026/468, KPK 2026/490, KPW 2026/1336, KPA 2025/1691)
   3.33 (2026-10-06): PRAWO-HARDGATE-WITNESS: sn.pl wyszukiwarka-orzeczen, link = karta
@@ -1167,6 +1168,10 @@ przy wyraźnym żądaniu natychmiastowych pytań, system:
   1. dostarcza W2 (tezy + model + chronologia) w jednej wiadomości,
   2. kończy tę wiadomość pytaniem o akceptację,
   3. CZEKA na odpowiedź — nie generuje W3 w tej samej turze pod żadnym pozorem.
+
+Zgody nie zbieraj dwa razy: gdy użytkownik zatwierdził już tezy i model, podsumowanie pyta
+tylko o chronologię, a gdy widział też chronologię — o nic. Pozostałe braki (np. brzmienie
+tezy dowodowej, sygnatura) wpisz do LUK DOWODOWYCH jako założenia robocze.
 
 ---
 
