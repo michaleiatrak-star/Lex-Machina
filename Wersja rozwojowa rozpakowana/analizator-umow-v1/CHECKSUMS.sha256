@@ -1,6 +1,6 @@
 bcce727d66ed7a4b4925f6846448a3ac0189a2517bb82f7a0e676dbd9ed652e5  ./NOTICE
 532165db1bcdc6a9634490d21847bb93a4f1596436b397287344d820e5beeec1  ./PORTABILITY-MANIFEST.md
-46dcc4c586b60d6a4cf6890ff40bbb22851cad16f8cb69284534e46ec2765b9c  ./SKILL.md
+76461cd27b143291237c30be76b05ce05e18543d59befb52b1da3ae43bd5e9f1  ./SKILL.md
 a8894e5463f321487a6233c1b9b10f5caea8ac2a2b8a9deb9824ae245d237348  ./agents/openai.yaml
 49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee  ./assets/icon.svg
 f5adb2b1988ebfd743378091125076b20a5677ea2b478b3cb37d4f695541b082  ./benchmark/posiane-wady/README.md
@@ -12,7 +12,7 @@ ad7d21631521a47e2ba0285b4c88f1b0c2e56e63bd474b48bb86b1f1e72f8c89  ./benchmark/po
 5ffe95913b7d3e04e16c489c5fd9d712049eb527ecf29af2f9379ddbb048c2bb  ./benchmark/posiane-wady/umowy/04-matematyczna-tm.md
 26b46fbccbeaf79ae5be06a49314332f9a80e482ad2684739f4889121a60fce1  ./benchmark/posiane-wady/umowy/05-adwersarialne-injection.md
 70b200f4c7a85436d8d146204a71cda11c2ceb8ca2d0add25fd4dd1716bd7251  ./benchmark/posiane-wady/wyniki/oceny/README.md
-1a14585d28e0bfe5e90d0e6729879cecaed4293da6ad7f05994af3a3c36eb3de  ./references/CHANGELOG.md
+71d35b83a68894f284fe5bcb5b997d82cd13013af02a4016cd5bd03f0f9f59f0  ./references/CHANGELOG.md
 d8d6b296b3e0947ee81567992924b24508479a332758315f2078b40a555eb2c8  ./references/HISTORIA-ZMIAN-PLIKOW.md
 7fd2031c8b86c2537bd677bbf74c7fcf4fd35125632e5d7a7f0bbc08c8c5bf3e  ./references/generator/boilerplate-strukturalne.md
 4c32edb7768b2b6e743649b3cd51397dcda0dae609794fd0642fedd63c68c4be  ./references/generator/doktryna-uzupelnienie.md
@@ -34,7 +34,7 @@ ed7797d2b88fedad4436f9bc7b6256e1efc445a475eed590e51d4ea9a2c90af4  ./references/m
 c33f7e9c8b8bfd091aaaae49a7fe3e726ddb99aa8eb7e1edfb22bd2db6b3639d  ./references/mod-shared-fallback-library.md
 89ec8438918293df97326fa357cf2b77347b6fa620ffe7e34997263a4c0ab23b  ./references/mod-shared-ius-cogens.md
 8ea6339c2ad5d8b913ac6087c412b16289b5ec8bcb3a597ad1ffa9e73edbe6d1  ./references/mod-shared-legal-design.md
-fd893612561566b7029f2f5aea5c101019c0b3883982505a769cd5315289faee  ./references/mod-shared-lifecycle.md
+f41989e785421d352e0be4c87aaccc6dda5f9161c7a505a5118ce89dab6be50a  ./references/mod-shared-lifecycle.md
 6e9f9b0254e73e63216f455339f8d709fffe4ce8c0cc4047144c81c60047c9b6  ./references/mod-shared-missing-clause.md
 62d9e333f0f26f46bb2d45c55cc676c4ed4b4ab27d7d4d0206953bf6d0f67636  ./references/mod-shared-model-umowy.md
 a7a64210c199df58be910344c56a3d26bd675b71c56ec063e09dd0ecc0c8eb12  ./references/mod-shared-neg-strategia.md

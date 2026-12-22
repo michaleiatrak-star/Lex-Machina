@@ -492,7 +492,7 @@ Aktualizacja rejestru F-66 (WARN-OTWARTE.md) i AUDIT-JOURNAL.md nastąpi po zako
 - **Kierunek:** orzeczenie na niekorzyść tylko przy środku na niekorzyść, w granicach zaskarżenia i podniesionych uchybień (art. 434 § 1); art. 440 i 455 działają niezależnie od granic. Sąd odwoławczy nie skaże uniewinnionego (art. 454 § 1) — przy apelacji oskarżyciela od uniewinnienia wniosek o uchylenie i przekazanie.
 - **Uchylenie do ponownego rozpoznania** tylko w wypadkach art. 439 § 1, art. 454 albo gdy trzeba przeprowadzić przewód na nowo w całości (art. 437 § 2); wady uzasadnienia (art. 424) nie są podstawą uchylenia (art. 455a) — zarzut „wadliwego uzasadnienia” buduj jako zarzut ustaleń lub oceny dowodów, nie samoistnie.
 - **Forma:** apelacja od wyroku sądu okręgowego nie od prokuratora — podpis adwokata, radcy prawnego albo radcy Prokuratorii (art. 446 § 1); odpisy (art. 446 § 2); profesjonalny pełnomocnik może wnieść przez portal informacyjny (art. 428 § 3).
-- **Zażalenie na postanowienie prokuratora:** `references/engines/prosecution-complaint-engine-v8.md` i `JUR:zazalenie-adresat-gate`.
+- **Zażalenie na postanowienie prokuratora:** `pisma-procesowe-v3/references/engines/prosecution-complaint-engine-v8.md` i `JUR:zazalenie-adresat-gate`.
 
 #### Źródła praktyki (odczyt 2026-11-19)
 

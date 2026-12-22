@@ -1,5 +1,6 @@
 # CHANGELOG — Analizator Umów v1
 
+- 1.67 (2026-12-22): PRZEGLĄD ŚCIEŻEK: spójne kroki i checkpointy, zasada wtrąceń (CP-GATE §3D), naprawa odesłań
 - 1.66 (2026-12-20): AKTUALNOŚĆ: rejestr zmian prawa 2023–2026 dla umów (praca, B2B, B2C i nieruchomości, IT/IP; ELI 2026-12-20), terminologia stara → obecna, korekta przesłanek użytkownika, zakaz orzeczeń z pamięci — JUR:umowy-aktualnosc
 - 1.65 (2026-12-19): J22: umowy nazwane KC (sprzedaż B2B, dostawa, dzierżawa, użyczenie, komis, przewóz, spedycja, przechowanie, skład, poręczenie, darowizna, dożywocie) — JUR:umowy-j22-kc-umowy-nazwane
 - 1.64 (2026-12-19): Wiersz J20: umowa spółki z o.o., wspólnicy, akcjonariusze, umowa wspólników (SHA)

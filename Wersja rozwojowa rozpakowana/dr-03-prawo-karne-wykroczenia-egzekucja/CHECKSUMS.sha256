@@ -2,7 +2,7 @@
 56b98dff92b14d305db2e4bc8ee848bb44fa716af6897191e7e05d10bb9dff5a  ./MAPA-AKTOW.md
 87997b6a2385ed2002d50f985ffdb901e4da816ad1bd9efdbd91586ff4e0859b  ./MAPA-POKRYCIA.md
 7114bc8b687168e76fb874a553183db97691e69a7864d60a31f348a6e408dc3f  ./PORTABILITY-MANIFEST.md
-bd3713352eb628bf6e85d55b7ab4eb38539587ebd0d3532c8edeaf8dcec4a6a4  ./SKILL.md
+16dca3c88bc28be5aeac4fba1f2334f589d5e679f4e9bee1e6e4273ceb8d7572  ./SKILL.md
 89ed3ca62a1e2340b89b8c4c5f9fcc52bf8119732cc3423b4d66c6d6b9fd8d80  ./WZORY-URZEDOWE.md
 d015e63761fe4291d6a7faa309515a05d52d9d0e65242b36d2693f056fef03b1  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
@@ -28,7 +28,7 @@ e244d41208e921f37cdd56653bf690ac90e8327311f6ff53707c36fe3c3c086c  ./modules/mod-
 810ad3bb7ccfc40462fe85d0780f83e7d609bd3b8a8f452af90b6bc00e300a6a  ./modules/mod-KK-art212-216-przeciwko-czci.md
 de9d4020a82c262dcfd28947b4d4890aceac513b93ee8cf7d5c775c252dcfc31  ./modules/mod-KK-art222-226-ochrona-funkcjonariusza.md
 cdc6a443b63d4a8492a81ba1f6b29a3f9af159fc77cd5e60343c2c59c8a38444  ./modules/mod-KK-art228-231-korupcja-urzednicza.md
-5657cecfa056f3f3e7f4cfe65ff6b7f0ea4b90c5f4b569505d23c53403423466  ./modules/mod-KK-art233-244b-przeciwko-wymiarowi-sprawiedliwosci.md
+9fb51bab4e32b47401e44c9d7675b5f9c5ac19d77105f16d97b7bf9669a0ad53  ./modules/mod-KK-art233-244b-przeciwko-wymiarowi-sprawiedliwosci.md
 e8f795c34c5bdc7a55ca315a2d1738e22068d2ca387bbabe680653a94c64f4fa  ./modules/mod-KK-art250a-korupcja-wyborcza.md
 dad11daf95db21a3748233917c2be13878e7b8663018e73123722a5d465d9055  ./modules/mod-KK-art255b-patostreaming.md
 df28f2c75a88e65f06065c317b8ae90acbe03e44ee450a68bab821a90df65bfe  ./modules/mod-KK-art263-bron-nielegalna.md
@@ -53,7 +53,7 @@ ae31a5c047f7609a3f490fb7027dd4bcffd4ba349f91e040d7dcb59e317f0db6  ./modules/mod-
 97c8fdc4692e7cbfe2431de89686311f3fc55d3c7b242551f0c6dacb610d8e7d  ./modules/mod-KKW-uzupelnienie-pokrycia-2026.md
 9641b11220eccd731e1abca026860de006b62a173440634f4ff350430ec1aa10  ./modules/mod-KPK-current-state-COV.md
 a9df6d4133dbaac22ca9ed6b30d87517f325f7a6543b26f72ebd6218bcc53c43  ./modules/mod-KPK-mediacja-sprawiedliwosc-naprawcza.md
-22679a1af093e9f3500c5886bb7d91a3c634e949de85f11e831f4bb676d2aa5e  ./modules/mod-KPK-podstawy-odwolawcze-przeslanki-zarzuty-biegli.md
+6b7d5f2fc2f5ca25e88df71c97b41942ab1fb25f96358a6d5fa22df9ed0570a7  ./modules/mod-KPK-podstawy-odwolawcze-przeslanki-zarzuty-biegli.md
 e0ee83c3ab37da9c7b8bd466d32811ab573d2ff16b5a99c57a6dbbe2c2e193bf  ./modules/mod-KPK-srodki-zapobiegawcze-tymczasowe-aresztowanie.md
 0c5807d8a1be3f6b954dc1b6beb7f1593489e2713a3b3585d1b4b84c0cff5042  ./modules/mod-KPK-tryby-scigania.md
 db9bcdffc789865753a2dc7407f628316a79327fcfab26208581f79f9c4ff809  ./modules/mod-KPK-wspolpraca-miedzynarodowa-karna.md
@@ -87,5 +87,5 @@ d2c164bada1da129da53d11263faddae96ffc3ff35ffe3d8cc82efcf822495ce  ./modules/mod-
 31380a42959b9871e04edddb613836aeb5661a6bdb988a6919ffed4195d8984f  ./modules/mod-ustawa-ochrona-pokrzywdzonego-swiadka.md
 47c088ae3c84f734201e86bf6deeaebfe1a45fbf049120d801aafe2e8bf657cf  ./modules/mod-ustawa-odpowiedzialnosc-podmiotow-zbiorowych.md
 70499642a16b4ddc19ba182064cff469a52ab341a4ba7ee4832948a3bae968a2  ./modules/mod-ustawa-oplaty-w-sprawach-karnych.md
-6e7ecfc2ae8c098f204211ed1f02c8be0571af1f81c8434ac0680e386db822e7  ./references/CHANGELOG.md
+f2fda7ba2213273473847ece44a8205270d1403962a9bc1198206ead3160a6d0  ./references/CHANGELOG.md
 c537bcd52ab8b224148b204932e65753214dbef21468654ff293799339ba752d  ./references/HISTORIA-ZMIAN-PLIKOW.md

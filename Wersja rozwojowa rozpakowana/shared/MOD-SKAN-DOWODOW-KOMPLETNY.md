@@ -127,7 +127,7 @@ KROK SD-INW.3 — Zbuduj REJESTR PLIKÓW (SD-REJ):
 KROK SD-INW.4 — Wyświetl SD-REJ użytkownikowi z komunikatem:
   "📋 Zinwentaryzowałem [N] plików ([X] KB, [Y] stron/obrazów).
    Przystępuję do odczytania KAŻDEJ strony każdego dokumentu.
-   [Jeśli ≥ OSTRZEŻENIE: Materiał podzielę na partie per MOD-PORCJOWANIE-DOWODOW.]"
+   [Jeśli ≥ WYMAGANE: Materiał podzielę na partie per MOD-PORCJOWANIE-DOWODOW.]"
 ```
 
 ---

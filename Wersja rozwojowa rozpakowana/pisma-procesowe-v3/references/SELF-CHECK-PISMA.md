@@ -38,7 +38,10 @@
    [CP-1a]              CLAIM-VALIDATION:          ⬜ OCZEKUJE / ✅ ZAMKNIĘTY
    [CP-1b]              MOD-STRATEGIA-WYBOR:       ⬜ / ✅ / N/D
    [CP-1c-skan]         SD-VER KOMPLET:            ⬜ / ✅ / N/D
+   [CP-PD]              PORCJOWANIE DOWODÓW:       ⬜ / ✅ / N/D
+   [CP-FSL-D]           FSL-D PER-TEZA:            ⬜ / ✅ / N/D
    [CP-1c-macierz]      MACIERZ D×T:               ⬜ / ✅ / N/D
+   [CP-1c-lancuch]      ŁAŃCUCH DOWODOWY:          ⬜ / ✅ / N/D
    [CP-1d-anomalie]     MOD-DOKUMENT-ANOMALIE:     ⬜ / ✅ / N/D
    [CP-1d]              MOD-POSZLAKI-KONTEKST:     ⬜ / ✅
    [CP-W1]              RAMA W1:                   ⬜ / ✅

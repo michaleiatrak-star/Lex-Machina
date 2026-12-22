@@ -1,4 +1,4 @@
-5fc87c96296d325f491ab4378ddda66a2740ca50df5ecda7832c0bb084cfd9ee  ./SKILL.md
+842357661ce2402a20eda37b9961a2d06d0ccd33fbc5379f9941484bba77fa65  ./SKILL.md
 6a7c4cb707d9cdce519062eae055b60604f709df30e8dc702c09e6504b8b4179  ./agents/openai.yaml
 c83468edbc76f9aaa5a4e6bc40d7c8de3efff006935b44f4f1cf810a48cd0fb0  ./assets/dashboard.html
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
@@ -25,7 +25,7 @@ c1a21580e16fd92a3504690b318c41842f43f3be15f0162f0d19b9af03904d5f  ./modules/MP5-
 21e14e1e265c07e8bbcae3d3496e9d8d0c5c9f79e4430345757be264811cba89  ./modules/MP7-synteza.md
 383dd0c1decf97ddef7e61f55c491f32e93a017162ecb7d11386b78db3353491  ./modules/MP8-dowody.md
 484cbe02a3a93cff656800640874ab2f4611093e3ce71dcc782fd206b71e049a  ./modules/MP9-jakosc.md
-b3e865256a896a9595dad41bbb9d1ee8a5d2c926ea3719ce52d05c9c1ac58d10  ./references/CHANGELOG.md
+de508d6660b06f8e557432619d8e5adc6edd5ce7fe0275ef01ee886ae1861496  ./references/CHANGELOG.md
 bd98fe34b6479adcb7e2ca5ad2138a560712546310c658ab4207caff89f81d52  ./references/HISTORIA-ZMIAN-PLIKOW.md
 852dd0672cf8e854fd6beae36ea6aaabd68c5fdb17e67752d59f4252af6d4121  ./references/engines/contradictory-evidence-engine-v10.md
 6f06a9a616eea04860567e0f1ea28fb1825550a1d2514945b51e1483c7073e5c  ./references/engines/evidence-driven-matrix.md

@@ -20,6 +20,16 @@ Na podstawie opisu użytkownika ustal typ pisma według tabeli:
 | „zwolnienie od kosztów", „kosztów sądowych", „ZFSZ" | Wniosek zw. od kosztów | SPH | brak |
 | „przywrócenie terminu", „termin upłynął" | Wniosek o przywrócenie | SPH | 7 dni od ustania przeszkody |
 | „wgląd do akt", „dostęp do akt" | Wniosek o wgląd | SPH | brak |
+| „ostateczne wezwanie", „ostatnie wezwanie przed pozwem" | Ostateczne wezwanie do zapłaty | SPE-O | brak |
+| „zawezwanie do próby ugodowej", „odpowiedź na zawezwanie" | Odpowiedź na zawezwanie | SPI | wg wezwania sądu |
+| „odstąpienie od umowy", „zwrot towaru 14 dni" | Odstąpienie od umowy | SPR | wg schematu |
+| „interpretacja ZUS", „obowiązek składkowy" | Wniosek o interpretację ZUS | SPJ | brak |
+| „interpretacja podatkowa", „Dyrektor KIS" | Wniosek o interpretację podatkową | SPM-KIS | brak |
+| „naruszenie RODO", „skarga do UODO" | Skarga do Prezesa UODO | SPK | wg schematu |
+| „skarga na komornika", „czynność komornika" | Skarga na czynności komornika | SPL | wg schematu |
+| „kredyt darmowy", „SKD" | Oświadczenie o sankcji kredytu darmowego | SPM | wg schematu |
+| „wypowiedzenie umowy", „wypowiedz najem / abonament" | Wypowiedzenie umowy | SPN | wg umowy i schematu |
+| „reklamacja", „rękojmia", „niezgodność z umową" | Reklamacja | SPO | wg schematu |
 | „doręczenie przez komornika", „art. 139¹" | Wniosek o doręczenie | SPH | brak |
 | „sprzeciw od referendarza", „orzeczenie referendarza" | Sprzeciw od ref. | SPH | **7 dni** |
 

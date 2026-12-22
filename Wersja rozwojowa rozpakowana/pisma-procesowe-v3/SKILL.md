@@ -1,6 +1,6 @@
 ---
 name: pisma-procesowe-v3
-version: "5.69"
+version: "5.72"
 type: executive-pisma
 status: production
 description: "Zaawansowane pisma procesowe: pozwy, odpowiedzi, apelacje, zażalenia i inne pisma wymagające strategii, faktów, dowodów, weryfikacji prawa i finalnej walidacji dokumentu."
@@ -407,8 +407,9 @@ Gdy brak danych: view shared/INTAKE-GAP.md
 > NIE redaguj treści pisma w tej wiadomości.
 > NIE podawaj pełnych numerów Dz.U.
 > NIE podawaj sygnatur orzeczeń.
-> Po ukończeniu W1 — ZATRZYMAJ SIĘ i czekaj na zatwierdzenie przez użytkownika.
-> Przejście do W2 wymaga wyraźnej zgody: "tak" / "dalej" / "redaguj" / "ok".
+> Po ukończeniu W1 wyświetl raport W1 i idź dalej według CP-GATE §3C: STOP tylko na CP DECYZYJNYM
+> (np. CP-1b — wybór strategii). W trybie „pełne checkpointy” / „krok po kroku” czekaj na zgodę
+> użytkownika: "tak" / "dalej" / "kontynuuj" / "redaguj" / "ok".
 
 > Cel W1: ustalić co dowodzimy, czym, i jakie przepisy będą potrzebne (lista robocza).
 

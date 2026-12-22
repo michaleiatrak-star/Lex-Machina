@@ -1,6 +1,6 @@
 ---
 name: przesluchanie-swiadkow-v2-min90
-version: "3.35"
+version: "3.37"
 type: legal-skill
 domain: litigation-witness-examination
 status: production
@@ -63,7 +63,9 @@ pipeline:
     - W5-BINDER
     - W6-LIVE-DIRECT
 changelog: |
-  Wersja bieżąca: 3.35 (2026-12-16): Migracja PL (E4): normy z narzędzi wykonawczych do prawo-polskie-moduly-v1 (klucze JUR), korekty merytoryczne wg t.j. ELI 2026-12-16
+  Wersja bieżąca: 3.37 (2026-12-22): Jedna odpowiedź użytkownika zamyka zatrzymanie: PRE-W2 GATE-STOP i CHECKPOINT-W2 nie zadają tego samego pytania drugi raz
+  3.36 (2026-12-22): Jeden próg porcjowania dowodów (16, od 30 zgoda na plan), poprawka językowa nie otwiera kroków pisma, próba, segregator i wsparcie na sali na żądanie, stały porządek kroków przewodnika
+  3.35 (2026-12-16): Migracja PL (E4): normy z narzędzi wykonawczych do prawo-polskie-moduly-v1 (klucze JUR), korekty merytoryczne wg t.j. ELI 2026-12-16
   3.34 (2026-11-27): commercial-legal-pl v0.8 (Apache 2.0, opracowanie własne): monitoring pracowników z AI (J21.7b), AI Act od strony dostawcy (AI.4.5), DPA (RO.4b), NDA K-8, nowe pola eksploatacji, doręczenia, rozpiska terminów; AI Act art. 113 po rozp. (UE) 2026/1744 — systemy WR zał. III od 02.12.2027, zał. I od 02.08.2028 (EUR-Lex 02024R1689-20260727); świadek KPC/KPK — poprawione art. 271 i 261 KPC, 168a KPK, tabela różnic (ELI: KPC 2026/468, KPK 2026/490, KPW 2026/1336, KPA 2025/1691)
   3.33 (2026-10-06): PRAWO-HARDGATE-WITNESS: sn.pl wyszukiwarka-orzeczen, link = karta
   Pełna historia: references/CHANGELOG.md (ZASADA 15).
@@ -213,6 +215,7 @@ PRE-W1a.3 — REJESTR KROKÓW (integracja z MOD-STEP-TRACKER):
     "SW-KROK0" (kontekst), "SW-W1" (intake), "SW-W1-SUPP" (uzupełnienie),
     "SW-W2" (tezy/model), "SW-CP-W2" (checkpoint), "SW-W3" (pytania),
     "SW-W4" (próba generalna), "SW-W5" (binder), "SW-W6" (live/adaptacja).
+  SW-W4, SW-W5, SW-W6 są na żądanie: niezamówiony = "N/D – niezamówiony", nie POMINIĘTY.
   Każdy pominięty krok → status "⚠️ POMINIĘTY" + natychmiastowy raport do
   użytkownika (FAZA 2 MOD-STEP-TRACKER), nie odłożony do końca pracy.
 
@@ -1166,6 +1169,10 @@ przy wyraźnym żądaniu natychmiastowych pytań, system:
   2. kończy tę wiadomość pytaniem o akceptację,
   3. CZEKA na odpowiedź — nie generuje W3 w tej samej turze pod żadnym pozorem.
 
+Zgody nie zbieraj dwa razy: gdy użytkownik zatwierdził już tezy i model, podsumowanie pyta
+tylko o chronologię, a gdy widział też chronologię — o nic. Pozostałe braki (np. brzmienie
+tezy dowodowej, sygnatura) wpisz do LUK DOWODOWYCH jako założenia robocze.
+
 ---
 
 <!-- lex:wczytaj-gdy: KOLEJNA-TURA -->
@@ -1600,11 +1607,21 @@ Zmiana względem W2: [bez zmiany / podniesiony / obniżony + powód]
 
 ---
 
+## ETAPY W4–W6 — NA ŻĄDANIE
+
+> Po W3 przygotowanie jest gotowe: podaj pytania i w jednym zdaniu zaproponuj próbę (W4),
+> segregator (W5) i wsparcie na sali (W6). Wykonaj tylko etap, o który użytkownik poprosi,
+> w dowolnej kolejności. Etap niezamówiony oznacz w rejestrze jako N/D „niezamówiony” i nie
+> traktuj go jako braku. Gdy W5 lub W6 korzysta z niewykonanego W4 (model awaryjny,
+> rozdziały), weź je z W2/W3 i zaznacz to.
+
+---
+
 <!-- lex:wczytaj-gdy: KOLEJNA-TURA -->
 ## ETAP W4 — PRÓBA GENERALNA (przed rozprawą)
 
 > Aktywowany na żądanie lub automatycznie gdy użytkownik mówi
-> "jutro rozprawa", "za X dni przesłuchanie", "przejrzyj pytania".
+> "jutro rozprawa", "za X dni przesłuchanie", "przejrzyj pytania przed rozprawą".
 > Metodyka: Wagner (Taft Law 2024) — "Practice Your Cross-Examination".
 
 ```
@@ -1626,7 +1643,7 @@ LISTA KONTROLNA W4:
 <!-- lex:wczytaj-gdy: KOLEJNA-TURA -->
 ## ETAP W5 — BINDER SĄDOWY
 
-> Instrukcja do użycia NA SALI. Aktywowana na żądanie lub przy W4.
+> Instrukcja do użycia NA SALI. Aktywowana na żądanie.
 > Metodyka: Pozner & Dodd 4th ed. (2024) — "Sourcing the Facts in Real Time".
 
 ```
@@ -1776,7 +1793,7 @@ Nie wolno domyślnie:
   funkcji, zamiast oznaczyć go jako ⬛ DO WERYFIKACJI, gdy sam nie występuje
   w przekazanym materiale** —
   patrz DOCUMENT-REFERENCED-NOT-FOUND-GATE w PRE-W1a-SD-VER (audyt 3.14),
-- **pomijać krok pipeline'u świadka (PRE-W1a..W6) bez natychmiastowego
+- **pomijać krok pipeline'u świadka (PRE-W1a..W3 oraz zamówiony W4–W6) bez natychmiastowego
   zaraportowania tego jako "⚠️ POMINIĘTY" w rejestrze MOD-STEP-TRACKER** —
   patrz integracja STEP-TRACKER w PRE-W1a-SD-VER (audyt 3.14),
 - pomijać KROK PRE-W1 WITNESS-INTELLIGENCE gdy dostarczone są dokumenty o świadku,

@@ -1,7 +1,7 @@
 e089bbda971fc3c008be93f36d91adc4336262db1220e358d0d56ea5699d008d  ./JURYSDYKCJA.md
 f1cdf3365cc65a0884824ee41adb40058b6541d2073a03b2d7b6978e1d62d5f9  ./PORTABILITY-MANIFEST.md
 7251b567ba12d6f1d5882eca7994a5375a74ed040c1d3242f951597ece47c6e0  ./ROUTING-MAP.md
-272b0693c2325daacae647ae86b8f25e9cf379f93d4aad7f5fa493f35f3a1d04  ./SKILL.md
+555bd700bc11b3e3894560d0e84ce90d98f4d5b665b5602fff04cbc6defbb702  ./SKILL.md
 9534a6fc6d1ced5da09bf3de3cd8763e08a0cbe70a3b41813ce56de9f74c9015  ./agents/openai.yaml
 51a6923974188748638a424aa59b42b6afad2d910f910a1d43bb13ee10f3ce26  ./assets/icon.svg
 ff68969cec1d9ee1aaf56670aeac1c0eea9a9b74c6cff96803ebcf8178417202  ./krajowe/analizator-umow-v1/references/b2b-podwykonawcze.md
@@ -15,13 +15,13 @@ d8bb88ecd27c3c669ff3ab4eda1b01381d8f2927f9c681c77685f6bf8c2d4f29  ./krajowe/anal
 953671c27e6219edf3f10f25dae0df857e1ff297815b1599b6bd2c5574e8bedb  ./krajowe/analizator-umow-v1/references/mod-J5-umowy-wykonawcze.md
 e8e7432ec46c9b81529e7f7d2832908fa68326fd18c03a46c69da778b7d979a2  ./krajowe/analizator-umow-v1/references/mod-J7-pzp.md
 d849f606c50c294443dfec3dd3ddcc2bea2dc6257627995db0f6c13ed77b8e96  ./krajowe/analizator-umow-v1/references/mod-J8-b2c.md
-0059e8507ee82877df2e0befcaae16c6a53ab8ac99108d47780ae80c6f3b29ca  ./krajowe/analizator-umow-v1/references/mod-J9a-kod-ai.md
+a29ba8c67f8bce99b25f70e1a44b1745e6ae98bdd0971717fab9aa352db346bb  ./krajowe/analizator-umow-v1/references/mod-J9a-kod-ai.md
 ead22e203403dd938d440bedace734ea5f28513ff37f994ea2d4662317e267a3  ./krajowe/analizator-umow-v1/references/mod-MA-transakcje.md
 83e0fd3c51c3e26ee5392b91bf6f25610b92738e71b36caaa329e4101dd8725f  ./krajowe/analizator-umow-v1/references/mod-shared-abusive-clauses.md
 9b1f380f2022a9cd6cf36238ec3f7503a57f340084f763f1be6d076e43b14919  ./krajowe/analizator-umow-v1/references/mod-shared-fm-hardship.md
 4b4f7c509acf1fa61303d5ad744b25d8efd549e4fd7f3d5c9335e16e0f6c8b44  ./krajowe/analizator-umow-v1/references/mod-shared-orzecznictwo-umow.md
 af878655b962d26e65d7b7bf17bee8d71a9d94bc176508c3ff6173f10d13321d  ./krajowe/analizator-umow-v1/references/mod-shared-rodo.md
-c02b20ff86baf7c4224a2b9403622b4c143a6cd204e28a49e0bca1bb8eb42e8d  ./krajowe/analizator-umow-v1/references/slownik-pojec.md
+84386ca28cf8778f26ed863472ca371a6973fb74360e47bae88bab73df749f91  ./krajowe/analizator-umow-v1/references/slownik-pojec.md
 2d545c23fb988778f236092f3d26f5bff7bcc65244b6d3b7e41d560b3331e7eb  ./krajowe/analizator-umow-v1/references/umowy-o-prace.md
 1eec0dc411b266a82f848933e201963a25764b4ee049be447cab87dd67fe2425  ./krajowe/analizator-umow-v1/references/zakaz-konkurencji.md
 c1841ad6f5a9ea2320c2d44e2d491832925ac598877cf3891c1f710811cbcd99  ./krajowe/shared/BRAKI-FORMALNE.md
@@ -45,7 +45,7 @@ df594bbc04beb915ca93851484e47622cf76b14ebb5bb03eef700f569146c9d3  ./krajowe/shar
 f546ee8dcf86581087eda8e47764c34222cdeb1e4a28187640598036feb46d30  ./krajowe/shared/PRAWO-HARDGATE-BLOKADA.md
 9209502c61b859fe0b6d445d6c20a8b57319ec53ae90cc2f9fbf3bee030190a6  ./krajowe/shared/PRAWO-HARDGATE-ORZECZENIA.md
 8832bee4022114bc59a54a38b80ac11835a57c94eb1f51d52a96b9517750124e  ./krajowe/shared/PRAWO-HARDGATE.md
-e50c2f43094df00beb74716ec0c112bf7ad8ce107b3bb3b66db4391815cfcec5  ./krajowe/shared/PRE-W2-VERIFICATION-GATE.md
+15c8821df402c5be6fad9cadc2f5e9b5894069c3109dea867871edffa4ea7e79  ./krajowe/shared/PRE-W2-VERIFICATION-GATE.md
 94694cf9d08da4af399d850d16503ad9d097496a3956a550c0cbee858ba7c469  ./krajowe/shared/PREKLUZJA-DOWODOWA.md
 89f2d3774711cf5f3a5ea6f21e754c3e2e590c8adf9ba4d0625334da8c8f5471  ./krajowe/shared/PROJEKTY-W-TOKU.md
 0ae2db7321b716bbc4103a850a68bbc7844f7417273d465bfd8d764a77a35003  ./krajowe/shared/PRZESLUCHANIE-SWIADKOW-KPC.md
@@ -178,5 +178,5 @@ fd4f72fb54f4b3d6570485da18b042031a768e1253951062c4c92da6768da3a7  ./mcp-servers/
 fef217b023ac5a1dc69aa8ef2a92aae46fd18748c9c3c313ce14a80d1c8a8992  ./mcp-servers/wspolne/test_wybor.mjs
 169e6c16447a1a26ba05987ce900b9fe196663ad608188b37ec22615d74de020  ./mcp-servers/wspolne/wybor-tekstu.mjs
 7e3d6c1b6276af819972fc937925e31858f9cc928adbdc891b23dfa3ea622061  ./mcp-servers/zbuduj_pakiet.py
-4697b18dbe5c8e8a661e9296e9ba68159f442632042862cb5f449719952637b0  ./references/CHANGELOG.md
+9c50752ea09f55868e72c149bf603b5b674cf85c938ab4ca59aea4612e125ff3  ./references/CHANGELOG.md
 68b8052c1361e3a07733ee1fd2ad97e9169620b287e603c50b217ba4ffb57c48  ./references/HISTORIA-ZMIAN-PLIKOW.md

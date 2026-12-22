@@ -60,7 +60,7 @@ z commercial-legal-pl v0.8, matematyka-kontraktowa, opracowanie własne):
   □ Każdy wiersz: postanowienie źródłowe (§ / ust.), zdarzenie początkowe, sposób
     liczenia, wynik. Reguły obliczania terminów:
     → `view JUR:umowy-lifecycle-kc` (sekcja „mod-shared-lifecycle.md — terminy, przedawnienie, kara umowna, odstąpienie i waloryzacja (KC)”, LC.1)
-  □ Daty i okresy liczy narzędzie `shared/tools/kontrakt_rachunek.py` (F-215), nie model;
+  □ Daty i okresy liczy narzędzie `analizator-umow-v1/scripts/kontrakt_rachunek.py` (F-215), nie model;
     termin bez zdarzenia początkowego w umowie = ⬛ BRAK_ZRODLA, nie data szacowana.
 ```
 

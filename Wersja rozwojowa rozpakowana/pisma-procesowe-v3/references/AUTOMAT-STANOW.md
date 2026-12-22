@@ -135,11 +135,13 @@ STAN 1: W1 — Rama i strategia
 
       KROK W1.2c-PD0 (PO SD-VER KOMPLET — zawsze):
         view shared/MOD-PORCJOWANIE-DOWODOW.md → PD0 (skan wstępny).
-        STATUS BEZPIECZNY → kontynuuj do FSL-D.
-        STATUS ≥ OSTRZEŻENIE → PD1 → PD2 (plan partii) → ⛔ STOP [CP-PD].
-          Po P1: macierz częściowa (Di z P1 × Tj) → PD4 (checkpoint) → ⛔ STOP [CP-PD].
+        STATUS BEZPIECZNY / OSTRZEŻENIE (<16 plików) → [CP-PD] N/D → kontynuuj do FSL-D.
+        STATUS WYMAGANE (≥16 plików lub >400 KB) → PD1 → PD2 (plan do wiadomości) → [CP-PD]
+          INFORMACYJNY → P1 bez czekania.
+        STATUS KRYTYCZNE (≥30 plików lub >800 KB) → PD1 → PD2 → ⛔ STOP [CP-PD]: zatwierdzenie
+          planu; nie uruchamiaj macierzy bez planu.
+          Po P1: macierz częściowa (Di z P1 × Tj) → PD4 (stan partii) → następna partia.
           Po Pn: macierz pełna → PD6 (synteza) → zasilenie W1.3.
-        STATUS KRYTYCZNE → ⛔ HARD GATE → nie uruchamiaj macierzy bez planu.
 
       ⛔ KROK W1.2c-FSL-D (PO PD0 — ZAWSZE gdy SD-VER=KOMPLET i ≥1 teza): [CP-FSL-D]
         ⛔ HARD GATE — wykonaj PRZED MACIERZĄ i PRZED budową tez.
@@ -228,7 +230,7 @@ STAN 1: W1 — Rama i strategia
   → W1 RAPORT KOŃCOWY (typ pisma, teza centralna, ścieżka strategiczna,
       lista przepisów roboczych, lista dowodów z funkcją, słabości wykryte)
   [CP-W1] INFORMACYJNY → raport W1 → dalej (CP-GATE §3C)
-  ⛔ ZAKAZ: nie przechodzij do STAN 1.5 bez wiadomości "ok"/"kontynuuj"/uwag
+  W trybie „pełne checkpointy” (CP-GATE §3C reguła 5): czekaj na „ok”/„kontynuuj”/uwagi przed STAN 1.5
 
 STAN 1.5: PRE-W2-VERIFICATION-GATE ⛔ BLOKUJE W2 [CP-PRE-W2]
   view JUR:pre-w2-verification-gate
@@ -239,6 +241,7 @@ STAN 1.5: PRE-W2-VERIFICATION-GATE ⛔ BLOKUJE W2 [CP-PRE-W2]
   [CP-PRE-W2] INFORMACYJNY → raport PRE-W2 → dalej (CP-GATE §3C)
   GATE-OK/WARN: po zatwierdzeniu → W2.1
   GATE-STOP: czekaj na wyjaśnienie → aktualizuj raport → ponów → W2.1
+    („tak”/„kontynuuj” bez danych = GATE-WARN z listą nierozstrzygniętych; tego samego pytania nie powtarzaj)
 
 STAN 2: W2 — Projekt pisma
   → W2.1 Moduły (WYŁĄCZNIE dane z raportu PRE-W2 dla podmiotów i adresów)
@@ -321,7 +324,7 @@ STAN 3: W3 — Weryfikacja + walidacja
 [CP-1a]              CLAIM-VALIDATION — zawsze
 [CP-1b]              MOD-STRATEGIA-WYBOR — gdy ≥2 ścieżki lub anomalia podmiotowa
 [CP-1c-skan]         SD-VER (skan plików) — gdy wgrane pliki
-[CP-PD]              PORCJOWANIE — gdy STATUS ≥ OSTRZEŻENIE
+[CP-PD]              PORCJOWANIE — gdy STATUS ≥ WYMAGANE (≥16 plików lub >400 KB)
 [CP-FSL-D]           FSL-D PER-TEZA weryfikacja dowodów — gdy SD-VER=KOMPLET i ≥1 teza
                      ⛔ N/A wyłącznie gdy warunek techniczny = NIE (patrz ZAKAZ-14)
 [CP-1c-macierz]      MACIERZ D×T — gdy ≥2 dowody
@@ -429,7 +432,7 @@ STAN 3: W3 — Weryfikacja + walidacja
               [CP-1c-macierz]:  warunek "≥2 dowody" = NIE (użytkownik dostarczył 0-1 pliki)
               [CP-1c-lancuch]:  warunek "≥1 teza główna" = NIE (brak tez do wykazania)
               [CP-1b]:          warunek "≥2 ścieżki LUB anomalia podmiotowa" = NIE
-              [CP-1d-anomalie]: warunek "rozbieżne KRS/NIP lub anomalia danych" = NIE
+              [CP-1d-anomalie]: warunek "≥2 dokumenty strony przeciwnej lub rozbieżne KRS/NIP / anomalia danych" = NIE
             NIGDY N/A z powodów:
               ✗ "pismo rozszerzające, nie nowy pozew"
               ✗ "prosta sprawa / jeden świadek / mało dowodów"

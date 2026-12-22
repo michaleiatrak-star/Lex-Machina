@@ -379,7 +379,7 @@ PROCEDURA:
 KROK W-1: Zidentyfikuj wszystkie artykuły / liczby / terminy / orzeczenia w planowanej odpowiedzi.
 
 KROK W-2: Dla każdego elementu → wywołaj narzędzie:
-  Przepis KK/KPC/KPA/KC/KP → publikator RZĘDU 1 wg shared/HIERARCHIA-ZRODEL.md.
+  Przepis KK/KPC/KPA/KC/KP → publikator RZĘDU 1 wg `JUR:hierarchia-zrodel`.
       ⛔ isap.sejm.gov.pl: pętla 302 w obu kanałach — NIE używaj jako pierwszego wyboru.
       Kanał kodu (curl): api.sejm.gov.pl/eli/... lub eli.gov.pl — zmierzone HTTP 200.
       Kanał web_fetch: URL konstruowany na api.sejm.gov.pl jest odrzucany

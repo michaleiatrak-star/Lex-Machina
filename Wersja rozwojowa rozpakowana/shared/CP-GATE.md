@@ -47,7 +47,7 @@ CP-REJESTR (inicjalizacja — wszystkie OTWARTE):
   [CP-1a]           CLAIM-VALIDATION            ○ OTWARTE
   [CP-1b]           MOD-STRATEGIA-WYBOR         ○ OTWARTE  (warunkowy)
   [CP-1c-skan]      SD-VER KOMPLET              ○ OTWARTE  (gdy pliki)
-  [CP-PD]           PORCJOWANIE                 ○ OTWARTE  (gdy ≥30 plików)
+  [CP-PD]           PORCJOWANIE                 ○ OTWARTE  (gdy ≥16 plików)
   [CP-FSL-D]        FSL-D PER-TEZA              ○ OTWARTE  (gdy SD-VER=KOMPLET i ≥1 teza)
   [CP-1c-macierz]   MACIERZ D×T                 ○ OTWARTE  (gdy ≥2 dowody)
   [CP-1c-lancuch]   ŁAŃCUCH DOWODOWY            ○ OTWARTE  (gdy ≥1 teza)
@@ -62,7 +62,7 @@ CP-REJESTR (inicjalizacja — wszystkie OTWARTE):
   [CP-PEER]         PEER-REVIEW + POST-VALID.   ○ OTWARTE
 
 STATUS DOKUMENTU:   ⚠️ DRAFT — NIE SKŁADAĆ
-OTWARTE CP:         15 (lub mniej gdy warunkowe nieaktywne)
+OTWARTE CP:         16 (lub mniej gdy warunkowe nieaktywne)
 ZAMKNIĘTE CP:       0
 ```
 
@@ -127,7 +127,8 @@ WERYFIKACJA przed oznaczeniem N/A — model MUSI odpowiedzieć:
                         TAK → AKTYWNY. NIE oznaczaj N/A.
   □ [CP-1b]:          Czy istnieją ≥2 ścieżki prawne LUB anomalia podmiotowa?
                         TAK → AKTYWNY. NIE oznaczaj N/A.
-  □ [CP-1d-anomalie]: Czy w materiałach są rozbieżne KRS/NIP lub anomalia danych?
+  □ [CP-1d-anomalie]: Czy są ≥2 dokumenty strony przeciwnej lub pracodawcy ALBO
+                        rozbieżne KRS/NIP lub anomalia danych?
                         TAK → AKTYWNY. NIE oznaczaj N/A.
 
 ⛔ Oznaczenie N/A bez jawnego uzasadnienia per warunek techniczny = BŁĄD KRYTYCZNY.
@@ -191,7 +192,7 @@ CP DECYZYJNE (STOP — czekaj na odpowiedź):
   CP-1a  tylko gdy C0 wykrył nowe wątki (T_BRAK) do wyboru zakresu
   CP-1b  wybór strategii
   CP-FSL-D tylko gdy luka KRYTYCZNA (nie BRAK-DOK, §3B) bez wcześniejszej decyzji
-  CP-PD  gdy ≥30 plików (plan partii)
+  CP-PD  gdy ≥30 plików (zatwierdzenie planu partii; 16–29: plan do wiadomości, bez STOP)
   CP-ATAK gdy wynik ATAK-KRYTYCZNY
   przed .docx: INFORMACJA WARUNKOWA (a/b) — jeden raz, na końcu
 
@@ -217,6 +218,31 @@ Reguły:
 
 Tryb §3C jest DOMYŚLNY dla pipeline pisma. §3.2–3.3 (STOP po każdym CP)
 stosuje się tylko na żądanie z reguły 5 i do CP DECYZYJNYCH.
+```
+
+---
+
+## § 3D. WTRĄCENIA, UWAGI I POGŁĘBIANIE W TRAKCIE PRACY
+
+Wiadomość użytkownika w trakcie ścieżki jest dodatkowym poleceniem do trwającej pracy, nie nowym zadaniem
+i nie jej końcem (dotyczy wszystkich skilli z krokami, nie tylko pism).
+
+```
+1. PYTANIE albo POGŁĘBIENIE („wyjaśnij…”, „rozwiń…”) → odpowiedz, potem wróć do otwartego CP
+   i kontynuuj w tej samej odpowiedzi. Zamkniętych CP nie otwieraj.
+2. POLECENIE na dalsze kroki („uwzględnij też…”, „od teraz…”) → zapisz w rejestrze kroków jako
+   WTRĄCENIE i stosuj we wszystkich kolejnych CP, w tym w wyniku końcowym.
+3. UWAGA do zamkniętego kroku („popraw…”, „pominąłeś…”) → otwórz ten CP i kroki od niego zależne,
+   wykonaj ponownie z uwagą, podaj w akapicie „Poprawka:”, co się zmieniło, i kontynuuj.
+   Wyjątek — uwaga WYŁĄCZNIE językowa do pisma (literówka, pisownia, interpunkcja; nie kwota,
+   data, nazwisko, przepis, teza): zmień wskazane miejsce w aktualnym projekcie i zapisz wersję;
+   zamkniętych CP, w tym CP-ATAK, nie otwieraj i nie wykonuj ponownie. Uwaga językowa bez
+   wskazania miejsca → uwzględnij w następnym kroku, który pisze tekst pisma.
+4. NOWY albo ZMIENIONY FAKT → oznacz jako twierdzenie użytkownika, zaktualizuj rejestr faktów
+   i macierze, wykonaj ponownie CP, które z niego korzystają (§7.2), i kontynuuj.
+5. Dokument albo cytat, którego nie ma już w kontekście → odczytaj go ponownie z pliku
+   i macierz z rejestru sprawy; nie odtwarzaj z pamięci. Plik odczytany częściowo: zapisz strony
+   nieodczytane i dokończ odczyt przed krokiem, który się na nim opiera.
 ```
 
 ---
