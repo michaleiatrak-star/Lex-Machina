@@ -1,6 +1,6 @@
 # MOD-PEER-REVIEW — weryfikacja krzyżowa pisma przed złożeniem
 
-> Wersja: 2.4.0 (2026-12-20, F-249: R-17 manifest wejścia z MOD-AUDYT-AKT AA-6) | 2.3.0 (2026-12-19, F-248: przeciwnik rzeczywisty — profil z jego pism PP-0, komunikacja strony PP-3,
+> Wersja: 2.5.0 (2026-12-22, F-250: PA-8 kontrola poprawki KM-9 i ślepy test KM-8) | 2.4.0 (2026-12-20, F-249: R-17 manifest wejścia z MOD-AUDYT-AKT AA-6) | 2.3.0 (2026-12-19, F-248: przeciwnik rzeczywisty — profil z jego pism PP-0, komunikacja strony PP-3,
 > R-16, test wsteczny; F-247: metody europejskie ról, rejestr atrybucji we wszystkich rolach, reguły
 > R-9…R-13, test mutacyjny §7; F-246: przeciwnik procesowy, R-8; F-245: sędzia referent i red team strony) | Typ: moduł jakości | shared/
 > Wywoływany z: pisma-procesowe-v3 (W3, krok W3.7 — po HYBRID-VALIDATION)
@@ -272,9 +272,14 @@ PA-6 Uwaga, której treść jest już we wcześniejszym piśmie strony (R-1/R-2)
 PA-7 Skrót (także na prośbę o mniejszą liczbę stron): przed usunięciem cytatu przeciwnika lub
      zdania z cytatem sprawdź jego funkcję (R-5). Cytat dowodowy zostaje; skracaj opisy, powtórzenia
      i odesłania. Każdy usunięty cytat wymień użytkownikowi z nazwy przed oddaniem wersji.
+PA-8 Każda poprawka z uwag, zanim trafi do użytkownika: KM-9 (`shared/tools/kontrola_poprawki.py
+     poprawka`, 0 BŁĘDÓW – powtórzenie w akapicie, podmioty spoza zdania i akapitów powiązanych);
+     wersja minimalna recenzenta ma pierwszeństwo. Zestaw zmian: KM-8 (ślepy test, `slepota` PASS).
 Luka źródłowa F-240: uwaga „sprzeczność słaba” przyjęta bez odczytu drugiego protokołu.
 Luka źródłowa F-245: skrót do limitu stron usunął kluczowy cytat przeciwnika z zestawienia
 podwójnej miary; użytkownik musiał to wychwycić sam.
+Luka źródłowa F-250: poprawki z uwag sformułowane z uciętego wycinka – powtórzenie art. 190a w tym
+samym akapicie i rozszerzenie podmiotów wbrew akapitowi powiązanemu; ślepy test z różną datą wersji.
 ```
 
 ## 7. Test mutacyjny ról (F-247)
