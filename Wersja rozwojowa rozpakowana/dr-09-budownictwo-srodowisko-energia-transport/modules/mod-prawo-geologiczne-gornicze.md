@@ -6,7 +6,7 @@
 **Akt:** PrGeod (Prawo geodezyjne i kartograficzne) — t.j. Dz.U. 2026 poz. 1389 (przyszłe ujęte w t.j.: 2025/1792 [OD 2027-06-17: 2025/1792] — art. 7a ust. 1 pkt 6 lit. b tiret trzecie (uchylone), art. 7a ust. 3 (dodany), art. 24 ust. 6 (dodany)).
 **Akt:** UGN (ustawa o gospodarce nieruchomościami) — t.j. Dz.U. 2026 poz. 399 (zm. po t.j.: 2026/912 od 2026-07-31 — art. 10; 2026/875 [OD 2027-01-01: 2026/875] — art. 93; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 37).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 ## Akt prawny / źródło
 - Ustawa Prawo geologiczne i górnicze — Dz.U. 2026 poz. 69 t.j. (POPRAWKA

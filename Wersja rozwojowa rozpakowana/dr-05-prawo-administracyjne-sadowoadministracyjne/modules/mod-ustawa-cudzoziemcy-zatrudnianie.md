@@ -2,7 +2,7 @@
 
 **Akt:** UPPC (ustawa o warunkach dopuszczalności powierzania pracy cudzoziemcom) — t.j. Dz.U. 2026 poz. 1603 (obwieszczenie z 19.11.2026, stan prawny na 17.11.2026; obejmuje 2025/1794, 2026/203, 2026/473 i 2026/734; akt pierwotny: Dz.U. 2025 poz. 621). Art. 3 (powołany niżej) w brzmieniu z t.j. 1603.
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (nagłówek: nowy t.j. 2026/1603; W-1: terminy i progi porównane 2026-11-14).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Status:** moduł uzupełniający do `mod-ustawa-cudzoziemcy.md` (DR-05, moduł kanoniczny)
 **Wydzielony:** 2026-06-14 (audyt — moduł nadrzędny >400 linii, podział tematyczny)

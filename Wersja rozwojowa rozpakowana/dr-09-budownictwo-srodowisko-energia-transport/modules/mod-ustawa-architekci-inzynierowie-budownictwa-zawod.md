@@ -4,7 +4,7 @@
 **Akt:** UPZP (ustawa o planowaniu i zagospodarowaniu przestrzennym) — t.j. Dz.U. 2026 poz. 538 (zm. po t.j.: 2026/781 od 2026-07-01 — art. 2, 8g, 15, 17, 20, 37ea, 37eb, 37eba (dodany), 37ebb (dodany), 37ec, 37ed, 37eea (dodany), 37efa (dodany), 37g, 37i, 37k, 53, 54, 62, 67h (przez zmianę art. 1 ustawy 2023/1688), 67i (przez zmianę art. 1 ustawy 2023/1688); 2026/781 od 2026-10-01 — art. 8f (przez zmianę art. 1 ustawy 2023/1688), 8g ust. 1a, 8h; 2026/781 [OD 2027-01-01: 2026/781] — art. 52, 63, 64b; 2026/912 od 2026-07-31 — art. 8e, 17, 38b; 2026/864 od 2026-10-01 — art. 53).
 **Akt:** USZAI (ustawa o samorządach zawodowych architektów oraz inżynierów budownictwa) — t.j. Dz.U. 2025 poz. 1783 (zm. po t.j.: 2026/1161 od 2026-10-02 — art. 13a (dodany), 19, 42, 43, 55).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-18 (W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Stan prawny na dzień:** 2026-12-18 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Standard jakości:** stosuj `prawo-polskie-v2/krajowe/shared/MODULE-STANDARD-POLISH-LAW.md` oraz `prawo-polskie-v2/krajowe/shared/POLISH-LAW-COMPLETENESS-MATRIX.md`.
 **Status:** moduł NOWY — utworzony 2026-06-14 (audyt: pokrycie "zawodów zaufania

@@ -1,10 +1,10 @@
 {
   "name": "dr-12-sadownictwo-prokuratura-zawody-prawnicze",
-  "version": "4.60",
+  "version": "4.61",
   "description": "Sądownictwo, prokuratura i zawody prawnicze: ustrój sądów, prokuratura, adwokaci, radcowie, notariusze, komornicy, koszty i odpowiedzialność zawodowa.",
   "author": {
-    "name": "Adrian Miłosz Kalinowski",
-    "email": "adrian@lexagento.pl"
+    "name": "Michał Wiatrak",
+    "url": "https://github.com/michaleiatrak-star"
   },
   "repository": "https://github.com/michaleiatrak-star/Lex-Machina",
   "license": "GPL-3.0-only"

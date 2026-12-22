@@ -1,10 +1,10 @@
 {
   "name": "prawo-polskie-v2",
-  "version": "6.192",
+  "version": "6.194",
   "description": "Fasada routingu prawa polskiego: wybiera jeden z DR-01–DR-16 i przekazuje sprawę do właściwego skilla dziedzinowego; nie zawiera treści prawa materialnego.",
   "author": {
-    "name": "Adrian Miłosz Kalinowski",
-    "email": "adrian@lexagento.pl"
+    "name": "Michał Wiatrak",
+    "url": "https://github.com/michaleiatrak-star"
   },
   "repository": "https://github.com/michaleiatrak-star/Lex-Machina",
   "license": "GPL-3.0-only"

@@ -76,6 +76,8 @@ jobs:
       # Wynik w jednym zgłoszeniu aktualizowanym codziennie; nie blokuje aktualizacji t.j.
       # Kod 1 skryptu = znaleziska, nie awaria: bez continue-on-error i set +e (powłoka kroku
       # ma -e) przerywał workflow przed PR z t.j. (przebiegi 2026-11-14…19 bez PR).
+      # Wszystkie moduły, bez --tylko-wskazania: flaga pomijała 55 modułów (m.in. CIT, PIT, OP, PrBud),
+      # a z --rejestr usuwała ich wiersze i odczyty W-4 z rejestru (2026-12-22).
       - name: Monitoring zmian w aktach modułów DR
         continue-on-error: true
         shell: bash
@@ -83,7 +85,7 @@ jobs:
           set +e
           set -uo pipefail
           python3 "Wersja rozwojowa rozpakowana/audyt-systemu-v4/scripts/check_nowelizacje.py" \
-            --root "Wersja rozwojowa rozpakowana" --tylko-wskazania \
+            --root "Wersja rozwojowa rozpakowana" \
             --rejestr "Wersja rozwojowa rozpakowana/prawo-polskie-v2/krajowe/shared/REJESTR-ZMIAN-W-CZASIE.md" \
             --raport "$RUNNER_TEMP/monitoring.md" > "$RUNNER_TEMP/monitoring.txt" 2>&1
           KOD=$?

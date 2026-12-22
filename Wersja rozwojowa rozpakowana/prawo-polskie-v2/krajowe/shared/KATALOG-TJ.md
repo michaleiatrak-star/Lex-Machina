@@ -672,7 +672,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | Przepisy — Przepisy wprowadzające ustawę - Prawo komunikacji elektronicznej | Dz.U. 2024 poz. 1222 (akt pierwotny, bez t.j.) | DR-11 | nagłówek modułu |
 | Przepisy — Przepisy wprowadzające ustawę - Prawo o prokuraturze | Dz.U. 2016 poz. 178 (akt pierwotny, bez t.j.) | DR-12 | nagłówek modułu |
 | Przepisy — Przepisy wprowadzające ustawę - Prawo zamówień publicznych | Dz.U. 2019 poz. 2020 (akt pierwotny, bez t.j.) | DR-07 | nagłówek modułu |
-| PSWN — Prawo o szkolnictwie wyższym i nauce | Dz.U. 2026 poz. 1362 t.j.; zm. po t.j.: 2026/1742 [OD 2027-01-18: 2026/1742], 2026/1733 [OD 2027-06-19: 2026/1733]; przyszłe ujęte w t.j.: 2026/637 [OD 2027-01-01: 2026/637], 2026/187 [OD 2027-02-19: 2026/187] | DR-10, DR-15 | nagłówek modułu |
+| PSWN — Prawo o szkolnictwie wyższym i nauce | Dz.U. 2026 poz. 1362 t.j.; zm. po t.j.: 2026/1752 od 2026-12-21, 2026/1742 [OD 2027-01-18: 2026/1742], 2026/1733 [OD 2027-06-19: 2026/1733], 2026/1752 [OD 2027-09-22: 2026/1752]; przyszłe ujęte w t.j.: 2026/637 [OD 2027-01-01: 2026/637], 2026/187 [OD 2027-02-19: 2026/187] | DR-10, DR-15 | nagłówek modułu |
 | PUSA — Prawo o ustroju sądów administracyjnych | Dz.U. 2024 poz. 1267 t.j. | DR-01 | nagłówek modułu |
 | PUSP — Prawo o ustroju sądów powszechnych | Dz.U. 2024 poz. 334 t.j.; zm. po t.j.: 2024/1907 od 2025-01-01, 2025/526 od 2025-05-07, 2025/820 od 2025-07-25, 2025/1609 od 2025-12-09, 2025/1172 od 2026-03-01, 2025/1178 od 2026-03-01, 2026/370 od 2026-04-03, 2026/1621 od 2026-12-19, 2026/26 [OD 2027-01-01: 2026/26], 2026/1123 [OD 2028-01-01: 2026/1123] | DR-01, DR-12 | nagłówek modułu |
 | PwDpp — Przepisy wprowadzające ustawę o działalności pożytku publicznego i o wolontariacie | Dz.U. 2003 poz. 874 (akt pierwotny, bez t.j.) | DR-02 | nagłówek modułu |
@@ -2639,7 +2639,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | UOchr — o udzielaniu cudzoziemcom ochrony na terytorium Rzeczypospolitej Polskiej | Dz.U. 2026 poz. 862 t.j. | DR-13, DR-14 | nagłówek modułu |
 | UOD — o otwartych danych i ponownym wykorzystywaniu informacji sektora publicznego | Dz.U. 2023 poz. 1524 t.j. | DR-11 | nagłówek modułu |
 | UODO — o ochronie danych osobowych | Dz.U. 2019 poz. 1781 t.j.; zm. po t.j.: 2026/252 od 2026-04-03, 2026/548 od 2026-07-23, 2026/1003 od 2026-10-28 | DR-11, DR-15 | nagłówek modułu |
-| UOdp — o odpadach | Dz.U. 2026 poz. 1328 t.j.; zm. po t.j.: 2026/1605 [OD 2028-01-01: 2026/1605]; przyszłe ujęte w t.j.: 2026/875 [OD 2027-01-01: 2026/875] | DR-09 | nagłówek modułu |
+| UOdp — o odpadach | Dz.U. 2026 poz. 1328 t.j.; zm. po t.j.: 2026/1754 [OD 2027-01-01: 2026/1754], 2026/1605 [OD 2028-01-01: 2026/1605]; przyszłe ujęte w t.j.: 2026/875 [OD 2027-01-01: 2026/875] | DR-09 | nagłówek modułu |
 | UOHZ — o organizacji hodowli i rozrodzie zwierząt gospodarskich | Dz.U. 2021 poz. 36 (akt pierwotny, bez t.j.); zm. po t.j.: 2025/1795 od 2026-03-18 | DR-10 | nagłówek modułu |
 | UOIN — o ochronie informacji niejawnych | Dz.U. 2025 poz. 1209 t.j. | DR-13 | nagłówek modułu |
 | UOKiK — o ochronie konkurencji i konsumentów | Dz.U. 2025 poz. 1714 t.j.; zm. po t.j.: 2026/1296 od 2026-11-06 | DR-02, DR-04, DR-11, DR-12, DR-14 | nagłówek modułu |
@@ -2648,7 +2648,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | UOO — o obronie Ojczyzny | Dz.U. 2026 poz. 1730 t.j.; zm. po t.j.: 2026/1733 [OD 2027-01-02: 2026/1733], 2026/1733 [OD 2027-06-19: 2026/1733]; przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26], 2026/1123 [OD 2028-01-01: 2026/1123] | DR-13 | nagłówek modułu |
 | UOOS — o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko | Dz.U. 2026 poz. 670 t.j.; zm. po t.j.: 2026/1097 od 2026-09-02, 2026/1157 od 2026-09-16, 2026/875 [OD 2027-01-01: 2026/875] | DR-09 | nagłówek modułu |
 | UOP — o ochronie przyrody | Dz.U. 2026 poz. 1315 t.j.; zm. po t.j.: 2026/1556 od 2026-12-10, 2026/1686 [OD 2028-01-01: 2026/1686] | DR-09 | nagłówek modułu |
-| UOpak — o gospodarce opakowaniami i odpadami opakowaniowymi | Dz.U. 2026 poz. 619 t.j.; zm. po t.j.: 2026/1605 [OD 2028-01-01: 2026/1605]; przyszłe ujęte w t.j.: 2026/176 [OD 2027-02-18: 2026/176] | DR-09 | nagłówek modułu |
+| UOpak — o gospodarce opakowaniami i odpadami opakowaniowymi | Dz.U. 2026 poz. 619 t.j.; zm. po t.j.: 2026/1754 [OD 2027-01-01: 2026/1754], 2026/1605 [OD 2028-01-01: 2026/1605]; przyszłe ujęte w t.j.: 2026/176 [OD 2027-02-18: 2026/176] | DR-09 | nagłówek modułu |
 | UOPpoz — o ochronie przeciwpożarowej | Dz.U. 2025 poz. 188 t.j.; zm. po t.j.: 2026/815 od 2026-07-04 | DR-13 | nagłówek modułu |
 | UOpWyr — o opodatkowaniu wyrównawczym jednostek składowych grup międzynarodowych i krajowych | Dz.U. 2024 poz. 1685 (akt pierwotny, bez t.j.) | DR-06 | nagłówek modułu |
 | UOPZ — o odpowiedzialności podmiotów zbiorowych za czyny zabronione pod groźbą kary | Dz.U. 2024 poz. 1822 t.j.; zm. po t.j.: 2026/516 od 2026-04-30 | DR-15 | nagłówek modułu |
@@ -2735,8 +2735,8 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | UWO — o zasadach pobytu wojsk obcych na terytorium Rzeczypospolitej Polskiej, zasadach ich przemieszczania się przez to terytorium oraz zasadach udzielania pomocy wojskom sojuszniczym i organizacjom międzynarodowym | Dz.U. 2024 poz. 1770 t.j. | DR-14 | nagłówek modułu |
 | UWoj — o wojewodzie i administracji rządowej w województwie | Dz.U. 2025 poz. 428 t.j. | DR-08 | nagłówek modułu |
 | UWRPZ — o wspieraniu rodziny i systemie pieczy zastępczej | Dz.U. 2026 poz. 980 t.j. | DR-02 | nagłówek modułu |
-| UWyp — o ubezpieczeniu społecznym z tytułu wypadków przy pracy i chorób zawodowych | Dz.U. 2025 poz. 1644 t.j.; zm. po t.j.: 2025/1083 od 2026-01-01, 2026/26 [OD 2027-01-01: 2026/26] | DR-04 | nagłówek modułu |
-| UZas — o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa | Dz.U. 2026 poz. 854 t.j.; zm. po t.j.: 2026/441 od 2026-07-01, 2026/1123 [OD 2028-01-01: 2026/1123] | DR-04 | nagłówek modułu |
+| UWyp — o ubezpieczeniu społecznym z tytułu wypadków przy pracy i chorób zawodowych | Dz.U. 2025 poz. 1644 t.j.; zm. po t.j.: 2025/1083 od 2026-01-01, 2026/26 [OD 2027-01-01: 2026/26], 2026/1752 [OD 2027-09-22: 2026/1752] | DR-04 | nagłówek modułu |
+| UZas — o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa | Dz.U. 2026 poz. 854 t.j.; zm. po t.j.: 2026/441 od 2026-07-01, 2026/1752 [OD 2027-09-22: 2026/1752], 2026/1123 [OD 2028-01-01: 2026/1123] | DR-04 | nagłówek modułu |
 | UZChZ — o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi | Dz.U. 2025 poz. 1675 t.j.; zm. po t.j.: 2026/92 od 2026-02-12, 2026/791 od 2026-07-01, 2026/1591 od 2026-12-17, 2026/1618 od 2026-12-19, 2026/26 [OD 2027-01-01: 2026/26] | DR-10 | nagłówek modułu |
 | UZFSS — o zakładowym funduszu świadczeń socjalnych | Dz.U. 2024 poz. 288 t.j.; zm. po t.j.: 2026/1123 [OD 2028-01-01: 2026/1123] | DR-04 | nagłówek modułu |
 | UZK — o zarządzaniu kryzysowym | Dz.U. 2026 poz. 574 t.j.; zm. po t.j.: 2026/815 od 2026-07-04, 2026/1206 [OD 2027-01-11: 2026/1206] | DR-01, DR-08, DR-13 | nagłówek modułu |

@@ -18,6 +18,14 @@
    "nowe_tj": [],
    "naprawione": 0,
    "nieaktualne_przed_naprawa": 1
+  },
+  {
+   "od": null,
+   "do": "2026-12-22",
+   "tryb": "pelny",
+   "nowe_tj": [],
+   "naprawione": 0,
+   "nieaktualne_przed_naprawa": 1
   }
  ],
  "tytuly": {
@@ -987,6 +995,7 @@
   "2022/623": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 10 marca 2022 r. w sprawie ogłoszenia jednolitego tekstu ustawy o Najwyższej Izbie Kontroli",
   "2022/627": "Obwieszczenie Ministra Klimatu i Środowiska z dnia 8 marca 2022 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Klimatu i Środowiska w sprawie szczegółowych zasad i trybu przyznawania nagrody rocznej osobom kierującym niektórymi podmiotami prawnymi",
   "2022/630": "Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 9 marca 2022 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Rolnictwa i Rozwoju Wsi w sprawie opłat związanych z oceną materiału siewnego",
+  "2022/655": "Ustawa z dnia 11 marca 2022 r. o obronie Ojczyzny",
   "2022/675": "Obwieszczenie Ministra Funduszy i Polityki Regionalnej z dnia 15 marca 2022 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Rozwoju i Finansów w sprawie udzielania pomocy regionalnej na rzecz rozwoju obszarów miejskich w ramach regionalnych programów operacyjnych na lata 2014-2020",
   "2022/685": "Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 16 marca 2022 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Rolnictwa i Rozwoju Wsi w sprawie szczegółowych warunków i trybu przyznawania oraz wypłaty pomocy finansowej w ramach niektórych działań i poddziałań objętych Programem Rozwoju Obszarów Wiejskich na lata 2014-2020 w związku z zakażeniami wirusem SARS-CoV-2",
   "2022/69": "Obwieszczenie Ministra Funduszy i Polityki Regionalnej z dnia 30 listopada 2021 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Gospodarki w sprawie udzielania pomocy na Otwarte innowacje - wspieranie transferu technologii w ramach Programu Operacyjnego Inteligentny Rozwój 2014-2020",
@@ -1525,6 +1534,7 @@
   "2024/1700": "Obwieszczenie Ministra Infrastruktury z dnia 4 listopada 2024 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Infrastruktury w sprawie Krajowego Programu Szkolenia w zakresie ochrony lotnictwa cywilnego",
   "2024/1703": "Obwieszczenie Ministra Infrastruktury z dnia 4 listopada 2024 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Infrastruktury i Rozwoju w sprawie przeglądów i inspekcji oraz międzynarodowych świadectw w zakresie ochrony morza przed zanieczyszczaniem przez statki",
   "2024/1706": "Obwieszczenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 12 listopada 2024 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Pracy i Polityki Społecznej w sprawie zwrotu kosztów wyposażenia stanowiska pracy osoby niepełnosprawnej",
+  "2024/1709": "Rozporządzenie Ministra Infrastruktury z dnia 8 listopada 2024 r. w sprawie rejestracji i oznaczania pojazdów, wymagań dla tablic rejestracyjnych oraz wzorów innych dokumentów związanych z rejestracją pojazdów",
   "2024/1712": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 7 listopada 2024 r. w sprawie ogłoszenia jednolitego tekstu ustawy o Państwowej Inspekcji Pracy",
   "2024/1725": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 14 listopada 2024 r. w sprawie ogłoszenia jednolitego tekstu ustawy o usługach zaufania oraz identyfikacji elektronicznej",
   "2024/1729": "Obwieszczenie Ministra Funduszy i Polityki Regionalnej z dnia 18 października 2024 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Funduszy i Polityki Regionalnej w sprawie udzielania przez Polską Agencję Rozwoju Przedsiębiorczości pomocy finansowej w ramach Priorytetu 1 Przedsiębiorczość i Innowacje oraz Priorytetu 5 Zrównoważona Turystyka programu Fundusze Europejskie dla Polski Wschodniej 2021-2027",
