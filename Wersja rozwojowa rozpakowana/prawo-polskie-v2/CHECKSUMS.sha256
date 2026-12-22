@@ -1,7 +1,8 @@
 e089bbda971fc3c008be93f36d91adc4336262db1220e358d0d56ea5699d008d  ./JURYSDYKCJA.md
+6253be0043954c57e488b901bca7bd6d99380d324a38610baa0db18b6d0f37a4  ./NOTICE
 f1cdf3365cc65a0884824ee41adb40058b6541d2073a03b2d7b6978e1d62d5f9  ./PORTABILITY-MANIFEST.md
 8f4b0ce1fafede4ee554195fc387e144e8e60abbadcacbadda2a0f9cf976aafd  ./ROUTING-MAP.md
-bdbbb31f41af9c663019548a6c956306b34993561db8aa44f90c42cb55af5c4a  ./SKILL.md
+9fa472bb2a1c33a1b348ec02114e806f59aa4bf361b0c2fc44756755e16c6cef  ./SKILL.md
 9534a6fc6d1ced5da09bf3de3cd8763e08a0cbe70a3b41813ce56de9f74c9015  ./agents/openai.yaml
 51a6923974188748638a424aa59b42b6afad2d910f910a1d43bb13ee10f3ce26  ./assets/icon.svg
 ff68969cec1d9ee1aaf56670aeac1c0eea9a9b74c6cff96803ebcf8178417202  ./krajowe/analizator-umow-v1/references/b2b-podwykonawcze.md
@@ -178,5 +179,5 @@ fd4f72fb54f4b3d6570485da18b042031a768e1253951062c4c92da6768da3a7  ./mcp-servers/
 fef217b023ac5a1dc69aa8ef2a92aae46fd18748c9c3c313ce14a80d1c8a8992  ./mcp-servers/wspolne/test_wybor.mjs
 169e6c16447a1a26ba05987ce900b9fe196663ad608188b37ec22615d74de020  ./mcp-servers/wspolne/wybor-tekstu.mjs
 7e3d6c1b6276af819972fc937925e31858f9cc928adbdc891b23dfa3ea622061  ./mcp-servers/zbuduj_pakiet.py
-0f1681e8be9d0aadb95046dc4e6439bf3cd30ca0a831377378e53a080e308d13  ./references/CHANGELOG.md
+66e7af446386e95d8f1913d14891e9e3b78fa083853745462e2ba69523eca067  ./references/CHANGELOG.md
 68b8052c1361e3a07733ee1fd2ad97e9169620b287e603c50b217ba4ffb57c48  ./references/HISTORIA-ZMIAN-PLIKOW.md

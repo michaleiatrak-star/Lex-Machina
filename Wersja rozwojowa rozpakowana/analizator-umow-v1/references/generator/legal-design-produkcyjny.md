@@ -1,6 +1,10 @@
 # LEGAL DESIGN — STANDARD PRODUKCYJNY (typografia, layout, wzorce wizualne)
 ## Analizator Umów v1 · references/generator/ (BRAMKA 4/5 — stosuj przy KAŻDYM eksporcie .docx)
 
+> **Atrybucja (Apache 2.0):** w części zaadaptowane z `commercial-legal-pl`, `references/legal-design.md`
+> (© 2026 Kancelaria Radców Prawnych Żurawska Piotrowski i Wspólnicy, Apache License 2.0);
+> **zmienione** w ramach Lex Machina. Szczegóły: `NOTICE` w katalogu skilla.
+>
 > **Relacja do `mod-shared-legal-design.md`:** tamten moduł to narzędzie
 > **oceny** czytelności (scoring D1–D5, dla analizy dokumentu cudzego). Ten
 > plik to **standard produkcji** — jak ma wyglądać dokument, który sam

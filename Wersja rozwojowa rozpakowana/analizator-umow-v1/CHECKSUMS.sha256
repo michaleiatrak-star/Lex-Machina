@@ -1,6 +1,6 @@
-bcce727d66ed7a4b4925f6846448a3ac0189a2517bb82f7a0e676dbd9ed652e5  ./NOTICE
+5e1c53cef20bd11af02529b65863db00173ed8a3cc7a354c1246a806d20643f9  ./NOTICE
 532165db1bcdc6a9634490d21847bb93a4f1596436b397287344d820e5beeec1  ./PORTABILITY-MANIFEST.md
-76461cd27b143291237c30be76b05ce05e18543d59befb52b1da3ae43bd5e9f1  ./SKILL.md
+63c5f65abf48412bd7096e4f3bff0cda2bdc194c96a291ec17819db98ede926f  ./SKILL.md
 a8894e5463f321487a6233c1b9b10f5caea8ac2a2b8a9deb9824ae245d237348  ./agents/openai.yaml
 49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee  ./assets/icon.svg
 f5adb2b1988ebfd743378091125076b20a5677ea2b478b3cb37d4f695541b082  ./benchmark/posiane-wady/README.md
@@ -12,12 +12,12 @@ ad7d21631521a47e2ba0285b4c88f1b0c2e56e63bd474b48bb86b1f1e72f8c89  ./benchmark/po
 5ffe95913b7d3e04e16c489c5fd9d712049eb527ecf29af2f9379ddbb048c2bb  ./benchmark/posiane-wady/umowy/04-matematyczna-tm.md
 26b46fbccbeaf79ae5be06a49314332f9a80e482ad2684739f4889121a60fce1  ./benchmark/posiane-wady/umowy/05-adwersarialne-injection.md
 70b200f4c7a85436d8d146204a71cda11c2ceb8ca2d0add25fd4dd1716bd7251  ./benchmark/posiane-wady/wyniki/oceny/README.md
-71d35b83a68894f284fe5bcb5b997d82cd13013af02a4016cd5bd03f0f9f59f0  ./references/CHANGELOG.md
+2d26cad2e4fb83c532a5d8893c4426e727317d0ab1a53db39d97ee0200f27160  ./references/CHANGELOG.md
 d8d6b296b3e0947ee81567992924b24508479a332758315f2078b40a555eb2c8  ./references/HISTORIA-ZMIAN-PLIKOW.md
 7fd2031c8b86c2537bd677bbf74c7fcf4fd35125632e5d7a7f0bbc08c8c5bf3e  ./references/generator/boilerplate-strukturalne.md
 4c32edb7768b2b6e743649b3cd51397dcda0dae609794fd0642fedd63c68c4be  ./references/generator/doktryna-uzupelnienie.md
 068f48ceb7a0ea0b3624661b9ab51f32ad84c48faf3428dffd85f5e950417532  ./references/generator/kategorie-klauzul-taksonomia.md
-13195e5b74528857bbf1ab198c32549d0c0256888b625bc5c144e10bb508f531  ./references/generator/legal-design-produkcyjny.md
+993211e11d7bb5f4312d485027ee2d344c4ef1b308844b69d1ea8d59a89185ab  ./references/generator/legal-design-produkcyjny.md
 208369851fbf0c9f34748a7706c250cca5e74179c9bccb1295c9f509b2b98f12  ./references/generator/rdzen-generowania.md
 8f8e2f2fa8f4224a16b9bd0ade0f9d21b001e994a36b6eb3da5c8e9f7a42f287  ./references/generator/style-format-generowania.md
 3cb0ae0cb8b7b484c0544a379b4a391a7aeff21a572d61452b4ca9e53276e2b6  ./references/mod-J1-najem.md
