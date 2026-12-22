@@ -52,8 +52,10 @@ KROK 0 (strukturalny — sygnatura ZNANA → od razu baza urzędowa po repertori
   orzeczenia.ms.gov.pl / `sp_*`; NSA/WSA → KROK 0A; KIO → UZP / `kio_*`; TK → IPO/OTK ZU / `tk_*`).
   Bez web_search i bez SAOS na tym etapie (orzeczenia-sadowe-v2, Faza 1-0 A).
   SAOS (`saos_search` z `sygnatura` / `caseNumber=`) — WYŁĄCZNIE zastępczo, gdy baza urzędowa
-  nie działa (np. sn.pl 403 WAF), i tylko w zasięgu: SP bieżąco, SN do 2016, TK do 2015,
+  nie działa (np. SN: ani API repozytorium, ani sn.pl), i tylko w zasięgu: SP bieżąco, SN do 2016, TK do 2015,
   KIO do 2018; NSA/WSA nigdy. Poza zasięgiem → OUT_OF_SCOPE.
+  Baza chce weryfikacji człowieka → zaproponuj weryfikację przez użytkownika
+  (shared/DOSTEP-MASZYNOWY-API.md §0A: okno konektora albo wklejony tekst), potem wznów krok.
   → Wynik interpretuj wg kontraktu FOUND / NOT_FOUND / AMBIGUOUS / OUT_OF_SCOPE
     (pełny kontrakt: prawo-polskie-v2/krajowe/shared/SYGNATURY.md, sekcja "KONTRAKT WYNIKU WERYFIKACJI")
   → FOUND (dokładnie 1 trafienie) → znacznik ✅ [VER: <baza urzędowa>, data]

@@ -1,6 +1,6 @@
 f1306e7d29cbbac14d14f7a3c096c646d340ab41c8bae37f1250c6c3916e5978  ./PORTABILITY-MANIFEST.md
 2cf33abe59a4fc8cfb7ca289790b86a818eaf6c885379d4ef2fa5c63d749ac3b  ./README.md
-70ad8a051c00d4c4377ed8d9f768e35b7278cb209da526a2739851ea42074cb5  ./SKILL.md
+cc3fef453bef1fde4a69231c85937cd8dfd03c78c2ee98998ee256a619c53d72  ./SKILL.md
 6ab72bd687f07b8de1615a237b2c3813b4375c88775ae09e9c16136a424cb68b  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
 4e1fb6c25693e16536b9397c060ecfb476328c75513dd15b7b77732009c02e52  ./modules/MOD-DESCRIPTION.md
@@ -10,7 +10,7 @@ f06c3969a5625a2560967736e6ff8646e822d6af40573c4a77910816f281cf7d  ./modules/MOD-
 1e9a008f510d7c111cf383cc8d189de424c03d1b319d7261dbf05001aeabd803  ./modules/MOD-WSTAWKI.md
 510700028fb369d18d05847ae7eca4ec6a68397463b18af297e742ce956df217  ./references/ALIASY-NAZW-AKTOW.md
 8a69f6dd59b87d0c7f03073108b7d14db9cf6d98eb6367ff8488534f0a614fba  ./references/AUDIT-JOURNAL.md
-c6946bca7474de8e1ac4e66aa62fbe25f50f3428b4ce4e70a40368ba699fffba  ./references/CHANGELOG.md
+91951c3ed1c54db0eaa6bba8461201fc75dda4d4b55c87950bc621626ade1821  ./references/CHANGELOG.md
 f1a9a7ed5a3f17f9e445651e37cedb400a5eed9f6eb5305c101f1f624a00c0af  ./references/CHECKLIST-DEDUP.md
 07e3147e3888c7e81ff3f7ca82de4434653787ce1ff03f5be03f05736c86fcf0  ./references/COWORK-HARMONOGRAM-NATYWNY.md
 66e497bbb2a82803bd65a4c78172c48c795c3d6b1d6d852983a7bd96b92339fb  ./references/F-108-lista-MS-egzamin-2026.md
@@ -134,7 +134,7 @@ e4e59b07ddcbb5c20f9e4959f487902022cae98142e9a9aeb4c19edd62aa442d  ./scripts/test
 27b78a6117408c5f490298c82dbd0098aa3b3f0b7e6769fb93e99d5b403698c7  ./scripts/test_pokrycie_orkiestratora.py
 e540458ccc9ea806899b28e61b3da514c2f94813c2a19a08d69e21388bb78163  ./scripts/test_router_contract.py
 7819f3628026a9e1334f7f3ee934b4483be33c4c3caa1fc1f37d16f167dbe934  ./scripts/test_title_scope_match.py
-61432bd60e08826a19fb88d0b7c31d4c6a1cff404ba4a729e78ae8493880ee98  ./scripts/weryfikator_sygnatur.py
+e822ce61a4d63edcaa5c0c4fdc6e6535bb2101b5ad40f11490e45d504745310f  ./scripts/weryfikator_sygnatur.py
 10c6ed5c7913da91570c3a7b6f1a3c51b7f7391c6c5b027b5269f6bb57a82489  ./scripts/wzory/crawl_kas.py
 ad5d8c018282d6ddd7289b9138a915a43b8efabbedbe79f2166382d2787d0bfb  ./scripts/wzory/crawl_ms_biznes_ejustice.py
 d931ac8f33346aa203a80db70fdf6d9e59eac1baa0155015ef73fbc353726774  ./scripts/wzory/crawl_zus_krus.py

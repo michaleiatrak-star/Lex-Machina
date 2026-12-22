@@ -14,6 +14,9 @@
  *    NIE dowodzi braku publikacji.
  *  • sygnatury innych sądów (NSA/WSA, sądy powszechne, KIO, TK) nie są w tej bazie — narzędzie
  *    zwraca, gdzie ich szukać, zamiast mylącego „brak trafień”.
+ * Od 1.8.0 (2026-12-22) najpierw repozytorium SN `https://repozytorium2.sn.pl/api/v1/orzeczenia` (JSON bez weryfikacji
+ * człowieka; te same id, pola i filtry co snproxy; `/{id}`, `/{id}/plik/html`, `/{id}/plik/pdf`), snproxy zapasowo.
+ * Nieznany filtr repozytorium ignoruje (odpowiada cała baza), a sygnaturę dopasowuje nieściśle — stąd FILTRY i kontrola trafień.
  * Orzeczenie SN to materiał orzeczniczy (R2A), nie źródło brzmienia przepisu; przepis weryfikuj w ELI.
  */
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
@@ -30,7 +33,9 @@ import {
   sciezkaSesji,
   stanOkna,
 } from "./sn-captcha-auto.mjs";
+import { odczytajOknoZrodla, otworzOknoZrodla } from "./okno-zrodla.mjs";
 
+const REPOZYTORIUM = "https://repozytorium2.sn.pl/api/v1/orzeczenia";
 const PROXY = "https://www.sn.pl/pl/index.php";
 const KARTA = "https://www.sn.pl/pl/wyszukiwarka-orzeczen";
 const HOSTY = new Set(["sn.pl", "www.sn.pl"]);
@@ -141,7 +146,27 @@ const dekoduj = (t) => String(t ?? "")
   .replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16)))
   .replace(/&#(\d+);/g, (_, d) => String.fromCodePoint(Number(d)))
   .replace(/&([a-z]+);/gi, (m, n) => ENCJE[n.toLowerCase()] ?? m);
-export const tekst = (html) => dekoduj(String(html ?? "")
+/**
+ * HTML orzeczenia SN to strony z wierszami o podanym położeniu (left/top; słowo bywa podzielone między <span>), zapisanymi w innej kolejności niż na stronie
+ * („Przepis art. odpowiedzialności położonego niżej…” w sentencji III CZP 63/12): wiersze wracają na swoje miejsce. Czysta funkcja.
+ */
+export function wierszeWKolejnosci(html) {
+  const POZYCJA = /<div class=["']txt["'] style=["']position:\s*absolute;\s*left:\s*(-?[\d.]+)px;\s*top:\s*(-?[\d.]+)px;?["']>([\s\S]*?)<\/div>/gi;
+  return String(html ?? "").split(/(?=<div class=["']pg["'])/i).map((strona) => {
+    const pola = [...strona.matchAll(POZYCJA)].map((m) => ({ lewo: Number(m[1]), gora: Number(m[2]), tresc: m[3] })).sort((a, b) => a.gora - b.gora);
+    if (!pola.length) return strona;
+    const wiersze = [];
+    for (const pole of pola) {
+      const ostatni = wiersze.at(-1);
+      if (ostatni && pole.gora - ostatni.gora <= 5) ostatni.pola.push(pole); // indeks górny leży kilka pikseli wyżej
+      else wiersze.push({ gora: pole.gora, pola: [pole] });
+    }
+    const uporzadkowane = wiersze.map((w) => `<p>${w.pola.sort((a, b) => a.lewo - b.lewo).map((x) => x.tresc.replace(/<[^>]+>/g, "")).join(" ")}</p>`).join("");
+    return `${uporzadkowane}${strona.replace(POZYCJA, "")}`;
+  }).join("");
+}
+
+export const tekst = (html) => dekoduj(wierszeWKolejnosci(html)
   .replace(/<(script|style|head)[\s\S]*?<\/\1>/gi, "")
   .replace(/<br\s*\/?>/gi, "\n").replace(/<\/(p|div|li|tr|h\d)>/gi, "\n").replace(/<[^>]+>/g, " "))
   .split("\n").map((l) => l.replace(/[ \t ]+/g, " ").trim()).filter(Boolean).join("\n");
@@ -150,6 +175,51 @@ function proxy(task, params) {
   const u = new URL(PROXY);
   for (const [k, v] of Object.entries({ option: "com_ajax", plugin: "snproxy", format: "json", task, ...params })) u.searchParams.set(k, v);
   return u.toString();
+}
+
+const FILTRY = new Set(["sygnatura", "tresc", "forma_orzeczenia", "data_wydania_od", "data_wydania_do", "izba", "sklad_sedziowski",
+  "sedzia_w_skladzie", "przewodniczacy", "sprawozdawca", "wspolsprawozdawca", "autor_uzasadnienia", "strona", "rozmiar_strony"]);
+
+/** Adres repozytorium dla zadania snproxy; null, gdy repozytorium nie zna filtra. Czysta funkcja. */
+export function adresRepozytorium(task, params) {
+  if (task === "OrzeczeniePlikHtml") return `${REPOZYTORIUM}/${encodeURIComponent(params.id)}/plik/html`;
+  if (task !== "searchOrzeczenia") return null;
+  const u = new URL(REPOZYTORIUM);
+  for (const [k, v] of Object.entries(params)) {
+    if (k === "q") continue; // ta sama treść idzie jako tresc
+    if (!FILTRY.has(k)) return null;
+    u.searchParams.set(k, v);
+  }
+  return u.toString();
+}
+
+/** Odpowiedź repozytorium w kształcie snproxy albo null (to nie repozytorium odpowiedziało). Czysta funkcja. */
+export function odpowiedzRepozytorium(task, typ, tresc) {
+  if (task === "OrzeczeniePlikHtml") {
+    return /html/i.test(typ ?? "") && /<body\b/i.test(tresc) && tekst(tresc).length > 40
+      ? { success: true, data: [{ raw: Buffer.from(tresc, "utf8").toString("base64") }] } : null;
+  }
+  let d = null;
+  try { d = JSON.parse(tresc); } catch { return null; }
+  return typeof d?.liczba_wynikow === "number" && Array.isArray(d.strona_wyniki)
+    ? { success: true, data: [{ data: d.strona_wyniki }], liczba_wynikow: d.liczba_wynikow } : null;
+}
+
+/** Repozytorium SN, a gdy nie odpowie danymi — snproxy sn.pl (z weryfikacją człowieka). */
+async function zapytajSn(task, params) {
+  const adres = adresRepozytorium(task, params);
+  for (let proba = 0; adres && proba < 2; proba += 1) {
+    try {
+      const r = await fetch(adres, { redirect: "error", signal: sygnal(30000), headers: { Accept: "application/json, text/html", "User-Agent": "LexMachina-sn/1.0" } });
+      if (r.ok) {
+        const dane = odpowiedzRepozytorium(task, r.headers.get("content-type"), await r.text());
+        if (dane) return dane;
+      }
+      if (r.status !== 429 && r.status < 500) break;
+    } catch { /* ponów raz, potem sn.pl */ }
+    if (proba === 0) await new Promise((ok) => setTimeout(ok, 1500));
+  }
+  return pobierzJson(proxy(task, params));
 }
 
 // Żądania jak widżet wyszukiwarki (referer, XHR, JSON). Ochrona przed botami sn.pl odpowiada 403
@@ -310,7 +380,7 @@ server.registerTool("sn_sprawdz_sygnature", {
       uwaga: `${oczekiwana} to sygnatura: ${sad}. Szukaj w: ${GDZIE[sad]}. Baza sn.pl jej nie zawiera.` });
   }
   try {
-    const dane = await pobierzJson(proxy("searchOrzeczenia", { sygnatura: oczekiwana, strona: "1", rozmiar_strony: "25" }));
+    const dane = await zapytajSn("searchOrzeczenia", { sygnatura: oczekiwana, strona: "1", rozmiar_strony: "25" });
     const upstream = bladSn(dane);
     if (upstream) {
       if (ERR_SESJA_SN.test(upstream)) throw new BlokadaSn(`sn.pl: ${upstream} — sesja niezweryfikowana`);
@@ -422,7 +492,7 @@ server.registerTool("sn_szukaj", {
     if (sad && sad !== "SN") return odp({ status: "OUT_OF_SCOPE", ...baza, sad, powod: "SYGNATURA_INNEGO_SADU", uwaga: `Szukaj w: ${GDZIE[sad]}.` });
   }
   try {
-    const dane = await pobierzJson(proxy("searchOrzeczenia", p));
+    const dane = await zapytajSn("searchOrzeczenia", p);
     const upstream = bladSn(dane);
     if (upstream) {
       if (ERR_SESJA_SN.test(upstream)) throw new BlokadaSn(`sn.pl: ${upstream} — sesja niezweryfikowana`);
@@ -433,6 +503,7 @@ server.registerTool("sn_szukaj", {
     const trafione = lista.filter((r) => pasujeDoFiltra(r, a));
     return odp({ status: trafione.length ? "AMBIGUOUS" : "OUT_OF_SCOPE", ...baza, query_type: "wyszukiwanie", strona: a.strona ?? 1,
       kandydaci: trafione.map(pozycja), ...(lista.length > trafione.length ? { odrzucone_niepasujace: lista.length - trafione.length } : {}),
+      ...(typeof dane?.liczba_wynikow === "number" ? { liczba_wynikow: dane.liczba_wynikow } : {}),
       ...(lista.length === Number(p.rozmiar_strony) ? { nastepna_strona: (a.strona ?? 1) + 1 } : {}),
       uwaga: "Kandydaci z wyszukiwarki SN — przed powołaniem sprawdź treść (sn_pobierz). " + NOTA, retrieved_at: new Date().toISOString() });
   } catch (e) { return odp(blad(e)); }
@@ -461,7 +532,7 @@ server.registerTool("sn_pobierz", {
   const id = idKarty(karta);
   if (!id) return odp({ status: "ERROR", ...baza, detail: "To nie jest karta orzeczenia sn.pl (…?orzeczenie=ID) ani ID." });
   try {
-    const dane = await pobierzJson(proxy("OrzeczeniePlikHtml", { id }));
+    const dane = await zapytajSn("OrzeczeniePlikHtml", { id });
     const raw = surowyTekst(dane);
     if (!raw) return odp({ status: "NOT_FOUND", ...baza, id_karty: id, url_karty: urlKarty(id), uwaga: `sn.pl nie zwrócił tekstu dla karty ${id}.` });
     const calosc = tekst(Buffer.from(raw.replace(/\s+/g, ""), "base64").toString("utf8"));
@@ -563,6 +634,34 @@ server.registerTool("sn_captcha_auto", {
   } catch (e) {
     return odp({ status: "ERROR", detail: e.message, retrieved_at: new Date().toISOString() });
   }
+});
+
+// Inne urzędowe źródła z weryfikacją człowieka (RPO, Rzecznik Finansowy, UOKiK…): okno jak w aplikacji.
+server.registerTool("zrodlo_okno_otworz", {
+  title: "Otwórz urzędową stronę w oknie przeglądarki użytkownika",
+  description:
+    "Gdy urzędowe źródło (np. RPO, Rzecznik Finansowy, UOKiK) wymaga weryfikacji człowieka: otwiera widoczne okno " +
+    "Edge/Chrome użytkownika na tym adresie; weryfikację przechodzi użytkownik. Ponowne wywołanie przechodzi w tym " +
+    "samym oknie pod nowy adres. Tylko https w domenach gov.pl i sn.pl. Potem zrodlo_okno_odczytaj. Orzeczenia SN: sn_captcha_auto.",
+  inputSchema: { url: z.string().min(12).max(2000).describe("Adres strony urzędowej (https)") },
+}, async ({ url }) => {
+  try { return odp({ ...(await otworzOknoZrodla(url)), retrieved_at: new Date().toISOString() }); }
+  catch (e) { return odp({ status: "ERROR", detail: e.message, retrieved_at: new Date().toISOString() }); }
+});
+
+server.registerTool("zrodlo_okno_odczytaj", {
+  title: "Odczytaj stronę z okna przeglądarki użytkownika",
+  description:
+    "Tekst i linki strony otwartej przez zrodlo_okno_otworz, po weryfikacji przez użytkownika. PENDING = weryfikacja trwa " +
+    "(nie jest to brak danych). Długi tekst czytaj dalej przez offset; zamknij:true zamyka okno po odczycie.",
+  inputSchema: {
+    offset: z.number().int().min(0).optional().describe("Początek fragmentu (domyślnie 0)"),
+    limit: z.number().int().min(1000).max(50000).optional().describe("Długość fragmentu (domyślnie 20000)"),
+    zamknij: z.boolean().optional().describe("true = zamknij okno po odczycie"),
+  },
+}, async (a) => {
+  try { return odp({ ...(await odczytajOknoZrodla(a)), retrieved_at: new Date().toISOString() }); }
+  catch (e) { return odp({ status: "ERROR", detail: e.message, retrieved_at: new Date().toISOString() }); }
 });
 
 if (!globalThis.__LEX_MCP_WSPOLNY && process.argv[1] && fileURLToPath(import.meta.url) === realpathSync(process.argv[1])) {

@@ -112,6 +112,14 @@
       "description": "SN: przejście weryfikacji sn.pl w oknie przeglądarki użytkownika (Edge/Chrome), sesja zapisuje się sama (bez płatnych usług)"
     },
     {
+      "name": "zrodlo_okno_otworz",
+      "description": "Urzędowa strona wymagająca weryfikacji człowieka (np. RPO, Rzecznik Finansowy, UOKiK) w oknie przeglądarki użytkownika"
+    },
+    {
+      "name": "zrodlo_okno_odczytaj",
+      "description": "Tekst i linki strony z tego okna, po weryfikacji przez użytkownika"
+    },
+    {
       "name": "sp_sprawdz_sygnature",
       "description": "Sądy powszechne: orzeczenie po sygnaturze w Portalu Orzeczeń; stały link do orzeczenia"
     },

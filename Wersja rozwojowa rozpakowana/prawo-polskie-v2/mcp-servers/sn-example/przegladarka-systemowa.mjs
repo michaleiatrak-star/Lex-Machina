@@ -171,10 +171,12 @@ export async function uruchomPrzegladarke(exe, url, { limitStartuMs = 20000 } = 
     : `Przeglądarka nie udostępniła DevTools w ${Math.round(limitStartuMs / 1000)} s`);
 }
 
-/** Wykonanie wyrażenia w karcie sn.pl (pierwsza karta z adresem sn.pl); null, gdy brak takiej karty. */
-export async function wykonajWKarcie(cdp, wyrazenie) {
+const KARTA_SN = (adres) => /^https:\/\/(www\.)?sn\.pl\//.test(adres);
+
+/** Wykonanie wyrażenia w karcie źródła (pierwsza karta z pasującym adresem, domyślnie sn.pl); null, gdy brak takiej karty. */
+export async function wykonajWKarcie(cdp, wyrazenie, pasuje = KARTA_SN) {
   const { targetInfos = [] } = await cdp.wyslij("Target.getTargets");
-  const karta = targetInfos.find((t) => t.type === "page" && /^https:\/\/(www\.)?sn\.pl\//.test(t.url));
+  const karta = targetInfos.find((t) => t.type === "page" && pasuje(t.url));
   if (!karta) return null;
   const { sessionId } = await cdp.wyslij("Target.attachToTarget", { targetId: karta.targetId, flatten: true });
   try {

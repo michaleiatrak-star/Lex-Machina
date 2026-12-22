@@ -4,7 +4,7 @@ description: "Audyt jakości, spójności i bezpieczeństwa systemu prawnych ski
 dependencies:
   requires:
     - shared
-version: "6.302"   # zawsze w cudzysłowie (6.10 bez niego = float 6.1)
+version: "6.303"   # zawsze w cudzysłowie (6.10 bez niego = float 6.1)
 type: governance-audit
 compatibility: "host-neutral; file read/write, fresh legal-source lookup and optional archive/UI operations mapped by the runtime adapter"
 entrypoint: SKILL.md
@@ -1373,4 +1373,4 @@ audyt-systemu-v4/                               ← 89 plików (stan 2026-09-09b
 
 ---
 
-*Wersja: 6.302 | Ostatnia aktualizacja: 2026-12-22 (Przegląd ustaw i modułów (ELI 2026-12-22, poz. 1–1). Stopkę aktualizuj razem z polem `version`.*
+*Wersja: 6.303 | Ostatnia aktualizacja: 2026-12-22 (Orzeczenia SN przez API repozytorium SN (konektor ). Stopkę aktualizuj razem z polem `version`.*

@@ -71,6 +71,13 @@ pod reprezentowaną stroną „reprezentowany przez:” z pełnomocnikiem i adre
 gdy dotyczy; „Sygn. akt” wytłuszczona; tytuł wersalikami, wyśrodkowany. Nie myl stron: rolę bierz z akt
 (pozew, wezwanie, zarządzenie), nie z opisu użytkownika.
 
+**Wyróżnienia w uzasadnieniu:** każdy punkt rozdziału zaczyna się numerem i krótką tezą wytłuszczoną razem z nim, po niej
+zwykły tekst: „**1. Brak wskazania naruszenia.** Wezwanie powołuje się na…”. Teza ma 2–8 słów i mówi, co punkt wykazuje
+(nie „Uwagi ogólne”); sąd ma z samych tez odczytać tok argumentacji. Numeracja od 1 w każdym rozdziale; akapit, który
+rozwija ten sam punkt, bez numeru i bez wytłuszczenia. Wytłuszczone są też nagłówki rozdziałów, kolumn tabeli i etykieta
+„Podsumowanie.”. Wewnątrz zdań nie wytłuszczaj: wyróżnienie wszystkiego nie wyróżnia niczego. Petitum i lista dowodów bez tez.
+Rozdział z jednym krótkim akapitem nie wymaga tezy.
+
 ## 3. Minimalna mapa podstaw formalnych
 
 | Tryb | Podstawowe przepisy do sprawdzenia |

@@ -1,0 +1,94 @@
+<!-- widget-weryfikacja-zrodla.html — shared, DOSTEP-MASZYNOWY-API §0A (strona z weryfikacją człowieka).
+     Wypełnij WYŁĄCZNIE blok danych <script type="application/json" id="dane">; reszta bez zmian.
+     Weryfikację przechodzi użytkownik na stronie źródła, w nowej karcie: strony źródeł nie da się osadzić w widgecie
+     (X-Frame-Options), a widget nie czyta innych kart. Tekst wraca do czatu przez sendPrompt; bez sendPrompt
+     widget pokazuje go do skopiowania. tryb: "wklej" (bez konektora) albo "okno" (konektor otworzył okno). -->
+<script type="application/json" id="dane">
+{"tryb":"wklej","zrodlo":"Sąd Najwyższy","adres":"https://www.sn.pl/pl/wyszukiwarka-orzeczen","sygnatura":"","data":"","cel":"","cytat":""}
+</script>
+<style>
+  :root { --primary:#1B3A6B; --bg:#F8F7F4; --ok:#166534; --zle:#b91c1c; --szary:#57606a; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:"Segoe UI",system-ui,sans-serif; background:var(--bg); color:#1f2328; min-width:300px; }
+  .wrap { padding:14px 16px; }
+  h2 { margin:0 0 4px; font-size:16px; color:var(--primary); }
+  p { margin:4px 0; font-size:13px; }
+  ol { margin:10px 0; padding-left:20px; font-size:13px; } li { margin:0 0 10px; }
+  .sygn { font-weight:700; }
+  button, a.btn { display:inline-block; border-radius:8px; padding:8px 14px; font:inherit; font-size:13px; cursor:pointer; border:1px solid var(--primary); color:var(--primary); background:#fff; text-decoration:none; }
+  button.go, a.btn { background:var(--primary); color:#fff; }
+  button:disabled { background:#e5e7eb; border-color:#c4c9d1; color:#6b7280; cursor:not-allowed; }
+  textarea { width:100%; min-height:130px; margin-top:6px; padding:8px; border:1px solid #c9c4ba; border-radius:6px; font:inherit; font-size:13px; resize:vertical; background:#fff; color:inherit; }
+  ul { list-style:none; margin:6px 0 0; padding:0; font-size:12px; } ul li { margin:0 0 3px; }
+  .ok { color:var(--ok); } .zle { color:var(--zle); } .szary { color:var(--szary); }
+  .akcje { display:flex; gap:8px; flex-wrap:wrap; }
+  #kopia { display:none; margin-top:10px; }
+  @media (prefers-color-scheme:dark) { :root { --bg:#1f1f1d; --primary:#9db8e6; --ok:#86efac; --zle:#fca5a5; --szary:#b3b0a8; } body { color:#ece9e1; } button, textarea { background:#2b2b28; } button.go, a.btn { color:#1f1f1d; background:var(--primary); } button:disabled { background:#3a3a36; color:#a3a099; border-color:#55534d; } }
+</style>
+<div class="wrap">
+  <h2>Potwierdź źródło</h2>
+  <p id="opis"></p>
+  <ol id="kroki">
+    <li>Otwórz stronę i przejdź jej weryfikację.<br><a class="btn" id="otworz" target="_blank" rel="noopener noreferrer">Otwórz stronę</a> <span id="adres" class="szary"></span></li>
+    <li id="szukaj">Wyszukaj: <span class="sygn" id="sygn"></span> <button type="button" id="kopiuj">Kopiuj</button></li>
+    <li id="wklejanie"><label for="tekst">Wklej tekst orzeczenia: nagłówek, sentencję i potrzebny fragment uzasadnienia.</label>
+      <textarea id="tekst"></textarea><ul id="kontrola" aria-live="polite"></ul></li>
+  </ol>
+  <div class="akcje"><button type="button" class="go" id="wyslij"></button><button type="button" id="pomin">Nie mogę teraz, pracuj dalej bez tego źródła</button></div>
+  <textarea id="kopia" readonly aria-label="Wiadomość do skopiowania"></textarea>
+  <p id="stan" role="status" class="szary"></p>
+</div>
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var d = JSON.parse($("dane").textContent), OKNO = d.tryb === "okno", MIN = 200, MAX = 60000;
+  var MIES = ["stycznia","lutego","marca","kwietnia","maja","czerwca","lipca","sierpnia","września","października","listopada","grudnia"];
+  var zwarty = function (t) { return String(t || "").toLowerCase().replace(/[\u00a0\s]+/g, " ").trim(); };
+  var bezZnakow = function (t) { return zwarty(t).replace(/[„”"«»“]/g, "").replace(/[–—]/g, "-"); };
+  function daty(iso) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso || ""); if (!m) return [];
+    var r = m[1], mi = +m[2], dz = +m[3], z = function (n) { return (n < 10 ? "0" : "") + n; };
+    return [dz + " " + MIES[mi - 1] + " " + r, z(dz) + " " + MIES[mi - 1] + " " + r, z(dz) + "." + z(mi) + "." + r, dz + "." + z(mi) + "." + r, dz + "." + mi + "." + r, iso];
+  }
+  function maSygnature(t) {
+    var s = zwarty(d.sygnatura).replace(/[.*+?^${}()|[\]\\\/]/g, "\\$&").replace(/ /g, "\\s*");
+    return new RegExp("(^|[^\\p{L}\\d])" + s + "(?![\\d])", "u").test(zwarty(t));
+  }
+  function kontrole(t) {
+    var k = [];
+    if (d.sygnatura) k.push([maSygnature(t), "sygnatura " + d.sygnatura]);
+    var w = daty(d.data); if (w.length) k.push([w.some(function (x) { return new RegExp("(^|\\D)" + x.replace(/\./g, "\\.")).test(zwarty(t)); }), "data " + w[0] + " r."]);
+    if (d.cytat) k.push([bezZnakow(t).indexOf(bezZnakow(d.cytat)) >= 0, "cytat dosłownie w tekście"]);
+    return k;
+  }
+  function odswiez() {
+    if (OKNO) return;
+    var t = $("tekst").value, ul = $("kontrola"); ul.textContent = "";
+    $("wyslij").disabled = t.trim().length < MIN || t.length > MAX;
+    if (!t.trim()) return;
+    var wiersze = kontrole(t).map(function (k) { return [k[0], (k[0] ? "Zgodne: " : "Brak w tekście: ") + k[1]]; });
+    if (t.trim().length < MIN) wiersze.push([false, "Tekst jest za krótki: wklej także sentencję."]);
+    if (t.length > MAX) wiersze.push([false, "Tekst jest za długi: załącz plik w czacie albo wklej tylko potrzebny fragment z nagłówkiem."]);
+    wiersze.forEach(function (w) { var li = document.createElement("li"); li.className = w[0] ? "ok" : "zle"; li.textContent = w[1]; ul.appendChild(li); });
+  }
+  function wyslij(tresc) {
+    if (typeof window.sendPrompt === "function") { window.sendPrompt(tresc); $("stan").textContent = "Wysłano do czatu."; $("wyslij").disabled = $("pomin").disabled = true; return; }
+    $("kopia").value = tresc; $("kopia").style.display = "block"; $("kopia").select(); $("stan").textContent = "Skopiuj tę wiadomość i wklej ją w czacie.";
+  }
+  var bezpieczny = /^https:\/\//i.test(d.adres || "");
+  $("opis").textContent = d.zrodlo + " prosi o potwierdzenie, że stronę otwiera człowiek." + (d.cel ? " Tekst jest potrzebny: " + d.cel + "." : "");
+  if (bezpieczny && !OKNO) { $("otworz").href = d.adres; $("adres").textContent = d.adres.replace(/^https:\/\//, ""); } else $("otworz").style.display = "none";
+  $("sygn").textContent = d.sygnatura + (daty(d.data)[0] ? " (" + daty(d.data)[0] + " r.)" : ""); if (!d.sygnatura) $("szukaj").style.display = "none";
+  if (OKNO) { $("wklejanie").style.display = "none"; $("kroki").firstElementChild.firstChild.textContent = "Przejdź weryfikację w oknie, które właśnie się otworzyło, i zostaw je otwarte."; }
+  $("wyslij").textContent = OKNO ? "Gotowe, odczytaj stronę" : "Wyślij do czatu"; $("wyslij").disabled = !OKNO;
+  $("kopiuj").onclick = function () { var ok = function () { $("stan").textContent = "Skopiowano sygnaturę."; }; if (navigator.clipboard) navigator.clipboard.writeText(d.sygnatura).then(ok, function () { $("stan").textContent = "Zaznacz sygnaturę i skopiuj ją ręcznie."; }); };
+  $("tekst").oninput = odswiez;
+  $("wyslij").onclick = function () {
+    if (OKNO) return wyslij("Gotowe: weryfikacja na stronie " + d.adres + " zakończona, odczytaj ją i wznów krok.");
+    var t = $("tekst").value.trim(), dzis = new Date().toISOString().slice(0, 10);
+    var braki = kontrole(t).filter(function (k) { return !k[0]; }).map(function (k) { return k[1]; });
+    wyslij("[TEKST OD UŻYTKOWNIKA: " + d.adres + ", " + dzis + "]\nSzukane: " + [d.sygnatura, d.data].filter(Boolean).join(", ") + "\nKontrola widgetu: " + (braki.length ? "BRAK W TEKŚCIE: " + braki.join("; ") : "zgodne") + "\n--- TEKST ---\n" + t + "\n--- KONIEC TEKSTU ---\nSprawdź tekst wg §0A pkt 3 i wznów krok.");
+  };
+  $("pomin").onclick = function () { wyslij("Nie potwierdzę teraz źródła " + (d.sygnatura || d.adres) + ". Pracuj dalej bez niego i oznacz je jako niezweryfikowane."); };
+})();
+</script>

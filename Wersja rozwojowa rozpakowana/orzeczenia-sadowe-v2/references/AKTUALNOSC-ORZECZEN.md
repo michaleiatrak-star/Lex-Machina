@@ -28,4 +28,6 @@ Zastrzeżenia:
 4. Sprawdź uchwały SN w składzie 7 / Izby / pełnym oraz wyroki TK dotyczące przepisu po dacie orzeczenia.
 5. W raporcie wypełnij pole `aktualnosc` według ORZECZENIA-OUTPUT-SCHEMA: aktualna, nieweryfikowana albo zmieniona (przepis, akt zmieniający, na czym polega zmiana).
 
-Do potwierdzenia na sn.pl (zablokowane przez weryfikację przeglądarki 2026-12-01, nie powoływać bez sprawdzenia): II CSKP 863/23, IV KK 344/21.
+Potwierdzone w repozytorium SN 2026-12-22 (sygnatura, data, własne rozważania SN):
+- wyrok SN z 26.10.2023 r., II CSKP 863/23: czynność w bezpośrednim związku z działalnością gospodarczą nie daje ochrony konsumenckiej; przy umowach o podwójnym celu liczy się, czy cel gospodarczy dominuje;
+- wyrok SN z 6.10.2021 r., IV KK 344/21: odpowiedzialność z art. 180a k.k. wymaga obowiązującej decyzji o cofnięciu uprawnień; wyrok nakazowy tylko bez wątpliwości co do czynu i winy (art. 500 § 1 i 3 k.p.k.).

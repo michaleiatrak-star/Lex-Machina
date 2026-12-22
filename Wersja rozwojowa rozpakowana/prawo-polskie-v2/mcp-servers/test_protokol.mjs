@@ -18,7 +18,7 @@ const SERWERY = [
   ["krs-example", "krs-mcp-server.js", ["krs_lookup", "krs_reprezentacja", "krs_szukaj"]],
   ["nbp-example", "nbp-mcp-server.js", ["nbp_kurs_waluty"]],
   ["saos-example", "saos-mcp-server.js", ["saos_cytator", "saos_pobierz", "saos_przepis", "saos_search"]],
-  ["sn-example", "sn-mcp-server.js", ["sn_captcha_auto", "sn_pobierz", "sn_sesja_status", "sn_sesja_ustaw", "sn_sprawdz_sygnature", "sn_szukaj"]],
+  ["sn-example", "sn-mcp-server.js", ["sn_captcha_auto", "sn_pobierz", "sn_sesja_status", "sn_sesja_ustaw", "sn_sprawdz_sygnature", "sn_szukaj", "zrodlo_okno_odczytaj", "zrodlo_okno_otworz"]],
   ["sudop-example", "sudop-mcp-server.js", ["sudop_szukaj_pomocy", "sudop_odbierz_wynik"]],
   ["sp-example", "sp-mcp-server.js", ["sp_pobierz", "sp_sprawdz_sygnature", "sp_szukaj"]],
   ["tk-example", "tk-mcp-server.js", ["tk_pobierz", "tk_sprawdz_sygnature"]],
