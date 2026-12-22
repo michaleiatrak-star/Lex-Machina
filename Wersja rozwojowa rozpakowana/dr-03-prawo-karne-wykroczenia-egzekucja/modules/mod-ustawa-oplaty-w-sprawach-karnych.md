@@ -8,6 +8,7 @@ source_policy: "RZĄD 1 only"
 
 # Ustawa o opłatach w sprawach karnych
 
+**Akt:** UOSK (ustawa o opłatach w sprawach karnych) — t.j. Dz.U. 2023 poz. 123 (po t.j. bez zmian, ELI 2026-12-22).
 **Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j., w mocy: 2026/1466 od 2026-11-21 — art. 42 § 1b, 1c, 2, art. 84 § 2).
 **Akt:** KPK — t.j. Dz.U. 2026 poz. 490 (zm. po t.j., w mocy: 2026/421 od 2026-04-14 — art. 213, 332, 336; 2026/760 od 2026-06-12 — art. 213, 332; 2026/638 od 2026-05-28 — art. 25; 2026/882 od 2026-07-16 — art. 607k, 607m, 607t, 607ya (dodany), 607zb; 2026/901 od 2026-07-21 — art. 87; 2026/1600 od 2026-12-18 — art. 81a, 119, 132, 148a, 191, 192a, 299a, 332, 333, 589y, 607c; przyszłe: 2026/1657 [OD 2027-03-01: 2026/1657] — art. 16, 244, 263, 300, 338, 339, 343, 353, 489, 505, 517c, 573, 607l; przyszłe ujęte w t.j.: 2026/187 [OD 2028-05-19: 2026/187] — art. 180 § 2).
 **Akt:** KW — t.j. Dz.U. 2026 poz. 1372 (po t.j. bez zmian, ELI 2026-11-14).

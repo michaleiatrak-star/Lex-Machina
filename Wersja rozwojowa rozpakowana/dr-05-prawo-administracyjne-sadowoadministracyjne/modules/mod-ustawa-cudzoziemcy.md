@@ -1,9 +1,11 @@
 # mod-ustawa-cudzoziemcy [PERSPEKTYWA ADMINISTRACYJNA — MODUŁ KANONICZNY]
 
+**Akt:** UCudz (ustawa o cudzoziemcach) — t.j. Dz.U. 2025 poz. 1079 (zm. po t.j.: 2025/1794 od 2026-01-01 — art. 2, 24, 58a–58b (dodane), 299, 300, 302, 303, 314a (dodany), 334a, 397, 428 ust. 1 pkt 6a, ust. 2, 429 ust. 1 pkt 4, 430 ust. 8a, 449; 2025/1794 od 2026-04-01 — art. 226, 227, 228 pkt 1 lit. a, 229, 231, 235, 237, 281a–281c (dodane), 428 ust. 1 pkt 2 lit. ia, 429 ust. 1 pkt 3a, 430 ust. 2 pkt 3a, 464; 2025/1794 od 2026-04-27 — art. 3, 7, 13, 64a, 99, 104, 105, 106, 106a, 106b–106l (dodane), 107, 108, 112a, 114, 120a, 131, 139i (uchylony), 139l, 139t, 139u, 144, 148a (uchylony), 148b, 168, 168a, 196, 202, 203, 203a–203i (dodane), 204, 206, 210, 213, 218a (dodany), 219, 219a–219i (dodane), 222, 222a–222g (dodane), 223 (uchylony), 225a–225i (dodane, dział VIA), 228 pkt 2, 244, 246, 248, 279, 282; 2026/203 od 2026-03-05 — art. 25a (dodany), 60, 77d (dodany), 87a (dodany), 113c (dodany), 120c (dodany), 207b (dodany), 223a (dodany), 299, 334, 449, 450, 451; 2026/1646 [OD 2026-12-23: 2026/1646] — art. 3, 329b (dodany)).
+**Akt:** UPPC (ustawa o warunkach dopuszczalności powierzania pracy cudzoziemcom) — t.j. Dz.U. 2026 poz. 1603 (obwieszczenie z 19.11.2026, stan prawny na 17.11.2026; obejmuje 2025/1794, 2026/203, 2026/473 i 2026/734; akt pierwotny: Dz.U. 2025 poz. 621). Art. 3 (powołany niżej) w brzmieniu z t.j. 1603.
 **Akt:** KPA — t.j. Dz.U. 2025 poz. 1691 (stan 2025-11-03).
 **Akt:** PPSA — t.j. Dz.U. 2026 poz. 143 (zm. 2025/1882 od 2026-03-01 — art. 1, 2, 175; 2026/846 od 2026-06-26 — art. 53 § 1, 264 § 2; 2023/1860 [OD 2029-10-01: 2023/1860] — art. 66 (doręczenia)).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy i progi porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (nowelizacje po t.j. — W-2/W-5; W-1: terminy i progi porównane z t.j. 2026-11-14).
+**Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Hasła spraw:** karta pobytu, zezwolenie na pobyt czasowy, pobyt stały, wiza, cudzoziemiec, legalizacja pobytu, zobowiązanie do powrotu, deportacja
 
@@ -206,7 +208,7 @@ Wyjątek od prawa pracy: dotyczy WYŁĄCZNIE tranzytu (pkt 14) i tranzytu lotnic
 
 **Wiza krajowa (typ D)** — art. 60 ust. 1 u.c., wyłącznie krajowa dla pkt 9, 13–13b, 18a–21:
 ```
-Okres: do 1 roku; przedłużalna jednokrotnie (art. 82 u.c.)
+Okres: do 1 roku; przedłużalna jednokrotnie (art. 59 ust. 3, art. 84 ust. 2; przesłanki — art. 82 u.c.)
 Wydaje: konsul / MSZ; w wyjątkowych przypadkach Szef USC
 Odmowa wizy przez konsula: wniosek o ponowne rozpatrzenie sprawy przez konsula,
   dopiero potem skarga do WSA — art. 52 § 3 zd. 2 PPSA wyłącza dla konsula i MSZ
@@ -259,7 +261,7 @@ WAŻNE: wizy wydane w celach 01, 02, 11, 14, 20, 23 oraz tranzytowe (od 01.06.20
 | Pobyt czasowy — ogólny | art. 98 u.c. | do 3 lat | wg celu zezwolenia | udokumentowany cel pobytu |
 | Pobyt czasowy + praca (jednolite) | art. 114 u.c. | do 3 lat | TAK (u wskazanego pracodawcy) | pracodawca składa wniosek; nowa ustawa Dz.U. 2025 poz. 621 |
 | Pobyt czasowy — nauka (studia) | art. 144 u.c. | do 1 roku (przedłużalne) | TAK bez ogranicz. (studenci dzienni) | zaświadczenie z uczelni; reforma wizowa Dz.U. 2025 poz. 622 |
-| Pobyt czasowy — badania naukowe | art. 151b u.c. | do 3 lat | TAK (badania) | umowa o przyjęciu z instytucją badawczą |
+| Pobyt czasowy — badania naukowe | art. 151, 153 u.c. (mobilność długoterminowa naukowca — art. 151b) | do 3 lat | TAK (badania) | umowa o przyjęciu z instytucją badawczą |
 | Pobyt czasowy — Niebieska Karta UE | art. 127 u.c. | do 3 lat | TAK (pełny dostęp rynku pracy od 01.06.2025) | studia wyższe LUB 5 lat dośw.; wynagrodzenie ≥ 150% przeciętnego (≈ 12 272 zł brutto/mies. dla wniosków z 2025 r.) |
 | Pobyt czasowy — ICT (przeniesienie wewnątrz przedsiębiorstwa) | art. 139a u.c. | do 3 lat | TAK (jednostka przyjmująca) | pracodawca macierzysty poza UE; kadra kierownicza / specjalista / stażysta; powiązanie kapitałowe |
 | Pobyt czasowy — łączenie rodzin | art. 159 u.c. | do 3 lat | TAK (po udzieleniu) | sponsor z tytułem pobytowym; dochód; ubezpieczenie |

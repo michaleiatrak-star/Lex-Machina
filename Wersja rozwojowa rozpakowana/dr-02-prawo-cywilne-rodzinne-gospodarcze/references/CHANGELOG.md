@@ -1,5 +1,6 @@
 # CHANGELOG — dr-02-prawo-cywilne-rodzinne-gospodarcze
 
+- 3.161 (2026-12-22): Kontrola treści z ELI (W-9), test różnicowy artykułów przy zmianie t.j. (W-10), kontrola odwrotna; poprawki treści i brakujące wiersze aktów w modułach
 - 3.160 (2026-12-22): Przegląd ustaw i modułów (ELI 2026-12-22, poz. 1–1756): nowelizacje 2026/1752 i 2026/1754, przepisy 2026/1621, 2026/1605 i 2026/1632 już w mocy, daty stanu prawnego modułów zgodne z datą sprawdzenia
 - 3.159 (2026-12-22): czesc-04-alimenty: limit 5 lat (KRO art. 60 § 3) tylko gdy zobowiązany nie został uznany za winnego — nie przy winie obu stron; separacja: art. 61⁴ § 4 wyłącza § 3 (ELI 2026/236)
 - 3.158 (2026-12-22): migawka stanu prawnego przeliczona po scaleniu z main (2026-12-22)

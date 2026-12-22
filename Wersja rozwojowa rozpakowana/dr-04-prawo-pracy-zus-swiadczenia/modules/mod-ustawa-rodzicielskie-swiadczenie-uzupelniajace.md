@@ -1,5 +1,8 @@
 # Moduł — Rodzicielskie świadczenie uzupełniające („Mama 4+”)
 
+**Akt:** KPA (Kodeks postępowania administracyjnego) — t.j. Dz.U. 2025 poz. 1691.
+**Akt:** PPSA (Prawo o postępowaniu przed sądami administracyjnymi) — t.j. Dz.U. 2026 poz. 143 (zm. po t.j.: 2026/846 od 2026-06-26 — art. 53, 264; przyszłe ujęte w t.j.: 2023/1860 [OD 2029-10-01: 2023/1860] — art. 66).
+**Akt:** KPC (Kodeks postępowania cywilnego) — t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473 od 2026-07-08 — art. 63¹, 63², 398², 460, 461, 465, 476, 477¹ᶜ–477¹ᵈ (dodane), 477⁷ᵇ–477⁷ʲ (dodane), 755⁶ (dodany); 2026/830 od 2026-07-08 — art. 4¹; 2026/1003 od 2026-10-28 — dział IVfa, art. 479⁸⁸ᵃ–479⁸⁸ʲ; 2026/1046 od 2026-11-05 — art. 47, 461, 477⁶ᵃ (dodany); 2026/1296 od 2026-11-06 — art. 17; 2026/1608 [OD 2027-01-03: 2026/1608] — art. 477¹⁴).
 **Akt:** RSU (ustawa o rodzicielskim świadczeniu uzupełniającym) — t.j. Dz.U. 2025 poz. 1577 (zm. po t.j.: przyszłe 2026/1542 [OD 2027-01-01: 2026/1542] — sprawdź w ELI).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory odczytane z t.j. w ELI 2026-12-19 (art. 2–8, 11).
 **Stan prawny na dzień:** 2026-12-19 (zmiany późniejsze sprawdź w ELI).

@@ -88,7 +88,7 @@ CYWILNA (art. 49 PrNot):
   Za szkodę wyrządzoną przy wykonywaniu czynności notarialnych
   Ubezpieczenie OC notariusza: obowiązkowe
   Roszczenie: pozew do sądu cywilnego + ewentualnie do ubezpieczyciela
-  Przedawnienie: 3 lata od dowiedzenia się o szkodzie (art. 4421 KC — weryfikuj)
+  Przedawnienie: 3 lata od dowiedzenia się o szkodzie (art. 442¹ KC — weryfikuj)
 
 DYSCYPLINARNA:
   Organ: Sąd Dyscyplinarny Krajowej Rady Notarialnej

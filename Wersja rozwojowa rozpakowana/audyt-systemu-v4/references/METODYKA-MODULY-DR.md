@@ -5,7 +5,7 @@
 > i przy obsłudze zmiany wykrytej przez monitoring. Źródło: wyłącznie ELI (RZĄD 1);
 > pamięć modelu nie jest źródłem żadnego kwalifikatora, daty ani numeru.
 
-## Kroki W-1…W-8 (każdy obowiązkowy, kolejność wiążąca)
+## Kroki W-1…W-10 (każdy obowiązkowy, kolejność wiążąca)
 
 | Krok | Co | Źródło w ELI | Kontrola |
 |---|---|---|---|
@@ -17,6 +17,8 @@
 | W-6 | **Wejście zmiany w życie**: gdy data minie — brzmienie po zmianie staje się podstawowym kwalifikatorem z adnotacją „w brzmieniu od RRRR-MM-DD (RRRR/poz)”; dawne brzmienie zostaje jako „do RRRR-MM-DD”, gdy przepisy przejściowe każą je stosować; znacznik `[OD …]` usuwany; dopuszczalna konwersja z wyprzedzeniem (dzień przed wejściem, po sprawdzeniu tekstu nowelizacji w ELI) — „RRRR/poz od DATA” kontrola uznaje za ujęte; moduł metodyczny bez aktu: „**Akt:** brak — moduł metodyczny …” | jw. | `check_nowelizacje.py` (ZMIANA_WESZLA, WESZLA_PO_PRZEGLADZIE) |
 | W-7 | **Kontrola mechaniczna i data przeglądu**: każde powołanie istnieje w t.j. i nie jest uchylone; nagłówek „Kwalifikatory sprawdzone z t.j. w ELI RRRR-MM-DD” aktualizowany przy każdym przeglądzie | `/struct` | `check_uchylone.py`, `check_nowelizacje.py` dla zmienionych plików; regresja |
 | W-8 | **Migawka stanu prawnego (zasada audytowa)**: po każdej pracy nad modułami dziedziny zamknij stan na datę — `migawka_stanu.py --zamknij --skill dr-XX`; sekcja „Migawka stanu prawnego” w `dr-XX/MAPA-AKTOW.md` (data, t.j. i akty pierwotne z nagłówków, nowelizacje po nich znane w ELI w tym dniu, otwarte pozycje) i wiersz dziedziny w migawce systemu (`prawo-polskie-v2/ROUTING-MAP.md`). Kolejne sprawdzenie bada tylko akty ogłoszone po dacie migawki (`--od-migawki`); znalezisko obsługuj W-1…W-7, potem zamknij migawkę ponownie | `/references` t.j. i aktu bazowego | `migawka_stanu.py --sprawdz` (regresja T52: FAIL, gdy nagłówki modułów i migawka się rozjechały; WARN po 31 dniach i przy otwartych pozycjach) |
+| W-9 | **Kontrola treści**: każdy termin, kwota, procent i skutek prawny (nieważność, z mocy prawa…) przy powołaniu porównany z brzmieniem artykułu w t.j. i nowelizacjach; znalezisko czyta się w ELI: błąd → poprawka modułu, fałszywy sygnał → `--potwierdz` (decyzja traci ważność ze zmianą wiersza albo artykułu). Rejestr artykułów i decyzji: `references/KONTROLA-TRESCI.json` | `text.html` / `text.pdf` t.j. | `kontrola_tresci.py --sprawdz-eli --zapisz` (T59r: otwarte = FAIL, moduł zmieniony po kontroli = WARN) |
+| W-10 | **Test różnicowy przy zmianie t.j.**: poprzedni t.j. ↔ nowy, ustęp po ustępie; czyta się tylko wiersze modułów powołujące zmienioną jednostkę. Rejestr: `references/ROZNICE-TJ.json` | oba t.j. („Inf. o tekście jednolitym” aktu bazowego) | `roznice_artykulow.py --sprawdz-eli`, po odczycie `--zapisz` (T60: t.j. bez testu = FAIL) |
 
 ## Nagłówek modułu (kontrakt maszynowy)
 
@@ -49,7 +51,16 @@ ogłoszony po dacie migawki (`NOWELIZACJA_OD_MIGAWKI`) i nowelizacja z migawki, 
 (`WESZLA_OD_MIGAWKI`). Akt pierwotny (bez t.j.): otwarte są nowelizacje nieodnotowane w module i ogłoszone po jego
 „Stan prawny na dzień” (bez tej daty — od 2023-01-01); akt pierwotny, którego t.j. jest w migawce, to „akt bazowy”.
 
+Kontrola odwrotna: codziennie `kontrola_odwrotna.py` — od aktów ogłoszonych w ostatnich 120 dniach (metadane i tekst
+„W ustawie … (Dz. U. …)”) do modułów; łapie nowelizacje, których ELI nie dopisało jeszcze do aktu bazowego (`ODWROTNA_BRAK`).
+
 ## Znane granice
+
+- W-9 i W-10 uzupełniają się: różnicowy wykrywa przeterminowanie (pomiar 2026-12-22: 393 z 393 podstawionych
+  dawnych wartości, 0 fałszywych na 572 nowych; kontrola treści tych samych 347 z 393), nie widzi błędu obecnego od początku. Żaden nie
+  ocenia opisu słownego bez liczby i skutku, wartości bez powołania w pobliżu ani rozporządzeń z samymi §.
+- W-10, przegląd początkowy 2026-12-22: przeczytano wiersze z wartościami (`odczyt: wartosci`), nie wszystkie
+  wiersze o zmienionym samym tekście.
 
 - ELI nie podaje tekstu skonsolidowanego po t.j., przepisów przejściowych jako danych ani
   wyjątków od daty wejścia dla pojedynczych jednostek — to zawsze W-4 (odczyt nowelizacji).

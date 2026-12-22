@@ -1,5 +1,6 @@
 # Moduł — Odpowiedzialność podmiotów zbiorowych za czyny zabronione
 
+**Akt:** UOPZ (ustawa o odpowiedzialności podmiotów zbiorowych za czyny zabronione pod groźbą kary) — t.j. Dz.U. 2024 poz. 1822 (zm. po t.j.: 2026/516 od 2026-04-30 — art. 7b (dodany), 16).
 **Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j., w mocy: 2026/1466 od 2026-11-21 — art. 42 § 1b, 1c, 2, art. 84 § 2).
 **Akt:** KKS — t.j. Dz.U. 2025 poz. 633 (zm. po t.j., w mocy: 2026/347 od 2026-03-18 — art. 80cb–80cc; 2026/421 od 2026-04-14 — art. 113; 2026/901 od 2026-07-21 — art. 122; 2026/846 od 2026-10-01 — art. 16b (uchylony), 80f, 133, 140; 2026/846 [OD 2026-12-26: 2026/846] — art. 137, 138, 140 § 1 zd. 1 (art. 35 pkt 2 ustawy 2026/846); przyszłe: 2026/1509 [OD 2029-07-01: 2026/1509] — art. 53 § 30c, uchylenie art. 80g; do czynów sprzed 2029-07-01 brzmienie dotychczasowe — art. 6 ustawy 2026/1509).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: zagrożenia karą i terminy porównane z t.j.).

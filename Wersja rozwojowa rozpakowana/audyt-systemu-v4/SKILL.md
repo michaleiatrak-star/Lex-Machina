@@ -4,7 +4,7 @@ description: "Audyt jakości, spójności i bezpieczeństwa systemu prawnych ski
 dependencies:
   requires:
     - shared
-version: "6.303"   # zawsze w cudzysłowie (6.10 bez niego = float 6.1)
+version: "6.304"   # zawsze w cudzysłowie (6.10 bez niego = float 6.1)
 type: governance-audit
 compatibility: "host-neutral; file read/write, fresh legal-source lookup and optional archive/UI operations mapped by the runtime adapter"
 entrypoint: SKILL.md
@@ -19,6 +19,8 @@ widgets:
 references:
   - references/AUDIT-JOURNAL.md
   - references/STAN-PRZEGLADU-TJ.json
+  - references/KONTROLA-TRESCI.json
+  - references/ROZNICE-TJ.json
   - references/F-113-PREFLIGHT-2026-08-26.md
   - references/HISTORIA-ZMIAN-PLIKOW.md
   - references/CHANGELOG.md
@@ -99,6 +101,10 @@ scripts:
   - scripts/test_check_uchylone.py
   - scripts/test_check_procedowane.py
   - scripts/test_check_nowelizacje.py
+  - scripts/kontrola_tresci.py
+  - scripts/roznice_artykulow.py
+  - scripts/kontrola_odwrotna.py
+  - scripts/test_kontrola_tresci.py
   - scripts/test_header_snapshot.py
   - scripts/test_title_scope_match.py
   - scripts/test_moved_to_shared.py
@@ -1373,4 +1379,4 @@ audyt-systemu-v4/                               ← 89 plików (stan 2026-09-09b
 
 ---
 
-*Wersja: 6.303 | Ostatnia aktualizacja: 2026-12-22 (Orzeczenia SN przez API repozytorium SN (konektor ). Stopkę aktualizuj razem z polem `version`.*
+*Wersja: 6.304 | Ostatnia aktualizacja: 2026-12-22 (Kontrola treści z ELI (W-9), test różnicowy artyku). Stopkę aktualizuj razem z polem `version`.*

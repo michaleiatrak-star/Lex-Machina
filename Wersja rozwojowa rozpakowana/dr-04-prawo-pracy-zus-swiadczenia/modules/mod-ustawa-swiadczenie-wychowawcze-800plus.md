@@ -1,5 +1,6 @@
 # Moduł — Świadczenie wychowawcze (800 plus)
 
+**Akt:** KPA (Kodeks postępowania administracyjnego) — t.j. Dz.U. 2025 poz. 1691.
 **Akt:** PPWD (ustawa o pomocy państwa w wychowywaniu dzieci) — t.j. Dz.U. 2026 poz. 508.
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory odczytane z t.j. w ELI 2026-12-19 (art. 1–9b, 13, 15, 18–28).
 **Stan prawny na dzień:** 2026-12-19 (zmiany późniejsze sprawdź w ELI).

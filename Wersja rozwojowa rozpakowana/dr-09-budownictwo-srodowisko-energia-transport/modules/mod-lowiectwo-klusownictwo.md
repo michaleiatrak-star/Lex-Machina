@@ -230,7 +230,7 @@ WYKROCZENIE (grzywna albo NAGANA):
   □ Więcej niż 2 WĘDKI na osobę
   □ Naruszenie wymiarów ochronnych ryb (zbyt mała ryba)
 
-PRZESTĘPSTWO (art. 27a ustawy — surowsze):
+PRZESTĘPSTWO (art. 27c ust. 1 ustawy, t.j. Dz.U. 2022 poz. 883 — surowsze; art. 27a to wykroczenia):
   □ Użycie SIECI rybackich (nielegalnych)
   □ Użycie PRĄDU ELEKTRYCZNEGO
   □ Użycie MATERIAŁÓW WYBUCHOWYCH lub TRUCIZN/środków odurzających
@@ -238,8 +238,9 @@ PRZESTĘPSTWO (art. 27a ustawy — surowsze):
 ```
 
 **Kara za kłusownictwo rybackie zakazanymi metodami:** do **2 LAT**
-pozbawienia wolności (⚠️ dokładny wymiar dolnej granicy i pełna treść
-art. 27a niepotwierdzona w pełni w tej sesji — zweryfikuj na ISAP).
+pozbawienia wolności, grzywna albo ograniczenie wolności (art. 27c ust. 1,
+ELI 2026-12-22; katalog czynów czytaj w pkt 1–7 — m.in. połów niezgodny
+z zezwoleniem i przegradzanie łożyska wody bez zezwolenia).
 
 **Kryterium rozróżnienia przestępstwo/wykroczenie:** zależy od SKALI,
 METODY i INTENCJI sprawcy — proste naruszenie formalne (brak karty) =
@@ -273,7 +274,7 @@ START: Czy przedmiotem czynu jest RYBA lub inny organizm WODNY?
   TAK → REŻIM 2 (rybactwo śródlądowe) → KROK R2: czy użyto metod
         NIESELEKTYWNYCH/niebezpiecznych (sieci, prąd, trucizny,
         materiały wybuchowe)?
-        TAK → przestępstwo, art. 27a, do 2 lat
+        TAK → przestępstwo, art. 27c ust. 1, do 2 lat
         NIE → prawdopodobnie wykroczenie (brak karty, nadmiar wędek,
               wymiary ochronne)
   NIE → KROK 2

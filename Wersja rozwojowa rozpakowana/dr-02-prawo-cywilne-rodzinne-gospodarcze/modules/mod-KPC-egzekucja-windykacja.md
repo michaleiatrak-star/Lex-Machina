@@ -1,5 +1,6 @@
 # mod-KPC-egzekucja-windykacja
 
+**Akt:** KC (Kodeks cywilny) — t.j. Dz.U. 2026 poz. 795 (przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 860 § 3 (dodany), art. 860 § 4 (dodany)).
 **Status:** moduł klasy kancelaryjnej — poziom DR-03
 **Źródło weryfikacji:** KPC — t.j. Dz.U. 2026 poz. 468 | KSCU — t.j. Dz.U. 2025 poz. 1228 (zm. 2026/473 — art. 35 ust. 2, 36a, 96 ust. 1 pkt 8, w brzmieniu od 2026-07-08; 2026/1003 — art. 3 ust. 2 pkt 9, 32, od 2026-10-28; 2026/346 [OD 2028-09-30: 2026/346] — art. 52 ust. 2, 53 ust. 3: opłaty od wniosków przy wzorcach S24) | Ustawa o kosztach komorniczych (KosztKom, u.k.k.) — Dz.U. 2024 poz. 377 t.j. | Ustawa o komornikach sądowych (KomSad) — Dz.U. 2026 poz. 881 (przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] — art. 19 ust. 1 pkt 1, art. 26, art. 97 ust. 2, art. 141, art. 144 ust. 1 pkt 3) t.j. | ✅ ELI 2026-08-25
 **Data weryfikacji online:** 2026-06-05

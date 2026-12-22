@@ -2,7 +2,7 @@
 63daec3d44ec3b19b2fe7eb0d2818dfd63ee3a47a6711538312c32083ce450e9  ./MAPA-AKTOW.md
 3cb09f58ce76e2470dd5efdebe725c27337628a02e62807100c66a7226f6ea14  ./MAPA-POKRYCIA.md
 b98cd207fee28b302956c1019e3235e74c558cdb35e87764a20020e630672fdb  ./PORTABILITY-MANIFEST.md
-9d78924114ef29994396722f2f293ba930e88b3e0ac76ec8ddbb9eb2dc02102d  ./SKILL.md
+d7d5b0f5400edcb4cced6fef2a943f68f5aaa447f019cd875b6fde22fffea904  ./SKILL.md
 9ee1966319ea2b350010b74b2639a562fe192ee02e70df78c503dc5b3b8dabf2  ./WZORY-URZEDOWE.md
 a26e0ecdd82d926b5fbc5fdb70950895a2b41c69d18c97724274c1394341fae4  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
@@ -29,7 +29,7 @@ e1d6390dbfd29156f13a50096265827c6ec14624d65fe811d4746fd88431ed0f  ./modules/mod-
 53195e6201c8ccbb486c1f007f70ef564a056fecbe03a85ef8da0ddc9477fd97  ./modules/mod-lowieckie-straz-lowiecka-PSL-uprawnienia.md
 3ca852a2181f8208834b3ee67877958e7280508d97a8ce6dc9ab02794913f41e  ./modules/mod-lowieckie-wykonywanie-polowania-uprawnienia.md
 4604909d93d8cc37134fe6d56180ee2ce8762ac4318ed36b8d7fa20910846a4a  ./modules/mod-lowieckie-zasady-gospodarki-lowieckiej-plany.md
-9b8317a3b6255a813864f302e3bf6eb3f8abd1df9ef76988ad4a2aeb6b4998b4  ./modules/mod-lowiectwo-klusownictwo.md
+a7407976915ddbade7c5a214ca4e7f68f4ec1185a5b51ff589edcf1bcdcae09a  ./modules/mod-lowiectwo-klusownictwo.md
 ff89272854adac26e750175e99e069ec4631f8cdadddc3d89a2857c91474964f  ./modules/mod-ochrona-zabytkow-obiekty-uzytecznosci-publicznej.md
 ef415d405275357eeaf1b57c44eef2a19c7df3939e8990bf16f9a256f7c048ab  ./modules/mod-prawo-geologiczne-gornicze.md
 cdb84f5e674a8529b895a6c7efe0ee4d3654a612070d91cee711028892076dc4  ./modules/mod-przepisy-wprowadzajace-DR09.md
@@ -60,5 +60,5 @@ a0c44e042d185f103bacbe6dcd4d95142cb51271f64a30278dd9942019422b14  ./modules/ochr
 16947ae49ed78d7a9f925f2b1808490cbe49d57f4b5e6a46d46d913d02a24a49  ./modules/ochrona-zabytkow/czesc-04-dps-linie-napowietrzne.md
 8b19e1787f287d057a328eacab2245d75dd8b44c6d51f474d3a035ce35ec1286  ./modules/ochrona-zabytkow/czesc-05-plac-zabaw-mikrokawalerki.md
 ea0f6543562d6356a8865f5f6fd338560f8171f49cd8f4fec18a63d0d64ef900  ./modules/ochrona-zabytkow/czesc-06-parking-przeksztalcenie-cross.md
-057df02a9a265152ed669672624ac100ae8524813977782f66f5e344f9538be1  ./references/CHANGELOG.md
+a980c7a664790162b4e1301d663a42ed99862c2a69ac5a09810206beef252d56  ./references/CHANGELOG.md
 abe6aa1f0c7be329d8f30b4e26b575581c1ed0421413f61d72d7af313e414223  ./references/HISTORIA-ZMIAN-PLIKOW.md

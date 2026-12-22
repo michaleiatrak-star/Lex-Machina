@@ -13,6 +13,8 @@ Zgłasza:
   WESZLA_PO_PRZEGLADZIE  nowelizacja weszła w życie od dnia (włącznie) „sprawdzone …” modułu
   BRAK_NAGLOWKA_TJ   moduł bez rozpoznawalnego „t.j. Dz.U. RRRR poz. N” w nagłówku — nie da się go monitorować
                      (pomijany: „**Akt:** brak — moduł metodyczny …”)
+  AKT_BEZ_WIERSZA    część wstępna modułu opiera się na t.j. ustawy, której nie ma w wierszu „**Akt:**” — monitoring
+                     jej nie widzi: dodaj wiersz aktu
   BEZ_ZNACZNIKA      nowelizacja z datą przyszłą odnotowana w nagłówku bez „[OD RRRR-MM-DD: RRRR/poz]”
   BRAK_ZMIANY_PRZYSZLEJ_W_TJ  zmiana ogłoszona przed t.j. (w jego tekście jako brzmienie przyszłe) z datą
                      wejścia po dniu dzisiejszym, nieodnotowana w wierszu aktu nagłówka (W-5)
@@ -47,7 +49,7 @@ from pathlib import Path
 # Bez zapisu .pyc: __pycache__ jest śledzony w repozytorium (fałszywe „zmiany” skilli).
 sys.dont_write_bytecode = True
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from check_uchylone import header_acts  # noqa: E402
+from check_uchylone import monitored_acts, undeclared_acts, undeclared_acts  # noqa: E402
 import korekty_eli  # noqa: E402
 
 KOREKTY = korekty_eli.load()
@@ -333,9 +335,7 @@ def main() -> int:
         if args.tylko_wskazania and CONVERTED.lower() not in text[:3000].lower() and "Przegląd METODYKA" not in text[:3000]:
             continue
         head = "\n".join(text.splitlines()[:30])
-        main_, abbr = header_acts(text.splitlines())
-        acts = {main_} if main_ else set()
-        acts |= set(abbr.values())
+        acts = monitored_acts(text.splitlines())
         # Także „Tekst jednolity: Dz.U. RRRR poz. N” (moduły sprzed formatu wskazań).
         for m in re.finditer(r"[Tt]ekst(?:u|em)? jednolit\w*\W{0,6}(?:Dz\.\s*U\.?\s*(?:z\s*)?)(\d{4})(?:\s*r\.)?\s*poz\.\s*(\d+)", head):
             acts.add((m.group(1), m.group(2)))
@@ -346,6 +346,19 @@ def main() -> int:
             report(f"BRAK_NAGLOWKA_TJ\t{path.relative_to(args.root) if args.root in path.parents else path}")
             continue
         checked = CHECKED_RE.search(head)
+        for no, (y, p) in undeclared_acts(text.splitlines()):
+            try:
+                act = eli_json(f"DU/{y}/{p}", args.cache)
+                base = next((r["id"] for r in act.get("references", {}).get("Tekst jednolity dla aktu", [])), None)
+                rodziny = {next((r["id"] for r in eli_json(f"DU/{a}/{b}", args.cache).get("references", {}).get("Tekst jednolity dla aktu", [])), None)
+                           for a, b in acts}
+            except Exception as exc:  # fail-closed
+                report(f"ELI_ERROR\t{path.name}:{no}\tDU/{y}/{p}\t{exc}")
+                errors += 1
+                continue
+            if base and base not in rodziny and "jednolitego tekstu ustawy" in act.get("title", ""):
+                found += 1
+                report(f"AKT_BEZ_WIERSZA\t{path.name}:{no}\t{y}/{p}\t{act['title'][-110:]}")
         rel = path.relative_to(args.root) if args.root in path.parents else path
         for lineno, line in enumerate(text.splitlines(), 1):
             for m in MARK_RE.finditer(line):

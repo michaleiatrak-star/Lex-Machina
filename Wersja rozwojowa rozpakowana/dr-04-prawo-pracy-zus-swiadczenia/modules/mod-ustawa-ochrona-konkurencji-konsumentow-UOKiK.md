@@ -1,5 +1,7 @@
 # mod-ustawa-ochrona-konkurencji-konsumentow-UOKiK
 
+**Akt:** PrKons (ustawa o prawach konsumenta) — t.j. Dz.U. 2026 poz. 1244 (zm. 2026/1353 [OD 2027-09-27: 2026/1353] — art. 2, 7ac, 8, 12, 17: definicje i obowiązki informacyjne).
+**Akt:** KC (Kodeks cywilny) — t.j. Dz.U. 2026 poz. 795 (przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 860 § 3 (dodany), art. 860 § 4 (dodany)).
 **Akt:** UOKiK — t.j. Dz.U. 2025 poz. 1714 (zm. 2026/1296 od 2026-11-06 — art. 29, 31).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (przegląd reform 2023–2026: treść i nowelizacje; wcześniej 2026-11-14; W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).

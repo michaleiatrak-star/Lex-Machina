@@ -146,7 +146,7 @@ sygnaturami], oraz BEZPOŚREDNIO dokumenty Prokuratora Generalnego W
 sprawie PRZED TK (trybunal.gov.pl, Rząd 1).
 ```
 
-⭐⭐ SOLIDARNA ODPOWIEDZIALNOŚĆ DOMOWNIKÓW — ART. 6881 KC (dodano
+⭐⭐ SOLIDARNA ODPOWIEDZIALNOŚĆ DOMOWNIKÓW — ART. 688¹ KC (dodano
 2026-08-12, na żądanie użytkownika):
 
 ```
@@ -172,7 +172,7 @@ sprawie PRZED TK (trybunal.gov.pl, Rząd 1).
   cytowaniem W konkretnej SPRAWIE
 
 Potwierdzone w 4+ zgodnych źródłach, w tym kodekscywilny.pl (Z
-dosłownym cytatem art. 6881).
+dosłownym cytatem art. 688¹).
 ```
 
 ZASIEDZENIE (art. 172 KC) — ⚠️ ROZBUDOWANE 2026-07-18, PEŁNA TREŚĆ

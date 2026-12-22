@@ -21,7 +21,7 @@ Podstawą jest ISAP. Brzmienie przepisu, Dz.U., status aktu, tekst jednolity, no
 
 ### Akty do sprawdzenia
 - KPC w zakresie sądu polubownego i mediacji;
-- ⚡ status "stałego mediatora" (KPC art. 1832 i n. + rozp. MS o liście
+- ⚡ status "stałego mediatora" (KPC art. 183² i n. + rozp. MS o liście
   stałych mediatorów + Prawo o ustroju sądów powszechnych art. 157b —
   nowelizacja Dz.U. 2025 poz. 1172, w życie 1.03.2026) — patrz nowa sekcja
   "STATUS MEDIATORA" poniżej;
@@ -119,7 +119,7 @@ KWALIFIKACJA/FUNKCJA wykonywana DODATKOWO przez osoby różnych zawodów
 (prawnicy, psycholodzy, mediatorzy "czyści" bez innego zawodu) — ✅ VER
 2026-06-15 (treść KPC, komunikaty sądów okręgowych).
 
-PODSTAWA PRAWNA (KPC art. 1832 i n., Dz.U. 2026 poz. 468 t.j.):
+PODSTAWA PRAWNA (KPC art. 183² i n., Dz.U. 2026 poz. 468 t.j.):
 - Mediatorem może być każda osoba fizyczna z pełną zdolnością do czynności
   prawnych korzystająca w pełni z praw publicznych, Z WYJĄTKIEM sędziego
   (nie w stanie spoczynku).

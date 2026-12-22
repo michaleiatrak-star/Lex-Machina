@@ -1,6 +1,7 @@
 # mod-nadzor-wojewody-RIO-legalnosc-uchwal
 
 **Status:** moduł klasy kancelaryjnej — poziom DR-03
+**Akt:** UWoj (ustawa o wojewodzie i administracji rządowej w województwie) — t.j. Dz.U. 2025 poz. 428.
 **Akt:** USG — t.j. Dz.U. 2026 poz. 662 (zm. 2026/912 od 2026-07-31 — art. 10b ust. 1; 2026/1273 [OD 2027-03-30: 2026/1273] — art. 36, 37, 37e (dodany); nie dotyczy art. 90–102).
 **Akt:** USP (ustawa o samorządzie powiatowym) — t.j. Dz.U. 2025 poz. 1684 (zm. 2026/252 od 2026-04-03 — art. 6a, 6b; 2026/912 od 2026-07-31 — art. 6b ust. 1 (związek metropolitalny pomorski)).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (przegląd reform 2023–2026: treść i nowelizacje; wcześniej 2026-11-14; W-1; poprawka: skarga na uchwałę kolegium RIO do WSA, nie do NSA — art. 98 ust. 1 USG, art. 13 PPSA).

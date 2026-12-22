@@ -11,7 +11,7 @@
 
 ---
 
-## ⭐ POKREWIEŃSTWO I POWINOWACTWO — PRZEPISY OGÓLNE (art. 617-618 KRO) — dodano 2026-08-15, naprawa F-73
+## ⭐ POKREWIEŃSTWO I POWINOWACTWO — PRZEPISY OGÓLNE (art. 61⁷-61⁸ KRO) — dodano 2026-08-15, naprawa F-73
 
 ⭐ NAJMNIEJSZY fragment KRO — Dział I Tytułu II, tylko 2 artykuły,
 definicyjne. Potwierdzone zgodnie w 4 źródłach (lexlege.pl, ustawa
@@ -20,7 +20,7 @@ gofin.pl, prawo.egospodarka.pl — wszystkie zgodne, brak zmian
 merytorycznych od wprowadzenia w 2008 r.).
 
 ```
-Art. 617 — Pokrewieństwo, linia i stopień:
+Art. 61⁷ — Pokrewieństwo, linia i stopień:
   §1: Krewnymi W LINII PROSTEJ są osoby, z których JEDNA pochodzi od
       DRUGIEJ (np. rodzic-dziecko-wnuk). Krewnymi W LINII BOCZNEJ są
       osoby, które pochodzą od WSPÓLNEGO PRZODKA, a NIE są krewnymi
@@ -30,13 +30,13 @@ Art. 617 — Pokrewieństwo, linia i stopień:
       dziadek-wnuk = 2 stopnie, rodzeństwo = 2 stopnie przez wspólnego
       rodzica).
 
-Art. 618 — Powinowactwo:
+Art. 61⁸ — Powinowactwo:
   §1: Z MAŁŻEŃSTWA wynika POWINOWACTWO między małżonkiem a KREWNYMI
       DRUGIEGO małżonka (np. teściowie, szwagier/szwagierka). Trwa
       ono MIMO USTANIA małżeństwa (rozwód, śmierć — powinowactwo NIE
       wygasa automatycznie).
   §2: LINIĘ i STOPIEŃ powinowactwa określa się WEDŁUG linii i stopnia
-      POKREWIEŃSTWA (odpowiednie zastosowanie zasad z art. 617).
+      POKREWIEŃSTWA (odpowiednie zastosowanie zasad z art. 61⁷).
 
 **Znaczenie praktyczne:** te definicje są PODSTAWĄ dla przepisów w innych
 częściach systemu prawa odwołujących się do pokrewieństwa/powinowactwa
@@ -46,7 +46,7 @@ krąg osób zobowiązanych alimentacyjnie (art. 128 i n. KRO — patrz sekcja
 OBOWIĄZEK ALIMENTACYJNY SZERSZEGO KRĘGU KREWNYCH w pliku
 `czesc-04-alimenty.md`), przesłanki
 przeszkód małżeńskich (art. 14-15 KRO — pokrewieństwo/powinowactwo jako
-przeszkoda). Trwałość powinowactwa mimo rozwodu (art. 618 §1 zd. 2) bywa
+przeszkoda). Trwałość powinowactwa mimo rozwodu (art. 61⁸ §1 zd. 2) bywa
 istotna praktycznie przy ustalaniu kręgu osób wyłączonych od orzekania
 lub zeznawania w sprawach dotyczących byłego współmałżonka.
 ```
@@ -56,7 +56,7 @@ lub zeznawania w sprawach dotyczących byłego współmałżonka.
 
 ---
 
-## ⭐ MACIERZYŃSTWO — USTALENIE I ZAPRZECZENIE (art. 619, 6110-6116 KRO) — dodano 2026-08-15, naprawa F-73
+## ⭐ MACIERZYŃSTWO — USTALENIE I ZAPRZECZENIE (art. 61⁹, 61¹⁰-61¹⁶ KRO) — dodano 2026-08-15, naprawa F-73
 
 Oddział 1 Rozdziału I Działu IA — instytucja odrębna od SUROGACJI opisanej
 wyżej (ta sekcja dotyczy ustalania/zaprzeczania FORMALNEGO stosunku
@@ -72,11 +72,11 @@ dziecka — rok od dowiedzenia się). Drugi udokumentowany przypadek po UPEA
 terminu zawitego.
 
 ```
-Art. 619 — Zasada podstawowa (mater semper certa est):
+Art. 61⁹ — Zasada podstawowa (mater semper certa est):
   MATKĄ dziecka jest KOBIETA, która je URODZIŁA. Definicja czysto
   biologiczna/faktyczna — punkt wyjścia dla całego Oddziału.
 
-Art. 6110 — Ustalenie macierzyństwa:
+Art. 61¹⁰ — Ustalenie macierzyństwa:
   §1: Jeżeli sporządzono akt urodzenia dziecka NIEZNANYCH rodziców ALBO
       macierzyństwo kobiety wpisanej jako matka ZOSTAŁO ZAPRZECZONE —
       można żądać USTALENIA macierzyństwa.
@@ -86,13 +86,13 @@ Art. 6110 — Ustalenie macierzyństwa:
   §3: MATKA wytacza powództwo PRZECIWKO DZIECKU (lub kuratorowi, jeśli
       dziecko nie żyje).
 
-Art. 6111 — Ograniczenie czasowe dla matki:
+Art. 61¹¹ — Ograniczenie czasowe dla matki:
   MATKA NIE MOŻE wytoczyć powództwa o ustalenie macierzyństwa PO
   osiągnięciu przez dziecko PEŁNOLETNOŚCI. ⭐ Asymetria: dziecko takiego
   ograniczenia nie ma. Jeżeli dziecko zmarło przed pełnoletnością — matka
   może wytoczyć powództwo do dnia, w którym dziecko osiągnęłoby pełnoletność.
 
-Art. 6112 — Zaprzeczenie macierzyństwa — przesłanka:
+Art. 61¹² — Zaprzeczenie macierzyństwa — przesłanka:
   §1: Jeżeli w akcie urodzenia wpisana jest jako matka kobieta, KTÓRA
       dziecka NIE URODZIŁA — można żądać ZAPRZECZENIA macierzyństwa.
 
@@ -116,7 +116,7 @@ Art. 61¹⁵ — Ograniczenie po śmierci dziecka:
   §2: w razie śmierci dziecka, które wytoczyło powództwo — zaprzeczenia
       mogą dochodzić jego zstępni. (Prokurator — art. 61¹⁶ niżej.)
 
-Art. 6116 — Legitymacja prokuratora:
+Art. 61¹⁶ — Legitymacja prokuratora:
   Powództwo o ustalenie LUB zaprzeczenie macierzyństwa może wytoczyć
   TAKŻE prokurator, gdy wymaga tego DOBRO DZIECKA lub OCHRONA INTERESU
   SPOŁECZNEGO. Jeżeli dziecko zmarło PRZED pełnoletnością — prokurator
@@ -137,7 +137,7 @@ wyrok ETPC z 7.10.2025 r. (A.W. p. Polsce, skarga 1307/21) dotyczący
 nieprawidłowości w postępowaniach o ustalenie pochodzenia dziecka;
 Komisja Kodyfikacyjna Prawa Rodzinnego wydała stanowisko 18.03.2026 r.
 sygnalizujące możliwą potrzebę zmian ustawowych lub wytycznych
-metodycznych dot. art. 6116 i art. 86 KRO (analogiczny przepis dla
+metodycznych dot. art. 61¹⁶ i art. 86 KRO (analogiczny przepis dla
 ojcostwa) — dotyczy głównie art. 86 (nie objętego tą naprawą), ale
 sygnalizuje że temat prokuratorskiej legitymacji w sprawach pochodzenia
 dziecka jest obecnie żywy. Nie stanowi jeszcze zmiany przepisu.

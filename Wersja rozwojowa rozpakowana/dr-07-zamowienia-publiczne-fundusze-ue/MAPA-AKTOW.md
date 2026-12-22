@@ -63,5 +63,6 @@ Mapa runtime pokazuje wyłącznie bieżący stan aktu → moduł. Historia korek
 | DU/2026/793 | DU/2026/1347 (od 2026-12-01), DU/2026/1542 (od 2027-01-01) | — | 17 |
 | DU/2026/795 | — | — | 4 |
 | DU/2026/1252 | — | — | 1 |
+| DU/2026/1366 | DU/2026/1542 (od 2027-01-01) | — | 1 |
 | DU/2026/1447 | DU/2026/1556 (od 2026-12-10), DU/2026/1590 (od 2027-01-01) | — | 1 |
 <!-- migawka:koniec -->

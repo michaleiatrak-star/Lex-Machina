@@ -10,7 +10,8 @@ przypisuje zmianę, akt zmieniany według tekstu w Dz.U., data wejścia w życie
   --eli       (ELI) KOREKTA_ZBEDNA: ELI nie wiąże już zmiany z aktem „W ELI” (usunąć wiersz);
               PODEJRZANE_POWIAZANIE: rozporządzenie „zmieniające rozporządzenie w sprawie X” powiązane
               z aktem o innym tytule (akty bazowe z pamięci podręcznej ELI, --cache);
-              DATA_ROZBIEZNA: data zmiany w /references różna od entryIntoForce aktu zmieniającego.
+              DATA_ROZBIEZNA: data zmiany w /references różna od entryIntoForce aktu zmieniającego
+              (ogłoszonego w ostatnich 120 dniach, bez „z wyjątkiem…” w przepisie o wejściu w życie).
 
 Kod wyjścia: 0 brak znalezisk, 1 znaleziska/FAIL, 2 błąd ELI.
 """
@@ -31,6 +32,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from _lex_common import modul_jurysdykcji  # noqa: E402
 
 KLUCZ = "JUR:korekty-eli"
+DATY_DNI = 120  # DATA_ROZBIEZNA: tylko akty ogłoszone ostatnio (starsze pary nie są przeglądane)
 DOMYSLNY = "prawo-polskie-v2/krajowe/shared/KOREKTY-ELI.md"
 ID = re.compile(r"^DU/\d{4}/\d+$")
 WIERSZ = re.compile(r"^\|\s*(DU/[^|]*?)\s*\|\s*([^|]*?)\s*\|\s*([^|]*?)\s*\|\s*([^|]*?)\s*\|\s*([^|]*?)\s*\|\s*([^|]*?)\s*\|\s*$")
@@ -151,11 +153,22 @@ def podejrzane(cache: Path) -> list[tuple]:
     return out
 
 
+def _wyjatki(eli: str, cache: Path) -> bool:
+    """Akt z różnymi datami wejścia w życie („z wyjątkiem…”): inna data wobec jednego z aktów jest prawidłowa."""
+    from check_nowelizacje import amendment_text  # import w locie: check_nowelizacje importuje ten moduł
+    try:
+        t = re.sub(r"\s+", " ", amendment_text(eli, cache))
+    except Exception:
+        return False  # fail-closed: bez tekstu para zostaje do odczytu
+    return any("wyjątkiem" in t[m.start():m.start() + 400] for m in re.finditer(r"wchodz[ią]\w* w życie", t))
+
+
 def daty_rozbiezne(cache: Path, korekty: list[dict]) -> list[tuple]:
     """Data zmiany w /references aktu zmienionego różna od wejścia w życie aktu zmieniającego (oba z pamięci
     podręcznej ELI): do odczytu tekstu — przepisy o różnych terminach są poprawne, błąd danych ELI też się zdarza."""
     znane = {(k["zmieniajacy"], k["w_eli"]) for k in korekty}
     out = []
+    od = (dt.date.today() - dt.timedelta(days=DATY_DNI)).isoformat()
     for rf in glob.glob(str(cache / "DU-*-references.json")):
         base = Path(rf).name[:-len("-references.json")].replace("-", "/")
         for it in json.load(open(rf, encoding="utf-8")).get("Akty zmieniające", []):
@@ -164,8 +177,11 @@ def daty_rozbiezne(cache: Path, korekty: list[dict]) -> list[tuple]:
             af = cache / (str(eli).replace("/", "-") + ".json")
             if not eli or not data or (eli, base) in znane or not af.exists():
                 continue
-            wejscie = json.load(open(af, encoding="utf-8")).get("entryIntoForce")
-            if wejscie and data != wejscie and data < "2100":
+            zm = json.load(open(af, encoding="utf-8"))
+            wejscie = zm.get("entryIntoForce")
+            if (zm.get("promulgation") or zm.get("announcementDate") or "9") < od:
+                continue
+            if wejscie and data != wejscie and data < "2100" and not _wyjatki(str(eli), cache):
                 out.append((eli, base, data, wejscie))
     return out
 

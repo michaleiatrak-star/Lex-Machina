@@ -207,7 +207,8 @@ jak wskazywała poprzednia wersja)
 ```
 □ Grzywny za wykroczenia z art. 281 §1 KP: dolna granica 1000 zł → 2000 zł,
   górna granica 30 000 zł → 60 000 zł.
-□ W niektórych przypadkach (art. 281–283 KP łącznie) górna granica grzywny → do 90 000 zł.
+□ Od 3 000 do 90 000 zł: czyn wobec pracownika — dłużnika alimentacyjnego z KRZ (art. 281 § 2, art. 282 § 3 KP);
+  art. 282 § 1 i 283 § 1 — od 2 000 do 60 000 zł.
 □ Postępowanie mandatowe PIP: inspektor może nałożyć mandat do 5000 zł,
   w razie recydywy — do 10 000 zł (weryfikuj aktualne rozporządzenie taryfikatora w ELI (RZĄD 1)).
 □ Nowy obowiązek: pracodawca musi odnotować w świadectwie pracy informację o zajęciu

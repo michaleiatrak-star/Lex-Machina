@@ -104,7 +104,7 @@ Adresat:
       pokontrolnej (BEZ własnego trybu odszkodowawczego — PIP nie
       zasądza odszkodowania)
   (b) Sąd pracy — WYŁĄCZNA droga dochodzenia ODSZKODOWANIA/
-      ZADOŚĆUCZYNIENIA (art. 943 KP dla mobbingu, art. 183d KP dla
+      ZADOŚĆUCZYNIENIA (art. 94³ KP dla mobbingu, art. 18³ᵈ KP dla
       dyskryminacji) — zob. `dr-02/modules/mod-KP-art943-mobbing-
       dyskryminacja.md` dla szczegółów progów odszkodowania
 ⚠️ NIE myl z trybem sygnalisty — mobbing/dyskryminacja jako TAKIE nie

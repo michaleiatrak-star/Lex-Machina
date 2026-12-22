@@ -2,9 +2,9 @@
 
 **Akt:** PrWeksl (Prawo wekslowe) — t.j. Dz.U. 2022 poz. 282 (po t.j. bez zmian).
 **Akt:** PrCzek (Prawo czekowe) — t.j. Dz.U. 2016 poz. 462 (po t.j. bez zmian).
-**Akt:** PrPrzeds (Prawo przedsiębiorców) — t.j. Dz.U. 2026 poz. 1484 (po t.j. bez zmian, ELI 2026-11-14).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1; art. 70 PrWeksl i art. 48, 55 PrPrzeds potwierdzone; szczegóły wekslowe — `mod-prawo-wekslowe-czekowe`).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Akt:** PrPrzeds (Prawo przedsiębiorców) — t.j. Dz.U. 2026 poz. 1484 (zm. po t.j.: 2026/1542 [OD 2027-01-01: 2026/1542] — art. 47 ust. 1c (dodany)).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (W-1; art. 70 PrWeksl i art. 48, 55 PrPrzeds potwierdzone; 2026/1542 zmienia tylko art. 47 PrPrzeds; szczegóły wekslowe — `mod-prawo-wekslowe-czekowe`).
+**Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Wersja:** 1.0 | **Dodano:** 2026-07-19
 **Rola w systemie:** odpowiedź na 3 luki wskazane w audycie pokrycia

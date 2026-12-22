@@ -1,7 +1,7 @@
 23abdda76c2c97979195fa3b95d067c0bbb8eea0c3d2cd026abcf07c4fa22ad3  ./MAPA-AKTOW.md
 5a89ff152987ca0c31562dd0d94ce17864cc9aa908f408c63515a105208f9bef  ./MAPA-POKRYCIA.md
 ff2f5c239252308e995668e5167cbeb05a4368b56c583d536c15e74390eb0cbc  ./PORTABILITY-MANIFEST.md
-3a1c13760e10c564284bf432f06b1d041b93bacf4dfd30542fd781c6199015e2  ./SKILL.md
+65626ac07c2ab45b57e4aa9af16309b32f884a841757ea30702b2468aae4e972  ./SKILL.md
 a194cfc1159183145214116c47f4e24206569b2f0e4bb2388486b69f0d230f59  ./WZORY-URZEDOWE.md
 5b9edca7fc9b4da72a01f2540817b96534448face01f09eef1ab08ae4e24b529  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
@@ -9,12 +9,12 @@ e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.
 87108c431f7cd16341e73011917dbc929a87f6e5a124aa95a63e2cb61fbc7448  ./modules/mod-KPC-e-doreczenia-portal-sadowy.md
 1bf07fcd72bee0bb7064c42892b85acc4b4356ef7df75af7e602f441b8115bc4  ./modules/mod-KPC-odtworzenie-akt-zaginionych-zniszczonych.md
 abcbbfede262ff949cc556c25c12bb2b01610c937afbe6eeaeba566d5a971651  ./modules/mod-KPC-procedury-UE-TSUE-ETPC.md
-e0f53c1ee445ede272acd77276e93197423f623b04795031d94e2f4eb783dec7  ./modules/mod-KPC-wzory-pism-procesowych.md
+39126490a26cd42bf28fcf66326c19c1e805fc3b9b2943c2a5c291e93b4557ab  ./modules/mod-KPC-wzory-pism-procesowych.md
 c2011e4c067d6b9d1f3076f8aeb65cf1a6abfa752ace1c0fcde681acccac09ed  ./modules/mod-Konstytucja-prawa-i-wolnosci-procesowe.md
 a434dee5fbd8d31a015edd6001b1c0942dbce5cb95d631b338d0bf93daf4efa0  ./modules/mod-narzedzie-kalkulatory.md
 2f9e69b5caa439adee3561d65bfa7f41869794456dee6d1333d26e02c87f6bf2  ./modules/mod-narzedzie-kontroler-kompletnosci.md
 a3144f3bfd18143e8896e98f60d6e6b18b11f0c75a3796675db6567a8e7f967d  ./modules/mod-ustawa-archiwa-dokumentacja.md
 9e775f5e68143113e54dcc33f55924ef628658855266c0c88a3d0949a518ece7  ./modules/mod-ustawa-obywatelstwo-paszporty-ewidencja.md
 bd26a94e4ab1b201059d4cfe3aa12dea6fb4d8d85b2951e52dc3b367c2a19f3c  ./modules/mod-ustawa-prawo-prasowe-media.md
-294a96ec8bffe0bb52529dbce80f6be6f79c3fbc74b388e31af0265e7836503b  ./references/CHANGELOG.md
+445e893478bb5370619c77cb8e3f4c0b0ed8a94250092d0d66452230e0f3c653  ./references/CHANGELOG.md
 2d0a5cc2977a48d357e3d41caef2a057ab0eb2c15ee07181e67bb2b3d616449c  ./references/HISTORIA-ZMIAN-PLIKOW.md
