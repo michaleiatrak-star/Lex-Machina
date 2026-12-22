@@ -3,8 +3,8 @@
   "version": "1.67",
   "description": "Analiza, redakcja, negocjacje i generowanie umów oraz dokumentów korporacyjnych, HR i RODO: ryzyka klauzul, B2B/B2C, praca, najem, IT/SaaS, IP, founders, finansowanie i PZP.",
   "author": {
-    "name": "Adrian Miłosz Kalinowski",
-    "email": "adrian@lexagento.pl"
+    "name": "Michał Wiatrak",
+    "url": "https://github.com/michaleiatrak-star"
   },
   "repository": "https://github.com/michaleiatrak-star/Lex-Machina",
   "license": "GPL-3.0-only"
