@@ -89,6 +89,13 @@ W samej aplikacji okno otwiera i wznawia pytanie aplikacja: tam pomiń pkt 1–2
    - bez konektora (czat claude.ai): podaj pełny adres strony, co na niej wpisać
      (sygnatura, data) i poproś o wklejenie tekstu orzeczenia od nagłówka do
      sentencji i potrzebnego fragmentu uzasadnienia albo o załączenie pliku.
+   Host z widgetami (`show_widget`): zamiast pkt 1 i tej prośby pokaż
+   `shared/assets/widget-weryfikacja-zrodla.html`, wypełniając tylko blok `dane`
+   (źródło, adres, sygnatura, data RRRR-MM-DD, cel, cytat): link do strony, pole
+   na tekst z kontrolą sygnatury, daty i cytatu, wysłanie do czatu. Okno otwarte
+   przez konektor → `"tryb":"okno"` (przycisk „Gotowe”). Widget nie osadza strony
+   źródła i nie przechodzi weryfikacji za użytkownika; pkt 3–5 obowiązują dalej,
+   także gdy kontrola widgetu wyszła zgodna. Bez danych osobowych w bloku `dane`.
    Adresy (⛔ nie z pamięci): SN `https://www.sn.pl/pl/wyszukiwarka-orzeczen`,
    RPO `https://bip.brpo.gov.pl/pl`, Rzecznik Finansowy `https://rf.gov.pl/`;
    inne źródło — adres, który właśnie zwrócił weryfikację.
