@@ -68,6 +68,7 @@ REJESTR = {
   "PRE-W2":      { name: "PRE-W2-VERIFICATION-GATE [CP-PRE-W2]", status: "○ OCZEKUJE" },
   "W2-DRAFT":    { name: "Projekt pisma W2 [CP-W2]",             status: "○ OCZEKUJE" },
   "W2-ATAK":     { name: "MOD-ATAK-NA-DRAFT [CP-W2-atak]",       status: "○ OCZEKUJE" },
+  "W2-KM":       { name: "MOD-KONTROLA-MERYTORYCZNA KM-1…KM-9, lint PASS (F-250)", status: "○ OCZEKUJE" },
   "W3-PODMIOT":  { name: "PODMIOT-GATE W3.0 [CP-W3-podmiot]",    status: "○ OCZEKUJE" },
   "W3-ISAP":     { name: "Weryfikacja w ELI (RZĄD 1) W3.1-3.3",            status: "○ OCZEKUJE" },
   "W3-BLOKJ":    { name: "Blok J MOD-WALIDACJA [CP-W3-blokj]",   status: "○ OCZEKUJE" },

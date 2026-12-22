@@ -5,8 +5,7 @@ Rejestr (prawo-polskie-v2/krajowe/shared/KOREKTY-ELI.md): akt zmieniający, akt,
 przypisuje zmianę, akt zmieniany według tekstu w Dz.U., data wejścia w życie z tekstu i dowód (cytat).
 `apply()` stosuje go w check_nowelizacje.changes_after — wszędzie, gdzie liczy się nowelizacje po t.j.
 
-  --sprawdz   (offline, regresja T53) FAIL: zły identyfikator, data, pusty dowód, powtórzony akt zmieniający;
-              katalog albo moduł z datą odrzuconą przez korektę daty.
+  --sprawdz   (offline, regresja T53) FAIL: zły identyfikator, data, pusty dowód, powtórzona para (akt zmieniający, „W ELI”).
               „W ELI” = „Poprawnie”: korekta samej daty zmiany (powiązanie dobre, data w /references błędna).
   --eli       (ELI) KOREKTA_ZBEDNA: ELI nie wiąże już zmiany z aktem „W ELI” (usunąć wiersz);
               PODEJRZANE_POWIAZANIE: rozporządzenie „zmieniające rozporządzenie w sprawie X” powiązane

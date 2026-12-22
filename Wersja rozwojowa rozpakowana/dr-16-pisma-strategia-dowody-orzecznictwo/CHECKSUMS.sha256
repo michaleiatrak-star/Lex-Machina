@@ -1,7 +1,7 @@
 4cc0c9f04b0b9769c9d2ecc917e9f167ca7233ec495c0b171fb69f0c3b27daad  ./MAPA-AKTOW.md
 5a89ff152987ca0c31562dd0d94ce17864cc9aa908f408c63515a105208f9bef  ./MAPA-POKRYCIA.md
 ff2f5c239252308e995668e5167cbeb05a4368b56c583d536c15e74390eb0cbc  ./PORTABILITY-MANIFEST.md
-1c224dfa991d15d2b4b7498b5c5f26c36e9e886a4fb5a48cd6b94c6093ec8cc3  ./SKILL.md
+9ed533e5f8d03dc47cf83bda2b805fcebe12c0d71e314fe0ac08d8d51942c60f  ./SKILL.md
 a194cfc1159183145214116c47f4e24206569b2f0e4bb2388486b69f0d230f59  ./WZORY-URZEDOWE.md
 5b9edca7fc9b4da72a01f2540817b96534448face01f09eef1ab08ae4e24b529  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
@@ -14,7 +14,7 @@ e0f53c1ee445ede272acd77276e93197423f623b04795031d94e2f4eb783dec7  ./modules/mod-
 a434dee5fbd8d31a015edd6001b1c0942dbce5cb95d631b338d0bf93daf4efa0  ./modules/mod-narzedzie-kalkulatory.md
 2f9e69b5caa439adee3561d65bfa7f41869794456dee6d1333d26e02c87f6bf2  ./modules/mod-narzedzie-kontroler-kompletnosci.md
 85ed14a9601d69a3e3fe5b01455407e22b0610d233df26fecd3be16be332d480  ./modules/mod-ustawa-archiwa-dokumentacja.md
-51c439b8edebd5ec6d8283512ca14c9f5ccf7c822fe674b37bac0c6f0160475e  ./modules/mod-ustawa-obywatelstwo-paszporty-ewidencja.md
+9e775f5e68143113e54dcc33f55924ef628658855266c0c88a3d0949a518ece7  ./modules/mod-ustawa-obywatelstwo-paszporty-ewidencja.md
 3d5ad7625453e51c24aa23ecba834d76cbfbc683363d3b7b6ee14d2b3c108f5b  ./modules/mod-ustawa-prawo-prasowe-media.md
-7a98fd819298d6a24a74e26c1c1ea63744dc01832ccf03ab01bdd10336dec864  ./references/CHANGELOG.md
+48b55799eb5a31876797a2e8ef8a8dc9970d672a797165a94a5712e80daba110  ./references/CHANGELOG.md
 2d0a5cc2977a48d357e3d41caef2a057ab0eb2c15ee07181e67bb2b3d616449c  ./references/HISTORIA-ZMIAN-PLIKOW.md

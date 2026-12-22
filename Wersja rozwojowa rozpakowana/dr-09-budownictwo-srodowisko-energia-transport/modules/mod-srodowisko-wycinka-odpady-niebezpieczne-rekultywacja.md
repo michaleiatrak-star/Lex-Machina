@@ -11,7 +11,7 @@
 **Akt:** UZSS (ustawa o zapobieganiu szkodom w środowisku i ich naprawie) — t.j. Dz.U. 2020 poz. 2187.
 **Akt:** UOZ (ustawa o ochronie zabytków i opiece nad zabytkami) — t.j. Dz.U. 2024 poz. 1292 (zm. po t.j.: 2025/1168 od 2026-02-26 — art. 45, 47, 93a (dodany); 2026/483 od 2026-04-16 — art. 1, 59, 61a (dodany, rozdz. 5a), 108a, 108b–108d (dodane), 109; 2025/1673 od 2026-06-03 — art. 36, 36aa (dodany), 37, 43, 44, 45, 47, 107d, 107da (dodany); 2025/1673 [OD 2027-01-01: 2025/1673] — art. 37, 45 (przez zmianę art. 1 ustawy 2023/1904); 2024/1907 [OD 2027-01-01: 2024/1907] — art. 88; 2026/875 [OD 2027-01-01: 2026/875] — art. 10; 2023/1904 [OD 2027-01-01: 2023/1904] — art. 33a (dodany), art. 34, art. 35, art. 36, art. 36b–36d (dodane), art. 37 ust. 1 pkt 1–3, art. 43 ust. 1 pkt 3, art. 45 ust. 1 pkt 5 i ust. 1a, art. 48, art. 109c (uchylony), art. 109d–109e (dodane), art. 116a–116b (dodane); data: art. 3 ustawy 2023/1904 w brzm. 2025/537).
 **Akt:** KK (Kodeks karny) — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j.: 2026/1466 od 2026-11-21 — art. 42, 84).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Zmiany po t.j. sprawdzone do 2026-12-22. Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: terminy, progi i kwoty porównane z t.j.).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Wersja:** 1.1 | **Dodano:** 2026-07-18 | **Zaktualizowano:** 2026-07-18 (dokończono Część C i D)

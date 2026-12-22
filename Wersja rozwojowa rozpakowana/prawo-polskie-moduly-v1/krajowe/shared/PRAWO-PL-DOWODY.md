@@ -87,7 +87,7 @@ regulują przepisy niżej, a przesłanki zwalniające są dwie: powołanie nie b
 
 *Moduł `JUR:shared-atak-dowod-podstawy` — wydzielone 2026-12-16 z `shared/MOD-ATAK-NA-DOWOD.md` (metoda zostaje w narzędziu).
 Stan ELI 2026-12-16: KPC t.j. Dz.U. 2026 poz. 468 (zm. po t.j. jak wyżej — nie obejmują art. 233, 248, 261, 272, 278, 286);
-KPK t.j. Dz.U. 2026 poz. 490 (zm. po t.j.: 2026/421, 638, 760, 882, 901, 1600 [OD 2026-12-18], 1657 [OD 2027-03-01],
+KPK t.j. Dz.U. 2026 poz. 490 (zm. po t.j.: 2026/421, 638, 760, 882, 901, 1600, 1657 [OD 2027-03-01],
 187 [OD 2028-05-19] — nie obejmują art. 5, 168a, 170, 174, 178); KK t.j. Dz.U. 2026 poz. 1342 (zm. po t.j.: 2026/1466 —
 nie obejmuje art. 267); KP t.j. Dz.U. 2026 poz. 1245 (brak nowelizacji po t.j.); KPA t.j. Dz.U. 2025 poz. 1691 (brak
 nowelizacji po t.j.); Prawo o adwokaturze t.j. Dz.U. 2024 poz. 1564 (zm. po t.j.: 2025/1172, 2026/370, 846 [art. 6 ust. 4 —

@@ -99,5 +99,7 @@ web_search: "kredyt frankowy zabezpieczenie zawieszenie rat postanowienie sąd 2
   zachowaj podział: TEN = materialne prawo, TAMTEN = procedura
 - Ogólne reżimy odpowiedzialności kontraktowej/deliktowej (art. 415, 471 KC):
   → mod-KC-cywilne-zobowiazania-odpowiedzialnosc.md (sekcja 3, PROCEDURA)
+- PIT od kwoty umorzonej w ugodzie z bankiem (zaniechanie poboru do 31.12.2028): →
+  dr-06-podatki-finanse-publiczne-aml/modules/mod-PIT-podatek-dochodowy-fizyczne.md (sekcja 5)
 - Definicje szkody/odszkodowania: → prawo-polskie-v2/krajowe/shared/definicje/DEF-ODPOWIEDZIALNOSC-SZKODA.md
 - Roszczenia konsumenckie ogólne: → mod-KC-konsumenckie.md

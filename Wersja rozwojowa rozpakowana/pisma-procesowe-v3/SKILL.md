@@ -1,6 +1,6 @@
 ---
 name: pisma-procesowe-v3
-version: "5.68"
+version: "5.69"
 type: executive-pisma
 status: production
 description: "Zaawansowane pisma procesowe: pozwy, odpowiedzi, apelacje, zażalenia i inne pisma wymagające strategii, faktów, dowodów, weryfikacji prawa i finalnej walidacji dokumentu."
@@ -851,6 +851,13 @@ view shared/STRATEGIA-PROCESOWA.md                (⛔ OBOWIĄZKOWE — zawsze p
 
 ⛔ ZAKAZ-9 (nowy): NIE przechodzij do W3 bez wyświetlonego RAPORTU D z W2.4.
    Naruszenie = błąd krytyczny pipeline — powróć do W2.4 i wykonaj go retroaktywnie.
+
+### W2.5 — KONTROLA MERYTORYCZNA (⛔ OBOWIĄZKOWE przy wnioskach procesowych i odpowiedzi na pismo przeciwnika, F-250)
+
+> `view shared/MOD-KONTROLA-MERYTORYCZNA.md` → KM-1…KM-7 na gotowym projekcie, KM-6 `shared/tools/lint_pisma.py` (exit 0).
+> Każda proponowana poprawka – własna, z KM albo od recenzenta – przed pokazaniem użytkownikowi: KM-9
+> `shared/tools/kontrola_poprawki.py poprawka` (0 BŁĘDÓW). Zestaw zmian wchodzi do pisma dopiero po KM-8
+> (ślepy test ról MOD-PEER-REVIEW, `kontrola_poprawki.py slepota` PASS). Brak bloku KONTROLA-MERYTORYCZNA przed W3 = W2-KM ✗.
 
 ---
 

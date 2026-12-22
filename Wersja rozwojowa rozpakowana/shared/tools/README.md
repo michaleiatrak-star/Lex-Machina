@@ -9,6 +9,23 @@ to ta sama logika klasyfikacji, jaką shared/DEDUPLICATION-POLICY.md
 stosuje do modułów merytorycznych: rzeczy używane przez ≥2 skille
 produkcyjne (tu: pisma-procesowe-v3 i pisma-proste-v2) należą do shared/.
 
+## lint_pisma.py — forma pisma (F-250, MOD-KONTROLA-MERYTORYCZNA KM-6)
+
+```
+python3 lint_pisma.py pismo.docx     # exit 1 = BŁĄD
+```
+
+Nawiasy kwadratowe w cytatach, ręczna numeracja bez tabulatora, podwójna interpunkcja, brak spacji (sygnatury pominięte); łączniki i cudzysłowy jako UWAGA. Testy: `test_lint_pisma.py` (6).
+
+## kontrola_poprawki.py — poprawka przed pokazaniem użytkownikowi (F-250, KM-9, KM-8)
+
+```
+python3 kontrola_poprawki.py poprawka pismo.docx --kotwica "…" --nowy "…" [--tryb wstaw] [--wczesniej pismo19.txt]
+python3 kontrola_poprawki.py slepota X.docx Y.docx     # przed ślepym testem: data pisma, docProps
+```
+
+Drukuje pełny akapit kotwicy z sąsiadami i akapity powiązane tematycznie. BŁĄD: przepis, orzeczenie lub cytat z poprawki już w akapicie/sąsiedzie; pozwani spoza zdania kotwicy i akapitów powiązanych albo „pozwani” bez numerów. UWAGA: zbieżna treść, powtórzenie w innym miejscu pisma lub we wcześniejszym piśmie. Testy: `test_kontrola_poprawki.py` (8).
+
 ## walidator_odczytu.py — kompletność lektury akt (F-249, MOD-AUDYT-AKT AA-0)
 
 ```bash
