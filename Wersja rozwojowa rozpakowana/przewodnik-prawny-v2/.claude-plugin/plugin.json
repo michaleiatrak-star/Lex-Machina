@@ -3,8 +3,8 @@
   "version": "2.15",
   "description": "Przewodnik prawny i fallback routera: pomaga zidentyfikować problem, właściwą ścieżkę postępowania, potrzebne dokumenty i kolejny specjalistyczny skill.",
   "author": {
-    "name": "Adrian Miłosz Kalinowski",
-    "email": "adrian@lexagento.pl"
+    "name": "Michał Wiatrak",
+    "url": "https://github.com/michaleiatrak-star"
   },
   "repository": "https://github.com/michaleiatrak-star/Lex-Machina",
   "license": "GPL-3.0-only"

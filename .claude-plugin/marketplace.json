@@ -2,8 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "lex-machina-legal-skills",
   "owner": {
-    "name": "Adrian Miłosz Kalinowski",
-    "email": "adrian@lexagento.pl"
+    "name": "Michał Wiatrak"
   },
   "description": "Wersja rozwojowa repozytorium Lex Machina — system skilli prawa polskiego (router, DR-01..DR-16, audyt, pisma, analiza dowodów i orzecznictwa).",
   "metadata": {

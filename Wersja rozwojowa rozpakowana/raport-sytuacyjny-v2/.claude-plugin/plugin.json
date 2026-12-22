@@ -3,8 +3,8 @@
   "version": "2.14",
   "description": "Raport sytuacyjny sprawy: syntetyzuje fakty, ryzyka, dowody, terminy, warianty i priorytety; może generować interaktywny widok sytuacji i eksport danych.",
   "author": {
-    "name": "Adrian Miłosz Kalinowski",
-    "email": "adrian@lexagento.pl"
+    "name": "Michał Wiatrak",
+    "url": "https://github.com/michaleiatrak-star"
   },
   "repository": "https://github.com/michaleiatrak-star/Lex-Machina",
   "license": "GPL-3.0-only"
