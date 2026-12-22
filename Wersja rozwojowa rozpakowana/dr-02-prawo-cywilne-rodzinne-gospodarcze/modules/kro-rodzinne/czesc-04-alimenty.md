@@ -216,27 +216,32 @@ ART. 60 KRO — PO ROZWODZIE (między BYŁYMI małżonkami) — DWA WARIANTY:
     ⚠️ małżonek WYŁĄCZNIE winny NIE MA analogicznego roszczenia wobec
     niewinnego (brak "wzajemności" przy winie wyłącznej)
 
-⭐ "PUŁAPKA 5 LAT" — OGRANICZENIE CZASOWE, DOTYCZY TYLKO JEDNEJ
-  SYTUACJI: obowiązek z art. 60 §1 (a więc GDY sąd ZANIECHAŁ
-  orzekania o winie LUB uznał winę OBU stron) WYGASA z upływem 5 LAT
-  OD ORZECZENIA ROZWODU, chyba że sąd, ze względu na WYJĄTKOWE
-  okoliczności, PRZEDŁUŻY ten termin na żądanie uprawnionego
-  → ⚠️ TEN limit 5-LETNI NIE DOTYCZY małżonka WYŁĄCZNIE WINNEGO wobec
-    niewinnego (art. 60 §2) — TAM obowiązek trwa BEZTERMINOWO (dopóki
-    inne przesłanki nie ustaną)
+⭐ "PUŁAPKA 5 LAT" (art. 60 §3 zd. 2) — DECYDUJE WINA ZOBOWIĄZANEGO:
+  limit działa TYLKO, gdy ZOBOWIĄZANY NIE ZOSTAŁ UZNANY ZA WINNEGO
+  rozkładu pożycia → obowiązek WYGASA z upływem 5 LAT OD ORZECZENIA
+  ROZWODU, chyba że sąd, ze względu na WYJĄTKOWE okoliczności,
+  PRZEDŁUŻY ten termin na żądanie uprawnionego
+  → DZIAŁA: sąd ZANIECHAŁ orzekania o winie (art. 57 §2: skutki takie,
+    jak gdyby żaden z małżonków nie ponosił winy)
+  → ⚠️ NIE DZIAŁA: wina OBU stron (zobowiązany jest winny) oraz
+    wyłączna wina zobowiązanego (przy §1 i §2) — obowiązek trwa bez
+    limitu 5 lat, dopóki inne przesłanki nie ustaną
 
 WYGAŚNIĘCIE OBOWIĄZKU: zawarcie przez UPRAWNIONEGO małżonka NOWEGO
   MAŁŻEŃSTWA — obowiązek alimentacyjny "PRZECHODZI" wówczas na
   nowego małżonka (logika: nowy małżonek przejmuje odpowiedzialność
   za utrzymanie)
 
-SEPARACJA: analogiczne zasady jak przy rozwodzie — art. 61⁴ §1 KRO
-  odsyła WPROST do art. 60 (mimo że małżeństwo FORMALNIE nadal trwa)
+SEPARACJA: art. 61⁴ §4 KRO — odpowiednio art. 60 Z WYJĄTKIEM §3, więc
+  limit 5 lat i wygaśnięcie z §3 NIE działają (małżeństwo FORMALNIE
+  nadal trwa)
 
 Potwierdzone w 7+ zgodnych źródłach (prawo-porady.pl [z dosłownym
 cytatem uchwały SN], rozwod-i-podzial-majatku.pl [styczeń 2026],
 kancelaria-praga.pl, adwokatbajtek.pl, greda-kancelaria.pl [sierpień
 2025], tomczykowscy.pl [listopad 2025]).
+Limit 5 lat i separacja: odczyt art. 57 §2, 60 §3, 61⁴ §4 z t.j.
+Dz.U. 2026 poz. 236 (ELI, 2026-12-22).
 ```
 
 ---
