@@ -1,5 +1,6 @@
 # CHANGELOG — orzeczenia-sadowe-v2
 
+- 2.43 (2026-12-22): Orzeczenia SN przez API repozytorium SN (konektor sn 1.8.0): bez weryfikacji czlowieka, wiersze tekstu w kolejnosci strony
 - 2.42 (2026-12-22): Sądy dyscyplinarne izb adwokackich: przegląd 24 izb z listy NRA, drugie orzeczenie Poznania (SD 30/21) z biblioteki plików
 - 2.41 (2026-12-22): Weryfikacja źródła przez użytkownika także w czacie: okno gov.pl/sn.pl w konektorze sn (zrodlo_okno_otworz, zrodlo_okno_odczytaj), bez konektora wklejony tekst z kontrolą sygnatury, daty i cytatu, potem wznowienie kroku
 - 2.40 (2026-12-16): W-5: zmiany przyszłe ujęte w t.j. w nagłówkach modułów (288 wpisów, odczyt W-4 37 par); znaczniki [OD] dla 2023/1904, 2026/507, 2026/176; rejestr zmian w czasie (W-4 11 nowelizacji); podstawy prawne pism prostych w warstwie PL (PODSTAWY-PISM-PROSTYCH.md, klucze pisma-proste-*-podstawy); uzupełnienia DR-02/03/04/08/09; KATALOG-TJ z segmentem przyszłych zmian (ELI 2026-12-16)

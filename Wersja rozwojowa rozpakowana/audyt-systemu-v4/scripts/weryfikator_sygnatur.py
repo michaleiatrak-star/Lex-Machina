@@ -48,6 +48,7 @@ class BlokadaSnWaf(Exception):
 TIMEOUT = 60
 
 SAOS = "https://www.saos.org.pl/api/search/judgments"
+SN_API = "https://repozytorium2.sn.pl/api/v1/orzeczenia"  # bez weryfikacji człowieka (2026-12-22)
 SN = "https://sn.pl/index.php"          # 301 -> /pl/ ; requests podąża i sam
                                         # trzyma ciasteczka Imperva. UWAGA: curl
                                         # BEZ -L dostanie puste 301, nie awarię API.
@@ -183,7 +184,16 @@ def saos_case_number(syg: str):
 
 
 def sn_search(syg: str):
-    """UA neutralny; 403 albo HTML zamiast JSON -> BlokadaSnWaf (bez obchodzenia WAF)."""
+    """Najpierw API repozytorium SN, zapasowo snproxy sn.pl.
+    UA neutralny; 403 albo HTML zamiast JSON -> BlokadaSnWaf (bez obchodzenia WAF)."""
+    try:
+        r = requests.get(SN_API, params={"sygnatura": normalizuj(syg), "rozmiar_strony": 25},
+                         headers=UA_NEUTRALNY, timeout=TIMEOUT)
+        dane = r.json() if r.ok else None
+        if isinstance(dane, dict) and isinstance(dane.get("strona_wyniki"), list):
+            return dane["strona_wyniki"]
+    except (requests.RequestException, ValueError):
+        pass
     r = requests.get(SN, params={"option": "com_ajax", "plugin": "snproxy",
                                  "format": "json", "task": "searchOrzeczenia",
                                  "sygnatura": normalizuj(syg), "strona": 1,
@@ -364,6 +374,7 @@ def cmd_kanaly():
     print(f"# Kanały orzecznicze — pomiar {datetime.date.today().isoformat()}")
     probki = [
         ("SAOS", SAOS + "?caseNumber=III+CZP+25/11&pageSize=10", UA_NEUTRALNY),
+        ("repozytorium SN", SN_API + "?sygnatura=III%20CZP%2025%2F11", UA_NEUTRALNY),
         ("sn.pl", SN + "?option=com_ajax&plugin=snproxy&format=json"
                                       "&task=searchOrzeczenia&sygnatura=III+CZP+25/11"
                                       "&strona=1&rozmiar_strony=25", UA_NEUTRALNY),

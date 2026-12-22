@@ -74,6 +74,7 @@ Granice, które zostają:
 
 ### 0A. WERYFIKACJA PRZEZ UŻYTKOWNIKA — jak okno w aplikacji Lex Machina
 
+SN: najpierw API repozytorium (§3, sekcja SN), bez weryfikacji człowieka.
 Stosuj, gdy źródło urzędowe pokazuje weryfikację człowieka (np. `sn.pl`, RPO,
 Rzecznik Finansowy, rejestry UOKiK), a jego treść jest potrzebna do odpowiedzi
 lub pisma. Krok czeka tylko na to źródło; resztę pracy wykonaj od razu.
@@ -137,6 +138,11 @@ ponowienie: 2 przy 5xx
 centrum danych jest dla WAF-ów kilku polskich serwisów **silniejszym** sygnałem
 bota niż uczciwe `curl/8.5.0`. Nie „naprawiaj" HTTP 502 łańcuchem
 przeglądarkowym — to go powoduje.
+
+### ⭐ SN — najpierw repozytorium `repozytorium2.sn.pl` (JSON bez weryfikacji człowieka; opis §3, sekcja SN)
+
+Konektor `sn` 1.8.0 pyta je sam. Poniższe dotyczy tylko sytuacji, gdy repozytorium nie odpowiada
+albo host nie jest dozwolony w tym środowisku.
 
 ### ⛔ `sn.pl` — ochrona WAF; przeglądarka tylko po zatwierdzeniu użytkownika (zmienione 2026-10-10)
 
@@ -417,7 +423,28 @@ słowa są wyszukiwane osobno („IV CKN 1525/00” → 42 tys. trafień zamiast
    `item.caseNumber`, zwracał sygnaturę `null` dla każdego trafienia (`saos-example` ≤1.0.0).
    Zmierzone także: `pageSize=1` → 200 (ostrzeżenie „≥10, inaczej 400” wyżej jest nieaktualne).
 
-### ⭐ SN — `sn.pl`, proxy AJAX `snproxy` (JSON, nieudokumentowane, zmierzone 2026-09-13)
+### ⭐ SN — repozytorium orzeczeń SN, API JSON (zmierzone 2026-12-22): PIERWSZY KANAŁ
+
+```
+GET https://repozytorium2.sn.pl/api/v1/orzeczenia?sygnatura=III%20CZP%2063%2F12
+     → {liczba_wynikow, liczba_stron, strona_wyniki:[{sygnatura_sprawy, data_wydania, forma_orzeczenia, id}]}
+     filtry: tresc, sygnatura, forma_orzeczenia, data_wydania_od, data_wydania_do, izba, sklad_sedziowski,
+     sedzia_w_skladzie, przewodniczacy, sprawozdawca, wspolsprawozdawca, autor_uzasadnienia, strona, rozmiar_strony
+GET …/orzeczenia/{id}              → izba, skład, sprawozdawca, autor uzasadnienia
+GET …/orzeczenia/{id}/plik/html    → pełny tekst (HTML)
+GET …/orzeczenia/{id}/plik/pdf     → pełny tekst (PDF)
+```
+
+210 549 orzeczeń, także z bieżącego miesiąca; UA neutralny, bez sesji. Powołuj kartę
+`https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie={id}` (te same id).
+- ⚠️ Nieznany filtr (także `q`) jest IGNOROWANY: odpowiada cała baza. Używaj tylko nazw z listy.
+- ⚠️ Sygnatura dopasowana nieściśle (`I NSNc 10/24` → `II NSNc 10/24`): porównaj `sygnatura_sprawy`.
+- ⚠️ `plik/html` zapisuje wiersze w innej kolejności niż na stronie: ułóż je po `top`, potem `left`
+  (konektor robi to sam), a bez tego cytuj z PDF.
+- API nie ma publicznego opisu: pojedyncze zapytania na potrzeby sprawy, 429/5xx → jedno ponowienie, potem niżej.
+- `web_fetch` albo sandbox bez zgody na ten host → konektor `sn`, a bez niego weryfikacja użytkownika (§0A).
+
+### SN zapasowo — `sn.pl`, proxy AJAX `snproxy` (JSON, nieudokumentowane, zmierzone 2026-09-13)
 
 ⛔ Chronione WAF-em: przy 403/captcha **nie podmieniaj UA** — sesja zweryfikowana
 przez użytkownika (okno `sn.pl` w aplikacji Lex Machina), SAOS dla SN sprzed 2017

@@ -36,7 +36,7 @@ Serwery: `isap`, `saos`, `sn`, `kio` (orzeczenia KIO i sądów zamówień — wy
 HTTP (sesja, cookies, przekierowania) NIEZMIERZONA na żywo — z sandboxa Claude brama wyjściowa
 zwraca 503 (F-213). Pierwsze uruchomienie `test_na_zywo.mjs` u siebie rozstrzyga.
 
-⚠️ `sn` (konektor 1.7.0): `sn-example/sn-mcp-server.js` + `sn-example/sn-captcha-auto.mjs` +
+⚠️ `sn` (konektor 1.8.0) pyta najpierw API repozytorium SN (`repozytorium2.sn.pl`, bez captcha), a sn.pl tylko zapasowo: `sn-example/sn-mcp-server.js` + `sn-example/sn-captcha-auto.mjs` +
 `sn-example/przegladarka-systemowa.mjs`. Narzędzia: `sn_sprawdz_sygnature`, `sn_szukaj`, `sn_pobierz` oraz obsługa
 blokady sn.pl (Incapsula): `sn_sesja_status` (bez wartości ciasteczek; stan okna weryfikacji), `sn_sesja_ustaw`
 (wklejony nagłówek Cookie), `sn_captcha_auto` — **bez płatnych usług**: widoczne okno przeglądarki użytkownika
@@ -68,7 +68,7 @@ Automatyczne okno weryfikacji i plik `LEX_BROWSER_SESSIONS_FILE` daje tylko apli
 
 | Źródło | Objaw | U nas | Inne konektory (GitHub) |
 |---|---|---|---|
-| sn.pl (Imperva/Incapsula) | 403 + strona weryfikacji, ciasteczka `incap_ses` już na stronie blokady | okno przeglądarki użytkownika (`sn_captcha_auto`), sesja z UA; sukces = JSON z snproxy, nie ciasteczka; w aplikacji raz pobrany tekst SN jest weryfikowany z kopii bez sn.pl | brak obsługi blokady (matematicsolutions: `forbidden`, przegląd człowieka) |
+| sn.pl (Imperva/Incapsula) | 403 + strona weryfikacji, ciasteczka `incap_ses` już na stronie blokady | najpierw API `repozytorium2.sn.pl` (bez blokady); zapasowo okno przeglądarki użytkownika (`sn_captcha_auto`), sesja z UA; sukces = JSON z snproxy, nie ciasteczka; w aplikacji raz pobrany tekst SN jest weryfikowany z kopii bez sn.pl | brak obsługi blokady (matematicsolutions: `forbidden`, przegląd człowieka) |
 | orzeczenia.nsa.gov.pl (CBOSA) | blokada IP / 503, zrywanie połączeń seriami, obca strona 200 bez licznika | odstęp 1,5 s, limit dzienny, ponowienie zerwanych, `cbosa_diagnoza`; strona bez licznika = ERROR, doc_id 404/410 = OUT_OF_SCOPE | mcp-nsa: te same kody; wydanie wstrzymane przy blokadzie IP |
 | orzeczenia.ms.gov.pl (SP) | 503, strona z kodem z obrazka zamiast pustej listy | strona z kodem ≠ pusty rok; sesja z okna aplikacji (`LEX_BROWSER_SESSIONS_FILE`) | Orzeczenia-MS: tylko przez SAOS (portal pomijany) |
 | api.sejm.gov.pl (ELI, F5) | „The requested URL was rejected” z HTTP 200 zamiast JSON/PDF | to samo zapytanie do `eli.gov.pl/api/acts` (ten sam JSON i pliki), w wyniku pole `zrodlo_zastepcze`; oba odmawiają = jawny błąd, nigdy treść aktu (#180); `isap_diagnoza` mówi, który host odmawia i czy to F5 (blokada IP/odcisku klienta), awaria źródła czy sieć użytkownika | numikel 2.1.0: zła nagłówka `Accept` wywoływała zaporę (u nas nie występuje) |

@@ -215,6 +215,26 @@
   assert.strictEqual(normalizujSygnature("iii  czp  25 / 11").toUpperCase(), "III CZP 25/11");
   console.log("OK: rekordy — opakowania com_ajax; normalizacja sygnatury");
 
+  // 4. Repozytorium SN: adres, nieznany filtr, odpowiedź w kształcie snproxy, zapasowe snproxy; kolejność wierszy strony.
+  const { adresRepozytorium, odpowiedzRepozytorium, parametrySzukania, surowyTekst, wierszeWKolejnosci, tekst } = await import("./sn-example/sn-mcp-server.js");
+  const u = new URL(adresRepozytorium("searchOrzeczenia", parametrySzukania({ tresc: "zalanie lokalu", izba: "Izba Cywilna" })));
+  assert.strictEqual(u.hostname, "repozytorium2.sn.pl");
+  assert.strictEqual(u.searchParams.get("tresc"), "zalanie lokalu");
+  assert.ok(!u.searchParams.has("q"), "repozytorium ignoruje q: oddałoby całą bazę");
+  assert.strictEqual(adresRepozytorium("searchOrzeczenia", { nieznany: "1" }), null);
+  const lista = odpowiedzRepozytorium("searchOrzeczenia", "application/json", JSON.stringify({ liczba_wynikow: 1, strona_wyniki: [rec] }));
+  assert.deepStrictEqual(rekordy(lista), [rec]);
+  assert.strictEqual(bladSn(lista), null);
+  assert.deepStrictEqual(rekordy(odpowiedzRepozytorium("searchOrzeczenia", "application/json", '{"liczba_wynikow":0,"strona_wyniki":[]}')), []);
+  assert.strictEqual(odpowiedzRepozytorium("searchOrzeczenia", "text/html", "<html>przerwa</html>"), null);
+  const div = (l, t, x) => `<div class="txt" style="position:absolute; left:${l}px; top:${t}px;"><span>${x}</span></div>`;
+  const str = `<html><body><div class='pg' style="x">${div(205, 660, "Przepis art.")}${div(174, 676, "odpowiedzialności")}${div(298, 660, "433 k.c. nie ma zastosowania do")}${div(290, 676, "za szko</span><span>dę")}</div>` +
+    `<div class='pg' style="x">${div(100, 50, "art. 505")}${div(150, 46, "1")}</div></body></html>`;
+  assert.strictEqual(tekst(str).replace(/\n/g, " "), "Przepis art. 433 k.c. nie ma zastosowania do odpowiedzialności za szkodę art. 505 1");
+  assert.strictEqual(wierszeWKolejnosci("<p>bez położeń</p>"), "<p>bez położeń</p>");
+  assert.ok(surowyTekst(odpowiedzRepozytorium("OrzeczeniePlikHtml", "text/html; x-version=1", str)));
+  console.log("OK: repozytorium SN — adres, filtry, kształt odpowiedzi, kolejność wierszy strony");
+
   console.log("\nWSZYSTKIE TESTY SN (offline) PRZESZŁY");
 }
 

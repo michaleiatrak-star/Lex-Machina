@@ -286,7 +286,7 @@ await przypadek("CBOSA: III OSK 1959/22 — sygnatura obecna w dokumencie źród
   }
 });
 
-// ── 10a. SN (sn.pl snproxy): karta orzeczenia z narzędzia daje tekst z tą samą sygnaturą; sygnatura SN nie idzie do CBOSA.
+// ── 10a. SN (repozytorium SN, zapasowo snproxy): karta orzeczenia z narzędzia daje tekst z tą samą sygnaturą; sygnatura SN nie idzie do CBOSA.
 await przypadek("SN: III CZP 25/11 — karta z narzędzia prowadzi do tekstu z tą sygnaturą", async (ok) => {
   const w = await narzedzie("sn", "sn_sprawdz_sygnature", { sygnatura: "III CZP 25/11" });
   // 6.202: blokada sn.pl (Incapsula) to stan środowiska — jawny FAIL z przyczyną; wynik zastępczy SAOS nie jest kartą SN.
@@ -299,6 +299,8 @@ await przypadek("SN: III CZP 25/11 — karta z narzędzia prowadzi do tekstu z t
       ok(/\?orzeczenie=/.test(w.result.url_karty), "brak karty orzeczenia");
       const p = await narzedzie("sn", "sn_pobierz", { karta: w.result.url_karty });
       ok(p.status === "FOUND" && norm(p.result.tresc).includes("iii czp 25/11"), "tekst z karty nie zawiera sygnatury");
+      const u = await narzedzie("sn", "sn_pobierz", { karta: "47TGtJ8BIwBcG5O9KFt2" });
+      ok(norm(u.result?.tresc).includes("przepis art. 433 k.c. nie ma zastosowania do odpowiedzialności za szkodę polegającą na zalaniu lokalu położonego niżej z lokalu"), "sentencja III CZP 63/12: wiersze w złej kolejności");
     }
   }
   const inny = await narzedzie("sn", "sn_sprawdz_sygnature", { sygnatura: "III OSK 1959/22" });
