@@ -304,7 +304,7 @@ W Claude Code: trzy subagenty RÓWNOLEGLE — shared:sedzia-referent (sędzia w�
   osobny agent sporządza z akt dossier (macierz faktów, chronologia, osoby; MOD-PEER-REVIEW §1 wejście 6)
   i role dostają je jako pomoc (R-14). Red team dostaje dodatkowo wiążące decyzje użytkownika i limit
   stron. Izolacja: BLIND. Reguły R-1…R-17 (F-245–F-249); wejście = manifest AA-6 (MOD-AUDYT-AKT) są w MOD-PEER-REVIEW §3.4.
-⛔ Uwagi wprowadzaj wg MOD-PEER-REVIEW §6 PEER-APPLY (PA-1…PA-7, F-240, F-245):
+⛔ Uwagi wprowadzaj wg MOD-PEER-REVIEW §6 PEER-APPLY (PA-1…PA-8, F-240, F-245, F-250; PA-8 = KM-9 i KM-8):
   przed usunięciem twierdzenia — odczyt źródła we wszystkich protokołach, kierunek wobec
   dosłownej tezy, zgoda użytkownika dla treści przez niego wskazanej, tabela decyzji dla
   użytkownika, inwentarz SW-INW z --pismo po zmianach.
