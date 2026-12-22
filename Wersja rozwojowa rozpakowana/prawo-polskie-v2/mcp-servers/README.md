@@ -57,9 +57,14 @@ FOUND z SAOS. Endpoint snproxy: `/pl/index.php` (1.4.0; dawniej `/index.php`) �
 oba warianty dają 403 Incapsula, a Playwright z sandboxa nie przechodzi wyzwania w 40 s (adres serwerowy).
 Pole `endpoint` w wyniku `sn_captcha_auto` pokazuje, która ścieżka odpowiedziała JSON-em u Ciebie.
 
+Inne urzędowe źródła z weryfikacją człowieka (RPO, Rzecznik Finansowy, UOKiK): `zrodlo_okno_otworz` otwiera adres
+https w domenach `gov.pl` i `sn.pl` w widocznym oknie użytkownika, a po weryfikacji `zrodlo_okno_odczytaj` zwraca tekst
+i linki otwartej strony. Sesja zostaje w przeglądarce; `PENDING` = weryfikacja trwa, nie brak danych. Jedno okno naraz,
+zamykane po 10 min bez użycia (`sn-example/okno-zrodla.mjs`).
+
 ## Źródła blokujące zapytania automatyczne — mechanizmy i znane błędy (porównanie 2026-12-03)
 
-Okno weryfikacji i plik `LEX_BROWSER_SESSIONS_FILE` daje tylko aplikacja Lex Machina. W Claude desktop i Claude Code ich nie ma: komunikat blokady mówi to wprost, a ELI działa przez `eli.gov.pl` (#180).
+Automatyczne okno weryfikacji i plik `LEX_BROWSER_SESSIONS_FILE` daje tylko aplikacja Lex Machina. W Claude desktop i Claude Code stronę otwiera `zrodlo_okno_otworz` (konektor `sn`); komunikat blokady to wskazuje, a ELI działa przez `eli.gov.pl` (#180).
 
 | Źródło | Objaw | U nas | Inne konektory (GitHub) |
 |---|---|---|---|

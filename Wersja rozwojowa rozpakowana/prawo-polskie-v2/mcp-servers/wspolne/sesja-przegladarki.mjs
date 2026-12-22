@@ -17,7 +17,7 @@ export const OZNACZENIE = "LAW_SOURCE_VERIFICATION_REQUIRED";
 
 // Strona samej ochrony, nie źródła: znaczniki dostawców. Zwykła strona z reCAPTCHA w formularzu nie jest blokadą.
 // „One moment, please...” / „Proszę czekać…”: wyzwanie JS rejestru UOKiK (jak isUokikRegisterCheck w aplikacji; 2026-12-08).
-const STRONA_OCHRONY =
+export const STRONA_OCHRONY =
   /<title>Just a moment\.\.\.<\/title>|cf-chl-|\/cdn-cgi\/challenge-platform\/|Attention Required! \| Cloudflare|captcha-delivery\.com|geo\.captcha|_Incapsula_Resource|incident_id|Request unsuccessful\. Incapsula|TSPD_101|<title>\s*(?:One moment, please\.\.\.|Proszę czekać…)\s*<\/title>|The requested URL was rejected\. Please consult with your administrator|Weryfikacja przeglądarki|weryfikacja przegladarki/iu;
 const POMIJANE = /(^|\.)sn\.pl$/iu;
 const CIASTKO = /^[A-Za-z0-9_.\-]{1,128}=[^;\r\n]{0,4096}$/;
@@ -27,7 +27,8 @@ export class BlokadaPrzegladarki extends Error {
     // Zgł. #180: bez LEX_BROWSER_SESSIONS_FILE (Claude desktop, Claude Code) nikt nie otworzy okna — nie obiecujemy go.
     super(`${OZNACZENIE}:${host} — źródło odpowiada stroną weryfikacji przeglądarki (HTTP ${status}), nie danymi. ` +
       (maOkno ? "Aplikacja otworzy okno tego źródła; po weryfikacji zapytanie zostanie ponowione."
-        : "Ten host (np. Claude desktop, Claude Code) nie obsługuje okna weryfikacji: sesji przeglądarki nie da się tu przekazać, " +
+        : "Ten host (np. Claude desktop, Claude Code) nie obsługuje okna weryfikacji w tym narzędziu: sesji przeglądarki nie da się tu przekazać " +
+          "(stronę można otworzyć w oknie użytkownika: zrodlo_okno_otworz konektora sn, potem zrodlo_okno_odczytaj), " +
           "a odmowa F5 („The requested URL was rejected”) to blokada adresu lub klienta, nie zadanie do rozwiązania. Użyj źródła zastępczego narzędzia albo spróbuj później.") +
       " To nie jest brak danych w źródle.");
     this.name = "BlokadaPrzegladarki";

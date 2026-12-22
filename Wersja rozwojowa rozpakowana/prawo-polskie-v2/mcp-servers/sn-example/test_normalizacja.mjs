@@ -29,4 +29,26 @@ assert.deepStrictEqual(rekordy(rec), [rec]);
 assert.strictEqual(normalizujSygnature("iii  czp  25 / 11").toUpperCase(), "III CZP 25/11");
 console.log("OK: rekordy — opakowania com_ajax; normalizacja sygnatury");
 
+// 4. Okno źródła: zakres adresów, weryfikacja w toku ≠ brak danych, odczyt po weryfikacji, stronicowanie.
+const { dozwolonyAdres, otworzOknoZrodla, odczytajOknoZrodla } = await import("./okno-zrodla.mjs");
+for (const u of ["https://bip.brpo.gov.pl/pl", "https://rf.gov.pl/", "https://www.sn.pl/pl"]) assert.ok(dozwolonyAdres(u), u);
+for (const u of ["http://rf.gov.pl/", "https://rf.gov.pl.evil.com/", "https://a:b@rf.gov.pl/", "https://evilgov.pl/", "file:///etc/passwd", "https://127.0.0.1/", "x"]) assert.ok(!dozwolonyAdres(u), u);
+let strona = { url: "https://rf.gov.pl/", tytul: "", gotowa: true, html: "<title>Just a moment...</title>", tekst: "Sprawdzamy przeglądarkę", linki: [] };
+let zamkniete = 0;
+const cdp = { wyslij: async (m, p) => m === "Target.getTargets" ? { targetInfos: [{ type: "page", targetId: "1", url: strona.url }] }
+  : m === "Runtime.evaluate" ? { result: { value: p.expression.startsWith("void") ? undefined : strona } } : { sessionId: "s" } };
+const deps = { znajdz: () => "/usr/bin/chromium", uruchom: async () => ({ cdp, czyDziala: () => zamkniete === 0, zamknij: async () => { zamkniete += 1; } }) };
+assert.strictEqual((await odczytajOknoZrodla()).powod, "OKNO_ZAMKNIETE");
+assert.strictEqual((await otworzOknoZrodla("https://example.com/")).status, "OUT_OF_SCOPE");
+assert.strictEqual((await otworzOknoZrodla("https://rf.gov.pl/", {}, { ...deps, znajdz: () => null })).powod, "BRAK_PRZEGLADARKI");
+assert.strictEqual((await otworzOknoZrodla("https://rf.gov.pl/", {}, deps)).powod, "OKNO_OTWARTE");
+assert.strictEqual((await odczytajOknoZrodla()).powod, "WERYFIKACJA_NIEUKONCZONA");
+strona = { ...strona, html: "<title>Rzecznik</title>", tytul: "Rzecznik", tekst: "Istotny pogląd w sprawie ".repeat(100) };
+const w1 = await odczytajOknoZrodla({ limit: 1000 });
+assert.deepStrictEqual([w1.status, w1.tresc.length, w1.tresc_kompletna], ["FOUND", 1000, false]);
+const w2 = await odczytajOknoZrodla({ offset: 1000, limit: 50000, zamknij: true });
+assert.strictEqual(w1.tresc + w2.tresc, strona.tekst);
+assert.strictEqual(zamkniete, 1);
+console.log("OK: okno źródła — zakres adresów, PENDING w trakcie weryfikacji, odczyt stronicowany");
+
 console.log("\nWSZYSTKIE TESTY SN (offline) PRZESZŁY");

@@ -30,6 +30,7 @@ import {
   sciezkaSesji,
   stanOkna,
 } from "./sn-captcha-auto.mjs";
+import { odczytajOknoZrodla, otworzOknoZrodla } from "./okno-zrodla.mjs";
 
 const PROXY = "https://www.sn.pl/pl/index.php";
 const KARTA = "https://www.sn.pl/pl/wyszukiwarka-orzeczen";
@@ -563,6 +564,34 @@ server.registerTool("sn_captcha_auto", {
   } catch (e) {
     return odp({ status: "ERROR", detail: e.message, retrieved_at: new Date().toISOString() });
   }
+});
+
+// Inne urzędowe źródła z weryfikacją człowieka (RPO, Rzecznik Finansowy, UOKiK…): okno jak w aplikacji.
+server.registerTool("zrodlo_okno_otworz", {
+  title: "Otwórz urzędową stronę w oknie przeglądarki użytkownika",
+  description:
+    "Gdy urzędowe źródło (np. RPO, Rzecznik Finansowy, UOKiK) wymaga weryfikacji człowieka: otwiera widoczne okno " +
+    "Edge/Chrome użytkownika na tym adresie; weryfikację przechodzi użytkownik. Ponowne wywołanie przechodzi w tym " +
+    "samym oknie pod nowy adres. Tylko https w domenach gov.pl i sn.pl. Potem zrodlo_okno_odczytaj. Orzeczenia SN: sn_captcha_auto.",
+  inputSchema: { url: z.string().min(12).max(2000).describe("Adres strony urzędowej (https)") },
+}, async ({ url }) => {
+  try { return odp({ ...(await otworzOknoZrodla(url)), retrieved_at: new Date().toISOString() }); }
+  catch (e) { return odp({ status: "ERROR", detail: e.message, retrieved_at: new Date().toISOString() }); }
+});
+
+server.registerTool("zrodlo_okno_odczytaj", {
+  title: "Odczytaj stronę z okna przeglądarki użytkownika",
+  description:
+    "Tekst i linki strony otwartej przez zrodlo_okno_otworz, po weryfikacji przez użytkownika. PENDING = weryfikacja trwa " +
+    "(nie jest to brak danych). Długi tekst czytaj dalej przez offset; zamknij:true zamyka okno po odczycie.",
+  inputSchema: {
+    offset: z.number().int().min(0).optional().describe("Początek fragmentu (domyślnie 0)"),
+    limit: z.number().int().min(1000).max(50000).optional().describe("Długość fragmentu (domyślnie 20000)"),
+    zamknij: z.boolean().optional().describe("true = zamknij okno po odczycie"),
+  },
+}, async (a) => {
+  try { return odp({ ...(await odczytajOknoZrodla(a)), retrieved_at: new Date().toISOString() }); }
+  catch (e) { return odp({ status: "ERROR", detail: e.message, retrieved_at: new Date().toISOString() }); }
 });
 
 if (!globalThis.__LEX_MCP_WSPOLNY && process.argv[1] && fileURLToPath(import.meta.url) === realpathSync(process.argv[1])) {

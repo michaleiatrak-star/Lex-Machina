@@ -1,6 +1,6 @@
 # Bazy urzędów i sądów dyscyplinarnych — dostęp maszynowy
 
-Skill nie ma sesji użytkownika: tylko `web_fetch`/`curl` (neutralny UA) i `web_search`. Blokada (captcha, Imperva/Incapsula, 401/403) → nie obchodź jej, wynik `OUT_OF_SCOPE` z nazwą źródła, przejdź do następnego. Brak trafienia ≠ brak orzeczenia. Aplikacja Lex Machina pobiera te bazy na serwer (wyszukiwarka czatu `search_case_law source=BAZA`).
+Skill nie ma sesji użytkownika: tylko `web_fetch`/`curl` (neutralny UA) i `web_search`. Blokada (captcha, Imperva/Incapsula, 401/403) → nie obchodź jej: gdy treść jest potrzebna, weryfikacja przez użytkownika (`shared/DOSTEP-MASZYNOWY-API.md` §0A), inaczej wynik `OUT_OF_SCOPE` z nazwą źródła i przejście do następnego. Brak trafienia ≠ brak orzeczenia. Aplikacja Lex Machina pobiera te bazy na serwer (wyszukiwarka czatu `search_case_law source=BAZA`).
 
 | Źródło | Wejście | Kanał skilla | Uwaga |
 |---|---|---|---|

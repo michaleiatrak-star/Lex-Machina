@@ -1,6 +1,6 @@
 ---
 name: analiza-sadowa-v6
-version: "6.22"
+version: "6.23"
 type: executive-analiza
 status: production
 compatibility: "live_web_lookup, file_read, cross_skill_file_read, optional_interactive_ui"
@@ -10,7 +10,8 @@ dependencies:
     - shared
   # 2026-09-27e: jawna zależność (każdy skill systemu korzysta z `shared`); pole czytane przy imporcie z marketplace
 changelog: |
-  Wersja bieżąca: 6.22 (2026-12-22): PRZEGLĄD ŚCIEŻEK: spójne kroki i checkpointy, zasada wtrąceń (CP-GATE §3D), naprawa odesłań
+  Wersja bieżąca: 6.23 (2026-12-22): Weryfikacja źródła przez użytkownika także w czacie: okno gov.pl/sn.pl w konektorze sn (zrodlo_okno_otworz, zrodlo_okno_odczytaj), bez konektora wklejony tekst z kontrolą sygnatury, daty i cytatu, potem wznowienie kroku
+  6.22 (2026-12-22): PRZEGLĄD ŚCIEŻEK: spójne kroki i checkpointy, zasada wtrąceń (CP-GATE §3D), naprawa odesłań
   6.21 (2026-12-16): Migracja PL (E4): normy z narzędzi wykonawczych do prawo-polskie-moduly-v1 (klucze JUR), korekty merytoryczne wg t.j. ELI 2026-12-16
   6.20 (2026-10-15b, AUDYT-2026-10-15b): Przejście II krok 8 — przesłanka związku przyczynowego badana przez shared/MOD-GRAF-PRZYCZYNOWY.md (nie sama kolejność dat).
   Pełna historia: references/CHANGELOG.md (ZASADA 15).
@@ -592,7 +593,8 @@ PP-7 PODSTAWA UMOWNA — pismo opiera się na umowie, porozumieniu lub regulamin
      analizator-umow-v1, CAL-GATE na całym dokumencie (relacje między postanowieniami).
 PP-8 ORZECZNICTWO — SN oraz sądy powszechne (SAOS, sądy apelacyjne i okręgowe), w sprawach
      administracyjnych CBOSA; źródło niedostępne (captcha, HTTP 403) nie kończy
-     wyszukiwania — następne źródło i jawna informacja, które zawiodło.
+     wyszukiwania — następne źródło i jawna informacja, które zawiodło; treść niezbędna →
+     weryfikacja przez użytkownika (`shared/DOSTEP-MASZYNOWY-API.md` §0A).
 WYNIK — tabela „Zarzuty wobec pisma”: | Element pisma | Zarzut | Podstawa | Siła |.
      Punkt bez zarzutu → jedno zdanie „sprawdzono PP-n: bez zarzutu”, nigdy pominięcie.
 ```
