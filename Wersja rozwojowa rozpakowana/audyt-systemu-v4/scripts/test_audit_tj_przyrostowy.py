@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
 """audit_tj_inventory.py, tryb przyrostowy (--stan): tylko t.j. ogłoszone od dnia ostatniego
 przeglądu (włącznie), metryki powołań z pamięci stanu, stan zapisany po przebiegu. Bez sieci."""
+import io
 import json
 import sys
 import tempfile
 import unittest
+import urllib.error
 from pathlib import Path
 from unittest import mock
 
@@ -81,6 +83,57 @@ class PrzebudowaNaglowka(unittest.TestCase):
         out = audit.przebuduj_naglowek("**Akt:** KW — t.j. Dz.U. 2026 poz. 1372 (zm. po t.j.: 2025/1 od 2025-01-01 — art. 1).",
                                        {"changes": [], "future_in_tj": []}, "2026-12-21")
         self.assertEqual(out, "**Akt:** KW — t.j. Dz.U. 2026 poz. 1372 (po t.j. bez zmian, ELI 2026-12-21).")
+
+
+class AwariaLacza(unittest.TestCase):
+    """Brak połączenia z ELI kończy próby szybko; chwilowe 404/5xx są dalej ponawiane."""
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.tmp.cleanup)
+        self.root = Path(self.tmp.name)
+        (self.root / "ROUTING-MAP.md").write_text("| UOO | t.j. Dz.U. 2025 poz. 825 |\n", encoding="utf-8")
+        self.bezp = audit.Bezpiecznik()
+        self.bezp.awaria.wait = lambda _s=None: self.bezp.awaria.is_set()  # bez czekania
+        self.proby = []
+
+    def run_audit(self, odpowiedz):
+        def urlopen(request, timeout):
+            self.proby.append(request.full_url)
+            return odpowiedz(len(self.proby), request.full_url)
+        out = io.StringIO()
+        with mock.patch.object(sys, "argv", ["audit", "--root", str(self.root), "--mode", "maps"]), \
+                mock.patch.object(audit, "BEZPIECZNIK", self.bezp), mock.patch.object(sys, "stdout", out), \
+                mock.patch.object(audit.urllib.request, "urlopen", urlopen):
+            return audit.main(), out.getvalue()
+
+    def test_brak_polaczenia_konczy_proby(self):
+        def awaria(_n, _url):
+            raise TimeoutError("timed out")
+        kod, out = self.run_audit(awaria)
+        self.assertEqual(kod, 2)  # nigdy pusty sukces
+        self.assertIn("ELI_NIEDOSTEPNE", out)
+        self.assertLessEqual(len(self.proby), audit.PROG_AWARII + audit.WATKI)
+
+    def test_blad_http_nie_uruchamia_bezpiecznika(self):
+        def http(_n, url):
+            raise urllib.error.HTTPError(url, 404, "Not Found", {}, None)
+        kod, out = self.run_audit(http)
+        self.assertEqual(kod, 2)
+        self.assertNotIn("ELI_NIEDOSTEPNE", out)
+        self.assertEqual(len(self.proby) % audit.PROB_ROCZNIKA, 0)
+        self.assertGreater(len(self.proby), 100)  # każdy rocznik: pełna liczba prób
+
+    def test_pojedyncze_przerwy_nie_koncza_przegladu(self):
+        def przerywane(n, url):
+            if n % 3 == 0:
+                raise TimeoutError("timed out")
+            items = [{"pos": 825, "title": UOO}] if "/2025" in url else []
+            return io.StringIO(json.dumps({"items": items}))
+        kod, out = self.run_audit(przerywane)
+        self.assertEqual(kod, 0, out)
+        self.assertIn("VALID_TJ_CLAIMS=1", out)
+
 
 if __name__ == "__main__":
     unittest.main()
