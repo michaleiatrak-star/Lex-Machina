@@ -29,9 +29,9 @@ ba8ae78a9013b53cd654a0bb64e173fc3232b01db8c1da1e3fc5750cd3020563  ./modules/mod-
 71c4cb6c771c7d1efc85ce2f250f7ffb43f100396444c98f16c6f9e225e6b108  ./modules/mod-VAT-obowiazek-podstawa-zwolnienia-nieruchomosci.md
 049a6258e3429af5e87a03828d547ab7e626592882df21700efef6796f65bfc6  ./modules/mod-VAT-platnicy-egzekucja-kasy-trojstronne.md
 93e9e328523eacbb67aef2866af920287a5e2a370848ab982ba537ff2c032bc5  ./modules/mod-VAT-podatek-od-towarow-i-uslug.md
-f89bb15c20ae14fb0b3c6f37fbf65a878ab56320f45fff35650f575130a8c830  ./modules/mod-VAT-rejestracja-zaplata-metoda-kasowa-likwidacja.md
+846c268b58842f0e2e7b64b99b51285ebbf2300638b1a1ec6efa714b15132319  ./modules/mod-VAT-rejestracja-zaplata-metoda-kasowa-likwidacja.md
 638d5bcb01b24f713ad57d66f985ed66952ca1aaea3dc44cc1d6e388c80b94fd  ./modules/mod-VAT-sankcje-bony-odliczenia.md
-8858804d90d934138f405609a1c5388863529fd6d8f5143286c3bbc5e4440812  ./modules/mod-VAT-transakcje-fakturowanie.md
+c896f413566f711effb01564749cd965bad2db2cb7d27c33c3ca2412ab00dbb4  ./modules/mod-VAT-transakcje-fakturowanie.md
 fa716a5718e789b49551a59cbf152d3334a997573e14f4a1c38c3e3c4090b1ff  ./modules/mod-alkohol-tyton-regulacja-sprzedazy.md
 30da6ef0c6f90d42a2a318a30deaeb77e001fdb331ee8888da1b4602ce7db0be  ./modules/mod-clo-podroznych-limity-towary-zabronione.md
 b162a86ee312d58d27f506521b5469fb176fe7e7246e4b84cb9d64947d01501f  ./modules/mod-interpretacje-definicje-podatkowe.md
@@ -54,7 +54,7 @@ fb9baec70bc4c78dcd548e23e5e5a38a62c36ec4ef7177ab3b2bdf2605c742ba  ./modules/mod-
 989be8bda83b6c0183fbbb59d3225834c441ce2e7959d5076f577b1746fc0fa9  ./modules/mod-ustawa-podatek-wydobycie-kopalin.md
 251f0a6ce32ee025960c57683d021d379f7bb101d080093694c73d1b0814de73  ./modules/mod-ustawa-podatek-wyrownawczy-Filar-2.md
 870b3826d3290bc1bcf854136b915fc595baf855baa17f8808d79783cbb680b8  ./modules/mod-ustawa-rachunkowosci.md
-68a9eb83a9cb1181a8bab22779c1e8f803dcf7816e953ce416ed65a8f81a53b8  ./modules/mod-ustawa-ryczalt-przychody.md
+0bd9ef89e714b5b038659d056db3179e34e31744a21482ff8c70b04a71a26ac7  ./modules/mod-ustawa-ryczalt-przychody.md
 bb631a71cd7e665c6ae55470eb226dd624a1fae34a4902ad9f384c7ea476c88d  ./modules/mod-ustawa-rynek-kapitalowy-fundusze.md
 b82038c27d4553ff07257fe8b40e237b2a071f5d777b0101a71b09a97733aa9d  ./modules/mod-ustawa-uslugi-platnicze.md
 0f5cb07c9de6263316ac831543c3513150607842196543633d27456e36b94751  ./modules/ustawa-akcyzowa-clo/part-01-weglowe-nikotynowe.md
@@ -75,9 +75,9 @@ e51ab464563db63b87ef811c4e8acf0491df360d01b7f76ed09287d5c7305ae8  ./modules/usta
 3c288fe45314189467c2cbe9e38d070c0faf4b922c93c213c80b9a1ddc34fc92  ./modules/vat-podatek-od-towarow-i-uslug/part-01-core-intake-stawki.md
 ae355d060a319b58980c4554e3f23e141187468a35250d82f5eea4c6d9b3d5c3  ./modules/vat-podatek-od-towarow-i-uslug/part-02-odliczenie-splitpayment-zwrot-kasy.md
 d97fff9f11afae7a1c47857f55fb7b656865e773fcf50e5984e26224dfcf293c  ./modules/vat-podatek-od-towarow-i-uslug/part-03-bialalista-wnt-oss-wis-grupaVAT.md
-e6a0bef55b6be61869fa14915174b4a6ab56921fd0674167da0a03c9e1e16965  ./modules/vat-podatek-od-towarow-i-uslug/part-04-grupa-szybka.md
-ed95108b460456724a655ec6daf2e195d649914e9e5c2ea38509d24474e55435  ./modules/vat-podatek-od-towarow-i-uslug/part-05-grupa-srednia.md
-e26bd7bc2c473de7edeee347d79548b751efa6fbe68f71114c20a9216afbaf81  ./modules/vat-podatek-od-towarow-i-uslug/part-06-grupa-zlozona.md
+51e2e6d7b5e577e48ca2b5e631c5b78cacf9437269b63e45faaab69a575f7eb8  ./modules/vat-podatek-od-towarow-i-uslug/part-04-grupa-szybka.md
+ee18f4aeb148e9f36a58f3f094609cc2ed19054b5650b48e75a05bd8026b3072  ./modules/vat-podatek-od-towarow-i-uslug/part-05-grupa-srednia.md
+152bddccdeb607e535a00da957ab0ed5513fca43aeb27608f7569e019fa29511  ./modules/vat-podatek-od-towarow-i-uslug/part-06-grupa-zlozona.md
 87d8bea1cc51142cc8daa68135a21e8f4890bf6ec4ea029afe4e9145c2676d26  ./references/BAZA-AKTOW-OKOLOAKCYZOWYCH.md
 917e190c5b7f72f753c2ca739edef6ca06b29e6a8e410d70bf7f7d605703c839  ./references/BAZA-AKTOW-OKOLOPODATKOWYCH.md
 e9bf12b3fb8eee5d830bad87fc91d83d62b928ec7aa5f3e7d58752356ea9c218  ./references/CHANGELOG.md
