@@ -3,12 +3,12 @@
 **Akt:** PrFarm (Prawo farmaceutyczne) — t.j. Dz.U. 2026 poz. 612 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 75, 83; 2026/1004 od 2026-08-27 — art. 72; 2026/1079 od 2026-09-10 — art. 37ava (dodany), 96, 103; 2026/1518 od 2026-12-03 — art. 94a, 108, 129b).
 **Akt:** URef (ustawa o refundacji leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych) — t.j. Dz.U. 2026 poz. 253 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 38e (dodany)).
 **Akt:** UIA (ustawa o izbach aptekarskich) — t.j. Dz.U. 2025 poz. 1693.
-**Akt:** UDL (ustawa o działalności leczniczej) — t.j. Dz.U. 2026 poz. 156 (zm. po t.j.: 2026/972 od 2026-08-05 — art. 27a; 2026/1607 [OD 2027-01-04: 2026/1607] — art. 26, 27).
+**Akt:** UDL (ustawa o działalności leczniczej) — t.j. Dz.U. 2026 poz. 156 (zm. po t.j.: 2026/972 od 2026-08-05 — art. 27a; 2026/1607 [OD 2027-01-04: 2026/1607] — art. 26, 27; przyszłe ujęte w t.j.: 2018/1532 [OD 2028-01-01: 2018/1532] — art. 96 (uchylony)).
 **Akt:** UPP (ustawa o prawach pacjenta i Rzeczniku Praw Pacjenta) — t.j. Dz.U. 2024 poz. 581 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 26, 30a, 30b (dodany); 2026/26 [OD 2027-01-01: 2026/26] — art. 28).
 **Akt:** UWM (ustawa o wyrobach medycznych) — t.j. Dz.U. 2024 poz. 1620.
 **Akt:** UPIS (ustawa o Państwowej Inspekcji Sanitarnej) — t.j. Dz.U. 2024 poz. 416 (zm. po t.j.: 2026/605 od 2026-05-21 — art. 4, 25, 27, 37aa–37azb (dodane, rozdz. 3a–3d)).
 **Akt:** UZZw (ustawa o zdrowiu zwierząt) — akt pierwotny, bez t.j.: Dz.U. 2025 poz. 1795.
-**Akt:** UPB (ustawa o produktach biobójczych) — t.j. Dz.U. 2026 poz. 1502 (obwieszczenie z 6.11.2026, stan prawny na 2026-11-05; obejmuje 2025/1716 — art. 3, 7, 8, 11, 12, 13, 17, 19, 20, 21, 23, 24, 26, 27, 28, 29, 30, i 2025/1709 — art. 6, 6a, 45, 45a; poza t.j.: art. 2–6 ustawy 2025/1716 i art. 15 ustawy 2025/1709; brak zmian po t.j. — ELI 2026-11-19).
+**Akt:** UPB (ustawa o produktach biobójczych) — t.j. Dz.U. 2026 poz. 1502 (obwieszczenie z 6.11.2026, stan prawny na 2026-11-05; obejmuje 2025/1716 — art. 3, 7, 8, 11, 12, 13, 17, 19, 20, 21, 23, 24, 26, 27, 28, 29, 30, i 2025/1709 — art. 6, 6a, 45, 45a; poza t.j.: art. 2–6 ustawy 2025/1716 i art. 15 ustawy 2025/1709; brak zmian po t.j. — ELI 2026-11-19; przyszłe ujęte w t.j.: 2025/1716 [OD 2031-01-01: 2025/1716] — art. 17 ust. 2 pkt 3 (uchylony), 17 ust. 4 (uchylony), 20 ust. 2a (dodany), 43).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (nowelizacje po t.j. i zmienione przez nie jednostki — W-2/W-4/W-5/W-6; W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14).
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 

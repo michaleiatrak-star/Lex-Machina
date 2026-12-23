@@ -1,6 +1,6 @@
 # mod-inspekcja-ochrony-srodowiska-GIOS-WIOS
 
-**Akt:** POS (Prawo ochrony środowiska) — t.j. Dz.U. 2026 poz. 1453 (zm. po t.j.: 2026/1632 od 2026-12-22 — art. 195, 215, 216, 378, 380; 2026/1604 [OD 2027-01-01: 2026/1604] — art. 421l; przyszłe ujęte w t.j.: 2026/176 [OD 2027-02-18: 2026/176] — art. 421d ust. 1 (uchylony), art. 421d ust. 3, art. 421d ust. 4, art. 421d ust. 5).
+**Akt:** POS (Prawo ochrony środowiska) — t.j. Dz.U. 2026 poz. 1453 (zm. po t.j.: 2026/1632 od 2026-12-22 — art. 195, 215, 216, 378, 380; 2026/1604 [OD 2027-01-01: 2026/1604] — art. 421l; przyszłe ujęte w t.j.: 2026/176 [OD 2027-02-18: 2026/176] — art. 421d ust. 1 (uchylony), art. 421d ust. 3, art. 421d ust. 4, art. 421d ust. 5; 2025/303 [OD 2030-01-01: 2025/303] — art. 401 ust. 7 pkt 18 i 19 (uchylone), 401c ust. 9c).
 **Akt:** KC (Kodeks cywilny) — t.j. Dz.U. 2026 poz. 795 (przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 860 § 3 (dodany), art. 860 § 4 (dodany)).
 **Akt:** UIOS (ustawa o Inspekcji Ochrony Środowiska) — t.j. Dz.U. 2024 poz. 425 (zm. po t.j.: 2025/1863 od 2026-01-13 — art. 2; 2026/1157 od 2026-09-16 — art. 2, 4a, 18; 2026/1632 od 2026-12-22 — art. 5, 10aa).
 **Akt:** UZSS (ustawa o zapobieganiu szkodom w środowisku i ich naprawie) — t.j. Dz.U. 2020 poz. 2187.

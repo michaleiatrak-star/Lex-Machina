@@ -5,9 +5,9 @@
 **Akt:** UJOZ (ustawa o jakości w opiece zdrowotnej i bezpieczeństwie pacjenta) — akt pierwotny, bez t.j.: Dz.U. 2023 poz. 1692 (zm.: 2026/1007 od 2026-08-11 — art. 22 ust. 6 (4 miesiące zamiast 12), 24 ust. 3 (dodany); 2026/1713 [OD 2026-12-31: 2026/1713] — art. 7 pkt 2, 11 ust. 7 pkt 2).
 **Akt:** UZL (ustawa o zawodach lekarza i lekarza dentysty) — t.j. Dz.U. 2026 poz. 37 (zm. po t.j.: 2026/203 od 2026-03-05 — art. 7; 2026/791 od 2026-07-01 — art. 3, 15b, 15d, 15f, 15g, 15h, 41a).
 **Akt:** UIL (ustawa o izbach lekarskich) — t.j. Dz.U. 2021 poz. 1342 (zm. po t.j.: 2023/1234 od 2023-07-14 — art. 49).
-**Akt:** UZPP (ustawa o zawodach pielęgniarki i położnej) — t.j. Dz.U. 2026 poz. 1628 (obwieszczenie z 19.11.2026, stan prawny na 16.11.2026; obejmuje 2026/26, 2026/203, 2026/986 i 2026/1123; art. 4 ust. 2 pkt 10 i art. 5 ust. 2 pkt 8 w brzmieniu z art. 16 ustawy 2026/1123 [OD 2027-01-01: 2026/1123]).
+**Akt:** UZPP (ustawa o zawodach pielęgniarki i położnej) — t.j. Dz.U. 2026 poz. 1628 (obwieszczenie z 19.11.2026, stan prawny na 16.11.2026; obejmuje 2026/26, 2026/203, 2026/986 i 2026/1123; art. 4 ust. 2 pkt 10 i art. 5 ust. 2 pkt 8 w brzmieniu z art. 16 ustawy 2026/1123 [OD 2027-01-01: 2026/1123]; przyszłe ujęte w t.j.: 2024/1897 [OD 2027-01-01: 2024/1897] — art. 67 ust. 5, 8–10, 12 i 13, 68).
 **Akt:** KC (Kodeks cywilny) — t.j. Dz.U. 2026 poz. 795 (przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 860 § 3 (dodany), art. 860 § 4 (dodany)).
-**Akt:** o działalności leczniczej — t.j. Dz.U. 2026 poz. 156 (zm. po t.j.: 2026/972 od 2026-08-05 — art. 27a; 2026/1607 [OD 2027-01-04: 2026/1607] — art. 26, 27).
+**Akt:** o działalności leczniczej — t.j. Dz.U. 2026 poz. 156 (zm. po t.j.: 2026/972 od 2026-08-05 — art. 27a; 2026/1607 [OD 2027-01-04: 2026/1607] — art. 26, 27; przyszłe ujęte w t.j.: 2018/1532 [OD 2028-01-01: 2018/1532] — art. 96 (uchylony)).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (nowelizacje po t.j. i zmienione przez nie jednostki — W-2/W-4/W-5/W-6; W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14).
 **Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 

@@ -36,7 +36,7 @@ SEKTOR PUBLICZNY — zakazy USTAWOWE (nie tylko regulaminowe):
     kurateli NIE MOGĄ być zatrudnieni, jeżeli powstałaby BEZPOŚREDNIA podległość służbowa
   □ Służba cywilna (art. 79 ustawy, t.j. Dz.U. 2026 poz. 590): ten sam krąg — w urzędzie nie
     może powstać stosunek podległości służbowej (także pośredniej)
-  □ Zajęcia dodatkowe: art. 30 ustawy o pracownikach samorządowych (zakaz zajęć wywołujących
+  □ Zajęcia dodatkowe: art. 30 ustawy o pracownikach samorządowych (stanowiska urzędnicze, w tym kierownicze: zakaz zajęć wywołujących
     podejrzenie o stronniczość lub interesowność; naruszenie → niezwłoczne rozwiązanie
     stosunku pracy), art. 80 ustawy o służbie cywilnej (pisemna zgoda dyrektora generalnego)
 ```
@@ -118,7 +118,8 @@ wagi przywiązywanej do uczciwości.
   przypadków nepotyzmu bez obawy o represje — bezpośrednie powiązanie z
   `mod-ustawa-sygnalisci.md` (DR-05/DR-15) i `mod-KP-naduzycia-
   pracodawcy-limity-kary-degradacja.md` (mechanizm domniemania odwetu,
-  jeśli zgłoszenie nepotyzmu spotka się z odwetem wobec zgłaszającego)
+  jeśli zgłoszenie nepotyzmu spotka się z odwetem wobec zgłaszającego) — ochrona ustawowa tylko w granicach
+  art. 3 ustawy o ochronie sygnalistów (sekcja 7)
 □ POLITYKA KONFLIKTU INTERESÓW (dokument wewnętrzny) — zasady:
   SPRAWIEDLIWOŚĆ (równe traktowanie niezależnie od pokrewieństwa w
   kontekście wynagrodzenia/awansów/obowiązków), OTWARTOŚĆ na dialog
@@ -186,11 +187,13 @@ zależy od tego, KTO ponosi ryzyko decyzji kadrowej:
 - **`mod-PZP-dzial-I-podstawy-wylaczenia-szacowanie.md`** (DR-07,
   sekcja 6.1, dodane 2026-07-18) — USTAWOWE zastosowanie konfliktu
   interesów rodzina/pracownik konkretnie w KONTEKŚCIE PRZETARGÓW (art.
-  56-57 PZP) — z 3-letnim okresem "lookback" dla stosunku pracy/zlecenia
+  56 PZP) — z 3-letnim okresem "lookback" dla stosunku pracy/zlecenia
   z wykonawcą. To najbardziej KONKRETNY, ustawowo uregulowany
   przykład tematu tego modułu — sprawdź go przy sprawach zamówieniowych.
-- **`mod-ustawa-sygnalisci.md`** (DR-05/DR-15) — zgłaszanie nepotyzmu
-  jako przedmiot ochrony sygnalisty, z mechanizmem domniemania odwetu.
+- **`mod-ustawa-sygnalisci.md`** (DR-05/DR-15) — zgłoszenie nepotyzmu
+  chroni sygnalistę tylko wtedy, gdy dotyczy dziedziny z art. 3 ust. 1 ustawy (np. korupcja, zamówienia
+  publiczne, interesy finansowe Skarbu Państwa, JST lub UE) albo gdy procedura wewnętrzna pracodawcy
+  obejmuje naruszenia regulacji wewnętrznych lub standardów etycznych (art. 3 ust. 2; bez rozdz. 4 i 5).
 - **`mod-KP-naduzycia-pracodawcy-limity-kary-degradacja.md`** (DR-04) —
   jeśli zgłoszenie nepotyzmu spotka się z odwetem w formie degradacji/
   kary porządkowej.

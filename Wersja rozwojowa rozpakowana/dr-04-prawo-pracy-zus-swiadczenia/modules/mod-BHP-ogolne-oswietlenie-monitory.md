@@ -33,6 +33,7 @@ Do 2027-01-10 § 30a nie obowiązuje (dotychczasowe brzmienie rozporządzenia ni
 ## Monitory ekranowe (t.j. 2025/58; wdraża dyr. 90/270/EWG)
 | Przepis | Funkcja |
 |---|---|
+| § 2 pkt 4 | rozporządzenie chroni osobę używającą monitora co najmniej przez połowę dobowego wymiaru czasu pracy (także praktykanta i stażystę) |
 | § 7 pkt 1 | przemienne łączenie pracy przy monitorze z innymi pracami, bez przekraczania godziny nieprzerwanej pracy |
 | § 7 pkt 2 | lub co najmniej 5-minutowa przerwa wliczana do czasu pracy po każdej godzinie |
 | § 8 ust. 1 | profilaktyczna opieka zdrowotna |

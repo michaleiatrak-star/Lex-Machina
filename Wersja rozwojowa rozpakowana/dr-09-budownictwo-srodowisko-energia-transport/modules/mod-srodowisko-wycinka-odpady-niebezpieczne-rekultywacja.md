@@ -1,6 +1,6 @@
 # mod-srodowisko-wycinka-odpady-niebezpieczne-rekultywacja
 
-**Akt:** POS (Prawo ochrony środowiska) — t.j. Dz.U. 2026 poz. 1453 (zm. po t.j.: 2026/1632 od 2026-12-22 — art. 195, 215, 216, 378, 380; 2026/1604 [OD 2027-01-01: 2026/1604] — art. 421l; przyszłe ujęte w t.j.: 2026/176 [OD 2027-02-18: 2026/176] — art. 421d ust. 1 (uchylony), art. 421d ust. 3, art. 421d ust. 4, art. 421d ust. 5).
+**Akt:** POS (Prawo ochrony środowiska) — t.j. Dz.U. 2026 poz. 1453 (zm. po t.j.: 2026/1632 od 2026-12-22 — art. 195, 215, 216, 378, 380; 2026/1604 [OD 2027-01-01: 2026/1604] — art. 421l; przyszłe ujęte w t.j.: 2026/176 [OD 2027-02-18: 2026/176] — art. 421d ust. 1 (uchylony), art. 421d ust. 3, art. 421d ust. 4, art. 421d ust. 5; 2025/303 [OD 2030-01-01: 2025/303] — art. 401 ust. 7 pkt 18 i 19 (uchylone), 401c ust. 9c).
 **Akt:** UOOS (ustawa o udostępnianiu informacji o środowisku, udziale społeczeństwa i ocenach oddziaływania na środowisko) — t.j. Dz.U. 2026 poz. 670 (zm. po t.j.: 2026/1097 od 2026-09-02 — art. 72; 2026/1157 od 2026-09-16 — art. 21; 2026/875 [OD 2027-01-01: 2026/875] — art. 21, 59a, 63, 72, 72a, 72c (dodany), 74).
 **Akt:** UOP (ustawa o ochronie przyrody) — t.j. Dz.U. 2026 poz. 1315 (zm. po t.j.: 2026/1556 od 2026-12-10 — art. 12; 2026/1686 [OD 2028-01-01: 2026/1686] — art. 126, tytuł rozdz. 10).
 **Akt:** PrLow (Prawo łowieckie) — t.j. Dz.U. 2025 poz. 539 (zm. po t.j.: 2025/1795 od 2026-03-18 — art. 8, 8a, 8c, 11, 22, 42aa).

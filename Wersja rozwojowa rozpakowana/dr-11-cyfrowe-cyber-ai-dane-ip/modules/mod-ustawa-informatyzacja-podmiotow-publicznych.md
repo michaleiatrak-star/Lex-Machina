@@ -1,7 +1,7 @@
 # Moduł — Informatyzacja podmiotów publicznych i KSeF
 
 **Akt:** UDE (ustawa o doręczeniach elektronicznych) — t.j. Dz.U. 2026 poz. 3 (zm. po t.j.: 2026/507 od 2026-10-14 — art. 152; 2026/1600 od 2026-12-18 — art. 82 pkt 4, 16, 21 (przepisy UDE zmieniające KPK — art. 119 § 1 pkt 2, 148a, 333 § 3 KPK); poza zakresem kwalifikatorów modułu).
-**Akt:** UInf (ustawa o informatyzacji działalności podmiotów realizujących zadania publiczne) — t.j. Dz.U. 2026 poz. 1241 (przyszłe ujęte w t.j.: 2020/2320 [OD 2029-10-01: 2020/2320] — art. 3 pkt 17 (uchylony), art. 3 pkt 20 (uchylony), art. 16 ust. 1a i 1b (uchylone), art. 16 ust. 3 pkt 1–3 (uchylone), art. 19a ust. 1a (uchylony)).
+**Akt:** UInf (ustawa o informatyzacji działalności podmiotów realizujących zadania publiczne) — t.j. Dz.U. 2026 poz. 1241 (przyszłe ujęte w t.j.: 2020/2320 [OD 2029-10-01: 2020/2320] — art. 3 pkt 17 (uchylony), art. 3 pkt 20 (uchylony), art. 16 ust. 1a i 1b (uchylone), art. 16 ust. 3 pkt 1–3 (uchylone), art. 19a ust. 1a (uchylony); 2025/1158 [OD 2027-02-23: 2025/1158] — art. 12k–12n (dodane), 13 ust. 1, 13 ust. 5 (dodany), 13b ust. 2, 14 ust. 1a i 1b (dodane), 14 ust. 2 (uchylony), 15 ust. 2, 15a ust. 4 i 6, 18, 18a (dodany), 19c ust. 1, 1a (dodany) i 2, 21).
 **Akt:** UDC (ustawa o dostępności cyfrowej stron internetowych i aplikacji mobilnych podmiotów publicznych) — t.j. Dz.U. 2023 poz. 1440.
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-18 (nowelizacje po t.j.; W-1: 2026-11-14; W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-12-18 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).

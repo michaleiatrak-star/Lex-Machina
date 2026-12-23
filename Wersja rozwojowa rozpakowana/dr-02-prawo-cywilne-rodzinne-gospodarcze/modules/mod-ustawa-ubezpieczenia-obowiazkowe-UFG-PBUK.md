@@ -8,7 +8,7 @@ source_policy: "RZĄD 1 only"
 
 # Ubezpieczenia obowiązkowe, UFG i PBUK — rdzeń operacyjny
 
-**Akt:** UbezpObow (ustawa o ubezpieczeniach obowiązkowych, UFG i PBUK) — t.j. Dz.U. 2026 poz. 783 (stan 2026-05-27; zm. 2025/1843 od 2026-06-24 — art. 2, 23, 27, 29, 32–33a, 35, 41: pojazdy, w tym art. 23).
+**Akt:** UbezpObow (ustawa o ubezpieczeniach obowiązkowych, UFG i PBUK) — t.j. Dz.U. 2026 poz. 783 (stan 2026-05-27; zm. 2025/1843 od 2026-06-24 — art. 2, 23, 27, 29, 32–33a, 35, 41: pojazdy, w tym art. 23; przyszłe ujęte w t.j.: 2025/1669 [OD 2027-04-02: 2025/1669] — art. 98a ust. 1).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1).
 **Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 

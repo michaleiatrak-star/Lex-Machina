@@ -1,6 +1,6 @@
 # Moduł — Renta z tytułu niezdolności do pracy (FUS)
 
-**Akt:** KPC (Kodeks postępowania cywilnego) — t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473 od 2026-07-08 — art. 63¹, 63², 398², 460, 461, 465, 476, 477¹ᶜ–477¹ᵈ (dodane), 477⁷ᵇ–477⁷ʲ (dodane), 755⁶ (dodany); 2026/830 od 2026-07-08 — art. 4¹; 2026/1003 od 2026-10-28 — dział IVfa, art. 479⁸⁸ᵃ–479⁸⁸ʲ; 2026/1046 od 2026-11-05 — art. 47, 461, 477⁶ᵃ (dodany); 2026/1296 od 2026-11-06 — art. 17; 2026/1608 [OD 2027-01-03: 2026/1608] — art. 477¹⁴).
+**Akt:** KPC (Kodeks postępowania cywilnego) — t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473 od 2026-07-08 — art. 63¹, 63², 398², 460, 461, 465, 476, 477¹ᶜ–477¹ᵈ (dodane), 477⁷ᵇ–477⁷ʲ (dodane), 755⁶ (dodany); 2026/830 od 2026-07-08 — art. 4¹; 2026/1003 od 2026-10-28 — dział IVfa, art. 479⁸⁸ᵃ–479⁸⁸ʲ; 2026/1046 od 2026-11-05 — art. 47, 461, 477⁶ᵃ (dodany); 2026/1296 od 2026-11-06 — art. 17; 2026/1608 [OD 2027-01-03: 2026/1608] — art. 477¹⁴; przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] — art. 477⁹ § 2¹ i 3¹, 477¹⁴ § 4 (orzeczenia ZUS; przejściowy art. 38 ust. 2 ustawy 2026/26)).
 **Akt:** FUS (ustawa o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych) — t.j. Dz.U. 2026 poz. 1533 (zm. po t.j.: 2026/1713 [OD 2027-09-17: 2026/1713] — art. 139 (nie zmienia art. 12–14, 57–62); przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] — art. 13 ust. 6 dodany, art. 14 ust. 1 w nowym brzmieniu, art. 14 ust. 2a–6 uchylone).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory odczytane z t.j. w ELI 2026-12-19 (art. 12–14, 57–59, 61, 62, 101a).
 **Stan prawny na dzień:** 2026-12-19 (zmiany późniejsze sprawdź w ELI).
@@ -38,7 +38,7 @@ Renta socjalna (niezdolność od dzieciństwa / nauki) → `mod-ustawa-renta-soc
 
 ## Ścieżka sporu
 
-1. Orzeczenie lekarza orzecznika → **sprzeciw do komisji lekarskiej, 14 dni** (art. 14 ust. 2a FUS). Od 2027-01-01 tryb orzekania przechodzi do ustawy o systemie ubezpieczeń społecznych (2026/26) — przy orzeczeniach doręczonych od tej daty sprawdź tryb w ELI.
+1. Orzeczenie lekarza orzecznika → **sprzeciw do komisji lekarskiej, 14 dni** (art. 14 ust. 2a FUS). Od 2027-01-01 tryb orzekania przechodzi do ustawy o systemie ubezpieczeń społecznych (2026/26) — sprzeciw w 14 dni wnosi się do ZUS, a sprawę rozpatruje ponownie inny lekarz orzecznik, w sprawach szczególnie skomplikowanych trzech łącznie (art. 85f ust. 1, 2, 5, 7 i 8 SUS). W sprawach wszczętych i niezakończonych przed tą datą stosuje się już nowy tryb (art. 38 ust. 1 ustawy 2026/26).
 2. Bez sprzeciwu odwołanie oparte wyłącznie na zarzutach do orzeczenia zostanie **odrzucone** (art. 477⁹ § 3¹ KPC).
 3. Decyzja ZUS → **odwołanie do sądu okręgowego (ubezpieczeń społecznych), 1 miesiąc** od doręczenia, przez ZUS (art. 477⁹ § 1 KPC t.j. Dz.U. 2026 poz. 468; zm. po t.j.: 2026/473, 2026/830, 2026/1003, 2026/1046, 2026/1296, 2026/1608 [OD 2027-01-03] — nie zmieniają art. 477⁹; art. 477⁹ § 2¹ i § 3¹ w nowym brzmieniu od 2027-01-01 (wydrukowane w t.j.)); brak decyzji w 2 miesiące → odwołanie w każdym czasie (art. 477⁹ § 4).
 4. Pogorszenie zdrowia po orzeczeniu → nowy wniosek / ponowne orzekanie, nie sąd (art. 477⁹ § 2¹ KPC).

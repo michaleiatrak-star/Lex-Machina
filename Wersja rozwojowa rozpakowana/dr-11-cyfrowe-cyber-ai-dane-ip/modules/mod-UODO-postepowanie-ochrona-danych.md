@@ -1,10 +1,10 @@
 # Moduł [BA] — Postępowanie przed UODO i ochrona danych osobowych
 
 **Akt:** UODO (ustawa o ochronie danych osobowych) — t.j. Dz.U. 2019 poz. 1781 (zm. po t.j.: 2026/252 od 2026-04-03 — art. 104; 2026/548 od 2026-07-23 — art. 34; 2026/1003 od 2026-10-28 — art. 59a (dodany)).
-**Akt:** UInf (ustawa o informatyzacji działalności podmiotów realizujących zadania publiczne) — t.j. Dz.U. 2026 poz. 1241 (przyszłe ujęte w t.j.: 2020/2320 [OD 2029-10-01: 2020/2320] — art. 3 pkt 17 (uchylony), art. 3 pkt 20 (uchylony), art. 16 ust. 1a i 1b (uchylone), art. 16 ust. 3 pkt 1–3 (uchylone), art. 19a ust. 1a (uchylony)).
+**Akt:** UInf (ustawa o informatyzacji działalności podmiotów realizujących zadania publiczne) — t.j. Dz.U. 2026 poz. 1241 (przyszłe ujęte w t.j.: 2020/2320 [OD 2029-10-01: 2020/2320] — art. 3 pkt 17 (uchylony), art. 3 pkt 20 (uchylony), art. 16 ust. 1a i 1b (uchylone), art. 16 ust. 3 pkt 1–3 (uchylone), art. 19a ust. 1a (uchylony); 2025/1158 [OD 2027-02-23: 2025/1158] — art. 12k–12n (dodane), 13 ust. 1, 13 ust. 5 (dodany), 13b ust. 2, 14 ust. 1a i 1b (dodane), 14 ust. 2 (uchylony), 15 ust. 2, 15a ust. 4 i 6, 18, 18a (dodany), 19c ust. 1, 1a (dodany) i 2, 21).
 **Akt:** PrPras (Prawo prasowe) — t.j. Dz.U. 2018 poz. 1914.
 **Akt:** KPA (Kodeks postępowania administracyjnego) — t.j. Dz.U. 2025 poz. 1691.
-**Akt:** PPSA (Prawo o postępowaniu przed sądami administracyjnymi) — t.j. Dz.U. 2026 poz. 143 (zm. po t.j.: 2026/846 od 2026-06-26 — art. 53, 264; przyszłe ujęte w t.j.: 2023/1860 [OD 2029-10-01: 2023/1860] — art. 66).
+**Akt:** PPSA (Prawo o postępowaniu przed sądami administracyjnymi) — t.j. Dz.U. 2026 poz. 143 (zm. po t.j.: 2026/846 od 2026-06-26 — art. 53, 264; przyszłe ujęte w t.j.: 2023/1860 [OD 2029-10-01: 2023/1860] — art. 66; 2020/2320 [OD 2029-10-01: 2020/2320] — art. 12b, 37, 37a, 46, 47, 48, 49a, 54, 65, 65a (dodany), 65b (dodany), 67, 70, 74a (uchylony), 75, 77, 83, 156).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (przegląd reform 2023–2026: treść i nowelizacje; wcześniej 2026-11-14; W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 

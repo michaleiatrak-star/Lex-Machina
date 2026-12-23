@@ -51,7 +51,7 @@ odesłania.
 ## 5. Ustalanie wysokości emerytur — art. 51–56
 
 Mapa operacyjna:
-- który system obliczeń ma zastosowanie;
+- który system obliczeń ma zastosowanie (emerytura z art. 24, tj. urodzonych po 31.12.1948 — według art. 25–26, nie art. 51–56);
 - podstawa wymiaru;
 - okresy uwzględniane;
 - wskaźniki i kwoty bazowe właściwe temporalnie;
@@ -63,7 +63,8 @@ Kwot nie utrwalaj w module jako „stałych”; pobieraj aktualne komunikaty.
 
 To wyjątki od zwykłego nabycia świadczenia. Nie przedstawiaj ich jako roszczenia
 spełnianego automatycznie po osiągnięciu standardowych przesłanek. Ustal organ,
-charakter uznaniowy/wyjątkowy oraz szczególną podstawę ustawową.
+charakter uznaniowy/wyjątkowy oraz szczególną podstawę ustawową: art. 82 — Prezes Rady Ministrów
+(decyzje ostateczne, ust. 1a), art. 83 — Prezes ZUS (środek: sekcja 12).
 
 ## 7. Granice wysokości — art. 85–87
 
@@ -77,7 +78,8 @@ Przy minimalnych/maksymalnych poziomach świadczeń sprawdź:
 
 Przy dwóch lub większej liczbie praw nie sumuj ich automatycznie.
 Ustal regułę zbiegu, możliwość wyboru oraz wyjątki wynikające z ustaw
-szczególnych (np. świadczenia mundurowe lub dodatkowe).
+szczególnych (np. świadczenia mundurowe lub dodatkowe) oraz z samej ustawy: art. 95a — renta rodzinna po małżonku i własne
+świadczenie wypłacane łącznie (jedno w całości, 25 % drugiego), z limitem trzykrotności najniższej emerytury.
 
 ## 9. Powstanie i ustanie prawa — art. 100–102
 
@@ -91,7 +93,8 @@ Oddziel:
 
 Przy aktywności zarobkowej świadczeniobiorcy ustal:
 - rodzaj emerytury/renty;
-- wiek/status świadczeniobiorcy;
+- wiek/status świadczeniobiorcy — po osiągnięciu 60 lat (kobiety) lub 65 lat (mężczyźni) progi przychodu emeryta nie dotyczą (art. 103 ust. 2);
+- czy rozwiązano stosunek pracy z dotychczasowym pracodawcą — bez tego emerytura jest zawieszona bez względu na wiek i przychód (art. 103a);
 - osiągany przychód i okres;
 - aktualne progi ogłaszane właściwymi komunikatami;
 - obowiązek informacyjny i rozliczenie.
@@ -111,7 +114,9 @@ Przy wniosku/decyzji:
 - właściwy organ i dokumenty;
 - obowiązki dowodowe;
 - decyzja ZUS;
-- odwołanie do sądu według KPC.
+- odwołanie do sądu według KPC;
+- wyjątek: od decyzji Prezesa ZUS o świadczeniu w drodze wyjątku (art. 83) odwołanie do sądu nie przysługuje — wniosek do Prezesa ZUS
+  o ponowne rozpatrzenie sprawy (art. 83 ust. 4 ustawy systemowej).
 
 ## 13. Połączenia
 

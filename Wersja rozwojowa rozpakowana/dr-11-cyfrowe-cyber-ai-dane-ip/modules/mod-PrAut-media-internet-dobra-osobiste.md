@@ -16,7 +16,7 @@ Status: moduł prawa polskiego klasy wzorcowej. Stan metodyczny: 2026-05-28. Źr
 - Prawo własności przemysłowej
 - ustawa o świadczeniu usług drogą elektroniczną
 - KC — dobra osobiste
-- DSA/akty UE stosowane w Polsce
+- DSA/akty UE stosowane w Polsce — hosting: wyłączenie odpowiedzialności art. 6 DSA (art. 12–15 USUDE uchylone od 2026-11-06), zgłoszenie treści art. 16 DSA; organy: Prezes UKE (koordynator), Prezes UOKiK, Przewodniczący KRRiT (art. 15a–15b USUDE)
 
 Nie cytuj literalnego brzmienia przepisu bez aktualnego sprawdzenia źródła. Przed użyciem artykułu ustal:
 

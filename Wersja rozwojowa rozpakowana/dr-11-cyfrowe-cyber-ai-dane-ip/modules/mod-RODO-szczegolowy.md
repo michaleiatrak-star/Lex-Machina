@@ -1,7 +1,7 @@
 # RODO i Ochrona Danych Osobowych — Szczegółowy Framework
 
 **Akt:** UODO (ustawa o ochronie danych osobowych) — t.j. Dz.U. 2019 poz. 1781 (zm. po t.j.: 2026/252 od 2026-04-03 — art. 104; 2026/548 od 2026-07-23 — art. 34; 2026/1003 od 2026-10-28 — art. 59a (dodany)).
-**Akt:** UInf (ustawa o informatyzacji działalności podmiotów realizujących zadania publiczne) — t.j. Dz.U. 2026 poz. 1241 (przyszłe ujęte w t.j.: 2020/2320 [OD 2029-10-01: 2020/2320] — art. 3 pkt 17 (uchylony), art. 3 pkt 20 (uchylony), art. 16 ust. 1a i 1b (uchylone), art. 16 ust. 3 pkt 1–3 (uchylone), art. 19a ust. 1a (uchylony)).
+**Akt:** UInf (ustawa o informatyzacji działalności podmiotów realizujących zadania publiczne) — t.j. Dz.U. 2026 poz. 1241 (przyszłe ujęte w t.j.: 2020/2320 [OD 2029-10-01: 2020/2320] — art. 3 pkt 17 (uchylony), art. 3 pkt 20 (uchylony), art. 16 ust. 1a i 1b (uchylone), art. 16 ust. 3 pkt 1–3 (uchylone), art. 19a ust. 1a (uchylony); 2025/1158 [OD 2027-02-23: 2025/1158] — art. 12k–12n (dodane), 13 ust. 1, 13 ust. 5 (dodany), 13b ust. 2, 14 ust. 1a i 1b (dodane), 14 ust. 2 (uchylony), 15 ust. 2, 15a ust. 4 i 6, 18, 18a (dodany), 19c ust. 1, 1a (dodany) i 2, 21).
 **Akt:** PrAut (ustawa o prawie autorskim i prawach pokrewnych) — t.j. Dz.U. 2025 poz. 24 (zm. po t.j.: 2026/1296 od 2026-11-06 — art. 22¹ ust. 3; 2026/1477 od 2026-11-10 — art. 35¹, 127² (dodany)).
 **Akt:** PrPras (Prawo prasowe) — t.j. Dz.U. 2018 poz. 1914.
 **Akt:** KP (Kodeks pracy) — t.j. Dz.U. 2026 poz. 1245.

@@ -2,7 +2,7 @@
 
 **Akt:** KC — t.j. Dz.U. 2026 poz. 795 (przyszłe: 2026/507 [OD 2028-11-01: 2026/507]); sprawdzone z t.j. w ELI 2026-12-18.
 **Akt:** KP — t.j. Dz.U. 2026 poz. 1245; sprawdzone z t.j. w ELI 2026-12-18.
-**Akt:** KPC — t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473 od 2026-07-08; 2026/830 od 2026-07-08; 2026/1003 od 2026-10-28; 2026/1046 od 2026-11-05; 2026/1296 od 2026-11-06; przyszłe: 2026/1608 [OD 2027-01-03: 2026/1608] — art. 477¹⁴); sprawdzone z t.j. w ELI 2026-12-18.
+**Akt:** KPC — t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473 od 2026-07-08; 2026/830 od 2026-07-08; 2026/1003 od 2026-10-28; 2026/1046 od 2026-11-05; 2026/1296 od 2026-11-06; przyszłe: 2026/1608 [OD 2027-01-03: 2026/1608] — art. 477¹⁴; przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] — art. 477⁹ § 2¹ i 3¹, 477¹⁴ § 4 (orzeczenia ZUS; przejściowy art. 38 ust. 2 ustawy 2026/26)); sprawdzone z t.j. w ELI 2026-12-18.
 **Akt:** UDWP (ustawa o dniach wolnych od pracy) — t.j. Dz.U. 2025 poz. 296; sprawdzone z t.j. w ELI 2026-12-18.
 **Akt:** UEP (ustawa o emeryturach pomostowych) — t.j. Dz.U. 2024 poz. 1696; sprawdzone z t.j. w ELI 2026-12-18.
 
