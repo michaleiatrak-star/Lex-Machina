@@ -49,7 +49,7 @@ ustawy o działalności leczniczej. KROK 2C (nowelizacje po t.j.) — przy spraw
 2. Chronologia leczenia.
 3. Identyfikacja punktu decydującego.
 4. Konsultacja prywatna/opinia wstępna.
-5. Wybór ścieżki: reklamacja, RPP, NFZ, komisja, sąd, prokuratura.
+5. Wybór ścieżki: reklamacja, RPP (w tym świadczenie kompensacyjne za zdarzenie medyczne w szpitalu przy leczeniu ze środków publicznych — wniosek w terminie roku od dowiedzenia się o szkodzie, najdłużej 3 lata od zdarzenia, art. 67q–67t UPP; nie wszczyna się go m.in. przy toczącym się procesie cywilnym, art. 67v), NFZ, sąd, prokuratura. Wojewódzkie komisje ds. zdarzeń medycznych zlikwidowano 1.07.2024 → `mod-ustawa-prawa-pacjenta-framework.md`.
 
 ---
 

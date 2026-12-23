@@ -181,6 +181,7 @@ Przed odpowiedzią lub pismem zastosuj:
 - [ ] Wersja temporalna: stan prawny na dzień zdarzenia i na dzień orzekania?
 - [ ] Właściwy organ (zarząd/decyzja/kontrola) ustalony?
 - [ ] Termin na odwołanie (14 dni) i na skargę do WSA (30 dni) obliczony?
+- [ ] Szkody łowieckie — inny tryb: odwołanie do nadleśniczego PGL LP 7 dni od PODPISANIA protokołu (art. 46d ust. 1 PrLow); decyzja nadleśniczego ostateczna (art. 46e ust. 2), dalej powództwo do sądu w 3 miesiące od doręczenia (art. 46e ust. 4), nie skarga do WSA → `mod-szkody-lowieckie-szacowanie-odszkodowanie.md`
 - [ ] Brzmienie przepisów ze źródeł, nie z pamięci modelu?
 - [ ] Ryzyka formalne i procesowe ocenione?
 

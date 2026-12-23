@@ -29,7 +29,7 @@ Nie cytuj literalnego brzmienia przepisu bez aktualnego sprawdzenia źródła. P
 - nadzór administracyjny
 - czynności referendarza
 - skarga na orzeczenie referendarza
-- kurator procesowy i rodzinny
+- kurator sądowy zawodowy i społeczny, dla dorosłych i rodzinny (art. 2 UKur); kurator procesowy (art. 69 KPC) to odrębna funkcja
 
 ## 3. Intake
 Ustal obowiązkowo:

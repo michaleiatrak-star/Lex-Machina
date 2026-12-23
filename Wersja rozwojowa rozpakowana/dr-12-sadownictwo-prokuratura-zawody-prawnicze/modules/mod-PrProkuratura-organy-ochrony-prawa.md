@@ -82,7 +82,7 @@ W sprawie statusowej ustal:
 - właściwy rzecznik i sąd dyscyplinarny;
 - środek zaskarżenia i ewentualną kontrolę Sądu Najwyższego według aktualnej ustawy.
 
-Kasacja lub inny nadzwyczajny środek do SN nie jest zwykłą „trzecią instancją”.
+Od orzeczenia sądu dyscyplinarnego drugiej instancji kasacja nie przysługuje (art. 163a § 1). Sąd Najwyższy (Izba Odpowiedzialności Zawodowej) jest sądem drugiej instancji, a w sprawach z art. 145 § 1 pkt 1 lit. b i § 1a także pierwszej. Wyjątek: gdy druga instancja ukarała mimo uniewinnienia lub umorzenia w pierwszej, służy odwołanie do innego składu tego sądu w 30 dni od doręczenia orzeczenia (art. 163a § 2–3).
 
 ## 8. EPPO — Prokuratura Europejska
 

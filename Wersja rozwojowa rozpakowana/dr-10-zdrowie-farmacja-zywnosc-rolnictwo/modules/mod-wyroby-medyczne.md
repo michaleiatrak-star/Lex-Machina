@@ -29,7 +29,8 @@ Rozporządzenie UE MDR 2017/745: obowiązuje bezpośrednio w Polsce
 Rozporządzenie UE IVDR 2017/746: wyroby do diagnostyki in vitro
 
 Organy: Prezes URPL (Urząd Rejestracji Produktów Leczniczych, Wyrobów
-        Medycznych i Produktów Biobójczych — rejestr, nadzór), GIF, inspekcja sanitarna
+        Medycznych i Produktów Biobójczych — organ właściwy i nadzór rynku, art. 3 ust. 1 UWM);
+        GIF, GIS i inne organy tylko współpracują i powiadamiają Prezesa Urzędu (art. 4)
 Rejestr wyrobów medycznych: EUDAMED (baza UE) oraz baza krajowa URPL
 
 Klasyfikacja (MDR):
@@ -52,7 +53,8 @@ Zdarzenia niepożądane i incydenty: obowiązek zgłoszenia do Prezesa URPL
 WYTWÓRCA:
   → System zarządzania jakością + dokumentacja techniczna
   → Ocena zgodności (samoocena lub z udziałem jednostki notyfikowanej — wg klasy)
-  → Oznakowanie CE — wymagane przed wprowadzeniem do obrotu w UE
+  → Oznakowanie CE — wymagane przed wprowadzeniem do obrotu w UE; WYJĄTEK: wyroby wykonane
+    na zamówienie i badane wyroby (art. 20 ust. 1 MDR)
   → System UDI: przypisanie unikalnego identyfikatora wyrobu + rejestracja w EUDAMED
   → Nadzór po wprowadzeniu do obrotu (PMS) — wszystkie klasy; raport PMS dla klasy I; okresowe raporty
     o bezpieczeństwie (PSUR) — dla klas IIa/IIb/III
@@ -69,6 +71,9 @@ WYTWÓRCA:
 IMPORTER / DYSTRYBUTOR:
   → Odrębne, własne obowiązki weryfikacyjne wynikające z MDR (rozdz. II) —
     kontrola oznakowania CE, dokumentacji, identyfikowalności
+  → DYSTRYBUTOR z siedzibą w RP: wpis do krajowego wykazu dystrybutorów Prezesa Urzędu — każdy
+    wyrób sprowadzony po raz pierwszy, 7 DNI od sprowadzenia pierwszego wyrobu na terytorium
+    RP (art. 21 ust. 2–5 UWM)
   → Weryfikuj aktualny zakres obowiązków w MDR przed powołaniem
 
 EUDAMED:

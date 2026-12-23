@@ -124,7 +124,7 @@ Wynik pracy modułu powinien mieć strukturę: stan faktyczny → kwalifikacja p
 ```
 Europejska Konwencja Praw Człowieka (EKPC):
   Dz.U. 1993 nr 61 poz. 284 ze zm. (ratyfikacja przez Polskę)
-  Protokoły: 1, 4, 6, 7, 11, 13, 14, 16 — weryfikuj ratyfikację każdego przez Polskę
+  Protokoły: 1, 4, 6, 7, 11, 13, 14, 15 (Dz.U. 2021 poz. 1879 — m.in. termin 4 miesięcy), 16 — weryfikuj ratyfikację każdego przez Polskę
   Źródło urzędowe: echr.coe.int + isap.sejm.gov.pl
   ✅ VER: isap.sejm.gov.pl 2026-06-07
 
@@ -132,7 +132,8 @@ Skarga do ETPC — warunki dopuszczalności (art. 34–35 EKPC):
   → Wyczerpanie krajowych środków odwoławczych
   → Termin 4 miesiące od ostatecznej decyzji krajowej (od 01.02.2022 — poprzednio 6 mies.)
   → Istotna niekorzyść (significant disadvantage) — art. 35 ust. 3b EKPC
-  → Brak anonimowości + brak res iudicata
+  → Brak anonimowości + sprawa nierozpatrzona już przez Trybunał i niepoddana innej procedurze międzynarodowej
+    (np. KPCz ONZ), chyba że skarga zawiera nowe, istotne informacje (art. 35 ust. 2 EKPC)
 
 Orzecznictwo ETPC wobec Polski — weryfikuj:
   → hudoc.echr.coe.int (baza HUDOC — wszystkie orzeczenia)
@@ -141,7 +142,8 @@ Orzecznictwo ETPC wobec Polski — weryfikuj:
 
 Karta Praw Podstawowych UE (KPP):
   Dz.Urz. UE C 202 z 7.06.2016, s. 389
-  Stosowanie: wyłącznie gdy państwo wdraża prawo UE (art. 51 ust. 1 KPP)
+  Stosowanie: instytucje, organy i jednostki organizacyjne UE oraz państwa członkowskie wyłącznie w zakresie,
+    w jakim stosują prawo UE (art. 51 ust. 1 KPP)
   ✅ VER: eur-lex.europa.eu 2026-06-07
 ```
 

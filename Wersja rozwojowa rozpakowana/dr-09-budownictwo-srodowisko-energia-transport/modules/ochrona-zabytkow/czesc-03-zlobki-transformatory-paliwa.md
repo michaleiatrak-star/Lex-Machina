@@ -33,7 +33,7 @@ POTRÓJNA KONTROLA PRZED OTWARCIEM (silniejsza niż zwykły obiekt
   2) żłobek — DECYZJĘ państwowego inspektora sanitarnego (sanepid);
      klub dziecięcy — pozytywną OPINIĘ wójta/burmistrza/prezydenta
      miasta; obie określają maksymalną liczbę miejsc
-  3) Wpis do REJESTRU ŻŁOBKÓW prowadzonego przez wójta/burmistrza/
+  3) Wpis do REJESTRU ŻŁOBKÓW I KLUBÓW DZIECIĘCYCH prowadzonego przez wójta/burmistrza/
      prezydenta miasta — DOPIERO po uzyskaniu dokumentów z pkt 1–2
   ⚠️ Decyzje/opinię wydaje się po zakończeniu robót i uzyskaniu
   pozwolenia na użytkowanie (zawiadomieniu bez sprzeciwu); brak
@@ -47,7 +47,10 @@ POWIERZCHNIA: minimalna zależna od LICZBY DZIECI:
 WYMOGI PRZECIWPOŻAROWE (szczegółowe, WYŻSZE niż przeciętny lokal
   usługowy):
   → ZASADA (§ 1 ust. 1): budynek/część spełnia WT i wymagania ppoż.
-    dla kategorii **ZL II**
+    dla kategorii **ZL II**; wymagania ppoż. można spełnić także przez
+    rozwiązania ZAMIENNE — zgoda komendanta wojewódzkiego PSP na wniosek
+    inwestora/właściciela z ekspertyzą techniczną (art. 6a ustawy o
+    ochronie przeciwpożarowej)
   → UPROSZCZENIE (§ 1 ust. 2–8) — lokal NIESPEŁNIAJĄCY tej zasady
     może działać, jeżeli ŁĄCZNIE: max **25 DZIECI**, pierwsza
     kondygnacja nadziemna, strefa pożarowa ZL nierozprzestrzeniająca
@@ -63,11 +66,15 @@ PRZEDSZKOLE W BUDYNKU MIESZKALNYM: dopuszczalne w WYDZIELONEJ części
   wydzielenia (nie jest to zakazane, ale wymaga dodatkowego
   dostosowania)
 
-⚠️ ROZRÓŻNIENIE PRAWNE: pełne rygory (jak wyżej) dotyczą
-  ZAREJESTROWANYCH żłobków/klubów dziecięcych/przedszkoli —
-  ISTNIEJE odrębna, ŁAGODNIEJSZA kategoria "innych form wychowania
-  przedszkolnego" (rozp. MEN z 28.08.2017) z NIŻSZYMI wymogami
-  lokalowymi — NIE myl tych dwóch reżimów przy doradzaniu klientowi
+⚠️ ROZRÓŻNIENIE PRAWNE: rygory jak wyżej dotyczą ŻŁOBKÓW i KLUBÓW
+  DZIECIĘCYCH (przedszkola — patrz OFICJALNA BAZA). ODRĘBNA kategoria
+  to "inne formy wychowania przedszkolnego" — punkty i zespoły (rozp.
+  MEN z 28.08.2017, t.j. Dz.U. 2020 poz. 1520): łatwiejsze UTWORZENIE
+  (pozytywne opinie sanepidu i komendanta PSP, § 2 pkt 1), ale wymogi
+  lokalowe NIE są niższe — te same 16 M²/2 M²/2,5 M² (§ 5 pkt 1), ZL II
+  albo uproszczenie do 25 dzieci (§ 4); w uproszczeniu w strefie
+  pożarowej lokalu nie może być innego przedszkola, punktu, zespołu ani
+  oddziału przedszkolnego (§ 4 ust. 2 pkt 9)
 
 PRZEPISY PRZEJŚCIOWE (§ 2 rozp. Dz.U. 2017 poz. 2379): żłobki/kluby
   UTWORZONE PRZED 1.01.2018 mogą działać na PRZEPISACH DOTYCHCZASOWYCH,
@@ -124,8 +131,11 @@ STACJA SŁUPOWA NAPOWIETRZNA: ⚠️ NIE JEST traktowana jako "budynek" w
   popularności w zabudowie miejskiej (łatwiejsza lokalizacja)
 
 LINIE ŚREDNIEGO NAPIĘCIA (zasilające stacje, 1-60 kV, najpowszechniej
-  15 kV w Polsce): odległość budynku od linii regulowana TYM SAMYM
-  rozporządzeniem — SPRAWDŹ AKTUALNE dane na geoportalu lokalnego
+  15 kV w Polsce): WT NIE określają odległości budynku od linii w
+  metrach — zakazują tylko sytuowania budynku z pomieszczeniami na
+  pobyt ludzi w strefie przekroczenia dopuszczalnego pola
+  elektromagnetycznego (§ 314 WT 2002, § 342 nowych WT); odległości
+  wynikają z norm PN i MPZP/WZ → część 4 — SPRAWDŹ AKTUALNE dane na geoportalu lokalnego
   Operatora Systemu Dystrybucyjnego (OSD) PRZED zakupem/budową
   działki — NIE polegaj na "plotkach" (cytat ze źródła: "zamiast
   ufać plotkom z grupy Budujemy się 2025, lepiej sprawdzić dane z
@@ -151,7 +161,9 @@ niepoparte konkretnym przepisem.
   24.07.2023 ws. warunków technicznych, jakim powinny odpowiadać bazy
   i stacje paliw płynnych oraz gazu płynnego i rurociągi przesyłowe —
   **Dz.U. 2023 poz. 1707** (w mocy od 9.09.2023; zastąpiło rozp. MG z
-  21.11.2005, t.j. Dz.U. 2014 poz. 1853)
+  21.11.2005, t.j. Dz.U. 2014 poz. 1853); stosuje się przy BUDOWIE i
+  PRZEBUDOWIE (§ 3 ust. 1) — odległości nie przenoś automatycznie na
+  stację istniejącą
 
 DEFINICJA: stacja paliw płynnych = obiekt budowlany OBEJMUJĄCY:
   budynek/pawilon, podziemne zbiorniki magazynowe, podziemne/

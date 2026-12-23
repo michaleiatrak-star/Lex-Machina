@@ -50,8 +50,9 @@ USŁUGI OBOWIĄZKOWE (katalog minimalny): praca socjalna, terapia
   możliwość kontaktu z duchownym zgodnie z wyznaniem, regularny
   kontakt z dyrektorem domu
 
-ZEZWOLENIE NA PROWADZENIE: wymaga określonych dokumentów (wg wzoru
-  wniosku), wydawane w trybie odrębnym od zwykłego zezwolenia na
+ZEZWOLENIE NA PROWADZENIE: WOJEWODA właściwy ze względu na położenie
+  domu (art. 57 ust. 1–2 ustawy o pomocy społecznej; także dla JST);
+  wymaga określonych dokumentów (wg wzoru wniosku), wydawane w trybie odrębnym od zwykłego zezwolenia na
   działalność gospodarczą — kontrola STANDARDU usług, nie tylko
   warunków lokalowych
 
@@ -61,8 +62,12 @@ ZEZWOLENIE NA PROWADZENIE: wymaga określonych dokumentów (wg wzoru
   `dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-dzialalnosc-lecznicza-pacjent.md`) — WYMOGI
   lokalowe/sanitarne WYNIKAJĄ z OGÓLNYCH przepisów dla podmiotów
   leczniczych (nie z odrębnej, specyficznej dla hospicjów normy
-  powierzchniowej analogicznej do DPS) — NIE ZNALEZIONO w tej sesji
-  dedykowanego rozporządzenia analogicznego do tego dla DPS — jeśli
+  powierzchniowej analogicznej do DPS) — sprawdź
+  rozp. MZ z 26.03.2019 ws. szczegółowych wymagań dla pomieszczeń i
+  urządzeń podmiotu leczniczego (t.j. Dz.U. 2022 poz. 402), a przy
+  świadczeniach finansowanych przez NFZ także rozp. MZ z 29.10.2013 ws.
+  świadczeń gwarantowanych z zakresu opieki paliatywnej i hospicyjnej
+  (t.j. Dz.U. 2022 poz. 262) — jeśli
   potrzebna GŁĘBSZA analiza wymogów hospicyjnych, WYMAGA odrębnego,
   dedykowanego wyszukiwania w przyszłej turze
 
@@ -135,9 +140,13 @@ ORIENTACYJNE WARTOŚCI ODLEGŁOŚCI IZOLACYJNEJ (pozioma, wg norm PN —
 
 SŁUŻEBNOŚĆ PRZESYŁU: jeśli linia/słup już istnieje na działce z
   ustanowioną służebnością — WŁAŚCICIEL NIE MOŻE żądać usunięcia; BEZ
-  ustanowionej służebności — właściciel MOŻE wnioskować o przesunięcie
-  linii LUB o odszkodowanie (patrz DR-02 dla pełnych szczegółów
-  cywilnoprawnych służebności przesyłu)
+  ustanowionej służebności — właściciel MOŻE żądać odpowiedniego
+  WYNAGRODZENIA w zamian za ustanowienie służebności (art. 305² § 2 KC)
+  albo usunięcia naruszeń (art. 222 § 2 KC); NAJPIERW sprawdź inny tytuł
+  przedsiębiorcy: decyzję ograniczającą korzystanie z nieruchomości
+  (art. 124 UGN i dawne odpowiedniki) oraz ZASIEDZENIE służebności (art.
+  292 KC; co do okresu sprzed 3.08.2008 — wyrok TK z 2.12.2025, P 10/16,
+  skutki sporne) → DR-02 `kc-zobowiazania/czesc-04-aneks-d-sluzebnosci.md`
 
 WOLNOSTOJĄCA STACJA TRANSFORMATOROWA (odrębny budynek, NIE wbudowana
   — uzupełnienie do sekcji 7 wyżej): odległość od INNYCH budynków

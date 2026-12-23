@@ -25,22 +25,27 @@ Dyrektywa UE + Rozp. Wykonawcze KE 2023/138 okreslaja 6 tematycznych kategorii:
   4. Dane statystyczne
   5. Dane o spolkach i ich wlascicielach
   6. Dane o mobilnosci
-Obowiazek: Udostepnienie bezplatnie przez API przez organy publiczne
+Obowiazek: Udostepnienie bezplatnie przez API (art. 25 ust. 1); oplaty moga nalozyc podmioty z art. 3 pkt 5
+  oraz muzea, biblioteki i archiwa (art. 25 ust. 2)
 ```
 
 ## Ponowne wykorzystywanie informacji sektora publicznego
 ```
-Definicja:   Uzywanie przez podmioty prywatne danych zebranych przez podmioty publ.
+Definicja:   Wykorzystywanie przez uzytkownikow (kazda osoba fizyczna, prawna lub jednostka) w jakimkolwiek celu,
+             z wyjatkiem wymiany miedzy podmiotami zobowiazanymi wylacznie dla zadan publicznych (art. 2 pkt 12 i 14)
 Warunki:     Podmiot publiczny nie moze ograniczac (wyj.: prywatnosc, tajemnica, IP)
 Oplaty:      Dozwolone w wyjatkowych wypadkach (koszt marginalny) lub wg rozporzadzenia
-Skargi:      Do organu wydajacego decyzje odmowna + skarga do WSA
+Skargi:      Odwolanie od decyzji (odmowa, warunki, oplaty) do ministra wlasciwego do spraw informatyzacji (art. 43 ust. 1),
+             potem skarga do WSA; w reszcie KPA i PPSA (art. 43 ust. 2-3)
 ```
 
 ## Portal danych
 ```
 dane.gov.pl - portal danych publicznych Polska
-Obowiazek:  Organy publiczne maja obowiazek rejestracji zbiorow danych
-Licencja:   CC0 lub CC-BY 4.0 jako standard dla danych publicznych
+Obowiazek:  Podmioty zobowiazane (bez podmiotow z art. 3 pkt 5) udostepniaja w portalu informacje o szczegolnym
+            znaczeniu dla innowacyjnosci lub spoleczenstwa informacyjnego albo ich metadane (art. 32 ust. 1-3)
+Licencja:   zasada to udostepnianie bezwarunkowe (art. 14 ust. 1); standardowe otwarte licencje sa fakultatywne (art. 15 ust. 3);
+            CC0 lub CC BY 4.0 wzglednie licencja rownowazna dotyczy danych o wysokiej wartosci (art. 4 ust. 3 rozp. 2023/138)
 ```
 
 ## Weryfikacja online

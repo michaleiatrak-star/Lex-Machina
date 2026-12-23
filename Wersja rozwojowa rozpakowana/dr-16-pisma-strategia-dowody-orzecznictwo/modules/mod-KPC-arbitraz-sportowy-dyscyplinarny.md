@@ -24,7 +24,7 @@ Podstawą jest ISAP. Brzmienie przepisu, Dz.U., status aktu, tekst jednolity, no
 Dyscyplinarki sportowe, licencje, członkostwo w klubie/związku, transfery, odpowiedzialność klubów, bezpieczeństwo imprez, kary regulaminowe, doping, arbitraż sportowy, status zawodnika i trenera.
 
 ## Organy i ścieżki instancyjne
-Klub, związek sportowy, komisje dyscyplinarne, POLADA, sądy polubowne/sportowe, sądy powszechne, organy administracji przy imprezach masowych.
+Klub, związek sportowy, komisje dyscyplinarne, POLADA i Panel Dyscyplinarny (doping; orzeka w obu instancjach), Trybunał Arbitrażowy do Spraw Sportu przy PKOl, Sąd Najwyższy, inne sądy polubowne, sądy powszechne, organy administracji przy imprezach masowych.
 
 ## Intake — pytania obowiązkowe
 
@@ -38,7 +38,7 @@ Klub, związek sportowy, komisje dyscyplinarne, POLADA, sądy polubowne/sportowe
 8. Jaki jest cel klienta: uchylenie aktu, odszkodowanie, zabezpieczenie, dostęp do informacji, wstrzymanie wykonania, odpowiedzialność osoby, dowód do innej sprawy?
 
 ## Procedura
-Najpierw ustal, czy źródłem obowiązku jest ustawa, statut, regulamin, umowa czy decyzja organu. Sprawdź drogę wewnątrzzwiązkową i dopuszczalność sądu powszechnego/arbitrażu. Przy dopingu i licencjach pilnuj terminów odwoławczych.
+Najpierw ustal, czy źródłem obowiązku jest ustawa, statut, regulamin, umowa czy decyzja organu. Sprawdź drogę wewnątrzzwiązkową i dopuszczalność sądu powszechnego/arbitrażu. Od ostatecznej decyzji dyscyplinarnej polskiego związku sportowego służy skarga do Trybunału Arbitrażowego do Spraw Sportu w 14 dni od doręczenia (art. 45a ust. 3, art. 45c USport; nie w sprawach technicznych reguł gry), a od jego orzeczenia skarga kasacyjna do SN w 30 dni, tylko przy rażącym naruszeniu prawa lub oczywistej niesłuszności (art. 45d ust. 2–3). Trybu tego nie stosuje się do dopingu (art. 45e). Przy dopingu i licencjach pilnuj terminów z właściwych reguł i regulaminów.
 
 ## Dowody
 Dowody: statut, regulamin, uchwała, decyzja komisji, protokoły zawodów, nagrania, raport sędziego, badania antydopingowe, kontrakt, korespondencja, potwierdzenia doręczeń.
