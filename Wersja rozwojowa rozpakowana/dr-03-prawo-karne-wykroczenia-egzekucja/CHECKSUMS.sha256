@@ -2,7 +2,7 @@ d5271ff87dafa9a59a2213ed2a04de33c7fd1c6cb5f8ac198c638dce389ddcfc  ./KATALOG-TJ.m
 15836be2de3de20adc410f676ab459f562f43da97966f666d2f012a308ab3150  ./MAPA-AKTOW.md
 87997b6a2385ed2002d50f985ffdb901e4da816ad1bd9efdbd91586ff4e0859b  ./MAPA-POKRYCIA.md
 7114bc8b687168e76fb874a553183db97691e69a7864d60a31f348a6e408dc3f  ./PORTABILITY-MANIFEST.md
-0d7298b4e9225889b2aeb9ae042c60a88eee2a168851a30c84016970d222370d  ./SKILL.md
+2d9431bbf299150f9d018538679ee91b7a398eedb8e143a7cdb3d3512f108d09  ./SKILL.md
 89ed3ca62a1e2340b89b8c4c5f9fcc52bf8119732cc3423b4d66c6d6b9fd8d80  ./WZORY-URZEDOWE.md
 d015e63761fe4291d6a7faa309515a05d52d9d0e65242b36d2693f056fef03b1  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
@@ -29,7 +29,7 @@ df67fb0ecd343e4b919b828eb4ecf5edf8c5f6887f8bd36ae4106e579f3b2284  ./modules/mod-
 de9d4020a82c262dcfd28947b4d4890aceac513b93ee8cf7d5c775c252dcfc31  ./modules/mod-KK-art222-226-ochrona-funkcjonariusza.md
 b1cb4aa0cefeff46bb487fd25b596e456265a18f864043cc0f2c9c4ee652cad7  ./modules/mod-KK-art228-231-korupcja-urzednicza.md
 b67520f7764ba62ea7a1cb1fee52df81afb3a0090f6e20dd73c5bf2b890294ab  ./modules/mod-KK-art233-244b-przeciwko-wymiarowi-sprawiedliwosci.md
-7123447250038d13984111c13fecdb48ad92dfd8156d7b18c20c39805ddca0dd  ./modules/mod-KK-art250a-korupcja-wyborcza.md
+02b6dc430ef7016b1d7c38cb9504e07abddabc365388d49556aae9561bcc1cac  ./modules/mod-KK-art250a-korupcja-wyborcza.md
 dad11daf95db21a3748233917c2be13878e7b8663018e73123722a5d465d9055  ./modules/mod-KK-art255b-patostreaming.md
 7217ae73e1b13edf549efc56368eeaea6ef5c8cfa47730967a84bfc3ad80f887  ./modules/mod-KK-art263-bron-nielegalna.md
 903b67151032f43bd071784b24942e5de60e09d34ec7e0c460b2ca91ecbfa52f  ./modules/mod-KK-art267-269c-cyberprzestepstwa.md
@@ -85,7 +85,7 @@ cbe80bd46847663faa82aa335ab1691a8152f63528f325f3212c0bd3b7f2eb56  ./modules/mod-
 d2c164bada1da129da53d11263faddae96ffc3ff35ffe3d8cc82efcf822495ce  ./modules/mod-ustawa-fundusz-pomocy-pokrzywdzonym.md
 af602cf50af3acab35d6265b474b412cc76f62c1ee5b64e908776f8d8097f193  ./modules/mod-ustawa-narkomania.md
 31380a42959b9871e04edddb613836aeb5661a6bdb988a6919ffed4195d8984f  ./modules/mod-ustawa-ochrona-pokrzywdzonego-swiadka.md
-30cb78f6cbb3475228cbc1fdf84c12d8938e003806761b30859dd7dd13c9f25c  ./modules/mod-ustawa-odpowiedzialnosc-podmiotow-zbiorowych.md
+d8c840169a564bcd2edd37878a92c27b198be73f1331933431384730f5f23ac0  ./modules/mod-ustawa-odpowiedzialnosc-podmiotow-zbiorowych.md
 86e8289bb50872e6ffd5c62180290b123986c67d0040626699e0fce5cec76d25  ./modules/mod-ustawa-oplaty-w-sprawach-karnych.md
-ae594b148c981cef743fbce6e97df2ca5f4b11add6ba6f8fa9c75a7a26b0be52  ./references/CHANGELOG.md
+ab2043c91e669c478527686312ff7858c4287c00e436b4be8ab9ded51cc825c1  ./references/CHANGELOG.md
 c537bcd52ab8b224148b204932e65753214dbef21468654ff293799339ba752d  ./references/HISTORIA-ZMIAN-PLIKOW.md

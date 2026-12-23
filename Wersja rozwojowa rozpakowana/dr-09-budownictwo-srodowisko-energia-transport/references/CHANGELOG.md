@@ -1,5 +1,6 @@
 # CHANGELOG — dr-09-budownictwo-srodowisko-energia-transport
 
+- 3.101 (2026-12-23): Uzupełnienia modułów: KRUS art. 16, podmioty zbiorowe art. 4a, sygnaliści, zdrowie zwierząt i schroniska, sumy kontrolne
 - 3.100 (2026-12-23): Weryfikacja sygnatur w źródłach alternatywnych: SN niedostępne w bazie, sądy powszechne, NSA i WSA; sprostowane tezy, daty i sygnatury
 - 3.99 (2026-12-23): Zakończenie przeglądu modułów DR: emerytury pomostowe (art. 5-11, 49), milczące umorzenie, nieważność decyzji, CRA, EES, TSUE C-396/24, sąd okręgowy w sprawach RODO, dostępność, PANA
 - 3.98 (2026-12-23): automatyczna aktualizacja numerów t.j. z ELI 2026-12-23: Prawo łowieckie 2023/1082 → 2025/539 (sam numer t.j.; treść przepisów nie porównywana)

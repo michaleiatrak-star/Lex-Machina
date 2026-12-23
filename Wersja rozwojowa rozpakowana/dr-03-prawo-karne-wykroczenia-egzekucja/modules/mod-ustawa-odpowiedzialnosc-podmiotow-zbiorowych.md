@@ -51,6 +51,7 @@ przed każdym powołaniem.
 Kluczowe planowane zmiany (jeśli uchwalona):
   → Wyeliminowanie wymogu wcześniejszego prawomocnego skazania osoby fizycznej
     (prejudykat) jako warunku odpowiedzialności podmiotu zbiorowego
+    (dziś nie obowiązuje tylko przy czynach przeciwko środowisku — art. 4a)
   → Odpowiedzialność za KAŻDE przestępstwo popełnione na korzyść podmiotu
     (obecnie: zamknięty katalog z art. 16)
   → 10-letni okres przedawnienia
@@ -70,15 +71,28 @@ Odpowiedzialność karna osób prawnych (spółek, fundacji, stowarzyszeń) za p
 popełnione przez: osobę fizyczną działającą w imieniu lub interesie podmiotu, organ,
 prokurenta, pełnomocnika lub pracownika — jeśli podmiot odniósł korzyść.
 
-Warunek (stan obecny, Dz.U. 2024 poz. 1822): wcześniejsze prawomocne skazanie sprawcy
-(lub umorzenie w wypadkach przewidzianych przez ustawę) — prejudykat. Katalog czynów
+Zasada — prejudykat (art. 4): czyn z art. 16 popełniony przez osobę z art. 3 musi potwierdzać
+prawomocny wyrok skazujący, wyrok warunkowo umarzający, orzeczenie o zezwoleniu na dobrowolne
+poddanie się odpowiedzialności albo sądowe umorzenie z powodu okoliczności wyłączającej ukaranie.
+
+⛔ WYJĄTEK (art. 4a): przy czynach z art. 16 ust. 1 pkt 8 (przeciwko środowisku) podmiot zbiorowy
+odpowiada NIEZALEŻNIE od wydania takiego wyroku lub orzeczenia; kara z art. 7a: 10 000 – 5 000 000 zł.
+Pkt 8 obejmuje rozdział XXII KK oraz przestępstwa z ustaw szczególnych w nim wymienionych (m.in.
+substancje chemiczne, GMO, ochrona przyrody, warstwa ozonowa, zanieczyszczanie morza) — odczytaj
+wyliczenie w ELI. Zarzut „brak prejudykatu” jest w tych sprawach bezskuteczny.
+
+Przesłanka po stronie podmiotu (art. 5), także przy art. 4a: co najmniej brak należytej staranności
+w wyborze lub nadzorze nad osobą z art. 3 pkt 2–3 albo organizacja, która nie zapewniała uniknięcia
+czynu osoby z art. 3 pkt 1 lub 3a, choć należyta staranność mogła je zapewnić.
+
+Katalog czynów
 zabronionych będących podstawą odpowiedzialności: zamknięty katalog w art. 16 ustawy
 (przestępstwa gospodarcze, przeciwko obrotowi pieniędzmi/papierami wartościowymi,
 łapownictwo, skarbowe i inne — WERYFIKUJ aktualną treść art. 16 w ELI (RZĄD 1), katalog
 regularnie rozszerzany nowelizacjami).
 
-⚠️ Wymóg prejudykatu może zostać USUNIĘTY planowaną dużą reformą (patrz ALERT
-poniżej) — sprawdź aktualny status projektu przed udzieleniem odpowiedzi o
+⚠️ Wymóg prejudykatu może zostać USUNIĘTY w całości planowaną dużą reformą (patrz ALERT
+powyżej) — sprawdź aktualny status projektu przed udzieleniem odpowiedzi o
 warunkach odpowiedzialności.
 
 ## Kary

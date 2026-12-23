@@ -1,6 +1,6 @@
 ---
 name: dr-01-ustroj-konstytucyjny-i-zrodla-prawa
-version: "3.46"
+version: "3.47"
 description: "Prawo konstytucyjne i ustrojowe: Konstytucja, organy państwa, TK, źródła prawa, legislacja i skarga konstytucyjna; analiza z aktualną weryfikacją źródeł."
 dependencies:
   requires:
@@ -191,7 +191,7 @@ prawo konstytucyjne / ustrojowe jest rzadko samodzielnym przedmiotem sprawy kanc
 
 **Brakujące akty — kandydaci do rozbudowy przy zwiększonym zapotrzebowaniu:**
 - Ustawa o dostępie do informacji publicznej (UDIP) — jest w DR-05 (mod-UDIP-...), tu niepotrzebna
-- Ordynacja wyborcza / Kodeks wyborczy — rozważyć mod-ustawa-kodeks-wyborczy.md jeśli pojawią się sprawy
+- Ordynacja wyborcza / Kodeks wyborczy — brak modułu, czytaj ELI: t.j. Dz.U. 2026 poz. 1261; korupcja wyborcza → `dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-art250a-korupcja-wyborcza.md`
 - Ustawa o finansowaniu kampanii wyborczych (PKW, PKW-odwołania) — niszowa, brak modułu, dodać przy zapotrzebowaniu
 - Ustawa o ochronie danych osobowych w sprawach wyborczych — marginalnie
 

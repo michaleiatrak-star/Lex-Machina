@@ -1,8 +1,8 @@
 76c913e688982ad106616640c0569abef4efc7f2fba1db2bdc4b490f844b787a  ./KATALOG-TJ.md
-3f6ea723bbfd4ecf69783a24c4fb1cc119b4d68ab30ea740783c665c28caca04  ./MAPA-AKTOW.md
+1e78a9745af78959e11cd3e8ca8cc704c6142115960194c3f8a746b1e4cc1475  ./MAPA-AKTOW.md
 c51e0247bbfb3b9377a8c8018bf6a3917f020a47b1579f1cc36ddf6b0e2782da  ./MAPA-POKRYCIA.md
 7c457e1307ad99afea550a549ede21895435a27f83e9063245575b7342edcca4  ./PORTABILITY-MANIFEST.md
-875b7b6b0ec4055fabfc6a349ffa16aace0c192de1cf9081f8450e341f988fd2  ./SKILL.md
+df82fe0df5c464e30f540f352ed67387c088405bf1bf03704acb9319deea35f5  ./SKILL.md
 eb63533a1bcbaacf53015c7383a52b4cd8ed67d6c8b96b1f99a35fcecfdbc6a6  ./WZORY-URZEDOWE.md
 0723118e130945c731bd069a055c853011fcada42c7815680bd87b474239c8c5  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
@@ -53,7 +53,7 @@ d1fa9b536c641a95dc2fb4e9fd8b30fcdf9373d3cd0f50678e074eeb37b95718  ./modules/mod-
 236f165ea049c424e8e31428f35d1c8be220e27446d86183dff7d97d280de310  ./modules/mod-ustawa-podatek-nieruchomosci-i-lokalne.md
 d0fbc96a1c633061d819c5bc47d8d791750f048928e0fe64e3c6c8db481eb56f  ./modules/mod-ustawa-podatek-wydobycie-kopalin.md
 e443749fd6bc1fe96474ef4621eab6386114d01e0361ef3fed22e4d05eced361  ./modules/mod-ustawa-podatek-wyrownawczy-Filar-2.md
-5764e663ec0a641ad61cf3f93484f935e338dbabaddbba1476d415d89bc203f4  ./modules/mod-ustawa-rachunkowosci.md
+6b62b5b73886843c5ee5dd33e1a81d8a9ba990d165504d69ff77586765ca76cd  ./modules/mod-ustawa-rachunkowosci.md
 4e64cb35bed8b4eead4a36a54a1d7e4fb871fbaa932132fa4cde6a7af1eaa9ab  ./modules/mod-ustawa-ryczalt-przychody.md
 8ad2973e49d2665a918b7e3d625f094521ca9713670a84e0a324a0d66878852a  ./modules/mod-ustawa-rynek-kapitalowy-fundusze.md
 244560d3203fb8529b4c595d276d20cdbec706829606704c2bc03994beec3b46  ./modules/mod-ustawa-uslugi-platnicze.md
@@ -80,5 +80,5 @@ dd4cd5366cad71e26ba1806c1c1f1a898c7a0e39de97865978b6f91ed814a490  ./modules/usta
 126725e9bd258af8abf86856af460d1754813bb9c846d0253162100b5f8ea512  ./modules/vat-podatek-od-towarow-i-uslug/part-06-grupa-zlozona.md
 96b0b7e6d97ec2eee1d0e3790763ad44fad0ec2d2a0aafb6404e60617d203450  ./references/BAZA-AKTOW-OKOLOAKCYZOWYCH.md
 917e190c5b7f72f753c2ca739edef6ca06b29e6a8e410d70bf7f7d605703c839  ./references/BAZA-AKTOW-OKOLOPODATKOWYCH.md
-ca28f5883659471cb4847ccf6baadcda732a4ae9865939ef38391b1c9f99a2fd  ./references/CHANGELOG.md
+050baa9735ef50000bbb3881f579bb7f1bf999c26f062650b41b417fb8980f4a  ./references/CHANGELOG.md
 0f04d7c347f094d44d41df4e026937cf23482a7e4ce7e3393ee611dad0c8e05a  ./references/HISTORIA-ZMIAN-PLIKOW.md

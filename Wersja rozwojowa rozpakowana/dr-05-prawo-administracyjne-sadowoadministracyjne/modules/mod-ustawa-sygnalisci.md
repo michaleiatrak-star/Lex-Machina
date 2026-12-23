@@ -30,7 +30,7 @@ Ustawa z 14.06.2024 r. o ochronie sygnalistów (Dz.U. 2024 poz. 928)
 ## 1. CORE
 
 ### Zakres tego modułu (DR-05)
-Ochrona sygnalisty zgłaszającego naruszenia: dobór kanału zgłoszenia (wewnętrzny / zewnętrzny / publiczny), prawa sygnalisty wobec organu i pracodawcy, ochrona przed działaniami odwetowymi (roszczenia, domniemanie), ścieżka procesowa gdy doszło do odwetu, pisma: zawiadomienie do RPO/PIP, pozew o odszkodowanie, zawiadomienie o przestępstwie.
+Ochrona sygnalisty zgłaszającego naruszenia: dobór kanału zgłoszenia (wewnętrzny / zewnętrzny / publiczny), prawa sygnalisty wobec organu i pracodawcy, ochrona przed działaniami odwetowymi (roszczenia, domniemanie), ścieżka procesowa gdy doszło do odwetu, pisma: zgłoszenie zewnętrzne do RPO lub właściwego organu publicznego, pozew o odszkodowanie, zawiadomienie o przestępstwie.
 
 ### Akty
 
@@ -135,7 +135,9 @@ OCHRONA MAJĄTKOWA SYGNALISTY (przy działaniach odwetowych):
 1. Zbierz dowody naruszenia ZANIM złożysz zgłoszenie — po zgłoszeniu dostęp może być utrudniony.
 2. Zachowaj potwierdzenie złożenia z datą.
 3. Dokumentuj każde działanie pracodawcy po zgłoszeniu — domniemanie odwetu działa na korzyść.
-4. Kanał zewnętrzny (RPO/PIP) daje pełną ochronę i jest bezpłatny.
+4. Kanał zewnętrzny to RPO albo organ publiczny właściwy w dziedzinie z art. 3 (art. 2 pkt 6 i 17);
+   daje ochronę bez wcześniejszego zgłoszenia wewnętrznego. ⛔ Zgłoszenie do PIP naruszenia samego prawa pracy
+   lub BHP NIE jest zgłoszeniem w rozumieniu ustawy — art. 3 ust. 1 nie wymienia tej dziedziny.
 5. Pozew o odszkodowanie → `pisma-procesowe-v3` (pismo złożone, wątek pracowniczy + ustawa).
 
 ---
@@ -148,7 +150,7 @@ OCHRONA MAJĄTKOWA SYGNALISTY (przy działaniach odwetowych):
 
 **Powiązania:**
 - `dr-04` → `mod-KP-prawo-pracy` — zwolnienie, roszczenia pracownicze
-- `dr-04` → `mod-ustawa-PIP-inspekcja-pracy` — PIP jako organ kontroli i kanał zewnętrzny
+- `dr-04` → `mod-ustawa-PIP-inspekcja-pracy` — skarga pracownicza i kontrola przestrzegania prawa pracy, także po odwecie; PIP nie jest kanałem zewnętrznym dla naruszeń prawa pracy
 - `dr-04` → `mod-KP-naduzycia-pracodawcy-limity-kary-degradacja` (dodane
   2026-07-17) — GDY odwet wobec sygnalisty przybiera formę DEGRADACJI:
   ten moduł (DR-05) dostarcza domniemanie odwetu, tamten (DR-04) dostarcza

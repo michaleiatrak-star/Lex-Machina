@@ -2,7 +2,7 @@
 66947d1effd4f213e6b19f89bbc9bcc5aeb6732936622f087ffb15225645fa95  ./MAPA-AKTOW.md
 3cb09f58ce76e2470dd5efdebe725c27337628a02e62807100c66a7226f6ea14  ./MAPA-POKRYCIA.md
 b98cd207fee28b302956c1019e3235e74c558cdb35e87764a20020e630672fdb  ./PORTABILITY-MANIFEST.md
-ac3767ced086b880ff220082f021e9c0057033b69e97971beb279c0b0debf6cb  ./SKILL.md
+b69b0c85770fccca78451274a8af674256390f728d503c73586a9d5690c42471  ./SKILL.md
 9ee1966319ea2b350010b74b2639a562fe192ee02e70df78c503dc5b3b8dabf2  ./WZORY-URZEDOWE.md
 a26e0ecdd82d926b5fbc5fdb70950895a2b41c69d18c97724274c1394341fae4  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
@@ -35,7 +35,7 @@ ef415d405275357eeaf1b57c44eef2a19c7df3939e8990bf16f9a256f7c048ab  ./modules/mod-
 f9ef59d36f71a26373e46bf3f669d3cbddb226188e3e4db4366e1ab30d72b46f  ./modules/mod-przepisy-wprowadzajace-DR09.md
 ffb10c3e52aa1f7f1b8a1c45f60f05aef94b94bf0e765b99405c7fb674be0642  ./modules/mod-srodowisko-wycinka-odpady-niebezpieczne-rekultywacja.md
 21321c8fc7ee3de0abe358d150dc45c6fbf55fe652699f0a624ae66c041a94e5  ./modules/mod-system-kaucyjny-opakowania.md
-e722b3f3de070008cfbae8ed77f5f5616da0d7f28dc2bffca52955fa468285e3  ./modules/mod-szkody-lowieckie-szacowanie-odszkodowanie.md
+d4f09be1f9533c10941f2ad109b53fcafebb57c0a0fd0fcbb22a8bdd34588e36  ./modules/mod-szkody-lowieckie-szacowanie-odszkodowanie.md
 5285d4fb5b57e3bebfcdc961ce2ecbbfa926ea1c3e4cac29ca597f02344a1826  ./modules/mod-umowa-przewozu-CMR-konwencje-przewozowe.md
 a17df92bd9b3f93b7ec740e6a4437de0a78cdc7d5f6535d3f888ebd334a4e183  ./modules/mod-ustawa-Krajowy-Zasob-Nieruchomosci.md
 3f3e15209f6a930f35754007d607fcff0f586eb23d33de6b5a7e9ece75afa491  ./modules/mod-ustawa-OOS-oceny-srodowiskowe.md
@@ -60,5 +60,5 @@ e9792047d5e4b55f38e6cfa931a35b7865383a4caa67029f7bc3b68540dc5fb9  ./modules/ochr
 f6f02803715731a8074912f66d216cbc09c65b95c0a8633724e5a1f69697b445  ./modules/ochrona-zabytkow/czesc-04-dps-linie-napowietrzne.md
 57a5c38ecc3435ce832ea333037f7af263dd79973ac50368f63e923092cbd577  ./modules/ochrona-zabytkow/czesc-05-plac-zabaw-mikrokawalerki.md
 8368735a4028fa8aa4d5f4e279e1080fec70f9e1497d24024b67265c736f2976  ./modules/ochrona-zabytkow/czesc-06-parking-przeksztalcenie-cross.md
-48258400cb859fbd0ddea92d7b3b757db479ac92f039f75db4a54f6d11d36574  ./references/CHANGELOG.md
+9baa875f772de55fe3c7885a7287d05a8ed263c2f56caad577b8bee35cc5fedd  ./references/CHANGELOG.md
 abe6aa1f0c7be329d8f30b4e26b575581c1ed0421413f61d72d7af313e414223  ./references/HISTORIA-ZMIAN-PLIKOW.md

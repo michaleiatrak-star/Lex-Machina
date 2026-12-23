@@ -221,6 +221,18 @@ będącego dzierżawcą obwodu, którego dotyczy postępowanie; stosuje się
 odpowiednio art. 24 §3 i §4 KPA. **To najmocniejszy zarzut proceduralny
 w tym trybie — sprawdzaj przynależność orzekającego w KAŻDEJ sprawie.**
 
+### ⭐ GDY KOŁO NIE PŁACI — odpowiedzialność PZŁ (art. 33 ust. 2a–2d)
+
+```
+□ Koło w LIKWIDACJI, majątek nie wystarcza na odszkodowania z art. 46 ust. 1 → odpowiada PZŁ (ust. 2a);
+  regres PZŁ do członków zarządu koła, chyba że wykażą brak winy (ust. 2c)
+□ Koło UCHYBIŁO TERMINOWI wypłaty z art. 46c ust. 8 albo art. 46e ust. 3 → PZŁ odpowiada SOLIDARNIE
+  z kołem (ust. 2b); regres PZŁ do koła (ust. 2d)
+□ Skutek dla pozwu: po upływie 30 dni pozywaj koło ORAZ PZŁ (art. 366 KC)
+□ Zakres: tylko zobowiązania KÓŁ łowieckich — nie innych dzierżawców ani zarządców obwodu
+```
+Status koła i nadzór → `mod-lowieckie-PZL-kola-nadzor-ministra.md`.
+
 ---
 
 ## 6. WYŁĄCZENIA ODPOWIEDZIALNOŚCI (art. 48) — bramka obrony dzierżawcy
@@ -311,7 +323,8 @@ powództwo do sądu: 3 MIESIĄCE             wypłata: 30 dni od doręczenia dec
 □ Czy nie upłynęły 3 MIESIĄCE na powództwo (art. 46e ust. 4) — sąd CYWILNY,
   nie administracyjny
 □ Czy wypłacono odszkodowanie w terminie 30 dni — jeśli nie, odsetki
-  ustawowe za opóźnienie (art. 481 KC) → `dr-02`
+  ustawowe za opóźnienie (art. 481 KC) → `dr-02`; przy kole łowieckim także
+  odpowiedzialność solidarna PZŁ (art. 33 ust. 2b)
 ```
 
 ---
