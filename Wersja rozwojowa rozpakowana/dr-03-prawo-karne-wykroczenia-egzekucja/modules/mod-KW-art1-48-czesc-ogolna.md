@@ -22,7 +22,7 @@ wykroczeniowej (rekomendacja priorytetowa #2 raportu pokrycia KW,
 **Akt:** Kodeks wykroczeń — ustawa z 20.05.1971 r., **t.j. Dz.U. 2026 poz.
 1372**, który obejmuje m.in. zmiany z Dz.U. 2025 poz. 1872 (ustawa z
 4.12.2025 — poprawa bezpieczeństwa ruchu drogowego) i Dz.U. 2025 poz. 1814
-(ustawa z 7.11.2025 — KW i KPSW). Poprzedni t.j.: Dz.U. 2025 poz. 734.
+(ustawa z 7.11.2025 — KW i KPSW). Zastąpił tekst z 2025 r. (poz. 734).
 ✅ VER: isap.sejm.gov.pl (WDU20250000734, WDU20250001814), api.sejm.gov.pl,
 infor.pl, prawo.pl, dziennikustaw.gov.pl — 2026-08-14 (F-67)
 
