@@ -1,6 +1,6 @@
 ---
 name: prawny-router-v3
-version: "3.88"
+version: "3.89"
 type: orchestration
 status: production
 entrypoint: SKILL.md
@@ -120,7 +120,8 @@ required_modules:
   - shared/MOD-REM-GATE.md
   - dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-kwalifikator-karnomaterialny.md
 changelog: |
-  Wersja bieżąca: 3.88 (2026-12-23): Wyłączenie dostępu dla Fundacji Siepomaga i kont w domenie siepomaga.pl (początek sekcji ŁADOWANE ZAWSZE)
+  Wersja bieżąca: 3.89 (2026-12-23): Pakiet prawa Rwandy (jurysdykcje/rwanda): router UP-5 wskazuje pakiet kraju, test T61 kontroluje pakiety innych krajów
+  3.88 (2026-12-23): Wyłączenie dostępu dla Fundacji Siepomaga i kont w domenie siepomaga.pl (początek sekcji ŁADOWANE ZAWSZE)
   3.87 (2026-12-22): Jeden próg porcjowania dowodów (16, od 30 zgoda na plan), poprawka językowa nie otwiera kroków pisma, próba, segregator i wsparcie na sali na żądanie, stały porządek kroków przewodnika
   3.86 (2026-12-22): PRZEGLĄD ŚCIEŻEK: spójne kroki i checkpointy, zasada wtrąceń (CP-GATE §3D), naprawa odesłań
   3.85 (2026-12-19): [1]: typy umów będące dokumentem do pracy bez czasownika (NDA, franczyza, licencja, kontrakt menedżerski, umowa powierzenia, polityka prywatności, podwykonawca, ugoda pozasądowa)
@@ -240,7 +241,7 @@ UP-2: ELI PIERWSZY — kanon E-1…E-5 (JUR:hierarchia-zrodel):
 UP-3: Sprawy karne → KROK1-detekcja.md kieruje do dr-03; kwalifikacja przez
          view dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-kwalifikator-karnomaterialny.md
 UP-4: HYBRID-VALIDATION przed każdym .docx
-UP-5: Zagraniczne → pomiń prawo-polskie-v2 + ISAP (rodzina common law / system mieszany: także shared/RODZINA-PRAWA-COMMON-LAW.md, CL-1…CL-7; rodzina nordycka: shared/RODZINA-PRAWA-NORDYCKIE.md, NR-1…NR-6); wczytaj
+UP-5: Zagraniczne → pomiń prawo-polskie-v2 + ISAP; jest pakiet kraju (`jurysdykcje/<kraj>/`; Rwanda → `prawo-rwandyjskie/SKILL.md`) → wczytaj jego fasadę, dziedzinę i moduł (rodzina common law / system mieszany: także shared/RODZINA-PRAWA-COMMON-LAW.md, CL-1…CL-7; rodzina nordycka: shared/RODZINA-PRAWA-NORDYCKIE.md, NR-1…NR-6); wczytaj
          shared/MIEDZYNARODOWE-GATES.md + shared/HIERARCHIA-ZRODEL-MIEDZYNARODOWE.md;
          PODMIANA BRAMEK: OŚ-GATE→MG-1 (ratyfikacja i zakres), WYJ-GATE→MG-2
          (wykładnia KWPT art. 31-33). ⛔ CN-GATE i REM-GATE NIE są podmieniane —

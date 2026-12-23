@@ -73,7 +73,8 @@ def find_md_files(repo_root: Path):
 def build_skill_index(repo_root: Path):
     """Mapuj semantyczną nazwę skilla na katalog pakietu o nazwie technicznej."""
     index = {}
-    for skill_md in repo_root.glob("*/SKILL.md"):
+    # Skille główne i pakiety innych krajów (jurysdykcje/<kraj>/<skill>).
+    for skill_md in (*repo_root.glob("*/SKILL.md"), *repo_root.glob("jurysdykcje/*/*/SKILL.md")):
         try:
             head = skill_md.read_text(encoding="utf-8", errors="strict")[:4000]
         except OSError:

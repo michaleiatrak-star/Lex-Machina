@@ -4,7 +4,7 @@ description: "Audyt jakości, spójności i bezpieczeństwa systemu prawnych ski
 dependencies:
   requires:
     - shared
-version: "6.320"   # zawsze w cudzysłowie (6.10 bez niego = float 6.1)
+version: "6.321"   # zawsze w cudzysłowie (6.10 bez niego = float 6.1)
 type: governance-audit
 compatibility: "host-neutral; file read/write, fresh legal-source lookup and optional archive/UI operations mapped by the runtime adapter"
 entrypoint: SKILL.md
@@ -88,6 +88,7 @@ scripts:
   - scripts/check_tabele_satelickie.py
   - scripts/check_podmiana_aktu.py
   - scripts/check_jurysdykcja.py
+  - scripts/check_jurysdykcje_krajow.py
   - scripts/check_gauntlet_akceptacja.py
   - scripts/mapa_jurysdykcji.py
   - scripts/check_widmowe_pokrycie.py
@@ -1379,4 +1380,4 @@ audyt-systemu-v4/                               ← 89 plików (stan 2026-09-09b
 
 ---
 
-*Wersja: 6.320 | Ostatnia aktualizacja: 2026-12-23 (T28)), test różnicowy artyku). Stopkę aktualizuj razem z polem `version`.*
+*Wersja: 6.321 | Ostatnia aktualizacja: 2026-12-23 (Pakiet prawa Rwandy (jurysdykcje/rwanda))), test różnicowy artyku). Stopkę aktualizuj razem z polem `version`.*

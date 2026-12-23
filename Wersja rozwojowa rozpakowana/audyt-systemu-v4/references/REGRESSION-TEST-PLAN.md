@@ -1429,3 +1429,11 @@ z nazwą wiersza i modułu. Pilot E2: `analizator-dowodow-v3/modules/MD5-terminy
 Zachowania modelu nie da się sprawdzić offline; test pilnuje kontraktu i pokazuje listę luk w każdym przebiegu.
 Stan 2026-11-11 po E6: pokryte 35, częściowo 3, luka 0. Izolację recenzenta (T16/T17) w aplikacji sprawdza
 lex-runtime `independent-review.test.ts`. Mutacja w T49: usunięta reguła „nigdy pytanie w starej sesji”.
+
+## T61 — pakiety prawa innych krajów `jurysdykcje/<kraj>/` (dodany 2026-12-23, pakiet Rwandy)
+
+| Test | Co sprawdza | Waga | Uruchomienie |
+|---|---|---|---|
+| T61 | (A) fasada z `JURYSDYKCJA.md`: pola dostawcy, klucze o nazwach z manifestu PL, moduły na dysku, prefiks dziedzin; (B) każdy skill: frontmatter i do 200 plików; (C) dziedzina: mapa aktów, rejestr modułów zgodny z katalogiem, moduł do 1000 wierszy; (D) moduł: tabela „Akty” z adresem źródła i skrót każdego odwołania; (E) brak polskich źródeł i skilli `dr-NN` w pakiecie innego kraju; (F) istniejące ścieżki do modułów | WYSOKI (BLOKER) | `python3 scripts/check_jurysdykcje_krajow.py [katalog_skilli]` |
+
+Kontrola jest offline: nie porównuje przepisów ze źródłem. Mutacje w T49: odwołanie do aktu spoza tabeli i klucz `JUR:` bez modułu.
