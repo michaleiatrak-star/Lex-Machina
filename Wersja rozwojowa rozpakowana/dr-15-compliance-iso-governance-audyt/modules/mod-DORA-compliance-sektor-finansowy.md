@@ -19,8 +19,8 @@ Powiązane akty krajowe weryfikuj w ELI (RZĄD 1).
   [VER: eba.europa.eu, esma.europa.eu, eiopa.europa.eu — aktualne RTS/ITS]
 - Ustawa o krajowym systemie cyberbezpieczeństwa (KSC) — t.j. Dz.U. 2026 poz. 20, zm. Dz.U. 2026 poz. 252 (implementacja NIS2: podmioty kluczowe i ważne; ELI 2026-12-03; „2024 poz. 1226” nieaktualne — zgł. #168)
   [WYMAGA WERYFIKACJI RZĄD 1: isap.sejm.gov.pl — nakładanie DORA/NIS2/KSC]
-- Ustawa o nadzorze nad rynkiem finansowym — Dz.U. 2024 poz. 724 ze zm.
-  [WYMAGA WERYFIKACJI RZĄD 1]
+- Ustawa o nadzorze nad rynkiem finansowym (UNRF) — t.j. Dz.U. 2026 poz. 935; DORA: rozdz. z art. 18za–18zm
+  (18zg zgłoszenia, 18zi umowy ICT, 18zk TLPT, 18zm kary)
 - Dyrektywa NIS2 — Dyrektywa (UE) 2022/2555 — powiązana, ale nie tożsama z DORA
   [VER: eur-lex.europa.eu]
 
@@ -35,7 +35,7 @@ czy podmiot należy do kategorii objętej obowiązkiem.
   giełdy, instytucje płatnicze, dostawcy kryptoaktywów (MiCA), dostawcy usług finansowych
 - Zarządzanie ryzykiem ICT (filar 1) — polityki, procedury, systemy
 - Zarządzanie incydentami ICT (filar 2) — klasyfikacja, raportowanie do KNF
-- Testy odporności cyfrowej (filar 3) — TLPT dla znaczących podmiotów
+- Testy odporności cyfrowej (filar 3) — TLPT dla podmiotów wskazanych decyzją KNF
 - Ryzyko dostawców ICT zewnętrznych (filar 4) — umowy, rejestr, due diligence
 - Wymiana informacji (filar 5) — uczestnictwo w platformach wymiany
 - Raportowanie do organu nadzorczego (KNF) — terminy 4 h (max 24 h od wiedzy) / 72 h / miesiąc
@@ -46,8 +46,10 @@ czy podmiot należy do kategorii objętej obowiązkiem.
 ## 3. Intake — ustal obowiązkowo
 
 1. Jakiego rodzaju podmiot finansowy — bank, ubezpieczyciel, firma inwestycyjna, instytucja
-   płatnicza, CASP (kryptoaktywa), inny? Czy podmiot jest objęty DORA (art. 2 DORA)?
-2. Czy podmiot jest klasyfikowany jako „znaczący" (significant) — podlegający TLPT?
+   płatnicza, CASP (kryptoaktywa), inny? Czy podmiot jest objęty DORA (art. 2 DORA), czy wyłączony (art. 2
+   ust. 3: m.in. pośrednicy ubezpieczeniowi z sektora MŚP, małe zakłady ubezpieczeń, mali ZAFI), czy ma
+   uproszczone ramy ryzyka ICT (art. 16)?
+2. Czy KNF wskazała podmiot decyzją jako obowiązany do TLPT (art. 18zk ust. 1 UNRF, art. 26 ust. 8 DORA)?
 3. Jaki filar DORA dotyczy sprawy: zarządzanie ryzykiem ICT / incydent / testy / dostawcy / wymiana?
 4. Czy doszło do incydentu ICT — kiedy, jaki charakter, czy zgłoszono do KNF i w jakim terminie?
 5. Czy toczą się lub grożą działania nadzorcze ze strony KNF lub ESAs?
@@ -92,16 +94,20 @@ Powiadamianie klientów: jeśli incydent dotyczy interesów finansowych
 
 ### Filar 3 — Testy odporności cyfrowej (art. 24–27)
 ```
-Podstawowe testy: WSZYSTKIE podmioty → testy roczne (pentesty, skanowanie podatności)
-TLPT (Threat-Led Penetration Testing): TYLKO znaczące podmioty → co 3 lata
+Podstawowe testy: co najmniej raz w roku systemy wspierające krytyczne lub istotne funkcje — podmioty inne
+  niż mikroprzedsiębiorstwa (art. 24 ust. 6); mikroprzedsiębiorstwa — podejście oparte na ryzyku (art. 25 ust. 3)
+TLPT (Threat-Led Penetration Testing): TYLKO podmioty wskazane decyzją KNF → co najmniej co 3 lata;
+  nie mikroprzedsiębiorstwa ani podmioty z art. 16 (art. 26 ust. 1)
 Metodologia TLPT: TIBER-EU — weryfikuj aktualne wytyczne EBA/ECB
 ```
 
 ### Filar 4 — Ryzyko dostawców ICT (art. 28–44)
 ```
 Rejestr dostawców ICT: obowiązkowy dla wszystkich podmiotów
-Due diligence przed zawarciem umowy
-Klauzule obowiązkowe w umowach (art. 30):
+Due diligence przed zawarciem umowy; o planowanej umowie na usługi wspierające krytyczne lub istotne funkcje
+  KNF informuje się najpóźniej 14 dni przed związaniem się nią (art. 28 ust. 3 DORA, art. 18zi ust. 1 pkt 2 UNRF)
+Klauzule obowiązkowe w umowach (art. 30: ust. 2 — każda umowa ICT; ust. 3 — dodatkowo przy funkcjach krytycznych
+lub istotnych: m.in. pełny audyt, strategia wyjścia, udział w TLPT):
   - opis usług, SLA, lokalizacja przetwarzania danych
   - prawa kontroli i audytu
   - warunki rozwiązania, plan wyjścia
@@ -120,7 +126,7 @@ Warunek: poufność, ochrona danych, bez uszczerbku dla postępowań
 ### Ścieżka — incydent ICT
 ```
 Zdarzenie ICT → Wykrycie i klasyfikacja (czy to "poważny incydent"?) →
-→ [jeśli poważny] Zgłoszenie wstępne do KNF (4h) →
+→ [jeśli poważny] Zgłoszenie wstępne do KNF (4 h od klasyfikacji, nie później niż 24 h od wiedzy) →
 → Raport pośredni (72h) → Raport końcowy (1 miesiąc) →
 → Powiadomienie klientów (jeśli wymagane) →
 → Analiza przyczyn źródłowych → Działania naprawcze →
@@ -131,7 +137,8 @@ Zdarzenie ICT → Wykrycie i klasyfikacja (czy to "poważny incydent"?) →
 ```
 Wszczęcie postępowania przez KNF → Żądanie wyjaśnień →
 → Prawo do bycia wysłuchanym → Decyzja KNF →
-→ Odwołanie do organu wyższego stopnia / WSA →
+→ Wniosek do KNF o ponowne rozpatrzenie sprawy (art. 11 ust. 6 UNRF, art. 127 § 3 KPA) i skarga do WSA →
+  (nakaz i zakaz pełnienia funkcji są natychmiast wykonalne — art. 18zm ust. 4 UNRF)
 → NSA (jeśli zaskarżenie wyroku WSA)
 ```
 
@@ -139,7 +146,7 @@ Wszczęcie postępowania przez KNF → Żądanie wyjaśnień →
 ```
 Naruszenie SLA / klauzul DORA → Wezwanie do naprawy →
 → Rozwiązanie umowy (plan wyjścia!) →
-→ Powiadomienie KNF (jeśli dostawca krytyczny) →
+→ Informacja dla KNF o nowej umowie, jeśli usługa wspiera funkcję krytyczną lub istotną (min. 14 dni przed) →
 → Postępowanie cywilne / arbitraż
 ```
 
@@ -147,11 +154,12 @@ Naruszenie SLA / klauzul DORA → Wezwanie do naprawy →
 
 Sprawdź:
 - czy podmiot jest w zakresie podmiotowym DORA (art. 2),
-- aktualną klasyfikację (znaczący / nieznaczący) — wpływa na zakres TLPT,
-- termin raportowania incydentu (4h od klasyfikacji — nie od wykrycia),
+- czy jest decyzja KNF o obowiązku TLPT (art. 18zk UNRF),
+- termin raportowania incydentu (4 h od klasyfikacji, ale nie później niż 24 h od dowiedzenia się; gdy klasyfikacja
+  nastąpiła po 24 h — 4 h od niej, art. 5 ust. 2 rozp. 2025/301),
 - kompletność rejestru dostawców ICT,
 - czy umowy z dostawcami zawierają wszystkie klauzule z art. 30,
-- nakładanie z NIS2/KSC — który reżim jest surowszy w danym aspekcie,
+- nakładanie z NIS2/KSC — DORA jest aktem sektorowym i ma pierwszeństwo (art. 1 ust. 2 DORA, art. 8i KSC),
 - właściwość organu: KNF dla podmiotów krajowych / ESAs dla CTPP.
 
 ## 7. Matryca dowodowa
@@ -168,10 +176,10 @@ Sprawdź:
 
 | Zarzut KNF | Kontrargument |
 |---|---|
-| Opóźnione zgłoszenie incydentu | Wykazać moment klasyfikacji jako "poważny" — termin biegnie od klasyfikacji, nie wykrycia |
+| Opóźnione zgłoszenie incydentu | Wykazać moment dowiedzenia się i klasyfikacji: 4 h od klasyfikacji i 24 h od wiedzy (łącznie); 4 h od klasyfikacji samodzielnie tylko, gdy nastąpiła po 24 h (art. 5 ust. 2 rozp. 2025/301) |
 | Brak klauzul DORA w umowach | Umowy zawarte przed 17.01.2025 — DORA NIE ma przepisu przejściowego dla starych umów (art. 64: stosowanie od 17.01.2025); wykaż plan i postęp renegocjacji |
 | Brak rejestru dostawców ICT | Rejestr istnieje — wykazać datę wdrożenia i zakres |
-| TLPT nie przeprowadzony | Czy podmiot jest "znaczący"? Klasyfikacja może być kwestionowana |
+| TLPT nie przeprowadzony | Czy KNF wydała decyzję o obowiązku TLPT (art. 18zk ust. 1 UNRF)? Bez niej obowiązku nie ma |
 | CMS papierowy bez wdrożenia | Wykazać dowody rzeczywistego wdrożenia: szkolenia, incydenty obsłużone, audyty |
 
 ## 9. Strategia
@@ -183,7 +191,8 @@ Priorytety:
 3. Przy incydencie — odtwórz dokładną chronologię: wykrycie → klasyfikacja → zgłoszenie,
 4. Przy postępowaniu nadzorczym — zgromadź dowody rzeczywistego (nie tylko formalnego) wdrożenia,
 5. Przy umowach z dostawcami — stare umowy też muszą spełniać art. 30 (brak okresu przejściowego); plan renegocjacji,
-6. Oceń nakładanie z NIS2/KSC — zastosuj reżim surowszy lub skonsultuj z KNF,
+6. Oceń nakładanie z NIS2/KSC — do ryzyka ICT i incydentów stosuj DORA; z KSC pozostają m.in. przepisy wskazane w art. 8i
+   (np. wpis do wykazu),
 7. Przygotuj plan wyjścia od dostawcy ICT jako element due diligence.
 
 ## 10. Orzecznictwo i praktyka nadzorcza
@@ -201,11 +210,11 @@ Szukaj w:
 
 | Ryzyko | Opis | Mitygacja |
 |---|---|---|
-| Opóźnione raportowanie incydentu | Sankcja KNF; potencjalnie ESAs | Automatyczny trigger w SOC: klasyfikacja → zgłoszenie |
+| Opóźnione raportowanie incydentu | Kara KNF do 20 869 500 zł lub 10% rocznego przychodu, członek zarządu do 3 042 410 zł (art. 18zm UNRF); ESAs nadzorują tylko kluczowych dostawców ICT | Automatyczny trigger w SOC: klasyfikacja → zgłoszenie |
 | Luki w umowach z dostawcami | Naruszenie art. 30; odpowiedzialność przy incydencie | Audyt umów + plan renegocjacji |
 | Brak planu wyjścia od dostawcy ICT | Krytyczna zależność; naruszenie art. 28 | Opracować plan wyjścia jako element umowy |
 | Nakładanie NIS2/DORA — luki | Niespójne wdrożenie obu reżimów | Zintegrowany program compliance |
-| Kwalifikacja jako "znaczący" — TLPT | Brak testu = naruszenie art. 26 | Monitorować progi klasyfikacji |
+| Decyzja KNF o obowiązku TLPT | Brak testu = naruszenie art. 26 | Program testów po doręczeniu decyzji (art. 18zk UNRF) |
 | Stare umowy ICT bez klauzul DORA | Naruszenie art. 30 od 17.01.2025 | Harmonogram renegocjacji |
 
 ## 12. Quality gate

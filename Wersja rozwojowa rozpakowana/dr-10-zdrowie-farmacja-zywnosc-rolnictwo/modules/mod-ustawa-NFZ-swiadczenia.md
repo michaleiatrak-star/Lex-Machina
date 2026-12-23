@@ -22,15 +22,24 @@ Ubezpieczeni:     Pracownicy, zleceniobiorcy, przedsiebiorcy, bezrobotni (z UP)
                   nieprowadzacy pozarolniczej dzialalnosci gospodarczej
                   (art. 66 ust. 1 pkt 28e, art. 73 pkt 10d, art. 75 ust. 11b, art. 81 ust. 8 pkt 9e,
                   art. 86 ust. 1 pkt 9b — w brzmieniu od 2026-12-10, 2026/1556)
-Skladka:          9% od wynagrodzenia brutto (pracownik) - via ZUS
-Nieubezpieczeni:  Moga dobrowolnie przystapic za oplaata lub korzystac z pomocy spolecznej
-Dzieci do 18 lat: Z mocy prawa objete opiek
+Skladka:          9% podstawy wymiaru (art. 79 ust. 1); u pracownika podstawa = przychod pomniejszony
+                  o jego skladki emerytalna, rentowa i chorobowa (art. 81 ust. 6) - via ZUS
+Nieubezpieczeni:  Moga ubezpieczyc sie dobrowolnie na wniosek w NFZ (art. 68): skladka od co najmniej
+                  przecietnego wynagrodzenia; oplata dodatkowa dopiero przy przerwie od 3 miesiecy
+                  (20-200% podstawy), Fundusz moze od niej odstapic lub ja rozlozyc na raty;
+                  po spelnieniu kryterium dochodowego - swiadczenia na podst. art. 2 ust. 1 pkt 2
+Dzieci do 18 lat: Prawo do swiadczen takze bez ubezpieczenia (art. 2 ust. 1 pkt 3): obywatele polscy,
+                  a cudzoziemcy tylko z tytulow tam wymienionych
 ```
 
 ## Swiadczenia gwarantowane (koszyk)
 ```
 Podstawowa opieka zdrowotna (POZ):  Lekarz rodzinny + pielegniarnia + polozna - bez skierowania
-Ambulatoryjna opieka specjalistyczna (AOS): Ze skierowaniem od POZ (wyjatki: gin, onkol., psych)
+Ambulatoryjna opieka specjalistyczna (AOS): Ze skierowaniem lekarza ubezpieczenia zdrowotnego (takze specjalisty;
+                                    do okulisty rowniez optometrysty). Bez skierowania (art. 57 ust. 2) m.in.:
+                                    ginekolog i poloznik, dentysta, wenerolog, onkolog, psychiatra, psycholog,
+                                    lekarz medycyny sportowej, optometrysta, leczenie uzaleznien, chorzy na
+                                    gruzlice, zakazeni HIV; stany nagle (art. 60)
 Leczenie szpitalne:                 Hospitalizacja, SOR, ambulatoria szpitalne
 Rehab. lecznicza, stomatol.:        W ramach kontraktu z NFZ
 ```
@@ -38,9 +47,12 @@ Rehab. lecznicza, stomatol.:        W ramach kontraktu z NFZ
 ## Kolejki i listy oczekujacych
 ```
 Czas oczekiwania: Publikowane na portalu pacjenta.gov.pl
-Priorytetowe:     Przypadki pilne (rozszerzony koszyk, priorytet w kolejce)
-Onkologia:        Szybka sciezka diagnostyczno-lecznicza (DILO) - bez kolejek
-Garantowane terminy: AOS specjalistyczne - terminy max (co kwartale aktualizowane)
+Priorytetowe:     Przypadki pilne (kategoria medyczna, art. 20); poza kolejnoscia
+                  osoby z art. 47c (m.in. kobiety w ciazy, inwalidzi wojenni, zasluzeni dawcy krwi)
+Onkologia:        Karta DILO - diagnostyka i leczenie bez skierowania (art. 32a);
+                  nie dotyczy nowotworow skory poza czerniakiem (art. 32a ust. 3)
+Terminy:            ustawa nie gwarantuje maksymalnego terminu dla AOS - kolejnosc zgloszen i kategoria medyczna
+                  (art. 20 ust. 1-2)
 ```
 
 ## Weryfikacja online

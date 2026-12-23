@@ -19,7 +19,8 @@ Status: moduł prawa polskiego klasy wzorcowej. **RZĄD 1 VER 2026-08-28:** usta
 - **art. 6:** ustawa określa organy uprawnione do kontroli w strukturze administracji rządowej;
 - **art. 11:** kontrolę prowadzi się w trybie zwykłym albo uproszczonym;
 - **art. 13:** w sprawach nieuregulowanych odpowiednio stosuje się wskazane przepisy KPA dotyczące m.in. doręczeń, terminów i protokołów;
-- **art. 16:** kontroler wykonuje czynności na podstawie imiennego upoważnienia i po okazaniu dokumentu tożsamości / właściwym uwierzytelnieniu.
+- **art. 16:** kontroler wykonuje czynności na podstawie imiennego upoważnienia i po okazaniu dokumentu tożsamości / właściwym uwierzytelnieniu;
+- **art. 40-42, 48, 52 (reakcja kontrolowanego):** umotywowane pisemne zastrzeżenia do PROJEKTU wystąpienia pokontrolnego — 7 dni roboczych od otrzymania projektu (art. 40 ust. 1); w trybie uproszczonym tylko stanowisko do sprawozdania — 3 dni robocze (art. 52 ust. 5); od samego wystąpienia pokontrolnego środki odwoławcze NIE przysługują (art. 48), więc zastrzeżeń nie wolno odkładać.
 
 ⛔ Ten akt **nie jest uniwersalną ustawą o wszystkich inspekcjach**. Dla PIP, KAS, Inspekcji Sanitarnej, WIOŚ, ITD, UDT, PSP itd. najpierw stosuj ich ustawy ustrojowe i proceduralne; ustawę o kontroli w administracji rządowej stosuj tylko w jej zakresie podmiotowym/przedmiotowym.
 

@@ -76,17 +76,18 @@ Powiązane (kontekst — patrz mod-PrFarm-* dla treści):
    właściwą okręgową izbę aptekarską o danych objętych rejestrem i KAŻDEJ
    ZMIANIE tych danych (weryfikuj aktualny katalog danych — obejmuje m.in.
    informacje o dopełnieniu obowiązku podnoszenia kwalifikacji zawodowych
-   wg art. 107zf Prawa farmaceutycznego).
+   — ustawa o izbach nadal powołuje uchylony
+   art. 107zf Prawa farmaceutycznego; obowiązek reguluje dziś ustawa o zawodzie farmaceuty).
 
 5. Odpowiedzialność dyscyplinarna i zawodowa farmaceuty — sądy/rzecznicy
    dyscyplinarni samorządu aptekarskiego. WERYFIKUJ aktualną procedurę
    (rozdziały dot. odpowiedzialności zawodowej w t.j. 2025/1693).
    Baza orzeczeń (⚙️ spięte z prawo-polskie-v2/krajowe/shared/PRAWO-HARDGATE.md, sekcja "zawody
    zaufania publicznego — odpowiedzialność dyscyplinarna"): I instancja
-   (sąd dyscyplinarny izby aptekarskiej) → z reguły BRAK publicznej bazy,
-   oznacz ⚠️ [NIEWERYFIKOWALNE — instancja korporacyjna]; odwołanie/kasacja
-   → orzeczenia.ms.gov.pl (sąd apelacyjny) / sn.pl (dalsza kasacja, gdy
-   przepis dopuszcza) — pełna procedura KROK 0–5 HARDGATE.
+   (okręgowy sąd aptekarski) → z reguły BRAK publicznej bazy,
+   oznacz ⚠️ [NIEWERYFIKOWALNE — instancja korporacyjna]; odwołanie
+   → Naczelny Sąd Aptekarski (art. 50 ust. 3 pkt 1; NIE sąd apelacyjny); od jego
+   prawomocnego orzeczenia kasacja do SN w 2 miesiące od doręczenia (art. 46b) → sn.pl — pełna procedura KROK 0–5 HARDGATE.
 
 6. ⚠️ ROZGRANICZENIE Z mod-PrFarm-*:
    → SPRAWA O APTEKARZA jako osobę (prawo wykonywania zawodu, wpis do
@@ -125,12 +126,13 @@ wykonywania zawodu, wpis do rejestru, kara dyscyplinarna)
   ↓
 Kwalifikacja: postępowanie korporacyjne (izba) / odpowiedzialność
   dyscyplinarna / sprawa o niezdolność do wykonywania zawodu / kontrola
-  sądowa uchwały (WSA — sprawdź aktualny tryb w t.j. 2025/1693)
+  sądowa uchwały (odwołanie do NRA, na uchwałę NRA skarga do WSA, stosuje się KPA —
+  art. 24 ustawy o zawodzie farmaceuty, t.j. 2025/608)
   ↓
 Właściwy organ: okręgowa izba aptekarska / Naczelna Izba Aptekarska / sąd
   dyscyplinarny izby / WSA (jeśli decyzja administracyjna)
   ↓
-Środek: odwołanie korporacyjne (do NIA) / skarga do WSA / odwołanie
+Środek: odwołanie korporacyjne (do Naczelnej Rady Aptekarskiej) / skarga do WSA / odwołanie
   dyscyplinarne
   ↓
 Walidacja: prawo-polskie-v2/krajowe/shared/FORMAL-CHECK.md + shared/WARUNKI-SKUTECZNOSCI.md
@@ -160,7 +162,7 @@ Nie twórz fikcyjnych sygnatur. Szukaj w:
 
 web_search: "izba aptekarska odmowa prawa wykonywania zawodu skarga WSA orzecznictwo"
 web_search: "odpowiedzialność dyscyplinarna farmaceuty izba aptekarska orzecznictwo"
-web_fetch: https://www.orzeczenia.ms.gov.pl (sąd apelacyjny — odwołanie) / https://www.sn.pl/pl/wyszukiwarka-orzeczen (kasacja)
+web_fetch: https://www.sn.pl/pl/wyszukiwarka-orzeczen (kasacja od orzeczeń Naczelnego Sądu Aptekarskiego)
 web_search: "ustawa o zawodzie farmaceuty 2020 tekst jednolity isap"
 ```
 

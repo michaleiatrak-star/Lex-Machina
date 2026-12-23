@@ -51,11 +51,12 @@ KONTYNUOWANIA spraw sądowych/egzekucyjnych.
 □ ⭐ TERMINY (zawite, kluczowe dla praktyki):
   - Sprawa W TOKU: wniosek w ciągu 3 LAT od zaginięcia/zniszczenia
   - Sprawa PRAWOMOCNIE ZAKOŃCZONA: wniosek w ciągu 10 LAT od tej chwili
-  ⚠️ Uwaga praktyczna: sąd może oddalić wniosek jako spóźniony/zbędny,
-  jeśli wskazane terminy upłynęły — sprawdź to JAKO PIERWSZE, przed
-  przygotowaniem merytorycznej treści wniosku (potwierdzone
-  orzecznictwem — sprawa I Co 3669/13, gdzie podniesiono zarzut upływu
-  terminu w zw. z art. 125 §1 KC)
+  ⚠️ Uwaga praktyczna: termin biegnie od zaginięcia/zniszczenia akt, nie od
+  dowiedzenia się o nim. Po terminie nadal można wnosić, by sąd wszczął
+  postępowanie Z URZĘDU (art. 717 § 1) — termin zamyka drogę głównie przy
+  SILE WYŻSZEJ, gdy sprawa nie mogła być wszczęta z urzędu (tak SR w Jeleniej
+  Górze, I Co 3669/13, który akta ODTWORZYŁ; podnoszono tam zarzut
+  przedawnienia ROSZCZENIA z art. 125 § 1 KC, nie upływu terminu z art. 718)
   ⚠️ WYJĄTEK: terminy nie dotyczą akt sprawy o PRAWA STANU (art. 718 § 3)
 ```
 
@@ -119,7 +120,7 @@ NIEZALEŻNIE od oświadczeń/wniosków stron, sąd PRZEPROWADZA Z URZĘDU
 dochodzenie, NIE POMIJAJĄC żadnej okoliczności mogącej mieć znaczenie
 dla ustalenia treści zaginionych/zniszczonych akt:
   □ PRZEGLĄDANIE repertoriów/ksiąg biurowych sądu
-  □ PRZESŁUCHANIE w charakterze świadków: sędziów, prokuratorów,
+  □ sąd MOŻE (nie musi) PRZESŁUCHAĆ w charakterze świadków: sędziów, prokuratorów,
     protokolantów, pełnomocników stron i innych osób uczestniczących
     w postępowaniu lub mogących wypowiedzieć się co do treści akt;
     także przesłuchanie STRON
@@ -166,8 +167,9 @@ części akt (patrz sekcja 2).
 Scenariusz (na podstawie realnych spraw sądowych — I Co 3669/13,
 III Cz 77/20): brak akt sprawy o nakaz zapłaty sprzed lat →
 wnioskodawca (np. wierzyciel chcący prowadzić egzekucję) składa
-wniosek o odtworzenie akt na podstawie art. 716 KPC → sąd bada, czy
-NIE UPŁYNĄŁ termin 10-letni (dla spraw zakończonych) → jeśli
+wniosek o odtworzenie akt na podstawie art. 716 KPC (w III Cz 77/20 sąd
+wszczął postępowanie Z URZĘDU, art. 717 § 1) → przy wniosku sąd bada
+termin 10-letni od zniszczenia akt (dla spraw zakończonych) → jeśli
 dokumenty z INNEGO źródła (np. Wydział Ksiąg Wieczystych, druga
 strona) POTWIERDZAJĄ treść orzeczenia → sąd ODTWARZA orzeczenie w
 zakresie NIEZBĘDNYM do dalszego postępowania (np. nadanie klauzuli
@@ -190,8 +192,8 @@ wykonalności, wznowienie).
   (u drugiej strony, w innej instytucji) — wskaż to WPROST we wniosku
 □ Czy sprawa dotyczy AKT ZAKOŃCZONYCH W PAŃSTWOWYM BIURZE NOTARIALNYM —
   sprawdź właściwość sądu wg dawnego okręgu tego biura
-□ Przygotuj się na możliwość PRZESŁUCHANIA jako świadka (jeśli byłeś
-  stroną/pełnomocnikiem w oryginalnym postępowaniu) — sąd prowadzi
+□ Przygotuj się na możliwość PRZESŁUCHANIA (pełnomocnik — jako świadek,
+  strona — w ramach przesłuchania stron) — sąd prowadzi
   dochodzenie z urzędu obejmujące takie przesłuchania
 ```
 
@@ -215,7 +217,8 @@ wykonalności, wznowienie).
 
 - e-prawnik.pl, arslege.pl, lexlege.pl — pełna treść art. 716-729 KPC.
 - orzeczenia.ms.gov.pl (2×), saos.org.pl — orzecznictwo praktyczne
-  (I Co 3669/13, III Cz 77/20) — terminy, zbieg z przedawnieniem roszczeń.
+  (I Co 3669/13 — terminy, zbieg z przedawnieniem roszczenia; III Cz 77/20 —
+  wszczęcie z urzędu, zakres odtworzenia).
 - kruczek.pl — praktyczny przewodnik po procedurze, rozróżnienie
   odtworzenia pełnego/częściowego.
 - ebos.pl — relacja sędziowska z praktyki (Rep. Co, przebieg rozprawy).

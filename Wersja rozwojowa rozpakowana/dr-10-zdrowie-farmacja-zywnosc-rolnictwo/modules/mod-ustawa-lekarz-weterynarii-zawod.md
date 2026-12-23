@@ -49,7 +49,7 @@ Powiązane (kontekst — patrz mod-ustawa-inspekcja-weterynaryjna dla treści):
    lekarsko-weterynaryjne — izby lekarsko-weterynaryjne (✅ VER: treść
    ustawy, lexlege/inforlex 2026-06-14).
 
-2. Zadania samorządu (art. — weryfikuj numerację w t.j. 2026/125):
+2. Zadania samorządu (art. 10):
    → przyznawanie, pozbawianie, zawieszanie oraz stwierdzanie utraty prawa
      wykonywania zawodu lekarza weterynarii
    → prowadzenie ustawicznego doskonalenia (organizowanie/współorganizowanie/
@@ -135,7 +135,9 @@ Właściwy organ: okręgowa izba / Krajowa Rada Lekarsko-Weterynaryjna /
   sąd lekarsko-weterynaryjny / sąd polubowny / sąd cywilny / WSA
   ↓
 Środek: odwołanie korporacyjne / odwołanie w sądownictwie
-  lekarsko-weterynaryjnym / skarga WSA / pozew cywilny
+  lekarsko-weterynaryjnym / od prawomocnego orzeczenia Krajowego Sądu
+  Lekarsko-Weterynaryjnego kasacja do SN w 2 miesiące od doręczenia (art. 46b) /
+  skarga WSA / pozew cywilny
   ↓
 Walidacja: prawo-polskie-v2/krajowe/shared/FORMAL-CHECK.md + shared/WARUNKI-SKUTECZNOSCI.md
 ```

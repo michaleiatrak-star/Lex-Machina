@@ -48,13 +48,13 @@ formalnie działające jak zwykłe korporacje prawa handlowego (KSH), ale
 PODLEGAJĄCE reżimowi zamówień sektorowych ze względu na ten dominujący
 wpływ publiczny + działalność w jednym z 7 sektorów.
 
-**Dominujący wpływ (art. 363 i n., ⚠️ dokładne kryteria niepotwierdzone
-w pełni w tej sesji) — orientacyjnie oceniany przez:**
+**Dominujący wpływ (art. 5 ust. 1 pkt 2) — w szczególności każda z
+przesłanek osobno (wpływ także pośredni, przez inny podmiot):**
 ```
-□ Posiadanie większości kapitału zakładowego przez podmiot publiczny
-□ Kontrolowanie większości głosów w organach spółki
-□ Prawo powoływania większości członków zarządu/rady nadzorczej/organu
-  nadzorczego
+□ Posiadanie ponad połowy udziałów albo akcji LUB
+□ Posiadanie ponad połowy głosów wynikających z udziałów albo akcji LUB
+□ Prawo powoływania ponad połowy składu organu nadzorczego lub
+  zarządzającego
 ```
 
 **Prawa szczególne lub wyłączne** (alternatywna podstawa statusu
@@ -92,10 +92,10 @@ Progi zmieniają się co 2 lata (KE) — te obowiązują do końca 2027,
 sprawdź obwieszczenie Prezesa UZP przed użyciem po tej dacie.
 ```
 
-**Znaczenie praktyczne wyższego progu:** zamawiający sektorowi mają
-WIĘKSZĄ swobodę operacyjną dla zamówień poniżej ich (wyższego) progu
-unijnego niż zwykli zamawiający publiczni — co odzwierciedla ich
-częściowo komercyjny, konkurencyjny charakter działania na rynku.
+**Znaczenie praktyczne progu:** do zamówień sektorowych oraz zamówień w
+dziedzinach obronności i bezpieczeństwa PONIŻEJ progu unijnego PZP w ogóle
+się NIE stosuje (art. 2 ust. 1 pkt 2 i 3) — inaczej niż przy zamówieniach
+klasycznych, objętych ustawą już od 170 000 zł (art. 2 ust. 1 pkt 1).
 
 ### 4. Statystyka praktyczna (kontekst, nie przepis)
 
@@ -148,18 +148,19 @@ sprzęt/roboty/usługi” — definicje art. 7 (odczytaj w ELI, `isap_tekst`).
 ### 7. Checklist — który reżim zastosować (Dział V vs Dział VI)
 
 ```
-START: Czy zamawiający prowadzi działalność sektorową (Część A, sekcja 1)?
-  NIE → zamówienia klasyczne (dział II/III) — `mod-PZP-dzial-I-podstawy-
-        wylaczenia-szacowanie.md`, `mod-PZP-zamowienia-publiczne-KIO.md`
-  TAK → KROK 2
-
-KROK 2: Czy przedmiot mieści się w art. 7 pkt 36 lit. a–d (sprzęt wojskowy
+KROK 1 (KAŻDY zamawiający, publiczny i sektorowy): Czy przedmiot mieści się w art. 7 pkt 36 lit. a–d (sprzęt wojskowy
         lub newralgiczny, zabezpieczenie obiektów podmiotów obronnych,
         roboty/usługi do celów wojskowych, newralgiczne roboty/usługi)?
-  TAK → dział VI (art. 395–430), także dla zamawiającego sektorowego;
+  TAK → dział VI (art. 395–430);
         sprawdź wyłączenia (art. 12–13) i progi dla tych zamówień
-  NIE → dział V (zwykły reżim sektorowy, Część A) — powiązanie z
-        infrastrukturą krytyczną samo w sobie tego nie zmienia
+  NIE → KROK 2 — powiązanie z infrastrukturą krytyczną samo w sobie
+        tego nie zmienia
+
+KROK 2: Czy zamówienie służy działalności sektorowej zamawiającego (Część A,
+        sekcja 1)?
+  TAK → dział V (reżim sektorowy, Część A)
+  NIE → zamówienia klasyczne (dział II/III) — `mod-PZP-dzial-I-podstawy-
+        wylaczenia-szacowanie.md`, `mod-PZP-zamowienia-publiczne-KIO.md`
 ```
 
 ---

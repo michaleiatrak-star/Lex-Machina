@@ -103,7 +103,7 @@ konkretnej sprawie):
 - Autonomia kadrowa — zatrudnianie nauczycieli akademickich na
   zasadach ustawowych, ale z istotną swobodą uczelni
 - Ograniczenie: art. 8 wyłącza stosowanie znacznej części ustawy
-  (działy II-IV, VI rozdz. 1, VII-IX, XII-XIV) do uczelni i wyższych
+  (działy II-IV, art. 180, dział VI rozdz. 1, VII-IX, XII-XIV) do uczelni i wyższych
   seminariów duchownych prowadzonych przez kościoły/związki wyznaniowe
   — Z WYJĄTKIEM Katolickiego Uniwersytetu Lubelskiego Jana Pawła II,
   który podlega ustawie w pełni
@@ -111,7 +111,9 @@ konkretnej sprawie):
 ⚠️ **Nazwa "akademia" jest ZASTRZEŻONA** dla uczelni akademickiej (art.
 16 ust. 1); "akademia nauk stosowanych" zastrzeżona dla uczelni
 zawodowej spełniającej łącznie określone warunki (art. 16 ust. 1a) —
-używanie tych nazw bez spełnienia przesłanek jest naruszeniem ustawy.
+przyjęcie takiej nazwy bez spełnienia przesłanek jest naruszeniem ustawy;
+uczelnia, która warunki utraciła później, może zachować dotychczasową nazwę
+(art. 16 ust. 4–5).
 
 ---
 
@@ -123,7 +125,7 @@ art. 14 (szkoła publiczna). Zweryfikowano: lexlege.pl, arslege.pl
 (t.j. Dz.U. 2026 poz. 820), mvg.pl, lexedu.pl (kancelaria specjalizująca się
 w prawie oświatowym).
 ✅ FAZA 3E ZAMKNIĘTA 2026-08-21 (F-45): numer 2026.820 POTWIERDZONY jako
-✅ **REWERYFIKACJA 2026-08-28 / RZĄD 1 ELI:** t.j. Dz.U. 2026 poz. 820 ma stan prawny 07.06.2026. Po t.j. przy cytowaniu należy uwzględniać dalsze zmiany, w tym Dz.U. 2026 poz. 904 oraz incydentalną zmianę z poz. 982. Ustawa z 3.07.2026 r., **Dz.U. 2026 poz. 1036**, wchodzi w życie **1.09.2026** i zmienia m.in. art. 26, 68, 98-99, dodaje art. 98a-98d i 102a oraz zmienia art. 172 — wprowadza ustawową warstwę higieny cyfrowej i zasad korzystania z telefonów/urządzeń w szkołach i przedszkolach. Do 31.08.2026 nie traktować tych nowych przepisów jako obowiązujących.
+✅ **REWERYFIKACJA 2026-08-28 / RZĄD 1 ELI:** t.j. Dz.U. 2026 poz. 820 ma stan prawny 07.06.2026. Po t.j. przy cytowaniu należy uwzględniać dalsze zmiany, w tym Dz.U. 2026 poz. 904 oraz incydentalną zmianę z poz. 982. Ustawa z 3.07.2026 r., **Dz.U. 2026 poz. 1036**, wchodzi w życie **1.09.2026** i zmienia m.in. art. 26, 68, 98-99, dodaje art. 98a-98d i 102a oraz zmienia art. 172 — wprowadza ustawową warstwę higieny cyfrowej i zasad korzystania z telefonów/urządzeń w szkołach i przedszkolach. Przepisy te obowiązują od 1.09.2026.
 NAJNOWSZY t.j. (obwieszczenie 12.06.2026, api.sejm.gov.pl bezpośredni
 cytat — Rząd 1) — nowelizacje uwzględnione w tym t.j. (Karta Nauczyciela,
 zawód psychologa, wygaszenie regulacji ukraińskich) dotyczą tematów
@@ -131,16 +133,16 @@ POZA zakresem treści tego modułu (szkoły publiczne/niepubliczne).
 
 | Kryterium | Szkoła PUBLICZNA | Szkoła NIEPUBLICZNA |
 |---|---|---|
-| Kto zakłada/prowadzi | JST (najczęściej gmina) LUB organ administracji rządowej — ALE UWAGA: szkoła publiczna MOŻE też być prowadzona przez podmiot prywatny (osobę prawną/fizyczną), jeśli spełnia wymogi art. 14 — rozróżnienie publiczna/niepubliczna NIE jest tożsame z samorządowa/prywatna | osoba prawna lub fizyczna, na podstawie zezwolenia/wpisu |
+| Kto zakłada/prowadzi | JST (najczęściej gmina) LUB organ administracji rządowej — ALE UWAGA: szkoła publiczna MOŻE też być prowadzona przez podmiot prywatny (osobę prawną/fizyczną), jeśli spełnia wymogi art. 14 — rozróżnienie publiczna/niepubliczna NIE jest tożsame z samorządowa/prywatna | osoba prawna inna niż JST lub osoba fizyczna, na podstawie wpisu do ewidencji (JST prowadzi tylko szkoły publiczne — art. 8 ust. 3) |
 | Odpłatność | bezpłatna (z wyjątkami: zajęcia dodatkowe, wyżywienie) | odpłatna, finansowanie głównie z czesnego |
-| Podstawa programowa | obowiązkowa realizacja podstawy programowej MEN | obowiązek stosowania zasad klasyfikacji/promowania/egzaminów jak w szkołach publicznych (art. 3 wprowadzający Prawo oświatowe), ale większa swoboda programowa poza tym minimum |
-| Formalny wymóg powstania | akt założycielski JST/organu administracji | **WPIS DO EWIDENCJI szkół i placówek niepublicznych** (art. 168 i nast. Prawo oświatowe) — prowadzonej przez JST (dla większości typów) lub z udziałem opinii kuratora oświaty |
+| Podstawa programowa | obowiązkowa realizacja podstawy programowej MEN | obowiązek stosowania zasad klasyfikacji/promowania/egzaminów jak w szkołach publicznych , a także programy uwzględniające podstawę programową i wymiar obowiązkowych zajęć nie niższy niż w szkole publicznej (art. 14 ust. 3); wyjątek: zgoda ministra z art. 178 |
+| Formalny wymóg powstania | akt założycielski JST/organu administracji | **WPIS DO EWIDENCJI szkół i placówek niepublicznych** (art. 168 i nast. Prawo oświatowe) — prowadzonej przez JST; szkoły artystyczne wpisuje specjalistyczna jednostka nadzoru (art. 168 ust. 2) |
 | Subwencja/dotacje | finansowanie z budżetu JST + subwencja oświatowa | może otrzymywać DOTACJE (nie to samo co subwencja) na zasadach ustawowych, jeśli spełnia warunki |
 
 ⚠️ **NAJCZĘSTSZY BŁĄD PRAKTYCZNY:** utożsamianie "publiczna" z
 "samorządowa" i "niepubliczna" z "prywatna" — to NIE JEST tożsame.
 Szkoła publiczna prowadzona przez podmiot inny niż JST istnieje jako
-odrębna kategoria (art. 14 Prawo oświatowe) — dzieli jednostki
+odrębna kategoria (art. 8 ust. 2 Prawo oświatowe) — dzieli jednostki
 oświatowe wg ORGANU PROWADZĄCEGO na samorządowe/niesamorządowe, co
 krzyżuje się, a nie pokrywa, z podziałem publiczna/niepubliczna.
 
@@ -152,10 +154,10 @@ krzyżuje się, a nie pokrywa, z podziałem publiczna/niepubliczna.
 |---|---|---|---|
 | Uczelnia PUBLICZNA | utworzenie w drodze ustawy (uczelnie akademickie) lub rozporządzenia właściwego ministra (niektóre uczelnie zawodowe) | Sejm / właściwy minister | Prawo o szkolnictwie wyższym i nauce, rozdz. o tworzeniu uczelni |
 | Uczelnia NIEPUBLICZNA | **WPIS DO EWIDENCJI uczelni niepublicznych**, prowadzonej przez ministra w systemie POL-on — uczelnia niepubliczna NABYWA OSOBOWOŚĆ PRAWNĄ dopiero z chwilą wpisu | Minister właściwy ds. szkolnictwa wyższego | art. o ewidencji uczelni niepublicznych PSWiN — wpis w drodze DECYZJI ADMINISTRACYJNEJ |
-| Szkoła PUBLICZNA (założona przez inny podmiot niż JST) | zezwolenie właściwego organu JST + spełnienie wymagań art. 14 ust. 4 Prawo oświatowe | JST (wójt/burmistrz/prezydent, zależnie od typu szkoły) | art. 14 Prawo oświatowe |
+| Szkoła PUBLICZNA (założona przez inny podmiot niż JST) | zezwolenie właściwego organu JST po pozytywnej opinii kuratora oświaty (szkoły artystyczne — zezwolenie ministra właściwego ds. kultury) | JST, której zadaniem jest prowadzenie szkół danego typu | art. 88 ust. 4 Prawo oświatowe |
 | Szkoła NIEPUBLICZNA | **ZGŁOSZENIE DO EWIDENCJI** szkół i placówek niepublicznych (nie "zezwolenie" sensu stricto — to zgłoszeniowo-rejestrowy tryb, ale z merytoryczną kontrolą: często wymagana POZYTYWNA OPINIA kuratora oświaty, a dla części typów — zgoda ministra właściwego ds. oświaty) | JST prowadząca ewidencję (art. 168) | Rozdział 8 Prawo oświatowe |
-| Szkoła niepubliczna chcąca **UPRAWNIENIA SZKOŁY PUBLICZNEJ** (dyplomy/świadectwa o mocy równej publicznym) | odrębny wpis/decyzja na podstawie zgody ministra właściwego ds. oświaty i wychowania, gdy szkoła NIE spełnia wprost wymogów ustawowych na zwykłych zasadach (art. 178 Prawo oświatowe) | Minister właściwy ds. oświaty i wychowania | art. 178 Prawo oświatowe |
-| Placówka niepubliczna kształcąca w zawodzie | dodatkowo: opinia wojewódzkiej rady rynku pracy o zasadności kształcenia w danym zawodzie (od nowelizacji, ustawa o rynku pracy i służbach zatrudnienia z 20.03.2025) | Wojewódzka Rada Rynku Pracy (opinia) + JST (wpis) | art. 168 ust. 5a Prawo oświatowe |
+| Szkoła niepubliczna chcąca **UPRAWNIENIA SZKOŁY PUBLICZNEJ** (dyplomy/świadectwa o mocy równej publicznym) | spełnianie warunków z art. 14 ust. 3 — bez odrębnej decyzji; tylko szkoła, która ich NIE spełnia (zwłaszcza eksperymentalna), potrzebuje zgody ministra, wniosek przez kuratora (art. 178 ust. 1–2); szkoły artystyczne — art. 14 ust. 4, art. 178 ust. 5 | Minister właściwy ds. oświaty i wychowania (tylko art. 178) | art. 14 ust. 2–4, art. 178 Prawo oświatowe |
+| Szkoła niepubliczna kształcąca w zawodzie | dodatkowo: opinia o zasadności kształcenia w danym zawodzie zgodnie z potrzebami rynku pracy (od 1.07.2026 z art. 3 ust. 1 pkt 5 ustawy z 27.02.2026 o wojewódzkich zespołach koordynacji do spraw polityki umiejętności, Dz.U. 2026 poz. 451; wcześniej opinia wojewódzkiej rady rynku pracy) | wojewódzki zespół koordynacji (opinia) + JST (wpis) | art. 168 ust. 5a Prawo oświatowe |
 
 ⚠️ **Kuratoria** pełnią kluczową rolę OPINIODAWCZĄ (nie decyzyjną wprost)
 przy wpisie większości szkół niepublicznych do ewidencji — brak

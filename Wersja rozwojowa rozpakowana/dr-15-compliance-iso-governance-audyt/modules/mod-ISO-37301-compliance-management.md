@@ -50,7 +50,9 @@ akredytowane przy PCA (Polskie Centrum Akredytacji).
 4. Jakie regulacje sektorowe są obowiązujące (AML, RODO, KSC, AI Act, DORA, PZP, inne)?
 5. Czy jest postępowanie organu regulacyjnego (KNF, UOKiK, UODO, GIIF) lub toczące się dochodzenie?
 6. Czy doszło do naruszenia compliance (incydent) — jaki charakter, kiedy wykryty?
-7. Czy organizacja zatrudnia ≥ 50 pracowników (obowiązek ustawy o sygnalistach)?
+7. Czy na 1 stycznia lub 1 lipca pracę zarobkową na rzecz organizacji wykonuje ≥ 50 osób, wliczając zleceniobiorców i inne osoby
+   poza stosunkiem pracy (art. 23 ust. 1-2 ustawy o sygnalistach)? W usługach finansowych, AML, bezpieczeństwie transportu
+   i ochronie środowiska próg NIE obowiązuje (ust. 3)
 8. Jaki jest cel zaangażowania: certyfikacja, doradztwo, obrona w postępowaniu, audyt?
 
 ## 3. Struktura ISO 37301 — elementy obowiązkowe (klauzule normy)
@@ -120,7 +122,8 @@ Wykrycie incydentu (własne, zgłoszenie, organ) →
 ```
 ZASTĄPIENIE:    ISO 19600 wycofana — nie powoływać w nowych dokumentach
 CERTYFIKACJA:   ISO 37301 jest certyfikowalna — ISO 19600 nie była
-SYGNALIŚCI:     Kanał zgłoszeń wymagany prawnie (≥ 50 pracowników) — ustawa o sygnalistach
+SYGNALIŚCI:     Kanał zgłoszeń wymagany prawnie (≥ 50 osób wykonujących pracę zarobkową, nie tylko
+                pracowników; bez progu m.in. w finansach i AML — art. 23 ustawy o sygnalistach)
 CCO:            Compliance officer ≠ prawnik wewnętrzny; niezależność funkcyjna kluczowa
 TONE TOP:       Bez zaangażowania zarządu CMS jest fasadą — norma wymaga dowodów
 DUE DILIGENCE:  Kontrahenci = ryzyko transferowane; trzeba mapować i dokumentować
@@ -144,7 +147,7 @@ REGULATORY UNI: Nie tylko KNF/UODO — regulatory universe musi obejmować wszys
 
 | Ryzyko | Skutek | Mitygacja |
 |---|---|---|
-| Brak kanału zgłoszeń (≥ 50 prac.) | Sankcja z ustawy o sygnalistach | Wdrożyć kanał + procedurę |
+| Brak kanału zgłoszeń (≥ 50 osób albo sektor bez progu, art. 23) | Grzywna dla osoby odpowiedzialnej za ustanowienie procedury (art. 58 ustawy o sygnalistach) | Wdrożyć kanał + procedurę |
 | CMS fasadowy (paper compliance) | Brak obrony w postępowaniu regulacyjnym | Dowody wdrożenia i szkoleń |
 | Przestarzały regulatory universe | Pominięcie nowych obowiązków | Przegląd kwartalny rejestru |
 | Brak niezależności CCO | Konflikt interesów, zakwestionowanie przez organ | Linia raportowania do rady nadzorczej |

@@ -61,14 +61,17 @@ dla ogólnego kontekstu kuratorium).
   (nauczyciel ma obowiązek poinformować o wymaganiach na początku
   roku szkolnego — wynika z ogólnych zasad WSO/PZO)
 □ Ocena z RELIGII/ETYKI jest umieszczana na świadectwie, lecz NIE wpływa na promocję (rozp. o
-  nauce religii, t.j. Dz.U. 2026 poz. 1648, § 9); ⚠️ wliczanie do średniej — sprawdź aktualne
-  rozporządzenie o ocenianiu. Zastrzeżenie KONSTYTUCYJNE: ocenianiu podlegają
+  nauce religii, t.j. Dz.U. 2026 poz. 1648, § 9); NIE wlicza się też do średniej ocen (do średniej
+  liczą się obowiązkowe i dodatkowe zajęcia edukacyjne — rozp. z 22.02.2019, Dz.U. 2023 poz. 2572,
+  zm. 2024/438). Zastrzeżenie KONSTYTUCYJNE: ocenianiu podlegają
   wiedza/umiejętności/aktywność/pilność/sumienność, NIE udział w
   praktykach religijnych jako takich
 □ Nauka religii — WYŁĄCZNIE po złożeniu DEKLARACJI przez rodziców
   (lub pełnoletniego ucznia) — dopiero wtedy staje się obowiązkowym
-  zajęciem edukacyjnym dla DANEGO ucznia (art. 53 ust. 4 Konstytucji
-  jako podstawa; potwierdzone wyrokiem TK z 2.12.2009, sygn. U 10/07)
+  zajęciem edukacyjnym dla DANEGO ucznia (§ 1 rozp.
+  o nauce religii, Dz.U. 2026 poz. 1648: życzenie w formie pisemnego oświadczenia; art. 53 ust. 4
+  Konstytucji). Wyrok TK z 2.12.2009, sygn. U 10/07, dotyczy czego innego: wliczania oceny
+  z religii/etyki do średniej według rozporządzenia z 2007 r.
 ```
 
 ---
@@ -97,6 +100,8 @@ Art. 104 KPA — decyzja o skreśleniu to DECYZJA ADMINISTRACYJNA,
 ⚠️ WYJĄTEK (art. 68 ust. 3): skreślenie NIE dotyczy ucznia objętego OBOWIĄZKIEM SZKOLNYM (do ukończenia
 szkoły podstawowej, nie dłużej niż do 18 lat) — takiego ucznia na wniosek dyrektora może PRZENIEŚĆ
 do innej szkoły kurator oświaty. Skreślenie dotyczy praktycznie szkół ponadpodstawowych.
+Odstępstwo (art. 68 ust. 3a): ucznia szkoły ARTYSTYCZNEJ objętego obowiązkiem szkolnym dyrektor może
+skreślić w trybie ust. 2 po pozytywnej opinii specjalistycznej jednostki nadzoru.
 ```
 
 ### Etapy procedury (kolejność obowiązkowa)

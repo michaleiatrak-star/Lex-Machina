@@ -71,7 +71,9 @@ zgodnie zastosowanie wymaga ŁĄCZNIE:
 utrwalonej praktyki):**
 ```
 □ Określenie STANDARDU (nie konkretnego produktu) — np. "zgodny z
-  normą X" zamiast "produkt marki Y"
+  normą X LUB RÓWNOWAŻNY" zamiast "produkt marki Y" (⚠️ przy normach,
+  ocenach i specyfikacjach technicznych dopuszczenie rozwiązań
+  równoważnych i wyrazy "lub równoważne" są OBOWIĄZKOWE — art. 101 ust. 4)
 □ Zapewnienie KOMPATYBILNOŚCI z już posiadanym przez zamawiającego
   rozwiązaniem/systemem (np. dokupienie części zamiennych/rozszerzeń do
   istniejącej infrastruktury)
@@ -89,9 +91,10 @@ dokładną specyfikację, którą spełnia produkt tylko jednej firmy".**
 Do naruszenia uczciwej konkurencji może dojść NAWET W SPOSÓB POŚREDNI —
 poprzez zastosowanie SPECYFIKACJI PARAMETRÓW, które byłyby spełniane
 WYŁĄCZNIE przez konkretnego producenta — mimo że w treści SWZ nie pada
-ŻADNA nazwa własna/znak towarowy. Sam SKUTEK (eliminacja/faworyzowanie)
-wystarcza, forma opisu (wprost przez nazwę czy pośrednio przez parametry)
-NIE MA znaczenia dla oceny naruszenia.
+ŻADNA nazwa własna/znak towarowy. Wystarcza, że opis MÓGŁBY utrudniać
+uczciwą konkurencję i NIE ma obiektywnego uzasadnienia w potrzebach
+zamawiającego; forma opisu (wprost przez nazwę czy pośrednio przez
+parametry) NIE MA znaczenia dla oceny naruszenia.
 ```
 
 **Wskazówka TSUE — zasada proporcjonalności szczegółowości opisu:**
@@ -109,10 +112,10 @@ WYSTARCZA do stwierdzenia naruszenia:** potwierdzone w praktyce (analiza
 kancelarii specjalizującej się w PZP) — **"możliwość zaoferowania w
 przetargu produktu tylko jednego producenta może być ZGODNA z PZP"**,
 JEŻELI parametry były opisane w sposób OBIEKTYWNIE UZASADNIONY
-rzeczywistymi, legitymnymi potrzebami zamawiającego, a nie CELOWO
-SKONSTRUOWANE, by wyeliminować konkurencję. **Test kluczowy: INTENCJA
-i OBIEKTYWNE UZASADNIENIE, nie sam fakt, że tylko jeden produkt
-odpowiada opisowi.**
+rzeczywistymi, legitymnymi potrzebami zamawiającego. **Test kluczowy:
+OBIEKTYWNE UZASADNIENIE, nie sam fakt, że tylko jeden produkt odpowiada
+opisowi. INTENCJI zamawiającego nie trzeba wykazywać: art. 99 ust. 4
+wymaga tylko opisu, który MÓGŁBY utrudniać konkurencję.**
 
 ### Checklist analityczny — czy specyfikacja jest ukrytym obejściem art. 99 ust. 4
 

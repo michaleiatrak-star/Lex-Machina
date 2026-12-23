@@ -87,7 +87,7 @@ Organ właściwy: minister zdrowia, NIE Prezes URPL; tryb elektroniczny (SOID) �
 Wytwarzanie i import produktów leczniczych wymaga zezwolenia GŁÓWNEGO INSPEKTORA
 FARMACEUTYCZNEGO (art. 38 ust. 1–2 PF).
 
-WYJĄTKI (art. 38 ust. 1 pkt 1 PF — weryfikuj):
+NIE WYMAGA tego zezwolenia (art. 38 ust. 1 nie ma punktów ani listy wyjątków; por. art. 2 pkt 10 i 12, art. 3 ust. 4):
   → apteki sporządzające leki recepturowe i apteczne
   → podmioty lecznicze wytwarzające produkty radiofarmaceutyczne na własne potrzeby
 
@@ -97,11 +97,11 @@ Wymogi dla wytwórcy:
   → system zarządzania jakością (QMS)
   → dokumentacja techniczna i rejestracyjna
 
-GMP = Dobra Praktyka Wytwarzania (art. 2 pkt 13 PF)
+GMP = Dobra Praktyka Wytwarzania (art. 2 pkt 7 PF)
   → gwarantuje że produkt wytwarzany i kontrolowany zgodnie z wymaganiami
   → weryfikacja przez GIF w toku inspekcji
 
-Zwolnienie serii = poświadczenie przez Osobę Wykwalifikowaną (art. 2 pkt 47a PF)
+Zwolnienie serii = poświadczenie przez Osobę Wykwalifikowaną (art. 2 pkt 44 PF)
 ```
 
 ### Substancje czynne (API) — rozdział 3a PF
@@ -130,8 +130,9 @@ DEFINICJA REKLAMY (art. 52 ust. 1 PF — weryfikuj):
 NIE JEST REKLAMĄ (art. 52 ust. 3 PF):
   → oznakowanie opakowania i ulotka dla pacjenta
   → korespondencja z odpowiedzią na pytanie o konkretny produkt
-  → informacje o cenach i wykazach zamieszczone w hurtowniach/aptekach
-  → ostrzeżenia zdrowotne i kampanie zdrowotne
+  → katalogi handlowe i listy cenowe zawierające WYŁĄCZNIE nazwę, dawkę, postać i cenę
+  → informacje o zdrowiu i chorobach — tylko gdy nie odnoszą się NAWET POŚREDNIO do produktów
+    leczniczych (pkt 5)
 ```
 
 ### Reklama kierowana do publiczności (OTC)
@@ -139,7 +140,8 @@ NIE JEST REKLAMĄ (art. 52 ust. 3 PF):
 ```
 DOPUSZCZALNA TYLKO DLA: produktów leczniczych wydawanych bez recepty (OTC)
 
-OBLIGATORYJNE ELEMENTY reklamy (art. 53 PF — weryfikuj aktualne brzmienie):
+OBLIGATORYJNE ELEMENTY reklamy (rozporządzenie MZ na podst. art. 59 pkt 2 PF; art. 53 określa
+zasady: niewprowadzanie w błąd, zakaz korzyści za nabycie, zakaz kierowania do dzieci):
   → nazwa produktu leczniczego
   → wskazania terapeutyczne (ogólne)
   → wymagane ostrzeżenie: "Przed użyciem zapoznaj się z ulotką..." (dokładne brzmienie weryfikuj)
@@ -157,7 +159,9 @@ BEZWZGLĘDNE ZAKAZY (art. 55 PF — weryfikuj):
 ### Reklama kierowana do profesjonalistów (HCP)
 
 ```
-DOPUSZCZALNA DLA: leków Rx i OTC, kierowana do lekarzy, farmaceutów, ratowników
+DOPUSZCZALNA DLA: leków Rx i OTC, kierowana WYŁĄCZNIE do osób uprawnionych do wystawiania recept
+  lub prowadzących obrót produktami leczniczymi (art. 52 ust. 2 pkt 2); inni odbiorcy, także
+  ratownicy bez takich uprawnień = reklama publiczna (dla Rx zakazana, art. 57)
 
 WYMOGI (art. 56–58 PF — weryfikuj):
   → informacja zgodna z ChPL (Charakterystyką Produktu Leczniczego)
@@ -175,13 +179,16 @@ ZAKAZ: reklamy produktów w trakcie badań klinicznych (bez zatwierdzonego pozwo
 ### Nadzór nad reklamą
 
 ```
-Organ nadzoru: Główny Inspektor Farmaceutyczny (GIF) — art. 62 PF
+Organ nadzoru: Główny Inspektor Farmaceutyczny (GIF), dla produktów weterynaryjnych Główny Lekarz
+  Weterynarii — art. 62 ust. 1 PF
 Decyzje (art. 62 ust. 2): zaprzestanie reklamy, publikacja decyzji i sprostowania, usunięcie
   naruszeń; pkt 1 i 3 z rygorem natychmiastowej wykonalności (ust. 3)
-Sankcje: GRZYWNA KARNA — art. 128 (korzyści wbrew art. 58) i art. 129 (reklama nieuprawniona,
-  leku niedopuszczonego, Rx, niewykonanie decyzji). Kara pieniężna do 1 000 000 zł
-  (od 2026-12-03, 2026/1518; wcześniej do 50 000 zł) dotyczy
-  reklamy APTEKI (art. 94a, 129b — nakłada WIF); art. 127 nie dotyczy reklamy.
+Sankcje: GRZYWNA KARNA — art. 128 (korzyści wbrew art. 58) , art. 129 (reklama nieuprawniona,
+  leku niedopuszczonego, niezgodna z ChPL, niewykonanie decyzji) i art. 129a (publiczna reklama Rx,
+  odurzających, refundowanych; próbki dla nieuprawnionych). Reklama APTEKI: od 2026-12-03 (2026/1518)
+  DOZWOLONA z ograniczeniami art. 94a ust. 1b (m.in. bez korzyści za zakup, bez kierowania do osób
+  do 18 lat, bez osób znanych); kara pieniężna do 1 000 000 zł tylko za naruszenie ust. 1a lub 1b
+  albo niewykonanie decyzji (art. 129b — nakłada WIF; wcześniej pełny zakaz, do 50 000 zł); art. 127 nie dotyczy reklamy.
 ```
 
 ---
@@ -213,10 +220,12 @@ OGRANICZENIA ANTYKONCENTRACYJNE (art. 99 ust. 3 PF — weryfikuj aktualne brzmie
 KRYTERIA GEOGRAFICZNO-DEMOGRAFICZNE (art. 99 ust. 3b i 3d PF):
   → zezwolenie wydaje się, gdy ŁĄCZNIE: co najmniej 3000 mieszkańców gminy na aptekę I co najmniej
     500 m do najbliższej apteki (niespełnienie JEDNEGO warunku = odmowa)
-  → nie stosuje się m.in. przy odległości co najmniej 1000 m i przy nabyciu całej apteki (ust. 3d)
+  → nie stosuje się przy odległości co najmniej 1000 m, przy nabyciu całej apteki OD SPADKOBIERCY posiadacza
+    zezwolenia bez zmiany adresu i dla uczelni (ust. 3d); ponadto minister może zgodzić się na
+    pominięcie kryteriów (ust. 3e–3h)
 
 PRZENIESIENIE ZEZWOLENIA (art. 104a PF):
-  → możliwe przy sprzedaży całej apteki (zorganizowana część przedsiębiorstwa)
+  → możliwe przy nabyciu CAŁEJ apteki w rozumieniu art. 55¹ KC od adresata zezwolenia
   → nabywca musi spełniać wymogi Apteki dla Aptekarza
   → apteka musi pozostać w tym samym lokalu
   → organ: WIF na wniosek
@@ -230,7 +239,8 @@ TRYB ODWOŁAWCZY: odwołanie do GIF → skarga do WSA → NSA
 ```
 WIF COFA (obligatoryjnie, ust. 1): obrót produktami niedopuszczonymi; naruszenie art. 86a
   (znikoma waga — można odstąpić, ust. 1b); utrata prawa wykonywania zawodu przez farmaceutę
-  uniemożliwiająca prowadzenie apteki. Także ust. 1a (art. 101 pkt 3).
+  uniemożliwiająca prowadzenie apteki. Także ust. 1a (art. 101 pkt 3) i ust. 2a (przejęcie kontroli
+  wbrew art. 99 ust. 3aa — zezwolenia w liczbie niezbędnej, od wydanych najpóźniej).
 WIF MOŻE COFNĄĆ (ust. 2), m.in.:
   → nieusunięcie uchybień wskazanych w decyzji; utrudnianie kontroli; uporczywe niezaspokajanie potrzeb
   → nieuruchomienie w 4 miesiące od zezwolenia albo przerwa co najmniej 6 miesięcy (pkt 4)
@@ -244,7 +254,8 @@ WIF MOŻE COFNĄĆ (ust. 2), m.in.:
 ```
 Obowiązkowe zatrudnienie osoby odpowiedzialnej za prowadzenie apteki.
 Wymagania: farmaceuta z co najmniej 5-letnim stażem w aptece
-           LUB specjalizacja (farmacja apteczna, kliniczna, farmakologia) + 2 lata stażu (ust. 2 pkt 1)
+           LUB specjalizacja (farmacja apteczna, kliniczna, farmakologia) + 2 lata stażu (ust. 2 pkt 1); ŁĄCZNIE z ustawicznym rozwojem
+           zawodowym, obowiązkami członka samorządu i rękojmią (pkt 2–4)
 Odpowiedzialność: za przestrzeganie prawa farmaceutycznego w aptece
 ```
 
@@ -265,8 +276,9 @@ Obrót pozaapteczny: sklepy zielarsko-medyczne, specjalistyczne zaopatrzenia
 ### Zezwolenie i wymogi GDP (art. 74–85a PF)
 
 ```
-Obrót hurtowy: WYŁĄCZNIE przez hurtownie farmaceutyczne (art. 65 ust. 1 PF)
-Organ: Główny Inspektor Farmaceutyczny (GIF)
+Obrót hurtowy: WYŁĄCZNIE przez hurtownie farmaceutyczne (art. 72 ust. 1 PF; wyjątki ust. 8)
+Organ: Główny Inspektor Farmaceutyczny (GIF); hurtownie weterynaryjne — Główny Lekarz Weterynarii
+  (art. 74 ust. 1–3)
 
 Wymogi dla hurtowni:
   → pomieszczenia i wyposażenie zgodne z GDP (Dobra Praktyka Dystrybucji)

@@ -125,18 +125,25 @@ Certyfikacja ISO 22301: przez jednostki akredytowane przy PCA
 
 ### Ścieżka — incydent bezpieczeństwa informacji (KSC, podmiot kluczowy / ważny)
 ```
-Wykrycie incydentu → Klasyfikacja (czy incydent istotny wg KSC?) →
+Wykrycie incydentu → Klasyfikacja (czy incydent poważny wg KSC?) →
+→ [sektor bankowości i infrastruktury rynków finansowych] zgłoszenie do KNF według DORA, nie według
+  art. 11 KSC (art. 8i KSC; mod-DORA-compliance-sektor-finansowy) →
 → [incydent poważny] art. 11 ust. 1 KSC w brzmieniu nowelizacji Dz.U. 2026 poz. 252
-  (ELI 2026-12-03), do właściwego CSIRT sektorowego:
+  (ELI 2026-12-03), do właściwego CSIRT MON / NASK / GOV — a do CSIRT sektorowego od dnia
+  następującego po komunikacie o jego zdolności operacyjnej (art. 44 ustawy 2026/252):
     pkt 4  — WCZESNE OSTRZEŻENIE: niezwłocznie, najpóźniej w 24 h od wykrycia
     pkt 4a — ZGŁOSZENIE incydentu poważnego: niezwłocznie, najpóźniej w 72 h od wykrycia
     pkt 4b — sprawozdanie okresowe na wniosek CSIRT sektorowego
     pkt 4c — SPRAWOZDANIE KOŃCOWE: w terminie miesiąca od zgłoszenia z pkt 4a
     ust. 1a — dostawca usług zaufania: zgłoszenie w 24 h od wykrycia
+    ⚠️ Terminy przejściowe (ustawa 2026/252): obowiązki rozdz. 3 KSC — do 3.04.2027 (art. 33 ust. 1);
+    dawni OUK zgłaszają incydenty po nowemu do 3.10.2026 (art. 33 ust. 4); kary najwcześniej
+    po 3.04.2028 (art. 35)
   (dawne „art. 11a” i „termin do weryfikacji” — usunięte, zgł. #168; szczegóły:
   dr-11 mod-KSC-NIS2-cyberbezpieczenstwo-telekom)
 → Obsługa incydentu (containment, eradication, recovery) →
-→ [jeśli dane osobowe] Równoległa notyfikacja do UODO (art. 33 RODO: 72h)
+→ [jeśli dane osobowe] Równoległa notyfikacja do UODO (art. 33 RODO: 72 h od stwierdzenia naruszenia;
+  nie trzeba, gdy ryzyko dla praw osób jest mało prawdopodobne)
 ```
 
 ### Ścieżka — certyfikacja ISO 27001:2022
@@ -166,8 +173,10 @@ Sprawdź:
 - czy organizacja jest objęta KSC (podmiot kluczowy / ważny) — wpływa na obligatoryjność ISMS,
 - wersję certyfikatu (2013 po 31.10.2025 nieważny),
 - czy incydent bezpieczeństwa dotknął dane osobowe (równoległy obowiązek RODO),
-- właściwy CSIRT dla danego podmiotu (GOV / MON / NASK),
-- nakładanie DORA (sektor finansowy) — który reżim surowszy,
+- właściwy CSIRT dla danego podmiotu (GOV / MON / NASK; CSIRT sektorowy po komunikacie o jego
+  zdolności operacyjnej — art. 44 ustawy 2026/252),
+- nakładanie DORA (sektor finansowy) — DORA zastępuje przepisy KSC o SZBI i zgłaszaniu poważnych incydentów
+  (art. 8i KSC, art. 1 ust. 2 DORA); nie wybiera się reżimu surowszego,
 - zakres ISMS — czy obejmuje procesy i systemy dotknięte sprawą.
 
 ## 8. Matryca dowodowa
@@ -200,14 +209,14 @@ Priorytety:
 4. Certyfikat 2013 — okres przejściowy minął 31.10.2025; nie powołuj go jako dowodu bieżącej zgodności,
 5. ISO 27001 + ISO 22301 + ISO 31000 = zintegrowany system (IMS) — rozważ integrację,
 6. BCP/DRP: RTO i RPO muszą być weryfikowalne — bez testów są tylko deklaracjami,
-7. Przy sektorze finansowym — sprawdź DORA filar 1 (zarządzanie ryzykiem ICT) jako uzupełnienie.
+7. Przy sektorze finansowym — stosuj DORA zamiast przepisów KSC o SZBI i zgłaszaniu incydentów (art. 8i KSC); ISO 27001 pomocniczo.
 
 ## 11. Ryzyka
 
 | Ryzyko | Opis | Mitygacja |
 |---|---|---|
 | Certyfikat ISO 27001:2013 wygasa | Brak aktualnego certyfikatu = utrata dowodu zgodności | Natychmiast inicjuj migrację na 2022 |
-| Incydent niezgłoszony do CSIRT | Sankcja KNF / KSC | Automatyczny trigger: wykrycie → klasyfikacja → zgłoszenie |
+| Incydent niezgłoszony do CSIRT | Kara organu właściwego ds. cyberbezpieczeństwa (art. 73, 74 KSC; także kierownik — art. 73a; najwcześniej po 3.04.2028 — art. 35 ustawy 2026/252); KNF tylko w sektorze finansowym | Automatyczny trigger: wykrycie → klasyfikacja → zgłoszenie |
 | Naruszenie RODO niezgłoszone w 72h | Kara UODO do 10 mln EUR lub 2% obrotu (naruszenie art. 33 RODO — art. 83 ust. 4 lit. a) | Procedura równoległego zgłoszenia RODO |
 | ISMS nie obejmuje dostawców chmurowych | Luki w zakresie; ryzyko przerzucone bez podstawy | Umowy z klauzulami bezpieczeństwa + audyt cloud |
 | Brak BCP/DRP dla procesów krytycznych | Brak odporności na incydent | BIA + BCP + testy co rok |
