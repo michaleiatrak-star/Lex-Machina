@@ -196,8 +196,12 @@ REŻIMY POMOCOWE
     nowego przyznania uwzględnia się pomoc przyznaną w **poprzednich 3 latach**;
     ⛔ NIE stosuj dawnego skrótu „rok bieżący + 2 poprzednie lata podatkowe”
     (re-ver F-135: EUR-Lex 2023/2831 motyw 11 i art. 3 ust. 2 + UOKiK,
-    2026-08-28) — jeden wspólny limit dla wszystkich sektorów;
-    transport drogowy towarów zrównany z pozostałymi (było 100 000 EUR)
+    2026-08-28) — limit na JEDNO PRZEDSIĘBIORSTWO, tj. łącznie z
+    podmiotami powiązanymi (art. 2 ust. 2); transport drogowy towarów
+    zrównany z pozostałymi (było 100 000 EUR). ⛔ Rozporządzenia NIE stosuje
+    się m.in. do produkcji podstawowej produktów rolnych, rybołówstwa i
+    akwakultury (art. 1 ust. 1 lit. a, c) — tam odrębna pomoc de minimis
+    w rolnictwie lub rybołówstwie
   - usługi w ogólnym interesie gospodarczym (UOIG): odrębne rozp.
     **2023/2832** (zastąpiło 360/2012)
   - ⛔ PUŁAPKA CZASOWA: o wyborze podstawy (1407/2013 vs 2023/2831)
@@ -304,13 +308,15 @@ ROZDZIAŁU)
 
 ⭐⭐ § 3 — przepisy § 1 i 2 stosuje się ODPOWIEDNIO do odroczonych lub
   rozłożonych na raty należności innych podmiotów (płatnicy, inkasenci,
-  następcy prawni, osoby trzecie).
+  spadkobiercy, osoby trzecie) oraz do odsetek od nieuregulowanych w
+  terminie zaliczek.
 
 ⭐⭐⭐ SKUTEK WYGAŚNIĘCIA — NIE JEST TO „utrata ulgi na przyszłość":
   decyzja wygasa Z MOCY PRAWA (ex lege), a więc odżywa PIERWOTNY termin
-  płatności — z konsekwencjami dla naliczania odsetek za zwłokę i dla
-  wymagalności całej kwoty. Organ wydaje decyzję STWIERDZAJĄCĄ wygaśnięcie
-  (deklaratoryjną), nie konstytutywną — dlatego spór o „czy wygasło" jest
+  płatności kwoty objętej wygaśnięciem (art. 49 § 2) — z konsekwencjami
+  dla odsetek za zwłokę; przy jednej lub dwóch ratach dotyczy to tylko tych
+  rat, przy trzech wszystkich niezapłaconych. Art. 67da nie
+  wymaga osobnej decyzji; ewentualna jest tylko STWIERDZAJĄCA — dlatego spór o „czy wygasło" jest
   sporem o FAKT (czy rata wpłynęła w terminie), nie o uznanie.
   ⭐ Linia obrony: wykazanie daty obciążenia rachunku / daty wpłaty
   zgodnie z regułami art. 60 Op. (dzień zapłaty), a nie daty zaksięgowania
@@ -339,6 +345,10 @@ ROZDZIAŁU)
     naczelnik urzędu skarbowego, bez progu kwotowego (§ 15 ust. 1); gdy
     zobowiązanie określił lub ustalił naczelnik urzędu celno-skarbowego,
     właściwy jest naczelnik US podatnika (§ 15 ust. 1a);
+  - podatki będące w całości dochodem JST, ale POBIERANE PRZEZ naczelnika
+    US: rozstrzyga naczelnik US, wyłącznie za ZGODĄ przewodniczącego zarządu
+    JST (postanowienie bez zażalenia — art. 22 ust. 1 ustawy o dochodach JST,
+    t.j. Dz.U. 2026 poz. 1252); odwołanie do dyrektora IAS;
   - podatki i opłaty stanowiące dochód GMINY (podatek od nieruchomości,
     rolny, leśny, od środków transportowych, opłata skarbowa, opłata
     targowa, uzdrowiskowa, opłata za gospodarowanie odpadami): **wójt,
@@ -433,9 +443,10 @@ ROZDZIAŁU)
   osobny zakres, opisany w module głównym `mod-OP-ordynacja-podatkowa.md`).
   Nie można umorzyć zaległości, która wygasła przez przedawnienie —
   wniosek stanie się bezprzedmiotowy. ⭐ Odwrotnie: samo złożenie wniosku
-  o ulgę nie przerywa i nie zawiesza biegu przedawnienia — ⚠️ przy sprawie
-  sprawdź, czy w konkretnym układzie nie zachodzi inna przesłanka
-  zawieszenia z art. 70.
+  o ulgę nie przerywa i nie zawiesza biegu przedawnienia, ale DECYZJA o
+  odroczeniu lub ratach ZAWIESZA go od dnia jej wydania do terminu płatności
+  odroczonej kwoty albo ostatniej raty (art. 70 § 2 pkt 1) — ulga wydłuża
+  więc okres przedawnienia. ⚠️ Sprawdź też inne przesłanki z art. 70.
 ```
 
 ---

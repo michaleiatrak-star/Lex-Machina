@@ -23,7 +23,7 @@ source_policy: "RZĄD 1 only"
 
 ## 2. Kogo dotyczy
 
-- Jednostki składowe grup, których skonsolidowany przychód wynosił co najmniej 750 000 000 euro w co najmniej 2 z 4 lat poprzedzających (art. 4 ust. 1–2); zasady ustalania progu (art. 4 ust. 3); lokalizacja jednostki i stałego zakładu (art. 7–9).
+- Jednostki składowe grup, których skonsolidowany przychód wynosił co najmniej 750 000 000 euro w co najmniej 2 z 4 lat poprzedzających (art. 4 ust. 1–2); zasady ustalania progu (art. 4 ust. 3); lokalizacja jednostki i stałego zakładu (art. 7–9). Poza ustawą są jednostki wyłączone, m.in. rządowe, nienastawione na zysk, fundusze emerytalne i część funduszy inwestycyjnych (art. 5). Grupa krajowa podlega tylko krajowemu podatkowi wyrównawczemu (art. 6 ust. 1) i nie oblicza go za pierwsze 5 lat (art. 129 ust. 3).
 - Minimalna stawka podatkowa 15% (definicja w art. 2).
 
 ## 3. Mapa działów
@@ -37,12 +37,14 @@ source_policy: "RZĄD 1 only"
 | IX | szczególne systemy: jednostki przejrzyste, systemy opodatkowania wypłaty zysków (art. 115), jednostki inwestycyjne |
 | X | bezpieczne przystanie i de minimis (art. 124 i nast.), początkowy okres działalności (art. 128 i nast.) |
 | XI | obowiązki administracyjne (art. 133–137) |
-| XIII | przepisy epizodyczne: tymczasowa bezpieczna przystań CBCR (art. 147–149), wybory i oświadczenia (art. 154–155) |
+| XIII | przepisy epizodyczne: tymczasowa bezpieczna przystań CBCR (art. 147–149), wybór stosowania ustawy za 2024 r. (art. 154–155; oświadczenie notarialne tylko od 1.03 do 30.05.2026, nieodwoływalne); terminy przejściowe (art. 156) |
 
 ## 4. Obowiązki i terminy
 
-- Informacja o opodatkowaniu wyrównawczym — do końca 15. miesiąca po roku podatkowym, elektronicznie (art. 133 ust. 1–2); za pierwszy rok podatkowy — do końca 18. miesiąca (ust. 10); możliwość realizacji przez wyznaczoną jednostkę (ust. 3).
+- Informacja o opodatkowaniu wyrównawczym — do końca 15. miesiąca po roku podatkowym, elektronicznie (art. 133 ust. 1–2); za pierwszy rok podatkowy — do końca 18. miesiąca (ust. 10); może ją złożyć jedna polska jednostka upoważniona pisemnie przez wszystkie pozostałe (ust. 3). Gdy informację złożono w jurysdykcji z kwalifikowaną umową o wymianie, w Polsce składa się tylko zawiadomienie, w tych samych terminach (ust. 4, 7, 10).
 - Zeznanie i zapłata każdego z trzech podatków — do końca 18. miesiąca po roku podatkowym (art. 134 ust. 1); za pierwszy rok — do końca 21. miesiąca (ust. 2).
+- ⚠️ Terminy wydłużone (18 i 21 miesięcy) NIE przysługują grupie objętej już za rok rozpoczęty od 31.12.2023 do 31.12.2024 równoważnymi przepisami innego państwa, która miała wtedy jednostki w RP i nie dokonała wyboru z art. 154 ust. 1 (art. 156 ust. 3). Terminy sprzed 30.06.2026 (informacja, zawiadomienia) i 30.09.2026 (zeznanie i wpłata) upłynęły w tych dniach (art. 156 ust. 1).
+- Zawiadomienie o rozpoczęciu początkowego okresu działalności — do końca 15. miesiąca, za pierwszy rok 18. miesiąca (art. 129 ust. 4–5).
 - Wybory podatkowe — art. 137; korekty — art. 136.
 - Zmiany: CIT, rachunkowość, Ordynacja podatkowa, KKS, PPSA, KAS, wymiana informacji (art. 138–146).
 

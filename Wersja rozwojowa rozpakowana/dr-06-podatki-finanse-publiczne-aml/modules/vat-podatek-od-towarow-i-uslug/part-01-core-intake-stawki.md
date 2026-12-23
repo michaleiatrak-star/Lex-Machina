@@ -17,7 +17,7 @@
 ## 1. CORE
 
 ### Zakres
-VAT — podatek od towarów i usług; BAZA WERYFIKACJI STAWEK (sekcja 3: ISAP/zał. 3 i 10 + rozp. Dz.U. 2023 poz. 2670, ISZTAR4 dla kodów CN z datą symulacji, PKWiU 2015 dla usług, EUREKA, WIS); rejestracja, odliczenie VAT naliczonego, zwrot VAT, JPK_V7M/K, split payment (MPP), WIS (wiążąca informacja stawkowa), biała lista podatników VAT, solidarna odpowiedzialność nabywcy, KSeF, grupa VAT (art. 8c-8e, 15a), miejsce świadczenia usług (art. 28a-28o, w tym FE/stałe miejsce prowadzenia działalności), obowiązek podatkowy — zasady ogólne (art. 19a), podstawa opodatkowania i faktury korygujące in minus/in plus (art. 29a), zwolnienia przedmiotowe (art. 43) i VAT a nieruchomości (pierwsze zasiedlenie, opcja opodatkowania, relacja z PCC), ulga na złe długi (art. 89a-89b), sankcje VAT — dodatkowe zobowiązanie podatkowe (art. 112b-112c), bony jednego i różnego przeznaczenia — SPV/MPV (art. 8a-8b, art. 2 pkt 41-45), pusta faktura i obowiązek zapłaty podatku z samej faktury (art. 108), wyłączenia prawa do odliczenia — katalog negatywny (art. 88), odliczenie częściowe: proporcja (art. 90), prewspółczynnik (art. 86 ust. 2a-2h) i korekta wieloletnia 5/10 lat (art. 91, 90a-90c), nieodpłatne przekazania i świadczenia oraz refakturowanie (art. 7 ust. 2-4 i 7, art. 8 ust. 2, 2a, 5), zwrot różnicy podatku i przedłużenie terminu weryfikacji (art. 87), ewidencja JPK_V7 i sankcje ewidencyjne (art. 109, 109a, 110), wyłączenie zbycia przedsiębiorstwa i ZCP (art. 6 pkt 1), miejsce dostawy towarów i transakcje łańcuchowe (art. 22 ust. 1-2d), organy władzy publicznej — imperium vs dominium (art. 15 ust. 6), deklaracje i informacje podsumowujące VAT-UE (art. 99-100), odwrotne obciążenie po reformie (art. 17 + rozdz. 1c: art. 145e-145k), systematyka fakturowania (art. 106b, 106e, 106i, 106j, 106k), procedury szczególne — turystyka (art. 119) i rolnik ryczałtowy (art. 115-118).
+VAT — podatek od towarów i usług; BAZA WERYFIKACJI STAWEK (sekcja 3: ISAP/zał. 3 i 10 + rozp. Dz.U. 2023 poz. 2670, ISZTAR4 dla kodów CN z datą symulacji, PKWiU 2015 dla usług, EUREKA, WIS); rejestracja, odliczenie VAT naliczonego, zwrot VAT, JPK_V7M/K, split payment (MPP), WIS (wiążąca informacja stawkowa), biała lista podatników VAT, solidarna odpowiedzialność nabywcy, KSeF, grupa VAT (art. 8c-8e, 15a), miejsce świadczenia usług (art. 28a-28o, w tym FE/stałe miejsce prowadzenia działalności), obowiązek podatkowy — zasady ogólne (art. 19a), podstawa opodatkowania i faktury korygujące in minus/in plus (art. 29a), zwolnienia przedmiotowe (art. 43) i VAT a nieruchomości (pierwsze zasiedlenie, opcja opodatkowania, relacja z PCC), ulga na złe długi (art. 89a-89b), sankcje VAT — dodatkowe zobowiązanie podatkowe (art. 112b-112c), bony jednego i różnego przeznaczenia — SPV/MPV (art. 8a-8b, art. 2 pkt 41-45), pusta faktura i obowiązek zapłaty podatku z samej faktury (art. 108), wyłączenia prawa do odliczenia — katalog negatywny (art. 88), odliczenie częściowe: proporcja (art. 90), prewspółczynnik (art. 86 ust. 2a-2h) i korekta wieloletnia 5/10 lat (art. 91, 90a-90c), nieodpłatne przekazania i świadczenia oraz refakturowanie (art. 7 ust. 2-4 i 7, art. 8 ust. 2, 2a, 5), zwrot różnicy podatku i przedłużenie terminu weryfikacji (art. 87), ewidencja JPK_V7 i sankcje ewidencyjne (art. 109, 109a, 110), wyłączenie zbycia przedsiębiorstwa i ZCP (art. 6 pkt 1), miejsce dostawy towarów i transakcje łańcuchowe (art. 22 ust. 1-2d), organy władzy publicznej — imperium vs dominium (art. 15 ust. 6), deklaracje i informacje podsumowujące VAT-UE (art. 99-100), odwrotne obciążenie po reformie (art. 17 + rozdz. 1c: art. 145e-145k), systematyka fakturowania (art. 106b, 106e, 106i, 106j; art. 106k uchylony), procedury szczególne — turystyka (art. 119) i rolnik ryczałtowy (art. 115-118).
 
 ### Akt
 
@@ -167,7 +167,12 @@ C1. EUREKA — SYSTEM INFORMACYJNY MF/KIS
 
 D1. WIS — WIĄŻĄCA INFORMACJA STAWKOWA (art. 42a-42i ustawy VAT)
     Wniosek do Dyrektora Krajowej Informacji Skarbowej.
-    ⭐ TO JEDYNY instrument dający OCHRONĘ PRAWNĄ co do stawki
+    ⭐ PODSTAWOWY instrument dający OCHRONĘ PRAWNĄ co do stawki (obok
+      ochrony z art. 42c ust. 3: opublikowana cudza WIS, własna WIA)
+    ⛔ NIE WYDAJE SIĘ WIS, gdy w dniu wniosku ten sam zakres jest
+      przedmiotem postępowania podatkowego, kontroli podatkowej lub
+      celno-skarbowej albo został już rozstrzygnięty decyzją lub
+      postanowieniem (art. 42b ust. 8a)
     ⭐ WAŻNOŚĆ WIS: 5 LAT od dnia następującego po doręczeniu (art. 42ha
       ust. 1); wcześniej wygasa z mocy prawa, gdy zmiana przepisów czyni
       klasyfikację lub stawkę niezgodną (art. 42h ust. 1). PKWiU 2015 do
@@ -188,8 +193,12 @@ KROK 1 — USTAL PRZEDMIOT: czy to TOWAR, USŁUGA, czy ŚWIADCZENIE
   to samodzielny spór, nie formalność (patrz gastronomia/catering w
   `mod-VAT-klasyfikacja-produktow-baza-niejednoznacznosci.md`, sekcja 2.6)
 
-KROK 2 — USTAL DATĘ CZYNNOŚCI. Stawkę stosuje się wg stanu prawnego z
-  daty POWSTANIA OBOWIĄZKU PODATKOWEGO (art. 19a — pełna treść w
+KROK 2 — USTAL DATĘ CZYNNOŚCI. Gdy stawka się zmieniła, dla czynności
+  WYKONANEJ PRZED zmianą decyduje moment WYKONANIA, choćby obowiązek
+  podatkowy powstał później (art. 41 ust. 14a; okresy rozliczeniowe —
+  ust. 14c–14d); zapłata otrzymana przed zmianą zachowuje dawną stawkę
+  (ust. 14f); data obowiązku podatkowego decyduje przy imporcie i WNT
+  (ust. 14g). Obowiązek podatkowy ustal odrębnie (art. 19a — pełna treść w
   module siostrzanym `mod-VAT-obowiazek-podstawa-zwolnienia-
   nieruchomosci.md`, sekcja "4a. OBOWIĄZEK PODATKOWY — ZASADY OGÓLNE"),
   nie z dnia analizy. W ISZTAR4 wpisz tę datę jako „datę symulacji"

@@ -28,15 +28,19 @@ DEFINICJE (art. 110a) — KLUCZOWE pojęcia: AKCEPTANT (odbiorca
   płatności w rozumieniu ustawy O usługach płatniczych), BIC, DOSTAWCA
   usług płatniczych (odesłanie DO art. 4 ust. 2 pkt 1-6 i 9 ustawy O
   usługach płatniczych — a WIĘC KATALOG szerszy niż WYŁĄCZNIE banki:
-  obejmuje TAKŻE instytucje płatnicze, MAŁE instytucje płatnicze,
-  instytucje PIENIĄDZA elektronicznego), IBAN.
+  obejmuje TAKŻE instytucje płatnicze, instytucje PIENIĄDZA
+  elektronicznego i SKOK, ale NIE małe instytucje płatnicze ani biura
+  usług płatniczych — to pkt 11 i 10, poza odesłaniem), IBAN.
 
 ⭐⭐⭐ PRÓG OBOWIĄZKOWEGO RAPORTOWANIA (art. 110b): raportowanie CESOP
   jest OBLIGATORYJNE, jeśli dostawca usług PŁATNICZYCH przeprowadzi
   W danym PAŃSTWIE członkowskim WIĘCEJ niż 25 PŁATNOŚCI transgranicznych
   W trakcie KWARTAŁU wobec TEGO SAMEGO odbiorcy (akceptanta). Płatność
-  TRANSGRANICZNA = płatnik ZNAJDUJE SIĘ w UE, a ODBIORCA płatności —
-  W UE LUB w państwie TRZECIM.
+  TRANSGRANICZNA = płatnik ZNAJDUJE SIĘ w jednym państwie członkowskim,
+  a ODBIORCA płatności — w INNYM państwie członkowskim LUB w państwie
+  TRZECIM (ust. 2). Dostawca PŁATNIKA nie prowadzi ewidencji, gdy choć
+  jeden dostawca odbiorcy znajduje się w państwie członkowskim, ale
+  wlicza te płatności do progu (ust. 5).
 
 OBOWIĄZKI DOSTAWCY USŁUG PŁATNICZYCH:
   □ prowadzenie EWIDENCJI odbiorców płatności ORAZ płatności
@@ -128,9 +132,10 @@ JEDNOSTKI ORGANIZACYJNE OBJĘTE CENTRALIZACJĄ:
     budżetowe
   □ utworzone PRZEZ JST (lub ZWIĄZKI JST) samorządowe ZAKŁADY
     budżetowe
-  ⭐ centralizacji PODLEGAJĄ RÓWNIEŻ związki MIĘDZYGMINNE, związki
-  POWIATÓW i związki POWIATOWO-GMINNE, PRZEJMUJĄCE na PODSTAWIE
-  ustaw prawa I obowiązki JST
+  ⚠️ ustawa centralizacyjna mówi TYLKO o JST i jednostkach utworzonych
+  przez JST (art. 2 pkt 1, art. 3); związków MIĘDZYGMINNYCH, związków
+  POWIATÓW i związków POWIATOWO-GMINNYCH NIE wymienia — ich rozliczenia
+  ustal odrębnie, nie wywodź obowiązku z tej ustawy
 
 ⛔ ZASADA "WSZYSTKO ALBO NIC": centralizacji NIE MOŻNA dokonać CZĘŚCIOWO
   — NIE MOŻNA rozliczać SIĘ w sposób SCENTRALIZOWANY tylko W wybranych
@@ -165,7 +170,8 @@ MECHANIZM (art. 43 ust. 3): rolnik RYCZAŁTOWY dokonujący dostawy
   produktów ROLNYCH lub świadczący USŁUGI rolnicze, ZWOLNIONE na
   podstawie art. 43 ust. 1 pkt 3, MOŻE zrezygnować Z tego zwolnienia
   POD warunkiem DOKONANIA zgłoszenia rejestracyjnego Z art. 96 ust.
-  1 i 2 (formularz VAT-R) — ⭐ UPROSZCZENIE od 1.04.2011 r.: dawniej
+  1 i 2 (formularz VAT-R; od 1.01.2027 tylko ust. 1, bo ust. 2 uchyla
+  2026/1270) — ⭐ UPROSZCZENIE od 1.04.2011 r.: dawniej
   (do 31.03.2011 r.) wymagany BYŁ DODATKOWO próg WARTOŚCI sprzedaży
   W poprzednim roku PODATKOWYM przekraczający 20 000 zł — TEN
   dodatkowy WARUNEK ZOSTAŁ zniesiony, DZIŚ wystarcza SAMO zgłoszenie
@@ -215,11 +221,10 @@ loading):
   technicznych rachunku VAT PRZY MPP, mniejszy PRIORYTET praktyczny
   niż już OPRACOWANE mechanizmy podstawowe
 
-□ Art. 92-95 (Dział IX rozdz. 2 — DALSZA część odliczania częściowego
-  i KOREKTY podatku naliczonego) — UZUPEŁNIENIE już OPRACOWANEJ
-  proporcji/prewspółczynnika Z art. 90/90a-90c/91 (patrz MAPA-AKTOW,
-  wcześniejsze ITERACJE) — dotyczy SZCZEGÓŁOWYCH przypadków korekty
-  wieloletniej
+□ Art. 92 (Dział IX rozdz. 2) — tylko upoważnienia do rozporządzeń
+  (zwrot podatku naliczonego jednostce nabywającej; ograniczenia
+  odliczenia w działalności rolniczej); art. 93-95 są UCHYLONE.
+  Korekta wieloletnia: art. 90a-91
 
 □ Art. 112-112aa (Rozdział 4 — TERMINY przechowywania dokumentów) —
   temat TECHNICZNY, względnie NISKIE ryzyko sporne, WYSOKI priorytet
@@ -243,9 +248,9 @@ loading):
   tego zakresu, sprawdź NAJPIERW ten moduł, GDYŻ może JUŻ zawierać
   wystarczające OMÓWIENIE nawigacyjne
 
-□ Art. 106a/106d/106f/106l/106m-106q (SZCZEGÓŁOWE elementy systematyki
+□ Art. 106a/106d/106f/106l/106m/106o-106q (SZCZEGÓŁOWE elementy systematyki
   fakturowania, poza JUŻ opracowanymi w iteracji III art. 106b/106e/
-  106i/106j/106k) — DROBNE, techniczne PRZEPISY o zakresie STOSOWANIA
+  106i/106j; art. 106k i 106n są UCHYLONE) — DROBNE, techniczne PRZEPISY o zakresie STOSOWANIA
   poszczególnych PRZEPISÓW faktur (np. faktury UPROSZCZONE, faktury
   wystawiane PRZEZ nabywcę — "self-billing", elementy FAKTUR w
   procedurach SZCZEGÓLNYCH) — NAJNIŻSZY priorytet W tej grupie, DO
