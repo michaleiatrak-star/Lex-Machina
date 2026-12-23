@@ -40,16 +40,17 @@ art. 91 jako „niedopełnienie obowiązku celnego".
 | **Paserstwo celne** — nabycie, przechowanie, przewóz towaru z czynu z art. 86–90 § 1 | art. 91 § 1 KKS | grzywna do 720 stawek albo pozbawienie wolności **do lat 3**, albo obie |
 | Wyroby akcyzowe: wydanie wbrew przepisom / sprzedaż bez oznaczenia / **paserstwo akcyzowe** / produkcja lub magazynowanie poza składem | art. 63, 63a, **65**, 69a KKS | odczyt przepisu przy sprawie |
 
-⚠️ W każdym z typów: **mała wartość** (≤ 200-krotność minimalnego wynagrodzenia, art. 53 § 14)
+⚠️ W typach z art. 54, 63, 63a, 65 § 1, 86, 87 i 91 § 1 (art. 69a: tylko wypadek mniejszej wagi — § 2): **mała wartość** (≤ 200-krotność minimalnego wynagrodzenia, art. 53 § 14)
 → tylko grzywna do 720 stawek; **nie przekracza ustawowego progu** (5-krotność, art. 53 § 3 i § 6)
 → wykroczenie skarbowe.
 
 > **Kwalifikator karny:** przemyt narkotyków → art. 55 ustawy o przeciwdziałaniu narkomanii; broni → art. 263 KK. Zbieg KKS z innym przestępstwem jest IDEALNY (art. 8 KKS): stosuje się każdy z przepisów, wykonaniu podlega najsurowsza kara — nie kumulatywna kwalifikacja z art. 11 § 2 KK.
 
 ### Czynny żal (art. 16 KKS)
-- Skuteczny do czasu wszczęcia postępowania przez organ
-- Wymaga dobrowolnego ujawnienia czynu + uiszczenia uszczuplonej należności
-- Pisemnie do właściwego urzędu celno-skarbowego
+- Bezskuteczny, gdy organ ścigania miał już wyraźnie udokumentowaną wiadomość o czynie albo rozpoczął czynność służbową (przeszukanie, czynność sprawdzającą, kontrolę) zmierzającą do jego ujawnienia, chyba że nie dała ona podstaw do wszczęcia postępowania (§ 5)
+- Wymaga ujawnienia istotnych okoliczności, w tym współdziałających, oraz zapłaty całej uszczuplonej należności w terminie wyznaczonym przez organ (§ 1–2); nie korzysta m.in. sprawca kierujący czynem (§ 6)
+- Na piśmie, ustnie do protokołu albo przez e-Urząd Skarbowy (§ 4–4a), do organu powołanego do ścigania
+- Przy błędnej deklaracji: prawnie skuteczna korekta z zapłatą przed wszczęciem postępowania przygotowawczego (art. 16a KKS)
 
 ---
 
@@ -63,7 +64,7 @@ Dyrektor Izby Administracji Skarbowej (IAS)
 Wojewódzki Sąd Administracyjny (WSA)
   ↓ skarga (30 dni od doręczenia decyzji IAS)
 Naczelny Sąd Administracyjny (NSA)
-  ↓ skarga kasacyjna (30 dni od doręczenia wyroku WSA)
+  ↓ skarga kasacyjna (30 dni od doręczenia odpisu wyroku WSA z uzasadnieniem — art. 177 § 1 PPSA)
 ```
 
 > Ścieżka odwoławcza dla cła i WIT (klasyfikacja taryfowa) →

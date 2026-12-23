@@ -30,7 +30,7 @@ PORÓWNAWCZA
 | Wszczęcie | PO 7 dniach, PRZED 30 dniem OD doręczenia zawiadomienia | Z CHWILĄ doręczenia UPOWAŻNIENIA |
 | SPRZECIW przedsiębiorcy | ⭐⭐⭐ MOŻLIWY (3 dni ROBOCZE; art. 59 Prawa przedsiębiorców) | BRAK tego mechanizmu (art. 65 pkt 2 Prawa przedsiębiorców) |
 | Cel (W ZAŁOŻENIU) | STANDARDOWA weryfikacja | WYKRYWANIE poważnych uchybień (karuzele VAT) |
-| Zakończenie | PROTOKÓŁ kontroli | WYNIK kontroli |
+| Zakończenie | PROTOKÓŁ kontroli (kontrola kończy się w dniu jego doręczenia; zastrzeżenia lub wyjaśnienia z wnioskami dowodowymi — 14 dni od doręczenia, brak = przyjęcie, że ustaleń się nie kwestionuje; art. 291 § 1, 3 i 4 OP) | WYNIK kontroli |
 
 ⭐ PODMIOT kontrolowany: kontrola PODATKOWA MOŻE być przeprowadzana
   U KAŻDEGO przedsiębiorcy — POWÓD wszczęcia NIE MUSI być
@@ -133,11 +133,13 @@ DEREGULACYJNY (BRZOSKI)
      terminu do dnia zakończenia kontroli (art. 54 § 1 pkt 7c; wyłączenia
      z terminu: art. 54 § 2a OP) — ⭐ ISTOTNA
      OCHRONA podatnika PRZED przewlekłością POSTĘPOWANIA
-     kontrolnego — DOTYCZY OBU typów kontroli
+     kontrolnego — DOTYCZY OBU typów kontroli; do kontroli wszczętych
+     przed 4.11.2025 tylko, gdy wszczęto je w okresie 6 miesięcy przed
+     tym dniem i nie zakończono przed nim (art. 2 ustawy Dz.U. 2025 poz. 1414)
   2) ZASADA rozstrzygania NIEDAJĄCYCH się usunąć WĄTPLIWOŚCI co DO
      stanu FAKTYCZNEGO na KORZYŚĆ podatnika — ZASTOSOWANIE W
-     postępowaniach WSZCZYNANYCH z URZĘDU — OGRANICZONA licznymi
-     WYJĄTKAMI (m.in. interes PUBLICZNY, obowiązek DOWODOWY strony)
+     postępowaniach WSZCZYNANYCH z URZĘDU (art. 122 § 2 OP) — OGRANICZONA
+     WYJĄTKAMI (m.in. strony o SPORNYCH interesach, ważny interes PUBLICZNY, obowiązek DOWODOWY strony)
      — ⚠️ NIE jest to ZASADA bezwzględna, WYMAGA oceny W
      konkretnych OKOLICZNOŚCIACH
 

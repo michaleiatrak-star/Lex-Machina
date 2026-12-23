@@ -99,6 +99,12 @@ WARUNKI SZCZEGÓŁOWE (§ 3 rozporządzenia):
     końca roku, JEŻELI okres wykonywania TYCH czynności jest
     KRÓTSZY niż 6 miesięcy)
 
+⭐⭐⭐ UTRATA ZWOLNIENIA (§ 5): przekroczenie 20 000 zł — kasa po upływie
+  DWÓCH MIESIĘCY następujących po miesiącu przekroczenia; wykonanie
+  czynności z § 4 ust. 1 — OD RAZU. Limitu nie stosuje się do tych,
+  którzy w poprzednim roku byli OBOWIĄZANI do ewidencji lub utracili
+  zwolnienie (§ 3 ust. 2 pkt 1)
+
 ⭐ OBLICZENIE WARTOŚCI SPRZEDAŻY: PRZY obliczaniu wartości SPRZEDAŻY
   dla celów progu 20 000 zł NIE uwzględnia się NALEŻNEGO podatku od
   towarów i usług (§ 3 ust. 3 pkt 2) — ⭐⭐ WYŁĄCZONE z TEJ sprzedaży
@@ -118,12 +124,10 @@ WARUNKI SZCZEGÓŁOWE (§ 3 rozporządzenia):
   pracodawcy oraz spółdzielni i wspólnot, i nowa poz. 59 — automaty na bilon bez stałego
   zasilania elektrycznego)
 
-⭐ PRZYKŁAD SZCZEGÓLNEGO WYŁĄCZENIA: dostawa WĘGLA, brykietów i
-  podobnych PALIW stałych wytwarzanych Z węgla/węgla BRUNATNEGO/
-  koksu/półkoksu, PRZEZNACZONYCH do celów OPAŁOWYCH, DOKONYWANA przez
-  PRZEDSIĘBIORSTWO górnicze (W TYM kopalnię) — jeśli DOSTAWA W CAŁOŚCI
-  ZOSTAŁA udokumentowana FAKTURĄ — objęta ZWOLNIENIEM od PIERWSZEJ
-  złotówki, BEZ konieczności spełnienia INNYCH warunków
+⭐ WĘGIEL OPAŁOWY: co do zasady KASA od pierwszej sprzedaży (§ 4 ust. 1
+  pkt 1 lit. u). WYJĄTEK: dostawa przez PRZEDSIĘBIORSTWO górnicze (W TYM
+  kopalnię) W CAŁOŚCI udokumentowana FAKTURĄ (§ 4 ust. 3 pkt 1 lit. c) —
+  znosi tylko bezwzględny obowiązek; zwolnienie nadal zależy od § 2 lub § 3
 
 ⭐⭐⭐ TOWARY I USŁUGI WYMAGAJĄCE KASY BEZWZGLĘDNIE (§ 4) — WYŁĄCZENIE
   ZE WSZYSTKICH ZWOLNIEŃ: NIEKTÓRE towary/usługi WYMAGAJĄ kasy
@@ -132,9 +136,18 @@ WARUNKI SZCZEGÓŁOWE (§ 3 rozporządzenia):
   źródłach) OBEJMUJE m.in.:
   □ wyroby TYTONIOWE (papierosy, cygara, TYTOŃ, e-papierosy z
     NIKOTYNĄ, podgrzewane wyroby TYTONIOWE)
-  □ napoje ALKOHOLOWE o zawartości POWYŻEJ 0,5% (Z WYŁĄCZENIEM
+  □ napoje ALKOHOLOWE o zawartości POWYŻEJ 1,2%, a mieszaniny piwa z
+    napojami bezalkoholowymi — POWYŻEJ 0,5% (Z WYŁĄCZENIEM
     sprzedaży NA pokładzie samolotu)
   □ PERFUMY, wody TOALETOWE (Z analogicznym wyłączeniem POKŁADOWYM)
+  □ paliwa silnikowe, gaz płynny, węgiel opałowy, części do pojazdów,
+    elektronika i komputery, sprzęt fotograficzny (§ 4 ust. 1 pkt 1)
+  □ USŁUGI (§ 4 ust. 1 pkt 2): lekarskie i dentystyczne, prawnicze,
+    doradztwo podatkowe, fryzjerskie i kosmetyczne, gastronomia i
+    catering, naprawa pojazdów i wymiana opon, taksówki, mycie
+    samochodów, parkingi (wyjątki — § 4 ust. 2–3; m.in. porady
+    lekarskie, prawnicze i podatkowe wyłącznie na odległość, zapłacone
+    w całości przelewem — poz. 42 załącznika)
   ⭐ obowiązek instalacji KASY dotyczy TYCH towarów/usług JESZCZE
   PRZED dokonaniem PIERWSZEJ sprzedaży NA rzecz osób FIZYCZNYCH — NIE
   można "dorosnąć" DO progu, TRZEBA mieć KASĘ OD pierwszej transakcji
@@ -176,19 +189,19 @@ PRZEGLĄDY TECHNICZNE: obowiązkowe CO 2 LATA (⭐ potwierdzone
   ⚠️ SPRAWDŹ oba te moduły DLA pełnego omówienia SANKCJI, TA sekcja
   jest wyłącznie SYGNALIZACYJNA)
 
-⭐⭐ ULGA NA ZAKUP KASY: 90% ceny ZAKUPU, NIE więcej niż 700 ZŁ (art.
-  111a ustawy O VAT — ⭐ ZGODNE z już OPRACOWANĄ treścią w mod-VAT-
+⭐⭐ ULGA NA ZAKUP KASY: 90% ceny ZAKUPU netto, NIE więcej niż 700 ZŁ,
+  tylko kasa online, przy terminowym rozpoczęciu ewidencji i zakupie
+  do 6 miesięcy od jej rozpoczęcia; zwrot ulgi, gdy w 3 lata zakończono
+  działalność lub pominięto przegląd (art. 111 ust. 4 i 6 ustawy O VAT — ⭐ ZGODNE z już OPRACOWANĄ treścią w mod-VAT-
   podatek-od-towarow-i-uslug.md i mod-podatki-sektorowe-... — NIE
   duplikować szczegółowej analizy, TA sekcja TYLKO potwierdza
   spójność międzymodułową)
 
-OBOWIĄZEK TERMINALA PŁATNICZEGO: art. 19a ustawy z 6.03.2018 r. —
-  Prawo PRZEDSIĘBIORCÓW — obowiązek POSIADANIA terminala PŁATNICZEGO
-  OD 1.01.2022 r. — ⭐ POWIĄZANY, choć ODRĘBNY OD samego obowiązku
-  kasy FISKALNEJ — dotyczy MOŻLIWOŚCI przyjmowania PŁATNOŚCI
-  bezgotówkowych, NIE ewidencjonowania sprzedaży JAKO takiego —
-  ⚠️ [ZAKRES NIEOPRACOWANY SZCZEGÓŁOWO] dokładne WARUNKI i wyjątki
-  od TEGO obowiązku wymagają POGŁĘBIENIA przy konkretnej sprawie
+OBOWIĄZEK PŁATNOŚCI BEZGOTÓWKOWYCH: art. 19a ustawy z 6.03.2018 r. —
+  Prawo PRZEDSIĘBIORCÓW — przedsiębiorca zapewnia możliwość zapłaty
+  instrumentem PŁATNICZYM w każdym miejscu działalności; NIE dotyczy
+  przedsiębiorcy bez obowiązku kasy FISKALNEJ (ust. 2). Skutek w VAT:
+  utrata rozliczeń kwartalnych (art. 99 ust. 3a pkt 4 ustawy o VAT)
 
 PARAGON Z NIP JAKO FAKTURA: art. 106e ust. 5 pkt 3 ustawy o VAT — paragon z NIP nabywcy do
   450 zł brutto traktowany jest jak faktura
@@ -208,6 +221,8 @@ RELACJA Z KSEF — ZMIANA OD 1.01.2027: podatnicy obowiązani do faktur ustruktu
   zobowiązanie w wysokości **30% podatku naliczonego** przy nabyciu towarów i usług za okres
   bez ewidencji. Nie dotyczy osób fizycznych, które za ten sam czyn ponoszą odpowiedzialność z
   KKS. ⛔ Nie powołuj art. 112b — reguluje inne naruszenia (zaniżenie zobowiązania)
+⭐ BRAK PRZEGLĄDU W TERMINIE: kara 300 zł decyzją naczelnika US (art. 111 ust. 6ka; starsze kasy
+  bez połączenia z CRK — art. 145a ust. 10)
 
 ⭐ ODPOWIEDZIALNOŚĆ KARNOSKARBOWA:
   □ sprzedaż z pominięciem kasy albo niewydanie paragonu: **art. 62 § 4 KKS** — grzywna do 180
@@ -250,7 +265,6 @@ poz. 1902.
 ZIDENTYFIKOWANE LUKI DO DALSZEGO POGŁĘBIENIA:
 □ Pełna treść załącznika do rozporządzenia (katalog zwolnień
   przedmiotowych) — wymieniona tylko przykładowo
-□ Dokładny mechanizm i wysokość sankcji z art. 112b ustawy o VAT
 □ Różnice proceduralne między czterema rodzajami kas (online, EJ,
   papierowa, wirtualna)
 □ Dokładny mechanizm współistnienia kas fiskalnych z KSeF

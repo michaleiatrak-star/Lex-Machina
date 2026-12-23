@@ -31,7 +31,7 @@ source_policy: "RZĄD 1 only"
 
 ## 4. Sankcje
 
-- Kara pieniężna do 1 500 000 zł dla instytucji zobowiązanej za nieprzekazanie w terminie, niekompletne lub niezgodne informacje; nakłada KNF albo naczelnik urzędu celno-skarbowego, zależnie od kontroli (art. 31 ust. 2); izba rozliczeniowa (art. 32).
+- Kara pieniężna do 1 500 000 zł dla instytucji zobowiązanej za nieprzekazanie w terminie, niekompletne lub niezgodne informacje; nakłada KNF albo naczelnik urzędu celno-skarbowego, zależnie od kontroli (art. 31 ust. 2); organ może odstąpić od kary, gdy informację przekazano w terminie 14 dni od zdarzenia (bez sobót i dni wolnych — art. 31 ust. 3–4); od decyzji naczelnika UCS odwołanie do Szefa KAS w 14 dni (ust. 6); izba rozliczeniowa (art. 32).
 - Przestępstwa: ujawnienie informacji z SInF osobom nieuprawnionym (art. 34), przetwarzanie bez uprawnienia (art. 35).
 
 ## 5. Praktyka

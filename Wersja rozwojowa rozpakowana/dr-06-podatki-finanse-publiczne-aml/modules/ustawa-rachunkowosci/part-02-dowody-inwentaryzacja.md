@@ -41,8 +41,9 @@
   → DOWODY KORYGUJĄCE poprzednie zapisy (art. 20 ust. 3 pkt 2)
   → DOWODY ROZLICZENIOWE — UJMUJĄ dokonane WCZEŚNIEJ
     zapisy ZGODNIE Z NOWYMI kryteriami klasyfikacyjnymi
-  → ⭐⭐ DOWODY ZASTĘPCZE — WYSTAWIANE W ZASTĘPSTWIE do CZASU
-    otrzymania dowodu zewnętrznego OBCEGO — art. 20 ust. 4: KIEROWNIK
+  → ⭐⭐ DOWODY ZASTĘPCZE — (a) TYMCZASOWE: WYSTAWIANE do CZASU
+    otrzymania dowodu zewnętrznego OBCEGO (art. 20 ust. 3 pkt 3);
+    (b) gdy dowodu NIE DA SIĘ uzyskać — art. 20 ust. 4: KIEROWNIK
     jednostki MOŻE zezwolić NA udokumentowanie operacji ZA POMOCĄ
     dowodu zastępczego, SPORZĄDZONEGO PRZEZ osoby DOKONUJĄCE tych
     operacji — ALE TYLKO W RAZIE UZASADNIONEGO BRAKU MOŻLIWOŚCI
@@ -74,16 +75,13 @@
      ujęcia w księgach — W praktyce CZĘSTO w formie "STEMPLA
      DEKRETACYJNEGO"
 
-⭐ WYJĄTEK OD OBOWIĄZKU PODPISÓW/DEKRETACJI (art. 21 ust. 1a): MOŻNA
-  NIE UMIESZCZAĆ na dowodzie PODPISU wystawcy ORAZ osoby PRZYJMUJĄCEJ/
-  wydającej SKŁADNIKI, A TAKŻE stwierdzenia DEKRETACJI — TYLKO GDY
-  dowód NIE DOKUMENTUJE (1) przekazania/przejęcia SKŁADNIKA aktywów,
-  (2) przeniesienia PRAWA własności/użytkowania wieczystego GRUNTU,
-  ORAZ (3) NIE JEST dowodem ZASTĘPCZYM — ⚠️ CZYLI: DLA "zwykłych",
-  RUTYNOWYCH dowodów (faktury zwykłe, RACHUNKI) TE elementy MOGĄ
-  ZOSTAĆ pominięte PRZY SPEŁNIENIU dodatkowych, TECHNICZNYCH
-  warunków — DLA transakcji majątkowych/zastępczych — WYMÓG
-  POZOSTAJE bezwzględny
+⭐ WYJĄTKI: (1) art. 21 ust. 1a — MOŻNA POMINĄĆ dane z pkt 1–3 i 5, w
+  tym PODPISY, jeżeli wynika to z ODRĘBNYCH PRZEPISÓW, a DEKRETACJĘ
+  (pkt 6), jeżeli wynika to z TECHNIKI dokumentowania zapisów;
+  (2) art. 21 ust. 4 — PODPISY można ZASTĄPIĆ ZNAKAMI pozwalającymi
+  ustalić te osoby, chyba że dowód dokumentuje przekazanie/przejęcie
+  SKŁADNIKA aktywów, przeniesienie własności/użytkowania wieczystego
+  GRUNTU albo jest dowodem ZASTĘPCZYM
 
 ⭐ DOWODY W WALUCIE OBCEJ (art. 21): dowód OPIEWAJĄCY NA walutę
   OBCĄ MUSI zawierać PRZELICZENIE jego wartości NA walutę POLSKĄ
@@ -102,7 +100,10 @@
   → KOMPLETNE — zawierające CO NAJMNIEJ dane OKREŚLONE w art. 21
   → WOLNE OD BŁĘDÓW rachunkowych
   → ⚠️ NIEDOPUSZCZALNE: dokonywanie W dowodach WYMAZYWANIA i
-    PRZERÓBEK — ⭐ TO ODNOSI SIĘ bezpośrednio do POJĘCIA "księgi
+    PRZERÓBEK. KOREKTA (art. 22 ust. 2–3): dowód zewnętrzny — przez
+    wysłanie kontrahentowi dokumentu ze sprostowaniem; dowód wewnętrzny —
+    skreślenie z zachowaniem czytelności, treść poprawna, data i podpis
+    — ⭐ TO ODNOSI SIĘ bezpośrednio do POJĘCIA "księgi
     NIERZETELNEJ" z art. 53 §22 KKS (sekcja 5 w pliku
     `part-05-sankcje-skonsolidowane.md`) —
     NARUSZENIE tego wymogu MOŻE PROWADZIĆ wprost do sankcji
@@ -125,7 +126,9 @@ dodano 2026-08-11, na żądanie użytkownika)
 ⭐ PODSTAWOWA ZASADA CZASOWA: inwentaryzację przeprowadza się CO DO
   ZASADY NA OSTATNI DZIEŃ każdego roku obrotowego — CEL: USTALENIE
   i SPRAWDZENIE stanu aktywów/pasywów PRZED sporządzeniem rocznego
-  sprawozdania finansowego
+  sprawozdania finansowego. TAKŻE na dzień ZAKOŃCZENIA działalności i na
+  dzień POPRZEDZAJĄCY postawienie w stan LIKWIDACJI lub ogłoszenie
+  UPADŁOŚCI (art. 26 ust. 4; odstąpienie — ust. 5)
 
 ⭐⭐⭐ TRZY METODY INWENTARYZACJI (art. 26 ust. 1) — RÓŻNE metody DLA
   RÓŻNYCH kategorii składników:
@@ -141,8 +144,11 @@ dodano 2026-08-11, na żądanie użytkownika)
      NAJTRUDNIEJSZA, najbardziej PRACOCHŁONNA i czasochłonna metoda
      — dotyczy GŁÓWNIE składników MIERZALNYCH/POLICZALNYCH,
      dokumentowana ARKUSZEM spisu z natury
-  2) POTWIERDZENIE SALD — Z BANKAMI i KONTRAHENTAMI — DLA
-     należności/ZOBOWIĄZAŃ
+  2) POTWIERDZENIE SALD — Z BANKAMI i KONTRAHENTAMI — DLA środków na
+     rachunkach, NALEŻNOŚCI, pożyczek i składników powierzonych
+     kontrahentom; NIE dla należności spornych i wątpliwych ani
+     rozrachunków z osobami nieprowadzącymi ksiąg (te i ZOBOWIĄZANIA —
+     metoda 3)
   3) WERYFIKACJA — POROWNANIE danych Z KSIĄG z ODPOWIEDNIMI
      dokumentami — DLA składników, KTÓRYCH NIE MOŻNA zinwentaryzować
      inną METODĄ (np. grunty, WARTOŚCI niematerialne, rozrachunki
@@ -172,7 +178,9 @@ dodano 2026-08-11, na żądanie użytkownika)
 
 ⭐ SZCZEGÓLNY TERMIN — METODA POTWIERDZENIA SALD: uzgodnienie sald
   PRZEPROWADZA SIĘ W OKRESIE OD **1 PAŹDZIERNIKA** roku obrotowego
-  DO **15 STYCZNIA** roku KOLEJNEGO — DOKUMENTOWANE m.in. wydrukami
+  DO **15 STYCZNIA** roku KOLEJNEGO (przy roku kalendarzowym; art. 26
+  ust. 3 pkt 1), ale AKTYWA PIENIĘŻNE, w tym rachunki bankowe — na
+  dzień BILANSOWY — DOKUMENTOWANE m.in. wydrukami
 
 ⭐⭐ DOKUMENTOWANIE WYNIKÓW (art. 27):
   1) PRZEPROWADZENIE i WYNIKI inwentaryzacji NALEŻY odpowiednio
@@ -186,20 +194,20 @@ dodano 2026-08-11, na żądanie użytkownika)
 ⭐ WAŻNA WSKAZÓWKA METODOLOGICZNA: SAMA ustawa NIE ZAWIERA zasad
   OPISUJĄCYCH TECHNIKI przeprowadzania inwentaryzacji (JAK dokładnie
   powołać komisję, OZNACZYĆ pola SPISOWE, itd.) — TE szczegóły
-  ZAWARTE SĄ w POMOCNICZYM Krajowym Standardzie Rachunkowości (KSR)
-  NR 12 "Inwentaryzacja drogą spisu Z NATURY zapasów materiałów,
-  towarów, wyrobów gotowych i PÓŁPRODUKTÓW" — WYDANYM PRZEZ Komitet
-  Standardów Rachunkowości (patrz sekcja 2 w pliku indeksu głównego
+  ZAWARTE SĄ w POMOCNICZYM STANOWISKU Komitetu Standardów Rachunkowości
+  w sprawie inwentaryzacji drogą spisu Z NATURY zapasów materiałów,
+  towarów, wyrobów gotowych i PÓŁPRODUKTÓW (uchwała nr 5/2016 z
+  26.04.2016, Dz. Urz. MF z 2016 r. poz. 55; to NIE jest KSR) (patrz sekcja 2 w pliku indeksu głównego
   mod-ustawa-rachunkowosci.md — możliwość
   STOSOWANIA w sprawach nieuregulowanych ustawą)
 
-⭐ ELASTYCZNOŚĆ TERMINU ROZPOCZĘCIA: OD 1.10.2018 R. MOŻNA
-  ROZPOCZĄĆ inwentaryzację NIEKTÓRYCH składników aktywów WCZEŚNIEJ
-  W CIĄGU roku (⚠️ dokładny mechanizm tej zmiany NIE w pełni
-  zweryfikowany, sygnalizowany JAKO punkt startowy)
+⚠️ TERMIN ROZPOCZĘCIA: dla składników z art. 26 ust. 3 pkt 1 NIE
+  WCZEŚNIEJ niż 3 MIESIĄCE przed końcem roku; w dowolnym czasie w
+  cyklu — tylko składniki z pkt 2–5
 
 ⭐ MOŻLIWOŚĆ INWENTARYZACJI CIĄGŁEJ zapasów: jednostka MOŻE (POD
-  WARUNKIEM spełnienia dodatkowych wymogów) ZMIENIĆ sposób
+  WARUNKIEM strzeżonego składowiska i ewidencji ilościowo-wartościowej,
+  art. 26 ust. 3 pkt 2) ZMIENIĆ sposób
   inwentaryzacji zapasów Z przeprowadzanej CO ROKU NA inwentaryzację
   CIĄGŁĄ raz NA 2 lata
 

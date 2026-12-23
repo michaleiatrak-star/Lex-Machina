@@ -69,7 +69,8 @@ Kontrola podatkowa (US) i kontrola celno-skarbowa (UCS/KAS), uprawnienia funkcjo
 
 ```
 Wszczęcie przez naczelnika UCS (upoważnienie)
-  ↓
+  ↓ [14 dni od doręczenia upoważnienia] DEKLARACJA / KOREKTA w zakresie kontroli (podatki —
+    art. 62 ust. 4); później, a przed końcem kontroli — bez skutków; uwzględnienie kończy kontrolę (ust. 4c)
 Czynności kontrolne (badanie JPK, dokumentów, rachunków, towarów)
   ↓ [doręczenie]
 Wynik kontroli celno-skarbowej
@@ -146,7 +147,7 @@ nieobecny, kluczowy element proceduralny)
 
 ⭐ PRAWA PODATNIKA przy PRZEKROCZENIU terminu (⚠️ dotyczy głównie
   kontroli PODATKOWEJ, analogicznie ZASTOSOWANIE do celno-
-  skarbowej): PONAGLENIE do organu WYŻSZEJ instancji, NASTĘPNIE
+  skarbowej): PONAGLENIE do organu WYŻSZEJ instancji (art. 141 Op w zw. z art. 94 ust. 1 pkt 1 UKAS), NASTĘPNIE
   SKARGA na bezczynność/PRZEWLEKŁOŚĆ postępowania DO WSA
 
 Potwierdzone w 7+ zgodnych źródeł, w tym BEZPOŚREDNIO dosłowny
@@ -173,8 +174,11 @@ BLOKADA RACHUNKU (STIR — art. 119zv–119zb Op):
   → żądanie Szefa KAS do 72 godzin (art. 119zv § 1 Op) — przy ryzyku
     wykorzystania rachunku do wyłudzeń skarbowych (nie tylko VAT)
   → przedłużenie postanowieniem Szefa KAS do 3 miesięcy (art. 119zw § 1),
-    m.in. przy obawie niewykonania zobowiązania > 10 000 euro
-  → Zaskarżenie do sądu administracyjnego
+    gdy zachodzi uzasadniona obawa niewykonania zobowiązania > 10 000 euro
+  → na postanowienie o przedłużeniu ZAŻALENIE (7 dni od doręczenia, art. 236 § 2 Op; rozpatrzenie
+    do 7 dni — art. 119zzb § 1–2), dopiero potem skarga do WSA (akta 7 dni, rozpatrzenie 30 dni — § 5)
+  → w trakcie blokady: wniosek o zgodę na wypłatę wynagrodzeń i alimentów (art. 119zy) oraz o zwolnienie
+    środków na podatki (art. 119zz, 119zza)
 ```
 
 ---
@@ -184,6 +188,7 @@ BLOKADA RACHUNKU (STIR — art. 119zv–119zb Op):
 ```
 ZANIM KONTROLA SIĘ ZACZNIE:
   □ Sprawdź upoważnienie — organ, zakres, okres, dane funkcjonariuszy
+  □ Oceń korektę w 14 dni od doręczenia upoważnienia (art. 62 ust. 4 UKAS)
   □ Upewnij się, że zakres kontroli jest precyzyjny
   □ Zabezpiecz własną dokumentację (kopia + data)
 
@@ -194,8 +199,10 @@ PODCZAS KONTROLI:
 
 PO WYNIKU KONTROLI:
   □ 14-dniowy termin na korektę: LICZY SIĘ od doręczenia wyniku
-  □ Ocena: korekta + czynny żal KKS vs odwołanie po decyzji?
-  □ Przy ryzyku karnym skarbowym: czynny żal ZANIM organ wszcznie postępowanie
+  □ Ocena: korekta vs odwołanie po decyzji?
+  □ Przy ryzyku karnym skarbowym: skuteczna korekta z zapłatą należności przed wszczęciem postępowania
+    przygotowawczego (art. 16a KKS); czynny żal (art. 16 KKS) po rozpoczęciu kontroli jest zwykle
+    bezskuteczny (§ 5)
 ```
 
 ---
@@ -217,18 +224,18 @@ PO WYNIKU KONTROLI:
 
 1. Upoważnienie do kontroli — sprawdź zakres: niedopuszczalne wychodzenie poza.
 2. 14-dniowy termin na korektę po wyniku — oblicz od daty doręczenia.
-3. Korekta + czynny żal może być korzystniejsza niż odwołanie przy jasnym stanie faktycznym.
-4. Przy ryzyku KKS: czynny żal przed wszczęciem postępowania przez organ.
-5. Przy blokadzie STIR — natychmiast do sądu administracyjnego.
+3. Korekta z zapłatą może być korzystniejsza niż odwołanie przy jasnym stanie faktycznym; wyłącza też karę z KKS (art. 16a KKS).
+4. Przy ryzyku KKS: czynny żal, zanim organ ścigania ma udokumentowaną wiadomość o czynie albo rozpocznie czynność służbową lub kontrolę (art. 16 § 5 KKS); później — korekta z art. 16a KKS.
+5. Przy blokadzie STIR — zażalenie na postanowienie o przedłużeniu blokady w 7 dni (art. 119zzb Op), potem skarga do WSA.
 
 ### Ryzyki
 
 | Ryzyko | Opis | Działanie zaradcze |
 |---|---|---|
 | Utrata terminu 14 dni na korektę | Automatyczne wszczęcie postępowania | Oblicz termin od doręczenia wyniku |
-| Przeniesienie ustaleń do KKS | Organ wszczyna postępowanie karno-skarbowe | Czynny żal przed wszczęciem |
-| Blokada rachunku STIR | Firma bez dostępu do środków | Zaskarżenie do sądu adm. w trybie pilnym |
-| Zbyt szeroki zakres kontroli | Organ bada okresy/podatki poza upoważnieniem | Zastrzeżenia + skarga do WSA |
+| Przeniesienie ustaleń do KKS | Organ wszczyna postępowanie karno-skarbowe | Prawnie skuteczna korekta i zapłata przed wszczęciem postępowania przygotowawczego (art. 16a KKS) |
+| Blokada rachunku STIR | Firma bez dostępu do środków | Zażalenie na postanowienie o przedłużeniu (7 dni), potem skarga do WSA |
+| Zbyt szeroki zakres kontroli | Organ bada okresy/podatki poza upoważnieniem | Uwagi do protokołów czynności, potem zarzut w odwołaniu od decyzji; odrębna skarga do WSA na czynności kontroli nie przysługuje (art. 3 § 2 pkt 4 PPSA) |
 
 ---
 

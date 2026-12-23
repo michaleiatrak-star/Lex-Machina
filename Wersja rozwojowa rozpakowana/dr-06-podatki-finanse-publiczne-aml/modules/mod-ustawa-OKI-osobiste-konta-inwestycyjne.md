@@ -27,7 +27,7 @@ Ustawa wchodzi w życie 1.01.2027 — do tego dnia OKI nie istnieje; pytania o 2
 |---|---|---|
 | Podatnik | inwestujący, niezależnie od rezydencji | art. 21 |
 | Przedmiot | wartość aktywów OKI, niezależnie od państwa inwestycji | art. 22 |
-| Podstawa | suma średnich wartości aktywów na wszystkich OKI (dzienne wyceny + wpłaty, podzielone przez dni posiadania) | art. 23–24 |
+| Podstawa | suma średnich wartości aktywów na wszystkich OKI (suma dziennych wycen powiększona o wpłaty i podzielona przez dni posiadania; wpłat z dnia bez wypłat ani nadwyżki wpłat nad wypłatami z tego samego dnia nie dolicza się — art. 23 ust. 4) | art. 23–24 |
 | Stawka | 19% stopy referencyjnej NBP z 31 października roku poprzedniego, nie mniej niż 0,1%; obwieszczenie MF w M.P. do 30 listopada | art. 25 |
 | Stawka 2027 | 0,85% | art. 43 |
 | Zwolnienie | do 25 000 zł średniej wartości aktywów niskiego ryzyka (m.in. rachunek w złotych, obligacje skarbowe oszczędnościowe, bony skarbowe, wskazane fundusze) i do 100 000 zł pozostałych wskazanych aktywów (fundusze z co najmniej 70% kwalifikowanych aktywów, obligacje i listy zastawne w złotych, akcje, prawa do akcji i prawa poboru spółek z kapitałem w złotych, środki na rachunku pieniężnym); łącznie z obu grup nie więcej niż 100 000 zł | art. 26 ust. 1–2 |

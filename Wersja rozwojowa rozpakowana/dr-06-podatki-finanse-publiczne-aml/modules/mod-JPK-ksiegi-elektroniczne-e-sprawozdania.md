@@ -77,10 +77,13 @@ DWA WARIANTY WEDŁUG OKRESU ROZLICZENIOWEGO:
   □ JPK_V7K — DLA podatników rozliczających VAT KWARTALNIE (⭐ dostęp
     DO rozliczenia kwartalnego MAJĄ MALI podatnicy zarejestrowani DO
     VAT PRZEZ okres DŁUŻSZY niż 12 MIESIĘCY — status "małego
-    podatnika" NA gruncie VAT: obrót W ciągu roku PODATKOWEGO NIE
-    przekraczający 1 200 000 EUR — ⭐ ANALOGICZNY, choć NIE identyczny
-    próg DO progu 2,5 mln EUR z u.o.r./PKPiR — NIE MYLIĆ progów Z
-    różnych reżimów)
+    podatnika" NA gruncie VAT: sprzedaż Z podatkiem w POPRZEDNIM roku
+    podatkowym do 2 000 000 EUR — art. 2 pkt 25 lit. a ustawy o VAT;
+    podatnicy ryczałtu od dochodów spółek — do 4 000 000 EUR, art. 99
+    ust. 3 pkt 2; wymagane ZAWIADOMIENIE naczelnika US do 25. dnia
+    drugiego miesiąca kwartału; WYŁĄCZENIA — art. 99 ust. 3a, m.in.
+    towary z zał. nr 15 ponad 50 000 zł, import rozliczany wg art. 33a,
+    brak płatności bezgotówkowych)
 
 STRUKTURA PLIKU (4 GŁÓWNE węzły W formacie XML): Naglowek, Podmiot1,
   Deklaracja, Ewidencja
@@ -105,8 +108,9 @@ WARIANTY SKŁADANIA DLA JPK_V7K (kwartalne): ⭐ ASYMETRIA między
 
 TERMIN: DO 25. dnia MIESIĄCA następującego PO miesiącu, KTÓREGO
   dotyczy ROZLICZENIE (⭐ ten SAM termin dla JPK_V7M co MIESIĄC oraz
-  DLA JPK_V7K ZA trzeci miesiąc kwartału, obejmujący DEKLARACJĘ
-  kwartalną)
+  DLA JPK_V7K: ewidencja ZA pierwszy i drugi miesiąc kwartału — po
+  każdym z nich, ZA trzeci — razem z DEKLARACJĄ kwartalną; art. 109
+  ust. 3b–3c ustawy o VAT)
 
 ⭐⭐ OBOWIĄZEK "ZEROWEGO" JPK_VAT: GDY W ewidencji I deklaracji ZA
   dany miesiąc/KWARTAŁ podatnik NIE wykonał ŻADNEJ transakcji
@@ -116,7 +120,10 @@ TERMIN: DO 25. dnia MIESIĄCA następującego PO miesiącu, KTÓREGO
   LiczbaWierszyZakupow wykazuje "0", W elementach PodatekNalezny
   oraz PodatekNaliczony wykazuje "0.00" — ⭐ obowiązek TEN NIE ZNIKA
   wyłącznie DLATEGO, że NIE było TRANSAKCJI — BRAK złożenia
-  ZEROWEGO pliku JEST samodzielnym naruszeniem
+  ZEROWEGO pliku JEST samodzielnym naruszeniem. WYJĄTEK: okres
+  ZAWIESZENIA działalności — deklaracji nie składa się (art. 99
+  ust. 7a ustawy o VAT), chyba że zachodzi przypadek z ust. 7b (m.in.
+  WNT, import usług, zawieszenie nieobejmujące całego okresu)
 
 FORMA I AUTORYZACJA: WYŁĄCZNIE elektronicznie (E-Urząd Skarbowy,
   Portal Podatkowy, PROGRAMY FK/ERP) — metody AUTORYZACJI: podpis
@@ -135,14 +142,20 @@ KOREKTY: PO 1.10.2020 r., KOREKTA poprzednich EWIDENCJI odbywa się
   weryfikacji W tej sesji, poza OGÓLNYM stwierdzeniem że KOREKTA
   odbywa SIĘ przez korektę DEKLARACJI VAT/korektę JPK)
 
-MOMENT UJĘCIA DOKUMENTU: podatnicy W ewidencji UJMUJĄ faktury I
+MOMENT UJĘCIA DOKUMENTU: faktury ZAKUPU — w okresie odliczenia, nie
+  wcześniej niż za okres otrzymania faktury (art. 86 ust. 10b pkt 1
+  ustawy o VAT); w części SPRZEDAŻOWEJ podatnicy UJMUJĄ faktury I
   dokumenty WEDŁUG DATY POWSTANIA OBOWIĄZKU PODATKOWEGO (⛔ NIE wg
   daty WYSTAWIENIA faktury, daty OTRZYMANIA zaliczki, daty ZAPŁATY
   ani innej DATY, jeśli W tym TERMINIE nie powstaje OBOWIĄZEK
   podatkowy) — ⭐ ISTOTNE rozróżnienie, ŹRÓDŁO częstych BŁĘDÓW w
   ewidencjonowaniu
 
-SANKCJE ZA BŁĘDY: DO 500 ZŁ za KAŻDY błąd LUB brak W ewidencji
+SANKCJE ZA BŁĘDY: 500 ZŁ za KAŻDY błąd uniemożliwiający weryfikację
+  transakcji — dopiero po WEZWANIU i bezskutecznym upływie 14 DNI na
+  korektę lub wyjaśnienia; nie dotyczy osoby fizycznej prowadzącej
+  działalność, która za ten czyn odpowiada z KKS (art. 109 ust. 3f–3i).
+  Błąd wykryty samodzielnie: korekta w 14 dni (art. 109 ust. 3e)
   (⚠️ [WYMAGA POWIĄZANIA] — patrz mod-VAT-podatek-od-towarow-i-uslug.md
   sekcja o EWIDENCJACH/JPK_V7 W rdzeniu VAT DLA pełnego omówienia
   ART. 109/109a/110 ustawy O VAT i sankcji 500 ZŁ oraz 100% — TA
@@ -178,7 +191,7 @@ STRUKTURY ZASTĄPIONE PRZEZ JPK_V7: deklaracja VAT-7/VAT-7K, plik
     (data upływu TERMINU złożenia zeznania CIT ZA rok podatkowy 2025)
   □ ETAP 2 (OD roku PODATKOWEGO rozpoczynającego się PO 31.12.2025 r.,
     a WIĘC OD 2026 r.): pozostali PODATNICY CIT obowiązani DO
-    składania ewidencji JPK_VAT (JPK_V7M/V7K) — ⭐ PODATNICY Z
+    składania ewidencji JPK_VAT MIESIĘCZNIE (JPK_V7M; kwartalni — ETAP 3) — ⭐ PODATNICY Z
     przychodem PONIŻEJ 50 mln EUR, jeśli ROK podatkowy JEST tożsamy
     Z kalendarzowym, PRZESYŁAJĄ pierwszy plik JPK_KR_PD ZA rok 2026
     do 31.07.2027 r.
@@ -213,10 +226,9 @@ ROZSZERZONY ZAKRES DANYCH (od 2026 r., DLA lat podatkowych
   4) DANE dotyczące różnic MIĘDZY wynikiem BILANSOWYM a podatkowym
   ⭐ WYJĄTEK PRZEJŚCIOWY: GDY rok podatkowy (obrotowy) ROZPOCZYNA się
   W trakcie 2025 r. — KSIĘGI NIE muszą zawierać DODATKOWYCH danych z
-  PUNKTÓW 1, 2 i 4 (⚠️ [NIEJEDNOZNACZNE] jeden Z przeszukanych źródeł
-  wymienia RÓWNIEŻ punkt "5", INNY tylko 1/2/4 — ROZBIEŻNOŚĆ MIĘDZY
-  ŹRÓDŁAMI, sprawdź dokładny KATALOG wyłączeń przejściowych PRZY
-  konkretnej sprawie)
+  PUNKTÓW 1–4 powyżej (§ 5 ust. 1 rozporządzenia Dz.U. 2024 poz. 1314:
+  wyłączone są pkt 1, 2, 4 i 5 z § 2 ust. 1, pozostają tylko ZNACZNIKI
+  kont z pkt 3)
 
 ⭐ ROZPORZĄDZENIE MF Z 13.12.2024 R. — ODROCZENIE JPK_ST_KR: obowiązek
   RAPORTOWANIA danych z EWIDENCJI środków trwałych/wartości
@@ -224,7 +236,8 @@ ROZSZERZONY ZAKRES DANYCH (od 2026 r., DLA lat podatkowych
   podatkowym, za KTÓRY ma być PRZESŁANA struktura JPK_ST_KR JEST rok
   podatkowy ROZPOCZYNAJĄCY się 1.01.2026 r. LUB później — TERMIN na
   WYSYŁKĘ tego pliku DLA podmiotów, u KTÓRYCH rok podatkowy POKRYWA
-  się z kalendarzowym: DO KOŃCA marca 2027 r. — ⭐ TO PRZESUNIĘCIE
+  się z kalendarzowym: DO 31.07.2027 r. (art. 9 ust. 1c CIT po zmianie
+  Dz.U. 2026 poz. 779) — ⭐ TO PRZESUNIĘCIE
   dotyczyło WYŁĄCZNIE największych podmiotów, PIERWOTNIE zobowiązanych
   do wysyłki JUŻ za 2025 r.
 
@@ -239,11 +252,10 @@ ROZSZERZONY ZAKRES DANYCH (od 2026 r., DLA lat podatkowych
   SPRZED obowiązkowego raportowania W formie JPK_KR_PD, oraz JAKO
   struktura PRZESYŁANA na ŻĄDANIE organu (patrz SEKCJA 5)
 
-⚠️ TRWAJĄ PRACE LEGISLACYJNE mające NA celu PRZEDŁUŻENIE i
-  ujednolicenie TERMINÓW dla KOLEJNYCH grup podatników, ABY dostosować
-  termin SKŁADANIA JPK_CIT do PROCESU przygotowywania i ZATWIERDZANIA
-  sprawozdań finansowych — ⚠️ [MONITORUJ] SPRAWDŹ najnowszy stan
-  PRZED konkretną sprawą, temat W TOKU zmian
+⭐ TERMIN dla WSZYSTKICH grup ujednolicono: do końca siódmego miesiąca
+  po zakończeniu roku (art. 9 ust. 1c i 1e CIT, Dz.U. 2026 poz. 779, od
+  1.07.2026). Podatnicy PIT prowadzący KSIĘGI RACHUNKOWE — do 31 LIPCA
+  (art. 24a ust. 1e pkt 2 PIT)
 ```
 
 ---
@@ -251,14 +263,17 @@ ROZSZERZONY ZAKRES DANYCH (od 2026 r., DLA lat podatkowych
 ## 4. JPK_PKPIR
 
 ```
-✅ NOWY obowiązek OD 2026 r. DLA podatników PROWADZĄCYCH podatkową
-  księgę PRZYCHODÓW i rozchodów (patrz mod-PKPiR-ewidencje-
+✅ NOWY obowiązek DLA podatników PROWADZĄCYCH podatkową
+  księgę PRZYCHODÓW i rozchodów: ZA rok 2026 — składający JPK_VAT
+  MIESIĘCZNIE, ZA rok 2027 — POZOSTALI, m.in. kwartalni i zwolnieni z
+  VAT (art. 66 ust. 1 ustawy z 29.10.2021, zm. Dz.U. 2023 poz. 1059)
+  (patrz mod-PKPiR-ewidencje-
   uproszczone.md, sekcja 6, DLA pełnego omówienia OD strony PKPiR).
 
 MECHANIZM: PO zakończeniu roku PODATKOWEGO, w TERMINIE do UPŁYWU
   terminu ZŁOŻENIA zeznania rocznego, PODATNIK przesyła WŁAŚCIWEMU
   naczelnikowi urzędu SKARBOWEGO księgę W formie USTRUKTURYZOWANEJ
-  (JPK_PKPIR) — WYNIKA z NOWEGO art. 24a UST. 7 ustawy o PIT
+  (JPK_PKPIR) — WYNIKA z art. 24a UST. 1e pkt 1 ustawy o PIT
 
 ⚠️ [ZAKRES OGRANICZONY W TEJ SESJI] dokładna STRUKTURA techniczna
   pliku JPK_PKPIR (nazwa węzłów XML, SCHEMAT XSD) NIE była przedmiotem

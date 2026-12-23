@@ -95,8 +95,9 @@ KWOTOWY
   §3: podatnik NIEZGADZAJĄCY SIĘ na korektę MOŻE WNIEŚĆ SPRZECIW do
     organu, który jej dokonał — TERMIN 14 DNI od doręczenia
     informacji z §2; do 30.09.2026: od doręczenia uwierzytelnionej
-    kopii (⭐⭐⭐ termin zawity — analogicznie do innych
-    14-dniowych terminów w Op, np. odwołanie art. 223)
+    kopii (⭐⭐⭐ po jego upływie korekta wywołuje skutki; uchybiony bez winy
+    termin można przywrócić — wniosek w 7 dni od ustania przyczyny,
+    z jednoczesnym wniesieniem sprzeciwu, art. 162 w zw. z art. 280 OP)
   §3 zd. 2: WNIESIENIE SPRZECIWU ANULUJE korektę dokonaną przez organ (⭐
     skutek radykalny — korekta organu przestaje istnieć, sprawa wraca
     do stanu sprzed korekty)
@@ -117,6 +118,11 @@ KWOTOWY
 ## 3. ⭐⭐⭐ WEZWANIE DO WYJAŚNIEŃ LUB ZŁOŻENIA DEKLARACJI (art. 274a)
 
 ```
+⭐⭐⭐ ART. 274b — ZWROT PODATKU WYMAGAJĄCY DODATKOWEGO SPRAWDZENIA: organ
+  może postanowieniem przedłużyć termin zwrotu do czasu zakończenia
+  czynności sprawdzających; na to postanowienie SŁUŻY ZAŻALENIE
+  (7 dni od doręczenia — art. 236 § 2 pkt 1 OP)
+
 ⭐⭐⭐ ART. 274a §1 — NIEZŁOŻENIE deklaracji mimo obowiązku: organ MOŻE
   ZAŻĄDAĆ złożenia WYJAŚNIEŃ w sprawie przyczyn niezłożenia LUB WEZWAĆ
   do jej ZŁOŻENIA
@@ -153,8 +159,8 @@ KWOTOWY
   zwykłych czynnościach sprawdzających — ale warunkowane zgodą,
   odmienne od bezwzględnego obowiązku udostępnienia dokumentów)
 
-⚠️ POZOSTAJE DO POGŁĘBIENIA: dokładna treść art. 276 §2-5 (przebieg
-  oględzin, protokół, konsekwencje odmowy zgody).
+⭐ ART. 276 §2-5: termin oględzin uzgadnia się z podatnikiem, z czynności
+  sporządza się protokół; przepis nie przewiduje sankcji za odmowę zgody.
 ```
 
 ## 5. ⭐⭐⭐ KONTROLA KRZYŻOWA (art. 274c) — PUŁAPKA PRAKTYCZNA
