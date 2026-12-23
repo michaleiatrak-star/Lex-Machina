@@ -29,7 +29,8 @@ def changed_skills(repo: Path) -> list[str]:
     for item in out.split("\0"):
         parts = Path(item[3:]).parts if len(item) > 3 else ()
         if len(parts) > 1 and parts[0] == UNPACKED:
-            names.add(parts[1])
+            # Pakiety innych krajów: jurysdykcje/<kraj>/<skill>.
+            names.add("/".join(parts[1:4]) if parts[1] == "jurysdykcje" else parts[1])
     return sorted(n for n in names if (repo / UNPACKED / n / "SKILL.md").is_file())
 
 
