@@ -1,5 +1,6 @@
 # CHANGELOG — dr-07-zamowienia-publiczne-fundusze-ue
 
+- 3.49 (2026-12-23): przegląd modułów z pełnym odczytem przepisów (ELI 2026-12-23)
 - 3.48 (2026-12-23): Inspekcja modułów DR z ELI (partie 9-15): poprawki przepisów, terminów i kwot; migawka stanu 2026-12-23
 - 3.47 (2026-12-23): inspekcja 155 modułów i map z ELI 2026-12-23: poprawki terminów, kar, właściwości, organów, numerów t.j.
 - 3.46 (2026-12-23): przegląd modułów, partia 12: rachunkowość, akcyza, KRO, meldunek, służebności, KPA, PZP

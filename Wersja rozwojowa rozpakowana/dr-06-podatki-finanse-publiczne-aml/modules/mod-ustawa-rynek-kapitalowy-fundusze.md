@@ -37,7 +37,8 @@ Fundusze inwestycyjne (FIO, SFIO, FIZ, ASI), TFI, rynek kapitałowy (GPW, Cataly
 
 ```
 FIO (Fundusz Inwestycyjny Otwarty):
-  → Zbywanie i odkupywanie jednostek na żądanie (płynność codzienna)
+  → Zbywanie i odkupywanie jednostek na żądanie z częstotliwością ze statutu,
+    nie rzadziej niż raz na 7 dni (art. 84 ust. 1)
   → Głównie UCITS — rynek masowy; nadzór KNF
 
 SFIO (Specjalistyczny FIO):
@@ -49,6 +50,11 @@ FIZ (Fundusz Inwestycyjny Zamknięty):
 
 ASI (Alternatywna Spółka Inwestycyjna):
   → Uproszczona forma dla niemasowych inwestorów (PE, VC)
+  → Zarządzający: zezwolenie KNF (art. 70a) albo tylko wpis do rejestru, gdy
+    aktywa do 100 mln EUR (500 mln EUR bez dźwigni i z 5-letnim zakazem
+    odkupu — art. 70zb)
+  → Zakaz pożyczek i obligacji od osób fizycznych niebędących klientami
+    profesjonalnymi (art. 8a ust. 4)
   → Po AIFMD II: wyższe wymogi raportowe, ESG (SFDR)
 ```
 
@@ -60,6 +66,8 @@ ASI (Alternatywna Spółka Inwestycyjna):
 Progi oferty publicznej (łącznie z ofertami z 12 miesięcy; ustawa o ofercie, t.j. Dz.U. 2025 poz. 592):
   → 100 000 – poniżej 1 000 000 EUR: dokument informacyjny (art. 37a) — nie prospekt
   → 1 000 000 – poniżej 5 000 000 EUR: memorandum informacyjne (art. 37b ust. 1–2)
+    Art. 37a i 37b: zawiadom KNF najpóźniej 7 dni roboczych przed
+    udostępnieniem dokumentu lub memorandum (art. 37a ust. 4, 37b ust. 3a)
   → od 5 000 000 EUR: prospekt zatwierdzony przez KNF albo właściwy organ UE
   → Mniej niż 150 adresatów innych niż kwalifikowani na państwo: bez prospektu (art. 1 ust. 4
     lit. b rozp. 2017/1129); gdy liczba adresatów z 12 miesięcy przekroczy 149 — memorandum
@@ -77,12 +85,19 @@ Zgromadzenie obligatariuszy — **Rozdział 5, art. 46-73**, RZĄD 1 ELI:
     niepieniężnego, zabezpieczeń i zasad funkcjonowania zgromadzenia;
   → art. 50-51: zasady zwołania i zawiadomienia; ustawowy termin zawiadomienia
     wynosi co najmniej 21 dni;
-  → art. 62 i 65: quorum i większości zależą od rodzaju uchwały; dla zmian
-    postanowień kwalifikowanych obowiązują zaostrzone większości, a w części
-    przypadków wymagane jest jednomyślne głosowanie obecnych obligatariuszy;
+  → art. 62 i 65: kworum — co najmniej połowa skorygowanej łącznej wartości
+    nominalnej; zmiana postanowień kwalifikowanych — 3/4 głosów, a przy
+    obligacjach na rynku regulowanym lub w ASO oraz przy obniżeniu wartości
+    nominalnej — zgoda wszystkich obecnych; inne sprawy — bezwzględna
+    większość; warunki emisji mogą te wymogi zaostrzyć;
   → art. 67: zmiana warunków emisji uchwałą staje się skuteczna po zgodzie
-    emitenta na zasadach ustawowych;
-  → art. 70-71: uchwała może podlegać zaskarżeniu do sądu.
+    emitenta, opublikowanej na jego stronie w 7 dni od zakończenia
+    zgromadzenia; brak publikacji = brak zgody;
+  → art. 70: powództwo o uchylenie (przeciw emitentowi) — miesiąc od wiadomości
+    o uchwale, najpóźniej 6 miesięcy od podjęcia (rynek regulowany/ASO: 3);
+    głosujący przeciw musi żądać zaprotokołowania sprzeciwu (ust. 2);
+  → art. 71: stwierdzenie nieważności — 3 miesiące od wiadomości, najpóźniej 12
+    od podjęcia (rynek regulowany/ASO: miesiąc i 6 miesięcy).
   ⛔ Nie utożsamiaj zgromadzenia z ustawowym prawem żądania wcześniejszego
   wykupu: przesłanki natychmiastowego/przedterminowego wykupu są uregulowane
   odrębnie, m.in. w art. 74 i nast.

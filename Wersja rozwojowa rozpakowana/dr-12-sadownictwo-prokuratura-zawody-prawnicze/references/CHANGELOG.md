@@ -1,5 +1,6 @@
 # CHANGELOG — dr-12-sadownictwo-prokuratura-zawody-prawnicze
 
+- 4.69 (2026-12-23): przegląd modułów z pełnym odczytem przepisów (ELI 2026-12-23)
 - 4.68 (2026-12-23): Weryfikacja sygnatur w źródłach alternatywnych: SN niedostępne w bazie, sądy powszechne, NSA i WSA; sprostowane tezy, daty i sygnatury
 - 4.67 (2026-12-23): Orzeczenia SN sprawdzone w pełnych tekstach z API SN: poprawione tezy, daty i cytaty
 - 4.66 (2026-12-23): Inspekcja modułów DR z ELI (partie 9-15): poprawki przepisów, terminów i kwot; migawka stanu 2026-12-23

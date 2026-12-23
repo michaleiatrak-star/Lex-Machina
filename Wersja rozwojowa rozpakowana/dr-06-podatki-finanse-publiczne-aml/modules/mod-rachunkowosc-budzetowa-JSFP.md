@@ -65,9 +65,10 @@ PODWÓJNA PODSTAWA PRAWNA:
 ⭐ NAJNOWSZE ZMIANY (odzwierciedlone w t.j. 2026 poz. 909, wg
   Infor.pl): uszczelnienie EWIDENCJI procesów PRYWATYZACYJNYCH,
   pełna CYFRYZACJA obiegu dokumentów SPRAWOZDAWCZYCH, doprecyzowanie
-  zasad WYCENY majątku i rozliczeń Z pracownikami — W zaktualizowanym
-  planie KONT dla budżetów JST (załącznik NR 2) wprowadzono NOWE
-  konto 968 — "Prywatyzacja"
+  zasad WYCENY majątku i rozliczeń Z pracownikami — tekst noweli 2025 poz. 347
+  tego NIE potwierdza: dotyczy ona sprawozdania finansowego budżetu PAŃSTWA
+  (§ 23 ust. 5, 26, 30–34, zał. 8, 8a, 10); konto 968 — "Prywatyzacja"
+  (załącznik NR 2) istniało już wcześniej
 
 ZAKRES PODMIOTOWY — SEKTOR FINANSÓW PUBLICZNYCH (art. 9 ustawy o
   finansach publicznych): TWORZĄ go m.in.:
@@ -118,7 +119,8 @@ bezpośrednio brzmieniem PRZEPISU):
   budżetowej W układzie ZADANIOWYM — ewidencja OPERACJI dotyczących
   WYKONANIA budżetu W tym UKŁADZIE jest PROWADZONA z wykorzystaniem
   konta POZABILANSOWEGO planu kont JEDNOSTEK budżetowych i
-  samorządowych ZAKŁADÓW budżetowych (§ 19-22 rozporządzenia)
+  samorządowych ZAKŁADÓW budżetowych (§ 20 ust. 2 rozporządzenia; inny
+  sposób dopuszcza ust. 3)
 ```
 
 ---
@@ -145,18 +147,17 @@ bezpośrednio brzmieniem PRZEPISU):
     ZGODNOŚCI zapisów MIĘDZY jednostką a bankiem, RÓŻNICE wynikające
     Z błędu w DOKUMENCIE bankowym KSIĘGUJE się na konto 240 "SUMY do
     wyjaśnienia"; konto 993 — POZABILANSOWA ewidencja rozliczeń Z
-    innymi budżetami; ⭐ NOWE konto 968 "PRYWATYZACJA", wprowadzone
-    W ramach t.j. 2026 poz. 909)
+    innymi budżetami; konto 968 "PRYWATYZACJA")
   □ Załącznik nr 3 — Plan KONT (podstawowy) dla jednostek BUDŻETOWYCH
     i samorządowych zakładów BUDŻETOWYCH — ⭐ TAKŻE zawiera KONTO
     pozabilansowe DLA ewidencji zadaniowej (patrz sekcja 2)
   □ Załączniki nr 5, 6, 7 — WZORY bilansów: załącznik NR 5 (jednostka
     budżetowa/samorządowy zakład BUDŻETOWY), załącznik NR 6
     (placówka), załącznik NR 7 (bilans Z wykonania budżetu JST)
-  □ Załącznik NR 8 i 12 — DODATKOWE (wprowadzone we WCZEŚNIEJSZYCH
-    nowelizacjach) — ⚠️ [NIEWERYFIKOWANE W PEŁNI] dokładna TREŚĆ i
-    przeznaczenie TYCH konkretnych załączników wymaga POGŁĘBIENIA
-    przy konkretnej SPRAWIE
+  □ Załącznik NR 4 — plan kont placówek; NR 8 i 8a — bilans budżetu
+    państwa i informacja dodatkowa do niego; NR 9 — skonsolidowany bilans
+    JST; NR 10 — rachunek zysków i strat jednostki (wariant porównawczy);
+    NR 11 — zestawienie zmian w funduszu; NR 12 — informacja dodatkowa
 
 ⭐ CHARAKTER ZASAD OGÓLNOKSIĘGOWYCH: PLANY kont muszą (§ 19 i n.):
   a) UWZGLĘDNIAĆ ustalenia jednostki NADRZĘDNEJ lub zarządu jednostki
@@ -175,7 +176,9 @@ bezpośrednio brzmieniem PRZEPISU):
 ⭐⭐⭐ NA DZIEŃ ZAMKNIĘCIA KSIĄG RACHUNKOWYCH (§ 23) JEDNOSTKI
   SPORZĄDZAJĄ SPRAWOZDANIE FINANSOWE:
   □ DLA jednostki budżetowej/samorządowego zakładu BUDŻETOWEGO:
-    bilans WEDŁUG informacji z ZAŁĄCZNIKA nr 5
+    bilans (ZAŁĄCZNIK nr 5), rachunek zysków i strat w wariancie
+    porównawczym (nr 10), zestawienie zmian w funduszu (nr 11) i informacja
+    dodatkowa (nr 12)
   □ DLA placówki: bilans NA dzień zamknięcia ksiąg RACHUNKOWYCH (dzień
     BILANSOWY), według informacji Z załącznika NR 6
   □ BILANS z wykonania BUDŻETU jednostki samorządu TERYTORIALNEGO:
@@ -198,10 +201,12 @@ PODPISYWANIE SPRAWOZDAŃ (§ 33) — RÓŻNI sygnatariusze W ZALEŻNOŚCI
   □ kierownicy JEDNOSTEK → jednostce nadrzędnej, dysponentowi II stopnia albo zarządowi JST:
     do **31 MARCA** roku następnego
   □ dysponenci II stopnia (sprawozdania łączne): do **15 KWIETNIA**
-  □ ŁĄCZNE sprawozdania do Ministerstwa Finansów: do **30 KWIETNIA**
-    (§ 34 rozporządzenia, t.j. Dz.U. 2026 poz. 909)
-  ⭐ TA dwuetapowa STRUKTURA (jednostka → jednostka NADRZĘDNA →
-  Ministerstwo Finansów) ODZWIERCIEDLA hierarchiczną strukturę
+  □ jednostki NADRZĘDNE i państwowe — ŁĄCZNE sprawozdania do Ministerstwa
+    Finansów: do **30 KWIETNIA** (§ 34 ust. 2 rozporządzenia, Dz.U. 2026 poz. 909)
+  □ zarząd JST → właściwa RIO, elektronicznie (§ 34 ust. 4): sprawozdania z § 28
+    do **30 KWIETNIA**, skonsolidowany bilans JST do **30 CZERWCA**
+  ⭐ TA STRUKTURA (część państwowa: jednostka → jednostka NADRZĘDNA →
+  Ministerstwo Finansów; samorząd: jednostka → zarząd JST → RIO) ODZWIERCIEDLA hierarchiczną strukturę
   sektora finansów PUBLICZNYCH — RÓŻNI się OD prostego mechanizmu
   jednoetapowego W sektorze PRYWATNYM (u.o.r.)
 
@@ -221,8 +226,10 @@ PODPISYWANIE SPRAWOZDAŃ (§ 33) — RÓŻNI sygnatariusze W ZALEŻNOŚCI
 ## 5. WYŁĄCZENIA STOSOWANIA NIEKTÓRYCH ROZDZIAŁÓW U.O.R.
 
 ```
-⭐⭐ JEDNOSTKI SEKTORA FINANSÓW PUBLICZNYCH (JSFP, W rozumieniu art.
-  2 ust. 1 pkt 4 u.o.r.) NIE STOSUJĄ przepisów **ROZDZIAŁÓW 5, 6 i 7** ustawy o
+⭐⭐ TYLKO jednostki z art. 2 ust. 1 pkt 4 u.o.r. — gminy, powiaty,
+  województwa i ich związki, jednostki budżetowe i zakłady budżetowe (NIE
+  cały sektor: SPZOZ, uczelnie, instytucje kultury i agencje wykonawcze te
+  rozdziały stosują) — NIE STOSUJĄ przepisów **ROZDZIAŁÓW 5, 6 i 7** ustawy o
   rachunkowości (art. 80 ust. 1 u.o.r.), tj. o sprawozdaniach finansowych jednostki, o
   konsolidacji oraz o badaniu i ogłaszaniu sprawozdań
 
@@ -236,7 +243,8 @@ KSIĘGI RACHUNKOWE — SKŁADNIKI (art. 13 u.o.r., analogicznie DO
   charakterystyczne DLA sektora publicznego
 
 JĘZYK I WALUTA: KSIĘGI rachunkowe PROWADZI się w JĘZYKU polskim i w
-  WALUCIE polskiej (art. 9 u.o.r.) — ⭐ ANALOGICZNE do ZASADY już
+  WALUCIE polskiej (art. 9 u.o.r.; wyjątek: placówki zagraniczne prowadzą
+  rachunkowość w walutach planu finansowego, § 15 rozporządzenia) — ⭐ ANALOGICZNE do ZASADY już
   opisanej W mod-ustawa-rachunkowosci.md I mod-PKPiR-ewidencje-
   uproszczone.md — SPÓJNA zasada W CAŁYM systemie prawa BILANSOWEGO
 ```
@@ -253,7 +261,9 @@ JĘZYK I WALUTA: KSIĘGI rachunkowe PROWADZI się w JĘZYKU polskim i w
 
 ⭐⭐ RELACJA DO ART. 77 U.O.R. (SANKCJE): naruszenia rachunkowości
   budżetowej PODLEGAJĄ TYM SAMYM sankcjom Z art. 77 ustawy o
-  rachunkowości ORAZ zbiegowi Z art. 60/61 KKS, JAK sektor prywatny
+  rachunkowości ORAZ zbiegowi Z art. 60/61 KKS, JAK sektor prywatny,
+  a niezależnie — odpowiedzialności za naruszenie dyscypliny finansów
+  publicznych (art. 18 ustawy, Dz.U. 2025 poz. 1484: inwentaryzacja, sprawozdania)
   — patrz mod-ustawa-rachunkowosci.md sekcja 5 DLA pełnej analizy
   mechanizmu ZBIEGU przepisów — TEN moduł NIE duplikuje TEJ analizy
   materialnoprawnej
@@ -304,9 +314,7 @@ WYŁĄCZNIE fundamenty.
 
 ZIDENTYFIKOWANE LUKI DO DALSZEGO POGŁĘBIENIA:
 □ Pełny katalog podmiotów sektora finansów publicznych (art. 9 UFP)
-□ Dokładna treść i przeznaczenie załączników nr 4, 8, 9, 10, 11, 12
-  (poza już wymienionymi 1, 2, 3, 5, 6, 7) — pełna lista załączników
-  nie była przedmiotem weryfikacji
+□ [zamknięte 2026-12-23] przeznaczenie załączników nr 4 i 8–12 — sekcja 3
 □ [zamknięte 2026-12-23] wyłączenie rozdziałów 5, 6 i 7 u.o.r. dla JSFP — art. 80 ust. 1 u.o.r.
 □ Pełny katalog "nadrzędnych zasad rachunkowości budżetowej"
 □ Wycena aktywów trwałych Skarbu Państwa/JST — szczegółowy mechanizm

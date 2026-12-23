@@ -2614,7 +2614,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | UML — o medycynie laboratoryjnej | Dz.U. 2025 poz. 1295 t.j.; zm. po t.j.: 2026/1713 [OD 2026-12-31: 2026/1713] | DR-10 | nagłówek modułu |
 | UMPS — o wykonywaniu mandatu posła i senatora | Dz.U. 2026 poz. 1282 t.j. | DR-01 | nagłówek modułu |
 | UMWP — o minimalnym wynagrodzeniu za pracę | Dz.U. 2024 poz. 1773 t.j. | DR-04 | nagłówek modułu |
-| UNDFP — o odpowiedzialności za naruszenie dyscypliny finansów publicznych | Dz.U. 2025 poz. 1484 t.j. | DR-07 | nagłówek modułu |
+| UNDFP — o odpowiedzialności za naruszenie dyscypliny finansów publicznych | Dz.U. 2025 poz. 1484 t.j. | DR-06, DR-07 | nagłówek modułu |
 | UNPOG — w sprawie wzorów świadectw jakości | Dz.U. 2023 poz. 1479 (akt pierwotny, bez t.j.) | DR-10 | nagłówek modułu |
 | UNPP — o nieodpłatnej pomocy prawnej, nieodpłatnym poradnictwie obywatelskim oraz edukacji prawnej | Dz.U. 2026 poz. 44 t.j. | DR-12 | nagłówek modułu |
 | UNPR — o przeciwdziałaniu nieuczciwym praktykom rynkowym | Dz.U. 2023 poz. 845 t.j.; zm. po t.j.: 2026/1353 [OD 2027-09-27: 2026/1353] | DR-02 | nagłówek modułu |
@@ -2681,11 +2681,11 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | URefLok — o referendum lokalnym | Dz.U. 2025 poz. 472 t.j. | DR-01, DR-08 | nagłówek modułu |
 | URehab — o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych | Dz.U. 2026 poz. 884 t.j.; zm. po t.j.: 2026/1556 od 2026-12-10, 2026/26 [OD 2027-01-01: 2026/26], 2026/1102 [OD 2029-01-01: 2026/1102] | DR-04 | nagłówek modułu |
 | URew — o rewitalizacji | Dz.U. 2024 poz. 278 t.j.; zm. po t.j.: 2026/912 od 2026-07-31 | DR-08 | nagłówek modułu |
-| URIO — o regionalnych izbach obrachunkowych | Dz.U. 2025 poz. 7 t.j. | DR-07, DR-08 | nagłówek modułu |
+| URIO — o regionalnych izbach obrachunkowych | Dz.U. 2025 poz. 7 t.j. | DR-06, DR-07, DR-08 | nagłówek modułu |
 | URM — o Radzie Ministrów | Dz.U. 2025 poz. 780 t.j.; zm. po t.j.: 2026/160 od 2026-02-27 | DR-01 | nagłówek modułu |
 | UROD — o rodzinnych ogrodach działkowych | Dz.U. 2021 poz. 1073 t.j. | DR-02 | nagłówek modułu |
 | URP — o radcach prawnych | Dz.U. 2024 poz. 499 t.j.; zm. po t.j.: 2025/1172 od 2026-03-01, 2026/370 od 2026-04-03, 2026/731 od 2026-06-18, 2026/846 od 2026-10-01 | DR-12 | nagłówek modułu |
-| URP — o rynku pracy i służbach zatrudnienia | Dz.U. 2026 poz. 1575 t.j.; zm. po t.j.: 2026/1605 [OD 2028-01-01: 2026/1605], 2026/1728 [OD 2028-01-01: 2026/1728] | DR-04 | nagłówek modułu |
+| URP — o rynku pracy i służbach zatrudnienia | Dz.U. 2026 poz. 1575 t.j.; zm. po t.j.: 2026/1605 [OD 2028-01-01: 2026/1605], 2026/1728 [OD 2028-01-01: 2026/1728]; przyszłe ujęte w t.j.: 2026/1123 [OD 2028-01-01: 2026/1123] | DR-04 | nagłówek modułu |
 | URPD — o Rzeczniku Praw Dziecka | Dz.U. 2023 poz. 292 t.j. | DR-05 | nagłówek modułu |
 | URPO — o Rzeczniku Praw Obywatelskich | Dz.U. 2024 poz. 1264 t.j. | DR-05 | nagłówek modułu |
 | URRF — o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej | Dz.U. 2026 poz. 823 t.j.; zm. po t.j.: 2026/1098 [OD 2027-01-01: 2026/1098], 2026/1206 [OD 2027-01-11: 2026/1206] | DR-02 | nagłówek modułu |

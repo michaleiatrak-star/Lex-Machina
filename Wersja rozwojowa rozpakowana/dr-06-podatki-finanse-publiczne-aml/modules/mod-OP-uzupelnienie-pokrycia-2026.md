@@ -26,9 +26,9 @@ DU/1997/926 references + art. końcowe DU/2026/825, 846, 875, 1098, 1154, 1206, 
 |---|---|---|
 | 2026/825 | art. 14i, 14j | 24.09.2026 |
 | 2026/846 art. 1 | m.in. art. 12, 14b, 17, 17a, 18c, 21, 52, 59–63, 67a, 67d, 73–81b, 86a–86i, 119m, 165 (szeroka nowelizacja) | 1.10.2026; art. 1 pkt 9 — od 26.06.2026 |
-| 2026/1154 art. 2 | art. 39k, 299 § 3 | 16.09.2026 (w mocy) |
-| 2026/875 [OD 2027-01-01: 2026/875] art. 6 | art. 13, 67a | ⏳ 1.01.2027 |
-| 2026/1098 [OD 2027-01-01: 2026/1098] art. 35 | m.in. art. 2, 3b, 13, 182, 297–299c, 306 (osobiste konta inwestycyjne) | ⏳ 1.01.2027 |
+| 2026/1154 art. 2 | art. 299 § 3 pkt 17 | 16.09.2026 (w mocy) |
+| 2026/875 [OD 2027-01-01: 2026/875] art. 6 | art. 67a | ⏳ 1.01.2027 |
+| 2026/1098 [OD 2027-01-01: 2026/1098] art. 35 | art. 3b, 297, 298, 299, 299c, 306 (osobiste konta inwestycyjne) | ⏳ 1.01.2027 |
 | 2026/1542 [OD 2027-01-01: 2026/1542] art. 9 | art. 299 § 3 pkt 22 (informacje dla ministra właściwego ds. gospodarki — wsparcie nowych inwestycji) | ⏳ 1.01.2027 |
 | 2026/1206 [OD 2027-01-11: 2026/1206] art. 3 | art. 119zg pkt 1 | ⏳ 11.01.2027 |
 
@@ -116,7 +116,7 @@ Przy blokadzie rachunku:
 
 To środek o natychmiastowym skutku; terminy muszą pochodzić ze świeżego tekstu.
 
-## 10. Postępowanie podatkowe — art. 120–177
+## 10. Postępowanie podatkowe — art. 120–179
 
 Uzupełnienie wejściowe:
 - zasady ogólne i wyłączenie pracownika/organu;

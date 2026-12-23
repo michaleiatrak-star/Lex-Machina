@@ -39,17 +39,17 @@ GENEZA I PODSTAWA: NOWY Rozdział 6c ustawy O rachunkowości —
   2) Ustawa Z 9.07.2025 r. — TZW. "USTAWA STOP-THE-CLOCK" (Dz.U. 2025
      poz. 1020, opublikowana 28.07.2025, W życie OD 12.08.2025 r.) —
      wdraża UNIJNĄ dyrektywę 2025/794 ("stop THE clock"), PRZESUWAJĄCĄ
-     terminy RAPORTOWANIA o 1-2 LATA dla większości jednostek
+     terminy RAPORTOWANIA o 2 LATA dla jednostek, które jeszcze nie raportowały
   3) Ustawa Z 27.02.2026 r. (Dz.U. 2026 poz. 333, W życie OD 14.03.2026
      r.) — CZĘŚCIOWE wdrożenie pakietu OMNIBUS I (dyrektywa UE
      2026/470 z 26.02.2026 r.) — DALSZE ZAWĘŻENIE kręgu podmiotów
      objętych OBOWIĄZKIEM, WYŻSZE progi, DODATKOWE zwolnienia
 
 ⭐⭐⭐ HARMONOGRAM OBOWIĄZKU RAPORTOWANIA (stan PO ustawie stop-the-
-  clock, potwierdzony BEZPOŚREDNIO na gov.pl — ⚠️ SPRAWDŹ, czy pakiet
-  Omnibus Z 27.02.2026 r. NIE zmienił TYCH dat PONOWNIE, gdyż TA
-  sesja NIE zawierała odrębnej, POGŁĘBIONEJ weryfikacji wpływu
-  Omnibusa NA konkretne daty):
+  clock, potwierdzony BEZPOŚREDNIO na gov.pl — ustawa z 27.02.2026 r.
+  dodała tylko art. 84a i dat nie zmieniła; dyrektywa 2026/470 (Omnibus I)
+  ogranicza od lat 2027+ obowiązek do podmiotów powyżej 450 mln EUR i 1000
+  osób — wdrożenie sprawdź w ELI):
   □ ZA 2024 r. (raport W 2025 r.) — NAJWIĘKSZE jednostki
     zainteresowania PUBLICZNEGO (JZP: emitenci, banki, ZAKŁADY
     ubezpieczeń) zatrudniające POWYŻEJ 500 pracowników, ORAZ będące
@@ -61,9 +61,8 @@ GENEZA I PODSTAWA: NOWY Rozdział 6c ustawy O rachunkowości —
   □ ZA 2028 r. (PIERWOTNIE za 2026 r., ODROCZONE o 2 lata) — jednostki
     ŚREDNIE/małe będące EMITENTAMI papierów wartościowych W EOG, małe
     i niezłożone INSTYTUCJE, wewnętrzne zakłady UBEZPIECZEŃ/reasekuracji
-    — Z MOŻLIWOŚCIĄ dodatkowego okresowego ZWOLNIENIA z jednostkowej
-    sprawozdawczości ZA lata 2026-2027 (POD warunkiem przedstawienia
-    PRZYCZYN takiej decyzji)
+    (dawną opcję zwolnienia za lata 2026-2027, art. 14 ust. 6 ustawy
+    wdrażającej, UCHYLIŁA nowela Dz.U. 2025 poz. 1020)
 
 PROGI OMNIBUS I W POLSCE — ZWOLNIENIE CZASOWE (art. 84a u.o.r., t.j. Dz.U. 2026 poz. 522): za
   lata obrotowe rozpoczynające się od 1.01.2025 do 31.12.2026 jednostka MOŻE nie sporządzać
@@ -90,17 +89,18 @@ ATESTACJA: sprawozdawczość ZR PODLEGA obowiązkowej ATESTACJI przez
   nowe UPRAWNIENIE/obowiązek biegłych REWIDENTÓW)
 
 ⭐⭐ ZWOLNIENIE GRUPOWE Z KONSOLIDACJI ZR (art. 63z, powiązanie Z
-  sekcją 5b): jednostka DOMINUJĄCA MOŻE być zwolniona Z obowiązku
-  sporządzenia sprawozdawczości ZR grupy KAPITAŁOWEJ na analogicznych
-  ZASADACH jak przy zwolnieniu Z konsolidacji finansowej — SPÓJNA
-  architektura OBU reżimów zwolnień
+  sekcją 5b): jednostka DOMINUJĄCA jest zwolniona Z obowiązku
+  sporządzenia sprawozdawczości ZR grupy KAPITAŁOWEJ po łącznym spełnieniu
+  WŁASNYCH warunków art. 63z (nie tych z art. 56): ujęcie grupy w
+  sprawozdawczości ZR jednostki wyższego szczebla oraz ujawnienie zwolnienia,
+  danych tej jednostki i adresu strony w sprawozdaniu z działalności
 
 ⭐ POWIĄZANE DYREKTYWY DO ODRÓŻNIENIA: CSRD (sprawozdawczość) NIE
   jest TYM SAMYM co CSDDD (Corporate Sustainability DUE Diligence
   Directive, ang. dyrektywa O należytej staranności) — CSDDD MA
   ODRĘBNY, dłuższy harmonogram TRANSPOZYCJI (termin PRZEDŁUŻONY do
-  26.07.2027 r., STOSOWANIE dla pierwszej GRUPY spółek od 26.07.2028
-  r.) — ⚠️ NIE MYLIĆ obu instrumentów PRZY doradztwie, mimo iż
+  26.07.2028 r., STOSOWANIE od 26.07.2029 r.; od Omnibusa I — dyrektywa
+  2026/470 — tylko spółki powyżej 5000 pracowników i 1,5 mld EUR obrotu) — ⚠️ NIE MYLIĆ obu instrumentów PRZY doradztwie, mimo iż
   CZĘSTO omawiane SĄ razem jako "PAKIET ESG"
 
 ⚠️ TEMAT WYBITNIE DYNAMICZNY — sprawdź NA gov.pl/web/finanse ORAZ
@@ -144,7 +144,9 @@ KURSY DLA WALUT BEZ NOTOWANIA NBP (art. 30 ust. 3): JEŻELI aktywa/
 
 RÓŻNICE KURSOWE Z WYCENY (art. 30 ust. 4): RÓŻNICE kursowe POWSTAŁE
   z wyceny ŚRODKÓW pieniężnych NA rachunku walutowym ZALICZA się
-  ODPOWIEDNIO do przychodów LUB kosztów FINANSOWYCH.
+  ODPOWIEDNIO do przychodów LUB kosztów FINANSOWYCH — z wyjątkiem inwestycji
+  długoterminowych (art. 35 ust. 2 i 4) i różnic zaliczanych do kosztu
+  wytworzenia lub ceny nabycia.
   □ DLA należności: RÓŻNICA DODATNIA (przychód finansowy), GDY kurs
     NA dzień bilansowy JEST WYŻSZY niż kurs NA dzień UJĘCIA należności
   □ DLA zobowiązań: RÓŻNICA DODATNIA (przychód FINANSOWY), gdy kurs
@@ -153,9 +155,11 @@ RÓŻNICE KURSOWE Z WYCENY (art. 30 ust. 4): RÓŻNICE kursowe POWSTAŁE
   pomyłek W praktyce księgowej, WARTO to PODKREŚLIĆ przy doradztwie
 
 ⭐ RÓŻNICE KURSOWE PRZY METODZIE PODATKOWEJ VS BILANSOWEJ: JEDNOSTKI
-  MOGĄ rozliczać różnice KURSOWE metodą PODATKOWĄ (na podstawie
-  przepisów CIT/PIT — art. 15a) LUB metodą BILANSOWĄ (na podstawie
-  SAMEJ ustawy o rachunkowości, art. 30) — ⭐⭐ WYBÓR metody MA istotne
+  MOGĄ rozliczać różnice KURSOWE metodą PODATKOWĄ (art. 15a CIT / art. 24c
+  PIT) LUB metodą BILANSOWĄ (na podstawie ustawy o rachunkowości, art. 30) —
+  tę drugą tylko, gdy sprawozdania są badane przez firmę audytorską, przez co
+  najmniej 3 lata podatkowe i po zawiadomieniu w zeznaniu (art. 9b CIT, art. 14b
+  PIT) — ⭐⭐ WYBÓR metody MA istotne
   konsekwencje DLA zbieżności/rozbieżności WYNIKU podatkowego i
   bilansowego — POWIĄZANIE z mod-CIT-podatek-dochodowy-prawne.md
   (sprawdź, CZY tamten moduł OMAWIA art. 15a CIT — RÓŻNICE kursowe
@@ -236,7 +240,8 @@ PRZESŁANKI: (1) NIEWYKONANIE/nienależyte wykonanie OBOWIĄZKÓW
   KSH — ODPOWIEDZIALNOŚĆ CYWILNA wobec SPÓŁKI — WSZYSTKIE trzy MOGĄ
   wystąpić RÓWNOCZEŚNIE, DOTYCZĄ jednak RÓŻNYCH podmiotów
   uprawnionych DO dochodzenia (organy ŚCIGANIA/skarbowe DLA (1)-(2),
-  SAMA spółka — LUB WSPÓLNIK w drodze actio pro SOCIO — dla (3))
+  SAMA spółka — a gdy nie wytoczy powództwa w ciągu roku od ujawnienia
+  czynu — WSPÓLNIK/AKCJONARIUSZ, art. 295 i 486 KSH — dla (3))
 
 ⭐ RELACJA DO KKS/ART. 77 U.O.R.: W przeciwieństwie DO sankcji
   karnych/karnoskarbowych (GDZIE stosuje SIĘ zasadę "TYLKO najsurowsza

@@ -98,7 +98,8 @@ UPROSZCZONA kategoria licencyjna
 ⭐⭐⭐ ISTOTA: MIP TO "LEKKA" alternatywa DLA pełnej LICENCJI KIP
   (Krajowej Instytucji PŁATNICZEJ) — POZWALA małym PODMIOTOM FinTech
   WEJŚĆ na RYNEK BEZ WIELOLETNIEGO postępowania LICENCYJNEGO i BEZ
-  progu KAPITAŁU założycielskiego 125 000 EUR (WYMAGANEGO dla KIP)
+  progu KAPITAŁU założycielskiego KIP (art. 64 ust. 1 pkt 1: 125 000 EUR —
+  usługi z art. 3 ust. 1 pkt 1–5; 50 000 EUR — PIS; 20 000 EUR — sam przekaz)
 
 ⭐⭐ PODSTAWA PRAWNA: art. 117f-117u UUP (DZIAŁ VIB, ustawa z
   19.08.2011)
@@ -133,15 +134,20 @@ UPROSZCZONA kategoria licencyjna
      ODRĘBNEJ notyfikacji/licencji tamtejszego NADZORCY)
   2) ZAKRES USŁUG: MIP NIE MOŻE świadczyć usługi INICJOWANIA
      transakcji PŁATNICZEJ (PIS) ANI usługi DOSTĘPU do informacji O
-     rachunku (AIS) — TE usługi ZAREZERWOWANE WYŁĄCZNIE dla KIP
+     rachunku (AIS) — art. 2 pkt 17b. PIS wymaga zezwolenia (KIP) albo
+     statusu innego dostawcy (np. bank); samą AIS można świadczyć po
+     WPISIE do odrębnego rejestru KNF, bez zezwolenia KIP, z obowiązkowym
+     OC lub gwarancją (art. 117a–117b)
   3) LIMIT przechowywanych ŚRODKÓW: prowadzenie rachunków
      (przechowywanie środków) DO wysokości **2000 EUR** NA danego
      UŻYTKOWNIKA
 
-⭐⭐⭐ ZAKAZ ROZSZERZANIA ZAKRESU W TRAKCIE działania POD limitem: art.
-  117q ust. 4 UUP WPROST zakazuje DODANIA usług PIS/AIS W okresie,
-  W KTÓRYM podmiot DZIAŁA jako MIP POD limitem 1,5 mln EUR — CHĘĆ
-  świadczenia TYCH usług WYMAGA przejścia NA pełną licencję KIP
+⭐⭐⭐ PRZEKROCZENIE LIMITU 1,5 mln EUR (art. 117p, 117q):
+  → zgłoszenie KNF w 14 dni od upływu okresu (art. 117p ust. 1 i 3)
+  → w 30 dni: dostosowanie działalności do limitu ALBO wniosek
+    o zezwolenie KIP (art. 117q ust. 1)
+  → dopóki średnia przekracza limit, MIP nie może wnioskować
+    o rozszerzenie zakresu usług (art. 117q ust. 4)
 
 ⭐ PRZEKSZTAŁCENIE MIP → KIP: MOŻLIWE — TA SAMA ścieżka, KTÓRĄ
   przechodzą podmioty ROSNĄCE POZA limit 1,5 mln EUR LUB
@@ -173,11 +179,12 @@ Wygasniecie roszczen:              13 miesiecy bez powiadomienia dostawcy (art. 
 ```
 PISP:  Payment Initiation Service Provider
 AISP:  Account Information Service Provider
-Dostep: Na zadanie klienta - bank musi udostepnic API
+Dostep: Za zgoda uzytkownika wyrazona wobec PISP/AISP (art. 59r, 59s),
+        gdy rachunek jest dostepny on-line; bank musi umozliwic dostep
 ```
 
 ## Weryfikacja online
 ```
-web_search: "uslugi platnicze ustawa Dz.U. 2025 poz. 611 isap PSD2"
+web_search: "uslugi platnicze ustawa Dz.U. 2026 poz. 623 isap PSD2"
 web_search: "PSD3 PSR publikacja Dziennik Urzedowy UE 2026 termin transpozycji"
 ```

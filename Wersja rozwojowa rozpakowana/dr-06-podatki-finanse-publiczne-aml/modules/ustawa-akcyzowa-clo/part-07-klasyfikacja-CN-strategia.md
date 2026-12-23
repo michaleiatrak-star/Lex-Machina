@@ -38,7 +38,10 @@ NARZĘDZIE OCHRONNE: Wiążąca Informacja Taryfowa (WIT) — decyzja Dyrektora
 Odpowiedzialność za poprawność kodu CN spoczywa na ZGŁASZAJĄCYM, nawet
   jeśli zlecił zgłoszenie agencji celnej — przeniesienie czynności NIE
   zwalnia z odpowiedzialności
-Kontrola postimportowa KAS — możliwa do 3 LAT po odprawie
+Powiadomienie o długu celnym po kontroli postimportowej — do 3 LAT od dnia
+  powstania długu (art. 103 ust. 1 UKC); do 5 LAT, gdy dług powstał wskutek
+  czynu podlegającego postępowaniu karnemu (art. 103 ust. 2 UKC, art. 56
+  Prawa celnego); bieg może być zawieszony, m.in. na czas odwołania (ust. 3)
 ```
 
 ### KWALIFIKACJA KARNOSKARBOWA BŁĘDNEJ KLASYFIKACJI — art. 86-87 KKS
@@ -50,7 +53,8 @@ ART. 86 KKS — PRZEMYT CELNY: towar PRZEWOŻONY POZA KONTROLĄ CELNĄ (brak
   zgłoszenia / brak przedstawienia towaru organowi celnemu w ogóle).
   §1: nieprzedstawienie towaru/zgłoszenia → narażenie należności celnej
   na uszczuplenie — grzywna do 720 stawek dziennych lub PW, albo obie
-  §3-4: mała wartość / poniżej progu ustawowego → wykroczenie skarbowe
+  §3: mała wartość → nadal PRZESTĘPSTWO skarbowe, grzywna do 720 stawek
+  §4: należność lub wartość towaru do ustawowego progu → wykroczenie skarbowe
 
 ART. 87 KKS — OSZUSTWO CELNE: towar ZOSTAŁ ZGŁOSZONY, ale ma INNE CECHY
   niż zadeklarowane (w tym: błędna klasyfikacja taryfowa/kod CN podany
@@ -95,7 +99,8 @@ DODATKOWE PRZESTĘPSTWA W ROZDZIALE 7 KKS (przeciwko obowiązkom celnym):
   Art. 85 — wyłudzenie pozwolenia lub podobnego dokumentu obrotu z zagranicą przez
     podstępne wprowadzenie w błąd — do 720 stawek dziennych lub do 2 lat PW, albo obie kary
   Art. 86 — przemyt (niedopełnienie zgłoszenia, nieprzedstawienie towaru)
-  Art. 88 — odprawa czasowa: brak powrotnego wywozu/zamknięcia procedury — do 720 stawek
+  Art. 88 — odprawa czasowa na podstawie zgłoszenia USTNEGO: brak powrotnego
+    wywozu/zamknięcia procedury i narażenie należności — do 720 stawek
   Art. 89 — zmiana celu lub przeznaczenia towaru zwolnionego z cła — do 720 stawek
   Art. 90 — usunięcie towaru spod dozoru, zniszczenie zamknięcia celnego — do 720 stawek
     lub do 3 lat PW, albo obie kary
