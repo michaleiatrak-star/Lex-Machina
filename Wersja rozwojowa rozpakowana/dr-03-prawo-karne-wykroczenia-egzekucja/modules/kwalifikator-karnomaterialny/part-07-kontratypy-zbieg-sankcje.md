@@ -201,7 +201,7 @@ Górna granica: SUMA wszystkich kar, ale NIE WIĘCEJ niż:
   - 2 lata ograniczenia wolności
   - 30 lat pozbawienia wolności (✅ POTWIERDZONE 2026-07-17, druga
     weryfikacja — wartość aktualna, podniesiona z 20 lat reformą
-    wchodzącą w życie 14.03.2023/1.10.2023. Jeśli najwyższa z kar
+    wchodzącą w życie 1.10.2023. Jeśli najwyższa z kar
     jednostkowych to już 810 stawek, 2 lata ograniczenia wolności albo
     30 lat pozbawienia wolności, orzeka się ją WPROST jako karę łączną)
 
@@ -421,8 +421,7 @@ warunki zatarcia ostatniego z nich.
 2. Ograniczenie wolności (art. 34-35: 1 miesiąc - 2 lata; praca społeczna
    20-40 godz./mies. LUB potrącenie 10-25% wynagrodzenia na cel społeczny)
 3. Pozbawienie wolności (art. 37: 1 miesiąc - 30 lat — górna granica
-   podniesiona z 15 do 30 lat reformą wchodzącą w życie 14.03.2023/
-   1.10.2023)
+   podniesiona z 15 do 30 lat reformą obowiązującą od 1.10.2023)
 4. Dożywotnie pozbawienie wolności
 ```
 

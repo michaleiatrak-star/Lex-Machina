@@ -48,7 +48,8 @@ sprawdzenia w orzecznictwie — nie stosować jej jako pewnika.
 (np. alimenty na dwoje dzieci).
 
 ⛔ **WPS jest potrzebny NAWET przy zwolnieniu od opłaty** — decyduje
-o właściwości rzeczowej i o stawce kosztów zastępstwa. Zwolnienie z art. 96
+o stawce kosztów zastępstwa (nie o właściwości rzeczowej: sprawy o alimenty
+wyłączono z progu 100 000 zł, art. 17 pkt 4 KPC). Zwolnienie z art. 96
 ust. 1 pkt 2 KSCU nie zwalnia z obowiązku jego wskazania.
 
 ---
@@ -150,8 +151,8 @@ Nie mają obowiązku uiszczenia **kosztów sądowych** (opłaty + wydatki):
 | 18 | apelacja od decyzji Państwowej Komisji ds. badania wpływów rosyjskich 2007–2022 |
 
 ⚠️ **Art. 96 ust. 2–4 — kto ponosi wydatki mimo zwolnienia:** za kuratora
-wydatki ponosi **tymczasowo strona**, dla której go ustanowiono (albo ta, która
-spowodowała ustanowienie); w pozostałych wypadkach **tymczasowo Skarb Państwa**.
+wydatki ponosi **tymczasowo strona**, dla której go ustanowiono, a gdyby to nie było
+możliwe — ta, która spowodowała ustanowienie; w pozostałych wypadkach **tymczasowo Skarb Państwa**.
 ⛔ Przy oczywiście bezzasadnym powództwie o ustalenie ojcostwa sąd **może
 obciążyć powoda** nieuiszczonymi kosztami (ust. 4) — zwolnienie z pkt 1 nie jest
 bezwarunkowe.
@@ -213,7 +214,7 @@ nie o całości kosztów — nie rozszerzać bez odczytu.
 | art. 102 ust. 2 | obowiązkowe **oświadczenie na urzędowym wzorze** o stanie rodzinnym, majątku, dochodach i źródłach utrzymania; brak → art. 130 KPC |
 | art. 102 ust. 4 | ⛔ wniosek strony reprezentowanej przez adwokata lub radcę **bez oświadczenia** przewodniczący **zwraca BEZ WEZWANIA** do uzupełnienia |
 | art. 102 ust. 5 | wniosek rozpoznaje się w terminie **7 dni** |
-| art. 103 | **osoba prawna / jednostka organizacyjna** — musi wykazać brak dostatecznych środków; spółka handlowa dodatkowo, że wspólnicy albo akcjonariusze nie mają środków na zwiększenie majątku spółki |
+| art. 103 | **osoba prawna / jednostka organizacyjna** — musi wykazać brak dostatecznych środków; **spółka osobowa** dodatkowo, że wspólnicy odpowiadający za jej zobowiązania nie mają dostatecznych środków na zwiększenie majątku spółki lub udzielenie jej pożyczki (ust. 2 od 23.09.2025; wymóg nie dotyczy już sp. z o.o. ani S.A.; do wniosków złożonych wcześniej — przepisy dotychczasowe) |
 
 ⛔ **Art. 102 ust. 4 jest pułapką proceduralną.** Dla strony z pełnomocnikiem
 brak oświadczenia nie powoduje wezwania do uzupełnienia — wniosek wraca.
@@ -344,7 +345,8 @@ zwolnienie ma być wnioskowane albo jest kwestionowane.
 
 ## 2e. ⛔ ZWOLNIENIE OD KOSZTÓW ≠ BRAK RYZYKA KOSZTOWEGO
 
-To jest osobna oś i osobne przepisy — **KPC, nie KSCU**. Strona zwolniona od
+To jest osobna oś i osobne przepisy — **KPC, nie KSCU**
+(potwierdza to art. 108 KSCU). Strona zwolniona od
 kosztów sądowych, która przegra, **może zostać obciążona kosztami procesu
 przeciwnika**, w tym kosztami zastępstwa.
 
@@ -352,10 +354,10 @@ przeciwnika**, w tym kosztami zastępstwa.
 |---|---|
 | zasada odpowiedzialności za wynik — przegrywający zwraca koszty niezbędne do celowego dochodzenia praw | art. 98 KPC |
 | **stosunkowe rozdzielenie** kosztów przy częściowym uwzględnieniu żądań; sąd może włożyć obowiązek zwrotu **całości** na jedną stronę, gdy przeciwnik uległ tylko co do nieznacznej części albo gdy określenie sumy zależało od oceny sądu lub wzajemnego obrachunku | art. 100 KPC |
-| **brak zwrotu** od pozwanego, który nie dał powodu do wytoczenia sprawy i uznał żądanie przy pierwszej czynności | art. 101 KPC |
+| zwrot kosztów **należy się POZWANEMU mimo uwzględnienia powództwa**, jeżeli nie dał powodu do wytoczenia sprawy i uznał żądanie przy pierwszej czynności | art. 101 KPC |
 | ⛔ **zasada słuszności** — w wypadkach szczególnie uzasadnionych sąd może nie obciążyć strony przegrywającej kosztami w ogóle albo tylko w części | **art. 102 KPC** |
 | zwrot kosztów wywołanych **niesumiennym lub oczywiście niewłaściwym postępowaniem** strony, niezależnie od wyniku | art. 103 KPC |
-| odpowiedzialność **solidarna** współuczestników; interwenient; zasady szczególne | art. 105–107 KPC |
+| współuczestnicy zwracają koszty **w częściach równych** (sąd może inaczej, stosownie do udziału); **solidarnie** tylko, gdy odpowiadają solidarnie co do istoty sprawy; interwenient; zasady szczególne | art. 105–107 KPC |
 | zwrot kosztów w postępowaniu **nieprocesowym** — co do zasady każdy uczestnik ponosi koszty związane ze swoim udziałem | art. 520 KPC |
 
 ⛔ **Art. 102 KPC jest najczęściej pomijanym narzędziem obrony kosztowej strony

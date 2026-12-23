@@ -25,7 +25,7 @@ ust. 1 KSCU**, bo to opłata sądowa, nie komornicza.
 | zasada | **10 %** wartości wyegzekwowanego świadczenia, **od dłużnika** | art. 27 ust. 1 |
 | ⛔ dłużnik wpłaca komornikowi w **terminie miesiąca** od doręczenia zawiadomienia o wszczęciu egzekucji | **3 %** od kwoty wpłaconej w ten sposób | art. 27 ust. 2 |
 | kwota wpłacona **wierzycielowi** przez dłużnika | **nie jest** świadczeniem wyegzekwowanym | art. 27 ust. 3 |
-| umorzenie na wniosek wierzyciela albo z art. 824 § 1 pkt 4 KPC | **5 %** pozostałego świadczenia — **obciąża wierzyciela**; obciąża **dłużnika**, jeżeli wierzyciel wykaże, że przyczyną było spełnienie świadczenia lub porozumienie **w terminie miesiąca**; po tym terminie dłużnika obciąża **10 %** | art. 29 ust. 1 |
+| umorzenie na wniosek wierzyciela albo z art. 824 § 1 pkt 4 KPC | **5 %** pozostałego świadczenia — **obciąża wierzyciela**; obciąża **dłużnika**, jeżeli wierzyciel wykaże, że przyczyną było spełnienie świadczenia lub porozumienie **w terminie miesiąca**; po tym terminie dłużnika obciąża **10 %**. ⛔ **Świadczenia powtarzające się** (np. alimenty): 5 % obciąża **dłużnika**, nie wierzyciela (ust. 3) | art. 29 ust. 1 i 3 |
 | wniosek o umorzenie **przed** doręczeniem dłużnikowi zawiadomienia o wszczęciu | **100 zł** | art. 29 ust. 2 |
 | umorzenie z innych przyczyn (m.in. bezskuteczność) | **150 zł** od wierzyciela, pomniejszone o opłaty ściągnięte od dłużnika | art. 29 ust. 4 |
 | ⛔ **oczywiście niecelowe wszczęcie** egzekucji albo wskazanie osoby **niebędącej dłużnikiem** | **10 % od WIERZYCIELA**; opłatę pobraną od dłużnika komornik zwraca | art. 30 |
@@ -132,7 +132,7 @@ odczytać oba przy sprawie.
 sądowych (art. 96 ust. 1 pkt 2 KSCU). To dwa niezależne zwolnienia z dwóch
 ustaw — żadne nie wynika z drugiego.
 
-⚠️ Załącznik przewiduje też obniżone lub zerowe stawki dla pełnomocnictw
+⚠️ Załącznik (część IV, kolumna 4) **zwalnia** też z opłaty dokumenty pełnomocnictw
 poświadczonych notarialnie upoważniających do odbioru dokumentów, w sprawach
 **karnych, karnoskarbowych, dyscyplinarnych i o wykroczenia**, w sprawach
 cywilnych, w których mocodawcy przysługuje **zwolnienie od kosztów sądowych**,
@@ -167,6 +167,10 @@ prowadzi do podawania klientowi ceny jako „stawki należnej".
 
 ⚠️ § 4: przy obliczaniu wartości przedmiotu czynności **nie odlicza się obciążeń
 ani bonifikat** — hipoteka obciążająca nieruchomość nie obniża podstawy.
+⛔ **§ 6: połowa stawki z § 3** — m.in. umowa sprzedaży lokalu mieszkalnego
+(pkt 19), działki budowlanej (pkt 17), deweloperska (pkt 15a), zobowiązująca
+(pkt 1), zbycie spółdzielczego własnościowego prawa do lokalu (pkt 5); przy
+sprawie odczytać cały katalog.
 ⚠️ § 7 ust. 1: za projekt aktu oraz za akt dokumentujący m.in. **ustanowienie
 hipoteki zabezpieczającej kredyt** na cele mieszkaniowe lub gospodarcze —
 maksymalna stawka wynosi **1/4** stawki z § 3.

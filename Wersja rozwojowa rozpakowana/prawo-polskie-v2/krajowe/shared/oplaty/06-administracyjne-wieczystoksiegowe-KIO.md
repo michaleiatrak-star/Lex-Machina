@@ -67,6 +67,8 @@ pobiera się **niezależnie** od opłaty za wpis prawa (ust. 1); opłatę z art.
 i 43 pobiera się **odrębnie od wniosku o wpis każdego prawa**, choćby wpisy
 opierały się na tej samej podstawie (ust. 2). Wyjątek: hipoteka łączna lub
 służebność — **jedna** opłata, choćby wniosek obejmował kilka ksiąg (ust. 3).
+Założenie księgi w związku z odłączeniem nieruchomości z istniejącej księgi —
+także jedna opłata stała (art. 44 ust. 2).
 
 ⛔ **Art. 14 ust. 5 KSCU: przepisów o opłacie podstawowej NIE stosuje się
 w postępowaniu wieczystoksięgowym i rejestrowym.** Nie ma tu podłogi 30 zł.

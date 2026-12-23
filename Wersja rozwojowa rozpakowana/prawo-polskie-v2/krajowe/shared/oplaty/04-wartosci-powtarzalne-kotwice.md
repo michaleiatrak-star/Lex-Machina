@@ -216,7 +216,8 @@ rozporządzenie z **tamtego** okresu, nie po bieżące.
 
 ⚠️ Ta wartość jest **kotwicą dla innych progów** — m.in. dla progu bagatelności
 odsetek ZUS (1 % minimalnego wynagrodzenia, art. 23 ust. 1a SUS) oraz dla
-opłaty podstawowej i kwot wolnych w egzekucji. Zmiana minimalnego wynagrodzenia
+kwot wolnych w egzekucji (nie dla opłaty podstawowej KSCU: stałe 30 zł, art. 14
+ust. 3 KSCU). Zmiana minimalnego wynagrodzenia
 przesuwa je wszystkie naraz.
 
 ### 4g. Przeciętne wynagrodzenie w sektorze przedsiębiorstw — trzecia kotwica

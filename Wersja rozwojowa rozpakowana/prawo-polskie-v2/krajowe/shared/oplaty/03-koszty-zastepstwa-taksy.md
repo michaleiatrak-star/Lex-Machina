@@ -32,7 +32,8 @@ w taksie adwokackiej i radcowskiej.**
 ⚠️ **§ 3: postępowanie upominawcze, elektroniczne upominawcze, nakazowe
 i europejskie nakazowe mają WŁASNĄ, niższą tabelę** (do 500 zł – 60 zł;
 500–1500 zł – 180 zł; 1500–5000 zł – 600 zł itd.). Nie stosować tabeli z § 2
-w tych trybach.
+w tych trybach, **chyba że skutecznie wniesiono sprzeciw lub zarzuty** — wtedy
+opłatę ustala się na zasadach ogólnych (§ 3 ust. 2).
 
 ### ⛔ Sprawy rodzinne — stawka co do zasady NIE zależy od WPS (wyjątek: alimenty, § 4 ust. 4)
 
@@ -136,7 +137,7 @@ decydują w sprawach drobnych.
 apelacyjnym** — nie „połowa stawki z I instancji". § 10 ust. 1 (procenty
 instancyjne) **nie ma zastosowania** do spraw z § 11; te mają własne kwoty.
 Krążąca w systemie liczba **420 zł nie ma podstawy w obowiązującym
-rozporządzeniu**.
+rozporządzeniu jako stawka za apelację karną**.
 
 ⚠️ **§ 17 — dwa mnożniki, o których się zapomina:** przy rozprawie trwającej
 dłużej niż jeden dzień stawka rośnie o **20 % za każdy następny dzień**

@@ -29,7 +29,8 @@ status ELI: obowiązujący.
   https://eli.gov.pl/api/acts/DU/2023/123/text.html {RZĄD: 1}
 
 Tekst jednolity uwzględnia m.in. zmianę z Dz.U. 2022 poz. 2600, która dla
-art. 2 weszła w życie 14.03.2023. Wyszukiwanie ELI 27.08.2026 nie ujawniło
+art. 2 weszła w życie 1.10.2023 (pierwotny termin 14.03.2023 przesunął art. 5
+ustawy Dz.U. 2023 poz. 403; przypis t.j. tego nie uwzględnia). Wyszukiwanie ELI 27.08.2026 nie ujawniło
 późniejszej odrębnej nowelizacji tej ustawy.
 
 **HARD GATE:** każdą stawkę i podstawę ponownie odczytaj z ELI przed
@@ -62,7 +63,7 @@ KPK (koszty procesu) ani rozporządzeniami o wydatkach.
 > | Odnośnik | Brzmienie | Status |
 > |---|---|---|
 > | 2) | „do 15 lat **albo 25 lat** – 600 zł" | „obowiązuje **do wejścia w życie** zmiany z odnośnika 3" |
-> | 3) | „do 15 lat – 600 zł" (+ dodany pkt 7: powyżej 15 lat – 1000 zł, odnośnik 4) | ustalone ustawą z 7.07.2022 (`Dz.U. 2022 poz. 2600`), w życie **14.03.2023** |
+> | 3) | „do 15 lat – 600 zł" (+ dodany pkt 7: powyżej 15 lat – 1000 zł, odnośnik 4) | ustalone ustawą z 7.07.2022 (`Dz.U. 2022 poz. 2600`), w życie **1.10.2023** (termin z przypisu, 14.03.2023, przesunął art. 5 ustawy `Dz.U. 2023 poz. 403`) |
 >
 > **Obowiązuje wariant z odnośnika 3.** Odczyt tekstu jednolitego bez przypisów
 > daje brzmienie wygasłe, w którym **nie ma progu „powyżej 15 lat"**.
@@ -73,7 +74,7 @@ KPK (koszty procesu) ani rozporządzeniami o wydatkach.
 ✅ [VER] RZĄD 1 2026-09-12 — odczyt treści; wykaz aktów zmieniających akt bazowy
 (`DU/1973/152/references`) potwierdza **zero nowelizacji po tekście jednolitym**.
 
-Aktualne stawki po wejściu w życie zmiany z 14.03.2023:
+Aktualne stawki po wejściu w życie zmiany z 1.10.2023:
 
 | Kara | Opłata |
 |---|---:|
@@ -244,7 +245,7 @@ przy sprawie.
 
 - [ ] odczytano bieżący tekst ELI Dz.U. 2023 poz. 123;
 - [ ] sprawdzono, czy po 2023 r. ogłoszono nowelizację;
-- [ ] użyto aktualnego wariantu art. 2 po 14.03.2023;
+- [ ] użyto aktualnego wariantu art. 2 od 1.10.2023;
 - [ ] ustalono etap i rodzaj postępowania;
 - [ ] nie pomylono opłaty z kosztami/wydatkami;
 - [ ] zweryfikowano zwolnienie i środek zaskarżenia;
