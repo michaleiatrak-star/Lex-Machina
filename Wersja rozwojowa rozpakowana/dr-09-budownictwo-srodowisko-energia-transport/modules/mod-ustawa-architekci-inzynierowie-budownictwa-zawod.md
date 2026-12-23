@@ -37,7 +37,7 @@ Ustawa o samorządach zawodowych architektów oraz inżynierów budownictwa
     DU/2026/1161 text.pdf + DU/2001/42/references, 2026-10-04]
     → szczegóły: sekcja "NOWELIZACJA 2026/1161" niżej
   ⚠️ Tytuł ustawy HISTORYCZNIE zawierał "...oraz urbanistów" (oryginał 2001,
-     Dz.U. 2001 nr 5 poz. 42) — od t.j. 2013/2014 tytuł brzmi "...architektów
+     Dz.U. 2001 nr 5 poz. 42) — tytuł zmieniła ustawa Dz.U. 2014 poz. 768; dziś brzmi "...architektów
      oraz inżynierów budownictwa" (bez urbanistów) — odzwierciedla zniesienie
      samorządu urbanistów w 2014 r. (patrz niżej).
 

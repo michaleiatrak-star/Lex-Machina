@@ -105,7 +105,7 @@ BUDOWA SZAMBA (zbiornika bezodpływowego) — WYMOGI FORMALNE:
     miasta na prawach powiatu) — art. 29 ust. 1 pkt 6 w zw. z art. 30
     ust. 1b PrBud (przydomowa oczyszczalnia do 7,50 m³/dobę — pkt 5)
   → ODLEGŁOŚCI (rozporządzenie ws. warunków technicznych budynków —
-    ⛔ rozp. z 12.04.2002 nie obowiązuje od 20.09.2026; nowe WT – Dz.U. 2026 poz. 1579
+    ⛔ rozp. z 12.04.2002 nie obowiązuje od 21.09.2026; nowe WT – Dz.U. 2026 poz. 1579
     (od 1.12.2026; sprawy sprzed – § 394); przejściowo art. 102a–102b PrBud,
     Dz.U. 2026 poz. 1161 → `mod-PrBud-uzupelnienie-pokrycia-2026` § 9a):
     § 29 WT, liczone od pokrywy i wylotu wentylacji zbiornika do 15 m³:

@@ -125,12 +125,14 @@ PODSTAWA: art. 36a Prawa budowlanego — "ISTOTNE ODSTĘPSTWO" od
   art. 36a ust. 5 pkt 4 i STANOWI istotne odstąpienie; spór może dotyczyć
   tylko tego, czy zamierzony sposób użytkowania w ogóle się zmienił
 
-KRYTERIUM ROZSTRZYGAJĄCE (orzecznictwo, w tym rp.pl):
-  □ Zmiana CZYSTO FUNKCJONALNA, BEZ potrzeby dodatkowych robót
-    budowlanych (np. zamiast sklepu spożywczego → sklep z żywnością
-    ekologiczną, ta sama konstrukcja) → NIE jest istotnym odstępstwem,
-    projekt zamienny NIEPOTRZEBNY
-  □ Zmiana WYMAGAJĄCA innej konstrukcji/instalacji/układu pomieszczeń
+JAK OCENIAĆ (ustawa nie przewiduje wyjątku dla zmiany „bez robót”):
+  □ Ten sam sposób użytkowania, inny profil działalności
+    (np. zamiast sklepu spożywczego → sklep z żywnością
+    ekologiczną) → sposób użytkowania się nie zmienia, więc nie ma
+    odstąpienia z pkt 4
+  □ INNY sposób użytkowania (np. mieszkalny → usługowy) → istotne
+    odstąpienie, także gdy nie wymaga robót
+  □ Zmiana połączona z inną konstrukcją/instalacją/układem pomieszczeń
     (np. mieszkalny → usługowy z inną wentylacją, innym przeciwpożarowym
     zabezpieczeniem, inną liczbą miejsc parkingowych wymaganą dla
     funkcji usługowej) → ISTOTNE odstępstwo, WYMAGA formalnej procedury
@@ -215,14 +217,13 @@ DWIE ŚCIEŻKI LEGALIZACJI:
   50 000 ZŁ** — potwierdzone jednogłośnie w 6+ NIEZALEŻNYCH, aktualnych
   źródłach z 2026 r. (prawnicy.bialystok.pl, bnonline.pl, dziennik
   wschodni.pl, kancelaria-ostoja.pl, e-budownictwo.pl,
-  inspekcjadomu.pl). Poprzednio widziana wartość "375 000 zł"
-  najprawdopodobniej dotyczyła INNEJ kategorii obiektu (nie ustalono
-  dokładnie której) lub była błędem źródła — 50 000 zł jest
-  POPRAWNĄ, spójną wartością dla domu jednorodzinnego.
-  ORIENTACYJNE inne kategorie: budynki gospodarcze/garaże — 10 000-
-    25 000 zł; samowolna ROZBUDOWA — 25 000-75 000 zł; obiekty
-    usługowe/komercyjne — 187 500-937 500 zł (duży rozrzut zależnie
-    od wielkości)
+  inspekcjadomu.pl). Wartość "375 000 zł" dotyczy handlu, gastronomii i usług
+  (kat. XVII: k=15,0, w=1,0 do 2500 m³), nie domu jednorodzinnego.
+  ORIENTACYJNE inne kategorie: budynki gospodarcze/garaże
+    wymagające pozwolenia (kat. II–III, k=1,0, w=1,0) — 25 000 zł;
+    ROZBUDOWA — wg tego samego wzoru, bez osobnej stawki; obiekty
+    handlowe, gastronomiczne i usługowe (kat. XVII, k=15,0) —
+    375 000–937 500 zł, zależnie od kubatury (w od 1,0 do 2,5)
   ODRĘBNIE: budowa BEZ ZGŁOSZENIA (nie bez pozwolenia) — opłata STAŁA:
     2 500 zł LUB 5 000 zł, zależnie od rodzaju obiektu (art. 49d ust. 1
     pkt 2–3); ⛔ NIE dotyczy obiektów z art. 29 ust. 1 pkt 1–3 (m.in. dom

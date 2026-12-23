@@ -106,8 +106,9 @@ Organ WNOSI sprzeciw, jeżeli zmiana:
 > DU/2002/690 (NOT_IN_FORCE), DU/2019/1696 art. 66 w brzmieniu DU/2024/1081, DU/2026/1161, 2026-10-04]
 > Rozporządzenie MI z 12.04.2002 w sprawie warunków technicznych, jakim powinny odpowiadać
 > budynki i ich usytuowanie (Dz.U. 2002 nr 75 poz. 690; t.j. 2022 poz. 1225 ze zm., w tym
-> zmiana z 27.10.2023 opisana niżej) **utraciło moc z upływem 19.09.2026** (art. 66 ustawy
-> o zapewnianiu dostępności — 84 miesiące). nowe WT: Dz.U. 2026 poz. 1579 (w mocy od 1.12.2026; sprawy sprzed 1.12.2026 – § 394: WT 2002 w brzmieniu z 20.09.2026, chyba że inwestor wnioskuje o nowe) [VER: ELI DU/2026/1579, 2026-12-08]. Do decyzji/zgłoszeń od 20.09.2026 dawne WT (z parametrami opisanymi
+> zmiana z 27.10.2023 opisana niżej) **utraciło moc 21.09.2026** (art. 66 ustawy
+> o zapewnianiu dostępności — 84 miesiące; data wg ELI i odnośnika do rozp. Dz.U. 2026 poz. 1579;
+> art. 102a–102c PrBud liczą swój reżim od 20.09.2026). nowe WT: Dz.U. 2026 poz. 1579 (w mocy od 1.12.2026; sprawy sprzed 1.12.2026 – § 394: WT 2002 w brzmieniu z 20.09.2026, chyba że inwestor wnioskuje o nowe) [VER: ELI DU/2026/1579, 2026-12-08]. Do decyzji/zgłoszeń od 20.09.2026 dawne WT (z parametrami opisanymi
 > w tej części) stosuje się WYŁĄCZNIE w reżimie przejściowym art. 102a–102c PrBud (Dz.U. 2026
 > poz. 1161 — 18 miesięcy od 20.09.2026, po oświadczeniu inwestora) →
 > `mod-PrBud-uzupelnienie-pokrycia-2026` § 9a. Parametry niżej opisują dawne WT — NIE
