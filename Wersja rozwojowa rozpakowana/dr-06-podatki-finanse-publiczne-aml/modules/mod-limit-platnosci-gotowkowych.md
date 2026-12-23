@@ -118,7 +118,16 @@ Limit: 10 000 EUR (art. 80) — płatności gotówkowe za towary lub usługi u o
 Stosowanie: od 10.07.2027 (art. 90) — rozporządzenie działa BEZPOŚREDNIO, bez implementacji
 NIŻSZE limity krajowe NADAL obowiązują (art. 80 ust. 2–3) — polski limit B2B 15 000 zł pozostaje,
   dopóki ustawodawca go nie zmieni
-⚠️ Progi identyfikacji klienta przy gotówce (art. 19) — sprawdź w EUR-Lex przy sprawie
+
+Progi należytej staranności wobec klienta (art. 19, stosowany od 10.07.2027; dotyczy podmiotów zobowiązanych):
+  → ust. 1 lit. b: transakcja okazjonalna od 10 000 EUR (jedna operacja lub powiązane) = pełne środki
+  → ust. 4: transakcja okazjonalna w GOTÓWCE od 3 000 EUR = co najmniej identyfikacja klienta
+    i weryfikacja tożsamości (art. 20 ust. 1 lit. a)
+  → ust. 4 nie stosuje się w państwie z limitem gotówkowym do 3 000 EUR włącznie (art. 80 ust. 2–3),
+    poza wypadkami z art. 80 ust. 4 lit. b
+  → limit gotówki (art. 80) i próg identyfikacji (art. 19) to dwa różne obowiązki: transakcja 3 000–10 000 EUR
+    jest dozwolona, ale wymaga identyfikacji
+Źródło: EUR-Lex, rozporządzenie (UE) 2024/1624, odczyt 2026-12-23
 ```
 
 ⚠️ **Do 10.07.2027 limitu unijnego się nie stosuje** — do tego dnia obowiązuje wyłącznie limit B2B.

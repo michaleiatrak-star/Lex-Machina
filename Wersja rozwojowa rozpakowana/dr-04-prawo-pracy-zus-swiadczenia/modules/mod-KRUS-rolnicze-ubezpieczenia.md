@@ -1,7 +1,7 @@
 # mod-KRUS-rolnicze-ubezpieczenia
 
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Stan prawny na dzień:** 2026-12-23 (art. 5a, 5b, 7, 9–14, 16, 21, 36, 46 oraz rozporządzenie o wysokości świadczeń odczytane w ELI; pozostałe 2026-11-14).
 
 **Status:** moduł klasy kancelaryjnej — poziom DR-03
 **Źródło weryfikacji:** KRUS — Dz.U. 2025 poz. 1770 t.j. (obwieszczenie
@@ -32,6 +32,8 @@ Ubezpieczenie społeczne rolników (emerytalno-rentowe, wypadkowe, chorobowe i m
 | Akt | Dz.U. |
 |---|---|
 | Ustawa o ubezpieczeniu społecznym rolników (KRUS) | Dz.U. 2025 poz. 1770 t.j. ze zm. |
+| Rozporządzenie w sprawie wysokości jednorazowego odszkodowania i zasiłku chorobowego | Dz.U. 2026 poz. 469 t.j. |
+| Obwieszczenie w sprawie rocznej kwoty granicznej za 2026 r. | M.P. 2026 poz. 451 |
 | KPC art. 477⁸–477¹⁴ | Dz.U. 2026 poz. 468 |
 
 ---
@@ -42,25 +44,39 @@ Ubezpieczenie społeczne rolników (emerytalno-rentowe, wypadkowe, chorobowe i m
 □ Czy rolnik podlega KRUS czy ZUS? → ustal warunki podlegania
 □ Jaki rodzaj świadczenia: emerytura rolnicza / renta rolnicza z tytułu niezdolności do pracy / zasiłek chorobowy / jednorazowe odszkodowanie za wypadek?
 □ Data doręczenia decyzji KRUS → OBLICZ TERMIN 1 MIESIĄCA na odwołanie
-□ Czy złożono sprzeciw od orzeczenia? (analogicznie jak ZUS — obowiązkowy)
-□ Czy rolnik prowadzi jednocześnie działalność gospodarczą? → może podlegać ZUS
+□ Czy od orzeczenia lekarza rzeczoznawcy KRUS odwołano się do komisji lekarskiej (art. 46 ust. 1)?
+  Bez tego sąd odrzuci odwołanie oparte tylko na zarzutach do orzeczenia (KPC art. 477⁹ § 3¹ i § 3³)
+□ Czy rolnik prowadzi jednocześnie działalność gospodarczą albo ma zlecenie? → art. 5a i 5b (sekcja 3)
 ```
 
 ---
 
 ## 3. PROCEDURA
 
-### Warunki podlegania KRUS (art. 7 ustawy KRUS — weryfikuj w ELI (RZĄD 1))
+### Warunki podlegania KRUS (art. 5a, 5b, 7, 16)
 
 ```
-Podlega KRUS:
-  □ Rolnik prowadzący gospodarstwo rolne pow. 1 ha przeliczeniowego
-  □ Domownik rolnika stale pracujący w jego gospodarstwie
-  □ Brak obowiązkowego ubezpieczenia w ZUS lub służbach mundurowych
+Z mocy ustawy, wypadkowe, chorobowe i macierzyńskie (art. 7 ust. 1) oraz emerytalno-rentowe (art. 16 ust. 1):
+  □ rolnik z gospodarstwem powyżej 1 ha przeliczeniowego lub działem specjalnym, domownik takiego rolnika
+  □ brak innego ubezpieczenia społecznego i prawa do emerytury, renty lub świadczeń
+  □ pomocnik rolnika: tylko jednorazowe odszkodowanie (art. 7 ust. 1a)
 
-NIE podlega KRUS (lub podlega warunkowo):
-  □ Rolnik z działalnością gosp. (ubezpieczenie zdrowotne ZUS + możliwe podwójne ubezp.)
-  → Weryfikuj aktualne przepisy ustawy KRUS w ELI (RZĄD 1)
+Na wniosek:
+  □ inny rolnik lub domownik, dla którego działalność rolnicza jest stałym źródłem utrzymania (art. 7 ust. 2)
+  □ kto ma inne ubezpieczenie, emeryturę lub rentę: tylko jednorazowe odszkodowanie (art. 7 ust. 3)
+
+Działalność gospodarcza a pozostanie w KRUS (art. 5a), warunki łączne:
+  □ co najmniej 3 lata nieprzerwanego ubezpieczenia w pełnym zakresie z mocy ustawy
+  □ oświadczenie do KRUS w 14 dni od rozpoczęcia działalności; dotyczy też wznowienia po zawieszeniu
+    i zmiany przedmiotu działalności według PKD (ust. 2)
+  □ dalsze prowadzenie gospodarstwa powyżej 1 ha przeliczeniowego lub działu specjalnego
+  □ brak etatu, stosunku służbowego oraz prawa do emerytury, renty lub świadczeń
+  □ podatek należny z działalności za poprzedni rok nie wyższy niż roczna kwota graniczna:
+    za 2026 r. 4713 zł (M.P. 2026 poz. 451)
+  □ co roku do 31 maja zaświadczenie lub oświadczenie o nieprzekroczeniu kwoty (ust. 4)
+  Skutek uchybienia: ustanie ubezpieczenia (ust. 5–6); przywrócenie terminu tylko przy zdarzeniach losowych (ust. 7)
+
+Zlecenie lub rada nadzorcza (art. 5b): KRUS trwa, gdy przychód miesięczny nie przekracza minimalnego wynagrodzenia
 ```
 
 ### Odwołanie od decyzji KRUS
@@ -68,7 +84,10 @@ NIE podlega KRUS (lub podlega warunkowo):
 ```
 Decyzja KRUS
   ↓ [1 miesiąc] ODWOŁANIE DO SĄDU — za pośrednictwem KRUS
-Właściwy sąd: SO (wydziały pracy i ubezpieczeń) lub SR
+Właściwy sąd (KPC art. 477⁸): SO w sprawach podlegania, składek, emerytur i rent;
+  SR w sprawach o zasiłek chorobowy i o odszkodowanie z tytułu wypadku przy pracy rolniczej (§ 2 pkt 1 i 3)
+Brak decyzji: odwołanie także przy niewydaniu decyzji (art. 36 ust. 3; KPC art. 477⁹ § 4 — po 2 miesiącach)
+Decyzja o podleganiu i składkach jest wykonalna mimo odwołania (art. 36 ust. 4)
 Tryb: KPC art. 477⁸–477¹⁴ — NIE tryb WSA
 ```
 
@@ -77,18 +96,31 @@ Tryb: KPC art. 477⁸–477¹⁴ — NIE tryb WSA
 ## 4. WYPADEK PRZY PRACY ROLNICZEJ
 
 ```
-Definicja (weryfikuj art. 11 ustawy KRUS w ELI (RZĄD 1)):
-  → Nagłe zdarzenie wywołane przyczyną zewnętrzną
-  → W związku z pracą w gospodarstwie rolnym
-  → Skutkujące uszczerbkiem na zdrowiu lub śmiercią
+Definicja (art. 11 ust. 1): nagłe zdarzenie wywołane przyczyną zewnętrzną podczas czynności związanych
+z działalnością rolniczą albo w związku z nimi:
+  → na terenie gospodarstwa rolnego lub domowego bezpośrednio z nim związanego (pkt 1)
+  → w drodze z mieszkania do gospodarstwa i z powrotem (pkt 2)
+  → poza gospodarstwem, przy zwykłych czynnościach rolniczych, oraz w drodze do nich i z powrotem (pkt 3–4)
 
-Świadczenia:
-  → Jednorazowe odszkodowanie (procent uszczerbku × stawka)
-  → Renta rolnicza z tytułu niezdolności do pracy
-  → Renta rodzinna dla rodziny po śmierci rolnika
+Świadczenia z ubezpieczenia wypadkowego (art. 9): jednorazowe odszkodowanie i zasiłek chorobowy.
+Renta rolnicza i rodzinna należą do ubezpieczenia emerytalno-rentowego; przy wypadku wystarcza jakikolwiek
+okres ubezpieczenia obejmujący dzień wypadku (art. 21 ust. 4).
 
-⚠️ Stawki jednorazowego odszkodowania: weryfikuj obwieszczenie Prezesa KRUS w ELI (RZĄD 1)/krus.gov.pl
+Jednorazowe odszkodowanie (art. 10, 13):
+  → 1431 zł za każdy procent uszczerbku (rozporządzenie, Dz.U. 2026 poz. 469 t.j., § 1)
+  → niezdolność do samodzielnej egzystencji: dodatkowo jak za 20% (art. 13 ust. 6)
+  → pogorszenie o co najmniej 10 punktów procentowych: dopłata za różnicę (ust. 7)
+  → śmierć: małżonek lub dziecko jak za 100%, inny członek rodziny 50% tej kwoty (ust. 8–13)
+  → odmowa: umyślność lub rażące niedbalstwo; nietrzeźwość lub środki odurzające, gdy ubezpieczony sam
+    znacznie przyczynił się do wypadku (art. 10 ust. 2)
+
+Zasiłek chorobowy (art. 14): niezdolność do pracy nieprzerwanie co najmniej 30 dni; do 180 dni,
+  przedłużenie najwyżej o 360 dni przy rokowaniu odzyskania zdolności; 25 zł za dzień (Dz.U. 2026 poz. 469 § 2)
+
+Rolnicza choroba zawodowa: z wykazu chorób zawodowych (art. 12); stwierdza ją powiatowy inspektor sanitarny (art. 46 ust. 5)
 ```
+
+⚠️ Kwoty 1431 zł i 25 zł: stan na 2026-12-23; przed podaniem sprawdź, czy rozporządzenia nie zmieniono.
 
 ---
 
@@ -98,7 +130,7 @@ Definicja (weryfikuj art. 11 ustawy KRUS w ELI (RZĄD 1)):
 
 **Strategia:** Zbierz dokumentację wypadku natychmiast. Jeśli KRUS odmawia uznania wypadku za związany z pracą rolniczą — zeznania świadków są kluczowym dowodem.
 
-**Quality gate:** Termin 1 miesiąca na odwołanie? Właściwy sąd (SO/SR)? Warunki podlegania KRUS zweryfikowane? Aktualne stawki odszkodowania z ISAP/krus.gov.pl?
+**Quality gate:** Termin 1 miesiąca na odwołanie? Właściwy sąd (SO/SR)? Warunki podlegania KRUS zweryfikowane? Stawka odszkodowania i zasiłku z rozporządzenia aktualna na dzień sprawy? Przy działalności gospodarczej: oświadczenie w 14 dni i do 31 maja?
 
 **Output:** stan faktyczny → kwalifikacja → terminy → dowody → ryzyka → strategia → rekomendacja → ISAP/temporalność.
 

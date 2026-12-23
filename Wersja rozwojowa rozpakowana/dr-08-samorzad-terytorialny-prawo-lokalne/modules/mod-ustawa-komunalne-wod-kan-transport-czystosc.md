@@ -42,6 +42,50 @@ Prawo do niższej opłaty:
   → Przy udokumentowanym przecieku za wodomierzem — weryfikuj przepisy w ELI (RZĄD 1)
 ```
 
+### Jakość wody i ocena ryzyka — nowela Dz.U. 2026 poz. 605 (od 2026-05-21)
+
+Wdraża dyrektywę (UE) 2020/2184. Artykuły niżej to UZZW w brzmieniu noweli; „605 art. …” to przepisy przejściowe samej noweli.
+T.j. 2024/757 tych zmian nie zawiera: czytaj go razem z nowelą (ELI DU/2026/605).
+
+| Kto | Obowiązek | Podstawa |
+|---|---|---|
+| Dostawca wody | ocena ryzyka w obszarze zasilania ujęcia i w systemie zaopatrzenia; przegląd nie rzadziej niż co 6 lat | art. 4e |
+| Dostawca wody | przekazanie ocen dyrektorowi RZGW (obszar zasilania) i inspektorowi sanitarnemu; aktualizacje w 30 dni | art. 4h |
+| Dostawca wody | monitoring zgodności i operacyjny, działania naprawcze, bieżące informowanie | art. 4p |
+| Dostawca wody | coroczna informacja dla konsumentów: jakość, raport z oceny ryzyka, cena, zużycie; od 50 000 osób lub 10 000 m³ na dobę także struktura własnościowa i wycieki | art. 4q |
+| Właściciel lub zarządca obiektu priorytetowego | pisemna ocena ryzyka w instalacji wewnętrznej, przegląd co 6 lat, przechowywanie co najmniej 12 lat | art. 4i ust. 1–6 |
+| Właściciel lub zarządca budynku mieszkalnego (bez jednorodzinnych) | ogólna analiza ryzyk z opisem instalacji; zgłoszenie ołowiu lub wadliwej ciepłej wody do inspektora | art. 4i ust. 7–10 |
+| Wójt (burmistrz, prezydent) | ustalenie osób bez dostępu do wody i środki zaradcze; informacja do RZGW co 6 lat | art. 4r |
+| Wójt (burmistrz, prezydent) | zawiadomienie konsumentów o zagrożeniu, zakazie lub ograniczeniu użycia wody i o ustaniu zagrożenia | art. 13a |
+
+```
+Obiekt priorytetowy (art. 4j ust. 1): niemieszkalny, ponad 50 osób dziennie narażonych na ryzyko związane z wodą
+  → badania Legionella: m.in. szpitale i placówki całodobowe, hotele, zakłady karne,
+    budynki użyteczności publicznej, w których powstaje aerozol wodny (ust. 2 pkt 1)
+  → badania ołowiu: placówki dla kobiet ciężarnych i dzieci do lat 6 (ust. 2 pkt 2)
+
+Poza ustawą (art. 1b pkt 4): własne źródło poniżej 10 m³ na dobę lub dla mniej niż 50 osób,
+  chyba że woda służy działalności gospodarczej, budynkom użyteczności publicznej, zamieszkania
+  zbiorowego albo przedsiębiorstwu spożywczemu
+
+Terminy pierwszych dokumentów (przepisy przejściowe):
+  → ocena ryzyka w obszarze zasilania ujęcia: do 31.12.2026 (605 art. 7 ust. 1)
+  → ocena ryzyka w systemie zaopatrzenia: do 30.06.2028 (605 art. 7 ust. 2)
+  → ocena w obiekcie priorytetowym: do 30.06.2028; obiekt oddany później: 6 miesięcy (605 art. 9 ust. 1 i 7)
+
+Odstępstwo od wymagań CHEMICZNYCH (art. 13c–13e): decyzja inspektora sanitarnego, gdy zgodności nie da się
+  przywrócić w 30 dni i nie ma zagrożenia dla zdrowia; najkrótszy możliwy okres, najwyżej 3 lata (art. 13c ust. 2–5)
+
+Kary pieniężne (art. 29 ust. 3b–3d, wysokość ust. 6 pkt 4–6), decyzja:
+  → dostawca wody: 100–60 000 zł; za spóźnione oceny ryzyka 10 zł za każdy dzień, najwyżej za 365 dni
+  → właściciel lub zarządca obiektu priorytetowego: 100–10 000 zł
+Organ wyższego stopnia w sprawach kar inspektora sanitarnego: wojewódzki inspektor, a dla jego decyzji
+  Główny Inspektor Sanitarny (art. 29 ust. 12)
+```
+
+Rozporządzenia z art. 13 wydane przed nowelą pozostają w mocy do wydania nowych, najdłużej 18 miesięcy, czyli do listopada 2027 r. (605 art. 23): przed podaniem wartości
+parametrycznych sprawdź w ELI, które rozporządzenie obowiązuje w dniu badania.
+
 ---
 
 ## 3. TRANSPORT ZBIOROWY (t.j. Dz.U. 2026 poz. 1231)

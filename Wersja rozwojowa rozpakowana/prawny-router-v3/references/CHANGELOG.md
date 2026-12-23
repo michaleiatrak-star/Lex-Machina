@@ -1,5 +1,6 @@
 # CHANGELOG — prawny-router-v3
 
+- 3.88 (2026-12-23): Wyłączenie dostępu dla Fundacji Siepomaga i kont w domenie siepomaga.pl (początek sekcji ŁADOWANE ZAWSZE)
 - 3.87 (2026-12-22): Jeden próg porcjowania dowodów (16, od 30 zgoda na plan), poprawka językowa nie otwiera kroków pisma, próba, segregator i wsparcie na sali na żądanie, stały porządek kroków przewodnika
 - 3.86 (2026-12-22): PRZEGLĄD ŚCIEŻEK: spójne kroki i checkpointy, zasada wtrąceń (CP-GATE §3D), naprawa odesłań
 - 3.84 (2026-12-18): Wpis tymczasowy PAKIET-PL2 (do 2027-01-18, poza budżetem 500 linii): sprawdzenie obecności prawo-polskie-moduly-v1 przed routingiem; przy braku ostrzeżenie w każdej odpowiedzi (bez blokady) z instrukcją dla Claude Code (/plugin install prawo-polskie-moduly-v1@lex-machina-legal-skills) i aplikacji Claude (ZIP); instalacja z czatu tylko w Claude Code po zgodzie użytkownika

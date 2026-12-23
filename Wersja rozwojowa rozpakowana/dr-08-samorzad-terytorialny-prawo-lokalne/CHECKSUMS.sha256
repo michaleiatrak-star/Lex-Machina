@@ -2,7 +2,7 @@ e4181cf32e0af52f5a914731393e0425dfd784affe3fc32a8c50081fcd4b5990  ./KATALOG-TJ.m
 a052073321863b4fdcd31f7689e1f89f51a749e042b225b6da3670931664aadb  ./MAPA-AKTOW.md
 687e3e36469ed053dad761ac32adaaf36eec02dfa06025f7fa1c1e7077d4bf94  ./MAPA-POKRYCIA.md
 5bb12ce059b79b514a3d11ba63efd201748c8e3a064a8f97bf576eace6a83782  ./PORTABILITY-MANIFEST.md
-c16309c3051ecaa8d1a0109ed39e2599fbbcb8421079c130f290ecc21137d40d  ./SKILL.md
+a73eab7ae86b030a3e8d71c6b4da32dbc5c3734fa5b26c523c38f3526992cf41  ./SKILL.md
 dfbd82b2f3718b3eba676744377bc605b44deb9cbe2e613da76bba1e41606489  ./WZORY-URZEDOWE.md
 5681f9c71bd5ec9f182f0618b4a75d9711a50f1d57cb6788f5a98b5b4603e99b  ./agents/openai.yaml
 d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6  ./assets/icon.svg
@@ -19,7 +19,7 @@ e38262c5762d82defdad5781a90fb6a08ae1783ce37355b9afb577fbdffd97a2  ./modules/mod-
 4860663e2543971644883bbd821383b93accba076c00e89d37ebb9183a87dd5c  ./modules/mod-przepisy-wprowadzajace-DR08.md
 1b704fb1e955cae2a37f0f4fe5f55dc67ed7ed36f1a59ea27fadc99c2aeff52b  ./modules/mod-skargi-na-prawo-miejscowe-WSA-NSA.md
 2fb5c4e488427da6ff569721d556458d0141da15914015813286f71a8a305422  ./modules/mod-ustawa-dochody-JST.md
-4c1f3d376ed083a20156c2026ab94536f4a7888aa33d1b8b4cb033776cdfd129  ./modules/mod-ustawa-komunalne-wod-kan-transport-czystosc.md
+cd347b9cbc08896076f7a005a60eb88725511fdbdb39c43f88c90ff17ba31e13  ./modules/mod-ustawa-komunalne-wod-kan-transport-czystosc.md
 ae034b83bfaee123a5aa1ff3aa6a0a3214cb38e91a91473ad048cfaca4aa5970  ./modules/mod-ustawa-pracownicy-samorzadowi.md
 b031016b5611c41ec18a3b049597a2ce96d24af4940139bf042b2a6209c237c4  ./modules/mod-ustawa-referendum-lokalne.md
 c20f1b30f759e2fd4341c3e1e3af3d334a829a2a6f1f7ab0c46bbbf11c173515  ./modules/mod-ustawa-samorzad-powiatowy.md
@@ -28,4 +28,4 @@ c20f1b30f759e2fd4341c3e1e3af3d334a829a2a6f1f7ab0c46bbbf11c173515  ./modules/mod-
 3fd68b3e52b42c8f8b85bca989fc0373c94d316cf9f9baa4281126058a0f9f2f  ./modules/mod-ustawa-zarzadzanie-kryzysowe.md
 83dcb93286a7e38822992025adf37941630f38867bc400af7fb98027651f78c3  ./modules/mod-wojewoda-administracja-rzadowa-current-state-COV.md
 edca8a063df1eae4f6d90af8187afac49d80432108006c69bcfac494137306e7  ./modules/mod-zwiazki-metropolitalne.md
-d883a98f55f53dd2e59b895b88147e6f7dc9e1b8c33320f2f628cc757d419729  ./references/CHANGELOG.md
+ec2dba6999c3c6b59f0747d3644e4e0240f0bbd11ffeb0ac2378ccfff8e988f0  ./references/CHANGELOG.md

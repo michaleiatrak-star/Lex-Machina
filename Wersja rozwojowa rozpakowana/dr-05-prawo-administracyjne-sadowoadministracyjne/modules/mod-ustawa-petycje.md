@@ -58,7 +58,7 @@ Gdy w ciągu MIESIĄCA od otrzymania petycji wpływają dalsze w tej samej spraw
 ```
 PETYCJA: żądanie w interesie publicznym / własnym / innej osoby (za jej zgodą)
          → SPOSÓB ZAŁATWIENIA petycji nie może być przedmiotem skargi (art. 13 ust. 2)
-  → skarga do WSA na samą bezczynność: dopuszczalność ustal w CBOSA przed wniesieniem (🟨 nieustalone)
+  → skarga do WSA na samą bezczynność: SPORNA, duże ryzyko odrzucenia (sekcja niżej)
 
 SKARGA KPA (art. 221, 227): krytyka działania organu / zaniedbanie / naruszenie prawa
          → Tryb KPA; termin 1 miesiąc na rozpatrzenie
@@ -67,15 +67,40 @@ WNIOSEK KPA (art. 221, 241): propozycja ulepszenia, udoskonalenia pracy organu
          → Tryb KPA; termin 1 miesiąc na rozpatrzenie
 ```
 
+### Bezczynność w sprawie petycji — czy przysługuje skarga do WSA
+
+```
+Tekst ustawy: art. 13 ust. 2 wyłącza skargę na SPOSÓB ZAŁATWIENIA. O bezczynności ustawa milczy;
+  art. 15 odsyła w sprawach nieuregulowanych do KPA.
+
+Przeciw dopuszczalności (orzecznictwo na tle działu VIII KPA i większość powołanych tam autorów):
+  → zawiadomienie o załatwieniu petycji to czynność materialno-techniczna, nie rozstrzyga o prawach
+    ani obowiązkach, więc bezczynność nie mieści się w art. 3 § 2 pkt 8 PPSA
+  → sądy odrzucały skargi na bezczynność w sprawach skarg i wniosków z działu VIII KPA
+    (postanowienie NSA z 17.09.2001, II SAB/Wr 17/01: sąd „nie jest właściwy do rozpoznawania skarg
+    na bezczynność w zakresie skargi powszechnej”; dalej m.in. II OSK 2019/10, I OSK 318/13)
+
+Za dopuszczalnością:
+  → art. 13 ust. 2 obejmuje treść odpowiedzi, a nie milczenie; bez drogi sądowej art. 63 Konstytucji
+    zostaje bez ochrony (M. Bernaczyk, „Postępowanie w przedmiocie rozpatrzenia petycji”, s. 467–468)
+```
+
+⚠️ Orzeczenia i poglądy podane za M. Bernaczykiem (Repozytorium UWr); dotyczą skarg i wniosków, sprzed
+stosowania ustawy o petycjach. Orzeczenia wydanego na tle ustawy o petycjach nie ustalono: CBOSA nie
+odpowiadała 2026-12-23. Przed skargą sprawdź CBOSA: „petycja” i „bezczynność”.
+
+**Co zrobić zamiast skargi albo przed nią:** monit z powołaniem terminu 3 miesięcy (art. 10 ust. 1);
+ponaglenie z art. 37 KPA przez art. 15; skarga na działanie organu z art. 227 KPA do organu z art. 229 KPA.
+
 ---
 
 ## 4. STRATEGIA, QUALITY GATE, OUTPUT
 
-**Strategia:** Petycja skuteczna przy kwestiach systemowych lub legislacyjnych — nie do rozstrzygnięcia indywidualnej sprawy. Przy braku odpowiedzi — monit; skarga na bezczynność (art. 3 § 2 pkt 8 PPSA) dopiero po sprawdzeniu dopuszczalności w orzecznictwie. Treści odpowiedzi nie da się zaskarżyć (art. 13 ust. 2).
+**Strategia:** Petycja skuteczna przy kwestiach systemowych lub legislacyjnych — nie do rozstrzygnięcia indywidualnej sprawy. Przy braku odpowiedzi — monit; skarga na bezczynność (art. 3 § 2 pkt 8 PPSA) obarczona ryzykiem odrzucenia: uprzedź o nim klienta przed wniesieniem. Treści odpowiedzi nie da się zaskarżyć (art. 13 ust. 2).
 
 **Quality gate:** Dane podmiotu wskazane (nie anonimowa)? Organ właściwy? Termin 3 miesięcy — czy minął?
 
-**Output:** Kwalifikacja (petycja / skarga / wniosek KPA) → wniesienie → monitoring terminu → skarga WSA przy bezczynności.
+**Output:** Kwalifikacja (petycja / skarga / wniosek KPA) → wniesienie → monitoring terminu → monit, ponaglenie, skarga z art. 227 KPA.
 
 **Powiązania:** `dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-KPA-postepowanie-administracyjne.md` | `pisma-procesowe-v3`
 

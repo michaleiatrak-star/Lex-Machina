@@ -2,7 +2,7 @@
 411fa390e29b9d76de8fea7b4340d015a268845da2227b55e51ad2feaca84a76  ./MAPA-AKTOW.md
 921b37804f0718d7cbae987a4e44961ed3d50a6f4bfe5fdcca9238b40ef5c688  ./MAPA-POKRYCIA.md
 a808237feda76fe62f698fa05077021474124d22b033504d5c34a649534077fd  ./PORTABILITY-MANIFEST.md
-53eaa7fa43a2e5024282708df50ef8cb9694cf1e413c0b840a7241e7b4d81d17  ./SKILL.md
+2fc009003e4eacb61ae3abc88068c29f426b222fb74350480d06dff37f04f4d5  ./SKILL.md
 0bab0af8ee91bed2ac118379757e02c6cc286b0167c71d0dcee545aaa66ea50a  ./WZORY-URZEDOWE.md
 baecf8aed4d2ca051e8212f1e45ad5dc19ad072d16f130d24009bd3e8404214b  ./agents/openai.yaml
 d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6  ./assets/icon.svg
@@ -34,10 +34,10 @@ aee1b46f3a13e3f654cb3f10ec6dd55515fc0a2e21d5b8efb07708aff3836547  ./modules/mod-
 12df2691c9cf958d5bc725448a91b5ee84a0605d07649d5f68f63c24c34e04b2  ./modules/mod-ustawa-dostepnosc-niepelnosprawni.md
 6eb50aff64718a342e68df037f1b6d97d3ca1d7135a20d9a71b91011aeb34231  ./modules/mod-ustawa-karta-polaka.md
 96c591df17d20ebe66d522003def8a126f67ffcd25354731064d1c837fdc6dac  ./modules/mod-ustawa-kontrola-administracji.md
-8a2c5d6204fb17dabad080389406bb845dc2d010f7d515728f7a0787f0b69700  ./modules/mod-ustawa-petycje.md
+6dddb4a804aa598bae28a83cfe89107e0d496c983cdb316f89ab78c6121a2d72  ./modules/mod-ustawa-petycje.md
 34091295c30fd228e0f6667981224dcb9b74c94bc8df7adb29512f50c54a5f7f  ./modules/mod-ustawa-skargi-przewleklosc-dostep-sadu.md
 a3bf783a083a7db58192780b6ebd04ce9692e771f61fa23e37d207742084798f  ./modules/mod-ustawa-sygnalisci.md
 f6ea38fe7ec036dfde61390800a2170dbae2dc31de29f66494e299cb07706881  ./modules/mod-ustawa-wojewoda-administracja-rzadowa.md
 fe9ba02f31ddf49970da1052a45110fcd2319e6372df115ace4b61b155678785  ./modules/mod-ustawa-zaskarzanie-decyzji-wlasnosci.md
 ac40653943e690f4a0513537eb466aaefe1e93558c82c8b4b9919a81561dd3c4  ./modules/mod-ustawy-Eurodac-EES-systemy-UE-granica.md
-1d1cd9316cbab9897991f72a20b282170b3229032af35d0ffb7ef7195ff51cc1  ./references/CHANGELOG.md
+90dfd7055465bdac574112d65ecaf9125662e6050a7ea4f8ef6ed4f27b45a2b1  ./references/CHANGELOG.md

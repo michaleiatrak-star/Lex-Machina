@@ -58,7 +58,7 @@ ZAKRES: Zdarzenia medyczne w szpitalach (hospitalizations) od 06.09.2023
   → Uszkodzenie ciała lub rozstrój zdrowia pacjenta
   → Śmierć pacjenta — roszczenia bliskich
 
-PROGI KWOTOWE od 06.09.2026 (kwoty z publikacji branżowych — potwierdź na stronie RPP):
+PROGI KWOTOWE od 06.09.2026 (potwierdzone na stronie Rzecznika Praw Pacjenta 2026-12-23):
   → Zakażenie, uszkodzenie ciała, rozstrój zdrowia: **2 393–239 131 zł**
   → Śmierć: **23 914–119 566 zł** (na rzecz każdego uprawnionego)
   → 06.09.2025–05.09.2026: do 230 821 zł / 115 411 zł; bazowe z ustawy: 200 000 / 100 000 zł (art. 67s)
@@ -66,7 +66,8 @@ PROGI KWOTOWE od 06.09.2026 (kwoty z publikacji branżowych — potwierdź na st
 PROCEDURA:
   Wniosek do Rzecznika Praw Pacjenta → opinia Zespołu (2 mies., art. 67x) → decyzja RPP w 3 mies.
   od kompletnego i opłaconego wniosku (art. 67za ust. 3)
-  → odwołanie do Komisji Odwoławczej przy RPP (art. 67ze), potem skarga do sądu administracyjnego
+  → odwołanie do Komisji Odwoławczej przy RPP (art. 67ze), opłata od 06.09.2026: 241 zł;
+    brak opłaty → wezwanie, 14 dni na uzupełnienie (ust. 4); potem skarga do sądu administracyjnego
   → po prawomocności: 30 dni na oświadczenie o przyjęciu lub rezygnacji (art. 67zc)
 
 ⚠️ PRZYJĘCIE ŚWIADCZENIA Z FKZM = ZAMKNIĘCIE ŚCIEŻKI SĄDOWEJ
