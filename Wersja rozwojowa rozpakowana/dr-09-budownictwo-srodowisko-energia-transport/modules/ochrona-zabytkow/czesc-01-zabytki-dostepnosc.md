@@ -34,7 +34,9 @@ KATALOG CZYNNOŚCI WYMAGAJĄCYCH POZWOLENIA WKZ (art. 36 ust. 1 —
   3) badania konserwatorskie zabytku wpisanego do rejestru
   4) badania architektoniczne zabytku wpisanego do rejestru
   ...oraz dalsze pozycje katalogu (badania archeologiczne,
-  poszukiwania ukrytych/porzuconych zabytków ruchomych i in.)
+  poszukiwania ukrytych/porzuconych zabytków ruchomych — do
+  31.12.2026; od 1.01.2027 pkt 12 uchylony, zamiast pozwolenia zgłoszenie
+  do rejestru poszukiwań, art. 36b — i in.)
 
 ⚠️ KLUCZOWE — PODWÓJNY WYMÓG, NIE ALTERNATYWA: pozwolenie WKZ na
   roboty budowlane NIE ZWALNIA z RÓWNOLEGŁEGO obowiązku uzyskania
@@ -66,9 +68,13 @@ OCHRONA TYMCZASOWA W TRAKCIE POSTĘPOWANIA O WPIS: od dnia WSZCZĘCIA
   postępowania w sprawie wpisu do rejestru DO DNIA, gdy decyzja
   stanie się OSTATECZNA — zakaz prowadzenia PRAC/ROBÓT/działań MOGĄCYCH
   prowadzić do naruszenia substancji lub zmiany wyglądu zabytku —
-  automatyczna ochrona, NIEZALEŻNA od formalnego wpisu
+  automatyczna ochrona, NIEZALEŻNA od formalnego wpisu; zakaz obejmuje TAKŻE
+  roboty objęte już pozwoleniem na budowę, zgłoszeniem lub inną decyzją
+  (art. 10a ust. 2)
 
-SANKCJE ZA NARUSZENIE (dwustopniowa procedura):
+SANKCJE ZA NARUSZENIE (dwustopniowa procedura; NIEZALEŻNIE od niej kara
+500–500 000 zł za działania z art. 36 ust. 1 pkt 1–1b i 3–5 bez pozwolenia
+lub niezgodnie z nim — art. 107d):
 
   KROK 1 — WSTRZYMANIE (art. 43): jeśli prace/roboty/badania
     wykonywane BEZ pozwolenia LUB niezgodnie z jego zakresem — WKZ
@@ -109,7 +115,7 @@ przepisy.gofin.pl).
 PODSTAWA: art. 5 ust. 1 pkt 4 + art. 9 ust. 1 Prawa budowlanego +
   Rozp. Ministra Infrastruktury z 12.04.2002 ws. warunków
   technicznych, jakim powinny odpowiadać budynki i ich usytuowanie
-  ⛔ [2026-10-04] Rozp. WT z 12.04.2002 NIE OBOWIĄZUJE od 20.09.2026
+  ⛔ [2026-10-04] Rozp. WT z 12.04.2002 NIE OBOWIĄZUJE od 21.09.2026
   (art. 66 ustawy o dostępności, 84 mies.; ELI DU/2002/690 NOT_IN_FORCE);
   nowe WT: Dz.U. 2026 poz. 1579 (w mocy od 1.12.2026; sprawy sprzed 1.12.2026 – § 394: WT 2002 w brzmieniu z 20.09.2026, chyba że inwestor wnioskuje o nowe) [VER: ELI DU/2026/1579, 2026-12-08]; dawne WT tylko w trybie
   art. 102a–102c PrBud (Dz.U. 2026 poz. 1161, 18 mies., oświadczenie
@@ -118,11 +124,11 @@ PODSTAWA: art. 5 ust. 1 pkt 4 + art. 9 ust. 1 Prawa budowlanego +
 
 ⚠️ ZASADA ABSOLUTNA (art. 9 ust. 1 PrBud): w przeciwieństwie do
   INNYCH wymogów techniczno-budowlanych (od których MOŻNA uzyskać
-  ODSTĘPSTWO w uzasadnionych przypadkach) — NIE MA MOŻLIWOŚCI
-  odstępstwa od przepisów zapewniających dostępność dla osób
-  niepełnosprawnych w obiektach użyteczności publicznej i
-  budownictwie wielorodzinnym — to NAJBARDZIEJ rygorystyczny wymóg
-  w całym Prawie budowlanym, bez wyjątków
+  ODSTĘPSTWO w szczególnie uzasadnionych przypadkach) — odstępstwo NIE
+  MOŻE powodować OGRANICZENIA DOSTĘPNOŚCI dla osób ze szczególnymi
+  potrzebami w obiektach użyteczności publicznej i budownictwie
+  wielorodzinnym; zakaz dotyczy SKUTKU, nie samego wniosku o odstępstwo
+  z rozwiązaniem zamiennym, które dostępności nie ogranicza
 
 KONKRETNE PARAMETRY TECHNICZNE (przykładowe, z rozporządzenia):
   □ Utwardzone dojście do wejść: WT 2002 — min. **150 CM**; nowe WT

@@ -25,14 +25,18 @@ służebności gruntowe związane z zabudową; rękojmia za wady obiektu budowla
 ## ZASADY ABSOLUTNE
 
 1. **SAMOWOLA BUDOWLANA — dwie ścieżki PINB:**
-   - Nakaz rozbiórki (art. 48 PrBud) — gdy brak możliwości lub woli legalizacji
-   - Legalizacja (art. 48 ust. 2 PrBud) — możliwa jeśli budowa jest zgodna z MPZP/WZ
+   - Nakaz rozbiórki (art. 49e PrBud) — gdy brak możliwości lub woli legalizacji
+   - Legalizacja (art. 48 ust. 3, 48a–49 PrBud) — wniosek w **30 DNI** od doręczenia
+     postanowienia o wstrzymaniu budowy (art. 48a ust. 1; po zażaleniu — od dnia, gdy
+     postanowienie stało się ostateczne); możliwa jeśli budowa jest zgodna z MPZP/WZ
      i przepisami techniczno-budowlanymi; wymaga opłaty legalizacyjnej
    - **Uproszczona legalizacja (art. 49f PrBud):** dla obiektów, co do których organ
      stwierdzi budowę bez wymaganego pozwolenia na budowę lub wymaganego zgłoszenia
      (albo pomimo sprzeciwu do zgłoszenia), jeżeli **od zakończenia budowy upłynęło
      co najmniej 20 lat** — organ wszczyna uproszczone postępowanie legalizacyjne
-     z urzędu; właściciel/zarządca może złożyć wniosek.
+     z urzędu; dla obiektów z art. 103 ust. 2 — tylko na żądanie właściciela lub
+     zarządcy (ust. 2). Wyłączone, jeżeli 20 lat upłynęło dopiero PO wydaniu
+     postanowienia o wstrzymaniu budowy (ust. 5).
      ⚠️ **Wyrok NSA (uchwała 7 sędziów, luty 2026 r.):** Jeżeli wobec obiektu przed
      19.09.2020 r. wydano decyzję o nakazie rozbiórki — uproszczone postępowanie
      legalizacyjne (art. 49f) **nie może być wszczęte**, niezależnie od tego, czy ta
@@ -53,14 +57,18 @@ służebności gruntowe związane z zabudową; rękojmia za wady obiektu budowla
 
 3. **POZWOLENIE NA BUDOWĘ a ZGŁOSZENIE:**
    - Pozwolenie: wymagane dla większości obiektów i robót
-   - Zgłoszenie: m.in. domy jednorodzinne do 70 m² (wolnostojące, od 2022) — weryfikuj art. 29–30 PrBud
+   - Zgłoszenie: m.in. wolno stojące domy jednorodzinne BEZ limitu metrażu, gdy obszar
+     oddziaływania mieści się na działce (art. 29 ust. 1 pkt 1); odrębnie domy do 70 m²
+     na własne potrzeby mieszkaniowe (pkt 1a)
    - ⚠️ ZWOLNIONE zarówno z pozwolenia, JAK I ze zgłoszenia (od
      nowelizacji 2023 r.): instalacje FOTOWOLTAICZNE do 150 kW mocy
      zainstalowanej elektrycznej, traktowane jako urządzenie
      budowlane — szczegóły i próg mocy dla celów energetycznych
      (mikroinstalacja/mała instalacja) → zob.
      `mod-PrEnergetyczne-URE-OZE.md`
-   - Brak sprzeciwu organu w 21 dniach od zgłoszenia → milczące przyjęcie
+   - Brak sprzeciwu organu w 21 dniach od doręczenia zgłoszenia → można rozpocząć roboty
+     (art. 30 ust. 5); dom z pkt 1a — już po doręczeniu zgłoszenia, bez sprzeciwu
+     (ust. 5j–5k)
 
 3a. ⚠️ DODANE 2026-07-27 (FAZA 3E/ZASADA 14, na żądanie użytkownika) —
     TERMIN WYDANIA DECYZJI o pozwoleniu na budowę (dotąd BRAKUJĄCY w
@@ -113,10 +121,9 @@ PODSTAWA: art. 36a Prawa budowlanego — "ISTOTNE ODSTĘPSTWO" od
 ⚠️ KLUCZOWE: "zmiana ZAMIERZONEGO sposobu użytkowania obiektu" W
   TRAKCIE REALIZACJI (np. inwestor budujący dom mieszkalny na
   podstawie pozwolenia decyduje w połowie budowy, że budynek będzie
-  pełnił funkcję USŁUGOWĄ/HANDLOWĄ) jest WPROST WYMIENIONA w katalogu
-  art. 36a jako sytuacja MOGĄCA stanowić istotne odstępstwo — ALE
-  przepis jest NIEOSTRY (własna ocena doktryny), zostawiając organowi
-  DUŻĄ SWOBODĘ oceny
+  pełnił funkcję USŁUGOWĄ/HANDLOWĄ) jest WPROST WYMIENIONA w
+  art. 36a ust. 5 pkt 4 i STANOWI istotne odstąpienie; spór może dotyczyć
+  tylko tego, czy zamierzony sposób użytkowania w ogóle się zmienił
 
 KRYTERIUM ROZSTRZYGAJĄCE (orzecznictwo, w tym rp.pl):
   □ Zmiana CZYSTO FUNKCJONALNA, BEZ potrzeby dodatkowych robót
@@ -140,13 +147,13 @@ SKUTEK ISTOTNEGO ODSTĘPSTWA: obowiązek uzyskania ZAMIENNEGO
   budowę, nie tylko zamienne (linia orzecznicza)
 
 REFORMA 2026 — DOPRECYZOWANIE DLA PROJEKTÓW NA ZGŁOSZENIE:
-  ⚠️ Ustawodawca ZWALCZA praktykę tzw. "zgłoszenia zamiennego" — TAKI
-  INSTYTUCJI NIE MA W PRAWIE. Każda zmiana WYKRACZAJĄCA poza pierwotny
-  zakres zgłoszenia = istotne odstępstwo, WYMAGA: (1) WYCOFANIA
-  starego zgłoszenia, (2) ZŁOŻENIA NOWEGO zgłoszenia z poprawionymi
-  parametrami — kontynuowanie robót ze zmienionymi parametrami BEZ
-  tej procedury = AUTOMATYCZNIE SAMOWOLA BUDOWLANA, NIE PODLEGA
-  legalizacji przez sam wpis projektanta "zmiana nieistotna"
+  ⚠️ Istotne odstąpienie od projektu złożonego ze zgłoszeniem (art. 36a
+  ust. 1a) wymaga: pozwolenia na budowę dla CAŁEGO zamierzenia ALBO
+  PONOWNEGO zgłoszenia (art. 30 stosuje się odpowiednio do zakresu zmiany,
+  ust. 3a) — bez wycofywania pierwotnego. Naruszenie = postępowanie
+  naprawcze z projektem zamiennym (art. 51 ust. 1 pkt 3 i ust. 1a), nie
+  legalizacja z art. 48. Odstąpienie nieistotne kwalifikuje projektant
+  (art. 36a ust. 6)
 
 BRAK ZAMIENNEGO POZWOLENIA MIMO ISTOTNEGO ODSTĘPSTWA — jeśli budowa
   już ZREALIZOWANA w sposób istotnie odbiegający: dostępna PROCEDURA
@@ -165,31 +172,34 @@ prawoibudowa.pl, ba.pdl.piib.org.pl).
 ```
 DEFINICJA: prowadzenie robót budowlanych BEZ wymaganego pozwolenia
   na budowę LUB bez dokonania zgłoszenia, LUB pomimo SPRZECIWU organu
-  — a TAKŻE istotne odstępstwo od zatwierdzonego projektu (inny
-  metraż, zmiana konstrukcji, inne materiały) nawet przy posiadanym
-  pozwoleniu
+  (art. 48). Istotne odstępstwo od zatwierdzonego projektu przy
+  posiadanym pozwoleniu to INNY tryb: wstrzymanie robót z art. 50 ust. 1
+  pkt 4 i decyzja z art. 51, bez opłaty legalizacyjnej z art. 49d
 
 ZASADA OD NOWELIZACJI z 19.09.2020: nadzór budowlany NIE orzeka
   rozbiórki od razu — najpierw WSTRZYMUJE roboty i OTWIERA drogę do
   legalizacji. Rozbiórka jest OSTATECZNOŚCIĄ, nie pierwszym środkiem.
 
-⚠️ REFORMA 2026 — "ŻÓŁTA KARTKA": przy DROBNYCH odstępstwach PINB
-  wydaje najpierw pisemne POUCZENIE z 60-DNIOWYM terminem na
-  usunięcie nieprawidłowości i przywrócenie zgodności z projektem —
-  DOPIERO po bezskutecznym upływie tego terminu uruchamia się pełna,
-  kosztowna procedura legalizacyjna
+⚠️ REFORMA 2026 — "ŻÓŁTA KARTKA": przy robotach ISTOTNIE
+  odbiegających od pozwolenia, projektu lub przepisów (art. 50 ust. 1
+  pkt 4) PINB MOŻE (nie musi) najpierw POUCZYĆ inwestora (art. 51a);
+  sprawdzenie po 60 dniach lub wcześniej na wniosek; gdy stan nie został
+  doprowadzony do zgodności — art. 50–51. NIE dotyczy budowy bez
+  pozwolenia lub zgłoszenia
 
 DWIE ŚCIEŻKI LEGALIZACJI:
-  (a) UPROSZCZONA — ✅ ROZSTRZYGNIĘTE 2026-07-27: próg OBNIŻONY z 20
-      LAT do **10 LAT** od zakończenia budowy (reforma 2025/2026,
-      art. 49f-49i PrBud) — potwierdzone w 6+ zgodnych źródłach.
+  (a) UPROSZCZONA — budowa bez pozwolenia/zgłoszenia: co najmniej
+      **20 LAT** od zakończenia budowy (art. 49f ust. 1). Próg **10 LAT**
+      (art. 50 ust. 6 pkt 2) dotyczy TYLKO robót istotnie odbiegających od
+      pozwolenia lub projektu — wtedy art. 49f–49i odpowiednio.
       W TYM TRYBIE OPŁATA LEGALIZACYJNA W OGÓLE NIE OBOWIĄZUJE —
       organ bada WYŁĄCZNIE, czy obiekt nadaje się do bezpiecznego
       użytkowania (ekspertyza techniczna) i czy inwestor wykaże jego
       wiek (zdjęcia, rachunki, mapy, zeznania świadków) — BEZ opłaty
-      formułowej. ⚠️ NIE jest automatyczna — upływ 10 lat to warunek
+      formułowej. ⚠️ NIE jest automatyczna — upływ tego okresu to warunek
       KONIECZNY, nie WYSTARCZAJĄCY
-  (b) ZWYKŁA — dla obiektów młodszych niż 10 lat, wymaga: zaświadczenia
+  (b) ZWYKŁA — gdy od zakończenia budowy nie minęło 20 lat, wymaga: wniosku
+      w 30 dni (art. 48a), a w wyznaczonym terminie (min. 60 dni, art. 48b): zaświadczenia
       o zgodności z MPZP/WZ (WARUNEK PODSTAWOWY — jeśli inwestycja
       jest NIEZGODNA z planem/warunkami zabudowy, legalizacja jest
       NIEMOŻLIWA), projektu budowlanego, oświadczenia o prawie do
@@ -198,9 +208,10 @@ DWIE ŚCIEŻKI LEGALIZACJI:
 
 ✅ OPŁATA LEGALIZACYJNA — ROZSTRZYGNIĘTE 2026-07-27 (FAZA 3E/ZASADA
   14, poprzednia sporność z tej samej sesji WYJAŚNIONA):
-  Wzór: W = 50 × n × k × u, gdzie u = stawka jednostkowa (500 zł),
-    n = współczynnik kategorii obiektu, k = współczynnik wielkości
-  **DLA TYPOWEGO DOMU JEDNORODZINNEGO: k=2,0, n=1,0 → 50×500×2,0×1,0 =
+  Wzór: 50 × s × k × w (art. 49d ust. 1 pkt 1 w zw. z art. 59f), gdzie
+    s = stawka (500 zł), k = współczynnik kategorii obiektu,
+    w = współczynnik wielkości (załącznik do ustawy)
+  **DLA TYPOWEGO DOMU JEDNORODZINNEGO: k=2,0, w=1,0 → 50×500×2,0×1,0 =
   50 000 ZŁ** — potwierdzone jednogłośnie w 6+ NIEZALEŻNYCH, aktualnych
   źródłach z 2026 r. (prawnicy.bialystok.pl, bnonline.pl, dziennik
   wschodni.pl, kancelaria-ostoja.pl, e-budownictwo.pl,
@@ -213,7 +224,9 @@ DWIE ŚCIEŻKI LEGALIZACJI:
     usługowe/komercyjne — 187 500-937 500 zł (duży rozrzut zależnie
     od wielkości)
   ODRĘBNIE: budowa BEZ ZGŁOSZENIA (nie bez pozwolenia) — opłata STAŁA:
-    2 500 zł LUB 5 000 zł, zależnie od rodzaju obiektu
+    2 500 zł LUB 5 000 zł, zależnie od rodzaju obiektu (art. 49d ust. 1
+    pkt 2–3); ⛔ NIE dotyczy obiektów z art. 29 ust. 1 pkt 1–3 (m.in. dom
+    jednorodzinny na zgłoszenie) — te wg wzoru ×50
   Opłata WNOSZONA Z GÓRY, przed wydaniem decyzji legalizacyjnej.
   Możliwy wniosek o ULGĘ (raty/odroczenie) do wojewody przed upływem
   terminu płatności.
@@ -243,14 +256,15 @@ gdzie zaznaczono rozbieżność do dalszej weryfikacji.
     dotąd NIEOBECNA w module):
 
 ```
-DEFINICJA: niewielkie obiekty budowlane w rozumieniu art. 3 pkt 1
+DEFINICJA: niewielkie obiekty w rozumieniu art. 3 pkt 4
   PrBud, NIEBĘDĄCE budynkami (brak dachu nad zamkniętą przestrzenią,
   fundamentów w rozumieniu przepisów, ścian wydzielających wnętrze) —
   ławki, altany, pergole, fontanny, place zabaw, murki, kapliczki,
   rzeźby, oczka wodne, ogrodzenia
 
 ZASADA OGÓLNA: w przestrzeni PRYWATNEJ zasadniczo BEZ pozwolenia i
-  BEZ zgłoszenia — ALE TRZY PROGI METRAŻOWE/WYSOKOŚCIOWE przełamują
+  BEZ zgłoszenia (w miejscu PUBLICZNYM — zgłoszenie, art. 29 ust. 1
+  pkt 28) — ALE TRZY PROGI METRAŻOWE/WYSOKOŚCIOWE przełamują
   tę zasadę:
   □ OGRODZENIE: do 2,20 m od poziomu gruntu — BEZ formalności;
     powyżej — WYMAGANE zgłoszenie
@@ -274,8 +288,11 @@ NIE SĄ małą architekturą: wolnostojące reklamy, tymczasowe obiekty
   handlowe — te podlegają ODRĘBNYM przepisom
 ```
 
-4. **POZWOLENIE NA UŻYTKOWANIE** → wymagane dla obiektów z pozwoleniem na budowę;
-   użytkowanie bez pozwolenia = samowola użytkowania → sankcje PINB.
+4. **POZWOLENIE NA UŻYTKOWANIE** → tylko w przypadkach z art. 55 ust. 1 (wskazane
+   kategorie obiektów z pozwoleniem na budowę, po legalizacji lub decyzji z art. 51 ust. 4,
+   użytkowanie przed ukończeniem wszystkich robót). W pozostałych, w tym zwykle przy domu
+   jednorodzinnym: ZAWIADOMIENIE o zakończeniu budowy i brak sprzeciwu PINB w **14 dni**
+   (art. 54). Użytkowanie z naruszeniem tych zasad → sankcje PINB.
 
 5. **TERMINY ODWOŁAŃ — ZAWITE:**
    - Odwołanie od decyzji PINB (I inst.) → **14 dni** do WINB
@@ -301,7 +318,7 @@ NIE SĄ małą architekturą: wolnostojące reklamy, tymczasowe obiekty
 | **Prawo budowlane (PrBud)** | **Dz.U. 2026 poz. 524 t.j., ze zm.** (obwieszczenie Marszałka Sejmu z 27.03.2026 r.); zmiany po t.j.: 2026/605, 2026/646, **2026/1161** (art. 12 ust. 7b, art. 96 ust. 6, art. 99 ust. 1a — od 2.10.2026; rozdz. 10a art. 102a–102c — od 2.09.2026) ✅ [VER: ELI DU/1994/414/references, 2026-10-04] | Weryfikuj w ELI (RZĄD 1) przed każdym cytowaniem — kluczowy akt; szczegóły 2026/1161 → `mod-PrBud-uzupelnienie-pokrycia-2026` § 2, § 9, § 9a |
 | Ustawa o planowaniu i zagospodarowaniu przestrzennym | **Dz.U. 2026 poz. 538 t.j.** + zmiany po t.j. (Dz.U. 2026 poz. 781, 864, 912) (KOREKTA 2026-12-16: było „poz. 1907, 1940; Dz.U. 2025 poz. 527, 680” — ujęte już w t.j.) — zawsze weryfikuj aktualny t.j. w ELI (RZĄD 1) | MPZP, WZ, decyzje lokalizacyjne |
 | Kodeks cywilny art. 647–658 | **Dz.U. 2026 poz. 795 t.j.; późniejsze zmiany — fresh gate** | Umowa o roboty budowlane |
-| Rozporządzenie w sprawie warunków technicznych budynków (WT) | ⛔ Rozp. MI z 12.04.2002 (Dz.U. 2002 nr 75 poz. 690; t.j. 2022 poz. 1225 ze zm.) — **NIE OBOWIĄZUJE od 20.09.2026** (art. 66 ustawy o zapewnianiu dostępności, t.j. Dz.U. 2024 poz. 1411 — 84 mies. od 20.09.2019; ELI: NOT_IN_FORCE). Nowe WT: rozp. MFiG z 20.11.2026 – **Dz.U. 2026 poz. 1579** (ogł. 30.11.2026, w mocy od 1.12.2026; § 358 ust. 2 i 4 od 31.12.2026, § 358 ust. 3 od 31.12.2029 – § 395). Sprawy z wnioskiem/decyzją/zgłoszeniem sprzed 1.12.2026: WT 2002 w brzmieniu z 20.09.2026, chyba że inwestor wnioskuje o nowe WT (§ 394). Nowa numeracja (m.in. ZL § 220, fotowoltaika § 303–310, magazyny energii § 311–319, oszczędność energii § 356–357 i zał. 7, energia słoneczna § 358); budynek użyteczności publicznej – art. 3 pkt 2e PrBud ✅ [VER: ELI DU/2026/1579 + DU/1994/414 art. 3, 2026-12-08]. Okres przejściowy 18 mies.: art. 102a–102c PrBud (Dz.U. 2026 poz. 1161) | Wymagania techniczne obiektów — przed powołaniem ustal: datę wniosku/zgłoszenia, oświadczenie inwestora z art. 102a, stan publikacji nowego rozp. (świeżo w ELI) |
+| Rozporządzenie w sprawie warunków technicznych budynków (WT) | ⛔ Rozp. MI z 12.04.2002 (Dz.U. 2002 nr 75 poz. 690; t.j. 2022 poz. 1225 ze zm.) — **NIE OBOWIĄZUJE od 21.09.2026** (art. 66 ustawy o zapewnianiu dostępności, t.j. Dz.U. 2024 poz. 1411 — 84 mies. od 20.09.2019; ELI: NOT_IN_FORCE). Nowe WT: rozp. MFiG z 20.11.2026 – **Dz.U. 2026 poz. 1579** (ogł. 30.11.2026, w mocy od 1.12.2026; § 358 ust. 2 i 4 od 31.12.2026, § 358 ust. 3 od 31.12.2029 – § 395). Sprawy z wnioskiem/decyzją/zgłoszeniem sprzed 1.12.2026: WT 2002 w brzmieniu z 20.09.2026, chyba że inwestor wnioskuje o nowe WT (§ 394). Nowa numeracja (m.in. ZL § 220, fotowoltaika § 303–310, magazyny energii § 311–319, oszczędność energii § 356–357 i zał. 7, energia słoneczna § 358); budynek użyteczności publicznej – art. 3 pkt 2e PrBud ✅ [VER: ELI DU/2026/1579 + DU/1994/414 art. 3, 2026-12-08]. Okres przejściowy 18 mies.: art. 102a–102c PrBud (Dz.U. 2026 poz. 1161) | Wymagania techniczne obiektów — przed powołaniem ustal: datę wniosku/zgłoszenia, oświadczenie inwestora z art. 102a, stan publikacji nowego rozp. (świeżo w ELI) |
 | KPA | **Dz.U. 2025 poz. 1691** | Postępowanie adm. przed PINB/WINB |
 
 ⚠️ Prawo budowlane jest **bardzo często nowelizowane** — aktualny t.j. to Dz.U. 2026 poz. 524
@@ -382,8 +399,8 @@ Art. 92 — WYKROCZENIE (areszt, ograniczenie wolności, ALBO grzywna):
       uszkodzeń/uzupełnienia braków mogących zagrażać ludziom/mieniu/
       środowisku (art. 70 ust. 1); (3) utrudnianie czynności organów.
   §2: TA SAMA kara dla tego, kto MIMO zastosowania ŚRODKÓW EGZEKUCJI
-      ADMINISTRACYJNEJ (1) nie stosuje się do decyzji organów, (2) nie
-      spełnia obowiązku z art. 61.
+      ADMINISTRACYJNEJ nie stosuje się do decyzji organów
+      (pkt 2 uchylony — obowiązki z art. 61 karze art. 91a).
 
 Art. 93 — KATALOG WYKROCZEŃ (kara grzywny), NIEWYCZERPUJĄCA lista
   zweryfikowana częściowo — kluczowe pozycje:
@@ -392,7 +409,7 @@ Art. 93 — KATALOG WYKROCZEŃ (kara grzywny), NIEWYCZERPUJĄCA lista
     obiektu do użytkowania, jego utrzymania)
   □ pkt 13 — ⭐⭐⭐ obecna "PRZYSTAŃ" dla dawnej SAMOWOLI BUDOWLANEJ po
     uchyleniu art. 90 — wykonywanie robót w przypadkach określonych w
-    art. 48, art. 49b, art. 50 ust. 1 pkt 1 lub art. 50 ust. 1 pkt 2 —
+    art. 48 ust. 1, art. 50 ust. 1 pkt 1 lub 2 —
     ⚠️ pełna treść tego punktu (i pozostałych ~12 punktów katalogu) NIE
     odczytana w całości w tej sesji — do dociągnięcia przy konkretnej
     sprawie o wykroczenie budowlane inne niż samowola/pkt 10.
@@ -446,7 +463,8 @@ Art. 81 — PODSTAWOWE OBOWIĄZKI obu pionów łącznie: nadzór i kontrola
   wykonywanie samodzielnych funkcji technicznych, stosowanie wyrobów
   zgodnie z art. 10), wydawanie decyzji administracyjnych.
 
-Art. 81a — UPRAWNIENIA KONTROLNE (prawo WEJŚCIA): do obiektu
+Art. 81a — UPRAWNIENIA KONTROLNE organów NADZORU BUDOWLANEGO (prawo
+  WEJŚCIA; nie starosty/wojewody jako administracji arch.-bud.): do obiektu
   budowlanego, na teren budowy, na teren zakładu pracy. Czynności
   kontrolne — W OBECNOŚCI inwestora/kierownika budowy/kierownika
   zakładu (lub upoważnionej osoby), a w LOKALU MIESZKALNYM — w
@@ -466,7 +484,9 @@ Art. 81c — ŻĄDANIE INFORMACJI/DOKUMENTÓW od uczestników procesu
   dodatkowe obowiązki na te osoby.
 
 Art. 82-82b — WŁAŚCIWOŚĆ organów administracji architektoniczno-
-  budowlanej (art. 82); ⭐ ZAKAZ powierzania zadań GMINOM (art. 82a —
+  budowlanej (art. 82): I instancja — starosta, ale WOJEWODA m.in. dla
+  dróg krajowych i wojewódzkich, obszaru kolejowego, lotnisk cywilnych,
+  terenów zamkniętych, elektrowni wiatrowych (ust. 3; odwołanie → GINB); ⭐ ZAKAZ powierzania zadań GMINOM (art. 82a —
   istotne przeciwko próbom nieformalnego "outsourcingu" kompetencji);
   prowadzenie REJESTRÓW i współpraca między organami (art. 82b).
 
@@ -475,9 +495,11 @@ Art. 83 — ⭐⭐⭐ WŁAŚCIWOŚĆ organów NADZORU budowlanego: **art. 83 ust
   instancji** (potwierdzone wprost przez BIP PINB Wągrowiec: "do
   właściwości PINB jako organu nadzoru budowlanego I instancji NALEŻĄ
   WYŁĄCZNIE zadania i kompetencje określone w art. 83 ust. 1") — m.in.
-  przyjmowanie zawiadomień o terminie rozpoczęcia robót (dla
-  pozwolenia/zgłoszenia budowy z art. 29 ust. 1 pkt 1a, 2b, 19a lub
-  zgłoszenia przebudowy z art. 29 ust. 2 pkt 1b). ⭐ PINB NIE MA
+  zawiadomienia o rozpoczęciu robót (art. 41 ust. 4), samowola i roboty
+  niezgodne z prawem (art. 48–51), oddanie do użytkowania (art. 54, 55, 59),
+  stan techniczny (art. 66). W sprawach z art. 82 ust. 3 i 4 (właściwość
+  wojewody) organem I instancji jest WINB (art. 83 ust. 3), a odwołanie
+  rozpoznaje GINB (art. 88a ust. 1 pkt 1). ⭐ PINB NIE MA
   kompetencji poza tym katalogiem — istotne przy zarzucie przekroczenia
   uprawnień przez PINB.
 
@@ -622,12 +644,13 @@ STWIERDZENIE SAMOWOLI przez PINB
          → warunek: BRAK wydanego przed 19.09.2020 r. nakazu rozbiórki
          → bez opłaty legalizacyjnej; wymagane: ekspertyza techniczna,
            dokumenty legalizacyjne (art. 49g PrBud)
-    NIE → zwykłe postępowanie art. 48 PrBud:
+    NIE → zwykłe postępowanie art. 48 PrBud (wniosek o legalizację w 30 dni od
+         doręczenia postanowienia o wstrzymaniu budowy, art. 48a):
          [2] Czy możliwa legalizacja? (zgodność z MPZP/WZ + przepisy techniczno-budowlane)
-             NIE → nakaz rozbiórki (art. 48 PrBud) — odwołanie do WINB
+             NIE → nakaz rozbiórki (art. 49e PrBud) — odwołanie do WINB
              TAK → postanowienie o wstrzymaniu robót + nałożenie obowiązków
                   → złożenie projektu budowlanego + zaświadczenia o zgodności
-                  → opłata legalizacyjna (50-krotność / 25-krotność stawek)
+                  → opłata legalizacyjna (art. 49d: wg wzoru ×50 albo stała 5000 / 2500 zł)
                   → decyzja o legalizacji
 ```
 
@@ -639,7 +662,7 @@ Sprawdź stan postępowań PRZED złożeniem wniosku o uproszczoną legalizację
 
 | Środek prawny | Podstawa | Termin |
 |---|---|---|
-| Rękojmia za wady fizyczne | Art. 568 KC | 5 lat dla nieruchomości od wydania |
+| Rękojmia za wady fizyczne | Art. 568 KC | Wada stwierdzona w 5 lat od wydania (nieruchomość); roszczenie o usunięcie wady — 1 rok od jej stwierdzenia, przy konsumencie nie wcześniej niż po tych 5 latach (§ 2) |
 | Gwarancja umowna | Umowa / karta gwarancyjna | Wg umowy |
 | Odszkodowanie | Art. 471 KC (nienależyte wykonanie) | 3 lub 6 lat |
 

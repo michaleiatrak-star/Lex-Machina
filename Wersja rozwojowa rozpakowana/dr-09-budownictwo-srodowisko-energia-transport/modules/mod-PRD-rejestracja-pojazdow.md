@@ -134,9 +134,9 @@ source_policy: "RZĄD 1 only"
 | Trzykrotne zatrzymanie dowodu w roku kalendarzowym | 2000 zł — art. 140ma ust. 2, art. 80zf ust. 2 |
 
 - Obrona: art. 189d–189f KPA wyłączone (art. 140n ust. 6). Przy karze za trzy zatrzymania sprawdź, czy każde miało podstawę z art. 132a, czy dotyczyło dowodu (przepis nie wymienia blankietu) i czy starosta wysłał informację po pierwszym (art. 80zf ust. 3).
-- Zatrzymanie dowodu lub blankietu: art. 132a; pokwitowanie i ewentualnie 24 godziny jazdy (ust. 3), nie przy osobie nieuprawnionej ani niewypełnionym blankiecie.
+- Zatrzymanie dowodu lub blankietu: art. 132a; pokwitowanie i ewentualnie 24 godziny jazdy (ust. 3), nie przy osobie nieuprawnionej, niewypełnionym blankiecie ani pojeździe zagrażającym bezpieczeństwu lub naruszającym wymagania ochrony środowiska.
 - Opłaty: decyzja 100 zł, blankiet 15 zł, tablice samochodowe 80 zł, motocyklowa 40 zł, motorowerowa 30 zł, znak legalizacyjny 18,50 zł (RozpProf § 25–27). Blankiet i znak w tej wysokości od 2026-01-01 na podstawie M.P. 2025 poz. 1131 § 2; rozporządzenie dostosowano dopiero 2026-08-26 (wcześniej 10 i 12,50 zł). Górne granice z art. 80t ust. 6 są zwaloryzowane tym samym obwieszczeniem (§ 1).
-- Pojazdy zautomatyzowane: prace badawcze wymagają osobno zezwolenia z art. 65l; kara za jego brak 100 000–200 000 zł (art. 140mc, od 2026-06-24).
+- Pojazdy zautomatyzowane: prace badawcze na drogach publicznych wymagają osobno zezwolenia Krajowego Koordynatora Prac Badawczych (art. 65l ust. 1, 5), z wyjątkiem poziomu automatyzacji niższego niż „3” (ust. 3); kara za brak wymaganego zezwolenia 100 000–200 000 zł, za naruszenie jego warunków 20 000–100 000 zł (art. 140mc, od 2026-06-24).
 
 ## 11. Powiązania
 
