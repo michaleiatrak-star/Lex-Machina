@@ -10,17 +10,17 @@ Sprzedaż płodów rolnych (przedawnienie 2 lata, art. 554) → część 1; poda
 
 | Przepis | Kwalifikator |
 |---|---|
-| art. 613 § 1 | producent rolny zobowiązuje się wytworzyć i dostarczyć oznaczoną ilość produktów rolnych określonego rodzaju; kontraktujący — odebrać w terminie, zapłacić cenę i spełnić świadczenie dodatkowe, jeżeli umowa je przewiduje |
-| art. 613 § 2–4 | ilość może być oznaczona powierzchnią upraw / liczbą zwierząt; do ceny — przepisy o sprzedaży odpowiednio; producent to także grupa producentów rolnych, spółdzielnia rolników (ustawa z 4.10.2018 r.) i ich związki |
+| art. 613 § 1 | producent rolny zobowiązuje się wytworzyć i dostarczyć oznaczoną ilość produktów rolnych określonego rodzaju; kontraktujący — odebrać w terminie, zapłacić cenę i spełnić świadczenie dodatkowe, jeżeli przewiduje je umowa lub przepis szczególny |
+| art. 613 § 2–4 | ilość może być oznaczona także według obszaru, z którego produkty mają być zebrane; do ceny — przepisy o sprzedaży odpowiednio; producent to także grupa producentów rolnych, spółdzielnia rolników (ustawa z 4.10.2018 r.) i ich związki |
 | art. 614 | gospodarstwo prowadzone wspólnie → **odpowiedzialność solidarna** za zobowiązania z umowy |
 | art. 615 | świadczenia dodatkowe kontraktującego: środki produkcji, pomoc finansowa, pomoc agro- i zootechniczna, premie |
-| art. 616 | umowa **powinna być zawarta na piśmie** (forma dowodowa, art. 74) |
+| art. 616 | umowa **powinna być zawarta na piśmie** (forma dowodowa, art. 74; ograniczeń dowodowych nie stosuje się między przedsiębiorcami — art. 74 § 4; to samo dotyczy art. 511) |
 | art. 617 | kontraktujący ma prawo nadzoru i kontroli przebiegu produkcji |
 | art. 618 | miejsce spełnienia świadczenia — miejsce wytworzenia, chyba że umówiono inaczej |
 | art. 620 | świadczenie podzielne → kontraktujący nie może odmówić przyjęcia części, chyba że to zastrzeżono |
 | art. 621 | rękojmia jak przy sprzedaży; odstąpienie przy wadzie fizycznej **tylko gdy wada jest istotna** |
 | art. 622 | niemożność dostarczenia wskutek okoliczności, za które żadna ze stron nie odpowiada (szerzej niż siła wyższa) → producent zwraca tylko zaliczki i kredyty bankowe; § 2 — umowa może być korzystniejsza dla producenta |
-| art. 623 | producent, który z własnej winy nie zawiadomił w terminie o niemożności wykonania, nie może się na nią powołać (wyjątki: kontraktujący wiedział, okoliczność powszechnie znana) |
+| art. 623 | jeżeli umowa nakłada obowiązek zgłoszenia niemożności dostarczenia w określonym terminie: producent, który z własnej winy go nie dopełnił, nie może się na nią powołać (wyjątki: kontraktujący wiedział, okoliczność powszechnie znana) |
 | art. 624 | **przedawnienie 2 lata** od spełnienia świadczenia przez producenta albo od dnia, w którym miało być spełnione; przy świadczeniu częściowym — od ostatniej części |
 | art. 625 | obowiązki przechodzą na nowego posiadacza gospodarstwa; wyjątek — nabywca odpłatny, który przy należytej staranności nie wiedział o umowie |
 | art. 626 | wniesienie gospodarstwa do rolniczej spółdzielni produkcyjnej → spółdzielnia wstępuje w umowę albo umowa wygasa |
@@ -55,7 +55,7 @@ Windykacja z nabytej wierzytelności (fundusze, cesja na firmę windykacyjną): 
 | art. 519 § 2 | 1) umowa wierzyciel–przejemca za zgodą dłużnika albo 2) umowa dłużnik–przejemca za zgodą wierzyciela; zgoda wierzyciela **bezskuteczna**, gdy nie wiedział, że przejemca jest niewypłacalny |
 | art. 520 | strona może wyznaczyć termin na zgodę; bezskuteczny upływ = **odmowa zgody** |
 | art. 521 § 1 | dłużnik odmówił zgody → umowa uważana za niezawartą |
-| art. 521 § 2 | wierzyciel odmówił zgody → przejemca odpowiada wobec dłużnika, że wierzyciel nie będzie żądał od niego świadczenia (skutek: przystąpienie do długu w stosunku wewnętrznym) |
+| art. 521 § 2 | wierzyciel odmówił zgody → przejemca odpowiada wobec dłużnika, że wierzyciel nie będzie żądał od niego świadczenia (skutek jak w art. 392: odpowiedzialność tylko wobec dłużnika; wierzyciel nie nabywa roszczenia do przejemcy, to nie jest przystąpienie do długu) |
 | art. 522 | **forma pisemna pod rygorem nieważności** — umowa o przejęcie długu i zgoda wierzyciela |
 | art. 523 | zbycie nieruchomości z obowiązkiem zwolnienia zbywcy od długów związanych z własnością → w razie wątpliwości przejęcie tych długów |
 | art. 524 § 1 | przejemcy przysługują zarzuty dłużnika, **z wyjątkiem potrącenia** z wierzytelności dłużnika |

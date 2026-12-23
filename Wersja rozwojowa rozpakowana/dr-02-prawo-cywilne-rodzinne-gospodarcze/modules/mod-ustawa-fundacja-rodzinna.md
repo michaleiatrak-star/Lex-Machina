@@ -137,7 +137,8 @@ Art. 43 wskazuje trzy organy:
 - rada nadzorcza,
 - zgromadzenie beneficjentów.
 
-To nie oznacza, że rada nadzorcza jest obowiązkowa w każdym układzie.
+To nie oznacza, że rada nadzorcza jest obowiązkowa w każdym układzie:
+jest fakultatywna, a obowiązkowa, gdy beneficjentów jest więcej niż 25 (art. 64).
 Przed kwalifikacją obowiązkowości, składu, kadencji, reprezentacji,
 sprzeczności interesów i uchwał odczytaj właściwy oddział Rozdziału 7.
 
@@ -147,8 +148,13 @@ Członek zarządu, rady nadzorczej i likwidator odpowiadają wobec fundacji za
 szkodę wyrządzoną działaniem/zaniechaniem sprzecznym z prawem lub statutem,
 chyba że nie ponoszą winy. Art. 75 ust. 2 zawiera regułę działania w granicach
 uzasadnionego ryzyka gospodarczego przy lojalnym i starannym postępowaniu.
-Wspólne wyrządzenie szkody może prowadzić do odpowiedzialności solidarnej
-(art. 76).
+Kilka osób, które wyrządziły szkodę wspólnie, odpowiada solidarnie (art. 76).
+
+**Długi fundatora (art. 8–9):** fundacja odpowiada SOLIDARNIE z fundatorem za jego
+zobowiązania powstałe przed jej ustanowieniem (w tym alimentacyjne; wyłączenie
+tylko za zgodą wierzyciela), a za alimenty powstałe później — gdy egzekucja
+z majątku fundatora jest bezskuteczna; granica: wartość wniesionego mienia.
+Fundator nie odpowiada za zobowiązania fundacji (art. 16).
 
 ## 12. Audyt — art. 77–81
 
@@ -169,7 +175,10 @@ Art. 82 przewiduje powództwo o uchylenie uchwały sprzecznej ze statutem lub
 celem fundacji. Termin z art. 82 ust. 2: miesiąc od wiadomości o uchwale,
 nie później niż 6 miesięcy od podjęcia.
 
-Art. 83 dotyczy stwierdzenia nieważności uchwały sprzecznej z ustawą.
+Art. 83 dotyczy stwierdzenia nieważności uchwały sprzecznej z ustawą (art. 189
+KPC nie stosuje się). Prawo do powództwa wygasa po 6 miesiącach od wiadomości
+o uchwale, najpóźniej 2 lata od jej podjęcia (ust. 2). Legitymacja w obu
+powództwach: fundator, beneficjent, członek organu.
 Przed pozwem odczytaj pełne art. 82–83, właściwość i legitymację.
 
 Art. 84 ustanawia obowiązek informacyjny wobec organu KAS w zakresie

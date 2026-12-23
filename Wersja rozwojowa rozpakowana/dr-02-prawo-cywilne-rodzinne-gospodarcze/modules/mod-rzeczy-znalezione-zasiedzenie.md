@@ -17,15 +17,22 @@ art. 125 KW) — potwierdzone, bez potrzeby duplikacji, patrz sekcja 3.
 
 > ✅ **METRYKA (ELI 2026-10-12):** ustawa o rzeczach znalezionych — **Dz.U. 2023 poz. 501 t.j.**; ⏳ po t.j.: **Dz.U. 2026 poz. 184** (ustawa z 23.01.2026, ogł. 18.02.2026, w mocy od 19.05.2026 — art. 4). KC — **Dz.U. 2026 poz. 795 t.j.** (brak zmian po t.j.; art. 187 § 1–2 w brzmieniu nadanym art. 2 ustawy 2026/184). Fresh hard gate pozostaje obowiązkowy dla brzmienia konkretnego przepisu.
 >
-> ⛔ **PRAWO INTERTEMPORALNE (art. 3 ustawy 2026/184):** „Do rzeczy znalezionych przed dniem wejścia w życie niniejszej ustawy stosuje się przepisy dotychczasowe.” Rozstrzyga **data znalezienia**: przed 19.05.2026 — stan dawny (terminy z art. 187 KC: rok / 2 lata; właściwy wyłącznie starosta miejsca znalezienia); od 19.05.2026 — stan poniżej.
+> ⛔ **PRAWO INTERTEMPORALNE (art. 3 ustawy 2026/184):** „Do rzeczy znalezionych przed dniem wejścia w życie niniejszej ustawy stosuje się przepisy dotychczasowe.” Rozstrzyga **data znalezienia**: przed 19.05.2026 — stan dawny (terminy z art. 187 KC: rok / 2 lata; właściwy starosta miejsca zamieszkania znalazcy LUB miejsca znalezienia; progi 100 zł); od 19.05.2026 — stan poniżej.
 
 ---
 
 ## CZĘŚĆ A — RZECZY ZNALEZIONE (ustawa z 20.02.2015 r., **Dz.U. 2023 poz. 501 t.j.**, zm. **Dz.U. 2026 poz. 184** od 19.05.2026, ELI 2026-10-12)
 
-### 1. Podstawowy obowiązek znalazcy (art. 183-187 KC + ustawa szczegółowa)
+### 1. Podstawowy obowiązek znalazcy (ustawa szczegółowa; art. 187 i 189 KC — art. 183-186 i 188 uchylone)
 
 ```
+□ ZAKRES: ustawy NIE stosuje się do ZABYTKÓW ARCHEOLOGICZNYCH (art. 3
+  pkt 1 — odrębny tryb, ustawa o ochronie zabytków); stosuje się
+  ODPOWIEDNIO do zwierząt, które zabłąkały się lub uciekły, i rzeczy
+  porzuconych bez zamiaru wyzbycia się własności (art. 2)
+□ Gdy poszukiwanie właściciela byłoby OCZYWIŚCIE BEZCELOWE („skarb”) —
+  WSPÓŁWŁASNOŚĆ znalazcy i właściciela nieruchomości; zabytek lub
+  materiał archiwalny — Skarb Państwa, wydać staroście (art. 189 KC)
 □ Znalazca NIEZWŁOCZNIE zawiadamia osobę uprawnioną do odbioru (jeśli
   zna jej tożsamość/miejsce pobytu) LUB właściwego STAROSTĘ — art. 5
   ust. 1: „starostę właściwego ze względu na miejsce znalezienia rzeczy
@@ -43,7 +50,8 @@ art. 125 KW) — potwierdzone, bez potrzeby duplikacji, patrz sekcja 3.
 □ (zm. 2026/184) art. 12 ust. 4: starosta może odmówić przyjęcia rzeczy
   o szacunkowej wartości do 5 % minimalnego wynagrodzenia, chyba że to
   rzecz o wartości historycznej/naukowej/artystycznej lub dokument
-  zawierający dane osobowe
+  zawierający dane osobowe; po odmowie znalazca postępuje z rzeczą
+  według swojego uznania (art. 12 ust. 5)
 □ Jeśli przechowanie/oddanie rzeczy jest NIEMOŻLIWE albo połączone z
   NIEBEZPIECZEŃSTWEM pogorszenia, TRUDNOŚCIAMI lub ZNACZNYMI KOSZTAMI —
   znalazca MOŻE ograniczyć się do WSKAZANIA miejsca, w którym rzecz się
@@ -137,8 +145,10 @@ WARUNEK CZASOWY: rzecz NIE zostanie odebrana przez osobę uprawnioną:
 WARUNEK DODATKOWY: znalazca musi UCZYNIĆ ZADOŚĆ swoim USTAWOWYM
   OBOWIĄZKOM (zawiadomienie, przechowanie itd. — sekcja 1) — brak
   dopełnienia obowiązków = brak nabycia własności mimo upływu terminu
-WYJĄTEK: NIE dotyczy rzeczy wpisanej do KRAJOWEGO REJESTRU UTRACONYCH
-  DÓBR KULTURY (art. 169 §3, 170 §2, 174 §2 KC, dodane nowelizacją 2015)
+UWAGA: wyłączenia dla rzeczy z KRAJOWEGO REJESTRU UTRACONYCH DÓBR
+  KULTURY (art. 169 §3, 170 §2, 174 §2 KC) dotyczą nabycia od
+  nieuprawnionego i ZASIEDZENIA ruchomości, nie art. 187; zabytek
+  znaleziony przechodzi na SKARB PAŃSTWA (art. 187 §2)
 JEŚLI znalazca NIE CHCE rzeczy lub NIE dopełnił obowiązków → po
   DALSZYM wezwaniu starosty (termin NIE KRÓTSZY niż 2 TYGODNIE) →
   własność przechodzi na POWIAT
@@ -194,6 +204,11 @@ art. 187 § 2 KC (zm. 2026/184): zabytek / materiał archiwalny → SKARB
   — posiadanie ZALEŻNE NIGDY nie prowadzi do zasiedzenia)
 □ NIEPRZERWANOŚĆ posiadania przez wymagany okres
 □ UPŁYW CZASU: 20 LAT (dobra wiara) lub 30 LAT (zła wiara)
+□ WŁAŚCICIEL MAŁOLETNI: zasiedzenie nieruchomości nie skończy się
+  wcześniej niż 2 LATA od uzyskania przez niego pełnoletności (art. 173)
+□ BIEG: odpowiednio przepisy o biegu PRZEDAWNIENIA — zawieszenie,
+  przerwanie (art. 175); DOMNIEMANIA: posiadania samoistnego (art. 339)
+  i ciągłości (art. 340)
 ```
 
 ### 8. Terminy — tabela
@@ -203,7 +218,7 @@ art. 187 § 2 KC (zm. 2026/184): zabytek / materiał archiwalny → SKARB
 | Nieruchomość, DOBRA WIARA | 20 lat |
 | Nieruchomość, ZŁA WIARA | 30 lat |
 | Ruchomość, DOBRA WIARA | 3 lata (art. 174 KC) |
-| Ruchomość, ZŁA WIARA | ⚠️ co do zasady zasiedzenie ruchomości w złej wierze NIE JEST możliwe na gruncie art. 174 — zweryfikuj na ISAP dokładne brzmienie |
+| Ruchomość, ZŁA WIARA | zasiedzenie NIEMOŻLIWE (art. 174 § 1); dobra wiara potrzebna przez CAŁE 3 lata („chyba że posiada w złej wierze”), nie tylko w chwili objęcia; wyłączone rzeczy z krajowego rejestru utraconych dóbr kultury (§ 2) |
 
 ### 9. Dobra wiara vs zła wiara — kryterium oceny
 
@@ -213,7 +228,7 @@ art. 187 § 2 KC (zm. 2026/184): zabytek / materiał archiwalny → SKARB
   przeświadczeniu, że transakcja była ważna, mimo wady prawnej)
 □ ZŁA WIARA: posiadacz WIE (lub przy dołożeniu należytej staranności
   powinien wiedzieć), że nieruchomość do niego nie należy
-□ MOMENT OCENY: dobra/zła wiara ocenia się na CHWILĘ OBJĘCIA
+□ MOMENT OCENY (NIERUCHOMOŚCI; ruchomości — sekcja 8): dobra/zła wiara ocenia się na CHWILĘ OBJĘCIA
   nieruchomości W POSIADANIE — PÓŹNIEJSZA zmiana świadomości (np.
   posiadacz w dobrej wierze dowiaduje się później o wadzie) NIE ZMIENIA
   already ustalonej kwalifikacji
@@ -239,12 +254,8 @@ ZASADA OGÓLNA: obecny posiadacz MOŻE doliczyć do SWOJEGO czasu
 OGRANICZENIE przy złej wierze poprzednika: jeśli POPRZEDNI posiadacz
   uzyskał posiadanie W ZŁEJ WIERZE, jego czas MOŻE być doliczony TYLKO
   gdy ŁĄCZNY okres (poprzednik + obecny posiadacz) wynosi CO NAJMNIEJ
-  30 LAT (⚠️ jedno ze sprawdzonych źródeł w tej sesji podawało omyłkowo
-  "20 lat" dla tego progu — WIĘKSZOŚĆ źródeł, w tym komentarze
-  akademickie, wskazuje 30 LAT jako prawidłowy próg — zweryfikuj
-  KONIECZNIE dokładne brzmienie art. 176 §1 na ISAP przed użyciem w
-  piśmie, NIE polegaj na żadnym pojedynczym źródle wtórnym dla tej
-  konkretnej liczby)
+  30 LAT (art. 176 §1 zd. 2 — potwierdzone w t.j. 2026/795; dotyczy
+  NIERUCHOMOŚCI)
 
 GRANICA MECHANIZMU (orzecznictwo SN): NIE MOŻNA doliczyć posiadania
   poprzednika, jeśli zasiedzenie JUŻ NASTĄPIŁO na jego rzecz PRZED
@@ -288,7 +299,9 @@ do zasiedzenia jego udziału przez drugiego.
 ```
 □ WNIOSEK o STWIERDZENIE ZASIEDZENIA — do SĄDU REJONOWEGO właściwego
   dla miejsca położenia nieruchomości
-□ TRYB: postępowanie NIEPROCESOWE (art. 609-610 KPC)
+□ TRYB: postępowanie NIEPROCESOWE (art. 606, 609-610 KPC); wniosek może
+  złożyć KAŻDY ZAINTERESOWANY; bez wskazania innych zainteresowanych —
+  orzeczenie dopiero po OGŁOSZENIU (art. 609 § 2)
 □ Po prawomocnym postanowieniu — ODRĘBNY wniosek do KSIĘGI WIECZYSTEJ
   o wykreślenie dotychczasowego wpisu własności i innych obciążeń
   (hipotek), oraz wpisanie nowego właściciela
@@ -308,8 +321,7 @@ do zasiedzenia jego udziału przez drugiego.
 □ Jaka była dobra/zła wiara NA CHWILĘ OBJĘCIA w posiadanie (nie później)?
 □ Czy doliczano posiadanie poprzednika — jeśli tak, sprawdź czy
   poprzednik był w dobrej czy złej wierze i czy łączny okres spełnia
-  odpowiedni próg (patrz ostrzeżenie sekcja 10 — zweryfikuj dokładną
-  liczbę lat na ISAP)
+  próg 30 lat, gdy poprzednik był w złej wierze (sekcja 10)
 □ Czy przedmiotem jest NIERUCHOMOŚĆ ROLNA — art. 172 § 3 KC uchylony od
   5.10.2023 (Dz.U. 2023 poz. 1933); wymóg „rolnik indywidualny / 300 ha”
   tylko dla terminu, który upłynął przed tą datą (sekcja 12); posiadacz
@@ -333,16 +345,19 @@ Przywłaszczenie mienia jest JUŻ dobrze pokryte w warstwie KARNEJ:
 ```
 □ Art. 284 KK (przywłaszczenie, powyżej progu 800 zł) →
   `mod-KK-kwalifikator-karnomaterialny.md` BLOK A/L
-□ Art. 125 KW (przywłaszczenie rzeczy znalezionej, wykroczenie) →
+  (rzecz znaleziona — typ łagodniejszy, § 3)
+□ Art. 119 § 1 KW (przywłaszczenie rzeczy do 800 zł, wykroczenie) i
+  art. 125 KW (NIEZAWIADOMIENIE o znalezieniu w 2 TYGODNIE i brak
+  poszukiwania posiadacza — bez wymogu zamiaru przywłaszczenia) →
   `mod-KW-art119-131-przeciwko-mieniu.md`
 ```
 
 **Powiązanie z Częścią A tego modułu:** art. 125 KW dotyczy WŁAŚNIE
-sytuacji, gdy ZNALAZCA (Część A) NIE dopełnia obowiązków ustawowych z
-zamiarem zatrzymania rzeczy dla siebie z pominięciem procedury — to
+sytuacji, gdy ZNALAZCA (Część A) NIE zawiadamia o znalezieniu i nie
+szuka posiadacza przez 2 tygodnie, także bez zamiaru zatrzymania — to
 BEZPOŚREDNIE połączenie tematyczne: nieprawidłowe postępowanie ze
 znalezioną rzeczą (Część A) MOŻE przerodzić się w wykroczenie/
-przestępstwo przywłaszczenia (art. 125 KW / art. 284 KK), jeśli znalazca
+przestępstwo przywłaszczenia (art. 119 § 1 KW / art. 284 § 3 KK), jeśli znalazca
 działa z ZAMIAREM zatrzymania rzeczy dla siebie zamiast wypełnienia
 obowiązków ustawowych.
 
@@ -386,6 +401,5 @@ RÓWNOLEGLE.
   172-176 KC, kryteria dobrej/złej wiary, doliczanie posiadania,
   ograniczenie rolne (art. 172 §3), orzecznictwo SN (I CKN 430/98,
   IV CSK 117/12).
-- ⚠️ Odnotowana rozbieżność źródeł co do progu przy doliczaniu
-  posiadania poprzednika w złej wierze (20 vs 30 lat) — wymaga
-  ostatecznej weryfikacji w ELI (RZĄD 1).
+- Próg przy doliczaniu posiadania poprzednika w złej wierze: 30 lat
+  (art. 176 § 1 KC, ELI DU/2026/795).

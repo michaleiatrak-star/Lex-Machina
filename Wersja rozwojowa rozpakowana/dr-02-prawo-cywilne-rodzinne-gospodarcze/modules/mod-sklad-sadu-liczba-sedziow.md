@@ -26,7 +26,8 @@ ZASADA (art. 47 §1 KPC): w PIERWSZEJ instancji sąd rozpoznaje sprawy
   inaczej.
 
 ⭐⭐ SKŁAD: JEDEN SĘDZIA + DWÓCH ŁAWNIKÓW (art. 47 §2 KPC) — ZAMKNIĘTY
-  KATALOG kategorii spraw (jedyne sytuacje w KPC z udziałem ławników):
+  KATALOG spraw procesowych; w nieprocesie taki sam skład mają w I
+  instancji sprawy O PRZYSPOSOBIENIE (art. 509 KPC):
 
   1) SPRAWY Z ZAKRESU PRAWA PRACY:
      a) ustalenie ISTNIENIA lub TREŚCI stosunku pracy, NAWIĄZANIE
@@ -39,7 +40,8 @@ ZASADA (art. 47 §1 KPC): w PIERWSZEJ instancji sąd rozpoznaje sprawy
      d) naruszenie ZASADY RÓWNEGO TRAKTOWANIA w zatrudnieniu
      e) odszkodowanie/zadośćuczynienie z tytułu MOBBINGU
      f) naruszenie DÓBR OSOBISTYCH i roszczenia z tym związane — art. 47 § 2 pkt 1 lit. d,
-        od 5.11.2026 (Dz.U. 2026 poz. 1046)
+        od 5.11.2026 (Dz.U. 2026 poz. 1046); sprawy wszczęte i niezakończone przed
+        tą datą — KPC w brzmieniu dotychczasowym (art. 5 tej ustawy), bez ławników z lit. d
   2) SPRAWY ZE STOSUNKÓW RODZINNYCH:
      a) ROZWÓD
      b) SEPARACJA
@@ -66,6 +68,10 @@ ZASADA (art. 47 §1 KPC): w PIERWSZEJ instancji sąd rozpoznaje sprawy
   ZASADY, w składzie **JEDNEGO SĘDZIEGO** — TO RADYKALNA zmiana
   względem WCZEŚNIEJSZEGO stanu (uchylony art. 367 §3 KPC wymagał
   DOMYŚLNIE 3 sędziów w apelacji)
+  ⚠️ ZAŻALENIA „POZIOME” — TRZECH SĘDZIÓW: do innego składu sądu I
+    instancji (art. 394¹ᵃ §1²), do innego składu sądu II instancji
+    (art. 394² §1³), w egzekucji do sądu, który wydał postanowienie
+    (art. 767⁴ §1¹); odrzucenie takiego zażalenia z art. 394¹ᵃ i 394² — 1 sędzia
   ⭐ WYJĄTEK: TRZECH SĘDZIÓW w apelacji (art. 367¹ §1): pkt 1 — prawa
     majątkowe, gdy wartość przedmiotu zaskarżenia choćby w jednej
     apelacji przekracza milion złotych; pkt 2 — sprawy rozpoznawane w I
@@ -95,11 +101,14 @@ ZASADA (art. 47 §1 KPC): w PIERWSZEJ instancji sąd rozpoznaje sprawy
     prawne — PRZEDSTAWIA zagadnienie prawne SKŁADOWI POWIĘKSZONEMU
     (7 sędziów) w celu podjęcia UCHWAŁY — TAKA uchwała 7 sędziów
     MOŻE otrzymać MOC ZASADY PRAWNEJ, wiążącej dla przyszłych
-    składów SN (do czasu ewentualnej zmiany przez KOLEJNY skład
-    powiększony/pełny skład Izby)
+    składów SN (art. 87 §1 USN — z mocy
+    postanowienia składu 7; odstąpienie: uchwała składu całej izby, art. 88 §1 USN)
   → ⭐ NAJWYŻSZY POZIOM — PEŁNY SKŁAD IZBY (LUB połączone izby): dla
     zagadnień o NAJWIĘKSZEJ doniosłości — RZADKO stosowany,
     zarezerwowany dla kwestii SYSTEMOWYCH
+  ⚠️ SKARGA NADZWYCZAJNA (poza KPC): 2 sędziów SN + 1 ławnik SN (art. 94
+    §1 USN); gdy w toku postępowania orzekał SN — 5 sędziów SN + 2
+    ławników SN (art. 94 §2 USN, t.j. Dz.U. 2024 poz. 622)
   ⚠️ W KPC NIE ZIDENTYFIKOWANO odrębnego, STAŁEGO składu "5
     sędziów" (w przeciwieństwie do KPK, patrz sekcja 2 niżej) —
     droga eskalacji w SN idzie WPROST od 3 do 7 sędziów (bez
@@ -132,20 +141,26 @@ ZASADA (art. 28 §1 KPK): NA ROZPRAWIE GŁÓWNEJ sąd orzeka w składzie
 ⭐⭐ SKŁAD: DWÓCH SĘDZIÓW + TRZECH ŁAWNIKÓW (art. 28 §4 KPK) — W
   SPRAWACH O PRZESTĘPSTWA, za które ustawa PRZEWIDUJE KARĘ
   DOŻYWOTNIEGO POZBAWIENIA WOLNOŚCI — NAJSZERSZY skład w I instancji
-  KPK, zarezerwowany dla NAJPOWAŻNIEJSZYCH zbrodni (zabójstwo
-  kwalifikowane i podobne)
+  KPK; decyduje zagrożenie ustawowe, a nie żądana kara, więc obejmuje
+  także zabójstwo typu podstawowego (art. 148 §1 KK)
 
 ⭐⭐⭐ APELACJA I KASACJA — TRZECH SĘDZIÓW jako ZASADA (art. 29 §1
   KPK): NA ROZPRAWIE APELACYJNEJ i KASACYJNEJ sąd orzeka w składzie
   TRZECH SĘDZIÓW, JEŻELI ustawa NIE STANOWI inaczej — TO ODWROTNIE
   niż w KPC (gdzie po reformie apelacja to domyślnie 1 sędzia) — W
   KARNYM apelacja/kasacja to WCIĄŻ DOMYŚLNIE skład kolegialny 3-osobowy
+  ⚠️ WYJĄTEK — JEDEN SĘDZIA na rozprawie odwoławczej (art. 449 §2 KPK):
+  gdy postępowanie przygotowawcze zakończyło się w formie dochodzenia
+  oraz w sprawach z oskarżenia prywatnego, chyba że zaskarżone
+  orzeczenie wydano w składzie innym niż jednoosobowy
+  ⚠️ KASACJA od orzeczenia SN — 7 sędziów; od wydanego przez SN
+  jednoosobowo — 3 sędziów (art. 534 §2 KPK)
 
 ⭐⭐⭐⭐ SKŁAD 5 SĘDZIÓW — JEDYNA STAŁA SYTUACJA TAKIEGO SKŁADU W
   POLSKIM PROCESIE KARNYM/CYWILNYM (odpowiedź na pytanie
   użytkownika): APELACJĘ LUB KASACJĘ od WYROKU orzekającego KARĘ
-  DOŻYWOTNIEGO POZBAWIENIA WOLNOŚCI, ALBO WNOSZĄCĄ o wymierzenie
-  TAKIEJ kary (czyli RÓWNIEŻ apelacja PROKURATORA/oskarżyciela
+  DOŻYWOTNIEGO POZBAWIENIA WOLNOŚCI, ALBO APELACJĘ (nie kasację)
+  WNOSZĄCĄ o wymierzenie TAKIEJ kary (apelacja PROKURATORA/oskarżyciela
   domagająca się ZAOSTRZENIA wyroku DO dożywocia) — ROZPOZNAJE sąd w
   składzie **PIĘCIU SĘDZIÓW**
   ⭐ LOGIKA SYSTEMOWA: to NAJWYŻSZY, "podwójnie wzmocniony" skład w
@@ -156,18 +171,22 @@ ZASADA (art. 28 §1 KPK): NA ROZPRAWIE GŁÓWNEJ sąd orzeka w składzie
     dożywociem MAJĄ JUŻ najszerszy możliwy skład (2 sędziów + 3
     ławników, art. 28 §4)
 
-⚠️ NIE MYLIĆ z inną, ODRĘBNĄ instytucją — SKŁAD POWIĘKSZONY SN (5
-  LUB 7 sędziów) do rozstrzygania ZAGADNIEŃ PRAWNYCH (analogicznie
+⚠️ NIE MYLIĆ z inną, ODRĘBNĄ instytucją — SKŁAD POWIĘKSZONY SN
+  (7 sędziów, art. 82 §1 i art. 83 §1 USN) do rozstrzygania ZAGADNIEŃ PRAWNYCH (analogicznie
   do mechanizmu opisanego w sekcji 1 dla KPC) — TO SĄ RÓŻNE
   mechanizmy: skład 5 sędziów w art. 29 §2 KPK dotyczy KONKRETNEJ,
-  MERYTORYCZNEJ apelacji/kasacji w sprawie o dożywocie w SĄDZIE
-  APELACYJNYM, NIE uchwały SN w trybie odpowiedzi na zagadnienie
+  MERYTORYCZNEJ apelacji/kasacji w sprawie o dożywocie (apelacja — sąd
+  apelacyjny, kasacja — SN), NIE uchwały SN w trybie odpowiedzi na zagadnienie
   prawne
 
 ⭐ POSIEDZENIA (poza rozprawą) — DOMYŚLNIE JEDNOOSOBOWO: na
-  posiedzeniu sąd ORZEKA jednoosobowo, JEŻELI ustawa NIE STANOWI
-  inaczej (analogiczna zasada do KPC — posiedzenia niejawne z
-  reguły NIE wymagają pełnego składu)
+  posiedzeniu sąd ORZEKA jednoosobowo, chyba że ustawa stanowi inaczej
+  albo prezes sądu zarządzi 3 sędziów (art. 30 §1 KPK); sąd ODWOŁAWCZY
+  na posiedzeniu — 3 sędziów, gdy zaskarżone orzeczenie wydano w
+  składzie innym niż jednoosobowy albo zarządzi tak prezes (art. 30 §2);
+  3 sędziów także z przepisów szczególnych, np. zażalenie na
+  postanowienie sądu w przedmiocie środka zapobiegawczego (art. 254 §3),
+  wznowienie postępowania (art. 544)
 
 Potwierdzone w 8+ zgodnych, jednolitych źródłach (arslege.pl
 [dosłowny tekst Dz.U. 2026 poz. 490 t.j.], lexlege.pl, legalhelp.pl
@@ -181,7 +200,10 @@ Potwierdzone w 8+ zgodnych, jednolitych źródłach (arslege.pl
 |---|---|---|
 | KPC I inst.  | Zasada ogólna                                | 1 sędzia                 |
 | KPC I inst.  | Praca (art. 47 §2 pkt 1 lit. a–d; lit. d od 5.11.2026) / rodzinne (pkt 2 lit. a–d) | 1 sędzia + 2 ławników    |
+| KPC I inst.  | Przysposobienie (art. 509)                   | 1 sędzia + 2 ławników    |
 | KPC I inst.  | Zarządzenie prezesa (art. 47 §4: zawiłość/precedens) | 3 sędziów          |
+| KPC zażalenie | Zasada ogólna (art. 397 §1)                 | 1 sędzia                 |
+| KPC zażalenie | „Poziome” (art. 394¹ᵃ, 394², 767⁴ §1¹)      | 3 sędziów                |
 | KPC apelacja | Zasada ogólna (po reformie art. 367¹)        | 1 sędzia                 |
 | KPC apelacja | art. 367¹ §1 pkt 1–3 (WPZ > 1 mln zł, SO w I inst., art. 47 §4) | 3 sędziów |
 | KPC apelacja | Decyzja prezesa sądu (zawiłość/precedens)     | 3 sędziów (uznaniowo)    |
@@ -194,7 +216,8 @@ Potwierdzone w 8+ zgodnych, jednolitych źródłach (arslege.pl
 | KPK rozprawa | Szczególna zawiłość/waga (uznaniowo)          | 3 sędziów LUB 1+2 ławn.  |
 | KPK rozprawa | Zagrożenie karą dożywocia                     | 2 sędziów + 3 ławników   |
 | KPK apelacja/kasacja | Zasada ogólna                         | 3 sędziów                |
-| KPK apelacja/kasacja | ⭐ Wyrok/żądanie kary dożywocia        | ⭐⭐⭐ 5 SĘDZIÓW           |
+| KPK apelacja | Dochodzenie / oskarżenie prywatne, I inst. jednoosobowo (art. 449 §2) | 1 sędzia |
+| KPK apelacja/kasacja | ⭐ Od wyroku z karą dożywocia; apelacja żądająca tej kary | ⭐⭐⭐ 5 SĘDZIÓW |
 ```
 
 ## CROSS-REFERENCJE

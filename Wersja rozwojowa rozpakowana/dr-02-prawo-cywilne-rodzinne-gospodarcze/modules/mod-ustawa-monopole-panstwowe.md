@@ -29,7 +29,7 @@ Rozgraniczenie: monopol państwowy = wyłączność ustanowiona ustawą; pozycja
 | Konstytucja art. 227 ust. 1 | NBP — wyłączne prawo emisji pieniądza oraz ustalania i realizowania polityki pieniężnej | |
 | ustawa o NBP art. 4 | NBP — wyłączne prawo emitowania znaków pieniężnych RP | emisja (władztwo) ≠ fizyczna produkcja |
 
-Wykładnia monopolu — ścisła (wyjątek od art. 22). Orzecznictwo TK (np. SK 35/08 z 19.01.2010 — według poprzedniej wersji modułu) — snapshot; sprawdź w otk.trybunal.gov.pl przed powołaniem.
+Wykładnia monopolu — ścisła (wyjątek od art. 22). Uwaga: wyrok TK SK 35/08 z 19.01.2010 (powoływany w poprzedniej wersji modułu) dotyczy art. 22 Konstytucji na tle skreślenia z listy pilotów morskich, a nie monopolu — nie powołuj go jako orzeczenia o monopolu.
 
 ---
 
@@ -42,7 +42,7 @@ Wykładnia monopolu — ścisła (wyjątek od art. 22). Orzecznictwo TK (np. SK 
 | art. 5 ust. 1b | **urządzanie gier hazardowych przez Internet** objęte monopolem — z wyjątkiem zakładów wzajemnych i loterii promocyjnych | np. kasyno internetowe = monopol, nie koncesja |
 | art. 5 ust. 1c | automaty poza kasynem — wyłącznie w salonach gier na automatach | |
 | art. 5 ust. 2 | wykonywanie monopolu należy do **ministra właściwego do spraw aktywów państwowych**, który tworzy jednoosobowe spółki Skarbu Państwa (w porozumieniu z ministrem finansów) | nie Prezes Rady Ministrów; podmiot wykonujący w praktyce — sprawdź aktualny stan (np. KRS) |
-| art. 5 ust. 3 | do działalności monopolowej nie stosuje się przepisów o ochronie konkurencji | |
+| art. 5 ust. 3 | do działalności z ust. 1 nie stosuje się przepisów o ochronie konkurencji | wyłączenie obejmuje tylko ochronę konkurencji (przepisy o ochronie konsumentów nadal stosuje się) i odsyła tylko do ust. 1, nie do ust. 1b (Internet) |
 | art. 6 ust. 1–3 | poza monopolem: kasyno (koncesja), bingo pieniężne (zezwolenie), zakłady wzajemne (zezwolenie, także online) | ust. 5: tylko S.A. lub sp. z o.o. z siedzibą w RP; ust. 6: wymogi co do udziałowców (UE/EFTA) |
 
 Zgodność monopolu z prawem UE (swoboda usług) — sprawdź orzecznictwo TSUE przy sprawie transgranicznej (`orzeczenia-sadowe-v2`, DR-14).

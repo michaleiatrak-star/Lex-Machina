@@ -24,11 +24,14 @@ PRZESŁANKA: brak ODPOWIEDNIEGO dostępu do drogi publicznej LUB do
   budynków gospodarskich należących do nieruchomości — "odpowiedni"
   NIE oznacza "jakikolwiek" — dostęp NIEDOGODNY/nieproporcjonalnie
   utrudniony TEŻ może uzasadniać żądanie
+ODPŁATNOŚĆ: ustanowienie ZA WYNAGRODZENIEM dla właścicieli gruntów
+  obciążonych (§ 1); żądać może WŁAŚCICIEL, a SAMOISTNY POSIADACZ — tylko
+  służebności OSOBISTEJ (art. 146)
 PRZEBIEG: z uwzględnieniem POTRZEB nieruchomości bez dostępu ORAZ
   NAJMNIEJSZEGO obciążenia gruntów sąsiednich — DWA kryteria
-  RÓWNOWAŻONE, nie hierarchiczne
+  RÓWNOWAŻONE, nie hierarchiczne; nadto interes społeczno-gospodarczy (§ 3)
 SZCZEGÓLNY PRZYPADEK: jeśli potrzeba drogi wynika ZE SPRZEDAŻY
-  gruntu (podział działki), a strony się NIE POROZUMIEJĄ — SĄD
+  gruntu LUB INNEJ czynności prawnej (np. podział działki), a strony się NIE POROZUMIEJĄ — SĄD
   W MIARĘ MOŻLIWOŚCI prowadzi drogę PRZEZ GRUNTY będące przedmiotem
   TEJ WŁAŚNIE czynności (nie przez zupełnie inne, przypadkowe
   działki sąsiednie)
@@ -39,7 +42,8 @@ SZCZEGÓLNY PRZYPADEK: jeśli potrzeba drogi wynika ZE SPRZEDAŻY
   (A) WYGAŚNIĘCIE Z MOCY PRAWA (art. 293 KC) — BEZ ORZECZENIA SĄDU:
       służebność WYGASA SAMA, jeśli uprawniony NIE WYKONYWAŁ jej
       przez **10 LAT** — logika: skoro nie korzysta, znaczy że
-      NIE JEST konieczna
+      NIE JEST konieczna (służebność polegająca na NIECZYNIENIU — tylko
+      gdy od 10 lat istnieje stan sprzeczny z jej treścią, § 2)
       ⚠️ PUŁAPKA PRAKTYCZNA: jeśli służebność jest WPISANA do
       księgi wieczystej — SAMO wygaśnięcie NIE WYSTARCZY —
       KONIECZNE jest OSOBNE powództwo o UZGODNIENIE treści KW z
@@ -132,7 +136,10 @@ odesłanie bez treści art. 305²-3054):
   □ ⚠️ **Termin przedawnienia roszczenia o wynagrodzenie za bezumowne
     korzystanie (art. 224-225 KC w zw. z art. 3054)** — ogólny termin z
     art. 118 KC: **6 lat**, a dla świadczeń okresowych i roszczeń związanych z
-    działalnością gospodarczą **3 lata** — koniec na ostatni dzień roku kalendarzowego — ⚠️ NIE
+    działalnością gospodarczą **3 lata** — koniec na ostatni dzień roku kalendarzowego; roszczenia
+    przeciw samoistnemu posiadaczowi przedawniają się najpóźniej z upływem ROKU od ZWROTU rzeczy
+    (art. 229 § 1 KC); posiadacz w DOBREJ wierze płaci dopiero od wiadomości o wytoczeniu
+    powództwa o wydanie (art. 224) — ⚠️ NIE
     zweryfikowane źródłowo w tej sesji, czy orzecznictwo SN kwalifikuje
     to roszczenie jako jednorazowe czy okresowe (różnica wpływa na
     sposób liczenia biegu terminu przy wieloletnim, ciągłym bezumownym
@@ -156,13 +163,15 @@ STOSUJE SIĘ WPROST tylko do elektryczności/gazu/wody/ciepła.**
      telekomunikacyjnych (t.j. Dz.U. 2026 poz. 562) — odrębny tryb dostępu, dwa reżimy:
      - **art. 30** — obowiązek zapewnienia dostępu do nieruchomości, w tym budynku i punktu
        styku, w celu doprowadzenia lub wykonania szybkiej sieci i zapewnienia telekomunikacji
-       w tym budynku; warunki, koszty i zakaz uzależniania dostępu — odczytaj ust. 3 i n.
+       w tym budynku; dostęp jest **NIEODPŁATNY** (ust. 3a), koszty udostępnienia i przywrócenia
+       stanu ponosi przedsiębiorca (ust. 3b); dostępu nie wolno uzależniać od odpłatnej
+       służebności przesyłu (ust. 5g)
      - **art. 33** — pozostałe przypadki (umieszczenie elementów sieci na nieruchomości):
        dostęp jest co do zasady **ODPŁATNY** (ust. 2), chyba że umowa stanowi inaczej (wyjątek
        ustawowy: punkty dostępu bliskiego zasięgu na obszarze kolejowym). Termin zawarcia
        umowy: 30 dni od wniosku operatora (ust. 3); umowa jest podstawą wpisu w KW (ust. 3a)
-  ⛔ Nie twierdź, że operator w trybie megaustawy nigdy nie płaci — brak odpłatności nie
-  wynika z art. 33. Najpierw ustal, czy chodzi o sieć w budynku (art. 30), czy o kabel lub
+  ⛔ Nie twierdź, że operator w trybie megaustawy nigdy nie płaci — nieodpłatny jest tylko
+  dostęp z art. 30, nie z art. 33. Najpierw ustal, czy chodzi o sieć w budynku (art. 30), czy o kabel lub
   słup na gruncie (art. 33).
 □ **Ustawa Prawo telekomunikacyjne — ⛔ UCHYLONA, ZASTĄPIONA 10.11.2024
   r.** przez **ustawę z 12.07.2024 — Prawo komunikacji elektronicznej**
@@ -184,10 +193,11 @@ STOSUJE SIĘ WPROST tylko do elektryczności/gazu/wody/ciepła.**
   gaz, ciepło, wodociągi), decyzja ZASTĘPUJE zgodę właściciela na wejście
   i budowę — ALE **w każdym przypadku wiąże się z wynagrodzeniem/
   odszkodowaniem** (na drodze administracyjnej lub przez dalsze
-  negocjacje/zaskarżenie), NIGDY nie jest darmowa jak Megaustawa dla
-  telekomunikacji. Osobno: art. 124 ust. 6 UGN daje przedsiębiorstwu
-  prawo wejścia na grunt sąsiedni w celu KONSERWACJI/USUNIĘCIA AWARII już
-  istniejących urządzeń — NIEZALEŻNIE od legalności ich pierwotnego
+  negocjacje/zaskarżenie; art. 128 ust. 4 UGN), inaczej niż nieodpłatny
+  dostęp do budynku z art. 30 megaustawy. Osobno: art. 124 ust. 6 UGN daje przedsiębiorstwu
+  prawo wejścia na nieruchomość w celu PRZEBUDOWY/KONSERWACJI/USUNIĘCIA AWARII
+  urządzeń z art. 124 ust. 1, a gdy właściciel odmawia — decyzja starosty z art. 124b
+  (do 6 miesięcy, za odszkodowaniem) — NIEZALEŻNIE od legalności ich pierwotnego
   posadowienia (czyli nawet urządzenie postawione bez tytułu prawnego
   wciąż daje przedsiębiorcy prawo dostępu do bieżącej naprawy, co NIE
   jest tym samym co legalizacja stanu prawnego samego urządzenia).
@@ -207,7 +217,7 @@ STOSUJE SIĘ WPROST tylko do elektryczności/gazu/wody/ciepła.**
   nad- i podziemne, szafy/słupki telekomunikacyjne, studzienki
   teletechniczne (opłata od wniosku o wpis służebności przesyłu na rzecz przedsiębiorcy
   telekomunikacyjnego: **40 zł**; o wpis z art. 30 ust. 5a i art. 33 ust. 3a megaustawy:
-  **30 zł** — art. 43 UKSC, t.j. Dz.U. 2025 poz. 1228). ⭐ **Światłowód formalnie MIEŚCI SIĘ w tym samym
+  **30 zł** — art. 43a UKSC, t.j. Dz.U. 2025 poz. 1228). ⭐ **Światłowód formalnie MIEŚCI SIĘ w tym samym
   katalogu art. 49 §1 KC** ("inne podobne urządzenia") — podlega
   identycznemu reżimowi wynagrodzenia jak inne media, NIEZALEŻNIE od
   dodatkowej, równoległej ścieżki z Megaustawy opisanej wyżej (operator
@@ -300,7 +310,10 @@ CO TO OZNACZA W PRAKTYCE: przedsiębiorstwa przesyłowe (energetyczne,
 ⭐ REALNE, JUŻ ZACHODZĄCE SKUTKI (potwierdzone w 6+ źródłach z 2026 r.):
   → WZNOWIENIA POSTĘPOWAŃ: właściciele, którzy PRZEGRALI wcześniej
     sprawę o ustanowienie służebności (bo sąd uznał zasiedzenie) —
-    MOGĄ żądać wznowienia na podstawie art. 401¹ KPC
+    MOGĄ żądać wznowienia na podstawie art. 401¹ KPC — w terminie
+    **3 MIESIĘCY** od wejścia w życie orzeczenia TK (art. 407 § 2; ustal
+    datę i sposób ogłoszenia wyroku) i co do zasady nie później niż
+    **10 LAT** od uprawomocnienia się orzeczenia (art. 408)
   → JUŻ POJAWIAJĄ SIĘ pierwsze KORZYSTNE dla właścicieli orzeczenia
     po wznowieniu
   → MOŻLIWOŚĆ dochodzenia REKOMPENSATY za CAŁY okres bezprawnego
