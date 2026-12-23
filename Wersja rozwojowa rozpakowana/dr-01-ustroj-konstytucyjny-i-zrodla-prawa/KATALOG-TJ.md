@@ -2,7 +2,7 @@
 
 <!-- mapy_tj:start -->
 
-## Obowiązujące teksty jednolite — DR-01 (82)
+## Obowiązujące teksty jednolite — DR-01 (79)
 
 Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite z ELI przypisane do tej dziedziny (nagłówki **Akt:** modułów oraz katalog ELI), w konwencji modułów. Indeks core-law (RAG) czyta ten plik; routing modułów — tylko MAPA-AKTOW. Brzmienie przepisu zawsze z ELI.
 
@@ -13,8 +13,6 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | Konstytucja —  | Dz.U. 1997 poz. 483 (akt pierwotny, bez t.j.); zm. po t.j.: 2006/1471 od 2006-11-07, 2009/946 od 2009-10-21 | mod-Konstytucja-TK-skarga-konstytucyjna, mod-stany-nadzwyczajne-sytuacje-kryzysowe, mod-ustawa-KRS-i-ustroj-wladzy, mod-ustawa-partie-polityczne-referendum, mod-EKPC-ETPC-prawa-czlowieka, mod-KPP-karta-praw-podstawowych-UE, mod-NATO-umowy-miedzynarodowe, mod-ONZ-pakty-prawa-czlowieka, mod-TFUE-TUE-prawo-pierwotne-UE, mod-konwencja-genewska-uchodzcy-1951-protokol-1967, mod-konwencje-wiedenskie-dyplomatyczne-konsularne, mod-maly-ruch-graniczny | nagłówek modułu |
 | O godle, barwach i hymnie Rzeczypospolitej Polskiej oraz o pieczęciach państwowych | Dz.U. 2025 poz. 299 t.j. | — | tytuł (heurystyka) |
 | O orderach i odznaczeniach | Dz.U. 2023 poz. 2053 t.j. | — | tytuł (heurystyka) |
-| O Rzeczniku Praw Dziecka | Dz.U. 2023 poz. 292 t.j. | — | tytuł (heurystyka) |
-| O Rzeczniku Praw Obywatelskich | Dz.U. 2024 poz. 1264 t.j. | — | tytuł (heurystyka) |
 | O Trybunale Stanu | Dz.U. 2022 poz. 762 t.j.; zm. po t.j.: 2024/95 od 2024-01-26 | — | tytuł (heurystyka) |
 | PUSA — Prawo o ustroju sądów administracyjnych | Dz.U. 2024 poz. 1267 t.j. | mod-PUSA-current-state-COV | nagłówek modułu |
 | PUSP — Prawo o ustroju sądów powszechnych | Dz.U. 2024 poz. 334 t.j.; zm. po t.j.: 2024/1907 od 2025-01-01, 2025/526 od 2025-05-07, 2025/820 od 2025-07-25, 2025/1609 od 2025-12-09, 2025/1172 od 2026-03-01, 2025/1178 od 2026-03-01, 2026/370 od 2026-04-03, 2026/1621 od 2026-12-19, 2026/26 [OD 2027-01-01: 2026/26], 2026/1123 [OD 2028-01-01: 2026/1123] | mod-USP-ustroj-sadow-powszechnych, mod-KPC-arbitraz-mediacja-ADR, mod-KPC-biegli-sadowi-opinie, mod-KSCU-koszty-sadowe-i-pomoc-prawna, mod-PrProkuratura-organy-ochrony-prawa, mod-ustawa-adwokatura, mod-ustawa-odpowiedzialnosc-dyscyplinarna-zawodow, mod-ustawa-rzecznicy-patentowi-zawod, mod-ustawa-sedziowie-referendarze-kuratorzy, mod-wlasciwosc-miejscowa-sadow-powszechnych | nagłówek modułu |
@@ -50,7 +48,6 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | Rozporządzenie Ministra Sprawiedliwości — w sprawie stażu asystenckiego | Dz.U. 2021 poz. 687 t.j. | — | podstawa prawna: PUSP |
 | Rozporządzenie Ministra Sprawiedliwości — w sprawie szczegółowych czynności sądów w sprawach z zakresu międzynarodowego postępowania cywilnego oraz karnego w stosunkach międzynarodowych | Dz.U. 2025 poz. 597 t.j. | — | podstawa prawna: PUSP |
 | Rozporządzenie Ministra Sprawiedliwości — w sprawie szczegółowych zasad prowadzenia gospodarki finansowej i działalności inwestycyjnej sądów powszechnych | Dz.U. 2021 poz. 1575 t.j. | — | podstawa prawna: PUSP |
-| Rozporządzenie Ministra Sprawiedliwości — w sprawie ustalenia siedzib i obszarów właściwości sądów apelacyjnych, sądów okręgowych i sądów rejonowych oraz zakresu rozpoznawanych przez nie spraw | Dz.U. 2026 poz. 492 t.j.; zm. po t.j.: 2026/1448 [OD 2027-01-01: 2026/1448] | — | podstawa prawna: PUSP |
 | Rozporządzenie Ministra Sprawiedliwości — w sprawie utworzenia Sądu Okręgowego w Sosnowcu | Dz.U. 2022 poz. 2181 t.j. | — | podstawa prawna: PUSP |
 | Rozporządzenie Ministra Sprawiedliwości — w sprawie utworzenia Sądu Rejonowego w Czeladzi | Dz.U. 2023 poz. 1925 t.j. | — | podstawa prawna: PUSP |
 | Rozporządzenie Ministra Sprawiedliwości — w sprawie wynagrodzenia dyrektora sądu i zastępcy dyrektora sądu | Dz.U. 2023 poz. 2376 t.j. | — | podstawa prawna: PUSP |

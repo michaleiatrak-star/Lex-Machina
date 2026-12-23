@@ -1,5 +1,6 @@
 # CHANGELOG — audyt-systemu-v4
 
+- 6.317 (2026-12-23): automatyczna aktualizacja numerów t.j. z ELI 2026-12-23: Ministra Spraw Wewnętrznych i Administracji w sprawie powołania Komisji Heraldyc 2022/1400 → 2026/1767; Prawo łowieckie 2023/1082 → 2025/539; o Służbie Ochrony Państwa 2025/34 → 2026/1761 (sam numer t.j.; treść przepisów nie porównywana)
 - 6.316 (2026-12-23): W-6: 2026/1646 (USGr, PRD, UBiA, UCudz) w mocy od 2026-12-23; inspekcja dzienna jako podgląd w otwartych PR
 - 6.315 (2026-12-23): Orzeczenia SN sprawdzone w pełnych tekstach z API SN: poprawione tezy, daty i cytaty
 - 6.314 (2026-12-23): Zmiany po t.j. odnotowane w nagłówkach: 2026/1077, 2026/1605, 2026/1728 (ELI 2026-12-23)

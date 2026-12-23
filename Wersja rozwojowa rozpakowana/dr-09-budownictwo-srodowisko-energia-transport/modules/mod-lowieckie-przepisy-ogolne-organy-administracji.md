@@ -29,7 +29,7 @@ izbowe (Zarząd Okręgowy PZŁ Włocławek, kpodr.pl).
 > wyszukiwania pojawiły się DWIE rozbieżne wersje art. 7:
 > - starsza: *"administrację w zakresie łowiectwa sprawują **wojewodowie**"*
 >   (źródło: gov.pl attachment — tekst o nieustalonej dacie stanu prawnego,
->   sprzed 1.01.2006; t.j. **Dz.U. 2023 poz. 1082** ma już brzmienie aktualne);
+>   sprzed 1.01.2006; t.j. **Dz.U. 2025 poz. 539** ma już brzmienie aktualne);
 > - aktualna: *"administrację w zakresie łowiectwa sprawuje **samorząd
 >   województwa** jako zadanie z zakresu administracji rządowej"*.
 >
