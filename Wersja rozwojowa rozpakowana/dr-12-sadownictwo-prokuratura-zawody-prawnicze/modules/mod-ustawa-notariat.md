@@ -43,7 +43,7 @@ Postępowanie dyscyplinarne notariuszy — Prawo o notariacie, Rozdział 6
     przez Walne Zgromadzenie notariuszy danej izby na 3-letnią kadencję)
   → II instancja (odwoławcza): WYŻSZY SĄD DYSCYPLINARNY
   → Rzecznik Dyscyplinarny Notariatu — wszczyna i prowadzi dochodzenie
-    dyscyplinarne (art. 70 i nast.)
+    dyscyplinarne (art. 55); przedawnienie — 5 lat (art. 52)
   → Pomocniczo stosuje się przepisy postępowania karnego
   → Kasacja do Sądu Najwyższego możliwa w określonych przypadkach (art. 63a-63c)
   ✅ VER: 2026-07-02 (zadanie specjalne, na żądanie użytkownika)
@@ -69,7 +69,7 @@ KC art. 158 — obowiązkowa forma notarialna przeniesienia własności nierucho
    - testament notarialny (art. 950 KC),
    - pełnomocnictwo do czynności wymagającej formy notarialnej.
 2. Akt notarialny = tytuł egzekucyjny po nadaniu klauzuli (art. 777 KPC).
-3. Notariusz MOŻE odmówić czynności sprzecznej z prawem (art. 81 p.n.).
+3. Notariusz MA OBOWIĄZEK odmówić czynności sprzecznej z prawem (art. 81 p.n.).
 4. Odpowiedzialność cywilna notariusza: za szkodę z niezgodnego z prawem działania.
 5. OC: obowiązkowe — suma gwarancyjna: weryfikuj aktualne rozp. MS.
 6. Taksa: maksymalna wg rozporządzenia MS — ZAWSZE weryfikuj przed podaniem.
@@ -106,7 +106,7 @@ Kwalifikacja: ważność aktu / tytuł egzekucyjny / odmowa / odpowiedzialność
   ↓
 Właściwy organ: notariusz / Minister Sprawiedliwości / sąd cywilny / organ dyscyplinarny
   ↓
-Środek zaskarżenia: zaskarżenie odmowy (14 dni — weryfikuj) / powództwo / skarga
+Środek zaskarżenia: zażalenie na odmowę — tydzień, do SO za pośrednictwem notariusza (art. 83 § 1) / powództwo / skarga
   ↓
 Walidacja formalna: prawo-polskie-v2/krajowe/shared/FORMAL-CHECK.md + shared/WARUNKI-SKUTECZNOSCI.md
   ↓
@@ -119,7 +119,7 @@ Strategia: ostrożny / ofensywny / eskalacyjny
 
 ```text
 □ prawidłowy tryb i organ
-□ termin na zaskarżenie odmowy notariusza (weryfikuj w ELI (RZĄD 1))
+□ zażalenie na odmowę: tydzień od doręczenia uzasadnienia, a bez żądania uzasadnienia — od dowiedzenia się o odmowie (art. 83 § 1)
 □ legitymacja strony
 □ żądanie możliwe prawnie
 □ fakty powiązane z normą
@@ -251,4 +251,4 @@ opłata wieczystoksięgowa z art. 42–46 KSCU) — odrębne tytuły, nie częś
 **Status:** moduł klasy kancelaryjnej — poziom DR-03
 **Data weryfikacji:** 2026-06-06
 **Zasada:** Każde brzmienie przepisu przed powołaniem → isap.sejm.gov.pl
-**⚠️ UWAGA:** Prawo o notariacie nie ma nowego t.j. — weryfikuj każdą nowelizację osobno w ISAP.
+**Publikator:** t.j. Dz.U. 2026 poz. 614 — późniejsze nowelizacje sprawdź w ELI.

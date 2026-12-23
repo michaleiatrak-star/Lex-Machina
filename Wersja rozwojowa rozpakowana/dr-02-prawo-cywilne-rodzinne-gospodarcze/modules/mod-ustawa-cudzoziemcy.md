@@ -54,9 +54,9 @@
 
 ---
 
-## PRACA CUDZOZIEMCÓW — NOWA USTAWA OD 01.06.2025
+## PRACA CUDZOZIEMCÓW — USTAWA OBOWIĄZUJĄCA OD 01.06.2025
 
-> **Podstawa:** Ustawa o warunkach dopuszczalności powierzania pracy cudzoziemcom — Dz.U. 2025 poz. 621
+> **Podstawa:** Ustawa o warunkach dopuszczalności powierzania pracy cudzoziemcom — t.j. Dz.U. 2026 poz. 1603
 
 ```
 KLUCZOWE ZMIANY od 01.06.2025:
@@ -64,15 +64,17 @@ KLUCZOWE ZMIANY od 01.06.2025:
   → Zastępuje przepisy o zezwoleniach z ustawy o promocji zatrudnienia
 
 KARY DLA PRACODAWCY za nielegalne zatrudnienie:
-  → NIE mniej niż 3 000 zł za każdego nielegalnie zatrudnionego cudzoziemca
-  → MAX 50 000 zł (łącznie)
-  → Inspektorzy pracy: mandat do 10 000 zł
+  → Grzywna 3 000–50 000 zł za nielegalne powierzenie pracy (art. 84 ust. 1); cudzoziemiec —
+    od 1 000 zł (ust. 2)
+  → 6 000–50 000 zł: wprowadzenie w błąd, wyzyskanie błędu lub zależności, żądanie korzyści
+    (ust. 3–5)
+  → Wysokość mandatu i sposób liczenia grzywny przy wielu cudzoziemcach odczytaj z art. 84 i KPSW
 
 Zwolnienie z zezwolenia na pracę:
   → Obywatele UE/EOG/Szwajcarii
   → Absolwenci polskich uczelni (dziennych studiów)
   → Posiadacze Karty Polaka
-  → inne zwolnienia — weryfikuj aktualny art. 3 ustawy Dz.U. 2025 poz. 621 w ELI (RZĄD 1)
+  → inne zwolnienia — art. 3 ustawy (t.j. Dz.U. 2026 poz. 1603)
 ```
 
 ---
@@ -88,7 +90,7 @@ Decyzja Urzędu Wojewódzkiego (UW)
 
 Szef Urzędu ds. Cudzoziemców (SZUSC)
   ↓ Skarga do WSA — TERMIN: 30 dni od doręczenia decyzji SZUSC
-    → Art. 54 §1 PPSA (Dz.U. 2026 poz. 143 t.j.)
+      → Art. 53 § 1 PPSA — termin; art. 54 § 1 — wniesienie przez organ (Dz.U. 2026 poz. 143 t.j.)
     → Za pośrednictwem SZUSC
 
 WSA → ewentualnie NSA (skarga kasacyjna)
@@ -184,7 +186,7 @@ Wynik pracy modułu:
 
 1. Sprawdź status pobytu cudzoziemca PRZED zatrudnieniem.
 2. Weryfikuj zezwolenie na pracę / oświadczenie — czy aktualne i czy obejmuje dany rodzaj pracy.
-3. Zatrudnienie bez zezwolenia: kara min. 3 000 zł za każdą osobę, max 50 000 zł łącznie.
+3. Zatrudnienie bez zezwolenia: grzywna 3 000–50 000 zł (art. 84 ust. 1 t.j. Dz.U. 2026 poz. 1603).
 4. Prowadź dokumentację zatrudnienia cudzoziemców (kopie dokumentów w aktach).
 
 ### Ryzyka

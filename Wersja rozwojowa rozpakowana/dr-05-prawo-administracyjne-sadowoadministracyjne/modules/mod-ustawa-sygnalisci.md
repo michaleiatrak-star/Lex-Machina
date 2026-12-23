@@ -20,7 +20,8 @@
 ```
 Ustawa z 14.06.2024 r. o ochronie sygnalistów (Dz.U. 2024 poz. 928)
   → Implementacja Dyrektywy UE 2019/1937
-  → W życie: 25.09.2024 (kanały zewnętrzne) / 01.01.2025 (małe podmioty 50–249 pracowników)
+  → W życie: 25.09.2024; zgłoszenia zewnętrzne (rozdział 4) — 25.12.2024 (art. 64). Podmioty
+    50–249 osób nie mają odrębnego, późniejszego terminu
   → Zastąpiła fragmentaryczną ochronę z KP i innych aktów
 ```
 
@@ -90,15 +91,15 @@ ZEWNĘTRZNY (do organów publicznych, ZALEŻNIE OD DZIEDZINY naruszenia):
     dziedziny z katalogu art. 3
 
 KANAŁ JAWNY (ujawnienie publiczne):
-  → Dopuszczalne gdy: brak działania organów po zgłoszeniu wewnętrznym/zewnętrznym
-    LUB bezpośrednie i oczywiste zagrożenie interesu publicznego
-    LUB działania odwetowe
+  → Ochrona przysługuje (art. 51), gdy sygnalista dokonał zgłoszenia wewnętrznego, a potem
+    zewnętrznego, albo od razu zewnętrznego, a w terminie nie podjęto działań następczych ani nie
+    przekazano informacji zwrotnej; ujawnienie od razu — tylko w wypadkach z art. 51 ust. 2
 ```
 
 ### Ochrona sygnalisty — zakres
 
 ```
-ZAKAZ DZIAŁAŃ ODWETOWYCH (art. 12 ustawy — weryfikuj w ELI (RZĄD 1)):
+ZAKAZ DZIAŁAŃ ODWETOWYCH (art. 11–12 ustawy):
   → Zakaz zwolnienia, degradacji, pominięcia awansu
   → Zakaz szykanowania, izolacji, mobbingu
   → Zakaz ujawnienia tożsamości sygnalisty
@@ -109,8 +110,9 @@ OCHRONA TOŻSAMOŚCI:
   → Wyjątek: wymogi postępowania sądowego
 
 OCHRONA MAJĄTKOWA SYGNALISTY (przy działaniach odwetowych):
-  → Prawo do odszkodowania (min. 3-krotność średniego wynagrodzenia — weryfikuj w ustawie)
-  → Przywrócenie do pracy lub równoważna ochrona
+  → Odszkodowanie nie niższe niż JEDNO przeciętne miesięczne wynagrodzenie w gospodarce narodowej
+    z poprzedniego roku ALBO zadośćuczynienie (art. 14)
+  → Przywrócenie do pracy — na zasadach Kodeksu pracy
 ```
 
 ---

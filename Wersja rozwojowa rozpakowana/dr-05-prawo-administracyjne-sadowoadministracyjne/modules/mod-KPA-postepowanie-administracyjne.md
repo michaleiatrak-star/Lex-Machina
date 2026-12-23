@@ -233,7 +233,7 @@ prawo.uwr.edu.pl [materiał akademicki].
   Decyzja II instancji → skarga do WSA (30 dni)
   Decyzja ostateczna → tryby nadzwyczajne (wznowienie / nieważność)
   Brak decyzji (milczenie organu) → ponaglenie + skarga na bezczynność
-  Decyzja ZUS/KRUS → SĄDU PRACY, NIE WSA (art. 477⁹ §1 KPC!)
+  Decyzja ZUS/KRUS → sąd pracy i ubezpieczeń społecznych (SO albo SR), NIE WSA (art. 477⁸–477⁹ KPC)
 □ Termin upływa: [oblicz natychmiast od daty doręczenia]
 □ Stan prawny na dzień zdarzenia, decyzji i wniesienia środka
 □ Organ I instancji i organ odwoławczy (SKO / Wojewoda / organ wyższy)
@@ -406,10 +406,10 @@ etap każdej sprawy administracyjnej
 
 ⭐⭐⭐ ART. 63 — WYMOGI FORMALNE podania (żądania, wyjaśnienia,
   odwołania, zażalenia):
-  §1: FORMY dopuszczalne — PISEMNIE, telegraficznie, ZA pomocą
-    telefaksu LUB USTNIE do protokołu, A TAKŻE ZA pomocą ŚRODKÓW
-    komunikacji ELEKTRONICZNEJ przez elektroniczną SKRZYNKĘ
-    podawczą organu
+  §1: na piśmie, telefaksem albo ustnie do protokołu; podanie elektroniczne — na adres do
+    doręczeń elektronicznych albo przez konto w systemie teleinformatycznym organu.
+    ⛔ Podanie na zwykły e-mail organu pozostawia się bez rozpoznania, chyba że przepis
+    odrębny stanowi inaczej
   §2: TREŚĆ minimalna — WSKAZANIE osoby, OD której POCHODZI, JEJ
     adres I żądanie, ORAZ czynienie ZADOŚĆ innym wymaganiom
     ustalonym W przepisach SZCZEGÓLNYCH
@@ -462,8 +462,8 @@ etap każdej sprawy administracyjnej
     je wnoszącemu
 
 ⭐⭐ PRAKTYCZNA CHECKLISTA — kontrola FORMALNA nowego podania:
-  □ Forma zgodna z art. 63 §1 (pisemnie/telegraficznie/faksem/
-    ustnie do protokołu/elektronicznie)
+□ Forma zgodna z art. 63 §1 (pisemnie/faksem/ustnie do protokołu/adres do doręczeń
+  elektronicznych lub konto w systemie organu — nie zwykły e-mail)
   □ Wskazany wnoszący i JEGO adres (⭐ brak = art. 64 §1, bez
     rozpoznania wprost, bez wzywania)
   □ Sformułowane żądanie
@@ -501,7 +501,8 @@ Wznowienie postępowania:           1 miesiąc od dowiedzenia się o podstawie (
 Decyzja organu I instancji
   ↓ [14 dni] ODWOŁANIE — składane ZA POŚREDNICTWEM organu I inst. do organu II inst.
     → Organ I inst. ma 7 dni na przekazanie akt do organu II inst.
-    → Autokontrola: organ I inst. może sam uchylić/zmienić decyzję w 7 dniach
+  → Autokontrola (art. 132): tylko gdy odwołanie wniosły WSZYSTKIE strony (albo pozostałe
+     wyraziły zgodę) i zasługuje ono W CAŁOŚCI na uwzględnienie
 Decyzja organu II instancji
   ↓ [30 dni] SKARGA DO WSA — składana ZA POŚREDNICTWEM organu II inst.
     → Organ przekazuje skargę z kompletnymi aktami i odpowiedzią w 30 DNI od jej otrzymania; skarga przez konsula albo na decyzję MSZ w sprawach cudzoziemców — 60 dni (art. 54 § 2 PPSA; ✅ [VER] RZĄD 1 2026-09-16m; ⛔ poprzednio „15 dni")
@@ -514,7 +515,8 @@ Wyrok WSA
 
 ```
 ⚠️ NIE MA WSA W SPRAWACH ZUS/KRUS
-Decyzja ZUS/KRUS → odwołanie do SĄDU OKRĘGOWEGO (lub SR przy niższych wartościach)
+Decyzja ZUS/KRUS → odwołanie do SĄDU OKRĘGOWEGO, a w sprawach z art. 477⁸ § 2 KPC (m.in. zasiłki
+  chorobowe, macierzyńskie, opiekuńcze, odszkodowania wypadkowe) — do SĄDU REJONOWEGO
   Wydział pracy i ubezpieczeń społecznych
   Tryb KPC (art. 477⁸–477¹⁴), NIE PPSA
   Termin: 1 miesiąc od doręczenia decyzji (art. 477⁹ §1 KPC)

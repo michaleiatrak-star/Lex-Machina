@@ -53,10 +53,12 @@ Deweloper: 30 dni na usunięcie UZNANYCH wad od podpisania protokołu
   o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego
   oraz Deweloperskim Funduszu Gwarancyjnym, t.j. Dz.U. 2026 poz. 880 ze zm.;
   liczone jako dni kalendarzowe, nie robocze)
-  ↓ brak usunięcia
-Nabywca: wyznacza dodatkowy termin ALBO
-         odmawia odbioru (wada istotna) ALBO
-         żąda obniżenia ceny
+  ↓ brak usunięcia — deweloper wskazuje inny termin z uzasadnieniem (ust. 7)
+  ↓ termin bezskuteczny albo niewskazany
+Nabywca: wyznacza nowy termin, a po nim może usunąć wady NA KOSZT DEWELOPERA (ust. 8)
+Odmowa odbioru: tylko wada ISTOTNA, której deweloper odmówił uznania w protokole (ust. 9)
+Wada istotna uznana i nieusunięta w nowym terminie → odstąpienie od umowy (ust. 11)
+Powtórny odbiór i ponowna odmowa: opinia rzeczoznawcy budowlanego (ust. 12–13)
          
 ⚠️ Terminy i procedury — weryfikuj aktualne przepisy ustawy w ELI (RZĄD 1).
 ```
@@ -86,7 +88,7 @@ web_search: "wady lokalu protokół odbioru deweloper termin orzecznictwo"
 
 ## ŹRÓDŁA ONLINE
 
-- Ustawa deweloperska: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20210001177
+- Ustawa deweloperska: https://eli.gov.pl/eli/DU/2026/880/ogl
 - UOKiK (DFG): https://uokik.gov.pl
 
 

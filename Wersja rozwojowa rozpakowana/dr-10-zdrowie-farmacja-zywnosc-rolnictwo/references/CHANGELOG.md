@@ -1,5 +1,6 @@
 # CHANGELOG — dr-10-zdrowie-farmacja-zywnosc-rolnictwo
 
+- 3.89 (2026-12-23): Inspekcja kolejnych 75 najstarszych modulow DR: korekty z ELI (KK, KW, KP, KPA, PrFarm, cudzoziemcy, compliance)
 - 3.88 (2026-12-23): Te same bledy w innych modulach: oplata za opinie zabezpieczajaca, obwieszczenie refundacyjne co 3 miesiace, wycofany projekt AILD, adres EUREKA; T59: rejestr przy sciezce wzglednej
 - 3.87 (2026-12-23): Inspekcja 68 najstarszych modulow DR: terminy, organy, kary, progi i numery pomocowe porownane z ELI/EUR-Lex 2026-12-23; T28: 4 nowe wzorce
 - 3.86 (2026-12-22): Kontrola treści z ELI (W-9), test różnicowy artykułów przy zmianie t.j. (W-10), kontrola odwrotna; poprawki treści i brakujące wiersze aktów w modułach

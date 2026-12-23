@@ -33,7 +33,7 @@ odpowiedzialność karna (przekroczenie uprawnień).
 Ustawa o komornikach sądowych:
   Dz.U. 2026 poz. 881 t.j.
   ✅ VER: isap.sejm.gov.pl 2026-06-05
-  → https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20240001458
+  → https://eli.gov.pl/eli/DU/2026/881/ogl
 
 Postępowanie dyscyplinarne komorników — Ustawa o komornikach sądowych,
   Rozdział 11 "Odpowiedzialność dyscyplinarna", art. 222-260:
@@ -41,45 +41,39 @@ Postępowanie dyscyplinarne komorników — Ustawa o komornikach sądowych,
     Krajową Radę Komorniczą spośród kandydatów zgłoszonych przez rady
     poszczególnych izb komorniczych; kadencja, wymogi: min. 5-letni staż
     nienagannej służby, brak toczącego się postępowania dyscyplinarnego)
-  → ⚠️ RÓŻNICA STRUKTURALNA względem adwokatów/radców/notariuszy: II instancja
-    (odwoławcza) to SĄD APELACYJNY — organ PAŃSTWOWY, NIE korporacyjny
-  → Przedawnienie: 5 lat od popełnienia czynu (art. 227)
-  → Zatarcie kary: 10 lat od uprawomocnienia (dla kar surowszych)
-  ✅ VER: 2026-07-02 (zadanie specjalne, na żądanie użytkownika — numeracja
-  artykułów wg wersji ustawy z 22.03.2018 r., zweryfikować zgodność z
-  aktualnym t.j. 2024.1458 przy najbliższej okazji)
+  → ⚠️ RÓŻNICA STRUKTURALNA względem adwokatów/radców/notariuszy: II instancja to SĄD
+    APELACYJNY wg siedziby kancelarii obwinionego — odwołanie w 21 dni (art. 252)
+  → Kasacja do SN: wyłącznie Prokurator Generalny i RPO, 30 dni (art. 253–255)
+  → Przedawnienie: 5 lat od popełnienia czynu; przerywa je wszczęcie dochodzenia lub
+    złożenie wniosku; nie wcześniej niż karalność przestępstwa (art. 227)
+  → Zatarcie kary: termin zależny od kary — odczytaj z ustawy
+  ✅ [VER] art. 226–231, 252–255 w t.j. DU/2026/881
 
-Opłaty egzekucyjne — rozporządzenie MS:
-  ⚠️ Weryfikuj aktualne rozp. w ELI (RZĄD 1) przed podaniem stawek
-  web_search: "opłaty komornicze rozporządzenie MS 2025 2026 egzekucja stawki"
+Opłaty egzekucyjne — USTAWA o kosztach komorniczych z 28.02.2018 (t.j. Dz.U. 2024 poz. 377),
+  nie rozporządzenie; stawki — punkt 4 niżej
 
 KPC — skarga na czynności komornika:
   Dz.U. 2026 poz. 468 t.j. — art. 767 i n. KPC
   ✅ VER: isap.sejm.gov.pl 2026-06-05
 
-Ustawa o kosztach komorniczych (jeśli odrębna od u.k.s.):
-  → weryfikuj w ELI (RZĄD 1) — możliwe zmiany po 2024
 ```
 
 ## ZASADY ABSOLUTNE
 
 1. Komornik = funkcjonariusz publiczny działający przy sądzie rejonowym.
-2. Wierzyciel może wybrać DOWOLNEGO komornika w kraju (nie tylko rewirowego)
-   — weryfikuj aktualne ograniczenia w ELI (RZĄD 1).
-3. Odpowiedzialność cywilna za szkodę z egzekucji: komornik odpowiada OSOBIŚCIE
-   (SP nie ponosi odpowiedzialności solidarnej — aktualny stan: weryfikuj).
-4. Opłaty egzekucyjne (art. 29-31 ustawy o kosztach komorniczych, 28.02.2018,
-   t.j. Dz.U. 2024 poz. 377) — ⚠️ UZUPEŁNIONE 2026-07-27 (FAZA 3E/ZASADA 14,
-   potwierdzone w 6+ źródłach zgodnych, w tym z 2026): STAWKA PODSTAWOWA
-   10% wyegzekwowanej kwoty (świadczenia pieniężne); STAWKA PREFERENCYJNA
-   3%, jeśli dłużnik spłaci całość/część długu w ciągu MIESIĄCA od
-   doręczenia zawiadomienia o wszczęciu egzekucji; przy UMORZENIU na
-   wniosek wierzyciela — 5% (od kwoty pozostałej do wyegzekwowania).
-   Minimalna opłata: 150 zł (stawka preferencyjna) / 200 zł (rachunek
-   bankowy, wynagrodzenie, wierzytelności) / 300 zł (ruchomości,
-   nieruchomości). MAKSYMALNA opłata: 50 000 zł. ⚠️ NADAL WERYFIKUJ
-   dokładne progi i wyjątki w aktualnym t.j. przed cytowaniem w piśmie —
-   powyższe potwierdzone na 2026-07-27, ustawa może być nowelizowana.
+2. Wybór komornika: tylko na obszarze APELACJI, w której ma siedzibę komornik właściwy wg KPC,
+   z pisemnym oświadczeniem przy wniosku; NIE w egzekucji z nieruchomości, wydaniu
+   nieruchomości, wprowadzeniu w posiadanie i opróżnieniu pomieszczeń (art. 10 ust. 1–3).
+   Komornik z wyboru odmawia przy zaległości lub wpływie ponad progi z ust. 4.
+3. Odpowiedzialność za szkodę: komornik za niezgodne z prawem działanie lub zaniechanie, a Skarb
+   Państwa SOLIDARNIE z nim (art. 36 ust. 1–2) — pozywaj obu.
+4. Opłaty (ustawa o kosztach komorniczych, t.j. Dz.U. 2024 poz. 377), świadczenia pieniężne:
+   10% wyegzekwowanego świadczenia (art. 27 ust. 1); 3% przy wpłacie do komornika w miesiąc od
+   doręczenia zawiadomienia o wszczęciu (ust. 2). Umorzenie na wniosek wierzyciela lub z art. 824
+   § 1 pkt 4 KPC: 5% pozostałej kwoty od wierzyciela; dłużnika obciąża opłata, gdy spełnił
+   świadczenie lub zawarł porozumienie w miesiąc od zawiadomienia (5%) albo później (10%)
+   (art. 29 ust. 1); wniosek przed doręczeniem zawiadomienia — 100 zł (ust. 2).
+   Suma opłat stosunkowych w sprawie: 150–50 000 zł (art. 25 ust. 1).
 5. OC: obowiązkowe; suma gwarancyjna: weryfikuj aktualne rozp. MS.
 6. Skarga na czynności komornika: art. 767 KPC — termin 1 tydzień od czynności
    (lub powzięcia wiadomości) — WERYFIKUJ aktualne brzmienie KPC.

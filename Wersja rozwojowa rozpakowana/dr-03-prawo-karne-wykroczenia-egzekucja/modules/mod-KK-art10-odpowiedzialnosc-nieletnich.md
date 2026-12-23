@@ -21,18 +21,19 @@
 ```
 PONIŻEJ 13 LAT
   → BRAK JAKIEJKOLWIEK odpowiedzialności karnej (brak zdolności do winy
-    w rozumieniu KK). Reakcja WYŁĄCZNIE na gruncie ustawy o
-    resocjalizacji nieletnich (środki wychowawcze, nigdy kara).
+    w rozumieniu KK). Od 10 lat — postępowanie o DEMORALIZACJĘ (art. 1 ust. 1
+    pkt 1 ustawy o wspieraniu i resocjalizacji nieletnich; środki wychowawcze).
 
 13-17 LAT (NIELETNI w rozumieniu KK, art. 10 §1-2)
   → Co do zasady odpowiedzialność na gruncie ustawy o resocjalizacji
     nieletnich (środki wychowawcze/poprawcze), NIE Kodeksu karnego —
     z WYJĄTKIEM przewidzianym w art. 10 §2 KK (patrz DRZEWO N.1)
 
-17 LAT — MŁODOCIANY (art. 115 §10 KK)
-  → Pełna odpowiedzialność na zasadach KK, ale ze szczególnymi
-    regulacjami łagodzącymi (obligatoryjny dozór kuratora przy
-    warunkowym zawieszeniu, wydłużone okresy próby — patrz
+OD 17 LAT — PEŁNA odpowiedzialność na zasadach KK (art. 10 §1)
+  → Wyjątek art. 10 §4: WYSTĘPEK popełniony między 17. a 18. rokiem życia → sąd stosuje
+    zamiast kary środki dla nieletnich, jeżeli przemawiają za tym okoliczności i rozwój sprawcy
+  → MŁODOCIANY (art. 115 §10): poniżej 21 lat w chwili czynu i 24 lat przy orzekaniu w I
+    instancji — dozór obligatoryjny i dłuższa próba przy zawieszeniu (patrz
     mod-KK-art69-84-warunkowe-zawieszenie-zwolnienie.md)
 
 ⚠️ Granica wieku liczona NA DZIEŃ POPEŁNIENIA CZYNU, nie na dzień
@@ -75,7 +76,7 @@ START: Czy sprawca miał w chwili czynu ukończone 15 lat (a nie ukończone
    ├─ ⚠️ DODANE: Czynna napaść na funkcjonariusza publicznego (art. 223
    │  §2) — CAŁKOWICIE POMINIĘTE w poprzedniej wersji
    ├─ Wzięcie zakładnika (art. 252 §1 lub §2)
-   ├─ Rozbój kwalifikowany (art. 280)
+   ├─ Rozbój (art. 280 — W CAŁOŚCI, także typ podstawowy z §1)
    │
    └─ Czyn z katalogu POPEŁNIONY → sąd MOŻE (fakultatywnie, nie
       obligatoryjnie) orzec odpowiedzialność na zasadach KK, JEŻELI
@@ -84,9 +85,9 @@ START: Czy sprawca miał w chwili czynu ukończone 15 lat (a nie ukończone
       gdy poprzednio stosowane środki wychowawcze/poprawcze okazały
       się bezskuteczne (art. 10 §2 in fine)
 
-      → Nawet wtedy: KARA NIE MOŻE PRZEKROCZYĆ 2/3 górnej granicy
-        ustawowego zagrożenia za dany czyn (art. 10 §3 KK) — obligatoryjne
-        złagodzenie górnej granicy, niezależnie od wagi czynu z katalogu
+      → Nawet wtedy: KARA NIE MOŻE PRZEKROCZYĆ 2/3 górnej granicy ustawowego
+        zagrożenia (art. 10 §3 zd. 1) — tylko przy §2 i tylko, gdy czyn NIE jest
+        zagrożony dożywotnim pozbawieniem wolności
 
 ⚠️ **DODANE 2026-07-27 — CAŁKOWICIE NOWY PRÓG WIEKOWY, POMINIĘTY W
 POPRZEDNIEJ WERSJI (art. 10 §2a KK, wprowadzony nowelizacją 1.10.2023 r.):**
@@ -107,15 +108,14 @@ Przesłanki (SUROWSZE niż przy zwykłym §2 — podwójna koniunkcja):
   (b) zachodzi UZASADNIONE PRZYPUSZCZENIE, że środki wychowawcze/
       poprawcze NIE SĄ W STANIE zapewnić resocjalizacji
 
-Skutek: sąd MOŻE zastosować NADZWYCZAJNE ZŁAGODZENIE KARY (nie
-  obligatoryjne, ale wprost przewidziane w §4 dla obu progów — §2 i §2a)
+Skutek: sąd MOŻE zastosować NADZWYCZAJNE ZŁAGODZENIE KARY (art. 10 §3 zd. 2 —
+  dla obu progów, §2 i §2a)
 ```
 ```
 
-⚠️ **Częsty błąd:** katalog art. 10 §2 jest ZAMKNIĘTY — nie stosuje się
-przez analogię do czynów podobnych spoza listy (np. rozbój ZWYKŁY, art.
-280 bez kwalifikacji, jeśli katalog wskazuje tylko kwalifikowany wariant
-— sprawdź dokładne brzmienie przywołanego paragrafu).
+⚠️ **Częsty błąd:** katalog art. 10 §2 jest ZAMKNIĘTY — nie stosuje się go
+przez analogię do czynów spoza listy. Rozbój (art. 280) jest objęty w całości,
+nie tylko w typie kwalifikowanym.
 
 ---
 

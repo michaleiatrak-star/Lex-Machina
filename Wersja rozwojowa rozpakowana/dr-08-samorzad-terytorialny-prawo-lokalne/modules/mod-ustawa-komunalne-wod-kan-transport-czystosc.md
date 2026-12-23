@@ -29,7 +29,7 @@ Zbiorowe zaopatrzenie w wodę i odprowadzanie ścieków (ustawa wod-kan: taryfy,
 Organ regulacyjny: Wody Polskie (PGW) — NIE gmina
   → Przedsiębiorstwo wod-kan składa wniosek taryfowy do RZGW (Wody Polskie)
   → Wody Polskie zatwierdzają taryfę na 3 lata (lub odmawiają)
-  → Odwołanie od decyzji RZGW: do Dyrektora Departamentu Zarządzania Środowiskiem Wodnym
+  → Odwołanie od decyzji dyrektora RZGW: do Prezesa Wód Polskich (organ wyższego stopnia)
   → Zaskarżenie do WSA: 30 dni
 
 Umowa z odbiorcą:
@@ -44,7 +44,7 @@ Prawo do niższej opłaty:
 
 ---
 
-## 3. TRANSPORT ZBIOROWY (Dz.U. 2025 poz. 285)
+## 3. TRANSPORT ZBIOROWY (t.j. Dz.U. 2026 poz. 1231)
 
 ```
 Organizator PTZ: gmina, powiat, związek komunalny, województwo
@@ -53,9 +53,8 @@ Bezpośrednie zawarcie umowy (art. 22 ust. 1): m.in. podmiot wewnętrzny w rozum
   (pkt 2; ustawa nie stawia progu udziałów), wartość < 1 000 000 euro rocznie albo < 300 000 km rocznie (pkt 1)
 Umowa: max 10 lat w transporcie drogowym, 15 lat w kolejowym i innym szynowym (art. 25 ust. 2)
 
-Plan transportowy: obowiązkowy dla gmin ≥ 50 000 mieszkańców
-  → Zawiera: sieć komunikacyjną, standardy dostępności, rodzaje pojazdów
-  → Aktualizacja: co 4 lata
+Plan transportowy (art. 9): m.in. gmina ≥ 50 000, powiat ≥ 80 000, związek międzygminny ≥ 80 000,
+  związek powiatów ≥ 120 000 mieszkańców — gdy planuje się przewozy użyteczności publicznej
 
 Ulgi ustawowe: 20%, 37%, 49%, 78%, 100% — rekompensata z budżetu państwa
   ⚠️ Weryfikuj aktualny katalog uprawnionych w ELI (RZĄD 1)
@@ -72,7 +71,7 @@ PSZOK (Punkt Selektywnej Zbiórki): gmina obowiązana do prowadzenia
 
 Opłata za GOCH:
   → Uchwalana przez radę gminy (kryterium do wyboru: os./m²/gosp./ilość wody)
-  → Stawka dla niesegregujących: min. 2× wyższa
+  → Stawka dla niesegregujących: od 2× do 4× stawki podstawowej (art. 6k ust. 3)
   → Uchybienie obowiązku selektywnej zbiórki → podwyższona opłata
   → Decyzja o wymiarze → KPA → SKO → WSA
 
@@ -91,7 +90,7 @@ Kary pieniężne — art. 9x i nast.:
 
 ## 5. QUALITY GATE / OUTPUT
 
-**Quality gate:** Nowe t.j. (transport: Dz.U. 2025 poz. 285; czystość: Dz.U. 2025 poz. 733) zastosowane? Organ regulacyjny dla taryf wod-kan: Wody Polskie (nie gmina)?
+**Quality gate:** T.j. (transport: Dz.U. 2026 poz. 1231; czystość: Dz.U. 2025 poz. 733) zastosowane? Organ regulacyjny dla taryf wod-kan: dyrektor RZGW Wód Polskich (nie gmina)?
 
 **Output:** Kwalifikacja usługi komunalnej → organ regulacyjny → tryb → terminy → rekomendacja.
 
@@ -99,6 +98,6 @@ Kary pieniężne — art. 9x i nast.:
 
 **Źródła:**
 - Wod-kan: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20240000757
-- Transport: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250000285
+- Transport: https://eli.gov.pl/eli/DU/2026/1231/ogl
 - Czystość: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250000733
 - Wody Polskie: https://wody.gov.pl

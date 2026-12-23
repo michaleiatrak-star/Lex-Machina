@@ -42,7 +42,7 @@ przepis był wielokrotnie nowelizowany od 2003 r.
 |---|---|
 | § 1 | Sąd lub referendarz sądowy, a w postępowaniu przygotowawczym prokurator lub inny organ prowadzący to postępowanie, **może** z inicjatywy lub za zgodą oskarżonego i pokrzywdzonego skierować sprawę do instytucji lub osoby uprawnionej w celu przeprowadzenia postępowania mediacyjnego między pokrzywdzonym i oskarżonym — z pouczeniem o celach, zasadach i o treści art. 178a (przesłuchanie mediatora w charakterze świadka) |
 | § 2 | Postępowanie mediacyjne **nie powinno trwać dłużej niż miesiąc**, a jego okresu **nie wlicza się** do czasu trwania postępowania przygotowawczego |
-| § 3 | Postępowania nie może prowadzić osoba, wobec której zachodzą okoliczności z art. 40 (wyłączenie sędziego z mocy prawa) i art. 41 (przesłanki wyłączenia na wniosek) — art. 42 (tryb wyłączenia) stosuje się odpowiednio |
+| § 3 | Mediacji nie prowadzi osoba wyłączona z art. 40 i art. 41 § 1 ani czynny zawodowo sędzia, prokurator, asesor prokuratorski, aplikant tych zawodów, ławnik, referendarz, asystent sędziego lub prokuratora, funkcjonariusz organów ścigania; art. 42 stosuje się odpowiednio |
 | § 4 | Udział oskarżonego i pokrzywdzonego jest **DOBROWOLNY**. Zgodę odbiera organ kierujący lub mediator, po wyjaśnieniu celów/zasad i pouczeniu o możliwości **cofnięcia zgody aż do zakończenia** postępowania mediacyjnego |
 | § 5 | Mediatorowi udostępnia się akta sprawy **w zakresie niezbędnym** do przeprowadzenia mediacji |
 | § 6 | Po zakończeniu mediacji instytucja/osoba uprawniona sporządza **sprawozdanie z wyników**, z załączoną ugodą (jeśli zawarta), podpisaną przez oskarżonego, pokrzywdzonego i mediatora |
@@ -109,8 +109,9 @@ faktyczny czas od wszczęcia postępowania do uprawomocnienia wyroku.
 ## 4. POUFNOŚĆ MEDIACJI KARNEJ — SZCZEGÓLNE ZNACZENIE ART. 178a KPK
 
 Poufność mediacji karnej (§ 7) ma DALEJ IDĄCE konsekwencje niż w mediacji
-cywilnej — dotyczy możliwości przesłuchania mediatora jako świadka (art.
-178a KPK, do którego odsyła § 1). Sporne w doktrynie zagadnienie: czy
+cywilnej: mediatora NIE WOLNO przesłuchać jako świadka co do faktów, o których dowiedział się
+od oskarżonego lub pokrzywdzonego w mediacji — wyjątek: przestępstwa z art. 240 § 1 KK (art.
+178a KPK). Sporne w doktrynie zagadnienie: czy
 naruszenie zasady poufności (np. przez stronę, nie przez mediatora) czyni
 dowód niedopuszczalnym — część autorów wskazuje, że mimo objęcia poufnością
 wszystkich uczestników mediacji, art. 168a KPK (zakaz automatycznej

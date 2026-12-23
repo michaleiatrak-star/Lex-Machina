@@ -8,7 +8,7 @@
 **Status:** moduł klasy kancelaryjnej — poziom DR-03
 **Źródło weryfikacji:** Ustawa o zwolnieniach grupowych — **Dz.U. 2026 poz. 1195 t.j.** ✅ [VER] RZĄD 1 2026-09-10r (poprzednio 2025 poz. 570 — wygaśnięcie aktu) t.j.
 **Data weryfikacji online:** 2026-08-27 — RZĄD 1 ELI
-**Zasada:** Każde brzmienie przepisu przed powołaniem → ELI/ISAP. Źródło RZĄD 1: https://eli.gov.pl/eli/DU/2025/570/ogl
+**Zasada:** Każde brzmienie przepisu przed powołaniem → ELI. Źródło RZĄD 1: https://eli.gov.pl/eli/DU/2026/1195/ogl
 
 ---
 
@@ -92,7 +92,6 @@ Maximum: 15-krotność minimalnego wynagrodzenia za pracę
   ⚠️ Minimalne wynagrodzenie 2026: 4 806 zł → max odprawa: 72 090 zł
   ⚠️ Weryfikuj aktualną kwotę min. wynagrodzenia przed każdą sprawą
 
-Uwaga: Odprawa jest zaliczana na poczet okresu, za który przysługuje zasiłek dla bezrobotnych.
 ```
 
 ---
@@ -102,7 +101,7 @@ Uwaga: Odprawa jest zaliczana na poczet okresu, za który przysługuje zasiłek 
 ```
 Pracodawca ma obowiązek ponownego zatrudnienia zwolnionego pracownika:
   → Termin: 15 miesięcy od daty rozwiązania umowy
-  → Warunek: pracodawca zatrudnia nowych pracowników na te same stanowiska
+  → Warunek: pracodawca ponownie zatrudnia w tej samej GRUPIE ZAWODOWEJ (art. 9 ust. 1)
   → Pracownik musi w ciągu ROKU od rozwiązania stosunku pracy zgłosić zamiar
     podjęcia zatrudnienia (art. 9 ust. 1); ponowne zatrudnienie — w okresie
     15 miesięcy (ust. 2) — ✅ RZĄD 1 2026-09-17o

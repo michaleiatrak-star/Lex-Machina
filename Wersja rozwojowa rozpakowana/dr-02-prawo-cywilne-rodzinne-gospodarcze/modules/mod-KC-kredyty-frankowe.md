@@ -30,8 +30,7 @@ PODSTAWA PRAWNA:
   → Art. 385¹ KC (niedozwolone postanowienia umowne — abuzywność)
   → Dyrektywa 93/13/EWG z dnia 5 kwietnia 1993 r.
   → Orzecznictwo TSUE: C-260/18 (Dziubak), C-80/21, C-81/21, C-82/21
-  → Uchwała SN z 7.05.2021 r. III CZP 6/21 (zasada prawna): nieważność umowy
-    nie wyklucza roszczeń banku o wynagrodzenie za korzystanie z kapitału — TSUE odrzucił
+  → Uchwała SN z 7.05.2021 r. III CZP 6/21 (zasada prawna): teoria dwóch kondykcji
   → Wyrok TSUE C-520/21 (2023): bank NIE ma prawa do wynagrodzenia za korzystanie z kapitału
 
 DWA TRYBY ROSZCZENIA KONSUMENTA:
@@ -55,7 +54,8 @@ INTAKE frankowy:
   □ Termin przedawnienia roszczeń banku: weryfikuj TSUE i uchwały SN
 
 TERMIN PRZEDAWNIENIA (weryfikuj — zmieniane przez TSUE):
-  → Roszczenia konsumenta vs banku: 6 lat (KC art. 118) z zastrzeżeniem
+  → Roszczenia konsumenta vs banku: 6 lat (art. 118 KC); dla roszczeń powstałych przed
+    9.07.2018 i nieprzedawnionych w tym dniu — dotychczasowe 10 lat (ustawa zm. z 13.04.2018)
   → Bieg terminu od dnia, gdy konsument dowiedział się (lub mógł się dowiedzieć)
     o abuzywności — weryfikuj przez web_search aktualną linię orzeczniczą
 

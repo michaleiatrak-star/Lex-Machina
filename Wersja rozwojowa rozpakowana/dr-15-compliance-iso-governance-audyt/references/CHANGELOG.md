@@ -1,5 +1,6 @@
 # CHANGELOG — dr-15-compliance-iso-governance-audyt
 
+- 3.44 (2026-12-23): Inspekcja kolejnych 75 najstarszych modulow DR: korekty z ELI (KK, KW, KP, KPA, PrFarm, cudzoziemcy, compliance)
 - 3.43 (2026-12-23): Inspekcja 68 najstarszych modulow DR: terminy, organy, kary, progi i numery pomocowe porownane z ELI/EUR-Lex 2026-12-23; T28: 4 nowe wzorce
 - 3.42 (2026-12-22): Przegląd ustaw i modułów (ELI 2026-12-22, poz. 1–1756): nowelizacje 2026/1752 i 2026/1754, przepisy 2026/1621, 2026/1605 i 2026/1632 już w mocy, daty stanu prawnego modułów zgodne z datą sprawdzenia
 - 3.41 (2026-12-22): KN t.j. 2026/515; weryfikacja dyplomu przez pracodawcę (art. 77a PSWN od 2027-01-18)

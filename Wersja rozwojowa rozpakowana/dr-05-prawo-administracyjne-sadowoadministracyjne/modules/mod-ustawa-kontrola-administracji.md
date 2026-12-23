@@ -12,7 +12,7 @@
 
 ## 1. CORE
 
-Zakres: kontrola planowa i doraźna działalności organów administracji rządowej i jednostek podległych; prawa i obowiązki kontrolowanego; protokół kontroli; zalecenia pokontrolne; sankcje za niewykonanie.
+Zakres: kontrola planowa i doraźna działalności organów administracji rządowej i jednostek podległych; prawa i obowiązki kontrolowanego; projekt wystąpienia pokontrolnego i zastrzeżenia; wystąpienie pokontrolne; zalecenia; sankcje za niewykonanie.
 
 **Akt:** Ustawa z 15.07.2011 r. o kontroli w administracji rządowej — Dz.U. 2026 poz. 158 t.j. ze zm.
 
@@ -24,7 +24,7 @@ Zakres: kontrola planowa i doraźna działalności organów administracji rządo
 □ Jaki organ przeprowadza kontrolę: ministerstwo / Główny Inspektor / NIK / RIO?
 □ Rodzaj kontroli: planowa (w planie) czy doraźna (poza planem)?
 □ Czy dostarczone dokumenty są kompletne?
-□ Czy zastrzeżenia do protokołu zostały złożone w terminie?
+□ Czy zastrzeżenia do projektu wystąpienia pokontrolnego złożono w terminie?
 □ Jaki zakres zaleceń pokontrolnych i termin ich realizacji?
 ```
 
@@ -43,7 +43,9 @@ Rodzaje kontroli:
 Prawa kontrolowanego:
   □ Wgląd do dokumentów kontrolnych
   □ Składanie wyjaśnień na każdym etapie
-  □ Zastrzeżenia do protokołu kontroli: 7 dni od doręczenia protokołu
+  □ Zastrzeżenia do PROJEKTU WYSTĄPIENIA POKONTROLNEGO: 7 dni ROBOCZYCH od otrzymania projektu,
+    na piśmie i z uzasadnieniem (art. 40 ust. 1); wniosek o przedłużenie przed upływem terminu
+    (ust. 2). Ustawa nie zna protokołu kontroli jako dokumentu do zastrzeżeń (art. 36)
   □ Informacja o sposobie rozpatrzenia zastrzeżeń
 
 Zalecenia pokontrolne:
@@ -56,15 +58,15 @@ Zalecenia pokontrolne:
 
 ## 4. STRATEGIA, QUALITY GATE, OUTPUT
 
-**Strategia:** Złóż zastrzeżenia do protokołu pisemnie i w terminie — po terminie traci się prawo. Dokumentuj wszystkie czynności kontrolnych i rozmowy z kontrolującymi. Przy zaleceniach — wykonaj lub złóż uzasadnione stanowisko.
+**Strategia:** Złóż zastrzeżenia do projektu wystąpienia pisemnie i w terminie; gdy potrzeba czasu — przed jego upływem wnieś o przedłużenie. Dokumentuj czynności kontrolne i rozmowy z kontrolującymi. Przy zaleceniach — wykonaj lub złóż uzasadnione stanowisko.
 
-**Quality gate:** Zastrzeżenia złożone w 7 dniach? Właściwy organ kontrolny ustalony? Aktualne brzmienie ustawy z ISAP?
+**Quality gate:** Zastrzeżenia złożone w 7 dniach roboczych? Właściwy organ kontrolny ustalony? Aktualne brzmienie ustawy z ELI?
 
 **Output:** Kwalifikacja kontroli → prawa i obowiązki → zastrzeżenia → realizacja zaleceń → rekomendacja.
 
 **Powiązania:** DR-07 (NIK, RIO) | `dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-KPA-postepowanie-administracyjne.md` | `pisma-procesowe-v3`
 
-**Źródła:** https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20200000224
+**Źródła:** https://eli.gov.pl/eli/DU/2026/158/ogl
 
 ---
 
@@ -73,6 +75,5 @@ Zalecenia pokontrolne:
 ```
 Ustawa o kontroli w administracji rządowej: Dz.U. 2026 poz. 158 t.j.
   ✅ VER: isap.sejm.gov.pl 2026-06-05
-  ⛔ ADNOTACJA NIEPRAWDZIWA — skorygowana 2026-09-10o: nowszy tekst jednolity ZOSTAŁ ogłoszony. Aktualny: **Dz.U. 2026 poz. 158** ✅ [VER] RZĄD 1 2026-09-10o, zero nowelizacji po nim; `2020/224` ma status *wygaśnięcie aktu*
-  → Weryfikuj zmiany po t.j. w ELI (RZĄD 1): isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20200000224
+  → Zmiany po t.j. sprawdź w ELI (RZĄD 1): https://eli.gov.pl/eli/DU/2026/158/ogl
 ```

@@ -68,13 +68,13 @@ ETAP 4 — WYKONANIE: sąd wzywa do DOBROWOLNEGO stawienia się w zakładzie,
   z zagrożeniem przymusu w razie uchylania się (art. 32). Przy formie
   stacjonarnej: osoba NIE MOŻE opuszczać terenu zakładu bez zgody
   kierownika. Uchylanie się → sąd zarządza PRZYMUSOWE DOPROWADZENIE przez
-  Policję (Żandarmerię Wojskową dla żołnierzy) — art. 30-33: odbiera się
-  przedmioty mogące służyć samouszkodzeniu, dopuszczalny przymus
-  bezpośredni (przytrzymanie/unieruchomienie) wobec stawiającego opór.
-  NADZÓR KURATORA SĄDOWEGO w okresie leczenia (art. 34) — obowiązek
+  Policję (Żandarmerię Wojskową, wojskowy organ porządkowy) — art. 30, 32–33:
+  zatrzymanie tylko w niezbędnych wypadkach i na czas doprowadzenia (art. 33 ust. 1;
+  ust. 2–3 uchylone).
+  NADZÓR KURATORA SĄDOWEGO — sąd MOŻE go ustanowić (art. 31) — obowiązek
   stawiania się na wezwania, wykonywania poleceń; dobre zachowanie może
   SKRÓCIĆ czas trwania obowiązku.
-CZAS TRWANIA: maksymalnie 2 LATA (nie określa się z góry przy orzekaniu —
+CZAS TRWANIA: maksymalnie 2 LATA od uprawomocnienia postanowienia (art. 34; nie określa się z góry —
   kończy się, gdy ustanie przyczyna, o czym orzeka sąd na wniosek).
 ```
 
@@ -106,14 +106,13 @@ Realizacja: dyrektor ośrodka wychowawczego/zakładu poprawczego/schroniska
 ### DLA DOROSŁYCH SPRAWCÓW PRZESTĘPSTW NARKOTYKOWYCH — art. 71-73a (⛔ w praktyce MARGINALNIE stosowane)
 
 ```
-ART. 71 — SĄD ZOBOWIĄZANY (nie fakultatywnie!) rozważyć zastosowanie przy
-  skazywaniu na karę pozbawienia wolności sprawcy uzależnionego/używającego
-  szkodliwie, którego przestępstwo pozostaje w związku z używaniem
-  środków — może zobowiązać skazanego do poddania się leczeniu/
-  rehabilitacji LUB oddać go pod dozór kuratora/podmiotu leczniczego/
-  osoby godnej zaufania. ⚠️ Badania (KCPU) wykazały: w praktyce SĄDY
-  PRAWIE NIGDY z tego nie korzystają, mimo formalnego obowiązku
-  rozważenia — jeden z najsłabiej egzekwowanych przepisów w tym obszarze.
+ART. 71 — SKAZANIE osoby uzależnionej za przestępstwo związane z używaniem:
+  ust. 1: kara PW z WARUNKOWYM ZAWIESZENIEM → sąd ZOBOWIĄZUJE do leczenia lub
+    rehabilitacji I oddaje pod dozór (obligatoryjnie); uchylanie się → może
+    zarządzić wykonanie kary (ust. 2)
+  ust. 3–5: kara BEZ zawieszenia → sąd MOŻE umieścić sprawcę w podmiocie leczniczym
+    PRZED wykonaniem kary (nie dłużej niż 2 lata), potem rozstrzyga, czy karę wykonać
+  ⚠️ Badania (KCPU): w praktyce stosowane rzadko.
 
 ART. 72 — ZAWIESZENIE POSTĘPOWANIA KARNEGO (nie kary — samego
   POSTĘPOWANIA, na etapie przygotowawczym) wobec PODEJRZANEGO uzależnionego
@@ -122,8 +121,6 @@ ART. 72 — ZAWIESZENIE POSTĘPOWANIA KARNEGO (nie kary — samego
   rehabilitacji LUB programu edukacyjno-profilaktycznego. Po zakończeniu:
   prokurator decyduje — dalej prowadzić postępowanie, czy wystąpić do
   sądu o WARUNKOWE UMORZENIE.
-  ⚠️ ART. 58 — w tym trybie NIE STOSUJE SIĘ art. 102 KK (przepis o
-  przerwaniu biegu przedawnienia) — osobliwość tego mechanizmu.
   Stosowanie art. 72-73 w praktyce jest MARGINALNE (badanie KCPU: ok.
   2,9% wszystkich uprawnionych spraw — 9 wniosków na kilkaset kwalifikujących
   się przypadków) — jedna z przyczyn: brak dostatecznych danych o
@@ -138,9 +135,11 @@ ART. 70a (dodany nowelizacją, wzmocnienie art. 71-73) — OBOWIĄZEK sądu/
   ds. uzależnień (rejestr Krajowego Biura ds. Przeciwdziałania Narkomanii).
   Cel: zwiększyć faktyczne stosowanie art. 71-73 (dotąd bez wyraźnego skutku).
 
-ART. 73a — osadzony w zakładzie karnym może podjąć leczenie POZA
-  zakładem — przerwa w odbywaniu kary, gdy zagwarantowane miejsce w
-  placówce i do końca wyroku pozostało < 2 lata.
+ART. 73a — PRZERWA w wykonaniu kary na leczenie poza zakładem: zagwarantowane
+  miejsce w podmiocie leczniczym (ust. 2), do końca kary NIE WIĘCEJ niż 2 lata
+  (ust. 4), odmowa, gdy skazany nie zgodził się wcześniej na leczenie z art. 117 KKW
+  (ust. 3); po leczeniu sąd penitencjarny wykonuje karę albo warunkowo zwalnia
+  niezależnie od progów z art. 78 KK (ust. 5).
 ```
 
 ### POWIĄZANIE Z ART. 72 KK (probacja ogólna, nie mylić z art. 72 upn!)

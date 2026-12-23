@@ -91,7 +91,7 @@ CIĘŻAR DOWODU:
 SĄD WŁAŚCIWY:
   → SR: do 100 000 zł (próg od 01.07.2023 na mocy ustawy z 9.03.2023, Dz.U. 2023 poz. 614, art. 1 pkt 1 — KPC art. 17 pkt 4; ELI 2026-10-09)
      → SO: powyżej 100 000 zł — weryfikuj aktualnie art. 17 KPC
-  → SO: powyżej + sprawy o zadośćuczynienie dot. naruszenia dóbr osobistych
+  → SO: sprawy o prawa niemajątkowe i roszczenia majątkowe dochodzone ŁĄCZNIE z nimi (art. 17 pkt 1 KPC); samo zadośćuczynienie — według wartości
   → Właściwość: siedziba pozwanego LUB miejsce zdarzenia (wybór powoda)
 ```
 
@@ -112,7 +112,7 @@ PROCEDURA: bezpłatna; pisemna skarga → RPP bada → wystąpienie do kierownik
 ### D. SĄD LEKARSKI (odpowiedzialność zawodowa)
 ```
 IZBY LEKARSKIE: Okręgowy Sąd Lekarski → Naczelny Sąd Lekarski
-KARY: upomnienie / nagana / zawieszenie prawa wykonywania zawodu / pozbawienie
+KARY (art. 83 ustawy o izbach lekarskich): upomnienie / nagana / kara pieniężna / zakaz funkcji kierowniczych / ograniczenie czynności / zawieszenie / pozbawienie prawa wykonywania zawodu
 PODSTAWA: naruszenie zasad etyki lekarskiej lub przepisów o wykonywaniu zawodu
 NIE: nie przyznaje odszkodowania; niezależne od postępowania cywilnego/karnego
 ```
@@ -124,7 +124,7 @@ NIE: nie przyznaje odszkodowania; niezależne od postępowania cywilnego/karnego
 |---|---|---|
 | Do świadczeń zdrowotnych | art. 6–8 u.p.p. | NFZ / RPP / skarga do NFZ |
 | Do informacji o stanie zdrowia | art. 9 u.p.p. | Żądanie pisemne; jeśli odmowa → RPP |
-| Do dokumentacji medycznej | art. 23–29 u.p.p. | 7 dni na wydanie kopii; brak → RPP |
+| Do dokumentacji medycznej | art. 23–29 u.p.p. | Wniosek; ustawa nie daje sztywnych 7 dni — bez zbędnej zwłoki; brak reakcji → RPP |
 | Do tajemnicy lekarskiej | art. 13 u.p.p. | Skarga do RPP / sąd cywilny |
 | Do poszanowania godności i intymności | art. 20 u.p.p. | Skarga do RPP |
 | Do wyrażenia zgody na zabieg | art. 15–19 u.p.p. | Brak zgody = bezprawność zabiegu |
@@ -133,12 +133,15 @@ NIE: nie przyznaje odszkodowania; niezależne od postępowania cywilnego/karnego
 ## UZYSKANIE DOKUMENTACJI MEDYCZNEJ
 ```
 PRAWO DO KOPII (art. 27 u.p.p.):
-  → Szpital/klinika: obowiązek wydania w ciągu 7 dni od wniosku
-  → Forma: kopia papierowa (opłata do 0,002% MWPS) / elektroniczna (bezpłatna)
+  → Udostępnienie bez zbędnej zwłoki; ustawa nie określa terminu „7 dni” (termin 7-dniowy to
+    praktyka wezwań, nie przepis)
+  → PIERWSZA kopia, wydruk, wyciąg lub nośnik w żądanym zakresie — BEZPŁATNIE dla pacjenta
+    (art. 28 ust. 2a pkt 1); następne: strona kopii do 0,00007, wyciągu lub odpisu do 0,002, nośnik
+    do 0,0004 przeciętnego wynagrodzenia (ust. 4)
   → Odmowa lub opóźnienie → skarga do RPP
 
 PRAWO DO WGLĄDU (art. 23 u.p.p.):
-  → Na miejscu, bez kopiowania — obowiązek niezwłoczny
+  → Na miejscu, z możliwością sporządzenia notatek lub ZDJĘĆ (art. 27 ust. 1 pkt 1)
   → Reprezentacja przez pełnomocnika (pisemne pełnomocnictwo)
 ```
 

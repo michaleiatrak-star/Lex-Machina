@@ -26,8 +26,8 @@ zielona/żółta, unieważnienie uchwał dawnej KRS, powtórzenie konkursów) �
 projekt UTKNĄŁ w komisji sejmowej z braku kworum, odłożony "po
 wakacjach" (stan na ok. połowę sierpnia 2026). TO jest GŁÓWNE źródło
 ryzyka dla ważności orzeczeń — sprawdź status PRZED każdym użyciem tego
-modułu w konkretnej sprawie. Deadline ETPC (Wałęsa p. Polsce): listopad
-2026, nadal aktualny.
+modułu w konkretnej sprawie. Termin wyznaczony w sprawie ETPC Wałęsa p. Polsce
+(listopad 2026) minął — stan wykonania sprawdź w HUDOC-EXEC i u Komitetu Ministrów.
 
 **Zasada:** Każde brzmienie przepisu przed powołaniem → isap.sejm.gov.pl
 
@@ -99,9 +99,12 @@ WŁADZA SĄDOWNICZA (art. 10 ust. 2, art. 173 Konstytucji):
 
 **Zaskarżenie uchwały KRS:**
 ```
-web_search: "uchwała KRS zaskarżenie tryb 2025 2026 orzecznictwo SN NSA"
-⚠️ Kwestia zaskarżalności uchwał KRS jest przedmiotem sporu prawnego —
-   weryfikuj aktualny stan orzecznictwa przed sporządzeniem pisma.
+Odwołanie uczestnika postępowania do SĄDU NAJWYŻSZEGO z powodu sprzeczności uchwały z prawem
+(art. 44 ust. 1 ustawy o KRS); 2 tygodnie od doręczenia uchwały z uzasadnieniem, za
+pośrednictwem Przewodniczącego KRS (ust. 2); stosuje się przepisy KPC o skardze kasacyjnej
+bez przymusu adwokacko-radcowskiego z art. 87¹ KPC (ust. 3).
+Wyłączone: sprawy indywidualne powołania na sędziego SN (ust. 1 zd. 2) — tu sprawdź
+orzecznictwo TSUE i NSA. Status składu KRS i SN jest sporny — ryzyko opisz w piśmie.
 ```
 
 ### Rada Ministrów — odpowiedzialność i mechanizmy kontroli

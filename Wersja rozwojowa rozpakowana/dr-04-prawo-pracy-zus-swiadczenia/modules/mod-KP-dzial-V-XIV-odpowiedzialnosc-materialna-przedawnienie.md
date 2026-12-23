@@ -64,22 +64,19 @@ wynagrodzenia (to ograniczenie dotyczy WYŁĄCZNIE szkody nieumyślnej).
 okoliczności uzasadniające odpowiedzialność pracownika ORAZ wysokość
 powstałej szkody.
 
-**Przyczynienie się pracodawcy/osób trzecich (art. 117):** jeżeli
-pracownik przyczynił się do powstania/zwiększenia szkody wraz z innymi
-osobami (w tym pracodawcą) — odpowiada TYLKO za CZĘŚĆ szkody stosowną
-do stopnia swojej winy; pracownik NIE odpowiada za szkodę wynikłą z
-działania/zaniechania, do którego był zobowiązany, w zakresie, w jakim
-pracodawca/przełożony ponosi za to współodpowiedzialność.
+**Przyczynienie się pracodawcy/osób trzecich (art. 117):** pracownik NIE
+odpowiada za szkodę w zakresie, w jakim przyczynił się do niej pracodawca lub
+inna osoba (§ 1), ani nie ponosi RYZYKA działalności pracodawcy — w tym za
+działanie w granicach dopuszczalnego ryzyka (§ 2).
 
 **Wielu pracowników wspólnie (art. 118):** przy wspólnym wyrządzeniu
 szkody — odpowiedzialność każdego pracownika ustala się WEDŁUG STOPNIA
 WINY oraz przyczynienia się do szkody; jeśli nie da się ustalić stopnia
 winy poszczególnych osób — odpowiadają w częściach RÓWNYCH.
 
-**Miarkowanie sądowe (art. 121):** sąd pracy MOŻE, ze względu na
-OKOLICZNOŚCI SPRAWY (w szczególności możliwości zarobkowe/majątkowe
-pracownika), obniżyć wysokość odszkodowania — ⚠️ dotyczy TYLKO szkody
-NIEUMYŚLNEJ (miarkowanie nie ma zastosowania do szkody umyślnej, art. 122).
+**Miarkowanie (art. 121):** odszkodowanie może obniżyć UGODA stron (§ 1) albo sąd
+pracy (§ 2), po uwzględnieniu wszystkich okoliczności, w szczególności STOPNIA WINY
+pracownika i jego stosunku do obowiązków. Nie dotyczy szkody umyślnej (art. 122).
 
 **Odpowiedzialność pracodawcy wobec OSÓB TRZECICH (art. 120):**
 za szkodę wyrządzoną osobie trzeciej przez pracownika przy wykonywaniu
@@ -131,7 +128,7 @@ sprawa wraca do zwykłych zasad z art. 114-119 (wina zwykła, nie domniemana).
 **Delegacja do rozporządzenia (art. 126):** Rada Ministrów określa w
 drodze rozporządzenia szczegółowy tryb łącznego powierzania mienia
 (obligatoryjnie) oraz MOŻE określić warunki odpowiedzialności w
-ograniczonej wysokości lub na zasadach z art. 114-116/118 dla mienia
+ograniczonej wysokości lub na zasadach z art. 114–116 i 118 dla mienia
 z art. 124 §2 i art. 125 (fakultatywnie — elastyczność wg rodzaju mienia).
 
 ### Checklist kwalifikacyjny — zwykła odpowiedzialność czy mienie powierzone?
@@ -142,7 +139,7 @@ START: Czy mieniu towarzyszył FORMALNY akt powierzenia z obowiązkiem
   NIE → zwykła odpowiedzialność (art. 114-119) — WINA NIE jest
         domniemana, ciężar dowodu po stronie PRACODAWCY, ograniczenie
         do rzeczywistej straty (nieumyślnie) / 3-miesięczne wynagrodzenie
-        jako limit (⚠️ zweryfikuj dokładny przepis limitujący)
+       jako limit (art. 119)
   TAK → KROK 2
 
 KROK 2: Czy powierzenie było PRAWIDŁOWE (faktyczna kontrola przekazana
@@ -171,25 +168,16 @@ za urlop, odszkodowanie za niezgodne z prawem rozwiązanie umowy itd.
 
 ### ⭐ Wyjątek — roszczenie PRACODAWCY o naprawienie szkody (art. 291 §2)
 
-Roszczenie pracodawcy o naprawienie szkody wyrządzonej przez pracownika
-wskutek niewykonania/nienależytego wykonania obowiązków pracowniczych
-(Część A powyżej) ma ODMIENNY, bardziej złożony reżim przedawnienia —
-bogata linia orzecznicza SN (potwierdzona wieloma pozycjami w bazie
-standardyprawa.pl, w tym osobno dla szkody UMYŚLNEJ i NIEUMYŚLNIE
-wyrządzonej), obejmująca m.in.:
-- moment rozpoczęcia biegu terminu powiązany z DATĄ POWZIĘCIA przez
-  pracodawcę WIADOMOŚCI o wyrządzonej szkodzie (nie od samego
-  wyrządzenia szkody),
-- zakres zastosowania art. 291 §2 różnicowany w orzecznictwie SN/SR/SO,
-- odrębne zasady dla roszczenia REGRESOWEGO pracodawcy (po zapłaceniu
-  odszkodowania osobie trzeciej na podstawie art. 120 — patrz Część A).
+Roszczenie pracodawcy o naprawienie szkody z niewykonania lub nienależytego
+wykonania obowiązków pracowniczych przedawnia się z upływem **1 ROKU** od dnia
+powzięcia przez pracodawcę wiadomości o wyrządzeniu szkody, nie później niż z
+upływem **3 LAT od jej wyrządzenia** (§ 2). Tak samo roszczenia z art. 61¹ i
+art. 101¹ § 2 (§ 2¹). Szkoda UMYŚLNA → przepisy KC (§ 3).
+Terminów nie można skrócić ani wydłużyć umową (§ 4); roszczenie stwierdzone
+prawomocnym orzeczeniem lub ugodą przed organem — 10 lat (§ 5).
 
-⚠️ **Dokładna treść §2 (długość terminu, moment jego rozpoczęcia) NIE
-została w pełni zrekonstruowana w tej sesji** — wymaga odrębnej,
-dogłębnej weryfikacji w ELI (RZĄD 1) i w aktualnym orzecznictwie SN przed
-sporządzeniem pisma opartego na tym przepisie — to jeden z
-najintensywniej komentowanych fragmentów Działu XIV, co samo w sobie
-sugeruje częste spory o jego wykładnię.
+⚠️ Roszczenie REGRESOWE pracodawcy (po zapłacie osobie trzeciej, art. 120 § 2):
+początek biegu terminu — sprawdź orzecznictwo SN.
 
 ### Pozostałe artykuły Działu XIV (art. 292-295) — ✅ ZWERYFIKOWANE (2026-08-18, F-29)
 
@@ -218,15 +206,11 @@ patrz niżej) — moduł wcześniej zgadywał kierunek, teraz potwierdzone
   ustanowienia przedstawiciela ustawowego / ustania przyczyny jego
   ustanowienia. Przy TERMINIE ROCZNYM (np. art. 291 §2 — roszczenie
   pracodawcy) bieg liczy się DOPIERO od ustanowienia przedstawiciela.
-- **Art. 295 — PRZERWANIE biegu przedawnienia:** przerywa się przez
-  KAŻDĄ czynność przed właściwym organem powołanym do rozstrzygania
-  sporów (sąd pracy, komisja pojednawcza), podjętą w celu dochodzenia,
-  ustalenia, zaspokojenia lub zabezpieczenia roszczenia — **to jest
-  odpowiednik "przerwania przez wezwanie do zapłaty" z KC, ale w formie
-  procesowej (czynność PRZED organem), nie samego pisma do dłużnika** —
-  ⚠️ dokładna pełna treść art. 295 (czy obejmuje też wezwanie
-  pozaprocesowe) NIE odczytana w pełni w tej sesji, wymaga dociągnięcia
-  przy sprawie, gdzie to rozróżnienie jest kluczowe dla obrony.
+- **Art. 295 — PRZERWANIE biegu przedawnienia:** (1) każda czynność przed
+  organem powołanym do rozstrzygania sporów lub egzekwowania roszczeń, podjęta
+  BEZPOŚREDNIO w celu dochodzenia, ustalenia, zaspokojenia lub zabezpieczenia
+  roszczenia; (2) UZNANIE roszczenia. Samo wezwanie do zapłaty nie przerywa biegu.
+  W wypadku z pkt 1 termin nie biegnie na nowo do zakończenia postępowania (§ 2).
 
 **Wniosek praktyczny:** checklist niżej pozostaje aktualny, ale punkt o
 "postępowaniu pojednawczym/wezwaniu przerywającym bieg" powinien
@@ -240,13 +224,11 @@ sugerowano.
   nadgodziny, urlop, odszkodowanie za zwolnienie)? → 3 lata od
   wymagalności (art. 291 §1) — ZASADA DOMYŚLNA
 □ Czy roszczenie dotyczy PRACODAWCY o naprawienie szkody wyrządzonej
-  przez pracownika? → SPRAWDŹ ODRĘBNIE art. 291 §2 i aktualne
-  orzecznictwo SN — NIE zakładaj automatycznie 3 lat od wymagalności,
-  termin może liczyć się inaczej (od powzięcia wiadomości o szkodzie)
+  przez pracownika? → art. 291 §2: 1 ROK od wiadomości o szkodzie, nie później niż
+  3 LATA od jej wyrządzenia; szkoda umyślna → KC (§3)
 □ Czy istniało postępowanie przed sądem pracy/komisją pojednawczą mogące
-  PRZERWAĆ bieg terminu? → art. 295 (ZWERYFIKOWANE 2026-08-18) — przerywa
-  KAŻDA czynność PRZED właściwym organem, nie samo pismo/wezwanie
-  pozaprocesowe do dłużnika (⚠️ pełna treść niuansu nie odczytana)
+  PRZERWAĆ bieg terminu albo UZNANIE roszczenia przez dłużnika? → art. 295;
+  samo pismo/wezwanie do dłużnika nie przerywa biegu
 □ Zawsze licz termin OSOBNO dla każdego rodzaju roszczenia w tej samej
   sprawie (wynagrodzenie, nadgodziny, ekwiwalent za urlop mogą mieć
   różne daty wymagalności, mimo wspólnego źródła sporu)

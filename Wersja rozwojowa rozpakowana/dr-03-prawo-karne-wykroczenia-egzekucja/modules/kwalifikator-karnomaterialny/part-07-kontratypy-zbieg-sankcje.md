@@ -192,15 +192,15 @@ ale kara już wykonana/przedawniona nie może być objęta nowym wymiarem).
 ### Wymiar kary łącznej (art. 86)
 
 ```
-Dolna granica: NAJWYŻSZA z kar wymierzonych za poszczególne przestępstwa
+Dolna granica: POWYŻEJ najwyższej z kar wymierzonych za poszczególne przestępstwa (art. 86 § 1)
 Górna granica: SUMA wszystkich kar, ale NIE WIĘCEJ niż:
   - 810 stawek dziennych grzywny
   - 2 lata ograniczenia wolności
   - 30 lat pozbawienia wolności (✅ POTWIERDZONE 2026-07-17, druga
     weryfikacja — wartość aktualna, podniesiona z 15 lat reformą
-    wchodzącą w życie 14.03.2023/1.10.2023. Jeśli najwyższą z kar
-    jednostkowych jest już 30 lat, tę karę orzeka się WPROST jako
-    karę łączną, art. 86 §1 zd. 2)
+    wchodzącą w życie 14.03.2023/1.10.2023. Jeśli najwyższa z kar
+    jednostkowych to już 810 stawek, 2 lata ograniczenia wolności albo
+    30 lat pozbawienia wolności, orzeka się ją WPROST jako karę łączną)
 
 Art. 86 §1a jest uchylony. Art. 88 obecnie stanowi, że gdy najsurowszą
 karą jednostkową jest dożywotnie pozbawienie wolności, orzeka się je jako
@@ -223,10 +223,13 @@ przekroczyć górnej granicy ustawowego zagrożenia zwiększonego o połowę
 
 ### Warunkowe zawieszenie kary łącznej (art. 89, 89a)
 
-Możliwe pod warunkiem, że KAŻDA z łączonych kar była warunkowo zawieszona
-(z zastrzeżeniami co do zgodności warunków próby) — sprawdź aktualne
-brzmienie przed sporządzeniem wniosku, przepis był przedmiotem licznego
-orzecznictwa SN/SA (kategoria "Standardy Prawa": ponad 10 pozycji).
+- Kary z zawieszeniem i bez zawieszenia (art. 89 § 1): sąd MOŻE zawiesić karę łączną, gdy nie
+  przekracza ona roku, a sprawca w czasie czynów nie był skazany na karę pozbawienia wolności.
+- Same kary zawieszone (§ 1a): sąd MOŻE orzec karę łączną BEZ zawieszenia.
+- Przeliczenie (§ 1b): miesiąc kary z zawieszeniem = 15 dni kary bez zawieszenia.
+- Art. 89a: szczególna zasada przy zawieszeniu z art. 60 § 5; grzywna z art. 71 § 1 i nowy
+  okres próby (§ 2–3).
+Brzmienie pobierz z ELI przed sporządzeniem wniosku.
 
 ### Kiedy wyrok łączny jest NIEMOŻLIWY (checklist dla obrony/oskarżenia)
 
@@ -291,11 +294,11 @@ z biegłym psychiatrą.
 
 ```
 Czasu stosowania środka zabezpieczającego NIE określa się z góry
-(art. 93b §1) — trwa, dopóki jest konieczny.
+(art. 93d §1) — trwa, dopóki jest konieczny.
 Sąd UCHYLA środek, gdy dalsze stosowanie nie jest już konieczne (art. 93b §2).
 Uchylając pobyt w zakładzie psychiatrycznym, sąd MOŻE orzec jeden lub
 więcej z pozostałych 3 środków (elektroniczna kontrola/terapia/terapia
-uzależnień) zamiast całkowitego zwolnienia (art. 93b §2 zd. 2).
+uzależnień) zamiast całkowitego zwolnienia (art. 93d §2).
 Jeśli po uchyleniu zachowanie sprawcy wskazuje na dalszą konieczność —
 sąd może w ciągu 3 LAT od uchylenia ponownie orzec ten sam lub inny
 środek (poza pobytem w zakładzie) — art. 93d §6.
@@ -360,25 +363,20 @@ klientowi jakiejkolwiek prognozy w takiej sprawie.
 | Dożywotniego pozbawienia wolności | 10 lat od darowania kary lub przedawnienia jej wykonania | — |
 | Ograniczenia wolności | 3 lata od wykonania/darowania/przedawnienia | — |
 | Grzywny | 1 rok od wykonania/darowania/przedawnienia | — |
-| Odstąpienie od wymierzenia kary | z mocy prawa, termin krótszy (⚠️ zweryfikuj dokładny okres przy użyciu — nie podano precyzyjnie w źródłach tej sesji) | — |
+| Odstąpienie od wymierzenia kary | rok od wydania prawomocnego orzeczenia (art. 107 § 5) | — |
 
-⚠️ **Zatarcie skazania NIE MOŻE nastąpić przed wykonaniem środka
-zabezpieczającego** (art. 107 in fine) — bezpośrednie powiązanie z BLOK N
-powyżej: jeśli klient ma orzeczony środek zabezpieczający wciąż trwający,
-termin zatarcia w ogóle nie zaczyna biec, niezależnie od upływu lat od
-wykonania kary.
+⚠️ **Zatarcie NIE MOŻE nastąpić przed wykonaniem środka zabezpieczającego ani przed
+wykonaniem, darowaniem lub przedawnieniem środka karnego, przepadku i środka
+kompensacyjnego** (art. 107 § 6) — m.in. nieuiszczona nawiązka albo trwający zakaz
+prowadzenia pojazdów. Termin zatarcia biegnie, ale skutek nie nastąpi wcześniej.
 
 ### Zatarcie zbiegu skazań (art. 108) — reguła jednolitości
 
-Jeśli sprawcę skazano za dwa lub więcej NIE pozostających w zbiegu
-przestępstw — bieg terminów z art. 107 liczy się WSPÓLNIE dla
-WSZYSTKICH wyroków, od daty wykonania/darowania/przedawnienia kary
-orzeczonej OSTATNIM wyrokiem — i zatarcie następuje wyłącznie łącznie
-dla wszystkich wyroków jednocześnie (potwierdzone orzecznictwem SN,
-cyt. za standardyprawa.pl). **Praktyczna konsekwencja:** jeden nowy
-wyrok "resetuje" bieg terminu zatarcia dla WSZYSTKICH wcześniejszych
-skazań tej osoby — klient z wieloma wyrokami nie może "wyzerować"
-pojedynczo najstarszego z nich.
+Jednoczesne zatarcie WSZYSTKICH skazań jest wymagane, gdy (art. 108):
+1) sprawcę skazano za dwa lub więcej przestępstw NIEpozostających w zbiegu, albo
+2) skazany po rozpoczęciu, a przed upływem okresu zatarcia ponownie popełnił przestępstwo.
+**Praktyczna konsekwencja:** starsze skazanie nie zatrze się samo, dopóki nie są spełnione
+warunki zatarcia ostatniego z nich.
 
 ### Zastosowanie praktyczne — 5 pytań przed odpowiedzią klientowi
 
@@ -388,8 +386,8 @@ pojedynczo najstarszego z nich.
 2. Czy klient ma TYLKO JEDNO skazanie, czy więcej (niepozostających
    w zbiegu)? → jeśli więcej: licz od NAJPÓŹNIEJSZEGO wyroku (art. 108).
 3. Jaki rodzaj kary? → dobierz wiersz z tabeli art. 107 powyżej.
-4. Czy orzeczono środek zabezpieczający wciąż trwający? → jeśli tak,
-   termin NIE BIEGNIE, niezależnie od pozostałych odpowiedzi.
+4. Czy wykonano środek zabezpieczający, środki karne, przepadek i środki
+   kompensacyjne? → jeśli nie, zatarcie nie nastąpi (art. 107 § 6).
 5. Czy kara pozbawienia wolności ≤3 lata i klient przestrzegał prawa
    przez 5 lat? → możliwy wniosek o skrócenie terminu do sądu.
 ```
@@ -451,14 +449,13 @@ zaostrzenia i złagodzenia od 2015 r. — ostatnio doniesienia o kolejnym
 projekcie przywracającym łagodniejsze progi) — sprawdź aktualne progi
 liczbowe PRZED każdym użyciem, oraz rozważ art. 4 §1 KK (ustawa
 względniejsza), jeśli czyn popełniono pod rządami innej wersji przepisu.
-Wyłączenie: NIE stosuje się do sprawców działających w zorganizowanej
-grupie/związku przestępczym ani sprawców przestępstw o charakterze
-terrorystycznym.
+Wyłączenie (§ 2): recydywa z art. 64 § 1, działanie w zorganizowanej grupie lub
+związku przestępczym, przestępstwa o charakterze terrorystycznym — pełny katalog w ELI.
 
 **Art. 37b — kara kombinowana (sekwencyjna):** w sprawie o występek
 zagrożony pozbawieniem wolności, sąd MOŻE orzec jednocześnie krótką karę
 pozbawienia wolności (do 3 miesięcy, albo do 6 miesięcy gdy górna granica
-zagrożenia ≥10 lat) ORAZ karę ograniczenia wolności/grzywnę — umożliwia
+zagrożenia ≥10 lat) ORAZ karę ograniczenia wolności do 2 lat (nie grzywnę); art. 69–75 nie stosuje się — umożliwia
 odbycie krótkiej izolacji (często w systemie dozoru elektronicznego)
 połączonej z karą wolnościową, zamiast długiej kary bezwzględnej.
 
@@ -471,8 +468,9 @@ konieczności izolacji — nie automatyzm.
 Nakazy/zakazy (m.in. zakaz zajmowania stanowiska, zakaz prowadzenia
 działalności, zakaz prowadzenia pojazdów — patrz też BLOK E drogowe),
 podanie wyroku do publicznej wiadomości, świadczenie pieniężne i inne —
-pełny katalog w art. 39 pkt 1-8. Okres obowiązywania nakazów/zakazów
-z art. 39 pkt 2, 2d, 2e, 3: **1-10 lat** (art. 43 §1).
+pełny katalog w art. 39 pkt 1-8. Okresy, jeżeli ustawa nie stanowi inaczej
+(art. 43 §1): pozbawienie praw publicznych, pkt 2d i 2e — **1–10 lat**; zakazy z pkt 2–2b
+i 3 (stanowisko, zawód, działalność, prowadzenie pojazdów) — **1–15 lat**; pkt 2c — 2–6 lat.
 
 ### Dyrektywy wymiaru kary (art. 53) — RDZEŃ każdego uzasadnienia wyroku/apelacji
 

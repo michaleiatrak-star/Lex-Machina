@@ -2,7 +2,7 @@
 63daec3d44ec3b19b2fe7eb0d2818dfd63ee3a47a6711538312c32083ce450e9  ./MAPA-AKTOW.md
 3cb09f58ce76e2470dd5efdebe725c27337628a02e62807100c66a7226f6ea14  ./MAPA-POKRYCIA.md
 b98cd207fee28b302956c1019e3235e74c558cdb35e87764a20020e630672fdb  ./PORTABILITY-MANIFEST.md
-d7d5b0f5400edcb4cced6fef2a943f68f5aaa447f019cd875b6fde22fffea904  ./SKILL.md
+51355aae342fa0216762cb26925e6cd742d7f6eef303c8d043432bddda3119ee  ./SKILL.md
 9ee1966319ea2b350010b74b2639a562fe192ee02e70df78c503dc5b3b8dabf2  ./WZORY-URZEDOWE.md
 a26e0ecdd82d926b5fbc5fdb70950895a2b41c69d18c97724274c1394341fae4  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
@@ -38,9 +38,9 @@ ad21eb19124299a16e244593098f79d79c2092df48a20ea9b7a245d3facfa793  ./modules/mod-
 4cefd91f12dc358c65e7aabeda96d97362a73cbee74c97f87e2b90af302e8683  ./modules/mod-szkody-lowieckie-szacowanie-odszkodowanie.md
 5285d4fb5b57e3bebfcdc961ce2ecbbfa926ea1c3e4cac29ca597f02344a1826  ./modules/mod-umowa-przewozu-CMR-konwencje-przewozowe.md
 bc0d991e2592594702d451364c95aabf56e39596bfc70d83c9d137026f2a0c2f  ./modules/mod-ustawa-Krajowy-Zasob-Nieruchomosci.md
-c3846fe32caec4409fadefd4652d77d457c2c19bf842f3ef3894285772000549  ./modules/mod-ustawa-OOS-oceny-srodowiskowe.md
+3f3e15209f6a930f35754007d607fcff0f586eb23d33de6b5a7e9ece75afa491  ./modules/mod-ustawa-OOS-oceny-srodowiskowe.md
 37263105a5882c0a31cf63758981d68d2fcccde8ae5b3d0589cda70e14dcbfdb  ./modules/mod-ustawa-architekci-inzynierowie-budownictwa-zawod.md
-8ca7d11e7e3295581295c399edc60d6c78033af70efbe071df2e8c858ac40b69  ./modules/mod-ustawa-charakterystyka-energetyczna.md
+459e523666fe8d1425958ccb4de644fd0d5e2cbbe9e87c090c7ee5fb72fa1268  ./modules/mod-ustawa-charakterystyka-energetyczna.md
 82579487629eeb3c01e0841c067dcb358b3c870cbce4bdeec997fd103ea99b26  ./modules/mod-ustawa-czyste-powietrze-pomoc-poszkodowanym.md
 840d3b629fcc8a535f8421b319aaedc08d76f41e08be52ede59a65985b69da3a  ./modules/mod-ustawa-dzialalnosc-kosmiczna.md
 89eaa2b27b16e53e87563a7f34a8cebd01c266591838729f4b5bdcd96e09cb18  ./modules/mod-ustawa-kluczowe-inwestycje-infrastrukturalne.md
@@ -60,5 +60,5 @@ a0c44e042d185f103bacbe6dcd4d95142cb51271f64a30278dd9942019422b14  ./modules/ochr
 16947ae49ed78d7a9f925f2b1808490cbe49d57f4b5e6a46d46d913d02a24a49  ./modules/ochrona-zabytkow/czesc-04-dps-linie-napowietrzne.md
 8b19e1787f287d057a328eacab2245d75dd8b44c6d51f474d3a035ce35ec1286  ./modules/ochrona-zabytkow/czesc-05-plac-zabaw-mikrokawalerki.md
 ea0f6543562d6356a8865f5f6fd338560f8171f49cd8f4fec18a63d0d64ef900  ./modules/ochrona-zabytkow/czesc-06-parking-przeksztalcenie-cross.md
-a980c7a664790162b4e1301d663a42ed99862c2a69ac5a09810206beef252d56  ./references/CHANGELOG.md
+afff893ccc7f2497df960879de06d0fdf8e6d407be743ec24d342117e5a5fd4c  ./references/CHANGELOG.md
 abe6aa1f0c7be329d8f30b4e26b575581c1ed0421413f61d72d7af313e414223  ./references/HISTORIA-ZMIAN-PLIKOW.md

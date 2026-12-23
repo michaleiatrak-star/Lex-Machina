@@ -160,10 +160,10 @@ INTERPRETACJE PODATKOWE I POKREWNE
   sądowoadministracyjnego (statystycznie większość skarg jest
   oddalana) — dotąd CAŁKOWICIE nieobecny w systemie mimo że stanowi
   podstawowy punkt odniesienia dla oceny szans powodzenia skargi.
-  ⭐ Uzasadnienie wyroku oddalającego sporządza się WYŁĄCZNIE na
-  WNIOSEK skarżącego, złożony w terminie 7 dni od ogłoszenia wyroku
-  lub doręczenia odpisu sentencji (⛔ odwrotnie niż przy uwzględnieniu
-  skargi — tam uzasadnienie sporządza się Z URZĘDU).
+  ⭐ Uzasadnienie wyroku oddalającego sporządza się na WNIOSEK STRONY
+  (nie tylko skarżącego) zgłoszony w 7 dni od ogłoszenia wyroku albo
+  doręczenia odpisu sentencji — art. 141 § 2 (⛔ odwrotnie niż przy
+  uwzględnieniu skargi — tam uzasadnienie sporządza się Z URZĘDU, § 1).
 ```
 
 ## 5. ⭐⭐⭐ UWZGLĘDNIENIE SKARGI NA BEZCZYNNOŚĆ LUB PRZEWLEKŁOŚĆ (art. 149)
@@ -194,7 +194,7 @@ INTERPRETACJE PODATKOWE I POKREWNE
 ⭐⭐ ART. 149 §1b — FAKULTATYWNE rozstrzygnięcie merytoryczne: w
   przypadku pkt 1 i 2 sąd MOŻE PONADTO orzec o ISTNIENIU lub
   NIEISTNIENIU uprawnienia/obowiązku, jeżeli pozwala na to CHARAKTER
-  sprawy oraz NIEBUDZĄCE wątpliwości okoliczności stanu faktycznego
+  sprawy oraz NIEBUDZĄCE UZASADNIONYCH wątpliwości okoliczności stanu faktycznego
   i prawnego (⭐ w odróżnieniu od art. 145a PPSA, gdzie taka kompetencja
   ma charakter OBLIGATORYJNY w określonych przypadkach — tu jest to
   uprawnienie fakultatywne sądu).
@@ -202,8 +202,8 @@ INTERPRETACJE PODATKOWE I POKREWNE
 ⭐⭐⭐ ART. 149 §2 — SANKCJE: sąd, w przypadku §1, MOŻE PONADTO orzec Z
   URZĘDU albo NA WNIOSEK strony o:
   → wymierzeniu organowi GRZYWNY w wysokości określonej w art. 154 §6
-    (⭐⭐⭐ RÓWNOWARTOŚĆ DZIESIĘCIOKROTNOŚCI przeciętnego miesięcznego
-    wynagrodzenia — w 2026 r. ok. **89 035,60 zł**), ALBO
+    (⭐⭐⭐ DO WYSOKOŚCI dziesięciokrotności przeciętnego miesięcznego
+    wynagrodzenia — w 2026 r. ok. **89 035,60 zł** to górna granica), LUB
   → przyznaniu OD ORGANU na rzecz SKARŻĄCEGO sumy pieniężnej DO
     WYSOKOŚCI POŁOWY tej kwoty (⭐ ok. 44 517,80 zł w 2026 r.) — funkcja
     KOMPENSACYJNA (zadośćuczynienie skarżącemu), nie tylko

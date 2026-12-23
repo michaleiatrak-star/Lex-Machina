@@ -14,21 +14,23 @@
 **Weryfikacja:** ELI (RZĄD 1) i EUR-Lex przed każdym cytowaniem.
 
 ## Zakres
-Certyfikat energetyczny: obowiązkowy przy sprzedaży lub najmie budynku/lokalu
-(art. 11 u.ch.e.b.). Skala A–G (klasy energetyczne). Centralny rejestr certyfikatów
-(portal BEP, prowadzony przez GUNB).
+Świadectwo charakterystyki energetycznej: przekazanie nabywcy przy akcie notarialnym, a najemcy
+kopii lub wydruku przy zawarciu umowy (art. 11 ust. 1); prawa nie można się zrzec (ust. 4).
+Centralny rejestr prowadzi minister właściwy ds. budownictwa — aktualną skalę i wzór sprawdź w ELI.
 
-EPBD recast (2024): Dyrektywa zobowiązuje do stopniowego wygaszenia budynków klasy F i G
-do 2030/2033. Nowe budynki od 2028 (publiczne) i 2030 — NZEB (Nearly Zero Energy Building).
-Polska musi wdrożyć do 2026 r.
+EPBD (dyrektywa (UE) 2024/1275): nowe budynki BEZEMISYJNE — od 1.01.2028 własność instytucji
+publicznych, od 1.01.2030 wszystkie (art. 7). Budynki NIEMIESZKALNE: poniżej progu 16% najgorszych
+od 2030 i 26% od 2033 (art. 9 ust. 1). Mieszkalne: krajowa trajektoria — zużycie co najmniej −16% do 2030
+i −20–22% do 2035 (ust. 2). ⛔ Dyrektywa nie nakazuje „wygaszenia klas F i G” w każdym budynku.
+Termin transpozycji minął 29.05.2026; w ELI brak ustawy wdrażającej (wyszukiwanie 2026-12-23).
 
 Powiązane: premie termomodernizacyjne i deklaracje CEEB — `mod-ustawa-termomodernizacja-CEEB`; izolacyjność cieplna i oszczędność energii w WT 2026 (dz. X, § 356–357; energia słoneczna § 358) — `mod-PrBud-uzupelnienie-pokrycia-2026` § 9b.
 
 ## Zasady absolutne
 ```
-Obowiązek:    Przy każdej transakcji sprzedaży/najmu — kara za brak: 5000 zł
+Obowiązek:    Sprzedaż i najem — niewykonanie: kara grzywny za wykroczenie (art. 41 ust. 1 pkt 3)
 Uprawnienie:  Certyfikator — egzamin + wpis do rejestru (GUNB)
-Ważność:      10 lat od wystawienia
+Ważność:      10 lat od sporządzenia; wcześniej wygasa po robotach zmieniających charakterystykę (art. 14)
 Nowe budynki: Obowiązek spełnienia wymagań EP (wskaźnik nieodnawialnej energii)
 ```
 

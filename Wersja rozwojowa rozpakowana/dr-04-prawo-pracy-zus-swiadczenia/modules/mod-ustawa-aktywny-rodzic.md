@@ -35,10 +35,14 @@ niepełnosprawności — dotyczy WARIANTU 1, nie tylko podstawowych 1500 zł.
 
 ## Warunki nabycia prawa
 ```
-Dziecko: od 12 miesiąca życia do ukończenia 3 lat (lub 4 lat gdy brak miejsca w żłobku)
+Dziecko: „w pracy” i „w domu” — od miesiąca ukończenia 12. miesiąca życia do miesiąca przed
+         ukończeniem 36. miesiąca (art. 11 ust. 1, 19 ust. 2); „w żłobku” — do końca roku szkolnego,
+         w którym kończy 3 lata, a przy braku możliwości przedszkola 4 lata (art. 15 ust. 1)
+Aktywność: przy wariancie „w pracy” podstawa składek co najmniej 100% minimalnego wynagrodzenia
+         (wyjątki w art. 10)
 Wniosek: do ZUS przez PUE ZUS
-Wykluczenia: Nie przysługuje gdy dziecko uczęszcza do żłobka finansowanego z budżetu
-             (przy wariancie "aktywnie w domu")
+Wykluczenia: „w pracy” nie przysługuje na dziecko objęte opieką żłobka, klubu dziecięcego,
+         przedszkola albo dziennego opiekuna (art. 9 ust. 1); inne — art. 12, 16
 ```
 
 ## Zasady absolutne

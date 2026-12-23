@@ -149,13 +149,13 @@ dane Europolu], adwokaci-kmp.pl [sierpień 2025], csp.edu.pl
 Mały świadek koronny (art. 60 §3-4 KK) — nadzwyczajne złagodzenie kary
   (nie pełne zwolnienie) w zamian za ujawnienie informacji organom
   ścigania — dostępny szerzej niż "duży" świadek koronny.
-Rozszerzona konfiskata (art. 45 §2 KK) — domniemanie, że mienie nabyte
-  w okresie działalności w zorganizowanej grupie pochodzi z przestępstwa,
-  chyba że sprawca/zainteresowany wykaże legalne pochodzenie — istotne
-  narzędzie w sprawach o art. 258 połączonych z przestępstwami majątkowymi.
-Przepadek przedsiębiorstwa (art. 44a KK) — możliwy gdy przedsiębiorstwo
-  służyło do popełnienia przestępstwa lub ukrycia korzyści z niego —
-  weryfikuj przesłanki aktualne w ELI (RZĄD 1).
+Rozszerzona konfiskata (art. 45 §2 KK) — domniemanie, że mienie objęte we władanie
+  w okresie 5 LAT przed czynem (do wyroku) pochodzi z przestępstwa, chyba że sprawca lub
+  zainteresowany obali domniemanie. Warunek: korzyść znacznej wartości ALBO przestępstwo
+  zagrożone karą o górnej granicy co najmniej 5 lat, ALBO popełnione w grupie/związku.
+Przepadek przedsiębiorstwa (art. 44a KK) — fakultatywny, gdy sprawca osiągnął korzyść
+  ZNACZNEJ WARTOŚCI, a przedsiębiorstwo służyło do przestępstwa lub ukrycia korzyści;
+  także przedsiębiorstwo niestanowiące własności sprawcy (§ 2).
 ```
 
 ---
@@ -187,13 +187,10 @@ NAJCIĘŻSZY — Art. 119 KK (poza Rozdz. XXXII, ale tematycznie powiązany):
       → do 3 lat pozbawienia wolności
   §1a: propagowanie ideologii nawołującej do PRZEMOCY w celu wpływania
       na życie polityczne/społeczne → ta sama kara
-  §2: produkcja/rozpowszechnianie nośników z ww. treścią/symboliką
-      totalitarną w celu propagowania → do 2 lat (typ podstawowy
-      dystrybucji, łagodniejszy niż propagowanie wprost)
-  §3: KONTRATYP — nie popełnia przestępstwa, kto działa w ramach
-      działalności ARTYSTYCZNEJ, EDUKACYJNEJ, KOLEKCJONERSKIEJ lub
-      NAUKOWEJ (kluczowa linia obrony dla historyków, kolekcjonerów
-      militariów, twórców)
+  §2: produkcja, utrwalanie, posiadanie, rozpowszechnianie nośników z ww. treścią/symboliką
+      w celu rozpowszechniania → TA SAMA KARA co § 1 (do 3 lat)
+  §3: KONTRATYP — dotyczy TYLKO czynu z § 2: działalność artystyczna, edukacyjna,
+      kolekcjonerska lub naukowa (nie obejmuje propagowania z § 1)
   §4: obligatoryjny przepadek przedmiotów (nawet nienależących do sprawcy)
 
 NAJLŻEJSZY (ale wciąż przestępstwo, nie wykroczenie) — Art. 257 KK:
@@ -292,14 +289,11 @@ START: W jakim CELU wykorzystano deepfake/klonowanie głosu/manipulację
 │  ZASZKODZENIA REPUTACJI (rozpowszechnianie deepfake'a kompromitującego)
 │  → ART. 212 KK (zniesławienie, prywatnoskargowe) lub ART. 216 KK
 │    (zniewaga) — patrz `mod-KK-art212-216-przeciwko-czci.md`
-│  → Jeśli treść ma charakter SEKSUALNY (np. deepfake pornograficzny
-│    przedstawiający realną osobę bez jej zgody) — sprawdź DODATKOWO
-│    kwalifikację z Rozdziału XXV KK (BLOK J kwalifikatora) — ⚠️ brak w
-│    tej sesji jednoznacznego ustalenia, czy istnieje w KK przepis
-│    dedykowany "pornografii deepfake" — prawdopodobnie kwalifikacja
-│    przez art. 191a (rozpowszechnianie wizerunku nagiej osoby/w trakcie
-│    czynności seksualnej bez zgody) w zb. z art. 190a §2 — ZWERYFIKUJ
-│    PRZED UŻYCIEM, nie potwierdzono wprost w tej sesji
+│  → Jeśli treść ma charakter SEKSUALNY — art. 191a § 1 KK: rozpowszechnianie
+│    wizerunku nagiej osoby lub osoby w trakcie czynności seksualnej bez jej
+│    zgody → 3 miesiące – 5 lat, na wniosek pokrzywdzonego (§ 2); ew. zbieg
+│    z art. 190a § 2. ⚠️ Objęcie tym przepisem obrazu wygenerowanego (deepfake)
+│    jest SPORNE — ustawa nie wspomina o wizerunku sztucznym, sprawdź orzecznictwo
 │
 └─ CYBERATAK/PHISHING z użyciem generowanych przez AI treści
    → sprawdź `mod-KK-art267-269c-cyberprzestepstwa.md` /
@@ -353,8 +347,8 @@ z odpowiedzialnością karną, nie zamiast niej.
   podszycia się w celu wyłudzenia)?
   → art. 212/216 (uwaga: tryb prywatnoskargowy — koszt i inicjatywa
   po stronie pokrzywdzonego)
-□ Czy treść ma charakter seksualny/intymny? → ZWERYFIKUJ ODRĘBNIE
-  możliwy zbieg z art. 191a — NIE potwierdzono wprost w tej sesji
+□ Czy treść ma charakter seksualny/intymny? → art. 191a (na wniosek);
+  zastosowanie do deepfake'a sporne
 □ Niezależnie od powyższego — rozważ RÓWNOLEGŁE roszczenie cywilne
   z art. 23-24 KC (nie wyklucza ścieżki karnej)
 ```

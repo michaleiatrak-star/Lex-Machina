@@ -59,12 +59,11 @@ prawo wydawać decyzje administracyjne)?
       — tzw. łapówka "za nic", żeby urzędnik był "przychylny"); w §3
       korzyść jest powiązana z KONKRETNYM naruszeniem prawa przy
       wykonywaniu czynności — surowsze zagrożenie
+      ŻĄDANIE korzyści lub uzależnienie od niej czynności (§4) → 1-10 lat (jak §3)
 ```
 
-⚠️ **Czynny żal łapownika biernego (art. 229 §6 w zw. z art. 228 — ⚠️
-sprawdź dokładne brzmienie, czynny żal dotyczy głównie łapownictwa
-CZYNNEGO, art. 229 §6, NIE zawsze biernego — to częsty błąd, zweryfikuj
-zakres podmiotowy przed powołaniem się na niekaralność).
+⚠️ **Czynny żal łapownika biernego NIE ISTNIEJE** — klauzula niekaralności z art. 229 §6
+dotyczy wyłącznie strony CZYNNEJ. Bierna może liczyć najwyżej na zasady ogólne (art. 60 KK).
 
 ---
 
@@ -147,27 +146,23 @@ START: Czy funkcjonariusz publiczny, PRZEKRACZAJĄC SWOJE UPRAWNIENIA
 lub NIE DOPEŁNIAJĄC OBOWIĄZKÓW, DZIAŁAŁ NA SZKODĘ interesu publicznego
 lub prywatnego?
 │
-├─ Typ podstawowy, nieumyślny brak wymogu korzyści (art. 231 §1) →
+├─ Typ podstawowy — umyślny (art. 231 §1) →
 │  do 3 lat — ⚠️ NIE WYMAGA korzyści majątkowej jako znamienia (różnica
 │  od 228-230) — wystarczy sama szkoda wynikająca z przekroczenia
 │  uprawnień/zaniechania obowiązków
 │
 ├─ Działanie W CELU OSIĄGNIĘCIA KORZYŚCI MAJĄTKOWEJ LUB OSOBISTEJ
 │  (art. 231 §2) → od roku do 10 lat (surowszy niż §1 — tu KORZYŚĆ jest
-│  motywem, co zbliża do korupcji sensu stricto, choć formalnie to
-│  wciąż nadużycie funkcji, nie łapownictwo — możliwy ZBIEG z art. 228,
-│  jeśli korzyść pochodziła od osoby trzeciej w zamian za konkretne
-│  działanie)
+│  motywem). ⛔ §2 NIE stosuje się, gdy czyn wyczerpuje znamiona art. 228
+│  (art. 231 §4)
 │
 └─ Działanie NIEUMYŚLNE, wyrządzające istotną szkodę (art. 231 §3) →
    grzywna, ograniczenie wolności lub do 2 lat
 ```
 
-⚠️ **Zbieg 228 vs 231 §2** — gdy funkcjonariusz przyjmuje korzyść I W
-ZAMIAN przekracza uprawnienia na szkodę interesu — możliwa kwalifikacja
-kumulatywna (art. 11 §2 KK, jeden czyn wyczerpujący znamiona obu
-przepisów) — nie automatyczne wyłączenie jednego przez drugi, wymaga
-analizy konkretnego stanu faktycznego.
+⚠️ **Zbieg 228 vs 231 §2 — WYŁĄCZONY (art. 231 §4):** gdy czyn wyczerpuje znamiona
+art. 228, §2 nie stosuje się. Możliwa kwalifikacja kumulatywna art. 228 z art. 231 §1
+(art. 11 §2 KK), jeżeli funkcjonariusz ponadto przekroczył uprawnienia na szkodę interesu.
 
 ---
 

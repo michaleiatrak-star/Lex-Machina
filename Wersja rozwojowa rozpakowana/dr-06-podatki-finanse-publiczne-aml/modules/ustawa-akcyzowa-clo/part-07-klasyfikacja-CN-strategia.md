@@ -32,7 +32,7 @@ Klasyfikacja opiera się na OBIEKTYWNYCH cechach towaru (skład, funkcja,
   przy towarach złożonych decyduje materiał/element nadający zasadniczy
   charakter całości
 NARZĘDZIE OCHRONNE: Wiążąca Informacja Taryfowa (WIT) — decyzja Dyrektora
-  Izby Administracji Skarbowej, wiąże organy celne przez 3 lata, chroni
+  Krajowej Informacji Skarbowej (od 1.07.2023), wiąże organy celne przez 3 lata, chroni
   przed sankcjami przy późniejszej kontroli (analogicznie: WIS — wiążąca
   informacja stawkowa VAT, WIA — akcyzowa)
 Odpowiedzialność za poprawność kodu CN spoczywa na ZGŁASZAJĄCYM, nawet
@@ -88,10 +88,13 @@ ROZRÓŻNIENIE OD OSZUSTWA Z KK (art. 286 KK):
   zaniżeniu zobowiązania.
 
 DODATKOWE PRZESTĘPSTWA W ROZDZIALE 7 KKS (przeciwko obowiązkom celnym):
-  Art. 85-86 — nieprzedstawienie towaru/przemyt
-  Art. 88 — naruszenie zamknięcia celnego
-  Art. 89 — wyłudzenie pozwolenia/dokumentu obrotu z zagranicą przez
-    podstępne wprowadzenie w błąd — do 720 stawek dziennych lub 2 lata PW
+  Art. 85 — wyłudzenie pozwolenia lub podobnego dokumentu obrotu z zagranicą przez
+    podstępne wprowadzenie w błąd — do 720 stawek dziennych lub do 2 lat PW, albo obie kary
+  Art. 86 — przemyt (niedopełnienie zgłoszenia, nieprzedstawienie towaru)
+  Art. 88 — odprawa czasowa: brak powrotnego wywozu/zamknięcia procedury — do 720 stawek
+  Art. 89 — zmiana celu lub przeznaczenia towaru zwolnionego z cła — do 720 stawek
+  Art. 90 — usunięcie towaru spod dozoru, zniszczenie zamknięcia celnego — do 720 stawek
+    lub do 3 lat PW, albo obie kary
   Art. 91 — paserstwo celne (nabycie/przechowanie/przewóz towaru z
     przestępstwa celnego) — do 720 stawek dziennych lub 3 lata PW
     (§2: paserstwo NIEUMYŚLNE — powinien i mógł przypuszczać — tylko grzywna)

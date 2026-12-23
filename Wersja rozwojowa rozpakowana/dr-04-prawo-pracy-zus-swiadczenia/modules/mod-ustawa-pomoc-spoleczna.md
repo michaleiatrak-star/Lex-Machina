@@ -51,20 +51,15 @@ KRYTERIUM DOCHODOWE (art. 8 ustawy, podstawa: rozporządzenie RM z
   uchwałę przed odmową z powodu przekroczenia kryterium ustawowego
 
 PRZESŁANKA MATERIALNA (art. 7): dochód poniżej kryterium ORAZ
-  wystąpienie co najmniej JEDNEGO z powodów wymienionych w art. 7 pkt
-  2-15 (⚠️ katalog powodów NIE wypisany w tej sesji — sprawdź ISAP przy
-  konkretnej sprawie) LUB innych okoliczności uzasadniających pomoc
+wystąpienie co najmniej JEDNEGO z powodów z art. 7 pkt 2–15 lub innych okoliczności
+uzasadniających pomoc (m.in. sieroctwo, bezdomność, bezrobocie, niepełnosprawność, długotrwała
+lub ciężka choroba, przemoc domowa, bezradność, alkoholizm lub narkomania, zdarzenie losowe)
 
 ZASIŁEK STAŁY (dla osób trwale niezdolnych do pracy z powodu wieku lub
   całkowicie niezdolnych do pracy):
   □ Osoba samotnie gospodarująca: różnica między 130% kryterium (1313 zł)
-    a dochodem tej osoby, MAX 1000 zł... ⚠️ ROZBIEŻNA maksymalna kwota
-    między źródłami: infor.pl (2 artykuły) podaje starą wartość max
-    1000 zł w jednym miejscu, ale w innym artykule (marzec 2026) oraz
-    gazetaprawna.pl (marzec 2026) i rynekzdrowia.pl (grudzień 2025)
-    ZGODNIE podają NOWY max: **1229,05 zł** (wzrost z 1000 zł) — NOWA
-    wartość jest nowsza czasowo i szerzej potwierdzona, przyjąć 1229,05
-    zł jako aktualną, ale ZWERYFIKOWAĆ w ISAP przed cytowaniem w piśmie
+  a dochodem tej osoby, MAX 1229 zł (rozp. RM z 12.07.2024, Dz.U. 2024 poz. 1044, § 1 pkt 2
+  lit. d; kwota 1000 zł w art. 37 ust. 2 ustawy jest zweryfikowana tym rozporządzeniem)
   □ Osoba w rodzinie: różnica między 130% kryterium na osobę w rodzinie
     (1069,90 zł) a dochodem na osobę w rodzinie
 
@@ -72,7 +67,7 @@ INNE KWOTY (podwyższone od 2025, potwierdzone stabilne w 2026):
   □ Pomoc na usamodzielnienie: wzrost do 2066 zł (z 1837 zł)
   □ Świadczenie na naukę języka polskiego dla cudzoziemców ze statusem
     uchodźcy/ochroną uzupełniającą/pobytem czasowym: wzrost do 950 zł
-    (z 721 zł) — minimalna kwota
+  (z 721 zł) — kwota minimalna; maksymalna 1679 zł
 
 DOCHÓD — SPOSÓB LICZENIA (art. 8 ust. 3 i n.): suma miesięcznych
   przychodów z miesiąca poprzedzającego wniosek (lub miesiąca złożenia

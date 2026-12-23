@@ -40,7 +40,7 @@ Ubezpieczenie społeczne rolników (emerytalno-rentowe, wypadkowe, chorobowe i m
 
 ```
 □ Czy rolnik podlega KRUS czy ZUS? → ustal warunki podlegania
-□ Jaki rodzaj świadczenia: emerytura rolnicza / renta inwalidowa / zasiłek chorobowy / jednorazowe odszkodowanie za wypadek?
+□ Jaki rodzaj świadczenia: emerytura rolnicza / renta rolnicza z tytułu niezdolności do pracy / zasiłek chorobowy / jednorazowe odszkodowanie za wypadek?
 □ Data doręczenia decyzji KRUS → OBLICZ TERMIN 1 MIESIĄCA na odwołanie
 □ Czy złożono sprzeciw od orzeczenia? (analogicznie jak ZUS — obowiązkowy)
 □ Czy rolnik prowadzi jednocześnie działalność gospodarczą? → może podlegać ZUS

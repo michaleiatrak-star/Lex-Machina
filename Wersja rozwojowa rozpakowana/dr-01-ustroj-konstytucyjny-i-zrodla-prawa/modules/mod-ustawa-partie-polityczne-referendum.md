@@ -23,8 +23,8 @@ Partie polityczne (rejestracja, finanse, subwencja, sprawozdania, delegalizacja)
 |---|---|
 | Ustawa o partiach politycznych z dnia 27 czerwca 1997 r. | Dz.U. 2023 poz. 1215 t.j. |
 | Ustawa o referendum ogólnokrajowym z dnia 14 marca 2003 r. | Dz.U. 2025 poz. 300 t.j. ze zm. |
-| Ustawa o referendum lokalnym | weryfikuj aktualny t.j. w ELI (RZĄD 1) |
-| Ustawa o wykonywaniu inicjatywy ustawodawczej przez obywateli | weryfikuj aktualny t.j. w ISAP |
+| Ustawa o referendum lokalnym | t.j. Dz.U. 2025 poz. 472 |
+| Ustawa o wykonywaniu inicjatywy ustawodawczej przez obywateli | t.j. Dz.U. 2018 poz. 2120 |
 | Konstytucja RP — art. 11, 13, 62, 118 ust. 2, 125 | Dz.U. 1997 nr 78 poz. 483 |
 
 ---
@@ -58,7 +58,9 @@ Partie polityczne (rejestracja, finanse, subwencja, sprawozdania, delegalizacja)
 ```
 DOPUSZCZALNE ŹRÓDŁA FINANSOWANIA:
   □ Składki członkowskie
-  □ Darowizny od osób fizycznych (limit roczny — weryfikuj w ELI (RZĄD 1))
+  □ Wpłaty obywateli polskich stale zamieszkałych w RP — łącznie do 15-krotności minimalnego
+    wynagrodzenia rocznie od osoby (art. 25 ust. 1 i 4 UPP; odrębnie Fundusz Wyborczy
+    i składki do kwoty minimalnego wynagrodzenia)
   □ Dotacje z budżetu państwa (na działalność statutową)
   □ Subwencje wyborcze z budżetu państwa
   □ Kredyty bankowe na cele statutowe
@@ -86,10 +88,12 @@ Koalicja:           co najmniej 6% (art. 28 ust. 1 pkt 2 UPP)
 ### Sprawozdania finansowe partii
 
 ```
-Obowiązek: partia składa coroczne sprawozdanie finansowe do PKW
-Termin: weryfikuj aktualny termin w ustawie o partiach w ELI (RZĄD 1)
-Kontrola PKW: PKW może przyjąć, odrzucić lub zmniejszyć subwencję
-Odwołanie od decyzji PKW: weryfikuj tryb w ustawie o partiach w ELI (RZĄD 1)
+Obowiązki: informacja o subwencji (art. 34) i sprawozdanie o źródłach pozyskania środków
+           (art. 38) — do PKW do 31 MARCA za poprzedni rok
+Kontrola PKW: 6 miesięcy — przyjęcie, przyjęcie ze wskazaniem uchybień albo odrzucenie
+              (art. 34a, 38a)
+Skarga na odrzucenie: do Sądu Najwyższego w 7 DNI od doręczenia postanowienia (art. 34b ust. 1,
+              38b); SN orzeka w 7 sędziów w 60 dni
 Skutek odrzucenia: utrata prawa do subwencji lub dotacji
 ```
 
@@ -139,7 +143,7 @@ SKUTEK WYNIKU WIĄŻĄCEGO:
 
 ## 5. REFERENDUM LOKALNE
 
-> **Podstawa:** Ustawa o referendum lokalnym — weryfikuj aktualny t.j. w ELI (RZĄD 1).
+> **Podstawa:** Ustawa o referendum lokalnym — t.j. Dz.U. 2025 poz. 472.
 
 ```
 Przedmiot: sprawy dotyczące wspólnoty samorządowej
@@ -147,7 +151,7 @@ Przedmiot: sprawy dotyczące wspólnoty samorządowej
 
 Zarządzenie:
   → Rada gminy / powiatu / sejmik województwa (uchwała)
-  → Mieszkańcy — inicjatywa obywatelska (próg podpisów: weryfikuj w ustawie)
+  → Mieszkańcy — wniosek co najmniej 10% uprawnionych gminy albo powiatu, 5% województwa (art. 4)
 
 Ważność: udział co najmniej 30% uprawnionych (art. 55 ust. 1 URefLok)
   Odwołanie organu z wyborów bezpośrednich: ważne przy udziale nie mniejszym niż 3/5 liczby biorących udział w wyborze odwoływanego organu (art. 55 ust. 2)
@@ -162,7 +166,7 @@ Ważność: udział co najmniej 30% uprawnionych (art. 55 ust. 1 URefLok)
 ```
 Liczba podpisów: 100 000 obywateli uprawnionych do głosowania
 Procedura: Ustawa o wykonywaniu inicjatywy ustawodawczej przez obywateli
-  → weryfikuj aktualny t.j. w ELI (RZĄD 1)
+  → t.j. Dz.U. 2018 poz. 2120
 Termin na zebranie podpisów i wniesienie projektu: 3 miesiące od postanowienia Marszałka o przyjęciu zawiadomienia albo SN (art. 10 ust. 2 UInic)
 Złożenie: Marszałek Sejmu; projekt niezakończony w kadencji jest rozpatrywany przez Sejm następnej kadencji bez ponownego wniesienia (art. 4 ust. 3 UInic); pierwsze czytanie w 3 miesiące od wniesienia albo postanowienia SN o liczbie podpisów (art. 13)
   (zasada dyskontynuacji — wyjątek dla inicjatyw obywatelskich: weryfikuj)

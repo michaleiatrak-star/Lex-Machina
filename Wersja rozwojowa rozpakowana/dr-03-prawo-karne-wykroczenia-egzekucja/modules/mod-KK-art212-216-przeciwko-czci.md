@@ -23,9 +23,7 @@ publicznej lub narazić na utratę zaufania potrzebnego dla danego
 stanowiska/zawodu/rodzaju działalności?
 │
 ├─ Forma podstawowa (art. 212 §1) → grzywna lub ograniczenie wolności
-│  (BEZ pozbawienia wolności w typie podstawowym po nowelizacji 2024 —
-│  ⚠️ sprawdź aktualne brzmienie, przepis był przedmiotem częstych zmian:
-│  depenalizacja 2024 vs przywrócenie kary pozbawienia wolności — WERYFIKUJ)
+│  (bez kary pozbawienia wolności); rok PW grozi tylko przy § 2
 │
 ├─ Za pomocą ŚRODKÓW MASOWEGO KOMUNIKOWANIA (art. 212 §2) — prasa,
 │  internet, radio, TV → zagrożenie surowsze niż §1
@@ -81,18 +79,15 @@ zachowanie — to różnica od art. 212)?
 (art. 212 §4, art. 216 §5) — pokrzywdzony sam wnosi i popiera oskarżenie
 (prywatny akt oskarżenia do sądu, nie zawiadomienie do prokuratury).
 
-WYJĄTEK: jeżeli pokrzywdzonym jest funkcjonariusz publiczny podczas/
-w związku z pełnieniem obowiązków służbowych → ściganie na WNIOSEK
-(nie prywatnoskargowo) — prokurator obejmuje ściganie z urzędu po
-złożeniu wniosku przez pokrzywdzonego (art. 212 §4 zd. 2 / analogicznie
-art. 216 §5).
+BRAK WYJĄTKU dla funkcjonariusza publicznego w art. 212 i 216. Prokurator może
+wszcząć sprawę lub do niej wstąpić, gdy wymaga tego ochrona praworządności lub
+interes społeczny (art. 60 § 1 KPK) — dalej toczy się z urzędu. Zniewaga
+funkcjonariusza podczas i w związku z obowiązkami → art. 226 KK (z urzędu).
 ```
 
-⚠️ **Termin do wniesienia prywatnego aktu oskarżenia** liczy się od
-dnia, w którym pokrzywdzony dowiedział się o osobie sprawcy — sprawdź
-ogólny termin przedawnienia z art. 101 §2a KK (3 lata od popełnienia,
-max 5 lat od ustania skutków) w połączeniu z terminami procesowymi KPK
-dla spraw prywatnoskargowych.
+⚠️ **Przedawnienie (art. 101 § 2 KK):** karalność ustaje z upływem ROKU od dnia,
+w którym pokrzywdzony dowiedział się o osobie sprawcy, nie później niż po 3 LATACH
+od popełnienia czynu. Prywatny akt oskarżenia wnieś przed tym terminem.
 
 ---
 
@@ -100,9 +95,9 @@ dla spraw prywatnoskargowych.
 
 | Czyn | Przepis | Tryb | Test prawdziwości? |
 |---|---|---|---|
-| Zniesławienie (zwykłe) | art. 212 §1 | prywatnoskargowy (wyjątek: funkcjonariusz — wnioskowy) | TAK (art. 213) |
+| Zniesławienie (zwykłe) | art. 212 §1 | prywatnoskargowy | TAK (art. 213) |
 | Zniesławienie przez media | art. 212 §2 | j.w. | TAK |
-| Zniewaga (zwykła) | art. 216 §1 | prywatnoskargowy (wyjątek: funkcjonariusz — wnioskowy) | NIE |
+| Zniewaga (zwykła) | art. 216 §1 | prywatnoskargowy | NIE |
 | Zniewaga przez media | art. 216 §2 | j.w. | NIE |
 | Znieważenie funkcjonariusza publicznego podczas pełnienia obowiązków | art. 226 §1 KK | z urzędu (odrębny przepis, poza zakresem tego modułu) | NIE |
 

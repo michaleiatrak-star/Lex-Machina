@@ -44,7 +44,7 @@ art. 91 jako „niedopełnienie obowiązku celnego".
 → tylko grzywna do 720 stawek; **nie przekracza ustawowego progu** (5-krotność, art. 53 § 3 i § 6)
 → wykroczenie skarbowe.
 
-> **Kwalifikator karny:** Przemyt narkotyków, broni lub substancji REACH/ADR → kumulatywna kwalifikacja KKS + KK (art. 55 KK, art. 163 KK, ustawa o przeciwdziałaniu narkomanii).
+> **Kwalifikator karny:** przemyt narkotyków → art. 55 ustawy o przeciwdziałaniu narkomanii; broni → art. 263 KK. Zbieg KKS z innym przestępstwem jest IDEALNY (art. 8 KKS): stosuje się każdy z przepisów, wykonaniu podlega najsurowsza kara — nie kumulatywna kwalifikacja z art. 11 § 2 KK.
 
 ### Czynny żal (art. 16 KKS)
 - Skuteczny do czasu wszczęcia postępowania przez organ
@@ -56,10 +56,10 @@ art. 91 jako „niedopełnienie obowiązku celnego".
 ## 4. ORGANY I ŚCIEŻKA ODWOŁAWCZA (AKCYZA)
 
 ```
-Urząd Celno-Skarbowy (UCS)
+Naczelnik US albo naczelnik UCS (import, kontrola celno-skarbowa — art. 14 ustawy akcyzowej)
   ↓ decyzja I instancji (akcyza)
 Dyrektor Izby Administracji Skarbowej (IAS)
-  ↓ odwołanie (14 dni od doręczenia decyzji UCS)
+  ↓ odwołanie (14 dni od doręczenia decyzji I instancji)
 Wojewódzki Sąd Administracyjny (WSA)
   ↓ skarga (30 dni od doręczenia decyzji IAS)
 Naczelny Sąd Administracyjny (NSA)

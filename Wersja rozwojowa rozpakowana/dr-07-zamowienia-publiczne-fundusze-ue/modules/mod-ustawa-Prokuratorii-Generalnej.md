@@ -7,7 +7,8 @@
 ## Akt prawny
 **Ustawa z 15.12.2016 r. o Prokuratorii Generalnej Rzeczypospolitej Polskiej**
 - Tekst jednolity: **Dz.U. 2024 poz. 1192** (obwieszczenie Marszałka Sejmu z 28.07.2024; zastępuje t.j. 2023.1109) ze zm.
-  VER: isap.sejm.gov.pl [2026-08-15] — FAZA 3E (audyt-systemu-v4): progi kwotowe zastępstwa (5 mln PLN) i opiniowania (100 mln PLN) potwierdzone AKTUALNE — nowy t.j. konsoliduje zmiany redakcyjne (Sąd Polubowny art. 26, portal informacyjny, podpis elektroniczny), bez zmiany progów
+VER: https://eli.gov.pl/eli/DU/2024/1192/ogl — odczyt art. 4, 7, 8, 18
+⛔ KOREKTA 2026-12-23: progi „5 mln PLN” (zastepstwo) i „100 mln PLN” (opiniowanie) nie maja podstawy w ustawie.
 
 **Weryfikacja w ELI (RZĄD 1) przed kazdy cytowaniem.**
 
@@ -17,17 +18,21 @@ opiniowania aktow prawnych i innych zadan zwiazanych z ochrana prawna interesow 
 
 ## Zastepstwo procesowe
 ```
-Obowiazkowe:  W sprawach, w ktorych wartsc sporta > 5 000 000 PLN
-              Sprawy przed Sadem Najwyzszym i NSA
-              Sprawy o stwierdzenie niewaznoci aktow wykonawczych
-Fakultatywne: W innych sprawach na wniosek organu lub PGSP
+Obowiazkowe (art. 7 ust. 2): sprawy, ktore w I instancji rozpoznaje sad OKREGOWY; stwierdzenie
+              zasiedzenia przy wartosci > 1 000 000 zl; sady polubowne; uchylenie, uznanie
+              i wykonalnosc wyroku sadu polubownego
+Wylaczne:     Sad Najwyzszy (art. 4 ust. 1 pkt 1)
+Fakultatywne: przejecie kazdej sprawy dla ochrony waznych praw lub interesow SP (art. 7 ust. 5);
+              przekazanie zastepstwa podmiotowi reprezentujacemu SP (art. 8)
+Bez PGRP:     nadanie klauzuli wykonalnosci (art. 7 ust. 4)
 ```
 
 ## Opiniowanie
 ```
 Projekty aktow prawnych w zakresie ochrony interesow Skarbu Panstwa
-Umowy na roboty budowlane lub dostawy > 100 mln PLN (obowiazek konsultacji)
-Ugody sadowe w sprawach o duzej wartosci
+Obowiazkowa opinia (art. 18): projekty umow, ugod i jednostronnych czynnosci SP o wartosci
+> 50 000 000 zl oraz zamowienia publiczne > 50 000 000 zl; wniosek 15 dni przed czynnoscia,
+opinia w 14 dni — milczenie oznacza brak zastrzezen (ust. 3)
 ```
 
 ## Zalecenia i opinie

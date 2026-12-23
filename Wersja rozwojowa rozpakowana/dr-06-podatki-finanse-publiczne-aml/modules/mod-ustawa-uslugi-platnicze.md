@@ -6,8 +6,8 @@
 
 ## Akt prawny
 **Ustawa z 19.08.2011 r. o uslugach platniczych**
-- Tekst jednolity: **Dz.U. 2026 poz. 623** (t.j. z 24.04.2025)
-  VER: isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20240001572 [2026-05-31]
+- Tekst jednolity: Dz.U. 2026 poz. 623
+VER: https://eli.gov.pl/eli/DU/2026/623/ogl
 - Implementacja Dyrektywy PSD2 (UE 2015/2366)
 
 **Weryfikacja w ELI (RZĄD 1) przed kazdy cytowaniem.**
@@ -36,9 +36,9 @@ użytkownika, kontynuacja badania pokrycia)
   → 22.04.2026: zatwierdzenie TEKSTÓW przez Radę (COREPER)
   → 17.04.2026: OSTATECZNE teksty KOMPROMISOWE przekazane
     (dokumenty Rady 8221/26 — PSR, 8222/26 — PSD3)
-  → SPODZIEWANA publikacja W Dzienniku Urzędowym UE: DRUGA POŁOWA
-    2026 R. (⚠️ NA dzień tej weryfikacji — JESZCZE NIE
-    OPUBLIKOWANE)
+  → STAN 23.12.2026 (źródła branżowe, nie Dz.Urz.): Rada przyjęła stanowiska w pierwszym czytaniu
+    jesienią 2026 r.; publikacja PSR i PSD3 w Dz.Urz. UE spodziewana na początku 2027 r. Przed
+    powołaniem sprawdź EUR-Lex — do publikacji stosuj PSD2 i ustawę o usługach płatniczych
   → PSR (rozporządzenie): stosuje SIĘ po **21 MIESIĄCACH** od
     wejścia w życie (weryfikacja ODBIORCY przy przelewach: PO 27
     miesiącach)
@@ -156,11 +156,17 @@ lexlege.pl [dosłowny tekst Działu VIB], rpms.pl [luty 2026]).
 
 ## Ochrona uzytkownika (platnika)
 ```
-SCA (Silne uwierzytelnianie):     Wymagane przy platnosciach online > 30 EUR
-Odpowiedzialnosc banku:            Nieautoryzowana transakcja -> zwrot w 1 dzien roboczy
-Odpowiedzialnosc klienta:          Max 50 EUR przy zaniedbaniu (nieswiadome)
-Calkowita odpow. klienta:          Gdy dzialal umyslnie lub razaco niedbale
-Termin na zwrot:                   Niezwlocznie, nie pozniej niz nastepny dzien roboczy
+SCA (silne uwierzytelnianie):      Dostep do rachunku online, elektroniczna transakcja, czynnosc
+                                   zdalna z ryzykiem oszustwa (art. 32i); wyjatki (m.in. niskie kwoty)
+                                   w rozp. delegowanym (UE) 2018/389
+Nieautoryzowana transakcja:        Zwrot do konca nastepnego dnia roboczego od stwierdzenia lub
+                                   zgloszenia; wyjatek: uzasadnione podejrzenie oszustwa zgloszone
+                                   organom scigania (art. 46 ust. 1)
+Odpowiedzialnosc platnika:         Do rownowartosci 50 EUR, gdy uzyto utraconego, skradzionego lub
+                                   przywlaszczonego instrumentu (art. 46 ust. 2, wyjatki ust. 2a)
+Pelna odpowiedzialnosc platnika:   Umyslnosc albo razace niedbalstwo w naruszeniu art. 42 (ust. 3);
+                                   bez SCA po stronie banku — tylko umyslnosc (ust. 4a)
+Wygasniecie roszczen:              13 miesiecy bez powiadomienia dostawcy (art. 44 ust. 2)
 ```
 
 ## Open Banking (PSD2/PSD3)

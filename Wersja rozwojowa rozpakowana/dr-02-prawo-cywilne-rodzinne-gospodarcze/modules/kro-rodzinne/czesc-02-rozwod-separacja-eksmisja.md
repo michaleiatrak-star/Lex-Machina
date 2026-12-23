@@ -119,8 +119,9 @@ Na zgodny wniosek: sąd zaniecha orzekania o winie
 
 Skutki orzeczenia o winie:
   → wyłącznie winny NIE ma prawa do alimentów od drugiego małżonka
-  → niewinny może żądać alimentów niezależnie od pogorszenia sytuacji majątkowej
-    (art. 60 §2 KRO — weryfikuj w ELI (RZĄD 1))
+  → niewinny może żądać alimentów od wyłącznie winnego, gdy rozwód ISTOTNIE POGORSZYŁ jego sytuację
+    materialną — choćby nie był w niedostatku (art. 60 § 2 KRO); w pozostałych wypadkach wymagany
+    niedostatek (§ 1), a obowiązek małżonka niewinnego wygasa co do zasady po 5 latach (§ 3)
 ```
 
 ---
@@ -156,8 +157,9 @@ T3 — DOBRO MAŁOLETNICH DZIECI / OPINIA OZSS:
 
 T4 — MAJĄTEK I ALIMENTY:
   Ryzyko: ukrywanie dochodów/majątku (działalność gospodarcza, praca nieformalna).
-  Zaradczo: wniosek o wyjawienie majątku (art. 913 KPC — weryfikuj ISAP),
-  dowód z dokumentów ZUS/US, świadkowie na okoliczność stylu życia.
+  Zaradczo: wniosek o zobowiązanie strony do złożenia dokumentów (art. 248 KPC), informacje z ZUS/US
+  i banków przez sąd, świadkowie na okoliczność stylu życia. Wyjawienie majątku (art. 913 KPC) to
+  narzędzie EGZEKUCJI — nie służy w toku sprawy rozwodowej.
 
 T5 — CZYNNIK EMOCJONALNY / ESKALACJA:
   Ryzyko: instrumentalne wykorzystywanie dzieci (konflikt lojalności, ryzyko

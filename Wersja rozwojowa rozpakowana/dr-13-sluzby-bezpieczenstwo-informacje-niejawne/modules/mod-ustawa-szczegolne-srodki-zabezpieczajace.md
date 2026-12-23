@@ -24,18 +24,21 @@
 **Weryfikacja:** ELI (RZĄD 1) przed każdym cytowaniem.
 
 ## Zakres
-Środki stosowane wobec sprawców najcięższych przestępstw seksualnych i recydywistów
-po odbyciu kary. Centrum Psychiatrii Sądowej w Gostyninie. Orzekanie: sąd na wniosek
-dyrektora zakładu karnego lub sąd z urzędu.
+Osoby (art. 1, łącznie): odbywają karę pozbawienia wolności w systemie TERAPEUTYCZNYM; w toku wykonania
+kary stwierdzono upośledzenie umysłowe, zaburzenie osobowości lub preferencji seksualnych; co
+najmniej wysokie prawdopodobieństwo czynu z przemocą lub groźbą przeciw życiu, zdrowiu lub
+wolności seksualnej, zagrożonego karą o górnej granicy co najmniej 10 lat. Wniosek składa WYŁĄCZNIE
+dyrektor zakładu karnego (art. 9); orzeka sąd w składzie 3 sędziów zawodowych (art. 15).
 
 Środki: (1) nadzór prewencyjny, (2) umieszczenie w Krajowym Ośrodku Zapobiegania
-Zachowaniom Dyssocjalnym (KOZZiD) — bezterminowo.
+   Zachowaniom Dyssocjalnym (KOZZD, Gostynin) — bezterminowo.
 
 ## Zasady absolutne
 ```
-KOZZiD:    Orzeczenie sądu → umieszczenie bezterminowe, weryfikacja co 6 miesięcy
-Prawo do obrońcy: Pełne prawo do obrońcy w każdym etapie (art. 15 ustawy)
-Zakaz retroakcji: Stosowanie wyłącznie do osób, które odbywały karę po wejściu ustawy
+KOZZD:     Umieszczenie bezterminowe; sąd bada niezbędność pobytu co najmniej raz na 6 miesięcy
+           (art. 46; TK K 6/14 — opinia tylko jednego psychiatry niekonstytucyjna)
+Pełnomocnik: udział prokuratora i PEŁNOMOCNIKA na rozprawie jest obowiązkowy (art. 15 ust. 1)
+To nie kara ani środek zabezpieczający z KK; granice retroakcji oceniaj wg K 6/14 i orzecznictwa ETPC
 ```
 
 ## Połącz z

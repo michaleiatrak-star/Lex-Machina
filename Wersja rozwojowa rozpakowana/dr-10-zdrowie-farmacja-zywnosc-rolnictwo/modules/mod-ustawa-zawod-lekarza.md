@@ -9,7 +9,7 @@
 ## Akt prawny
 **Ustawa z 05.12.1996 r. o zawodach lekarza i lekarza dentysty**
 - Tekst jednolity: **Dz.U. 2026 poz. 37** (t.j. z 13.01.2026)
-  VER: isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20240001287 [2026-05-31]
+VER: https://eli.gov.pl/eli/DU/2026/37/ogl
 
 **Weryfikacja w ELI (RZĄD 1) przed kazdy cytowaniem.**
 
@@ -28,7 +28,7 @@ Zawieszenie:     Przez sad (art. 19) lub Izbe Lekarska (postep. dyscypl.)
 ## Kluczowe obowiazki lekarza
 ```
 Udzielenie pomocy: Obowiazek nawet bez skierowania (nagly przypadek)
-Tajemnica lekarska: Art. 40 - bezwzgledna (wyj.: sad, prokuratura, pacjent)
+Tajemnica lekarska: Art. 40 — NIE jest bezwzgledna; wyjatki w ust. 2 (m.in. ustawa, badanie na zadanie organu, niebezpieczenstwo dla zycia lub zdrowia, zgoda)
 Zgoda pacjenta:     Obowiazkowa (art. 32) - swiadoma, bez przymusu
 Badanie: Tylko za zgoda z wyjatkiem stanow naglych (art. 33)
 Dokumentacja medyczna: ⚠️ POPRAWKA 2026-07-27 (FAZA 3E/ZASADA 14) —
@@ -53,9 +53,11 @@ Akt: Ustawa z dnia 2 grudnia 2009 r. o izbach lekarskich — Dz.U. 2021 poz. 134
   poniższej procedury (organy, kary, przedawnienie, postępowanie mediacyjne).
   ⚠️ Weryfikuj w ELI (RZĄD 1) przed każdym cytowaniem konkretnego artykułu.
 
-Organ: Okregowy Sad Lekarski -> Naczelny Sad Lekarski -> SN (kasacja)
-Kary: Upomnienie, nagana, zawieszenie PWZ (max 5 lat), pozbawienie PWZ
-Przedawnienie: 5 lat od popelnienia czynu lub 3 lata od dowiedzenia sie przez Izbe
+Organ: Okregowy Sad Lekarski -> Naczelny Sad Lekarski -> SN (kasacja, 2 miesiace — art. 95)
+Kary (art. 83): upomnienie, nagana, kara pieniezna, zakaz funkcji kierowniczych (1-5 lat),
+      ograniczenie czynnosci (6 miesiecy - 2 lata), zawieszenie PWZ (1-5 lat), pozbawienie PWZ
+Przedawnienie (art. 64): wszczecie — 3 lata od CZYNU (nie od dowiedzenia sie izby), przerywa kazda
+      czynnosc rzecznika; karalnosc — 5 lat od czynu, nie wczesniej niz karalnosc przestepstwa
 
 Baza orzeczen (⚙️ spięte z prawo-polskie-v2/krajowe/shared/PRAWO-HARDGATE.md, sekcja "zawody zaufania
 publicznego — odpowiedzialność dyscyplinarna"; zweryfikowane online 2026-07-06):

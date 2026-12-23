@@ -50,8 +50,8 @@ PIP = organ nadzoru i kontroli przestrzegania prawa pracy (BHP, czas pracy, wyna
 ```
 □ Kontrola pracodawców (BHP, czas pracy, wynagrodzenia, umowy, ZZ)
 □ Nakaz: wstrzymanie pracy (zagrożenie życia/zdrowia), usunięcie uchybień
-□ Mandat karny do 2 000 zł / wniosek o ukaranie do sądu grodzkiego
-   (art. 108–112 ustawy o PIP — weryfikuj aktualne kwoty w ELI (RZĄD 1))
+□ Mandat karny do 5 000 zł, przy recydywie do 10 000 zł (art. 96 § 1a–1b KPSW; przed 08.07.2026 —
+  do 2 000 zł, przy recydywie do 5 000 zł) / wniosek o ukaranie do sądu REJONOWEGO
 □ Skarga pracownika: przyjmowana w trybie art. 44 — POUFNOŚĆ DANYCH SKARŻĄCEGO
 □ Pseudosamozatrudnienie: PIP może kwalifikować umowę B2B jako stosunek pracy
    i nakazać zawarcie umowy o pracę
@@ -61,16 +61,15 @@ PIP = organ nadzoru i kontroli przestrzegania prawa pracy (BHP, czas pracy, wyna
 
 ```
 Pracodawca:
-  □ OBOWIĄZEK udostępnienia dokumentacji na żądanie inspektora (art. 23 ustawy)
+  □ OBOWIĄZEK niezwłocznego przedstawienia dokumentów i warunków do kontroli (art. 27 ustawy)
   □ Umożliwienie przeprowadzenia kontroli
 
-Godziny kontroli:
-  → BHP: o każdej porze dnia i nocy
-  → Inne kontrole: w godzinach 6:00–22:00 (weryfikuj aktualny art. w ELI (RZĄD 1))
+Godziny kontroli: bez uprzedzenia i o KAŻDEJ porze dnia i nocy — prawo pracy, BHP, legalność
+  zatrudnienia, minimalna stawka godzinowa (art. 24 ust. 1 ustawy)
 
 Prawa pracodawcy:
-  → Sprzeciw od nakazów inspektora do okręgowego inspektora pracy
-  → Odwołanie od decyzji inspektora do sądu (gdy kwestionuje stosunek pracy)
+  → Odwołanie od nakazu inspektora do okręgowego inspektora pracy — 7 dni (art. 34)
+  → Decyzja stwierdzająca stosunek pracy: odwołanie do sądu pracy (sekcja 6.2)
 ```
 
 ---
@@ -174,32 +173,11 @@ jak wskazywała poprzednia wersja)
     — pozwala UREGULOWAĆ obowiązki stron NA CZAS postępowania, DO
     czasu rozstrzygnięcia
 
-⚠️ POPRZEDNIA WERSJA TEJ SEKCJI (poniżej, ZACHOWANA dla PRZEJRZYSTOŚCI
-  KOREKTY, ale JUŻ NIEAKTUALNA — NIE STOSUJ):
-□ Skutki temporalne — POPRZEDNIA, BŁĘDNA wersja (potwierdzone
-  2026-07-17, druga weryfikacja — OKAZAŁO SIĘ NIEAKTUALNE/BŁĘDNE,
-  patrz rozstrzygnięcie wyżej):
-  - Decyzja wywołuje skutki PRAWNE (pracownicze) OD DNIA JEJ WYDANIA/DORĘCZENIA —
-    NIE działa wstecz w warstwie stosunku pracy jako takiego.
-  - Skutki "NA PRZYSZŁOŚĆ" (pracownicze, podatkowe, ZUS) są NATYCHMIAST WYKONALNE —
-    NAWET jeśli podmiot się odwoła (odwołanie NIE wstrzymuje bieżącego rozliczania
-    składek/podatków od dnia decyzji).
-  - Wykonanie w części dot. ZALEGŁYCH zobowiązań (za okres SPRZED decyzji) jest
-    WSTRZYMANE z mocy prawa do czasu, aż decyzja stanie się ostateczna lub zostanie
-    utrzymana prawomocnym wyrokiem sądu — to jest mechanizm OCHRONNY, osobny od
-    kwestii "na przyszłość" powyżej.
-  - ⚠️ RÓWNOLEGŁA ŚCIEŻKA ZUS — NIEZALEŻNA od "braku działania wstecz" decyzji PIP:
-    ZUS może DOCHODZIĆ ZALEGŁYCH SKŁADEK do 5 LAT WSTECZ niezależnie od powyższego
-    mechanizmu ochronnego przy decyzji PIP — to jest ODRĘBNE postępowanie
-    (ZUS, nie PIP), z własnym reżimem przedawnienia składek, NIE objęte
-    "wstrzymaniem wykonania" opisanym wyżej. NIE zakładaj, że brak retroakcji
-    decyzji PIP oznacza brak ryzyka wstecznego w ogóle — ryzyko składkowe
-    pozostaje przez odrębną ścieżkę.
-□ ⭐ ZAKAZ RETORSJI (potwierdzone 2026-07-17, druga weryfikacja): ustawa wprowadza
-  ZAKAZ zwalniania lub niekorzystnego traktowania osoby, której dotyczy decyzja PIP
-  — analogicznie do ochrony sygnalisty. ⚠️ Dokładny numer przepisu i katalog
-  "niekorzystnego traktowania" NIE zostały w pełni potwierdzone w tej sesji —
-  zweryfikuj na ISAP przed sporządzeniem pisma opartego na tym zakazie.
+□ RÓWNOLEGŁA ŚCIEŻKA ZUS — niezależna od decyzji PIP: ZUS może dochodzić zaległych składek
+  w granicach przedawnienia w odrębnym postępowaniu.
+□  ZAKAZ RETORSJI: decyzja z art. 11 ust. 1 pkt 7a nie może być podstawą jakiegokolwiek
+  niekorzystnego traktowania pracownika, zwłaszcza wypowiedzenia lub rozwiązania bez
+  wypowiedzenia (art. 34 ust. 2l ustawy o PIP, dodany Dz.U. 2026 poz. 473).
 ```
 
 ### 6.3 Podwyższone kary — zmiana KP art. 281–283 (wykroczenia przeciwko prawom pracownika)
@@ -209,8 +187,8 @@ jak wskazywała poprzednia wersja)
   górna granica 30 000 zł → 60 000 zł.
 □ Od 3 000 do 90 000 zł: czyn wobec pracownika — dłużnika alimentacyjnego z KRZ (art. 281 § 2, art. 282 § 3 KP);
   art. 282 § 1 i 283 § 1 — od 2 000 do 60 000 zł.
-□ Postępowanie mandatowe PIP: inspektor może nałożyć mandat do 5000 zł,
-  w razie recydywy — do 10 000 zł (weryfikuj aktualne rozporządzenie taryfikatora w ELI (RZĄD 1)).
+□ Postępowanie mandatowe PIP: mandat do 5000 zł (art. 96 § 1a pkt 1 KPSW),
+  w razie recydywy — do 10 000 zł.
 □ Nowy obowiązek: pracodawca musi odnotować w świadectwie pracy informację o zajęciu
   wynagrodzenia (egzekucja, w tym alimentacyjna) — sankcja do 90 000 zł za brak/obejście.
 ```

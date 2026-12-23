@@ -35,7 +35,7 @@ o przestępstwie, zakaz zbliżania (środek zapobiegawczy i nakazowy).
 
 3. **TRZY ZNAMIONA STALKINGU ŁĄCZNIE (art. 190a §1 KK):**
    - Uporczywość (wielokrotność, długotrwałość)
-   - Skutek: wzbudzenie uzasadnionego poczucia zagrożenia / istotne naruszenie prywatności
+   - Skutek: uzasadnione poczucie zagrożenia, poniżenia lub udręczenia ALBO istotne naruszenie prywatności
    - Obiektywna ocena (nie tylko subiektywne odczucie pokrzywdzonego)
 
 4. ⚠️ POPRAWKA 2026-07-27 (FAZA 3E/ZASADA 14): **NOWELIZACJA Z 2020 R.**

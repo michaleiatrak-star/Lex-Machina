@@ -8,7 +8,7 @@
 ## Akt prawny
 **Ustawa z 20.11.1998 r. o zryczaltowanym podatku dochodowym od niektorych przychodow osiaganych przez osoby fizyczne**
 - Tekst jednolity: **Dz.U. 2025 poz. 843** (t.j. z 13.06.2025)
-  VER: isap.sejm.gov.pl/isap.nsf/download.xsp/WDU20240000776 [2026-05-31]
+VER: https://eli.gov.pl/eli/DU/2025/843/ogl
 
 **STAWKI ZALEZA OD PKD - zawsze weryfikuj aktualna liste!**
 ```
@@ -17,15 +17,18 @@ web_search: "stawki ryczalt 2025 2026 PKD lista MF wykaz"
 
 ## Glowne stawki ryczaltu
 ```
-2%:    Sprzedaz wlasnych produktow rolnych
-3%:    Handel, gastronomia, uslugi hotelowe
-5,5%:  Dzialalnosc wytworcza, budowlana
-8,5%:  Uslugi inne (podstawowa), najem do 100 000 zl
-12%:   Uslugi programistow/IT, wolne zawody (czesc)
-14%:   Niekt. uslugi medyczne, techniczne
-15%:   Niektore uslugi z art. 12 ust. 1 pkt 2 (m.in. posrednictwo w sprzedazy hurtowej)
-12,5%: Najem/uslugi z art. 12 ust. 1 pkt 4 — nadwyzka ponad 100 000 zl (art. 12 ust. 1 pkt 4, ust. 3 pkt 4; t.j. 2025/843)
-17%:   Wolne zawody (art. 12 ust. 1 pkt 1)
+2%:    Sprzedaz przetworzonych produktow roslinnych i zwierzecych (art. 6 ust. 1d; art. 12 ust. 1 pkt 8)
+3%:    Handel, gastronomia bez alkoholu > 1,5% (pkt 7)
+5,5%:  Dzialalnosc wytworcza, roboty budowlane, przewoz ladunkow taborem > 2 t (pkt 6)
+8,5%:  Pozostale uslugi, edukacja, sprzedaz alkoholu > 1,5% w gastronomii (pkt 5)
+8,5% do 100 000 zl i 12,5% od nadwyzki: najem prywatny, zakwaterowanie, wynajem nieruchomosci,
+       B+R i inne z pkt 4
+10%:   Kupno i sprzedaz nieruchomosci na wlasny rachunek (pkt 3)
+12%:   Oprogramowanie, doradztwo i zarzadzanie IT wg PKWiU (pkt 2b)
+14%:   Opieka zdrowotna, architektura i inzynieria, projektowanie specjalistyczne (pkt 2a)
+15%:   Uslugi z pkt 2 (m.in. posrednictwo hurtowe, reklama, doradztwo zarzadcze, ksiegowe poza
+       wolnymi zawodami)
+17%:   Wolne zawody (pkt 1)
 ```
 [OD 2027-01-01: 2026/1585] art. 12 ust. 1 pkt 1 — 17% także dla przychodów z najmu, dzierżawy
 lub umowy podobnej (wlasnosc intelektualna, z wylaczeniem utworow) zawartej z PODMIOTEM POWIAZANYM
@@ -39,8 +42,8 @@ i ust. 6h PIT (uchylonych); kto po raz pierwszy odliczyl za 2026 r. — zachowuj
 ## Warunki stosowania
 ```
 Limit przychodow: Nie przekroczyl 2 000 000 EUR w poprzednim roku
-Wybor:            Do 20. dnia miesiaca nastepnego po pierwszym przychodzie
-                  lub do 20 lutego
+Wybor:            Do 20. dnia miesiaca nastepnego po miesiacu pierwszego przychodu w roku
+                  (gdy pierwszy przychod w grudniu — do konca roku); art. 9 ust. 1
 Brak KUP:         Ryczalt = brak prawa do odliczenia kosztow
 ```
 
@@ -107,7 +110,7 @@ mmbkancelaria.pl [kwiecień 2026], twentytwenty.pl [lipiec 2026]).
 
 ## Deklaracje
 ```
-PIT-28: Do konca lutego roku nastepnego
+PIT-28: od 15 lutego do 30 kwietnia roku nastepnego (art. 21 ust. 2 pkt 2)
 Ewidencja przychodow: Uproszczona
 ```
 
@@ -164,17 +167,14 @@ KIEDY RYCZAŁT ZWYKLE SIĘ NIE OPŁACA:
     aktualny katalog ulg dostępnych przy ryczałcie, bywał rozszerzany)
 
 ⚠️ WYŁĄCZENIA PODMIOTOWE/PRZEDMIOTOWE z ryczałtu (art. 8 ustawy) —
-  NIEKTÓRE rodzaje działalności NIE MOGĄ w ogóle korzystać z ryczałtu
-  (np. niektóre wolne zawody w pełnym zakresie, działalność w zakresie
-  kupna/sprzedaży wartości dewizowych, niektóre usługi finansowe) —
-  ⚠️ pełny katalog wyłączeń NIE zweryfikowany w tej sesji, sprawdź na
-  ISAP PRZED rekomendacją ryczałtu klientowi
+  z ryczałtu nie korzystają podatnicy: na karcie podatkowej; z okresowym zwolnieniem od podatku;
+  osiągający przychody z aptek, kupna i sprzedaży wartości dewizowych, handlu częściami
+  i akcesoriami do pojazdów mechanicznych; wytwarzający wyroby akcyzowe (poza energią z OZE);
+  w przypadkach zmian z małżonkiem z ust. 1 pkt 5. Wolne zawody NIE są wyłączone (17%)
 
-TERMIN ZMIANY formy opodatkowania NA KOLEJNY rok — zwykle DO 20 LUTEGO
-  (lub przy zmianach w trakcie roku — do 20. dnia miesiąca po
-  pierwszym przychodzie w nowym roku, jak wskazano w sekcji "Warunki
-  stosowania" wyżej) — decyzja WIĄŻE na CAŁY rok podatkowy, NIE MOŻNA
-  zmieniać formy w trakcie roku "z powrotem"
+TERMIN WYBORU na dany rok — do 20. dnia miesiąca po miesiącu, w którym osiągnięto pierwszy przychód
+  w roku (art. 9 ust. 1): 20 lutego tylko wtedy, gdy przychód był już w styczniu. Rezygnacja
+  z ryczałtu — w terminie z art. 9 ust. 1a
 
 Checklist praktyczny:
 □ Oszacuj PRZEWIDYWANE koszty uzyskania przychodu jako % przychodu —

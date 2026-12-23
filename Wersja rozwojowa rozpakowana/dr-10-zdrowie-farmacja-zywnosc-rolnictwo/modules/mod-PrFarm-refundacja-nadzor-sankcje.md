@@ -48,17 +48,17 @@ i ustawy refundacyjnej:
 LISTA LEKÓW REFUNDOWANYCH:
   → ogłaszana obwieszczeniem Ministra Zdrowia co 3 miesiące (art. 37 ust. 6)
   → weryfikuj aktualną listę na stronie MZ: mz.gov.pl → refundacja
-  → trzy grupy limitowe: lek podstawowy, lek uzupełniający, lek o wskazaniu do stosowania
+  → limit finansowania ustala się w grupach limitowych (podstawa limitu w grupie) — nie „trzy grupy”
 
 POZIOMY ODPŁATNOŚCI PACJENTA:
   → bezpłatny (0 zł) — seniorzy 75+, ciężarne, dzieci do 18. roku życia (weryfikuj warunki)
   → ryczałtowy (✅ POTWIERDZONE 2026-07-30: 3,20 zł — STAŁA kwota
-    ustawowa, art. 6 ust. 2 pkt 2 ustawy o refundacji leków, NIE
+    ustawowa, art. 6 ust. 6 ustawy o refundacji leków, NIE
     zmienia się z waloryzacją minimalnego wynagrodzenia jak niektóre
     inne opłaty farmaceutyczne — potwierdzone w 8+ zgodnych źródłach,
     w tym lexlege.pl [21.05.2026] i NFZ Poznań. ⚠️ NIE MYLIĆ z
     OSOBNYM ryczałtem za lek RECEPTUROWY, który JEST procentowy
-    (0,50% płacy minimalnej) i ROŚNIE co roku — od 1.01.2026 to 24,00
+    (0,50% płacy minimalnej, art. 6 ust. 7) i ROŚNIE co roku — od 1.01.2026 to 24,00
     zł, inna kategoria niż zwykły ryczałt "R" na recepcie)
   → 50% limitu finansowania
   → 30% limitu finansowania
@@ -158,15 +158,16 @@ Art. 126 PF — PRZETERMINOWANY PRODUKT LECZNICZY:
   Wprowadzanie do obrotu produktu po upływie terminu ważności
   → grzywna, ograniczenie wolności albo pozbawienie wolności do lat 2
 
-Art. 126b PF — NARUSZENIE ZAKAZU ZBYCIA:
-  Sprzedaż lub zbycie wbrew zakazowi zbycia wydanemu przez GIF
-  → grzywna lub ograniczenie wolności
+Art. 126b PF — ZBYCIE Z NARUSZENIEM ART. 86a LUB 87 (odwrócony łańcuch dystrybucji):
+  → PW od 3 miesięcy do 5 lat; mienie znacznej wartości — od 6 miesięcy do 8 lat
 
-Art. 126c PF — WYWÓZ / ZBYWANIE BEZ ZGŁOSZENIA:
-  → kara pieniężna: 10 000 zł (weryfikuj aktualne stawki po nowelizacji 2025)
+Art. 126c PF — WYWÓZ BEZ ZGŁOSZENIA LUB WBREW SPRZECIWOWI:
+  → PRZESTĘPSTWO: PW od 3 miesięcy do 5 lat (nie sama kara pieniężna)
 
-Art. 129 PF — PROWADZENIE APTEKI BEZ ZEZWOLENIA:
-  → grzywna, ograniczenie wolności albo pozbawienie wolności do lat 2
+Art. 125 PF — OBRÓT (w tym apteka, hurtownia) BEZ ZEZWOLENIA:
+  → PW od 3 miesięcy do 5 lat
+Art. 124b PF — FAŁSZOWANIE produktu leczniczego → grzywna, ograniczenie wolności albo PW do 5 lat
+Art. 129 PF — reklama wbrew przepisom → grzywna
 
 KUMULACJA: odpowiedzialność karna + administracyjne cofnięcie zezwolenia są niezależne
 ```
@@ -177,12 +178,10 @@ KUMULACJA: odpowiedzialność karna + administracyjne cofnięcie zezwolenia są 
 UWAGA: art. 127 PF był wielokrotnie nowelizowany — SPRAWDŹ ONLINE przed podaniem kwot.
 Nowelizacja z 24.06.2025 zmieniła górne limity kar (max 100 000 zł dla badań jakościowych).
 
-Przykładowe podstawy kar (weryfikuj aktualne stawki):
-  → prowadzenie apteki wbrew warunkom zezwolenia → kara pieniężna
-  → prowadzenie hurtowni wbrew warunkom zezwolenia → kara pieniężna
-  → wywóz produktu bez zgłoszenia → 10 000 zł
-  → odmowa wykonania obowiązku zbycia produktu → 50 000–100 000 zł
-  → nieprzekazanie dokumentów na żądanie GIF → 10 000–50 000 zł
+Podstawy kar (kwoty sprawdź w aktualnym t.j.):
+  → hurtownia lub apteka wbrew warunkom zezwolenia → do 500 000 zł (art. 127)
+  → odmowa zbycia produktu → 50 000–100 000 zł; nieprzekazanie dokumentów → 10 000–50 000 zł (art. 127b)
+  → niezgodna z prawem reklama apteki → do 50 000 zł (art. 129b)
 
 Organ nakładający: GIF lub WIF (zależnie od rodzaju naruszenia)
 Odwołanie: do GIF / wniosek o uchylenie → skarga do WSA

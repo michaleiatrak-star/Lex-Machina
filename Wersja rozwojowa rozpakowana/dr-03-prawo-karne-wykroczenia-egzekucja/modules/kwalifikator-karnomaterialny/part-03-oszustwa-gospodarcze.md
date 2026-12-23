@@ -79,7 +79,7 @@ START: Czy czyn dotyczył systemów informatycznych lub danych?
 ├─ NIEUPRAWNIONY DOSTĘP do systemu / sieci
 │   └─ → ART. 267 §1 KK — HACKING
 │       Kara: do 2 lat PW
-│       ⚠️ Tryb: prywatnoskargowy (§4) — weryfikuj aktualny stan
+│       ⚠️ Tryb: na WNIOSEK pokrzywdzonego (art. 267 § 5)
 │       ⚠️ Dostęp osoby uprawnionej (np. pracownik) — może nie być 267
 │       → Sprawdź zakres uprawnień + cel działania (RODO / prawo pracy)
 │
@@ -143,10 +143,10 @@ START: Czy czyn dotyczył systemów informatycznych lub danych?
 │       zaostrzenie — odrębny czyn za sam fakt ujawnienia)
 │
 ├─ DOWÓD W POSTĘPOWANIU KARNYM z nielegalnego nagrania (⛔ inny standard
-│  niż w cywilnym): art. 168a KPK — sąd MOŻE, ale NIE MUSI wykluczyć
-│  dowód zdobyty czynem zabronionym; ocena każdorazowa, "owoc zatrutego
-│  drzewa" nie jest automatycznie wykluczony w polskim prawie karnym
-│  (odmiennie niż w niektórych systemach common law)
+│  niż w cywilnym): art. 168a KPK — dowodu NIE MOŻNA uznać za niedopuszczalny
+│  WYŁĄCZNIE dlatego, że uzyskano go z naruszeniem przepisów lub czynem
+│  zabronionym; wyjątek: związek z obowiązkami funkcjonariusza publicznego
+│  w wyniku zabójstwa, umyślnego uszczerbku na zdrowiu lub pozbawienia wolności
 │
 ├─ KONTROLA OPERACYJNA SŁUŻB (podsłuch LEGALNY, prowadzony przez
 │  Policję/ABW/CBA i in.) → WYMAGA uprzedniej zgody sądu okręgowego
@@ -157,11 +157,11 @@ START: Czy czyn dotyczył systemów informatycznych lub danych?
 │  niejawne) dla szczegółów kontroli operacyjnej
 │
 ├─ SABOTAŻ DANYCH / SYSTEMÓW → ART. 268a KK
-│   Kara: do 3 lat PW; znaczna szkoda → do 5 lat PW
+│   Kara: do 3 lat PW; znaczna szkoda → 3 miesiące – 5 lat PW; na wniosek
 │
 └─ PHISHING / PRZEJĘCIE DANYCH LOGOWANIA → mienie
     └─ → ART. 287 §1 KK — OSZUSTWO INFORMATYCZNE
-         Kara: do 5 lat PW
+         Kara: od 3 miesięcy do 5 lat PW
          Zbieg z art. 286 KK gdy nastąpiło rozporządzenie mieniem
          → Kumulatywna kwalifikacja (art. 11 §2 KK) — kara z przepisu surowszego
 ```

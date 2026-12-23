@@ -20,7 +20,8 @@ cudzoziemcom — Dz.U. 2025 poz. 621 (w życie 01.06.2025)
 Nowa ustawa o pracy cudzoziemców (Dz.U. 2025 poz. 621) — w życie 01.06.2025:
   → Zastąpiła przepisy o zezwoleniach na pracę z ustawy o promocji zatrudnienia
   → Wnioski i oświadczenia: WYŁĄCZNIE ELEKTRONICZNIE przez praca.gov.pl
-  → Kary dla pracodawcy: min. 3 000 zł / nielegalnie zatrudnioną osobę, max 50 000 zł łącznie
+  → Kary (art. 84): nielegalne powierzenie pracy — grzywna 3 000–50 000 zł, nie mniej niż
+    3 000 zł ZA KAŻDEGO cudzoziemca (ust. 1, 13); cudzoziemiec — min. 1 000 zł (ust. 2)
 
 ⭐⭐⭐ NOWE 2026-08-22: KOLUMBIA, GRUZJA, WENEZUELA — koniec ruchu bezwizowego
   jako podstawy pracy (patrz sekcja 0 niżej, opracowana w pełni tego dnia)
@@ -149,41 +150,30 @@ ELEKTRONIZACJA: wszystkie wnioski WYŁĄCZNIE przez praca.gov.pl
 Organ: Wojewoda właściwy ze względu na siedzibę pracodawcy (zezwolenia A–D)
        Starosta (zezwolenie sezonowe S)
 
-TYPY ZEZWOLEŃ (ustawa Dz.U. 2025 poz. 621 — weryfikuj aktualny tekst w ELI (RZĄD 1)):
+RODZAJE ZEZWOLEŃ (art. 6 ust. 1 ustawy 2025/621; litery A/B/C/D/S to nazewnictwo dawnych przepisów):
 
-Typ A — ogólne zezwolenie na pracę (art. 26):
-  → Cudzoziemiec zatrudniony u polskiego pracodawcy na umowę o pracę / cywilnoprawną
-  → Wniosek składa pracodawca do WUW (elektronicznie — praca.gov.pl)
-  → Test rynku pracy: obowiązkowy, chyba że zawód na liście zwolnień
-  → Ważność: do 3 lat; zmiana pracodawcy → nowe zezwolenie
-  → Zmiana nie wymagana gdy: zmiana nazwy pracodawcy, przejście zak. pracy, +wymiar czasu pracy
+1. Praca na podstawie umowy z polskim podmiotem powierzającym pracę (art. 26):
+  → Organ: wojewoda właściwy wg siedziby podmiotu; wniosek elektronicznie (praca.gov.pl)
+  → Dawny test rynku pracy (informacja starosty) nie jest warunkiem w tej ustawie;
+    przesłanki odmowy — art. 13 i przepisy szczególne rozdziału
+  → Umowa pisemna przed dopuszczeniem do pracy (art. 5)
 
-Typ B — pełnienie funkcji w zarządzie spółki (art. 35):
-  → Członek zarządu, prokurent lub kurator spółki prawa handlowego
-  → Brak testu rynku pracy
-  → Organ: Wojewoda
+2. Pełnienie funkcji w zarządzie, reprezentowanie lub prowadzenie spraw spółki, prokura (art. 35)
 
-Typ C — praca dla zagranicznego pracodawcy delegowanego do PL (art. 40):
-  → Cudzoziemiec delegowany przez podmiot zagraniczny do pracy na terenie PL
-  → Wniosek składa podmiot zagraniczny / przejmujący pracę
-  → Brak testu rynku pracy
+3. Delegowanie do Polski przez podmiot zagraniczny (art. 40)
 
-Typ D — praca dla podmiotu zagranicznego, wykonywana poza PL przez wyjazdy służbowe (art. 26):
-  → Cudzoziemiec zamieszkały w PL, wyjeżdżający do siedziby pracodawcy za granicą
-  → Rzadziej stosowany
+4. Praca sezonowa (art. 45–60) — organ: STAROSTA; do 9 miesięcy w roku kalendarzowym
 
-Typ S — sezonowe zezwolenie na pracę (art. 45–60):
-  → Dla sektorów: rolnictwo, ogrodnictwo, turystyka (wykaz w rozporządzeniu)
-  → Ważność: do 9 miesięcy w roku kalendarzowym
-  → Organ: STAROSTA (nie Wojewoda!)
-  → Wniosek przez praca.gov.pl; możliwość wielosezonowości
-  → Zmiana nie wymagana przy: zwiększeniu wymiaru czasu pracy, zmianie nazwy pracodawcy
+Ważność zezwolenia: do 3 lat (art. 15).
+Bez zmiany ani nowego zezwolenia (art. 18): zmiana siedziby, nazwy lub formy prawnej podmiotu,
+przejście zakładu pracy, zmiana nazwy stanowiska bez zmiany obowiązków — z powiadomieniem organu
+(brak powiadomienia: grzywna min. 500 zł, art. 84 ust. 7).
 
 OŚWIADCZENIE O POWIERZENIU PRACY (art. 61–71 ustawy 621):
-  → Dla obywateli wybranych państw: UA, BY, GE, MD, AM, RU (+ inne — weryfikuj rozp.)
+  → Dla obywateli państw z rozporządzenia do art. 3 ust. 8 pkt 1 — listę odczytaj z aktualnego aktu
   → Rejestracja w PUP (nie WUW) — przez praca.gov.pl
   → Max 24 miesiące w ciągu 36 miesięcy
-  → Praca może rozpocząć się max 12 mies. od wpisu oświadczenia (6 mies. — z PL)
+  → Rozpoczęcie pracy najpóźniej 6 miesięcy od ZŁOŻENIA oświadczenia (art. 61 ust. 1 pkt 6)
   → NIE dotyczy wiz w celach: 01, 02, 11, 14, 20, 23 i tranzytowych
 
 JEDNOLITE ZEZWOLENIE NA POBYT CZASOWY I PRACĘ (art. 114 u.c.):
@@ -211,8 +201,9 @@ ICT — PRZENIESIENIE WEWNĄTRZ PRZEDSIĘBIORSTWA (art. 139a u.c.):
   → Wiza D z celem pkt 24a lub karta pobytu ICT
 
 KARY DLA PRACODAWCY za nielegalne zatrudnienie:
-  → Min. 3 000 zł za każdą nielegalnie zatrudnioną osobę
-  → Max 50 000 zł łącznie
+  → 3 000–50 000 zł, nie mniej niż 3 000 zł za jednego cudzoziemca (art. 84 ust. 1, 13);
+    iloczyn liczby osób może podnieść minimum, dlatego 50 000 zł nie traktuj jako „tanie” maksimum łączne
+  → 6 000–50 000 zł, min. 6 000 zł za osobę: wprowadzenie w błąd, żądanie korzyści za zezwolenie (ust. 3–5, 14)
   → Inspektorzy PIP: mandat do 10 000 zł
 ```
 

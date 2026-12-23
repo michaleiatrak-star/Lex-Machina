@@ -50,7 +50,8 @@ Ochrona zabytków (formy ochrony, rejestr zabytków WUOZ, obowiązki właścicie
 ### Sankcje i dofinansowanie
 
 ```
-Sankcje: kara grzywny, cofnięcie dotacji, nakaz wykonania prac (decyzja WUOZ)
+Sankcje: działania bez pozwolenia WKZ lub niezgodnie z nim — kara pieniężna 500–500 000 zł
+  (art. 107d); niepowiadomienie organu — art. 107a; odpowiedzialność karna i nakazy WKZ odrębnie
 Dofinansowanie: dotacja ministra + WUOZ + JST do 50% nakładów (lub 100% przy zagrożeniu)
 Warunek: wpis do rejestru zabytków
 ```
@@ -70,7 +71,7 @@ GPR (Gminny Program Rewitalizacji):
   → Komitet Rewitalizacji (organ doradczy) — obowiązkowy
 
 Specjalna Strefa Rewitalizacji (SSR):
-  → Ustanowienie: uchwała rady gminy (max na 10 lat)
+  → Ustanowienie: uchwała rady gminy na wniosek wójta (max 10 lat, bez przedłużenia — art. 25)
   → Prawo pierwokupu gminy do nieruchomości w SSR
   → Wywłaszczenie: dopuszczalne w SSR dla realizacji GPR
   → Uproszczona procedura zmiany MPZP w SSR
@@ -89,8 +90,9 @@ z możliwością zmniejszenia do **50 m** przy spełnieniu warunku sieci wodoci�
 
 Prawa do grobu: prawo podmiotowe sui generis (nie własność!):
   → SN: chronione jako dobro osobiste
-  → Opłata za przedłużenie: za następne 20 lat
-  → Nieopłacony → możliwość likwidacji po min. 20 latach od ostatniego pochowku
+  → Po 20 latach grób można ponownie użyć, chyba że ktokolwiek zgłosi zastrzeżenie i uiści opłatę
+    — skutek na kolejne 20 lat, odnawialny (art. 7 ust. 1–2)
+  → Zasada nie dotyczy grobów murowanych na więcej niż jedną osobę ani urn (art. 7 ust. 3)
 
 Ekshumacja — art. 15 ust. 1:
   → na umotywowaną prośbę osób uprawnionych do pochowania, za zezwoleniem
@@ -120,6 +122,6 @@ Terminy z art. 9:
 **Powiązania:** `mod-MPZP-WZ-planowanie-przestrzenne` | `dr-09` (pozwolenie na budowę przy zabytku) | `dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-KPA-postepowanie-administracyjne.md` | `pisma-procesowe-v3`
 
 **Źródła:**
-- Zabytki: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20241292
+- Zabytki: https://eli.gov.pl/eli/DU/2024/1292/ogl
 - Rewitalizacja: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20240000278
 - NID (rejestr zabytków): https://www.nid.pl

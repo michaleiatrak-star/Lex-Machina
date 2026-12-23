@@ -32,9 +32,10 @@ kary pieniężne administracyjne (KPA Dział IVa), przedawnienie, egzekucja
 ```
 TYP A — GRZYWNA SĄDOWA (KW art. 24–37):
   → Orzekana przez sąd (SR) w postępowaniu o wykroczenie
-  → Max: 5 000 zł (art. 24 §1 KW — weryfikuj aktualne brzmienie w ELI (RZĄD 1))
-  ⚠️ UWAGA: od 2022 r. przepis zmieniony — weryfikuj ELI (RZĄD 1) → KW art. 24
-  → Możliwa zamiana na pracę społecznie użyteczną (art. 25 KW) lub areszt (art. 26 KW)
+  → 20–5 000 zł, chyba że ustawa stanowi inaczej (art. 24 § 1 KW); do 30 000 zł za wykroczenia
+    wymienione w art. 24 § 1a (m.in. art. 86, 87 § 1, 92, 92a § 2, 92b, 93 § 1, 94 § 1, 97a KW)
+  → Bezskuteczna egzekucja: praca społecznie użyteczna (art. 25 § 1 KW), a przy braku zgody,
+    uchylaniu się lub niecelowości — zastępcza kara aresztu (art. 25 § 2–3 KW)
   → Tryb: wniosek o ukaranie → rozprawa SR → wyrok → apelacja do SO
 
 TYP B — MANDAT KARNY (KPSW art. 95–102):
@@ -73,11 +74,12 @@ TYP B — MANDAT KARNY (KPSW art. 95–102):
     ⛔ Poprzedni zapis „standardowy max 2 500 zł / recydywa max 5 000 zł” oraz
     „art. 96 § 3 KW — dopuszczenie do prowadzenia” były błędne (korekta
     AUDYT-2026-10-04f). ✅ [VER: ELI RZĄD 1 — KPW t.j. DU/2026/1336 art. 96 (§ 1ad z DU/2025/1814 od 2.01.2026, § 1ag z DU/2025/1818 od 2.01.2026, § 1e z DU/2025/1872 od 29.01.2026, § 1a z DU/2026/473 od 8.07.2026); brak zmian po t.j.; odczyt 2026-10-17]
-  → Mandat gotówkowy: zapłata na miejscu = natychmiastowe uprawomocnienie
+  → Mandat gotówkowy: tylko wobec osoby czasowo przebywającej w RP albo bez stałego miejsca
+    zamieszkania lub pobytu (art. 98 § 2 KPSW); prawomocny z chwilą uiszczenia grzywny
   → Mandat bezgotówkowy: karta/instrument płatniczy, o ile funkcjonariusz
     ma terminal (art. 98 § 3a-3c KPSW); ⛔ koszty autoryzacji i przekazu
     ponosi UKARANY, funkcjonariusz ma obowiązek go o tym poinformować
-  → Mandat kredytowany: 7 dni na zapłatę
+  → Mandat kredytowany: prawomocny z chwilą POKWITOWANIA odbioru, 7 dni na zapłatę (art. 98 § 3 KPSW)
   → ODMOWA mandatu → organ kieruje wniosek o ukaranie do SR
   → UCHYLENIE prawomocnego: art. 101 KPSW — 7 dni ZAWITY (patrz sekcja 3)
   → EGZEKUCJA nieopłaconego: UPEA / US jako organ egzekucyjny
@@ -89,7 +91,8 @@ TYP C — ADMINISTRACYJNA KARA PIENIĘŻNA (KPA Dział IVa — art. 189a–189k)
     (art. 189g § 1 KPA) — chyba że przepis odrębny przewiduje termin wszczęcia (§ 2)
   → Kara nie podlega egzekucji po 5 latach od dnia, w którym powinna być wykonana (§ 3) — ✅ [VER] RZĄD 1 2026-09-16m
   → Tryb: postanowienie/decyzja → odwołanie do organu II stopnia → SKO lub organ wyższy → WSA → NSA
-  → Ulgi: odstąpienie, rozłożenie na raty, odroczenie (art. 189k KPA)
+  → Odstąpienie i pouczenie: art. 189f KPA; ulgi w wykonaniu (odroczenie, raty, umorzenie
+    kary lub odsetek) na wniosek: art. 189k KPA
   → Weryfikuj: ELI (RZĄD 1) → KPA → Dział IVa (art. 189a–189k)
 
 TYP D — GRZYWNA PORZĄDKOWA (KPA art. 88):
@@ -125,13 +128,10 @@ szkoleniu — max raz na 6 miesięcy, tylko dla kierowców z prawem jazdy
 
 ✅ PRAWIDŁOWA PODSTAWA TARYFIKATORA KWOT (zweryfikowano online 2026-06-13,
    źródła: jazda.io, mubi.pl, gazetaprawna.pl — marzec/maj 2026):
-Rozporządzenie Prezesa Rady Ministrów z 30.12.2021 r. w sprawie wysokości
-grzywien nakładanych w drodze mandatów karnych za wybrane rodzaje wykroczeń
-(Dz.U. 2021 poz. 2484 — weryfikuj t.j. w ELI (RZĄD 1))
-  → STAN NA 03.2026: "te same kwoty co w 2022 r." — BRAK podwyżek,
-    BRAK planów podwyżki (jazda.io, marzec 2026)
-  → web_search: "rozporządzenie wysokość grzywien mandaty karne 2026
-    tekst jednolity isap.sejm.gov.pl"
+Rozporządzenie Prezesa Rady Ministrów z 24.11.2003 r. w sprawie wysokości grzywien
+nakładanych w drodze mandatów karnych za wybrane rodzaje wykroczeń — t.j. Dz.U. 2013 poz. 1624
+ze zm.; Dz.U. 2021 poz. 2484 (30.12.2021) jest rozporządzeniem ZMIENIAJĄCYM. Kwoty i późniejsze
+zmiany sprawdź w ELI.
 
 DZ.U. 2026 POZ. 724 — UŻYJ DLA WŁAŚCIWEGO TEMATU:
   → System punktów karnych / ewidencja kierowców / redukcja punktów
@@ -224,7 +224,7 @@ AUDYT-2026-10-04e.
 ODMÓW NA MIEJSCU gdy:
   → Nie jesteś sprawcą / fakty sporne
   → Czyn nie wyczerpuje znamion wykroczenia
-  → Upłynął termin przedawnienia (1 rok od czynu)
+  → Karalność ustała (rok od czynu; po wszczęciu postępowania w tym roku — jeszcze 2 lata, art. 45 § 1 KW)
   → Kwota rażąco zawyżona / błąd co do kwoty
   → Brak pouczenia o prawie odmowy → błąd proceduralny
 
@@ -236,9 +236,10 @@ SKUTEK ODMOWY:
 
 ### Uchylenie prawomocnego mandatu (art. 101 KPSW)
 ```
-TERMIN: 7 dni od uprawomocnienia (ZAWITY)
-  Wniosek: ukarany do sądu właściwego dla miejsca popełnienia
-  Bez terminu: organ nakładający mandat / prokurator
+TERMIN: 7 dni od uprawomocnienia (ZAWITY) — dla wniosku ukaranego, przedstawiciela
+  ustawowego lub opiekuna prawnego (art. 101 § 1)
+  Bez terminu: organ, którego funkcjonariusz nałożył grzywnę, albo sąd z urzędu
+  Sąd: właściwy do rozpoznania sprawy, na którego obszarze nałożono grzywnę (§ 2)
 
 PODSTAWY UCHYLENIA (art. 101 §1 i §1a):
   §1:   Czyn NIE jest wykroczeniem (np. nie wyczerpuje znamion)
@@ -246,7 +247,9 @@ PODSTAWY UCHYLENIA (art. 101 §1 i §1a):
   §1:   Ustawowe wyłączenie odpowiedzialności (art. 15–17 KW)
   §1a:  Naruszenie zakazu z art. 96 §2 KPSW (np. powinno być inne postępowanie)
   §1a:  Kwota powyżej dopuszczalnej → uchylenie W CZĘŚCI (tylko nadwyżka)
-  §1b:  Nowe fakty/dowody → sprawca nie popełnił czynu (nadzwyczajne)
+  §1b:  W KAŻDYM CZASIE — TK orzekł o niezgodności przepisu, na podstawie którego nałożono
+        grzywnę, albo potrzeba wynika z rozstrzygnięcia organu międzynarodowego
+        (⛔ „nowe fakty lub dowody” nie są podstawą uchylenia mandatu)
 
 ⚠️ UCHYLENIE ≠ odwołanie:
   Sąd bada TYLKO podstawę formalną wystawienia (legalność)
@@ -270,16 +273,15 @@ DYREKTYWY WYMIARU (art. 189d KPA — weryfikuj aktualną listę):
   □ Współpracę z organem w toku postępowania
   □ Ważny interes publiczny
 
-ULGI (art. 189k KPA):
-  → Odstąpienie od nałożenia kary (pierwsze naruszenie, nieumyślność)
-  → Rozłożenie na raty (max 36 mies. — weryfikuj)
-  → Odroczenie terminu płatności
-  → Umorzenie kary (art. 189l KPA)
+ODSTĄPIENIE I POUCZENIE (art. 189f KPA):
+  → obligatoryjnie: znikoma waga naruszenia i zaprzestanie albo uprzednia prawomocna kara za to
+    samo zachowanie spełniająca cele (§ 1); fakultatywnie po wyznaczeniu terminu (§ 2–3)
+ULGI W WYKONANIU (art. 189k KPA) — na wniosek, ważny interes publiczny lub strony:
+  → odroczenie lub raty, umorzenie kary w całości lub części, umorzenie odsetek
 
 TERMINY PRZEDAWNIENIA:
   → Nałożenie kary: nie po 5 latach od naruszenia lub jego skutków (art. 189g § 1 KPA)
   → Egzekucja: nie po 5 latach od terminu wykonania (art. 189g § 3 KPA)
-  → Egzekucja: 5 lat od dnia, w którym kara stała się wymagalna (weryfikuj)
 
 TRYB ZASKARŻENIA:
   Decyzja organu I stopnia → odwołanie (14 dni) → organ II stopnia / SKO
@@ -323,8 +325,8 @@ UPRAWNIENIA ZOBOWIĄZANEGO:
 ```
 W POSTĘPOWANIU ADMINISTRACYJNYM (KPA):
   Art. 88 KPA — świadek/biegły (50 zł / 200 zł) — zażalenie
-  Art. 88a KPA — strona / uczestnik postępowania — weryfikuj w ELI (RZĄD 1)
-  Art. 57 §4 KPA — wezwanie do usunięcia braków formalnych — weryfikuj
+  Art. 88a KPA — żołnierz w czynnej służbie: zamiast grzywny wystąpienie do dowódcy jednostki
+  Braki formalne podania to nie grzywna: wezwanie, min. 7 dni (art. 64 § 2 KPA)
   
 W POSTĘPOWANIU SĄDOWYM:
   KPC art. 163, 274 — świadek niestawiający się
@@ -332,8 +334,8 @@ W POSTĘPOWANIU SĄDOWYM:
   → Te są regulowane przez własne procedury (KPC/KPK)
 
 W POSTĘPOWANIU WYKROCZENIOWYM:
-  → Grzywna za niestawiennictwo świadka: KPSW art. 38
-  → Weryfikuj aktualną kwotę w ELI (RZĄD 1)
+  → Świadek, biegły, tłumacz, specjalista: kara porządkowa 50–1000 zł, ponownie 100–1500 zł
+    (art. 49 § 1 KPSW)
 
 Wniosek o uchylenie / umorzenie:
   → Składa się do organu nakładającego w terminie 7 dni od zawiadomienia
@@ -344,22 +346,17 @@ Wniosek o uchylenie / umorzenie:
 
 ## 7. PRZEDAWNIENIE GRZYWIEN I KAR — ZESTAWIENIE
 
-⚠️ NOWE 2026-06-13: pozycje "Opłata parkingowa (UDP)" i "Grzywna UPEA" w
-tabeli niżej odwołują się do art. 70 Ordynacji podatkowej (przedawnienie
-poprzez przepisy UPEA). PATRZ: `shared/ORKA-BAS-LEKSYKON.md` BAS-W32 —
-nowelizacja OP znosi "wieczne przedawnienie" i wprowadza ugodę podatkową
-od 01.10.2026 — może wpływać na te pozycje dla stanów po tej dacie.
 
 ```
 TYP                        KARALNOŚĆ          WYKONANIE          ŹRÓDŁO
 ───────────────────────────────────────────────────────────────────────
 Wykroczenie (KW)           1 rok od czynu     3 lata od wyroku   KW art. 45
-                           2 lata gdy wszczęto
+                           + 2 lata, gdy wszczęto w tym roku
 Mandat karny               Nie dotyczy        3 lata od prawom.  KW art. 45
 Adm. kara pieniężna (KPA)  5 lat od narusz.   5 lat od wymagal.  KPA art. 189g
                                               (weryfikuj)
-Opłata parkingowa (UDP)    Brak decyzji       5 lat (UPEA)       art. 70 OP
-                                              (weryfikuj NSA)
+Opłata dodatkowa (UDP)     Brak decyzji       5 lat od końca     art. 40d ust. 3 UDP
+                                              roku płatności     (nie art. 70 OP)
 Grzywna UPEA               —                  przedawnienie UPEA  art. 70 OP
                                               (weryfikuj)
 
@@ -429,10 +426,10 @@ NSA (linia):
 
 ```
 isap.sejm.gov.pl:
-  → KW: WDU20250000734 (art. 24–37 grzywna; art. 45 przedawnienie)
-  → KPSW: WDU20250000860 (art. 95–102 mandat; art. 101 uchylenie)
+  → KW: t.j. DU/2026/1372 (art. 24–25 grzywna; art. 45 przedawnienie)
+  → KPSW: t.j. DU/2026/1336 (art. 95–102 mandat; art. 101 uchylenie)
   → KPA: WDU20250001691 (art. 88 grzywna porządkowa; Dział IVa art. 189a–189k)
-  → UPEA: WDU20230002505 (art. 119–125 grzywna przymuszenia; art. 33 zarzuty)
+  → UPEA: t.j. DU/2026/1311 (art. 119–125 grzywna przymuszenia; art. 33 zarzuty)
   → UDP: WDU20250000889 (art. 13, 13b, 13f opłaty parkingowe)
 
 orzeczenia.nsa.gov.pl → "strefa płatnego parkowania opłata dodatkowa"

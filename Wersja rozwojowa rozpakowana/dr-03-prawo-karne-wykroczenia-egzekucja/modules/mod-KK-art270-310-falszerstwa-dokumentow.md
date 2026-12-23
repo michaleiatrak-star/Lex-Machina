@@ -65,9 +65,8 @@ dokumentu jako autentycznego (niekoniecznie sam go fałszując)?
    │
    ├─ Podrobienie/przerobienie DOKUMENTU TOŻSAMOŚCI (dowód, paszport,
    │  prawo jazdy, legitymacja) w celu użycia za autentyczny
-   │   → ART. 270 §2 KK (wariant tożsamościowy w niektórych ujęciach
-   │     doktryny bywa numerowany odrębnie) — surowsze traktowanie w
-   │     praktyce orzeczniczej ze względu na wagę dokumentu
+   │   → ART. 270 §1 KK (typ ogólny; §2 dotyczy blankietu) — waga dokumentu
+   │     wpływa na wymiar kary, nie na kwalifikację
    │
    ├─ WYPADEK MNIEJSZEJ WAGI (np. jednorazowy, niska szkodliwość,
    │  sprawca niekarany, dokument mało istotny)
@@ -178,9 +177,7 @@ uczestnictwo w spółce (akcja, obligacja, weksel, list zastawny)?
 │     (fakultatywne, nie automatyczne obniżenie ustawowego zagrożenia)
 │
 └─ PRZYGOTOWANIE do czynu z §1 lub §2
-    → ART. 310 §4 KK — kara pozbawienia wolności (odrębny, złagodzony
-      wymiar — zweryfikuj aktualną górną/dolną granicę w ISAP przed
-      cytowaniem w piśmie, źródła rozbieżne co do precyzyjnego brzmienia)
+    → ART. 310 §4 KK — od 3 miesięcy do 5 lat pozbawienia wolności
 
 ⚠️ NIE MYLIĆ z art. 306 KK (usuwanie/podrabianie/przerabianie znaku
 identyfikacyjnego, daty produkcji/przydatności towaru) — inny rozdział,
@@ -249,7 +246,7 @@ dowodowy.
 | Art. 310 §1 | Podrabianie pieniędzy/papierów wartościowych | 5 – 25 lat |
 | Art. 310 §2 | Puszczanie w obieg | 1 – 10 lat |
 | Art. 310 §3 | Wypadek mniejszej wagi | nadzw. złagodzenie (fakultatywne) |
-| Art. 310 §4 | Przygotowanie | ⚠️ zweryfikuj dokładny wymiar w ISAP |
+| Art. 310 §4 | Przygotowanie | 3 m-ce – 5 lat |
 
 ⚠️ WSZYSTKIE wartości do potwierdzenia na isap.sejm.gov.pl przed użyciem
 w piśmie procesowym — ta tabela to punkt startowy analizy, nie substytut

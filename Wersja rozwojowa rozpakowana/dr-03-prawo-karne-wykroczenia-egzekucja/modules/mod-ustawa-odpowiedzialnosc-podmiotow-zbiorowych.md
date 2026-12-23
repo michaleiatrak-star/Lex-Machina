@@ -44,7 +44,7 @@ NIE mylić z dużą reformą opisaną poniżej (odrębny, szerszy projekt).
 ```
 Od ok. 2022 r. w pracach rządowych znajduje się PROJEKT NOWEJ USTAWY o
 odpowiedzialności podmiotów zbiorowych (kompleksowa nowelizacja, ODRĘBNA od
-Dz.U. 2025 poz. 1440). Status na 2026-06-14: w wykazie prac legislacyjnych
+zmian sektorowych). Status na 2026-06-14: w wykazie prac legislacyjnych
 rządu — WERYFIKUJ aktualny etap (projekt / I czytanie / uchwalona / wygaszona)
 przed każdym powołaniem.
 
@@ -87,9 +87,8 @@ Kara pieniężna (art. 7):     1 000 zł – 5 000 000 zł, nie więcej niż 3% 
                               osiągniętego w roku obrotowym czynu zabronionego
                               ✅ VER online 2026-06-14
 
-Kara pieniężna — art. 7a:    odrębna podstawa wymiaru (przypadek z art. 4a) —
-                              WERYFIKUJ aktualne brzmienie i przedział kwotowy
-                              w ISAP przed powołaniem (nie cytować z pamięci)
+Kara pieniężna — art. 7a:    10 000 zł – 5 000 000 zł (przypadek z art. 4a)
+Ponowny czyn w 5 lat:        do górnej granicy zwiększonej o połowę (art. 13)
 
 Przepadek (art. 8):          korzyści, przedmiotów pochodzących z czynu,
                               lub ich równowartości — obligatoryjny w niektórych
@@ -101,12 +100,11 @@ Zakazy (art. 9):              promocji/reklamy działalności, dostępu do środ
 Kara pieniężna — art. 7b:   do 15% całkowitego rocznego obrotu w wąskim
                               przypadku energetycznym opisanym w art. 7b
 
-Rozwiązanie podmiotu          Tylko przy najpoważniejszych przestępstwach —
-                              weryfikuj aktualną podstawę (art. 16 + przesłanki)
+Rozwiązanie podmiotu          Ustawa nie przewiduje tego środka w katalogu z art. 7–9
 
-Zatarcie:                     z mocy prawa po 10 latach od wykonania/darowania/
-                              przedawnienia wykonania kary pieniężnej, przepadku,
-                              zakazów oraz podania wyroku do publicznej wiadomości
+Ograniczenia czasowe:         kar i środków nie ORZEKA się po 10 latach od orzeczenia z art. 4
+                              (art. 14) i nie WYKONUJE po 10 latach od uprawomocnienia się
+                              wyroku wobec podmiotu (art. 15)
 ```
 
 ## Połącz z
