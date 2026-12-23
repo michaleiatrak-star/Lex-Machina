@@ -16,7 +16,7 @@ Adres daje urząd, nie treść prawa. Regulację organu odczytaj na jego stronie
 | 02, 15 | Rwanda Development Board: spółki, hipoteki, własność przemysłowa, inwestycje | https://rdb.rw, https://org.rdb.rw | połączenia nie dało się sprawdzić |
 | 05 | National Commission for Human Rights | https://nchr.org.rw | nie odpowiada |
 | 06 | Rwanda Revenue Authority | https://www.rra.gov.rw, https://etax.rra.gov.rw | odpowiada |
-| 06 | National Bank of Rwanda | https://www.bnr.rw | odpowiada |
+| 06 | National Bank of Rwanda | https://www.bnr.rw | odpowiada przeglądarce, programom 403 |
 | 06 | Financial Intelligence Centre | https://www.fic.gov.rw | odpowiada |
 | 07 | Rwanda Public Procurement Authority; system zakupów | https://www.rppa.gov.rw, https://www.umucyo.gov.rw | odpowiada |
 | 09, 11 | Rwanda Utilities Regulatory Authority | https://www.rura.rw | odpowiada |
@@ -41,7 +41,7 @@ Adres daje urząd, nie treść prawa. Regulację organu odczytaj na jego stronie
 | Rejestracja administratora danych, wzory umów przekazania | NCSA, dpo.gov.rw |
 | Zgłoszenia transakcji, listy sankcyjne | FIC |
 | Rejestry leków, zezwolenia, wycofania | Rwanda FDA |
-| Taryfa zewnętrzna i zmiany ustawy celnej | EAC; gdy strona nie odpowiada, RRA |
+| Taryfa zewnętrzna, EACCMA, EAC Gazette, reguły pochodzenia | RRA, dział Customs Services; adresy: `rw-06-…/modules/mod-clo-eac.md` |
 
 Strona nie odpowiada: napisz to, podaj adres i poproś użytkownika o plik. Blokady programów nie obchodź.
 

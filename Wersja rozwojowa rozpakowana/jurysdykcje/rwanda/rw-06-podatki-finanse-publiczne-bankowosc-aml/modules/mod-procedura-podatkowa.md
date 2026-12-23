@@ -188,6 +188,22 @@ Nieustalone: czy wytyczne z 2020 r. o dużych podatnikach są nadal stosowane; n
   Advance tax ruling jest aktem administracyjnym: wiąże administrację, która go wydała, a podatnik stosuje go w dobrej wierze. Niezadowolony podatnik może żądać uchylenia w trybie administracyjnym albo przed właściwym sądem.
   Sąd uznał, że uprawnienie to nie narusza równości ani wyłączności autentycznej wykładni ustaw. Wyrok dotyczy ustawy nr 026/2019; dziś odpowiednikiem jest [PP art. 9].
 
+## Interpretacje i dyrektywy organu
+
+Wykaz: https://www.rra.gov.rw/en/laws-policies-and-rulings. To stanowisko organu, nie przepis; sprawdź, czy ustawa, której dotyczy, jeszcze obowiązuje.
+
+| Dokument | Czego dotyczy |
+|---|---|
+| Directives Nº 001/2024 of 31/05/2024 | spłata zaległości w ratach |
+| Rules No 004/2020 of 05/08/2020 | ugodowe zakończenie sporu podatkowego |
+| Directives Nº 002 of 07/01/2025 | duży podatnik |
+| Instructions Nº 001/2023 of 11/01/2023 | kwartalne PAYE i VAT |
+| Guidelines, lipiec 2026 | odroczenie VAT |
+| Public ruling do art. 18 i 24 ustawy N° 027/2022 | podatek dochodowy |
+| Public ruling do art. 2 ustawy N° 051/2023 | zmiana ustawy o podatku dochodowym |
+
+Interpretacje z lat ustaw nr 25/2005, 16/2005, 37/2012 i 16/2018 są w wykazie, ale odnoszą się do dawnych ustaw. Większość public rulings to skany: aplikacja czyta je przez OCR (kilka minut), a numery i kwoty porównaj z oryginałem. Bez tekstu podaj adres i oznacz treść jako niesprawdzoną.
+
 ## Powiązania
 
 - `mod-podatek-dochodowy.md`, `mod-vat.md`, `mod-clo-eac.md`, `mod-podatki-lokalne.md`.

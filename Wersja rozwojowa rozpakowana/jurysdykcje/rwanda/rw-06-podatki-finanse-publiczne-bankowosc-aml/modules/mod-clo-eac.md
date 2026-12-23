@@ -17,8 +17,16 @@
 
 **EACCMA** to East African Community Customs Management Act, czyli wspólna ustawa celna państw EAC. Rwanda stosuje ją od 1.07.2009 [CEL art. 4]; zastąpiła krajową ustawę celną nr 21/2006 [CEL art. 1].
 
-**Ograniczenie tego modułu:** poniższe przepisy EACCMA („section”) odczytano z załącznika do ustawy, obejmującego zmiany do 8.12.2008. Późniejszych zmian EACCMA, regulacji wykonawczych, wspólnej taryfy zewnętrznej i corocznych ogłoszeń EAC w zbiorze nie ma.
-Nieustalone: aktualne brzmienie tych sekcji. Przed pismem pobierz bieżący tekst ze strony EAC lub Rwanda Revenue Authority (RRA).
+**Stan tekstu:** sekcje niżej porównano z wydaniem EACCMA „Rev. 2018” ze strony Rwanda Revenue Authority (RRA). Zmiany po 2018 r.: nieustalone; sprawdź EAC Gazette.
+
+| Źródło celne RRA | Treść | Adres |
+|---|---|---|
+| EACCMA, wydanie 2018 | ustawa z załącznikami, zmiany z 2011 i 2012 r. naniesione | https://www.rra.gov.rw/fileadmin/user_upload/eac_cma__2004_updated.pdf |
+| CET, czerwiec 2025 | wspólna taryfa zewnętrzna; Schedule 2: towary wrażliwe | https://www.rra.gov.rw/fileadmin/user_upload/COMMON_EXTERNAL_TARIFF__Updated_June_2025.pdf |
+| EAC Gazette | zmiany stawek, zwolnienia (duty remission, stay of application) | https://www.rra.gov.rw/en/customs-services/eac-gazette |
+| Reguły pochodzenia EAC, COMESA, AfCFTA | świadectwa i kryteria pochodzenia | https://www.rra.gov.rw/en/customs-services/other-protocol |
+
+W aplikacji: `read_country_law`, dokument „EACCMA” z numerem sekcji albo „COMMON EXTERNAL TARIFF, updated June 2025” z kodem HS.
 
 ## Kiedy użyć
 
@@ -30,7 +38,7 @@ Nieustalone: aktualne brzmienie tych sekcji. Przed pismem pobierz bieżący teks
 ## Rozstrzygnij po kolei
 
 1. **Skąd pochodzi towar?** Towar pochodzący z państw EAC korzysta z taryfy wspólnotowej, ale wymagane jest świadectwo pochodzenia (EACCMA, section 111).
-2. **Jaka jest klasyfikacja i wartość?** Wartość ustala się według załącznika czwartego (EACCMA, section 122).
+2. **Jaka jest klasyfikacja, stawka i wartość?** Stawkę odczytaj z CET po kodzie HS; „SI” odsyła do Schedule 2. Potem sprawdź EAC Gazette z bieżącego roku budżetowego (od 1 lipca). Wartość ustala się według załącznika czwartego (EACCMA, section 122).
 3. **Czy towar jest zwolniony?** Lista jest w załączniku piątym (EACCMA, section 114).
 4. **Jakie krajowe obciążenia dochodzą?** Zobacz tabelę „Należności na granicy”.
 5. **Jaka decyzja i z jaką datą?** Wniosek o ponowne rozpatrzenie ma termin 30 dni (EACCMA, section 229).
@@ -42,6 +50,7 @@ Nieustalone: aktualne brzmienie tych sekcji. Przed pismem pobierz bieżący teks
 |---|---|---|
 | Termin zgłoszenia | 21 dni od rozpoczęcia wyładunku; przy pojazdach po przyjeździe; organ może przedłużyć | section 34 |
 | Procedury | dopuszczenie do obrotu, skład, przeładunek, tranzyt, strefa produkcji eksportowej | section 34 |
+| Odbiór zgłoszonego towaru | 14 dni od zgłoszenia; potem opłata za skład celny | section 34 |
 | Brak dokumentów | oświadczenie i oględziny; zgłoszenie jest wtedy tymczasowe, z depozytem | section 37, 38 |
 | Towar nieodebrany ze składu celnego | po 30 dniach ogłoszenie, po następnych 30 dniach sprzedaż | section 42 |
 | Stawka | z dnia zgłoszenia; przy imporcie lądowym z dnia zapłaty cła | section 120 |
@@ -59,6 +68,7 @@ Nieustalone: aktualne brzmienie tych sekcji. Przed pismem pobierz bieżący teks
 | Zapłata po wezwaniu do dopłaty | 30 dni od doręczenia; potem 5% i kolejne 2% za miesiąc | section 135 |
 | Przedawnienie wezwania | 5 lat, chyba że doszło do oszustwa | section 135 |
 | Odsetki od zaległości | 2% za miesiąc lub jego część | section 249 |
+| Umorzenie odsetek | Commissioner może umorzyć w całości lub części: trudna sytuacja albo niemożliwość lub nadmierny koszt ściągnięcia | section 249 |
 | Zwrot cła zapłaconego omyłkowo lub za towar uszkodzony | wniosek w 12 miesięcy od zapłaty | section 144 |
 | Zwrot przy towarze niezgodnym z umową, odesłanym lub zniszczonym | wniosek w 12 miesięcy od zapłaty | section 143 |
 | Zwrot przy wywozie (drawback) | wniosek w 12 miesięcy od wywozu | section 138 |
@@ -94,14 +104,15 @@ Nieustalone: aktualne brzmienie tych sekcji. Przed pismem pobierz bieżący teks
 
 | Należność | Gdzie opis |
 |---|---|
-| Cło według wspólnej taryfy zewnętrznej EAC | poza zbiorem; sprawdź taryfę EAC |
+| Cło według wspólnej taryfy zewnętrznej EAC | CET z czerwca 2025 r. i późniejsze EAC Gazette (tabela źródeł wyżej) |
 | Akcyza, opłata infrastrukturalna, opłata na Unię Afrykańską, opłata od plastiku, opłaty paliwowe, rejestracja pojazdu | `mod-akcyza-oplaty-sektorowe.md` |
 | VAT od importu | `mod-vat.md` |
 | Zaliczka i podatek u źródła przy imporcie | `mod-podatek-dochodowy.md` |
 
 ## Pułapki
 
-- **Nie cytuj sekcji EACCMA jako obecnie obowiązującej bez sprawdzenia tekstu.** Załącznik w Official Gazette pokazuje stan z grudnia 2008 r.
+- **Nie cytuj EACCMA z załącznika w Official Gazette:** pokazuje stan z grudnia 2008 r. Cytuj wydanie 2018 i napisz, że późniejsze zmiany sprawdzono albo nie.
+- Stawka z CET może być czasowo zmieniona dla samej Rwandy w EAC Gazette. Bez tego sprawdzenia podaj ją jako niepotwierdzoną.
 - Ustawa nr 02/2000 każe trzymać zajęty towar 60 dni od podpisania protokołu, a po tym czasie sprzedać go w licytacji. Daje sobie pierwszeństwo przed innymi ustawami o zajęciu (odczyt ze skanu).
   Późniejsza ustawa z 2008 r. uchyla jednak przepisy z nią sprzeczne [CEL art. 3], a EACCMA ma własny termin jednego miesiąca. Bezpiecznie: zgłoś roszczenie w ciągu miesiąca.
 - Podpisanie wniosku o ugodę karną zamyka drogę odwołania. Najpierw oceń, czy zarzut jest zasadny.

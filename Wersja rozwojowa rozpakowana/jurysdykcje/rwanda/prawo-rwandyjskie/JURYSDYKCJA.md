@@ -17,8 +17,11 @@ Pakiet łączy role `prawo-polskie-v2` (fasada, manifest) i `prawo-polskie-modul
 | `weryfikacja-przepisow` | `rw-amategeko` | teksty Official Gazette z portalu amategeko.gov.rw |
 | `hierarchia-zrodel` | `JUR:hierarchia-zrodel` | kolejność źródeł (moduł klucza) |
 | `orzecznictwo` | `rw-amategeko` | orzeczenia i Rwanda Law Reports z tego samego portalu |
+| `anonimizacja` | `rw-nazwiska` | nazwiska rwandyjskie, numer dowodu, TIN, telefon, działka (UPI), data urodzenia |
+| `ocr` | `rw-skany` | skany aktów i interpretacji czytane przy otwarciu; gubi akcenty francuskie, wynik porównaj z oryginałem |
+| `sady` | `rw-ustawa-30-2018` | sądy według sektora i dystryktu, załączniki I–II ustawy nr 30/2018 |
 
-Pakiet nie ma własnych konektorów MCP ani dostawców rejestrów, anonimizacji, OCR, semantyki i bazy sądów: aplikacja zgłasza ich
+Pakiet nie ma własnych konektorów MCP ani dostawców rejestrów i semantyki: aplikacja zgłasza ich
 brak i nie używa w zamian polskich.
 
 ## KLUCZE TREŚCI

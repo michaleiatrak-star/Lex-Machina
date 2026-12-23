@@ -1,13 +1,14 @@
 ---
 name: rw-12-sadownictwo-prokuratura-zawody-prawnicze
-version: "1.0"
+version: "1.1"
 description: "Sądy, prokuratura i zawody prawnicze Rwandy: właściwość sądów, Abunzi, RIB, adwokaci, notariusze, komornicy, arbitraż."
 dependencies:
   requires:
     - shared
     - prawo-rwandyjskie
 changelog: |
-  Wersja bieżąca: 1.0 (2026-12-23): pierwsze wydanie pakietu prawa Rwandy, teksty z Official Gazette (amategeko.gov.rw)
+  Wersja bieżąca: 1.1 (2026-12-23): sąd według sektora i dystryktu (załączniki ustawy nr 30/2018)
+  Poprzednio: 1.0 (2026-12-23): pierwsze wydanie pakietu prawa Rwandy, teksty z Official Gazette (amategeko.gov.rw)
 ---
 
 > **Universal runtime:** przed wykonaniem zastosuj kanoniczny `shared/UNIVERSAL-RUNTIME-ADAPTER.md`.

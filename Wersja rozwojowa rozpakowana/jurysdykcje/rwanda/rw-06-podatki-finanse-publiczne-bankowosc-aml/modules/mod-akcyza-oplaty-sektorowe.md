@@ -142,7 +142,8 @@ Koncesje i licencje górnicze: dziedzina `rw-09-ziemia-budownictwo-srodowisko-en
 
 ## Akty wykonawcze
 
-Nieustalone: dyrektywy Commissioner General o banderolach i rejestrach akcyzowych oraz rozporządzenie o wzorcu wartości minerałów; w zbiorze ich nie znaleziono.
+Banderole: Directives of the Commissioner General nº 001/2026 of 23/02/2026 (lista produktów, wzór, wydawanie, płatność), strona RRA „Laws, Policies and Rulings”; treści nie analizowano.
+Nieustalone: dyrektywy Commissioner General o rejestrach akcyzowych oraz rozporządzenie o wzorcu wartości minerałów; w zbiorze ich nie znaleziono.
 
 ## Powiązania
 

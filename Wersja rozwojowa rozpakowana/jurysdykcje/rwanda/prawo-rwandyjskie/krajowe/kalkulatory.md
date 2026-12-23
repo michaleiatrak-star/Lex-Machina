@@ -21,7 +21,7 @@
 | Termin cywilny w dniach | tylko dni robocze; dzień zdarzenia nie liczy się [KPC art. 275, 276] | nie licz kalendarzowo jak w Polsce |
 | Termin w miesiącach | do dnia poprzedzającego odpowiadającą datę [KPC art. 277] | nie dodawaj 30 dni |
 | Termin karny i z aktu organu | dni kalendarzowe, `terminy.md` | nie pomijaj weekendów w środku |
-| Święta | wykaz z rozporządzenia; sprawdź rok i święta ruchome, także ogłaszane dodatkowo | nie używaj polskich świąt |
+| Święta | wykaz w `terminy.md`; sprawdź rok i święta ruchome, także ogłaszane dodatkowo | nie używaj polskich świąt |
 | Odsetki umowne | kwota × stopa × dni / 365, gdy umowa nie wskazuje innej bazy; od wymagalności [UM art. 144] | bez stopy w umowie nie licz |
 | Odsetki ustawowe, handlowe | stopy ustawowej nie znaleziono | nie wpisuj stóp NBP ani stopy BNR jako ustawowej |
 | Rekompensata za odzyskiwanie | brak odpowiednika 40, 70, 100 euro | dochodź kosztów z umowy albo jako szkody [UM art. 138, 142] |
@@ -30,7 +30,7 @@
 | Świadczenia po zwolnieniu | wielokrotność średniej płacy z 12 miesięcy: 2–7 zależnie od stażu [PP art. 31] | nie mieszaj z odszkodowaniem 3–6 miesięcy [PP art. 30] |
 | Podatek i VAT | `rw-06-…` | stawki odczytaj w dniu użycia |
 | Cło | wartość celna × stawka z taryfy EAC, potem podatki krajowe, `rw-06-…/modules/mod-clo-eac.md` | nie używaj taryfy UE |
-| Waluta | FRW bez groszy; kurs BNR z dnia właściwego dla przepisu | nie używaj kursów NBP |
+| Waluta | FRW bez groszy; kurs BNR z dnia właściwego dla przepisu (w aplikacji `country_exchange_rate`) | nie używaj kursów NBP |
 
 ## Zapis wyniku
 
