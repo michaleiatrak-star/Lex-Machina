@@ -131,7 +131,8 @@ oznaczają COŚ PRZECIWNEGO):
     zorganizowanej grupie
   → PODSTAWA: nowelizacja KKW, w życie od **26 MARCA 2011 R.**
   → DECYDUJE: DYREKTOR zakładu karnego (nie komisja penitencjarna)
-  → OCHRONA: NA CZAS OKREŚLONY — wnioskodawca musi wskazać
+  → OCHRONA: NA CZAS OKREŚLONY (skazany do 6 miesięcy — art. 88d § 3–4 KKW;
+    tymczasowo aresztowany do 3 miesięcy — art. 212ba) — wnioskodawca musi wskazać
     PRZEWIDYWANY czas ochrony + przyczyny; MOŻLIWE przedłużenie wg
     tej samej procedury; OBOWIĄZKOWE cofnięcie po ustaniu przyczyn
   → ELEMENTY OCHRONY: zwiększona izolacja i zabezpieczenie, kontrola
@@ -161,6 +162,10 @@ trojmiasto.pl, ebos.pl, CEJSH [badanie naukowe 2014-2017], rm.coe.int
   odmowa zeznań) TO CO DO ZASADY NIE PRZESTĘPSTWO z art. 233 KK —
   naraża WYŁĄCZNIE na KARY PORZĄDKOWE (grzywna, areszt) na gruncie
   procedury karnej, NIE na odpowiedzialność KARNĄ za fałszywe zeznania
+  ⛔ WYJĄTEK — art. 240 KK: kto ma wiarygodną wiadomość m.in. o zabójstwie (art. 148), ciężkim
+  uszczerbku (art. 156) lub pozbawieniu wolności (art. 189) i nie zawiadamia niezwłocznie organów
+  ścigania → do 3 lat; nie dotyczy m.in. pokrzywdzonego (§ 2a) i obawy przed
+  odpowiedzialnością karną własną lub najbliższych (§ 3)
 
 CO JEST PRZESTĘPSTWEM (art. 233 KK) — TYLKO gdy świadek FAKTYCZNIE
   ZEZNAJE, ale:
@@ -188,8 +193,8 @@ DRABINA KAR (art. 233 KK):
   kłamstwa" wobec innych — TO WCIĄŻ jest przestępstwo, jeśli
   fałszywe zeznanie OBCIĄŻA kogoś innego
 
-WARUNEK ODPOWIEDZIALNOŚCI: organ MUSI uprzedzić świadka o
-  odpowiedzialności karnej za zeznanie nieprawdy lub zatajenie prawdy PRZED
+WARUNEK ODPOWIEDZIALNOŚCI (art. 233 § 2 KK): przyjmujący zeznanie uprzedził świadka o
+  odpowiedzialności karnej ALBO odebrał od niego przyrzeczenie; obowiązek uprzedzenia PRZED
   rozpoczęciem przesłuchania (art. 190 § 1 KPK; w postępowaniu
   przygotowawczym świadek podpisuje oświadczenie — art. 190 § 2);
   art. 300 § 3 KPK to odrębne ogólne pouczenie o uprawnieniach i obowiązkach
@@ -201,8 +206,8 @@ WARUNEK ODPOWIEDZIALNOŚCI: organ MUSI uprzedzić świadka o
   art. 183 § 1, art. 185, art. 192a § 1 i 2, art. 285–287 KPK, pełnomocniku
   z urzędu, zwrocie kosztów, środkach ochrony; wręczane na piśmie, świadek potwierdza podpisem
 
-DOTYCZY WIELU RODZAJÓW POSTĘPOWAŃ, nie tylko karnego: cywilne (art.
-  304 KPC), z zakresu prawa pracy, ubezpieczeń, ADMINISTRACYJNE,
+DOTYCZY WIELU RODZAJÓW POSTĘPOWAŃ, nie tylko karnego: cywilne (świadek: art.
+  266 § 1 KPC; strona: odpowiedzialność dopiero po uprzedzeniu i przyrzeczeniu, art. 304 KPC), z zakresu prawa pracy, ubezpieczeń, ADMINISTRACYJNE,
   PODATKOWE, DYSCYPLINARNE — WSZĘDZIE tam obowiązuje analogiczne
   pouczenie i sankcja
 
@@ -240,8 +245,9 @@ RYZYKO PRAWNE PO STRONIE "ZŁOWIONEGO" (osoby sprowokowanej):
   → Prowokacja "łowców" dotyczy zwykle art. 200a §1-2 KK
     (grooming) — ALE część doktryny (M. Małecki, cytowany wielokrotnie)
     ARGUMENTUJE: prowokacja obywatelska zatrzymuje się na etapie
-    PRZYGOTOWANIA, i to PRZYGOTOWANIA NIEUDOLNEGO — art. 16 §2 KK
-    WPROST WYŁĄCZA karalność przygotowania nieudolnego — WNIOSEK
+    PRZYGOTOWANIA, i to PRZYGOTOWANIA NIEUDOLNEGO — art. 16 §2 KK:
+    przygotowanie jest karalne tylko, gdy ustawa tak stanowi (o nieudolnym przepis nie mówi;
+    karalne jest natomiast USIŁOWANIE nieudolne — art. 13 §2) — WNIOSEK
     tej części doktryny: "złowiona" osoba MOŻE w wielu przypadkach
     NIE POPEŁNIAĆ ŻADNEGO przestępstwa w sensie prawnym (choć
     ETYCZNIE jej intencje mogą być jednoznaczne)
@@ -263,7 +269,7 @@ RYZYKO PRAWNE PO STRONIE "ŁOWCY" — KATALOG POTENCJALNYCH PRZESTĘPSTW
      — prowadzenie z zatrzymanym rozmowy w świetle kamer w sposób
      PROWOKACYJNY/PONIŻAJĄCY
   4) ⚠️ TEORETYCZNE ryzyko z art. 151 KK (doprowadzenie do targnięcia
-     się na życie namową lub pomocą, kara **6 miesięcy — 5 lat**) —
+     się na życie namową lub pomocą, kara **3 miesiące — 5 lat**) —
      JEŚLI osoba "złowiona" i upubliczniona popełnia samobójstwo po
      transmisji — PRZEDMIOT dyskusji doktrynalnej, NIE potwierdzone
      jednolitym orzecznictwem, ALE regularnie podnoszone jako
@@ -275,8 +281,9 @@ RYZYKO PRAWNE PO STRONIE "ŁOWCY" — KATALOG POTENCJALNYCH PRZESTĘPSTW
   publikowania wizerunku/danych osobowych osób, przeciwko którym
   toczy się postępowanie przygotowawcze/sądowe — TO NIE JEST
   sporne, tylko jasno ustalone. Jeśli "łowcy" chcą LEGALNIE nagrywać
-  i upubliczniać rozmowę z podejrzanym — MUSZĄ zwrócić się do
-  ORGANÓW PROCESOWYCH o zgodę na filmowanie
+  i upubliczniać rozmowę z podejrzanym — potrzebna jest zgoda
+  TEJ OSOBY (art. 13 ust. 2 Prawa prasowego) albo zezwolenie prokuratora lub sądu na ujawnienie
+  wizerunku ze względu na ważny interes społeczny (ust. 3; zażalenie — ust. 4)
 
 ⭐⭐ NAJWAŻNIEJSZE, PRAKTYCZNE RYZYKO — SAMOSĄD: upublicznienie
   wizerunku PODEJRZANEGO (jeszcze niewinnego w świetle prawa) to

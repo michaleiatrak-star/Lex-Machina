@@ -200,14 +200,15 @@ KROK 4: Czy dotyczy materiału promieniotwórczego?
   TAK → art. 184
   NIE → KROK 5
 
-KROK 5: Czy nastąpił SKUTEK ŚMIERTELNY/ciężki uszczerbek u wielu osób
-        w wyniku 182/183/184?
-  TAK → art. 185 (typ kwalifikowany, 2-12 lat)
+KROK 5: Czy nastąpił SKUTEK z art. 185 w wyniku umyślnego 182/183/184?
+  TAK → zniszczenia/obniżenie jakości albo ciężki uszczerbek: §1–2, 2-12 lat;
+        śmierć lub ciężki uszczerbek WIELU osób: §3, 3-20 lat
   NIE → KROK 6
 
 KROK 6: Czy dotyczy braku dbałości o urządzenia ochronne LUB naruszenia
         warunków pozwolenia środowiskowego?
-  → art. 186 (urządzenia) lub art. 188 (pozwolenie/decyzja)
+  → art. 186 (urządzenia); warunki pozwolenia: art. 182 §3 albo odpowiedzialność
+    administracyjna; art. 188 tylko na terenie chronionym lub w jego otulinie
 
 KROK 7: Czy sprawca DOBROWOLNIE naprawił szkodę (w całości/znacznej
         części) z własnej inicjatywy, przed lub niezależnie od kontroli?

@@ -16,10 +16,10 @@ karnym.
 
 ---
 
-## 1. DWA ODRĘBNE TRYBY — NIE MYLIĆ
+## 1. TRZY ODRĘBNE TRYBY — NIE MYLIĆ
 
 ```
-⭐ Dobrowolne Poddanie się Karze (DPK) funkcjonuje w DWÓCH wariantach,
+⭐ Dobrowolne Poddanie się Karze (DPK) funkcjonuje w TRZECH wariantach,
 w zależności od ETAPU postępowania:
 
 1) ART. 335 KPK — "SKAZANIE BEZ ROZPRAWY" (wniosek PROKURATORA, po uzgodnieniu z oskarżonym)
@@ -29,7 +29,12 @@ w zależności od ETAPU postępowania:
      dowodowe oskarżonego nie mogą być sprzeczne z ustaleniami, a okoliczności i wina nie
      mogą budzić wątpliwości
 
-2) ART. 387 KPK — WNIOSEK OSKARŻONEGO O WYROK SKAZUJĄCY
+2) ART. 338a KPK — WNIOSEK OSKARŻONEGO PRZED ROZPRAWĄ
+   □ TERMIN: PRZED doręczeniem oskarżonemu zawiadomienia o terminie rozprawy; zagrożenie do 15 lat
+   □ Rozpoznanie na posiedzeniu; warunek: brak sprzeciwu PROKURATORA (art. 343a § 2) i, przez
+     odpowiednie stosowanie art. 343 § 2, POKRZYWDZONEGO; kolejny wniosek — na rozprawie (§ 3)
+
+3) ART. 387 KPK — WNIOSEK OSKARŻONEGO O WYROK SKAZUJĄCY NA ROZPRAWIE
    □ WNIOSEK składa SAM OSKARŻONY (lub jego OBROŃCA) — na etapie
      POSTĘPOWANIA PRZED SĄDEM (gdy sprawa JUŻ trafiła do sądu z
      ZWYKŁYM aktem oskarżenia)
@@ -89,7 +94,7 @@ w zależności od ETAPU postępowania:
 ```
 □ ART. 335 — tylko WYSTĘPKI. Art. 387 — próg to zagrożenie do 15 lat, więc zbrodnia z
   takim zagrożeniem nie jest wyłączona sama przez się
-□ NIEDOPUSZCZALNY przy przestępstwach ZAGROŻONYCH KARĄ PRZEKRACZAJĄCĄ
+□ Art. 387 i 338a — NIEDOPUSZCZALNY przy przestępstwach ZAGROŻONYCH KARĄ PRZEKRACZAJĄCĄ
   15 LAT pozbawienia wolności — ⚠️ POPRAWKA 2026-07-27 (FAZA 3E/ZASADA
   14): było błędnie "powyżej 5 lat". Art. 387 §1 KPK wprost: "przestępstwo
   zagrożone karą NIEPRZEKRACZAJĄCĄ 15 LAT pozbawienia wolności" —
@@ -137,7 +142,8 @@ w zależności od ETAPU postępowania:
   ZATARCIA — zatarcie NADAL następuje na STANDARDOWYCH zasadach z KK,
   zależnych OD RODZAJU orzeczonej kary — np. 1 rok od wykonania
   grzywny, 3 lata od ograniczenia wolności, 10 lat przy pozbawieniu
-  wolności — SKRÓCENIE dotyczy WYŁĄCZNIE czasu SAMEGO postępowania,
+  wolności (na wniosek po 5 latach, gdy kara nie przekraczała 3 lat — art. 107 § 2;
+  przy karze w zawieszeniu rok od zakończenia próby — art. 76 § 1) — SKRÓCENIE dotyczy WYŁĄCZNIE czasu SAMEGO postępowania,
   NIE okresu zatarcia)
 □ Mniejszy STRES, POZYTYWNE odebranie postawy oskarżonego przez sąd
 ```
@@ -172,7 +178,7 @@ w zależności od ETAPU postępowania:
 □ Czy PRZY art. 387 zachowano TERMIN (do zakończenia PIERWSZEGO
   przesłuchania WSZYSTKICH oskarżonych)
 □ Czy POKRZYWDZONY został NALEŻYCIE POWIADOMIONY i NIE WNIÓSŁ
-  sprzeciwu — WARUNEK konieczny przy art. 387
+  sprzeciwu — WARUNEK konieczny w każdym trybie (art. 387 § 2; art. 343 § 2)
 □ Czy sprawa dotyczy ZBRODNI lub przestępstwa ZAGROŻONEGO wysoką karą
   — jeśli TAK, tryb może być NIEDOPUSZCZALNY
 □ ⭐ NIE MYLIĆ z czynnym żalem (`mod-czynny-zal-KK-KKS-samooskarzenie.md`,

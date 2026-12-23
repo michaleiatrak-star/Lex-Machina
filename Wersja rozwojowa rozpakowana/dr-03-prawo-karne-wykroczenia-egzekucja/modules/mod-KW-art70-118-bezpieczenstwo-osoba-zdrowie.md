@@ -212,9 +212,10 @@ administracyjnej (grzywna w celu przymuszenia) brak znamion wykroczenia.
 
 ### Art. 116 — nakazy przy chorobie zakaźnej (⭐ istotne po pandemii)
 
-§ 1 — CHORY, podejrzany, mający styczność z chorym lub NOSICIEL nie przestrzega
+§ 1 — kto, WIEDZĄC O TYM, że jest CHORY, podejrzany, ma styczność z chorym lub jest NOSICIELEM, nie przestrzega
 zakazu, nakazu lub obowiązku z przepisów o zakażeniach, o PIS lub decyzji; § 1a —
 nieprzestrzeganie ograniczeń i nakazów z ustawy o zakażeniach także przez inne osoby;
+§ 2 — sprawujący pieczę nad małoletnim lub osobą bezradną, który nie spowoduje, by się zastosowała;
 grzywna albo nagana. Bezpośrednie powiązanie z
 `dr-01-ustroj-konstytucyjny-i-zrodla-prawa/modules/mod-stany-nadzwyczajne-sytuacje-kryzysowe.md`** — ten przepis
 jest MATERIALNOPRAWNĄ podstawą sankcji za łamanie nakazów kwarantanny/
@@ -230,9 +231,10 @@ naruszenie).
 §1 — kto: 1) dokonuje uboju zwierzęcia bez wymaganego zezwolenia lub
      niezgodnie z jego warunkami, 2) usuwa części zwierzęcia przed
      wymaganym badaniem poubojowym, 3) nie poddaje mięsa badaniu, gdy
-     jest ono wymagane
-§2 — wprowadza do obrotu mięso warunkowo zdatne/niezdatne do spożycia
-     wbrew określonemu sposobowi jego wykorzystania
+     jest ono wymagane → grzywna
+§2 — wprowadza do obrotu mięso: 1) bez wymaganego oznakowania i świadectwa,
+     2) warunkowo zdatne/niezdatne do spożycia wbrew określonemu sposobowi
+     jego wykorzystania → areszt albo grzywna
 §3 — MOŻNA orzec PRZEPADEK mięsa, choćby nie stanowiło własności sprawcy
 ```
 

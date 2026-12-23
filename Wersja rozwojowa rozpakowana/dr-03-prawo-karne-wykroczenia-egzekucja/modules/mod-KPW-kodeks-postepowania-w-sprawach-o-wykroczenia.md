@@ -109,7 +109,7 @@ Dział obejmuje następnie przygotowanie do rozprawy, rozprawę, wyrokowanie i s
 
 KPW przewiduje m.in. postępowanie przyspieszone oraz inne szczególne tryby, w tym nakazowy i mandatowy.
 
-Art. 89 nakazuje w postępowaniu przyspieszonym stosować przepisy postępowania zwyczajnego, jeżeli przepisy szczególne nie stanowią inaczej.
+Art. 89 nakazuje w postępowaniu przyspieszonym stosować przepisy postępowania zwyczajnego, jeżeli przepisy szczególne nie stanowią inaczej. Odmienne są m.in. terminy (art. 92 § 1 pkt 5–6): wniosek o uzasadnienie — ustnie do protokołu bezpośrednio po ogłoszeniu wyroku; środek odwoławczy — **3 dni** od doręczenia wyroku z uzasadnieniem (nie 7).
 
 **Gate:** nie wybieraj trybu przyspieszonego tylko dlatego, że czyn został ujawniony na gorącym uczynku. Sprawdź aktualne przesłanki z art. 90 i dalszych.
 

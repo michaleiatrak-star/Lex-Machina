@@ -59,8 +59,9 @@ ETAP 3 — POSTĘPOWANIE SĄDOWE: sąd rejonowy, wydział rodzinny i nieletnich,
   TRYB NIEPROCESOWY (art. 26-31). Wszczyna się WYŁĄCZNIE na wniosek GKRPA
   lub PROKURATORA (nie może złożyć wniosku sam członek rodziny — działa
   przez GKRPA). Do wniosku dołącza się dokumentację + opinię biegłego
-  (jeśli badanie przeprowadzono). Sąd może zarządzić: wywiad środowiskowy
-  kuratora, dodatkową opinię biegłego, wysłuchanie uczestnika.
+  (jeśli badanie przeprowadzono). Gdy brak opinii biegłego, sąd ZARZĄDZA
+  badanie; może oddać pod obserwację do 2 tygodni, wyjątkowo do 6 (zażalenie). OBOWIĄZKOWE:
+  wysłuchanie osoby, której postępowanie dotyczy (art. 27 ust. 3), i rozprawa (art. 29).
   Postanowienie wskazuje formę: STACJONARNA (zamknięta) lub
   NIESTACJONARNA (ambulatoryjna) — zależnie od stanu zdrowia, stopnia
   uzależnienia, sytuacji rodzinnej. Przysługuje apelacja.
@@ -75,7 +76,9 @@ ETAP 4 — WYKONANIE: sąd wzywa do DOBROWOLNEGO stawienia się w zakładzie,
   stawiania się na wezwania, wykonywania poleceń; dobre zachowanie może
   SKRÓCIĆ czas trwania obowiązku.
 CZAS TRWANIA: maksymalnie 2 LATA od uprawomocnienia postanowienia (art. 34; nie określa się z góry —
-  kończy się, gdy ustanie przyczyna, o czym orzeka sąd na wniosek).
+  kończy się, gdy ustanie przyczyna, o czym orzeka sąd z urzędu albo na wniosek osoby
+  zobowiązanej, zakładu, kuratora lub prokuratora — ust. 4; ponownie najwcześniej po
+  3 miesiącach od ustania — ust. 5).
 ```
 
 ## B. NARKOTYKI — ustawa o przeciwdziałaniu narkomanii
@@ -96,11 +99,11 @@ Czas: NIE określa się z góry, maksymalnie 2 lata; jeśli osoba ukończy
   łącznie jednak nie dłużej niż wskazane 2 lata.
 Postępowanie toczy się wg przepisów o postępowaniu w sprawach nieletnich
   (nie wg KPC czy KPK) — patrz ustawa o wspieraniu i resocjalizacji
-  nieletnich, Dz.U. 2024 poz. 978 ze zm.
-Realizacja: dyrektor ośrodka wychowawczego/zakładu poprawczego/schroniska
-  dla nieletnich zarządza leczenie za zgodą przedstawiciela ustawowego
-  (małoletni) lub za zezwoleniem sądu wykonującego orzeczenie (dorosły
-  już w trakcie odbywania środka, po opinii biegłego).
+  nieletnich, t.j. Dz.U. 2026 poz. 163.
+ODRĘBNIE art. 29 (NIE wykonanie art. 30): nieletni JUŻ umieszczony w okręgowym ośrodku
+  wychowawczym, zakładzie poprawczym lub schronisku — leczenie zarządza dyrektor za zgodą
+  przedstawiciela ustawowego, a w razie jej braku oraz wobec pełnoletniego za zezwoleniem
+  sądu wykonującego orzeczenie, po opinii biegłego (ust. 1b).
 ```
 
 ### DLA DOROSŁYCH SPRAWCÓW PRZESTĘPSTW NARKOTYKOWYCH — art. 71-73a (⛔ w praktyce MARGINALNIE stosowane)
@@ -120,7 +123,8 @@ ART. 72 — ZAWIESZENIE POSTĘPOWANIA KARNEGO (nie kary — samego
   pozbawienia wolności i związane z używaniem — na okres leczenia,
   rehabilitacji LUB programu edukacyjno-profilaktycznego. Po zakończeniu:
   prokurator decyduje — dalej prowadzić postępowanie, czy wystąpić do
-  sądu o WARUNKOWE UMORZENIE.
+  sądu o WARUNKOWE UMORZENIE (uprzednia karalność nie stoi na przeszkodzie — ust. 4).
+  Na postanowienie o dalszym prowadzeniu postępowania służy zażalenie (ust. 3).
   Stosowanie art. 72-73 w praktyce jest MARGINALNE (badanie KCPU: ok.
   2,9% wszystkich uprawnionych spraw — 9 wniosków na kilkaset kwalifikujących
   się przypadków) — jedna z przyczyn: brak dostatecznych danych o
@@ -130,9 +134,10 @@ ART. 73 — analogiczne zawieszenie postępowania w fazie SĄDOWEJ (do
 
 ART. 70a (dodany nowelizacją, wzmocnienie art. 71-73) — OBOWIĄZEK sądu/
   prokuratora zebrania informacji o charakterze używania substancji przez
-  zatrzymanego, gdy zachodzi uzasadnione podejrzenie uzależnienia/
-  szkodliwego używania — realizowany przez certyfikowanego specjalistę
-  ds. uzależnień (rejestr Krajowego Biura ds. Przeciwdziałania Narkomanii).
+  oskarżonego (podejrzanego), gdy zachodzi uzasadnione podejrzenie uzależnienia/
+  szkodliwego używania — realizowany przez specjalistę w dziedzinie
+  psychoterapii uzależnień albo osobę z certyfikatem specjalisty psychoterapii uzależnień
+  (Centrum, PARPA lub dawne Krajowe Biuro; brzmienie od 27.08.2026, Dz.U. 2026 poz. 1004).
   Cel: zwiększyć faktyczne stosowanie art. 71-73 (dotąd bez wyraźnego skutku).
 
 ART. 73a — PRZERWA w wykonaniu kary na leczenie poza zakładem: zagwarantowane
@@ -150,9 +155,8 @@ zawieszeniu wykonania kary) i art. 72 ustawy o przeciwdziałaniu narkomanii
 (zawieszenie POSTĘPOWANIA na czas leczenia) to DWA RÓŻNE przepisy z
 różnych ustaw o podobnej numeracji — łatwo je pomylić w piśmie procesowym.
 Art. 72 §1 pkt 6 KK: sąd, zawieszając wykonanie kary, MOŻE zobowiązać
-  skazanego do poddania się leczeniu, w szczególności odwykowemu lub
-  rehabilitacyjnemu, ALBO oddziaływaniu terapeutycznemu (wymaga ZGODY
-  skazanego na leczenie odwykowe/terapeutyczne — art. 74 §1 KK).
+  skazanego do poddania się terapii uzależnień, a w pkt 6a — terapii, w szczególności
+  psychoterapii lub psychoedukacji (oba wymagają ZGODY skazanego — art. 74 §1 KK).
   Stosuje się to NIEZALEŻNIE od tego, czy przestępstwo dotyczyło
   narkotyków czy alkoholu — to ogólne narzędzie probacyjne KK.
 ```
@@ -173,10 +177,10 @@ Gdy uzależnienie współwystępuje z zaburzeniem psychicznym uzasadniającym
 | Zagadnienie | Moduł |
 |---|---|
 | Przymusowe leczenie psychiatryczne (inne niż uzależnienia) | dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-zdrowie-psychiczne.md |
-| Nieletni — postępowanie w sprawach nieletnich | dr-04 lub dedykowany moduł resocjalizacji nieletnich (sprawdź istnienie) |
+| Nieletni — postępowanie w sprawach nieletnich | dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-art10-odpowiedzialnosc-nieletnich.md |
 | Przestępstwa narkotykowe — kwalifikacja czynu (posiadanie/obrót/uprawa) | dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-kwalifikator-karnomaterialny.md BLOK D |
 | Przemoc domowa współwystępująca z alkoholizmem | dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-przemoc-domowa-szczegolowy.md |
-| Warunkowe zawieszenie wykonania kary, obowiązki probacyjne | mod-KK-KPK-framework-szczegolowy.md (sprawdź czy art. 72-75 KK są tam opisane) |
+| Warunkowe zawieszenie wykonania kary, obowiązki probacyjne | dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-art69-84-warunkowe-zawieszenie-zwolnienie.md |
 
 ## Weryfikacja online (⛔ obowiązkowa przed każdą sprawą)
 
