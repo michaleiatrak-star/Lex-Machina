@@ -26,7 +26,7 @@ compatibility:
 | Prawo energetyczne | koncesje, taryfy, przyłączenia, URE |
 | Ustawa o OZE | prosumenci, aukcje, instalacje OZE |
 | Instrukcje IRiESD/IRiESP | warunki sieciowe |
-| KPA/PPSA | decyzje URE i skargi |
+| KPA/KPC (art. 30 PE) | postępowanie przed Prezesem URE wg KPA; od decyzji odwołanie do SO w Warszawie — SOKiK w 14 dni od doręczenia, od postanowienia zażalenie w 7 dni (nie skarga do WSA) |
 
 ## ODMOWA PRZYŁĄCZENIA — ANALIZA
 
@@ -45,8 +45,12 @@ compatibility:
 MIKROINSTALACJA (≤50 kW elektrycznych):
   → BEZ koncesji URE, BEZ wpisu do jakiegokolwiek rejestru
   → Zgłoszenie do OSD: BEZPŁATNE, elektronicznie lub papierowo,
-    NIE PÓŹNIEJ niż 30 DNI przed planowanym pierwszym wprowadzeniem
-    energii do sieci
+    NIE PÓŹNIEJ niż 30 DNI przed planowanym PRZYŁĄCZENIEM mikroinstalacji
+    (art. 5 ust. 1 UOZE)
+  → Samo zgłoszenie wystarcza tylko, gdy podmiot jest już przyłączony
+    jako odbiorca końcowy, a moc mikroinstalacji nie przekracza mocy z
+    warunków przyłączenia; w innym przypadku umowa o przyłączenie
+    (art. 7 ust. 8d⁴ PE)
   → Rozliczenie: NET-BILLING (system wartościowy) dla instalacji
     zgłoszonych od 1.04.2022 — wcześniejsze mogły zachować
     net-metering na zasadach przejściowych, weryfikuj indywidualnie
@@ -54,7 +58,9 @@ MIKROINSTALACJA (≤50 kW elektrycznych):
     150 kW (próg WYŻSZY niż próg mikroinstalacji dla celów
     energetycznych!) są ZWOLNIONE z pozwolenia na budowę ORAZ ze
     zgłoszenia robót budowlanych (nowelizacja Prawa budowlanego z
-    2023 r.) — traktowane jako urządzenie budowlane. Sprawdź
+    2023 r.) — PV > 6,5 kW: uzgodnienie
+    projektu z rzeczoznawcą ds. zabezpieczeń ppoż. i zawiadomienie PSP
+    (art. 29 ust. 4 pkt 3 lit. c PrBud). Sprawdź
     dodatkowe warunki techniczne (np. wysokość konstrukcji) w module
     `mod-PrBud-prawo-budowlane.md` — NIE BYŁO tam dotąd odnotowane,
     dodaj cross-referencję
@@ -65,24 +71,31 @@ MAŁA INSTALACJA (>50 kW do 1 MW elektrycznych — próg PODNIESIONY z
   → BEZ koncesji URE
   → OBOWIĄZKOWY wpis do Rejestru Wytwórców Energii w Małej
     Instalacji (MIOZE), prowadzonego przez Prezesa URE
-  → Czas oczekiwania na wpis: 21 DNI
+  → Czas oczekiwania na wpis: 21 DNI od wniosku z oświadczeniami, a dla PV
+    na budynku 14 DNI; przy milczeniu Prezesa URE start po 28 (PV na
+    budynku: 21) dniach, chyba że wezwał do uzupełnienia (art. 11a UOZE)
   → Opłata skarbowa za wpis: 616 zł
-  → Wyjątek zwolniony z wpisu: wytwarzanie WYŁĄCZNIE z biopłynów lub
-    biogazu rolniczego (niezależnie od mocy)
+  → Bez wpisu do MIOZE: wytwarzanie WYŁĄCZNIE z biopłynów lub biogazu
+    rolniczego — ale wymagany INNY wpis: rejestr wytwórców biogazu
+    rolniczego (art. 23 UOZE) albo rejestr wytwórców biopłynów (art. 34),
+    oba prowadzi Dyrektor Generalny KOWR
   → OBOWIĄZEK SPRAWOZDAWCZY: półroczne sprawozdanie MIOZE (nowy
     wzór obowiązuje od sprawozdania za I półrocze 2026 r., termin
     31 LIPCA 2026 — licząc datę WPŁYWU do URE, nie nadania
-    przesyłki!) — kara za brak: 1000 zł. NIE dotyczy typowych
+    przesyłki!); kolejne: do końca miesiąca po półroczu, za II półrocze
+    2026 do 31.01.2027 (art. 9 ust. 1b UOZE) — kara za brak: do 1000 zł. NIE dotyczy typowych
     prosumentów-mikroinstalacji do 50 kW w net-billingu
 
 INSTALACJA POWYŻEJ 1 MW: WYMAGANA koncesja URE na wytwarzanie energii
-  elektrycznej (pełna procedura koncesyjna)
+  elektrycznej (pełna procedura koncesyjna); bez koncesji niezależnie od
+  mocy: wyłącznie z biogazu rolniczego (także w kogeneracji) i wyłącznie
+  z biopłynów (art. 3 UOZE, art. 32 ust. 1 pkt 1 lit. d PE) — wpis w KOWR
 
-DUŻE FARMY OZE ≥10 MW: od LIPCA 2026 R. obowiązek sprzedaży min. 80%
-  wytworzonej energii na Towarowej Giełdzie Energii (TGE) — obligo
-  giełdowe. Wyłączenia: linie bezpośrednie, cPPA z odbiorcą końcowym
-  (NIE ze spółką obrotu), kogeneracja >52,5% sprawności, energia na
-  potrzeby własne
+DUŻE FARMY OZE ≥10 MW: obligo giełdowe (80% energii przez TGE) NIE
+  OBOWIĄZUJE — art. 49a PE jest uchylony, a nowelizacje po t.j. (516, 607,
+  900, 1347, 1348, 1709) go nie przywróciły (stan 2026-12-23). Próg 10 MW
+  i 80% pochodzą z projektu przywrócenia obliga — sprawdź w ELI, czy
+  uchwalono
 ```
 
 ⚠️ Wszystkie powyższe progi i terminy zmieniają się stosunkowo często
@@ -103,6 +116,16 @@ ogłoszeniu; **art. 9 ust. 1, 3, 4 pkt 1, ust. 5, art. 11 ust. 1, 3, 4 pkt 1 i 3
 ustawy zmieniającej — po 6 miesiącach od ogłoszenia (16.10.2026)**.
 ⚠️ „Art. 9, 11, 13, 14" to artykuły USTAWY ZMIENIAJĄCEJ (przepisy przejściowe), nie PE.
 
+### Umowy zawierane od 30.04.2026 — reguła stała (art. 7 ust. 2ᵃ–2ʲ, 8a, 8c¹–8c⁹ PE)
+
+Sieć powyżej 1 kV: umowa wygasa z mocy prawa bez zawiadomienia operatora o ostatecznym
+pozwoleniu na budowę w **24 miesiące** od zawarcia (PV, magazyny, odbiory), **36 miesięcy**
+(wiatr, biogaz, transformatory i rozdzielnie) albo **60 miesięcy** (kolej). Wyjątki i oświadczenie:
+ust. 2ᵇ–2ᶜ; jednorazowe wydłużenie do 24 miesięcy na wniosek złożony przed terminem, z dodatkowym
+zabezpieczeniem 60 zł/kW: ust. 2ʰ–2ⁱ. Zabezpieczenie umowy (30 zł/kW do 100 MW, 60 zł/kW powyżej,
+maks. 12 mln zł) składa się w **14 dni** od zawarcia umowy, inaczej umowa wygasa (ust. 8c⁹).
+W art. 13–14 niżej „ust. 2b–2j" to ust. 2ᵇ–2ʲ (litera w indeksie), nie zwykłe ust. 2b–2f.
+
 ### ⛔⛔ Wygaśnięcie umów o przyłączenie Z MOCY PRAWA (art. 13–14 ustawy zmieniającej)
 
 Dotyczy umów z art. 7 ust. 1 PE dla instalacji lub sieci przyłączanej do sieci
@@ -111,7 +134,7 @@ Dotyczy umów z art. 7 ust. 1 PE dla instalacji lub sieci przyłączanej do siec
 
 | Umowa zawarta | Instalacja | Termin zawiadomienia | Podstawa |
 |---|---|---|---|
-| nie wcześniej niż 48 mies. przed wejściem ustawy w życie | PV + przekształtniki (≥ 80 % mocy); magazyn bateryjny (≥ 80 % mocy i pojemności); urządzenia odbiorcze (≥ 50 % mocy) | **30 miesięcy** | art. 13 ust. 1 pkt 1 |
+| nie wcześniej niż 48 mies. przed wejściem ustawy w życie | każda instalacja objęta umową poza wierszami niżej; w szczególności PV + przekształtniki (≥ 80 % mocy); magazyn bateryjny (≥ 80 % mocy i pojemności); urządzenia odbiorcze (≥ 50 % mocy) | **30 miesięcy** | art. 13 ust. 1 pkt 1 |
 | jw. | turbina wiatrowa (≥ 80 %); biogaz / biogaz rolniczy (≥ 80 %); transformatory i rozdzielnie | **42 miesiące** | art. 13 ust. 1 pkt 2 |
 | jw. | zasilanie kolejowej sieci trakcyjnej / sterowanie ruchem kolejowym | **60 miesięcy** | art. 13 ust. 1 pkt 3 |
 | **wcześniej** niż 48 mies. przed wejściem ustawy w życie | turbina wiatrowa (≥ 80 %) | **6 miesięcy** | art. 14 ust. 1 pkt 1 |
@@ -129,19 +152,25 @@ weszła 30.04.2026. Przy odczycie „od 30.04.2026" 3-miesięczny termin z art. 
 upłynąłby **przed** wejściem w życie samego przepisu (30.07.2026 < 16.10.2026), a 6-miesięczny
 z pkt 1 — dwa tygodnie po nim. Przy odczycie „od 16.10.2026" terminy biegną od daty wejścia
 art. 13–14. **Nie rozstrzygaj za klienta:** przyjmij datę WCZEŚNIEJSZĄ jako graniczną dla
-zawiadomienia, sprawdź stanowisko URE / operatora i orzecznictwo przy sprawie, a spór
+zawiadomienia. Na 2026-12-23 obie wcześniejsze daty (30.07 i 30.10.2026) już minęły: zawiadom
+niezwłocznie, najpóźniej do 16.01.2027 (3 mies.) albo 16.04.2027 (6 mies.) przy odczycie
+„od 16.10.2026". Sprawdź stanowisko URE / operatora i orzecznictwo przy sprawie, a spór
 o wygaśnięcie umowy traktuj jako realne ryzyko. Zawiadomienie — pisemnie, z dowodem
 doręczenia i kopią ostatecznej decyzji.
 
 **Pozostałe przepisy przejściowe (odczyt przy sprawie):** art. 9 — zaliczka z art. 7 ust. 8a
 przy warunkach przyłączenia wydanych przed wejściem ustawy i ważnych co najmniej 6 miesięcy
-dłużej (m.in. 60 miesięcy dla kolei); art. 11 — podmiot z art. 7 ust. 8c1, który przed
+dłużej, bez zawartej umowy: uzupełnienie w **6 miesięcy** (60 miesięcy dla kolei), inaczej warunki
+tracą ważność (ust. 1, 4); wnioski nierozpatrzone: ust. 2; art. 11 — podmiot z art. 7 ust. 8c1, który przed
 wejściem ustawy otrzymał warunki przyłączenia, ale nie zawarł umowy, składa zabezpieczenie
 w wysokości **1/4** kwoty z art. 7 ust. 8c1, w terminie z art. 7 ust. 8c9 (zaliczane na poczet
-opłaty przyłączeniowej); art. 15 — sprawy sporne o odmowę zawarcia umowy (art. 8 ust. 1 PE)
+opłaty przyłączeniowej), inaczej warunki tracą ważność; kto **zawarł umowę** z terminem przyłączenia
+późniejszym niż 3 lata od wejścia ustawy, składa 1/4 w **6 miesięcy**, inaczej umowa **wygasa**
+(ust. 3, ust. 4 pkt 3; początek terminu jak wyżej: 30.10.2026 albo 16.04.2027); art. 15 — sprawy sporne o odmowę zawarcia umowy (art. 8 ust. 1 PE)
 wszczęte przed wejściem ustawy — **przepisy dotychczasowe**; art. 22 — przyłączenia
 kolejowe zwolnione z opłaty za wniosek (art. 7 ust. 8b1–8b2) przez 60 miesięcy; art. 23 —
-ograniczenie zmian warunków przyłączenia (art. 7 ust. 8i3) — zakres czasowy: odczyt przy sprawie.
+ograniczenie zmian warunków przyłączenia (art. 7 ust. 8i3) stosuje się do wniosków o zmianę
+lokalizacji złożonych po upływie 12 miesięcy od wejścia ustawy w życie.
 
 ---
 
@@ -160,7 +189,7 @@ ograniczenie zmian warunków przyłączenia (art. 7 ust. 8i3) — zakres czasowy
 Przepisy przejściowe 1347: art. 12–40 (m.in. wnioski o przyłączenie złożone przed wejściem w życie — art. 31–34; art. 9g PE — art. 35). `1348` (ustawa z 18.09.2026 o zmianie PE; w mocy 17.10.2026, art. 1 pkt 1, 4–6, 12, pkt 15 lit. a tiret pierwsze, lit. c i d oraz art. 7–9 od 31.10.2026) ✅ [VER: ELI DU/2026/1348 text.pdf, RZĄD 1, 2026-10-20]:
 - PE: art. 3 pkt 97–100 (nowe definicje), 4k, 7 ust. 3df, 9g ust. 4 pkt 5b–5c, 9j i nowe art. 9ja–9je (dane grafikowe), 11, 11t, 11y, 11zc, nowy 11zha, 28, 32d, 43c („organom administracji miar”), 56 (kary);
 - zmiana sprzedawcy energii (art. 15 ustawy): od 19.10.2026 do rozpoczęcia przez OSD zadań z rozdz. 2d PE (centralny system informacji rynku energii), najpóźniej do 19.04.2028 — OSP i OSD umożliwiają zmianę sprzedawcy najpóźniej w 21 dni od poinformowania o nowej umowie; art. 14 — postępowanie OSD, gdy dla punktu poboru nie jest realizowana umowa sprzedaży lub kompleksowa;
-- kary URE: art. 11 ustawy (niewszczynanie i umorzenie postępowań z art. 56 ust. 1 pkt 30d w związku z art. 11t ust. 3); art. 3 ustawy — nowe art. 20e–20f ustawy 2021/1093 (odstąpienie od kar dla OSD, który zawarł umowę przed 19.10.2026);
+- kary URE: art. 11 ustawy (niewszczynanie i umorzenie postępowań z art. 56 ust. 1 pkt 30d w związku z art. 11t ust. 3); art. 3 ustawy — nowe art. 20e–20f ustawy 2021/1093 (Prezes URE może odstąpić od kary wobec OSD, który zawarł umowę przed 19.10.2026 i rozpocznie zadania najpóźniej 19.04.2028);
 - przy sprawie: odczytaj brzmienie PE w ELI na datę zdarzenia (nowelizacje po t.j. 2026/43: 516, 607, 900, 1347, 1348).
 
 ## INWESTYCJE KLUCZOWE — Dz.U. 2026 poz. 1709 [OD 2026-12-31]
@@ -177,7 +206,7 @@ Sprawdzaj: data zgłoszenia, system rozliczeń, moc instalacji, umowa kompleksow
 
 ## WYJŚCIE
 
-Wskaż organ/tryb: reklamacja do sprzedawcy/operatora, spór do URE, sąd powszechny, WSA.
+Wskaż organ/tryb: reklamacja do sprzedawcy/operatora, spór do Prezesa URE (art. 8 PE), odwołanie od decyzji Prezesa URE do SO w Warszawie — SOKiK (14 dni; zażalenie 7 dni — art. 30 PE), sąd powszechny. WSA nie jest właściwy w sprawach odwołań od decyzji Prezesa URE.
 
 ---
 
