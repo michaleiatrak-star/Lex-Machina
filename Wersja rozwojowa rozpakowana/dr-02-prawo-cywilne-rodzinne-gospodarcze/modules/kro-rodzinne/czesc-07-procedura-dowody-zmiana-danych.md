@@ -116,8 +116,8 @@ S3 — ART. 233 KK (FAŁSZYWE ZEZNANIA) — GRANICE ODPOWIEDZIALNOŚCI:
   i prawidłowego pouczenia (art. 233 §1 KK w zw. z art. 266 §1 KPC — weryfikuj
   ISAP). Świadek mylący się w dobrej wierze NIE popełnia przestępstwa.
   "Nie pamiętam" jest dopuszczalne, jeśli prawdziwe. Bezpodstawna ODMOWA
-  zeznań ≠ "zatajenie prawdy" w rozumieniu art. 233 §1 KK (uchwała SN
-  z 22.01.2003 r., I KZP 39/02 — weryfikuj sn.pl).
+  zeznań ≠ "zatajenie prawdy" w rozumieniu art. 233 §1 KK (uchwała
+  7 sędziów SN z 22.01.2003 r., I KZP 39/02).
   ⚠️ WSKAZÓWKA STRATEGICZNA: zawiadomienie o podejrzeniu popełnienia
   przestępstwa z art. 233 KK bywa procesowo SŁABSZE niż metodyczne
   podważenie wiarygodności zeznania w toku samej sprawy rozwodowej

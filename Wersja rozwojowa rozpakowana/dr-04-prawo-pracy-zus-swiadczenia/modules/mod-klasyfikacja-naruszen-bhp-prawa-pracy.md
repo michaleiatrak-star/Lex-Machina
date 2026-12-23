@@ -41,7 +41,9 @@ Tryb: skarga pracownicza do PIP (pisemna/elektroniczna/osobista),
 ```
 Charakter: PRZESTĘPSTWO — wymaga KONKRETNEGO, REALNEGO,
   BEZPOŚREDNIEGO zagrożenia (nie samego naruszenia procedur w
-  oderwaniu od skutku) — potwierdzone: uchwała SN I KZP 34/05
+  oderwaniu od skutku); podstawa: brzmienie art. 220 § 1 KK
+Pokrzywdzony: osoba w stosunku pracy według jego rzeczywistych cech,
+  niezależnie od nazwy umowy (uchwała SN z 15.12.2005, I KZP 34/05)
 Kara: umyślnie — do 3 lat; nieumyślnie — grzywna/ograniczenie
   wolności/do roku
 ⚠️ Pracodawca NIE PODLEGA KARZE, jeśli DOBROWOLNIE uchylił grożące

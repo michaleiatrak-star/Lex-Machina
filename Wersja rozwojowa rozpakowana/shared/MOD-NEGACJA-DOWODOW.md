@@ -34,12 +34,12 @@ PROCEDURA PRZED POWOŁANIEM SYGNATURY W PIŚMIE:
   4. Tylko po weryfikacji → użyj w piśmie
 
 SYGNATURY CYTOWANE W TYM MODULE (status punktów startowych):
-  IV CSK 669/15  → dot. art. 230 KPC, milczące przyznanie — weryfikuj sn.pl
+  IV CSK 669/15  → dot. art. 230 KPC, milczące przyznanie — ✅ [VER] SN (repozytorium2.sn.pl) 2026-12-23
   I BP 6/14      → dot. art. 6 KC i art. 229-230 KPC — weryfikuj sn.pl
-  II CSK 621/13  → dot. art. 230 KPC, bierność pozwanego — weryfikuj sn.pl
-  II PK 173/10   → dot. art. 233 §2 KPC i ciężaru dowodu — weryfikuj sn.pl
+  II CSK 621/13  → dot. art. 230 KPC, bierność pozwanego — ✅ [VER] SN (repozytorium2.sn.pl) 2026-12-23
+  II PK 173/10   → dot. art. 233 §2 KPC i ciężaru dowodu — ✅ [VER] SN (repozytorium2.sn.pl) 2026-12-23
   II CKN 410/00  → dot. art. 231 KPC, domniemanie faktyczne — weryfikuj sn.pl
-  IV CSK 486/11  → dot. art. 231 KPC — weryfikuj sn.pl
+  IV CSK 486/11  → dot. art. 231 KPC, domniemanie faktyczne — zweryfikowano w pełnym tekście (API SN) 2026-12-23
   SA Kat I ACa 677/14 → ogólnikowe zaprzeczenie — weryfikuj orzeczenia.ms.gov.pl
   SA Szcz VIII Ga 147/15 → art. 233 §2 KPC, odmowa — weryfikuj orzeczenia.ms.gov.pl
   SA W-wa V ACa 690/19   → kopia dokumentu, art. 129 §1 — weryfikuj orzeczenia.ms.gov.pl
@@ -47,8 +47,10 @@ SYGNATURY CYTOWANE W TYM MODULE (status punktów startowych):
 Nowe sygnatury (sesja 2026-06-24c, źródło online):
   SN I CR 140/69  → def. opinii biegłego — weryfikuj sn.pl (historyczne)
   SA Gd. V ACa nieznana → opinia biegłego, wnioski o oddalenie — weryfikuj
-  SN I UK 235/11  → biegły, opinia zastępcza — weryfikuj sn.pl
-  SN IV CSK 275/14 → biegły, art. 286 KPC — weryfikuj sn.pl
+  SN I UK 235/11  → sąd nie może rozstrzygnąć kwestii medycznej wbrew opinii biegłego
+                    bez opinii innego biegłego — ✅ [VER] SN (repozytorium2.sn.pl) 2026-12-23
+  SN IV CSK 275/14 → biegły, art. 278 i 233 § 1 KPC: sąd nie zastąpi poglądów biegłego własnymi bez kolejnej
+    lub uzupełniającej opinii — zweryfikowano w pełnym tekście (API SN) 2026-12-23
 
 ⛔ ZASADA: sygnatura bez weryfikacji = [NIEWERYFIKOWANE] w piśmie.
   Nie podawaj sygnatury "z pamięci modelu" — każda wymaga sprawdzenia online.
@@ -369,9 +371,10 @@ Riposta:
   1. Dla kopii: "SA w Warszawie V ACa 690/19 — weryfikuj — potwierdził,
      że kopia dokumentu ma moc dowodową jeśli jej treść nie była
      kwestionowana i nie złożono wniosku o przedłożenie oryginału."
-  2. Dla braku podpisu: "art. 245 KPC nie wymaga podpisu pod rygorem
-     nieważności jako dokument prywatny — stanowi dowód złożenia
-     oświadczenia (SN II CKN 1409/00 — weryfikuj)."
+  2. Dla braku podpisu: "Dokument bez podpisu pozostaje dokumentem, jeżeli
+     zawiera tekst umożliwiający ustalenie wystawcy (art. 243¹ KPC)." —
+     NIE powołuj art. 245 KPC: dotyczy oświadczenia osoby, która
+     dokument PODPISAŁA.
   3. Dla wydruku: "Wydruk z systemu HR korzysta z mocy dowodowej
      dokumentu prywatnego (art. 245 KPC) — jego treść nie była
      kwestionowana, a tylko autentyczność."
@@ -510,7 +513,7 @@ Analog polskie prawo: art. 233 §2 KPC (ocena odmowy); grzywna wobec osoby
 
 → `view JUR:shared-negacja-podstawy` (sekcja „Przyznanie i obowiązek wypowiedzenia się co do faktów”).
 Metoda: milczenie nie jest automatycznym przyznaniem — sąd ocenia je z uwzględnieniem wyników całej rozprawy;
-SN IV CSK 669/15 — weryfikuj.
+SN, wyrok z 17.06.2016, IV CSK 669/15. ✅ [VER] SN (repozytorium2.sn.pl) 2026-12-23.
 
 ### N4.2 — Procedura wykrywania milczenia [PRZYZ-MIL]
 

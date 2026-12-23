@@ -140,9 +140,9 @@ KRYTERIA OCENY "starań" — WYPRACOWANE W ORZECZNICTWIE SN (nie w
     "zaniedbuje się w studiach, nie robi postępów, z własnej winy
     powtarza lata"
   → Rzeczywista chęć + ZDOLNOŚCI/cechy charakteru pozwalające na
-    faktyczne kontynuowanie nauki — SN (III CKN 257/97, 14.11.1997):
+    faktyczne kontynuowanie nauki — SN (III CKN 257/97, 14.11.1997; ⚠️ brak w bazie SN i SAOS 2026-12-23 (nie dowodzi nieistnienia) — sprawdź przed powołaniem):
     sama DEKLAROWANA chęć nauki NIE WYSTARCZY
-  → Uczelnia PRYWATNA + czesne: SN (III CKN 199/99, 30.06.1999) —
+  → Uczelnia PRYWATNA + czesne: SN (III CKN 199/99, 30.06.1999; ⚠️ jw.) —
     UWZGLĘDNIA SIĘ, czy na to pozwala STOPA ŻYCIOWA rodziców (nie
     automatyczne prawo do najdroższej opcji)
   → CHOROBA (w tym PSYCHICZNA) dziecka: NIE różni się od choroby

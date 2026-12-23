@@ -380,8 +380,11 @@ użyciem w piśmie (PRAWO-HARDGATE).
     obowiązki zgłoszeniowe pracodawcy, świadczenia dla rodziny) →
     `dr-04-prawo-pracy-zus-swiadczenia/modules/mod-wypadek-przy-pracy-choroba-zawodowa.md` — TEN moduł
     (dr-03) dostarcza WYŁĄCZNIE aspekt KARNY, unikaj duplikacji
-  Potwierdzone w 6+ zgodnych źródłach, w tym PIP (pip.gov.pl, Rząd 1)
-  i orzecznictwem SN (V KK 64/12).
+  Potwierdzone w 6+ zgodnych źródłach, w tym PIP (pip.gov.pl, Rząd 1).
+  Rozdział (a)/(b) nie wyklucza kwalifikacji kumulatywnej: w sprawie
+  V KK 64/12 (SN, wyrok z 12.12.2012) po śmierci pracownika zarzucono
+  art. 220 §1 w zb. z art. 155 KK; odpowiada tylko osoba, na której
+  ciążył prawny, szczególny obowiązek zapobiegnięcia skutkowi (art. 2 KK).
 
   ⭐ DODANE 2026-07-30 (na żądanie użytkownika) — "CZYSTY" NIESZCZĘŚLIWY
   WYPADEK (np. awaria maszyny, BEZ naruszenia BHP): jeśli BRAK

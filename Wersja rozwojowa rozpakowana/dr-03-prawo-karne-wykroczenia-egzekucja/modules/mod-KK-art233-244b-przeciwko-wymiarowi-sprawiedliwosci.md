@@ -123,7 +123,8 @@ ODPOWIEDZIALNOŚĆ KARNĄ — nie jest to kontratyp ani okoliczność
   odpowiedzialnością karną, i GODZI SIĘ na udzielenie jej pomocy w
   uniknięciu tej odpowiedzialności) — NIE jest wymagany zamiar
   BEZPOŚREDNI ani PEWNOŚĆ (orzecznictwo SN: wyrok z 5.02.1973 r., I KR
-  340/72; wyrok z 4.12.2007 r., IV KK 276/07)
+  340/72; wyrok z 4.12.2007 r., IV KK 276/07;
+   oba: ⚠️ brak w bazie SN i SAOS 2026-12-23 (nie dowodzi nieistnienia) — sprawdź przed powołaniem)
 □ ⭐ Świadomość NIE MUSI mieć charakteru DOKŁADNEJ wiedzy o RODZAJU i
   OKOLICZNOŚCIACH popełnionego przestępstwa — WYSTARCZY samo
   PRZEWIDYWANIE, że KONKRETNA osoba dopuściła się JAKIEGOŚ czynu

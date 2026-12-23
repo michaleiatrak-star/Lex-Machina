@@ -115,8 +115,8 @@ MECHANIZM: utworzenie w sklepie "KĄCIKA CZYTELNICZEGO" +
   18.10.2023, sygn. III KK 57/23** — wyjątek DOTYCZY placówek
   handlowych działających PRZY zakładach kultury (czytelnia jest
   GŁÓWNA, sklep dodatkiem), a NIE sytuacji ODWRÓCONEJ (sklep główny,
-  czytelnia jako dodatek wewnątrz) — "stworzenie czytelni W SKLEPIE
-  nie spełnia ustawowych przesłanek". Linia orzecznicza CONSEKWENTNA
+  czytelnia jako dodatek wewnątrz) — „zakład (…) musi być jednostką
+  główną, a placówka handlowa powinna się mieścić w ramach tego zakładu”. Linia orzecznicza CONSEKWENTNA
   od 2023 r.: wyjątki od zakazu handlu NALEŻY interpretować ŚCIŚLE,
   nie rozszerzająco
 

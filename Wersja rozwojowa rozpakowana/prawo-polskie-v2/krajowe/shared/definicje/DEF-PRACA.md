@@ -260,16 +260,17 @@ DEFINICJA DAWNA (art. 94³ §2 KP, do 4.11.2026):
 PRZESŁANKI SPORNE:
 
 1. DŁUGOTRWAŁOŚĆ (ocenna):
-  SN I PK 176/06 (17.01.2007): "musi być rozpatrywana zindywidualizowanie
-  i uwzględniać okoliczności konkretnego przypadku."
-  → Co do zasady: co najmniej 6 miesięcy
-  → WYJĄTEK: przy dużej intensywności — może wystarczyć 5 tygodni
-    (zwłaszcza przy osobie o subtelnej psychice)
+  SN I PK 176/06 (17.01.2007): "musi być rozpatrywana w sposób
+  zindywidualizowany i uwzględniać okoliczności konkretnego przypadku";
+  duża intensywność i uporczywość może skłaniać do uznania za długotrwały
+  okresu krótszego
+  → Progi SPOZA tego wyroku (niezweryfikowane): co do zasady 6 miesięcy,
+    przy dużej intensywności 5 tygodni (osoba o subtelnej psychice)
   Reguła: brak sztywnego minimum — każdy przypadek oceniany ad casum
 
 2. UPORCZYWOŚĆ (ocenna):
-  SN: "rozciągnięte w czasie, stale powtarzane i nieuchronne (z punktu
-  widzenia ofiary) działania; znaczne nasilenie złej woli mobbera"
+  SN (I PK 176/06): "rozciągnięte w czasie, stale powtarzane i nieuchronnie
+  (z punktu widzenia ofiary) następujące działania"
   → Nie wystarczą incydentalne zdarzenia — musi być sekwencja
 
 3. WZORZEC "OFIARY ROZSĄDNEJ" (linia SN):
@@ -280,8 +281,9 @@ PRZESŁANKI SPORNE:
 4. ZAMIAR SPRAWCY (sporne):
   SN: mobbing nie wymaga wykazania ZAMIARU sprawcy
   → Obiektywny skutek działań wystarczy
-  → Pracodawca odpowiada za mobbing NIEZALEŻNIE od winy, jeśli nie
-    przeciwdziałał (SN I PK 35/11, 3.08.2011)
+  → Odpowiedzialność pracodawcy za brak przeciwdziałania mobbingowi NIE
+    opiera się na ryzyku: uwolni się, jeśli wykaże realne, potencjalnie
+    skuteczne działania przeciw mobbingowi (SN I PK 35/11, 3.08.2011)
 
 WAŻNA REGUŁA: Przepisy KP o mobbingu stosują się WYŁĄCZNIE do pracowników
 (umowa o pracę, mianowanie, wybór, powołanie). NIE stosuje się do:

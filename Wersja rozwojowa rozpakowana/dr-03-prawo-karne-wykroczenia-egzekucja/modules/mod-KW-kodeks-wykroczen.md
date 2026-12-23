@@ -50,7 +50,7 @@ Alkohol za kierownicą (art. 87 KW / 178a KK):
 Uchwała SN I KZP 7/25 z 19.03.2026:
   Prawomocny mandat za wykroczenie = powaga rzeczy osądzonej →
   wyklucza objęcie czynu czynem ciągłym z art. 12 §2 KK
-  → sn.pl (weryfikuj URL przed powołaniem — uzasadnienie w przygotowaniu)
+  → zweryfikowano w pełnym tekście (API SN) 2026-12-23
 
 Postanowienie SN IV KK 145/24 z 10.09.2024:
   Prawomocne zakończenie postępowania wykroczeniowego (w tym mandatem)

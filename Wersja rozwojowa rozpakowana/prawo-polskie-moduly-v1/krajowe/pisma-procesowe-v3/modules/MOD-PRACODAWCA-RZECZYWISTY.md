@@ -141,9 +141,9 @@ WARSTWA 1 — Pracodawca rzeczywisty (art. 3 k.p.) [KAT-II]
   PR8: Nierozdzielona ewidencja czasu pracy między podmiotami (★★★)
 
   Orzecznictwo SN — WERYFIKUJ PRZED POWOŁANIEM na sn.pl:
-  PR-O1: SN II PK 50/13 — piercing corporate veil w prawie pracy (szukaj: web_search "II PK 50/13 SN")
-  PR-O2: SN I PK 179/14 — kierownictwo jednej osoby = tożsamość pracodawcy (web_search "I PK 179/14 SN")
-  PR-O3: SN II PK 170/11 — identyfikacja jednego z podmiotów powiązanych (web_search "II PK 170/11 SN")
+  PR-O1: SN II PK 50/13 — nadużycie osobowości prawnej w grupie spółek, tylko wyjątkowo (zweryfikowano w pełnym tekście (API SN) 2026-12-23)
+  PR-O2: SN I PK 179/14 (17.03.2015) — umowa ze spółką zależną a obejście prawa, przebicie zasłony korporacyjnej (web_search "I PK 179/14 SN")
+  PR-O3: SN II PK 170/11 (13.03.2012) — jeden pracodawca w jednym stosunku pracy (art. 3 KP) (web_search "II PK 170/11 SN")
   ⛔ ZAKAZ cytowania sygnatur z pamięci — każda musi być potwierdzona web_search/web_fetch na sn.pl
 
 WARSTWA 2 — Obejście prawa (art. 58 § 1 k.c. w zw. z art. 300 k.p.)
@@ -411,20 +411,24 @@ KRYTERIUM 8: Nierozdzielony czas pracy dla obu podmiotów
    W W1/W2 używaj opisowych placeholderów.
 
 ORZECZENIE PR-O1: SN II PK 50/13 z 5 listopada 2013 r.
-  Teza (opis): SN dopuścił pominięcie odrębności prawnej powiązanych spółek gdy
-  "właściciel" przekształca struktury organizacyjne w celu ominięcia prawa pracy;
-  koncepcja pracodawcy rzeczywistego; "piercing the corporate veil" w prawie pracy.
-  Kiedy powołać: ZAWSZE przy tezie o pracodawcy rzeczywistym.
+  Teza (opis): w grupie spółek można wyjątkowo podważyć umowy zawarte dla obejścia prawa
+  (art. 58 § 1 KC) i przypisać obowiązki pracodawcy jednej spółce; uznanie całej grupy
+  za pracodawcę SN ocenił jako zbyt daleko idące. Wyrok sądu II instancji uchylony.
+  ✅ [VER] SN (repozytorium2.sn.pl) 2026-12-23
+  Kiedy powołać: gdy praca była faktycznie kierowana przez jedną spółkę, a umowy z drugą
+  pozostały niewykonywane.
 
-ORZECZENIE PR-O2: SN I PK 179/14 z 18 lutego 2015 r.
-  Teza (opis): SN nakazał subsumpcję art. 22 §1 KP w zw. z art. 3 KP z uwzględnieniem
-  zależności ekonomicznej między spółkami; kto sprawuje faktyczne kierownictwo
-  decyduje o tożsamości pracodawcy.
+ORZECZENIE PR-O2: SN I PK 179/14 z 17 marca 2015 r.
+  Teza (opis): ocena, czy umowę zlecenia ze spółką zależną zawarto w celu obejścia prawa
+  (art. 58 § 1 KC w zw. z art. 300 KP), może wymagać wykładni art. 3 i art. 22 § 1 KP
+  z uwzględnieniem „przebicia zasłony korporacyjnej”. ✅ [VER] SN (repozytorium2.sn.pl) 2026-12-23
   Kiedy powołać: gdy argument oparty na kierownictwie jednej osoby fizycznej.
 
 ORZECZENIE PR-O3: SN II PK 170/11 z 13 marca 2012 r.
-  Teza (opis): pracodawcą może być tylko jeden podmiot z art. 3 KP; identyfikacja
-  jednego z powiązanych podmiotów jako rzeczywistego pracodawcy jest dopuszczalna.
+  Teza (opis): w jednym stosunku pracy pracodawcą jest tylko jeden podmiot z art. 3 KP;
+  praca na rzecz innego podmiotu nie czyni go drugim pracodawcą, a równoległe zlecenie
+  może ukrywać dodatkową pracę w ramach podstawowego stosunku pracy.
+  ✅ [VER] SN (repozytorium2.sn.pl) 2026-12-23
   Kiedy powołać: przy antycypacji zarzutu "grupa nie może być pracodawcą".
 
 [ORZECZENIE PR-O1 w W2] → [ORZECZENIE PR-O1 — WERYFIKACJA W3 na sn.pl]

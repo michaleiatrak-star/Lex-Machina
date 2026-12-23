@@ -262,7 +262,9 @@ częściowo odpłatnych przejazdów środkami lokomocji.*
        ⛔ przelew na konto nigdy nie spełni tej przesłanki
 □ P2 — ŹRÓDŁO W AKCIE PRAWA PRACY (UZP / regulamin wynagradzania /
        przepisy o wynagradzaniu — art. 9 KP)
-       ⛔ nie decyzja zarządu; ⛔ nie sama DELEGACJA do jej podjęcia
+       ⛔ nie decyzja zarządu niebędąca aktem z art. 9 KP (por. SN I PK 194/07:
+          system premii przyjęty uchwałą zarządu JEST źródłem prawa pracy);
+       ⛔ nie sama DELEGACJA do jej podjęcia
        ✅ dopuszczalna forma: uchwała wspólników (SN II UK 337/09)
 □ P3 — UPRAWNIENIE DO ZAKUPU PO CENIE NIŻSZEJ NIŻ DETALICZNA
        → musi istnieć realna cena detaliczna I realny zakup przez pracownika

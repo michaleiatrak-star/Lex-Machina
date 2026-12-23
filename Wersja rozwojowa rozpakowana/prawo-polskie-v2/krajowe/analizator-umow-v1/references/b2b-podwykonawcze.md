@@ -158,10 +158,11 @@ PRECYZJA JĘZYKOWA (dotyczy też trybu LAIK):
 ```
 □ SN, postanowienie z 13.05.2020, I PK 121/19: podporządkowania NIE
   MOŻNA utożsamiać ze STAŁYM NADZOREM nad SPOSOBEM/TEMPEM wykonywania
-  czynności — WYSTARCZY wskazanie ZADANIA i TERMINU, a następnie
-  kontrola JAKOŚCI i TERMINOWOŚCI already wykonanej pracy — TO NIE
-  JEST jeszcze podporządkowanie pracownicze. Kluczowe dla cechy [B]/[H]:
-  sama kontrola REZULTATU (nie SPOSOBU) nie przesądza o stosunku pracy.
+  czynności, gdyż do podporządkowania pracowniczego (AUTONOMICZNEGO)
+  WYSTARCZY wskazanie ZADANIA i TERMINU, a następnie kontrola JAKOŚCI
+  i TERMINOWOŚCI wykonanej pracy. Kluczowe dla cechy [B]/[H]: sam brak
+  nadzoru nad SPOSOBEM pracy nie wyklucza stosunku pracy; istotne, czy
+  wykonawca ma samodzielność w określaniu bieżących zadań.
 □ SN, wyrok z 10.05.2018, I PK 60/17: JEDNOSTRONNE wyznaczanie MIEJSCA
   wykonywania pracy ORAZ GODZIN — wskazuje na cechę CHARAKTERYSTYCZNĄ
   dla umowy o pracę (cecha [B] testu G.1)
@@ -193,9 +194,10 @@ CECHA [B] PODPORZĄDKOWANIE (miejsce/godziny/sposób) → NAPRAW przez:
   □ Opisuj REZULTAT lub CZYNNOŚĆ do wykonania, NIE "bycie do
     dyspozycji" zlecającego
   □ NIE FORMUŁUJ zapisów o BIEŻĄCYM nadzorze typowym dla relacji
-    przełożony-pracownik — kontrola MOŻE dotyczyć TYLKO jakości i
-    terminowości REZULTATU (zgodnie z I PK 121/19), NIE sposobu/tempa
-    wykonywania
+    przełożony-pracownik — kontrola ograniczona do jakości i
+    terminowości REZULTATU zmniejsza ryzyko, ale go NIE USUWA (I PK
+    121/19: podporządkowanie autonomiczne) — wykonawca musi też realnie
+    zachować samodzielność w określaniu bieżących zadań
   □ Rozliczaj czynności BEZ odwoływania się do pojęcia "CZASU PRACY"
     ani sztywnych GRAFIKÓW — jeśli wymagane jest potwierdzanie liczby
     godzin (np. dla minimalnej stawki godzinowej przy zleceniu, art.

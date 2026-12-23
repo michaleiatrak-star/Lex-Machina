@@ -83,7 +83,7 @@ Wnioski praktyczne:
 - Aplikant przy obecnym i działającym patronie nie ma odrębnej roli procesowej; zastępstwo zakłada działanie w miejsce patrona. Planowany czynny udział aplikanta — zgłoś upoważnienie przed posiedzeniem, nie improwizuj na sali.
 - Odmowa dopuszczenia: najpierw ustal datę, czy był zastępowany patron nieobecny, czy było upoważnienie, czy minęło 6 miesięcy aplikacji, czy sąd nie jest SN/NSA. Przy pełnomocniku bez dokumentu umocowania — art. 97 (naglącość + uprawdopodobnienie umocowania). Błędna odmowa wpływająca na obronę → zarzut z art. 379 pkt 5.
 
-**Orzecznictwo (snapshot, sprawdź w sn.pl):** SN, postanowienie z 7.02.2018, V CSK 188/17 — odmowa tymczasowego dopuszczenia mimo uprawdopodobnionego upoważnienia (faks) przy naglącej czynności jako pozbawienie możności obrony; SN III CZP 22/08 — uprawdopodobnienie umocowania kopią. Treść i tezy zweryfikuj przed powołaniem.
+**Orzecznictwo (snapshot, sprawdź w sn.pl):** SN, postanowienie z 7.02.2018, V CSK 188/17 — odmowa tymczasowego dopuszczenia mimo uprawdopodobnionego upoważnienia (faks) przy naglącej czynności jako pozbawienie możności obrony (art. 97 § 2, art. 379 pkt 5 KPC; ✅ [VER] SN (repozytorium2.sn.pl) 2026-12-23).
 
 ---
 

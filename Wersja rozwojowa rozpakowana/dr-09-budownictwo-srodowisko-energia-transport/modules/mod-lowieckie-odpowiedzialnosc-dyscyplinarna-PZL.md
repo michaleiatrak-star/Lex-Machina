@@ -349,12 +349,12 @@ orzeczenia.ms.gov.pl). Poniższe pozycje pochodzą z wyszukiwania w tej sesji.
 | Sygnatura | Organ / data | Teza dla sprawy | Rząd źródła |
 |---|---|---|---|
 | **K 21/11** | TK, 6.11.2012 | Niekonstytucyjność wyłączenia drogi sądowej przy sankcjach innych niż utrata członkostwa, o skutkach niewyłącznie wewnątrzorganizacyjnych | **1** — trybunal.gov.pl |
-| **I CSK 7058/22** | SN | Postępowanie z odwołania z art. 33 ust. 6 jest jednoinstancyjne; SO orzeka jak sąd II instancji; skarga kasacyjna niedopuszczalna (odrzucenie) | **1** — sn.pl |
-| **IV CZ 102/16** | SN, post. 9.02.2017 | SO działa jako sąd II instancji, stosując odpowiednio przepisy o apelacji | **2** — cytowane w uzasadnieniach SN i SO |
-| **III CZP 46/16** | SN, uchwała 28.09.2016 | Odwołanie z art. 33 ust. 6 wyłącza powództwa o uchylenie/ustalenie nieważności uchwał | **2** — cytowane w orzeczeniu SR (SAOS) |
+| **I CSK 7058/22** | SN, post. 27.09.2023 | Postępowanie z odwołania z art. 33 ust. 6 jest jednoinstancyjne; SO orzeka jak sąd II instancji; skarga kasacyjna niedopuszczalna (odrzucenie) | **1** — sn.pl |
+| **IV CZ 102/16** | SN, post. 9.02.2017 | SO działa jako sąd II instancji, stosując odpowiednio przepisy o apelacji | **1** — repozytorium2.sn.pl, pełny tekst (2026-12-23) |
+| **III CZP 46/16** | SN, uchwała 28.09.2016 | Odwołanie w sprawach członkostwa (art. 33 ust. 6) sąd okręgowy rozpoznaje jako sąd II instancji, stosując odpowiednio przepisy o apelacji | **1** — sn.pl |
 | **I KZP 22/15** | SN, post. 30.03.2016 (odmowa podjęcia uchwały) | Do odwołania od orzeczenia lub postanowienia kończącego postępowanie **dyscyplinarne** sąd okręgowy stosuje **KPK**, a w sprawach członkostwa rozstrzygniętych uchwałą — **KPC** | **2** — SAOS |
-| **II CSK 170/12** | SN, wyrok 24.01.2013 | Sąd państwowy rozpoznający odwołanie bada także **dolegliwość kary**, nie tylko legalność | ✅ **POTWIERDZONE 2026-08-18** — rp.pl, art. "Sąd cywilny skontroluje łowieckie dyscyplinarki" (25.01.2013), cytat wprost: "To sedno wczorajszego wyroku Sądu Najwyższego (sygnatura akt: II CSK 170/12)" — teza zgodna, data zgodna (wyrok "wczorajszy" względem publikacji 25.01.2013), kontekst zgodny z równoległym wyrokiem TK K 21/11 z tego samego okresu. Sygnatura ZAMKNIĘTA jako zweryfikowana. |
-| **III CSK 155/16** | SN | Rozgraniczenie: sankcje wyłącznie wewnątrzorganizacyjne pozostają poza kontrolą sądu (na tle stanu sprzed Rozdz. 6a) | **1** — sn.pl |
+| **II CSK 170/12** | SN, wyrok 24.01.2013 | Kognicja sądu obejmuje także ocenę, czy kara wykluczenia „była odpowiednia do stwierdzonych przewinień”, nie tylko legalność | **1** — repozytorium2.sn.pl, pełny tekst (2026-12-23) |
+| **III CSK 155/16** | SN, wyrok 24.05.2017 | Rozgraniczenie: sankcje wyłącznie wewnątrzorganizacyjne pozostają poza kontrolą sądu (na tle stanu sprzed Rozdz. 6a) | **1** — sn.pl |
 
 ⚠️ Sygnatury sądów powszechnych (III C 1245/18 SO Warszawa, II C 399/15 SO
 Warszawa-Praga, I C 253/21) mają w module charakter **wyłącznie
@@ -450,8 +450,7 @@ ilustracyjny** — nie powoływać jako linii orzeczniczej.
    pkt 2 — j.w.
 3. Sposób liczenia terminu z art. 33 ust. 6 przy doręczeniu bez uzasadnienia
    lub bez pouczenia (§ 9).
-4. ✅ Sygnatura **II CSK 170/12** — POTWIERDZONA 2026-08-18 (rp.pl, cytat wprost z tezą i datą zbieżną). Można powoływać.
-   (obecnie Rząd 2, rp.pl).
+4. ✅ Sygnatura **II CSK 170/12** — POTWIERDZONA 2026-12-23 w pełnym tekście z bazy SN. Można powoływać.
 5. Czy po t.j. Dz.U. 2025 poz. 539 ogłoszono nowelizację dotykającą
    Rozdz. 6a — ⛔ `web_fetch` ISAP zablokowany (ROBOTS_DISALLOWED, ta sama
    przeszkoda co przy F-79, F-88, F-92); lexlege.pl deklaruje stan na

@@ -183,7 +183,7 @@ rozstrzygnięciu dopisz pozycję do tablicy zgodnie z §6.
 
 | # | Instytucja | Przesłanka | Chwila oceny | Źródło ustalenia |
 |---|-----------|-----------|--------------|------------------|
-| T-01 | rękojmia / odpowiedzialność za wadę prawną | rzecz stanowi własność osoby trzeciej | chwila **korzystania z uprawnienia**, nie zawarcia umowy | wyrok SN 18.10.2023, II CSKP 1771/22 — zweryfikowany w sn.pl 2026-08-31; fragment o hipotezie § 2 czytany z bazy wtórnej, wymaga lektury pełnego uzasadnienia |
+| T-01 | rękojmia / odpowiedzialność za wadę prawną | rzecz stanowi własność osoby trzeciej | chwila **korzystania z uprawnienia**, nie zawarcia umowy | wyrok SN 18.10.2023, II CSKP 1771/22 — zweryfikowano w pełnym tekście (API SN) 2026-12-23; ocena według stanu po zawarciu umowy, a wada musi istnieć także w chwili korzystania z uprawnień |
 | T-02 | nabycie od nieuprawnionego, rzecz utracona wbrew woli właściciela | przejście własności | **upływ trzech lat od utraty**, nie chwila wydania rzeczy | art. 169 § 2 k.c., odczyt 2026-08-31; KAZUS 111 |
 | T-03 | nabycie od nieuprawnionego | dobra wiara nabywcy | objęcie w posiadanie — **spór doktrynalny**, czy musi trwać do końca terminu | art. 169 § 1–2 k.c.; rozbieżność opisana w piśmiennictwie, rozstrzygnąć per sprawa |
 | T-04 | zasiedzenie ruchomości | dobra wiara posiadacza | **cały okres**, nie tylko jego początek | art. 174 § 1 k.c., odczyt 2026-08-31 |
@@ -191,7 +191,7 @@ rozstrzygnięciu dopisz pozycję do tablicy zgodnie z §6.
 | T-06 | potrącenie wierzytelności przedawnionej | brak przedawnienia | chwila, w której **potrącenie stało się możliwe**, nie chwila złożenia oświadczenia | art. 502 k.c., odczyt 2026-08-31 |
 | T-07 | subrogacja ustawowa poręczyciela | nabycie wierzytelności | chwila **zapłaty**, do wysokości zapłaty; wymagalność przechodzi bez zmiany | art. 518 § 1 pkt 1 k.c., odczyt 2026-08-31; KAZUS 118 |
 | T-08 | odpowiedzialność sprzedawcy wobec konsumenta | który reżim w ogóle stosować | **data zawarcia umowy**, nie data reklamacji ani data analizy | patrz §5 (tablica reżimów) |
-| T-09 | rękojmia za wadę prawną — przesłanka „rzecz stanowi własność osoby trzeciej" | wada musi istnieć w chwili korzystania z uprawnień; skuteczne nabycie własności (art. 169 k.c.) tę przesłankę **znosi** | chwila **korzystania z uprawnienia**, nie zawarcia umowy | wyrok SN 18.10.2023, II CSKP 1771/22 — teza i fragment uzasadnienia odczytane 2026-08-31 (sn.pl, snippet indeksowany + czasopismo.legeartis.org); pełne uzasadnienie ze strony sn.pl zwróciło 404 przy bezpośrednim pobraniu |
+| T-09 | rękojmia za wadę prawną — przesłanka „rzecz stanowi własność osoby trzeciej" | wada musi istnieć w chwili korzystania z uprawnień; skuteczne nabycie własności (art. 169 k.c.) tę przesłankę **znosi** | chwila **korzystania z uprawnienia**, nie zawarcia umowy | wyrok SN 18.10.2023, II CSKP 1771/22 — zweryfikowano w pełnym tekście (API SN) 2026-12-23 |
 
 **Kolumna „chwila oceny" — trzy typowe wartości i ich skutek:**
 

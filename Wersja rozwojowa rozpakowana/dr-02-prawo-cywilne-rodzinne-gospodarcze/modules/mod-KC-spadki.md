@@ -242,14 +242,15 @@ nieobecne
 ⭐⭐⭐ WAŻNE OGRANICZENIE (uchwała SN Z 25.07.2019 R., III CZP 12/19):
   przepis NIE ZNAJDUJE zastosowania, JEŻELI władający SKŁADNIKIEM
   spadku WYWODZI swój TYTUŁ prawny WYŁĄCZNIE z CZYNNOŚCI prawnej
-  (np. DAROWIZNA, zasiedzenie), A NIE ZE spadkobrania — ⭐ TA SAMA
+  (np. DAROWIZNA), A NIE ZE spadkobrania — ⭐ TA SAMA
   uchwała ROZSTRZYGNĘŁA CIEKAWY przypadek Z praktyki: OSOBA
   legitymująca SIĘ stwierdzeniem NABYCIA spadku ROZPORZĄDZIŁA
-  prawem NALEŻĄCYM do spadku NA rzecz osoby TRZECIEJ — PÓŹNIEJ
+  prawem NALEŻĄCYM do spadku NA rzecz osoby z KRĘGU spadkobierców USTAWOWYCH — PÓŹNIEJ
   okazało SIĘ, że NIE była rzeczywistym SPADKOBIERCĄ (RZECZYWISTYM
   spadkobiercą było DZIECKO spadkodawcy, W chwili OTWARCIA spadku
   już POCZĘTE — nasciturus — KTÓRE urodziło SIĘ żywe) — SN uznał, że
-  OSOBA trzecia NIE nabyła TEGO prawa (⭐ ILUSTRUJE interakcję Z
+  taki NABYWCA NIE jest OSOBĄ trzecią z art. 1028 KC i NIE nabył
+  TEGO prawa (⭐ ILUSTRUJE interakcję Z
   art. 1028 KC — ochrona OSÓB trzecich działających W zaufaniu do
   postanowienia O stwierdzeniu nabycia SPADKU, TEMAT POWIĄZANY, NIE
   rozwinięty W tej transzy)

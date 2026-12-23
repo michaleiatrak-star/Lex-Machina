@@ -371,7 +371,7 @@ Grzywna UPEA               —                  przedawnienie UPEA  art. 70 OP
 Uchwała SN I KZP 7/25 z 19.03.2026:
   Prawomocny mandat za wykroczenie = res iudicata
   → wyklucza objęcie czynu czynem ciągłym art. 12 §2 KK
-  → Weryfikuj sn.pl (uzasadnienie w przygotowaniu)
+  → zweryfikowano w pełnym tekście (API SN) 2026-12-23
 
 NSA II GSK 1206/23:
   Kara pieniężna za błędne dane kategorii pojazdu — weryfikuj orzeczenia.nsa.gov.pl

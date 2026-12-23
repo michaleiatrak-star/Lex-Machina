@@ -116,10 +116,11 @@ okoliczności MAJĄCEJ ZNACZENIE PRAWNE?
 fałszywy (forma/autentyczność); w art. 271 dokument jest autentyczny
 (prawdziwy wystawca), ale jego TREŚĆ kłamie. Klasyczny błąd kwalifikacyjny:
 mylenie "kto podpisał" (270) z "co jest napisane" (271).
-⚠️ Zbieg z prawem podatkowym: nierzetelna faktura bywa kwalifikowana jako
-art. 62 §2 KKS (lex specialis) zamiast art. 271 KK — SN, postanowienie
-z 15.11.2013, II KK 295/13. Sprawdź też warianty fakturowe 270a/271a/277a-d
-w mod-KKS-karny-skarbowy-i-AML.md — NIE dubluj tych dwóch ścieżek.
+⚠️ Zbieg z prawem podatkowym: nierzetelna faktura — dawniej art. 62 §2 KKS
+traktowano jako lex specialis wobec art. 271 KK; od uchwały SN z 24.01.2013,
+I KZP 19/12, przyjmuje się idealny zbieg (art. 8 §1 KKS) i stosuje KAŻDY
+z tych przepisów — tak SN, postanowienie z 15.11.2013, II KK 295/13. Sprawdź
+też warianty fakturowe 270a/271a/277a-d w mod-KKS-karny-skarbowy-i-AML.md.
 ```
 
 ---

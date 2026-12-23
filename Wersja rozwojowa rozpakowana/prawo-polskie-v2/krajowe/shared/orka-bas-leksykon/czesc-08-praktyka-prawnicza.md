@@ -257,7 +257,7 @@ DEFINICJA (art. 483 §1 KC):
   zapłatę określonej sumy (kara umowna)."
 
 ⚠️ KLUCZOWE OGRANICZENIE: WYŁĄCZNIE do zobowiązań NIEPIENIĘŻNYCH
-  → Kara umowna za opóźnienie w zapłacie pieniędzy = NIEWAŻNA (SN III CZP 6/11)
+  → Kara umowna za opóźnienie w zapłacie pieniędzy = NIEWAŻNA (art. 483 §1 w zw. z art. 58 §1 KC)
   → Od pieniędzy należą się ODSETKI (art. 481 KC), nie kara umowna
 
 CHARAKTER: kara umowna jest formą ODSZKODOWANIA ZRYCZAŁTOWANEGO

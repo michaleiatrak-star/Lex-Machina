@@ -45,8 +45,8 @@ brak TRZECIEJ, ODRĘBNEJ przesłanki sprzeczności Z ZWS)
 
   2) ⭐⭐⭐ SPRZECZNOŚĆ Z ZASADAMI współżycia SPOŁECZNEGO — Z INNYCH
      względów NIŻ dobro DZIECI (art. 56 §2, DRUGA część, "IN FINE")
-     — ⭐⭐⭐ KLASYCZNA, autorytatywna WYKŁADNIA — uchwała SN (7
-     sędziów) sygn. III CZP 70/66: "PRZEPIS TEN ma NA uwadze
+     — ⭐⭐⭐ KLASYCZNA, autorytatywna WYKŁADNIA — uchwała pełnego
+     składu Izby Cywilnej SN z 18.03.1968, III CZP 70/66 (OSNCP 1968/5/77): "PRZEPIS TEN ma NA uwadze
      sytuacje SZCZEGÓLNE, w KTÓRYCH — mimo CAŁKOWITEJ i
      NIEODWRACALNEJ martwoty ZWIĄZKU małżeńskiego oraz MIMO braku
      innych PRZESŁANEK negatywnych — zasady WSPÓŁŻYCIA społecznego
@@ -104,8 +104,8 @@ brak TRZECIEJ, ODRĘBNEJ przesłanki sprzeczności Z ZWS)
   PRZYWOŁANE orzecznictwo: wyrok SA W Poznaniu z 12.02.2020, sygn.
   I ACa 230/19
 
-Potwierdzone w 8+ zgodnych źródeł, w tym CYTOWANA uchwała SN (7
-sędziów) III CZP 70/66, wyrok SA w Poznaniu I ACa 230/19,
+Potwierdzone w 8+ zgodnych źródeł, w tym CYTOWANA uchwała pełnego składu
+Izby Cywilnej SN III CZP 70/66, wyrok SA w Poznaniu I ACa 230/19,
 pomoc-prawna-rodzinie.pl [czerwiec 2024], adwokatmdp.pl [×2],
 plazaglab.pl [czerwiec 2025], kancelariapodgorska.pl, separacja.pl,
 adwokatszewczak.pl [październik 2023].
@@ -147,7 +147,7 @@ T2 — WINA ROZKŁADU POŻYCIA:
   Zaradczo: rozważ z klientem realny bilans zysk/strata orzeczenia o winie
   (skutek: art. 60 §2 KRO) vs. czas/koszt/eskalacja. SN: obowiązek wszechstronnego
   wyjaśnienia przyczyn rozkładu niezależnie od stanowiska stron co do winy
-  (uchwała SN z 18.03.1968 r., III CZP 70/66 — weryfikuj sn.pl) — nawet zgodny
+  (uchwała SN z 18.03.1968 r., III CZP 70/66 — istnienie i datę potwierdza III CZP 72/11; brzmienie sprawdź w OSNCP 1968/5/77) — nawet zgodny
   wniosek bez orzekania o winie NIE zwalnia sądu z tego obowiązku dowodowego.
 
 T3 — DOBRO MAŁOLETNICH DZIECI / OPINIA OZSS:
@@ -332,10 +332,13 @@ SKUTEK przy WSPÓŁWŁASNOŚCI lokalu: eksmisja NIE POZBAWIA wyeksmitowanego
 tytułu prawnego (nadal współwłaściciel) — dotyczy WYŁĄCZNIE fizycznego
 korzystania, nie własności.
 
-⚠️ ZASTRZEŻENIE ORZECZNICZE (SN I CSK 190/06; uchwała III CZP 73/08):
+⚠️ ZASTRZEŻENIE ORZECZNICZE (SN, wyrok z 27.10.2006, I CSK 190/06):
 eksmisja PO rozwodzie NIE POWINNA zastępować rozstrzygnięcia z
 ODRĘBNEGO postępowania o PODZIAŁ MAJĄTKU — inaczej grozi niespójność
 orzeczeń.
+W wyroku rozwodowym NIE MOŻNA orzec eksmisji małżonka, którego
+lokatorskie spółdzielcze prawo do lokalu jest MAJĄTKIEM OSOBISTYM
+(uchwała SN z 23.07.2008, III CZP 73/08).
 
 ALTERNATYWA: na zgodny wniosek stron, sąd może zamiast eksmisji orzec o
 FIZYCZNYM PODZIALE mieszkania lub przyznaniu go jednemu małżonkowi

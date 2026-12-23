@@ -145,7 +145,7 @@ Wniosek o klauzulę (art. 781 KPC):
       • Odpis tytułu egzekucyjnego (jeśli potrzebny) → 6 zł/strona
   → Zażalenie na postanowienie o klauzuli: tydzień (art. 394 § 2); dla dłużnika biegnie od doręczenia zawiadomienia o wszczęciu egzekucji (art. 795 § 2)
     ⛔ ADRESAT — PUŁAPKA: mimo literalnego brzmienia "sąd drugiej instancji"
-    w art. 795 §2, zażalenie jest w rzeczywistości POZIOME (SN, uchwała
+    w art. 795 §2¹, zażalenie jest w rzeczywistości POZIOME (SN, uchwała
     III CZP 58/20 z 20.08.2021) — rozpoznaje INNY SKŁAD TEGO SAMEGO sądu
     rejonowego, za pośrednictwem sądu, który wydał postanowienie. Pełny
     wzorzec: `prawo-polskie-v2/krajowe/shared/ZAZALENIE-ADRESAT-GATE.md` (dodano 2026-08-20, F-13)

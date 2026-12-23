@@ -2,7 +2,7 @@ eba84ae44aabc1bac566cf7ed994ad01f0796afabb4b3940cd27578eb037ec9f  ./KATALOG-TJ.m
 514d198bc3992e5d65611ce3109f98779ecdbae4dad509dc95f8bb54309d0027  ./MAPA-AKTOW.md
 e58d4e23ee2edc96c787ad7a77b0346350b0275efab17da3513fbeceb7c75f01  ./MAPA-POKRYCIA.md
 c3c0e8ed344a6c2b92568f11ca27beb5578fe25b56904efede551fb4ca05cd06  ./PORTABILITY-MANIFEST.md
-10ed2a56cf8e31095ad43dbd7da6ab038bab38113ebd6c21f8a14f69238c1eb7  ./SKILL.md
+6093eb5c644648fe957d1aeb9af790e8bbb3518c5894ef82351f8f4c7acb7ec5  ./SKILL.md
 280418e3771c7ce3056eae1cf9a98b31f315c76359933a501dddd363db2e5df8  ./WZORY-URZEDOWE.md
 9422acfeb4a236fb0929cb502f7748b182c9c3e8290c93223fe29bafef1e1abb  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
@@ -18,9 +18,9 @@ a0ba78677180f1f0189bd1dbf687daf1f6d145943ed3b3b0a4c2d886191940e5  ./modules/mod-
 5edce2f3342309377b2a88cfea65a3bea3cbbe5e74c1f242287740bd69d360f6  ./modules/mod-przepisy-wprowadzajace-DR01.md
 a1dd2c346daddb701007e2e39b51229281193c17103470143aad9cf311a98274  ./modules/mod-przewleklosc-current-state-COV.md
 1c8944e115ba791d1e0d8792d86249998672e0e8a2e2159620f18b9e769cb60c  ./modules/mod-specustawy-lex-specialis-graf-zaleznosci.md
-984384208488877ff18a8df73af3de40ccfa469d35007bf6cc6c8f74eca5dbed  ./modules/mod-stany-nadzwyczajne-sytuacje-kryzysowe.md
+f0b277c3dc5547cc0cf75b92fddd6cdeb0aa200af2e81cf1263cfa40fa368289  ./modules/mod-stany-nadzwyczajne-sytuacje-kryzysowe.md
 89b8fffdac8c0412871035f163773d3b2326047f500ec4f903b42576f4304a95  ./modules/mod-ustawa-KRS-i-ustroj-wladzy.md
 73ca5f0ae704f68e6fd4c848cb9aeab2adb845197a55e1964eef3a6b0f6ac34a  ./modules/mod-ustawa-SN-sad-najwyzszy.md
 342b5c486d5ad61c5c22677e345751e526fd628445f39cbd0b47e727548e96d4  ./modules/mod-ustawa-partie-polityczne-referendum.md
-183b0e54635e609a99cca86792856b08cb486ede3b2a0a2d5fca85ee9cf30865  ./references/CHANGELOG.md
+e9be9232a480b80b96c4ef9f03da902db6b1612a539401952648e871d2d7fcb2  ./references/CHANGELOG.md
 83d66e067e25f3c75047ddefba576d0c4b8dfc273374e504015796e0fede41f6  ./references/HISTORIA-ZMIAN-PLIKOW.md

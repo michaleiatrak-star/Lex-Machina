@@ -1316,7 +1316,7 @@
    "wartosci": 0
   },
   "dr-01-ustroj-konstytucyjny-i-zrodla-prawa/modules/mod-stany-nadzwyczajne-sytuacje-kryzysowe.md": {
-   "data": "2026-12-22",
+   "data": "2026-12-23",
    "mechaniczna": {
     "DU/2017/1928": [
      "1",
@@ -1352,7 +1352,7 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "984384208488",
+   "sha": "f0b277c3dc55",
    "wartosci": 9
   },
   "dr-01-ustroj-konstytucyjny-i-zrodla-prawa/modules/mod-ustawa-KRS-i-ustroj-wladzy.md": {
@@ -1742,7 +1742,7 @@
    },
    "otwarte": 0,
    "porownane": 1,
-   "sha": "25be1b6f69f3",
+   "sha": "b75a6a8c0bd0",
    "wartosci": 3
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/kc-zobowiazania/czesc-03-dowody-strategia-referencje.md": {
@@ -1923,7 +1923,7 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "c974c061f131",
+   "sha": "0ac4ef7b5e47",
    "wartosci": 5
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/kro-rodzinne/czesc-03-podzial-majatku.md": {
@@ -1958,7 +1958,7 @@
    },
    "otwarte": 0,
    "porownane": 2,
-   "sha": "18d9390ea94b",
+   "sha": "1168f1d0823e",
    "wartosci": 9
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/kro-rodzinne/czesc-05-pochodzenie-dziecka.md": {
@@ -2043,7 +2043,7 @@
    },
    "otwarte": 0,
    "porownane": 4,
-   "sha": "e5d022caf58a",
+   "sha": "2af3f98f9974",
    "wartosci": 16
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/kro-rodzinne/czesc-08-referencje-strategia.md": {
@@ -2297,11 +2297,11 @@
    },
    "otwarte": 0,
    "porownane": 5,
-   "sha": "af06d87a23bf",
+   "sha": "1272913adf39",
    "wartosci": 14
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-KC-ubezpieczenia.md": {
-   "data": "2026-12-22",
+   "data": "2026-12-23",
    "mechaniczna": {
     "DU/2026/783": [
      "118"
@@ -2324,7 +2324,7 @@
    },
    "otwarte": 0,
    "porownane": 7,
-   "sha": "a566404d2e6f",
+   "sha": "8dfe1ff014a5",
    "wartosci": 31
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-KC-umowy-nazwane.md": {
@@ -2452,7 +2452,7 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "7aa2922c2731",
+   "sha": "a84d5391605a",
    "wartosci": 0
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-KPC-current-state-COV.md": {
@@ -2561,7 +2561,7 @@
    },
    "otwarte": 0,
    "porownane": 12,
-   "sha": "38ce15dab94d",
+   "sha": "dca175db36e4",
    "wartosci": 32
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-KPC-nieproces-czesc-ogolna.md": {
@@ -2637,7 +2637,7 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "de38d7a87b16",
+   "sha": "cc5957263381",
    "wartosci": 3
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-KPC-uzupelnienie-pokrycia-2026.md": {
@@ -4708,7 +4708,7 @@
    "wartosci": 7
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-liczba-pelnomocnikow-strona-samodzielna.md": {
-   "data": "2026-12-22",
+   "data": "2026-12-23",
    "mechaniczna": {
     "DU/2024/1564": [
      "16",
@@ -4799,7 +4799,7 @@
    },
    "otwarte": 0,
    "porownane": 4,
-   "sha": "049de2d925f8",
+   "sha": "33f0d29a4bfd",
    "wartosci": 7
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-parabanki-chwilowki-lombardy-lichwa.md": {
@@ -5489,7 +5489,7 @@
    "wartosci": 0
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-ustawa-kredyt-konsumencki-SKD.md": {
-   "data": "2026-12-22",
+   "data": "2026-12-23",
    "mechaniczna": {
     "DU/2025/1362": [
      "17",
@@ -5549,7 +5549,7 @@
    },
    "otwarte": 0,
    "porownane": 15,
-   "sha": "cce59369d89b",
+   "sha": "0821c982d548",
    "wartosci": 16
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-ustawa-monopole-panstwowe.md": {
@@ -6035,7 +6035,7 @@
    },
    "otwarte": 0,
    "porownane": 11,
-   "sha": "aaa6277a17eb",
+   "sha": "35aa01039612",
    "wartosci": 42
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/kwalifikator-karnomaterialny/part-02-zdrowie-zycie-pobicia.md": {
@@ -6189,6 +6189,7 @@
      "108",
      "114a",
      "178a",
+     "197",
      "25",
      "26",
      "31",
@@ -6224,7 +6225,7 @@
    },
    "otwarte": 0,
    "porownane": 11,
-   "sha": "ab07468f009c",
+   "sha": "cad6b04e11ff",
    "wartosci": 39
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/kwalifikator-karnomaterialny/part-08-referencje-master-lista.md": {
@@ -6361,7 +6362,7 @@
    "wartosci": 28
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-KPK-framework-szczegolowy.md": {
-   "data": "2026-12-22",
+   "data": "2026-12-23",
    "mechaniczna": {
     "DU/2026/1307": [
      "156",
@@ -6435,7 +6436,7 @@
    },
    "otwarte": 0,
    "porownane": 31,
-   "sha": "e6ef315bbfdd",
+   "sha": "a489b8079e72",
    "wartosci": 50
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-art10-odpowiedzialnosc-nieletnich.md": {
@@ -6547,7 +6548,7 @@
    "wartosci": 19
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-art148-162-przeciwko-zyciu-zdrowiu.md": {
-   "data": "2026-12-22",
+   "data": "2026-12-23",
    "mechaniczna": {
     "DU/2026/1342": [
      "13",
@@ -6564,13 +6565,14 @@
      "160",
      "161",
      "162",
+     "2",
      "207",
      "220"
     ]
    },
    "otwarte": 0,
    "porownane": 24,
-   "sha": "65447dd80563",
+   "sha": "20e7b10a1421",
    "wartosci": 55
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-art163-172-bezpieczenstwo-powszechne.md": {
@@ -6756,7 +6758,7 @@
    "wartosci": 24
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-art233-244b-przeciwko-wymiarowi-sprawiedliwosci.md": {
-   "data": "2026-12-22",
+   "data": "2026-12-23",
    "mechaniczna": {
     "DU/2026/1342": [
      "115",
@@ -6828,7 +6830,7 @@
    },
    "otwarte": 0,
    "porownane": 22,
-   "sha": "8b61274e99cc",
+   "sha": "e62f9c126da3",
    "wartosci": 24
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-art250a-korupcja-wyborcza.md": {
@@ -6892,7 +6894,7 @@
    },
    "otwarte": 0,
    "porownane": 7,
-   "sha": "ac4486ee20e3",
+   "sha": "154fecebdc5b",
    "wartosci": 7
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-art267-269c-cyberprzestepstwa.md": {
@@ -6939,7 +6941,8 @@
    "data": "2026-12-23",
    "mechaniczna": {
     "DU/2025/633": [
-     "62"
+     "62",
+     "8"
     ],
     "DU/2026/1342": [
      "270",
@@ -6960,7 +6963,7 @@
    },
    "otwarte": 0,
    "porownane": 32,
-   "sha": "15285b819697",
+   "sha": "dce9eafd9c2c",
    "wartosci": 41
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-art278-295-przestepstwa-przeciwko-mieniu.md": {
@@ -7864,7 +7867,7 @@
    },
    "otwarte": 0,
    "porownane": 8,
-   "sha": "044fed807bf1",
+   "sha": "56e77261d766",
    "wartosci": 13
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KPK-srodki-zapobiegawcze-tymczasowe-aresztowanie.md": {
@@ -8111,7 +8114,7 @@
    "wartosci": 4
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KW-KPW-framework-szczegolowy.md": {
-   "data": "2026-12-22",
+   "data": "2026-12-23",
    "mechaniczna": {
     "DU/2026/1336": [
      "1",
@@ -8190,7 +8193,7 @@
    },
    "otwarte": 0,
    "porownane": 13,
-   "sha": "a3fea8a91cb9",
+   "sha": "b9bcc5549bf3",
    "wartosci": 67
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KW-art1-48-czesc-ogolna.md": {
@@ -8634,7 +8637,7 @@
    "wartosci": 0
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KW-kodeks-wykroczen.md": {
-   "data": "2026-12-22",
+   "data": "2026-12-23",
    "mechaniczna": {
     "DU/2026/1336": [
      "94"
@@ -8658,7 +8661,7 @@
    },
    "otwarte": 0,
    "porownane": 1,
-   "sha": "4b612909fb6e",
+   "sha": "fd58d9acf0a7",
    "wartosci": 7
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-PRD-nowe-przestepstwa-drogowe-BRD.md": {
@@ -8965,7 +8968,7 @@
    },
    "otwarte": 0,
    "porownane": 2,
-   "sha": "7b8e5c71c903",
+   "sha": "d33b3a17ecee",
    "wartosci": 10
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-grzywny-mandaty-szczegolowe.md": {
@@ -9113,11 +9116,11 @@
    },
    "otwarte": 0,
    "porownane": 32,
-   "sha": "0b2defca88f5",
+   "sha": "f8082145c428",
    "wartosci": 105
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-lincz-ochrona-swiadkow-lowcy-pedofili.md": {
-   "data": "2026-12-22",
+   "data": "2026-12-23",
    "mechaniczna": {
     "DU/2026/1307": [
      "148",
@@ -9153,7 +9156,7 @@
    },
    "otwarte": 0,
    "porownane": 2,
-   "sha": "9ccb79fa4a02",
+   "sha": "50eb1896348e",
    "wartosci": 16
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-narkomania-current-state-COV.md": {
@@ -9165,10 +9168,11 @@
    "wartosci": 0
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-nielegalny-pobor-mediow.md": {
-   "data": "2026-12-22",
+   "data": "2026-12-23",
    "mechaniczna": {
     "DU/2026/1342": [
      "107a",
+     "190",
      "206",
      "267",
      "272",
@@ -9184,7 +9188,7 @@
    },
    "otwarte": 0,
    "porownane": 5,
-   "sha": "24edabc1ad09",
+   "sha": "c2d97d3032b9",
    "wartosci": 16
   },
   "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-podmiana-czesci-naprawa-oszustwo.md": {
@@ -9951,7 +9955,7 @@
    "wartosci": 5
   },
   "dr-04-prawo-pracy-zus-swiadczenia/modules/mod-KP-naduzycia-pracodawcy-limity-kary-degradacja.md": {
-   "data": "2026-12-22",
+   "data": "2026-12-23",
    "mechaniczna": {
     "DU/2026/1245": [
      "108",
@@ -9959,6 +9963,7 @@
      "110",
      "111",
      "113",
+     "11_2",
      "23_1",
      "25_1",
      "281",
@@ -9970,7 +9975,7 @@
    },
    "otwarte": 0,
    "porownane": 3,
-   "sha": "3b17fc69c499",
+   "sha": "a4bafe61887c",
    "wartosci": 11
   },
   "dr-04-prawo-pracy-zus-swiadczenia/modules/mod-KP-praca-zdalna.md": {
@@ -10076,11 +10081,11 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "3bf08a4601e6",
+   "sha": "003c86306c5b",
    "wartosci": 20
   },
   "dr-04-prawo-pracy-zus-swiadczenia/modules/mod-SUS-ZUS-ubezpieczenia-spoleczne.md": {
-   "data": "2026-12-22",
+   "data": "2026-12-23",
    "mechaniczna": {
     "DU/2024/863": [
      "17b",
@@ -10119,7 +10124,7 @@
    },
    "otwarte": 0,
    "porownane": 4,
-   "sha": "3df4da986b2a",
+   "sha": "5c439bbc17c6",
    "wartosci": 47
   },
   "dr-04-prawo-pracy-zus-swiadczenia/modules/mod-SUS-current-state-COV.md": {
@@ -10300,7 +10305,7 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "e8b0743d5721",
+   "sha": "b1c5b79d349a",
    "wartosci": 6
   },
   "dr-04-prawo-pracy-zus-swiadczenia/modules/mod-obchodzenie-prawa-pracy-reforma-PIP-2026.md": {
@@ -10317,7 +10322,7 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "f1c4ea70d6e9",
+   "sha": "64589fe4554d",
    "wartosci": 5
   },
   "dr-04-prawo-pracy-zus-swiadczenia/modules/mod-przepisy-wprowadzajace-DR04.md": {
@@ -19092,7 +19097,7 @@
    },
    "otwarte": 0,
    "porownane": 16,
-   "sha": "f617d66cc628",
+   "sha": "29152c746a55",
    "wartosci": 21
   },
   "dr-09-budownictwo-srodowisko-energia-transport/modules/mod-lowieckie-przepisy-ogolne-organy-administracji.md": {
@@ -24094,7 +24099,7 @@
    "wartosci": 4
   },
   "dr-12-sadownictwo-prokuratura-zawody-prawnicze/modules/mod-KPC-arbitraz-mediacja-ADR.md": {
-   "data": "2026-12-22",
+   "data": "2026-12-23",
    "mechaniczna": {
     "DU/2024/334": [
      "157b"
@@ -24106,7 +24111,7 @@
    },
    "otwarte": 0,
    "porownane": 0,
-   "sha": "4573f3411c35",
+   "sha": "66d19f655a4d",
    "wartosci": 8
   },
   "dr-12-sadownictwo-prokuratura-zawody-prawnicze/modules/mod-KPC-biegli-sadowi-opinie.md": {

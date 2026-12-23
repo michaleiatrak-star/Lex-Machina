@@ -47,8 +47,7 @@ Skutek: bezskuteczność czynności wyłącznie wobec skarżącego wierzyciela
 (uchwała SN, skład 7 sędziów, z 19.03.2025, sygn. **III CZP 9/24**)
 
 ```
-✅ ZWERYFIKOWANE 2026-08-20 — 5+ źródeł zgodnych (isp-modzelewski.pl,
-   akademialtca.pl, inewi.pl, kancelariamw.pl, elzbietaliberda.pl)
+✅ [VER] SN (repozytorium2.sn.pl) 2026-12-23 — pełny tekst uchwały
 
 ⭐⭐⭐ TEZA 1 — jeżeli dłużnik wyzbył się nieruchomości OBCIĄŻONEJ
   HIPOTEKĄ, pokrzywdzenie wierzycieli ZACHODZI, gdy czynność ta
@@ -80,9 +79,8 @@ Skutek: bezskuteczność czynności wyłącznie wobec skarżącego wierzyciela
   (zamknięcia rozprawy, art. 316 §1 KPC) — obejmuje to RÓWNIEŻ DALSZE,
   POŚREDNIE skutki zaskarżonej transakcji, nie tylko skutek bezpośredni.
   Linia orzecznicza od lat 2000., podsumowana w postanowieniu SN z
-  sygn. **I CSK 1119/23** [⚠️ NIEZWERYFIKOWANE RZĄD 1 w tej sesji — data
-  i pełna treść wymagają potwierdzenia przed powołaniem, znalezione
-  wyłącznie w materiale źródłowym Wolters Kluwer]: bada się, czy
+  10.10.2024, **I CSK 1119/23** (odmowa przyjęcia skargi do rozpoznania)
+  ✅ [VER] SN (repozytorium2.sn.pl) 2026-12-23: bada się, czy
   EKWIWALENT uzyskany przez dłużnika (np. cena rynkowa) nadal znajduje
   się w jego majątku LUB jest dostępny dla wierzycieli — jeśli NIE,
   pokrzywdzenie zachodzi, CHYBA że ekwiwalent został spożytkowany na
@@ -96,8 +94,7 @@ Skutek: bezskuteczność czynności wyłącznie wobec skarżącego wierzyciela
 (postanowienie SN z 10.07.2024, sygn. **I CSK 3618/23**)
 
 ```
-✅ ZWERYFIKOWANE 2026-08-20 — 3 źródła zgodne (kancelariamw.pl,
-   elzbietaliberda.pl, filipiakbabicz.com)
+✅ [VER] SN (repozytorium2.sn.pl) 2026-12-23 — pełny tekst postanowienia
 
 ⭐⭐⭐ Przy łańcuszku czynności (A→B→C→D...) pozywa się OSTATNIEGO
   beneficjenta (art. 531 §2 KC) — ⭐⭐⭐ WIERZYCIEL NIE MUSI występować z
@@ -122,9 +119,7 @@ przeciwko osobie trzeciej (uchwała SN, skład 7 sędziów, z 16.06.2021,
 sygn. **III CZP 60/19**)
 
 ```
-✅ ZWERYFIKOWANE 2026-08-20 — 4 źródła zgodne (kancelariamw.pl,
-   elzbietaliberda.pl, i domyślne potwierdzenie w kolejnych uchwałach
-   [III CZP 32/22] przywołujących tę linię)
+✅ [VER] SN (repozytorium2.sn.pl) 2026-12-23 — pełny tekst uchwały
 
 ⭐⭐⭐ ZMIANA MODELU: DOTĄD egzekucja formalnie była kierowana PRZECIWKO
   DŁUŻNIKOWI (wyrok pauliański tworzył fikcję prawną, że przedmiot
@@ -151,9 +146,7 @@ sygn. **III CZP 60/19**)
 (uchwała SN z 2.02.2022, sygn. **III CZP 32/22**, OSNC 2022/9, poz. 87)
 
 ```
-✅ ZWERYFIKOWANE 2026-08-20 — 5 źródeł zgodnych (standardyprawa.pl,
-   filipiakbabicz.com, kancelariamadejczyk.biz, palestra.pl [przegląd
-   orzecznictwa SN], sn.pl [strona własna Sądu Najwyższego])
+✅ [VER] SN (repozytorium2.sn.pl) 2026-12-23 — pełny tekst uchwały
 
 ⭐⭐⭐ Mimo art. 532 KC (pierwszeństwo wierzyciela pauliańskiego przed
   wierzycielami osoby trzeciej), w RAZIE ZBIEGU z wierzycielem
@@ -174,8 +167,9 @@ sygn. **III CZP 60/19**)
   ⭐⭐⭐ ŚRODEK ZAPOBIEGAWCZY: zabezpieczenie w KAŻDYM procesie pauliańskim
   w formie wpisu do KW ZAKAZU rozporządzania i obciążania nieruchomości
   (art. 730 i n. KPC) — chroni przed KOLEJNYMI zabezpieczeniami rzeczowymi
-  osoby trzeciej. ⚠️ Zakaz ten NIE chroni skutecznie przed hipotekami
-  PRZYMUSOWYMI ustanowionymi w wyniku czynności procesowej (np. na
+  osoby trzeciej. ⚠️ Uchwała nie wypowiada się o hipotece
+  przymusowej (dotyczy hipoteki z czynności prawnej na użytkowaniu
+  wieczystym). Zakaz może NIE chronić przed hipotekami PRZYMUSOWYMI ustanowionymi w wyniku czynności procesowej (np. na
   szkodę wierzyciela pauliańskiego) — tu konieczna osobna skarga
   pauliańska przeciwko takiej hipotece przymusowej.
 ```
@@ -184,8 +178,7 @@ sygn. **III CZP 60/19**)
 (uchwała SN, skład 7 sędziów, z 14.06.2023, sygn. **III CZP 84/22**)
 
 ```
-✅ ZWERYFIKOWANE 2026-08-20 — 3 źródła zgodne (prawo.pl, kancelariamw.pl,
-   elzbietaliberda.pl)
+✅ [VER] SN (repozytorium2.sn.pl) 2026-12-23 — pełny tekst uchwały
 
 ⭐⭐⭐ ZMIANA PARADYGMATU: DOTĄD powszechnie przyjmowano, że z chwilą
   ogłoszenia upadłości dłużnika wierzyciele INDYWIDUALNI TRACĄ
@@ -214,7 +207,7 @@ sygn. **III CZP 60/19**)
 | Temat | Gdzie |
 |---|---|
 | Podział majątku wspólnego, dział spadku jako czynność krzywdząca | poza zakresem tej naprawy |
-| Skarga pauliańska a upadłość OSOBY TRZECIEJ (nie dłużnika) | kwestia NIE do końca rozstrzygnięta w orzecznictwie (materiał źródłowy wskazuje na dwie linie orzecznicze — wyrok V CSK 13/18 i wyrok V CSK 321/15 — ⚠️ NIEZWERYFIKOWANE RZĄD 1/2 niezależnie w tej sesji, wymaga weryfikacji przed powołaniem) |
+| Skarga pauliańska a upadłość OSOBY TRZECIEJ (nie dłużnika) | Wyrok SN z 27.03.2019, V CSK 13/18: po ogłoszeniu upadłości osoby trzeciej wierzyciel zgłasza wierzytelność sędziemu komisarzowi, a syndyk nie ma legitymacji biernej w procesie pauliańskim „z pominięciem procedury dochodzenia wierzytelności określonej w prawie upadłościowym” (na tle PrUp w ówczesnym brzmieniu). Inna sytuacja — wyrok SN z 11.02.2016, V CSK 321/15: czynność bezskuteczna wobec masy (art. 134 PrUp), syndyk zbywcy może żądać wyłączenia przedmiotu z masy upadłości nabywcy. ✅ [VER] SN (repozytorium2.sn.pl) 2026-12-23 |
 | Uchwała o wypłacie dywidendy jako przedmiot skargi pauliańskiej | ⚠️ NIE zbadane w tej sesji — punkt startowy |
 
 
@@ -232,10 +225,6 @@ sygn. **III CZP 60/19**)
 ---
 
 ## ⚠️ POZOSTAJE DO POGŁĘBIENIA (jawnie oznaczone, poza zakresem tej naprawy)
-- Postanowienie I CSK 1119/23 (ekwiwalentność świadczeń) — data i pełna
-  treść niepotwierdzone RZĄD 1 w tej sesji.
-- Wyroki V CSK 13/18 i V CSK 321/15 (upadłość osoby trzeciej) —
-  niezweryfikowane niezależnie, tylko z materiału źródłowego.
 - Art. 13f KSCU (opłata stała 1000 zł powyżej 20 000 zł WPS przy
   stwierdzonym roszczeniu) — ZWERYFIKOWANE i POTWIERDZONE (lexlege.pl,
   isap.sejm.gov.pl PDF, zimmerman.com.pl), ale NIE dopisane jeszcze do

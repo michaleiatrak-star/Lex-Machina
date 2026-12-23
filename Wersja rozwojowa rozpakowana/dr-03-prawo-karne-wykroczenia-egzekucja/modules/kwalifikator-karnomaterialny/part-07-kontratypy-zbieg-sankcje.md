@@ -134,7 +134,7 @@ BEZ faktycznego, bezpośredniego zagrożenia NIE WYSTARCZA:
     1935/339) — brak "bezpośredniości" niebezpieczeństwa w rozumieniu
     przepisu
   → Przekroczenie przepisów o ruchu drogowym, by szybciej dostarczyć
-    towar i uniknąć strat gospodarczych (SN, 15.01.1958, II KK 372/57)
+    towar i uniknąć strat gospodarczych (SN, 15.01.1958, II KK 372/57; ⚠️ brak w bazie SN i SAOS 2026-12-23 (nie dowodzi nieistnienia) — sprawdź przed powołaniem)
     — interes ekonomiczny/pośpiech to NIE bezpośrednie niebezpieczeństwo
   → Nielegalna okupacja pomieszczeń w ramach strajku, ze stosowaniem
     środków przymusu, gdy uczestnikom nie groziło żadne bezpośrednie,
@@ -465,9 +465,10 @@ zagrożenia ≥10 lat) ORAZ karę ograniczenia wolności do 2 lat (nie grzywnę)
 odbycie krótkiej izolacji (często w systemie dozoru elektronicznego)
 połączonej z karą wolnościową, zamiast długiej kary bezwzględnej.
 
-**Orzecznictwo SN (V KK 79/22 — ⚠️ niepotwierdzone u źródła 2026-12-23, sprawdź na sn.pl przed powołaniem):** o zastosowaniu art. 37a powinny
-decydować przesłanki przemawiające za prognozą poprawy i brakiem
-konieczności izolacji — nie automatyzm.
+**Praktyka:** o zastosowaniu art. 37a powinny decydować przesłanki
+przemawiające za prognozą poprawy i brakiem konieczności izolacji — nie
+automatyzm. Nie powołuj na to V KK 79/22: to oddalenie kasacji z art. 197
+§ 1 KK bez uzasadnienia (post. SN z 21.04.2022). ✅ [VER] SN (repozytorium2.sn.pl) 2026-12-23
 
 ### Środki karne (art. 39) — katalog
 

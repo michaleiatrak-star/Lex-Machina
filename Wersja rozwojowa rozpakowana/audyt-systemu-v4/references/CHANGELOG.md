@@ -1,5 +1,6 @@
 # CHANGELOG — audyt-systemu-v4
 
+- 6.315 (2026-12-23): Orzeczenia SN sprawdzone w pełnych tekstach z API SN: poprawione tezy, daty i cytaty
 - 6.314 (2026-12-23): Zmiany po t.j. odnotowane w nagłówkach: 2026/1077, 2026/1605, 2026/1728 (ELI 2026-12-23)
 - 6.313 (2026-12-23): Inspekcja modułów DR z ELI (partie 9-15): poprawki przepisów, terminów i kwot; migawka stanu 2026-12-23
 - 6.312 (2026-12-23): T15: przy niedostępnym ELI kończy po serii nieudanych połączeń (kod 2, ELI_NIEDOSTEPNE) zamiast czekać na każdy rocznik osobno; chwilowe 404/5xx dalej ponawiane

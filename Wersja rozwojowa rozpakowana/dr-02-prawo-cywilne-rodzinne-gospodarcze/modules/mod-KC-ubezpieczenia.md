@@ -284,20 +284,20 @@ to, by ominąć zasadę z art. 833 KC i zastosować inne wyłączenie z OWU
 (wyrok SA Białystok, I ACa 696/18) — przyczyną śmierci jest WYŁĄCZNIE
 samobójstwo, nie choroba je poprzedzająca.
 
-⚠️ SPORNE, EWOLUUJĄCE ORZECZNICTWO SN co do LICZENIA 2-LETNIEGO
-TERMINU przy ZMIANIE ubezpieczyciela z zachowaniem ciągłości ochrony
-(np. przejście z grupowego ubezpieczenia pracowniczego na indywidualne
-u innego ubezpieczyciela):
-  - Wyrok SN z 3.11.2022, II CSKP 82/22: termin liczy się OD NOWA od
-    zawarcia NOWEJ umowy (stanowisko mniej korzystne dla uposażonych)
-  - Orzeczenie SN z 12.01.2023 (sprawa cytowana w standardyprawa.pl)
-    NIE PODZIELA tego stanowiska — uznaje, że przy ZACHOWANEJ
-    CIĄGŁOŚCI ochrony ubezpieczeniowej termin biegnie OD PIERWSZEJ
-    umowy, nie od każdej kolejnej — inaczej ubezpieczyciele mogliby
-    "resetować" karencję w nieskończoność przez samą zmianę polisy
-  ⚠️ TO NIE JEST JEDNOLITA LINIA ORZECZNICZA — sprawdź NAJNOWSZE
-  orzecznictwo SN przed poradą w konkretnej sprawie, zwłaszcza jeśli
-  klient zmieniał ubezpieczyciela z zachowaniem ciągłości ochrony.
+⚠️ ROZBIEŻNE ORZECZNICTWO SN: LICZENIE 2-LETNIEGO TERMINU przy kolejnych umowach z zachowaniem
+ciągłości ochrony (ubezpieczenie grupowe pracownicze):
+  - Wyrok SN z 3.11.2022, II CSKP 82/22: termin biegnie od dnia
+    następującego po dniu, w którym pracownik PO RAZ PIERWSZY wyraził
+    zgodę na objęcie ochroną i nieprzerwanie z niej korzysta — NIE od
+    nowa od każdej kolejnej umowy (korzystne dla uposażonych)
+  - Wyrok SN z 12.01.2023, II CSKP 704/22: ODMIENNIE — termin „należy
+    liczyć od zawarcia umowy ubezpieczenia”, z której wywodzone jest
+    roszczenie, a nie od umowy wcześniejszej, choćby potocznie była jej
+    kontynuacją (zmiana ubezpieczyciela przez pracodawcę; art. 833 KC
+    jako wyjątek wykładany ściśle; niekorzystne dla uposażonych)
+  ✅ Oba: [VER] SN (repozytorium2.sn.pl) 2026-12-23, pełne teksty. Zapytanie do bazy nie
+  zwróciło późniejszego orzeczenia usuwającego tę ROZBIEŻNOŚĆ — wskaż
+  klientowi obie linie i sprawdź NAJNOWSZE orzecznictwo SN przed poradą.
 ```
 
 ---

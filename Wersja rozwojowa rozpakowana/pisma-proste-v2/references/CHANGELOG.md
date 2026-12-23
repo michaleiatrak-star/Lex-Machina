@@ -1,5 +1,6 @@
 # CHANGELOG — pisma-proste-v2
 
+- 2.45 (2026-12-23): Orzeczenia SN sprawdzone w pełnych tekstach z API SN: poprawione tezy, daty i cytaty
 - 2.44 (2026-12-22): Wyróżnienia w uzasadnieniu: każdy punkt zaczyna się numerem i krótką wytłuszczoną tezą, bez wytłuszczeń wewnątrz zdań (FORMAL-CHECK, MOD-SZABLONY, M4-struktura)
 - 2.43 (2026-12-22): PRZEGLĄD ŚCIEŻEK: spójne kroki i checkpointy, zasada wtrąceń (CP-GATE §3D), naprawa odesłań
 - 2.42 (2026-12-19): M-WZORY: JUR:wzory-urzedowe przy wzorze urzędowym lub formularzu

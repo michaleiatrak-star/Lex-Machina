@@ -68,11 +68,12 @@ TA SAMA konstrukcja prawna "nadużycia osobowości prawnej" stosowana
 przez SN, przenoszona przez doktrynę na kontekst limitu umów terminowych):**
 - SN, wyrok z 18.09.2014, sygn. III PK 136/13 — nadużycie konstrukcji
   osobowości prawnej spółki dominującej przez nieuzasadnione różnicowanie
-  sytuacji pracowników wykonujących te same obowiązki w spółce zależnej.
+  sytuacji jej pracowników i pracowników spółek zależnych (równe
+  traktowanie przy odprawach, art. 11² KP).
 - SN, wyrok z 5.11.2013, sygn. II PK 50/13 (OSNP 2014 Nr 9, poz. 129) —
-  nieważność czynności prawnych zmierzających do obejścia przepisów o
-  dodatkowym wynagrodzeniu za nadgodziny przy zatrudnieniu przez podmiot
-  zależny.
+  nieważność umów zawartych dla obejścia prawa ze spółką zależną możliwa
+  tylko wyjątkowo; wyrok sądu II instancji uchylony. SN: „uśpione” umowy
+  zlecenia, praca nadliczbowa w jednym stosunku pracy ze spółką dominującą.
 - Postanowienie SN z 20.03.2019, sygn. I PK 60/18 — dot. bezpośrednio
   długoterminowych umów na czas określony.
 - Orzeczenie SO w Łodzi, VII Pa 174/15 — nieważność umowy zawartej w celu

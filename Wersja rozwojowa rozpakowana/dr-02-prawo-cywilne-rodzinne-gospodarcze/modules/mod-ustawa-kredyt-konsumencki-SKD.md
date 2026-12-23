@@ -105,7 +105,7 @@ Sprawdź status i treść w źródłach oficjalnych przed każdym powołaniem. B
 | TSUE C-828/25 (SR Tomaszów Maz., I C 1048/24) | m.in. początek terminu z art. 45 ust. 5, odsetki od prowizji, RRSO | czy zapadł wyrok |
 | TSUE C-831/24 | badanie naruszeń z urzędu | czy zapadł wyrok |
 | TSUE C-753/24, C-684/25, C-763/25 | roszczenia banku, proporcjonalność, terminy | status |
-| SN II CSKP 89/26 (8.07.2026, wyrok kasatoryjny) | odsetki tylko od całkowitej kwoty kredytu; harmonogram z trzema składnikami raty; weryfikowalność zmian opłat; obiektywna ocena informacji; jedno istotne naruszenie wystarcza | pełny tekst uzasadnienia (część opisów pochodzi od pełnomocnika strony) |
+| SN II CSKP 89/26 (8.07.2026, wyrok kasatoryjny) | odsetki tylko od całkowitej kwoty kredytu; harmonogram z trzema składnikami raty; weryfikowalność zmian opłat; wystarcza jedno z naruszeń z art. 45 ust. 1 | zweryfikowano w pełnym tekście (API SN) 2026-12-23 |
 | SN II CSKP 1953/22 (3.06.2025) | odsetki nie od skredytowanych kosztów | — |
 | SN III CZP 15/25 | zagadnienie zawieszone do rozstrzygnięć TSUE | czy podjęto uchwałę |
 | SN I NSK 9/18 | odsetki dzienne po odstąpieniu od całkowitej kwoty kredytu | — |

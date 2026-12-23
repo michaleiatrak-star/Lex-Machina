@@ -28,7 +28,9 @@ FORMY DZIAŁANIA (katalog z orzecznictwa SN):
     zużycia w ogóle)
   → USZKODZENIE licznika po legalnym przyłączeniu
   → "COFANIE LICZNIKA" — manipulacja zapisem, by NIE odzwierciedlał
-    faktycznego zużycia (potwierdzone SN IV KK 302/03)
+    faktycznego zużycia (por. wyrok SN z 26.02.2004, IV KK 302/03,
+    przywołany w IV KK 167/12 i V KK 200/14: korzystanie z energii
+    „z pominięciem przyjmowanego w stosunkach danego rodzaju sposobu”)
 
 ⚠️ WARUNEK KONIECZNY — SKUTEK: dla bytu przestępstwa wymagane jest
   FAKTYCZNE zużytkowanie energii — osoba, która TYLKO podłączyła się
@@ -47,8 +49,7 @@ PRÓG WYKROCZENIE/PRZESTĘPSTWO: aktualny art. 119 § 1 KW posługuje się
   próg ten nie powinien być przenoszony automatycznie na kradzież energii.
   Teza modułu oparta na uchwale SN I KZP 43/00 jest taka, że art. 119 § 1 KW
   nie ma zastosowania do energii, a czyn kwalifikuje się z art. 278 § 5 KK
-  niezależnie od wartości. ⚠️ Przed powołaniem tej tezy w piśmie wykonaj
-  osobny fresh gate do orzeczenia SN i aktualnego art. 278 § 5 KK.
+  niezależnie od wartości. Uchwała z 13.12.2000: zweryfikowano w pełnym tekście (API SN) 2026-12-23. ⚠️ Przed powołaniem w piśmie sprawdź aktualny art. 278 § 5 KK.
 
 ⭐⭐ ROZSTRZYGNIĘTA KWESTIA KONSTYTUCYJNA — PODWÓJNA SANKCJA (karna +
   cywilna) NIE NARUSZA ne bis in idem: Trybunał Konstytucyjny
@@ -83,8 +84,8 @@ mylić z energią!)
 
 ```
 ⭐⭐ KLUCZOWA, WAŻNA RÓŻNICA WZGLĘDEM PRĄDU: WODA NIE JEST TRAKTOWANA
-JAK ENERGIA w rozumieniu art. 278 § 5 KK — POTWIERDZONE WPROST przez
-SN (postanowienie I KZP 15/06, 9.06.2006): "zabór wody z urządzeń
+JAK ENERGIA w rozumieniu art. 278 § 5 KK — tak
+SN (postanowienie I KZP 15/06, 9.06.2006; ⚠️ brak w bazie SN i SAOS 2026-12-23 (nie dowodzi nieistnienia) — sprawdź przed powołaniem): "zabór wody z urządzeń
 wodociągowych NIE MOŻE być traktowany jako zabór energii (wodnej)"
 w rozumieniu przepisu o kradzieży energii
 
@@ -162,9 +163,9 @@ PODSTAWA: art. 267 § 1-2 KK — kara pozbawienia wolności do **2 LAT**
   do systemu informatycznego BEZ UPRAWNIENIA — router sąsiada JEST
   takim systemem, NIEZALEŻNIE od tego, czy jest zabezpieczony hasłem
 
-POTWIERDZONE ORZECZNICTWEM SN: wyrok V KK 321/14 (17.03.2015) —
-  nieautoryzowany dostęp do sieci WiFi, NAWET niezabezpieczonej,
-  MOŻE być uznany za naruszenie systemu informatycznego
+⚠️ BRAK potwierdzonego orzeczenia SN w tej kwestii. NIE powołuj V KK
+  321/14 — wyrok z 25.11.2014 dotyczy groźby (art. 190 § 1 KK), nie WiFi.
+  ✅ [VER] SN (repozytorium2.sn.pl) 2026-12-23
 
 ⭐ ANALIZA AKADEMICKA (Palestra, 2/2020): fakt, że sygnał WiFi
   "obejmuje pół bloku" wynika WYŁĄCZNIE z FIZYKI propagacji sygnału

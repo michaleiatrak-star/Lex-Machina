@@ -173,8 +173,8 @@ tę lukę dla dwóch najpilniejszych tematów.
     SN: WYJŚCIE przez sąd II instancji, W TOKU formułowania sentencji
     na podstawie art. 386 §4, POZA granice apelacji I granice
     zaskarżenia (np. uchylenie CAŁOŚCI wyroku, gdy zaskarżono TYLKO
-    część) — STANOWI NARUSZENIE zasad z art. 378 (przykład z praktyki
-    orzeczniczej SN, III PZ 2/18)
+    część) — STANOWI NARUSZENIE art. 378 § 1 (post. SN z 22.08.2018,
+    III PZ 2/18; [VER] SN (repozytorium2.sn.pl) 2026-12-23)
 
 ⚠️ ART. 387 (Uzasadnienie) — poza zakresem tej naprawy, punkt startowy.
 ```
@@ -252,7 +252,7 @@ tę lukę dla dwóch najpilniejszych tematów.
 4. **Rozdziel błąd subsumcji od błędu ustaleń.** Przed zarzutem prawa materialnego sprawdź, czy sąd nie zastosował prawa poprawnie do błędnie ustalonych faktów — wtedy właściwy jest zarzut ustaleń (art. 368 § 1¹), a zarzut materialny jest wtórny (P1, P3).
 5. **Zarzut prawa materialnego wskazuje skutek dla rozstrzygnięcia** (jaki wynik przy prawidłowej wykładni/zastosowaniu) (P1).
 6. **Typowe błędy (P1):** nieważność bez podstaw (np. powaga rzeczy osądzonej bez wskazania sprawy i sygnatury); zarzut pominięcia dowodu bez wykazania jego istotności; błędne przypisanie przyznania faktu (art. 229); błędne przytoczenie treści zeznań lub dokumentu; zarzut wobec opinii biegłego bez wskazania wewnętrznej sprzeczności i bez wniosku o opinię uzupełniającą.
-7. **Nowe dowody w apelacji (P2):** apelacja nie służy powtórzeniu postępowania; dopuszczenie nowego dowodu zależy od uznania sądu `[ORZ-DO-WERYFIKACJI: SN I PKN 28/00, 12.09.2000]`; brak adwokata w I instancji nie jest samodzielną podstawą powołania nowych faktów `[ORZ-DO-WERYFIKACJI: SN V CKN 1269/00, 16.05.2002]`. Uprawdopodobnienie z art. 368 § 1² w samej apelacji, z dowodem na brak winy.
+7. **Nowe dowody w apelacji (P2):** apelacja nie służy powtórzeniu postępowania; art. 381 KPC „nie wyklucza uwzględnienia przez sąd drugiej instancji nowych faktów, choćby strona mogła je powołać” wcześniej (wyrok SN z 12.09.2000, I PKN 28/00; [VER] SAOS 79910, 2026-12-23); brak adwokata w I instancji nie jest samodzielną podstawą powołania nowych faktów `[ORZ-DO-WERYFIKACJI: SN V CKN 1269/00, 16.05.2002]`. Uprawdopodobnienie z art. 368 § 1² w samej apelacji, z dowodem na brak winy.
 8. **Postanowienia niezaskarżalne:** gdy wpływały na wynik (np. oddalenie wniosku dowodowego), wniosek z art. 380 w apelacji; bez niego sąd ich nie bada.
 
 ### SO-2 — Zażalenie cywilne (pionowe i poziome)

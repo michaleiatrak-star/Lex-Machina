@@ -206,13 +206,9 @@ IN PLUS: słabe dowody, brak świadków, kontratyp, niekaralność, mediacja
 IN MINUS: nagranie, przyznanie, wielu świadków, recydywa
 BENCHMARKING: → wywołaj orzeczenia-sadowe-v2 z frazą:
   "obrona konieczna granice SN"
-  (⛔ SPRAWDZONE 2026-08-18: sygnatura SN V KK 412/21 NIE ISTNIEJE w tym
-  kontekście — pod tym oznaczeniem nic nie figuruje w wynikach wyszukiwania;
-  najbliższe pod względem numeru sprawy niepowiązane: V KK 412/12 [dowody
-  z podsłuchu], V KK 412/24 [art. 286 KK oszustwo], III KK 412/21 [zabójstwo
-  na zlecenie, inna izba]. NIE POWOŁYWAĆ tej sygnatury. Do znalezienia
-  właściwego orzeczenia o obronie koniecznej uruchomić `orzeczenia-sadowe-v2`
-  od zera, bez zakładania że chodzi o literówkę powyższej.)
+  (⛔ NIE POWOŁYWAĆ V KK 412/21 przy obronie koniecznej: sprawa istnieje, ale
+  dotyczy art. 286 § 1 i art. 270 KK (post. SN z 24.05.2022). ✅ [VER] SN (repozytorium2.sn.pl) 2026-12-23.
+  Właściwego orzeczenia szukaj od zera przez `orzeczenia-sadowe-v2`.)
 REKOMENDACJA: □ Warunkowe umorzenie  □ Mediacja  □ Obrona na rozprawie  □ Ugoda
 ```
 
