@@ -6,7 +6,7 @@
 **Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 ## Akt prawny / źródło
-- Ustawa z 1.10.2024 o dochodach jednostek samorządu terytorialnego — t.j. Dz.U. 2026 poz. 1252 (udjst). Weszła 1.01.2025 i uchyliła ustawę z 13.11.2003 (art. 120); jej t.j. Dz.U. 2024 poz. 356 nie jest podstawą dla lat od 2025 — tylko dla rozliczeń za okresy wcześniejsze.
+- Ustawa z 1.10.2024 o dochodach jednostek samorządu terytorialnego — t.j. Dz.U. 2026 poz. 1252 (udjst). Weszła w życie 25.10.2024 (część przepisów 1.01.2025 — art. 121), dochody ustala od roku 2025; uchyliła ustawę z 13.11.2003 (art. 120); jej t.j. Dz.U. 2024 poz. 356 nie jest podstawą dla lat od 2025 — tylko dla rozliczeń za okresy wcześniejsze.
   ⛔ Poprzednia wersja modułu opisywała model z 2003 r. (udziały 39,34% PIT / 6,71% CIT, subwencja wyrównawcza/równoważąca/oświatowa) — nieaktualny od 2025.
 
 **Weryfikacja:** ELI (RZĄD 1) + informacja MF (art. 39) przed każdym cytowaniem kwot.
@@ -22,7 +22,7 @@
 | art. 23–30, 32 | potrzeby finansowe (w tym rozwojowe — art. 28) i korekta z tytułu zamożności (próg 120% — art. 32) → subwencja ogólna |
 | art. 39 | informacja MF o kwotach: do 15 października (projekt) i po ustawie budżetowej |
 | art. 40–41 | przekazywanie rat (PIT: 12 rat do 25. dnia, luty 2/13); gwarancja przy niższych wpływach |
-| art. 44 | dodatkowy udział 0,4 pkt proc. PIT przez 5 lat dla gminy powstałej z połączenia |
+| art. 44 | dodatkowy udział 0,4 pkt proc. PIT przez 5 lat dla gminy powstałej z połączenia na wniosek zainteresowanych rad gmin; przy dochodzie z PIT na mieszkańca poniżej średniej gmin — zwiększony (ust. 2); odpowiednio powiaty (ust. 5) |
 | art. 78b, 79–94 | przepisy przejściowe na 2025 i 2026 — sprawdź przy sprawach z tych lat |
 
 Zmiana po t.j.: 2026/875 [OD 2027-01-01: 2026/875] — zakres w nagłówku i rejestrze.
@@ -31,7 +31,9 @@ Zmiana po t.j.: 2026/875 [OD 2027-01-01: 2026/875] — zakres w nagłówku i rej
 ## Zasady absolutne
 ```
 Zasada adekwatności (art. 167 Konstytucji): Zmiana zadań JST = zmiana dochodów
-Podatek od nieruchomości: Stawki uchwala rada gminy (max z rozp. RM — weryfikuj!)
+Podatek od nieruchomości: stawki uchwala rada gminy w granicach z art. 5 UPOL; górne granice na każdy rok ogłasza
+  minister finansów obwieszczeniem w Monitorze Polskim (art. 20 ust. 2 UPOL); brak uchwały = stawki z roku
+  poprzedniego (art. 20a UPOL)
 WPF: Wieloletnia Prognoza Finansowa — obowiązkowa dla gmin/powiatów/województw
 ```
 

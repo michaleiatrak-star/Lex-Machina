@@ -25,7 +25,8 @@ Cel: ochrona wierzyciela przed uszczupleniem przez dłużnika majątku nadające
      się do egzekucji
 
 Przesłanki (wszystkie łącznie):
-  [A] Wierzytelność wierzyciela wobec dłużnika istnieje
+  [A] Wierzytelność wierzyciela wobec dłużnika istnieje; wierzyciel PRZYSZŁY — gdy dłużnik działał w ZAMIARZE
+      pokrzywdzenia, a przy czynności odpłatnej osoba trzecia o tym zamiarze WIEDZIAŁA (art. 530 KC)
   [B] Dłużnik dokonał czynności prawnej z osobą trzecią
   [C] Czynność krzywdzi wierzycieli (art. 527 §2 KC: dłużnik stał się
       niewypłacalny lub pogłębił niewypłacalność)
@@ -35,6 +36,8 @@ Przesłanki (wszystkie łącznie):
 
 Domniemania odwracalne (dłużnik / os. trzecia musi obalić):
   → Czynność nieodpłatna → wiedza os. trzeciej BEZ ZNACZENIA — skarga nawet, gdy nie wiedziała i nie mogła się dowiedzieć (art. 528 KC; to nie domniemanie)
+  → Darowizna przy niewypłacalności dłużnika (istniejącej lub nią wywołanej) → domniemana świadomość pokrzywdzenia
+    po stronie DŁUŻNIKA (art. 529 KC)
   → Osoba bliska dłużnika → wiedza domniemana (art. 527 §3 KC)
   → Przedsiębiorca w stałym stosunku gosp. → wiedza domniemana (art. 527 §4 KC)
 
@@ -109,8 +112,8 @@ Skutek: bezskuteczność czynności wyłącznie wobec skarżącego wierzyciela
   § 2 KC).
   ⚠️ Orzeczenie NIE ma charakteru uchwały — NIE zamyka innych
   interpretacji. Istnieje starszy wyrok (sygn. II CSK 448/11, 12.04.2012
-  — potwierdzone niezależnie), wskazujący zaskarżenie PIERWSZEJ czynności
-  z udziałem osoby czwartej. Z ostrożności procesowej REKOMENDACJA:
+  — potwierdzone w SN 2026-12-23): także w pozwie przeciwko dalszemu nabywcy zaskarża się
+  czynność DŁUŻNIKA; bezskuteczność samej ostatniej czynności nie wystarcza do egzekucji. Z ostrożności procesowej REKOMENDACJA:
   żądaniem pozwu objąć zarówno czynność dłużnik-osoba trzecia, JAK I
   czynność osoba trzecia-osoba czwarta.
 ```

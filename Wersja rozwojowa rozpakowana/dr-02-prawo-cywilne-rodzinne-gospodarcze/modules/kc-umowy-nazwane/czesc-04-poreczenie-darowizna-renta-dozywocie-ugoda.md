@@ -34,7 +34,7 @@ Poręczenie konsumenta za dług przedsiębiorcy / kredyt: sprawdź także ustaw�
 | art. 898 | odwołanie **wykonanej** — **rażąca niewdzięczność**; zwrot wg bezpodstawnego wzbogacenia |
 | art. 899 | przebaczenie wyklucza; spadkobiercy — wąsko (§ 2); **termin: rok od dowiedzenia się o niewdzięczności** (§ 3) |
 | art. 900 | **odwołanie — oświadczenie obdarowanemu na piśmie** |
-| art. 901 | rozwiązanie darowizny nadmiernej osoby ubezwłasnowolnionej |
+| art. 901 | rozwiązanie nadmiernej darowizny dokonanej **przed** ubezwłasnowolnieniem — żąda przedstawiciel, najpóźniej w **2 lata** od wykonania (§ 2) |
 | art. 902 | nie odwołuje się darowizny czyniącej zadość obowiązkowi z zasad współżycia społecznego |
 | art. 902¹ i n. | przekazanie nieruchomości gminie / Skarbowi Państwa — odrębny tytuł |
 
@@ -54,11 +54,11 @@ Pozew o zwrot nieruchomości po odwołaniu: żądanie złożenia oświadczenia w
 | Przepis | Kwalifikator |
 |---|---|
 | art. 908 | za przeniesienie własności nieruchomości — dożywotnie utrzymanie (domownik, wyżywienie, mieszkanie, pielęgnacja, pogrzeb); forma: akt notarialny (art. 158) |
-| art. 910 | przeniesienie z jednoczesnym obciążeniem prawem dożywocia (prawo rzeczowe — wpis do KW); nabywca od zobowiązanego odpowiada osobiście |
+| art. 910 | przeniesienie z jednoczesnym obciążeniem prawem dożywocia (odpowiednio przepisy o ograniczonych prawach rzeczowych — wpis do KW); nabywca od zobowiązanego odpowiada osobiście, ale nie za świadczenia wymagalne, zanim nabył nieruchomość |
 | art. 911–912 | kilku dożywotników — zmniejszenie; **prawo niezbywalne** |
 | art. 913 | stosunki uniemożliwiające styczność → sąd zamienia na dożywotnią rentę; **rozwiązanie umowy — tylko w wypadkach wyjątkowych**, gdy dożywotnik jest zbywcą |
 | art. 914 | zbycie nieruchomości przez zobowiązanego → żądanie zamiany na rentę |
-| art. 916 | uprawniony do alimentów od dożywotnika — bezskuteczność, gdy dożywotnik stał się niewypłacalny |
+| art. 916 | uprawniony do alimentów od dożywotnika — bezskuteczność, gdy wskutek umowy dożywotnik stał się niewypłacalny; najpóźniej **5 lat** od daty umowy (§ 2) |
 
 ## 5. Ugoda (art. 917–918)
 

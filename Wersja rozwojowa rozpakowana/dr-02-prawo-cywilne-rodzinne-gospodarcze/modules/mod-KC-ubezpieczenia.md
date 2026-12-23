@@ -63,7 +63,9 @@ Szkoda osobowa (OC komunikacyjne):
 
 Termin na likwidację szkody:
   → 30 dni od zgłoszenia (podstawowy)
-  → 90 dni gdy wyjaśnienie okoliczności niemożliwe w 30 dni
+  → gdy wyjaśnienie w 30 dni niemożliwe: 14 dni od dnia, w którym przy należytej staranności było możliwe, najpóźniej
+    90 dni od zawiadomienia (dłużej tylko, gdy ustalenie zależy od postępowania karnego lub cywilnego);
+    bezsporną część i pisemne przyczyny zwłoki — zawsze w 30 dni (art. 14 ust. 2)
   ⚠️ Weryfikuj aktualne terminy w ustawie o ubezpieczeniach obowiązkowych w ELI (RZĄD 1).
 
 Termin przedawnienia roszczeń z OC: jak dla roszczenia wobec sprawcy (art. 819 § 3 KC) —
@@ -78,9 +80,9 @@ Termin przedawnienia roszczeń z OC: jak dla roszczenia wobec sprawcy (art. 819 
 ```
 Decyzja odmowna / zaniżona
   ↓
-Odwołanie do ubezpieczyciela (termin wskazany w decyzji lub OWU)
+Reklamacja do UBEZPIECZYCIELA (30 dni, sprawy skomplikowane 60; brak odpowiedzi — art. 8 ustawy o reklamacjach)
   ↓
-Reklamacja do Rzecznika Finansowego (RF):
+Wniosek o interwencję do Rzecznika Finansowego (RF) — klient będący osobą fizyczną:
   https://rf.gov.pl
   ↓ brak satysfakcji
 Pozew do sądu (właściwość: miejsce zamieszkania poszkodowanego lub sąd ogólny)
@@ -156,14 +158,16 @@ web_search: "Rzecznik Finansowy reklamacja ubezpieczenie rf.gov.pl"
 ACTIO DIRECTA (art. 822 §4 KC):
   → Poszkodowany może pozwać ubezpieczyciela sprawcy BEZPOŚREDNIO
   → Bez konieczności pozywania sprawcy
-  → Możliwe łączenie: ubezpieczyciel + sprawca jako pozwani solidarni
+  → Możliwe łączenie: ubezpieczyciel + sprawca jako pozwani, ale NIE solidarnie — brak podstawy z art. 369 KC;
+    żądaj zasądzenia z zastrzeżeniem, że spełnienie przez jednego zwalnia drugiego
 
 REGRES UBEZPIECZYCIELA (art. 43 ustawy o ubezpieczeniach obowiązkowych):
-  Ubezpieczyciel po wypłacie może żądać zwrotu od sprawcy gdy:
+  Ubezpieczyciel po wypłacie z OC ppm może żądać zwrotu od KIERUJĄCEGO, gdy:
   → Wyrządził szkodę umyślnie
   → Był w stanie po użyciu alkoholu/środków odurzających
   → Zbiegł z miejsca zdarzenia
-  → Nie posiadał uprawnień do prowadzenia pojazdu
+  → Wszedł w posiadanie pojazdu wskutek przestępstwa
+  → Nie posiadał uprawnień do prowadzenia pojazdu (poza ratowaniem życia lub mienia albo pościgiem bezpośrednio po przestępstwie)
   ⚠️ Weryfikuj aktualny katalog w ustawie o ubezpieczeniach obowiązkowych w ELI (RZĄD 1).
 ```
 
@@ -174,7 +178,8 @@ REGRES UBEZPIECZYCIELA (art. 43 ustawy o ubezpieczeniach obowiązkowych):
 ```
 Typowe wyłączenia w OWU AC (weryfikuj konkretną polisę!):
   → Umyślne działanie ubezpieczonego
-  → Rażące niedbalstwo (zależy od OWU — może być wyłączenie)
+  → Rażące niedbalstwo — wyłącza odszkodowanie z mocy ustawy, chyba że umowa/OWU stanowi inaczej albo zapłata
+    odpowiada względom słuszności (art. 827 § 1 KC)
   → Brak ważnego badania technicznego
   → Jazda bez prawa jazdy
   → Alkohol / środki odurzające
@@ -189,14 +194,16 @@ Typowe wyłączenia w OWU AC (weryfikuj konkretną polisę!):
 
 ```
 1. Zgłoszenie szkody do ubezpieczyciela
-   ↓ [30 dni na wypłatę lub odmowę; 90 dni max — weryfikuj w ustawie]
+   ↓ [30 dni; potem 14 dni od wyjaśnienia okoliczności — OC obowiązkowe najpóźniej 90 dni (art. 14 ustawy),
+      ubezpieczenia dobrowolne (AC, mienie, życie): art. 817 KC, bez limitu 90 dni]
 2. Decyzja → odmowa / zaniżenie / opóźnienie
    ↓
 3. Odwołanie wewnętrzne (30 dni na odpowiedź; 60 dni — złożone sprawy)
    → Obowiązkowe przed wnioskiem do Rzecznika Finansowego
    ↓
 4. Rzecznik Finansowy (rf.gov.pl) — BEZPŁATNE postępowanie interwencyjne
-   → Rekomendacja RF: zakład jest nią ZWIĄZANY (może odmówić — musi uzasadnić)
+   → Rzecznik może zwrócić się o ponowne rozpatrzenie sprawy — stanowisko NIE wiąże zakładu (art. 27 pkt 2 ustawy
+     o reklamacjach); postępowanie pozasądowe — odrębny, płatny wniosek (art. 35–38)
    ↓
 5. Pozew cywilny do sądu
    → SR do 100 000 zł / SO powyżej
@@ -259,7 +266,8 @@ Art. 831 KC — świadczenie NIE wchodzi do masy spadkowej, jeśli
   mają dostępu do tych środków, w przeciwieństwie do zwykłego spadku)
 Art. 833 KC — SAMOBÓJSTWO ubezpieczonego: zakład ubezpieczeń zwolniony
   z odpowiedzialności, JEŚLI nastąpiło w ciągu 2 LAT od zawarcia umowy
-  (karencja ustawowa) — po tym okresie zakład MUSI wypłacić świadczenie
+  (karencja ustawowa) — po tym okresie samobójstwo nie zwalnia zakładu ze świadczenia;
+  umowa lub OWU mogą SKRÓCIĆ termin, najwyżej do 6 miesięcy — sprawdź OWU
 ```
 
 ### Uposażony — mechanizm
@@ -269,7 +277,10 @@ Uposażony: osoba wskazana przez ubezpieczającego, otrzymuje świadczenie
   spadkobiercą ani członkiem rodziny
 Brak wskazania uposażonego / uposażony zmarł przed ubezpieczonym →
   świadczenie dla UPOSAŻONEGO ZASTĘPCZEGO (jeśli wskazany w umowie) →
-  w braku obu → wchodzi do MASY SPADKOWEJ na zasadach ogólnych
+  w braku obu → NAJBLIŻSZEJ RODZINIE ubezpieczonego w kolejności z OWU, chyba że
+  umówiono się inaczej (art. 832 § 2) — NIE wchodzi do masy spadkowej
+Wskazanie bezskuteczne także wtedy, gdy uposażony umyślnie przyczynił się do śmierci
+  ubezpieczonego (art. 832 § 1)
 Możliwość WIELU polis → uposażeni mogą otrzymać PODWÓJNE (lub więcej)
   świadczenie, jeśli ubezpieczony miał kilka niezależnych polis (np.
   grupowa w pracy + indywidualna) — każda wypłacana OSOBNO
@@ -311,8 +322,8 @@ eventum.com.pl — 7+ źródeł)
 ```
 Art. 824 §1 KC — suma ubezpieczenia stanowi GÓRNĄ GRANICĘ
   odpowiedzialności zakładu ubezpieczeń (o ile nie umówiono inaczej)
-Art. 824¹ §1 KC — odszkodowanie NIE MOŻE być wyższe niż FAKTYCZNIE
-  poniesiona szkoda (zasada odszkodowania, nie wzbogacenia)
+Art. 824¹ §1 KC — o ile nie umówiono się inaczej, odszkodowanie NIE MOŻE być wyższe
+  niż FAKTYCZNIE poniesiona szkoda (zasada odszkodowania, nie wzbogacenia)
 ```
 
 ### Niedoubezpieczenie i "zasada proporcji" — ⚠️ ZAGADNIENIE SPORNE

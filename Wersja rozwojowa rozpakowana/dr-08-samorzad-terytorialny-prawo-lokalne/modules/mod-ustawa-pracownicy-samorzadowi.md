@@ -8,8 +8,9 @@
 ## Akt prawny
 **Ustawa z 21.11.2008 r. o pracownikach samorządowych** (ELI DU/2008/1458)
 - Tekst jednolity: **Dz.U. 2024 poz. 1135** (obwieszczenie z 23.07.2024; ELI 2026-12-08: obowiązuje, brak zmian po t.j.).
-- Wynagrodzenia: rozp. RM z 25.10.2021 w sprawie wynagradzania pracowników samorządowych (Dz.U. 2021 poz. 1960),
-  zm. rozp. RM z 25.02.2026 (Dz.U. 2026 poz. 246; zmiana w mocy od 17.03.2026 wg ELI; okres stosowania stawek sprawdź w przepisach końcowych).
+- Wynagrodzenia: rozp. RM z 25.10.2021 w sprawie wynagradzania pracowników samorządowych (t.j. Dz.U. 2024 poz. 1638,
+  zm. Dz.U. 2025 poz. 702 i 1260 oraz Dz.U. 2026 poz. 246 — w mocy od 17.03.2026, a stawki dotyczą wynagrodzeń
+  należnych od 1.01.2026, § 2–3).
 
 **Brzmienie przepisów i kwoty zawsze z ELI (RZĄD 1), nie z tego modułu.**
 
@@ -43,7 +44,9 @@ art. 24 ust. 2 UPS   katalog: Konstytucja i prawo; zadania sumiennie, sprawnie, 
 art. 25 UPS          wykonywanie poleceń przełożonego; polecenie niezgodne z prawem/pomyłka -> informacja na piśmie,
                      wykonanie po pisemnym potwierdzeniu (z zawiadomieniem kierownika); odmowa, gdy prowadziłoby
                      do przestępstwa, wykroczenia lub niepowetowanych strat
-art. 30 UPS          zakaz zajęć sprzecznych/związanych z obowiązkami (stanowiska urzędnicze); naruszenie ->
+art. 30 UPS          stanowiska urzędnicze: zakaz zajęć pozostających w sprzeczności lub związanych z obowiązkami,
+                     wywołujących uzasadnione podejrzenie o stronniczość lub interesowność, oraz sprzecznych
+                     z obowiązkami z ustawy (nie każde dodatkowe zajęcie jest zakazane); naruszenie ->
                      rozwiązanie bez wypowiedzenia (art. 52 § 2 i 3 KP) lub odwołanie
 art. 43 UPS          w sprawach nieuregulowanych – Kodeks pracy; spory – sądy pracy
 ```
@@ -58,6 +61,9 @@ osoba wydająca decyzje administracyjne w imieniu wójta
 Komu składa (ust. 3): radny – przewodniczącemu rady; wójt i przewodniczący rady – wojewodzie; pozostali – wójtowi.
 Terminy (ust. 4–5): pierwsze – 30 dni od ślubowania / powołania / zatrudnienia; kolejne – do 30 kwietnia (stan na 31.12);
 radny i wójt także 2 miesiące przed końcem kadencji; pozostali także w dniu odwołania lub rozwiązania umowy.
+Uchybienie terminowi: wezwanie w 14 dni i dodatkowy termin 14 dni od doręczenia wezwania (ust. 5a); po jego upływie
+radny i wójt — wygaśnięcie mandatu, pozostali — utrata wynagrodzenia do dnia złożenia oraz odwołanie albo rozwiązanie
+umowy, równoznaczne z rozwiązaniem bez wypowiedzenia z art. 52 § 1 pkt 1 KP (art. 24k; powiat art. 25f, województwo art. 27f).
 USG: t.j. Dz.U. 2026 poz. 662; zmiany po t.j.: Dz.U. 2026 poz. 912 (od 31.07.2026), poz. 1273 (od 30.03.2027) – sprawdź w ELI.
 Powiat: art. 25c USP (t.j. Dz.U. 2025 poz. 1684) – m.in. członek zarządu, sekretarz, skarbnik, kierownik jednostki powiatu,
 osoba wydająca decyzje w imieniu starosty. Województwo: art. 27c USW (t.j. Dz.U. 2026 poz. 720) – analogicznie, w imieniu

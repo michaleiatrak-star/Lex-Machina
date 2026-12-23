@@ -28,8 +28,9 @@ Powiązane: premie termomodernizacyjne i deklaracje CEEB — `mod-ustawa-termomo
 
 ## Zasady absolutne
 ```
-Obowiązek:    Sprzedaż i najem — niewykonanie: kara grzywny za wykroczenie (art. 41 ust. 1 pkt 3)
-Uprawnienie:  Certyfikator — egzamin + wpis do rejestru (GUNB)
+Obowiązek:    Sprzedaż i najem — niewykonanie: kara grzywny za wykroczenie (art. 41 ust. 1 pkt 3);
+              wyjątki w art. 3 ust. 4 (m.in. zabytki, wolnostojące poniżej 50 m², mieszkalne używane do 4 miesięcy w roku)
+Uprawnienie:  bez egzaminu: studia albo uprawnienia budowlane z art. 17 pkt 3–4, pełna zdolność do czynności prawnych i niekaralność z pkt 2 oraz wpis do wykazu prowadzonego przez ministra właściwego ds. budownictwa (art. 18, 31)
 Ważność:      10 lat od sporządzenia; wcześniej wygasa po robotach zmieniających charakterystykę (art. 14)
 Nowe budynki: Obowiązek spełnienia wymagań EP (wskaźnik nieodnawialnej energii)
 ```
@@ -37,7 +38,7 @@ Nowe budynki: Obowiązek spełnienia wymagań EP (wskaźnik nieodnawialnej energ
 ## Dyrektywa EPBD recast 2024 (nowe!)
 ```
 Dz.Urz. UE L 2024/1275 — wejście w życie 28.05.2024
-Transpozycja: Polska ma czas do 29.05.2026
+Transpozycja: termin minął 29.05.2026 (art. 35 dyrektywy)
 Kluczowe: Klasy A-G na europejskiej skali; plan renowacji budynków; MEPS (min. standardy)
 ```
 

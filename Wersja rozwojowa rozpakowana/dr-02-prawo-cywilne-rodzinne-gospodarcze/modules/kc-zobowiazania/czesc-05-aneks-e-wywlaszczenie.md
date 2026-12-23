@@ -40,15 +40,15 @@ WIELOŚĆ SPECUSTAW — KAŻDA Z WŁASNYMI ZASADAMI (⚠️ NIE ISTNIEJE JEDNA,
      terminie 30 dni od ostateczności decyzji lokalizacyjnej, a przy rygorze natychmiastowej
      wykonalności — 60 dni od jego nadania (art. 59a)
   4) Podstawą jest WYCENA rzeczoznawcy majątkowego
-  5) BONUS za niezwłoczne wydanie nieruchomości: dodatkowe **5%** jej wartości (specustawa
-     drogowa i przeciwpowodziowa; w innych ustawach — sprawdź odrębnie)
+  5) BONUS za niezwłoczne wydanie nieruchomości, najpóźniej w 30 dni od zdarzenia wskazanego w ustawie:
+     dodatkowe **5%** jej wartości (specustawa drogowa, przeciwpowodziowa i CPK)
 
 ⭐ ZALICZKI — ISTOTNE RÓŻNICE MIĘDZY SPECUSTAWAMI (⚠️ brak
   jednolitego standardu, każda inwestycja ma WŁASNE zasady):
-  → Specustawa DROGOWA: zaliczka **70%** ustalonej kwoty, NA WNIOSEK
-    KAŻDEGO wywłaszczonego
-  → Specustawa PRZECIWPOWODZIOWA: tekst jednolity 2026/104 nie zawiera przepisu o zaliczce —
-    wcześniejszy zapis „100% przy odwołaniu” usunięty jako niepotwierdzony
+  → Specustawa DROGOWA: zaliczka **70%** odszkodowania ustalonego w I instancji, na wniosek, w 30 dni —
+    TYLKO gdy decyzji ZRID nadano rygor natychmiastowej wykonalności (art. 12 ust. 4g i 5a)
+  → Specustawa PRZECIWPOWODZIOWA: strona odwołująca się od decyzji o odszkodowaniu dostaje na
+    wniosek CAŁĄ kwotę z tej decyzji, bez wpływu na postępowanie odwoławcze (art. 21 ust. 11)
   → Ustawa o CPK: zaliczka **85%** odszkodowania ustalonego w I instancji, na wniosek KAŻDEJ
     osoby uprawnionej skierowany do Spółki Celowej, wypłata w 30 dni; nie ogranicza się do
     nieruchomości zabudowanych (art. 59a ust. 3)
@@ -63,12 +63,12 @@ CO PODLEGA ODSZKODOWANIU (część zabudowań/przedmiotów spornych):
     nim NIEKONIECZNIE; wiata NIE jest trwale związana, CHYBA że
     zakotwiona na fundamencie; rośliny w GRUNCIE = trwale związane,
     W DONICACH = nie
-  → JEŚLI nowe urządzenia/instalacje UNIEMOŻLIWIAJĄ właścicielowi
-    DALSZE prawidłowe korzystanie z RESZTY nieruchomości (część NIE
-    objęta wywłaszczeniem) w DOTYCHCZASOWY sposób — MOŻE on ŻĄDAĆ,
-    by zarządca drogi/inwestor NABYŁ od niego CAŁĄ nieruchomość (lub
-    prawo użytkowania wieczystego) NA WŁASNOŚĆ Skarbu Państwa, W
-    DRODZE UMOWY
+  → Wywłaszczenie CZĘŚCI, a reszta nie nadaje się do prawidłowego
+    wykorzystania na dotychczasowe cele → właściciel/użytkownik wieczysty
+    MOŻE ŻĄDAĆ nabycia TEJ POZOSTAŁEJ CZĘŚCI (art. 113 ust. 3 UGN; art. 13
+    ust. 3 specustawy drogowej; art. 23 ust. 2 przeciwpowodziowej)
+  → Nabycia CAŁEJ nieruchomości można żądać w innym trybie: przy
+    ograniczeniu korzystania pod przewody i urządzenia (art. 124 ust. 5 UGN)
 
 REALNY, UDOKUMENTOWANY PRZYKŁAD (zbiornik Kamieniec Ząbkowicki):
   na etapie, gdy JESZCZE NIE ISTNIEJE oficjalny projekt inwestycji z

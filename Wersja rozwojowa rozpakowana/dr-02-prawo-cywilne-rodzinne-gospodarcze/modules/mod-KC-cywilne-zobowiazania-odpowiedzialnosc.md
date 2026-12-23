@@ -76,10 +76,10 @@ Delikt i kontrakt (dwa reżimy odpowiedzialności), kara umowna i miarkowanie, b
 | Art. KC | Podmiot odpowiedzialny | Zasada |
 |---|---|---|
 | art. 435 | Przedsiębiorstwo wprawiane w ruch siłami przyrody | Ryzyko — bez winy |
-| art. 436 §1 | Posiadacz mechanicznego środka komunikacji | Ryzyko — bez winy |
-| art. 436 §2 | Zderzenie dwóch pojazdów | Wina wzajemna |
+| art. 436 §1 | Samoistny posiadacz mechanicznego środka komunikacji (oddany w posiadanie zależne — posiadacz zależny) | Ryzyko — bez winy |
+| art. 436 §2 | Zderzenie pojazdów — roszczenia między ich posiadaczami; szkoda osoby przewożonej z grzeczności | Zasady ogólne: **wina** (art. 415); osoby trzecie — nadal ryzyko (§ 1) |
 | art. 433 | Wyrzucenie/wylanie/spadnięcie z pomieszczenia | Ryzyko |
-| art. 430 | Zwierzchnik za podwładnego (błąd lekarski, wypadek przy pracy) | Ryzyko |
+| art. 430 | Zwierzchnik za podwładnego (błąd lekarski, wypadek przy pracy) | Ryzyko zwierzchnika, ale powód wykazuje **winę podwładnego** |
 
 ⭐ DODANE 2026-07-30 (na żądanie użytkownika) — ART. 435 KC W
 KONTEKŚCIE "CZYSTEGO NIESZCZĘŚLIWEGO WYPADKU" (np. awaria maszyny,
@@ -116,10 +116,9 @@ TRZY, ZAMKNIĘTE PRZESŁANKI EGZONERACYJNE (jedyny sposób na
   maszyny, która jest ELEMENTEM ruchu przedsiębiorstwa (nie zewnętrzną
   ingerencją), z DEFINICJI wyklucza powołanie się na siłę wyższą
 
-CIĘŻAR DOWODU: to PRZEDSIĘBIORCA musi udowodnić, że NIE prowadzi
-  działalności "wprawianej w ruch siłami przyrody" (jeśli chce
-  wyłączyć ten reżim) LUB że zachodzi jedna z 3 przesłanek
-  egzoneracyjnych — DOMNIEMANIE działa NA NIEKORZYŚĆ przedsiębiorcy
+CIĘŻAR DOWODU: POSZKODOWANY wykazuje, że przedsiębiorstwo jest
+  wprawiane w ruch siłami przyrody, szkodę i jej związek z ruchem
+  (art. 6 KC); PRZEDSIĘBIORCA — jedną z 3 przesłanek egzoneracyjnych
 
 ZAKRES PODMIOTOWY: dotyczy przedsiębiorstw, których funkcjonowanie
   jest UZALEŻNIONE od maszyn/urządzeń wykorzystujących siły przyrody

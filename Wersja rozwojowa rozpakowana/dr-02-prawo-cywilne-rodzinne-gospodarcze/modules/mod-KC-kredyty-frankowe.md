@@ -31,6 +31,10 @@ PODSTAWA PRAWNA:
   → Dyrektywa 93/13/EWG z dnia 5 kwietnia 1993 r.
   → Orzecznictwo TSUE: C-260/18 (Dziubak), C-80/21, C-81/21, C-82/21
   → Uchwała SN z 7.05.2021 r. III CZP 6/21 (zasada prawna): teoria dwóch kondykcji
+  → Uchwała pełnego składu Izby Cywilnej SN z 25.04.2024 r. III CZP 25/22: bez wiążącego kursu umowa
+    nie wiąże także w pozostałym zakresie (pkt 2); przedawnienie roszczenia banku biegnie co do zasady
+    od dnia następującego po zakwestionowaniu umowy wobec banku (pkt 4); brak wynagrodzenia za
+    korzystanie ze środków dla obu stron (pkt 5); pkt 3 (samodzielne roszczenia) — zob. niżej C-396/24
   → Wyrok TSUE C-520/21 (2023): bank NIE ma prawa do wynagrodzenia za korzystanie z kapitału
   → Wyrok TSUE C-396/24 (19.06.2025): art. 7 ust. 1 dyrektywy 93/13 stoi na przeszkodzie orzecznictwu,
     według którego bank żąda zwrotu CAŁEJ nominalnej kwoty kredytu niezależnie od spłat konsumenta;
@@ -48,7 +52,8 @@ DWA TRYBY ROSZCZENIA KONSUMENTA:
 
   2. ODFRANKOWIENIE (odwalutowanie):
      → Usunięcie klauzuli przeliczeniowej, dalsze wykonywanie jako PLN + LIBOR/SARON
-     → Rzadziej stosowane po 2021 — konsumenci preferują unieważnienie
+     → Sprzeczne z III CZP 25/22 pkt 2 (bez wiążącego kursu umowa nie wiąże w pozostałym zakresie) — żądanie
+       co najwyżej ewentualne
 
 INTAKE frankowy:
   □ Typ kredytu: indeksowany (PLN, spłata w CHF) vs denominowany (CHF, wypłata w PLN)?
@@ -56,7 +61,8 @@ INTAKE frankowy:
   □ Ile rat zapłacono? Jakie saldo zadłużenia?
   □ Czy bank już pozywa? → pilny termin odpowiedzi
   □ Mediacja z bankiem zakończona? → ABE, Rzecznik Finansowy
-  □ Termin przedawnienia roszczeń banku: weryfikuj TSUE i uchwały SN
+  □ Kiedy konsument zakwestionował umowę wobec banku (reklamacja, pozew)? → początek przedawnienia
+    roszczenia banku (III CZP 25/22 pkt 4)
 
 TERMIN PRZEDAWNIENIA (weryfikuj — zmieniane przez TSUE):
   → Roszczenia konsumenta vs banku: 6 lat (art. 118 KC); dla roszczeń powstałych przed
@@ -70,7 +76,9 @@ PROCEDURA:
     ustawy Dz.U. 2023 poz. 614 — przez 5 lat od 15.04.2023; przelew wierzytelności nie zmienia
     właściwości, ust. 2); od 7.08.2026 przy braku miejsca zamieszkania w Polsce — ostatnie miejsce
     zamieszkania w Polsce (zd. 2 dodane art. 15 Dz.U. 2026 poz. 985)
-  → Zabezpieczenie: wniosek o zawieszenie obowiązku spłat rat w toku procesu
+  → Raty w toku procesu: kredyt w CHF — wstrzymane z mocy prawa od doręczenia bankowi pozwu konsumenta
+    (art. 3 ust. 1 Dz.U. 2026 poz. 985), wniosek o takie zabezpieczenie zostaje w aktach bez dalszych
+    czynności (ust. 5); wniosek o zabezpieczenie składaj tylko przy kredycie w innej walucie
   → Rejestr klauzul niedozwolonych: https://uokik.gov.pl
 ```
 

@@ -97,10 +97,14 @@ PROCEDURA (skrócona względem zwykłego MPZP):
      1.07.2026; wcześniej 3 dni robocze). (KOREKTA 2026-12-16: było
      „sprawdza wymogi formalne … z 3 do 14 dni roboczych”; DU/2026/781
      art. 1 pkt 8 lit. c; wnioski sprzed 1.07.2026 — art. 10 ust. 3 tej ustawy)
+  2a. Rada gminy MOŻE wyrazić zgodę na przystąpienie (art. 37ec ust. 1); bez
+     zgody procedura nie rusza (wyjątek: ZPI tylko dla OZE innych niż
+     elektrownie wiatrowe — ust. 6 pkt 1).
   3. NEGOCJACJE z inwestorem nad treścią UMOWY URBANISTYCZNEJ — organ
      MOŻE odstąpić od negocjacji w każdej chwili, informując radę gminy.
   4. Równoległe (nie sekwencyjne, jak w zwykłym MPZP) opiniowanie,
-     uzgadnianie i KONSULTACJE SPOŁECZNE — ⭐ TYLKO 21 dni minimum,
+     uzgadnianie i KONSULTACJE SPOŁECZNE — ⭐ TYLKO 21 dni minimum
+     (inwestycja główna wyłącznie OZE innych niż wiatrowe: 14 dni, ust. 6),
      dopuszczalne OGRANICZENIE formy konsultacji do samego ZBIERANIA
      UWAG (bez obowiązkowych spotkań/wysłuchań publicznych).
   5. 14 dni na wprowadzenie zmian z uwag/uzgodnień/konsultacji.
@@ -171,8 +175,9 @@ Główne, UDOKUMENTOWANE wzorce:
 3) ⭐⭐ SKRÓCONE/OGRANICZONE KONSULTACJE SPOŁECZNE — PRAWNIE DOPUSZCZONA
    LUKA, dodatkowo NADUŻYWANA w praktyce: ustawa SAMA dopuszcza
    ograniczenie formy konsultacji do zbierania uwag (bez spotkań) i
-   zaledwie 21-dniowy termin — znacznie krótszy i płytszy niż pełna
-   procedura MPZP z obowiązkowym wyłożeniem i dyskusją publiczną.
+   zaledwie 21-dniowy termin — krótszy i płytszy niż procedura MPZP:
+   zbieranie uwag co najmniej 28 dni (art. 8j pkt 1) oraz co najmniej
+   dwie dalsze formy konsultacji (art. 8i ust. 2).
    UDOKUMENTOWANE nadużycie WYKRACZAJĄCE poza tę już wąską ramę:
    "niewłaściwe godziny konsultacji społecznych, co ograniczało
    możliwość partycypacji społecznych" — gminy ustawiające konsultacje
@@ -284,10 +289,13 @@ MPZP (Miejscowy Plan Zagospodarowania Przestrzennego):
 
 WZ (Warunki Zabudowy):
   → Decyzja administracyjna (gdy brak MPZP dla obszaru)
+  → NIE dla: handlu wielkopowierzchniowego i większych OZE poza budynkiem — tylko plan miejscowy (art. 14 ust. 6a)
   → Wniosek złożony od 1.09.2026: WZ tylko w gminie z planem ogólnym
     (art. 59 ust. 3–4 ustawy 2023/1688 w brzmieniu DU/2026/781; nie dotyczy
     terenów zamkniętych)
-  → Wydaje: wójt/burmistrz/prezydent
+  → Wydaje: wójt/burmistrz/prezydent (tereny zamknięte: wojewoda — art. 60 ust. 3)
+  → Termin 90 dni (21 dni dla obiektu z art. 29 ust. 1 pkt 1a Prawa budowlanego, 65 dni dla biogazowni; art. 64 ust. 1 pkt 1) —
+    do 31.12.2026 nie biegnie, liczony na nowo od 1.01.2027 (art. 6 ustawy DU/2025/1668)
   → Odwołanie: SKO (14 dni) → WSA (30 dni od decyzji SKO)
   → Ważność: wygasa po 5 latach od dnia, w którym stała się prawomocna (art. 64c); warunek obszaru uzupełnienia zabudowy — art. 61 ust. 1 pkt 1a
     Art. 64c NIE dotyczy WZ prawomocnych przed 1.01.2026 ani wydanych
@@ -315,6 +323,8 @@ RENTA PLANISTYCZNA (art. 36 ust. 4 u.p.z.p. — weryfikuj w ELI (RZĄD 1)):
   → Gdy wartość nieruchomości wzrosła wskutek uchwalenia / zmiany MPZP
   → Gmina może pobrać jednorazową opłatę przy zbyciu nieruchomości
   → Stawka: określona w MPZP (max 30%)
+  → Ustala: wójt decyzją (art. 37 ust. 6) → odwołanie do SKO; nie pobiera się przy nieodpłatnym przekazaniu gospodarstwa
+    rolnego następcy (art. 36 ust. 4a); umowa urbanistyczna może z niej zwolnić (art. 37ed ust. 3 pkt 2)
   → Opłata, gdy zbycie nastąpi w ciągu 5 lat od dnia, w którym plan (zmiana)
     stał się obowiązujący (art. 37 ust. 3–4) (KOREKTA 2026-12-16: było
     „Termin gminy na pobranie: 5 lat od daty nabycia”; t.j. 2026/538)
@@ -322,7 +332,11 @@ RENTA PLANISTYCZNA (art. 36 ust. 4 u.p.z.p. — weryfikuj w ELI (RZĄD 1)):
 ODSZKODOWANIE (art. 36 ust. 1–3 u.p.z.p. — weryfikuj w ELI (RZĄD 1)):
   → Gdy wskutek zmiany MPZP korzystanie z nieruchomości stało się niemożliwe
     lub istotnie ograniczone
-  → Żądanie: odszkodowanie LUB wykup LUB zamiana nieruchomości
+  → Żądanie: odszkodowanie za rzeczywistą szkodę ALBO wykup; nieruchomość zamienną może zaoferować gmina (ust. 2)
+  → Nie przysługuje, gdy ograniczenie wynika z przepisów odrębnych, uwarunkowań powodziowych albo cudzej decyzji
+    o inwestycji celu publicznego (ust. 1a)
+  → Zbycie po obniżonej wartości: odszkodowanie równe obniżeniu (ust. 3)
+  → Spory rozstrzyga sąd powszechny (art. 37 ust. 10), nie SKO/WSA; wykonanie: 6 miesięcy od wniosku (art. 37 ust. 9)
   → Termin 5 lat od dnia, w którym plan (zmiana) stał się obowiązujący —
     ustawowo tylko dla roszczenia z art. 36 ust. 3 (art. 37 ust. 3)
     (KOREKTA 2026-12-16: było „5 lat od uchwalenia planu”; t.j. 2026/538)

@@ -37,7 +37,9 @@ Zarządzanie kryzysowe na szczeblu gminnym, powiatowym i wojewódzkim: centrum z
 □ Kierowanie działaniami w zakresie zarządzania kryzysowego na terenie gminy
 □ Wydawanie poleceń kierownikom gminnych jednostek organizacyjnych
 □ Może wnioskować o pomoc wojska i policji do Wojewody
-□ Centrum Zarządzania Kryzysowego gminy (przy dużych gminach)
+□ Gminny zespół zarządzania kryzysowego — organ pomocniczy powoływany przez wójta (art. 19 ust. 4);
+  gminne centrum zarządzania kryzysowego — fakultatywne (art. 20 ust. 2), ale całodobowe alarmowanie
+  zespołu, a w sytuacji kryzysowej całodobowy dyżur, są obowiązkowe (art. 20 ust. 1 pkt 1)
 □ Plany zarządzania kryzysowego gminy (zm. Dz.U. 2026 poz. 815, od 4.07.2026):
     „planach zarządzania kryzysowego – należy przez to rozumieć plany
     zarządzania ryzykiem oraz plany reagowania kryzysowego” (art. 3 pkt 16)
@@ -59,9 +61,14 @@ Zarządzanie kryzysowe na szczeblu gminnym, powiatowym i wojewódzkim: centrum z
 ```
 Obowiązki osób fizycznych i podmiotów:
   → Świadczenia osobiste i rzeczowe na potrzeby obrony (rekwizycja)
-  → Decyzja wójta / burmistrza / starosty / Wojewody
-  → Odszkodowanie za rekwizycję: weryfikuj przepisy w ELI (RZĄD 1)
-  → Zaskarżenie: KPA → SKO → WSA
+  → Podstawa: ustawa o obronie Ojczyzny (t.j. Dz.U. 2026 poz. 1730), art. 618–641
+  → Decyzja: wyłącznie wójt (burmistrz, prezydent miasta) na wniosek uprawnionych organów i jednostek
+    (art. 620, 621, 630, 640); starosta i wojewoda decyzji nie wydają
+  → Należności: ryczałt godzinowy albo utracone wynagrodzenie (art. 622), ryczałt za używanie rzeczy (art. 634);
+    szkoda w przedmiocie świadczenia: roszczenie do biorącego przedawnia się po roku od zwrotu (art. 633)
+  → Zaskarżenie: odwołanie do WOJEWODY (nie SKO): 7 dni od decyzji o nałożeniu świadczenia osobistego
+    (art. 620 ust. 3, rygor natychmiastowej wykonalności), 14 dni od decyzji o przeznaczeniu osoby lub rzeczy
+    (art. 621 ust. 4, art. 630 ust. 4); od wezwania odwołania nie ma (art. 621 ust. 8, art. 631 ust. 3); dalej WSA
 ```
 
 ---

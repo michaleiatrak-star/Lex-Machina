@@ -44,11 +44,12 @@ Plan Ogólny Gminy (POG):  ZASTAPIL Studium Uwarunkowan i Kierunkow Zagospodarow
             w ciągu roku pokazuje, że kolejne przesunięcie jest możliwe.
   Zawartosc: Strefy planistyczne (zamknięty katalog 13 stref — art. 13c ust. 2; KOREKTA 2026-12-16: było „min. 13 typow”), zasady ograniczen
   
-Miejscowy Plan Ogólny (MPZP): Bez zmian (akt pr. miejscowego)
-Miejscowy Plan Zagospodarowania Przestrzennego (MPZP): Jak dotad
+Miejscowy Plan Zagospodarowania Przestrzennego (MPZP): akt prawa miejscowego (art. 14 ust. 8); po reformie musi być
+  zgodny z planem ogólnym (art. 20 ust. 1 i 3), a wyłożenie i dyskusję zastąpiły konsultacje społeczne (art. 8i–8k, 17 pkt 11–13)
 
 Nowe: Zintegrowany Plan Inwestycyjny (ZPI, art. 37ea–37eg; od 24.09.2023). Specustawa 'lex deweloper' (DU/2018/1496) wygasła 1.09.2026 (art. 59 tej ustawy w brzmieniu DU/2026/781; ELI) (KOREKTA 2026-12-16: było „Zastąpił specustawa 'lex deweloper'”)
-  ZPI: Inicjuje deweloper + gmina -> uchwala rady gminy po negocjacjach
+  ZPI: wniosek inwestora (art. 37ea ust. 1) -> zgoda rady na przystąpienie (art. 37ec ust. 1) -> negocjacje, umowa urbanistyczna
+  w formie aktu notarialnego (art. 37ed ust. 9) -> uchwala rady gminy
   Zawartosc: Warunki inwestycji + zobowiązania dewelopera (infrastruktura, mieszkania)
 ```
 
@@ -57,7 +58,8 @@ Nowe: Zintegrowany Plan Inwestycyjny (ZPI, art. 37ea–37eg; od 24.09.2023). Spe
 WZ możliwe: na wniosek złożony od 1.09.2026 tylko w gminie z POG (art. 59 ust. 3 ustawy 2023/1688 w brzmieniu 2026/781); teren w obszarze uzupełnienia zabudowy z POG (art. 61 ust. 1 pkt 1a; wyjątki ust. 1a, 3); sprawy wszczęte przed utratą mocy studium — bez pkt 1a (art. 59 ust. 2 ustawy 2023/1688) (KOREKTA 2026-12-16: było „Tylko jesli POG danej gminy uchwala taka możliwość (strefa uzupelnienia zabudowy)”)
 WZ termin:  wygasa po 5 latach od uprawomocnienia (art. 64c); obszar uzupełnienia zabudowy — art. 61 ust. 1 pkt 1a
             art. 64c nie dotyczy WZ prawomocnych przed 1.01.2026 ani wydanych w sprawach wszczętych przed 16.10.2025 (art. 62 ustawy 2023/1688 w brzmieniu DU/2025/1668) (KOREKTA 2026-12-16: brak przepisu przejściowego)
-WZ wygasniecie: Przy uchwaleniu MPZP obejmujacego teren
+WZ wygasniecie: organ stwierdza wygaśnięcie (art. 65), gdy uchwalono MPZP o ustaleniach INNYCH niż w decyzji (nie, gdy jest ostateczne
+            pozwolenie na budowę albo skuteczne zgłoszenie — ust. 2) lub gdy inny wnioskodawca uzyskał pozwolenie na budowę
 ```
 
 ## Uchwała krajobrazowa (reklamowa) — art. 37a–37e

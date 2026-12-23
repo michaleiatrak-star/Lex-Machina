@@ -18,7 +18,9 @@ wymeldowania NIŻEJ, ta sama tematyka od strony "wejścia", nie
 "wyjścia")
 
 ```
-PODSTAWA: ustawa z 24.09.2010 o ewidencji ludności, art. 24/27/28/33
+PODSTAWA: ustawa z 24.09.2010 o ewidencji ludności (t.j. Dz.U. 2026 poz. 384),
+  art. 24/25/27/28/33/35/41; pobyt CZASOWY obywatela polskiego podlega
+  meldunkowi dopiero, gdy trwa ponad 3 miesiące (art. 25 ust. 4)
 
 OBOWIĄZEK I TERMIN: KAŻDA osoba przebywająca w Polsce (obywatel PL
   lub cudzoziemiec z UE/EFTA/Szwajcarii) musi zameldować się
@@ -33,8 +35,8 @@ OBOWIĄZEK I TERMIN: KAŻDA osoba przebywająca w Polsce (obywatel PL
 
 ⭐⭐ KLUCZOWA ASYMETRIA — KTO MOŻE ZAMELDOWAĆ KOGO (odpowiedź na
   pytanie "czy zameldowanie wymaga zgody właściciela"):
-  → WŁAŚCICIEL: najszersze uprawnienia — może zameldować SIEBIE i
-    DOWOLNĄ inną osobę, BEZ ograniczeń pokrewieństwa
+  → WŁAŚCICIEL: melduje SIEBIE i potwierdza pobyt DOWOLNEJ osoby, która
+    faktycznie mieszka w lokalu, bez ograniczeń pokrewieństwa
   → NAJEMCA: może zameldować SIEBIE SAMEGO na podstawie SAMEJ umowy
     najmu — ⚠️ ZGODA WŁAŚCICIELA DO WŁASNEGO ZAMELDOWANIA NAJEMCY
     NIE JEST WYMAGANA (wystarczy sama umowa jako dokument
@@ -42,10 +44,11 @@ OBOWIĄZEK I TERMIN: KAŻDA osoba przebywająca w Polsce (obywatel PL
     umowa najmu (np. umowa na 12 miesięcy = zameldowanie na pobyt
     czasowy na rok, WYGASA automatycznie z końcem tego okresu, BEZ
     odrębnej procedury wymeldowania)
-  → ABY najemca zameldował KOGOŚ INNEGO (np. członka rodziny,
-    partnera) — WYMAGANA jest PISEMNA ZGODA WŁAŚCICIELA lokalu —
-    TU zgoda JEST konieczna, w przeciwieństwie do zameldowania
-    samego najemcy
+  → Osoba BEZ własnego tytułu (np. partner, członek rodziny najemcy):
+    potrzebne POTWIERDZENIE POBYTU właściciela ALBO innego podmiotu z
+    tytułem prawnym do lokalu — może nim być NAJEMCA (art. 28 ust. 2);
+    ustawa meldunkowa nie wymaga dodatkowej zgody właściciela, ale umowa
+    najmu może ograniczać wprowadzanie innych osób
   → PEŁNOMOCNIK: może dokonać zameldowania W IMIENIU osoby
     zameldowanej LUB w imieniu osoby potwierdzającej pobyt
     (właściciela), na podstawie PISEMNEGO pełnomocnictwa
@@ -54,8 +57,8 @@ OBOWIĄZEK I TERMIN: KAŻDA osoba przebywająca w Polsce (obywatel PL
 DOKUMENTY: dowód osobisty/paszport + formularz zgłoszenia + DOKUMENT
   POTWIERDZAJĄCY TYTUŁ PRAWNY do lokalu (akt notarialny, umowa
   najmu, umowa użyczenia) — POTWIERDZENIE POBYTU przez
-  właściciela/uprawnionego: czytelny podpis z datą (na formularzu
-  LUB dokumencie odrębnym) — BEZ OBOWIĄZKU osobistego stawiennictwa
+  właściciela/uprawnionego: podpis na formularzu (wersja papierowa) albo
+  załączone oświadczenie elektroniczne, z dokumentem tytułu prawnego — BEZ OBOWIĄZKU osobistego stawiennictwa
   właściciela w urzędzie
 
 KOSZT: SAMO zameldowanie jest BEZPŁATNE — opłata pojawia się

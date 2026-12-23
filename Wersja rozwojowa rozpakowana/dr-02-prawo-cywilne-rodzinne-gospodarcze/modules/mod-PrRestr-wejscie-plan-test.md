@@ -53,7 +53,7 @@
 ## B. Podstawy otwarcia (art. 6–8)
 
 - **Art. 6:** postępowanie wobec dłużnika **niewypłacalnego** lub **zagrożonego niewypłacalnością** (ust. 1); niewypłacalność — **jak w PrUp** (ust. 2); zagrożenie — sytuacja ekonomiczna wskazuje, że **w niedługim czasie może stać się niewypłacalny** (ust. 3).
-- **Art. 7:** wszczęcie na **wniosek restrukturyzacyjny dłużnika**, o ile ustawa nie stanowi inaczej (np. art. 283 — sanacja na wniosek kuratora lub wierzyciela osoby prawnej) (ust. 1); wniosek restrukturyzacyjny = wniosek o **otwarcie** postępowania albo o **zatwierdzenie układu** w PZU (ust. 2); **obwieszczenia**: zarządzenie o wpisaniu wniosku dłużnika do repertorium, prawomocny zwrot, odrzucenie, oddalenie, umorzenie (ust. 3) — wpis do repertorium uruchamia m.in. ochronę z art. 256 ust. 1.
+- **Art. 7:** wszczęcie na **wniosek restrukturyzacyjny dłużnika**, o ile ustawa nie stanowi inaczej (np. art. 283 — sanacja na wniosek kuratora osoby prawnej wpisanej do KRS albo wierzyciela osobistego NIEWYPŁACALNEJ osoby prawnej) (ust. 1); wniosek restrukturyzacyjny = wniosek o **otwarcie** postępowania albo o **zatwierdzenie układu** w PZU (ust. 2); **obwieszczenia**: zarządzenie o wpisaniu wniosku dłużnika do repertorium, prawomocny zwrot, odrzucenie, oddalenie, umorzenie (ust. 3) — od OBWIESZCZENIA zarządzenia o wpisaniu wniosku o otwarcie PPU działa ochrona umów z art. 256 ust. 1 (w PZU ochronę daje dopiero obwieszczenie z art. 226a).
 - **Art. 8:** sąd **odmawia otwarcia**, gdy skutkiem byłoby **pokrzywdzenie wierzycieli** (ust. 1); w **PU i sanacji** także, gdy nie uprawdopodobniono **zdolności do bieżącego zaspokajania kosztów postępowania i zobowiązań po otwarciu** (ust. 2).
 
 ## C. Plan i test zaspokojenia (art. 9–10a)

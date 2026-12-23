@@ -18,7 +18,7 @@
   transponowanych, BEZ zmian merytorycznych; poz. 1668 — dot. planowania
   przestrzennego, poza zakresem treści tego modułu) — ŻADNA nie dotyka
   treści opisanej w module (koncesje, własność złóż, opłata
-  eksploatacyjna, art. 168 sankcja). Treść modułu POTWIERDZONA jako
+  eksploatacyjna, sankcja za wydobycie bez koncesji). Treść modułu POTWIERDZONA jako
   aktualna mimo zmiany numeru t.j.
 
 **Weryfikacja:** ELI (RZĄD 1) + MŚ przed każdym cytowaniem.
@@ -28,23 +28,25 @@ Reguluje poszukiwanie, rozpoznawanie i wydobywanie kopalin ze złóż, podziemne
 bezzbiornikowe magazynowanie substancji, podziemne składowanie odpadów, roboty
 geologiczne.
 
-Koncesje: wydawane przez Ministra Klimatu (kopaliny podstawowe: węgiel kamienny,
-brunatny, rudy metali, ropa, gaz) lub Starostę (kopaliny pospolite: piasek, żwir, glina)
-lub Marszałka Województwa.
+Koncesje (art. 22): minister właściwy ds. środowiska — kopaliny z art. 10 ust. 1 (m.in. węglowodory,
+węgiel, rudy metali), obszary morskie, magazynowanie i składowanie podziemne; starosta — wydobycie, gdy
+łącznie: złoże nieobjęte własnością górniczą do 2 ha, do 20 000 m³ rocznie, metoda odkrywkowa bez środków
+strzałowych (ust. 2); marszałek województwa — pozostałe wydobycie (ust. 4).
 
 ## Zasady absolutne
 ```
-Własność złóż:   Kopaliny podstawowe — własność Skarbu Państwa; kopaliny pospolite — właściciela gruntu
-Opłata eksploatacyjna: Zależna od wydobycia — weryfikuj rozp. RM
-Samowolne wydobycie:  Kara administracyjna (art. 168 p.g.g.) + przywrócenie do stanu poprzedniego
-Organ nadzoru:   Wyższy Urząd Górniczy (WUG) — nadzór nad bezpieczeństwem górniczym
+Własność złóż:   kopaliny z art. 10 ust. 1 oraz wody lecznicze, termalne i solanki (ust. 2) — własność górnicza Skarbu Państwa; pozostałe — właściciela gruntu (ust. 3)
+Opłata eksploatacyjna: stawka × ilość wydobytej kopaliny (art. 134); stawki w załączniku do ustawy, corocznie zmieniane obwieszczeniem w M.P. (art. 136); płatna za półrocze przed upływem miesiąca po nim, bez wezwania (art. 137)
+Samowolne wydobycie:  opłata podwyższona — 40-krotność stawki eksploatacyjnej × ilość wydobytej kopaliny (art. 140 ust. 3 pkt 3), decyzja organu nadzoru górniczego, na obszarach morskich ministra (ust. 2); odrębnie odpowiedzialność karna (art. 176) i za wykroczenie (art. 177). Art. 168 dotyczy nadzoru górniczego, nie sankcji
+Organ nadzoru:   dyrektor okręgowego urzędu górniczego (I instancja), Prezes Wyższego Urzędu Górniczego (art. 164)
 ```
 
 ## Inwestycje kluczowe — Dz.U. 2026 poz. 1709 [OD 2026-12-31]
 
-- art. 81 ust. 2 PrGG: zgłoszenie robót geologicznych najpóźniej 7 dni przed ich rozpoczęciem (forma i podpisy w przepisie);
+- art. 81 ust. 2 PrGG: zgłoszenie robót geologicznych najpóźniej 7 dni przed ich rozpoczęciem (forma i podpisy w przepisie; do 30.12.2026 — 14 dni);
   ust. 2a: przy rygorze natychmiastowej wykonalności decyzji zatwierdzającej projekt — zgłoszenie po decyzji, przed robotami, bez 7 dni.
-- art. 9 UKII: decyzje zatwierdzające projekt robót geologicznych dla inwestycji kluczowych podlegają natychmiastowemu wykonaniu.
+- art. 9 UKII: decyzje zatwierdzające projekt robót geologicznych dla inwestycji kluczowych, gdy dotyczą warunków z pkt 1–4
+  (geologiczno-inżynierskie i hydrogeologiczne), podlegają natychmiastowemu wykonaniu.
 
 ## Połącz z
 - dr-09-budownictwo-srodowisko-energia-transport/modules/mod-POS-prawo-ochrony-srodowiska.md (OOŚ przy wydobyciu)

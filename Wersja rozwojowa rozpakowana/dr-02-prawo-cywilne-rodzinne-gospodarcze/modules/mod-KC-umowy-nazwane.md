@@ -37,15 +37,15 @@ Inne moduły (nie powtarzaj):
 5. Zabezpieczenie cudzego długu osobiście → poręczenie (art. 876; pisemność pod rygorem nieważności).
 6. Nieodpłatne przysporzenie kosztem własnego majątku → darowizna (art. 888; art. 889 — wyłączenia).
 7. Produkty rolne jeszcze do wytworzenia w gospodarstwie producenta → kontraktacja (art. 613), nie sprzedaż/dostawa.
-8. Zmiana wierzyciela → przelew (art. 509, bez zgody dłużnika); zmiana dłużnika ze zwolnieniem → przejęcie długu (art. 519, zgoda + forma z art. 522); bez zwolnienia → przystąpienie do długu.
+8. Zmiana wierzyciela → przelew (art. 509, bez zgody dłużnika, chyba że sprzeciwia się ustawa, zastrzeżenie umowne albo właściwość zobowiązania); zmiana dłużnika ze zwolnieniem → przejęcie długu (art. 519, zgoda + forma z art. 522); bez zwolnienia → przystąpienie do długu.
 
 ## Formy szczególne (sprawdź przed redakcją)
 
 | Umowa | Forma | Przepis |
 |---|---|---|
 | poręczenie | pisemna pod rygorem nieważności (oświadczenie poręczyciela) | art. 876 § 2 |
-| darowizna | akt notarialny dla oświadczenia darczyńcy; konwalidacja przez spełnienie świadczenia | art. 890 § 1 |
-| dostawa, renta | „powinna być stwierdzona pismem” (forma dla celów dowodowych, art. 74) | art. 606, 903¹ |
+| darowizna | akt notarialny dla oświadczenia darczyńcy; konwalidacja przez spełnienie świadczenia — nie dotyczy nieruchomości i innych przedmiotów wymagających formy szczególnej dla obu stron | art. 890 § 1–2 |
+| dostawa, renta | „powinna być stwierdzona pismem” (forma dla celów dowodowych, art. 74; nie działa między przedsiębiorcami — § 4) | art. 606, 903¹ |
 | zastrzeżenie własności (rzecz wydana) | pismo; wobec wierzycieli kupującego — data pewna | art. 590 § 1 |
 | natychmiastowa wymagalność rat | na piśmie przy zawarciu umowy | art. 586 § 1 |
 | odwołanie darowizny | oświadczenie na piśmie | art. 900 |
