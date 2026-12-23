@@ -47,8 +47,8 @@ WNIOSEK: DOTYCZY WYŁĄCZNIE jednego WYROBU akcyzowego ALBO jednego
   samochodu OSOBOWEGO (NIE można łączyć WIELU wyrobów W jednym
   wniosku) — sam wniosek NIE PODLEGA opłacie, ale
   wnioskodawca pokrywa koszt badań lub analiz, na wezwanie z zaliczką
-  (art. 7f) (tak samo WIS — przepis o opłacie od wniosku, art. 42d VAT,
-  jest uchylony) — JEŚLI działa PEŁNOMOCNIK, wymagana OPŁATA skarbowa
+  (art. 7f) (tak samo WIS — od wniosku o nią także nie ma opłaty)
+  — JEŚLI działa PEŁNOMOCNIK, wymagana OPŁATA skarbowa
   OD pełnomocnictwa w wysokości 17 ZŁ (Z WYJĄTKIEM pełnomocnictwa
   OGÓLNEGO)
 

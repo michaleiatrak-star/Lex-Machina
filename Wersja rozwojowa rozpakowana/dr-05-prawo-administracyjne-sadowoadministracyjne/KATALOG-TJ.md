@@ -2,7 +2,7 @@
 
 <!-- mapy_tj:start -->
 
-## Obowiązujące teksty jednolite — DR-05 (444)
+## Obowiązujące teksty jednolite — DR-05 (445)
 
 Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite z ELI przypisane do tej dziedziny (nagłówki **Akt:** modułów oraz katalog ELI), w konwencji modułów. Indeks core-law (RAG) czyta ten plik; routing modułów — tylko MAPA-AKTOW. Brzmienie przepisu zawsze z ELI.
 
@@ -443,6 +443,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | UDIP — o dostępie do informacji publicznej | Dz.U. 2022 poz. 902 t.j.; zm. po t.j.: 2025/1844 od 2026-07-01 | mod-UDIP-dostep-informacji-publicznej, mod-JST-ustroj-samorzad-gminny-powiatowy-wojewodztwa, mod-UDP-strefy-platnego-parkowania, mod-akty-porzadkowe-bezpieczenstwo-lokalne, mod-dzienniki-urzedowe-BIP-publikacja, mod-kontrola-administracji-inspekcje, mod-lokalne-dane-publiczne-RODO-BIP, mod-procedury-JST-statuty-regulaminy, mod-zwiazki-metropolitalne | nagłówek modułu |
 | UDost — o zapewnianiu dostępności osobom ze szczególnymi potrzebami | Dz.U. 2024 poz. 1411 t.j.; zm. po t.j.: 2024/731 od 2025-06-28 | mod-ustawa-dostepnosc-niepelnosprawni, mod-PrBud-patodeweloperka-uzytkowanie-male-obiekty-ograniczenia, mod-PrBud-prawo-budowlane, mod-PrBud-uzupelnienie-pokrycia-2026, mod-ochrona-zabytkow-obiekty-uzytecznosci-publicznej, mod-ustawa-edukacja-specjalna-dostepnosc | nagłówek modułu |
 | UKP — o Karcie Polaka | Dz.U. 2026 poz. 76 t.j. | mod-ustawa-karta-polaka | nagłówek modułu |
+| UOchr — o udzielaniu cudzoziemcom ochrony na terytorium Rzeczypospolitej Polskiej | Dz.U. 2026 poz. 862 t.j. | mod-ustawa-cudzoziemcy, mod-ustawa-straz-graniczna, mod-konwencja-genewska-uchodzcy-1951-protokol-1967 | nagłówek modułu |
 | UPEA — o postępowaniu egzekucyjnym w administracji | Dz.U. 2026 poz. 1311 t.j. | mod-grzywny-mandaty-szczegolowe, mod-UPEA-egzekucja-administracyjna, mod-ustawa-dostepnosc-niepelnosprawni, mod-UDP-strefy-platnego-parkowania | nagłówek modułu |
 | UPPC — o warunkach dopuszczalności powierzania pracy cudzoziemcom na terytorium Rzeczypospolitej Polskiej | Dz.U. 2026 poz. 1603 t.j. | mod-ustawa-cudzoziemcy, mod-ustawa-rynek-pracy-zatrudnienie, mod-ustawa-cudzoziemcy-zatrudnianie | nagłówek modułu |
 | UPrzew — o skardze na naruszenie prawa strony do rozpoznania sprawy w postępowaniu przygotowawczym prowadzonym lub nadzorowanym przez prokuratora i postępowaniu sądowym bez nieuzasadnionej zwłoki | Dz.U. 2023 poz. 1725 t.j. | mod-przewleklosc-current-state-COV, mod-ustawa-skargi-przewleklosc-dostep-sadu | nagłówek modułu |

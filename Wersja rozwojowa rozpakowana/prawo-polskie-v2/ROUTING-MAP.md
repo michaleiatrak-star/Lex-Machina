@@ -1059,9 +1059,9 @@ audyt-systemu-v4/references/AUDIT-JOURNAL.md, AUDYT-2026-06-14f.*
 | dr-02-prawo-cywilne-rodzinne-gospodarcze | 2026-12-23 | 76 | 83 | 0 |
 | dr-03-prawo-karne-wykroczenia-egzekucja | 2026-12-23 | 26 | 51 | 0 |
 | dr-04-prawo-pracy-zus-swiadczenia | 2026-12-23 | 46 | 43 | 0 |
-| dr-05-prawo-administracyjne-sadowoadministracyjne | 2026-12-23 | 22 | 6 | 0 |
+| dr-05-prawo-administracyjne-sadowoadministracyjne | 2026-12-23 | 23 | 6 | 0 |
 | dr-06-podatki-finanse-publiczne-aml | 2026-12-23 | 49 | 124 | 0 |
-| dr-07-zamowienia-publiczne-fundusze-ue | 2026-12-23 | 18 | 24 | 0 |
+| dr-07-zamowienia-publiczne-fundusze-ue | 2026-12-23 | 19 | 24 | 0 |
 | dr-08-samorzad-terytorialny-prawo-lokalne | 2026-12-23 | 34 | 38 | 0 |
 | dr-09-budownictwo-srodowisko-energia-transport | 2026-12-23 | 54 | 77 | 0 |
 | dr-10-zdrowie-farmacja-zywnosc-rolnictwo | 2026-12-23 | 56 | 64 | 0 |

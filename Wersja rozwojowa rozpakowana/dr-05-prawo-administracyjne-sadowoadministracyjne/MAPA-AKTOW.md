@@ -78,6 +78,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt → moduł**. Histo
 | DU/2026/143 | DU/2026/846 (od 2026-06-26) | — | 24 |
 | DU/2026/158 | — | — | 1 |
 | DU/2026/760 | — | — | 1 |
+| DU/2026/862 | — | — | 1 |
 | DU/2026/1311 | — | — | 3 |
 | DU/2026/1603 | — | — | 2 |
 <!-- migawka:koniec -->
