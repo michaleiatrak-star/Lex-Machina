@@ -2,7 +2,7 @@
 
 <!-- mapy_tj:start -->
 
-## Obowiązujące teksty jednolite — DR-04 (181)
+## Obowiązujące teksty jednolite — DR-04 (183)
 
 Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite z ELI przypisane do tej dziedziny (nagłówki **Akt:** modułów oraz katalog ELI), w konwencji modułów. Indeks core-law (RAG) czyta ten plik; routing modułów — tylko MAPA-AKTOW. Brzmienie przepisu zawsze z ELI.
 
@@ -158,6 +158,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | Rozporządzenie Rady Ministrów — w sprawie szczegółowych zasad i trybu kierowania przez Zakład Ubezpieczeń Społecznych na rehabilitację leczniczą oraz udzielania zamówień na usługi rehabilitacyjne | Dz.U. 2019 poz. 277 t.j. | — | podstawa prawna: SUS |
 | Rozporządzenie Rady Ministrów — w sprawie szczegółowych zasad i trybu postępowania w sprawach rozliczania składek, do których poboru jest zobowiązany Zakład Ubezpieczeń Społecznych | Dz.U. 2022 poz. 1771 t.j.; zm. po t.j.: 2024/1690 od 2024-11-20 | — | podstawa prawna: SUS |
 | Rozporządzenie Rady Ministrów — w sprawie szczegółowych zasad ustalania podstawy wymiaru emerytur i rent | Dz.U. 1989 poz. 63 t.j.; zm. po t.j.: 1990/418 od 1990-01-01, 2012/778 od 2012-07-10 | — | tytuł (heurystyka) |
+| Rozporządzenie Rady Ministrów — w sprawie ustalania okoliczności i przyczyn wypadków przy pracy | Dz.U. 2009 poz. 870 (akt pierwotny, bez t.j.) | mod-wypadek-przy-pracy-choroba-zawodowa | nagłówek modułu |
 | Rozporządzenie Rady Ministrów — w sprawie warunków odpowiedzialności materialnej pracowników za szkodę w powierzonym mieniu | Dz.U. 1996 poz. 662 t.j. | — | podstawa prawna: KP |
 | Rozporządzenie Rady Ministrów — w sprawie wspólnej odpowiedzialności materialnej pracowników za powierzone mienie | Dz.U. 1996 poz. 663 t.j. | — | podstawa prawna: KP |
 | Rozporządzenie Rady Ministrów — w sprawie wyłączenia niektórych rodzajów porozumień wertykalnych spod zakazu porozumień ograniczających konkurencję | Dz.U. 2014 poz. 1012 t.j. | — | podstawa prawna: UOKiK |
@@ -180,6 +181,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | URehab — o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych | Dz.U. 2026 poz. 884 t.j.; zm. po t.j.: 2026/1556 od 2026-12-10, 2026/26 [OD 2027-01-01: 2026/26], 2026/1102 [OD 2029-01-01: 2026/1102] | mod-ustawa-rehabilitacja-PFRON, mod-ustawa-swiadczenie-wspierajace-WZON | nagłówek modułu |
 | URP — o rynku pracy i służbach zatrudnienia | Dz.U. 2026 poz. 1575 t.j.; zm. po t.j.: 2026/1605 [OD 2028-01-01: 2026/1605], 2026/1728 [OD 2028-01-01: 2026/1728]; przyszłe ujęte w t.j.: 2026/1123 [OD 2028-01-01: 2026/1123] | mod-ustawa-rynek-pracy-zatrudnienie | nagłówek modułu |
 | URS — o rencie socjalnej | Dz.U. 2026 poz. 377 t.j.; przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] | mod-ustawa-renta-socjalna | nagłówek modułu |
+| URSZ — o rozwiązywaniu sporów zbiorowych | Dz.U. 2026 poz. 437 t.j. | mod-ustawa-zwiazki-zawodowe-spory-zbiorowe | nagłówek modułu |
 | USC — o służbie cywilnej | Dz.U. 2026 poz. 590 t.j.; przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] | mod-KP-konflikt-interesow-rodzina-nepotyzm | nagłówek modułu |
 | UUZP — o układach zbiorowych pracy i porozumieniach zbiorowych | Dz.U. 2025 poz. 1661 (akt pierwotny, bez t.j.) | mod-ustawa-zwiazki-zawodowe-spory-zbiorowe | nagłówek modułu |
 | UWyp — o ubezpieczeniu społecznym z tytułu wypadków przy pracy i chorób zawodowych | Dz.U. 2025 poz. 1644 t.j.; zm. po t.j.: 2025/1083 od 2026-01-01, 2026/26 [OD 2027-01-01: 2026/26], 2026/1752 [OD 2027-09-22: 2026/1752] | mod-KP-praca-zdalna, mod-umowa-PL-Japonia-zabezpieczenie-spoleczne, mod-umowa-PL-UA-zabezpieczenie-spoleczne, mod-wypadek-przy-pracy-choroba-zawodowa | nagłówek modułu |

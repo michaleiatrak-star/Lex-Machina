@@ -2,7 +2,7 @@
 
 <!-- mapy_tj:start -->
 
-## Teksty jednolite (2752)
+## Teksty jednolite (2753)
 
 Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite z ELI w systemie, w konwencji modułów, z dziedzinami DR. Źródło dziedziny: nagłówek modułu (pewne), podstawa prawna aktu wykonawczego (dziedzina ustawy), tytuł (heurystyka) albo „brak trafienia — do przypisania”.
 
@@ -348,7 +348,6 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | O rolniczych badaniach rynkowych | Dz.U. 2015 poz. 1160 t.j.; zm. po t.j.: 2026/1154 od 2026-09-16 | DR-10 | tytuł (heurystyka) |
 | O rozpoznawaniu przez sądy spraw z zakresu prawa pracy i ubezpieczeń społecznych | Dz.U. 1985 poz. 85 (akt pierwotny, bez t.j.) | DR-04 | nagłówek modułu |
 | O rozstrzyganiu sporów dotyczących podwójnego opodatkowania oraz zawieraniu uprzednich porozumień cenowych | Dz.U. 2023 poz. 948 t.j. | DR-06 | tytuł (heurystyka) |
-| O rozwiązywaniu sporów zbiorowych | Dz.U. 2026 poz. 437 t.j. | DR-05 | brak trafienia — domyślnie DR-05, do przypisania |
 | O rozwoju lokalnym z udziałem lokalnej społeczności | Dz.U. 2025 poz. 182 t.j. | DR-05 | brak trafienia — domyślnie DR-05, do przypisania |
 | O rybactwie śródlądowym | Dz.U. 2022 poz. 883 t.j.; zm. po t.j.: 2025/1795 od 2026-03-18 | DR-10 | tytuł (heurystyka) |
 | O rybołówstwie morskim | Dz.U. 2025 poz. 590 t.j. | DR-09, DR-10 | tytuł (heurystyka) |
@@ -2473,6 +2472,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | Rozporządzenie Rady Ministrów — w sprawie udzielania wsparcia nowej inwestycji z Funduszu Strefowego | Dz.U. 2019 poz. 126 t.j. | DR-05 | brak trafienia — domyślnie DR-05, do przypisania |
 | Rozporządzenie Rady Ministrów — w sprawie umorzeń zadłużenia z tytułu przejściowego wykupienia odsetek od kredytów mieszkaniowych | Dz.U. 2014 poz. 1011 t.j.; zm. po t.j.: 2017/339 od 2017-02-24, 2017/1921 od 2017-11-01, 2019/1588 od 2019-09-06 | DR-06, DR-09 | podstawa prawna: o pomocy państwa w spłacie niektórych kredytów mieszkaniowyc |
 | Rozporządzenie Rady Ministrów — w sprawie uprawnień i obowiązków policjantów delegowanych do pełnienia służby poza granicami państwa | Dz.U. 2024 poz. 1752 t.j. | DR-13 | podstawa prawna: UPol |
+| Rozporządzenie Rady Ministrów — w sprawie ustalania okoliczności i przyczyn wypadków przy pracy | Dz.U. 2009 poz. 870 (akt pierwotny, bez t.j.) | DR-04 | nagłówek modułu |
 | Rozporządzenie Rady Ministrów — w sprawie ustalania tożsamości osoby legitymowanej przez funkcjonariusza Służby Ochrony Państwa | Dz.U. 2026 poz. 18 t.j. | DR-13 | podstawa prawna: USOP |
 | Rozporządzenie Rady Ministrów — w sprawie ustalenia granic i nazw gmin oraz siedzib ich władz, ustalenia granic niektórych miast oraz nadania niektórym miejscowościom statusu miasta | Dz.U. 2013 poz. 929 t.j. | DR-08 | podstawa prawna: USG |
 | Rozporządzenie Rady Ministrów — w sprawie ustalenia granic niektórych gmin i miast, nadania niektórym miejscowościom statusu miasta, zmiany nazwy gminy oraz siedzib władz niektórych gmin | Dz.U. 2022 poz. 2444 t.j. | DR-08 | podstawa prawna: USG |
@@ -2690,6 +2690,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | URPO — o Rzeczniku Praw Obywatelskich | Dz.U. 2024 poz. 1264 t.j. | DR-05 | nagłówek modułu |
 | URRF — o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej | Dz.U. 2026 poz. 823 t.j.; zm. po t.j.: 2026/1098 [OD 2027-01-01: 2026/1098], 2026/1206 [OD 2027-01-11: 2026/1206] | DR-02 | nagłówek modułu |
 | URS — o rencie socjalnej | Dz.U. 2026 poz. 377 t.j.; przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] | DR-04 | nagłówek modułu |
+| URSZ — o rozwiązywaniu sporów zbiorowych | Dz.U. 2026 poz. 437 t.j. | DR-04 | nagłówek modułu |
 | URTV — o radiofonii i telewizji | Dz.U. 2022 poz. 1722 t.j.; zm. po t.j.: 2024/96 od 2024-01-26, 2024/1222 od 2024-11-10, 2026/1003 od 2026-10-28, 2026/1296 od 2026-11-06 | DR-02, DR-11 | nagłówek modułu |
 | URzP — o rzecznikach patentowych | Dz.U. 2026 poz. 778 t.j.; zm. po t.j.: 2026/846 od 2026-10-01; przyszłe ujęte w t.j.: 2026/176 [OD 2027-02-18: 2026/176] | DR-10, DR-12 | nagłówek modułu |
 | USC — o służbie cywilnej | Dz.U. 2026 poz. 590 t.j.; przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] | DR-04 | nagłówek modułu |

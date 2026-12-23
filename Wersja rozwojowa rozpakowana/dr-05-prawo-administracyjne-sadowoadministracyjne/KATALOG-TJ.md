@@ -2,7 +2,7 @@
 
 <!-- mapy_tj:start -->
 
-## Obowiązujące teksty jednolite — DR-05 (445)
+## Obowiązujące teksty jednolite — DR-05 (444)
 
 Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite z ELI przypisane do tej dziedziny (nagłówki **Akt:** modułów oraz katalog ELI), w konwencji modułów. Indeks core-law (RAG) czyta ten plik; routing modułów — tylko MAPA-AKTOW. Brzmienie przepisu zawsze z ELI.
 
@@ -155,7 +155,6 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | O repatriacji | Dz.U. 2026 poz. 90 t.j. | — | brak trafienia — domyślnie DR-05, do przypisania |
 | O restytucji narodowych dóbr kultury | Dz.U. 2019 poz. 1591 t.j. | — | tytuł (heurystyka) |
 | O rezerwach strategicznych | Dz.U. 2026 poz. 733 t.j.; zm. po t.j.: 2026/815 od 2026-07-04 | — | brak trafienia — domyślnie DR-05, do przypisania |
-| O rozwiązywaniu sporów zbiorowych | Dz.U. 2026 poz. 437 t.j. | — | brak trafienia — domyślnie DR-05, do przypisania |
 | O rozwoju lokalnym z udziałem lokalnej społeczności | Dz.U. 2025 poz. 182 t.j. | — | brak trafienia — domyślnie DR-05, do przypisania |
 | O rynku mocy | Dz.U. 2026 poz. 1400 t.j. | — | brak trafienia — domyślnie DR-05, do przypisania |
 | O rzemiośle | Dz.U. 2026 poz. 46 t.j. | — | brak trafienia — domyślnie DR-05, do przypisania |
