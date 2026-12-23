@@ -19,7 +19,7 @@
 
 ### Weryfikacja online — ZAWSZE przed analizą:
 ```
-isap.sejm.gov.pl → Kodeks pracy (t.j. Dz.U. 2025 poz. 277 (obecny t.j. Dz.U. 2026 poz. 1245)) → art. 101¹ i 101²
+isap.sejm.gov.pl → Kodeks pracy (t.j. Dz.U. 2026 poz. 1245) → art. 101¹ i 101²
 isap.sejm.gov.pl → Kodeks cywilny → art. 353¹, 483–484, 5 (zakaz B2B)
 isap.sejm.gov.pl → ustawa o zwalczaniu nieuczciwej konkurencji (UZNK)
 sn.pl → fraza "zakaz konkurencji" → aktualna linia orzecznicza
@@ -36,8 +36,9 @@ sn.pl → fraza "zakaz konkurencji" → aktualna linia orzecznicza
 | Umowa franczyzy | KC art. 353¹ | brak wymogu | zwykle pisemna | kara umowna |
 | Umowa agencyjna | KC art. 764⁶–764⁸ | odpowiednia suma pieniężna, chyba że umowa stanowi inaczej albo rozwiązanie nastąpiło z przyczyn obciążających agenta | pisemna pod rygorem nieważności | kara umowna / roszczenia z umowy |
 
-> **KRYTYCZNY ALERT:** Zakaz po ustaniu zatrudnienia (UoP) BEZ odszkodowania → nieważny
-> z mocy prawa (art. 101² §2 KP). Zakaz agencyjny wymaga odrębnej analizy art. 764⁶ §3–4 KC: odszkodowanie jest zasadą dyspozytywną, a brak kwoty uruchamia kryterium „odpowiedniej sumy”, chyba że umowa skutecznie stanowi inaczej.
+> **KRYTYCZNY ALERT:** Zakaz po ustaniu zatrudnienia (UoP) bez ustalonego odszkodowania
+> nie jest z tego powodu nieważny: pracownikowi należy się minimum z art. 101² §3 KP (SN, uchwała
+> z 3.12.2003, III PZP 16/03). Gdy pracodawca nie wypłaca, zakaz przestaje obowiązywać (§2). Zakaz agencyjny wymaga odrębnej analizy art. 764⁶ §3–4 KC: odszkodowanie jest zasadą dyspozytywną, a brak kwoty uruchamia kryterium „odpowiedniej sumy”, chyba że umowa skutecznie stanowi inaczej.
 
 ### I.1a Orzecznictwo B2B — nurt przeważający vs granica proporcjonalności
 > Dodano 2026-07-30 na podstawie zewnętrznej analizy porównawczej klauzul
@@ -97,8 +98,8 @@ ukształtowanie treści umowy nie jest samodzielnie wystarczającą przesłanką
 sprzeczności z zasadami współżycia społecznego.
 
 **Konsekwencja praktyczna dla scoringu (I.6):** przy ocenie zakazu B2B bez odszkodowania
-NIE stosować automatycznie tej samej surowości co przy zakazie UoP (gdzie brak
-odszkodowania = nieważność automatyczna, art. 101² §3 KP). W B2B właściwym testem jest
+NIE stosować automatycznie tej samej surowości co przy zakazie UoP (gdzie
+odszkodowanie co najmniej w wysokości z art. 101² §3 KP należy się nawet bez zapisu, III PZP 16/03). W B2B właściwym testem jest
 CAŁOŚCIOWA OCENA proporcjonalności z II CSK 58/18 (cztery czynniki wskazane powyżej,
 ocenione łącznie, nie pojedynczo) — a nie sama odpłatność. Brak ekwiwalentu w B2B jest
 dopuszczalny w świetle przeważającego nurtu orzeczniczego, o ile całościowa ocena nie
@@ -112,7 +113,7 @@ historyczny — traktować z ostrożnością jako samodzielną podstawę argumen
 
 ```
 KROK 1 — FORMA:
-  UoP: czy forma pisemna? (rygor nieważności art. 101¹ §2 KP)
+  UoP: czy forma pisemna? (rygor nieważności art. 101³ KP)
   B2B: forma dowolna, ale pisemna = dowód
 
 KROK 2 — ZAKRES PRZEDMIOTOWY:
@@ -143,8 +144,9 @@ KROK 4 — CZAS TRWANIA:
   bez oceny proporcjonalności — patrz Pułapka ZK-9 (SN I PK 453/02)
 
 KROK 5 — ODSZKODOWANIE (zakaz post-contractual):
-  UoP: min. 25% wynagrodzenia za każdy miesiąc zakazu (art. 101² §2 KP)
-    → UWAGA: 25% = minimum absolutne; nieważne postanowienie niższe
+  UoP: min. 25% wynagrodzenia otrzymanego przed ustaniem pracy przez okres równy okresowi zakazu
+    (art. 101² §3 KP)
+    → UWAGA: 25% = minimum; postanowienie niższe albo brak zapisu → należy się minimum
     → Oblicz: [suma wynagrodzeń z okresu równego zakazowi] × 25% / [miesiące zakazu]
   Agencyjna: „odpowiednia suma pieniężna” według art. 764⁶ §3–4 KC, chyba że umowa stanowi inaczej albo rozwiązanie nastąpiło z przyczyn obciążających agenta
   B2B: brak wymogu → ale brak = ryzyko art. 5 KC / uznanie za klauzulę sprzeczną
@@ -158,7 +160,8 @@ KROK 6 — SYMETRIA KAR:
 WYNIK TESTU:
   ✅ WAŻNY: forma OK + zakres precyzyjny + termin proporcjonalny + odszkodowanie (jeśli wymagane)
   ⚠ RYZYKOWNY: braki proceduralne, szeroki zakres, brak odszkodowania w B2B
-  ❌ NIEWAŻNY: brak formy pisemnej (UoP), brak odszkodowania (UoP po ustaniu / agencyjna)
+  ❌ NIEWAŻNY: brak formy pisemnej (UoP / agencyjna), brak okresu zakazu (UoP po ustaniu);
+     brak zapisu o odszkodowaniu NIE unieważnia zakazu (art. 101² §3 KP, III PZP 16/03; art. 764⁶ §3–4 KC)
 ```
 
 ---
@@ -403,8 +406,8 @@ okoliczności (np. wykorzystanie dominującej pozycji, brak proporcji
 między długością zakazu a długością współpracy). ⚠️ To OSŁABIA (nie
 wzmacnia) argument pracownika/wykonawcy B2B próbującego podważyć
 WYŁĄCZNIE z powodu braku odpłatności — potrzeba więcej niż sama
-nieodpłatność, w przeciwieństwie do reżimu KP gdzie brak odszkodowania
-wystarcza sam w sobie (Zasada 1, I.7).
+nieodpłatność, w przeciwieństwie do reżimu KP, gdzie odszkodowanie
+minimalne należy się nawet bez zapisu (Zasada 1, I.7).
 
 CHECKLIST DLA OBRONY (były pracownik/wykonawca):
 □ Czy umowa WSKAZUJE KONKRETNĄ datę końcową LUB okres (np. "12 miesięcy
@@ -679,7 +682,8 @@ a
    Pracodawca wypłaci odszkodowanie jednorazowo w terminie 30 dni od zwolnienia.
 
 §4. KARA UMOWNA
-1. Za naruszenie zakazu, o którym mowa w §1 lub §2, Pracownik zapłaci
+1. Za naruszenie zakazu, o którym mowa w §2, Pracownik zapłaci (za naruszenie
+   zakazu z §1 odpowiada wyłącznie na zasadach art. 101¹ §2 i 114–122 KP)
    karę umowną w wysokości [3-krotności] miesięcznego wynagrodzenia brutto.
 2. Kary za wszystkie naruszenia łącznie nie mogą przekroczyć [6-krotności]
    miesięcznego wynagrodzenia brutto.
@@ -688,7 +692,7 @@ a
 4. Strony nie wyłączają prawa żądania miarkowania kary na zasadach art. 484 §2 KC.
 
 §5. POSTANOWIENIA KOŃCOWE
-1. Umowę sporządzono w formie pisemnej pod rygorem nieważności (art. 101¹ §2 KP).
+1. Umowę sporządzono w formie pisemnej pod rygorem nieważności (art. 101³ KP).
 2. Jeżeli jakiekolwiek postanowienie niniejszej Umowy okaże się nieważne,
    pozostałe postanowienia zachowują moc (klauzula salwatoryjna).
 3. W sprawach nieuregulowanych stosuje się przepisy Kodeksu pracy i KC.
@@ -750,7 +754,7 @@ CZAS:
 
 ODSZKODOWANIE (UoP zakaz post-contractual):
   ✅ ≥ 25% wynagrodzenia, płatne regularnie (+)
-  ❌ Brak odszkodowania = NIEWAŻNY (ODRZUĆ)
+  ⚠ Brak zapisu o odszkodowaniu = zakaz ważny, należy się minimum 25% (art. 101² §3 KP; III PZP 16/03)
 
 KARA UMOWNA:
   ✅ Kara z cap + miarkowanie (+)
@@ -780,11 +784,11 @@ WYNIK OGÓLNY:
 > zwięzłego zestawu zasad przewodnich niezależnego od checklisty formalnej.
 
 ```
-1. Brak odszkodowania = brak zakazu (dla zakazu post-kontraktowego UoP) —
-   to nie jest "ryzyko", to automatyczny skutek ustawowy (art. 101² §3 KP:
-   min. 25% wynagrodzenia sprzed ustania stosunku pracy, za okres
-   odpowiadający okresowi zakazu — weryfikuj aktualne brzmienie w ELI (RZĄD 1)),
-   wskaż go wprost, nie jako punkt do negocjacji.
+1. Zakaz post-kontraktowy UoP jest zawsze odpłatny: brak zapisu nie unieważnia
+   zakazu, lecz pracownikowi należy się minimum z art. 101² §3 KP (min. 25%
+   wynagrodzenia sprzed ustania stosunku pracy, za okres odpowiadający
+   okresowi zakazu; SN, uchwała III PZP 16/03). Niewypłacanie odszkodowania →
+   zakaz przestaje obowiązywać (art. 101² §2 KP), a roszczenie o zapłatę zostaje.
 2. Nieograniczony zakres (przedmiotowy, terytorialny, czasowy) = zakaz
    nieważny lub bezskuteczny przy kontroli sądowej (art. 58 KC/art. 353¹
    KC) — każdy z trzech wymiarów musi mieć wyraźną granicę. ⚠️ Rozróżnij:
@@ -792,9 +796,9 @@ WYNIK OGÓLNY:
    niepewny), podczas gdy zakaz BEZTERMINOWY/BEZ WSKAZANEGO OKRESU jest
    NIEWAŻNY AUTOMATYCZNIE, z mocy samego prawa (SN I PK 453/02) — patrz
    Pułapka ZK-9, dodana 2026-07-17.
-3. Kara umowna bez możliwości miarkowania jest nieskuteczna — art. 484 §2
-   KC ma charakter semiimperatywny, próba jego wyłączenia w treści umowy
-   nie wywołuje zamierzonego skutku.
+3. Wyłączenie miarkowania nie działa: art. 484 §2 KC ma charakter
+   bezwzględnie obowiązujący co do prawa dłużnika; sama kara umowna
+   pozostaje ważna i podlega miarkowaniu.
 4. "Tajemnica przedsiębiorstwa" i "zakaz konkurencji" to różne instytucje
    o różnych przesłankach i różnych skutkach — nie oceniaj jednej klauzuli
    pod przepisami drugiej (patrz Pułapka ZK-8).

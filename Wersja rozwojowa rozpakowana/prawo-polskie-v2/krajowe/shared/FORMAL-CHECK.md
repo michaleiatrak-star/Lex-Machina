@@ -147,8 +147,9 @@ Decyzja: ✅ / ⚠️ / ⛔
 ```
 osoba fizyczna M  → Powód / Pozwany / Wnioskodawca
 osoba fizyczna F  → Powódka / Pozwana / Wnioskodawczyni
-spółka z o.o. / S.A. / spółka cywilna / fundacja / stowarzyszenie / gmina
-                  → Pozwana / Powódka (rodzaj żeński — "spółka")
+spółka z o.o. / S.A. / spółka jawna / fundacja / gmina
+                  → Pozwana / Powódka (rodzaj żeński)
+spółka cywilna    → nie ma zdolności sądowej (art. 64 § 1¹ KPC); stronami są wspólnicy
 bank / zakład ubezpieczeń / Skarb Państwa / powiat
                   → Pozwany (rodzaj męski)
 ```

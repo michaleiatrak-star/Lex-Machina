@@ -228,8 +228,9 @@ zastępstwa procesowego przeciwnikowi w razie przegranej.
    - Tytuł przelewu: `sygn. akt [X] / [typ pisma] / [imię i nazwisko]`
    - Dowód przelewu → załączyć do pisma
 
-2. **Znakami opłaty sądowej** (znaczki sądowe) — dla opłat do 1 500 zł
-   - Naklejone na pierwszej stronie pisma
+2. **Znakami opłaty sądowej** (e-znaki generowane w systemie Ministerstwa Sprawiedliwości)
+   - Załączone do pisma; jednorazowo w danej sprawie najwyżej 10 znaków (§ 8 rozp. MS,
+     t.j. Dz.U. 2023 poz. 923)
 
 3. **e-Płatności** (portal MS) — dla wybranych sądów
 

@@ -62,7 +62,7 @@ Uwaga ogólna: model językowy nie zna zmian po swojej dacie granicznej. Przy ka
 ### Sprzeciw inwestora wobec podwykonawcy – termin 30 dni (art. 647^1 KC)
 - Akt: Ustawa z dnia 9 października 2025 r. o zmianie ustawy – Kodeks cywilny, Dz.U. 2025 poz. 1508 (ELI DU/2025/1508), ogł. 2025-11-03
 - W życie: 2025-12-04
-- Przepisy: KC art. 647^1 § 1 (nowe brzmienie), § 1^1 (sprzeciw lub zastrzeżenia w ciągu 30 dni od doręczenia zawiadomienia o podwykonawcy; umowa może przewidywać krótszy termin), § 1^2 (w łańcuchu podwykonawców termin nie może być dłuższy niż w umowie inwestor–wykonawca). Art. 2 ustawy: nowe przepisy stosuje się także do umów zawartych przed jej wejściem w życie.
+- Przepisy: KC art. 647^1 § 1 (nowe brzmienie), § 1^1 (sprzeciw lub zastrzeżenia w ciągu 30 dni od doręczenia zawiadomienia o podwykonawcy; umowa może przewidywać krótszy termin), § 1^2 (w łańcuchu podwykonawców termin nie może być krótszy niż w umowie inwestor–wykonawca). Art. 2 ustawy: nowe przepisy stosuje się także do umów zawartych przed jej wejściem w życie.
 - Skutek dla umów: w umowach o roboty budowlane trzeba przejrzeć procedurę zgłaszania podwykonawców. Termin na sprzeciw liczony jest od doręczenia zawiadomienia, maksymalnie 30 dni; dłuższy termin umowny przestaje działać. Wykonawca powinien w umowie z podwykonawcą odwzorować terminy z umowy głównej. Zmiana działa także na trwające umowy.
 - Źródła eksperckie: https://cms.law/en/pol/legal-updates/nowe-zasady-zglaszania-sprzeciwu-wobec-wykonywania-robot-budowlanych-przez-podwykonawce (CMS), https://api.sejm.gov.pl/sejm/term10/prints/1425/1425-uzasadnienie.docx (uzasadnienie, druk 1425)
 - Weryfikacja: ELI 2026-12-20
@@ -93,11 +93,11 @@ Uwaga ogólna: model językowy nie zna zmian po swojej dacie granicznej. Przy ka
 - Przepisy (aktualne brzmienie):
   - Art. 7 ust. 2: termin do 60 dni.
   - Art. 7 ust. 2a: duży przedsiębiorca jako dłużnik wobec MŚP jako wierzyciela – twarde 60 dni.
-  - Art. 7 ust. 3a–3b: termin powyżej 120 dni uprawnia do odstąpienia.
+  - Art. 7 ust. 3a–3b: termin powyżej 120 dni, ustalony z naruszeniem ust. 2 (rażąco nieuczciwy), uprawnia wierzyciela do odstąpienia od umowy albo jej wypowiedzenia.
   - Art. 8: podmiot publiczny 30 dni (podmioty lecznicze 60).
   - Art. 4 pkt 3: odsetki = stopa referencyjna NBP + 10 p.p. (+8 p.p. dla publicznych podmiotów leczniczych).
   - Art. 10: rekompensata 40 / 70 / 100 EUR (progi 5 000 zł i 50 000 zł), przeliczana po kursie średnim NBP z ostatniego dnia roboczego miesiąca poprzedzającego miesiąc wymagalności.
-  - Art. 11a: dłużnik dowodzi braku nadmiernego opóźnienia; roszczenia z ustawy przedawniają się w 3 lata; zrzeczenie się ich jest nieważne.
+  - Art. 11a: dłużnik dowodzi, że termin zapłaty dłuższy niż 60 dni nie jest rażąco nieuczciwy; ustalenia, że był rażąco nieuczciwy, wierzyciel może żądać przed upływem 3 lat od dnia zapłaty (lub dnia, w którym powinna nastąpić); zrzeczenie się tego roszczenia jest nieważne.
   - Art. 13a: sprawozdanie o praktykach płatniczych do 30 kwietnia dla podatników CIT z przychodami ponad 50 mln EUR (art. 27b ust. 2 pkt 2 CIT); obowiązek nadal obowiązuje.
   - Art. 13b: nadmierne opóźnienie = suma zaległości co najmniej 2 mln zł w 3 kolejnych miesiącach (UOKiK).
   - Art. 13ca: wystąpienie Prezesa UOKiK bez wszczynania postępowania.
@@ -344,7 +344,7 @@ Uwaga ogólna: model językowy nie zna zmian po swojej dacie granicznej. Przy ka
 - Przepisy:
   - Art. 151 ust. 2 PR (t.j. Dz.U. 2026 poz. 533): z układu wyłączone są tylko należności ze stosunku pracy, a wierzyciele zabezpieczeni rzeczowo są objęci układem z mocy prawa.
   - Cross-class cram-down z regułą bezwzględnego pierwszeństwa i testem zaspokojenia.
-  - Art. 256 ust. 1: ochrona przed wypowiedzeniem umów najmu, dzierżawy, leasingu i kredytu w PZU działa od dnia obwieszczenia.
+  - Art. 256 ust. 1: ochrona przed wypowiedzeniem umów najmu, dzierżawy, leasingu i kredytu w przyspieszonym postępowaniu układowym działa od dnia obwieszczenia.
 - Skutek dla umów: klauzule ipso facto (wypowiedzenie z powodu wszczęcia restrukturyzacji) są w dużej mierze nieskuteczne. Zabezpieczenia rzeczowe nie dają już pewności wyłączenia z układu, więc trzeba ocenić strukturę zabezpieczeń w umowach kredytu, leasingu i dostawy.
 - Źródła eksperckie: https://www.ey.com/pl_pl/insights/law/reforma-prawa-restrukturyzacyjnego-druga-szansa-w-praktyce (EY Law), https://www.dzp.pl/files/shares/Alerty/2025_08_21%20DZP%20Alert%20Implementacja%20Dyrektywy%20Drugiej%20Szansy.pdf (DZP), https://api.sejm.gov.pl/sejm/term10/prints/1263/1263-uzasadnienie.docx (uzasadnienie, druk 1263)
 - Weryfikacja: ELI 2026-12-20
@@ -372,7 +372,7 @@ Uwaga ogólna: model językowy nie zna zmian po swojej dacie granicznej. Przy ka
 | Rekompensata za koszty odzyskania należności | 40 EUR / 70 EUR / 100 EUR (należność ≤5 000 zł / 5 000–50 000 zł / ≥50 000 zł) | art. 10 ust. 1 ustawy o terminach | stała od 2020 | kurs średni EUR NBP z ostatniego dnia roboczego miesiąca poprzedzającego wymagalność (nbp.pl, narzędzie nbp_kurs_waluty) |
 | Maksymalny termin zapłaty B2B | 60 dni (wyjątki: wyraźne uzgodnienie, nie rażąco nieuczciwe); duży dłużnik → MŚP: bezwzględnie 60 dni; >120 dni → prawo odstąpienia | art. 7 ustawy o terminach | t.j. Dz.U. 2023 poz. 1790 | ELI DU/2013/403 |
 | Termin zapłaty – dłużnik publiczny | 30 dni (podmioty lecznicze 60 dni) | art. 8 ustawy o terminach | j.w. | j.w. |
-| Nadmierne opóźnienie (UOKiK) | ≥2 mln zł zaległości w 3 kolejnych miesiącach (progi niższe przy mniejszych kwotach, art. 13b) | art. 13b ustawy o terminach | j.w. | j.w. |
+| Nadmierne opóźnienie (UOKiK) | ≥2 mln zł zaległości w 3 kolejnych miesiącach | art. 13b ustawy o terminach | j.w. | j.w. |
 | Sprawozdanie o terminach zapłaty | podatnicy CIT z przychodem >50 mln EUR; do 30 kwietnia | art. 13a ustawy o terminach; art. 27b ust. 2 pkt 2 CIT | j.w. | ELI; gov.pl (MRiT) |
 | Obowiązkowa płatność przez rachunek płatniczy (B2B) | >15 000 zł | art. 19 PP (t.j. Dz.U. 2026 poz. 1484) | obowiązuje | ELI DU/2018/646; PROJEKT 2806 (25 000 zł) – tylko I czytanie 2026-11-19 |
 | Obowiązkowy split payment | faktura >15 000 zł brutto na towary i usługi z zał. nr 15 VAT | art. 108a ust. 1a VAT | obowiązuje | ELI DU/2004/535 (t.j. Dz.U. 2026 poz. 1263) |

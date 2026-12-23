@@ -21,7 +21,7 @@
 PRACOWNIK (art. 2 KP):
   "Pracownikiem jest osoba zatrudniona na podstawie umowy o pracę, powołania,
   wyboru, mianowania lub spółdzielczej umowy o pracę."
-  → KP Dz.U. 2025 poz. 277 (obecny t.j. Dz.U. 2026 poz. 1245) t.j. (weryfikuj w ELI (RZĄD 1))
+  → KP Dz.U. 2026 poz. 1245 t.j. (weryfikuj w ELI (RZĄD 1))
   Minimalny wiek: 15 lat (młodociani art. 190 KP); zakaz pracy dzieci < 15 lat
 
 PRACODAWCA (art. 3 KP):
@@ -58,7 +58,7 @@ CZTERY ELEMENTY STOSUNKU PRACY (weryfikuj orzecznictwo SN):
 ### D.1 MOBBING — STAN PRAWNY 2026
 
 ```
-OBOWIĄZUJĄCA DEFINICJA (art. 94³ §2 KP — do wejścia w życie nowelizacji):
+DEFINICJA DAWNA (art. 94³ §2 KP — do 4.11.2026; obecna definicja niżej):
   "Mobbing oznacza działania lub zachowania dotyczące pracownika lub skierowane
   przeciwko pracownikowi, polegające na UPORCZYWYM I DŁUGOTRWAŁYM nękaniu lub
   zastraszaniu pracownika, wywołujące u niego zaniżoną ocenę przydatności zawodowej,
@@ -66,13 +66,13 @@ OBOWIĄZUJĄCA DEFINICJA (art. 94³ §2 KP — do wejścia w życie nowelizacji)
   lub wyeliminowanie z zespołu współpracowników."
   → KP Dz.U. 2026 poz. 1245 t.j. art. 94³ (⛔ t.j. zawiera już brzmienie z Dz.U. 2026 poz. 1046 — w życie 5.11.2026; do zdarzeń wcześniejszych stare brzmienie)
 
-OBOWIĄZUJĄCE WYMOGI (WSZYSTKIE ŁĄCZNIE):
+WYMOGI DAWNEJ DEFINICJI, do 4.11.2026 (WSZYSTKIE ŁĄCZNIE):
   1. Działania/zachowania dotyczące/skierowane przeciwko pracownikowi
   2. UPORCZYWE I DŁUGOTRWAŁE (oba kryteria muszą wystąpić)
   3. Nękanie lub zastraszanie
   4. Skutek: zaniżona ocena przydatności ALBO poniżenie/ośmieszenie ALBO izolacja
 
-⛔⛔ **STAN NA 2026-09-10: USTAWA JEST W VACATIO LEGIS — NIE OBOWIĄZUJE.**
+⛔⛔ **OD 2026-11-05 USTAWA OBOWIĄZUJE** (do 4.11.2026 była w vacatio legis).
 
 Odczyt RZĄD 1 (`api.sejm.gov.pl/eli/acts/DU/2026/1046`, 2026-09-10):
 
@@ -91,7 +91,7 @@ rozstrzyga, który stan prawny stosuje się do zdarzenia.
 
 | Zdarzenie (mobbing, roszczenie) | Stan prawny |
 |---|---|
-| **przed 5.11.2026** | ⛔ **STARE** brzmienie art. 94³ KP — wymóg rozstroju zdrowia, brak minimum zadośćuczynienia, brak art. 477⁶ᵃ KPC |
+| **zakończone przed 5.11.2026** (trwające po tym dniu → nowe brzmienie, art. 3 ustawy) | ⛔ **STARE** brzmienie art. 94³ KP — wymóg rozstroju zdrowia, brak minimum zadośćuczynienia, brak art. 477⁶ᵃ KPC |
 | **od 5.11.2026** | nowe brzmienie opisane niżej |
 
 ⚠️ Data podpisania przez Prezydenta (30.07.2026) **nie jest** datą wejścia
@@ -138,8 +138,7 @@ NOWA DEFINICJA MOBBINGU — POTWIERDZONE OSTATECZNE brzmienie:
     samodzielny typ zachowania)
   → BEZPIECZNIK: uzasadniona, merytoryczna krytyka — w tym
     rozliczanie z wyników i należyte wykonywanie pracy — NIE stanowi
-    mobbingu, JEŚLI wyrażona we właściwej, KULTURALNEJ formie I
-    UDOKUMENTOWANA
+    mobbingu, JEŚLI uzasadniona i wyrażona we właściwej formie (art. 94³ § 9 KP)
   → Pracownik może dochodzić zadośćuczynienia NAWET gdy mobbing NIE
     wywołał rozstroju zdrowia (usunięcie tego warunku)
 
@@ -147,7 +146,7 @@ MIN. ZADOŚĆUCZYNIENIE — POTWIERDZONA OSTATECZNA KWOTA:
   → **6-KROTNOŚĆ minimalnego wynagrodzenia za pracę** — mnożnik ustawowy.
     ⛔ Kwota złotowa zależy od minimalnego wynagrodzenia obowiązującego
     w dacie orzekania i **wymaga sprawdzenia w aktualnym rozporządzeniu
-    Rady Ministrów**; wartość ok. 28 836 zł wyliczono dla 4 806 zł —
+    Rady Ministrów**; 28 836 zł dla 4 806 zł (2026 r.), 29 700 zł dla 4 950 zł (od 1.01.2027, Dz.U. 2026 poz. 1213) —
     POTWIERDZONE w wielu zgodnych, aktualnych źródłach (dokładnie
     zgodne z WCZEŚNIEJSZĄ PROGNOZĄ tego pliku sprzed uchwalenia —
     "~6 × 4 666 zł = ~28 000 zł" — RÓŻNICA wynika z aktualizacji
@@ -155,7 +154,7 @@ MIN. ZADOŚĆUCZYNIENIE — POTWIERDZONA OSTATECZNA KWOTA:
     uchwaleniem, NIE z błędu)
   → Zadośćuczynienie za NARUSZENIE ZASADY RÓWNEGO TRAKTOWANIA
     (dyskryminację) — ODRĘBNIE, NIŻSZY próg: min. WYNAGRODZENIE ZA
-    PRACĘ (1-krotność, nie 6-krotność jak przy mobbingu)
+    PRACĘ (1-krotność; przy wielokrotnym naruszeniu 3-krotność — art. 18³d § 1–2 KP)
 
 OBOWIĄZEK REGULAMINU ANTYMOBBINGOWEGO: pracodawca zatrudniający ≥10
   OSÓB (⚠️ POPRAWIONE 2026-08-08, FAZA 3E/ZASADA 14: poprzednia wersja
@@ -171,7 +170,7 @@ OBOWIĄZEK REGULAMINU ANTYMOBBINGOWEGO: pracodawca zatrudniający ≥10
   ZMIENIĆ MIĘDZY projektem a wersją OSTATECZNĄ, sprawdzaj datę źródła
   względem daty PODPISANIA, nie tylko względem daty PUBLIKACJI
   artykułu) — musi określić reguły/procedury/częstotliwość
-  przeciwdziałania mobbingowi w regulaminie pracy LUB obwieszczeniu,
+  przeciwdziałania mobbingowi w odrębnym regulaminie, układzie zbiorowym LUB regulaminie pracy,
   prowadzić działania profilaktyczne, reagować na zgłoszenia,
   zapewniać realne wsparcie. Mniejsi pracodawcy: BEZ obowiązku
   formalnego regulaminu, ALE NADAL zobowiązani przeciwdziałać
@@ -299,7 +298,7 @@ WAŻNA REGUŁA: Przepisy KP o mobbingu stosują się WYŁĄCZNIE do pracowników
 ### D.2 DYSKRYMINACJA W PRACY
 
 ```
-PODSTAWA: art. 18³a–18³e KP
+PODSTAWA: art. 18³a–18³g KP
 ZAKAZ DYSKRYMINACJI: bezpośrednia i pośrednia
 CECHY CHRONIONE: płeć, wiek, niepełnosprawność, rasa, religia, narodowość,
   przekonania polityczne, przynależność zw. zawodowa, origine, orientacja seksualna,
@@ -308,12 +307,13 @@ CECHY CHRONIONE: płeć, wiek, niepełnosprawność, rasa, religia, narodowość
 DYSKRYMINACJA BEZPOŚREDNIA (art. 18³a §3): gorsza sytuacja z powodu cechy
 DYSKRYMINACJA POŚREDNIA (art. 18³a §4): pozornie neutralne kryterium → dysproporcja
 
-ODWRÓCONY CIĘŻAR DOWODU (art. 18³b §1 KP):
+ODWRÓCONY CIĘŻAR DOWODU (art. 18³f § 1–2 KP, od 5.11.2026; zob. też art. 18³b § 1 KP):
   Pracownik: uprawdopodabnia dyskryminację
   Pracodawca: wykazuje brak naruszenia
   → Ważne: lżejszy obowiązek niż przy mobbingu
 
-ROSZCZENIA: odszkodowanie min. minimalne wynagrodzenie (art. 18³d KP)
+ROSZCZENIA (art. 18³d KP, od 5.11.2026): zadośćuczynienie nie niższe niż minimalne
+  wynagrodzenie (przy wielokrotnym naruszeniu — nie niższe niż jego trzykrotność) lub odszkodowanie
 ```
 
 ---
@@ -333,8 +333,8 @@ FORMA PISEMNA UMOWY (art. 29 §2 KP — stanowisko MRPiPS, INT7.nsf/4C1435A0):
   Jeżeli umowa nie zawarta pisemnie → pracodawca obowiązany potwierdzić na piśmie
   ustalenia co do stron, rodzaju i warunków PRZED dopuszczeniem do pracy
   (zmiana 2014 — projekt druk nr 2180).
-  Brak potwierdzenia → wykroczenie pracodawcy (art. 281 pkt 2 KP):
-    grzywna od 1 000 zł do 30 000 zł
+  Brak potwierdzenia → wykroczenie pracodawcy (art. 281 § 1 pkt 2 KP):
+    grzywna od 2 000 zł do 60 000 zł
   ⚠️ Weryfikuj aktualne kwoty: ELI (RZĄD 1) → KP Dz.U. 2026 poz. 1245 art. 29, 281
 
 POTWIERDZENIE PRZED DOPUSZCZENIEM DO PRACY:
@@ -365,7 +365,7 @@ OBOWIĄZEK OBECNOŚCI (art. 22 §1 + art. 100 §2 pkt 1 KP):
 ```
 URLOP WYCHOWAWCZY (art. 186–186⁷ KP) — stanowisko ministerstwa:
   → przysługuje obojgu rodzicom/opiekunom bez względu na płeć
-  → jednocześnie oboje mogą korzystać przez okres do 3 miesięcy
+  → oboje mogą korzystać jednocześnie; łączny wymiar nie może przekroczyć limitu z art. 186 § 2–3 KP
   → brak ograniczenia łącznego czasu urlopów wychowawczych na różne dzieci
   → nie wymaga braku możliwości opieki przez innego domownika
   → pracownik może podjąć pracę lub edukację podczas urlopu wychowawczego
@@ -376,20 +376,20 @@ URLOP WYCHOWAWCZY (art. 186–186⁷ KP) — stanowisko ministerstwa:
   
   OCHRONA STOSUNKU PRACY PRZY URLOPIE WYCHOWAWCZYM:
   → zakaz wypowiedzenia i rozwiązania stosunku pracy
-  → obejmuje OKRES DWÓCH TYGODNI poprzedzający urlop wychowawczy
-  → modyfikacja tylko przy likwidacji/upadłości pracodawcy lub przyczynach niedotyczących pracownika
+  → od dnia złożenia wniosku o urlop, najwcześniej 21 dni przed jego rozpoczęciem, do końca urlopu (art. 186⁸ § 1 i 3 KP)
+  → wyjątki: upadłość lub likwidacja pracodawcy albo przyczyny uzasadniające rozwiązanie bez wypowiedzenia z winy pracownika (art. 186⁸ § 2 KP)
   
   URLOP RODZICIELSKI (wg stanu z interpelacji INT7):
-  → do 26 tygodni niezależnie od liczby dzieci
+  → do 41 tygodni (jedno dziecko) albo 43 tygodni (poród mnogi); 65/67 tygodni przy zaświadczeniu z ustawy „Za życiem” (art. 182¹ᵃ § 1–2 KP)
   → można łączyć z pracą do 1/2 etatu
-  ⚠️ Weryfikuj aktualne wymiary: ELI (RZĄD 1) → KP art. 1791–1795 (liczne zmiany)
-  web_search: "urlop rodzicielski wymiar aktualne 2025 2026 art 1867 KP"
+  ⚠️ Weryfikuj aktualne wymiary: ELI (RZĄD 1) → KP art. 182¹ᵃ–182¹ᵍ (liczne zmiany)
+  web_search: "urlop rodzicielski wymiar aktualne 2026 art 182(1a) KP"
 ```
 
 #### H.1.4 Wypadek przy pracy — 4 elementy (pip.gov.pl — organ urzędowy)
 
 ```
-DEFINICJA USTAWOWA (art. 3 ustawy wypadkowej Dz.U. 2025 t.j. — weryfikuj w ELI (RZĄD 1)):
+DEFINICJA USTAWOWA (art. 3 ust. 1 ustawy wypadkowej Dz.U. 2025 poz. 1644 t.j. — weryfikuj w ELI (RZĄD 1)):
   "Nagłe zdarzenie wywołane przyczyną zewnętrzną powodujące uraz lub śmierć,
   które nastąpiło w związku z pracą."
 
@@ -417,7 +417,7 @@ TYPY WYPADKÓW:
 
 PROCEDURA PO WYPADKU:
   → Pracodawca zapewnia pierwszą pomoc i zabezpiecza miejsce wypadku
-  → Zespół powypadkowy: protokół w ciągu 14 dni (wzór z rozp. MGiP z 16.09.2004)
+  → Zespół powypadkowy: protokół w ciągu 14 dni (wzór z rozp. MRPiPS z 24.05.2019, Dz.U. 2019 poz. 1071)
   → Weryfikuj: rozporządzenie RM z 2009 r. ws. ustalania okoliczności i przyczyn wypadków
 
 ŹRÓDŁO: pip.gov.pl/dla-pracodawcow/porady-prawne/wypadek-przy-pracy (organ kontroli)
@@ -452,8 +452,9 @@ NIEOBECNOŚĆ USPRAWIEDLIWIONA — elementy (rozp. MPiPS 1996, IZ6.nsf/5187F47C)
 
 ### NIEALIMENTACJA (art. 209 KK)
 ```
-Uchylanie się od obowiązku alimentacyjnego przez ≥3 miesiące LUB
-zaległość = co najmniej 3 świadczenia periodyczne
+Uchylanie się od obowiązku alimentacyjnego określonego co do wysokości, gdy zaległość =
+równowartość co najmniej 3 świadczeń okresowych ALBO opóźnienie zaległego świadczenia
+innego niż okresowe wynosi co najmniej 3 miesiące
 → Weryfikuj: KK Dz.U. 2026 poz. 1342 art. 209
 ⚠️ Relewantne także dla DR-03 (prawo karne) — przestępstwo z art. 209 KK
 ```

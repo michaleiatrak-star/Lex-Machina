@@ -37,7 +37,7 @@ orzeczenie.
 | DR-08 | Samorząd terytorialny, prawo lokalne | `rio.gov.pl` (Regionalne Izby Obrachunkowe — rozstrzygnięcia nadzorcze ws. budżetów i uchwał JST), BIP właściwego wojewody (rozstrzygnięcia nadzorcze wojewody) |
 | DR-09 | Budownictwo, środowisko, energia, transport | `gunb.gov.pl` (Główny Urząd Nadzoru Budowlanego — wyjaśnienia Prawa budowlanego), `gdos.gov.pl` (Generalna Dyrekcja Ochrony Środowiska — wytyczne OOŚ/Natura 2000), `ure.gov.pl` (Urząd Regulacji Energetyki — interpretacje, decyzje), `utk.gov.pl` (Urząd Transportu Kolejowego — decyzje regulacyjne, interpretacje prawa kolejowego), `gios.gov.pl` (Główny Inspektorat Ochrony Środowiska — stanowiska IOŚ, patrz też `dr-09-budownictwo-srodowisko-energia-transport/modules/mod-inspekcja-ochrony-srodowiska-GIOS-WIOS.md`) |
 | DR-10 | Zdrowie, farmacja, żywność, rolnictwo | *(już: urpl.gov.pl, gif.gov.pl, mz.gov.pl)* + `gis.gov.pl` (Główny Inspektorat Sanitarny — stanowiska sanepid), `wetgiw.gov.pl` (Główny Inspektorat Weterynarii), `gov.pl/web/rpp` (Rzecznik Praw Pacjenta — stanowiska, postępowania wyjaśniające ws. praw pacjenta) |
-| DR-11 | Cyfrowe, cyberbezpieczeństwo, AI, dane, IP | *(już: uodo.gov.pl — skarga do Prezesa UODO opisana w `dr-11-cyfrowe-cyber-ai-dane-ip/modules/mod-UODO-postepowanie-ochrona-danych.md` §9, wzór: `pisma-proste-v2/SPK`; uprp.gov.pl)* + `uke.gov.pl` (Urząd Komunikacji Elektronicznej — interpretacje Prawa telekomunikacyjnego), `cert.pl` / `gov.pl/web/baza-wiedzy` (CSIRT NASK — wytyczne KSC/NIS2) |
+| DR-11 | Cyfrowe, cyberbezpieczeństwo, AI, dane, IP | *(już: uodo.gov.pl — skarga do Prezesa UODO opisana w `dr-11-cyfrowe-cyber-ai-dane-ip/modules/mod-UODO-postepowanie-ochrona-danych.md` §9, wzór: `pisma-proste-v2/SPK`; uprp.gov.pl)* + `uke.gov.pl` (Urząd Komunikacji Elektronicznej — interpretacje Prawa komunikacji elektronicznej, Dz.U. 2024 poz. 1221), `cert.pl` / `gov.pl/web/baza-wiedzy` (CSIRT NASK — wytyczne KSC/NIS2) |
 | DR-12 | Sądownictwo, prokuratura, zawody prawnicze | `gov.pl/web/sprawiedliwosc` (komunikaty i wytyczne MS), `rpo.gov.pl`, samorządy zawodowe: `nra.pl` (adwokatura), `kirp.pl` (radcowie prawni), `kin.pl` (notariat — KRN) |
 | DR-13 | Służby, bezpieczeństwo, informacje niejawne | `abw.gov.pl` (wytyczne ochrony informacji niejawnych), `gov.pl/web/sluzby-specjalne` + `gov.pl/web/policja` / BIP KGP (wytyczne, statystyki, komunikaty Komendy Głównej Policji), `zandarmeria-wojskowa.wp.mil.pl` (komunikaty ŻW), `gov.pl/web/kgpsp` (Komenda Główna PSP — wytyczne, KSRG), `sw.gov.pl` (Służba Więzienna — formacja mundurowa, komunikaty kadrowo-uposażeniowe funkcjonariuszy; ten sam wpis co DR-03, gdzie SW występuje jako organ wykonawczy kary) — ⚠️ patrz też `prawo-polskie-v2/krajowe/shared/ORZECZENIA-HIERARCHIA.md` §4 dla statusu weryfikowalności orzeczeń/dyscyplinarki sądów wojskowych, Policji i PSP (bazy niepubliczne/brak portalu — nie mylić interpretacji urzędowej z orzeczeniem) |
 | DR-14 | Prawo UE, międzynarodowe, prawa człowieka | *(już szeroko pokryte: eur-lex, curia, echr, hcch)* — bez zmian |
@@ -46,8 +46,9 @@ orzeczenie.
 
 ## Status interpretacji vs orzecznictwo
 
-- Interpretacja indywidualna / stanowisko organu → wiąże tylko adresata (np. interpretacja
-  podatkowa, ZUS) lub ma charakter informacyjny (np. stanowisko PIP, GIS).
+- Interpretacja indywidualna (podatkowa, ZUS, GIP) → nie wiąże wnioskodawcy, lecz go chroni:
+  zastosowanie się do niej nie może mu szkodzić (art. 14k § 1 OP; art. 14b ust. 16–17 ustawy o PIP —
+  wiąże organy PIP); ogólne stanowisko organu (np. PIP, GIS) ma charakter informacyjny.
 - Rozstrzygnięcie nadzorcze RIO/wojewody → wiążące dla aktu JST, zaskarżalne do WSA.
 - Decyzja regulatora (URE, UKE, UOKiK, KNF, UODO) → akt administracyjny, zaskarżalny.
 - W piśmie procesowym/analizie zawsze odróżnij: ⚖️ orzeczenie sądu vs 📋 interpretacja/

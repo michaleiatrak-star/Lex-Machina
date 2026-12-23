@@ -15,7 +15,7 @@ od pozwanego konsumenta **nie więcej niż 750 zł** (art. 19 ust. 4 KSCU).*
 - **art. 480² § 2 pkt 3 KPC** — termin: miesiąc od doręczenia na terytorium UE
 - **art. 480³ KPC** — tryb: do sądu, który wydał nakaz
 - **art. 19 ust. 4 KSCU** — opłata od zarzutów = 3/4 opłaty; od konsumenta max 750 zł (KSCU dzieli się na ustępy, nie paragrafy)
-- **art. 492 §1 KPC** — nakaz zapłaty w postępowaniu nakazowym ma rygor natychmiastowej wykonalności
+- **art. 492 § 1 KPC** — nakaz zapłaty z chwilą wydania jest tytułem zabezpieczenia wykonalnym bez klauzuli; natychmiast wykonalny jest tylko nakaz z weksla lub czeku, po upływie terminu do zaspokojenia roszczenia (§ 3)
 
 > ⚠ Weryfikuj przepisy na ELI (RZĄD 1) przed użyciem.
 
@@ -31,10 +31,11 @@ od pozwanego konsumenta **nie więcej niż 750 zł** (art. 19 ust. 4 KSCU).*
 | Podstawa terminu | **art. 480² § 2 pkt 1–2 KPC** | **art. 480² § 2 pkt 3–4 KPC** |
 | Podstawa dopuszczalności | art. 505 § 1 KPC (⛔ art. 503 UCHYLONY) | art. 493 § 1 KPC (nie zawiera terminu) |
 | Skutek | Nakaz traci moc | Nakaz **nie traci** mocy — sprawa toczy się dalej |
-| Rygor | Brak | Nakaz nakazowy = tytuł wykonawczy od razu |
+| Wykonalność przed prawomocnością | Brak | Tytuł zabezpieczenia od chwili wydania (art. 492 § 1 KPC); egzekucja tylko z nakazu wekslowego lub czekowego (§ 3) |
 
-> ⚠ Zarzuty NIE wstrzymują wykonalności nakazu nakazowego — rozważ wniosek
-> o zawieszenie rygoru natychmiastowej wykonalności (art. 492 §3 KPC).
+> ⚠ Zarzuty NIE uchylają zabezpieczenia z nakazu — rozważ wniosek o ograniczenie
+> zabezpieczenia (art. 492 § 2 KPC), a przy nakazie z weksla lub czeku o wstrzymanie
+> wykonania nakazu (art. 492 § 3 KPC).
 
 ---
 
@@ -45,7 +46,7 @@ od pozwanego konsumenta **nie więcej niż 750 zł** (art. 19 ust. 4 KSCU).*
 □ Adres pozwanego + PESEL lub NIP
 □ Nazwa sądu i wydział
 □ Sygnatura nakazu zapłaty
-□ Data doręczenia nakazu (wyznacza termin 7-dniowy)
+□ Data doręczenia nakazu (wyznacza termin: miesiąc na terytorium UE, w tym w Polsce; 3 miesiące poza UE)
 □ Kwota z nakazu (należność + odsetki + koszty)
 □ Dokument będący podstawą nakazu (weksel, czek, uznane roszczenie?)
 □ Zarzuty merytoryczne lub formalne
@@ -58,13 +59,14 @@ od pozwanego konsumenta **nie więcej niż 750 zł** (art. 19 ust. 4 KSCU).*
 
 ```
 WPS (wartość przedmiotu sporu) = kwota z nakazu
-Opłata podstawowa wg art. 27 KSCU:
+Opłata od pozwu wg art. 13 ust. 1 i 2 KSCU:
   do 500 zł    →  30 zł
   do 1 500 zł  → 100 zł
   do 4 000 zł  → 200 zł
   do 7 500 zł  → 400 zł
-  do 15 000 zł → 500 zł
-  do 20 000 zł → 750 zł
+  do 10 000 zł → 500 zł
+  do 15 000 zł → 750 zł
+  do 20 000 zł → 1 000 zł
   > 20 000 zł  → 5% WPS, max 100 000 zł (⚠️ POPRAWKA 2026-07-27: było błędnie "200 000 zł", obniżone reformą z 25.07.2025)
 
 Opłata od zarzutów = 3/4 × opłata podstawowa
@@ -98,8 +100,8 @@ w sprawie sygn. akt [sygnatura], doręczonego w dniu [data doręczenia].
 
 1. Uchylenie nakazu zapłaty w całości / w części [wskazać zakres].
 2. Oddalenie powództwa w całości / w części.
-3. [Opcjonalnie]: Uchylenie rygoru natychmiastowej wykonalności nakazu
-   do czasu prawomocnego rozstrzygnięcia sprawy (art. 492 §3 KPC).
+3. [Opcjonalnie]: Ograniczenie zabezpieczenia (art. 492 § 2 KPC) / przy nakazie
+   z weksla lub czeku: wstrzymanie wykonania nakazu (art. 492 § 3 KPC).
 4. Zasądzenie od powoda na rzecz pozwanego kosztów postępowania
    według norm przepisanych.
 
@@ -137,11 +139,12 @@ Załączniki:
 
 ## UWAGI SZCZEGÓLNE
 
-- Nakaz nakazowy ma **rygor natychmiastowej wykonalności** z chwilą wydania —
-  powód może wszcząć egzekucję zanim sprawa się skończy. Rozważ wniosek z art. 492 §3 KPC.
+- Nakaz nakazowy z chwilą wydania jest **tytułem zabezpieczenia** (art. 492 § 1 KPC) —
+  powód może zająć majątek na zabezpieczenie. Egzekucja przed prawomocnością jest możliwa
+  tylko z nakazu z weksla lub czeku (art. 492 § 3 KPC).
 - W zarzutach od weksla → wskaż zarzuty wekslowe (wypełnienie niezgodne z porozumieniem,
   zarzut ze stosunku podstawowego — art. 10 prawa wekslowego).
-- Zarzuty muszą być **kompletne** — późniejsze rozszerzenie jest ograniczone (art. 495 §3 KPC).
+- Zarzuty muszą być **kompletne** — zarzuty zgłaszane przed wdaniem się w spór przepadają (art. 480³ § 2 KPC), a fakty i dowody podaje się w zarzutach (art. 493 § 2 KPC).
 
 ---
 

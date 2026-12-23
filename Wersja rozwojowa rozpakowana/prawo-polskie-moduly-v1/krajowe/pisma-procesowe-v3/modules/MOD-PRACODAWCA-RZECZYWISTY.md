@@ -189,11 +189,11 @@ Gdy KAT-II i obie spółki aktywne → rekomenduj użytkownikowi:
 
 OPCJA A: Pozwanie obu podmiotów jako współpozwanych (art. 72 §1 pkt 1 KPC)
   → eliminuje ryzyko zarzutu "niewłaściwy pozwany"; w sprawach pracowniczych
-    powód zwolniony z kosztów → koszt zerowy
+    powód zwolniony z opłat sądowych; ryzyko zwrotu kosztów zastępstwa niesłusznie pozwanego (art. 98 § 1 KPC) pozostaje
   REKOMENDACJA DOMYŚLNA gdy obie spółki aktywne.
 
 OPCJA B: Wezwanie drugiego podmiotu (art. 194 KPC)
-  → pasywne; sąd może wezwać z urzędu
+  → pasywne; sąd może wezwać z urzędu tylko w sprawie z powództwa pracownika (art. 477 KPC), poza nią na wniosek
 
 OPCJA C: Jeden pozwany (faktyczny pracodawca)
   → ryzyko zarzutu niewłaściwego pozwanego
@@ -267,9 +267,9 @@ Konkluzja: podmiot X = pracodawca rzeczywisty / niejednoznaczne / brak podstaw
 
 ```
 PODMIOT_A: [SPÓŁKA-A] sp. z o.o.
-  KRS: [KRS-A] | NIP: [NIP-A] | Prezes: Juneyoung Park | Adres: Pukowca 15, Katowice ✅
+  KRS: [KRS-A] | NIP: [NIP-A] | Prezes: [PREZES-1] | Adres: [ADRES-1] ✅
 PODMIOT_B: [SPÓŁKA-B] sp. z o.o.
-  KRS: [KRS-B] | NIP: [NIP-B] | Prezes: Juneyoung Park | Adres: Pukowca 15, Katowice ✅
+  KRS: [KRS-B] | NIP: [NIP-B] | Prezes: [PREZES-1] | Adres: [ADRES-1] ✅
 POWIĄZANIA: Ten sam prezes ✅ | Ten sam adres ✅ | Ta sama branża PKD 78.x ✅
 KATEGORIA: KAT-II (celowa zmiana — [SPÓŁKA-B] zarejestrowana 14.03.2023, powód przeniesiony od 01.07.2023)
 WARSTWY: W1 (PR1✅ PR2✅ PR6✅ PR7✅) + W2 (obejście art.25¹) + W3 (KRS błędny na 3 umowach) + W4

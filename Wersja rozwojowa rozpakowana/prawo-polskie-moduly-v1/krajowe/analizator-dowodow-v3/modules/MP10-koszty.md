@@ -50,7 +50,7 @@ treść KSCU u źródła — tabele opłat były wielokrotnie nowelizowane.
 
 ```text
 Tryb postępowania: procesowe / nieprocesowe / nakazowe / upominawcze /
-                   uproszczone / KPC art. 505¹ / KPC art. 458¹ (pracownicze) /
+                   uproszczone / KPC art. 505¹ / KPC art. 459 (pracownicze) /
                    zabezpieczające / egzekucyjne / administracyjne (PPSA) /
                    karne (koszty art. 616–645 KPK)
 Wartość przedmiotu sporu / zaskarżenia:
@@ -250,7 +250,8 @@ Koszty sądowe w sprawie karnej (art. 616 KPK):
     wg progów art. 2 ust. 1 pkt 1-7; ograniczenie wolności — progi pkt 1-4
     (art. 2 ust. 2); grzywna 10 %, nie mniej niż 30 zł, a obok kary pozbawienia
     wolności 20 % (art. 3 ust. 1); warunkowe umorzenie 60-100 zł (art. 7);
-    wykroczenia 30 zł (art. 21 pkt 2 lit. a)
+    wykroczenia 30 zł przy karze aresztu albo ograniczenia wolności
+    (art. 21 pkt 2 lit. a)
   — ⛔ opłata karna NIE jest liczona od WPS i powstaje co do zasady dopiero
     w orzeczeniu kończącym (art. 16 tej ustawy)
   — postępowanie odwoławcze: art. 8-11 (m.in. 30 zł, gdy apelacja oskarżonego

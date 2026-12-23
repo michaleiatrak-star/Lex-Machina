@@ -96,7 +96,7 @@ Notacja: art. 18^3ca = art. 18³ca KP itd.
 - Akt: Ustawa z dnia 9 marca 2023 r. o zmianie ustawy – Kodeks pracy oraz niektórych innych ustaw, Dz.U. 2023 poz. 641 (ELI DU/2023/641), ogł. 2023-04-04
 - W życie: 2023-04-26 (21 dni od ogłoszenia)
 - Przepisy: KP m.in. art. 25 § 2–2^3 (okres próbny proporcjonalny: 1 lub 2 miesiące, przedłużenie o urlop i nieobecności), art. 26^1 (zakaz zakazu dodatkowego zatrudnienia), art. 29 § 3 i 29^1 (rozszerzona informacja o warunkach), art. 29^3 (wniosek o umowę na czas nieokreślony lub bardziej przewidywalne warunki), art. 30 § 4 (przyczyna wypowiedzenia także umowy terminowej), art. 148^1 (2 dni lub 16 godzin z powodu siły wyższej, 50% wynagrodzenia), art. 173^1 (urlop opiekuńczy 5 dni)
-- Skutek dla umów: klauzula zakazująca pracownikowi pracy dla innego podmiotu jest niedopuszczalna, chyba że chodzi o umowę o zakazie konkurencji (art. 101^1). Wypowiedzenie umowy na czas określony wymaga uzasadnienia. Okres próbny trzeba dostosować do planowanej długości umowy terminowej. Wzór informacji o warunkach zatrudnienia z art. 29 § 3 należy zaktualizować.
+- Skutek dla umów: klauzula zakazująca pracownikowi pracy dla innego podmiotu jest niedopuszczalna, chyba że chodzi o umowę o zakazie konkurencji (art. 101^1) albo odrębne przepisy stanowią inaczej (art. 26^1 § 2). Wypowiedzenie umowy na czas określony wymaga uzasadnienia. Okres próbny trzeba dostosować do planowanej długości umowy terminowej. Wzór informacji o warunkach zatrudnienia z art. 29 § 3 należy zaktualizować.
 - Źródła eksperckie: https://kpmg.com/pl/pl/wiedza/prawo/legal-alert-nowelizacja-kodeksu-pracy-implementujaca-dwie-dyrektywy-unijne.html (KPMG), https://www.parp.gov.pl/component/content/article/84460:prawo-pracy-po-nowemu-implementacja-tzw-dyrektywy-rodzicielskiej-i-dyrektywy-work-life-balance-czesc-i (PARP), https://www.dzp.pl/files/shares/Alerty/2023%2004%2026%20Zmiany%20w%20prawie%20pracy_alert_DZP_work_life_balance.pdf (DZP)
 - Weryfikacja: ELI 2026-12-20 (metadane i data wejścia w życie). Brzmienie art. 25, 26^1, 29^1, 29^3, 30 § 4, 148^1, 173^1 potwierdzone w t.j. 2026 poz. 1245. Przypisanie każdego z tych artykułów właśnie do tej noweli przyjęto na podstawie źródeł eksperckich, bez porównania tekstu.
 
@@ -176,7 +176,7 @@ Notacja: art. 18^3ca = art. 18³ca KP itd.
 - Akt: Kodeks pracy – t.j. Dz.U. 2026 poz. 1245 (ELI DU/2026/1245)
 - W życie: bez zmian w latach 2023–2026
 - Przepisy: art. 101^1, 101^2 KP (odszkodowanie co najmniej 25% wynagrodzenia, możliwe raty)
-- Skutek dla umów: brak nowelizacji. Historia zmian art. 101^2 w 8 najnowszych nowelach KP (2024–2026) nie wykazuje zmian. Pośrednio dotyczy go art. 26^1 KP (2023): zakaz konkurencji jest jedyną podstawą ograniczenia dodatkowego zatrudnienia pracownika.
+- Skutek dla umów: brak nowelizacji. Historia zmian art. 101^2 w 8 najnowszych nowelach KP (2024–2026) nie wykazuje zmian. Pośrednio dotyczy go art. 26^1 KP (2023): dodatkowe zatrudnienie pracownika można ograniczyć tylko zakazem konkurencji albo na podstawie odrębnych przepisów (§ 2).
 - Źródła eksperckie: https://kpmg.com/pl/pl/wiedza/prawo/legal-alert-nowelizacja-kodeksu-pracy-implementujaca-dwie-dyrektywy-unijne.html (KPMG – relacja art. 26^1 i zakazu konkurencji)
 - Weryfikacja: ELI 2026-12-20 (isap_tekst, historia art. 101^2 – brak zmian w 8 najnowszych nowelach)
 

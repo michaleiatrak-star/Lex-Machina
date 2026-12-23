@@ -30,7 +30,7 @@ sam fakt istnienia regulaminu nie wystarcza, liczy się dowód udostępnienia.
 
 **Rozszerzenia zależne od typu serwisu (dobieraj wg wywiadu):**
 - **E-commerce (sklep):** dodaj warunki zawarcia umowy sprzedaży, prawo odstąpienia
-  konsumenta (ustawa o prawach konsumenta), reklamację z tytułu rękojmi, dane
+  konsumenta (ustawa o prawach konsumenta), reklamację z tytułu braku zgodności towaru z umową (art. 43a i n. tej ustawy), dane
   o cenach i kosztach dostawy — routing do `prawo-polskie-v2/krajowe/analizator-umow-v1/references/mod-J8-b2c.md` dla pełnej checklisty B2C.
 - **SaaS/usługa cykliczna:** dodaj SLA, okres rozliczeniowy, warunki wypowiedzenia
   subskrypcji, poziom dostępności — routing do `mod-J6-it-konsorcjum.md`.
@@ -59,9 +59,9 @@ walnego zgromadzenia S.A./P.S.A., wraz z protokołami.
   formalnego zwołania, ale protokół musi wprost stwierdzić spełnienie tych
   przesłanek — pominięcie tego stwierdzenia to najczęstszy błąd formalny
   [VER: art. 240 KSH przy generowaniu].
-- **Uchwały pisemne (obiegowe)** — dopuszczalne, jeśli żaden wspólnik nie
-  sprzeciwił się głosowaniu pisemnemu ani samej treści uchwały (art. 227 § 2 KSH
-  dla sp. z o.o.) — wymaga zebrania podpisów wszystkich uprawnionych.
+- **Uchwały pisemne (obiegowe)** — dopuszczalne, jeśli wszyscy wspólnicy
+  wyrażą na piśmie zgodę na postanowienie, które ma być powzięte, albo na głosowanie
+  pisemne (art. 227 § 2 KSH dla sp. z o.o.) — sam brak sprzeciwu nie wystarcza.
 
 **Essentialia protokołu (art. 248 KSH i praktyka):**
 1. data, miejsce, oznaczenie rodzaju zgromadzenia/posiedzenia;
@@ -137,9 +137,9 @@ nieskuteczne dla tej czynności, niezależnie od intencji stron. Ustal w wywiadz
    (`pisma-procesowe-v3`/`pisma-proste-v2`), nie do tego modułu.
 
 **Prokura (art. 109¹ i n. KC)** — odrębna instytucja, nie „zwykłe” pełnomocnictwo:
-udzielana wyłącznie przez przedsiębiorcę wpisanego do KRS, obejmuje czynności
+udzielana przez przedsiębiorcę podlegającego wpisowi do CEIDG albo do rejestru przedsiębiorców KRS, obejmuje czynności
 sądowe i pozasądowe związane z prowadzeniem przedsiębiorstwa, wymaga formy
-pisemnej pod rygorem nieważności i wpisu do KRS. Jeśli wywiad wskaże na prokurę,
+pisemnej pod rygorem nieważności i zgłoszenia do CEIDG albo KRS (art. 109⁸ KC). Jeśli wywiad wskaże na prokurę,
 NIE stosuj tabeli essentialia powyżej wprost — dopytaj o rodzaj prokury
 (samoistna/łączna/oddziałowa) i zweryfikuj aktualne wymogi KRS przed generowaniem.
 

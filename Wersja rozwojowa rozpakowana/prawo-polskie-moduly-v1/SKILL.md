@@ -1,6 +1,6 @@
 ---
 name: prawo-polskie-moduly-v1
-version: "1.9"
+version: "1.10"
 type: library
 entrypoint: SKILL.md
 compatibility: "wszystkie skille prawne systemu (przez klucze JUR:)"
@@ -9,7 +9,8 @@ dependencies:
   requires:
     - shared
 changelog: |
-  Wersja bieżąca: 1.9 (2026-12-23): Weryfikacja sygnatur w źródłach alternatywnych: SN niedostępne w bazie, sądy powszechne, NSA i WSA; sprostowane tezy, daty i sygnatury
+  Wersja bieżąca: 1.10 (2026-12-23): Inspekcja całości prawa polskiego (umowy, pisma, terminy, opłaty, definicje, przewodniki): przepisy, terminy, kwoty i wzory sprawdzone w ELI i orzeczeniach
+  1.9 (2026-12-23): Weryfikacja sygnatur w źródłach alternatywnych: SN niedostępne w bazie, sądy powszechne, NSA i WSA; sprostowane tezy, daty i sygnatury
   1.8 (2026-12-23): Orzeczenia SN sprawdzone w pełnych tekstach z API SN: poprawione tezy, daty i cytaty
   1.7 (2026-12-23): inspekcja 155 modułów i map z ELI 2026-12-23: poprawki terminów, kar, właściwości, organów, numerów t.j.
   1.6 (2026-12-22): rejestr zmian B2B: kary KSeF od 2028-01-01 (Dz.U. 2026 poz. 1745, dotąd jako projekt — druk 3245)

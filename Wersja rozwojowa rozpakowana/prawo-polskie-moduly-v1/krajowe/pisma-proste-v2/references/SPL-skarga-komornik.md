@@ -15,14 +15,14 @@ zaniechanie) w toku postępowania egzekucyjnego. Termin zawity: **tydzień
   2. od dnia zawiadomienia o dokonaniu czynności — gdy skarżący nie był
      obecny, ale został o niej później zawiadomiony;
   3. od dnia powzięcia wiadomości o czynności — w braku zawiadomienia;
-  4. od dnia, w którym zaniechana czynność powinna była zostać dokonana —
-     przy skardze na zaniechanie.
+  4. od dnia, w którym skarżący dowiedział się, że czynność miała być
+     dokonana — przy skardze na zaniechanie.
 - **art. 767 §1¹ KPC** — WYŁĄCZENIA: skarga NIE przysługuje na zarządzenie
   komornika o wezwaniu do usunięcia braków pisma, na zawiadomienie o
   terminie czynności ani na uiszczenie przez komornika VAT.
 - **art. 767² KPC** — sąd rozpoznaje skargę w terminie tygodniowym od jej
   wpływu (informacyjnie, nie wpływa na termin składania).
-- Opłata: **100 zł** (ustawa o kosztach sądowych w sprawach cywilnych).
+- Opłata: **50 zł** (art. 25 ust. 1 ustawy o kosztach sądowych w sprawach cywilnych).
 
 > ⚠ Weryfikuj aktualność przepisów na ELI (RZĄD 1) przed użyciem —
 > art. 767 był wielokrotnie nowelizowany (m.in. formularz urzędowy 2019).
@@ -40,9 +40,8 @@ komornik:
    **sądu rejonowego właściwego ze względu na siedzibę kancelarii
    komornika** — chyba że sam w całości uwzględni skargę (wtedy sprawa
    do sądu w ogóle nie trafia);
-2. jeżeli komornik działał **poza swoim rewirem** (wybór wierzyciela) —
-   właściwy jest sąd, który byłby właściwy według zasad ogólnych, nie
-   sąd siedziby kancelarii.
+2. także gdy komornik działał **poza swoim rewirem** (wybór wierzyciela) —
+   właściwy jest sąd siedziby kancelarii komornika (art. 767 § 1 zd. 3 KPC).
 
 Pismo adresuje się formalnie: *„Komornik Sądowy przy Sądzie Rejonowym w
 [...] [imię i nazwisko], sygn. akt Km [...]"*, z petitum kierowanym do
@@ -60,7 +59,6 @@ komornikowi**, nie wysyła bezpośrednio do sądu.
 □ Czy skarżący był obecny przy czynności / zawiadomiony o terminie
 □ Data powzięcia wiadomości o czynności (jeśli nieobecny)
 □ Żądanie: uchylenie / zmiana czynności / nakazanie dokonania czynności zaniechanej
-□ Czy komornik działał w ramach swojego rewiru czy z wyboru wierzyciela
 ```
 
 ---

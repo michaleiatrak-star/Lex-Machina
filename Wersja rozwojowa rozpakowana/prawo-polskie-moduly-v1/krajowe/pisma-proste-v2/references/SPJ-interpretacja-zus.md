@@ -17,9 +17,9 @@ obowiązek składkowy, czy dana ulga/zwolnienie mu przysługuje).*
 ## KTO MOŻE ZŁOŻYĆ
 
 ```
-□ WYŁĄCZNIE przedsiębiorca (osoba prowadząca działalność gospodarczą —
-  JDG, spółka osobowa jak sp.j./sp.k., inna jednostka organizacyjna
-  posiadająca zdolność prawną)
+□ WYŁĄCZNIE przedsiębiorca (JDG, wspólnik spółki cywilnej, osoba prawna,
+  np. sp. z o.o., spółka osobowa jak sp.j./sp.k., inna jednostka
+  organizacyjna posiadająca zdolność prawną)
 □ WE WŁASNEJ, indywidualnej sprawie — NIE można pytać "ogólnie" ani w
   cudzej sprawie
 □ Pełnomocnik MOŻE złożyć wniosek — WYMAGANE dołączenie pełnomocnictwa
@@ -29,7 +29,7 @@ obowiązek składkowy, czy dana ulga/zwolnienie mu przysługuje).*
 
 ```
 ✅ Obowiązek opłacania składek na: ubezpieczenia SPOŁECZNE,
-   ubezpieczenie ZDROWOTNE, Fundusz Pracy (FP), Fundusz Gwarantowanych
+   ubezpieczenie ZDROWOTNE, Fundusz Pracy (FP), Fundusz Solidarnościowy, Fundusz Gwarantowanych
    Świadczeń Pracowniczych (FGŚP), Fundusz Emerytur Pomostowych (FEP)
 ✅ PODSTAWA, od której składki są obliczane
 
@@ -51,7 +51,7 @@ obowiązek składkowy, czy dana ulga/zwolnienie mu przysługuje).*
 ```
 □ Oznaczenie SIEDZIBY/adresu (albo miejsca zamieszkania) przedsiębiorcy
   wraz z kodem pocztowym
-□ NIP wnioskodawcy
+□ FIRMA przedsiębiorcy i NIP (art. 34 ust. 4)
 □ Numer w REJESTRZE (KRS albo CEIDG)
 □ ADRES DO KORESPONDENCJI (jeśli inny niż siedziba)
 □ ⭐ WYCZERPUJĄCY opis ZAISTNIAŁEGO STANU FAKTYCZNEGO LUB ZDARZENIA
@@ -70,10 +70,11 @@ obowiązek składkowy, czy dana ulga/zwolnienie mu przysługuje).*
   przyszłego opisanego we wniosku (kilka pytań w jednym wniosku =
   wielokrotność 40 zł)
 □ TERMIN wniesienia opłaty: 7 DNI od dnia złożenia wniosku
-□ BRAK opłaty w terminie = ZUS NIE ROZPATRZY wniosku
+□ BRAK opłaty = wezwanie do uzupełnienia w 7 dni, potem pozostawienie wniosku
+  bez rozpatrzenia (postanowienie, na które służy zażalenie — art. 34 ust. 7)
 □ Opłata stanowi DOCHÓD BUDŻETU PAŃSTWA (nie samego ZUS)
-□ ZWROT opłaty możliwy w określonych przypadkach (⚠️ dokładny katalog
-  niepotwierdzony w pełni w tej sesji)
+□ ZWROT opłaty tylko przy: wycofaniu wniosku (w całości lub części) przed
+  rozpatrzeniem, nadpłacie, pozostawieniu bez rozpatrzenia (art. 34 ust. 10)
 ```
 
 ## GDZIE ZŁOŻYĆ — WŁAŚCIWOŚĆ SZCZEGÓLNA
@@ -113,7 +114,8 @@ klientowi PRZED złożeniem wniosku
 
 ```
 □ Udzielenie interpretacji NASTĘPUJE W FORMIE DECYZJI administracyjnej
-  — SŁUŻY OD NIEJ ODWOŁANIE (w terminie zgodnym z KPA)
+  — SŁUŻY OD NIEJ ODWOŁANIE do sądu pracy i ubezpieczeń społecznych na zasadach KPC,
+  wnoszone przez jednostkę ZUS, która wydała decyzję (art. 83 ust. 2 i 5 usus)
 □ Interpretacja ZAWIERA: wyczerpujący opis stanu faktycznego/zdarzenia
   przyszłego z wniosku + WSKAZANIE prawidłowego stanowiska WRAZ z
   uzasadnieniem prawnym + pouczenie o prawie wniesienia środka
@@ -131,8 +133,8 @@ klientowi PRZED złożeniem wniosku
 
 ```
 Przy WĄTPLIWOŚCIACH co do kwalifikacji umowy B2B/zlecenia jako
-STOSUNKU PRACY (patrz test G.1 w `analizator-umow-v1/references/
-prawo-polskie-v2/krajowe/analizator-umow-v1/references/b2b-podwykonawcze.md`, DR-analizator) — WARTO ROZWAŻYĆ RÓWNOLEGŁE złożenie
+STOSUNKU PRACY (patrz test G.1 w `prawo-polskie-v2/krajowe/analizator-umow-v1/references/
+b2b-podwykonawcze.md`, DR-analizator) — WARTO ROZWAŻYĆ RÓWNOLEGŁE złożenie
 DWÓCH wniosków do DWÓCH RÓŻNYCH organów:
   1) Interpretacja ZUS (art. 34 Prawa przedsiębiorców) — TEN schemat
   2) Interpretacja GIP (Głównego Inspektora Pracy) — ODRĘBNA podstawa
@@ -168,6 +170,7 @@ GWARANTUJE identycznego rozstrzygnięcia w INNYM.
   "opłata za wniosek o wydanie interpretacji")
 □ Czy rozważono RÓWNOLEGŁY wniosek do GIP przy ryzyku przekwalifikowania
   umowy — jeśli tak, zadbaj o SPÓJNOŚĆ opisu w obu wnioskach
+```
 
 ---
 
@@ -184,4 +187,3 @@ GWARANTUJE identycznego rozstrzygnięcia w INNYM.
   Biznesu" od 30.04.2018).
 - stasik-kancelaria.pl — strategia równoległego wniosku GIP+ZUS,
   automatyczne przekazanie interpretacji GIP do ZUS/KAS.
-```

@@ -28,7 +28,7 @@ OSOBA PRAWNA: Skarb Państwa + jednostki, którym przepisy przyznają osobowoś�
   → ELI (RZĄD 1): KC art. 33–43
 
 JEDNOSTKA ORGANIZACYJNA NIE POSIADAJĄCA OSOBOWOŚCI PRAWNEJ (JONIOPO):
-  art. 331 KC — "ułomna osoba prawna"; spółka jawna, partnerska, komandytowa,
+  art. 33¹ KC — "ułomna osoba prawna"; spółka jawna, partnerska, komandytowa,
   komandytowo-akcyjna; stowarzyszenie zwykłe
 ```
 
@@ -123,7 +123,8 @@ DOMNIEMANIE POSIADANIA (art. 339 KC):
 
 OCHRONA POSIADANIA (art. 344, 346 KC):
   Roszczenie posesoryjne: w ciągu 1 roku od naruszenia/utraty
-  Zakaz samowolnej egzekucji posiadania → roszczenie negatoryjne
+  Zakaz samowolnego naruszania posiadania (art. 342 KC) → roszczenie posesoryjne o przywrócenie
+  stanu poprzedniego i zaniechanie naruszeń (art. 344 § 1 KC); po roku wygasa (§ 2)
 ```
 
 ### B.3 WŁASNOŚĆ

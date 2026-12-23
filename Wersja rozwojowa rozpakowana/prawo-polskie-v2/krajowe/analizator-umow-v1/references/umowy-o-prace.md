@@ -68,7 +68,7 @@ FORMA (art. 29 §2 KP):
   jeśli sama umowa jest niekompletna.
 
 ODRĘBNY OBOWIĄZEK INFORMACYJNY (art. 29 §3 KP — NIE jest to treść samej
-umowy, lecz osobna informacja pisemna w ciągu 7 dni od DOPUSZCZENIA
+umowy, lecz osobna informacja w postaci papierowej lub elektronicznej w ciągu 7 dni od DOPUSZCZENIA
 PRACOWNIKA DO PRACY — ⚠️ POPRAWIONE 2026-08-08 (FAZA 3E/ZASADA 14):
 poprzednia wersja BŁĘDNIE liczyła termin "od zawarcia umowy" — PO
 nowelizacji z 26.04.2023 r. punktem odniesienia jest DOPUSZCZENIE DO
@@ -78,7 +78,9 @@ PRACY, NIE data podpisania umowy — TE DWIE daty MOGĄ się RÓŻNIĆ
 przepisu (inforlex.pl: "maksymalnie w terminie 7 dni od dnia
 dopuszczenia pracownika do pracy [a nie tak jak dotychczas — od dnia
 zawarcia umowy o pracę]")):
-□ Obowiązująca pracownika dobowa i tygodniowa norma czasu pracy
+□ Obowiązująca pracownika dobowa i tygodniowa norma oraz wymiar czasu pracy, przerwy, odpoczynek, nadgodziny
+□ Składniki wynagrodzenia inne niż uzgodnione w umowie, szkolenia, procedura i termin odwołania do sądu pracy
+□ Do 30 dni: instytucja zabezpieczenia społecznego (art. 29 § 3 pkt 2)
 □ Częstotliwość wypłat wynagrodzenia
 □ Wymiar przysługującego urlopu wypoczynkowego
 □ Długość okresu wypowiedzenia
@@ -150,14 +152,14 @@ REKOMENDACJA:
 PROBLEM: Pracodawca wprowadza zakaz konkurencji po ustaniu stosunku pracy
          z klauzulą "pracodawca może zwolnić pracownika z zakazu"
          → Pracownik nie wie, czy zakaz go wiąże — prawna niepewność
-         → Art. 101² §2 KP: zakaz = OBOWIĄZKOWE odszkodowanie min. 25% wynagrodzenia
+         → Art. 101² §3 KP: zakaz = OBOWIĄZKOWE odszkodowanie min. 25% wynagrodzenia
 
 WERYFIKUJ: ELI (RZĄD 1) → KP art. 101² §2 i §3
 
 BEZWZGLĘDNE WYMOGI ART. 101² KP:
 □ Forma pisemna pod rygorem nieważności
 □ Odszkodowanie min. 25% wynagrodzenia za każdy miesiąc zakazu
-□ Zdefiniowany zakres terytorialny i przedmiotowy zakazu
+□ Okres obowiązywania zakazu i wysokość odszkodowania (§ 1); zakres przedmiotowy, terytorialny — zalecany
 
 PEŁNA ANALIZA (pułapki zwolnienia z zakazu, miarkowanie kary, matryca reżimów):
 → OBOWIĄZKOWO wczytaj: view prawo-polskie-v2/krajowe/analizator-umow-v1/references/zakaz-konkurencji.md (Moduł I)
@@ -175,7 +177,7 @@ WERYFIKUJ: ELI (RZĄD 1) → KP art. 114–122 (mienie powierzone, szkoda)
 HIERARCHIA ODPOWIEDZIALNOŚCI KP:
   Wina nieumyślna → max 3 wynagrodzenia miesięczne (art. 119 KP)
   Wina umyślna → pełna odpowiedzialność, do wysokości rzeczywistej szkody (art. 122 KP)
-  Mienie powierzone → pełna odpowiedzialność do wartości mienia (art. 124 KP)
+  Mienie powierzone → odpowiedzialność w pełnej wysokości za szkodę w tym mieniu (art. 124 KP)
   Mienie powierzone przez niedbałość → pracownik może wnioskować o miarkowanie
 
 KLAUZULA NIEWAŻNA (bezwzględnie):
@@ -220,7 +222,7 @@ MECHANIZM: "Pracownik zobowiązuje się nie ujawniać know-how, metod pracy,
             + faktycznie niemożliwe jest pracowanie w branży bez tych zasobów
             = de facto zakaz konkurencji
 
-PEŁNA ANALIZA (ustawa o ochronie tajemnic przedsiębiorstwa, trzy kryteria,
+PEŁNA ANALIZA (art. 11 ustawy o zwalczaniu nieuczciwej konkurencji, trzy kryteria,
 wzorzec rekomendowanej klauzuli):
 → OBOWIĄZKOWO wczytaj: view prawo-polskie-v2/krajowe/analizator-umow-v1/references/zakaz-konkurencji.md (Moduł I)
   szczególnie: I.3 Pułapka ZK-8 (tajemnica przedsiębiorstwa jako obejście zakazu)
@@ -292,7 +294,7 @@ CZĘSTE UCHYBIENIA PRACODAWCY:
 OCHRONA PRACOWNIKA:
   → 21 dni od doręczenia na złożenie odwołania do Sądu Pracy (art. 264 §1 KP)
   → Weryfikuj: ELI (RZĄD 1) → KP art. 264 → AKTUALNY termin (zmieniał się!)
-  → Sąd Pracy: przywrócenie do pracy lub odszkodowanie (max 3/6/12 miesięcy)
+  → Sąd Pracy: przywrócenie do pracy lub odszkodowanie w wysokości wynagrodzenia za okres wypowiedzenia (art. 58 KP)
 ```
 
 ### PUŁAPKA P-10 — Umowa na czas określony bez limitów (MEDIUM RISK)
@@ -307,8 +309,8 @@ OBOWIĄZUJĄCE LIMITY (weryfikuj online — ulegały zmianom!):
   □ Max łączny czas 33 miesiące
   → Przekroczenie = automatyczne przekształcenie w umowę na czas nieokreślony
 
-PUŁAPKA: Przerwa <1 miesiąca między umowami → "odnowienie" limitu
-  Pracodawcy stosują: 33 miesiące → przerwa 3 tygodnie → nowe 33 miesiące
+PUŁAPKA: przerwa między umowami NIE odnawia limitu — liczy się łączny okres i liczba umów między tymi samymi stronami
+  Schemat 33 miesiące → przerwa → nowe 33 miesiące jest niezgodny z art. 25¹ KP
   → Sprawdź orzecznictwo SN w tym zakresie
 
 OCHRONA TERMINOWA A ZWOLNIENIA GRUPOWE:
@@ -322,14 +324,14 @@ PROBLEM: "Pracodawca zastrzega prawo do monitorowania poczty służbowej,
           → RODO + KP: monitoring dozwolony ale z warunkami
 
 WERYFIKUJ:
-  isap.sejm.gov.pl → KP art. 22² i 22³ (monitoring w pracy — dodane w 2019)
+  isap.sejm.gov.pl → KP art. 22² i 22³ (monitoring w pracy — dodane w 2018, Dz.U. 2018 poz. 1000)
   UODO → wytyczne w sprawie monitoringu pracowników
 
 WYMOGI LEGALNE MONITORINGU:
 □ Cel monitoringu określony i uzasadniony
-□ Pracownicy poinformowani przed wdrożeniem (nie w dniu startu!)
+□ Pracownicy poinformowani najpóźniej 2 tygodnie przed uruchomieniem (art. 22² § 7 KP)
 □ Oznaczenie monitorowanych obszarów
-□ Max 3 miesiące przechowywania nagrań (art. 22² §6 KP)
+□ Max 3 miesiące przechowywania nagrań (art. 22² §3 KP)
 □ Poczta prywatna NIGDY nie może być monitorowana
 □ Monitoring GPS — tylko pojazd służbowy, nie prywatny
 
@@ -358,7 +360,7 @@ SCHEMAT MIARKOWANIA:
 
 REKOMENDACJA:
   „§X. Obowiązek zwrotu kosztów szkolenia zmniejsza się proporcjonalnie
-  o [1/n] za każdy rok przepracowany po ukończeniu szkolenia, gdzie n = [3/5].
+  o [1/n] za każdy rok przepracowany po ukończeniu szkolenia, gdzie n = liczba lat z umowy, najwyżej 3 (art. 103⁵ KP).
   Pracownik nie jest zobowiązany do zwrotu w przypadku rozwiązania umowy
   przez Pracodawcę z przyczyn niezawinionych przez Pracownika."
 ```
@@ -379,11 +381,11 @@ OCHRONA BEZWZGLĘDNA (zakaz wypowiedzenia i rozwiązania):
 □ Nieobecność usprawiedliwiona (choroba do określonego limitu) — art. 41 KP
 □ Członkowie zarządu związku zawodowego — ustawa o związkach zawodowych
 
-OCHRONA WZGLĘDNA (możliwe wypowiedzenie tylko z ważnych przyczyn):
-□ 4 lata przed emeryturą — art. 39 KP
-□ Działacze związkowi — art. 32 ustawy o ZZ
+OCHRONA Z WYJĄTKAMI LUB ZA ZGODĄ (sprawdź przepis przy każdej grupie):
+□ 4 lata przed emeryturą — zakaz wypowiedzenia, art. 39 KP (wyjątek: art. 40 KP)
+□ Działacze związkowi — wymagana zgoda zarządu organizacji, art. 32 ustawy o ZZ
 □ Inspektor pracy — ustawa o PIP
-□ Żołnierze rezerwy — ustawa o powszechnym obowiązku obrony
+□ Powołani do zasadniczej lub terytorialnej służby wojskowej — art. 303–306 ustawy o obronie Ojczyzny
 
 PUŁAPKA PRACODAWCY: Wypowiedzenie pracownikowi w ciąży = nieważne
   + obowiązek przywrócenia + odszkodowanie + składki za cały okres
@@ -410,13 +412,14 @@ PUŁAPKA PRACODAWCY: Wypowiedzenie pracownikowi w ciąży = nieważne
   (CAL-2 c); dwie kary za tę samą poufność — CAL-2 b.
 
 WERYFIKUJ: ELI (RZĄD 1) → KP art. 171 (ekwiwalent za urlop)
-           → obowiązek wypłaty w dniu rozwiązania UoP lub następnym roboczym
+           → wypłata w terminie wypłaty wynagrodzenia; gdy przypada on przed ustaniem
+             stosunku pracy — w 10 dni od ustania (§ 4–5)
 ```
 
 ### H.4.2 Świadectwo pracy — co sprawdzić
 
 ```
-Termin wystawienia: niezwłocznie, max 7 dni od rozwiązania (weryfikuj: KP art. 97)
+Termin wystawienia: w dniu ustania stosunku pracy; 7 dni na przesłanie, gdy wydanie w tym dniu jest obiektywnie niemożliwe (art. 97 § 1 KP)
 Obowiązkowe elementy (weryfikuj rozporządzenie w sprawie świadectwa pracy):
 □ Okres zatrudnienia i wymiar etatu
 □ Rodzaj pracy (stanowisko)
@@ -425,7 +428,7 @@ Obowiązkowe elementy (weryfikuj rozporządzenie w sprawie świadectwa pracy):
 □ Wynagrodzenie dla ZUS / okresy nieskładkowe
 □ Informacja o zajęciu komorniczym (jeśli dotyczy)
 
-PRAWO DO SPROSTOWANIA: 7 dni na wniosek o sprostowanie
+PRAWO DO SPROSTOWANIA: 14 dni od otrzymania świadectwa na wniosek; po odmowie 14 dni do sądu pracy
 PRAWO DO SĄDU: Sąd Pracy może nakazać sprostowanie (art. 97 §2¹ KP)
 ```
 
@@ -461,11 +464,11 @@ PRAWO DO SĄDU: Sąd Pracy może nakazać sprostowanie (art. 97 §2¹ KP)
 3. W przypadku rozwiązania stosunku pracy przez Pracownika lub przez Pracodawcę
    z winy Pracownika przed upływem okresu wskazanego w ust. 2,
    Pracownik zwróci koszty szkolenia proporcjonalnie:
-   - przepracowanie 0–12 mies. → zwrot 100% kosztów;
-   - przepracowanie 13–24 mies. → zwrot 67% kosztów;
-   - przepracowanie 25–36 mies. → zwrot 33% kosztów.
+   koszty × (liczba nieprzepracowanych miesięcy ÷ liczba miesięcy z ust. 2).
 4. Obowiązek zwrotu nie powstaje w przypadku rozwiązania umowy przez Pracodawcę
-   z przyczyn niedotyczących Pracownika lub wygaśnięcia umowy.
+   z przyczyn niedotyczących Pracownika lub wygaśnięcia umowy, ani gdy Pracownik
+   rozwiązał umowę z przyczyn określonych w art. 94³ KP albo zasadnie na podstawie
+   art. 55 KP (art. 103⁵ pkt 3–4 KP).
 ```
 
 ### Szablon: Monitoring w miejscu pracy (zgodny z KP i RODO)

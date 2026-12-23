@@ -12,8 +12,8 @@
 
 ### BAS-006 — Świadczenie towarzyszące (DR-10)
 ```
-Weryfikacja: ustawa o działalności leczniczej art. 5 pkt 40
-  (**Dz.U. 2026 poz. 156 t.j.** ✅ [VER] RZĄD 1 2026-09-10l — ⛔ KROK 2C: 1 nowelizacja po nim; poprzedni zapis `2024 poz. 799` — wygaśnięcie aktu)
+Weryfikacja: ustawa o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych
+  art. 5 pkt 38 (Dz.U. 2025 poz. 1461 t.j.)
 → Patrz BAS-005 powyżej (zintegrowano w jednym rekordzie)
 ```
 
@@ -29,11 +29,12 @@ JEDNOSTKA BUDŻETOWA (art. 11 UFP):
 
 INSTYTUCJA GOSPODARKI BUDŻETOWEJ (art. 23 UFP):
   Jednostka SFP prowadząca odpłatną działalność i pokrywająca koszty z
-  uzyskiwanych przychodów. Zysk = przychód budżetu.
-  Przykłady: KPRM, drukarnia skarbowa, niektóre jednostki MON
+  uzyskiwanych przychodów; ma osobowość prawną. Zysk netto zasila fundusz zapasowy (art. 28 ust. 8).
+  KPRM nie jest IGB — jest jednostką obsługującą Prezesa RM
 
 REGUŁA: Każda jednostka budżetowa i IGB podlega rozliczeniu z budżetem;
-  nie mają zdolności upadłościowej. Zobowiązania płacone przez SP.
+  nie mają zdolności upadłościowej. Zobowiązania jednostki budżetowej obciążają SP lub JST;
+  IGB jako osoba prawna pokrywa zobowiązania z własnych przychodów (art. 23 ust. 1 pkt 2).
 ```
 
 ### BAS-106 — Status gołębi: drób vs zwierzęta gospodarskie
@@ -72,7 +73,7 @@ KATEGORIE:
   Żołnierz pełniący czynną służbę: ćwiczenia, szkolenia, powołanie
 
 PRAWA PROCESOWE:
-  → KPK art. 638: sprawy wojskowych = właściwe sądy wojskowe (WOs)
+  → KPK art. 647: sprawy wojskowych = właściwe sądy wojskowe (WOs)
   → Prawa pracownicze: ustawa pragmatyczna MON (nie KP co do zasady)
   → Zakaz rozwiązania stosunku służbowego w czasie służby bez zgody przełożonego
 
@@ -93,7 +94,8 @@ Weryfikacja: ustawa o finansach publicznych art. 211 (**Dz.U. 2026 poz. 1447 t.j
 Definicja: Roczny plan dochodów i wydatków jednostki samorządu terytorialnego,
   uchwalany przez organ stanowiący JST (radę gminy/powiatu/sejmik województwa).
 Podstawa: art. 211 ustawy o finansach publicznych (**Dz.U. 2026 poz. 1447 t.j.** ✅ [VER] RZĄD 1 ELI 2026-11-11 (obwieszczenie 2.10.2026, stan na 27.09.2026; obejmuje m.in. 2025/1846, 2026/426, 635, 680, 912))
-Reguła: Budżet JST jest częścią Wieloletniej Prognozy Finansowej (WPF) —
+Reguła: Budżet JST jest częścią uchwały budżetowej (art. 211 ust. 5 UFP), odrębnej od Wieloletniej
+  Prognozy Finansowej (WPF); wartości w obu muszą być zgodne (art. 229 UFP) —
   wydatki majątkowe wymagają pokrycia w WPF co najmniej przez okres realizacji.
 ```
 
@@ -113,8 +115,8 @@ Definicja: Fundusz ustawowo wyodrębniony z budżetu państwa, posiadający plan
   i przeznaczony na realizację określonego zadania publicznego.
 Podstawa: art. 29 ust. 1 ustawy o finansach publicznych
 Przykłady: Fundusz Ubezpieczeń Społecznych (FUS), Fundusz Pracy, PFRON
-Reguła: Fundusz celowy ≠ fundusz rezerwowy; ma własny plan finansowy zatwierdzany
-  przez ministra finansów; nie ma osobowości prawnej (z wyjątkami ustawowymi)
+Reguła: Fundusz celowy ≠ fundusz rezerwowy; ma własny plan finansowy, którego projekt
+  przekazuje się Ministrowi Finansów (art. 29 ust. 9); nie ma osobowości prawnej (art. 29 ust. 2)
 ```
 
 ### BAS-050 — Wieloletnia prognoza finansowa (WPF)
@@ -169,7 +171,8 @@ Definicja: Procedura UE wobec państwa członkowskiego, które naruszyło kryter
   fiskalne traktatu (deficyt > 3% PKB lub dług > 60% PKB).
 Podstawa: art. 126 TFUE + rozporządzenie 1467/97 (Pakt Stabilności i Wzrostu)
 Reguła: EDP → Komisja Europejska wszczyna → Rada ECOFIN wydaje zalecenia →
-  sankcje finansowe możliwe przy niewykonaniu. Polska była objęta EDP 2009–2015.
+  sankcje finansowe możliwe przy niewykonaniu. Polska była objęta EDP 2009–2015 i została nią objęta
+  ponownie w lipcu 2024 r.
   ⚠️ Weryfikuj aktualny status: web_search "Polska procedura nadmiernego deficytu 2025 2026 EDP"
 ```
 
@@ -180,7 +183,8 @@ Definicja: Jednostka sektora finansów publicznych tworzona przez ministra lub o
   kierujący jednostką nadrzędną, prowadząca odpłatną działalność i pokrywająca
   koszty z uzyskiwanych przychodów (może być dofinansowana z budżetu).
 Podstawa: art. 23–28 ustawy o finansach publicznych
-Reguła: IGB ≠ agencja wykonawcza (agencja ma własną ustawę; IGB — zarządzenie ministra).
+Reguła: IGB ≠ agencja wykonawcza (agencja ma własną ustawę; IGB tworzy minister lub Szef KPRM
+  za zgodą RM albo organ z art. 139 ust. 2 UFP).
   IGB może udzielać zamówień publicznych i zawierać umowy cywilnoprawne.
 ```
 
@@ -202,8 +206,8 @@ Weryfikacja: ustawa o dochodach JST (ustawa z 1.10.2024 — **t.j. Dz.U. 2026 po
 Definicja: Świadczenie publicznoprawne z budżetu państwa przekazywane JST
   bez obowiązku rozliczania konkretnego celu — JST swobodnie decyduje o przeznaczeniu.
 Podstawa: ustawa o dochodach JST (ustawa z 1.10.2024 — **t.j. Dz.U. 2026 poz. 1252** ✅ [VER] RZĄD 1 2026-11-14; stara ustawa z 2003 r. uchylona, jej ostatni t.j. `2024/356` ma status *uchylony* — nie podstawiać go jako aktualnego)
-Składowe: część oświatowa (BAS-077), część wyrównawcza (BAS-078),
-  część równoważąca/regionalna (BAS-079/080)
+Składowe: od 2025 r. brak podziału na części; subwencja wynika z potrzeb finansowych JST:
+  wyrównawczych, oświatowych, rozwojowych, ekologicznych i uzupełniających (art. 23 i 31)
 Reguła: Subwencja ogólna ≠ dotacja celowa (ta wymaga rozliczenia konkretnego celu
   i podlega zwrotowi przy niewykonaniu). Subwencja raz wypłacona — bez zwrotu.
 ```
@@ -229,7 +233,8 @@ DOCHODY BIEŻĄCE: wpływy przeznaczane na finansowanie wydatków bieżących
   wydatki bieżące → złota reguła budżetowa.
 DOCHODY MAJĄTKOWE: ze sprzedaży majątku, przekształcenia prawa użytkowania
   wieczystego, dotacje na inwestycje; przeznaczane na wydatki majątkowe.
-Reguła: Budżet JST nie może mieć deficytu bieżącego — zakaz art. 242 UFP.
+Reguła: planowane wydatki bieżące nie mogą przekraczać dochodów bieżących powiększonych
+  o przychody z art. 217 ust. 2 pkt 5, 7 i 8 UFP (art. 242 ust. 1).
 ```
 
 ### BAS-090 — System dochodów JST
@@ -264,7 +269,7 @@ Reguła: Katalog ZAMKNIĘTY — podmiot spoza listy art. 9 UFP nie należy do SF
 ```
 Weryfikacja: ustawa o poręczeniach i gwarancjach udzielanych przez SP
   (Dz.U. 2024 poz. 291 t.j. ze zm.; nowelizacje po t.j.: 2026/635, 2026/680 — ✅ [VER] RZĄD 1 2026-10-09 (ELI); było błędnie 2024 poz. 836 = rozporządzenie o likwidacji funduszy inwestycyjnych)
-PORĘCZENIE SP (art. 89 ust. 1 pkt 4 UFP):
+PORĘCZENIE SP (ustawa o poręczeniach i gwarancjach udzielanych przez SP):
   Zobowiązanie SP do spełnienia świadczenia pieniężnego w razie niewykonania
   go przez dłużnika głównego — akcesoryjne, wygasa z głównym zobowiązaniem.
 GWARANCJA SP:
@@ -346,7 +351,8 @@ Definicja: Powierzenie cudzoziemcowi wykonywania pracy bez wymaganego:
   c) przy pracy niezgodnej z warunkami zezwolenia
 
 Sankcje dla pracodawcy:
-  → Grzywna do 30 000 zł (wykroczenie z KP) lub wyższa (tryb karny KKS)
+  → Grzywna od 3 000 zł do 50 000 zł (art. 84 ust. 1 ustawy o warunkach dopuszczalności powierzania
+    pracy cudzoziemcom, Dz.U. 2026 poz. 1603); przestępstwa: art. 9 i nast. ustawy z 15.06.2012 r.
   → Zakaz udziału w postępowaniach PZP
   → Obowiązek zwrotu dofinansowań UE
   → Odpowiedzialność solidarna za zaległe wynagrodzenie cudzoziemca
@@ -367,7 +373,8 @@ DEFINICJA OBOWIĄZKU:
     której przedmiotem jest nabycie dostaw, usług lub robót budowlanych.
 
 KLUCZOWE PARAMETRY:
-  → Brak progu kwotowego (nawet umowy za 1 zł podlegają rejestracji!)
+  → Brak progu kwotowego, ale tylko umowy w formie pisemnej, dokumentowej, elektronicznej
+    albo innej szczególnej; wyłączenia: art. 34a ust. 5
   → Start obowiązku raportowania: 01.07.2026 (dla umów zawartych od tej daty)
   → Termin na wpis: 30 dni od zawarcia umowy
   → Usunięcie z CRU: 5 lat od końca roku, w którym umowa przestała obowiązywać

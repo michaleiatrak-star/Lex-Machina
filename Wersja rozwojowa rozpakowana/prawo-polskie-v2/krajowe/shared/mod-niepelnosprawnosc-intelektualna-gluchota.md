@@ -31,7 +31,7 @@ TERMINOLOGIA PRAWNA vs KLINICZNA:
   → DSM-5: "intellectual disability"
 
   W prawie polskim: obie terminologie współistnieją w różnych aktach.
-  KC art. 13 nadal używa "choroby psychicznej" i "niedorozwołu umysłowego"
+  KC art. 13 nadal używa "choroby psychicznej" i "niedorozwoju umysłowego"
   — weryfikuj aktualny status projektu nowelizacji KC.
 ```
 
@@ -101,9 +101,10 @@ UBEZWŁASNOWOLNIENIE CAŁKOWITE (art. 13 KC):
   Skutek:
   → Brak zdolności do czynności prawnych (jak dziecko < 13 lat)
   → Czynności prawne dokonuje OPIEKUN PRAWNY (wymaga zgody sądu opiek.)
-  → Testament: nieważny (art. 12 KC)
+  → Testament: nieważny (art. 944 § 1 KC)
   → Prawo wyborcze: wyłączone (art. 62 ust. 2 Konstytucji)
-  → Sąd rejonowy, tryb nieprocesowy, obowiązkowy udział biegłego psychiatry
+  → Sąd okręgowy (art. 544 § 1 KPC), tryb nieprocesowy, obowiązkowe badanie przez biegłego
+    psychiatrę lub neurologa, a także psychologa (art. 553 § 1 KPC)
 
 UBEZWŁASNOWOLNIENIE CZĘŚCIOWE (art. 16 KC):
   Przesłanki:
@@ -112,10 +113,11 @@ UBEZWŁASNOWOLNIENIE CZĘŚCIOWE (art. 16 KC):
 
   Skutek:
   → Ograniczona zdolność do czynności prawnych (jak 13–18 lat)
-  → Czynności przekraczające zwykły zarząd: wymagają zgody KURATORA
+  → Zaciąganie zobowiązań i rozporządzanie prawem: wymaga zgody KURATORA (art. 17 KC)
   → Czynności "drobne bieżące": dokonuje samodzielnie (art. 20 KC)
-  → Małżeństwo: wymaga zezwolenia sądu opiek. (art. 12 KRO)
-  → Testament: ważny (osoba zachowuje testamenti factio activa)
+  → Małżeństwo: samo ubezwłasnowolnienie częściowe nie jest zakazem; przy chorobie psychicznej
+    albo niedorozwoju umysłowym potrzebne zezwolenie sądu (art. 12 § 1 KRO)
+  → Testament: nieważny — brak pełnej zdolności do czynności prawnych (art. 944 § 1 KC)
 
 ⚠️⚠️ ALERT LEGISLACYJNY — STAN NA 06.06.2026 ⚠️⚠️
   RZĄD PRZYJĄŁ projekt ustawy o instrumentach wspieranego podejmowania decyzji
@@ -149,16 +151,18 @@ Podstawa: KPK art. 79 §1 (Dz.U. 2026 poz. 490 t.j. — weryfikuj)
 
 OBLIGATORYJNE PODSTAWY DOTYCZĄCE NI:
 
-  pkt 3: "jest głuchy, niemy lub niewidomy"
-  → NIE obejmuje wprost NI — ale patrz pkt 4!
+  pkt 2: "jest głuchy, niemy lub niewidomy"
+  → NIE obejmuje wprost NI — ale patrz pkt 3 i 4!
 
-  pkt 4: "zachodzi uzasadniona wątpliwość co do jego poczytalności"
-  → KLUCZOWY dla NI: każde uzasadnione przypuszczenie o zaburzeniach
+  pkt 3: uzasadniona wątpliwość co do poczytalności w czasie popełnienia czynu
+  pkt 4: uzasadniona wątpliwość, czy stan zdrowia psychicznego pozwala na udział
+    w postępowaniu lub samodzielną i rozsądną obronę
+  → KLUCZOWE dla NI: każde uzasadnione przypuszczenie o zaburzeniach
     intelektualnych trigguje obowiązek zasięgnięcia opinii biegłych psychiatrów
   → "Uzasadniona wątpliwość" = musi mieć oparcie w konkretnych okolicznościach,
     nie w abstrakcyjnym domyśle (orzecznictwo SN)
 
-  §2: Sąd może orzec, że udział obrońcy nie jest obowiązkowy, jeżeli:
+  §4: Sąd orzeka, że udział obrońcy nie jest obowiązkowy, jeżeli:
   → biegli psychiatrzy stwierdzą, że poczytalność ZARÓWNO w chwili czynu
     jak i w trakcie postępowania nie budzi wątpliwości
   → → po takiej opinii: możliwe cofnięcie obrońcy z urzędu
@@ -186,19 +190,21 @@ ZDOLNOŚĆ PROCESOWA (art. 65 KPC — weryfikuj):
   Ubezwłasnowolniony całkowicie: brak zdolności procesowej
   → działa przez PRZEDSTAWICIELA USTAWOWEGO (opiekun)
   Ubezwłasnowolniony częściowo: ograniczona zdolność procesowa
-  → może samodzielnie działać w sprawach dotyczących jego osobiście
+  → może samodzielnie działać w sprawach wynikających z czynności prawnych,
+    których może dokonywać samodzielnie (art. 65 § 2 KPC)
 
 POSTĘPOWANIE O UBEZWŁASNOWOLNIENIE (art. 544–560 KPC):
   → Sąd okręgowy (właściwość wyłączna)
-  → Wniosek: małżonek, krewni w linii prostej i rodzeństwo, przedstaw. ustawy,
-    prokurator; w szczeg. przypadkach organizacje pozarządowe
+  → Wniosek: małżonek, krewni w linii prostej i rodzeństwo (nie, gdy osoba ma
+    przedstawiciela ustawowego), przedstaw. ustawowy, prokurator; organizacje
+    pozarządowe mogą tylko wstąpić do postępowania (art. 545, 546 § 3 KPC)
   → Obowiązkowe: wysłuchanie osoby, której dotyczy (nawet bezpośrednio przez sąd)
-  → Obowiązkowe: opinia co najmniej dwóch biegłych psychiatrów (i psychologa)
+  → Obowiązkowe: badanie przez biegłego psychiatrę lub neurologa, a także psychologa (art. 553 § 1 KPC)
   → Udział Prokuratora: uczestnik postępowania z mocy prawa
   → ETPC: postępowanie musi spełniać standardy rzetelnego procesu (art. 6 EKPC)
 
 ŚWIADEK z NI:
-  Art. 261 KPC: świadkiem może być każdy, kto jest w stanie spostrzegać i
+  Art. 259 pkt 1 KPC (a contrario): świadkiem może być każdy, kto jest w stanie spostrzegać i
   komunikować spostrzeżenia. NI per se nie wyklucza zeznań.
   Ocena wiarygodności: zawsze przez sąd, z pomocą biegłego psychologa.
 ```
@@ -215,14 +221,14 @@ ART. 31 §1 KK — NIEPOCZYTALNOŚĆ:
 
   Skutek: umorzenie postępowania (art. 17 §1 pkt 2 KPK)
   + możliwe zastosowanie środka zabezpieczającego (art. 93a–93g KK):
-    → Pobyt w zakładzie psychiatrycznym (art. 93b KK)
-    → Terapia (art. 93d KK)
+    → Pobyt w zakładzie psychiatrycznym (art. 93g KK)
+    → Terapia (art. 93f KK)
     → Zakaz zajmowania stanowisk, nakaz opuszczenia lokalu itp.
 
 ART. 93a §1 KK — ŚRODKI ZABEZPIECZAJĄCE:
   Dla niepoczytalnych (art. 31 §1 KK): gdy zachodzi wysokie prawdopodobieństwo
   ponownego popełnienia czynu zabronionego — sąd może orzec:
-  → pobyt w odpowiednim zakładzie psychiatrycznym (bezterminowo, z roczną kontrolą)
+  → pobyt w odpowiednim zakładzie psychiatrycznym (bezterminowo, kontrola sądu nie rzadziej niż co 6 miesięcy — art. 204 § 1 KKW)
   → terapię, elektroniczny nadzór itp.
 ```
 
@@ -265,7 +271,7 @@ USTAWA O JĘZYKU MIGOWYM art. 11 (Dz.U. 2023 poz. 20):
   → dostęp do tłumacza PJM, SJM lub SKOGN
   → lub pracownika posługującego się tymi środkami
   → lub środków wspierających komunikowanie się
-  Czas realizacji wniosku: 3 dni robocze od złożenia wniosku przez osobę uprawnioną
+  Zgłoszenie: co najmniej 3 dni robocze przed zdarzeniem, z wyjątkiem sytuacji nagłych (art. 12 ust. 1)
   Bezpłatne: dla osoby z orzeczeniem o niepełnosprawności
   Podmioty zobowiązane: organy adm. publ. + policja + PSP + straż gminna
     + jednostki ratownictwa medycznego + podmioty lecznicze
@@ -278,19 +284,21 @@ POSTĘPOWANIE KARNE — KPK art. 72 §2 (w zw. z art. 79 §1 pkt 2):
   → Pouczenie praw: musi być przekazane w PJM/SJM — pouczenie pisemne
     po polsku jest NIEWYSTARCZAJĄCE dla osoby głuchej używającej PJM!
 
-  Wyrok SN / stanowisko Defensor Iuris:
-  → Czynność procesowa bez tłumacza = nieważność postępowania
+  Podstawa: art. 204 § 1 pkt 1 KPK:
+  → Tłumacza wzywa się do przesłuchania głuchego lub niemego, gdy nie wystarcza
+    porozumienie się za pomocą pisma; brak tłumacza to zarzut obrazy przepisów
+    postępowania (art. 438 pkt 2 KPK), nie bezwzględna przyczyna z art. 439 KPK
   → Koszt tłumacza: ponosi Skarb Państwa (nie strona)
   → Kontakt z obrońcą przez tłumacza: obowiązek sądu, nie płatny przez
     oskarżonego (wbrew błędnym praktykom sądów)
 
-POSTĘPOWANIE CYWILNE — KPC art. 256:
-  "Osoba niema lub głucha składa zeznania na piśmie lub przy pomocy biegłego"
+POSTĘPOWANIE CYWILNE — KPC art. 271 § 2:
+  "Niemi i głusi składają zeznania na piśmie lub przy pomocy biegłego."
   → Tłumacz języka migowego = biegły w postępowaniu cywilnym
   → Analogicznie: oświadczenia, zarzuty, wnioski dowodowe na rozprawie
     → prawo do wnioskowania o tłumacza
 
-POSTĘPOWANIE ADMINISTRACYJNE — KPA art. 79a (weryfikuj):
+POSTĘPOWANIE ADMINISTRACYJNE — art. 11 i 12 ustawy o języku migowym (Dz.U. 2023 poz. 20):
   Ustawa o języku migowym odsyła do KPA art. 5 §2 pkt 3 (organ adm. publ.)
   → obowiązek zapewnienia tłumacza przy czynnościach urzędowych
 ```
@@ -371,14 +379,14 @@ web_search: "świadczenie wspierające kwoty 2025 2026 aktualne tabela"
 Podstawa: ustawa o rehabilitacji (Dz.U. 2026 poz. 884 t.j.)
 
 Miesięczne dofinansowanie PFRON od wynagrodzenia pracownika z NI lub 03-L:
-  Znaczny stopień:  2 400 zł/mies. (podstawowa)
-  Umiarkowany:      1 350 zł/mies.
-  Lekki:              500 zł/mies.
+  Znaczny stopień:  2 760 zł/mies. (podstawowa)
+  Umiarkowany:      1 550 zł/mies.
+  Lekki:              575 zł/mies.
 
-PODWYŻSZONA STAWKA (+900 zł) dla "schorzeń szczególnych":
+PODWYŻSZONA STAWKA dla "schorzeń szczególnych" (art. 26a ust. 1b):
+  +1 380 zł (znaczny) / +1 035 zł (umiarkowany) / +690 zł (lekki)
   → Osoby z NI (01-U): kwalifikują się do podwyższonej stawki
-  → Osoby z 03-L głuche: UWAGA — kwalifikacja zależy od stopnia;
-    nie każda osoba z 03-L automatycznie kwalifikuje się
+  → Osoby z 03-L głuche: samo 03-L NIE uprawnia do podwyższenia
 
   web_search: "PFRON dofinansowanie wynagrodzenie 2025 2026 kwoty aktualne"
   Weryfikuj: pfron.org.pl
@@ -401,11 +409,11 @@ Wniosek: do PCPR (Powiatowe Centrum Pomocy Rodzinie)
 
 ```
 Stopień znaczny (01-U lub 03-L):
-  → PKP/PKS: 49% ulgi (II kl.) + opiekun 95% ulgi
+  → PKP/PKS: 49% ulgi w pociągach osobowych i autobusach zwykłych, 37% w pozostałych + opiekun 95% ulgi
   → Komunikacja miejska: często bezpłatna (zależy od gminy)
 
 Stopień umiarkowany:
-  → 37% ulgi PKP (II kl.)
+  → brak ustawowej ulgi z samego stopnia (37% mają tylko niewidomi — art. 4 ust. 3)
 
 Dotyczy NI i głuchoty identycznie jak innych niepełnosprawności tego stopnia.
 web_search: "ulgi komunikacyjne niepełnosprawny 2025 2026 aktualny katalog"
@@ -445,9 +453,9 @@ TESTAMENT (KC art. 945 §1 pkt 1):
   decyzji i wyrażenie woli (np. głęboka NI w chwili sporządzenia)
   → Nie wymaga ubezwłasnowolnienia — wystarczy wykazanie stanu faktycznego
 
-MAŁŻEŃSTWO (KRO art. 12):
-  Nie może zawrzeć małżeństwa osoba ubezwłasnowolniona całkowicie.
-  Ubezwłasnowolniony częściowo: za zgodą sądu opiekuńczego.
+MAŁŻEŃSTWO (KRO art. 11 i 12):
+  Nie może zawrzeć małżeństwa osoba ubezwłasnowolniona całkowicie (art. 11 § 1).
+  Choroba psychiczna lub niedorozwój umysłowy: za zezwoleniem sądu (art. 12 § 1).
 ```
 
 ---
@@ -499,7 +507,7 @@ AKTY PRAWNE (weryfikuj aktualne t.j. w ELI (RZĄD 1)):
   KPK art. 79: obrona obligatoryjna
     isap.sejm.gov.pl → Dz.U. 2026 poz. 490
   KPK art. 72 §2: tłumacz przy czynnościach
-  KPC art. 256: głuchy jako świadek
+  KPC art. 271 § 2: głuchy jako świadek
   KK art. 31: niepoczytalność; art. 93a: środki zabezpieczające
     isap.sejm.gov.pl → Dz.U. 2026 poz. 1342
   Ustawa o języku migowym z 19.08.2011 r.

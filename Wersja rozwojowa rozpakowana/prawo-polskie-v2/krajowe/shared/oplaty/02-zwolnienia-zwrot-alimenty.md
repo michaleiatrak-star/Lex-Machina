@@ -74,8 +74,8 @@ przeliczać mechanicznie z zaświadczenia o zarobkach.
 > jeszcze w stanie utrzymać się samodzielnie albo wobec osoby niepełnosprawnej
 > może polegać **w całości lub w części na osobistych staraniach** o utrzymanie
 > lub o wychowanie uprawnionego; w takim wypadku świadczenie alimentacyjne
-> pozostałych zobowiązanych polega na pokrywaniu kosztów utrzymania lub
-> wychowania.
+> pozostałych zobowiązanych polega na pokrywaniu w całości lub w części
+> kosztów utrzymania lub wychowania uprawnionego.
 
 ⛔ **Osobiste starania są formą wykonania obowiązku, nie okolicznością
 łagodzącą.** Rodzic sprawujący bieżącą pieczę wykonuje obowiązek w naturze —
@@ -137,7 +137,7 @@ Nie mają obowiązku uiszczenia **kosztów sądowych** (opłaty + wydatki):
 | 6 | prokurator, **RPO**, Rzecznik Praw Dziecka, Rzecznik Praw Pacjenta, Rzecznik Finansowy, Rzecznik MŚP |
 | 7, 11 | **powiatowy (miejski) rzecznik konsumentów** — praktyki ograniczające konkurencję i naruszające zbiorowe interesy (pkt 7) oraz ochrona interesów indywidualnych (pkt 11) |
 | 7a | podmiot upoważniony z art. 46a ustawy o ochronie konkurencji i konsumentów |
-| 8 | **inspektor pracy oraz związki zawodowe** w sprawach z zakresu prawa pracy |
+| 8 | **Główny Inspektor Pracy, okręgowy inspektor pracy oraz związki zawodowe** w sprawach z zakresu prawa pracy |
 | 9 | strona w sprawach związanych z **ochroną zdrowia psychicznego** |
 | 9a | osoba **ubezwłasnowolniona** — o uchylenie lub zmianę ubezwłasnowolnienia |
 | 10 | strona **zwolniona przez sąd** — w zakresie przyznanego zwolnienia |
@@ -195,7 +195,7 @@ opuszczenia mieszkania i zakazy zbliżania się** w sprawach przemocy domowej.
 postępowaniu upominawczym**.
 
 **Ust. 5:** wniosek o **doręczenie orzeczenia z uzasadnieniem**, jeżeli strona
-nie ma obowiązku uiszczenia opłaty od środka zaskarżenia.
+na mocy ustępów poprzedzających nie ma obowiązku uiszczenia opłaty od środka zaskarżenia.
 
 ### C. Skarb Państwa — art. 94
 
@@ -223,7 +223,7 @@ Dla strony działającej samodzielnie stosuje się art. 130 KPC (wezwanie).
 Strona zwolniona, która przegra, może zostać obciążona kosztami zastępstwa
 procesowego strony przeciwnej. To odrębna podstawa i odrębne ryzyko.
 
-⚠️ Art. 109 i 111 KSCU (cofnięcie zwolnienia, odpowiedzialność za nieprawdziwe
+⚠️ Art. 109–111 KSCU (dochodzenie i odmowa przy oczywistej bezzasadności, cofnięcie zwolnienia, odpowiedzialność za nieprawdziwe
 oświadczenie) **nie zostały tu przepisane** — odczytać przy sprawie, w której
 zwolnienie ma być wnioskowane.
 
@@ -333,9 +333,10 @@ podmiotowe z art. 96 ust. 1 inne niż pkt 10 działają nadal.
 
 ⛔ **Art. 106 jest terminem prekluzyjnym w przebraniu.** W sprawach
 wieczystoksięgowych zwolnienie po złożeniu wniosku o wpis jest **niemożliwe** —
-nie „trudne", tylko wykluczone przez przepis.
+nie „trudne", tylko wykluczone przez przepis (wyjątek: obowiązek kosztów powstały po wydaniu
+orzeczenia w postępowaniu wieczystoksięgowym — ust. 4).
 
-⚠️ Art. 109 (cofnięcie zwolnienia) i art. 111 (odpowiedzialność za nieprawdziwe
+⚠️ Art. 109 (dochodzenie, oczywista bezzasadność), art. 110 (cofnięcie zwolnienia) i art. 111 (odpowiedzialność za nieprawdziwe
 oświadczenie) **nadal nie są tu przepisane** — odczytać przy sprawie, w której
 zwolnienie ma być wnioskowane albo jest kwestionowane.
 

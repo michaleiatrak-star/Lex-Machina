@@ -53,8 +53,8 @@ Przykład: IX 2 GC 24/22 → Wydział IX, sekcja 2, repertorium GC (gospodarcze)
 | Cps | Uproszczone | SR |
 | RC | Rodzinne i opiekuńcze | SR (wydz. rodzinny) |
 | Nmo | Nieletni | SR |
-| U | Ubezpieczenia społeczne | SO |
-| P | Pracownicze | SO (wydz. pracy) |
+| U | Ubezpieczenia społeczne | SO, SR (zasiłki, wypadki — art. 477⁸ § 2 KPC) |
+| P | Pracownicze | SR, SO (wydz. pracy) |
 
 ### Sądy Apelacyjne (SA) — sprawy odwoławcze i inne
 
@@ -95,12 +95,15 @@ Przykład: IX 2 GC 24/22 → Wydział IX, sekcja 2, repertorium GC (gospodarcze)
 > **Nota:** SN zmienił sygnatury od 01.01.2021 r. (zmiana techniczna bez skutków procesowych).
 > Sprawa kasacyjna z 2020 r. może mieć sygnaturę III CSK 123/20; ta sama po przyjęciu od 2021 → CSKP.
 
-### Naczelny Sąd Administracyjny (NSA)
+### Sądy administracyjne (NSA i WSA)
 
 ```
-[Izba][Rodzaj]/[Siedziba_WSA] [numer]/[rok]
-Przykład: I SA/Bk 10/23  →  Izba I (Finansowa), skarga administracyjna, WSA Białystok
-Izby: F (Finansowa), G (Gospodarcza), O (Ogólnoadministracyjna)
+NSA: [wydział] [Izba]SK [numer]/[rok]   → skarga kasacyjna
+     FSK (Izba Finansowa), GSK (Gospodarcza), OSK (Ogólnoadministracyjna)
+     Przykład: II FSK 1324/20
+WSA: [wydział] SA/[siedziba] [numer]/[rok]   → skarga
+     Przykład: I SA/Bk 10/23  →  Wydział I, WSA w Białymstoku
+     (cyfra rzymska oznacza wydział, nie izbę)
 ```
 
 ### Trybunał Konstytucyjny (TK)

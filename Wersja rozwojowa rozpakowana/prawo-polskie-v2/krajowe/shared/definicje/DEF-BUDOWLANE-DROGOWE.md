@@ -45,7 +45,8 @@ karta parkingowa, zaskarżenie uchwały rady gminy) istnieje jako
 DEDYKOWANY MODUŁ:
 → `view dr-08-samorzad-terytorialny-prawo-lokalne/modules/mod-UDP-strefy-platnego-parkowania.md`
   (293 linii — zawiera m.in. linię NSA/WSA Białystok II SA/Bk 159/24,
-  zarzuty art. 33 UPEA termin 7 dni — patrz prawo-polskie-v2/krajowe/shared/definicje/DEF-PROCEDURA.md)
+  zarzuty art. 33 UPEA — nie później niż 30 dni od wyegzekwowania obowiązku w całości
+  albo do dnia zapłaty, 7 dni tylko od postanowienia o umorzeniu (§ 5) — patrz prawo-polskie-v2/krajowe/shared/definicje/DEF-PROCEDURA.md)
 
 ---
 
@@ -66,10 +67,15 @@ OBIEKT BUDOWLANY (art. 3 pkt 1 Prawa budowlanego — weryfikuj aktualne brzmieni
 BUDYNEK (def. z u.p.o.l. dla celów podatkowych — INT7.nsf/568AC194):
   = obiekt budowlany + instalacje zapewniające użytkowanie + trwale związany z gruntem
   + wydzielony z przestrzeni za pomocą przegród budowlanych + posiada fundamenty i dach
+  − z wyłączeniem obiektów na materiały sypkie, ciekłe lub gazowe, których podstawowym
+    parametrem jest pojemność (silosy, zbiorniki; art. 1a ust. 1 pkt 1 u.p.o.l.)
 
 BUDOWLA (u.p.o.l. — dla celów podatku od nieruchomości):
-  = obiekt budowlany niebędący budynkiem ani obiektem małej architektury
-  + urządzenie budowlane związane z obiektem budowlanym (zapewnia możliwość użytkowania)
+  od 1.01.2025 własna definicja (art. 1a ust. 1 pkt 2 u.p.o.l., t.j. Dz.U. 2025
+  poz. 707), bez odesłania do Prawa budowlanego:
+  = obiekt niebędący budynkiem WYMIENIONY W ZAŁĄCZNIKU NR 4, wraz z instalacjami
+  + części budowlane m.in. elektrowni wiatrowych i fotowoltaicznych, magazynów energii
+  + urządzenia budowlane (przyłącza, urządzenia instalacyjne) i fundamenty pod maszyny
 
 OBIEKT LINIOWY (interpelacja IZ6.nsf/5A306280):
   = obiekt budowlany o charakterystycznym parametrze długości:

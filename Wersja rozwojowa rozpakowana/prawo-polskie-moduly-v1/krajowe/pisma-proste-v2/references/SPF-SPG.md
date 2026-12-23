@@ -68,8 +68,8 @@ Sygn. akt: [sygnatura sprawy]
 
             WNIOSEK O SPORZĄDZENIE I DORĘCZENIE UZASADNIENIA WYROKU
 
-Na podstawie art. 328 § 1 KPC wnoszę o sporządzenie uzasadnienia wyroku
-wydanego przez [Sąd] w dniu [data ogłoszenia] w sprawie sygn. akt [sygnatura]
+Na podstawie art. 328 § 1 KPC wnoszę o sporządzenie uzasadnienia [całości wyroku /
+wyroku w części dotyczącej: wskazać rozstrzygnięcia] wydanego przez [Sąd] w dniu [data ogłoszenia] w sprawie sygn. akt [sygnatura]
 oraz o jego doręczenie na wskazany adres.
 
 Opłata sądowa w kwocie 100 zł uiszczona — dowód uiszczenia w załączniku.
@@ -166,10 +166,10 @@ Typowe uzasadnienie interesu prawnego:
 |---|---|---|
 | 1 | Zajęcie rachunku bankowego | Najskuteczniejszy dla kwot pieniężnych |
 | 2 | Zajęcie ruchomości | Pojazdy, maszyny, wyposażenie |
-| 3 | Zajęcie wynagrodzenia za pracę | Do wysokości wolnej od zajęcia |
+| 3 | Zajęcie wynagrodzenia za pracę | W granicach potrąceń, z pozostawieniem kwoty wolnej (art. 833 § 1 KPC, art. 87–87¹ KP) |
 | 4 | Zajęcie wierzytelności | Należności dłużnika wobec osób trzecich |
-| 5 | Zakaz zbywania / obciążania nieruchomości | Wpis w księdze wieczystej |
-| 6 | Ustanowienie zarządu przymusowego | Dla nieruchomości lub przedsiębiorstwa |
+| 5 | Hipoteka przymusowa na nieruchomości | Wpis w księdze wieczystej (pkt 2); zakaz zbywania lub obciążania — tylko gdy nieruchomość nie ma KW albo KW zaginęła lub uległa zniszczeniu (pkt 3) |
+| 6 | Ustanowienie zarządu przymusowego | Nad przedsiębiorstwem, gospodarstwem rolnym albo ich zakładem lub częścią |
 
 ---
 
@@ -224,10 +224,11 @@ III. PODSTAWA PRAWNA
 
 Art. 730 §1 KPC w zw. z art. 730¹ §1 KPC oraz art. 747 pkt [nr] KPC.
 
-Opłata sądowa w kwocie 100 zł uiszczona — dowód uiszczenia w załączniku nr 1.
+Opłata sądowa w kwocie [100 zł — w toku sprawy / 1/4 opłaty od pozwu — roszczenie pieniężne
+przed wniesieniem pozwu] uiszczona — dowód uiszczenia w załączniku nr 1.
 
 Załączniki:
-1. Dowód uiszczenia opłaty sądowej — 100 zł.
+1. Dowód uiszczenia opłaty sądowej — [kwota].
 2. [Dokumenty uprawdopodabniające roszczenie: umowa, faktury, korespondencja]
 3. [Odpis wniosku dla obowiązanego — jeśli sąd tego wymaga]
 
@@ -241,10 +242,11 @@ Załączniki:
 ## UWAGI SPG
 
 - Wniosek może być złożony **przed wniesieniem pozwu** (art. 730 §2 KPC) —
-  wówczas pozew należy wnieść w terminie 2 tygodni od udzielenia zabezpieczenia.
+  wówczas pozew należy wnieść w terminie wyznaczonym przez sąd, nie dłuższym niż
+  dwa tygodnie, pod rygorem upadku zabezpieczenia (art. 733 § 1 KPC).
 - Sąd rozpoznaje wniosek **niejawnie, w ciągu tygodnia** (art. 737 KPC).
 - Zajęcie rachunku bankowego jest najskuteczniejszą i najszybciej realizowaną formą.
-- Jeśli dłużnik jest przedsiębiorcą — rozważ żądanie wpisu ostrzeżenia w KRS.
+- Wpis ostrzeżenia w rejestrze (art. 755 § 1 pkt 5 KPC) dotyczy roszczeń niepieniężnych, nie sposobów z art. 747 KPC.
 
 ---
 

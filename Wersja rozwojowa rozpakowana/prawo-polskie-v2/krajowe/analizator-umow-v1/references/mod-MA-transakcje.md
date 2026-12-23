@@ -18,7 +18,7 @@
 > ⚠ Sygnatura KSH zmienia się z każdym nowym t.j. — ZAWSZE sprawdź aktualną:
 >   isap.sejm.gov.pl → wpisz "Kodeks spółek handlowych" → wybierz ostatni t.j.
 >   Ostatni znany t.j.: Dz.U. 2024 poz. 18 — zweryfikuj czy nie wydano nowszego.
-> isap.sejm.gov.pl → KSH → art. 328–339 (SA) · art. 55–70 (przeniesienie)
+> isap.sejm.gov.pl → KSH → art. 180–188 (udziały sp. z o.o.) · art. 328¹–328¹⁵, 337–338 (akcje)
 
 ---
 
@@ -34,12 +34,13 @@ KLUCZOWE AKTY PRAWNE (weryfikuj aktualne teksty w ELI (RZĄD 1)):
    → art. 180: przeniesienie udziałów — forma pisemna z podpisami notarialnie
      poświadczonymi → NIEZACHOWANIE FORMY = NIEWAŻNOŚĆ bezwzględna
    → art. 182: ograniczenia zbycia udziałów z umowy spółki (wymóg zgody)
-   → art. 183: prawo pierwszeństwa wspólników
+   → art. 183: wstąpienie spadkobierców wspólnika (prawo pierwszeństwa — tylko z umowy spółki, art. 182 §1)
    → art. 151–300: ogólne zasady sp. z o.o.
    
    Spółka akcyjna:
-   → art. 337–338: przeniesienie akcji imiennych (pisemna lub elektroniczna)
-   → art. 339: ograniczenia zbywalności (statut)
+   → art. 328⁹: nabycie akcji następuje z chwilą wpisu w rejestrze akcjonariuszy
+   → art. 337: zbywalność i ograniczenia statutowe; art. 338: ograniczenia umowne
+     (do 5 lat; pierwokup/pierwszeństwo do 10 lat); art. 339 uchylony
 
 2. Kodeks cywilny:
    → art. 535: sprzedaż (SPA = umowa sprzedaży udziałów)
@@ -248,10 +249,10 @@ LIMITY ODPOWIEDZIALNOŚCI — kluczowe do negocjacji:
   Poniżej [X] PLN (lub % ceny) — jednotkowa szkoda jest ignorowana.
   Typowo: 0,1–0,5% ceny transakcji.
 
-□ BASKET / TIPPING BASKET:
+□ BASKET (próg odpowiedzialności):
   Kupujący może zgłaszać roszczenia dopiero gdy łączna szkoda przekroczy [X] PLN.
-  - First dollar basket: po przekroczeniu progu — cała kwota
-  - Tipping basket: tylko nadwyżka ponad próg
+  - Tipping (first dollar) basket: po przekroczeniu progu — cała kwota szkód
+  - Deductible basket: tylko nadwyżka ponad próg
   Typowo: 0,5–1,5% ceny.
 
 □ CAP (łączny limit odpowiedzialności):
@@ -269,7 +270,8 @@ LIMITY ODPOWIEDZIALNOŚCI — kluczowe do negocjacji:
   - Standard R&W: 18–36 miesięcy po Closingu
   - Fundamental reps: 5–7 lat lub do przedawnienia
   - Tax indemnity: do upływu przedawnienia zobowiązań podatkowych
-  Weryfikuj: KC art. 119 — strony mogą skracać i wydłużać terminy przedawnienia umownie
+  KC art. 119 — terminów przedawnienia NIE można skracać ani przedłużać umową; survival period
+  konstruuj jako umowny termin zgłoszenia naruszenia / granicę odpowiedzialności gwarancyjnej
   
 □ W&I INSURANCE (ubezpieczenie R&W — opcja):
   Polisy W&I (Warranty & Indemnity Insurance) pokrywają roszczenia z naruszenia R&W.
@@ -384,7 +386,7 @@ KOMPATYBILNOŚĆ Z KSH:
   → SHA musi być spójna z umową spółki — rozbieżność → SHA jest bezskuteczne w zakresie
     praw korporacyjnych
   → PEŁNA SKUTECZNOŚĆ: SHA + odpowiednie zapisy w umowie spółki + pełnomocnictwa
-  Weryfikuj: ELI (RZĄD 1) → KSH → art. 182–183
+  Weryfikuj: ELI (RZĄD 1) → KSH → art. 182, 337–338
 ```
 
 ### MA.4.2 Prawa i ochrona mniejszości
@@ -498,8 +500,9 @@ NA CLOSING:
   □ Oświadczenia sprzedającego (bring-down of R&W)
   □ Lista ujawnień (disclosure letter) dostarczona i potwierdzona
   □ Zarząd złożony ze wskazanych osób
-  □ Przeniesienie w rejestrze (wniosek do KRS o zmianę)
-  □ Rejestr wspólników zaktualizowany i podpisany przez zarząd
+  □ Zawiadomienie spółki o przejściu udziałów z dowodem czynności (art. 187 §1 KSH — od tej chwili
+    skuteczne wobec spółki); dla akcji wpis w rejestrze akcjonariuszy (art. 328⁹ KSH)
+  □ Księga udziałów zaktualizowana, nowa lista wspólników podpisana przez zarząd do KRS (art. 188 KSH)
 
 PO CLOSINGU:
   □ Wniosek do KRS w terminie [7] dni od Closingu
@@ -512,7 +515,7 @@ PO CLOSINGU:
 ---
 
 *← Powrót do routingu: `view prawo-polskie-v2/krajowe/analizator-umow-v1/references/mod-J0-routing.md`*
-*Podstawa prawna: KSH art. 180, 182, 183, 337–339 — ELI (RZĄD 1) → weryfikuj aktualny t.j.*
+*Podstawa prawna: KSH art. 180, 182, 328⁹, 337–338 — ELI (RZĄD 1) → weryfikuj aktualny t.j.*
 *KC art. 353¹, 471, 535 — isap.sejm.gov.pl*
 *Weryfikacja KRS spółki: krs.ms.gov.pl · Notariusze: krs.ms.gov.pl*
 *Kontrola koncentracji (UOKiK): uokik.gov.pl/kontrola_koncentracji.php*

@@ -29,7 +29,7 @@ Kolejność przeglądu dla każdego typu: (1) kwalifikacja — czy nazwa odpowia
 | Czas | ponad 30 lat → po 30 latach na czas nieoznaczony | 695 |
 | Obowiązki dzierżawcy | prawidłowa gospodarka, przeznaczenie, naprawy niezbędne; poddzierżawa tylko za zgodą | 696–698 |
 | Czynsz | termin płatności (inaczej z dołu, półrocznie); obniżenie przy znacznym spadku przychodu | 699, 700 |
-| Wypowiedzenie | zwłoka ≥ 2 okresy + dodatkowy 3-miesięczny termin; okresy ustawowe (grunt rolny rok na koniec roku dzierżawnego) | 703, 704 |
+| Wypowiedzenie | zwłoka ≥ 2 pełne okresy płatności (czynsz roczny — ponad 3 miesiące) + dodatkowy 3-miesięczny termin; okresy ustawowe (grunt rolny rok na koniec roku dzierżawnego) | 703, 704 |
 | Grunt rolny | sprawdź ustawę o kształtowaniu ustroju rolnego (pierwokup dzierżawcy, KOWR) → DR-10 | — |
 | Użyczenie | zwrot przed terminem, gdy rzecz potrzebna użyczającemu z przyczyn nieprzewidzianych; roszczenia — 1 rok od zwrotu | 716, 719 |
 
@@ -57,7 +57,7 @@ Przed powołaniem przepisu w umowie lub opinii pobierz brzmienie z ELI na dzień
 | Punkt | Treść | Przepis |
 |---|---|---|
 | Komis | w imieniu własnym na rachunek komitenta; cena minimalna — różnica obciąża komisanta; prowizja z chwilą otrzymania rzeczy albo ceny | 765, 768, 772 |
-| Przewóz | odszkodowanie do zwykłej wartości; rzeczy cenne — tylko gdy podano właściwości; przyjęcie bez zastrzeżeń wygasza roszczenia (niewidoczne uszkodzenia — tydzień) | 788, 791 |
+| Przewóz | odszkodowanie do zwykłej wartości; rzeczy cenne — tylko gdy podano właściwości; zapłata należności przewoźnika i przyjęcie bez zastrzeżeń wygaszają roszczenia (niewidoczne uszkodzenia — zawiadomienie w tydzień); ograniczenia nie działają przy winie umyślnej / rażącym niedbalstwie | 788, 791 |
 | Przewóz — prawo szczególne | krajowy drogowy: Prawo przewozowe; międzynarodowy: CMR; KC subsydiarnie | — |
 | Spedycja | odpowiedzialność za przewoźników — chyba że brak winy w wyborze; spedytor przewożący sam = przewoźnik | 799, 800 |
 | Przedawnienie | przewóz osób i rzeczy, spedycja — 1 rok (różny początek biegu) | 778, 792, 803 |

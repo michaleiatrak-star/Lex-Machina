@@ -87,12 +87,13 @@ KPC — PEŁNOMOCNIK Z URZĘDU (art. 117 KPC):
   → "Potrzebny" = ocenne: złożoność sprawy, stopień nieporadności strony,
     doniosłość sprawy dla strony, zagadnienia prawne
   Tryb: wniosek na piśmie lub ustnie do protokołu; bezpłatny
-  ⚠️ ZMIANA: od 2023 r. pełnomocnik z urzędu musi być wyznaczony PRZED
-    pierwszym posiedzeniem gdy strona o niego wniosła (KPC art. 117 §5)
+  Podstawą oddalenia wniosku nie może być to, że osoba fizyczna skorzystała
+    z nieodpłatnej pomocy prawnej (KPC art. 117 §5 zd. 2)
 
 KPK — OBROŃCA Z URZĘDU (art. 78 KPK):
-  OBLIGATORYJNY (art. 79 §1): głuchy, niemy, niewidomy, wątpliwość
-    co do poczytalności → absolutnie, bez wniosku
+  OBLIGATORYJNY (art. 79 §1): nieukończone 18 lat, głuchy, niemy, niewidomy,
+    wątpliwość co do poczytalności lub stanu zdrowia psychicznego; także zarzut
+    zbrodni przed sądem okręgowym (art. 80) → bez wniosku
   FAKULTATYWNY (art. 78 §1): oskarżony wykaże, że nie jest w stanie
     ponieść kosztów obrony bez uszczerbku dla siebie i rodziny
   Kryterium majątkowe: złożenie wniosku z oświadczeniem majątkowym;
@@ -106,8 +107,9 @@ PRAWO DO SĄDU (art. 45 Konstytucji + art. 6 EKPCz):
     + stawka (ryzyko kary pozbawienia wolności)
 
 KOSZTY POMOCY PRAWNEJ Z URZĘDU:
-  → Adwokat/radca z urzędu: wynagrodzenie = opłata z rozp. MS 2023
-    (połowa stawek maksymalnych, +23% VAT)
+  → Adwokat z urzędu: opłata z rozp. MS z 14.05.2024 (t.j. Dz.U. 2026 poz. 87),
+    w stawkach z jego rozdziałów 2–5, z możliwością podwyższenia do 600 %;
+    dla radcy prawnego — odrębne rozporządzenie MS
   → Prawo do uiszczenia opłaty przez Skarb Państwa (SFP) od strony wygrywającej
 ```
 
@@ -122,7 +124,7 @@ PODZIAŁ DOKUMENTÓW (KPC):
     lub podmiot wykonujący zadania z zakresu administracji publicznej w zakresie
     jego działania
   MOC: stanowi DOWÓD tego, co zostało w nim urzędowo stwierdzone
-  Domniemanie OBALALNE (art. 244 §2 KPC): strona może obalić prawdziwość
+  Domniemanie OBALALNE (art. 252 KPC): kto zaprzecza prawdziwości, musi to udowodnić
 
   DOKUMENT PRYWATNY (art. 245 KPC):
   = każdy inny niż urzędowy
@@ -131,7 +133,7 @@ PODZIAŁ DOKUMENTÓW (KPC):
   ⚠️ KLUCZOWE ROZRÓŻNIENIE: dokument prywatny dowodzi TYLKO faktu złożenia
     oświadczenia, nie jego prawdziwości
 
-  WYDRUK ELEKTRONICZNY (art. 77³ KPC):
+  WYDRUK ELEKTRONICZNY (art. 77³ KC; art. 243¹ KPC):
   = traktowany jak dokument prywatny gdy nie jest podpisany kwalifikowanym
     podpisem elektronicznym
   E-MAIL: dokument prywatny; dowodzi treści wiadomości, nie jej prawdziwości
@@ -140,10 +142,11 @@ PODZIAŁ DOKUMENTÓW (KPC):
   Sąd może przeprowadzić dowód z innych środków niż dokumenty — nagrania,
   zdjęcia, pliki cyfrowe — jako "inne środki dowodowe"
 
-DOMNIEMANIE AUTENTYCZNOŚCI (art. 253 KPC):
-  Jeśli strona zaprzecza autentyczności dokumentu urzędowego → ciężar dowodu
-  na NIEJ. Jeśli zaprzecza dokumentowi prywatnemu → ciężar na tym, kto dokument
-  przedstawił
+CIĘŻAR DOWODU CO DO PRAWDZIWOŚCI (art. 252–253 KPC):
+  Dokument urzędowy → ciężar na stronie zaprzeczającej (art. 252).
+  Dokument prywatny → ciężar też na stronie ZAPRZECZAJĄCEJ (art. 253 zd. 1);
+  tylko gdy dokument pochodzi od innej osoby niż strona zaprzeczająca, prawdziwość
+  udowadnia ten, kto chce z niego skorzystać (art. 253 zd. 2)
 
 REGUŁA PRAKTYCZNA: w sprawach cywilnych dokument prywatny (maile, umowy,
   oświadczenia) → tylko dowód na złożenie oświadczenia; sąd ocenia wiarygodność.
@@ -159,7 +162,8 @@ ZASADA OGÓLNA (art. 27 §1 KPC):
   Powództwo wytacza się PRZED SĄD PIERWSZEJ INSTANCJI w którego okręgu
   pozwany ma MIEJSCE ZAMIESZKANIA (os. fizyczna) lub SIEDZIBĘ (os. prawna)
 
-WYJĄTKI — WŁAŚCIWOŚĆ PRZEMIENNA (wybór powoda):
+WYJĄTKI — WŁAŚCIWOŚĆ PRZEMIENNA (wybór powoda; przepisów art. 31–37² nie stosuje się
+w sprawach przeciwko konsumentom — art. 31 §2):
   → Roszczenia z umowy: sąd miejsca WYKONANIA umowy (art. 34)
   → Roszczenia alimentacyjne: sąd miejsca zamieszkania UPRAWNIONEGO (art. 32)
   → Delikt (czyn niedozwolony): sąd miejsca ZDARZENIA (art. 35)
@@ -168,8 +172,9 @@ WYJĄTKI — WŁAŚCIWOŚĆ PRZEMIENNA (wybór powoda):
 
 WŁAŚCIWOŚĆ WYŁĄCZNA (art. 38–42 KPC — niepodlegająca zmianie przez strony):
   → Nieruchomości: sąd miejsca POŁOŻENIA nieruchomości (art. 38)
-  → Sprawy z zakresu prawa spadkowego: sąd ostatniego MIEJSCA ZAMIESZKANIA
-    spadkodawcy w Polsce (art. 39)
+  → Sprawy z zakresu prawa spadkowego: sąd ostatniego MIEJSCA ZWYKŁEGO
+    POBYTU spadkodawcy, a gdy nie da się go ustalić w Polsce — miejsca położenia
+    majątku spadkowego lub jego części (art. 39)
   → Sprawy o ubezwłasnowolnienie: sąd miejsca zamieszkania OSOBY (art. 544)
 
 KLAUZULA PROROGACYJNA (art. 46 KPC):
@@ -199,17 +204,13 @@ PATRZ TEŻ: prawo-polskie-v2/krajowe/shared/definicje/DEF-PROCEDURA.md — rozr�
 
   PATRZ TEŻ (dodano 2026-06-13): dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-grzywny-mandaty-szczegolowe.md
   sekcja 7 — tabela przedawnienia grzywien/kar odwołuje się do art.70 OP
-  dla opłat parkingowych (UDP) i grzywien UPEA — ta sama nowelizacja
-  01.10.2026 może ich dotyczyć.
+  dla opłat parkingowych (UDP) i grzywien UPEA — art. 70 OP nie zmienił się
+  1.10.2026.
 
-  ZMIANA 01.10.2026: Sejm uchwalił nowelizację Ordynacji podatkowej
-  ZNOSZĄCĄ "wieczne przedawnienie" zobowiązań podatkowych — wprowadzono
-  możliwość zawarcia UGODY PODATKOWEJ ws. zaległości (zamiast trwającego
-  bez końca zawieszania biegu przedawnienia przez organy). Wejście w życie:
-  01.10.2026. Wpływa na DR-06 — przy sprawach o przedawnienie zobowiązań
-  podatkowych dla stanów po 01.10.2026 stosuj nowy mechanizm ugody.
-  web_search: "nowelizacja Ordynacji podatkowej przedawnienie ugoda podatkowa
-    2026 wejście w życie art 70"
+  STAN 2026-12-23: nowelizacja Dz.U. 2026 poz. 846 (od 1.10.2026) NIE zmienia
+  art. 70 OP i NIE wprowadza ugody podatkowej; zawieszenie biegu przedawnienia
+  z art. 70 §6 pkt 1 OP (postępowanie karne skarbowe) nadal obowiązuje.
+  Szczegóły: prawo-polskie-v2/krajowe/shared/terminy.md (Ordynacja podatkowa).
 
 Weryfikacja: KC art. 118–125 (Dz.U. 2026 poz. 795 t.j.)
   Ustawa z 13.04.2018 r. (Dz.U. 2018 poz. 1104) — fundamentalna reforma
@@ -218,32 +219,38 @@ REFORMA 2018 — KLUCZOWE ZMIANY:
   1. Ogólny termin: 10 lat → 6 LAT (art. 118 zd. 1 KC)
   2. Roszczenia B2B (związane z DG) i świadczenia okresowe: nadal 3 LATA
   3. Nowy mechanizm: termin kończy się ostatniego dnia ROKU KALENDARZOWEGO
-     (art. 118 zd. 3 KC) — upraszcza obliczanie
+     (art. 118 zd. 2 KC), chyba że termin jest krótszy niż 2 lata
 
 KLUCZOWE TERMINY (po 2018 r.):
   Ogólny:                    6 lat (art. 118)
   Roszenia z DG / okr.:     3 lata (art. 118)
   Roszczenia z deliktu:     3 lata od dowiedzenia się o szkodzie i osobie
-                              obowiązanej; max 10 lat od zdarzenia (art. 4421)
+                              obowiązanej; max 10 lat od zdarzenia (art. 442¹);
+                              zbrodnia lub występek: 20 lat (§ 2)
   Roszczenia z umowy o dzieło: 2 lata (art. 646)
-  Roszczenia z umowy sprzedaży (między przedsiębiorcami): 2 lata (art. 554)
+  Roszczenia ze sprzedaży dokonanej w zakresie działalności przedsiębiorstwa
+    sprzedawcy (także wobec konsumenta): 2 lata (art. 554)
   Roszczenia pracownicze (KP): 3 lata (art. 291 KP)
-  Roszczenia alimentacyjne: 3 lata (art. 137 §2 KRO)
-  Roszczenia z czynów niedozwolonych wobec dzieci:
-    do ukończenia 2 lat po osiągnięciu pełnoletności (art. 4421 §3)
+  Roszczenia alimentacyjne: 3 lata (art. 137 §1 KRO)
+  Roszczenia małoletniego o naprawienie szkody na osobie: nie wcześniej niż
+    2 lata od uzyskania pełnoletności (art. 442¹ §4)
 
 ZAWIESZENIE BIEGU (art. 121 KC):
   → Na czas siły wyższej gdy sądy zamknięte (COVID: Dz.U. 2020 poz. 374)
   → Na czas trwania małżeństwa (roszczenia między małżonkami)
   → Podczas pełnienia funkcji opiekuna przez zobowiązanego
+  → Na czas mediacji — roszczenia objęte umową o mediację (pkt 5)
+  → Na czas postępowania pojednawczego — roszczenia objęte wnioskiem
+    o zawezwanie do próby ugodowej (pkt 6)
 
 PRZERWANIE BIEGU (art. 123 KC):
   → Wniesienie powództwa (do sądu)
-  → Wszczęcie mediacji
+  → Wszczęcie mediacji NIE przerywa biegu — tylko go zawiesza (art. 121 pkt 5;
+    art. 123 §1 pkt 3 uchylony)
   → Uznanie roszczenia przez dłużnika (wyraźne lub dorozumiane)
   Po przerwaniu bieg ROZPOCZYNA SIĘ NA NOWO (od początku)
 
-UWAGA — KONSUMENT (art. 117¹ KC, od 2018):
+UWAGA — KONSUMENT (art. 117 §2¹ i art. 117¹ KC, od 2018):
   Sąd uwzględnia przedawnienie Z URZĘDU w sprawach przeciwko konsumentom
   (wyjątek od zasady!); a w wyjątkowych przypadkach może nie uwzględnić
 ```
@@ -264,7 +271,8 @@ DEFINICJA (art. 483 §1 KC):
 CHARAKTER: kara umowna jest formą ODSZKODOWANIA ZRYCZAŁTOWANEGO
   → Wierzyciel NIE musi dowodzić szkody ani jej wysokości
   → Należy się nawet gdy szkoda nie wystąpiła (art. 484 §1 zd. 1)
-  → ALE: dłużnik może wykazać brak winy → może się zwolnić (art. 484 §1 zd. 2)
+  → ALE: dłużnik zwolni się, gdy wykaże, że niewykonanie wynika z okoliczności,
+    za które nie odpowiada (art. 471 KC)
 
 MIARKOWANIE (art. 484 §2 KC) — CZĘSTE W PRAKTYCE:
   Sąd może obniżyć karę umowną gdy:
@@ -296,7 +304,7 @@ TRZY RODZAJE ODSETEK — RÓŻNICE FUNDAMENTALNE:
   Wynagrodzenie za KORZYSTANIE z cudzego kapitału
   → Wynikają z umowy LUB z ustawy gdy tak stanowi
   → Stopa ustawowa: aktualnie web_search "odsetki ustawowe 2025 2026 art 359 KC stopa"
-  → Strony mogą umówić się na inne (limit: 2× stopa referencyjna NBP + 3,5 pp
+  → Strony mogą umówić się na inne (limit: 2 × (stopa referencyjna NBP + 3,5 pp)
     = "odsetki maksymalne" art. 359 §2¹ KC)
 
   ODSETKI ZA OPÓŹNIENIE — art. 481 KC:
@@ -309,8 +317,11 @@ TRZY RODZAJE ODSETEK — RÓŻNICE FUNDAMENTALNE:
   ODSETKI ZA OPÓŹNIENIE W TRANSAKCJACH HANDLOWYCH (ustawa z 08.03.2013):
   Dotyczy transakcji B2B z płatnością pieniężną
   → Stopa: stopa referencyjna NBP + 10 pp (wyższa niż KC!)
-  → Dodatkowo: rekompensata za koszty odzyskiwania należności (min. 40 EUR)
-  → Termin płatności max 60 dni (dla dużych przedsiębiorców wobec MŚP: 30 dni)
+  → Dodatkowo: rekompensata za koszty odzyskiwania należności: 40 EUR (świadczenie
+    do 5000 zł), 70 EUR (powyżej 5000 zł, poniżej 50 000 zł), 100 EUR (od 50 000 zł)
+  → Termin zapłaty max 60 dni; dłuższy tylko, gdy wyraźnie ustalony i nie rażąco
+    nieuczciwy (art. 7 ust. 2); duży przedsiębiorca wobec MŚP — 60 dni bez wyjątku
+    (art. 7 ust. 2a); dłużnik publiczny — 30 dni, podmiot leczniczy 60 dni (art. 8 ust. 2)
   → web_search "odsetki transakcje handlowe 2026 ustawa opóźnienia stopa"
 
 STOPY (wymagają weryfikacji — zmienne!):
@@ -323,11 +334,12 @@ PRAKTYCZNE: pozew o zapłatę = zawsze wskaż RODZAJ odsetek.
 
 ### BAS-W35 — Postępowanie upominawcze i nakaz zapłaty (KPC art. 497–505)
 ```
-Weryfikacja: KPC art. 4971–505 (Dz.U. 2026 poz. 468 t.j.)
+Weryfikacja: KPC art. 480¹–480⁴, 484¹–505 (Dz.U. 2026 poz. 468 t.j.)
 
-NAKAZ ZAPŁATY W POSTĘPOWANIU UPOMINAWCZYM (art. 4971 KPC):
-  Warunki: roszczenie pieniężne + brak przeszkód z art. 4972 (m.in. brak
-  potrzeby wysłuchania pozwanego, roszczenie nie jest oczywiście bezzasadne)
+NAKAZ ZAPŁATY W POSTĘPOWANIU UPOMINAWCZYM (art. 480¹ i 499 KPC):
+  Warunki: roszczenie pieniężne (lub o rzeczy zamienne) + brak przeszkód z art. 499:
+  roszczenie oczywiście bezzasadne, fakty budzące wątpliwość, zaspokojenie
+  zależne od świadczenia wzajemnego
   Sąd wydaje bez rozprawy — tylko na podstawie pozwu
   Nakaz = tytuł egzekucyjny po uprawomocnieniu
 
@@ -339,21 +351,26 @@ art. 480[3] KPC — tryb; ⛔ art. 503 KPC UCHYLONY):
   ⛔ ZARZUTY od nakazu NAKAZOWEGO: MIESIĄC przy doręczeniu na terytorium UE,
           w tym w Polsce (art. 480[2] § 2 pkt 3 KPC)
   Charakter: TERMIN ZAWITY (wygaśnięcie prawa po upływie)
-  Skutek sprzeciwu: nakaz traci moc w CAŁOŚCI (nawet gdy sprzeciw częściowy)
+  Skutek sprzeciwu: nakaz traci moc W CZĘŚCI ZASKARŻONEJ (art. 505 §2 KPC);
+  w części niezaskarżonej staje się prawomocny
   → Sprawa toczy się dalej jako zwykłe postępowanie procesowe
-  Forma: bez szczególnych wymagań (wystarczy „wnoszę sprzeciw");
-    ALE: zalecane podanie zarzutów i dowodów (nie jest wymagane w sprzeciwie)
+  Treść: wskazać, czy zaskarża się nakaz w całości czy w części, oraz zgłosić zarzuty,
+    które pod rygorem utraty trzeba podnieść przed wdaniem się w spór (art. 480³ §2 KPC)
 
-NAKAZ ZAPŁATY W POSTĘPOWANIU NAKAZOWYM (art. 484 KPC):
-  Tylko przy dokumentach: weksel, czek, warrant, rewers lub dokument urzędowy,
-  zaakceptowany rachunek, pisemne oświadczenie dłużnika o uznaniu długu
-  ZARZUTY (nie "sprzeciw"!): 2 tygodnie; opłata sądowa ¼ wpisu
+NAKAZ ZAPŁATY W POSTĘPOWANIU NAKAZOWYM (art. 485 KPC):
+  Tylko przy dokumentach: weksel, czek, dokument urzędowy, zaakceptowany rachunek,
+  wezwanie do zapłaty z pisemnym oświadczeniem dłużnika o uznaniu długu; w transakcjach
+  handlowych — umowa, dowód świadczenia i doręczenia faktury (§ 2¹)
+  ZARZUTY (nie "sprzeciw"!): MIESIĄC przy doręczeniu w UE, w tym w Polsce; opłata
+  3/4 opłaty od pozwu (art. 19 ust. 4 KSCU), od konsumenta najwyżej 750 zł
   Skutek: nakaz utrzymany lub zmieniony (nie uchylony jak przy sprzeciwie)
 
 NAKAZ ZAPŁATY W EPU (e-Sąd, art. 50528 KPC):
   Elektroniczne Postępowanie Upominawcze — wyłącznie roszczenia pieniężne
-  Wyłączenia: roszczenia wymagające zebrania dowodów, roszczenia z zakresu prawa pracy
-  Po sprzeciwie: sprawa przekazana do sądu właściwości ogólnej
+  Wyłączenia: roszczenie inne niż pieniężne; doręczenie nakazu poza granicami kraju
+  (art. 505²⁸ §2 KPC)
+  Po sprzeciwie: postępowanie UMORZONE (art. 505³⁶); powód ma 3 miesiące na nowy pozew
+  z zachowaniem skutków pozwu w EPU (art. 505³⁷ §2)
 
 REGUŁA: "sprzeciw" to EPU i upominawcze; "zarzuty" to nakazowe — terminologia
   ma znaczenie prawne; błędne nazwanie pisma nie dyskwalifikuje go (sąd

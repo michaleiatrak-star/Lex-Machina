@@ -38,9 +38,9 @@
 
 | Czynność | Termin | Rodzaj | Podstawa |
 |----------|--------|--------|----------|
-| Zażalenie | **7 dni** | ZAWITY | art. 460 §1 KPK |
+| Zażalenie | **7 dni** | ZAWITY | art. 460 KPK |
 | Kasacja | **30 dni** od doręczenia orzeczenia | ZAWITY | art. 524 §1 KPK |
-| Wniosek o wznowienie | Bez terminu (różne podstawy) | — | art. 542 KPK |
+| Wniosek o wznowienie | Bez terminu; z urzędu na niekorzyść oskarżonego — do roku od uprawomocnienia | — | art. 542 KPK (§ 5) |
 
 ### KPW — pozycje uzupełniające
 
@@ -64,14 +64,9 @@
 
 > **⚠ UWAGA:** Terminy zawite w prawie pracy są bezwzględne — sąd może je przywrócić tylko wyjątkowo (art. 265 KP), gdy strona nie ponosi winy za przekroczenie.
 
-> **⚠ ROZBIEŻNOŚĆ WYKRYTA (2026-07-12):** `prawo-polskie-v2/krajowe/shared/terminy.md` klasyfikuje
-> "Odpowiedź na pozew" (art. 207 §2 KPC) w sekcji "Terminy ZAWITE", ale
-> termin ten jest w istocie INSTRUKCYJNY (brak sankcji wygaśnięcia prawa —
-> jego przekroczenie skutkuje jedynie ryzykiem pominięcia spóźnionych
-> twierdzeń/dowodów na zasadach ogólnych, nie utratą możliwości złożenia
-> odpowiedzi). Zgłoszone do naprawy w `prawo-polskie-v2/krajowe/shared/terminy.md` — patrz changelog
-> tego pliku i AUDIT-JOURNAL.md. Do czasu naprawy: traktuj ten konkretny
-> wiersz jako INSTRUKCYJNY, nie ZAWITY.
+> **⚠ ODPOWIEDŹ NA POZEW:** termin sądowy wyznaczany przez przewodniczącego, nie krótszy niż
+> dwa tygodnie (art. 205¹ § 1 KPC); odpowiedź złożona z uchybieniem terminu podlega ZWROTOWI
+> (art. 205¹ § 2 KPC) — nie traktuj go jako instrukcyjnego (zob. `prawo-polskie-v2/krajowe/shared/terminy.md`).
 
 ---
 
@@ -166,8 +161,8 @@ art. 233 PPSA).
 Wpis stały (§ 2 ust. 1): 100 zł — skargi na postanowienia, na bezczynność,
 sprzeciw od decyzji, zażalenie na postanowienie WSA; 200 zł — akty i czynności
 dotyczące uprawnień lub obowiązków; 300 zł — akty prawa miejscowego, inne akty
-organów JST, akty nadzoru. § 2 ust. 2: 8 000–10 000 zł w sprawach koncesji
-i zezwoleń sektorowych.
+organów JST, akty nadzoru. § 2 ust. 2: 500–10 000 zł w sprawach koncesji
+i zezwoleń, zależnie od branży.
 
 ⛔ **Obalone 2026-09-12:** tabela „do 10 000 → 200 zł; 10–50 tys. → 500 zł;
 50–100 tys. → 1 000 zł; powyżej 100 tys. → 2 000 zł" **nie odpowiada żadnej

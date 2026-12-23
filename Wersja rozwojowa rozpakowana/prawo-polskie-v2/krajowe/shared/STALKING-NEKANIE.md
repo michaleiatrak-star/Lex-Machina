@@ -25,16 +25,12 @@ Brak dolnej granicy liczbowej — ważna intensywność i kontekst relacji.
 
 ## ŚCIGANIE NA WNIOSEK
 Bez formalnego wniosku o ściganie → policja nie wszczyna postępowania.
-⚠️ §3 (ofiara targnie się na życie) — WERYFIKUJ TRYB ŚCIGANIA PRZED PODANIEM:
-  Art. 190a §3 KK jest skutkiem kwalifikującym czynu z §1/§2 → tryb ścigania
-  może podążać za czynem bazowym (na wniosek). Wiele opracowań błędnie wskazuje
-  "z urzędu" ze względu na wagę czynu. Przed udzieleniem informacji wykonaj:
-  web_search: "art. 190a §3 KK tryb ścigania nowelizacja 2023 isap.sejm.gov.pl"
+⚠️ §3 (ofiara targnie się na życie) — ściganie Z URZĘDU: art. 190a §4 KK
+  zastrzega wniosek pokrzywdzonego tylko dla czynów z §1 i §2.
 
-## NOWELIZACJA 2023
-Od 01.10.2023 — zaostrzenie kar:
-- §1 i §2: 6 miesięcy – 8 lat (poprzednio: do 3 lat)
-- §3: 2–15 lat (poprzednio: 1–10 lat)
+## NOWELIZACJE 2020 I 2023
+- §1 i §2: 6 miesięcy – 8 lat od 31.03.2020 (Dz.U. 2020 poz. 568; wcześniej do 3 lat)
+- §3: 2–15 lat od 01.10.2023 (Dz.U. 2022 poz. 2600; od 31.03.2020 — 2–12 lat, wcześniej 1–10 lat)
 
 ## STRATEGIA POKRZYWDZONEGO — 4 KROKI
 ```
@@ -54,7 +50,9 @@ Krok 3: ZŁÓŻ ZAWIADOMIENIE + WNIOSEK O ŚCIGANIE
   → Wniosek o ściganie WYRAŹNIE sformułowany
 
 Krok 4: ŚRODKI OCHRONY
-  → Natychmiastowe: nakaz opuszczenia lokalu (Policja), zakaz zbliżania (art. 275a KPK)
+  → Natychmiastowe: dozór Policji z zakazem kontaktowania się i zbliżania (art. 275 §2 KPK);
+    nakaz opuszczenia lokalu / zakaz zbliżania z art. 275a KPK — tylko przy przemocy wobec
+    osoby wspólnie zamieszkującej
   → Przez sąd (w wyroku): zakaz zbliżania/kontaktowania (art. 41a KK) + elektroniczny dozór
   → Cywilne (równoległe): pozew o ochronę dóbr osobistych + zabezpieczenie (art. 755 KPC)
 ```
@@ -81,7 +79,7 @@ Krok 4: ŚRODKI OCHRONY
 Najsilniejsze: logi operatora (przez prokuraturę), metadane e-maili, logi serwera platformy.
 Samodzielnie: archiwum wiadomości, screenshoty, raporty platform (Facebook/Instagram).
 
-*KK art. 190a (Dz.U. 2024.17) — nowelizacja 01.10.2023 — weryfikuj w ISAP przed powołaniem*
+*KK art. 190a (Dz.U. 2026 poz. 1342 t.j.) — nowelizacja 01.10.2023 — weryfikuj w ISAP przed powołaniem*
 *SN, post. z 12.12.2013, III KK 417/13 (uporczywość) · SN, wyrok z 29.03.2017, IV KK 413/16 (wzajemny konflikt nie wyłącza bezprawności nękania) — ✅ [VER] SN (repozytorium2.sn.pl) 2026-12-23*
 
 ## FAZA 0 — INTAKE
@@ -90,7 +88,7 @@ Samodzielnie: archiwum wiadomości, screenshoty, raporty platform (Facebook/Inst
 □ Czy ofiara wyraziła wyraźny sprzeciw? → KLUCZOWE dla znamienia
 □ Czy są dowody elektroniczne (SMS, logi, screenshoty)?
 □ Czy sprawca się podszywa (§2) czy grozi (art. 190 KK)?
-□ Czy ofiara targnie się / targała na życie? → §3 KK; tryb ścigania §3: ZWERYFIKUJ (zob. sekcja ŚCIGANIE NA WNIOSEK — §3 może być na wniosek lub z urzędu zależnie od interpretacji — web_search przed odpowiedzią)
+□ Czy ofiara targnie się / targała na życie? → §3 KK; tryb ścigania §3: Z URZĘDU (art. 190a §4 KK a contrario — wniosek tylko przy §1 i §2)
 □ Czy złożono już wniosek o ściganie? → bez niego Policja nie wszczyna (art. 190a §1 — ściganie NA WNIOSEK)
 ```
 

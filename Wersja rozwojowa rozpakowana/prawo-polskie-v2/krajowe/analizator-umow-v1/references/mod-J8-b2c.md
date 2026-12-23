@@ -10,7 +10,7 @@
 > energetyczne, finansowe (kredyt konsumencki → łącz z J4).
 
 > ⛔ HARD GATE — przed podaniem art. ustawy o prawach konsumenta (PK), KC, terminów weryfikuj:
-> isap.sejm.gov.pl → ustawa z 30.05.2014 r. o prawach konsumenta (t.j. Dz.U. 2024 poz. 1796 (obecny t.j. Dz.U. 2026 poz. 1244))
+> isap.sejm.gov.pl → ustawa z 30.05.2014 r. o prawach konsumenta (t.j. Dz.U. 2026 poz. 1244)
 > isap.sejm.gov.pl → KC → art. 221 (definicja konsumenta), art. 385¹–385³ (klauzule abuzywne)
 > rejestr.uokik.gov.pl → numer wpisu dla każdej klauzuli niedozwolonej (zakaz cytowania z pamięci)
 > orzeczenia.ms.gov.pl → XVII AmC (SOKiK) — orzecznictwo abuzywne
@@ -53,7 +53,7 @@ UMOWY SPRZEDAŻY TOWARU:
   PRZED 01.01.2023 → rękojmia za wady KC (art. 556–576)
 
 UMOWY O TREŚCI/USŁUGI CYFROWE:
-  PO 01.01.2023  → art. 43i–43p PK (rozdział 5b)
+  PO 01.01.2023  → art. 43h–43q PK (rozdział 5b)
   PRZED 01.01.2023 → rękojmia KC
 
 UMOWY USŁUGOWE (nie-towarowe, nie-cyfrowe):
@@ -64,7 +64,7 @@ UMOWY USŁUGOWE (nie-towarowe, nie-cyfrowe):
 
 ## J8.3 NIEZGODNOŚĆ TOWARU Z UMOWĄ (od 01.01.2023)
 
-### Podstawa: art. 43a–43g PK ✅ [VER: Dz.U. 2024 poz. 1796]
+### Podstawa: art. 43a–43g PK ✅ [VER: Dz.U. 2026 poz. 1244]
 
 ```
 HIERARCHIA UPRAWNIEŃ KONSUMENTA (kolejność obowiązkowa):
@@ -80,12 +80,13 @@ OD RAZU KROK 2 (bez krok 1) gdy:
   □ przedsiębiorca odmówił naprawy/wymiany
   □ naprawa/wymiana nieskuteczna
   □ próba już była nieudana
-  □ NIEZGODNOŚĆ ISTOTNA (domniemanie — ciężar obalenia na sprzedawcy)
+  □ niezgodność na tyle istotna, że uzasadnia od razu krok 2 (art. 43e ust. 1 pkt 4);
+    domniemanie istotności dotyczy tylko odstąpienia (art. 43e ust. 4)
   □ z oświadczenia/okoliczności wynika, że nie naprawi w rozsądnym czasie
 
 TERMIN ODPOWIEDZIALNOŚCI:
-  2 lata od wydania towaru (art. 43c ust. 1 PK)
-  Rzeczy używane: można skrócić do 1 roku (umowa)
+  2 lata od dostarczenia towaru, dłużej przy dłuższym terminie przydatności (art. 43c ust. 1 PK)
+  Rzeczy używane: także 2 lata; umowne skrócenie jest nieważne (art. 7 PK)
   
 DOMNIEMANIE NIEZGODNOŚCI:
   2 lata od wydania — ciężar dowodu zgodności NA SPRZEDAWCY
@@ -101,14 +102,14 @@ ODPOWIEDŹ NA REKLAMACJĘ:
 ❌ "Nie odpowiadamy za wady ujawnione po 12 miesiącach" → skrócenie poniżej 2 lat (B2C)
 ❌ "Decyzja o naprawie/wymianie należy do nas" → konsument wybiera krok 1
 ❌ "Rozpatrzenie reklamacji do 30 dni" → termin to 14 dni (art. 7a PK)
-❌ "Wady mechaniczne nie podlegają reklamacji" → wyłączenie odpowiedzialności B2C (art. 558 §2 KC)
+❌ "Wady mechaniczne nie podlegają reklamacji" → wyłączenie odpowiedzialności B2C (nieważne — art. 7 PK)
 ```
 
 ---
 
 ## J8.4 TREŚCI I USŁUGI CYFROWE (od 01.01.2023)
 
-### Podstawa: art. 43i–43p PK ✅ [VER: Dz.U. 2024 poz. 1796]
+### Podstawa: art. 43h–43q PK ✅ [VER: Dz.U. 2026 poz. 1244]
 
 ```
 ZAKRES:
@@ -118,21 +119,23 @@ ZAKRES:
 
 ODPOWIEDZIALNOŚĆ PRZEDSIĘBIORCY:
   Jednorazowe / w częściach: 2 lata od dostarczenia (art. 43l ust. 1 PK)
-  Ciągłe (subskrypcja): przez cały czas dostarczania + 2 lata od zakończenia
+  Ciągłe (subskrypcja): przez czas, w którym zgodnie z umową miały być dostarczane (art. 43l ust. 3 PK)
   
-DOMNIEMANIE NIEZGODNOŚCI: 1 rok (krótszy niż przy towarach)
+DOMNIEMANIE NIEZGODNOŚCI: jednorazowo lub w częściach — 1 rok (krótszy niż przy towarach);
+  świadczenie ciągłe — przez cały czas dostarczania (art. 43l ust. 3 PK)
 
-WYŁĄCZENIE ODPOWIEDZIALNOŚCI (art. 43l ust. 5 PK):
+WYŁĄCZENIE DOMNIEMAŃ, NIE ODPOWIEDZIALNOŚCI (art. 43l ust. 5 PK):
   □ środowisko cyfrowe konsumenta niekompatybilne (poinformowanie przed zawarciem)
   □ konsument nie wykonał obowiązku współpracy diagnostycznej
 
-ZMIANA TREŚCI/USŁUGI CYFROWEJ (art. 43m PK):
+ZMIANA TREŚCI/USŁUGI CYFROWEJ (art. 43p–43q PK):
   Dopuszczalna tylko: umowa to przewiduje + uzasadnione przyczyny wskazane w umowie
-  + konsument poinformowany z wyprzedzeniem + prawo rozwiązania bez kosztów
+  + jasna informacja, bez kosztów dla konsumenta; przy zmianie istotnie i negatywnie wpływającej
+  na dostęp lub korzystanie — wypowiedzenie bez zachowania terminu w 30 dni (art. 43q PK)
   ZAKAZ zmiany treści dostarczanej jednorazowo
 
 KLAUZULE RYZYKOWNE W UMOWACH CYFROWYCH:
-❌ "Możemy zmienić funkcje aplikacji bez powiadomienia" → naruszenie art. 43m PK
+❌ "Możemy zmienić funkcje aplikacji bez powiadomienia" → naruszenie art. 43p PK
 ❌ "Nie ponosimy odpowiedzialności za niedostępność usługi" → art. 43l PK
 ❌ "Brak prawa do zwrotu po pobraniu" → sprawdź: pobieranie z pełną informacją i zgodą?
 ```
@@ -141,7 +144,7 @@ KLAUZULE RYZYKOWNE W UMOWACH CYFROWYCH:
 
 ## J8.5 PRAWO ODSTĄPIENIA OD UMOWY
 
-### Podstawa: art. 27–38a PK ✅ [VER: Dz.U. 2024 poz. 1796]
+### Podstawa: art. 27–38 PK ✅ [VER: Dz.U. 2026 poz. 1244]
 
 ```
 KIEDY PRZYSŁUGUJE:
@@ -151,13 +154,13 @@ KIEDY PRZYSŁUGUJE:
 TERMIN PODSTAWOWY: 14 dni bez podawania przyczyny
   □ Sprzedaż towaru: od dnia odbioru towaru
   □ Usługa / treść cyfrowa: od dnia zawarcia umowy
-  □ Subskrypcja: od odbioru pierwszej partii
+  □ Regularne dostarczanie towarów: od odbioru pierwszego; dostawa partiami: od odbioru ostatniej (art. 28 pkt 1)
 
 TERMIN WYDŁUŻONY: 30 dni (od 2023)
   Umowa zawarta podczas NIEUMÓWIONEJ wizyty sprzedawcy w domu konsumenta
-  LUB podczas WYCIECZKI/POKAZU organizowanej przez przedsiębiorcę (art. 27 ust. 2 PK)
+  LUB podczas WYCIECZKI (art. 27 ust. 2 PK); umowa zawarta na POKAZIE: 14 dni
 
-BRAK INFORMACJI O ODSTĄPIENIU → termin do 12 miesięcy (art. 29 PK)
+BRAK INFORMACJI O ODSTĄPIENIU → 12 miesięcy od upływu terminu 14/30 dni (art. 29 PK)
 
 WYJĄTKI — BRAK PRAWA ODSTĄPIENIA (art. 38 PK):
   □ Towar na indywidualne zamówienie (custom)
@@ -167,10 +170,10 @@ WYJĄTKI — BRAK PRAWA ODSTĄPIENIA (art. 38 PK):
   □ Nagrania audio/video / oprogramowanie — otwarte opakowanie
   □ Treść cyfrowa niedostarczana na nośniku: spełnienie świadczenia za zgodą konsumenta
     Z POTWIERDZENIEM przyjęcia do wiadomości utraty prawa (warunek kumulatywny!)
-  □ Prasy, książki, e-booki (wyjątek: umowa subskrypcji)
+  □ Dzienniki, periodyki, czasopisma (wyjątek: prenumerata); książki tego wyjątku nie mają
 
 KLAUZULE NIEDOZWOLONE DOT. ODSTĄPIENIA:
-❌ "Zwracamy pieniądze tylko w formie bonu/kredytu" → naruszenie art. 32 ust. 1 PK (zwrot tą samą metodą)
+❌ "Zwracamy pieniądze tylko w formie bonu/kredytu" → naruszenie art. 32 ust. 2 PK (zwrot tą samą metodą)
 ❌ "Prawo odstąpienia nie przysługuje przy zakupach powyżej X zł" → brak podstawy prawnej
 ❌ "Konsument ponosi koszty zwrotu bez wcześniejszej informacji o tym" → naruszenie art. 34 PK
 ```
@@ -201,14 +204,15 @@ DOMNIEMANIE BRAKU UZGODNIENIA:
 
 ```
 Najczęściej identyfikowane w umowach:
-  pkt 2  — wyłączenie/ograniczenie odpowiedzialności za szkodę wyrządzoną konsumentowi
-  pkt 4  — "sąd właściwy dla siedziby przedsiębiorcy" (narzucenie sądu)
+  pkt 1  — wyłączenie/ograniczenie odpowiedzialności za szkody na osobie
+  pkt 2  — wyłączenie/istotne ograniczenie odpowiedzialności za niewykonanie lub nienależyte wykonanie zobowiązania
+  pkt 23 — "sąd właściwy dla siedziby przedsiębiorcy" (narzucenie sądu)
   pkt 10 — jednostronna zmiana umowy bez ważnej przyczyny w umowie
-  pkt 12 — wyłączne prawo przedsiębiorcy do interpretacji umowy
-  pkt 16 — nakładanie nadmiernych kar umownych na konsumenta
-  pkt 17 — "oprocentowanie zmienne wg. własnego uznania banku" (historyczne)
-  pkt 19 — termin wypowiedzenia dłuższy dla konsumenta niż dla przedsiębiorcy
-  pkt 22 — konsument składa oświadczenia z góry (blank consent)
+  pkt 9  — prawo przedsiębiorcy do wiążącej interpretacji umowy
+  pkt 17 — nakładanie rażąco wygórowanych kar umownych lub odstępnego na konsumenta
+  pkt 20 — prawo podwyższenia ceny po zawarciu umowy bez prawa odstąpienia konsumenta
+  pkt 19 — jednostronna zmiana istotnych cech świadczenia bez ważnych przyczyn
+  pkt 22 — obowiązek wykonania przez konsumenta mimo niewykonania przez kontrahenta
 
 PROCEDURA WERYFIKACJI:
   KROK 1: rejestr.uokik.gov.pl → wyszukaj frazę z klauzuli → numer wpisu
@@ -269,13 +273,13 @@ OBOWIĄZKOWE ELEMENTY OWU / REGULAMINU (art. 12 PK + przepisy szczególne):
   □ Polityka prywatności / RODO (art. 13 RODO przy zbieraniu danych)
 
 KLAUZULE KTÓRYCH ABSOLUTNIE NIE WOLNO UMIESZCZAĆ:
-  ❌ Wyłączenie odpowiedzialności za niezgodność towaru z umową (art. 558 §2 KC)
+  ❌ Wyłączenie odpowiedzialności za niezgodność towaru z umową (art. 7 PK)
   ❌ Skrócenie okresu odpowiedzialności poniżej 2 lat (sprzedaż B2C)
-  ❌ Narzucenie sądu właściwego dla siedziby przedsiębiorcy (art. 385³ pkt 4 KC)
+  ❌ Narzucenie sądu właściwego dla siedziby przedsiębiorcy (art. 385³ pkt 23 KC)
   ❌ Zastrzeżenie prawa do jednostronnej zmiany ceny bez prawa odstąpienia konsumenta
   ❌ Wyłączenie prawa odstąpienia poza ustawowymi wyjątkami (art. 38 PK)
   ❌ "Spory rozstrzygamy tylko polubownie" bez sądu — ograniczenie dostępu do sądu
-  ❌ Kary umowne tylko dla konsumenta (asymetria — art. 385³ pkt 16 KC)
+  ❌ Kary umowne tylko dla konsumenta (asymetria — art. 385³ pkt 16 i 17 KC)
 ```
 
 ---
@@ -284,7 +288,7 @@ KLAUZULE KTÓRYCH ABSOLUTNIE NIE WOLNO UMIESZCZAĆ:
 
 ```
 SKALA RYZYKA KLAUZULI:
-  🔴 Krytyczne   — nieważna z mocy prawa (art. 385¹ KC) lub art. 58 KC
+  🔴 Krytyczne   — nie wiąże konsumenta (art. 385¹ KC) albo nieważna (art. 58 KC)
   🟠 Wysokie     — abuzywna, nie wiąże konsumenta; ryzyko decyzji UOKiK
   🟡 Średnie     — potencjalnie niekorzystna; możliwy spór interpretacyjny
   🟢 Informacyjne — zgodna z prawem, lecz warto świadomie zaakceptować
@@ -314,7 +318,7 @@ FORMAT OCENY KLAUZULI (B2C):
 ---
 
 *Moduł J8 — Umowy Konsumenckie (B2C)*
-*Podstawa: ustawa o prawach konsumenta (Dz.U. 2024 poz. 1796), KC art. 22¹, 385¹–385³*
+*Podstawa: ustawa o prawach konsumenta (t.j. Dz.U. 2026 poz. 1244), KC art. 22¹, 385¹–385³*
 *Dyrektywy UE: 93/13/EWG, 2019/771 (SGD — towarowa), 2019/770 (DCD — cyfrowa)*
 *Weryfikacja: ELI (RZĄD 1) · rejestr.uokik.gov.pl · orzeczenia.ms.gov.pl · uokik.gov.pl*
 *Wersja: 1.0 (2026-06-03) — weryfikacja online przeprowadzona przy tworzeniu*

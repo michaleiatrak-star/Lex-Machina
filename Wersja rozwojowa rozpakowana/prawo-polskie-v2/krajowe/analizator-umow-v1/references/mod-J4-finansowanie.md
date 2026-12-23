@@ -33,8 +33,10 @@ SKUTEK BRAKU: Trudności dowodowe — nie nieważność, ale ryzyko sporu o istn
 **PO-2 — RRSO ukryte w pożyczkach konsumenckich (CRITICAL)**
 ```
 PRAWO: Ustawa o kredycie konsumenckim → RRSO musi być podane przed zawarciem
-  → Brak RRSO → konsument może odstąpić w ciągu 14 dni
-  → RRSO > maksymalne odsetki (KC art. 359 §2¹) → postanowienie nieważne
+  → Odstąpienie: 14 dni od zawarcia umowy bez podania przyczyny; przy braku elementów z art. 30
+    (w tym RRSO) — 14 dni od ich dostarczenia (art. 53 ust. 1–2); brak RRSO → także sankcja z art. 45
+  → Odsetki umowne > maksymalne (KC art. 359 §2¹) → należą się odsetki maksymalne (§2²);
+    RRSO obejmuje też koszty pozaodsetkowe i nie porównuje się jej z tym limitem
 
 WERYFIKUJ: ELI (RZĄD 1) → KC art. 359 §2¹ → AKTUALNA maksymalna stopa odsetek
   (zmienia się z stopą referencyjną NBP!)
@@ -65,8 +67,8 @@ PUŁAPKA: "Opłata administracyjna" + "opłata przygotowawcza" + prowizja = ukry
 
 **PO-3 — Brak terminu zwrotu (MEDIUM RISK)**
 ```
-PRAWO: KC art. 723 → brak terminu → pożyczkobiorca zwraca po wypowiedzeniu przez pożyczkodawcę
-  z zachowaniem 6-tygodniowego terminu wypowiedzenia
+PRAWO: KC art. 723 → brak terminu → pożyczkobiorca zwraca pożyczkę w ciągu 6 tygodni
+  po wypowiedzeniu przez pożyczkodawcę
 PUŁAPKA: Strony "zapominają" wpisać termin → pożyczkodawca może wypowiedzieć w każdej chwili
 
 REKOMENDACJA:
@@ -88,13 +90,17 @@ Dodatkowe: ustawa o podatku dochodowym (leasing operacyjny vs finansowy — skut
 
 **LE-1 — Odpowiedzialność za wady przedmiotu leasingu (HIGH RISK)**
 ```
-PRAWO: KC art. 709⁸ → korzystający (leasingobiorca) ponosi ryzyko wady i utraty rzeczy
-  → Wada → korzystający może żądać od dostawcy, nie od finansującego
-  → Utrata → obowiązek zapłaty rat mimo braku rzeczy
+PRAWO: KC art. 709⁸ (wady) i 709⁵ (utrata rzeczy)
+  → Wada → uprawnienia wobec zbywcy przechodzą na korzystającego (poza odstąpieniem — tego żąda
+    od finansującego, § 4); finansujący odpowiada tylko za wady powstałe z przyczyn leżących po
+    jego stronie, a postanowienia mniej korzystne dla korzystającego są nieważne (§ 1)
+  → Utrata bez winy finansującego → umowa wygasa; finansujący może żądać niezapłaconych rat
+    pomniejszonych o korzyści z wcześniejszej zapłaty i z ubezpieczenia (art. 709⁵ § 1 i 3)
 
 PUŁAPKA: "W przypadku kradzieży lub zniszczenia korzystający pozostaje zobowiązany
   do zapłaty wszystkich rat wynikających z harmonogramu"
-  → LEGALNE (art. 709¹⁵ KC) — ale to REALNE ryzyko finansowe
+  → art. 709⁵ § 3 KC: raty należą się po pomniejszeniu o korzyści finansującego z wcześniejszej
+    zapłaty i wygaśnięcia umowy oraz z ubezpieczenia — klauzulę bez tego pomniejszenia kwestionuj
 
 REKOMENDACJA:
   → Ubezpieczenie GAP (Guaranteed Asset Protection) = obowiązkowe przy leasingu pojazdów
@@ -114,8 +120,8 @@ REKOMENDACJA: Przed podpisaniem — konsultacja podatkowa, nie tylko prawna
 
 **LE-3 — Subleasingowanie bez zgody (MEDIUM RISK)**
 ```
-PRAWO: KC art. 709¹⁶ → bez zgody finansującego korzystający nie może podnajmować,
-  oddawać do używania ani obciążać praw z umowy leasingu
+PRAWO: KC art. 709¹² → bez zgody finansującego korzystający nie może oddać rzeczy do używania
+  osobie trzeciej; naruszenie → wypowiedzenie ze skutkiem natychmiastowym (§ 2)
 PUŁAPKA: Kary w umowach leasingowych za udostępnienie pojazdu pracownikowi niebędącemu
   wskazanym kierowcą → sprawdź zapisy OWU leasingodawcy
 ```
@@ -148,6 +154,8 @@ REKOMENDACJA:
 PUŁAPKA: Umowa z klientem zawiera zakaz cesji wierzytelności
   → Faktorant chce skorzystać z faktoringu → nie może bez zgody dłużnika
   → Potencjalnie naruszenie umowy z klientem jeśli cesja mimo zakazu
+  → Wyjątek: dłużnik – duży przedsiębiorca, wierzyciel – MŚP: zakaz staje się bezskuteczny, gdy
+    zapłata nie nastąpiła w terminie (art. 9a ustawy z 8.03.2013, Dz.U. 2023 poz. 1790)
 
 REKOMENDACJA:
   → Sprawdzaj umowy z klientami przed podpisaniem umowy factoringowej

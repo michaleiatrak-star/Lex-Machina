@@ -12,7 +12,7 @@
 
 ### BAS-074 — Podatek
 ```
-Weryfikacja: Ordynacja podatkowa art. 6 (**Dz.U. 2026 poz. 622 t.j.** ✅ [VER] RZĄD 1 2026-09-10l, zero nowelizacji po nim; poprzedni zapis `2025 poz. 111` — wygaśnięcie aktu)
+Weryfikacja: Ordynacja podatkowa art. 6 (**Dz.U. 2026 poz. 622 t.j.** ✅ [VER] RZĄD 1 2026-09-10l, po nim zm. m.in. 2026/825, 846, 1154 — art. 6 bez zmian; poprzedni zapis `2025 poz. 111` — wygaśnięcie aktu)
   ZWERYFIKOWANO — definicja bez zmian
 Definicja: Publicznoprawne, nieodpłatne, przymusowe i bezzwrotne świadczenie
 pieniężne na rzecz Skarbu Państwa, województwa, powiatu lub gminy wynikające
@@ -24,10 +24,10 @@ inaczej. "Opłata" o charakterze przymusowym i bezzwrotnym może być podatkiem.
 
 ### BAS-099 — VAT
 ```
-Weryfikacja: ustawa o VAT (**Dz.U. 2025 poz. 775 (obecny t.j. Dz.U. 2026 poz. 1263) t.j.** ✅ [VER] RZĄD 1 2026-09-10n ⛔ KROK 2C: 5 nowelizacji po tekście jednolitym) — ZWERYFIKOWANO
+Weryfikacja: ustawa o VAT (**Dz.U. 2026 poz. 1263 t.j.** ✅ [VER] RZĄD 1 2026-09-10n ⛔ KROK 2C: 5 nowelizacji po tekście jednolitym) — ZWERYFIKOWANO
 Definicja: Podatek od towarów i usług — podatek obrotowy nakładany na wartość
 dodaną na każdym etapie produkcji i dystrybucji.
-Podstawa: ustawa o VAT (**Dz.U. 2025 poz. 775 (obecny t.j. Dz.U. 2026 poz. 1263) t.j.** ✅ [VER] RZĄD 1 2026-09-10n ⛔ KROK 2C: 5 nowelizacji po tekście jednolitym — weryfikuj)
+Podstawa: ustawa o VAT (**Dz.U. 2026 poz. 1263 t.j.** ✅ [VER] RZĄD 1 2026-09-10n ⛔ KROK 2C: 5 nowelizacji po tekście jednolitym — weryfikuj)
 Reguła: Podatnik VAT = podmiot wykonujący samodzielnie działalność gospodarczą
 (art. 15 ust. 1 uVAT). Forma prawna i cel nie są decydujące — liczy się samodzielność
 i regularne wykonywanie czynności opodatkowanych.
@@ -120,7 +120,9 @@ Podstawa: ustawa o lasach (Dz.U. 2026 poz. 663 t.j.) + prawo budowlane
 ```
 Weryfikacja: interpelacje ORKA2 + ustawa Prawo budowlane (Dz.U. 2026 poz. 524 t.j.)
 Status prawny (Prawo budowlane, t.j. Dz.U. 2026 poz. 524):
-  Instalacja OZE na gruncie ≤ 150 kW: zgłoszenie (nie pozwolenie na budowę)
+  Urządzenia fotowoltaiczne ≤ 150 kW: ani pozwolenie, ani zgłoszenie (art. 29 ust. 4
+    pkt 3 lit. c PrBud); powyżej 6,5 kW — uzgodnienie projektu z rzeczoznawcą
+    przeciwpożarowym i zawiadomienie Państwowej Straży Pożarnej
   Instalacja > 150 kW: pozwolenie na budowę
   Ogniwa PV na dachu lub ścianie budynku: nie są oddzielnym obiektem budowlanym
   Wolnostojące ogniwa PV na gruncie: urządzenie budowlane lub budowla (zależy od
@@ -140,16 +142,17 @@ web_search: "instalacja fotowoltaiczna wolnostojąca pozwolenie zgłoszenie 2025
 ```
 Weryfikacja online: Prawo energetyczne art. 3 pkt 13c (**Dz.U. 2026 poz. 43 t.j.** ✅ [VER] RZĄD 1 2026-09-10n ⛔ KROK 2C: 3 nowelizacji po tekście jednolitym ze zm.)
 Definicja (art. 3 pkt 13c PE — ZWERYFIKOWANO):
-  Odbiorca wrażliwy energii elektrycznej = osoba fizyczna będąca odbiorcą
-  w gospodarstwie domowym, której przyznano dodatek energetyczny (art. 5d ustawy
-  o dodatkach mieszkaniowych) na podstawie przeciętnego miesięcznego dochodu
-  na jednego członka gospodarstwa domowego nieprzekraczającego ustawowych progów.
+  Odbiorca wrażliwy energii elektrycznej = osoba, której przyznano DODATEK
+  MIESZKANIOWY (art. 2 ust. 1 ustawy o dodatkach mieszkaniowych), będąca stroną
+  umowy kompleksowej lub umowy sprzedaży energii i zamieszkująca w miejscu jej
+  dostarczania. (Paliwa gazowe: ryczałt na zakup opału — art. 3 pkt 13d PE.)
 ⚠️ ZMIANA 2025: ustawa wdrażająca dyrektywę 2024/1711 rozszerza/redefiniuje
   "ubóstwo energetyczne" i prawa odbiorców wrażliwych — weryfikuj:
   web_search: "odbiorca wrażliwy energia elektryczna definicja 2025 2026 zmiana"
   isap.sejm.gov.pl → Prawo energetyczne ostatnie zmiany
-Reguła: Odbiorca wrażliwy ma szczególne prawa: zakaz odłączenia w sezonie grzewczym
-(weryfikuj aktualną datę okresu ochronnego) + obowiązki OSD wobec niego.
+Reguła: Odbiorca wrażliwy energii elektrycznej ma szczególne prawa: zakaz wstrzymania
+dostaw od 1 listopada do 31 marca oraz w soboty, dni wolne od pracy i dni je
+poprzedzające + obowiązki OSD wobec niego.
 ```
 
 ---

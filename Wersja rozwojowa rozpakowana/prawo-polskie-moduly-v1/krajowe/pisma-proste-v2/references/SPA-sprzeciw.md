@@ -10,11 +10,13 @@ lub EPU). Termin: **2 tygodnie** od doręczenia nakazu przy doręczeniu w kraju,
 ## PODSTAWA PRAWNA
 
 - **art. 505 § 1 KPC** — dopuszczalność sprzeciwu od nakazu w postępowaniu upominawczym
-- **art. 480² § 2 pkt 1–2 KPC** — TERMIN (2 tygodnie w kraju / miesiąc w UE poza krajem)
+- **art. 480² § 2 pkt 1, 2 i 4 KPC** — TERMIN (2 tygodnie w kraju / miesiąc w UE poza
+  krajem / 3 miesiące poza UE)
 - **art. 480³ § 1–3 KPC** — tryb wniesienia i rygor odrzucenia środka spóźnionego,
   nieopłaconego albo dotkniętego brakami
 - ⛔ **art. 500–504 KPC są UCHYLONE** — powoływanie art. 503 jest błędem
-- **art. 505³ §3 KPC** — sprzeciw od nakazu w EPU (elektroniczne postępowanie upominawcze)
+- **art. 505³⁵–505³⁷ w zw. z art. 505²⁸ §1 KPC** — sprzeciw od nakazu w EPU: bez dowodów,
+  skutek w postaci umorzenia postępowania
 - Sprzeciw nie jest wymieniony wśród pism opłacanych w art. 19 KSCU — brak opłaty
 
 > ⚠ Weryfikuj aktualność przepisów na ELI (RZĄD 1) przed użyciem.
@@ -92,12 +94,16 @@ Załączniki:
 
 ## UWAGI SZCZEGÓLNE
 
-- **EPU (e-sąd):** Sprzeciw od nakazu EPU wnosi się do sądu właściwości ogólnej
-  pozwanego; sąd EPU (Lublin) przekazuje sprawę automatycznie po skutecznym sprzeciwie.
-- **Termin liczony od daty doręczenia zastępczego** (art. 139 KPC) — jeśli nakaz
-  doręczono awizo, termin biegnie od drugiego awiza.
-- Sprzeciw nie wymaga uzasadnienia merytorycznego — wystarczy samo zaskarżenie,
-  jednak brak uzasadnienia osłabia pozycję na rozprawie.
+- **EPU (e-sąd):** Sprzeciw wnosi się do sądu, który wydał nakaz (e-Sąd w Lublinie;
+  art. 480³ § 1 KPC). Po sprzeciwie sąd **umarza** postępowanie w zakresie, w którym
+  nakaz utracił moc (art. 505³⁶ KPC) — sprawa nie przechodzi do innego sądu. Powód może
+  w 3 miesiące od postanowienia o umorzeniu wnieść nowy pozew ze skutkiem od daty
+  pozwu w EPU (art. 505³⁷ § 2 KPC). Do sprzeciwu w EPU nie dołącza się dowodów.
+- **Doręczenie zastępcze** (art. 139 § 1 KPC): termin biegnie od bezskutecznego upływu
+  7 dni na odbiór po **powtórnym** zawiadomieniu, nie od dnia drugiego awiza.
+- W sprzeciwie trzeba wskazać, czy nakaz zaskarża się w całości czy w części, i zgłosić
+  zarzuty, które pod rygorem utraty należy podnieść przed wdaniem się w spór
+  (art. 480³ § 2 KPC).
 - Jeśli pozwany chce podnieść zarzut potrącenia → wskaż kwotę i podstawę już w sprzeciwie.
 
 ---

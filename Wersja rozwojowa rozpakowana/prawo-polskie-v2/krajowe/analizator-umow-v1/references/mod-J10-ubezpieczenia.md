@@ -11,6 +11,8 @@
 > z działalnością) → wczytaj `prawo-polskie-v2/krajowe/analizator-umow-v1/references/mod-J8-b2c.md` (klauzule abuzywne, rejestr UOKiK).
 > Przy ubezpieczeniu grupowym pracowniczym, gdzie ubezpieczonym jest konsument —
 > wczytaj OBA moduły (relacja ubezpieczający-pracodawca = B2B; ochrona ubezpieczonego = B2C).
+> Klauzule abuzywne (art. 385¹–385³ KC) stosuje się odpowiednio także, gdy ubezpieczającym jest
+> osoba fizyczna prowadząca działalność (art. 805 § 4 KC) — wtedy również wczytaj J8.
 
 ---
 
@@ -40,9 +42,9 @@ PRAWO (art. 807 §1 KC — weryfikuj): postanowienia OWU lub umowy SPRZECZNE z p
   → Wiele przepisów KC o ubezpieczeniach jest semiimperatywnych: OWU mogą odbiegać
     TYLKO NA KORZYŚĆ uprawnionego (np. art. 817 §3 — korzystniejsze terminy wypłaty).
 
-PRAWO (art. 812 §8 KC — weryfikuj brzmienie): jeżeli treść umowy/OWU różni się na
-  NIEKORZYŚĆ ubezpieczającego od wcześniej przedstawionych warunków, ubezpieczyciel
-  ma obowiązek zwrócić na to uwagę na piśmie przy zawarciu — inaczej zmiany nie wiążą.
+PRAWO (art. 812 §8 KC — weryfikuj brzmienie): różnicę między treścią umowy a OWU
+  ubezpieczyciel przedstawia ubezpieczającemu na piśmie PRZED zawarciem umowy — inaczej nie może
+  powołać się na różnicę niekorzystną dla ubezpieczającego (nie dotyczy umów negocjowanych).
 
 ⚠ SEKWENCJA ANALITYCZNA OWU:
   KROK 1: ustal dział i grupę (DUiR) → reżim szczególny?
@@ -94,12 +96,13 @@ REKOMENDACJA:
 PRAWO (art. 815 KC — weryfikuj): ubezpieczający ma obowiązek podać znane okoliczności,
   o które ubezpieczyciel pytał. Podanie nieprawdy → ubezpieczyciel nie odpowiada za skutki.
 PRAWO (art. 818 KC): OWU mogą nakładać obowiązek zawiadomienia o wypadku w terminie;
-  naruszenie → możliwość odpowiedniego zmniejszenia świadczenia (jeśli wpłynęło na szkodę).
+  naruszenie z winy umyślnej lub rażącego niedbalstwa → możliwość odpowiedniego zmniejszenia
+  świadczenia, jeżeli zwiększyło szkodę lub uniemożliwiło ustalenie okoliczności wypadku (§ 3).
 PRAWO (art. 826 KC): obowiązek ratowania przedmiotu / minimalizacji szkody.
 
 PUŁAPKA: OWU przewidują utratę CAŁOŚCI świadczenia za drobne uchybienie proceduralne
   (np. spóźnione zgłoszenie o 1 dzień) bez związku z rozmiarem szkody.
-  → Często sprzeczne z KC (art. 818 §3 — zmniejszenie tylko w zakresie wpływu na szkodę).
+  → Często sprzeczne z KC (art. 818 §3 — tylko odpowiednie zmniejszenie, przy winie umyślnej lub rażącym niedbalstwie).
 
 REKOMENDACJA:
   → sankcje proporcjonalne i tylko gdy naruszenie wpłynęło na ustalenie/rozmiar szkody

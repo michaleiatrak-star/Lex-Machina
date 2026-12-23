@@ -14,45 +14,41 @@
 ```
 Weryfikacja: ✅ ZAKTUALIZOWANO 2026-06-12 — ustawa o promocji zatrudnienia i IRPracy
   UCHYLONA 01.06.2025, zastąpiona ustawą o rynku pracy i służbach zatrudnienia
-  z 20.03.2025 (Dz.U. 2025 poz. 620, ostatnie zmiany: poz. 1746, 1794,
-  Dz.U. 2026 poz. 451, 507) + ustawą o warunkach dopuszczalności powierzania
-  pracy cudzoziemcom (Dz.U. 2025 poz. 621)
+  z 20.03.2025 (t.j. Dz.U. 2026 poz. 1575) + ustawą o warunkach dopuszczalności powierzania
+  pracy cudzoziemcom (t.j. Dz.U. 2026 poz. 1603)
 
-ZWERYFIKOWANO TREŚĆ: definicja "nielegalnego zatrudnienia lub nielegalnej innej
-  pracy zarobkowej" PRZENIESIONA w niezmienionej substancji do art. 2 pkt 14
-  nowej ustawy — ta sama treść (lit. a-c): brak pisemnego potwierdzenia umowy
-  w terminie, niezgłoszenie do ubezpieczeń, podjęcie zatrudnienia przez
-  bezrobotnego bez powiadomienia PUP.
+ZWERYFIKOWANO TREŚĆ (2026-12-23): art. 2 pkt 14 nowej ustawy ma tylko lit. a i b:
+  zatrudnienie bez potwierdzenia na piśmie w terminie rodzaju umowy i jej warunków
+  oraz niezgłoszenie do ubezpieczeń społecznych. Podjęcie pracy przez bezrobotnego
+  bez powiadomienia PUP nie należy już do tej definicji.
   "Praca nierejestrowana" nie jest osobnym terminem ustawowym — to określenie
   potoczne obejmujące przypadki z art. 2 pkt 14 nowej ustawy.
 
 Definicja: Praca wykonywana poza oficjalnym obiegiem prawnym i fiskalnym,
 bez prawidłowego zgłoszenia, opodatkowania lub oskładkowania.
 Podstawa: art. 2 pkt 14 ustawy o rynku pracy i służbach zatrudnienia
-  (Dz.U. 2025 poz. 620)
+  (Dz.U. 2026 poz. 1575)
 Reguła: Pracodawca dopuszczający się nierejestrowanego zatrudnienia ponosi ryzyko
 składkowe, podatkowe i sankcje PIP. Pracownik może żądać ustalenia stosunku pracy.
 ```
 
 ### BAS-002 — Nielegalne zatrudnienie
 ```
-Weryfikacja: ✅ ZAKTUALIZOWANO 2026-06-12 — substancja definicji bez zmian,
-  przeniesiona do art. 2 pkt 14 ustawy o rynku pracy i służbach zatrudnienia
-  (Dz.U. 2025 poz. 620) — patrz BAS-001 dla pełnej treści
+Weryfikacja: 2026-12-23 — art. 2 pkt 14 ustawy o rynku pracy i służbach zatrudnienia
+  (Dz.U. 2026 poz. 1575), tylko lit. a i b — patrz BAS-001
 Definicja: Zatrudnienie lub inna praca zarobkowa wykonywana z naruszeniem obowiązków
-formalnych: brak pisemnego potwierdzenia umowy, brak zgłoszenia do ubezpieczeń
-społecznych, niezgłoszenie pracy przez bezrobotnego lub nielegalne powierzenie
-pracy cudzoziemcowi.
-Podstawa: art. 2 pkt 14 ustawy o rynku pracy i służbach zatrudnienia (Dz.U. 2025 poz. 620)
+formalnych: brak pisemnego potwierdzenia umowy lub brak zgłoszenia do ubezpieczeń
+społecznych; nielegalne powierzenie pracy cudzoziemcowi reguluje odrębna ustawa.
+Podstawa: art. 2 pkt 14 ustawy o rynku pracy i służbach zatrudnienia (Dz.U. 2026 poz. 1575)
   (dla cudzoziemców: ustawa o warunkach dopuszczalności powierzania pracy
-  cudzoziemcom, Dz.U. 2025 poz. 621 — patrz też BAS-120)
+  cudzoziemcom, Dz.U. 2026 poz. 1603 — patrz też BAS-120)
 ```
 
 ### BAS-003 — Odpowiednia praca
 ```
-Weryfikacja: ✅ ZAKTUALIZOWANO 2026-06-12 — definicja PRZENIESIONA niezmieniona
-  do art. 2 pkt 16 ustawy o rynku pracy i służbach zatrudnienia (Dz.U. 2025
-  poz. 620). Treść zweryfikowana — identyczna z poprzednią (kwalifikacje/
+Weryfikacja 2026-12-23: art. 2 ustawy o rynku pracy i służbach zatrudnienia (t.j. Dz.U. 2026
+  poz. 1575) nie zawiera definicji odpowiedniej pracy (pkt 16 = opiekun osoby niepełnosprawnej).
+  Treść niżej pochodzi z uchylonej ustawy o promocji zatrudnienia (kwalifikacje/
   doświadczenie/przeszkolenie + stan zdrowia + dojazd ≤3h + wynagrodzenie
   ≥minimalne + ubezpieczenia społeczne).
 Definicja: Praca spełniająca przesłanki ustawowe: kwalifikacje lub możliwość
@@ -61,39 +57,38 @@ przeszkolenia, stan zdrowia, dojazd w limicie ustawowym (3 godziny łącznie
 w przeliczeniu na pełny etat, podlegające ubezpieczeniom społecznym.
 Reguła: Urząd pracy może pozbawić statusu bezrobotnego wyłącznie gdy zaproponowana
 praca spełnia WSZYSTKIE przesłanki jednocześnie.
-Podstawa: art. 2 pkt 16 ustawy o rynku pracy i służbach zatrudnienia (Dz.U. 2025 poz. 620)
+Podstawa: definicja historyczna — obecna ustawa jej nie zawiera; pozbawienie statusu: art. 65 (Dz.U. 2026 poz. 1575)
 ```
 
 ### BAS-014 — Bezrobotny
 ```
 Weryfikacja: ✅ ZAKTUALIZOWANO 2026-06-12 — definicja PRZENIESIONA do art. 2 pkt 1
-  ustawy o rynku pracy i służbach zatrudnienia (Dz.U. 2025 poz. 620), z odesłaniem
+  ustawy o rynku pracy i służbach zatrudnienia (Dz.U. 2026 poz. 1575), z odesłaniem
   do art. 1 ust. 3 pkt 1 lub 2 lit. a-l, n, p (katalog kategorii bezrobotnych)
 
 ⚠️ ROZSZERZENIE ZAKRESU (nowość 01.06.2025):
-  Katalog "bezrobotnego" objął NOWE kategorie nieobecne w starej ustawie:
-  → Rolnicy posiadający nieruchomość rolną o powierzchni > 2 ha przeliczeniowe,
-    którzy NIE otrzymują stałych dochodów — mogą się teraz rejestrować
-    jako bezrobotni (wcześniej wykluczeni jako posiadacze gospodarstwa)
-  → Nowa kategoria "OSOBY BIERNE ZAWODOWO" (niezatrudnieni i niewykonujący
-    innej pracy zarobkowej, niebędący bezrobotnymi — np. emeryci, studenci
-    stacjonarni, osoby na urlopie wychowawczym) — objęci działaniami PUP,
-    choć NIE są "bezrobotnymi" w sensie prawnym
+  → Rolnicy: art. 2 pkt 1 nie zawiera progu hektarów, a podleganie ubezpieczeniu
+    społecznemu rolników nie wyklucza statusu (lit. l); osoba musi nie mieć
+    stałego źródła dochodu i spełniać pozostałe warunki (wcześniej wykluczał
+    próg 2 ha przeliczeniowych)
+  → "OSOBA BIERNA ZAWODOWO" (art. 2 pkt 17): ukończone 18 lat, niezatrudniona,
+    bez innej pracy zarobkowej i działalności gospodarczej, niezarejestrowana
+    w PUP jako bezrobotny ani poszukujący pracy — NIE jest "bezrobotnym"
 
 Definicja: Osoba spełniająca ustawowe warunki rejestracji w urzędzie pracy,
 gotowa i zdolna do podjęcia zatrudnienia oraz nieosiągająca dochodów
 wyłączających status bezrobotnego.
 Podstawa: art. 2 pkt 1 w zw. z art. 1 ust. 3 ustawy o rynku pracy i służbach
-  zatrudnienia (Dz.U. 2025 poz. 620)
+  zatrudnienia (Dz.U. 2026 poz. 1575)
 Reguła: Status bezrobotnego jest wieloprzesłankowy — utrata jednej przesłanki
 powoduje utratę statusu. Niezdolność do pracy wyłącza status bezrobotnego.
-  Przy sprawach rolników po 01.06.2025 — sprawdź próg 2 ha przeliczeniowe
-  i brak stałych dochodów jako nową podstawę rejestracji.
+  Przy sprawach rolników po 01.06.2025 — sprawdź brak stałego źródła dochodu;
+  próg 2 ha przeliczeniowych już nie obowiązuje.
 ```
 
 ### BAS-075 — Praca nierejestrowana (wariant)
 ```
-Weryfikacja: ✅ ZAKTUALIZOWANO 2026-06-12 — patrz BAS-001 (Dz.U. 2025 poz. 620)
+Weryfikacja: ✅ ZAKTUALIZOWANO 2026-06-12 — patrz BAS-001 (Dz.U. 2026 poz. 1575)
 Definicja: [jak BAS-001] — alternatywne ujęcie ministerialnej wykładni
 Reguła ORKA-REG-04: ocena charakteru zatrudnienia wymaga analizy całokształtu
 okoliczności (dyspozycyjność, kierownictwo, osobiste świadczenie, wynagrodzenie).
@@ -108,7 +103,7 @@ okoliczności (dyspozycyjność, kierownictwo, osobiste świadczenie, wynagrodze
 
 ### BAS-103 — Uprawdopodobnienie
 ```
-Weryfikacja: KPA art. 243 + KPC art. 243 + MPiPS interp. 5379/22.11.2006
+Weryfikacja: KPA art. 58 § 1 + KPC art. 243 + MPiPS interp. 5379/22.11.2006
   Definicja stabilna — bez zmian merytorycznych
 Źródło: odpowiedź MPiPS na interpelację nr 5379, 22.11.2006
 Definicja: Wskazanie możliwości lub szansy wystąpienia zdarzenia w sposób
@@ -192,7 +187,8 @@ Definicja ustawowa (art. 8 ust. 1 UDP):
 Skutki prawne:
   → Zarząd i utrzymanie: zarządca terenu (nie gmina/powiat/województwo/GDDKiA)
   → Finansowanie: zarządca terenu lub właściciel
-  → Mandat policyjny: zasadniczo NIEDOPUSZCZALNY (nie ma zarządcy drogi publicznej)
+  → Mandat policyjny: poza strefą ruchu i strefą zamieszkania tylko, gdy chodzi o zagrożenie
+    bezpieczeństwa osób albo naruszenie znaków i sygnałów (art. 1 ust. 2 PRD)
   → WYJĄTEK: właściciel może ustanowić strefę ruchu (D-52/D-53) lub strefę zamieszkania
     → po ustanowieniu: organy kontroli mogą egzekwować przepisy
   → Przecięcie z drogą publiczną NIE jest skrzyżowaniem w rozumieniu PRD!

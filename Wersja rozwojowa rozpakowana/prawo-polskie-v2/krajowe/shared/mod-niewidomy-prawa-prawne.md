@@ -86,7 +86,7 @@ ZAKRES CZASOWY (art. 79 §3):
   Udział obrońcy OBOWIĄZKOWY:
   → Na każdej rozprawie
   → Na każdym posiedzeniu, w którym obowiązkowy jest udział oskarżonego
-  → OD POSTĘPOWANIA PRZYGOTOWAWCZEGO (od pierwszego przesłuchania)
+  → Art. 79 § 3 nie nakazuje udziału obrońcy w każdej czynności postępowania przygotowawczego
 
 KONSEKWENCJA BRAKU OBROŃCY (art. 439 §1 pkt 10 KPK):
   = bezwzględna przyczyna odwoławcza (uchybienie fundamentalne)
@@ -134,7 +134,7 @@ PEŁNOMOCNIK Z URZĘDU DLA POKRZYWDZONEGO NIEWIDOMEGO:
   Uwaga: KPK przewiduje obrońcę z urzędu dla OSKARŻONEGO niewidomego
   → Dla POKRZYWDZONEGO niewidomego: brak analogicznego przepisu obligatoryjnego!
   → Pokrzywdzony: może wnioskować o pełnomocnika z urzędu na zasadach ogólnych
-    (art. 87a KPK — weryfikuj: web_search "pełnomocnik z urzędu pokrzywdzony KPK 2025 2026")
+    (art. 88 § 1 w zw. z art. 78 KPK — weryfikuj: web_search "pełnomocnik z urzędu pokrzywdzony KPK 2025 2026")
   → Organizacje społeczne: mogą ubiegać się o udział w postępowaniu karnym gdy
     zachodzi potrzeba ochrony interesu społecznego lub ważnego interesu indywidualnego
 
@@ -158,7 +158,7 @@ BRAK OBLIGATORYJNEJ OBRONY (w odróżnieniu od KPK):
 DORĘCZENIA W POSTĘPOWANIU CYWILNYM:
   → Analogicznie do KPK: jeśli niepełnosprawność uniemożliwia pokwitowanie →
     doręczający sporządza wzmiankę → doręczenie skuteczne
-  → Ustanowienie pełnomocnika do doręczeń (art. 88 §1 KPC):
+  → Ustanowienie pełnomocnika do doręczeń (art. 88 § 2 KPC):
     niewidomy może udzielić każdej osobie fizycznej pełnomocnictwa do odbioru pism sądowych
 
 DOSTĘPNOŚĆ PISM SĄDOWYCH:
@@ -170,7 +170,7 @@ DOSTĘPNOŚĆ PISM SĄDOWYCH:
 
 PRZESŁUCHANIE NIEWIDOMEGO ŚWIADKA (KPC):
   → Sąd może przesłuchać świadka, który nie może się stawić z powodu choroby/niepełnosprawności
-    przez sędziego wyznaczonego lub sąd wezwany (art. 235 KPC)
+    w miejscu jego pobytu (art. 263 KPC), w tym przez sędziego wyznaczonego lub sąd wezwany (art. 235 KPC)
   → Biegły lekarz: na wniosek lub z urzędu gdy potrzeba
 ```
 
@@ -181,7 +181,7 @@ PRZESŁUCHANIE NIEWIDOMEGO ŚWIADKA (KPC):
 ```
 PRAWO O NOTARIACIE art. 87 (weryfikuj aktualny t.j.: ELI (RZĄD 1)):
 
-OSOBA NIEWIDOMA (art. 87 §1 zd. 2 Prawa o notariacie):
+OSOBA NIEWIDOMA (art. 87 § 1 pkt 3 Prawa o notariacie):
   "Jeżeli osoba jest niewidoma, głucha, niema lub głuchoniema, notariusz
   na ŻYCZENIE TAKIEJ OSOBY powinien przywołać do czynności wskazaną przez
   nią ZAUFANĄ OSOBĘ, o czym notariusz powinien uprzedzić osoby zainteresowane."
@@ -189,7 +189,7 @@ OSOBA NIEWIDOMA (art. 87 §1 zd. 2 Prawa o notariacie):
   → Zaufana osoba: wskazuje ją sam niewidomy
   → Notariusz uprzedza inne osoby zainteresowane o przywołaniu zaufanej osoby
 
-OBOWIĄZEK GŁUCHEGO (art. 87 §1 zd. 1):
+OBOWIĄZEK WOBEC GŁUCHEGO (art. 87 § 1 pkt 2):
   Gdy uczestnikiem jest GŁUCHA lub GŁUCHONIEMA osoba:
   → Notariusz MUSI przekonać się (z urzędu), że treść czynności jest jej znana i zrozumiała
   → Może przywołać biegłego
@@ -224,13 +224,13 @@ ZASIŁEK PIELĘGNACYJNY (Dz.U. ustawa o świadczeniach rodzinnych):
   → Wniosek: MOPS/MOPR lub urząd gminy
 
 RENTA SOCJALNA (ZUS):
-  → 1 908,88 zł brutto (po waloryzacji marzec 2026 — weryfikuj!)
+  → 1 978,49 zł brutto od 1.03.2026 (100% najniższej renty z tytułu całkowitej niezdolności do pracy)
   → Przesługuje gdy niezdolność do pracy powstała przed 18 r.ż. (lub 25 r.ż. przy nauce)
   → Wniosek: ZUS
 
 ŚWIADCZENIE WSPIERAJĄCE (ZUS — nowe od 2024 r.):
   → Wymaga: decyzja WZON, min. 70 punktów w ocenie potrzeby wsparcia
-  → Kwota: od ~712 zł do ~3 920 zł (skala punktowa — weryfikuj!)
+  → Kwota od 1.03.2026: od 792 zł do 4 353 zł (40–220% renty socjalnej, skala punktowa — weryfikuj!)
   → Stopień znaczny: zazwyczaj ≥ 87 punktów → wyższe świadczenie
 
 DOFINANSOWANIE PFRON:
@@ -260,8 +260,9 @@ UPRAWNIENI (weryfikuj aktualny stan — ustawa o ruchu drogowym):
 (Ustawa o uprawnieniach do ulgowych przejazdów środkami publicznego transportu zbiorowego — Dz.U. 2024 poz. 380 t.j. ✅ [VER] RZĄD 1 2026-10-09 (ELI). Było błędnie `2024 poz. 1914` = nowelizacja ustawy o odpadach)
 
 Symbol 04-O + stopień umiarkowany:
-  → 37% ulgi na przejazdy PKP i PKS (klasa II, pociągi osobowe i pośpieszne)
-  Studenci z 04-O do 26 r.ż.: 78% ulgi przy przejazdach edukacyjnych
+  → 37% ulgi na przejazdy koleją i autobusem (bilety jednorazowe lub miesięczne imienne; art. 4 ust. 3)
+  Niewidomi niezdolni do samodzielnej egzystencji: 93% (pociąg osobowy, autobus zwykły) / 51% (pozostałe)
+  Dzieci i młodzież z niepełnosprawnością: 78% na dojazdy m.in. do szkoły i szkoły wyższej (art. 2 ust. 5)
   → web_search: "ulga komunikacyjna niewidomy 04-O PKP PKS 2025 2026"
 
 WAŻNE: ulga NIE obejmuje wszystkich pociągów i nie jest automatyczna
@@ -271,17 +272,18 @@ WAŻNE: ulga NIE obejmuje wszystkich pociągów i nie jest automatyczna
 ### 5.4 Uprawnienia pracownicze (symbol 04-O — KP + ustawa rehabilitacyjna)
 
 ```
-PRZY STOPNIU UMIARKOWANYM (art. 15–16 ustawy rehabilitacyjnej):
+PRZY STOPNIU UMIARKOWANYM (art. 15, 17, 19 i 20 ustawy rehabilitacyjnej):
   → Czas pracy: max 7 godz./dobę i 35 godz./tydz. (przy pełnym wynagrodzeniu)
   → Dodatkowy urlop: 10 dni roboczych rocznie (po roku od dnia uzyskania stopnia)
   → Przerwa: 15 min. na gimnastykę/wypoczynek — wlicza się do czasu pracy
-  → Zwolnienie celowe: do 21 dni roboczych rocznie na turnus lub badania spec.
+  → Zwolnienie celowe: do 21 dni roboczych na turnus (raz w roku; łącznie z urlopem dodatkowym max 21 dni);
+    badania i zabiegi — bez limitu dni, gdy nie można ich wykonać poza godzinami pracy
 
 PRZY STOPNIU ZNACZNYM:
   → Czas pracy: max 7 godz./dobę i 35 godz./tydz.
   → Dodatkowy urlop: 10 dni roboczych rocznie
   → Zwolnienie celowe: do 21 dni
-  ⚠️ Weryfikuj aktualne limity: ELI (RZĄD 1) → ustawa rehabilitacyjna art. 15–17
+  ⚠️ Weryfikuj aktualne limity: ELI (RZĄD 1) → ustawa rehabilitacyjna art. 15, 17, 19 i 20
 
 DOFINANSOWANIE DO WYNAGRODZENIA (art. 26a ustawy rehabilitacyjnej):
   Pracodawca może otrzymać z PFRON (2026 — weryfikuj kwoty!):
@@ -293,11 +295,11 @@ DOFINANSOWANIE DO WYNAGRODZENIA (art. 26a ustawy rehabilitacyjnej):
 ### 5.5 Ulga rehabilitacyjna (PIT)
 
 ```
-Art. 26 ust. 7a pkt 3 ustawy PIT (Dz.U. 2026 poz. 592 t.j. — ⚠️ POPRAWIONE 2026-08-08, było przestarzałe "2024 poz. 226" — weryfikuj):
+Art. 26 ust. 1 pkt 6 i ust. 7a ustawy PIT (Dz.U. 2026 poz. 592 t.j. — ⚠️ POPRAWIONE 2026-08-08, było przestarzałe "2024 poz. 226" — weryfikuj):
   Odliczenie od dochodu wydatków na:
   → Zakup i naprawę sprzętu rehabilitacyjnego i środków pomocniczych (laski, psy przewodnicy)
   → Adaptację i wyposażenie mieszkania
-  → Przewodnik dla niewidomych: do 2 280 zł/rok (ryczałt) — ✅ POTWIERDZONE
+  → Przewodnik dla niewidomych z I lub II grupą inwalidztwa: do 2 280 zł/rok — ✅ POTWIERDZONE
     2026-07-27, niezmienione od kilku lat (8+ źródeł 2026 r.: pit.pl,
     infor.pl, pitax.pl, e-pity.pl, kancelariapiotrowski.pl)
   → Samochód osobowy: do 2 280 zł/rok (ryczałt) — ✅ POTWIERDZONE 2026-07-27
@@ -305,14 +307,16 @@ Art. 26 ust. 7a pkt 3 ustawy PIT (Dz.U. 2026 poz. 592 t.j. — ⚠️ POPRAWIONE
   → ⚠️ DODANE 2026-07-27: jeśli ulgę odlicza OPIEKUN (osoba mająca na
     utrzymaniu osobę niepełnosprawną, nie sama osoba niepełnosprawna) —
     dochód ROCZNY osoby niepełnosprawnej NIE MOŻE przekroczyć
-    22 546,92 zł (2026 r., kwota rośnie co roku wraz z indeksacją —
+    dwunastokrotności renty socjalnej z grudnia roku podatkowego
+    (23 741,88 zł za 2026 r. = 12 × 1 978,49 zł; art. 26 ust. 7e; kwota rośnie co roku wraz z indeksacją —
     WERYFIKUJ ponownie przy dłuższym odstępie od daty weryfikacji). Do
     tego limitu NIE WLICZA się m.in. zasiłku pielęgnacyjnego ani
     tzw. trzynastej emerytury.
   ⚠️ Powyższe zweryfikowane 2026-07-27 (ZASADA 14) — mimo potwierdzenia,
   weryfikuj ponownie przy dłuższym odstępie czasu, limity bywają
   zmieniane: web_search "ulga rehabilitacyjna niewidomy limit 2026 2027 PIT"
-  Warunek: orzeczenie o niepełnosprawności (stopień znaczny lub umiarkowany) lub rentowe
+  Warunek: orzeczenie o jednym z trzech stopni niepełnosprawności (także lekkim), decyzja o rencie
+  z tytułu niezdolności do pracy albo orzeczenie o niepełnosprawności osoby poniżej 16 lat (art. 26 ust. 7d)
 ```
 
 ---
@@ -380,7 +384,7 @@ LUKI WDROŻENIOWE W POLSCE (raport RPO — brpo.gov.pl):
 | Sytuacja | Moduł |
 |---|---|
 | Obrona obowiązkowa KPK | `dr-03/mod-KK-KPK-framework-karne` |
-| Pełnomocnik z urzędu KPC | `dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-KPA-postepowanie-administracyjne.md` |
+| Pełnomocnik z urzędu KPC | `dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-KPC-current-state-COV.md` |
 | Orzeczenie niepełnosprawności odwołanie | `dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-KPA-postepowanie-administracyjne.md` |
 | Ulga rehabilitacyjna PIT | `dr-06/mod-PIT-podatek-dochodowy-fizyczne` |
 | Uprawnienia pracownicze | `dr-04/mod-KP-prawo-pracy` + `mod-SUS-ZUS-ubezpieczenia-spoleczne` |
