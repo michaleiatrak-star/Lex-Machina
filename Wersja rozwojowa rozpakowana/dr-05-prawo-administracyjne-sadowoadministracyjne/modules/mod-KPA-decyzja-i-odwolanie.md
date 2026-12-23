@@ -68,8 +68,9 @@ CAŁKOWICIE nieobecne
 ⭐⭐ §4-5 — WYJĄTKI od obowiązku UZASADNIENIA: MOŻNA odstąpić, GDY
   decyzja W CAŁOŚCI uwzględnia ŻĄDANIE strony — ⚠️ NIE dotyczy
   decyzji ROZSTRZYGAJĄCYCH sporne interesy STRON ani decyzji
-  WYDANYCH na skutek ODWOŁANIA — RÓWNIEŻ MOŻNA odstąpić ZE względu
-  na bezpieczeństwo PAŃSTWA/porządek publiczny
+  WYDANYCH na skutek ODWOŁANIA — § 5: ze względu na bezpieczeństwo
+  PAŃSTWA/porządek publiczny TYLKO wtedy, gdy możliwość zaniechania lub
+  ograniczenia uzasadnienia wynikała z przepisów USTAWOWYCH
 
 ⭐⭐⭐ KLUCZOWE, PRAKTYCZNE rozróżnienie Z DOKTRYNY — elementy
   PIERWSZORZĘDNE vs DRUGORZĘDNE:
@@ -123,7 +124,7 @@ KPA], salvoiure.pl [×2].
 opisany (sekcja "TERMINY" wyżej), BEZ samej materialnej procedury
 
 ```
-⭐ ART. 127 §1: odwołanie PRZYSŁUGUJE stronie NIEZADOWOLONEJ z
+⭐ ART. 127 §1 i 129 §1: odwołanie PRZYSŁUGUJE stronie NIEZADOWOLONEJ z
   decyzji — wnosi SIĘ do organu ODWOŁAWCZEGO ZA pośrednictwem
   organu, KTÓRY wydał decyzję (NIE bezpośrednio DO organu wyższego)
 
@@ -179,10 +180,13 @@ opisany (sekcja "TERMINY" wyżej), BEZ samej materialnej procedury
 ⭐⭐⭐ ART. 138 — RODZAJE decyzji organu ODWOŁAWCZEGO:
   → UTRZYMANIE W MOCY zaskarżonej decyzji (§ 1 pkt 1)
   → decyzja REFORMATORYJNA — organ ORZEKA co do ISTOTY sprawy
-    (zmienia ZASKARŻONĄ decyzję)
+    (zmienia ZASKARŻONĄ decyzję) ALBO uchyla ją i UMARZA postępowanie
+    I instancji w całości albo w części (§ 1 pkt 2)
   → decyzja KASATORYJNA — uchylenie I przekazanie SPRAWY do
     ponownego rozpatrzenia (⭐ WYJĄTKOWO, NIE standardowe
-    rozwiązanie)
+    rozwiązanie). ⛔ Od niej NIE przysługuje skarga do WSA, lecz SPRZECIW
+    w **14 DNI** od doręczenia, za pośrednictwem organu odwoławczego
+    (art. 64a i 64c PPSA; `mod-PPSA-terminy-kasacja-prawo-pomocy.md` pkt 5)
   → UMORZENIE postępowania odwoławczego (§1 pkt 3) — GDY
     postępowanie STAŁO się bezprzedmiotowe, LUB gdy okaże SIĘ w
     toku, że WNOSZĄCY odwołanie NIE jest STRONĄ
@@ -196,7 +200,9 @@ opisany (sekcja "TERMINY" wyżej), BEZ samej materialnej procedury
 ⭐ ART. 127 § 1a (od 12.05.2023, Dz.U. 2023 poz. 803): decyzja I
   instancji, od której uzasadnienia organ odstąpił z powodu
   uwzględnienia w całości żądania strony, jest OSTATECZNA; art. 127a
-  § 1 — zrzeczenie się odwołania przed upływem terminu (KOREKTA
+  § 1 — zrzeczenie się odwołania przed upływem terminu; ⛔ § 2: z dniem
+  doręczenia organowi zrzeczenia przez OSTATNIĄ ze stron decyzja staje się
+  OSTATECZNA I PRAWOMOCNA, więc zamyka to także skargę do WSA (KOREKTA
   2026-12-16: brak wskazania; t.j. 2025/1691)
 
 ⭐⭐⭐ ⚡ ART. 139 — ZAKAZ REFORMATIONIS IN PEIUS (⭐ jedna Z
@@ -324,7 +330,7 @@ rp.pl [Z cytowanym wyrokiem WSA Warszawa], przepisy.gofin.pl
 - **Treść (art. 128):** nie wymaga szczegółowego uzasadnienia — wystarczy niezadowolenie; przepisy szczególne mogą wymagać więcej (sprawdź ustawę materialną: podatkowe, budowlane, środowiskowe). Praktyka (P9): przy sprawach złożonych formułuj zarzuty precyzyjnie, bo wyznaczają kierunek kontroli i przyszłą skargę do WSA.
 - **Droga i termin (art. 129):** do organu odwoławczego za pośrednictwem organu, który wydał decyzję; 14 dni od doręczenia (od ogłoszenia — decyzja ustna). Częsty błąd: złożenie wprost do organu wyższego stopnia (P10) — organ przekazuje pismo (art. 65 § 1 KPA), a podanie wniesione do organu niewłaściwego przed upływem terminu uważa się za wniesione w terminie (art. 65 § 2) — ale przekazanie wydłuża sprawę; wnoś za pośrednictwem organu I instancji i zachowaj dowód nadania (P9). Uchybienie terminu: prośba o przywrócenie w 7 dni od ustania przyczyny z dopełnieniem czynności (art. 58 § 1–2); o przywróceniu terminu do odwołania postanawia ostatecznie organ odwoławczy (art. 59 § 2).
 - **Autokontrola (art. 132):** organ I instancji może uwzględnić odwołanie w całości, gdy wniosły je wszystkie strony albo pozostałe się zgodziły; inaczej przekazuje akta w 7 dni (art. 133).
-- **Postępowanie wyjaśniające w II instancji (art. 136 § 2–3):** na zgodny wniosek stron zawarty w odwołaniu organ odwoławczy przeprowadza je sam zamiast kasacji — rozważ ten wniosek, gdy zależy na czasie.
+- **Postępowanie wyjaśniające w II instancji (art. 136 § 2–3):** na zgodny wniosek wszystkich stron zawarty w odwołaniu (albo wniosek jednej i zgoda pozostałych w 14 dni od zawiadomienia o odwołaniu) organ odwoławczy przeprowadza je sam zamiast kasacji, chyba że byłoby to nadmiernie utrudnione (§ 4) — rozważ ten wniosek, gdy zależy na czasie.
 - **Rozstrzygnięcia (art. 138):** utrzymanie, uchylenie i orzeczenie co do istoty, umorzenie; kasacja tylko przy naruszeniu procedury i istotnym zakresie do wyjaśnienia (§ 2), z wytycznymi wykładni (§ 2a).
 - **Zakaz reformationis in peius (art. 139):** wyjątek — rażące naruszenie prawa lub interesu społecznego; oceń ryzyko przed wniesieniem odwołania od decyzji częściowo korzystnej.
 - **Niedopuszczalność i uchybienie terminu** stwierdza organ odwoławczy postanowieniem ostatecznym (art. 134) — droga dalej: przywrócenie terminu (art. 58–59 KPA); zaskarżalność postanowienia do WSA sprawdź w PPSA przed wskazaniem tej drogi.

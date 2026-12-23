@@ -64,7 +64,7 @@ Tytuły pobytowe (wiza, karta pobytu, pobyt stały, rezydent długoterminowy UE)
 □ Cel pobytu: praca / nauka / małżeństwo / łączenie rodzin / ochrona / inne?
 □ Data złożenia wniosku (wpływ na legalność pobytu do decyzji)?
 □ Etap sprawy: WUW / SZUSC / WSA / NSA / detencja?
-□ Data doręczenia decyzji → OBLICZ TERMIN 14 DNI (odwołanie)!
+□ Data doręczenia decyzji → OBLICZ TERMIN: 14 DNI (decyzja wojewody) albo 7 DNI (decyzja Straży Granicznej o zobowiązaniu do powrotu)!
 □ Czy grozi wydalenie lub jest termin dobrowolnego wyjazdu?
 □ Czy cudzoziemiec był karany w PL lub za granicą?
 □ Pilność: zatrzymanie / detencja / wydalenie w toku?
@@ -106,8 +106,10 @@ wojewódzkie Gdańsk/Szczecin/Warszawa, legalhr.pl), Rząd 1/2B.
 ⭐⭐ WYJĄTKI — sprawy NADAL wymagające formy PAPIEROWEJ (⭐ MYLĄCE:
   użycie portalu MOS do TYCH spraw też jest błędem, skutkuje TĄ SAMĄ
   sankcją pozostawienia bez rozpoznania):
-  - mobilność wewnątrzunijna w ramach przeniesienia wewnątrz
-    przedsiębiorstwa (ICT) — kadra kierownicza/specjalista/stażysta
+  - przeniesienie wewnątrz przedsiębiorstwa (ICT): zezwolenie z art. 139a
+    ust. 1 i mobilność długoterminowa z art. 139o ust. 1 (art. 106k)
+  - wniosek o ZMIANĘ zezwolenia na pobyt czasowy i pracę, np. przy zmianie
+    pracodawcy (art. 120a ust. 1)
   - połączenie z rodziną, GDY cudzoziemiec przebywa POZA granicami
     Polski w chwili składania wniosku
   - członek rodziny obywatela RP/UE/Wielkiej Brytanii (Umowa
@@ -128,8 +130,10 @@ wojewódzkie Gdańsk/Szczecin/Warszawa, legalhr.pl), Rząd 1/2B.
      26.04.2026, niezależnie od daty stempla)
   2) wniosek przez MOS dla sprawy objętej WYJĄTKIEM (powinna być
      papierowa — np. ICT, łączenie rodzin przy pobycie za granicą)
-  3) ⚠️ pozostałe 2 przypadki NIEZWERYFIKOWANE w tej sesji — punkt
-     startowy do dalszego badania
+  3) ⚠️ odrębny skutek — UMORZENIE postępowania (art. 106i ust. 1), gdy
+     cudzoziemiec mimo wezwania nie stawił się osobiście, nie złożył odcisków
+     palców lub wzoru podpisu albo nie okazał dokumentu podróży (termin
+     wezwania: co najmniej 7 dni, art. 106e ust. 1)
 
 ⭐ ROLA PEŁNOMOCNIKA (⭐ istotne ograniczenie praktyczne dla
   kancelarii): dział HR/pełnomocnik NIE SKŁADA wniosku ZA
@@ -139,8 +143,11 @@ wojewódzkie Gdańsk/Szczecin/Warszawa, legalhr.pl), Rząd 1/2B.
   wątpliwości nt. wykluczenia reprezentacji na etapie uzupełniania/
   wysyłki wniosków — POTWIERDZONE jako rzeczywiste ograniczenie
 
-⭐ MECHANIZM TECHNICZNY: wniosek wypełniony i zatwierdzony w MOS →
-  wydrukować → odręcznie PODPISAĆ (wraz z załącznikami) → wniosek
+⭐ MECHANIZM TECHNICZNY: wniosek wypełniony w MOS → cudzoziemiec podpisuje go
+  wraz z załącznikami ELEKTRONICZNIE: podpisem kwalifikowanym lub zaufanym
+  (art. 106d ust. 3; załącznik pracodawcy lub uczelni podpisuje ten podmiot,
+  ust. 4) → wniosek jest złożony dopiero po otrzymaniu urzędowego
+  poświadczenia odbioru (ust. 6) → wniosek
   trafia do "Bazy Wstępnej MOS" (część Krajowego zbioru rejestrów w
   sprawach cudzoziemców) → weryfikacja poprawności/kompletności przez
   wojewodę. Integracja z systemem inPOL — numer sprawy + kod SMS do
@@ -150,12 +157,9 @@ wojewódzkie Gdańsk/Szczecin/Warszawa, legalhr.pl), Rząd 1/2B.
   co wcześniej — opłata skarbowa przy składaniu wniosku (zależna od
   rodzaju zezwolenia) + opłata za wydanie karty pobytu (100 zł)
 
-⚠️ POZOSTAJE DO POGŁĘBIENIA: pełny katalog wyjątków od obowiązku
-  elektronicznego (znaleziono 3 z prawdopodobnie większej liczby),
-  szczegółowa procedura odwoławcza przy błędnym pozostawieniu bez
-  rozpoznania, zakres art. 225a w pełnym brzmieniu (nie zweryfikowano
-  bezpośrednio w ISAP w tej sesji — tylko przez źródła wtórne Rządu
-  2B/gov.pl).
+⭐ AWARIA MOS (art. 225c): jeżeli uniemożliwiła złożenie wniosku w terminie,
+  wniosek składa się najpóźniej w 3. dniu roboczym po dniu usunięcia
+  nieprawidłowości; uznaje się go za złożony w pierwszym dniu awarii.
 ```
 
 ---
@@ -164,19 +168,23 @@ wojewódzkie Gdańsk/Szczecin/Warszawa, legalhr.pl), Rząd 1/2B.
 
 ```
 Odwołanie od decyzji UW:           14 dni od doręczenia (art. 129 §2 KPA)
-  → Złożone przez organ I inst. do SZUSC
-  → Złożone w terminie = LEGALNY POBYT DO DECYZJI SZUSC (stempel w paszporcie)
+Odwołanie od decyzji SG:           7 dni od doręczenia, do Komendanta Głównego SG — zobowiązanie do
+                                   powrotu (art. 321 u.c.), pobyt humanitarny i tolerowany (art. 355 ust. 3)
+  → Od decyzji UW: za pośrednictwem organu I inst. do SZUSC
+  → LEGALNY POBYT do dnia, gdy decyzja w sprawie zezwolenia stanie się ostateczna — tylko gdy WNIOSEK
+    złożono w terminie i bez nieuzupełnionych braków, a postępowania nie zawieszono na wniosek strony
+    (art. 108 u.c.); potwierdza to zaświadczenie wojewody (od 27.04.2026 zamiast stempla)
   ⚠️ Niepodjęte awizo: doręczenie z mocy prawa po 14 dniach od I awizo — termin biegnie!
 
 Skarga do WSA:                     30 dni od doręczenia decyzji SZUSC (art. 53 § 1 PPSA; wnoszona za pośrednictwem organu — art. 54 § 1)
-  → Wyjątek konsulat/MSZ:          bezpośrednio do WSA bez etapu odwoławczego
+  → Wyjątek konsulat/MSZ:          najpierw wniosek o ponowne rozpatrzenie sprawy (14 dni, art. 76 ust. 2 u.c.; ANEKS B)
   → WSA może wstrzymać wykonanie decyzji (art. 61 §3 PPSA — wniosek!)
 
 Skarga kasacyjna NSA:               30 dni od doręczenia wyroku WSA z uzasadnieniem
   (przymus adwokacki/radcowski)
 
-Wniosek o pobyt czasowy:           Złożyć PRZED UPŁYWEM ważności poprzedniego tytułu
-  → Złożony w terminie = legalny pobyt do decyzji
+Wniosek o pobyt czasowy:           Złożyć najpóźniej w OSTATNIM DNIU legalnego pobytu (art. 105 ust. 1 u.c.)
+  → Złożony w terminie = legalny pobyt do ostatecznej decyzji (art. 108 ust. 1 pkt 2 u.c.)
   → Złożony po terminie = pobyt nielegalny od dnia upływu
 ```
 
@@ -185,12 +193,17 @@ Wniosek o pobyt czasowy:           Złożyć PRZED UPŁYWEM ważności poprzedni
 ```
 Decyzja Urzędu Wojewódzkiego (UW)
   ↓ [14 dni] ODWOŁANIE do SZUSC — za pośrednictwem UW
-    ⚠️ Złożone w terminie → LEGALNY POBYT do decyzji SZUSC
+    ⚠️ LEGALNY POBYT do ostatecznej decyzji, jeżeli WNIOSEK złożono w terminie (art. 108 u.c.)
 Decyzja Szefa Urzędu ds. Cudzoziemców (SZUSC)
   ↓ [30 dni] SKARGA DO WSA — za pośrednictwem SZUSC
-    → Wniosek o wstrzymanie wykonania decyzji wydalającej!
 Wyrok WSA
   ↓ [30 dni] SKARGA KASACYJNA do NSA (przymus adwokacki)
+
+ZOBOWIĄZANIE DO POWROTU — odrębna ścieżka:
+Decyzja komendanta oddziału lub placówki Straży Granicznej (art. 310 u.c.)
+  ↓ [7 dni] ODWOŁANIE do Komendanta Głównego SG (art. 321 u.c.)
+Decyzja Komendanta Głównego SG
+  ↓ [30 dni] SKARGA DO WSA + wniosek o wstrzymanie wykonania decyzji!
 ```
 
 ### Mapa tytułów pobytowych — pełny wykaz
@@ -201,17 +214,20 @@ Wyrok WSA
 ```
 Okres: max 90 dni w ciągu dowolnych 180 dni
 Wydaje: konsul / ambasada (poza PL)
-Przedłużenie w PL: NIEDOPUSZCZALNE — wyjazd + nowa wiza
-Praca: NIE uprawnia do zatrudnienia
-Wyjątek od prawa pracy: dotyczy WYŁĄCZNIE tranzytu (pkt 14) i tranzytu lotniczego (pkt 15)
+Przedłużenie w PL: DOPUSZCZALNE — wojewoda (art. 84 ust. 1 u.c.), przy sile wyższej, względach humanitarnych
+  lub ważnych powodach osobistych (art. 33 rozp. 810/2009)
+Praca: z zezwoleniem lub oświadczeniem, gdy wizę wydano w celu z art. 3 ust. 3 pkt 1 UPPC (np. pkt 5, 5a, 6);
+  nie przy celach 1, 2, 11, 14, 15, 16, 22, 25
 ```
 
-**Wiza krajowa (typ D)** — art. 60 ust. 1 u.c., wyłącznie krajowa dla pkt 9, 13–13b, 18a–21:
+**Wiza krajowa (typ D)** — art. 60 ust. 1 u.c., wyłącznie krajowa dla pkt 9, 13–13b, 18a–22:
 ```
 Okres: do 1 roku; przedłużalna jednokrotnie (art. 59 ust. 3, art. 84 ust. 2; przesłanki — art. 82 u.c.)
-Wydaje: konsul / MSZ; w wyjątkowych przypadkach Szef USC
-Odmowa wizy przez konsula: wniosek o ponowne rozpatrzenie sprawy przez konsula,
-  dopiero potem skarga do WSA — art. 52 § 3 zd. 2 PPSA wyłącza dla konsula i MSZ
+Wydaje: konsul; minister właściwy do spraw zagranicznych w przypadkach z art. 66 ust. 1a i 4 u.c.
+Odmowa wizy przez konsula: wniosek o ponowne rozpatrzenie sprawy przez konsula
+  w 14 dni (art. 76 u.c.). Skarga do WSA na wizę KRAJOWĄ jest niedopuszczalna, chyba że
+  cudzoziemiec jest członkiem rodziny obywatela UE/EFTA/CH (art. 5 pkt 4 PPSA); przy wizie
+  Schengen skarga przysługuje — art. 52 § 3 zd. 2 PPSA wyłącza dla konsula i MSZ
   skargę bez wniosku o ponowne rozpatrzenie (poprawione 2026-12-03, zgł. #168)
 
 CELE wizy krajowej D (art. 60 ust. 1) z adnotacją w polu "uwagi":
@@ -222,7 +238,7 @@ CELE wizy krajowej D (art. 60 ust. 1) z adnotacją w polu "uwagi":
   pkt 5   — praca na podstawie OŚWIADCZENIA o powierzeniu pracy
              → wymaga oświadczenia wpisanego do ewidencji PUP (art. 61–71 ustawy 621)
   pkt 5a  — praca na podstawie ZEZWOLENIA NA PRACĘ SEZONOWĄ
-  pkt 6   — praca na podstawie ZEZWOLENIA NA PRACĘ (art. 26, 35 lub 40 ustawy 621)
+  pkt 6   — praca inna niż w pkt 5 i 5a (zwykle na podstawie ZEZWOLENIA NA PRACĘ — art. 26, 35 lub 40 ustawy 621)
   pkt 7   — działalność kulturalna / konferencje
   pkt 8   — zadania służbowe przedstawiciela organu / organizacji międzynar. (dyplom./służb.)
   pkt 9   — STUDIA (I°, II°, jednolite, doktorat) — TYLKO WIZA KRAJOWA D
@@ -244,13 +260,14 @@ CELE wizy krajowej D (art. 60 ust. 1) z adnotacją w polu "uwagi":
   pkt 19a — rodzina osoby z pobytem stałym na Karcie Polaka — TYLKO WIZA KRAJOWA D
   pkt 20  — uprawnienia z Karty Polaka — TYLKO WIZA KRAJOWA D
   pkt 21  — repatriacja — TYLKO WIZA KRAJOWA D
+  pkt 22  — korzystanie z ochrony czasowej — TYLKO WIZA KRAJOWA D
   pkt 23  — względy humanitarne / interes państwa / zobowiązania międzynar.
   pkt 24  — realizacja zezwolenia na pobyt w celu łączenia rodzin
   pkt 24a — realizacja zezwolenia ICT (przeniesienie wewnątrz przedsiębiorstwa)
   pkt 24b — realizacja zezwolenia na pobyt (art. 160 pkt 1, 3, 4, 6)
   pkt 25  — inne
 
-WAŻNE: wizy wydane w celach 01, 02, 11, 14, 20, 23 oraz tranzytowe (od 01.06.2025)
+WAŻNE: wizy wydane w celach 1, 2, 11, 14, 15, 16, 22 i 25 (art. 3 ust. 3 pkt 1 UPPC a contrario)
   → NIE uprawniają do pracy na podstawie oświadczenia ani zezwolenia na pracę
 ```
 
@@ -259,17 +276,18 @@ WAŻNE: wizy wydane w celach 01, 02, 11, 14, 20, 23 oraz tranzytowe (od 01.06.20
 | Tytuł | Art. | Czas | Praca | Kluczowe warunki (orientacyjne — weryfikuj ISAP) |
 |---|---|---|---|---|
 | Pobyt czasowy — ogólny | art. 98 u.c. | do 3 lat | wg celu zezwolenia | udokumentowany cel pobytu |
-| Pobyt czasowy + praca (jednolite) | art. 114 u.c. | do 3 lat | TAK (u wskazanego pracodawcy) | pracodawca składa wniosek; nowa ustawa Dz.U. 2025 poz. 621 |
-| Pobyt czasowy — nauka (studia) | art. 144 u.c. | do 1 roku (przedłużalne) | TAK bez ogranicz. (studenci dzienni) | zaświadczenie z uczelni; reforma wizowa Dz.U. 2025 poz. 622 |
-| Pobyt czasowy — badania naukowe | art. 151, 153 u.c. (mobilność długoterminowa naukowca — art. 151b) | do 3 lat | TAK (badania) | umowa o przyjęciu z instytucją badawczą |
-| Pobyt czasowy — Niebieska Karta UE | art. 127 u.c. | do 3 lat | TAK (pełny dostęp rynku pracy od 01.06.2025) | studia wyższe LUB 5 lat dośw.; wynagrodzenie ≥ 150% przeciętnego (≈ 12 272 zł brutto/mies. dla wniosków z 2025 r.) |
-| Pobyt czasowy — ICT (przeniesienie wewnątrz przedsiębiorstwa) | art. 139a u.c. | do 3 lat | TAK (jednostka przyjmująca) | pracodawca macierzysty poza UE; kadra kierownicza / specjalista / stażysta; powiązanie kapitałowe |
-| Pobyt czasowy — łączenie rodzin | art. 159 u.c. | do 3 lat | TAK (po udzieleniu) | sponsor z tytułem pobytowym; dochód; ubezpieczenie |
-| Pobyt stały | art. 195 u.c. | bezterminowy | TAK (pełny dostęp) | art. 195 ust. 1: m.in. dziecko obywatela PL; polskie pochodzenie; małżonek obywatela PL — ≥ 3 lata małżeństwa i ≥ 2 lata nieprzerwanego pobytu na zezwoleniu z tego tytułu; 5 lat ze statusem uchodźcy/ochroną uzupełniającą/zgodą humanitarną; Karta Polaka. Brak ogólnej ścieżki „5 lat pobytu” — to rezydent UE (art. 211) |
+| Pobyt czasowy + praca (jednolite) | art. 114 u.c. | do 3 lat | TAK (u wskazanego pracodawcy) | wniosek składa cudzoziemiec (podmiot powierzający pracę wypełnia załącznik); zmiana pracodawcy — wniosek o zmianę zezwolenia (art. 120 u.c.) |
+| Pobyt czasowy — nauka (studia) | art. 144 u.c. | pierwsze: 15 miesięcy (programy mobilności: 2 lata; szkoła doktorska: 2 lata i 6 miesięcy); kolejne: okres studiów + 3 miesiące, max 3 lata (art. 145) | TAK bez ogranicz. (art. 3 ust. 1 pkt 14 UPPC) | zaświadczenie z uczelni; reforma wizowa Dz.U. 2025 poz. 622 |
+| Pobyt czasowy — badania naukowe | art. 151, 153 u.c. (mobilność długoterminowa naukowca — art. 151b) | do 3 lat | TAK (pełny dostęp, art. 3 ust. 1 pkt 14 UPPC) | umowa o przyjęciu z instytucją badawczą |
+| Pobyt czasowy — Niebieska Karta UE | art. 127 u.c. | do 3 lat | TAK (pełny dostęp rynku pracy od 01.06.2025) | studia wyższe LUB 5 lat dośw. (zawody z wykazu z art. 138a: 3 lata w ostatnich 7); wynagrodzenie ≥ 150% przeciętnego z roku poprzedzającego wniosek (13 355,34 zł brutto/mies. dla wniosków z 2026 r.) |
+| Pobyt czasowy — ICT (przeniesienie wewnątrz przedsiębiorstwa) | art. 139a u.c. | do 3 lat; staż — do 1 roku (art. 139c) | TAK (jednostka przyjmująca) | pracodawca macierzysty poza UE; kadra kierownicza / specjalista / stażysta; to samo przedsiębiorstwo lub grupa; wniosek składa jednostka przyjmująca, a cudzoziemiec przy pierwszym zezwoleniu nie może przebywać w RP (art. 139e) |
+| Pobyt czasowy — łączenie rodzin | art. 159 u.c. | do końca ważności zezwolenia czasowego sponsora; do 3 lat, gdy sponsor ma pobyt stały, rezydenta UE lub ochronę (art. 162 ust. 1a) | TAK (po udzieleniu) | sponsor z tytułem pobytowym; dochód; ubezpieczenie |
+| Pobyt stały | art. 195 u.c. | bezterminowy | TAK (pełny dostęp) | art. 195 ust. 1: m.in. dziecko obywatela PL; polskie pochodzenie; małżonek obywatela PL — ≥ 3 lata małżeństwa i ≥ 2 lata nieprzerwanego pobytu na zezwoleniu z tego tytułu; 5 lat ze statusem uchodźcy/ochroną uzupełniającą/zgodą humanitarną; Karta Polaka; 4 lata nieprzerwanego pobytu i pracy na zezwoleniu z art. 114 ust. 1a (zawód pożądany). Brak ogólnej ścieżki „5 lat pobytu” — to rezydent UE (art. 211) |
 | Rezydent długoterminowy UE | art. 211 u.c. | bezterminowy | TAK (pełny dostęp; mobilność UE) | 5 lat nieprzerw. pobytu; stabilny dochód; ubezpieczenie; znajomość j. polskiego |
-| Status uchodźcy | ustawa o ochronie cudzoziemców | bezterminowy | TAK bez zezwoleń | prześladowanie Konwencja Genewska 1951 |
-| Ochrona uzupełniająca | j.w. | do 2 lat (przedłużalne) | TAK bez zezwoleń | ryzyko poważnej krzywdy |
-| Pobyt tolerowany | j.w. | do 1 roku (przedłużalne) | TAK bez zezwoleń | wydalenie sprzeczne z zobow. RP |
+| Status uchodźcy | ustawa o ochronie cudzoziemców | bezterminowy (karta pobytu 3 lata, art. 89i ust. 1) | TAK bez zezwoleń | prześladowanie Konwencja Genewska 1951 |
+| Ochrona uzupełniająca | j.w. | bezterminowa; karta pobytu ważna 2 lata, potem kolejna (art. 89i ust. 2, 2a) | TAK bez zezwoleń | ryzyko poważnej krzywdy |
+| Zgoda na pobyt ze względów humanitarnych | art. 348 u.c. | karta pobytu ważna 2 lata (art. 243) | TAK bez zezwoleń | zobowiązanie do powrotu naruszałoby m.in. prawo do życia, zakaz tortur, życie rodzinne lub prywatne albo prawa dziecka; organ: SG |
+| Pobyt tolerowany | art. 351 u.c. | dokument ważny 2 lata (art. 275) | TAK bez zezwoleń | powrót niewykonalny lub niedopuszczalny, w tym gdy odmówiono zgody humanitarnej z art. 349; organ: SG |
 | PESEL UKR (ochrona tymczasowa) | ⛔ OD 5.03.2026: reżim przeniesiony do ustawy o udzielaniu cudzoziemcom ochrony na terytorium RP + ustawy o warunkach dopuszczalności powierzania pracy cudzoziemcom (Dz.U. 2025 poz. 621); dawna specustawa 2022.583 w istotnym zakresie wygaszona ustawą 2026.203 — patrz ANEKS A (naprawiony 2026-07-02, WARN-27) | do 4.03.2027 (dotychczasowi beneficjenci) | TAK bez zezwoleń (powiadomienie PUP w 7 dni, system praca.gov.pl) | obywatel UA po 24.02.2022 LUB beneficjent decyzji Rady UE 2022/382; ⚠️ ZAWSZE zob. ANEKS A przed poradą — materia zmieniła się fundamentalnie w 2026 r. |
 
 ---
@@ -287,18 +305,25 @@ WAŻNE: wizy wydane w celach 01, 02, 11, 14, 20, 23 oraz tranzytowe (od 01.06.20
 
 ```
 PODSTAWY WYDALENIA (art. 302 u.c. — weryfikuj w ELI (RZĄD 1)):
-  → Nielegalny pobyt
+  → Nielegalny pobyt lub przekroczenie granicy wbrew przepisom (ust. 1 pkt 1–3, 10)
+  → Praca bez wymaganego zezwolenia lub oświadczenia; działalność gospodarcza niezgodna z przepisami (pkt 4, 5)
   → Zagrożenie bezpieczeństwa / porządku publicznego
-  → Skazanie za przestępstwo
-  → Fałszywe dokumenty lub dane
+  → Prawomocne skazanie w RP na karę pozbawienia wolności podlegającą wykonaniu, gdy są podstawy do przekazania
+    za granicę w celu jej wykonania (pkt 11) — samo skazanie nie wystarcza
+  → Cel lub warunki pobytu niezgodne z deklarowanymi (pkt 15); wpis do wykazu lub SIS (pkt 7, 8); brak środków (pkt 6)
+  → Z decyzją łączy się zakaz ponownego wjazdu: od 6 miesięcy do 10 lat (art. 318–319 u.c.)
 
 OCHRONA PRZED WYDALENIEM:
-  □ Małoletnie dzieci z obywatelstwem PL
-  □ Status uchodźcy / ochrona uzupełniająca
+  □ Małżeństwo z obywatelem PL albo z posiadaczem pobytu stałego lub rezydenta UE (art. 303 ust. 1 pkt 4)
+  □ Status uchodźcy / ochrona uzupełniająca / zgoda humanitarna lub tolerowana / pobyt stały (art. 303 ust. 1 pkt 1, 2, 6)
+  □ Życie rodzinne lub prywatne, prawa dziecka → zgoda na pobyt ze względów humanitarnych (art. 348 pkt 2, 3)
+  □ Trwające postępowanie o ochronę międzynarodową lub zgodę humanitarną — decyzji nie wykonuje się (art. 330)
   □ Długoletni legalny pobyt + silne więzi z PL (ETPC art. 8 EKPC)
   □ Małoletni bez opieki — szczególna ochrona
 
 ŚRODKI NATYCHMIASTOWE przy grożącym wydaleniu:
+  □ Odwołanie do Komendanta Głównego SG w 7 DNI od doręczenia (art. 321 u.c.)
+  □ Detencja: zażalenie na postanowienie sądu rejonowego do sądu okręgowego w 7 dni od doręczenia (art. 403 ust. 8 u.c.)
   □ Wniosek do WSA o wstrzymanie wykonania decyzji (art. 61 §3 PPSA) — składaj natychmiast!
   □ Wniosek do ETPC — środek tymczasowy Rule 39 (ryzyko naruszenia art. 3 EKPC)
   □ Zawiadomienie RPO / UNHCR
@@ -313,11 +338,12 @@ Organ: Szef Urzędu ds. Cudzoziemców (SZUSC)
 Formy ochrony:
   → Status uchodźcy (Konwencja Genewska 1951)
   → Ochrona uzupełniająca (ryzyko poważnej krzywdy)
-  → Pobyt tolerowany (wydalenie sprzeczne z zobowiązaniami RP)
-  → Azyl (art. 90 u.c. — szczególne okoliczności)
+  → Azyl (art. 90 ustawy o udzielaniu ochrony — ważny interes RP)
+  → Poza tą procedurą: zgoda na pobyt humanitarny lub tolerowany (art. 348, 351 u.c.) — organ: Straż Graniczna (art. 355)
 
-Procedura: brak terminu na wniosek — złóż jak najszybciej po przybyciu
-Odwołanie od odmowy: do SZUSC / WSA — weryfikuj aktualny tryb
+Procedura: brak terminu na wniosek — złóż jak najszybciej po przybyciu, za pośrednictwem Straży Granicznej
+Odwołanie od odmowy: do RADY DO SPRAW UCHODŹCÓW (art. 89p) w 14 dni; w trybie przyspieszonym 7 dni
+  (art. 39 ust. 2 pkt 3), a od umorzenia po wycofaniu wniosku 5 dni (art. 40 ust. 5); potem skarga do WSA
 ```
 
 ### 6A. DOKUMENT TYMCZASOWY W TRAKCIE PROCEDURY: TZTC (dodano 2026-07-27,
@@ -332,12 +358,13 @@ CZYM JEST: Tymczasowe Zaświadczenie Tożsamości Cudzoziemca (TZTC) —
   bez dodatkowego zaświadczenia — patrz niżej) do zakończenia
   postępowania.
 
-WYDANIE: przez Komendanta Placówki Straży Granicznej W DNIU złożenia
-  wniosku o ochronę międzynarodową. Obejmuje wnioskodawcę + małoletnie
+WYDANIE: przez organ Straży Granicznej niezwłocznie po przyjęciu wniosku
+  o ochronę międzynarodową, najpóźniej w 3 dni (art. 55 ust. 1). Obejmuje wnioskodawcę + małoletnie
   dzieci objęte tym samym wnioskiem (także dziecko urodzone w trakcie
   procedury, na wniosek rodzica).
 
-WAŻNOŚĆ: 3 miesiące (dokument papierowy) — po upływie NALEŻY
+WAŻNOŚĆ: pierwsze 90 dni (po przekazaniu z innego państwa UE — 10 dni),
+  kolejne 6 miesięcy (art. 55a ust. 2, 3) — po upływie NALEŻY
   NIEZWŁOCZNIE złożyć wniosek o KOLEJNE zaświadczenie (nie "wymianę"
   automatyczną — wymaga aktywnego wniosku cudzoziemca).
 
@@ -364,8 +391,8 @@ ZWROT: cudzoziemiec zwraca TZTC organowi, który je wydał, gdy decyzja
 ⚠️ PRAWO DO PRACY — MECHANIZM DWUELEMENTOWY (często mylony): samo TZTC
   NIE uprawnia do pracy. Cudzoziemiec może pracować LEGALNIE dopiero
   gdy ŁĄCZNIE posiada: (1) ważne TZTC, ORAZ (2) ODRĘBNE zaświadczenie
-  Szefa Urzędu potwierdzające, że sprawa NIE ZOSTAŁA ZAŁATWIONA W
-  TERMINIE 6 MIESIĘCY (art. 34 ust. 1 ustawy) z przyczyn NIEZAWINIONYCH
+  Szefa Urzędu (art. 35 ust. 1 ustawy) potwierdzające, że sprawa NIE
+  ZOSTAŁA ZAŁATWIONA W TERMINIE 6 MIESIĘCY (art. 34 ust. 1) z przyczyn NIEZAWINIONYCH
   przez wnioskodawcę — wydawane NA WNIOSEK cudzoziemca, nie z urzędu.
   Po uzyskaniu statusu uchodźcy/ochrony uzupełniającej — praca bez
   zezwolenia w ogóle.
@@ -380,8 +407,8 @@ przed użyciem w piśmie — ustawa o udzielaniu ochrony jest nowelizowana.
 
 | Teza | Dowód | Źródło | Siła | Luka | Działanie |
 |---|---|---|---|---|---|
-| Legalny pobyt w dacie wniosku | Paszport z wizą / kartą pobytu + stempel UW | paszport | wysoka | brak stempla | zaświadczenie z UW |
-| Termin odwołania nie upłynął | Data doręczenia + obliczenie 14 dni | pocztowe potwierdzenie | wysoka | awizo | data I awizo = doręczenie po 14 dniach |
+| Legalny pobyt w dacie wniosku | Paszport z wizą / kartą pobytu + zaświadczenie wojewody o złożeniu wniosku (art. 108 u.c.; przed 27.04.2026 — stempel) + poświadczenie odbioru z MOS | paszport, MOS | wysoka | brak zaświadczenia | wniosek do UW |
+| Termin odwołania nie upłynął | Data doręczenia + obliczenie 14 dni (decyzja SG: 7 dni) | pocztowe potwierdzenie | wysoka | awizo | data I awizo = doręczenie po 14 dniach |
 | Długotrwałe więzi z PL (ochrona przed wydaleniem) | Akty stanu cywilnego, umowy najmu, zatrudnienie, szkoła dzieci | różne | wysoka | — | zebranie dokumentacji życia w PL |
 | Nielegalne zatrudnienie (pracodawca) | Ewidencja czasu pracy, lista obecności | pracodawca | wysoka | brak ewidencji | zeznania pracownika |
 
@@ -393,8 +420,8 @@ przed użyciem w piśmie — ustawa o udzielaniu ochrony jest nowelizowana.
 
 1. Złóż wniosek o pobyt PRZED upływem tytułu — kluczowy priorytet.
 2. Odbieraj korespondencję z UW/SZUSC — awizo niepodjęte = doręczenie po 14 dniach.
-3. Odwołanie złożone w terminie = legalny pobyt do decyzji SZUSC.
-4. Przy grożącym wydaleniu — natychmiastowy wniosek do WSA o wstrzymanie.
+3. Wniosek o zezwolenie złożony w terminie + odwołanie w terminie = legalny pobyt do ostatecznej decyzji (art. 108 u.c.).
+4. Przy grożącym wydaleniu — odwołanie do Komendanta Głównego SG w 7 dni, potem skarga do WSA z wnioskiem o wstrzymanie.
 5. Przy obniżonej punktacji / niesłusznej odmowie — odwołaj się wskazując konkretne przepisy i dowody.
 
 ### Ryzyki
@@ -402,7 +429,7 @@ przed użyciem w piśmie — ustawa o udzielaniu ochrony jest nowelizowana.
 | Ryzyko | Opis | Działanie zaradcze |
 |---|---|---|
 | Upływ tytułu pobytowego bez wniosku | Nielegalny pobyt | Złóż wniosek z wyprzedzeniem |
-| Nieodebrane awizo | Decyzja prawomocna | Monitoruj korespondencję / pełnomocnik |
+| Nieodebrane awizo | Decyzja ostateczna po upływie terminu odwołania | Monitoruj korespondencję / pełnomocnik |
 | Brak wniosku o wstrzymanie wydalenia | Wykonanie decyzji przed WSA | Złóż wniosek (art. 61 §3 PPSA) razem ze skargą |
 | Nielegalne zatrudnienie | Kara pracodawcy + ryzyko wydalenia | Sprawdź zezwolenia przed zatrudnieniem |
 
@@ -422,7 +449,7 @@ web_search: "ustawa praca cudzoziemców Dz.U. 2025 poz. 621 elektronizacja isap"
 ## 10. QUALITY GATE
 
 - [ ] Aktualny status pobytu ustalony (legalny / nielegalny)?
-- [ ] Termin 14 dni na odwołanie obliczony?
+- [ ] Termin na odwołanie obliczony (14 dni; decyzje Straży Granicznej 7 dni)?
 - [ ] Wniosek złożony przed upływem tytułu (legalność pobytu do decyzji)?
 - [ ] Przy wydaleniu — wniosek o wstrzymanie złożony?
 - [ ] Nowa ustawa o pracy cudzoziemców (Dz.U. 2025 poz. 621) uwzględniona?
@@ -479,8 +506,8 @@ tekst zastępuje poprzednią, częściowo nieaktualną wersję ANEKSU A.
 | Przepis | Kwalifikator |
 |---|---|
 | UdzOch art. 106 ust. 1–2 (t.j. 2026/862) | pobyt beneficjenta ochrony czasowej legalny od wjazdu do dnia, w którym decyzja Rady UE zachowuje moc; także dziecko urodzone w PL |
-| UdzOch art. 110a ust. 1, 110b | PESEL ze statusem UKR na wniosek w dowolnej gminie; rejestr beneficjentów prowadzi KG SG |
-| UdzOch art. 112 ust. 1, 3, 5 | pomoc MSWiA (pobyt i wyżywienie, max 60 dni od wjazdu); zakwaterowanie zbiorowe dla **grupy wrażliwej** ze statusem UKR (katalog ust. 5) |
+| UdzOch art. 110a ust. 1, 110b | PESEL ze statusem UKR na wniosek w dowolnej gminie, w terminie 30 dni od przekroczenia granicy (ust. 2); rejestr beneficjentów prowadzi KG SG |
+| UdzOch art. 112 ust. 1, 3, 5 | pomoc MSWiA (pobyt i wyżywienie, max 60 dni od pierwszego wjazdu i nie dłużej niż 12 miesięcy od zdarzenia będącego podstawą decyzji Rady UE); zakwaterowanie zbiorowe dla **grupy wrażliwej** ze statusem UKR (katalog ust. 5) |
 | specustawa art. 42 ust. 3a, 5a, 8, 11 (t.j. 2026/1293; zm. po t.j.: 2026/1604 [OD 2027-01-01], nie zmienia art. 42) | z mocy prawa do **4.03.2027**: wiza krajowa, zezwolenie na pobyt czasowy, karta pobytu, polski dokument tożsamości cudzoziemca, zgoda na pobyt tolerowany, pobyt na wizie Schengen / w ruchu bezwizowym; przedłużona karta pobytu nie uprawnia do przekraczania granicy (ust. 10) |
 | specustawa art. 42 ust. 12a | do 4.03.2027 nie stosuje się art. 142 ust. 1 pkt 3 UoC przy zezwoleniu na pobyt w celu działalności gospodarczej (wpis w CEIDG) |
 | specustawa art. 1–4, 11, 22, 25, 26, 29, 31, 35, 38 | **uchylone** od 5.03.2026 (art. 17 ustawy 2026/203) — nie powołuj jako podstawy |
@@ -527,9 +554,8 @@ WYKAZ PAŃSTW (§ 1, katalog ZAMKNIĘTY — 3 państwa):
   KONTYNUOWAĆ pracy PO tym terminie, MUSZĄ uzyskać inną podstawę
   legalizacji
 
-WEJŚCIE W ŻYCIE: **14 DNI od ogłoszenia** — czyli ok. **21.08.2026
-  R.** (⚠️ policz dokładnie od faktycznej daty ogłoszenia w Dz.U.,
-  NIE od daty rozporządzenia)
+WEJŚCIE W ŻYCIE: **14 DNI od ogłoszenia** — czyli **22.08.2026
+  R.** (ogłoszenie 7.08.2026, po upływie 14 dni)
 
 ⭐ PRAKTYCZNE ZNACZENIE DLA PRACODAWCÓW: jeśli PRACODAWCA planuje
   zatrudnić obywatela Wenezueli, Gruzji LUB Kolumbii, KTÓRY wjeżdża/
@@ -629,7 +655,10 @@ Art. 52 § 3 PPSA (Dz.U. 2026 poz. 143, ELI 2026-12-03):
           właściwy do spraw zagranicznych w sprawach z ustawy o cudzoziemcach
           albo konsul.
   → Odmowa wizy przez konsula / decyzja MSZ: najpierw wniosek o ponowne
-    rozpatrzenie sprawy, potem skarga do WSA.
+    rozpatrzenie sprawy (14 dni, art. 76 u.c.), potem skarga do WSA — ale tylko na
+    wizę SCHENGEN albo wizę członka rodziny obywatela UE/EFTA/CH; w sprawach
+    pozostałych wiz krajowych i zezwoleń MRG sąd administracyjny nie jest
+    właściwy (art. 5 pkt 4, 5 PPSA).
   → Art. 52 § 4 PPSA jest UCHYLONY — nie powołuj go.
   (Poprawione 2026-12-03, zgł. #168: wcześniej odwrotnie — „skarga bez trybu
   odwoławczego”.)
@@ -642,9 +671,14 @@ Art. 52 § 3 PPSA (Dz.U. 2026 poz. 143, ELI 2026-12-03):
 ## ANEKS C — PO DECYZJI SZUSC — TERMIN WYJAZDU
 
 ```
-Po ostatecznej decyzji odmawiającej pobytu / nakazującej powrót:
+Po ostatecznej decyzji odmawiającej pobytu:
   → Cudzoziemiec ma obowiązek opuszczenia RP w terminie 30 dni od dnia,
-    gdy decyzja stała się ostateczna (art. 299 ust. 3 u.c. — weryfikuj w ELI (RZĄD 1))
+    gdy decyzja stała się ostateczna, a przy decyzji SZUSC — od jej DORĘCZENIA
+    (art. 299 ust. 6 pkt 1 u.c.); pobyt w tym czasie jest legalny, chyba że wniosek
+    złożono po terminie (ust. 7) albo wcześniej wszczęto sprawę o powrót (ust. 8a)
+Po decyzji o ZOBOWIĄZANIU DO POWROTU:
+  → termin dobrowolnego wyjazdu z decyzji: 8–30 dni od doręczenia; można go nie
+    określić przy ryzyku ucieczki lub zagrożeniu bezpieczeństwa (art. 315 u.c.)
   → Nieopuszczenie = podstawa do deportacji przymusowej
 
 Środki ochronne podczas postępowania WSA:

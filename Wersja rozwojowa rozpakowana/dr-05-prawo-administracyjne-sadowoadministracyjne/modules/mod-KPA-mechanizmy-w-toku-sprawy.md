@@ -75,6 +75,9 @@ niepokryta w poprzedniej rundzie audytu — dotąd CAŁKOWICIE nieobecne
   dokonał tych CZYNNOŚCI (⭐ "niższy" stopień UTRWALENIA niż
   protokół — DLA czynności mniejszej WAGI)
 
+⛔ §5: w sprawach prostych i powtarzalnych wskazanych w rozporządzeniu
+  metryki się NIE prowadzi — sprawdź to przed zarzutem jej braku
+
 ⭐⭐ PRAKTYCZNE znaczenie: BRAK metryki LUB jej NIEAKTUALNOŚĆ może
   być PODNOSZONY jako zarzut NARUSZENIA przepisów postępowania —
   choć SAMODZIELNIE zazwyczaj NIE stanowi podstawy DO uchylenia
@@ -205,6 +208,9 @@ omówieniem art. 74a jako przepisu łączącego z RODO]).
     szkodą SPOŁECZNĄ — organ ZAŁATWIA sprawę SAM, rozstrzygając
     zagadnienie WSTĘPNE we WŁASNYM zakresie (BEZ czekania na inny
     organ/sąd)
+  → §3: TAK SAMO, gdy strona mimo wezwania NIE wystąpiła o
+    rozstrzygnięcie zagadnienia albo gdy zawieszenie groziłoby
+    NIEPOWETOWANĄ szkodą dla STRONY (wtedy organ może żądać zabezpieczenia)
 
 ⭐⭐ ART. 101 — PROCEDURA: §1 — o postanowieniu W sprawie
   zawieszenia/PODJĘCIA organ ZAWIADAMIA strony — §3: NA
@@ -245,7 +251,8 @@ checklistem, BEZ samej materialnej TREŚCI przepisów
   dokumenty urzędowe sporządzone W przepisanej FORMIE przez
   powołane DO tego organy PAŃSTWOWE (W ich zakresie DZIAŁANIA) —
   STANOWIĄ dowód TEGO, co ZOSTAŁO w NICH urzędowo STWIERDZONE — ⭐
-  SZCZEGÓLNA moc dowodowa, WYŻSZA niż dowody "zwykłe"
+  SZCZEGÓLNA moc dowodowa, WYŻSZA niż dowody "zwykłe"; §3: domniemanie
+  jest WZRUSZALNE — dopuszczalny dowód przeciwko treści dokumentu
 
 ⭐⭐⭐ ART. 77 §1 — CIĘŻAR DOWODU — KLUCZOWA, ODWROTNA zasada
   względem PRAWA cywilnego: organ MA obowiązek W sposób
@@ -260,6 +267,10 @@ checklistem, BEZ samej materialnej TREŚCI przepisów
   FAKTU wywodzi SKUTKI prawne (art. 6 KC)" — ⭐ FUNDAMENTALNA
   różnica względem PROCESU cywilnego, GDZIE to STRONA musi
   UDOWODNIĆ swoje twierdzenia
+  ⚠️ Granica: przepisy odrębne mogą wymagać od STRONY wykazania faktów
+  (art. 81a §2 pkt 2), a w sprawie na JEJ żądanie organ przed decyzją
+  wskazuje przesłanki zależne od strony, niespełnione lub niewykazane —
+  strona może wtedy złożyć dodatkowe dowody (art. 79a)
 
 ⭐ ART. 78 — WNIOSKI dowodowe stron: §1 żądanie STRONY dotyczące
   przeprowadzenia DOWODU — NALEŻY uwzględnić, JEŻELI przedmiotem
@@ -299,9 +310,14 @@ checklistem, BEZ samej materialnej TREŚCI przepisów
   informacji NIEJAWNYCH (chyba że ZWOLNIONE), (3) DUCHOWNI co do
   faktów OBJĘTYCH tajemnicą spowiedzi
 
+⭐ ART. 83 — PRAWO ODMOWY: zeznań — małżonek, wstępni, zstępni, rodzeństwo
+  i powinowaci I stopnia strony, osoby związane przysposobieniem, opieką
+  lub kuratelą (§1); odpowiedzi na pytanie — §2
+
 ⭐ POZOSTAŁE instytucje: art. 84 (BIEGŁY), art. 85 (OGLĘDZINY), art.
-  86 (PRZESŁUCHANIE strony), art. 87 (ZLECENIE przeprowadzenia
-  postępowania DOWODOWEGO innemu organowi), art. 88 (kara GRZYWNY
+  86 (PRZESŁUCHANIE strony), art. 87 (organ KOLEGIALNY może zlecić
+  postępowanie DOWODOWE swojemu CZŁONKOWI lub pracownikowi; pomoc innego
+  organu — art. 52), art. 88 (kara GRZYWNY
   dla świadka/biegłego ZA nieusprawiedliwione niestawiennictwo/
   odmowę zeznań)
 
@@ -598,7 +614,8 @@ postepowanie-administracyjne.md zawierał TYLKO terminy KONKRETNYCH
 
 Potwierdzone w 7+ zgodnych źródeł, w tym KRZYŻOWO w Rządzie 2
 (arslege.pl, lexlege.pl, przepisy.gofin.pl [z historią zmian I
-zastrzeżeniem TK Dz.U. 2019 poz. 2196 co DO art. 57 §5 pkt 2],
+wyrokiem TK P 1/18, Dz.U. 2019 poz. 2196, co DO art. 57 §5 pkt 2 w
+brzmieniu do 2.07.2019 — obecnego brzmienia NIE dotyczy],
 e-prawnik.pl [×2], dlajurysty.pl) oraz dodatkowo doktryną i
 orzecznictwem (uchwała NSA I OPS 1/11, NSA 21.09.2017, WSA Kielce
 I SA/Ke 670/17 [⚠️ nie znaleziono poza modułem 2026-12-23 (CBOSA
