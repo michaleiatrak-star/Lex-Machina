@@ -448,6 +448,14 @@
    "wiersz": "dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-art101-105-przedawnienie-karalnosci.md: ├─ Zbrodnia zabójstwa (art. 148 KK) → 40 lat (⚠️ POPRAWKA 2026-07-26,",
    "wynik": "zgodne"
   },
+  "59e97dfa60dc6fc7": {
+   "brzmienie": "2a83b9b4b099",
+   "data": "2026-12-23",
+   "przepis": "DU/2026/1575 art. 290: 6.5e+07 zł",
+   "uwaga": "art. 3 Dz.U. 2026 poz. 1728, od 1.01.2028",
+   "wiersz": "dr-04-prawo-pracy-zus-swiadczenia/modules/mod-ustawa-rynek-pracy-zatrudnienie.md: art. 290 ust. 1: 65 mln zł zamiast 50 mln zł ✅ [VER] RZĄD 1 2026-12-23",
+   "wynik": "zgodne"
+  },
   "59ea809c9b12eeec": {
    "brzmienie": "dcbea4b7b96d",
    "data": "2026-12-22",
@@ -4033,6 +4041,7 @@
      "8"
     ],
     "DU/2026/880": [
+     "19b",
      "2",
      "22",
      "7",
@@ -4125,7 +4134,7 @@
    },
    "otwarte": 0,
    "porownane": 16,
-   "sha": "2d7da89193a8",
+   "sha": "28fd32b759ab",
    "wartosci": 30
   },
   "dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-PrUpad-organy-procedura.md": {
@@ -11045,25 +11054,28 @@
      "2"
     ],
     "DU/2026/1245": [
+     "138",
      "2",
      "218",
      "224",
      "225"
     ],
     "DU/2026/1575": [
+     "138",
      "2",
      "218",
      "224",
-     "225"
+     "225",
+     "290"
     ],
     "DU/2026/1603": [
      "2"
     ]
    },
    "otwarte": 0,
-   "porownane": 4,
-   "sha": "ef75ed6a26d6",
-   "wartosci": 13
+   "porownane": 6,
+   "sha": "30a2f2421e0f",
+   "wartosci": 15
   },
   "dr-04-prawo-pracy-zus-swiadczenia/modules/mod-ustawa-sady-pracy-1985-historyczna.md": {
    "data": "2026-12-22",

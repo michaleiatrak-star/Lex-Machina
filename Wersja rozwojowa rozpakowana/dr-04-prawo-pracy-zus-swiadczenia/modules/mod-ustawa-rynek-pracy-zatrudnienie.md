@@ -12,6 +12,8 @@
   ✅ [VER: isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250000620, 2026-05-31]
   T.j. (stan na 4.11.2026) obejmuje: Dz.U. 2025 poz. 1746, 1794; Dz.U. 2026 poz. 451, 507, 734, 1123
   ✅ [VER] RZĄD 1 2026-12-23 (obwieszczenie z 6.11.2026)
+  Zmiany po t.j.: [OD 2028-01-01: 2026/1605] — art. 138 ust. 8 pkt 1 uchylony; [OD 2028-01-01: 2026/1728] —
+  art. 290 ust. 1: 65 mln zł zamiast 50 mln zł ✅ [VER] RZĄD 1 2026-12-23
 
 **Weryfikacja:** ELI (RZĄD 1) przed każdym cytowaniem.
 
