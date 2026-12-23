@@ -42,23 +42,23 @@ Rozporządzenie RM w sprawie wysokości minimalnego wynagrodzenia i minimalnej s
 
 ## Zakres
 Ustawa dotyczy pracowników (stosunek pracy z KP). Od 2017 r. obejmuje też:
-- Zleceniobiorców i samozatrudnionych świadczących usługi (minimalna stawka godzinowa)
-- Wyłączenie: przedsiębiorcy zlecający samodzielną działalność
+- Zleceniobiorców (osoby fizyczne bez działalności) i samozatrudnionych niezatrudniających pracowników ani zleceniobiorców, na umowach z art. 734 i 750 KC na rzecz przedsiębiorcy lub innej jednostki organizacyjnej w ramach ich działalności (art. 1 pkt 1b; minimalna stawka godzinowa, art. 8a)
+- Wyłączenia (art. 8d): wykonawca sam decyduje o miejscu i czasie **i** ma wyłącznie wynagrodzenie prowizyjne (łącznie); rodzinny dom pomocy, zawodowa piecza zastępcza, opieka na wypoczynkach i całodobowa opieka domowa — w granicach art. 8d ust. 1 pkt 2–5
 
 ## Kluczowe mechanizmy
 ```
-Terminy negocjacji: Do 15 lipca RDS negocjuje stawkę na następny rok
+Terminy negocjacji: RM przedstawia propozycję do 15 czerwca, RDS uzgadnia w 30 dni od jej otrzymania (art. 2 ust. 2–3)
 Brak porozumienia: RM ustala rozporządzeniem do 15 września
-Skutki niepłacenia: Wykroczenie pracodawcy (grzywna) + kontrola PIP
+Skutki niepłacenia: Wykroczenie — wobec pracownika art. 282 § 1 pkt 1 KP (grzywna 2000–60 000 zł), wobec zleceniobiorcy art. 8e (1000–30 000 zł) + kontrola PIP
 Umowne wyłączenie: NIEMOŻLIWE — stawka bezwzględnie obowiązująca
-Wypłata zaniżona: Pracownik może dochodzić różnicy + odsetki (art. 291 KP — 3 lata)
+Wypłata zaniżona: Pracownik może dochodzić różnicy + odsetki (art. 291 KP — 3 lata); do zleceniobiorcy art. 291 KP nie stosuje się — terminy z KC (art. 751 pkt 1 — 2 lata, gdy stale trudni się takimi czynnościami, inaczej art. 118)
 ```
 
 ## Składniki wynagrodzenia a minimum
 ```
 Wynagrodzenie zasadnicze + wszystkie składniki ≥ minimum brutto
-WYŁĄCZENIE: Dodatek za pracę w nocy i nadgodziny NIE wlicza się do minimum
-Nagrody jubileuszowe, odprawy: NIE wliczają się
+NIE wlicza się (art. 6 ust. 5): wynagrodzenie za nadgodziny, dodatek za pracę w nocy, dodatek za staż pracy,
+dodatek za szczególne warunki pracy (od 1.01.2024), nagroda jubileuszowa, odprawa emerytalna lub rentowa
 ```
 
 ## Weryfikacja online

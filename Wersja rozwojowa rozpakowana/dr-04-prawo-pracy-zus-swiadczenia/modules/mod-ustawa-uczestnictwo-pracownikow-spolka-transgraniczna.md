@@ -34,9 +34,10 @@ source_policy: "RZĄD 1 only"
 ## 4. Ochrona i sankcje
 
 - Poufność (art. 47–50; spory o tajemnicę — sąd, odpowiednio KPC).
-- Ochrona stosunku pracy członków SZN, zespołu przedstawicielskiego i przedstawicieli w radzie: bez zgody zarządu zakładowej organizacji związkowej albo okręgowego inspektora pracy pracodawca nie może wypowiedzieć, rozwiązać ani niekorzystnie zmienić warunków (art. 51); zwolnienie od pracy z zachowaniem wynagrodzenia jak członek zarządu zakładowej organizacji związkowej (art. 52).
+- Ochrona stosunku pracy członków SZN, zespołu przedstawicielskiego i przedstawicieli w radzie: bez zgody zarządu zakładowej organizacji związkowej albo okręgowego inspektora pracy pracodawca nie może wypowiedzieć, rozwiązać ani niekorzystnie zmienić warunków (art. 51 ust. 1); na zgodę lub odmowę 14 dni od pisemnego zawiadomienia z przyczyną, a milczenie oznacza zgodę TYLKO zarządu organizacji związkowej, nie inspektora (ust. 2–3); zwolnienie od pracy z zachowaniem wynagrodzenia jak członek zarządu zakładowej organizacji związkowej (art. 52).
 - Informacja dla ministra właściwego do spraw pracy w 30 dni od przekształcenia, połączenia albo podziału (art. 54).
-- Odpowiedzialność karna za utrudnianie utworzenia lub działania zespołów i dyskryminację ich członków (art. 55).
+- Grzywna albo ograniczenie wolności za utrudnianie utworzenia lub działania zespołów, dyskryminację ich członków i przedstawicieli w radzie oraz nieprzekazanie informacji z art. 54; tryb wykroczeniowy, oskarżycielem jest inspektor pracy (art. 55).
+- Uczestnictwo chronione przy kolejnych przekształceniach, połączeniach i podziałach przez 4 lata (art. 53).
 
 ## 5. Powiązania
 

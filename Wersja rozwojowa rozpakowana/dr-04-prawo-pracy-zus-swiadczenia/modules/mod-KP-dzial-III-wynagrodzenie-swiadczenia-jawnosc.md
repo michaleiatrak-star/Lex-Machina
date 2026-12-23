@@ -66,6 +66,11 @@ Od dnia 34 (lub 15 dla >50 r.ż.) → PŁACI ZUS (zasiłek chorobowy,
   2) choroba przypadająca W CZASIE CIĄŻY
   3) poddanie się niezbędnym badaniom lekarskim jako kandydat na
      dawcę komórek/tkanek/narządów oraz zabieg pobrania
+
+NIE PRZYSŁUGUJE, gdy pracownik nie ma prawa do zasiłku chorobowego (art. 92 § 3 pkt 2 KP),
+  m.in. w okresie wyczekiwania: 30 dni ubezpieczenia obowiązkowego (UZas art. 4 — tam też wyjątki)
+WYPADEK PRZY PRACY / choroba zawodowa: zasiłek z ubezpieczenia wypadkowego 100% od 1. dnia
+  → mod-wypadek-przy-pracy-choroba-zawodowa.md
 ```
 
 **Sposób obliczenia:** wg zasad obowiązujących przy ustalaniu PODSTAWY
@@ -74,8 +79,9 @@ się za KAŻDY dzień niezdolności do pracy, NIE WYŁĄCZAJĄC dni wolnych
 od pracy (inaczej niż zwykłe wynagrodzenie, liczone tylko za dni robocze).
 
 **Wpływ na staż pracy:** okres pobierania wynagrodzenia chorobowego z
-art. 92 jest okresem SKŁADKOWYM — wlicza się do stażu pracy, co ma
-znaczenie dla urlopu, emerytury i innych uprawnień zależnych od stażu.
+art. 92 wlicza się do okresu zatrudnienia (stosunek pracy trwa), ale w emeryturach
+i rentach jest okresem NIESKŁADKOWYM (ustawa o emeryturach i rentach z FUS,
+t.j. Dz.U. 2026 poz. 1533, art. 7 pkt 1 lit. a) — limit 1/3 okresów składkowych (art. 5 ust. 2).
 
 ### Checklist praktyczny dla sporu o wynagrodzenie chorobowe
 
@@ -106,8 +112,8 @@ odrębnego, dogłębnego zbadania** — poza zakresem tej sesji, oznaczone
 jako priorytet dla kolejnej tury audytu.
 
 **Nowość potwierdzona 2026-07-17 (nowelizacja Dz.U. 2026 poz. 25, w
-życie 27.01.2026):** doprecyzowano termin comiesięcznej wypłaty
-wynagrodzenia oraz — kluczowe dla pytania o świadczenia — **nowe zasady
+życie 27.01.2026):** art. 85 (termin wypłaty wynagrodzenia) bez zmian;
+kluczowe dla pytania o świadczenia — **nowe zasady
 wypłaty EKWIWALENTU za niewykorzystany urlop** (już opisane w
 `mod-KP-dzial-VII-urlopy-pracownicze.md` sekcja 5, nowe §4-5 art. 171 —
 NIE duplikuj tutaj).
@@ -174,9 +180,10 @@ ETAP 2 — termin transpozycji dyrektywy: 7 CZERWCA 2026 — ✅ ROZSTRZYGNIĘTE
     skutku poziomego" dyrektywy) — wymaga to ustawy krajowej
 
 ETAP 3 — RAPORTOWANIE LUKI PŁACOWEJ:
-  □ od 7 czerwca 2027 — pracodawcy ≥150 pracowników
-  □ od terminu późniejszego (2031 wg jednego źródła) — pracodawcy
-    100-149 pracowników
+  □ do 7 czerwca 2027 — pracodawcy ≥250 pracowników (potem co roku)
+    i 150-249 pracowników (potem co 3 lata) (art. 9 ust. 2 i 3 dyrektywy)
+  □ do 7 czerwca 2031 — pracodawcy 100-149 pracowników, potem co 3 lata
+    (art. 9 ust. 4 dyrektywy)
   ⚠️ Konkretne terminy i progi ZALEŻĄ OD OSTATECZNEGO brzmienia
   polskiej ustawy implementującej — powyższe to plan wynikający z
   samej dyrektywy, może zostać zmodyfikowany przez ustawodawcę krajowego
@@ -189,14 +196,16 @@ obowiązków informacyjnych/raportowych/zasad równego wynagradzania —
 w przedziale **od 2000 do 60 000 zł** (część źródeł podaje inne widełki,
 3000-50 000 zł — ROZBIEŻNOŚĆ nierozstrzygnięta, zależna od finalnego
 brzmienia ustawy), z możliwością nakładania kar ZA KAŻDE naruszenie
-OSOBNO. **Niezależnie od tego** — zatajenie informacji o wynagrodzeniu
-w procesie rekrutacji JUŻ DZIŚ (Etap 1) może być podstawą grzywny na
-gruncie samego KP.
+OSOBNO. **Dziś** art. 281–283 KP nie zawierają
+osobnego wykroczenia za brak informacji o wynagrodzeniu z art. 18³ᶜᵃ;
+naruszenie może mieć znaczenie w sporze o nierówne traktowanie
+(art. 18³ᵈ KP).
 
-**Odwrócony ciężar dowodu** (zapowiadana najważniejsza zmiana
-proceduralna): w sporze o dyskryminację płacową to PRACODAWCA będzie
-musiał wykazać, że NIE doszło do dyskryminacji — nie pracownik musi
-udowodnić, że doszło.
+**Odwrócony ciężar dowodu** — JUŻ OBOWIĄZUJE (art. 18³ᵇ § 1 KP):
+pracownik wskazuje fakty uprawdopodobniające dyskryminację płacową,
+a PRACODAWCA musi udowodnić, że kierował się obiektywnymi powodami.
+Dyrektywa (art. 18 ust. 2) rozszerza to na sytuacje, gdy pracodawca
+naruszył obowiązki przejrzystości.
 
 ### Znaczenie praktyczne — checklist dla pracodawcy/pełnomocnika
 

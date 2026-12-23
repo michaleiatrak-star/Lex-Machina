@@ -22,14 +22,20 @@ jednogłośnie w 7+ źródłach (infor.pl, bliskoedu.pl, interia.pl);
 niepełnosprawności — dotyczy WARIANTU 1, nie tylko podstawowych 1500 zł.
 ```
 1. „Aktywni rodzice w pracy" (potocznie: BABCIOWE): 1500 zł/mc — gdy
-   oboje rodzice pracują (lub jeden z niepełnosprawnością lub student);
-   1900 zł/mc gdy DZIECKO ma orzeczenie o niepełnosprawności — dla
-   opieki organizowanej poza żłobkiem (niania, babcia, opiekun)
+   OBOJE rodzice (osoby wspólnie wychowujące) są aktywni zawodowo — wyjątku
+   dla studenta lub osoby z niepełnosprawnością ustawa nie zawiera (art. 10);
+   1900 zł/mc gdy DZIECKO ma orzeczenie o niepełnosprawności ŁĄCZNIE ze
+   wskazaniami z art. 11 ust. 2 — dla opieki poza żłobkiem (niania, babcia,
+   opiekun)
 2. „Aktywnie w żłobku":              do 1500 zł/mc — na opłacenie żłobka (klub dziecięcy,
-                                      opiekun dzienny) — wiek dziecka do lat 3, kwota
-                                      zależna od faktycznej opłaty placówki
+                                      opiekun dzienny); 1900 zł przy orzeczeniu ze
+                                      wskazaniami (art. 15 ust. 3); nie więcej niż
+                                      opłata rodzica; NIE przysługuje, gdy opłata
+                                      przekracza limit ogłaszany w M.P. (120%
+                                      średnich kosztów, art. 15 ust. 4 i 7)
 3. „Aktywnie w domu":                500 zł/mc — gdy dziecko wychowywane w domu
-                                      przez rodzica niepracującego (NIE "babciowe" —
+                                      — aktywność zawodowa rodziców bez znaczenia
+                                      (art. 19) (NIE "babciowe" —
                                       to osobna, trzecia nazwa/wariant)
 ```
 
@@ -38,9 +44,12 @@ niepełnosprawności — dotyczy WARIANTU 1, nie tylko podstawowych 1500 zł.
 Dziecko: „w pracy” i „w domu” — od miesiąca ukończenia 12. miesiąca życia do miesiąca przed
          ukończeniem 36. miesiąca (art. 11 ust. 1, 19 ust. 2); „w żłobku” — do końca roku szkolnego,
          w którym kończy 3 lata, a przy braku możliwości przedszkola 4 lata (art. 15 ust. 1)
-Aktywność: przy wariancie „w pracy” podstawa składek co najmniej 100% minimalnego wynagrodzenia
-         (wyjątki w art. 10)
-Wniosek: do ZUS przez PUE ZUS
+Aktywność: przy wariancie „w pracy” łączna podstawa składek obojga co najmniej 100% minimalnego
+         wynagrodzenia, a każdego z nich co najmniej 50% (30% — przedsiębiorcy z art. 10 ust. 1 pkt 2);
+         osoba samodzielnie wychowująca — sama co najmniej 100% (art. 10 ust. 1–2)
+Wniosek: do ZUS wyłącznie elektronicznie — profil ZUS, bank/SKOK albo system ministra ds. rodziny (art. 33 ust. 1);
+         prawo od miesiąca wniosku, bez wyrównania wstecz; „w żłobku” od rozpoczęcia opieki, gdy wniosek
+         złożono w 2 miesiące (art. 47); zmianę danych zgłoś w 7 dni (art. 46 ust. 1)
 Wykluczenia: „w pracy” nie przysługuje na dziecko objęte opieką żłobka, klubu dziecięcego,
          przedszkola albo dziennego opiekuna (art. 9 ust. 1); inne — art. 12, 16
 ```
@@ -49,7 +58,7 @@ Wykluczenia: „w pracy” nie przysługuje na dziecko objęte opieką żłobka,
 ```
 Jedno ze świadczeń wyłącznie: Nie można łączyć wariantów na to samo dziecko
 Opodatkowanie: Świadczenia ZWOLNIONE z PIT
-Organ: ZUS (wypłata), gmina (rejestracja opiekuna przy babciowym)
+Organ: ZUS (postępowanie i wypłata, art. 23 ust. 1); opiekuna przy babciowym nie rejestruje się w gminie
 Niania: Może być niezatrudniona formalnie — świadczenie możliwe
 ```
 

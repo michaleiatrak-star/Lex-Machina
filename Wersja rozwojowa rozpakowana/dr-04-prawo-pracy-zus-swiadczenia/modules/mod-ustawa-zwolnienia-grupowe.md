@@ -49,6 +49,7 @@ Pracodawca ≥ 20 pracowników + w ciągu 30 dni:
   100 ≤ zatrudnienie < 300:          co najmniej 10% pracowników
   Zatrudnienie ≥ 300:                co najmniej 30 pracowników
 Przyczyny: niedotyczące pracowników
+Wliczaj też porozumienia stron z inicjatywy pracodawcy, jeżeli dotyczą co najmniej 5 pracowników (art. 1 ust. 2)
 ```
 
 ### Procedura (art. 2–6 ustawy)
@@ -74,6 +75,11 @@ Przyczyny: niedotyczące pracowników
    → WYPOWIEDZENIE może nastąpić po dokonaniu zawiadomienia z art. 4 ust. 1 (albo po porozumieniu/regulaminie, gdy zawiadomienie nie jest wymagane)
    → ROZWIĄZANIE stosunku pracy co do zasady nie wcześniej niż po 30 dniach od właściwego zdarzenia wskazanego w art. 6 ust. 2
    → nie zapisuj automatycznie „30 dni przed wypowiedzeniem”
+
+5. Art. 5 — pracownicy szczególnie chronieni:
+   → osobom z ust. 5 (m.in. ciąża, urlopy rodzicielskie, 4 lata przed emeryturą, zarząd ZOZ) można tylko wypowiedzieć
+     warunki pracy i płacy, z dodatkiem wyrównawczym (ust. 6)
+   → bez porozumienia z art. 3 stosuje się art. 38 KP (ust. 2)
 ```
 
 ---
@@ -113,7 +119,8 @@ ZWOLNIENIA INDYWIDUALNE u pracodawcy ≥ 20 pracowników (art. 10):
   → odprawa z art. 8 także poza progiem z art. 1, gdy przyczyny niedotyczące
     pracownika są WYŁĄCZNYM powodem
   → pracownik szczególnie chroniony — wypowiedzenie tylko przy braku SPRZECIWU
-    zakładowej organizacji związkowej w 14 DNI od otrzymania zawiadomienia (ust. 2)
+    zakładowej organizacji związkowej w 14 DNI od otrzymania zawiadomienia (ust. 2); osobom z art. 5 ust. 5
+    — tylko warunki pracy i płacy (ust. 1); nie dotyczy posłów, senatorów i radnych (ust. 5)
 ```
 
 ---
@@ -134,8 +141,8 @@ ZWOLNIENIA INDYWIDUALNE u pracodawcy ≥ 20 pracowników (art. 10):
 ### Perspektywa pracownika
 
 1. Sprawdź procedurę (konsultacja, porozumienie/regulamin, PUP, rozdzielenie terminów z art. 6).
-2. Oblicz należną odprawę (uwzględnij reformę stażu — zlecenia i JDG!).
-3. Jeśli przyczyna jest kwestionowana lub dobór pracownika budzi zastrzeżenia → odwołanie do sądu po analizie KP i aktualnego orzecznictwa.
+2. Oblicz należną odprawę (reforma stażu: zlecenia i JDG liczą się tylko, gdy praca była świadczona na rzecz TEGO pracodawcy, art. 302¹ § 8 KP).
+3. Jeśli przyczyna jest kwestionowana lub dobór pracownika budzi zastrzeżenia → odwołanie do sądu pracy w 21 dni od doręczenia wypowiedzenia (art. 264 § 1 KP w zw. z art. 12 ustawy), po analizie KP i aktualnego orzecznictwa.
 4. Sprawdź prawo do pierwszeństwa ponownego zatrudnienia w ciągu 15 miesięcy.
 
 ### Perspektywa pracodawcy
@@ -150,7 +157,7 @@ ZWOLNIENIA INDYWIDUALNE u pracodawcy ≥ 20 pracowników (art. 10):
 |---|---|---|
 | Wadliwa procedura | Brak konsultacji / wymaganych zawiadomień | ryzyko wadliwości procedury i roszczeń; sankcje oceniaj z właściwej podstawy |
 | Pozorność przyczyny | Nowe zatrudnienia po zwolnieniu | Udokumentuj rzeczywiste przyczyny ekonomiczne |
-| Błędna odprawa | Zaniżona o reformę stażu 2025/2026 | Przelicz uwzględniając nowe art. 30² KP |
+| Błędna odprawa | Zaniżona o reformę stażu 2025/2026 | Przelicz uwzględniając art. 302¹ § 8 KP |
 
 ---
 

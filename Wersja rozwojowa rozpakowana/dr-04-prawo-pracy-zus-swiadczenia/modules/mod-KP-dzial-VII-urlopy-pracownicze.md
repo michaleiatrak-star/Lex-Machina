@@ -20,7 +20,7 @@ najczęstsza kategoria sporów/pytań pracowniczych.
 ```
 Rozdział I   — Urlopy wypoczynkowe (152-173)
 Rozdział Ia  — Urlop opiekuńczy
-Rozdział II  — Urlopy bezpłatne (174-175¹)
+Rozdział II  — Urlopy bezpłatne (174-174¹; art. 175 uchylony)
 ```
 
 ---
@@ -134,7 +134,7 @@ aktualną treść przy wyliczeniach).
 
 ---
 
-## 6. URLOPY BEZPŁATNE (Rozdział II, art. 174-175¹)
+## 6. URLOPY BEZPŁATNE (Rozdział II, art. 174-174¹)
 
 Na wniosek pracownika w postaci papierowej lub elektronicznej pracodawca MOŻE udzielić urlopu
 bezpłatnego (art. 174 §1); nie wlicza się on do okresu pracy, od którego zależą uprawnienia (§2);

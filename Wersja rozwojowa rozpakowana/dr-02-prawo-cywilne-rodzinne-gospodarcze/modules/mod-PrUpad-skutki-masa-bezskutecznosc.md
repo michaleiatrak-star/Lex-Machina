@@ -136,7 +136,7 @@ Oddalenie → powództwo do sądu upadłościowego w 1 miesiąc od doręczenia p
 - **Art. 78:** zapłata do rąk upadłego **po obwieszczeniu w KRZ** nie zwalnia z obowiązku zapłaty do masy, chyba że upadły przekazał równowartość do masy.
 - **Art. 79:** art. 77–78 dotyczą też czynności podlegających ujawnieniu w KW i rejestrach, jeżeli przepisy szczególne nie stanowią inaczej.
 - **Art. 80:** uczestnik systemu płatności — środki i instrumenty na rachunku rozliczeniowym (nieobciążone) oraz instrumenty jako zabezpieczenie kredytu systemowego mogą być użyte do zleceń wprowadzonych najpóźniej w dniu roboczym systemu rozpoczynającym się w dniu ogłoszenia; definicja dnia roboczego systemu (ust. 2).
-- **Art. 81:** po ogłoszeniu **zakaz obciążania** masy hipoteką, zastawem, zastawem rejestrowym, skarbowym, hipoteką morską dla długu **sprzed** upadłości (ust. 1); **hipoteki przymusowej i zastawu skarbowego nie można ustanowić nawet dla długu powstałego po** upadłości (ust. 1a); wyjątek — wniosek o wpis hipoteki złożony co najmniej **6 miesięcy** przed wnioskiem o ogłoszenie upadłości (ust. 2).
+- **Art. 81:** po ogłoszeniu **zakaz obciążania** masy hipoteką, zastawem, zastawem rejestrowym, skarbowym, hipoteką morską dla długu **sprzed** upadłości (ust. 1); **hipoteki przymusowej i zastawu skarbowego nie można ustanowić nawet dla długu powstałego po** upadłości (ust. 1a); wyjątek tylko od ust. 1 (nie od ust. 1a) — wniosek o wpis hipoteki złożony co najmniej **6 miesięcy** przed wnioskiem o ogłoszenie upadłości (ust. 2).
 - **Art. 82:** wpis z naruszeniem art. 81 wykreśla się z urzędu na podstawie postanowienia sędziego-komisarza; zażalenie.
 
 ## E. Klauzule i umowy szczególne (art. 83–86)
@@ -181,7 +181,8 @@ Oświadczenie o potrąceniu — najpóźniej przy zgłoszeniu wierzytelności (9
 Syndyk, za zgodą sędziego-komisarza: wykonuje i żąda świadczenia wzajemnego ALBO odstępuje
   ze skutkiem na dzień ogłoszenia (98 ust. 1); kryterium zgody — cel postępowania + ważny
   interes drugiej strony (ust. 1a); zażalenie upadłemu i drugiej stronie (ust. 1b)
-Umowa inna niż wzajemna — syndyk może odstąpić, chyba że ustawa przewiduje inny skutek (ust. 1c)
+Umowa inna niż wzajemna — syndyk może odstąpić, chyba że ustawa przewiduje inny skutek; zgoda
+  sędziego-komisarza i zażalenie jak wyżej (ust. 1c w zw. z ust. 1–1b)
 Żądanie drugiej strony (pisemne, data pewna) → syndyk w 3 MIESIĄCE oświadcza na piśmie;
   milczenie = ODSTĄPIENIE (ust. 2)
 Strona zobowiązana świadczyć pierwsza może wstrzymać się do spełnienia lub zabezpieczenia
@@ -205,7 +206,7 @@ Po odstąpieniu: brak zwrotu spełnionego świadczenia (nawet gdy jest w masie);
 | 107 | najem/dzierżawa nieruchomości upadłego (wydana) | wiąże; czynsz z góry za > **3 mies.** (najem) / > **6 mies.** (dzierżawa) oraz rozporządzenie czynszem nie zwalnia z zapłaty do masy |
 | 108 | sprzedaż nieruchomości przez syndyka | skutki dla najmu/dzierżawy jak przy sprzedaży egzekucyjnej |
 | 109 | najem/dzierżawa nieruchomości upadłego | wypowiedzenie przez syndyka na podstawie postanowienia s.-k. z **3-mies.** okresem, także gdy upadłemu było niedopuszczalne (utrudnia likwidację lub czynsz odbiega od przeciętnego); odszkodowanie — zgłoszenie; zażalenie; odpowiednio najem/dzierżawa przedsiębiorstwa lub ZCP |
-| 110 | upadły najemcą/dzierżawcą nieruchomości | niewydana: odstąpienie każdej strony w **2 mies.** od ogłoszenia, bez odszkodowania; wydana: wypowiedzenie przez syndyka — **3 mies.** dla nieruchomości z przedsiębiorstwem, w innych przypadkach ustawowy (lub krótszy umowny); nie przed okresem czynszu zapłaconego z góry, chyba że postanowienie s.-k. (koszty); odszkodowanie wynajmującego maks. za **2 lata**, pomniejszone o nakłady upadłego |
+| 110 | upadły najemcą/dzierżawcą nieruchomości | niewydana: odstąpienie każdej strony w **2 mies.** od ogłoszenia, bez odszkodowania; wydana: wypowiedzenie przez syndyka, także gdy upadłemu było niedopuszczalne — **3 mies.** dla nieruchomości z przedsiębiorstwem, w innych przypadkach ustawowy (lub krótszy umowny); nie przed okresem czynszu zapłaconego z góry, chyba że postanowienie s.-k. (koszty); odszkodowanie wynajmującego maks. za **2 lata**, pomniejszone o nakłady upadłego |
 | 110a | zakaz konkurencji (art. 101² KP) | syndyk może odstąpić z dniem ogłoszenia bez odszkodowania; przy sprzedaży przedsiębiorstwa w całości zobowiązanie przechodzi na nabywcę, chyba że syndyk wcześniej odstąpił |
 | 111 | kredyt | środki nieprzekazane — umowa **wygasa**, szkoda kredytodawcy — zgłoszenie; częściowo przekazane — upadły traci prawo do reszty |
 | 112 | rachunek bankowy, rachunek papierów, derywatów, konto rozliczeniowe, rachunek zbiorczy | **bez wpływu** |
@@ -252,7 +253,7 @@ Poza masą: przedmioty służące wyłącznie małżonkowi do jego działalnośc
 | 127 ust. 1–2 | rozporządzenie nieodpłatne lub odpłatne z rażącą nieekwiwalentnością na niekorzyść upadłego; także ugoda sądowa, uznanie powództwa, zrzeczenie się roszczenia | **1 rok** | **z mocy prawa** |
 | 127 ust. 3 | zabezpieczenie i zapłata długu **niewymagalnego** | **6 mies.** | z mocy prawa; odbiorca może powództwem lub zarzutem żądać uznania za skuteczne — brak wiedzy o podstawie upadłości |
 | 127 ust. 4 | wyłączenie: zabezpieczenia operacji z art. 85 ust. 1 | — | — |
-| 128 ust. 1 | **odpłatna** czynność z małżonkiem, krewnymi/powinowatymi w linii prostej, w linii bocznej do 2. stopnia, konkubentem, osobą prowadzącą wspólne gospodarstwo, przysposobionym/przysposabiającym | **6 mies.** | postanowienie s.-k. z urzędu / na wniosek syndyka; obrona — wykazanie braku pokrzywdzenia; zażalenie |
+| 128 ust. 1 | **odpłatna** czynność z małżonkiem, krewnymi/powinowatymi w linii prostej, w linii bocznej do 2. stopnia, osobą w faktycznym związku z upadłym prowadzącą z nim wspólnie gospodarstwo domowe (łącznie), przysposobionym/przysposabiającym | **6 mies.** | postanowienie s.-k. z urzędu / na wniosek syndyka; obrona — wykazanie braku pokrzywdzenia; zażalenie |
 | 128 ust. 1a–3 | spółka, w której upadły (lub osoby z ust. 1) jest członkiem zarządu / jedynym wspólnikiem lub akcjonariuszem; upadła spółka ze wspólnikami, reprezentantami, ich małżonkami, spółkami powiązanymi; spółka dominująca – zależna, wspólna dominująca | **6 mies.** | jak 128 ust. 1 |
 | 128a | przelew wierzytelności **przyszłej** powstającej po ogłoszeniu | — | z mocy prawa, chyba że umowa pisemna z datą pewną co najmniej **6 mies.** przed wnioskiem |
 | 129 | wynagrodzenie zarządu / pracownika zarządzającego / usług zarządu lub nadzoru rażąco wyższe od przeciętnego i nieuzasadnione nakładem pracy | część za okres przed ogłoszeniem, maks. **6 mies.** przed wnioskiem; także za okres po ogłoszeniu, gdy syndyk objął zarząd | postanowienie s.-k. (z urzędu / syndyk), po wysłuchaniu; s.-k. ustala wynagrodzenie odpowiednie; odpowiednio odprawy i świadczenia przy rozwiązaniu (do zasad powszechnych); zażalenie |

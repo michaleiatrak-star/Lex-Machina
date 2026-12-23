@@ -47,11 +47,11 @@ są w jednym, bardziej szczegółowym miejscu:
 ### INTAKE wypadkowy — pytania obowiązkowe
 ```
 □ Data i miejsce wypadku?
-□ Czy wypadek zgłoszono pracodawcy (art. 234 §1 KP — obowiązek niezwłocznie)?
+□ Czy wypadek zgłoszono przełożonemu niezwłocznie (art. 211 pkt 6 KP; § 2 rozporządzenia RM z 1.07.2009, Dz.U. 2009 nr 105 poz. 870)?
 □ ⭐ Czy wypadek jest CIĘŻKI/ŚMIERTELNY/ZBIOROWY — jeśli TAK, sprawdź
   czy pracodawca ZAWIADOMIŁ okręgowego inspektora PRACY i PROKURATORA
   (art. 234 §2 KP, patrz sekcja "ZAWIADOMIENIE PIP I PROKURATORA" niżej)
-□ Czy sporządzono protokół powypadkowy (obowiązek ustalenia okoliczności — art. 234 §1 KP; termin 14 dni wynika z rozporządzenia o ustalaniu okoliczności i przyczyn wypadków, nie z KP ⚠️ [NIEWERYFIKOWANE])?
+□ Czy sporządzono protokół powypadkowy (obowiązek ustalenia okoliczności — art. 234 §1 KP; termin 14 dni od zawiadomienia o wypadku — § 9 ust. 1 rozporządzenia, Dz.U. 2009 nr 105 poz. 870)?
 □ Czy pracownik podpisał/zakwestionował protokół?
   → Zakwestionowanie: złożyć uwagi na piśmie, wnioskować o uzupełnienie
 □ Czy ZUS wydał decyzję o uznaniu/odmowie uznania wypadku?
@@ -63,7 +63,9 @@ są w jednym, bardziej szczegółowym miejscu:
 ```
 JEDNORAZOWE ODSZKODOWANIE (art. 11 ustawy):
   → Wypłacane przez ZUS za stały lub długotrwały uszczerbek na zdrowiu
-  → Kwota: X% × stawka za 1% uszczerbku (weryfikuj aktualną stawkę przez web_search)
+  → Kwota: 20% przeciętnego wynagrodzenia za każdy 1% uszczerbku, wg stanu z dnia decyzji (art. 12 ust. 1 i 5;
+    kwoty ogłaszane w M.P.)
+  → Śmierć ubezpieczonego: odszkodowanie dla członków rodziny (art. 13–14)
   → Wniosek do ZUS; termin: nie wcześniej niż po zakończeniu leczenia i rehabilitacji
 
 ZASIŁEK CHOROBOWY wypadkowy: 100% podstawy wymiaru (bez okresu wyczekiwania)
@@ -72,18 +74,27 @@ ZASIŁEK CHOROBOWY wypadkowy: 100% podstawy wymiaru (bez okresu wyczekiwania)
 
 RENTA WYPADKOWA z ZUS: gdy niezdolność do pracy trwała po wypadku
 
-ROSZCZENIA UZUPEŁNIAJĄCE Z KC (gdy wina pracodawcy):
+BRAK ŚWIADCZEŃ dla ubezpieczonego (art. 21): wyłączną przyczyną było udowodnione umyślne lub rażąco niedbałe
+  naruszenie przepisów ochrony życia i zdrowia; albo nietrzeźwość / środki odurzające i znaczne przyczynienie się;
+  odmowa badania trzeźwości = utrata prawa
+
+ROSZCZENIA UZUPEŁNIAJĄCE Z KC (wina pracodawcy albo zasada ryzyka, art. 435 KC):
   → Renta wyrównawcza (art. 444 §2 KC)
   → Zadośćuczynienie (art. 445 KC) — odrębne od jednorazowego odszkodowania ZUS
   → Odszkodowanie za koszty leczenia (art. 444 §1 KC)
-  → Warunek: wykazanie winy pracodawcy (naruszenie BHP) + związek przyczynowy
+  → Śmierć pracownika: koszty pogrzebu, renta, odszkodowanie i zadośćuczynienie dla bliskich (art. 446 KC)
+  → Warunek: wina pracodawcy (naruszenie BHP) + związek przyczynowy; przy przedsiębiorstwie wprawianym w ruch
+    siłami przyrody (art. 435 KC) winy się NIE wykazuje — zwalnia tylko siła wyższa albo wyłączna wina
+    poszkodowanego lub osoby trzeciej
 ```
 
 ### Terminy krytyczne
 ```
-Zgłoszenie wypadku przez pracownika pracodawcy: NIEZWŁOCZNIE (art. 234 §2 KP)
-Protokół powypadkowy: 14 dni od zawiadomienia — rozporządzenie o ustalaniu okoliczności i przyczyn wypadków przy pracy (art. 234 §1 KP nie zawiera terminu) ⚠️ [NIEWERYFIKOWANE]
-Zatwierdzenie protokołu przez pracodawcę: niezwłocznie po sporządzeniu
+Zgłoszenie wypadku przez pracownika przełożonemu: NIEZWŁOCZNIE (art. 211 pkt 6 KP; § 2 rozporządzenia z 1.07.2009)
+Protokół powypadkowy: 14 dni od zawiadomienia — rozporządzenie o ustalaniu okoliczności i przyczyn wypadków przy pracy (Dz.U. 2009 nr 105 poz. 870, § 9 ust. 1; art. 234 §1 KP nie zawiera terminu)
+Uwagi i zastrzeżenia poszkodowanego: PRZED zatwierdzeniem protokołu (§ 11)
+Zatwierdzenie protokołu przez pracodawcę: do 5 dni od sporządzenia (§ 13 ust. 1); przy zastrzeżeniach zwrot
+  zespołowi, nowy protokół w 5 dni (§ 13 ust. 2–3)
 Wniosek o jednorazowe odszkodowanie do ZUS: po zakończeniu leczenia/rehabilitacji
 Przedawnienie roszczeń z KC (wypadek): 3 lata od dnia, gdy poszkodowany dowiedział
   się o szkodzie i zobowiązanym (art. 442¹ § 1 KC).
@@ -95,18 +106,25 @@ Przedawnienie roszczeń z KC (wypadek): 3 lata od dnia, gdy poszkodowany dowiedz
 ### Ścieżka sporna
 ```
 Pracodawca kwestionuje wypadek w protokole?
-  → Złóż pisemne zastrzeżenia do protokołu
-  → Wniosek do ZUS o ustalenie okoliczności wypadku
+  → Złóż pisemne zastrzeżenia do protokołu przed jego zatwierdzeniem (§ 11 ust. 2 rozporządzenia)
+  → Protokół zatwierdzony bez uznania wypadku: ZUS odmówi świadczeń (art. 22 ust. 1 pkt 2) i nie ustala wypadku
+    w osobnym trybie → powództwo przeciwko pracodawcy do sądu pracy o ustalenie i sprostowanie protokołu
+    (art. 189 KPC; powództwo o ustalenie wypadku dopuszczalne — SN, uchwała z 29.03.2006, II PZP 14/05) albo odwołanie od decyzji ZUS
+  → Pracodawca o sprostowanie własnego protokołu nie pozywa (brak interesu prawnego) — może go sprostować sam,
+    na własne ryzyko (SN, 25.10.2016, I PK 270/15)
 
 ZUS odmawia świadczenia?
-  → Odwołanie do Sądu Pracy (Wydział Pracy i Ubezpieczeń Społecznych)
-  → Termin: 1 miesiąc od doręczenia decyzji ZUS (art. 477⁹ KPC)
+  → Odwołanie do sądu ubezpieczeń społecznych, wnoszone ZA POŚREDNICTWEM ZUS: jednorazowe odszkodowanie i zasiłek —
+    sąd rejonowy, renta — sąd okręgowy (art. 477⁸ KPC)
+  → Termin: 1 miesiąc od doręczenia decyzji ZUS (art. 477⁹ § 1 KPC)
 
 Choroba zawodowa:
   → Wykaz chorób zawodowych: rozporządzenie RM z 30.06.2009 w sprawie chorób
     zawodowych — t.j. Dz.U. 2026 poz. 1297 (ELI 2026-10-09; przed powołaniem
     sprawdź nowelizacje po t.j. w ELI, RZĄD 1)
-  → Organ: Państwowy Inspektor Sanitarny (PIS) → decyzja → ZUS → świadczenia
+  → Orzeczenie lekarskie jednostki I stopnia; brak zgody → wniosek o ponowne badanie w jednostce II stopnia
+    w 14 DNI od otrzymania orzeczenia, za pośrednictwem jednostki I stopnia (§ 7 rozporządzenia)
+  → Organ: Państwowy Inspektor Sanitarny (PIS) → decyzja (§ 8) → ZUS → świadczenia
 ```
 
 ### Źródła online
@@ -132,12 +150,10 @@ web_search: "wypadek przy pracy protokół powypadkowy BHP rozporządzenie wzór
   CIĘŻKIM lub ZBIOROWYM, oraz o KAŻDYM INNYM wypadku, KTÓRY wywołał
   TAKIE skutki, mającym związek z pracą, JEŻELI może być uznany za
   wypadek przy pracy
-□ ⭐ MOMENT liczenia "niezwłoczności" — sporny w doktrynie, ALE
-  PRZEWAŻAJĄCE stanowisko: termin liczy się NIE od SAMEGO zdarzenia,
-  lecz od CHWILI, gdy pracodawca UZNAJE (kwalifikuje wstępnie), że
-  zdarzenie NOSI cechy wypadku ciężkiego/śmiertelnego/zbiorowego — DO
-  TEGO momentu, dopóki istnieją WĄTPLIWOŚCI co do kwalifikacji,
-  pracodawca NIE MA jeszcze obowiązku zawiadomienia
+□ ⭐ "NIEZWŁOCZNIE": art. 234 § 2 KP nie podaje liczby godzin ani dni;
+  obowiązek obejmuje wypadek, który MOŻE BYĆ UZNANY za wypadek przy
+  pracy, więc wątpliwość, czy zdarzenie nim jest, NIE zwalnia z
+  zawiadomienia. ⛔ Nie doradzaj czekania na protokół powypadkowy
 □ NIEZALEŻNIE od tego, czy POLICJA, załoga POGOTOWIA, personel
   SZPITALA/przychodni JUŻ powiadomiły PIP o zdarzeniu — pracodawca MA
   WŁASNY, ODRĘBNY obowiązek zawiadomienia (obowiązki się NIE
@@ -152,13 +168,10 @@ web_search: "wypadek przy pracy protokół powypadkowy BHP rozporządzenie wzór
   □ Jeśli zdarzenie od POCZĄTKU WYPEŁNIAŁO przesłanki ciężkiego/
     śmiertelnego/zbiorowego wypadku, a pracodawca NIE zawiadomił —
     WYKROCZENIE z art. 283 §2 pkt 6 KP
-  □ ⭐ JEŚLI dopiero PÓŹNIEJ ujawni się (np. po zatwierdzeniu protokołu
-    powypadkowego, LUB nawet po prawomocnym wyroku sądu ustalającym
-    NA NOWO treść protokołu), że zdarzenie BYŁO w istocie wypadkiem
-    ciężkim/śmiertelnym/zbiorowym — MOŻLIWA odpowiedzialność ZA
-    PÓŹNIEJSZE, ale zasadniczo BEZ winy za pierwotny brak zawiadomienia
-    (skoro w momencie zdarzenia BRAK było przesłanek do jego
-    rozpoznania jako takiego)
+  □ JEŚLI skutek (np. ciężki uszczerbek, śmierć) ujawni się dopiero
+    PÓŹNIEJ — zawiadom niezwłocznie po jego ujawnieniu; brak
+    wcześniejszych podstaw do takiej kwalifikacji podnosi się przy
+    ocenie winy (wykroczenie wymaga winy — art. 1 § 2 KW)
 
 Checklist praktyczny:
 □ Czy KWALIFIKACJA wypadku (ciężki/śmiertelny/zbiorowy) BYŁA możliwa
