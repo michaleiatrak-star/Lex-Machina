@@ -7,11 +7,11 @@
 **Status:** moduł klasy kancelaryjnej — poziom DR-03
 
 ## Akt prawny / źródło
-- Ustawa o rynku pracy i służbach zatrudnienia — Dz.U. 2025 poz. 620
-  (zastąpiła ustawę o promocji zatrudnienia z 2004 r. od 1.06.2025)
+- Ustawa o rynku pracy i służbach zatrudnienia — t.j. Dz.U. 2026 poz. 1575
+  (akt pierwotny Dz.U. 2025 poz. 620; zastąpiła ustawę o promocji zatrudnienia z 2004 r. od 1.06.2025)
   ✅ [VER: isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250000620, 2026-05-31]
-  Nowelizacje: Dz.U. 2025 poz. 1746, 1794; Dz.U. 2026 poz. 451, 507
-  ✅ [VER: przepisy.gofin.pl/przepisy,2,18,30,8789, 2026-05-31]
+  T.j. (stan na 4.11.2026) obejmuje: Dz.U. 2025 poz. 1746, 1794; Dz.U. 2026 poz. 451, 507, 734, 1123
+  ✅ [VER] RZĄD 1 2026-12-23 (obwieszczenie z 6.11.2026)
 
 **Weryfikacja:** ELI (RZĄD 1) przed każdym cytowaniem.
 
@@ -34,11 +34,11 @@ Struktura (14 działów, 461 artykułów):
 Bezrobotny:  Rejestracja w PUP — warunki nabycia statusu (art. 2 pkt 1)
 Zasiłek:     365 dni w 18 miesiącach przed rejestracją, m.in. zatrudnienie z wynagrodzeniem co najmniej
              minimalnym (art. 218 ust. 1); wyłączenia i odroczenia: art. 219–220
-Wysokość:    (ustawa z 20.03.2025, Dz.U. 2025 poz. 620) od 1.06.2026: 1783,90 zł przez pierwsze 90 dni, potem 1400,90 zł (M.P. 2026 poz. 268;
-             art. 224 ust. 1 i 2, Dz.U. 2025 poz. 620; 120% przy co najmniej 20 latach okresów uprawniających)
-Okres:       180 dni albo 365 dni (art. 225 ust. 1, Dz.U. 2025 poz. 620): m.in. niepełnosprawni, Karta Dużej Rodziny,
+Wysokość:    (ustawa z 20.03.2025, t.j. Dz.U. 2026 poz. 1575) od 1.06.2026: 1783,90 zł przez pierwsze 90 dni, potem 1400,90 zł (M.P. 2026 poz. 268;
+             art. 224 ust. 1 i 2; 120% przy co najmniej 20 latach okresów uprawniających)
+Okres:       180 dni albo 365 dni (art. 225 ust. 1): m.in. niepełnosprawni, Karta Dużej Rodziny,
              powyżej 50 lat z 20-letnim okresem, dziecko do 18 lat na utrzymaniu
-Cudzoziemcy: Odrębna ustawa z 24.04.2025 (Dz.U. 2025 poz. 619)
+Cudzoziemcy: Odrębna ustawa z 20.03.2025 o warunkach dopuszczalności powierzania pracy cudzoziemcom (t.j. Dz.U. 2026 poz. 1603)
 ```
 
 ## Połącz z
@@ -47,7 +47,7 @@ Cudzoziemcy: Odrębna ustawa z 24.04.2025 (Dz.U. 2025 poz. 619)
 
 ## Weryfikacja online
 ```
-web_search: "ustawa rynek pracy służby zatrudnienia Dz.U. 2025 poz. 620 isap"
+web_search: "ustawa rynek pracy służby zatrudnienia Dz.U. 2026 poz. 1575 isap"
 web_search: "zasiłek dla bezrobotnych 2025 2026 wysokość warunki"
 ```
 

@@ -365,7 +365,7 @@ PODSTAWY PRAWNE (weryfikuj aktualne t.j. w ELI (RZĄD 1)):
   KPA art. 63 §3 — podpis przez inną osobę
     isap.sejm.gov.pl → Dz.U. 2025 poz. 1691
   Rozp. MGPiPS 15.07.2003 ws. orzekania — § 32 definicja 04-O
-    isap.sejm.gov.pl → Dz.U. 2021 poz. 857
+    isap.sejm.gov.pl → Dz.U. 2026 poz. 677
   Konwencja ONZ o prawach osób niepełnosprawnych art. 13
     isap.sejm.gov.pl → Dz.U. 2012 poz. 1169
 

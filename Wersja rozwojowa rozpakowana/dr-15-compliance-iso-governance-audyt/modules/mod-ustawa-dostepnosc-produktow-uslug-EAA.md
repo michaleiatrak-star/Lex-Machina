@@ -20,8 +20,8 @@ source_policy: "RZĄD 1 only"
 
 ## 2. Obowiązki
 
-- Wymagania dostępności (rozdział 2, art. 7–19) i ich zapewnianie: producent, upoważniony przedstawiciel, importer, dystrybutor; dla usług — usługodawca (art. 2; rozdział 3, art. 23 i nast.).
-- Konsument może złożyć skargę na brak dostępności do importera, producenta, upoważnionego przedstawiciela albo usługodawcy; dystrybutor przekazuje skargę (art. 35 i nast.).
+- Wymagania dostępności (rozdział 2, art. 7–19) i ich zapewnianie: producent, upoważniony przedstawiciel, importer, dystrybutor; dla usług — usługodawca (art. 2; rozdział 3, art. 23 i nast.). Granice: zasadnicza zmiana właściwości albo nieproporcjonalne obciążenie — po udokumentowanej ocenie (art. 21).
+- Konsument może złożyć skargę na brak dostępności do importera, producenta, upoważnionego przedstawiciela albo usługodawcy; dystrybutor przekazuje skargę (art. 35). Odpowiedź w 30 dni, w sprawach szczególnie skomplikowanych do 60 dni od otrzymania skargi; przekroczenie terminu = skarga rozpatrzona zgodnie z żądaniem, realizacja do 6 miesięcy (art. 37 ust. 2–4).
 
 ## 3. Nadzór rynku (rozdział 5)
 
@@ -31,7 +31,7 @@ source_policy: "RZĄD 1 only"
 
 ## 4. Przejściowe
 
-- Umowy o usługi zawarte przed 28.06.2025 — mogą obowiązywać do wygaśnięcia, najpóźniej do 28.06.2030; usługodawca może do tej daty świadczyć usługi przy użyciu dotychczasowych produktów (art. 85).
+- Umowy o usługi zawarte przed 28.06.2025 — mogą obowiązywać do wygaśnięcia, najpóźniej do 28.06.2030; usługodawca może do tej daty świadczyć usługi przy użyciu dotychczasowych produktów (art. 85 ust. 1–2). Wyjątek: używane już terminale — do końca ekonomicznej użyteczności, najdłużej 20 lat od rozpoczęcia wykorzystywania (art. 85 ust. 3).
 - Pierwsze sprawozdanie Prezesa PFRON — do 31.03.2030 (art. 87).
 
 ## 5. Powiązania

@@ -20,9 +20,9 @@ source_policy: "RZĄD 1 only"
 | Wejście w życie samorządu gminnego | 27.05.1990 | art. 1, 40 |
 | Nabycie mienia przez gminy | mienie ogólnonarodowe rad narodowych i terenowych organów stopnia podstawowego, przedsiębiorstw i jednostek im podporządkowanych staje się mieniem gmin z mocy prawa, jeżeli dalsze przepisy nie stanowią inaczej | art. 5 |
 | Mienie służące zadaniom innych podmiotów; wyłączenia | reguły szczególne i katalog mienia niepodlegającego komunalizacji | art. 6–7, 11–12 |
-| Przedsiębiorstwa państwowe | organ założycielski | art. 8 |
+| Przedsiębiorstwa państwowe podległe organom stopnia podstawowego | stają się komunalnymi, zachowują osobowość prawną | art. 8 |
 | Prawa i obowiązki | przechodzą na gminy | art. 9 |
-| Dotychczasowe korzystanie | nienaruszone | art. 10 |
+| Korzystanie z mienia przez przedsiębiorstwa zagraniczne działające w Polsce | nienaruszone, na dotychczasowych zasadach | art. 10 |
 | Nieodpłatność, spisy inwentaryzacyjne | — | art. 16–17 |
 | Decyzje komunalizacyjne | wojewoda stwierdza nabycie z mocy prawa albo przekazuje mienie; odwołanie — Krajowa Komisja Uwłaszczeniowa | art. 18 |
 | Roszczenia cywilne | sąd powszechny | art. 19 |

@@ -26,7 +26,7 @@ source_policy: "RZĄD 1 only"
 - Postępowania w toku — według nowej ustawy; dokonane czynności pozostają w mocy (art. 9).
 - Sędziowie w trakcie kadencji (art. 10); Kancelaria i Biuro Służby Prawnej Trybunału w miejsce Biura (art. 11–14); regulamin i statuty (art. 15).
 - Przepisy o wyborze kandydatów na Prezesa TK i sędziego pełniącego obowiązki Prezesa (art. 16–18, 20–22).
-- Ogłoszenie wcześniejszych wyroków i rozstrzygnięć TK wydanych z naruszeniem ustaw o TK z 2015 i 2016 r. — po zarządzeniu sędziego pełniącego obowiązki Prezesa, z wyjątkami (art. 19).
+- Ogłoszenie wcześniejszych rozstrzygnięć TK wydanych z naruszeniem ustaw o TK z 2015 i 2016 r. — po zarządzeniu Prezesa TK albo sędziego pełniącego obowiązki Prezesa; rozstrzygnięcia dotyczące aktów, które utraciły moc, także się ogłasza, z zaznaczeniem tej okoliczności (art. 19 w brzmieniu 2018/849).
 
 Uwaga: Ocena konstytucyjności i skutków tych przepisów, w tym ich oceny w orzecznictwie ETPC i TSUE, wymaga osobnego researchu źródłowego (`orzeczenia-sadowe-v2`, DR-14) — moduł opisuje tylko treść ustawy.
 

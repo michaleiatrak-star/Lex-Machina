@@ -1,6 +1,6 @@
 ---
 name: prawo-polskie-v2
-version: "6.197"
+version: "6.198"
 type: domain-router
 status: production
 compatibility: "live_web_lookup, cross_skill_file_read"
@@ -11,7 +11,8 @@ dependencies:
     - prawo-polskie-moduly-v1  # 2026-12-16: druga część warstwy PL (moduły kluczy JUR:)
   # 2026-09-27e: jawna zależność (każdy skill systemu korzysta z `shared`); pole czytane przy imporcie z marketplace
 changelog: |
-  Wersja bieżąca: 6.197 (2026-12-23): Te same bledy w innych modulach: oplata za opinie zabezpieczajaca, obwieszczenie refundacyjne co 3 miesiace, wycofany projekt AILD, adres EUREKA; T59: rejestr przy sciezce wzglednej
+  Wersja bieżąca: 6.198 (2026-12-23): inspekcja 155 modułów i map z ELI 2026-12-23: poprawki terminów, kar, właściwości, organów, numerów t.j.
+  6.197 (2026-12-23): Te same bledy w innych modulach: oplata za opinie zabezpieczajaca, obwieszczenie refundacyjne co 3 miesiace, wycofany projekt AILD, adres EUREKA; T59: rejestr przy sciezce wzglednej
   6.196 (2026-12-23): Inspekcja 68 najstarszych modulow DR: terminy, organy, kary, progi i numery pomocowe porownane z ELI/EUR-Lex 2026-12-23; T28: 4 nowe wzorce
   6.195 (2026-12-22): Kontrola treści z ELI (W-9), test różnicowy artykułów przy zmianie t.j. (W-10), kontrola odwrotna; poprawki treści i brakujące wiersze aktów w modułach
   6.194 (2026-12-22): Orzeczenia SN przez API repozytorium SN (konektor sn 1.8.0): bez weryfikacji czlowieka, wiersze tekstu w kolejnosci strony
@@ -24,7 +25,6 @@ changelog: |
   6.187 (2026-12-22): Profesjonalna rejestracja pojazdów (PRD art. 80s–80zf) w mod-PRD-rejestracja-pojazdow; druk 3400; projekty ustaw zatwierdzone 2026-12-22 (ELI, API Sejmu); szybsze check_procedowane.py
   6.186 (2026-12-22): Nowy moduł dr-09/mod-PRD-rejestracja-pojazdow; check_nowelizacje.py: nowelizacje aktów bez t.j. i dalsze etapy wejścia w życie (T58); uzupełnione nagłówki i rejestr zmian (ELI 2026-12-22)
   6.185 (2026-12-22): PROJEKTY-W-TOKU i ZMIANY-OD-AKTUALIZACJI: poprawione statusy; REJESTR-ZMIAN-W-CZASIE (2026/1656, 2026/1744 art. 2); migawki 2026-12-22
-  6.184 (2026-12-22): REJESTR-ZMIAN-W-CZASIE C: 2026/1733, 1742, 1744, 1745; KOREKTY-ELI: 2026/1733 od 2027-06-19; KATALOG-TJ bez rozporządzeń zastąpionych nowym aktem
 ---
 
 > **Universal runtime:** przed wykonaniem zastosuj kanoniczny `shared/UNIVERSAL-RUNTIME-ADAPTER.md` z osobnego skilla `shared`. Lokalna sekcja adaptera poniżej jedynie go doprecyzowuje.

@@ -65,7 +65,9 @@ Art. 4 przewiduje okres wyczekiwania:
 z ustawowymi wyjątkami, które trzeba sprawdzić dla konkretnej osoby.
 
 Art. 8: podstawowy okres zasiłkowy wynosi 182 dni, a w przypadkach wskazanych
-w ustawie — do 270 dni. Przy liczeniu okresu uruchom aktualne art. 8–9,
+w ustawie (gruźlica, ciąża) — do 270 dni. Po ustaniu tytułu ubezpieczenia
+zasiłek przysługuje najwyżej 91 dni, z wyjątkami dla gruźlicy, ciąży i dawców
+(art. 8 ust. 2). Przy liczeniu okresu uruchom aktualne art. 8–9,
 bo zasady sumowania okresów choroby są materialnie istotne.
 
 Art. 11: standardowo zasiłek chorobowy wynosi 80% podstawy, a ustawa
@@ -108,7 +110,9 @@ nie wywodź jednego z drugiego bez odczytu KP.
 Art. 18: świadczenie przysługuje po wyczerpaniu zasiłku chorobowego, gdy
 ubezpieczony nadal jest niezdolny do pracy, a dalsze leczenie lub rehabilitacja
 rokują odzyskanie zdolności do pracy. Maksymalny okres to 12 miesięcy.
-Pełne wyłączenia i tryb orzeczniczy wymagają odczytu art. 18–22.
+Pełne wyłączenia i tryb orzeczniczy wymagają odczytu art. 18–22. Od 1.01.2027
+orzeczenie lekarza orzecznika wydaje się w trybie ustawy o systemie ubezpieczeń
+społecznych (nowe brzmienie art. 18 ust. 3, uchylone ust. 4–6).
 
 ## 6. Zasiłek macierzyński — Rozdział 6
 

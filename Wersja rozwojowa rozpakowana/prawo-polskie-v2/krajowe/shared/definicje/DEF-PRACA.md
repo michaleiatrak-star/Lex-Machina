@@ -333,7 +333,7 @@ FORMA PISEMNA UMOWY (art. 29 §2 KP — stanowisko MRPiPS, INT7.nsf/4C1435A0):
   (zmiana 2014 — projekt druk nr 2180).
   Brak potwierdzenia → wykroczenie pracodawcy (art. 281 pkt 2 KP):
     grzywna od 1 000 zł do 30 000 zł
-  ⚠️ Weryfikuj aktualne kwoty: ELI (RZĄD 1) → KP Dz.U. 2025 poz. 277 art. 29, 281
+  ⚠️ Weryfikuj aktualne kwoty: ELI (RZĄD 1) → KP Dz.U. 2026 poz. 1245 art. 29, 281
 
 POTWIERDZENIE PRZED DOPUSZCZENIEM DO PRACY:
   Ministerstwo: wymóg potwierdzenia ma nastąpić PRZED DOPUSZCZENIEM do pracy (nie w dniu

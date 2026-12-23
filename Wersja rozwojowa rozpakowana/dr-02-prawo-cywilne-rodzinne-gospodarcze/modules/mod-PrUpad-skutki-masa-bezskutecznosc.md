@@ -16,7 +16,7 @@
 ```
 □ Data upadłości (= data wydania postanowienia, art. 52) i data obwieszczenia w KRZ
 □ Data złożenia wniosku o ogłoszenie upadłości — od niej liczą się okresy „wstecz”
-  (art. 116, 124–130); przy wcześniejszej restrukturyzacji → art. 131a
+  (art. 116, 124–130); przy wcześniejszej restrukturyzacji → art. 131a (tylko okresy z art. 127–130)
 □ Upadły: osoba fizyczna (utrzymywane osoby, mieszkanie) / spółka / uczestnik systemu płatności
 □ Majątek: spis (art. 69); rzeczy w posiadaniu upadłego; mienie cudze (wyłączenia)
 □ Umowy w toku: wzajemne niewykonane, najem/dzierżawa, leasing, kredyt, zlecenie, agencja,

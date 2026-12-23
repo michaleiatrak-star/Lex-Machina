@@ -144,18 +144,19 @@ dane Europolu], adwokaci-kmp.pl [sierpień 2025], csp.edu.pl
 ```
 Świadek koronny — odrębna ustawa (nie KK) — całkowite zwolnienie z
   odpowiedzialności karnej w zamian za ujawnienie istotnych informacji
-  o grupie/związku; wąski zakres zastosowania, decyzja prokuratora
-  generalnego — sprawdź aktualny tekst ustawy w ELI (RZĄD 1), nie cytuj z pamięci.
-Mały świadek koronny (art. 60 §3-4 KK) — nadzwyczajne złagodzenie kary
+  o grupie/związku; wąski zakres zastosowania, postanowienie sądu
+  okręgowego na wniosek prokuratora za zgodą Prokuratora Generalnego lub jego zastępcy (art. 5) — sprawdź aktualny tekst ustawy w ELI (RZĄD 1), nie cytuj z pamięci.
+Mały świadek koronny (art. 60 §3-4 KK) — na wniosek prokuratora nadzwyczajne złagodzenie kary
+  (§ 3 — obligatoryjne, § 4 — fakultatywne)
   (nie pełne zwolnienie) w zamian za ujawnienie informacji organom
   ścigania — dostępny szerzej niż "duży" świadek koronny.
 Rozszerzona konfiskata (art. 45 §2 KK) — domniemanie, że mienie objęte we władanie
   w okresie 5 LAT przed czynem (do wyroku) pochodzi z przestępstwa, chyba że sprawca lub
-  zainteresowany obali domniemanie. Warunek: korzyść znacznej wartości ALBO przestępstwo
-  zagrożone karą o górnej granicy co najmniej 5 lat, ALBO popełnione w grupie/związku.
+  zainteresowany obali domniemanie. Warunek: korzyść znacznej wartości ALBO przestępstwo,
+  z którego została lub mogła zostać osiągnięta korzyść majątkowa, zagrożone karą o górnej granicy co najmniej 5 lat, ALBO popełnione w grupie/związku.
 Przepadek przedsiębiorstwa (art. 44a KK) — fakultatywny, gdy sprawca osiągnął korzyść
   ZNACZNEJ WARTOŚCI, a przedsiębiorstwo służyło do przestępstwa lub ukrycia korzyści;
-  także przedsiębiorstwo niestanowiące własności sprawcy (§ 2).
+  także przedsiębiorstwo osoby fizycznej niestanowiące własności sprawcy, gdy jego właściciel tego chciał lub się na to godził (§ 2).
 ```
 
 ---
@@ -185,7 +186,8 @@ NAJCIĘŻSZY — Art. 119 KK (poza Rozdz. XXXII, ale tematycznie powiązany):
       nawoływanie do nienawiści na tle różnic narodowościowych/
       etnicznych/rasowych/wyznaniowych/bezwyznaniowości
       → do 3 lat pozbawienia wolności
-  §1a: propagowanie ideologii nawołującej do PRZEMOCY w celu wpływania
+  §1a: publiczne propagowanie ideologii nazistowskiej, komunistycznej, faszystowskiej
+      lub nawołującej do użycia PRZEMOCY w celu wpływania
       na życie polityczne/społeczne → ta sama kara
   §2: produkcja, utrwalanie, posiadanie, rozpowszechnianie nośników z ww. treścią/symboliką
       w celu rozpowszechniania → TA SAMA KARA co § 1 (do 3 lat)
@@ -208,8 +210,8 @@ narodowościowym, etnicznym, rasowym, wyznaniowym/bezwyznaniowości
 (oraz art. 119: dodatkowo politycznym). **NIE obejmują orientacji
 seksualnej, płci, niepełnosprawności ani innych cech** — potwierdzone
 wprost w literaturze (mowanienawisci.info): osoba znieważona z powodu
-orientacji seksualnej może dochodzić ochrony WYŁĄCZNIE z art. 212 KK
-(zniesławienie, tryb PRYWATNOSKARGOWY — zasadnicza różnica proceduralna
+orientacji seksualnej może dochodzić ochrony z art. 216 KK (zniewaga) albo art. 212 KK
+(zniesławienie), oba w trybie PRYWATNOSKARGOWYM (zasadnicza różnica proceduralna
 względem art. 257, ścigane z urzędu).
 
 ### Tryb ścigania i różnica względem zwykłej zniewagi/zniesławienia
@@ -218,7 +220,7 @@ względem art. 257, ścigane z urzędu).
 |---|---|---|
 | Art. 256/257 KK | **Z URZĘDU** | ochrona zbiorowości/grupy chronionej cechy |
 | Art. 216 KK (zniewaga zwykła) | Prywatnoskargowy | brak elementu dyskryminacyjnego |
-| Art. 212 KK (zniesławienie) | Prywatnoskargowy | jedyna droga dla cech spoza zamkniętego katalogu (np. orientacja seksualna) |
+| Art. 212 KK (zniesławienie) | Prywatnoskargowy | obok art. 216 droga dla cech spoza zamkniętego katalogu (np. orientacja seksualna) |
 
 ### Checklist kwalifikacji
 
@@ -227,7 +229,7 @@ START: Czy wypowiedź/zachowanie dotyczy narodowości/etniczności/rasy/
        wyznania (lub bezwyznaniowości)?
 │
 ├─ NIE (dotyczy orientacji seksualnej, płci, niepełnosprawności i in.)
-│  → poza zakresem art. 256/257 → rozważ WYŁĄCZNIE art. 212 KK
+│  → poza zakresem art. 256/257 → rozważ art. 212 KK
 │    (zniesławienie, prywatnoskargowe) lub art. 216 KK (zniewaga)
 │
 └─ TAK → KROK 2: Czy doszło do PRZEMOCY lub GROŹBY BEZPRAWNEJ (nie tylko
@@ -316,7 +318,9 @@ Od **2 sierpnia 2026 r.** obowiązują wymogi przejrzystości wynikające z
 unijnego AI Act — treści wygenerowane/zmanipulowane przez AI (obraz,
 dźwięk, wideo) muszą być OZNACZONE jako takie. **Deepfake NIE STAJE SIĘ
 przez to automatycznie nielegalny** — to obowiązek oznaczenia, nie zakaz
-tworzenia. Naruszenie tego obowiązku oznakowania rodzi odpowiedzialność
+tworzenia. Wyjątek od 2.12.2026: zakazane jest wykorzystywanie AI do generowania realistycznych materiałów
+intymnych lub seksualnych z możliwą do zidentyfikowania osobą bez jej zgody (art. 5 ust. 1 lit. ba AI Act)
+oraz materiałów z lit. bb (dyrektywa 2011/93/UE). Naruszenie tego obowiązku oznakowania rodzi odpowiedzialność
 NA GRUNCIE AI Act (reżim odrębny od KK, administracyjny/regulacyjny) —
 nie zastępuje kwalifikacji karnej z mapy powyżej, gdy treść posłużyła do
 popełnienia klasycznego przestępstwa.
@@ -329,7 +333,7 @@ wprost kolidowałoby z konstytucyjnie chronioną wolnością wypowiedzi (art.
 
 ### Ochrona cywilnoprawna (równolegle do karnej)
 
-Art. 23-24 oraz art. 44 KC — naruszenie wizerunku, czci lub prywatności
+Art. 23-24 oraz art. 448 KC — naruszenie wizerunku, czci lub prywatności
 osoby przedstawionej w deepfake'u → podstawa do żądania zaniechania
 naruszeń, usunięcia treści lub zadośćuczynienia — DOSTĘPNA RÓWNOLEGLE
 z odpowiedzialnością karną, nie zamiast niej.

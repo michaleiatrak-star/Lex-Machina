@@ -32,7 +32,7 @@ przepisy 2025/1847 z odroczonym terminem (20.09.2026) i 2025/1673
 Istniejące moduły pozwolenia/zgłoszenia, samowoli i utrzymania obiektów
 pozostają pierwszeństwem. Ten plik uzupełnia wcześniej puste rozdziały.
 
-## 2. Samodzielne funkcje techniczne — art. 12–12b
+## 2. Samodzielne funkcje techniczne — art. 12–12a
 
 Przy projektancie/kierowniku/inspektorze ustal:
 - rodzaj samodzielnej funkcji technicznej;
@@ -118,7 +118,7 @@ Następnie ustal szczebel i właściwość rzeczową/miejscową. Nie traktuj sta
 wojewody, PINB i WINB jako organów zamiennych. Środek zaskarżenia zależy od
 organu wydającego akt i ustawy.
 
-## 9. Odpowiedzialność zawodowa — art. 95–103
+## 9. Odpowiedzialność zawodowa — art. 95–101
 
 Ustal:
 - czy osoba wykonuje samodzielną funkcję techniczną;

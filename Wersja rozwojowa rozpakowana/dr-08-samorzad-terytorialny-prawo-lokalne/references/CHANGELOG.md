@@ -1,5 +1,6 @@
 # CHANGELOG — dr-08-samorzad-terytorialny-prawo-lokalne
 
+- 3.50 (2026-12-23): inspekcja 155 modułów i map z ELI 2026-12-23: poprawki terminów, kar, właściwości, organów, numerów t.j.
 - 3.49 (2026-12-23): Inspekcja kolejnych 75 najstarszych modulow DR: korekty z ELI (KK, KW, KP, KPA, PrFarm, cudzoziemcy, compliance)
 - 3.48 (2026-12-23): Inspekcja 68 najstarszych modulow DR: terminy, organy, kary, progi i numery pomocowe porownane z ELI/EUR-Lex 2026-12-23; T28: 4 nowe wzorce
 - 3.47 (2026-12-22): Kontrola treści z ELI (W-9), test różnicowy artykułów przy zmianie t.j. (W-10), kontrola odwrotna; poprawki treści i brakujące wiersze aktów w modułach

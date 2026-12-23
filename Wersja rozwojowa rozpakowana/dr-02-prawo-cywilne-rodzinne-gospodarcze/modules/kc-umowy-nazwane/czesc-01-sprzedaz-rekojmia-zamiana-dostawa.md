@@ -30,7 +30,7 @@ Sprzedaż konsumencka (niezgodność towaru z umową, UPK) → `mod-KC-konsumenc
 | art. 556, 556¹ § 1 | wada = niezgodność z umową: brak właściwości (cel, zapewnienie, próbka/wzór, cel zgłoszony), stan niezupełny |
 | art. 556¹ § 3 | wadą jest także nieprawidłowy montaż/uruchomienie przez sprzedawcę lub według jego instrukcji |
 | art. 556³ | wada prawna: własność lub prawo osoby trzeciej, ograniczenie z decyzji/orzeczenia; przy prawie — jego nieistnienie |
-| art. 556⁴, 556⁵ | **przedsiębiorca – osoba fizyczna** z umową bez charakteru zawodowego (wg przedmiotu działalności w CEIDG): ochrona konsumencka, bez art. 563 i 567 § 2; § 2 obu przepisów — oświadczenie o (braku) charakteru zawodowego najpóźniej przy zawarciu (od 27.11.2025) |
+| art. 556⁴, 556⁵ | **przedsiębiorca – osoba fizyczna** z umową bez charakteru zawodowego (wg przedmiotu działalności w CEIDG): ochrona konsumencka z wyjątkiem art. 558 § 1 zd. 2 (rękojmię można umownie ograniczyć lub wyłączyć), bez art. 563 i 567 § 2; § 2 obu przepisów — oświadczenie o (braku) charakteru zawodowego najpóźniej przy zawarciu (od 27.11.2025) |
 | art. 557 § 1 | brak rękojmi, gdy kupujący wiedział o wadzie przy zawarciu |
 | art. 558 § 1 | B2B: rękojmię można rozszerzyć, ograniczyć lub wyłączyć; wobec konsumenta tylko w przepisach szczególnych |
 | art. 558 § 2 | wyłączenie/ograniczenie bezskuteczne, gdy sprzedawca podstępnie zataił wadę |
@@ -40,7 +40,7 @@ Sprzedaż konsumencka (niezgodność towaru z umową, UPK) → `mod-KC-konsumenc
 | art. 563 | **B2B: obowiązek zbadania rzeczy i niezwłocznego zawiadomienia o wadzie** — inaczej utrata uprawnień; wystarczy wysłanie zawiadomienia przed upływem terminu (§ 2) |
 | art. 564 | brak utraty uprawnień, gdy sprzedawca wiedział o wadzie albo zapewnił, że wad nie ma |
 | art. 566 | odszkodowanie przy odstąpieniu/obniżeniu: szkoda z zawarcia umowy w nieświadomości wady (ujemny interes) |
-| art. 567 § 2 | B2B: kupujący sprzedaje rzecz z należytą starannością przy zwłoce sprzedawcy z odbiorem, gdy interes sprzedawcy tego wymaga |
+| art. 567 § 2 | B2B: przy niebezpieczeństwie pogorszenia rzeczy kupujący może, a gdy interes sprzedawcy tego wymaga — musi sprzedać rzecz z należytą starannością; może też odesłać ją na koszt sprzedawcy |
 | art. 568 § 1 | wada stwierdzona w 2 lata (nieruchomość 5 lat) od wydania |
 | art. 568 § 2–3 | wymiana/naprawa: przedawnienie 1 rok od stwierdzenia wady; w tych terminach oświadczenie o odstąpieniu/obniżeniu |
 | art. 568 § 4–5 | zawieszenie terminów na czas postępowania sądowego, polubownego, mediacji |

@@ -128,7 +128,7 @@ art. 22a Niepodpisanie protokołu w 14 dni → art. 13 i 13a odpowiednio.
 ## 6. ORGANY I NADZÓR (art. 31–42)
 - Organy: **Rada Nadzorcza** i **Prezes KZN**; obsługa — **Biuro KZN** (art. 31 ust. 1–2). Nadzór: **minister właściwy do spraw rozwoju regionalnego** (żądanie dokumentów i wyjaśnień, termin ≥ 14 dni — art. 31 ust. 3–5).
 - **RN — 8 członków**: 1 min. budownictwa/mieszkalnictwa, 4 min. rozwoju regionalnego, 1 MF, 1 min. rozwoju wsi, 1 MON; powołuje i odwołuje minister rozwoju regionalnego; przewodniczący — spośród jego przedstawicieli (art. 32 ust. 1–7).
-- Zadania RN (art. 33): strategia, program gospodarowania Zasobem (publikowany w BIP — ust. 2), opinia planu i sprawozdań, zgody do progów (zob. tabela), wybór biegłego rewidenta, nabór Prezesa. RN **uchyla decyzje Prezesa** sprzeczne z prawem, statutem lub strategią — nie dot. decyzji o karach pieniężnych (art. 34).
+- Zadania RN (art. 33): strategia, program gospodarowania Zasobem (publikowany w BIP — ust. 2), opinia planu i sprawozdań, zgody do progów (zob. tabela), wybór firmy audytorskiej, nabór Prezesa. RN **uchyla decyzje Prezesa** sprzeczne z prawem, statutem lub strategią — nie dot. decyzji o karach pieniężnych (art. 34).
 - **Prezes KZN**: powołuje minister spośród wyłonionych w otwartym naborze (RN przedstawia ≤ 3 kandydatów — art. 37 ust. 8); stosunek pracy z powołania (art. 36); wymogi (art. 37 ust. 1): magister, obywatelstwo PL, pełnia praw publicznych, niekaralność za umyślne przestępstwo/przestępstwo skarbowe, 6 lat stażu w tym 3 kierownicze; zakaz łączenia z administracją, mandatem posła/senatora/radnego (art. 37 ust. 14); ≤ 2 zastępców (art. 39 ust. 2). Reprezentuje KZN (art. 39 ust. 1); czynności majątkowe — Prezes lub pełnomocnik (art. 40 ust. 1).
 - ⛔ **Czynność prawna dotycząca nieruchomości z Zasobu dokonana niezgodnie z ustawą — nieważna z mocy ustawy** (art. 40 ust. 2). ⇒ przy due diligence sprawdź zgody RN/ministra i tryb przetargowy.
 
@@ -139,7 +139,7 @@ art. 22a Niepodpisanie protokołu w 14 dni → art. 13 i 13a odpowiednio.
 | zbycie nieruchomości z Zasobu | ≤ 4 000 000 zł (art. 33 ust. 1 pkt 5) | > 4 000 000 zł (art. 35 pkt 2); przy przetargu — przed ogłoszeniem (art. 53 ust. 2) |
 | nieodpłatne przekazanie (art. 52) | ≤ 2 000 000 zł (art. 33 ust. 1 pkt 5a) | > 2 000 000 zł (art. 35 pkt 3) |
 | kredyty i pożyczki | ≤ 4 000 000 zł (art. 33 ust. 1 pkt 7 lit. a) | > 4 000 000 zł (art. 35 pkt 1) |
-| hipoteka na Zasobie | ≤ 4 000 000 zł (art. 33 ust. 1 pkt 7 lit. c) | > 4 000 000 zł (art. 35 pkt 4) |
+| hipoteka na Zasobie (próg = wartość nieruchomości) | ≤ 4 000 000 zł (art. 33 ust. 1 pkt 7 lit. c) | > 4 000 000 zł (art. 35 pkt 4) |
 | „lokal za grunt" (art. 51 ust. 1 pkt 3a) | — | > 2 000 000 zł (art. 35 pkt 2a) |
 | inna czynność niż zbycie | RN (art. 33 ust. 1 pkt 7 lit. b) | — |
 

@@ -192,7 +192,7 @@
 - Bank i SKOK: wniosek tylko KNF/BFG; wierzyciel nie ma legitymacji (426 ust. 2, 441a ust. 1). Ubezpieczyciel: tylko dłużnik lub KNF (471).
 - W banku brak zabezpieczenia z art. 38–43 (426 ust. 3) i pre-packu (437 ust. 4).
 - Kategorie art. 440 zastępują art. 342; koszty przymusowej restrukturyzacji idą po kosztach postępowania (440 ust. 3); BFG bez zgłoszenia (440 ust. 4).
-- Art. 440 ust. 2 pkt 1 — brzmienie od 31.03.2026 (DU/2026/340); dla planów sprzed tej daty sprawdź przepisy przejściowe.
+- Art. 440 ust. 2 pkt 1 — brzmienie od 31.03.2026 (DU/2026/340); do postępowań upadłościowych wszczętych i niezakończonych przed tą datą stosuje się brzmienie dotychczasowe (art. 9 DU/2026/340: w kat. I składki na ubezpieczenia społeczne za 3 ostatnie lata przed ogłoszeniem).
 - Masy osobne (442, 477, 477¹, 488) nie mieszają się z masą ogólną; niedobór idzie do planu ogólnego (449, 478 ust. 2, 490).
 - Potrącenie z masą listów zastawnych zakazane (442a) — wyjątki tylko dla pochodnych z art. 18a, systemów płatności i zabezpieczeń finansowych.
 - Instytucja kredytowa z UE: brak jurysdykcji polskiej i brak postępowania wtórnego (453); uznanie z mocy prawa (454).

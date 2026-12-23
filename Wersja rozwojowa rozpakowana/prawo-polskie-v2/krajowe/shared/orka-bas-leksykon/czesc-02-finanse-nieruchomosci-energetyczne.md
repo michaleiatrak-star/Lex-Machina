@@ -119,7 +119,7 @@ Podstawa: ustawa o lasach (Dz.U. 2026 poz. 663 t.j.) + prawo budowlane
 ### BAS-115 — Wolnostojące ogniwa fotowoltaiczne
 ```
 Weryfikacja: interpelacje ORKA2 + ustawa Prawo budowlane (Dz.U. 2026 poz. 524 t.j.)
-Status prawny (zweryfikowany online — Dz.U. 2024 poz. 1310 ze zm.):
+Status prawny (Prawo budowlane, t.j. Dz.U. 2026 poz. 524):
   Instalacja OZE na gruncie ≤ 150 kW: zgłoszenie (nie pozwolenie na budowę)
   Instalacja > 150 kW: pozwolenie na budowę
   Ogniwa PV na dachu lub ścianie budynku: nie są oddzielnym obiektem budowlanym

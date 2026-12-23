@@ -8,7 +8,7 @@
 **Status:** moduł klasy kancelaryjnej — DR-02. **CZĘŚĆ 2** modułu `mod-KC-spadki.md`.
 
 **Zakres:** zachowek (art. 991-1011 KC), dział spadku (art. 1035-1046 KC + art. 680-689 KPC),
-zapis zwykły i windykacyjny (art. 968-981¹⁶), polecenie testamentowe (art. 982-985),
+zapis zwykły i windykacyjny (art. 968-981⁶), polecenie testamentowe (art. 982-985),
 wykonawca testamentu (art. 986-990), wydziedziczenie (art. 1008-1010),
 niegodność dziedziczenia (art. 928-930).
 
@@ -51,14 +51,17 @@ Zaliczenie darowizn: darowizny na rzecz uprawnionego zmniejszają zachowek
 
 ```
 Umowny: między wszystkimi spadkobiercami — forma dowolna
-  (nieruchomość → akt notarialny)
+  (nieruchomość → akt notarialny; przedsiębiorstwo → forma pisemna z podpisami
+  notarialnie poświadczonymi, a gdy obejmuje nieruchomość albo jest objęte
+  zarządem sukcesyjnym → akt notarialny)
 
 Sądowy: na wniosek spadkobiercy gdy brak zgody
   → sąd rejonowy → postępowanie nieprocesowe
 
 Wniosek o stwierdzenie nabycia spadku (lub akt poświadczenia dziedziczenia u notariusza)
-  → konieczne przed działem
-  → wniosek do sądu ostatniego miejsca zamieszkania spadkodawcy
+  → przed działem albo w toku postępowania działowego (art. 681 KPC)
+  → wniosek do sądu ostatniego miejsca zwykłego pobytu spadkodawcy (art. 628 KPC; gdy nie da się
+    ustalić — sąd miejsca majątku, w braku — SR dla m.st. Warszawy)
 ```
 
 ✅ **ZWERYFIKOWANE, 6+ zgodnych źródeł** (e-prawnik.pl, lexlege.pl,
@@ -155,7 +158,7 @@ Art. 689 [Połączenie działu ze zniesieniem współwłasności] — jeżeli ma
 
 ---
 
-## ⭐ ZAPIS ZWYKŁY I ZAPIS WINDYKACYJNY (art. 968-981¹⁶ KC, dodane 2026-07-19)
+## ⭐ ZAPIS ZWYKŁY I ZAPIS WINDYKACYJNY (art. 968-981⁶ KC, dodane 2026-07-19)
 
 ```
 ZAPIS ZWYKŁY (art. 968-981):
@@ -191,7 +194,9 @@ ZAPIS WINDYKACYJNY (art. 981¹-981⁶, wprowadzony 2011 r.):
   □ WARUNEK/TERMIN zastrzeżony przy zapisie windykacyjnym → UWAŻA SIĘ
     ZA NIEISTNIEJĄCY, CHYBA że z treści testamentu wynika, że bez tego
     zastrzeżenia zapis w ogóle nie zostałby uczyniony — wtedy CAŁY
-    zapis jest NIEWAŻNY (art. 981³ KC)
+    zapis jest NIEWAŻNY jako windykacyjny, ale wywołuje skutki ZAPISU ZWYKŁEGO pod
+    warunkiem lub z terminem, chyba że co innego wynika z testamentu lub okoliczności
+    (art. 981³ KC; nie dotyczy warunku/terminu ziszczonego przed otwarciem spadku)
   □ Stosuje się ODPOWIEDNIO przepisy o powołaniu spadkobiercy, przyjęciu/
     odrzuceniu, zdolności do dziedziczenia i NIEGODNOŚCI
 
@@ -232,8 +237,8 @@ cel społeczny — bez czynienia nikogo "wierzycielem" w prawnym sensie.
 ```
 □ Spadkodawca MOŻE w testamencie POWOŁAĆ wykonawcę/wykonawców testamentu
 □ ROLA: zarządza majątkiem spadkowym, spłaca długi spadkowe, wykonuje
-  zapisy i polecenia, dzieli spadek między spadkobierców zgodnie z wolą
-  spadkodawcy lub przepisami ustawy — pełni funkcję NIEZALEŻNĄ od
+  zapisy i polecenia, wydaje spadkobiercom majątek spadkowy zgodnie z wolą
+  spadkodawcy i ustawą, najpóźniej niezwłocznie po dziale spadku (działu sam nie dokonuje) — pełni funkcję NIEZALEŻNĄ od
   spadkobierców, chroniącą realizację WOLI ZMARŁEGO
 □ Szczególnie PRZYDATNE przy: skonfliktowanych spadkobiercach, złożonym
   majątku (firma, gospodarstwo rolne), potrzebie CZASOWEGO zarządzania
@@ -341,8 +346,8 @@ niżej), BEZ wyjaśnienia SAMEJ instytucji
     dowiedział SIĘ o przyczynie NIEGODNOŚCI, NIE później niż
     **3 LATA** od OTWARCIA spadku — PO upływie — POWÓDZTWO
     niedopuszczalne
-  → Pozew DO sądu WŁAŚCIWEGO dla OSTATNIEGO miejsca zamieszkania
-    spadkodawcy
+  → Pozew DO sądu WŁAŚCIWEGO dla OSTATNIEGO miejsca ZWYKŁEGO POBYTU
+    spadkodawcy (art. 39 KPC, właściwość wyłączna)
   → DOWODY: prawomocne wyroki KARNE, dokumenty, korespondencja,
     zeznania ŚWIADKÓW, dokumentacja MEDYCZNA — sąd OCENIA zarówno
     fakt POPEŁNIENIA czynu, JAK i JEGO ciężar GATUNKOWY

@@ -50,8 +50,9 @@ JAK POWAŻNY JEST USZCZERBEK?
 │
 ├─ Naruszenie czynności ciała / rozstrój zdrowia DO 7 DNI
 │   └─ → ART. 157 §2 KK — LEKKI USZCZERBEK
-│        Kara: grzywna / ograniczenie wolności / do 1 roku PW
-│        Tryb: prywatnoskargowy
+│        Kara: grzywna / ograniczenie wolności / do 2 lat PW
+│        Tryb: prywatnoskargowy, chyba że pokrzywdzonym jest osoba najbliższa
+│        zamieszkująca wspólnie ze sprawcą (art. 157 §4 KK)
 │
 ├─ Naruszenie czynności ciała / rozstrój zdrowia POWYŻEJ 7 DNI
 │   └─ → ART. 157 §1 KK — ŚREDNI USZCZERBEK
@@ -111,7 +112,7 @@ START: Czy sprawca umyślnie (zamiar bezpośredni LUB ewentualny) pozbawił
     ├─ TYPY KWALIFIKOWANE (surowsze):
     │   ├─ ART. 148 §2 KK — szczególne okrucieństwo / w związku z wzięciem
     │   │   zakładnika, zgwałceniem albo rozbojem / motywacja zasługująca
-    │   │   na szczególne potępienie / użycie broni palnej lub materiałów
+    │   │   na szczególne potępienie / użycie materiałów
     │   │   wybuchowych → nie krócej niż 15 lat albo dożywocie (⚠️weryfikuj)
     │   └─ ART. 148 §3 KK — zabicie jednym czynem >1 osoby / sprawca
     │       wcześniej prawomocnie skazany za zabójstwo / zabójstwo
@@ -153,7 +154,7 @@ osoby wzajemnie się atakowały bez podziału na ofiarę/napastnika?
 │  (art. 217)
 │
 ├─ Narażenie na niebezpieczeństwo utraty życia LUB skutek z art. 156 §1
-│  (ciężki uszczerbek) lub art. 157 §1 (średni/lekki uszczerbek)
+│  (ciężki uszczerbek) lub art. 157 §1 (średni uszczerbek)
 │   → ART. 158 §1 KK — od 3 miesięcy do 5 lat
 │   ⚠️ Karalny jest sam UDZIAŁ w zdarzeniu — NIE trzeba dowieść, kto
 │   zadał decydujący cios; wystarczy świadomy, czynny udział, jeśli
@@ -163,8 +164,8 @@ osoby wzajemnie się atakowały bez podziału na ofiarę/napastnika?
 │   → ART. 158 §2 KK — od 1 roku do 10 lat
 │
 ├─ Następstwem jest ŚMIERĆ człowieka
-│   → ART. 158 §3 KK — od 2 do 15 lat (jedna z najsurowiej karanych
-│     zbrodni nie będących zabójstwem)
+│   → ART. 158 §3 KK — od 2 do 15 lat (występek, nie zbrodnia — dolna
+│     granica poniżej 3 lat, art. 7 §2 KK)
 │
 └─ UŻYCIE broni palnej, noża lub INNEGO PODOBNIE NIEBEZPIECZNEGO
    PRZEDMIOTU podczas bójki/pobicia (orzecznictwo: również pies rasy

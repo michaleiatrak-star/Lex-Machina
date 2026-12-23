@@ -49,24 +49,36 @@ najbardziej pułapkowy przepis rozdziału.
   pkt 2) odroczyć lub rozłożyć na raty zapłatę ZALEGŁOŚCI PODATKOWEJ wraz
          z odsetkami za zwłokę, albo odsetki od nieuregulowanych w terminie
          zaliczek na podatek
-  pkt 3) UMORZYĆ w całości lub w części: zaległości podatkowe, odsetki za
-         zwłokę lub opłatę prolongacyjną
+  pkt 3) UMORZYĆ w całości albo w części: PODATEK (od 1.10.2026, Dz.U.
+         2026 poz. 846), zaległość podatkową, odsetki za zwłokę lub
+         opłatę prolongacyjną
 
 ⭐⭐⭐ PIERWSZA PUŁAPKA — CO MOŻNA UMORZYĆ, A CZEGO NIE:
   - odroczenie i raty: dotyczą ZARÓWNO podatku niewymagalnego (pkt 1),
     JAK I zaległości (pkt 2)
-  - UMORZENIE (pkt 3): dotyczy WYŁĄCZNIE ZALEGŁOŚCI, odsetek i opłaty
-    prolongacyjnej — ⛔ NIE MOŻNA umorzyć podatku, którego termin
-    płatności jeszcze NIE UPŁYNĄŁ. Wniosek o „umorzenie podatku" złożony
-    przed terminem płatności jest przedwczesny; prawidłowy wniosek w tej
-    fazie to odroczenie albo raty (pkt 1). To najczęstszy błąd formalny
-    wniosków sporządzanych bez pełnomocnika.
+  - UMORZENIE (pkt 3): od 1.10.2026 obejmuje TAKŻE PODATEK (przed
+    terminem płatności), obok zaległości, odsetek i opłaty
+    prolongacyjnej. Do 30.09.2026 dotyczyło WYŁĄCZNIE zaległości,
+    odsetek i opłaty prolongacyjnej — wniosek o „umorzenie podatku"
+    przed terminem płatności był przedwczesny. ⛔ Umorzenie PODATKU
+    następuje tylko NA WNIOSEK — tryb z urzędu go nie obejmuje (art. 67d
+    § 1, sekcja 5).
 
 ⭐⭐ ART. 67a § 2 — SKUTEK AUTOMATYCZNY: umorzenie zaległości podatkowej
   powoduje RÓWNIEŻ umorzenie odsetek za zwłokę — w całości albo w takiej
   części, w jakiej umorzono zaległość. Nie trzeba składać osobnego
   wniosku o odsetki przy wniosku o zaległość główną; odwrotnie NIE
   działa — można umorzyć same odsetki, zostawiając zaległość główną.
+
+⭐⭐⭐ ART. 67a § 3–15 [OD 2027-01-01: 2026/875] — MILCZĄCE ZAŁATWIENIE
+  wniosku o umorzenie zaległości, odsetek lub opłaty prolongacyjnej: brak
+  decyzji lub postanowienia kończącego w 60 DNI od złożenia = uwzględnienie
+  w całości (§ 3). Warunek: kwota wnioskowana w danym podatku do jednego
+  organu nie przekracza w roku podatkowym MINIMALNEGO WYNAGRODZENIA z dnia
+  wniosku (§ 4). Wyłączenia m.in.: wezwanie z art. 155 § 1 lub art. 169
+  § 1 przed upływem terminu, odmowa zgody wymaganego organu (§ 5). Dotyczy
+  wniosków składanych w roku podatkowym rozpoczynającym się najwcześniej
+  1.01.2027 (art. 20 ustawy 2026/875).
 ```
 
 ---
@@ -132,7 +144,7 @@ REŻIMY POMOCOWE
   pkt 2) ulgi stanowiące POMOC DE MINIMIS — w zakresie i na zasadach
          określonych w bezpośrednio obowiązujących aktach prawa UE
   pkt 3) ulgi stanowiące POMOC PUBLICZNĄ o określonym przeznaczeniu —
-         katalog lit. a–l (m.in.: naprawienie szkód po klęskach
+         katalog lit. a–m (m.in.: naprawienie szkód po klęskach
          żywiołowych lub innych nadzwyczajnych zdarzeniach; zapobieżenie
          lub likwidacja poważnych zakłóceń w gospodarce o charakterze
          ponadsektorowym; wsparcie przedsięwzięć w interesie europejskim;
@@ -193,8 +205,8 @@ REŻIMY POMOCOWE
   - narzędzie kontrolne: wyszukiwarka **SUDOP** (UOKiK) — pozwala
     sprawdzić sumę pomocy de minimis po NIP przed złożeniem wniosku
   - ustawa krajowa: ustawa z 30.04.2004 o postępowaniu w sprawach
-    dotyczących pomocy publicznej (⛔ metrykę t.j. zweryfikuj przed
-    powołaniem — poza zakresem tego modułu)
+    dotyczących pomocy publicznej (t.j. Dz.U. 2026
+    poz. 500)
 ```
 
 ---
@@ -206,7 +218,8 @@ REŻIMY POMOCOWE
   się ODPOWIEDNIO do należności przypadających od PŁATNIKÓW i INKASENTÓW.
   ⛔ Uwaga na zakres: § 1 wymienia pkt 1 i 2 — a więc NIE umorzenie
   (pkt 3). Płatnik/inkasent może wnioskować o odroczenie i raty; ścieżka
-  umorzeniowa jest w tym trybie węższa niż dla podatnika.
+  umorzeniowa jest w tym trybie węższa niż dla podatnika: tylko z urzędu,
+  w przypadkach z art. 67d § 1 pkt 3 i 4 (art. 67d § 3).
 
 ⭐⭐ § 2 — art. 67a (już BEZ zawężenia do pkt 1 i 2) oraz art. 67b stosuje
   się odpowiednio do należności przypadających od SPADKOBIERCÓW podatnika
@@ -223,7 +236,8 @@ REŻIMY POMOCOWE
 
 ```
 ⭐⭐ § 1 — organ podatkowy MOŻE Z URZĘDU udzielać ulg, o których mowa w
-  art. 67a § 1 pkt 3 (a więc UMORZENIA), jeżeli:
+  art. 67a § 1 pkt 3 (a więc UMORZENIA; od 1.10.2026 Z WYJĄTKIEM umorzenia
+  PODATKU), jeżeli:
   1) zachodzi uzasadnione przypuszczenie, że w postępowaniu egzekucyjnym
      NIE uzyska się kwoty przewyższającej wydatki egzekucyjne;
   2) kwota zaległości nie przekracza PIĘCIOKROTNEJ wartości kosztów
@@ -233,9 +247,10 @@ REŻIMY POMOCOWE
      wniosek o ogłoszenie upadłości;
   4) podatnik zmarł, nie pozostawiając żadnego majątku lub pozostawił
      ruchomości niepodlegające egzekucji na podstawie odrębnych przepisów
-     (dalsza część przesłanki 4 dotyczy braku spadkobierców/odpowiedzialnych
-     osób trzecich — ⛔ zweryfikuj pełne brzmienie pkt 4 w t.j. przed
-     powołaniem, przesłanka jest wieloczłonowa).
+     albo przedmioty codziennego użytku domowego o łącznej wartości do
+     5000 zł, I JEDNOCZEŚNIE brak spadkobierców innych niż Skarb Państwa
+     lub JST ORAZ brak możliwości orzeczenia odpowiedzialności osoby
+     trzeciej.
 
 ⭐ ZASTOSOWANIE PRAKTYCZNE: przesłanka 2) jest jedynym miejscem w
   rozdziale z PROGIEM KWOTOWYM ustalanym pośrednio — przez koszty
@@ -309,18 +324,17 @@ ROZDZIAŁU)
   wysokość kwoty będącej przedmiotem ulgi oraz terminy wpłat podatku lub
   zaległości.
 
-⛔ NIE CYTUJ METRYKI ROZPORZĄDZENIA Z PAMIĘCI. Rozporządzenie wykonawcze
-  w sprawie właściwości organów podatkowych było wielokrotnie zastępowane
-  (pierwotne z 22.08.2005; źródła Rządu 3 nadal je powołują — to sygnał
-  dezaktualizacji, nie potwierdzenie). ⚠️ [NIEWERYFIKOWANE] aktualna
-  metryka Dz.U. rozporządzenia — ustal w ISAP przy konkretnej sprawie
-  i dopiero wtedy powołuj § określający próg kwotowy dla naczelnika US.
+⭐⭐ ROZPORZĄDZENIE OBOWIĄZUJĄCE: rozp. MF z 22.08.2005 w sprawie
+  właściwości organów podatkowych, t.j. Dz.U. 2026 poz. 152 (zm. 2026/1247:
+  § 15 ust. 1 pkt 5 od 1.10.2026 — umarzanie także podatku; reszta od
+  1.01.2027). § 15 ust. 1: ulg udziela organ właściwy do ustalania lub
+  określania zobowiązania — BEZ OGRANICZENIA KWOTY.
 
 ⭐⭐ PODZIAŁ KOMPETENCJI — REGUŁA OGÓLNA:
   - podatki stanowiące dochód budżetu PAŃSTWA (PIT, CIT, VAT, akcyza):
-    naczelnik urzędu skarbowego, z progami kwotowymi z rozporządzenia
-    (powyżej progu — wymagana zgoda/kompetencja organu wyższego stopnia,
-    dyrektora IAS);
+    naczelnik urzędu skarbowego, bez progu kwotowego (§ 15 ust. 1); gdy
+    zobowiązanie określił lub ustalił naczelnik urzędu celno-skarbowego,
+    właściwy jest naczelnik US podatnika (§ 15 ust. 1a);
   - podatki i opłaty stanowiące dochód GMINY (podatek od nieruchomości,
     rolny, leśny, od środków transportowych, opłata skarbowa, opłata
     targowa, uzdrowiskowa, opłata za gospodarowanie odpadami): **wójt,
@@ -392,8 +406,8 @@ ROZDZIAŁU)
   uzasadnienia, ograniczona co do wyboru uznaniowego.
 
 ⭐⭐ CO REALNIE PRZESĄDZA O WYNIKU — LISTA KONTROLNA WNIOSKU:
-  1. Prawidłowa forma ulgi wobec stanu wymagalności (sekcja 1 — nie
-     „umorzenie" podatku przed terminem płatności).
+  1. Prawidłowa forma ulgi wobec stanu wymagalności (sekcja 1 —
+     umorzenie podatku przed terminem płatności dopiero od 1.10.2026).
   2. Wskazanie OBU przesłanek (ważny interes podatnika ORAZ interes
      publiczny) z osobnym uzasadnieniem każdej.
   3. Dowody sytuacji majątkowej: zaświadczenia o dochodach, wykaz
@@ -402,7 +416,7 @@ ROZDZIAŁU)
      niewykazanie przesłanki.
   4. Dla przedsiębiorcy: rozstrzygnięcie reżimu z art. 67b i — jeśli
      de minimis — komplet oświadczeń/zaświadczeń o pomocy otrzymanej
-     w bieżącym i dwóch poprzednich latach podatkowych (weryfikacja
+     w okresie 3 lat poprzedzających dzień złożenia wniosku (weryfikacja
      w SUDOP przed złożeniem).
   5. Realny harmonogram rat: wniosek o raty w kwotach oczywiście
      niewykonalnych to prosta droga do wygaśnięcia decyzji z art. 67da
@@ -425,8 +439,8 @@ ROZDZIAŁU)
 ## 10. ⛔ PUŁAPKI — ZESTAWIENIE SKRÓCONE
 
 ```
-1. „Umorzenie podatku" przed terminem płatności — wniosek przedwczesny
-   (sekcja 1).
+1. „Umorzenie podatku" przed terminem płatności — dopuszczalne na wniosek
+   od 1.10.2026; wcześniej wniosek przedwczesny (sekcja 1).
 2. Cytowanie zakresu rozdziału jako „67a–67e" — pomija art. 67da
    (nagłówek modułu).
 3. Powoływanie art. 259 Op. przy wygaśnięciu decyzji ratalnej — materia
@@ -475,11 +489,10 @@ ROZDZIAŁU)
 | NSA III FSK 4790/21 — podstawa materialnoprawna art. 67b § 1 pkt 2 | RZĄD 2 | inforlex.pl (treść uzasadnienia) |
 | Art. 67b § 1 pkt 2 nie zwalnia z badania przesłanek z art. 67a | RZĄD 2A | lex.pl |
 | WSA Szczecin I SA/Sz 395/18 — zakaz automatycznego szufladkowania | ⚠️ RZĄD 3 | pit.pl — **przed powołaniem w piśmie zweryfikuj sygnaturę w CBOSA** |
-| Metryka rozporządzenia o właściwości organów w sprawach ulg | ⚠️ [NIEWERYFIKOWANE] | źródła Rządu 3 powołują wersję z 2005 r. — sygnał dezaktualizacji, ustal w ISAP przy sprawie |
+| Metryka rozporządzenia o właściwości organów w sprawach ulg | **RZĄD 1** | ELI, t.j. Dz.U. 2026 poz. 152 (rozp. MF z 22.08.2005), zm. 2026/1247; § 15 |
 
 ⚠️ **MONITORING:** Dz.U. 2026 poz. 846 (nowelizacja Op., wejście 1.10.2026)
-oraz Dz.U. 2026 poz. 825 (interpretacje, wejście 24.09.2026) — na dzień
-utworzenia modułu **nie ustalono**, by dotykały Rozdz. 7a; propagacja tej
-nowelizacji przez system jest przedmiotem otwartej flagi **F-88**. Przed
-powołaniem przepisów tego rozdziału po 24.09.2026 — sprawdź, czy nie
-zmieniły ich te dwa akty.
+zmieniła art. 67a § 1 pkt 3 (umorzenie także podatku) i art. 67d § 1
+(tryb z urzędu bez umorzenia podatku); Dz.U. 2026 poz. 825 nie dotyczy
+Rozdz. 7a. Od 1.01.2027 Dz.U. 2026 poz. 875 dodaje art. 67a § 3–15
+(milczące załatwienie wniosku o umorzenie).

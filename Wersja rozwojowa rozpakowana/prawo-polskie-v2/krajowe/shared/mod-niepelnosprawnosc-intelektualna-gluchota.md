@@ -507,7 +507,7 @@ AKTY PRAWNE (weryfikuj aktualne t.j. w ELI (RZĄD 1)):
   Ustawa o świadczeniu wspierającym z 7.07.2023 r.
     isap.sejm.gov.pl → t.j. Dz.U. 2026 poz. 873 (akt pierwotny Dz.U. 2023 poz. 1429)
   Rozp. MGPiPS 15.07.2003 ws. orzekania o NP
-    isap.sejm.gov.pl → Dz.U. 2021 poz. 857
+    isap.sejm.gov.pl → Dz.U. 2026 poz. 677
 
 ŹRÓDŁA URZĘDOWE ONLINE:
   defensoriuris.pl — prawa procesowe niesłyszących

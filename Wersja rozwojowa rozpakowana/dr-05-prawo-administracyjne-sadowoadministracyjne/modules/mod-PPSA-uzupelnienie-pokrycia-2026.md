@@ -132,7 +132,7 @@ To środek nadzwyczajny. Ustal:
 - termin i przymus profesjonalny;
 - relację do innych środków.
 
-## 14. Wykonywanie orzeczeń — art. 286–287
+## 14. Wykonywanie orzeczeń — art. 286 (art. 287 uchylony)
 
 Po prawomocnym orzeczeniu sprawdź obowiązki organu, zwrot akt i sposób
 wykonania. Dla niewykonania orzeczenia uruchom również właściwe przepisy

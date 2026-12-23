@@ -31,7 +31,7 @@ wejścia w życie:**
 
 ```
 STAN OBECNY (zweryfikowany 2026-06-09):
-  PKWiU 2025: obowiązuje od 01.01.2026 r. (Dz.U. 2025 — Rozp. RM z 17.12.2025)
+  PKWiU 2025: obowiązuje od 01.01.2026 r. (rozp. RM z 17.12.2025, Dz.U. 2025 poz. 1829)
     → W STATYSTYCE, EWIDENCJI, RACHUNKOWOŚCI, REJESTRACH PUBLICZNYCH
 
   PKWiU 2015 (Dz.U. 2015 poz. 1676 ze zm.) — stosowana do celów PODATKOWYCH:

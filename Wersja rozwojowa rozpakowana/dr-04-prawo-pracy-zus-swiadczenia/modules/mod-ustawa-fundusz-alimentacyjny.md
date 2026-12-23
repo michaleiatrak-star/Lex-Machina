@@ -35,7 +35,7 @@
 |---|---|
 | art. 3 | wniosek wierzyciela o działania wobec dłużnika (z zaświadczeniem komornika — komornik w **14 dni**) |
 | art. 5 ust. 1–3 | gmina dłużnika: **wywiad alimentacyjny**, oświadczenie majątkowe, zobowiązanie do rejestracji w PUP; odmowa → **decyzja o uznaniu za uchylającego się** od zobowiązań (nie, gdy spłacał ≥ 50% przez 6 miesięcy) |
-| art. 5 ust. 3–6 | po ostateczności decyzji: **wniosek o ściganie z art. 209 KK** oraz wniosek do starosty o **zatrzymanie prawa jazdy**; zwrot prawa jazdy po ustaniu przesłanek |
+| art. 5 ust. 3–6 | po ostateczności decyzji: **wniosek o ściganie z art. 209 KK** oraz wniosek do starosty o **zatrzymanie prawa jazdy**; zwrot prawa jazdy, gdy ustanie przyczyna zatrzymania i dłużnik przez ostatnie 6 miesięcy płacił co miesiąc co najmniej 50% bieżących alimentów, albo gdy utraci status dłużnika (ust. 6) |
 | art. 8 | sąd przesyła gminie orzeczenia z art. 132 / 138 KRO (przejście i zmiana obowiązku) |
 | art. 27 | dłużnik zwraca gminie wypłacone świadczenia **z odsetkami ustawowymi za opóźnienie**; decyzja = tytuł wykonawczy bez klauzuli; gmina przyłącza się do egzekucji; zwrócone kwoty dzielone między gminę i budżet państwa (proporcję czytaj w ELI) |
 | art. 28 ust. 1–2 | **kolejność zaspokojenia** z egzekucji (fundusz → zaliczka → wierzyciel); po zakończeniu wypłaty — najpierw bieżące alimenty wierzyciela; miejsce po art. 1025 § 1 pkt 1 KPC |
@@ -54,4 +54,4 @@
 - Odmowa przez przekroczenie kryterium — sprawdź „złotówkę za złotówkę” (art. 9 ust. 2a) i utratę dochodu (art. 18 ust. 4).
 - Brak zaświadczenia o bezskuteczności — gmina sama wzywa komornika (art. 15 ust. 5).
 - Zwrot nienależnych — wykaż brak przesłanek art. 2 pkt 7, termin 10 lat i przedawnienie 3 lat (art. 23), wniosek o umorzenie (art. 23 ust. 8).
-- Dłużnik: zatrzymanie prawa jazdy — wymaga ostatecznej decyzji o uchylaniu się (art. 5 ust. 3); umorzenie po skutecznej egzekucji (art. 30).
+- Dłużnik: zatrzymanie prawa jazdy — wymaga ostatecznej decyzji o uchylaniu się (art. 5 ust. 3b); umorzenie po skutecznej egzekucji (art. 30).

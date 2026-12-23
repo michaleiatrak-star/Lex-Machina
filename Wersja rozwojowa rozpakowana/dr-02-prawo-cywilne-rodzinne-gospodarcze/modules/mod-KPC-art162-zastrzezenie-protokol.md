@@ -119,6 +119,10 @@ to najsilniejszy element podobieństwa między obiema procedurami.
 
 ## 5. ⭐⭐⭐ ORZECZNICTWO SN — ZAKRES STOSOWANIA I WYMOGI TREŚCIOWE
 
+⚠️ Niepotwierdzone u źródła (2026-12-23, sn.pl wymaga weryfikacji człowieka, w SAOS brak):
+I CSK 551/17, III CSKP 23/21, III SK 25/16, IV CSK 287/16, III UK 7/19, SA w Poznaniu I ACa 890/08.
+Przed powołaniem w piśmie sprawdź w bazie sądu.
+
 **Zakres przedmiotowy (uchwała SN III CZP 55/05 z 27.10.2005, podtrzymana
 III CZP 50/08 z 27.06.2008 i wyrokami II CSK 286/09 z 3.02.2010,
 I CSK 551/17 z 5.07.2018 — cytowane wprost w postanowieniu SN
@@ -148,7 +152,8 @@ orzeczniczej to utrata zarzutu.
 **Adresat przepisu — sąd pierwszej instancji** (wyrok SN III UK 7/19):
 przepis art. 162 odnosi się do uchybień sądu I instancji; zastrzeżenie
 zgłasza się na posiedzeniu, na którym doszło do uchybienia, a nie
-dopiero po jego zamknięciu.
+dopiero po jego zamknięciu (w obecnym brzmieniu § 1: najpóźniej na
+kolejnym posiedzeniu).
 
 **Cel instytucji** (wyrok SA w Poznaniu I ACa 890/08, wyrok SN
 IV CSK 340/06): mobilizacja stron do bieżącego sygnalizowania

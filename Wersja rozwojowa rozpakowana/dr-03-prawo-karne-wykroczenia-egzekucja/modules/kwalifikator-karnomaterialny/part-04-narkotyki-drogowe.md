@@ -31,11 +31,12 @@ CO ROBIŁ SPRAWCA?
 │       ├─ Powyżej nieznacznej
 │       │   → ART. 62 §1 ustawy PN — posiadanie (do 3 lat PW)
 │       └─ Znaczna ilość
-│           → ART. 62 §2 ustawy PN — do 10 lat PW
+│           → ART. 62 ust. 2 ustawy PN — 1–10 lat PW
 │           ⚠️ „Znaczna" = kilkadziesiąt–kilkaset porcji — weryfikuj orzecznictwo SA
 │
 ├─ UDZIELAŁ INNYM / SPRZEDAWAŁ
-│   ├─ Odpłatnie/nieodpłatnie → ART. 58 §1 (do 3 lat PW)
+│   ├─ Bez celu korzyści → ART. 58 ust. 1 (do 3 lat PW); małoletniemu albo
+│   │  w znacznych ilościach → ART. 58 ust. 2 (6 miesięcy–8 lat PW)
 │   ├─ W celu osiągnięcia korzyści → ART. 59 §1 (1–10 lat PW)
 │   ├─ Odpłatnie małoletniemu → ART. 59 § 2 (3–20 lat PW)
 │   ├─ Wprowadzanie do obrotu / udział w obrocie → ART. 56 § 1

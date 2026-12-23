@@ -243,7 +243,7 @@ Od wierzyciela nie żąda się zwrotu do masy kosztów jego czynności; po zako�
 - Pismo papierowe uczestnika spoza 216aa/216ab nie wywołuje skutków (216a ust. 1) — sprawdź wyjątek przed uznaniem pisma za bezskuteczne.
 - Brak konta w systemie = doręczenie przez pozostawienie w aktach (220 ust. 6).
 - Termin zażalenia biegnie od różnych zdarzeń (224) — wskaż właściwe.
-- Brak skargi kasacyjnej i skargi o niezgodność z prawem (223).
+- Brak skargi kasacyjnej, chyba że ustawa stanowi inaczej (np. 491¹⁷ ust. 1), i skargi o niezgodność z prawem (223).
 
 ## POWIĄZANIA
 

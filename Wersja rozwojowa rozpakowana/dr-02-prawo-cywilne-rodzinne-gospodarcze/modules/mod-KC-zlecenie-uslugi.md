@@ -45,7 +45,7 @@ Test rozgraniczenia (kolejność):
 
 | Przepis | Kwalifikator |
 |---|---|
-| art. 736 KC | zawodowo trudniący się czynnościami (i deklarujący gotowość) — niezwłoczne zawiadomienie o odmowie przyjęcia zlecenia |
+| art. 736 KC | zawodowo trudniący się załatwianiem czynności, a także ten, kto oświadczył dającemu gotowość — niezwłoczne zawiadomienie o odmowie przyjęcia zlecenia |
 | art. 737 KC | odstępstwo od wskazanego sposobu wykonania bez zgody: brak możności uzyskania zgody + uzasadnione przypuszczenie zgody |
 | art. 738 § 1 KC | zastępca tylko gdy umowa, zwyczaj albo konieczność; obowiązek niezwłocznego zawiadomienia; przy zawiadomieniu odpowiedzialność tylko za wybór (culpa in eligendo) |
 | art. 738 § 2 KC | zastępca odpowiada także wobec dającego; odpowiedzialność za zastępcę jak za własne czynności → solidarna |
@@ -84,7 +84,7 @@ Klauzula ograniczająca w umowie z konsumentem → także `mod-KC-konsumenckie.m
 |---|---|
 | art. 751 pkt 1 KC | **2 lata**: wynagrodzenie i zwrot wydatków osób trudniących się stale lub w ramach przedsiębiorstwa czynnościami danego rodzaju; także roszczenia z zaliczek udzielonych tym osobom |
 | art. 751 pkt 2 KC | 2 lata: utrzymanie, pielęgnowanie, wychowanie, nauka — gdy przysługują osobom zawodowym lub zakładom |
-| art. 118 KC | pozostałe roszczenia: 6 lat, związane z działalnością gospodarczą 3 lata; koniec terminu na ostatni dzień roku kalendarzowego, **chyba że termin krótszy niż 2 lata** — termin z art. 751 (równo 2 lata) też kończy się z końcem roku |
+| art. 118 KC | pozostałe roszczenia: 6 lat, o świadczenia okresowe i związane z działalnością gospodarczą 3 lata; koniec terminu na ostatni dzień roku kalendarzowego, **chyba że termin krótszy niż 2 lata** — termin z art. 751 (równo 2 lata) też kończy się z końcem roku |
 
 ## 7. PROWADZENIE CUDZYCH SPRAW BEZ ZLECENIA
 

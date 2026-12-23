@@ -68,7 +68,7 @@ Przy każdej uchwale sprawdź:
 - podstawę zaskarżenia;
 - właściwy sąd i termin.
 
-Uchwały walnego zgromadzenia — art. 42: § 2 sprzeczna z ustawą → nieważna; § 3 sprzeczna ze statutem, dobrymi obyczajami, godząca w interes spółdzielni lub członka → powództwo o uchylenie; § 4 legitymacja: członek lub zarząd (wykluczenie/wykreślenie — tylko ten członek); § 6 termin **6 tygodni** od odbycia WZ (członek nieobecny wskutek wadliwego zwołania — 6 tygodni od wiadomości, najpóźniej rok od WZ).
+Uchwały walnego zgromadzenia — art. 42: § 2 sprzeczna z ustawą → nieważna; § 3 sprzeczna ze statutem, dobrymi obyczajami, godząca w interesy spółdzielni albo mająca na celu pokrzywdzenie jej członka → powództwo o uchylenie; § 4 legitymacja: członek lub zarząd (wykluczenie/wykreślenie — tylko ten członek); § 6 termin **6 tygodni** od odbycia WZ (członek nieobecny wskutek wadliwego zwołania — 6 tygodni od wiadomości, najpóźniej rok od WZ).
 
 ## Lustracja
 

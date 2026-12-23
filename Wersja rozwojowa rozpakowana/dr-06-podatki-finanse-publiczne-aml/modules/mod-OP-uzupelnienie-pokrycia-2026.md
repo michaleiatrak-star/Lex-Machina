@@ -26,7 +26,7 @@ DU/1997/926 references + art. końcowe DU/2026/825, 846, 875, 1098, 1154, 1206, 
 | Akt | Zmienione jednostki OP | Wejście w życie |
 |---|---|---|
 | 2026/825 | art. 14i, 14j | 24.09.2026 |
-| 2026/846 art. 1 | m.in. art. 12, 14b, 17, 17a, 18c, 21, 52, 59–63, 67a, 67d, 73–81b, 86a–86i, 119g, 165 (szeroka nowelizacja) | 1.10.2026; art. 1 pkt 9 — od 26.06.2026 |
+| 2026/846 art. 1 | m.in. art. 12, 14b, 17, 17a, 18c, 21, 52, 59–63, 67a, 67d, 73–81b, 86a–86i, 119m, 165 (szeroka nowelizacja) | 1.10.2026; art. 1 pkt 9 — od 26.06.2026 |
 | 2026/1154 art. 2 | art. 39k, 299 § 3 | 16.09.2026 (w mocy) |
 | 2026/875 [OD 2027-01-01: 2026/875] art. 6 | art. 13, 67a | ⏳ 1.01.2027 |
 | 2026/1098 [OD 2027-01-01: 2026/1098] art. 35 | m.in. art. 2, 3b, 13, 182, 297–299c, 306 (osobiste konta inwestycyjne) | ⏳ 1.01.2027 |
@@ -53,7 +53,7 @@ Warstwa ogólna:
 Przed użyciem zasady interpretacyjnej sprawdź, czy spór rzeczywiście dotyczy
 nieusuwalnej wątpliwości prawnej, a nie dowodowej.
 
-## 3. Dział II — organy i właściwość, art. 13–20r
+## 3. Dział II — organy i właściwość, art. 13–20
 
 Ustal:
 - organ podatkowy pierwszej instancji;
@@ -79,7 +79,7 @@ Ustal sposób powstania zobowiązania:
 - podatnik/płatnik/inkasent i zakres ich odpowiedzialności;
 - deklaracja a decyzja organu.
 
-## 6. Terminy płatności, zaległość i wygaśnięcie — art. 47–66a
+## 6. Terminy płatności, zaległość i wygaśnięcie — art. 47–66
 
 Mapa:
 - termin płatności zależny od sposobu powstania zobowiązania;
@@ -161,7 +161,8 @@ kompetencyjne. Nie używaj ich zamiennie.
 
 ## 15. Quality gate
 
-- [ ] wersja temporalna z uwzględnieniem przyszłych zmian 825/846;
+- [ ] wersja temporalna z uwzględnieniem zmian 825/846 (w mocy od
+      24.09 i 1.10.2026) oraz przyszłych 875/1098/1206/1542;
 - [ ] właściwy organ podatkowy ustalony;
 - [ ] zobowiązanie z mocy prawa vs decyzji rozdzielone;
 - [ ] osoba trzecia ma konkretną podstawę odpowiedzialności;

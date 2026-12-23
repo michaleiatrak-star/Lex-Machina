@@ -65,6 +65,6 @@ Pozew o zwrot nieruchomości po odwołaniu: żądanie złożenia oświadczenia w
 | Przepis | Kwalifikator |
 |---|---|
 | art. 917 | **wzajemne ustępstwa** w zakresie istniejącego stosunku; cel: uchylenie niepewności, zapewnienie wykonania, uchylenie sporu |
-| art. 918 | uchylenie się z powodu błędu tylko co do stanu faktycznego uznanego przez obie strony za niewątpliwy; nie z powodu odnalezienia dowodów |
+| art. 918 | uchylenie się z powodu błędu tylko co do stanu faktycznego uznanego przez obie strony za niewątpliwy; nie z powodu odnalezienia dowodów, chyba że ugodę zawarto w złej wierze |
 
-Ugoda sądowa / przed mediatorem — tytuł egzekucyjny po nadaniu klauzuli (KPC) → `mod-KPC-egzekucja-windykacja.md`; ugoda a przerwa przedawnienia — art. 123 KC → `kc-zobowiazania/czesc-01-przedawnienie-kara-umowna-wady-wzbogacenie-odsetki.md`.
+Ugoda sądowa — tytuł egzekucyjny (art. 777 § 1 pkt 1 KPC); ugoda przed mediatorem zatwierdzona przez nadanie klauzuli wykonalności — tytuł wykonawczy (art. 183¹⁵ § 1 KPC) → `mod-KPC-egzekucja-windykacja.md`; ugoda a przerwa przedawnienia — art. 123 KC → `kc-zobowiazania/czesc-01-przedawnienie-kara-umowna-wady-wzbogacenie-odsetki.md`.

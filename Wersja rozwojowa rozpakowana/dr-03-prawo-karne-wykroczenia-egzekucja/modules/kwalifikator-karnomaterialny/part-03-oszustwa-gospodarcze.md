@@ -47,7 +47,8 @@ JAK SPRAWCA UZYSKAŁ KORZYŚĆ LUB SPOWODOWAŁ SZKODĘ?
 │        Kara: 3 miesiące – 5 lat PW
 │
 └─ Przez KRADZIEŻ TOŻSAMOŚCI / UŻYCIE DOKUMENTÓW INNEJ OSOBY
-    └─ → ART. 275 KK (kradzież dokumentu) + ART. 286 KK (oszustwo)
+    └─ → ART. 275 KK (posłużenie się/kradzież dokumentu) + ART. 286 KK (oszustwo);
+         podszywanie się z użyciem cudzych danych → także ART. 190a §2 KK (na wniosek)
          Zbieg przepisów — kumulatywna kwalifikacja (art. 11 §2 KK)
 
 NIUANS KLUCZOWY:
@@ -105,7 +106,9 @@ START: Czy czyn dotyczył systemów informatycznych lub danych?
 │   │      KPC) oceniana każdorazowo przez sąd — orzecznictwo NIEJEDNOLITE:
 │   │      część sądów uznaje potajemne nagranie za "dowód niedopuszczalny"
 │   │      sprzeczny z zasadami współżycia społecznego (SA Warszawa I ACa
-│   │      380/99, SA Kraków I ACa 1431/17), inne dopuszczają z oceną
+│   │      380/99), inne dopuszczają nagranie własnej rozmowy, o ile okoliczności
+│   │      nie naruszają poważnie zasad współżycia społecznego (SA Kraków
+│   │      18.05.2018, I ACa 1431/17), z oceną
 │   │      wiarygodności (autentyczność, kontekst, sposób uzyskania)
 │   │
 │   └─ OSOBA TRZECIA nagrywa/podsłuchuje CUDZĄ rozmowę (nie bierze w niej
@@ -119,8 +122,9 @@ START: Czy czyn dotyczył systemów informatycznych lub danych?
 │      w komentarzach: "nie jest koniecznym... rzeczywiste uzyskanie...
 │      wystarczy, że sprawca podejmuje czynności... choćby jej nie uzyskał")
 │      Chroniony jest DOROZUMIANY poufny charakter wypowiedzi uczestników
-│      — bez znaczenia INTENCJE nagrywającego (SN, III KK 265/15: cel
-│      obrony w sprawie rozwodowej NIE wyłącza odpowiedzialności karnej)
+│      — cel dowodowy nagrywającego nie tworzy uprawnienia do podsłuchu
+│      (SN 27.04.2016, III KK 265/15, sprawa pracownicza o mobbing); w tej
+│      sprawie uniewinnienie utrzymano z braku społecznej szkodliwości czynu
 │      PRZYKŁADY Z ORZECZNICTWA: ukryty dyktafon w biurze/mieszkaniu/
 │      samochodzie (wyrok opisany w komentarzach), urządzenie GPS w
 │      cudzym pojeździe do śledzenia trasy/miejsca pobytu — SN V KK 505/18:
@@ -150,7 +154,8 @@ START: Czy czyn dotyczył systemów informatycznych lub danych?
 │
 ├─ KONTROLA OPERACYJNA SŁUŻB (podsłuch LEGALNY, prowadzony przez
 │  Policję/ABW/CBA i in.) → WYMAGA uprzedniej zgody sądu okręgowego
-│  (na wniosek Prokuratora Generalnego/właściwego prokuratora, art. 19
+│  (na wniosek organu Policji lub służby, złożony po uzyskaniu pisemnej
+│  zgody prokuratora; w przypadkach niecierpiących zwłoki — art. 19 ust. 3; art. 19
 │  ustawy o Policji i analogiczne przepisy w ustawach o służbach) —
 │  ⛔ INNY reżim niż art. 267 KK, nie stosuj tego drzewa do służb
 │  działających w ramach uprawnień — patrz dr-13 (służby, informacje

@@ -27,7 +27,7 @@ source_policy: "RZĄD 1 only"
 
 ## 3. Porozumienie albo zasady standardowe
 
-- Porozumienie pisemne, treść minimalna (art. 27–28).
+- Porozumienie w formie pisemnej lub elektronicznej pod rygorem nieważności, treść minimalna (art. 27–28).
 - Standardowe zasady uczestnictwa — w przypadkach z art. 31 (m.in. uchwała organów o bezpośrednim podleganiu zasadom standardowym), od dnia przekształcenia, połączenia albo podziału w rozumieniu KSH; szczególne warunki dla połączenia (art. 32); informacja dla pracowników (art. 33); art. 30, 34–35. Zespół przedstawicielski dzieli miejsca w radzie (art. 36–44).
 - Przedstawiciele pracowników z Polski w radzie — art. 45–46.
 

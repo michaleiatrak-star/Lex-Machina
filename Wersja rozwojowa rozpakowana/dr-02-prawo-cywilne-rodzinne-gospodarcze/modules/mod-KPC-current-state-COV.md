@@ -36,13 +36,13 @@ w sprawach o roszczenia odszkodowawcze z rozdz. 4e ustawy o świadczeniu usług 
 | Tytuł wstępny | zakres spraw cywilnych, droga sądowa, podstawowe zasady | moduły ogólne KPC + właściwość/warunki procesowe |
 | Część pierwsza — postępowanie rozpoznawcze, Księga I | proces | rodzina modułów KPC: pozew, dowody, posiedzenia, orzeczenia, środki zaskarżenia, postępowania odrębne |
 | Część pierwsza — Księga II | postępowanie nieprocesowe | `mod-KPC-nieproces-czesc-ogolna.md` + moduły spadkowe/rzeczowe/rodzinne/wieczystoksięgowe |
-| Część pierwsza — Księga III | sąd polubowny | właściwy moduł ADR/arbitraż + fresh gate KPC |
+| Część piąta | sąd polubowny (arbitrażowy), art. 1154 i n.; Księga III części pierwszej (art. 695–715) uchylona | właściwy moduł ADR/arbitraż + fresh gate KPC |
 | Część pierwsza — Księga IV | odtworzenie zaginionych lub zniszczonych akt | routing proceduralny KPC |
-| Część druga — Księga I | postępowanie zabezpieczające | moduły zabezpieczenia + aktualny rodzaj roszczenia |
-| Część druga — Księga II | postępowanie egzekucyjne | `mod-KPC-egzekucja-windykacja.md` + uzupełnienia egzekucyjne |
-| Część trzecia — Księga I | jurysdykcja krajowa | KPC + DR-14 / prawo UE i umowy międzynarodowe |
-| Część trzecia — Księga II | międzynarodowe czynności procesowe | doręczenia, pomoc prawna, dowody, dokumenty — KPC + właściwe instrumenty UE/międzynarodowe |
-| Część trzecia — Księga III | uznawanie i wykonywanie zagranicznych orzeczeń/ugod | KPC + pierwszeństwo właściwego prawa UE/umowy międzynarodowej |
+| Część druga | postępowanie zabezpieczające | moduły zabezpieczenia + aktualny rodzaj roszczenia |
+| Część trzecia | postępowanie egzekucyjne | `mod-KPC-egzekucja-windykacja.md` + uzupełnienia egzekucyjne |
+| Część czwarta — Księga I i I a | jurysdykcja krajowa; immunitet sądowy i egzekucyjny | KPC + DR-14 / prawo UE i umowy międzynarodowe |
+| Część czwarta — Księga II | międzynarodowe czynności procesowe | doręczenia, pomoc prawna, dowody, dokumenty — KPC + właściwe instrumenty UE/międzynarodowe |
+| Część czwarta — Księga III i IV | uznawanie i wykonywanie zagranicznych orzeczeń/ugod | KPC + pierwszeństwo właściwego prawa UE/umowy międzynarodowej |
 
 ## Zakresy wcześniej rozproszone w mapie DR-02
 

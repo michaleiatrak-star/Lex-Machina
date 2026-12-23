@@ -46,7 +46,7 @@ BAS-119  Przedsiębiorca
   → patrz: shared/DEFINICJE-KLUCZOWE.md Blok A.2
 
 BAS-120  Powierzenie cudzoziemcowi nielegalnego wykonywania pracy
-  Kierunek: ustawa o skutkach powierzania pracy cudzoziemcom (Dz.U. 2012 poz. 769 ze zm.)
+  Kierunek: ustawa o skutkach powierzania pracy cudzoziemcom (t.j. Dz.U. 2025 poz. 1567)
   web_search: "powierzenie pracy cudzoziemcowi nielegalna ustawa definicja sankcje 2025"
 
 BAS-122  Żołnierz (definicja ustawowa)

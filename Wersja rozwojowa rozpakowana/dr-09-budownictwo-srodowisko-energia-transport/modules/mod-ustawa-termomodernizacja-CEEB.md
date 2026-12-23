@@ -11,10 +11,10 @@ Premie BGK na termomodernizację (termomodernizacyjna, kompensacyjna) oraz dekla
 | Przepis | Funkcja | Uwaga |
 |---|---|---|
 | art. 3 ust. 1 | premia termomodernizacyjna: przesłanki (próg oszczędności energii albo zamiana źródła ciepła na OZE / kogenerację wysokosprawną) | progi procentowe różne dla modernizacji samego systemu grzewczego i pozostałych budynków; czytać brzmienie |
-| art. 3 ust. 2 | warunek kredytu: kwota kredytu co najmniej 50% kosztów przedsięwzięcia | |
+| art. 3 ust. 2 | warunek kredytu: kwota kredytu co najmniej 50% kosztów przedsięwzięcia i nie mniej niż wysokość premii | |
 | art. 4 | wyłączenie podwójnego finansowania ze środków publicznych | |
-| art. 5 | wysokość premii termomodernizacyjnej (procent kredytu; podwyższona przy udziale OZE, ust. 2b); ust. 3 — proporcja części mieszkalnej | kwoty i procenty tylko z t.j. |
-| art. 10 | premia kompensacyjna (właściciele budynków z lokalami kwaterunkowymi) | |
+| art. 5 | wysokość premii termomodernizacyjnej (procent kosztów przedsięwzięcia, nie kredytu; podwyższona przy udziale OZE, ust. 2b); ust. 3 — proporcja części mieszkalnej | kwoty i procenty tylko z t.j. |
+| art. 10 | premia kompensacyjna (tylko osoba fizyczna, która była właścicielem budynku z lokalem kwaterunkowym 25.04.2005 r., albo jej spadkobierca) | |
 | art. 27a | CEEB — prowadzi Główny Inspektor Nadzoru Budowlanego | |
 | art. 27g | deklaracja o źródle ciepła/spalania paliw: termin 14 dni od pierwszego uruchomienia źródła; nowa deklaracja 14 dni od zmiany; ust. 3a — klauzula odpowiedzialności za fałszywe oświadczenie | |
 

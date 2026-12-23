@@ -12,7 +12,8 @@ Utworzony 2026-08-22 (F-83, priorytet #3 mapy pokrycia dr-06 — "najczęstsza,
 najmniej sformalizowana forma kontaktu z organem"). Re-weryfikacja F-135:
 2026-08-28, RZĄD 1 — urzędowy tekst jednolity Ordynacji podatkowej,
 Dz.U. 2026 poz. 622 (ELI/API Sejmu). Potwierdzone m.in. art. 274 § 1 pkt 1:
-próg 5000 zł oraz art. 274 § 3: sprzeciw w terminie 14 dni.
+próg 5000 zł (od 1.10.2026: 10 000 zł, Dz.U. 2026 poz. 846 art. 1)
+oraz art. 274 § 3: sprzeciw w terminie 14 dni.
 
 ## Akt prawny
 
@@ -22,7 +23,7 @@ Ordynacja podatkowa, Dz.U. 2026 poz. 622 t.j., Dział V (art. 272–280).
 KONTROLI PODATKOWEJ
 
 ```
-⭐⭐⭐ ART. 272 — CZTERY CELE czynności sprawdzających (katalog zamknięty,
+⭐⭐⭐ ART. 272 — OSIEM CELÓW czynności sprawdzających (katalog zamknięty,
   organy podatkowe I INSTANCJI, z zastrzeżeniem art. 272a):
   1) sprawdzenie TERMINOWOŚCI: składania deklaracji, wpłacania podatków
      (w tym pobieranych przez płatników/inkasentów)
@@ -38,6 +39,12 @@ KONTROLI PODATKOWEJ
      NIEZNAJDUJĄCYCH POKRYCIA w ujawnionych źródłach lub POCHODZĄCYCH
      ze źródeł NIEUJAWNIONYCH (⭐ powiązanie z opodatkowaniem przychodów
      nieujawnionych, temat pokrewny w innym module)
+  5) WERYFIKACJA danych i dokumentów przy REJESTRACJI PODATKOWEJ
+  6) WERYFIKACJA zgłoszeń rejestracyjnych w AKCYZIE (art. 16 i 16b
+     ustawy akcyzowej)
+  7) SPRAWDZENIE warunków RYCZAŁTU OD DOCHODÓW SPÓŁEK (CIT rozdz. 6b)
+  8) SPRAWDZENIE informacji o kwalifikowanych nakładach inwestycyjnych
+     (podatek od wydobycia niektórych kopalin)
 
 ⭐⭐⭐ RÓŻNICA WZGLĘDEM KONTROLI PODATKOWEJ (Dział VI, patrz osobny
   moduł `mod-OP-kontrola-podatkowa-dzial-VI.md`) — KLUCZOWE dla wyboru
@@ -69,27 +76,31 @@ KWOTOWY
   ustalonymi wymaganiami:
   pkt 1: JEŻELI zmiana wysokości ZOBOWIĄZANIA, NADPŁATY, ZWROTU podatku
     albo NADWYŻKI do przeniesienia lub WYSOKOŚCI STRATY w wyniku korekty
-    NIE PRZEKRACZA KWOTY 5000 ZŁ — organ SAM KORYGUJE deklarację (⭐⭐⭐
+    NIE PRZEKRACZA KWOTY 10 000 ZŁ (do 30.09.2026: 5000 zł) — organ
+    SAM KORYGUJE deklarację (⭐⭐⭐
     próg kwotowy kluczowy dla oceny, czy organ zadziała samodzielnie,
     czy wezwie podatnika)
-  pkt 2 (⚠️ powyżej progu 5000 zł): organ ZWRACA SIĘ do podatnika o
-    korektę lub złożenie WYJAŚNIEŃ (⚠️ dokładna treść pkt 2 NIE w pełni
-    potwierdzona w tej sesji — punkt startowy do pogłębienia)
+  pkt 2: organ ZWRACA SIĘ do składającego deklarację o jej
+    SKORYGOWANIE ORAZ złożenie niezbędnych WYJAŚNIEŃ, WSKAZUJĄC
+    PRZYCZYNY wątpliwości (wybór między pkt 1 i 2 zależy od charakteru
+    i zakresu uchybień; powyżej progu z pkt 1 — tylko pkt 2)
 
 ⭐⭐⭐ ART. 274 — MECHANIZM SPRZECIWU (⭐⭐⭐ najważniejsze narzędzie
   obronne podatnika przy korekcie z urzędu):
-  §2: organ UWIERZYTELNIA kopię skorygowanej deklaracji i DORĘCZA
-    podatnikowi WRAZ z informacją o zmianie wysokości zobowiązania/
-    nadpłaty/zwrotu/straty (lub informacją, że korekta TAKICH zmian nie
-    powoduje — nawet "zerowa" korekta wymaga poinformowania)
+  §2: organ DORĘCZA podatnikowi INFORMACJĘ o PRZYCZYNIE korekty i o
+    zmianie wysokości zobowiązania/nadpłaty/zwrotu/straty (lub o braku
+    takich zmian — nawet "zerowa" korekta wymaga poinformowania), z
+    pouczeniem o sprzeciwie (do 30.09.2026: uwierzytelniona kopia
+    skorygowanej deklaracji wraz z informacją o zmianie)
   §3: podatnik NIEZGADZAJĄCY SIĘ na korektę MOŻE WNIEŚĆ SPRZECIW do
     organu, który jej dokonał — TERMIN 14 DNI od doręczenia
-    uwierzytelnionej kopii (⭐⭐⭐ termin zawity — analogicznie do innych
+    informacji z §2; do 30.09.2026: od doręczenia uwierzytelnionej
+    kopii (⭐⭐⭐ termin zawity — analogicznie do innych
     14-dniowych terminów w Op, np. odwołanie art. 223)
-  §4: WNIESIENIE SPRZECIWU ANULUJE korektę dokonaną przez organ (⭐
+  §3 zd. 2: WNIESIENIE SPRZECIWU ANULUJE korektę dokonaną przez organ (⭐
     skutek radykalny — korekta organu przestaje istnieć, sprawa wraca
     do stanu sprzed korekty)
-  §4 cd.: w razie NIEwniesienia sprzeciwu w terminie — korekta
+  §4: w razie NIEwniesienia sprzeciwu w terminie — korekta
     WYWOŁUJE SKUTKI PRAWNE jak korekta złożona przez SAMEGO podatnika
     (⭐ milczące zatwierdzenie — podobny mechanizm do wielu innych
     "fikcji doręczenia zgody" w prawie podatkowym)
@@ -206,17 +217,15 @@ KWOTOWY
   jakie przepisy Działu IV stosuje się w toku czynności sprawdzających):
   w sprawach NIEuregulowanych w Dziale V, stosuje się ODPOWIEDNIO:
   art. 143 (upoważnienie pracownika), art. 193a (przekazywanie ksiąg
-  podatkowych elektronicznie) oraz ROZDZIAŁY 1-3a, 5, 6, 9 Działu IV,
-  Z WYŁĄCZENIEM [⚠️ dokładny zakres wyłączenia NIE w pełni potwierdzony
-  w tej sesji — istotne: rozdział o DOWODACH postępowania podatkowego
+  podatkowych elektronicznie) oraz ROZDZIAŁY 1-3a, 5, 6, 9 (Z WYŁĄCZENIEM
+  art. 171a), 10, 14, 16, 22 i 23 Działu IV (istotne: rozdział o DOWODACH postępowania podatkowego
   (Rozdz. 11, art. 180-200) NIE jest wymieniony w katalogu stosowanych
   odpowiednio rozdziałów — sygnał, że formalne postępowanie dowodowe
   Działu IV NIE stosuje się wprost do czynności sprawdzających, zgodnie
   z komentarzami doktrynalnymi cytowanymi w źródłach o "ukrytym
   postępowaniu dowodowym" jako ryzyku nadużycia)
 
-⚠️ POZOSTAJE DO POGŁĘBIENIA: dokładny zakres wyłączenia w art. 280,
-  pełna treść art. 273 (uchylony — sprawdzić od kiedy i czym zastąpiony),
+⚠️ POZOSTAJE DO POGŁĘBIENIA: pełna treść art. 273 (uchylony — sprawdzić od kiedy i czym zastąpiony),
   art. 278a i 279 (oba uchylone — sprawdzić historię).
 ```
 
@@ -239,6 +248,6 @@ KWOTOWY
 
 ## Weryfikacja online
 
-**RZĄD 1:** ELI / API Sejmu — Dz.U. 2026 poz. 622, re-ver 2026-08-28 (art. 274: 5000 zł i 14 dni potwierdzone).  
+**RZĄD 1:** ELI / API Sejmu — Dz.U. 2026 poz. 622, re-ver 2026-08-28 (art. 274: 14 dni; próg 10 000 zł od 1.10.2026 — Dz.U. 2026 poz. 846, wcześniej 5000 zł).  
 **Pomocniczo:** lexlege.pl, przepisy.gofin.pl (historia wersji artykułów).  
 **Orzecznictwo:** orzeczenia.nsa.gov.pl — sygnatury I SA/Po 500/08, II FSK 985/15, I SA/Wr 268/15, III SA/Wa 1251/18 wymagają osobnego fresh gate przed powołaniem.

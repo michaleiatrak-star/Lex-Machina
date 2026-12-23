@@ -30,7 +30,7 @@ Ustawa wchodzi w życie 1.01.2027 — do tego dnia OKI nie istnieje; pytania o 2
 | Podstawa | suma średnich wartości aktywów na wszystkich OKI (dzienne wyceny + wpłaty, podzielone przez dni posiadania) | art. 23–24 |
 | Stawka | 19% stopy referencyjnej NBP z 31 października roku poprzedniego, nie mniej niż 0,1%; obwieszczenie MF w M.P. do 30 listopada | art. 25 |
 | Stawka 2027 | 0,85% | art. 43 |
-| Zwolnienie | do 25 000 zł średniej wartości aktywów niskiego ryzyka (m.in. rachunek w złotych, obligacje skarbowe oszczędnościowe, bony skarbowe, wskazane fundusze) i do 100 000 zł wskazanych funduszy z co najmniej 70% kwalifikowanych aktywów | art. 26 |
+| Zwolnienie | do 25 000 zł średniej wartości aktywów niskiego ryzyka (m.in. rachunek w złotych, obligacje skarbowe oszczędnościowe, bony skarbowe, wskazane fundusze) i do 100 000 zł pozostałych wskazanych aktywów (fundusze z co najmniej 70% kwalifikowanych aktywów, obligacje i listy zastawne w złotych, akcje, prawa do akcji i prawa poboru spółek z kapitałem w złotych, środki na rachunku pieniężnym); łącznie z obu grup nie więcej niż 100 000 zł | art. 26 ust. 1–2 |
 | Informacje | instytucja finansowa — informacja imienna; e-Urząd Skarbowy | art. 27–28 |
 | Zeznanie i zapłata | zeznanie przez e-Urząd Skarbowy od 15 marca do 31 maja roku następnego; zapłata do 31 maja | art. 29 |
 
@@ -38,7 +38,7 @@ Wysokość stawki na rok podatkowy po 2027 r. — wyłącznie z obwieszczenia w 
 
 ## 3. Zmiany (rozdział 5)
 
-PIT: przychody (dochody) z aktywów OKI wyłączone z ustawy o PIT (art. 32 pkt 1 — art. 2 ust. 1 pkt 10 ustawy o PIT); zmiany Ordynacji podatkowej (pisma akceptowane automatycznie, art. 35cb–35cc), ustawy o KAS, obrocie instrumentami, funduszach i nadzorze (art. 33–42).
+PIT: przychody (dochody) z aktywów OKI wyłączone z ustawy o PIT (art. 32 pkt 1 — art. 2 ust. 1 pkt 10 ustawy o PIT); zmiany Ordynacji podatkowej, ustawy o KAS (pisma akceptowane automatycznie, art. 35ca–35cc), obrocie instrumentami, funduszach i nadzorze (art. 33–42).
 
 ## 4. Powiązania
 

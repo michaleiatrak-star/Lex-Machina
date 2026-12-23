@@ -27,7 +27,8 @@ START: Jaki był charakter działania sprawcy?
 │   │      z 2 na 3 lata I usunęła grzywnę oraz ograniczenie wolności
 │   │      z sankcji. Obie zmiany naraz — poprawienie samej liczby lat
 │   │      zostawia drugi błąd.
-│   │   ⛔ TRYB: WNIOSKOWY — ściganie na wniosek pokrzywdzonego (art. 190 §2 KK).
+│   │   ⛔ TRYB: WNIOSKOWY — ściganie na wniosek pokrzywdzonego (art. 190 §2 KK);
+│   │      bez wniosku tylko w wypadkach z art. 12 § 4 KPK (obawa odwetu, interes społeczny).
 │   │      NIE prywatnoskargowy. To rozróżnienie zmienia całą ścieżkę:
 │   │      tryb wnioskowy = postępowanie przygotowawcze prowadzi prokuratura
 │   │      po złożeniu wniosku, a po jego złożeniu sprawa toczy się z urzędu;
@@ -39,7 +40,8 @@ START: Jaki był charakter działania sprawcy?
 │   └─ NIE → brak przestępstwa (subiektywne odczucie nie wystarczy)
 │
 ├─ POWTARZALNE NĘKANIE
-│   Czy wywołało poczucie zagrożenia lub istotnie naruszyło prywatność?
+│   Czy wywołało poczucie zagrożenia, poniżenia lub udręczenia
+│   albo istotnie naruszyło prywatność?
 │   └─ TAK → ART. 190a §1 KK — STALKING
 │       Kara: OD 6 MIESIĘCY DO LAT 8 pozbawienia wolności
 │       ⛔ NIE podawaj samego „do 8 lat" — pominięcie DOLNEJ granicy
@@ -59,14 +61,16 @@ START: Jaki był charakter działania sprawcy?
 ├─ ZMUSZANIE do działania / zaniechania / znoszenia
 │   └─ → ART. 191 §1 KK — ZMUSZANIE
 │       Kara: do 3 lat PW
-│       §2 (działalność gospodarcza): 1–10 lat PW
+│       §2 (w celu wymuszenia zwrotu wierzytelności): 3 miesiące – 5 lat PW
+│       Tryb: §1 i 1a na wniosek (§3), §2 z urzędu
 │       ⚠️ WĘZEŁ 191 vs 282: cel — wymuszenie zachowania (191) vs zabranie mienia (282)
 │
 └─ POZBAWIENIE WOLNOŚCI (fizyczne)
     └─ → ART. 189 §1 KK — POZBAWIENIE WOLNOŚCI
          Kara: 3 miesiące – 5 lat PW
          Dłużej niż 7 dni → §2: 1–10 lat PW
-         Ze szczególnym udręczeniem → §3: 2–15 lat PW
+         Dłużej niż 7 dni wobec osoby nieporadnej → §2a: 2–15 lat PW
+         Ze szczególnym udręczeniem → §3: 5–25 lat PW (zbrodnia)
 ```
 
 ---
@@ -229,8 +233,9 @@ Trzy odrębne bazy: (1) Rejestr z dostępem ograniczonym (organy ścigania,
   każdemu, bez logowania — obejmuje przypadki z określonymi kwalifikacjami,
   m.in. art. 197 §3 pkt 2/4-6, §4-5 — brzmienie art. 6 ust. 2 ustawy 2026/110;
   art. 197 §3 pkt 2 KK jest uchylony w t.j. 2026/1342, odesłanie obejmuje
-  orzeczenia wydane na podstawie wcześniejszego brzmienia — KOREKTA 2026-12-16), (3) Rejestr Państwowej Komisji ds.
-  wyjaśniania przypadków wykorzystania seksualnego małoletnich poniżej 15 lat.
+  orzeczenia wydane na podstawie wcześniejszego brzmienia — KOREKTA 2026-12-16), (3) Rejestr osób wpisanych
+  postanowieniem Państwowej Komisji do spraw przeciwdziałania wykorzystaniu
+  seksualnemu małoletnich poniżej lat 15.
 
 Obowiązek pracodawców/organizatorów działalności z dziećmi (wychowanie,
   edukacja, wypoczynek, leczenie, poradnictwo, sport) — weryfikacja Rejestru

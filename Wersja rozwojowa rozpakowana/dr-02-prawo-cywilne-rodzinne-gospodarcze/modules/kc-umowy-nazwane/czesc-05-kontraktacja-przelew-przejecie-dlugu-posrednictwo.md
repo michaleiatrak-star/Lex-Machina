@@ -11,7 +11,7 @@ Sprzedaż płodów rolnych (przedawnienie 2 lata, art. 554) → część 1; poda
 | Przepis | Kwalifikator |
 |---|---|
 | art. 613 § 1 | producent rolny zobowiązuje się wytworzyć i dostarczyć oznaczoną ilość produktów rolnych określonego rodzaju; kontraktujący — odebrać w terminie, zapłacić cenę i spełnić świadczenie dodatkowe, jeżeli umowa je przewiduje |
-| art. 613 § 2–4 | ilość może być oznaczona powierzchnią upraw / liczbą zwierząt; do ceny — przepisy o sprzedaży odpowiednio; producent to także grupa producentów rolnych i rolnicza spółdzielnia |
+| art. 613 § 2–4 | ilość może być oznaczona powierzchnią upraw / liczbą zwierząt; do ceny — przepisy o sprzedaży odpowiednio; producent to także grupa producentów rolnych, spółdzielnia rolników (ustawa z 4.10.2018 r.) i ich związki |
 | art. 614 | gospodarstwo prowadzone wspólnie → **odpowiedzialność solidarna** za zobowiązania z umowy |
 | art. 615 | świadczenia dodatkowe kontraktującego: środki produkcji, pomoc finansowa, pomoc agro- i zootechniczna, premie |
 | art. 616 | umowa **powinna być zawarta na piśmie** (forma dowodowa, art. 74) |
@@ -19,7 +19,7 @@ Sprzedaż płodów rolnych (przedawnienie 2 lata, art. 554) → część 1; poda
 | art. 618 | miejsce spełnienia świadczenia — miejsce wytworzenia, chyba że umówiono inaczej |
 | art. 620 | świadczenie podzielne → kontraktujący nie może odmówić przyjęcia części, chyba że to zastrzeżono |
 | art. 621 | rękojmia jak przy sprzedaży; odstąpienie przy wadzie fizycznej **tylko gdy wada jest istotna** |
-| art. 622 | niewykonanie z powodu siły wyższej → producent zwraca tylko zaliczki i kredyty bankowe; § 2 — umowa może być korzystniejsza dla producenta |
+| art. 622 | niemożność dostarczenia wskutek okoliczności, za które żadna ze stron nie odpowiada (szerzej niż siła wyższa) → producent zwraca tylko zaliczki i kredyty bankowe; § 2 — umowa może być korzystniejsza dla producenta |
 | art. 623 | producent, który z własnej winy nie zawiadomił w terminie o niemożności wykonania, nie może się na nią powołać (wyjątki: kontraktujący wiedział, okoliczność powszechnie znana) |
 | art. 624 | **przedawnienie 2 lata** od spełnienia świadczenia przez producenta albo od dnia, w którym miało być spełnione; przy świadczeniu częściowym — od ostatniej części |
 | art. 625 | obowiązki przechodzą na nowego posiadacza gospodarstwa; wyjątek — nabywca odpłatny, który przy należytej staranności nie wiedział o umowie |

@@ -56,7 +56,7 @@ Wykaz, stawki i zwolnienia szczegółowe — **załącznik** (art. 4).
 ## 3. Zwolnienia podmiotowe (art. 7)
 
 Pod warunkiem wzajemności — państwa obce, przedstawicielstwa, organizacje międzynarodowe
-i ich personel (pkt 1); **jednostki budżetowe** (pkt 2); **JST** (pkt 3); **OPP** — wyłącznie
+i ich personel (pkt 1); **jednostki budżetowe** (pkt 2); **JST** (pkt 3); związki metropolitalne (pkt 3a); **OPP** — wyłącznie
 w związku z nieodpłatną działalnością pożytku publicznego (pkt 4); osoby przedstawiające
 **zaświadczenie o korzystaniu ze świadczeń pomocy społecznej z powodu ubóstwa** (pkt 5);
 osoby prowadzące czynną ochronę gatunkową i poszkodowani przez gatunki chronione — tylko
@@ -87,7 +87,8 @@ nie jest tam wymieniona.
   organu, który ich dokonał lub je wydał; odpis aktu stanu cywilnego wydawany w trybie
   szczególnym — miejsce sporządzenia aktu; **pełnomocnictwo** — **miejsce złożenia**;
   pełnomocnictwo złożone **elektronicznie przez system teleinformatyczny** — miejsce
-  zamieszkania lub siedziba mocodawcy (przy kilku — pierwszego wskazanego).
+  zamieszkania lub siedziba mocodawcy (przy kilku — pierwszego wskazanego); gdy żaden nie ma jej w RP —
+  Prezydent m.st. Warszawy.
 - **Kontrola nieuiszczenia:** organy, podmioty z art. 1 ust. 2 i **sądy** przekazują
   organowi podatkowemu **zbiorczą informację** o nieuiszczonych opłatach — **co miesiąc,
   do 7. dnia** miesiąca następnego (art. 11 ust. 1–3). Zmiana właściwego organu w toku —

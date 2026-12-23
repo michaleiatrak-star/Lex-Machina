@@ -22,7 +22,7 @@
 
 ⚠️ **Granice tej weryfikacji — czytaj przed użyciem w sprawie:**
 - Odczytany jest **pełny tekst t.j.** (art. 1–44 + obwieszczenie z przepisami nieobjętymi t.j.). Ustawy o cudzoziemcach, KRS, KSH, Prawa przedsiębiorców, do których u.p.z. odsyła — **nie czytane tu**; patrz Routing.
-- ⛔ **Art. 4 ust. 9 (PESEL / identyfikator UE przy wniosku do CEIDG) wchodzi w życie 1.11.2026** (przypis 5 t.j.) — przed tą datą nie stosuj. Przepisy przejściowe DU/2026/507 (art. 22, 29) — sekcja 2.
+- ⛔ **Art. 4 ust. 9 (PESEL / identyfikator UE przy wniosku do CEIDG) obowiązuje od 1.11.2026** (przypis 5 t.j.) — do wniosków złożonych przed tą datą nie stosuj. Przepisy przejściowe DU/2026/507 (art. 22, 29) — sekcja 2.
 - ⛔ **Szwajcaria:** definicja „państwa członkowskiego" (art. 3 pkt 6) obejmuje UE oraz państwa EFTA **będące stronami umowy o EOG**. Szwajcaria w tekście u.p.z. pojawia się wyłącznie w art. 26 ust. 4 (tłumacz przysięgły). Zrównanie obywateli Szwajcarii **nie wynika wprost z u.p.z.** — źródłem może być umowa UE–Szwajcaria o swobodnym przepływie osób przez art. 4 ust. 3 („o ile umowy międzynarodowe nie stanowią inaczej"); **niezweryfikowane** — fresh gate.
 - ⛔ Ustawa **nie zawiera** odrębnego trybu „likwidacji przedstawicielstwa" — przewiduje tylko wykreślenie z rejestru (art. 30–31). Likwidacja (odesłanie do KSH) dotyczy wyłącznie oddziału (art. 20 ust. 5).
 - Orzecznictwo (NSA w sprawach rejestru przedstawicielstw, SN/sądy rejestrowe ws. oddziałów) — nieweryfikowane; `orzeczenia-sadowe-v2`.

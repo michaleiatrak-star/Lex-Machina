@@ -15,7 +15,7 @@ source_policy: "RZĄD 1 only"
 
 ## 1. SKW i SWW, likwidacja WSI (2006)
 
-- Utrata mocy ustawy o WSI z 2003 r. i zniesienie WSI z dniem 30.09.2006 (art. 3, 57); pełnomocnicy, Komisja Likwidacyjna, Komisja Weryfikacyjna (art. 58–64, 70).
+- Utrata mocy ustawy o WSI z 2003 r. i zniesienie WSI z dniem 30.09.2006 (art. 3, 57); pełnomocnicy, Komisja Likwidacyjna, Komisja Weryfikacyjna (art. 58–64, 70); raport Przewodniczącego Komisji (art. 70a–70d, dodane 2007/49). Wyrok TK z 27.06.2008 r., K 51/07 (Dz.U. 2008 poz. 797): art. 70a częściowo niezgodny z Konstytucją — brak dostępu do akt sprawy, prawa do wysłuchania i kontroli sądowej (pkt 4), ust. 2 niezgodny z art. 32 (pkt 6).
 - Weryfikacja żołnierzy i pracowników WSI: wnioski i oświadczenia w 30 dni (art. 65–68).
 - Przepisy karne i o niekaralności:
 

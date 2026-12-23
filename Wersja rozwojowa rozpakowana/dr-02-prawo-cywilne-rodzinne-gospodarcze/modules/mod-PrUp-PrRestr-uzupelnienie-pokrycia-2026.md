@@ -12,7 +12,7 @@
 
 1. Zdolność dłużnika: PrRestr art. 4 (wyłączenia: SP, JST, banki, SKOK, ubezpieczyciele, fundusze, instytucje finansowe) i PrUp art. 5–6 → banki, SKOK, ubezpieczyciele, emitenci — tytuły szczególne PrUp.
 2. Stan: niewypłacalność (PrUp art. 11) czy zagrożenie (PrRestr art. 6).
-3. Zbieg wniosków: PrUp art. 9a–9b i PrRestr art. 11–13 (pierwszeństwo restrukturyzacji; zakaz ogłoszenia upadłości od otwarcia PPU/PU/sanacji).
+3. Zbieg wniosków: PrUp art. 9a–9b i PrRestr art. 11–13 (pierwszeństwo restrukturyzacji; zakaz ogłoszenia upadłości od otwarcia PPU/PU/sanacji, a w PZU od obwieszczenia o ustaleniu dnia układowego — PrUp art. 9a ust. 1–2).
 4. Tryb restrukturyzacji: próg 15% spornych (PrRestr art. 3) → PZU / PPU / PU; sanacja bez progu.
 5. Daty zdarzeń → reżim nowelizacji (zwłaszcza DU/2025/1085 art. 4).
 

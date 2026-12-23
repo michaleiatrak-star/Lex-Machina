@@ -166,7 +166,7 @@ PROCEDURA (art. 37e ust. 1 pkt 1–17): ogłoszenie, wnioski ≥ 60 dni → opin
          MON, ministrowie, marszałek, porty) → wyłożenie ≥ 6 tyg. + dyskusja publiczna → procedura
          transgraniczna → przedłożenie ministrowi.
 TERMINY: uzgodnienia/opinie ≤ 45 dni; milczenie = uzgodnienie (art. 37g ust. 3, 5).
-WIĄŻE:   samorządy województw i gminy nadmorskie (art. 37d).
+MOŻE WIĄZAĆ: samorządy województw i gminy nadmorskie — jeżeli plan zawiera takie ustalenia (art. 37d).
 ⛔ Rozstrzygnięcia o nieuwzględnieniu uwag NIE podlegają zaskarżeniu do sądu adm. (art. 37f ust. 2).
 OCENA:   co najmniej raz na 10 lat; zmiana w trybie przyjęcia (art. 37i).
 ```
@@ -186,7 +186,7 @@ OCENA:   co najmniej raz na 10 lat; zmiana w trybie przyjęcia (art. 37i).
 - **I instancja = dyrektor UM**, chyba że przepis szczególny wskazuje ministra (art. 43).
 - Zasięg: terytorium RP + WSE (art. 44).
 - Przepisy prawne — zarządzenia dyrektora UM (wojewódzki dziennik urzędowy, vacatio 14 dni) (art. 47); **zarządzenia porządkowe** (art. 48), w trybie pilnym przez radio/obwieszczenie (ust. 6).
-- Kapitan portu: tymczasowe zatrzymanie statku na wniosek wierzyciela ≤ **72 h** (art. 42a); przy podejrzeniu wypadku morskiego ≤ **48 h** (art. 42b).
+- Kapitan portu: tymczasowe zatrzymanie statku na wniosek wierzyciela ≤ **72 h**, bez dni ustawowo wolnych od pracy (art. 42a); przy podejrzeniu wypadku morskiego ≤ **48 h** (art. 42b).
 - Nadzór i inspekcje: art. 49–54 (kontrola obcego statku i doprowadzenie do portu — art. 52; obowiązek zatrzymania na sygnał SG — art. 53).
 
 ## 9. OPŁATY (art. 27b, 27r)
@@ -194,7 +194,7 @@ OCENA:   co najmniej raz na 10 lat; zmiana w trybie przyjęcia (art. 37i).
 | Opłata | Wysokość / termin | Art. |
 |---|---|---|
 | Wydanie PSZW, pozwolenia kablowego, uzgodnienia WSE | **1500 zł**, 14 dni od wezwania | art. 27b ust. 1 zd. 1 |
-| **Opłata dodatkowa — WSE (sztuczne wyspy, w tym MFW)** | **1% wartości przedsięwzięcia**: 10% w 90 dni od ostateczności PSZW; 30% po pozwoleniu na budowę; 30% po rozpoczęciu wykorzystania (MFW: po koncesji); 30% po 3 latach | art. 27b ust. 1 pkt 1–4 |
+| **Opłata dodatkowa — WSE (sztuczne wyspy, w tym MFW)** | **1% wartości przedsięwzięcia**: 10% w 90 dni od ostateczności PSZW; 30% w 30 dni od ostateczności pozwolenia na budowę (MFW: w 30 dni od rozpoczęcia budowy — ust. 1aa); 30% w 30 dni od rozpoczęcia wykorzystania (MFW: od uzyskania koncesji); 30% po 3 latach od wpłaty z pkt 3 | art. 27b ust. 1 pkt 1–4, ust. 1aa |
 | MFW — modyfikacja | 30% w 30 dni od **rozpoczęcia budowy** (zamiast pkt 2) | art. 27b ust. 1aa |
 | Przedłużenie (art. 23 ust. 6g) | całość w 30 dni od ostateczności | art. 27b ust. 1a |
 | Rozliczenie | wartość rynkowa na dzień wniosku; korekta decyzją wg rzeczywistej wartości | art. 27b ust. 1b–1d |

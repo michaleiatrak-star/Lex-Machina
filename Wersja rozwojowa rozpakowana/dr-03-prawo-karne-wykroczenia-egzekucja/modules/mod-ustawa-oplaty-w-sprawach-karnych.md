@@ -207,7 +207,8 @@ psychiatryczna).
 | skazanie | oskarżony | art. 627 KPK |
 | uniewinnienie / umorzenie, **oskarżenie prywatne** | oskarżyciel prywatny; przy pojednaniu — każdy w swoim zakresie, o ile ugoda nie stanowi inaczej | art. 632 pkt 1 KPK |
 | uniewinnienie / umorzenie, **oskarżenie publiczne** | Skarb Państwa, z wyjątkiem należności pełnomocnika pokrzywdzonego lub oskarżyciela posiłkowego | art. 632 pkt 2 KPK |
-| wypadki wyjątkowe przy umorzeniu | sąd może obciążyć oskarżonego | art. 632a KPK |
+| wypadki wyjątkowe przy umorzeniu | sąd może obciążyć oskarżonego | art. 632a § 1 KPK |
+| uniewinnienie lub umorzenie, gdy oskarżony skierował podejrzenie przeciwko sobie, ukrywaniem się przyczynił się do przedawnienia albo umorzono z art. 11 § 1 | sąd obciąża oskarżonego w całości lub w części | art. 632a § 2 KPK |
 
 ### ⛔⛔ Zryczałtowana równowartość wydatków — KWOTA ZMIENIONA 1.07.2025
 

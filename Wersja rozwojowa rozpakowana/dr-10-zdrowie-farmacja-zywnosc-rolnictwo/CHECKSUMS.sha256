@@ -2,7 +2,7 @@ a6158acbcc2b2de73e533eaefe52d594544ec24490f94b2a4d59277fe1112cc1  ./KATALOG-TJ.m
 527d0d71485bd110afbeceecfad2bfcb21d0ab5812dcb516bc7145b5bb084483  ./MAPA-AKTOW.md
 3f9cf7cd239729f3105feb60e002df6239a889656d7d1752de5d6ff60bd14d63  ./MAPA-POKRYCIA.md
 93c70aa27ded8dd55a23051bde455f08453fa3d966b2b0d6bfde845a27df6de1  ./PORTABILITY-MANIFEST.md
-2d0ac6b2f0dca2d1ba7fd4e37449640ed8c41f2dac7b63fb0836184e546c6bdf  ./SKILL.md
+d2fdc79429c586ba80f098bfe4d28595b8ab7dd45c5f4b5d0ea40781c2946386  ./SKILL.md
 a382d8462c2c8582cc67f736e5750f5cd6e641f3cd25e5b907e9d1b93e7609d9  ./WZORY-URZEDOWE.md
 ee2f304c7b47b9ae45e7c4a708348f6be9a5d29f60faa1b3f15124ea502375ea  ./agents/openai.yaml
 e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.svg
@@ -12,10 +12,10 @@ e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b  ./assets/icon.
 e95367867f312ee7211a891d0001005158f84d6c27f7f421c4a9e5e4878c1a57  ./modules/mod-PrFarm-szczegolowy.md
 1fae7706570a97acdbe3a5351b6460e602a569e220adb670293f3fa5c02ebb82  ./modules/mod-REACH-CLP-chemikalia.md
 afbebd385913382ccf5637e9a04c92bc96266f43e76577ec720e443b0e969a7c  ./modules/mod-prawa-ucznia.md
-b11ea0764a10fc53dfee23940fd9e1e51614aa23ace27f96d5004b705d67a6a3  ./modules/mod-przepisy-wprowadzajace-DR10.md
+7d708b20de4299c388513e2fa2fd61a4fecb21df663ddc1f5236cae8a1b96293  ./modules/mod-przepisy-wprowadzajace-DR10.md
 32b262b4794ed3e19ff0f29a74c73c6b808defaa33551599a85e0662ee52a589  ./modules/mod-rzadkie-choroby-genetyczne-plan-leki-sieroce.md
 4fb92ff6b64f19eb81b8175a735caf616f13c05f8987ff397e1d009ab49fd732  ./modules/mod-rzecznik-praw-pacjenta-RPP.md
-2794ecc76637a05731ad49b1bebee12a4c216756565bab0dbbeabe1a8f84dae8  ./modules/mod-ustawa-Krajowa-Siec-Kardiologiczna.md
+5e1e1eeadfad9c09b4e602ebc8156c6012e15aa23268a837fc4cb71e253b42e9  ./modules/mod-ustawa-Krajowa-Siec-Kardiologiczna.md
 7ef87485b5b7ea49fa2967e88b1c098c69373d37a72695dc81aa30f17a5f158f  ./modules/mod-ustawa-NFZ-swiadczenia.md
 9d25ebf5c8d4c0f79a2237ff20ccca1b44de0017f54e662ccc6e688eacc0ecbd  ./modules/mod-ustawa-aptekarz-zawod.md
 df2473b1f780cba511e449d7b041bc601648e9e0a2ecbbe28b2f4fa5ccfaef32  ./modules/mod-ustawa-bezpieczenstwo-zywnosci.md
@@ -28,7 +28,7 @@ d5b1098cf318096d17b373e8d31e8e4ac8b04eb30f0ea88207b48b006ce94284  ./modules/mod-
 ac8be7e2bff3a8cfa7ddd5fa1e1a376e364de61d90c1e82a25f8ee4efbeb0bcc  ./modules/mod-ustawa-jakosc-opieka-zdrowotna.md
 fd1adcae04f9d9b513db2a7ece0e59f1f9f5326164137234ebff742ceaeb46f2  ./modules/mod-ustawa-lekarz-weterynarii-zawod.md
 7d1783b5107a882f42996c12b4882d3d36e9c49ad962b5417abdb5482312f6c4  ./modules/mod-ustawa-medyczne-szczegolowy.md
-52f5872e70584e2157e63d757aad4444f83b7ed65593160b7f90c6e408ad13b8  ./modules/mod-ustawa-nazwy-pochodzenia-oznaczenia-geograficzne.md
+68ab5bc5ba916391f8b1563e1a405dd1af001279333a490709217a6190812ef1  ./modules/mod-ustawa-nazwy-pochodzenia-oznaczenia-geograficzne.md
 27f6fc5be3d6b043009b5ef2a8e0153c5b2a09510ab2f85ef7cceb9fb0401f04  ./modules/mod-ustawa-oswiata-szkolnictwo-wyzsze.md
 f8ae9c2cf287be3df08b81b8ec12fbbb4abf365296be6107b09cbe90788c2c16  ./modules/mod-ustawa-pielegniarka-polozna.md
 cb82776774d51da68142c5fd8237bf499e357b5074cde8deafdcfdbd58a8e207  ./modules/mod-ustawa-prawa-pacjenta-framework.md
@@ -42,5 +42,5 @@ a36fc18f2a065bc46077c5077074feac58a60f817e7042ea0dc88d95563eb613  ./modules/mod-
 271d6f3b461927ac736debd4306cf7fa9071eb37b3df74096a44541e0fcd86de  ./modules/mod-ustawa-zawody-prawnicze-pokrewne.md
 e4e063b99d984ec510dc398cd1fefa0690b23266a1bb6e2a77aa823f07c45847  ./modules/mod-ustawa-zdrowie-psychiczne.md
 ed887524a474b7537b0efd4765ed855482968adeb821c97567ef13663b51c6ea  ./modules/mod-wyroby-medyczne.md
-b1387f255ab3ba1e00b28d7bbf1d55eb10b5aa300e7baf1e91a3fdbd7b0cbae9  ./references/CHANGELOG.md
+d47a8e745fc159b1e9e88ae9e857b9edda552228246348fa5b3d251ec7a7e473  ./references/CHANGELOG.md
 855248345d0da0b0116e7414a8819b5e9c8ce4113495cb3b8388e40ac593d670  ./references/HISTORIA-ZMIAN-PLIKOW.md

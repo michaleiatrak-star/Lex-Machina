@@ -16,7 +16,7 @@ source_policy: "RZĄD 1 only"
 
 - Tereny z istotnym zagrożeniem dla zdrowia ludzi lub środowiska (zanieczyszczenie substancją niebezpieczną, powodującą ryzyko lub stwarzającą szczególne zagrożenie w rozumieniu POŚ — art. 2 pkt 1); ewidencja, kompetencje, działania naprawcze, wywłaszczenie, finansowanie (art. 1).
 - Procedura z art. 5–20 — tylko dla terenów z załącznika (art. 3 ust. 2): „Zachem” (Bydgoszcz), „Organika-Azot” (Jaworzno), „Tarnowskie Góry”, „Boruta” (Zgierz), „Wistom” (Tomaszów Mazowiecki).
-- Nowe tereny: gmina (dla terenu zamkniętego RDOŚ) informuje WIOŚ o nierozpoznanych terenach (art. 3 ust. 3); ewidencja GIOŚ (art. 4).
+- Nowe tereny: gmina (dla terenu zamkniętego RDOŚ) informuje WIOŚ o nierozpoznanych terenach (art. 3 ust. 3); ewidencja GIOŚ (art. 3 ust. 9–13; zabezpieczenie danych — art. 4).
 
 ## 2. Procedura
 

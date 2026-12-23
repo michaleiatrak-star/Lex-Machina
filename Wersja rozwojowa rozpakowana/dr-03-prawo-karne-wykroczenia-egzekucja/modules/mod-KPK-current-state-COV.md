@@ -33,7 +33,7 @@ Moduł jest indeksem current-state całego KPK i kieruje do istniejących moduł
 
 - art. 156 §1–6 — dostęp do akt;
 - art. 437 §1–2 — rozstrzygnięcia sądu odwoławczego;
-- art. 498 — postępowanie nakazowe;
+- art. 500 i nast. — postępowanie nakazowe;
 - art. 575 §1 — skutek prawomocności nowego wyroku łącznego.
 
 ## Temporal gate

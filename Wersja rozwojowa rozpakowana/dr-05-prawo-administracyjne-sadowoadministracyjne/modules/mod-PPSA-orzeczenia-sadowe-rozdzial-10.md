@@ -111,7 +111,7 @@ NAJCZĘSTSZY PRZYPADEK, DOTĄD NIEOBECNY W SYSTEMIE
     PRAWA, jeżeli zachodzą przyczyny z KPA lub innych przepisów
     (⭐ stosowane m.in. gdy stwierdzenie nieważności JEST wyłączone
     przez przepis szczególny — analogiczna konstrukcja do art. 147
-    §1 dla aktów JST, sekcja 7 modułu posiedzenia-sadowe).
+    §1 dla aktów JST, `czesc-06-skarga-wsa-dowody.md`).
 
 ⭐⭐ ART. 145 §2 — w sprawach skarg na decyzje/postanowienia wydane W
   INNYM postępowaniu niż KPA lub przepisy o postępowaniu egzekucyjnym
@@ -339,10 +339,10 @@ SKUTKACH PRAKTYCZNYCH, DOTĄD NIEOBECNY W SYSTEMIE
   odrębnie od art. 149 opisanego w sekcji 5) — mechanizm egzekwowania
   wyroku, gdy organ go nie wykonuje, wart odrębnej, pogłębionej
   sesji.
-- Art. 162-167a (koszty postępowania nieprocesowego uzupełniające,
-  przepisy szczególne) — częściowo pokrywają się tematycznie z
-  `mod-PPSA-terminy-kasacja-prawo-pomocy.md` sekcja 4 (Dział V), do
-  jednoznacznego rozgraniczenia przy kolejnej sesji.
+- Art. 162-167a (postanowienia, zarządzenia przewodniczącego oraz
+  orzeczenia referendarza sądowego; sprzeciw od orzeczeń referendarza
+  z art. 167a § 2 — 7 dni od doręczenia, § 4) — do opracowania przy
+  kolejnej sesji.
 - Dokładna relacja art. 145a PPSA (obligatoryjne orzeczenie
   merytoryczne w określonych przypadkach) do art. 149 §1b
   (fakultatywne orzeczenie merytoryczne przy bezczynności) —

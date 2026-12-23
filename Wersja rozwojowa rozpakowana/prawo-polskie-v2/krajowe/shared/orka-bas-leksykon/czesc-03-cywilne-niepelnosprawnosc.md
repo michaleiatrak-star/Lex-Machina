@@ -202,7 +202,7 @@ STATUS DEFINICJI:
   W polskim prawie BRAK jednej ustawowej definicji "niewidomy".
   Każda ustawa stosuje własne kryteria (ORKA-REG-01).
 
-DEFINICJA OPERACYJNA (§ 32 rozp. MGPiPS 15.07.2003 Dz.U. 2021 poz. 857):
+DEFINICJA OPERACYJNA (§ 32 rozp. MGPiPS 15.07.2003 t.j. Dz.U. 2026 poz. 677):
   Symbol 04-O (choroby narządu wzroku):
   → Znaczny stopień + 04-O = NIEWIDOMY w prawie polskim
     (ostrość wzroku ≤ 0,05 w oku lepszym z korekcją LUB pole widzenia ≤ 20°)
