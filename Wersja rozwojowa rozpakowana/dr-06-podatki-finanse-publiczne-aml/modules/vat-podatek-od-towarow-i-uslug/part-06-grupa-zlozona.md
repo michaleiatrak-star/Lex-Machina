@@ -155,8 +155,8 @@ PRAKTYCZNE ZNACZENIE PROCESOWE: NIK w kontroli (przywołanej W
   centralizacji CZĘSTO wymagają WIELOLETNIEGO horyzontu procesowego,
   co WARTO komunikować klientowi NA wczesnym etapie
 
-⭐ POWIĄZANIE Z GRUPĄ VAT: centralizacja JST i GRUPA VAT (sekcja
-  wyżej w TYM module) TO DWIE ODRĘBNE instytucje O odmiennej
+⭐ POWIĄZANIE Z GRUPĄ VAT: centralizacja JST i GRUPA VAT
+  (`part-03-bialalista-wnt-oss-wis-grupaVAT.md`) TO DWIE ODRĘBNE instytucje O odmiennej
   PODSTAWIE prawnej — centralizacja JST jest OBOWIĄZKOWA i wynika Z
   odrębnej ustawy, GRUPA VAT jest FAKULTATYWNA i wynika Z samej
   ustawy o VAT — NIE MYLIĆ obu mechanizmów, mimo iż OBA prowadzą DO

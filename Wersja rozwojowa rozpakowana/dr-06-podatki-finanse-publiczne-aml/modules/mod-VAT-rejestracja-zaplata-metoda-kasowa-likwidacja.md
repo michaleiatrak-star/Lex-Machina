@@ -37,7 +37,9 @@ z mapy pokrycia działami: Dział X rozdz. 1 i 4, Dział IV rozdz. 3, Dział II 
 
 ```
 ⭐ ZGŁOSZENIE REJESTRACYJNE (art. 96 ust. 1): VAT-R, PRZED dniem wykonania
-  pierwszej czynności opodatkowanej. Statusy: „podatnik VAT czynny" /
+  pierwszej czynności opodatkowanej; zwolnieni z art. 113 ust. 1 i 9 albo
+  wykonujący wyłącznie czynności zwolnione z art. 43 ust. 1 MOGĄ, nie muszą
+  składać zgłoszenia (ust. 3). Statusy: „podatnik VAT czynny" /
   „podatnik VAT zwolniony" (art. 96 ust. 4).
 
 ⭐ art. 96 ust. 6 — ZAPRZESTANIE działalności → zgłoszenie VAT-Z.
@@ -65,6 +67,9 @@ z mapy pokrycia działami: Dział X rozdz. 1 i 4, Dział IV rozdz. 3, Dział II 
   pkt 5 — informacja o zamiarze wykorzystania działalności banków/SKOK
           do celów mających związek z WYŁUDZENIAMI SKARBOWYMI
   pkt 6 — sądowy ZAKAZ prowadzenia działalności gospodarczej
+  pkt 7 — [OD 2027-01-01: 2026/1270] brak ustanowienia KOLEJNEGO
+          przedstawiciela podatkowego; przywrócenie na wniosek w 2 miesiące
+          od wykreślenia (ust. 9ja)
   ⚠️ Zweryfikuj PEŁNĄ, aktualną redakcję ust. 9 w ISAP — katalog był
   wielokrotnie nowelizowany.
 
@@ -72,7 +77,9 @@ z mapy pokrycia działami: Dział X rozdz. 1 i 4, Dział IV rozdz. 3, Dział II 
   pkt 1 — ZAWIESZENIE działalności na co najmniej 6 KOLEJNYCH MIESIĘCY
           ⭐ WYJĄTEK praktyczny: jeżeli w okresie zawieszenia podatnik
           wykonuje czynności opodatkowane, MUSI zawiadomić naczelnika US
-          i wskazać okres ich wykonywania
+          PRZED dniem zawieszenia albo rozpoczęcia tych czynności
+          i wskazać okres ich wykonywania (ust. 9b; od 1.01.2027 okres
+          „wyrażony datami”)
   pkt 2 — NIEZŁOŻENIE deklaracji za **3 KOLEJNE MIESIĄCE** albo za
           KWARTAŁ (mimo obowiązku); ⭐ KONTRA: ust. 9d — po wezwaniu
           organu udowodnienie działalności i niezwłoczne złożenie
@@ -220,7 +227,8 @@ z mapy pokrycia działami: Dział X rozdz. 1 i 4, Dział IV rozdz. 3, Dział II 
   podatkowego (pkt 2); POZA procedurą zawieszenia akcyzy — już Z CHWILĄ
   PRZEMIESZCZENIA na terytorium kraju (pkt 3). Gdy termin wypada przed
   wystawieniem faktury — dzień po jej wystawieniu, najpóźniej 16. dnia
-  następnego miesiąca (ust. 5ac).
+  następnego miesiąca (ust. 5ac). Wpłata na rachunek urzędu skarbowego
+  właściwego w zakresie wpłat AKCYZY, nie własnego US do VAT.
   ⭐ TO JEST NAJCZĘŚCIEJ PRZEOCZANY TERMIN W CAŁEJ USTAWIE — podatnik
   rozliczający się miesięcznie zakłada 25. dzień i wpada w zaległość
   z odsetkami po kilku dniach.
@@ -266,9 +274,11 @@ z mapy pokrycia działami: Dział X rozdz. 1 i 4, Dział IV rozdz. 3, Dział II 
      PODATKOWEGO (powiązany z uregulowaniem należności)
   2) ROZLICZENIE KWARTALNE (art. 99 ust. 2–3) — zmienia tylko
      CZĘSTOTLIWOŚĆ deklaracji
-  ⭐ Metoda kasowa POCIĄGA za sobą kwartalne deklaracje; kwartalne
-  deklaracje NIE pociągają za sobą metody kasowej. Można mieć (2)
-  bez (1), nie odwrotnie.
+  ⭐ Metoda kasowa co do zasady POCIĄGA za sobą kwartalne deklaracje
+  (art. 99 ust. 2); kwartalne deklaracje NIE pociągają za sobą metody
+  kasowej. WYJĄTEK — art. 99 ust. 3a: m.in. przez 12 miesięcy od
+  rejestracji oraz przy dostawach towarów z zał. 15 ponad 50 000 zł
+  miesięcznie podatnik na metodzie kasowej składa deklaracje MIESIĘCZNE.
 
 ⭐⭐ WARUNEK WEJŚCIA — status MAŁEGO PODATNIKA (art. 2 pkt 25):
   wartość sprzedaży wraz z kwotą podatku w POPRZEDNIM roku podatkowym
@@ -282,8 +292,10 @@ z mapy pokrycia działami: Dział X rozdz. 1 i 4, Dział IV rozdz. 3, Dział II 
     • na 2027 r.: **8 754 000 zł** (2 000 000 EUR × 4,3770 zł, kurs NBP
       z 1.10.2026)
   ⛔ ZAWSZE zweryfikuj limit na dany rok przed użyciem.
-  ⭐ Rozpoczynający działalność w trakcie roku — limit W PROPORCJI
-    do okresu prowadzenia działalności.
+  ⭐ Rozpoczynający działalność w trakcie roku — limitu NIE liczy się
+    w proporcji: badany jest tylko POPRZEDNI rok, więc w pierwszym roku
+    warunek jest spełniony. Agent, zleceniobiorca, makler (bez komisu):
+    próg 45 000 EUR prowizji lub wynagrodzenia z podatkiem (lit. b).
 
 ⭐ WYBÓR: zawiadomienie naczelnika US przez **VAT-R** — najpóźniej
   do końca miesiąca poprzedzającego okres, od którego metoda ma być
@@ -297,12 +309,17 @@ z mapy pokrycia działami: Dział X rozdz. 1 i 4, Dział IV rozdz. 3, Dział II 
   ale najpóźniej **180. DNIA** od wydania towaru/wykonania usługi.
 
 ⭐⭐⭐ SKUTEK U NABYWCY — TU POWSTAJE NAJWIĘCEJ SZKÓD:
+  art. 86 ust. 10 i 10b pkt 1 — nabywca na zasadach OGÓLNYCH, który kupił
+  od sprzedawcy na metodzie kasowej, odlicza najwcześniej za okres,
+  w którym u SPRZEDAWCY powstał obowiązek podatkowy (co do zasady dzień
+  zapłaty), i nie wcześniej niż po otrzymaniu faktury.
   art. 86 ust. 10e — podatnik stosujący metodę kasową odlicza podatek
   naliczony NIE WCZEŚNIEJ niż w rozliczeniu za okres, w którym
   DOKONAŁ ZAPŁATY. Uregulowanie CZĘŚCI należności → odliczenie CZĘŚCI
   podatku.
   ⭐ Jeżeli nie odliczy w tym okresie — może w jednym z DWÓCH
-  następnych okresów rozliczeniowych (rozliczenie kwartalne).
+  następnych okresów rozliczeniowych (rozliczenie kwartalne; przy
+  miesięcznym — w jednym z TRZECH; art. 86 ust. 11).
 
 ⭐⭐⭐ OBOWIĄZEK OZNACZENIA FAKTURY: wyrazy **„metoda kasowa"**
   (art. 106e ust. 1 pkt 16). ⛔ TO JEST SYGNAŁ DLA KONTRAHENTA —
@@ -427,7 +444,9 @@ z mapy pokrycia działami: Dział X rozdz. 1 i 4, Dział IV rozdz. 3, Dział II 
 □ 3. Wyceń wg art. 29a ust. 2 (cena nabycia / koszt wytworzenia
      na moment dostawy)
 □ 4. Sprawdź RÓWNOLEGLE korektę wieloletnią art. 91 ust. 4–6 dla ŚT
-□ 5. Sprawdź obowiązek ZWROTU ULGI NA KASĘ (3 lata)
+□ 5. Sprawdź obowiązek ZWROTU ULGI NA KASĘ (3 lata) i złóż wniosek
+     o wyrejestrowanie kasy; od 1.01.2027 za brak wniosku w terminie
+     kara 300 zł (art. 111 ust. 6kb, Dz.U. 2026 poz. 1270)
 □ 6. Wykaż podatek w OSTATNIM JPK_V7
 □ 7. Złóż INFORMACJĘ o spisie (nie później niż w dniu złożenia
      deklaracji) — tylko do 31.12.2026; od 1.01.2027 wystarcza
@@ -449,8 +468,8 @@ z mapy pokrycia działami: Dział X rozdz. 1 i 4, Dział IV rozdz. 3, Dział II 
 □ Przy wykreśleniu z rejestru — sprawdzono, czy termin 2 MIESIĘCY
   z art. 96 ust. 9h jeszcze biegnie? (to jest pierwsze pytanie w intake)
 □ Przy wykreśleniu — ustalono PODSTAWĘ (ust. 9 pkt 1-4 / 9 pkt 5 /
-  9a pkt 2 / 9a pkt 3)? Od tego zależy, KTÓRA ścieżka przywrócenia
-  (9h / 9ha / 9j) jest właściwa
+  9a pkt 2 / 9a pkt 3 / 9a pkt 4)? Od tego zależy, KTÓRA ścieżka
+  przywrócenia (9h / 9ha / 9i / 9j) jest właściwa
 □ Przy WNT paliw — sprawdzono termin z art. 103 ust. 5a (5 DNI albo
   chwila przemieszczenia), a nie 25.?
 □ Przy metodzie kasowej — sprawdzono, czy transakcja nie jest WNT/

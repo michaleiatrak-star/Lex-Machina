@@ -41,7 +41,8 @@ i ust. 6h PIT (uchylonych); kto po raz pierwszy odliczyl za 2026 r. — zachowuj
 
 ## Warunki stosowania
 ```
-Limit przychodow: Nie przekroczyl 2 000 000 EUR w poprzednim roku
+Limit przychodow: Nie przekroczyl 2 000 000 EUR w poprzednim roku (w spolce - suma przychodow
+                  wspolnikow); rozpoczynajacy dzialalnosc - bez limitu (art. 6 ust. 4)
 Wybor:            Do 20. dnia miesiaca nastepnego po miesiacu pierwszego przychodu w roku
                   (gdy pierwszy przychod w grudniu — do konca roku); art. 9 ust. 1
 Brak KUP:         Ryczalt = brak prawa do odliczenia kosztow
@@ -69,10 +70,14 @@ tylko WZMIANKOWANY, BEZ mechanizmu utraty)
        PRACODAWCY, W ZAKRESIE odpowiadającym CZYNNOŚCIOM ze
        stosunku PRACY — ⭐ KLASYCZNY mechanizm ANTY-nadużyciowy
        PRZECIW "przekwalifikowaniu" etatu NA B2B — SKUTKUJE utratą
-       prawa **OD DNIA UZYSKANIA** tego KONKRETNEGO przychodu
+       prawa **OD DNIA UZYSKANIA** tego KONKRETNEGO przychodu DO KOŃCA roku;
+       liczą się czynności z etatu Z ROKU POPRZEDZAJĄCEGO lub BIEŻĄCEGO,
+       wykonywane przez podatnika LUB któregokolwiek wspólnika (art. 8 ust. 2)
      → ROZPOCZĘCIE działalności WYŁĄCZONEJ z ryczałtu (np. APTEKA,
        kantor WYMIANY walut) — RÓWNIEŻ utrata **OD DNIA** uzyskania
-       przychodu Z tej działalności
+       przychodu Z tej działalności, ale TYLKO gdy w roku POPRZEDZAJĄCYM
+       takiego przychodu nie było (art. 8 ust. 3); kto już go osiągał,
+       NIE MOŻE stosować ryczałtu od początku roku (ust. 1)
      → ⭐ SAMO zgłoszenie (rejestracja) działalności W zakresie
        przychodów WYŁĄCZONYCH, BEZ faktycznego UZYSKANIA takich
        przychodów, NIE POWODUJE utraty prawa — LICZY SIĘ FAKTYCZNE
@@ -83,10 +88,11 @@ tylko WZMIANKOWANY, BEZ mechanizmu utraty)
   NA dwie części — TRANSAKCJE PRZED zmianą POZOSTAJĄ opodatkowane
   RYCZAŁTEM, WSZYSTKIE przychody OD dnia zmiany — NA zasadach
   OGÓLNYCH — DODATKOWY obowiązek: sporządzenie SPISU z NATURY na
-  DZIEŃ utraty prawa (§ rozporządzenia W sprawie PKPiR)
+  DZIEŃ utraty prawa (§ 20 ust. 1 rozporządzenia W sprawie PKPiR, Dz.U. 2025 poz. 1299)
 
 ⭐ LIMIT KWARTALNEGO opłacania PODATKU — ODRĘBNY, NIŻSZY próg: **200
-  000 EUR** (2026: ok. 851 720 ZŁ) — PRZEKROCZENIE tego (NIŻSZEGO)
+  000 EUR** (2026: ok. 851 720 ZŁ; 2027: ok. 875 400 ZŁ; rozpoczynający
+  działalność — bez limitu, art. 21 ust. 1b) — PRZEKROCZENIE tego (NIŻSZEGO)
   limitu W roku POPRZEDNIM NIE WYŁĄCZA Z ryczałtu W OGÓLE, TYLKO
   ODBIERA możliwość KWARTALNYCH (zamiast MIESIĘCZNYCH) wpłat
 
@@ -111,7 +117,11 @@ mmbkancelaria.pl [kwiecień 2026], twentytwenty.pl [lipiec 2026]).
 ## Deklaracje
 ```
 PIT-28: od 15 lutego do 30 kwietnia roku nastepnego (art. 21 ust. 2 pkt 2)
-Ewidencja przychodow: Uproszczona
+Ewidencja przychodow: Uproszczona, ale prowadzona PROGRAMEM KOMPUTEROWYM i przesylana do US
+        w strukturze logicznej do terminu PIT-28 (art. 15 ust. 12): za 2026 r. - podmioty
+        obowiazane przesylac ewidencje VAT miesiecznie (art. 109 ust. 3b ustawy o VAT), od 2027 r. -
+        pozostale. Wykaz srodkow trwalych - zwolniony z tego obowiazku za lata 2026-2028
+        (Dz.U. 2026 poz. 1697)
 ```
 
 ## Weryfikacja online
@@ -128,8 +138,9 @@ web_search: "ryczalt ewidencjonowany Dz.U. 2025 poz. 843 isap"
 
 ```
 TRZY GŁÓWNE FORMY opodatkowania działalności gospodarczej osoby
-  fizycznej (KAŻDA wymaga OSOBNEGO wyboru, wybory NIE łączą się w
-  ramach jednej działalności):
+  fizycznej (skala działa Z MOCY USTAWY, gdy nic nie wybrano; liniowy i ryczałt
+  wymagają oświadczenia, które wiąże też w latach następnych do rezygnacji;
+  wybory NIE łączą się w ramach jednej działalności):
   1) SKALA PODATKOWA (12%/32%, z kwotą wolną) — zasady OGÓLNE
   2) PODATEK LINIOWY (19%, bez progów)
   3) RYCZAŁT EWIDENCJONOWANY (stawki wg rodzaju przychodu, 2-17%)
@@ -207,6 +218,8 @@ OGÓLNIKOWO wspomnianej pozycji w checklist)
   PODSTAWA = przeciętne miesięczne WYNAGRODZENIE w sektorze
   przedsiębiorstw za IV KWARTAŁ roku POPRZEDNIEGO, ogłaszane przez
   GUS — W 2026 R.: 9 228,64 zł):
+  ⭐ Przychód do progów POMNIEJSZA SIĘ o opłacone składki na ubezpieczenia
+  SPOŁECZNE, jeżeli nie odliczono ich gdzie indziej (art. 81 ust. 2g)
   → PRZYCHÓD ROCZNY DO 60 000 ZŁ: podstawa = 60% przeciętnego
     wynagrodzenia → składka **498,35 zł/miesiąc**
   → PRZYCHÓD 60 000-300 000 ZŁ: podstawa = 100% przeciętnego
@@ -221,14 +234,20 @@ OGÓLNIKOWO wspomnianej pozycji w checklist)
   1) UPROSZCZONA (stała kwota PRZEZ CAŁY rok) — DOSTĘPNA dla
      przedsiębiorców, KTÓRZY prowadzili DZIAŁALNOŚĆ przez CAŁY
      POPRZEDNI rok — kwota USTALANA na PODSTAWIE przychodu Z ROKU
-     POPRZEDNIEGO, PŁACONA RÓWNO przez CAŁY bieżący rok
+     POPRZEDNIEGO, PŁACONA RÓWNO przez CAŁY bieżący rok (forma
+     opodatkowania w roku poprzednim dowolna: skala, liniowy lub ryczałt).
+     ⚠️ NIE zwalnia z ROZLICZENIA ROCZNEGO: składkę roczną liczy się od
+     FAKTYCZNEGO przychodu bieżącego roku, z dopłatą albo zwrotem
+     (art. 81 ust. 2e, 2i–2l)
   2) PROGRESYWNA — przychód ŚLEDZONY NA BIEŻĄCO — ⚠️⚠️ PRZY
      PRZEKROCZENIU danego progu W TRAKCIE roku, JUŻ ZA MIESIĄC, w
      KTÓRYM nastąpiło przekroczenie, TRZEBA opłacić SKŁADKĘ w
      WYŻSZEJ wysokości — DODATKOWO: JEŚLI przychód W CIĄGU roku
-     WZROŚNIE do DRUGIEGO lub TRZECIEGO progu, ZA MIESIĄCE
-     POPRZEDNIE KONIECZNE jest zapłacenie WYRÓWNANIA WEDŁUG stawki
-     OBOWIĄZUJĄCEJ za OSTATNI miesiąc w roku — ⭐ TO CZĘSTY,
+     WZROŚNIE do DRUGIEGO lub TRZECIEGO progu, za MIESIĄCE
+     POPRZEDNIE dopłaca się DOPIERO w ROZLICZENIU ROCZNYM — wykazywanym
+     w dokumencie za miesiąc, w którym upływa termin zeznania PIT, i płatnym
+     w terminie składek za ten miesiąc (art. 81 ust. 2j–2l); wcześniejszych
+     miesięcy NIE koryguje się na bieżąco — ⭐ TO CZĘSTY,
      PRAKTYCZNY PROBLEM: przedsiębiorcy BEZ bieżącej kontroli SUMY
      przychodów MOGĄ NIE ZAUWAŻYĆ momentu PRZEKROCZENIA progu, CO
      prowadzi DO nagłego, ZALEGŁEGO obciążenia z WYRÓWNANIEM
@@ -277,15 +296,19 @@ KATALOG art. 21 ustawy PIT jest BARDZO OBSZERNY (kilkadziesiąt
   aktualną listę na ISAP):
   □ Świadczenia z pomocy społecznej, zasiłki rodzinne
   □ Odszkodowania i zadośćuczynienia otrzymane na podstawie WYROKU
-    LUB UGODY sądowej (z pewnymi wyjątkami — np. dotyczące
-    prowadzonej działalności gospodarczej)
+    LUB UGODY sądowej (art. 21 ust. 1 pkt 3b), Z WYJĄTKIEM: związanych
+    z prowadzoną działalnością gospodarczą ORAZ dotyczących UTRACONYCH
+    KORZYŚCI (lucrum cessans)
   □ Stypendia (w określonym zakresie/wysokości)
-  □ Ulga dla MŁODYCH (PIT-0 dla osób do 26. roku życia — do określonego
-    limitu rocznego przychodu, ⚠️ zweryfikuj aktualny limit)
+  □ Ulga dla MŁODYCH (PIT-0 dla osób do 26. roku życia — do 85 528 zł
+    rocznie; pkt 148) — ⛔ etat, zlecenie, praktyki, staż, zasiłek
+    macierzyński; NIE obejmuje przychodów z DZIAŁALNOŚCI GOSPODARCZEJ
   □ Ulga dla POWRACAJĄCYCH z zagranicy, ulga dla RODZIN 4+, ulga dla
     PRACUJĄCYCH SENIORÓW (kontynuujących aktywność zawodową mimo
-    osiągnięcia wieku emerytalnego) — ⚠️ każda z tych ulg ma WŁASNE,
-    odrębne warunki i limity, zweryfikuj aktualne przepisy
+    osiągnięcia wieku emerytalnego i NIEPOBIERAJĄCYCH emerytury) — pkt
+    152–154; obejmują TAKŻE działalność na skali, liniowym i RYCZAŁCIE;
+    limit 85 528 zł rocznie WSPÓLNY z ulgą dla młodych (ust. 44);
+    ⚠️ każda z tych ulg ma WŁASNE, odrębne warunki
   □ Dopłaty/świadczenia o charakterze SOCJALNYM z zakładowego funduszu
     świadczeń socjalnych (do określonego limitu)
   □ Wygrane w niektórych konkursach/grach (do określonej kwoty)

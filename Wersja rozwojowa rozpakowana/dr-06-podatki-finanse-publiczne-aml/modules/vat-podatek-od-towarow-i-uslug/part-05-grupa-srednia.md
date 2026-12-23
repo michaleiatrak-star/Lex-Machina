@@ -46,7 +46,8 @@ ZWOLNIENIE (art. 122): DOSTAWA, WNT i IMPORT złota INWESTYCYJNEGO —
   RÓWNIEŻ usługi AGENTÓW pośredniczących W dostawie złota
   inwestycyjnego W imieniu ZLECENIODAWCY (art. 122 ust. 2)
 
-REZYGNACJA ZE ZWOLNIENIA (art. 123) — DOSTĘPNA TYLKO dla:
+REZYGNACJA ZE ZWOLNIENIA (art. 123) — DOSTĘPNA TYLKO dla podatników
+  z ust. 1 (niżej) i odpowiednio dla AGENTÓW z art. 122 ust. 2 (ust. 2):
   1) podatników WYTWARZAJĄCYCH złoto inwestycyjne LUB przetwarzających
      inne złoto NA inwestycyjne — GDY dostawa NA rzecz innego podatnika
   2) podatników DOKONUJĄCYCH W ramach przedsiębiorstwa DOSTAWY złota
@@ -57,10 +58,13 @@ REZYGNACJA ZE ZWOLNIENIA (art. 123) — DOSTĘPNA TYLKO dla:
   działalność W trakcie roku)
 
 PRAWO DO ODLICZENIA MIMO ZWOLNIENIA (art. 124) — WYJĄTEK od zasady
-  ogólnej: podatnik ZWOLNIONY na podstawie art. 122 ust. 1, KTÓRY
-  wytwarza/przetwarza złoto W inwestycyjne, MA prawo ODLICZYĆ VAT
-  naliczony OD zakupów ZWIĄZANYCH z tym wytworzeniem/przetworzeniem
-  (W TYM WNT/import) — ⭐ RZADKI przypadek "zwolnienia Z PRAWEM do
+  ogólnej: KAŻDY podatnik ZWOLNIONY na podstawie art. 122 ust. 1
+  odlicza VAT od: złota inwestycyjnego kupionego od podatnika, który
+  zrezygnował ze zwolnienia (art. 123 ust. 1); innego złota przekształcanego
+  następnie w inwestycyjne; usług zmiany postaci, masy lub próby złota
+  (ust. 1). Kto sam wytwarza/przetwarza złoto W inwestycyjne, odlicza
+  ponadto VAT OD zakupów ZWIĄZANYCH z tym wytworzeniem/przetworzeniem
+  (W TYM WNT/import; ust. 2) — ⭐ RZADKI przypadek "zwolnienia Z PRAWEM do
   odliczenia" W polskim VAT, ANALOGICZNY konstrukcyjnie DO stawki 0%
 
 EWIDENCJA (art. 125) — obowiązek PROWADZENIA ewidencji sprzedaży
@@ -163,6 +167,12 @@ WARUNKI ŁĄCZNE procedury KRAJOWEJ (art. 13a ust. 2):
   3) nabywca JEST zarejestrowany JAKO podatnik VAT-UE, Z NUMEREM NIP
      poprzedzonym KODEM PL, ZNANYM dostawcy W momencie ROZPOCZĘCIA
      transportu
+  4) dostawca REJESTRUJE przemieszczenie w ewidencji z art. 54a ust. 1
+     rozporządzenia 282/2011 ORAZ podaje numer nabywcy w swojej informacji
+     podsumowującej
+  ⛔ Odpadnięcie któregokolwiek warunku (także sprzedaż innej osobie,
+     wywóz do innego państwa, zniszczenie, utrata, kradzież) → WNT z chwilą
+     tego zdarzenia (art. 13d)
 
 MECHANIZM ROZLICZENIA (art. 13b): WNT UZNAJE SIĘ za DOKONANE przez
   NABYWCĘ na terytorium KRAJU W MOMENCIE przeniesienia PRAWA do
@@ -179,17 +189,20 @@ ZASTĄPIENIE NABYWCY (art. 13c): jeśli W terminie 12 miesięcy
 OBOWIĄZKI EWIDENCYJNE I ZGŁOSZENIOWE:
   □ Podatnik/podatnik UE PROWADZĄCY magazyn SKŁADA, elektronicznie,
     ZAWIADOMIENIE naczelnikowi US O prowadzeniu magazynu W tej
-    procedurze
+    procedurze — W TERMINIE 14 DNI od pierwszego wprowadzenia towarów
+    (art. 13f ust. 1)
   □ ZMIANY danych Z zawiadomienia — zgłoszenie W terminie 14 DNI od
     zaistnienia ZMIANY
-  □ Ewidencja Z art. 109 ust. 11c — ZGODNIE z wymogami art. 54a ust. 1
-    rozporządzenia 282/2011 (SZCZEGÓŁOWY zakres DANYCH o PRZEMIESZCZONYCH
-    towarach)
+  □ Ewidencje: polski DOSTAWCA przemieszczający towary do innego państwa UE
+    — art. 109 ust. 11c (wymogi art. 54a ust. 1 rozporządzenia 282/2011);
+    polski NABYWCA — art. 109 ust. 11b (art. 54a ust. 2); prowadzący magazyn,
+    który nie jest nabywcą — art. 109 ust. 11d–11e
 
-SKUTEK PRZEKROCZENIA TERMINU 12 MIESIĘCY (art. 13l): JEŻELI w
+SKUTEK PRZEKROCZENIA TERMINU 12 MIESIĘCY (magazyn W POLSCE — art. 13e;
+  magazyn W INNYM państwie UE — art. 13l): JEŻELI w
   terminie 12 miesięcy NIE dochodzi DO przeniesienia prawa
-  rozporządzania — UZNAJE SIĘ, że NIETRANSAKCYJNE WDT MIAŁO miejsce
-  W dniu NASTĘPUJĄCYM po upływie TEGO terminu (Z zastrzeżeniem
+  rozporządzania — UZNAJE SIĘ, że odpowiednio WNT (art. 11 ust. 1) albo
+  NIETRANSAKCYJNE WDT MIAŁO miejsce W dniu NASTĘPUJĄCYM po upływie TEGO terminu (Z zastrzeżeniem
   wyjątków Z art. 13l ust. 2 i n., NP. powrotny WYWÓZ towarów DO
   kraju wysyłki PRZED upływem terminu) — ⭐⭐ TO jest KLUCZOWY,
   RYZYKOWNY punkt PROCEDURY: brak PILNOWANIA terminu 12-MIESIĘCZNEGO
@@ -210,11 +223,13 @@ SKUTEK PRZEKROCZENIA TERMINU 12 MIESIĘCY (art. 13l): JEŻELI w
 STRUKTURA PRZEPISU (wg systematyki KOMENTARZOWEJ, art. 89 ust. 1-8):
   1) ust. 1 — KATALOG CZTERECH grup PODMIOTÓW uprawnionych DO zwrotu:
      służby DYPLOMATYCZNE/konsularne, SIŁY zbrojne (NATO i inne
-     PRZYPADKI szczególne), PODMIOTY zagraniczne Z państw TRZECICH
-     (NA zasadzie WZAJEMNOŚCI) oraz PODATNICY unijni (VAT-REF sensu
-     stricto — patrz NIŻEJ)
+     PRZYPADKI szczególne), PODMIOTY bez siedziby w kraju — ZARÓWNO z UE
+     (VAT-REF), JAK I z państw TRZECICH (te NA zasadzie WZAJEMNOŚCI) — pkt 3,
+     oraz podmioty zidentyfikowane do procedur OSS/nieunijnej/importu — pkt 4
   2) ust. 1a-1g — ZASADY zwrotu DLA trzeciej GRUPY (podmioty
-     zagraniczne SPOZA UE)
+     bez siedziby w kraju: z UE — wniosek elektroniczny, spoza UE — na piśmie;
+     ust. 1d); wniosek najpóźniej 30 września następnego roku (§ 6 ust. 3,
+     § 7 ust. 2 rozporządzenia Dz.U. 2021 poz. 1982)
   3) ust. 1h-1l — ZASADY składania WNIOSKU przez POLSKICH podatników
      O zwrot ZAGRANICZNEGO VAT (KIERUNEK "wychodzący" — polski
      podatnik ODZYSKUJĄCY VAT zapłacony W innym kraju UE)
@@ -239,10 +254,11 @@ STRUKTURA PRZEPISU (wg systematyki KOMENTARZOWEJ, art. 89 ust. 1-8):
     gdzie WYDATEK poniesiono
 
 WYŁĄCZENIA ZWROTU: kwoty PODATKU zafakturowane NIEZGODNIE z
-  przepisami USTAWY, ORAZ (dla kierunku wychodzącego) OGRANICZENIA
-  analogiczne DO art. 88 ust. 1 pkt 4 (USŁUGI noclegowe/gastronomiczne
-  — Z WYJĄTKIEM gotowych POSIŁKÓW dla pasażerów PRZY usługach
-  przewozu OSÓB) — ⭐ ZASTRZEŻENIE dotyczy WYŁĄCZNIE polskiego podatku
+  przepisami USTAWY, ORAZ (dla kierunku PRZYCHODZĄCEGO, art. 89 ust. 1c pkt 3) kwoty,
+  których polski podatnik też nie mógłby odliczyć, m.in. z art. 88 ust. 1
+  pkt 4 (USŁUGI noclegowe/gastronomiczne — Z WYJĄTKIEM gotowych POSIŁKÓW
+  dla pasażerów PRZY usługach przewozu OSÓB i noclegów kupowanych
+  do odsprzedaży) — ⭐ ZASTRZEŻENIE dotyczy WYŁĄCZNIE polskiego podatku
   naliczonego; ODZYSKANIE VAT zapłaconego ZA noclegi/gastronomię W
   INNYM kraju UE PODLEGA przepisom TEGO kraju, NIE polskim WYŁĄCZENIOM
 
@@ -250,7 +266,8 @@ WYŁĄCZENIA ZWROTU: kwoty PODATKU zafakturowane NIEZGODNIE z
   art. 89 zostało ZMIENIONE rozporządzeniem Ministra Finansów I
   Gospodarki z 27.05.2026 r. (Dz.U. 2026 poz. 736), KTÓRE weszło W
   życie 6.06.2026 r. — ZAKRES: podmiot z UE przesyła z wnioskiem numery KSeF faktur, a kopie
-  faktur tylko wtedy, gdy numerów nie ma lub ich nie podał (§ 6 ust. 5–5b rozporządzenia
+  faktur tylko wtedy, gdy numerów nie ma lub ich nie podał, i tylko gdy podstawa opodatkowania
+  wynosi co najmniej równowartość 1000 EUR, a przy paliwie 250 EUR (§ 6 ust. 5–5b rozporządzenia
   Dz.U. 2021 poz. 1982)
 ```
 
@@ -266,7 +283,7 @@ ISTOTA: WYJĄTEK od zasady OGÓLNEJ (art. 29a ust. 1 — podstawą
      ODBIEGA od wartości RYNKOWEJ, w KONKRETNYM kierunku opisanym
      niżej)
 
-WARUNEK KIERUNKOWY (art. 32 ust. 1 pkt 1-2) — szacowanie DZIAŁA
+WARUNEK KIERUNKOWY (art. 32 ust. 1 pkt 1-3) — szacowanie DZIAŁA
   wyłącznie GDY zaniżenie/zawyżenie WYNAGRODZENIA prowadziłoby DO
   UTRATY wpływów PODATKOWYCH:
   □ wynagrodzenie NIŻSZE od RYNKOWEGO, a NABYWCA NIE MA pełnego prawa
@@ -274,7 +291,9 @@ WARUNEK KIERUNKOWY (art. 32 ust. 1 pkt 1-2) — szacowanie DZIAŁA
     należnego BEZ odpowiadającej UTRATY prawa do ODLICZENIA po stronie
     nabywcy
   □ wynagrodzenie NIŻSZE, a DOSTAWCA/usługodawca NIE MA pełnego prawa
-    DO odliczenia — analogiczna LOGIKA z drugiej STRONY transakcji
+    DO odliczenia I dostawa/usługa jest ZWOLNIONA od podatku (pkt 2)
+  □ wynagrodzenie WYŻSZE od rynkowego, a DOSTAWCA/usługodawca NIE MA
+    pełnego prawa DO odliczenia (pkt 3) — zawyżenie podnosi jego proporcję
   ⭐ MECHANIZM NIE działa AUTOMATYCZNIE przy KAŻDYM odstępstwie od ceny
   RYNKOWEJ między PODMIOTAMI powiązanymi — TYLKO gdy ISTNIEJE
   jednocześnie RYZYKO uszczuplenia WPŁYWÓW budżetowych
@@ -302,7 +321,7 @@ WYŁĄCZENIE STOSOWANIA (art. 32 ust. 5): przepis NIE MA zastosowania,
   objętych
 
 ⭐⭐ RELACJA DO SZACOWANIA W PODATKACH DOCHODOWYCH: art. 32 ustawy o
-  VAT I przepisy o CENACH transferowych W PIT/CIT (art. 11-11t CIT,
+  VAT I przepisy o CENACH transferowych W PIT/CIT (art. 11a-11t CIT,
   art. 23m i n. PIT) TO ODRĘBNE, RÓWNOLEGŁE reżimy — orzecznictwo
   (przywołane W komentarzu INFORLEX) PODKREŚLA, że ZASADA neutralności
   i POTRĄCALNOŚCI VAT NIE pozwala NA tak SWOBODNE kształtowanie
@@ -341,12 +360,14 @@ OBOWIĄZEK KOREKTY (art. 101): W przypadku STWIERDZENIA jakichkolwiek
 
 CHARAKTER PRZEPISU: art. 101 STANOWI lex SPECIALIS wobec OGÓLNEJ
   regulacji korekt DEKLARACJI z art. 81 ORDYNACJI podatkowej — ⭐
-  ISTOTNA KONSEKWENCJA: W PRZECIWIEŃSTWIE do art. 81 § 2 OP (KTÓRY
-  wymaga DOŁĄCZENIA pisemnego uzasadnienia PRZYCZYN korekty), art. 101
-  ustawy O VAT NIE przewiduje TAKIEGO wymogu — POTWIERDZONE W
+  ISTOTNA KONSEKWENCJA: do korekty NIE dołącza się uzasadnienia PRZYCZYN
+  — art. 101 ustawy O VAT NIE przewiduje TAKIEGO wymogu, a DZIŚ nie
+  przewiduje go także art. 81 § 2 OP (wymagał go w stanie prawnym
+  interpretacji); od 1.10.2026 uzasadnienie dołącza się tylko do korekty
+  wykazującej NADPŁATĘ ponad 10 000 zł (art. 81 § 2b OP) — POTWIERDZONE W
   interpretacji indywidualnej Dyrektora IZBY Skarbowej w Łodzi z
-  9.03.2012 r. (nr IPTPP2/443-775/11-4/KW) — ⚠️ [NIEWERYFIKOWANE
-  BEZPOŚREDNIO, INTERPRETACJA HISTORYCZNA] sprawdź AKTUALNOŚĆ tej
+  9.03.2012 r. (nr IPTPP2/443-775/11-4/KW) — ⚠️ [ODCZYTANA w EUREKA
+  2026-12-23, id 142536, INTERPRETACJA HISTORYCZNA] sprawdź AKTUALNOŚĆ tej
   linii interpretacyjnej PRZY konkretnej sprawie, gdyż interpretacja
   POCHODZI sprzed ponad DEKADY
 
@@ -365,15 +386,15 @@ DELEGACJA WYKONAWCZA (art. 102 ust. 1): MINISTER właściwy DS. finansów
   PODSUMOWUJĄCEJ (Z objaśnieniami CO do sposobu wypełniania, TERMINU
   i miejsca SKŁADANIA) ORAZ wzór KOREKTY tej informacji — AKTUALNIE
   obowiązujące wzory VAT-UE(5) i VAT-UEK(5) WYNIKAJĄ z rozporządzenia
-  MF z 26.06.2020 r. (Dz.U. 2020 poz. 1138), STOSOWANE od rozliczenia
-  za CZERWIEC 2020 r. — ⚠️ [WYMAGA WERYFIKACJI AKTUALNOŚCI] SPRAWDŹ,
-  czy NIE nastąpiła PÓŹNIEJSZA zmiana wzoru FORMULARZA przy konkretnym
-  zastosowaniu, gdyż ŹRÓDŁO tej informacji NIE było datowane NA
-  2026 r.
+  MF z 26.06.2020 r. (Dz.U. 2020 poz. 1138, t.j. Dz.U. 2022 poz. 332),
+  STOSOWANE od rozliczenia za CZERWIEC 2020 r.; jedyna zmiana (Dz.U. 2021
+  poz. 196) dotyczyła objaśnień — stan w ELI na 2026-12-23. SPRAWDŹ
+  PÓŹNIEJSZE zmiany przy konkretnym zastosowaniu
 
 ⭐ POWIĄZANIE Z ART. 42 UST. 1a: NIEZŁOŻENIE informacji podsumowującej
   (LUB złożenie Z opóźnieniem) MOŻE skutkować UTRATĄ prawa DO
-  zastosowania stawki 0% PRZY WDT — ⭐⭐⭐ STAWKA wysokość praktyczna:
+  zastosowania stawki 0% PRZY WDT, CHYBA ŻE podatnik należycie NA PIŚMIE
+  WYJAŚNI uchybienie naczelnikowi US — ⭐⭐⭐ STAWKA wysokość praktyczna:
   BŁĄD w informacji PODSUMOWUJĄCEJ, jeśli NIE zostanie SKORYGOWANY
   "niezwłocznie", MOŻE W KONSEKWENCJI zagrażać PRAWU do stawki 0%
   dla CAŁEJ transakcji WDT, KTÓREJ dotyczy — WARTO o TYM pamiętać
