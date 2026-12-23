@@ -93,7 +93,7 @@ opakowaniowymi):
 | Ustalenie | Wynik |
 |---|---|
 | tekst jednolity | `Dz.U. 2026 poz. 619`, obwieszczenie z **30.04.2026** |
-| nowelizacje **po** tekście jednolitym (KROK 2C) | stan 2026-09-13: **ZERO**; W-2 2026-12-16: `Dz.U. 2026 poz. 1605` [OD 2028-01-01: 2026/1605] — art. 7 ust. 1 pkt 1 i ust. 4 (informacje do oceny pomocy de minimis zamiast zaświadczeń/oświadczeń) — nie dotyczy PPWR |
+| nowelizacje **po** tekście jednolitym (KROK 2C) | stan 2026-09-13: **ZERO**; W-2 2026-12-16: `Dz.U. 2026 poz. 1605` [OD 2028-01-01: 2026/1605] — art. 7 ust. 1 pkt 1 i ust. 4 (informacje do oceny pomocy de minimis zamiast zaświadczeń/oświadczeń) — nie dotyczy PPWR; `Dz.U. 2026 poz. 1754` art. 5 [OD 2027-01-01: 2026/1754] — art. 26a i 26b: autoryzowany przedstawiciel wprowadzającego produkty w opakowaniach z zagranicy (w części przypadków obowiązkowy) |
 | ostatnia nowelizacja merytoryczna | `Dz.U. 2026 poz. 174` z **9.01.2026** (w życie 18.02.2026) |
 | czy poz. 174 dostosowuje do PPWR | ⛔ **NIE** — dotyczy **systemu kaucyjnego** (art. 21a, poziomy selektywnego zbierania); odczyt tekstu: **zero odesłań do rozporządzenia (UE) 2025/40** |
 
@@ -207,7 +207,8 @@ krajów, obowiązki podmiotów i handlowców. To są setki stron; moduł daje
 w rozporządzeniu.
 
 ⛔ Nie rozstrzyga **kar** — ani unijnych ram (art. 25 EUDR, art. 68 PPWR), ani
-polskich przepisów sankcyjnych. Niezweryfikowane.
+polskich przepisów sankcyjnych. Niezweryfikowane. Przepisy krajowe o karach za naruszenie PPWR
+państwa członkowskie ustanawiają do 12 lutego 2027 r. (art. 68 PPWR).
 
 ⚠️ **Dlaczego tak:** moduł opisujący wymogi projektowe opakowań z pamięci
 byłby dokładnie tą klasą treści, którą audyt O-11 wycinał z systemu przez cały
@@ -236,7 +237,7 @@ niż moduł, który podaje próg recyklatu, którego nikt nie sprawdził.
 **Weryfikacja:** ✅ [VER] RZĄD 1 2026-09-13, EUR-Lex (CELEX 32025R0040,
 32023R1115 + wersja skonsolidowana 02023R1115-20251226).
 **Weryfikacja uzupełniająca:** ✅ 2026-09-13 — ustawa opakowaniowa
-(`DU/2013/888`, KROK 2C 2026-09-13: zero nowelizacji po t.j. `Dz.U. 2026 poz. 619`; 2026-12-16: 2026/1605 [OD 2028-01-01: 2026/1605] — art. 7, nie dotyczy PPWR;
+(`DU/2013/888`, KROK 2C 2026-09-13: zero nowelizacji po t.j. `Dz.U. 2026 poz. 619`; 2026-12-16: 2026/1605 [OD 2028-01-01: 2026/1605] — art. 7, nie dotyczy PPWR; 2026/1754 [OD 2027-01-01: 2026/1754] — art. 26a i 26b;
 ostatnia zmiana `Dz.U. 2026 poz. 174` nie dotyczy PPWR) oraz przeszukanie ELI
 po tytule dla EUDR (zero wyników).
 

@@ -50,6 +50,8 @@ WYJĄTEK — SKARB PAŃSTWA (art. 50):
   KTO WYPŁACA ze środków budżetu państwa (ust. 2-3):
     □ obwody łowieckie LEŚNE           → Państwowe Gospodarstwo Leśne LP
     □ obwody łowieckie POLNE oraz obszary poza obwodami → ZARZĄD WOJEWÓDZTWA
+    □ zwierzęta łowne w PARKU NARODOWYM i strefie ochronnej → park narodowy;
+      w REZERWACIE → RDOŚ (art. 126 ust. 7–9 ustawy o ochronie przyrody)
   ust. 4 — oględzin i szacowania dokonują przedstawiciele podmiotu
             właściwego do wypłaty (NIE zespół z art. 46 ust. 2)
 ```
@@ -159,7 +161,8 @@ PROTOKÓŁ (ust. 5-7): jak przy oględzinach — szkic sytuacyjny, zastrzeżenia
 LEGITYMOWANI (ust. 1): OBIE strony — właściciel/posiadacz gruntów ORAZ
    dzierżawca/zarządca obwodu
 ADRESAT: NADLEŚNICZY PGL Lasy Państwowe właściwy ze względu na MIEJSCE
-   WYSTĄPIENIA SZKODY
+   WYSTĄPIENIA SZKODY; gdy obwód wyłączono z wydzierżawiania i przekazano w zarząd
+   nadleśnictwa — DYREKTOR REGIONALNEJ DYREKCJI PGL LP (art. 46f)
 TRYB (ust. 2-3): nadleśniczy (lub jego przedstawiciel) dokonuje PONOWNIE
    odpowiednio oględzin albo szacowania ostatecznego — niezwłocznie, nie
    później niż 7 DNI od otrzymania odwołania
@@ -264,7 +267,7 @@ Odszkodowanie NIE PRZYSŁUGUJE:
 z prawa zakazania polowania na swojej nieruchomości, TRACI roszczenie
 odszkodowawcze za szkody łowieckie. Klient rozważający oświadczenie z art. 27b
 MUSI być o tym pouczony — inaczej ryzyko zarzutu wobec pełnomocnika.
-⚠️ Art. 27b (Rozdz. 5) NIE JEST jeszcze opracowany w systemie — flaga F-91.
+Art. 27b — opracowany w `mod-lowieckie-obwody-dzierzawa-odszkodowania.md`, sekcja 5.
 
 **Art. 47 ust. 1** — właściciele i posiadacze gruntów rolnych i leśnych
 POWINNI współdziałać z dzierżawcami/zarządcami w zabezpieczaniu gruntów.
@@ -369,7 +372,7 @@ powództwo do sądu: 3 MIESIĄCE             wypłata: 30 dni od doręczenia dec
 □ Uchwały sejmików województw określające okresy zbioru (art. 48 pkt 2) —
   akty prawa miejscowego, ustalać per województwo
 □ Art. 27b (oświadczenie o zakazie wykonywania polowania) — przywołany
-  w art. 48 pkt 7, Rozdz. 5 ustawy NIEOPRACOWANY (flaga F-91)
+  w art. 48 pkt 7; opracowany w `mod-lowieckie-obwody-dzierzawa-odszkodowania.md`, sekcja 5
 □ Orzecznictwo — ŻADNEJ sygnatury nie wpisano (HARDGATE). Przed powołaniem
   linii uruchom `orzeczenia-sadowe-v2`: sprawy z art. 46e ust. 4 trafiają do
   sądów POWSZECHNYCH (Portal Orzeczeń), nie do CBOSA — mimo administracyjnego

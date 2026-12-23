@@ -16,7 +16,7 @@ Kwalifikatory wg t.j. Dz.U. 2026 poz. 468 [VER: ELI DU/1964/296, 2026-12-08]; pe
 `JUR:wymogi-formalne-pism` (FORMAL-CHECK § 2a).
 - § 1: sąd; strony, przedstawiciele ustawowi i pełnomocnicy; rodzaj pisma; osnowa wniosku/oświadczenia;
   fakty i dowód na każdy fakt (gdy konieczne); podpis; wymienienie załączników (§ 1¹ – dołączenie).
-- § 2 (pierwsze pismo w sprawie): przedmiot sporu; miejsce zamieszkania/siedziba i adresy stron (pkt 1)
+- § 2 (pierwsze pismo w sprawie): przedmiot sporu; miejsce zamieszkania/siedziba i adresy stron (pkt 1; przedsiębiorca z CEIDG – adres do doręczeń wpisany do CEIDG)
   oraz przedstawicieli i pełnomocników (pkt 1¹); PESEL/NIP powoda – osoby fizycznej (pkt 2); KRS / inny rejestr / NIP
   powoda niebędącego osobą fizyczną (pkt 3).
 - § 2¹ (dalsze pisma): sygnatura akt.
@@ -32,7 +32,9 @@ Tytuł: P O Z E W
 2. Strony: Powód: [dane] / Pozwany: [dane]
 3. Żądanie: Wnoszę o zasądzenie od Pozwanego na rzecz Powoda kwoty __ zł z odsetkami
    ustawowymi za opóźnienie od dnia __ do dnia zapłaty oraz kosztów procesu.
+   Data wymagalności roszczenia: __ (§ 1 pkt 1¹)
 4. Uzasadnienie: [okoliczności faktyczne]
+   Mediacja / inne pozasądowe próby rozwiązania sporu: [podjęto / nie podjęto i dlaczego] (§ 1 pkt 3)
 5. Dowody: [lista dowodów i ich oznaczenie]
 6. Wartość sporu: __ zł → Opłata: weryfikuj KSCU (5% / stawka stała)
 ```
@@ -47,7 +49,7 @@ Sąd: ten sam, który wydał nakaz
 ## Zasady absolutne
 ```
 Brak podpisu:       wezwanie do uzupełnienia w terminie tygodniowym pod rygorem zwrotu (art. 130 § 1 KPC)
-Brak adresu:        Zwrot przy piśmie inicjującym postępowanie
+Brak adresu:        wezwanie do uzupełnienia w terminie tygodniowym; zwrot dopiero po bezskutecznym upływie (art. 130 § 1–2 KPC)
 Opłata:             brak → wezwanie do uiszczenia w terminie tygodniowym (art. 130 § 1 KPC); pismo adwokata,
                     radcy lub rzecznika patentowego przy opłacie stałej/stosunkowej — zwrot BEZ wezwania,
                     opłata w tydzień od doręczenia zarządzenia o zwrocie (art. 130² § 1–2)

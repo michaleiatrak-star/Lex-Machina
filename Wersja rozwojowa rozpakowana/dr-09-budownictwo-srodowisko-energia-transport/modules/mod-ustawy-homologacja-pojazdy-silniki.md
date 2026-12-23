@@ -19,7 +19,7 @@ source_policy: "RZĄD 1 only"
 - Organ: Dyrektor Transportowego Dozoru Technicznego (TDT) — wyznacza służby techniczne (rozdział 2, art. 4 i nast.).
 - Nowy typ pojazdu, wyposażenia lub części wprowadzany do obrotu w RP spełnia wymagania UE, regulaminów ONZ albo krajowe (art. 12); procedury homologacji — rozdział 3.
 - Indywidualne dopuszczenie: świadectwo indywidualnego dopuszczenia; unijne (art. 44 rozporządzenia 2018/858) albo krajowe (art. 59).
-- Opłaty: stawka za godzinę pracy 3,75% przeciętnego wynagrodzenia × liczba godzin (art. 69).
+- Opłaty: stawka za godzinę pracy 3,75% przeciętnego wynagrodzenia × liczba godzin (art. 69 ust. 1), z górnymi granicami dla poszczególnych świadectw (ust. 2, np. homologacja typu 1600 zł, indywidualne dopuszczenie 800 zł).
 - Akcje serwisowe: producent niezwłocznie powiadamia Dyrektora TDT o poważnym zagrożeniu albo niezgodności i podejmuje działania (art. 70).
 - Zmiany Prawa o ruchu drogowym i innych ustaw (rozdział 7); przepisy przejściowe (art. 76 i nast.).
 

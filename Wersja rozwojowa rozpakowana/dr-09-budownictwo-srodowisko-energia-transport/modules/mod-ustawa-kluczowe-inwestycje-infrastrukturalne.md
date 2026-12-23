@@ -39,7 +39,7 @@ Art. 3: przepisy ogólne i szczególne stosuje się z uwzględnieniem UKII (UKII
 | art. 8 | WKZ: decyzje z art. 32 ust. 5 u.o.z. w 5 dni roboczych od oględzin; brak oględzin w terminie → roboty kontynuowane, wyłączenie karalności z art. 108 u.o.z. |
 | art. 9 | decyzje zatwierdzające projekt robót geologicznych (warunki geologiczno-inżynierskie, hydrogeologiczne) — natychmiastowa wykonalność |
 | art. 10 | bez zezwoleń i opłat za usunięcie drzew/krzewów (art. 83–84 u.o.p.) i bez wyłączenia z produkcji leśnej i opłat (art. 11–12 u.o.g.r.l.) |
-| art. 11 | odwołanie/zażalenie: zarzuty, istota i zakres żądania, dowody; braki — art. 64 § 2 KPA, wezwanie w 14 dni od wpływu do organu II instancji |
+| art. 11 | odwołanie/zażalenie: zarzuty, istota i zakres żądania, dowody (przy decyzji środowiskowej bez wskazywania dowodów — ust. 3); braki — art. 64 § 2 KPA, wezwanie w 14 dni od wpływu do organu II instancji |
 | art. 12 | opinia z art. 23 ust. 2 ustawy o obszarach morskich (pkt 2) — 45 dni; milczenie = brak zastrzeżeń |
 | art. 13–14 | pkt 1 i 4b: skrócone terminy specustawy drogowej (ZRID 60 dni; opinie 7/14 dni); wycinka przez Lasy Państwowe — porozumienie 21 dni, wycinka do 2 mies., inaczej decyzja wojewody |
 | art. 15 | pkt 2, 3, 4c: porozumienie o wycince z LP lub parkiem narodowym — 21 dni, wycinka do 2 mies., inaczej decyzja wojewody |
@@ -53,7 +53,7 @@ Art. 3: przepisy ogólne i szczególne stosuje się z uwzględnieniem UKII (UKII
 ## 3. ZMIANY INNYCH USTAW (od 2026-12-31)
 
 - PrBud (art. 23): art. 29 ust. 1 pkt 41–44 — **zgłoszenie zamiast pozwolenia na budowę** dla obiektów inwestycji kluczowych w portach, lotniskach (pkt 7), infrastruktury kolejowej i przyłączy; art. 30 ust. 2a pkt 5, 41 ust. 4, 42, 43, 62 — konsekwencje (PZT, dziennik budowy, geodezja, kontrola okresowa).
-- PrEn (art. 24): art. 7 ust. 1aa — przyłączenie w pierwszej kolejności; ust. 8g pkt 8 — warunki przyłączenia w 30 dni; art. 8 ust. 1 — spory o odmowę przyłączenia rozstrzyga Prezes URE; art. 9c, 16 — plany rozwoju operatorów (aktualizacja w 90 dni).
+- PrEn (art. 24): art. 7 ust. 1aa — przyłączenie w pierwszej kolejności (tylko inwestycje z art. 2 pkt 3, pkt 4 lit. c i pkt 6); ust. 8g pkt 8 — warunki przyłączenia w 30 dni (tylko art. 2 pkt 6); art. 8 ust. 1 — spory o odmowę przyłączenia rozstrzyga Prezes URE; art. 9c, 16 — plany rozwoju operatorów (aktualizacja w 90 dni).
 - PrGG (art. 25): art. 81 ust. 2 — zgłoszenie robót geologicznych najpóźniej 7 dni przed rozpoczęciem; ust. 2a — przy rygorze natychmiastowej wykonalności zgłoszenie po decyzji, przed robotami, bez 7 dni.
 
 ## 4. PRZEPISY PRZEJŚCIOWE (art. 26–30)

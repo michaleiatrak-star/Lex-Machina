@@ -29,31 +29,31 @@ odpowiedzialność karna za przestępstwa przeciwko środowisku (KK art. 181–1
 1. **DECYZJA O ŚRODOWISKOWYCH UWARUNKOWANIACH (DŚU):**
    - Wymagana przed wydaniem m.in. pozwolenia na budowę, decyzji WZ dla przedsięwzięć
      mogących znacząco oddziaływać na środowisko (grupy I i II — Rozporządzenie OOŚ)
-   - Organ: wójt / burmistrz / prezydent (z wyjątkami np. drogi krajowe → RDOŚ)
+   - Organ: wójt / burmistrz / prezydent (wyjątki: art. 75 ust. 1 pkt 1 UOOŚ — RDOŚ, m.in. drogi mogące zawsze znacząco oddziaływać na środowisko, linie kolejowe, elektrownie wiatrowe, tereny zamknięte MON)
    - Odwołanie → SKO (14 dni) → WSA → NSA
 2. **UDZIAŁ SPOŁECZEŃSTWA:** W postępowaniu OOŚ każdy może złożyć uwagi i wnioski
-   (art. 29 UOOŚiS — Dz.U. 2026 poz. 670 t.j.). Organizacje ekologiczne mają prawa strony w postępowaniach
-   dotyczących środowiska — mogą zaskarżyć decyzję do WSA.
+   (art. 29 UOOŚiS — Dz.U. 2026 poz. 670 t.j.). Organizacje ekologiczne działające statutowo w ochronie środowiska lub przyrody co najmniej
+   12 miesięcy przed wszczęciem mają prawa strony w postępowaniach wymagających udziału społeczeństwa (art. 44 ust. 1) — mogą zaskarżyć decyzję do WSA.
 3. **SZKODA ŚRODOWISKOWA (ustawa o zapobieganiu szkodom):**
    - Sprawca zobowiązany do działań zapobiegawczych / naprawczych
-   - Organ: RDOŚ (lub starosta dla wód) nakazuje działania lub prowadzi je na koszt sprawcy
-   - Odpowiedzialność niezależna od winy (zasada „zanieczyszczający płaci")
+   - Organ: RDOŚ (art. 7; przy działalności z użyciem GMO/GMM z art. 3 ust. 1 pkt 5 — minister właściwy do spraw środowiska, art. 8) nakazuje działania lub prowadzi je na koszt sprawcy
+   - Odpowiedzialność niezależna od winy tylko przy działalności stwarzającej ryzyko szkody (art. 3); przy innej działalności — tylko szkoda w gatunkach chronionych lub chronionych siedliskach i tylko z winy (art. 2 ust. 1 pkt 2) (zasada „zanieczyszczający płaci")
 4. **ODPOWIEDZIALNOŚĆ KARNA (KK art. 181–188a) — Dz.U. 2026 poz. 1342 t.j.:**
    - **Art. 181 §1 KK**: powodowanie zniszczeń w świecie roślinnym/zwierzęcym w znacznych rozmiarach → **6 miesięcy – 8 lat**
-   - **Art. 182 §1 KK**: zanieczyszczenie wody/powietrza/ziemi w znacznych rozmiarach → **6 miesięcy – 8 lat**
+   - **Art. 182 §1 KK**: zanieczyszczenie wody/powietrza/ziemi w ilości lub postaci, która może zagrozić życiu lub zdrowiu człowieka, istotnie obniżyć jakość wody/powietrza/ziemi albo zniszczyć świat roślinny lub zwierzęcy w znacznych rozmiarach (wystarczy możliwość skutku) → **6 miesięcy – 8 lat**
    - **Art. 182 §3 KK**: jw. w związku z eksploatacją instalacji wymagającej pozwolenia → **1–10 lat**
    - **Art. 183 §1 KK**: nielegalne składowanie/przetwarzanie/transport odpadów zagrażające zdrowiu lub środowisku → **1–10 lat**
    - **Art. 183 §5 KK**: przywóz/wywóz odpadów niebezpiecznych bez zezwolenia → **2–12 lat**
    - **Art. 183 §5a KK**: porzucenie odpadów niebezpiecznych w miejscu niedozwolonym → **2–12 lat**
    - **Art. 183 §6 KK**: nieumyślne popełnienie czynów z §1–§5a → **grzywna / ograniczenie wolności / do 5 lat**
    - **Art. 185 §3 KK**: skutek śmiertelny lub ciężki uszczerbek u wielu osób → **3–20 lat** (typ kwalifikowany)
-   - **Art. 186 §1 KK**: nieużywanie urządzeń zabezpieczających środowisko → **3 miesiące – 5 lat**
-   - **Art. 188a KK**: dobrowolna naprawa szkody przez sprawcę → możliwość nadzwyczajnego złagodzenia / odstąpienie od kary
+   - **Art. 186 §1 KK**: nieutrzymywanie w należytym stanie lub nieużywanie urządzeń zabezpieczających środowisko → **grzywna / ograniczenie wolności / 3 miesiące – 5 lat**
+   - **Art. 188a KK**: dobrowolna naprawa szkody w całości albo w znacznej części, tylko przy czynach z art. 182 §1 lub 3, art. 183 §1, 3, 5a lub 6, art. 184 §1 lub 2 → możliwość nadzwyczajnego złagodzenia / odstąpienie od kary
    ⚠️ Weryfikuj aktualne brzmienie w ISAP — artykuły KK były nowelizowane (nowelizacja 2022 r. znacznie zaostrzała kary).
 5. **TERMINY ODWOŁAŃ:**
    - Odwołanie od decyzji środowiskowej → **14 dni** od doręczenia (KPA)
    - Skarga do WSA → **30 dni** od decyzji organu II inst.
-   - Dla organizacji ekologicznych: te same terminy (po uzyskaniu statusu strony)
+   - Dla organizacji ekologicznych: te same terminy; odwołanie i skargę może wnieść także organizacja, która nie brała udziału w postępowaniu (UOOŚ art. 44 ust. 2–3 — tylko postępowanie wymagające udziału społeczeństwa, zgodnie z celami statutowymi)
 
 ---
 
@@ -110,8 +110,10 @@ II instancja:
 Zawiadomienie do WIOŚ (Inspekcja Ochrony Środowiska) + RDOŚ
 ⭐ Struktura/kompetencje IOŚ (GIOŚ + 16 WIOŚ) → `mod-inspekcja-ochrony-srodowiska-GIOS-WIOS.md` (DR-09, nie duplikowane tutaj)
     ↓
-Kontrola WIOŚ → mandat / decyzja nakazująca usunięcie
-    ↓ odwołanie do Głównego Inspektora Ochrony Środowiska (GIOŚ)
+Nakaz usunięcia odpadów: wójt / burmistrz / prezydent (UOdp art. 26 ust. 2) → odwołanie do SKO;
+  tereny zamknięte i nieruchomości we władaniu gminy: RDOŚ (art. 26 ust. 3) → odwołanie do GDOŚ
+Kontrola WIOŚ → mandat / zarządzenie pokontrolne / wstrzymanie działalności
+    ↓ od decyzji WIOŚ: odwołanie do Głównego Inspektora Ochrony Środowiska (GIOŚ)
     ↓ skarga do WSA
 Roszczenie cywilne: odszkodowanie od sprawcy (art. 415 KC + ustawa o szk. środ.)
 ```
@@ -121,9 +123,10 @@ Roszczenie cywilne: odszkodowanie od sprawcy (art. 415 KC + ustawa o szk. środ.
 ```
 Inwestycja na obszarze Natura 2000
     → Obowiązek oceny habitatowej (art. 6 ust. 3 Dyrektywy Siedliskowej)
-    → Organ: RDOŚ uzgadnia lub wydaje sprzeciw
-    → Odwołanie: GDOŚ → WSA → NSA
-    ⚠️ Naruszenie ochrony gatunkowej → KK art. 181 §1
+    → Organ: RDOŚ — postanowieniem uzgadnia warunki realizacji albo odmawia uzgodnienia (UOOŚ art. 98)
+    → Zażalenie do GDOŚ: tylko na postanowienie o obowiązku oceny (art. 97); na postanowienie
+      uzgadniające brak zażalenia (art. 98 ust. 8) — zarzuty w odwołaniu od decyzji głównej
+    ⚠️ Naruszenie ochrony gatunkowej → KK art. 181 §3 (istotna szkoda); bez takiej szkody → UOP art. 127a (posiadanie okazów, przestępstwo) albo art. 131 pkt 14 (wykroczenie)
 ```
 
 ---
@@ -156,7 +159,7 @@ Inwestycja na obszarze Natura 2000
 
 *⚠️ Moduł strategiczny — wszystkie przepisy i orzecznictwo wymagają weryfikacji
 online w ISAP / orzeczenia.nsa.gov.pl / sn.pl przed powołaniem.*
-*Weryfikacja: 22.05.2026 | UOOŚiS: Dz.U. 2024 poz. 1112 t.j. | POŚ: Dz.U. 2026 poz. 1453 t.j. (ELI 2026-11-11) | Ochrona przyrody: Dz.U. 2026 poz. 1315 t.j. (ELI 2026-10-12) (poprzednie: 2026 poz. 13, 2024 poz. 1478) | KK: Dz.U. 2025 poz. 383 t.j. (obecny t.j. Dz.U. 2026 poz. 1342)*
+*Weryfikacja: 22.05.2026 | UOOŚiS: Dz.U. 2026 poz. 670 t.j. | POŚ: Dz.U. 2026 poz. 1453 t.j. (ELI 2026-11-11) | Ochrona przyrody: Dz.U. 2026 poz. 1315 t.j. (ELI 2026-10-12) (poprzednie: 2026 poz. 13, 2024 poz. 1478) | KK: Dz.U. 2025 poz. 383 t.j. (obecny t.j. Dz.U. 2026 poz. 1342)*
 *Zakaz cytowania przepisów i kar z pamięci — każdy artykuł weryfikuj w ELI (RZĄD 1)*
 
 ---
@@ -172,4 +175,4 @@ view dr-09-budownictwo-srodowisko-energia-transport/modules/mod-ustawa-lesna-low
 view dr-09-budownictwo-srodowisko-energia-transport/modules/mod-PrWodne-gospodarka-sciekowa.md
 ```
 
-Metryki kontrolne: Prawo ochrony środowiska — Dz.U. 2026 poz. 1453 t.j. (ELI 2026-11-11; obejmuje nowelizacje dotąd wymieniane jako zmiany po t.j.: 2025 poz. 1080, 1812, 1863; 2026 poz. 176, 426, 605, 607, 635, 912, 982, 1157) (⛔ KOREKTA 2026-10-12: było „2026 poz. 670” — to t.j. ustawy o udostępnianiu informacji o środowisku); ustawa o ochronie przyrody — Dz.U. 2026 poz. 1315 t.j. (brak zmian po t.j., ELI 2026-10-12); Prawo wodne — Dz.U. 2026 poz. 1335 t.j. (obejmuje 2025/1535, 2026/445, 605, 815, 1033 i 1156 — brzmienie od 1.01.2027; brak zmian po t.j., ELI 2026-10-15).
+Metryki kontrolne: Prawo ochrony środowiska — Dz.U. 2026 poz. 1453 t.j. (ELI 2026-11-11; obejmuje nowelizacje dotąd wymieniane jako zmiany po t.j.: 2025 poz. 1080, 1812, 1863; 2026 poz. 176, 426, 605, 607, 635, 912, 982, 1157) (⛔ KOREKTA 2026-10-12: było „2026 poz. 670” — to t.j. ustawy o udostępnianiu informacji o środowisku); ustawa o ochronie przyrody — Dz.U. 2026 poz. 1315 t.j. (zmiany po t.j.: 2026/1556, 2026/1686 — zob. nagłówek); Prawo wodne — Dz.U. 2026 poz. 1335 t.j. (obejmuje 2025/1535, 2026/445, 605, 815, 1033 i 1156 — brzmienie od 1.01.2027; zmiany po t.j.: 2026/1358, 2026/1632 — zob. nagłówek).

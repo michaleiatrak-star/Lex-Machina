@@ -106,7 +106,7 @@ przez okres **6 miesięcy** od dnia jej wejścia w życie.
 
 > ⛔ **PRZEPIS MARTWY — NIE POWOŁYWAĆ JAKO PODSTAWY REGLAMENTACJI.**
 > Wymóg koncesji z ust. 2 był sprzężony z ówczesnym reżimem dawnego
-> art. 17 (zezwolenie/wpis do rejestru polowań). **Art. 17 został
+> art. 17 (w brzmieniu z 1995 r. — koncesja). **Art. 17 został
 > uchylony**, a dzisiejszy reżim to warunki materialne z art. 18
 > (zabezpieczenie majątkowe + egzamin + niekaralność), bez koncesji
 > i bez odrębnego rejestru. Powołanie art. 58 ust. 2 w sprawie
@@ -200,8 +200,9 @@ przepisu **art. 29 ust. 2**.
 > **Znaczenie praktyczne dziś:** wyłącznie przy badaniu ciągłości tytułu
 > prawnego do obwodu w bardzo starych sporach (np. zasiedzenie roszczeń,
 > rozliczenia nakładów, spory o odpowiedzialność za szkody łowieckie
-> z okresu przejściowego). Odesłanie do art. 29 ust. 2 wskazuje właściwość
-> organów i tryb przy zawieraniu umów już w nowym reżimie.
+> z okresu przejściowego). Odesłanie do art. 29 ust. 2 (dodane ustawą Dz.U. 1997
+> nr 14 poz. 72) dawało dotychczasowemu dzierżawcy pierwszeństwo w zawarciu nowej umowy, na co najmniej
+> 10 lat; właściwość organów określał ust. 1.
 
 ---
 

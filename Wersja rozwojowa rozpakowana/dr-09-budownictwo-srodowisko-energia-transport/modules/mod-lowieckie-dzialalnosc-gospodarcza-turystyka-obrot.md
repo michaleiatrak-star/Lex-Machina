@@ -272,8 +272,8 @@ Sprawa dotyczy przedsiębiorcy oferującego USŁUGI TURYSTYCZNE z polowaniami
    OC przedsiębiorcy działalność gospodarcza w zakresie łowiectwa: **rozp.
    Ministra Finansów z 19.02.2005 r., Dz.U. 2005 nr 32 poz. 283**
    (potwierdzone zbieżnie: piu.org.pl, atea.pl, pzu.pl — minimalna suma
-   gwarancyjna m.in. 20 tys. euro / 10 tys. euro w zależności od zakresu
-   działalności). Drugi akt, do ust. 4 (minimalna
+   gwarancyjna 20 tys. / 15 tys. / 10 tys. euro w zależności od zakresu
+   działalności — § 5 rozporządzenia). Drugi akt, do ust. 4 (minimalna
    suma gwarancji bankowej lub ubezpieczeniowej) — rozp. Ministra Finansów
    z 19.02.2005 r., **Dz.U. 2005 nr 32 poz. 282**.
 3. ✅ **ZWERYFIKOWANE (2026-08-19, F-93):** rozbieżność rozstrzygnięta —

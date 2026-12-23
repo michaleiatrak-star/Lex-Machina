@@ -17,9 +17,9 @@ source_policy: "RZĄD 1 only"
 ## 1. Wsparcie
 
 - Pomoc publiczna z budżetu państwa; udziela minister właściwy do spraw gospodarki przez operatora pomocy (art. 1, 8–9).
-- Forma: dopłata do kosztów energii elektrycznej za kwalifikujące się zużycie, najwyżej 3 kolejne lata; odpowiednio przepisy o dotacji celowej (art. 3 ust. 1–3). Warunek: co najmniej 50% wsparcia na inwestycję oddaną do użytkowania w 48 miesięcy od udzielenia wsparcia, wyjątkowo w 60 (art. 3 ust. 8–9); niewykonanie grozi zwrotem (art. 22).
-- Limit na MWh: najwyżej 50% ceny RK w okresie kwalifikowanym i nie poniżej ceny 50 euro/MWh dla odbiorcy (art. 3 ust. 4); próg może być zwiększony w 2027 r. (art. 25).
-- Zbieg z rekompensatami z ustawy z 19.07.2019 r. o systemie rekompensat dla sektorów energochłonnych — wsparcie tylko na zużycie nieobjęte tą pomocą albo do różnicy (art. 4).
+- Forma: dopłata do kosztów energii elektrycznej za kwalifikujące się zużycie (tylko 50% energii zakupionej i zużytej w poprzednim roku kalendarzowym, art. 2 pkt 3–4), najwyżej 3 kolejne lata; odpowiednio przepisy o dotacji celowej (art. 3 ust. 1–3). Warunek: co najmniej 50% wsparcia na inwestycję oddaną do użytkowania w 48 miesięcy od udzielenia wsparcia, wyjątkowo w 60 (art. 3 ust. 8–9); niewykonanie grozi zwrotem (art. 22).
+- Limit na MWh: najwyżej 50% ceny RK w okresie kwalifikowanym i nie poniżej ceny 50 euro/MWh dla odbiorcy (art. 3 ust. 4); próg 50% może być w 2027 r. zwiększony najwyżej o 20 pkt proc. dla energii z okresu 1.03–31.12.2026 (art. 25).
+- Zbieg z rekompensatami z ustawy z 19.07.2019 r. o systemie rekompensat dla sektorów energochłonnych — wsparcie tylko na zużycie nieobjęte tą pomocą albo do różnicy (art. 4 ust. 1–3; przy progu zwiększonym w 2027 r. zamiast ust. 2–3 limit z art. 25 ust. 3–4). Inwestycja finansowana ze wsparcia nie może być objęta inną pomocą publiczną ani de minimis (art. 4 ust. 5).
 - Do wyczerpania środków, nie dłużej niż do 31.12.2030 r. (art. 6); limity wydatków (art. 29).
 
 ## 2. Kto (art. 7)

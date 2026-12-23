@@ -48,8 +48,11 @@ PRZYKŁADOWE KATEGORIE NAJBARDZIEJ ISTOTNE DLA TEGO TEMATU:
 ZNACZENIE PRAKTYCZNE kategorii — DWA kluczowe skutki:
   1) OBOWIĄZEK POZWOLENIA NA UŻYTKOWANIE (art. 55 ust. 1) — kategorie V, IX–XVI, XVII (Z WYJĄTKIEM
      warsztatów rzemieślniczych, stacji obsługi pojazdów, myjni, garaży do 5 stanowisk), XVIII
-     (Z WYJĄTKIEM obiektów magazynowych: budynki składowe, chłodnie, hangary, wiaty), XX, XXII,
-     XXIV, XXVII–XXX
+     (Z WYJĄTKIEM obiektów magazynowych: budynki składowe, chłodnie, hangary, wiaty, oraz budynków
+     kolejowych), XX, XXII (Z WYJĄTKIEM placów składowych, postojowych i parkingów), XXIV (Z WYJĄTKIEM
+     stawów rybnych), XXVII (Z WYJĄTKIEM jazów, wałów, opasek i ostróg brzegowych, rowów
+     melioracyjnych), XXVIII–XXX; niezależnie od kategorii — po legalizacji (art. 49 ust. 5), w sytuacji
+     z art. 51 ust. 4 i przy użytkowaniu przed ukończeniem wszystkich robót (pkt 2–3)
   2) WYSOKOŚĆ opłaty za samowolę budowlaną (przez współczynnik k)
 
 KARA za UŻYTKOWANIE bez pozwolenia/zgłoszenia (art. 59i): najpierw POUCZENIE, po 60 dniach
@@ -85,8 +88,8 @@ ZASADA PODWÓJNEGO WYMOGU: lokal apteki musi spełniać JEDNOCZEŚNIE:
       niepełnosprawnych I INNE wymogi techniczno-budowlane), ORAZ
   (b) SZCZEGÓŁOWE wymogi z TEGO rozporządzenia (specyficzne dla apteki)
 
-POWIERZCHNIA: lokal dzieli się na powierzchnię PODSTAWOWĄ i
-  POMOCNICZĄ:
+POWIERZCHNIA (art. 97 ust. 2–4 Prawa farmaceutycznego, Dz.U. 2026 poz. 612; NIE rozp. 2025/1202): lokal
+  dzieli się na powierzchnię PODSTAWOWĄ i POMOCNICZĄ:
   → Powierzchnia PODSTAWOWA: min. **80 M²** (zasada ogólna)
   → WYJĄTEK: min. **60 M²** — dla aptek w miejscowościach DO 1500
     MIESZKAŃCÓW oraz na terenach WIEJSKICH
@@ -94,8 +97,9 @@ POWIERZCHNIA: lokal dzieli się na powierzchnię PODSTAWOWĄ i
     powierzchnia MUSI być odpowiednio ZWIĘKSZONA (bez podanej
     konkretnej wartości w źródle — proporcjonalnie do asortymentu)
 
-POMIESZCZENIA WCHODZĄCE W SKŁAD POWIERZCHNI PODSTAWOWEJ (katalog
-  zamknięty): izba ekspedycyjna, izba recepturowa (może mieć śluzę),
+POMIESZCZENIA WCHODZĄCE W SKŁAD POWIERZCHNI PODSTAWOWEJ (rozp. MZ z 26.09.2002 —
+  Dz.U. 2025 poz. 319, § 1; przy szczepieniach lub opiece farmaceutycznej ponadto POKÓJ OPIEKI
+  FARMACEUTYCZNEJ, którego funkcję może pełnić pomieszczenie administracyjno-szkoleniowe): izba ekspedycyjna, izba recepturowa (może mieć śluzę),
   izba do sporządzania produktów homeopatycznych (jeśli dotyczy),
   zmywalnia, magazyn(y) produktów leczniczych, magazyn(y) asortymentu
   pozaleczniczego (jeśli prowadzony), pomieszczenie administracyjno-
@@ -151,8 +155,8 @@ reżimów, każdy z WŁASNĄ bazą/rejestrem:
   żywności) — patrz `dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-bezpieczenstwo-zywnosci.md`
   (sekcja o kontrolach sanepidu)
 □ POZWOLENIE ZINTEGROWANE (IPPC) — dla NAJWIĘKSZYCH instalacji
-  przemysłowych (określone progi mocy/wydajności wg zał. do POŚ) —
-  wydawane przez marszałka województwa lub starostę, zależnie od skali
+  przemysłowych (rodzaje instalacji i progi — rozporządzenie z art. 201 ust. 2 POŚ, nie załącznik do ustawy) —
+  wydawane przez marszałka województwa lub starostę, a na terenach zamkniętych MON przez RDOŚ (art. 378 POŚ)
 
 ⚠️ REKOMENDACJA PRAKTYCZNA: przy doradzaniu inwestorowi zakładu
   produkcyjnego, ZAWSZE sprawdzić WSZYSTKIE powyższe reżimy RÓWNOLEGLE

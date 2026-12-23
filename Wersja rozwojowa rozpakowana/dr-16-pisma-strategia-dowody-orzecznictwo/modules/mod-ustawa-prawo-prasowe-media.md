@@ -40,7 +40,7 @@ Nie cytuj literalnego brzmienia przepisu bez aktualnego sprawdzenia źródła. P
 | art. 14a | autoryzacja dosłownie cytowanej wypowiedzi: 6 godzin (dzienniki), 24 godziny (czasopisma); brak reakcji = autoryzacja bez zastrzeżeń |
 | art. 12 ust. 1, art. 14 ust. 6 | szczególna staranność i rzetelność; zgoda na publikację o prywatnej sferze życia, chyba że wiąże się bezpośrednio z działalnością publiczną |
 | art. 15 ust. 2, art. 16 | tajemnica dziennikarska i zwolnienie z niej (przestępstwo z art. 240 § 1 KK albo zgoda) |
-| art. 4 ust. 3–4 | odmowa informacji prasie: na żądanie redaktora naczelnego pisemnie w 3 dni; skarga do sądu administracyjnego w 30 dni |
+| art. 3a, 4 | informacja od organów publicznych — tryb UDIP (art. 3a); art. 4 dotyczy przedsiębiorców i podmiotów spoza sektora finansów publicznych niedziałających dla zysku — odmowa informacji prasie (ust. 3–4): na żądanie redaktora naczelnego pisemnie w 3 dni; skarga do sądu administracyjnego w 30 dni |
 | art. 38 | odpowiedzialność cywilna autora, redaktora i innych osób, które spowodowały publikację; nie wyłącza odpowiedzialności wydawcy; majątkowa solidarna |
 | art. 53 | właściwość sądów w sprawach karnych prasowych |
 

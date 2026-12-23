@@ -15,12 +15,12 @@ source_policy: "RZĄD 1 only"
 ## 1. Zakres (art. 3–4)
 
 - Produkty (art. 3 ust. 1): konsumenckie komputery ogólnego przeznaczenia i systemy operacyjne; terminale płatnicze i samoobsługowe (bankomaty, wpłatomaty, automaty biletowe, urządzenia do odprawy, interaktywne terminale informacyjne — bez terminali wbudowanych w pojazdy); konsumenckie urządzenia końcowe do usług telekomunikacyjnych i audiowizualnych; czytniki książek elektronicznych.
-- Usługi dla konsumentów (art. 3 ust. 2): telekomunikacyjne (bez M2M), dostęp do audiowizualnych usług medialnych, elementy transportu pasażerskiego (strony, aplikacje, bilety elektroniczne, informacja o podróży, interaktywne terminale), bankowość detaliczna, książki elektroniczne, handel elektroniczny i inne wskazane w przepisie.
-- Wyłączenia (art. 4): m.in. usługi mikroprzedsiębiorców; wskazane treści stron i aplikacji. Produkty wprowadzone do obrotu przed 28.06.2025 — poza ustawą (art. 84).
+- Usługi dla konsumentów (art. 3 ust. 2): telekomunikacyjne (bez M2M), dostęp do audiowizualnych usług medialnych, elementy transportu pasażerskiego (strony, aplikacje, bilety elektroniczne, informacja o podróży, interaktywne terminale), bankowość detaliczna, książki elektroniczne, handel elektroniczny — katalog zamknięty.
+- Wyłączenia (art. 4): m.in. usługi mikroprzedsiębiorców; wskazane treści stron i aplikacji; komunikacja miejska oraz gminne, metropolitalne, powiatowe, powiatowo-gminne i wojewódzkie przewozy pasażerskie (poza interaktywnymi terminalami samoobsługowymi, pkt 3). Produkty wprowadzone do obrotu przed 28.06.2025 — poza ustawą (art. 84).
 
 ## 2. Obowiązki
 
-- Wymagania dostępności (rozdział 2, art. 7–19) i ich zapewnianie: producent, upoważniony przedstawiciel, importer, dystrybutor; dla usług — usługodawca (art. 2; rozdział 3, art. 23 i nast.). Granice: zasadnicza zmiana właściwości albo nieproporcjonalne obciążenie — po udokumentowanej ocenie (art. 21).
+- Wymagania dostępności (rozdział 2, art. 7–19) i ich zapewnianie: producent, upoważniony przedstawiciel, importer, dystrybutor; dla usług — usługodawca (art. 2; rozdział 3, art. 23 i nast.). Granice: zasadnicza zmiana właściwości albo nieproporcjonalne obciążenie — po udokumentowanej ocenie (art. 21); wynik zwalniający z wymagań zgłasza się niezwłocznie na piśmie organowi nadzoru rynku (ust. 8), a na nieproporcjonalne obciążenie nie można się powołać, gdy dostępność sfinansowano z cudzych środków (ust. 11).
 - Konsument może złożyć skargę na brak dostępności do importera, producenta, upoważnionego przedstawiciela albo usługodawcy; dystrybutor przekazuje skargę (art. 35). Odpowiedź w 30 dni, w sprawach szczególnie skomplikowanych do 60 dni od otrzymania skargi; przekroczenie terminu = skarga rozpatrzona zgodnie z żądaniem, realizacja do 6 miesięcy (art. 37 ust. 2–4).
 
 ## 3. Nadzór rynku (rozdział 5)

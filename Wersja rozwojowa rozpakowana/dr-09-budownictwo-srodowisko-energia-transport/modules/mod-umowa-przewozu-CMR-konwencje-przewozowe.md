@@ -65,7 +65,7 @@ DR-02), podatkowe znaczenie listu CMR (DR-06).
 
 ```
 RODZAJ PRZEWOZU: drogowy / kolejowy / lotniczy / morski / śródlądowy / multimodalny
-TRASA: miejsce przyjęcia → miejsce dostawy (państwa) — test zakresu (CMR art. 1, KM art. 1 MTL)
+TRASA: miejsce przyjęcia → miejsce dostawy (państwa) — test zakresu (CMR art. 1, Konwencja montrealska art. 1)
 STRONY: nadawca / przewoźnik umowny / przewoźnik faktyczny / odbiorca / spedytor
 DOKUMENT: list przewozowy (CMR / e-CMR) / list lotniczy / list CIM / konosament
 SZKODA: utrata całkowita / częściowa / uszkodzenie / opóźnienie / szkoda osobowa
@@ -83,9 +83,10 @@ WINA KWALIFIKOWANA: czy są dowody umyślności lub rażącego niedbalstwa (znos
 | Zakres | art. 1 ust. 1–2 | przewóz odpłatny pojazdami, dwa państwa, co najmniej jedno strona |
 | Odpowiedzialność | art. 17 ust. 1 | za utratę całkowitą lub częściową i uszkodzenie od przyjęcia do dostawy oraz za opóźnienie |
 | Zwolnienia | art. 17 ust. 2 i 4, art. 18 | m.in. wina uprawnionego, jego instrukcje, wada własna towaru, okoliczności, których przewoźnik nie mógł uniknąć — ciężar dowodu na przewoźniku (art. 18 ust. 1); przy szczególnych ryzykach z art. 17 ust. 4 — domniemanie (art. 18 ust. 2) |
-| Wysokość odszkodowania | art. 23 | według wartości towaru w miejscu i czasie przyjęcia do przewozu; górna granica od masy brutto brakującej — jednostka i kwota w brzmieniu Protokołu z 1978 r. (Dz.U. 2011 poz. 382) |
+| Wysokość odszkodowania | art. 23 | według wartości towaru w miejscu i czasie przyjęcia do przewozu; górna granica 8,33 SDR za kilogram brakującej masy brutto (art. 23 ust. 3 w brzmieniu Protokołu z 1978 r., Dz.U. 2011 poz. 382) |
 | Odsetki | art. 27 ust. 1 | 5% w stosunku rocznym od dnia pisemnej reklamacji albo wszczęcia postępowania |
 | Utrata limitów | art. 29 | umyślne złe postępowanie przewoźnika (wilful misconduct) lub wina, którą prawo sądu orzekającego uznaje za równoważną; także jego pracowników i osób, którymi się posługuje |
+| Opóźnienie — zastrzeżenie | art. 30 ust. 3 | na piśmie w ciągu 21 dni od postawienia towaru do dyspozycji odbiorcy; bez niego brak odszkodowania za opóźnienie |
 | Zastrzeżenia przy odbiorze | art. 30 ust. 1 | szkody widoczne — najpóźniej przy dostawie; niewidoczne — w ciągu 7 dni (bez niedziel i świąt), na piśmie; brak zastrzeżeń = domniemanie zgodności ze stanem z listu |
 | Właściwość sądu | art. 31 ust. 1 | sąd państwa-strony wybrany przez strony oraz sądy państwa: siedziby/zwykłego pobytu pozwanego (lub oddziału, przez który zawarto umowę) albo miejsca przyjęcia lub dostawy — „i żadne inne” |
 | Przedawnienie | art. 32 ust. 1–2 | rok; przy umyślnym złym postępowaniu lub winie równoważnej — trzy lata; początek biegu zależnie od rodzaju szkody; pisemna reklamacja zawiesza bieg do pisemnego odrzucenia i zwrotu dokumentów |
@@ -100,7 +101,7 @@ WINA KWALIFIKOWANA: czy są dowody umyślności lub rażącego niedbalstwa (znos
 | Odpowiedzialność za przesyłkę | PrPrzew art. 65 ust. 1–2 | od przyjęcia do wydania oraz za opóźnienie; zwolnienie: przyczyny po stronie nadawcy lub odbiorcy, właściwości towaru, siła wyższa — dowód na przewoźniku |
 | Reklamacja przed pozwem | PrPrzew art. 75 ust. 1–2 | droga sądowa po bezskutecznym wyczerpaniu reklamacji (bezskuteczna: brak zapłaty w 3 miesiące od doręczenia) |
 | Przyjęcie bez zastrzeżeń | PrPrzew art. 76 | wygaśnięcie roszczeń o ubytek lub uszkodzenie, z wyjątkami (m.in. szkoda niewidoczna zgłoszona w 7 dni, wina umyślna lub rażące niedbalstwo przewoźnika) |
-| Przedawnienie | PrPrzew art. 77 | co do zasady rok; zwłoka bez ubytku lub uszkodzenia — 2 miesiące od wydania; początek biegu według ust. 3 |
+| Przedawnienie | PrPrzew art. 77 | co do zasady rok; zwłoka bez ubytku lub uszkodzenia — 2 miesiące od wydania; początek biegu według ust. 3; reklamacja zawiesza bieg najwyżej na okres przewidziany do jej załatwienia (ust. 4) |
 | Wysokość odszkodowania | PrPrzew art. 80 | odczytaj z t.j. |
 | KC — zakres | KC art. 774–775 | definicja umowy przewozu; stosowanie, o ile przewóz nie jest uregulowany odrębnie |
 | KC — przewóz osób | KC art. 778 | przedawnienie roku od wykonania przewozu (albo od dnia, kiedy miał być wykonany) |
@@ -114,7 +115,7 @@ WINA KWALIFIKOWANA: czy są dowody umyślności lub rażącego niedbalstwa (znos
 | Szkoda w towarze | art. 18 |
 | Opóźnienie | art. 19 |
 | Granice odpowiedzialności | art. 21–22 — kwoty w SDR podlegają przeglądowi (art. 24): odczytaj obowiązującą wysokość, nie z pamięci |
-| Terminy zgłoszenia szkody | art. 31 |
+| Terminy zgłoszenia szkody | art. 31 — na piśmie: uszkodzenie bagażu 7 dni, towaru 14 dni od odbioru, opóźnienie 21 dni od oddania do dyspozycji; po terminie powództwo wyłączone, chyba że przewoźnik dopuścił się oszustwa |
 | Właściwość sądów | art. 33 |
 | Wygaśnięcie prawa do odszkodowania | art. 35 — powództwo w ciągu dwóch lat od przybycia do miejsca przeznaczenia (lub dnia, w którym statek powinien był przybyć) albo przerwania przewozu |
 
@@ -135,7 +136,8 @@ WINA KWALIFIKOWANA: czy są dowody umyślności lub rażącego niedbalstwa (znos
    pisemnie i zwróci dokumenty (art. 32 ust. 2).
 3. Przedawnienie liczone od właściwego zdarzenia (CMR art. 32 ust. 1 lit. a–c; PrPrzew art. 77 ust. 3).
 4. Sąd właściwy według konwencji (CMR art. 31 — katalog zamknięty; Montreal art. 33).
-5. Limit odszkodowania i przesłanki jego utraty (CMR art. 23, 29; Montreal art. 22).
+5. Limit odszkodowania i przesłanki jego utraty (CMR art. 23, 29; Montreal art. 22 —
+   umyślność lub lekkomyślność znosi tylko limity z ust. 1 i 2, NIE limit dla towaru z ust. 3).
 
 ## 7. MATRYCA DOWODOWA
 

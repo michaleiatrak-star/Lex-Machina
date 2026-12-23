@@ -69,7 +69,10 @@ UŁATWIENIE LOKALIZACYJNE (§ 20 WT 2002 od 1.08.2024, obecnie § 17
     wcześniej wybudowanych obiektów/parkingów, jeśli w MOMENCIE ich
     budowy/przebudowy takiego wymogu jeszcze NIE BYŁO (potwierdzone
     interpretacją prawną — infor.pl, 2025)
-  → PRAKTYCZNA KONSEKWENCJA: pracodawca/zarządca STAREGO obiektu (np.
+  → ⚠️ Ta zasada dotyczy przepisów budowlanych; NIE wyłącza art. 12a ustawy o drogach publicznych: przy
+    wyznaczaniu miejsc postojowych na drodze publicznej, w strefie zamieszkania lub strefie ruchu
+    minimalna liczba stanowisk obowiązuje niezależnie od daty budowy obiektu
+  → PRAKTYCZNA KONSEKWENCJA (poza art. 12a): pracodawca/zarządca STAREGO obiektu (np.
     parkingu przed zakładem pracy wybudowanego dawno temu) NIE MA
     obowiązku WYZNACZANIA miejsca dla niepełnosprawnych, jeśli na
     etapie budowy/ostatniej przebudowy wymóg NIE OBOWIĄZYWAŁ — mimo że
@@ -83,7 +86,8 @@ UPRAWNIENIE DO KORZYSTANIA: WYŁĄCZNIE osoba posiadająca WAŻNĄ KARTĘ
   niepełnosprawności, opłata **21 zł**, termin wydania do **30 DNI**,
   ważność = okres orzeczenia, max **5 LAT**) — DOTYCZY też kierowcy
   PRZEWOŻĄCEGO osobę niepełnosprawną, nie tylko samego kierowcy
-  niepełnosprawnego
+  niepełnosprawnego, oraz pojazdu placówki opieki, rehabilitacji lub
+  edukacji z kartą placówki (ważna 3 LATA; art. 8 ust. 2, 3a, 5c PRD)
 
 SANKCJE za nieuprawnione zajęcie "koperty" (rozp. PRM ws. mandatów,
   zm. Dz.U. 2021 poz. 2484; punkty — rozp. MSWiA, Dz.U. 2026 poz. 724):
@@ -115,7 +119,7 @@ DWA ODRĘBNE MECHANIZMY PRAWNE, ZALEŻNIE OD ETAPU INWESTYCJI:
     patrz szczegółowo `mod-PrBud-prawo-budowlane.md` sekcja 3a-bis
     (art. 36a PrBud) — jeśli deweloper W TRAKCIE budowy zmienia
     PRZEZNACZENIE parteru z mieszkalnego na usługowe, to jest to
-    "istotne odstępstwo" wymagające ZAMIENNEGO POZWOLENIA na budowę
+    "istotne odstępstwo" (ust. 5 pkt 4) wymagające decyzji o ZMIANIE POZWOLENIA na budowę
     PRZED kontynuowaniem robót w nowym kształcie
 
 (B) PO ODDANIU BUDYNKU (lokal już mieszkalny, oddany do użytku) —

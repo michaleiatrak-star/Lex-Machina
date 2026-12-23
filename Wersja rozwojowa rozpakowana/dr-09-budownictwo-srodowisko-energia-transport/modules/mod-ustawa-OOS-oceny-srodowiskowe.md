@@ -21,14 +21,20 @@ udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na 
 
 ```
 1. OOŚ dla planów i programów (SEA — Strategic Environmental Assessment):
-   Obowiązkowa przy opracowaniu MPZP, programów sektorowych
-   Organ: RDOŚ + PWIS (opiniują zakres)
+   Obowiązkowa przy opracowaniu planu ogólnego gminy, MPZP, programów sektorowych (art. 46); odstąpienie po
+   uzgodnieniu z organami z art. 57–58, gdy brak znaczącego oddziaływania — projekt dokumentu tylko
+   w granicach jednej gminy (art. 48; wyłączenia ust. 8–9)
+   Organ opiniujący i uzgadniający: RDOŚ + inspektor sanitarny: POWIATOWY przy MPZP i planach ogólnych,
+   wojewódzki przy innych; dokumenty organów naczelnych i centralnych — GDOŚ + GIS (art. 57–58)
 
 2. OOŚ dla przedsięwzięć (EIA — Environmental Impact Assessment):
    Przedsięwzięcia I grupy:  Zawsze wymagana OOŚ (art. 59 ust. 1)
    Przedsięwzięcia II grupy: Może wymagać (screening przez organ)
    Organ: wójt/burmistrz/prezydent; RDOŚ — tylko przypadki z art. 75 ust. 1 pkt 1 (m.in. drogi
-   i linie „zawsze znacząco”, tereny zamknięte MON, obszary morskie, zmiana lasu)
+   i napowietrzne linie elektroenergetyczne „zawsze znacząco”, linie kolejowe, elektrownie wiatrowe, kopaliny
+   na koncesję z art. 10 ust. 1 PGG, tereny zamknięte MON, obszary morskie, zmiana lasu niebędącego własnością SP);
+   GDOŚ — obiekt energetyki jądrowej (pkt 1a); starosta — scalanie, wymiana, podział gruntów (pkt 2);
+   dyrektor RDLP — zmiana lasu SP na użytek rolny (pkt 3)
 ```
 
 ## Decyzja o środowiskowych uwarunkowaniach (DŚU)
@@ -36,6 +42,8 @@ udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na 
 ```
 Obowiązkowa przed: decyzjami z art. 72 ust. 1 (m.in. pozwolenie na budowę, WZ, koncesja
                    geologiczna, pozwolenia wodnoprawne wskazane w pkt 6, ZRID, zezwolenia odpadowe)
+                   oraz przed zgłoszeniem budowy, robót lub zmiany sposobu użytkowania (ust. 1a);
+                   wyjątki przy zmianie decyzji — ust. 2
 Termin:            ustal z KPA i przepisów szczególnych; czasu uzgodnień nie wlicza się (art. 35 § 5 KPA)
 Zawartość:         Warunki realizacji inwestycji, monitoring, działania kompensacyjne
 Odwołanie:         Do SKO (sprawy samorządowe) lub organu wyższego stopnia
